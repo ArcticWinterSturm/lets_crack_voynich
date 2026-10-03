@@ -106,3 +106,7 @@ Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
   p 0.5 pali_milindapanha                          facts 12 word gain 0.010 seam 0.006 kinds 2975
   p 0.9 pali_milindapanha                          facts 13 word gain 0.052 seam 0.009 kinds 2973
   p 0.0 polish_biblia_krolowej_zofii               facts 11 word gain 0.011 seam 0.006 kinds 3630
+  p 0.5 polish_biblia_krolowej_zofii               facts 11 word gain 0.009 seam 0.006 kinds 3636
+  p 0.9 polish_biblia_krolowej_zofii               facts 12 word gain 0.054 seam 0.007 kinds 3753
+  p 0.0 portuguese_duarte_leal_conselheiro_ensin   facts 13 word gain 0.005 seam 0.004 kinds 3288
+  p 0.5 portuguese_duarte_leal_conselheiro_ensin   facts 13 word gain 0.009 seam 0.007 kinds 3268

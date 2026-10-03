@@ -19,3 +19,20 @@ K6  the measures the project has, on the manuscript and on the planted sparse ci
     four commonest cores (share of words)                0.456          0.469 [0.464 to 0.473]          0.486 [0.479 to 0.494]
     gain from the word 1 place back                      0.024         0.001 [-0.002 to 0.003]          0.097 [0.085 to 0.106]
     gain from the words 6 to 11 places back (sum)        0.009          0.018 [0.014 to 0.020]         0.010 [-0.005 to 0.028]
+
+  hand 2
+    measure                                         manuscript                    filler drawn                   filler copied
+    gain of the word from the word before                0.003          0.000 [0.000 to 0.000]          0.029 [0.025 to 0.033]
+    gain of the core from the core before                0.001          0.000 [0.000 to 0.000]          0.136 [0.106 to 0.162]
+    seam: last glyph > first glyph (bits)                0.259         0.001 [-0.002 to 0.004]          0.039 [0.029 to 0.050]
+    seam reaches the tall glyph (mbit)                  14.900         0.026 [-1.268 to 0.783]          7.201 [5.579 to 9.901]
+    runs of 3 words written twice (per 1000)            79.500       21.520 [17.100 to 27.600]     108.560 [90.500 to 120.400]
+    word every other place (ratio)                       2.471          0.902 [0.850 to 1.004]          7.357 [6.872 to 8.098]
+    own repeated words per 90 words                      0.050          0.022 [0.017 to 0.033]          1.768 [1.625 to 1.867]
+    own repeated words, z in blocks                      2.709         0.165 [-0.438 to 1.292]       49.669 [42.356 to 54.947]
+    words bound to a paragraph (ratio)                   1.097          0.968 [0.901 to 1.076]          1.413 [1.365 to 1.498]
+    types written once in 10000 words                    0.652          0.394 [0.381 to 0.419]          0.546 [0.541 to 0.550]
+    word types in 10000 words                         1838.000 1432.600 [1412.000 to 1445.000] 2137.600 [2086.000 to 2191.000]
+    four commonest cores (share of words)                0.593          0.593 [0.589 to 0.599]          0.623 [0.616 to 0.629]
+    gain from the word 1 place back                      0.041        -0.001 [-0.003 to 0.003]          0.109 [0.098 to 0.114]
+    gain from the words 6 to 11 places back (sum)        0.020          0.019 [0.011 to 0.025]          0.033 [0.032 to 0.034]
