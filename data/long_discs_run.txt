@@ -1,0 +1,17 @@
+hands 23, first 20000 paragraph words as transcribed
+  all words                                     20000 written,  4261 different, 68% once, length 4.48 ± 1.56
+  words that fit the pattern                    14493 written,  1397 different, 47% once, length 4.09 ± 1.44
+  words outside the pattern                      5507 written,  2864 different, 78% once, length 5.48 ± 1.43
+
+  discs: 124 different front pieces, 4 counts of e, 81 different back pieces; the pattern words are 1397 different, 47% once
+    independent discs of 17               859 different, 16% once; of the written words the manuscript has 75% of the tokens and 50% of the different words
+    independent discs of 30              1521 different, 33% once; of the written words the manuscript has 71% of the tokens and 42% of the different words
+    independent discs of 60              2104 different, 45% once; of the written words the manuscript has 69% of the tokens and 37% of the different words
+    independent discs of all pieces      2307 different, 49% once; of the written words the manuscript has 68% of the tokens and 35% of the different words
+
+  outside: of the 2864 different words outside the pattern 2309 (81%) can be cut into two words that fit
+    commonest: lchedy 105, checkhy 44, raiin 44, olkeedy 42, lchey 39, lkaiin 39, cheky 37, lshedy 33, olkain 33, olchedy 31, lkeedy 31, olkeey 31, lol 31, lkeey 31
+
+  appended: one setting a word, in 28% of the words a second setting in the same word
+    the second setting is any setting                  5883 different, 78% once, length 5.22 ± 2.45
+    the second setting is short (up to 2 glyphs)       3905 different, 58% once, length 4.58 ± 1.65

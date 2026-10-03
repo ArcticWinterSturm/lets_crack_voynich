@@ -1447,6 +1447,13 @@ Otázka RemoteFox. Dva kotouče po 17 a počítadlo se třemi polohami píšou n
 
 **Soubory:** `scripts/vocabulary_of_discs.py`, `data/vocabulary_of_discs_run.txt`, FAKTA oddíl L
 
+### Vyřeší malý slovník kotoučů delší kotouče nebo víc nastavení v jednom slově?
+Otázka RemoteFox. Dva kotouče po sedmnácti a počítadlo `e` (M7) umí nejvýš 867 slov; sedmnáctka je ale počet kusů nad 1 % slov, ne počet kusů, které jsou. Na prvních 20 000 slovech podoby B, jak jsou v přepisu (bez slučování volných tvarů, proto 4 261 různých slov a ne 3 290): (1) přední a zadní kusy slov, která padnou do vzorce přední kus + počet `e` + zadní kus, s jejich četnostmi jako dva nezávisle točené kotouče o 17, 30, 60 a všech kusech; (2) slova mimo vzorec; (3) jedno nastavení na slovo losované ze slov rukopisu ve vzorci, a u podílu slov, který rukopis má mimo vzorec, druhé nastavení v témž slově, libovolné nebo krátké (do dvou znaků).
+
+**Výsledek:** **platí jako počet, ne jako stroj.** Do vzorce padne 72 % slov a je to jen třetina slovníku: 1 397 různých slov, 47 % jednou. Zbylých 28 % slov nese dvě třetiny slovníku (2 864 různých, 78 % jednou), jsou o znak a půl delší (5,48 proti 4,09) a 81 % z nich jde rozříznout na dvě slova ve vzorci; nejčastější jsou `l` nebo `ol` před běžným slovem (`lchedy`, `olkeedy`, `lkaiin`). Delší kotouče počet spraví: kusů je 124 předních a 81 zadních a nezávislé kotouče ze všech dají 2 307 různých slov a 49 % jednou (po sedmnácti 859 a 16 %). Píšou ale slova, která rukopis nemá: z různých napsaných slov jich rukopis má 35 %, protože kotouče točené zvlášť neznají zavřené kombinace. Jedno nastavení a u 28 % slov krátké druhé dá 3 905 různých slov, 58 % jednou a délku 4,58 ± 1,65; rukopis má 4 261, 68 % a 4,48 ± 1,56. Libovolné druhé nastavení přestřelí (5 883, 78 %, rozptyl 2,45). Slovník rukopisu tedy vyjde ze slov o jednom nastavení a krátkého přívěsku u čtvrtiny slov; první nastavení je tu losované z rukopisu samého, takže o pořadí ani o obsahu to neříká nic. Pro stroj S1 z toho plyne, co zkusit: list s tolika políčky, kolik je slov ve vzorci (kolem 1 400 místo 514), a předpona u čtvrtiny slov.
+
+**Soubory:** `scripts/long_discs.py`, `data/long_discs_run.txt`, FAKTA A16
+
 ### Je šev klíč? (T3)
 Mechanismus M4: poslední znak předchozího slova je klíč a druh začátku slova nese číslici. Pro každý klíč hledáno na lichých stránkách přeznačení začátků na číslice s největší návazností číslic, měřeno na sudých. Proti řetězu švu, slovům zamíchaným v řádku, `gen_e` a zasazenému klíči (latina a italština přes čtverec 5 × 5, čistě a s pětinou slov špatně).
 

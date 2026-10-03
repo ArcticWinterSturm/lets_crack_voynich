@@ -110,3 +110,36 @@ Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
   p 0.9 polish_biblia_krolowej_zofii               facts 12 word gain 0.054 seam 0.007 kinds 3753
   p 0.0 portuguese_duarte_leal_conselheiro_ensin   facts 13 word gain 0.005 seam 0.004 kinds 3288
   p 0.5 portuguese_duarte_leal_conselheiro_ensin   facts 13 word gain 0.009 seam 0.007 kinds 3268
+  p 0.9 portuguese_duarte_leal_conselheiro_ensin   facts 13 word gain 0.037 seam 0.008 kinds 3307
+  p 0.0 quechua_bible_nt_quichua                   facts 11 word gain 0.027 seam 0.010 kinds 2445
+  p 0.5 quechua_bible_nt_quichua                   facts 13 word gain 0.019 seam 0.007 kinds 2471
+  p 0.9 quechua_bible_nt_quichua                   facts 14 word gain 0.110 seam 0.012 kinds 2460
+  p 0.0 romani_bible_nt_kalderash                  facts 12 word gain 0.002 seam 0.005 kinds 3223
+  p 0.5 romani_bible_nt_kalderash                  facts 12 word gain 0.011 seam 0.004 kinds 3299
+  p 0.9 romani_bible_nt_kalderash                  facts 14 word gain 0.041 seam 0.004 kinds 3241
+  p 0.0 romansh_chiampel_psalter_1562              facts 11 word gain 0.004 seam 0.005 kinds 3531
+  p 0.5 romansh_chiampel_psalter_1562              facts 11 word gain 0.009 seam 0.004 kinds 3575
+  p 0.9 romansh_chiampel_psalter_1562              facts 12 word gain 0.037 seam 0.006 kinds 3652
+  p 0.0 sanskrit_pancatantra                       facts 12 word gain 0.006 seam 0.004 kinds 2993
+  p 0.5 sanskrit_pancatantra                       facts 13 word gain 0.008 seam 0.001 kinds 3031
+  p 0.9 sanskrit_pancatantra                       facts 14 word gain 0.048 seam 0.006 kinds 3087
+  p 0.0 swahili_bible_nt                           facts 11 word gain 0.008 seam 0.006 kinds 2855
+  p 0.5 swahili_bible_nt                           facts 12 word gain 0.009 seam 0.006 kinds 2899
+  p 0.9 swahili_bible_nt                           facts 12 word gain 0.071 seam 0.009 kinds 2944
+  p 0.0 tagalog_bible_nt_1905                      facts 11 word gain 0.009 seam 0.013 kinds 2704
+  p 0.5 tagalog_bible_nt_1905                      facts 13 word gain 0.011 seam 0.013 kinds 2790
+  p 0.9 tagalog_bible_nt_1905                      facts 12 word gain 0.052 seam 0.017 kinds 2798
+  p 0.0 tamil_nalayira_divya_prabandham            facts 11 word gain 0.018 seam 0.008 kinds 2616
+  p 0.5 tamil_nalayira_divya_prabandham            facts 12 word gain 0.016 seam 0.009 kinds 2670
+  p 0.9 tamil_nalayira_divya_prabandham            facts 14 word gain 0.087 seam 0.008 kinds 2651
+  p 0.0 telugu_bible_nt_romanized                  facts 13 word gain 0.007 seam 0.004 kinds 2975
+  p 0.5 telugu_bible_nt_romanized                  facts 11 word gain 0.011 seam 0.005 kinds 3030
+  p 0.9 telugu_bible_nt_romanized                  facts 13 word gain 0.065 seam 0.004 kinds 3050
+  p 0.0 tibetan_kangyur_vinaya_vol1                facts  9 word gain 0.015 seam 0.008 kinds 3504
+  p 0.5 tibetan_kangyur_vinaya_vol1                facts 11 word gain 0.023 seam 0.009 kinds 3520
+  p 0.9 tibetan_kangyur_vinaya_vol1                facts  8 word gain 0.077 seam 0.009 kinds 3539
+  p 0.0 venetian_tristano_veneto                   facts 13 word gain 0.004 seam 0.005 kinds 3139
+  p 0.5 venetian_tristano_veneto                   facts 14 word gain 0.010 seam 0.007 kinds 3130
+  p 0.9 venetian_tristano_veneto                   facts 14 word gain 0.051 seam 0.007 kinds 3130
+  p 0.0 vietnamese_bible_nt_1934                   facts 11 word gain 0.028 seam 0.013 kinds 3226
+  p 0.5 vietnamese_bible_nt_1934                   facts 11 word gain 0.032 seam 0.010 kinds 3301
