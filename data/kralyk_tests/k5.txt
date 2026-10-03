@@ -90,3 +90,91 @@ K5  chain from the first word of a paragraph, the skip told by a feature of the 
       as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.46 ± 0.98, bits z +0.43 ± 1.49, highest +2.4 and +3.4
       planted, 0% of skips miscounted: best skips 5 5 (score on the searched half +5.3); held-out half: chain of 894, repeated pairs z +0.0, bits from the chain word before z +0.0; true skips 5 5 (score +5.3), 2 of 2 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
       planted, 5% of skips miscounted: best skips 10 6 (score on the searched half +17.2); held-out half: chain of 580, repeated pairs z +9.2, bits from the chain word before z -0.5; true skips 10 6 (score +17.2), 2 of 2 classes right, they cover 100% of the signal words; 85% of the found chain are signal words
+
+  hand 3: 11765 tokens, 294 paragraphs
+
+    length: classes 5, 4, 6, 3, 7, 2
+      as written: best skips 9 7 5 6 5 5 (score on the searched half +5.5); held-out half: chain of 830, repeated pairs z -1.2, bits from the chain word before z -1.6
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z -0.05 ± 1.06, bits z -0.08 ± 1.10, highest +2.5 and +3.6
+      planted, 0% of skips miscounted: best skips 9 7 10 8 6 9 (score on the searched half +18.9); held-out half: chain of 678, repeated pairs z +19.0, bits from the chain word before z +4.5; true skips 9 7 10 8 6 9 (score +18.9), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 5 9 10 10 8 9 (score on the searched half +13.4); held-out half: chain of 702, repeated pairs z +4.9, bits from the chain word before z +3.5; true skips 5 8 5 6 8 5 (score +13.2), 2 of 6 classes right, they cover 46% of the signal words; 42% of the found chain are signal words
+
+    first glyph: classes ch, o, q, a, l, rest
+      as written: best skips 9 10 10 10 8 9 (score on the searched half +6.9); held-out half: chain of 615, repeated pairs z -1.2, bits from the chain word before z -1.0
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z -0.18 ± 0.93, bits z -0.25 ± 0.88, highest +1.9 and +3.0
+      planted, 0% of skips miscounted: best skips 8 9 8 5 6 5 (score on the searched half +21.4); held-out half: chain of 798, repeated pairs z +19.7, bits from the chain word before z +0.3; true skips 8 9 8 5 6 5 (score +21.4), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 10 6 5 10 7 7 (score on the searched half +21.2); held-out half: chain of 743, repeated pairs z +19.7, bits from the chain word before z +2.0; true skips 10 6 5 10 7 7 (score +21.2), 6 of 6 classes right, they cover 100% of the signal words; 88% of the found chain are signal words
+
+    last glyph: classes y, n, r, l, m, rest
+      as written: best skips 5 6 10 7 9 10 (score on the searched half +4.5); held-out half: chain of 786, repeated pairs z -0.5, bits from the chain word before z +0.0
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.10 ± 0.88, bits z -0.30 ± 0.85, highest +2.2 and +2.2
+      planted, 0% of skips miscounted: best skips 10 6 9 10 8 5 (score on the searched half +14.2); held-out half: chain of 649, repeated pairs z +13.3, bits from the chain word before z +3.4; true skips 10 6 9 10 8 5 (score +14.2), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 6 7 8 5 8 5 (score on the searched half +22.7); held-out half: chain of 867, repeated pairs z +19.2, bits from the chain word before z +7.0; true skips 6 7 8 5 8 5 (score +22.7), 6 of 6 classes right, they cover 100% of the signal words; 89% of the found chain are signal words
+
+    ending: classes aiin, y, -, edy, ar, rest
+      as written: best skips 5 6 8 7 9 5 (score on the searched half +4.7); held-out half: chain of 898, repeated pairs z +1.0, bits from the chain word before z +1.7
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.11 ± 0.98, bits z -0.11 ± 0.98, highest +2.1 and +2.8
+      planted, 0% of skips miscounted: best skips 5 9 7 8 7 7 (score on the searched half +16.6); held-out half: chain of 778, repeated pairs z +16.9, bits from the chain word before z +1.8; true skips 5 9 7 8 7 7 (score +16.6), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 5 6 5 6 8 8 (score on the searched half +11.9); held-out half: chain of 767, repeated pairs z +12.0, bits from the chain word before z +1.2; true skips 5 6 5 6 8 8 (score +11.9), 6 of 6 classes right, they cover 100% of the signal words; 90% of the found chain are signal words
+
+    beginning: classes -, o, qo, d, y, rest
+      as written: best skips 9 10 10 9 9 10 (score on the searched half +5.1); held-out half: chain of 617, repeated pairs z -1.2, bits from the chain word before z -0.9
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.06 ± 0.96, bits z +0.03 ± 0.78, highest +3.4 and +1.6
+      planted, 0% of skips miscounted: best skips 6 5 6 5 9 9 (score on the searched half +20.5); held-out half: chain of 841, repeated pairs z +22.5, bits from the chain word before z +6.7; true skips 6 5 6 5 9 9 (score +20.5), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 6 6 8 9 6 10 (score on the searched half +15.4); held-out half: chain of 767, repeated pairs z +15.0, bits from the chain word before z +3.5; true skips 6 6 8 9 6 10 (score +15.4), 6 of 6 classes right, they cover 100% of the signal words; 88% of the found chain are signal words
+
+    number of e: classes 0, 1, 2, 3
+      as written: best skips 9 5 6 7 (score on the searched half +4.3); held-out half: chain of 734, repeated pairs z -0.2, bits from the chain word before z +0.5
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z -0.32 ± 0.93, bits z -0.23 ± 0.72, highest +2.8 and +1.1
+      planted, 0% of skips miscounted: best skips 9 10 10 8 (score on the searched half +10.2); held-out half: chain of 610, repeated pairs z +10.7, bits from the chain word before z +3.9; true skips 9 10 10 9 (score +10.2), 3 of 4 classes right, they cover 98% of the signal words; 98% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 10 6 9 6 (score on the searched half +9.9); held-out half: chain of 642, repeated pairs z +9.7, bits from the chain word before z +2.2; true skips 10 6 9 10 (score +9.8), 3 of 4 classes right, they cover 97% of the signal words; 88% of the found chain are signal words
+
+    tall glyph: classes tall, none
+      as written: best skips 10 9 (score on the searched half +2.1); held-out half: chain of 598, repeated pairs z +0.7, bits from the chain word before z +0.7
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.19 ± 0.63, bits z +0.02 ± 0.67, highest +1.4 and +1.6
+      planted, 0% of skips miscounted: best skips 7 7 (score on the searched half +5.9); held-out half: chain of 779, repeated pairs z +0.0, bits from the chain word before z -0.0; true skips 7 7 (score +5.9), 2 of 2 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 9 5 (score on the searched half +15.0); held-out half: chain of 803, repeated pairs z +14.6, bits from the chain word before z +4.8; true skips 9 5 (score +15.0), 2 of 2 classes right, they cover 100% of the signal words; 84% of the found chain are signal words
+
+  hands 1, 2, 3: 33196 tokens, 690 paragraphs
+
+    length: classes 4, 5, 3, 6, 2, 7
+      as written: best skips 6 7 5 8 5 10 (score on the searched half +4.3); held-out half: chain of 2271, repeated pairs z +0.7, bits from the chain word before z +0.3
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z -0.05 ± 0.86, bits z +0.02 ± 0.93, highest +1.6 and +2.0
+      planted, 0% of skips miscounted: best skips 9 9 6 5 6 9 (score on the searched half +23.3); held-out half: chain of 1999, repeated pairs z +17.3, bits from the chain word before z +20.4; true skips 9 9 6 5 6 9 (score +23.3), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 7 7 8 7 9 7 (score on the searched half +10.6); held-out half: chain of 2092, repeated pairs z +10.1, bits from the chain word before z +9.7; true skips 7 7 8 7 9 7 (score +10.6), 6 of 6 classes right, they cover 100% of the signal words; 87% of the found chain are signal words
+
+    first glyph: classes ch, o, q, d, k, rest
+      as written: best skips 6 7 8 8 5 7 (score on the searched half +5.0); held-out half: chain of 2216, repeated pairs z -1.1, bits from the chain word before z -1.2
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.12 ± 1.04, bits z +0.01 ± 0.92, highest +3.4 and +2.0
+      planted, 0% of skips miscounted: best skips 6 8 6 10 5 5 (score on the searched half +20.6); held-out half: chain of 2338, repeated pairs z +22.1, bits from the chain word before z +26.2; true skips 6 8 6 10 5 5 (score +20.6), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 9 7 10 8 5 10 (score on the searched half +12.6); held-out half: chain of 1796, repeated pairs z +9.9, bits from the chain word before z +12.1; true skips 9 7 10 8 5 10 (score +12.6), 6 of 6 classes right, they cover 100% of the signal words; 89% of the found chain are signal words
+
+    last glyph: classes y, n, l, r, o, rest
+      as written: best skips 10 8 8 7 7 10 (score on the searched half +4.3); held-out half: chain of 1794, repeated pairs z +0.6, bits from the chain word before z -0.5
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.26 ± 0.97, bits z -0.20 ± 1.07, highest +2.5 and +2.0
+      planted, 0% of skips miscounted: best skips 5 5 5 8 8 10 (score on the searched half +23.5); held-out half: chain of 2472, repeated pairs z +16.2, bits from the chain word before z +17.0; true skips 5 5 5 8 8 10 (score +23.5), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 9 6 5 5 9 6 (score on the searched half +12.1); held-out half: chain of 2141, repeated pairs z +15.6, bits from the chain word before z +19.4; true skips 9 6 5 5 9 6 (score +12.1), 6 of 6 classes right, they cover 100% of the signal words; 89% of the found chain are signal words
+
+    ending: classes y, aiin, -, edy, ol, rest
+      as written: best skips 9 9 10 5 8 6 (score on the searched half +4.8); held-out half: chain of 2117, repeated pairs z +0.7, bits from the chain word before z +0.1
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z -0.14 ± 0.98, bits z -0.07 ± 0.96, highest +2.2 and +2.0
+      planted, 0% of skips miscounted: best skips 10 9 5 8 9 8 (score on the searched half +14.8); held-out half: chain of 1944, repeated pairs z +17.9, bits from the chain word before z +18.1; true skips 10 9 5 8 9 8 (score +14.8), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 8 9 7 8 5 10 (score on the searched half +11.3); held-out half: chain of 1807, repeated pairs z +11.7, bits from the chain word before z +13.8; true skips 8 9 7 8 5 10 (score +11.3), 6 of 6 classes right, they cover 100% of the signal words; 91% of the found chain are signal words
+
+    beginning: classes -, o, qo, d, y, rest
+      as written: best skips 6 8 8 7 7 7 (score on the searched half +4.1); held-out half: chain of 2220, repeated pairs z +0.7, bits from the chain word before z -0.6
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.08 ± 0.97, bits z -0.07 ± 1.05, highest +2.0 and +2.8
+      planted, 0% of skips miscounted: best skips 8 8 9 7 5 7 (score on the searched half +19.0); held-out half: chain of 1977, repeated pairs z +18.7, bits from the chain word before z +15.2; true skips 8 8 9 7 5 7 (score +19.0), 6 of 6 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 6 10 9 7 8 10 (score on the searched half +15.6); held-out half: chain of 2071, repeated pairs z +14.3, bits from the chain word before z +16.8; true skips 6 10 9 7 8 10 (score +15.6), 6 of 6 classes right, they cover 100% of the signal words; 88% of the found chain are signal words
+
+    number of e: classes 0, 1, 2, 3
+      as written: best skips 9 5 6 10 (score on the searched half +4.7); held-out half: chain of 1994, repeated pairs z +1.0, bits from the chain word before z -0.1
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.08 ± 0.94, bits z +0.12 ± 1.29, highest +2.2 and +2.8
+      planted, 0% of skips miscounted: best skips 6 6 5 7 (score on the searched half +17.1); held-out half: chain of 2472, repeated pairs z +11.3, bits from the chain word before z +9.0; true skips 6 6 5 7 (score +17.1), 4 of 4 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 6 9 10 6 (score on the searched half +14.5); held-out half: chain of 2110, repeated pairs z +12.9, bits from the chain word before z +16.3; true skips 6 9 10 6 (score +14.5), 4 of 4 classes right, they cover 100% of the signal words; 86% of the found chain are signal words
+
+    tall glyph: classes tall, none
+      as written: best skips 10 9 (score on the searched half +3.0); held-out half: chain of 1670, repeated pairs z +1.9, bits from the chain word before z +1.3
+      as written, 40 assignments drawn at random on the held-out half: repeated pairs z +0.31 ± 1.09, bits z +0.29 ± 1.09, highest +2.0 and +2.1
+      planted, 0% of skips miscounted: best skips 9 8 (score on the searched half +13.3); held-out half: chain of 1831, repeated pairs z +17.0, bits from the chain word before z +17.5; true skips 9 8 (score +13.3), 2 of 2 classes right, they cover 100% of the signal words; 100% of the found chain are signal words
+      planted, 5% of skips miscounted: best skips 9 8 (score on the searched half +15.3); held-out half: chain of 1844, repeated pairs z +12.2, bits from the chain word before z +9.9; true skips 9 8 (score +15.3), 2 of 2 classes right, they cover 100% of the signal words; 91% of the found chain are signal words

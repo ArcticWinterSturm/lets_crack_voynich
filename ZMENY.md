@@ -7,12 +7,12 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 Stav k 3. 10. 2026, večer:
 
 - **Stroje s velkým listem a přívěskem** (S4 a dál): S1 s listem o všech slovech ve vzorci, s krátkým přívěskem u čtvrtiny slov, a dlouhé kotouče se zarážkami; měří se jako ostatní stroje a popis přijde na stránku mechanismů.
-- **Čtyři testy k řídké šifře** (K3 až K6 tamtéž): svislé vazby částí slova, první slovo odstavce a slova za ním, řetěz od začátku odstavce s přeskokem podle rysu slova, a které naše hotové míry by řídkou šifru od rukopisu odlišily.
 
 Hotové věci jsou hned níž.
 
 ## 3. 10. 2026
 
+- **Řídká šifra s pevným odstupem: praktická podoba v rukopisu není.** Čtyři testy ke kralykovu druhému návrhu. Řetěz od začátku odstavce, kde přeskok 5 až 10 určuje rys slova poznatelný od oka (délka, první nebo poslední znak, koncovka, začátek, počet `e`, vysoký znak): zasazený se najde ve 14 případech ze 14, v rukopisu žádný rys (−1,3 až +1,9 odchylky). Vata psaná opisem platného slova: za prvním slovem odstavce není (zasazená +5 až +26 odchylek, rukopis −0,3 až +1,8). Opis od slova na řádku výš: 0 z 54 buněk u všech rukou (zasazený 15 až 16). A rozbor síly: řetěz sám naše hotové míry nevidí, takže nuly ve vzdálenosti a návaznosti o něm nic neříkaly. Otevřené zůstává: přeskok podle celého slova, stálý přeskok, kombinace rysů. → `scripts/kralyk_tests.py`, `data/kralyk_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
 - **Dokumenty jsou prolinkované.** Kódy řádků tabulek měření (F1, D18, P43), strojů a testů (M11, S1, T5) a názvy stránek rukopisu (f49v) jsou odkazy samy od sebe, dělá to sestavení prezentace: 1 396 odkazů na kódy a 24 545 na skeny. K tomu 970 odkazů přidaných do textu (zmínka pokusu vede na jeho zápis, zmínka dokumentu na dokument) a 119 obrázků u míst, kde se mluví o něčem, co je na stránce vidět. Text dokumentů se přitom nezměnil ani o slovo. → `scripts/build_site.py`
 - **Na začátku rozboru kralykových návrhů jsou výsledky** (tabulka, co sedí a co ne), rozbor je pod nimi. → `docs/hypotezy_agenti/kralyk.md`
 - **Šifra Naibbe a kralykův návrh s opisem tabulek: změřeno, nesedí.** Základní Naibbe z autorových tabulek trefí pořadí (návaznost slov 0,006), četnosti jader (47 %) i velikost slovníku (3 203), ale nemá šev (0,005 proti 0,245) a slov psaných jednou má 41 % místo 65 %. Opisování tabulky od sousedů šev nevyrobí a slovník nezmění; jen posune podobnost sousedů k rukopisu. Rukopis rozložený Greshkovými tabulkami sled písmen nenese (B +0,012 bitu; šifra +0,588, i s polovinou slov nahrazenou +0,065) a tabulka v něm jde za posledním znakem předchozího slova, ne za jeho tabulkou. Platí pro Greshkovy tabulky; kontrola prošla. → `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`

@@ -2,7 +2,7 @@
 
 ## Výsledky
 
-Stav 3. 10. 2026 večer. Podrobný rozbor, ze kterého čísla jsou, začíná pod tímhle oddílem.
+Stav 3. 10. 2026 večer, všech šest navržených testů spočítáno. Podrobný rozbor, ze kterého čísla jsou, začíná pod tímhle oddílem; psal se před měřením, takže kde říká „neměřeno“, platí tabulky tady.
 
 **Hypotéza 1: šifra Naibbe, kde písař volí tabulku opisem od sousedních slov.** Změřeno, nesedí (pro Greshkovy tabulky).
 
@@ -22,20 +22,23 @@ Stav 3. 10. 2026 večer. Podrobný rozbor, ze kterého čísla jsou, začíná p
 - Tabulka slova v rukopisu jde za posledním znakem slova před ním (+0,016), ne za jeho tabulkou (+0,001): šev, ne opis.
 - Meze: platí pro Greshkovy tabulky a jeho řez slova; šifru téhož typu s jinými tabulkami test nevidí. Slabší opis (p = 0,25) a kralykova pravidla S2 a S3 měřená nejsou.
 
-**Hypotéza 2: řídká šifra, platné slovo a za ním 5 až 10 slov vaty.** Zatím nerozhodnuto: první test nemá sílu, další čtyři se počítají.
+**Hypotéza 2: řídká šifra, platné slovo a za ním 5 až 10 slov vaty.** Praktická podoba v rukopisu není; přeskok podle celého slova zůstává nerozhodnutý.
 
 | test | zasazená šifra | rukopis | co to říká |
 |---|---|---|---|
 | pevný odstup: hrot u častých slov | −1,5 odchylky | +2,9 | test šifru nevidí |
 | pevný odstup: jednotlivé dvojice slov | −1,3 odchylky | +0,5 | test šifru nevidí |
-| K3 svislé vazby částí slova | | | počítá se |
-| K4 první slovo odstavce a pět slov za ním | | | počítá se |
-| K5 řetěz od začátku odstavce, přeskok podle rysu slova | | | počítá se |
-| K6 které hotové míry by řídkou šifru odlišily | | | počítá se |
+| K5 řetěz od začátku odstavce, přeskok podle rysu slova | 14 ze 14 nalezeno, +9,9 až +22,1 | −1,3 až +1,9, žádný rys | takový řetěz není |
+| K4 pět slov za prvním slovem odstavce se mu podobá (vata opisem) | +5,4 až +25,7 | −0,3 až +1,8 | vata opisující platné slovo není |
+| K3 část slova opsaná od slova na řádku výš | 15 až 16 buněk z 54 (síla 0,30) | 0 z 54 | svislý opis není; slabý (0,10) test nevidí |
+| K6 které hotové míry řídkou šifru odliší | | | řetěz žádná; vatu opisem skoro všechny |
 
-- Test pevného odstupu podle kralykovy specifikace nenajde ani šifru zasazenou bez chyb: nejčastější platné slovo stojí několikrát častěji jako vata a ty výskyty žádný odstup nemají.
+- Přeskok poznatelný od oka (délka slova, první nebo poslední znak, koncovka, začátek, počet `e`, vysoký znak) v rukopisu není: test má sílu a nenašel nic.
+- Vata psaná opisem a obměnou platného slova není: tu vidí K4 i hotové míry (návaznost jader 0,14 až 0,20 proti 0,000 až 0,001 v rukopisu).
+- Nuly ve vzdálenosti slov, návaznosti a lokalitě o řídké šifře s vatou bez opisu nic neříkají: řetěz sám je pro ně neviditelný. V tom měl kralyk pravdu.
+- Zbývá: přeskok podle celého slova (test pevného odstupu na něj nemá sílu), stálý přeskok stejný pro všechna slova, kombinace rysů, řetěz, který nezačíná prvním slovem odstavce.
 
-Skripty a výpisy: `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `scripts/fixed_offset.py`, `data/fixed_offset_run.txt`, `scripts/kralyk_tests.py`.
+Skripty a výpisy: `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `scripts/fixed_offset.py`, `data/fixed_offset_run.txt`, `scripts/kralyk_tests.py`, `data/kralyk_tests_run.txt`.
 
 ## O čem je zbytek dokumentu
 

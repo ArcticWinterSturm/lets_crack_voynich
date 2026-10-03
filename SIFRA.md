@@ -182,7 +182,15 @@ Platné slovo je slovo zprávy, za ním stojí 5 až 10 slov vaty a jejich poče
 | průměr dvaceti nejvyšších dvojic | −1,3 | +0,5 |
 | z dvaceti nejvyšších dvojic na pravém odstupu | 5 | |
 
-Test zasazenou šifru nevidí, takže o rukopisu neříká nic. Nejčastější platné slovo stojí několikrát častěji jako vata a ty výskyty žádný odstup nemají; při 33 tisících slov se signál v součtu ani v jednotlivých dvojicích neukáže. Hypotéza je tedy pořád neměřená, ne vyloučená (`scripts/fixed_offset.py`). Počítají se další čtyři testy, které sčítají přes celý text (řetěz od začátku odstavce) nebo jdou jinou cestou.
+Test zasazenou šifru nevidí, takže o rukopisu neříká nic. Nejčastější platné slovo stojí několikrát častěji jako vata a ty výskyty žádný odstup nemají; při 33 tisících slov se signál v součtu ani v jednotlivých dvojicích neukáže. Tenhle test tedy nerozhodl (`scripts/fixed_offset.py`). Rozhodly další, které sčítají přes celý text (`scripts/kralyk_tests.py`):
+
+| test | zasazená šifra | rukopis |
+|---|---|---|
+| řetěz od začátku odstavce, přeskok 5 až 10 podle rysu slova poznatelného od oka | nalezen ve 14 případech ze 14, +9,9 až +22,1 odchylky | žádný ze sedmi rysů, −1,3 až +1,9 |
+| pět slov za prvním slovem odstavce se mu podobá (vata psaná opisem) | +5,4 až +25,7 | −0,3 až +1,8 |
+| část slova opsaná od slova na řádku výš | 15 až 16 buněk z 54 | 0 z 54 |
+
+Řídká šifra v podobě, kterou by písař zvládl (přeskok poznatelný podle délky slova, prvního nebo posledního znaku, koncovky, začátku, počtu `e` nebo vysokého znaku), v rukopisu není, a vata psaná opisem platného slova taky ne. Otevřený zůstává přeskok podle celého slova, stálý přeskok a kombinace rysů. Vedlejší výsledek: řetěz sám naše hotové míry (vzdálenost slov, návaznost, lokalita) nevidí, takže jejich nuly o řídké šifře nic neříkaly.
 
 ### Naibbe s volbou opisovanou od sousedů
 

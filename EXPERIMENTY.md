@@ -1635,6 +1635,34 @@ Slova rukopisu (odstavcový text rukou 2 a 3 v podobě B, 21 714 slov; ruka 1, 1
 
 **Soubory:** `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md` (oddíl „Co se spočítalo“)
 
+### Opisuje se část slova od slova na řádku výš? (K3)
+Kralykův první návrh (Naibbe, kde volbu písař opisuje od sousedů) bere polovinu okolí z řádku výš. Devět dvojic částí slova (začátek, jádro, koncovka), které F17 měří vodorovně, změřeno svisle: slovo proti slovu přímo nad ním, vlevo nad a vpravo nad, a „nad“ dvojím způsobem (stejné pořadí od levého kraje, stejná poměrná poloha v řádku; souřadnice ze skenu nejsou). Řádky se párují uvnitř odstavce, první řádky odstavců jsou vynechané. Nuly: horní řádky rozdané znovu mezi dvojice téže stránky (drží polohu v řádku a stránku) a slova horního řádku zamíchaná; buňka se počítá, když je nad 3 odchylky proti oběma. Kontrola: zasazený opis, kde se každá část slova s pravděpodobností 0,10 nebo 0,30 vezme od jednoho ze tří slov nad ním. Předpověď: rukopis žádnou buňku, kontrola tři opsané buňky v obou silách.
+
+**Výsledek:** **platí pro opis v síle 0,30 a víc, slabé pro slabší.** Rukopis: 0 z 54 buněk nad 3 odchylky u všech tří rukou; stejná část přímo nad má u začátku +0,1 / +0,4 / +0,4, u jádra +1,8 / −0,2 / −0,3 a u koncovky +0,5 / +2,1 / −0,8 odchylky (ruce 1 / 2 / 3). Zasazený opis v síle 0,30: 15 / 16 / 15 buněk, stejná část přímo nad +6,3 až +11,0. V síle 0,10: 4 / 0 / 3 buňky a −0,6 až +3,2, tedy test ho nevidí spolehlivě; ta část předpovědi nevyšla. Text s rozdanými řádky: 0 z 54. První běh měl v hlavní nule chybu (řádek mohl dostat nad sebe sám sebe) a rukopis v něm vyšel −3 až −5; opraveno. Jedna buňka je nevysvětlená: ruka 3, začátek proti začátku slova vpravo nad, −5,2. Meze: jeden přepis, poloha podle pořadí slov a ne podle skenu, bez prvních řádků odstavců.
+
+**Soubory:** `scripts/kralyk_tests.py k3`, `data/kralyk_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
+
+### Podobá se pět slov za prvním slovem odstavce tomu slovu? (K4)
+V řídké šifře s odstupem 5 až 10 je první slovo odstavce platné a pět slov za ním je vata u každého odstavce, bez znalosti přeskoku; kralyk čeká, že vata vzniká opisem a obměnou slov poblíž včetně platného. První slovo bez ozdobného `p`/`k` a bez začátku srovnáno s každým z pěti slov za ním: stejné jádro, editační vzdálenost nejvýš 1, průměrná vzdálenost. Nula: totéž první slovo proti slovům na stejných místech jiných odstavců téže stránky (tisíc rozdání). Ozvěnu jádra hlídá stejné měření od 7. a 13. slova odstavce. Kontrola: zasazená řídká šifra s vatou losovanou z četností a s vatou psanou opisem s pravděpodobností 0,25 a 0,75. Předpověď: rukopis po prvním slově nic nad to, co po 7. a 13.; opsaná vata mnoho odchylek.
+
+**Výsledek:** **platí (vata opisující platné slovo za prvním slovem odstavce není).** Rukopis po prvním slově: stejné jádro −0,3 / +1,4 / +0,3 odchylky (podíl 0,048 / 0,060 / 0,033 proti 0,049 / 0,047 / 0,032 jinde na stránce), vzdálenost nejvýš 1 +1,8 / +1,2 / +0,8; po 7. a 13. slově nejvýš +3,6. Zasazená vata opisem 0,25: +5,4 / +7,2 / +10,3; opisem 0,75: +10,1 / +12,5 / +25,7; losovaná vata −0,6 / +0,0 / −0,4. Předpověď vyšla. Meze: neříká nic o vatě, která platné slovo neopisuje, ani o případu, kdy první slovo odstavce platné není; jestli se liší slovník druhého až šestého místa od dalších míst, měřeno není.
+
+**Soubory:** `scripts/kralyk_tests.py k4`, `data/kralyk_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
+
+### Vede od začátku odstavce řetěz, kde přeskok určuje rys slova? (K5)
+Rozšíření kralykova návrhu: přeskok si písař těžko pamatuje ke každému slovu, spíš ho pozná od oka. Sedm rysů (délka v glyfech, první glyf, poslední glyf, koncovka, začátek, počet `e`, vysoký znak), každý s nejvýš šesti třídami. Na sudých odstavcích se projdou všechna přiřazení třída → přeskok 5 až 10 (až 46 656) a vezme se to, jehož řetěz od prvního slova odstavce má nejvíc opakovaných sousedních dvojic nad řetězy stejné délky s náhodnými skoky. Na lichých odstavcích se řetěz toho přiřazení změří proti 200 řetězům s týmiž skoky v náhodném pořadí: opakované dvojice a bity, které slovo řetězu říká o dalším. Kontrola: zasazená řídká šifra, kde přeskok určuje právě ten rys, s 0 a 5 % špatně odpočítaných skoků. Ruce 1, 2, 3 a všechny dohromady. Předpověď: kontrola se najde, rukopis žádný rys nad 3 odchylky.
+
+**Výsledek:** **platí (řetěz s přeskokem podle jednoho z těchto rysů v rukopisu není).** Zasazený řetěz: u všech rukou dohromady se přiřazení vrátilo celé ve 14 případech ze 14 (opakované dvojice +9,9 až +22,1 odchylky); po rukách bez chyb v 18 z 19 (+7,9 až +25,0), s 5 % chyb v 17 z 20. Rukopis: opakované dvojice −1,3 až +1,6 po rukách a −1,1 až +1,9 dohromady, bity −1,6 až +1,7; žádný rys v žádné ruce. Na rozdíl od testu pevného odstupu má tenhle sílu, protože sčítá přes celý řetěz. Meze: nevidí stálý přeskok stejný pro všechna slova, přeskok podle celého slova, kombinaci rysů, víc než šest tříd, řetěz, který nezačíná prvním slovem odstavce, a přeskoky mimo 5 až 10. První běh hledal jiným skórem a zasazený řetěz neviděl (`data/kralyk_tests/k5_first.txt`).
+
+**Soubory:** `scripts/kralyk_tests.py k5`, `data/kralyk_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
+
+### Které hotové míry by řídkou šifru poznaly? (K6)
+Zasazená řídká šifra (přeskok podle slova) puštěná mírami, které projekt má, vedle rukopisu. Dvě podoby vaty: losovaná z četností ruky a psaná opisem (s pravděpodobností 0,75 slovo napsané od posledního platného, čtvrtina doslova, jinak s jednou částí vyměněnou). Pět textů od každé podoby a ruky. Předpověď: u losované vaty odliší jen šev, u opsané navíc slovo ob jedno a vlastní opakovaná slova.
+
+**Výsledek:** **platí jako rozbor síly: řetěz sám naše míry nevidí, vatu psanou opisem vidí skoro všechny.** Součet zisku ze slov o 6 až 11 míst zpět: rukopis 0,009 / 0,020 / 0,007, losovaná vata 0,018 / 0,019 / 0,014; stejně neodliší návaznost slov a jader, slova vázaná na odstavec ani čtyři nejčastější jádra. Losovanou vatu odliší šev (0,140 / 0,259 / 0,240 proti 0,00) a jeho dosah na vysoký znak, to je ale vlastnost generátoru vaty; rozdíl v podílu slov psaných jednou dělá losování s vracením. Vata opisem: návaznost jader 0,177 / 0,136 / 0,195 proti 0,000 / 0,001 / 0,001, vlastní opakované slovo na 90 slov 2,19 / 1,77 / 2,03 proti 0,052 / 0,050 / 0,038, slovo ob jedno 10,3 / 7,4 / 12,9 proti 1,8 / 2,5 / 2,4. Nuly ve vzdálenosti, návaznosti a lokalitě tedy o řídké šifře s vatou bez opisu neříkají nic; rozhodují K4 a K5. Meze: jedna síla opisu; index koincidence po arších a paralelní místa puštěné nebyly.
+
+**Soubory:** `scripts/kralyk_tests.py k6`, `data/kralyk_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka
