@@ -2441,6 +2441,156 @@ opis    tkar pod solchckhol seeor okeed shckhedy cthes yeor chkaly dam / daiin o
 - **Délka slova, šev, okraje řádku a popisky jsou vyřešené:** jedno políčko na slovo, krátká předpona a pravidla opisu je dají u všech tří strojů, nezávisle na tom, jak se schovává pořadí.
 - **Zbývají dvě věci, které nesplní žádný z 68 strojů:** slovník s dvěma třetinami slov stojících jednou (zkratka jedním políčkem slévá vzácná slova, hláskování po slabikách dá dlouhá slova) a obliba archu bez otáčení (pevný list dá třetinu). Obojí by mohlo mít společnou příčinu, kterou list nemá: vzácná slova psaná pokaždé trochu jinak podle archu. To je další otázka, ne výsledek.
 
+### Stroje S4 až S8: velký list, přívěsek a dlouhé kotouče
+
+> !! **Dvouvrstvý slovník díru S1 nezavře.** Větší list a přívěsek nesoucí konec slova (S5a) přidají slovník (3 064 slov proti 2 108) a rozptyl délky, slov stojících jednou je ale 42 % proti 65 až 68 %. Všechna vzácná slova udrží jen úplný glosář (S8: 4 750 slov, 64 % jednou), a ten vrátí slova vázaná na místo v textu, která rukopis nemá. Obliba archu je u všech strojů jen téma vstupu a zůstává na třetině.
+
+**Z čeho vychází.** Ze dvou vrstev slovníku (`docs/FAKTA.md` A16): do vzorce přední kus + počet `e` + zadní kus padne 72 % slov a jen 1 397 různých; zbylých 28 % nese dvě třetiny slovníku a z 81 % jde rozříznout na dvě slova ve vzorci, typicky `l` nebo `ol` před běžným slovem. S1 má 514 políček a předponu jen u zkratek. Otázka RemoteFox: kolik z jeho díry dělá velikost listu, kolik přívěsek a jestli pomůžou delší kotouče.
+
+**Předpovědi, zapsané před měřením** (v docstringu `scripts/machines_appended.py`). S4: 2 800 slov, 40 % jednou. S5a: 3 200 slov, 45 %, rozptyl délky 1,55, pětina slov s přívěskem. S5b: 4 500 slov a 55 % jednou, stejně i nad zamíchaným vstupem; obliba zadního kusu se nezmění, obliba prvního znaku aspoň zdvojnásobí. S6: návaznost 0,03, stopa 0,25, čtyři jádra 22 %, 3 500 slov. S7: čtyři jádra 45 %, 1 800 slov, vazba kusů 0,25. S8: 5 500 slov, 62 % jednou, vlastní slova 0,3 na dokument a poměr vázaných slov 1,45.
+
+**Co vyšlo, krátce.** S4, S5a a S8 podle předpovědi. U S5b obliba archu z volby přívěsku nevznikla vůbec. S6 dopadl hůř, než se čekalo: návaznost 0,330 místo 0,03 a slovník nepřibyl. U S7 vyšla vazba kusů opačně (0,77).
+
+#### Společné: velký list a přívěsky
+
+**Velký list.** Tabulka S1 s otevřeným každým políčkem, kde rukopis daný tvar má aspoň jednou: 49 řádků (jádra), 156 sloupců (počet `e` se zadním kusem), 1 016 otevřených políček. Číslo 1 397 z A16 počítá slova i se začátkem, který list nemá a dodává ho opis.
+
+**Přívěsky.** Krátké kusy, které rukopis lepí před slovo, odečtené ze slov mimo vzorec rozříznutých na kus do dvou znaků a slovo ve vzorci, podle prvního znaku toho slova: před `k` `l` 355, `ol` 315, `che` 112, `she` 71; před `ch` `l` 276, `ol` 128, `r` 40; před `a` `r` 134, `ol` 85, `or` 74; před `o` `ch` 405, `l` 140, `sh` 121. Nejvýš šest na znak. Smí se použít jen přívěsek, se kterým slovo vypadne ze vzorce, jinak by se četlo jako jiné políčko (`ch` + `ol` = `chol`).
+
+**Jak se měří.** Jako S1 až S3: 50 textů, 20 000 slov, mediány, tytéž funkce. K tomu lokalita slov (`docs/FAKTA.md` P43: vlastní opakované slovo na dokument o 90 slovech a poměr slov vázaných na odstavec, slova bez začátku), podíl slov mimo vzorec, obliba archu na prvním znaku za začátkem a čitelnost zpět. **Kontrola na kruh:** tentýž stroj nad týmž textem se zamíchanými slovy vstupu. Skript `scripts/machines_appended.py`, souhrn `data/machines_appended/summary_run.txt`, tabulky a příklady `data/machines_appended/tables_run.txt`, řádky `data/machines_appended/runs.jsonl`.
+
+| | S1 | S4 | S5a | S5b | S6 | S7 | S8 | rukopis |
+|---|---|---|---|---|---|---|---|---|
+| fakta z 21 | 13 | 12 | 12 | 10 | 10 | 14 | 12 | |
+| návaznost slov | 0,000 | 0,000 | 0,000 | 0,000 | 0,330 (0 z 50 do 0,025) | 0,000 | 0,000 | 0,005 |
+| koncovka → jádro | −0,031 | −0,028 | −0,030 | −0,032 | 0,652 | −0,029 | −0,024 | 0,030 až 0,082 |
+| čtyři jádra | 41 % | 41 % | 40 % | 31 % | 36 % | 33 % | 41 % | 45 a 53 % |
+| různých slov na 20 000 | 2 108 | 2 790 | 3 064 | 4 550 | 2 096 | 1 988 | 4 750 | 3 290 (sloučeno), 4 261 (jak je v přepisu) |
+| z nich jednou | 34 % | 38 % | 42 % | 50 % | 30 % | 41 % | 64 % | 65 až 68 % |
+| doloženo v B | 47 % | 46 % | 43 % | 41 % | 40 % | 34 % | 45 % | |
+| rozptyl délky slova | 1,43 | 1,41 | 1,60 | 1,60 | 1,21 | 1,50 | 1,51 | 1,56 |
+| slova mimo vzorec | 12 % | 8 % | 22 % | 31 % | 1 % | 26 % | 15 % | 27,5 % |
+| vazba předního a zadního kusu | 0,44 | 0,48 | 0,45 | 0,29 | 0,60 | 0,77 | 0,34 | 0,35 (A), 0,32 (B) |
+| slova v proškrtnutých políčkách | 10 % | 8 % | 5 % | 8 % | 20 % | 17 % | 6 % | 2 až 4 % |
+| šev | 0,105 | 0,101 | 0,099 | 0,105 | 0,117 | 0,078 | 0,098 | 0,136 / 0,26 / 0,24 |
+| arch → zadní kus | 0,042 | 0,054 | 0,056 | 0,053 | 0,007 | 0,050 | 0,047 | 0,110 / 0,154 / 0,147 |
+| arch → první znak za začátkem | 0,026 | 0,027 | 0,026 | 0,025 | 0,001 | 0,029 | 0,057 | 0,100 / 0,076 / 0,082 |
+| vlastní opakované slovo na dokument | 0,02 | 0,04 | 0,06 | 0,07 | 0,00 | 0,05 | 0,28 | 0,07 / 0,05 / 0,01 |
+| poměr slov vázaných na odstavec | 1,27 | 1,33 | 1,36 | 1,31 | 1,04 | 1,26 | 1,38 | 1,13 / 1,15 / 1,08 |
+| vstup určen jednoznačně | 69 % | 80 % | 81 % | 80 % | 2 % | 19 % | 100 % | |
+| délka zápisu | 0,89 | 0,88 | 0,94 | 0,96 | 0,88 | 0,97 | 0,91 | |
+
+Okraje řádku a popisky vyšly u všech jako u S1 (dělá je opis). Vstupní texty samy: 3 442 různých slov, 57 % jednou, vlastní slova 0,33, poměr vázaných 1,45.
+
+**Co je vložené a co je zkouška.** Políčka, přívěsky, šev a pravidla řádku jsou odečtené z rukopisu, takže tvar a délka slova, šev, okraje, popisky, zavřená políčka, „doloženo v B“ a podíl mimo vzorec vyjdou z velké části zadarmo. Zkouška jsou slova jednou, slovník, obliba archu, lokalita, návaznost, stopa a čtyři jádra. Kontrola se zamíchaným vstupem: slovník a slova jednou vyjdou u každého stroje stejně (dělají je četnosti slov vstupu a tabulka, ne pořadí); obliba archu spadne u všech na 0,000 a lokalita na poměr 1,00, obojí je tedy téma vstupu a stroj k němu nic nepřidá; návaznost S6 zůstane 0,267, vyrábí ji řetěz.
+
+#### S4. Velký list
+
+**Z čeho vychází.** Z otázky, kolik z díry S1 dělá velikost listu. **Pomůcka.** List S1 s 1 016 otevřenými políčky; na horní polovině slova seznamu, zbytek pro zkratky. Lístečky a mřížky jako S1. **Vstup, stav, krok.** Jako S1.
+
+**Příklad** (tabulky latinského herbáře):
+
+```
+aqua    v seznamu: řádek k, sloupec ar -> kar; v opisu qokar
+věta po mřížce:  in aqua recipe et vitae die bis radicem folia in salviae albo et vino coque
+políčka:         l kar tchaly aiin cthan kshey pcheeody keain kair l chiin cthes aiin cheey ail
+opis:            pl qokar tchaly daiin cthan qokshey qopcheeody okeain okaim / l chiin cthes aiin cheey dail
+```
+
+**Co vyrobí.** Totéž co S1 s větším seznamem (77 % slov ze seznamu místo 68 %). **Co změřeno.** 2 790 různých slov (1 571 až 3 611), 38 % jednou, vstup jednoznačně u 80 % slov. Ostatní jako S1.
+
+**Verdikt: nedává jako oprava S1.** Dvojnásobný list přidá třetinu slovníku a čtyři body slov jednou; díra je jinde.
+
+#### S5. Velký list a přívěsek
+
+**Z čeho vychází.** Z druhé vrstvy slovníku: čtvrtina slov má před běžným slovem krátký kus. Dvě podoby toho, co kus nese.
+
+**Pomůcka.** List S4 a lísteček přívěsků podle prvního znaku políčka. **Vstup.** Slova. **Stav.** Mřížka archu; u S5b navíc móda archu v hlavě písaře.
+
+**Krok S5a.** Slovo mimo seznam dostane místo předpony přívěsek podle posledního písmene: nejčastější poslední písmena žádný, další první, druhý… přívěsek, který před políčko smí. Přívěsek zároveň říká, že slovo není ze seznamu.
+
+**Krok S5b.** S4, a písař před 26 % slov bez předpony přilepí přívěsek podle chuti, 2,5krát častěji jeden ze dvou, které má na archu v oblibě. Nic nenese, čtenář ho sundá.
+
+**Příklad.**
+
+```
+aqua    S5a i S5b: kar (v seznamu, bez přívěsku)
+S5a     recipe -> ol + tchaly = oltchaly, vitae -> she + cthan = shecthan, salviae -> r + chiin = rchiin
+        opis: tl kar doltchaly daiin shecthan okshey qopcheeody ykeain kaim / ol rchiin cthes aiin cheey dail
+S5b     et jednou aiin, podruhé olaiin; salviae lchiin
+        opis: pl qokar tchaly dolaiin cthan ykshey qopcheeody ykeain okair ol / olchiin cthes aiin cheey dail
+```
+
+**Co změřeno.** S5a: přívěsek u 21 % slov, 3 064 různých slov (1 604 až 4 166), 42 % jednou, rozptyl délky 1,60, mimo vzorec 22 %, zavřená políčka 5 %, vstup jednoznačně u 81 %. Obliba archu 0,056, poměr vázaných slov 1,36. S5b: 4 550 slov a 50 % jednou, nad zamíchaným vstupem 4 532 a 50 %; obliba prvního znaku 0,025 (S4 0,027), z módy písaře samotné 0,007 (rukopis 0,076 až 0,100); čtyři jádra 31 %, slovo se rozloží jedním způsobem jen u 72 %.
+
+**Verdikt: S5a dává smysl jako zlepšení S1, díru nezavírá; S5b nedává.** S5a je rukopisu blíž než S1 ve slovníku, délce slova a podílu mimo vzorec a nic neztrácí; slov jednou má 42 % a oblibu archu třetinovou. Volná vata slovník nafoukne kostkou, pokazí jádra a oblibu archu v téhle síle nevyrobí.
+
+#### S6. Dlouhé kotouče se zarážkami a řetězem
+
+**Z čeho vychází.** Z A16: kusů je víc než sedmnáct, a z řetězu s dorazem (M7 B, O2, S3). **Pomůcka.** Dva kotouče na čepu, žádný seznam: přední s 49 jádry na 154 místech, zadní se 156 počty `e` a zadními kusy na 347 místech (častý kus víckrát), zavřené kombinace jako zarážky. Kotouč s 347 místy má při čitelném písmu přes půl metru. **Vstup.** Slova. **Stav.** Pootočení obou kotoučů podle napsaného slova.
+
+**Krok.**
+1. Začátek první slabiky nastaví přední kotouč, její zbytek zadní; na zavřené kombinaci jdi k další otevřené.
+2. Čti o pootočení dál.
+3. Přední kotouč otoč o místo napsaného zadního kusu, zadní o místo napsaného jádra; na začátku řádku klid.
+4. Opis jako S1, bez mřížky.
+
+**Příklad.**
+
+```
+aqua    první slovo řádku, klid: jádro nic, sloupec aiin -> aiin; potom kotouče o 0 a 0
+věta    aiin kchol keel al kail chy y ky ey aly chy tal shcthdy shtaiin aiin
+opis    taiin qokchol okeel dal okail chy dy / dy ar pshod chl kal shcthal cheor okoin
+```
+
+**Co změřeno.** Návaznost slov 0,330 (nejníž 0,158, žádný text do 0,025) a 0,267 i nad zamíchaným vstupem; koncovka → jádro 0,652; 2 096 slov, 30 % jednou; rozptyl délky 1,21; zavřená políčka 20 %; obliba archu 0,007; zpět jde určit 2 % slov, protože víc nastavení dopadne na totéž místo a slova se stejnou první slabikou splývají.
+
+**Verdikt: nedává smysl.** Delší kotouče slovník nespraví, řetěz nad nimi nechá stopu osmkrát silnější než rukopis a text nejde přečíst.
+
+#### S7. Dlouhé kotouče, přívěsek, mřížka po arších
+
+**Z čeho vychází.** S6 bez řetězu. Dva kotouče se zarážkami bez otáčení jsou totéž co list, takže se od S5a liší jen tím, že nemá seznam slov. **Pomůcka.** Kotouče S6 v klidu, lísteček přívěsků, mřížky S1. **Stav.** Mřížka archu.
+
+**Krok.** První slabika nastaví kotouče jako u S6; poslední písmeno dá přívěsek jako u S5a (čtvrtina slov); mřížka a opis jako S1.
+
+**Příklad.**
+
+```
+aqua    jádro nic, sloupec aiin -> aiin; v opisu saiin
+věta    y chckhedy aiin oley kchol cthar chckhaiin chcthody tail raly cheo oley y kar lkchol
+opis    ty chckhedy saiin doley qokchol cthar chckhaiin chcthody tail oraly / cheo soley dy qokar olkchol
+```
+
+**Co změřeno.** 1 988 slov (818 až 4 028), 41 % jednou, čtyři jádra 33 %, vazba kusů 0,77, doloženo v B 34 %, zavřená políčka 17 %, šev 0,078, zpět 19 %.
+
+**Verdikt: nedává smysl.** Bez seznamu splývají slova se stejnou první slabikou a častá slova vstupu svážou oba kotouče dvakrát silněji než rukopis.
+
+#### S8. Velký list jako úplný glosář
+
+**Z čeho vychází.** Z horní meze: kolik ze vstupu udrží políčko s přívěskem, když má každé slovo vlastní tvar. **Pomůcka.** List S4 a glosář všech slov textu seřazených podle četnosti (na 20 000 slov kolem 3 400 hesel): první dávka na holých políčkách, další na týchž políčkách s prvním, druhým… přívěskem. Mřížky a lístečky jako S1. Glosář o tisících hesel z 15. století doložený není.
+
+**Krok.** Najdi slovo v glosáři, napiš políčko a přívěsek jeho dávky; mřížka a opis jako S1.
+
+**Příklad.**
+
+```
+aqua    16. nejčastější slovo: řádek k, sloupec ar -> kar; v opisu qokar
+        recipe (není mezi prvními 1 016) -> al + kair = alkair
+opis    paiin dalkair qokar ol setchol okair okeain opcheeody okshey cthes / qetchdy ol aiin dail cheey
+```
+
+**Co změřeno.** 4 750 slov (1 840 až 10 081), 64 % jednou, přívěsek u 14 % slov, vstup jednoznačně u 100 % (u textů se slovníkem nad kapacitu listu míň). Vlastní opakované slovo 0,28 na dokument (rukopis 0,01 až 0,07, holý vstup 0,33), poměr vázaných slov 1,38 (rukopis 1,08 až 1,15).
+
+**Verdikt: nedává smysl jako pomůcka, platí jako mez.** Slova stojící jednou jdou vyrobit jen tak, že vzácné slovo vstupu dostane vlastní tvar; pak ale zůstane vidět, o čem text je, a to rukopis neukazuje.
+
+#### Co z S4 až S8 plyne
+
+- **Díra S1 je ve zkratce, ne ve velikosti listu.** Dvojnásobný list přidá čtyři body slov jednou, přívěsek další čtyři; úplný glosář třicet.
+- **Slova jednou a lokalita jdou proti sobě.** Stroj, který vzácná slova vstupu slévá (S1, S4, S5a), má málo slov jednou; stroj, který je drží (S8), má vlastní slova dokumentu jako text. Rukopis má obojí naráz: 65 až 68 % slov jednou a skoro žádná vlastní opakovaná slova.
+- **Obliba archu není ve stroji.** U všech strojů je celá ze vstupu (nad zamíchaným vstupem 0,000) a stojí na třetině rukopisu; volba přívěsku podle módy dala v zkoušené síle 0,007 bitu.
+- **Řetěz nad dlouhými kotouči je horší než nad krátkými.**
+- Dávka neprošla nezávislou recenzí.
+
 ## Souhrnná tabulka všech strojů
 
 Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik ze čtyř měr stroj splní (návaznost slov do 0,025, čtyři jádra 40 až 58 %, aspoň 2 000 různých slov na 20 000, délka do 2,0), při shodě rozhoduje počet faktů. Stroje, které na tyhle míry měřené nejsou, jsou na konci. Fakta jsou mediány z různých sad textů (rodina šifer a M 50 až 63 textů, O 9 textů, W 4 texty, G 12 textů), takže mezi skupinami jsou srovnatelná jen zhruba. Kontrola se zamíchanými písmeny stroj není a v tabulce chybí. Pomůcka: kotouč (kruhy na čepu), pásek, tabulka (list), mřížka, hranol.

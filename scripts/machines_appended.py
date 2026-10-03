@@ -98,7 +98,6 @@ from cipher_family import onset
 from cipher_family import SHEET
 from cipher_family import VOWELS
 from cipher_family import ranking
-from cipher_family import variety
 from syllable_id import syllabify
 from multiprocessing import Pool
 from machines_labels import mutual
