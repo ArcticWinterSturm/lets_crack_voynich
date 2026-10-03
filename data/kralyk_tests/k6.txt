@@ -1,0 +1,21 @@
+
+
+K6  the measures the project has, on the manuscript and on the planted sparse cipher
+    planted: 5 texts each, mean [lowest to highest]; filler copied with probability 0.75, exactly with 0.25
+
+  hand 1
+    measure                                         manuscript                    filler drawn                   filler copied
+    gain of the word from the word before                0.002          0.000 [0.000 to 0.000]          0.030 [0.021 to 0.038]
+    gain of the core from the core before                0.000          0.000 [0.000 to 0.000]          0.177 [0.168 to 0.189]
+    seam: last glyph > first glyph (bits)                0.140       -0.001 [-0.003 to -0.000]          0.038 [0.030 to 0.041]
+    seam reaches the tall glyph (mbit)                  10.210        -0.250 [-1.002 to 0.333]          1.802 [0.943 to 3.114]
+    runs of 3 words written twice (per 1000)            30.600        11.680 [9.500 to 13.800]     104.600 [96.600 to 114.100]
+    word every other place (ratio)                       1.814          0.759 [0.638 to 0.926]        10.310 [7.903 to 12.053]
+    own repeated words per 90 words                      0.052          0.010 [0.009 to 0.017]          2.193 [2.000 to 2.402]
+    own repeated words, z in blocks                      1.988       -0.995 [-1.215 to -0.638]       57.785 [51.310 to 67.946]
+    words bound to a paragraph (ratio)                   1.149          0.985 [0.941 to 1.049]          1.375 [1.304 to 1.453]
+    types written once in 10000 words                    0.670          0.400 [0.389 to 0.417]          0.554 [0.535 to 0.568]
+    word types in 10000 words                         2369.000 1744.600 [1735.000 to 1765.000] 2480.400 [2352.000 to 2574.000]
+    four commonest cores (share of words)                0.456          0.469 [0.464 to 0.473]          0.486 [0.479 to 0.494]
+    gain from the word 1 place back                      0.024         0.001 [-0.002 to 0.003]          0.097 [0.085 to 0.106]
+    gain from the word 6 and 8 places back              -0.000          0.005 [0.002 to 0.006]          0.006 [0.004 to 0.009]

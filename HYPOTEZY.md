@@ -230,45 +230,68 @@ Z textu samotného zatím mezi „postupem bez obsahu“, „hesly ve zkratce“
 
 ## Příloha: přehled hypotéz se stavem
 
-✖ vyloučeno měřením · ▽ oslabeno · ○ otevřené · ▲ popisuje text nejlíp.
+Stav k 3. 10. 2026 večer. ▲ popisuje text nejlíp · ○ otevřené · ▽ oslabeno (test má malou sílu, nebo proti mluví jen část měření) · ✖ vyloučeno měřením, v rozsahu uvedeném ve sloupci stav. Kódy vedou do tabulek měření (`docs/FAKTA.md`) a ke strojům (`docs/hypotezy_agenti/mechanismus.md`). Testy ke dvěma kralykovým návrhům se počítají a řádky se podle nich upraví.
+
+### Co popisuje text nejlíp a co je otevřené
+
+| hypotéza | stav | co ji shazuje nebo drží |
+|---|---|---|
+| postup bez čitelného obsahu: pravidla o tvaru slova a sousedech, obliba po arších | ▲ | popisuje text nejlíp a nepotřebuje nic navíc. Jeho zápis jako návod pro písaře ale neobstál: skóre je z větší části kruh (N16), osm z devíti čtenářů ho od rukopisu rozezná a na lokalitě slov padá (P43). Nevysvětluje cenu zakázky ani to, že písaři platné slovo poznali |
+| list se seznamem slov, mřížka měněná po arších a pravidla opisu (stroj S1) | ○ nejbližší celek | splní pořadí, četnosti jader, délku slova, šev, okraje řádku a popisky; chybí slova psaná jednou (34 % proti 65 %) a obliba archu (třetina). Nulová návaznost plyne z přeházení samého a tvar slova má z tabulek odečtených z rukopisu. Na slovech vázaných na odstavec leží rukopis pod 43 z 50 textů zapsaných S1 (P43) |
+| písmeno nebo jiná malá jednotka na slovo, zbytek slova volí písař (homofony) | ○ | sedělo by na oblibu archu, nerovné četnosti a na to, že se vzácné slovo nevrací. Slepé hledání tříd na to nemá sílu (`class_seam.py`). Proti: kapacita (35 tisíc písmen je pár stran), útok s přechody evropských jazyků (+0,01 proti +0,28 u simulace), a jednotlivé části slova ani jejich dvojice pořadí nenesou |
+| rozvláčná šifra typu Naibbe s volbou opisovanou od sousedů (kralyk) | ○ počítá se | sedí návaznost slov, `k`/`t` jako homofon, žádný klíč; visí na švu (opis dává sousedovi stejný začátek, rukopis ho má podle konce slova před ním), na proudu jader a koncovek, na slovníku a délce zápisu; `docs/hypotezy_agenti/kralyk.md` |
+| řídká šifra s pevným odstupem: platné slovo a 5 až 10 slov vaty (kralyk) | ○ počítá se | nulová návaznost plyne z konstrukce a míry vzdálenosti ji nevidí. Test pevného odstupu nemá sílu: zasazenou šifru nenašel. Visí na vatě (šev, lokalita slov P43) a délce zápisu; `docs/hypotezy_agenti/kralyk.md` |
+| písmo se třemi a více tvary na písmeno, varianty celých slov | ○ | pro jeden volný druhý tvar na znak vyloučeno (návaznost u 35 z 35 jazyků nejméně 0,05 bitu, rukopis 0,001 až 0,002); dál neměřeno; lamač, který písmena slévá a štěpí, není spolehlivý |
+| mřížka, jejíž velikost se mění po arších; kolo krokované jen po arších | ○ | test periody je nevidí (28, 11 a 8 archů na ruku) |
+| pevný předpis u ruky 2 | ○ slabé | opakované řady má (29 z tisíce), ale jsou to návraty šesti nejčastějších slov na pár stránkách lázní (F18, P41) |
+| slabá zpráva v malé části slov (kolo nebo klíč u čtvrtiny slov a míň) | ○ | pod prahem všech testů; nic pro ni nemluví |
+
+### Co je oslabené
+
+| hypotéza | stav | co ji shazuje nebo drží |
+|---|---|---|
+| typologicky exotický jazyk (tónový, se spojováním hlásek, s mutacemi) | ▽ | žádný z 503 textů nemá dvě těžké vlastnosti najednou; nejlepší projde 9 z 18 |
+| většina slov jsou nuly, skutečná slova řídce | ▽ | F13; 16 způsobů označení a 1 256 čtení podle jednoho nebo dvou rysů nevybralo proud s pořadím; libovolné podmnožiny a výběr podle slova před nezkoušeny |
+| slabika na slovo s výplní | ▽ | I1; útok nemá sílu |
+| část slova = písmeno, mezery jsou výplň | ▽ | vazby částí vycházejí jako u generátoru bez obsahu |
+| text popisuje obrázek na stránce | ▽ | H5, H6: text jde za archem, ne za kresbou; pro mluví jen I13 |
+| akrostich; bit na slovo ve volných tvarech | ▽ slabě | E16, B8 |
+| číslovky psané slovy | ▽ slabě | hledání je nenajde ani ve skutečných textech |
+| slovo na stránce jako jméno rostliny | ▽ slabě | I17, I19; test vidí signál jen při většině pravých párů |
+| řada značek na f49v, f57v a f66r jako klíč nebo stupnice pomůcky | ▽ | společná zásoba tvarů ano (E22), ale značka o svém řádku neříká nic (E18), šifry nad řadou padají (M8 až M11, F1 až F3) a f57v není tabulka čtená po paprsku |
+
+### Co je vyloučené
 
 | hypotéza | stav | co ji shazuje nebo drží |
 |---|---|---|
 | přirozený jazyk psaný vlastním písmem, slovo za slovo | ✖ | F1, G1, G5 |
 | záměna písmen jedna ku jedné | ✖ | A1, A2, lamač na 463 textech |
-| záměna celých slov, kódová kniha, zkratky | ✖ pro ruce 1 a 3 | F1, F18 |
+| záměna celých slov, kódová kniha, zkratky podle pravidla | ✖ pro ruce 1 a 3 | F1, F18 |
 | slabika = slovo | ✖ | C2, I1 |
-| přeházení písmen, slov, sloupců | ✖ | A2, E7, E8, E15 |
-| `q` nebo jiný znak jako skrytá mezera | ✖ | I9, D10 |
-| výplň typu la/ma, rozvláčná záměna | ✖ | A10, oddíl L |
+| přeházení písmen, slov, sloupců; čtení svisle a šikmo | ✖ | A2, E7, E8, E15 |
+| `q` nebo vysoký znak jako skrytá mezera | ✖ | I9, D10 |
+| výplň typu la/ma, rozvláčná záměna po znacích | ✖ | A10 |
 | písmeno → slovo z jedné tabulky | ✖ | C3, H3 |
+| víc náhodných zápisů téhož slova | ✖ | F12 |
 | zápis bez samohlásek nad románským jazykem | ✖ jako celé vysvětlení | F1, N10 |
-| jazyk s příponami | ✖ | F1 |
-| severoitalské nářečí foneticky | ✖ ve tvaru slovo = slovo | F1, N3 |
-| verš | ✖ | E6 |
-| opisování s obměnou (Timm a Schinner) | ✖ v jejich podobě | F6, F8, D13 |
+| jazyk s příponami; severoitalské nářečí foneticky | ✖ ve tvaru slovo = slovo | F1, N3 |
+| verš; seznam nebo tabulka s pořadím | ✖ | E6, F11, F15 |
+| opisování s obměnou (Timm a Schinner), i uvnitř archu | ✖ | F6, F8, D13, F21 |
+| vymyšlená slova, lidský nesmysl | ✖ | C9 |
+| stránka nebo odstavec má téma (vlastní opakované slovo) | ✖ | P39, P14, P43 |
 | klíč posouvaný po slovech, běžící klíč, klíč po řádcích | ✖ | F20 |
-| vymyšlená slova, lidský nesmysl | ✖ | C9, oddíl L |
-| seznam nebo tabulka s pořadím | ✖ | F11, F15 |
-| typologicky exotický jazyk (tónový, se sandhi, s mutacemi) | ▽ | oddíl M: žádný nemá dvě těžké vlastnosti najednou |
-| většina slov jsou nuly, skutečná slova řídce | ▽ | F13; libovolné podmnožiny netestovány |
-| slabika na slovo s výplní | ▽ | I1; útok nemá sílu |
-| část slova = písmeno, mezery jsou výplň | ▽ | vazby částí vycházejí jako u generátoru bez obsahu |
-| text popisuje obrázek na stránce | ▽ | H5, H6; pro mluví jen I13 |
-| akrostich, bit ve volných tvarech | ▽ slabě | E16, B8 |
-| zápis se stavem (tabulky po arších, otočné kruhy) | ○ zúženo | sedí na popisky a módu archu; osmnáct úsporných šifer nad souvislým textem padá (nechají pořadí, stopu po stavu, nebo srovnají četnosti jader; dva kotouče s počítadlem `e` v těch mírách sedí, ale umí jen 867 slov); otevřený je zápis, kde psané slovo je celé slovo textu a stav není vidět |
-| jazyk v písmu s více tvary na písmeno | ○ zúženo | lamač nestačí; souvislý text v deseti takových písmech neprojde |
-| pevný předpis u ruky 2 | ○ | F18 |
-| rozvláčná šifra typu Naibbe s volbou opisovanou od sousedů (kralyk) | ○ neměřeno | sedí návaznost slov, `k`/`t`, žádný klíč; visí na švu, proudu jader a koncovek, slovníku a délce zápisu; `docs/hypotezy_agenti/kralyk.md` |
-| řídká šifra s pevným odstupem: platné slovo a 5 až 10 slov vaty (kralyk) | ○ neměřeno | míry vzdálenosti do 12 a 300 slov ji nevidí; visí na vatě (šev, lokalita slov) a délce zápisu; test se počítá; `docs/hypotezy_agenti/kralyk.md` |
-| hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel, rukopis ho nemá; píše slova, která v rukopisu nejsou |
-| popisky jako čísla, známé názvy nebo jména věcí | ✖ | I18, I20, P15, P16 |
+| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy v řádku; poslední znak slova nepřepíná abecedy |
+| kolo krokované po slově nebo po řádku | ✖ když řídí aspoň polovinu slov | žádná perioda 2 až 40 (`docs/pozorovani/periody_kol.md`) |
+| otočná mřížka pevné velikosti | ✖ pro čtverce 3 × 3 až 6 × 6 | test periody ji najde v 95 až 100 % případů, v rukopisu nic (G1 až G4) |
+| šev jako klíč | ✖ | test T3 |
+| šifra v pořadí řeči nad třemi částmi slova; stav měněný po každém slově | ✖ pro 21 zkoušených šifer | první nechá návaznost 0,07 až 0,94 bitu, druhý nechá stopu nebo srovná jádra; kotouče se sedmnácti kusy umí nejvýš 867 slov (M7) |
+| hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel; píše slova, která v rukopisu nejsou |
 | slovo jako index do stromového slovníku v pořadí řeči | ✖ | `tree_index.py`; stavba slova sedí |
-| opisování s obměnou uvnitř archu | ✖ | F21 |
-| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy; poslední znak slova nepřepíná abecedy |
+| slovo jako číslo položky nebo políčko tabulky v řadě | ✖ | F19, I18; jádro a koncovka jsou svázané (G10) |
+| popisky jako čísla, známé názvy nebo jména věcí | ✖ | I18, I20, P15, P16 |
 | nuly poznatelné podle jednoho nebo dvou rysů slova, symbol v jádru, koncovce nebo políčku jádro × koncovka | ✖ v rozsahu 1 256 čtení | `null_readings.py`; zasazené čtení hledání najde |
-| písmeno na slovo s tabulkou homofonů | ○ | slepé hledání tříd na to nemá sílu (`class_seam.py`); proti kapacita |
-| postup bez čitelného obsahu se stavem po arších | ▲ | popisuje text nejlíp; skóre generátoru je z větší části kruh (N16); návod pro písaře padá na lokalitě slov (P43) |
+| písmo s jedním volným druhým tvarem na znak nad řečí v pořadí | ✖ | míra, která tvary nejdřív sloučí, vidí návaznost u 35 z 35 jazyků |
+| podvrh pro Rudolfa II. | ✖ | pergamen z let 1404–1438 (z literatury) |
 
 ## Pravidla práce s hypotézami
 

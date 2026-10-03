@@ -44,3 +44,30 @@ Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
   p 0.9 hausa_bible_nt                             facts 12 word gain 0.045 seam 0.010 kinds 2652
   p 0.0 hawaiian_baibala_nt_1868                   facts 11 word gain 0.005 seam 0.003 kinds 2010
   p 0.5 hawaiian_baibala_nt_1868                   facts 12 word gain 0.010 seam 0.002 kinds 2029
+  p 0.9 hawaiian_baibala_nt_1868                   facts 11 word gain 0.060 seam 0.004 kinds 2022
+  p 0.0 hungarian_becsi_kodex                      facts 12 word gain 0.004 seam 0.001 kinds 3356
+  p 0.5 hungarian_becsi_kodex                      facts 13 word gain 0.004 seam 0.003 kinds 3338
+  p 0.9 hungarian_becsi_kodex                      facts 14 word gain 0.032 seam 0.004 kinds 3456
+  p 0.0 italian_boccaccio_comento_inferno          facts 11 word gain 0.002 seam 0.003 kinds 3217
+  p 0.5 italian_boccaccio_comento_inferno          facts 14 word gain 0.006 seam 0.004 kinds 3215
+  p 0.9 italian_boccaccio_comento_inferno          facts 12 word gain 0.032 seam 0.008 kinds 3307
+  p 0.5 judeocastilian_biblia_hebrea_romanceada_   facts 13 word gain 0.006 seam 0.002 kinds 3272
+  p 0.0 judeocastilian_biblia_hebrea_romanceada_   facts 12 word gain 0.003 seam 0.003 kinds 3223
+  p 0.9 judeocastilian_biblia_hebrea_romanceada_   facts 15 word gain 0.033 seam 0.004 kinds 3285
+  p 0.5 kannada_bible_nt_romanized                 facts 14 word gain 0.018 seam 0.006 kinds 2979
+  p 0.0 kannada_bible_nt_romanized                 facts 13 word gain 0.014 seam 0.007 kinds 2900
+  p 0.9 kannada_bible_nt_romanized                 facts 13 word gain 0.058 seam 0.012 kinds 3029
+  p 0.0 korean_bible_nt_romanized                  facts 12 word gain 0.010 seam 0.016 kinds 2877
+  p 0.5 korean_bible_nt_romanized                  facts 12 word gain 0.013 seam 0.013 kinds 2943
+  p 0.9 korean_bible_nt_romanized                  facts 15 word gain 0.063 seam 0.014 kinds 2928
+  p 0.5 latin_herbarium_egerton747                 facts 11 word gain 0.004 seam 0.003 kinds 3382
+  p 0.0 latin_herbarium_egerton747                 facts 12 word gain 0.007 seam 0.004 kinds 3365
+  p 0.9 latin_herbarium_egerton747                 facts 13 word gain 0.026 seam 0.004 kinds 3475
+  p 0.0 leonese_fuero_juzgo_fueros                 facts 12 word gain 0.014 seam 0.005 kinds 3068
+  p 0.5 leonese_fuero_juzgo_fueros                 facts 13 word gain 0.018 seam 0.005 kinds 3148
+  p 0.9 leonese_fuero_juzgo_fueros                 facts 15 word gain 0.056 seam 0.007 kinds 3120
+  p 0.0 lithuanian_bible_nt_modern                 facts 12 word gain 0.002 seam 0.003 kinds 3491
+  p 0.5 lithuanian_bible_nt_modern                 facts 12 word gain 0.005 seam 0.003 kinds 3458
+  p 0.9 lithuanian_bible_nt_modern                 facts 13 word gain 0.029 seam 0.002 kinds 3544
+  p 0.0 lombard_gagnola_storia_di_milano_1497      facts 12 word gain 0.004 seam 0.005 kinds 3262
+  p 0.5 lombard_gagnola_storia_di_milano_1497      facts 14 word gain 0.005 seam 0.004 kinds 3346

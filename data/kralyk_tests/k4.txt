@@ -1,0 +1,58 @@
+
+
+K4  the 5 words after the first word of a paragraph against that word (without ornament and beginning)
+    own = with the words after it, other = with the words at the same places of the other paragraphs of the page; z over first words dealt anew inside the page
+
+  hand 1
+    as written
+      from word 1: 173 paragraphs on 72 pages; same core own 0.048, other 0.049, z -0.3; distance at most 1 own 0.089, other 0.071, z +1.8; mean distance own 3.368, other 3.428, z -1.5
+      from word 7: 190 paragraphs on 78 pages; same core own 0.074, other 0.068, z +0.6; distance at most 1 own 0.098, other 0.093, z +0.5; mean distance own 3.210, other 3.244, z -0.6
+      from word 13: 194 paragraphs on 80 pages; same core own 0.064, other 0.071, z -0.4; distance at most 1 own 0.121, other 0.076, z +3.6; mean distance own 3.139, other 3.242, z -2.4
+    planted, filler drawn
+      from word 1: 195 paragraphs on 80 pages; same core own 0.067, other 0.071, z -0.6; distance at most 1 own 0.059, other 0.072, z -1.4; mean distance own 3.435, other 3.361, z +1.7
+      from word 7: 195 paragraphs on 80 pages; same core own 0.081, other 0.079, z +0.1; distance at most 1 own 0.088, other 0.086, z +0.4; mean distance own 3.209, other 3.292, z -2.1
+      from word 13: 194 paragraphs on 80 pages; same core own 0.102, other 0.084, z +1.4; distance at most 1 own 0.095, other 0.089, z +0.5; mean distance own 3.155, other 3.235, z -2.0
+    planted, filler copied with probability 0.25
+      from word 1: 195 paragraphs on 80 pages; same core own 0.145, other 0.071, z +5.4; distance at most 1 own 0.142, other 0.067, z +5.3; mean distance own 3.089, other 3.487, z -6.0
+      from word 7: 195 paragraphs on 80 pages; same core own 0.107, other 0.090, z +1.8; distance at most 1 own 0.106, other 0.083, z +2.5; mean distance own 3.261, other 3.369, z -2.9
+      from word 13: 194 paragraphs on 80 pages; same core own 0.132, other 0.096, z +3.1; distance at most 1 own 0.123, other 0.090, z +2.8; mean distance own 3.152, other 3.346, z -4.6
+    planted, filler copied with probability 0.75
+      from word 1: 195 paragraphs on 80 pages; same core own 0.400, other 0.094, z +10.1; distance at most 1 own 0.357, other 0.081, z +9.5; mean distance own 2.267, other 3.476, z -10.0
+      from word 7: 195 paragraphs on 80 pages; same core own 0.262, other 0.104, z +6.7; distance at most 1 own 0.227, other 0.079, z +6.9; mean distance own 2.838, other 3.422, z -6.6
+      from word 13: 194 paragraphs on 80 pages; same core own 0.276, other 0.120, z +6.2; distance at most 1 own 0.263, other 0.105, z +6.5; mean distance own 2.702, other 3.394, z -6.9
+
+  hand 2
+    as written
+      from word 1: 156 paragraphs on 38 pages; same core own 0.060, other 0.047, z +1.4; distance at most 1 own 0.071, other 0.057, z +1.2; mean distance own 3.615, other 3.699, z -1.6
+      from word 7: 153 paragraphs on 40 pages; same core own 0.102, other 0.094, z +0.4; distance at most 1 own 0.081, other 0.087, z -0.8; mean distance own 3.519, other 3.529, z -0.3
+      from word 13: 148 paragraphs on 40 pages; same core own 0.159, other 0.130, z +2.2; distance at most 1 own 0.122, other 0.105, z +1.0; mean distance own 3.087, other 3.160, z -1.0
+    planted, filler drawn
+      from word 1: 162 paragraphs on 40 pages; same core own 0.085, other 0.084, z +0.0; distance at most 1 own 0.041, other 0.063, z -2.4; mean distance own 3.602, other 3.527, z +1.6
+      from word 7: 153 paragraphs on 40 pages; same core own 0.081, other 0.097, z -1.6; distance at most 1 own 0.065, other 0.079, z -1.2; mean distance own 3.497, other 3.417, z +1.7
+      from word 13: 148 paragraphs on 40 pages; same core own 0.111, other 0.104, z +0.4; distance at most 1 own 0.089, other 0.078, z +1.0; mean distance own 3.420, other 3.450, z -0.6
+    planted, filler copied with probability 0.25
+      from word 1: 162 paragraphs on 40 pages; same core own 0.199, other 0.099, z +7.2; distance at most 1 own 0.157, other 0.065, z +7.1; mean distance own 3.186, other 3.520, z -5.9
+      from word 7: 153 paragraphs on 40 pages; same core own 0.148, other 0.118, z +2.5; distance at most 1 own 0.124, other 0.084, z +3.0; mean distance own 3.308, other 3.470, z -2.9
+      from word 13: 148 paragraphs on 40 pages; same core own 0.177, other 0.118, z +4.3; distance at most 1 own 0.122, other 0.078, z +3.5; mean distance own 3.408, other 3.551, z -2.5
+    planted, filler copied with probability 0.75
+      from word 1: 162 paragraphs on 40 pages; same core own 0.441, other 0.113, z +12.5; distance at most 1 own 0.357, other 0.086, z +12.3; mean distance own 2.164, other 3.449, z -11.8
+      from word 7: 153 paragraphs on 40 pages; same core own 0.200, other 0.109, z +5.0; distance at most 1 own 0.163, other 0.085, z +5.3; mean distance own 3.097, other 3.482, z -5.1
+      from word 13: 148 paragraphs on 40 pages; same core own 0.280, other 0.108, z +8.3; distance at most 1 own 0.226, other 0.074, z +7.4; mean distance own 2.911, other 3.572, z -8.5
+
+  hand 3
+    as written
+      from word 1: 288 paragraphs on 29 pages; same core own 0.033, other 0.032, z +0.3; distance at most 1 own 0.045, other 0.041, z +0.8; mean distance own 3.935, other 4.002, z -2.3
+      from word 7: 291 paragraphs on 29 pages; same core own 0.065, other 0.072, z -1.0; distance at most 1 own 0.060, other 0.063, z -0.4; mean distance own 3.667, other 3.719, z -1.5
+      from word 13: 275 paragraphs on 29 pages; same core own 0.122, other 0.106, z +2.0; distance at most 1 own 0.100, other 0.089, z +1.5; mean distance own 3.391, other 3.487, z -2.8
+    planted, filler drawn
+      from word 1: 292 paragraphs on 29 pages; same core own 0.050, other 0.052, z -0.4; distance at most 1 own 0.053, other 0.047, z +1.0; mean distance own 3.803, other 3.773, z +1.0
+      from word 7: 292 paragraphs on 29 pages; same core own 0.075, other 0.072, z +0.6; distance at most 1 own 0.060, other 0.056, z +0.7; mean distance own 3.714, other 3.731, z -0.6
+      from word 13: 275 paragraphs on 29 pages; same core own 0.071, other 0.073, z -0.3; distance at most 1 own 0.062, other 0.058, z +0.6; mean distance own 3.743, other 3.753, z -0.3
+    planted, filler copied with probability 0.25
+      from word 1: 292 paragraphs on 29 pages; same core own 0.132, other 0.057, z +10.3; distance at most 1 own 0.120, other 0.047, z +10.9; mean distance own 3.459, other 3.771, z -9.1
+      from word 7: 292 paragraphs on 29 pages; same core own 0.108, other 0.071, z +5.2; distance at most 1 own 0.096, other 0.056, z +6.3; mean distance own 3.504, other 3.689, z -5.5
+      from word 13: 275 paragraphs on 29 pages; same core own 0.098, other 0.069, z +3.8; distance at most 1 own 0.082, other 0.055, z +3.9; mean distance own 3.619, other 3.789, z -5.1
+    planted, filler copied with probability 0.75
+      from word 1: 292 paragraphs on 29 pages; same core own 0.375, other 0.063, z +25.7; distance at most 1 own 0.339, other 0.051, z +27.3; mean distance own 2.395, other 3.784, z -26.1
+      from word 7: 292 paragraphs on 29 pages; same core own 0.262, other 0.079, z +16.4; distance at most 1 own 0.215, other 0.059, z +17.0; mean distance own 3.042, other 3.746, z -15.2
+      from word 13: 275 paragraphs on 29 pages; same core own 0.234, other 0.071, z +15.5; distance at most 1 own 0.190, other 0.047, z +16.3; mean distance own 3.177, other 3.868, z -14.7

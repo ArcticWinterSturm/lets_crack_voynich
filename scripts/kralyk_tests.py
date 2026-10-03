@@ -44,7 +44,8 @@ k5  Is there a chain from the first word of a paragraph with the skip told by a 
     glyph or not; at most CLASSES classes (the commonest values and the rest). On the even paragraphs every
     assignment class > skip 5 to 10 is tried and the one whose chain has most repeated neighbouring pairs
     above chance is kept; on the odd paragraphs its chain is measured against chains of the same skips drawn
-    at random (repeated pairs, and held-out bits a chain word gives about the next one).
+    at random (repeated pairs, and held-out bits a chain word gives about the next one). That this null holds
+    is checked by DRAWN assignments drawn at random.
     Control: the planted sparse cipher where the skip follows that very feature, with 0 and 5 % of the skips
     miscounted; the chain must be found on the held-out half and the assignment returned.
     Prediction: the control is found for the features with several classes at both error rates (it adds up
@@ -131,6 +132,7 @@ K4_DEALS = 1000
 
 CLASSES = 6
 K5_NULLS = 200
+DRAWN = 40
 MISCOUNTED = (0.0, 0.05)
 K5_CORPORA = ("1", "2", "3", "123")
 FEATURES = ("length", "first glyph", "last glyph", "ending", "beginning", "number of e", "tall glyph")
@@ -398,6 +400,7 @@ def k5_corpus(hands: str) -> list[str]:
         lines.append(f"\n    {feature}: classes {', '.join(labels)}")
         rng = numpy.random.default_rng(len(feature))
         lines.append("      as written: " + chain_found(text, None, by_type, len(labels), None, rng))
+        lines.append("      as written, " + null_holds(text, by_type, len(labels), rng))
         for share in MISCOUNTED:
             plan = random.Random(f"k5 {hands} {feature} {share}")
             truth = tuple(plan.randrange(SPAN) for _ in labels)
@@ -447,6 +450,16 @@ def chain_found(text: Text, signal: numpy.ndarray | None, by_type: numpy.ndarray
     right = [a == b for a, b in zip(best, truth)]
     weight = numpy.bincount(held.cls[held.signal], minlength=count)
     return told + f"; true skips {' '.join(str(LEAST_SKIP + s) for s in truth)} (score {order(searched, walk(searched, jumps(searched, truth))):+.1f}), {sum(right)} of {count} classes right, they cover {weight[numpy.array(right)].sum() / weight.sum():.0%} of the signal words; {held.signal[chain].mean():.0%} of the found chain are signal words"
+
+
+def null_holds(text: Text, by_type: numpy.ndarray, count: int, rng: numpy.random.Generator) -> str:
+    """
+    The held-out measure for assignments drawn at random: it must give z around 0 with a spread around 1.
+    """
+    cls = numpy.where(text.word >= 0, by_type[text.word], count - 1)
+    _, held = halves(text, cls, None)
+    z = numpy.array([held_out(held, tuple(rng.integers(0, SPAN, count).tolist()), rng)[:2] for _ in range(DRAWN)])
+    return f"{DRAWN} assignments drawn at random on the held-out half: repeated pairs z {z[:, 0].mean():+.2f} ± {z[:, 0].std():.2f}, bits z {z[:, 1].mean():+.2f} ± {z[:, 1].std():.2f}, highest {z[:, 0].max():+.1f} and {z[:, 1].max():+.1f}"
 
 
 def halves(text: Text, cls: numpy.ndarray, signal: numpy.ndarray | None) -> tuple[Half, Half]:
