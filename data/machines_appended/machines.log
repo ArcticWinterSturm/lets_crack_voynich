@@ -44,3 +44,24 @@
   S5a   text   breton_sarmoniou_quere                     kinds 3350 once 44%
   S5b   text   breton_sarmoniou_quere                     kinds 4786 once 52%
   S6    text   breton_sarmoniou_quere                     kinds 2165 once 31%
+  S7    text   breton_sarmoniou_quere                     kinds 2582 once 44%
+  plain text   breton_sarmoniou_quere                     kinds 3450 once 56%
+  S8    text   breton_sarmoniou_quere                     kinds 4865 once 64%
+  S1    text   castilian_castigos_documentos_sancho_iv    kinds 2147 once 35%
+  S4    text   castilian_castigos_documentos_sancho_iv    kinds 2738 once 39%
+  S5a   text   castilian_castigos_documentos_sancho_iv    kinds 2945 once 42%
+  S5b   text   castilian_castigos_documentos_sancho_iv    kinds 4517 once 51%
+  S6    text   castilian_castigos_documentos_sancho_iv    kinds 2104 once 29%
+  S7    text   castilian_castigos_documentos_sancho_iv    kinds 1672 once 39%
+  plain text   castilian_castigos_documentos_sancho_iv    kinds 3022 once 55%
+  S8    text   castilian_castigos_documentos_sancho_iv    kinds 4326 once 63%
+  S1    text   catalan_curial_e_guelfa                    kinds 2113 once 36%
+  S4    text   catalan_curial_e_guelfa                    kinds 2722 once 39%
+  S5a   text   catalan_curial_e_guelfa                    kinds 3056 once 41%
+  S5b   text   catalan_curial_e_guelfa                    kinds 4539 once 51%
+  S6    text   catalan_curial_e_guelfa                    kinds 2080 once 29%
+  S7    text   catalan_curial_e_guelfa                    kinds 1974 once 41%
+  plain text   catalan_curial_e_guelfa                    kinds 3356 once 56%
+  S8    text   catalan_curial_e_guelfa                    kinds 4680 once 63%
+  S1    text   estonian_bible_nt                          kinds 2123 once 33%
+  S4    text   estonian_bible_nt                          kinds 2912 once 37%

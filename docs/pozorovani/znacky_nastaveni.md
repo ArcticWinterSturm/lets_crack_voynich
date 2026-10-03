@@ -6,6 +6,8 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 
 > !! **Kandidát.** Nové místo s řadou značek v pevném pořadí přepis neobsahuje. Stejné hledání, které samo najde sloupec na f49v a prstenec na f57v (oba 0 z 1000 zamíchání), nenajde nic dalšího, co by zamíchaný text nenašel taky. Jediná věc, která zamíchání přežije a je nová, není místo, ale vlastnost celého textu: první znak řádku se pod sebou střídá s převažujícím směrem (po `q` přijde o řádek níž `ch` 37krát, obráceně 12krát; nesouměrnost 130 proti 77 ± 10 při náhodném otočení, 0 z 1000). Chová se tedy trochu jako značka, která krokuje, ale pevný cyklus netvoří.
 
+![Sloupec jednotlivých znaků u řádků na f49v, výřezy po jednom znaku](../../images/cisla/f49v_sloupec_26.jpg)
+
 ## Verdikt
 
 1. **Dvě známá místa hledání potvrdí, třetí nepřidá.** Mezi všemi lokusy z jednoho znaku a všemi běhy jednotlivých znaků v textu má opakovanou řadu jen f49v (šestice dvakrát celá, p 0,001) a f57v (osmnáct znaků za sebou se vrací, p 0,001). Sloupec na f66r, značky na f76r, f75v a f69r žádnou řadu neopakují.
@@ -13,7 +15,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 3. **První znak řádku se řídí řádkem nad sebou a má směr.** To první projekt zná (E12), směr je nový. Je to nejbližší věc ke „značce u řádku, která se posouvá“, ale poměry jsou 2 až 3 ku 1, ne pevná řada.
 4. **Vzácné znaky nestojí v pravidelném kroku.** Na okrajích řádků jich je víc, než dá náhoda, ale jsou to známé koncové tvary a ozdobné první znaky stránek, pokaždé jiný kód.
 5. **Osamělé znaky v textu nemají pravidelné místo ani krok.** Nejlepší stránka (f79r) se při stejném hledání na zamíchaném textu najde v 77 případech z 1000.
-6. **Hlavička stránky ani archu není.** První znak, první slovo ani první řádek nejsou na stránkách jednoho archu stejné častěji, než když se stránky téhož oddílu a téže ruky zamíchají.
+6. **Hlavička stránky ani [archu](../../EXPERIMENTY.md#je-jednotkou-arch-pergamenu) není.** První znak, první slovo ani první řádek nejsou na stránkách jednoho archu stejné častěji, než když se stránky téhož oddílu a téže ruky zamíchají.
 
 ## Co se hledalo a jak
 
@@ -74,18 +76,18 @@ Všech 87 řádků `#` a 65 vložek `<!...>`, které skript vybral, je ve výstu
 | původní písař | f57v | „key-like sequences“, čtyři prstence; slovo vně prstence snad „začni tady“ |
 | původní písař | f66r | „key-like sequence“; jednotlivé znaky vlevo od textu, ne přesně jeden na řádek, a vlevo od nich občas slovo |
 | původní písař | f76r | „key-like sequence“ `sdqsolkrs` na okraji |
-| původní písař | f75v | poslední znak prvních pěti řádků zarovnaný pod sebe, čte se `slors` |
+| původní písař | f75v | [poslední znak prvních pěti řádků zarovnaný pod sebe](../../images/znacky/f75v_znaky_za_radky.jpg), čte se `slors` |
 | původní písař | f58r | u každého odstavce hvězda se šesti, sedmi a osmi cípy; „v posledním odstavci tuším řadu jako klíč“, většina řádků prý má první znak navíc |
 | původní písař | f1r, f8r, f9r | poslední slova odstavců zarovnaná vpravo („podpisy?“) |
 | původní písař | f67r2 | vnější kruh a 12 kousků textu červeným inkoustem; čára, která snad značí začátek textu |
 | původní písař | f68v3, f69r, f71r | značka začátku kruhového textu |
 | původní písař | f65v, f34r | text ve dvou sloupcích vedle rostliny, vpravo o řádek posunutý |
-| pozdější ruka | f1r | na pravém okraji řada jako klíč, nejspíš latinská abeceda `a` až `r` bez `j`, připsaná po textu; dole podpis |
+| pozdější ruka | f1r | [na pravém okraji řada jako klíč](../../images/znacky/f1r_pravy_okraj.jpg), nejspíš latinská abeceda `a` až `r` bez `j`, připsaná po textu; dole podpis |
 | pozdější ruka | f8v až f103r | značky složek 1 až 20; čísla listů |
 | pozdější ruka | f70v1, f70v2, f71v a další díly zodiaku | jména měsíců latinkou (`Mars`, `Abril`, `May`) |
 | pozdější ruka | f17r, f66r, f66v, f86v3, f116v | cizí písmo: řádek nahoře, slova u ležící postavy, čtyři řádky na poslední stránce |
 | pozdější ruka | f67r1, f67r2, f68r1 až f68r3, f70r1, f70r2 | malé písmeno `a`, `b`, `c` v rohu každého dílu skládaného listu; podle `docs/pozorovani/okraje_skenu.md` tužkou moderní rukou |
-| nejasné | f49v | číslice 1 až 5 vlevo od sloupce, od druhého řádku |
+| nejasné | f49v | [číslice 1 až 5](../../images/cisla/f49v_cislice.jpg) vlevo od sloupce, od druhého řádku |
 | nejasné | f1r | tlustý znak podobný podtržené 29 za prvním řádkem (`@254;`) a tlusté cizí znaky na začátku druhého a třetího odstavce (`@252;`, `@253;`) |
 | nejasné | f57v | znak Saturnu v pravém dolním rohu (`@255;`) |
 | nejasné | f66r | znak jako ležatá dvojka v pravém dolním rohu |
@@ -95,15 +97,15 @@ Z poznámek, které mluví o klíči, hledání nepotvrdilo jedinou navíc. Pode
 ## Místa, na která se podívat na skenu
 
 1. **f1r, začátky druhého a třetího odstavce a konec prvního řádku.** Tři tlusté cizí znaky (`@252;`, `@253;`, `@254;`). Jsou to jediné značky u začátku odstavce, které přepis výslovně označuje jako jiné písmo. Otázka: stejný inkoust jako text, nebo jako červené znaky na okraji?
-2. **f49v, číslice 1 až 5.** Stáří číslic zůstává nerozhodnuté. K tomu posledních devět řádků textu: začínají `q ch o q ch o q ch y`, tedy trojice třikrát pod sebou vedle konce sloupce. Stojí první znaky těch řádků odděleně od slova?
-3. **f70r1, začátek vnějšího prstence.** Spočítat kroužky (přepis jich má 9, ve výřezu jich vidím 11 až 12 a před nimi tečky) a porovnat s počtem dílů kresby.
+2. **f49v, [číslice 1 až 5](../../images/cisla/f49v_cislice.jpg).** Stáří číslic zůstává nerozhodnuté. K tomu posledních devět řádků textu: začínají `q ch o q ch o q ch y`, tedy trojice třikrát pod sebou vedle konce sloupce. Stojí první znaky těch řádků odděleně od slova?
+3. **f70r1, začátek vnějšího prstence.** [Spočítat kroužky](../../images/znacky/f70r_rada_krouzku.jpg) (přepis jich má 9, ve výřezu jich vidím 11 až 12 a před nimi tečky) a porovnat s počtem dílů kresby.
 4. **f58r, poslední odstavec.** Přepisovatel tuší klíč a první znak navíc u většiny řádků. Stojí první znak řádku zvlášť, jako na f49v?
 5. **f79r, řádky 20 a 28; f113r, řádek 35.** Osamělé `y` (na f113r `y sh s`) před řádkem. Je to značka na okraji, nebo jen široká mezera?
 6. **f102v2, řádek 19.** Šest jednotlivých znaků `o l o r o l` uprostřed řádku. Jsou mezery skutečné?
 7. **Rozety, prstenec `fRos.62`.** Po přerušení kresbou `s y o d`, pak slovo a `x k r`. Znak `x` jinde samostatně stojí jen na f57v a f66r.
 8. **f10r, řádky 11 a 12.** Dva řádky pod sebou začínají stejným vzácným znakem `@135;`.
 9. **f57v a f66r, pravý dolní roh.** Znak Saturnu a ležatá dvojka: táž ruka a inkoust jako text?
-10. **f75v, prvních pět řádků.** Šest zarovnaných znaků za konci řádků (`s l l o r s`); podle `docs/pozorovani/okraje_skenu.md` je poslední tmavším inkoustem.
+10. **f75v, prvních pět řádků.** [Šest zarovnaných znaků](../../images/znacky/f75v_znaky_za_radky.jpg) za konci řádků (`s l l o r s`); podle `docs/pozorovani/okraje_skenu.md` je poslední tmavším inkoustem.
 
 ## Čím si nejsem jistý
 

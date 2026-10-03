@@ -17,7 +17,7 @@ Co by to vysvětlovalo: na úrovni slov se text chová jako slova, protože to n
 
 ## Co z ní plyne a dá se změřit
 
-Čtyři předpovědi. U každé je vedle rukopisu kontrola: text rukopisu, ve kterém jsem předpony rozdala znovu přesně podle kralykova pravidla (první výskyt hesla na řádku dostane `qo-`, druhý `o-`, třetí nic). Tak je vidět, co by míra ukázala, kdyby pravidlo platilo. Měřeno zvlášť pro tři hlavní písaře (asi 10 až 12 tisíc slov každý).
+Čtyři předpovědi. U každé je vedle rukopisu kontrola: text rukopisu, ve kterém jsem předpony rozdala znovu přesně podle kralykova pravidla (první výskyt hesla na řádku dostane `qo-`, druhý `o-`, třetí nic). Tak je vidět, co by míra ukázala, kdyby pravidlo platilo. Měřeno zvlášť pro [tři hlavní písaře](../../PISARI.md) (asi 10 až 12 tisíc slov každý).
 
 ### 1. Stejný tvar by se na řádku neměl opakovat
 
@@ -57,11 +57,11 @@ Zkusila jsem hádat předponu slova (`qo-`, `o-`, nic) na polovině stránek pod
 
 U rukou 2 a 3 rozhoduje **poslední znak slova těsně před** (po `-y` přijde `qo-`, po `-n` přijde `o-`). Co bylo na řádku dřív, nepřidá nic. U ruky 1, která tuhle vazbu skoro nemá, historie řádku pomůže o tři body, a to směrem k opakování (kdo psal `qo-`, píše ho dál), ne k vyhýbání.
 
-Tohle je asi nejdůležitější bod: předpona není patro slovníku. Je to tvar, který slovo dostane podle svého souseda, jako když se v češtině píše „v“ nebo „ve“ podle dalšího slova.
+Tohle je asi nejdůležitější bod: předpona není patro slovníku. Je to tvar, který slovo dostane [podle svého souseda](../../VLASTNOSTI.md#sev-mezi-slovy), jako když se v češtině píše „v“ nebo „ve“ podle dalšího slova.
 
 ### 4. Index zachová pořadí toho, co indexuje
 
-Když je každé slovo index hesla ve slovníku a hesla jdou za sebou jako řeč, zůstane v řadě indexů to, co je v každém jazyce: znalost předchozího slova pomáhá uhodnout další. Ve všech 503 srovnávacích textech je ten zisk aspoň 0,02 bitu, typicky 0,25.
+Když je každé slovo index hesla ve slovníku a hesla jdou za sebou jako řeč, zůstane v řadě indexů to, co je v každém jazyce: [znalost předchozího slova pomáhá uhodnout další](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova). Ve všech 503 srovnávacích textech je ten zisk aspoň 0,02 bitu, typicky 0,25.
 
 | zisk z předchozího slova (bity) | ruka 1 | ruka 2 | ruka 3 |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Když je každé slovo index hesla ve slovníku a hesla jdou za sebou jako řeč
 
 Ani po odstranění redundantních částí cesty na sebe hesla nenavazují.
 
-Poznámka ke kontrole: rozdání předpon „podle pravidla“ je jen jedna z možných podob pravidla a změní 15 až 28 % slov, takže u ruky 1 v první tabulce nevychází pod náhodou. Recenze proto přidala přímější srovnání: stejný tvar ve vzdálenosti dvou slov uvnitř řádku proti přes zlom řádku. Uvnitř řádku je opakování víc, ne míň (ruka 1: 11,3 proti 6,4 na tisíc dvojic, ruka 2: 14,7 proti 8,2, ruka 3: 9,1 proti 1,7). I mírnější podoba pravidla („další volná cesta = jiná koncovka téhož jádra“) nesedí: stejná koncovka u stejného jádra je uvnitř řádku častější než přes zlom.
+Poznámka ke kontrole: rozdání předpon „podle pravidla“ je jen jedna z možných podob pravidla a změní 15 až 28 % slov, takže u ruky 1 v první tabulce nevychází pod náhodou. [Recenze](../../EXPERIMENTY.md#pata-recenze-hesla-ve-zkratce-strom-zodiak-nazvy) proto přidala přímější srovnání: stejný tvar ve vzdálenosti dvou slov uvnitř řádku proti přes zlom řádku. Uvnitř řádku je opakování víc, ne míň (ruka 1: 11,3 proti 6,4 na tisíc dvojic, ruka 2: 14,7 proti 8,2, ruka 3: 9,1 proti 1,7). I mírnější podoba pravidla („další volná cesta = jiná koncovka téhož jádra“) nesedí: stejná koncovka u stejného jádra je uvnitř řádku častější než přes zlom.
 
 ## Co z hypotézy padá a co zůstává
 
@@ -80,15 +80,15 @@ Poznámka ke kontrole: rozdání předpon „podle pravidla“ je jen jedna z mo
 
 **Zůstává stavba.** Že slovo je cesta přes tři přihrádky, je přesný popis toho, jak slova vypadají: 7 začátků, pár desítek jader, 16 koncovek, a tabulka je skoro plná. Podobnost se zápisem po slabikách z toho opravdu plyne. Jen první patro (předpona) a volba `k`/`t` nenesou nic ze slovníku, takže „index“ má ve skutečnosti dvě patra: jádro a koncovku.
 
-**Zůstává možnost, že se indexuje něco, co nemá pořadí řeči.** Když písař zapisuje jen hesla a běžná slova vynechává, návaznost zmizí sama (zkoušeli jsme to se zkratkou místo indexu: `EXPERIMENTY.md`, „Hesla ve zkratce bez míchání“). Pozdější recenze ale ukázala, že u zkratky návaznost nemizí, jen ji míra na celých slovech přestane vidět; na samotných jádrech vidět je a rukopis ji tam nemá (0,003 bitu). Index do slovníku nad hesly v pořadí, jak jdou, by na tom dopadl stejně.
+**Zůstává možnost, že se indexuje něco, co nemá pořadí řeči.** Když písař zapisuje jen hesla a běžná slova vynechává, návaznost zmizí sama (zkoušeli jsme to se zkratkou místo indexu: `EXPERIMENTY.md`, [„Hesla ve zkratce bez míchání“](../../EXPERIMENTY.md#hesla-ve-zkratce-bez-michani-staci-vynechavat-bezna-slova)). Pozdější recenze ale ukázala, že u zkratky návaznost nemizí, jen ji míra na celých slovech přestane vidět; na samotných jádrech vidět je a rukopis ji tam nemá (0,003 bitu). Index do slovníku nad hesly v pořadí, jak jdou, by na tom dopadl stejně.
 
-**Popisky strom nepodpírají.** Vypadalo to, že popisky u jedné kresby jsou obměny jednoho jádra (`okaly okary okar okan okolo` u pěti postav v jedné kádi), tedy sourozenci v jedné větvi. Spočítáno přes všechny kresby to neplatí: popisky jedné skupiny sdílejí jádro stejně často jako náhodně vybrané popisky oddílu (7,0 % proti 7,1 % v lázních). Jen sousedé v prstenci zodiaku mají stejné jádro dvakrát častěji než náhodou (`scripts/todo_labels.py`).
+**Popisky strom nepodpírají.** Vypadalo to, že [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) u jedné kresby jsou obměny jednoho jádra (`okaly okary okar okan okolo` u pěti postav v jedné kádi), tedy sourozenci v jedné větvi. [Spočítáno přes všechny kresby](../../EXPERIMENTY.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7) to neplatí: popisky jedné skupiny sdílejí jádro stejně často jako náhodně vybrané popisky oddílu (7,0 % proti 7,1 % v lázních). Jen sousedé v prstenci zodiaku mají stejné jádro dvakrát častěji než náhodou (`scripts/todo_labels.py`).
 
-**A jedna věc do stromu nezapadá.** Na jednom archu pergamenu jsou oblíbené určité koncovky napříč všemi jádry (na jednom archu všechno na `-edy`, na jiném na `-ol`). Kdyby koncovka byla poslední patro indexu, znamenalo by to, že na daném archu se ze všech větví slovníku berou položky se stejným pořadovým číslem. To dává smysl jen tehdy, když koncovka není položka, ale něco jako druhá souřadnice (tabulka místo stromu, řádek × sloupec) a arch má svůj oblíbený sloupec.
+**A jedna věc do stromu nezapadá.** Na [jednom archu pergamenu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) jsou oblíbené určité koncovky napříč všemi jádry (na jednom archu všechno na `-edy`, na jiném na `-ol`). Kdyby koncovka byla poslední patro indexu, znamenalo by to, že na daném archu se ze všech větví slovníku berou položky se stejným pořadovým číslem. To dává smysl jen tehdy, když koncovka není položka, ale něco jako druhá souřadnice (tabulka místo stromu, řádek × sloupec) a arch má svůj oblíbený sloupec.
 
 ## Kde to je v projektu
 
 - Podobnou myšlenku („kód ze souřadnic“, „kódová kniha s tabulkami po arších“) rozebírá `HYPOTEZY.md`, oddíl „Mnoho tabulek, které se střídají po arších“.
-- Proč zápis v pořadí řeči nejde: `VLASTNOSTI.md`, oddíl „Pořadí slov“, a `docs/pozorovani/poradi_slov.md`.
+- Proč zápis v pořadí řeči nejde: `VLASTNOSTI.md`, oddíl [„Pořadí slov“](../../VLASTNOSTI.md#poradi-slov), a `docs/pozorovani/poradi_slov.md`.
 - Jak se začátek slova řídí sousedem: `docs/pozorovani/hranice_slov.md`.
 - Čísla jsou ve `docs/FAKTA.md`, oddíl L.

@@ -28,6 +28,8 @@ Kde se kreslí pomůcka (bod 6), stránka neříká, jaká písmena vstupu znač
 
 Položek je 20 (`data/f57v_polozky.tsv`): 12 v prvním prstenci, 8 ve třetím, 15 z přepisu a 5 doplněných podle skenu.
 
+![Rozvinuté prstence f57v s položkami značek a slov, pod nimi přepis](../../images/cisla/f57v_pasy.jpg)
+
 | prstenec | značky | místa v řadě | slovo | předpona / jádro / koncovka |
 |---|---|---|---|---|
 | 1 | `v` | 5 | `saly` | s / al / y |
@@ -102,6 +104,8 @@ Položek je 20 (`data/f57v_polozky.tsv`): 12 v prvním prstenci, 8 ve třetím, 
 - Při rozteči prvního opakování (5,77°) by obvod pojal 62 značek, tedy 3,67 opakování. Písař od druhého opakování zhustil (5,27°, 5,03°, 4,87°), aby se vešla čtyři. Kdyby šlo jen o vyplnění obvodu, stačilo psát dál a skončit, kde místo dojde.
 - Čtyři opakování nejsou čtyři nastavení kotouče: jsou skoro stejná (liší se jen `f`/`p` na 9. místě a `I`/`c` na 16.), a stejná stupnice čtyřikrát nic nenastavuje. Kotouč se sedmnácti polohami má sedmnáct nastavení, ne čtyři. Sedí to spíš na „jedna řada ke každé postavě“ (oddíly, ruce, osoby) než na mechaniku.
 
+![Řada sedmnácti značek na f57v ve čtyřech opakováních pod sebou](../../images/cisla/f57v_rada_ctyrikrat.jpg)
+
 ## 3. Prázdné pásy
 
 Rozvinul jsem každý pás do pruhu (0,2° na sloupec) a odečetl rozmazané pozadí. Kontrola je holý pergamen vně kruhu (poloměr 1200 až 1275, úhly 115° až 250°). Soustředná stopa: v každém úseku 10° nejtmavší řádek mediánů, z úseků medián; stejně měřené narýsované kružnice dají −6 až −50 stupňů šedi (vnější jsou bledé).
@@ -144,6 +148,8 @@ Kusy: `o v l r m aiin d ‹170› c f s y l k x l r ‹171› ar o r a t l s d y
 
 Čtvrtý prstenec je zásoba týchž značek v pořadí, které z řady nevychází a samo se neopakuje. Druhý kotouč to není.
 
+![Čtvrtý prstenec f57v, jednotlivé značky a slova](../../images/cisla/f57v_ctvrty_prstenec.jpg)
+
 ## 5. Postavy, střed a nápisy
 
 **Co dělají postavy** (pohledem na sken, polohy dlaní z `docs/pozorovani/f57v_kotouc.md`; úhel po směru hodin od horního okraje):
@@ -157,7 +163,9 @@ Kusy: `o v l r m aiin d ‹170› c f s y l k x l r ‹171› ar o r a t l s d y
 
 Střed je laločnatý obrys s kroužkem a tečkou. Žádná postava nemá v ruce ukazovátko ani nesahá na druhý prstenec.
 
-**Osm nápisů** (čtyři po obvodu u postav, čtyři paprsky v mezerách):
+![Střed f57v: čtyři postavy, laločnatý obrys uprostřed a nápisy mezi postavami](../../images/cisla/f57v_stred.jpg)
+
+**Osm [nápisů](../popisky/f57v.md)** (čtyři po obvodu u postav, čtyři paprsky v mezerách):
 
 | nápis | znaků | předpona / jádro / koncovka | vzor opakování znaků |
 |---|---|---|---|
@@ -186,7 +194,7 @@ Kontrola: popisky a paprsky jiných stránek s kruhy (oddíly C, A, Z; slova o p
 
 ## 6. Pokus o použití
 
-Tři pomůcky postavené doslova z toho, co stránka nabízí (kotouč se sedmnácti značkami, druhý prstenec proti čtvrtému, tabulka položek) a varianta se značkami jako čísly poloh dvou kotoučů jsou popsané a změřené jako F1 až F3 v `docs/hypotezy_agenti/mechanismus.md`, skupina (b). Všechny tři nedávají smysl: F1 přečte z textu rukopisu 55 % znaků a sedm jeho značek v textu skoro nestojí, F2 nejde přečíst zpět (17 značek dá 6 až 11 výstupů), F3 zapíše 5,8 % dvojic písmen latinského textu.
+Tři pomůcky postavené doslova z toho, co stránka nabízí (kotouč se sedmnácti značkami, druhý prstenec proti čtvrtému, tabulka položek) a varianta se značkami jako čísly poloh dvou kotoučů jsou popsané a změřené jako [F1 až F3](../hypotezy_agenti/mechanismus.md#f1-az-f3-tri-pomucky-postavene-doslova-podle-f57v) v `docs/hypotezy_agenti/mechanismus.md`, skupina (b). Všechny tři nedávají smysl: F1 přečte z textu rukopisu 55 % znaků a sedm jeho značek v textu skoro nestojí, F2 nejde přečíst zpět (17 značek dá 6 až 11 výstupů), F3 zapíše 5,8 % dvojic písmen latinského textu.
 
 ## 7. Řetěz: postava podává slovo další postavě
 

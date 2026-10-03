@@ -7,11 +7,11 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 ## Verdikt
 
 1. **Zvláštní sada znaků pro číslice v běžném textu není.** Vzácné znaky jsou většinou jednorázové odchylky pera rozházené po celé knize. V receptech a lázních, kde by dávky a počty měly být nejhustší, je jich nejméně.
-2. **Tři místa se chovají jako řada, klíč nebo značení, ne jako text:** kruh na f57v, sloupec na okraji f49v a sloupec na f66r. Jsou to nejlepší kandidáti na „něco jako čísla“. Žádný z nich ale nepočítá způsobem, který bych uměl dokázat.
+2. **[Tři místa se chovají jako řada, klíč nebo značení](rada_znacek.md#tri-mista), ne jako text:** kruh na f57v, sloupec na okraji f49v a sloupec na f66r. Jsou to nejlepší kandidáti na „něco jako čísla“. Žádný z nich ale nepočítá způsobem, který bych uměl dokázat.
 3. **Jediné skutečné číslice v původním textu jsou na f49v: `1 2 3 4 5` obyčejnými arabskými číslicemi** vedle sloupce znaků, u jeho druhého až šestého znaku. Nejsou voynichovským písmem; inkoust se na skenu od sloupce neliší. Jestli je psal písař, nebo pozdější čtenář, ze skenu nepoznám.
-4. **Číslovky psané slovy nejdou tímhle způsobem ani najít, ani vyloučit.** Ve skutečných receptářích tvoří číslovky 2–12 jen 0,3–2 % slov a moje slepé hledání je najde ve 2 z 35 skutečných textů. Že ve Voynichu nic nenašlo, tedy neříká skoro nic.
-5. **Počet čárek `i` a počet `e` nejsou čísla 1–3.** Tři čárky jsou všude kolem 2 %; v římských číslicích je `iii` skoro stejně časté jako `ii`. `daiin` nestojí na místě dávky.
-6. **Cyklus sedmi (dny v týdnu) nikde není.** Jediná řada, která se v celém rukopisu opakuje ve stálém pořadí, je sedmnáctka na f57v.
+4. **[Číslovky psané slovy](#3-cislovky-jako-slova) nejdou tímhle způsobem ani najít, ani vyloučit.** Ve skutečných receptářích tvoří číslovky 2–12 jen 0,3–2 % slov a moje slepé hledání je najde ve 2 z 35 skutečných textů. Že ve Voynichu nic nenašlo, tedy neříká skoro nic.
+5. **[Počet čárek](#4-pocitani-tahy) `i` a počet `e` nejsou čísla 1–3.** Tři čárky jsou všude kolem 2 %; v římských číslicích je `iii` skoro stejně časté jako `ii`. `daiin` nestojí na místě dávky.
+6. **[Cyklus sedmi](#cyklus-sedmi) (dny v týdnu) nikde není.** Jediná řada, která se v celém rukopisu opakuje ve stálém pořadí, je sedmnáctka na f57v.
 
 Čím to tedy není: není to kniha, kde by vedle textu stály číslice jiným písmem, jak je tomu v latinských receptářích (`ʒ ii`, `ana lib. iii`). Jestli v ní čísla jsou, jsou zapsaná stejnými znaky jako všechno ostatní.
 
@@ -93,9 +93,9 @@ Shoda při posunu o 17 míst: 49 z 51 pozic. Dvě odchylky: v prvních dvou opak
 
 Co na skenu vidím: znaky stojí jednotlivě s velkými mezerami, mezi běžnými písmeny (`o l d r k m f t y`) jsou tvary, které jinde nejsou: stříška (`v`), stříška s nožkou (`x`), klikatá čára, malý háček s tečkou, velký zdobený znak se smyčkami.
 
-Je to číslování? **Pro:** je to jediné místo v rukopisu, kde stojí pevná řada různých znaků ve stálém pořadí a opakuje se. Přesně tak vypadá stupnice nebo pořadí (1–17 čtyřikrát, po jednom úseku na každou ze čtyř postav uprostřed). Zvláštní znaky navíc odpovídají tomu, co RemoteFox čekal. Moje slepé hledání skupin (oddíl 3) tuhle řadu najde samo jako nejsilnější skupinu v textech kruhů (skóre 0,94 proti 0,36 při zamíchání), takže hledání ve Voynichu fungovat umí.
+Je to číslování? **Pro:** je to jediné místo v rukopisu, kde stojí pevná řada různých znaků ve stálém pořadí a opakuje se. Přesně tak vypadá stupnice nebo pořadí (1–17 čtyřikrát, po jednom úseku na každou ze čtyř postav uprostřed). Zvláštní znaky navíc odpovídají tomu, co RemoteFox čekal. Moje [slepé hledání skupin (oddíl 3)](#slepe-hledani-a-jeho-sila) tuhle řadu najde samo jako nejsilnější skupinu v textech kruhů (skóre 0,94 proti 0,36 při zamíchání), takže hledání ve Voynichu fungovat umí.
 **Proti:** sedmnáct není počet, který by v kalendáři nebo astronomii něco znamenal, a 68 také ne. V přepisu se v řadě `r` vyskytuje dvakrát a `v` dvakrát; pořadové číslování by znak neopakovalo. (Oprava podle skenu: obě `r` nejsou stejná, na 4. místě je „otazník“ a na 12. místě „dvojka“, takže se opakuje jen stříška `v`, a to jako součást složeného znaku na 10. místě.) Znaky se neskládají (žádné „deset a jedna“), takže to není římský ani poziční zápis. Devět ze sedmnácti jsou běžná písmena textu. Čtvrtý prstenec téže stránky má stejné znaky v jiném, neopakovaném pořadí (`o v l r m … d @170; c f s y l k x l r @171;`), což se k pořadovým číslům nehodí.
-**Čtení:** spíš abeceda nebo klíč (výčet znaků) než čísla. Písmena jako pořadové značky (a, b, c… místo 1, 2, 3) ale byla v 15. století běžná, takže „řada značek pro úseky kruhu“ vyloučená není. Rozhodnout to nejde: řada nestojí vedle ničeho, co by šlo spočítat.
+**Čtení:** spíš abeceda nebo klíč (výčet znaků) než čísla. Písmena jako pořadové značky (a, b, c… místo 1, 2, 3) ale byla v 15. století běžná, takže „[řada značek pro úseky kruhu](rada_znacek.md)“ vyloučená není. Rozhodnout to nejde: řada nestojí vedle ničeho, co by šlo spočítat.
 
 ### f49v: sloupec znaků u řádků, vedle něj číslice 1–5
 
@@ -115,7 +115,7 @@ Vlevo od sloupce jsou u řádků 2–6 číslice `1 2 3 4 5`, tedy přesně u p�
 
 ![f49v, číslice 1 až 5 vedle druhého až šestého znaku sloupce](../../images/cisla/f49v_cislice.jpg)
 
-Co na skenu vidím: číslice jsou stejně hnědé a stejně syté jako znaky sloupce vedle nich (měření v oddílu „Sloupec na f49v a kruh na f57v“, bod 2; dřívější údaj „bledší a narezlejší“ neplatí). Liší se jen podobou. Tvary jsou obyčejné západní arabské číslice pozdního středověku („4“ se zavřeným okem, „5“ jako háček). Voynichovské písmo to není.
+Co na skenu vidím: číslice jsou stejně hnědé a stejně syté jako znaky sloupce vedle nich (měření v [oddílu „Sloupec na f49v a kruh na f57v“, bod 2](#2-cislice-1-az-5); dřívější údaj „bledší a narezlejší“ neplatí). Liší se jen podobou. Tvary jsou obyčejné západní arabské číslice pozdního středověku („4“ se zavřeným okem, „5“ jako háček). Voynichovské písmo to není.
 
 Je to číslování? **Pro:** někdo k druhému až šestému znaku sloupce připsal 1–5, tedy je četl jako řadu a první znak do ní nepočítal. Sloupec opravdu obsahuje opakovanou řadu ve stálém pořadí. Jsou v něm znaky, kterými řádek běžně nezačíná (`e` je v 99 % uprostřed slova), takže to nejsou jen odsazená první písmena řádků.
 **Proti:** sloupec řádky nečísluje popořadě: po šestici přijde jeden nebo dva jiné znaky a šestice začne znovu, a hranice šestic nesedí na hranice odstavců (ty jsou za 13. a 17. řádkem). Mezery mezi šesticemi jsou jednou dva znaky, jednou jeden, takže to není ani čistý cyklus (šest ani sedm). Číslice 1–5 jsou arabské, ne voynichovské; inkoust se od sloupce na skenu neliší, takže nevím, jestli je připsal písař, nebo čtenář, který si opakování všiml.
@@ -142,6 +142,8 @@ Je to číslování? **Pro:** vypadá to jako tabulka: slovo, znak, řádek text
 - **f76r:** devět znaků na okraji prvního odstavce: `s d q s o l k r s`, po 2, 2, 3, 3, 3, 4, 3 a 5 řádcích. `s` je tam třikrát, takže to nejsou pořadová čísla. Rozestupy jsou nepravidelné. Vypadá to jako značky úseků dlouhého odstavce.
 - **f75v:** podle poznámky v přepisu to jsou poslední znaky prvních pěti řádků zarovnané pod sebe (`s l l o r s`), tedy konce řádků, ne samostatný sloupec.
 - **f69r:** šest znaků kolem hvězdy uprostřed diagramu (`y d o l s` a `ed`), po jednom u každého paprsku. Každý jiný, žádné opakování. Může to být značení šesti dílů, ale je to jediný výskyt.
+
+![f69r, střed diagramu: šest samostatných znaků kolem hvězdy](../../images/znacky/f69r_stred_znaky.jpg)
 
 ### Cyklus sedmi
 
@@ -178,7 +180,7 @@ Co z toho plyne:
 
 ### Slepé hledání a jeho síla
 
-Ve Voynichu nemůžu hledat „slovo po jednotce“, protože předchozí slovo další nenapovídá (F1). Zbývá hledat **malou skupinu slov, která se v textu drží pohromadě**: pro 150 nejčastějších slov spočítám výskyty v kusech po 60 slovech a hledám osmici, jejíž počty spolu nejvíc stoupají a klesají.
+Ve Voynichu nemůžu hledat „slovo po jednotce“, protože [předchozí slovo další nenapovídá](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1). Zbývá hledat **malou skupinu slov, která se v textu drží pohromadě**: pro 150 nejčastějších slov spočítám výskyty v kusech po 60 slovech a hledám osmici, jejíž počty spolu nejvíc stoupají a klesají.
 
 Kontrola na skutečných textech, kde je každé slovo nahrazené kódem (35 textů, které mají mezi 150 nejčastějšími slovy aspoň tři číslovky):
 
@@ -203,7 +205,7 @@ Druhá kontrola, zasazený signál: do voynichovských receptů jsem na místa, 
 | herbář A (ruka 1) | 8 020 | `daiin cthor otaiin chodaiin qotol qotor choiin ytor` | 0,197 | 0,178 ± 0,011 | 0,204 ± 0,011 |
 | kruhy a paprsky | 2 721 | `k m t @170; @171; @172; f @169;v` | 0,936 | 0,364 ± 0,027 | |
 
-- **Recepty:** nejlepší osmice jsou slova na `-edy`/`-eey` s předponou `qok-`/`ok-`. Proti zamíchání celé sekce je to silné, ale když slova zamíchám jen uvnitř stránek, zbude 2,4 sd. Skupina tedy drží pohromadě hlavně proto, že některé stránky mají těch slov víc. To je známý posun slovníku po stránkách, ne číslovky: osm tvarů jednoho vzoru, které tvoří 5 % slov sekce, je na číslovky moc (skutečné receptáře 0,5–2 %) a nejsou krátké.
+- **Recepty:** nejlepší osmice jsou slova na `-edy`/`-eey` s předponou `qok-`/`ok-`. Proti zamíchání celé sekce je to silné, ale když slova zamíchám jen uvnitř stránek, zbude 2,4 sd. Skupina tedy drží pohromadě hlavně proto, že některé stránky mají těch slov víc. To je známý [posun slovníku po stránkách](../../EXPERIMENTY.md#slovnik-stranek-pomaly-drift-nebo-obsah), ne číslovky: osm tvarů jednoho vzoru, které tvoří 5 % slov sekce, je na číslovky moc (skutečné receptáře 0,5–2 %) a nejsou krátké.
 - **Lázně a herbář A:** nejlepší osmice se od zamíchání uvnitř stránek neliší (1,9 sd a méně než 0).
 - **Kruhy:** hledání samo najde řadu z f57v. To je jediné místo, kde skupina vyčnívá jasně.
 
@@ -228,9 +230,9 @@ Proti číslům mluví tři věci:
 
 - **Trojka skoro není.** Tři čárky mají 2 % slov na `-a(i)n` ve všech částech, tři `e` 1–4 %. Ve skutečných textech jsou římské číslice psané čárkami v poměru `ii` 3266 : `iii` 2705 : `iiii` 1880, tedy trojka má 83 % dvojky. Ve Voynichu má 2–9 %.
 - **Je jich moc.** Slova na `-a(i)n` tvoří 12–18 % všech slov; samotné `daiin` 4,8 % herbáře A. Číslovky 2–12 dohromady mají ve skutečných herbářích 0,3 %.
-- **V receptech není rozložení „číselnější“ než jinde.** Liší se podle ruky (ruka 1: 15 : 84 : 2 v herbáři i ve farmacii), což projekt už ví (B4).
+- **V receptech není rozložení „číselnější“ než jinde.** Liší se [podle ruky](../../PISARI.md) (ruka 1: 15 : 84 : 2 v herbáři i ve farmacii), což projekt už ví (B4).
 
-Jedna věc ale s „je to jen zvyk písaře“ úplně nesedí: **táž ruka 2 píše v lázních jednu čárku v 53 %, v herbáři v 19 %.** Platí to i pro jeden kmen: `dain`/`daiin` 40/81 v lázních proti 6/55 v herbáři. Počet čárek tedy závisí i na oddílu nebo na tom, co se píše. Neříká to, že jde o čísla (v lázních se od herbáře liší skoro všechno), ale B4 by stálo za to přeměřit po oddílech.
+Jedna věc ale s „[je to jen zvyk písaře](../../EXPERIMENTY.md#je-pocet-carek-i-ain-aiin-zvyk-pisare)“ úplně nesedí: **táž ruka 2 píše v lázních jednu čárku v 53 %, v herbáři v 19 %.** Platí to i pro jeden kmen: `dain`/`daiin` 40/81 v lázních proti 6/55 v herbáři. Počet čárek tedy závisí i na oddílu nebo na tom, co se píše. Neříká to, že jde o čísla (v lázních se od herbáře liší skoro všechno), ale B4 by stálo za to přeměřit po oddílech.
 
 ### Kde stojí `daiin`
 
@@ -242,7 +244,7 @@ Dávka by v receptu stála na stálém místě (typicky ke konci položky nebo p
 | lázně (87 odstavců) | 1,30 % | 2,6 % (+3,0 sd) | 1,2 % (−0,1 sd) | 0,0 % (−1,1 sd) |
 | herbář A (179 odstavců) | 4,83 % | 4,0 % (−1,2 sd) | 7,2 % (+3,5 sd) | 11,7 % (+4,3 sd) |
 
-- **V receptech `daiin` na konci odstavce nestojí** častěji než kdekoli jinde. Stojí na začátku řádku, což je známé písmeno navíc před prvním slovem řádku (E3: `d` + `aiin`).
+- **V receptech `daiin` na konci odstavce nestojí** častěji než kdekoli jinde. Stojí na začátku řádku, což je známé [písmeno navíc před prvním slovem řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) (E3: `d` + `aiin`).
 - **Odstavec bez jediného slova na `-aiin`:** v receptech 5 z 292 (při zamíchání 1,8 ± 1,3). „Každý recept má svou dávku“ z toho neplyne ani jedním směrem; při 18 % slov je `-aiin` skoro v každém odstavci i náhodou.
 - **Slovo před `daiin`/`aiin`:** v receptech nejčastěji `or` (20×, náhodou 2,6), `r`, `ar`, `s`. To jsou známé kousky rozdělených slov (`or ain`, F14), ne jednotky míry.
 - **Herbář A:** odstavec končí slovem `daiin` v 11,7 % (21 ze 179), dvakrát častěji než náhodné místo. Zčásti je to konec řádku (7,2 %; F15 ví, že `dain` ke konci řádku přibývá). Je to jediné místo, kde `daiin` stojí tam, kde by mohla stát závěrečná dávka, ale stejně dobře tam může stát běžné koncové slovo věty.
@@ -388,7 +390,7 @@ Celá řada `o r y e` tedy jinde jako jednotlivé znaky nestojí. Kusy: `r y` s 
 
 - **Čtyři soustředné prstence a střed.** Zvenku: první prstenec je souvislý text (lokus `f57v.2`), u jeho začátku vlevo nahoře stojí vně kruhu jedno slovo (`dairal`). Druhý prstenec je řada jednotlivých znaků (68 znaků). Třetí prstenec je zase text. Čtvrtý prstenec jsou jednotlivé znaky a mezi nimi několik slov. Prstence jsou odděleny tenkými kružnicemi. Všechny čtyři začínají zhruba na témže místě, vlevo nahoře (asi 300° od svislice ve směru hodin); u třetího a čtvrtého je tam krátká příčná čárka nebo mezera.
 - **Uvnitř čtyři postavy** do pasu, hlavami ke středu stran: nahoře (12°), vpravo (93°), dole (182°), vlevo (270°). Horní je vidět shora nebo zezadu, s rozježenými vlasy a rozpaženýma rukama. Pravá má tvář z profilu a drží v ruce kulatý předmět. Dolní je z profilu s dlouhými vlasy a zvednutou rukou. Levá má tvář obrácenou vzhůru, dlouhé vlasy a ruku nataženou dolů. Postavy jsou kreslené stejným inkoustem jako písmo a nejsou vybarvené, jen vlasy mají nažloutlý tón.
-- **Ve středu** obrys o osmi lalocích (jako květ nebo oblak) a v něm kroužek s tečkou. Mezi středem a postavami je osm krátkých nápisů psaných paprskovitě (v přepisu čtyři `@L0` a čtyři `@Ro`).
+- **Ve středu** obrys o osmi lalocích (jako květ nebo oblak) a v něm kroužek s tečkou. Mezi středem a postavami je osm [krátkých nápisů psaných paprskovitě](../popisky/f57v.md) (v přepisu čtyři `@L0` a čtyři `@Ro`).
 - **Přes stránku prosvítá** zelená kresba z druhé strany listu; k diagramu nepatří.
 - **Čtyři opakování a čtyři postavy.** Řada začíná znakem `o` na úhlech 307°, 46°, 137° a 221°; hranice mezi opakováními jsou tedy na úhlopříčkách (303°, 44°, 135°, 220°), v mezerách mezi postavami. Každé opakování tak leží nad jednou postavou: středy úseků jsou na 354°, 90°, 177° a 261°, postavy na 12°, 93°, 182° a 270°. Rozdíl je 18°, 3°, 5° a 9°. Řada tedy odpovídá jak čtyřem dílům kruhu, tak čtyřem postavám, protože postavy stojí uprostřed dílů. Úseky nejsou přesně stejné (99°, 91°, 84° a 86°); první je nejdelší a poslední dva jsou stlačené, jak bývá, když písaři dochází místo. Nad hlavou postavy stojí pokaždé 10. až 12. místo řady (`@169;v`, `t`, dvojka), tedy ne začátek ani přesný střed.
 
@@ -420,7 +422,7 @@ Měřítka výřezů nejsou stejná, protože sken f49v má poloviční rozliše
 
 Pořadí: `c` a `@172;` stojí na f66r hned za sebou jako 22. a 23. znak, stejně jako 16. a 17. místo kruhu. Hned po nich přichází `x t o`, tedy 6., 11. a 1. místo. Poznámka přepisovatele „cf f57v seq.“ u těch dvou znaků tedy sedí na tvar i na pořadí. Kdyby `@195;` byla vidlička, stálo by na f66r `o @172;` (místa 1 a 17), ne znak mezi `o` a `l`.
 
-**Sloupec slov na f66r** (15 slov vlevo od sloupce znaků, viz obrázek v oddílu 2):
+**[Sloupec slov na f66r](rada_znacek.md#sloupec-slov-na-f66r)** (15 slov vlevo od sloupce znaků, viz obrázek v oddílu 2):
 
 - **Ruka a inkoust: stejné jako text.** Tvary písmen jsou tytéž (`8`, `a`, `r`, `y`, gallows se smyčkami) a slova jsou stejně velká jako text. Barva nejtmavších bodů je u slov o 82 až 85 stupňů tmavší než pergamen, u sloupce znaků o 84 až 87, u textu o 88 až 90; odstín je stejný. Sytost kolísá slovo od slova (`saly` 76, `qotesy` 108) stejně, jako kolísá v textu, když dochází inkoust v peru.
 - **Stojí u určitých znaků sloupce.** Podle výšky na stránce: `rary` u 1. znaku, `rals` u 3., `qor` u 5., `dary` u 8., `ykeol` u 10., `saly` u 13., `salf` u 15., `fary` u 17., `qotesy` u 19., `ykaly` u 22. (to je `c`), `doly` u 24., `saiin` u 26., `qokal` u 29., `qolsa` u 31., `raral` mezi 33. a 34. Rozestupy jsou 2, 2, 3, 2, 3, 2, 2, 2, 3, 2, 2, 3, 2, 2, tedy slovo u každého druhého nebo třetího znaku. Pravidelný vzor ve střídání dvojek a trojek nevidím.
@@ -437,7 +439,7 @@ Pořadí: `c` a `@172;` stojí na f66r hned za sebou jako 22. a 23. znak, stejn�
 
 | kandidát | co pro něj mluví | co proti němu | verdikt |
 |---|---|---|---|
-| **f57v, řada 17 znaků čtyřikrát** | jediná pevná řada různých znaků ve stálém pořadí; pět až šest znaků jinde není; čtyři opakování, každé nad jednou ze čtyř postav | 17 a 68 nic neznamenají; `r` a `v` v řadě dvakrát; znaky se neskládají; vedle řady není co počítat | řada značek (abeceda, klíč nebo značení úseků), ne číselný zápis |
+| **f57v, řada 17 znaků čtyřikrát** | jediná pevná řada různých znaků ve stálém pořadí; pět až šest znaků jinde není; čtyři opakování, každé nad jednou ze čtyř postav | 17 a 68 nic neznamenají; `r` a `v` v řadě dvakrát; znaky se neskládají; vedle řady není co počítat | [řada značek](rada_znacek.md) (abeceda, klíč nebo značení úseků), ne číselný zápis |
 | **f49v, sloupec u řádků** | šestice `p o r y e ɔ` třikrát (zamíchání 0 z 2000); někdo k ní od druhého znaku připsal 1–5; znaky, kterými řádek nezačíná | řádky nečísluje popořadě; mezery mezi šesticemi nepravidelné; číslice jsou obyčejné arabské | opakovaná svislá řada; kdo připsal číslice, ze skenu nejde poznat |
 | **f66r, sloupec znaků a slov** | znak skoro u každého řádku, slovo u každého druhého, vypadá jako tabulka; sdílí vzácné znaky s f57v | žádné pořadí ani cyklus (opakování jako při zamíchání) | značky řádků s nepravidelně se opakující hodnotou; může to být údaj u řádku, nedá se ověřit |
 
@@ -446,6 +448,8 @@ Počet čárek (`ain`/`aiin`/`aiiin`) je nejlákavější, ale neobstál: trojka
 ## Čím si nejsem jistý
 
 - **Stáří číslic 1–5 na f49v.** Ze skenu vidím jen jinou podobu znaků; odstín a sytost inkoustu jsou stejné jako u sloupce. Kdyby byly původní, znamenalo by to, že písař čísla psal arabskými číslicemi a voynichovské písmo je na ně nepoužíval. To by změnilo otázku; chtělo by to podívat se do literatury nebo na snímky v jiném světle.
+
+![Číslice z okraje f49v proti číslům listů (foliace) a značkám složek](../../images/znacky/f49v_cislice_proti_foliaci.jpg)
 - **Číslovky jako slova.** Hledání má sílu kolem deseti procent. „Nenašel jsem“ tu znamená „neumím to vidět“. Seznamy číslovek jsou navíc hrubé (italské `sei` je i sloveso, `nove` i přídavné jméno, staročeský pravopis kolísá), takže i čísla v kalibraci berte na desetiny procenta volně.
 - **Ruka 2 a počet čárek.** Rozdíl mezi lázněmi a herbářem (53 % proti 19 % jedné čárky) stojí na přiřazení stránek rukám z přepisu a na 61 slovech `dain`/`daiin` v herbáři ruky 2. Neověřoval jsem to proti `PISARI.md`.
 - **Tvary vzácných znaků.** Na skenu jsem viděl jen f57v, f49v, f66r, f76r, f19r a f20r. U ostatních kódů `@NNN;` se opírám o přepis.

@@ -1,6 +1,6 @@
 # Čtení lázní přes popisky, část 2: f80r, f82r, f82v, f84r
 
-Nápad RemoteFox: slovo, které někde stojí jako popisek u kresby, v běžném textu nahradit věcí, na kterou ukazuje, a podívat se, jestli text začne dávat smysl. Tady je čtení čtyř stránek, slovo za slovem, bez skriptů. Podklady: `data/cteni_popisky/<stránka>.txt`, `images/popisky/<stránka>.jpg`, `docs/popisky/<stránka>.md`, `docs/popisky/SLOVA.md`.
+Nápad RemoteFox: slovo, které někde stojí jako popisek u kresby, v běžném textu [nahradit věcí, na kterou ukazuje](../../EXPERIMENTY.md#zacne-text-davat-smysl-kdyz-se-popiskova-slova-nahradi-vecmi), a podívat se, jestli text začne dávat smysl. Tady je čtení čtyř stránek, slovo za slovem, bez skriptů. Podklady: `data/cteni_popisky/<stránka>.txt`, `images/popisky/<stránka>.jpg`, `docs/popisky/<stránka>.md`, `docs/popisky/SLOVA.md`.
 
 Počty v tomhle souboru jsem dělal ručně při čtení. Berte je jako přibližné, o jedno dvě se mohu mýlit.
 
@@ -17,6 +17,8 @@ Počty v tomhle souboru jsem dělal ručně při čtení. Berte je jako přibli�
 
 Nahoře dlouhý zelený bazén pod šupinatým baldachýnem, ze kterého visí trubky. V bazénu dvanáct žen po pás ve vodě, většinou ve dvojicích obrácených k sobě. Nad hlavami stojí popisky 1 až 12, zhruba jeden na postavu. Popisek 1 (`ololal`) je vlevo u výtoku, popisek 12 (`dshedy`) úplně vpravo nad poslední postavou. Z levého konce bazénu teče po okraji stránky dolů modrý proud; u něj stojí popisek 13 (`otaly`). Proud napájí prostřední zelený bazén (asi devět žen, modrá koule, červené vědro) a dole modrý bazén (asi jedenáct žen). Prostřední a dolní bazén popisky nemají.
 
+![f84r, popisky očíslované](../../images/popisky/f84r.jpg)
+
 Text má tři bloky: f84r.13–26 pod horním bazénem, f84r.27–35 pod prostředním, f84r.36–46 vpravo od dolního.
 
 ### Co je v textu
@@ -24,7 +26,7 @@ Text má tři bloky: f84r.13–26 pod horním bazénem, f84r.27–35 pod prostř
 - Stránka je „stránka na `-edy`“: `shedy` asi 18×, `qokedy` a `qokeedy` na většině řádků, `qotedy` 8×, `otedy` 6×, `okedy` 6×, k tomu `tedy`, `dytedy`, `shedytedy`, `teedy`.
 - Tři popisky stránky se v textu vracejí: `otedy` (postava 8), `okedy` (postava 4), `dshedy` (postava 12). K tomu `or` z popisku 2 (`or shekar`), které stojí v textu 11×.
 - `otedy` stojí hned v prvních dvou řádcích pod horním bazénem (f84r.13, f84r.14), pak f84r.25 (2×), f84r.37, f84r.38. `okedy` stojí v f84r.18, f84r.25, f84r.36 a třikrát v posledních dvou řádcích (f84r.45, f84r.46), tedy nejdál od kresby, kde je popiskem.
-- `dshedy` je v textu vždy první slovo řádku: f84r.39, a na dalších mých stránkách f80r.30, f82r.7, f82r.17, f82v.24. Podle `VLASTNOSTI.md` dostává první slovo řádku písmeno navíc (`d`, `y`, `s`, `o`). `dshedy` je tedy nejspíš `shedy` v poloze na začátku řádku. Popisek 12 by pak byl nejčastější slovo stránky, ne jméno jedné ženy.
+- `dshedy` je v textu vždy první slovo řádku: f84r.39, a na dalších mých stránkách f80r.30, f82r.7, f82r.17, f82v.24. Podle `VLASTNOSTI.md` [dostává první slovo řádku písmeno navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) (`d`, `y`, `s`, `o`). `dshedy` je tedy nejspíš `shedy` v poloze na začátku řádku. Popisek 12 by pak byl nejčastější slovo stránky, ne jméno jedné ženy.
 - `dar` je tu 12× na 387 slov. Na f80r 3×, na f82v 2×, na f82r 1×.
 
 ### Označená slova
@@ -50,6 +52,8 @@ Text má tři bloky: f84r.13–26 pod horním bazénem, f84r.27–35 pod prostř
 ### Co je na obrázku
 
 Nahoře řada asi jedenácti nahých žen stojících v mělkém žlabu. Většina má ruku v bok nebo zdviženou; druhá zleva něco drží. Jedna sedí s korunou na modré kádi (mezi popisky 6 a 7), vedle ní žena s červeně pruhovanou látkou (popisky 7, 8). Úplně vpravo dvojice, kde jedna postava drží druhou (popisky 9, 10). Popisků je deset, všechny v téhle řadě. Z pravého horního rohu teče voda korytem dolů do hrdla trubky a z ní na ženu s korunou v modrém bazénu uprostřed stránky; u ní druhá žena, na levém konci bazénu další dvě. Z bazénu voda odtéká dolů k ženě stojící v kalichu. Vlevo dole žena v míse s předmětem v ruce. Trubka, bazén ani spodní postavy popisky nemají.
+
+![f80r, popisky očíslované](../../images/popisky/f80r.jpg)
 
 Bloky textu: f80r.11–27 pod horní řadou, f80r.28–33 vedle bazénu, f80r.34–39 pod bazénem, f80r.40–46 vedle ženy v míse, f80r.47–53 dole.
 
@@ -84,6 +88,8 @@ Bloky textu: f80r.11–27 pod horní řadou, f80r.28–33 vedle bazénu, f80r.34
 
 Vlevo nahoře žena stojí v kádi a přes rameno drží modrou trubku s nálevkou (popisek 1, `otechdy`). Uprostřed nahoře žena v modré louži s červeným předmětem v ruce (popisek 2, `otedy`). Od ní vede duhový oblouk (popisek 3, `daiinoty`) k ženě v kádi vpravo nahoře (popisek 4, `otedal`, veden jako popisek vody). Vlevo uprostřed žena pod zeleným obloukem trubky stojí v kádi (popisek 6, `okalchy`). Vpravo uprostřed žena v kádi s výtokem dole (popisek 5, `olkeedy`). Dole zelený rybník: vlevo dvě ženy (popisky 7 `okain` a 12 `olkol`), uprostřed dva duhové oblouky (8, 9, 13, 14), vpravo žena v kádi drží zelenou rozdvojenou trubku (popisek 10, `okol`), úplně vpravo obláček s deštěm (popisek 11, `okoldy`).
 
+![f82v, popisky očíslované](../../images/popisky/f82v.jpg)
+
 Text f82v.5–38 je jeden sloupec mezi kresbami.
 
 ### Co je v textu
@@ -117,6 +123,8 @@ Text f82v.5–38 je jeden sloupec mezi kresbami.
 ### Co je na obrázku
 
 Nahoře oblouk dvou trubek s ozdobnou nádobou uprostřed; na koncích dvě ženy v kádích, každá drží v ruce kroužek. Text f82r.1–9 je trubkou rozdělen na dva sloupce. Pod tím vlevo žena v modrém klobouku nad kalichem, před ní dva válce a paprsky k hvězdicovitému předmětu; tady stojí popisek 1 (`oroldair`). Vpravo postava ležící v zelené kádi a hvězda. Dole zelený bazén se zubatým okrajem a asi deseti ženami. Popisky 2 až 13 jsou všechny u něj. Popisek 3 (`darol`) stojí u spršky vlevo nahoře nad bazénem, popisek 6 (`darary`) u vysokého sloupce vody vpravo. Ostatní jsou u postav.
+
+![f82r, popisky očíslované](../../images/popisky/f82r.jpg)
 
 ### Co je v textu
 
@@ -191,7 +199,7 @@ Stejná slova kolem různých označených slov jsem našel jen tato:
 - `lol chey` na začátku řádku: f80r.24, f80r.50. `lol` stojí na f80r čtyřikrát a vždy první v řádku.
 - Před `shedy` stojí skoro vždy slovo na `-n`, `-r`, `-l`: `otain shedy` (f80r.20, f80r.39, f82r.18), `okain shedy` (f80r.45, f84r.28), `dar shedy` (f84r.15), `tar shedy` (f84r.24), `arar shedy` (f84r.31), `ol shedy` (f84r.22, f84r.34, f80r.41).
 
-Všechny rámce jsou složené z nejčastějších slov a sedí na známý šev (po `-y` přijde `qo-`, po `-n` a `-r` přijde `ch-`, `sh-`). Rámec typu „X stojí v Y“ s proměnným X jsem nenašel žádný.
+Všechny rámce jsou složené z nejčastějších slov a sedí na známý [šev](../../VLASTNOSTI.md#sev-mezi-slovy) (po `-y` přijde `qo-`, po `-n` a `-r` přijde `ch-`, `sh-`). Rámec typu „X stojí v Y“ s proměnným X jsem nenašel žádný.
 
 ## Hypotézy o významu slov
 

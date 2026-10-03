@@ -7,8 +7,8 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 ## Shrnutí
 
 - **Okraj f49v nehraje roli konce předchozího slova.** Řádek tabulky švu pro značku nepředpoví začátek řádku pod ní líp než řádek pro jinou značku (p 0,80 až 0,91). Zasazený signál by test poznal v 59 až 93 % běhů. Na f76r a f66r je to nerozhodnuto (7 až 8 řádků, resp. neznámé párování).
-- **Písmeno navíc na začátku řádku se jako konec předchozího slova chová jen u `s` a `o`.** U `y` a `d`, která dělají 51 až 65 % případů, to neplatí: po slově na `-y` přijde `q-` (33 %), za písmenem `y` stojí `k`, `t`, `ch` a `q` nikdy.
-- **Šev přes konec řádku je opravdu přerušený a písmeno navíc ho nenahrazuje.** Poslední znak řádku říká o začátku dalšího řádku 0 ± 0,01 bitu ve všech podobách cíle; uvnitř řádku 0,09 až 0,26 bitu.
+- **[Písmeno navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) na začátku řádku se jako konec předchozího slova chová jen u `s` a `o`.** U `y` a `d`, která dělají 51 až 65 % případů, to neplatí: po slově na `-y` přijde `q-` (33 %), za písmenem `y` stojí `k`, `t`, `ch` a `q` nikdy.
+- **[Šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku je opravdu přerušený a písmeno navíc ho nenahrazuje.** Poslední znak řádku říká o začátku dalšího řádku 0 ± 0,01 bitu ve všech podobách cíle; uvnitř řádku 0,09 až 0,26 bitu.
 - **Směr ve střídání prvního znaku řádku je skutečný, ale cyklus to není.** Přežije kontrolu, která drží složení podle polohy v odstavci (131 proti 74 ± 10), je u rukou 1 a 2 a hluboko v odstavci. O dva řádky níž ale krok nepokračuje, žádná délka cyklu nevyčnívá a směr nepatří zvlášť základu ani písmenu navíc, jen tomu, co je na začátku řádku vidět.
 - **Kontroly T2 a T4 selhaly kvůli šifře, ne kvůli testům.** Šifra M2 v `scripts/keyword_cipher.py` nemá pevné značky (jedna značka má průměrně 9,6 podoby) ani vzácná jádra (14 a 41 kusů). Po opravě: T4 pozná třídy tam, kde vzácné jádro je jedno heslo (shoda 0,57 a 0,87), a závěr T4 se zužuje: vyloučená je jen tahle podoba M2. T2 najde jen 13 ze 48 pevných značek, takže zůstává nerozhodnutý.
 - **Sousední řádky se neliší hlavně v jedné části slova.** Liší se málo a tam, kde se liší, se části mění spolu, ne jedna na úkor druhých. Nejvíc se mezi řádky mění vysoký znak (ruce 2 a 3), nejmíň začátek slova.
@@ -17,7 +17,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 
 ## Společné pojmy
 
-**Tabulka švu.** Pro každou dvojici sousedních slov uvnitř řádku: poslední znak prvního slova a začátek druhého. Začátek se bere dvakrát: první znak a první dva znaky. Řádek tabulky pro znak `y` je rozložení začátků po slovech končících na `y`. Řádek se počítá jen pro znaky, kterými končí aspoň 30 slov.
+**[Tabulka švu](../../VLASTNOSTI.md#sev-mezi-slovy).** Pro každou dvojici sousedních slov uvnitř řádku: poslední znak prvního slova a začátek druhého. Začátek se bere dvakrát: první znak a první dva znaky. Řádek tabulky pro znak `y` je rozložení začátků po slovech končících na `y`. Řádek se počítá jen pro znaky, kterými končí aspoň 30 slov.
 
 **Bity z řádku tabulky.** O kolik líp řádek tabulky předpoví daný začátek než rozložení všech začátků dohromady (dvojkový logaritmus poměru, řádek přitažený ke společnému rozložení). Kladné číslo znamená, že řádek sedí, záporné, že sedí hůř než nevědět nic.
 
@@ -29,9 +29,15 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 
 **Otázka.** Nastavuje značka před řádkem začátek prvního slova řádku tak, jak by ho nastavil poslední znak slova před ním?
 
-**Jak se měřilo.** Sloupec a řádky čte `scripts/column_f49v.py`. Tabulka švu je z odstavcového textu ruky 1 a podruhé z celé podoby A, pokaždé bez stránky f49v. Pro každý řádek pod značkou, která má v tabulce řádek, se spočítají bity z řádku vlastní značky a sečtou se. Kontroly: značky zamíchané mezi řádky (5000krát) a každá značka čtená řádkem náhodné jiné značky (5000krát). Síla: do řádků se zasadí začátky vylosované z řádku tabulky pro jejich značku a spočítá se, v kolika z 300 běhů vyjde p pod 0,05. Na f76r stojí značka před blokem řádků, bere se řádek hned pod ní a podruhé celý blok; tabulka z ruky 2 a z podoby B. Na f66r přepis značky s řádky nepáruje (34 značek, 32 řádků), hledá se tedy nejlepší párování, které drží pořadí, a stejné hledání běží i na zamíchaných značkách.
+**Jak se měřilo.** Sloupec a řádky čte `scripts/column_f49v.py`. Tabulka švu je z odstavcového textu [ruky 1](../../PISARI.md#kdo-co-napsal) a podruhé z celé [podoby A](../../RUKOPIS.md#dve-podoby-textu-a-a-b), pokaždé bez stránky f49v. Pro každý řádek pod značkou, která má v tabulce řádek, se spočítají bity z řádku vlastní značky a sečtou se. Kontroly: značky zamíchané mezi řádky (5000krát) a každá značka čtená řádkem náhodné jiné značky (5000krát). Síla: do řádků se zasadí začátky vylosované z řádku tabulky pro jejich značku a spočítá se, v kolika z 300 běhů vyjde p pod 0,05. Na f76r stojí značka před blokem řádků, bere se řádek hned pod ní a podruhé celý blok; tabulka z ruky 2 a z podoby B. Na f66r přepis značky s řádky nepáruje (34 značek, 32 řádků), hledá se tedy nejlepší párování, které drží pořadí, a stejné hledání běží i na zamíchaných značkách.
+
+![f76r, sloupec značek vlevo od řádků](../../images/cisla/f76r_okraj.jpg)
+
+![f66r, levý okraj: sloupec slov, sloupec znaků, text](../../images/cisla/f66r_sloupec.jpg)
 
 Ze 26 značek sloupce f49v má řádek tabulky šest: `y`, `e`, `o`, `r`, `s`, `d` (17 řádků). Na `p` a `k` končí v ruce 1 méně než 30 slov, takže tyhle značky test neumí posoudit.
+
+![f49v, 26 značek sloupce na okraji, výřezy ze skenu](../../images/cisla/f49v_sloupec_26.jpg)
 
 **Čísla.** Součet bitů přes řádky.
 
@@ -61,11 +67,11 @@ Na f49v po značkách (ruka 1, první znak): pod `y` začíná pět řádků na 
 - Na f66r vyjde 0,040 pro první znak a 0,33 pro první dva znaky, při párování, které není známé a hledá se.
 - Ze 14 p, která tenhle test spočítal, je šest pod 0,05, všechna na f76r a f66r. V obou podobách začátku zároveň jen f76r s tabulkou podoby B (0,008 a 0,003), a to se záporným součtem.
 
-**Co to říká o pomůcce.** Sloupec na f49v není zapsaný konec předchozího slova a šev se jím přes začátek řádku nepřenáší. Je to řada s vlastním pořadím (šestice třikrát), která se na začátku řádku pod ní neprojeví žádným z dosud zkoušených způsobů: ani obsahem řádku (`docs/hypotezy_agenti/mechanismus.md`, T5), ani švem.
+**Co to říká o pomůcce.** Sloupec na f49v není zapsaný konec předchozího slova a šev se jím přes začátek řádku nepřenáší. Je to [řada](rada_znacek.md#tri-mista) s vlastním pořadím (šestice třikrát), která se na začátku řádku pod ní neprojeví žádným z dosud zkoušených způsobů: ani obsahem řádku (`docs/hypotezy_agenti/mechanismus.md`, T5), ani švem.
 
 ## 2. Písmeno před řádkem jako předchozí slovo v celém rukopisu
 
-**Otázka.** Chová se základ prvního slova řádku (bez písmena navíc) jako slovo, které následuje po slově končícím tímhle písmenem?
+**Otázka.** Chová se základ prvního slova řádku (bez [písmena navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic)) jako slovo, které následuje po slově končícím tímhle písmenem?
 
 **Jak se měřilo.** Řádky od druhého v odstavci, jejichž první slovo se čte jako písmeno `y`, `d`, `s` nebo `o` a základ. Tabulka švu z dvojic uvnitř řádků téže ruky. Míra: bity z řádku tabulky pro písmeno, na začátek základu, průměr na řádek. Kontroly: písmena zamíchaná mezi řádky (1000krát) a všech 24 způsobů, jak čtyřem písmenům přidělit čtyři řádky tabulky (vlastní přiřazení má být nejlepší). Zasazený signál: začátek základu vylosovaný z řádku tabulky pro jeho písmeno. Dvě obměny tabulky: bez začátků na `q` (písmeno navíc před `q` nikdy nestojí, takže by řádek `-y` prohrával už z tohohle důvodu) a jen ze slov o třech a víc znacích (osamělé `s` nebo `o` uvnitř řádku může být samo odtržené písmeno, viz test 7).
 
@@ -105,7 +111,7 @@ Po písmenech: bity z vlastního řádku, v závorce kolik by dal zasazený sign
 
 ## 3. Konec řádku a začátek dalšího řádku
 
-**Otázka.** Je šev přes konec řádku opravdu přerušený (`docs/FAKTA.md`, D5 až D7 a E1), nebo ho nahrazuje písmeno navíc?
+**Otázka.** Je [šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku opravdu přerušený (`docs/FAKTA.md`, D5 až D7 a E1), nebo ho nahrazuje písmeno navíc?
 
 **Jak se měřilo.** Dvojice „poslední slovo řádku, první slovo dalšího řádku téhož odstavce“. Kolik bitů říká poslední znak prvního slova o čtyřech věcech u druhého: o písmenu navíc (nebo o tom, že žádné není), o prvním znaku základu, o prvních dvou znacích základu a o prvním znaku celého slova. Míra je vzájemná informace nad průměrem téhož po zamíchání cílů uvnitř stránky (40krát; odchylka zamíchání je za znakem ±). Totéž pro dvojice sousedních slov uvnitř řádku, se stejným kritériem písmena navíc, a podruhé zmenšené na stejný počet dvojic. Zasazený signál: první slovo dalšího řádku nahrazené slovem, které uvnitř řádku následuje po stejném posledním znaku.
 
@@ -349,7 +355,7 @@ Na dvojici řádků, v odchylkách vlastního rozdání.
 - **Která část se mění nejvíc a nejmíň.** Nejvíc vysoký znak: +7,7 odchylky v ruce 3, +3,2 v ruce 2, +2,3 v ruce 1. V ruce 1 ještě počet `e` (+3,1) a koncový znak (+2,6). Nejmíň začátek slova (+1,2, −1,6, +1,4) a v rukách 2 a 3 koncový znak (−0,6 a −0,4).
 - **Síla.** Jedna část přepsaná ve všech slovech řádku je vidět jasně (průměr +0,15 až +0,18, korelace o 4 až 6 odchylek níž). Přepsaná v polovině slov je vidět jen napůl (korelace o 1 až 3 odchylky níž). Slabší jev tohoto druhu test nevyloučí.
 
-**Co to říká o pomůcce.** Mezi řádky se nepřestavuje jedno místo pomůcky. Řádek má drobnou vlastní barvu, která jde přes víc částí naráz a nejvíc sedí na vysokém znaku (v jednom řádku převládá `k`, v dalším `t`). To je známá ozvěna (stejné jádro se vrací do tří čtyř slov), ne značka, která říká, kterou částí se pohnulo. Pět značek `o r y e p` jako jména pěti částí slova nemá v běžném textu oporu.
+**Co to říká o pomůcce.** Mezi řádky se nepřestavuje jedno místo pomůcky. Řádek má drobnou vlastní barvu, která jde přes víc částí naráz a nejvíc sedí na vysokém znaku (v jednom řádku převládá `k`, v dalším `t`). To je známá [ozvěna](../../EXPERIMENTY.md#ozvena-vraci-se-stejne-jadro) (stejné jádro se vrací do tří čtyř slov), ne značka, která říká, kterou částí se pohnulo. Pět značek `o r y e p` jako jména pěti částí slova nemá v běžném textu oporu.
 
 ## 7. Jednotlivý znak mezi slovy jako šev napsaný zvlášť
 
@@ -415,6 +421,8 @@ V řádku „písmeno navíc“ je kritérium bez omezení na čtyři písmena, 
 
 **Jak se měřilo.** Dvacet položek z `data/f57v_polozky.tsv` (jeden až tři znaky a za nimi slovo). Poslední znak skupiny proti prvnímu znaku slova, stejným postupem jako v testu 1: bity z řádku tabulky švu, slova zamíchaná mezi položkami, zasazený signál. Řádek tabulky má jen 11 položek (tabulka z ruky 1) nebo 13 (ruce 1 až 3); zbylé končí vzácným znakem (`v`, `x`, `g`, `@172;`).
 
+![f57v, kruhy; druhý prstenec zvenku je řada jednotlivých znaků](../../images/cisla/f57v_kruhy.jpg)
+
 | tabulka | položek | vlastní znak | zamícháno | p | jiný řádek tabulky | zasazený signál | poznáno v |
 |---|---|---|---|---|---|---|---|
 | ruka 1 | 11 | +6,07 | −3,68 ± 3,75 | 0,004 | −5,09 ± 2,92 (0 z 5000) | +2,11 ± 2,50 | 47 % |
@@ -444,7 +452,7 @@ Po znacích (ruka 1): `o` před `rkedam` a `lkeeol` +6,29; `s` před `aiin` +2,1
 - **(a) Po znacích.** `r` a `l` v rukách 2 a 3: první znak dalšího slova, s náskokem 2,6 až 5,7 chyby průměru (`l chedy` = `lchedy`, `r aiin` = `raiin`); spojení s dalším slovem dá doložené slovo v 60 až 77 % proti 14 až 31 % u náhodné dvojice. `y`, `o`, `d` v ruce 1: první znak dalšího slova (náskok 3,2, 1,9 a 1,0). `r` a `l` v ruce 1: spíš odtržený konec slova před ním (`cho l` = `chol`); slovo vznikne v 57 a 75 % proti 7 a 6 %. `s`: čtení „konec“ a „první znak“ od sebe nejdou oddělit (náskok 0,7 až 1,2), protože po `s` přijde `a` nebo `o` v obou tabulkách; spojení `s` s dalším slovem ale dá slovo v 51, 84 a 80 % proti 13 až 22 %, což mluví pro první znak. `y` v rukách 2 a 3: nesedí žádné čtení (všechna čísla kolem nuly nebo záporná).
 - **Rozhodující číslo pro hypotézu:** po osamělém `y` přijde `q-` ve 12 až 13 % (ruce 2 a 3), po slově končícím na `-y` ve 32 až 34 %. Osamělé `y` tedy šev nespouští.
 - **(b) Které znaky.** Samostatně stojí `s`, `y`, `l`, `o`, `r`, `d`. Není to vzorek konců slov: `y` má 22 % místo 41 % a `n` chybí (3 z 1086, čekalo by se 188). Není to ani vzorek začátků: chybí `q` a `ch`. Všechna místa (písmeno navíc, sloupce, prstence) jsou blíž osamělým znakům v textu nebo všem znakům než koncům slov; sloupec f76r je od osamělých znaků v textu k nerozeznání (0,35 proti 0,33 čekaným). `n` nestojí ve sloupcích a prstencích ani jednou ze 197 znaků.
-- **(c) Položky f57v.** Vazba mezi posledním znakem skupiny a začátkem slova je (p 0,004 a 0,0002), ale je silnější, než by dal šev sám (+6,07 proti +2,11 ± 2,50), a nesou ji `o` před `l…` a `r…`, `s` před `aiin`, `k` před `eeety`: znak a slovo se čtou jako jedno slovo. `y`, hlavní znak švu, dává +0,22 ze tří položek a `q-` po něm nestojí ani jednou. Síla testu je jen 47 a 81 %.
+- **(c) [Položky f57v](rada_znacek.md#f57v-znacky-po-dvou-a-za-nimi-slovo).** Vazba mezi posledním znakem skupiny a začátkem slova je (p 0,004 a 0,0002), ale je silnější, než by dal šev sám (+6,07 proti +2,11 ± 2,50), a nesou ji `o` před `l…` a `r…`, `s` před `aiin`, `k` před `eeety`: znak a slovo se čtou jako jedno slovo. `y`, hlavní znak švu, dává +0,22 ze tří položek a `q-` po něm nestojí ani jednou. Síla testu je jen 47 a 81 %.
 - **(d) Dvojice.** Jsou to znaky, které se k sobě hodí (zdvih nad zamíchání, 13 z 2000), ovšem stejně tak uvnitř slova (`ol`, `ok`, `od`) jako přes mezeru. Jako hranice slov jsou řídké: kromě `l o` (desátý nejčastější druh hranice) stojí na 38. až 68. místě a nejčastější švy textu (`-y` a `q-`, `-n` a `o-`) mezi nimi nejsou vůbec.
 
 **Co to říká o pomůcce.** Jednotlivý znak není nastavení, které by řídilo další slovo jako konec slova před ním. Je to kus slova napsaný s mezerou, nejčastěji jeho první znak. Sada znaků, které takhle stojí (`s`, `y`, `l`, `o`, `r`, `d`), je stejná v textu, na začátku řádku i na okrajích a není to sada konců slov, protože v ní chybí `n`. Pro konstrukci stroje z toho plyne jedna věc: slovo má vpředu odnímatelný kus o jednom znaku, který se dá napsat zvlášť, vynechat nebo vyměnit, a zbytek je pořád běžné slovo. Stroj, který by šev zapisoval jako samostatnou značku, by musel občas zapsat i `n`, a to rukopis nedělá.

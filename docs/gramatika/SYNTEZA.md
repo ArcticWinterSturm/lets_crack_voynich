@@ -1,6 +1,6 @@
 # Syntéza: dá se z toho odvodit gramatika?
 
-Odpověď na otázku RemoteFox z 2. 10. 2026: dá se z toho, co víme, odvodit gramatika, a co může určovat podstatná jména a co slovesa. Podklady: tři pokusy o gramatiku (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), katalog částí slova (`docs/gramatika/KATALOG.md`), paralelní místa (`docs/gramatika/PARALELY.md`), sedm čtenářů (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` až `cast_7.md`), tabulky měření (`docs/FAKTA.md`), popisky (`docs/popisky/PREHLED.md`) a text sám (`data/cteni/`). Nic se tu nepočítalo strojem; kde uvádím počet, je to prosté dohledání slova v čtecích souborech a říkám to.
+Odpověď na otázku RemoteFox z 2. 10. 2026: dá se z toho, co víme, odvodit gramatika, a co může určovat podstatná jména a co slovesa. Podklady: [tři pokusy o gramatiku](../../EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), katalog částí slova (`docs/gramatika/KATALOG.md`), paralelní místa (`docs/gramatika/PARALELY.md`), [sedm čtenářů](../../EXPERIMENTY.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` až `cast_7.md`), tabulky měření (`docs/FAKTA.md`), popisky (`docs/popisky/PREHLED.md`) a text sám (`data/cteni/`). Nic se tu nepočítalo strojem; kde uvádím počet, je to prosté dohledání slova v čtecích souborech a říkám to.
 
 ## Shrnutí
 
@@ -9,7 +9,7 @@ Odpověď na otázku RemoteFox z 2. 10. 2026: dá se z toho, co víme, odvodit g
 3. Slova se dělí do pěti tříd podle chování. Dělí je první znak jádra a místo v řádku, ne vztah k jiným slovům. Žádná třída nemá vlastní koncovky, takže sloveso od jména odlišit není čím.
 4. Popisky nedávají „tvar jména“. Dávají tvar slova, za kterým nic nenásleduje; stejný tvar má poslední slovo řádku. Jediná stopa slovního druhu: slova na `ch-`/`sh-` a slovo `daiin` jsou mezi popisky vzácná, slova s vysokým znakem a slova typu `dar`, `dal` běžná.
 5. Skoro všechno, co tři pokusy nazvaly skladbou (`qokain` + `chedy`, `ol` + `chedy`, slovo na `-s` + `aiin`), je šev mezi slovy nebo jinak položená mezera.
-6. Jediný kandidát na skutečné pořadí slov je v herbáři ruky 1: `chol daiin` (dvacetkrát) proti `daiin chol` (třikrát).
+6. Jediný kandidát na skutečné pořadí slov je [v herbáři ruky 1](../../PISARI.md): `chol daiin` (dvacetkrát) proti `daiin chol` (třikrát).
 7. Verdikt: tvarosloví bez skladby, a většina toho tvarosloví je pravopis polohy.
 
 ## Jak číst jistotu
@@ -31,7 +31,7 @@ Slovo má tři přihrádky: začátek, jádro, koncovka (změřeno: A4, G11). Ta
 
 | část | co ji řídí | zdroj | je to gramatika? |
 |---|---|---|---|
-| `qo-` proti `o-` proti ničemu před `k`/`t` | poslední znak slova před ním: po `-y` nejčastěji `qok…`, po `-n` a `-r` `ok…`, po `-o` holé `k…` | změřeno: D2, D5, D6 | ne, šev mezi slovy |
+| `qo-` proti `o-` proti ničemu před `k`/`t` | poslední znak slova před ním: po `-y` nejčastěji `qok…`, po `-n` a `-r` `ok…`, po `-o` holé `k…` | změřeno: D2, D5, D6 | ne, [šev mezi slovy](../../VLASTNOSTI.md#sev-mezi-slovy) |
 | `o-` u slova o samotě | výchozí tvar; popisky s jádrem na `k` mají `ok-` v 92 % | změřeno: D9 | ne, tvar bez souseda |
 | `y-`, `d-`, `s-` před `ch`/`sh`, `o-` před `l` | první slovo řádku; které písmeno, to určí znak, ke kterému se lepí | změřeno: E3, E14 | ne, značka řádku |
 | `p`, `f` místo `t`, `k` (před `ch`) | první řádek odstavce, v celém řádku | změřeno: E5, A12 | ne, zdobení řádku |
@@ -68,7 +68,7 @@ JÁDRO  +  [e / ee / o / eo]  +  [d]  +  KONEC z {y, ain, al, ar, ol, or, nic}
 
 - **Jádro** nese většinu informace slova (5,3 bitu z 8,9; změřeno: A11). Jader je ale málo: `k`, prázdné, `ch` a `kch` dělají polovinu všech slov (změřeno: G11).
 - **Koncovka** nese čtvrtinu (2,2 bitu; G3). Každé časté jádro bere skoro všechny (u `k` obsazeno 74 ze 112 políček; `KATALOG.md`).
-- **Co volbu koncovky řídí:** stránka a arch (změřeno: H4, H5, G12), o něco jádro (B5, G10), sousední slovo ne (G1, G2). Řádek f80r.13 `tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam` má u jednoho jádra šest různých konců (vidím).
+- **Co volbu koncovky řídí:** [stránka a arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) (změřeno: H4, H5, G12), o něco jádro (B5, G10), sousední slovo ne (G1, G2). Řádek f80r.13 `tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam` má u jednoho jádra šest různých konců (vidím).
 
 Vložené `d` je nejzajímavější zbytek. Tři pokusy a čtenář 4 nezávisle došli k tomu, že `chedy` je `che` + `d` + `y` a že za `d` jde dát jakýkoli konec: `chedy`, `chedar`, `chedal`, `chedain`, `chedol`, `ched` (f114v.2 `dshedal qoteody choddy otol chedal otain chedol chedain shedy`; vidím). V herbáři ruky 1 je totéž s `o`: `chody`, `chodaiin`, `chodar`, a psáno zvlášť `cho daiin`, `sho dy` (pokus: herbář 2.4). Slova `daiin`, `dar`, `dal`, `dy` jsou tedy tatáž věc s prázdným jádrem. V jazyce by se taková věc jmenovala příklonka (krátké slovo, které se lepí za předchozí). Co znamená, nevím, a okolí to neřekne: `shedal qokar shedal` (f83v.11) stojí proti `shedy qokar shedy` (f76r.29).
 
@@ -89,7 +89,11 @@ Slovní druh je skupina slov, která se chová stejně: stojí na stejných mís
 ### K: kandidát na jméno
 
 **Jak se pozná.** Po odtržení `qo-`/`o-`/`y-` začíná `k` nebo `t`.
-**Proč jméno.** Popisky u kreseb jsou z velké většiny tahle třída v podobě `ok-`/`ot-`: f80r `okaly`, `okary`, `okar`, `okan`; f82v `otedy`, `okain`, `okol`, `okoldy`, `oteedy`; f84r `okedy`, `otedy`, `otoly`, `otaly` (vidím). Totéž slovo stojí v textu téže stránky: `okaly` v popisku f80r.3 a v řádku f80r.31; `okedy` v popisku f84r.4 a pětkrát v textu f84r (`docs/popisky/f84r.md`).
+**Proč jméno.** [Popisky u kreseb](../popisky/PREHLED.md) jsou z velké většiny tahle třída v podobě `ok-`/`ot-`: f80r `okaly`, `okary`, `okar`, `okan`; f82v `otedy`, `okain`, `okol`, `okoldy`, `oteedy`; f84r `okedy`, `otedy`, `otoly`, `otaly` (vidím). Totéž slovo stojí v textu téže stránky: `okaly` v popisku f80r.3 a v řádku f80r.31; `okedy` v popisku f84r.4 a pětkrát v textu f84r (`docs/popisky/f84r.md`).
+
+![popisek okaly u kresby, f80r.3](../../images/popisky/f80r_3.jpg)
+
+![popisek okedy u kresby, f84r.4](../../images/popisky/f84r_4.jpg)
 **Protipříklady.** (a) Táž slova stojí u různých věcí; v lázních u postav i u trubek (změřeno: I12). (b) Popisky se liší jedním koncem: dvanáct postav na f82r má `okor`, `okal`, `okaldy`, `darol`, `darary` (pokus: lázně 5.5). (c) Třída K se opakuje čtyřikrát až pětkrát za sebou: `qokedy qokedy qokedy qokedy` (f75r.13), pětkrát `okaiin` na f113v.22. Jméno věci se v popisu takhle neřetězí.
 **Jistota.** Že K je jedna třída se čtyřmi podobami začátku: vysoká. Že je to jméno: nízká až střední, viz oddíl 3.
 
@@ -99,6 +103,10 @@ Slovní druh je skupina slov, která se chová stejně: stojí na stejných mís
 **Čím se liší od K.** Nikdy nedostane `qo-`/`o-` (99–100 % holé; změřeno: D3). Na začátku řádku dostane `y-`, `d-`, `s-`, `t-`, `p-`: `dshedy` (f75r.16), `ycheor` (f3r.2), `ycheol` (f106r.33). Holé `ch-` řádek skoro neotvírá (3–5 % začátků řádků proti 18 % uvnitř; změřeno: E13).
 **Proč „sloveso nebo přívlastek“.** V lázních a receptech se C střídá s K: f111v.39 `dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy`, třikrát `K chedy` (vidím). A C je mezi popisky řidší než v textu.
 **Protipříklady.** (a) Střídání je šev: slovo na `-n` má za sebou `ch-` 1,6× častěji a slovo na `-y` má za sebou `qo-` 1,7× častěji (změřeno: D15). Řada `qokain chedy qokain chedy` se tedy drží sama, bez jakéhokoli vztahu mezi slovy. (b) Pořadí K C a C K je stejně časté: `shey qokey shey qokain` (f116r.40; pokus: recepty). (c) C bere tytéž koncovky jako K (`chedy`/`okedy`, `chedar`/`okedar`, `chol`/`okol`). (d) Rozdíl „bere `o-`, nebere `o-`“ jde za prvním znakem jádra, ne za třídou slova: `o-` berou jádra začínající `k`, `l`, `r`, `p`, `e`, neberou jádra na `ch`, `d`, `s`, `a`, `y` (změřeno: D3, `docs/pozorovani/hranice_slov.md`). (e) Ve farmacii a u ruky 4 C popiskem je: `chor` (f102v2.4), `cheor` (f102v2.11), `sheol` (f89v2.5).
+
+![popisek chor, f102v2.4](../../images/popisky/f102v2_4.jpg)
+
+![popisek sheol, f89v2.5](../../images/popisky/f89v2_5.jpg)
 **Jistota.** Že C a K jsou dvě třídy tvarem: vysoká. Že je to jiný slovní druh než K: nízká.
 
 ### X: kandidát na neohebné slovo
@@ -149,6 +157,10 @@ Otázka zněla: slova u kreseb jsou skoro jistě označení věcí; jaký mají 
 
 Popisky lázní `ydy`, `loly`, `oty`, `ory`, `olky`, `dary` jsou přímo slova, kterými končí řádky: `loly` končí f75v.5, f77r.9, f79r.2, f81r.12 (`docs/popisky/f84r.md`). Popisek `dshedy` (f84r.12) je slovo, které jinak otvírá řádky (f75r.16, .31, .42).
 
+![popisek loly u kresby, f84r.5](../../images/popisky/f84r_5.jpg)
+
+![popisek dshedy u kresby, f84r.12](../../images/popisky/f84r_12.jpg)
+
 **Dá se tedy „tvar jména“ hledat v textu?** Ne v tom smyslu, jak zněla otázka. Když v textu hledám tvar popisku, najdu konce řádků, ne jména.
 
 **Co po odečtení polohy zbude.** Jedna věc. Mezi jednoslovnými popisky jsem nenašel ani jedno holé `daiin`, `dain`, `aiin`, `ol`, `chedy`, `shedy`, `chey`, `shey`, `chol`, tedy nejčastější slova textu. Slov na `ch-`/`sh-` je mezi popisky málo a část z nich má vpředu písmeno (`dchol`, `dchdy`, `ochey`, `dshedy`). Naproti tomu slova třídy K a slova `dar`, `dal`, `dary`, `daldy`, `darol`, `sary`, `saral` jsou popisky běžně. Projekt změřil totéž z jiné strany: jen 13 % popisků je mezi stovkou nejčastějších slov (I2).
@@ -179,7 +191,7 @@ Podle pokusu o lázně splní celou šablonu asi třetina řádků, zbytek dvě 
 
 **Formule.** Řada čtyř stejných slov se v rukopisu dvakrát nenajde (`PARALELY.md`). Nejbližší věci formuli: `qokal otal otam` na konci f106v.12 i f107r.41; `y cheeo l` + slovo na `k` jako začátek posledního řádku hesla (f106r.26 `ycheeo lkeey`; pokus: recepty 5.2); `daiin` + slovo na `sh-`/`ch-` jako začátek řádku. Všechno jsou začátky nebo konce řádků, tedy zase poloha.
 
-**Paralelní místa: co se mění a co drží.** Při návratu úseku drží jádra a jejich pořadí. Mění se:
+**[Paralelní místa](PARALELY.md): co se mění a co drží.** Při návratu úseku drží jádra a jejich pořadí. Mění se:
 
 | co se změnilo | příklad | co to je |
 |---|---|---|
@@ -207,7 +219,7 @@ Gramaticky by „mění se konec, drží kmen“ znamenalo tutéž větu v jiné
 
 | otázka | herbář (ruka 1) | lázně (ruka 2) | recepty (ruka 3) | co přežije |
 |---|---|---|---|---|
-| co je kořen | `ch`/`sh`, ostatní se odvozuje přidáním zepředu | buď `k`/`t`/`ch`/`sh`, nebo koncovka (`ar`, `ol`…) a před ní předpony | `k`/`t` a `ch`/`sh` jako dva kmeny | rozdíl jde za jazykem A a B: v A jsou C-slova většina, v B K-slova. Není to spor o gramatiku |
+| co je kořen | `ch`/`sh`, ostatní se odvozuje přidáním zepředu | buď `k`/`t`/`ch`/`sh`, nebo koncovka (`ar`, `ol`…) a před ní předpony | `k`/`t` a `ch`/`sh` jako dva kmeny | rozdíl jde za [jazykem A a B](../../RUKOPIS.md#dve-podoby-textu-a-a-b): v A jsou C-slova většina, v B K-slova. Není to spor o gramatiku |
 | co je `qo-` | předložka nebo spojka přisátá k slovu | „textový“ tvar proti „jmenovacímu“ `o-` | spojka, sloveso, nebo míra | šev (D2). Čtení lázní je nejblíž: `o-` je tvar bez souseda |
 | co je C | jméno (nese nejvíc koncovek) | přísudek, přívlastek, nebo spona | druhý kmen, jméno nebo sloveso | nic; každý to určil podle toho, co v jeho části převažuje |
 | co je X | zavírač skupiny a řádku, možná sloveso na konci | druh C, stojí po `qokain` | neohebný přívlastek za jménem | třída s chudými tvary; místo za `-ain` je šev |
@@ -242,7 +254,7 @@ Důvody:
 - řádek = značený začátek + střed bez pořadí + značený konec; odstavec = zdobený první řádek + řádky + krátký dojezd;
 - oblibu koncovek a jader určuje arch.
 
-**Co to říká o tom, čím text je.** Tenhle popis sedí na obě možnosti, které projekt nechal ve hře (`HYPOTEZY.md`): postup bez čitelného obsahu i hesla bez pořadí řeči. Hesla by vysvětlila, proč K a D stojí u kreseb a proč skladba chybí. Proti nim mluví, že na skutečná jména je jader málo a liší se jedním koncem. Z gramatiky samotné mezi nimi rozhodnout nejde.
+**Co to říká o tom, čím text je.** Tenhle popis sedí na obě možnosti, které projekt nechal ve hře (`HYPOTEZY.md`): [postup bez čitelného obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu) i [hesla bez pořadí řeči](../../HYPOTEZY.md#hesla-ve-zkratce). Hesla by vysvětlila, proč K a D stojí u kreseb a proč skladba chybí. Proti nim mluví, že na skutečná jména je jader málo a liší se jedním koncem. Z gramatiky samotné mezi nimi rozhodnout nejde.
 
 **Co jsem hledal a nenašel:**
 
@@ -264,7 +276,7 @@ Co: u ruky 1 spočítat dvojice `X daiin` a `daiin X` zvlášť podle posledníh
 Výsledek: nesouměrnost jen u `chol` znamená vazbu dvou konkrétních slov, první svého druhu. Nesouměrnost u všech slov na `-l` znamená šev i u ruky 1. Když ve vnitřních pozicích zmizí, byla to poloha v řádku.
 
 **T3. Zbude po odečtení pravopisu nějaká návaznost?**
-Co: každé slovo převést na základní tvar: odříznout `qo-`/`o-` u jader na vysoký znak, odříznout písmeno navíc u prvního slova řádku, sloučit `k`/`t`, `ch`/`sh`, `p`/`f` s `k`, `-ain`/`-aiin`, vrátit `-m` na `-l`/`-r`, sloučit `-y`/`-ey`/`-eey`, srovnat mezery u kousků třídy P. Na tom proudu znovu změřit zisk slova (F1), shodu koncovek (G1) a opakované řady (F18), po rukách.
+Co: každé slovo převést na základní tvar: odříznout `qo-`/`o-` u jader na vysoký znak, odříznout písmeno navíc u prvního slova řádku, sloučit `k`/`t`, `ch`/`sh`, `p`/`f` s `k`, `-ain`/`-aiin`, vrátit `-m` na `-l`/`-r`, sloučit `-y`/`-ey`/`-eey`, srovnat mezery u kousků třídy P. Na tom proudu znovu změřit [zisk slova](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1), shodu koncovek (G1) a opakované řady (F18), po rukách.
 Výsledek: když zisk slova zůstane u nuly, pravopis žádnou skladbu nezakrýval a verdikt platí. Když vyskočí nad 0,02 (nejnižší skutečný text), zakrýval. Čekám první výsledek: na jádrech samotných je zisk 0,001 (F2) a ruka 2 po sloučení má opakované řady jen z šesti nejčastějších slov.
 Kontrola: skutečný text, na který se uměle nasadí šev, značky řádku a volné tvary; převod musí vrátit původní zisk.
 
@@ -279,7 +291,7 @@ Výsledek: když součet obou drží a jen se přelévá z volného do přilepen
 
 **T6. Drží se některé základní slovo jednoho hesla?** (malá naděje)
 Co: v receptech u každého odstavce najít základní tvar (z T3), který se v něm vrací a v sousedních dvou odstavcích chybí, jako `chedar` na f115r.4–7 (pokus: recepty). Srovnat se zamícháním odstavců uvnitř stránky.
-Výsledek: víc takových slov než v zamíchaném textu by byla první stopa obsahu vázaného na heslo. Projekt už měřil skok slovníku na hranici odstavce a metoda nerozlišovala (`EXPERIMENTY.md`); se základními tvary místo syrových slov může mít větší sílu, ale nečekám to.
+Výsledek: víc takových slov než v zamíchaném textu by byla první stopa obsahu vázaného na heslo. Projekt už měřil [skok slovníku na hranici odstavce](../../EXPERIMENTY.md#skace-slovnik-na-hranici-odstavce) a metoda nerozlišovala (`EXPERIMENTY.md`); se základními tvary místo syrových slov může mít větší sílu, ale nečekám to.
 
 ## Dodatek: co vyšlo, když se testy spočítaly
 

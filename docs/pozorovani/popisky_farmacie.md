@@ -1,8 +1,8 @@
 # Popisky farmacie v textu herbáře: čtení očima
 
-Nápad RemoteFox: slovo, které ve farmacii stojí jako popisek u kusu rostliny, by mohlo být jméno rostliny nebo její části. Pak by totéž slovo mělo v herbáři stát na stránce rostliny, která takový kus má.
+Nápad RemoteFox: slovo, které ve farmacii stojí jako [popisek](../../SIFRA.md#popisky) u kusu rostliny, by mohlo být jméno rostliny nebo její části. Pak by totéž slovo mělo v herbáři stát na stránce rostliny, která takový kus má.
 
-Zkoušeno očima, bez počítání. Vybral jsem 13 popiskových slov z farmacie (16 kusů rostlin), která jsou v herbáři vzácná, a prošel všechny herbářové stránky, kde stojí. Celkem 25 dvojic „slovo → stránka“ a k tomu 9 druhých stran týchž listů. Podklady: `docs/popisky/<stránka>.md`, `images/popisky/`, `data/cteni_popisky/`, skeny `data/scans/`.
+[Zkoušeno očima](../../EXPERIMENTY.md#stoji-slovo-z-popisku-korene-u-rostliny-ktera-takovy-koren-ma), bez počítání. Vybral jsem 13 popiskových slov z farmacie (16 kusů rostlin), která jsou v herbáři vzácná, a prošel všechny herbářové stránky, kde stojí. Celkem 25 dvojic „slovo → stránka“ a k tomu 9 druhých stran týchž listů. Podklady: `docs/popisky/<stránka>.md`, `images/popisky/`, `data/cteni_popisky/`, skeny `data/scans/`.
 
 Slova „zřetelná / slabá / žádná“ znamenají podobu kresby, jak ji vidím já. Nikdo druhý to neposuzoval.
 
@@ -40,7 +40,7 @@ Kde slovo stojí v textu a co je tam nakresleno:
 | f48v.9 | uprostřed řádku | keřík s laločnatými listy, tenké bledé kořeny | žádná |
 | f53v.13 | poslední slovo stránky | hnědý pahýl s tenkými kořínky, úzké zubaté listy | žádná |
 
-Druhá strana listu: **f44r** má dlouhý červený kořen s postranními trny po celé délce, velmi podobný kusu f99v.2. Tento obrazový pár (f99v #95 ↔ f44r) je v rešerši jako řádek 31, navržený bez ohledu na slovo. Na f44r samotné slovo `otoldy` není ani v obměně; nejbližší je `otoloaiin` (f44r.1). Stojí až na rubu, f44v.1.
+Druhá strana listu: **f44r** má dlouhý červený kořen s postranními trny po celé délce, velmi podobný kusu f99v.2. Tento obrazový pár (f99v #95 ↔ f44r) je [v rešerši](../reserse/pharma_herbal_matches.md) jako řádek 31, navržený bez ohledu na slovo. Na f44r samotné slovo `otoldy` není ani v obměně; nejbližší je `otoloaiin` (f44r.1). Stojí až na rubu, f44v.1.
 
 ![f44r](../../data/scans/f44r.jpg)
 
@@ -64,6 +64,8 @@ Malý červený hrbolatý kořen s několika tenkými nožkami. V textu jednou: 
 Verdikt: **nesedí** (1 stránka, podoba žádná).
 
 Poznámka: tečkovaný kořen z f5r se podobá jinému kusu farmacie, tečkovanému zkříženému kořeni u `okos` (f99r.33). Slovo `okos` ale na f5r není. Obrázky se tedy podobají i tam, kde slovo chybí.
+
+![f5r, bledý tečkovaný kořen](../../data/scans/f5r.jpg)
 
 ### 3. `okos` (f99r.33)
 
@@ -89,6 +91,8 @@ Tmavě hnědý až olivový kořen jako hvězda nebo pavouk: z jednoho středu j
 
 f47v je jediná stránka, kde slovo stojí dvakrát, a je to zároveň ta, kde kořen sedí tvarem i barvou. To je nejlepší shoda „na vlastní stránce“, jakou jsem viděl. Proti ní: f47v má v rešerši svůj silný obrazový pár jinde (f102r2 #205, kus bez popisku), takže hvězdicový kořen z f99v by musel být druhá kresba téže rostliny. A `sary` stojí skoro vždy na konci řádku (f47v.1, f47v.5, f48v.11, mimo herbář f85r2.18), což je známá vlastnost tvaru slova, ne obsahu. Slovo je také popisek v diagramu f67v2.20.
 
+![f47v, tmavý hvězdicový kořen](../../data/scans/f47v.jpg)
+
 Verdikt: **nelze říct**. 1 ze 4 stránek sedí slabě až zřetelně, 3 vůbec.
 
 ### 5. `okcheor` (f100v.10)
@@ -105,7 +109,7 @@ Verdikt: **nesedí** (1 stránka, podoba žádná).
 
 Hnědá hlíza, na ní zelené vykrajované listy, dolů mnoho dlouhých tenkých bledých kořenů a druhý trs kořenů vpravo dole. V herbáři jednou: f52r.6, uprostřed řádku. Na f52r je červenohnědý kořen ve tvaru kruhu s vodorovným břevnem a listy jako ruce s prsty. Žádná podoba.
 
-Jiní tento kus párují s f48v (rešerše, řádek 8, silný pár). f48v opravdu má vykrajované listy a tenké bledé kořeny. Slovo `chokam` tam ale není, ani žádné jiné na `-kam`. Tady tedy obrázek sedí jinam, než kam ukazuje slovo.
+Jiní tento kus párují s f48v ([rešerše](../reserse/pharma_herbal_matches.md), řádek 8, silný pár). f48v opravdu má vykrajované listy a tenké bledé kořeny. Slovo `chokam` tam ale není, ani žádné jiné na `-kam`. Tady tedy obrázek sedí jinam, než kam ukazuje slovo.
 
 Verdikt: **nesedí** (1 stránka, podoba žádná).
 
@@ -139,6 +143,8 @@ Celá rostlinka: drobné zelené listy kladené přes sebe jako šupiny nebo pů
 Obě místa jsou první řádek stránky a slovo má uvnitř `p`. Slova s `p` stojí v prvních řádcích obecně (`VLASTNOSTI.md`), takže `opchor` tu skoro jistě stojí kvůli místu, ne kvůli rostlině. Na f13r.1 je vedle něj ještě `opchy` (popisek f102v2.13), `qopchy`, `dypchy`.
 
 Druhá strana listu: **f13v** má listy kladené přes sebe jako šupiny ve dvou sloupcích a hnědý kořen s prsty. To se kusu f100v.3 podobá zřetelně. Pár f100v #133 ↔ f13v je v rešerši (řádek 32 a C2), tam už je poznamenáno, že slovo je na líci a obrázek na rubu.
+
+![f13v, šupinaté listy a hnědý kořen s prsty](../../data/scans/f13v.jpg)
 
 Verdikt: na vlastních stránkách **nesedí** (0 ze 2). Na druhé straně listu jednou zřetelně (f13v).
 

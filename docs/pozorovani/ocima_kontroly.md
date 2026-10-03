@@ -5,14 +5,14 @@ Psáno 2. 10. 2026. Tři věci, které se nedají spočítat z přepisu a musí 
 Krátce:
 
 1. **Kusy rostlin se stejným popiskem si podobné nejsou.** Ze 19 dvojic se stejným slovem jsou podobné 3, z 19 náhodných dvojic 4.
-2. **Znaky ve sloupci na f66r stojí u řádků textu, skoro jeden na řádek, ale s řádkem nemají nic společného.** Nejsou to první písmena řádků ani písmena z řádků.
-3. **Z deseti nejsilnějších paralelních míst nevypadá jako opis žádné.** Tři jsou „možná“, sedm nic.
+2. **[Znaky ve sloupci na f66r](rada_znacek.md#f66r-stejne-znaky-poradi-neprukazne) stojí u řádků textu, skoro jeden na řádek, ale s řádkem nemají nic společného.** Nejsou to první písmena řádků ani písmena z řádků.
+3. **Z deseti nejsilnějších [paralelních míst](../gramatika/PARALELY.md) nevypadá jako opis žádné.** Tři jsou „možná“, sedm nic.
 
 ## 1. Jsou si kusy rostlin se stejným popiskem podobné?
 
 ### Co jsem brala
 
-Farmaceutický oddíl (f88r–f89v2, f99r–f102v2) má v `docs/popisky/` 225 popisků: 189 u kusu rostliny, 36 u nádoby. Pět z nich nemá v `data/labels/` obdélník a vypadlo (žádný není opakované slovo).
+Farmaceutický oddíl (f88r–f89v2, f99r–f102v2) má v `docs/popisky/` [225 popisků](../../SIFRA.md#popisky): 189 u kusu rostliny, 36 u nádoby. Pět z nich nemá v `data/labels/` obdélník a vypadlo (žádný není opakované slovo).
 
 Slov, která tu stojí aspoň dvakrát, je dvanáct. Počítám i slovo uvnitř víceslovného popisku, stejně jako `docs/popisky/SLOVA.md`:
 
@@ -165,7 +165,7 @@ Ve spodní polovině (řádky 18–32) je znaků 17 na 15 řádků, tedy o dva v
 
 Od řádku 23 dolů znaky stojí o něco výš než řádek a přiřazení může být o jeden řádek posunuté.
 
-Slova v levém sloupci mají vlastní krok, zhruba jedno na dva řádky (rozestupy 130–180 bodů skenu, řádky 60–80). Řádků se nedrží přesně: pět z patnácti stojí mezi dvěma řádky. Na mezery mezi odstavci neberou ohled.
+[Slova v levém sloupci](rada_znacek.md#sloupec-slov-na-f66r) mají vlastní krok, zhruba jedno na dva řádky (rozestupy 130–180 bodů skenu, řádky 60–80). Řádků se nedrží přesně: pět z patnácti stojí mezi dvěma řádky. Na mezery mezi odstavci neberou ohled.
 
 ### Tabulka
 
@@ -270,9 +270,17 @@ U každé dvojice jsem na skenu našla oba řádky a prohlédla okolí (tři ř�
 
 Obě místa jsou uprostřed prvního odstavce stránky (f82r řádky 6–7 z 9, f83v řádky 4–5 z 8) a obě stránky mají vlevo nahoře ženu s trubkou. To ale platí pro většinu stránek lázní. Rozložení se neshoduje: na f82r je řádek rozdělený svislou trubkou uprostřed a řada začíná v levé půlce řádku 6; na f83v začíná až na konci řádku 4 dvěma slovy a pokračuje přes celý řádek 5. Zalomení padne jinam (za `chedol` proti za `qol oly`). Ze čtrnácti zarovnaných míst jsou doslova stejná čtyři (`qol`, `chedol`, `shedy`, a podobné `qokal`), všechno běžná slova lázní.
 
+![řádek f82r.6](../../images/paralely/f82r.6.jpg)
+
+![řádek f83v.4](../../images/paralely/f83v.4.jpg)
+
 ### 2. f76v.8 ↔ f78r.23: nic
 
 Na f76v je řada uvnitř jednoho dlouhého řádku (předposlední řádek prvního odstavce). Na f78r je v úzkém sloupci vlevo od kresby bazénu a láme se přes dva krátké řádky (`roiin okeedy` | `qokeedy kedy qokeey qokedy olol`). Kresba vedle je jiná (žena u okraje proti bazénu se ženami). Společné je vzácné `roiin` a po něm slova na `-keedy`, kterých je tu plná stránka.
+
+![řádek f76v.8 s řadou slov](../../images/paralely/f76v.8.jpg)
+
+![řádek f78r.23 s řadou slov](../../images/paralely/f78r.23.jpg)
 
 ### 3. f106r.19 ↔ f113v.49: nic
 
@@ -290,9 +298,17 @@ Proti: řádky jsou jinak dlouhé (f79r devět slov, f81r šest, protože text o
 
 Čtyři slova na `qo-` za sebou (`qockhedy qodeey qolkeedy qokedy` proti `qokshedy qolkeey qolkeedy qokedy`). Na f76v stojí od druhého slova třetího řádku odstavce, na f79r na začátku předposledního řádku odstavce. U obou je na okraji žena, jako skoro všude. Řada slov na `qo-` je v lázních běžná věc; váhu dělá vzácné `qolkeedy`.
 
+![řádek f76v.18 se čtyřmi slovy na qo-](../../images/paralely/f76v.18.jpg)
+
+![řádek f79r.24 se čtyřmi slovy na qo-](../../images/paralely/f79r.24.jpg)
+
 ### 6. f46v.6 ↔ f76r.23: nic
 
 Jiný druh stránky: f46v je herbář s velkou rostlinou, f76r je stránka samého textu se sloupcem znaků na okraji. Na f46v je řada uvnitř šestého řádku (poslední plný řádek, než se text rozdělí kolem květů). Na f76r se láme přes konec řádku 23 na řádek 24. Stejná slova jsou `shedy olaiin` a `sheedy qokaldy`, mezi nimi na f76r tři slova navíc.
+
+![řádek f46v.6](../../images/paralely/f46v.6.jpg)
+
+![řádek f76r.23](../../images/paralely/f76r.23.jpg)
 
 ### 7. f82r.1 ↔ f102v2.35: možná
 
@@ -300,7 +316,7 @@ Jiný druh stránky: f46v je herbář s velkou rostlinou, f76r je stránka samé
 
 Nejdoslovnější z deseti: `qokeol daiin` … `okeeor cheey`, čtyři slova stejná písmeno od písmene, jen na f82r je mezi nimi navíc `shckhy`. **Na obou místech je řada rozdělená na dvě a dvě ve stejném bodě:** na f82r trubkou, která prochází řádkem, na f102v2 koncem řádku (`… qokeol daiin` | `okeeor cheey …`).
 
-Proti: jsou to dva různé oddíly a dvě různé ruce (lázně, ruka 2; farmacie, ruka 1). f82r.1 je úplně první řádek stránky pod kresbou žen, f102v2.35 je šestý řádek spodního odstavce pod kusy rostlin. Kresby nemají nic společného. `daiin` a `cheey` jsou běžná slova; vzácná jsou `qokeol` a `okeeor`. Jestli jedno místo opisuje druhé, pak přes hranici oddílů a písařů, a to by bylo jediné takové.
+Proti: jsou to dva různé oddíly a dvě různé [ruce](../../PISARI.md) (lázně, ruka 2; farmacie, ruka 1). f82r.1 je úplně první řádek stránky pod kresbou žen, f102v2.35 je šestý řádek spodního odstavce pod kusy rostlin. Kresby nemají nic společného. `daiin` a `cheey` jsou běžná slova; vzácná jsou `qokeol` a `okeeor`. Jestli jedno místo opisuje druhé, pak přes hranici oddílů a písařů, a to by bylo jediné takové.
 
 ### 8. f108v.4 ↔ f111r.40: nic
 
@@ -323,9 +339,13 @@ Proti: na f83r tím začíná nový blok textu (sloupec vpravo od kresby se žen
 
 Různé oddíly a ruce (lázně, ruka 2; recepty, ruka 3). Na f75r je řada v krátkých řádcích vlevo od kresby bazénu a láme se za `dar` (`dshedy qokedy qokeedy qoteey qoteedy dar` | `yshedy chekar …`). Na f108r začíná posledním slovem řádku 9 a pokračuje řádkem 10. Stejná jsou dvě slova (`qoteey`, `chekar`), ostatní jen podobná. Zalomení ani místo na stránce se neshodují.
 
+![řádek f75r.42](../../images/paralely/f75r.42.jpg)
+
+![řádek f108r.9](../../images/paralely/f108r.9.jpg)
+
 ### Co z toho plyne
 
-Výpočet v `docs/gramatika/PARALELY.md` říká, že okopírovaných řad je v knize nejvýš kolem deseti. Prohlídka ten strop snižuje: **žádná z deseti nevypadá jako řádek opsaný i s rozložením.** Tři stojí za pozornost (4, 7, 9) a u všech tří je to stejná věc: krátká řada čtyř až pěti slov, která stojí stejně vůči konci nebo začátku řádku. To se dá číst dvojím způsobem. Buď je to krátký opis, nebo zvyk, která slova stojí na kraji řádku. Druhé čtení sedí s tím, co se o řádcích ví odjinud (řádek se chová jako jednotka a jeho kraje mají vlastní slova).
+Výpočet v `docs/gramatika/PARALELY.md` říká, že okopírovaných řad je v knize nejvýš kolem deseti. Prohlídka ten strop snižuje: **žádná z deseti nevypadá jako řádek opsaný i s rozložením.** Tři stojí za pozornost (4, 7, 9) a u všech tří je to stejná věc: krátká řada čtyř až pěti slov, která stojí stejně vůči konci nebo začátku řádku. To se dá číst dvojím způsobem. Buď je to krátký opis, nebo zvyk, která slova stojí na kraji řádku. Druhé čtení sedí s tím, [co se o řádcích ví odjinud](../../VLASTNOSTI.md#radek-a-odstavec) (řádek se chová jako jednotka a jeho kraje mají vlastní slova).
 
 Podobná kresba kolem obou míst není ani u jedné dvojice nad rámec toho, že stránky téhož oddílu vypadají podobně.
 

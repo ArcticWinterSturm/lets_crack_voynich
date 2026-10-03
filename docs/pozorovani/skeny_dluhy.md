@@ -5,11 +5,11 @@
 ## Shrnutí
 
 - **Sken f49v existuje ve dvojnásobném rozlišení** (2935 × 3769 bodů místo 1500 × 1926) a je stažený v `data/scans/f49v_full.jpg`. Znak ve sloupci má teď 20 až 45 bodů místo deseti. Pro f66r služba víc nedá: 2793 × 3707 jsme už měli.
-- **Rozhodnuto: `e` ze sloupce f49v není znak z 16. místa řady na f57v.** Ve třech čitelných výskytech je to malé kulaté `c` bez dlouhého rovného horního tahu. Čtvrtý výskyt (řádek 5) je drobná značka poloviční velikosti a poznat nejde.
+- **Rozhodnuto: `e` ze sloupce f49v není znak z 16. místa [řady](rada_znacek.md) na f57v.** Ve třech čitelných výskytech je to malé kulaté `c` bez dlouhého rovného horního tahu. Čtvrtý výskyt (řádek 5) je drobná značka poloviční velikosti a poznat nejde.
 - **Rozhodnuto: oblouček ze sloupce f49v nemá v řadě na f57v partnera.** Tři výskyty jsou navíc tři různé tvary (čistý oblouk, oblouk se zoubkem jako trojka, skoro zavřený kroužek).
 - **Rozhodnuto zčásti: číslice 1 až 5 na f49v mají tvary foliace, ne tvary značek složek.** Čtyřka je vzpřímená a otevřená, pětka je vlnovka s praporkem, trojka má rovný vršek, dvojka je ležaté „z“. Přesně tak vypadají číslice v číslech listů. Značky složek na týchž listech píší čtyřku smyčkou a pětku jako háček, tedy starším způsobem. Odstín je hnědý jako u sloupce, tah je o něco tenčí. Další číslice na okraji nejsou.
-- **Potvrzeno: přiřazení slov ke znakům na f66r.** Dvanáct slov z patnácti sedí jednoznačně, tři jsou na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Konstanta `PLACE` zůstává, jak byla. Čísla testu se nemění ani při žádné ze sousedních variant: 4 z 15, při novém rozdání 1,7, stejně nebo víc ve 3 %.
-- **Stupnice v kresbách spočítané.** f67r2: 12 dlouhých „hřebenů“ a nejméně 23 krátkých skupin po 2 až 4 čárkách, počty nerostou a neopakují se pravidelně. f67v: 24 viditelných rámečků, v každém čtyři značky do kříže, žádná písmena. Rozety: malý kruh má 8 skupin po třech čárkách, řada kroužků na stopkách má 8 až 9 kroužků (ne 6). f70r1: 9 kroužků. f69r: 6 znaků v 6 polích a navíc pruh se šesti skupinami čárek, který dosud nikdo nepopsal.
+- **Potvrzeno: přiřazení slov ke znakům na f66r.** Dvanáct slov z patnácti sedí jednoznačně, tři jsou na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Konstanta `PLACE` zůstává, jak byla. [Čísla testu se nemění](rada_znacek.md#sloupec-slov-na-f66r) ani při žádné ze sousedních variant: 4 z 15, při novém rozdání 1,7, stejně nebo víc ve 3 %.
+- **Stupnice v kresbách spočítané.** f67r2: 12 dlouhých „hřebenů“ a nejméně 23 krátkých skupin po 2 až 4 čárkách, počty nerostou a neopakují se pravidelně. f67v: 24 viditelných rámečků, v každém čtyři značky do kříže, žádná písmena. [Rozety](../popisky/fRos.md): malý kruh má 8 skupin po třech čárkách, řada kroužků na stopkách má 8 až 9 kroužků (ne 6). f70r1: 9 kroužků. f69r: 6 znaků v 6 polích a navíc pruh se šesti skupinami čárek, který dosud nikdo nepopsal.
 - **Nerozhodnuto:** kdo a kdy psal číslice na f49v (tvar ukazuje na ruku foliace, inkoust ne); počty zoubků v hřebenech f67r2 jsou s nejistotou o jeden; úsek 250° až 283° prstence f67r2 je nečitelný; dva rámečky f67v jsou schované v přehybu.
 
 ## A. Lepší skeny
@@ -161,7 +161,7 @@ Tabulka `LINE` ve skriptu se tedy u znaků 26 a 32 liší od měření o jeden �
 
 ![f67r2, vnější prstenec narovnaný do šesti pásů po 60°; červená čísla jsou úhly](../../images/znacky/f67r2_prstenec_narovnany.jpg)
 
-Popis v `okraje_skenu.md` byl nepřesný. Čárky nestojí v jednom prstenci střídavě s červenými slovy; červená slova tvoří vlastní prstenec uvnitř a pás se značkami běží souvisle vně. V pásu jsou čtyři druhy prvků:
+Popis v `okraje_skenu.md` byl nepřesný. Čárky nestojí v jednom prstenci střídavě s [červenými slovy](../popisky/f67r2.md); červená slova tvoří vlastní prstenec uvnitř a pás se značkami běží souvisle vně. V pásu jsou čtyři druhy prvků:
 
 - **krátká skupina:** vodorovná čárka, přes ni 2 až 4 svislé čárky;
 - **hřeben:** dlouhý blok, na obou koncích 2 až 5 svislých čárek, mezi nimi dvě řady drobných šikmých zoubků nebo kroužků nad sebou;
@@ -208,7 +208,7 @@ Popis v `okraje_skenu.md` byl nepřesný. Čárky nestojí v jednom prstenci st�
 | 24 (243°) | čárky; dolní okraj uříznutý | 3 viditelné |
 
 - Řada počtů po obvodu: 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 4, (přehyb), 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 5, 3+. Počet je stálý, čtyři; odchylky jsou zdvojené čárky ve čtyřech rámečcích.
-- **Proti řadě sedmnácti z f57v: nic společného.** Značky v rámečcích nejsou písmena. Smyčky v prvních deseti rámečcích připomínají `o` nebo `y` jen tím, že mají očko; v dalších čtrnácti je táž figura nakreslená čtyřmi čárkami. Je to opakovaný obrázek (čtverec se čtyřmi výstupky dovnitř), ne zápis.
+- **Proti [řadě sedmnácti](rada_znacek.md) z f57v: nic společného.** Značky v rámečcích nejsou písmena. Smyčky v prvních deseti rámečcích připomínají `o` nebo `y` jen tím, že mají očko; v dalších čtrnácti je táž figura nakreslená čtyřmi čárkami. Je to opakovaný obrázek (čtverec se čtyřmi výstupky dovnitř), ne zápis.
 
 ### Rozety, levá dolní čtvrtina: malý kruh
 
@@ -216,7 +216,7 @@ Popis v `okraje_skenu.md` byl nepřesný. Čárky nestojí v jednom prstenci st�
 
 - Mezi dvěma kružnicemi obvodu je **8 skupin** po 45°: nahoře, vpravo nahoře, vpravo, vpravo dole, dole, vlevo dole, vlevo, vlevo nahoře.
 - Řada počtů od horní skupiny ve směru hodin: **3, 3, 3, 3 nebo 4, 3, 3, 3, 3.** Skupina vpravo dole je slitá a čtvrtou čárku nevyloučím. Celkem 24, nebo 25 čárek.
-- Uvnitř je značka ze dvou tahů do pravého úhlu se smyčkou nahoře a kroužkem na konci vodorovného tahu. Kolem kruhu stojí krátká slova.
+- Uvnitř je značka ze dvou tahů do pravého úhlu se smyčkou nahoře a kroužkem na konci vodorovného tahu. Kolem kruhu stojí [krátká slova](../popisky/fRos.md).
 
 ### Rozety, pravý horní roh: řada kroužků na stopkách
 

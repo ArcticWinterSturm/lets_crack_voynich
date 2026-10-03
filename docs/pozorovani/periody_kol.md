@@ -2,7 +2,7 @@
 
 > !! **Kolo v textu vidět není.** V žádné ruce, v žádné části slova (přední kus, počet `e`, zadní kus) a v žádné skupině (slova, první slova řádků, řádky se stejným písmenem, archy) nevyšla perioda od 2 do 40: nejvyšší skóre je 4,1 při prahu 5 a kontroly bez kola dávají až 4,5. Test by přitom našel kolo krokované po slově nebo po řádku, které působí aspoň na polovinu slov, s P = 4, 6, 12 i 17 pokaždé a dvě kola naráz taky; kolo krokované po archu nebo jen na řádcích s jedním písmenem test neuvidí, na to je v rukopisu málo kroků.
 
-*Pozorování, 3. 10. 2026. Otázka RemoteFox: kolo, které se pootočí o krok po každém slově, po řádku nebo po archu, nechá v textu periodu; je v rukopisu vidět? Skript `scripts/wheel_periods.py`, výpis `data/wheel_periods_run.txt`. Měřeno na textu odstavců rukou 1, 2 a 3 v přepisu `data/ZL3b-n.txt`; slovo rozdělené na přední kus, počet `e` a zadní kus jako v `docs/pozorovani/krouzky.md`. Test navazuje na test periody u otočné mřížky (`docs/hypotezy_agenti/mechanismus.md`, skupina (f)).*
+*Pozorování, 3. 10. 2026. Otázka RemoteFox: kolo, které se pootočí o krok po každém slově, po řádku nebo po archu, nechá v textu periodu; je v rukopisu vidět? Skript `scripts/wheel_periods.py`, výpis `data/wheel_periods_run.txt`. Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`; slovo rozdělené na přední kus, počet `e` a zadní kus jako v `docs/pozorovani/krouzky.md`. Test navazuje na [test periody u otočné mřížky](../hypotezy_agenti/mechanismus.md#test-periody-jde-mrizka-poznat) (`docs/hypotezy_agenti/mechanismus.md`, skupina (f)).*
 
 ## Jak se hledá
 
@@ -13,7 +13,7 @@ Kolo s P polohami, které se po každém slově (řádku, archu) pootočí o kro
 - **slova:** každé slovo v pořadí čtení (kolo krokované po slově);
 - **řádky:** jen první slovo každého řádku, řádek po řádku (kolo krokované po řádku);
 - **písmeno:** jen první slova řádků, které začínají týmž znakem (`y`, `d`, `s`, `o`, `q`, `ch`, `sh`), každý znak zvlášť (kolo krokované jen na takovém řádku);
-- **archy:** každý arch jako podíly patnácti nejčastějších kusů (kolo krokované po archu).
+- **archy:** [každý arch](../../EXPERIMENTY.md#je-jednotkou-arch-pergamenu) jako podíly patnácti nejčastějších kusů (kolo krokované po archu).
 
 Řady slov, řádků a písmen začínají na každém archu znovu; dvojice přes hranici archu se nepočítají.
 
@@ -113,7 +113,7 @@ Nic nepřejde práh a nejlepší P skáče bez řádu (32, 26, 11, 30, 28, 36, 3
 | ruka 3, přední kus | +0,067 | +0,000 ± 0,012 | +0,089 ± 0,022 (14 z 20) | +0,204 / +0,106 / +0,071 |
 | ruka 3, zadní kus | +0,057 | +0,007 ± 0,007 | +0,075 ± 0,018 (17 z 20) | +0,201 / +0,077 / +0,074 |
 
-Rukopis je nad zamíchaným textem, ale přesně tam, kam ho dostanou náhodné obliby dvojic sousedních slov bez jakéhokoli kruhu (vazba sousedů 0,04 až 0,15 bitu, přední kus nese šev). Je to stejný výsledek jako test T6 u začátků řádků: kruh se nepotvrdil, obliba dvojic stačí. Kolo, které by posunulo o krok aspoň čtvrtinu slov, by dalo +0,19 až +0,22, nad všemi oblibami (nejvýš +0,13); to je vyloučené.
+Rukopis je nad zamíchaným textem, ale přesně tam, kam ho dostanou náhodné obliby dvojic sousedních slov bez jakéhokoli kruhu (vazba sousedů 0,04 až 0,15 bitu, přední kus nese [šev](../../VLASTNOSTI.md#sev-mezi-slovy)). Je to stejný výsledek jako test T6 u začátků řádků: kruh se nepotvrdil, obliba dvojic stačí. Kolo, které by posunulo o krok aspoň čtvrtinu slov, by dalo +0,19 až +0,22, nad všemi oblibami (nejvýš +0,13); to je vyloučené.
 
 ## Grafy
 

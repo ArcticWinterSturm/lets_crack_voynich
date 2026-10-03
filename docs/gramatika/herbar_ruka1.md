@@ -1,8 +1,8 @@
 # První gramatika: herbář, ruka 1 (f1r – f38r)
 
-Čteno očima po úsecích asi 150 řádků, celá kapitola popořadě. Žádné počítání strojem: "vždy / většinou / často / občas / jednou" znamená "co jsem při čtení viděl". Postoj: "předpokládejme, že je to jazyk zapsaný tak, jak stojí". Kde to přestává jít, je to řečeno.
+[Čteno očima po úsecích](../pozorovani/cast_1.md) asi 150 řádků, celá kapitola popořadě. Žádné počítání strojem: "vždy / většinou / často / občas / jednou" znamená "co jsem při čtení viděl". Postoj: "předpokládejme, že je to jazyk zapsaný tak, jak stojí". Kde to přestává jít, je to řečeno.
 
-Rozsah: stránky ruky 1 (jazyk A). Stránky ruky 2 (f26r–f26v, f31r–f31v, f33r–f34v) mají jinou sadu koncovek (`-edy`, `-chdy`, `ar aiin`) a do tabulek je nepočítám; používám je jen jako kontrast. Folio f12 v souboru není.
+Rozsah: stránky [ruky 1](../../PISARI.md) ([jazyk A](../../RUKOPIS.md#dve-podoby-textu-a-a-b)). Stránky ruky 2 (f26r–f26v, f31r–f31v, f33r–f34v) mají jinou sadu koncovek (`-edy`, `-chdy`, `ar aiin`) a do tabulek je nepočítám; používám je jen jako kontrast. Folio f12 v souboru není.
 
 Značení tříd, které používám v celém textu:
 
@@ -94,7 +94,9 @@ Ostatní K: buď enklitiky, nebo jen rozpadlá slova. Jistota: velká, že K nej
 
 ### Popisky
 
-`ytoail` (f2r.14), `ios an on` (f2r.15), `dd` (f11v.5), `oteeeon oiil` (f17r.13). Do žádné třídy nezapadají: `ios`, `on`, `oteeeon`, `oiil`, `ytoail` mají konce (`-os` po `i`, `-on`, `-il`), které v textu skoro nejsou. Kdyby popisek byl jméno rostliny, čekal bych ho v textu stránky; není tam (jen `an` f2r.12 a `ddy` f11v.6).
+`ytoail` (f2r.14), `ios an on` (f2r.15), `dd` (f11v.5), `oteeeon oiil` (f17r.13). Do žádné třídy nezapadají: `ios`, `on`, `oteeeon`, `oiil`, `ytoail` mají konce (`-os` po `i`, `-on`, `-il`), které v textu skoro nejsou. [Kdyby popisek byl jméno rostliny](../../HYPOTEZY.md#popisky-jako-jmena-cisla-nebo-nazvy), čekal bych ho v textu stránky; není tam (jen `an` f2r.12 a `ddy` f11v.6).
+
+![f2r: herbářová stránka s popiskem u pravého okraje](../../data/scans/f2r.jpg)
 
 ---
 
@@ -332,6 +334,8 @@ Otvírák `sho`; `daiin` zdvojené; poslední dvě slova liší se jen koncovkou
 [G `fachys` f+a+ch+y+s ?] [`ykal`] [`ar` K] [`ataiin` ?] [`shol` A] [`shory` A] [`cthres` ?] [`y` K] [`kor` B] [`sholdy` A]
 `fachys`, `ataiin` (`a-` jako začátek jinde není), `cthres` (`-res` jinde není) do tabulek nepatří. První řádek rukopisu je nejhorší z celé kapitoly.
 
+![f1r: první stránka rukopisu](../../data/scans/f1r.jpg)
+
 **26. f6v.4** `y shckhy ytchoy s os y jajy dchy dey okody ytody`
 [`y` K] [`shckhy` C] [`ytchoy` B] [`s` K] [`os` K] [`y` K] [`jajy` ?] [`dchy` A] [`dey` D] [`okody` B] [`ytody` B]
 Čtyři osamělé kusy za sebou (`s os y`), `jajy` s písmenem, které jinde není. Gramatika jen jmenuje, nic nespojuje.
@@ -486,12 +490,12 @@ Pozn.: pro "`y` + věž" (`ykchy`, `ytchy`, `ytaiin`, `ytor`, `ytol`) pravidlo n
 2. **Funkční slova na pevných místech.** Mám jedno (`daiin`) a jednoho kandidáta na spojku (`s`). Chybí cokoli, co by se chovalo jako předložka s pevným pádem po sobě, zápor, sloveso "být", zájmeno. `daiin` stojí před čímkoli a po čemkoli a klidně dvakrát až třikrát za sebou.
 3. **Slovosled, který něco rozlišuje.** `shor cthol cthol shor` (f28r.3), `chol chor` i `chor chol` (f2v.6), `qokchy qotchy` i `qotchy qokchy` (f24r.12, f32r.5), `dain daiin` i `daiin dain`. Nenašel jsem dvojici, kde by obrácené pořadí bylo vyloučeno.
 4. **Okolí, které vynucuje tvar.** Hledal jsem pro každou koncovku pozici, kde může stát jen ona. Našel jsem to jen pro pozice v řádku a odstavci (P1, P3, P4, P5, P11), nikdy pro pozici vůči jinému slovu. Pád, čas ani osoba tedy doložit nejdou.
-5. **Formule herbáře.** Nic jako "jméno rostliny + vlastnosti". První slovo stránky není jedinečné (je to běžné slovo s věží, P2). Slova z popisků se v textu stránky nenajdou. Žádná stránka nemá slovo, které by se na ní vracelo a jinde chybělo, a tak se dalo brát za jméno; vrací se na ní koncovka, ne slovo. Mezi stránkami se neopakuje žádná věta o třech a více slovech na stejném místě stránky (kromě f6r.13 / f6v.13 `yodaiin cthy`).
+5. **Formule herbáře.** Nic jako "jméno rostliny + vlastnosti". První slovo stránky není jedinečné (je to běžné slovo s věží, P2). [Slova z popisků se v textu stránky nenajdou](../../EXPERIMENTY.md#odkazuji-popisky-na-text-vlastni-stranky). Žádná stránka nemá slovo, které by se na ní vracelo a jinde chybělo, a tak se dalo brát za jméno; vrací se na ní koncovka, ne slovo. Mezi stránkami se neopakuje žádná věta o třech a více slovech na stejném místě stránky (kromě f6r.13 / f6v.13 `yodaiin cthy`).
 6. **Slovník úměrný textu.** Skoro všechna slova jsou skládačka z malého počtu začátků, věží a koncovek; tabulky v oddílu 2 jsou skoro plné. V jazyce by většina buněk byla prázdná, protože kmeny si nesou význam a ne každý kmen bere každou koncovku. Tady kmenů v běžném smyslu skoro není: `ch`, `sh`, `cth`, `d`, `s`, nic.
 
 ### 7.2 Co jsem našel a jazyk by mít neměl
 
-1. **Tvar slova závisí na místě na stránce.** `p`/`f` v prvním řádku odstavce (P3), `y-`/`o-` před `ch` na začátku řádku (P4, P5), `-m`/`-g` na konci řádku (P11). Řádky jsou přitom různě dlouhé podle toho, kolik místa nechala kresba (oddíl 5.2), takže "začátek řádku" není začátek věty. Jazyk může mít pauzové tvary na konci verše; nemá je na konci libovolně zalomeného řádku prózy. Jediné jazykové vysvětlení by bylo, že text je seznam a každý řádek je položka; proti tomu svědčí vracející se úseky, které přes zlom řádku pokračují (oddíl 5.1).
+1. **Tvar slova závisí na místě na stránce.** `p`/`f` v prvním řádku odstavce (P3), `y-`/`o-` před `ch` na začátku řádku (P4, P5), `-m`/`-g` na konci řádku (P11). Řádky jsou přitom různě dlouhé podle toho, kolik místa nechala kresba (oddíl 5.2), takže "začátek řádku" není začátek věty. Jazyk může mít pauzové tvary na konci verše; nemá je na konci libovolně zalomeného řádku prózy. Jediné jazykové vysvětlení by bylo, že [text je seznam a každý řádek je položka](../../EXPERIMENTY.md#je-radek-zaznam-s-policky); proti tomu svědčí vracející se úseky, které přes zlom řádku pokračují (oddíl 5.1).
 2. **Koncovka je věcí stránky** (barva stránky, oddíl 5.2). Téma stránky by měnilo slova, ne koncovky.
 3. **Opakování.** `chol chol chol` (f8v.8), `dy dy dy` (f14v.6), `daiin daiin` na šesti místech, `shol kaiin shol kaiin` (f8r.19), `cheor chey cheor chey` (f30r.11). Jednotlivě to jazyk snese; v této hustotě ne.
 4. **Řádky, které jsou výpisem tvarů.** `yees ykchol oty ytor ytar ytchor ytaiin` (f19v.13), `sholdy doldy doldaiin` (f18r.7), `chok choty chotey` (f1r.27), `otal … ytal … tal` (f13v.9), `sho kcho tcho ctho` (f30v.7), `sho tsho chotshol` (f21v.6), `chain daiin chain dan` / `chan chaiin qotchain` (f25r.3–4), `cthol cthy cthd` (f7v.2). Slovo se tu mění po jednom kroku tabulky. To je chování toho, kdo tabulku prochází, ne toho, kdo něco sděluje.

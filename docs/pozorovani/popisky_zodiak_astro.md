@@ -34,7 +34,7 @@ Co jsem viděl:
 
 - **Jeden kmen v obměnách.** Vnější prstenec: `otalalg`, `otald`, `otaldar`, `otaly`, `otal arar`, `otaldy`, tedy šestkrát `otal` s jiným koncem. Vedle toho řada `oty`, `oky ody`, `oty ar`, `otody`, `okody`, `okydy`. Vnitřní prstenec od 10:00 do 4:00: `otar am`, `otar al`, `otalar`, `otalam`, `dolaram`, `okaram`. To je šest popisků za sebou složených ze tří kousků (`otar/otal/ok`, `ar/al`, `am/al/ar`) v různém pořadí.
 - **Oblečená a nahá postava se ve slově neliší.** Oblečené vpravo mají `otody`, `otald`, `otaldar`, `okody`; nahé vlevo `otaldy`, `okeoly`, `okydy`. Tytéž kmeny, tytéž konce.
-- **Vnitřní prstenec končí na `-am`.** Pět z deseti (`otar am`, `otalam`, `dolaram`, `okaram`, a `opysam` venku). `-am` je v běžném textu koncovka konce řádku. Popisek se tu chová jako krátký řádek.
+- **Vnitřní prstenec končí na `-am`.** Pět z deseti (`otar am`, `otalam`, `dolaram`, `okaram`, a `opysam` venku). `-am` je v běžném textu [koncovka konce řádku](../../EXPERIMENTY.md#am-a-g-na-konci-radku). Popisek se tu chová jako krátký řádek.
 - **Nejkratší popisky jsou tam, kde je nejmíň místa.** Nahoře (f70v2.5 až f70v2.7) jsou postavy namačkané a slova jsou `oty`, `oky ody`, `oty ar`, psaná do dvou řádků mezi sudy.
 
 ![f70v2, popisek 4](../../images/popisky/f70v2_4.jpg)
@@ -104,7 +104,7 @@ Slova horní řady: `otaly`, `chockhy`, `otedy`, `yteeody`. Vnější prstenec: 
 
 Co jsem viděl:
 
-- **Jiné koncovky než na předchozích třech stránkách.** Místo `-al`, `-ar`, `-am` je tu `-edy`, `-eedy`, `-eody`, `-eey`: `otedy`, `okeody`, `oteedyl`, `ykeedy`, `okeey`, `okeedy`, `oteedyy`, `okeeody`, `oyteedy`. To je přesně rozdíl mezi podobou A a B běžného textu. Stejný posun má text kruhů: f73r.5 má `chepchey`, `cheteey`, `chedar`, f73r.22 `chopchedy`. Popisky tedy jdou s módou koncovek své stránky.
+- **Jiné koncovky než na předchozích třech stránkách.** Místo `-al`, `-ar`, `-am` je tu `-edy`, `-eedy`, `-eody`, `-eey`: `otedy`, `okeody`, `oteedyl`, `ykeedy`, `okeey`, `okeedy`, `oteedyy`, `okeeody`, `oyteedy`. To je přesně rozdíl mezi [podobou A a B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) běžného textu. Stejný posun má text kruhů: f73r.5 má `chepchey`, `cheteey`, `chedar`, f73r.22 `chopchedy`. Popisky tedy jdou s módou koncovek své stránky.
 - **Tatáž slova jako nejběžnější slova lázní a receptů.** `otedy` (130 řádků), `okeedy` (100), `okeey` (144), `chdy` (127), `oky` (86), `otal` (120), `kar` (55), `ar`. Deset ze třiceti popisků patří k nejčastějším slovům knihy.
 - **Dvě sousední postavy se stejným slovem.** `otaly` má první postava horní řady (f73r.1, poloha 11:15) i první postava vnějšího prstence přímo pod ní (f73r.6, poloha 11:00).
 - **Krátká slova v těsném místě.** Vlevo ve vnitřním prstenci, kde jsou postavy malé a natěsnané, stojí `chek`, `ar`, `kar` (f73r.29 až f73r.31).
@@ -152,7 +152,7 @@ Co jsem viděl:
 - **Slovo výseče v textu jiné výseče.** `ofar` (slovo sedmé výseče, f67r2.34) stojí v textu čtvrté výseče (f67r2.24: `sodar ofar ar`).
 - **Dvě hvězdy z f68r1 v textu výsečí.** `chocfhy` je hvězda f68r1.12 a jinak stojí v celé knize jen jednou, ve třetí výseči (f67r2.20: `chocfhy saral`). `ockhy` je hvězda f68r1.21 a stojí v desáté výseči (f67r2.42: `sosho chos ockhy`). Obě stránky jsou na témž listu. Tohle je nejbližší věc ke „jménu, o kterém text mluví“, kterou jsem našel.
 
-Kam vedou slova do textu: `ykchy` (21 řádků, 19 v herbáři), `kchy` (33, z toho 31 v herbáři), `kchey` (21), `okchy` (24, 16 v herbáři), `chky` (14). Červená slova venku jsou běžná slova herbáře podoby A. Jako jména dvanácti čehokoli by v herbáři neměla co dělat.
+Kam vedou slova do textu: `ykchy` (21 řádků, 19 v herbáři), `kchy` (33, z toho 31 v herbáři), `kchey` (21), `okchy` (24, 16 v herbáři), `chky` (14). Červená slova venku jsou běžná slova herbáře [podoby A](../../RUKOPIS.md#dve-podoby-textu-a-a-b). Jako jména dvanácti čehokoli by v herbáři neměla co dělat.
 
 ### f68r1, hvězdy se jmény
 
@@ -277,7 +277,7 @@ Proti: hodnot je moc. Na f71r je patnáct popisků a patnáct různých slov, je
 
 Pro: malý počet kousků, které se skládají (`otar`/`otal` + `ar`/`al` + `am`), připomíná skládání číslovek.
 
-Proti: řada nepostupuje. `okal`, `okaly`, `okal` za sebou; `otaly` dvakrát vedle sebe. Projekt to má změřené (`docs/FAKTA.md` I18) a čtení to potvrzuje.
+Proti: řada nepostupuje. `okal`, `okaly`, `okal` za sebou; `otaly` dvakrát vedle sebe. [Projekt to má změřené](../../EXPERIMENTY.md#jsou-popisky-zodiaku-ciselna-rada-stupne-dny) (`docs/FAKTA.md` I18) a čtení to potvrzuje.
 
 ### Odkaz do textu kruhu (popisek je slovo z textu, který běží kolem)
 

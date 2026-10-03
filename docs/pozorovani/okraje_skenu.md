@@ -1,6 +1,6 @@
 # Okraje skenů: značky mimo text a kresbu
 
-*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít na okrajích a mimo text značky, které by mohly být zapsané nastavení pomůcky (řada značek, počítadlo, klíč u řádků), nebo získat jistotu, že tam nejsou. Skeny `data/scans/`, výřezy `images/znacky/`. Je to popis toho, co je vidět, ne výklad.*
+*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít na okrajích a mimo text značky, které by mohly být zapsané nastavení pomůcky ([řada značek](rada_znacek.md), počítadlo, klíč u řádků), nebo získat jistotu, že tam nejsou. Skeny `data/scans/`, výřezy `images/znacky/`. Je to popis toho, co je vidět, ne výklad.*
 
 > !! **Kandidát.** Nový sloupec značek u řádků na okraji běžné textové stránky se nenašel. Mimo známá místa (f49v, f57v, f66r, f76r) jsou značky s povahou řady nebo stupnice jen uvnitř kreseb: prstenec s dílky na f67r2, prstenec s rámečky po čtyřech znacích na f67v, malý kruh s dílky na rozetách, řady kroužků na f70r1 a na rozetách, a malé rámečky nebo žebříčky na začátku textových prstenců (f68v, f72r3, f85r2, f86v4, rozety).
 
@@ -8,7 +8,7 @@
 
 Ve složce je 213 skenů. Prohlédl jsem 207 z nich: 187 jednoduchých stránek celých, zmenšených na šířku 1500 px (písmo má pak výšku asi 15 až 25 px, jednotlivý znak je čitelný), a 18 skládaných listů rozřezaných na 59 dlaždic o výšce 2000 px (rozety 4000 px). K tomu vnitřní stranu předních desek a zadní předsádku. Šest skenů vazby (desky zvenku, hřbet, ořízky) jsem neprohlížel.
 
-Původní plán byl skládat jen okrajové pruhy. Ukázalo se, že celá stránka v šířce 1500 px se dá číst najednou, takže jsem viděl i vnitřek stránek, ne jen okraje. To je důležité pro bod o pomůckách v kresbách.
+Původní plán byl skládat jen okrajové pruhy. Ukázalo se, že celá stránka v šířce 1500 px se dá číst najednou, takže jsem viděl i vnitřek stránek, ne jen okraje. To je důležité pro bod o [pomůckách v kresbách](skeny_dluhy.md#c-stupnice-v-kresbach).
 
 Postup: první průchod po celých stránkách, zápis všeho, co není běžný text ani kresba. Druhý průchod: 70 výřezů z původních skenů v plném rozlišení na místech, která v prvním průchodu vypadala jako značka. Většina z nich se ve zvětšení ukázala jako skvrna, červotoč, prosvítající text nebo písmo sousedního listu.
 
@@ -101,6 +101,8 @@ Jistota znamená, jak jistě tam ta věc je a jak jistě ji čtu, ne co znamená
 **Značka začátku v textovém prstenci.** Malý rámeček, čtvereček nebo žebříček stojí na obvodu kruhu tam, kde text prstence začíná a končí: f68v, f72r3, f85r2, f86v4 a nejméně dvakrát na rozetách. Je to stejný druh věci na pěti listech. Na f70r1 má stejné místo řadu 9 kroužků.
 
 **Dílky po obvodu.** Tři místa mají obvod rozdělený na úseky se značkami místo slov: f67r2 (čárky ve skupinách, 12 úseků), f67v (rámečky se znaky) a malý kruh na rozetách (skupiny po třech čárkách). Spolu s f57v jsou to čtyři kruhy, kde po obvodu stojí jednotlivé značky.
+
+![f57v, čtyři prstence značek a slov kolem středu](../../images/cisla/f57v_kruhy.jpg)
 
 **Jednotlivé znaky u řádků.** Jen f49v, f66r, f76r a slaběji f75v. Na žádné další stránce jsem sloupec znaků před řádky ani za nimi neviděl.
 

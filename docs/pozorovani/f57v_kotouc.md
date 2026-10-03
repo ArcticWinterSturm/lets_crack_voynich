@@ -146,6 +146,8 @@ Místo je zapsané jako opakování a pořadí v řadě (2.13 je třinácté mí
 
 Pro každé ze sedmnácti míst řady čtyři slova, která proti němu stojí ve čtyřech opakováních.
 
+![f57v, čtyři opakování řady; červené čárky značí začátky čtvrtin](../../images/cisla/f57v_ctvrtiny.jpg)
+
 **První prstenec (vně):**
 
 | místo | značka | 1. opakování | 2. opakování | 3. opakování | 4. opakování |
@@ -215,6 +217,8 @@ Všechny posuny (počet shod ze 102; pořadí: stejné slovo / stejný první zn
 
 Na skenu čtu 35 kusů: `o v l r m aiin d @170; c f s y l k x l r @171; ar o r a t l s d y dar teodar otodal sheky oteeody x s l`. Jednotlivých znaků je 28, slov 7 (`aiin`, `ar`, `dar`, `teodar`, `otodal`, `sheky`, `oteeody`). Posledních pět slov stojí za sebou mezi 161° a 269° a zabírají skoro celou třetí a čtvrtou čtvrtinu; jednotlivé znaky jsou v první a druhé čtvrtině a pak tři na konci.
 
+![f57v, jednotlivé znaky čtvrtého prstence na skenu](../../images/cisla/f57v_ctvrty_prstenec.jpg)
+
 - **Opakovaná řada v něm není.** Jediná dvojice, která se vrací, je `l r` (dvakrát; potřetí `l` a znak, který přepis čte `s` nebo `r`). Trojice se neopakuje žádná.
 - **Pořadí druhého prstence nedrží.** Místa jeho znaků v řadě sedmnácti jsou 1, 5, 2, 4, 8, 3, 13, 16, 9, 15, 2, 7, 6, 2, 4, 14, 1, 4, 11, 2, 3, 15, 6, 2. Nejdelší kus ve vzestupném pořadí má tři znaky.
 - **Zásoba znaků je táž.** Z 28 jednotlivých znaků jich 24 stojí i v druhém prstenci, včetně vzácných `@170;`, `@171;`, `x`, `v`, `c`. Mimo zásobu jsou `s` (třikrát; přepis váhá mezi `s` a `r`) a `a`.
@@ -269,7 +273,7 @@ Každý prstenec má vlastní čárku a ty neleží na jednom paprsku: jdou šik
 - **Dvě ruce sahají k vnitřní kružnici:** horní postava na 37° a dolní na 215°. Ve čtvrtém prstenci je nad nimi znak `l` (35° až 41°) a slovo `otodal` (203° až 224°). Ve druhém prstenci je na 34° až 43° šestnácté a sedmnácté místo prvního opakování a na 215° až 218° sedmnácté místo třetího opakování. Obě ruce tedy míří 3° až 6° před konec opakování řady, a jsou přesně proti sobě (178° od sebe). Pravá a levá postava takovou ruku nemají. Dvě shody ze dvou jsou málo; při okně 8° kolem hranice vyjde taková dvojice náhodou asi ve 3 % případů, a hledal jsem ji až po prohlédnutí obrázku.
 - **Žádná ruka nesahá na druhý prstenec** ani přes vnitřní kružnici. Nic v rukou nevypadá jako ukazovátko; předmět v ruce pravé postavy je kulatý, bez stopky.
 
-**Osm nápisů** je dvojího druhu a v přepisu to odpovídá značkám `@Ro` a `@L0`:
+**[Osm nápisů](../popisky/f57v.md)** je dvojího druhu a v přepisu to odpovídá značkám `@Ro` a `@L0`:
 
 | nápis | lokus | poloha | směr | k čemu míří |
 |---|---|---|---|---|

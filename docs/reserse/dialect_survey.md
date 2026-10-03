@@ -1,6 +1,6 @@
 # Rešerše: která románská nářečí 1350-1500 mají rysy F1-F6
 
-Vstup: `writeup_sandhi.md` (Voynich: vkládání samohlásky podle konce předchozího slova, skoro žádné `-s`/`-t`, hodně konců na n/l/r).
+Vstup: `writeup_sandhi.md` (Voynich: [vkládání samohlásky podle konce předchozího slova](../pozorovani/hranice_slov.md), skoro žádné `-s`/`-t`, hodně konců na n/l/r).
 Datum: 30. 9. 2026.
 
 ## 0. Jak číst značky a co je ověřeno
@@ -79,7 +79,7 @@ Průsečík: **romagnolština/emilsko-romaňolské pomezí** (drží F3, F4 [V],
 
 **Top 3 (podle nejlepšího profilu pro váš problém):**
 
-1. **Toskánština (14. st., florentská/pisánská/lucká).** F1 Y, F3 Y, F6 Y, F4 P (jen troncamento), F2 P, F5 N. Jediná, kde je sandhi doložené **v pravopisu** dobových textů (*in iscuola*, *a llui*). Slabina: konce na n/l/r nejsou tak četné jako ve Voynichu (17 % vs. 50-60 %, viz writeup, sekce 7).
+1. **Toskánština (14. st., florentská/pisánská/lucká).** F1 Y, F3 Y, F6 Y, F4 P (jen troncamento), F2 P, F5 N. Jediná, kde je sandhi doložené **v pravopisu** dobových textů (*in iscuola*, *a llui*). Slabina: konce na n/l/r nejsou tak četné jako ve Voynichu (17 % vs. 50-60 %, viz [writeup, sekce 7](../pozorovani/hranice_slov.md#7-koncove-hlasky)).
 2. **Romagnolština (a Emilian-Romagnol pomezí).** F3 Y, F4 Y (Bafile 2001 [V]), F6 P (na linii, [U]), F1 N (paragoge místo prostheze [V snippet]), F2 P, F5 ?. Nejlepší kandidát na „konce" + slabá stopa sandhi. Slabina: F1 chybí v ověřených zdrojích; není doloženo, že by prostheze podle souseda v romagnolštině existovala vůbec.
 3. **Sardština Campidanese.** F1 Y (nejpřesnější shoda mechanismu: vložení samohlásky **jen** po souhlásce a **jen** před sC/geminát, kopie vokálu [V]), F6 Y (lenice [V]), F3 N, F4 N. Sedí na „mechanismus", nesedí na „konce" (drží `-s`, paragogické vokály). Slabina: pro 1350-1500 chybí psané doklady sandhi.
 

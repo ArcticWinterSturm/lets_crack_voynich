@@ -1,6 +1,6 @@
 # Pozorování při čtení — část 2 (f38v – f68v3)
 
-Čteno očima, po úsecích cca 150 řádků, od prvního řádku do posledního. Žádné počítání; „často / párkrát / jednou“ znamená „co jsem viděl při čtení“. Hlavičky v souboru uvádějí odstavce prázdným řádkem jen na několika stranách (f58v, f66r, f67r2, f67v2, f68r1, f68v3); jinde odstavce odhaduji z krátkých řádků.
+[Čteno očima](SOUHRN.md), po úsecích cca 150 řádků, od prvního řádku do posledního. Žádné počítání; „často / párkrát / jednou“ znamená „co jsem viděl při čtení“. Hlavičky v souboru uvádějí odstavce prázdným řádkem jen na několika stranách (f58v, f66r, f67r2, f67v2, f68r1, f68v3); jinde odstavce odhaduji z krátkých řádků.
 
 ## Deník čtení
 
@@ -18,7 +18,7 @@
 
 **f41r (ruka 5, B, nová složka F).** Zase viditelná změna: skoro žádné `ar`, `or`, `aiin`; všechno končí na `-edy`. `qokedy` se vrací pořád: `qokedy ychdykchdy qokedy qokedy` (f41r.3), `qokedy chedy qokedy` (f41r.7), `qokeedy qokedy qokeg` (f41r.10). `chekedy` (f41r.6, f41r.8, f41r.9), `chekeedy cheked` (f41r.11). `dchedy keedy dchedy` (f41r.5). Hodně slov na `y-`: `ytcheeky ypchedy ... ytedy` (f41r.4), `yteedy` (f41r.5, f41r.7). Koncové `-py`: `chpy` (f41r.2), `ypchedpy shepy` (f41r.6).
 
-**f41v.** Popisek `keeredal` (f41v.1) — v běžném textu jsem ho nikde neviděl. Text: řetěz na `-eody/-eol`: `qokeody okey qokeody oleeol lkedy lkeeody qokeedy okeey qokol` (f41v.4), `oteedy qoteol oteodar` (f41v.5), `oteol ... oteody` (f41v.6).
+**f41v.** [Popisek](../../VLASTNOSTI.md#popisky-a-obrazky) `keeredal` (f41v.1) — v běžném textu jsem ho nikde neviděl. Text: řetěz na `-eody/-eol`: `qokeody okey qokeody oleeol lkedy lkeeody qokeedy okeey qokol` (f41v.4), `oteedy qoteol oteodar` (f41v.5), `oteol ... oteody` (f41v.6).
 
 **f42r (ruka 1, A).** Zpět k `shol/chol/cthol/chor`. Řádky jsou skoro jen z nich: `shol chol shoky okol sho chol shol chal` (f42r.20), `shol chol chol shol ctoiin cos odan` (f42r.21), `qopor shol shot shol shol daiin dain` (f42r.13), `cthor otol cthol chol shol dain` (f42r.10). Žádné `-edy`. Rodina `chot-`: `chotar` (f42r.3), `chotais` (f42r.4), `chotor` (f42r.5), `choty` (f42r.10, f42r.14), `otchoty` (f42r.19). Tři `-aiin` v řádku: `kchaiin chos ckhaiin choro r chaiin` (f42r.22). Divné: `ihar` (f42r.6), `dcky` (f42r.12), `cty s os` (f42r.19).
 
@@ -54,7 +54,9 @@
 
 **f49r (ruka 1, A, složka G).** Strana `-or`: `shor shol shtchy shorpchor opchor shor kchy` (f49r.1), `dchor dchor daiin dor` (f49r.3), `shor shor shy` (f49r.10). Koncovky `-oiin/-oriin`: `choroiin` (f49r.9), `choiin` (f49r.10), `oriin` (f49r.20). První slova na `qo-` hodně: `qotor`, `qokeor`, `qo`, `qocho`, `qotcho`.
 
-**f49v.** Sloupec jednopísmenných popisků, každý před jedním řádkem: `f o r y e ? k s p o ? y e ? ? p o ? y e ? d y e k y`. Trojice `o ? y e` se vrací (f49v.19–25, f49v.33–39), jednou jako `o r y e` (f49v.3–9). Písmeno popisku neodpovídá prvnímu písmenu řádku (`f` / `kshor`, `o` / `qokchy`, `r` / `chotchy`). Řádky samy: skoro každé slovo začíná `cho-` + `k/t`: `chotchy` (f49v.6, f49v.14, f49v.28), `chokchy` (f49v.12, f49v.30, f49v.40), `choky` (f49v.12, f49v.22), `chokeeody` (f49v.26), `chokeeodol` (f49v.32), `chokeeoky chokoran` (f49v.50). Konce: `dam` (f49v.8), `dan` (f49v.14), `dl` (f49v.18), `chokag` (f49v.24), `dchog` (f49v.32), `qokg` (f49v.38), `d` (f49v.48).
+**f49v.** [Sloupec jednopísmenných popisků](rada_znacek.md), každý před jedním řádkem: `f o r y e ? k s p o ? y e ? ? p o ? y e ? d y e k y`. Trojice `o ? y e` se vrací (f49v.19–25, f49v.33–39), jednou jako `o r y e` (f49v.3–9). Písmeno popisku neodpovídá prvnímu písmenu řádku (`f` / `kshor`, `o` / `qokchy`, `r` / `chotchy`). Řádky samy: skoro každé slovo začíná `cho-` + `k/t`: `chotchy` (f49v.6, f49v.14, f49v.28), `chokchy` (f49v.12, f49v.30, f49v.40), `choky` (f49v.12, f49v.22), `chokeeody` (f49v.26), `chokeeodol` (f49v.32), `chokeeoky chokoran` (f49v.50). Konce: `dam` (f49v.8), `dan` (f49v.14), `dl` (f49v.18), `chokag` (f49v.24), `dchog` (f49v.32), `qokg` (f49v.38), `d` (f49v.48).
+
+![f49v, levý okraj: číslice 1 až 5 a sloupec jednopísmenných značek před řádky](../../images/cisla/f49v_sloupec_nahore.jpg)
 
 **f50r / f50v (ruka 2, B).** `qokchdy` čtyřikrát blízko sebe: f50r.4 a třikrát v f50r.5 (`chckhy qokchdy qokchdy okar ar y qokchdy kar ar okain`). Samostatné `kar` (f50r.2, f50r.3, f50r.5, f50r.7, f50r.8, f50v.8, f50v.11). `-riin`: `ariin ... dariin` (f50r.7), `darin` (f50r.10). První slova `solkchy` (f50r.5) / `solkaiin` (f50r.10) — a `solkaiin` bylo první slovo i na f42r.2 (jiná ruka, jiný „jazyk“). Konce: `okam`, `odam`, `alosam` (f50r.2, .3, .9), `fardam` (f50v.1), `dairam` (f50v.7), `okedyd` (f50v.5), `qod` (f50v.8), `arood` (f50v.10).
 
@@ -86,7 +88,9 @@
 
 **f57r (ruka 5, B, složka H).** První odstavec (f57r.1–5) je seznam na `-eody`: `qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody` (f57r.3), `cheody qoteeody octhody okeeody chteody cheody s` (f57r.4). Druhý odstavec (f57r.6–11) má `-edy`: `sheedy qokeedy` (f57r.7), `sheedy ochedy ... chedy` (f57r.8). Samohláska koncovky se mění s odstavcem. Konce na `-am`: `eodam`, `cheeodam`, `oforam`, `qokedam`, `cphedam` (f57r.1, .5, .6, .8, .11). První slova pod sebou: `daiis` (f57r.7), `tair` (f57r.8), `adair` (f57r.9).
 
-**f57v (kosmologie).** Kruh f57v.3: řada sedmnácti samostatných znaků `o l d r v x k m f ?v t r ? ? y I ?` zopakovaná čtyřikrát; ve třetím a čtvrtém opakování je `p` místo `f` a `c` místo `I`. Tohle není text, to je seznam znaků. Kruh f57v.5 začíná také jednotlivými znaky a přechází do slov (`dar teodar otodal sheky oteeody`). Vnější kruh f57v.2 míchá slova a osamělá písmena (`v sal y soeos vs ar okees o d`), `okal okal`, slova s `d` před `k`: `dkals` (f57v.2), `dkedar` (f57v.4). Popisky: `dairal`, `otodarag`, `oparairdly`, `olkeedal`, `otardaly`, `arkaldy` — všechny s `-dal/-dar/-aly`.
+**f57v (kosmologie).** Kruh f57v.3: řada sedmnácti samostatných znaků `o l d r v x k m f ?v t r ? ? y I ?` zopakovaná čtyřikrát; ve třetím a čtvrtém opakování je `p` místo `f` a `c` místo `I`. Tohle není text, to je seznam znaků. Kruh f57v.5 začíná také jednotlivými znaky a přechází do slov (`dar teodar otodal sheky oteeody`). Vnější kruh f57v.2 míchá slova a osamělá písmena (`v sal y soeos vs ar okees o d`), `okal okal`, slova s `d` před `k`: `dkals` (f57v.2), `dkedar` (f57v.4). [Popisky](../popisky/f57v.md): `dairal`, `otodarag`, `oparairdly`, `olkeedal`, `otardaly`, `arkaldy` — všechny s `-dal/-dar/-aly`.
+
+![f57v, řada sedmnácti znaků kruhu zopakovaná čtyřikrát](../../images/cisla/f57v_rada_ctyrikrat.jpg)
 
 **f58r (ruka 3, „A“).** Nic jako dosavadní A ani B. Všechno je z `al/ar`: `otar otar char ar al char ar ary ytalar cham` (f58r.5), `chear chear chor ar am` (f58r.27), `chal` (f58r.13, .14, .19, .22, .29), zdvojené `otalal` (f58r.11), `okalal` (f58r.14, f58r.19), `dalal`, `odalaly` (f58r.28), `darar` (f58r.18). Konce na `-am`: `cham` (f58r.5), `choltam` (f58r.6), `alam` (f58r.8, f58r.9), `sheoctham` (f58r.35), `olfcham` (f58r.37), `dalam` (f58r.39), `aram` (f58r.40). Horní část `ot-/yt-`, od f58r.30 dolů `qok-`: `qokalor` (.30), `qokal` (.31), `qokaldy` (.32), `qokalos ... qokaly qokar` (.33), `qokaly` (.34, .39). První slova řádků s nahromaděnými předponami: `yssheol` (f58r.34), `dtos` (f58r.35), `dtshol` (f58r.39), `schocthhy` (f58r.33), `skaiin` (f58r.36). Řádky plné `p` uprostřed strany, vždy po kratším řádku: `typchey ... pchdy ... pydaly ... opy` (f58r.16), `opcheear ofadain opsheolaiin opydaiin podaiir` (f58r.26). `tazain` (f58r.24) — písmeno `z`.
 
@@ -99,6 +103,8 @@
 ### Úsek 6: f66r – f67r2.41
 
 **f66r sloupec.** `y o s sh y d o f ? x air d sh y f f y o d s f c ? x t o ? l r t o x p d` — `x` třikrát, `sh` jako jeden znak, jednou celé `air`.
+
+![f66r, levý okraj: sloupec slov, sloupec jednotlivých znaků a text](../../images/cisla/f66r_sloupec.jpg)
 
 **f66r text (ruka 5, B).** `okal okedy` dvakrát v řádku: `qokeedar okal okedy qokeedy qokal okedy` (f66r.51). Seznam `qokeeody qokeody qokeody qokar sheky qokeeody okedy` (f66r.54). Shluk koncovky `-aiir` jen v několika řádcích: `dsholdaiir` (f66r.58), `shokaiir` (f66r.59), `chedaiir` (f66r.60), `qokaiir` (f66r.61), `daiir` (f66r.62). V dolní třetině se hromadí předpona `l-`: `lshedy` (f66r.72, f66r.78), `lsheody` (f66r.74), `lpchees ... ltsholy` (f66r.75), `lchey` (f66r.76, f66r.81), `lchedy ... lodaiin` (f66r.78), `ldaiin` (f66r.79), `lkeol` (f66r.80), `lkeedy` (f66r.81). `p`-řádky: f66r.50 (začátek), f66r.63 (`pchof sholfordaiin ... fchedyr ... ofaram`), f66r.67 (`psheody cfhol shofol`) po krátkém f66r.66. Divné: `axor akar ih y daiin` (f66r.62), `chxar` (f66r.65), `raiin` (f66r.80), `rotaiin` (f66r.55).
 
@@ -117,6 +123,8 @@
 **f67v1.** Popisek `damamm` (f67v1.1). `dairal` v paprsku (f67v1.27) = popisek f57v.1 = slovo v textu f66r.68. Paprsky plné `ee`: `yteeey keeochy` (.17), `ykeeey qokeey olokeey s` (.23), `qokeeeody eeis olcheeg` (.20). Dvojice `chockhey chockhy` (.16).
 
 **f68r1 / f68r2.** Popisky u hvězd: skoro všechny začínají `o-` + gallows: `okodaly`, `otcheody`, `okoaly`, `octhey`, `otshey`, `otydy`, `okear`, `otys`, `ockhy`, `otchdy`, `otol`, `otor`, `okoldy`, `okshor` (f68r1.8–33); `okchor`, `oteool`, `okeeeody`, `oteeear`, `otoeeo`, `otcheodar`, `otoshol`, `okeeeeor` (f68r2.15–30). Výjimky začínají `ch-`, `d-`, `y-`: `chocfhy`, `cphocthy`, `ytchody`, `ykchdy`, `dolchedy`, `cholar`, `dchol`, `chodar`, `sheey`. Kruhy uprostřed jsou řady `ok-`: `oky okchdy okardy q?ear oygy` (f68r1.37), `okeo okar oky okozy okaesy qokool chio qoiol` (f68r2.6), `okey okoaiin okol o ky oeeeo r okey okeeol` (f68r2.31).
+
+![f68r1, číslované popisky u hvězd](../../images/popisky/f68r1.jpg)
 
 ### Úsek 8: f68r2.14 – konec
 
@@ -140,15 +148,15 @@
 
 7. **Refrénovitá spojení.** `or aiin` (f39v.1, .3, .5; f55r.2, f55v.9), `dar aiin` (f39r.11, f43r.3), `tar aiin` (f39v.9, f39v.14), `okar ar` (f50r.2, f50r.5), `qokol chedy` (f40v.7, f40v.11), `chol chol daiin` (f56v.15, f56v.16), `okeor sheey` (f58v.25, f58v.28), `qodal ... shodaiin` (f53v.9, f53v.10), `okal okedy` (f66r.51 dvakrát), `otol ees` (f68v3.5 dvakrát).
 
-8. **Vzdálená ozvěna celého začátku řádku.** `korary chko ... fsholom` (f45v.1) × `korare ckhos shofom` (f54r.6).
+8. **[Vzdálená ozvěna celého začátku řádku](../gramatika/PARALELY.md).** `korary chko ... fsholom` (f45v.1) × `korare ckhos shofom` (f54r.6).
 
-9. **Popisky, které jsou i v běžném textu.** `dairal` (popisek f57v.1; text f66r.68; paprsek f67v1.27). `otchdy` (popisky f67v2.1, f68r1.23; text f43r.2, f48r.2, f48v.9, f66r.76). `ykeol` (popisek f66r.5; text f45r.4, f58r.13, f68v3.17). `qokal`, `ykaly`, `saiin` (popisky f66r.13, .10, .12; text f58v.4, f58v.8, f40r.10). `ykeeody` (paprsek f67r1.16; text f66r.55, f58v.38). `ytchody` (popisek f68r1.18; text f45r.6, f51v.3). `okchody` (popisek f68r3.21; text f44r.11). `otol`, `otor`, `ockhy`, `olor` (popisky f68r1.25, .26, .21, .20; text f44v.1, f40r.3, f39v.12, f39r.12). Jen jako popisek jsem viděl: `keeredal` (f41v.1), `damamm` (f67v1.1), `otodarag`, `oparairdly` (f57v.6–7), `okeeeeor` (f68r2.30).
+9. **[Popisky, které jsou i v běžném textu](../popisky/PREHLED.md).** `dairal` (popisek f57v.1; text f66r.68; paprsek f67v1.27). `otchdy` (popisky f67v2.1, f68r1.23; text f43r.2, f48r.2, f48v.9, f66r.76). `ykeol` (popisek f66r.5; text f45r.4, f58r.13, f68v3.17). `qokal`, `ykaly`, `saiin` (popisky f66r.13, .10, .12; text f58v.4, f58v.8, f40r.10). `ykeeody` (paprsek f67r1.16; text f66r.55, f58v.38). `ytchody` (popisek f68r1.18; text f45r.6, f51v.3). `okchody` (popisek f68r3.21; text f44r.11). `otol`, `otor`, `ockhy`, `olor` (popisky f68r1.25, .26, .21, .20; text f44v.1, f40r.3, f39v.12, f39r.12). Jen jako popisek jsem viděl: `keeredal` (f41v.1), `damamm` (f67v1.1), `otodarag`, `oparairdly` (f57v.6–7), `okeeeeor` (f68r2.30).
 
 ## Co se mění a kdy
 
-1. **První slovo řádku.** Velmi často běžné slovo + jedna souhláska navíc (`t`, `d`, `p`, `l`, `s`, `y`, `k`): B: `tchedy`, `dchdy`, `lchedy`, `pchdar` (f39r.4–10), `dshedy` (f43r.9, f43v.13), `dchedy` (f48v.4, f50v.10); A: `tsho`, `dshor`, `lsho`, `lchor` (f44v.1, .9, .10, .13), `dsho` (f47r.11, f49r.3), `dsheey`, `dsholy`, `dshy` (f47v.2, .5, .13), `ksho` (f49r.4). Totéž s `aiin`: `yaiin`, `taiin`, `saiin` (f40r.7, .9, .10), `paiin` (f39v.12), `ydaiin` (f53v.3, f54v.9), `todaiin` (f51v.5, f53v.7), `podaiin` (f49r.12, f54r.1, f55r.1), `kodaiin` (f52v.8). Platí stejně v A i B.
+1. **[První slovo řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic).** Velmi často běžné slovo + jedna souhláska navíc (`t`, `d`, `p`, `l`, `s`, `y`, `k`): B: `tchedy`, `dchdy`, `lchedy`, `pchdar` (f39r.4–10), `dshedy` (f43r.9, f43v.13), `dchedy` (f48v.4, f50v.10); A: `tsho`, `dshor`, `lsho`, `lchor` (f44v.1, .9, .10, .13), `dsho` (f47r.11, f49r.3), `dsheey`, `dsholy`, `dshy` (f47v.2, .5, .13), `ksho` (f49r.4). Totéž s `aiin`: `yaiin`, `taiin`, `saiin` (f40r.7, .9, .10), `paiin` (f39v.12), `ydaiin` (f53v.3, f54v.9), `todaiin` (f51v.5, f53v.7), `podaiin` (f49r.12, f54r.1, f55r.1), `kodaiin` (f52v.8). Platí stejně v A i B.
 
-2. **První řádek odstavce.** Hromadí `p` a `f`, a to nejen v prvním slově: `pcheody qofcheepy ofchdy cfhekchdy ypchedy chepchefy` (f41v.2), `pshy opchey qopchy ofchey` (f44r.8), `pykydal ... qop char opchal ypchor ofchar` (f45r.1), `pshesy ... opchdy ... shocphhy ... pchdy` (f43r.7), `pshdaiin ypchdy opchey ... opaldy` (f48r.1), `cphy fchecfhy ... dchepain ... qopy fol chpdy` (f65v.1), `pdaiin ... opchedy chap chefchy ... ypches cholpchd` (f66r.50). V ostatních řádcích téže strany `p/f` skoro chybí.
+2. **[První řádek odstavce](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** Hromadí `p` a `f`, a to nejen v prvním slově: `pcheody qofcheepy ofchdy cfhekchdy ypchedy chepchefy` (f41v.2), `pshy opchey qopchy ofchey` (f44r.8), `pykydal ... qop char opchal ypchor ofchar` (f45r.1), `pshesy ... opchdy ... shocphhy ... pchdy` (f43r.7), `pshdaiin ypchdy opchey ... opaldy` (f48r.1), `cphy fchecfhy ... dchepain ... qopy fol chpdy` (f65v.1), `pdaiin ... opchedy chap chefchy ... ypches cholpchd` (f66r.50). V ostatních řádcích téže strany `p/f` skoro chybí.
 
 3. **Konec řádku.** Tři věci se tam hromadí: (a) slova na `-m`: `dam`, `okam`, `otam`, `qokam`, `chdam`, `alam` (f39r.14, f40r.3, f43r.4, f46r.14, f48v.5, f58r.8) a samotné `m` / `am` (f46r.7, f46v.6, f48v.4, f48v.6); (b) slova na `-g`: `okalcheg` (f39r.4), `dag` (f40r.5), `qokeg` (f41r.10), `chokolg` (f47r.5), `cheg` (f45v.6), `kag` (f55r.9), `okeeg` (f68v3.11); (c) osamělé písmeno nebo `-d` přilepené za hotové slovo: `qokyd` (f44r.9), `okedyd` (f50v.5), `otchyd` (f56v.7), `dodyd` (f55v.1), `okyd` (f66r.57), `okchyd` (f68v3.13), `toyd` (f53r.8); osamělé `d` (f38v.1, f38v.4, f42v.10, f42v.11, f49v.48, f53v.4), `y` (f39v.13, f42v.12, f46r.13, f51v.5, f55v.8, f56r.6), `s` (f38v.3, f45v.2, f54v.12, f57r.4), `r` (f48r.4, f55r.12).
 
@@ -174,19 +182,19 @@
 
 **H1: Odstavec začíná slovem na `p-` a jeho první řádek je plný `p/f`.** Vznikla na f39r (.6, .10 po krátkých řádcích). Držela: f39v.1, .7, .12; f40r.1; f40v.1; f41r.1; f41v.2; f43r.1, .7, .10; f44r.8; f45r.1; f46r.1, .11; f48r.1; f48v.1, .7; f50r.1; f54r.1; f58r.16, .26; f58v.23, .29, .32; f66r.50, .63, .67; f66v.9. Rozbila se částečně: první slovo není vždy `p-` (f52r.1 `tdokchcfhy`, f58r.1 `kor`, f66v.1 `okeodof`, f56r.1 `o?chal`, f43r.1 `tarodaiin`), ale `p/f` v tom řádku přesto je — takže „řádek s p/f“ drží lépe než „slovo na p-“. Rozbila se úplně: f38v (žádný `p`-začátek, jen `okchop`), f44v.1 (nic), f46r.9 (`fchedy dyfchdy ... fchdy` v řádku začínajícím `tshdy`, uprostřed odstavce), f40v.9 (`tchy pchody pchdy`), f42r.15–16 (dva `p`-řádky za sebou).
 
-**H2: První slovo řádku = běžné slovo + souhláska.** Držela na všech stranách obou „jazyků“ (viz „Co se mění“ 1). Rozbila se v tom, že tatáž slova občas stojí uvnitř řádku: `dchedy keedy dchedy` (f41r.5), `dchor dchor` (f49r.3), `tchol` (f56r.9), `dcheey` (f47v.13), `lchedy` (f46v.7, f58v.7). Není to tedy výlučně řádkový jev, jen silná tendence. Na f66r.72–81 se `l-` slova rozlévají po celém řádku.
+**H2: [První slovo řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) = běžné slovo + souhláska.** Držela na všech stranách obou „jazyků“ (viz „Co se mění“ 1). Rozbila se v tom, že tatáž slova občas stojí uvnitř řádku: `dchedy keedy dchedy` (f41r.5), `dchor dchor` (f49r.3), `tchol` (f56r.9), `dcheey` (f47v.13), `lchedy` (f46v.7, f58v.7). Není to tedy výlučně řádkový jev, jen silná tendence. Na f66r.72–81 se `l-` slova rozlévají po celém řádku.
 
-**H3: `-m` a `-g` jsou koncová slova řádku.** Držela: většina stran B i A. Rozbila se na stranách ruky 3: `dchair am otar` (f58r.5), `tal ar am shar` (f58r.10), `cheom chor ar aldam chal` (f58r.29) — `am` uprostřed. Také `chom` uprostřed (f45v.2, f54r.4, f54r.6), `dam ched` (f46v.7), `shom shol` (f53v.2). `-g` uprostřed jen vzácně: `aig` (f40r.8), `org` (f58v.6).
+**H3: `-m` a `-g` jsou [koncová slova řádku](../../EXPERIMENTY.md#am-a-g-na-konci-radku).** Držela: většina stran B i A. Rozbila se na stranách ruky 3: `dchair am otar` (f58r.5), `tal ar am shar` (f58r.10), `cheom chor ar aldam chal` (f58r.29) — `am` uprostřed. Také `chom` uprostřed (f45v.2, f54r.4, f54r.6), `dam ched` (f46v.7), `shom shol` (f53v.2). `-g` uprostřed jen vzácně: `aig` (f40r.8), `org` (f58v.6).
 
-**H4: Ruka určuje slovník.** Po f38v–f42r to tak vypadalo (ruka 1 `chol/daiin`, ruka 2 `chdy/ar`, ruka 5 `-edy`). Rozbila se: f48v (ruka 5 píše `otar/or`), f51r–f54v (ruka 1 píše `ckheody`, `qodaiin`), f58 × f65v (ruka 3). Co drží, je strana (nebo dvoustrana) jako jednotka.
+**H4: [Ruka určuje slovník](../../PISARI.md).** Po f38v–f42r to tak vypadalo (ruka 1 `chol/daiin`, ruka 2 `chdy/ar`, ruka 5 `-edy`). Rozbila se: f48v (ruka 5 píše `otar/or`), f51r–f54v (ruka 1 píše `ckheody`, `qodaiin`), f58 × f65v (ruka 3). Co drží, je strana (nebo dvoustrana) jako jednotka.
 
 **H5: Strana si volí `k` nebo `t`.** Držela na f40r, f43r, f48v, f50, f55, f58v. Většina stran je ale smíšená (f39r, f46r, f66r), takže je to jev některých stran, ne pravidlo.
 
 **H6: Osamělé písmeno je odštěpek slova.** `s` před `aiin/ar/al/or`, `r` po `-o`, `d` před `aiin` (`d aiin` f38v.1, f38v.4, f56r.17 × `daiin`), `o` před `aiin` (`o aiin` f38v.8, f54r.12 × `oaiin` f51r.13, f54r.9), `y` před `k-` (`y kaiin` f45r.4, `y kchey` f42v.2 × `ykaiin`). Držela všude, kde jsem se díval. Rozbila se jen v kruhu f57v.3/.5, kde osamělé znaky tvoří samostatný opakovaný seznam a k ničemu se nepojí.
 
-**H7: Koncovka závisí na následujícím slově.** Hledal jsem to u `dar/dal/dam/dain`: `dain dail dair` (f45v.4) stojí vedle sebe ve stejném okolí, `dar ar` (f39r.3) × `dal ar` (f39v.9) × `dar aiin` (f39r.11) × `dal` na konci (f39r.12, f42r.3). Nevidím, že by sousední slovo koncovku určovalo; vidím jen, že `-m` táhne ke konci řádku. Hypotéza nedržela.
+**H7: [Koncovka závisí na následujícím slově](../../EXPERIMENTY.md#ktery-smer-meni-se-zacatek-dalsiho-slova-nebo-konec-predchoziho).** Hledal jsem to u `dar/dal/dam/dain`: `dain dail dair` (f45v.4) stojí vedle sebe ve stejném okolí, `dar ar` (f39r.3) × `dal ar` (f39v.9) × `dar aiin` (f39r.11) × `dal` na konci (f39r.12, f42r.3). Nevidím, že by sousední slovo koncovku určovalo; vidím jen, že `-m` táhne ke konci řádku. Hypotéza nedržela.
 
-**H8: Koncovka závisí na odstavci/straně.** Držela na f57r (`-eody` první odstavec, `-edy` druhý), f41r (`-edy`) × f41v (`-eody/-eol`), f45v (`-om`), f53r (`-od`), f49r (`-or`) × f47r (`-ol`), f66r.58–62 (`-aiir`). Tohle je to nejspolehlivější, co jsem viděl: koncovka se chová jako nálada úseku, ne jako vlastnost slova.
+**H8: [Koncovka závisí na odstavci/straně](../../EXPERIMENTY.md#meni-se-koncovky-s-mistem-v-textu-pocasi).** Držela na f57r (`-eody` první odstavec, `-edy` druhý), f41r (`-edy`) × f41v (`-eody/-eol`), f45v (`-om`), f53r (`-od`), f49r (`-or`) × f47r (`-ol`), f66r.58–62 (`-aiir`). Tohle je to nejspolehlivější, co jsem viděl: koncovka se chová jako nálada úseku, ne jako vlastnost slova.
 
 ## Divné věci
 
@@ -201,5 +209,5 @@
 - Slova na `r-` na začátku: popisky `rary`, `rals`, `raral` (f66r.1, .2, .15), `raiin` (f66r.80), `rotaiin` (f66r.55), `rcheey` (f49v.32), `rcheodal` (f68r2.2), `roar` (f68v3.17), `roiry` (f44r.8), `ror` (f68r1.3).
 - Slova na `a-`: `adair` (f57r.9), `akaiin` (f46r.13), `axor akar` (f66r.62), `aldydy` (f40r.1), `aleedy` (f58r.23).
 - Monstra: `tdokchcfhy` (f52r.1), `cheolkeepchy` (f43r.6), `shetcheodchs` (f43v.8), `ychdykchdy` (f41r.3), `cthaihc?hy` (f42r.1), `chkchykoly` jako celý řádek (f68r1.7), `dadaiin` jako celý řádek (f67r2.51).
-- Řada 17 znaků čtyřikrát dokola s jednou záměnou (`f`→`p`) (f57v.3) a sloupce jednotlivých znaků s vracejícím se `o ? y e` (f49v) a s `x`, `sh`, `air` (f66r.16–49).
+- [Řada 17 znaků čtyřikrát dokola](rada_znacek.md) s jednou záměnou (`f`→`p`) (f57v.3) a sloupce jednotlivých znaků s vracejícím se `o ? y e` (f49v) a s `x`, `sh`, `air` (f66r.16–49).
 - `solkaiin` jako první slovo řádku u dvou různých rukou a „jazyků“ (f42r.2, f50r.10).

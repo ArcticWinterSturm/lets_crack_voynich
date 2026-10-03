@@ -8,11 +8,11 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 
 - **Slovo** je přední kus, počet `e` a zadní kus. Přední kus má kolem sedmnácti běžných nastavení, zadní kolem patnácti, ale části jsou svázané (0,56 až 0,74 bitu) a zavřené kombinace tvoří třídy, které popíšou tři zarážky.
 - **Slovník** je slovník slov, ne slabik: 3 290 různých slov na 20 000, dvě třetiny jen jednou. Délka slova je přitom úzká (rozptyl 1,56 znaku); druhý kus slova je krátký přívěsek, ne další slabika.
-- **Řádek ani odstavec nic nenastavují.** Arch mění četnosti kusů, ne jejich pořadí. Mezi slovy vede šev o jednom článku, který se na konci řádku přetrhne. Popisek je slovo bez souseda.
+- **Řádek ani odstavec nic nenastavují.** [Arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) mění četnosti kusů, ne jejich pořadí. Mezi slovy vede [šev](../../VLASTNOSTI.md#sev-mezi-slovy) o jednom článku, který se na konci řádku přetrhne. [Popisek](../../VLASTNOSTI.md#popisky-a-obrazky) je slovo bez souseda.
 - **Rukopis má zároveň nulovou návaznost slov (0,005 bitu) a nerovné četnosti jader** (čtyři nejčastější dělají 45 až 53 % slov). Šifra psaná v pořadí řeči padá na návaznosti; stav měněný po každém slově pořadí schová, ale buď nechá stopu (koncovka prozradí další jádro), nebo srovná jádra naplocho.
 - **Nejblíž jsou stroje s řetězem s dorazem** (O10, O2, M7 B): všechny čtyři míry v pásmu rukopisu při zápisu 1,4 znaku na písmeno vstupu. Padají na slovníku, který mají třikrát až čtyřikrát menší.
-- **Přeházení celých slov mřížkou** srazí návaznost bez stopy stavu (W3, W8, G1), ale test periody mřížku 3 × 3 až 6 × 6 v rukopisu nenajde, a délku slova to nespraví.
-- **Řada značek** (sloupec na f49v, kruh na f57v, sloupce na f66r) jako klíč nikam nevede: šifry nad ní (M8 až M11), tři pomůcky postavené doslova podle f57v (F1 až F3) i test T5 padají.
+- **Přeházení celých slov mřížkou** srazí návaznost bez stopy stavu (W3, W8, G1), ale [test periody](../../EXPERIMENTY.md#je-v-textu-videt-kolo-s-periodou) mřížku 3 × 3 až 6 × 6 v rukopisu nenajde, a délku slova to nespraví.
+- **[Řada značek](../pozorovani/rada_znacek.md)** (sloupec na f49v, kruh na f57v, sloupce na f66r) jako klíč nikam nevede: šifry nad ní (M8 až M11), tři pomůcky postavené doslova podle f57v (F1 až F3) i test T5 padají.
 - **Jako popis stavby slova** obstojí tři části na jedné ose se zarážkami (P6) a klidová poloha pro popisek (P2). Jako šifra nesedí žádný z 68 strojů.
 - **Nejblíž celku je list se seznamem slov a zkratkou jedním políčkem, mřížka měněná po arších a pravidla opisu (S1, skupina h):** pořadí, četnosti, délka slova, šev, okraje řádku a popisky najednou; chybí slova stojící jednou (34 % proti 65 %) a obliba archu (třetina).
 
@@ -20,7 +20,7 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 
 ## Co text od pomůcky vyžaduje
 
-Čísla jsou z měření rukopisu, ruce 1 / 2 / 3 odstavcového textu, kde není řečeno jinak; bity jsou nad týmž textem zamíchaným uvnitř větší jednotky. Podrobnosti jsou u skupin strojů níž a v `docs/pozorovani/krouzky.md`.
+Čísla jsou z měření rukopisu, [ruce 1 / 2 / 3](../../PISARI.md) odstavcového textu, kde není řečeno jinak; bity jsou nad týmž textem zamíchaným uvnitř větší jednotky. Podrobnosti jsou u skupin strojů níž a v `docs/pozorovani/krouzky.md`.
 
 | vlastnost textu | změřeno | co musí pomůcka mít |
 |---|---|---|
@@ -28,20 +28,20 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 | části jsou svázané | přední × zadní kus 0,56 až 0,74 bitu, počet `e` s kusy 0,12 až 0,49; slovo nese 7,8 až 8,5 bitu, tři volné části by daly 9,5 až 9,9, deset volných míst 12,5 až 13,1 | části se nesmí nastavovat každá zvlášť; deset kroužků vazby nevyrobí (M7b) |
 | zarážky | tabulka 17 × 3 × 17: použito 60 % políček, z 555 slibných 274 zavřených; tři zarážky pokryjí 78 % zavřených s přesností 87 %; do zavřených padá 3,1 % slov; zavřená políčka tvoří třídy (rozptyl 2,9, společných 60 %) | zarážky mezi částmi podle tříd: počítadlo `e` zamčené při holém předním kusu, po `e` jen zadní kusy na `o`, `d`, `y`, `s`, holý koncový znak jen po holém předním kusu (P6) |
 | rozpočet slova | informace se dělí 1,4 + 5,3 + 2,2 bitu (začátek, jádro, koncovka; FAKTA A11); začátek je celý stav, z koncovky patří jádru 0,85 bitu | na vstup zbývá nejvýš pět až šest bitů na slovo |
-| velikost slovníku | 3 290 různých slov na 20 000 (podoba B); slova jazyků medián 3 442, slabiky 1 114 | tisíce nastavení na slovo; kotouč 17 × 3 × 17 (867 nastavení) nestačí |
+| velikost slovníku | 3 290 různých slov na 20 000 ([podoba B](../../RUKOPIS.md#dve-podoby-textu-a-a-b)); slova jazyků medián 3 442, slabiky 1 114 | tisíce nastavení na slovo; kotouč 17 × 3 × 17 (867 nastavení) nestačí |
 | jednorázová slova | 65 až 68 % různých slov jen jednou; slova jazyků 57 %, slabiky 32 % | psané slovo odpovídá slovu textu, ne slabice |
 | délka slova | rozptyl 1,56 znaku (slova psaná po slabikách 3,71); slova z 1 / 2 / 3 kusů 57 / 27 / 4 %, každý další kus přidá asi jeden znak (slabika tři a půl) | jedno nastavení na slovo a nanejvýš krátký přívěsek (`o`, `y`, `l`, `d`, `s`) |
-| arch | arch → zadní kus 0,126 / 0,131 / 0,120 bitu, → přední kus 0,156 / 0,143 / 0,087; po úrovních (ruce dohromady): složka 0,064, arch 0,049, stránka 0,045, odstavec 0,042; skutečné texty na archu 0,049 | změna obliby obou konců slova, velikostí jako změna tématu; žádný zvláštní díl na arch |
+| [arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) | arch → zadní kus 0,126 / 0,131 / 0,120 bitu, → přední kus 0,156 / 0,143 / 0,087; po úrovních (ruce dohromady): složka 0,064, arch 0,049, stránka 0,045, odstavec 0,042; skutečné texty na archu 0,049 | změna obliby obou konců slova, velikostí jako změna tématu; žádný zvláštní díl na arch |
 | pořadí podílů mezi archy | pořadová korelace podílů zadních kusů dvou archů 0,68 až 0,75; seřazené podíly se mění o 0,105 až 0,132; pootočený kotouč dá korelaci 0,07, vyměněný 0,00 | nic se neotáčí ani nevyměňuje; mění se, jak často se který kus píše, ne co znamená |
 | řádek | řádek uvnitř odstavce nese nejvýš 0,027 bitu; první znak řádku → kusy dalších slov řádku −0,007 až 0,017 (stroj s klíčem řádku dá 0,09 až 0,16) | žádný klíč řádku, žádné počítadlo, žádný pásek po řádcích |
-| písmeno na začátku řádku | prázdný začátek prvního slova 18 / 18 / 14 % proti 50 / 39 / 45 % uvnitř; navíc `y`, `s`, `d`; táž hodnota pod sebou 5,5 / 9,2 / 12,4 % proti 13,6 / 15,9 / 15,8 %; slabý směr `d` → `q` → `y`, pevný následník vysvětlí 26 až 31 % kroků | pravidlo písaře: písmeno podle slova, ke kterému se lepí, a jiné než o řádek výš (O10) |
+| [písmeno na začátku řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) | prázdný začátek prvního slova 18 / 18 / 14 % proti 50 / 39 / 45 % uvnitř; navíc `y`, `s`, `d`; táž hodnota pod sebou 5,5 / 9,2 / 12,4 % proti 13,6 / 15,9 / 15,8 %; slabý směr `d` → `q` → `y`, pevný následník vysvětlí 26 až 31 % kroků | pravidlo písaře: písmeno podle slova, ke kterému se lepí, a jiné než o řádek výš (O10) |
 | konec řádku | poslední slovo bez `e` 90 / 79 / 78 % proti 75 / 60 / 57 %; končí `m` 10 / 14 / 23 % proti 2 / 1 / 1 %; různých posledních slov stejně jako uvnitř | tvar „před pauzou“ (bez `e`, `-m`), ne zvláštní slovo ani výplň; žádný stroj ho nevyrobí jinak než výplní |
 | první řádek odstavce | první slovo začíná `p` 40 / 53 / 57 %, `t` 22 / 20 / 24 %; o odstavci nic (−0,015 až 0,005) | ozdobný začátek, ne klíč odstavce |
-| šev | poslední znak → první znak dalšího slova 0,133 / 0,254 / 0,236 bitu uvnitř řádku; slovo o dvě dál kolem nuly; přes zlom řádku −0,015 až 0,004 | stav pro další slovo se čte z konce právě napsaného slova, jeden článek, na konci řádku návrat do klidu |
-| návaznost slov | předchozí slovo říká o dalším 0,005 bitu, jádro o jádru 0,000 až 0,003, koncovka o dalším jádru 0,030 (A) až 0,082 (B) | pořadí řeči schované; stav nesmí nechat silnější stopu na hranici slov |
+| [šev](../../VLASTNOSTI.md#sev-mezi-slovy) | poslední znak → první znak dalšího slova 0,133 / 0,254 / 0,236 bitu uvnitř řádku; slovo o dvě dál kolem nuly; přes zlom řádku −0,015 až 0,004 | stav pro další slovo se čte z konce právě napsaného slova, jeden článek, na konci řádku návrat do klidu |
+| [návaznost slov](../pozorovani/poradi_slov.md) | předchozí slovo říká o dalším 0,005 bitu, jádro o jádru 0,000 až 0,003, koncovka o dalším jádru 0,030 (A) až 0,082 (B) | pořadí řeči schované; stav nesmí nechat silnější stopu na hranici slov |
 | četnosti jader | čtyři nejčastější jádra dělají 45 % (A) a 53 % (B) slov | nerovné četnosti spolu s nulovou návazností |
-| ozvěna | sousedé se stejným předním kusem 10,4 / 8,7 / 11,2 % proti 9,8 / 8,9 / 10,1 % v zamíchaném řádku | žádná část, která drží, dokud ji vstup nepohne |
-| popisky | začátek `o-` před vysokým znakem 80 až 90 %; první písmeno o druhu věci nic (+0,005 bitu, p 0,13); konec jako poslední slovo řádku (bez `e` 90 a 84 %) | popisek je obyčejné slovo stroje ve stavu „nic před ním“ |
+| [ozvěna](../../EXPERIMENTY.md#ozvena-vraci-se-stejne-jadro) | sousedé se stejným předním kusem 10,4 / 8,7 / 11,2 % proti 9,8 / 8,9 / 10,1 % v zamíchaném řádku | žádná část, která drží, dokud ji vstup nepohne |
+| [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) | začátek `o-` před vysokým znakem 80 až 90 %; první písmeno o druhu věci nic (+0,005 bitu, p 0,13); konec jako poslední slovo řádku (bez `e` 90 a 84 %) | popisek je obyčejné slovo stroje ve stavu „nic před ním“ |
 | délka zápisu | podmínka zadání: písař, který šetří pergamen a inkoust, nenapíše zápis delší než asi dvojnásobek vstupu | nejvýš asi 2 znaky na písmeno vstupu |
 
 ## Slovo AQUA ve všech pomůckách
@@ -129,7 +129,7 @@ Obrázky kreslí `scripts/mechanism_figures.py` a každý příklad v nich poč�
 
 ![šifrovací kotouč: pevný kruh písmen a jader, otočný kotouč koncovek se začátky; zápis slova AQUA na dvou arších](../../images/mechanismus/m1_kotouce.svg)
 
-**Z čeho vychází.** Slovo má začátek, jádro a koncovku a každá část se chová jinak. Jádro se neřídí ničím v okolí, tedy pevný kruh písmeno → jádro. Koncovka má oblibu po arších společnou všem jádrům, tedy kotouč písmeno → koncovka, pootočený jednou za arch; častá písmena pak na každém archu padnou na jiné koncovky a „móda archu“ vznikne sama. Začátek zprávu nenese a řídí se posledním znakem slova před ním (šev): začátky jsou natištěné na témže kotouči pod koncovkami. Podoba bez vstupu (paleta, která slova jen vyrábí) je „postup bez čitelného obsahu“ v `HYPOTEZY.md` a `scripts/gen_e.py`; na ni míří kontroly v testu T1. Námitka RemoteFox: kdo si takovou pomůcku udělá, něco jí šifruje; proto je tu kotouč jako šifra.
+**Z čeho vychází.** Slovo má začátek, jádro a koncovku a každá část se chová jinak. Jádro se neřídí ničím v okolí, tedy pevný kruh písmeno → jádro. Koncovka má oblibu po arších společnou všem jádrům, tedy kotouč písmeno → koncovka, pootočený jednou za arch; častá písmena pak na každém archu padnou na jiné koncovky a „móda archu“ vznikne sama. Začátek zprávu nenese a řídí se posledním znakem slova před ním ([šev](../../VLASTNOSTI.md#sev-mezi-slovy)): začátky jsou natištěné na témže kotouči pod koncovkami. Podoba bez vstupu (paleta, která slova jen vyrábí) je „[postup bez čitelného obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu)“ v `HYPOTEZY.md` a `scripts/gen_e.py`; na ni míří kontroly v testu T1. Námitka RemoteFox: kdo si takovou pomůcku udělá, něco jí šifruje; proto je tu kotouč jako šifra.
 
 **Pomůcka.** Pevný kruh písmen a jader a otočný zelený kotouč koncovek se začátky; dva kruhy pergamenu na čepu, jedna pohyblivá část. Abeceda o 18 písmenech (K a Q se píšou jako C, V jako U, Y jako I, X a Z jako S). Jádra a koncovky jsou osmnáct nejčastějších v rukopisu, rozložení písmen je vymyšlené.
 
@@ -152,7 +152,7 @@ chey qoty qoto shy dy qokain okar pcho ol
 
 Zpět (počítá týž skript): `ACUAUITAEBISINDIEH`; lichý počet písmen se doplní písmenem H.
 
-**Co vyrobí.** Stavbu slova ze tří částí, šev, oblibu koncovek po arších napříč jádry, totéž slovo u různých věcí a tutéž věc pokaždé jinak, text, který záměna znak za písmeno nerozlomí. Slovo ze dvou písmen umí nejvýš 18 × 18 = 324 různých slov.
+**Co vyrobí.** Stavbu slova ze tří částí, šev, oblibu koncovek po arších napříč jádry, totéž slovo u různých věcí a tutéž věc pokaždé jinak, text, který [záměna znak za písmeno](../../HYPOTEZY.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) nerozlomí. Slovo ze dvou písmen umí nejvýš 18 × 18 = 324 různých slov.
 
 **Co změřeno.** Kotoučem bylo zapsáno 574 srovnávacích textů (`scripts/disc_cipher.py`, `data/disc_cipher_run.txt`). Kolik jádro slova říká o jádru dalšího slova: medián 0,088 bitu, nejméně 0,008, u 5 % textů do 0,027, nejvýš 0,574; rukopis 0,000 (A) až 0,003 (B) a tak nízko se nedostal žádný text. Tatáž písmena zamíchaná před zápisem dají 0,000, míra tedy měří pořadí písmen. V rodině šifer (oddíl g, „dvojice písmen“, 63 textů): fakta 13, návaznost slov 0,151, jader 0,055, koncovka → jádro 0,022, čtyři jádra 50 %, délka 1,81.
 
@@ -209,7 +209,7 @@ Zpět to přečíst nejde: `qokar` je *calor*, *color*, *cor*, *guttur*, *crater
 
 **Co vyrobí.** Stavbu slova, nulovou návaznost (běžná slova jsou značky), těžkou hlavu slovníku ze značek. Nevyrobí čtyři jádra jako polovinu slov a shluky po arších místo po obrázcích (FAKTA H5, H6). O hesle nese asi tři až pět bitů z jádra a dva z třídy konce, tedy jedno až dvě písmena z pěti až šesti.
 
-**Co změřeno.** Medián 17 z 21 faktů přes 63 jazykových skupin; stejné skóre ale dá zkratka i nad šumem bez jazyka a v jádrech pořadí hesel zůstává (`HYPOTEZY.md`, oddíl „Hesla ve zkratce“). Vzácné heslo psané úplněji nebo dvě hesla bez mezery opraví podíl jednorázových slov a rozbije jiné věci.
+**Co změřeno.** Medián 17 z 21 faktů přes 63 jazykových skupin; stejné skóre ale dá zkratka i nad šumem bez jazyka a v jádrech pořadí hesel zůstává (`HYPOTEZY.md`, oddíl „[Hesla ve zkratce](../../HYPOTEZY.md#hesla-ve-zkratce)“). Vzácné heslo psané úplněji nebo dvě hesla bez mezery opraví podíl jednorázových slov a rozbije jiné věci.
 
 **Test T2: slova, která se neřídí módou své koncovky.** M2 čeká malou stálou množinu značek, které se v blocích po 200 slovech shlukují míň, než předpovídají jejich části (četnost jádra krát četnost koncovky), stejnou u rukou 2 a 3. Měří `scripts/todo_mechanism.py t2` na 60 nejčastějších slovech každé ruky; „značka“ je slovo rovnoměrné a zároveň aspoň 2 odchylky pod předpovědí.
 
@@ -261,7 +261,9 @@ okaiin okal okar oar chy okaiin shdy otor okol okaiin
 
 Deset žen na f80r jako položky 31 až 35 místního seznamu: stejná „desítka“ `k`, různé „jednotky“ `aly`, `ary`, `ar`, `an`, `olo`. Zpět se slovo najde v tabulce a v seznamu se zjistí, co je pod číslem; bez seznamu zbude řada čísel.
 
-**Co vyrobí.** To, co žádný jazyk nemá: 1,8 až 2,0 bitu na znak, málo konců na kmeni, nulovou návaznost, 9 bitů na slovo (změřeno na římských číslicích, FAKTA oddíl L, `scripts/numerals.py`). Totéž slovo u různých věcí je u čísel samozřejmost, častá malá čísla dají těžkou hlavu.
+![f80r: deset popisků nad řadou žen v lázních, očíslované](../../images/popisky/f80r.jpg)
+
+**Co vyrobí.** To, co žádný jazyk nemá: 1,8 až 2,0 bitu na znak, málo konců na kmeni, nulovou návaznost, 9 bitů na slovo (změřeno na [římských číslicích](../../EXPERIMENTY.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA oddíl L, `scripts/numerals.py`). Totéž slovo u různých věcí je u čísel samozřejmost, častá malá čísla dají těžkou hlavu.
 
 **Co změřeno.** Proti: popisky se v jednom prstenci opakují (`okaly` třikrát v prstenci f72r2) a nepočítají ani při neznámém začátku a směru (I15, I18); sousední slova nepočítají (F19); jádro o koncovce ví 0,85 bitu, řády čísla o sobě nevědí nic (G10); oblíbená koncovka archu napříč jádry by znamenala stejné jednotky ze všech desítek; šev u čísel není z čeho. Text stránky se na vzácné popisky neodkazuje: z 24 vzácných popisků postav není na vlastní stránce žádný (I13). Test T7 (skupina d) čeká u tříd nebo hodnot víc shod mezi popisky jedné kresby, než dá losování ze stránky; vyšlo jich míň.
 
@@ -346,7 +348,7 @@ Zpět (počítá týž skript): `AQUAVITAE`. Zápis 3,8 znaku na písmeno vstupu
 
 **Z čeho vychází.** Z nápadu RemoteFox: když dvě písmena na slovo dají malý slovník, vzít za jednotku slabiku.
 
-**Pomůcka.** Tabulka jader (1 494 řádků, tolik různých jader má podoba B, seřazené podle četnosti) a kotouč koncovek s 18 místy. List a kotouč; posouvá se tabulka i kotouč.
+**Pomůcka.** Tabulka jader (1 494 řádků, tolik různých jader má [podoba B](../../RUKOPIS.md#dve-podoby-textu-a-a-b), seřazené podle četnosti) a kotouč koncovek s 18 místy. List a kotouč; posouvá se tabulka i kotouč.
 
 **Vstup.** Slabika, dělená na první půlku (vše po samohlásku včetně: `qua`, `ca`, `lo`) a druhou půlku (co zbývá: `r` nebo nic).
 
@@ -516,7 +518,7 @@ Na třech místech rukopisu vypadá, že si písař zapsal řadu značek s pevn�
 **Společné pro M8 až M11.**
 
 - **Abeceda o 17 písmenech**, jedno pod každou značkou: A B C D E F G I L M N O P R S T U (K a Q se píšou C, V a W jako U, J a Y jako I, X a Z jako S, H se nepíše).
-- **Slovo zápisu jsou dvě písmena vstupu.** První dá přední kus, druhé zadní kus. Kusy jsou skutečné: sedmnáct předních (`ch qok ok ∅ k s chckh yk lch lk olk qo qokch okch kch ol r`) a sedmnáct zadních (`dy y ain ar al ol l r or am n o s d ary aly ody`), vybrané z nejčastějších kusů podoby B tak, aby každé složené slovo šlo rozložit jedním způsobem. Ze 867 slov, která kusy s nula až dvěma `e` složí, jich 421 v podobě B stojí.
+- **Slovo zápisu jsou dvě písmena vstupu.** První dá přední kus, druhé zadní kus. Kusy jsou skutečné: sedmnáct předních (`ch qok ok ∅ k s chckh yk lch lk olk qo qokch okch kch ol r`) a sedmnáct zadních (`dy y ain ar al ol l r or am n o s d ary aly ody`), vybrané z nejčastějších kusů [podoby B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) tak, aby každé složené slovo šlo rozložit jedním způsobem. Ze 867 slov, která kusy s nula až dvěma `e` složí, jich 421 v podobě B stojí.
 - **Počítadlo `e`** se píše z hlavy mezi kusy a říká, kde končí slovo vstupu: žádné `e` = tady nekončí, `e` = končí za dvojicí, `ee` = končí mezi oběma písmeny, `eee` = druhé písmeno je výplň.
 - **Rozložení je vymyšlené.** Ze stránek je jen řada značek, její pořadí a to, kde se opakuje. V obrázcích je rozložení zvolené tak, aby AQUA dalo čitelná slova; v měření dostane nejčastější písmeno textu nejčastější kus.
 
@@ -618,6 +620,8 @@ okal kedy kain dy cheeary qokel qokeor okchain cheeey
 
 **Z čeho vychází.** Na f66r stojí vedle sloupce 34 značek sloupec 15 slov stavěných jako tabulka (`rary dary fary`, `sals salf saly`); slovo končí značkou, u které stojí, 4krát z 15. V prvním a třetím prstenci f57v stojí značky po dvou nebo třech a za nimi slovo. Tady je to list: tabulka, jejíž řádky a sloupce jsou značky řady, a sloupec hesel.
 
+![sloupec značek a sloupec slov vedle textu na f66r](../../images/cisla/f66r_sloupec.jpg)
+
 **Pomůcka.** Jeden list: tabulka 17 × 17 (řádek = první písmeno, sloupec = druhé, v políčku přední a zadní kus) a sedmnáct hesel, nejčastějších slov vstupu, každé se slovem ze sloupce f66r (`sals dary salf fary qotesy doly saiin qolsa raral`) nebo z prstenců f57v (`soefchees rkedam ofol daiir opaiin shkeal sher okeeod`). Nic se nehýbe.
 
 **Vstup.** Slova; heslo celým slovem, ostatní po dvojicích písmen.
@@ -667,7 +671,7 @@ Meze: kusy a jejich počet jsou z podoby B a rozložení pod značkami nastaven�
 
 ### F1 až F3. Tři pomůcky postavené doslova podle f57v
 
-Stránka f57v vypadá jako nákres kotouče (kružnice z jednoho vpichu po stejném kroku, řada sedmnácti čtyřikrát nad čtyřmi postavami); rozbor stránky je v `docs/pozorovani/f57v_nakres_kotoucu.md` (skript `scripts/f57v_device.py`, výpis `data/f57v_device_run.txt`). Tři pomůcky berou ze stránky doslova, co nabízí. Abeceda vstupu je doplněná: sedmnáct značek je sedmnáct písmen latinky podle abecedy (`A B C D E F G I L M N O P R S T U`; H vynechané, Q a K jako C, X a Z jako S, Y a J jako I, V jako U); ze stránky je jen pořadí značek, čtvrtý prstenec a položky. Jiné pořadí písmen změní jen to, které písmeno vyjde; počet přečtených znaků a zásoba znaků na tom nezávisí. Síto z rodiny šifer na ně spuštěné není: všechny tři padají dřív, na zásobě znaků.
+Stránka f57v vypadá jako nákres kotouče (kružnice z jednoho vpichu po stejném kroku, řada sedmnácti čtyřikrát nad čtyřmi postavami); rozbor stránky je v `docs/pozorovani/f57v_nakres_kotoucu.md` (skript `scripts/f57v_device.py`, výpis `data/f57v_device_run.txt`). Tři pomůcky berou ze stránky doslova, co nabízí. Abeceda vstupu je doplněná: sedmnáct značek je sedmnáct písmen latinky podle abecedy (`A B C D E F G I L M N O P R S T U`; H vynechané, Q a K jako C, X a Z jako S, Y a J jako I, V jako U); ze stránky je jen pořadí značek, čtvrtý prstenec a položky. Jiné pořadí písmen změní jen to, které písmeno vyjde; počet přečtených znaků a zásoba znaků na tom nezávisí. [Síto](../../EXPERIMENTY.md#sito-faktu) z rodiny šifer na ně spuštěné není: všechny tři padají dřív, na zásobě znaků.
 
 #### F1. Kotouč se sedmnácti značkami
 
@@ -789,6 +793,8 @@ AQUA: čtvrtina 1 -> v r l v; čtvrtina 2 -> k x l k; čtvrtina 3 -> s d otodal 
 5. **Řádky rukopisu podle prvního písmene** se za prvním slovem neliší (skupina c, „Řádky podle prvního písmene“).
 6. **Tvary značek** sloupce proti kruhu f57v na skenu ve dvojnásobném rozlišení: `e` ani oblouček v řadě sedmnácti nejsou (`docs/pozorovani/skeny_dluhy.md`).
 
+![značky e a ɔ ze sloupce f49v proti místům kruhu f57v a sloupci f66r](../../images/cisla/sloupec_kruh_e_obloucek.jpg)
+
 Sloupec po sloučení `f` = `p` a `@192;` = `r` je řada `p o r y e ɔ` třikrát přesně, s vložkou `k s`, jedním vzácným znakem a zbytkem `d y e k y`; cykly nehledí na hranice odstavců. Arabské číslice 1 až 5 stojí u `o r y e ɔ`, `p` číslo nemá: kdo je připsal, četl řadu jako značku `p` a pět očíslovaných míst.
 
 | stroj na klíč řádku | jak klíčuje | co by v textu nechal | rukopis | verdikt |
@@ -799,9 +805,9 @@ Sloupec po sloučení `f` = `p` a `@192;` = `r` je řada `p o r y e ɔ` třikrá
 
 ## (c) Stroje z okrajů řádku a řetězu (O1 až O10)
 
-> !! **Řádek ani odstavec nic nenastavují.** Značka před řádkem, vysoký znak odstavce, počet slov ani tvar posledního slova neříkají o slovech řádku nic měřitelného (nejvýš 0,003 bitu; stroj, který tak klíčuje, dá 0,09 až 0,20). Nastavuje se jednou za arch, a to oba konce slova. Mezi slovy jde řetěz dlouhý jeden článek, který se na konci řádku přetrhne. Písmeno na začátku řádku je předpona vybraná podle začátku slova, ne nastavení. Z deseti strojů obstojí jen dva postavené na řetězu s dorazem a návratu do klidu (O2, O10): jako jediné schovají pořadí řeči (0,007 a 0,010), slovník ale mají malý (987 a 1 359 různých slov proti 3 290).
+> !! **Řádek ani odstavec nic nenastavují.** Značka před řádkem, vysoký znak odstavce, počet slov ani tvar posledního slova neříkají o slovech řádku nic měřitelného (nejvýš 0,003 bitu; stroj, který tak klíčuje, dá 0,09 až 0,20). Nastavuje se jednou za [arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b), a to oba konce slova. Mezi slovy jde řetěz dlouhý jeden článek, který se na konci řádku přetrhne. Písmeno na začátku řádku je předpona vybraná podle začátku slova, ne nastavení. Z deseti strojů obstojí jen dva postavené na řetězu s dorazem a návratu do klidu (O2, O10): jako jediné schovají pořadí řeči (0,007 a 0,010), slovník ale mají malý (987 a 1 359 různých slov proti 3 290).
 
-Skript `scripts/machines_edges.py`, výpis `data/machines_edges_run.txt`, mezivýsledky ve `data/machines_edges/`. Čísla jsou bity nad zamícháním, ruce 1 / 2 / 3, odstavcový text (ruka 1 10 481 slov ve 27 arších, ruka 2 10 806 v 11, ruka 3 11 703 v 8).
+Skript `scripts/machines_edges.py`, výpis `data/machines_edges_run.txt`, mezivýsledky ve `data/machines_edges/`. Čísla jsou bity nad zamícháním, [ruce 1 / 2 / 3](../../PISARI.md), odstavcový text (ruka 1 10 481 slov ve 27 arších, ruka 2 10 806 v 11, ruka 3 11 703 v 8).
 
 ### Co se jak často otáčí: žebřík (změřeno)
 
@@ -843,7 +849,7 @@ Kontrola (ruka 2, zadní kus nahrazený vymyšlenou hodnotou o osmi možnostech)
 | zadní kus → zadní kus | 0,029 / 0,024 / 0,059 | −0,012 / 0,018 / 0,009 |
 | zadní kus → počet `e` | 0,001 / 0,012 / 0,019 | 0,002 / 0,028 / 0,027 |
 
-Řetěz sahá o jedno slovo (n+2 kolem nuly) a přes zlom řádku nejde nic; stav pro další slovo se čte z konce právě napsaného slova. Šev přes konec řádku je přerušený úplně i v dalších podobách cíle a písmeno navíc ho nenahrazuje (`docs/pozorovani/dluzne_testy.md`, test 3). Okrajových dvojic je kolem tisíce na ruku, sloupce u okrajů kolísají asi o ±0,05; kladné a stálé jsou jen první znak a začátek prvního slova pod sebou u rukou 1 a 2.
+Řetěz sahá o jedno slovo (n+2 kolem nuly) a přes zlom řádku nejde nic; stav pro další slovo se čte z konce právě napsaného slova. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku je přerušený úplně i v dalších podobách cíle a písmeno navíc ho nenahrazuje (`docs/pozorovani/dluzne_testy.md`, test 3). Okrajových dvojic je kolem tisíce na ruku, sloupce u okrajů kolísají asi o ±0,05; kladné a stálé jsou jen první znak a začátek prvního slova pod sebou u rukou 1 a 2.
 
 ### Okraje řádku: první slovo, první slovo odstavce, poslední slovo (změřeno)
 
@@ -1008,7 +1014,7 @@ Každý stroj zapsal 20 000 slov z devíti textů psaných latinkou (albánštin
 
 ![O1: kotouč se značkami řádku; zápis AQUA](../../images/stroje/okraje_01_znacka_radku.svg)
 
-**Z čeho vychází.** Z písmena navíc na začátku řádku a z toho, že se první znak pod sebou neopakuje. Kdyby písmeno bylo klíč, je to pět poloh (∅, `y`, `d`, `s`, `o`), nastavení za řádek, a písař ho musí napsat, aby ho čtenář znal.
+**Z čeho vychází.** Z [písmena navíc na začátku řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) a z toho, že se první znak pod sebou neopakuje. Kdyby písmeno bylo klíč, je to pět poloh (∅, `y`, `d`, `s`, `o`), nastavení za řádek, a písař ho musí napsat, aby ho čtenář znal.
 
 **Pomůcka.** Podložka se začátky slabik, kruhy zbytků a předních kusů, otočný kotouč zadních kusů s jezdcem na arch, u středu pět značek; dva kotouče z pergamenu na kolíčku, jedna pohyblivá část. **Vstup.** Slabiky. **Stav.** Poloha kotouče: arch + značka řádku (0, 3, 6, 9, 12 políček).
 
@@ -1268,7 +1274,7 @@ Měření i stroje počítá `scripts/machines_labels.py`, výpis měření je `
 
 > !! **Ne.** První písmeno popisku neříká nic o druhu věci, o místě v kresbě ani o sousedním popisku, a stránku „nastavuje“ přesně tak málo, jak stránka nastavuje první písmena slov v běžném textu. Je to výchozí začátek slova, před kterým nic nestojí: `o-` před vysokým znakem, stejně jako po slově zakončeném souhláskou.
 
-918 popisků o dvou a více znacích, první slovo každého; bity nad týmiž prvními písmeny zamíchanými uvnitř stránky (nebo oddílu a ruky), 300 zamíchání; zasazený signál znamená, že 30 % popisků dostane první písmeno určené tím, co se testuje.
+[918 popisků](../../VLASTNOSTI.md#popisky-a-obrazky) o dvou a více znacích, první slovo každého; bity nad týmiž prvními písmeny zamíchanými uvnitř stránky (nebo oddílu a ruky), 300 zamíchání; zasazený signál znamená, že 30 % popisků dostane první písmeno určené tím, co se testuje.
 
 | co by první písmeno mohlo říkat | rukopis, bity nad zamícháním | p | zasazený signál |
 |---|---|---|---|
@@ -1285,7 +1291,7 @@ Měření i stroje počítá `scripts/machines_labels.py`, výpis měření je `
 
 - První písmeno popisku: `o` 62,9 %, `d` 9,4 %, `y` 7,7 %, `ch` 5,7 %, `s` 4,5 %; nese 1,86 bitu (první písmeno slova uvnitř řádku 2,25).
 - Číslo u druhu věci uvnitř oddílu zmizí při míchání uvnitř stránky: dělají ho různé druhy věcí na různých stránkách.
-- Šev mezi sousedními popisky je slabý (0,035 bitu, v textu 0,135 až 0,261): popisky nejsou řetěz slov psaných za sebou.
+- [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) mezi sousedními popisky je slabý (0,035 bitu, v textu 0,135 až 0,261): popisky nejsou řetěz slov psaných za sebou.
 - Stránka říká o prvním písmenu popisků +0,081 bitu, o prvním písmenu slov textu +0,082 (ruka 1) a +0,051 (ruka 2): popisky nosí módu stránky (FAKTA P15), nic navíc.
 - První písmeno je svázané s vysokým znakem téhož slova jako v textu (+0,333, v textu ruky 1 +0,348), protože `o-` patří před `k` a `t`.
 
@@ -1305,7 +1311,7 @@ Jensenova a Shannonova divergence rozložení části popisku od téže části 
 
 ### Jak často se co otáčí: úrovně a arch (změřeno)
 
-Kolik bitů o části slova ví každá jednotka navíc proti jednotce o stupeň větší (část zamíchaná uvnitř větší jednotky; rozptyl zamíchání 0,000 až 0,008). Ruce 1 až 3 dohromady, 32 990 slov v 19 složkách, 46 arších, 189 stránkách, 690 odstavcích a 3 891 řádcích. U skutečných textů stojí za úrovně bloky 4 400, 1 100, 275, 70 a 10 slov. Totéž po jednotlivých rukou je ve skupině (c), „Žebřík“.
+Kolik bitů o části slova ví každá jednotka navíc proti jednotce o stupeň větší (část zamíchaná uvnitř větší jednotky; rozptyl zamíchání 0,000 až 0,008). Ruce 1 až 3 dohromady, 32 990 slov v 19 složkách, 46 arších, 189 stránkách, 690 odstavcích a 3 891 řádcích. U skutečných textů stojí za úrovně bloky 4 400, 1 100, 275, 70 a 10 slov. Totéž po jednotlivých rukou je ve [skupině (c), „Žebřík“](#co-se-jak-casto-otaci-zebrik-zmereno).
 
 | část | bitů celkem | složka | arch | stránka | odstavec | řádek | všechny úrovně |
 |---|---|---|---|---|---|---|---|
@@ -1316,10 +1322,10 @@ Kolik bitů o části slova ví každá jednotka navíc proti jednotce o stupeň
 | celé slovo | 10,16 | 0,162 | 0,087 | 0,063 | 0,031 | 0,011 | 0,354 |
 | skutečné texty, poslední dvě písmena (medián 63) | | 0,030 | 0,049 | 0,070 | 0,070 | 0,002 | |
 
-Kontroly: zadní kus zamíchaný v celé ruce dá −0,003 až +0,001; zasazená obliba archu se objeví na archu (+0,099) a ve složce (+0,041), obliba odstavce na odstavci (+0,096) a stránce (+0,046).
+Kontroly: zadní kus zamíchaný v celé ruce dá −0,003 až +0,001; zasazená [obliba archu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) se objeví na archu (+0,099) a ve složce (+0,041), obliba odstavce na odstavci (+0,096) a stránce (+0,046).
 
 - **Přední kus se s archem mění stejně jako zadní** (0,055 proti 0,049). Počet `e` se mění hlavně se složkou a jeho pořadí nikdy: na všech arších je nejčastější „žádné `e`“, pořadí podílů má mezi archy korelaci 0,96 až 1,00.
-- **Žádná úroveň nevyčnívá.** Obliba archu je velikostí taková, jakou má každý text se změnou tématu. Liší se jen řádek: rukopis 0,025 až 0,031, texty medián 0,002 (95 % 0,079); co to na řádku dělá, ukazuje skupina (c): je to řetěz mezi sousedy, ne nastavení řádku.
+- **Žádná úroveň nevyčnívá.** Obliba archu je velikostí taková, jakou má každý text se změnou tématu. Liší se jen řádek: rukopis 0,025 až 0,031, texty medián 0,002 (95 % 0,079); co to na řádku dělá, ukazuje [skupina (c)](#c-stroje-z-okraju-radku-a-retezu-o1-az-o10): je to řetěz mezi sousedy, ne nastavení řádku.
 
 **Pootočení, nebo výměna kotouče?** Archy o 300 a více slovech, podíly 17 nejčastějších zadních kusů. „Pořadí“ je průměrná pořadová korelace podílů dvou archů, „stejný první“ podíl dvojic archů se stejným nejčastějším kusem, „seřazené“ rozdíl podílů seřazených podle velikosti (pootočený nebo vyměněný kotouč je nemění), „bity“ arch → zadní kus.
 
@@ -1364,7 +1370,7 @@ Pravidla z `docs/gramatika/KATALOG.md` a `docs/gramatika/SYNTEZA.md` a co by zna
 | `che`, `ke`, `kee` berou `-ol`, `-or`; `cho`, `cheo`, `keo` nic nebo `-dy` | po `e` stojí `o` (zarážka 2) |
 | `ai` + `r` 229 z 258, `i`, `oi` + `n` | počet `i` a koncový znak se točí spolu |
 | `ched`, `ked`, `chd` berou `-ain`, `-ar`, `-al`, nic, ne koncovky s `e` | po `d` není `e` |
-| obsazenost mřížky předpona × koncovka: `k` 66 %, `ch` 61 %, `chckh` 14 %, `s` 10 % | různě dlouhé seznamy povolených poloh u různých jader |
+| [obsazenost mřížky](../gramatika/KATALOG.md#jak-plna-je-mrizka) předpona × koncovka: `k` 66 %, `ch` 61 %, `chckh` 14 %, `s` 10 % | různě dlouhé seznamy povolených poloh u různých jader |
 
 Tabulka přední kus × počet `e` × zadní kus (17 × 3 × 17 = 867 políček, ruce 1 až 3, slova, která do vzoru sedí přesně):
 
@@ -1388,6 +1394,8 @@ Počet `e` × zadní kus, násobek slibu (čte se po sloupcích):
 ### Test T7: jsou popisky jedné kresby sourozenci víc, než dá malá zásoba?
 
 Totéž slovo stojí u ženy, trubky, hvězdy i kořene a tatáž věc vychází pokaždé jinak. Popisek s jádrem na vysoký znak je v 92 % `ok-` (FAKTA D9), dvě třetiny popisků v lázních mají jádro na vysoký znak (P10), `k` a `t` jsou jeden znak (B1) a koncovek je šestnáct: deset popisků jedné kresby má šest až sedm slov tvaru `ok` + koncovka i bez vztahu mezi nimi (řada `okaly okary okar okan okolo` na f80r). Popisky nosí koncovky textu své stránky (f84r `-edy`, f80r `-al`/`-ar`/`-ain`; P15) a mezi stránkami se skoro nesdílejí (I11, I18). Pořadové značky to nejsou: popisky se v kresbě opakují (`okaly` třikrát v prstenci f72r2, `daldy` a `dal` po dvou na f75v; I15) a nepočítají (I18). Popisků je 1 037 a různých slov 801 (`docs/popisky/SLOVA.md`).
+
+![popisky u koupajících se žen na f80r, deset popisků v horní řadě](../../images/popisky/f80r.jpg)
 
 **Co se testuje.** Pro každou kresbu s aspoň pěti popisky podíl dvojic se stejným jádrem, průměrná vzdálenost popisků a počet doslova stejných dvojic, proti losování stejného počtu slov ze čtyř zdrojů. Stejné jako losování z téže stránky: popisek je slovo ve stavu stránky. Podobnější: popisky se odvozují jeden z druhého (řada). Méně shod: písař rozlišoval věci (jména). Víc shod: třídy nebo hodnoty (M3). Měří `scripts/todo_mechanism.py t7`; 62 skupin, 3 117 dvojic, 300 losování. Zápis: rukopis | průměr losování (odchylek).
 
@@ -1568,7 +1576,7 @@ bez zarážek   aqua: chdy ter     aqua vite bis in die: chdy ter ky qokaiin cth
 
 ![P7: tabulka na listu a mřížka s okénky položená jinak na každém archu; zápis slova AQUA](../../images/stroje/popisky_07_mrizka.svg)
 
-**Z čeho vychází.** Tabulka je ze dvou třetin plná a arch má oblibu, která se týká všech předních kusů: mřížka s okénky, přiložená na každém archu jinak, zakryje třetinu tabulky, na každém archu jinou.
+**Z čeho vychází.** Tabulka je ze dvou třetin plná a [arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) má oblibu, která se týká všech předních kusů: mřížka s okénky, přiložená na každém archu jinak, zakryje třetinu tabulky, na každém archu jinou.
 
 **Pomůcka.** Tabulka na listu (řádek pro přední kus, sloupce zadních kusů třikrát pro žádné, jedno a dvě `e`) a druhý list s vyřezanými okénky; jedna pohyblivá část, jednou za arch. **Vstup.** Slabiky. **Stav.** Posun mřížky.
 
@@ -1672,7 +1680,7 @@ Popisky a arch nepotřebují žádnou zvláštní část pomůcky: popisek je sl
 
 > !! **Na slovník sedí, na délku slova ne.** Podíl jednorázových slov (rukopis 65 %, slova jazyků 57 %, slabiky 32 %) i počet různých slov odpovídá slovům, ne slabikám. Slovo složené z nastavení kotoučů po slabikách má ale rozptyl délky v mediánu 3,7 znaku, rukopis 1,56: v rukopisu přidá každý další kus slova jen asi jeden znak, ve slově ze slabik tři a půl. Žádný z osmi strojů nesplní zároveň délku slova, slovník a nulovou návaznost.
 
-Měří `scripts/machines_words.py`, výpis `data/machines_words_run.txt`, mezivýsledky v `data/machines_words/`. Kus je jedno nastavení dvou kotoučů z M7 (přední kus, počet `e`, zadní kus); takový kotouč umí 859 různých slov. Každé slovo se rozloží na co nejmenší počet kusů. Rukopis je odstavcový text rukou 2 a 3, jak je přepsaný (22 509 slov); srovnávací texty jsou skupiny psané latinkou s textem nad 400 kB (50 textů, 20 000 slov z každého; čeština z největšího staročeského textu). „Zápis slovo za slovo“ je stroj W1.
+Měří `scripts/machines_words.py`, výpis `data/machines_words_run.txt`, mezivýsledky v `data/machines_words/`. Kus je jedno nastavení dvou kotoučů z M7 (přední kus, počet `e`, zadní kus); takový kotouč umí 859 různých slov. Každé slovo se rozloží na co nejmenší počet kusů. Rukopis je odstavcový text [rukou 2 a 3](../../PISARI.md#kdo-co-napsal), jak je přepsaný (22 509 slov); srovnávací texty jsou skupiny psané latinkou s textem nad 400 kB (50 textů, 20 000 slov z každého; čeština z největšího staročeského textu). „Zápis slovo za slovo“ je stroj W1.
 
 ### Délka slova (změřeno)
 
@@ -1709,7 +1717,7 @@ Míra „slovo = slovo textu“ ani nepotvrdí, ani nevyvrátí: poměr 1,18 dá
 
 | | sklon (300 nejčastějších) | deset nejčastějších | jednou stojících | různých slov na 20 000 |
 |---|---|---|---|---|
-| rukopis B (volné varianty sloučené) | −1,04 | 22 % | 65 % | 3 290 |
+| [rukopis B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) (volné varianty sloučené) | −1,04 | 22 % | 65 % | 3 290 |
 | rukopis A (11 231 slov) | −0,96 | 20 % | 67 % | 2 578 |
 | ruce 2 a 3, jak jsou přepsané | −0,91 | 15 % | 68 % | 4 261 |
 | slova textů, medián 50 | −0,94 (−1,25 až −0,39) | 22 % | 57 % (19 až 89) | 3 442 |
@@ -1728,11 +1736,11 @@ Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech 
 | text, slova stojící jednou | 4 776 | 98 % | 2,43 | 5,83 |
 | popisky, které v textu nikde nestojí | 447 | 100 % | 2,60 | 6,19 |
 
-Popisky jsou složitější než běžný výskyt slova jen proto, že jsou vzácné; mezi stejně vzácnými slovy jsou spíš jednodušší (84 proti 92 %, losování nejvýš 95 %). Nejdelší jsou popisky, které v textu nejsou (2,6 kusu, 6,2 znaku), což sedí na jména věcí, která v řeči nepadnou.
+Popisky jsou složitější než běžný výskyt slova jen proto, že jsou vzácné; mezi stejně vzácnými slovy jsou spíš jednodušší (84 proti 92 %, losování nejvýš 95 %). Nejdelší jsou popisky, které v textu nejsou (2,6 kusu, 6,2 znaku), což sedí na [jména věcí](../../HYPOTEZY.md#popisky-jako-jmena-cisla-nebo-nazvy), která v řeči nepadnou.
 
 ### Stroje W1 až W8
 
-Všechny mají kotouč z M7: podložku se 17 začátky slabik a stopami zbytků (51 ve třech stopách, u strojů se seznamem 34 ve dvou), modrý kruh 17 předních kusů a zelený kotouč 17 zadních kusů, otočený jednou za arch (300 slov). Začátky a zbytky za sedmnáctým a padesátým prvním místem připadnou obtočením na cizí políčko. Každý stroj zapsal 20 000 slov ze čtyř textů (latinský herbář, italština, stará čeština, středohornoněmčina; víc se do času na plně vytíženém stroji nevešlo), v řádcích po deseti slovech; čísla jsou mediány čtyř textů. Šev, okraje řádku a popisky nejsou součástí kotoučů (u W8 je šev vrstva při opisu); popisek je slovo zapsané jako slovo textu. Ukázky jsou na větě `aqua vitae bis in die`.
+Všechny mají kotouč z M7: podložku se 17 začátky slabik a stopami zbytků (51 ve třech stopách, u strojů se seznamem 34 ve dvou), modrý kruh 17 předních kusů a zelený kotouč 17 zadních kusů, otočený jednou za arch (300 slov). Začátky a zbytky za sedmnáctým a padesátým prvním místem připadnou obtočením na cizí políčko. Každý stroj zapsal 20 000 slov ze čtyř textů (latinský herbář, italština, stará čeština, středohornoněmčina; víc se do času na plně vytíženém stroji nevešlo), v řádcích po deseti slovech; čísla jsou mediány čtyř textů. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy), okraje řádku a popisky nejsou součástí kotoučů (u W8 je šev vrstva při opisu); popisek je slovo zapsané jako slovo textu. Ukázky jsou na větě `aqua vitae bis in die`.
 
 **Otáčení po arších rozdělí každé slovo textu do až sedmnácti podob.** Kotouč bez otáčení dá na 20 000 slov 3 425 různých slov, W1 s otáčením 8 012. Proto mají všechny stroje deset nejčastějších slov jen na 2 až 9 % textu (rukopis 15 až 22 %), oblibu koncovek po arších 290 až 700 mbit (rukopis 70 až 200) a shluky častých slov 4,4 až 5,0 (rukopis 1,25 až 2,0).
 
@@ -1950,7 +1958,7 @@ Slovo = slovo textu potřebuje stroj, který každé slovo zapíše jedním nast
 
 ## (f) Otočná mřížka (G1 až G4)
 
-> !! **Mřížka nad slovy v rukopisu není vidět.** Mřížka nad celými slovy pořadí řeči rozhází a četnosti nechá (návaznost slov 0,60 → 0,016, čtyři jádra beze změny). Test periody, který mřížku 3 × 3 až 6 × 6 v textu o 11 000 slovech najde s jistotou 95 až 100 % a v zamíchaných textech nenašel nic, nedá u rukou 1, 2 a 3 při žádném zarovnání (ruka, stránka, odstavec, řádek) víc než z 6,2; práh nálezu je 12. Platí to, pokud políčko mřížky je slovo přepisu a čtverce začínají se stránkou, odstavcem nebo řádkem. Šev ani značky na krajích řádku mřížka nevyrobí.
+> !! **Mřížka nad slovy v rukopisu není vidět.** Mřížka nad celými slovy pořadí řeči rozhází a četnosti nechá (návaznost slov 0,60 → 0,016, čtyři jádra beze změny). [Test periody](../pozorovani/periody_kol.md), který mřížku 3 × 3 až 6 × 6 v textu o 11 000 slovech najde s jistotou 95 až 100 % a v zamíchaných textech nenašel nic, nedá u rukou 1, 2 a 3 při žádném zarovnání (ruka, stránka, odstavec, řádek) víc než z 6,2; práh nálezu je 12. Platí to, pokud políčko mřížky je slovo přepisu a čtverce začínají se stránkou, odstavcem nebo řádkem. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) ani značky na krajích řádku mřížka nevyrobí.
 
 Kód: `scripts/machines_grille.py` (stroje, příklady, měření, výpis `data/machines_grille_run.txt`), `scripts/grille_test.py` (test periody, výpis `data/grille_test_run.txt`), `scripts/grille_figures.py` (obrázky). Tabulky slabik a kusů jsou tytéž jako u M6 A a M7 A; mřížky jsou vyřezané náhodně tak, aby každé políčko přišlo pod okénko právě jednou.
 
@@ -2147,7 +2155,7 @@ Skládání je citlivější než spektrum: spektrum u větších bloků vybere 
 
 Test potřebuje, aby se nezměnilo počítání míst (žádné ztracené, přidané ani mezerou rozdělené slovo) a aby se vědělo, kde čtverce začínají.
 
-**Rukopis.** Ruce 1, 2 a 3 zvlášť (10 481, 10 806 a 11 703 slov odstavcového textu), N od 8 do 200, čtverce přes celou ruku, nebo od každé stránky, odstavce či řádku. Nejvyšší z:
+**Rukopis.** [Ruce 1, 2 a 3](../../PISARI.md) zvlášť (10 481, 10 806 a 11 703 slov odstavcového textu), N od 8 do 200, čtverce přes celou ruku, nebo od každé stránky, odstavce či řádku. Nejvyšší z:
 
 | | celá slova | slova bez začátku | stejné stránky zamíchané |
 |---|---|---|---|
@@ -2157,7 +2165,7 @@ Test potřebuje, aby se nezměnilo počítání míst (žádné ztracené, přid
 
 Na velikostech 9, 16, 25, 36 je z nejvýš 5,5 a nejlepší N skáče bez řádu. Přední kus proti zadnímu dá v odstavcích a na řádcích rukou 2 a 3 z 8 až 19, ale zvednuté přes všechna N naráz; bez prvního řádku odstavce spadne na 4,5 až 6,9 a s bloky od druhého slova řádku na 6,0 až 9,9: je to první řádek odstavce a první slovo řádku, ne perioda. Mřížku s jinými začátky, s velikostí měněnou po arších, s políčky, která se při opisu slévají a dělí, nebo mřížku nad znaky či slabikami uvnitř řádku tento test nevyloučí; ty jsou v `TODO.md`.
 
-**Proti dřívějším mírám.** Stará míra zisku ze slova o 1 až 300 míst zpět (`scripts/word_distance.py`, F16) dává na textech z mřížky na vzdálenostech 1 / 2 / 3 / 4: bez mřížky 0,884 / 0,377 / 0,182 / 0,115, mřížka 3 × 3 0,144 / 0,076 / 0,066 / 0,034, mřížka 6 × 6 0,070 / 0,047 / 0,021 / 0,025; rukopis na vzdálenostech 2 až 4 nejvýš 0,004. Mřížku nad slovy se silnou návazností by tedy viděla i ona. Test periody navíc najde mřížku plněnou po sloupcích, určí velikost čtverce a pracuje i se slabou vazbou obyčejných slov.
+**Proti dřívějším mírám.** [Stará míra zisku ze slova](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) o 1 až 300 míst zpět (`scripts/word_distance.py`, F16) dává na textech z mřížky na vzdálenostech 1 / 2 / 3 / 4: bez mřížky 0,884 / 0,377 / 0,182 / 0,115, mřížka 3 × 3 0,144 / 0,076 / 0,066 / 0,034, mřížka 6 × 6 0,070 / 0,047 / 0,021 / 0,025; rukopis na vzdálenostech 2 až 4 nejvýš 0,004. Mřížku nad slovy se silnou návazností by tedy viděla i ona. Test periody navíc najde mřížku plněnou po sloupcích, určí velikost čtverce a pracuje i se slabou vazbou obyčejných slov.
 
 ### Periody kol: táž stavba nad kusy slova (změřeno)
 
@@ -2181,7 +2189,7 @@ Mřížka tedy může být nanejvýš střední vrstvou: tabulka dává slova a 
 
 ## (g) Rodina úsporných šifer
 
-Otázka RemoteFox: mohla by rukopis vyrobit úsporná šifra postavená na třech částech slova, tedy taková, která není delší než asi dvojnásobek vstupu? Šifry zapsaly po jednom textu z každé jazykové skupiny v `data/period` (63 textů; šifry se slabikami a šifra bez samohlásek 50 textů psaných latinkou), z každého 20 000 slov. Počítá `scripts/cipher_family.py` (hranol `scripts/machine_prism.py`); výpisy `data/cipher_family_run1.txt` (dávka 1), `data/cipher_family_run2.txt` (dávka 2), `data/cipher_family_run3.txt` (dávka 3), `data/machine_prism_run.txt` (dávka 4). Mediány přes texty.
+Otázka RemoteFox: mohla by rukopis [vyrobit úsporná šifra postavená na třech částech slova](../../EXPERIMENTY.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova), tedy taková, která není delší než asi dvojnásobek vstupu? Šifry zapsaly po jednom textu z každé jazykové skupiny v `data/period` (63 textů; šifry se slabikami a šifra bez samohlásek 50 textů psaných latinkou), z každého 20 000 slov. Počítá `scripts/cipher_family.py` (hranol `scripts/machine_prism.py`); výpisy `data/cipher_family_run1.txt` (dávka 1), `data/cipher_family_run2.txt` (dávka 2), `data/cipher_family_run3.txt` (dávka 3), `data/machine_prism_run.txt` (dávka 4). Mediány přes texty.
 
 | šifra | dávka | textů | fakta z 21 | návaznost slov | návaznost jader | koncovka → jádro | čtyři jádra | délka |
 |---|---|---|---|---|---|---|---|---|
@@ -2220,7 +2228,7 @@ Otázka RemoteFox: mohla by rukopis vyrobit úsporná šifra postavená na třec
 
 ## (h) Syntéza: co z toho plyne pro pomůcku
 
-> !! **Nejblíž rukopisu je list se seznamem slov, jehož slova přehází mřížka měněná po arších, s pravidly opisu (S1).** Splní všechny čtyři míry souhrnné tabulky na 50 textech (návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno), délku slova, šev, okraje řádku i popisky a test periody ho nenajde. Padá na podílu slov stojících jednou (34 % proti 65 %), na slovníku o třetinu menším a na oblibě archu, která je třikrát slabší. Dvojníky slov (S2) pořadí řeči neschovají, řetěz nad listem (S3) nechá stopu a srovná jádra. Nic se v pomůcce neotáčí po řádcích, po arších ani pevně po slově.
+> !! **Nejblíž rukopisu je list se seznamem slov, jehož slova přehází mřížka měněná po arších, s pravidly opisu (S1).** Splní všechny čtyři míry [souhrnné tabulky](#souhrnna-tabulka-vsech-stroju) na 50 textech (návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno), délku slova, [šev](../../VLASTNOSTI.md#sev-mezi-slovy), okraje řádku i [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) a [test periody](#test-periody-jde-mrizka-poznat) ho nenajde. Padá na podílu slov stojících jednou (34 % proti 65 %), na slovníku o třetinu menším a na oblibě archu, která je třikrát slabší. Dvojníky slov (S2) pořadí řeči neschovají, řetěz nad listem (S3) nechá stopu a srovná jádra. Nic se v pomůcce neotáčí po řádcích, po arších ani pevně po slově.
 
 Oddíl má tři části: co z nedotažených věcí šlo dotestovat, co každý závěr říká o fyzické pomůcce, a tři stroje složené z toho, co v jednotlivých strojích fungovalo.
 
@@ -2253,7 +2261,7 @@ Ze 65 strojů a testů T1 až T7 zůstalo nedotažených patnáct věcí: pozná
 
 ### Co text říká o pomůcce
 
-Každá řádka tabulky „Co text od pomůcky vyžaduje“ (nahoře) přeložená na fyzickou věc, jednou větou:
+Každá řádka tabulky „[Co text od pomůcky vyžaduje](#co-text-od-pomucky-vyzaduje)“ (nahoře) přeložená na fyzickou věc, jednou větou:
 
 | vlastnost textu | co z ní plyne pro pomůcku |
 |---|---|
@@ -2306,7 +2314,7 @@ Tabulka i seznamy ve strojích S1 až S3 jsou vymyšlené stejně jako jinde na 
 
 **Opis.** (1) Začátek slova (`qo`, `o`, `d`, `y`, `s` nebo nic) podle lístečku švu, jen uvnitř řádku. (2) První slovo řádku dostane začátek z řádku „začátek řádku“, jiný než první znak řádku nad ním. (3) První slovo odstavce dostane `p` nebo `t`. (4) Řádek se láme za slovem bez `e`, když má aspoň o slovo méně, než písař chtěl (8 až 11 slov), nejpozději o slovo později; koncové `r` posledního slova se píše jako `m`. (5) Popisek: slovo s řádkem „nic před tím“, `o` před vysokým znakem. Začátek nenese zprávu, takže list ho nemá.
 
-**Jak se měří.** Jako rodina šifer (oddíl g): 50 textů, jeden z každé jazykové skupiny psané latinkou (první soubor skupiny nad 400 kB), 20 000 slov z každého, mediány. K tomu míry tvaru slova ze skupiny (e), míry archu, vazby `e` a popisků ze skupiny (d) spočítané touž funkcí na rukopisu (bloky po 300 slovech uvnitř archů), okraje řádku, šev a vazba kusů touž funkcí na jazyku A a B. Skript `scripts/machines_synthesis.py`, výpis `data/machines_synthesis/run.log`, řádky `data/machines_synthesis/runs.jsonl`, rukopis `data/machines_synthesis/reference.json`, ukázky `data/machines_synthesis/examples.json`, obrázky `scripts/synthesis_figures.py`.
+**Jak se měří.** Jako rodina šifer ([oddíl g](#g-rodina-uspornych-sifer)): 50 textů, jeden z každé jazykové skupiny psané latinkou (první soubor skupiny nad 400 kB), 20 000 slov z každého, mediány. K tomu míry tvaru slova ze skupiny (e), míry archu, vazby `e` a popisků ze skupiny (d) spočítané touž funkcí na rukopisu (bloky po 300 slovech uvnitř archů), okraje řádku, šev a vazba kusů touž funkcí na jazyku A a B. Skript `scripts/machines_synthesis.py`, výpis `data/machines_synthesis/run.log`, řádky `data/machines_synthesis/runs.jsonl`, rukopis `data/machines_synthesis/reference.json`, ukázky `data/machines_synthesis/examples.json`, obrázky `scripts/synthesis_figures.py`.
 
 | | S1 mřížka po arších | S2 dvojníky | S3 řetěz | rukopis |
 |---|---|---|---|---|
@@ -2341,7 +2349,7 @@ Arch → zadní kus a seřazené podíly jsou nad kusy rozdanými archům náhod
 
 **Z čeho vychází.** Ze všech řádek tabulky požadavků najednou: slovo je jedno políčko listu (stavba, vazba, zarážky, délka), častá slova mají vlastní políčko (těžká hlava slovníku), pořadí řeči schová jen přeházení celých slov (W3, W8, G1), a aby ho test periody neviděl, mění se velikost mřížky po arších (G4). Šev, okraje řádku a popisky jsou pravidla opisu (O10, P2).
 
-**Pomůcka.** List s tabulkou a dva lístečky (výše) a čtyři mřížky z tuhého pergamenu 3 × 3, 4 × 4, 5 × 5 a 6 × 6 s okénky vyříznutými nožem; jedna pohyblivá část, mřížka. Velikost se bere podle pořadí archu (první arch 3 × 3, druhý 4 × 4…), takže ji čtenář zná bez poznámky. Doklad otočné mřížky z doby rukopisu chybí (oddíl f).
+**Pomůcka.** List s tabulkou a dva lístečky (výše) a čtyři mřížky z tuhého pergamenu 3 × 3, 4 × 4, 5 × 5 a 6 × 6 s okénky vyříznutými nožem; jedna pohyblivá část, mřížka. Velikost se bere podle pořadí archu (první arch 3 × 3, druhý 4 × 4…), takže ji čtenář zná bez poznámky. Doklad otočné mřížky z doby rukopisu chybí ([oddíl f](#f-otocna-mrizka-g1-az-g4)).
 
 **Vstup.** Slova textu. **Stav.** Mřížka archu, její poloha a kolik okének je plných; nic se neodvozuje z napsaného.
 
@@ -2364,7 +2372,7 @@ věta aqua vitae bis in die recipe radicem et folia salviae et coque in vino alb
 
 **Co vyrobí.** Slova o jednom políčku a krátké předponě bez pořadí řeči; totéž slovo pokaždé s jiným začátkem; šev jen uvnitř řádku; popisky na `o-`.
 
-**Co změřeno.** Tabulka výše. Všechny čtyři míry souhrnné tabulky v pásmu; test periody na 7 textech nic nenajde (dotesty výše). Padá na podílu slov stojících jednou (34 %; ve faktech „hapax share“ na všech 50 textech), na slovníku (2 108 proti 3 290), na bitech na znak a vazbě znaků přes hranici slova, na oblibě archu (0,042 proti 0,11 až 0,15, seřazené podíly čtyřikrát menší) a na shlucích častých slov (1,19, rukopis 1,25 až 2,0). Čtyři jádra 41 % jsou na hranici jazyka A (45 %): slova seznamu mají 60 %, zkratky padají na vzácná políčka. První slovo řádku má začátek častěji než v rukopisu nemá (42 % bez začátku proti 21 až 23 %) a konec řádku bez `e` přestřelí (95 %).
+**Co změřeno.** Tabulka výše. Všechny čtyři míry souhrnné tabulky v pásmu; test periody na 7 textech nic nenajde ([dotesty výše](#dotestovane-veci)). Padá na podílu slov stojících jednou (34 %; ve faktech „hapax share“ na všech 50 textech), na slovníku (2 108 proti 3 290), na bitech na znak a vazbě znaků přes hranici slova, na oblibě archu (0,042 proti 0,11 až 0,15, seřazené podíly čtyřikrát menší) a na shlucích častých slov (1,19, rukopis 1,25 až 2,0). Čtyři jádra 41 % jsou na hranici jazyka A (45 %): slova seznamu mají 60 %, zkratky padají na vzácná políčka. První slovo řádku má začátek častěji než v rukopisu nemá (42 % bez začátku proti 21 až 23 %) a konec řádku bez `e` přestřelí (95 %).
 
 **Verdikt: dává smysl jako nejbližší celek, nerozhodnuto jako pomůcka rukopisu:** jediný stroj, který splní pořadí, četnosti, délku slova, šev, okraje a popisky najednou; slovník je o třetinu menší a slov jednou polovina, protože zkratka jedním políčkem slévá vzácná slova, a obliba archu bez otáčení nestačí.
 

@@ -36,7 +36,7 @@ Věta u položky říká, co práce tvrdí; neznamená, že to platí. U prací,
 - **Barabe 2009.** Materials Analysis of the Voynich Manuscript. Zpráva McCrone Associates pro Beinecke Library, 1. 4. 2009. [odkaz](https://beinecke.library.yale.edu/sites/default/files/files/voynich_analysis.pdf) — rozbor inkoustu a barev. (ověřeno: odkaz funguje; obsah nečten)
 - **Zyats, Hodgins a Barabe 2012.** The Mysterious Voynich Manuscript: Collaboration Yields New Insights. Výroční setkání American Institute for Conservation, Albuquerque, 8.–11. 5. 2012 — první veřejné shrnutí datování a rozboru materiálů. (ověřeno v bibliografii voynich.nu)
 - **Zyats, Mysak, Stenger, Lemay, Bezur a Driscoll 2016.** Physical Findings. In: Clemens (ed.) 2016, s. 23–37 — fyzický průzkum rukopisu v konzervátorské dílně Yale. (ověřeno v bibliografii voynich.nu)
-- **Davis 2020.** How Many Glyphs and How Many Scribes? Digital Paleography and the Voynich Manuscript. Manuscript Studies 5(1):164–180. [odkaz](https://doi.org/10.1353/mns.2020.0011) — paleografie rozlišila pět písařů; každý arch až na výjimky psal jeden. (ověřeno: Crossref; v rešerších projektu [S], [odkaz projektu](https://repository.upenn.edu/mss_sims/vol5/iss1/6))
+- **Davis 2020.** How Many Glyphs and How Many Scribes? Digital Paleography and the Voynich Manuscript. Manuscript Studies 5(1):164–180. [odkaz](https://doi.org/10.1353/mns.2020.0011) — paleografie rozlišila [pět písařů](../../PISARI.md); každý arch až na výjimky psal jeden. (ověřeno: Crossref; v rešerších projektu [S], [odkaz projektu](https://repository.upenn.edu/mss_sims/vol5/iss1/6))
 - **Davis 2022.** Voynich Paleography. Sborník konference 2022, CEUR-WS Vol-3313, keynote 2. [odkaz](https://ceur-ws.org/Vol-3313/keynote2.pdf) — písaři se v herbáři střídají po arších, ne po stranách; dnešní pořadí archů není původní; `p` a `f` čte jako zkratky. (ověřeno; v rešerši projektu [V])
 - **Davis 2025.** The Materiality of the Voynich Manuscript. Přednáška, Centre for Medieval Studies, Toronto, 26. 9. 2025; komentář N. Pellinga [zde](https://ciphermysteries.com/2025/10/11/lisa-fagin-davis-the-materiality-of-the-voynich-manuscript) — pokus určit původní pořadí archů z písařů, pergamenu a skvrn od vody; je to přednáška, ne publikace. (ověřeno: oznámení přednášky; odkaz podle rešerše projektu [V])
 - **The Art Newspaper 2024.** Voynich manuscript scans reveal early decoding attempt. The Art Newspaper, 25. 9. 2024. [odkaz](https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt) — multispektrální snímky (Lazarus Project, výklad L. F. Davis) ukázaly na f1r tři sloupce písmen, nejspíš pokus o dešifrování z doby kolem 1640. (podle rešerše projektu [S]; odkaz funguje)
@@ -59,7 +59,7 @@ Věta u položky říká, co práce tvrdí; neznamená, že to platí. U prací,
 ## Přepisy a abecedy
 
 - **Reeds 1995.** William F. Friedman's Transcription of the Voynich Manuscript. Cryptologia 19(1):1–23. [odkaz](https://doi.org/10.1080/0161-119591883737) — dějiny prvního strojově čitelného přepisu (First Study Group, 40. léta) a jeho znovunalezení. (ověřeno: Crossref)
-- **Currier 1976.** Papers on the Voynich Manuscript. In: D'Imperio (ed.) 1976; přepis na [voynich.nu](https://www.voynich.nu/extra/curr_main.html) — dva „jazyky“ A a B, dvě a více rukou, řádek jako jednotka, závislost začátku slova na konci předchozího; zároveň Currierova přepisová abeceda. (ověřeno; v rešerších projektu [V])
+- **Currier 1976.** Papers on the Voynich Manuscript. In: D'Imperio (ed.) 1976; přepis na [voynich.nu](https://www.voynich.nu/extra/curr_main.html) — [dva „jazyky“ A a B](../../RUKOPIS.md#dve-podoby-textu-a-a-b), dvě a více rukou, řádek jako jednotka, závislost začátku slova na konci předchozího; zároveň Currierova přepisová abeceda. (ověřeno; v rešerších projektu [V])
 - **Landini a Zandbergen 1998.** A Well-kept Secret of Mediaeval Science: the Voynich Manuscript. Aesculapius, časopis absolventů lékařské fakulty v Birminghamu — článek autorů abecedy EVA. (ověřeno v bibliografii voynich.nu)
 - **Zandbergen (průběžně).** Text Analysis – Transliteration of the Text. Web voynich.nu. [odkaz](https://www.voynich.nu/transcr.html) — dějiny přepisů: FSG, Currier, EVA (Landini a Zandbergen, s podněty J. Guye), Takahashi 1999, meziřádkový soubor Landini–Stolfi, přepis ZL. (ověřeno)
 - **Zandbergen 2022.** Transliteration of the Voynich MS Text. CEUR-WS Vol-3313, keynote 1. [odkaz](https://ceur-ws.org/Vol-3313/keynote1.pdf) — přehled přepisů a jejich formátů. (ověřeno)
@@ -239,7 +239,7 @@ Práce o románských nářečích (Repetti 2012, Cossu 2019, Angelini 2020 a da
 
 ## Co z toho používá tento projekt
 
-Označení řádků je z `docs/FAKTA.md`; oddíl O tamtéž shrnuje, co je z našich nálezů známé z literatury.
+Označení řádků je z `docs/FAKTA.md`; [oddíl O](../FAKTA.md#o-co-z-toho-je-zname-z-literatury-reserse-1-10-2026-reserse-literatura-2026-10-01-md) tamtéž shrnuje, co je z našich nálezů známé z literatury.
 
 - **Currier 1976; Smith a Ponzi 2019; Rozanova a Temerev 2026; Parisel 2026a** — začátek slova závisí na konci předchozího: řádek D1. Podrobně `docs/reserse/anchors.md` (oddíl 6) a `docs/pozorovani/hranice_slov.md`.
 - **Rozanova a Temerev 2026; Greshko 2025; Timm a Schinner 2020** — žádný publikovaný generátor vazbu přes mezeru nevyrobí: řádek D13.
@@ -247,14 +247,14 @@ Označení řádků je z `docs/FAKTA.md`; oddíl O tamtéž shrnuje, co je z na�
 - **Bowern a Lindemann 2021** — `-m` a `g` na konci řádku: řádek E4.
 - **Rozanova a Temerev 2026; quimqu 2025 (vlákno 5049 na voynich.ninja, jen v rešerši)** — mezery jdou předpovědět z okolních znaků: řádek E11. Podrobně `docs/reserse/literatura_2026-10-01.md` (oddíl 5).
 - **Reddy a Knight 2011; Rozanova a Temerev 2026; Gaskell a Bowern 2022** — předchozí slovo nepomáhá hádat další: řádek F1. Podrobně `docs/reserse/word_order_literature.md` a `docs/pozorovani/poradi_slov.md`.
-- **Tiltman 1967; Stolfi 1997a; Lindemann 2022** — málo koncovek a každý kmen bere skoro všechny: řádky G5, G6.
-- **Stolfi 1997b, 2000b, 2002; Zattera 2022; proti Rozanova a Temerev 2026** — slova stavěná jako slabiky nebo čísla: řádek G5 a oddíl M.
-- **Layfield a Davis 2026a, 2026b; Timm 2026a; Stolfi 1999; Teddington 1998; Zandbergen 2019 (curabcd), 2024; Davis 2020, 2022** — arch jako jednotka textu, pozdní herbář A jde s farmacií: řádky H5, H6 (a H3–H10 v rešerši).
-- **Zandbergen 2019 (curabcd), 2024; Guy 1997; Timm 2014; Parisel 2026b (protipříklad)** — přechod mezi A a B: řádky H1, H7.
-- **Zandbergen 2026; Ponzi 2016; Bowern a Lindemann 2021** — popisky proti souvislému textu: řádky I1–I3, I11; rozpor čísel s Ponzim u I2.
+- **Tiltman 1967; Stolfi 1997a; Lindemann 2022** — [málo koncovek a každý kmen bere skoro všechny](literatura_2026-10-01.md#4-malo-koncovek-kazdy-kmen-bere-skoro-vsechny): řádky G5, G6.
+- **Stolfi 1997b, 2000b, 2002; Zattera 2022; proti Rozanova a Temerev 2026** — [slova stavěná jako slabiky nebo čísla](literatura_2026-10-01.md#3-slova-stavena-jako-slabiky-jako-cisla): řádek G5 a oddíl M.
+- **Layfield a Davis 2026a, 2026b; Timm 2026a; Stolfi 1999; Teddington 1998; Zandbergen 2019 (curabcd), 2024; Davis 2020, 2022** — [arch jako jednotka textu](literatura_2026-10-01.md#1-arch-bifolio-jako-jednotka-textu), pozdní herbář A jde s farmacií: řádky H5, H6 (a H3–H10 v rešerši).
+- **Zandbergen 2019 (curabcd), 2024; Guy 1997; Timm 2014; Parisel 2026b (protipříklad)** — [přechod mezi A a B](../../RUKOPIS.md#dve-podoby-textu-a-a-b): řádky H1, H7.
+- **Zandbergen 2026; Ponzi 2016; Bowern a Lindemann 2021** — [popisky proti souvislému textu](literatura_2026-10-01.md#6-popisky-proti-souvislemu-textu): řádky I1–I3, I11; rozpor čísel s Ponzim u I2.
 - **Knowles, Zandbergen, Stolfi a další (vlákno 4067)** — páry rostlin farmacie ↔ herbář: řádek I4. Podrobně `docs/reserse/pharma_herbal_matches.md`.
-- **Bunn 2021; Morningstar 2001; Stafford 2022; Davis 2022** — gallows jako oddělovače: řádek I9 (náš test v literatuře není).
-- **Feely 1943; Gibbs 2017; Davis 2022; Lindemann a Bowern 2020** — zkratky a těsnopis: oddíl L.
+- **Bunn 2021; Morningstar 2001; Stafford 2022; Davis 2022** — [gallows jako oddělovače](literatura_2026-10-01.md#7-gallows-jako-oddelovace): řádek I9 (náš test v literatuře není).
+- **Feely 1943; Gibbs 2017; Davis 2022; Lindemann a Bowern 2020** — [zkratky a těsnopis](literatura_2026-10-01.md#8-zkratky-tesnopis-se-ztratovym-kodovanim): oddíl L.
 - **Hodgins 2009; Davis 2020; Sauvaget 2012; Zandbergen (writing.html)** — vnější fakta: oddíl J. Podrobně `docs/reserse/anchors.md`.
 - **O'Neill 1944; Petersen a E. Voynich (herb_oldid); Sherwood; Velinska; Tucker a Talbert 2013; Bax 2014** — určení rostlin jako podklad pro hledání jmen: `docs/reserse/plant_identifications.md`, data v `data/plants/identifications.tsv`.
 - **Davis 2020; Painter a Bowern 2022; Rozanova a Temerev 2026** — abeceda odvozená z tvarů znaků: `docs/reserse/glyph_alphabet.md`.

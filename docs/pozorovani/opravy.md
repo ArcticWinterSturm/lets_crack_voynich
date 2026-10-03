@@ -181,5 +181,5 @@ Plyne:
 Neplyne:
 
 - Neplyne z toho, že text má obsah. Žádná oprava nemění běžné slovo na jiné běžné slovo. Opravy jednoho znaku jsou stejně dobře vysvětlitelné tím, že písař opravil tvar, který se mu nepovedl, nebo že hlídal pravidla skladby slova.
-- Neplyne z toho ani opak. Málo oprav sedí na text bez obsahu, ale také na čistopis opsaný pečlivě z konceptu, kde se chyby řešily jinde. Vymazané slovo f78r.29 a vepsaný znak f81v.13 ukazují, že písař měl nějakou představu o tom, co je na místě správně; jestli ta představa pocházela z předlohy, nebo z pravidel tvoření slov, ze skenu poznat nejde.
+- Neplyne z toho ani opak. Málo oprav sedí na [text bez obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu), ale také na čistopis opsaný pečlivě z konceptu, kde se chyby řešily jinde. Vymazané slovo f78r.29 a vepsaný znak f81v.13 ukazují, že písař měl nějakou představu o tom, co je na místě správně; jestli ta představa pocházela z předlohy, nebo z pravidel tvoření slov, ze skenu poznat nejde.
 - Čtení původních znaků pod opravami není spolehlivé. Na to by byly potřeba multispektrální snímky, ne tyto skeny.

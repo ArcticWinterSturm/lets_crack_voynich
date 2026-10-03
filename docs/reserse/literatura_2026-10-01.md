@@ -83,7 +83,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - Donald Fisk, PCA „caterpillar-shaped cloud" [S, zmínka ve vlákně 5751].
 
 ### Verdikt
-**Známé.** Plynulost i mezistupně jsou u Zandbergena od 1998, všechny naše rysy jsou pojmenované (`-edy`/`ed`, `qo-`, `-ol/-or` proti `-al/-ar`, `chol` ↔ `chedy`; `lk` jsem ve čtených zdrojích nenašel [?]). **Pozor na konflikt:** náš H7 („hlavní je plynulý přechod") stojí proti Pariselovu diskrétnímu přepínači `cho/che` a strmému skoku u L&D; u nás nové je nanejvýš kvantifikace „1. osa 52 %, 35× nad šum" a H2 (A–B menší než kolísání uvnitř A).
+**Známé.** Plynulost i mezistupně jsou u Zandbergena od 1998, všechny naše rysy jsou pojmenované (`-edy`/`ed`, `qo-`, `-ol/-or` proti `-al/-ar`, `chol` ↔ `chedy`; `lk` jsem ve čtených zdrojích nenašel [?]). **Pozor na konflikt:** náš H7 („hlavní je plynulý přechod") stojí proti Pariselovu [diskrétnímu přepínači](../../EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che) `cho/che` a strmému skoku u L&D; u nás nové je nanejvýš kvantifikace „1. osa 52 %, 35× nad šum" a H2 (A–B menší než kolísání uvnitř A).
 
 ---
 
@@ -112,7 +112,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - **Reddy & Knight 2011** [V]: binomické délky mají i arabština (Buckwalter) a angličtina bez samohlásek → abjad; předvídatelnost písmen „similarly to Pinyin". Zandbergen (a4_word.html) [V]: texty bez samohlásek mají entropii mnohem vyšší než Voynich.
 
 ### Verdikt
-**Známé.** „Slovo = slabika se sloty" je Stolfi 1997–2002, „jako římské číslice / kódová kniha" Tiltman 1967 a Stolfi 2000, sloty Zattera 2022. Náš G5 a oddíl M („do rozsahu se dostane jen klasická čínština v pinyinu") je kvantitativní **replikace Stolfiho 2002 jinou mírou** a musí se uvádět s protiargumentem R&T (uzavřený inventář, pořadí) — ten ostatně náš oddíl M potvrzuje („čínština … žádný šev a silnou návaznost"). **U nás nové:** šíře srovnání (503 textů, 84 skupin) a míry koncovek; samotná teze ne.
+**Známé.** „Slovo = slabika se sloty" je Stolfi 1997–2002, „jako římské číslice / kódová kniha" Tiltman 1967 a Stolfi 2000, sloty Zattera 2022. Náš G5 a [oddíl M](../FAKTA.md#m-sito-faktu-scripts-facts-py-tests-test-facts-py) („do rozsahu se dostane jen klasická čínština v pinyinu") je kvantitativní **replikace Stolfiho 2002 jinou mírou** a musí se uvádět s protiargumentem R&T (uzavřený inventář, pořadí) — ten ostatně náš oddíl M potvrzuje („čínština … žádný šev a silnou návaznost"). **U nás nové:** šíře srovnání (503 textů, 84 skupin) a míry koncovek; samotná teze ne.
 
 ---
 
@@ -150,7 +150,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 ## 6. Popisky proti souvislému textu
 
 ### Co je publikováno
-- **Zandbergen 2026**, „Some special properties of labels in the Voynich MS", https://www.voynich.nu/extra/labels.html (poslední změna 11. 9. 2026) [V, celé]. RF 1b, nejisté mezery ignorovány. Celkem 1 029 popisků. Zodiak: 299 popisků, nejčastější 5× (`otaly`, `okal`), 238 hapaxů = 80 %; farmacie: 234 popisků, nejčastější 3×, 89 %; srovnání po 299 slovech: kruhy zodiaku 65 %, astro/kosmo 62 %, hvězdy 59 %, herbář A 57 %, herbář B 56 %, farmacie 54 %, lázně 42 %. „For the zodiac labels, these two [`ok`, `ot`] cover 52% of all word tokens and for the pharma labels 32%." „The most frequent words in the MS text (such as 'daiin', 'chedy', 'chol') do not appear as labels words." Zodiak a farmacie sdílejí jen 13 typů. První slova odstavců hvězd (292) mají rozdělení nejbližší popiskům; první slova odstavců herbáře 78 %. Neudává, kolik popisků se vyskytuje v textu („many if not most label words do appear in the running text").
+- **Zandbergen 2026**, „Some special properties of labels in the Voynich MS", https://www.voynich.nu/extra/labels.html (poslední změna 11. 9. 2026) [V, celé]. RF 1b, nejisté mezery ignorovány. Celkem 1 029 [popisků](../popisky/PREHLED.md). Zodiak: 299 popisků, nejčastější 5× (`otaly`, `okal`), 238 hapaxů = 80 %; farmacie: 234 popisků, nejčastější 3×, 89 %; srovnání po 299 slovech: kruhy zodiaku 65 %, astro/kosmo 62 %, hvězdy 59 %, herbář A 57 %, herbář B 56 %, farmacie 54 %, lázně 42 %. „For the zodiac labels, these two [`ok`, `ot`] cover 52% of all word tokens and for the pharma labels 32%." „The most frequent words in the MS text (such as 'daiin', 'chedy', 'chol') do not appear as labels words." Zodiak a farmacie sdílejí jen 13 typů. První slova odstavců hvězd (292) mají rozdělení nejbližší popiskům; první slova odstavců herbáře 78 %. Neudává, kolik popisků se vyskytuje v textu („many if not most label words do appear in the running text").
 - **Marco Ponzi 2016**, https://www.voynich.ninja/thread-738.html [V]: Takahashi, 504 různých jednoslovných popisků délky ≥ 4: 235 (47 %) je v textu jako slovo; 21 (4 %) jako sled slov; 37 (7 %) jako část delšího slova; 39 (8 %) jen po smazání všech mezer; **172 (34 %) nikde**.
 - **Vlákno 2013** „Matching 'pharma' / 'small plants' labels in context" (2020) [V jen komentář RenegadeHealer; Ponziho PDF je příloha]: „the pharma labels do not recur in the paragraphs next to them … Even with a lot of reasonable equivalencies, matches between labels and paragraphs are still rare."
 - **Stolfi** Note 042 „Label occurrences in the text", 060 „Complete and strict label concordance" [V 042]: konkordance popisků f101v2 proti celému textu (`otol` 76 výskytů, `yty` 23, `orar` 22, …).
@@ -172,7 +172,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - Koen Gheuens, „Entropy Hunting IV: nulls" (2020), https://herculeaf.wordpress.com/2020/09/28/entropy-hunting-iv-nulls/ [V]: h2 po odebrání jednotlivých glyfů; Pelling v komentáři: nuly poznáš podle plochých kontaktních tabulek, ne podle entropie.
 
 ### Verdikt
-**U nás nové, ale proti hypotéze, kterou nikdo vážně nehájí.** Test „řez před gallows → závislost mezi kusy" (I9, zisk 0,000 / 0,001 proti mediánu 0,094 u 450 textů) jsem nikde nenašel. Publikované jsou jen gallows jako nuly (Morningstar, vyvráceno), jako iniciály/ozdoby (Currier, Stafford), jako zkratky (Davis) a rozestupy (Bunn). Citovat Bunna jako nejbližší.
+**U nás nové, ale proti hypotéze, kterou nikdo vážně nehájí.** [Test „řez před gallows → závislost mezi kusy"](../../EXPERIMENTY.md#je-vysoky-znak-skutecny-oddelovac-slov) (I9, zisk 0,000 / 0,001 proti mediánu 0,094 u 450 textů) jsem nikde nenašel. Publikované jsou jen gallows jako nuly (Morningstar, vyvráceno), jako iniciály/ozdoby (Currier, Stafford), jako zkratky (Davis) a rozestupy (Bunn). Citovat Bunna jako nejbližší.
 
 ---
 
@@ -195,7 +195,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - Reddy & Knight 2011 [V]: abjad; Hauer & Kondrak 2016 (alphagram + bez samohlásek) [S].
 
 ### Verdikt
-**Hypotéza známá od roku 1943, konkrétní tvar ne.** Model „první písmena + třída koncovky" jsem nenašel; nejblíž je Caveney/JKP (`y` = libovolná koncovka) a Davis (`p`/`f`). Publikované testy měří jen znakovou entropii skutečných písařských zkratek (vyjde opačným směrem) — test ztrátového zkracování na úrovni slov (hapaxy, pořadí, hrany) v literatuře není. Pokud takový máme, je **u nás nový**; citovat L&B 2020 a B&L 2021 jako předchozí negativní výsledek.
+**Hypotéza známá od roku 1943, konkrétní tvar ne.** Model „[první písmena + třída koncovky](../../EXPERIMENTY.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce)" jsem nenašel; nejblíž je Caveney/JKP (`y` = libovolná koncovka) a Davis (`p`/`f`). Publikované testy měří jen znakovou entropii skutečných písařských zkratek (vyjde opačným směrem) — test ztrátového zkracování na úrovni slov (hapaxy, pořadí, hrany) v literatuře není. Pokud takový máme, je **u nás nový**; citovat L&B 2020 a B&L 2021 jako předchozí negativní výsledek.
 
 ---
 

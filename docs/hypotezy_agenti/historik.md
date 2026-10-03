@@ -19,8 +19,8 @@ Návrhy níž jsou seřazené podle toho, jak dobře některou z těch cest posk
 
 Tyto zvyky jsou doložené a s šifrou nesouvisí:
 
-- **První řádek ozdobným písmem.** Listiny papežské i císařské kanceláře píší první řádek protaženým písmem (litterae elongatae), stejná písmena v něm mají jiný, vysoký tvar. `p`/`f` soustředěné v prvním řádku odstavce i uvnitř slov vypadají jako ozdobný tvar `k`/`t` pro první řádek, ne jako jiná písmena. Test: v prvním řádku odstavce nahraď `p→k`, `f→t` a změř, zda rozdělení jader a koncovek prvního řádku splyne s ostatními řádky.
-- **Zkracování u pravého okraje.** Písaři u konce řádku zkracují víc (suspenze s vlnovkou místo `-m`, `-rum`). `-m`/`-g` na konci řádku tomu odpovídá. Proti: stojí i na konci krátkých řádků (recepty, třída M), takže značí konec úseku, ne nedostatek místa.
+- **První řádek ozdobným písmem.** Listiny papežské i císařské kanceláře píší první řádek protaženým písmem (litterae elongatae), stejná písmena v něm mají jiný, vysoký tvar. `p`/`f` soustředěné [v prvním řádku odstavce](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce) i uvnitř slov vypadají jako ozdobný tvar `k`/`t` pro první řádek, ne jako jiná písmena. Test: v prvním řádku odstavce nahraď `p→k`, `f→t` a změř, zda rozdělení jader a koncovek prvního řádku splyne s ostatními řádky.
+- **Zkracování u pravého okraje.** Písaři u konce řádku zkracují víc (suspenze s vlnovkou místo `-m`, `-rum`). `-m`/`-g` [na konci řádku](../../EXPERIMENTY.md#am-a-g-na-konci-radku) tomu odpovídá. Proti: stojí i na konci krátkých řádků (recepty, třída M), takže značí konec úseku, ne nedostatek místa.
 - **Značka na začátku řádku.** Ve veršovaných rukopisech a v seznamech stojí první písmeno řádku v odděleném sloupci. To je pozadí, ne výklad; výklad nabízí návrh 1.
 
 ## A. Postupy, seřazené
@@ -33,7 +33,7 @@ Zkracování slova na začátek a konec je starší a běžné: právnické *not
 **Postup.**
 1. Písař má jednu tabulku tří sloupců (dá se nosit v hlavě): první souhláska slova → třída jádra; první samohláska → e-řada; poslední písmeno → třída koncovky se třemi tvary.
 2. Na začátku řádku zvolí nastavení, jiné než na řádku nad ním, a zapíše ho jedním písmenem před první slovo (`y d s o t` …). Nastavení posune sloupec jader o daný počet míst.
-3. Každé slovo předlohy zapíše jedním slovem: posunuté jádro, e-řada, jeden ze tří tvarů koncovky. Ze tří tvarů bere ten, který je na tomto archu v oblibě a který se dobře váže na začátek dalšího slova.
+3. Každé slovo předlohy zapíše jedním slovem: posunuté jádro, e-řada, jeden ze tří tvarů koncovky. Ze tří tvarů bere ten, který je [na tomto archu](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) v oblibě a který se dobře váže na začátek dalšího slova.
 4. Slova o dvou písmenech píše jen koncovkou.
 5. Začátek `o-`/`qo-` přidá podle posledního znaku předchozího slova (po `-y` raději `qo-`).
 
@@ -68,11 +68,11 @@ Nastavení: `y` = posun 0, `d` = posun 1, `s` = posun 2.
 
 Celé: `dlchedy lshain okees ol cheody aiin` / `schal lkody lcheol olchedy lkar qokcheol`.
 
-**Co vysvětlí.** 1 a 2 (slovo je řada přihrádek z tabulky; plné tabulky, žádné nepravidelné slovo). 6: písmeno navíc před prvním slovem řádku je zápis nastavení; vyhýbá se písmenu nad sebou, protože pravidlo zní „na novém řádku jiné nastavení“; „všechno se na konci řádku resetuje“. Vazba „písmeno navíc se vybírá podle slova, které následuje“ (E14) se tu čte obráceně: následující slovo je dané nastavením. 5: koncovku volí písař ze tří tvarů podle obliby na archu, proto ji neřídí soused, ale arch. 7 a 8 zčásti (krátká slova jsou koncovky; popisky jsou obyčejná slova).
-**Jak splní 3 a 4.** Totéž slovo předlohy vyjde v každém nastavení jinak a tentýž tvar znamená v různých nastaveních různá slova, takže vazba měřená přes celý text se ředí. Při sedmi nastaveních sdílí nastavení sedmina dvojic řádků; opakované čtveřice slov by klesly zhruba na sedminu běžné hodnoty (medián textů 87 → asi 12 z 1000), dál je sníží volný tvar koncovky. Voynich má 0–5,6, pětiprocentní hranice textů je 13,8. Řádově to vychází, těsně.
+**Co vysvětlí.** 1 a 2 (slovo je řada přihrádek z tabulky; plné tabulky, žádné nepravidelné slovo). 6: [písmeno navíc před prvním slovem řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) je zápis nastavení; vyhýbá se písmenu nad sebou, protože pravidlo zní „na novém řádku jiné nastavení“; „všechno se na konci řádku resetuje“. Vazba „písmeno navíc se vybírá podle slova, které následuje“ (E14) se tu čte obráceně: následující slovo je dané nastavením. 5: koncovku volí písař ze tří tvarů podle obliby na archu, proto ji neřídí soused, ale arch. 7 a 8 zčásti (krátká slova jsou koncovky; [popisky](../../SIFRA.md#popisky) jsou obyčejná slova).
+**Jak splní 3 a 4.** Totéž slovo předlohy vyjde v každém nastavení jinak a tentýž tvar znamená v různých nastaveních různá slova, takže vazba měřená přes celý text se ředí. Při sedmi nastaveních sdílí nastavení sedmina dvojic řádků; [opakované čtveřice slov](../../EXPERIMENTY.md#opakovane-rady-tri-az-sesti-slov) by klesly zhruba na sedminu běžné hodnoty (medián textů 87 → asi 12 z 1000), dál je sníží volný tvar koncovky. Voynich má 0–5,6, pětiprocentní hranice textů je 13,8. Řádově to vychází, těsně.
 **Co poruší.** Uvnitř jednoho řádku je převod pevný, takže vazba sousedních slov uvnitř řádků téhož nastavení musí být jako v jazyce. Jestli tam není, návrh je mrtvý. Hrozny častých slov (5, vlastnost 17) nevysvětlí nic jiného než obsah. E14 říká, že písmeno navíc se dá z 0,63–0,80 bitu určit z prvního znaku základu; to sedí jen tehdy, když první slovo řádku je samo silně určené nastavením, což je divné.
 **Čtení.** Čtenář přečte písmeno nastavení, posune zpět a dostane kostru slova: třída první souhlásky, první samohláska, třída posledního písmene. To je čtení silné zkratky; jde tomu, kdo zná žánr (recept, herbář), a je mnohoznačné pro kohokoli jiného. `lk-e-samohláska` je `recipe`, ale i `lege`, `rege`, `leni`.
-**Rozhodující test.** Rozděl řádky podle prvního glyfu řádku (třídy `y`, `d`, `s`, `o`, `t`, `q`, `sh`, ostatní). První slovo řádku vynech. (a) Zisk z předchozího slova počítej zvlášť v každé třídě, s kontrolou zamíchání pořadí slov uvnitř řádku; potvrzení: v třídách zisk ≥ 0,020, vyvrácení: zůstane kolem 0,005. (b) Změř vzájemnou informaci mezi třídou řádku a jádry slov na 3. a dalším místě řádku, proti zamíchání přiřazení tříd řádkům uvnitř stránky; potvrzení: zřetelně nad nulou. (c) Opakované čtveřice slov počítej jen mezi řádky stejné třídy a jen mezi řádky různé třídy; potvrzení: první číslo několikrát větší.
+**Rozhodující test.** Rozděl řádky [podle prvního glyfu řádku](../../EXPERIMENTY.md#nesou-radky-se-stejnym-prvnim-pismenem-jina-slova) (třídy `y`, `d`, `s`, `o`, `t`, `q`, `sh`, ostatní). První slovo řádku vynech. (a) [Zisk z předchozího slova](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) počítej zvlášť v každé třídě, s kontrolou zamíchání pořadí slov uvnitř řádku; potvrzení: v třídách zisk ≥ 0,020, vyvrácení: zůstane kolem 0,005. (b) Změř vzájemnou informaci mezi třídou řádku a jádry slov na 3. a dalším místě řádku, proti zamíchání přiřazení tříd řádkům uvnitř stránky; potvrzení: zřetelně nad nulou. (c) Opakované čtveřice slov počítej jen mezi řádky stejné třídy a jen mezi řádky různé třídy; potvrzení: první číslo několikrát větší.
 
 ### 2. Řídká zpráva ve výplni
 
@@ -130,7 +130,7 @@ V řádku: `qokeedy chedy ckhy okain shedy qokal checkhy otedy …` Na dvanáct 
 **Jak splní 3 a 4.** Jen když zdroj není věta. Nad souvislým textem dává zisk slova 0,11–0,78, to je změřeno a návrh tím nad větami končí. Nad výčtem bez pořadí dává 0,000.
 **Co poruší.** Podíl jednorázových slov (0,34 proti 0,66), pokrytí deseti nejčastějšími slovy, ABA, hrozny častých slov. Řádkové jevy nechává písařské vrstvě.
 **Čtení.** Nazpět se číst nedá. Je to pomůcka pro toho, kdo výčet zná, stejně jako Cisiojanus.
-**Rozhodující test.** Vezmi skutečné středověké výčty s pořadím, které nesouvisí s tvarem slova (seznam přísad uvnitř receptů antidotáře bez „ana“ a měr; Cisiojanus; jména hvězd podle souhvězdí; seznamy stupňů z oddílu B), zapiš je tímto postupem a pusť síto. Potvrzení: některý skutečný výčet projde ≥ 18 z 21 bez míchání. Vyvrácení: každý skutečný výčet má zisk slova > 0,02 a nulu dá jen umělé zamíchání. Pak zdroj takový neexistoval.
+**Rozhodující test.** Vezmi skutečné středověké výčty s pořadím, které nesouvisí s tvarem slova (seznam přísad uvnitř receptů antidotáře bez „ana“ a měr; Cisiojanus; jména hvězd podle souhvězdí; seznamy stupňů z oddílu B), zapiš je tímto postupem a pusť [síto](../../EXPERIMENTY.md#sito-faktu). Potvrzení: některý skutečný výčet projde ≥ 18 z 21 bez míchání. Vyvrácení: každý skutečný výčet má zisk slova > 0,02 a nulu dá jen umělé zamíchání. Pak zdroj takový neexistoval.
 
 ### 4. Běžící klíč z modlitby
 
@@ -201,7 +201,7 @@ Celá věta by dala 64 slov.
 **Co vysvětlí.** 1, 2 (čínština po slabikách je jediný text s touto stavbou a s 2,1 bitu na znak), 7 (hranice slov jsou hranice slabik a kolísají).
 **Co poruší.** 3 a 4 naplno: slabiky po sobě mají vazbu 0,45–0,59 i nad seznamem (změřeno). Samotné je to mrtvé. Uvádím to jako písmo, které by mohlo ležet pod návrhem 1 nebo 4 místo slovní zkratky.
 **Čtení.** Plné a jednoznačné.
-**Rozhodující test.** Útok „slabika na slovo“ podle FAKTA L nemá sílu, tedy nic nevyloučil. Náhradní test: v jazyce je rozdělení délky slova ve slabikách stálé (1–4) a první slabika slova má jiné rozdělení než poslední. Změř, zda se slova rukopisu dají rozdělit do dvou tříd „začíná slovo / pokračuje slovo“ tak, aby se zisk mezi sousedy uvnitř skupin zvedl (skrytý dvoustavový model nad slovy, stavy bez nápovědy). Potvrzení: model najde stavy s délkou běhu kolem 2–3 a zisk uvnitř běhu roste. Vyvrácení: stavy odpovídají jen místu v řádku.
+**Rozhodující test.** [Útok „slabika na slovo“](../../EXPERIMENTY.md#utok-na-slabika-na-slovo) podle FAKTA L nemá sílu, tedy nic nevyloučil. Náhradní test: v jazyce je rozdělení délky slova ve slabikách stálé (1–4) a první slabika slova má jiné rozdělení než poslední. Změř, zda se slova rukopisu dají rozdělit do dvou tříd „začíná slovo / pokračuje slovo“ tak, aby se zisk mezi sousedy uvnitř skupin zvedl (skrytý dvoustavový model nad slovy, stavy bez nápovědy). Potvrzení: model najde stavy s délkou běhu kolem 2–3 a zisk uvnitř běhu roste. Vyvrácení: stavy odpovídají jen místu v řádku.
 
 ### 7. Slovo jako číslo do rejstříku
 
@@ -217,7 +217,7 @@ Celá věta by dala 64 slov.
 | radicem | 141 = 128 + 13 | `ch` + koncovka 13 | `chin` |
 | ireos | 318 = 256 + 48 + 14 | `o` + `eee` + koncovka 14 | `oeeeir` |
 
-**Co vysvětlí.** 1 a 2 lépe než cokoli jiného: čísla jsou plná tabulka bez výjimek, znaky řádů mají pevné místo, mezera je nadbytečná. Naměřeno: text z římských číslic trefí 1,8–2,0 bitu na znak, 8–10 konců, nulový zisk slova a 9 bitů na slovo, tedy to, co žádný jazyk. Pevnost pozic, na které římské číslice padají, by písmo s vlastní sadou znaků pro každý řád mělo.
+**Co vysvětlí.** 1 a 2 lépe než cokoli jiného: čísla jsou plná tabulka bez výjimek, znaky řádů mají pevné místo, mezera je nadbytečná. Naměřeno: [text z římských číslic](../../EXPERIMENTY.md#text-z-cisel-psanych-rimskymi-cislicemi) trefí 1,8–2,0 bitu na znak, 8–10 konců, nulový zisk slova a 9 bitů na slovo, tedy to, co žádný jazyk. Pevnost pozic, na které římské číslice padají, by písmo s vlastní sadou znaků pro každý řád mělo.
 **Co poruší.** Rejstřík se z hlavy nosit nedá. 3 a 4: číslo slova je pořád to slovo, vazba zůstane. Šev a obliba koncovek po arších nevzniknou, pokud jednotky nejsou volné.
 **Čtení.** Jednoznačné s rejstříkem, nemožné bez něj.
 **Rozhodující test.** Zopakuj `numerals.py` s číslicemi po řádech s vlastní sadou znaků (řecký vzor) nad čísly, která nepočítají (např. čísla slov latinského textu v abecedním rejstříku). Potvrzení stavby: pevnost pozic ≥ 0,75 a ostatní shody zůstanou. Vyvrácení postupu jako celku: zisk slova nad textem zůstane ≥ 0,02 (to čekám).
@@ -237,11 +237,11 @@ Celá věta by dala 64 slov.
 
 ## C. Co bylo vyloučeno příliš rychle
 
-1. **Klíč.** Vyloučen je jen klíč posouvaný po slovech s periodou 2–40. Nezkoušeno: klíč po řádcích zapsaný prvním písmenem řádku (návrh 1), klíč po odstavcích, běžící klíč delší než 40 (Pater noster má asi 49 slov a přes 250 písmen), klíč po arších. Barva archu je přitom přímý náznak, že nějaké nastavení se s archem mění.
+1. **Klíč.** Vyloučen je jen [klíč posouvaný po slovech](../../EXPERIMENTY.md#klic-ktery-se-posouva-s-kazdym-slovem) s periodou 2–40. Nezkoušeno: [klíč po řádcích zapsaný prvním písmenem řádku](../../EXPERIMENTY.md#klic-po-radcich-zapsany-prvnim-znakem-radku) (návrh 1), klíč po odstavcích, [běžící klíč](../../EXPERIMENTY.md#bezici-klic-z-textu-znameho-zpameti) delší než 40 (Pater noster má asi 49 slov a přes 250 písmen), klíč po arších. Barva archu je přitom přímý náznak, že nějaké nastavení se s archem mění.
 2. **Nuly.** Zkoušeno do 50 %. Nezkoušeno: 80–95 % výplně s nosnými slovy poznatelnými podle tvaru (návrh 2).
 3. **„Jakýkoli pevný předpis padá na opakovaných řadách slov.“** Platí pro jeden předpis na celý text. Při k předpisech střídaných po řádcích klesne počet opakování asi k-krát; pro k = 7–15 to dává rozsah, který Voynich má. Tvrzení potřebuje test po třídách řádků.
 4. **Opakování dlouhých řetězců znaků.** F18 říká, že řetězce 16 znaků bez mezer se opakují jako v textech, a přičítá to malému slovníku. Jestli `gen_d` dává stejných 71–122 z 1000, je to pravda. Jestli dává méně, je v rukopise opakovaný obsah, který jen kolísavé mezery a volné koncovky schovaly před počítáním po slovech. To je levný a rozhodující test a v souborech, které jsem četl, jeho výsledek nevidím.
-5. **Slovo jako jednotka.** Mezera jde z 94–96 % vrátit z okolí a hranice kolísají. Zisk 0,005 je měřen na slovech oddělených mezerou. Zopakoval bych ho na jednotkách řezaných pravidlem (řez před každým gallows; řez před každým `ch`/`sh`/gallows, kterému nepředchází `o`/`l`/`q`). Vazba částí uvnitř slova je 0,36 bitu, v pásmu písmen jazyků; že ji celou dělá stavba slova, je závěr z porovnání s `gen_a`, který měl stavbu naladěnou podle Voynichu.
+5. **Slovo jako jednotka.** [Mezera jde z 94–96 % vrátit z okolí](../../EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) a hranice kolísají. Zisk 0,005 je měřen na slovech oddělených mezerou. Zopakoval bych ho na jednotkách řezaných pravidlem (řez před každým gallows; řez před každým `ch`/`sh`/gallows, kterému nepředchází `o`/`l`/`q`). Vazba částí uvnitř slova je 0,36 bitu, v pásmu písmen jazyků; že ji celou dělá stavba slova, je závěr z porovnání s `gen_a`, který měl stavbu naladěnou podle Voynichu.
 6. **Slabika na slovo.** Útok „nemá sílu“, takže nevyloučil nic.
 7. **Homofony.** Vyloučena je náhodná volba. Volba podle švu a obliby archu není náhodná a je to právě to, co dělá `head_ciphers.py` s 16 z 21.
 

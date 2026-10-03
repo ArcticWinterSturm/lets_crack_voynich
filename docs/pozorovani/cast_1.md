@@ -1,6 +1,6 @@
 # Pozorování při čtení: část 1 (f1r – f38r)
 
-Čteno očima, po úsecích asi 150 řádků, od prvního řádku do posledního (soubor končí na f38r.6). Žádné počítání strojem; "často / občas / jednou" znamená "co jsem viděl při čtení". Folio f12 v souboru není (po f11v následuje f13r).
+[Čteno očima](SOUHRN.md), po úsecích asi 150 řádků, od prvního řádku do posledního (soubor končí na f38r.6). Žádné počítání strojem; "často / občas / jednou" znamená "co jsem viděl při čtení". Folio f12 v souboru není (po f11v následuje f13r).
 
 ## Deník po úsecích
 
@@ -18,7 +18,9 @@
 
 **f1v.** `dol` se vrací v jednom řádku třikrát a s obměnami: `dol cthey ykol dol dolo ykol do lchiody` (f1v.7). `chol` čtyřikrát v f1v.8 (`okolshol kol kechy chol ky chol cthol chody chol daiin`). `chody` a jeho obaly: `chody` (f1v.2, f1v.8, f1v.10), `kotchody` (f1v.3), `chokody` (f1v.4), `schody` (f1v.10).
 
-**f2r.** `dan` třikrát blízko sebe a vždy na konci: `chol dan ytchaiin dan` (f2r.5), `chol dan` (f2r.7), `shan dan` (f2r.11). `saiin` (f2r.6, f2r.10, f2r.12). Dvojčata `ypchol ... ypchaiin` (f2r.1). Popisky `ytoail` (f2r.14) a `ios an on` (f2r.15) vypadají jinak než text (krátká slova, `ios`, `on` jsem jinde neviděl); `an` je v textu téže stránky: `yor an chan` (f2r.12).
+**f2r.** `dan` třikrát blízko sebe a vždy na konci: `chol dan ytchaiin dan` (f2r.5), `chol dan` (f2r.7), `shan dan` (f2r.11). `saiin` (f2r.6, f2r.10, f2r.12). Dvojčata `ypchol ... ypchaiin` (f2r.1). [Popisky](../../SIFRA.md#popisky) `ytoail` (f2r.14) a `ios an on` (f2r.15) vypadají jinak než text (krátká slova, `ios`, `on` jsem jinde neviděl); `an` je v textu téže stránky: `yor an chan` (f2r.12).
+
+![Stránka f2r s popiskem u pravého okraje](../../data/scans/f2r.jpg)
 
 **f2v.** Stránka `chor`/`chol`: `dor chol chor chol` (f2v.6), `chor` v f2v.1, f2v.2, f2v.3, f2v.8. Řádky končí na `daiin`: f2v.2, f2v.3, f2v.5.
 
@@ -36,7 +38,7 @@
 
 **f5r.** `qoeeey qoykeeey qoeor` (f5r.6), `chocthy` (f5r.3, f5r.4), `qoaiin` (f5r.3, f5r.5).
 
-**První slova stránek** v tomto úseku začínají všechna na vysoké písmeno (`k`, `t`, `p`, `f`): `fachys`, `kchsy`, `kydainy`, `kooiin`, `tsheos`, `koaiin`, `kodalchy`, `pchooiin`, `kchody`.
+**První slova stránek** v tomto úseku začínají všechna na [vysoké písmeno](../../EXPERIMENTY.md#je-vysoky-znak-gallows-obycejne-pismeno) (`k`, `t`, `p`, `f`): `fachys`, `kchsy`, `kydainy`, `kooiin`, `tsheos`, `koaiin`, `kodalchy`, `pchooiin`, `kchody`.
 
 ### Úsek 2: f5v – f10r
 
@@ -54,7 +56,7 @@
 
 **f8v.** `chol chol` (f8v.5), `chol chol chol` (f8v.8). `chaiin shaiin` (f8v.3), stejná dvojice jako f4v.3. Jednoslovný řádek `sorain` (f8v.11) a hned po něm řádek začínající `pchar` (f8v.12): vypadá jako hranice odstavce bez prázdného řádku. `ry` na konci řádku: f8v.7, f8v.15.
 
-**f9r.** V záhlaví se mění složka (A → B). V textu jsem žádnou ostrou změnu neviděl; stejná slova (`chol`, `cthy`, `daiin`, `otaiin`).
+**f9r.** V záhlaví se mění složka ([A → B](../../RUKOPIS.md#dve-podoby-textu-a-a-b)). V textu jsem žádnou ostrou změnu neviděl; stejná slova (`chol`, `cthy`, `daiin`, `otaiin`).
 
 **f9v.** První řádek nabitý `p`/`f`: `fochor oporody opy ... qopchypcho qofol ... cfhol` (f9v.1); druhý takový řádek uvnitř stránky: `pchor ypcheey qotor ypchy olcfholy` (f9v.5). `toldy` (f9v.4), `ytoldy` (f9v.9; už f2r.6).
 
@@ -124,7 +126,7 @@
 
 **f25v.** `daiin` dvakrát až třikrát v řádku, kdekoli: f25v.2 (třikrát), f25v.3, f25v.4, `daiin daiin` (f25v.5).
 
-**f26r / f26v — ruka 2, jazyk B.** Změna je vidět od prvního řádku. Skoro každé druhé slovo končí na `-edy`: `ykecthey chedy ytedy dy checthedy` (f26r.2), `qokedy cheos ytedy qokedy ytedy chekedy` (f26r.4), `shedy eedy eedy` (f26r.5), `qokeedy qokedy` (f26r.5, f26r.8), `qotedy qotedy opchedy` (f26v.5). Zmizela slova `chol`, `chor`, `cthy`, `sho`, která byla na každé předchozí stránce; místo `cho-`/`sho-` je `che-`/`she-`. Přibylo `s aiin` (f26r.3, f26r.7, f26v.8) a `dar` (f26v.3, f26v.6 dvakrát, f26v.7). Na f26v začíná téměř každý řádek na `p`/`t`: `pchedar` (.1), `pchdar` (.3), `toeedy` (.6), `pchedy` (.7), `tchedy` (.8). Unikát `aihe` (f26v.2).
+**f26r / f26v — [ruka 2](../../PISARI.md#kdo-co-napsal), jazyk B.** Změna je vidět od prvního řádku. Skoro každé druhé slovo končí na `-edy`: `ykecthey chedy ytedy dy checthedy` (f26r.2), `qokedy cheos ytedy qokedy ytedy chekedy` (f26r.4), `shedy eedy eedy` (f26r.5), `qokeedy qokedy` (f26r.5, f26r.8), `qotedy qotedy opchedy` (f26v.5). Zmizela slova `chol`, `chor`, `cthy`, `sho`, která byla na každé předchozí stránce; místo `cho-`/`sho-` je `che-`/`she-`. Přibylo `s aiin` (f26r.3, f26r.7, f26v.8) a `dar` (f26v.3, f26v.6 dvakrát, f26v.7). Na f26v začíná téměř každý řádek na `p`/`t`: `pchedar` (.1), `pchdar` (.3), `toeedy` (.6), `pchedy` (.7), `tchedy` (.8). Unikát `aihe` (f26v.2).
 
 **f27r — zpět ruka 1, jazyk A.** `-edy` není ani jednou; zpátky `chol`, `chy`, `chey`, `dain`, `dam`: `chol shy keol chol chy shol chy daiin chey dam` (f27r.3). Osamělé `t`: `chy t chols` (f27r.6), `chy t chol dy t chey` (f27r.8). Jednoslovný poslední řádek `otchodeey` (f27r.13).
 
@@ -175,7 +177,7 @@
 1. **Totéž slovo dvakrát až třikrát za sebou.** `cthar cthar` (f1r.2, f6v.16), `chol chol` (f1r.15, f8v.5, f9v.7, f9v.10, f15v.9, f17v.13, f29v.2, f29v.3), `chol chol chol` (f8v.8), `chor chor` (f6r.2, f8r.4, f15v.5, f20r.13, f35v.21), `shol shol` (f4r.2, f4r.8), `daiin daiin` (f5v.3, f19v.4, f21v.4, f25r.5, f25v.5, f32v.8), `dy dy` (f10r.3, f14r.10, f33v.8), `dy dy dy` (f14v.6), `qokchy qokchy` (f18v.2), `qoky qoky` (f18v.3), `otchor otchor` (f28r.2), `okaiin okaiin` (f16v.9, f33r.6), `shedy shedy` (f34r.5), `eedy eedy` (f26r.5), `qotedy qotedy` (f26v.5). Děje se v A i v B, jen s jinými slovy.
 2. **Dvě slova dvakrát za sebou.** `shol kaiin shol kaiin` (f8r.19), `cheor chey cheor chey` (f30r.11), `d aiin d aiin` (f35v.12).
 3. **Slovo a hned vedle totéž s něčím navíc nebo bez začátku.** `qotcham cham` (f3r.2), `chodam dam` (f6v.5), `daiin qodaiin` (f4v.3, f6r.7), `oqotor otor` (f10r.10), `?odaiin daiin` (f10r.12), `sheod sheodaiin` (f7v.6), `chody otchody` (f14r.9), `okeody ... chokeody` (f4v.10), `okaldy qokaldy` (f33r.2), `oldar qoldar` (f34v.4), `qokchon shy chon` (f37v.3), `cthol ctholo` (f22r.3), `dol dolo` (f1v.7), `daiin daiinol` (f19r.12), `daiin daiinody` (f37v.18), `okchom okcho` (f24v.2), `pochof chof cho` (f27v.1).
-4. **Rýmované řetězy, kde se mění jen začátek.** `chaiin shaiin` (f4v.3, f8v.3, f29v.6), `shol chol shol tchol` (f21r.11), `sholdy doldy doldaiin` (f18r.7), `fcholdy ... ocholdy cpholdy` (f25r.1), `otal ... ytal ... tal` (f13v.9), `ytam otam cham` (f33v.2), `sho kcho tcho ctho` (f30v.7), `sho tsho chotshol` (f21v.6), `ofchol ... yfchor olfchor` (f23r.4).
+4. **[Rýmované řetězy, kde se mění jen začátek](../../EXPERIMENTY.md#soustava-stridani-zacatku-slova-uvnitr-tehoz-jadra).** `chaiin shaiin` (f4v.3, f8v.3, f29v.6), `shol chol shol tchol` (f21r.11), `sholdy doldy doldaiin` (f18r.7), `fcholdy ... ocholdy cpholdy` (f25r.1), `otal ... ytal ... tal` (f13v.9), `ytam otam cham` (f33v.2), `sho kcho tcho ctho` (f30v.7), `sho tsho chotshol` (f21v.6), `ofchol ... yfchor olfchor` (f23r.4).
 5. **Řetězy, kde se mění jen konec.** `chok choty chotey` (f1r.27), `cthol cthy cthd` (f7v.2), `ytor ytar ytchor ytaiin` (f19v.13), `dain / daiin / daiiin` (f1r.14, f1r.15, f1r.21), `otchy / otchyd / otchyky` (f22v.2–3).
 6. **Začátek řádku "y+X X".** `ycheor chor` (f3r.2, f6v.21), `ysheor chor` (f3r.8), `ycheor chol` (f3r.20), `ychor chor` (f6v.8, f22v.7), `ychol chol` (f17v.5, f24v.9), `ycheol chol` (f24r.18), `ykchor chor` (f19r.12).
 7. **Opakující se dvojice.** `chol daiin` (f1v.8, f2v.5, f3r.3, f10r.8, f15v.11, f21r.12, f24r.18, f37v.23); `daiin cthy` / `yodaiin cthy` hlavně na konci řádku (f3r.3, f6r.13, f6v.13, f15v.11, f22v.12, f29r.8, f32r.13); `qotchy qotor` (f10r.12, f10v.5); `cthar cthal` (f18r.13, f24r.3); `dair am` / `dair dam` (f10r.7, f14v.8, f28v.7); `s aiin` (v B: f26r.3, f26r.7, f31r.1, f31r.2, f31r.3, f31r.6, f34r.11; v A řidčeji: f3r.20, f16r.7, f17v.7); `ar aiin` / `or aiin` (f33r.5, f33r.7, f33v.1, f33v.9, f31v.5).
@@ -185,7 +187,7 @@
 
 ## Co se mění a kdy
 
-1. **Jazyk A → B (ruka 1 → 2) je vidět okamžitě.** f25v → f26r, f30v → f31r, f32v → f33r: přijde `-edy` (`chedy`, `qokedy`, `shedy`, `otedy`), `che-`/`she-` místo `cho-`/`sho-`, `s aiin`, `ar`, a zmizí `chol`, `chor`, `cthy`, `sho`. Návrat B → A (f26v → f27r, f31v → f32r, f34v → f35r) je stejně ostrý. `daiin` přežívá v obou.
+1. **[Jazyk A → B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) ([ruka 1 → 2](../../PISARI.md#kdo-co-napsal)) je vidět okamžitě.** f25v → f26r, f30v → f31r, f32v → f33r: přijde `-edy` (`chedy`, `qokedy`, `shedy`, `otedy`), `che-`/`she-` místo `cho-`/`sho-`, `s aiin`, `ar`, a zmizí `chol`, `chor`, `cthy`, `sho`. Návrat B → A (f26v → f27r, f31v → f32r, f34v → f35r) je stejně ostrý. `daiin` přežívá v obou.
 2. **B není jedno.** f26r–f26v a f31r–f31v (složka D): `-edy`/`-eedy`, `qokeey`, dlouhá `e`, `ok-`. f33r–f34v (složka E): `-dy` hned za souhláskou (`chdy`, `kchdy`, `shdy`), `-ar`/`-al`, `ar aiin`, konce řádků na `-am`, slova začínající na `l`. Záhlaví je stejné (ruka 2, B), mění se jen složka.
 3. **Uvnitř A má každá stránka svou "barvu" koncovek**, aniž se změní záhlaví: `-m`/`-g` na f3r, f3v, f17r, f24r, f24v (na f4r mizí); `-chy` na f13r; `dy`/`ty` na f14v; `-aiin` na f15r a f35r; `-or` na f15v; `-eol`/`-eor`/`ok-` na f17v; `qok-` na f18v; `-ey` na f20r a f30r; `g` + `dal`/`dam`/`ol` na f23r–f23v; `-ain` na f25r; `-oiin` na f28v a f37v; shluky souhlásek na f27v. Recto a verso téhož listu si bývají podobné (f3r/f3v, f23r/f23v, f24r/f24v), ale ne vždy (f17r/f17v).
 4. **Změna složky bez viditelné změny textu:** A → B na f9r, C → D na f25r (zde jen hnízdo `-ain`, jinak stejná slova). Změna textu bez změny záhlaví: f17v, f27v, f30r.
@@ -195,21 +197,21 @@
 
 ## Hypotézy při čtení (kde držely, kde se rozbily)
 
-**H1: `p` a `f` (i `cph`, `cfh`) patří do prvního řádku odstavce.** Vznikla na f1r (f1r.7, f1r.11, f1r.22). Držela: f8r.9, f9v.1, f10r.1, f16v.1, f20v.1, f21r.1, f22r.1, f23r.1, f26r.1, f34v.1. Navíc pomohla najít odstavce bez prázdného řádku: po krátkém řádku následuje řádek s `p`/`f` (f8v.11–12, f13v.5–6, f16r.9–10, f20r.4–5, f20v.4–5, f22v.5–6). Rozbila se: `cphar cfhaiin` (f1r.5), `cphy cphodaiils` (f1r.13), `cphoaiin cphey` (f30v.8), `ofchol ... yfchor olfchor` (f23r.4), `far aiin` (f33r.4), `fas aiir` (f34r.6), a na f26v, kde `p` začíná tři řádky (f26v.1, f26v.3, f26v.7) bez krátkých řádků mezi nimi.
+**H1: [`p` a `f` (i `cph`, `cfh`) patří do prvního řádku odstavce](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** Vznikla na f1r (f1r.7, f1r.11, f1r.22). Držela: f8r.9, f9v.1, f10r.1, f16v.1, f20v.1, f21r.1, f22r.1, f23r.1, f26r.1, f34v.1. Navíc pomohla najít odstavce bez prázdného řádku: po krátkém řádku následuje řádek s `p`/`f` (f8v.11–12, f13v.5–6, f16r.9–10, f20r.4–5, f20v.4–5, f22v.5–6). Rozbila se: `cphar cfhaiin` (f1r.5), `cphy cphodaiils` (f1r.13), `cphoaiin cphey` (f30v.8), `ofchol ... yfchor olfchor` (f23r.4), `far aiin` (f33r.4), `fas aiir` (f34r.6), a na f26v, kde `p` začíná tři řádky (f26v.1, f26v.3, f26v.7) bez krátkých řádků mezi nimi.
 
-**H2: `-m` a `-g` jsou značka konce řádku.** Z f3r (f3r.1, f3r.6, f3r.9, f3r.10, f3r.16–18, f3r.20). Držela na f5v.2, f5v.6, f8r.10, f8r.13, f18v, f23r–f23v (`g`), f24v, f34r–f34v (`-am`). Rozbila se: `dam` uprostřed (`chodam dam okor` f6v.5, `dam chor olol dam` f23v.8, `kchdy dam dy` f33v.2), `chom shom damo` (f3r.7), `sham okeal dal dam dal` (f24r.16), `ykaiil g qokeey` (f23r.4). Spíš "většinou na konci" než pravidlo.
+**H2: [`-m` a `-g` jsou značka konce řádku](../../EXPERIMENTY.md#am-a-g-na-konci-radku).** Z f3r (f3r.1, f3r.6, f3r.9, f3r.10, f3r.16–18, f3r.20). Držela na f5v.2, f5v.6, f8r.10, f8r.13, f18v, f23r–f23v (`g`), f24v, f34r–f34v (`-am`). Rozbila se: `dam` uprostřed (`chodam dam okor` f6v.5, `dam chor olol dam` f23v.8, `kchdy dam dy` f33v.2), `chom shom damo` (f3r.7), `sham okeal dal dam dal` (f24r.16), `ykaiil g qokeey` (f23r.4). Spíš "většinou na konci" než pravidlo.
 
 **H3: `y-` je přídavek na začátku řádku.** Z dvojic `ycheor chor`. Držela na f6v, f24v (střídání), f36v. Rozbila se: `y`-slova uprostřed řádku jsou běžná (`chol ytaiin okchody` f9r.2, `shkchy ydal shy ykchy` f13r.2) a f19v.13 je z nich celý.
 
-**H4: koncovka slova závisí na sousedním slově (rým se sousedem).** Držela v řetězech z bodů 4 a 5 výše a v řádcích jako `chcthal okshal chykald` (f18r.9), `okal otal chdal shekal` (f33r.5). Rozbila se všude, kde stejné slovo stojí v různém okolí beze změny (`daiin` po čemkoli; `chol` před `daiin`, `dar`, `cthol`). Zdá se, že soused spíš přitahuje podobné slovo, než že by ohýbal koncovku.
+**H4: [koncovka slova závisí na sousedním slově](../../EXPERIMENTY.md#shoduji-se-koncovky-sousednich-slov) (rým se sousedem).** Držela v řetězech z bodů 4 a 5 výše a v řádcích jako `chcthal okshal chykald` (f18r.9), `okal otal chdal shekal` (f33r.5). Rozbila se všude, kde stejné slovo stojí v různém okolí beze změny (`daiin` po čemkoli; `chol` před `daiin`, `dar`, `cthol`). Zdá se, že soused spíš přitahuje podobné slovo, než že by ohýbal koncovku.
 
 **H5: koncovka je věc stránky, ne věty.** Držela nejlépe ze všech (viz "Co se mění", bod 3). Rozbíjí se jen tím, že `daiin`, `chol`, `chor`, `dy` jsou v A všude bez ohledu na barvu stránky.
 
 **H6: `-edy` = jazyk B, nikde jinde.** Držela skoro úplně. Výjimky na stránkách A: `okeedy` (f27v.6), `tcheychedy` (f32r.6). Naopak v B se objeví A-slova: `chol` (f31v.7), `chor ... shol` (f33v.9), `cthy` (f33v.5), `chotchy` (f34r.8).
 
-**H7: popisek je slovo z textu stránky.** Slabá. `dd` (f11v.5) má vedle sebe `ddy` (f11v.6); `an` z `ios an on` (f2r.15) je v f2r.12; ale `ytoail` (f2r.14), `oteeeon` a `oiil` (f17r.13) jsem v běžném textu nenašel.
+**H7: [popisek je slovo z textu stránky](../../EXPERIMENTY.md#odkazuji-popisky-na-text-vlastni-stranky).** Slabá. `dd` (f11v.5) má vedle sebe `ddy` (f11v.6); `an` z `ios an on` (f2r.15) je v f2r.12; ale `ytoail` (f2r.14), `oteeeon` a `oiil` (f17r.13) jsem v běžném textu nenašel.
 
-**H8: slovo z konce řádku se vrací na začátku dalšího.** Viděno: `qokol` (f10v.6–7), `s y` (f13r.2–3), `chol chol` (f29v.2–3), `odaiin okal` (f17v.2–3). Jinde ne; je to občasné, ne pravidlo.
+**H8: [slovo z konce řádku se vrací na začátku dalšího](dluzne_testy.md#3-konec-radku-a-zacatek-dalsiho-radku).** Viděno: `qokol` (f10v.6–7), `s y` (f13r.2–3), `chol chol` (f29v.2–3), `odaiin okal` (f17v.2–3). Jinde ne; je to občasné, ne pravidlo.
 
 ## Divné věci
 

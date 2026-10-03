@@ -96,6 +96,8 @@ Podle vlákna voynich.ninja (souhrn z vyhledávače, stranu 8 jsem neotevřel) j
 - T&T (Nový svět, Nahuatl) je v rozporu s radiokarbonem pergamenu 1404–1438; Nahuatl čtení odmítl M. Pharao Hansen. Jejich řádky mají prázdná jména (středověké evropské jméno neexistuje). Kde se shodují na rodu se starosvětskými návrhy (Viola, Nymphoides, Dioscorea, Silene, Urtica, Eryngium, Petasites), počítám je jako shodu na rodu.
 - ELV/Petersen: přepis z rukopisných poznámek, řada jmen je zkomolená („crassulatea“, „osmodei“, „hyrciacum aratum“, „belledactrum“); do TSV šlo jen to, kde je rod zřejmý. Položky s dvojím otazníkem vynechány.
 - Některá folia mají dvě rostliny (f27r, f43v, f87v) — první slovo strany pak může patřit kterékoli.
+
+![Stránka f27r se dvěma rostlinami a dvěma bloky textu](../../data/scans/f27r.jpg)
 - Sloupce `names_*`: jména jsem doplnil z vlastní znalosti lékárnické tradice (Circa instans / Alphita / Dioscorides / Ibn al-Bayṭār apod.), **ne z přečtených edic** — neověřeno proti pramenům. 241 řádků má jména, 83 je prázdných (novosvětské, exotické nebo ve středověké farmacii neznámé druhy). Jména jsou na úrovni rodu/drogy, ne druhu.
 
 ## Dřívější pokusy číst první slovo strany jako jméno rostliny
@@ -119,7 +121,7 @@ Baxovy hodnoty (Appendix 1, EVA → zvuk): k=/k/, y=/n/, d=/t,d/, r=/r/, m=/r/ (
 
 **Kritika (Pelling 2014):**
 
-- První glyf herbálních stran A je skoro vždy gallows: EVA p 53×, t 24×, k 21×, f 10×. Při prosté substituci by téměř každé jméno rostliny začínalo jedním ze čtyř písmen (Tiltmanův argument, ~50 let starý). Bax to obchází tím, že všechny gallows čte jako K/C → skoro všechna jeho jména začínají na C/K.
+- První glyf herbálních [stran A](../../RUKOPIS.md#dve-podoby-textu-a-a-b) je skoro vždy gallows: EVA p 53×, t 24×, k 21×, f 10×. Při prosté substituci by téměř každé jméno rostliny začínalo jedním ze čtyř písmen (Tiltmanův argument, ~50 let starý). Bax to obchází tím, že všechny gallows čte jako K/C → skoro všechna jeho jména začínají na C/K.
 - „kydain“ obsahuje všudypřítomné „dain“/„aiin“ — běžný sufixový vzor, ne část jména.
 - „keerodal“ je nejspíš písařská chyba za „karodal“ („eer“ je extrémně vzácné).
 - První slova nejsou unikátní pro stranu (komentář tamtéž: „podaiir“ je první slovo f55r a zároveň začátek 3. odstavce f49r).
@@ -131,4 +133,4 @@ Baxovy hodnoty (Appendix 1, EVA → zvuk): k=/k/, y=/n/, d=/t,d/, r=/r/, m=/r/ (
 
 ## Důsledek pro test
 
-Rozdělení prvního glyfu (p/t/k/f ≈ 108 stran Herbal A) je samo o sobě silný argument proti „první slovo = jméno pod prostou substitucí“; test by měl počítat s variantou „gallows je ozdobná/strukturní iniciála a jméno začíná až za ní“ a s tím, že pevných kotev je reálně 3–13, ne 124.
+Rozdělení prvního glyfu (p/t/k/f ≈ 108 stran Herbal A) je samo o sobě silný argument proti „[první slovo = jméno](../../EXPERIMENTY.md#je-prvni-slovo-stranky-herbare-jmeno-rostliny) pod prostou substitucí“; test by měl počítat s variantou „gallows je ozdobná/strukturní iniciála a jméno začíná až za ní“ a s tím, že pevných kotev je reálně 3–13, ne 124.

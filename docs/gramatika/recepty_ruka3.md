@@ -1,6 +1,6 @@
 # První gramatika: hvězdy / recepty (f106r – f116v, ruka 3)
 
-Čteno očima po blocích asi 150 řádků, od f106r.1 po f116v.1, bez počítání strojem. Četnosti jsou slovní („vždy / obvykle / někdy / jednou") a znamenají „co jsem při čtení viděl". Postoj: předpokládám, že je to jazyk zapsaný tak, jak stojí, a tlačím to, kam až to poctivě jde.
+[Čteno očima](../../EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku) po blocích asi 150 řádků, od f106r.1 po f116v.1, bez počítání strojem. Četnosti jsou slovní („vždy / obvykle / někdy / jednou") a znamenají „co jsem při čtení viděl". Postoj: předpokládám, že je to jazyk zapsaný tak, jak stojí, a tlačím to, kam až to poctivě jde.
 
 Značky tříd, které používám v celém textu:
 
@@ -49,7 +49,7 @@ Třídy jsou určené jen chováním (tvar + místo v řádku + sousedé). U ka�
 
 **Chování:** stojí kdekoli v řádku, i jako první slovo (f106r.12 `okeey`, f106r.35 `okaiin`, f107r.43 `okeear`, f108r.36 `okechy`, f112r.5 `otair`) i jako poslední (f106r.21 `okain`, f107r.33 `okal`, f108r.34 `okain`). Zdvojuje se, ale méně než Q: `okeey okeey` (f111r.2, f116r.2), `okain okain` (f106r.45), `otal otal` (f107r.51), `oteedy oteedy` (f112r.3), `otedy otedy` (f112r.24), a pětkrát `okaiin` v f113v.22. Odstavec neotvírá (jediná výjimka f113v.36 `ofaral`).
 
-**Čím by to bylo:** jméno (podstatné jméno v základním tvaru), k němuž Q je tvar s předponou. `ok-` a `ot-` jsou dva kmeny (nebo dvě jmenné třídy) s **totožnou sadou koncovek**; viz tabulky v oddílu 2. Jistota, že jde o jednu třídu se dvěma kmeny — vysoká; že je to „jméno" — střední (opírá se jen o to, že nese nejvíc koncovek).
+**Čím by to bylo:** jméno (podstatné jméno v základním tvaru), k němuž Q je tvar s předponou. `ok-` a `ot-` jsou dva kmeny (nebo dvě jmenné třídy) s **totožnou sadou koncovek**; viz tabulky v [oddílu 2](#2-tvary). Jistota, že jde o jednu třídu se dvěma kmeny — vysoká; že je to „jméno" — střední (opírá se jen o to, že nese nejvíc koncovek).
 
 ### K — holá slova na `k-` / `t-`
 
@@ -118,11 +118,11 @@ Jistota, že „částice = koncovka psaná zvlášť" platí aspoň pro `aiin` 
 
 **Chování:** poslední slovo řádku. Důležité: stojí i na konci **krátkého** posledního řádku odstavce, který k pravému okraji nedosáhl: f106r.47 `cheokam`, f106v.4 `charam`, f106v.14 `alkam`, f106v.31 `olcham`, f107r.41 `otam`, f111r.35 `dam`, f112r.10 `dam`, f112r.18 `cham`, f112r.26 `chedam`, f112r.30 `cheom`, f112r.36 `olam`, f113v.3 `olam`. Takže `-m` není „vycpávka k okraji", ale značka konce úseku.
 
-**Čím by to bylo:** pauzální tvar (tvar slova před pauzou, na konci věty/verše) nebo větná koncová částice `am`. Jistota vysoká, že je to značka konce jednotky; že tou jednotkou je věta a ne řádek písma — nízká (viz oddíl 7).
+**Čím by to bylo:** pauzální tvar (tvar slova před pauzou, na konci věty/verše) nebo větná koncová částice `am`. Jistota vysoká, že je to značka konce jednotky; že tou jednotkou je věta a ne řádek písma — nízká (viz [oddíl 7](#7-kde-gramatika-selhava)).
 
 ### G a Ř — otvíráky
 
-Nejsou to slovní druhy podle obsahu, ale podle místa: **běžné slovo + jedno písmeno vpředu**. `pcheol` (f106r.13) : `ycheol` (f106r.33) : `dcheol` (f108r.22) : `tcheol` (f107r.9) : `cheol`; `pshodaiin` (f106r.38) : `tshodaiin` (f106v.9) : `shodaiin` (f107v.10); `pchedy` : `tchedy` : `dchedy` : `ychedy` : `kchedy` : `chedy`; `polaiin` (f108v.5) : `olaiin`; `polchedy` (f107v.35) : `olchedy`; `polkeedy` (f112r.39) : `olkeedy`; `pair` (f107r.30) : `sair` : `dair` : `tair` : `air`; `par-`/`sar`/`dar`/`tar`/`kar`/`ar`. Podrobně v oddílu 3.
+Nejsou to slovní druhy podle obsahu, ale podle místa: **běžné slovo + jedno písmeno vpředu**. `pcheol` (f106r.13) : `ycheol` (f106r.33) : `dcheol` (f108r.22) : `tcheol` (f107r.9) : `cheol`; `pshodaiin` (f106r.38) : `tshodaiin` (f106v.9) : `shodaiin` (f107v.10); `pchedy` : `tchedy` : `dchedy` : `ychedy` : `kchedy` : `chedy`; `polaiin` (f108v.5) : `olaiin`; `polchedy` (f107v.35) : `olchedy`; `polkeedy` (f112r.39) : `olkeedy`; `pair` (f107r.30) : `sair` : `dair` : `tair` : `air`; `par-`/`sar`/`dar`/`tar`/`kar`/`ar`. Podrobně v [oddílu 3](#3-stavba-radku-a-odstavce).
 
 ---
 
@@ -361,7 +361,7 @@ Vzor Ř + jádro z Q + X ke konci + M. Typický řádek f108v.
 
 **8. f108v.32** `dain shedain qokedar olkeedy qokeedy shedy chedar chedy oteedy qokam`
 `dain`^Ř [`shedain`^C] | `qokedar`^Q [`olkeedy`^L `qokeedy`^Q] `shedy`^C [`chedar`^C `chedy`^C] `oteedy`^O | `qokam`^M
-`dain shedain`: otvírák a první slovo mají stejnou koncovku. `chedar chedy` je dvojice z oddílu 2.6.
+`dain shedain`: otvírák a první slovo mají stejnou koncovku. `chedar chedy` je dvojice z [oddílu 2.6](#2-6-co-jednotlive-koncovky-znaci-minimalni-dvojice).
 
 **9. f111r.36** `polal shedal pchedy qofchedy pykeor cheefy qopchey opchedal lfchedy pchal`
 `polal`^G | `shedal`^C `pchedy`^C(p) `qofchedy`^Q(f) `pykeor`^? `cheefy`^C(f) `qopchey`^Q(p) `opchedal`^O(p) `lfchedy`^L(f) `pchal`^C(p)
@@ -574,8 +574,8 @@ Začíná `d-`, v prvním řádku není `p` ani `f`. Slovo `chedar` stojí v ka�
 
 - **`y cheeo l` + K** — řádkový otvírák, velmi často **poslední řádek hesla**: f106r.26 `ycheeo lkeey` (celý poslední řádek), f106v.21 `ycheo lkaiin cheo lchdaiin` (poslední řádek), f113v.27 `y cheeo l cheeo alkeedy` (poslední řádek), f115r.34 `cheeo l keeey okeey raiin cheky` (poslední řádek), f113v.32 `sheo l keey qokain` (poslední řádek); jinde v hesle: f106r.30 `ycheeo lkaiin`, f111r.46 `y cheeo lkeey`, f111v.42 `cheeo l keey`, f113v.43 `ycheo l keey`, f113r.14 `ycheo lkchey`, f115r.14 `ycheeo rcheeo qo lkain`, f115r.15 `y cheo lkeodain`, f114v.27 `o sheeo l kchee`. To je nejbližší věc receptové formuli, jakou jsem našel.
 - **`sar` / `sor` / `dair` / `dar` + `aiin`/`ain`/`al`/`ar`** jako začátek řádku: `sar aiin` (f106r.11, f112r.29, f113v.3), `sar ain` (f107r.51, f112r.38, f112r.44, f116r.13), `sar al` (f113r.28), `sor aiin` (f112r.13, f114v.25), `sor ar al ar` (f112r.32), `dair al` (f108v.48, f111r.52, f112r.10), `dair ar` (f113v.9), `dair aiin` (f113v.41), `dar al` (f107r.36, f113v.14), `tar aiin` (f112v.31), `tar ar` (f112r.30), `pair al` (f112r.31), `pair ar` (f112r.34), `pol ar` (f112r.42), `sair aiin` (f114r.31). Kostra [značka][`ar`/`air`/`or`] + [částice].
-- **`daiin` + C** jako začátek řádku (výčet u třídy C).
-- **X-s + `aiin`** (výčet u třídy A).
+- **`daiin` + C** jako začátek řádku (výčet u [třídy C](#c-slova-na-ch-sh)).
+- **X-s + `aiin`** (výčet u [třídy A](#a-castice)).
 - **`or aiin` / `ar aiin` + O-slovo:** `ar aiin okeey` (f108r.11, f108v.12), `cheeor aiin okeey` (f108r.25), `okor aiin okeedy` (f108r.40), `or aiin oteol` (f113v.42), `or aiin otaiin` (f113v.43), `ar aiin otaiin` (f113v.40), `or aiin okeedy` (f106v.23).
 - **[Q C] nebo [C Q] opakované v řádku:** f111v.39 (`qokain chedy` ×3), f116r.40 (`shey qokey shey qokain`), f107v.35 (`shedy qokaiin chedy qokeedy`), f106r.10 (`qokedy lchedy qokedy otedy`), f116r.23 (`shedy qokal shedy qoteedy`).
 - **A B A:** `chodaiin shar chodaiin` (f107r.23), `otal qokaiin otal` (f107v.13), `okal opchol okal` (f107v.16), `okaiin chkain okaiin` (f107v.19), `okeey qokeedy okeey` (f106v.43), `chedy otey chedy` (f116r.6), `okeey lain okeey` (f116r.17), `qokeey qokain qokeey` (f116r.35), `otar ar otar` (f115r.44), `chedy chol chedy` (f115r.11, f115v.28).
@@ -599,22 +599,22 @@ Začíná `d-`, v prvním řádku není `p` ani `f`. Slovo `chedar` stojí v ka�
 3. **Slovo na `l-` + souhláska nikdy neotvírá odstavec.** Řádek ano (f111v.9, f113v.20, f114r.18, f114r.21, f115r.20, f115v.23).
 4. **Samotné `aiin` / `ain` nikdy neotvírá řádek.** Vždy je před ním v řádku aspoň jedno slovo. (Nejblíž: f111r.45 `oain ain`, f112v.19 `s arain ain`.)
 5. **V řetězu koncovek jde `-m` vždy až po `-ar`/`-al`/`-or`** (`otaram`, `dalam`, `oram`), nikdy `-m-ar` uvnitř jednoho zjevně jednoho slova. (Slepence `cheamar` f111r.39, `kamdam` f112v.45, `amchy` f106v.2 beru jako dvě slova bez mezery; kdo je bere jako jedno, má tři protipříklady.)
-6. **Tabulka kmen `k` × začátek × koncovka je úplná** (oddíl 2.2): není koncovka, kterou by některý začátek nesnesl.
+6. **Tabulka kmen `k` × začátek × koncovka je úplná** ([oddíl 2.2](#2-2-tabulka-kmen-k-e-rada-zacatek-koncovka)): není koncovka, kterou by některý začátek nesnesl.
 
 ### 6.2 Pravidla, která většinou platí
 
-7. **Odstavec začíná slovem s `p`/`t`/`k`/`f` vpředu.** Protipříklady: patnáct hesel v tabulce oddílu 3.2.
+7. **Odstavec začíná slovem s `p`/`t`/`k`/`f` vpředu.** Protipříklady: patnáct hesel v [tabulce oddílu 3.2](#3-2-kolik-odstavcu-sedi).
 8. **První řádek odstavce obsahuje `p` nebo `f`; ostatní řádky ne.** Protipříklady první půlky: f108r.45, f111r.6, f112v.23, f112v.45, f115r.4 (a hesla začínající `t`/`k` bez jediného `p`/`f` v prvním řádku: f107r.4, f107r.8, f107v.29, f107v.32, f108r.31, f108r.37, f112r.11, f112v.36, f114v.33). Protipříklady druhé půlky: výčet v oddílu 3.2 („`p`/`f` mimo první řádek").
 9. **Slovo na `-m` je poslední slovo řádku.** Protipříklady: f106r.7 `qokam sheol`, f107r.14 `alam chtaiin`, f108r.12 `chlam okaiin`, f108r.25 `lkeam ol rain al`, f108r.27 `okedam chdy`, f108r.40 `okeeom cheykeeed`, f108r.44 `charam otam cheody`, f108r.50 `okaram chdar`, f108v.1 `am ol`, f108v.9 `chedam chlal`, f108v.10 `om shee`, f111r.12 `shedam cheam`, f111r.14 `tedam oteey`, f111r.44 `okeam sheo`, f112r.4 `taim oram`, f112r.5 `am oain oy`, f112r.34 `aram qotedy`, f112v.18 `qotam olaiin am`, f112v.39 `otam oteedy`, f112v.46 `am chey`, f113r.10 `otam otchedy qoty`, f113r.12 `otam chos aiin`, f113r.43 `am chedam`, f113v.8 `olkam chokam odal`, f113v.16 `olkam ar`, f114r.8 `dam okchedam qokeedaiin`, f114r.27 `ksam chodal`, f115r.6 `chedam chd`, f116r.4 `okam chedy`, f116r.37 `cheam sham`. Většina výjimek stojí jedno až tři slova před koncem řádku; f112r.37 `pam` je jediné `-m` slovo, které řádek (a heslo) otvírá.
-10. **Po slově na `-s` následuje `aiin`.** Protipříklady u třídy A.
+10. **Po slově na `-s` následuje `aiin`.** Protipříklady u [třídy A](#a-castice).
 11. **Po `q` je `o`.** Protipříklady: `qeeey` (f107r.2, f108r.38), `qeeoy` (f107r.16), `qe` (f107v.31), `qekchdy` (f107v.18), `qetam` (f108r.8), `qetchdy` (f108r.11), `qekeey` (f108r.40), `qaiin` (f108r.8, f112v.44), `qckhedy` (f106r.23), `qckhy` (f108r.43), `qcthhy` (f107v.29, f116r.36), `qaal` (f111r.2), `qeear` (f111r.47), `qear` (f111v.12), `qetain` (f111v.30), `qekal` (f111v.48), `qeol` (f112r.11), `qeey` (f112r.19, f112r.21), `qeedar` (f112r.43), `qkain` (f108v.46), `qchar` (f113r.30), `qckham` (f113v.19), `qetchar` (f114r.39), `qcho` (f114r.39), `qepoepy` (f114v.6), `qekor` (f115r.10), `qepchey` (f115r.22).
 12. **Po `qo` je gallows (`k`/`t`/`p`/`f`).** Protipříklady: `qol` + (f107r.33, f108v.44, f111v.21, f112r.20, f115r.3), `qolkeey` (f107v.37), `qor` (f107r.2, f112r.17, f115v.2), `qody` (f106v.30, f106v.40), `qodaiin` (f106v.10, f106v.17, f107r.46, f114r.7), `qoeedy` (f106v.32, f108r.15, f108r.21), `qoeey` (f108v.23, f113v.30), `qoaiin` (f108r.27, f112r.20, f113r.11), `qoiin` (f106r.7, f112r.23), `qocheo` (f106r.9), `qochedy` (f106r.20), `qochey` (f111r.18), `qocheol` (f111v.14), `qosheo` (f111r.13), `qochaiin` (f112v.12). Na f114r je `qod-`/`qoed-` běžné, ne výjimečné.
 13. **`d-` jako řádková značka stojí před `ch`/`sh`, `s-` před `o`/`a`.** Protipříklady: `dkedam` (f108r.21), `dkaiin` (f106v.43), `dkair` (f114r.21), `dlchy` (f106r.37), `dolchedy` (f106r.14), `dorkcheky` (f114v.18); `schedy` (f106v.14), `sshedy` (f111r.7), `ssheedal` (f108v.3), `ssheodain` (f108v.51), `ssheo` (f111r.22).
 14. **`y-` stojí jen na prvním slově řádku.** Protipříklady: `ytchdy` (f106r.3), `ytchedy` (f106r.2), `yteedy`/`yteeody` (f106r.1), `ykalaiin` (f106r.29), `ykaiin` (f106v.13, f107r.28), `ykalkal` (f107r.28), `ykchey` (f107r.42), `ykchedy` (f107r.43, f108r.18), `ykeol ykeedy` (f108r.10), `ykeeo` (f108r.11), `ycheedy` (f107r.3, f112r.43), `ykain` (f107r.3, f111v.37), `ychedy` (f106r.7), `ytar` (f106v.13), `ykar` (f106r.46, f108v.27), `ykeey` (f108v.42, f112v.28 dvakrát), `ychear` (f111v.22), `ycheey` (f113v.2), `yteey` (f106r.38, f114r.33), `ykeedy okeeedy` (f114r.6). Uvnitř řádku je `y-` hlavně před `k`/`t`; před `ch`/`sh` skoro jen na začátku řádku. Přesnější znění: **`y` + `ch`/`sh` = začátek řádku** (výjimky: f106r.7, f107r.3, f111v.22, f112r.43, f113v.2).
-15. **Druhé slovo odstavce je `sh-` slovo.** Platí „často"; protipříklady u třídy C.
-16. **K-slovo (holé `k-`/`t-`) stojí po částici nebo po slově na `-l`/`-o`.** Protipříklady u třídy K.
+15. **Druhé slovo odstavce je `sh-` slovo.** Platí „často"; protipříklady u [třídy C](#c-slova-na-ch-sh).
+16. **K-slovo (holé `k-`/`t-`) stojí po částici nebo po slově na `-l`/`-o`.** Protipříklady u [třídy K](#k-hola-slova-na-k-t).
 17. **V řadě koncovek stojí `y` až na konci slova.** Protipříklady: `otedyar` (f113v.10), `okeedykey` (f112r.24), `oteeyoram` (f112r.6), `oteedyram` (f112r.7), `chedyteey` (f111r.9), `chedytey` (f108v.43), `chedyteedain` (f111r.27), `chedyteokain` (f111r.42), `cheykedy` (f108v.18), `cheykaiin` (f111v.48), `cheytain` (f111v.47), `chdykchedy` (f107r.9), `shdykairylam` (f106v.22), `qotyshey` (f107v.29), `okeyty` (f108r.10), `kedydy` (f108r.1). Všechno vypadá jako dvě slova bez mezery — což samo říká, že mezera není spolehlivá.
-18. **Řádek se drží jednoho gallows (`k` nebo `t`) a jedné koncovky.** Platí jako sklon; doklady i protipříklady v oddílu 2.6.
+18. **Řádek se drží jednoho gallows (`k` nebo `t`) a jedné koncovky.** Platí jako sklon; doklady i protipříklady v [oddílu 2.6](#2-6-co-jednotlive-koncovky-znaci-minimalni-dvojice).
 
 ---
 
@@ -625,22 +625,26 @@ Začíná `d-`, v prvním řádku není `p` ani `f`. Slovo `chedar` stojí v ka�
 - **Slovosled, který by něco rozlišoval.** [Q C] i [C Q], [O Q] i [Q O], částice před jménem i za ním (`ar okeedy` f112r.35 × `otar ar` f113v.7). Nenašel jsem jedinou dvojici tříd, jejichž pořadí je pevné, kromě „`-s` slovo + `aiin`" a „řádková značka vpředu, `-m` vzadu".
 - **Sloveso.** Žádná třída nemá koncovky, které by jiná neměla. Q, O, C, D berou tutéž sadu. Jazyk se jmény a bez sloves by byl seznam; a seznam je přesně to, jak jádro řádku vypadá.
 - **Pevná funkční slova na pevných místech.** Částice existují (`ar`, `al`, `or`, `aiin`), ale stojí všude a řetězí se (`sor ar al ar`, `ar ar`, `or ar aiiin`). Nic jako předložka, která je vždy před jménem, nebo spojka, která je vždy mezi dvěma stejnými frázemi.
-- **Receptové formule.** Kniha receptů opakuje sloveso na začátku hesla („vezmi"), slova pro míru, slovo „a pak", závěrečné „je to dobré na…". Hesla tu začínají stejným *druhem* slova, ne stejným slovem; poslední řádky nemají společné nic; žádné slovo se nedrží v pozici „druhé slovo každého hesla". Jediná formule je `y cheeo l K` a ta vypadá spíš jako zvyk začít řádek určitým zvukem.
-- **Obsahová slova, která se drží jednoho hesla.** V receptu se jméno přísady opakuje uvnitř receptu a jinde ne. Viděl jsem to jednou (`chedar` v f115r.4–7) a možná `dair` v f114r.16. Jinak se slova drží **strany**, ne hesla: `okedy` f108r, `otar` f113v, `kch-`/`lkch-` f113r, `qokeey` f112r, `shey` + `qokain` dolní půlka f116r. Hranice hesla slovník nemění.
+- **[Receptové formule](../../EXPERIMENTY.md#zacinaji-recepty-formuli-nebo-cislem).** Kniha receptů opakuje sloveso na začátku hesla („vezmi"), slova pro míru, slovo „a pak", závěrečné „je to dobré na…". Hesla tu začínají stejným *druhem* slova, ne stejným slovem; poslední řádky nemají společné nic; žádné slovo se nedrží v pozici „druhé slovo každého hesla". Jediná formule je `y cheeo l K` a ta vypadá spíš jako zvyk začít řádek určitým zvukem.
+- **[Obsahová slova, která se drží jednoho hesla](../../EXPERIMENTY.md#drzi-se-v-receptech-slovo-jednoho-odstavce).** V receptu se jméno přísady opakuje uvnitř receptu a jinde ne. Viděl jsem to jednou (`chedar` v f115r.4–7) a možná `dair` v f114r.16. Jinak se slova drží **strany**, ne hesla: `okedy` f108r, `otar` f113v, `kch-`/`lkch-` f113r, `qokeey` f112r, `shey` + `qokain` dolní půlka f116r. Hranice hesla slovník nemění.
 - **Shoda, která by byla shodou.** Slova vedle sebe mají často stejnou koncovku (`polal shedal`, `dain shedain`, `daiin chedaiin`, `okeedy qokeedy olkeedy`). Ale táž koncovka pak pokračuje přes celý řádek a celou stranu. Shoda přívlastku se jménem by se měnila od fráze k frázi.
-- **Číslovky.** V receptech nezbytné. Nenašel jsem žádnou uzavřenou malou třídu slov, která by stála před jmény. Kandidát „počet `e` = počet" neprošel testem (oddíl 2.6).
+- **[Číslovky](../../EXPERIMENTY.md#daji-se-najit-cislovky-psane-slovy).** V receptech nezbytné. Nenašel jsem žádnou uzavřenou malou třídu slov, která by stála před jmény. Kandidát „počet `e` = počet" neprošel testem (oddíl 2.6).
 - **Vlastní jména / vzácná slova.** Slov, která jsem viděl jen jednou, je hodně, ale skoro všechna jsou obměny běžných (písmeno navíc, jiná koncovka, slepenec). Slovo, které by vypadalo *jinak* (cizí název), je vzácné: `aman` (f111v.33), `ihearamom` (f116r.1), `oihox arash` (f113v.28), `todaihx` (f108r.1).
 
 ### 7.2 Co jsem našel a jazyk by to mít neměl
 
-- **Gramatika řádku písma.** Značky `y-`/`d-`/`s-` na prvním slově a `-m` na posledním se řídí řádkem, a řádek se řídí šířkou stránky: f112r má řádky po pěti až devíti slovech, f111r po dvanácti až šestnácti, a oba typy mají tutéž stavbu „značka … `-m`". Kdyby řádek byl věta, délka věty by se řídila šířkou papíru. Jediná úniková cesta: je to **verš** (text psaný po veršových řádcích), pak značka a pauzální tvar jsou veršové, ne větné. To netvrdím, jen je to jediná „jazyková" možnost, která zbývá.
-- **Písmeno závislé na místě v odstavci.** `p`/`f` místo `k`/`t` v prvním řádku hesla (`qopchedy` × `qokchedy`, `opal` × `okal`, `opaiin` × `okaiin`) je ozdoba písma nebo nadpisová varianta, ne hláska.
+- **Gramatika řádku písma.** Značky `y-`/`d-`/`s-` na prvním slově a `-m` na posledním se řídí řádkem, a řádek se řídí šířkou stránky: f112r má řádky po pěti až devíti slovech, f111r po dvanácti až šestnácti, a oba typy mají tutéž stavbu „značka … `-m`". Kdyby řádek byl věta, délka věty by se řídila šířkou papíru. Jediná úniková cesta: je to **[verš](../../EXPERIMENTY.md#je-radek-vers)** (text psaný po veršových řádcích), pak značka a pauzální tvar jsou veršové, ne větné. To netvrdím, jen je to jediná „jazyková" možnost, která zbývá.
+
+![f112r: řádky po pěti až devíti slovech](../../data/scans/f112r.jpg)
+
+![f111r: řádky po dvanácti až šestnácti slovech](../../data/scans/f111r.jpg)
+- **Písmeno závislé na místě v odstavci.** `p`/`f` místo `k`/`t` v prvním řádku hesla (`qopchedy` × `qokchedy`, `opal` × `okal`, `opaiin` × `okaiin`) je [ozdoba písma](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce) nebo nadpisová varianta, ne hláska.
 - **Opakování stejného slova dvakrát až pětkrát** bez čehokoli mezi (`qokeedy` ×3 f108v.40, `okaiin` ×5 f113v.22). Reduplikace v jazycích existuje, ale ne na nejčastějším slově několikrát na stránce.
 - **Řetězy, kde se každé slovo liší od předchozího jednou věcí** (f106r.29, f114r.14, f115r.41, f106v.18). V jazyce tak vypadá skloňovací tabulka v učebnici, ne souvislý text.
 - **Ozvěna řádku řádkem** (f113v.42–43, f111v.24/27, f108r.48–50): druhý řádek je první s drobnými posuny. V receptu by to byla dittografie; tady je to běžné.
 - **Úplná tabulka.** Každá koncovka s každým začátkem (oddíl 2.2), bez mezer a bez nepravidelností. Skutečné tvarosloví má díry, výjimky a nepravidelná nejčastější slova. Tady jsou nejčastější slova nejpravidelnější.
 - **Nestálá hranice slova.** `cheol kain` / `cheo lkain` / `cheo l kain`; `r aiin` / `raiin`; `ches aiin` / `chosaiin` / `s aiin`; `otar am` / `otaram`; `otedar` / `otedyar`. Koncovky, částice a předpony jsou tři zápisy téže věci podle toho, kam padla mezera. Gramatika tříd A, K a L na tom stojí i padá.
-- **Slovník podle strany, ne podle hesla ani ruky.** Hlavička je stejná (ruka 3, jazyk B), a přesto f108r, f113r, f113v, f114v, f116r mají každá svůj „přízvuk". f115r má v hlavičce jinou ruku a f115v, opět ruka 3, pokračuje v rázu f115r.
+- **Slovník podle strany, ne podle hesla ani ruky.** Hlavička je stejná ([ruka 3](../../PISARI.md#kdo-co-napsal), [jazyk B](../../RUKOPIS.md#dve-podoby-textu-a-a-b)), a přesto f108r, f113r, f113v, f114v, f116r mají každá svůj „přízvuk". f115r má v hlavičce jinou ruku a f115v, opět ruka 3, pokračuje v rázu f115r.
 
 ### 7.3 Kam až jazyková hypotéza poctivě došla
 
@@ -654,6 +658,6 @@ Zastavila se u **skladby**: nad slovem jsem našel jen gramatiku místa (začát
 
 1. **Je `p`/`f` v prvním řádku opravdu `k`/`t`?** Vzít všechna hesla, kde první řádek a některý další řádek obsahují týž sled (např. `okeedy qokeedy olkeedy`), a podívat se, jestli se v prvním řádku objeví s `p`. Kde: f112v.15 × f112v.27; f111r.36 × f111r.37–43; f113r.37 × f113r.38; a celé f113r, kde jsou hesla krátká a první řádky husté `p`.
 2. **Dlouhé odstavce jako slepená hesla.** f108v.30–.53, f111r.6–.35, f111v.1–.25, f116r.18–.30, f116r.31–.45: najít uvnitř řádky začínající gallows (`tolshey` f108v.34, `paror` f108v.28, `porchey` f116r.19, `pairain` f116r.37, `tais` f111v.18, `tair` f111v.25) a ověřit, jestli řádek před nimi je kratší a jestli samy mají `p`/`f` uvnitř. Pokud ano, heslo má dvě úrovně (hvězda × gallows).
-3. **Formule `y cheeo l K` na konci hesla.** Projít první část kapitoly (f103r–f105v, kterou jsem nečetl) a lázeňskou sekci: stojí `ycheeo l-`/`ycheo l-` na začátku posledního řádku odstavce i tam? Pokud jen v receptech, je to první kandidát na obsahovou formuli („a to je…").
-4. **Slovo, které se drží hesla.** `chedar` v f115r.4–7 a `dair` v f114r.16 (a v celém f114r). Projít hesla jedno po druhém a u každého zapsat slovo, které se v něm vrací a v sousedních ne. Jestli se takových najde víc, je to první stopa obsahu; jestli jen tyhle dvě, je to stránkový přízvuk.
+3. **Formule `y cheeo l K` na konci hesla.** Projít první část kapitoly (f103r–f105v, kterou jsem nečetl) a [lázeňskou sekci](lazne_ruka2.md): stojí `ycheeo l-`/`ycheo l-` na začátku posledního řádku odstavce i tam? Pokud jen v receptech, je to první kandidát na obsahovou formuli („a to je…").
+4. **[Slovo, které se drží hesla](../../EXPERIMENTY.md#drzi-se-v-receptech-slovo-jednoho-odstavce).** `chedar` v f115r.4–7 a `dair` v f114r.16 (a v celém f114r). Projít hesla jedno po druhém a u každého zapsat slovo, které se v něm vrací a v sousedních ne. Jestli se takových najde víc, je to první stopa obsahu; jestli jen tyhle dvě, je to stránkový přízvuk.
 5. **`-s` + `aiin` jako jediné pevné spojení.** Co stojí *za* `aiin` po `-s`? V f106r.11 `okeees aiin okeey`, f113r.6 `oteeos aiin otain … ches aiin alchl`, f113v.42 `qoeees aiin or aiin oteol`, f113r.38 konec hesla. Pokud je `X-s aiin` uzavřená fráze (jméno v jiném tvaru + člen), mělo by se dát najít, že `-s` slova mají vlastní místo v řádku (konec fráze, před O-slovem). Zkontrolovat na f113r, kde jich je nejvíc, a na f107r.

@@ -4,7 +4,7 @@ Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (202
 
 ## Kdo co napsal
 
-Počty slov jsou včetně popisků a textů v kruzích; v odstavcích samotných má ruka 1 10 481 slov, ruka 2 10 806, ruka 3 11 703, ruka 4 540 a ruka 5 873.
+Počty slov jsou včetně [popisků](VLASTNOSTI.md#popisky-a-obrazky) a textů v kruzích; v odstavcích samotných má ruka 1 10 481 slov, ruka 2 10 806, ruka 3 11 703, ruka 4 540 a ruka 5 873.
 
 | ruka | stránek | slov | co | podoba textu |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Počty slov jsou včetně popisků a textů v kruzích; v odstavcích samotných
 
 Tři velké ruce mají každá kolem jedenácti tisíc slov, takže jdou měřit každá zvlášť. Ruka 4 má jen 540 slov v odstavcích (zbytek jsou texty v kruzích a popisky) a ruka 5 necelou tisícovku; u nich jsou čísla hrubá.
 
-Z 52 archů pergamenu s textem píše 50 jedna ruka od začátku do konce. Dvě ruce se potkají jen na dvou arších (ruce 1 a 5, ruce 2 a 4).
+Z 52 [archů pergamenu](EXPERIMENTY.md#je-jednotkou-arch-pergamenu) s textem píše 50 jedna ruka od začátku do konce. Dvě ruce se potkají jen na dvou arších (ruce 1 a 5, ruce 2 a 4).
 
 ## Co mají všichni stejné
 
@@ -24,17 +24,17 @@ Základ písma. U každé ruky zvlášť platí:
 
 - `q` stojí na začátku slova (98–100 %), `n` na konci (97,5–100 %),
 - dva vysoké znaky v jednom slově skoro nejsou (0,7–2,5 % slov),
-- první slovo řádku má písmeno navíc `y`, `s` nebo `d` (36–52 % řádků; uvnitř řádku 6–22 %),
+- [první slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) `y`, `s` nebo `d` (36–52 % řádků; uvnitř řádku 6–22 %),
 - na konci řádku stojí `-am`,
-- slovo má stejné přihrádky začátek, jádro, koncovka.
+- [slovo má stejné přihrádky začátek, jádro, koncovka](EXPERIMENTY.md#ma-slovo-stavbu-predpona-jadro-koncovka).
 
-A taky hlavní vlastnosti textu: u všech tří velkých rukou předchozí slovo nenapovídá další (zisk 0,002–0,003 bitu), častá slova se shlukují (1,40–1,70), dvě třetiny slov jsou jednorázové.
+A taky hlavní vlastnosti textu: u všech tří velkých rukou [předchozí slovo nenapovídá další](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (zisk 0,002–0,003 bitu), [častá slova se shlukují](EXPERIMENTY.md#shlukuji-se-casta-slova) (1,40–1,70), dvě třetiny slov jsou jednorázové.
 
 ## Čím se liší
 
 | | ruka 1 | ruka 2 | ruka 3 | ruka 4 | ruka 5 |
 |---|---|---|---|---|---|
-| šev: kolik bodů přidá poslední znak k odhadu začátku dalšího slova | 0,0 | 10,9 | 7,2–7,5 | 2,9 | 0,0 |
+| [šev](VLASTNOSTI.md#sev-mezi-slovy): kolik bodů přidá poslední znak k odhadu začátku dalšího slova | 0,0 | 10,9 | 7,2–7,5 | 2,9 | 0,0 |
 | `qo-` po slově na `-y` | 14 % | 32 % | 20–31 % | 11 % | 16 % |
 | `-am` na konci řádku | 6 % | 11,5 % | 20–21 % | 20 % | 18 % |
 | `aiin` místo `ain` | 84 % | 61 % | 64–79 % | 80 % | 81 % |
@@ -42,34 +42,34 @@ A taky hlavní vlastnosti textu: u všech tří velkých rukou předchozí slovo
 | různých konců na 90 % slov (okna 500 slov) | 20 | 11 | 14 | 19 | 19 |
 | bity na znak (okna 500 slov) | 2,05 | 1,70 | 1,87 | 2,11 | 2,00 |
 
-Ruce se dělí na dvě skupiny. **Ruce 2 a 3** mají silný šev, málo koncovek a předvídatelnější znaky. **Ruce 1, 4 a 5** mají šev slabý a koncovek víc. Ruka 5 se podle slovníku počítá k podobě B, ale švem a počtem koncovek patří k ruce 1.
+Ruce se dělí na dvě skupiny. **Ruce 2 a 3** mají silný šev, málo koncovek a předvídatelnější znaky. **Ruce 1, 4 a 5** mají šev slabý a koncovek víc. Ruka 5 se podle slovníku počítá k [podobě B](RUKOPIS.md#dve-podoby-textu-a-a-b), ale švem a počtem koncovek patří k ruce 1.
 
-Ruka 3 píše obě podoby textu, A i B, a v obou má svůj šev a své `-am`. Styl tedy jde za rukou, ne za „jazykem“ A nebo B.
+Ruka 3 píše obě podoby textu, A i B, a v obou má svůj šev a své `-am`. [Styl tedy jde za rukou, ne za „jazykem“ A nebo B.](docs/clanky/NAMETY.md#7-styl-jde-za-rukou-ne-za-jazykem)
 
 ## Co z toho plyne
 
 **Písaři text sami tvořili, nebo měl každý vlastní předlohu.** Kdyby všichni opisovali jednu předlohu, šel by styl (síla švu, zkratka na konci řádku, obliba `aiin`) za předlohou. Jde za rukou.
 
-**Systém se dal naučit.** Pět lidí píše podle stejných pravidel plynule a skoro bez oprav: přepis značí možnou opravu asi na dvaceti místech z 38 tisíc slov, tedy jednu na jedenáct stran. To omezuje, jak složitý ten systém mohl být: musel jít dělat z hlavy.
+**Systém se dal naučit.** Pět lidí píše podle stejných pravidel plynule a skoro bez oprav: přepis značí [možnou opravu](EXPERIMENTY.md#pisarske-opravy-v-prepisu) asi na dvaceti místech z 38 tisíc slov, tedy jednu na jedenáct stran. To omezuje, jak složitý ten systém mohl být: musel jít dělat z hlavy.
 
-**Soustava na hranici slov není zvyk jedné ruky.** Tabulka „po kterém konci přijde který začátek“ je u rukou 2 a 3 skoro totožná; ruka 1 ji má slabší a liší se v jednom řádku (po `-n`). Patří tedy k systému, ne k osobě.
+**[Soustava na hranici slov](EXPERIMENTY.md#je-sev-stejny-u-vsech-pisaru) není zvyk jedné ruky.** Tabulka „po kterém konci přijde který začátek“ je u rukou 2 a 3 skoro totožná; ruka 1 ji má slabší a liší se v jednom řádku (po `-n`). Patří tedy k systému, ne k osobě.
 
-**Volné tvary jsou zvyk ruky.** Volbu mezi `k` a `t` nic nepředpoví, ale ruka má setrvačnost: stejný tvar se na řádku opakuje v 62,5 % případů místo 57,5 %, a účinek slábne se vzdáleností. Kostka by žádnou setrvačnost neměla; člověk, který se snaží o náhodu, by naopak střídal.
+**[Volné tvary](EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno) jsou zvyk ruky.** Volbu mezi `k` a `t` nic nepředpoví, ale ruka má setrvačnost: stejný tvar se na řádku opakuje v 62,5 % případů místo 57,5 %, a účinek slábne se vzdáleností. Kostka by žádnou setrvačnost neměla; člověk, který se snaží o náhodu, by naopak střídal.
 
 ## Ruka 2 je zvláštní
 
-Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, nejsilnější šev, nejpředvídatelnější znaky. A jako jediná ruka má po srovnání mezer a sloučení volných tvarů opakované řady čtyř až šesti slov v rozsahu skutečných textů (29 pozic z tisíce; ruce 1 a 3 mají 1). Ty řady jsou ale složené z šesti nejčastějších slov. Pevný předpis („stejný kus obsahu se píše vždy stejně“) tedy u ruky 2 vyloučit nejde, u rukou 1 a 3 ano.
+Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, nejsilnější šev, nejpředvídatelnější znaky. A jako jediná ruka má po srovnání mezer a sloučení volných tvarů [opakované řady čtyř až šesti slov](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je) v rozsahu skutečných textů (29 pozic z tisíce; ruce 1 a 3 mají 1). Ty řady jsou ale složené z šesti nejčastějších slov. [Pevný předpis](HYPOTEZY.md#pevny-predpis-u-ruky-2) („stejný kus obsahu se píše vždy stejně“) tedy u ruky 2 vyloučit nejde, u rukou 1 a 3 ano.
 
 ## Co jsme na rukou dělali
 
-- **Pravidla písma po rukách** (`scripts/hands.py`): místa znaků, šev, značky řádku, volné tvary u každé ruky zvlášť. Výsledek je tabulka výše.
-- **Celé síto vlastností po rukách** (`scripts/hands_full.py`): ruka 2 projde všemi 21 fakty změřenými na B, ruka 3 dvaceti, ruka 1 šestnácti (padá na švu a na tvarech `qok`). Ruce 4 a 5 jsou měřené na oknech 500 slov.
-- **Soustava na hranici slov podle písařů** (log, „Soustava na hranici podle písařů a sekcí“).
-- **Setrvačnost ruky u volných tvarů a počet čárek v `aiin`** (`scripts/coin_test.py`).
+- **[Pravidla písma po rukách](EXPERIMENTY.md#pravidla-pisma-po-rukach)** (`scripts/hands.py`): místa znaků, šev, značky řádku, volné tvary u každé ruky zvlášť. Výsledek je tabulka výše.
+- **Celé [síto](EXPERIMENTY.md#sito-faktu) vlastností po rukách** (`scripts/hands_full.py`): ruka 2 projde všemi 21 fakty změřenými na B, ruka 3 dvaceti, ruka 1 šestnácti (padá na švu a na tvarech `qok`). Ruce 4 a 5 jsou měřené na oknech 500 slov.
+- **[Soustava na hranici slov podle písařů](EXPERIMENTY.md#je-sev-stejny-u-vsech-pisaru)** (log, „Soustava na hranici podle písařů a sekcí“).
+- **[Setrvačnost ruky u volných tvarů](EXPERIMENTY.md#voli-se-k-t-kostkou-nebo-rukou) a počet čárek v `aiin`** (`scripts/coin_test.py`).
 - **Návaznost slov, koncovky a opakované řady po rukách** (`scripts/word_distance.py`, `scripts/ending_channel.py`, `scripts/repeats.py`, `scripts/order_beyond_seam.py`).
-- **Čtení očima po rukách:** tři čtenáři dostali každý jednu ruku a zkusili sepsat gramatiku: `docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`. Všichni tři došli k témuž: tvarosloví ano, skladba ne.
-- **Písařské opravy v přepisu** (log, „Písařské opravy v přepisu“): dvacet míst; bez srovnání s jinými rukopisy to nic nerozhoduje.
+- **Čtení očima po rukách:** [tři čtenáři dostali každý jednu ruku a zkusili sepsat gramatiku](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku): `docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`. Všichni tři došli k témuž: tvarosloví ano, skladba ne.
+- **[Písařské opravy v přepisu](EXPERIMENTY.md#pisarske-opravy-v-prepisu)** (log, „Písařské opravy v přepisu“): dvacet míst; bez srovnání s jinými rukopisy to nic nerozhoduje.
 
-Ruka 4 zvlášť: její čísla v tabulce jsou z odstavců (540 slov). Většinu textu ale píše do prstenců zodiaku, a ty se chovají jinak. Písmo a stavba slova jsou stejné, jenže prstenec není řádek: na začátku nemá značku `y`/`s`/`d`, tři čtvrtiny prstenců začínají slovem na `o-` jako popisky, `qo-` skoro chybí a šev je slabý jako u ruky 1. Slovníkem leží mezi podobou A a B (`scripts/todo_debts.py`, FAKTA H13).
+Ruka 4 zvlášť: její čísla v tabulce jsou z odstavců (540 slov). Většinu textu ale píše do prstenců zodiaku, a ty se chovají jinak. Písmo a stavba slova jsou stejné, jenže [prstenec není řádek](EXPERIMENTY.md#ruka-4-je-prstenec-radek): na začátku nemá značku `y`/`s`/`d`, tři čtvrtiny prstenců začínají slovem na `o-` jako popisky, `qo-` skoro chybí a šev je slabý jako u ruky 1. Slovníkem leží mezi podobou A a B (`scripts/todo_debts.py`, FAKTA H13).
 
 Opravy na skenech jsou prohlédnuté v `docs/pozorovani/opravy.md`: je jich velmi málo a žádná nemění běžné slovo na jiné běžné. Otevřené je, jestli herbář ruky 2 nepsal někdo jiný než její lázně (počet čárek v `ain`/`aiin` a několik dalších zvyků se tam liší; FAKTA P29).

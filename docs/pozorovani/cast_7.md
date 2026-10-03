@@ -7,11 +7,13 @@ Rozsah: f114r, f114v, f115r, f115v, f116r (vše hvězdy/recepty, jazyk B, složk
 
 ### Úsek 1: f114r.1 – f115v.11
 
-**f114r (ruka 3).** Stránka je jeden dlouhý blok do f114r.34, pak prázdný řádek a druhý blok f114r.35–45. Uvnitř prvního bloku ale stojí řada krátkých řádků, které vypadají jako konce odstavců, i když prázdný řádek chybí: `ycheod` (f114r.3, jediné slovo), `qokchedy daiin octhdy` (f114r.13), `lcheey lchedo lcheo dkair` (f114r.21), `or cheo al taiin qokedaiin oeain al s ain ches` (f114r.23), `cheeo daiin sheedy qodaiin ksam chodal olchedy` (f114r.27), f114r.7, f114r.10, f114r.18, f114r.31.
+**f114r ([ruka 3](../../PISARI.md)).** Stránka je jeden dlouhý blok do f114r.34, pak prázdný řádek a druhý blok f114r.35–45. Uvnitř prvního bloku ale stojí řada krátkých řádků, které vypadají jako konce odstavců, i když prázdný řádek chybí: `ycheod` (f114r.3, jediné slovo), `qokchedy daiin octhdy` (f114r.13), `lcheey lchedo lcheo dkair` (f114r.21), `or cheo al taiin qokedaiin oeain al s ain ches` (f114r.23), `cheeo daiin sheedy qodaiin ksam chodal olchedy` (f114r.27), f114r.7, f114r.10, f114r.18, f114r.31.
+
+![Stránka f114r: dlouhý blok s krátkými řádky](../../data/scans/f114r.jpg)
 
 Řádek hned po krátkém řádku skoro vždy začíná slovem s `t`, `p` nebo `f` na začátku: po f114r.3 `fdeechdy` (f114r.4), po .7 `fchey` (.8), po .18 `pairody` (.19), po .21 `tchedair` (.22), po .23 `tchedaiin` (.24), po .27 `pchedairs` (.28), po .31 `tcheodaiin` (.32). Výjimky: po .10 je `dalchy` (.11), po .13 `solpchd` (.14).
 
-První slovo řádku velmi často vypadá jako běžné slovo, před které je přidáno jedno písmeno: `tchedol` (.1), `ycheod` (.3), `dcheod` (.9), `ykcheshd` (.12), `lcheos` (.18), `lcheey` (.21), `ycheeodaiin` (.26), `ychedar` (.36), `ycheedy` (.43), `ydaiin` (.44), `yteedy` (.40). Uprostřed řádku se tatáž slova objevují bez toho písmene (`chedol` f114r.6, `cheod`-, `chedar` atd.).
+[První slovo řádku velmi často vypadá jako běžné slovo](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic), před které je přidáno jedno písmeno: `tchedol` (.1), `ycheod` (.3), `dcheod` (.9), `ykcheshd` (.12), `lcheos` (.18), `lcheey` (.21), `ycheeodaiin` (.26), `ychedar` (.36), `ycheedy` (.43), `ydaiin` (.44), `yteedy` (.40). Uprostřed řádku se tatáž slova objevují bez toho písmene (`chedol` f114r.6, `cheod`-, `chedar` atd.).
 
 Písmena `p` a `f` nejsou rozptýlena rovnoměrně: stojí v houfech na řádcích, které samy začínají `p/f/t` nebo `s`, a na ostatních řádcích skoro chybějí. f114r.4: `fdeechdy opchedaiin ypchedy ... qop ... podair`; f114r.8: `fchey ... opcheol ofchedaiir ocphy`; f114r.11: `ofchedy tolpchy ... chocfhdy opailo`; f114r.14: `solpchd ... qopdain opdaiin opdairody opdaildo`; f114r.19: `pairody ... qopchdy ... qopchedy ... ofchedaiin ... opair`; f114r.24: `chpcheey chcphey cphochy ... chopo ... cphy`. Naproti tomu f114r.5–7, .15–.17, .29–.34 nemají `p/f` žádné.
 
@@ -21,7 +23,7 @@ Samostatné `aiin` jako slovo: f114r.33 `daiin oteed aiin saiin yteey aiin al od
 
 Blízká dvojčata vedle sebe: `lcheey lchedo lcheo` (.21, mění se jen konec), `qopdain opdaiin opdairody opdaildo` (.14, postupně: ubude `q`, přibude `i`, pak jiný konec, pak přehozené `-ody`/`-ldo`), `okeedy lkeedy` (.30), `keedy ... keedeedy` (.29), `okchedy ... ykeedy okeeedy` (.6), `dam okchedam` (.8), `qokey qokeeodaiin` (.17), `qoteeedy qotar` (.40), `qotaiin qotar qotchey qotaiin` (.42).
 
-Konce řádků: velmi často slovo na `-m` nebo krátké slovo na `-y`: `lkeeedam` (.2), `okam` (.12), `olam` (.26), `aim` (.28), `ram` (.30), `alkam` (.34); `dary` (.6), `ary` (.14), `oty` (.19), `airy` (.25), `qoty` (.29). Uprostřed řádku `-am` skoro není (výjimka `dam okchedam` f114r.8, `ksam` .27).
+[Konce řádků](../../EXPERIMENTY.md#am-a-g-na-konci-radku): velmi často slovo na `-m` nebo krátké slovo na `-y`: `lkeeedam` (.2), `okam` (.12), `olam` (.26), `aim` (.28), `ram` (.30), `alkam` (.34); `dary` (.6), `ary` (.14), `oty` (.19), `airy` (.25), `qoty` (.29). Uprostřed řádku `-am` skoro není (výjimka `dam okchedam` f114r.8, `ksam` .27).
 
 Druhý blok (f114r.35–45) má víc `qot-`: `qotaiin` (.37), `qotey`, `qoteeedy`, `qotar` (.40), `qotol ... qotar qotchey qotaiin` (.42), `qotchdy qotar` (.43). První blok měl spíš `qok-`/`qod-`.
 
@@ -86,7 +88,9 @@ Písmeno `l` stojí samo: `chl l` (f116r.14, .21, .29 dvakrát), `o l keey` (.39
 
 Skupina `ea`, jinde skoro neviděná: `shear` (.1, .43), `cheychear` (.14), `sheal` (.28), `lkeeal ... chear` (.29), `lkeal` (.39), `sheain` (.41), `cheam` (.37).
 
-**f116v.** Jediný řádek, popisek `oror sheey`. `sheey` je v běžném textu o stránku dřív (f116r.21, f116r.30? ne – tam `shey`; jistě f116r.33 a f115v.31, .42, .44). `oror` jako samostatné slovo jsem v běžném textu neviděl; nejblíž jsou `ror` (f115r.29, f115v.9, f115v.26), `oraro` (f115r.3), `orar` (f115r.43), `lror` (f115v.39), `rorol` (f115r.2).
+**f116v.** Jediný řádek, [popisek](../../SIFRA.md#popisky) `oror sheey`. `sheey` je v běžném textu o stránku dřív (f116r.21, f116r.30? ne – tam `shey`; jistě f116r.33 a f115v.31, .42, .44). `oror` jako samostatné slovo jsem v běžném textu neviděl; nejblíž jsou `ror` (f115r.29, f115v.9, f115v.26), `oraro` (f115r.3), `orar` (f115r.43), `lror` (f115v.39), `rorol` (f115r.2).
+
+![Stránka f116v: jediný popisek](../../data/scans/f116v.jpg)
 
 ## Co se opakuje
 
@@ -95,7 +99,7 @@ Skupina `ea`, jinde skoro neviděná: `shear` (.1, .43), `cheychear` (.14), `she
 - **Po krátkém řádku řádek na `p/t/f/k`** – drží na všech pěti stránkách (příklady výše u každé stránky).
 - **`p/f` v houfech** na řádcích začínajících `p/f/t`: f114r.14, f114r.19, f114r.24, f114v.29, f115r.19, f115v.13, f115v.24, f116r.31 (`pchallarar ... alolfchy rpchey shfy ... opchekan`).
 - **Totéž slovo dvakrát:** `dair dair` (f114r.16), `qopchedy qopchedy` (f114v.14), `daiin daiin` (f115r.17), `qokain qokain` (f115r.42), `qokchedy qokchedy` (f115r.43), `qokeedy qokeedy` (f115v.22), `qokchey qokchey` (f115v.44), `okeey okeey` (f116r.2), `shar shar` (f116r.41), `ain ain` (f116r.23). Zdvojuje se skoro vždy `qok-` slovo.
-- **Střídání A B A:** `chedy otey chedy` (f116r.6), `okeey lain okeey` (f116r.17), `qokeey qokain qokeey` (f116r.35), `shey qokey shey qokain` (f116r.40), `shedy qokal shedy` (f116r.23), `chedy chol chedy` (f115r.11, f115v.28), `otar ar otar` (f115r.44).
+- **[Střídání A B A](../../EXPERIMENTY.md#opakovani-slova-ob-jedno-aba):** `chedy otey chedy` (f116r.6), `okeey lain okeey` (f116r.17), `qokeey qokain qokeey` (f116r.35), `shey qokey shey qokain` (f116r.40), `shedy qokal shedy` (f116r.23), `chedy chol chedy` (f115r.11, f115v.28), `otar ar otar` (f115r.44).
 - **Krátké dvojice:** `ar al` (f115r.8, f115r.35, f116r.43), `or al` (f115r.21, f115v.4, f116r.39), `ror al` (f115v.26); `ches ar` (f116r.18, .31), `cheds ar` (f116r.33), `chees ar` (f114v.28), `cheos air` (f114v.34), `chees air` (f114r.37); `cheo lor` a `lor aiin` (viz deník); `otaiin otal` (f114v.30, .31, .37).
 - **Samotné `qo`** před dalším slovem: `qo qokain` (f116r.7, f116r.42), `qo saly` (f116r.3), `qo lkain` (f115r.14), `qo ?eecheedy` (f114v.39).
 
@@ -117,7 +121,7 @@ Skupina `ea`, jinde skoro neviděná: `shear` (.1, .43), `cheychear` (.14), `she
 3. **„`p/f` žije jen v prvních řádcích odstavců.“** Držela dobře; rozbíjí ji `opchedy` na f115r.8 (řádek začíná `kcheor` – ale `k` může být týž typ začátku), `pchedy` f115r.26 (začátek `ksheoary`, totéž), `opaiin` f114r.44 (řádek `ydaiin`), `opchdain` na konci f115r.40, `pshedy` f116r.27 (řádek `daiin`), `pchar` na konci f115r.37.
 4. **„`l-` na začátku slova je odtržený konec předchozího `-ol`/`-al`.“** Pro: `cheo lkain` (f115v.27, .35) vedle `cheol` (f115r.3, .8, .18); `cheo lor` vedle `cheol or`; `o l keey` (f116r.39) vedle `olkeey` (f116r.32, .37); `qo lkain` (f115r.14) vedle `qol keo` (f115r.20) a `qolkeedy` (f115v.26); `chl l` (f116r.29). Proti: `l-` slova stojí i první na řádku, kde není co odtrhnout: `lcheos` (f114r.18), `lcheey` (f114r.21), `lcheod` (f115r.20), `lshes` (f115v.23); a po slovech, která na `o` nekončí: `shedy lkain` není, ale `chedy lkain` (f116r.5), `qokedy qokain lkaiin lkchey lkain` (f115v.39), `sheey lchckhy ldar` (f115v.34). Čili jen část `l-` slov se tím vysvětlí.
 5. **„Změna ruky v hlavičce = změna rázu textu.“** Držela na f114v→f115r, rozbila se na f115r→f115v (hlavička se změnila, text ne) a na f115v→f116r (hlavička stejná, text jiný).
-6. **„`-aiin` a `-ain` jsou totéž, volba je věc stránky.“** Pro: f116r má `qokain`/`okain`/`dain` tam, kde f114r má `qokaiin`/`okaiin`/`daiin`. Proti: na f116r oba tvary vedle sebe – `daiin` (f116r.15, .27, .38) i `dain`; `qokaiin` (.26, .38) i `qokain`; `raiin` (.20, .34, .35, .38, .44) i `rain` (.10, .19, .32, .36). A na f114r.14 `qopdain opdaiin` hned vedle sebe.
+6. **„`-aiin` a `-ain` jsou totéž, [volba je věc stránky](../../EXPERIMENTY.md#je-pocet-carek-v-ain-aiin-zvyk-pisare-nebo-archu).“** Pro: f116r má `qokain`/`okain`/`dain` tam, kde f114r má `qokaiin`/`okaiin`/`daiin`. Proti: na f116r oba tvary vedle sebe – `daiin` (f116r.15, .27, .38) i `dain`; `qokaiin` (.26, .38) i `qokain`; `raiin` (.20, .34, .35, .38, .44) i `rain` (.10, .19, .32, .36). A na f114r.14 `qopdain opdaiin` hned vedle sebe.
 
 ## Divné věci
 

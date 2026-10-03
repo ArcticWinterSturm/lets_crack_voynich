@@ -21,7 +21,7 @@ Zkratky tříd, které používám dál:
 
 ### 1.0 Nejdřív stavba slova, protože třídy z ní plynou
 
-Skoro každé slovo kapitoly jde rozložit do pěti míst v pevném pořadí:
+Skoro každé slovo kapitoly jde [rozložit do pěti míst v pevném pořadí](../../EXPERIMENTY.md#ma-slovo-stavbu-predpona-jadro-koncovka):
 
 ```
 [řádková předpona] [q] [o] [l/r]  JÁDRO  [e / ee / eee]  [d]  KONEC
@@ -42,10 +42,12 @@ V obou případech je slovník nápadně chudý. To je první místo, kde jazyko
 **Poznám je:** začínají `qo` + `k`/`t`. Stojí kdekoli v řádku kromě popisků. Jsou nejčastější třídou vůbec; na některých řádcích není nic jiného (f75r.38).
 **Co stojí kolem:** za Q-a obvykle následuje C (`qokain chckhy` f75r.8, .10, .14; `qokal chedy` f77v.10, .11, .13; `qokar shedy` f76r.29). Za Q-e stojí častěji další Q-e (`qokedy qokedy qokedy qokedy` f75r.13; `qokedy qokeedy qoteey qoteedy` f75r.42).
 **Co to je:** dvě soupeřící čtení.
-- *Jméno s proklitikem.* Tatáž slova bez `q` (`okal`, `okar`, `okain`, `okedy`, `otedy`, `otal`) jsou popisky u kreseb (f80r.3–10, f82r.34–45, f82v.39–48, f84r.4, .8). Popisek je skoro jistě jméno. Pak `qo-` je něco, co jméno dostává až ve větě: předložka, pádová předpona, spojka „a“. To je čtení, kterému věřím víc.
+- *Jméno s proklitikem.* Tatáž slova bez `q` (`okal`, `okar`, `okain`, `okedy`, `otedy`, `otal`) jsou [popisky u kreseb](../../VLASTNOSTI.md#popisky-a-obrazky) (f80r.3–10, f82r.34–45, f82v.39–48, f84r.4, .8). Popisek je skoro jistě jméno. Pak `qo-` je něco, co jméno dostává až ve větě: předložka, pádová předpona, spojka „a“. To je čtení, kterému věřím víc.
 - *Sloveso.* Q je nejčastější, opakuje se, střídá se s C jako přísudek s podmětem. Proti: sloveso by se nevyskytovalo bez `q` jako popisek věci.
 **Jistota:** že `qo-` je odlučitelná předpona — vysoká. Že je to jméno — střední. Co `qo-` znamená — nízká.
 **Protipříklady k „Q není v popiscích“:** `qokal` (f75v.25), `qoted` (f75v.33), `qotedy` (f75v.56).
+
+![Stránka f80r s očíslovanými popisky u kreseb lázní](../../images/popisky/f80r.jpg)
 
 ### 1.2 O-slova (`ok-`, `ot-`, `ol-` + jádro)
 
@@ -92,7 +94,7 @@ Mřížka je v oddíle 2.1. **Členové:** `dal`, `dar`, `dol`, `dor`, `dain`, `
 **Členové:** `lchedy`, `lshedy`, `lchey`, `lshey`, `lkeedy`, `lkedy`, `lkaiin`, `lkain`, `lkar`, `ltedy`; `rchedy`, `rshedy`, `rchey`, `rsheedy`.
 **Poznám je:** `l`/`r` těsně před jádrem. Na rozdíl od OT stojí hlavně uprostřed a na konci řádku (`chedy lchedy` f77r.23; `qokeeedy lchedy lar` f82r.23; `lchedy qokeedy lchedy rchedy` f82r.29).
 **Co to je:** `l-` je `ol-` bez `o` — vedle sebe `olchedy`/`lchedy` (f83r.6 : f83r.3), `olkeedy`/`lkeedy` (f82v.18 : f82r.15), a rozsekané `l shedy` (f75r.33, f83v.21), `l chedy` (f83r.42), `l keedy` (f78r.39). `r-` je jeho dvojče (`lchedy rchedy` f82r.29, `lsheedy`/`rsheedy` f83r.7). Tedy táž předložka/člen jako `ol`, jen v jiném hláskovém tvaru. Jistota střední.
-**Rozložení je nerovné:** hustě na f82r–f83r, řídce jinde. Gramatická předpona by neměla mít oblíbenou složku listů.
+**Rozložení je nerovné:** hustě na f82r–f83r, řídce jinde. Gramatická předpona by neměla mít [oblíbenou složku listů](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b).
 
 ### 1.8 Co ve třídách chybí
 
@@ -173,7 +175,7 @@ Tohle je jediný rozdíl mezi konci, u něhož jsem viděl rozdíl v okolí. Kdy
 
 **`-e-` : `-ee-`.** `qokedy` a `qokeedy` stojí těsně vedle sebe v týchž okolích (f75r.38 `qokeedy qokeedy qokedy qokedy qokeedy ldy`; f78r.4; f80r.15). Sousedy neřízené. Buď dva různé kmeny (`ke`, `kee`), nebo stupeň (délka). Na f82r přibývá třetí stupeň (`keeedy` f82r.20, .22; `qokeeey` .17, .22; `qokeeedy` .23) — na jedné stránce, jinde skoro ne. Gramatický stupeň by se neshlukoval na stránku.
 
-**`-ain` : `-aiin`.** Střídá se po blocích, ne po slovech: f75r skoro jen `qokain/sain/dain`, f77r skoro jen `qokaiin/daiin/saiin`, f76r nahoře `-ain`, dole `-aiin`, f80r až od .47 `-aiin`. Totéž slovo, jiný pravopis nebo jiný stav písaře. Není to gramatika.
+**`-ain` : `-aiin`.** [Střídá se po blocích, ne po slovech](../../EXPERIMENTY.md#je-pocet-carek-v-ain-aiin-zvyk-pisare-nebo-archu): f75r skoro jen `qokain/sain/dain`, f77r skoro jen `qokaiin/daiin/saiin`, f76r nahoře `-ain`, dole `-aiin`, f80r až od .47 `-aiin`. Totéž slovo, jiný pravopis nebo jiný stav písaře. Není to gramatika.
 
 **`-al` : `-ar` : `-ol` : `-or`.** `cheol`, `cheor`, `cheal`, `chear` stojí na f83v.15–22 v týchž místech (před `qokal` stojí `cheor` i `cheol`). `qokal`/`qokar` vedle sebe (`qokar qokal` f81v.19; `qokal qokal … qokar qokain` f80r.13). Čtyři konce, žádný viditelný rozdíl ve funkci. Stránka má oblíbený: f77v `qokal`, f84r `dar`.
 
@@ -223,7 +225,7 @@ P-řádek  = [slovo na p-/t-/k-, velmi často pol-/tol-/kol-] [slova s p/f uvnit
 - **`p` táhne další `p/f`** po celém prvním řádku: f76r.1 (devět slov, sedm s `p/f`), f75v.1, f81r.1, f81r.16, f80v.1, f83r.1, f76v.1.
 - **Konec.** Poslední řádek odstavce je obvykle kratší: f75v.42, f75v.49, f76r.38, f76v.9, .15, .24, .33, .36, f77v.15, f79r.6, .12, .20, .30, .34, .38, .44, f80v.13, .18, .22, .26, .29, .37, .44, f82r.19, .33, f82v.10, .14, .32, .38, f83v.8. Nemá zvláštní závěrečné slovo.
 
-Čtu to tak: `p-` (a méně `t-`, `k-`) je značka začátku odstavce na prvním slově, stejného druhu jako `d-/s-/y-` na začátku řádku, jen o úroveň výš. V jazyce: úvodní částice oddílu („Dále…“, „Item“) psaná dohromady. To, že se `p/f` pak rozlije do dalších slov téhož řádku, už jazykově vysvětlit neumím — vypadá to jako ozdoba prvního řádku.
+Čtu to tak: `p-` (a méně `t-`, `k-`) je značka začátku odstavce na prvním slově, stejného druhu jako `d-/s-/y-` na začátku řádku, jen o úroveň výš. V jazyce: úvodní částice oddílu („Dále…“, „Item“) psaná dohromady. To, že se `p/f` pak rozlije do dalších slov téhož řádku, už jazykově vysvětlit neumím — vypadá to jako [ozdoba prvního řádku](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).
 
 **Protipříklady k „`p` jen na začátku odstavce“:** `pchedy`/`pchedar`/`pchey` na začátku řádků uvnitř bloku f75r (.6, .7, .13, .17, .23 — tam soubor odstavce neodděluje, takže to možná jsou začátky odstavců); uprostřed řádku `pshar` (f75r.27), `pchedy` (f75r.28, f77r.36, f78r.43, f82v.15), `pcheol` (f77v.29, f80v.6), `pchey` (f78r.17), `psheedy` (f79r.9), `opchedy`/`shepchedy` (f80r.26, .34, .38, .40), `pchedy` jako první slovo **posledního** řádku odstavce (f76r.50), `pchedal` (f83r.8), `polshdy` (f80v.37).
 
@@ -445,13 +447,13 @@ Tři proklitika za sebou před jedním C. `dal … dol … olol`: tatáž kostra
 | f79r.2 `qol sheey qoteey loly` | f81r.12 `ol sheedy qokeey loly` | kostra `(q)ol she- qo-eey loly` na konci řádku | `q`, `-ey`/`-edy`, `t`/`k` |
 | f78v.8 `oteedy qokeedy dar okedy dkedy` | f84r.39–40 `teedy qokeedy` / `qokeedy dkedy` | `-teedy qokeedy … dkedy` | přes hranici řádku |
 
-Co z toho plyne: vracejí se krátké řady (tři až čtyři slova) a při návratu se mění přesně ta místa, která jsem v oddíle 2 označil za neřízená — `cth`/`ckh`, `-ain`/`-aiin`, `-eey`/`-edy`, `k`/`t`, přítomnost řádkové předpony. Druhý řádek tabulky je nejlepší doklad, že `s-` je věc polohy v řádku, ne slova.
+Co z toho plyne: [vracejí se krátké řady (tři až čtyři slova)](../../EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je) a při návratu se mění přesně ta místa, která jsem v oddíle 2 označil za neřízená — `cth`/`ckh`, `-ain`/`-aiin`, `-eey`/`-edy`, `k`/`t`, přítomnost řádkové předpony. Druhý řádek tabulky je nejlepší doklad, že `s-` je věc polohy v řádku, ne slova.
 
 Delší formule (pět a víc slov stejně) jsem v kapitole neviděl ani jednou.
 
 ### 5.2 Ozvěna: slovo se podobá slovu před sebou
 
-Tohle je nejsilnější struktura nad slovem, kterou jsem našel, a není syntaktická.
+Tohle je [nejsilnější struktura nad slovem](../../EXPERIMENTY.md#ozvena-vraci-se-stejne-jadro), kterou jsem našel, a není syntaktická.
 - **Rým dvojice:** `qokol chol` (f82v.26), `qokal dal` (f77v.18), `qokal dar` (f77v.22, .33), `okar otar` (f75r.34, .36), `qokeey lkeey qokeey` (f82r.24), `shedy chedy` (f77v.12, .13), `qokedy okedy` (f84v.8).
 - **Táž kostra, točí se začátek:** `otedy qotedy otedy` (f75r.45), `okedy qokedy otedy` (f75r.44), `qokeey okeey oky ykeey qoky oky lky … ky` (f81v.11), `lchedy qokeedy lchedy rchedy` (f82r.29), `tedy otedy tedy` (f75v.13), `teey oteey lcheey qokeey` (f79v.18).
 - **Táž kostra, točí se konec:** `qokal qokal cheety qokaiin qokar qokain chedy qokam` (f80r.13), `qotedy qotedy qotary` (f77r.31), `cheol … cheor … cheal … chear` (f83v.15–20).
@@ -465,7 +467,7 @@ Tohle je nejsilnější struktura nad slovem, kterou jsem našel, a není syntak
 - **Druhý řádek** se neopakuje: `dain shey ly` (f75r.2), `sor sheky` (f75v.3), `dshedy` (f76r.2), `sshedy keedy` (f76v.2), `tolchd ar` (f77r.10), `olshedy` (f77v.7, f78v.2), `qoteedy` (f79r.2, f79v.2), `dykshy ol` (f80r.12), `tshedy` (f80v.2), `dchey` (f81r.2), `dchedy` (f82r.2), `sol cheey` (f83r.2), `dol shedy` (f83v.2), `tol or` (f84r.14). Společné: značený otvírač `d-/s-/t-` nebo Q.
 - **Poslední řádek stránky** je krátký a nemá stálé slovo. Jediná shoda, kterou jsem viděl: f75v.70 `qokey olchedy otey orol` a f80v.44 `qokal orol` — obě stránky končí slovem `orol` (a odstavec f80r.46 končí `orol s`). Tři případy; jako „závěrečné slovo“ to nedržím, jen hlásím.
 - **Stránka se dole rozpadá** do sloupce krátkých řádků, které začínají `s-`/`d-`/`y-` a nemají `qo-`: f75r.47–53 (`sal okeedy / daly ychey / sols dara / ychty / saino / saldy / dainy`), f84v.42–51 (`okar / ydairol / ychckhy / dshedy / okchdy / solchey / dair oldy / darchy / ycthy / ochedy`), a méně ostře f77r.45–48, f83r.33–55 (tam `qo-` zůstává).
-- **Nadpis** stránky ani odstavce jsem nenašel. Nejbližší věc nadpisu je dvouřádek f84v.1–2 `otdy dar chdy dar oram` / `soiin okeeey sol okaly` — stojí sám nahoře, nemá `qo-` a je stavěn jako sloupce dole.
+- **[Nadpis](../../EXPERIMENTY.md#je-prvni-slovo-odstavce-nadpis)** stránky ani odstavce jsem nenašel. Nejbližší věc nadpisu je dvouřádek f84v.1–2 `otdy dar chdy dar oram` / `soiin okeeey sol okaly` — stojí sám nahoře, nemá `qo-` a je stavěn jako sloupce dole.
 - **Oblíbené slovo stránky:** f75r `qokain`; f76v a f77r `qokeedy`/`qoteedy`; f77v `qokal`; f78r `kedy`/`tedy`/`chckhdy`; f78v `ol`; f79r `-ey` a `ot-`; f80r `qokain`; f81r `-tedy`; f81v `daiin`, pak `y-`; f82r `l-`/`r-` a `-eee-`; f83v `qol` a `che-ol/or/al/ar`; f84r `dar`, `tedy`; f84v `okedy`, `dol`. Kostra řádku je všude táž; mění se, čím se plní.
 
 ### 5.4 První odstavec stránky proti pozdějším
@@ -476,12 +478,18 @@ Tohle je nejsilnější struktura nad slovem, kterou jsem našel, a není syntak
 
 ### 5.5 Popisky proti textu
 
-- **Tvar:** popisek je obvykle jedno slovo; začíná `o-` (`ok-`, `ot-`, `ol-`) nebo `d-`/`s-` (`dal`, `dary`, `darol`, `daldy`, `dokal`, `saral`, `soral`, `sororl`, `sokoly`). Skoro nikdy `qo-` (tři výjimky v 1.1), nikdy `ch-`/`sh-` na začátku kromě `chtorol` (f83r.45), nikdy řádková předpona kromě `dshedy` (f84r.12), `dchdy` (f77r.6), `dotedy` (f77r.8), `toroly` (f80r.1).
+- **Tvar:** [popisek je obvykle jedno slovo](../../EXPERIMENTY.md#jsou-popisky-jedno-slovo); začíná `o-` (`ok-`, `ot-`, `ol-`) nebo `d-`/`s-` (`dal`, `dary`, `darol`, `daldy`, `dokal`, `saral`, `soral`, `sororl`, `sokoly`). Skoro nikdy `qo-` (tři výjimky v 1.1), nikdy `ch-`/`sh-` na začátku kromě `chtorol` (f83r.45), nikdy řádková předpona kromě `dshedy` (f84r.12), `dchdy` (f77r.6), `dotedy` (f77r.8), `toroly` (f80r.1).
 - **Konec:** popisek rád přidá `-y`/`-dy` k tomu, co v textu stojí holé: `okal` / `okaldy` / `okaly` (f82r.36, .37, f80r.3), `okol` / `okoldy` (f82v.44, .45), `dal` / `daldy` / `dary` / `dly` (f75v.31, .22, .30, .26), `okar` / `okary` (f80r.9, .5).
-- **Popisek je slovo z textu:** `okaly` (f80r.3 ↔ f80r.31), `olky` (f80r.7 ↔ f80r.26, .38, .49), `okal` (f82r.36 ↔ f82r.6, .12), `olkeedy` (f82v.39 ↔ f82v.18, .23, .29), `okain` (f82v.41 ↔ f82v.21), `olkol` (f82v.46 ↔ f82v.37), `otedy` (f77r.3, f82v.2, f84r.8 ↔ všude), `okedy` (f84r.4 ↔ f84v všude), `daldy` (f75v.22 ↔ f75r.31), `okchdy` (f78r.2, f83v.34 ↔ f75r.15, f83v.11).
+- **[Popisek je slovo z textu](../../EXPERIMENTY.md#odkazuji-popisky-na-text-vlastni-stranky):** `okaly` (f80r.3 ↔ f80r.31), `olky` (f80r.7 ↔ f80r.26, .38, .49), `okal` (f82r.36 ↔ f82r.6, .12), `olkeedy` (f82v.39 ↔ f82v.18, .23, .29), `okain` (f82v.41 ↔ f82v.21), `olkol` (f82v.46 ↔ f82v.37), `otedy` (f77r.3, f82v.2, f84r.8 ↔ všude), `okedy` (f84r.4 ↔ f84v všude), `daldy` (f75v.22 ↔ f75r.31), `okchdy` (f78r.2, f83v.34 ↔ f75r.15, f83v.11).
 - **Co to říká gramatice:** popisky jsou O-slova a D-slova, tedy to, co jsem nazval jmény a příklonkami. C-slova (`shedy`, `chedy`) popiskem nejsou — to je jediný náznak, že C je jiný slovní druh než Q/O. To beru jako nejlepší zisk celé kapitoly pro jazykový postoj.
 - **Proti:** popisky jsou z téže malé zásoby pro všechny kresby. Dvanáct postav na f82r dostane `okor`, `darol`, `okal`, `okaldy`, `darary`… — pokud to jsou jména, jsou to jména lišící se jedním koncem.
-- **Jednopísmenné popisky** ve sloupci u f75v a f76r (`s l l o r s`; `s d q o l k r s`) jsou přesně písmena, která slouží jako předpony (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). Stojí u levého okraje vedle řádků. Možné čtení: jsou to odtržené řádkové předpony.
+
+![Stránka f82r s popisky postav v lázních](../../images/popisky/f82r.jpg)
+- **[Jednopísmenné popisky](../../EXPERIMENTY.md#sloupce-pismen-na-okraji-stranek)** ve sloupci u f75v a f76r (`s l l o r s`; `s d q o l k r s`) jsou přesně písmena, která slouží jako předpony (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). Stojí u levého okraje vedle řádků. Možné čtení: jsou to odtržené řádkové předpony.
+
+![Sloupec jednopísmenných značek za řádky na f75v](../../images/znacky/f75v_znaky_za_radky.jpg)
+
+![Sloupec jednopísmenných značek před řádky na f76r](../../images/znacky/f76r_sloupec_pred_radky.jpg)
 
 ---
 
@@ -545,14 +553,14 @@ Doklady: f75r.8, .10, .14; f76r.23; f77r.31, .34; f79v.11, .13; f80r.42, .44; f8
 1. **Shoda.** Žádné dvě sousední třídy se neshodují v konci. Q-a bere za sebou C s jakýmkoli koncem a naopak (viz 2.5). Když se konce shodují, shoduje se celý řádek (f76v.14) nebo celá stránka — to je rým, ne shoda.
 2. **Pevná funkční slova.** Kandidáti (`ol`, `qol`, `or`, `dar`, `dal`, `daiin`, `dy`, `y`) nemají stálou hustotu: `ol` zaplaví f78v a f80v.27–36, `daiin` f81v.3–9, `dol` f84v.12–18, `dar` f84r, `l-` f82r. Předložka nebo spojka se na jedné stránce nezdesateronásobí a na další nezmizí.
 3. **Slovosled, který něco rozlišuje.** `Q C` i `C Q` stojí stejně často; `shedy qokain shedy` je souměrné. Nenašel jsem dvojici řádků, kde by přehození znamenalo rozdíl v čemkoli dalším.
-4. **Formule.** Kapitola s opakovanými kresbami (vany, trubky, postavy) by v jazyce měla opakované věty („vezmi…“, „tato voda…“). Nejdelší doslovná shoda, kterou jsem viděl, má čtyři slova (5.1). Místo formulí se vracejí kostry řádků.
+4. **Formule.** Kapitola s opakovanými kresbami (vany, trubky, postavy) by v jazyce měla opakované věty („vezmi…“, „tato voda…“). [Nejdelší doslovná shoda, kterou jsem viděl, má čtyři slova](../../EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je) (5.1). Místo formulí se vracejí kostry řádků.
 5. **Řídká slova.** Text o čemkoli má jména věcí, která se objeví jednou a mají vlastní tvar. Tady se neobvyklá slova liší od obvyklých jedním písmenem (`qokesdy` f81r.28, `qoteesy` f81r.9, `qokeoy` f82r.24, `cheg` f83r.5) — vypadají jako kazy, ne jako jména.
 6. **Číslovky, zápor, tázací slovo, cokoli s úzkým výskytem.** Nic.
 7. **Řízení konce sousedem.** Šest konců téhož kmene před týmž `chedy` (2.5).
 
 ### Co jsem našel a jazyk by mít neměl
 
-1. **Gramatika přivázaná k fyzickému řádku.** Otvírač a zavírač jsou stejné na širokém řádku o dvanácti slovech (f80r.16) i na úzkém o čtyřech (f81r.4, f83r.41). Věta se šířce sloupce nepřizpůsobuje. Jediná jazyková záchrana: je to vázaný text (verše, litanie), kde řádek je jednotka. Pak by ale verše měly mít podobnou délku na všech stranách, a nemají — délka jde podle šířky místa vedle kresby.
+1. **Gramatika přivázaná k fyzickému řádku.** Otvírač a zavírač jsou stejné na širokém řádku o dvanácti slovech (f80r.16) i na úzkém o čtyřech (f81r.4, f83r.41). Věta se šířce sloupce nepřizpůsobuje. Jediná jazyková záchrana: je to [vázaný text (verše, litanie)](../../EXPERIMENTY.md#je-radek-vers), kde řádek je jednotka. Pak by ale verše měly mít podobnou délku na všech stranách, a nemají — délka jde podle šířky místa vedle kresby.
 2. **První řádek odstavce mění hlásky uvnitř slov.** `opchedy`, `olpchedy`, `ofshdy`, `qopchedy`, `chcphy` jsou běžná slova s vloženým `p/f`. Žádná gramatika nevkládá hlásku do slov proto, že stojí v prvním řádku.
 3. **Ozvěna.** Volbu slova nejlíp předpoví slovo před ním (5.2). V jazyce předpovídá slovo to, o čem se mluví.
 4. **Plná mřížka.** Každý začátek × každý konec (2.1, 2.2). Skutečná paradigmata mají díry, nepravidelnosti, supletivní tvary. Tady jsem nepravidelné slovo nenašel žádné.

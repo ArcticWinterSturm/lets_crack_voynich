@@ -2,7 +2,7 @@
 
 > !! **Kandidát.** Slovo rukopisu jde rozřezat na deset drobných míst, ale ta místa nejsou volná. Chová se jako tři větší části: přední kus, počet `e` a zadní kus. Přední kus má kolem sedmnácti běžných nastavení, zadní kolem patnácti, počet `e` tři. Ani tyhle tři části ale nejsou nezávislé: přední kus sdílí se zadním 0,56 až 0,74 bitu. Dva kotouče po sedmnácti polohách a malé počítadlo jsou proto popis tvaru slova, ne doklad pomůcky.
 
-*Pozorování, 2. 10. 2026. Zadání RemoteFox: je slovo řada malých kroužků, z nichž každý má pár poloh? Měřeno na textu odstavců rukou 1, 2 a 3 v přepisu `data/ZL3b-n.txt`. Skript `scripts/slot_rings.py`, výpisy `data/slot_rings_run.txt` (deset míst, sousední slova, okraje řádku, f49v) a `data/slot_pieces_run.txt` (přední a zadní kus). Šifra postavená na výsledku je v `docs/hypotezy_agenti/mechanismus.md`, oddíl M7.*
+*Pozorování, 2. 10. 2026. Zadání RemoteFox: [je slovo řada malých kroužků, z nichž každý má pár poloh](../../EXPERIMENTY.md#je-slovo-rada-malych-krouzku-z-nichz-kazdy-ma-par-poloh)? Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`. Skript `scripts/slot_rings.py`, výpisy `data/slot_rings_run.txt` (deset míst, sousední slova, okraje řádku, f49v) a `data/slot_pieces_run.txt` (přední a zadní kus). Šifra postavená na výsledku je v `docs/hypotezy_agenti/mechanismus.md`, oddíl M7.*
 
 Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/slot_rings.py` (všechno) nebo s argumentem `pieces` (jen přední a zadní kus).
 
@@ -186,7 +186,7 @@ Kolik bitů říká místo slova o místě dalšího slova téhož řádku, nad 
 | koncový znak → vysoký znak dalšího | 0,029 | 0,077 | 0,060 |
 | y → vysoký znak dalšího | 0,021 | 0,072 | 0,064 |
 
-Vazba jde ze zadních míst slova na začátek dalšího slova. U rukou 2 a 3 dělá 0,12 až 0,14 bitu, u ruky 1 jen 0,02. Je to šev známý odjinud (`docs/pozorovani/hranice_slov.md`), tady rozepsaný po místech.
+Vazba jde ze zadních míst slova na začátek dalšího slova. U rukou 2 a 3 dělá 0,12 až 0,14 bitu, u ruky 1 jen 0,02. Je to [šev](../../VLASTNOSTI.md#sev-mezi-slovy) známý odjinud (`docs/pozorovani/hranice_slov.md`), tady rozepsaný po místech.
 
 Totéž místo v sousedních slovech se skoro nedrží:
 
@@ -234,6 +234,8 @@ Počet `e` se v sousedních slovech o něco častěji opakuje (o 3 až 6 procent
 
 **Značka na okraji f49v neříká, které místo je rušné.** Na f49v stojí před každým z 26 řádků jeden znak (`docs/pozorovani/rada_znacek.md`). Kdyby značka říkala, kterým kotoučem se v řádku točí, měla by slova řádku ten znak nést častěji než slova jiných řádků. Podíl slov řádku se znakem značky, vlastní řádek minus ostatní řádky: −0,038. Při značkách zamíchaných mezi řádky vyjde stejně nebo víc 4 029krát z 5 000. Po značkách: pod `o` má znak 67 % slov, v ostatních řádcích taky 67 %; pod `y` 25 % proti 30 %; pod `e` 13 % proti 24 %; pod `r` 0 % proti 14 %; pod `p` 0 % proti 1 %.
 
+![26 znaků ve sloupci před řádky f49v, vyříznuté jednotlivě a očíslované](../../images/cisla/f49v_sloupec_26.jpg)
+
 **Malé hranaté kroužky.**
 
 ![deset hranatých kroužků na jedné tyčce nastavených na slovo qokeedy; pod nimi vyznačený přední kus, počet e a zadní kus](../../images/mechanismus/m7_krouzky.svg)
@@ -257,13 +259,15 @@ Co tenhle popis drží a co ne:
 
 **Řada sedmnácti značek na f57v.** Druhý prstenec na f57v nese řadu sedmnácti značek čtyřikrát dokola (`docs/pozorovani/rada_znacek.md`, `docs/pozorovani/f57v_kotouc.md`). Sedmnáct poloh kotouče a sedmnáct značek stupnice se nabízí spojit. Opatrně:
 
+![řada sedmnácti značek druhého prstence f57v, všechny čtyři opakování pod sebou](../../images/cisla/f57v_rada_ctyrikrat.jpg)
+
 - Sedmnáct předních kusů vyjde při prahu 1 % na třech rukou dohromady. Při prahu 0,5 % jich je 29, při 2 % jich je 11, u ruky 1 při 1 % jich je 24. Zadních kusů je při prahu 1 % patnáct, ne sedmnáct. Přesná shoda čísla je tedy z poloviny volba prahu.
 - Značky na f57v jsou jednotlivé znaky, včetně vzácných, které se v běžných slovech skoro nevyskytují. Přední kusy jsou složené (`qok`, `cth`, `yk`). Řada na f57v tedy přední kusy nevypisuje; nejvýš by mohla číslovat polohy.
 - Měření úhlů na f57v ukázalo, že prstence nejsou vůči sobě zarovnané a že čtvrtiny nemají proti stejné značce stejná slova (`docs/pozorovani/f57v_kotouc.md`). To mluví proti tomu, že kresba je nákres téhle pomůcky v jedné poloze.
 
 Co z toho zbývá jako poctivé tvrzení: řád velikosti sedí (kotouč s 15 až 25 polohami je to, co by se na stránku velikosti f57v vešlo a co tvar slova žádá), přesné číslo 17 nic nedokazuje.
 
-**Zkouška šifrou.** Šifra postavená přesně na tomhle (slabika na slovo, začátek slabiky volí přední kus, zbytek slabiky volí počet `e` a zadní kus) je změřená v `docs/hypotezy_agenti/mechanismus.md`, oddíl „M7. Dva kotouče po sedmnácti a počítadlo e“. Výsledek na 50 textech (`data/cipher_family_run3.txt`, mediány):
+**Zkouška šifrou.** Šifra postavená přesně na tomhle (slabika na slovo, začátek slabiky volí přední kus, zbytek slabiky volí počet `e` a zadní kus) je změřená v `docs/hypotezy_agenti/mechanismus.md`, oddíl „[M7. Dva kotouče po sedmnácti a počítadlo e](../hypotezy_agenti/mechanismus.md#m7-dva-kotouce-po-sedmnacti-a-pocitadlo-e)“. Výsledek na 50 textech (`data/cipher_family_run3.txt`, mediány):
 
 | | kotouč otočený jednou za arch | oba kotouče se točí po každém slově | rukopis |
 |---|---|---|---|

@@ -4,13 +4,13 @@
 
 ## Shrnutí
 
-Uvnitř řádku Voynichova rukopisu se **začátek slova mění podle posledního znaku předchozího slova**. Střídají se jen slova, jejichž jádro začíná určitou třídou znaků (hlavně gallows `k`); ta mají tři podoby — `k…`, `ok…`, `qok…` — a podobu určuje konec předchozího slova. Přes konec řádku pravidlo neplatí. Samostatně stojící slova (popisky) mají stálý výchozí tvar `ok…`. Chování odpovídá vkládání pomocné samohlásky na hranici slov v souvislé řeči. Ze 14 porovnaných dobových jazyků takové vkládání **podle souseda** zapisuje jen italština (toskánská *prostesi*: *in iscuola*, ale *la scuola*).
+Uvnitř řádku Voynichova rukopisu se **začátek slova mění podle posledního znaku předchozího slova**. Střídají se jen slova, jejichž jádro začíná určitou třídou znaků (hlavně gallows `k`); ta mají tři podoby — `k…`, `ok…`, `qok…` — a podobu určuje konec předchozího slova. Přes konec řádku pravidlo neplatí. [Samostatně stojící slova (popisky)](../../EXPERIMENTY.md#jaky-tvar-ma-slovo-o-samote-popisky) mají stálý výchozí tvar `ok…`. Chování odpovídá vkládání pomocné samohlásky na hranici slov v souvislé řeči. Ze 14 porovnaných dobových jazyků takové vkládání **podle souseda** zapisuje jen italština (toskánská *prostesi*: *in iscuola*, ale *la scuola*).
 
 Jev sám (preference `y|qo` na hranici slov) je znám od Curriera (1976) a detailně ho popsali Smith & Ponzi (2019), kteří navrhli analogii s velšskou mutací. Nové je tady: měření **uvnitř téhož jádra**, kalibrace směru, test popisků, třídy jader a srovnání s dobovými jazyky.
 
 ## 1. Tabulka uvnitř téhož jádra
 
-Vezmou se jádra (slovo bez předpony `qo-/o-`), která se v textu vyskytují ve více podobách, a sleduje se, jak slovo začíná podle posledního znaku předchozího slova (jen dvojice uvnitř řádku). Jádra na `k`, jazyk B, slova dělená jen na jistých mezerách:
+Vezmou se jádra (slovo bez předpony `qo-/o-`), která se v textu vyskytují ve více podobách, a sleduje se, jak slovo začíná podle posledního znaku předchozího slova (jen dvojice uvnitř řádku). Jádra na `k`, [jazyk B](../../RUKOPIS.md#dve-podoby-textu-a-a-b), slova dělená jen na jistých mezerách:
 
 | předchozí slovo končí | `k…` | `ok…` | `qok…` | n |
 |---|---|---|---|---|
@@ -23,14 +23,14 @@ Vezmou se jádra (slovo bez předpony `qo-/o-`), která se v textu vyskytují ve
 
 Jazyk A: po `-s` `ok` 86 %, po `-r` 67 %, po `-o` holé `k` 56 %, po `-y` bez výrazné preference.
 
-Jádra na `ch` se nestřídají vůbec (99–100 % holé `ch…` po jakémkoli konci). Předponu dostávají jádra na `k` (B 83 %), `e`, `l`, `p`, `r`; jádra na `ch`, `d`, `s`, `a`, `y` skoro nikdy (1–12 %).
+Jádra na `ch` [se nestřídají vůbec](../../EXPERIMENTY.md#tri-podoby-jader-na-k-jadra-na-ch-bez-predpony) (99–100 % holé `ch…` po jakémkoli konci). Předponu dostávají jádra na `k` (B 83 %), `e`, `l`, `p`, `r`; jádra na `ch`, `d`, `s`, `a`, `y` skoro nikdy (1–12 %).
 
 **Co to není:** 97 % výskytů s `qo-` má jádro, které se vyskytuje i bez něj (B) — `qo-` tedy není pevná součást slova. A mění se začátek slova, ne volba slova: totéž jádro nese různé předpony podle souseda (odpověď na otázku z voynich.ninja, thread 6034).
 
 ## 2. Směr a spouštěč
 
-- **Směr je dopředný:** u téhož slova se `qo-` po `-y` objeví 3,15× častěji než jinak; opačně (konec slova podle začátku dalšího) jen 1,5×. Kalibrace: řečtina (pohyblivé ν, elize) vychází správně zpětně.
-- **Spouští tvar posledního znaku, ne konkrétní slovo:** poslední znak předchozího slova předpoví začátek dalšího 1,3–1,5× lépe než identita celého slova. V evropských jazycích je to naopak (0,28–0,58); jen řečtina s pravopisnými pravidly na hranici slov má 1,37. Zdvojení souhlásky ve staré římské italštině (*a llui*) spouštějí konkrétní slova (poměr 0,36) — to Voynich není.
+- **[Směr je dopředný](../../EXPERIMENTY.md#ktery-smer-meni-se-zacatek-dalsiho-slova-nebo-konec-predchoziho):** u téhož slova se `qo-` po `-y` objeví 3,15× častěji než jinak; opačně (konec slova podle začátku dalšího) jen 1,5×. Kalibrace: řečtina (pohyblivé ν, elize) vychází správně zpětně.
+- **[Spouští tvar posledního znaku, ne konkrétní slovo](../../EXPERIMENTY.md#rozhoduje-posledni-znak-nebo-to-jake-slovo-predchazi):** poslední znak předchozího slova předpoví začátek dalšího 1,3–1,5× lépe než identita celého slova. V evropských jazycích je to naopak (0,28–0,58); jen řečtina s pravopisnými pravidly na hranici slov má 1,37. Zdvojení souhlásky ve staré římské italštině (*a llui*) spouštějí konkrétní slova (poměr 0,36) — to Voynich není.
 
 ## 3. Jen uvnitř řádku
 
@@ -38,18 +38,18 @@ Přes konec řádku je celá tabulka plochá a vazba mezi slovy mizí (znak→zn
 
 ## 4. Popisky: výchozí tvar
 
-Jednoslovné popisky u obrázků nemají souseda. Jádra na `k` mají v popiscích tvar `ok-` v 92 % (zodiak 99 %, farmacie 88 %, lázně 92 %). A `o-` v popiscích dostávají zase jen jádra třídy `k/l/r/p/e` (69–100 %), ne jádra na `ch/d/s/a/y` (3–20 %). Je to tedy hláskové pravidlo třídy začátků, ne obecná značka jména.
+Jednoslovné [popisky](../../SIFRA.md#popisky) u obrázků nemají souseda. Jádra na `k` mají v popiscích tvar `ok-` v 92 % (zodiak 99 %, farmacie 88 %, lázně 92 %). A `o-` v popiscích dostávají zase jen jádra třídy `k/l/r/p/e` (69–100 %), ne jádra na `ch/d/s/a/y` (3–20 %). Je to tedy hláskové pravidlo třídy začátků, ne obecná značka jména.
 
 ## 5. Robustnost
 
-- **Nejisté mezery** přepisu (`,`) se chovají jako spoje uvnitř slova (vazba 489–559 mbit), jak ukázali Rozanova & Temerev (2026). Po rozdělení slov jen na jistých mezerách pravidlo platí stejně (`qo` po `-y` 3,88×).
-- **Krátké kousky** (`s ain` / `sain`, `r ain` / `rain`) mají mezeru nepovinnou a tvoří asi polovinu vazby přes mezeru. Mezi slovy o 5+ glyfech zůstává vazba 0,12 bitu, v jazycích 0,006–0,059.
-- **Písaři:** písaři 2 a 3 (různé ruce, lázně a recepty) mají tabulku skoro totožnou. A a B se liší v řádku po `-n`: v B po `-ain` přichází `o-`/`ch-` a `qo-` je potlačené, v A je `-n` neutrální (tento rozdíl zmiňují i Smith & Ponzi).
-- **Generátory:** žádný známý generátor nesmyslného textu (Naibbe, Timm–Schinner, slotové generátory) vazbu přes mezeru nevyrobí (0,006–0,009 bitu vs. 0,197; Rozanova & Temerev, Parisel).
+- **Nejisté mezery** přepisu (`,`) se chovají jako spoje uvnitř slova (vazba 489–559 mbit), jak ukázali Rozanova & Temerev (2026). [Po rozdělení slov jen na jistých mezerách](../../EXPERIMENTY.md#drzi-sev-i-na-jistych-mezerach-a-v-syrovem-prepisu) pravidlo platí stejně (`qo` po `-y` 3,88×).
+- **Krátké kousky** (`s ain` / `sain`, `r ain` / `rain`) [mají mezeru nepovinnou](../../EXPERIMENTY.md#nepovinne-mezery-u-kratkych-kousku) a tvoří asi polovinu vazby přes mezeru. Mezi slovy o 5+ glyfech zůstává vazba 0,12 bitu, v jazycích 0,006–0,059.
+- **Písaři:** [písaři 2 a 3 (různé ruce, lázně a recepty) mají tabulku skoro totožnou](../../EXPERIMENTY.md#je-sev-stejny-u-vsech-pisaru). A a B se liší v řádku po `-n`: v B po `-ain` přichází `o-`/`ch-` a `qo-` je potlačené, v A je `-n` neutrální (tento rozdíl zmiňují i Smith & Ponzi).
+- **Generátory:** [žádný známý generátor nesmyslného textu](../../EXPERIMENTY.md#vyrobi-sev-nektery-publikovany-generator) (Naibbe, Timm–Schinner, slotové generátory) vazbu přes mezeru nevyrobí (0,006–0,009 bitu vs. 0,197; Rozanova & Temerev, Parisel).
 
 ## 6. Italská obdoba
 
-Stará toskánština píše pomocné *i-* před slova začínající *s* + souhláskou jen po souhlásce. V dobových toskánských textech (1,28 mil. slov, 749 výskytů): po samohlásce 5 %, po *-n* 50 %, po *-r* 51 %, po *-d* 91 %. Stejný test v dalších jazycích:
+Stará toskánština píše pomocné *i-* před slova začínající *s* + souhláskou jen po souhlásce. V dobových toskánských textech (1,28 mil. slov, 749 výskytů): po samohlásce 5 %, po *-n* 50 %, po *-r* 51 %, po *-d* 91 %. [Stejný test v dalších jazycích](../../EXPERIMENTY.md#italska-obdoba-pomocna-samohlaska-podle-souseda):
 
 | jazyk | po souhlásce | po samohlásce |
 |---|---|---|
@@ -67,7 +67,7 @@ V iberských jazycích je *e-* trvalou součástí slova (*escuela*); podle sous
 
 ## 7. Koncové hlásky
 
-Mezi souhláskovými konci má Voynich 94–95 % `n/l/r/s/m` a skoro žádné `-s` (2–5 %) ani `-t`. Jazyky s množným číslem na *-s* (iberské, okcitánština, katalánština, francouzština, latina) mají *-s* v 14–23 % slov; germánské *-t* v 12–17 %. Souhláskové konce jen *n/l/r* má italorománština. Podíl souhláskových konců (50–60 %) je ale mnohem vyšší než v toskánském pravopisu (17 %) — sedělo by to na severoitalská nářečí, která odhazují koncové samohlásky po *n/l/r* (*can, mal, mar*). (Platí, jen pokud koncové glyfy odrážejí koncové hlásky.)
+[Mezi souhláskovými konci má Voynich 94–95 %](../../EXPERIMENTY.md#profil-koncu-slov-chybi-s-a-t) `n/l/r/s/m` a skoro žádné `-s` (2–5 %) ani `-t`. Jazyky s množným číslem na *-s* (iberské, okcitánština, katalánština, francouzština, latina) mají *-s* v 14–23 % slov; germánské *-t* v 12–17 %. Souhláskové konce jen *n/l/r* má italorománština. Podíl souhláskových konců (50–60 %) je ale mnohem vyšší než v toskánském pravopisu (17 %) — sedělo by to na [severoitalská nářečí, která odhazují koncové samohlásky](../../EXPERIMENTY.md#jsou-konce-n-l-r-odpadle-samohlasky-severoitalskeho-nareci) po *n/l/r* (*can, mal, mar*). (Platí, jen pokud koncové glyfy odrážejí koncové hlásky.)
 
 ## Závěr
 

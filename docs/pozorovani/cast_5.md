@@ -10,9 +10,11 @@ Obsah části: farmacie f89r2–f89v1 (ruka 1, A), herbář f90r1–f93v (ruka 1
 
 ### Úsek 1: f89r2 – f93r.10 (farmacie A, pak herbář A)
 
-**Popisky.** Na f89r2 skoro každý popisek začíná `o-`: `odory`, `opchosam`, `opcheor`, `otold`, `okol shol dy`, `opchoroiin`, `oporain`, `okshdchos`, `okain`, `ofakal`, `otalsy`, `otolarol` (f89r2.1–.34). Zbytek začíná `d-`, `s-`, `k-`, `y-`, `ch-`: `doly`, `saloiinsheol`, `korainy`, `sodar`, `cheys`, `cheody`, `yorain`, `ytarem`. Na f89v2 a f89v1 totéž: `okam`, `otory`, `opcheedey`, `opaloiiry`, `otaram`, `okoraldy`, `otoikhy`, `otchar`, `opol olaiin`, `opaldaiin`.
+**[Popisky](../../VLASTNOSTI.md#popisky-a-obrazky).** Na f89r2 skoro každý popisek začíná `o-`: `odory`, `opchosam`, `opcheor`, `otold`, `okol shol dy`, `opchoroiin`, `oporain`, `okshdchos`, `okain`, `ofakal`, `otalsy`, `otolarol` (f89r2.1–.34). Zbytek začíná `d-`, `s-`, `k-`, `y-`, `ch-`: `doly`, `saloiinsheol`, `korainy`, `sodar`, `cheys`, `cheody`, `yorain`, `ytarem`. Na f89v2 a f89v1 totéž: `okam`, `otory`, `opcheedey`, `opaloiiry`, `otaram`, `okoraldy`, `otoikhy`, `otchar`, `opol olaiin`, `opaldaiin`.
 
-**Popisek, který je i v textu.**
+![Popisky na f89r2, očíslované](../../images/popisky/f89r2.jpg)
+
+**[Popisek, který je i v textu](../../EXPERIMENTY.md#odkazuji-popisky-na-text-vlastni-stranky).**
 - `opcheor` (f89r2.5) stojí v textu téže stránky: `opcheor opcheol` (f89r2.22), hned se svým dvojčetem na `-ol`.
 - `cheody` (f89r2.19) je v textu f89r2.8 `oky cheody cheoky` a f89v1.13.
 - `sheol` (f89v2.5) je druhé slovo prvního odstavce téže stránky: `kosar sheol` (f89v2.7); jinde f89r2.22, f89v1.18, f90r1.8.
@@ -39,13 +41,13 @@ Popisky tedy nejsou zvláštní slovník; jsou to tatáž slova jako v textu, je
 
 **Osamělé `s`.** Stojí samo před `aiin`/`ain`/`oin`: `s aiin` (f89r2.25, .27, f89v2.7, .8), `os aiin` (f89v1.9), `s ain` (f89v1.11), `s oin` (f90r2.4, f90v2.2), `s oiiin` (f89r2.14). Stojí ale i před jinými slovy: `s ykeeody s cheey` (f90r2.2), `s ockhey` (f89r2.15), `s chol`, `s oteodal s ofchoshy` (f93r.2), a na konci řádku: `cheodaiin s` (f93r.7).
 
-**Konce řádků.** Slova na `-m` stojí nápadně často poslední: `daim` (f89r2.6), `dam` (f89v2.7), `chkam` (f89v2.10), `dar am` (f89v2.16), `okeom` (f89v2.21), `doigom` (f89r2.25), `qotam` (f89v1.10), `okam` (f90r1.9), `sam` (f90v2.2), `okeeom` (f90v2.3), `okeam` (f90v1.8). Ale ne výhradně: `sair dam chy for opodaiin dam sasy qodam` (f89v2.17, třikrát uvnitř), `chol dam qoeey` (f89v1.18), `daram` (f89v1.17), `chom` (f89v2.10), `sheom` (f90r1.5, f90v2.3), `dom` (f90r2.5).
+**[Konce řádků](../../EXPERIMENTY.md#am-a-g-na-konci-radku).** Slova na `-m` stojí nápadně často poslední: `daim` (f89r2.6), `dam` (f89v2.7), `chkam` (f89v2.10), `dar am` (f89v2.16), `okeom` (f89v2.21), `doigom` (f89r2.25), `qotam` (f89v1.10), `okam` (f90r1.9), `sam` (f90v2.2), `okeeom` (f90v2.3), `okeam` (f90v1.8). Ale ne výhradně: `sair dam chy for opodaiin dam sasy qodam` (f89v2.17, třikrát uvnitř), `chol dam qoeey` (f89v1.18), `daram` (f89v1.17), `chom` (f89v2.10), `sheom` (f90r1.5, f90v2.3), `dom` (f90r2.5).
 Slova na `-g` jsou v tomto úseku vždy poslední v řádku: `okcheeg` (f89r2.7), `dalg` (f89v1.16), `cthog` (f90r1.1), `chog` (f90v2.7), `ytchdg` (f93r.4).
 
 **Začátky odstavců a řádků.** První slovo odstavce má skoro vždy na začátku `p`, `k`, `t` (nebo `f`): `porachol` (f89r2.12), `kolches` (f89r2.22), `kosar` (f89v2.7), `koldal` (f89v1.5), `poleeol` (f90r1.1), `toealchs` (f90r2.1), `pcheor` (f90v1.1), `kodshol` (f93r.1). Výjimky: `qokcheody` (f89r2.6), `sor` (f89v2.15).
 Další řádky začínají nápadně často krátkým slovem typu souhláska + samohláska + `r/l/s`: `tol` (f89r2.8), `tos` (f89r2.14), `dor` (f89v1.6), `tor` (f89v1.10), `sal` (f89v1.17), `sar` (f89v1.19), `sol` (f89v1.20, f93r.4), `dar` (f89v2.21, f90r1.7), `dol` (f89v2.20), `kor` (f90r1.8), `kos` (f90v1.4), `tar` (f93r.6), `lor` (f93r.8); nebo `daiin`/`dain`/`dair`; nebo slovem na `y-`: `ycheo` (f89r2.15), `yokeeol` (f89r2.24), `ychey` (f89v2.9), `ykeey` (f89v1.14), `ytor` (f90r1.5), `ykodar` (f90r1.9), `ychor` (f90r2.5), `ykeeor` (f90v1.10), `ycham` (f93r.2).
 
-**Písmena `p` a `f` sedí v prvním řádku odstavce.** f89v2.7: `pdiin`, `qofoiin`, `qopdal`, `ofaiin`, `cfheol` v jednom řádku, v dalších třech řádcích odstavce žádné. f89v1.5: `sfal cfhey ofcheol opolsy qopol`. f89r2.12: `porachol … otolpchy … lkeopol`. f93r.1: `opalepam oepchksheey`. Výjimky uvnitř: `for opodaiin` (f89v2.17), `psheoepoain` (f89v2.19), `chocfhor … qofchol` (f90r1.4), `lpychol` (f90r1.5).
+**Písmena `p` a `f` sedí [v prvním řádku odstavce](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** f89v2.7: `pdiin`, `qofoiin`, `qopdal`, `ofaiin`, `cfheol` v jednom řádku, v dalších třech řádcích odstavce žádné. f89v1.5: `sfal cfhey ofcheol opolsy qopol`. f89r2.12: `porachol … otolpchy … lkeopol`. f93r.1: `opalepam oepchksheey`. Výjimky uvnitř: `for opodaiin` (f89v2.17), `psheoepoain` (f89v2.19), `chocfhor … qofchol` (f90r1.4), `lpychol` (f90r1.5).
 
 **Krátký řádek + gallows = nový odstavec bez mezery.** f90v2.4 `tchos oteey saiin okeeey` (krátký) a hned f90v2.5 `tcheody cpheal`. f90v1.6 `shctheo ror sheol ol kaiin` (krátký) a f90v1.7 `ksheodal … podai?hey`.
 
@@ -61,7 +63,7 @@ Další řádky začínají nápadně často krátkým slovem typu souhláska + 
 
 **f93v.** První řádek: `possheody qoteeo qoshocphy opchody opor opchy otchdal` – pět slov s `p`. Dále `qotody qotchol qocthody` (f93v.2), `qokchol qokchody chol chol` (f93v.4), `ckhol` pod `ckhol` (f93v.5/.6), `okchey cthey` (.8) nad `okchey cthol` (.9), `oky` třikrát (.2, .3). Zde se rozbíjí pravidlo o `-g`: `dchog` (f93v.5) a `dsheog` (f93v.8) stojí uvnitř řádku; `cthog` (f93v.2) na konci.
 
-**Přechod na ruku 3 / jazyk B (f94r) je v textu vidět od prvního řádku.**
+**Přechod na ruku 3 / [jazyk B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) (f94r) je v textu vidět od prvního řádku.**
 - `chdy` jako samostatné slovo, mnohokrát: f94r.8, .9, f94v.3, .11, .12; f95r1.2 `ol chdy chdy qokaiin shdy qokaiin chdy kol chdy qoty oky dan` (čtyřikrát v řádku); f95r2.6 `chdy chdy qokar okar qokar`.
 - konce `-edy`: `tchedy`, `dsheedy`, `olkeedy`, `cheedy`, `chedy`, `okeedy` (f94r.1, .4, .5).
 - `ol-` před `k`: `olkeedy`, `olkaiin`, `olkeody`, `olkain` (f94r.4, .5, .7).
@@ -75,7 +77,7 @@ Další řádky začínají nápadně často krátkým slovem typu souhláska + 
 
 **f95r1.** `chekaiin chekaiin chky chaiin` (f95r1.3), `olkain chey kain cholky chedy qokaiin chy kaiin ly` (f95r1.4), zrcadlo `daiin chckhy okaiin chckhy daiin` (f95r1.10); srov. `daiin chcthy chdy chckhy okaiin` (f94v.12). `chckhy` se drží i na f95r2: `chckhyfchy` (.1), `chckhy` (.2, .3), `chckhey` (.4). Dva řádky f95r2 začínají stejně: `daiin shody` (f95r2.2, .4).
 
-**Začátek řádku = běžné slovo s písmenem navíc?** Na B-stránkách stejné jádro s různým prvním písmenem, a to na začátku řádku: `tshedy` (f94v.1), `yshedy` (f94v.3), `dshedy` (f95r2.7), `kshedy` (f95r2.1), `ytshedy` (f95v1.4 uvnitř), `lshedy` (f95r1.6 uvnitř); `tchedy` (f94r.1, f95v1.4), `ykchedy` (f95r1.7); `tchdy` (f95r1.9), `dchdy` (f94v.4); `tchody` (f95v2.1, f95v1.3), `dchody` (f95v1.8); `tshey` (f95v1.9), `dshey` (f95v1.7). V A totéž: `tcheody` (f90v2.5), `dcheey` (f90v1.5), `dsheos` (f96v.4), `dsheeos` (f90r2.3), `dcheor` (f96r.12), `tchor` (f93r.19), `kchor` (f93r.22), `ychor` (f93r.28).
+**[Začátek řádku = běžné slovo s písmenem navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic)?** Na B-stránkách stejné jádro s různým prvním písmenem, a to na začátku řádku: `tshedy` (f94v.1), `yshedy` (f94v.3), `dshedy` (f95r2.7), `kshedy` (f95r2.1), `ytshedy` (f95v1.4 uvnitř), `lshedy` (f95r1.6 uvnitř); `tchedy` (f94r.1, f95v1.4), `ykchedy` (f95r1.7); `tchdy` (f95r1.9), `dchdy` (f94v.4); `tchody` (f95v2.1, f95v1.3), `dchody` (f95v1.8); `tshey` (f95v1.9), `dshey` (f95v1.7). V A totéž: `tcheody` (f90v2.5), `dcheey` (f90v1.5), `dsheos` (f96v.4), `dsheeos` (f90r2.3), `dcheor` (f96r.12), `tchor` (f93r.19), `kchor` (f93r.22), `ychor` (f93r.28).
 
 **f95v2.** Skoro samé `-ain/-aiin`: `archytaiin shekoiin okar or aiin chckhy okal otain okalody` (.3), `olkain qokan shar shekydy dain alkain okalaiin s` (.4), `okar olkaiin otalain okaiin ar` (.5). Podivné `kaipy` (.2).
 
@@ -88,6 +90,8 @@ Další řádky začínají nápadně často krátkým slovem typu souhláska + 
 ### Úsek 3: f99r – f100v.21 (farmacie A)
 
 **Popisky.** Zase převaha `o-`, hodně `-ol-`, `-ar-`: `okaradag`, `okar y`, `darar`, `okor`, `ralol`, `okary`, `okolo`, `otalam`, `otoldy`, `oparal`, `oaro`, `aloly` (f99r.1–.21).
+
+![Popisky na f99r, očíslované](../../images/popisky/f99r.jpg)
 - `otoldy` je popisek na f99r.14 i na f99v.2.
 - `oky` je popisek dvakrát na jedné stránce (f99r.4, .24).
 - dvojčata `yteold` (f99r.26) a `yteoldy` (f99r.45).
@@ -127,6 +131,8 @@ Další řádky začínají nápadně často krátkým slovem typu souhláska + 
 
 **Popisky f101v** jsou hra na `or/ar/ol/al`: `orar`, `otarar`, `oraram`, `arom`, `olaran`, `sairaly`/`soraly`, `otol`/`otoly`, `dokor`, `olkor`, `dolary`, `odor`. `okol` je popisek potřetí (f89r2.10, f101v.10, f102v2.7). `odor` je v textu f101r.10 a f89v2.20; `olkor` v textu f95r1.8.
 
+![Popisky na f101v, očíslované](../../images/popisky/f101v.jpg)
+
 **f101v text.** Uprostřed každého řádku díra (`???`). `or aiin or o or odam chor s aiin okor` (f101v.20), `chor or choror sy dorar okoraiin orolodain` (f101v.19) – shluk `or`. `dain` dvakrát v .21, konec `dydy`.
 
 **f102r1.** Popisek `ddardsh` (f102r1.12) a v odstavci pod ním řádek začínající `ddor` (f102r1.16); dvojité `dd` jsem jinde neviděl. `dor` končí f102r1.16, stojí v .15 a .14 má `daor`. `oteol qoteol` (f102r1.8), `qoteol` i v .3 a .14. Na konci řádků samostatné `sy` (f102r1.9), `dy` (f101r.7, f101v.22, f102v1.10, .11).
@@ -137,6 +143,8 @@ Další řádky začínají nápadně často krátkým slovem typu souhláska + 
 
 **f102v2.** Popisky `chor` a `cheor` (f102v2.4, .11) jsou holá běžná slova; `cheor` je v textu téže stránky (f102v2.32, .33, .39). Popisek `okeos` (.6) proti textu `okeeos` (.19), `qokeos` (.34). Popisek `okody` (.10) v textu f102r2.6, f101v.20. Popisek `otory` je na f102v2.8 i f89v2.11. Na f102v1 je popisek `okeody` dvakrát po sobě (.2, .3) a v textu f102v1.21, f102r2.9, f102v2.22. Popisek `os` (f102v2.29) v textu f102r1.15, f102v2.21, f102v1.8.
 Text: `okey okey shey okey oiees or eey` (f102v2.23), `okeeor cheey okeey sor eeey okey okey okeey qokeor` (f102v2.36). Druhý odstavec je odstavec slov na `-eor`: `qokeor` (.33, .36, .38), `okeeor` (.34, .36), `cheor` (.32, .33, .39), `sheeor`, `cheeor`, `ctheor`.
+
+![Popisky na f102v2, očíslované](../../images/popisky/f102v2.jpg)
 
 **Divné tvary.** `q` před `y`: `qykeeol` (f101r.10), `qykeod` (f101v.20), `qyoeey` (f102r2.17). `skeekyd`, `desey`, `eoikhy`, `sheshe`, `odiy`, `aithy`, `dairn`, `daiisaly`, `opchytcy`, `oraeep` a `cholp` (koncové `p`).
 
@@ -194,40 +202,40 @@ Divné konce: osamělé `g` (.6), `lchedr` (.7), `olpchesd` (.8), `qopchsd` (.18
 
 ## Co se opakuje
 
-1. **Totéž slovo dvakrát (i třikrát) za sebou.** `daiin daiin daiinody` (f89r2.8), `ykeey ykeey` (f89v1.14), `chol chol` (f93v.4, f101r.8), `chdy chdy` (f95r1.2, f95r2.6), `chekaiin chekaiin` (f95r1.3), `okolaiin okolaiin` (f99v.33), `okeol okeol` (f99v.38, f102v2.18), `okeey okeey` (f101r.4, f103v.27, f104v.44), `otaiin otaiin` (f101r.7, f104r.45), `oky oky` (f102r2.18), `okey okey` (f102v2.23, .36), `qokeey qokeey` (f103r.46, .48, .53, f103v.1), `qokeedy qokeedy` (f103r.45), `shedy shedy` (f103v.7), `otain otain` (f103v.15, .24), `qodaiin qodaiin` (f104r.4), `qotcheo qotcheo` (f104v.15), `qokol qokol` (f104v.11), `lcheedy lcheedy` (f104v.32), `otair otair` (f105v.30), `sheol sheol sheol` (f104v.27).
-2. **Slovo – jiné slovo – totéž slovo** (rámec): `qokol sheol qokol` (f89v1.18), `cheos qkhey cheos` (f90v1.10), `daiin qokor okoiin daiin` (f90r2.6), `daiin chckhy okaiin chckhy daiin` (f95r1.10), `shor s shor` (f99r.16), `sheeol daiin sheeol` (f101r.4), `dairin okeey okeey dairin` (f101r.4), `sho shody sho shol` (f101r.6), `dol shey dol sheey` (f102r2.18), `qokar okar qokar` (f95r2.6), `chedy cheedy chedy` (f104v.7).
+1. **[Totéž slovo dvakrát (i třikrát) za sebou](../../EXPERIMENTY.md#opakovane-dvojice-slov).** `daiin daiin daiinody` (f89r2.8), `ykeey ykeey` (f89v1.14), `chol chol` (f93v.4, f101r.8), `chdy chdy` (f95r1.2, f95r2.6), `chekaiin chekaiin` (f95r1.3), `okolaiin okolaiin` (f99v.33), `okeol okeol` (f99v.38, f102v2.18), `okeey okeey` (f101r.4, f103v.27, f104v.44), `otaiin otaiin` (f101r.7, f104r.45), `oky oky` (f102r2.18), `okey okey` (f102v2.23, .36), `qokeey qokeey` (f103r.46, .48, .53, f103v.1), `qokeedy qokeedy` (f103r.45), `shedy shedy` (f103v.7), `otain otain` (f103v.15, .24), `qodaiin qodaiin` (f104r.4), `qotcheo qotcheo` (f104v.15), `qokol qokol` (f104v.11), `lcheedy lcheedy` (f104v.32), `otair otair` (f105v.30), `sheol sheol sheol` (f104v.27).
+2. **[Slovo – jiné slovo – totéž slovo](../../EXPERIMENTY.md#opakovani-slova-ob-jedno-aba)** (rámec): `qokol sheol qokol` (f89v1.18), `cheos qkhey cheos` (f90v1.10), `daiin qokor okoiin daiin` (f90r2.6), `daiin chckhy okaiin chckhy daiin` (f95r1.10), `shor s shor` (f99r.16), `sheeol daiin sheeol` (f101r.4), `dairin okeey okeey dairin` (f101r.4), `sho shody sho shol` (f101r.6), `dol shey dol sheey` (f102r2.18), `qokar okar qokar` (f95r2.6), `chedy cheedy chedy` (f104v.7).
 3. **Řetězy téhož kmene s jiným začátkem a koncem** vedle sebe: `olkey okeol okey okeeol` (f89r2.13), `qokol okoly okoldy qokoly qokal okchol qokold` (f99r.30), `qokeeo okeey qokeey okesy qokeeo` (f99r.50), `okeol qokeol ctheol qokeol` (f99v.22), `ychedy qokedy okedy qokeey okey` (f103r.4).
 4. **Dvojslovné kousky**: `s aiin` (f89r2.25, f89v2.7, f99r.43, f99v.22, f101v.20, f103r.14, f104r.2, f105v.30); `or aiin` (f99v.34, .40, f101r.5, f103r.17, f104v.38, f105v.26); `dar am` (f89v2.16, f101r.3); `chey kain` (f95r1.4, f103r.25, .35); `chep ar` (f103r.2, .22); `lr ain` (f103r.49, f103v.13); `daiin shey` na začátku řádku (f103v.2, .7, .41); `daiin shody` na začátku řádku (f95r2.2, .4); `qotal shedy` (f103r.1, .39, f103v.20); `qotol sheedy` (f104v.17, .19).
-5. **Slova stránky.** `dal-` na f89v1; `sy` na f90v1; `chckhy` na f95r1/f95r2; `ksh` na f95v1; `sar` na f96v; `okeol` na f99r/v; `ol-` na f99v; `chol` na f100r; `chockh-` na f100v; `daiin`+`okeol` na f101r; `or` na f101v; `-eor` na f102v2; `-eody` v posledním odstavci f102v1; `shedy/qokeey` na f103r; `ot-` na f103v.21–.28; `qodaiin`, `okar` na f104r; `qot-ched-` na f104v; `ai-`, `yte-` na f105r; `-air`, `otaiin` na f105v.
-6. **Popisky se vracejí**: `otoldy` (f99r.14, f99v.2), `oky` (f99r.4, .24), `okol` (f89r2.10, f101v.10, f102v2.7), `otory` (f89v2.11, f102v2.8), `okeody` (f102v1.2, .3). A vracejí se v textu vedle: `opcheor` (f89r2.5 → .22), `sheol` (f89v2.5 → .7), `okeoly` (f99r.25 → .18), `doldam` (f99v.31 → .34), `cheor` (f102v2.11 → .32, .33, .39), `ddardsh` proti `ddor` (f102r1.12 → .16).
+5. **[Slova stránky](../../EXPERIMENTY.md#slovnik-stranek-pomaly-drift-nebo-obsah).** `dal-` na f89v1; `sy` na f90v1; `chckhy` na f95r1/f95r2; `ksh` na f95v1; `sar` na f96v; `okeol` na f99r/v; `ol-` na f99v; `chol` na f100r; `chockh-` na f100v; `daiin`+`okeol` na f101r; `or` na f101v; `-eor` na f102v2; `-eody` v posledním odstavci f102v1; `shedy/qokeey` na f103r; `ot-` na f103v.21–.28; `qodaiin`, `okar` na f104r; `qot-ched-` na f104v; `ai-`, `yte-` na f105r; `-air`, `otaiin` na f105v.
+6. **[Popisky se vracejí](../../EXPERIMENTY.md#odkazuji-popisky-na-text-vlastni-stranky)**: `otoldy` (f99r.14, f99v.2), `oky` (f99r.4, .24), `okol` (f89r2.10, f101v.10, f102v2.7), `otory` (f89v2.11, f102v2.8), `okeody` (f102v1.2, .3). A vracejí se v textu vedle: `opcheor` (f89r2.5 → .22), `sheol` (f89v2.5 → .7), `okeoly` (f99r.25 → .18), `doldam` (f99v.31 → .34), `cheor` (f102v2.11 → .32, .33, .39), `ddardsh` proti `ddor` (f102r1.12 → .16).
 
 ## Co se mění a kdy
 
-- **Ruka 1/A → ruka 3/B (f93v → f94r)**: změna viditelná od prvního řádku (`chdy`, `-edy`, `olk-`, `-air`; mizí `chol/sheol/cheor`). **B → A (f95v1 → f96r)**: stejně ostrá, opačným směrem. **A farmacie → B recepty (f102v1 → f103r)**: nejostřejší (`shedy`, `qokeey`, `qokain`, slova na `l-`, žádné popisky).
+- **Ruka 1/A → [ruka 3/B](../../PISARI.md#kdo-co-napsal) (f93v → f94r)**: změna viditelná od prvního řádku (`chdy`, `-edy`, `olk-`, `-air`; mizí `chol/sheol/cheor`). **B → A (f95v1 → f96r)**: stejně ostrá, opačným směrem. **A farmacie → B recepty (f102v1 → f103r)**: nejostřejší (`shedy`, `qokeey`, `qokain`, slova na `l-`, žádné popisky).
 - **Změna sekce beze změny ruky (farmacie → herbář, f89v1 → f90r1)**: slovník podobný, ale mizí `daiin` a popisky, řádky se zkracují, přibývá holé `-d`.
 - **Změna bez změny hlavičky**: f103r → f104r → f105v je jedna ruka, jeden jazyk, jedna sekce, a přece `shedy/qokeey/qokain` (f103r.27, .36) ustoupí `chedy/qot-/cheo-` (f104v.7, .15) a pak `-air/otaiin/ar/al` (f105v.12, .30). f104r navíc nese A-tvary (`yteeody`, `cheody`, `chodaiin`, f104r.2, .13, .15).
 - **Popisky**: na f89 a f99 převážně `o-`; na f100r `s-`/`ch-` (f100r.1–.11); na f100v `-chdy` a `-sy` (f100v.4–.9); na f101v `or/ar` (f101v.6–.12).
 - **Uvnitř odstavce**: první řádek má `p/f` a první slovo s gallows; další řádky začínají `d-`, `y-`, `s-`, `t-`, `o-`; poslední řádek je kratší a mívá nejpodivnější slova (f89r2.28, f99r.52, f100v.21, f105r.10).
 - **Uvnitř řádku**: první slovo mívá písmeno navíc (`d/t/y/k/s` před `ch/sh`); poslední slovo bývá na `-m`, samostatné `am`, `dy`, `sy`, nebo krátký kousek (`lo`, `lr`, `ro`, `rar`, `oly`).
-- **Koncovka kmene** (`qokeey` / `qokeedy` / `qokey` / `qokedy`; `okeol` / `okeey` / `okeody`): mění se uvnitř jednoho řádku bez viditelného důvodu (f103r.4, .36, f99r.29, f102v1.21). Místo jsem našel jen pro `-m` (konec řádku) a `-g` (většinou konec řádku).
+- **[Koncovka kmene](../../EXPERIMENTY.md#jak-volna-je-koncovka-pri-znamem-zbytku-slova)** (`qokeey` / `qokeedy` / `qokey` / `qokedy`; `okeol` / `okeey` / `okeody`): mění se uvnitř jednoho řádku bez viditelného důvodu (f103r.4, .36, f99r.29, f102v1.21). Místo jsem našel jen pro `-m` (konec řádku) a `-g` (většinou konec řádku).
 
 ## Hypotézy při čtení (kde držely, kde se rozbily)
 
-**H1: `p` a `f` patří do prvního řádku odstavce.** Držela na f89v2.7, f89v1.5, f93v.1, f99r.15, .28, .41, f100r.12, .22, f102r1.3, .8, f102r2.2, .8, f102v2.30, f102v1.7, .19. Dovolila mi číst jako začátek odstavce řádky bez mezery: f101r.7, f94v.8, f95v1.11 a všechny řádky na `p` v receptech. Rozbila se: `p/f` uvnitř odstavce f89v2.17, .19, f90r1.4, .5, f96r.9, f100r.23, f103r.2, .22, f103v.28, .33, f105v.11, .16, .21, .27; a odstavec bez `p/f`: f99v.10, .37, f89v2.15.
+**H1: `p` a `f` patří do [prvního řádku odstavce](../../EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** Držela na f89v2.7, f89v1.5, f93v.1, f99r.15, .28, .41, f100r.12, .22, f102r1.3, .8, f102r2.2, .8, f102v2.30, f102v1.7, .19. Dovolila mi číst jako začátek odstavce řádky bez mezery: f101r.7, f94v.8, f95v1.11 a všechny řádky na `p` v receptech. Rozbila se: `p/f` uvnitř odstavce f89v2.17, .19, f90r1.4, .5, f96r.9, f100r.23, f103r.2, .22, f103v.28, .33, f105v.11, .16, .21, .27; a odstavec bez `p/f`: f99v.10, .37, f89v2.15.
 
 **H2: krátký řádek = konec odstavce, a další řádek nese `p/f`, i když jím nezačíná.** Vznikla na f90v2.4/.5 a f90v1.6/.7. Držela velmi dobře v receptech: f103r.15/.16, .23/.24, f103v.11/.12, .36/.37, f104r.4/.5, .9/.10, .15/.16, .18/.19, .21/.22, .42/.43 a na f105v skoro bez výjimky (.4/.5, .7/.8, .13/.14, .17/.18, .24/.25, .28/.29, .31/.32). Rozbila se na f103r.34/.35, .39/.40, .42/.43, .44/.45.
 
-**H3: první slovo řádku je běžné slovo s písmenem navíc (`d/t/y/k/s` před `ch/sh`).** Držela: `tshedy/yshedy/dshedy/kshedy` (f94v.1, .3, f95r2.7, .1), `dcheor` vždy první (f96r.12, f99r.17, f100r.15), `dsheol` (f99r.29), `dsheor` (f100r.13), `ssheey/sshey/dsheey` (f103r.47, .50, .53, .54), `dcheol/dcheedy/dcheeoy/dsheey` (f104v.5, .16, .18, .25). Rozbila se: stejné tvary uvnitř řádku – `dchog` (f93v.5), `dsheog` (f93v.8), `dchy` (f90r1.5), `dshcheal` (f90v2.5), `dsheedy` (f94r.1), `dchdy` (f95v1.6), `dchdar` (f104v.16) – a `y-` slova jsou uvnitř řádku běžná (`ykeey` f99r.44, `ykol` f99r.18, `ykeedy` f103v.4). Navíc `dchdy`, `ykchdy` jsou i popisky (f100v.7, .8), kde žádný začátek řádku není. Takže sklon, ne pravidlo.
+**H3: [první slovo řádku je běžné slovo s písmenem navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) (`d/t/y/k/s` před `ch/sh`).** Držela: `tshedy/yshedy/dshedy/kshedy` (f94v.1, .3, f95r2.7, .1), `dcheor` vždy první (f96r.12, f99r.17, f100r.15), `dsheol` (f99r.29), `dsheor` (f100r.13), `ssheey/sshey/dsheey` (f103r.47, .50, .53, .54), `dcheol/dcheedy/dcheeoy/dsheey` (f104v.5, .16, .18, .25). Rozbila se: stejné tvary uvnitř řádku – `dchog` (f93v.5), `dsheog` (f93v.8), `dchy` (f90r1.5), `dshcheal` (f90v2.5), `dsheedy` (f94r.1), `dchdy` (f95v1.6), `dchdar` (f104v.16) – a `y-` slova jsou uvnitř řádku běžná (`ykeey` f99r.44, `ykol` f99r.18, `ykeedy` f103v.4). Navíc `dchdy`, `ykchdy` jsou i popisky (f100v.7, .8), kde žádný začátek řádku není. Takže sklon, ne pravidlo.
 
 **H4: uvnitř řádku se místo toho lepí `l-`.** V B: `lshey`, `lchey`, `lchedy`, `lshedy` uvnitř nebo na konci (f103v.34, .41, .43, f103r.53). Rozbila se: `lshee` (f95v1.13), `lsheody` (f105v.33), `lcheey` (f105v.9), `lksheey` (f105r.15), `lteedy` (f105r.17) začínají řádek.
 
-**H5: `-m` je značka konce řádku.** Držela ve velké většině (viz seznamy výše). Rozbila se: `dam` třikrát uvnitř f89v2.17, `dam` f93r.3, `okam` f103r.10, `qodam` f104r.13, `aram` f103v.25, `daiim` f105v.21, `pcheam` jako první slovo f103r.21. Slovo `dam` se zdá být výjimka, která umí stát kdekoli.
+**H5: `-m` je značka [konce řádku](../../EXPERIMENTY.md#am-a-g-na-konci-radku).** Držela ve velké většině (viz seznamy výše). Rozbila se: `dam` třikrát uvnitř f89v2.17, `dam` f93r.3, `okam` f103r.10, `qodam` f104r.13, `aram` f103v.25, `daiim` f105v.21, `pcheam` jako první slovo f103r.21. Slovo `dam` se zdá být výjimka, která umí stát kdekoli.
 
 **H6: `-g` je vždy poslední.** Držela v úseku 1 (f89r2.7, f89v1.16, f90r1.1, f90v2.7, f93r.4), f103r.35 (`lcheg`), f105v.6 (samotné `g`). Rozbila se na f93v.5, .8 (`dchog`, `dsheog` uvnitř) a f102r2.2 (`azg` druhé slovo).
 
 **H7: druhý řádek odstavce začíná `y-`.** Držela na f104v.1/.2, .12/.13, .32/.33, f105v.1/.2, .14/.15, .18/.19, .20/.21, f104r.34/.35, f105r.11/.12, f93r.1/.2. Rozbila se na f103r.1/.2 (`dain`), .5/.6 (`ocheey`), .13/.14 (`okain`), a v A častěji `d-` (f102r1.3/.4, .8/.9, f99r.15/.16).
 
-**H8: popisek je jiný druh slova než text.** Rozbila se hned: popisky jsou běžná textová slova (`dar`, `dam`, `chor`, `cheor`, `sheol`, `okol`, `otol`, `cheody`), f99r.35, .40, f102v2.4, .11, f89v2.5, f101v.3. Drží jen to, že popisky častěji začínají `o-` a skoro nikdy `qo-` (popisek na `qo-` jsem neviděl ani jeden).
+**H8: [popisek je jiný druh slova než text](../../EXPERIMENTY.md#jsou-popisky-z-castych-slov).** Rozbila se hned: popisky jsou běžná textová slova (`dar`, `dam`, `chor`, `cheor`, `sheol`, `okol`, `otol`, `cheody`), f99r.35, .40, f102v2.4, .11, f89v2.5, f101v.3. Drží jen to, že popisky častěji začínají `o-` a skoro nikdy `qo-` (popisek na `qo-` jsem neviděl ani jeden).
 
 **H9: `shedy`/`chedy` přichází po slově na `-ain/-aiin/-al`.** Držela často (f103r.1, .9, .13, .30), ale `shedy` stojí i po `-ey` a `ol` (f103r.5, .7, f103v.12), takže ne.
 

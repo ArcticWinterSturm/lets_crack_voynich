@@ -14,6 +14,8 @@ Druhá věc: na f75v jsou popisky 7–26 vedené jako „u postavy“. Ve skute�
 
 **Obrázek.** Shora vede šupinatá trubka do dlouhé nádrže s modrou vodou. Z nádrže visí deset sloupců, každý končí nad hlavou jedné ženy. Deset žen stojí po pás v zelené vodě v dlouhé kádi. V každém sloupci jsou dvě slova pod sebou, zleva: `okshy`/`saral`, `dokal`/`darol`, `daldy`/`dal shd`, `dalkar`/`qokal`, `dly`/`ory`, `oty`/`lchy`, `dary`/`dal`, `daldy`/`qoted`, `rkal`/`ykedy`, `olkchy`/`otoly`. Dole je druhý bazén, asi dvacet žen namačkaných ve vodě. Kolem něj: `otal opal`, `okeey lol`, `olol` nahoře, a vlevo pod sebou `ytedy`, `otedy`, `oteey`, `qotedy`. Na pravém okraji horního textu stojí jednotlivé znaky `s l l o r s`.
 
+![Stránka f75v: nádrž, deset sloupců nad ženami a dolní bazén](../../data/scans/f75v.jpg)
+
 **Text.** 323 slov, 77 označených. Popisky z téže stránky se v textu vracejí takto:
 
 | slovo | u čeho stojí na f75v | kde v textu f75v |
@@ -37,6 +39,8 @@ Nejhustší řádek je f75v.7: `qokal dal`, pak `otedy qotedy`. Čtyři popisky 
 
 **Obrázek.** Nahoře oblouk trubky s pěti výtoky dolů. Na levém konci stojí žena v rouře a drží ústí trubky, na pravém konci druhá žena ve válcové kádi drží druhý konec. Z výtoků teče různé: modrá voda, červené chuchvalce, tečky. Popisky nahoře: `darchdar` u levé ženy, `olkchs`, `otedy`, `otork`, `otol`, `dchdy`, `soral` u výtoků, `dotedy` u pravé ženy. Uprostřed vlevo třetí žena sedí v rozvětvené trubce se čtyřmi ústími (`otchdy`), dole čtvrtá žena v kádi drží modrou kouli, pod ní šupinatý útvar a déšť (`otolaiin o`).
 
+![Stránka f77r: oblouk trubky s pěti výtoky a ženy v kádích](../../data/scans/f77r.jpg)
+
 **Text.** 321 slov, 71 označených.
 
 | slovo | u čeho stojí na f77r | kde v textu f77r |
@@ -54,6 +58,8 @@ Označená slova z jiných stránek: `shedy` 12×, `qotedy` 9× (f77r.10, 14, 20
 
 **Obrázek.** Nahoře tři ženy spojené vodorovnou trubkou: levá stojí v kádi a drží konec trubky, prostřední stojí nad modrou tůní a drží trubku oběma rukama, pravá sedí ve vlnách. Trubka má dva výtoky dolů. Popisky: `okain y kal` nad levou ženou, `otol shedy` pod trubkou vlevo, `olkeedal`, `otolor`, `orchedal` vpravo nahoře. Pod tím čtyři jednotlivé ženy po stranách textu, každá ve své nádobě s trubkou: vlevo dvě (`saroral`, jedna má vysokou čelenku), vpravo dvě (`okalo` u ženy se svinutou trubkou; dole žena v zelené kádi pod mrakem).
 
+![Stránka f77v: tři ženy s trubkou a čtyři ženy v nádobách](../../data/scans/f77v.jpg)
+
 **Text.** 321 slov, 93 označených. Nejhustší stránka z mých čtyř.
 
 | slovo | u čeho stojí na f77v | kde v textu f77v |
@@ -68,6 +74,8 @@ Označená slova z jiných stránek: `qokal` 17× (popisek sloupce 4 na f75v), `
 ## f78r
 
 **Obrázek.** Nahoře dva šupinaté kužely (vlevo a vpravo), z každého vede řada válcových článků s červeným vnitřkem; obě řady se spojí a voda teče dolů do horního kulatého bazénu se zelenou vodou, kde je osm žen. Z něj teče modrý pramen do dolního bazénu, kde je devět žen. Popisky: `okchdldlo` u levého kuželu, `okchdy` u pravého, `dar aloifhy` a `dchedaly` u svislých článků, `otarodlay orory` pod horním bazénem, `okaral` u pramene nad dolním bazénem. U žen popisek není žádný.
+
+![Stránka f78r: dva šupinaté kužely, trubky a dva bazény se ženami](../../data/scans/f78r.jpg)
 
 **Text.** 287 slov, 72 označených.
 
@@ -98,7 +106,7 @@ Tohle je nejlepší řádek, který mám. Dvě slova z horní kresby vedle sebe,
 
 → `sor` [postava zodiaku] [popisek f69r] `qokeedy` [trubka f78r] [pod trubkou, tato stránka] `chedy` [sloupec nad ženou f75v] `chedy qokey lshedy` [sloupec nad ženou f75v]
 
-Šest z dvanácti slov je označených. Vyjde „trubka, trubka, žena, žena“ proložené slovem `chedy`. Věty to nedělá: není tu nic, co by říkalo, co se s trubkou a ženou děje. Slova mezi nimi (`chedy`, `qokeedy`, `qokey`) jsou tři nejběžnější slova celé podoby B a stojí stejně mezi čímkoli.
+Šest z dvanácti slov je označených. Vyjde „trubka, trubka, žena, žena“ proložené slovem `chedy`. Věty to nedělá: není tu nic, co by říkalo, co se s trubkou a ženou děje. Slova mezi nimi (`chedy`, `qokeedy`, `qokey`) jsou tři nejběžnější slova celé [podoby B](../../RUKOPIS.md#dve-podoby-textu-a-a-b) a stojí stejně mezi čímkoli.
 
 **f77v.33** (vedle ženy v zelené kádi dole)
 
@@ -106,7 +114,7 @@ Tohle je nejlepší řádek, který mám. Dvě slova z horní kresby vedle sebe,
 
 → `qokaiin cheky rar chedy` [sloupec nad ženou] [trubka] `y qotal` [sloupec nad ženou] `rain`
 
-`qokal dar` a hned `qotal dal`: dvakrát stejná stavba, `qo` + vysoký znak + `al`, pak `da` + `r`/`l`. Vypadá to jako jedna dvojice slov řečená dvakrát s obměnou znaků, které projekt zná jako zaměnitelné (`k`/`t`) nebo sousední (`r`/`l`). Jestli `dar` je trubka a `dal` žena, rozdíl mezi nimi je jeden tah na konci. To sedí spíš na dvě podoby jednoho slova než na dvě věci.
+`qokal dar` a hned `qotal dal`: dvakrát stejná stavba, `qo` + vysoký znak + `al`, pak `da` + `r`/`l`. Vypadá to jako jedna dvojice slov řečená dvakrát s obměnou znaků, které projekt zná jako [zaměnitelné](../../EXPERIMENTY.md#ktere-dvojice-znaku-jsou-zamenitelne) (`k`/`t`) nebo sousední (`r`/`l`). Jestli `dar` je trubka a `dal` žena, rozdíl mezi nimi je jeden tah na konci. To sedí spíš na dvě podoby jednoho slova než na dvě věci.
 
 **f77r.14 a f77r.27** (vedle levé ženy s trubkou)
 
@@ -123,7 +131,7 @@ Rámec `…aiin shedy qokeedy qotedy` se vrací doslova po třinácti řádcích
 
 → [postava f84r] `qokeedy qopchedy qokaly` [článek trubky, tato stránka] [trubka f83v] `o keeal am`
 
-`dshedy` je na f78r třikrát a pokaždé první v řádku; v celých lázních je první v řádku 18× z 19. Je to `shedy` s písmenem, které se přidává na začátek řádku. „Postava z f84r“ je tedy poloha v řádku, ne věc. `dar` na téže stránce stojí u trubky, ale v textu je zrovna u dolního bazénu, daleko od ní.
+`dshedy` je na f78r třikrát a pokaždé první v řádku; v celých lázních je první v řádku 18× z 19. Je to `shedy` s písmenem, [které se přidává na začátek řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic). „Postava z f84r“ je tedy poloha v řádku, ne věc. `dar` na téže stránce stojí u trubky, ale v textu je zrovna u dolního bazénu, daleko od ní.
 
 ## Hypotézy o významu slov
 
@@ -135,7 +143,7 @@ Stav: nedrží.
 **`qokal` (a `okal`) = žena, postava.**
 Pro: popisek nad ženou na f75v, `okal` u postavy na f82r; na f77v 17×, kde je sedm žen, každá u své trubky; `qokal dar` by bylo „žena u trubky“ (f77v.22, f77v.33, f77v.41, f75v.12, f75v.38).
 Proti: na f78r je 17 žen a `qokal` jednou. Na f75v je asi 30 žen a `qokal` 6×. Na f76v ani jednou. `qokal dar` stojí i v herbáři (f39r.16), `qokal dal` v receptech (f103r.41) a v herbáři (f54v.10). Počet slova nejde za počtem postav.
-Stav: nedrží jako „žena“. Hromadění na f77v je skutečné, ale shlukování častých slov po stránkách projekt zná i bez kreseb.
+Stav: nedrží jako „žena“. Hromadění na f77v je skutečné, ale [shlukování častých slov po stránkách](../../EXPERIMENTY.md#shlukuji-se-casta-slova) projekt zná i bez kreseb.
 
 **`dal` = žena, `dar` = trubka.**
 Pro: `dal` nad ženou (f75v, dvakrát), `dar` u trubky (f78r); dvojice `qokal dar` a `qokal dal`.
@@ -166,7 +174,7 @@ Co z nápadu zbylo: dvě místa, kde se slovo blízké popisku na své stránce 
 
 ## Co by stálo za to spočítat
 
-1. **Sloučit podoby a zkusit to znovu.** Brát `otedy`, `qotedy`, `ytedy`, `dotedy` jako jedno slovo (začátek pryč) a zeptat se, jestli je slovo popisku na své stránce častější než na ostatních stránkách téhož archu. Arch jako kontrola je nutný, protože slovník jde za archem.
+1. **Sloučit podoby a zkusit to znovu.** Brát `otedy`, `qotedy`, `ytedy`, `dotedy` jako jedno slovo (začátek pryč) a zeptat se, jestli je slovo popisku na své stránce častější než na ostatních stránkách téhož archu. [Arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) jako kontrola je nutný, protože slovník jde za archem.
 2. **Běžná proti vzácným.** Rozdělit popisky podle toho, jak časté je slovo v knize. Jestli se na vlastní stránce vracejí jen ta častá, je celý přebytek „popisek na své stránce“ jen shlukování častých slov.
 3. **Poloha v řádku.** U každého popiskového slova podíl výskytů na začátku a na konci řádku. Slova jako `lol`, `dshedy`, `sal`, `daiin` z čtení „přes věci“ vyřadit předem.
 4. **Počet postav proti počtu slova.** Na dvaceti stránkách lázní ručně spočítat ženy a trubky a porovnat s počtem `qokal`, `okal`, `dal`, `dar`, `shedy`. Na mých čtyřech stránkách to nesedí; dvacet stránek řekne, jestli je to pravidlo.

@@ -4,12 +4,12 @@ Podklad: `VLASTNOSTI.md`, `docs/FAKTA.md` (celé), `data/JAZYKY.md`, `docs/grama
 
 ## 0. Co říkám předem
 
-Žádná stavba jazyka sama nedá omezení 3 (nulová návaznost slov). Důvod je obecný: jakýkoli zápis, který převádí text v pořadí řeči jednotku po jednotce a vždy stejně, návaznost zachová, ať je jednotkou slovo, slabika, hláska nebo morfém. Menší jednotky ji dokonce mají silnější (slabiky 0,45–0,59, písmena 0,58; FAKTA L, F9). Směr „jednotky menší než slovo“ tedy omezení 3 zhoršuje, ne zlepšuje.
+Žádná stavba jazyka sama nedá omezení 3 (nulová návaznost slov). Důvod je obecný: jakýkoli zápis, který převádí text v pořadí řeči jednotku po jednotce a vždy stejně, návaznost zachová, ať je jednotkou slovo, slabika, hláska nebo morfém. Menší jednotky ji dokonce mají silnější (slabiky 0,45–0,59, písmena 0,58; [FAKTA L](../FAKTA.md#l-sifry-a-generatory-co-se-zkouselo), F9). Směr „jednotky menší než slovo“ tedy omezení 3 zhoršuje, ne zlepšuje.
 
 Zbývá pět cest, jak může být pod textem jazyk a návaznost přesto nevyjde. Každý kandidát níže používá jednu z nich a píšu kterou.
 
 - **C1, zdroj bez skladby.** Text je výčet jednoslovných položek v libovolném pořadí. Skutečné výčty návaznost mají (F11), takže pořadí by muselo být opravdu libovolné.
-- **C2, volná volba zápisu rozložená přes víc přihrádek.** Táž jednotka jazyka má mnoho zápisů a písař volí podle švu, řádku a zvyku archu. Návaznost tím nezmizí, jen se schová: žádná jednotlivá přihrádka ji neukáže a na celých slovech je vzorek moc řídký. F2 (jádra 0,001) říká, že identita nesmí sedět v jádru samotném.
+- **C2, volná volba zápisu rozložená přes víc přihrádek.** Táž jednotka jazyka má mnoho zápisů a písař volí podle [švu](../../VLASTNOSTI.md#sev-mezi-slovy), řádku a zvyku archu. Návaznost tím nezmizí, jen se schová: žádná jednotlivá přihrádka ji neukáže a na celých slovech je vzorek moc řídký. F2 (jádra 0,001) říká, že identita nesmí sedět v jádru samotném.
 - **C3, výplň.** Většina slov nenese nic a je volena pro zvuk nebo vzhled. F13 vylučuje verzi „častá slova jsou výplň“; zbývá verze, kde se výplň od textu neliší četností.
 - **C4, pořadí rozbité na vzdálenost větší než 12 slov.** Slova se nepíšou v pořadí řeči (opis z lístků, z tabulky, z předlohy s neznámým směrem čtení). E15 a F16 vylučují mřížku a krátké vzdálenosti.
 - **C5, slovo není jednotka jazyka, ale samostatný záznam** (číslo, kód, značka vlastnosti). Pak jazyk není v pořadí slov, ale uvnitř slova.
@@ -33,11 +33,11 @@ slabika ma:  [ ] [ ] [ch][edy]   nebo  [ ] [ ] [sh][edy]  nebo  [ ] [ ] [ch][eed
 
 To je ilustrace principu, ne čtení.
 
-**Omezení.** 1 ano (tabulka je navržená jako mřížka, proto je plná). 2 ano (slabika = slovo, jako čínština v pinyinu). 4 ano: tatáž věta se nikdy nenapíše dvakrát stejně, dlouhé řetězce znaků se přitom opakují, protože inventář je malý. 5 ano: obliba tvarů je zvyk pracovní dávky. 6 ano: tvar na začátku a konci řádku a vyhýbání se tvaru nad sebou jsou přesně kaligrafické zvyky tohoto typu. 7 ano: mezera je za slabikou, slovo jazyka hranici nemá. 8 ano: popisek je pár slabik bez ozdob. **3 jen cestou C2 a jen zdánlivě**: návaznost slabik (asi 0,5 bitu) v textu zůstává, jen ji měření na 8 tisících typech nevidí. Kandidát tedy padá, pokud je vidět nemá ani po sloučení tvarů. F2 (jádra 0,001) a F9 (žádný jednotlivý rys) už říkají, že sloučení podle jedné přihrádky nestačí. Šev (D1) nevysvětluje, musí být přidán jako pravidlo volby tvaru.
+**Omezení.** 1 ano (tabulka je navržená jako mřížka, proto je plná). 2 ano (slabika = slovo, jako čínština v pinyinu). 4 ano: tatáž věta se nikdy nenapíše dvakrát stejně, dlouhé řetězce znaků se přitom opakují, protože inventář je malý. 5 ano: obliba tvarů je zvyk pracovní dávky. 6 ano: tvar na začátku a konci řádku a vyhýbání se tvaru nad sebou jsou přesně kaligrafické zvyky tohoto typu. 7 ano: mezera je za slabikou, slovo jazyka hranici nemá. 8 ano: [popisek](../../VLASTNOSTI.md#popisky-a-obrazky) je pár slabik bez ozdob. **3 jen cestou C2 a jen zdánlivě**: návaznost slabik (asi 0,5 bitu) v textu zůstává, jen ji měření na 8 tisících typech nevidí. Kandidát tedy padá, pokud je vidět nemá ani po sloučení tvarů. F2 (jádra 0,001) a F9 (žádný jednotlivý rys) už říkají, že sloučení podle jedné přihrádky nestačí. [Šev](../../VLASTNOSTI.md#sev-mezi-slovy) (D1) nevysvětluje, musí být přidán jako pravidlo volby tvaru.
 
 **Jazyk a cesta.** Jakýkoli; nejlevněji italština nebo němčina psaná po slabikách. Japonština sama v dosahu není. Je to princip, na který může přijít jeden člověk, který chce, aby text vypadal bohatě.
 
-**Test.** Hledání skryté třídy s kontrolou na odloženém vzorku. Typy slov rozdělit do K tříd (K = 20, 40, 80) výměnným algoritmem, který maximalizuje vzájemnou informaci sousedních tříd na liché polovině stránek; změřit ji na sudé polovině a odečíst hodnotu pro slova zamíchaná uvnitř řádku. Třída smí záviset jen na středu slova (jádro, řada `e`, `d`), nesmí vidět první přihrádku ani poslední znak, jinak najde šev. Jazyk pod volnými tvary dá na odloženém vzorku nejméně 0,15 bitu; generátor nulu. Kalibrace: stáhnout Man'yōshū, knihy 5, 14, 15, 17–20 v původním zápisu znaky (tyto knihy jsou psané slabičně), jedno „slovo“ = jeden znak; a italský text zašifrovaný tabulkou Naibbe (Greshko 2025).
+**Test.** Hledání skryté třídy s kontrolou na odloženém vzorku. Typy slov rozdělit do K tříd (K = 20, 40, 80) výměnným algoritmem, který maximalizuje vzájemnou informaci sousedních tříd na liché polovině stránek; změřit ji na sudé polovině a odečíst hodnotu pro slova zamíchaná uvnitř řádku. Třída smí záviset jen na středu slova (jádro, řada `e`, `d`), nesmí vidět první přihrádku ani poslední znak, jinak najde šev. Jazyk pod volnými tvary dá na odloženém vzorku nejméně 0,15 bitu; generátor nulu. Kalibrace: stáhnout Man'yōshū, knihy 5, 14, 15, 17–20 v původním zápisu znaky (tyto knihy jsou psané slabičně), jedno „slovo“ = jeden znak; a italský text zašifrovaný tabulkou [Naibbe](../../HYPOTEZY.md#rozvlacna-sifra-naibbe-a-dva-kralykovy-navrhy) (Greshko 2025).
 
 ### 2. Zkrácený zápis slova (začátek + třída konce) nad výčtem bez vět
 
@@ -51,7 +51,7 @@ foliorum  → [fo]    + třída -m   → [ ][ ][ch] [e][d][y]
 rute      → [ru]    + třída -e   → [q][o][k]  [ee][ ][y]
 ```
 
-**Omezení.** 1 ano. 2 ano. 6 a 7 částečně. 4 ano, je-li koncovka volná. **3 cestou C1**: projekt už změřil 16 z 21 (`head_ciphers.py`), ale jen nad seznamem zamíchaným po 300 slovech; nad souvislým textem 0,11–0,78. Skutečný receptář má návaznost 0,35–0,56. Kandidát tedy stojí na tom, zda existuje výčet bez pořadí, a to žádný skutečný žánr není (oddíl C).
+**Omezení.** 1 ano. 2 ano. 6 a 7 částečně. 4 ano, je-li koncovka volná. **3 cestou C1**: projekt už [změřil 16 z 21](../../EXPERIMENTY.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (`head_ciphers.py`), ale jen nad seznamem zamíchaným po 300 slovech; nad souvislým textem 0,11–0,78. Skutečný receptář má návaznost 0,35–0,56. Kandidát tedy stojí na tom, zda existuje výčet bez pořadí, a to žádný skutečný žánr není (oddíl C).
 
 **Jazyk a cesta.** Latina nebo italština, severní Itálie, lékařské prostředí. Nejméně exotické.
 
@@ -73,7 +73,7 @@ rgyal  [ ][r][g][y][a][l]
 
 Proti Voynichu: `[q][o][l][k][ch][e][d][y]`; `k` → `ok` → `qok` podle posledního znaku předchozího slova (D2) je stejný druh pravidla jako `gi/kyi/gyi`.
 
-**Omezení.** 1 ano. 2 ano (tibetština ve Wylieho přepisu má v korpusu pevnost pozic vysokou a šev 0,25, FAKTA M). Šev řízený znakem a směrem dopředu ano (D5, D6). 7 ano. **3 ne**: tibetština projde jen 6 z 18 a návaznost slabik má silnou. **4 ne**: překladová literatura je plná formulí. Šev v tibetštině nese deset částic; ve Voynichu ho nesou i slova, která se vyskytnou jednou (D7), a to typ „částice“ vylučuje a nechává jen typ „přeskok souhlásky“ jako v korejštině.
+**Omezení.** 1 ano. 2 ano (tibetština ve Wylieho přepisu má v korpusu pevnost pozic vysokou a šev 0,25, [FAKTA M](../FAKTA.md#m-sito-faktu-scripts-facts-py-tests-test-facts-py)). Šev řízený znakem a směrem dopředu ano (D5, D6). 7 ano. **3 ne**: tibetština projde jen 6 z 18 a návaznost slabik má silnou. **4 ne**: překladová literatura je plná formulí. Šev v tibetštině nese deset částic; ve Voynichu ho nesou i slova, která se vyskytnou jednou (D7), a to typ „částice“ vylučuje a nechává jen typ „přeskok souhlásky“ jako v korejštině.
 
 **Jazyk a cesta.** Tibetština ani korejština v Evropě nejsou. Princip slabičného bloku s přihrádkami mohl vidět františkán nebo kupec na cestě k chánům ('Phags-pa je na mongolských pečetích a paizách). Jazyk pod tím by musel být jednoslabičný, nebo by písař dělil na slabiky evropský jazyk.
 
@@ -111,7 +111,7 @@ wa-r-rabw    [wa][l][rabw][ ]        →  [q][o][l] jádro konec
 
 ### 6. Aglutinační jazyk se samohláskovou harmonií (typ kypčacká turečtina, maďarština)
 
-**Skutečný vzor.** Turkické slovo je řada míst bez výjimek: `at-lar-ımız-da` „u našich koní“. Přípony mají dvě řady podle kmene (přední a zadní); to by byly řady `-edy/-ey/-eey` proti `-ain/-al/-ar/-ol/-or`, které se podle gramatiky lázní uvnitř slova skoro vylučují. Kumánština je v italském dosahu doložená (*Codex Cumanicus*, janovští kupci a františkáni na Krymu), tatarských otroků bylo v Janově a Benátkách hodně; maďarština měla vlastní písmo se slitky a vynechanými samohláskami.
+**Skutečný vzor.** Turkické slovo je řada míst bez výjimek: `at-lar-ımız-da` „u našich koní“. Přípony mají dvě řady podle kmene (přední a zadní); to by byly řady `-edy/-ey/-eey` proti `-ain/-al/-ar/-ol/-or`, které se podle [gramatiky lázní](../gramatika/lazne_ruka2.md) uvnitř slova skoro vylučují. Kumánština je v italském dosahu doložená (*Codex Cumanicus*, janovští kupci a františkáni na Krymu), tatarských otroků bylo v Janově a Benátkách hodně; maďarština měla vlastní písmo se slitky a vynechanými samohláskami.
 
 **Jak se píše věta.** Kypčacky *otnı suvğa salıp qaynatğıl*, „bylinu dej do vody a svař“ (bylina-AK voda-DAT dát-KONV vařit-KAUS-IMP):
 
@@ -128,7 +128,7 @@ qayna-t-ğıl  [qayna][t][ğıl]
 
 ### 7. Slovo jako číslo v písmenné soustavě s pevnými místy (kódová kniha)
 
-**Skutečný vzor.** Řecké a hebrejské písmenné číslice: jiná písmena pro jednotky, desítky, stovky, každé jen na svém místě; `͵ατμε` = 1345 je `[͵α][τ][μ][ε]`. Cisterciácké číslice (13.–15. století) skládají číslo do 9999 z jedné značky se čtyřmi místy. Římské číslice už projekt měřil: trefí bity na znak, počet konců, zisk slova 0,000 a 9 bitů na slovo, tedy to, co žádný jazyk.
+**Skutečný vzor.** Řecké a hebrejské písmenné číslice: jiná písmena pro jednotky, desítky, stovky, každé jen na svém místě; `͵ατμε` = 1345 je `[͵α][τ][μ][ε]`. Cisterciácké číslice (13.–15. století) skládají číslo do 9999 z jedné značky se čtyřmi místy. [Římské číslice už projekt měřil](../../EXPERIMENTY.md#text-z-cisel-psanych-rimskymi-cislicemi): trefí bity na znak, počet konců, zisk slova 0,000 a 9 bitů na slovo, tedy to, co žádný jazyk.
 
 **Omezení.** 2 ano. 1 ano (mřížka je plná z definice). C5 ano (častá čísla nejsou kratší). 8 ano (totéž číslo u různých věcí je přirozené). 3 cestou C5. **Proti:** místa čísla jsou na sobě skoro nezávislá, ve Voynichu jádro říká o koncovce 0,85 bitu (G10). Jazyk by pod tím byl jen přes kódovou knihu a ta píše totéž vždy stejně (padá na 4), ledaže má na slovo víc čísel. Z hlavy to nejde.
 
@@ -160,7 +160,7 @@ Ve skutečném jazyce takový žánr neznám. Nejblíž jsou:
 - **Jeden sloupec dvojjazyčného slovníku** řazeného podle druhého jazyka: pořadí je pro psaný jazyk náhodné. Slova se neopakují, shluky po arších nevzniknou.
 - **Paměťové verše ze zkrácených slov** (*Cisiojanus*: slabiky jmen svatých, jedna na den): ve střední Evropě 15. století běžné, slova jsou useknuté začátky nesouvisejících jmen. Krátké texty; délku rukopisu nevysvětlí.
 - **Zaříkání a jména andělů:** změřeno, nepodobá se (FAKTA L).
-- **Výstup losování:** geomancie má 16 figur vzniklých náhodným tečkováním, knihy losů, lullovská kola (tři soustředné kruhy písmen dávají slovo jako tři přihrádky; otočné kruhy v rukopise nakreslené jsou). To je jediný dobový žánr, kde nezávislost sousedů plyne z postupu. Není to jazyk; je to dobová podoba generátoru bez obsahu.
+- **Výstup losování:** geomancie má 16 figur vzniklých náhodným tečkováním, knihy losů, lullovská kola (tři soustředné kruhy písmen dávají slovo jako tři přihrádky; [otočné kruhy v rukopise](../pozorovani/f57v_kotouc.md) nakreslené jsou). To je jediný dobový žánr, kde nezávislost sousedů plyne z postupu. Není to jazyk; je to dobová podoba generátoru bez obsahu.
 
 Plausibilní je tedy jen poslední a ten zadání vylučuje.
 

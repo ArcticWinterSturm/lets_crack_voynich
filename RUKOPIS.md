@@ -10,7 +10,7 @@ Kniha psaná neznámým písmem, kterou nikdo nepřečetl. Leží v knihovně vz
 - **Stáří:** radiokarbonové datování pergamenu (2009) dalo roky 1404–1438. Písmo a číslování složek odpovídají 15. století.
 - **Kde vznikl:** neví se. Kresby (hradby s cimbuřím ve tvaru vlaštovčího ocasu, oblečení) ukazují na severní Itálii nebo její okolí.
 - **Kdo ho psal:** pět písařů; podrobně v `PISARI.md`.
-- **Rozsah textu:** asi 35 tisíc slov. Písmo je plynulé a skoro bez oprav.
+- **Rozsah textu:** asi 35 tisíc slov. Písmo je plynulé a [skoro bez oprav](docs/pozorovani/opravy.md).
 
 ## Co v něm je
 
@@ -20,7 +20,7 @@ Podle kreseb se kniha dělí na oddíly. Názvy jsou pracovní; co v oddílech o
 
 ![f9v, herbář](data/scans/f9v.jpg)
 
-**Lázně.** Nahé postavy v kádích a bazénech propojených trubkami, s popisky u postav.
+**Lázně.** Nahé postavy v kádích a bazénech propojených trubkami, s [popisky u postav](VLASTNOSTI.md#popisky-a-obrazky).
 
 ![f78r, lázně](data/scans/f78r.jpg)
 
@@ -28,7 +28,7 @@ Podle kreseb se kniha dělí na oddíly. Názvy jsou pracovní; co v oddílech o
 
 ![f67r, kruhový diagram](data/scans/f67r.jpg)
 
-**Farmacie.** Nádoby a vedle nich kořeny a listy, u každého kousku slovo.
+**Farmacie.** Nádoby a vedle nich kořeny a listy, [u každého kousku slovo](docs/popisky/f88r.md).
 
 ![f88r, farmacie](data/scans/f88r.jpg)
 
@@ -50,7 +50,7 @@ Rudolf II. tedy rukopis nanejvýš koupil. Vznikl o 150 let dřív, takže podvr
 
 ## Kdo ho zkoušel přečíst
 
-Skoro každý, kdo se o šifry zajímal. Filolog William Newbold oznámil roku 1921 rozluštění přes mikroskopické tahy v písmenech; ukázalo se, že četl praskliny v inkoustu. Rukopisem se zabývali přední vojenští kryptologové 20. století (William Friedman, John Tiltman) a nerozlomili ho. Prescott Currier si v 70. letech všiml, že text má dvě podoby, kterým se dodnes říká „jazyk“ A a B. Lisa Fagin Davis roku 2020 rozlišila podle tvaru písma pět písařů. Každých pár let někdo ohlásí rozluštění; žádné neprošlo kontrolou ostatních.
+Skoro každý, kdo se o šifry zajímal. Filolog William Newbold oznámil roku 1921 rozluštění přes mikroskopické tahy v písmenech; ukázalo se, že četl praskliny v inkoustu. Rukopisem se zabývali přední vojenští kryptologové 20. století (William Friedman, John Tiltman) a nerozlomili ho. Prescott Currier si v 70. letech všiml, že text má dvě podoby, kterým se dodnes říká „jazyk“ A a B. Lisa Fagin Davis roku 2020 rozlišila podle tvaru písma [pět písařů](PISARI.md). Každých pár let někdo ohlásí rozluštění; žádné neprošlo kontrolou ostatních.
 
 Tenhle projekt rukopis neluští. Měří, co text dělá, a vyškrtává, co to být nemůže; viz `HYPOTEZY.md`.
 
@@ -65,9 +65,13 @@ Přehled běžných znaků a písmen, kterými je zapisuje přepis:
 Několik věcí, které jsou na písmu vidět na první pohled:
 
 - **Vysoké znaky se smyčkami** (říká se jim gallows, šibenice): čtyři tvary, které vyčnívají nad řádek. Ve slově bývá nejvýš jeden.
-- **Znaky s pevným místem:** tvar podobný čtyřce stojí jen na začátku slova, tvar podobný devítce hlavně na konci.
+- **Znaky s pevným místem:** [tvar podobný čtyřce stojí jen na začátku slova](EXPERIMENTY.md#maji-znaky-pevne-misto-ve-slove), tvar podobný devítce hlavně na konci.
 - **Řady krátkých čárek** zakončené obloučkem, na konci slov.
 - **Zdobené první řádky odstavců** s protaženými vysokými znaky.
+
+![znak q (tvar podobný čtyřce) na různých místech rukopisu](images/glyphs/eva_q.png)
+
+![řady čárek i na konci slov, výřezy z rukopisu](images/glyphs/eva_i.png)
 
 Jeden řádek rukopisu s písmeny přepisu pod každým znakem:
 
@@ -92,7 +96,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 - Tečka je mezera, kterou přepisovatel považuje za jistou, čárka mezera nejistá. My bereme obojí jako hranici slova a u hlavních výsledků kontrolujeme, že platí i jen s jistými mezerami.
 - U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
 
-**Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že mezery jdou z velké části odhadnout z okolních znaků (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
+**Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
 
 ## Dvě podoby textu: A a B
 
@@ -129,20 +133,20 @@ Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji m
 
 - **A:** většina herbáře a celá farmacie. Píše ji ruka 1.
 - **B:** lázně, recepty na konci knihy, menší část herbáře. Píšou ji ruce 2, 3 a 5.
-- V herbáři jsou stránky A a B promíchané, ale ne nahodile: celý arch pergamenu je vždy jedna podoba a jedna ruka. Když se archy složily do knihy, dostaly se stránky A a B vedle sebe.
+- V herbáři jsou stránky A a B promíchané, ale ne nahodile: [celý arch pergamenu je vždy jedna podoba a jedna ruka](EXPERIMENTY.md#je-jednotkou-arch-pergamenu). Když se archy složily do knihy, dostaly se stránky A a B vedle sebe.
 - Ruka 3 napsala hlavně B, ale i 750 slov A.
 
-**Co to není.** Dva různé jazyky ani dvě různé šifry.
+**Co to není.** [Dva různé jazyky ani dvě různé šifry.](EXPERIMENTY.md#jsou-a-a-b-dva-jazyky)
 
 - Slovník je z velké části společný. Slova, která se vyskytují v obou podobách, pokrývají tři čtvrtiny textu A a dvě třetiny textu B.
 - Jádra slov jsou stejná a mají stejné oblíbené koncovky. Rozdíl je v tom, která koncovka se zrovna nosí: část koncovek s `o` v A odpovídá koncovkám s `e` v B (`chol` ↔ `chedy`).
-- Všechna pravidla popsaná ve `VLASTNOSTI.md` platí v obou podobách: pevná místa znaků, stavba slova, značky řádku, žádná návaznost slov. Liší se síla švu mezi slovy (v B silný, v A slabý) a pár řádků v tabulce „po kterém konci přijde který začátek“.
+- Všechna pravidla popsaná ve `VLASTNOSTI.md` platí v obou podobách: pevná místa znaků, stavba slova, značky řádku, žádná návaznost slov. Liší se [síla švu mezi slovy](VLASTNOSTI.md#sev-mezi-slovy) (v B silný, v A slabý) a pár řádků v tabulce „po kterém konci přijde který začátek“.
 - Vzdálenost mezi A a B je menší než kolísání uvnitř samotné A, a mnohem menší než mezi dvěma příbuznými jazyky.
 
 **Co to tedy je.** Jistě se neví. Čísla říkají tohle:
 
-- **Přechod je plynulý, se dvěma hrby.** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
-- **Jde to za archem a za rukou, ne za obrázkem.** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
+- **[Přechod je plynulý, se dvěma hrby.](EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che)** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
+- **[Jde to za archem a za rukou, ne za obrázkem.](EXPERIMENTY.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou)** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
 - **Styl ruky je silnější než podoba.** Ruka 3 má svůj šev a své zvyky na konci řádku v A i v B.
 
 To sedí na zvyk, který se měnil: buď časem (jedna dílna, která psala nejdřív po svém a pak jinak), nebo mezi lidmi (každý písař měl svou oblibu). Na dva obsahy (jiné téma = jiná slova) to sedí hůř, protože stejné téma podle kreseb, herbář, existuje v obou podobách. Podrobně v `PISARI.md` a ve `docs/FAKTA.md`, řádky H1, H2 a H7; v literatuře to od roku 1998 sleduje René Zandbergen.

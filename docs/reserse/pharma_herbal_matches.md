@@ -1,6 +1,6 @@
 # Pharma ↔ herbal: stejná rostlina nakreslená dvakrát
 
-Rešerše 2026-09-30. Pharma = f88r–f89v2 (Q15) a f99r–f102v2 (Q19). Pozor: f87, f90, f93–f96 jsou **herbal B** stránky, i když leží v pharma kvírech (f90v1, f95r2 a f96v jsou tedy „herbal“).
+Rešerše 2026-09-30. Pharma = f88r–f89v2 (Q15) a f99r–f102v2 (Q19). Pozor: f87, f90, f93–f96 jsou **[herbal B](../../RUKOPIS.md#dve-podoby-textu-a-a-b)** stránky, i když leží v pharma kvírech (f90v1, f95r2 a f96v jsou tedy „herbal“).
 
 ## Hlavní zdroje
 
@@ -9,7 +9,7 @@ Rešerše 2026-09-30. Pharma = f88r–f89v2 (Q15) a f99r–f102v2 (Q19). Pozor: 
    - Mark Knowles: ~108 párů obrázků. Ty ohodnotilo 4–6 lidí (Koen G, merrimacga, ReneZ, bi3mw, …) na škále 0–3 ve sdílené Google Sheet („Plant Match Ratings“, na Koenově Drive). Sheet ani obrázky nejsou pro hosty dostupné (odkazy se skrývají), takže **Markův seznam 1–108 s lokusy nemám**.
    - ReneZ (5. 10. 2023) přidal 31 párů od Th. Petersena (kód ThP) a svých 30 párů.
    - Jorge Stolfi (18. 11. 2025) zveřejnil **striktní seznam** „stejná kresba, ne jen stejná rostlina“ (stejná póza i perspektiva, pharma kresba je podmnožinou herbal kresby). Kind 1 = dobrá shoda, 3 = „proposed but unconvincing“.
-   - Bernd (14. 11. 2025): 8 „téměř jednoznačných“ shod (skóre > 2,5) leží všechny na f102 nebo f89v2. V top 32 shodách (skóre ≥ 2) je 75 % Hand 1.
+   - Bernd (14. 11. 2025): 8 „téměř jednoznačných“ shod (skóre > 2,5) leží všechny na f102 nebo f89v2. V top 32 shodách (skóre ≥ 2) je 75 % [Hand 1](../../PISARI.md).
 3. **voynich.nu, popisy kvírů Q15/Q17/Q19** (Zandbergen) – https://www.voynich.nu/q19/index.html , https://www.voynich.nu/q15/index.html . Fragmenty mají **Petersenova čísla** (1–241) s mřížkou řádek/pozice. Rene rozlišuje „appears to be the same plant“ (konsenzus z fóra) od „shows some similarity“. Petersenova čísla jsou v ZL jako `<!NN>` tagy, takže podle nich jde fragment spárovat s label lokusem.
    - Pozor, voynich.nu vrací 406 (mod_security), když nemá browserový User-Agent.
 4. Stolfiho staré poznámky (~1999–2002): https://www.ic.unicamp.br/~stolfi/voynich/Notes/040/data/f102r1 (a další stránky). „Fair copies“: f102r1[3,1]=f37v, [3,2]=f1v.
@@ -79,13 +79,13 @@ Nezahrnuto, protože chybí explicitní folio: Markových ~108 párů (sheet), P
 
 | # | Label (ZL) | Herbal strana | Tvrzení | Kdo | Můj check proti ZL |
 |---|---|---|---|---|---|
-| C1 | koldarod `f102r2.21` (pár #5 → f18v) | f18v | Prvky labelu se na f18v nápadně koncentrují: „told“ (f18v.1), „qokol dardy“, poslední slovo „ykol.dom“ (Ruby čte m ≈ r…) | justaqueerdragon ([thread 4223](https://www.voynich.ninja/thread-4223.html), 3/2024), Hermes777 (tamtéž: „demonstrable prefiguring“), Ruby Novacna ([4067 s.10](https://www.voynich.ninja/archive/index.php/thread-4067-10.html)) | Přesná shoda **ne**. f18v.7 = `qokol.daiin.qokol.dar.dy`, f18v.10 končí `ykol.dom`. „koldarod“ je v ZL hapax. Je to shoda po kouscích nad velmi častými prvky (qokol/dar/ol), takže hodnotím jako slabou. |
+| C1 | [koldarod](../popisky/f102r2.md) `f102r2.21` (pár #5 → f18v) | f18v | Prvky labelu se na f18v nápadně koncentrují: „told“ (f18v.1), „qokol dardy“, poslední slovo „ykol.dom“ (Ruby čte m ≈ r…) | justaqueerdragon ([thread 4223](https://www.voynich.ninja/thread-4223.html), 3/2024), Hermes777 (tamtéž: „demonstrable prefiguring“), Ruby Novacna ([4067 s.10](https://www.voynich.ninja/archive/index.php/thread-4067-10.html)) | Přesná shoda **ne**. f18v.7 = `qokol.daiin.qokol.dar.dy`, f18v.10 končí `ykol.dom`. „koldarod“ je v ZL hapax. Je to shoda po kouscích nad velmi častými prvky (qokol/dar/ol), takže hodnotím jako slabou. |
 | C2 | opchor `f100v.3` (#133) | f13r | Vzácný label se vyskytuje v textu f13r, ale podobnost rostlin je „rather vague“. Slovo je i na 2 dalších herbal stránkách. | Oocephalus ([thread 196](https://www.voynich.ninja/thread-196.html), 2/2016) | Ano, `f13r.1` obsahuje `opchor`. V ZL je 5 samostatných tokenů. Zajímavé: Rene nezávisle páruje **obrázek** #133 s **f13v**, tedy druhou stranou téhož folia. |
 | C3 | opaldaiin `f89v1.24` (Stolfi čte „opoldaiin“) | f1r | Podobá se titulu `f1r.21 otol.daiiin`. Bez obrazové shody. | Stolfi, poznámky Notes/040 | Pouze podobnost, ne shoda. |
 | — | otory `f102v2.8` ↔ `f89v2.11` | (pharma-pharma) | Stejný vzácný label, podobné listy | Oocephalus | `f89v2.11` je v ZL `@Lc` = **kontejner**, takže tvrzení je sporné |
 | — | f89v1 [1,1] ↔ f102v2 [3,4] | (pharma-pharma) | „same“ label, podobný kořen | Stolfi Notes/040 | neověřeno |
 
-**Vlastní rychlý test:** pro všechny páry s labelem (5, 6, 7, 9, 10–17, 20–25, 27–29, 31, 32, 38) jsem hledal label jako celé slovo v textu spárované herbal stránky (ZL). **0 zásahů.** Jediný přesný zásah (opchor na f13r) patří k obrázku, který Rene páruje s f13v. Shodu label = jméno rostliny v herbal textu tedy data nepodporují. Bernd (s.19) a Koen došli ke stejnému závěru: „no convincing parallels“.
+**[Vlastní rychlý test](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance):** pro všechny páry s labelem (5, 6, 7, 9, 10–17, 20–25, 27–29, 31, 32, 38) jsem hledal label jako celé slovo v textu spárované herbal stránky (ZL). **0 zásahů.** Jediný přesný zásah (opchor na f13r) patří k obrázku, který Rene páruje s f13v. Shodu label = jméno rostliny v herbal textu tedy data nepodporují. Bernd (s.19) a Koen došli ke stejnému závěru: „no convincing parallels“.
 
 ## Nejlepší zdroje
 
@@ -96,6 +96,8 @@ Nezahrnuto, protože chybí explicitní folio: Markových ~108 párů (sheet), P
 ## Ověření popisků na skenech (1. 10. 2026 v noci)
 
 Skeny farmaceutických listů ve velikosti až 15 Mpx (`data/scans/hires/`, stahuje `scripts/plants/hires.py`; výřezy `scripts/plants/view.py`). U každého páru s popiskem „odvozeno“ jsem našla fragment podle polohy v mřížce a přečetla popisek, který u něj stojí.
+
+![f89v2, popisky očíslované na skenu](../../images/popisky/f89v2.jpg)
 
 | pár | stránka | výsledek |
 |---|---|---|
@@ -117,4 +119,4 @@ Skeny farmaceutických listů ve velikosti až 15 Mpx (`data/scans/hires/`, stah
 
 Obrazoví kandidáti z `plant_matches.md` (26): prošla jsem montáže; kromě známého páru f102r1 → f37v žádná shoda, kterou bych považovala za jistou. Nové páry z obrázků nepřidávám.
 
-Test s ověřenými popisky: `scripts/plants/label_test.py`, výsledky v `docs/FAKTA.md` (I4) a v `docs/log.md`.
+[Test s ověřenými popisky](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, výsledky v `docs/FAKTA.md` (I4) a v `docs/log.md`.
