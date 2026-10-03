@@ -43,7 +43,8 @@ k5  Is there a chain from the first word of a paragraph with the skip told by a 
     Features a reader can see: length in glyphs, first glyph, last glyph, ending, beginning, number of e, tall
     glyph or not; at most CLASSES classes (the commonest values and the rest). On the even paragraphs every
     assignment class > skip 5 to 10 is tried and the one whose chain has most repeated neighbouring pairs
-    above chance is kept; on the odd paragraphs its chain is measured against chains of the same skips drawn
+    above chains of the same length with skips drawn at random is kept (first run, kralyk_tests/k5_first.txt:
+    above what the counts of the chain's own words give; that score did not see the planted chain); on the odd paragraphs its chain is measured against chains of the same skips drawn
     at random (repeated pairs, and held-out bits a chain word gives about the next one). That this null holds
     is checked by DRAWN assignments drawn at random.
     Control: the planted sparse cipher where the skip follows that very feature, with 0 and 5 % of the skips
@@ -132,6 +133,7 @@ K4_DEALS = 1000
 
 CLASSES = 6
 K5_NULLS = 200
+CALIBRATION = 400
 DRAWN = 40
 MISCOUNTED = (0.0, 0.05)
 K5_CORPORA = ("1", "2", "3", "123")
@@ -441,7 +443,8 @@ def seen_by_eye(word: Word) -> dict[str, str]:
 def chain_found(text: Text, signal: numpy.ndarray | None, by_type: numpy.ndarray, count: int, truth: tuple[int, ...] | None, rng: numpy.random.Generator) -> str:
     cls = numpy.where(text.word >= 0, by_type[text.word], count - 1)
     searched, held = halves(text, cls, signal)
-    best, score = search(searched, count)
+    chance = repeats_by_chance(searched, count, rng)
+    best, score = search(searched, count, chance)
     repeats, bits, length = held_out(held, best, rng)
     told = f"best skips {' '.join(str(LEAST_SKIP + s) for s in best)} (score on the searched half {score:+.1f}); held-out half: chain of {length}, repeated pairs z {repeats:+.1f}, bits from the chain word before z {bits:+.1f}"
     if truth is None:
@@ -450,7 +453,7 @@ def chain_found(text: Text, signal: numpy.ndarray | None, by_type: numpy.ndarray
     chain = walk(held, jumps(held, best))
     right = [a == b for a, b in zip(best, truth)]
     weight = numpy.bincount(held.cls[held.signal], minlength=count)
-    return told + f"; true skips {' '.join(str(LEAST_SKIP + s) for s in truth)} (score {order(searched, walk(searched, jumps(searched, truth))):+.1f}), {sum(right)} of {count} classes right, they cover {weight[numpy.array(right)].sum() / weight.sum():.0%} of the signal words; {held.signal[chain].mean():.0%} of the found chain are signal words"
+    return told + f"; true skips {' '.join(str(LEAST_SKIP + s) for s in truth)} (score {order(searched, walk(searched, jumps(searched, truth)), chance):+.1f}), {sum(right)} of {count} classes right, they cover {weight[numpy.array(right)].sum() / weight.sum():.0%} of the signal words; {held.signal[chain].mean():.0%} of the found chain are signal words"
 
 
 def null_holds(text: Text, by_type: numpy.ndarray, count: int, rng: numpy.random.Generator) -> str:
@@ -472,13 +475,32 @@ def halves(text: Text, cls: numpy.ndarray, signal: numpy.ndarray | None) -> tupl
     return out[0], out[1]
 
 
-def search(half: Half, count: int) -> tuple[tuple[int, ...], float]:
+def search(half: Half, count: int, chance: Chance) -> tuple[tuple[int, ...], float]:
     best, highest = None, -math.inf
     for skips in itertools.product(range(SPAN), repeat=count):
-        score = order(half, walk(half, jumps(half, skips)))
+        score = order(half, walk(half, jumps(half, skips)), chance)
         if score > highest:
             best, highest = skips, score
     return best, highest
+
+
+def repeats_by_chance(half: Half, count: int, rng: numpy.random.Generator) -> Chance:
+    """
+    How many repeated neighbouring pairs a chain of a given length has when its skips do not follow the words:
+    chains with the skips of assignments drawn at random, drawn in random order; a parabola through their
+    counts by the length of the chain, and the spread around it in square roots of the expected count.
+    """
+    lengths, counts = [], []
+    for _ in range(CALIBRATION):
+        skips = rng.integers(0, SPAN, count)
+        steps = skips[half.cls[walk(half, jumps(half, tuple(skips.tolist())))]] + LEAST_SKIP + 1
+        left, right = neighbours(half, random_chain(half, steps, rng))
+        lengths.append(len(left))
+        counts.append(repeated(half, left, right))
+
+    curve = numpy.polyfit(lengths, counts, 2)
+    expected = numpy.maximum(numpy.polyval(curve, lengths), 1)
+    return Chance(curve, float(((numpy.array(counts) - expected) / numpy.sqrt(expected)).std()))
 
 
 def jumps(half: Half, skips: tuple[int, ...]) -> list[int]:
@@ -495,18 +517,14 @@ def walk(half: Half, jump: list[int]) -> list[int]:
     return chain
 
 
-def order(half: Half, chain: list[int]) -> float:
+def order(half: Half, chain: list[int], chance: Chance) -> float:
     """
-    Repeated neighbouring pairs of the chain above what the counts of its own words give by chance, in
-    square roots of that chance count.
+    Repeated neighbouring pairs of the chain above what a chain of that length with skips drawn at random
+    has, in deviations of such chains.
     """
     left, right = neighbours(half, chain)
-    count = len(left)
-    values_left, many_left = numpy.unique(numpy.bincount(left), return_counts=True)
-    values_right, many_right = numpy.unique(numpy.bincount(right), return_counts=True)
-    distinct = (numpy.outer(many_left, many_right) * (1 - numpy.exp(-numpy.outer(values_left, values_right) / count))).sum()
-    by_chance = count - distinct
-    return float((repeated(half, left, right) - by_chance) / math.sqrt(by_chance + 1))
+    expected = max(float(numpy.polyval(chance.curve, len(left))), 1.0)
+    return (repeated(half, left, right) - expected) / (math.sqrt(expected) * chance.spread)
 
 
 def neighbours(half: Half, chain: list[int]) -> tuple[numpy.ndarray, numpy.ndarray]:
@@ -814,6 +832,16 @@ class Stacked:
     lower: numpy.ndarray
     upper_line: int
     lower_line: int
+
+
+@dataclass
+class Chance:
+    """
+    The count of repeated pairs of a chain with random skips by its length (a parabola) and its spread.
+    """
+
+    curve: numpy.ndarray
+    spread: float
 
 
 @dataclass

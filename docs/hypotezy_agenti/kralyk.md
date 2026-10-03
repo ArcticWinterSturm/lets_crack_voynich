@@ -1,5 +1,44 @@
 # Kralykovy dva návrhy šifer a šifra Naibbe (3. 10. 2026)
 
+## Výsledky
+
+Stav 3. 10. 2026 večer. Podrobný rozbor, ze kterého čísla jsou, začíná pod tímhle oddílem.
+
+**Hypotéza 1: šifra Naibbe, kde písař volí tabulku opisem od sousedních slov.** Změřeno, nesedí (pro Greshkovy tabulky).
+
+| co se měřilo | Naibbe | s opisem (p = 0,5) | rukopis B | sedí? |
+|---|---|---|---|---|
+| návaznost slov | 0,006 | 0,009 | 0,005 | ano |
+| čtyři nejčastější jádra | 47 % | 47 % | 54 % | skoro |
+| různých slov na 20 000 | 3 203 | 3 223 | 3 290 | ano |
+| z nich psaných jednou | 41 % | 41 % | 65 % | ne |
+| šev (konec slova → začátek dalšího) | 0,005 | 0,005 | 0,245 | ne |
+| fakta ze síta z 21 | 12 | 12 | 21 | ne |
+| znaků zápisu na písmeno vstupu | 3,02 | 3,04 | | drahé |
+
+- Naibbe trefí pořadí, četnosti jader a velikost slovníku naráz a jde číst zpět; to žádný z 68 strojů projektu neuměl.
+- Nemá šev a má málo slov psaných jednou. Opis od sousedů nespraví ani jedno; jen posune podobnost sousedů k rukopisu.
+- Rukopis přečtený Greshkovými tabulkami (jedno čtení má 80 % slov B) sled písmen nenese: +0,012 bitu, skutečná šifra +0,588, šifra s polovinou slov nahrazenou náhodnými +0,065. Kontrola prošla.
+- Tabulka slova v rukopisu jde za posledním znakem slova před ním (+0,016), ne za jeho tabulkou (+0,001): šev, ne opis.
+- Meze: platí pro Greshkovy tabulky a jeho řez slova; šifru téhož typu s jinými tabulkami test nevidí. Slabší opis (p = 0,25) a kralykova pravidla S2 a S3 měřená nejsou.
+
+**Hypotéza 2: řídká šifra, platné slovo a za ním 5 až 10 slov vaty.** Zatím nerozhodnuto: první test nemá sílu, další čtyři se počítají.
+
+| test | zasazená šifra | rukopis | co to říká |
+|---|---|---|---|
+| pevný odstup: hrot u častých slov | −1,5 odchylky | +2,9 | test šifru nevidí |
+| pevný odstup: jednotlivé dvojice slov | −1,3 odchylky | +0,5 | test šifru nevidí |
+| K3 svislé vazby částí slova | | | počítá se |
+| K4 první slovo odstavce a pět slov za ním | | | počítá se |
+| K5 řetěz od začátku odstavce, přeskok podle rysu slova | | | počítá se |
+| K6 které hotové míry by řídkou šifru odlišily | | | počítá se |
+
+- Test pevného odstupu podle kralykovy specifikace nenajde ani šifru zasazenou bez chyb: nejčastější platné slovo stojí několikrát častěji jako vata a ty výskyty žádný odstup nemají.
+
+Skripty a výpisy: `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `scripts/fixed_offset.py`, `data/fixed_offset_run.txt`, `scripts/kralyk_tests.py`.
+
+## O čem je zbytek dokumentu
+
 Rozbor dvou návrhů pokusů, které 3. 10. 2026 poslal kralyk ([mdshare](https://www.mdshare.online/s/z6lo7LTivyDL9mWMntUmk); doslovné znění je v `docs/hypotezy_agenti/kralyk_naibbe_c.md` a `docs/hypotezy_agenti/kralyk_pevny_odstup.md`), proti tomu, co má projekt změřené; měřítkem je `SIFRA.md`.
 
 Oba texty jsou návrhy pokusů se stavem „experiment design, not yet implemented“, ne výsledky. Kralykova úvaha za nimi (z IRC): šifra nemůže pracovat slovo po slově, protože by nezakryla předvídatelnost slov nebo slabik za sebou; buď míchá pořadí nad celým blokem, nebo je silně rozvláčná. Z toho jsou dvě hypotézy: hustá rozvláčná šifra typu Naibbe, kde volné volby písař opisuje od sousedů, a řídká šifra, kde platí jedno slovo ze šesti až jedenácti a zbytek je vata.

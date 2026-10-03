@@ -1,0 +1,1675 @@
+{
+ "S1": {
+  "order": [
+   "et",
+   "recipe",
+   "aqua",
+   "in",
+   "vitae",
+   "folia",
+   "radicem",
+   "bis",
+   "die",
+   "albo",
+   "salviae",
+   "in",
+   "et",
+   "coque",
+   "vino"
+  ],
+  "steps": [
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "tch",
+    "column": "eody",
+    "body": "tcheody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "pch",
+    "column": "ody",
+    "body": "pchody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": false,
+    "appendage": "",
+    "row": "tch",
+    "column": "am",
+    "body": "tcham",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": false,
+    "appendage": "ol",
+    "row": "chckh",
+    "column": "d",
+    "body": "olchckhd",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "eed",
+    "body": "keed",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "eaiin",
+    "body": "eaiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "ch",
+    "column": "",
+    "body": "ch",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": true,
+    "appendage": "",
+    "row": "kch",
+    "column": "eody",
+    "body": "kcheody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": true,
+    "appendage": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "taiin",
+     "tcheody",
+     "ykar",
+     "ol",
+     "pchody",
+     "kair",
+     "tcham",
+     "dolchckhd"
+    ],
+    [
+     "keed",
+     "seaiin",
+     "ch",
+     "ol",
+     "daiin",
+     "okcheody",
+     "cheey"
+    ]
+   ]
+  ]
+ },
+ "S4": {
+  "order": [
+   "in",
+   "aqua",
+   "recipe",
+   "et",
+   "vitae",
+   "die",
+   "bis",
+   "radicem",
+   "folia",
+   "in",
+   "salviae",
+   "albo",
+   "et",
+   "vino",
+   "coque"
+  ],
+  "steps": [
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "tch",
+    "column": "aly",
+    "body": "tchaly",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "cth",
+    "column": "an",
+    "body": "cthan",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": true,
+    "appendage": "",
+    "row": "ksh",
+    "column": "ey",
+    "body": "kshey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": true,
+    "appendage": "",
+    "row": "pch",
+    "column": "eeody",
+    "body": "pcheeody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "eain",
+    "body": "keain",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "ch",
+    "column": "iin",
+    "body": "chiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": true,
+    "appendage": "",
+    "row": "cth",
+    "column": "es",
+    "body": "cthes",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": true,
+    "appendage": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "ail",
+    "body": "ail",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "pl",
+     "qokar",
+     "tchaly",
+     "daiin",
+     "cthan",
+     "qokshey",
+     "qopcheeody",
+     "okeain",
+     "okaim"
+    ],
+    [
+     "l",
+     "chiin",
+     "cthes",
+     "aiin",
+     "cheey",
+     "dail"
+    ]
+   ]
+  ]
+ },
+ "S5a": {
+  "order": [
+   "in",
+   "aqua",
+   "recipe",
+   "et",
+   "vitae",
+   "die",
+   "bis",
+   "radicem",
+   "folia",
+   "in",
+   "salviae",
+   "albo",
+   "et",
+   "vino",
+   "coque"
+  ],
+  "steps": [
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "ol",
+    "row": "tch",
+    "column": "aly",
+    "body": "oltchaly",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "she",
+    "row": "cth",
+    "column": "an",
+    "body": "shecthan",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": true,
+    "appendage": "",
+    "row": "ksh",
+    "column": "ey",
+    "body": "kshey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": true,
+    "appendage": "",
+    "row": "pch",
+    "column": "eeody",
+    "body": "pcheeody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "eain",
+    "body": "keain",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "r",
+    "row": "ch",
+    "column": "iin",
+    "body": "rchiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": true,
+    "appendage": "",
+    "row": "cth",
+    "column": "es",
+    "body": "cthes",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": true,
+    "appendage": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "ail",
+    "body": "ail",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "tl",
+     "kar",
+     "doltchaly",
+     "daiin",
+     "shecthan",
+     "okshey",
+     "qopcheeody",
+     "ykeain",
+     "kaim"
+    ],
+    [
+     "ol",
+     "rchiin",
+     "cthes",
+     "aiin",
+     "cheey",
+     "dail"
+    ]
+   ]
+  ]
+ },
+ "S5b": {
+  "order": [
+   "in",
+   "aqua",
+   "recipe",
+   "et",
+   "vitae",
+   "die",
+   "bis",
+   "radicem",
+   "folia",
+   "in",
+   "salviae",
+   "albo",
+   "et",
+   "vino",
+   "coque"
+  ],
+  "steps": [
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "tch",
+    "column": "aly",
+    "body": "tchaly",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "ol",
+    "row": "",
+    "column": "aiin",
+    "body": "olaiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "cth",
+    "column": "an",
+    "body": "cthan",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": true,
+    "appendage": "",
+    "row": "ksh",
+    "column": "ey",
+    "body": "kshey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": true,
+    "appendage": "",
+    "row": "pch",
+    "column": "eeody",
+    "body": "pcheeody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "eain",
+    "body": "keain",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "l",
+    "row": "ch",
+    "column": "iin",
+    "body": "lchiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": true,
+    "appendage": "",
+    "row": "cth",
+    "column": "es",
+    "body": "cthes",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": true,
+    "appendage": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "ail",
+    "body": "ail",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "pl",
+     "qokar",
+     "tchaly",
+     "dolaiin",
+     "cthan",
+     "ykshey",
+     "qopcheeody",
+     "ykeain",
+     "okair",
+     "ol"
+    ],
+    [
+     "olchiin",
+     "cthes",
+     "aiin",
+     "cheey",
+     "dail"
+    ]
+   ]
+  ]
+ },
+ "S6": {
+  "order": [
+   "aqua",
+   "vitae",
+   "bis",
+   "in",
+   "die",
+   "recipe",
+   "radicem",
+   "et",
+   "folia",
+   "salviae",
+   "et",
+   "coque",
+   "in",
+   "vino",
+   "albo"
+  ],
+  "steps": [
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "kch",
+    "column": "ol",
+    "body": "kchol",
+    "turn": [
+     84,
+     103
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": false,
+    "appendage": "",
+    "row": "chcth",
+    "column": "ody",
+    "body": "keel",
+    "turn": [
+     310,
+     32
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "ey",
+    "body": "al",
+    "turn": [
+     126,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": false,
+    "appendage": "",
+    "row": "t",
+    "column": "ail",
+    "body": "kail",
+    "turn": [
+     255,
+     32
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "chckh",
+    "column": "edy",
+    "body": "chy",
+    "turn": [
+     48,
+     58
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": false,
+    "appendage": "",
+    "row": "chckh",
+    "column": "aiin",
+    "body": "y",
+    "turn": [
+     48,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "y",
+    "body": "ky",
+    "turn": [
+     48,
+     32
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": false,
+    "appendage": "",
+    "row": "cth",
+    "column": "ar",
+    "body": "ey",
+    "turn": [
+     99,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "ch",
+    "column": "eo",
+    "body": "aly",
+    "turn": [
+     214,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "y",
+    "body": "chy",
+    "turn": [
+     48,
+     58
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": false,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "tal",
+    "turn": [
+     126,
+     77
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "ey",
+    "body": "shcthdy",
+    "turn": [
+     183,
+     126
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": false,
+    "appendage": "",
+    "row": "kch",
+    "column": "ol",
+    "body": "shtaiin",
+    "turn": [
+     0,
+     132
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "aly",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "taiin",
+     "qokchol",
+     "okeel",
+     "dal",
+     "okail",
+     "chy",
+     "dy"
+    ],
+    [
+     "dy",
+     "ar",
+     "pshod",
+     "chl",
+     "kal",
+     "shcthal",
+     "cheor",
+     "okoin"
+    ]
+   ]
+  ]
+ },
+ "S7": {
+  "order": [
+   "et",
+   "recipe",
+   "aqua",
+   "in",
+   "vitae",
+   "folia",
+   "radicem",
+   "bis",
+   "die",
+   "albo",
+   "salviae",
+   "in",
+   "et",
+   "coque",
+   "vino"
+  ],
+  "steps": [
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "y",
+    "body": "y",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "chckh",
+    "column": "edy",
+    "body": "chckhedy",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": false,
+    "appendage": "ol",
+    "row": "",
+    "column": "ey",
+    "body": "oley",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "kch",
+    "column": "ol",
+    "body": "kchol",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": false,
+    "appendage": "",
+    "row": "cth",
+    "column": "ar",
+    "body": "cthar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": false,
+    "appendage": "",
+    "row": "chckh",
+    "column": "aiin",
+    "body": "chckhaiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": false,
+    "appendage": "",
+    "row": "chcth",
+    "column": "ody",
+    "body": "chcthody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": false,
+    "appendage": "",
+    "row": "t",
+    "column": "ail",
+    "body": "tail",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": false,
+    "appendage": "r",
+    "row": "",
+    "column": "aly",
+    "body": "raly",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "",
+    "row": "ch",
+    "column": "eo",
+    "body": "cheo",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": false,
+    "appendage": "ol",
+    "row": "",
+    "column": "ey",
+    "body": "oley",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": false,
+    "appendage": "",
+    "row": "",
+    "column": "y",
+    "body": "y",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": false,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": false,
+    "appendage": "l",
+    "row": "kch",
+    "column": "ol",
+    "body": "lkchol",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "ty",
+     "chckhedy",
+     "saiin",
+     "doley",
+     "qokchol",
+     "cthar",
+     "chckhaiin",
+     "chcthody",
+     "tail",
+     "oraly"
+    ],
+    [
+     "cheo",
+     "soley",
+     "dy",
+     "qokar",
+     "olkchol"
+    ]
+   ]
+  ]
+ },
+ "S8": {
+  "order": [
+   "et",
+   "recipe",
+   "aqua",
+   "in",
+   "vitae",
+   "folia",
+   "radicem",
+   "bis",
+   "die",
+   "albo",
+   "salviae",
+   "in",
+   "et",
+   "coque",
+   "vino"
+  ],
+  "steps": [
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "rank": null,
+    "listed": false,
+    "appendage": "al",
+    "row": "k",
+    "column": "air",
+    "body": "alkair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "rank": 15,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "rank": null,
+    "listed": false,
+    "appendage": "e",
+    "row": "tch",
+    "column": "ol",
+    "body": "etchol",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "rank": 77,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "rank": 439,
+    "listed": true,
+    "appendage": "",
+    "row": "k",
+    "column": "eain",
+    "body": "keain",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "rank": 476,
+    "listed": true,
+    "appendage": "",
+    "row": "pch",
+    "column": "eeody",
+    "body": "pcheeody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "rank": 134,
+    "listed": true,
+    "appendage": "",
+    "row": "ksh",
+    "column": "ey",
+    "body": "kshey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "rank": 474,
+    "listed": true,
+    "appendage": "",
+    "row": "cth",
+    "column": "es",
+    "body": "cthes",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "rank": null,
+    "listed": false,
+    "appendage": "e",
+    "row": "tch",
+    "column": "dy",
+    "body": "etchdy",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "rank": 1,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "rank": 0,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "rank": 249,
+    "listed": true,
+    "appendage": "",
+    "row": "",
+    "column": "ail",
+    "body": "ail",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "rank": 27,
+    "listed": true,
+    "appendage": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "paiin",
+     "dalkair",
+     "qokar",
+     "ol",
+     "setchol",
+     "okair",
+     "okeain",
+     "opcheeody",
+     "okshey",
+     "cthes"
+    ],
+    [
+     "qetchdy",
+     "ol",
+     "aiin",
+     "dail",
+     "cheey"
+    ]
+   ]
+  ]
+ }
+}

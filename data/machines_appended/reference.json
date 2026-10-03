@@ -1,0 +1,45 @@
+{
+ "hands 2 and 3 as transcribed": {
+  "words": 20000,
+  "kinds": 4261,
+  "once": 0.6763670499882657,
+  "outside": 0.27535,
+  "outside kinds": 2864,
+  "outside once": 0.7754888268156425,
+  "outside cut": 0.8062150837988827,
+  "fitting kinds": 1397,
+  "fitting once": 0.47315676449534716
+ },
+ "hand 1 as transcribed": {
+  "words": 10481,
+  "kinds": 2985,
+  "once": 0.683752093802345,
+  "outside": 0.22221162102852782,
+  "outside kinds": 1668,
+  "outside once": 0.8333333333333334,
+  "outside cut": 0.7889688249400479,
+  "fitting kinds": 1317,
+  "fitting once": 0.49430523917995445
+ },
+ "hand 1": {
+  "sheet first glyph": 0.10028575050683089,
+  "own words": 0.06896551724137931,
+  "own z block": 2.9870518896725975,
+  "bound ratio": 1.1288343558282208,
+  "bound z": 2.0364953226798614
+ },
+ "hand 2": {
+  "sheet first glyph": 0.07601698041862029,
+  "own words": 0.05,
+  "own z block": 2.2800130954974382,
+  "bound ratio": 1.1511754371287544,
+  "bound z": 2.8580303828747353
+ },
+ "hand 3": {
+  "sheet first glyph": 0.082144736328572,
+  "own words": 0.007692307692307693,
+  "own z block": -1.7645706779325547,
+  "bound ratio": 1.076338110558643,
+  "bound z": 1.6106044916802302
+ }
+}

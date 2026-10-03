@@ -1,0 +1,154 @@
+  sheet of S1: 20 rows, 60 columns, 514 open cells, prefixes ['l', 'ol']
+  large sheet: 49 rows, 156 columns, 1016 open cells, prefixes ['l', 'ol']
+  words of hands 1 to 3 outside the pattern: 26.2%
+  appendages by the first glyph of the word they stand before (at most 6, each at least 5 times):
+    before k    l 355, ol 315, che 112, she 71, al 33, qe 15
+    before o    ch 405, l 140, sh 121, che 80, ol 66, r 58
+    before d    o 150, che 126, qo 90, ch 89, cho 83, ol 57
+    before ch   l 276, ol 128, r 40, al 19, ke 13, or 13
+    before a    r 134, ol 85, or 74, ar 42, l 37, al 23
+    before sh   l 96, ol 66, r 15, or 6
+    before t    che 45, l 32, ol 29, she 16, e 14, qe 10
+    before y    d 50, ch 23, ot 12, o 10, she 10, che 10
+    before ckh  che 67, she 45
+    before s    ol 24, ch 16, l 16, o 12, y 7, al 7
+    before cth  che 37, she 20
+    before p    che 24, l 13, ol 10, she 6
+    before f    ol 11, che 11, l 10
+    before e    ol 15
+    before q    o 14
+    before r    l 10
+  commonest appendages (the fashion of a sheet is 2 of them): l, ol, ch, che, r, o
+  front disc: 154 places, - 32, k 26, ch 19, t 14, sh 12, kch 3, tch 3, cth 3
+  back disc: 347 places, aiin 26, edy 22, y 21, ar 15, ol 15, ey 14, eey 13, al 12
+  hands 2 and 3 as transcribed: words 20000, kinds 4261, once 0.676, outside 0.275, outside kinds 2864, outside once 0.775, outside cut 0.806, fitting kinds 1397, fitting once 0.473
+  hand 1 as transcribed: words 10481, kinds 2985, once 0.684, outside 0.222, outside kinds 1668, outside once 0.833, outside cut 0.789, fitting kinds 1317, fitting once 0.494
+  hand 1: sheet first glyph 0.100, own words 0.069, own z block 2.987, bound ratio 1.129, bound z 2.036
+  hand 2: sheet first glyph 0.076, own words 0.050, own z block 2.280, bound ratio 1.151, bound z 2.858
+  hand 3: sheet first glyph 0.082, own words 0.008, own z block -1.765, bound ratio 1.076, bound z 1.611
+
+  S1: order et recipe aqua in vitae folia radicem bis die albo salviae in et coque vino
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     recipe     rank None   rest  appendage -    row tch    column eody    -> tcheody        turn after [0, 0]
+     aqua       rank 15     list  appendage -    row k      column ar      -> kar            turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     vitae      rank None   rest  appendage -    row pch    column ody     -> pchody         turn after [0, 0]
+     folia      rank 77     list  appendage -    row k      column air     -> kair           turn after [0, 0]
+     radicem    rank 439    rest  appendage -    row tch    column am      -> tcham          turn after [0, 0]
+     bis        rank 476    rest  appendage ol   row chckh  column d       -> olchckhd       turn after [0, 0]
+     die        rank 134    list  appendage -    row k      column eed     -> keed           turn after [0, 0]
+     albo       rank 474    rest  appendage -    row -      column eaiin   -> eaiin          turn after [0, 0]
+     salviae    rank None   rest  appendage -    row ch     column -       -> ch             turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     coque      rank 249    list  appendage -    row kch    column eody    -> kcheody        turn after [0, 0]
+     vino       rank 27     list  appendage -    row ch     column eey     -> cheey          turn after [0, 0]
+     copied out: taiin tcheody ykar ol pchody kair tcham dolchckhd / keed seaiin ch ol daiin okcheody cheey
+
+  S4: order in aqua recipe et vitae die bis radicem folia in salviae albo et vino coque
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     aqua       rank 15     list  appendage -    row k      column ar      -> kar            turn after [0, 0]
+     recipe     rank None   rest  appendage -    row tch    column aly     -> tchaly         turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     vitae      rank None   rest  appendage -    row cth    column an      -> cthan          turn after [0, 0]
+     die        rank 134    list  appendage -    row ksh    column ey      -> kshey          turn after [0, 0]
+     bis        rank 476    list  appendage -    row pch    column eeody   -> pcheeody       turn after [0, 0]
+     radicem    rank 439    list  appendage -    row k      column eain    -> keain          turn after [0, 0]
+     folia      rank 77     list  appendage -    row k      column air     -> kair           turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     salviae    rank None   rest  appendage -    row ch     column iin     -> chiin          turn after [0, 0]
+     albo       rank 474    list  appendage -    row cth    column es      -> cthes          turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     vino       rank 27     list  appendage -    row ch     column eey     -> cheey          turn after [0, 0]
+     coque      rank 249    list  appendage -    row -      column ail     -> ail            turn after [0, 0]
+     copied out: pl qokar tchaly daiin cthan qokshey qopcheeody okeain okaim / l chiin cthes aiin cheey dail
+
+  S5a: order in aqua recipe et vitae die bis radicem folia in salviae albo et vino coque
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     aqua       rank 15     list  appendage -    row k      column ar      -> kar            turn after [0, 0]
+     recipe     rank None   rest  appendage ol   row tch    column aly     -> oltchaly       turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     vitae      rank None   rest  appendage she  row cth    column an      -> shecthan       turn after [0, 0]
+     die        rank 134    list  appendage -    row ksh    column ey      -> kshey          turn after [0, 0]
+     bis        rank 476    list  appendage -    row pch    column eeody   -> pcheeody       turn after [0, 0]
+     radicem    rank 439    list  appendage -    row k      column eain    -> keain          turn after [0, 0]
+     folia      rank 77     list  appendage -    row k      column air     -> kair           turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     salviae    rank None   rest  appendage r    row ch     column iin     -> rchiin         turn after [0, 0]
+     albo       rank 474    list  appendage -    row cth    column es      -> cthes          turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     vino       rank 27     list  appendage -    row ch     column eey     -> cheey          turn after [0, 0]
+     coque      rank 249    list  appendage -    row -      column ail     -> ail            turn after [0, 0]
+     copied out: tl kar doltchaly daiin shecthan okshey qopcheeody ykeain kaim / ol rchiin cthes aiin cheey dail
+
+  S5b: order in aqua recipe et vitae die bis radicem folia in salviae albo et vino coque
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     aqua       rank 15     list  appendage -    row k      column ar      -> kar            turn after [0, 0]
+     recipe     rank None   rest  appendage -    row tch    column aly     -> tchaly         turn after [0, 0]
+     et         rank 0      list  appendage ol   row -      column aiin    -> olaiin         turn after [0, 0]
+     vitae      rank None   rest  appendage -    row cth    column an      -> cthan          turn after [0, 0]
+     die        rank 134    list  appendage -    row ksh    column ey      -> kshey          turn after [0, 0]
+     bis        rank 476    list  appendage -    row pch    column eeody   -> pcheeody       turn after [0, 0]
+     radicem    rank 439    list  appendage -    row k      column eain    -> keain          turn after [0, 0]
+     folia      rank 77     list  appendage -    row k      column air     -> kair           turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     salviae    rank None   rest  appendage l    row ch     column iin     -> lchiin         turn after [0, 0]
+     albo       rank 474    list  appendage -    row cth    column es      -> cthes          turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     vino       rank 27     list  appendage -    row ch     column eey     -> cheey          turn after [0, 0]
+     coque      rank 249    list  appendage -    row -      column ail     -> ail            turn after [0, 0]
+     copied out: pl qokar tchaly dolaiin cthan ykshey qopcheeody ykeain okair ol / olchiin cthes aiin cheey dail
+
+  S6: order aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo
+     aqua       rank 15     rest  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     vitae      rank None   rest  appendage -    row kch    column ol      -> kchol          turn after [84, 103]
+     bis        rank 476    rest  appendage -    row chcth  column ody     -> keel           turn after [310, 32]
+     in         rank 1      rest  appendage -    row -      column ey      -> al             turn after [126, 0]
+     die        rank 134    rest  appendage -    row t      column ail     -> kail           turn after [255, 32]
+     recipe     rank None   rest  appendage -    row chckh  column edy     -> chy            turn after [48, 58]
+     radicem    rank 439    rest  appendage -    row chckh  column aiin    -> y              turn after [48, 0]
+     et         rank 0      rest  appendage -    row -      column y       -> ky             turn after [48, 32]
+     folia      rank 77     rest  appendage -    row cth    column ar      -> ey             turn after [99, 0]
+     salviae    rank None   rest  appendage -    row ch     column eo      -> aly            turn after [214, 0]
+     et         rank 0      rest  appendage -    row -      column y       -> chy            turn after [48, 58]
+     coque      rank 249    rest  appendage -    row k      column ar      -> tal            turn after [126, 77]
+     in         rank 1      rest  appendage -    row -      column ey      -> shcthdy        turn after [183, 126]
+     vino       rank 27     rest  appendage -    row kch    column ol      -> shtaiin        turn after [0, 132]
+     albo       rank 474    rest  appendage -    row -      column aly     -> aiin           turn after [0, 0]
+     copied out: taiin qokchol okeel dal okail chy dy / dy ar pshod chl kal shcthal cheor okoin
+
+  S7: order et recipe aqua in vitae folia radicem bis die albo salviae in et coque vino
+     et         rank 0      rest  appendage -    row -      column y       -> y              turn after [0, 0]
+     recipe     rank None   rest  appendage -    row chckh  column edy     -> chckhedy       turn after [0, 0]
+     aqua       rank 15     rest  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     in         rank 1      rest  appendage ol   row -      column ey      -> oley           turn after [0, 0]
+     vitae      rank None   rest  appendage -    row kch    column ol      -> kchol          turn after [0, 0]
+     folia      rank 77     rest  appendage -    row cth    column ar      -> cthar          turn after [0, 0]
+     radicem    rank 439    rest  appendage -    row chckh  column aiin    -> chckhaiin      turn after [0, 0]
+     bis        rank 476    rest  appendage -    row chcth  column ody     -> chcthody       turn after [0, 0]
+     die        rank 134    rest  appendage -    row t      column ail     -> tail           turn after [0, 0]
+     albo       rank 474    rest  appendage r    row -      column aly     -> raly           turn after [0, 0]
+     salviae    rank None   rest  appendage -    row ch     column eo      -> cheo           turn after [0, 0]
+     in         rank 1      rest  appendage ol   row -      column ey      -> oley           turn after [0, 0]
+     et         rank 0      rest  appendage -    row -      column y       -> y              turn after [0, 0]
+     coque      rank 249    rest  appendage -    row k      column ar      -> kar            turn after [0, 0]
+     vino       rank 27     rest  appendage l    row kch    column ol      -> lkchol         turn after [0, 0]
+     copied out: ty chckhedy saiin doley qokchol cthar chckhaiin chcthody tail oraly / cheo soley dy qokar olkchol
+
+  S8: order et recipe aqua in vitae folia radicem bis die albo salviae in et coque vino
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     recipe     rank None   rest  appendage al   row k      column air     -> alkair         turn after [0, 0]
+     aqua       rank 15     list  appendage -    row k      column ar      -> kar            turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     vitae      rank None   rest  appendage e    row tch    column ol      -> etchol         turn after [0, 0]
+     folia      rank 77     list  appendage -    row k      column air     -> kair           turn after [0, 0]
+     radicem    rank 439    list  appendage -    row k      column eain    -> keain          turn after [0, 0]
+     bis        rank 476    list  appendage -    row pch    column eeody   -> pcheeody       turn after [0, 0]
+     die        rank 134    list  appendage -    row ksh    column ey      -> kshey          turn after [0, 0]
+     albo       rank 474    list  appendage -    row cth    column es      -> cthes          turn after [0, 0]
+     salviae    rank None   rest  appendage e    row tch    column dy      -> etchdy         turn after [0, 0]
+     in         rank 1      list  appendage -    row -      column l       -> l              turn after [0, 0]
+     et         rank 0      list  appendage -    row -      column aiin    -> aiin           turn after [0, 0]
+     coque      rank 249    list  appendage -    row -      column ail     -> ail            turn after [0, 0]
+     vino       rank 27     list  appendage -    row ch     column eey     -> cheey          turn after [0, 0]
+     copied out: paiin dalkair qokar ol setchol okair okeain opcheeody okshey cthes / qetchdy ol aiin dail cheey
