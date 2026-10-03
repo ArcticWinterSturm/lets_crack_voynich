@@ -4,7 +4,9 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 3. 10. 2026, pozdě večer: nic neběží.
+Stav k 4. 10. 2026, po půlnoci:
+
+- **Stroje a šifry proti odlitému korpusu.** Slitá slova jsou zvyk v psaní mezer (`docs/FAKTA.md` A17), takže se stroje dosud měřily proti slovníku nafouknutému mezerami. Běží tři kroky: (1) korpus s rozdělenými slitými slovy, v opatrné a volné podobě, s kontrolou na textu, kde hranice známe; (2) vlastnosti rukopisu vedle sebe, jak je psán a odlitý, aby bylo vidět, které byly věc slití; (3) stroje S1 až S8, W8, řetězy, mřížky, Naibbe, návod pro písaře a rodina šifer znovu proti odlitému rukopisu. Výsledky budou v `docs/pozorovani/odlity_korpus.md`.
 
 Hotové věci jsou hned níž.
 
