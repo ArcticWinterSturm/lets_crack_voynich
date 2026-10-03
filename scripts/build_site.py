@@ -27,6 +27,7 @@ from dataclasses import dataclass
 from PIL import Image
 from markdown_it import MarkdownIt
 from markdown_it.token import Token
+from label_pages import SCANS
 
 log = logging.getLogger("build_site")
 
@@ -146,6 +147,8 @@ CODED_SOURCES = (
     "docs/pozorovani/okraje_skenu.md",
 )
 CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,2})(?![\w-])")
+FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
+SCAN_DIRECTORY = "data/scans"
 FACT_ROW = re.compile(r"^\| ([A-P]\d{1,2})\b[^|]*\|([^|]*)\|")
 MACHINE_CODE = re.compile(r"\b(M\d{1,2}b?|[FOPWGST]\d{1,2})\b")
 MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) až \1(\d{1,2})\b")
@@ -216,6 +219,7 @@ class Site:
         self.paths_by_name: dict[str, list[str]] = {}
         self.missing_references: list[tuple[str, str]] = []
         self.linked_codes = 0
+        self.linked_folios = 0
         self.search_pages: list[dict[str, str]] = []
         self.search_sections: list[dict[str, str | int]] = []
         self.written: set[str] = set()
@@ -325,7 +329,7 @@ class Site:
         if FACTS_BEFORE.search(before):
             return fact
 
-        if document.source not in CODED_SOURCES or OWN_NUMBER_BEFORE.search(before):
+        if document.source not in CODED_SOURCES or document.source in UNLINKED_SOURCES or OWN_NUMBER_BEFORE.search(before):
             return None
 
         if document.source.endswith("kralyk.md") and code.startswith("S"):
@@ -336,6 +340,17 @@ class Site:
 
         return fact or machine
 
+    def scan_of(self, folio: str) -> str | None:
+        """
+        The scan that shows a page of the manuscript; parts of foldouts are on the scan of the whole leaf.
+        """
+        for name in [*SCANS.get(folio, []), folio, folio.rstrip("0123456789")]:
+            path = f"{SCAN_DIRECTORY}/{name}.jpg"
+            if (ROOT / path).is_file():
+                return path
+
+        return None
+
     def link_codes(self, document: Document, inline: Token) -> None:
         context = plain_text(inline)
         children, inside_link = [], False
@@ -343,22 +358,36 @@ class Site:
             if child.type in ("link_open", "link_close"):
                 inside_link = child.type == "link_open"
 
-            if child.type != "text" or inside_link or not CODE.search(child.content):
+            if child.type != "text" or inside_link:
                 children.append(child)
                 continue
 
+            found_all = sorted([*CODE.finditer(child.content), *FOLIO.finditer(child.content)], key=lambda m: m.start())
             pieces, last = [], 0
-            for found in CODE.finditer(child.content):
-                target = self.code_target(document, found.group(1), child.content[: found.start()], context)
-                if target is None:
+            for found in found_all:
+                if found.start() < last:
                     continue
 
-                out, anchor, title = target
+                name = found.group(1)
+                if found.re is FOLIO:
+                    scan = self.scan_of(name)
+                    if scan is None:
+                        continue
+
+                    link = f'<a class="folio" href="{relative_href(document.out, scan)}" target="_blank" title="sken {posixpath.basename(scan)}">{name}</a>'
+                    self.linked_folios += 1
+                else:
+                    target = self.code_target(document, name, child.content[: found.start()], context)
+                    if target is None:
+                        continue
+
+                    out, anchor, title = target
+                    link = f'<a class="ref" href="{relative_href(document.out, out, anchor)}" title="{html.escape(title, quote=True)}">{name}</a>'
+                    self.linked_codes += 1
+
                 pieces.append(html.escape(child.content[last : found.start()]))
-                href = relative_href(document.out, out, anchor)
-                pieces.append(f'<a class="ref" href="{href}" title="{html.escape(title, quote=True)}">{found.group(1)}</a>')
+                pieces.append(link)
                 last = found.end()
-                self.linked_codes += 1
 
             if not pieces:
                 children.append(child)
@@ -406,7 +435,7 @@ class Site:
                 if token is not heading_inline:
                     sections[-1].texts.append(plain_text(token))
                 self.rewrite_references(document, token)
-                if token is not heading_inline and id(token) not in first_cells and document.source not in UNLINKED_SOURCES:
+                if token is not heading_inline and id(token) not in first_cells:
                     self.link_codes(document, token)
 
             elif token.type in ("fence", "code_block"):
@@ -1136,6 +1165,7 @@ body { margin: 0; background: var(--bg); color: var(--text);
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 a.missing { color: var(--muted); text-decoration: underline dotted; }
 a.ref { text-decoration: none; border-bottom: 1px dotted currentColor; }
+a.folio { text-decoration: none; border-bottom: 1px dotted currentColor; }
 tr:target { outline: 2px solid var(--accent, #c80); }
 .topbar { display: none; }
 .layout { display: flex; align-items: flex-start; }

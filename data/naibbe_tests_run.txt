@@ -28,3 +28,19 @@ Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
   p 0.5 castilian_castigos_documentos_sancho_iv    facts 12 word gain 0.012 seam 0.006 kinds 3184
   p 0.9 castilian_castigos_documentos_sancho_iv    facts 14 word gain 0.041 seam 0.007 kinds 3311
   p 0.0 catalan_curial_e_guelfa                    facts 12 word gain 0.006 seam 0.005 kinds 3218
+  p 0.5 catalan_curial_e_guelfa                    facts 13 word gain 0.007 seam 0.009 kinds 3272
+  p 0.9 catalan_curial_e_guelfa                    facts 14 word gain 0.038 seam 0.009 kinds 3357
+  p 0.0 estonian_bible_nt                          facts 13 word gain 0.003 seam 0.003 kinds 3023
+  p 0.5 estonian_bible_nt                          facts 14 word gain 0.002 seam 0.002 kinds 3126
+  p 0.9 estonian_bible_nt                          facts 16 word gain 0.022 seam 0.004 kinds 3210
+  p 0.0 finnish_bible_nt_1938                      facts 12 word gain 0.002 seam 0.002 kinds 2813
+  p 0.5 finnish_bible_nt_1938                      facts 12 word gain 0.004 seam 0.003 kinds 2863
+  p 0.9 finnish_bible_nt_1938                      facts 14 word gain 0.026 seam 0.003 kinds 2916
+  p 0.0 frm_cent_nouvelles_nouvelles_1             facts 13 word gain 0.009 seam 0.001 kinds 3369
+  p 0.5 frm_cent_nouvelles_nouvelles_1             facts 12 word gain 0.009 seam 0.002 kinds 3423
+  p 0.9 frm_cent_nouvelles_nouvelles_1             facts 14 word gain 0.033 seam 0.004 kinds 3479
+  p 0.0 hausa_bible_nt                             facts 11 word gain 0.005 seam 0.005 kinds 2655
+  p 0.5 hausa_bible_nt                             facts 12 word gain 0.007 seam 0.006 kinds 2662
+  p 0.9 hausa_bible_nt                             facts 12 word gain 0.045 seam 0.010 kinds 2652
+  p 0.0 hawaiian_baibala_nt_1868                   facts 11 word gain 0.005 seam 0.003 kinds 2010
+  p 0.5 hawaiian_baibala_nt_1868                   facts 12 word gain 0.010 seam 0.002 kinds 2029

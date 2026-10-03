@@ -19,7 +19,8 @@ k3  Is a part of a word copied from the word above it?
     above it, above left and above right; held-out bits of part_attention.gain (odd pages train, even test).
     "Above" two ways: the same place counted from the left, and the same relative place in the line. Lines are
     paired inside a paragraph; first lines of paragraphs are left out (p/f of the first line).
-    Nulls: the upper lines dealt anew among the pairs of the page (keeps the place in the line, the main one),
+    Nulls: the upper lines dealt anew among the pairs of the page, no line above itself (keeps the place in the
+    line and the page; the main one),
     and the words of the upper line shuffled (keeps which line is above).
     Control: the pairs with the upper lines dealt anew, where every part of a word is with a given probability
     taken from one of the three words above it; two strengths.
@@ -119,6 +120,7 @@ LEAST_SKIP = 5
 SPAN = 6
 
 K3_NULLS = 40
+TRIES = 50
 K3_COPIED = (0.10, 0.30)
 SLOTS = ("beginning", "core", "ending")
 SHIFTS = ((-1, "above left"), (0, "above"), (1, "above right"))
@@ -215,7 +217,7 @@ def stacked(text: Text, codes: numpy.ndarray, page_of_line: numpy.ndarray) -> li
         if not text.paragraph[first[0]] == text.paragraph[upper[0]] == text.paragraph[lower[0]]:
             continue
 
-        pairs.append(Stacked(int(page_of_line[text.line[lower[0]]]), codes[upper], codes[lower]))
+        pairs.append(Stacked(int(page_of_line[text.line[lower[0]]]), codes[upper], codes[lower], index - 1, index))
     return pairs
 
 
@@ -294,13 +296,25 @@ def other_lines(pairs: list[Stacked], rng: numpy.random.Generator) -> list[Stack
 
     out = list(pairs)
     for indexes in by_page.values():
-        for index, source in zip(indexes, rng.permutation(indexes)):
-            out[index] = Stacked(pairs[index].page, pairs[source].upper, pairs[index].lower)
+        for index, source in zip(indexes, dealt_without_own_line(pairs, indexes, rng)):
+            out[index] = Stacked(pairs[index].page, pairs[source].upper, pairs[index].lower, pairs[source].upper_line, pairs[index].lower_line)
     return out
 
 
+def dealt_without_own_line(pairs: list[Stacked], indexes: list[int], rng: numpy.random.Generator) -> list[int]:
+    """
+    The pairs of a page in another order such that no line gets itself as the line above it (a line is the
+    lower line of one pair and the upper line of the next); after TRIES attempts the order is left as it was.
+    """
+    for _ in range(TRIES):
+        sources = rng.permutation(indexes).tolist()
+        if all(pairs[source].upper_line != pairs[index].lower_line for index, source in zip(indexes, sources)):
+            return sources
+    return indexes
+
+
 def upper_shuffled(pairs: list[Stacked], rng: numpy.random.Generator) -> list[Stacked]:
-    return [Stacked(p.page, rng.permutation(p.upper), p.lower) for p in pairs]
+    return [Stacked(p.page, rng.permutation(p.upper), p.lower, p.upper_line, p.lower_line) for p in pairs]
 
 
 def copied_from_above(pairs: list[Stacked], share: float, rng: numpy.random.Generator) -> list[Stacked]:
@@ -311,7 +325,7 @@ def copied_from_above(pairs: list[Stacked], share: float, rng: numpy.random.Gene
         inside = (over >= 0) & (over < len(pair.upper))
         source = pair.upper[numpy.clip(over, 0, len(pair.upper) - 1), numpy.arange(3)]
         take = (rng.random((few, 3)) < share) & inside & (source >= 0) & (pair.lower >= 0)
-        out.append(Stacked(pair.page, pair.upper, numpy.where(take, source, pair.lower)))
+        out.append(Stacked(pair.page, pair.upper, numpy.where(take, source, pair.lower), pair.upper_line, pair.lower_line))
     return out
 
 
@@ -764,12 +778,15 @@ class Copyist:
 @dataclass
 class Stacked:
     """
-    A line and the line above it as parts of words: rows are words, columns beginning, core, ending.
+    A line and the line above it as parts of words (rows are words, columns beginning, core, ending) and the
+    numbers of the two lines.
     """
 
     page: int
     upper: numpy.ndarray
     lower: numpy.ndarray
+    upper_line: int
+    lower_line: int
 
 
 @dataclass
