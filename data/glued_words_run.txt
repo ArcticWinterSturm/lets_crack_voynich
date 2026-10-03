@@ -1,0 +1,24 @@
+hands 2 and 3: 22406 words, 6331 outside the pattern (28%); uncertain spaces 8.0%
+
+  pieces: a short piece before a word of the pattern, written together / apart with a sure space / apart with an uncertain space
+    l     983 /   42 /   68   together 90%; of the spaces uncertain 62%
+    ol    699 /  182 /  101   together 71%; of the spaces uncertain 36%
+    r     230 /   39 /   25   together 78%; of the spaces uncertain 39%
+    or     99 /  117 /   63   together 35%; of the spaces uncertain 35%
+    s      19 /    2 /    3   together 79%; of the spaces uncertain 60%
+    ar     77 /  141 /   30   together 31%; of the spaces uncertain 18%
+    al    135 /   89 /   24   together 54%; of the spaces uncertain 21%
+    o     104 /    3 /    5   together 93%; of the spaces uncertain 62%
+    y      14 /   21 /    9   together 32%; of the spaces uncertain 30%
+    d      32 /    0 /    1   together 97%; of the spaces uncertain 100%
+    ch    244 /    1 /    0   together 100%; of the spaces uncertain 0%
+    sh     75 /    0 /    0   together 100%; of the spaces uncertain 0%
+
+  length: 2636 of the 3281 different words outside the pattern can be cut; the shorter piece has 1 glyphs 26%, 2 glyphs 47%, 3 glyphs 23%, 4+ glyphs 4%
+
+  full: two common words (3+ glyphs, 20+ times) next to each other 4525 times, written as one 389 times (7.9%)
+
+  resplit: first 20000 words; 588 words (2.9%) are outside the pattern and cannot be cut
+    as written                                      20000 words,  4397 different, 69% once, length 4.49 ± 1.62
+    words outside the pattern cut back              20000 words,  2069 different, 57% once, length 3.58 ± 1.62
+    the same without the words that cannot be cut   20000 words,  1626 different, 46% once, length 3.50 ± 1.50
