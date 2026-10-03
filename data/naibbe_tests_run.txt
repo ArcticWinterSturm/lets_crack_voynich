@@ -71,3 +71,38 @@ Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
   p 0.9 lithuanian_bible_nt_modern                 facts 13 word gain 0.029 seam 0.002 kinds 3544
   p 0.0 lombard_gagnola_storia_di_milano_1497      facts 12 word gain 0.004 seam 0.005 kinds 3262
   p 0.5 lombard_gagnola_storia_di_milano_1497      facts 14 word gain 0.005 seam 0.004 kinds 3346
+  p 0.9 lombard_gagnola_storia_di_milano_1497      facts 14 word gain 0.027 seam 0.005 kinds 3315
+  p 0.0 maltese_leipzig_news_2020                  facts 11 word gain 0.001 seam 0.002 kinds 3650
+  p 0.5 maltese_leipzig_news_2020                  facts 11 word gain 0.002 seam 0.005 kinds 3632
+  p 0.9 maltese_leipzig_news_2020                  facts 13 word gain 0.018 seam 0.005 kinds 3693
+  p 0.0 manx_bible_esther_nt_1775                  facts 12 word gain 0.002 seam 0.004 kinds 3471
+  p 0.5 manx_bible_esther_nt_1775                  facts 12 word gain 0.009 seam 0.005 kinds 3478
+  p 0.9 manx_bible_esther_nt_1775                  facts 12 word gain 0.045 seam 0.002 kinds 3490
+  p 0.0 maori_bible_nt                             facts 11 word gain 0.010 seam 0.009 kinds 1965
+  p 0.5 maori_bible_nt                             facts 13 word gain 0.016 seam 0.010 kinds 1991
+  p 0.9 maori_bible_nt                             facts 14 word gain 0.086 seam 0.010 kinds 1998
+  p 0.0 mdu_ars_moriendi_1488                      facts 11 word gain 0.007 seam 0.008 kinds 3142
+  p 0.5 mdu_ars_moriendi_1488                      facts 11 word gain 0.022 seam 0.008 kinds 3189
+  p 0.9 mdu_ars_moriendi_1488                      facts 14 word gain 0.064 seam 0.009 kinds 3225
+  p 0.0 me_alphabet_of_tales                       facts 11 word gain 0.006 seam 0.003 kinds 3546
+  p 0.5 me_alphabet_of_tales                       facts 12 word gain 0.006 seam 0.005 kinds 3640
+  p 0.9 me_alphabet_of_tales                       facts 12 word gain 0.046 seam 0.006 kinds 3709
+  p 0.0 mhg_herbort_von_fritzlar_liet_von          facts 11 word gain 0.008 seam 0.005 kinds 3511
+  p 0.5 mhg_herbort_von_fritzlar_liet_von          facts 12 word gain 0.005 seam 0.006 kinds 3594
+  p 0.9 mhg_herbort_von_fritzlar_liet_von          facts 12 word gain 0.036 seam 0.003 kinds 3659
+  p 0.0 nahuatl_bible_nt_modern                    facts 12 word gain 0.021 seam 0.005 kinds 2670
+  p 0.5 nahuatl_bible_nt_modern                    facts 12 word gain 0.033 seam 0.007 kinds 2683
+  p 0.9 nahuatl_bible_nt_modern                    facts 14 word gain 0.112 seam 0.010 kinds 2674
+  p 0.0 navarro_aragonese_cronica_eugui            facts 12 word gain 0.006 seam 0.004 kinds 3329
+  p 0.5 navarro_aragonese_cronica_eugui            facts 12 word gain 0.009 seam 0.004 kinds 3353
+  p 0.9 navarro_aragonese_cronica_eugui            facts 14 word gain 0.041 seam 0.007 kinds 3375
+  p 0.0 occitan_legenda_aurea_tausend              facts 13 word gain 0.005 seam 0.004 kinds 3386
+  p 0.5 occitan_legenda_aurea_tausend              facts 14 word gain 0.009 seam 0.003 kinds 3420
+  p 0.9 occitan_legenda_aurea_tausend              facts 13 word gain 0.034 seam 0.006 kinds 3470
+  p 0.0 oldnorse_brennu_njals_saga                 facts 12 word gain 0.008 seam 0.006 kinds 3453
+  p 0.5 oldnorse_brennu_njals_saga                 facts 11 word gain 0.011 seam 0.004 kinds 3424
+  p 0.9 oldnorse_brennu_njals_saga                 facts 12 word gain 0.061 seam 0.009 kinds 3428
+  p 0.0 pali_milindapanha                          facts 12 word gain 0.009 seam 0.004 kinds 2899
+  p 0.5 pali_milindapanha                          facts 12 word gain 0.010 seam 0.006 kinds 2975
+  p 0.9 pali_milindapanha                          facts 13 word gain 0.052 seam 0.009 kinds 2973
+  p 0.0 polish_biblia_krolowej_zofii               facts 11 word gain 0.011 seam 0.006 kinds 3630

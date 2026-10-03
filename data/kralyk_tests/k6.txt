@@ -18,4 +18,4 @@ K6  the measures the project has, on the manuscript and on the planted sparse ci
     word types in 10000 words                         2369.000 1744.600 [1735.000 to 1765.000] 2480.400 [2352.000 to 2574.000]
     four commonest cores (share of words)                0.456          0.469 [0.464 to 0.473]          0.486 [0.479 to 0.494]
     gain from the word 1 place back                      0.024         0.001 [-0.002 to 0.003]          0.097 [0.085 to 0.106]
-    gain from the word 6 and 8 places back              -0.000          0.005 [0.002 to 0.006]          0.006 [0.004 to 0.009]
+    gain from the words 6 to 11 places back (sum)        0.009          0.018 [0.014 to 0.020]         0.010 [-0.005 to 0.028]

@@ -58,7 +58,7 @@ k6  Which of the measures the project already has tell the planted sparse cipher
     word, given its first glyph, above order_beyond_seam.seam_shuffle), runs of three words written twice
     (repeats), word every other place (facts.aba_ratio), own repeated words and words bound to a paragraph
     (topic_locality.locality), share of word types written once, share of the four commonest cores, gain from
-    the word 1 and 6 to 8 places back (word_distance).
+    the word 1 place back and from the words 6 to 11 places back, summed (word_distance).
     Texts: the manuscript and SEEDS planted texts with filler drawn and with filler copied, by hand.
     A measure tells the cipher apart when the manuscript lies outside the range of the planted texts by more
     than the width of that range, in all three hands on the same side.
@@ -141,6 +141,7 @@ SEEDS = 5
 SIZE = 10_000
 DOCUMENT = 90
 TALL_SHUFFLES = 10
+FAR_SHUFFLES = 5
 
 Word = tuple[str, ...]
 
@@ -571,13 +572,13 @@ def k6() -> None:
             print(f"    {name:<46}{rows['manuscript'][0][name]:>12.3f}{cells}", flush=True)
 
     print("\n  does the measure tell the planted cipher from the manuscript? (manuscript outside the planted range by more than its width; side by hand 1 / 2 / 3)")
-    print(f"    {'measure':<46}{'filler drawn':>24}{'filler copied':>24}")
+    print(f"    {'measure':<46}{'manuscript':>26}{'filler drawn':>26}{'':>16}{'filler copied':>26}")
     for name in table["1"]["manuscript"][0]:
-        cells = ""
+        cells = f"{' / '.join(f'{table[hand]['manuscript'][0][name]:.3f}' for hand in HANDS):>26}"
         for label in ("filler drawn", "filler copied"):
             sides = [side(table[hand]["manuscript"][0][name], [r[name] for r in table[hand][label]]) for hand in HANDS]
             verdict = "yes" if sides[0] != "=" and len(set(sides)) == 1 else "no" if set(sides) == {"="} else "partly"
-            cells += f"{verdict + ' (' + ' '.join(sides) + ')':>24}"
+            cells += f"{' / '.join(f'{statistics.fmean(r[name] for r in table[hand][label]):.3f}' for hand in HANDS):>26}{verdict + ' (' + ' '.join(sides) + ')':>16}"
         print(f"    {name:<46}{cells}")
     print("    + the manuscript is above the planted texts, - below, = inside or too near")
 
@@ -619,7 +620,8 @@ def measures(text: Text, page_of_line: numpy.ndarray) -> dict[str, float]:
     counts = Counter(flat[:SIZE])
     cores = Counter("".join(split(w)[1]) for line in lines for w in line)
     units = [[w for line in page for w in ("".join(g) for g in line)] for page in pages.values()]
-    back, _ = profile([u for u in units if len(u) >= 30])
+    units = [u for u in units if len(u) >= 30]
+    back, _ = profile(units)
     return {
         "gain of the word from the word before": by_class - by_word,
         "gain of the core from the core before": core_gain([["".join(split(w)[1]) or "-" for w in line] for line in lines]),
@@ -634,8 +636,20 @@ def measures(text: Text, page_of_line: numpy.ndarray) -> dict[str, float]:
         f"word types in {SIZE} words": float(len(counts)),
         "four commonest cores (share of words)": sum(c for _, c in cores.most_common(4)) / sum(cores.values()),
         "gain from the word 1 place back": back[0],
-        "gain from the word 6 and 8 places back": (back[4] + back[5]) / 2,
+        "gain from the words 6 to 11 places back (sum)": far_gain(units),
     }
+
+
+def far_gain(units: list[list[str]]) -> float:
+    """
+    word_distance.profile summed over the places where the next signal word stands: bits the word 6 to 11
+    places back adds, as written minus the words shuffled inside the page.
+    """
+    rng = random.Random(1)
+    reach = range(LEAST_SKIP + 1, LEAST_SKIP + SPAN + 1)
+    written = sum(chain_gain(units, gap) for gap in reach)
+    mixed = [sum(chain_gain([rng.sample(u, len(u)) for u in units], gap) for gap in reach) for _ in range(FAR_SHUFFLES)]
+    return written - statistics.fmean(mixed)
 
 
 def tall_reach(pages: list[list[list[Word]]]) -> float:
