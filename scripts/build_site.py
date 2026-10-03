@@ -106,6 +106,53 @@ HOME_CARDS = [
 
 MARKDOWN = MarkdownIt("commonmark", {"html": False}).enable(["table", "strikethrough"])
 PATH_LIKE = re.compile(r"^[\w.~/-]+$")
+FACTS_SOURCE = "docs/FAKTA.md"
+MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
+UNLINKED_SOURCES = (
+    "docs/log.md",
+    "docs/hypotezy_agenti/kralyk_naibbe_c.md",
+    "docs/hypotezy_agenti/kralyk_pevny_odstup.md",
+)
+# Documents where A1, M11 or T5 are the codes of the project. Elsewhere (surveys, grammars by hand, proposals
+# of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
+CODED_SOURCES = (
+    "KARTA.md",
+    "ZMENY.md",
+    "VLASTNOSTI.md",
+    "HYPOTEZY.md",
+    "SIFRA.md",
+    "PISARI.md",
+    "TODO.md",
+    "EXPERIMENTY.md",
+    "RUKOPIS.md",
+    "docs/FAKTA.md",
+    "docs/hypotezy_agenti/mechanismus.md",
+    "docs/hypotezy_agenti/kralyk.md",
+    "docs/gramatika/SYNTEZA.md",
+    "docs/clanky/NAMETY.md",
+    "docs/pozorovani/dluzne_testy.md",
+    "docs/pozorovani/periody_kol.md",
+    "docs/pozorovani/f57v_nakres_kotoucu.md",
+    "docs/pozorovani/f57v_kotouc.md",
+    "docs/pozorovani/krouzky.md",
+    "docs/pozorovani/znacky_nastaveni.md",
+    "docs/pozorovani/cisla.md",
+    "docs/pozorovani/rada_znacek.md",
+    "docs/pozorovani/popisky_zodiak_astro.md",
+    "docs/pozorovani/hranice_slov.md",
+    "docs/pozorovani/poradi_slov.md",
+    "docs/pozorovani/strom_slovnik.md",
+    "docs/pozorovani/opravy.md",
+    "docs/pozorovani/okraje_skenu.md",
+)
+CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,2})(?![\w-])")
+FACT_ROW = re.compile(r"^\| ([A-P]\d{1,2})\b[^|]*\|([^|]*)\|")
+MACHINE_CODE = re.compile(r"\b(M\d{1,2}b?|[FOPWGST]\d{1,2})\b")
+MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) až \1(\d{1,2})\b")
+SHEET_BEFORE = re.compile(r"(arch|archu|archy|archem|archů|sheet|složk[ay])\s*$")
+FACTS_BEFORE = re.compile(r"FAKTA\s*$")
+OWN_NUMBER_BEFORE = re.compile(r"(oddíl|oddílu|oddíly|Hypotéza|hypotéza|hypotézy)\s*„?$")
+MACHINE_TALK = re.compile(r"stroj|Stroj|pomůck|\b(M\d|O\d|W\d|S[123])\b")
 URL_SCHEME = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
 MODULE_DOCSTRING = re.compile(
     r"\A(?:\s*#[^\n]*\n)*\s*[rR]?(\"\"\"|''')(.*?)\1", re.DOTALL
@@ -168,6 +215,7 @@ class Site:
         self.dir_targets: dict[str, tuple[str, str]] = {}
         self.paths_by_name: dict[str, list[str]] = {}
         self.missing_references: list[tuple[str, str]] = []
+        self.linked_codes = 0
         self.search_pages: list[dict[str, str]] = []
         self.search_sections: list[dict[str, str | int]] = []
         self.written: set[str] = set()
@@ -224,8 +272,103 @@ class Site:
         return sorted({parent_of(path) for path in self.listed_files}, key=natural_key)
 
     def render_documents(self) -> None:
+        self.index_codes()
         for document in self.documents:
             self.render_document(document)
+
+    def index_codes(self) -> None:
+        """
+        Where every code of the project points: rows of the tables of measurements (A1, D18, P43) and the
+        machines and tests of the page of mechanisms (M11, O2, S1, T5), each with a title for the tooltip.
+        """
+        outs = {document.source: document.out for document in self.documents}
+        self.facts: dict[str, tuple[str, str, str]] = {}
+        self.machines: dict[str, tuple[str, str, str]] = {}
+        if FACTS_SOURCE in outs:
+            for line in (ROOT / FACTS_SOURCE).read_text(encoding="utf-8").splitlines():
+                row = FACT_ROW.match(line)
+                if row:
+                    claim = re.sub(r"[*`]", "", row.group(2)).strip()
+                    self.facts[row.group(1)] = (outs[FACTS_SOURCE], row.group(1), claim)
+
+        if MACHINES_SOURCE not in outs:
+            return
+
+        rank: dict[str, int] = {}
+        used: set[str] = set()
+        tokens = MARKDOWN.parse((ROOT / MACHINES_SOURCE).read_text(encoding="utf-8"))
+        for position, token in enumerate(tokens):
+            if token.type != "heading_open":
+                continue
+
+            title = plain_text(tokens[position + 1])
+            anchor = unique_slug(title, used)
+            codes = set(MACHINE_CODE.findall(title))
+            for letter, first, last in MACHINE_RANGE.findall(title):
+                codes |= {f"{letter}{n}" for n in range(int(first), int(last) + 1)}
+            starts_with_code = bool(MACHINE_CODE.match(title))
+            priority = 3 if starts_with_code else 2 if title.startswith(("Stroje", "Test")) else 1
+            for code in codes:
+                if priority > rank.get(code, 0):
+                    rank[code] = priority
+                    self.machines[code] = (outs[MACHINES_SOURCE], anchor, title)
+
+    def code_target(self, document: Document, code: str, before: str, context: str) -> tuple[str, str, str] | None:
+        """
+        A code that is both a machine and a row of the tables (P1 to P10, F1 to F3, G1 to G4) is a machine on
+        the page of mechanisms and wherever the sentence talks about machines, a row elsewhere.
+        """
+        if SHEET_BEFORE.search(before):
+            return None
+
+        fact, machine = self.facts.get(code), self.machines.get(code)
+        if FACTS_BEFORE.search(before):
+            return fact
+
+        if document.source not in CODED_SOURCES or OWN_NUMBER_BEFORE.search(before):
+            return None
+
+        if document.source.endswith("kralyk.md") and code.startswith("S"):
+            return None
+
+        if fact and machine:
+            return machine if document.source == MACHINES_SOURCE or MACHINE_TALK.search(context) else fact
+
+        return fact or machine
+
+    def link_codes(self, document: Document, inline: Token) -> None:
+        context = plain_text(inline)
+        children, inside_link = [], False
+        for child in inline.children or []:
+            if child.type in ("link_open", "link_close"):
+                inside_link = child.type == "link_open"
+
+            if child.type != "text" or inside_link or not CODE.search(child.content):
+                children.append(child)
+                continue
+
+            pieces, last = [], 0
+            for found in CODE.finditer(child.content):
+                target = self.code_target(document, found.group(1), child.content[: found.start()], context)
+                if target is None:
+                    continue
+
+                out, anchor, title = target
+                pieces.append(html.escape(child.content[last : found.start()]))
+                href = relative_href(document.out, out, anchor)
+                pieces.append(f'<a class="ref" href="{href}" title="{html.escape(title, quote=True)}">{found.group(1)}</a>')
+                last = found.end()
+                self.linked_codes += 1
+
+            if not pieces:
+                children.append(child)
+                continue
+
+            pieces.append(html.escape(child.content[last:]))
+            linked = Token("html_inline", "", 0)
+            linked.content = "".join(pieces)
+            children.append(linked)
+        inline.children = children
 
     def render_document(self, document: Document) -> None:
         text = (ROOT / document.source).read_text(encoding="utf-8")
@@ -235,6 +378,7 @@ class Site:
         preamble = SearchSection(heading="", anchor="")
         sections = [preamble]
         heading_inline: Token | None = None
+        first_cells: set[int] = set()
 
         for position, token in enumerate(tokens):
             if token.type == "heading_open":
@@ -251,10 +395,19 @@ class Site:
                 )
                 append_permalink(heading_inline, heading.anchor)
 
+            elif token.type == "tr_open" and document.source == FACTS_SOURCE:
+                cell = tokens[position + 2] if position + 2 < len(tokens) else None
+                row = re.match(r"([A-P]\d{1,2})\b", cell.content) if cell is not None and cell.type == "inline" else None
+                if row and row.group(1) in self.facts:
+                    token.attrSet("id", row.group(1))
+                    first_cells.add(id(cell))
+
             elif token.type == "inline":
                 if token is not heading_inline:
                     sections[-1].texts.append(plain_text(token))
                 self.rewrite_references(document, token)
+                if token is not heading_inline and id(token) not in first_cells and document.source not in UNLINKED_SOURCES:
+                    self.link_codes(document, token)
 
             elif token.type in ("fence", "code_block"):
                 sections[-1].texts.append(token.content)
@@ -982,6 +1135,8 @@ body { margin: 0; background: var(--bg); color: var(--text);
   font: 17px/1.62 Georgia, "Noto Serif", "DejaVu Serif", serif; }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 a.missing { color: var(--muted); text-decoration: underline dotted; }
+a.ref { text-decoration: none; border-bottom: 1px dotted currentColor; }
+tr:target { outline: 2px solid var(--accent, #c80); }
 .topbar { display: none; }
 .layout { display: flex; align-items: flex-start; }
 .side { position: sticky; top: 0; flex: 0 0 17.5rem; height: 100vh; overflow-y: auto; padding: 1rem;

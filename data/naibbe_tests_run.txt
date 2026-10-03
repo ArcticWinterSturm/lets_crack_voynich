@@ -1,0 +1,30 @@
+Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
+  verify: the author's clean_line and clean() agree on Pliny: True
+  verify: Pliny, book 16                             52641 letters, author 34409 words, write() 34409 words, the same word for word: True
+  verify: albanian_buzuku_meshari                    34000 letters, author 22255 words, write() 22255 words, the same word for word: True
+  verify: aljamiado_alcoran_toledo_1606_latin        34000 letters, author 22276 words, write() 22276 words, the same word for word: True
+  verify: aragonese_cuento_tristan_leonis            34000 letters, author 22239 words, write() 22239 words, the same word for word: True
+  151 runs to do, 0 kept
+  p 0.0 author's ciphertext of Pliny               facts 12 word gain 0.002 seam 0.003 kinds 3306
+  p 0.0 albanian_buzuku_meshari                    facts 12 word gain 0.004 seam 0.005 kinds 2848
+  p 0.5 albanian_buzuku_meshari                    facts 12 word gain 0.006 seam 0.006 kinds 2937
+  p 0.9 albanian_buzuku_meshari                    facts 14 word gain 0.029 seam 0.006 kinds 2958
+  p 0.5 aljamiado_alcoran_toledo_1606_latin        facts 14 word gain 0.019 seam 0.007 kinds 3254
+  p 0.0 aljamiado_alcoran_toledo_1606_latin        facts 12 word gain 0.013 seam 0.009 kinds 3276
+  p 0.9 aljamiado_alcoran_toledo_1606_latin        facts 14 word gain 0.058 seam 0.007 kinds 3420
+  p 0.0 aragonese_cuento_tristan_leonis            facts 12 word gain 0.012 seam 0.005 kinds 3189
+  p 0.5 aragonese_cuento_tristan_leonis            facts 13 word gain 0.016 seam 0.008 kinds 3230
+  p 0.9 aragonese_cuento_tristan_leonis            facts 15 word gain 0.072 seam 0.007 kinds 3239
+  p 0.0 basque_axular_gero                         facts 12 word gain 0.004 seam 0.008 kinds 3156
+  p 0.5 basque_axular_gero                         facts 12 word gain 0.005 seam 0.005 kinds 3213
+  p 0.9 basque_axular_gero                         facts 12 word gain 0.037 seam 0.005 kinds 3271
+  p 0.0 berber_kabyle_new_testament                facts 12 word gain 0.002 seam 0.003 kinds 3253
+  p 0.5 berber_kabyle_new_testament                facts 12 word gain 0.004 seam 0.005 kinds 3291
+  p 0.9 berber_kabyle_new_testament                facts 15 word gain 0.030 seam 0.004 kinds 3289
+  p 0.0 breton_sarmoniou_quere                     facts 12 word gain 0.004 seam 0.005 kinds 3488
+  p 0.5 breton_sarmoniou_quere                     facts 11 word gain 0.006 seam 0.004 kinds 3676
+  p 0.9 breton_sarmoniou_quere                     facts 12 word gain 0.030 seam 0.007 kinds 3653
+  p 0.0 castilian_castigos_documentos_sancho_iv    facts 12 word gain 0.006 seam 0.005 kinds 3152
+  p 0.5 castilian_castigos_documentos_sancho_iv    facts 12 word gain 0.012 seam 0.006 kinds 3184
+  p 0.9 castilian_castigos_documentos_sancho_iv    facts 14 word gain 0.041 seam 0.007 kinds 3311
+  p 0.0 catalan_curial_e_guelfa                    facts 12 word gain 0.006 seam 0.005 kinds 3218
