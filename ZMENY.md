@@ -6,7 +6,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Stav k 3. 10. 2026, večer:
 
-- **Šifra Naibbe proti našim mírám a rozklad rukopisu jejími tabulkami** (testy K1 a K2 z `docs/hypotezy_agenti/kralyk.md`): základní Naibbe, Naibbe s tabulkou opisovanou od sousedů, a jestli „písmena“ v rukopisu rozloženém Greshkovými tabulkami na sebe navazují.
+- **Stroje s velkým listem a přívěskem** (S4 a dál): S1 s listem o všech slovech ve vzorci, s krátkým přívěskem u čtvrtiny slov, a dlouhé kotouče se zarážkami; měří se jako ostatní stroje a popis přijde na stránku mechanismů.
 - **Čtyři testy k řídké šifře** (K3 až K6 tamtéž): svislé vazby částí slova, první slovo odstavce a slova za ním, řetěz od začátku odstavce s přeskokem podle rysu slova, a které naše hotové míry by řídkou šifru od rukopisu odlišily.
 - **Prolinkování dokumentů:** zmínky strojů, řádků tabulek měření a pokusů jako odkazy s kotvou; až po textových změnách výš.
 
@@ -14,6 +14,7 @@ Hotové věci jsou hned níž.
 
 ## 3. 10. 2026
 
+- **Šifra Naibbe a kralykův návrh s opisem tabulek: změřeno, nesedí.** Základní Naibbe z autorových tabulek trefí pořadí (návaznost slov 0,006), četnosti jader (47 %) i velikost slovníku (3 203), ale nemá šev (0,005 proti 0,245) a slov psaných jednou má 41 % místo 65 %. Opisování tabulky od sousedů šev nevyrobí a slovník nezmění; jen posune podobnost sousedů k rukopisu. Rukopis rozložený Greshkovými tabulkami sled písmen nenese (B +0,012 bitu; šifra +0,588, i s polovinou slov nahrazenou +0,065) a tabulka v něm jde za posledním znakem předchozího slova, ne za jeho tabulkou. Platí pro Greshkovy tabulky; kontrola prošla. → `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
 - **Malý slovník kotoučů není překážka: slovník je ze dvou vrstev.** Do vzorce tří částí padne 72 % slov a je to jen třetina slovníku (1 397 různých slov); zbylých 28 % slov nese dvě třetiny slovníku a z 81 % jde rozříznout na dvě slova ve vzorci, typicky `l` nebo `ol` před běžným slovem. Jedno nastavení na slovo a u čtvrtiny slov krátké druhé dá 3 905 různých slov, 58 % jednou a délku 4,58 ± 1,65 (rukopis 4 261, 68 %, 4,48 ± 1,56). Delší kotouče točené zvlášť počet taky spraví, ale píšou slova, která rukopis nemá. Zastaralé věty o „nezměřené šifře“ v kartě a hypotézách jsou opravené: stroje, kde psané slovo je slovo textu (W1 až W8), jsou změřené a padají na délce slova. → `scripts/long_discs.py`, `data/long_discs_run.txt`, `docs/FAKTA.md` A16
 - **Test pevného odstupu (kralykův návrh řídké šifry) nemá sílu.** Zasazenou šifru přesně podle hypotézy, bez chyb v odpočtu, nenajde součet skóre (−1,5 odchylky) ani míra na jednotlivé dvojice slov (−1,3); platné slovo stojí několikrát častěji jako vata. Čísla rukopisu (+2,9 a +0,5) proto nejde číst. Hypotéza zůstává neměřená; další testy k ní se počítají. → `scripts/fixed_offset.py`, `data/fixed_offset_run.txt`
 - **Hypotézy a karta přepsané podle dneška.** Nově mezi vyloučeným: klíč přepínaný po řádcích, stránkách nebo arších a nuly poznatelné od oka. U postupu bez obsahu: návod pro písaře padá na lokalitě slov. Do úvah přibylo, kdo to psal (písaři platné slovo poznali, nad slovem není nic). → `HYPOTEZY.md`, `KARTA.md`

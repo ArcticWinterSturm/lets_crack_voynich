@@ -117,6 +117,88 @@ Kde si nejsem čtením jistá: návrh neříká, jestli se volba tabulky u dvoji
 - Rozdělení hodnot místa do tříd podle podobnosti okolí (Jensen–Shannon) a skóre „jako písmena“, s kalibrací na výstupu, kde je pravda známá. Naše hledání tříd brala části slova tak, jak jsou; shlukování homofonů do tříd jsme na úrovni částí slova nedělali (na úrovni znaků ano, B1).
 - Síla testu při špatném rozkladu slova (krok 5.6 návrhu).
 
+## Co se spočítalo
+
+Testy K1 a K2 z oddílu „Co by rozhodlo“ a k nim pravidlo S1 z kralykova návrhu (K1b), 3. 10. 2026. Skript `scripts/naibbe_tests.py`, výpis `data/naibbe_tests_run.txt`, tabulky a autorův šifrový text v `data/naibbe/` (zdroj a citace v `data/naibbe/ZDROJ.md`). Předpověď je zapsaná v hlavičce skriptu před měřením.
+
+**Čím se šifrovalo.** Vlastní implementací z autorových tabulek, která si u každého slova pamatuje písmeno, tabulku a roli; autorův `naibbe.py` tohle nevrací a pravidlo S1 neumí. Při stejném semínku dává slovo od slova totéž co autorova funkce `encrypt_naibbe` (čtyři texty po 22 až 34 tisících slov, pokaždé shoda). Balíček 52 karet, dělení 17/36, jako v `naibbe.py`. Zašifrováno 50 textů psaných latinkou (jeden z každé jazykové skupiny, stejný výběr jako u strojů S1 až S3), z každého 20 000 slov, řádky po 10 slovech, odstavce po 8 řádcích, archy po 300 slovech; k tomu autorův hotový šifrový text Plinia (prvních 20 000 slov). Písmena mimo 23 písmen tabulek se vynechala, nejvýš 9,7 % textu. Před měřením se slova sloučila stejně jako rukopis v `lines.voynich_paragraphs` (`t→k`, `f→p`, `cth→ckh`, `cfh→cph`, `ii→i`, `sh→ch`), protože na takovém textu je síto kalibrované.
+
+### K1 a K1b: Naibbe mírami projektu
+
+Medián přes 50 textů, v závorce nejmenší a největší hodnota. Rukopis týmiž funkcemi (odstavcový text podoby B, 23 084 slov, a podoby A, 11 231 slov).
+
+| míra | Naibbe, karty (S0) | autorův text Plinia | Naibbe-C, S1, p = 0,5 | Naibbe-C, S1, p = 0,9 | rukopis B | rukopis A |
+|---|---|---|---|---|---|---|
+| fakta z 21 | 12 (9 až 13) | 12 | 12 (11 až 14) | 14 (8 až 16) | 21 | 15 |
+| návaznost slov | 0,006 (0,001 až 0,028) | 0,002 | 0,009 (0,002 až 0,033) | 0,045 (0,018 až 0,135) | 0,005 | 0,003 |
+| návaznost jader | 0,000 (0,000 až 0,002) | 0,000 | 0,001 (0,000 až 0,003) | 0,006 (0,002 až 0,031) | 0,003 | 0,000 |
+| koncovka → další jádro | 0,029 (0,006 až 0,066) | 0,020 | 0,033 (0,015 až 0,072) | 0,054 (0,033 až 0,096) | 0,082 | 0,030 |
+| čtyři nejčastější jádra | 47 % (42 až 50) | 49 % | 47 % (41 až 49) | 47 % (41 až 49) | 54 % | 45 % |
+| různých slov na 20 000 | 3 203 (1 965 až 3 650) | 3 306 | 3 223 (1 991 až 3 676) | 3 278 (1 998 až 3 753) | 3 290 | 2 578 (na 11 231) |
+| z nich psaných jednou | 41 % (26 až 46) | 41 % | 41 % (24 až 45) | 41 % (23 až 46) | 65 % | 68 % |
+| různých slov bez sloučení | 4 087 | 4 331 | 4 148 | 4 169 | 4 225 | 3 217 |
+| slov doložených v B | 72 % (63 až 75) | 74 % | 71 % (62 až 75) | 71 % (62 až 74) | | |
+| glyfů zápisu na písmeno vstupu | 3,02 (2,87 až 3,20) | 3,06 | 3,04 | 3,05 | | |
+| šev (poslední → první znak) | 0,005 (0,001 až 0,016) | 0,003 | 0,005 (0,001 až 0,013) | 0,007 (0,002 až 0,019) | 0,245 | 0,137 |
+| vazba předního a zadního kusu | 0,373 (0,284 až 0,548) | 0,306 | 0,377 | 0,383 | 0,325 | 0,348 |
+| stejný přední kus vedle sebe, proti zamíchání | 0,95 (0,87 až 1,06) | 0,92 | 1,07 (0,98 až 1,26) | 1,22 (1,08 až 1,52) | 1,06 | 1,16 |
+| stejný přední kus nad sebou, proti zamíchání | 1,00 (0,95 až 1,05) | 0,99 | 1,12 (1,06 až 1,19) | 1,28 (1,21 až 1,36) | 1,19 | 1,13 |
+| stejné jádro do tří slov, proti zamíchání | 0,96 (0,92 až 1,03) | 0,97 | 1,03 (0,97 až 1,11) | 1,14 (1,05 až 1,26) | 1,17 | 1,16 |
+| soused nejvýš o jeden znak jiný, proti zamíchání | 0,84 (0,68 až 1,29) | 0,75 | 0,97 (0,79 až 1,53) | 1,16 (0,90 až 1,84) | 1,21 | 1,45 |
+
+Poslední čtyři řádky jsou poměr k týmž slovům zamíchaným v blocích po 30 řádcích. U rukopisu v nich je i barva řádku a místo v řádku, takže hodnota nad 1 u „nad sebou“ není doklad opisu z řádku výš (ten projekt měřil zvlášť a nenašel, E15).
+
+Fakta, na kterých padá víc než polovina textů. S0: podíl slov psaných jednou, vazba přes hranici slov (tři fakta o švu), `ok` po `-n`, opakování ob slovo, shluky častých slov, počasí koncovek, a u 29 textů z 50 `ch` se začátkem. S1 při p = 0,5 projde navíc opakování ob slovo. Při p = 0,9 projdou i shluky a počasí koncovek, ale u 48 textů z 50 padne návaznost slov.
+
+Co vyšlo proti předpovědi. Vyšlo: návaznost slov pod 0,025, šev do 0,03, 12 faktů, 2 500 až 5 000 různých slov s 40 až 55 % psaných jednou, asi 3 glyfy na písmeno. Nevyšlo: čekala jsem vazbu předního a zadního kusu pod 0,1 a je 0,373 (rukopis 0,325); čekala jsem návaznost jader nad 0,005 a je 0,000; slov doložených v B je 72 %, čekala jsem nejvýš dvě třetiny. U S1 jsem čekala, že opis podobnost sousedů přežene (poměr nad 1,3 už při p = 0,5) a ubere různých slov; při p = 0,5 je poměr 1,07, tedy jako v rukopisu, a různých slov neubylo.
+
+### K2: rukopis rozložený tabulkami
+
+Slovo se čte tak, jak by ho četl čtenář šifry: je-li celé v tabulkách, je to jedno písmeno; jinak se zkusí každý řez na přední a zadní kus. Čte se nesloučený přepis.
+
+| | ruce 2 a 3, podoba B (21 714 slov) | ruka 1 (10 481 slov) |
+|---|---|---|
+| slov s jedním čtením | 80,1 % | 71,3 % |
+| slov s víc čteními | 2,4 % | 4,1 % |
+| slov bez čtení | 17,4 % | 24,6 % |
+| slov, která jsou celá v tabulkách | 48,2 % | 32,1 % |
+| různých slov bez čtení | 54,2 % | 55,0 % |
+
+Nejčastější slova bez čtení v B: `l`, `s`, `r`, `o`, `checkhy`, `aiiin`, `cheky`, `checthy`.
+
+Vazby mezi sousedy na řádku, v bitech nad nulou; v závorce odchylky od nuly. První nula jsou slova zamíchaná uvnitř stránky, druhá `null_readings.permuted` (slovo se smí přesunout jen na místo se stejným prvním znakem, posledním znakem a vysokým znakem, takže drží šev).
+
+| vazba | rukopis B, nad zamíchanou stránku | rukopis B, nad nulu se švem | ruka 1, nad zamíchanou stránku | ruka 1, nad nulu se švem |
+|---|---|---|---|---|
+| (a) poslední písmeno → první písmeno dalšího slova | +0,031 (+19,8) | +0,012 (+4,9) | +0,020 (+2,8) | +0,002 (+0,6) |
+| (b) tabulka → tabulka dalšího slova | +0,004 (+5,8) | +0,003 (+3,6) | +0,001 (+0,4) | −0,001 (−0,5) |
+| (b) poslední znak → tabulka dalšího slova | +0,018 (+30,7) | +0,003 (+2,3) | +0,002 (+1,5) | −0,004 (−1,7) |
+| tabulka → tabulka, když je poslední znak známý | +0,001 (+1,3) | +0,002 (+2,5) | −0,002 (−0,5) | −0,001 (−0,3) |
+| poslední znak → tabulka, když je tabulka známá | +0,016 (+13,5) | +0,003 (+1,7) | −0,000 (−0,1) | −0,004 (−1,0) |
+| tabulka → tabulka ve stejné roli | +0,006 (+6,3) | +0,005 (+3,8) | +0,012 (+4,3) | +0,006 (+1,8) |
+
+**Kontrola prošla.** Tentýž rozklad a tytéž míry na šifrových textech z K1 a K1b (medián přes 50 textů, v závorce nejmenší a největší hodnota):
+
+| | sled písmen, nad nulu se švem | tabulka → tabulka, nad zamíchanou stránku | tabulka → tabulka ve stejné roli, nad zamíchanou stránku |
+|---|---|---|---|
+| Naibbe, karty (S0) | +0,588 (+0,369 až +0,900) | +0,001 (+4,5 odchylky) | +0,001 |
+| Naibbe-C, p = 0,5 | +0,585 | +0,043 (+149,8 odchylky) | +0,175 |
+| Naibbe-C, p = 0,9 | +0,582 | +0,293 (+343,4 odchylky) | +1,081 |
+| autorův text Plinia | +0,452 | +0,001 | +0,001 |
+| S0, polovina slov nahrazená náhodnými slovy z B | +0,065 (+0,035 až +0,128; +39,0 odchylky) | +0,000 | +0,000 |
+| p = 0,5, polovina slov nahrazená | +0,061 | +0,005 (+14,1 odchylky) | +0,024 (+47,3 odchylky) |
+| p = 0,9, polovina slov nahrazená | +0,066 | +0,035 | +0,153 |
+
+Rozklad vrací písmena i tabulky bez chyby (u slov s jedním čtením shoda 1,0000 ve všech 150 bězích; jedno čtení má 97,5 % slov). Sousední písmena otevřeného textu sdílejí 0,642 bitu (0,398 až 0,986) a sled písmen přečtený ze šifry vychází stejně. Opis tabulek je vidět při obou p, i po nahrazení poloviny slov. Šev v šifře není: poslední znak o tabulce dalšího slova neříká nic (+0,000).
+
+### Co z toho plyne
+
+- **Základní Naibbe sedí tam, kde jsem čekala, že padne, a padá jinde.** Sled písmen v jádrech nenechá (návaznost jader 0,000) a vazbu předního a zadního kusu má jako rukopis (0,373 proti 0,325), takže dvě námitky z rozboru výš (bod 1 a řádek o A14) se nepotvrdily. Nemá šev (0,005 proti 0,245), slov psaných jednou má 41 % proti 65 %, nemá shluky častých slov ani počasí koncovek a zápis je třikrát delší než vstup. Splní 12 faktů z 21; kontrola se zamíchanými písmeny jich v oddílu (g) splnila 14.
+- **Opisování tabulky od sousedů (S1) šev nevyrobí** (0,005 a 0,007) a podíl slov psaných jednou nezmění (41 %). Podobnost sousedů k rukopisu posune: při p = 0,5 vychází stejný přední kus vedle sebe 1,07 (rukopis B 1,06) a ostatní míry se nezhorší; při p = 0,9 už padne návaznost slov (0,045). Pravidlo volby tedy jde naladit na podobnost sousedů, ale ne na to, čím se rukopis od Naibbe liší nejvíc.
+- **S Greshkovými tabulkami rukopis sled písmen nenese.** V B zbývá nad nulou se švem 0,012 bitu, v ruce 1 nic (0,002); šifra dává 0,37 až 0,90 a i s polovinou slov rozbitou nejméně 0,035. Zbytek v B je padesátina toho, co dá šifra, a třetina nejslabší rozbité kontroly. Odkud ten zbytek je, změřené není; úsudek: známá stopa koncovka → další jádro (0,082 bitu v B), kterou nula se švem celou nedrží.
+- **Tabulka slova jde v B za posledním znakem předchozího slova, ne za jeho tabulkou:** poslední znak dává +0,016 bitu, i když je tabulka předchozího slova známá, tabulka při známém posledním znaku +0,001. Opis s p = 0,5 by dal +0,043 (rozbitý +0,005 a ve stejné roli +0,024); rukopis má ve stejné roli +0,006. Opis v síle p = 0,5 a víc tedy v rukopisu s těmito tabulkami není; slabší opis jsem neměřila (p = 0,25 v pokusu chybí).
+- **Meze.** K2 říká něco jen o Greshkových tabulkách a o řezu „celé slovo, nebo přední a zadní kus“; šifru téhož typu s jinými tabulkami nezasahuje. Rozbitá kontrola nahrazuje slova náhodně, ne tak, jak by se od skutečné šifry lišily špatně odhadnuté tabulky. Pravidla S2 a S3 (volba podle podoby slova) spočítaná nejsou.
+
 ## Hypotéza 2: řídká šifra s pevným odstupem
 
 Zdroj: `docs/hypotezy_agenti/kralyk_pevny_odstup.md`.

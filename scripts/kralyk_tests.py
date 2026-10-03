@@ -572,13 +572,13 @@ def k6() -> None:
             print(f"    {name:<46}{rows['manuscript'][0][name]:>12.3f}{cells}", flush=True)
 
     print("\n  does the measure tell the planted cipher from the manuscript? (manuscript outside the planted range by more than its width; side by hand 1 / 2 / 3)")
-    print(f"    {'measure':<46}{'manuscript':>26}{'filler drawn':>26}{'':>16}{'filler copied':>26}")
+    print(f"    {'measure':<46}{'manuscript':>32}{'filler drawn':>32}{'':>16}{'filler copied':>32}")
     for name in table["1"]["manuscript"][0]:
-        cells = f"{' / '.join(f'{table[hand]['manuscript'][0][name]:.3f}' for hand in HANDS):>26}"
+        cells = f"{' / '.join(f'{table[hand]['manuscript'][0][name]:.3f}' for hand in HANDS):>32}"
         for label in ("filler drawn", "filler copied"):
             sides = [side(table[hand]["manuscript"][0][name], [r[name] for r in table[hand][label]]) for hand in HANDS]
             verdict = "yes" if sides[0] != "=" and len(set(sides)) == 1 else "no" if set(sides) == {"="} else "partly"
-            cells += f"{' / '.join(f'{statistics.fmean(r[name] for r in table[hand][label]):.3f}' for hand in HANDS):>26}{verdict + ' (' + ' '.join(sides) + ')':>16}"
+            cells += f"{' / '.join(f'{statistics.fmean(r[name] for r in table[hand][label]):.3f}' for hand in HANDS):>32}{verdict + ' (' + ' '.join(sides) + ')':>16}"
         print(f"    {name:<46}{cells}")
     print("    + the manuscript is above the planted texts, - below, = inside or too near")
 

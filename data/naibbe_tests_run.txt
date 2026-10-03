@@ -143,3 +143,287 @@ Total ambiguity retries due to prefix+suffix collisions with unigrams: 0
   p 0.9 venetian_tristano_veneto                   facts 14 word gain 0.051 seam 0.007 kinds 3130
   p 0.0 vietnamese_bible_nt_1934                   facts 11 word gain 0.028 seam 0.013 kinds 3226
   p 0.5 vietnamese_bible_nt_1934                   facts 11 word gain 0.032 seam 0.010 kinds 3301
+  p 0.9 vietnamese_bible_nt_1934                   facts 14 word gain 0.135 seam 0.019 kinds 3335
+  p 0.0 welsh_mabinogion_red_book                  facts 12 word gain 0.004 seam 0.004 kinds 3322
+  p 0.5 welsh_mabinogion_red_book                  facts 12 word gain 0.005 seam 0.005 kinds 3441
+  p 0.9 welsh_mabinogion_red_book                  facts 13 word gain 0.039 seam 0.005 kinds 3488
+  p 0.0 xhosa_bible_nt                             facts 12 word gain 0.008 seam 0.006 kinds 3099
+  p 0.5 xhosa_bible_nt                             facts 13 word gain 0.013 seam 0.006 kinds 3174
+  p 0.9 xhosa_bible_nt                             facts 14 word gain 0.056 seam 0.008 kinds 3100
+  p 0.0 yoruba_bible_nt                            facts 13 word gain 0.021 seam 0.006 kinds 3085
+  p 0.5 yoruba_bible_nt                            facts 12 word gain 0.032 seam 0.006 kinds 3122
+  p 0.9 yoruba_bible_nt                            facts 14 word gain 0.084 seam 0.006 kinds 3184
+  p 0.0 zulu_bible_nt                              facts 11 word gain 0.013 seam 0.007 kinds 3023
+  p 0.5 zulu_bible_nt                              facts 13 word gain 0.015 seam 0.006 kinds 3051
+  p 0.9 zulu_bible_nt                              facts 14 word gain 0.069 seam 0.008 kinds 3042
+  Voynich B: 23084 words, facts 21
+  Voynich A: 11231 words, facts 15
+  hands 2 and 3, language B: 21714 words on 74 pages; permuted_places gives the text of null_readings.permuted: True
+  hand 1: 10481 words on 112 pages; permuted_places gives the text of null_readings.permuted: True
+
+K1 and K1b: the measures of the machines (median over the texts, least .. most)
+  letters of the texts outside the 23 letters of the tables and left out: at most 9.7% of a text
+
+  Naibbe, cards (S0): 50 texts
+     facts                 12.000        9.000 .. 13.000    
+     word gain              0.006        0.001 .. 0.028     
+     core gain              0.000        0.000 .. 0.002     
+     ending core            0.029        0.006 .. 0.066     
+     four                   0.473        0.419 .. 0.500     
+     kinds               3203.000     1965.000 .. 3650.000  
+     once                   0.412        0.264 .. 0.463     
+     kinds unmerged      4086.500     2525.000 .. 4755.000  
+     once unmerged          0.476        0.296 .. 0.530     
+     found                  0.716        0.628 .. 0.753     
+     found unmerged         0.665        0.581 .. 0.706     
+     length                 3.021        2.874 .. 3.196     
+     seam                   0.005        0.001 .. 0.016     
+     binding                0.373        0.284 .. 0.548     
+     front beside           0.954        0.874 .. 1.059     
+     front above            0.999        0.951 .. 1.049     
+     core within 3          0.956        0.919 .. 1.027     
+     near beside            0.841        0.682 .. 1.292     
+     facts failed in more than half of the texts: hapax share (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), ABA vs last-glyph chain (50), frequent words in bursts (50), ending climate (mbit) (50), ch-stems with a prefix (29)
+     glyphs in a word 4.62; neighbours alike, shares: front beside 0.087, front above 0.091, core within 3 0.065, near beside 0.026
+
+  Naibbe-C, rule S1, p = 0.5: 50 texts
+     facts                 12.000       11.000 .. 14.000    
+     word gain              0.009        0.002 .. 0.033     
+     core gain              0.001        0.000 .. 0.003     
+     ending core            0.033        0.015 .. 0.072     
+     four                   0.471        0.414 .. 0.490     
+     kinds               3222.500     1991.000 .. 3676.000  
+     once                   0.412        0.244 .. 0.451     
+     kinds unmerged      4148.000     2562.000 .. 4756.000  
+     once unmerged          0.473        0.273 .. 0.525     
+     found                  0.712        0.623 .. 0.747     
+     found unmerged         0.663        0.579 .. 0.699     
+     length                 3.039        2.883 .. 3.215     
+     seam                   0.005        0.001 .. 0.013     
+     binding                0.377        0.285 .. 0.563     
+     front beside           1.067        0.983 .. 1.264     
+     front above            1.120        1.059 .. 1.187     
+     core within 3          1.028        0.973 .. 1.114     
+     near beside            0.970        0.790 .. 1.528     
+     facts failed in more than half of the texts: hapax share (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), frequent words in bursts (50), ending climate (mbit) (50), ch-stems with a prefix (30)
+     glyphs in a word 4.64; neighbours alike, shares: front beside 0.098, front above 0.103, core within 3 0.070, near beside 0.030
+
+  Naibbe-C, rule S1, p = 0.9: 50 texts
+     facts                 14.000        8.000 .. 16.000    
+     word gain              0.045        0.018 .. 0.135     
+     core gain              0.006        0.002 .. 0.031     
+     ending core            0.054        0.033 .. 0.096     
+     four                   0.465        0.414 .. 0.489     
+     kinds               3278.000     1998.000 .. 3753.000  
+     once                   0.410        0.230 .. 0.457     
+     kinds unmerged      4169.000     2585.000 .. 4829.000  
+     once unmerged          0.465        0.273 .. 0.528     
+     found                  0.705        0.619 .. 0.735     
+     found unmerged         0.655        0.576 .. 0.685     
+     length                 3.049        2.892 .. 3.217     
+     seam                   0.007        0.002 .. 0.019     
+     binding                0.383        0.293 .. 0.558     
+     front beside           1.219        1.081 .. 1.518     
+     front above            1.277        1.214 .. 1.361     
+     core within 3          1.136        1.046 .. 1.258     
+     near beside            1.156        0.897 .. 1.844     
+     facts failed in more than half of the texts: hapax share (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), word-bigram gain (bits) (48), ch-stems with a prefix (35)
+     glyphs in a word 4.67; neighbours alike, shares: front beside 0.114, front above 0.119, core within 3 0.078, near beside 0.037
+
+  author's ciphertext of Pliny: 1 texts
+     facts                 12.000       12.000 .. 12.000    
+     word gain              0.002        0.002 .. 0.002     
+     core gain              0.000        0.000 .. 0.000     
+     ending core            0.020        0.020 .. 0.020     
+     four                   0.488        0.488 .. 0.488     
+     kinds               3306.000     3306.000 .. 3306.000  
+     once                   0.408        0.408 .. 0.408     
+     kinds unmerged      4331.000     4331.000 .. 4331.000  
+     once unmerged          0.475        0.475 .. 0.475     
+     found                  0.739        0.739 .. 0.739     
+     found unmerged         0.694        0.694 .. 0.694     
+     length                 3.059        3.059 .. 3.059     
+     seam                   0.003        0.003 .. 0.003     
+     binding                0.306        0.306 .. 0.306     
+     front beside           0.919        0.919 .. 0.919     
+     front above            0.993        0.993 .. 0.993     
+     core within 3          0.970        0.970 .. 0.970     
+     near beside            0.745        0.745 .. 0.745     
+     facts failed in more than half of the texts: hapax share (1), word boundary coupling (1), coupling inside line (mbit) (1), last glyph / word as predictor (1), k-stems: qok after -y (1), k-stems: ok after -n (1), ABA vs last-glyph chain (1), frequent words in bursts (1), ending climate (mbit) (1)
+     glyphs in a word 4.65; neighbours alike, shares: front beside 0.082, front above 0.087, core within 3 0.075, near beside 0.024
+
+  Voynich B: 23084 words
+     facts                 21.000
+     word gain              0.005
+     core gain              0.003
+     ending core            0.082
+     four                   0.535
+     kinds               3290.000
+     once                   0.648
+     kinds unmerged      4225.000
+     once unmerged          0.676
+     found                  1.000
+     found unmerged         1.000
+     length                   nan
+     seam                   0.245
+     binding                0.325
+     front beside           1.058
+     front above            1.193
+     core within 3          1.168
+     near beside            1.209
+     facts failed: 
+     glyphs in a word 4.50; neighbours alike, shares: front beside 0.129, front above 0.143, core within 3 0.120, near beside 0.064
+
+  Voynich A: 11231 words
+     facts                 15.000
+     word gain              0.003
+     core gain              0.000
+     ending core            0.030
+     four                   0.453
+     kinds               2578.000
+     once                   0.675
+     kinds unmerged      3217.000
+     once unmerged          0.689
+     found                  0.807
+     found unmerged         0.754
+     length                   nan
+     seam                   0.137
+     binding                0.348
+     front beside           1.156
+     front above            1.125
+     core within 3          1.157
+     near beside            1.450
+     facts failed: bits per glyph, word boundary coupling, ending agreement (neighbours), coupling inside line (mbit), Zipf top-20 length ratio, k-stems: qok after -y
+     glyphs in a word 4.01; neighbours alike, shares: front beside 0.138, front above 0.137, core within 3 0.081, near beside 0.076
+
+K2 control: the ciphertexts read back by the tables (median over the texts, least .. most)
+
+  Naibbe, cards (S0): 50 texts
+     words with no reading / one / more: 0.0% / 97.5% / 2.5%; whole words 47.3%
+     read back right: letters 1.0000 at least, tables 1.0000 at least
+     neighbouring letters of the plain text share 0.642 bits (0.398 .. 0.986)
+     links, letters and tables as written:
+        letter                                  0.649 bits on  18000 pairs;  above page +0.632 (+580.4 sd, +0.394 .. +0.972);  above seam kept +0.588 (+232.7 sd, +0.370 .. +0.900)
+        table after table                       0.002 bits on  18000 pairs;  above page +0.001 (  +4.9 sd, +0.000 .. +0.002);  above seam kept +0.001 (  +4.4 sd, +0.000 .. +0.002)
+        table after last glyph                  0.002 bits on  18000 pairs;  above page -0.000 (  -0.1 sd, -0.001 .. +0.001);  above seam kept -0.000 (  -0.3 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.014 bits on  18000 pairs;  above page +0.001 (  +1.5 sd, -0.000 .. +0.003);  above seam kept +0.001 (  +1.6 sd, -0.001 .. +0.003)
+        table after last glyph, table known     0.013 bits on  18000 pairs;  above page +0.000 (  +0.0 sd, -0.002 .. +0.002);  above seam kept -0.000 (  -0.1 sd, -0.002 .. +0.002)
+        table after table in the same role      0.003 bits on  14012 pairs;  above page +0.001 (  +3.3 sd, +0.000 .. +0.003);  above seam kept +0.001 (  +2.9 sd, +0.000 .. +0.003)
+     links, letters and tables read back:
+        letter                                  0.650 bits on  17732 pairs;  above page +0.632 (+560.7 sd, +0.394 .. +0.972);  above seam kept +0.588 (+237.2 sd, +0.369 .. +0.900)
+        table after table                       0.002 bits on  17116 pairs;  above page +0.001 (  +4.5 sd, +0.000 .. +0.003);  above seam kept +0.001 (  +4.6 sd, +0.000 .. +0.002)
+        table after last glyph                  0.002 bits on  17116 pairs;  above page +0.000 (  +0.1 sd, -0.001 .. +0.002);  above seam kept +0.000 (  +0.0 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.014 bits on  17116 pairs;  above page +0.002 (  +1.8 sd, -0.000 .. +0.004);  above seam kept +0.001 (  +1.5 sd, -0.000 .. +0.004)
+        table after last glyph, table known     0.014 bits on  17116 pairs;  above page +0.000 (  +0.1 sd, -0.002 .. +0.003);  above seam kept -0.000 (  -0.1 sd, -0.002 .. +0.002)
+        table after table in the same role      0.003 bits on  13502 pairs;  above page +0.001 (  +3.4 sd, +0.000 .. +0.003);  above seam kept +0.001 (  +2.6 sd, +0.000 .. +0.003)
+     links, read back after half of the words were replaced by words of Voynich B drawn at random:
+        letter                                  0.095 bits on  14531 pairs;  above page +0.070 ( +45.9 sd, +0.037 .. +0.139);  above seam kept +0.065 ( +39.0 sd, +0.035 .. +0.128)
+        table after table                       0.001 bits on  14126 pairs;  above page +0.000 (  +0.3 sd, -0.001 .. +0.001);  above seam kept +0.000 (  +0.3 sd, -0.001 .. +0.001)
+        table after last glyph                  0.003 bits on  14126 pairs;  above page +0.000 (  +0.0 sd, -0.001 .. +0.001);  above seam kept -0.000 (  -0.1 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.015 bits on  14126 pairs;  above page +0.000 (  +0.2 sd, -0.002 .. +0.005);  above seam kept +0.000 (  +0.1 sd, -0.002 .. +0.003)
+        table after last glyph, table known     0.017 bits on  14126 pairs;  above page +0.000 (  +0.0 sd, -0.002 .. +0.005);  above seam kept -0.000 (  -0.2 sd, -0.003 .. +0.004)
+        table after table in the same role      0.002 bits on  10336 pairs;  above page +0.000 (  +0.2 sd, -0.001 .. +0.001);  above seam kept +0.000 (  +0.1 sd, -0.001 .. +0.001)
+
+  Naibbe-C, rule S1, p = 0.5: 50 texts
+     words with no reading / one / more: 0.0% / 97.6% / 2.4%; whole words 47.3%
+     read back right: letters 1.0000 at least, tables 1.0000 at least
+     neighbouring letters of the plain text share 0.642 bits (0.399 .. 0.986)
+     links, letters and tables as written:
+        letter                                  0.647 bits on  18000 pairs;  above page +0.629 (+535.7 sd, +0.384 .. +0.972);  above seam kept +0.586 (+247.1 sd, +0.361 .. +0.898)
+        table after table                       0.044 bits on  18000 pairs;  above page +0.043 (+144.5 sd, +0.036 .. +0.052);  above seam kept +0.040 ( +54.6 sd, +0.033 .. +0.047)
+        table after last glyph                  0.003 bits on  18000 pairs;  above page +0.000 (  +0.9 sd, -0.000 .. +0.002);  above seam kept +0.000 (  +0.4 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.055 bits on  18000 pairs;  above page +0.043 ( +45.6 sd, +0.036 .. +0.052);  above seam kept +0.038 ( +36.0 sd, +0.032 .. +0.046)
+        table after last glyph, table known     0.014 bits on  18000 pairs;  above page +0.000 (  +0.1 sd, -0.002 .. +0.002);  above seam kept -0.001 (  -1.0 sd, -0.003 .. +0.001)
+        table after table in the same role      0.176 bits on  14044 pairs;  above page +0.174 (+356.8 sd, +0.154 .. +0.190);  above seam kept +0.159 ( +91.2 sd, +0.139 .. +0.170)
+     links, letters and tables read back:
+        letter                                  0.646 bits on  17744 pairs;  above page +0.629 (+544.6 sd, +0.385 .. +0.972);  above seam kept +0.585 (+244.7 sd, +0.361 .. +0.898)
+        table after table                       0.044 bits on  17128 pairs;  above page +0.043 (+149.8 sd, +0.035 .. +0.051);  above seam kept +0.039 ( +56.1 sd, +0.032 .. +0.047)
+        table after last glyph                  0.003 bits on  17128 pairs;  above page +0.000 (  +1.0 sd, -0.000 .. +0.002);  above seam kept +0.000 (  +0.3 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.055 bits on  17128 pairs;  above page +0.042 ( +42.7 sd, +0.036 .. +0.052);  above seam kept +0.038 ( +33.4 sd, +0.032 .. +0.047)
+        table after last glyph, table known     0.014 bits on  17128 pairs;  above page +0.000 (  +0.1 sd, -0.001 .. +0.003);  above seam kept -0.001 (  -0.9 sd, -0.002 .. +0.001)
+        table after table in the same role      0.177 bits on  13492 pairs;  above page +0.175 (+355.5 sd, +0.153 .. +0.189);  above seam kept +0.158 ( +92.0 sd, +0.138 .. +0.169)
+     links, read back after half of the words were replaced by words of Voynich B drawn at random:
+        letter                                  0.089 bits on  14545 pairs;  above page +0.065 ( +43.9 sd, +0.039 .. +0.137);  above seam kept +0.061 ( +39.3 sd, +0.035 .. +0.127)
+        table after table                       0.006 bits on  14136 pairs;  above page +0.005 ( +14.1 sd, +0.003 .. +0.007);  above seam kept +0.004 ( +10.5 sd, +0.003 .. +0.006)
+        table after last glyph                  0.003 bits on  14136 pairs;  above page +0.000 (  +0.4 sd, -0.001 .. +0.001);  above seam kept +0.000 (  +0.4 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.020 bits on  14136 pairs;  above page +0.005 (  +4.1 sd, +0.002 .. +0.008);  above seam kept +0.004 (  +4.1 sd, +0.001 .. +0.007)
+        table after last glyph, table known     0.017 bits on  14136 pairs;  above page -0.000 (  -0.0 sd, -0.002 .. +0.002);  above seam kept -0.000 (  +0.0 sd, -0.002 .. +0.002)
+        table after table in the same role      0.026 bits on  10352 pairs;  above page +0.024 ( +47.3 sd, +0.020 .. +0.032);  above seam kept +0.022 ( +27.2 sd, +0.018 .. +0.029)
+
+  Naibbe-C, rule S1, p = 0.9: 50 texts
+     words with no reading / one / more: 0.0% / 97.6% / 2.4%; whole words 47.2%
+     read back right: letters 1.0000 at least, tables 1.0000 at least
+     neighbouring letters of the plain text share 0.642 bits (0.398 .. 0.986)
+     links, letters and tables as written:
+        letter                                  0.645 bits on  18000 pairs;  above page +0.628 (+563.0 sd, +0.388 .. +0.976);  above seam kept +0.581 (+230.8 sd, +0.362 .. +0.898)
+        table after table                       0.297 bits on  18000 pairs;  above page +0.293 (+339.1 sd, +0.267 .. +0.323);  above seam kept +0.251 (+108.7 sd, +0.230 .. +0.269)
+        table after last glyph                  0.006 bits on  18000 pairs;  above page +0.003 (  +7.8 sd, +0.000 .. +0.008);  above seam kept +0.002 (  +4.9 sd, +0.000 .. +0.006)
+        table after table, last glyph known     0.305 bits on  18000 pairs;  above page +0.290 (+242.9 sd, +0.267 .. +0.318);  above seam kept +0.247 (+102.0 sd, +0.226 .. +0.265)
+        table after last glyph, table known     0.015 bits on  18000 pairs;  above page +0.001 (  +1.1 sd, -0.001 .. +0.003);  above seam kept -0.002 (  -2.2 sd, -0.005 .. -0.000)
+        table after table in the same role      1.105 bits on  14060 pairs;  above page +1.084 (+480.3 sd, +1.040 .. +1.139);  above seam kept +0.928 (+158.4 sd, +0.884 .. +0.982)
+     links, letters and tables read back:
+        letter                                  0.645 bits on  17728 pairs;  above page +0.628 (+552.5 sd, +0.389 .. +0.978);  above seam kept +0.582 (+225.8 sd, +0.363 .. +0.899)
+        table after table                       0.298 bits on  17154 pairs;  above page +0.293 (+343.4 sd, +0.266 .. +0.321);  above seam kept +0.250 (+107.3 sd, +0.230 .. +0.272)
+        table after last glyph                  0.006 bits on  17154 pairs;  above page +0.003 (  +8.1 sd, +0.000 .. +0.008);  above seam kept +0.002 (  +5.1 sd, +0.000 .. +0.006)
+        table after table, last glyph known     0.306 bits on  17154 pairs;  above page +0.289 (+230.2 sd, +0.266 .. +0.316);  above seam kept +0.245 (+102.0 sd, +0.225 .. +0.268)
+        table after last glyph, table known     0.016 bits on  17154 pairs;  above page +0.001 (  +1.3 sd, -0.001 .. +0.003);  above seam kept -0.002 (  -2.2 sd, -0.005 .. -0.000)
+        table after table in the same role      1.104 bits on  13512 pairs;  above page +1.081 (+501.0 sd, +1.040 .. +1.137);  above seam kept +0.927 (+145.8 sd, +0.876 .. +0.975)
+     links, read back after half of the words were replaced by words of Voynich B drawn at random:
+        letter                                  0.094 bits on  14520 pairs;  above page +0.070 ( +44.9 sd, +0.038 .. +0.135);  above seam kept +0.066 ( +41.8 sd, +0.036 .. +0.127)
+        table after table                       0.037 bits on  14155 pairs;  above page +0.035 ( +78.6 sd, +0.030 .. +0.044);  above seam kept +0.032 ( +35.2 sd, +0.026 .. +0.038)
+        table after last glyph                  0.003 bits on  14155 pairs;  above page +0.000 (  +0.4 sd, -0.001 .. +0.002);  above seam kept +0.000 (  +0.5 sd, -0.001 .. +0.001)
+        table after table, last glyph known     0.052 bits on  14155 pairs;  above page +0.036 ( +31.2 sd, +0.028 .. +0.046);  above seam kept +0.031 ( +24.1 sd, +0.025 .. +0.038)
+        table after last glyph, table known     0.018 bits on  14155 pairs;  above page +0.001 (  +0.8 sd, -0.002 .. +0.005);  above seam kept -0.000 (  -0.1 sd, -0.002 .. +0.003)
+        table after table in the same role      0.158 bits on  10383 pairs;  above page +0.153 (+158.1 sd, +0.136 .. +0.174);  above seam kept +0.134 ( +56.2 sd, +0.119 .. +0.150)
+
+  author's ciphertext of Pliny: 1 texts
+     words with no reading / one / more: 0.0% / 97.7% / 2.3%; whole words 48.0%
+     read back right: letters 1.0000 at least, tables not in the author's files
+     neighbouring letters of the plain text share 0.508 bits (0.508 .. 0.508)
+     links, letters and tables as written:
+        letter                                  0.496 bits on  18000 pairs;  above page +0.477 (+467.5 sd);  above seam kept +0.452 (+236.4 sd)
+        table after table                       0.000 bits on      0 pairs;  above page +0.000 (  +0.0 sd);  above seam kept +0.000 (  +0.0 sd)
+        table after last glyph                  0.000 bits on      0 pairs;  above page +0.000 (  +0.0 sd);  above seam kept +0.000 (  +0.0 sd)
+        table after table, last glyph known     0.000 bits on      0 pairs;  above page +0.000 (  +0.0 sd);  above seam kept +0.000 (  +0.0 sd)
+        table after last glyph, table known     0.000 bits on      0 pairs;  above page +0.000 (  +0.0 sd);  above seam kept +0.000 (  +0.0 sd)
+        table after table in the same role      0.000 bits on      0 pairs;  above page +0.000 (  +0.0 sd);  above seam kept +0.000 (  +0.0 sd)
+     links, letters and tables read back:
+        letter                                  0.496 bits on  17762 pairs;  above page +0.477 (+558.1 sd);  above seam kept +0.452 (+219.6 sd)
+        table after table                       0.002 bits on  17163 pairs;  above page +0.001 (  +3.0 sd);  above seam kept +0.001 (  +4.6 sd)
+        table after last glyph                  0.003 bits on  17163 pairs;  above page +0.000 (  +0.8 sd);  above seam kept -0.000 (  -0.5 sd)
+        table after table, last glyph known     0.013 bits on  17163 pairs;  above page +0.001 (  +1.2 sd);  above seam kept +0.001 (  +1.2 sd)
+        table after last glyph, table known     0.014 bits on  17163 pairs;  above page +0.000 (  +0.4 sd);  above seam kept -0.000 (  -0.5 sd)
+        table after table in the same role      0.003 bits on  13152 pairs;  above page +0.001 (  +3.8 sd);  above seam kept +0.001 (  +3.1 sd)
+     links, read back after half of the words were replaced by words of Voynich B drawn at random:
+        letter                                  0.071 bits on  14596 pairs;  above page +0.047 ( +31.2 sd);  above seam kept +0.044 ( +28.6 sd)
+        table after table                       0.001 bits on  14175 pairs;  above page +0.000 (  +0.1 sd);  above seam kept +0.000 (  +0.3 sd)
+        table after last glyph                  0.004 bits on  14175 pairs;  above page +0.000 (  +0.7 sd);  above seam kept -0.000 (  -0.7 sd)
+        table after table, last glyph known     0.016 bits on  14175 pairs;  above page +0.001 (  +0.9 sd);  above seam kept +0.001 (  +0.5 sd)
+        table after last glyph, table known     0.018 bits on  14175 pairs;  above page +0.002 (  +1.2 sd);  above seam kept +0.000 (  +0.0 sd)
+        table after table in the same role      0.001 bits on  10187 pairs;  above page -0.000 (  -0.7 sd);  above seam kept -0.000 (  -0.9 sd)
+
+K2: the manuscript read by the tables
+
+  hands 2 and 3, language B: 21714 words
+     words with no reading 17.4%, one reading 80.1%, more readings 2.4%; of the different words 54.2% / 44.8% / 1.0%
+     whole words of the tables 48.2%; letters known 80.9%, tables known 80.1%
+     commonest words with no reading: l 132, s 95, r 77, o 75, checkhy 46, aiiin 39, cheky 36, checthy 28, sheky 25, aiir 19, cheeky 18, shecthy 17
+     commonest words with a reading: chedy 467 = e, ol 410 = a, shedy 408 = i, aiin 356 = o, qokeedy 298 = r, daiin 283 = n, qokain 270 = u, qokedy 260 = i, qokeey 259 = s, ar 249 = e, or 248 = a, qokaiin 242 = t
+        letter                                  0.061 bits on  13110 pairs;  above page +0.031 ( +19.8 sd);  above seam kept +0.012 (  +4.9 sd)
+        table after table                       0.005 bits on  12861 pairs;  above page +0.004 (  +5.8 sd);  above seam kept +0.003 (  +3.6 sd)
+        table after last glyph                  0.022 bits on  12861 pairs;  above page +0.018 ( +30.7 sd);  above seam kept +0.003 (  +2.3 sd)
+        table after table, last glyph known     0.016 bits on  12861 pairs;  above page +0.001 (  +1.3 sd);  above seam kept +0.002 (  +2.5 sd)
+        table after last glyph, table known     0.033 bits on  12861 pairs;  above page +0.016 ( +13.5 sd);  above seam kept +0.003 (  +1.7 sd)
+        table after table in the same role      0.009 bits on   9077 pairs;  above page +0.006 (  +6.3 sd);  above seam kept +0.005 (  +3.8 sd)
+
+  hand 1: 10481 words
+     words with no reading 24.6%, one reading 71.3%, more readings 4.1%; of the different words 55.0% / 43.3% / 1.6%
+     whole words of the tables 32.1%; letters known 72.2%, tables known 71.3%
+     commonest words with no reading: s 191, o 63, r 53, d 37, chodaiin 29, l 28, choky 24, choty 23, shodaiin 15, chocthy 13, chokchy 13, chotchy 12
+     commonest words with a reading: daiin 490 = n, chol 267 = a, chor 174 = d, dy 120 = n, shol 112 = s, chy 107 = et, sho 102 = ai, ol 102 = a, dain 99 = n, or 97 = a, cthy 94 = lt, dar 94 = e
+        letter                                  0.098 bits on   4860 pairs;  above page +0.020 (  +2.8 sd);  above seam kept +0.002 (  +0.6 sd)
+        table after table                       0.005 bits on   4736 pairs;  above page +0.001 (  +0.4 sd);  above seam kept -0.001 (  -0.5 sd)
+        table after last glyph                  0.013 bits on   4736 pairs;  above page +0.002 (  +1.5 sd);  above seam kept -0.004 (  -1.7 sd)
+        table after table, last glyph known     0.038 bits on   4736 pairs;  above page -0.002 (  -0.5 sd);  above seam kept -0.001 (  -0.3 sd)
+        table after last glyph, table known     0.046 bits on   4736 pairs;  above page -0.000 (  -0.1 sd);  above seam kept -0.004 (  -1.0 sd)
+        table after table in the same role      0.026 bits on   3885 pairs;  above page +0.012 (  +4.3 sd);  above seam kept +0.006 (  +1.8 sd)

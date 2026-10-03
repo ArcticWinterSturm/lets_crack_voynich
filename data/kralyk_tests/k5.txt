@@ -1,0 +1,4 @@
+
+
+K5  chain from the first word of a paragraph, the skip told by a feature of the word
+    searched on the even paragraphs, measured on the odd ones against chains with the same skips drawn at random

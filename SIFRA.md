@@ -180,7 +180,22 @@ Test zasazenou šifru nevidí, takže o rukopisu neříká nic. Nejčastější 
 
 ### Naibbe s volbou opisovanou od sousedů
 
-Počítá se (testy K1 a K2).
+Naibbe (Greshko 2025) píše jedno nebo dvě písmena jedním slovem ze šesti tabulek, tabulku volí karta. Kralykův návrh: tabulku písař opisuje od sousedních slov. Šifra z autorových tabulek zapsala 50 textů a měřila se jako stroje.
+
+| míra | Naibbe | s opisem (p = 0,5) | rukopis B |
+|---|---|---|---|
+| návaznost slov | 0,006 | 0,009 | 0,005 |
+| čtyři nejčastější jádra | 47 % | 47 % | 54 % |
+| různých slov na 20 000 | 3 203 | 3 223 | 3 290 |
+| z nich psaných jednou | 41 % | 41 % | 65 % |
+| šev | 0,005 | 0,005 | 0,245 |
+| vazba předního a zadního kusu | 0,373 | 0,377 | 0,325 |
+| znaků zápisu na písmeno vstupu | 3,02 | 3,04 | |
+| fakta ze síta z 21 | 12 | 12 | 21 |
+
+Naibbe je z vyzkoušených šifer nejblíž v pořadí, jádrech a velikosti slovníku naráz, a přitom jde číst zpět. Padá na švu, který nemá vůbec, a na slovech psaných jednou; opis od sousedů nespraví ani jedno. Tabulky jsou laděné na slova podoby B, takže shoda v četnostech není nezávislý doklad, a zápis je třikrát delší než vstup.
+
+Druhý test jde opačným směrem: slova rukopisu se přečtou Greshkovými tabulkami (jedno čtení má 80 % slov B) a měří se, jestli „písmena“ sousedních slov na sebe navazují. Nenavazují: B +0,012 bitu nad nulou, která drží šev, kdežto skutečná šifra dá +0,588 a šifra s polovinou slov nahrazenou náhodnými ještě +0,065. Tabulka slova v rukopisu jde za posledním znakem slova před ním, ne za jeho tabulkou, tedy šev, ne opis. Platí jen pro Greshkovy tabulky; šifru téhož typu s jinými tabulkami test nevidí (`scripts/naibbe_tests.py`).
 
 ## Kde testy nevidí
 

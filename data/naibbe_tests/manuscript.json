@@ -1,0 +1,509 @@
+{
+ "B": {
+  "words": 23084,
+  "facts": 21,
+  "failed": [],
+  "values": {
+   "bits per glyph": 1.8865296834828273,
+   "positional rigidity": 0.8035262552702185,
+   "word length spread": 1.5390518004422218,
+   "hapax share": 0.6581986143187067,
+   "type/token (9000 words)": 0.19244444444444445,
+   "word boundary coupling": 0.23885889966834847,
+   "ending agreement (neighbours)": 1.039696681688243,
+   "coupling inside line (mbit)": 246.61065017353286,
+   "coupling across line (mbit)": 4.8916315741056176,
+   "last glyph / word as predictor": 1.3780095450161494,
+   "Zipf top-20 length ratio": 0.945081303945746,
+   "word entropy (bits)": 8.912814514741676,
+   "top-10 word coverage": 0.23408333333333334,
+   "k-stems: qok after -y": 0.5886060606060606,
+   "k-stems: ok after -n": 0.7427652733118971,
+   "ch-stems with a prefix": 0.010106578463800073,
+   "repeated bigrams vs shuffled": 1.2418369496524122,
+   "word-bigram gain (bits)": 0.004545418250623712,
+   "ABA vs last-glyph chain": 2.466824644549763,
+   "frequent words in bursts": 1.542802291266715,
+   "ending climate (mbit)": 168.73174732922664
+  },
+  "word gain": 0.004545418250623712,
+  "core gain": 0.0026515571564367235,
+  "ending core": 0.08158302462393796,
+  "four": 0.5349592791543927,
+  "kinds": 3290,
+  "once": 0.6480243161094225,
+  "kinds unmerged": 4225,
+  "once unmerged": 0.6759763313609467,
+  "found": 1.0,
+  "found unmerged": 1.0,
+  "glyphs": 4.496967596603708,
+  "length": NaN,
+  "seam": 0.24452680710688932,
+  "binding": 0.3247584299024704,
+  "front beside": 1.0580978909669718,
+  "front beside share": 0.12904008541201592,
+  "front above": 1.1932687404385518,
+  "front above share": 0.14347759439987737,
+  "core within 3": 1.1684394631639063,
+  "core within 3 share": 0.1202542108260015,
+  "near beside": 1.209216589861751,
+  "near beside share": 0.06367077550228088
+ },
+ "A": {
+  "words": 11231,
+  "facts": 15,
+  "failed": [
+   "bits per glyph",
+   "word boundary coupling",
+   "ending agreement (neighbours)",
+   "coupling inside line (mbit)",
+   "Zipf top-20 length ratio",
+   "k-stems: qok after -y"
+  ],
+  "values": {
+   "bits per glyph": 2.1577902636217963,
+   "positional rigidity": 0.7727896602996683,
+   "word length spread": 1.4789368887777645,
+   "hapax share": 0.6830953477660064,
+   "type/token (9000 words)": 0.24122222222222223,
+   "word boundary coupling": 0.1391999434789776,
+   "ending agreement (neighbours)": 1.1376552187993938,
+   "coupling inside line (mbit)": 138.0903685865509,
+   "coupling across line (mbit)": 2.2139264293686707,
+   "last glyph / word as predictor": 1.283793189701792,
+   "Zipf top-20 length ratio": 0.6988022488389146,
+   "word entropy (bits)": 9.1076040987,
+   "top-10 word coverage": 0.20274240940254654,
+   "k-stems: qok after -y": 0.33134328358208953,
+   "k-stems: ok after -n": 0.5735849056603773,
+   "ch-stems with a prefix": 0.015331664580725907,
+   "repeated bigrams vs shuffled": 1.3112434847356662,
+   "word-bigram gain (bits)": 0.0026030479693002206,
+   "ABA vs last-glyph chain": 1.8615384615384616,
+   "frequent words in bursts": 1.4246412656283607,
+   "ending climate (mbit)": 162.04667256202566
+  },
+  "word gain": 0.0026030479693002206,
+  "core gain": 0.0004868306546672585,
+  "ending core": 0.029928591834600837,
+  "four": 0.4534769833496572,
+  "kinds": 2578,
+  "once": 0.6745539177657098,
+  "kinds unmerged": 3217,
+  "once unmerged": 0.6888405346596208,
+  "found": 0.8073190276912118,
+  "found unmerged": 0.7537173893687116,
+  "glyphs": 4.006856023506367,
+  "length": NaN,
+  "seam": 0.1372197130973581,
+  "binding": 0.347834828094856,
+  "front beside": 1.155984019454577,
+  "front beside share": 0.13758528013231341,
+  "front above": 1.125086745315753,
+  "front above share": 0.13720512006770338,
+  "core within 3": 1.1572180011689073,
+  "core within 3 share": 0.08112426762813947,
+  "near beside": 1.4498432601880877,
+  "near beside share": 0.07649369443870167
+ },
+ "hands 2 and 3, language B": {
+  "words": 21714,
+  "readings": {
+   "none": 0.17440361057382334,
+   "one": 0.8013263332412268,
+   "more": 0.024270056184949804,
+   "kinds none": 0.5417867435158501,
+   "kinds one": 0.4482376413212148,
+   "kinds more": 0.009975615162935048,
+   "whole word": 0.4819010776457585,
+   "letters known": 0.8092474900985539,
+   "tables known": 0.8013263332412268
+  },
+  "links": {
+   "letter": {
+    "bits": 0.060997369255772906,
+    "pairs": 13110,
+    "page": [
+     0.03089117593970234,
+     19.804826798305758
+    ],
+    "seam kept": [
+     0.01196672401481201,
+     4.929683508565701
+    ]
+   },
+   "table after table": {
+    "bits": 0.005411074937979526,
+    "pairs": 12861,
+    "page": [
+     0.0035757750091431756,
+     5.795209871189651
+    ],
+    "seam kept": [
+     0.0026406014086477157,
+     3.6392521474884965
+    ]
+   },
+   "table after last glyph": {
+    "bits": 0.021591696609396166,
+    "pairs": 12861,
+    "page": [
+     0.017719964780159508,
+     30.687031137809907
+    ],
+    "seam kept": [
+     0.0034936158041371547,
+     2.3065544983742448
+    ]
+   },
+   "table after table, last glyph known": {
+    "bits": 0.016491786446852667,
+    "pairs": 12861,
+    "page": [
+     0.0014172351319269045,
+     1.322381692927759
+    ],
+    "seam kept": [
+     0.0020823013861693985,
+     2.5309047128671924
+    ]
+   },
+   "table after last glyph, table known": {
+    "bits": 0.03267240811826931,
+    "pairs": 12861,
+    "page": [
+     0.015561424902943238,
+     13.452203056721146
+    ],
+    "seam kept": [
+     0.0029353157816588427,
+     1.7139699861217037
+    ]
+   },
+   "table after table in the same role": {
+    "bits": 0.008748693437604243,
+    "pairs": 9077,
+    "page": [
+     0.0057693609941692585,
+     6.253229993014922
+    ],
+    "seam kept": [
+     0.004659528770083945,
+     3.7981626731119102
+    ]
+   }
+  },
+  "commonest unread": [
+   [
+    "l",
+    132
+   ],
+   [
+    "s",
+    95
+   ],
+   [
+    "r",
+    77
+   ],
+   [
+    "o",
+    75
+   ],
+   [
+    "checkhy",
+    46
+   ],
+   [
+    "aiiin",
+    39
+   ],
+   [
+    "cheky",
+    36
+   ],
+   [
+    "checthy",
+    28
+   ],
+   [
+    "sheky",
+    25
+   ],
+   [
+    "aiir",
+    19
+   ],
+   [
+    "cheeky",
+    18
+   ],
+   [
+    "shecthy",
+    17
+   ]
+  ],
+  "commonest read": [
+   [
+    "chedy",
+    467,
+    "e"
+   ],
+   [
+    "ol",
+    410,
+    "a"
+   ],
+   [
+    "shedy",
+    408,
+    "i"
+   ],
+   [
+    "aiin",
+    356,
+    "o"
+   ],
+   [
+    "qokeedy",
+    298,
+    "r"
+   ],
+   [
+    "daiin",
+    283,
+    "n"
+   ],
+   [
+    "qokain",
+    270,
+    "u"
+   ],
+   [
+    "qokedy",
+    260,
+    "i"
+   ],
+   [
+    "qokeey",
+    259,
+    "s"
+   ],
+   [
+    "ar",
+    249,
+    "e"
+   ],
+   [
+    "or",
+    248,
+    "a"
+   ],
+   [
+    "qokaiin",
+    242,
+    "t"
+   ]
+  ]
+ },
+ "hand 1": {
+  "words": 10481,
+  "readings": {
+   "none": 0.2461597175842,
+   "one": 0.7131953057914321,
+   "more": 0.040644976624367904,
+   "kinds none": 0.5504187604690117,
+   "kinds one": 0.43316582914572865,
+   "kinds more": 0.01641541038525963,
+   "whole word": 0.3205800973189581,
+   "letters known": 0.722163915656903,
+   "tables known": 0.7131953057914321
+  },
+  "links": {
+   "letter": {
+    "bits": 0.09834803552921269,
+    "pairs": 4860,
+    "page": [
+     0.020230045194160884,
+     2.8241250389908097
+    ],
+    "seam kept": [
+     0.0024523131761243766,
+     0.5804102877425004
+    ]
+   },
+   "table after table": {
+    "bits": 0.004793245409727023,
+    "pairs": 4736,
+    "page": [
+     0.0005749892749049405,
+     0.4343229266167105
+    ],
+    "seam kept": [
+     -0.0007250694928309948,
+     -0.48309483174082035
+    ]
+   },
+   "table after last glyph": {
+    "bits": 0.012760924390555744,
+    "pairs": 4736,
+    "page": [
+     0.0022053693282840826,
+     1.4782218176241226
+    ],
+    "seam kept": [
+     -0.003523851990518953,
+     -1.732942376183092
+    ]
+   },
+   "table after table, last glyph known": {
+    "bits": 0.03816183669654302,
+    "pairs": 4736,
+    "page": [
+     -0.0018795992358239047,
+     -0.515444402797258
+    ],
+    "seam kept": [
+     -0.001093469121994796,
+     -0.315213798448985
+    ]
+   },
+   "table after last glyph, table known": {
+    "bits": 0.046129515677371745,
+    "pairs": 4736,
+    "page": [
+     -0.0002492191824447626,
+     -0.07214272485661494
+    ],
+    "seam kept": [
+     -0.003892251619682749,
+     -1.0420406964983697
+    ]
+   },
+   "table after table in the same role": {
+    "bits": 0.025985524090049592,
+    "pairs": 3885,
+    "page": [
+     0.011840219406773494,
+     4.295405245832635
+    ],
+    "seam kept": [
+     0.005566754969384104,
+     1.8242397251026103
+    ]
+   }
+  },
+  "commonest unread": [
+   [
+    "s",
+    191
+   ],
+   [
+    "o",
+    63
+   ],
+   [
+    "r",
+    53
+   ],
+   [
+    "d",
+    37
+   ],
+   [
+    "chodaiin",
+    29
+   ],
+   [
+    "l",
+    28
+   ],
+   [
+    "choky",
+    24
+   ],
+   [
+    "choty",
+    23
+   ],
+   [
+    "shodaiin",
+    15
+   ],
+   [
+    "chocthy",
+    13
+   ],
+   [
+    "chokchy",
+    13
+   ],
+   [
+    "chotchy",
+    12
+   ]
+  ],
+  "commonest read": [
+   [
+    "daiin",
+    490,
+    "n"
+   ],
+   [
+    "chol",
+    267,
+    "a"
+   ],
+   [
+    "chor",
+    174,
+    "d"
+   ],
+   [
+    "dy",
+    120,
+    "n"
+   ],
+   [
+    "shol",
+    112,
+    "s"
+   ],
+   [
+    "chy",
+    107,
+    "et"
+   ],
+   [
+    "sho",
+    102,
+    "ai"
+   ],
+   [
+    "ol",
+    102,
+    "a"
+   ],
+   [
+    "dain",
+    99,
+    "n"
+   ],
+   [
+    "or",
+    97,
+    "a"
+   ],
+   [
+    "cthy",
+    94,
+    "lt"
+   ],
+   [
+    "dar",
+    94,
+    "e"
+   ]
+  ]
+ }
+}
