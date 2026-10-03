@@ -158,7 +158,28 @@ Ze 68 strojů v `docs/hypotezy_agenti/mechanismus.md` nevyrobí celý rukopis ž
 - **Písmeno nebo jiná malá jednotka na slovo, s volnou výplní.** Vyloučené jen s jednou pevnou tabulkou. Hledání tříd ji od rukopisu neodliší: nemá na to sílu. Proti mluví kapacita a útok s přechody evropských jazyků (+0,01 proti +0,28 u simulace).
 - **Symbol čtený ze společné funkce jádra a koncovky** (políčko tabulky po úhlopříčce). Změřeno 3. 10.: ani přes všechna slova, ani po výběru podle jednoho nebo dvou rysů proud políček pořadí nemá, jen barvu místa. Zbývá symbol ze tří rysů a výběr podle slova před.
 - **Písmo se třemi a více tvary na písmeno, varianty celých slov.** Pro jeden volný druhý tvar na znak vyloučeno, dál ne.
+- **Rozvláčná šifra typu Naibbe a dva kralykovy návrhy** (3. 10., neměřeno; rozbor v `docs/hypotezy_agenti/kralyk.md`). Naibbe (Greshko 2025) píše jedno nebo dvě písmena jedním slovem ze šesti tabulek, tabulku volí karta, nuly nemá; tabulky jsou veřejné. Kralykův první návrh v ní kartu nahrazuje opisem volby od sousedních slov, druhý je řídká šifra, kde platí jedno slovo a za ním stojí 5 až 10 slov vaty, jejichž počet to slovo určuje. Obě stojí na tom, co rukopis má: návaznost slov u nuly, žádné opakované řady, žádný klíč a nic, co by se mezi archy přejmenovávalo; u první navíc na volných tvarech `k`/`t`, které v tabulkách Naibbe rozlišují jen tabulku. Obě visí na švu (opis od souseda dává stejný začátek, ne začátek podle posledního znaku slova před tím; publikovaná Naibbe má 0,006 až 0,009 bitu), na délce zápisu (asi tři a asi šest znaků na písmeno vstupu) a na lokalitě slov, protože opisování vrací vzácná slova do okolí. První navíc na proudu jader a koncovek, kde by u slov za jedno písmeno měl být vidět sled písmen (rukopis 0,000 až 0,003 a 0,03 bitu), a na slovníku (41 % slov psaných jednou podle literatury). Druhou naše míry vzdálenosti do 12 a do 300 slov nevidí, protože sčítají přes všechna slova a hrot u jednoho slova rozředí.
 - **Postup bez obsahu.** Popisuje text nejlíp. Návod pro písaře ale padá na lokalitě slov (nová slova znovu používá, rukopis ne) a osm z devíti čtenářů ho od rukopisu rozezná.
+
+## Návrhy zvenku, které se zkoušely
+
+Kralyk poslal 3. 10. dva návrhy pokusů; doslova jsou v `docs/hypotezy_agenti/kralyk_naibbe_c.md` a `docs/hypotezy_agenti/kralyk_pevny_odstup.md`, rozbor proti našim měřením a šest testů, které by rozhodly, v `docs/hypotezy_agenti/kralyk.md`.
+
+### Řídká šifra s pevným odstupem
+
+Platné slovo je slovo zprávy, za ním stojí 5 až 10 slov vaty a jejich počet určuje to slovo samo; čte se po odstavcích. Nulová návaznost slov z toho plyne sama a naše míry vzdálenosti takovou šifru nevidí, protože sčítají přes všechna slova. Test podle kralykovy specifikace hledá u každého častého slova hrot na jednom odstupu a u dvojic slov přebytek na jednom odstupu.
+
+| co | zasazená šifra bez chyb | rukopis, všechny ruce |
+|---|---|---|
+| součet skóre hrotů proti slovům zamíchaným v řádku | −1,5 odchylky | +2,9 |
+| průměr dvaceti nejvyšších dvojic | −1,3 | +0,5 |
+| z dvaceti nejvyšších dvojic na pravém odstupu | 5 | |
+
+Test zasazenou šifru nevidí, takže o rukopisu neříká nic. Nejčastější platné slovo stojí několikrát častěji jako vata a ty výskyty žádný odstup nemají; při 33 tisících slov se signál v součtu ani v jednotlivých dvojicích neukáže. Hypotéza je tedy pořád neměřená, ne vyloučená (`scripts/fixed_offset.py`). Počítají se další čtyři testy, které sčítají přes celý text (řetěz od začátku odstavce) nebo jdou jinou cestou.
+
+### Naibbe s volbou opisovanou od sousedů
+
+Počítá se (testy K1 a K2).
 
 ## Kde testy nevidí
 

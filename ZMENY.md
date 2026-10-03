@@ -4,17 +4,20 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 3. 10. 2026, odpoledne:
+Stav k 3. 10. 2026, večer:
 
-- **Kralykovy dva návrhy šifer a šifra Naibbe:** rozbor proti našim měřením. Zdroje jsou doslova v `docs/hypotezy_agenti/kralyk_naibbe_c.md` a `docs/hypotezy_agenti/kralyk_pevny_odstup.md`, rozbor bude v `docs/hypotezy_agenti/kralyk.md`.
-- **Test pevného odstupu** (kralykův druhý návrh: platné slovo, pak 5 až 10 slov vaty, počet určuje to slovo): `scripts/fixed_offset.py`, s nulami a se zasazenou šifrou.
-- **Přepis hypotéz podle dneška:** `HYPOTEZY.md` a pět vět v `KARTA.md` ještě nemají výsledky z 3. 10. odpoledne (obliba archu není klíč, první znak řádku nic nenastavuje ani nemíchá, poslední znak slova nepřepíná abecedy, žádné čtení s nulami nevyčnívá, šev sahá na vysoký znak, vzácné slovo se nevrací).
+- **Šifra Naibbe proti našim mírám a rozklad rukopisu jejími tabulkami** (testy K1 a K2 z `docs/hypotezy_agenti/kralyk.md`): základní Naibbe, Naibbe s tabulkou opisovanou od sousedů, a jestli „písmena“ v rukopisu rozloženém Greshkovými tabulkami na sebe navazují.
+- **Čtyři testy k řídké šifře** (K3 až K6 tamtéž): svislé vazby částí slova, první slovo odstavce a slova za ním, řetěz od začátku odstavce s přeskokem podle rysu slova, a které naše hotové míry by řídkou šifru od rukopisu odlišily.
 - **Prolinkování dokumentů:** zmínky strojů, řádků tabulek měření a pokusů jako odkazy s kotvou; až po textových změnách výš.
 
 Hotové věci jsou hned níž.
 
 ## 3. 10. 2026
 
+- **Test pevného odstupu (kralykův návrh řídké šifry) nemá sílu.** Zasazenou šifru přesně podle hypotézy, bez chyb v odpočtu, nenajde součet skóre (−1,5 odchylky) ani míra na jednotlivé dvojice slov (−1,3); platné slovo stojí několikrát častěji jako vata. Čísla rukopisu (+2,9 a +0,5) proto nejde číst. Hypotéza zůstává neměřená; další testy k ní se počítají. → `scripts/fixed_offset.py`, `data/fixed_offset_run.txt`
+- **Hypotézy a karta přepsané podle dneška.** Nově mezi vyloučeným: klíč přepínaný po řádcích, stránkách nebo arších a nuly poznatelné od oka. U postupu bez obsahu: návod pro písaře padá na lokalitě slov. Do úvah přibylo, kdo to psal (písaři platné slovo poznali, nad slovem není nic). → `HYPOTEZY.md`, `KARTA.md`
+- **Git a skill.** Složka je git repozitář (větev main, bez remote), commituje se průběžně. Mapa projektu pro další práci je ve skillu `voynich`.
+- **Kralykovy dva návrhy šifer a šifra Naibbe: rozbor proti měřením, nic nespočítáno.** Naibbe (Greshko 2025) píše jedno nebo dvě písmena jedním slovem ze šesti tabulek volených kartou; tabulky a kód jsou veřejné. Kralykova první podoba (volbu tabulky písař opisuje od sousedů) i druhá (platné slovo a 5 až 10 slov vaty) sedí na nulovou návaznost slov a na to, že text nemá klíč; visí na švu, který z opisování neplyne, na délce zápisu a na lokalitě slov, první navíc na proudu jader a koncovek a na slovníku. Obě jsou neměřené, tedy otevřené; šest testů, které by rozhodly, je na konci rozboru. → `docs/hypotezy_agenti/kralyk.md`, `SIFRA.md`, `HYPOTEZY.md`
 - **První znak řádku nemění ani vztahy uvnitř řádku.** Třináct vztahů (uvnitř slova, mezi sousedy, podle místa v řádku), u každého jestli se liší podle prvního znaku řádku při nezměněných četnostech: všech 39 políček mezi −1,5 a +2,8 odchylky. Zasazený klíč, který jen posune začátky slov po řádku, test najde s +5 až +37. → `scripts/line_key_relations.py`, `data/line_key_relations_run.txt`
 - **Nuly a složený symbol: žádné čtení nevyčnívá.** 1 256 čtení (která slova platí podle jednoho nebo dvou rysů × co se z nich čte, včetně políčka jádro × koncovka). Zasazené čtení hledání vytáhne na špičku; v rukopisu žádný výběr signál nesoustředí. Zbylé pořadí je rozlité a malé (0,02 až 0,04 bitu) a je to barva místa: sousedé mají častěji stejnou koncovku a vyhýbají se sesterské. → `scripts/null_readings.py`, `data/null_readings_run.txt`
 - **Poslední znak slova není klíč, který přepíná abecedy.** Přepsaný test se třemi pohledy (zostření, přejmenování, tři slova do hloubky); zasazený klíč najdou všechny tři. Rukopis: další slovo je podle konce předchozího ostřejší o 1,5 až 4 % (klíč dá 24 až 34 %), tvary se nepřejmenovávají, a konec slova o dvě zpět říká o třetím slově 0,012 bitu (klíč 0,083), což může být průsak přes jádro prostředního slova. První verze testu sílu neměla. → `scripts/seam_key.py`, `data/seam_key_run.txt`

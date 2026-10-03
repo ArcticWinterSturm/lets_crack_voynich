@@ -13,6 +13,12 @@ score S(A) is the largest G over the test offsets 5 to 11 minus the median over 
 of their median absolute deviation; d*(A) is the offset of the largest G. The variant "unlike" leaves out
 followers within edit distance 2 of A, since similar words stand near each other for other reasons.
 
+The summed statistic drowns a signal carried by a few common pairs (first run, 3 Oct 2026: the planted cipher
+was not seen, because a common signal word stands several times more often as filler). So pairs are measured
+one by one too: for a pair of common types (A, B) and a test offset d, the count of B at offset d after A
+against its mean count at the control offsets, in standard deviations of a count; the pair statistic is the
+mean of the PAIRS highest such values, each pair counted once at its best offset.
+
 Nulls: words shuffled inside every line (N2, the main one: keeps which words are on which line and smears an
 exact offset) and inside every paragraph (N1). Global statistic: the sum of S(A) over the words; and how many
 words have S(A) above the 95th percentile of their own N2 values.
@@ -51,7 +57,8 @@ TEST = range(5, 12)
 CONTROL = range(12, 26)
 LEAST = 30
 UNLIKE = 2
-DEALS = 300
+DEALS = 120
+PAIRS = 20
 SMOOTH = 0.5
 ERRORS = (0.0, 0.05, 0.10)
 SOURCE = "latin_herbarium_egerton747"
@@ -123,10 +130,13 @@ def report(label: str, text: Text, rng: numpy.random.Generator, skips: dict[int,
     masks = {"all followers": None, "unlike followers": unlike(names)}
     print(f"\n  {label}: {common} word types written {LEAST}+ times")
     for variant, mask in masks.items():
-        real, offsets = scores(text.word, text.paragraph, common, mask)
+        real, offsets, pairs, best = scores(text.word, text.paragraph, common, mask)
         nulls = {}
         for null, key in (("N2 inside lines", text.line), ("N1 inside paragraphs", text.paragraph)):
-            nulls[null] = numpy.array([scores(shuffled(text.word, key, rng), text.paragraph, common, mask)[0] for _ in range(DEALS)])
+            runs = [scores(shuffled(text.word, key, rng), text.paragraph, common, mask) for _ in range(DEALS)]
+            nulls[null] = numpy.array([r[0] for r in runs])
+            if null.startswith("N2"):
+                pair_null = numpy.array([r[2] for r in runs])
 
         main_null = nulls["N2 inside lines"]
         over = real > numpy.percentile(main_null, 95, axis=0)
@@ -136,6 +146,10 @@ def report(label: str, text: Text, rng: numpy.random.Generator, skips: dict[int,
             cells.append(f"{null} {sums.mean():.0f} ± {sums.std():.0f} (z {(real.sum() - sums.mean()) / sums.std():+.1f})")
         print(f"    {variant}: sum of spike scores {real.sum():.0f}; " + "; ".join(cells) + f"; words above the 95th percentile of their own N2: {int(over.sum())} of {common} ({common * 0.05:.0f} by chance)")
         print(f"      offsets of the spikes of those words: " + ", ".join(f"{d}: {int((offsets[over] == d).sum())}" for d in TEST))
+        print(f"      pairs: mean of the {PAIRS} highest pair spikes {pairs:.2f}; N2 {pair_null.mean():.2f} ± {pair_null.std():.2f} (z {(pairs - pair_null.mean()) / pair_null.std():+.1f}); highest: " + "; ".join(f"{names[a]} {names[b]} at {d} ({count:.0f}, {value:+.1f})" for a, b, d, count, value in best[:SHOWN]))
+        if skips:
+            signal = [(a, d) for a, _, d, _, _ in best if a in skips]
+            print(f"      of the {PAIRS} highest pairs {len(signal)} begin with a signal word, {sum(d == skips[a] + 1 for a, d in signal)} at its true offset")
         top = numpy.argsort(-(real - main_null.mean(axis=0)) / (main_null.std(axis=0) + 1e-9))[:SHOWN]
         print("      highest: " + "; ".join(f"{names[a]} S {real[a]:.1f} at {offsets[a]} (N2 {main_null[:, a].mean():.1f} ± {main_null[:, a].std():.1f})" for a in top))
         if skips:
@@ -173,9 +187,9 @@ def shuffled(words: numpy.ndarray, inside: numpy.ndarray, rng: numpy.random.Gene
     return words[order]
 
 
-def scores(words: numpy.ndarray, paragraph: numpy.ndarray, common: int, mask: numpy.ndarray | None) -> tuple[numpy.ndarray, numpy.ndarray]:
+def scores(words: numpy.ndarray, paragraph: numpy.ndarray, common: int, mask: numpy.ndarray | None) -> tuple[numpy.ndarray, numpy.ndarray, float, list[tuple]]:
     """
-    The spike score and the offset of the spike for every common word type.
+    The spike score and the offset of the spike for every common word type, the pair statistic and its pairs.
     """
     follower = numpy.where(words >= common, common, words)
     table = numpy.zeros((OFFSETS + 1, common, common + 1))
@@ -196,7 +210,28 @@ def scores(words: numpy.ndarray, paragraph: numpy.ndarray, common: int, mask: nu
     median = numpy.median(control, axis=0)
     spread = numpy.median(numpy.abs(control - median), axis=0) + 1e-9
     test = g[list(TEST)]
-    return (test.max(axis=0) - median) / spread, numpy.array(list(TEST))[test.argmax(axis=0)]
+    pairs, best = pair_spikes(table, common)
+    return (test.max(axis=0) - median) / spread, numpy.array(list(TEST))[test.argmax(axis=0)], pairs, best
+
+
+def pair_spikes(table: numpy.ndarray, common: int) -> tuple[float, list[tuple]]:
+    """
+    For every pair of common types its count at each test offset against its mean count at the control
+    offsets; the mean of the PAIRS highest values and those pairs (word, follower, offset, count, value).
+    """
+    counts = table[:, :, :common]
+    expected = counts[list(CONTROL)].mean(axis=0)
+    test = counts[list(TEST)]
+    value = (test - expected) / numpy.sqrt(expected + 0.5)
+    at = value.argmax(axis=0)
+    highest = value.max(axis=0)
+    order = numpy.argsort(-highest, axis=None)[:PAIRS]
+    rows = []
+    for flat in order:
+        a, b = divmod(int(flat), common)
+        d = int(at[a, b])
+        rows.append((a, b, list(TEST)[d], float(test[d, a, b]), float(highest[a, b])))
+    return float(numpy.mean([r[4] for r in rows])), rows
 
 
 def planted(text: Text, miscounted: float, rng: random.Random) -> tuple[Text, dict[int, int]]:

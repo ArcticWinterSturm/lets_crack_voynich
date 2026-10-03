@@ -1587,6 +1587,13 @@ Námitka RemoteFox: dosavadní testy prvního znaku řádku měří jen četnost
 
 **Soubory:** `scripts/line_key_relations.py`, `data/line_key_relations_run.txt`
 
+### Řídká šifra s pevným odstupem: stojí za platným slovem vždy stejně daleko další platné?
+Návrh kralyka (`docs/hypotezy_agenti/kralyk_pevny_odstup.md`): platné slovo je slovo zprávy, za ním 5 až 10 slov vaty a jejich počet určuje to slovo; čte se po odstavcích. Pak další platné slovo stojí za slovem A vždy na jednom odstupu a dvojice slov zprávy, které se vracejí, se ukážou jako dvojice (A, B) právě tam. Pro každé slovo psané aspoň třicetkrát a každý odstup 1 až 25 uvnitř odstavce se slova nalezená na tom odstupu srovnají se slovy na kontrolních odstupech 12 až 25; skóre hrotu je největší odchylka na odstupech 5 až 11. Druhá míra jde po jednotlivých dvojicích: počet dvojice na jednom odstupu proti jejímu průměru na kontrolních, průměr dvaceti nejvyšších. Obojí i s vynecháním následníků podobných slovu A. Nuly: slova zamíchaná uvnitř řádku a uvnitř odstavce. Kontrola: latinský herbář zapsaný přesně podle hypotézy do odstavců a řádků ruky, vata losovaná z četností ruky, 0, 5 a 10 % špatně odpočítaných skoků. Ruce 1, 2, 3 a všechny dohromady.
+
+**Výsledek:** **slabé: kontrola neprošla ani jednou mírou, o hypotéze test nic neříká.** Zasazenou šifru bez jediné chyby v odpočtu součet skóre nenajde (všechny ruce dohromady −1,5 odchylky; po rukách a při všech podílech chyb −2,5 až +3,5 bez řádu) a míra na dvojice taky ne (−1,3; po rukách −1,9 až +3,0); z dvaceti nejvyšších dvojic jich na pravém odstupu stojí 5, po rukách 1 až 6. Důvod je v počtech: nejčastější platné slovo stojí několikrát častěji jako vata, a ty výskyty žádný odstup nemají. Rukopis: součet skóre +0,9 / +2,9 / +0,1 u rukou 1 / 2 / 3 a +2,9 dohromady, dvojice +1,4 / +0,1 / −1,8 a +0,5 dohromady; při kontrole bez síly to nejde číst. Odchylky od návrhu: jeden přepis, nejisté mezery jen jako mezery, 120 a 300 zamíchání místo tisíce, vata jen losovaná (ne opisem), bez rozdělení podle délky řádku. První běh bez míry na dvojice je v `data/fixed_offset_run_first.txt`.
+
+**Soubory:** `scripts/fixed_offset.py`, `data/fixed_offset_run.txt`, `docs/hypotezy_agenti/kralyk_pevny_odstup.md`, `docs/hypotezy_agenti/kralyk.md`
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka

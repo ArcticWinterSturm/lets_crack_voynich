@@ -21,13 +21,16 @@ V noci 2. 10. 2026 prošel souhrn třemi nezávislými recenzemi a každá našl
 ## Co musí umět každé vysvětlení
 
 1. Slova v řádku jsou až na šev navzájem zaměnitelná: předchozí slovo nenapovídá další.
-2. Začátek slova se řídí posledním znakem slova před ním, jen uvnitř řádku.
+2. Začátek slova se řídí posledním znakem slova před ním, jen uvnitř řádku; stejně tak to, jestli slovo dostane vysoký znak (po `-y` a `-n` častěji, po `-l`, `-r`, `-s` méně).
 3. Řádek je celek: vyplňuje šířku, má značku na začátku a `-am` na konci.
 4. Slovo je začátek + jádro + koncovka; koncovek je málo a každý kmen bere skoro všechny.
 5. Slovník je bohatý a otevřený jako u jazyka.
 6. Oblíbená slova a koncovky drží přes celý arch pergamenu a pomalu se mění; nejsilnější změna je přechod A→B.
 7. Popisky u obrázků jsou vzácná slova v základní podobě `ok-`.
 8. Žádné formule, skoro žádná opakovaná spojení.
+9. Vzácné slovo se v okolí nevrací a stránka nemá vlastní slovo: zdroj nemá paměť ani u vzácných slov.
+10. Mezi archy, stránkami ani řádky se nic nepřepíná: mění se, jak často se který tvar píše, ne co který tvar znamená.
+11. Pět písařů to drží plynule a skoro bez chyb, takže platné slovo poznali.
 
 ## Co to není
 
@@ -110,6 +113,18 @@ Slovo jako cesta předpona → jádro → koncovka do stromového slovníku popi
 
 První slovo herbářové stránky není jméno rostliny: totéž slovo stojí nad různými rostlinami a pod zdobeným znakem je běžné slovo. První slovo odstavce není nadpis. Popisky zodiaku nejsou čísla dní (E9, I16, I3).
 
+### Klíč, který se přepíná po řádcích, stránkách nebo arších
+
+Oblibu archu (víc `-edy` tady, víc `-aiin` tam) by šlo číst jako změnu klíče nebo pootočení kotouče. Klíč ale mění, co tvar znamená: koncovka X jedné skupiny by pak brala jádra, která v druhé bere koncovka Y. Mezi stránkami z obou konců osy obliby se takhle nepřejmenuje žádná koncovka ani jádro, u žádné ze tří rukou; zasazené pootočení koncovek o jediný krok test najde s odchylkou přes +180. Uvnitř archu je text ostřejší jen o 12 až 16 % (koncovky), což je obliba, ne druhá abeceda. Mění se jediná věc, počet čárek `ain` ↔ `aiin`, na jednom archu ruky 3 a mezi rukou 1 a ostatními, kde se posouvá ještě `or` ↔ `ol` a `cho` ↔ `cheo`; to je posun pravopisu mezi lidmi a dávkami (H17).
+
+První znak řádku nemění četnosti slov v řádku, a nemění ani vztahy uvnitř řádku: třináct vztahů (uvnitř slova, mezi sousedy, podle místa v řádku) se podle něj neliší, kdežto zasazený klíč, který četnosti nechá a jen posune začátky slov po řádku, test najde. Poslední znak slova, jediné místo s prokazatelnou vazbou na souseda, abecedy nepřepíná: další slovo je podle něj ostřejší o 1,5 až 4 %, klíč dá 24 až 34 % (`scripts/line_key_relations.py`, `scripts/seam_key.py`). Kolo krokované po slově nebo po řádku periodu v textu nenechalo (`docs/pozorovani/periody_kol.md`).
+
+Platí pro klíč nad koncovkami a jádry. Klíč nad celými slovy, kolo krokované jen po arších a slabý klíč u malé části slov testy nevidí.
+
+### Nuly poznatelné od oka a symbol z části slova
+
+Dobová šifra měla homofony, nuly a kódová slova. Čtenář by musel platné slovo od vaty poznat podle něčeho, co je vidět, a symbol přečíst z části slova. Zkoušeno 1 256 čtení: výběr slov podle jednoho nebo dvou rysů (začátek, vysoký znak, koncovka, první a poslední znak, počet `e`) a symbol v jádru, v koncovce nebo v políčku jádro × koncovka, kde se písmeno na úhlopříčce tabulky neukáže v žádné části zvlášť. Zasazené čtení hledání vytáhne na špičku. V rukopisu žádný výběr pořadí nesoustředí; zbylé pořadí je rozlité, malé (0,02 až 0,04 bitu) a dělá ho barva místa: sousedé mají častěji stejnou koncovku a vyhýbají se sesterské (`scripts/null_readings.py`). Nezkoušené zůstává: výběr podle slova před, symbol ze tří rysů, kódová slova.
+
 ### Podvrh pro Rudolfa II.
 
 Pergamen je z let 1404–1438 (radiokarbon), písmo a číslování složek z 15. století. Rudolf vládl o 150 let později. Tohle je z literatury, ne z našich měření.
@@ -131,6 +146,8 @@ Text nevzniká zápisem řeči, ale postupem: písař má v hlavě zásobu jader
 Pro: tvar slova se řídí místem v řádku písma a řádky se lámou podle kresby. Slovo jde rozříznout na samostatně běžné kusy. Text nezanechává žádnou stopu sledu, kterou obsah obvykle zanechá. Tři čtenáři nenašli jediné pravidlo typu „po X má Y tvar Z“, všechna jsou o poloze. Postup jde sepsat jako návod na dvě stránky (`docs/gramatika/navod_pisare.md`) a text podle něj splní 19–21 z 21 změřených faktů.
 
 Proti a výhrady: to skóre je z větší části kruh, protože tabulky návodu jsou spočítané z Voynichu (pytel slov z B dá 13, tabulky bez laděných voleb 15). Osm z devíti čtenářů naslepo rukopis od návodu rozezná. Návod neumí tvary na konci řádku a má poloviční směr v pořadí slov. A hlavně cena: pergamen z celého stáda, měsíce práce pěti lidí. Na podvod stačí cokoli; tahle struktura k oklamání nebyla potřeba.
+
+Od 3. 10. je proti návodu další věc, a měří se na rysu, podle kterého se neladil. Návod nově vyrobená slova znovu používá v okolí: má 0,31 až 0,37 vlastního opakovaného slova na 90 slov a slov vázaných na odstavec 1,5krát víc než po rozdání. Rukopis má 0,01 až 0,07 a 1,08 až 1,15 (P43). Postup bez obsahu tím nepadá, padá tenhle jeho zápis: generátor nesmí mít paměť ani na slova, která sám vyrobil.
 
 ### Hesla ve zkratce
 
@@ -169,6 +186,12 @@ Dvě věci k tomu přibyly.
 
 Je to osmnáct šifer a jedna kontrola, ne důkaz o všech. Otevřený zůstává zápis, kde je psané slovo celé slovo textu a stav přitom není vidět v textu. Konkrétní mechanismy, tabulka měření a testy, které by zápis se stavem odlišily od postupu bez obsahu, jsou v `docs/hypotezy_agenti/mechanismus.md`.
 
+### Rozvláčná šifra: Naibbe a dva kralykovy návrhy
+
+Kralykova úvaha (3. 10.): šifra slovo po slově předvídatelnost řeči nezakryje, takže buď míchá pořadí, nebo je silně rozvláčná. Vzorem je šifra Naibbe (Greshko 2025): jedno nebo dvě písmena se píšou jedním slovem ze šesti tabulek, tabulku volí karta, výplň žádná; tabulky jsou veřejné a sami jsme ji neměřili. Kralyk navrhuje dvě podoby a ke každé pokus. V první volbu tabulky neurčuje karta, ale opis od sousedních slov; ve druhé je signál řídký, platí jedno slovo a za ním je 5 až 10 slov vaty, jejichž počet to slovo určuje. Obě sedí na nulovou návaznost slov, chybějící opakované řady a na to, že text nemá klíč ani periodu; první navíc na volné tvary `k`/`t`, které v tabulkách Naibbe nenesou nic. Obě visí na švu, který z opisování neplyne (soused dostane stejný začátek, ne začátek podle posledního znaku slova před tím), na délce zápisu (asi tři a asi šest znaků na písmeno vstupu proti podmínce dvou) a na tom, že opisování vrací vzácná slova do okolí, což rukopis nedělá. První navíc na proudu jader a koncovek, kde by u slov za jedno písmeno měl být vidět sled písmen, a na slovníku; druhá na tom, že většina textu by byla vata, takže všechno ostatní by vysvětloval písař, ne šifra. Nic z toho není změřené na samotné šifře, proto „otevřené“; co už máme změřené jinou cestou, co ne a šest testů, které by rozhodly, je v `docs/hypotezy_agenti/kralyk.md`. Test pevného odstupu pro druhou podobu se počítá (`scripts/fixed_offset.py`).
+
+**Co k tomu přibylo 3. 10.** Ze 68 strojů je celku nejblíž list se seznamem slov, mřížka měněná po arších a pravidla opisu (S1). Dvě výhrady k němu: nulová návaznost slov u něj plyne z přeházení slov samého, a tvar slova, šev a okraje řádku má z tabulek odečtených z rukopisu, takže jsou do stroje vložené, ne vysvětlené. Na slovech vázaných na odstavec leží rukopis pod 43 z 50 textů zapsaných S1, tedy slabě proti. A stav, jak ho ukazují dnešní měření, je krátký: jeden článek uvnitř řádku (konec slova řídí začátek a vysoký znak dalšího), nic po řádcích ani arších, žádné přepínání abeced. Všechno je sepsané jako list požadavků v `SIFRA.md`.
+
 ### Jazyk psaný písmem s více tvary na písmeno
 
 Písmeno má několik tvarů (volné varianty, jiný tvar na konci slova), několik písmen může sdílet znak. Takové písmo lamač záměny nevidí. Zkusili jsme ho rozlomit lamačem, který dovolí víc znaků na písmeno, a výsledek dali číst naslepo: dvanáct čtení, vždy „ne-jazyk“; skutečný text s osmi procenty chyb přečten devětkrát z devíti. Lamač ale není spolehlivý a kontrola pro klíč, který písmena slévá a štěpí, chybí, takže to vyloučení není.
@@ -196,6 +219,8 @@ Třeba první písmeno každého slova. Statisticky neviditelná i při plné hu
 **Z hlavy.** Podmínka RemoteFox na každý mechanismus: proveditelný z hlavy brkem, naučitelný pěti lidem, psaný plynule. Tabulka, do které se u každého znaku dívám, takový text nedá.
 
 **Náhoda se špatně předstírá.** Kdo se o náhodu snaží vědomě, vyrobí text moc nebo málo náhodný. Voynich leží v úzkém pásmu: slova skoro jako kostka, znaky tuhá pravidla, slovník jako jazyk. Text bez obsahu by tedy nevznikl improvizací, ale naučeným postupem.
+
+**Kdo to psal.** Úvaha z rozhovoru 3. 10., ne měření. Pár stran pravidel se ve středověku nikdo neučil, a naučenou pseudořeč by pět písařů nedrželo bez chyb. Kdo opisuje něco, čemu nerozumí, dělá chyby a nevidí je; tady skoro nejsou (`q` jinde než na začátku 0,6 %, jistý zásah písaře na třech místech z 38 tisíc slov). Písaři tedy platné slovo poznali a písmo, které jinde neexistuje, měli v ruce: nebyli to najatí opisovači, ale uživatelé systému. Na úrovni slova je tam kompetence, nad slovem nic. Z toho plyne nejspíš šifra, která nad slovem vypadá jako losování, a protože dobré šifry tehdy nebyly, musela by být hloupá a rozvláčná: malý kus slova nese zprávu a zbytek si písař volí podle vkusu. To by vysvětlilo oblibu archu, nerovné četnosti i to, že se vzácné slovo nevrací. Kde ten kus je, nevíme: jednotlivé části slova i jejich dvojice jsou změřené a pořadí nenesou.
 
 Pohled RemoteFox se během práce posunul od „jazyk a šifra“ k „propracovaný nesmysl“, s tím, že cenu zakázky to nevysvětluje. Pracovní zadání od 2. 10. je přesto: předpokládat normální jazyk a hledat převod, který písař zvládne z hlavy.
 
@@ -234,11 +259,16 @@ Z textu samotného zatím mezi „postupem bez obsahu“, „hesly ve zkratce“
 | zápis se stavem (tabulky po arších, otočné kruhy) | ○ zúženo | sedí na popisky a módu archu; osmnáct úsporných šifer nad souvislým textem padá (nechají pořadí, stopu po stavu, nebo srovnají četnosti jader; dva kotouče s počítadlem `e` v těch mírách sedí, ale umí jen 867 slov); otevřený je zápis, kde psané slovo je celé slovo textu a stav není vidět |
 | jazyk v písmu s více tvary na písmeno | ○ zúženo | lamač nestačí; souvislý text v deseti takových písmech neprojde |
 | pevný předpis u ruky 2 | ○ | F18 |
+| rozvláčná šifra typu Naibbe s volbou opisovanou od sousedů (kralyk) | ○ neměřeno | sedí návaznost slov, `k`/`t`, žádný klíč; visí na švu, proudu jader a koncovek, slovníku a délce zápisu; `docs/hypotezy_agenti/kralyk.md` |
+| řídká šifra s pevným odstupem: platné slovo a 5 až 10 slov vaty (kralyk) | ○ neměřeno | míry vzdálenosti do 12 a 300 slov ji nevidí; visí na vatě (šev, lokalita slov) a délce zápisu; test se počítá; `docs/hypotezy_agenti/kralyk.md` |
 | hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel, rukopis ho nemá; píše slova, která v rukopisu nejsou |
 | popisky jako čísla, známé názvy nebo jména věcí | ✖ | I18, I20, P15, P16 |
 | slovo jako index do stromového slovníku v pořadí řeči | ✖ | `tree_index.py`; stavba slova sedí |
 | opisování s obměnou uvnitř archu | ✖ | F21 |
-| postup bez čitelného obsahu se stavem po arších | ▲ | popisuje text nejlíp; skóre generátoru je z větší části kruh (N16) |
+| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy; poslední znak slova nepřepíná abecedy |
+| nuly poznatelné podle jednoho nebo dvou rysů slova, symbol v jádru, koncovce nebo políčku jádro × koncovka | ✖ v rozsahu 1 256 čtení | `null_readings.py`; zasazené čtení hledání najde |
+| písmeno na slovo s tabulkou homofonů | ○ | slepé hledání tříd na to nemá sílu (`class_seam.py`); proti kapacita |
+| postup bez čitelného obsahu se stavem po arších | ▲ | popisuje text nejlíp; skóre generátoru je z větší části kruh (N16); návod pro písaře padá na lokalitě slov (P43) |
 
 ## Pravidla práce s hypotézami
 

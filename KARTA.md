@@ -23,7 +23,7 @@ Podklady pro toho, kdo chce čísla: `docs/FAKTA.md` (tabulky všech měření),
 2. **Pod úrovní slova jsou tuhá pravidla.** Slovo je začátek + jádro + koncovka, čtyři jádra dělají polovinu slov, znaky mají pevná místa, začátek slova se řídí posledním znakem slova před ním.
 3. **Jednotkou je řádek písma a arch pergamenu,** ne věta a ne obrázek.
 4. **Popisky u kreseb věci nepojmenovávají:** jsou to slova v módě své stránky, tatáž slova stojí u postavy, trubky i kořene, a nejsou to čísla ani známé názvy.
-5. **Nejlíp text popisuje postup bez čitelného obsahu.** Zápis hesel ve zkratce, který vypadal jako druhá možnost, recenzí neprošel; zápis se stavem je zúžený: z osmnácti vyzkoušených šifer sedmnáct buď nechá v textu pořadí řeči, nebo stopu po stavu, nebo srovná četnosti jader, a rukopis nedělá ani jedno. Osmnáctá (dva kotouče po sedmnácti kusech slova a počítadlo `e`, oba pootočené po každém slově) v těch mírách sedí, ale umí jen 867 různých slov a rukopis jich má na stejné délce přes 3 000. Takový slovník vyjde, až když je psané slovo celé slovo textu, ne slabika. Nejslibnější stopa zůstává řada značek na f49v, f57v a f66r.
+5. **Nejlíp text popisuje postup bez čitelného obsahu.** Zápis hesel ve zkratce, který vypadal jako druhá možnost, recenzí neprošel; zápis se stavem je zúžený: z osmnácti vyzkoušených šifer sedmnáct buď nechá v textu pořadí řeči, nebo stopu po stavu, nebo srovná četnosti jader, a rukopis nedělá ani jedno. Osmnáctá (dva kotouče po sedmnácti kusech slova a počítadlo `e`, oba pootočené po každém slově) v těch mírách sedí, ale umí jen 867 různých slov a rukopis jich má na stejné délce přes 3 000. Takový slovník vyjde, až když je psané slovo celé slovo textu, ne slabika. Nejslibnější stopa zůstává řada značek na f49v, f57v a f66r. Klíč, který by se přepínal po řádcích, stránkách nebo arších, v textu není: obliba archu mění, jak často se který tvar píše, ne co znamená. Co o pomůcce víme, je sepsané v `SIFRA.md`.
 
 ## Co je vyloučeno
 
@@ -32,6 +32,8 @@ Podklady pro toho, kdo chce čísla: `docs/FAKTA.md` (tabulky všech měření),
 - **Jazyk jakéhokoli typu z 84 skupin** včetně tónových, se spojováním hlásek a s mutacemi: žádný nemá dvě z těžkých vlastností najednou.
 - **Přeskládání:** písmena ve slově, slova v řádku, po sloupcích, svisle, šikmo, na dálku do 300 slov.
 - **Klíč, který se posouvá** po slovech nebo po řádcích.
+- **Klíč, který se přepíná** po řádcích, stránkách nebo arších nad koncovkami a jádry: mezi skupinami se tvary nepřejmenovávají, první znak řádku nemění četnosti ani vztahy v řádku, poslední znak slova nepřepíná abecedy.
+- **Nuly poznatelné od oka** podle jednoho nebo dvou rysů slova se symbolem v jádru, koncovce nebo políčku jádro × koncovka (v rozsahu 1 256 zkoušených čtení).
 - **Řídká zpráva** v délkách běhů volných tvarů, v proudu koncovek, v počítané řadě.
 - **Slabika jako slovo, výplň typu la/ma, verš, seznam nebo tabulka s pořadím, vymyšlená slova.**
 - **Opisování s obměnou:** míst, která se vracejí se změnou, je řádově míň než v kterémkoli skutečném textu, a text bez obsahu jich má stejně.
@@ -44,9 +46,10 @@ Jen slabě (test má malou sílu): akrostich v prvních znacích řádků, bit n
 ## Co víme jistě
 
 - **Slovo je mřížka přihrádek** (začátek, jádro, koncovka) bez jediné nepravidelnosti. Kusy slova chodí i samostatně a dlouhá vzácná slova jsou často dvě slova bez mezery.
-- **Šev:** začátek slova se řídí posledním znakem slova před ním. To je jediná vazba mezi sousedními slovy; k ní ozvěna (do tří čtyř slov se vrací stejné jádro, a stejný tvar se na řádku opakuje častěji než náhodou).
+- **Šev:** začátek slova se řídí posledním znakem slova před ním. To je jediná vazba mezi sousedními slovy; k ní ozvěna (do tří čtyř slov se vrací stejné jádro, a stejný tvar se na řádku opakuje častěji než náhodou). Šev sahá i za první znak: po `-y` a `-n` má další slovo častěji vysoký znak, po `-l`, `-r`, `-s` méně.
 - **Řádek písma je jednotka:** písmeno navíc na začátku, `-m` na konci, `p`/`f` v prvním řádku odstavce. Řádky se přitom lámou podle kresby.
-- **Arch je jednotka:** každý má svou módu koncovek a oblíbená slova. Popisky u kreseb ji nosí taky.
+- **Arch je jednotka:** každý má svou módu koncovek a oblíbená slova. Popisky u kreseb ji nosí taky. Je to obliba, ne klíč: tvary si mezi archy drží roli.
+- **Vzácné slovo se nevrací.** Stránka ani odstavec nemají vlastní slovo; skutečné texty i náš návod pro písaře se ke svým vzácným slovům vracejí.
 - **Konec i začátek patří slovu míň než v jazycích.**
 - **Popisky:** většinou jedno vzácné slovo; tři čtvrtiny slov, která jsou popiskem víckrát, stojí u více druhů věcí; text stránky o svých popiscích nemluví víc, než kolik dá móda stránky.
 - **Pět písařů píše podle stejných pravidel,** každý s vlastním stylem; styl jde za rukou, ne za podobou A nebo B.
@@ -55,7 +58,8 @@ Jen slabě (test má malou sílu): akrostich v prvních znacích řádků, bit n
 
 | možnost | stav |
 |---|---|
-| postup bez čitelného obsahu: pár pravidel a malých tabulek, obliby po arších | popisuje text nejlíp a nepotřebuje nic navíc; sepsán jako návod (`docs/gramatika/navod_pisare.md`). Jeho „19–21 z 21“ je z větší části kruh; osm z devíti čtenářů ho od rukopisu rozezná. Nevysvětluje cenu zakázky |
+| postup bez čitelného obsahu: pár pravidel a malých tabulek, obliby po arších | popisuje text nejlíp a nepotřebuje nic navíc; sepsán jako návod (`docs/gramatika/navod_pisare.md`). Jeho „19–21 z 21“ je z větší části kruh; osm z devíti čtenářů ho od rukopisu rozezná, a na lokalitě slov padá (nová slova znovu používá, rukopis ne). Nevysvětluje cenu zakázky |
+| rozvláčná šifra: malý kus slova nese zprávu, zbytek volí písař (Naibbe a dva kralykovy návrhy) | neměřeno; rozbor proti našim měřením v `docs/hypotezy_agenti/kralyk.md`. Sedělo by na oblibu archu a na to, že se vzácné slovo nevrací; jednotlivé části slova ani jejich dvojice ale pořadí nenesou |
 | hesla ve zkratce: běžná slova psaná pár značkami, ostatní zkrácená do jádra a třídy koncovky, v pořadí, jak jdou | recenzí neprošlo. Skóre „17 z 21“ nic neříká: tatáž zkratka nad náhodnými řetězci bez jazyka dá 18. Návaznost slov nezmizí, jen spadne pod práh míry; v samotných jádrech jí zůstává medián 0,047 bitu přes 63 jazyků (nejméně 0,009), rukopis má 0,000–0,003. Tři čtvrtiny slov, která zkratka napíše, v rukopisu nejsou |
 | zápis se stavem (kotouče, tabulky po arších): totéž vychází pokaždé jinak podle místa | sedělo by na popisky a na módu archu. Osmnáct vyzkoušených úsporných šifer nad souvislým textem padá. Sedmnáct buď nechá pořadí řeči, nebo stopu po stavu, nebo srovná četnosti jader, a rukopis má nerovné četnosti a žádné pořadí zároveň. Dva kotouče po sedmnácti a počítadlo `e`, oba pootočené po každém slově, sedí ve čtyřech mírách (návaznost slov 0,003, jader 0,002, koncovka → další jádro 0,072, čtyři nejčastější jádra 51 % slov), ale píšou nejvýš 867 různých slov a jen 2 % z nich stojí jednou; rukopis má na 20 000 slovech 3 290 a 65 %. Velikost a tvar slovníku rukopisu vyjde, když je psané slovo celé slovo textu složené z nastavení slabik (3 425 a 57 %, s volnými tvary 5 396 a 65 %); taková šifra ještě změřená není. Z testů mechanismů: šev jako klíč neplatí, kotouč pootáčený po archu ani po řádku se nepotvrdil, třídy koncovek pro zkratku hesla se nenašly. Mechanismy, měření a testy jsou v `docs/hypotezy_agenti/mechanismus.md` |
 | skutečný jazyk psaný písmem s více tvary na písmeno | nepřečteno (12 slepých čtení, vždy „ne-jazyk“). Pro písmo s jedním volným druhým tvarem na znak už vyloučeno: míra, která tvary nejdřív sloučí, vidí návaznost u všech 35 jazyků a u rukopisu ne. Otevřené jsou tři a více tvarů a varianty celých slov |
