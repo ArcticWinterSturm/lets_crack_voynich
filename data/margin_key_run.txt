@@ -1,0 +1,26 @@
+
+  f49v, hand 1, section H: column of 20 glyphs: f o r y e k s p o y e p o y e d y e k y
+     glyphs of the column: {'y': 5, 'e': 4, 'o': 3, 'k': 2, 'p': 2, 'f': 1, 'r': 1, 's': 1, 'd': 1}
+     first word = letter + a known word: 46%; pages of the hand: lowest 20%, median 47%, highest 78%; pages at or under f49v: 43 of 88
+     line opens with y, d or s: 12%; pages of the hand: lowest 0%, median 38%, highest 69%; pages at or under f49v: 5 of 88
+     line opens with a glyph of the column of f49v (f o r y e k s p d): 38%; pages of the hand: lowest 36%, median 67%, highest 92%; pages at or under f49v: 3 of 88
+     first glyphs of its lines: {'q': 8, 'ch': 5, 'o': 5, 'sh': 2, 'd': 2, 'k': 1, 'f': 1, 't': 1, 'y': 1}
+     margin glyph = first glyph of its line: 1 of 20
+     lines under y: okeodsho chotshol dam | qoksho daiin shckhy | fchochor shol tchol | shocho oaiin sheo | oaiin chy daiin
+     lines under e: shol shodaiin qotchar | dchol cthol daiin | dcho d chol | qotcho cheol chol
+     lines under o: qokchy qokchod sho | ochor sheeod ksheo | qokeol chokeeody otol
+     lines under p: qoteees cheo daiin | ochokeey ckhey daiin
+
+  f76r, hand 2, section T: column of 9 glyphs: s d q s o l k r s
+     glyphs of the column: {'s': 3, 'd': 1, 'q': 1, 'o': 1, 'l': 1, 'k': 1, 'r': 1}
+     first word = letter + a known word: 34%; pages of the hand: lowest 27%, median 51%, highest 79%; pages at or under f76r: 3 of 43
+     line opens with y, d or s: 45%; pages of the hand: lowest 18%, median 37%, highest 73%; pages at or under f76r: 31 of 43
+     line opens with a glyph of the column of f49v (f o r y e k s p d): 57%; pages of the hand: lowest 38%, median 62%, highest 100%; pages at or under f76r: 19 of 43
+     first glyphs of its lines: {'q': 13, 's': 10, 'd': 9, 'p': 4, 'ch': 4, 'sh': 3, 'y': 2, 'o': 2}
+
+  f66r, hand 5, section T: column of 51 glyphs: rary rals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qolsa raral y o s sh y d o f x air d sh y f f y o d s f c x t o l r t o x p d otcheo daiin chty ykees cheg
+     glyphs of the column: {'o': 5, 'y': 4, 'd': 4, 'f': 4, 'x': 3, 's': 2, 'sh': 2, 't': 2, 'rary': 1, 'rals': 1, 'qor': 1, 'dary': 1, 'ykeol': 1, 'saly': 1, 'salf': 1, 'fary': 1, 'qotesy': 1, 'ykaly': 1, 'doly': 1, 'saiin': 1, 'qokal': 1, 'qolsa': 1, 'raral': 1, 'air': 1, 'c': 1, 'l': 1, 'r': 1, 'p': 1, 'otcheo': 1, 'daiin': 1, 'chty': 1, 'ykees': 1, 'cheg': 1}
+     first word = letter + a known word: 38%; pages of the hand: lowest 8%, median 9%, highest 38%; pages at or under f66r: 5 of 5
+     line opens with y, d or s: 47%; pages of the hand: lowest 18%, median 36%, highest 47%; pages at or under f66r: 5 of 5
+     line opens with a glyph of the column of f49v (f o r y e k s p d): 59%; pages of the hand: lowest 45%, median 54%, highest 59%; pages at or under f66r: 5 of 5
+     first glyphs of its lines: {'d': 7, 's': 4, 'y': 4, 'sh': 4, 'q': 4, 't': 4, 'p': 3, 'o': 1, 'l': 1}

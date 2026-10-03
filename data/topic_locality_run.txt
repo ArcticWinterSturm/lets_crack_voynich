@@ -1,0 +1,88 @@
+
+Real herbals cut into entries, heading removed
+
+  latin_herbarium_egerton747: 426 entries, 36048 words
+    plain          own words / document 0.60   dealt among all 0.01 (z +211.9)   dealt inside blocks of 10 0.06 (z +39.3)   bound words 1712 against 1020 (z +23.2, ratio 1.68)
+    written by S1  own words / document 0.00   dealt among all 0.00 (z +4.7)   dealt inside blocks of 10 0.00 (z +2.5)   bound words 1930 against 1420 (z +16.4, ratio 1.36)
+
+  latin_macer_floridus: 74 entries, 6477 words
+    plain          own words / document 0.28   dealt among all 0.06 (z +7.9)   dealt inside blocks of 10 0.12 (z +4.4)   bound words 225 against 179 (z +3.2, ratio 1.26)
+    written by S1  own words / document 0.05   dealt among all 0.02 (z +2.4)   dealt inside blocks of 10 0.03 (z +1.4)   bound words 356 against 293 (z +3.7, ratio 1.21)
+
+One text of every language group, documents of 90 words, first 20000 words; z of own words and of bound words
+  text                                         plain all plain block    S1 all  S1 block plain bound  S1 bound plain ratio  S1 ratio
+  albanian_buzuku_meshari                           32.8        11.0       8.0       4.3         9.3       6.0        1.34      1.22
+  aljamiado_alcoran_toledo_1606_latin               40.5        14.7       3.2       1.5        10.2       9.5        1.45      1.34
+  aragonese_cuento_tristan_leonis                   19.6         8.3       2.3       1.3         9.4       6.2        1.34      1.20
+  basque_axular_gero                                64.5        20.8       6.0       3.4        17.0       9.2        1.58      1.28
+  berber_kabyle_new_testament                       67.3        23.1      14.1       6.9        11.4       7.9        1.43      1.26
+  breton_sarmoniou_quere                            35.5        14.1       6.3       4.1        10.0       8.2        1.38      1.26
+  castilian_castigos_documentos_sancho_iv           58.4        19.3       8.1       2.5        15.2      12.2        1.56      1.45
+  catalan_curial_e_guelfa                           13.1         4.1      -0.7      -0.8         5.1       3.6        1.20      1.12
+  estonian_bible_nt                                 59.7        19.9      11.0       6.1        20.0       9.3        1.64      1.35
+  finnish_bible_nt_1938                             53.0        22.5       3.5       2.3        17.6       9.1        1.68      1.30
+  frm_cent_nouvelles_nouvelles_1                    12.8         3.9       3.6       0.9         2.8       1.7        1.11      1.06
+  hausa_bible_nt                                    92.1        32.5      16.6       7.9        16.9      11.8        1.49      1.35
+  hawaiian_baibala_nt_1868                          87.7        27.1      31.6      11.8        11.8       8.9        1.47      1.32
+  hungarian_becsi_kodex                             32.9         9.6       5.3       3.5         8.8       5.7        1.43      1.18
+  italian_boccaccio_comento_inferno                 21.3        11.3       0.6       0.0         5.0       5.0        1.21      1.18
+  judeocastilian_biblia_hebrea_romanceada_is        50.3        18.6       8.2       3.5        17.0      10.9        1.57      1.37
+  kannada_bible_nt_romanized                       105.1        33.8      16.2       7.5        24.9      14.1        2.03      1.42
+  korean_bible_nt_romanized                         50.2        21.2       5.9       3.7        19.7      12.4        1.80      1.32
+  latin_herbarium_egerton747                        62.3        19.7      16.2       5.7        16.2      10.8        1.62      1.36
+  leonese_fuero_juzgo_fueros                        44.0        14.6       9.6       3.9        12.6      11.5        1.45      1.32
+  lithuanian_bible_nt_modern                        55.6        20.6       6.1       2.9        13.9      10.3        1.63      1.31
+  lombard_gagnola_storia_di_milano_1497             23.1         6.1       2.5       2.8         6.4       5.4        1.27      1.16
+  maltese_leipzig_news_2020                         44.6        17.1       2.3       2.2        10.5       4.2        1.48      1.17
+  manx_bible_esther_nt_1775                         55.0        19.1      16.4       4.7        11.6       8.0        1.39      1.31
+  maori_bible_nt                                    79.0        23.1      12.3       5.8        13.4       7.4        1.47      1.28
+  mdu_ars_moriendi_1488                             30.0         9.8       2.0       1.0        12.7       7.1        1.40      1.25
+  me_alphabet_of_tales                              58.8        11.4       5.0       3.1        10.9       7.8        1.39      1.23
+  mhg_herbort_von_fritzlar_liet_von                 15.7         8.7       3.0       2.7         6.4       5.2        1.29      1.19
+  nahuatl_bible_nt_modern                           96.6        31.9      18.3       9.6        15.0       7.0        1.52      1.28
+  navarro_aragonese_cronica_eugui                   27.9         9.4       3.0       0.3         7.9       3.7        1.31      1.12
+  occitan_legenda_aurea_tausend                     47.2        12.8      10.4       5.0         7.4       6.2        1.28      1.19
+  oldnorse_brennu_njals_saga                        26.5         8.2       1.6       1.4         7.3       5.5        1.24      1.15
+  pali_milindapanha                                202.4        50.2      23.3      12.6        19.2      11.3        1.66      1.33
+  polish_biblia_krolowej_zofii                      50.0        17.4       9.3       4.2         9.7       4.9        1.38      1.15
+  portuguese_duarte_leal_conselheiro_ensinan        27.3        10.5      -0.7      -1.0         7.1       2.9        1.28      1.09
+  quechua_bible_nt_quichua                          60.0        28.9       9.7       5.9        21.0      12.0        1.71      1.31
+  romani_bible_nt_kalderash                         61.6        16.0      14.3       7.7        19.5      13.3        1.59      1.41
+  romansh_chiampel_psalter_1562                     15.0         4.9       0.8      -0.3         8.9       8.0        1.37      1.21
+  sanskrit_pancatantra                              62.8        18.9       4.0       1.9         8.5       4.9        1.40      1.16
+  swahili_bible_nt                                  77.9        25.1      17.6       9.1        20.7      14.7        1.71      1.43
+  tagalog_bible_nt_1905                             83.2        25.2      14.1       4.3        20.8       8.9        1.68      1.34
+  tamil_nalayira_divya_prabandham                   96.3        25.2       5.9       3.4         8.8       1.8        1.58      1.05
+  telugu_bible_nt_romanized                         55.6        30.0       9.6       5.7        19.3       9.9        1.81      1.32
+  tibetan_kangyur_vinaya_vol1                       33.4        12.4      27.4       8.7        11.1       9.5        1.39      1.33
+  venetian_tristano_veneto                          37.9         9.0       0.8      -0.2         6.0       4.4        1.23      1.15
+  vietnamese_bible_nt_1934                          49.2        14.8      23.0      10.3        14.1      10.4        1.41      1.30
+  welsh_mabinogion_red_book                         30.3        11.2       4.0       4.7        14.8       8.0        1.60      1.28
+  xhosa_bible_nt                                    97.8        28.8       6.0       3.4        18.7      11.2        1.87      1.34
+  yoruba_bible_nt                                   86.5        20.6      24.1       8.9        13.7       9.4        1.43      1.27
+  zulu_bible_nt                                     73.7        31.5       3.4       3.1        19.3       8.4        1.85      1.34
+  plain         own z all     least   12.8   5 %   15.0   median   51.7   most  202.4   above 3: 50 of 50   above 1.15: 50
+  plain         own z block   least    3.9   5 %    4.9   median   18.0   most   50.2   above 3: 50 of 50   above 1.15: 50
+  plain         bound z       least    2.8   5 %    5.1   median   12.2   most   24.9   above 3: 49 of 50   above 1.15: 50
+  plain         bound ratio   least    1.1   5 %    1.2   median    1.5   most    2.0   above 3: 0 of 50   above 1.15: 49
+  written by S1 own z all     least   -0.7   5 %    0.6   median    6.2   most   31.6   above 3: 38 of 50   above 1.15: 45
+  written by S1 own z block   least   -1.0   5 %   -0.3   median    3.6   most   12.6   above 3: 32 of 50   above 1.15: 42
+  written by S1 bound z       least    1.7   5 %    2.9   median    8.1   most   14.7   above 3: 47 of 50   above 1.15: 50
+  written by S1 bound ratio   least    1.1   5 %    1.1   median    1.3   most    1.4   above 3: 0 of 50   above 1.15: 43
+
+Manuscript, paragraph text, documents of 90 words in the order of the transcription, words without their beginning
+
+  hand 1: 116 documents
+    as written     own words / document 0.07   dealt among all 0.02 (z +4.6)   dealt inside blocks of 10 0.03 (z +3.0)   bound words 345 against 306 (z +2.0, ratio 1.13)
+
+  hand 2: 120 documents
+    as written     own words / document 0.05   dealt among all 0.02 (z +4.2)   dealt inside blocks of 10 0.02 (z +2.3)   bound words 344 against 299 (z +2.9, ratio 1.15)
+
+  hand 3: 130 documents
+    as written     own words / document 0.01   dealt among all 0.02 (z -0.8)   dealt inside blocks of 10 0.03 (z -1.8)   bound words 368 against 342 (z +1.6, ratio 1.08)
+
+Text without content: the scribe's recipe over the template of Voynich B, documents of 90 words, words without their beginning
+    Voynich B      own words / document 0.02   dealt among all 0.00 (z +2.6)   dealt inside blocks of 10 0.01 (z +0.7)   bound words 629 against 567 (z +3.1, ratio 1.11)
+    recipe 101     own words / document 0.31   dealt among all 0.00 (z +116.2)   dealt inside blocks of 10 0.03 (z +25.3)   bound words 1150 against 770 (z +14.6, ratio 1.49)
+    recipe 7       own words / document 0.34   dealt among all 0.00 (z +98.8)   dealt inside blocks of 10 0.03 (z +29.6)   bound words 1114 against 750 (z +13.2, ratio 1.49)
+    recipe 8       own words / document 0.37   dealt among all 0.00 (z +133.7)   dealt inside blocks of 10 0.03 (z +40.6)   bound words 1078 against 700 (z +16.6, ratio 1.54)

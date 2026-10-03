@@ -1,0 +1,35 @@
+name	kind	source	skeleton
+taleh	sign:aries	en.wikipedia Hebrew astronomy	טלה
+shor	sign:taurus	en.wikipedia Hebrew astronomy	שור
+teomim	sign:gemini	en.wikipedia Hebrew astronomy	תאומים
+sartan	sign:cancer	en.wikipedia Hebrew astronomy	סרטן
+aryeh	sign:leo	en.wikipedia Hebrew astronomy	אריה
+betulah	sign:virgo	en.wikipedia Hebrew astronomy	בתולה
+moznayim	sign:libra	en.wikipedia Hebrew astronomy	מאזנים
+aqrav	sign:scorpio	en.wikipedia Hebrew astronomy	עקרב
+qeshet	sign:sagittarius	en.wikipedia Hebrew astronomy	קשת
+gedi	sign:capricorn	en.wikipedia Hebrew astronomy	גדי
+deli	sign:aquarius	en.wikipedia Hebrew astronomy	דלי
+dagim	sign:pisces	en.wikipedia Hebrew astronomy	דגים
+nisan	month:4	en.wikipedia Hebrew calendar	ניסן
+iyar	month:5	en.wikipedia Hebrew calendar	אייר
+sivan	month:6	en.wikipedia Hebrew calendar	סיון
+tammuz	month:7	en.wikipedia Hebrew calendar	תמוז
+av	month:8	en.wikipedia Hebrew calendar	אב
+elul	month:9	en.wikipedia Hebrew calendar	אלול
+tishri	month:10	en.wikipedia Hebrew calendar	תשרי
+cheshvan	month:11	en.wikipedia Hebrew calendar	חשון
+kislev	month:12	en.wikipedia Hebrew calendar	כסלו
+tevet	month:1	en.wikipedia Hebrew calendar	טבת
+shevat	month:2	en.wikipedia Hebrew calendar	שבט
+adar	month:3	en.wikipedia Hebrew calendar	אדר
+marcheshvan	month:11	long form of Cheshvan, general knowledge	מרחשון
+shabtai	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	שבתאי
+tzedeq	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	צדק
+maadim	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	מאדים
+chamah	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	חמה
+nogah	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	נוגה
+kokhav	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	כוכב
+levanah	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	לבנה
+shemesh	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	שמש
+yareach	planet	en.wikipedia Hebrew astronomy (shemesh, yareach: general knowledge)	ירח

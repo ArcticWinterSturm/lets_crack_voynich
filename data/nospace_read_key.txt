@@ -1,0 +1,36 @@
+latin_platearius_practica: plain 3.06; own text without spaces enciphered and solved: 100% of letters, 3.06
+   Voynich B, free variants merged: 3.69; 23 signs -> 20 letters
+   recipe without content: 3.73; 18 signs -> 17 letters
+   latin_platearius_practica_a: recipe without content
+   latin_platearius_practica_b: Voynich B, free variants merged
+   latin_platearius_practica_c: real text without spaces, 8 % letters wrong
+italian_anonimo_romano_cronica: plain 2.99; own text without spaces enciphered and solved: 100% of letters, 2.99
+   Voynich B, free variants merged: 3.47; 23 signs -> 17 letters
+   recipe without content: 3.50; 18 signs -> 15 letters
+   italian_anonimo_romano_cronica_a: real text without spaces, 8 % letters wrong
+   italian_anonimo_romano_cronica_b: recipe without content
+   italian_anonimo_romano_cronica_c: Voynich B, free variants merged
+hebrew_rashi_torah: plain 3.81; own text without spaces enciphered and solved: 100% of letters, 3.81
+   Voynich B, free variants merged: 3.54; 23 signs -> 21 letters
+   recipe without content: 3.56; 18 signs -> 16 letters
+   hebrew_rashi_torah_a: Voynich B, free variants merged
+   hebrew_rashi_torah_b: recipe without content
+   hebrew_rashi_torah_c: real text without spaces, 8 % letters wrong
+arabic_damiri_hayat_hayawan: plain 3.63; own text without spaces enciphered and solved: 100% of letters, 3.63
+   Voynich B, free variants merged: 3.27; 23 signs -> 19 letters
+   recipe without content: 3.40; 18 signs -> 15 letters
+   arabic_damiri_hayat_hayawan_a: Voynich B, free variants merged
+   arabic_damiri_hayat_hayawan_b: real text without spaces, 8 % letters wrong
+   arabic_damiri_hayat_hayawan_c: recipe without content
+mhg_admonter_benediktinerregel: plain 3.31; own text without spaces enciphered and solved: 100% of letters, 3.30
+   Voynich B, free variants merged: 3.75; 23 signs -> 21 letters
+   recipe without content: 4.04; 18 signs -> 16 letters
+   mhg_admonter_benediktinerregel_a: Voynich B, free variants merged
+   mhg_admonter_benediktinerregel_b: recipe without content
+   mhg_admonter_benediktinerregel_c: real text without spaces, 8 % letters wrong
+judeoarabic_maimonides_guide: plain 3.72; own text without spaces enciphered and solved: 100% of letters, 3.72
+   Voynich B, free variants merged: 3.10; 23 signs -> 19 letters
+   recipe without content: 3.48; 18 signs -> 15 letters
+   judeoarabic_maimonides_guide_a: recipe without content
+   judeoarabic_maimonides_guide_b: Voynich B, free variants merged
+   judeoarabic_maimonides_guide_c: real text without spaces, 8 % letters wrong

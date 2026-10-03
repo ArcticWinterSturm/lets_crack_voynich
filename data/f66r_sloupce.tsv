@@ -1,0 +1,82 @@
+druh	poradi	text	y_stred	y_horni	y_dolni	nejblizsi_znak	vzdalenost	druhy_nejblizsi_znak	vzdalenost_2	nejblizsi_radek	vzdalenost_radku
+slovo	1	rary	349	324	375	1	24	2	83	1	2
+slovo	2	sals	497	484	510	3	7	4	54	3	9
+slovo	3	qor	637	628	647	5	11	6	40	5	19
+slovo	4	dary	797	783	812	8	17	7	55	8	16
+slovo	5	ykeol	936	913	959	10	21	11	51	10	4
+slovo	6	saly	1117	1102	1132	13	14	12	51	13	24
+slovo	7	salf	1284	1262	1306	15	21	14	52	14	23
+slovo	8	fary	1453	1428	1478	17	13	16	73	17	13
+slovo	9	qotesy	1630	1617	1644	19	21	20	46	19	34
+slovo	10	ykaly	1792	1779	1805	22	11	21	60	21	27
+slovo	11	doly	1960	1945	1976	24	18	25	40	23	4
+slovo	12	saiin	2093	2084	2103	26	23	27	36	25	20
+slovo	13	qokal	2245	2233	2257	29	10	30	60	27	27
+slovo	14	qolsa	2406	2395	2418	31	20	32	27	29	10
+slovo	15	raral	2559	2546	2573	34	21	33	47	31	12
+znak	1	y	373	354	392					1	22
+znak	2	o	432	419	445					2	5
+znak	3	s	490	465	516					3	2
+znak	4	sh	551	527	575					4	4
+znak	5	y	626	607	646					5	8
+znak	6	d	677	656	698					6	2
+znak	7	o	742	730	760					7	2
+znak	8	f	780	761	812					8	33
+znak	9	@169;	865	855	875					9	15
+znak	10	x	915	898	932					10	25
+znak	11	air	987	961	1013					11	31
+znak	12	d	1066	1041	1092					12	13
+znak	13	sh	1131	1103	1159					13	10
+znak	14	y	1232	1212	1267					14	29
+znak	15	f	1305	1268	1341					15	27
+znak	16	f	1380	1342	1409					16	21
+znak	17	y	1440	1410	1455					17	26
+znak	18	o	1537	1515	1560					18	49
+znak	19	d	1609	1584	1641					18	23
+znak	20	s	1676	1653	1699					19	12
+znak	21	f	1732	1703	1762					20	3
+znak	22	c	1803	1791	1815					21	16
+znak	23	@172;	1873	1855	1891					22	15
+znak	24	x	1942	1916	1969					23	14
+znak	25	t	2000	1977	2034					24	38
+znak	26	o	2070	2035	2089					24	32
+znak	27	@195;	2129	2111	2148					25	16
+znak	28	l	2178	2159	2198					26	21
+znak	29	r	2235	2206	2264					26	36
+znak	30	t	2305	2284	2342					27	33
+znak	31	o	2386	2374	2399					29	30
+znak	32	x	2433	2409	2457					29	17
+znak	33	p	2512	2474	2545					31	35
+znak	34	d	2580	2546	2624					32	27
+radek	1	pdaiin	351	335	362						
+radek	2	sair	427	414	440						
+radek	3	ykshedy	488	475	500						
+radek	4	shdy	555	537	566						
+radek	5	qokeeody	618	605	629						
+radek	6	ykeeody	679	664	691						
+radek	7	dsheol	744	731	757						
+radek	8	tocpheey	813	797	826						
+radek	9	dsholdaiir	880	861	893						
+radek	10	qo,cheky	940	926	953						
+radek	11	shor	1018	1004	1031						
+radek	12	qokchey	1079	1061	1092						
+radek	13	ol	1141	1112	1156						
+radek	14	pchof	1261	1245	1273						
+radek	15	dalcheeeky	1332	1313	1350						
+radek	16	dor	1401	1386	1414						
+radek	17	shor	1466	1450	1478						
+radek	18	psheody	1586	1575	1599						
+radek	19	sair,ol	1664	1641	1676						
+radek	20	tosheo	1729	1714	1741						
+radek	21	todeeey	1819	1805	1829						
+radek	22	saiir	1888	1875	1902						
+radek	23	sshedy	1956	1940	1968						
+radek	24	ysheeod	2038	2022	2054						
+radek	25	ydaiin	2113	2096	2127						
+radek	26	tcheo	2199	2186	2212						
+radek	27	daiin	2272	2255	2302						
+radek	28	qokey	2344	2325	2359						
+radek	29	dor	2416	2400	2429						
+radek	30	sheol	2476	2462	2491						
+radek	31	daiin	2547	2531	2562						
+radek	32	lchey	2607	2593	2618						

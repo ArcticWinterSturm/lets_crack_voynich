@@ -1,0 +1,15 @@
+
+hand 1: 10404 words in 1435 lines
+  as written: bits the last glyph of w1 says about w3 with w2 fixed: cell 0.6363 (dealt 0.6394 ± 0.0017, z -1.8); core 0.4601 (dealt 0.4643 ± 0.0027, z -1.5); ending 0.5335 (dealt 0.5357 ± 0.0025, z -0.9); beginning 0.3415 (dealt 0.3420 ± 0.0031, z -0.2)
+  planted: 38% of the words got their letter
+  Latin planted with the last glyph as key: bits the last glyph of w1 says about w3 with w2 fixed: cell 0.5203 (dealt 0.5199 ± 0.0012, z +0.3); core 0.3873 (dealt 0.3898 ± 0.0021, z -1.2); ending 0.4519 (dealt 0.4498 ± 0.0019, z +1.1); beginning 0.2774 (dealt 0.2799 ± 0.0023, z -1.1)
+
+hand 2: 10772 words in 1204 lines
+  as written: bits the last glyph of w1 says about w3 with w2 fixed: cell 0.7401 (dealt 0.7403 ± 0.0027, z -0.1); core 0.4771 (dealt 0.4820 ± 0.0041, z -1.2); ending 0.5778 (dealt 0.5775 ± 0.0037, z +0.1); beginning 0.3513 (dealt 0.3518 ± 0.0042, z -0.1)
+  planted: 46% of the words got their letter
+  Latin planted with the last glyph as key: bits the last glyph of w1 says about w3 with w2 fixed: cell 0.6822 (dealt 0.6801 ± 0.0020, z +1.1); core 0.4664 (dealt 0.4681 ± 0.0034, z -0.5); ending 0.5478 (dealt 0.5426 ± 0.0031, z +1.7); beginning 0.3467 (dealt 0.3463 ± 0.0035, z +0.1)
+
+hand 3: 11696 words in 1182 lines
+  as written: bits the last glyph of w1 says about w3 with w2 fixed: cell 0.9992 (dealt 0.9981 ± 0.0033, z +0.3); core 0.5745 (dealt 0.5800 ± 0.0045, z -1.2); ending 0.7725 (dealt 0.7690 ± 0.0039, z +0.9); beginning 0.4195 (dealt 0.4104 ± 0.0041, z +2.2)
+  planted: 44% of the words got their letter
+  Latin planted with the last glyph as key: bits the last glyph of w1 says about w3 with w2 fixed: cell 0.9496 (dealt 0.9515 ± 0.0028, z -0.7); core 0.5959 (dealt 0.5993 ± 0.0039, z -0.9); ending 0.7390 (dealt 0.7446 ± 0.0038, z -1.5); beginning 0.4168 (dealt 0.4120 ± 0.0038, z +1.2)

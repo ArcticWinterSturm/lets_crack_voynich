@@ -1,0 +1,101 @@
+
+  the manuscript, paragraph text of hands 2 and 3, first 20000 words: glyphs in a word mean 4.48, spread 1.56; pieces 1, 2, 3, more: 58%, 27%, 4%, 0%, cannot be cut 11%, mean 1.40; without e 57%; ten commonest words 15%; different words 4261, once 68%; seam 0.248
+
+  W1: 4 texts (italian, latin, oldczech, mhg)
+     facts passed of 21: median 4.5, best 8; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), frequent words in bursts (4), ending climate (mbit) (4), Zipf top-20 length ratio (3), k-stems: qok after -y (3), ABA vs last-glyph chain (3)
+     word gain: median 0.168, lowest 0.043; core gain: median 0.085
+     ending -> next core: median 0.072; place in line -> ending: median 0.000; four commonest cores: median 23%
+     written words found in the manuscript: median 35%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 8012 (6103 .. 9570); standing once: median 72%; ten commonest words: 8%; words without e: 67%
+     glyphs in a word: mean 6.68, spread 4.09; words that would have to change length: 37%
+     words of 1, 2, 3, more pieces: 44%, 32%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.004 (before the seam layer 0.004)
+     words cut into settings in one way only: median 3%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.78; word length spread: 4.10; hapax share: 0.74; top-10 word coverage: 0.08; frequent words in bursts: 4.86; ending climate (mbit): 349.91
+
+  W2: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 7.0, best 8; fails in more than half: bits per glyph (4), word length spread (4), hapax share (4), type/token (9000 words) (4), coupling across line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), frequent words in bursts (4), ending climate (mbit) (4), positional rigidity (3), repeated bigrams vs shuffled (3)
+     word gain: median 0.000, lowest 0.000; core gain: median 0.000
+     ending -> next core: median 0.117; place in line -> ending: median -0.000; four commonest cores: median 23%
+     written words found in the manuscript: median 31%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 11520 (7828 .. 14371); standing once: median 90%; ten commonest words: 2%; words without e: 67%
+     glyphs in a word: mean 6.71, spread 3.88; words that would have to change length: 35%
+     words of 1, 2, 3, more pieces: 44%, 31%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.160 (before the seam layer 0.160)
+     words cut into settings in one way only: median 2%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.73; word length spread: 3.85; hapax share: 0.89; top-10 word coverage: 0.03; frequent words in bursts: 0.88; ending climate (mbit): -0.87
+
+  W3: 4 texts (latin, italian, mhg, oldczech)
+     facts passed of 21: median 5.5, best 9; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), frequent words in bursts (4), ending climate (mbit) (4), k-stems: qok after -y (3), repeated bigrams vs shuffled (3)
+     word gain: median 0.008, lowest 0.003; core gain: median 0.001
+     ending -> next core: median 0.002; place in line -> ending: median 0.000; four commonest cores: median 23%
+     written words found in the manuscript: median 36%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 7956 (6052 .. 9532); standing once: median 72%; ten commonest words: 8%; words without e: 67%
+     glyphs in a word: mean 6.69, spread 4.10; words that would have to change length: 37%
+     words of 1, 2, 3, more pieces: 44%, 32%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.000 (before the seam layer 0.000)
+     words cut into settings in one way only: median 3%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.78; word length spread: 4.09; hapax share: 0.74; top-10 word coverage: 0.09; frequent words in bursts: 4.48; ending climate (mbit): 333.18
+     neighbours of the text that stay neighbours in the writing: median 0.0%
+
+  W4: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 5.0, best 7; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), frequent words in bursts (4), ending climate (mbit) (4), Zipf top-20 length ratio (3), k-stems: qok after -y (3), ABA vs last-glyph chain (3)
+     word gain: median 0.176, lowest 0.048; core gain: median 0.071
+     ending -> next core: median 0.069; place in line -> ending: median 0.000; four commonest cores: median 24%
+     written words found in the manuscript: median 36%; glyphs per letter of the input: median 1.21; syllables of the text that are written: 82%
+     different words in 20000: median 7060 (5645 .. 8570); standing once: median 66%; ten commonest words: 8%; words without e: 70%
+     glyphs in a word: mean 5.42, spread 2.48; words that would have to change length: 29%
+     words of 1, 2, 3, more pieces: 44%, 56%, 0%, 0%; cannot be cut 0%; mean 1.56
+     seam, last glyph -> first glyph of the next word: median 0.003 (before the seam layer 0.003)
+     words cut into settings in one way only: median 50%; words of the text with a place of their own on the tables: median 76%
+     positional rigidity: 0.77; word length spread: 2.47; hapax share: 0.70; top-10 word coverage: 0.09; frequent words in bursts: 4.69; ending climate (mbit): 355.39
+
+  W5: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 5.5, best 6; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), frequent words in bursts (4), ending climate (mbit) (4), ending agreement (neighbours) (3)
+     word gain: median 0.058, lowest 0.025; core gain: median 0.007
+     ending -> next core: median 0.011; place in line -> ending: median 0.000; four commonest cores: median 39%
+     written words found in the manuscript: median 51%; glyphs per letter of the input: median 1.39; syllables of the text that are written: 100%
+     different words in 20000: median 6225 (4932 .. 7429); standing once: median 79%; ten commonest words: 6%; words without e: 64%
+     glyphs in a word: mean 6.51, spread 5.06; words that would have to change length: 36%
+     words of 1, 2, 3, more pieces: 67%, 14%, 13%, 7%; cannot be cut 0%; mean 1.62
+     seam, last glyph -> first glyph of the next word: median 0.003 (before the seam layer 0.003)
+     words cut into settings in one way only: median 87%; words of the text with a place of their own on the tables: median 81%
+     positional rigidity: 0.78; word length spread: 5.11; hapax share: 0.77; top-10 word coverage: 0.07; frequent words in bursts: 4.95; ending climate (mbit): 673.99
+
+  W6: 4 texts (latin, italian, mhg, oldczech)
+     facts passed of 21: median 5.5, best 6; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), ABA vs last-glyph chain (4), frequent words in bursts (4), ending climate (mbit) (4)
+     word gain: median 0.212, lowest 0.044; core gain: median 0.072
+     ending -> next core: median 0.067; place in line -> ending: median 0.000; four commonest cores: median 24%
+     written words found in the manuscript: median 34%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 7882 (5984 .. 9288); standing once: median 71%; ten commonest words: 8%; words without e: 67%
+     glyphs in a word: mean 6.75, spread 4.12; words that would have to change length: 37%
+     words of 1, 2, 3, more pieces: 44%, 32%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.002 (before the seam layer 0.002)
+     words cut into settings in one way only: median 2%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.79; word length spread: 4.09; hapax share: 0.73; top-10 word coverage: 0.09; frequent words in bursts: 4.92; ending climate (mbit): 293.26
+
+  W7: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 5.5, best 7; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), frequent words in bursts (4), ending climate (mbit) (4), ending agreement (neighbours) (3), word-bigram gain (bits) (3)
+     word gain: median 0.069, lowest 0.020; core gain: median 0.009
+     ending -> next core: median 0.016; place in line -> ending: median -0.001; four commonest cores: median 39%
+     written words found in the manuscript: median 52%; glyphs per letter of the input: median 1.17; syllables of the text that are written: 82%
+     different words in 20000: median 5771 (4750 .. 6801); standing once: median 74%; ten commonest words: 6%; words without e: 64%
+     glyphs in a word: mean 5.23, spread 2.86; words that would have to change length: 32%
+     words of 1, 2, 3, more pieces: 67%, 33%, 0%, 0%; cannot be cut 0%; mean 1.33
+     seam, last glyph -> first glyph of the next word: median 0.003 (before the seam layer 0.003)
+     words cut into settings in one way only: median 97%; words of the text with a place of their own on the tables: median 83%
+     positional rigidity: 0.80; word length spread: 2.86; hapax share: 0.73; top-10 word coverage: 0.07; frequent words in bursts: 4.85; ending climate (mbit): 701.96
+
+  W8: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 7.5, best 8; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), frequent words in bursts (4), ending climate (mbit) (4), ending agreement (neighbours) (3), last glyph / word as predictor (3), k-stems: ok after -n (3)
+     word gain: median 0.001, lowest 0.000; core gain: median 0.000
+     ending -> next core: median -0.000; place in line -> ending: median 0.000; four commonest cores: median 40%
+     written words found in the manuscript: median 53%; glyphs per letter of the input: median 1.17; syllables of the text that are written: 82%
+     different words in 20000: median 5743 (4705 .. 6821); standing once: median 74%; ten commonest words: 6%; words without e: 64%
+     glyphs in a word: mean 5.24, spread 2.85; words that would have to change length: 30%
+     words of 1, 2, 3, more pieces: 67%, 33%, 0%, 0%; cannot be cut 0%; mean 1.33
+     seam, last glyph -> first glyph of the next word: median 0.041 (before the seam layer 0.000)
+     words cut into settings in one way only: median 96%; words of the text with a place of their own on the tables: median 83%
+     positional rigidity: 0.80; word length spread: 2.86; hapax share: 0.75; top-10 word coverage: 0.07; frequent words in bursts: 4.37; ending climate (mbit): 665.06
+     neighbours of the text that stay neighbours in the writing: median 0.0%
+     words read right when the seam layer is taken off again: median 89.6%

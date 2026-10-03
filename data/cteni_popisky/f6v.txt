@@ -1,0 +1,23 @@
+# f6v: herbář, ruka 1, arch A3
+
+f6v.1: koary [sar](Popisek f100r.5, u kusu rostliny.) cheekar qoor shor chapchy s chear [char](Popisek f69r.9, popisek; a 3 dalších.) otchy
+f6v.2: [oees](Popisek f72v1.8, u postavy v zodiaku.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chckhy qoekchar cheas odaiiin [kchey](Popisek f67r2.7, popisek.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chaiin
+f6v.3: qoair ckhy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) oechockhy chekchoy ckhy [okol](Popisek f67v1.5, popisek; a 6 dalších.) rychos
+f6v.4: y shckhy ytchoy s os y jajy dchy dey [okody](Popisek f70v2.12, u postavy v zodiaku; a 3 dalších.) ytody
+f6v.5: [dair](Popisek f69r.14, popisek; a 1 dalších.) cha chodam [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [okor](Popisek f82r.34, u postavy; a 2 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) doldom
+f6v.6: tchody shocthol chocthhy s
+f6v.7: ychos ychol [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthol dol
+f6v.8: ychor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) okchey qokom
+f6v.9: oeeo [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthom s
+f6v.10: qokchod ychear kchdy
+f6v.11: lor [char](Popisek f69r.9, popisek; a 3 dalších.) [otam](Popisek f72r2.29, u postavy v zodiaku.) ctho m dy
+f6v.12: ytchos shy qokam cthy
+f6v.13: yodaiin cthy s [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [oees](Popisek f72v1.8, u postavy v zodiaku.) or
+f6v.14: qokor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthol tchalody
+f6v.15: [chockhy](Popisek f73r.2, u postavy v zodiaku.) s or chy s [ain](Popisek fRos.3, popisek; a 1 dalších.) ar
+f6v.16: ochy cthar cthar cthy
+f6v.17: y chaies ckhal cthodam dy
+f6v.18: ytchocthol [ches](Popisek f72r3.7, u postavy v zodiaku; a 1 dalších.) ithor
+f6v.19: ocholy kchos chy [dor](Popisek fRos.146, popisek.)
+f6v.20: [dchor](Popisek fRos.9, popisek.) choldar [okol](Popisek f67v1.5, popisek; a 6 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f6v.21: ycheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) octham

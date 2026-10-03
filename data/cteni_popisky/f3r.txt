@@ -1,0 +1,22 @@
+# f3r: herbář, ruka 1, arch A3
+
+f3r.1: tsheos qopal [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthol daimg
+f3r.2: ycheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) qotcham cham
+f3r.3: ochor qocheor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy
+f3r.4: schey [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chal chag cham cho
+f3r.5: qokol chololy s cham cthol
+f3r.6: ychtaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthom otaldam
+f3r.7: otchol qodaiin chom shom damo
+f3r.8: ysheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) dago
+f3r.9: sho vor sheoldam [otchody](Popisek f71v.5, u postavy v zodiaku.) ol
+f3r.10: ydar cholcthom
+f3r.11: pcheol [shol](Popisek f89r2.10, u kusu rostliny.) sols [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) shey
+f3r.12: okadaiin qokchor qo schodam [octhy](Popisek f72v1.3, u postavy v zodiaku.)
+f3r.13: qokeey qot shey qokody qokshey [cheody](Popisek f89r2.19, u kusu rostliny.)
+f3r.14: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) qodair [okeey](Popisek f69r.8, popisek; a 5 dalších.) qokeey
+f3r.15: tsheoarom shor or [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) olchsy chom otchom oporar
+f3r.16: [oteol](Popisek f100r.20, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) s cheol ekshy qokeom qokol [daiin](Popisek f66r.82, popisek; a 4 dalších.) soleeg
+f3r.17: soeom okeom [yteody](Popisek f72v2.14, u postavy v zodiaku.) qokeeodal sam
+f3r.18: pcheoldom shodaiin qopchor qopol opchol qoty otolom
+f3r.19: otchor ol [cheor](Popisek f102v2.11, u kusu rostliny.) qoeor [dair](Popisek f69r.14, popisek; a 1 dalších.) qoteol qosaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthy
+f3r.20: ycheor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [odaiin](Popisek f68r2.9, u hvězdy.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) s aiin [okol](Popisek f67v1.5, popisek; a 6 dalších.) or am

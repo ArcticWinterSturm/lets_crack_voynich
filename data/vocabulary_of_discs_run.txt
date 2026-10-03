@@ -1,0 +1,9 @@
+  Voynich A: 11231 words, different words 2578, standing once 67%
+  Voynich B: 20000 words, different words 3290, standing once 65%
+
+  50 texts in Latin script; the words of the texts themselves: different words median 3442, standing once 57%
+   one setting a syllable                    50 texts   different words: median    794 (285 .. 867)   standing once: median 13% (0% .. 23%)   settings in a word 1.00
+   rare syllables spelled with two settings  50 texts   different words: median   1114 (285 .. 3009)   standing once: median 32% (17% .. 55%)   settings in a word 1.03
+   the same with free shapes                 50 texts   different words: median   2392 (794 .. 5035)   standing once: median 41% (30% .. 59%)   settings in a word 1.03
+   one written word for a word of the text   50 texts   different words: median   3425 (1059 .. 15812)   standing once: median 57% (19% .. 89%)   settings in a word 1.80
+   the same with free shapes                 50 texts   different words: median   5396 (2108 .. 17470)   standing once: median 65% (39% .. 92%)   settings in a word 1.80

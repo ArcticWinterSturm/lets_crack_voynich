@@ -1,0 +1,18 @@
+hebrew_rashi_torah_a: real text, 8 % letters wrong
+hebrew_rashi_torah_b: foreign text solved
+hebrew_rashi_torah_c: voynich B solved
+arabic_damiri_hayat_hayawan_a: voynich B solved
+arabic_damiri_hayat_hayawan_b: real text, 8 % letters wrong
+arabic_damiri_hayat_hayawan_c: foreign text solved
+persian_nizami_arudi_chahar_maqala_a: real text, 8 % letters wrong
+persian_nizami_arudi_chahar_maqala_b: foreign text solved
+persian_nizami_arudi_chahar_maqala_c: voynich B solved
+latin_platearius_practica_a: real text, 8 % letters wrong
+latin_platearius_practica_b: foreign text solved
+latin_platearius_practica_c: voynich B solved
+italian_anonimo_romano_cronica_a: foreign text solved
+italian_anonimo_romano_cronica_b: real text, 8 % letters wrong
+italian_anonimo_romano_cronica_c: voynich B solved
+mhg_admonter_benediktinerregel_a: real text, 8 % letters wrong
+mhg_admonter_benediktinerregel_b: voynich B solved
+mhg_admonter_benediktinerregel_c: foreign text solved

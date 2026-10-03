@@ -1,0 +1,18 @@
+
+  f66r: 34 glyphs, 28 of them stand on the ring of f57v; not on the ring: s sh air sh s @195;
+     passes round the ring: y | o y | d | o p @169; | x | d y | p | p y | o d p c @172; | x t | o l r t | o x p | d
+     steps back (fewer = more in order)                 12   shuffled mean 14.54   as good or better in 1730 of 20000
+     steps of 1 to 3 places ahead                        6   shuffled mean  3.69   as good or better in 2720 of 20000
+     longest run going only ahead                        5   shuffled mean  3.51   as good or better in 1466 of 20000
+     passes that begin at the first place of the ring    5   shuffled mean  5.00   as good or better in 20000 of 20000
+
+  f49v: 26 glyphs, 24 of them stand on the ring of f57v; not on the ring: s @164;
+     passes round the ring: p | o r y c @172; | k p | o r y c @172; | p | o r y c @172; | d y c | k y
+     steps back (fewer = more in order)                  7   shuffled mean 12.05   as good or better in 7 of 20000
+     steps of 1 to 3 places ahead                       11   shuffled mean  3.56   as good or better in 0 of 20000
+     longest run going only ahead                        5   shuffled mean  3.49   as good or better in 1439 of 20000
+     passes that begin at the first place of the ring    3   shuffled mean  3.00   as good or better in 20000 of 20000
+
+  the column of words on f66r, with the count of each word elsewhere in the manuscript:
+     rary 4  sals 1  qor 20  dary 21  ykeol 14  saly 3  salf 0  fary 0  qotesy 0  ykaly 6  doly 5  saiin 126  qokal 194  qolsa 0  raral 0
+     shared last three glyphs: {'ary': 3, 'aly': 2}; shared first three: {'rar': 2, 'sal': 3}

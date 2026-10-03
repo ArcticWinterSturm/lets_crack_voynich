@@ -1,0 +1,22 @@
+# f24r: herbář, ruka 1, arch C1
+
+f24r.1: por or y [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) opchar she cheol [daiin](Popisek f66r.82, popisek; a 4 dalších.) or
+f24r.2: qotaiin [char](Popisek f69r.9, popisek; a 3 dalších.) [odaiin](Popisek f68r2.9, u hvězdy.) okaiikhal [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
+f24r.3: ycthar cthal [okol](Popisek f67v1.5, popisek; a 6 dalších.) qotar ckhy
+f24r.4: or chckhaly cthar eeor chees da
+f24r.5: qodar cho r [chey](Popisek f69r.8, popisek.) cthy cthe keom
+f24r.6: [oeeeos](Popisek f72v1.18, u postavy v zodiaku.) cthor [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) qocthol qoky
+f24r.7: chtar s [cheor](Popisek f102v2.11, u kusu rostliny.) cthol qodol
+f24r.8: ychor s om qoear [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokeol
+f24r.9: [odaiin](Popisek f68r2.9, u hvězdy.) ckham qodaiikhy dol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f24r.10: cfhar [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) s am chotaiin dy
+f24r.11: [sar](Popisek f100r.5, u kusu rostliny.) cheoiees okeem [cheor](Popisek f102v2.11, u kusu rostliny.) qokain
+f24r.12: qokchy qotchy [tol](Popisek f67r2.56, u hvězdy.) tod ckhy
+f24r.13: [oees](Popisek f72v1.8, u postavy v zodiaku.) ol s [chey](Popisek f69r.8, popisek.) chcth s ar
+f24r.14: [qor](Popisek f66r.3, popisek.) cheey qod [char](Popisek f69r.9, popisek; a 3 dalších.) cthal
+f24r.15: ockhoees [oeees](Popisek f72v1.6, u postavy v zodiaku.) ol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) s
+f24r.16: sham [okeal](Popisek f72r2.16, u postavy v zodiaku.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f24r.17: sshey [otam](Popisek f72r2.29, u postavy v zodiaku.) sham cthoj [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
+f24r.18: ycheol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) s
+f24r.19: yol kol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shom otacphy
+f24r.20: sam chorly

@@ -1,0 +1,16 @@
+# f19v: herbář, ruka 1, arch C3
+
+f19v.1: pochaiin cthor chpcheos [opchey](Popisek f70v1.3, u postavy v zodiaku.) py [kchy](Popisek f67r2.10, popisek.)
+f19v.2: qokchy kchol sor qokchos [ykchy](Popisek f67r2.7, popisek.) darom
+f19v.3: otchy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotol ytol daiiin
+f19v.4: ytch chcthy qotol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f19v.5: qotchy qoteey [daiin](Popisek f66r.82, popisek; a 4 dalších.) doty qot
+f19v.6: ychoy kchor cthol chocthy s
+f19v.7: ycho r chaiin cthor
+f19v.8: toy tchey qo [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) qokchs dom
+f19v.9: ychor [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ytol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) ddor
+f19v.10: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokor y okchan
+f19v.11: qotol [dor](Popisek fRos.146, popisek.) [okchor](Popisek f68r2.15, u hvězdy.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthor [otam](Popisek f72r2.29, u postavy v zodiaku.)
+f19v.12: [otch](Popisek fRos.57, popisek.) okchodshy [daiin](Popisek f66r.82, popisek; a 4 dalších.) or [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) dais
+f19v.13: yees ykchol [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) ytor ytar ytchor ytaiin
+f19v.14: otchol cheaiin cthol

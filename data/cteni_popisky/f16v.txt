@@ -1,0 +1,15 @@
+# f16v: herbář, ruka 1, arch B1
+
+f16v.1: pchroiin otchor chpchol chpchey s pchocty
+f16v.2: ytchor y ky chokchy qokchocthor shory
+f16v.3: [ykchy](Popisek f67r2.7, popisek.) dy choy qoty chy [kchy](Popisek f67r2.10, popisek.) koshet
+f16v.4: [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) chcthody cphod chotol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f16v.5: ytchy chyty [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ytchy [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f16v.6: sor ch [kar](Popisek f73r.31, u postavy v zodiaku.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) chkar [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dairin
+f16v.7: pchocthy chypchy qotchy chcfhhy sy
+f16v.8: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) y [daiin](Popisek f66r.82, popisek; a 4 dalších.) chcthy qot [char](Popisek f69r.9, popisek; a 3 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sholo
+f16v.9: dshy [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthor ty [chody](Popisek f89v2.12, u kusu rostliny.)
+f16v.10: qokchy chy dy [ykchy](Popisek f67r2.7, popisek.) chckhy [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) cthor cthy
+f16v.11: okytaiin chkchy [saiin](Popisek f66r.12, popisek.)
+f16v.12: [daiin](Popisek f66r.82, popisek; a 4 dalších.) yky [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.)
+f16v.13: sokar oaorar

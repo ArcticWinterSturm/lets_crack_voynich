@@ -1,0 +1,4 @@
+sample_a: latin herbal; 23084 words, 25 symbols
+sample_b: voynich B shuffled inside lines; 23084 words, 25 symbols
+sample_c: gen_d; 23084 words, 23 symbols
+sample_d: voynich B; 23084 words, 25 symbols

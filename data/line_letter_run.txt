@@ -1,0 +1,303 @@
+
+================ hand 1 ================
+
+  1. base of the first word against words inside the line with the same beginning
+     lines of 3+ words: 1435; first word read as letter + base: 426 (Counter({'y': 161, 'd': 120, 'o': 75, 's': 70})); control first words (q, ch, sh, attested inside): 275; inside words attested: 6167
+     inside words read by the same criterion as letter + base: 843 (Counter({'d': 341, 'y': 213, 'o': 191, 's': 98}))
+     (i) base vs inside words beginning with its first glyph: 426 first words, 6093 inside
+        shares first / inside (reweighted): -y 10%/16%; -dy 3%/5%; -edy/-eedy 0%/0%; -aiin/-ain 12%/14%; -ol/-or 27%/28%; -al/-ar 8%/8%; bez koncovky 12%/11%; aspoň jedno e 24%/25%; délka 3.25/3.45
+        endings, distance first vs inside: 0.194; dealt 0.079; above chance +0.114
+        ending      spread 84.19, dealt inside page and first glyph 28.69, as much or more in 0 of 1000; above per first word 0.130
+        count of e  spread 15.51, dealt inside page and first glyph 8.68, as much or more in 9 of 1000; above per first word 0.016
+        length      spread 60.38, dealt inside page and first glyph 24.12, as much or more in 0 of 1000; above per first word 0.085
+     (ii) base vs inside qo-/o- + rest beginning with its first glyph: 381 first words, 1421 inside
+        shares first / inside (reweighted): -y 10%/46%; -dy 3%/1%; -edy/-eedy 0%/0%; -aiin/-ain 13%/13%; -ol/-or 26%/6%; -al/-ar 9%/5%; bez koncovky 10%/3%; aspoň jedno e 23%/7%; délka 3.27/2.40
+        endings, distance first vs inside: 0.442; dealt 0.331; above chance +0.111
+        ending      spread 48.00, dealt inside page and first glyph 35.37, as much or more in 2 of 1000; above per first word 0.033
+        count of e  spread 9.04, dealt inside page and first glyph 10.34, as much or more in 696 of 1000; above per first word -0.003
+        length      spread 48.24, dealt inside page and first glyph 33.09, as much or more in 0 of 1000; above per first word 0.040
+     CHECK: first words q/ch/sh vs inside words with the same first glyph: 275 first words, 2719 inside
+        shares first / inside (reweighted): -y 21%/20%; -dy 1%/6%; -edy/-eedy 0%/0%; -aiin/-ain 7%/7%; -ol/-or 35%/32%; -al/-ar 2%/4%; bez koncovky 23%/15%; aspoň jedno e 14%/34%; délka 4.17/4.36
+        endings, distance first vs inside: 0.180; dealt 0.119; above chance +0.062
+        ending      spread 15.58, dealt inside page and first glyph 9.03, as much or more in 18 of 1000; above per first word 0.024
+        count of e  spread 35.00, dealt inside page and first glyph 13.24, as much or more in 0 of 1000; above per first word 0.079
+        length      spread 16.82, dealt inside page and first glyph 9.37, as much or more in 34 of 1000; above per first word 0.027
+     CHECK: bases of inside words read as letter + base, vs inside words as (i): 843 first words, 6116 inside
+        shares first / inside (reweighted): -y 14%/14%; -dy 6%/4%; -edy/-eedy 0%/0%; -aiin/-ain 10%/19%; -ol/-or 19%/22%; -al/-ar 17%/10%; bez koncovky 7%/9%; aspoň jedno e 17%/21%; délka 3.07/3.34
+        endings, distance first vs inside: 0.170; dealt 0.090; above chance +0.081
+        ending      spread 185.12, dealt inside page and first glyph 57.09, as much or more in 0 of 1000; above per first word 0.152
+        count of e  spread 28.98, dealt inside page and first glyph 20.59, as much or more in 23 of 1000; above per first word 0.010
+        length      spread 210.79, dealt inside page and first glyph 55.18, as much or more in 0 of 1000; above per first word 0.185
+     PLANTED: (i) with endings of all bases turned by the letter: 426 first words, 6093 inside
+        shares first / inside (reweighted): -y 12%/16%; -dy 7%/5%; -edy/-eedy 14%/0%; -aiin/-ain 12%/14%; -ol/-or 13%/28%; -al/-ar 14%/8%; bez koncovky 3%/11%; aspoň jedno e 34%/25%; délka 3.67/3.45
+        endings, distance first vs inside: 0.361; dealt 0.109; above chance +0.253
+        ending      spread 155.99, dealt inside page and first glyph 40.73, as much or more in 0 of 1000; above per first word 0.271
+        count of e  spread 73.83, dealt inside page and first glyph 20.16, as much or more in 0 of 1000; above per first word 0.126
+        length      spread 87.12, dealt inside page and first glyph 28.03, as much or more in 0 of 1000; above per first word 0.139
+     PLANTED: (i) with endings of a quarter of the bases turned: 426 first words, 6093 inside
+        shares first / inside (reweighted): -y 12%/16%; -dy 4%/5%; -edy/-eedy 4%/0%; -aiin/-ain 11%/14%; -ol/-or 22%/28%; -al/-ar 9%/8%; bez koncovky 10%/11%; aspoň jedno e 27%/25%; délka 3.33/3.45
+        endings, distance first vs inside: 0.210; dealt 0.084; above chance +0.126
+        ending      spread 85.17, dealt inside page and first glyph 29.32, as much or more in 0 of 1000; above per first word 0.131
+        count of e  spread 20.48, dealt inside page and first glyph 11.13, as much or more in 2 of 1000; above per first word 0.022
+        length      spread 53.35, dealt inside page and first glyph 23.50, as much or more in 0 of 1000; above per first word 0.070
+     (iii) base at the line start vs base of inside readings, same letter and first glyph: 420 first words, 812 inside
+        shares first / inside (reweighted): -y 10%/16%; -dy 3%/5%; -edy/-eedy 0%/0%; -aiin/-ain 12%/10%; -ol/-or 27%/23%; -al/-ar 8%/10%; bez koncovky 12%/9%; aspoň jedno e 24%/29%; délka 3.25/3.09
+        endings, distance first vs inside: 0.189; dealt 0.159; above chance +0.030
+        ending      spread 55.97, dealt inside page and first glyph 52.92, as much or more in 187 of 1000; above per first word 0.007
+        count of e  spread 17.00, dealt inside page and first glyph 17.26, as much or more in 522 of 1000; above per first word -0.001
+        length      spread 38.70, dealt inside page and first glyph 36.34, as much or more in 195 of 1000; above per first word 0.006
+     PLANTED: (iii) with endings of all line-start bases turned: 420 first words, 812 inside
+        shares first / inside (reweighted): -y 12%/16%; -dy 7%/5%; -edy/-eedy 14%/0%; -aiin/-ain 11%/10%; -ol/-or 13%/23%; -al/-ar 14%/10%; bez koncovky 3%/9%; aspoň jedno e 34%/29%; délka 3.67/3.09
+        endings, distance first vs inside: 0.328; dealt 0.266; above chance +0.062
+        ending      spread 135.58, dealt inside page and first glyph 95.08, as much or more in 0 of 1000; above per first word 0.096
+        count of e  spread 104.85, dealt inside page and first glyph 65.03, as much or more in 0 of 1000; above per first word 0.095
+        length      spread 103.20, dealt inside page and first glyph 65.99, as much or more in 0 of 1000; above per first word 0.089
+     PLANTED: (iii) with endings of a quarter of the line-start bases turned: 420 first words, 812 inside
+        shares first / inside (reweighted): -y 13%/16%; -dy 4%/5%; -edy/-eedy 4%/0%; -aiin/-ain 11%/10%; -ol/-or 21%/23%; -al/-ar 9%/10%; bez koncovky 10%/9%; aspoň jedno e 28%/29%; délka 3.34/3.09
+        endings, distance first vs inside: 0.205; dealt 0.172; above chance +0.033
+        ending      spread 61.30, dealt inside page and first glyph 57.48, as much or more in 127 of 1000; above per first word 0.009
+        count of e  spread 26.55, dealt inside page and first glyph 20.96, as much or more in 45 of 1000; above per first word 0.013
+        length      spread 40.20, dealt inside page and first glyph 37.60, as much or more in 171 of 1000; above per first word 0.006
+     after y: first glyphs of the base ch 70 k 34 t 15 sh 14 d 11 o 11
+     after d: first glyphs of the base ch 51 o 27 sh 25 a 14 l 1 y 1
+     after s: first glyphs of the base o 40 a 16 ch 13 sh 1
+     after o: first glyphs of the base ch 20 k 13 a 11 d 10 l 5 y 4
+
+  2. same first glyph of the base: do the bases after y, d, s, o differ?
+     435 bases in strata where more than one letter occurs: ch 158, o 84, a 48, k 47, sh 44, d 23, t 16, l 6, y 6, cth 3
+     base on ch: after y (71): -or 28% -- 17% -ol 15%, e 39%, length 3.4; after d (53): -or 26% -- 17% -y 13%, e 34%, length 3.3; after s (14): -ey 29% -or 21% -ol 14%, e 50%, length 3.6; after o (20): -- 20% -or 15% -y 15%, e 25%, length 3.5
+     base on o: after y (11): -aiin 18% -or 18% -l 9%, e 36%, length 4.2; after d (28): -r 39% -l 29% -n 21%, e 4%, length 2.5; after s (44): -l 20% -r 20% -n 18%, e 0%, length 3.1
+     base on a: after d (14): -ar 93% -r 7%, e 0%, length 2.1; after s (19): -aiin 37% -ar 21% -al 16%, e 0%, length 2.5; after o (12): -aiin 50% -ain 25% -r 17%, e 0%, length 2.9
+     base on k: after y (34): -or 24% -eey 21% -y 15%, e 47%, length 3.7; after o (13): -- 31% -or 23% -ol 23%, e 15%, length 3.5
+     CHECK, inside readings, base on a: after d (128): -ar 42% -al 37% -aiiin 5%; after s (44): -aiin 52% -ar 18% -al 9%; after o (7): -aiin 86% -ar 14%
+     CHECK, inside readings, base on o: after d (109): -l 45% -r 33% -n 6%; after s (35): -r 26% -l 23% -n 17%
+     CHECK, inside readings, base on ch: after y (8): -ey 38% -ol 25% -ar 12%; after d (65): -y 32% -or 18% -ol 17%; after s (13): -- 23% -y 15% -ey 15%; after o (5): -y 40% -dy 20% -or 20%
+     CHECK, inside readings, base on sh: after d (19): -or 32% -y 21% -- 21%
+     manuscript (435 bases)
+        ending      spread 35.02; letters dealt inside page 30.64, as much or more in 81 of 1000; dealt inside the hand 23.09, 0 of 1000; above the hand deal per base 0.0274
+        count of e  spread 11.62; letters dealt inside page 12.16, as much or more in 597 of 1000; dealt inside the hand 9.52, 235 of 1000; above the hand deal per base 0.0048
+        length      spread 29.18; letters dealt inside page 23.23, as much or more in 63 of 1000; dealt inside the hand 18.83, 11 of 1000; above the hand deal per base 0.0238
+     CHECK: inside words read as letter + base by the same criterion (829 bases)
+        ending      spread 73.24; letters dealt inside page 43.60, as much or more in 0 of 1000; dealt inside the hand 29.18, 0 of 1000; above the hand deal per base 0.0531
+        count of e  spread 20.49; letters dealt inside page 13.12, as much or more in 1 of 1000; dealt inside the hand 11.40, 4 of 1000; above the hand deal per base 0.0110
+        length      spread 78.02; letters dealt inside page 39.41, as much or more in 0 of 1000; dealt inside the hand 23.26, 0 of 1000; above the hand deal per base 0.0661
+     PLANTED: endings turned by the letter, all (435 bases)
+        ending      spread 60.79; letters dealt inside page 44.68, as much or more in 0 of 1000; dealt inside the hand 24.58, 0 of 1000; above the hand deal per base 0.0832
+        count of e  spread 35.62; letters dealt inside page 28.85, as much or more in 23 of 1000; dealt inside the hand 14.54, 0 of 1000; above the hand deal per base 0.0485
+        length      spread 56.04; letters dealt inside page 39.32, as much or more in 0 of 1000; dealt inside the hand 21.95, 0 of 1000; above the hand deal per base 0.0784
+     PLANTED: endings turned by the letter, a quarter (435 bases)
+        ending      spread 34.86; letters dealt inside page 31.72, as much or more in 164 of 1000; dealt inside the hand 23.37, 0 of 1000; above the hand deal per base 0.0264
+        count of e  spread 12.92; letters dealt inside page 14.02, as much or more in 844 of 1000; dealt inside the hand 10.65, 230 of 1000; above the hand deal per base 0.0052
+        length      spread 29.91; letters dealt inside page 24.49, as much or more in 72 of 1000; dealt inside the hand 18.75, 0 of 1000; above the hand deal per base 0.0257
+
+  3. direction: what else the letter goes with, beyond the first glyph of the base
+     439 lines with a letter and a line above on the page; 152 different bases
+     letter given the first glyph of the base: 1.437 bits left of 1.922
+     manuscript: same base, same letter 38% of 1768 pairs (dealt 36%, as high 8/200)
+        bits beyond the first glyph of the base: base 0.531 (dealt 0.484, above +0.047, as high 6/200); two 0.212 (dealt 0.147, above +0.065, as high 0/200); above 0.362 (dealt 0.293, above +0.069, as high 0/200); end above 0.181 (dealt 0.224, above -0.043, as high 199/200); page 1.014 (dealt 0.988, above +0.026, as high 33/200)
+     PLANTED: a fixed letter per base: same base, same letter 100% of 1768 pairs (dealt 46%, as high 0/200)
+        bits beyond the first glyph of the base: base 1.173 (dealt 0.400, above +0.773, as high 0/200); two 0.319 (dealt 0.113, above +0.206, as high 0/200); above 0.213 (dealt 0.233, above -0.020, as high 165/200); end above 0.188 (dealt 0.183, above +0.005, as high 77/200); page 0.758 (dealt 0.785, above -0.027, as high 176/200)
+     PLANTED: a fixed letter per page and first glyph: same base, same letter 36% of 1768 pairs (dealt 34%, as high 43/200)
+        bits beyond the first glyph of the base: base 0.474 (dealt 0.480, above -0.007, as high 120/200); two 0.145 (dealt 0.140, above +0.005, as high 70/200); above 0.284 (dealt 0.282, above +0.002, as high 101/200); end above 0.214 (dealt 0.207, above +0.006, as high 76/200); page 1.469 (dealt 0.998, above +0.470, as high 0/200)
+
+================ hand 2 ================
+
+  1. base of the first word against words inside the line with the same beginning
+     lines of 3+ words: 1204; first word read as letter + base: 367 (Counter({'s': 143, 'd': 96, 'y': 92, 'o': 36})); control first words (q, ch, sh, attested inside): 268; inside words attested: 7408
+     inside words read by the same criterion as letter + base: 921 (Counter({'o': 322, 'd': 294, 'y': 185, 's': 120}))
+     (i) base vs inside words beginning with its first glyph: 367 first words, 7363 inside
+        shares first / inside (reweighted): -y 2%/10%; -dy 4%/5%; -edy/-eedy 24%/21%; -aiin/-ain 16%/17%; -ol/-or 7%/6%; -al/-ar 14%/17%; bez koncovky 3%/4%; aspoň jedno e 46%/40%; délka 3.53/3.61
+        endings, distance first vs inside: 0.155; dealt 0.084; above chance +0.072
+        ending      spread 66.37, dealt inside page and first glyph 26.20, as much or more in 0 of 1000; above per first word 0.109
+        count of e  spread 24.70, dealt inside page and first glyph 14.05, as much or more in 2 of 1000; above per first word 0.029
+        length      spread 53.22, dealt inside page and first glyph 20.11, as much or more in 0 of 1000; above per first word 0.090
+     (ii) base vs inside qo-/o- + rest beginning with its first glyph: 366 first words, 3160 inside
+        shares first / inside (reweighted): -y 2%/3%; -dy 4%/1%; -edy/-eedy 24%/13%; -aiin/-ain 15%/18%; -ol/-or 7%/1%; -al/-ar 14%/13%; bez koncovky 3%/1%; aspoň jedno e 46%/40%; délka 3.52/2.84
+        endings, distance first vs inside: 0.359; dealt 0.271; above chance +0.088
+        ending      spread 38.45, dealt inside page and first glyph 20.55, as much or more in 0 of 1000; above per first word 0.049
+        count of e  spread 30.39, dealt inside page and first glyph 10.39, as much or more in 0 of 1000; above per first word 0.055
+        length      spread 35.07, dealt inside page and first glyph 16.14, as much or more in 0 of 1000; above per first word 0.052
+     CHECK: first words q/ch/sh vs inside words with the same first glyph: 268 first words, 3577 inside
+        shares first / inside (reweighted): -y 4%/10%; -dy 3%/5%; -edy/-eedy 29%/30%; -aiin/-ain 20%/15%; -ol/-or 9%/5%; -al/-ar 9%/14%; bez koncovky 3%/3%; aspoň jedno e 53%/50%; délka 5.34/5.21
+        endings, distance first vs inside: 0.165; dealt 0.092; above chance +0.073
+        ending      spread 10.42, dealt inside page and first glyph 6.04, as much or more in 26 of 1000; above per first word 0.016
+        count of e  spread 11.94, dealt inside page and first glyph 4.19, as much or more in 6 of 1000; above per first word 0.029
+        length      spread 7.42, dealt inside page and first glyph 3.97, as much or more in 68 of 1000; above per first word 0.013
+     CHECK: bases of inside words read as letter + base, vs inside words as (i): 921 first words, 7407 inside
+        shares first / inside (reweighted): -y 6%/5%; -dy 6%/6%; -edy/-eedy 17%/20%; -aiin/-ain 15%/22%; -ol/-or 6%/6%; -al/-ar 28%/20%; bez koncovky 3%/4%; aspoň jedno e 31%/33%; délka 3.45/3.55
+        endings, distance first vs inside: 0.133; dealt 0.067; above chance +0.066
+        ending      spread 130.74, dealt inside page and first glyph 34.56, as much or more in 0 of 1000; above per first word 0.104
+        count of e  spread 20.83, dealt inside page and first glyph 17.41, as much or more in 214 of 1000; above per first word 0.004
+        length      spread 159.85, dealt inside page and first glyph 27.06, as much or more in 0 of 1000; above per first word 0.144
+     PLANTED: (i) with endings of all bases turned by the letter: 367 first words, 7363 inside
+        shares first / inside (reweighted): -y 15%/10%; -dy 3%/5%; -edy/-eedy 15%/21%; -aiin/-ain 16%/17%; -ol/-or 9%/6%; -al/-ar 5%/17%; bez koncovky 7%/4%; aspoň jedno e 34%/40%; délka 3.45/3.61
+        endings, distance first vs inside: 0.296; dealt 0.091; above chance +0.205
+        ending      spread 172.03, dealt inside page and first glyph 28.93, as much or more in 0 of 1000; above per first word 0.390
+        count of e  spread 166.40, dealt inside page and first glyph 17.99, as much or more in 0 of 1000; above per first word 0.404
+        length      spread 123.73, dealt inside page and first glyph 23.99, as much or more in 0 of 1000; above per first word 0.272
+     PLANTED: (i) with endings of a quarter of the bases turned: 367 first words, 7363 inside
+        shares first / inside (reweighted): -y 6%/10%; -dy 3%/5%; -edy/-eedy 24%/21%; -aiin/-ain 15%/17%; -ol/-or 6%/6%; -al/-ar 11%/17%; bez koncovky 5%/4%; aspoň jedno e 45%/40%; délka 3.50/3.61
+        endings, distance first vs inside: 0.176; dealt 0.086; above chance +0.090
+        ending      spread 61.38, dealt inside page and first glyph 26.11, as much or more in 0 of 1000; above per first word 0.096
+        count of e  spread 23.58, dealt inside page and first glyph 12.21, as much or more in 3 of 1000; above per first word 0.031
+        length      spread 50.16, dealt inside page and first glyph 20.34, as much or more in 0 of 1000; above per first word 0.081
+     (iii) base at the line start vs base of inside readings, same letter and first glyph: 358 first words, 849 inside
+        shares first / inside (reweighted): -y 2%/6%; -dy 4%/7%; -edy/-eedy 25%/21%; -aiin/-ain 15%/14%; -ol/-or 7%/6%; -al/-ar 13%/14%; bez koncovky 3%/2%; aspoň jedno e 47%/36%; délka 3.54/3.32
+        endings, distance first vs inside: 0.145; dealt 0.124; above chance +0.021
+        ending      spread 48.26, dealt inside page and first glyph 43.28, as much or more in 56 of 1000; above per first word 0.014
+        count of e  spread 31.04, dealt inside page and first glyph 26.17, as much or more in 76 of 1000; above per first word 0.014
+        length      spread 35.53, dealt inside page and first glyph 35.57, as much or more in 474 of 1000; above per first word -0.000
+     PLANTED: (iii) with endings of all line-start bases turned: 358 first words, 849 inside
+        shares first / inside (reweighted): -y 15%/6%; -dy 3%/7%; -edy/-eedy 15%/21%; -aiin/-ain 16%/14%; -ol/-or 9%/6%; -al/-ar 5%/14%; bez koncovky 7%/2%; aspoň jedno e 33%/36%; délka 3.46/3.32
+        endings, distance first vs inside: 0.285; dealt 0.186; above chance +0.099
+        ending      spread 136.69, dealt inside page and first glyph 60.81, as much or more in 0 of 1000; above per first word 0.212
+        count of e  spread 84.76, dealt inside page and first glyph 31.23, as much or more in 0 of 1000; above per first word 0.150
+        length      spread 107.30, dealt inside page and first glyph 42.15, as much or more in 0 of 1000; above per first word 0.182
+     PLANTED: (iii) with endings of a quarter of the line-start bases turned: 358 first words, 849 inside
+        shares first / inside (reweighted): -y 6%/6%; -dy 3%/7%; -edy/-eedy 24%/21%; -aiin/-ain 14%/14%; -ol/-or 6%/6%; -al/-ar 10%/14%; bez koncovky 5%/2%; aspoň jedno e 46%/36%; délka 3.51/3.32
+        endings, distance first vs inside: 0.140; dealt 0.123; above chance +0.017
+        ending      spread 50.68, dealt inside page and first glyph 42.84, as much or more in 6 of 1000; above per first word 0.022
+        count of e  spread 35.91, dealt inside page and first glyph 25.06, as much or more in 0 of 1000; above per first word 0.030
+        length      spread 41.61, dealt inside page and first glyph 31.70, as much or more in 2 of 1000; above per first word 0.028
+     after y: first glyphs of the base k 27 t 23 sh 18 ch 17 ckh 2 a 2
+     after d: first glyphs of the base sh 36 ch 29 a 22 o 8 l 1
+     after s: first glyphs of the base o 72 a 59 sh 7 ch 5
+     after o: first glyphs of the base l 14 d 6 a 5 sh 4 q 1 s 1
+
+  2. same first glyph of the base: do the bases after y, d, s, o differ?
+     351 bases in strata where more than one letter occurs: a 90, o 84, sh 66, ch 55, k 31, l 15, d 8, cth 2
+     base on a: after d (22): -ar 50% -al 18% -r 9%, e 5%, length 2.4; after s (61): -aiin 34% -ar 21% -ain 21%, e 2%, length 2.8; after o (5): -aiin 40% -ar 40% -ain 20%, e 0%, length 2.6
+     base on o: after d (8): -l 62% -r 25% -eey 12%, e 12%, length 2.4; after s (75): -l 32% -r 20% -edy 9%, e 28%, length 3.5
+     base on sh: after y (18): -edy 28% -eey 22% -- 22%, e 94%, length 3.7; after d (37): -edy 59% -ol 11% -or 8%, e 86%, length 3.8; after s (7): -edy 43% -y 29% -ey 29%, e 100%, length 3.7
+     base on ch: after y (19): -edy 26% -ey 21% -- 16%, e 84%, length 3.7; after d (29): -edy 41% -ol 21% -ey 10%, e 79%, length 3.9; after s (5): -edy 100%, e 100%, length 4.0
+     CHECK, inside readings, base on a: after d (200): -ar 54% -al 38% -aiiin 2%; after s (74): -aiin 31% -ain 20% -ar 14%
+     CHECK, inside readings, base on o: after d (49): -l 51% -r 14% -edy 12%; after s (30): -l 47% -r 20% -ey 7%
+     CHECK, inside readings, base on ch: after y (7): -edy 43% -eedy 29% -- 14%; after d (12): -edy 33% -dy 25% -or 8%; after s (8): -- 25% -y 25% -dy 25%; after o (6): -edy 67% -ey 17% -eey 17%
+     CHECK, inside readings, base on sh: after d (6): -dy 33% -edy 33% -y 17%
+     manuscript (351 bases)
+        ending      spread 28.51; letters dealt inside page 19.22, as much or more in 0 of 1000; dealt inside the hand 19.30, 0 of 1000; above the hand deal per base 0.0262
+        count of e  spread 10.30; letters dealt inside page 8.30, as much or more in 144 of 1000; dealt inside the hand 9.22, 307 of 1000; above the hand deal per base 0.0031
+        length      spread 24.94; letters dealt inside page 14.98, as much or more in 0 of 1000; dealt inside the hand 14.66, 1 of 1000; above the hand deal per base 0.0293
+     CHECK: inside words read as letter + base by the same criterion (890 bases)
+        ending      spread 87.94; letters dealt inside page 39.96, as much or more in 0 of 1000; dealt inside the hand 28.82, 0 of 1000; above the hand deal per base 0.0664
+        count of e  spread 30.72; letters dealt inside page 25.88, as much or more in 46 of 1000; dealt inside the hand 17.39, 3 of 1000; above the hand deal per base 0.0150
+        length      spread 114.52; letters dealt inside page 29.56, as much or more in 0 of 1000; dealt inside the hand 21.47, 0 of 1000; above the hand deal per base 0.1045
+     PLANTED: endings turned by the letter, all (351 bases)
+        ending      spread 52.55; letters dealt inside page 26.69, as much or more in 0 of 1000; dealt inside the hand 19.87, 0 of 1000; above the hand deal per base 0.0931
+        count of e  spread 33.31; letters dealt inside page 11.37, as much or more in 0 of 1000; dealt inside the hand 10.64, 0 of 1000; above the hand deal per base 0.0646
+        length      spread 45.36; letters dealt inside page 25.68, as much or more in 0 of 1000; dealt inside the hand 18.22, 0 of 1000; above the hand deal per base 0.0773
+     PLANTED: endings turned by the letter, a quarter (351 bases)
+        ending      spread 25.22; letters dealt inside page 19.74, as much or more in 5 of 1000; dealt inside the hand 20.17, 19 of 1000; above the hand deal per base 0.0144
+        count of e  spread 13.44; letters dealt inside page 10.08, as much or more in 58 of 1000; dealt inside the hand 10.65, 171 of 1000; above the hand deal per base 0.0079
+        length      spread 18.50; letters dealt inside page 15.56, as much or more in 83 of 1000; dealt inside the hand 15.70, 162 of 1000; above the hand deal per base 0.0080
+
+  3. direction: what else the letter goes with, beyond the first glyph of the base
+     379 lines with a letter and a line above on the page; 125 different bases
+     letter given the first glyph of the base: 0.984 bits left of 1.867
+     manuscript: same base, same letter 58% of 2175 pairs (dealt 56%, as high 21/200)
+        bits beyond the first glyph of the base: base 0.358 (dealt 0.310, above +0.047, as high 3/200); two 0.148 (dealt 0.102, above +0.046, as high 1/200); above 0.265 (dealt 0.241, above +0.024, as high 29/200); end above 0.147 (dealt 0.151, above -0.005, as high 113/200); page 0.565 (dealt 0.515, above +0.051, as high 2/200)
+     PLANTED: a fixed letter per base: same base, same letter 100% of 2175 pairs (dealt 72%, as high 0/200)
+        bits beyond the first glyph of the base: base 0.660 (dealt 0.223, above +0.437, as high 0/200); two 0.096 (dealt 0.060, above +0.036, as high 0/200); above 0.168 (dealt 0.163, above +0.005, as high 81/200); end above 0.098 (dealt 0.108, above -0.010, as high 149/200); page 0.363 (dealt 0.350, above +0.013, as high 51/200)
+     PLANTED: a fixed letter per page and first glyph: same base, same letter 60% of 2175 pairs (dealt 61%, as high 147/200)
+        bits beyond the first glyph of the base: base 0.252 (dealt 0.245, above +0.008, as high 72/200); two 0.079 (dealt 0.071, above +0.009, as high 51/200); above 0.182 (dealt 0.193, above -0.011, as high 135/200); end above 0.102 (dealt 0.121, above -0.018, as high 167/200); page 0.840 (dealt 0.432, above +0.408, as high 0/200)
+
+================ hand 3 ================
+
+  1. base of the first word against words inside the line with the same beginning
+     lines of 3+ words: 1182; first word read as letter + base: 353 (Counter({'y': 121, 's': 112, 'd': 76, 'o': 44})); control first words (q, ch, sh, attested inside): 118; inside words attested: 7792
+     inside words read by the same criterion as letter + base: 520 (Counter({'o': 264, 'd': 105, 'y': 103, 's': 48}))
+     (i) base vs inside words beginning with its first glyph: 353 first words, 7741 inside
+        shares first / inside (reweighted): -y 3%/7%; -dy 3%/5%; -edy/-eedy 10%/13%; -aiin/-ain 25%/21%; -ol/-or 10%/7%; -al/-ar 16%/21%; bez koncovky 8%/7%; aspoň jedno e 48%/40%; délka 3.67/3.64
+        endings, distance first vs inside: 0.163; dealt 0.084; above chance +0.079
+        ending      spread 56.18, dealt inside page and first glyph 25.37, as much or more in 0 of 1000; above per first word 0.087
+        count of e  spread 46.79, dealt inside page and first glyph 11.98, as much or more in 0 of 1000; above per first word 0.099
+        length      spread 48.47, dealt inside page and first glyph 20.60, as much or more in 0 of 1000; above per first word 0.079
+     (ii) base vs inside qo-/o- + rest beginning with its first glyph: 351 first words, 3304 inside
+        shares first / inside (reweighted): -y 2%/2%; -dy 3%/1%; -edy/-eedy 10%/9%; -aiin/-ain 25%/22%; -ol/-or 10%/1%; -al/-ar 16%/11%; bez koncovky 9%/1%; aspoň jedno e 48%/48%; délka 3.66/2.94
+        endings, distance first vs inside: 0.378; dealt 0.243; above chance +0.135
+        ending      spread 51.83, dealt inside page and first glyph 22.49, as much or more in 0 of 1000; above per first word 0.084
+        count of e  spread 27.58, dealt inside page and first glyph 8.75, as much or more in 0 of 1000; above per first word 0.054
+        length      spread 54.87, dealt inside page and first glyph 19.41, as much or more in 0 of 1000; above per first word 0.101
+     CHECK: first words q/ch/sh vs inside words with the same first glyph: 118 first words, 3596 inside
+        shares first / inside (reweighted): -y 3%/10%; -dy 3%/6%; -edy/-eedy 18%/19%; -aiin/-ain 21%/15%; -ol/-or 16%/8%; -al/-ar 4%/12%; bez koncovky 15%/8%; aspoň jedno e 57%/58%; délka 4.91/4.85
+        endings, distance first vs inside: 0.283; dealt 0.140; above chance +0.142
+        ending      spread 11.75, dealt inside page and first glyph 5.72, as much or more in 0 of 1000; above per first word 0.051
+        count of e  spread 20.60, dealt inside page and first glyph 3.90, as much or more in 0 of 1000; above per first word 0.142
+        length      spread 4.29, dealt inside page and first glyph 4.13, as much or more in 382 of 1000; above per first word 0.001
+     CHECK: bases of inside words read as letter + base, vs inside words as (i): 520 first words, 7791 inside
+        shares first / inside (reweighted): -y 6%/5%; -dy 6%/5%; -edy/-eedy 17%/14%; -aiin/-ain 19%/25%; -ol/-or 6%/6%; -al/-ar 26%/21%; bez koncovky 3%/4%; aspoň jedno e 34%/32%; délka 3.72/3.67
+        endings, distance first vs inside: 0.144; dealt 0.069; above chance +0.075
+        ending      spread 68.86, dealt inside page and first glyph 32.78, as much or more in 0 of 1000; above per first word 0.069
+        count of e  spread 21.97, dealt inside page and first glyph 16.88, as much or more in 101 of 1000; above per first word 0.010
+        length      spread 81.05, dealt inside page and first glyph 26.61, as much or more in 0 of 1000; above per first word 0.105
+     PLANTED: (i) with endings of all bases turned by the letter: 353 first words, 7741 inside
+        shares first / inside (reweighted): -y 20%/7%; -dy 4%/5%; -edy/-eedy 16%/13%; -aiin/-ain 14%/21%; -ol/-or 11%/7%; -al/-ar 4%/21%; bez koncovky 6%/7%; aspoň jedno e 48%/40%; délka 3.65/3.64
+        endings, distance first vs inside: 0.288; dealt 0.082; above chance +0.206
+        ending      spread 148.62, dealt inside page and first glyph 28.04, as much or more in 0 of 1000; above per first word 0.342
+        count of e  spread 91.02, dealt inside page and first glyph 17.30, as much or more in 0 of 1000; above per first word 0.209
+        length      spread 100.23, dealt inside page and first glyph 21.35, as much or more in 0 of 1000; above per first word 0.223
+     PLANTED: (i) with endings of a quarter of the bases turned: 353 first words, 7741 inside
+        shares first / inside (reweighted): -y 8%/7%; -dy 3%/5%; -edy/-eedy 13%/13%; -aiin/-ain 23%/21%; -ol/-or 10%/7%; -al/-ar 13%/21%; bez koncovky 8%/7%; aspoň jedno e 48%/40%; délka 3.69/3.64
+        endings, distance first vs inside: 0.150; dealt 0.081; above chance +0.069
+        ending      spread 59.01, dealt inside page and first glyph 26.33, as much or more in 0 of 1000; above per first word 0.093
+        count of e  spread 37.39, dealt inside page and first glyph 13.16, as much or more in 0 of 1000; above per first word 0.069
+        length      spread 51.83, dealt inside page and first glyph 21.86, as much or more in 0 of 1000; above per first word 0.085
+     (iii) base at the line start vs base of inside readings, same letter and first glyph: 341 first words, 487 inside
+        shares first / inside (reweighted): -y 3%/2%; -dy 3%/5%; -edy/-eedy 10%/22%; -aiin/-ain 26%/14%; -ol/-or 10%/8%; -al/-ar 16%/26%; bez koncovky 9%/6%; aspoň jedno e 48%/43%; délka 3.68/3.63
+        endings, distance first vs inside: 0.241; dealt 0.188; above chance +0.053
+        ending      spread 46.77, dealt inside page and first glyph 39.18, as much or more in 9 of 1000; above per first word 0.022
+        count of e  spread 18.14, dealt inside page and first glyph 17.13, as much or more in 307 of 1000; above per first word 0.003
+        length      spread 38.19, dealt inside page and first glyph 37.86, as much or more in 435 of 1000; above per first word 0.001
+     PLANTED: (iii) with endings of all line-start bases turned: 341 first words, 487 inside
+        shares first / inside (reweighted): -y 21%/2%; -dy 4%/5%; -edy/-eedy 16%/22%; -aiin/-ain 14%/14%; -ol/-or 11%/8%; -al/-ar 4%/26%; bez koncovky 5%/6%; aspoň jedno e 49%/43%; délka 3.67/3.63
+        endings, distance first vs inside: 0.337; dealt 0.227; above chance +0.110
+        ending      spread 118.28, dealt inside page and first glyph 63.70, as much or more in 0 of 1000; above per first word 0.160
+        count of e  spread 86.91, dealt inside page and first glyph 50.45, as much or more in 0 of 1000; above per first word 0.107
+        length      spread 97.67, dealt inside page and first glyph 45.89, as much or more in 0 of 1000; above per first word 0.152
+     PLANTED: (iii) with endings of a quarter of the line-start bases turned: 341 first words, 487 inside
+        shares first / inside (reweighted): -y 8%/2%; -dy 3%/5%; -edy/-eedy 13%/22%; -aiin/-ain 23%/14%; -ol/-or 10%/8%; -al/-ar 13%/26%; bez koncovky 8%/6%; aspoň jedno e 48%/43%; délka 3.70/3.63
+        endings, distance first vs inside: 0.241; dealt 0.182; above chance +0.058
+        ending      spread 50.82, dealt inside page and first glyph 44.24, as much or more in 32 of 1000; above per first word 0.019
+        count of e  spread 27.02, dealt inside page and first glyph 24.14, as much or more in 167 of 1000; above per first word 0.008
+        length      spread 42.87, dealt inside page and first glyph 38.18, as much or more in 107 of 1000; above per first word 0.014
+     after y: first glyphs of the base ch 51 sh 27 k 23 t 12 a 4 p 1
+     after d: first glyphs of the base sh 26 ch 26 a 16 o 4 y 2 e 1
+     after s: first glyphs of the base a 75 o 29 sh 5 k 1 ch 1 y 1
+     after o: first glyphs of the base l 14 a 7 r 6 ch 4 d 3 sh 3
+
+  2. same first glyph of the base: do the bases after y, d, s, o differ?
+     333 bases in strata where more than one letter occurs: a 102, ch 84, sh 61, o 35, k 27, l 15, d 4, y 3, s 2
+     base on a: after d (16): -ar 75% -r 12% -al 6%, e 0%, length 2.3; after s (75): -aiin 40% -ain 27% -ar 20%, e 0%, length 2.9; after o (7): -ain 43% -ar 29% -aiin 29%, e 0%, length 2.7
+     base on ch: after y (53): -- 28% -eey 19% -ol 15%, e 92%, length 4.2; after d (26): -- 23% -edy 19% -ol 12%, e 81%, length 4.0
+     base on sh: after y (27): -ey 22% -dy 11% -or 11%, e 89%, length 4.1; after d (26): -edy 19% -eey 19% -- 15%, e 88%, length 3.9; after s (5): -eey 40% -ey 20% -edy 20%, e 100%, length 3.6
+     base on o: after s (29): -n 21% -r 17% -aiin 17%, e 7%, length 3.4
+     CHECK, inside readings, base on a: after d (77): -ar 45% -al 35% -or 3%; after s (33): -ar 24% -aiin 24% -al 15%; after o (17): -aiin 29% -ain 24% -r 24%
+     CHECK, inside readings, base on o: after d (14): -l 43% -dy 14% -n 14%; after s (11): -r 18% -edy 18% -l 18%
+     CHECK, inside readings, base on ch: after y (7): -eedy 29% -or 14% -edy 14%; after d (5): -edy 60% -dy 20% -ar 20%; after o (8): -edy 25% -ey 25% -eedy 12%
+     CHECK, inside readings, base on sh: 
+     manuscript (333 bases)
+        ending      spread 35.99; letters dealt inside page 23.73, as much or more in 0 of 1000; dealt inside the hand 22.31, 0 of 1000; above the hand deal per base 0.0411
+        count of e  spread 10.42; letters dealt inside page 11.22, as much or more in 638 of 1000; dealt inside the hand 10.01, 400 of 1000; above the hand deal per base 0.0012
+        length      spread 28.21; letters dealt inside page 18.51, as much or more in 3 of 1000; dealt inside the hand 16.54, 1 of 1000; above the hand deal per base 0.0351
+     CHECK: inside words read as letter + base by the same criterion (487 bases)
+        ending      spread 47.12; letters dealt inside page 34.79, as much or more in 0 of 1000; dealt inside the hand 28.09, 0 of 1000; above the hand deal per base 0.0391
+        count of e  spread 26.67; letters dealt inside page 21.14, as much or more in 10 of 1000; dealt inside the hand 16.52, 3 of 1000; above the hand deal per base 0.0208
+        length      spread 60.76; letters dealt inside page 28.13, as much or more in 0 of 1000; dealt inside the hand 21.98, 0 of 1000; above the hand deal per base 0.0796
+     PLANTED: endings turned by the letter, all (333 bases)
+        ending      spread 57.32; letters dealt inside page 25.34, as much or more in 0 of 1000; dealt inside the hand 22.24, 0 of 1000; above the hand deal per base 0.1054
+        count of e  spread 50.73; letters dealt inside page 20.92, as much or more in 0 of 1000; dealt inside the hand 16.30, 0 of 1000; above the hand deal per base 0.1034
+        length      spread 44.46; letters dealt inside page 26.15, as much or more in 0 of 1000; dealt inside the hand 20.95, 0 of 1000; above the hand deal per base 0.0706
+     PLANTED: endings turned by the letter, a quarter (333 bases)
+        ending      spread 30.02; letters dealt inside page 22.25, as much or more in 3 of 1000; dealt inside the hand 22.56, 5 of 1000; above the hand deal per base 0.0224
+        count of e  spread 15.48; letters dealt inside page 11.15, as much or more in 39 of 1000; dealt inside the hand 11.66, 83 of 1000; above the hand deal per base 0.0114
+        length      spread 17.11; letters dealt inside page 16.71, as much or more in 404 of 1000; dealt inside the hand 17.24, 495 of 1000; above the hand deal per base -0.0004
+
+  3. direction: what else the letter goes with, beyond the first glyph of the base
+     354 lines with a letter and a line above on the page; 134 different bases
+     letter given the first glyph of the base: 1.075 bits left of 1.903
+     manuscript: same base, same letter 61% of 1537 pairs (dealt 56%, as high 3/200)
+        bits beyond the first glyph of the base: base 0.470 (dealt 0.416, above +0.053, as high 8/200); two 0.150 (dealt 0.094, above +0.055, as high 1/200); above 0.268 (dealt 0.263, above +0.005, as high 81/200); end above 0.163 (dealt 0.176, above -0.013, as high 146/200); page 0.511 (dealt 0.475, above +0.035, as high 21/200)
+     PLANTED: a fixed letter per base: same base, same letter 100% of 1537 pairs (dealt 81%, as high 0/200)
+        bits beyond the first glyph of the base: base 0.735 (dealt 0.316, above +0.419, as high 0/200); two 0.162 (dealt 0.071, above +0.091, as high 0/200); above 0.222 (dealt 0.177, above +0.045, as high 9/200); end above 0.084 (dealt 0.120, above -0.036, as high 198/200); page 0.380 (dealt 0.335, above +0.045, as high 9/200)
+     PLANTED: a fixed letter per page and first glyph: same base, same letter 80% of 1537 pairs (dealt 80%, as high 101/200)
+        bits beyond the first glyph of the base: base 0.312 (dealt 0.285, above +0.028, as high 25/200); two 0.070 (dealt 0.045, above +0.026, as high 4/200); above 0.177 (dealt 0.155, above +0.022, as high 20/200); end above 0.077 (dealt 0.107, above -0.030, as high 198/200); page 0.686 (dealt 0.287, above +0.398, as high 0/200)

@@ -1,0 +1,23 @@
+# f8r: herbář, ruka 1, arch A1
+
+f8r.1: pshol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) otshal chopy cphol [chody](Popisek f89v2.12, u kusu rostliny.) shy cfhodar shor
+f8r.2: tchty sh kcheals sho okche do dchy dain al
+f8r.3: [chodar](Popisek f68r2.28, u hvězdy.) shy sy chodaiin shokchy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) dy
+f8r.4: qotor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) shesed chof chy [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f8r.5: okchey do r cheeey dy ky scho [chky](Popisek f67r2.11, popisek; a 1 dalších.) ckooaiin chy taiin
+f8r.6: tosh ckcheey koltoldy shy choety cheeody sol
+f8r.7: choto kchoan choor dain
+f8r.8: [dcho](Popisek f69r.9, popisek.) dain
+f8r.9: tchoep sho pcheey pchey ofchey dsheey sholdaiin shor
+f8r.10: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheey teeodan dy [cheocthy](Popisek f88v.2, u kusu rostliny.) oksheo dol dairg
+f8r.11: [shol](Popisek f89r2.10, u kusu rostliny.) cheodaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) do y tchody chot choty otariin
+f8r.12: qo chodaiin shotokody chotol
+f8r.13: okokchodg
+f8r.14: [shol](Popisek f89r2.10, u kusu rostliny.) chofydy sho [chey](Popisek f69r.8, popisek.) kshey lody cholal
+f8r.15: dchey ckhol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chey](Popisek f69r.8, popisek.) kccs chy ctodaiin dol daiiirihy ckhy
+f8r.16: ychey kchekchy chsey [kchy](Popisek f67r2.10, popisek.) scheaiin cthaiihar cthy [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f8r.17: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dchy qokar chl aiin chean cky [char](Popisek f69r.9, popisek; a 3 dalších.) chaiin
+f8r.18: [okar](Popisek f67r2.3, popisek; a 4 dalších.) cfhaiin chaiin cl [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cha rchealcham
+f8r.19: sair cheain cphol [dar](Popisek f67v1.4, popisek; a 4 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) kaiin [shol](Popisek f89r2.10, u kusu rostliny.) kaiin dai kam
+f8r.20: or cho kesey shey o [kal](Popisek f77v.1, u trubky, kádě nebo vody.) chal
+f8r.21: schol saim

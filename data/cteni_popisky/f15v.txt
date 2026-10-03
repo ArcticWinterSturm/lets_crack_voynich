@@ -1,0 +1,14 @@
+# f15v: herbář, ruka 1, arch B2
+
+f15v.1: poror orshy choiin dtchan opchordy
+f15v.2: or oro r aiin cthy [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f15v.3: cthor [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokor [okeor](Popisek f73v.10, u postavy v zodiaku.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.)
+f15v.4: doiin [choky](Popisek f99r.23, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) qoky qotchod
+f15v.5: otchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ytchor cthy s
+f15v.6: qotchey choty kaiin otchy r aiin
+f15v.7: coy choiin sho chy s chy tor [ols](Popisek f67r2.2, popisek; a 2 dalších.)
+f15v.8: ytchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ol oiin [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f15v.9: otchol octhol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) kan
+f15v.10: sor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthoiin cthy qokaiin
+f15v.11: sol oiin [cheor](Popisek f102v2.11, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy
+f15v.12: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)

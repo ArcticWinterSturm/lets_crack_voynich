@@ -1,0 +1,16 @@
+# f18r: herbář, ruka 1, arch C2
+
+f18r.1: pdrairdy darodcf yoar ykchol [dar](Popisek f67v1.4, popisek; a 4 dalších.) om chckhy octhor [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f18r.2: otshol qokchol chykchy okchal [daiin](Popisek f66r.82, popisek; a 4 dalších.) dy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dain
+f18r.3: qokchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) or [chey](Popisek f69r.8, popisek.) qokchol dy ytcharg
+f18r.4: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthor [okeor](Popisek f73v.10, u postavy v zodiaku.) ykchol [okain](Popisek f67r2.28, popisek; a 3 dalších.)
+f18r.5: tchor shor cthaiin cthol chlol chom
+f18r.6: ychy kchor [dair](Popisek f69r.14, popisek; a 1 dalších.) ytol chcthy [dar](Popisek f67v1.4, popisek; a 4 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f18r.7: oshor shaiin cthy sholdy doldy doldaiin
+f18r.8: qokchor ckhol olody [okal](Popisek f67r2.22, popisek; a 6 dalších.) dy [dary](Popisek f66r.4, popisek; a 2 dalších.)
+f18r.9: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chcthal okshal chykald
+f18r.10: [dar](Popisek f67v1.4, popisek; a 4 dalších.) shor qokchol ol ydaiin
+f18r.11: sotchaiin chokchy chckhol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) g
+f18r.12: ychair cthol [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokchy cthy
+f18r.13: or shaiin cthar cthal [okal](Popisek f67r2.22, popisek; a 6 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f18r.14: ychekch y kchaiin

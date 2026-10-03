@@ -1,0 +1,727 @@
+question	set	text	block	passed of 21	bursts: plaintext	plain list	cipher	failed
+blocks	first text of every fifth language group	occitan_legenda_aurea_tausend	300	17	1.156	1.105	1.111	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	albanian_buzuku_meshari	300	16	1.393	1.207	1.107	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	catalan_curial_e_guelfa	300	16	1.093	1.004	1.079	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	frm_cent_nouvelles_nouvelles_1	300	16	1.225	1.038	1.118	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	hawaiian_baibala_nt_1868	300	16	1.340	1.203	1.142	hapax share, type/token (9000 words), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	300	16	1.401	1.158	1.245	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	lithuanian_bible_nt_modern	300	16	1.080	1.069	1.117	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	mdu_ars_moriendi_1488	300	16	1.279	1.153	1.039	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	sanskrit_pancatantra	300	15	1.195	1.184	1.167	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	telugu_bible_nt_romanized	300	15	1.485	1.044	1.059	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	xhosa_bible_nt	300	15	1.132	1.121	1.137	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	polish_biblia_krolowej_zofii	300	14	1.333	1.218	1.077	bits per glyph, hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	armenian_draskhanakerttsi_patmutiun	300	12	1.024	1.095	1.177	bits per glyph, word length spread, hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	albanian_buzuku_meshari	100	17	1.393	1.393	1.100	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	catalan_curial_e_guelfa	100	17	1.093	1.093	1.014	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	frm_cent_nouvelles_nouvelles_1	100	17	1.225	1.225	1.152	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	100	17	1.401	1.401	1.176	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	mdu_ars_moriendi_1488	100	17	1.279	1.279	1.043	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	occitan_legenda_aurea_tausend	100	17	1.156	1.156	1.146	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	hawaiian_baibala_nt_1868	100	16	1.340	1.340	1.131	hapax share, type/token (9000 words), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	sanskrit_pancatantra	100	16	1.195	1.195	1.041	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	telugu_bible_nt_romanized	100	16	1.485	1.485	1.245	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	xhosa_bible_nt	100	16	1.132	1.132	1.253	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain
+blocks	first text of every fifth language group	lithuanian_bible_nt_modern	100	15	1.080	1.080	1.045	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	polish_biblia_krolowej_zofii	100	15	1.333	1.333	1.102	bits per glyph, hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	armenian_draskhanakerttsi_patmutiun	100	12	1.024	1.024	1.238	bits per glyph, word length spread, hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	albanian_buzuku_meshari	50	17	1.393	1.393	1.167	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	catalan_curial_e_guelfa	50	17	1.093	1.093	1.189	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	hawaiian_baibala_nt_1868	50	17	1.340	1.340	1.165	hapax share, type/token (9000 words), word entropy (bits), frequent words in bursts
+blocks	first text of every fifth language group	lithuanian_bible_nt_modern	50	17	1.080	1.080	1.052	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	mdu_ars_moriendi_1488	50	17	1.279	1.279	1.186	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	occitan_legenda_aurea_tausend	50	17	1.156	1.156	1.158	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	frm_cent_nouvelles_nouvelles_1	50	16	1.225	1.225	1.169	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	50	16	1.401	1.401	1.151	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	first text of every fifth language group	sanskrit_pancatantra	50	16	1.195	1.195	1.056	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	telugu_bible_nt_romanized	50	16	1.485	1.485	1.228	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	xhosa_bible_nt	50	16	1.132	1.132	1.151	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	polish_biblia_krolowej_zofii	50	15	1.333	1.333	1.186	bits per glyph, hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	first text of every fifth language group	armenian_draskhanakerttsi_patmutiun	50	12	1.024	1.024	1.131	bits per glyph, word length spread, hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	texts with the strongest bursts	castilian_propietatibus_rerum	100	19	1.635	1.635	1.310	hapax share, ending climate (mbit)
+blocks	texts with the strongest bursts	enhg_landregister_sorau_unruh_nitze	100	18	2.586	2.586	1.985	bits per glyph, hapax share, top-10 word coverage
+blocks	texts with the strongest bursts	arabic_razi_mansuri	100	18	1.679	1.679	1.241	hapax share, top-10 word coverage, frequent words in bursts
+blocks	texts with the strongest bursts	castilian_judizios_estrellas	100	18	2.121	2.121	1.509	hapax share, last glyph / word as predictor, top-10 word coverage
+blocks	texts with the strongest bursts	latin_bernard_gordon_de_crisi	100	18	1.868	1.868	1.301	hapax share, last glyph / word as predictor, top-10 word coverage
+blocks	texts with the strongest bursts	castilian_poridat_poridades	100	18	1.855	1.855	1.451	hapax share, last glyph / word as predictor, top-10 word coverage
+blocks	texts with the strongest bursts	tamil_nalayira_divya_prabandham	100	17	2.699	2.699	1.317	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	irish_tain_bo_cualnge_ll	100	17	1.600	1.600	1.405	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	hungarian_apor_kodex	100	17	2.034	2.034	1.520	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	irish_tain_bo_cuailnge_rec1	100	17	1.462	1.462	1.439	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	pali_visuddhimagga	100	16	1.968	1.968	1.236	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	texts with the strongest bursts	persian_madkhal_ahkam_nujum	100	16	2.191	2.191	1.776	bits per glyph, word length spread, hapax share, last glyph / word as predictor, word entropy (bits)
+blocks	texts with the strongest bursts	chinese_bencao_beiyao	100	16	1.687	1.687	1.296	hapax share, type/token (9000 words), last glyph / word as predictor, Zipf top-20 length ratio, top-10 word coverage
+blocks	texts with the strongest bursts	portuguese_zurara_cronica_tomada_ceuta	100	16	1.399	1.399	1.208	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	texts with the strongest bursts	armenian_narekatsi_matean_voghbergutean	100	15	2.473	2.473	1.470	bits per glyph, hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	arabic_qazwini_ajaib_makhluqat	100	14	1.680	1.680	1.232	hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+blocks	texts with the strongest bursts	castilian_judizios_estrellas	50	19	2.121	2.121	1.573	hapax share, top-10 word coverage
+blocks	texts with the strongest bursts	castilian_propietatibus_rerum	50	19	1.635	1.635	1.328	hapax share, ending climate (mbit)
+blocks	texts with the strongest bursts	enhg_landregister_sorau_unruh_nitze	50	18	2.586	2.586	1.926	bits per glyph, hapax share, top-10 word coverage
+blocks	texts with the strongest bursts	arabic_razi_mansuri	50	18	1.679	1.679	1.339	hapax share, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	latin_bernard_gordon_de_crisi	50	18	1.868	1.868	1.303	hapax share, last glyph / word as predictor, top-10 word coverage
+blocks	texts with the strongest bursts	pali_visuddhimagga	50	18	1.968	1.968	1.285	hapax share, last glyph / word as predictor, top-10 word coverage
+blocks	texts with the strongest bursts	castilian_poridat_poridades	50	18	1.855	1.855	1.464	hapax share, last glyph / word as predictor, top-10 word coverage
+blocks	texts with the strongest bursts	tamil_nalayira_divya_prabandham	50	17	2.699	2.699	1.292	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	irish_tain_bo_cualnge_ll	50	17	1.600	1.600	1.418	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	portuguese_zurara_cronica_tomada_ceuta	50	17	1.399	1.399	1.338	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain
+blocks	texts with the strongest bursts	hungarian_apor_kodex	50	17	2.034	2.034	1.534	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	irish_tain_bo_cuailnge_rec1	50	17	1.462	1.462	1.402	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+blocks	texts with the strongest bursts	persian_madkhal_ahkam_nujum	50	16	2.191	2.191	1.625	bits per glyph, word length spread, hapax share, last glyph / word as predictor, word entropy (bits)
+blocks	texts with the strongest bursts	chinese_bencao_beiyao	50	16	1.687	1.687	1.292	hapax share, type/token (9000 words), last glyph / word as predictor, Zipf top-20 length ratio, top-10 word coverage
+blocks	texts with the strongest bursts	arabic_qazwini_ajaib_makhluqat	50	16	1.680	1.680	1.209	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+blocks	texts with the strongest bursts	armenian_narekatsi_matean_voghbergutean	50	14	2.473	2.473	1.426	bits per glyph, hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage, repeated bigrams vs shuffled
+question	variant	text	plaintext	merged word	first ending of the class	free ending	prefix at the seam	passed of 21	top-10 word coverage	word-bigram gain (bits)	coupling inside line (mbit)	word boundary coupling	word entropy (bits)	hapax share	frequent words in bursts	failed
+coverage	as in keyword_cipher	albanian_buzuku_meshari	0.2740	0.3238	0.3239	0.1816	0.1127	17	0.1127	0.0002	434.5026	0.3240	9.2654	0.3711	1.1560	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+coverage	as in keyword_cipher	armenian_draskhanakerttsi_patmutiun	0.2034	0.2245	0.2253	0.1552	0.1543	12	0.1543	0.0000	467.0774	0.3672	10.1333	0.4718	1.1028	bits per glyph, word length spread, hapax share, type/token (9000 words), last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	catalan_curial_e_guelfa	0.2525	0.2799	0.2799	0.1658	0.1298	16	0.1298	0.0002	420.1552	0.3053	9.3837	0.3034	1.0655	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	frm_cent_nouvelles_nouvelles_1	0.2485	0.2609	0.2610	0.1374	0.0897	16	0.0897	0.0000	396.3891	0.2947	9.3234	0.3399	1.0724	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	hawaiian_baibala_nt_1868	0.4168	0.4553	0.4553	0.2296	0.1920	16	0.1920	0.0003	366.9410	0.2940	8.1214	0.3157	1.1332	hapax share, type/token (9000 words), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	0.2265	0.2869	0.2869	0.1445	0.1055	16	0.1055	0.0000	405.6773	0.2934	9.5379	0.3873	1.2274	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	lithuanian_bible_nt_modern	0.1567	0.2105	0.2105	0.1237	0.1129	17	0.1129	0.0000	422.9506	0.3154	9.5877	0.3220	1.1134	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+coverage	as in keyword_cipher	mdu_ars_moriendi_1488	0.2137	0.2488	0.2488	0.1497	0.0894	16	0.0894	0.0000	394.3987	0.2971	9.4686	0.3205	1.1538	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	occitan_legenda_aurea_tausend	0.2619	0.2988	0.2988	0.1800	0.1321	17	0.1321	0.0000	402.0227	0.3159	9.3563	0.3279	1.0232	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	polish_biblia_krolowej_zofii	0.2056	0.2310	0.2310	0.1399	0.1322	15	0.1322	0.0000	379.7496	0.2910	10.0597	0.4590	1.0988	bits per glyph, hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+coverage	as in keyword_cipher	sanskrit_pancatantra	0.1167	0.2122	0.2135	0.1045	0.0711	15	0.0711	0.0000	391.1869	0.3016	9.7787	0.3782	1.1900	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	as in keyword_cipher	telugu_bible_nt_romanized	0.0833	0.1938	0.1938	0.0870	0.0676	16	0.0676	0.0000	373.4695	0.2898	9.7646	0.3666	1.2223	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, frequent words in bursts
+coverage	as in keyword_cipher	xhosa_bible_nt	0.1175	0.2463	0.2463	0.1306	0.0926	17	0.0926	0.0000	391.9408	0.3205	9.7290	0.3352	1.2727	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage
+coverage	every further ending at a fifth	albanian_buzuku_meshari	0.2740	0.3238	0.3239	0.2263	0.1574	17	0.1574	0.0013	371.8660	0.2990	8.9089	0.3846	1.1471	hapax share, top-10 word coverage, frequent words in bursts, ending climate (mbit)
+coverage	every further ending at a fifth	armenian_draskhanakerttsi_patmutiun	0.2034	0.2245	0.2253	0.1704	0.1678	13	0.1678	0.0000	360.2554	0.2662	9.8043	0.4737	1.0059	word length spread, hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	every further ending at a fifth	catalan_curial_e_guelfa	0.2525	0.2799	0.2799	0.1962	0.1618	17	0.1618	0.0000	324.7174	0.2537	8.9996	0.3295	1.1385	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	every further ending at a fifth	frm_cent_nouvelles_nouvelles_1	0.2485	0.2609	0.2610	0.1640	0.1219	16	0.1219	0.0001	364.5489	0.2710	8.9546	0.3517	1.0871	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	every further ending at a fifth	hawaiian_baibala_nt_1868	0.4168	0.4553	0.4553	0.3066	0.2436	15	0.2436	0.0041	340.3849	0.2429	7.7034	0.3329	1.1247	hapax share, type/token (9000 words), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	every further ending at a fifth	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	0.2265	0.2869	0.2869	0.2094	0.1617	17	0.1617	0.0000	343.9851	0.2363	9.1337	0.3737	1.2090	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	every further ending at a fifth	lithuanian_bible_nt_modern	0.1567	0.2105	0.2105	0.1402	0.1307	16	0.1307	0.0000	370.5166	0.2942	9.2716	0.3538	1.0299	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	every further ending at a fifth	mdu_ars_moriendi_1488	0.2137	0.2488	0.2488	0.1988	0.1228	17	0.1228	0.0009	343.3298	0.2631	9.0856	0.3333	1.1916	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	every further ending at a fifth	occitan_legenda_aurea_tausend	0.2619	0.2988	0.2988	0.2160	0.1718	17	0.1718	0.0009	323.1265	0.2518	8.9368	0.3505	1.1349	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	every further ending at a fifth	polish_biblia_krolowej_zofii	0.2056	0.2310	0.2310	0.1596	0.1480	14	0.1480	0.0000	338.6400	0.2571	9.6848	0.4641	1.1779	hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	every further ending at a fifth	sanskrit_pancatantra	0.1167	0.2122	0.2135	0.1393	0.0919	16	0.0919	0.0000	344.4083	0.2758	9.4164	0.3721	1.2173	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	every further ending at a fifth	telugu_bible_nt_romanized	0.0833	0.1938	0.1938	0.1284	0.0983	16	0.0983	0.0005	325.8762	0.2575	9.2902	0.3612	1.2715	hapax share, last glyph / word as predictor, top-10 word coverage, ABA vs last-glyph chain, ending climate (mbit)
+coverage	every further ending at a fifth	xhosa_bible_nt	0.1175	0.2463	0.2463	0.1672	0.1190	17	0.1190	0.0001	301.7279	0.2421	9.3275	0.3491	1.1949	hapax share, last glyph / word as predictor, top-10 word coverage, frequent words in bursts
+coverage	two endings per class	albanian_buzuku_meshari	0.2740	0.3238	0.3239	0.2261	0.1562	15	0.1562	0.0004	317.5789	0.2413	8.7197	0.3557	1.0934	hapax share, type/token (9000 words), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	armenian_draskhanakerttsi_patmutiun	0.2034	0.2245	0.2253	0.1782	0.1759	13	0.1759	0.0000	292.1334	0.2248	9.6115	0.4291	1.1080	word length spread, hapax share, last glyph / word as predictor, word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	catalan_curial_e_guelfa	0.2525	0.2799	0.2799	0.2074	0.1597	15	0.1597	0.0000	288.4949	0.2200	8.8185	0.2867	1.0579	hapax share, type/token (9000 words), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	frm_cent_nouvelles_nouvelles_1	0.2485	0.2609	0.2610	0.1795	0.1302	15	0.1302	0.0001	303.3792	0.2286	8.7468	0.3116	1.1830	hapax share, type/token (9000 words), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	hawaiian_baibala_nt_1868	0.4168	0.4553	0.4553	0.3074	0.2624	14	0.2624	0.0011	290.8345	0.2026	7.5403	0.2363	1.2059	bits per glyph, hapax share, type/token (9000 words), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	0.2265	0.2869	0.2869	0.1879	0.1402	17	0.1402	0.0000	267.6675	0.1951	8.9828	0.3358	1.2010	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	two endings per class	lithuanian_bible_nt_modern	0.1567	0.2105	0.2105	0.1496	0.1358	17	0.1358	0.0000	314.5300	0.2297	9.0349	0.2848	1.0402	hapax share, top-10 word coverage, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	mdu_ars_moriendi_1488	0.2137	0.2488	0.2488	0.1922	0.1222	16	0.1222	0.0000	301.7178	0.2439	8.9001	0.2746	1.1202	hapax share, type/token (9000 words), top-10 word coverage, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	occitan_legenda_aurea_tausend	0.2619	0.2988	0.2988	0.2202	0.1727	16	0.1727	0.0001	279.6230	0.2221	8.7983	0.2902	1.1401	hapax share, type/token (9000 words), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	two endings per class	polish_biblia_krolowej_zofii	0.2056	0.2310	0.2310	0.1721	0.1583	17	0.1583	0.0000	258.3331	0.1976	9.5240	0.4259	1.1355	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts
+coverage	two endings per class	sanskrit_pancatantra	0.1167	0.2122	0.2135	0.1378	0.0894	16	0.0894	0.0000	321.7982	0.2483	9.2561	0.3169	1.1412	hapax share, top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	telugu_bible_nt_romanized	0.0833	0.1938	0.1938	0.1211	0.0882	17	0.0882	0.0002	280.9181	0.2266	9.1882	0.3005	1.2064	hapax share, top-10 word coverage, frequent words in bursts, ending climate (mbit)
+coverage	two endings per class	xhosa_bible_nt	0.1175	0.2463	0.2463	0.1677	0.1209	18	0.1209	0.0000	291.7612	0.2217	9.1963	0.2943	1.2855	hapax share, top-10 word coverage, ending climate (mbit)
+coverage	one ending per class	albanian_buzuku_meshari	0.2740	0.3238	0.3239	0.3239	0.2468	12	0.2468	0.0013	74.3944	0.0657	7.8038	0.2986	1.2182	bits per glyph, hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	armenian_draskhanakerttsi_patmutiun	0.2034	0.2245	0.2253	0.2253	0.2114	13	0.2114	0.0004	60.3298	0.0557	8.7318	0.3691	1.0666	word length spread, hapax share, word boundary coupling, coupling inside line (mbit), last glyph / word as predictor, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	catalan_curial_e_guelfa	0.2525	0.2799	0.2799	0.2799	0.2308	13	0.2308	0.0003	52.2113	0.0407	7.8977	0.2224	1.0843	hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	frm_cent_nouvelles_nouvelles_1	0.2485	0.2609	0.2610	0.2610	0.2028	13	0.2028	0.0002	71.9649	0.0614	7.8696	0.2412	1.0984	hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	hawaiian_baibala_nt_1868	0.4168	0.4553	0.4553	0.4553	0.3791	12	0.3791	0.0024	88.6231	0.0745	6.6279	0.2168	1.2709	bits per glyph, hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, ending climate (mbit)
+coverage	one ending per class	judeocastilian_biblia_hebrea_romanceada_isaias_daniel	0.2265	0.2869	0.2869	0.2869	0.2209	14	0.2209	0.0003	78.5582	0.0676	8.0948	0.2782	1.2585	hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), ABA vs last-glyph chain, ending climate (mbit)
+coverage	one ending per class	lithuanian_bible_nt_modern	0.1567	0.2105	0.2105	0.2105	0.1849	13	0.1849	0.0001	63.8936	0.0528	8.1884	0.2387	1.0827	hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	mdu_ars_moriendi_1488	0.2137	0.2488	0.2488	0.2488	0.1752	11	0.1752	0.0001	70.9385	0.0643	8.0794	0.2327	1.1749	bits per glyph, hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	occitan_legenda_aurea_tausend	0.2619	0.2988	0.2988	0.2988	0.2484	13	0.2484	0.0006	73.8553	0.0646	7.9030	0.2217	1.1530	hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	polish_biblia_krolowej_zofii	0.2056	0.2310	0.2310	0.2310	0.2046	15	0.2046	0.0003	61.1142	0.0593	8.6661	0.3860	1.1538	hapax share, word boundary coupling, coupling inside line (mbit), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	sanskrit_pancatantra	0.1167	0.2122	0.2135	0.2135	0.1466	11	0.1466	0.0000	64.2359	0.0625	8.3579	0.2389	1.1873	bits per glyph, hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), top-10 word coverage, ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit)
+coverage	one ending per class	telugu_bible_nt_romanized	0.0833	0.1938	0.1938	0.1938	0.1437	13	0.1437	0.0000	64.4966	0.0611	8.2922	0.2313	1.2671	bits per glyph, hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), top-10 word coverage, ending climate (mbit)
+coverage	one ending per class	xhosa_bible_nt	0.1175	0.2463	0.2463	0.2463	0.1720	14	0.1720	0.0002	67.4361	0.0599	8.3055	0.2568	1.3407	hapax share, type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), top-10 word coverage, ending climate (mbit)
+question	sieve	script	facts left	median	best	best text	median share	facts by construction passed (median)	all 18: median	all 18: best
+fair	variant_script_sieve	plain	17	4.0	9	breton_sarmoniou_quere	0.235	0.0	4.0	9
+fair	variant_script_sieve	variants 80:20	16	3.0	7	vietnamese_bible_nt_1934	0.188	1.0	3.0	7
+fair	variant_script_sieve	variants 50:50	16	3.0	8	vietnamese_bible_nt_1934	0.188	1.0	4.0	9
+fair	variant_script_sieve	final forms	16	4.0	9	breton_sarmoniou_quere	0.250	1.0	5.0	10
+fair	variant_script_sieve	positional	16	4.0	9	breton_sarmoniou_quere	0.250	1.0	5.0	10
+fair	variant_script_sieve	merged 12	17	4.0	7	mhg_herbort_von_fritzlar_liet_von	0.235	0.0	4.0	7
+fair	variant_script_sieve	merged 8	17	5.0	8	francoitalian_prise_de_pampelune	0.294	0.0	5.0	8
+fair	variant_script_sieve	merged 12 + positional	16	4.0	7	mhg_herbort_von_fritzlar_liet_von	0.250	1.0	5.0	8
+fair	variant_script_sieve	merged 8 + positional	16	4.5	8	chinese_bencao_beiyao	0.281	1.0	5.5	9
+fair	variant_script_sieve	merged 8 + positional + variants 80:20	15	2.5	6	vietnamese_bible_nt_1934	0.167	1.0	4.0	7
+fair, common 11 facts	variant_script_sieve	plain	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	variants 80:20	11	1.0	4		0.091			
+fair, common 11 facts	variant_script_sieve	variants 50:50	11	1.0	5		0.091			
+fair, common 11 facts	variant_script_sieve	final forms	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	positional	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	merged 12	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	merged 8	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	merged 12 + positional	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	merged 8 + positional	11	3.0	6		0.273			
+fair, common 11 facts	variant_script_sieve	merged 8 + positional + variants 80:20	11	1.0	4		0.091			
+fair	seam_script_sieve	text, positional	16	4.0	9	breton_sarmoniou_quere	0.250	1.0	5.0	10
+fair	seam_script_sieve	text, positional + seam	16	2.0	7	chinese_bencao_beiyao	0.125	1.0	3.0	8
+fair	seam_script_sieve	list, plain order only	14	4.0	6	vietnamese_bible_nt_1934	0.286	3.0	7.0	9
+fair	seam_script_sieve	list, positional	13	3.0	5	vietnamese_bible_nt_1934	0.231	4.0	7.0	9
+fair	seam_script_sieve	list, positional + seam	13	1.0	5	tagalog_bible_nt_1905	0.077	4.0	5.0	9
+fair	seam_script_sieve	list, positional + soft seam	11	2.0	5	vietnamese_bible_nt_1934	0.182	5.0	7.0	10
+fair	seam_script_sieve	list, merged 12 + positional + seam	13	2.0	5	tagalog_bible_nt_1905	0.154	4.0	6.0	9
+fair	seam_script_sieve	list, merged 8 + positional + seam	13	2.0	5	tagalog_bible_nt_1905	0.154	4.0	6.0	9
+fair	seam_script_sieve	list, merged 8 + positional + soft seam	11	2.0	5	tagalog_bible_nt_1905	0.182	6.0	8.0	11
+fair	seam_script_sieve	list, merged 8 + positional + soft seam + variants 80:20	11	1.0	4	chinese_bencao_beiyao	0.091	5.0	6.0	10
+fair, common 11 facts	seam_script_sieve	text, positional	11	3.0	6		0.273			
+fair, common 11 facts	seam_script_sieve	text, positional + seam	11	2.0	5		0.182			
+fair, common 11 facts	seam_script_sieve	list, plain order only	11	3.5	5		0.318			
+fair, common 11 facts	seam_script_sieve	list, positional	11	3.0	5		0.273			
+fair, common 11 facts	seam_script_sieve	list, positional + seam	11	1.0	5		0.091			
+fair, common 11 facts	seam_script_sieve	list, positional + soft seam	11	2.0	5		0.182			
+fair, common 11 facts	seam_script_sieve	list, merged 12 + positional + seam	11	2.0	5		0.182			
+fair, common 11 facts	seam_script_sieve	list, merged 8 + positional + seam	11	2.0	5		0.182			
+fair, common 11 facts	seam_script_sieve	list, merged 8 + positional + soft seam	11	2.0	5		0.182			
+fair, common 11 facts	seam_script_sieve	list, merged 8 + positional + soft seam + variants 80:20	11	1.0	4		0.091			
+question	script	texts	bits per sign: lowest	median	texts inside 1.7-2.15	facts left	passed: median	best	best text
+neighbour	own signs + positional + 3 shapes by previous (band)	35	2.242	2.763	0	16	5	9	irish_materia_medica_o_cuinn
+neighbour	8 signs + positional	35	2.221	2.594	0	16	4	8	albanian_bogdani_cuneus_prophetarum_1
+neighbour	8 signs + positional + 2 shapes by previous (sign)	35	2.136	2.561	1	16	4	8	albanian_bogdani_cuneus_prophetarum_1
+neighbour	8 signs + positional + 2 shapes by next (sign)	35	2.146	2.562	1	16	4	8	albanian_bogdani_cuneus_prophetarum_1
+neighbour	5 signs + positional	35	1.914	2.268	4	16	5	8	breton_sarmoniou_quere
+neighbour	5 signs + positional + 3 shapes by next (sign)	35	1.862	2.230	8	16	5	8	oldnorse_brennu_njals_saga
+neighbour	own signs	35	2.501	3.144	0				
+neighbour	own signs + 2 shapes by previous (sign)	35	2.449	3.046	0				
+neighbour	own signs + 2 shapes by previous (band)	35	2.448	3.050	0				
+neighbour	own signs + 2 shapes by next (sign)	35	2.422	3.059	0				
+neighbour	own signs + 2 shapes by next (band)	35	2.418	3.050	0				
+neighbour	own signs + 3 shapes by previous (sign)	35	2.412	2.993	0				
+neighbour	own signs + 3 shapes by previous (band)	35	2.402	2.987	0				
+neighbour	own signs + 3 shapes by next (sign)	35	2.386	2.971	0				
+neighbour	own signs + 3 shapes by next (band)	35	2.378	2.975	0				
+neighbour	own signs + positional	35	2.345	2.903	0				
+neighbour	own signs + positional + 2 shapes by previous (sign)	35	2.282	2.827	0				
+neighbour	own signs + positional + 2 shapes by previous (band)	35	2.281	2.820	0				
+neighbour	own signs + positional + 2 shapes by next (sign)	35	2.245	2.832	0				
+neighbour	own signs + positional + 2 shapes by next (band)	35	2.257	2.825	0				
+neighbour	own signs + positional + 3 shapes by previous (sign)	35	2.222	2.773	0				
+neighbour	own signs + positional + 3 shapes by next (sign)	35	2.177	2.764	0				
+neighbour	own signs + positional + 3 shapes by next (band)	35	2.197	2.764	0				
+neighbour	8 signs	35	2.468	2.779	0				
+neighbour	8 signs + 2 shapes by previous (sign)	35	2.410	2.733	0				
+neighbour	8 signs + 2 shapes by previous (band)	35	2.496	3.078	0				
+neighbour	8 signs + 2 shapes by next (sign)	35	2.407	2.745	0				
+neighbour	8 signs + 2 shapes by next (band)	35	2.569	3.107	0				
+neighbour	8 signs + 3 shapes by previous (sign)	35	2.351	2.693	0				
+neighbour	8 signs + 3 shapes by previous (band)	35	2.540	3.100	0				
+neighbour	8 signs + 3 shapes by next (sign)	35	2.345	2.692	0				
+neighbour	8 signs + 3 shapes by next (band)	35	2.541	3.108	0				
+neighbour	8 signs + positional + 2 shapes by previous (band)	35	2.356	2.838	0				
+neighbour	8 signs + positional + 2 shapes by next (band)	35	2.355	2.839	0				
+neighbour	8 signs + positional + 3 shapes by previous (sign)	35	2.064	2.532	1				
+neighbour	8 signs + positional + 3 shapes by previous (band)	35	2.315	2.854	0				
+neighbour	8 signs + positional + 3 shapes by next (sign)	35	2.054	2.521	2				
+neighbour	8 signs + positional + 3 shapes by next (band)	35	2.306	2.844	0				
+neighbour	5 signs	35	2.025	2.406	1				
+neighbour	5 signs + 2 shapes by previous (sign)	35	2.002	2.386	1				
+neighbour	5 signs + 2 shapes by previous (band)	35	2.344	2.907	0				
+neighbour	5 signs + 2 shapes by next (sign)	35	1.998	2.382	1				
+neighbour	5 signs + 2 shapes by next (band)	35	2.352	2.928	0				
+neighbour	5 signs + 3 shapes by previous (sign)	35	1.970	2.361	2				
+neighbour	5 signs + 3 shapes by previous (band)	35	2.390	3.033	0				
+neighbour	5 signs + 3 shapes by next (sign)	35	1.947	2.359	2				
+neighbour	5 signs + 3 shapes by next (band)	35	2.377	3.054	0				
+neighbour	5 signs + positional + 2 shapes by previous (sign)	35	1.882	2.252	6				
+neighbour	5 signs + positional + 2 shapes by previous (band)	35	2.204	2.706	0				
+neighbour	5 signs + positional + 2 shapes by next (sign)	35	1.883	2.248	5				
+neighbour	5 signs + positional + 2 shapes by next (band)	35	2.189	2.692	0				
+neighbour	5 signs + positional + 3 shapes by previous (sign)	35	1.867	2.231	7				
+neighbour	5 signs + positional + 3 shapes by previous (band)	35	2.240	2.830	0				
+neighbour	5 signs + positional + 3 shapes by next (band)	35	2.199	2.790	0				
+question	text	words	script	condition	gain	merged gain	beyond seam	gain two apart	merged gain two apart	beyond seam two apart
+order	albanian_bogdani_cuneus_prophetarum_1	23000	plain	list	0.0000	0.0000	-1.9			
+order	basque_axular_gero	23000	plain	list	0.0000	0.0000	-0.2			
+order	coptic_bohairic_new_testament	23000	plain	list	0.0000	0.0000	-2.7			
+order	georgian_rustaveli_vepkhistqaosani	23000	plain	list	0.0000	0.0000	4.9			
+order	hebrew_albo_ikkarim	23000	plain	list	0.0000	0.0000	4.9			
+order	kannada_bible_nt_romanized	23000	plain	list	0.0000	0.0000	5.2			
+order	maltese_leipzig_news_2020	23000	plain	list	0.0000	0.0000	-0.1			
+order	nahuatl_bible_nt_modern	23000	plain	list	0.0000	0.0000	1.3			
+order	oldnorse_brennu_njals_saga	23000	plain	list	0.0000	0.0000	-0.2			
+order	romani_bible_nt_kalderash	23000	plain	list	0.0000	0.0000	2.9			
+order	xhosa_bible_nt	23000	plain	list	0.0000	0.0000	-0.8			
+order	tamil_nalayira_divya_prabandham	23000	plain	list	0.0000	0.0000	-0.5			
+order	albanian_bogdani_cuneus_prophetarum_1	23000	plain	planted 0.2	0.1556	0.1778	90.9			
+order	basque_axular_gero	23000	plain	planted 0.2	0.3135	0.3402	77.1			
+order	coptic_bohairic_new_testament	23000	plain	planted 0.2	0.1738	0.2033	65.8			
+order	georgian_rustaveli_vepkhistqaosani	23000	plain	planted 0.2	0.2581	0.2850	52.2			
+order	hebrew_albo_ikkarim	23000	plain	planted 0.2	0.2392	0.2762	135.4			
+order	kannada_bible_nt_romanized	23000	plain	planted 0.2	0.3184	0.3164	45.1			
+order	maltese_leipzig_news_2020	23000	plain	planted 0.2	0.1797	0.2392	102.5			
+order	nahuatl_bible_nt_modern	23000	plain	planted 0.2	0.1680	0.1820	41.6			
+order	oldnorse_brennu_njals_saga	23000	plain	planted 0.2	0.1788	0.2229	94.3			
+order	romani_bible_nt_kalderash	23000	plain	planted 0.2	0.1799	0.2175	71.4			
+order	xhosa_bible_nt	23000	plain	planted 0.2	0.3189	0.2980	58.1			
+order	tamil_nalayira_divya_prabandham	23000	plain	planted 0.2	0.2179	0.2178	6.7			
+order	albanian_bogdani_cuneus_prophetarum_1	23000	plain	planted 0.5	0.6212	0.8314	267.2			
+order	basque_axular_gero	23000	plain	planted 0.5	1.0080	1.2194	193.9			
+order	coptic_bohairic_new_testament	23000	plain	planted 0.5	0.6931	0.8818	276.5			
+order	georgian_rustaveli_vepkhistqaosani	23000	plain	planted 0.5	1.4673	1.6800	205.9			
+order	hebrew_albo_ikkarim	23000	plain	planted 0.5	1.1201	1.3434	517.7			
+order	kannada_bible_nt_romanized	23000	plain	planted 0.5	1.5069	1.6040	179.6			
+order	maltese_leipzig_news_2020	23000	plain	planted 0.5	0.6095	0.8930	314.0			
+order	nahuatl_bible_nt_modern	23000	plain	planted 0.5	0.7579	0.9993	197.7			
+order	oldnorse_brennu_njals_saga	23000	plain	planted 0.5	0.5683	0.8443	239.9			
+order	romani_bible_nt_kalderash	23000	plain	planted 0.5	0.6513	0.8432	272.9			
+order	xhosa_bible_nt	23000	plain	planted 0.5	1.6841	1.8167	258.1			
+order	tamil_nalayira_divya_prabandham	23000	plain	planted 0.5	1.4522	1.5251	45.8			
+order	aragonese_cuento_tristan_leonis	23000	plain	text	0.3245	0.3706	155.3	0.0831	0.0859	54.1616
+order	amharic_bible_nt	23000	plain	text	0.2823	0.3119	222.6	0.1404	0.1502	110.5938
+order	breton_sarmoniou_quere	23000	plain	text	0.2554	0.3166	144.2	0.0675	0.0854	66.0977
+order	catalan_curial_e_guelfa	23000	plain	text	0.2420	0.2663	135.3	0.0413	0.0429	37.3284
+order	albanian_bogdani_cuneus_prophetarum_1	23000	plain	text	0.2414	0.2437	165.0	0.0424	0.0377	43.5046
+order	basque_axular_gero	23000	plain	text	0.2562	0.2862	101.6	0.0446	0.0473	42.5223
+order	finnish_bible_nt_1938	23000	plain	text	0.6704	0.6996	115.0	0.2429	0.2341	51.2118
+order	frm_cent_nouvelles_nouvelles_1	23000	plain	text	0.2039	0.2339	114.3	0.0482	0.0528	48.1952
+order	greek_anna_comnena_alexiad	23000	plain	text	0.1623	0.1473	54.8	0.0069	0.0059	13.2909
+order	hausa_bible_nt	23000	plain	text	0.5062	0.5050	157.7	0.1496	0.1295	57.7649
+order	coptic_bohairic_new_testament	23000	plain	text	0.4667	0.5088	256.1	0.1546	0.1659	107.7313
+order	irish_materia_medica_o_cuinn	23000	plain	text	0.4688	0.6392	279.5	0.1684	0.2076	164.9588
+order	judeoarabic_maimonides_guide	23000	plain	text	0.3572	0.4005	222.3	0.0723	0.0743	87.9496
+order	georgian_rustaveli_vepkhistqaosani	23000	plain	text	0.4729	0.4857	76.6	0.0923	0.0932	39.1731
+order	latin_bacon_secretum_secretorum	23000	plain	text	0.2153	0.2215	63.7	0.0539	0.0586	21.4432
+order	hebrew_albo_ikkarim	23000	plain	text	0.5254	0.5954	311.4	0.1430	0.1529	106.3016
+order	lithuanian_bible_nt_modern	23000	plain	text	0.5135	0.5970	103.4	0.2186	0.2239	43.1876
+order	maori_bible_nt	23000	plain	text	0.4807	0.4794	171.8	0.1444	0.1152	82.4396
+order	me_alphabet_of_tales	23000	plain	text	0.2578	0.2851	210.0	0.0584	0.0609	89.8058
+order	kannada_bible_nt_romanized	23000	plain	text	0.5487	0.5672	181.0	0.1488	0.1382	48.4048
+order	northitalian_bolognese_mattiolo_cronaca	23000	plain	text	0.4714	0.5271	216.6	0.1844	0.2076	106.4581
+order	maltese_leipzig_news_2020	23000	plain	text	0.2122	0.3171	130.1	0.0540	0.0688	43.2201
+order	ocs_codex_marianus	23000	plain	text	0.3597	0.3989	247.1	0.1171	0.1230	118.5417
+order	nahuatl_bible_nt_modern	23000	plain	text	0.3575	0.4448	113.0	0.1295	0.1431	41.2029
+order	persian_abu_maali_kalila_dimna	23000	plain	text	0.1742	0.1801	185.1	0.0442	0.0510	64.4581
+order	portuguese_duarte_leal_conselheiro_ensinanca	23000	plain	text	0.1818	0.1959	88.8	0.0320	0.0323	22.0050
+order	syriac_peshitta_new_testament	23000	plain	text	0.5779	0.5976	241.3	0.2461	0.2267	105.3055
+order	oldnorse_brennu_njals_saga	23000	plain	text	0.2748	0.3157	105.9	0.0616	0.0634	49.3876
+order	sanskrit_caraka_ayurvedadipika	23000	plain	text	0.0817	0.0893	44.7	0.0208	0.0214	14.4363
+order	tibetan_kangyur_vinaya_vol1	23000	plain	text	1.1048	1.2419	404.4	0.5844	0.6584	276.1862
+order	romani_bible_nt_kalderash	23000	plain	text	0.4422	0.4969	166.7	0.1463	0.1501	61.4774
+order	vietnamese_bible_nt_1934	23000	plain	text	0.7305	0.8607	202.8	0.1681	0.1910	69.8442
+order	zulu_bible_nt	23000	plain	text	0.7936	0.7974	179.8	0.2703	0.2545	68.9424
+order	xhosa_bible_nt	23000	plain	text	0.8194	0.8401	190.1	0.2967	0.2844	65.9549
+order	tamil_nalayira_divya_prabandham	23000	plain	text	0.3233	0.3408	74.1	0.1413	0.1481	22.7268
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 80:20	list	0.0000	0.0000	-3.5			
+order	basque_axular_gero	23000	free 80:20	list	0.0000	0.0000	-0.2			
+order	coptic_bohairic_new_testament	23000	free 80:20	list	0.0000	0.0000	6.7			
+order	georgian_rustaveli_vepkhistqaosani	23000	free 80:20	list	0.0000	0.0000	5.8			
+order	hebrew_albo_ikkarim	23000	free 80:20	list	0.0000	0.0000	2.2			
+order	kannada_bible_nt_romanized	23000	free 80:20	list	0.0000	0.0000	-1.2			
+order	maltese_leipzig_news_2020	23000	free 80:20	list	0.0000	0.0000	-1.0			
+order	nahuatl_bible_nt_modern	23000	free 80:20	list	0.0000	0.0000	-3.7			
+order	oldnorse_brennu_njals_saga	23000	free 80:20	list	0.0000	0.0000	-1.4			
+order	romani_bible_nt_kalderash	23000	free 80:20	list	0.0000	0.0000	2.1			
+order	xhosa_bible_nt	23000	free 80:20	list	0.0000	0.0000	-4.3			
+order	tamil_nalayira_divya_prabandham	23000	free 80:20	list	0.0000	0.0000	-2.0			
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 80:20	planted 0.2	0.0170	0.1556	66.9			
+order	basque_axular_gero	23000	free 80:20	planted 0.2	0.0142	0.3135	53.3			
+order	coptic_bohairic_new_testament	23000	free 80:20	planted 0.2	0.0158	0.1738	42.1			
+order	georgian_rustaveli_vepkhistqaosani	23000	free 80:20	planted 0.2	0.0111	0.2581	24.0			
+order	hebrew_albo_ikkarim	23000	free 80:20	planted 0.2	0.0361	0.2392	69.8			
+order	kannada_bible_nt_romanized	23000	free 80:20	planted 0.2	0.0023	0.3184	38.9			
+order	maltese_leipzig_news_2020	23000	free 80:20	planted 0.2	0.0138	0.1797	62.7			
+order	nahuatl_bible_nt_modern	23000	free 80:20	planted 0.2	0.0023	0.1680	33.7			
+order	oldnorse_brennu_njals_saga	23000	free 80:20	planted 0.2	0.0144	0.1788	69.2			
+order	romani_bible_nt_kalderash	23000	free 80:20	planted 0.2	0.0229	0.1799	55.7			
+order	xhosa_bible_nt	23000	free 80:20	planted 0.2	0.0087	0.3189	44.6			
+order	tamil_nalayira_divya_prabandham	23000	free 80:20	planted 0.2	0.0006	0.2179	-2.8			
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 80:20	planted 0.5	0.0939	0.6212	219.6			
+order	basque_axular_gero	23000	free 80:20	planted 0.5	0.0803	1.0080	139.2			
+order	coptic_bohairic_new_testament	23000	free 80:20	planted 0.5	0.0559	0.6931	207.8			
+order	georgian_rustaveli_vepkhistqaosani	23000	free 80:20	planted 0.5	0.0981	1.4673	120.3			
+order	hebrew_albo_ikkarim	23000	free 80:20	planted 0.5	0.1948	1.1201	330.9			
+order	kannada_bible_nt_romanized	23000	free 80:20	planted 0.5	0.0473	1.5069	142.2			
+order	maltese_leipzig_news_2020	23000	free 80:20	planted 0.5	0.0462	0.6095	214.0			
+order	nahuatl_bible_nt_modern	23000	free 80:20	planted 0.5	0.0344	0.7579	174.7			
+order	oldnorse_brennu_njals_saga	23000	free 80:20	planted 0.5	0.0542	0.5683	191.5			
+order	romani_bible_nt_kalderash	23000	free 80:20	planted 0.5	0.0969	0.6513	228.7			
+order	xhosa_bible_nt	23000	free 80:20	planted 0.5	0.0893	1.6841	185.0			
+order	tamil_nalayira_divya_prabandham	23000	free 80:20	planted 0.5	0.0045	1.4522	27.2			
+order	aragonese_cuento_tristan_leonis	23000	free 80:20	text	0.0167	0.3245	93.8	0.0020	0.0831	30.5573
+order	amharic_bible_nt	23000	free 80:20	text	0.0151	0.2037	70.8	0.0065	0.1130	32.5538
+order	breton_sarmoniou_quere	23000	free 80:20	text	0.0296	0.2531	79.3	0.0036	0.0677	31.6661
+order	catalan_curial_e_guelfa	23000	free 80:20	text	0.0140	0.2420	82.1	0.0010	0.0413	28.6756
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 80:20	text	0.0127	0.2414	97.7	0.0010	0.0424	14.6477
+order	basque_axular_gero	23000	free 80:20	text	0.0055	0.2562	60.0	0.0000	0.0446	25.3106
+order	finnish_bible_nt_1938	23000	free 80:20	text	0.0177	0.6704	75.8	0.0035	0.2429	29.5512
+order	frm_cent_nouvelles_nouvelles_1	23000	free 80:20	text	0.0219	0.2039	64.8	0.0022	0.0482	28.1179
+order	greek_anna_comnena_alexiad	23000	free 80:20	text	0.0052	0.1623	27.0	0.0000	0.0069	6.7590
+order	hausa_bible_nt	23000	free 80:20	text	0.0617	0.5062	113.2	0.0075	0.1496	36.8673
+order	coptic_bohairic_new_testament	23000	free 80:20	text	0.0272	0.4667	149.6	0.0043	0.1546	57.3862
+order	irish_materia_medica_o_cuinn	23000	free 80:20	text	0.0491	0.4688	185.7	0.0123	0.1684	110.1173
+order	judeoarabic_maimonides_guide	23000	free 80:20	text	0.0773	0.3572	109.6	0.0045	0.0723	45.9105
+order	georgian_rustaveli_vepkhistqaosani	23000	free 80:20	text	0.0084	0.4729	27.0	0.0000	0.0923	15.0137
+order	latin_bacon_secretum_secretorum	23000	free 80:20	text	0.0022	0.2153	34.9	0.0001	0.0539	12.1380
+order	hebrew_albo_ikkarim	23000	free 80:20	text	0.0447	0.5254	155.6	0.0060	0.1430	40.6417
+order	lithuanian_bible_nt_modern	23000	free 80:20	text	0.0079	0.5135	56.6	0.0034	0.2186	24.0700
+order	maori_bible_nt	23000	free 80:20	text	0.0585	0.4807	124.5	0.0146	0.1444	63.9154
+order	me_alphabet_of_tales	23000	free 80:20	text	0.0314	0.1875	139.1	0.0057	0.0443	55.8198
+order	kannada_bible_nt_romanized	23000	free 80:20	text	0.0031	0.5487	110.8	0.0005	0.1488	25.8922
+order	northitalian_bolognese_mattiolo_cronaca	23000	free 80:20	text	0.0265	0.3980	144.0	0.0099	0.1568	65.8822
+order	maltese_leipzig_news_2020	23000	free 80:20	text	0.0116	0.2122	55.2	0.0003	0.0540	13.3974
+order	ocs_codex_marianus	23000	free 80:20	text	0.0168	0.2844	116.4	0.0037	0.0906	48.7207
+order	nahuatl_bible_nt_modern	23000	free 80:20	text	0.0056	0.3575	80.3	0.0007	0.1295	30.5704
+order	persian_abu_maali_kalila_dimna	23000	free 80:20	text	0.0141	0.1742	79.0	0.0017	0.0442	28.0318
+order	portuguese_duarte_leal_conselheiro_ensinanca	23000	free 80:20	text	0.0074	0.1806	56.1	0.0007	0.0320	17.9483
+order	syriac_peshitta_new_testament	23000	free 80:20	text	0.0341	0.5779	116.2	0.0092	0.2461	49.2324
+order	oldnorse_brennu_njals_saga	23000	free 80:20	text	0.0087	0.2748	62.5	0.0008	0.0616	33.3421
+order	sanskrit_caraka_ayurvedadipika	23000	free 80:20	text	0.0006	0.0817	24.5	0.0000	0.0208	3.4289
+order	tibetan_kangyur_vinaya_vol1	23000	free 80:20	text	0.1406	1.1048	250.8	0.0506	0.5844	141.3965
+order	romani_bible_nt_kalderash	23000	free 80:20	text	0.0272	0.4422	108.1	0.0039	0.1463	38.9644
+order	vietnamese_bible_nt_1934	23000	free 80:20	text	0.0452	0.7305	129.6	0.0076	0.1681	34.5130
+order	zulu_bible_nt	23000	free 80:20	text	0.0123	0.7936	113.9	0.0022	0.2703	27.3433
+order	xhosa_bible_nt	23000	free 80:20	text	0.0208	0.8194	123.7	0.0007	0.2967	41.0577
+order	tamil_nalayira_divya_prabandham	23000	free 80:20	text	0.0013	0.3233	46.2	0.0002	0.1413	17.4023
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 50:50	list	0.0000	0.0000	-3.4			
+order	basque_axular_gero	23000	free 50:50	list	0.0000	0.0000	7.9			
+order	coptic_bohairic_new_testament	23000	free 50:50	list	0.0000	0.0000	7.0			
+order	georgian_rustaveli_vepkhistqaosani	23000	free 50:50	list	0.0000	0.0000	-3.0			
+order	hebrew_albo_ikkarim	23000	free 50:50	list	0.0000	0.0000	1.9			
+order	kannada_bible_nt_romanized	23000	free 50:50	list	0.0000	0.0000	1.6			
+order	maltese_leipzig_news_2020	23000	free 50:50	list	0.0000	0.0000	1.9			
+order	nahuatl_bible_nt_modern	23000	free 50:50	list	0.0000	0.0000	4.0			
+order	oldnorse_brennu_njals_saga	23000	free 50:50	list	0.0000	0.0000	0.5			
+order	romani_bible_nt_kalderash	23000	free 50:50	list	0.0000	0.0000	0.3			
+order	xhosa_bible_nt	23000	free 50:50	list	0.0000	0.0000	-1.4			
+order	tamil_nalayira_divya_prabandham	23000	free 50:50	list	0.0000	0.0000	-1.4			
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 50:50	planted 0.2	0.0041	0.1556	54.9			
+order	basque_axular_gero	23000	free 50:50	planted 0.2	0.0032	0.3135	43.6			
+order	coptic_bohairic_new_testament	23000	free 50:50	planted 0.2	0.0003	0.1738	28.0			
+order	georgian_rustaveli_vepkhistqaosani	23000	free 50:50	planted 0.2	0.0002	0.2581	18.0			
+order	hebrew_albo_ikkarim	23000	free 50:50	planted 0.2	0.0071	0.2408	49.2			
+order	kannada_bible_nt_romanized	23000	free 50:50	planted 0.2	0.0000	0.3184	40.2			
+order	maltese_leipzig_news_2020	23000	free 50:50	planted 0.2	0.0066	0.1797	42.0			
+order	nahuatl_bible_nt_modern	23000	free 50:50	planted 0.2	0.0000	0.1680	28.3			
+order	oldnorse_brennu_njals_saga	23000	free 50:50	planted 0.2	0.0043	0.1788	60.7			
+order	romani_bible_nt_kalderash	23000	free 50:50	planted 0.2	0.0076	0.1799	50.6			
+order	xhosa_bible_nt	23000	free 50:50	planted 0.2	0.0010	0.3189	30.5			
+order	tamil_nalayira_divya_prabandham	23000	free 50:50	planted 0.2	0.0000	0.2179	-0.6			
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 50:50	planted 0.5	0.0146	0.6212	192.1			
+order	basque_axular_gero	23000	free 50:50	planted 0.5	0.0279	0.9952	118.7			
+order	coptic_bohairic_new_testament	23000	free 50:50	planted 0.5	0.0116	0.6755	180.2			
+order	georgian_rustaveli_vepkhistqaosani	23000	free 50:50	planted 0.5	0.0171	1.4673	84.4			
+order	hebrew_albo_ikkarim	23000	free 50:50	planted 0.5	0.0435	1.1201	231.7			
+order	kannada_bible_nt_romanized	23000	free 50:50	planted 0.5	0.0030	1.5069	126.6			
+order	maltese_leipzig_news_2020	23000	free 50:50	planted 0.5	0.0119	0.6095	159.4			
+order	nahuatl_bible_nt_modern	23000	free 50:50	planted 0.5	0.0030	0.7562	159.4			
+order	oldnorse_brennu_njals_saga	23000	free 50:50	planted 0.5	0.0105	0.5683	169.9			
+order	romani_bible_nt_kalderash	23000	free 50:50	planted 0.5	0.0204	0.6513	207.5			
+order	xhosa_bible_nt	23000	free 50:50	planted 0.5	0.0116	1.6841	150.9			
+order	tamil_nalayira_divya_prabandham	23000	free 50:50	planted 0.5	0.0000	1.4522	13.1			
+order	aragonese_cuento_tristan_leonis	23000	free 50:50	text	0.0021	0.3245	65.1	0.0000	0.0831	29.1658
+order	amharic_bible_nt	23000	free 50:50	text	0.0010	0.1075	27.2	0.0003	0.0529	7.1917
+order	breton_sarmoniou_quere	23000	free 50:50	text	0.0068	0.2515	48.3	0.0012	0.0659	25.1727
+order	catalan_curial_e_guelfa	23000	free 50:50	text	0.0013	0.2420	60.5	0.0000	0.0413	14.0774
+order	albanian_bogdani_cuneus_prophetarum_1	23000	free 50:50	text	0.0024	0.2066	58.5	0.0000	0.0369	14.2438
+order	basque_axular_gero	23000	free 50:50	text	0.0000	0.2492	39.7	0.0000	0.0487	15.6322
+order	finnish_bible_nt_1938	23000	free 50:50	text	0.0015	0.6704	64.4	0.0000	0.2429	17.2864
+order	frm_cent_nouvelles_nouvelles_1	23000	free 50:50	text	0.0054	0.2039	52.4	0.0010	0.0482	19.8877
+order	greek_anna_comnena_alexiad	23000	free 50:50	text	0.0010	0.1623	8.9	0.0000	0.0069	9.5454
+order	hausa_bible_nt	23000	free 50:50	text	0.0180	0.5062	73.9	0.0015	0.1496	25.4072
+order	coptic_bohairic_new_testament	23000	free 50:50	text	0.0025	0.4667	104.0	0.0008	0.1546	35.7592
+order	irish_materia_medica_o_cuinn	23000	free 50:50	text	0.0111	0.4688	130.0	0.0037	0.1684	76.8151
+order	judeoarabic_maimonides_guide	23000	free 50:50	text	0.0271	0.3572	62.7	0.0007	0.0723	26.1585
+order	georgian_rustaveli_vepkhistqaosani	23000	free 50:50	text	0.0000	0.4729	11.3	0.0000	0.0923	8.9967
+order	latin_bacon_secretum_secretorum	23000	free 50:50	text	0.0002	0.2153	15.2	0.0000	0.0539	18.0726
+order	hebrew_albo_ikkarim	23000	free 50:50	text	0.0103	0.4708	89.2	0.0023	0.1225	18.5266
+order	lithuanian_bible_nt_modern	23000	free 50:50	text	0.0000	0.5135	41.2	0.0000	0.2186	16.2718
+order	maori_bible_nt	23000	free 50:50	text	0.0186	0.4807	97.1	0.0032	0.1444	46.8867
+order	me_alphabet_of_tales	23000	free 50:50	text	0.0056	0.2578	96.1	0.0012	0.0584	38.7033
+order	kannada_bible_nt_romanized	23000	free 50:50	text	0.0000	0.5487	82.8	0.0000	0.1488	17.9927
+order	northitalian_bolognese_mattiolo_cronaca	23000	free 50:50	text	0.0036	0.4404	98.3	0.0011	0.1660	47.0750
+order	maltese_leipzig_news_2020	23000	free 50:50	text	0.0004	0.2122	40.1	0.0000	0.0540	15.2355
+order	ocs_codex_marianus	23000	free 50:50	text	0.0011	0.2525	74.9	0.0000	0.0804	28.8297
+order	nahuatl_bible_nt_modern	23000	free 50:50	text	0.0009	0.3575	64.1	0.0000	0.1295	13.9711
+order	persian_abu_maali_kalila_dimna	23000	free 50:50	text	0.0030	0.1544	41.8	0.0000	0.0403	6.5582
+order	portuguese_duarte_leal_conselheiro_ensinanca	23000	free 50:50	text	0.0000	0.1801	38.5	0.0000	0.0313	13.7229
+order	syriac_peshitta_new_testament	23000	free 50:50	text	0.0098	0.5779	81.8	0.0003	0.2461	24.9183
+order	oldnorse_brennu_njals_saga	23000	free 50:50	text	0.0015	0.2748	44.1	0.0000	0.0616	18.8839
+order	sanskrit_caraka_ayurvedadipika	23000	free 50:50	text	0.0000	0.0817	13.6	0.0000	0.0208	1.0511
+order	tibetan_kangyur_vinaya_vol1	23000	free 50:50	text	0.0254	1.1048	169.8	0.0044	0.5844	83.5724
+order	romani_bible_nt_kalderash	23000	free 50:50	text	0.0016	0.4422	80.4	0.0001	0.1463	26.4005
+order	vietnamese_bible_nt_1934	23000	free 50:50	text	0.0053	0.7305	98.3	0.0000	0.1681	21.9646
+order	zulu_bible_nt	23000	free 50:50	text	0.0000	0.7936	74.9	0.0003	0.2703	21.0149
+order	xhosa_bible_nt	23000	free 50:50	text	0.0017	0.8194	90.3	0.0000	0.2967	14.8641
+order	tamil_nalayira_divya_prabandham	23000	free 50:50	text	0.0000	0.3233	36.4	0.0000	0.1413	8.0382
+order	albanian_bogdani_cuneus_prophetarum_1	11000	plain	list	0.0000	0.0000	-13.6			
+order	basque_axular_gero	11000	plain	list	0.0000	0.0000	-14.3			
+order	coptic_bohairic_new_testament	11000	plain	list	0.0000	0.0000	-10.4			
+order	georgian_rustaveli_vepkhistqaosani	11000	plain	list	0.0000	0.0000	-4.3			
+order	hebrew_albo_ikkarim	11000	plain	list	0.0000	0.0000	-6.0			
+order	kannada_bible_nt_romanized	11000	plain	list	0.0000	0.0000	10.2			
+order	maltese_leipzig_news_2020	11000	plain	list	0.0000	0.0000	-3.3			
+order	nahuatl_bible_nt_modern	11000	plain	list	0.0000	0.0000	2.7			
+order	oldnorse_brennu_njals_saga	11000	plain	list	0.0000	0.0000	0.9			
+order	romani_bible_nt_kalderash	11000	plain	list	0.0000	0.0000	-0.9			
+order	xhosa_bible_nt	11000	plain	list	0.0000	0.0000	-9.4			
+order	tamil_nalayira_divya_prabandham	11000	plain	list	0.0000	0.0000	-4.2			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	plain	planted 0.2	0.1181	0.1744	109.0			
+order	basque_axular_gero	11000	plain	planted 0.2	0.2166	0.2243	58.9			
+order	coptic_bohairic_new_testament	11000	plain	planted 0.2	0.1631	0.1811	62.4			
+order	georgian_rustaveli_vepkhistqaosani	11000	plain	planted 0.2	0.2043	0.2222	47.3			
+order	hebrew_albo_ikkarim	11000	plain	planted 0.2	0.1827	0.2043	141.6			
+order	kannada_bible_nt_romanized	11000	plain	planted 0.2	0.2872	0.2800	49.7			
+order	maltese_leipzig_news_2020	11000	plain	planted 0.2	0.1565	0.1928	86.1			
+order	nahuatl_bible_nt_modern	11000	plain	planted 0.2	0.1517	0.1738	56.5			
+order	oldnorse_brennu_njals_saga	11000	plain	planted 0.2	0.1104	0.1283	57.1			
+order	romani_bible_nt_kalderash	11000	plain	planted 0.2	0.1287	0.1494	84.8			
+order	xhosa_bible_nt	11000	plain	planted 0.2	0.2516	0.2444	52.8			
+order	tamil_nalayira_divya_prabandham	11000	plain	planted 0.2	0.1072	0.1119	6.2			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	plain	planted 0.5	0.5339	0.7849	259.0			
+order	basque_axular_gero	11000	plain	planted 0.5	0.8642	1.1562	233.5			
+order	coptic_bohairic_new_testament	11000	plain	planted 0.5	0.6707	0.8696	235.7			
+order	georgian_rustaveli_vepkhistqaosani	11000	plain	planted 0.5	1.1528	1.3689	193.0			
+order	hebrew_albo_ikkarim	11000	plain	planted 0.5	0.8810	1.1104	485.0			
+order	kannada_bible_nt_romanized	11000	plain	planted 0.5	1.2421	1.4118	177.5			
+order	maltese_leipzig_news_2020	11000	plain	planted 0.5	0.4989	0.6857	269.6			
+order	nahuatl_bible_nt_modern	11000	plain	planted 0.5	0.5415	0.7670	163.7			
+order	oldnorse_brennu_njals_saga	11000	plain	planted 0.5	0.5084	0.7417	218.9			
+order	romani_bible_nt_kalderash	11000	plain	planted 0.5	0.5308	0.6715	215.8			
+order	xhosa_bible_nt	11000	plain	planted 0.5	1.4142	1.5688	249.6			
+order	tamil_nalayira_divya_prabandham	11000	plain	planted 0.5	1.1515	1.2752	54.7			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	plain	text	0.1924	0.1968	178.8	0.0519	0.0457	49.9360
+order	amharic_bible_nt	11000	plain	text	0.1184	0.1396	140.3	0.0554	0.0581	56.7449
+order	aragonese_cuento_tristan_leonis	11000	plain	text	0.2455	0.2702	155.0	0.0461	0.0485	57.0079
+order	breton_sarmoniou_quere	11000	plain	text	0.1682	0.1948	131.9	0.0332	0.0512	55.1015
+order	catalan_curial_e_guelfa	11000	plain	text	0.1713	0.1965	128.4	0.0254	0.0247	35.4900
+order	basque_axular_gero	11000	plain	text	0.1851	0.2075	102.2	0.0347	0.0325	46.2049
+order	finnish_bible_nt_1938	11000	plain	text	0.4304	0.4650	117.7	0.1393	0.1294	54.4941
+order	frm_cent_nouvelles_nouvelles_1	11000	plain	text	0.1374	0.1630	109.5	0.0374	0.0405	43.3463
+order	greek_anna_comnena_alexiad	11000	plain	text	0.1181	0.1116	43.3	0.0019	0.0015	-0.1151
+order	coptic_bohairic_new_testament	11000	plain	text	0.3159	0.3321	231.4	0.1012	0.1104	105.7682
+order	hausa_bible_nt	11000	plain	text	0.4159	0.4134	150.6	0.0992	0.0858	59.2570
+order	irish_materia_medica_o_cuinn	11000	plain	text	0.3358	0.4602	260.4	0.1164	0.1468	136.7366
+order	georgian_rustaveli_vepkhistqaosani	11000	plain	text	0.8996	0.9599	97.9	0.2118	0.2201	64.3267
+order	judeoarabic_maimonides_guide	11000	plain	text	0.3068	0.3277	190.0	0.0578	0.0566	84.1502
+order	latin_bacon_secretum_secretorum	11000	plain	text	0.1714	0.1775	78.4	0.0324	0.0376	37.2030
+order	lithuanian_bible_nt_modern	11000	plain	text	0.2599	0.3012	93.7	0.0827	0.0912	40.9171
+order	hebrew_albo_ikkarim	11000	plain	text	0.3697	0.4382	291.4	0.0889	0.1030	103.3403
+order	maori_bible_nt	11000	plain	text	0.3702	0.3760	160.8	0.1289	0.0966	89.2098
+order	me_alphabet_of_tales	11000	plain	text	0.1855	0.2283	194.2	0.0471	0.0520	81.2823
+order	northitalian_bolognese_mattiolo_cronaca	11000	plain	text	0.3637	0.4207	211.1	0.1499	0.1577	107.9184
+order	kannada_bible_nt_romanized	11000	plain	text	0.3288	0.3397	161.6	0.0914	0.0906	57.7801
+order	maltese_leipzig_news_2020	11000	plain	text	0.1287	0.1959	112.5	0.0381	0.0380	42.1313
+order	ocs_codex_marianus	11000	plain	text	0.1988	0.2168	207.4	0.0676	0.0730	95.5590
+order	nahuatl_bible_nt_modern	11000	plain	text	0.2628	0.3489	114.0	0.0966	0.1183	43.3320
+order	persian_abu_maali_kalila_dimna	11000	plain	text	0.1037	0.1106	140.8	0.0151	0.0144	46.9095
+order	portuguese_duarte_leal_conselheiro_ensinanca	11000	plain	text	0.1342	0.1429	82.0	0.0250	0.0238	20.2760
+order	syriac_peshitta_new_testament	11000	plain	text	0.3324	0.3343	193.9	0.0939	0.0871	69.2546
+order	oldnorse_brennu_njals_saga	11000	plain	text	0.1862	0.2193	101.3	0.0524	0.0506	41.5723
+order	sanskrit_caraka_ayurvedadipika	11000	plain	text	0.0755	0.0777	38.7	0.0125	0.0131	14.3026
+order	tibetan_kangyur_vinaya_vol1	11000	plain	text	1.0234	1.2675	414.1	0.5187	0.5976	304.4405
+order	romani_bible_nt_kalderash	11000	plain	text	0.3208	0.3637	161.7	0.1042	0.1049	69.5679
+order	vietnamese_bible_nt_1934	11000	plain	text	0.5815	0.6820	204.3	0.1269	0.1472	75.2804
+order	zulu_bible_nt	11000	plain	text	0.4115	0.4214	157.9	0.1160	0.1105	58.7831
+order	xhosa_bible_nt	11000	plain	text	0.4115	0.4371	170.9	0.1327	0.1301	59.9738
+order	tamil_nalayira_divya_prabandham	11000	plain	text	0.1414	0.1432	50.7	0.0382	0.0399	15.5057
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 80:20	list	0.0000	0.0000	-3.1			
+order	basque_axular_gero	11000	free 80:20	list	0.0000	0.0000	-4.3			
+order	coptic_bohairic_new_testament	11000	free 80:20	list	0.0000	0.0000	-6.6			
+order	georgian_rustaveli_vepkhistqaosani	11000	free 80:20	list	0.0000	0.0000	-2.3			
+order	hebrew_albo_ikkarim	11000	free 80:20	list	0.0000	0.0000	0.7			
+order	kannada_bible_nt_romanized	11000	free 80:20	list	0.0000	0.0000	4.7			
+order	maltese_leipzig_news_2020	11000	free 80:20	list	0.0000	0.0000	-5.3			
+order	nahuatl_bible_nt_modern	11000	free 80:20	list	0.0000	0.0000	5.3			
+order	oldnorse_brennu_njals_saga	11000	free 80:20	list	0.0000	0.0000	-6.9			
+order	romani_bible_nt_kalderash	11000	free 80:20	list	0.0000	0.0000	-8.0			
+order	xhosa_bible_nt	11000	free 80:20	list	0.0000	0.0000	-2.3			
+order	tamil_nalayira_divya_prabandham	11000	free 80:20	list	0.0000	0.0000	7.3			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 80:20	planted 0.2	0.0114	0.1181	71.6			
+order	basque_axular_gero	11000	free 80:20	planted 0.2	0.0083	0.2166	36.2			
+order	coptic_bohairic_new_testament	11000	free 80:20	planted 0.2	0.0108	0.1631	35.6			
+order	georgian_rustaveli_vepkhistqaosani	11000	free 80:20	planted 0.2	0.0097	0.2043	23.4			
+order	hebrew_albo_ikkarim	11000	free 80:20	planted 0.2	0.0210	0.1827	62.7			
+order	kannada_bible_nt_romanized	11000	free 80:20	planted 0.2	0.0034	0.2872	25.6			
+order	maltese_leipzig_news_2020	11000	free 80:20	planted 0.2	0.0115	0.1565	57.8			
+order	nahuatl_bible_nt_modern	11000	free 80:20	planted 0.2	0.0010	0.1517	47.2			
+order	oldnorse_brennu_njals_saga	11000	free 80:20	planted 0.2	0.0119	0.1104	34.9			
+order	romani_bible_nt_kalderash	11000	free 80:20	planted 0.2	0.0231	0.1287	66.1			
+order	xhosa_bible_nt	11000	free 80:20	planted 0.2	0.0043	0.2516	31.8			
+order	tamil_nalayira_divya_prabandham	11000	free 80:20	planted 0.2	0.0000	0.1072	8.8			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 80:20	planted 0.5	0.0713	0.5339	173.1			
+order	basque_axular_gero	11000	free 80:20	planted 0.5	0.0474	0.8449	158.9			
+order	coptic_bohairic_new_testament	11000	free 80:20	planted 0.5	0.0336	0.6707	134.8			
+order	georgian_rustaveli_vepkhistqaosani	11000	free 80:20	planted 0.5	0.0506	1.1528	107.6			
+order	hebrew_albo_ikkarim	11000	free 80:20	planted 0.5	0.1653	0.8810	267.5			
+order	kannada_bible_nt_romanized	11000	free 80:20	planted 0.5	0.0276	1.2421	131.9			
+order	maltese_leipzig_news_2020	11000	free 80:20	planted 0.5	0.0615	0.4989	155.7			
+order	nahuatl_bible_nt_modern	11000	free 80:20	planted 0.5	0.0181	0.5415	131.8			
+order	oldnorse_brennu_njals_saga	11000	free 80:20	planted 0.5	0.0463	0.5084	152.9			
+order	romani_bible_nt_kalderash	11000	free 80:20	planted 0.5	0.0527	0.5308	161.7			
+order	xhosa_bible_nt	11000	free 80:20	planted 0.5	0.0356	1.4142	167.6			
+order	tamil_nalayira_divya_prabandham	11000	free 80:20	planted 0.5	0.0010	1.1515	24.5			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 80:20	text	0.0178	0.1924	85.1	0.0026	0.0519	18.3735
+order	amharic_bible_nt	11000	free 80:20	text	0.0037	0.0757	43.8	0.0021	0.0297	12.9110
+order	aragonese_cuento_tristan_leonis	11000	free 80:20	text	0.0082	0.2455	75.3	0.0009	0.0461	26.1028
+order	breton_sarmoniou_quere	11000	free 80:20	text	0.0218	0.1462	64.3	0.0033	0.0273	21.0876
+order	catalan_curial_e_guelfa	11000	free 80:20	text	0.0079	0.1713	59.1	0.0004	0.0254	28.5254
+order	basque_axular_gero	11000	free 80:20	text	0.0036	0.1851	43.2	0.0000	0.0347	18.4357
+order	finnish_bible_nt_1938	11000	free 80:20	text	0.0093	0.4304	70.8	0.0029	0.1393	30.4539
+order	frm_cent_nouvelles_nouvelles_1	11000	free 80:20	text	0.0132	0.1374	45.1	0.0006	0.0374	15.3647
+order	greek_anna_comnena_alexiad	11000	free 80:20	text	0.0019	0.1181	11.3	0.0000	0.0019	-2.8075
+order	coptic_bohairic_new_testament	11000	free 80:20	text	0.0172	0.3159	113.8	0.0017	0.1012	38.4205
+order	hausa_bible_nt	11000	free 80:20	text	0.0389	0.4159	92.7	0.0031	0.0992	24.3996
+order	irish_materia_medica_o_cuinn	11000	free 80:20	text	0.0307	0.2866	147.7	0.0080	0.0917	77.3755
+order	georgian_rustaveli_vepkhistqaosani	11000	free 80:20	text	0.0097	0.8996	22.2	0.0005	0.2118	12.9091
+order	judeoarabic_maimonides_guide	11000	free 80:20	text	0.0591	0.3068	77.0	0.0042	0.0578	34.9084
+order	latin_bacon_secretum_secretorum	11000	free 80:20	text	0.0021	0.1714	39.5	0.0000	0.0324	22.1106
+order	lithuanian_bible_nt_modern	11000	free 80:20	text	0.0023	0.2425	43.7	0.0003	0.0723	12.6414
+order	hebrew_albo_ikkarim	11000	free 80:20	text	0.0354	0.3697	129.6	0.0029	0.0889	31.3392
+order	maori_bible_nt	11000	free 80:20	text	0.0330	0.3702	100.8	0.0093	0.1289	54.5130
+order	me_alphabet_of_tales	11000	free 80:20	text	0.0249	0.1855	103.3	0.0052	0.0471	49.1924
+order	northitalian_bolognese_mattiolo_cronaca	11000	free 80:20	text	0.0112	0.3637	119.7	0.0052	0.1499	55.9906
+order	kannada_bible_nt_romanized	11000	free 80:20	text	0.0025	0.3288	89.3	0.0000	0.0914	30.5352
+order	maltese_leipzig_news_2020	11000	free 80:20	text	0.0061	0.1287	41.1	0.0006	0.0381	12.9738
+order	ocs_codex_marianus	11000	free 80:20	text	0.0119	0.1658	82.2	0.0017	0.0456	43.2668
+order	nahuatl_bible_nt_modern	11000	free 80:20	text	0.0047	0.2628	71.5	0.0012	0.0966	18.4040
+order	persian_abu_maali_kalila_dimna	11000	free 80:20	text	0.0066	0.1007	61.0	0.0015	0.0128	26.7602
+order	portuguese_duarte_leal_conselheiro_ensinanca	11000	free 80:20	text	0.0015	0.1342	39.8	0.0001	0.0250	18.8356
+order	syriac_peshitta_new_testament	11000	free 80:20	text	0.0276	0.3324	97.0	0.0043	0.0939	33.3012
+order	oldnorse_brennu_njals_saga	11000	free 80:20	text	0.0054	0.1862	50.1	0.0005	0.0524	28.1688
+order	sanskrit_caraka_ayurvedadipika	11000	free 80:20	text	0.0007	0.0755	11.4	0.0000	0.0125	8.1366
+order	tibetan_kangyur_vinaya_vol1	11000	free 80:20	text	0.1032	1.0234	220.8	0.0367	0.5187	126.0676
+order	romani_bible_nt_kalderash	11000	free 80:20	text	0.0120	0.3208	80.7	0.0033	0.1042	36.9834
+order	vietnamese_bible_nt_1934	11000	free 80:20	text	0.0217	0.5815	110.6	0.0035	0.1269	29.1050
+order	zulu_bible_nt	11000	free 80:20	text	0.0059	0.4115	95.9	0.0019	0.1160	11.3762
+order	xhosa_bible_nt	11000	free 80:20	text	0.0120	0.4115	107.6	0.0000	0.1327	36.4089
+order	tamil_nalayira_divya_prabandham	11000	free 80:20	text	0.0000	0.1414	22.9	0.0000	0.0382	12.2132
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 50:50	list	0.0000	0.0000	5.4			
+order	basque_axular_gero	11000	free 50:50	list	0.0000	0.0000	-7.8			
+order	coptic_bohairic_new_testament	11000	free 50:50	list	0.0000	0.0000	-0.1			
+order	georgian_rustaveli_vepkhistqaosani	11000	free 50:50	list	0.0000	0.0000	0.6			
+order	hebrew_albo_ikkarim	11000	free 50:50	list	0.0000	0.0000	5.9			
+order	kannada_bible_nt_romanized	11000	free 50:50	list	0.0000	0.0000	-5.1			
+order	maltese_leipzig_news_2020	11000	free 50:50	list	0.0000	0.0000	-0.7			
+order	nahuatl_bible_nt_modern	11000	free 50:50	list	0.0000	0.0000	-4.7			
+order	oldnorse_brennu_njals_saga	11000	free 50:50	list	0.0000	0.0000	-0.5			
+order	romani_bible_nt_kalderash	11000	free 50:50	list	0.0000	0.0000	1.2			
+order	xhosa_bible_nt	11000	free 50:50	list	0.0000	0.0000	-1.4			
+order	tamil_nalayira_divya_prabandham	11000	free 50:50	list	0.0000	0.0000	1.0			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 50:50	planted 0.2	0.0013	0.1181	46.3			
+order	basque_axular_gero	11000	free 50:50	planted 0.2	0.0000	0.1734	22.4			
+order	coptic_bohairic_new_testament	11000	free 50:50	planted 0.2	0.0021	0.1071	31.7			
+order	georgian_rustaveli_vepkhistqaosani	11000	free 50:50	planted 0.2	0.0000	0.2043	6.7			
+order	hebrew_albo_ikkarim	11000	free 50:50	planted 0.2	0.0033	0.1827	39.4			
+order	kannada_bible_nt_romanized	11000	free 50:50	planted 0.2	0.0000	0.2872	22.7			
+order	maltese_leipzig_news_2020	11000	free 50:50	planted 0.2	0.0017	0.1565	27.4			
+order	nahuatl_bible_nt_modern	11000	free 50:50	planted 0.2	0.0000	0.1517	22.7			
+order	oldnorse_brennu_njals_saga	11000	free 50:50	planted 0.2	0.0009	0.1104	19.7			
+order	romani_bible_nt_kalderash	11000	free 50:50	planted 0.2	0.0049	0.1287	41.2			
+order	xhosa_bible_nt	11000	free 50:50	planted 0.2	0.0005	0.2516	22.8			
+order	tamil_nalayira_divya_prabandham	11000	free 50:50	planted 0.2	0.0000	0.1072	0.7			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 50:50	planted 0.5	0.0200	0.5339	139.6			
+order	basque_axular_gero	11000	free 50:50	planted 0.5	0.0118	0.6973	115.7			
+order	coptic_bohairic_new_testament	11000	free 50:50	planted 0.5	0.0038	0.6707	110.6			
+order	georgian_rustaveli_vepkhistqaosani	11000	free 50:50	planted 0.5	0.0061	1.1528	56.7			
+order	hebrew_albo_ikkarim	11000	free 50:50	planted 0.5	0.0385	0.7053	161.9			
+order	kannada_bible_nt_romanized	11000	free 50:50	planted 0.5	0.0011	1.2421	105.4			
+order	maltese_leipzig_news_2020	11000	free 50:50	planted 0.5	0.0219	0.4989	109.2			
+order	nahuatl_bible_nt_modern	11000	free 50:50	planted 0.5	0.0038	0.5415	106.2			
+order	oldnorse_brennu_njals_saga	11000	free 50:50	planted 0.5	0.0037	0.5084	125.7			
+order	romani_bible_nt_kalderash	11000	free 50:50	planted 0.5	0.0096	0.5308	127.6			
+order	xhosa_bible_nt	11000	free 50:50	planted 0.5	0.0033	1.4142	121.9			
+order	tamil_nalayira_divya_prabandham	11000	free 50:50	planted 0.5	0.0000	1.1515	8.4			
+order	albanian_bogdani_cuneus_prophetarum_1	11000	free 50:50	text	0.0000	0.1924	55.8	0.0004	0.0519	11.3851
+order	amharic_bible_nt	11000	free 50:50	text	0.0006	0.0487	15.9	0.0000	0.0222	4.4154
+order	aragonese_cuento_tristan_leonis	11000	free 50:50	text	0.0009	0.2455	50.8	0.0000	0.0461	15.3766
+order	breton_sarmoniou_quere	11000	free 50:50	text	0.0017	0.1254	34.1	0.0000	0.0229	10.7143
+order	catalan_curial_e_guelfa	11000	free 50:50	text	0.0011	0.1713	39.2	0.0000	0.0254	8.7530
+order	basque_axular_gero	11000	free 50:50	text	0.0000	0.1747	30.0	0.0000	0.0352	18.5557
+order	finnish_bible_nt_1938	11000	free 50:50	text	0.0023	0.4304	44.5	0.0000	0.1393	24.6973
+order	frm_cent_nouvelles_nouvelles_1	11000	free 50:50	text	0.0013	0.0996	25.8	0.0008	0.0290	10.4668
+order	greek_anna_comnena_alexiad	11000	free 50:50	text	0.0000	0.1181	-1.2	0.0000	0.0019	5.4019
+order	coptic_bohairic_new_testament	11000	free 50:50	text	0.0029	0.2020	63.8	0.0001	0.0595	23.5616
+order	hausa_bible_nt	11000	free 50:50	text	0.0057	0.4159	46.8	0.0002	0.0992	24.0355
+order	irish_materia_medica_o_cuinn	11000	free 50:50	text	0.0031	0.3358	88.4	0.0015	0.1164	43.3129
+order	georgian_rustaveli_vepkhistqaosani	11000	free 50:50	text	0.0002	0.8996	10.2	0.0000	0.2118	8.2161
+order	judeoarabic_maimonides_guide	11000	free 50:50	text	0.0323	0.3068	34.3	0.0004	0.0578	28.1114
+order	latin_bacon_secretum_secretorum	11000	free 50:50	text	0.0000	0.1714	13.4	0.0000	0.0324	20.0946
+order	lithuanian_bible_nt_modern	11000	free 50:50	text	0.0000	0.2284	35.8	0.0000	0.0700	7.6064
+order	hebrew_albo_ikkarim	11000	free 50:50	text	0.0073	0.3168	54.6	0.0035	0.0801	3.4344
+order	maori_bible_nt	11000	free 50:50	text	0.0108	0.3702	75.6	0.0044	0.1289	34.1441
+order	me_alphabet_of_tales	11000	free 50:50	text	0.0029	0.1855	61.3	0.0013	0.0471	17.3492
+order	northitalian_bolognese_mattiolo_cronaca	11000	free 50:50	text	0.0007	0.3691	73.9	0.0008	0.1463	28.3707
+order	kannada_bible_nt_romanized	11000	free 50:50	text	0.0000	0.3288	57.9	0.0000	0.0914	16.6805
+order	maltese_leipzig_news_2020	11000	free 50:50	text	0.0006	0.1287	27.4	0.0000	0.0381	16.0338
+order	ocs_codex_marianus	11000	free 50:50	text	0.0000	0.1400	53.0	0.0000	0.0514	24.9281
+order	nahuatl_bible_nt_modern	11000	free 50:50	text	0.0017	0.2628	47.3	0.0000	0.0966	17.6594
+order	persian_abu_maali_kalila_dimna	11000	free 50:50	text	0.0001	0.0884	23.7	0.0000	0.0151	0.3375
+order	portuguese_duarte_leal_conselheiro_ensinanca	11000	free 50:50	text	0.0000	0.1342	23.9	0.0000	0.0250	-1.9235
+order	syriac_peshitta_new_testament	11000	free 50:50	text	0.0048	0.3324	54.0	0.0000	0.0939	11.4804
+order	oldnorse_brennu_njals_saga	11000	free 50:50	text	0.0003	0.1862	35.9	0.0000	0.0524	6.8693
+order	sanskrit_caraka_ayurvedadipika	11000	free 50:50	text	0.0000	0.0755	4.8	0.0000	0.0125	4.9619
+order	tibetan_kangyur_vinaya_vol1	11000	free 50:50	text	0.0102	1.0234	139.5	0.0051	0.5187	69.0861
+order	romani_bible_nt_kalderash	11000	free 50:50	text	0.0000	0.3208	52.5	0.0007	0.1042	20.9648
+order	vietnamese_bible_nt_1934	11000	free 50:50	text	0.0000	0.5815	74.9	0.0000	0.1269	17.3053
+order	zulu_bible_nt	11000	free 50:50	text	0.0000	0.4115	61.5	0.0000	0.1160	13.8399
+order	xhosa_bible_nt	11000	free 50:50	text	0.0000	0.4115	63.0	0.0000	0.1327	6.0409
+order	tamil_nalayira_divya_prabandham	11000	free 50:50	text	0.0000	0.1414	16.0	0.0000	0.0382	0.1451
+order	Voynich hand 1		raw	text	0.0020	0.0011	17.0	0.0000	0.0000	23.0510
+order	Voynich hand 1		raw	shuffled in line	0.0000	0.0000	14.6	0.0000	0.0000	4.4272
+order	Voynich hand 1		raw	shuffled in line	0.0005	0.0000	3.7	0.0000	0.0000	8.4421
+order	Voynich hand 1		raw	shuffled in line	0.0000	0.0000	16.2	0.0000	0.0000	13.1606
+order	Voynich hand 1		raw	shuffled in line	0.0000	0.0000	6.7	0.0000	0.0000	17.1614
+order	Voynich hand 1		raw	shuffled in line	0.0000	0.0000	18.4	0.0000	0.0000	9.4639
+order	Voynich hand 1		raw	shuffled in line	0.0000	0.0000	19.2	0.0000	0.0000	3.4430
+order	Voynich hand 1		raw	list	0.0000	0.0000	-5.2			
+order	Voynich hand 1		raw	list	0.0000	0.0000	-2.9			
+order	Voynich hand 1		raw	list	0.0000	0.0000	0.4			
+order	Voynich hand 1		raw	list	0.0000	0.0000	7.7			
+order	Voynich hand 1		raw	list	0.0000	0.0000	-4.6			
+order	Voynich hand 1		raw	list	0.0000	0.0000	4.3			
+order	Voynich hand 1		raw	planted 0.5	0.8499	0.8295	121.7			
+order	Voynich hand 1		raw	planted 0.5	1.0528	1.0440	161.1			
+order	Voynich hand 1		raw	planted 0.5	0.7792	0.7038	121.7			
+order	Voynich hand 1		raw	planted 0.2	0.2340	0.2143	32.4			
+order	Voynich hand 1		raw	planted 0.2	0.2019	0.1817	27.2			
+order	Voynich hand 1		raw	planted 0.2	0.2302	0.2155	32.3			
+order	Voynich hand 1		raw	planted 0.1	0.0653	0.0534	12.6			
+order	Voynich hand 1		raw	planted 0.1	0.0527	0.0503	9.0			
+order	Voynich hand 1		raw	planted 0.1	0.0513	0.0359	7.9			
+order	Voynich hand 1		raw	planted 0.05	0.0074	0.0062	1.6			
+order	Voynich hand 1		raw	planted 0.05	0.0143	0.0121	7.7			
+order	Voynich hand 1		raw	planted 0.05	0.0066	0.0055	-2.2			
+order	Voynich hand 2		raw	text	0.0002	0.0006	11.6	0.0000	0.0000	10.9046
+order	Voynich hand 2		raw	shuffled in line	0.0005	0.0004	12.6	0.0000	0.0000	2.5033
+order	Voynich hand 2		raw	shuffled in line	0.0000	0.0000	12.3	0.0000	0.0002	2.3177
+order	Voynich hand 2		raw	shuffled in line	0.0006	0.0006	9.2	0.0001	0.0000	5.9866
+order	Voynich hand 2		raw	shuffled in line	0.0000	0.0000	0.3	0.0000	0.0009	11.0490
+order	Voynich hand 2		raw	shuffled in line	0.0000	0.0005	2.0	0.0000	0.0006	3.9524
+order	Voynich hand 2		raw	shuffled in line	0.0000	0.0000	1.9	0.0000	0.0000	-0.0758
+order	Voynich hand 2		raw	list	0.0000	0.0000	-2.2			
+order	Voynich hand 2		raw	list	0.0000	0.0000	-6.2			
+order	Voynich hand 2		raw	list	0.0000	0.0000	1.5			
+order	Voynich hand 2		raw	list	0.0000	0.0000	2.9			
+order	Voynich hand 2		raw	list	0.0000	0.0000	3.3			
+order	Voynich hand 2		raw	list	0.0000	0.0000	-0.7			
+order	Voynich hand 2		raw	planted 0.5	1.0010	0.8308	124.6			
+order	Voynich hand 2		raw	planted 0.5	1.1333	1.0322	99.5			
+order	Voynich hand 2		raw	planted 0.5	1.0761	0.7526	140.4			
+order	Voynich hand 2		raw	planted 0.2	0.2466	0.1704	29.2			
+order	Voynich hand 2		raw	planted 0.2	0.2273	0.1588	27.4			
+order	Voynich hand 2		raw	planted 0.2	0.2405	0.1593	36.1			
+order	Voynich hand 2		raw	planted 0.1	0.0480	0.0229	12.4			
+order	Voynich hand 2		raw	planted 0.1	0.0652	0.0349	4.6			
+order	Voynich hand 2		raw	planted 0.1	0.0513	0.0324	15.6			
+order	Voynich hand 2		raw	planted 0.05	0.0090	0.0023	2.3			
+order	Voynich hand 2		raw	planted 0.05	0.0058	0.0032	2.0			
+order	Voynich hand 2		raw	planted 0.05	0.0080	0.0056	5.0			
+order	Voynich hand 3		raw	text	0.0015	0.0015	25.8	0.0000	0.0000	4.4371
+order	Voynich hand 3		raw	shuffled in line	0.0000	0.0000	6.9	0.0000	0.0000	13.7485
+order	Voynich hand 3		raw	shuffled in line	0.0000	0.0000	2.1	0.0000	0.0000	5.5490
+order	Voynich hand 3		raw	shuffled in line	0.0000	0.0000	0.3	0.0002	0.0000	5.2632
+order	Voynich hand 3		raw	shuffled in line	0.0000	0.0000	13.0	0.0000	0.0000	3.9773
+order	Voynich hand 3		raw	shuffled in line	0.0000	0.0000	1.3	0.0000	0.0000	12.7998
+order	Voynich hand 3		raw	shuffled in line	0.0004	0.0000	11.1	0.0000	0.0001	0.8820
+order	Voynich hand 3		raw	list	0.0000	0.0000	1.2			
+order	Voynich hand 3		raw	list	0.0000	0.0000	2.0			
+order	Voynich hand 3		raw	list	0.0000	0.0000	-2.5			
+order	Voynich hand 3		raw	list	0.0000	0.0000	0.5			
+order	Voynich hand 3		raw	list	0.0000	0.0000	-6.2			
+order	Voynich hand 3		raw	list	0.0000	0.0000	-4.0			
+order	Voynich hand 3		raw	planted 0.5	1.5393	1.2791	160.0			
+order	Voynich hand 3		raw	planted 0.5	1.3773	1.1919	119.9			
+order	Voynich hand 3		raw	planted 0.5	1.5299	1.3280	138.5			
+order	Voynich hand 3		raw	planted 0.2	0.2735	0.2171	26.0			
+order	Voynich hand 3		raw	planted 0.2	0.2319	0.1590	24.4			
+order	Voynich hand 3		raw	planted 0.2	0.2776	0.2172	25.9			
+order	Voynich hand 3		raw	planted 0.1	0.0785	0.0473	3.7			
+order	Voynich hand 3		raw	planted 0.1	0.0733	0.0515	7.9			
+order	Voynich hand 3		raw	planted 0.1	0.0750	0.0594	10.1			
+order	Voynich hand 3		raw	planted 0.05	0.0088	0.0065	0.7			
+order	Voynich hand 3		raw	planted 0.05	0.0087	0.0031	-2.6			
+order	Voynich hand 3		raw	planted 0.05	0.0079	0.0057	1.9			
+question	hand	beyond seam	two apart	shuffled mean	shuffled sd	shuffled highest
+seam	1	17.3	25.7	11.5	5.2	25.7
+seam	2	11.8	9.5	5.5	3.8	15.3
+seam	3	25.9	7.1	8.2	4.0	16.6

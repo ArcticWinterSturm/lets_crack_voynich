@@ -1,0 +1,231 @@
+  Voynich A: {'edges': {'first bare': 0.22542901716068642, 'inside bare': 0.5193254554406697, 'last no e': 0.8712871287128713, 'inside no e': 0.7389217134416544, 'last m': 0.11089108910891089, 'inside m': 0.017848350566223536, 'paragraph p t': 0.8162393162393162, 'same below': 0.3943314849044979}, 'binding': 0.34652897301534835}
+  Voynich B: {'edges': {'first bare': 0.21181262729124237, 'inside bare': 0.4746183100920465, 'last no e': 0.7570436913025724, 'inside no e': 0.5394918150250786, 'last m': 0.180481829318089, 'inside m': 0.005622002976354517, 'paragraph p t': 0.8442622950819673, 'same below': 0.6747188671386922}, 'binding': 0.3242016563115679}
+  own: {'1': {'sheet rank': 0.6969382511068943, 'sheet top': 0.7137096774193549, 'sheet sorted': 0.05055028943380464, 'sheet bits': 0.10995854843467179, 'front held': 0.006825162097599827, 'seam bits': 0.1357358886684533, 'e back bits': 0.11899447314280714, 'e polar': 0.28330186700230753, 'cells used': 0.4602076124567474, 'in closed cells': 0.03513654548617151, 'word sheet bits': 0.06309496843492735, 'label same first': 0.33190887629253046, 'label o': 0.5364806866952789, 'label o before tall': 0.8, 'label first to page fashion': 0.0361492328600595}, '2': {'sheet rank': 0.6753870888818986, 'sheet top': 0.5632798573975044, 'sheet sorted': 0.06420315981627005, 'sheet bits': 0.1539242780777842, 'front held': -0.0016082791413187941, 'seam bits': 0.26021254603173205, 'e back bits': 0.41878745199903983, 'e polar': 0.6639102185469581, 'cells used': 0.4002306805074971, 'in closed cells': 0.018818849449204405, 'word sheet bits': 0.10977701077641377, 'label same first': 0.5275132275132275, 'label o': 0.6422018348623854, 'label o before tall': 0.896551724137931, 'label first to page fashion': 0.044078732133581974}, '3': {'sheet rank': 0.6667181887770123, 'sheet top': 0.2957957957957958, 'sheet sorted': 0.04379953059514409, 'sheet bits': 0.14662606534789863, 'front held': 0.011541396413582594, 'seam bits': 0.2431479946609577, 'e back bits': 0.41039557977358854, 'e polar': 0.6949229374433363, 'cells used': 0.45790080738177624, 'in closed cells': 0.03923125794155019, 'word sheet bits': 0.1498719190712734}}
+  sheet: {'rows': ['', 'k', 'ch', 't', 'sh', 'kch', 'tch', 'cth', 'pch', 'ckh', 'chckh', 'p', 'ksh', 'chcth', 'tsh', 'chk', 'cph', 'fch', 'shckh', 'cht'], 'columns': [('', 'aiin'), ('e', 'dy'), ('', 'y'), ('', 'ar'), ('', 'ol'), ('e', 'y'), ('ee', 'y'), ('', 'al'), ('', 'ain'), ('', ''), ('', 'or'), ('ee', 'dy'), ('', 'l'), ('e', 'ol'), ('', 'dy'), ('', 'r'), ('', 'o'), ('', 'am'), ('', 'air'), ('', 'ody'), ('e', 'ody'), ('e', 'or'), ('e', 'o'), ('', 'aly'), ('e', 'ar'), ('ee', 'o'), ('', 'oiin'), ('', 'os'), ('ee', 'ody'), ('ee', 's'), ('ee', 'ol'), ('', 'aiiin'), ('e', 'os'), ('', 'ly'), ('', 'od'), ('', 'an'), ('e', 'd'), ('e', 'al'), ('ee', 'or'), ('e', 's'), ('', 'ary'), ('', 'aiir'), ('', 'd'), ('', 's'), ('', 'om'), ('', 'oly'), ('ee', 'd'), ('', 'iin'), ('', 'oy'), ('e', 'od'), ('', 'a'), ('', 'ory'), ('e', ''), ('', 'as'), ('e', 'aiin'), ('ee', 'ar'), ('', 'ry'), ('', 'm'), ('', 'aim'), ('ee', 'os')], 'open': 514, 'prefixes': ['l', 'ol', 'r', 'al', 'or'], 'ring': ['', '', '', '', '', '', '', '', 'k', 'k', 'k', 'k', 'k', 'ch', 'ch', 'ch', 't', 't', 'sh', 'kch', 'tch', 'cth', 'pch', 'ckh', 'chckh', 'p', 'ksh', 'chcth', 'tsh', 'chk', 'cph', 'fch', 'shckh', 'cht']}
+  150 runs to do, 0 kept
+  S1 albanian_buzuku_meshari                    facts 14 word gain 0.005 four 45% kinds 2129
+  S2 albanian_buzuku_meshari                    facts 11 word gain 0.359 four 39% kinds 2243
+  S1 aljamiado_alcoran_toledo_1606_latin        facts 15 word gain 0.000 four 55% kinds 1795
+  S3 albanian_buzuku_meshari                    facts 11 word gain 0.143 four 19% kinds 2623
+  S2 aljamiado_alcoran_toledo_1606_latin        facts 11 word gain 0.281 four 48% kinds 1892
+  S3 aljamiado_alcoran_toledo_1606_latin        facts 12 word gain 0.168 four 25% kinds 2253
+  S1 aragonese_cuento_tristan_leonis            facts 12 word gain 0.001 four 46% kinds 2031
+  S2 aragonese_cuento_tristan_leonis            facts 11 word gain 0.236 four 46% kinds 1855
+  S1 basque_axular_gero                         facts 10 word gain 0.000 four 29% kinds 2206
+  S3 aragonese_cuento_tristan_leonis            facts 12 word gain 0.071 four 19% kinds 2732
+  S2 basque_axular_gero                         facts 13 word gain 0.081 four 29% kinds 1941
+  S3 basque_axular_gero                         facts 10 word gain 0.027 four 16% kinds 3000
+  S1 berber_kabyle_new_testament                facts 13 word gain 0.000 four 44% kinds 1802
+  S2 berber_kabyle_new_testament                facts 10 word gain 0.319 four 42% kinds 1761
+  S3 berber_kabyle_new_testament                facts 12 word gain 0.133 four 21% kinds 2273
+  S1 breton_sarmoniou_quere                     facts 12 word gain 0.000 four 41% kinds 2116
+  S2 breton_sarmoniou_quere                     facts 11 word gain 0.260 four 41% kinds 1900
+  S3 breton_sarmoniou_quere                     facts 10 word gain 0.050 four 18% kinds 2426
+  S1 castilian_castigos_documentos_sancho_iv    facts 13 word gain 0.000 four 43% kinds 2147
+  S2 castilian_castigos_documentos_sancho_iv    facts 12 word gain 0.166 four 41% kinds 2076
+  S3 castilian_castigos_documentos_sancho_iv    facts 12 word gain 0.055 four 19% kinds 2837
+  S1 catalan_curial_e_guelfa                    facts 12 word gain 0.000 four 42% kinds 2113
+  S2 catalan_curial_e_guelfa                    facts 11 word gain 0.131 four 38% kinds 2080
+  S3 catalan_curial_e_guelfa                    facts 10 word gain 0.050 four 19% kinds 2588
+  S1 estonian_bible_nt                          facts 11 word gain 0.000 four 39% kinds 2123
+  S2 estonian_bible_nt                          facts 11 word gain 0.159 four 36% kinds 2185
+  S3 estonian_bible_nt                          facts 12 word gain 0.061 four 18% kinds 2848
+  S1 finnish_bible_nt_1938                      facts 10 word gain 0.000 four 36% kinds 2258
+  S2 finnish_bible_nt_1938                      facts  9 word gain 0.178 four 32% kinds 2254
+  S3 finnish_bible_nt_1938                      facts 11 word gain 0.065 four 16% kinds 3093
+  S1 frm_cent_nouvelles_nouvelles_1             facts 13 word gain 0.000 four 45% kinds 2076
+  S2 frm_cent_nouvelles_nouvelles_1             facts 10 word gain 0.192 four 45% kinds 1932
+  S3 frm_cent_nouvelles_nouvelles_1             facts 10 word gain 0.051 four 20% kinds 2594
+  S1 hausa_bible_nt                             facts 14 word gain 0.001 four 47% kinds 1814
+  S2 hausa_bible_nt                             facts 13 word gain 0.284 four 43% kinds 1875
+  S3 hausa_bible_nt                             facts 11 word gain 0.129 four 20% kinds 2489
+  S1 hawaiian_baibala_nt_1868                   facts 13 word gain 0.001 four 66% kinds 1275
+  S2 hawaiian_baibala_nt_1868                   facts 11 word gain 0.316 four 57% kinds 1411
+  S3 hawaiian_baibala_nt_1868                   facts 12 word gain 0.314 four 27% kinds 1851
+  S1 hungarian_becsi_kodex                      facts 13 word gain 0.000 four 34% kinds 1937
+  S2 hungarian_becsi_kodex                      facts 11 word gain 0.033 four 30% kinds 1949
+  S3 hungarian_becsi_kodex                      facts 12 word gain 0.045 four 19% kinds 2439
+  S1 italian_boccaccio_comento_inferno          facts 11 word gain 0.000 four 38% kinds 2310
+  S2 italian_boccaccio_comento_inferno          facts 11 word gain 0.104 four 37% kinds 2081
+  S3 italian_boccaccio_comento_inferno          facts 10 word gain 0.031 four 17% kinds 2970
+  S1 judeocastilian_biblia_hebrea_romanceada_   facts 14 word gain 0.000 four 41% kinds 2097
+  S2 judeocastilian_biblia_hebrea_romanceada_   facts 12 word gain 0.171 four 41% kinds 1923
+  S3 judeocastilian_biblia_hebrea_romanceada_   facts 12 word gain 0.066 four 19% kinds 2808
+  S1 kannada_bible_nt_romanized                 facts 12 word gain 0.001 four 28% kinds 2463
+  S2 kannada_bible_nt_romanized                 facts 10 word gain 0.161 four 28% kinds 2253
+  S3 kannada_bible_nt_romanized                 facts  9 word gain 0.031 four 14% kinds 3315
+  S1 korean_bible_nt_romanized                  facts 11 word gain 0.000 four 22% kinds 2412
+  S2 korean_bible_nt_romanized                  facts 11 word gain 0.169 four 22% kinds 2203
+  S3 korean_bible_nt_romanized                  facts  9 word gain 0.044 four 13% kinds 3298
+  S1 latin_herbarium_egerton747                 facts 14 word gain 0.002 four 36% kinds 2078
+  S2 latin_herbarium_egerton747                 facts 13 word gain 0.162 four 31% kinds 2111
+  S3 latin_herbarium_egerton747                 facts 12 word gain 0.064 four 19% kinds 2752
+  S1 leonese_fuero_juzgo_fueros                 facts 13 word gain 0.000 four 47% kinds 1836
+  S2 leonese_fuero_juzgo_fueros                 facts 12 word gain 0.316 four 43% kinds 1853
+  S3 leonese_fuero_juzgo_fueros                 facts 11 word gain 0.115 four 20% kinds 2334
+  S1 lithuanian_bible_nt_modern                 facts 12 word gain 0.000 four 32% kinds 2269
+  S2 lithuanian_bible_nt_modern                 facts 10 word gain 0.166 four 32% kinds 2061
+  S3 lithuanian_bible_nt_modern                 facts 10 word gain 0.042 four 16% kinds 2924
+  S1 lombard_gagnola_storia_di_milano_1497      facts 11 word gain 0.000 four 41% kinds 2421
+  S2 lombard_gagnola_storia_di_milano_1497      facts 10 word gain 0.133 four 38% kinds 2342
+  S3 lombard_gagnola_storia_di_milano_1497      facts 12 word gain 0.047 four 17% kinds 3156
+  S1 maltese_leipzig_news_2020                  facts 12 word gain 0.000 four 35% kinds 2121
+  S2 maltese_leipzig_news_2020                  facts 11 word gain 0.177 four 35% kinds 1959
+  S3 maltese_leipzig_news_2020                  facts 10 word gain 0.045 four 17% kinds 2450
+  S1 manx_bible_esther_nt_1775                  facts 13 word gain 0.001 four 48% kinds 2130
+  S2 manx_bible_esther_nt_1775                  facts 11 word gain 0.291 four 44% kinds 2103
+  S3 manx_bible_esther_nt_1775                  facts 11 word gain 0.114 four 20% kinds 2426
+  S1 maori_bible_nt                             facts 14 word gain 0.001 four 63% kinds 1281
+  S2 maori_bible_nt                             facts 14 word gain 0.234 four 54% kinds 1405
+  S3 maori_bible_nt                             facts 14 word gain 0.288 four 25% kinds 1924
+  S1 mdu_ars_moriendi_1488                      facts 13 word gain 0.000 four 39% kinds 2323
+  S2 mdu_ars_moriendi_1488                      facts 10 word gain 0.132 four 37% kinds 2284
+  S3 mdu_ars_moriendi_1488                      facts 12 word gain 0.051 four 16% kinds 2955
+  S1 me_alphabet_of_tales                       facts 13 word gain 0.000 four 47% kinds 2093
+  S2 me_alphabet_of_tales                       facts 11 word gain 0.248 four 44% kinds 2051
+  S3 me_alphabet_of_tales                       facts 12 word gain 0.078 four 20% kinds 2485
+  S1 mhg_herbort_von_fritzlar_liet_von          facts 13 word gain 0.000 four 41% kinds 2249
+  S2 mhg_herbort_von_fritzlar_liet_von          facts 12 word gain 0.056 four 40% kinds 2018
+  S3 mhg_herbort_von_fritzlar_liet_von          facts 10 word gain 0.031 four 18% kinds 2711
+  S1 nahuatl_bible_nt_modern                    facts 14 word gain 0.002 four 47% kinds 1786
+  S2 nahuatl_bible_nt_modern                    facts 11 word gain 0.267 four 42% kinds 1823
+  S3 nahuatl_bible_nt_modern                    facts 12 word gain 0.133 four 22% kinds 2658
+  S1 navarro_aragonese_cronica_eugui            facts 12 word gain 0.000 four 43% kinds 1975
+  S2 navarro_aragonese_cronica_eugui            facts 11 word gain 0.167 four 43% kinds 1890
+  S3 navarro_aragonese_cronica_eugui            facts 11 word gain 0.057 four 19% kinds 2538
+  S1 occitan_legenda_aurea_tausend              facts 12 word gain 0.000 four 45% kinds 2226
+  S2 occitan_legenda_aurea_tausend              facts 11 word gain 0.190 four 42% kinds 2197
+  S3 occitan_legenda_aurea_tausend              facts 11 word gain 0.059 four 19% kinds 2842
+  S1 oldnorse_brennu_njals_saga                 facts 12 word gain 0.000 four 43% kinds 2251
+  S2 oldnorse_brennu_njals_saga                 facts 12 word gain 0.122 four 43% kinds 2084
+  S3 oldnorse_brennu_njals_saga                 facts 10 word gain 0.048 four 18% kinds 2679
+  S1 pali_milindapanha                          facts 13 word gain 0.005 four 33% kinds 2356
+  S2 pali_milindapanha                          facts 14 word gain 0.366 four 33% kinds 2057
+  S3 pali_milindapanha                          facts 11 word gain 0.236 four 16% kinds 3168
+  S1 polish_biblia_krolowej_zofii               facts 12 word gain 0.000 four 32% kinds 2420
+  S2 polish_biblia_krolowej_zofii               facts 10 word gain 0.072 four 29% kinds 2415
+  S3 polish_biblia_krolowej_zofii               facts 11 word gain 0.022 four 17% kinds 2906
+  S1 portuguese_duarte_leal_conselheiro_ensin   facts 12 word gain 0.000 four 38% kinds 2413
+  S2 portuguese_duarte_leal_conselheiro_ensin   facts 11 word gain 0.071 four 35% kinds 2334
+  S3 portuguese_duarte_leal_conselheiro_ensin   facts 10 word gain 0.034 four 17% kinds 3039
+  S1 quechua_bible_nt_quichua                   facts 12 word gain 0.000 four 30% kinds 2027
+  S2 quechua_bible_nt_quichua                   facts 12 word gain 0.175 four 29% kinds 1791
+  S3 quechua_bible_nt_quichua                   facts 11 word gain 0.045 four 16% kinds 2743
+  S1 romani_bible_nt_kalderash                  facts 14 word gain 0.001 four 45% kinds 1969
+  S2 romani_bible_nt_kalderash                  facts 11 word gain 0.283 four 41% kinds 2025
+  S3 romani_bible_nt_kalderash                  facts 10 word gain 0.093 four 19% kinds 2452
+  S1 romansh_chiampel_psalter_1562              facts 12 word gain 0.000 four 37% kinds 2270
+  S2 romansh_chiampel_psalter_1562              facts 11 word gain 0.088 four 37% kinds 2068
+  S3 romansh_chiampel_psalter_1562              facts 11 word gain 0.032 four 17% kinds 2589
+  S1 sanskrit_pancatantra                       facts 11 word gain 0.000 four 23% kinds 2554
+  S2 sanskrit_pancatantra                       facts 10 word gain 0.082 four 23% kinds 2291
+  S3 sanskrit_pancatantra                       facts 10 word gain 0.018 four 13% kinds 3242
+  S1 swahili_bible_nt                           facts 14 word gain 0.001 four 37% kinds 1944
+  S2 swahili_bible_nt                           facts 12 word gain 0.211 four 34% kinds 1719
+  S3 swahili_bible_nt                           facts 11 word gain 0.088 four 17% kinds 2757
+  S1 tagalog_bible_nt_1905                      facts 13 word gain 0.001 four 57% kinds 1400
+  S2 tagalog_bible_nt_1905                      facts 11 word gain 0.332 four 47% kinds 1498
+  S3 tagalog_bible_nt_1905                      facts 12 word gain 0.272 four 22% kinds 2071
+  S1 tamil_nalayira_divya_prabandham            facts 13 word gain 0.000 four 13% kinds 2476
+  S2 tamil_nalayira_divya_prabandham            facts 11 word gain 0.070 four 12% kinds 2219
+  S3 tamil_nalayira_divya_prabandham            facts 10 word gain 0.019 four 11% kinds 3363
+  S1 telugu_bible_nt_romanized                  facts 12 word gain 0.000 four 21% kinds 2684
+  S2 telugu_bible_nt_romanized                  facts 11 word gain 0.086 four 20% kinds 2405
+  S3 telugu_bible_nt_romanized                  facts  9 word gain 0.011 four 12% kinds 3583
+  S1 tibetan_kangyur_vinaya_vol1                facts 16 word gain 0.007 four 46% kinds 1712
+  S2 tibetan_kangyur_vinaya_vol1                facts 12 word gain 0.974 four 46% kinds 1619
+  S3 tibetan_kangyur_vinaya_vol1                facts 12 word gain 0.431 four 19% kinds 2055
+  S1 venetian_tristano_veneto                   facts 12 word gain 0.000 four 43% kinds 2056
+  S2 venetian_tristano_veneto                   facts 11 word gain 0.269 four 42% kinds 1999
+  S3 venetian_tristano_veneto                   facts 11 word gain 0.068 four 19% kinds 2753
+  S1 vietnamese_bible_nt_1934                   facts 13 word gain 0.001 four 40% kinds 2084
+  S2 vietnamese_bible_nt_1934                   facts 10 word gain 0.485 four 39% kinds 2059
+  S3 vietnamese_bible_nt_1934                   facts 10 word gain 0.124 four 17% kinds 2670
+  S1 welsh_mabinogion_red_book                  facts 14 word gain 0.001 four 50% kinds 1813
+  S2 welsh_mabinogion_red_book                  facts 11 word gain 0.184 four 41% kinds 1946
+  S3 welsh_mabinogion_red_book                  facts 11 word gain 0.138 four 23% kinds 2087
+  S1 xhosa_bible_nt                             facts 13 word gain 0.001 four 24% kinds 2104
+  S2 xhosa_bible_nt                             facts 12 word gain 0.159 four 24% kinds 1879
+  S3 xhosa_bible_nt                             facts 11 word gain 0.058 four 14% kinds 3119
+  S1 yoruba_bible_nt                            facts 14 word gain 0.001 four 50% kinds 1683
+  S2 yoruba_bible_nt                            facts 10 word gain 0.356 four 48% kinds 1633
+  S3 yoruba_bible_nt                            facts 12 word gain 0.146 four 22% kinds 2345
+  S1 zulu_bible_nt                              facts 13 word gain 0.000 four 25% kinds 2042
+  S2 zulu_bible_nt                              facts 12 word gain 0.189 four 24% kinds 1765
+  S3 zulu_bible_nt                              facts 13 word gain 0.082 four 15% kinds 3154
+  26 extra runs to do
+  M7 A albanian_buzuku_meshari
+  M7 A berber_kabyle_new_testament
+  M7 A estonian_bible_nt
+  M7 A hawaiian_baibala_nt_1868
+  M7 A kannada_bible_nt_romanized
+  M7 A lithuanian_bible_nt_modern
+  M7 A maori_bible_nt
+  M7 A nahuatl_bible_nt_modern
+  M7 A pali_milindapanha
+  M7 A romani_bible_nt_kalderash
+  M7 A tagalog_bible_nt_1905
+  M7 A venetian_tristano_veneto
+  M7 A yoruba_bible_nt
+  M7 B albanian_buzuku_meshari
+  M7 B berber_kabyle_new_testament
+  M7 B estonian_bible_nt
+  M7 B hawaiian_baibala_nt_1868
+  M7 B kannada_bible_nt_romanized
+  M7 B lithuanian_bible_nt_modern
+  M7 B maori_bible_nt
+  M7 B nahuatl_bible_nt_modern
+  M7 B pali_milindapanha
+  M7 B romani_bible_nt_kalderash
+  M7 B tagalog_bible_nt_1905
+  M7 B yoruba_bible_nt
+  M7 B venetian_tristano_veneto
+  34 extra runs to do
+  W8 albanian_buzuku_meshari
+  W8 basque_axular_gero
+  W8 castilian_castigos_documentos_sancho_iv
+  W8 finnish_bible_nt_1938
+  W8 hawaiian_baibala_nt_1868
+  W8 judeocastilian_biblia_hebrea_romanceada_
+  W8 latin_herbarium_egerton747
+  W8 lombard_gagnola_storia_di_milano_1497
+  W8 maori_bible_nt
+  W8 mhg_herbort_von_fritzlar_liet_von
+  W8 occitan_legenda_aurea_tausend
+  W8 polish_biblia_krolowej_zofii
+  W8 romani_bible_nt_kalderash
+  W8 swahili_bible_nt
+  W8 telugu_bible_nt_romanized
+  W8 vietnamese_bible_nt_1934
+  W8 yoruba_bible_nt
+  O10 albanian_buzuku_meshari
+  O10 basque_axular_gero
+  O10 castilian_castigos_documentos_sancho_iv
+  O10 finnish_bible_nt_1938
+  O10 hawaiian_baibala_nt_1868
+  O10 judeocastilian_biblia_hebrea_romanceada_
+  O10 latin_herbarium_egerton747
+  O10 lombard_gagnola_storia_di_milano_1497
+  O10 maori_bible_nt
+  O10 mhg_herbort_von_fritzlar_liet_von
+  O10 occitan_legenda_aurea_tausend
+  O10 polish_biblia_krolowej_zofii
+  O10 romani_bible_nt_kalderash
+  O10 swahili_bible_nt
+  O10 telugu_bible_nt_romanized
+  O10 vietnamese_bible_nt_1934
+  O10 yoruba_bible_nt
+  {'name': 'albanian_buzuku_meshari', 'machine': 'S2', 'words': (120, 7.914953621622222, 3.173292114708397), 'bodies': (136, 7.781870193326569, 3.180002284221524)}
+  {'name': 'albanian_buzuku_meshari', 'machine': 'S1', 'words': (100, 8.30104843048816, 2.065085149194441), 'bodies': (100, 9.027926767701121, 2.5809375876165737)}
+  {'name': 'estonian_bible_nt', 'machine': 'S2', 'words': (92, 2.8851518600491057, 1.9831025344195286), 'bodies': (144, 4.613830445025335, 2.051788520742454)}
+  {'name': 'estonian_bible_nt', 'machine': 'S1', 'words': (8, 3.80883634338738, 1.8662984747356093), 'bodies': (144, 6.873723498362391, 2.4972505139857883)}
+  {'name': 'kannada_bible_nt_romanized', 'machine': 'S1', 'words': (160, 5.82370560907358, 3.566333966742945), 'bodies': (96, 4.936488906189088, 2.2003291692829556)}
+  {'name': 'kannada_bible_nt_romanized', 'machine': 'S2', 'words': (132, 2.867277044871609, 1.4662225818856314), 'bodies': (132, 4.315228984561732, 2.830802520885458)}
+  {'name': 'maori_bible_nt', 'machine': 'S1', 'words': (76, 4.438655598958333, 1.5086408582086108), 'bodies': (72, 6.115183773410825, 1.2530956412497316)}
+  {'name': 'maori_bible_nt', 'machine': 'S2', 'words': (140, 3.491919148246525, 2.6607309100177505), 'bodies': (40, 4.401716805215505, 2.815869224304577)}
+  {'name': 'pali_milindapanha', 'machine': 'S1', 'words': (156, 7.247805317691694, 2.4768039618999076), 'bodies': (68, 7.7979264140742375, 1.5973367480262077)}
+  {'name': 'pali_milindapanha', 'machine': 'S2', 'words': (8, 10.198419892850248, 3.160247199704872), 'bodies': (56, 5.675330477276736, 2.192895477015663)}
+  {'name': 'tagalog_bible_nt_1905', 'machine': 'S1', 'words': (100, 5.008554015602456, 1.6303947070159495), 'bodies': (8, 8.256283666516596, 2.239569906559966)}
+  {'name': 'tagalog_bible_nt_1905', 'machine': 'S2', 'words': (144, 3.976604467144677, 2.213083348496394), 'bodies': (112, 6.157108654358756, 3.999275298203674)}
+  {'name': 'yoruba_bible_nt', 'machine': 'S1', 'words': (80, 4.771824454008755, 3.4707834387314636), 'bodies': (12, 6.027980705169513, 1.8634774904364748)}
+  {'name': 'yoruba_bible_nt', 'machine': 'S2', 'words': (52, 4.58941135278153, 2.956714998872485), 'bodies': (68, 5.213297959419921, 3.105943102352804)}

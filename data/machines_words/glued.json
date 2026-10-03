@@ -1,0 +1,706 @@
+{
+ "written": {
+  "albanian_buzuku_meshari": {
+   "once": 1818,
+   "cut": 1818,
+   "real": 0.09735973597359736,
+   "random": 0.08094921268573964,
+   "common": 501
+  },
+  "aljamiado_alcoran_toledo_1606_latin": {
+   "once": 1756,
+   "cut": 1756,
+   "real": 0.02619589977220957,
+   "random": 0.02748074048522479,
+   "common": 393
+  },
+  "aragonese_cuento_tristan_leonis": {
+   "once": 1152,
+   "cut": 1152,
+   "real": 0.1284722222222222,
+   "random": 0.09784122562674094,
+   "common": 558
+  },
+  "basque_axular_gero": {
+   "once": 3354,
+   "cut": 3354,
+   "real": 0.028324388789505068,
+   "random": 0.027473848743537334,
+   "common": 674
+  },
+  "berber_kabyle_new_testament": {
+   "once": 1545,
+   "cut": 1545,
+   "real": 0.09514563106796116,
+   "random": 0.09592607054535988,
+   "common": 539
+  },
+  "breton_sarmoniou_quere": {
+   "once": 1613,
+   "cut": 1613,
+   "real": 0.1791692498450093,
+   "random": 0.16100424681488884,
+   "common": 575
+  },
+  "castilian_castigos_documentos_sancho_iv": {
+   "once": 1573,
+   "cut": 1573,
+   "real": 0.0775588048315321,
+   "random": 0.08659003831417625,
+   "common": 545
+  },
+  "catalan_curial_e_guelfa": {
+   "once": 1731,
+   "cut": 1731,
+   "real": 0.14904679376083188,
+   "random": 0.14072866953788848,
+   "common": 545
+  },
+  "estonian_bible_nt": {
+   "once": 2113,
+   "cut": 2113,
+   "real": 0.04969238050165641,
+   "random": 0.035442073170731704,
+   "common": 601
+  },
+  "finnish_bible_nt_1938": {
+   "once": 2702,
+   "cut": 2702,
+   "real": 0.010362694300518135,
+   "random": 0.004704301075268817,
+   "common": 606
+  },
+  "frm_cent_nouvelles_nouvelles_1": {
+   "once": 1580,
+   "cut": 1580,
+   "real": 0.10759493670886076,
+   "random": 0.10346144057011962,
+   "common": 521
+  },
+  "hausa_bible_nt": {
+   "once": 820,
+   "cut": 820,
+   "real": 0.16829268292682928,
+   "random": 0.13762595232243793,
+   "common": 541
+  },
+  "hawaiian_baibala_nt_1868": {
+   "once": 385,
+   "cut": 385,
+   "real": 0.12727272727272726,
+   "random": 0.08980454305335446,
+   "common": 339
+  },
+  "hungarian_becsi_kodex": {
+   "once": 5054,
+   "cut": 5054,
+   "real": 0.055995251286110014,
+   "random": 0.046094903619746976,
+   "common": 484
+  },
+  "italian_boccaccio_comento_inferno": {
+   "once": 2574,
+   "cut": 2574,
+   "real": 0.053224553224553224,
+   "random": 0.04241001564945227,
+   "common": 573
+  },
+  "judeocastilian_biblia_hebrea_romanceada_isaias_daniel": {
+   "once": 2582,
+   "cut": 2582,
+   "real": 0.05305964368706429,
+   "random": 0.07109520846297449,
+   "common": 518
+  },
+  "kannada_bible_nt_romanized": {
+   "once": 4378,
+   "cut": 4378,
+   "real": 0.015532206486980357,
+   "random": 0.00046027800791678176,
+   "common": 616
+  },
+  "korean_bible_nt_romanized": {
+   "once": 3627,
+   "cut": 3627,
+   "real": 0.03336090432864627,
+   "random": 0.012536055025515865,
+   "common": 732
+  },
+  "latin_herbarium_egerton747": {
+   "once": 2607,
+   "cut": 2607,
+   "real": 0.015726889144610665,
+   "random": 0.009434691825844868,
+   "common": 700
+  },
+  "leonese_fuero_juzgo_fueros": {
+   "once": 1195,
+   "cut": 1195,
+   "real": 0.06443514644351464,
+   "random": 0.05036213575880074,
+   "common": 481
+  },
+  "lithuanian_bible_nt_modern": {
+   "once": 3009,
+   "cut": 3009,
+   "real": 0.02459288800265869,
+   "random": 0.015481536090074391,
+   "common": 623
+  },
+  "lombard_gagnola_storia_di_milano_1497": {
+   "once": 3078,
+   "cut": 3078,
+   "real": 0.0594541910331384,
+   "random": 0.06270064862739959,
+   "common": 527
+  },
+  "maltese_leipzig_news_2020": {
+   "once": 2745,
+   "cut": 2745,
+   "real": 0.060109289617486336,
+   "random": 0.06619749285243018,
+   "common": 615
+  },
+  "manx_bible_esther_nt_1775": {
+   "once": 720,
+   "cut": 720,
+   "real": 0.14583333333333334,
+   "random": 0.14508928571428573,
+   "common": 519
+  },
+  "maori_bible_nt": {
+   "once": 364,
+   "cut": 364,
+   "real": 0.2664835164835165,
+   "random": 0.18252212389380532,
+   "common": 385
+  },
+  "mdu_ars_moriendi_1488": {
+   "once": 1604,
+   "cut": 1604,
+   "real": 0.1041147132169576,
+   "random": 0.08820949755669716,
+   "common": 592
+  },
+  "me_alphabet_of_tales": {
+   "once": 1356,
+   "cut": 1356,
+   "real": 0.10471976401179942,
+   "random": 0.09198813056379822,
+   "common": 495
+  },
+  "mhg_herbort_von_fritzlar_liet_von": {
+   "once": 1595,
+   "cut": 1595,
+   "real": 0.28338557993730407,
+   "random": 0.2294110228275949,
+   "common": 567
+  },
+  "nahuatl_bible_nt_modern": {
+   "once": 2048,
+   "cut": 2048,
+   "real": 0.0087890625,
+   "random": 0.0034398034398034397,
+   "common": 458
+  },
+  "navarro_aragonese_cronica_eugui": {
+   "once": 1640,
+   "cut": 1640,
+   "real": 0.06219512195121951,
+   "random": 0.05173261243548784,
+   "common": 557
+  },
+  "occitan_legenda_aurea_tausend": {
+   "once": 1622,
+   "cut": 1622,
+   "real": 0.08692971639950678,
+   "random": 0.09290498635574299,
+   "common": 523
+  },
+  "oldnorse_brennu_njals_saga": {
+   "once": 1509,
+   "cut": 1509,
+   "real": 0.061630218687872766,
+   "random": 0.052983676746052984,
+   "common": 566
+  },
+  "pali_milindapanha": {
+   "once": 3369,
+   "cut": 3369,
+   "real": 0.026714158504007122,
+   "random": 0.010084735648645423,
+   "common": 609
+  },
+  "polish_biblia_krolowej_zofii": {
+   "once": 3611,
+   "cut": 3611,
+   "real": 0.17114372749930767,
+   "random": 0.16989750445632798,
+   "common": 558
+  },
+  "portuguese_duarte_leal_conselheiro_ensinanca": {
+   "once": 2718,
+   "cut": 2718,
+   "real": 0.07799852832965416,
+   "random": 0.06602445350129678,
+   "common": 579
+  },
+  "quechua_bible_nt_quichua": {
+   "once": 2655,
+   "cut": 2655,
+   "real": 0.01770244821092279,
+   "random": 0.004181555538660382,
+   "common": 690
+  },
+  "romani_bible_nt_kalderash": {
+   "once": 1078,
+   "cut": 1078,
+   "real": 0.10296846011131726,
+   "random": 0.05082212257100149,
+   "common": 599
+  },
+  "romansh_chiampel_psalter_1562": {
+   "once": 2306,
+   "cut": 2306,
+   "real": 0.22116218560277537,
+   "random": 0.21688741721854304,
+   "common": 497
+  },
+  "sanskrit_pancatantra": {
+   "once": 6968,
+   "cut": 6968,
+   "real": 0.018082663605051664,
+   "random": 0.01554674155351611,
+   "common": 493
+  },
+  "swahili_bible_nt": {
+   "once": 2472,
+   "cut": 2472,
+   "real": 0.02953074433656958,
+   "random": 0.026122448979591838,
+   "common": 653
+  },
+  "tagalog_bible_nt_1905": {
+   "once": 1295,
+   "cut": 1295,
+   "real": 0.01698841698841699,
+   "random": 0.014632627646326276,
+   "common": 442
+  },
+  "tamil_nalayira_divya_prabandham": {
+   "once": 13870,
+   "cut": 13870,
+   "real": 0.003749098774333093,
+   "random": 0.0009449734680526278,
+   "common": 303
+  },
+  "telugu_bible_nt_romanized": {
+   "once": 5385,
+   "cut": 5385,
+   "real": 0.06610956360259981,
+   "random": 0.003223025896638309,
+   "common": 642
+  },
+  "tibetan_kangyur_vinaya_vol1": {
+   "once": 63,
+   "cut": 63,
+   "real": 0.6825396825396826,
+   "random": 0.6516129032258065,
+   "common": 415
+  },
+  "venetian_tristano_veneto": {
+   "once": 1369,
+   "cut": 1369,
+   "real": 0.13075237399561723,
+   "random": 0.1166519564577817,
+   "common": 527
+  },
+  "vietnamese_bible_nt_1934": {
+   "once": 102,
+   "cut": 102,
+   "real": 0.6274509803921569,
+   "random": 0.594059405940594,
+   "common": 465
+  },
+  "welsh_mabinogion_red_book": {
+   "once": 1331,
+   "cut": 1331,
+   "real": 0.1487603305785124,
+   "random": 0.15026455026455027,
+   "common": 519
+  },
+  "xhosa_bible_nt": {
+   "once": 4259,
+   "cut": 4259,
+   "real": 0.03052359708851843,
+   "random": 0.012334010680024574,
+   "common": 659
+  },
+  "yoruba_bible_nt": {
+   "once": 478,
+   "cut": 478,
+   "real": 0.08368200836820083,
+   "random": 0.10675105485232067,
+   "common": 465
+  },
+  "zulu_bible_nt": {
+   "once": 3818,
+   "cut": 3818,
+   "real": 0.013619696176008382,
+   "random": 0.003677822728944465,
+   "common": 699
+  }
+ },
+ "plain": {
+  "albanian_buzuku_meshari": {
+   "once": 2021,
+   "cut": 2021,
+   "real": 0.05937654626422563,
+   "random": 0.023549284578696345,
+   "common": 510
+  },
+  "aljamiado_alcoran_toledo_1606_latin": {
+   "once": 1792,
+   "cut": 1792,
+   "real": 0.04352678571428571,
+   "random": 0.02440395861448493,
+   "common": 397
+  },
+  "aragonese_cuento_tristan_leonis": {
+   "once": 1208,
+   "cut": 1208,
+   "real": 0.10099337748344371,
+   "random": 0.034385382059800663,
+   "common": 565
+  },
+  "basque_axular_gero": {
+   "once": 3421,
+   "cut": 3421,
+   "real": 0.02747734580532008,
+   "random": 0.008110014104372355,
+   "common": 675
+  },
+  "berber_kabyle_new_testament": {
+   "once": 1645,
+   "cut": 1645,
+   "real": 0.04802431610942249,
+   "random": 0.018197361993160723,
+   "common": 549
+  },
+  "breton_sarmoniou_quere": {
+   "once": 1920,
+   "cut": 1920,
+   "real": 0.0859375,
+   "random": 0.04893350062735257,
+   "common": 593
+  },
+  "castilian_castigos_documentos_sancho_iv": {
+   "once": 1654,
+   "cut": 1654,
+   "real": 0.05501813784764208,
+   "random": 0.02553812477198103,
+   "common": 548
+  },
+  "catalan_curial_e_guelfa": {
+   "once": 1893,
+   "cut": 1893,
+   "real": 0.07078711040676175,
+   "random": 0.031007751937984496,
+   "common": 553
+  },
+  "estonian_bible_nt": {
+   "once": 2176,
+   "cut": 2176,
+   "real": 0.04457720588235294,
+   "random": 0.012390198797965789,
+   "common": 610
+  },
+  "finnish_bible_nt_1938": {
+   "once": 2735,
+   "cut": 2735,
+   "real": 0.006946983546617916,
+   "random": 0.0015465056336990942,
+   "common": 609
+  },
+  "frm_cent_nouvelles_nouvelles_1": {
+   "once": 1692,
+   "cut": 1692,
+   "real": 0.06382978723404255,
+   "random": 0.034216466674587144,
+   "common": 543
+  },
+  "hausa_bible_nt": {
+   "once": 837,
+   "cut": 837,
+   "real": 0.17204301075268819,
+   "random": 0.086977414704469,
+   "common": 550
+  },
+  "hawaiian_baibala_nt_1868": {
+   "once": 403,
+   "cut": 403,
+   "real": 0.23821339950372208,
+   "random": 0.12945308580030104,
+   "common": 338
+  },
+  "hungarian_becsi_kodex": {
+   "once": 5278,
+   "cut": 5278,
+   "real": 0.03201970443349754,
+   "random": 0.013467114298794445,
+   "common": 476
+  },
+  "italian_boccaccio_comento_inferno": {
+   "once": 2632,
+   "cut": 2632,
+   "real": 0.040653495440729485,
+   "random": 0.020198170731707318,
+   "common": 579
+  },
+  "judeocastilian_biblia_hebrea_romanceada_isaias_daniel": {
+   "once": 2677,
+   "cut": 2677,
+   "real": 0.04146432573776616,
+   "random": 0.015814720431719383,
+   "common": 521
+  },
+  "kannada_bible_nt_romanized": {
+   "once": 4401,
+   "cut": 4401,
+   "real": 0.01681436037264258,
+   "random": 0.00018274018913609576,
+   "common": 615
+  },
+  "korean_bible_nt_romanized": {
+   "once": 3685,
+   "cut": 3685,
+   "real": 0.02795115332428765,
+   "random": 0.0046506538272145315,
+   "common": 739
+  },
+  "latin_herbarium_egerton747": {
+   "once": 2633,
+   "cut": 2633,
+   "real": 0.013672616786935056,
+   "random": 0.002519276280632109,
+   "common": 708
+  },
+  "leonese_fuero_juzgo_fueros": {
+   "once": 1253,
+   "cut": 1253,
+   "real": 0.05905826017557861,
+   "random": 0.021589636974252358,
+   "common": 487
+  },
+  "lithuanian_bible_nt_modern": {
+   "once": 3040,
+   "cut": 3040,
+   "real": 0.016776315789473684,
+   "random": 0.004048314308468277,
+   "common": 621
+  },
+  "lombard_gagnola_storia_di_milano_1497": {
+   "once": 3281,
+   "cut": 3281,
+   "real": 0.052727826882048155,
+   "random": 0.037421017115514384,
+   "common": 521
+  },
+  "maltese_leipzig_news_2020": {
+   "once": 2983,
+   "cut": 2983,
+   "real": 0.024472008045591687,
+   "random": 0.016593591905564923,
+   "common": 619
+  },
+  "manx_bible_esther_nt_1775": {
+   "once": 880,
+   "cut": 880,
+   "real": 0.048863636363636366,
+   "random": 0.03012186709588411,
+   "common": 570
+  },
+  "maori_bible_nt": {
+   "once": 381,
+   "cut": 381,
+   "real": 0.23622047244094488,
+   "random": 0.11457233368532208,
+   "common": 395
+  },
+  "mdu_ars_moriendi_1488": {
+   "once": 1762,
+   "cut": 1762,
+   "real": 0.047105561861521,
+   "random": 0.013590680676107811,
+   "common": 590
+  },
+  "me_alphabet_of_tales": {
+   "once": 1573,
+   "cut": 1573,
+   "real": 0.07183725365543547,
+   "random": 0.041895516668795506,
+   "common": 509
+  },
+  "mhg_herbort_von_fritzlar_liet_von": {
+   "once": 1959,
+   "cut": 1959,
+   "real": 0.09698825931597754,
+   "random": 0.04279556650246306,
+   "common": 601
+  },
+  "nahuatl_bible_nt_modern": {
+   "once": 2075,
+   "cut": 2075,
+   "real": 0.0077108433734939755,
+   "random": 0.0018405502276470018,
+   "common": 460
+  },
+  "navarro_aragonese_cronica_eugui": {
+   "once": 1718,
+   "cut": 1718,
+   "real": 0.05180442374854482,
+   "random": 0.021087160262417994,
+   "common": 568
+  },
+  "occitan_legenda_aurea_tausend": {
+   "once": 1751,
+   "cut": 1751,
+   "real": 0.09537407195888065,
+   "random": 0.060654796094198736,
+   "common": 534
+  },
+  "oldnorse_brennu_njals_saga": {
+   "once": 1651,
+   "cut": 1651,
+   "real": 0.022410660205935795,
+   "random": 0.00194884287454324,
+   "common": 573
+  },
+  "pali_milindapanha": {
+   "once": 3404,
+   "cut": 3404,
+   "real": 0.02497062279670975,
+   "random": 0.0020173252640322773,
+   "common": 610
+  },
+  "polish_biblia_krolowej_zofii": {
+   "once": 4373,
+   "cut": 4373,
+   "real": 0.12142693802881317,
+   "random": 0.09589104127363916,
+   "common": 557
+  },
+  "portuguese_duarte_leal_conselheiro_ensinanca": {
+   "once": 2897,
+   "cut": 2897,
+   "real": 0.1032102174663445,
+   "random": 0.04419621175327829,
+   "common": 573
+  },
+  "quechua_bible_nt_quichua": {
+   "once": 2669,
+   "cut": 2669,
+   "real": 0.015361558636193332,
+   "random": 0.001052789893217025,
+   "common": 694
+  },
+  "romani_bible_nt_kalderash": {
+   "once": 1101,
+   "cut": 1101,
+   "real": 0.06993642143505904,
+   "random": 0.022279035792549307,
+   "common": 610
+  },
+  "romansh_chiampel_psalter_1562": {
+   "once": 3383,
+   "cut": 3383,
+   "real": 0.10168489506355306,
+   "random": 0.07664363982848976,
+   "common": 487
+  },
+  "sanskrit_pancatantra": {
+   "once": 7099,
+   "cut": 7099,
+   "real": 0.015072545428933652,
+   "random": 0.0019081795397584871,
+   "common": 490
+  },
+  "swahili_bible_nt": {
+   "once": 2496,
+   "cut": 2496,
+   "real": 0.02123397435897436,
+   "random": 0.008033419023136246,
+   "common": 666
+  },
+  "tagalog_bible_nt_1905": {
+   "once": 1301,
+   "cut": 1301,
+   "real": 0.030745580322828592,
+   "random": 0.008515250038705681,
+   "common": 443
+  },
+  "tamil_nalayira_divya_prabandham": {
+   "once": 14058,
+   "cut": 14058,
+   "real": 0.0036989614454403185,
+   "random": 0.00015834400955822022,
+   "common": 294
+  },
+  "telugu_bible_nt_romanized": {
+   "once": 5414,
+   "cut": 5414,
+   "real": 0.06483191725157,
+   "random": 0.0010424034846059343,
+   "common": 638
+  },
+  "tibetan_kangyur_vinaya_vol1": {
+   "once": 207,
+   "cut": 207,
+   "real": 0.014492753623188406,
+   "random": 0.001943634596695821,
+   "common": 501
+  },
+  "venetian_tristano_veneto": {
+   "once": 1432,
+   "cut": 1432,
+   "real": 0.11452513966480447,
+   "random": 0.0779038811825697,
+   "common": 542
+  },
+  "vietnamese_bible_nt_1934": {
+   "once": 358,
+   "cut": 358,
+   "real": 0.0223463687150838,
+   "random": 0.0179472798653954,
+   "common": 572
+  },
+  "welsh_mabinogion_red_book": {
+   "once": 1626,
+   "cut": 1626,
+   "real": 0.07441574415744158,
+   "random": 0.04005953119186407,
+   "common": 542
+  },
+  "xhosa_bible_nt": {
+   "once": 4316,
+   "cut": 4316,
+   "real": 0.017145505097312327,
+   "random": 0.0033466579901459516,
+   "common": 663
+  },
+  "yoruba_bible_nt": {
+   "once": 494,
+   "cut": 494,
+   "real": 0.06477732793522267,
+   "random": 0.05851063829787234,
+   "common": 472
+  },
+  "zulu_bible_nt": {
+   "once": 3847,
+   "cut": 3847,
+   "real": 0.014556797504549,
+   "random": 0.0015118340110520279,
+   "common": 699
+  }
+ }
+}

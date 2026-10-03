@@ -1,0 +1,15 @@
+# f55r: herbář, ruka 2, arch G2
+
+f55r.1: podaiin [shekchy](Popisek f67r2.4, popisek.) qofair [okar](Popisek f67r2.3, popisek; a 4 dalších.) yk ohepaiin qokchdy os arod
+f55r.2: [okair](Popisek f69r.15, popisek.) or aiin [chody](Popisek f89v2.12, u kusu rostliny.) ykair y qokar [okar](Popisek f67r2.3, popisek; a 4 dalších.) ol [ykar](Popisek f67r2.9, popisek.) ar al
+f55r.3: ykaiir [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chky](Popisek f67r2.11, popisek; a 1 dalších.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) [chky](Popisek f67r2.11, popisek; a 1 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) qokar [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) chckhy s aiin
+f55r.4: [daiin](Popisek f66r.82, popisek; a 4 dalších.) or [orol](Popisek f100r.18, u kusu rostliny.) [char](Popisek f69r.9, popisek; a 3 dalších.) ar kaiin okchd [ykar](Popisek f67r2.9, popisek.) [odaiin](Popisek f68r2.9, u hvězdy.) chdolaiin
+f55r.5: y or aiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kchoy pchtchdy ockaiin okasor olkam
+f55r.6: tcho [daiin](Popisek f66r.82, popisek; a 4 dalších.) sho kedy [okol](Popisek f67v1.5, popisek; a 6 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.)
+f55r.7: tchedar cheol kedy [chody](Popisek f89v2.12, u kusu rostliny.) kshdy qotchdy qokchdy olkardam
+f55r.8: dchykey [char](Popisek f69r.9, popisek; a 3 dalších.) [chek](Popisek f73r.29, u postavy v zodiaku.) xar odas xaloeees cpheody qokeeody
+f55r.9: dain cheky [dar](Popisek f67v1.4, popisek; a 4 dalších.) chckhy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) qoko lkeedy [dar](Popisek f67v1.4, popisek; a 4 dalších.) kaiin dy kag
+f55r.10: [dair](Popisek f69r.14, popisek; a 1 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) qokar or o ar [odaiin](Popisek f68r2.9, u hvězdy.) [okeey](Popisek f69r.8, popisek; a 5 dalších.) darchd ol
+f55r.11: lohor [chey](Popisek f69r.8, popisek.) keedy dy [qokal](Popisek f66r.13, popisek; a 2 dalších.) [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [shdy](Popisek fRos.66, popisek.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) otaldiin
+f55r.12: oain ckhy dl oiiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) chelal qokaiin [okain](Popisek f67r2.28, popisek; a 3 dalších.) r
+f55r.13: lchdal [ockhy](Popisek f68r1.21, u hvězdy.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) [ain](Popisek fRos.3, popisek; a 1 dalších.)

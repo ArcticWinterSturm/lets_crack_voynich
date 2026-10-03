@@ -1,0 +1,10 @@
+# f2v: herbář, ruka 1, arch A2
+
+f2v.1: kooiin cheo pchor [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) odain [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) shty
+f2v.2: kcho [kchy](Popisek f67r2.10, popisek.) sho [shol](Popisek f89r2.10, u kusu rostliny.) qotcho loeees qoty [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f2v.3: otchy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) lshy [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) chodain chcthy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f2v.4: sho cholo [cheor](Popisek f102v2.11, u kusu rostliny.) chodaiin
+f2v.5: kchor shy daiiin chckom s shey [dor](Popisek fRos.146, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f2v.6: [dor](Popisek fRos.146, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) keol chy [chty](Popisek f66r.82, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) o tchor chan
+f2v.7: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chotchey qoteeey chokeos chees chr cheaiin
+f2v.8: chokoishe [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cheol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dolody

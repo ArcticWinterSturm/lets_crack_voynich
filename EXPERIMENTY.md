@@ -1,0 +1,2208 @@
+# Experimenty — všechno, co se zkoušelo
+
+Seznam všech pokusů na Voynichově rukopisu od 28. 9. do 3. 10. 2026, včetně slepých uliček, pokusů s agenty a rešerší. Každá položka je jedna otázka: co se zkoušelo, na čem se ověřilo, že test funguje, a jak to dopadlo. Stav na začátku výsledku: **platí** (test má kontrolu a závěr drží), **slabé** (test má malou sílu nebo metoda nerozlišuje, závěr se nesmí brát jako důkaz), **staženo** (závěr byl později opraven nebo zrušen, důvod je uveden), **otevřené** (nerozhodnuto). Čísla jsou opsaná z `docs/FAKTA.md` (platný stav, řádky jako „FAKTA A1“) a z `docs/log.md` (chronologický záznam); kde se liší, platí FAKTA. Krátký přehled, kde to celé stojí, je v `KARTA.md`.
+
+Slovníček: „mbit“ je tisícina bitu. „Zamíchaný text“ je tentýž text se slovy v náhodném pořadí; slouží jako nula. „Held-out“ znamená, že se pravidlo naučí na jedné půlce textu a zkouší na druhé. „Zisk slova“ říká, o kolik bitů se zlepší odhad dalšího slova, když znám předchozí slovo. „Šev“ je vazba mezi koncem slova a začátkem dalšího. „A“ a „B“ jsou dvě podoby textu (Currierovy „jazyky“). „Síto“ je sada 21 naměřených faktů o Voynichu B jako automatický test.
+
+## 1. Znaky a stavba slova
+
+### Stojí `q` jen na začátku slova?
+Spočítaly se pozice `q` v odstavcovém textu přepisu ZL3b.
+
+**Výsledek:** **platí.** `q` je na začátku slova v 5326 z 5359 výskytů (99,4 %); za ním následuje `o` v 97,6 %.
+
+**Soubory:** `scripts/q_marker.py`, FAKTA A1
+
+### Je `q` skrytá mezera mezi slovy?
+Oddělovač by se neopakoval dvakrát po sobě a měl by pravidelné rozestupy. Srovnáno se zamíchaným textem.
+
+**Výsledek:** **platí** (není to oddělovač). Po q-slově přijde q-slovo častěji než průměr (A 13,3 % proti 9,3 %, B 21,4 % proti 18,6 %), rozestupy jsou jako v zamíchaném textu a četnost se mezi A a B liší dvakrát (9,9 % a 18,0 % slov).
+
+**Soubory:** `scripts/q_marker.py`, `docs/log.md`
+
+### Mají znaky pevné místo ve slově?
+Pro každý znak se spočítalo, jak často stojí na začátku, uprostřed a na konci slova. Pevnost pozic pak změřena i na 503 skutečných textech.
+
+**Výsledek:** **platí.** Na konci `n` 98,8 %, `m` 96,2 %, `y` 86,6 %; uprostřed `i` 99,8 %, `e` 99,0 %. Pevnost pozic 0,80; běžné texty 0,58–0,71, čínština po slabikách 0,96, vietnamština 0,80, sanskrt 0,81. Původní „nemá to žádný text“ bylo opraveno.
+
+**Soubory:** `scripts/q_marker.py`, `scripts/forward.py`, `scripts/sieve_scan.py`, FAKTA A1, A3, N11
+
+### Jsou slova psaná pozpátku?
+V latině jsou začátky slov pestré a konce jednotvárné; obrácená slova by to otočila. Změřen rozdíl pestrosti prvního a posledního znaku.
+
+**Výsledek:** **platí** pro jazyky s jednotvárnými koncovkami. Latina +0,76, italština +1,11, španělština +0,71, Voynich A +0,76, B +1,00, tedy stejný směr jako tyto jazyky čtené normálně. U češtiny (−0,05 a +0,05) test směr nerozliší.
+
+**Soubory:** `docs/log.md`
+
+### Kolik informace nese jeden znak?
+Jak dobře jde uhodnout další znak z předchozího, na Voynichu a na jazycích; později na 503 textech.
+
+**Výsledek:** **platí.** Voynich B 2,12 bitu na znak (po sloučení variant 1,89–1,95); z 503 textů mají podobně málo jen tři texty klasické čínštiny v pinyinu po slabikách (2,11–2,15), ostatní od 2,69. Původní „nemá žádný text“ platilo jen na hláskových písmech.
+
+**Soubory:** `scripts/variants.py`, `scripts/sieve_scan.py`, FAKTA A2, N11
+
+### Je nízká informace na znak způsobená výplní po jednotlivých znacích?
+Spočítal se podíl znaků, které jsou skoro jisté z předchozího znaku.
+
+**Výsledek:** **platí** (není). Skoro jistých znaků je 8 % (`q→o` 98 %, `i→n` 86 %), v jazycích 0–3 %; na úroveň jazyka by jich muselo být asi 40 %. Z toho odvozený odhad „1,6–1,8 glyfu na písmeno“ je jen hrubý dopočet z první noci.
+
+**Soubory:** `docs/log.md`
+
+### Výplň typu „la/ma“: které části slova nesou informaci?
+Jak dobře jde znak uhodnout ze zbytku slova. Kontrola: čeština s dětskou výplní la/ma (výplň musí vyjít 0, obsah ne).
+
+**Výsledek:** **platí.** Kontrola: výplň 0,00 bitu, obsah 0,70. Voynich: `i` 0,03, `n` 0,20, `q` 0,30 (skoro určené zbytkem slova); začátek slova 1,25, `l` 1,62, `r` 1,91. Po odstranění `qo-` a `-ey` stoupne informace na znak jen z 1,95 na 2,08 (čistá výplň by dala asi 2,24), takže to čistá výplň není.
+
+**Soubory:** `scripts/padding.py`, `scripts/slot_info.py`, FAKTA A10
+
+### Má slovo stavbu předpona + jádro + koncovka?
+Slova se dělí na předponu z malé sady, jádro a jednu z 16 koncovek.
+
+**Výsledek:** **platí.** Předpony `qo o q d y s`; koncovky `edy eedy dy ey eey y ain aiin ol ar or al am n l r`. Rozklad informace slova (B): předpona 1,41 + jádro 5,26 + koncovka 2,24 bitu.
+
+**Soubory:** `scripts/word_parts.py`, FAKTA A4, A11
+
+### Katalog částí slova: je slovo políčko v mřížce?
+Vypsány všechny předpony, jádra a koncovky a co se s čím pojí.
+
+**Výsledek:** **platí.** 34 315 slov, 7 předpon, 16 koncovek, 2 219 jader; polovinu slov pokryjí čtyři jádra (`k`, prázdné, `ch`, `kch`), 80 % slov 51 jader. U jádra `k` je obsazeno 74 ze 112 políček předpona × koncovka.
+
+**Soubory:** `scripts/part_catalog.py`, `docs/gramatika/KATALOG.md`, FAKTA G11
+
+### Jsou slova skoro stejně dlouhá?
+Délka slova a její rozptyl proti zápisům přirozených slov.
+
+**Výsledek:** **platí.** 4,38 ± 1,54 glyfu (rozptyl/průměr 0,35); zápisy přirozených slov 0,5–0,6.
+
+**Soubory:** `scripts/forward.py`, FAKTA A6
+
+### Je vysoký znak (gallows) obyčejné písmeno?
+Jak často je `k t p f` ve slově dvakrát, proti stejně častým písmenům latiny a italštiny; a jestli se u sousedních slov střídá.
+
+**Výsledek:** **platí** (není). Dvakrát ve slově jen v 1 % (latina `e` 15 %, `t` 7 %); má ho 43–54 % slov; rytmus mezi sousedy žádný (0,541 proti zamíchanému 0,526).
+
+**Soubory:** `docs/log.md`, FAKTA A7
+
+### Které znaky jsou samohlásky? (Suchotinův algoritmus)
+Algoritmus, který pozná samohlásky ze střídání znaků. Kontrola: na italštině, latině a okcitánštině vrátil a e i o u.
+
+**Výsledek:** **platí.** Samohlásky `o e a y (n)`, souhlásky `k ch d l i r q s p ckh m`. Tím padla domněnka, že `ch/d/s` jsou „samohláskové začátky“.
+
+**Soubory:** `docs/log.md`, FAKTA A9
+
+### Zdvojené souhlásky a souhláskové shluky
+Podíl slov se stejnou souhláskou dvakrát za sebou a podíl shluků, proti dobovým jazykům.
+
+**Výsledek:** **platí.** Zdvojení 0,3 % slov (jazyky 4,0–12,6 %); shluky 0,09 (jazyky 0,11–0,17).
+
+**Soubory:** `docs/log.md`, FAKTA A8
+
+### `p` a `f` před `e`
+Co následuje po každém ze čtyř vysokých znaků. Všimli si toho čtenáři při slepém srovnání rukopisu s návodem.
+
+**Výsledek:** **platí.** Po `k` následuje `e` v 39 %, po `t` ve 28 %, po `p` pod 1 %; po `p` je `ch` v 54 %, po `f` ve 49 %. V prvním řádku odstavce se tedy mění jen `kch` na `pch`. V literatuře známé.
+
+**Soubory:** `docs/log.md`, FAKTA A12
+
+### Jsou „písmena“ ve skutečnosti skupiny glyfů? (rozvláčná záměna)
+Slova se rozřezala na jednotky slučováním nejčastějších dvojic. Kontrola: italština zapsaná šifrou, kde je písmeno pevná skupina 1–3 glyfů; po rozřezání se má vrátit otisk italštiny.
+
+**Výsledek:** **platí** (není). Na kontrole se otisk vrátí (3,11 proti 3,14 bitu na jednotku). Voynich zůstane daleko: při 30 jednotkách 2,27 bitu, 3,28 jednotky na slovo. Stopka podle nejkratšího popisu (MDL) selhala, slučuje až k celým slovům.
+
+**Soubory:** `scripts/chunks.py`, FAKTA L, K
+
+### Skrývá jeden znak dvě písmena? (jen ze statistiky okolí)
+Model s jednou a se dvěma „osobnostmi“ znaku. Kontrola: uměle slité dvojice písmen v italštině a latině.
+
+**Výsledek:** **slabé.** Metoda selhala na kontrole: slitá dvojice nemá vyšší zisk (352–1324 mbit) než skutečné písmeno (512–2238), takže čísla pro Voynich nic neznamenají.
+
+**Soubory:** `scripts/split_test.py`, FAKTA K
+
+### Jsou koncové znaky jen koncové tvary písmen?
+Hledaly se dvojice znaků, které se liší jen pozicí a jinak se chovají stejně. Kontrola: italština přepsaná arabským písmem s pozičními tvary (správný dvojník první u 5 z 8 písmen), prostá italština (0 falešných).
+
+**Výsledek:** **platí** (nejsou). Ve Voynichu má skoro každý znak ze středu slova jako „koncový tvar“ totéž `y`. Koncovky jsou malá společná sada zakončení, ne tvary jednotlivých písmen.
+
+**Soubory:** `scripts/posforms.py`, `docs/log.md`
+
+### Slepená slova: je slovo nejmenší jednotka?
+Kolik slov jde rozříznout na dvě slova, která se běžně vyskytují samostatně. Kontrola: tatáž písmena zamíchaná a 337 textů.
+
+**Výsledek:** **platí** (není). Slova s jediným výskytem jdou rozříznout ve 33,5 % (A) a 41,2 % (B), zamíchaná písmena 4,9 % a 4,1 %, texty medián 5,7 %. Běžná delší slova jdou rozříznout v 79–80 % (texty medián 12,4 %).
+
+**Soubory:** `docs/log.md`, `VLASTNOSTI.md`
+
+### Písařské opravy v přepisu
+Kotva navržená agentem-kodérem: kdo píše výplň, nemá co opravovat. Spočítána místa, která přepis značí jako opravu.
+
+**Výsledek:** **otevřené.** Přepis značí asi 20 míst na 38 tisíc slov; bez srovnání s jinými rukopisy a bez prohlídky skenů to nerozhoduje.
+
+**Soubory:** `docs/log.md`, `KARTA.md`
+
+### Je slovo řada malých kroužků, z nichž každý má pár poloh?
+Otázka RemoteFox. Slovo rukou 1, 2 a 3 rozřezáno na deset míst (začátek, lavice, vysoký znak, druhá lavice, počet `e`, a/o, počet `i`, `d`, koncový znak, `y`). Měřeno, kolik bitů každé místo nese, kolik sdílejí dvě místa téhož slova nad zamícháním uvnitř stránky, kolik říká místo o místě dalšího slova a jestli počty `e` a `i` mezi sousedními slovy krokují. Pak totéž pro tři větší části: přední kus (všechno před `e`), počet `e`, zadní kus (všechno za `e`).
+
+**Výsledek:** **kroužky neplatí, tři části platí jako popis tvaru, ne jako doklad pomůcky.** Vzorec pokryje 78, 75 a 69 % slov. Deset volných míst by dalo 12,5 až 13,1 bitu na slovo a desítky tisíc nastavení; text má 7,8 až 8,5 bitu a 935 až 1 317 nastavení. Místa uvnitř zadního kusu jsou svázaná 0,3 až 0,66 bitu, uvnitř předního 0,27 až 0,40. Přes tři ruce má přední kus 17 nastavení nad 1 % slov a zadní 15, ale sedmnáctka závisí na prahu a na ruce (nad 0,5 % 29, nad 2 % 11; ruka 1 nad 1 % 24, ruka 3 15). Přední a zadní kus nejsou nezávislé: sdílejí 0,56 až 0,74 bitu. Počty `e` a `i` nekrokují. Značka na okraji f49v neříká, které místo slova je v jejím řádku rušné (−0,038; při zamíchání stejně nebo víc 4 029 z 5 000).
+
+**Soubory:** `scripts/slot_rings.py`, `data/slot_rings_run.txt`, `data/slot_pieces_run.txt`, `docs/pozorovani/krouzky.md`, `images/mechanismus/m7_krouzky.svg`, FAKTA A13–A15
+
+## 2. Volné varianty (dva tvary, jedno písmeno)
+
+### Které dvojice znaků jsou zaměnitelné?
+Podobnost okolí dvou znaků. Kontrola: čeština zašifrovaná šifrou se známými dvojníky (nalezeno 30 z 31) a nešifrovaná čeština a latina.
+
+**Výsledek:** **platí.** `ch/sh` 0,989, `k/t` 0,983, `ckh/cth` 0,969, `p/f` 0,965; nejlepší dvojice v češtině 0,937, v latině 0,920. Jediná trojice je `i/ii/iii`.
+
+**Soubory:** `scripts/glyph_pairs.py`, FAKTA B1
+
+### Co rozhoduje mezi `k` a `t`?
+Pravidlo naučené na sudých stránkách, zkoušené na lichých. Kontrola: české `é/ý`, kde koncovka dalšího slova volbu předpoví.
+
+**Výsledek:** **platí** (nic). Nic nepředpoví `k/t` líp než „vždycky `k`“ (62,7 %): rám slova 7 % informace, sousední slova 2–3 %, písař 0 %. U českého `é/ý` dá koncovka dalšího slova 42 %. Totéž `ch/sh`.
+
+**Soubory:** `scripts/kt_rule.py`, FAKTA B2
+
+### Volí se `k/t` kostkou, nebo rukou?
+Kostka nemá paměť; člověk, který se snaží o náhodu, střídá moc. Změřeno opakování stejné volby na řádku.
+
+**Výsledek:** **platí.** Opakování 62,5 % proti 57,5 % náhody, slábne se vzdáleností (+5, +2, +1, 0 bodů). Ani kostka, ani vědomá snaha o náhodnost; setrvačnost ruky.
+
+**Soubory:** `scripts/coin_test.py`, FAKTA B3
+
+### Je počet čárek `i` (`ain/aiin`) zvyk písaře?
+Podíl `ii` podle písaře a jestli ho předpoví jádro slova.
+
+**Výsledek:** **platí.** Písař 1 píše `ii` v 76 %, písaři 2 a 3 v 55 %; jádro nepředpoví (−3 až −7 %).
+
+**Soubory:** `scripts/coin_test.py`, FAKTA B4
+
+### Je i počet `e` a volba `a/o` v koncovce volná?
+Předpoví jádro slova, jestli bude `e` nebo `ee`, `al` nebo `ol`?
+
+**Výsledek:** **platí** (není volná). Jádro odstraní chyb: `e/ee` +23 %, `al/ol` +37 %, `ey/eey` +35 %, `ar/or` +10 % (B); v A slabé.
+
+**Soubory:** `docs/log.md`, FAKTA B5
+
+### Sloučení volných variant a testy znovu
+Sloučeno `t→k, f→p, cth→ckh, sh→ch, ii→i` a zopakována měření.
+
+**Výsledek:** **platí** jen zčásti. Různých slov 7202 → 5635, informace na znak 2,13 → 1,95. Tvrzení, že sloučení přiblíží Voynich jazyku, je **staženo**: rozdíl byl v šumu metody (±10–20 bodů).
+
+**Soubory:** `scripts/variants.py`, FAKTA N5
+
+### Jsou všechna slova na `qok-` jedna jednotka?
+Sloučení rodiny `qok-` (173 tvarů, 11 % textu B) a nové porovnání dvou půlek textu. Nula: sloučení náhodných slov se stejným podílem.
+
+**Výsledek:** **staženo.** První běh vypadal jako slabá podpora (46 % proti 30 %), druhý dal opak (38 % proti 42 %); rozdíl je v šumu optimalizátoru.
+
+**Soubory:** `scripts/merge_test.py`, `scripts/hop_match.py`, FAKTA N5
+
+### Detektor variant na úrovni slov
+Hledání slov, která se liší o znak a mají stejné sousedy. Kontrola: čeština s náhodným `e→ee` a čeština v šifře se dvěma zápisy.
+
+**Výsledek:** **slabé.** Na kontrole je správně jen polovina sloučení; na Voynichu první verze slepila nejčastější slova do jedné třídy. Jediná silná dvojice přísné verze je `qokedy ↔ qokeedy`.
+
+**Soubory:** `scripts/agglutinative.py`, `scripts/strict_variants.py`
+
+## 3. Hranice slov (šev)
+
+### Závisí začátek slova na konci předchozího?
+Vazba posledního znaku slova na první znak dalšího, nad zamíchaným textem.
+
+**Výsledek:** **platí.** B 0,24 bitu (245 mbit), A 0,13; jazyky kolem 0,10. Po `-y` přijde `qo-` v 31 %, jinak v 5–9 %. Jev je publikovaný (Currier 1976, Smith & Ponzi 2019, Rozanova & Temerev 2026).
+
+**Soubory:** `scripts/lines.py`, `scripts/padding.py`, FAKTA D1
+
+### Je to jen mezera na špatném místě u „…y qo…“?
+Všechna `y|qo` se spojila do jednoho slova a změřilo se, jestli je text přirozenější. Zvlášť se měřilo, jestli pravidlo platí u slov s jediným výskytem.
+
+**Výsledek:** **platí** (není). Vazba přes mezeru klesne jen z 0,24 na 0,20, rozptyl délky slov vyskočí z 1,54 na 3,27. U slov s jediným výskytem je `qo` po `-y` ve 14 % proti 7 %, tedy pravidlo na úrovni znaků.
+
+**Soubory:** `scripts/spaces_test.py`, FAKTA D7
+
+### Soustava střídání začátku slova uvnitř téhož jádra
+Vzalo se totéž jádro a sledovalo se, jak začíná podle konce předchozího slova. Kontrola: tatáž tabulka přes konec řádku je plochá.
+
+**Výsledek:** **platí.** B: po `-y` `qo-` 1,69×, `ch-` 0,64×; po `-n` `ch-` 1,63×, `qo-` 0,39×; po `-r/-s` holé jádro 1,4–2,2×. Je to celá soustava, ne jedno pravidlo.
+
+**Soubory:** `docs/log.md`, `docs/pozorovani/hranice_slov.md`, FAKTA D4
+
+### Tři podoby jader na `k`; jádra na `ch` bez předpony
+Podíl tvarů `k… / ok… / qok…` podle konce předchozího slova.
+
+**Výsledek:** **platí.** B po `-y` 12/29/59 %, po `-n` 3/74/23, po `-o` 53/16/31. Jádra na `ch` jsou v 99–100 % bez předpony; předponu berou jádra na `k l r p e`.
+
+**Soubory:** `docs/log.md`, FAKTA D2, D3
+
+### Rozhoduje poslední znak, nebo to, jaké slovo předchází?
+Co předpoví první znak slova líp: celé předchozí slovo, nebo jen jeho poslední znak. Kalibrace: řečtina (pravidla na hranici slov) a římská kronika Anonimo Romano s psaným zdvojením (*a llui*).
+
+**Výsledek:** **platí.** Poměr „poslední znak / celé slovo“: Voynich B 1,38, A 1,26; jazyky 0,28–0,58; řečtina 1,37; psané italské zdvojení 0,36 (spouští konkrétní slova). Ve Voynichu rozhoduje znak.
+
+**Soubory:** `docs/log.md`, FAKTA D5
+
+### Který směr: mění se začátek dalšího slova, nebo konec předchozího?
+Test uvnitř téhož typu slova. Kalibrace: řečtina, kde pohyblivé ν působí zpětně, vyšla správně.
+
+**Výsledek:** **platí.** V B má totéž slovo `qo-` po `-y` v 52 %, jinak v 17 %; směr je dopředný. V A jsou oba směry podobné.
+
+**Soubory:** `scripts/boundary_direction.py`, FAKTA D6
+
+### Je šev stejný u všech písařů?
+Tabulka švu zvlášť pro písaře 1, 2, 3 a pro sekce.
+
+**Výsledek:** **platí** s upřesněním. Písaři 2 a 3 mají tabulku skoro totožnou; A a B se liší v řádku po `-n` a v chování `-y`. Pozdější měření po rukách ukázalo, že síla švu je věc ruky (viz oddíl 8).
+
+**Soubory:** `docs/log.md`, FAKTA D8, H11
+
+### Jaký tvar má slovo o samotě? (popisky)
+Popisky nemají souseda. Změřen tvar jader na `k` v jednoslovných popiscích.
+
+**Výsledek:** **platí.** `ok` 92 %, `qok` 2 %, holé `k` 6 % (zodiak 99 % `ok`). Předponu `o-` dostává v popiscích stejná třída jader jako v textu, takže to není obecná značka jména.
+
+**Soubory:** `docs/log.md`, FAKTA D9
+
+### Nepovinné mezery u krátkých kousků
+Tentýž řetězec psaný dohromady i zvlášť a vazba mezi dlouhými slovy.
+
+**Výsledek:** **platí.** `sain` 142× proti `s ain` 41×. Asi polovina vazby přes mezeru je kolísání mezer; mezi slovy o 5 a více glyfech zbývá 0,121 bitu (jazyky 0,013–0,054).
+
+**Soubory:** `docs/log.md`, FAKTA D10
+
+### Drží šev i na jistých mezerách a v syrovém přepisu?
+Přepis rozlišuje jisté a nejisté mezery. Měření zopakováno jen na jistých a bez slučování variant.
+
+**Výsledek:** **platí.** Jen jisté mezery: `qo` po `-y` 3,88× (B). Nejisté mezery se chovají jako spoje uvnitř slova (vazba 559 mbit). Syrový přepis: zisk slova B 0,001, A 0,002.
+
+**Soubory:** `docs/log.md`, FAKTA C8
+
+### Co přesně spouští `qok`, `ok` a holé `k`?
+Podíl tvarů podle posledních tří glyfů předchozího slova.
+
+**Výsledek:** **platí.** `qok` po každém koncovém `y` podobně (`-edy` 66 %, `-chey` 59 %, `-ody` 58 %); `ok` po `-ain` 74 %, `-air` 73 %; holé `k` po `-ol` 64 %. V A se koncové `y` chová jinak (po `-chy` holé `k` 75 %).
+
+**Soubory:** `docs/log.md`
+
+### Co je `q`: ruší střet samohlásek, nebo otvírá úsek?
+Dvě hypotézy s předpovědí: `qo-` má být vzácné u osamoceného slova a na začátku řádku; začátky řádků se mají podobat slovům po `-y`.
+
+**Výsledek:** **staženo.** V popiscích je `qo-` vzácné (2 %), ale na začátku řádku ho má 39 % jader na `k` (B) bez ohledu na konec předchozího řádku. Ani jedna hypotéza nevysvětlí obojí.
+
+**Soubory:** `docs/log.md`
+
+### Kolik švu vysvětlí pravidlo předpon?
+Slova uvnitř odstavců se přeházela a předpony se přelosovaly podle nového souseda.
+
+**Výsledek:** **platí.** Pravidlo předpon vrátí asi čtvrtinu vazby (hranice 245 → 60 mbit). Zbytek je volba druhu slova podle konce předchozího: po `…n` slovo na `ch…` 1,61×, po `…y` 0,66×.
+
+**Soubory:** `scripts/order_null.py`, FAKTA D11
+
+### Odříznutí spuštěných předpon
+Zkusilo se odříznout předpony, které šev „přidal“, a změřit text znovu.
+
+**Výsledek:** **slabé.** Test je kruhový: odříznutí podle předchozího slova samo vyrobí vazbu. Čisté je jen to, že se slovník nezmenší (podíl různých slov zůstane 0,19).
+
+**Soubory:** `docs/log.md`
+
+### Italská obdoba: pomocná samohláska podle souseda
+Stará toskánština píše *in iscuola*, ale *la scuola*. Změřeno na 1,28 mil. slov a na dalších románských jazycích.
+
+**Výsledek:** **platí** jako shoda typu pravidla. `i-` po souhlásce 54,6 %, po samohlásce 9,7 %; iberské jazyky a latina bez rozdílu; sardinština taky (malý vzorek). Jako doklad jazyka **staženo** (FAKTA N2): pravidlo na švu je konvence zápisu.
+
+**Soubory:** `scripts/candidate_check.py`, `docs/pozorovani/hranice_slov.md`, FAKTA D12, N2
+
+### Jak přísný je šev?
+O kolik pomůže poslední znak při hádání začátku dalšího slova. Totéž na 503 textech.
+
+**Výsledek:** **platí.** B: úspěšnost odhadu prvního znaku 25,4 % → 33,6 %, tvaru předpony 44 % → 59–60 %; další okolnosti nepřidají nic. A: 29,8 → 29,5 %. Texty: medián +1,2 bodu, 95 % +4,9. Šev je sklon, ne tvrdé pravidlo.
+
+**Soubory:** `scripts/seam_rule.py`, FAKTA D14, D15
+
+### Závisí koncovka na tom, jestli za slovem něco následuje?
+Koncovky uprostřed řádku, na konci řádku a v jednoslovných popiscích.
+
+**Výsledek:** **platí.** B uprostřed / konec řádku / popisek: `-y` 9,5 / 20,3 / 19,6 %; `-ey` 6,2 / 2,8 / 0,4 %; `-am` 0,5 / 15,2 / 2,9 %.
+
+**Soubory:** `scripts/pausal_endings.py`, FAKTA D16
+
+### Dá se tvar „o samotě“ popsat jednoduchým přepisem koncovky?
+Hledal se přepis typu „`-ey` se o samotě píše bez koncovky“. Kontrola: 503 textů s umělými řádky (nejvýš 0,009).
+
+**Výsledek:** **slabé.** U popisků přepis `ey → bez koncovky` zlepší předpověď o 0,15 bitu (B); u konců řádků žádný jednoduchý přepis nepomáhá.
+
+**Soubory:** `scripts/pausal_endings.py`, FAKTA D17
+
+### Vyrobí šev lidé, kteří píšou nesmysly?
+Vzorky od 35 dobrovolníků (Gaskell & Bowern 2022), stejná míra hranice.
+
+**Výsledek:** **platí.** Medián 73 mbit, tedy jako jazyk; Voynich B 207. Úroveň B mají jen 3 z 35 lidí, každý svým trikem. Voynich má jeden systém napříč písaři.
+
+**Soubory:** `data/gibberish/`, FAKTA L
+
+### Vyrobí šev některý publikovaný generátor?
+Vlastní opisovací generátor a údaje z literatury pro Naibbe a Timm–Schinner.
+
+**Výsledek:** **platí** (ne). Generátory 0,006–0,05 bitu proti 0,20–0,24.
+
+**Soubory:** `scripts/self_citation.py`, `docs/reserse/anchors.md`, FAKTA D13
+
+### Kde ve slově sedí vazba na souseda?
+Vazba sousedních slov zvlášť pro začátky, jádra a konce (první měření, 30. 9.).
+
+**Výsledek:** **staženo.** Vyšlo, že jádra nesou vazbu jako kmeny slov (100–113 mbit) a „smysl sedí v jádrech“. Pozdější přísnější měření dalo zisk slova na jádrech 0,001; jediná vazba vede z konce slova do začátku dalšího (FAKTA F2, F17).
+
+**Soubory:** `docs/log.md`
+
+## 4. Mezera a oddělovače
+
+### Je mezera daná okolními znaky?
+Mezery se smazaly a vracely jen podle dvou znaků vlevo a dvou vpravo. Srovnání s 503 texty.
+
+**Výsledek:** **platí.** Přesnost 94–96 %; okolí odstraní 68–80 % nejistoty mezery. Texty: medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské astronomické tabulky (83 %). V literatuře známé.
+
+**Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
+
+### Je vysoký znak skutečný oddělovač slov?
+Mezery zahozeny, text řezán před každým gallows. Kontrola: 450 textů bez mezer řezaných před stejně častým písmenem (medián zisku 0,094).
+
+**Výsledek:** **platí** (není). Zisk kusu B 0,000, A 0,001; řez před `ch` nebo `d` vyjde stejně.
+
+**Soubory:** `scripts/gallows_split.py`, `data/gallows_split.tsv`, FAKTA I9
+
+### Gallows jako hranice slabik: vyjde po rozdělení jazyk?
+Slova rozdělena před gallows a dosazena do slabik jazyků.
+
+**Výsledek:** **staženo.** Okcitánština vypadala nadějně (14,1 % zásahů), ale férová kontrola se zamíchanými celými slovy dá 14,2 %; tři častá slova dělala 47 % zásahů.
+
+**Soubory:** `scripts/split_gallows.py`, `docs/log.md`
+
+### Mezery srovnané podle okolních znaků
+Mezery přepsány podle většiny případů se stejným okolím a změřeno opakování znovu.
+
+**Výsledek:** **platí.** Změní se 3,4 % (A) a 2,8 % (B) mezer; opakované trojice B stoupnou z 35,9 na 64,2 z tisíce. Nestálá mezera část opakování schovává.
+
+**Soubory:** `scripts/agent_tests.py`, `docs/log.md`
+
+## 5. Řádek, odstavec, stránka
+
+### Je řádek zalomená próza?
+Vazby uvnitř řádku a přes konec řádku. Kontrola: italština zalomená do stejných řádků a italština s úsekem věty na řádek.
+
+**Výsledek:** **platí** (není). Znak → znak uvnitř / přes konec: B 247 / 5 mbit, A 138 / 4; zalomená italština 67 / 44. Publikováno i jinde.
+
+**Soubory:** `scripts/lines.py`, FAKTA E1
+
+### Je řádek verš?
+Rým posledních slov řádků (kontrola Dalimil) a délka posledního řádku odstavce.
+
+**Výsledek:** **platí** (není). Rým 1,06–1,21 (Dalimil 3,5–6,3); poslední řádek odstavce je kratší (0,56–0,71), verše mají řádky stejné.
+
+**Soubory:** `scripts/lines.py`, FAKTA E6
+
+### Vyplňují řádky šířku stránky?
+Délka řádků v sekci receptů proti italštině sázené do šířky a proti úseku věty na řádek.
+
+**Výsledek:** **platí.** 61,2 ± 6,4 glyfu (kolísání 0,10); úsek věty na řádek 0,61. Jestli je řádek samostatný obsah, nebo se zápis na začátku řádku jen resetuje, test vazby ob jedno slovo nerozhodl (signál v šumu).
+
+**Soubory:** `scripts/line_shape.py`, FAKTA E2
+
+### Má první slovo řádku znak navíc?
+První slova řádků hledána ve slovníku slov ze středu řádků, celá a bez prvního znaku.
+
+**Výsledek:** **platí.** `y s d p` jsou na začátku řádku 2,2–7× častější; po odříznutí je to běžné slovo v 88–96 %. Hypotéza „`y-/s-/d-` je jiné `qo-`“ neprošla.
+
+**Soubory:** `scripts/line_start.py`, FAKTA E3
+
+### Podle čeho se vybírá písmeno navíc?
+Písmeno navíc zvlášť od slova pod ním.
+
+**Výsledek:** **platí.** Před `t` je to `y` v 93 %, před `k` `y` 75 %, před `l` `o` 84 %, před `a` `s` 50 %. První znak základu dává o písmenu 0,63–0,80 bitu, řádek nad ním nejvýš 0,09.
+
+**Soubory:** `scripts/extra_letter.py`, FAKTA E14
+
+### `-am` a `g` na konci řádku
+Podíl slov na `-m` na konci řádku a uprostřed.
+
+**Výsledek:** **platí.** Na konci řádku A 11 %, B 20 %; uprostřed 1,8 a 0,6 %. `-am` bere místo více koncovkám najednou. Publikováno (Bowern & Lindemann 2021).
+
+**Soubory:** `docs/log.md`, FAKTA E4
+
+### Značí zdobné `p/f` začátek odstavce?
+Podíl prvních slov odstavce začínajících na `p/f`.
+
+**Výsledek:** **platí.** Recepty 59 %, herbář 43 %, jiné řádky 1 %.
+
+**Soubory:** `scripts/recipes.py`, FAKTA E5
+
+### Začínají recepty formulí nebo číslem?
+První až čtvrté slovo 292 odstavců sekce receptů.
+
+**Výsledek:** **platí** (ne). První slovo je ze 77 % různé, pět nejčastějších pokryje 10 %; na druhém a třetím místě žádná malá sada slov.
+
+**Soubory:** `scripts/recipes.py`, FAKTA E10
+
+### Mají recepty závěrečnou formuli?
+Poslední slova odstavců.
+
+**Výsledek:** **platí** (ne). Pět nejčastějších posledních slov pokryje 13 % (všechna slova 12 %); poslední dvojice jsou skoro všechny jedinečné.
+
+**Soubory:** `docs/log.md`, FAKTA E10
+
+### Formule v herbáři
+Nejčastější trojice slov podle počtu stránek. Kontrola: kastilský Macer a italský Crescenzi.
+
+**Výsledek:** **platí** (chybí). Voynich 4 z 95 stránek; Macer 37 ze 107, Crescenzi 23 ze 130. Ani po odloupnutí předpon a koncovek se formule neobjeví.
+
+**Soubory:** `docs/log.md`, FAKTA E10
+
+### Je první slovo stránky herbáře jméno rostliny?
+Opakuje se první slovo na stránce víc než jiná slova? Opakovaná první slova prohlédnuta na skenech.
+
+**Výsledek:** **platí** (není). Opakuje se 1,8× (druhé slovo 2,9×); po odříznutí iniciály je to běžné slovo. `pchor` stojí nad třemi různými rostlinami (f19r, f21r, f52v).
+
+**Soubory:** `docs/log.md`, FAKTA E9, I16
+
+### Je první slovo odstavce nadpis?
+Podíl jedinečných slov na prvním místě odstavce a co zbyde po odříznutí prvního znaku.
+
+**Výsledek:** **platí** (není). Jedinečnost (44–52 %) dělá přilepená gallows; pod ní je slovo, které se jinde vyskytuje v 61–78 %.
+
+**Soubory:** `docs/log.md`
+
+### Text zapsaný do tabulky a čtený po sloupcích
+Vazba slov vedle sebe a pod sebou. Kontrola: latina v řádcích a latina transponovaná.
+
+**Výsledek:** **platí** (není). Voynich B vedle 178, pod sebou 20 mbit; transponovaná latina 8 a 166.
+
+**Soubory:** `scripts/transposition.py`, FAKTA E8
+
+### Přeházená slova uvnitř řádku
+Vazba na vzdálenost 1, 2, 3. Kontrola: jazyky s přeházenými slovy v řádku mají plochou křivku.
+
+**Výsledek:** **platí** (nejsou). B 146 / 45 / 33 mbit, poměr 0,31 jako jazyky (0,21–0,32); přeházené jazyky 0,75–1,02.
+
+**Soubory:** `docs/log.md`, FAKTA E7
+
+### Čte se text pod sebou nebo šikmo?
+Vazba slova na slovo o řádek níž s posunem −3 až 3. Kontrola: 517 textů zapsaných po sloupcích.
+
+**Výsledek:** **platí** (nečte). Voynich −0,010 až 0,008; texty po sloupcích medián 0,186, tedy nejvýš dvacetina. Míra ukazuje asi pětinu skutečné vazby, platí jen srovnání.
+
+**Soubory:** `scripts/grid_order.py`, FAKTA E15, N17
+
+### První písmena řádků: abeceda nebo číslování?
+Sloupec prvních znaků řádků v odstavcích.
+
+**Výsledek:** **platí.** Abeceda ani číslování to není: řádky začínají skoro jen na `o s d y q t sh` a znaky se opakují. Je tam ale svislé pravidlo: stejný znak pod sebou A 5,5 % (zamíchané 14,2 %), po `o` chodí `q` 2,1×. Kalibrace na jiných rukopisech chybí.
+
+**Soubory:** `scripts/line_initials.py`, FAKTA E12, E13
+
+### Akrostich: zpráva v prvních znacích řádků
+Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pokus sloupec rozlomit proti 66 jazykům.
+
+**Výsledek:** **slabé.** Sloupec má fakticky 8 znaků, takže záměna nad plnou abecedou to není. Zprávu se slitými písmeny test zachytí jen u 70 % jazyků (A) a 85 % (B). Dvě dřívější „uzavření“ byla po recenzích stažena.
+
+**Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
+
+### Sloupce písmen na okraji stránek
+Vypsány okrajové sloupce jednotlivých znaků (f49v, f66r, f76r).
+
+**Výsledek:** **platí.** Písmena se opakují, na f49v periodicky, takže to není abeceda; číslování v cyklu vyloučené není.
+
+**Soubory:** `docs/log.md`, FAKTA E17
+
+### Kruh na f57v
+Řádek kruhového textu a výskyt jeho znaků jinde.
+
+**Výsledek:** **platí.** Řada 17 znaků stojí čtyřikrát za sebou; několik jejích znaků se jinde v rukopise skoro nevyskytuje. Co řada znamená, není známo.
+
+**Soubory:** `images/f57v.jpg`, FAKTA I7
+
+### Je řádek záznam s políčky?
+Kolik říká místo v řádku o slově, které tam stojí.
+
+**Výsledek:** **platí** (není). 20,5 ± 2,3 mbit (hvězdy), 17,1 (herbář A), 6,5 (lázně); generátor bez obsahu −0,4.
+
+**Soubory:** `scripts/line_fields.py`, FAKTA F15
+
+### Opisoval písař z řádku nad sebou?
+Podobnost slova ke slovům nad ním proti slovům jinde v předchozím řádku.
+
+**Výsledek:** **platí** (nepotvrzeno). Efekt byl polohou v řádku: bez krajních pozic B +0,004, jazyky +0,023.
+
+**Soubory:** `docs/log.md`
+
+### Proud písmen v jednom rysu slova nebo po řádcích
+Nese některý jednoduchý rys (poslední znak, délka, počet `e`…) proud písmen? Kontrola: písmena italštiny +0,58 bitu.
+
+**Výsledek:** **platí** (nenese). Zisk rysu nejvýš 0,05 bitu; po řádcích nic kromě délky řádku, kterou dělá rozvržení kolem kreseb.
+
+**Soubory:** `docs/log.md`, FAKTA F9
+
+### Je řádek přeskládaný pytel termínů?
+Srovnáno, jak „vyladěné“ je skutečné pořadí řádku proti 200 přeskládáním.
+
+**Výsledek:** **otevřené.** B 0,786, generátor slovo po slově 0,787; test nerozhodl.
+
+**Soubory:** `docs/log.md`
+
+### Skáče slovník na hranici odstavce?
+Sbírka hesel by měla mít skok slovníku mezi hesly. Kontrola: 71 textů s odstavci.
+
+**Výsledek:** **slabé.** Metoda nerozlišuje: skutečné sbírky hesel mají skok malý nebo žádný a generátor má stejný jako Voynich B.
+
+**Soubory:** `scripts/paragraph_step.py`
+
+### Paralelní místa: vrací se úsek se změnou?
+Zarovnání okolí všech dvojic výskytů vzácných slov; srovnání se stránkami se zamíchanými slovy.
+
+**Výsledek:** **slabé.** Silných míst je 32 proti 7 u zamíchaných, nejdelší doslovně shodný běh jsou tři slova. Kalibrace na skutečných textech chybí.
+
+**Soubory:** `scripts/parallels.py`, `docs/gramatika/PARALELY.md`
+
+### Pravidla polohy, která viděli čtenáři
+Čtenáři a tři gramatiky vypsali desítky pravidel typu „tohle slovo neotvírá řádek“. Každé spočítáno pro ruce 1, 2, 3 zvlášť proti náhodnému rozmístění na téže stránce, kde to šlo se zasazeným signálem.
+
+**Výsledek:** **zčásti platí**. Drží: před `q` žádná řádková značka; `dy` a holé `aiin` neotvírají řádek; volné `s` před `a`/`o` a nikdy před `q`; otvírák `y cheeo l` + `k`/`t` v receptech; druhý řádek odstavce na `d`. Většina je důsledek už známých pravidel řádku a švu. Nedrží: `s` jako spojka, `dain`/`daiin` jako počítadlo, `daiin shey` jako formule, dlouhé odstavce jako slepená hesla.
+
+**Soubory:** `scripts/todo_rules.py`, FAKTA P21–P32
+
+### Je počet čárek v `ain`/`aiin` zvyk písaře, nebo archu?
+Ruka 2 píše `ain` v lázních v 53 %, v herbáři v 19 %. Je to jiný písař, nebo jiné místo?
+
+**Výsledek:** **nerozhodnuto, ale zvyk písaře to není**. U rukou 2 a 3 podíl kolísá mezi archy (lázně 27–69 %), u ruky 1 ne. Jednotkou je stránka až arch. Herbář ruky 2 se v několika rysech podobá ruce 5; rozhodlo by jen písmo na skenech.
+
+**Soubory:** `scripts/todo_rules.py`, FAKTA P29
+
+### Říká sloupec znaků na f49v něco o svých řádcích? (T5)
+Na f49v stojí před každým z 26 řádků jeden znak. Tři měření: jestli jsou si řádky pod stejným znakem podobnější než řádky pod různými (jádra, profil koncovek, první slovo; proti značkám zamíchaným mezi řádky, se zasazeným vlivem jako kontrolou síly); jestli je sloupec písmeno ze začátku řádku napsané stranou (jak často řádky začínají na `y`, `d`, `s` proti 88 stránkám téže ruky); a jestli řádky pod stejným znakem nebo na stejném místě cyklu sdílejí skupinu znaků (hledání nejlepší skupiny opakované na 5 000 zamícháních).
+
+**Výsledek:** **o obsahu řádku nic měřitelného; řada sama je pevná.** Profil koncovek pod stejným znakem 0,537 proti 0,463 (p 0,07), jádra p 0,25, první slovo p 0,62; test by s jistotou viděl jen vliv na polovinu slov řádku. Nejlepší společná skupina znaků (`oke` ve 4 z 5 řádků pod `y`) vyjde při zamíchaných značkách stejně silná v 600 z 5 000 případů. Řádky f49v začínají na `y`, `d` nebo `s` jen ve 12 % (medián stránek ruky 38 %, stejně nebo níž 5 z 88), přísnější míra rozdíl neukazuje (46 % proti 47 %). Nový popis: se sloučením `f` = `p` a `@192;` = `r` je sloupec řada `p o r y e ɔ` třikrát přesně, a arabské číslice 1 až 5 stojí u druhého až šestého znaku, tedy značka `p` a pět očíslovaných znaků. Na f76r nic, f66r nešlo spárovat. Srovnání s kruhem na f57v má vysokou prioritu.
+
+**Soubory:** `scripts/column_f49v.py`, `scripts/margin_key.py`, `scripts/todo_mechanism.py`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T5), `docs/pozorovani/cisla.md`, FAKTA E18
+
+### Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?
+Pořadí znaků sloupců na f49v a f66r proti pořadí sedmnácti znaků kruhu na f57v, nejdřív z přepisu a pak s tvary ověřenými na skenech; proti zamíchání a proti všem pořadím šestice.
+
+**Výsledek:** **společná zásoba tvarů platí, pořadí staženo.** Z přepisu vyšlo pořadí kruhu na 7 z 20 000 zamíchání, ale se ztotožněními, která na skenech neobstála. S jistými tvary dá stejně dobrou shodu 46 % všech pořadí šestice. Obstálo: společné tvary `p o r y k d` a „dvojka“; kruh i sloupec rozlišují stejné dva tvary `r`; na f66r stojí `c` a `@172` ve stejném pořadí jako 16. a 17. místo kruhu. f66r proti pořadí kruhu: 12 kroků zpět proti 14,5 (9 %).
+
+**Soubory:** `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `data/column_f66r_run.txt`, `docs/pozorovani/rada_znacek.md`, `docs/pozorovani/cisla.md`, FAKTA E22
+
+### Co ukáže sken f49v v plném rozlišení?
+f49v byla ve složce jen v polovičním rozlišení; stažena ve dvojnásobném (2935 × 3769 bodů). Na ní srovnány tvary: `e` a oblouček ze sloupce proti řadě na f57v, číslice 1 až 5 proti foliaci a značkám složek, šířka a odstín tahu. Okraj prohledán v celé výšce na další číslice.
+
+**Výsledek:** **`e` ze sloupce není znak 16. místa řady na f57v** (tři čitelné výskyty jsou kulaté `c` bez dlouhého tahu, čtvrtý nejde poznat). **Oblouček v řadě protějšek nemá** a jeho tři výskyty jsou tři různé tvary. **Číslice mají tvary jako foliace** (vzpřímená čtyřka, pětka jako vlnovka s praporkem), ne jako značky složek; odstín to nepotvrzuje (tah 2,6 až 3,7 bodu proti 3,4 až 4,5 u sloupce, číslice 2 až 5 bledší než foliace). Další číslice na okraji nejsou. Kdo a kdy číslice psal, je **otevřené**. Více listů herbáře je ve složce jen v polovičním rozlišení.
+
+**Soubory:** `docs/pozorovani/skeny_dluhy.md` (oddíly A, B1, B2), `data/scans/f49v_full.jpg`, `images/znacky/`, FAKTA E18, E22
+
+### Jsou v přepisu nebo na okrajích skenů další zapsané značky?
+Sedm hledání přes celý přepis (lokusy z jednoho znaku, první, druhý a poslední znak řádku čtený svisle, kusy řady z f57v, vzácné a osamělé znaky, hlavičky stránek a archů), každé proti zamíchání. K tomu prohlídka 207 skenů: celé stránky a 70 výřezů v plném rozlišení.
+
+**Výsledek:** **další řada značek není.** Hledání samo najde f49v a f57v (oba 0 z 1000 zamíchání) a nic dalšího. `o r y e` se svisle nevrací ani jednou, kus řady z f57v o čtyřech a více znacích taky ne, hlavička archu není. Na skenech jsou věci s povahou stupnice jen uvnitř kreseb (f67r2, f67v, rozety, f70r1, f69r). **Nové:** první znak řádku se pod sebou střídá se směrem: stejný znak pod sebou 267krát proti čekaným 492, `q` nad `ch` 37krát a obráceně 12krát, nesouměrnost 130 proti 77 ± 10 (0 z 1000). Pevný cyklus to není.
+
+**Soubory:** `scripts/setting_marks.py`, `data/setting_marks_run.txt`, `docs/pozorovani/znacky_nastaveni.md`, `docs/pozorovani/okraje_skenu.md`, FAKTA E19, E20
+
+### Jdou začátky řádků pod sebou po kruhu? (T6)
+Tabulka přechodů „první znak řádku → první znak řádku pod ním“ pro osm nejčastějších znaků. Zkoušeno všech 5 040 kruhových pořadí na polovině odstavců; měřen podíl přechodů o jedno nebo dvě místa po kruhu na druhé polovině. Proti řádkům zamíchaným v odstavci, pouhému vyhýbání stejnému znaku, zasazenému kruhu a náhodným oblibám dvojic bez kruhu.
+
+**Výsledek:** **kruh se nepotvrdil, pouhé vyhýbání ale nestačí.** Krok po kruhu +0,100 (A) a +0,064 (B); zamíchání nejvíc +0,076 a +0,051, jen vyhýbání +0,005 a +0,002. Kotouč, který by nesl celou vazbu, dává +0,19 a +0,16. Stejný krok jako rukopis dají náhodné obliby dvojic bez kruhu (+0,097 a +0,087; rukopisu dosáhne 18 a 32 běhů ze 40). Úspornější popis je několik oblíbených dvojic (`o→q`, `q→ch`, `y→o`) a vyhýbání stejnému znaku.
+
+**Soubory:** `scripts/todo_mechanism.py t6`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T6), FAKTA E21
+
+## 6. Pořadí slov
+
+### Otisk jazyka přes graf „co za čím následuje“
+Slova nahrazena čísly, porovnán graf přechodů mezi texty. Kontrola: dvě půlky téhož jazyka.
+
+**Výsledek:** **slabé.** Mezi různými jazyky je metoda slepá: Voynich proti jazyku vyjde stejně jako zamíchaný Voynich (rozdíl ±0,02 u všech 24 jazyků) a porovnání půlek kolísá o 10–20 bodů.
+
+**Soubory:** `scripts/markov_match.py`, `scripts/hop_match.py`, `scripts/cross_match.py`, `scripts/period_battery.py`, FAKTA K
+
+### Dosazení: co kdyby slova Voynichu byla slova jazyka X?
+Párování naučené na sudých stránkách, dosazené do lichých. Kontrola: čeština „přeložená“ stejným postupem a zamíchaný Voynich.
+
+**Výsledek:** **platí.** Skutečný text +0,60 až +1,42, přeložená čeština −0,64 až −0,73, Voynich −0,86 až −1,03, zamíchaný Voynich −1,00 až −1,13. Dosazený Voynich pořadím jazyk nepřipomíná.
+
+**Soubory:** `scripts/substitute.py`
+
+### Vysvětlí nízkou shodu půlek jazyk s příponami?
+Maďarština, finština, baskičtina stejným testem.
+
+**Výsledek:** **platí** (nevysvětlí), s výhradou nestabilní míry. Finština 74 %, baskičtina 59 %, maďarština 52 %, čeština 52 %, Voynich B 30 %.
+
+**Soubory:** `scripts/agglutinative.py`
+
+### Pomáhá předchozí slovo hádat další? (zisk slova)
+Model učený na polovině textu a zkoušený na druhé; pak přes všechny srovnávací texty.
+
+**Výsledek:** **platí.** Zisk slova B 0,005, A 0,003 bitu; 503 textů nejméně 0,020 (sanskrtský lékařský spis ve verších), medián 0,25. Platí i na jádrech (0,001) a v každé sekci. Jádro je publikované (Reddy & Knight 2011, Rozanova & Temerev 2026).
+
+**Soubory:** `scripts/lm_gain.py`, `scripts/lm_scan.py`, `data/lm_scan.tsv`, `docs/pozorovani/poradi_slov.md`, FAKTA F1, F2
+
+### Co nulový zisk slova nevylučuje
+Simulovaná šifra „písmeno na slovo“ a opisovací generátor stejným testem.
+
+**Výsledek:** **platí.** Šifra 0,011, generátor Timm–Schinner 0,000. Nulový zisk tedy neříká „nesmysl“; říká, že slovo Voynichu není slovo otevřeného textu.
+
+**Soubory:** `scripts/class_search.py`, `scripts/lm_gain.py`, FAKTA F3
+
+### Kolik vazby sousedů je slovní a kolik hraniční?
+Rozklad vazby na „jak další slovo začíná“ a „které slovo to je“, očištěno od tématu.
+
+**Výsledek:** **platí.** B: hraniční část 245 z 249 mbit; slovní část 14–21 mbit, texty 43–376. První zápis měl chybu ve výpočtu a byl opraven.
+
+**Soubory:** `scripts/lexical_share.py`, FAKTA F4
+
+### Chybějí Voynichu funkční slova?
+Jazyky bez členů a předložek mají slovní vazbu stejně nízkou. Ověřeno na četnostech.
+
+**Výsledek:** **platí** (nechybějí). Deset nejčastějších slov pokryje 20–23 % jako v jazyce s funkčními slovy; bez funkčních slov by to bylo 4–7 %.
+
+**Soubory:** `scripts/lm_gain.py`, `scripts/word_typology.py`, FAKTA C4
+
+### Opakované dvojice slov
+Podíl opakovaných dvojic nad zamíchaný text, próza i verš.
+
+**Výsledek:** **platí.** Voynich 1,24–1,28×, všechny skutečné texty 1,49–4,59×. Nejméně ze všech.
+
+**Soubory:** `docs/log.md`, FAKTA F5
+
+### Lokální opakování: text, nebo opisování?
+Opakování dvojic do 200 slov proti jednotlivým textům a opisovacímu generátoru.
+
+**Výsledek:** **platí** po opravě. Voynich 1,9–3,2×, jednotlivé texty 1,5–3,7×, opisovací generátor 11–16×. Původní „jazyky 4,5–11ד bylo artefakt vzorků slepených z více děl (FAKTA N9).
+
+**Soubory:** `docs/log.md`, FAKTA F7, N9
+
+### Je totéž slovo zapsané pokaždé jinak?
+Sloučení obměn (bez předpony, `ee → e`, `o → a`) a opakované dvojice znovu.
+
+**Výsledek:** **platí** (nepotvrzeno). Opakované dvojice po sloučení klesnou (B 1,24 → 1,09); slabé opakování je vlastnost textu, ne obměn zápisu.
+
+**Soubory:** `docs/log.md`
+
+### Schovávají se funkční slova v předponách?
+Krátká slova v italských receptech přilepena k dalšímu slovu.
+
+**Výsledek:** **platí** (neschovávají). Opakované dvojice po přilepení stoupnou na 3,9–18, ne klesnou.
+
+**Soubory:** `docs/log.md`
+
+### Opakování slova ob jedno (ABA)
+Zarovnaná opakování na vzdálenost 1–4 a podíl sledů typu `chedy qokain chedy`.
+
+**Výsledek:** **platí.** ABA: B 2,6×, A 1,9× nad očekávání; jazyky 0,5–1,15; Timm–Schinner 49×. Jinak jen hrbol na vzdálenosti 2 (B 1,97 / 1,11 / 1,03 / 1,06; generátor 4,1 / 5,7 / 4,2 / 4,9).
+
+**Soubory:** `scripts/facts.py`, FAKTA F6, F8
+
+### Zbytková vazba sousedů bez slučování
+Plná vazba slovo → slovo po odečtení tématu a posledního znaku.
+
+**Výsledek:** **otevřené.** B má asi 0,09 bitu, které held-out model nevidí; stejně vypadá simulovaná šifra. Nic nevylučuje ani neprokazuje.
+
+**Soubory:** `docs/log.md`
+
+### Sahá syntax tříd slov za souseda?
+Vazba tříd na vzdálenost 2 nad to, co dá řetězec sousedů.
+
+**Výsledek:** **slabé.** Přebytek B 28, A 13 mbit; jazyky 12–51. V rozsahu jazyků, nerozhoduje.
+
+**Soubory:** `scripts/order_null.py`, FAKTA F10
+
+### Slovosled: hledí častá slova dopředu, nebo dozadu?
+Podíl informace, kterou nejčastější slova nesou o následujícím slově.
+
+**Výsledek:** **staženo.** Vyšlo, že B má nerománský slovosled (0,48 proti 0,54–0,63). Na jádrech ale míra jazyky nerozlišuje a u Voynichu ji maskují hraniční jevy.
+
+**Soubory:** `docs/log.md`, FAKTA N4, K
+
+### Slabika s nástupem a kodou na okrajích slova
+Kdyby okrajové znaky slov byly okraje slabik, třídy by na sebe navazovaly.
+
+**Výsledek:** **platí** (není). Slabikové proudy textů mají zisk tříd kolem 1 bitu (0,95–1,06), Voynich 0,10 a 0,04.
+
+**Soubory:** `docs/log.md`
+
+### Smysluplná slova, pořadí v řádku zamíchané
+Slova z téhož řádku by souvisela na všech vzdálenostech víc než slova z téhož odstavce. Kalibrace na zamíchané italštině a latině (+22 až +40 mbit).
+
+**Výsledek:** **slabé.** Voynich kolem nuly ± 20; oslabeno, ne vyloučeno.
+
+**Soubory:** `docs/log.md`, `HYPOTEZY.md`
+
+### Většina slov jsou nuly, obsah je jen v označených slovech
+Sled slov vybraných podle 16 rysů (začátek, gallows, konec, délka) a později proudy podle sedmi značek.
+
+**Výsledek:** **slabé.** Žádný proud nenese jazykový sled (zisk nejvýš 0,004, později −0,007 až 0,035). U malých proudů test nemá sílu; libovolné podmnožiny nezkoušeny.
+
+**Soubory:** `scripts/line_key.py`, `docs/log.md`
+
+### Mají skutečné seznamy a tabulky návaznost slov?
+Zisk slova u glosáře, tabulek, pozemkové knihy, kuchařek.
+
+**Výsledek:** **platí** (mají). *Alphita* 0,15, algorismus 0,13, astrologické a astronomické tabulky 0,31–0,60, pozemková kniha 0,43. „Seznam“ dá nulu jen při náhodném pořadí položek.
+
+**Soubory:** `scripts/lm_scan.py`, FAKTA F11
+
+### Víc náhodných zápisů téhož slova
+Každé slovo 503 textů dostalo 1, 4, 8, 16 zápisů; hledal se text, který dá zároveň 8,4–9,6 bitu na slovo a zisk slova do 0,025.
+
+**Výsledek:** **platí** (nevyrobí). Do okna se netrefí žádný text při žádném počtu zápisů.
+
+**Soubory:** `scripts/homophone_scan.py`, `data/homophone_scan.tsv`, FAKTA F12
+
+### Je obsah jen ve vzácných slovech?
+Vyhozeno 50 a 200 nejčastějších slov, změřen zbytek.
+
+**Výsledek:** **platí** (není). Zisk slova 0,000 a 0,000 (texty 5 % 0,037 a 0,011); opakované dvojice 1,8–1,9× a 1,2–1,5× (texty medián 10× a 33×).
+
+**Soubory:** `scripts/rare_stream.py`, `data/rare_stream.tsv`, FAKTA F13
+
+### Má pořadí slov směr?
+V jazyce má dvojice slov své pořadí („de la“, ne „la de“). Změřena asymetrie pořadí.
+
+**Výsledek:** **platí.** B 0,176, A 0,138; zamíchané kolem −0,01; 503 textů nejméně 0,37, medián 0,59. Nejjednosměrnější dvojice jsou rozdělené kousky slov (`or ain` 64/3) a dvojice podle švu.
+
+**Soubory:** `scripts/order_asymmetry.py`, `data/order_asymmetry.tsv`, FAKTA F14
+
+### Přeskakování slov: je vazba ob jedno nebo dál?
+Zisk ze slova o 1 až 12 míst zpět. Kontrola: 517 textů.
+
+**Výsledek:** **platí.** Ruce 1–3: 0,021–0,047 na vzdálenosti 1, na vzdálenosti 2 už 0,001–0,004; texty medián 0,201 / 0,070 / 0,030. Míra ukazuje asi pětinu skutečné vazby.
+
+**Soubory:** `scripts/word_distance.py`, FAKTA F16, N17
+
+### Je pořadí rozbité pevným pravidlem na dálku?
+Zisk ze slova až o 300 míst zpět. Kontrola: latina rozdaná do 17 sloupců má hrot na vzdálenosti 20.
+
+**Výsledek:** **platí** (není). Žádný hrot, nejvýš 0,004.
+
+**Soubory:** `scripts/agent_tests.py`
+
+### Která část slova říká něco které části dalšího slova?
+Každé slovo rozděleno na tři části, změřeno všech devět dvojic na vzdálenosti 1–4.
+
+**Výsledek:** **platí.** Jediná vazba vede z koncovky do začátku hned dalšího slova (0,03–0,11); na vzdálenostech 2–4 je všech 81 políček v šumu. Začátek a konec téhož slova o sobě skoro nevědí (předpona → koncovka 0,04–0,11). Absolutní bity této míry byly staženy, platí srovnání.
+
+**Soubory:** `scripts/part_attention.py`, FAKTA F17, G10, N17
+
+### Opakované řady tří až šesti slov
+Každý pevný zápis by zachoval opakované fráze. Kontrola: 517 textů.
+
+**Výsledek:** **platí** jen pro ruce 1 a 3. Čtveřic z tisíce: syrový přepis 0,0–0,8, texty 5 % 13,8, medián 87. Po srovnání mezer a sloučení variant má ruka 2 čtveřic 29,3, tedy v rozsahu textů; její řady jsou z šesti nejčastějších slov. „V textu chybějí“ staženo.
+
+**Soubory:** `scripts/repeats.py`, `scripts/order_beyond_seam.py`, FAKTA F18, N13
+
+### Kolik pořadí zbývá nad rámec švu?
+Kontrola, která šev zachová přesně: slova se prohazují jen mezi místy se stejným prvním a posledním znakem.
+
+**Výsledek:** **platí.** Zisk nad šev 0,021 / 0,042 / 0,023 (ruce 1–3); texty nejméně 0,031, medián 0,111. U rukou 1 a 3 pod všemi texty, u ruky 2 na dolním okraji.
+
+**Soubory:** `scripts/order_beyond_seam.py`
+
+### Ozvěna: vrací se stejné jádro?
+Vazba jádro → jádro u dvojic, kde se šev jader nedotýká.
+
+**Výsledek:** **platí.** Jediná vazba mezi jádry je opakování téhož jádra do tří čtyř slov (`kch` po `kch` 2,3–3,2×, `pch` po `pch` 4–5×).
+
+**Soubory:** `scripts/core_order.py`, `VLASTNOSTI.md`
+
+### Hledání skrytých tříd slov
+Stroj hledá jakékoli rozdělení slov do 12 tříd s vazbou ob jedno slovo. Kontrola: latina zasazená do textu návodu.
+
+**Výsledek:** **slabé.** Zasazenou zprávu metoda nenajde ani při plné hustotě; nic nevylučuje.
+
+**Soubory:** `scripts/hidden_class.py`
+
+### Slovník stránek: pomalý drift, nebo obsah?
+Podobnost slovníku stránek herbáře A podle vzdálenosti v pořadí čtení.
+
+**Výsledek:** **platí.** Na vzdálenost 1/2/3/9/33 stránek 0,122 / 0,099 / 0,096 / 0,097 / 0,087; žádný pomalý drift.
+
+**Soubory:** `docs/log.md`, FAKTA H10
+
+### Kolik paralelních míst mají skutečné texty a text bez obsahu?
+Hledání míst, která se vracejí s obměnou, puštěné na dvaceti skutečných textech stejné délky, na textu z generátoru bez obsahu a na zamíchaných stránkách se zasazenými kopiemi. K tomu: leží dvojice na témž archu, u téže ruky, a co se v nich mění.
+
+**Výsledek:** **platí.** Skutečné texty mají proti vlastnímu zamíchání typicky dvacetkrát víc míst (rukopis 1,6×) a opakují doslova (85–97 % shodných slov, rukopis 53 %). Generátor bez obsahu má paralel stejně jako rukopis. Opisování uvnitř archu není vidět; dvojice drží u ruky a oddílu jen proto, že každá ruka má svou zásobu slov. V paralelách se nemění nic zvláštního.
+
+**Soubory:** `scripts/todo_parallels.py`, `scripts/parallels.py`, `docs/gramatika/PARALELY.md`, FAKTA F21
+
+### Existuje skutečný text se shluky jako rukopis a bez návaznosti slov?
+Spojené dvě tabulky přes 505 textů: shluky častých slov, obliba koncovek po úsecích a zisk z předchozího slova.
+
+**Výsledek:** **neplatí** (takový text v korpusu není). Shluky a obliba koncovek návaznost nesnižují; při stejně bohatém slovníku má nejbližší text zisk patnáctkrát až dvacetkrát vyšší než rukopis.
+
+**Soubory:** `scripts/todo_anchors.py bursts`, FAKTA P40
+
+### Opakované řady slov ruky 2: co to je
+Výpis všech opakovaných čtveřic až šestic po srovnání mezer a sloučení tvarů, proti zamíchání, švu a generátoru.
+
+**Výsledek:** **platí, že je jich víc** (29 z tisíce proti 18 ze švu a 3–4 z generátoru), ale jsou na dolním okraji skutečných textů a jsou to návraty několika slov, ne formule z obsahových slov.
+
+**Soubory:** `scripts/todo_anchors.py runs`, `data/todo_anchors.tsv`, FAKTA P41
+
+## 7. Koncovky
+
+### Shodují se koncovky sousedních slov?
+Podíl sousedů se stejnou koncovkou a různým jádrem. Umělé kontroly: „razítko“ (koncovka losovaná, vyjde 1,00) a „setrvačnost“ (3,26).
+
+**Výsledek:** **platí** (neshodují). B 1,04, A 1,10–1,14; románské a slovanské jazyky 1,36–1,71, germánské 1,10–1,17, střední angličtina 0,98.
+
+**Soubory:** `scripts/endings.py`, `scripts/ending_languages.py`, `scripts/period_battery.py`, `data/period_results.txt`, FAKTA G1
+
+### Zúžení jazyků podle shody koncovek
+Úvaha: jestli koncový znak nese skutečnou koncovku, zbývá germánský jazyk, angličtina, francouzština nebo italština a latina bez samohlásek.
+
+**Výsledek:** **staženo.** Podmínka neplatí: koncovky nekopírují koncovky slov jazyka a slovo není slovo jazyka (FAKTA N2).
+
+**Soubory:** `docs/log.md`, `data/period_results.txt`
+
+### Odkud bere koncovka informaci?
+Hádání koncovky z jádra, z předchozí koncovky a ze začátku dalšího slova.
+
+**Výsledek:** **slabé.** Slepá ulička: kontrola „slovník s náhodnými koncovkami“ (0,54) padne mezi jazyky (0,34–0,67), test nic nerozliší.
+
+**Soubory:** `scripts/ending_source.py`
+
+### Řídí předchozí slovo koncovku dalšího?
+V latině slovo *in* určuje koncovku dalšího slova. Kontroly: razítko a slovník s náhodnými koncovkami (0,9 %).
+
+**Výsledek:** **platí** (neřídí). Voynich 0,6 % nejistoty konce; jazyky 0,8–14 %.
+
+**Soubory:** `scripts/ending_government.py`, FAKTA G2
+
+### Krátká slova přilepená dopředu (hebrejský pravopis)
+Krátká slova evropských jazyků přilepena k dalšímu slovu, s i bez samohlásek.
+
+**Výsledek:** **platí** (nepomáhá). Vzdálenost otisku od Voynichu se zhorší (italština 0,334 → 0,392 až 0,487).
+
+**Soubory:** `scripts/glued.py`
+
+### Nese koncovka něco o druhu slova?
+Podobnost okolí slov se stejnou koncovkou.
+
+**Výsledek:** **platí.** Koncovka nese 2,24 z 8,9 bitu slova; podobnost okolí při stejné koncovce 1,29× (italština 1,33×). Koncovky nejsou jen ozdoba, ale sousedy se neřídí.
+
+**Soubory:** `docs/log.md`, FAKTA G3
+
+### Profil konců slov: chybí `-s` a `-t`
+Poslední znaky slov proti dobovým jazykům.
+
+**Výsledek:** **platí** jako popis. B: `y` 45 %, `n` 17, `l` 14, `r` 14; žádný skutečný text tu kombinaci nemá. Výklad „italorománština“ je **staženo** (viz další položka).
+
+**Soubory:** `scripts/candidate_check.py`, FAKTA G4
+
+### Jsou konce `n/l/r` odpadlé samohlásky severoitalského nářečí?
+Předpověď: nářeční text s psaným odpadáním samohlásek bude mít Voynichův profil. Agent sehnal starolombardštinu, janovštinu, furlanštinu, piemontštinu, rétorománštinu, sardinštinu.
+
+**Výsledek:** **staženo.** Předpověď padla: žádný text nemá kolem 50 % souhláskových konců jen na `n/l/r` bez `-s/-t`. Janovština má správnou sadu, ale jen 26 % souhláskových konců.
+
+**Soubory:** `scripts/candidate_check.py`, `data/period/MANIFEST_apocope.md`, `docs/log.md`, FAKTA N3
+
+### Kdy zmizí shoda koncovek? (simulace severoitalského zápisu)
+Italština a benátština s odhozenými koncovými samohláskami a s jedním znakem pro všechny koncové samohlásky.
+
+**Výsledek:** **staženo** jako doklad jazyka. Shoda vyjde 0,98–1,02 (Voynich 1,04), u jazyků s `-s` 1,21–1,23. Měření drží, ale stálo na hypotéze „slovo = slovo jazyka“, která padla.
+
+**Soubory:** `docs/log.md`
+
+### Platí zkracování častých slov? (Zipf)
+Délka nejčastějších slov proti průměru, na slovech a na jádrech.
+
+**Výsledek:** **platí.** Na slovech ne: top 20 / průměr B 0,96, A 0,70 (jazyky 0,44–0,67). Na jádrech ano: korelace četnost × délka −0,39 jako v jazycích.
+
+**Soubory:** `docs/log.md`, FAKTA C5, C6
+
+### Typologie koncovek: kolik je konců a kolik jich bere jeden kmen
+Nápad RemoteFox. Počet konců na 90 % slov a počet konců na kmen, 503 textů.
+
+**Výsledek:** **platí.** Konců na 90 % slov 11–24; do rozsahu se dostane jen klasická čínština v pinyinu (19–21). Konců na kmen A 3,03, hvězdy 2,47, lázně 1,95; texty nejvýš 2,39. Nejbližší skupina je 2,7–3,5 daleko (dva různé jazyky 2,4).
+
+**Soubory:** `scripts/ending_typology.py`, `scripts/burst_scan.py`, FAKTA G5, G6
+
+### Mění se koncovky s místem v textu? („počasí“)
+Kolik blok textu ví o koncovce. Nejdřív proti osmi herbářům, pak proti 450 textům.
+
+**Výsledek:** **slabé.** 91–143 mbit; texty medián 62, 95 % 126, maximum 280. Voynich je nahoře mezi heslovitými texty, ne mimo. Tvrzení „1,5–4× víc než v herbářích“ staženo: platilo jen na osmi vybraných textech.
+
+**Soubory:** `scripts/burst_scan.py`, `scripts/part_dispersion.py`, `data/burst_scan.tsv`, FAKTA G7, N7
+
+### Jak volná je koncovka při známém zbytku slova?
+Podíl nejistoty posledního znaku, který zbyde.
+
+**Výsledek:** **platí.** Voynich 23–33 %; texty medián 8,5 %, nejvíc 22 % (čínština po slabikách 40–50 %); římské číslice 49 %.
+
+**Soubory:** `scripts/ending_typology.py`, FAKTA G8
+
+### Je zpráva v proudu koncovek?
+Zisk z předchozí koncovky. Kontrola: proud písmen 503 textů (nejméně 0,22).
+
+**Výsledek:** **platí** (není). Asi 0,03 bitu nad zamíchaný řádek. Místo v koncovce je (3,4–3,7 bitu na slovo), ale nemá pořadí.
+
+**Soubory:** `scripts/ending_channel.py`, FAKTA G9
+
+### Drží si kmen svou koncovku a začátek na jiném archu?
+Návrh agenta-kodéra. Stejný kmen ve dvou různých blocích, podíl shody nad náhodu.
+
+**Výsledek:** **platí** po opravě. Konec 0,28 / 0,35 / 0,34 (ruce 1–3), začátek 0,32 / 0,51 / 0,50; texty 5 % 0,48 a 0,68, medián 0,70 a 0,95. Původní „3× proti 7ד a „začátek si nedrží vůbec“ staženo (různé řezy).
+
+**Soubory:** `scripts/ending_fidelity.py`, FAKTA G12, N15
+
+### Mají koncovky třídy? (T4)
+Podmínka pro zkratku hesla (M2): koncovky by měly tvořit třídy zaměnitelných podob. Jádra o aspoň třech znacích se 2 až 6 výskyty, dvojice výskytů na různých arších. Hledá se rozdělení koncovek do 4 až 6 tříd na polovině jader a měří se shoda na druhé, proti náhodným rozdělením stejného tvaru. Dvakrát: všech 16 koncovek, a jen 12 plných. Kontroly: `gen_e`, zkratka nad latinou a italštinou, třídy zasazené do ruky 3, 79 skutečných textů.
+
+**Výsledek:** **skok, který čeká M2, nepřišel; slabé třídy jsou.** Se všemi koncovkami vyjde 0,63 až 0,67, ale dělá to rozdělení „skoro všechno v jedné třídě a `n`, `r`, žádná zvlášť“ (`gen_e` 0,48). Jen plné koncovky se 4 třídami: 0,47 / 0,34 / 0,40 u rukou 1 / 2 / 3 proti 0,30 / 0,23 / 0,23 bez slučování; `gen_e` 0,29; skutečné texty 5 % 0,65. Společné skupiny rukou 2 a 3 jsou `al ar am ain`, `ey edy`, `eey eedy`, tedy koncovky se stejným začátkem, ne zaměnitelné podoby jedné třídy. Kontrola na zkratce se známými třídami nevyšla; síla testu stojí na třídách zasazených do ruky 3.
+
+**Soubory:** `scripts/todo_mechanism.py t4`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T4), FAKTA oddíl L
+
+## 8. Slovník
+
+### Kolik informace nese slovo?
+Entropie slov proti jazykům a poměr k odhadu z informace na znak.
+
+**Výsledek:** **platí.** B 8,91, A 9,11 bitu (jazyky 8,3–11,3). Slovo je skoro úplně popsané pravidlem „který znak smí po kterém“ (poměr 1,14–1,17; jazyky 1,6–2,0). Starší „slovo nese polovinu informace“ staženo.
+
+**Soubory:** `scripts/facts.py`, FAKTA C1, A5, N1
+
+### Je slovo slabika?
+Slabiky mají malý uzavřený slovník; porovnán podíl jednorázových slov.
+
+**Výsledek:** **platí** (není, podle slovníku). Podíl jednorázových slov 0,66 (italská slova 0,67, slabiky 0,33); typů na token 0,19 (slabiky 0,08).
+
+**Soubory:** `scripts/forward.py`, FAKTA C2
+
+### Proč je tolik jednorázových slov?
+Délka a pravděpodobnost jednorázových slov.
+
+**Výsledek:** **platí.** Jsou delší (6,0 proti 4,9 glyfu) a pro pravidla písma méně pravděpodobná; část krátkých jsou zlomky se vzácnými glyfy, tedy šum přepisu.
+
+**Soubory:** `scripts/gen_a.py`, FAKTA C7
+
+### Je slovník otevřený? (šifra „písmeno → slovo z tabulky“)
+Růst slovníku s délkou textu. Kontrola: tabulková šifra se 40 slovy na písmeno.
+
+**Výsledek:** **platí.** Heapsův exponent A 0,69, B 0,65 (jazyky 0,75–0,84), tabulková šifra 0,24. Šifra s konečnými tabulkami slov vyloučena.
+
+**Soubory:** `docs/log.md`, FAKTA C3
+
+### Kolik textu pokryje deset nejčastějších slov?
+Srovnání s jazyky.
+
+**Výsledek:** **platí.** 20–23 %; italština 0,20, kastilština 0,24, latina 0,16.
+
+**Soubory:** `scripts/word_typology.py`, FAKTA C4
+
+### Je text moc, nebo málo náhodný? (lidé píšící nesmysly)
+Postřeh RemoteFox. Bohatost slovníku v oknech 150 slov u Voynichu, 481 textů a 36 lidí.
+
+**Výsledek:** **platí.** Voynich 0,57–0,72, texty 0,57–0,82, lidé 0,47–0,98 (v pásmu textů 16 z 36). Voynich leží tam, kde skutečné texty; lidé se rozptylují na obě strany.
+
+**Soubory:** `scripts/human_randomness.py`, FAKTA C9
+
+### Jsou mezi častými slovy rovnoměrně rozložené značky? (T2)
+Zkratka hesla (M2) čeká malou stálou množinu slov, která se neshlukují, i když se jejich části shlukují. Pro 60 nejčastějších slov každé ruky změřeno shlukování v blocích 200 slov a totéž předpovězené z četnosti jádra a koncovky. Kontroly: `gen_e`, `gen_d`, zamíchaná ruka 3, zkratka nad latinou a italštinou, čtyři pevná slova vložená do `gen_e`, 409 skutečných textů.
+
+**Výsledek:** **předpověď M2 se nepotvrdila, test ale nerozhodl.** Značek: ruka 1 žádná, ruka 2 žádná, ruka 3 pět (`chedy`, `ol`, `chckhy`, `air`, `okair`); `gen_e` a `gen_d` po dvou, `gen_d` právě `ol` a `chckhy`. Rukám 2 a 3 není společná žádná. Vložená pevná slova test najde ve 26 případech ze 40, ale na zkratce M2 označí jen 3 z 55 a 3 z 59 značek, takže negativní výsledek M2 v téhle podobě nevylučuje. Ruka 2 má mezi 20 nejčastějšími slovy rovnoměrných 0,25 (medián textů 0,70).
+
+**Soubory:** `scripts/todo_mechanism.py t2`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T2), FAKTA oddíl L
+
+## 9. A a B, písaři, arch
+
+### Jsou A a B dva jazyky?
+Tři měření: podobnost grafů slov, otisk chování slov a koncovky jader.
+
+**Výsledek:** **platí** (jeden slovník ve dvou podobách). Vzdálenost A–B 2,00 je menší než kolísání uvnitř A (2,66); jádra si drží preference koncovek (korelace 0,84–0,92), část `o`-koncovek A je v B `e`-koncovka (`chol` ↔ `chedy`).
+
+**Soubory:** `scripts/word_typology.py`, `docs/log.md`, FAKTA H1, H2
+
+### Shlukují se častá slova?
+Počty téhož slova v sousedních blocích proti hodu mincí. Kontroly: šifra s pevným klíčem (0,9–1,0), generátor bez obsahu (1,0–1,2), 450 textů.
+
+**Výsledek:** **platí.** 1,46–1,72; texty 1,05–1,80. Tímhle padla šifra „písmeno na slovo“ s pevným klíčem. Samo shlukování je běžná vlastnost textů.
+
+**Soubory:** `scripts/dispersion.py`, `scripts/burst.py`, `scripts/burst_scan.py`, FAKTA H3
+
+### Co se shlukuje: slova, nebo rodiny tvarů?
+Která slova chodí po stránkách spolu a která se vytlačují.
+
+**Výsledek:** **platí.** „Společníci“ mají stejný konec v 91 % (náhodné dvojice 26 %); 11 společníků proti 1 rivalovi (hvězdy), 8 : 0 (herbář A). Šifra s kolísající volbou zápisu by dávala rivaly.
+
+**Soubory:** `scripts/burst_structure.py`, `scripts/pages.py`, FAKTA H4
+
+### Která část slova nese stránku?
+Kolísání četnosti předpon, jader a koncovek mezi bloky.
+
+**Výsledek:** **platí** zčásti. Žádná část slova není rozprostřená rovnoměrně. Odhad informace u veličin s tisíci hodnot je nespolehlivý (vyšlo jádro + koncovka víc než celé slovo).
+
+**Soubory:** `scripts/part_dispersion.py`, FAKTA H8, K
+
+### Je jednotkou arch pergamenu?
+Dva listy jednoho archu ležely písaři na stole spolu, v knize jsou daleko od sebe. Permutační test.
+
+**Výsledek:** **platí.** Herbář A, rozdíl koncovek: tentýž list 1,66, tentýž arch 1,65, sousední list z jiného archu 2,15; p ≤ 0,0005. Platí ve všech 7 složkách herbáře A. Strana archu nerozhoduje. V literatuře známé.
+
+**Soubory:** `scripts/sheet_test.py`, FAKTA H5, O
+
+### Jde text za obrázkem, nebo za výrobní dávkou?
+Pozdní herbářové stránky proti ranému herbáři a proti farmacii.
+
+**Výsledek:** **platí** (za dávkou). Vzácný slovník: pozdní herbář × farmacie 0,117, × raný herbář 0,060.
+
+**Soubory:** `docs/log.md`, FAKTA H6
+
+### Kolik „knoflíků“ má počasí archu?
+Hlavní osy profilů archů proti slovům rozdaným náhodně.
+
+**Výsledek:** **platí.** Celý rukopis: první osa 35× nad šum, 52 % kolísání; je to přechod A→B. Uvnitř herbáře A dvě stejně silné osy (7× a 9×).
+
+**Soubory:** `scripts/sheet_climate.py`, FAKTA H7
+
+### Je přechod A→B plynulý, nebo skokový? (přepínač `cho/che`)
+Ověření tvrzení z literatury (Parisel 2026b) naším měřením po stránkách.
+
+**Výsledek:** **platí** s protipříkladem. Dva hrby (0,2–0,3 a 0,8–1,0), ale 58 z 205 stránek leží mezi 0,3 a 0,7; naším měřením plynulý se dvěma hrby. Parisel měří jiný rys.
+
+**Soubory:** `docs/log.md`, `docs/reserse/literatura_2026-10-01.md`, FAKTA O
+
+### Dvě vrstvy slova: stálá kostra a proměnlivá výplň?
+Které rysy slova se mění s archem a jestli je některý znak rozprostřený rovnoměrně.
+
+**Výsledek:** **platí** (hypotéza neprošla). Nejvíc se s archem mění drobné volby (počet `e` před `y` 9,2 %, `a/o` před `l/r` 6,4 %), nejmíň délka slova (1,3 %). Rovnoměrný není žádný znak (`o`, `k` 11–14 %, `e` 21–60 %).
+
+**Soubory:** `scripts/climate_features.py`, `scripts/layers.py`, FAKTA H8, H9
+
+### Součet tvarů jednoho písmene musí být rovnoměrný
+Šifra po písmenech nemůže skrýt stálou četnost písmen; hledaly se „tiché směry“.
+
+**Výsledek:** **slabé.** Počet směrů se nedá spolehlivě určit: přísné kritérium napočítá 5, volné 34 tam, kde je jich 21.
+
+**Soubory:** `scripts/stable_classes.py`, FAKTA K
+
+### Pravidla písma po rukách
+Co mají všichni písaři společné a co je osobní.
+
+**Výsledek:** **platí.** Společné: `q` na začátku 98–100 %, `n` na konci 97,5–100 %. Osobní: šev (ruka 1 +0,0, ruka 2 +10,9, ruka 3 +7,2 až +7,5 bodu), `-am` na konci řádku 6 / 11,5 / 20–21 %. Styl jde za rukou, ne za „jazykem“.
+
+**Soubory:** `scripts/hands.py`, FAKTA H11
+
+### Hlavní výsledky zvlášť pro každou ruku
+Síto a hlavní míry pro ruce 1–5.
+
+**Výsledek:** **platí.** Zisk slova 0,002 / 0,003 / 0,002; shluky 1,44 / 1,70 / 1,40; sítem B projde 16 / 21 / 20 z 21. Ruce se dělí na dvě skupiny podle švu (2 a 3 silný; 1, 4, 5 slabý). Z 52 archů píše 50 jedna ruka.
+
+**Soubory:** `scripts/hands_full.py`, FAKTA H12
+
+### Ruka 4: je prstenec řádek?
+Ruka 4 píše hlavně do prstenců zodiaku. Stejné míry jako u ostatních rukou, prstenec jako řádek, proti stejně velkým vzorkům z rukou 1 až 3.
+
+**Výsledek:** **neplatí** (prstenec není řádek). Písmo a stavba slova jsou společné, ale začátek prstence nemá značku, tři čtvrtiny prstenců začínají tvarem popisku a `qo-` skoro chybí. Slovníkem leží mezi A a B.
+
+**Soubory:** `scripts/todo_debts.py hand_four`, FAKTA H13
+
+### Dá se z obliby koncovek seřadit archy podle pořadí psaní?
+Nejkratší cesta přes archy podle jejich profilu, proti pořadí v knize a ve složkách.
+
+**Výsledek:** **neplatí**. Vidět jsou shluky podle oddílu a dávky, ne řada. Na skutečných textech rozřezaných na kusy metoda pozná pořadí jen u pětiny až čtvrtiny, takže slabší postup by přehlédla.
+
+**Soubory:** `scripts/todo_debts.py seriation`, FAKTA H14
+
+### Jak daleko jsou od sebe A a B, měřeno stálou mírou
+Okna po 5 000 slovech: kolik bitů navíc stojí model jednoho okna na druhém, proti dvojicím skutečných textů (táž kniha, jiná kniha v jazyce, příbuzné jazyky).
+
+**Výsledek:** **platí** (jeden slovník). A × B 2,0–3,7 bitu na slovo; táž kniha 0,7, jiná kniha v jazyce 4,2, příbuzné jazyky 8,4.
+
+**Soubory:** `scripts/todo_debts.py similarity`, FAKTA H15
+
+### Rozptyl faktů síta
+Jsou rozsahy v sítu užší než chyba, se kterou míry měříme?
+
+**Výsledek:** **platí** (rozsahy jsou dost široké). Skutečný rozptyl dělá to, že ruce nejsou stejné, ne výběrová chyba. Past: bootstrap s vracením stránek sám vyrobí opakovaná slova.
+
+**Soubory:** `scripts/todo_debts.py spread`, FAKTA H16
+
+### Popisky v textu proti Ponzimu a shluky slabik
+Dvě dlužná srovnání: naše „47 % popisků se v textu nenajde“ proti Ponziho „47 % se najde“; a jestli se slabiky skutečných textů shlukují jako slova rukopisu.
+
+**Výsledek:** rozpor není (výskyty proti typům). Slabiky se shlukují míň: rukopisu dosáhne 7 % textů, s rovnoměrnou výplní žádný.
+
+**Soubory:** `scripts/todo_debts.py labels`, `scripts/todo_debts.py syllables`, FAKTA I21, I22
+
+### Je obliba koncovek archu poloha na kruhu? (T1)
+Kotouč pootočený jednou za arch (M1) čeká, že obliby koncovek leží na prstenci a že existuje jedno kruhové pořadí koncovek, ve kterém má každý arch zvýšený jeden souvislý oblouk. Archy (nebo stránky od 150 slov) popsané podíly 16 koncovek; měřeny hlavní osy, prstenec v rovině prvních dvou os, oblouk na odložené polovině archů a korelace sousedů na kruhu. Vedle rukopisu zasazený kotouč, rodiny koncovek se společnou oblibou a nezávislé zvyky; k tomu `gen_e`, `gen_d` a 82 skutečných textů.
+
+**Výsledek:** **otevřené; čistý kotouč se nepotvrdil.** Ruka 1: prstenec 0,35 jako zasazený kotouč, ale oblouk 0,09 proti 0,24 u kotouče, tedy pořadí, které by drželo na odložené polovině, se nenašlo. Ruka 2 si odporuje podle jednotky (po stránkách prstenec 0,50, po arších 0,13 z 11 bodů). U ruky 3 test nemá sílu. Proti mnoha nezávislým zvykům mluví ruce 1 a 2: obliby koncovek spolu drží (sousedé 0,20 a 0,14 až 0,29 proti 0,00 až 0,03 u zvyků). Nejblíž číslům je pár skupin koncovek se společnou oblibou.
+
+**Soubory:** `scripts/todo_mechanism.py t1`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T1), FAKTA oddíl L
+
+### Jsou za skupinami textu klíče nebo pootočené rotory? (počasí jako klíč)
+Otázka RemoteFox: počasí archu je podezřelé; není to změna klíče? Text vzatý třemi způsoby: celá ruka, řádky podle prvního znaku řádku, stránky a archy. Dvě míry. (1) Zostří se text uvnitř skupin: index koincidence začátků, jader, koncovek a celých slov uvnitř skupin proti týmž řádkům rozdaným do stejně velkých skupin. (2) Je rozdíl přejmenování, nebo obliba: klíč mění, co tvar znamená, takže koncovka X jedné skupiny pak bere jádra, která v druhé bere koncovka Y; koncovky (a jádra) se mezi dvěma sadami řádků spárují podle profilu a počítá se, kolik jich dostalo jiného partnera než sebe. Kontrola: osm nejčastějších koncovek jedné sady pootočených o krok. Zvlášť i jen stránky bez kreseb (recepty a stránky jen s textem; ruka 3 má 11 119 slov, ruka 2 1 782).
+
+**Výsledek:** **platí (klíč ani rotor to není), s jednou výjimkou u počtu čárek.** Uvnitř ruky se mezi stránkami z obou konců hlavní osy počasí nepřejmenuje nic: 0 přesunutých koncovek a 0 jader u všech tří rukou; zasazené pootočení o krok najde test s odchylkou přes +180. Arch proti ostatním: 40 srovnání, medián −0,2, nad +3 dva archy. Počasí je obliba: index koincidence koncovek je po arších o 12 až 16 % vyšší a celých slov o 27 až 36 %, po stránkách o 4 až 6 % a 10 %. Podle prvního znaku řádku se text nezostří (začátky a koncovky do +1 %, jádra +1 %); liší se jen první řádky odstavců (`p`: `edy` ↔ `ey`, `am` ↔ `ar`), což je známé pravidlo `p`/`f` před `e`. Co se přejmenovává: `ain` ↔ `aiin`. Na archu T3 ruky 3 (f105, f114) je `aiin` 17,7 % proti 10,7 % jinde a `ain` 3,1 % proti 7,1 %, a mezi rukou 1 a rukama 2 a 3 se `ain` ruky 1 chová jako `aiin` druhých (0,78 proti 0,49 se sebou), `or` jako `ol`, jádro `cho` jako `cheo` a `k` jako `chk`; šest koncovek z šestnácti, zisk 0,078 proti 2,2 u zasazeného rotoru. Stránky bez kreseb dávají totéž. Meze: test vidí přejmenování koncovek a jader, ne klíč nad celými slovy nebo začátky; index koincidence nemá zasazenou kontrolu.
+
+**Soubory:** `scripts/group_keys.py`, `data/group_keys_run.txt`, `data/group_keys_run_text_only.txt`, FAKTA H17
+
+## 10. Jazyky a korpusy
+
+### První srovnávací texty (29. 9.)
+Devět jazyků z Gutenbergu, Wikisource a Lipska.
+
+**Výsledek:** **slabé.** Žánr ani doba neseděly (moderní okcitánština a katalánština, Caesar, verš). Později nahrazeno dobovými korpusy.
+
+**Soubory:** `docs/log.md`
+
+### Dobové korpusy
+Agenti stahovali texty z let 1300–1500 a pak další jazykové rodiny.
+
+**Výsledek:** **platí.** Nejdřív asi 30 mil. slov ve 24 skupinách, pak Středomoří (17 skupin) a exotické jazyky (37 skupin); podle tabulky 87 skupin a 675 textů. Staročeské texty a albánština jen pro soukromou analýzu.
+
+**Soubory:** `scripts/period_battery.py`, `scripts/corpus_table.py`, `data/JAZYKY.md`, `data/period/MANIFEST_mediterranean.md`, `data/period/MANIFEST_exotic.md`
+
+### Otisk z 12 rysů přes všechny jazyky
+Vzdálenost otisku Voynichu od každého jazyka.
+
+**Výsledek:** **slabé.** Otisk vidí písmo, ne jazyk: žádný prostý jazyk blíž než 0,305, nejblíž simulované písmo bez samohlásek u skoro všech jazyků stejně.
+
+**Soubory:** `scripts/period_battery.py`, `scripts/forward.py`, FAKTA K
+
+### Určení jazyka přes slabiky
+Otisk posloupnosti slabik jazyka proti posloupnosti slov Voynichu. Kalibrace: 8 z 8 při jednom kódu na slabiku, 6 z 8 při dvou.
+
+**Výsledek:** **slabé.** Nerozhodnutelné: náskok vítěze (0,002 a 0,012) je menší než náskoky, při kterých kalibrace chybovala.
+
+**Soubory:** `scripts/syllable_id.py`, FAKTA K
+
+### Dosazování slabik: „slovo, guláš, slovo“
+Kolikrát dvě sousední dosazené slabiky dají skutečné slovo jazyka. Kontrola: zamíchaný Voynich.
+
+**Výsledek:** **platí** (není slabika za slabiku s jedním kódem). Italština: text 20,9 %, Voynich 4,9 %, zamíchaný Voynich 4,9 %. FAKTA tuto metodu zároveň řadí mezi ty, které se nemají používat jako důkaz.
+
+**Soubory:** `scripts/syllable_fill.py`, FAKTA K
+
+### Určení jazyka podle chování slov
+Rysy nezávislé na pravopisu. Kalibrace: 33 ze 48 půlek najde svou druhou půlku.
+
+**Výsledek:** **slabé.** Zkreslené žánrem: u všech půlek Voynichu vyhrála francouzsko-italština, ale jen jako verš; kastilské a okcitánské verše vyšly ještě blíž. Pořadí se mezi půlkami mění.
+
+**Soubory:** `scripts/word_typology.py`, `data/period/MANIFEST_candidates.md`, FAKTA K
+
+### Stejný žánr: Voynich proti lékařským textům
+Sekce Voynichu proti lékařské próze osmi jazyků.
+
+**Výsledek:** **slabé.** Nestabilní: pořadí nejbližších se mezi půlkami mění; sekce jsou na tuto míru moc malé.
+
+**Soubory:** `docs/log.md`
+
+### Chová se některý skutečný text jako Voynich? (síto na každém textu)
+Celé síto na 503 textech z 84 skupin; 18 faktů, které jdou měřit na jakémkoli písmu.
+
+**Výsledek:** **platí** (nechová). Nejlepší text projde 9 z 18 (bretonská kázání), medián 4; Voynich B 18 z 18. Žádný text nemá dvě z těžkých vlastností najednou.
+
+**Soubory:** `scripts/sieve_scan.py`, `data/sieve_scan.tsv`, FAKTA M
+
+### Exotické jazyky: jednoslabičné, se sandhi, s mutacemi
+Nápad RemoteFox. Čínština v pinyinu, vietnamština, tibetština, sanskrt, keltské jazyky a další.
+
+**Výsledek:** **platí.** Mozaika: čínština po slabikách má stavbu slova, ale žádný šev a zisk slova 0,23–0,75; sanskrt má šev řízený hláskou a nízký zisk (0,020–0,19), ale běžné znaky; keltské mutace spouští konkrétní slovo.
+
+**Soubory:** `data/period/MANIFEST_exotic.md`, `scripts/sieve_scan.py`, FAKTA M, G5
+
+### Esperanto jako kontrola pravidelné stavby slova
+Staženo jako kontrola, mezi jazyky se nepočítá.
+
+**Výsledek:** **platí.** Voynichu se nepodobá: zisk slova 0,12–0,22, konců na 90 % slov 53–54.
+
+**Soubory:** `data/controls/esperanto_fundamenta_krestomatio.txt`, `docs/log.md`
+
+### Skutečná písma: hebrejské a arabské, i nad románským jazykem
+Skutečná hebrejština a arabština a italština přepsaná oběma písmy.
+
+**Výsledek:** **platí** zčásti. Arabský typ písma (tvary podle pozice u všech písmen) dá pevnost pozic 0,78–0,81; hebrejský s pěti koncovými tvary jen 0,64–0,71. Starší „dobrá shoda se zápisem bez samohlásek“ staženo: simulace dala koncový tvar každému písmenu.
+
+**Soubory:** `scripts/real_scripts.py`, `docs/log.md`, FAKTA A3, N10
+
+## 11. Šifry a převody „z hlavy“
+
+### Prostá záměna písmen (úvaha z první noci)
+Záměna nemění informaci na znak ani pozice znaků ve slově.
+
+**Výsledek:** **platí** pro přísnou záměnu. Voynich má 2,12 bitu proti 3,05–3,70 a pevná místa znaků. Písmo s volnými tvary a pozičními znaky tím vyloučené není (viz oddíl 12).
+
+**Soubory:** `docs/log.md`, FAKTA A1, A2, N12
+
+### Generativní test: 17 středověkých šifer a písem
+Nápad RemoteFox. Šifry proveditelné z hlavy nasazené na italštinu, latinu a okcitánštinu; otisk z 12 rysů.
+
+**Výsledek:** **platí** (žádná nesedí). Nejblíž zápis bez samohlásek s koncovými tvary (0,21 proti prostému textu 0,30); rozdíl je směr, ne důkaz.
+
+**Soubory:** `scripts/forward.py`, `docs/log.md`, `data/forward_results.txt`, FAKTA L
+
+### Ruční přeházení písmen ve slově
+Obrácení, rotace, prohození dvojic, prokládání.
+
+**Výsledek:** **platí** (není). Zvednou informaci na znak (3,2 → 3,5–3,6) a rozbijí pevné pozice; Voynich má obojí opačně.
+
+**Soubory:** `scripts/forward.py`, `docs/log.md`
+
+### Slitý text rozdělený na nová slova
+Text bez mezer rozsekaný na „slova“ náhodné délky.
+
+**Výsledek:** **platí** (není). Typů na token 0,84 proti 0,19, vazba sousedů 17 proti 177 mbit.
+
+**Soubory:** `scripts/forward.py`, `docs/log.md`
+
+### Šifra RemoteFox z dětství: dva zápisy na písmeno
+Každé písmeno má dva zápisy, volí se náhodně.
+
+**Výsledek:** **platí.** Shoda dvou půlek textu spadne na úroveň Voynichu i pod ni (čeština 52 → 16 %, španělština 98 → 16 %). Samo to nestačí, viz další položka.
+
+**Soubory:** `scripts/agglutinative.py`
+
+### Šifry RemoteFox proti sítu: dvojznaky kostkou a výplň
+Písmeno → jeden ze 2–3 dvojznaků; písmeno + náhodný znak.
+
+**Výsledek:** **platí** (nesedí). 2–4 z 18. Zisk slova spadne na 0,000–0,012 a pevnost pozic vyjde 0,78–0,83, ale slovník se rozpadne: entropie slov 11,4–13,4 (Voynich 8,9), jednorázových slov 0,87–0,95.
+
+**Soubory:** `scripts/j_cipher.py`, FAKTA L
+
+### Šifry na dvou slotech slova (zkratka „začátek + třída konce“)
+Jádro a koncovka z malých tabulek; pět druhů jednotek; nad souvislým textem a nad seznamem bez vět.
+
+**Výsledek:** **otevřené.** Nad souvislým textem 8–13 z 21. Nejlepší: „první dvě písmena + poslední“ s volnou koncovkou nad italským seznamem 16 z 21. Tabulky jsou vzaté z Voynichu, takže tvar slov sedí zadarmo.
+
+**Soubory:** `scripts/head_ciphers.py`, FAKTA L
+
+### Hrubá síla přes 912 mechanismů
+Jazyk × jednotka × počet zápisů × volba × výplň, hodnoceno sítem.
+
+**Výsledek:** **platí.** „Písmeno na slovo + 4 zápisy podle hranice + 50 % nul“ prošlo 18 z 19 na starém sítu; jazyk nerozhoduje. Na dvou novějších faktech (shluky, počasí koncovek) padá.
+
+**Soubory:** `scripts/bruteforce.py`, `data/bruteforce.tsv`, `data/bruteforce2.tsv`, FAKTA L
+
+### Text z čísel psaných římskými číslicemi
+Čemu odpovídají vlastnosti textu: zápis čísel ze slotů.
+
+**Výsledek:** **platí.** 5–7 z 18, ale trefí to, co žádný jazyk: 1,8–2,0 bitu na znak, 8–10 konců na 90 % slov, zisk slova 0,000. Netrefí pevnost pozic (0,52–0,61) ani šev (0,00).
+
+**Soubory:** `scripts/numerals.py`, FAKTA L
+
+### Dobové texty z „neznámých slov“
+Liber Iuratus, Trithemiova Steganographia, Deeův Loagaeth; prvních 2 000 slov.
+
+**Výsledek:** **platí** (nepodobají se). 3,1–3,3 bitu na znak, slova se skoro neopakují (různých 80–96 %), šev 0,04–0,07.
+
+**Soubory:** `scripts/small_texts.py`, `data/controls/magic/MANIFEST_magic.md`, FAKTA L
+
+### Sousední slova jako počítaná řada čísel
+Slova lišící se v jedné části: mění se jedním směrem? Kontrola: římské číslice počítající nahoru (0,97).
+
+**Výsledek:** **platí** (nepočítají). Směr změny koncovky 0,64–0,67 proti náhodnému 0,58–0,61.
+
+**Soubory:** `scripts/increments.py`, FAKTA F19
+
+### Klíč, který se posouvá s každým slovem
+Shoda jednotek vzdálených o násobek periody. Kontrola: texty pod tabulkou s klíčem délky 7 (medián 1,70).
+
+**Výsledek:** **platí** (není) pro krátké periody 2–10 (1,00). Dlouhé periody mají málo dat.
+
+**Soubory:** `scripts/period_key.py`, FAKTA F20
+
+### Běžící klíč z textu známého zpaměti
+Návrh agenta-historika: klíč začíná znovu na odstavci nebo stránce. Kontrola: latina pod klíčem délky 60 (501,7 mbit).
+
+**Výsledek:** **platí** (není). Místo od začátku odstavce říká o slově 0,01–0,06 bitu, což je sazba řádků.
+
+**Soubory:** `scripts/running_key.py`
+
+### Klíč po řádcích zapsaný prvním znakem řádku
+Kotouč s nastavením po řádcích. Kontrola: latina se šesti klíči po řádcích (2 584 proti 1 330).
+
+**Výsledek:** **platí** (není). První znak řádku o slovech uvnitř řádku neříká nic (A 1 102,8 proti 1 098,4 po zamíchání).
+
+**Soubory:** `scripts/line_key.py`
+
+### Písmeno jako délka běhu ve volném tvaru
+Kolik slov s jedním tvarem stojí před slovem s druhým. Kontrola: latinská písmena jako délky běhů (0,434).
+
+**Výsledek:** **platí** (není). Všech 18 kanálů −0,040 až 0,027.
+
+**Soubory:** `scripts/agent_tests.py`
+
+### Bit na slovo ve volných variantách
+Zpráva kódovaná pevným počtem voleb na písmeno (`k/t`, `ch/sh`, `ain/aiin`…).
+
+**Výsledek:** **slabé.** Nenalezena, ale test má sílu jen při bezchybném zápisu: s jedním vypadlým bitem na sto kontrola klesne do rozsahu Voynichu.
+
+**Soubory:** `scripts/bit_channel.py`, FAKTA B8
+
+### Náhodné střídání dvou až čtyř zápisů každého písmene
+Kontrola k testu opakovaných řad.
+
+**Výsledek:** **otevřené.** Rovnoměrné střídání by smazalo opakování, která B má. Mírnější verze (dva zápisy jen u samohlásek 80:20) dává opakování jako Voynich, takže vyloučená není.
+
+**Soubory:** `scripts/repeats.py`, FAKTA L
+
+### Skutečné texty přepsané písmem s více tvary na písmeno
+Otevřená větev po noci 2. 10. Text 68 jazykových skupin přepsán deseti písmy (volné tvary, koncové a poziční tvary, slévání).
+
+**Výsledek:** **slabé.** Nejvýš 10 z 18 (Voynich 18) a nulová návaznost s Voynichovým slovníkem zároveň nevyšla v žádném z 18 písem. Recenze ukázala, že u volných tvarů návaznost nezmizí, jen ji míra při 23 000 slovech přestane vidět; a že z 18 faktů jich pro přepsaný text platí 17 a pevnost pozic vychází z konstrukce.
+
+**Soubory:** `scripts/variant_script_sieve.py`, `data/variant_script_sieve.tsv`, FAKTA L
+
+### Hesla bez pořadí řeči v písmu se švem
+Spojení dvou otevřených možností: podklad jsou hesla bez pořadí (slova zamíchaná po 300) a písmo volí tvar prvního znaku slova podle konce slova před ním. 68 jazykových skupin přes síto faktů.
+
+**Výsledek:** **otevřené.** S mými parametry nejvýš 11 z 18. Recenze ukázala, že strop dělaly parametry: se štíhlejším švem (dva tvary jen u nejčastějších začátků, bloky po 100) je medián 10–11 a nejvýš 14, slovník i šev vyjdou zároveň. Nevycházejí bity na znak, rozptyl délky slova, Zipfův poměr a ABA. Sedm splněných faktů je dáno konstrukcí.
+
+**Soubory:** `scripts/seam_script_sieve.py`, `data/seam_script_sieve.tsv`, FAKTA L
+
+### Zkratka nad hesly: jde opravit tam, kde padá?
+Dosud nejlepší šifra (první dvě písmena → jádro, poslední písmeno → třída koncovky) padala na pěti faktech. Zkoušeny tři úpravy, které napovídá rukopis: koncovka nehledí přes konec řádku, dvě slova občas bez mezery, hesla bez funkčních slov. 13 textů z různých jazykových skupin.
+
+**Výsledek:** **platí.** Pomůže jen konec řádku (medián 16, nejvýš 17 z 21). Slepence rozbijí úzký rozptyl délky slov, hesla bez funkčních slov shluky častých slov nevyrobí. Strop zkratky nad hesly je 16–17 z 21.
+
+**Soubory:** `scripts/keyword_cipher.py`, `scripts/head_ciphers.py`, FAKTA L
+
+### Zkratka nad podkladem, který má oblibu po arších sám
+Zkratce nad hesly chyběly shluky častých slov. Vzato 16 textů, kde se častá slova shlukují už v originále (rejstříky, encyklopedie, astrologické a lékařské spisy), a puštěna přes ně táž zkratka nad seznamem. Zkoušena i „smíšená“ zkratka: vzácná slova podkladu (jména) psaná úplněji.
+
+**Výsledek:** **otevřené.** Nejvýš 19 z 21 (německá pozemková kniha, kastilská encyklopedie, kastilský astrologický spis), medián 14,5–16. Shluky zkratku přežijí jen u čtvrtiny až poloviny textů. Je to stejně vysoko jako generátor bez obsahu, ale tři nejlepší texty jsou vybrané z dvaceti, tabulky jsou z Voynichu a nulovou návaznost dělá umělé zamíchání slov; skutečné rejstříky pořadí mají. Neprošlo recenzí.
+
+**Soubory:** `scripts/keyword_cipher.py`, `data/burst_scan.tsv`, FAKTA L
+
+### Hesla ve zkratce bez míchání: stačí vynechávat běžná slova?
+Slabina hypotézy hesel byla, že nulovou návaznost slov vyrábělo umělé zamíchání. Tady se nemíchá nic: z podkladu vypadne 200 nebo 500 nejčastějších slov a zbytek se v původním pořadí zapíše zkratkou. První text každé jazykové skupiny.
+
+**Výsledek:** **otevřené**, pro hesla příznivé. Návaznost slov spadne do Voynichova rozsahu u 44 ze 62 textů (bez 200 slov) a u 42 ze 47 (bez 500); se všemi slovy jen u 5 ze 63. Faktů splní medián 15, nejvýš 19. Pořadí ale prosakuje do opakovaných dvojic slov, kterých Voynich má málo.
+
+**Soubory:** `scripts/keyword_cipher.py`, FAKTA L
+
+### Zachová zkratka nad hesly opakované řady slov?
+Pevný zápis v pořadí řeči opakované řady slov zachová a Voynich je skoro nemá. Počítáno, kolik pozic leží v řadě dvou až pěti slov, která se v prvních 10 000 slovech vrátí.
+
+**Výsledek:** **platí** (nezachová). Čtveřice: prosté texty 106 pozic z tisíce, zkratka nad hesly 0,8, Voynich 0,5–4,8. Volná koncovka opakované řady maže, takže hesla na tomhle nepadají. Zkratka má naopak míň opakovaných dvojic než Voynich (102 proti 357–493): její slovník je plošší.
+
+**Soubory:** `scripts/keyword_cipher.py`, FAKTA L, F18
+
+### Slova jako indexy do stromového slovníku
+Hypotéza od kralyka: slovo je cesta předpona → jádro → koncovka do slovníku, strom je redundantní a na řádku se už použitá cesta nesmí opakovat. Čtyři předpovědi změřené u tří písařů, s kontrolou, kde jsou cesty v textu rukopisu rozdané podle toho pravidla.
+
+**Výsledek:** **platí** (pravidlo neplatí). Stejné tvary se na řádku opakují víc než náhodou, ne míň; totéž heslo dvakrát na řádku má stejnou předponu stejně často jako jinde; předponu řídí poslední znak předchozího slova, ne historie řádku; hesla na sebe nenavazují. Stavba slova jako cesty přes přihrádky sedí, jen předpona není patro slovníku.
+
+**Soubory:** `scripts/tree_index.py`, `docs/pozorovani/strom_slovnik.md`, FAKTA L
+
+### Hesla ve zkratce, běžná slova psaná značkami
+Vynechání běžných slov usekávalo ta velmi častá slova, která Voynich má. Tady se nevynechává nic: 200 nejčastějších slov podkladu se píše jednou ze čtyř až šestnácti krátkých značek, ostatní slova zkratkou, v původním pořadí. První text každé jazykové skupiny (63 textů).
+
+**Výsledek:** **otevřené**, dosud nejlepší zápis obsahu. S osmi značkami medián 17 z 21 faktů přes všechny jazyky (bez vybírání textů), nejvýš 20; návaznost slov zůstává u nuly u 46–52 textů z 63. Pokrytí deseti nejčastějšími slovy se spraví. Dál padá podíl jednorázových slov a shluky častých slov. Tabulky jsou z Voynichu a pokus neprošel recenzí.
+
+**Soubory:** `scripts/keyword_cipher.py`, FAKTA L
+
+### Návrhy tří nezávislých agentů: historik, typolog, kodér
+Zadání: mechanismy „normální jazyk → tento text“ proveditelné z hlavy, s rozhodujícím testem.
+
+**Výsledek:** **platí** jako rozbor. Všichni tři: pevný zápis držící pořadí řeči návaznost zachová. Zbývají čtyři cesty (zdroj bez pořadí, řídká zpráva, pořadí rozbité na dálku, mezera neodděluje jednotky); většina byla pak otestována.
+
+**Soubory:** `docs/hypotezy_agenti/historik.md`, `docs/hypotezy_agenti/typolog.md`, `docs/hypotezy_agenti/koder.md`
+
+### Síť nebo čtverec, který se otáčí podle koncovek
+Nápad RemoteFox: písmeno je místo v síti (kruh dá jádro, směr dá koncovku z věnce) a věnec se po každém slově pootočí podle koncovky. Sítí zapsáno 635 srovnávacích textů; měřeno, kolik koncovka říká o koncovce a jádru dalšího slova.
+
+**Výsledek:** **nerozhodnuto touhle mírou, padá jinde.** Rukopis má 0,03–0,05 bitu, síť s rovnoměrně rozdanými písmeny stejně. Síť ale umí jen pár desítek různých slov a rukopis jich má tisíce; na sousední slovo navíc reaguje začátek slova, ne koncovka.
+
+**Soubory:** `scripts/rotating_web.py`, `scripts/mechanism_figures.py`, `docs/hypotezy_agenti/mechanismus.md` (M5)
+
+### Může rukopis vyrobit úsporná šifra na třech částech slova?
+Otázka RemoteFox. Devět šifer, které ze vstupu píšou slova ze začátku, jádra a koncovky a nejsou delší než asi dvojnásobek vstupu: dvojice písmen (kotouč M1), slabiky, trojice písmen, souhlásky po dvojicích; a pět se stavem, který se mění po každém slově (oba kruhy otáčené napsaným slovem nad dvojicemi i nad slabikami, krok po řádku, běžící klíč z jiného textu, klíč z předchozí slabiky vstupu). K tomu kontrola: tatáž písmena zamíchaná. Každou šifrou zapsán jeden text z každé jazykové skupiny (50 až 63 textů, 20 000 slov). Měřeno: fakta ze síta, návaznost slov a jader, kolik koncovka říká o jádru dalšího slova, podíl čtyř nejčastějších jader, délka zápisu.
+
+**Výsledek:** **padá, v rozsahu vyzkoušených devíti šifer.** Šifry v pořadí řeči nechají návaznost slov 0,07 až 0,64 bitu (rukopis 0,005). Šifry se stavem po slově pořadí schovají ve třech případech z pěti, ale buď je stav vidět (předchozí koncovka prozradí další jádro: 0,2 bitu proti 0,03 až 0,08 v rukopisu), nebo se četnosti jader srovnají naplocho (čtyři nejčastější jádra 9 až 34 % slov proti 45 až 53 %). Nerovné četnosti a nulové pořadí zároveň nedala žádná. Kontrola se zamíchanými písmeny splní 14 faktů z 21, víc než kterákoli šifra nad skutečným textem (7 až 13). Druhá a třetí dávka jsou v dalších záznamech.
+
+**Soubory:** `scripts/cipher_family.py`, `data/cipher_family_run1.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (g), „Rodina úsporných šifer“, M6), FAKTA oddíl L
+
+### Nechá kotouč po dvojicích písmen stopu v jádrech?
+Kotouč M1: slovo jsou dvě písmena, první dá jádro z pevného kruhu, druhé koncovku z kotouče pootočeného po 300 slovech. Zapsáno jím všech 574 dost dlouhých textů z `data/period` (18 nejčastějších písmen každého textu) a změřeno, kolik jádro slova říká o jádru dalšího slova. Totéž pro písmena zamíchaná před zápisem a pro rukopis.
+
+**Výsledek:** **padá.** Medián 0,088 bitu, nejméně 0,008, u 5 % textů do 0,027, nejvýš 0,574; do 0,005 se nedostal žádný text. Rukopis má 0,000 (A) a 0,003 (B). Zamíchaná písmena dají medián 0,000. Pořadí písmen řeči tedy v jádrech zůstává.
+
+**Soubory:** `scripts/disc_cipher.py`, `data/disc_cipher_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M1), FAKTA oddíl L
+
+### Jde zachovat nerovné četnosti jader a přitom schovat pořadí řeči? (druhá dávka úsporných šifer)
+Sedm šifer postavených přímo na rozporu z první dávky: indikátor (slovo je jedno písmeno, jádro si písař volí sám z pár oblíbených a říká jím, ve které abecedě je koncovka), slabiky s běžícím klíčem u čtvrtiny, poloviny a tří čtvrtin slov, slabiky s výplní po každé druhé slabice, řádek na přeskáčku, jen první slabika každého slova. 50 až 63 textů, stejné míry jako v první dávce.
+
+**Výsledek:** **padá.** Čím větší díl slov klíč zakryje, tím míň je vidět pořadí a tím plošší jsou jádra: čtvrtina 0,198 bitu a 21 %, polovina 0,032 a 17 %, tři čtvrtiny 0,000 a 9 %; rukopis má 0,005 a 45 až 53 %. Výplň četnosti spraví (45 %), pořadí neschová (0,082). Nejblíž je indikátor (14 faktů z 21, návaznost 0,042, nejníž 0,028, čtyři jádra 76 %), ale zápis je 3,3krát delší než vstup. Přeházení řádku a první slabiky pořadí neschovají (0,164 a 0,279).
+
+**Soubory:** `scripts/cipher_family.py`, `data/cipher_family_run2.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (g), „Rodina úsporných šifer“), FAKTA oddíl L
+
+### Vyrobí rukopis dva kotouče po sedmnácti a počítadlo e? (M7, třetí dávka)
+Šifra postavená na změřeném tvaru slova: slabika na slovo, začátek slabiky volí jeden ze 17 předních kusů, zbytek slabiky počet `e` a jeden ze 17 zadních kusů. Dvě podoby: zadní kotouč otočený jednou za arch (A), nebo oba kotouče pootočené po každém slově podle právě napsaného slova (B). 50 textů v latince po 20 000 slovech.
+
+**Výsledek:** **sedí ve čtyřech mírách, padá na slovníku.** Podoba B: návaznost slov 0,003 (rukopis 0,005), návaznost jader 0,002 (0,000 až 0,003), koncovka → další jádro 0,072 (0,030 až 0,082), čtyři nejčastější jádra 51 % slov (45 až 53 %), 1,39 znaku na písmeno vstupu. Je to první zkoušená šifra s nerovnými jádry a bez pořadí zároveň; nerovnost je ale v seznamu kusů, ne v textu. Umí nejvýš 867 různých slov: na 20 000 slovech jich napíše 855 a jen 2 % z nich stojí jednou; rukopis B má 3 290 a 65 %. Podoba A navíc píše v pořadí řeči (návaznost 0,277). Splní 10 a 9 faktů z 21.
+
+**Soubory:** `scripts/cipher_family.py`, `data/cipher_family_run3.txt`, `docs/hypotezy_agenti/mechanismus.md` (M7), `docs/pozorovani/krouzky.md`, `images/mechanismus/m7_dva_kotouce.svg`, FAKTA oddíl L
+
+### Jak by dva malé kotouče daly slovník rukopisu?
+Otázka RemoteFox. Dva kotouče po 17 a počítadlo se třemi polohami píšou nejvýš 867 slov. Na slabikách 50 textů v latince spočítáno, kolik různých psaných slov vyjde na prvních 20 000 slovech a kolik z nich stojí jednou, čtyřmi způsoby: jedno nastavení na slabiku; vzácné slabiky hláskované dvěma nastaveními v jednom slově; totéž s volnými tvary písaře; jedno psané slovo za každé slovo textu (nastavení jeho slabik psaná dohromady), bez volných tvarů a s nimi.
+
+**Výsledek:** **slovník rukopisu odpovídá slovu za slovo textu, ne slabice.** Rukopis B: 3 290 různých slov, 65 % jednou. Jedno nastavení na slabiku 794 a 13 %; vzácné slabiky dvěma nastaveními 1 114 a 32 %; s volnými tvary 2 392 a 41 %; psané slovo za slovo textu 3 425 a 57 %, s volnými tvary 5 396 a 65 %. Slova srovnávacích textů sama mají 3 442 a 57 %. Počítá se jen velikost a tvar slovníku, slova sama se nestaví.
+
+**Soubory:** `scripts/vocabulary_of_discs.py`, `data/vocabulary_of_discs_run.txt`, FAKTA oddíl L
+
+### Je šev klíč? (T3)
+Mechanismus M4: poslední znak předchozího slova je klíč a druh začátku slova nese číslici. Pro každý klíč hledáno na lichých stránkách přeznačení začátků na číslice s největší návazností číslic, měřeno na sudých. Proti řetězu švu, slovům zamíchaným v řádku, `gen_e` a zasazenému klíči (latina a italština přes čtverec 5 × 5, čistě a s pětinou slov špatně).
+
+**Výsledek:** **neplatí.** Seřazené podíly začátků se po různých koncích liší desetkrát víc, než dá výběr (531 až 821 proti nejvýš 66). Zasazený klíč má uvnitř dvojice 0,18 až 0,50 bitu a přes dvojice 0,01 až 0,03; rukopis 0,037 proti 0,054 (ruka 2) a 0,032 proti 0,024 (ruka 3). Přeznačení zisk u zasazeného klíče zvedá třikrát až šestkrát, v rukopisu ho snižuje. Ruka 1 nemá nic (+0,002). Test klíč najde a přečte z 81 až 94 % i s pětinou špatných slov. Vedlejší nález: u rukou 2 a 3 říká druh začátku o druhu začátku dalšího slova o 0,03 až 0,04 bitu víc, než vysvětlí šev.
+
+**Soubory:** `scripts/todo_mechanism.py t3`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T3), FAKTA oddíl L
+
+### Společné kreslicí díly pro obrázky strojů
+Aby obrázky navržených strojů vypadaly jako věc do ruky a všechny stejně, jsou kreslicí díly na jednom místě: kolo ze soustředných prstenců s pevným ukazatelem, tyčka s navlečenými hranatými kroužky, pevný pásek s posuvným páskem a tabulka s vyznačeným řádkem, sloupcem a políčkem. Každý díl vrací dolní okraj toho, co nakreslil, takže se dají skládat pod sebe.
+
+**Výsledek:** hotovo, ukázka všech dílů na jednom obrázku. Díly používá i nákres f57v s přepisem.
+
+**Soubory:** `scripts/figure_parts.py`, `images/stroje/dily_ukazka.svg`, `scripts/f57v_drawing.py`
+
+### Dlužné testy z textu
+Sedm testů, které v projektu zůstaly jen jako návrh: chová se okraj f49v a písmeno navíc na začátku řádku jako konec předchozího slova; je šev přes konec řádku přerušený; má střídání prvního znaku řádku směr a cyklus; jsou samotné znaky mezi slovy šev napsaný zvlášť; a kontroly u T2 a T4. Každý se zasazeným signálem.
+
+**Výsledek:** **platí** jako soubor záporných odpovědí. Okraj f49v se jako „předchozí slovo“ nechová (p 0,80 až 0,91; zasazený signál test pozná v 59 až 93 % běhů). Písmeno navíc se tak chová jen u `s` a `o`, ne u `y` a `d`. Šev přes konec řádku je přerušený úplně (0 ± 0,01 bitu proti 0,09 až 0,26 uvnitř řádku). Směr střídání prvního znaku je skutečný (131 proti 74 ± 10), cyklus to není. Samotné znaky mezi slovy jsou většinou odtržený první znak dalšího slova. Kontroly u T2 a T4 neprošly kvůli šifře, ne kvůli testu; T4 vylučuje jen podobu M2, kde jádro je celé heslo.
+
+**Soubory:** `scripts/owed_tests.py`, `data/owed_tests_run.txt`, `docs/pozorovani/dluzne_testy.md`
+
+### Hranol s navlečenými kroužky (M7b)
+Deset kroužků o 2 až 6 stranách podle deseti míst slova, ve dvou podobách: slabika jako číslo na kroužcích, nebo každý kroužek nese svůj kus slabiky. 50 textů.
+
+**Výsledek:** **padá.** Pořadí řeči je vidět (návaznost slov 0,86 až 0,94 bitu), místa slova vycházejí skoro nezávislá (nejsilnější vazba 0,04 až 0,14 bitu, rukopis 0,59 až 0,66) a točí se jiné kroužky než v rukopisu. Zadní místa slova se v rukopisu chovají jako jeden kus.
+
+**Soubory:** `scripts/machine_prism.py`, `data/machine_prism_run.txt`, `data/machine_prism/`, `docs/hypotezy_agenti/mechanismus.md` (M7b)
+
+### Šifry nad řadou sedmnácti značek (M8 až M11)
+Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
+
+**Výsledek:** **padá.** Všechny píšou v pořadí řeči (návaznost slov 0,42 až 0,92), slovo ze dvou písmen dá nejvýš 1 156 různých slov a zápis vyjde přes dvojnásobek vstupu. Napůl sedí jen pásek u prvního znaku řádku (o dva řádky níž se opakuje jako v rukopisu, o řádek níž ne).
+
+**Soubory:** `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `data/cipher_marks_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M8 až M11)
+
+### Je f57v doslovný nákres kotoučů? (F1 až F3)
+Šest otázek, každá s kontrolou: kružnice, řada sedmnácti proti postavám, dvojice značek před slovem jako pravidlo „vstup → výstup“, výskyt značek řady v textu, prázdné pásy, nápisy u postav. K tomu tři pomůcky postavené doslova podle stránky. Abeceda vstupu je doplněná, stránka ji neříká.
+
+**Výsledek:** **neplatí jako pomůcka na text.** Pro nákres: kružnice z jednoho vpichu po stejném kroku (stejně pravidelné je 1 % náhodných sad poloměrů) a řada čtyřikrát, každé opakování nad jednou postavou. Proti: položky „značky + slovo“ nemají žádné pravidlo, sedm ze šestnácti značek řady se v textu skoro nevyskytuje, prázdné pásy jsou holý pergamen, čtvrtý prstenec není druhý kotouč a nápisy u postav nejsou jedno slovo ve čtyřech nastaveních. Tři pomůcky text nepřečtou (F1 jen 55 % znaků, F2 není jednoznačná, F3 pokryje šest dvojic).
+
+**Soubory:** `scripts/f57v_device.py`, `data/f57v_device_run.txt`, `docs/pozorovani/f57v_nakres_kotoucu.md`, `docs/hypotezy_agenti/mechanismus.md` (F1 až F3)
+
+### Stroje z okrajů řádku a řetězu slov (O1 až O10)
+Nejdřív změřeno, co se v rukopisu jak často mění (arch, odstavec, řádek, slovo), pak deset strojů, které berou stav ze značky řádku, z prvního slova odstavce, z počítadla řádků nebo z právě napsaného slova. 9 textů, O10 později na 17.
+
+**Výsledek:** **padá na slovníku; kostra řetězu sedí.** Nastavuje se jednou za arch, přední i zadní kus; řádek ani odstavec nic nenastavují; mezi slovy vede řetěz o jednom článku, který se na konci řádku přetrhne. Okraje řádku vycházejí jako zvyk písaře, ne klíč. Řetěz s dorazem (O2, O10) dá návaznost slov 0,007 a 0,010 a čtyři jádra 45 a 46 %, ale jen 987 a 1 359 různých slov (rukopis 3 290).
+
+**Soubory:** `scripts/machines_edges.py`, `data/machines_edges_run.txt`, `data/machines_edges/`, `docs/hypotezy_agenti/mechanismus.md` (skupina (c))
+
+### Nesou řádky se stejným prvním písmenem jiná slova?
+Slova řádku podle jeho prvního znaku, proti přerozdělení řádků a proti kontrole s klíčem řádku.
+
+**Výsledek:** **platí** (nenesou). Liší se jen řádky začínající vysokým znakem (první řádky odstavců). Řádky na `y`, `d`, `s`, `o` se mezi sebou neliší (stejně velký rozdíl dá náhoda v 25 až 70 % přerozdělení), kontrola s klíčem rozdíl ukáže pokaždé.
+
+**Soubory:** `scripts/line_groups.py`, `data/line_groups_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (c), „Řádky podle prvního písmene“)
+
+### Nastavuje písmeno na začátku řádku první slovo?
+Slovo pod písmenem navíc proti slovům uvnitř řádku, při stejném písmenu a stejném začátku: koncovka, počet `e`, délka; a čím se písmeno řídí.
+
+**Výsledek:** **platí** (nenastavuje). Slovo pod písmenem je obyčejné slovo z vnitřku řádku; jen ruka 3 má malý posun koncovek. Písmeno se volí podle prvních jednoho dvou znaků slova a týž základ dostane jiné písmeno ve 40 až 60 % řádků; řádek nad, konec řádku nad ani stránka to neřídí. Rozdíly z prostého srovnání vyrobí kritérium „písmeno + základ“ samo.
+
+**Soubory:** `scripts/line_letter.py`, `data/line_letter_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (c), „Nastavuje písmeno první slovo?“)
+
+### Stroje z popisků, archu a gramatiky slova (P1 až P10)
+Změřeno: nastavuje první písmeno popisku něco, kterému místu textu se popisek podobá, co se mění po arších, co smí ve slově stát vedle čeho. Z toho deset strojů (popisek nastavuje kotouč, klidová poloha, vyměněný a pootočený kotouč, zarážky, seznam archu, dvě sady kotoučů).
+
+**Výsledek:** **padá jako šifra; dva obstojí jako popis.** První písmeno popisku o druhu věci neříká nic (+0,005 bitu); popisek je slovo bez sousedů. Arch nic neotáčí ani nevyměňuje: pořadí oblíbenosti koncovek mezi archy drží (pořadová korelace 0,68 až 0,75; pootočený kotouč dá 0,07). Polovina očekávaných kombinací částí slova chybí a tři zarážky jich vysvětlí 78 %. Žádný z deseti strojů nedá nulovou návaznost slov (0,113 až 0,820). Jako popis sedí klidová poloha pro popisek (P2) a zarážky (P6).
+
+**Soubory:** `scripts/machines_labels.py`, `data/machines_labels_run.txt`, `data/machines_labels_rows.jsonl`, `docs/hypotezy_agenti/mechanismus.md` (skupina (d))
+
+### Stroje, kde psané slovo je celé slovo textu (W1 až W8)
+Slovník rukopisu odpovídá slovům, ne slabikám. Osm strojů, které píšou slovo textu jedním psaným slovem (slabiky za sebou, zkratka, seznam s hláskováním, nomenklátor, mřížka slov, šev při opisu); k tomu délka slova, slepence a křivka četností. 4 texty, W8 později na 17.
+
+**Výsledek:** **padá na délce slova.** Slovník je blíž slovům jazyka než slabikám ve 49 textech z 50, ale slovo složené z nastavení slabik má rozptyl délky 3,7 a rukopis 1,6; slovo rukopisu má 57 % jeden kus, 27 % dva a druhý kus je přívěsek o jednom znaku. Žádný stroj nesplní délku, slovník a nulovou návaznost zároveň. Nejblíž W8 (návaznost 0,001, čtyři jádra 42 %, 4 705 různých slov, rozptyl délky 2,68). Přeházení celých slov mřížkou je jediné, co srazí návaznost bez stopy stavu.
+
+**Soubory:** `scripts/machines_words.py`, `data/machines_words_run.txt`, `data/machines_words/`, `docs/hypotezy_agenti/mechanismus.md` (skupina (e))
+
+### Otočná mřížka a test periody (G1 až G4)
+Mřížka nad celými slovy přehází pořadí a četnosti nechá. Test periody: co padne na stejné místo čtverce, se sčítá; při správné velikosti čtverce některá místa svítí. Síla testu na textech velikosti jedné ruky, pak rukopis se čtverci od stránky, odstavce a řádku.
+
+**Výsledek:** **mřížka pevné velikosti v rukopisu není.** Mřížka srazí návaznost slov z 0,60 na 0,016. Test najde mřížku 3 × 3 až 6 × 6 v 95 až 100 % případů a v zamíchaném textu nikdy; v rukopisu nic, u žádné ruky. Oslepne, když se velikost mění po arších nebo se při opisu ztrácejí slova. Šev ani značky na krajích řádku mřížka nevyrobí.
+
+**Soubory:** `scripts/machines_grille.py`, `scripts/grille_test.py`, `scripts/grille_figures.py`, `data/machines_grille_run.txt`, `data/grille_test_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (f))
+
+### Je v textu vidět kolo s periodou?
+Otázka RemoteFox. Kolo krokované po slově, po řádku nebo po archu nechá periodu. Skládání přes periodu, spektrum a kruh, pro přední kus, počet `e` a zadní kus; slova, první slova řádků, řádky se stejným písmenem, archy; ruce 1 až 3. Zasazené kolo o 4, 6, 12 a 17 polohách na všech, polovině, čtvrtině a desetině slov, i dvě kola naráz.
+
+**Výsledek:** **platí** (není) pro kolo po slově a po řádku, **slabé** pro arch. Žádná perioda 2 až 40 nepřešla práh (nejvýš 4,1 při prahu 5; kontroly bez kola až 4,5). Kolo po slově, které řídí aspoň polovinu slov, test najde vždy, dvě kola naráz taky; u čtvrtiny slov napůl nebo vůbec. Kolo po řádku, které řídí první slovo každého řádku, by test v rukách našel. Kolo po archu (28, 11 a 8 archů) a kolo jen na řádcích s jedním písmenem test nevidí. Kruh posouvaný podle obsahu se nepotvrdil: stejný krok dají obliby dvojic bez kruhu.
+
+**Soubory:** `scripts/wheel_periods.py`, `data/wheel_periods_run.txt`, `docs/pozorovani/periody_kol.md`
+
+### Syntéza strojů (S1 až S3)
+Z toho, co v jednotlivých strojích fungovalo: list s tabulkou přední kus × (počet `e`, zadní kus) s proškrtnutými políčky, častá slova na políčkách, ostatní zkratkou jedním políčkem, a pravidla opisu (šev, předpona řádku, `p`/`t` odstavce, zlom za slovem bez `e`, `-m`). Tři způsoby, jak schovat pořadí: mřížka měněná po arších (S1), dvojníky častých slov (S2), řetěz s dorazem (S3). 50 textů; předpovědi zapsané před měřením. K tomu devět dotestovaných dluhů a nová míra vazby předního a zadního kusu.
+
+**Výsledek:** **S1 nejbližší celek, nerozhodnuto; S2 a S3 padají.** S1: návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno, rozptyl délky 1,43, šev 0,105, test periody nic nenajde. Padá na slovech stojících jednou (34 % proti 65 %) a na oblibě archu (0,042 proti 0,11 až 0,15). S2 pořadí neschová (0,177), S3 nechá stopu (koncovka → jádro 0,366) a srovná jádra (18 %). M7 B ničí vazbu kusů (0,026 proti 0,32 až 0,35). Výhrady: tabulka, lísteček švu a pravidla zlomu jsou odečtené z rukopisu, takže délka slova, šev, okraje a popisky jsou do stroje vložené, ne vysvětlené; nulová návaznost S1 plyne z přeházení slov samého; dávka neprošla nezávislou recenzí.
+
+**Soubory:** `scripts/machines_synthesis.py`, `scripts/synthesis_figures.py`, `data/machines_synthesis/`, `docs/hypotezy_agenti/mechanismus.md` (skupina (h), souhrnná tabulka)
+
+### Schová stroj, který přehází slova, i to, o čem text je? (lokalita slov)
+Návaznost slov je u přeházeného textu nulová z konstrukce, takže S1 od textu bez obsahu neodliší. Dvě míry, které se na pořadí slov uvnitř dokumentu nedívají: vlastní slova (tvar jen v jednom dokumentu a aspoň dvakrát; jako P39) a vázaná slova (slovo na dvou a více řádcích odstavce a v žádném sousedním; jako P14), obojí proti slovům rozdaným znovu uvnitř bloků deseti dokumentů. Holý text, týž text zapsaný S1, a rukopis stejnou trubkou (dokumenty po 90 slovech, slova bez začátku). Dva herbáře po heslech a jeden text z každé jazykové skupiny (50 textů). K tomu text bez obsahu: návod pro písaře (`gen_e`, tři semínka) vedle podoby B ze stejné šablony. Předpověď před měřením: S1 nad herbářem si vlastní slova hesel nechá.
+
+**Výsledek:** **slabé; předpověď u vlastních slov nevyšla.** Vlastní slova S1 smaže: Egerton 0,60 na heslo → 0,00, protože zkratka slévá vzácná slova na společná políčka; odchylka od rozdání u S1 medián 3,6, rukopis +3,0 / +2,3 / −1,8 (ruce 1 / 2 / 3), tedy nerozliší. Vázaná slova přežijí zhruba z poloviny: poměr k rozdání u holého textu medián 1,5 (nejméně 1,11), po S1 medián 1,3 (nejméně 1,05, 5 % 1,1), rukopis 1,13 / 1,15 / 1,08 při chybě asi 0,05. Rukopis leží pod 43 z 50 textů zapsaných S1, ale ne mimo ně. **Návod pro písaře na téhle míře padá:** má 0,31 až 0,37 vlastního slova na dokument a poměr vázaných slov 1,49 až 1,54, podoba B ze stejné šablony 0,02 a 1,11. Návod nově vyrobená slova v okolí znovu používá, rukopis ne: vzácné slovo se v rukopisu napíše a nevrátí. Podle téhle míry se návod neladil. Jako kontrola „kolik lokality dá móda archu bez obsahu“ proto návod neposloužil a ta otázka zůstává.
+
+**Soubory:** `scripts/topic_locality.py`, `data/topic_locality_run.txt`, FAKTA P43
+
+### Je za slovy skrytý proud symbolů, když se odečte šev?
+Hledání tříd z 30. 9. (`class_search.py`) nerozlišilo podobu B od simulované šifry „písmeno na slovo“ (0,046 proti 0,045), ale nemělo odečtený šev. Tady totéž hledání 20 tříd proti nule, která šev drží přesně: slova se na stránce prohazují jen mezi místy se stejným prvním a posledním znakem. Kontrola: do takto zamíchané ruky zapsaný latinský text po písmenu na slovo (typy slov rozdané písmenům náhodně, okraje slova i stránka zachované) na všech, polovině a čtvrtině míst. Dva běhy: třídy mezi všemi slovy a jen mezi slovy psanými aspoň dvanáctkrát.
+
+**Výsledek:** **slabé: kontrola neprošla, o šifře „písmeno na slovo“ test nic neříká.** Zasazená písmena vyšla v obou bězích pod nulou (ruka 2: 0,054 až 0,075 proti 0,080 ± 0,010); při deseti tisících slovech na ruku se náhodné rozdání dvou tisíc typů písmenům slepým hledáním tříd naučit nedá. Platí vedlejší výsledek: rukopis leží nad nulou se zachovaným švem ve všech třech rukách (0,011 / 0,123 / 0,082 proti 0,002 / 0,080 / 0,061, tedy +4,0 / +4,2 / +5,0 odchylky). Pořadí nad šev „poslední znak → první znak“ existuje.
+
+**Soubory:** `scripts/class_seam.py`, `data/class_seam_run.txt`, `data/class_seam_run_all_types.txt`
+
+### Jak hluboko do dalšího slova šev sahá?
+Z čeho je pořadí nad šev: dvojice sousedních slov, které stojí u sebe nejvíc nad a pod nulou se zachovaným švem, a podíl dalších slov s vysokým znakem podle posledního znaku slova před nimi, i zvlášť pro další slova se stejným prvním znakem (tam má nula stejné začátky po stejných koncích z konstrukce). Ruce 1, 2, 3; 60 zamíchání.
+
+**Výsledek:** **platí: konec slova řídí i to, jestli další slovo dostane vysoký znak.** Po slově na `-y` a `-n` má další slovo vysoký znak častěji, po `-l`, `-r`, `-s` méně často, než dá šev a stránka, u všech tří rukou. Mezi dalšími slovy na `ch`: po `-l` 18 / 14 / 16 % proti 22 / 25 / 27 % (−3,6 / −8,6 / −6,5 odchylky), po `-n` 33 / 39 / 37 % proti 29 / 30 / 31 % (+2,9 / +6,6 / +4,3). U dalších slov na `q` nic (vysoký znak mají skoro vždy). Má to i ruka 1, která šev prvního znaku skoro nemá. Dvojice: `ol chedy` 100krát proti 73, `qokain chckhy` 23 proti 9 (ruka 3: 14 proti 6), `dain chedy` 19 proti 28, `chey chedy` 2 proti 11. Co z toho je slovo psané s mezerou (`ol chedy` jako `olchedy`, `or ain` 56 proti 30), změřeno není, a kontrola na srovnávacích textech taky ne.
+
+**Soubory:** `scripts/seam_depth.py`, `data/seam_depth_run.txt`, FAKTA D18
+
+### Špatná dobová šifra: nuly poznatelné od oka a symbol z části slova
+Úvaha RemoteFox: kolem roku 1400 měla šifra homofony, nuly a kódová slova; čtenář musel platné slovo od vaty poznat od oka. Čtení je výběr (která slova platí: všechna, slova s jednou hodnotou jednoho rysu, bez ní, nebo dvě takové podmínky na dvou rysech; rysy začátek, vysoký znak, koncovka, první a poslední znak, počet `e`, první znak jádra) a symbol (jádro, koncovka, nebo políčko jádro × koncovka, kde se písmeno na úhlopříčce neukáže v žádné části zvlášť). U každého z 1 256 čtení proud symbolů vybraných slov po stránkách: kolik symbol říká o dalším, jen přes dvojice různých symbolů, proti nule, která drží první znak, poslední znak i vysoký znak. Kontrola: latinský text zasazený jedním takovým čtením (platí slova s vysokým znakem, písmeno je úhlopříčka políčka).
+
+**Výsledek:** **platí (žádné čtení nevyčnívá), v rozsahu zkoušených čtení.** Zasazené čtení a jeho obměny obsadí celou špičku žebříčku (+1,9 / +8,5 / +4,7 u rukou 1 / 2 / 3; ruka 1 dostala své písmeno jen na 38 % míst) a zbytek zasazeného textu leží u nuly (medián +0,3). V rukopisu nejlepší čtení (`začátek ≠ o`, políčko) má nejmenší skóre +5,0, ale „všechna slova“ mají +3,8 / +4,4 / +6,9 a medián přes všechna čtení je +1,4 až +1,9: žádný výběr signál nesoustředí. Pořadí nad nulou je rozlité a malé (políčko 0,024 / 0,028 / 0,040 bitu) a dělá ho barva místa: sousedé mají častěji stejnou koncovku (`-edy` po `-edy` 376krát proti 309) a vyhýbají se sesterské (`-eey` → `-eedy` 19 proti 33, `-ey` → `-edy` 82 proti 104). Nezkoušené: výběr podle slova před, symbol ze tří rysů, kódová slova.
+
+**Soubory:** `scripts/null_readings.py`, `data/null_readings_run.txt`
+
+### Je poslední znak slova klíč, kterým se čte další slovo?
+Poslední znak slova řídí začátek dalšího slova a jeho vysoký znak. Je to ozdoba souseda, nebo indikátor, kterým se další slovo čte? Tři pohledy, každý proti nule, která drží, co už víme (první znak a vysoký znak dalšího slova jdou za koncem slova před ním), a každý i na zasazeném klíči. (1) Zostření: index koincidence jádra, koncovky a políčka jádro × koncovka uvnitř skupin podle posledního znaku slova před. (2) Přejmenování: slova po jednom konci proti slovům po ostatních, koncovky párované podle profilu přes jádra a naopak. (3) Tři slova do hloubky: co říká konec prvního slova o třetím, když je u prostředního pevný první znak, vysoký znak a koncovka; vedle toho totéž pro slovo ještě o jedno dřív, které nese stejnou barvu místa, ale klíčem být nemůže. Zasazený klíč: text ze slov ruky, kde písmeno slova je (pořadí jádra + pořadí koncovky + posun podle posledního znaku slova před) mod 20 a slova hláskují latinský text; šev je zachovaný.
+
+**Výsledek:** **platí (klíč, který přepíná abecedy, to není).** Zasazený klíč najdou všechny tři pohledy: políčko je uvnitř skupin ostřejší o 24 až 34 % (+40 až +60 odchylek), přejmenování vychází +6 až +258 a třetí slovo ví o konci prvního (+11 až +14), o slovu ještě dřív ne. Rukopis: zostření políčka +1,5 / +3,1 / +4,2 % (+4,1 / +5,1 / +8,7 odchylky), tedy desetina až pětina toho, co dá klíč; přejmenuje se nejvýš pár koncovek s rozdílem v setinách (po `-n` u rukou 2 a 3 +2,7 a +3,0; zasazený klíč +6 až +258). Tři slova do hloubky: konec prvního slova o políčku třetího +1,7 / +2,1 / +1,7 odchylky (0,012 až 0,013 bitu; zasazený klíč 0,083), slovo o jedno dřív +0,6 / −1,4 / −0,6. To malé kladné číslo může být průsak přes jádro prostředního slova, které test pevné nedrží (konec slova o jádru dalšího něco ví a jádro se u sousedů vrací). První verze testu (stejná stránka a stejné prostřední slovo, klíč zasazený jen na 38 až 46 % slov) neměla sílu; výpis `data/seam_key_run_first.txt`.
+
+**Soubory:** `scripts/seam_key.py`, `data/seam_key_run.txt`
+
+### Mění první znak řádku vztahy uvnitř řádku, když četnosti nechá?
+Námitka RemoteFox: dosavadní testy prvního znaku řádku měří jen četnosti a přejmenování; klíč, který míchá něco jiného, jimi projde. Pro třináct vztahů (začátek → jádro, jádro → koncovka, začátek → koncovka; šev, koncovka → další začátek, jádro, koncovka, jádro → další jádro, vysoký znak → další vysoký znak; místo v řádku → začátek, koncovka, jádro, vysoký znak) se měří, o kolik se vztah liší mezi řádky podle jejich prvního znaku, s odečteným holým vlivem řádku na četnost. První řádky odstavců (začínají vysokým znakem) jsou vynechané. Nula: první znaky rozdané znovu mezi řádky stránky. Kontrola: v každém řádku se začátky slov posunou po řádku o 0, 1 nebo 2 místa podle prvního znaku; četnosti v řádku se nezmění.
+
+**Výsledek:** **platí (nemění).** Všech 39 políček (13 vztahů, 3 ruce) leží mezi −1,5 a +2,8 odchylky; zasazený posun začátků test najde s +5 až +37 u všech vztahů, kterých se týká. První běh bez odečtení a s prvními řádky odstavců dal +5 až +16; dělala to četnost `p`/`f` v prvním řádku odstavce a míra, která změnu četnosti počítala jako změnu vztahu (výpis `data/line_key_relations_run_first.txt`). Kontrolu nemají vztahy, kterých se posun začátků netýká.
+
+**Soubory:** `scripts/line_key_relations.py`, `data/line_key_relations_run.txt`
+
+## 12. Lamače a přímé útoky
+
+### Grafové párování jader se slovy jazyka
+Kalibrace na vlastním generátoru se známou odpovědí.
+
+**Výsledek:** **slabé.** Metoda nefunguje ani na kalibraci (0 z 50 správně).
+
+**Soubory:** `scripts/core_matching.py`, FAKTA K
+
+### Záměna znaků jader za souhlásky
+Luštění jader po znacích. Kalibrace: záměna vrácena na 100 %.
+
+**Výsledek:** **slabé.** Zamíchaný text se „čte“ stejně dobře (platných skeletů 68–84 % u skutečného i zamíchaného) a každý jazyk dá stejně věrohodné čtení.
+
+**Soubory:** `scripts/core_cipher.py`, FAKTA K
+
+### Přímý pokus o rozluštění podle severoitalské hypotézy
+Slovo = jádro bez samohlásek + třída koncovky, proti slovníkům osmi jazyků.
+
+**Výsledek:** **slabé.** Nasycení: skutečný text i zamíchaný se rozluští na „platná slova“ v 86–93 %.
+
+**Soubory:** `scripts/word_solver.py`, `docs/log.md`, FAKTA K
+
+### Útok na „písmeno na slovo“
+Model, který zná přechody písmen jazyka a hádá, které slovo je které písmeno. Kalibrace: simulovaná šifra z italštiny (+0,28).
+
+**Výsledek:** **slabé.** Voynich B nejvýš +0,07. Platí jen bez výplně: s 30–50 % prázdných slov je útok slepý, i ve verzi s nulovými stavy. „Silně oslabena“ staženo; šifru s pevným klíčem vyloučily až shluky častých slov.
+
+**Soubory:** `scripts/letter_hmm.py`, `scripts/null_hmm.py`, FAKTA L, N6
+
+### Útok na „slabika na slovo“
+Totéž se 150 nejčastějšími slabikami.
+
+**Výsledek:** **slabé.** Metoda nemá sílu: simulace i Voynich +0,02 až +0,07.
+
+**Soubory:** `scripts/syllable_hmm.py`, FAKTA L
+
+### Útok na „část slova = písmeno“
+Každá část slova je znak šifry, mezery nic neznamenají. Kontrola: generátor bez obsahu.
+
+**Výsledek:** **platí.** Voynich +0,13 až +0,19, generátor +0,14 až +0,17, simulovaná šifra +0,035 až +0,044. Vazby částí jsou stavba slova, stopa písmen žádná. První běh byl neplatný (model vydělával na rytmu stavby slova).
+
+**Soubory:** `scripts/parts_hmm.py`, `data/parts_hmm.tsv`, FAKTA L
+
+### Vazba sousedních částí slova proti písmenům jazyků
+Při pevném typu dvojice, srovnáno s písmeny 44 jazykových skupin.
+
+**Výsledek:** **slabé.** B 0,36 / 0,05 / 0,035 bitu na vzdálenost 1/2/3; písmena 0,28–0,93 / 0,09–0,33. Nerovností se čtení vyloučit nedá.
+
+**Soubory:** `docs/log.md`, FAKTA L
+
+### Lamač přísné záměny proti 463 textům
+Nápad RemoteFox: střídat písmena, dokud to nezní jako jazyk. Kontrola: každý text pod náhodnou záměnou.
+
+**Výsledek:** **platí** jen pro přísnou záměnu 1:1 se slovními mezerami. Lamač rozlomí každý text (nejhůř 96,5 % písmen, i z náhodného startu), Voynich pod žádným (nejníž 3,77–3,88; jiná kniha téhož jazyka 2,8–3,7). Latina s volnými tvary a ligaturami dá 3,4–5,9, takže takové písmo vyloučené není.
+
+**Soubory:** `scripts/substitution_solver.py`, `data/substitution_solver.tsv`, `tests/test_night.py`, FAKTA L, N12
+
+### Lamač ve čtyřech rozkladech textu na znaky
+Co když je písmenem jiná jednotka. Proti 74 jazykovým skupinám.
+
+**Výsledek:** **platí** (žádný zásah). Nejmenší odstup 0,41–0,68 při sloučených volných tvarech.
+
+**Soubory:** `scripts/solver_tokens.py`
+
+### Lamač s více znaky na písmeno, i bez mezer
+Klíč je libovolná funkce znak → písmeno. Kontrola: text návodu bez obsahu.
+
+**Výsledek:** **slabé.** Skóre nic neříká: stejně vyjde zamíchaný Voynich i text bez obsahu a tři starty se liší víc (3,16–3,83) než tyto rozdíly. Na jiné knize téhož jazyka obnoví latinu na 99,8 %, hebrejštinu na 41 %.
+
+**Soubory:** `scripts/homophone_solver.py`, `scripts/read_samples_nospace.py`, FAKTA L
+
+### Útok přes jména rostlin
+Hledá se klíč, pod kterým na co nejvíc stránkách některé slovo vyjde jako jméno nakreslené rostliny. Kontrola: rostliny rozdané stránkám náhodně.
+
+**Výsledek:** **slabé.** Žádný klíč nečte líp než kontrola (latina 7,79 proti 8,82). Test by jméno našel, jen kdyby stálo asi na polovině stránek.
+
+**Soubory:** `scripts/crib_plants.py`, `data/plants/identifications.tsv`, `docs/reserse/plant_identifications.md`
+
+### Stačil by zodiak jako záchytný bod?
+Odhad velikosti cribu na kruhovém textu zodiaku.
+
+**Výsledek:** **otevřené** (odloženo). 966 slov na 12 stránkách, 567 typů, 441 jednorázových; crib je nejspíš podurčený a šifra, na kterou mířil, mezitím padla jinak.
+
+**Soubory:** `docs/log.md`, FAKTA I8
+
+## 13. Generátory a síto faktů
+
+### Síto faktů
+Nápad RemoteFox: každý naměřený fakt jako automatický test. Rostlo z 13 na 21 faktů.
+
+**Výsledek:** **platí.** Obě půlky Voynichu B projdou 21 z 21, prostá italština 2.
+
+**Soubory:** `scripts/facts.py`, `tests/test_facts.py`, FAKTA M
+
+### Složený generátor ze všeho naměřeného (H18)
+Italština po úsecích vět, bez samohlásek, se švem, značkou na začátku a zkratkou na konci řádku.
+
+**Výsledek:** **platí** (nepomohl). Hranice slov a řádků napodobí, slovník ne: na nepoužitých rysech 0,41–0,50, stejně jako prostá italština bez samohlásek.
+
+**Soubory:** `scripts/composite.py`
+
+### Souhláskový skelet se společnou koncovou značkou (H19)
+Italština bez samohlásek, koncová samohláska jako jeden znak.
+
+**Výsledek:** **slabé.** Sedí ve čtyřech rysech (rozptyl délek 1,55, pevnost 0,79), nesedí délka slova a informace na znak (2,43 proti 1,89). Průlom ne.
+
+**Soubory:** `scripts/skeleton.py`
+
+### Generátor podle šablony slova (H20)
+Italština → jádro ze souhlásek + koncovka z malé sady + předpona podle souseda.
+
+**Výsledek:** **platí** jako „stačí na většinu“. 10 z 13 faktů; mezi nejčastějšími slovy vznikly tvary `kedy`, `kain`, `qokedy`.
+
+**Soubory:** `scripts/h20.py`, FAKTA L
+
+### Koncovka jako přízvučná samohláska kmene
+Varianta H20 nad italskými recepty.
+
+**Výsledek:** **staženo.** 13 z 15, ale přeučeno: na třech neladěných rysech (shluky souhlásek, skoro-dvojčata, slovosled) selhal.
+
+**Soubory:** `scripts/h20.py`, FAKTA L
+
+### Opisování s obměnou (Timm & Schinner)
+Vlastní opisovací generátor a test „skoro dvojčat“.
+
+**Výsledek:** **platí** (vyloučen v jejich podobě). Test dvojčat ho sám nevyloučí, ale generátor má ABA 49×, zarovnaná opakování 4–6× a šev jen 0,03–0,05.
+
+**Soubory:** `scripts/self_citation.py`, `scripts/lm_gain.py`, FAKTA L
+
+### Generátor bez obsahu `gen_a`
+Tvary slov z pravidel písma, téma odstavce, tabulka švu; bez Voynichova slovníku.
+
+**Výsledek:** **platí.** 18 z 21; padá podíl jednorázových slov (0,52), shluky (asi 1,1) a počasí koncovek (asi 20).
+
+**Soubory:** `scripts/gen_a.py`, FAKTA L
+
+### Generátor s opisováním z vlastního archu
+`gen_a` + opisování a obměna slov z téhož archu.
+
+**Výsledek:** **platí** (nestačí). Nejvýš 18 z 21; stav archu opisováním nevznikne.
+
+**Soubory:** `scripts/gen_c.py`, FAKTA L
+
+### Generátor s nastavením po arších
+Obliba koncovek a začátků jader přelosovaná po 1100 slovech, průběžná tvorba nových slov.
+
+**Výsledek:** **platí** s výhradou. 19–21 z 21 podle semínka; sedí i na šesti z devíti neladěných měr. Laděno ve třech kolech proti sítu, takže síto samo už není nezávislý test.
+
+**Soubory:** `scripts/gen_d.py`, FAKTA L
+
+### Návod pro písaře z výslovných pravidel
+Postup bez obsahu jako pravidla a tabulky o desítkách položek; i na A.
+
+**Výsledek:** **slabé** jako důkaz. 19–21 z 21, ale z větší části kruh: tabulky jsou spočítané na měřeném textu (pytel slov B 13, tabulky bez voleb 15). Na A 13 z 21.
+
+**Soubory:** `scripts/gen_e.py`, `docs/gramatika/navod_pisare.md`, FAKTA L, N16
+
+### Míra návaznosti slov, která neoslepne u volných tvarů
+Recenze: když má písmeno dva volné tvary, slovník se rozdrobí a míra „předchozí slovo říká něco o dalším“ nevidí nic, takže nulu u rukopisu nejde brát jako důkaz. Nová míra nejdřív spáruje zaměnitelné znaky (jen z počtů slov, bez pořadí) a pak měří totéž.
+
+**Výsledek:** **platí** (nula u rukopisu není slepota míry). Skutečný text v písmu s tvary 50:50: stará míra 0,002, nová 0,357, při velikosti jedné ruky nejméně 0,049 u všech 35 jazyků. Rukopis 0,001–0,002. Kryje jen písmo, kde má znak jeden volný druhý tvar.
+
+**Soubory:** `scripts/todo_scripts.py order`, FAKTA oddíl L
+
+### Síto bez faktů, která má písmo zadarmo
+Kolik faktů písmo splní, když se odečtou ta daná konstrukcí a ta nemožná.
+
+**Výsledek:** **neplatí** (žádné písmo není blíž než prostý text). Podíl splněných 0,18–0,29, prostý text 0,24. Tvar písmene podle sousedního znaku ubere jen 0,03–0,17 bitu na znak.
+
+**Soubory:** `scripts/todo_scripts.py fair`, `scripts/todo_scripts.py neighbour`
+
+### Zkratka nad hesly: shluky a pokrytí častými slovy
+Padala zkratka na shlucích jen kvůli blokům po 300? A proč jí deset nejčastějších slov pokrývá míň textu?
+
+**Výsledek:** **zčásti**. Shluky byly artefakt bloku u podkladů, které shluky mají; strop zůstal 19 z 21. Pokrytí sráží volná koncovka, a ta zároveň vyrábí šev: v téhle stavbě jde jedno proti druhému.
+
+**Soubory:** `scripts/todo_scripts.py blocks`, `scripts/todo_scripts.py coverage`
+
+### Návod pro písaře na podobě A
+Generátor s tabulkami z A, měřený proti A stejně jako B proti B.
+
+**Výsledek:** **platí** (tentýž postup s jinými tabulkami). S větší zásobou jader 16 z 21 faktů do ± 20 %, stejně jako půlka A proti celé A. Nesedí šev (slabší) a návraty ob slovo (silnější).
+
+**Soubory:** `scripts/todo_anchors.py recipe`, FAKTA P42
+
+## 14. Čtení očima a pokusy s agenty
+
+### První pokus: slepé vzorky v přeházené abecedě
+Čtyři texty stejného tvaru, agent má odvodit gramatiku.
+
+**Výsledek:** **platí** zčásti. RemoteFox pokus zastavuje jako další statistiku; doběhly dva vzorky. Latinský herbář agent rozluštil a přečetl, Voynich ve stejném přestrojení ne.
+
+**Soubory:** `scripts/agent_samples.py`, `data/agent_grammar/`
+
+### Sedm čtenářů: čtení očima
+Každý agent jeden díl rukopisu, jen čtení, pozorování s adresami řádků. Ověřeno 30 citovaných řádků.
+
+**Výsledek:** **platí.** Všech sedm nezávisle: písmeno navíc před prvním slovem řádku, `p/f` v prvním řádku odstavce, `-m` na konci řádku, „barva“ koncovek stránky. Četnosti jsou dojmy; řada postřehů pak změřena.
+
+**Soubory:** `scripts/reading_files.py`, `data/cteni/`, `docs/pozorovani/SOUHRN.md`, FAKTA P
+
+### Tři lingvisté: pokus o gramatiku
+Tři kapitoly nezávisle, s postojem „je to jazyk“.
+
+**Výsledek:** **platí.** Všichni tři: tvarosloví ano, skladba ne; žádné nepravidelné slovo; pravidla, která se nerozbila, jsou všechna o poloze v řádku a odstavci.
+
+**Soubory:** `docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`, FAKTA P
+
+### Slepé čtení výstupů přísného lamače
+Šest čtenářů, každý svůj jazyk a tři vzorky: skutečný text s 8 % překlepů, cizí jazyk pod špatným klíčem, rozlomený Voynich.
+
+**Výsledek:** **platí** s omezením. Skutečný text přečetlo 6 ze 6, Voynich odmítlo 6 ze 6 (jistota 97–99 %). Čtenáři četli výstup téhož lamače; platí pro přísnou záměnu.
+
+**Soubory:** `scripts/read_samples_strict.py`, `data/substitution_read/`, `data/substitution_read_key.txt`
+
+### Slepé čtení výstupů lamače s více znaky na písmeno
+Tři jazyky, vzorky s mezerami i bez; kontrola je text návodu bez obsahu.
+
+**Výsledek:** **slabé.** Voynich ani návod nikdo nepřečetl, skutečný text s překlepy ano. Voynich není čitelnější než text bez obsahu. Lamač sám není spolehlivý.
+
+**Soubory:** `scripts/read_samples_variants.py`, `scripts/read_samples_nospace.py`, `data/homophone_read/`, `data/nospace_read/`, FAKTA L
+
+### Poznají čtenáři jazyk pod napůl špatným klíčem?
+Skutečný text se 40–63 % soustavně zaměněných písmen vedle rozluštěného Voynichu.
+
+**Výsledek:** **slabé.** Jazyk poznali a věty obnovili ve 3 nezávislých případech, Voynich odmítli. Záměna je ale pořád 1:1; pro klíč, který písmena slévá a štěpí, kontrola chybí.
+
+**Soubory:** `scripts/read_samples_partial.py`, `data/partial_read/`
+
+### Slepé srovnání rukopis × návod
+Devět čtenářů ve třech kolech dostalo dvojici „rukopis / text návodu“.
+
+**Výsledek:** **platí.** Osm poznalo rukopis (jistota 65–88 %), devátý označil za rukopis text návodu. Návod se po každém kole opravoval podle toho, čím se prozradil.
+
+**Soubory:** `data/turing/`, `data/turing_key.txt`, `scripts/gen_e.py`
+
+### Tři recenze noční práce
+Agent se zadáním „hledej, co je špatně“, třikrát po sobě.
+
+**Výsledek:** **platí.** Každá našla přehnaná tvrzení: lamač vylučuje jen přísnou záměnu, opakované řady nechybějí u ruky 2, akrostich je vyloučen jen slabě, návod je z větší části kruh, míra návaznosti podhodnocuje pětkrát.
+
+**Soubory:** `docs/log.md`, FAKTA N12–N17
+
+### Syntéza gramatiky: dají se odvodit slovní druhy?
+Jeden čtenář dostal všechny dokumenty, tři pokusy o gramatiku, pozorování sedmi čtenářů a stránky popisků a měl říct, co může být jméno a co sloveso. Jen čtení a dohledávání příkladů.
+
+**Výsledek:** **platí** jako rozbor. Tvarosloví bez skladby, a většina toho tvarosloví je pravopis polohy (začátek slova je šev a značka místa v řádku). Po odečtení polohy zbývá jádro a rodina koncovky. Jméno od slovesa odlišit nejde: všechny třídy slov berou stejné konce a stojí v libovolném pořadí.
+
+**Soubory:** `docs/gramatika/SYNTEZA.md`
+
+### Je `chol daiin` u ruky 1 pořadí slov?
+Jediný kandidát na skladbu ze syntézy. Počítáno jen na vnitřních místech řádku, proti zamíchání, které drží slovo v jeho pětině řádku.
+
+**Výsledek:** **platí** (není). Slovo na `-l` stojí před slovem na `d-` častěji než za ním (165 proti 91, tedy 0,64 při základu 0,55); je to šev znaků `-l` → `d-`. `chol` před `daiin` 21× a za ním 5×, ale od ostatních slov na `-l` se průkazně neliší.
+
+**Soubory:** `scripts/grammar_tests.py`, FAKTA P9
+
+### Je popisek jen slovo, za kterým nic nenásleduje?
+V lázních srovnány jednoslovné popisky, poslední slova řádků a vnitřní slova.
+
+**Výsledek:** **slabé.** Koncovku má popisek stejnou jako poslední slovo řádku a začátek jako první slovo řádku (nic před ním nestojí). Rozdíl v jádrech, který vyšel napoprvé, je délka slova: popisky jsou delší a při stejné délce mají vysoký znak stejně často jako ostatní slova. 99 popisků z 11 stránek.
+
+**Soubory:** `scripts/grammar_tests.py`, FAKTA P10
+
+### Chovají se slova stavěná jako popisky jako obsahová slova?
+V jazyce se obsahová slova drží stránek, kde se o věci mluví, a funkční jsou všude. Měřeno, na kolika stránkách slovo stojí proti náhodnému rozmístění, podle třídy slova.
+
+**Výsledek:** **slabé.** Slova s vysokým znakem 0,93, slova na `ch`/`sh` 0,90, ostatní 0,93, žádný rozdíl. Test by ale poznal jen to, kdyby se stránek držela aspoň třetina slov třídy; menšinu jmen nevylučuje.
+
+**Soubory:** `scripts/grammar_tests.py`, FAKTA P11
+
+### Řadí koncovka slovo do nějaké třídy?
+Slova se stejnou koncovkou a jiným jádrem: mají podobné okolí vlevo, nebo vpravo? V jazyce určuje druh slova hlavně to, co stojí před ním. Kontrola: stránka se zamíchanými slovy, 14 skutečných textů, zasazený signál.
+
+**Výsledek:** **platí** (neřadí). Ve Voynichu je podobnost hlavně vpravo (B 1,47 proti 1,10 vlevo), tedy šev; jazyky to mají obráceně. V B zbývá vlevo malý signál a je to ozvěna téže koncovky u sousedů.
+
+**Soubory:** `scripts/grammar_tests2.py`, FAKTA P12
+
+### Je `-edy` v B přilepené `d`, které v A stojí volně?
+Domněnka ze syntézy: `d` je jedna vrstva, v A psaná zvlášť (`daiin`, `dy`), v B přilepená (`chedy`). Pak by součet volného a přilepeného `d` na stránce měl být všude stejný.
+
+**Výsledek:** **platí** (není). Součet roste od čisté A po čistou B skoro dvakrát (14,5 → 27,8 na 100 slov). `-edy` je z větší části nová koncovka. Uvnitř A součet drží.
+
+**Soubory:** `scripts/grammar_tests2.py`, FAKTA P13
+
+### Drží se v receptech slovo jednoho odstavce?
+Kdyby odstavec byl heslo o jedné věci, mělo by v něm být slovo, které se opakuje a jinde okolo není. Kontrola: zamíchaná slova a řádky, latinský herbář a lékařský spis, zasazené vlastní slovo.
+
+**Výsledek:** **platí** (nedrží), s omezenou silou. Slov vázaných na odstavec je stejně jako v zamíchaném textu (391 proti 384); skutečný herbář je má 17 směrodatných odchylek nad zamícháním. Test by viděl, kdyby vlastní slovo měla čtvrtina odstavců a víc.
+
+**Soubory:** `scripts/grammar_tests2.py`, FAKTA P14
+
+### Začne text dávat smysl, když se popisková slova nahradí věcmi?
+V textu každé stránky je u slova, které někde stojí jako popisek, připsáno, u čeho stojí (postava, trubka, kus rostliny, hvězda). Dva čtenáři četli osm stránek lázní s mapou popisků a výřezy a zkoušeli číst „přes věci“.
+
+**Výsledek:** **platí** (nezačne), jako čtení bez počítání. Popisková slova jsou z velké části nejběžnější slova oddílu a totéž slovo stojí u ženy i u trubky. Text u kresby o kresbě nemluví. Dojem čtenářů, že popisky jedné kresby jsou obměny jednoho jádra, se počtem nepotvrdil.
+
+**Soubory:** `docs/pozorovani/popisky_lazne_1.md`, `docs/pozorovani/popisky_lazne_2.md`, `docs/popisky/SLOVA.md`, `scripts/label_pages.py`, FAKTA P15
+
+### Stojí slovo z popisku kořene u rostliny, která takový kořen má?
+Čtenář vzal 13 vzácných slov z popisků u výrazných kusů rostlin ve farmacii, došel na všechny herbářové stránky, kde to slovo stojí v textu, a srovnal výřez kusu se skenem rostliny.
+
+**Výsledek:** **platí** (nestojí), jako čtení jedněma očima. Z 25 dvojic nemá 22 žádnou podobu kresby. Totéž slovo stojí u tří nepodobných kusů a slouží jako popisek i u hvězd. Dvakrát stálo slovo na líci listu a podobná rostlina na rubu; to je k ověření počtem.
+
+**Soubory:** `docs/pozorovani/popisky_farmacie.md`, `docs/popisky/SLOVA.md`, FAKTA P16
+
+### Jsou v rukopisu číslice jako zvláštní znaky?
+Soupis vzácných znaků přepisu (kde stojí, v jakém oddílu, samostatně nebo ve slově), sloupce znaků na okrajích stránek a kruh znaků na f57v, s pohledem na skeny.
+
+**Výsledek:** **platí** (nejsou). Vzácných znaků je nejmíň právě v receptech a lázních. Tři místa jsou řady znaků: f57v (17 znaků čtyřikrát dokola), f49v (sloupec, ve kterém se třikrát vrací táž šestice; vedle něj arabské 1–5 jinou rukou) a f66r. Žádné prokazatelně nepočítá. Řady čárek `i`, `ii`, `iii` čísla nejsou.
+
+**Soubory:** `scripts/numerals_hunt.py`, `docs/pozorovani/cisla.md`, FAKTA E18
+
+### Dají se najít číslovky psané slovy?
+Na 272 skutečných textech změřeno, jak se číslovky chovají bez ohledu na větnou stavbu (podíl, shlukování, délka), a hledána skupina slov se stejným otiskem.
+
+**Výsledek:** **slabé.** Hledání číslovky nenajde ani ve skutečných textech se zamaskovanými slovy (2 z 35) ani zasazené ve Voynichu (5 z 39). „Nenašla se“ tedy nic neříká.
+
+**Soubory:** `scripts/numerals_hunt.py`, `docs/pozorovani/cisla.md`
+
+### Pátá recenze: hesla ve zkratce, strom, zodiak, názvy
+Nezávislý recenzent dostal výsledky z 2. 10. večer s úkolem je rozbít. Zkratku pustil nad podklady bez obsahu, měřil návaznost v jednotlivých krocích zkratky a přitvrdil kontroly u zodiaku a názvů.
+
+**Výsledek:** **hesla ve zkratce neprošla.** Šum bez jazyka dá přes tutéž zkratku 18 z 21; na jádrech zůstává pořadí hesel (0,03–0,06 bitu, rukopis 0,003); čtvrtina až třetina napsaných slov v rukopisu existuje. Zodiak a názvy: závěry drží v užší podobě (jednotně psaná řada; běžné hláskování bez předpony). Strom: závěr drží.
+
+**Soubory:** `HYPOTEZY.md`, `docs/FAKTA.md` oddíl L, I18, I20; `scripts/core_gain.py`
+
+### Zůstává po zkratce nad hesly pořadí hesel v jádrech?
+Test z páté recenze přes všechny jazykové skupiny: text zapsaný zkratkou, z každého slova jen jádro, a kolik jádro říká o jádru dalšího slova. Kontrola: tatáž slova zamíchaná před zápisem.
+
+**Výsledek:** **platí** (zůstává, a rukopis ho nemá). Se značkami medián 0,047 bitu, nejméně 0,009; zamíchané 0,000–0,002; rukopis 0,000–0,003. S vynechanými běžnými slovy je rozdíl menší (sedm textů z 62 pod 0,010).
+
+**Soubory:** `scripts/core_gain.py`, FAKTA oddíl L
+
+## 15. Obrázky, rostliny, popisky
+
+### Prohlídka kreseb lázní
+Popis f77r a f78r: trubky, tekutiny, bazény, popisky u konců trubek.
+
+**Výsledek:** **platí** jako pozorování, bez měření.
+
+**Soubory:** `images/f77r.jpg`, `images/f78r.jpg`, `docs/log.md`
+
+### Abeceda z obrázků, milník 1
+Nápad Bherzeta: jít pod přepis. 28 skenů, 4026 výřezů znaků, shlukování podle tvaru. Kalibrace na uměle vykresleném textu.
+
+**Výsledek:** **platí** s velkým šumem (25–40 % chybných štítků). Žádná dvojice znaků přepisu nesplynula.
+
+**Soubory:** `scripts/glyphs/analysis.py`, `scripts/glyphs/calibrate.py`, `docs/reserse/glyph_results.md`, `docs/reserse/glyph_alphabet.md`
+
+### Abeceda z obrázků, milník 2
+Lepší řezání, víc písařů, kalibrace na gotickém rukopisu ze 14. století.
+
+**Výsledek:** **platí.** `a/o` jsou dvě písmena (0,93–0,96); `k/t` 0,78 a `ch/sh` 0,71–0,78 jsou tvarem různé, chováním stejné; počet tahů = počet `i` u 93–100 %. Písaři 2, 3, 5 píšou gallows stejně, písař 1 jinak. Písmena ze stejných tahů linka naslepo nerozliší.
+
+**Soubory:** `scripts/glyphs/analysis2.py`, `scripts/glyphs/hand.py`, `scripts/glyphs/iruns2.py`, `scripts/glyphs/gothic_run.py`, `docs/reserse/glyph_results.md`, FAKTA B6
+
+### Skrývá některý znak dvě písmena? (z obrázků, milník 3)
+Předpoví kontext tvar znaku? Kontrola: uměle sloučené `a+o` (najde) a `k+t` (nenajde).
+
+**Výsledek:** **platí** (nenašlo se). Žádný znak se neblíží kontrole `a+o`; `t` a další vzácné znaky jsou pod prahem síly.
+
+**Soubory:** `scripts/glyphs/hidden_run.py`, `scripts/glyphs/hidden_lib.py`, `scripts/glyphs/hidden_probe.py`, `docs/reserse/glyph_results.md`, FAKTA B7
+
+### Jsou popisky jedno slovo?
+1029 popisků podle sekcí.
+
+**Výsledek:** **platí.** 87 % jednoslovných (farmacie 94 %, zodiak 86 %).
+
+**Soubory:** `docs/log.md`, FAKTA I1
+
+### Jsou popisky z častých slov?
+Popisky proti nejčastějším slovům textu.
+
+**Výsledek:** **platí** (nejsou). 13 % mezi 100 nejčastějšími typy (náhodné slovo 45 %); 47 % se v textu nevyskytuje.
+
+**Soubory:** `docs/log.md`, FAKTA I2
+
+### Jsou popisky zodiaku čísla?
+Tři pohledy: opakují se popisky napříč stránkami, podobají se sousedé v kruhu, postupuje řada o jednu.
+
+**Výsledek:** **platí** (nejsou). Na dvou a více stránkách 15 % popisků (náhodná slova 22 %); v jednom prstenci se popisky opakují (`okaly` 3× na f72r2). Test podobnosti sousedů v kruhu nerozhodl.
+
+**Soubory:** `docs/log.md`, FAKTA I3, I15
+
+### Odkazují popisky na text vlastní stránky?
+Výskyt slova z popisku v textu vlastní stránky, téhož archu a zbytku sekce.
+
+**Výsledek:** **slabé.** Lázně 3,86 proti 3,08 (p = 0,006, po korekci na hraně); farmacie nic. 60 % popisků je někde v textu, 16 % na vlastní stránce.
+
+**Soubory:** `scripts/label_links.py`, FAKTA I5, I10, I11
+
+### Lázně: liší se popisky postav a popisky vody?
+Druh popisku podle přepisu, ověřeno na skenu f84r.
+
+**Výsledek:** **platí** (neliší). Druh z tvaru uhodnut v 46,6 % (zamíchané 48,5 %). Vazbu na text vlastní stránky mají popisky postav (1,54×, p 0,003), ne vody; dělají ji běžná slova.
+
+**Soubory:** `scripts/balneo_labels.py`, `scripts/label_links.py`, FAKTA I12, I13, I14
+
+### Táž rostlina dvakrát: podobá se popisek slovu na herbářové stránce?
+Páry z literatury, popisky ověřené na skenech.
+
+**Výsledek:** **slabé.** U 5 silných párů ano (21. percentil, p = 0,005), u 24 slabých ne (0,52). Čtyři z pěti silných párů test původně inspirovaly.
+
+**Soubory:** `scripts/plants/label_test.py`, `scripts/plants/hires.py`, `scripts/plants/view.py`, `docs/reserse/pharma_herbal_matches.md`, FAKTA I4
+
+### Obrazové párování farmacie ↔ herbář
+Model DINOv2 hledá k výřezu rostliny herbářovou stránku. Ověřeno na 9 silných párech.
+
+**Výsledek:** **platí** zčásti. Medián pořadí 8 ze 129 (náhoda 65); nové páry neurčí a popisky ke kresbám přiřadit neumí (0 ze 4). První předregistrovaný test proto nebyl proveden.
+
+**Soubory:** `scripts/plants/match.py`, `scripts/plants/embed.py`, `scripts/plants/report.py`, `data/plants/pairs.tsv`, `docs/reserse/plant_matches.md`, FAKTA I6
+
+### Předregistrovaný test párů rostlin
+Tři posuzovatelé naslepo, jen z kreseb; páry zapsány dřív, než se četly popisky.
+
+**Výsledek:** **otevřené.** Na 8 nových párech žádná podobnost (0,53 / 0,46 / 0,50); dřívější nález se nepotvrdil. Test by signál viděl, jen kdyby byla většina párů pravá (5 z 8: 92 %, 3 z 8: 27 %). Posuzovatelé jsou běhy téhož modelu.
+
+**Soubory:** `scripts/plants/rating_sheets.py`, `scripts/plants/prereg_test.py`, `data/plants/rating/`, FAKTA I17
+
+### Končí herbářová stránka jménem rostliny?
+Jednorázová slova na konci stránky proti farmaceutickým popiskům.
+
+**Výsledek:** **platí** (ne). Rozdíl dělá tvar slova „o samotě“; proti posledním slovům jiných řádků není průkazný (p 0,12).
+
+**Soubory:** `docs/log.md`
+
+### Jsou popisky zodiaku číselná řada (stupně, dny)?
+Každá stránka zodiaku má 15 nebo 30 postav s popiskem, v prstencích. Kdyby to byla čísla 1–30, popisky by se na stránce neopakovaly, stránky by je sdílely, sousedé by si byli podobní a stejné místo na dvou stránkách by mělo stejný popisek. Kontrola: tytéž prstence popsané římskými číslicemi a latinskými číslovkami s pětinou chyb, i s neznámým začátkem a směrem.
+
+**Výsledek:** **platí** (nejsou). Všechny míry leží do 1,6 směrodatné odchylky od zamíchaných popisků; na kontrolách vycházejí 11 až 83 odchylek. `ok` a `ot` nejsou desítky, střídají se náhodně. Jen 9 % popisků je na víc než jedné stránce.
+
+**Soubory:** `scripts/zodiac_order.py`, FAKTA I18, `docs/reserse/anchors.md`
+
+### Stojí slovo popisku na druhé straně listu, kde je podobná rostlina?
+Čtenář farmacie si dvakrát všiml, že slovo popisku stálo na líci herbářového listu a podobná rostlina byla na rubu. Spočítáno na 28 párech „táž rostlina ve farmacii a v herbáři“ z rešerše, stejnou mírou jako dřívější test stránky.
+
+**Výsledek:** **slabé.** Na druhé straně listu vychází pořadí 0,39–0,42 místo 0,5 (p 0,008–0,039), ale bez dvou párů, ze kterých domněnka vznikla, 0,41–0,45 (p 0,035–0,14), a testů bylo osmnáct. Spolehlivý vztah tam není.
+
+**Soubory:** `scripts/plants/leaf_test.py`, `scripts/plants/label_test.py`, FAKTA I19
+
+### Vypadnou z popisků názvy měsíců, znamení nebo hvězd?
+Za každý popisek zodiaku a astronomických stránek se dosadil každý název se stejným vzorem znaků (651 názvů: znamení, měsíce, planety, hvězdy, měsíční stanice; jedenáct seznamů včetně hebrejštiny, arabštiny, řečtiny a perštiny). Vzniklý kus klíče se dosadil do ostatních popisků a hledaly se klíče, které jich přečtou co nejvíc. Zvlášť návrh z literatury `doaro` = Taurus a zodiak podle znamení. Kontrola: zasazené názvy a náhodná slova textu.
+
+**Výsledek:** **platí** (nevypadnou). Nejlepší klíč přečte 4–7 popisků z 380, stejně jako u náhodných slov textu. Zasazených deset názvů mezi všemi popisky metoda najde skoro vždy. `doaro` = Taurus nepřečte žádný další popisek. Platí pro prostou záměnu znak ↔ písmeno (i bez samohlásek); zkratky a slabičný zápis by metoda neviděla. Tři čtenáři naslepo dali zasazeným názvům s polovinou klíče 5 z 5, skutečným popiskům i náhodným slovům textu shodně 1–2.
+
+**Soubory:** `scripts/label_crib.py`, `data/names/`, `data/label_crib.tsv`, `data/crib_read/`, FAKTA I20
+
+### Sedm otázek o popiscích spočítaných
+Čtenáři popisků navrhli, co spočítat: jsou popisky jedné kresby řada jednoho jádra; mluví text stránky o jejích popiscích, nebo jen nosí stejnou módu; stojí popisková slova na okraji řádku; stojí sousední popisky v textu blízko sebe; stojí totéž slovo vždy u stejného druhu věci.
+
+**Výsledek:** **platí** (ne, ve všech bodech). Popisky jedné skupiny sdílejí jádro stejně často jako náhodné (7,0 proti 7,1 % v lázních); jen sousedé v prstenci zodiaku dvakrát častěji. Přebytek popiskového slova na vlastní stránce je stejný jako u slov téže rodiny, která popiskem nejsou. Většina slov, která jsou popiskem víckrát, stojí u více druhů věcí. U postav v lázních samotných test nemá sílu.
+
+**Soubory:** `scripts/todo_labels.py`, FAKTA P17–P20
+
+### Co je nakresleno na stránkách lázní
+Čtenář popsal všech 20 stránek jen ze skenů, bez znalosti textu a hypotéz: kresby, postavy, nádoby, co drží, barva vody.
+
+**Výsledek:** **popis, ne test**. Asi 231 postav; dva typy stránek (plné bazény bez předmětů; málo postav s trubkami a předměty); tři opakovaná uspořádání; f78r a f84v skoro zrcadlové.
+
+**Soubory:** `docs/pozorovani/obrazky_lazne.md`, `data/lazne_obrazky.tsv`, FAKTA P33
+
+### Zodiak a astronomie čtené s vyznačenými popisky
+Text prstenců a paprsků s vyznačenými slovy, která jsou někde popiskem; čtenář hledal, jestli z toho vychází smysl.
+
+**Výsledek:** **neplatí** (smysl nevychází). Vedlejší pozorování: text prstence začíná slovem sousedního popisku; popisky nosí módu stránky; vzácné popisky se opakují na témže složeném listu.
+
+**Soubory:** `docs/pozorovani/popisky_zodiak_astro.md`, `scripts/label_pages.py`
+
+### Začíná text prstence popiskem své stránky?
+Pozorování z předchozího čtení, spočítané pro všechny prstence a paprsky s aspoň šesti slovy.
+
+**Výsledek:** **slabě, a dělá to tvar slova**. Zodiak: 22 % prstenců má mezi prvními třemi slovy popisek vlastní stránky, proti 12 % pro popisky cizí stránky; po odříznutí začátku slova 17 proti 17 %. V astronomii nic (4 % proti 8–12 %).
+
+**Soubory:** `scripts/ring_start.py`, FAKTA P34
+
+### Písařské opravy na skenech
+Oprava by ukázala, co písař považoval za chybu: kdyby měnila běžné slovo na jiné běžné slovo, text by měl předlohu, na které záleží. Prohlédnuta všechna místa označená v přepisu a šest stránek po dlaždicích.
+
+**Výsledek:** **nerozhodnuto** (oprav je málo a nic neříkají). Jistý zásah na třech místech; žádný nemění běžné slovo na běžné. Chybí celé druhy oprav typické pro opisování (přeškrtnutí, slovo dopsané nad řádek).
+
+**Soubory:** `docs/pozorovani/opravy.md`, `images/opravy/`, FAKTA P35
+
+### Tři kontroly očima: kusy rostlin, sloupec na f66r, paralely
+Jsou si kusy rostlin se stejným popiskem podobné (naslepo, proti náhodným dvojicím)? Souvisí sloupec znaků na f66r s řádky vedle? Vypadá některé z deseti nejsilnějších paralelních míst na skenu jako opis?
+
+**Výsledek:** **neplatí** ve všech třech. Stejný popisek 3 podobné z 19, náhodné dvojice 4 z 19. Znaky na f66r stojí u řádků, ale s jejich obsahem nesouvisejí. Opis žádný, tři místa „možná“.
+
+**Soubory:** `docs/pozorovani/ocima_kontroly.md`, `images/ocima/`, FAKTA P36–P38
+
+### Má herbářová stránka slovo, které je jen na ní?
+Kdyby stránka o rostlině obsahovala její jméno, bylo by na ní slovo, které jinde není a opakuje se. Proti zamíchání uvnitř archu, proti zasazeným jménům a proti dvěma skutečným herbářům.
+
+**Výsledek:** **neplatí**. V celém herbáři pět takových slov, skutečný herbář jich má šestkrát až desetkrát víc na heslo. Stránky s jistějším určením rostliny se neliší. Stránky se stejným rodem nesdílejí vzácná slova, ale ta určení mají většinou jediný zdroj.
+
+**Soubory:** `scripts/todo_anchors.py plants`, FAKTA P39
+
+### Je f57v nákres kotouče, na kterém se proti značce čte slovo?
+Druhý prstenec f57v nese řadu sedmnácti značek čtyřikrát dokola a v ostatních prstencích stojí jednotlivé znaky po dvou před slovem. Na skenu změřen střed, poloměry osmi kružnic a úhel začátku a konce každého slova a znaku všech čtyř prstenců. Zkoušeno: stojí značka řady proti začátku slova v sousedním prstenci častěji než při libovolném pootočení; nesou čtyři čtvrtiny proti téže značce stejná slova; jsou značky vynesené na dílky; začíná a končí slovo za značkami těmi značkami.
+
+**Výsledek:** **neplatí jako tabulka čtená po paprsku; obstojí jako výčet značek s textem.** Podíl jednotlivých znaků je výjimečný: 32 % kusů v prvním prstenci, 35 % ve třetím, 79 % ve čtvrtém; jiné kruhové texty mají medián 3 % a nejvíc 17 %. Znaky jsou na skenu opravdu oddělené (mezery 1,8° a 3,6°, uvnitř slov do 0,6°). Prstence ale zarovnané nejsou: stejně dobrých pootočení je 43, 57 a 99 %. Stejné slovo proti téže značce ve dvou čtvrtinách 0krát ze 102 dvojic. Rozteč značek kolísá od 2,5° do 8,0° a sleduje šířku znaku; dělicí čárky, vpichy ani ukazatel nejsou. Slovo začíná první a končí poslední značkou u 1 položky z 15 (při zamíchání stejně nebo víc 30 %). Osm kružnic má jeden střed s přesností na tři body.
+
+**Soubory:** `scripts/ring_strips.py`, `scripts/f57v_drawing.py`, `data/f57v_prstence.tsv`, `data/f57v_polozky.tsv`, `docs/pozorovani/f57v_kotouc.md`, `docs/pozorovani/rada_znacek.md`, `images/cisla/f57v_pasy.jpg`, `images/cisla/f57v_prepis.svg`, FAKTA I23, I24
+
+### Je f66r slovník? (znak ↔ slovo)
+Otázka RemoteFox. Vlevo od textu f66r stojí sloupec 15 slov a sloupec 34 jednotlivých znaků. Zkoušeno, jestli slovo končí nebo začíná znakem, u kterého stojí (nebo znakem pod ním), jestli jsou si podobná slova u stejné dvojice znaků a jestli slovo stojí v řádku textu ve své výšce; proti týmž slovům rozdaným znovu mezi svá místa. Polohy slov vůči znakům přeměřeny na skenu.
+
+**Výsledek:** **slabé.** Glosa k textu to není (0 z 15 slov stojí v řádku vedle sebe, na stránce jsou 2 z 15) a slovník „jeden znak = jedno slovo“ taky ne (tentýž znak stojí u různých slov). Slovo končí znakem u sebe 4krát z 15 (při novém rozdání 1,66; stejně nebo víc 3,3 %), tím nebo znakem pod ním 5krát (2,19; 2,0 %); začíná jím 1krát (1,74). Je to osm měr na patnácti slovech. Polohy potvrzeny: 12 slov sedí jednoznačně, 3 na hraně, a při posunu hraničních slov zůstává 4 z 15. Nejbližší čtení je tabulka příkladů ke značkám.
+
+**Soubory:** `scripts/glossary_f66r.py`, `data/glossary_f66r_run.txt`, `data/f66r_sloupce.tsv`, `docs/pozorovani/rada_znacek.md`, `docs/pozorovani/skeny_dluhy.md` (oddíl B3), FAKTA I25
+
+### Počítají stupnice uvnitř kreseb?
+Prohlídka okrajů našla v kresbách místa s povahou stupnice. Na výřezech v plném rozlišení a na narovnaných prstencích spočítány čárky, zoubky, rámečky a kroužky: vnější prstenec f67r2, rámečky na f67v, malý kruh a řada kroužků na rozetách, řada kroužků na f70r1, střed f69r.
+
+**Výsledek:** **nepočítají.** f67r2: 12 hřebenů po 4 až 8 zoubcích a nejméně 23 krátkých skupin po 2 až 4 čárkách, bez pravidla. f67v: 24 viditelných rámečků, v každém čtyři značky do kříže, nejsou to písmena. Rozety: 8 skupin po třech čárkách; řada 8 až 9 kroužků. f70r1: 9 kroužků. f69r: 6 znaků v 6 polích a nově pruh se šesti skupinami čárek. Žádná řada počtů neroste po jedné jako počítadlo a sedmnáctka se neobjevuje nikde.
+
+**Soubory:** `docs/pozorovani/skeny_dluhy.md` (oddíl C), `docs/pozorovani/okraje_skenu.md`, `images/znacky/`, FAKTA I26
+
+### Jsou popisky jedné kresby sourozenci víc, než dá malá zásoba? (T7)
+Skupiny aspoň pěti popisků jedné kresby (62 skupin, 3 117 dvojic): podíl dvojic se stejným jádrem, průměrná vzdálenost a počet doslova stejných dvojic. Proti losování z popisků oddílu, z konců řádků téže a jiné stránky archu a ze slov textu téže stránky stejné délky. Kontroly: tytéž skupiny popsané jmény, římskými čísly a deseti třídami.
+
+**Výsledek:** **neplatí: popisky nejsou řada ani jména po jednom, jsou to slova ve stavu stránky.** Proti popiskům oddílu jsou si popisky jedné kresby o něco bližší (vzdálenost 0,68 proti 0,70) a doslova stejných dvojic je 22 proti 10,2. Proti slovům textu téže stránky stejné délky je vzdálenost stejná (0,67 proti 0,66) a stejných jader spíš míň (3,65 % proti 4,89 %). Kontrola se jmény dá 0 stejných dvojic, počítání od jedné −15,2 odchylky, třídy +8,4. Záporné odchylky proti koncům řádků mizí, když se srovná délka slov.
+
+**Soubory:** `scripts/todo_mechanism.py t7`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T7), FAKTA I27
+
+## 16. Rešerše
+
+### Aljamiado a směr čtení
+Hledání vyvracející studie a návrhů.
+
+**Výsledek:** **platí.** Vyvracející studie nenalezena; návrh je jen na osobním blogu. Parisel 2026: uvnitř slov struktura zprava doleva, na hranicích zleva doprava.
+
+**Soubory:** `docs/log.md`
+
+### Záchytné body a priorita nálezu na hranici slov
+Měsíce na zodiaku, f116v, určené rostliny, co je už publikované.
+
+**Výsledek:** **platí.** Názvy měsíců jsou pozdější ruka, severní francouzština; f116v a poznámky k barvám ukazují na německy mluvícího přispěvatele. Jev na hranici slov je publikovaný; nové je měření uvnitř téhož jádra a kalibrace.
+
+**Soubory:** `docs/reserse/anchors.md`, FAKTA J
+
+### Která nářečí mají všechny rysy?
+Šest rysů hranice a konců slov u 17 románských variet.
+
+**Výsledek:** **platí.** Žádná varieta nemá všechny; rysy se dělí podél linie La Spezia–Rimini.
+
+**Soubory:** `docs/reserse/dialect_survey.md`, FAKTA J
+
+### Literatura k pořadí slov
+Je nulový zisk slova nový?
+
+**Výsledek:** **platí.** Jádro je publikované (Reddy & Knight 2011, Rozanova & Temerev 2026); naše je held-out test na celé slovo a kontroly.
+
+**Soubory:** `docs/reserse/word_order_literature.md`
+
+### Literatura k nálezům z 1. 10.
+Arch, přechod A→B, slova jako slabiky, koncovky, mezery, popisky, gallows, zkratky.
+
+**Výsledek:** **platí.** Většina je známá (Layfield & Davis 2026, Zandbergen, Stolfi, Tiltman, Ponzi). Nové je šíře srovnání a test gallows jako oddělovače.
+
+**Soubory:** `docs/reserse/literatura_2026-10-01.md`, FAKTA O
+
+### Páry rostlin v literatuře a určení rostlin
+Seznam párů farmacie ↔ herbář a botanická určení herbářových stránek.
+
+**Výsledek:** **platí.** 38 publikovaných párů, 9 silných. Určení: 124 stránek, shoda silná u 13 a střední u 24; středověká jména jsou z paměti agenta, neověřená.
+
+**Soubory:** `docs/reserse/pharma_herbal_matches.md`, `docs/reserse/plant_identifications.md`
+
+### „Hlavně proč“: dobové obdoby postupu
+Rozbor agenta-historika: Lullovy kruhy, Giovanni Fontana, paměťová slova, knihy losů.
+
+**Výsledek:** **slabé.** Údaje jsou z paměti agenta, neověřené. K čemu text byl, z něj vyčíst nejde.
+
+**Soubory:** `docs/hypotezy_agenti/historik.md`, `docs/log.md`
+
+### Úvahy z první noci bez měření
+Podvrh pro Rudolfa II. (pergamen je starší); „nesmysl nikdo nekoupí“; šifra podle tabulky by nebyla plynulá.
+
+**Výsledek:** **otevřené.** Datování je vnější fakt. Úvaha proti textu bez obsahu neplatí jako závěr: postup bez čitelného obsahu je dnes jedna z možností ve hře.
+
+**Soubory:** `docs/log.md`, `HYPOTEZY.md`
+
+## Jak pokusy spustit
+
+Skripty jsou ve `scripts/`, každý má v hlavičce, co měří. Pouštějí se ze složky `data/`, protože cesty k datům jsou relativní k ní:
+
+```
+cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py
+uv run pytest tests
+```
+
+Závislosti jsou v `pyproject.toml` (`uv sync`). Testy ve `tests/` jsou síto faktů: 21 změřených vlastností Voynichu B s rozsahy, kterými musí projít obě půlky textu.
+
+Sdílené moduly, na kterých stojí skoro všechno:
+
+- `scripts/q_marker.py`: čtení přepisu (formát IVTFF).
+- `scripts/lines.py`: odstavce, řádky a dělení slova na znaky.
+- `scripts/pages.py`: stránky s oddílem, rukou, složkou a archem.
+- `scripts/word_parts.py`: dělení slova na začátek, jádro a koncovku.
+- `scripts/variants.py`: slučování volných tvarů.
+- `scripts/facts.py`: síto faktů.
+- `scripts/lm_gain.py`: návaznost slov a čtení srovnávacích textů.
+
+Generované stránky: `scripts/part_catalog.py` (katalog částí slova), `scripts/parallels.py` (paralelní místa), `scripts/label_pages.py` (popisky), `scripts/gen_e.py recipe` (návod pro písaře), `scripts/corpus_table.py` (přehled srovnávacích textů). Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
+
+## Pasti při měření
+
+- Bootstrap po stránkách s vracením je u měr o opakování slov a dvojic nepoužitelný: opakované stránky samy vyrobí opakovaná slova. Místo něj náhodné půlky stránek bez opakování.
+
+Na čem jsme se spálili a co je dobré vědět, než se něco přeměří:
+
+- Graph matching dvou půlek Voynichu je nestabilní (±10–20 bodů); nic nevyvozovat z menších rozdílů.
+- Vzorek jazyka slepený z více děl kolísá víc než jednotlivý text (dvakrát to už zkreslilo závěr).
+- EVA ≠ glyfy (`ch`, `sh`, `cth`, `iin`); mezera `.` jistá, `,` nejistá; `<->` přerušení obrázkem; odstavec `<%>`; lokus `P` odstavec, `L` popisek, `C` kruh, `R` paprsek; proměnné stránky `$L` jazyk, `$H` ruka, `$I` sekce (H herbář, B lázně, S hvězdy, P farmacie, Z zodiak, C kosmo, A astro, T text), `$Q` složka, `$B` arch, `$F` list.
+- Model s volnými parametry si najde rytmus stavby slova a vydává ho za jazyk (útok `parts_hmm.py`, první běh): útok vždy s kalibrací a s kontrolou na textu bez obsahu.
+- Wikimedia API vrací 429: jen s User-Agentem, po jednom, s pauzami.
+- `.venv` se mezi stroji nepřenáší (Syncthing): `uv run` ho na novém stroji vytvoří znovu.

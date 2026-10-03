@@ -1,0 +1,60 @@
+
+hand 1: 10137 words in 1346 lines
+
+  AS WRITTEN
+    sharper, index of coincidence inside the groups by the last glyph before: core 0.0713 (dealt 0.0706 ± 0.0003, z +2.7, +1.0%); ending 0.1132 (dealt 0.1119 ± 0.0003, z +4.0, +1.2%); cell 0.0367 (dealt 0.0361 ± 0.0001, z +4.1, +1.5%)
+    renamed, after -y against after the others (2793 words): endings moved 0 (dealt 1.0), gain 0.000 (dealt 0.011 ± 0.020, z -0.5); cores moved 0 (dealt 0.2), gain 0.000 (dealt 0.001 ± 0.002, z -0.3)
+    renamed, after -l against after the others (1724 words): endings moved 0 (dealt 0.2), gain 0.000 (dealt 0.000 ± 0.002, z -0.2); cores moved 0 (dealt 1.1), gain 0.000 (dealt 0.012 ± 0.018, z -0.7)
+    renamed, after -r against after the others (1522 words): endings moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z -0.1); cores moved 2 (dealt 0.6), gain 0.042 (dealt 0.004 ± 0.009, z +4.2) [ckh -> kch (0.98; itself 0.96); kch -> ckh (0.95; itself 0.93)]
+    renamed, after -n against after the others (1293 words): endings moved 0 (dealt 0.3), gain 0.000 (dealt 0.002 ± 0.005, z -0.4); cores moved 0 (dealt 0.9), gain 0.000 (dealt 0.011 ± 0.016, z -0.7)
+    deep, bits the last glyph of w1, the word before w2 says about w3 with w2 fixed: core 1.2293 (dealt 1.2138 ± 0.0076, z +2.0); ending 0.7085 (dealt 0.7105 ± 0.0074, z -0.3); cell 1.2628 (dealt 1.2506 ± 0.0074, z +1.7)
+    deep, bits the last glyph of w0, the word before w1 says about w3 with w2 fixed: core 1.3371 (dealt 1.3251 ± 0.0076, z +1.6); ending 0.8175 (dealt 0.8187 ± 0.0094, z -0.1); cell 1.3869 (dealt 1.3824 ± 0.0080, z +0.6)
+
+  PLANTED KEY
+    sharper, index of coincidence inside the groups by the last glyph before: core 0.0680 (dealt 0.0665 ± 0.0003, z +6.0, +2.3%); ending 0.1039 (dealt 0.0948 ± 0.0003, z +31.5, +9.6%); cell 0.0344 (dealt 0.0257 ± 0.0001, z +59.1, +33.8%)
+    renamed, after -y against after the others (2881 words): endings moved 2 (dealt 0.1), gain 0.063 (dealt 0.000 ± 0.002, z +31.6) [ey -> or (0.86; itself 0.92); or -> ey (0.47; itself 0.35)]; cores moved 4 (dealt 0.0), gain 0.516 (dealt 0.000 ± 0.002, z +258.2) [ch -> kch (0.60; itself 0.64); ckh -> pch (0.90; itself 0.39); kch -> ch (0.81; itself 0.68); pch -> ckh (0.77; itself 0.85)]
+    renamed, after -r against after the others (1829 words): endings moved 0 (dealt 0.1), gain 0.000 (dealt 0.003 ± 0.012, z -0.2); cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -l against after the others (1671 words): endings moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0); cores moved 2 (dealt 0.0), gain 0.080 (dealt 0.000 ± 0.002, z +40.0) [ch -> kch (0.93; itself 0.73); kch -> ch (0.67; itself 0.79)]
+    renamed, after -n against after the others (1113 words): endings moved 3 (dealt 0.0), gain 0.168 (dealt 0.000 ± 0.002, z +84.1) [aiin -> al (0.98; itself 0.92); al -> ar (0.91; itself 0.77); ar -> aiin (0.82; itself 0.86)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    deep, bits the last glyph of w1, the word before w2 says about w3 with w2 fixed: core 1.1507 (dealt 1.1128 ± 0.0079, z +4.8); ending 0.7406 (dealt 0.7009 ± 0.0084, z +4.7); cell 1.3120 (dealt 1.2292 ± 0.0063, z +13.1)
+    deep, bits the last glyph of w0, the word before w1 says about w3 with w2 fixed: core 1.3280 (dealt 1.3288 ± 0.0070, z -0.1); ending 0.9019 (dealt 0.8827 ± 0.0079, z +2.4); cell 1.4987 (dealt 1.4777 ± 0.0079, z +2.7)
+
+hand 2: 10721 words in 1187 lines
+
+  AS WRITTEN
+    sharper, index of coincidence inside the groups by the last glyph before: core 0.1407 (dealt 0.1388 ± 0.0006, z +3.1, +1.4%); ending 0.0835 (dealt 0.0824 ± 0.0003, z +3.2, +1.3%); cell 0.0370 (dealt 0.0359 ± 0.0002, z +5.1, +3.1%)
+    renamed, after -y against after the others (4702 words): endings moved 0 (dealt 1.0), gain 0.000 (dealt 0.010 ± 0.020, z -0.5); cores moved 0 (dealt 0.1), gain 0.000 (dealt 0.000 ± 0.002, z -0.1)
+    renamed, after -n against after the others (1455 words): endings moved 3 (dealt 1.9), gain 0.116 (dealt 0.028 ± 0.033, z +2.7) [aiin -> al (0.97; itself 0.81); al -> ar (0.97; itself 0.99); ar -> aiin (0.96; itself 0.99)]; cores moved 0 (dealt 0.1), gain 0.000 (dealt 0.000 ± 0.002, z -0.1)
+    renamed, after -l against after the others (1436 words): endings moved 4 (dealt 1.2), gain 0.030 (dealt 0.018 ± 0.031, z +0.4) [aiin -> ain (0.89; itself 0.99); ain -> aiin (0.98; itself 0.86); al -> ar (0.99; itself 0.96); ar -> al (0.97; itself 0.99)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -r against after the others (1348 words): endings moved 2 (dealt 1.3), gain 0.008 (dealt 0.009 ± 0.016, z -0.0) [al -> ar (0.94; itself 0.84); ar -> al (0.86; itself 0.96)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    deep, bits the last glyph of w1, the word before w2 says about w3 with w2 fixed: core 0.7217 (dealt 0.7074 ± 0.0059, z +2.4); ending 0.5656 (dealt 0.5567 ± 0.0064, z +1.4); cell 0.8913 (dealt 0.8783 ± 0.0063, z +2.1)
+    deep, bits the last glyph of w0, the word before w1 says about w3 with w2 fixed: core 0.8302 (dealt 0.8378 ± 0.0078, z -1.0); ending 0.6865 (dealt 0.6897 ± 0.0080, z -0.4); cell 1.0634 (dealt 1.0734 ± 0.0069, z -1.4)
+
+  PLANTED KEY
+    sharper, index of coincidence inside the groups by the last glyph before: core 0.1160 (dealt 0.1149 ± 0.0003, z +3.3, +0.9%); ending 0.0905 (dealt 0.0860 ± 0.0003, z +16.1, +5.2%); cell 0.0349 (dealt 0.0276 ± 0.0001, z +60.1, +26.5%)
+    renamed, after -y against after the others (4980 words): endings moved 9 (dealt 0.5), gain 0.228 (dealt 0.002 ± 0.011, z +20.5) [ain -> eedy (0.83; itself 0.86); al -> am (0.99; itself 0.79); am -> ain (0.92; itself 0.98); ar -> al (0.90; itself 0.83)]; cores moved 2 (dealt 0.1), gain 0.015 (dealt 0.000 ± 0.003, z +5.6) [kch -> pch (0.91; itself 0.82); pch -> kch (0.91; itself 0.98)]
+    renamed, after -r against after the others (1415 words): endings moved 7 (dealt 1.0), gain 0.887 (dealt 0.006 ± 0.011, z +82.9) [ain -> al (0.49; itself 0.41); al -> dy (0.49; itself 0.33); dy -> y (0.42; itself 0.48); edy -> eey (0.99; itself 0.61)]; cores moved 2 (dealt 0.0), gain 0.350 (dealt 0.000 ± 0.002, z +174.9) [k -> lk (0.74; itself 0.59); lk -> k (0.76; itself 0.56)]
+    renamed, after -n against after the others (1358 words): endings moved 2 (dealt 0.4), gain 0.070 (dealt 0.003 ± 0.010, z +6.5) [ain -> al (0.95; itself 0.89); al -> ain (0.95; itself 0.94)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -l against after the others (1247 words): endings moved 2 (dealt 0.9), gain 0.420 (dealt 0.014 ± 0.021, z +19.3) [aiin -> al (0.38; itself 0.51); al -> aiin (0.95; itself 0.40)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    deep, bits the last glyph of w1, the word before w2 says about w3 with w2 fixed: core 0.6927 (dealt 0.6646 ± 0.0062, z +4.5); ending 0.5655 (dealt 0.5353 ± 0.0051, z +5.9); cell 0.9371 (dealt 0.8542 ± 0.0060, z +13.8)
+    deep, bits the last glyph of w0, the word before w1 says about w3 with w2 fixed: core 0.8280 (dealt 0.8344 ± 0.0085, z -0.8); ending 0.6920 (dealt 0.6839 ± 0.0066, z +1.2); cell 1.0660 (dealt 1.0720 ± 0.0080, z -0.7)
+
+hand 3: 11651 words in 1167 lines
+
+  AS WRITTEN
+    sharper, index of coincidence inside the groups by the last glyph before: core 0.0988 (dealt 0.0975 ± 0.0005, z +2.6, +1.4%); ending 0.0751 (dealt 0.0733 ± 0.0002, z +7.6, +2.5%); cell 0.0369 (dealt 0.0354 ± 0.0002, z +8.7, +4.2%)
+    renamed, after -y against after the others (4256 words): endings moved 0 (dealt 1.3), gain 0.000 (dealt 0.002 ± 0.003, z -0.6); cores moved 0 (dealt 0.5), gain 0.000 (dealt 0.005 ± 0.016, z -0.3)
+    renamed, after -n against after the others (2109 words): endings moved 6 (dealt 1.9), gain 0.047 (dealt 0.009 ± 0.013, z +3.0) [aiin -> am (0.89; itself 0.88); al -> ar (0.98; itself 0.97); am -> aiin (0.91; itself 0.89); ar -> al (0.98; itself 0.98)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -r against after the others (1656 words): endings moved 4 (dealt 1.4), gain 0.015 (dealt 0.004 ± 0.005, z +2.4) [al -> ar (0.88; itself 0.86); ar -> al (0.88; itself 0.90); ol -> or (0.81; itself 0.94); or -> ol (0.88; itself 0.73)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -l against after the others (1525 words): endings moved 4 (dealt 1.8), gain 0.026 (dealt 0.009 ± 0.014, z +1.2) [al -> ar (0.97; itself 0.97); ar -> al (0.98; itself 0.99); edy -> ey (0.98; itself 0.91); ey -> edy (0.94; itself 0.97)]; cores moved 0 (dealt 0.2), gain 0.000 (dealt 0.002 ± 0.008, z -0.3)
+    deep, bits the last glyph of w1, the word before w2 says about w3 with w2 fixed: core 0.9599 (dealt 0.9507 ± 0.0061, z +1.5); ending 0.6555 (dealt 0.6460 ± 0.0058, z +1.7); cell 1.0111 (dealt 0.9990 ± 0.0072, z +1.7)
+    deep, bits the last glyph of w0, the word before w1 says about w3 with w2 fixed: core 1.1020 (dealt 1.0990 ± 0.0059, z +0.5); ending 0.7783 (dealt 0.7720 ± 0.0061, z +1.0); cell 1.1679 (dealt 1.1721 ± 0.0075, z -0.6)
+
+  PLANTED KEY
+    sharper, index of coincidence inside the groups by the last glyph before: core 0.1065 (dealt 0.0969 ± 0.0005, z +18.8, +9.9%); ending 0.0875 (dealt 0.0810 ± 0.0003, z +25.7, +8.0%); cell 0.0401 (dealt 0.0322 ± 0.0002, z +40.0, +24.3%)
+    renamed, after -y against after the others (4319 words): endings moved 7 (dealt 0.0), gain 0.212 (dealt 0.000 ± 0.002, z +106.0) [aiin -> eey (0.61; itself 0.43); am -> aiin (0.75; itself 0.68); ar -> am (0.70; itself 0.89); edy -> ey (0.87; itself 0.96)]; cores moved 2 (dealt 0.0), gain 0.049 (dealt 0.000 ± 0.002, z +24.3) [kch -> pch (0.37; itself 0.88); pch -> kch (0.88; itself 0.32)]
+    renamed, after -n against after the others (2051 words): endings moved 7 (dealt 0.3), gain 0.150 (dealt 0.002 ± 0.007, z +21.6) [aiin -> al (0.96; itself 0.83); ain -> aiin (0.67; itself 0.72); al -> ey (0.74; itself 0.80); eedy -> eey (0.57; itself 0.47)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -l against after the others (1625 words): endings moved 6 (dealt 0.1), gain 0.394 (dealt 0.000 ± 0.002, z +197.0) [aiin -> ain (0.98; itself 0.90); ain -> aiin (0.64; itself 0.66); eedy -> eey (0.53; itself 0.40); eey -> eedy (0.93; itself 0.95)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    renamed, after -r against after the others (1581 words): endings moved 2 (dealt 0.1), gain 0.177 (dealt 0.002 ± 0.010, z +16.7) [edy -> ey (0.71; itself 0.57); ey -> edy (0.98; itself 0.94)]; cores moved 0 (dealt 0.0), gain 0.000 (dealt 0.000 ± 0.002, z +0.0)
+    deep, bits the last glyph of w1, the word before w2 says about w3 with w2 fixed: core 0.9623 (dealt 0.9360 ± 0.0066, z +4.0); ending 0.6760 (dealt 0.6360 ± 0.0058, z +6.9); cell 1.0620 (dealt 0.9793 ± 0.0073, z +11.3)
+    deep, bits the last glyph of w0, the word before w1 says about w3 with w2 fixed: core 1.1302 (dealt 1.1320 ± 0.0087, z -0.2); ending 0.7989 (dealt 0.7881 ± 0.0077, z +1.4); cell 1.2285 (dealt 1.2033 ± 0.0074, z +3.4)

@@ -1,0 +1,1321 @@
+{
+ "manuscript": {
+  "length": 4.4754,
+  "spread": 1.5640955341666314,
+  "to manuscript": 0.0049377893287129585,
+  "pieces": [
+   0.5777,
+   0.26605,
+   0.0392,
+   0.0034,
+   0.11365
+  ],
+  "pieces mean": 1.400349748970497,
+  "no e": 0.57225,
+  "top 10": 0.1537,
+  "kinds": 4261,
+  "once": 0.6763670499882657
+ },
+ "texts": {
+  "albanian_buzuku_meshari": {
+   "syllables": [
+    0.52915,
+    0.2958,
+    0.12925,
+    0.0458
+   ],
+   "syllables mean": 1.6986,
+   "letters": 4.28155,
+   "letters spread": 2.230421394602374,
+   "length": 6.21625,
+   "spread": 3.672136426863795,
+   "to manuscript": 0.38114364920698385,
+   "pieces": [
+    0.52995,
+    0.29515,
+    0.1292,
+    0.0457,
+    0.0
+   ],
+   "pieces mean": 1.69755,
+   "no e": 0.67155,
+   "top 10": 0.2762,
+   "kinds": 3100,
+   "once": 0.5864516129032258
+  },
+  "aljamiado_alcoran_toledo_1606_latin": {
+   "syllables": [
+    0.538,
+    0.26235,
+    0.1431,
+    0.05655
+   ],
+   "syllables mean": 1.73125,
+   "letters": 4.24645,
+   "letters spread": 2.7066792195419094,
+   "length": 6.2259,
+   "spread": 4.122337830649012,
+   "to manuscript": 0.3791993069438891,
+   "pieces": [
+    0.53935,
+    0.262,
+    0.14245,
+    0.0562,
+    0.0
+   ],
+   "pieces mean": 1.72825,
+   "no e": 0.71805,
+   "top 10": 0.34985,
+   "kinds": 2841,
+   "once": 0.6180922210489265
+  },
+  "aragonese_cuento_tristan_leonis": {
+   "syllables": [
+    0.47775,
+    0.3559,
+    0.1469,
+    0.01945
+   ],
+   "syllables mean": 1.70995,
+   "letters": 4.32955,
+   "letters spread": 2.1759473333470183,
+   "length": 6.0174,
+   "spread": 3.1276664208319915,
+   "to manuscript": 0.3106248122973033,
+   "pieces": [
+    0.47945,
+    0.357,
+    0.14495,
+    0.0186,
+    0.0
+   ],
+   "pieces mean": 1.7045,
+   "no e": 0.7238,
+   "top 10": 0.2439,
+   "kinds": 2322,
+   "once": 0.49612403100775193
+  },
+  "basque_axular_gero": {
+   "syllables": [
+    0.1354,
+    0.45045,
+    0.2514,
+    0.16275
+   ],
+   "syllables mean": 2.49885,
+   "letters": 6.0028,
+   "letters spread": 2.707044912815449,
+   "length": 9.10775,
+   "spread": 4.296503222098175,
+   "to manuscript": 0.6346141721089342,
+   "pieces": [
+    0.14095,
+    0.44935,
+    0.2497,
+    0.16,
+    0.0
+   ],
+   "pieces mean": 2.4858,
+   "no e": 0.5947,
+   "top 10": 0.1535,
+   "kinds": 5493,
+   "once": 0.610595303113053
+  },
+  "berber_kabyle_new_testament": {
+   "syllables": [
+    0.4855,
+    0.3727,
+    0.11805,
+    0.02375
+   ],
+   "syllables mean": 1.6801,
+   "letters": 4.0413,
+   "letters spread": 2.296060606778488,
+   "length": 6.0366,
+   "spread": 3.0798150009375562,
+   "to manuscript": 0.2806641721089342,
+   "pieces": [
+    0.49075,
+    0.3691,
+    0.11765,
+    0.0225,
+    0.0
+   ],
+   "pieces mean": 1.67195,
+   "no e": 0.6379,
+   "top 10": 0.2581,
+   "kinds": 2938,
+   "once": 0.5258679373723621
+  },
+  "breton_sarmoniou_quere": {
+   "syllables": [
+    0.66045,
+    0.25375,
+    0.07275,
+    0.01305
+   ],
+   "syllables mean": 1.4398,
+   "letters": 3.8343,
+   "letters spread": 2.121966896537267,
+   "length": 5.1449,
+   "spread": 2.9451492305144744,
+   "to manuscript": 0.2997447309964903,
+   "pieces": [
+    0.6632,
+    0.2515,
+    0.0726,
+    0.0127,
+    0.0
+   ],
+   "pieces mean": 1.4362,
+   "no e": 0.6461,
+   "top 10": 0.2443,
+   "kinds": 3003,
+   "once": 0.5371295371295371
+  },
+  "castilian_castigos_documentos_sancho_iv": {
+   "syllables": [
+    0.4869,
+    0.35675,
+    0.1228,
+    0.03355
+   ],
+   "syllables mean": 1.70915,
+   "letters": 4.2915,
+   "letters spread": 2.197163569241034,
+   "length": 6.079,
+   "spread": 3.299524056587556,
+   "to manuscript": 0.29978866675552,
+   "pieces": [
+    0.4876,
+    0.35705,
+    0.12195,
+    0.0334,
+    0.0
+   ],
+   "pieces mean": 1.70715,
+   "no e": 0.7333,
+   "top 10": 0.24815,
+   "kinds": 2924,
+   "once": 0.5379616963064295
+  },
+  "catalan_curial_e_guelfa": {
+   "syllables": [
+    0.5771,
+    0.28905,
+    0.10805,
+    0.0258
+   ],
+   "syllables mean": 1.5867,
+   "letters": 4.2148,
+   "letters spread": 2.3060270943768204,
+   "length": 5.58845,
+   "spread": 3.335547420964061,
+   "to manuscript": 0.30699364920698385,
+   "pieces": [
+    0.57795,
+    0.29035,
+    0.10685,
+    0.02485,
+    0.0
+   ],
+   "pieces mean": 1.5826,
+   "no e": 0.6377,
+   "top 10": 0.259,
+   "kinds": 3123,
+   "once": 0.5542747358309318
+  },
+  "estonian_bible_nt": {
+   "syllables": [
+    0.36825,
+    0.41405,
+    0.14105,
+    0.07665
+   ],
+   "syllables mean": 1.948,
+   "letters": 4.97855,
+   "letters spread": 2.535210030253904,
+   "length": 7.58725,
+   "spread": 3.8849308150210344,
+   "to manuscript": 0.4647141721089342,
+   "pieces": [
+    0.36965,
+    0.4133,
+    0.1407,
+    0.07635,
+    0.0
+   ],
+   "pieces mean": 1.94485,
+   "no e": 0.5511,
+   "top 10": 0.2177,
+   "kinds": 3807,
+   "once": 0.555030207512477
+  },
+  "finnish_bible_nt_1938": {
+   "syllables": [
+    0.22285,
+    0.43445,
+    0.23155,
+    0.11115
+   ],
+   "syllables mean": 2.2736,
+   "letters": 6.24105,
+   "letters spread": 3.0129462155007016,
+   "length": 8.1193,
+   "spread": 4.316812193042454,
+   "to manuscript": 0.52403866675552,
+   "pieces": [
+    0.23925,
+    0.42175,
+    0.2341,
+    0.1049,
+    0.0
+   ],
+   "pieces mean": 2.24425,
+   "no e": 0.49575,
+   "top 10": 0.2072,
+   "kinds": 4718,
+   "once": 0.5727002967359051
+  },
+  "frm_cent_nouvelles_nouvelles_1": {
+   "syllables": [
+    0.61495,
+    0.26585,
+    0.1007,
+    0.0185
+   ],
+   "syllables mean": 1.52395,
+   "letters": 4.20405,
+   "letters spread": 2.4533270465838832,
+   "length": 5.5976,
+   "spread": 3.3608145203209294,
+   "to manuscript": 0.3090447309964903,
+   "pieces": [
+    0.61925,
+    0.263,
+    0.0993,
+    0.01845,
+    0.0
+   ],
+   "pieces mean": 1.51815,
+   "no e": 0.5997,
+   "top 10": 0.24895,
+   "kinds": 2859,
+   "once": 0.552640783490731
+  },
+  "hausa_bible_nt": {
+   "syllables": [
+    0.4685,
+    0.39035,
+    0.1149,
+    0.02625
+   ],
+   "syllables mean": 1.7019,
+   "letters": 3.83445,
+   "letters spread": 1.95771376802126,
+   "length": 6.06375,
+   "spread": 3.226993327774323,
+   "to manuscript": 0.3912993069438891,
+   "pieces": [
+    0.4702,
+    0.3887,
+    0.11495,
+    0.02615,
+    0.0
+   ],
+   "pieces mean": 1.70005,
+   "no e": 0.88465,
+   "top 10": 0.25975,
+   "kinds": 1989,
+   "once": 0.4122674710910005
+  },
+  "hawaiian_baibala_nt_1868": {
+   "syllables": [
+    0.62515,
+    0.2605,
+    0.0922,
+    0.02215
+   ],
+   "syllables mean": 1.5221,
+   "letters": 3.0543,
+   "letters spread": 1.9253445172228267,
+   "length": 5.57895,
+   "spread": 3.3906882630964468,
+   "to manuscript": 0.28302461237727133,
+   "pieces": [
+    0.62545,
+    0.26025,
+    0.09215,
+    0.02215,
+    0.0
+   ],
+   "pieces mean": 1.52175,
+   "no e": 0.9258,
+   "top 10": 0.42205,
+   "kinds": 1041,
+   "once": 0.36983669548511044
+  },
+  "hungarian_becsi_kodex": {
+   "syllables": [
+    0.36695,
+    0.2601,
+    0.212,
+    0.16095
+   ],
+   "syllables mean": 2.2312,
+   "letters": 5.6281,
+   "letters spread": 3.2997864158154235,
+   "length": 7.61995,
+   "spread": 4.796937772944319,
+   "to manuscript": 0.4155645786129992,
+   "pieces": [
+    0.37365,
+    0.2647,
+    0.2105,
+    0.15115,
+    0.0
+   ],
+   "pieces mean": 2.1959,
+   "no e": 0.56415,
+   "top 10": 0.2159,
+   "kinds": 6917,
+   "once": 0.7306635824779528
+  },
+  "italian_boccaccio_comento_inferno": {
+   "syllables": [
+    0.393,
+    0.2981,
+    0.19805,
+    0.11085
+   ],
+   "syllables mean": 2.06115,
+   "letters": 4.7759,
+   "letters spread": 2.7442993987537148,
+   "length": 7.1239,
+   "spread": 4.164786764049271,
+   "to manuscript": 0.3979248122973033,
+   "pieces": [
+    0.40875,
+    0.288,
+    0.20025,
+    0.103,
+    0.0
+   ],
+   "pieces mean": 2.0277,
+   "no e": 0.6936,
+   "top 10": 0.21195,
+   "kinds": 4209,
+   "once": 0.6115466856735566
+  },
+  "judeocastilian_biblia_hebrea_romanceada_isaias_daniel": {
+   "syllables": [
+    0.42145,
+    0.3522,
+    0.1443,
+    0.08205
+   ],
+   "syllables mean": 1.90965,
+   "letters": 4.7091,
+   "letters spread": 2.5442439328806503,
+   "length": 6.5646,
+   "spread": 3.683955325462023,
+   "to manuscript": 0.33543866675552003,
+   "pieces": [
+    0.42515,
+    0.3522,
+    0.1432,
+    0.07945,
+    0.0
+   ],
+   "pieces mean": 1.89685,
+   "no e": 0.7184,
+   "top 10": 0.221,
+   "kinds": 4125,
+   "once": 0.6259393939393939
+  },
+  "kannada_bible_nt_romanized": {
+   "syllables": [
+    0.0221,
+    0.27,
+    0.28645,
+    0.42145
+   ],
+   "syllables mean": 3.48765,
+   "letters": 8.8656,
+   "letters spread": 4.20340774134511,
+   "length": 12.07075,
+   "spread": 5.270858036173997,
+   "to manuscript": 0.8006641721089343,
+   "pieces": [
+    0.0226,
+    0.27565,
+    0.2853,
+    0.41645,
+    0.0
+   ],
+   "pieces mean": 3.4658,
+   "no e": 0.5693,
+   "top 10": 0.11505,
+   "kinds": 6629,
+   "once": 0.6604314376225675
+  },
+  "korean_bible_nt_romanized": {
+   "syllables": [
+    0.11835,
+    0.32315,
+    0.33095,
+    0.22755
+   ],
+   "syllables mean": 2.7355,
+   "letters": 7.4615,
+   "letters spread": 3.1181433177453535,
+   "length": 9.36185,
+   "spread": 4.190598355545423,
+   "to manuscript": 0.6396641721089342,
+   "pieces": [
+    0.1201,
+    0.32505,
+    0.3296,
+    0.22525,
+    0.0
+   ],
+   "pieces mean": 2.72525,
+   "no e": 0.6275,
+   "top 10": 0.08685,
+   "kinds": 6206,
+   "once": 0.5844344183048663
+  },
+  "latin_herbarium_egerton747": {
+   "syllables": [
+    0.2918,
+    0.32865,
+    0.23105,
+    0.1485
+   ],
+   "syllables mean": 2.2767,
+   "letters": 5.68235,
+   "letters spread": 2.7829747532990665,
+   "length": 8.3053,
+   "spread": 4.682477112597562,
+   "to manuscript": 0.5055691545603981,
+   "pieces": [
+    0.29325,
+    0.33065,
+    0.2284,
+    0.1477,
+    0.0
+   ],
+   "pieces mean": 2.27045,
+   "no e": 0.53275,
+   "top 10": 0.20895,
+   "kinds": 4543,
+   "once": 0.5738498789346247
+  },
+  "leonese_fuero_juzgo_fueros": {
+   "syllables": [
+    0.5181,
+    0.3195,
+    0.12365,
+    0.03875
+   ],
+   "syllables mean": 1.6905,
+   "letters": 4.42055,
+   "letters spread": 2.2678817644445224,
+   "length": 6.12965,
+   "spread": 3.775002102979547,
+   "to manuscript": 0.36394364920698385,
+   "pieces": [
+    0.52,
+    0.3204,
+    0.12185,
+    0.03775,
+    0.0
+   ],
+   "pieces mean": 1.6846,
+   "no e": 0.68945,
+   "top 10": 0.2805,
+   "kinds": 2340,
+   "once": 0.5106837606837606
+  },
+  "lithuanian_bible_nt_modern": {
+   "syllables": [
+    0.33575,
+    0.32985,
+    0.21265,
+    0.12175
+   ],
+   "syllables mean": 2.1509,
+   "letters": 5.80565,
+   "letters spread": 2.917803639297888,
+   "length": 7.73295,
+   "spread": 3.9238035498098016,
+   "to manuscript": 0.43966417210893416,
+   "pieces": [
+    0.33765,
+    0.3303,
+    0.2138,
+    0.11825,
+    0.0
+   ],
+   "pieces mean": 2.14235,
+   "no e": 0.55755,
+   "top 10": 0.16745,
+   "kinds": 5073,
+   "once": 0.5931401537551745
+  },
+  "lombard_gagnola_storia_di_milano_1497": {
+   "syllables": [
+    0.4239,
+    0.27645,
+    0.1998,
+    0.09985
+   ],
+   "syllables mean": 1.99435,
+   "letters": 4.58575,
+   "letters spread": 2.637602498008371,
+   "length": 7.36355,
+   "spread": 4.30145108044948,
+   "to manuscript": 0.43767481229730326,
+   "pieces": [
+    0.42695,
+    0.27505,
+    0.1984,
+    0.0996,
+    0.0
+   ],
+   "pieces mean": 1.98935,
+   "no e": 0.7548,
+   "top 10": 0.25475,
+   "kinds": 4492,
+   "once": 0.6852181656277827
+  },
+  "maltese_leipzig_news_2020": {
+   "syllables": [
+    0.47815,
+    0.3137,
+    0.1322,
+    0.07595
+   ],
+   "syllables mean": 1.8322,
+   "letters": 4.82765,
+   "letters spread": 2.7064266990812813,
+   "length": 6.63395,
+   "spread": 3.989593638141609,
+   "to manuscript": 0.3606493069438891,
+   "pieces": [
+    0.486,
+    0.30855,
+    0.1307,
+    0.07475,
+    0.0
+   ],
+   "pieces mean": 1.81995,
+   "no e": 0.5727,
+   "top 10": 0.20895,
+   "kinds": 4530,
+   "once": 0.6059602649006622
+  },
+  "manx_bible_esther_nt_1775": {
+   "syllables": [
+    0.74585,
+    0.21055,
+    0.0393,
+    0.0043
+   ],
+   "syllables mean": 1.30215,
+   "letters": 3.9118,
+   "letters spread": 2.204227928323203,
+   "length": 4.8846,
+   "spread": 2.5896684807133132,
+   "to manuscript": 0.2136746123772713,
+   "pieces": [
+    0.7486,
+    0.2082,
+    0.03895,
+    0.00425,
+    0.0
+   ],
+   "pieces mean": 1.29895,
+   "no e": 0.62075,
+   "top 10": 0.27785,
+   "kinds": 1798,
+   "once": 0.40044493882091214
+  },
+  "maori_bible_nt": {
+   "syllables": [
+    0.5813,
+    0.28575,
+    0.09235,
+    0.0406
+   ],
+   "syllables mean": 1.6065,
+   "letters": 3.34505,
+   "letters spread": 2.1779326200550835,
+   "length": 4.1612,
+   "spread": 2.8771017639284153,
+   "to manuscript": 0.37158907325958507,
+   "pieces": [
+    0.60405,
+    0.2894,
+    0.07375,
+    0.0328,
+    0.0
+   ],
+   "pieces mean": 1.5455,
+   "no e": 0.9464,
+   "top 10": 0.421,
+   "kinds": 1085,
+   "once": 0.33548387096774196
+  },
+  "mdu_ars_moriendi_1488": {
+   "syllables": [
+    0.49595,
+    0.3589,
+    0.1017,
+    0.04345
+   ],
+   "syllables mean": 1.70455,
+   "letters": 5.02065,
+   "letters spread": 2.616471589278202,
+   "length": 6.07675,
+   "spread": 3.0150222946936895,
+   "to manuscript": 0.2764641721089342,
+   "pieces": [
+    0.49845,
+    0.3572,
+    0.10185,
+    0.0425,
+    0.0
+   ],
+   "pieces mean": 1.6989,
+   "no e": 0.58405,
+   "top 10": 0.21635,
+   "kinds": 2977,
+   "once": 0.5387974470943904
+  },
+  "me_alphabet_of_tales": {
+   "syllables": [
+    0.67785,
+    0.26,
+    0.05275,
+    0.0094
+   ],
+   "syllables mean": 1.3947,
+   "letters": 3.7892,
+   "letters spread": 1.8740766686557944,
+   "length": 5.20945,
+   "spread": 2.5693930601408574,
+   "to manuscript": 0.2016493069438891,
+   "pieces": [
+    0.6792,
+    0.25965,
+    0.0519,
+    0.00925,
+    0.0
+   ],
+   "pieces mean": 1.3922,
+   "no e": 0.63155,
+   "top 10": 0.2558,
+   "kinds": 2500,
+   "once": 0.5424
+  },
+  "mhg_herbort_von_fritzlar_liet_von": {
+   "syllables": [
+    0.6359,
+    0.28545,
+    0.069,
+    0.00965
+   ],
+   "syllables mean": 1.45285,
+   "letters": 3.97475,
+   "letters spread": 1.8615886864449944,
+   "length": 4.6662,
+   "spread": 2.4254850154144427,
+   "to manuscript": 0.16749971344795414,
+   "pieces": [
+    0.6446,
+    0.2856,
+    0.06125,
+    0.00855,
+    0.0
+   ],
+   "pieces mean": 1.434,
+   "no e": 0.6437,
+   "top 10": 0.2132,
+   "kinds": 2956,
+   "once": 0.5395805142083897
+  },
+  "nahuatl_bible_nt_modern": {
+   "syllables": [
+    0.2342,
+    0.4092,
+    0.1682,
+    0.1884
+   ],
+   "syllables mean": 2.4299,
+   "letters": 6.66035,
+   "letters spread": 3.9387926928819192,
+   "length": 8.95185,
+   "spread": 5.470423345363684,
+   "to manuscript": 0.5178641721089342,
+   "pieces": [
+    0.2343,
+    0.40955,
+    0.1687,
+    0.18745,
+    0.0
+   ],
+   "pieces mean": 2.42675,
+   "no e": 0.5711,
+   "top 10": 0.28065,
+   "kinds": 3405,
+   "once": 0.6014684287812041
+  },
+  "navarro_aragonese_cronica_eugui": {
+   "syllables": [
+    0.43425,
+    0.38655,
+    0.1532,
+    0.026
+   ],
+   "syllables mean": 1.77495,
+   "letters": 4.4895,
+   "letters spread": 2.166538656474885,
+   "length": 6.34335,
+   "spread": 3.5921805045821404,
+   "to manuscript": 0.3995436492069839,
+   "pieces": [
+    0.43605,
+    0.3851,
+    0.1529,
+    0.02595,
+    0.0
+   ],
+   "pieces mean": 1.77275,
+   "no e": 0.6908,
+   "top 10": 0.25555,
+   "kinds": 2935,
+   "once": 0.5587734241908007
+  },
+  "occitan_legenda_aurea_tausend": {
+   "syllables": [
+    0.62715,
+    0.248,
+    0.0992,
+    0.02565
+   ],
+   "syllables mean": 1.5257,
+   "letters": 3.9161,
+   "letters spread": 2.2054615820730135,
+   "length": 5.42605,
+   "spread": 3.252988072142288,
+   "to manuscript": 0.34423866675552,
+   "pieces": [
+    0.6296,
+    0.2501,
+    0.09635,
+    0.02395,
+    0.0
+   ],
+   "pieces mean": 1.517,
+   "no e": 0.664,
+   "top 10": 0.266,
+   "kinds": 2941,
+   "once": 0.5515130907854471
+  },
+  "oldnorse_brennu_njals_saga": {
+   "syllables": [
+    0.5552,
+    0.35855,
+    0.07135,
+    0.0149
+   ],
+   "syllables mean": 1.54915,
+   "letters": 4.8506,
+   "letters spread": 2.3262372277994348,
+   "length": 5.8351,
+   "spread": 3.4209367123640275,
+   "to manuscript": 0.38848866675552,
+   "pieces": [
+    0.561,
+    0.35435,
+    0.0708,
+    0.01385,
+    0.0
+   ],
+   "pieces mean": 1.54015,
+   "no e": 0.4846,
+   "top 10": 0.22875,
+   "kinds": 2823,
+   "once": 0.5345377258235919
+  },
+  "pali_milindapanha": {
+   "syllables": [
+    0.2036,
+    0.2636,
+    0.2057,
+    0.3271
+   ],
+   "syllables mean": 2.9247,
+   "letters": 7.81155,
+   "letters spread": 4.764581471388647,
+   "length": 8.42045,
+   "spread": 5.507111020989136,
+   "to manuscript": 0.5719936492069838,
+   "pieces": [
+    0.20765,
+    0.26795,
+    0.2119,
+    0.3125,
+    0.0
+   ],
+   "pieces mean": 2.8664,
+   "no e": 0.6824,
+   "top 10": 0.19715,
+   "kinds": 5546,
+   "once": 0.6074648395239812
+  },
+  "polish_biblia_krolowej_zofii": {
+   "syllables": [
+    0.4818,
+    0.35855,
+    0.11705,
+    0.0426
+   ],
+   "syllables mean": 1.72595,
+   "letters": 4.5744,
+   "letters spread": 2.710067275917703,
+   "length": 6.21315,
+   "spread": 3.743156031679684,
+   "to manuscript": 0.35038866675552,
+   "pieces": [
+    0.48405,
+    0.3597,
+    0.1149,
+    0.04135,
+    0.0
+   ],
+   "pieces mean": 1.71825,
+   "no e": 0.63085,
+   "top 10": 0.19775,
+   "kinds": 5282,
+   "once": 0.6836425596365013
+  },
+  "portuguese_duarte_leal_conselheiro_ensinanca": {
+   "syllables": [
+    0.46535,
+    0.2956,
+    0.16065,
+    0.0784
+   ],
+   "syllables mean": 1.8747,
+   "letters": 4.6875,
+   "letters spread": 2.756962776317446,
+   "length": 6.8862,
+   "spread": 3.977731710409841,
+   "to manuscript": 0.3986248122973033,
+   "pieces": [
+    0.4715,
+    0.29135,
+    0.15905,
+    0.0781,
+    0.0
+   ],
+   "pieces mean": 1.8655,
+   "no e": 0.6781,
+   "top 10": 0.23585,
+   "kinds": 4307,
+   "once": 0.6310657069886232
+  },
+  "quechua_bible_nt_quichua": {
+   "syllables": [
+    0.0634,
+    0.39595,
+    0.2885,
+    0.25215
+   ],
+   "syllables mean": 2.81895,
+   "letters": 7.1413,
+   "letters spread": 2.858169748282981,
+   "length": 9.66195,
+   "spread": 4.146826762417258,
+   "to manuscript": 0.6602641721089342,
+   "pieces": [
+    0.06475,
+    0.39525,
+    0.2905,
+    0.2495,
+    0.0
+   ],
+   "pieces mean": 2.8129,
+   "no e": 0.6948,
+   "top 10": 0.1237,
+   "kinds": 4695,
+   "once": 0.5654952076677316
+  },
+  "romani_bible_nt_kalderash": {
+   "syllables": [
+    0.45035,
+    0.36155,
+    0.1431,
+    0.045
+   ],
+   "syllables mean": 1.78845,
+   "letters": 4.3827,
+   "letters spread": 2.3254549468867376,
+   "length": 6.3329,
+   "spread": 3.4621781568833225,
+   "to manuscript": 0.37697979474876714,
+   "pieces": [
+    0.45165,
+    0.3606,
+    0.1431,
+    0.04465,
+    0.0
+   ],
+   "pieces mean": 1.78625,
+   "no e": 0.7839,
+   "top 10": 0.2578,
+   "kinds": 2339,
+   "once": 0.4608807182556648
+  },
+  "romansh_chiampel_psalter_1562": {
+   "syllables": [
+    0.73275,
+    0.1899,
+    0.06505,
+    0.0123
+   ],
+   "syllables mean": 1.3583,
+   "letters": 4.29245,
+   "letters spread": 2.4369905616353953,
+   "length": 5.04815,
+   "spread": 2.5956562903242792,
+   "to manuscript": 0.1494993069438891,
+   "pieces": [
+    0.7348,
+    0.1904,
+    0.06275,
+    0.01205,
+    0.0
+   ],
+   "pieces mean": 1.3534,
+   "no e": 0.5628,
+   "top 10": 0.1879,
+   "kinds": 3548,
+   "once": 0.6499436302142052
+  },
+  "sanskrit_pancatantra": {
+   "syllables": [
+    0.2013,
+    0.34085,
+    0.2155,
+    0.24235
+   ],
+   "syllables mean": 2.7357,
+   "letters": 8.0962,
+   "letters spread": 4.949024707960145,
+   "length": 9.4832,
+   "spread": 5.868510693523528,
+   "to manuscript": 0.5588141721089342,
+   "pieces": [
+    0.20295,
+    0.342,
+    0.2159,
+    0.23915,
+    0.0
+   ],
+   "pieces mean": 2.72435,
+   "no e": 0.5318,
+   "top 10": 0.12085,
+   "kinds": 8951,
+   "once": 0.7784605072058988
+  },
+  "swahili_bible_nt": {
+   "syllables": [
+    0.2056,
+    0.376,
+    0.21435,
+    0.20405
+   ],
+   "syllables mean": 2.5087,
+   "letters": 5.6313,
+   "letters spread": 2.6419425258699327,
+   "length": 8.19405,
+   "spread": 4.287749362719327,
+   "to manuscript": 0.53383866675552,
+   "pieces": [
+    0.20615,
+    0.3769,
+    0.21445,
+    0.2025,
+    0.0
+   ],
+   "pieces mean": 2.5048,
+   "no e": 0.7794,
+   "top 10": 0.17785,
+   "kinds": 4222,
+   "once": 0.5855045002368545
+  },
+  "tagalog_bible_nt_1905": {
+   "syllables": [
+    0.50395,
+    0.23825,
+    0.14655,
+    0.11125
+   ],
+   "syllables mean": 1.9105,
+   "letters": 4.64435,
+   "letters spread": 2.887172159310906,
+   "length": 7.281,
+   "spread": 4.795387262776595,
+   "to manuscript": 0.3969202363499045,
+   "pieces": [
+    0.5048,
+    0.2389,
+    0.14615,
+    0.11015,
+    0.0
+   ],
+   "pieces mean": 1.9069,
+   "no e": 0.79165,
+   "top 10": 0.3869,
+   "kinds": 2424,
+   "once": 0.5342409240924092
+  },
+  "tamil_nalayira_divya_prabandham": {
+   "syllables": [
+    0.02665,
+    0.2102,
+    0.28095,
+    0.4822
+   ],
+   "syllables mean": 4.1796,
+   "letters": 13.3381,
+   "letters spread": 7.911288668099528,
+   "length": 16.20245,
+   "spread": 9.839047921292995,
+   "to manuscript": 0.8577095961615354,
+   "pieces": [
+    0.02725,
+    0.21045,
+    0.2813,
+    0.481,
+    0.0
+   ],
+   "pieces mean": 4.1733,
+   "no e": 0.25715,
+   "top 10": 0.01245,
+   "kinds": 15673,
+   "once": 0.8849613985835514
+  },
+  "telugu_bible_nt_romanized": {
+   "syllables": [
+    0.04855,
+    0.25575,
+    0.2589,
+    0.4368
+   ],
+   "syllables mean": 3.58335,
+   "letters": 9.26825,
+   "letters spread": 4.575094746286682,
+   "length": 12.52465,
+   "spread": 6.586462812276404,
+   "to manuscript": 0.7429595961615354,
+   "pieces": [
+    0.05205,
+    0.25585,
+    0.2579,
+    0.4342,
+    0.0
+   ],
+   "pieces mean": 3.56695,
+   "no e": 0.581,
+   "top 10": 0.08855,
+   "kinds": 7977,
+   "once": 0.6750658142158706
+  },
+  "tibetan_kangyur_vinaya_vol1": {
+   "syllables": [
+    0.94795,
+    0.05185,
+    0.0002,
+    0.0
+   ],
+   "syllables mean": 1.05225,
+   "letters": 3.495,
+   "letters spread": 1.179141636954611,
+   "length": 3.83815,
+   "spread": 1.3191112832130578,
+   "to manuscript": 0.18790478919543294,
+   "pieces": [
+    0.95,
+    0.0498,
+    0.0002,
+    0.0,
+    0.0
+   ],
+   "pieces mean": 1.0502,
+   "no e": 0.72375,
+   "top 10": 0.23785,
+   "kinds": 624,
+   "once": 0.10096153846153846
+  },
+  "venetian_tristano_veneto": {
+   "syllables": [
+    0.5,
+    0.33375,
+    0.12435,
+    0.0419
+   ],
+   "syllables mean": 1.7156,
+   "letters": 4.03605,
+   "letters spread": 2.229248841538333,
+   "length": 5.56925,
+   "spread": 3.334172226730347,
+   "to manuscript": 0.33384364920698384,
+   "pieces": [
+    0.5016,
+    0.33375,
+    0.12335,
+    0.0413,
+    0.0
+   ],
+   "pieces mean": 1.7112,
+   "no e": 0.75055,
+   "top 10": 0.2281,
+   "kinds": 2601,
+   "once": 0.5263360246059208
+  },
+  "vietnamese_bible_nt_1934": {
+   "syllables": [
+    0.8922,
+    0.06385,
+    0.04395,
+    0.0
+   ],
+   "syllables mean": 1.15175,
+   "letters": 4.55845,
+   "letters spread": 1.4837734319969473,
+   "length": 4.4425,
+   "spread": 1.7759768438805728,
+   "to manuscript": 0.1202929339375361,
+   "pieces": [
+    0.8922,
+    0.06385,
+    0.04395,
+    0.0,
+    0.0
+   ],
+   "pieces mean": 1.15175,
+   "no e": 0.5223,
+   "top 10": 0.1692,
+   "kinds": 742,
+   "once": 0.13746630727762804
+  },
+  "welsh_mabinogion_red_book": {
+   "syllables": [
+    0.65925,
+    0.2761,
+    0.0581,
+    0.00655
+   ],
+   "syllables mean": 1.4124,
+   "letters": 3.58265,
+   "letters spread": 2.365157283881983,
+   "length": 5.05245,
+   "spread": 2.9752645256346537,
+   "to manuscript": 0.3784447309964903,
+   "pieces": [
+    0.6604,
+    0.27525,
+    0.0581,
+    0.00625,
+    0.0
+   ],
+   "pieces mean": 1.41065,
+   "no e": 0.6421,
+   "top 10": 0.36515,
+   "kinds": 2509,
+   "once": 0.5304902351534476
+  },
+  "xhosa_bible_nt": {
+   "syllables": [
+    0.1111,
+    0.2904,
+    0.2857,
+    0.3128
+   ],
+   "syllables mean": 2.97055,
+   "letters": 6.79195,
+   "letters spread": 2.930932479177915,
+   "length": 10.11255,
+   "spread": 4.472536472461684,
+   "to manuscript": 0.6783641721089342,
+   "pieces": [
+    0.11335,
+    0.2955,
+    0.2851,
+    0.30605,
+    0.0
+   ],
+   "pieces mean": 2.94555,
+   "no e": 0.67905,
+   "top 10": 0.11775,
+   "kinds": 6715,
+   "once": 0.6342516753536858
+  },
+  "yoruba_bible_nt": {
+   "syllables": [
+    0.541,
+    0.33315,
+    0.095,
+    0.03085
+   ],
+   "syllables mean": 1.6221,
+   "letters": 4.5401,
+   "letters spread": 2.3696818330737988,
+   "length": 5.54215,
+   "spread": 3.184041987395895,
+   "to manuscript": 0.3118993069438891,
+   "pieces": [
+    0.5416,
+    0.33325,
+    0.09435,
+    0.0308,
+    0.0
+   ],
+   "pieces mean": 1.6206,
+   "no e": 0.70435,
+   "top 10": 0.23145,
+   "kinds": 1381,
+   "once": 0.3461259956553222
+  },
+  "zulu_bible_nt": {
+   "syllables": [
+    0.05425,
+    0.275,
+    0.2958,
+    0.37495
+   ],
+   "syllables mean": 3.20645,
+   "letters": 7.27305,
+   "letters spread": 2.906302409850014,
+   "length": 11.1857,
+   "spread": 4.709884872265988,
+   "to manuscript": 0.7524595961615353,
+   "pieces": [
+    0.0547,
+    0.2799,
+    0.295,
+    0.3704,
+    0.0
+   ],
+   "pieces mean": 3.19095,
+   "no e": 0.66195,
+   "top 10": 0.1147,
+   "kinds": 6455,
+   "once": 0.5914794732765298
+  }
+ }
+}

@@ -1,0 +1,31 @@
+text	language	forward	backward
+parts: cipher of Italian (calibration)	italian	0.0400	0.0161
+parts: cipher of Italian (calibration)	latin	0.0353	0.0240
+parts: cipher of Italian (calibration)	occitan	0.0431	0.0345
+parts: cipher of Italian (calibration)	castilian	0.0443	0.0334
+parts: cipher of Italian (calibration)	mhg	0.0362	0.0268
+parts: cipher of Italian (calibration)	oldczech	0.0436	0.0347
+parts: cipher of Italian, 30 % nulls	italian	-0.0036	-0.0010
+parts: cipher of Italian, 30 % nulls	latin	0.0018	-0.0003
+parts: cipher of Italian, 30 % nulls	occitan	-0.0039	-0.0006
+parts: cipher of Italian, 30 % nulls	castilian	0.0012	-0.0034
+parts: cipher of Italian, 30 % nulls	mhg	0.0023	-0.0039
+parts: cipher of Italian, 30 % nulls	oldczech	-0.0034	-0.0006
+parts: Voynich B	italian	0.1490	0.1551
+parts: Voynich B	latin	0.1660	0.1398
+parts: Voynich B	occitan	0.1569	0.1507
+parts: Voynich B	castilian	0.1944	0.1682
+parts: Voynich B	mhg	0.1757	0.1784
+parts: Voynich B	oldczech	0.1637	0.1618
+parts: Voynich A	italian	0.1257	0.1214
+parts: Voynich A	latin	0.1398	0.1302
+parts: Voynich A	occitan	0.1318	0.1552
+parts: Voynich A	castilian	0.1557	0.1650
+parts: Voynich A	mhg	0.1279	0.1405
+parts: Voynich A	oldczech	0.1347	0.1458
+parts: generator gen_a (control)	italian	0.1441	0.1343
+parts: generator gen_a (control)	latin	0.1432	0.1383
+parts: generator gen_a (control)	occitan	0.1380	0.1446
+parts: generator gen_a (control)	castilian	0.1704	0.1636
+parts: generator gen_a (control)	mhg	0.1441	0.1631
+parts: generator gen_a (control)	oldczech	0.1378	0.1596

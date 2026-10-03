@@ -1,0 +1,15 @@
+# f4r: herbář, ruka 1, arch A4
+
+f4r.1: kodalchy chpady [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) ol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qotey doiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ytoy
+f4r.2: [dchor](Popisek fRos.9, popisek.) [shol](Popisek f89r2.10, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) cthol shtchy chaiin choraiin chom
+f4r.3: otchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chy chaiin qotaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) shain
+f4r.4: qotchol chy [yty](Popisek f72v3.32, u postavy v zodiaku.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cthy
+f4r.5: pydaiin qotchy dy tydy
+f4r.6: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) shytchy dytcheey
+f4r.7: qotaiin cthol [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthom
+f4r.8: shor [shol](Popisek f89r2.10, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) cthy cpholdy
+f4r.9: [daiin](Popisek f66r.82, popisek; a 4 dalších.) ckhochy tchy kor aiin
+f4r.10: [odal](Popisek f72v1.10, u postavy v zodiaku; a 1 dalších.) shor shyshol cphaiin
+f4r.11: qotchoiin sheor qoty
+f4r.12: soiin chaiin chaiin
+f4r.13: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthey

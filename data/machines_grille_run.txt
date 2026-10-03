@@ -1,0 +1,169 @@
+  examples (tables from the first 20 000 syllables of latin_herbarium_egerton747, ending disc not turned)
+
+  G1, square 4 x 4; windows cut at (row, column): (1,3) (2,2) (2,4) (4,1)
+     syllables: a qua vi tae bis in die re ci pe ra di cem et fo lia
+     words:     or cheokor aror pcheosor pchdl lkaiin chckhhor aior dor chkor kaior chedor keoain kar kchoor olkor
+     position 1           .          .       [or]          .
+                          .  [cheokor]          .     [aror]
+                          .          .          .          .
+                 [pcheosor]          .          .          .
+     position 2     [pchdl]          .         or          .
+                          .    cheokor   [lkaiin]       aror
+                          .          .          . [chckhhor]
+                   pcheosor          .     [aior]          .
+     position 3       pchdl          .         or      [dor]
+                          .    cheokor     lkaiin       aror
+                    [chkor]          .    [kaior]   chckhhor
+                   pcheosor   [chedor]       aior          .
+     position 4       pchdl   [keoain]         or        dor
+                      [kar]    cheokor     lkaiin       aror
+                      chkor   [kchoor]      kaior   chckhhor
+                   pcheosor     chedor       aior    [olkor]
+     copied out by rows: pchdl keoain or dor kar cheokor lkaiin aror chkor kchoor kaior chckhhor pcheosor chedor aior olkor
+     read back through the grille: a qua vi tae bis in die re ci pe ra di cem et fo lia
+
+  G1, square 6 x 6; windows cut at (row, column): (1,1) (1,5) (2,3) (2,6) (4,1) (4,3) (4,5) (5,2) (6,3)
+     syllables: re ci pe ra di cem et fo lia sal viae et co que in vi no al bo us que ad con sum ptio nem me die ta tis et da bi be re ma
+     words:     aior dor chkor kaior chedor keoain kar kchoor olkor alkn pcheosor kar kchor loor lkaiin aror kalor n kalchor kchdl loor r kchaiin ckhain rolkor checkhain por chckhhor lor pchl kar cheekor pchdor cheesor aior oor
+     position 1      [aior]          .          .          .      [dor]          .
+                          .          .    [chkor]          .          .    [kaior]
+                          .          .          .          .          .          .
+                   [chedor]          .   [keoain]          .      [kar]          .
+                          .   [kchoor]          .          .          .          .
+                          .          .    [olkor]          .          .          .
+     position 2        aior          .     [alkn]          .        dor [pcheosor]
+                          .      [kar]      chkor          .          .      kaior
+                    [kchor]          .     [loor]          .   [lkaiin]          .
+                     chedor          .     keoain          .        kar          .
+                          .     kchoor     [aror]          .          .    [kalor]
+                          .          .      olkor          .        [n]          .
+     position 3        aior          .       alkn  [kalchor]        dor   pcheosor
+                          .        kar      chkor          .    [kchdl]      kaior
+                      kchor     [loor]       loor        [r]     lkaiin  [kchaiin]
+                     chedor          .     keoain          .        kar          .
+                   [ckhain]     kchoor       aror   [rolkor]          .      kalor
+                          . [checkhain]      olkor          .          n      [por]
+     position 4        aior [chckhhor]       alkn    kalchor        dor   pcheosor
+                      [lor]        kar      chkor     [pchl]      kchdl      kaior
+                      kchor       loor       loor          r     lkaiin    kchaiin
+                     chedor      [kar]     keoain  [cheekor]        kar   [pchdor]
+                     ckhain     kchoor       aror     rolkor  [cheesor]      kalor
+                     [aior]  checkhain      olkor      [oor]          n        por
+     copied out by rows: aior chckhhor alkn kalchor dor pcheosor lor kar chkor pchl kchdl kaior kchor loor loor r lkaiin kchaiin chedor kar keoain cheekor kar pchdor ckhain kchoor aror rolkor cheesor kalor aior checkhain olkor oor n por
+     read back through the grille: re ci pe ra di cem et fo lia sal viae et co que in vi no al bo us que ad con sum ptio nem me die ta tis et da bi be re ma
+
+  G3, strip 2 x 8; windows cut at (row, column): (1,2) (1,4) (1,8) (2,6)
+     syllables: a qua vi tae bis in die re ci pe ra di cem et fo lia
+     words:     or cheokor aror pcheosor pchdl lkaiin chckhhor aior dor chkor kaior chedor keoain kar kchoor olkor
+     position 1           .       [or]          .  [cheokor]          .          .          .     [aror]
+                          .          .          .          .          . [pcheosor]          .          .
+     position 2           .         or    [pchdl]    cheokor          .          .          .       aror
+                   [lkaiin]          .          .          . [chckhhor]   pcheosor     [aior]          .
+     position 3       [dor]         or      pchdl    cheokor    [chkor]          .    [kaior]       aror
+                     lkaiin          .   [chedor]          .   chckhhor   pcheosor       aior          .
+     position 4         dor         or      pchdl    cheokor      chkor   [keoain]      kaior       aror
+                     lkaiin      [kar]     chedor   [kchoor]   chckhhor   pcheosor       aior    [olkor]
+     copied out by rows: dor or pchdl cheokor chkor keoain kaior aror lkaiin kar chedor kchoor chckhhor pcheosor aior olkor
+     read back through the grille: a qua vi tae bis in die re ci pe ra di cem et fo lia
+
+  G2, square 4 x 4 half cells (8 words); windows cut at: (1,1) (1,3) (3,2) (4,3)
+     syllables: a qua vi tae bis in die re
+     pieces:    ch|dy t|er k|y qok|ain cth|ain ch|o -|eeo sh|aiin
+     position 1:    ch     .     t     . /     .     .     .     . /     .    dy     .     . /     .     .     k     .
+     position 2:    ch     .     t    er /     .     y     .     . /   qok    dy     .   ain /     .     .     k     .
+     position 3:    ch   ain     t    er /     .     y   cth     . /   qok    dy     .   ain /     .     o     k   eeo
+     position 4:    ch   ain     t    er /    ch     y   cth  aiin /   qok    dy     -   ain /    sh     o     k   eeo
+     copied out by rows: chain ter chy cthaiin qokdy ain sho keeo
+     read back through the grille: ch|dy t|er k|y qok|ain cth|ain ch|o -|eeo sh|aiin
+
+  the manuscript, paragraph text: seam, last glyph -> first glyph of the next word of the line (bits above the page shuffled)
+     hand 1: 10481 words, seam 0.138
+     hand 2: 10806 words, seam 0.257
+     hand 3: 11703 words, seam 0.238
+
+  in order: 12 texts
+     word gain: median 0.604, lowest 0.402, at most 0.025 in 0
+     core gain: median 0.532, lowest 0.342, at most 0.005 in 0
+     ending -> next core: median 0.048; place in line -> ending: median 0.000
+     four commonest cores: median 24% of the words, highest 32%
+     written words found in Voynich B: median 50%
+     glyphs per letter of the input: median 1.70
+     different words in 20000: median 2694.5, lowest 1897, highest 3776; of them standing once: median 35%
+     seam, last glyph -> first glyph of the next word: median 0.001 bits; with the seam layer 0.251
+     with the seam layer: word gain median 0.606, written words found in Voynich B 50%
+     words read right after the seam layer is taken off again: median 99.9%, lowest 99.9%
+     input neighbours that are neighbours in the writing: median 100%; read back equal to the input in 12 of 12
+
+  G1 square 6x6: 12 texts
+     word gain: median 0.042, lowest 0.011, at most 0.025 in 3
+     core gain: median 0.014, lowest 0.000, at most 0.005 in 3
+     ending -> next core: median 0.007; place in line -> ending: median 0.000
+     four commonest cores: median 24% of the words, highest 32%
+     written words found in Voynich B: median 50%
+     glyphs per letter of the input: median 1.72
+     different words in 20000: median 2671.0, lowest 1854, highest 3830; of them standing once: median 36%
+     seam, last glyph -> first glyph of the next word: median -0.000 bits; with the seam layer 0.259
+     with the seam layer: word gain median 0.045, written words found in Voynich B 50%
+     words read right after the seam layer is taken off again: median 99.9%, lowest 99.8%
+     input neighbours that are neighbours in the writing: median 22%; read back equal to the input in 12 of 12
+
+  G1 windows apart: 12 texts
+     facts passed of 21: median 7.0, best 8
+     fails in more than half: hapax share (12), word boundary coupling (12), coupling inside line (mbit) (12), word entropy (bits) (12), top-10 word coverage (12), k-stems: qok after -y (12), k-stems: ok after -n (12), repeated bigrams vs shuffled (12), frequent words in bursts (12), ending climate (mbit) (12), bits per glyph (11), ending agreement (neighbours) (11), Zipf top-20 length ratio (10), ABA vs last-glyph chain (8)
+     word gain: median 0.016, lowest 0.004, at most 0.025 in 10
+     core gain: median 0.001, lowest 0.000, at most 0.005 in 11
+     ending -> next core: median 0.001; place in line -> ending: median -0.000
+     four commonest cores: median 24% of the words, highest 32%
+     written words found in Voynich B: median 51%
+     glyphs per letter of the input: median 1.70
+     different words in 20000: median 2730.5, lowest 2017, highest 3806; of them standing once: median 36%
+     seam, last glyph -> first glyph of the next word: median 0.000 bits; with the seam layer 0.265
+     with the seam layer: word gain median 0.020, written words found in Voynich B 52%
+     words read right after the seam layer is taken off again: median 99.9%, lowest 99.9%
+     input neighbours that are neighbours in the writing: median 0%; read back equal to the input in 12 of 12
+
+  G2 pieces 6x6: 12 texts
+     facts passed of 21: median 11.5, best 13
+     fails in more than half: hapax share (12), type/token (9000 words) (12), word boundary coupling (12), coupling inside line (mbit) (12), last glyph / word as predictor (12), k-stems: ok after -n (12), top-10 word coverage (11), ending climate (mbit) (11)
+     word gain: median 0.000, lowest 0.000, at most 0.025 in 12
+     core gain: median 0.000, lowest 0.000, at most 0.005 in 11
+     ending -> next core: median 0.001; place in line -> ending: median 0.000
+     four commonest cores: median 52% of the words, highest 66%
+     written words found in Voynich B: median 55%
+     glyphs per letter of the input: median 1.42
+     different words in 20000: median 807.5, lowest 457, highest 840; of them standing once: median 7%
+     seam, last glyph -> first glyph of the next word: median 0.000 bits; with the seam layer 0.021
+     with the seam layer: word gain median 0.000, written words found in Voynich B 55%
+     words read right after the seam layer is taken off again: median 89.2%, lowest 87.2%
+     input neighbours that are neighbours in the writing: median 28%; read back equal to the input in 12 of 12
+     words whose two halves the reader cuts where the scribe joined them: median 97%
+
+  G3 strip 2x8: 12 texts
+     facts passed of 21: median 7.0, best 9
+     fails in more than half: hapax share (12), word boundary coupling (12), ending agreement (neighbours) (12), coupling inside line (mbit) (12), Zipf top-20 length ratio (12), top-10 word coverage (12), k-stems: qok after -y (12), k-stems: ok after -n (12), repeated bigrams vs shuffled (12), frequent words in bursts (12), ending climate (mbit) (12), word entropy (bits) (11), bits per glyph (9), ABA vs last-glyph chain (7), last glyph / word as predictor (7)
+     word gain: median 0.019, lowest 0.004, at most 0.025 in 9
+     core gain: median 0.002, lowest 0.000, at most 0.005 in 9
+     ending -> next core: median 0.002; place in line -> ending: median -0.000
+     four commonest cores: median 24% of the words, highest 31%
+     written words found in Voynich B: median 49%
+     glyphs per letter of the input: median 1.72
+     different words in 20000: median 2694.0, lowest 1984, highest 3736; of them standing once: median 35%
+     seam, last glyph -> first glyph of the next word: median 0.000 bits; with the seam layer 0.253
+     with the seam layer: word gain median 0.026, written words found in Voynich B 50%
+     words read right after the seam layer is taken off again: median 99.9%, lowest 99.9%
+     input neighbours that are neighbours in the writing: median 0%; read back equal to the input in 12 of 12
+
+  G4 size by sheet: 12 texts
+     facts passed of 21: median 8.0, best 9
+     fails in more than half: hapax share (12), word boundary coupling (12), ending agreement (neighbours) (12), coupling inside line (mbit) (12), top-10 word coverage (12), k-stems: qok after -y (12), k-stems: ok after -n (12), repeated bigrams vs shuffled (12), frequent words in bursts (12), ending climate (mbit) (12), bits per glyph (11), word entropy (bits) (11), Zipf top-20 length ratio (8)
+     word gain: median 0.017, lowest 0.002, at most 0.025 in 9
+     core gain: median 0.001, lowest 0.000, at most 0.005 in 11
+     ending -> next core: median 0.002; place in line -> ending: median -0.000
+     four commonest cores: median 24% of the words, highest 33%
+     written words found in Voynich B: median 50%
+     glyphs per letter of the input: median 1.74
+     different words in 20000: median 2707.0, lowest 1897, highest 3746; of them standing once: median 36%
+     seam, last glyph -> first glyph of the next word: median 0.001 bits; with the seam layer 0.259
+     with the seam layer: word gain median 0.023, written words found in Voynich B 50%
+     words read right after the seam layer is taken off again: median 99.9%, lowest 99.9%
+     input neighbours that are neighbours in the writing: median 0%; read back equal to the input in 12 of 12

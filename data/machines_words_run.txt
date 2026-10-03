@@ -1,0 +1,390 @@
+  step 1: 50 texts in Latin script, 20000 words of each; named: latin = latin_herbarium_egerton747, italian = italian_boccaccio_comento_inferno, mhg = mhg_herbort_von_fritzlar_liet_von
+
+  (a) the length of the word, in glyphs and in pieces (a piece is one setting of two discs of 17 and a counter of e)
+     hand 1: 10481 words; glyphs in a word mean 3.98, spread 1.51; pieces 1, 2, 3, more: 55%, 26%, 5%, 0%, cannot be cut 15%, mean 1.42; without e 76%; ten commonest words 17%; different words 2985, once 68%
+        share of the words by glyphs 1..12: 5% 10% 23% 28% 18% 10% 4% 1% 0% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 65%, 22%, 2%, 0%, cannot be cut 11%, mean 1.31
+     hand 2: 10806 words; glyphs in a word mean 4.36, spread 1.53; pieces 1, 2, 3, more: 60%, 25%, 3%, 0%, cannot be cut 11%, mean 1.37; without e 58%; ten commonest words 18%; different words 2432, once 68%
+        share of the words by glyphs 1..12: 3% 9% 18% 26% 21% 16% 6% 1% 0% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 66%, 25%, 2%, 0%, cannot be cut 6%, mean 1.32
+     hand 3: 11703 words; glyphs in a word mean 4.60, spread 1.60; pieces 1, 2, 3, more: 54%, 28%, 5%, 0%, cannot be cut 12%, mean 1.45; without e 57%; ten commonest words 13%; different words 3302, once 69%
+        share of the words by glyphs 1..12: 3% 7% 15% 23% 24% 19% 7% 2% 1% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 60%, 29%, 3%, 0%, cannot be cut 8%, mean 1.38
+     hand 23: 22509 words; glyphs in a word mean 4.49, spread 1.57; pieces 1, 2, 3, more: 57%, 27%, 4%, 0%, cannot be cut 12%, mean 1.41; without e 57%; ten commonest words 15%; different words 4706, once 68%
+        share of the words by glyphs 1..12: 3% 8% 17% 24% 23% 17% 7% 2% 0% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 63%, 27%, 3%, 0%, cannot be cut 7%, mean 1.35
+     control, the glyphs of every word of hands 2 and 3 shuffled: pieces 1, 2, 3, more: 9%, 20%, 16%, 6%, cannot be cut 49%, mean 2.36
+     planted, 3000 pairs of one-piece words glued: pieces 1, 2, 3, more: 1%, 99%, 0%, 0%, cannot be cut 0%, mean 1.99
+     latin: syllables in a word 1, 2, 3, more: 29%, 33%, 23%, 15%, mean 2.28; letters in a word mean 5.68, spread 2.78
+        written a word for a word: glyphs in a word mean 8.31, spread 4.68; pieces 1, 2, 3, more: 29%, 33%, 23%, 15%, cannot be cut 0%, mean 2.27; without e 53%; ten commonest words 21%; different words 4543, once 57%; words that would have to change length 51%
+     italian: syllables in a word 1, 2, 3, more: 39%, 30%, 20%, 11%, mean 2.06; letters in a word mean 4.78, spread 2.74
+        written a word for a word: glyphs in a word mean 7.12, spread 4.16; pieces 1, 2, 3, more: 41%, 29%, 20%, 10%, cannot be cut 0%, mean 2.03; without e 69%; ten commonest words 21%; different words 4209, once 61%; words that would have to change length 40%
+     mhg: syllables in a word 1, 2, 3, more: 64%, 29%, 7%, 1%, mean 1.45; letters in a word mean 3.97, spread 1.86
+        written a word for a word: glyphs in a word mean 4.67, spread 2.43; pieces 1, 2, 3, more: 64%, 29%, 6%, 1%, cannot be cut 0%, mean 1.43; without e 64%; ten commonest words 21%; different words 2956, once 54%; words that would have to change length 17%
+     median of 50 texts: syllables in a word 1, 2, 3, more: 48%, 30%, 14%, 5%, mean 1.75 (1.05 .. 4.18)
+        written a word for a word: glyphs in a word mean 6.28, spread 3.71 (lowest 1.32); pieces 1, 2, 3, more: 48%, 30%, 14%, 5%, mean 1.75; words that would have to change length 38% (lowest 12%)
+        texts with the spread of glyphs at most that of the manuscript (1.56): 1 of 50; with at least as many one-piece words (58%): 13
+
+  (b) are the words that stand once two common words without a space? (common: at least 5 times in the 20000 words)
+     manuscript, hands 2 and 3: 2882 words stand once, 1858 can be cut; two common words (of 539) without a space: 54.0%, random strings 44.1%, ratio 1.22
+     manuscript, hand 1: 2041 words stand once, 1275 can be cut; two common words (of 320) without a space: 45.3%, random strings 33.4%, ratio 1.35
+     control, the same words in random order (must not change): 2882 words stand once, 1858 can be cut; two common words (of 539) without a space: 54.0%, random strings 44.3%, ratio 1.22
+     planted, one pair of neighbours in twenty glued: 3518 words stand once, 2402 can be cut; two common words (of 502) without a space: 54.7%, random strings 42.8%, ratio 1.28
+     latin, written a word for a word: 2607 words stand once, 2607 can be cut; two common words (of 700) without a space: 1.6%, random strings 0.9%, ratio 1.67
+     latin, the text itself (pieces are syllables): 2633 words stand once, 2633 can be cut; two common words (of 708) without a space: 1.4%, random strings 0.3%, ratio 5.43
+     italian, written a word for a word: 2574 words stand once, 2574 can be cut; two common words (of 573) without a space: 5.3%, random strings 4.2%, ratio 1.25
+     italian, the text itself (pieces are syllables): 2632 words stand once, 2632 can be cut; two common words (of 579) without a space: 4.1%, random strings 2.0%, ratio 2.01
+     mhg, written a word for a word: 1595 words stand once, 1595 can be cut; two common words (of 567) without a space: 28.3%, random strings 22.9%, ratio 1.24
+     mhg, the text itself (pieces are syllables): 1959 words stand once, 1959 can be cut; two common words (of 601) without a space: 9.7%, random strings 4.3%, ratio 2.27
+     median of 50 texts, written a word for a word: two common words 6.5%, random strings 6.4%, ratio median 1.18 (0.75 .. 33.75)
+     median of 50 texts, the texts themselves: two common words 4.8%, random strings 1.9%, ratio median 2.57 (1.11 .. 92.01)
+     planted in latin_herbarium_egerton747 written a word for a word, one pair in twenty glued: 3399 words stand once, 3399 can be cut; two common words (of 628) without a space: 11.7%, random strings 1.0%, ratio 12.14
+
+  (c) the curve of frequencies: slope over the 300 commonest, share of the ten commonest, share standing once, different words (in 20000)
+     Voynich B (free variants merged): slope -1.04, ten commonest 22%, once 65%, different 3290
+     Voynich A (11 231 words): slope -0.96, ten commonest 20%, once 67%, different 2578
+     hands 2 and 3 as transcribed: slope -0.91, ten commonest 15%, once 68%, different 4261
+     control, 3000 words all equally common: slope -0.11, ten commonest 1%, once 1%, different 2996
+     planted, 5000 words with frequency 1 / rank: slope -0.99, ten commonest 32%, once 43%, different 3152
+     latin: words slope -0.85, ten commonest 21%, once 57%, different 4583; syllables slope -0.95, ten commonest 19%, once 24%, different 975
+     italian: words slope -0.94, ten commonest 20%, once 62%, different 4276; syllables slope -1.09, ten commonest 22%, once 30%, different 863
+     mhg: words slope -0.96, ten commonest 21%, once 57%, different 3454; syllables slope -0.98, ten commonest 23%, once 43%, different 1624
+     median of 50 texts, words: slope -0.94, ten commonest 22%, once 57%, different 3442.5; slope -1.25 .. -0.39, ten commonest 1% .. 42%, once 19% .. 89%
+     median of 50 texts, syllables: slope -1.01, ten commonest 24%, once 32%, different 1113.5; slope -1.90 .. -0.71, ten commonest 13% .. 46%, once 17% .. 55%
+     slope: the words are nearer to the manuscript than the syllables in 21 of 50 texts
+     ten commonest: the words are nearer to the manuscript than the syllables in 21 of 50 texts
+     standing once: the words are nearer to the manuscript than the syllables in 49 of 50 texts
+     different words: the words are nearer to the manuscript than the syllables in 37 of 50 texts
+
+  (d) are the labels made of more pieces than the words of the paragraph text? (all hands)
+     labels: 1164 words, 837 different; pieces mean 1.82, not one piece 70% (of that cannot be cut 21%), glyphs mean 4.91
+     labels, every different word once: pieces mean 2.08, not one piece 84% (of that cannot be cut 26%), glyphs mean 5.40
+     paragraph text: 34863 words; pieces mean 1.42, not one piece 44% (of that cannot be cut 13%), glyphs mean 4.33
+     paragraph text, every different word once (7022): pieces mean 2.21, not one piece 93% (of that cannot be cut 33%), glyphs mean 5.51
+     paragraph text, words that stand once (4776): pieces mean 2.43, not one piece 98% (of that cannot be cut 38%), glyphs mean 5.83
+     labels that never stand in the paragraph text (447): pieces mean 2.60, not one piece 100% (of that cannot be cut 38%), glyphs mean 6.19
+     control, 1164 words drawn from the paragraph text, 300 times: not one piece 44%, highest 49%; the labels have 70%
+     control, 837 different words drawn from the different words of the text: not one piece 92%, highest 95%; the different labels have 84%
+     planted, a sample of the text with three pairs in ten glued: pieces mean 1.79, not one piece 60% (of that cannot be cut 18%), glyphs mean 5.58
+     section A: labels (148) pieces mean 1.98, not one piece 78% (of that cannot be cut 17%), glyphs mean 4.85; text (279) pieces mean 1.57, not one piece 54% (of that cannot be cut 15%), glyphs mean 4.42
+     section B: labels (126) pieces mean 1.86, not one piece 68% (of that cannot be cut 7%), glyphs mean 4.90; text (6240) pieces mean 1.35, not one piece 38% (of that cannot be cut 9%), glyphs mean 4.46
+     section C: labels (212) pieces mean 1.73, not one piece 71% (of that cannot be cut 29%), glyphs mean 4.90; text (694) pieces mean 1.44, not one piece 45% (of that cannot be cut 12%), glyphs mean 4.34
+     section P: labels (241) pieces mean 2.05, not one piece 80% (of that cannot be cut 23%), glyphs mean 5.44; text (2306) pieces mean 1.31, not one piece 39% (of that cannot be cut 15%), glyphs mean 4.30
+     section T: labels (62) pieces mean 1.29, not one piece 40% (of that cannot be cut 23%), glyphs mean 2.19; text (2284) pieces mean 1.40, not one piece 43% (of that cannot be cut 14%), glyphs mean 4.29
+
+  supplement
+     glyphs in a word by the number of pieces, manuscript hands 2 and 3: 1 pieces 3.98, 2 pieces 5.09, 3 pieces 6.25
+     glyphs in a word by the number of pieces, hand 1: 1 pieces 3.29, 2 pieces 4.75, 3 pieces 5.87
+     glyphs in a word by the number of pieces, latin written a word for a word: 1 pieces 3.38, 2 pieces 7.39, 3 pieces 10.85
+     glyphs in a word by the number of pieces, italian written a word for a word: 1 pieces 3.62, 2 pieces 7.08, 3 pieces 10.28
+     glyphs in a word by the number of pieces, oldczech written a word for a word: 1 pieces 3.28, 2 pieces 7.27, 3 pieces 11.34
+     glyphs in a word by the number of pieces, mhg written a word for a word: 1 pieces 3.84, 2 pieces 7.15, 3 pieces 10.65
+     oldczech (the largest text of the group, 20000 words; no file of the group is above 400 kB): syllables in a word 1, 2, 3, more: 48%, 34%, 13%, 5%, mean 1.76; letters in a word mean 4.20, spread 2.33
+        written a word for a word: glyphs in a word mean 6.29, spread 3.84; pieces 1, 2, 3, more: 48%, 35%, 13%, 5%, cannot be cut 0%, mean 1.75; without e 73%; ten commonest words 26%; different words 3691, once 58%; words that would have to change length 38%
+     oldczech, written a word for a word: 2136 words stand once, 2136 can be cut; two common words (of 594) without a space: 12.2%, random strings 12.8%, ratio 0.95
+     oldczech, the text itself (pieces are syllables): 2260 words stand once, 2260 can be cut; two common words (of 611) without a space: 7.7%, random strings 4.4%, ratio 1.75
+     oldczech: words slope -0.86, ten commonest 26%, once 58%, different 3880; syllables slope -1.02, ten commonest 22%, once 34%, different 1234
+     what a glued pair would give, manuscript hands 2 and 3: of the pairs of neighbours 57.4% are two common words; 7.1% of the pairs written together are a word of the text, 2.5% a word that stands once
+        the same with the words in random order: 3.4% a word of the text, 1.6% a word that stands once
+
+  examples (tables from the first 20000 words of latin_herbarium_egerton747; the back disc at 5, on another sheet at 12)
+
+     W1
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chortear kalqokee cthr chair eeair
+           other:    chamteody krqokees cthaiin char eear
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-ci-pe ra-di-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chortear kalqokee cthr chair eeair shaindalqotain shoraldam chl qookeal oteeokos chl dteos chair kalo cheeocth chdyteos
+           other:    chamteody krqokees cthaiin char eear shairdrqotair shamrdol chos qosoker oteeykor chos dsteor char kros cheeycths chteor
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din | re-ci-fo-qe/re-ci-fo-qo-de/re-ci-pe/re-ci-po-de/… | ra-di-cem/ra-di-co-dem/ro-da-di-cem/ro-da-di-co-dem/… | et/o-det | fo-dum-ves-di/fo-dum-via/fo-dum-vo-des-di/fo-dum-vo-dia/… | dum-qal-ver/dum-qal-vo-der/dum-qal-vo-dum-dur/dum-qal-vo-dum-mo/… | et/o-det | co-qam-dur/co-qam-mo/co-qes-der/co-qes-dum-dur/… | in/o-din | vi-dum/vi-no/vo-di-dum/vo-di-no | al-bo/es-dam-bo/es-des-dum-bo/es-des-no-bo/… | o-co-don-qam-dur/o-co-don-qam-mo/o-co-don-qes-der/o-co-don-qes-dum-dur/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           vi       front 10 e 0 back  5   k + ∅ + al
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           bis      front 11 e 0 back 12   cth + ∅ + r
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  4 e 2 back 14   ∅ + ee + air
+
+     W2
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chortear ykdyokeear yty chr yeeair
+           other:    chamteody lqoeeody okair ykl teedy
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | an-ni-cis-nest-es/an-ni-cis-nest-est-o/an-ni-cis-nii-o/an-ni-cis-nis-est-es/… | ben-fen/ben-is/bis/fen-pen-fen/… | in/um-din | des-pad/des-pes-pin/die/do-pes-pad/…
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-ci-pe ra-di-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chortear ykdyokeear yty chr yeeair choryaroor qotrkodysaiin dy qoookeain ykeeschar l cthrokeol shaiin qosody ctheedyokos yorqoear
+           other:    chamteody lqoeeody okair ykl teedy oshko torykalqoam tody oodyye yteeosqokal oky dolteody cthy korol qoteeorshar odychel
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | an-ni-cis-nest-es/an-ni-cis-nest-est-o/an-ni-cis-nii-o/an-ni-cis-nis-est-es/… | ben-fen/ben-is/bis/fen-pen-fen/… | in/um-din | des-pad/des-pes-pin/die/do-pes-pad/… | re-cet-si-pe/re-cet-si-pet-pem/re-cet-si-pet-pet-sem/re-cet-si-pet-se/… | nio-sa-dan-his-cem/nio-sa-dan-his-cio-hem/nio-sa-dan-his-het-hem/nio-sa-dan-qio-hu-cem/… | cum/et/on-cet/on-gon | fa-do-do-va-del-di/fa-do-do-va-dia/fa-do-do-vel-di/fa-do-do-via/… | gis-ral-ven-ger/gis-ral-ver/gis-reius-gum-ven-ger/gis-reius-gum-ver/… | et | can-fo-fa-tan-fel-fi/can-fo-fa-tan-fua-fa-fi/can-fo-fa-tan-fua-fer/can-fo-fa-tan-fua-gan-fi/… | en-tin/in | vi-cis-ce-cur/vi-cis-ce-i-cin/vi-cis-ce-i-gi/vi-cis-ce-in/… | al-bio-gon/al-bio-ve/al-bo/al-bon-fe/… | en-li-le-qen-lor-ler/en-li-le-qen-lue/en-li-le-qor-ler/en-li-le-que/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           vi       front 14 e 0 back  1   yk + ∅ + dy
+           tae      front  5 e 2 back  4   ok + ee + ar
+           bis      front 15 e 0 back  0   yt + ∅ + y
+           in       front  0 e 0 back 12   ch + ∅ + r
+           die      front 16 e 2 back 14   y + ee + air
+
+     W3
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chortear kalqokee cthr chair eeair
+           other:    chamteody krqokees cthaiin char eear
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-ci-pe ra-di-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chortear kalqokee cthr chair eeair shaindalqotain shoraldam chl qookeal oteeokos chl dteos chair kalo cheeocth chdyteos
+           other:    chamteody krqokees cthaiin char eear shairdrqotair shamrdol chos qosoker oteeykor chos dsteor char kros cheeycths chteor
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din | re-ci-fo-qe/re-ci-fo-qo-de/re-ci-pe/re-ci-po-de/… | ra-di-cem/ra-di-co-dem/ro-da-di-cem/ro-da-di-co-dem/… | et/o-det | fo-dum-ves-di/fo-dum-via/fo-dum-vo-des-di/fo-dum-vo-dia/… | dum-qal-ver/dum-qal-vo-der/dum-qal-vo-dum-dur/dum-qal-vo-dum-mo/… | et/o-det | co-qam-dur/co-qam-mo/co-qes-der/co-qes-dum-dur/… | in/o-din | vi-dum/vi-no/vo-di-dum/vo-di-no | al-bo/es-dam-bo/es-des-dum-bo/es-des-no-bo/… | o-co-don-qam-dur/o-co-don-qam-mo/o-co-don-qes-der/o-co-don-qes-dum-dur/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           vi       front 10 e 0 back  5   k + ∅ + al
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           bis      front 11 e 0 back 12   cth + ∅ + r
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  4 e 2 back 14   ∅ + ee + air
+        through a grille of 4 x 4, windows at [(0, 2), (1, 1), (1, 3), (3, 0)]
+           eeair            chair            chortear         qookeal         
+           kalo             kalqokee         shaindalqotain   cthr            
+           oteeokos         cheeocth         chl              shoraldam       
+           chair            dteos            chl              chdyteos        
+
+     W4
+        aqua
+           said:     a-qua
+           written:  chalqoeaiin
+           other:    chrqoel
+           read back: a-qua
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chalqoeaiin kqokee cthody chair sheear
+           other:    chrqoel ksqokees cthdy char sheeody
+           read back: a-qua | vi-tium | bi-ner/bi-ris/bis/bum-cus/… | i-rin/in | del-rac/di-rie/die/dium-rit
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-pe ra-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chalqoeaiin kqokee cthody chair sheear orsor aldr chl tainotel okeelko chl dainqoeair chair koain cheelcthain chyqoeair
+           other:    chrqoel ksqokees cthdy char sheeody amsam rdaiin chos tairoteos okeeosky chos dairqoear char ksoair cheeoscthair chainqoear
+           read back: a-qua | vi-tium | bi-ner/bi-ris/bis/bum-cus/… | i-rin/in | del-rac/di-rie/die/dium-rit | nem-pe/re-pe | ra-cem | et/i-ret | fo-lia | sal-vum | et/i-ret | co-que | i-rin/in | vi-no/vum-ro | al-bo | us-que
+           a        front  0 e 0 back  5   ch + ∅ + al
+           qua      front 12 e 1 back  2   qo + e + aiin
+           vi       front 10 e 0 back  8   k + ∅ + ∅
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           bis      front 11 e 0 back 11   cth + ∅ + ody
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  3 e 2 back  4   sh + ee + ar
+
+     W5
+        aqua
+           said:     aqua
+           written:  yal
+           other:    yr
+           read back: aqua
+        aqua vitae bis in die
+           said:     aqua vi-tae bis in die
+           written:  yal cthealcheeam keody qokal otam
+           other:    yr cthercheeol kedy qokr otol
+           read back: aqua | vi-to-lus/vi-tun | bis | in | die
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     aqua vi-tae bis in die re-ci-pe ra-di-cem et folia sal-viae et coque in vino al-bo usque
+           written:  yal cthealcheeam keody qokal otam deainqokealqoteain deoroealqokeair chal ykl seerctheo chal kol qokal qoor sheerke ys
+           other:    yr cthercheeol kedy qokr otol deairqokerqoteair deamoerqokear chr ykos seeaiincthey chr ko qokr qoam sheeaiinkes yal
+           read back: aqua | vi-to-lus/vi-tun | bis | in | die | re-ci-pe | ra-di-cem | et | folia | sal-vu/so-lur-vu | et | coque | in | vino | al-bo/o-lur-bo | usque
+           aqua     front 16 e 0 back  5   y + ∅ + al
+           vi       front 11 e 1 back  5   cth + e + al
+           tae      front  0 e 2 back 13   ch + ee + am
+           bis      front 10 e 1 back 11   k + e + ody
+           in       front  1 e 0 back  5   qok + ∅ + al
+           die      front  7 e 0 back 13   ot + ∅ + am
+
+     W6
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua tae-vi bis in die
+           written:  chortear qokeekal cthr chair eeair
+           other:    chamteody qokeeskr cthaiin char eear
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | fo-ves-des-vi/fo-ves-des-vo-di/fo-vo-des-des-vi/fo-vo-des-des-vo-di/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua tae-vi bis in die ci-re-pe cem-ra-di et lia-fo sal-viae et co-que in no-vi al-bo us-que
+           written:  chortear qokeekal cthr chair eeair dalshainqotain damshoral chl okealqo oteeokos chl dteos chair okal cheeocth chdyteos
+           other:    chamteody qokeeskr cthaiin char eear drshairqotair dolshamr chos okerqos oteeykor chos dsteor char oskr cheeycths chteor
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | fo-ves-des-vi/fo-ves-des-vo-di/fo-vo-des-des-vi/fo-vo-des-des-vo-di/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din | ci-re-fo-qe/ci-re-fo-qo-de/ci-re-pe/ci-re-po-de/… | cem-ra-di/cem-ro-da-di/cem-ro-dum-dis-di/cem-ro-nis-di/… | et/o-det | dum-ves-di-fo/dum-via-fo/dum-vo-des-di-fo/dum-vo-dia-fo/… | dum-qal-ver/dum-qal-vo-der/dum-qal-vo-dum-dur/dum-qal-vo-dum-mo/… | et/o-det | co-qam-dur/co-qam-mo/co-qes-der/co-qes-dum-dur/… | in/o-din | dum-vi/dum-vo-di/li/lo-di/… | al-bo/es-dam-bo/es-des-dum-bo/es-des-no-bo/… | o-co-don-qam-dur/o-co-don-qam-mo/o-co-don-qes-der/o-co-don-qes-dum-dur/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           vi       front 10 e 0 back  5   k + ∅ + al
+           bis      front 11 e 0 back 12   cth + ∅ + r
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  4 e 2 back 14   ∅ + ee + air
+
+     W7
+        aqua
+           said:     aqua
+           written:  yal
+           other:    yr
+           read back: aqua
+        aqua vitae bis in die
+           said:     aqua vi-tae bis in die
+           written:  yal ctheqokees keo qokal otam
+           other:    yr cthesqokeeal key qokr otol
+           read back: aqua | vi-tom | bis | in | die
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     aqua vi-tae bis in die re-pe ra-cem et folia sal-viae et coque in vino al-bo usque
+           written:  yal ctheqokees keo qokal otam sheorqoteor shealdeair chal ykl oeerctheear chal kol qokal qoor cheerkeain ys
+           other:    yr cthesqokeeal key qokr otol sheamqoteam sherdear chr ykos oeeaiinctheeody chr ko qokr qoam cheeaiinkeair yal
+           read back: aqua | vi-tom | bis | in | die | re-pe | ra-cem | et | folia | sal-vue | et | coque | in | vino | al-bo | usque
+           aqua     front 16 e 0 back  5   y + ∅ + al
+           vi       front 11 e 1 back  8   cth + e + ∅
+           tae      front  1 e 2 back 15   qok + ee + s
+           bis      front 10 e 1 back 10   k + e + o
+           in       front  1 e 0 back  5   qok + ∅ + al
+           die      front  7 e 0 back 13   ot + ∅ + am
+
+     W8
+        aqua
+           said:     aqua
+           written:  yal
+           other:    yr
+           read back: aqua
+        aqua vitae bis in die
+           said:     aqua vi-tae bis in die
+           written:  yal ctheqokees keo qokal otam
+           other:    yr cthesqokeeal key qokr otol
+           read back: aqua | vi-tom | bis | in | die
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     aqua vi-tae bis in die re-pe ra-cem et folia sal-viae et coque in vino al-bo usque
+           written:  yal ctheqokees keo qokal otam sheorqoteor shealdeair chal ykl oeerctheear chal kol qokal qoor cheerkeain ys
+           other:    yr cthesqokeeal key qokr otol sheamqoteam sherdear chr ykos oeeaiinctheeody chr ko qokr qoam cheeaiinkeair yal
+           read back: aqua | vi-tom | bis | in | die | re-pe | ra-cem | et | folia | sal-vue | et | coque | in | vino | al-bo | usque
+           aqua     front 16 e 0 back  5   y + ∅ + al
+           vi       front 11 e 1 back  8   cth + e + ∅
+           tae      front  1 e 2 back 15   qok + ee + s
+           bis      front 10 e 1 back 10   k + e + o
+           in       front  1 e 0 back  5   qok + ∅ + al
+           die      front  7 e 0 back 13   ot + ∅ + am
+        through a grille of 4 x 4, windows at [(0, 2), (1, 1), (1, 3), (3, 0)]
+           otam             qokal            yal              ykl             
+           qoor             ctheqokees       sheorqoteor      okeo            
+           oeerctheear      cheerkeain       chal             shealdeair      
+           qokal            okol             chal             ys              
+
+  the manuscript, paragraph text of hands 2 and 3, first 20000 words: glyphs in a word mean 4.48, spread 1.56; pieces 1, 2, 3, more: 58%, 27%, 4%, 0%, cannot be cut 11%, mean 1.40; without e 57%; ten commonest words 15%; different words 4261, once 68%; seam 0.248
+
+  W1: 4 texts (italian, latin, oldczech, mhg)
+     facts passed of 21: median 4.5, best 8; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), frequent words in bursts (4), ending climate (mbit) (4), Zipf top-20 length ratio (3), k-stems: qok after -y (3), ABA vs last-glyph chain (3)
+     word gain: median 0.168, lowest 0.043; core gain: median 0.085
+     ending -> next core: median 0.072; place in line -> ending: median 0.000; four commonest cores: median 23%
+     written words found in the manuscript: median 35%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 8012 (6103 .. 9570); standing once: median 72%; ten commonest words: 8%; words without e: 67%
+     glyphs in a word: mean 6.68, spread 4.09; words that would have to change length: 37%
+     words of 1, 2, 3, more pieces: 44%, 32%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.004 (before the seam layer 0.004)
+     words cut into settings in one way only: median 3%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.78; word length spread: 4.10; hapax share: 0.74; top-10 word coverage: 0.08; frequent words in bursts: 4.86; ending climate (mbit): 349.91
+
+  W2: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 7.0, best 8; fails in more than half: bits per glyph (4), word length spread (4), hapax share (4), type/token (9000 words) (4), coupling across line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), frequent words in bursts (4), ending climate (mbit) (4), positional rigidity (3), repeated bigrams vs shuffled (3)
+     word gain: median 0.000, lowest 0.000; core gain: median 0.000
+     ending -> next core: median 0.117; place in line -> ending: median -0.000; four commonest cores: median 23%
+     written words found in the manuscript: median 31%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 11520 (7828 .. 14371); standing once: median 90%; ten commonest words: 2%; words without e: 67%
+     glyphs in a word: mean 6.71, spread 3.88; words that would have to change length: 35%
+     words of 1, 2, 3, more pieces: 44%, 31%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.160 (before the seam layer 0.160)
+     words cut into settings in one way only: median 2%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.73; word length spread: 3.85; hapax share: 0.89; top-10 word coverage: 0.03; frequent words in bursts: 0.88; ending climate (mbit): -0.87
+
+  W3: 4 texts (latin, italian, mhg, oldczech)
+     facts passed of 21: median 5.5, best 9; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), frequent words in bursts (4), ending climate (mbit) (4), k-stems: qok after -y (3), repeated bigrams vs shuffled (3)
+     word gain: median 0.008, lowest 0.003; core gain: median 0.001
+     ending -> next core: median 0.002; place in line -> ending: median 0.000; four commonest cores: median 23%
+     written words found in the manuscript: median 36%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 7956 (6052 .. 9532); standing once: median 72%; ten commonest words: 8%; words without e: 67%
+     glyphs in a word: mean 6.69, spread 4.10; words that would have to change length: 37%
+     words of 1, 2, 3, more pieces: 44%, 32%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.000 (before the seam layer 0.000)
+     words cut into settings in one way only: median 3%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.78; word length spread: 4.09; hapax share: 0.74; top-10 word coverage: 0.09; frequent words in bursts: 4.48; ending climate (mbit): 333.18
+     neighbours of the text that stay neighbours in the writing: median 0.0%
+
+  W4: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 5.0, best 7; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), frequent words in bursts (4), ending climate (mbit) (4), Zipf top-20 length ratio (3), k-stems: qok after -y (3), ABA vs last-glyph chain (3)
+     word gain: median 0.176, lowest 0.048; core gain: median 0.071
+     ending -> next core: median 0.069; place in line -> ending: median 0.000; four commonest cores: median 24%
+     written words found in the manuscript: median 36%; glyphs per letter of the input: median 1.21; syllables of the text that are written: 82%
+     different words in 20000: median 7060 (5645 .. 8570); standing once: median 66%; ten commonest words: 8%; words without e: 70%
+     glyphs in a word: mean 5.42, spread 2.48; words that would have to change length: 29%
+     words of 1, 2, 3, more pieces: 44%, 56%, 0%, 0%; cannot be cut 0%; mean 1.56
+     seam, last glyph -> first glyph of the next word: median 0.003 (before the seam layer 0.003)
+     words cut into settings in one way only: median 50%; words of the text with a place of their own on the tables: median 76%
+     positional rigidity: 0.77; word length spread: 2.47; hapax share: 0.70; top-10 word coverage: 0.09; frequent words in bursts: 4.69; ending climate (mbit): 355.39
+
+  W5: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 5.5, best 6; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), frequent words in bursts (4), ending climate (mbit) (4), ending agreement (neighbours) (3)
+     word gain: median 0.058, lowest 0.025; core gain: median 0.007
+     ending -> next core: median 0.011; place in line -> ending: median 0.000; four commonest cores: median 39%
+     written words found in the manuscript: median 51%; glyphs per letter of the input: median 1.39; syllables of the text that are written: 100%
+     different words in 20000: median 6225 (4932 .. 7429); standing once: median 79%; ten commonest words: 6%; words without e: 64%
+     glyphs in a word: mean 6.51, spread 5.06; words that would have to change length: 36%
+     words of 1, 2, 3, more pieces: 67%, 14%, 13%, 7%; cannot be cut 0%; mean 1.62
+     seam, last glyph -> first glyph of the next word: median 0.003 (before the seam layer 0.003)
+     words cut into settings in one way only: median 87%; words of the text with a place of their own on the tables: median 81%
+     positional rigidity: 0.78; word length spread: 5.11; hapax share: 0.77; top-10 word coverage: 0.07; frequent words in bursts: 4.95; ending climate (mbit): 673.99
+
+  W6: 4 texts (latin, italian, mhg, oldczech)
+     facts passed of 21: median 5.5, best 6; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), word-bigram gain (bits) (4), ABA vs last-glyph chain (4), frequent words in bursts (4), ending climate (mbit) (4)
+     word gain: median 0.212, lowest 0.044; core gain: median 0.072
+     ending -> next core: median 0.067; place in line -> ending: median 0.000; four commonest cores: median 24%
+     written words found in the manuscript: median 34%; glyphs per letter of the input: median 1.46; syllables of the text that are written: 100%
+     different words in 20000: median 7882 (5984 .. 9288); standing once: median 71%; ten commonest words: 8%; words without e: 67%
+     glyphs in a word: mean 6.75, spread 4.12; words that would have to change length: 37%
+     words of 1, 2, 3, more pieces: 44%, 32%, 16%, 8%; cannot be cut 0%; mean 1.90
+     seam, last glyph -> first glyph of the next word: median 0.002 (before the seam layer 0.002)
+     words cut into settings in one way only: median 2%; words of the text with a place of their own on the tables: median 73%
+     positional rigidity: 0.79; word length spread: 4.09; hapax share: 0.73; top-10 word coverage: 0.09; frequent words in bursts: 4.92; ending climate (mbit): 293.26
+
+  W7: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 5.5, best 7; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), last glyph / word as predictor (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), k-stems: ok after -n (4), repeated bigrams vs shuffled (4), frequent words in bursts (4), ending climate (mbit) (4), ending agreement (neighbours) (3), word-bigram gain (bits) (3)
+     word gain: median 0.069, lowest 0.020; core gain: median 0.009
+     ending -> next core: median 0.016; place in line -> ending: median -0.001; four commonest cores: median 39%
+     written words found in the manuscript: median 52%; glyphs per letter of the input: median 1.17; syllables of the text that are written: 82%
+     different words in 20000: median 5771 (4750 .. 6801); standing once: median 74%; ten commonest words: 6%; words without e: 64%
+     glyphs in a word: mean 5.23, spread 2.86; words that would have to change length: 32%
+     words of 1, 2, 3, more pieces: 67%, 33%, 0%, 0%; cannot be cut 0%; mean 1.33
+     seam, last glyph -> first glyph of the next word: median 0.003 (before the seam layer 0.003)
+     words cut into settings in one way only: median 97%; words of the text with a place of their own on the tables: median 83%
+     positional rigidity: 0.80; word length spread: 2.86; hapax share: 0.73; top-10 word coverage: 0.07; frequent words in bursts: 4.85; ending climate (mbit): 701.96
+
+  W8: 4 texts (italian, latin, mhg, oldczech)
+     facts passed of 21: median 7.5, best 8; fails in more than half: bits per glyph (4), word length spread (4), type/token (9000 words) (4), word boundary coupling (4), coupling inside line (mbit) (4), Zipf top-20 length ratio (4), word entropy (bits) (4), top-10 word coverage (4), frequent words in bursts (4), ending climate (mbit) (4), ending agreement (neighbours) (3), last glyph / word as predictor (3), k-stems: ok after -n (3)
+     word gain: median 0.001, lowest 0.000; core gain: median 0.000
+     ending -> next core: median -0.000; place in line -> ending: median 0.000; four commonest cores: median 40%
+     written words found in the manuscript: median 53%; glyphs per letter of the input: median 1.17; syllables of the text that are written: 82%
+     different words in 20000: median 5743 (4705 .. 6821); standing once: median 74%; ten commonest words: 6%; words without e: 64%
+     glyphs in a word: mean 5.24, spread 2.85; words that would have to change length: 30%
+     words of 1, 2, 3, more pieces: 67%, 33%, 0%, 0%; cannot be cut 0%; mean 1.33
+     seam, last glyph -> first glyph of the next word: median 0.041 (before the seam layer 0.000)
+     words cut into settings in one way only: median 96%; words of the text with a place of their own on the tables: median 83%
+     positional rigidity: 0.80; word length spread: 2.86; hapax share: 0.75; top-10 word coverage: 0.07; frequent words in bursts: 4.37; ending climate (mbit): 665.06
+     neighbours of the text that stay neighbours in the writing: median 0.0%
+     words read right when the seam layer is taken off again: median 89.6%

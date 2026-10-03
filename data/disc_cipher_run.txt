@@ -1,0 +1,7 @@
+  Voynich A: core -> next core 0.000
+  Voynich B: core -> next core 0.003
+  574 texts written with the disc: lowest 0.008   5 % 0.027   median 0.088   highest 0.574   at most 0.005 in 0
+  the same letters shuffled: median 0.000   highest 0.001
+  lowest: amharic_bible_nt 0.008; arabic_ibn_zuhr_taysir 0.012; arabic_ibn_abi_usaybia_uyun 0.013; arabic_damiri_hayat_hayawan 0.013; persian_nizami_arudi_chahar_ma 0.013; arabic_ibn_khaldun_muqaddima 0.014
+
+[exited with code 0]

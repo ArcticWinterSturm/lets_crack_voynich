@@ -1,0 +1,647 @@
+
+=== t1
+
+  f49v: 26 glyphs (p o r y e @140; k s p o r y e @140; @164; p o r y e @140; d y e k y), 26 lines
+    table of hand 1, first glyph: rows with 30+ words: y(2819) l(1743) r(1544) n(1320) o(567) s(431) d(140) m(135) e(30); margin glyphs with a row: d e o r s y (17 lines)
+       bits added by the row of the own glyph, sum over the lines: -5.59; glyphs permuted -2.65 ± 3.33, p 0.814
+       the same lines read by the row of another glyph (each glyph given a random other row): -2.03 ± 3.05, as high as the own row in 4315 of 5000
+       by glyph: d: 1 lines (ch) -0.05, own row is 6. of 9; e: 4 lines (sh q o q) -0.08, own row is 5. of 9; o: 3 lines (q q sh) -1.10, own row is 7. of 9; r: 3 lines (ch d q) -1.11, own row is 7. of 9; s: 1 lines (q) -1.84, own row is 9. of 9; y: 5 lines (o o ch o y) -1.41, own row is 8. of 9
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +4.91 ± 3.93; seen at p < 0.05 in 61% of 300 runs
+    table of hand 1, first two glyphs: rows with 30+ words: y(2819) l(1743) r(1544) n(1320) o(567) s(431) d(140) m(135) e(30); margin glyphs with a row: d e o r s y (17 lines)
+       bits added by the row of the own glyph, sum over the lines: -7.98; glyphs permuted -3.71 ± 3.17, p 0.907
+       the same lines read by the row of another glyph (each glyph given a random other row): -3.65 ± 3.19, as high as the own row in 4473 of 5000
+       by glyph: d: 1 lines (cho) -0.04, own row is 5. of 9; e: 4 lines (sho qo oa qo) -0.56, own row is 3. of 9; o: 3 lines (qo qo sho) -0.75, own row is 7. of 9; r: 3 lines (cho dch qo) -1.83, own row is 8. of 9; s: 1 lines (qo) -1.42, own row is 9. of 9; y: 5 lines (ok och cho oa yk) -3.38, own row is 8. of 9
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +8.56 ± 4.05; seen at p < 0.05 in 93% of 300 runs
+    table of language A, first glyph: rows with 30+ words: y(3021) l(1894) r(1717) n(1396) o(575) s(462) m(159) d(141) e(32) t(30); margin glyphs with a row: d e o r s y (17 lines)
+       bits added by the row of the own glyph, sum over the lines: -5.94; glyphs permuted -3.10 ± 3.30, p 0.803
+       the same lines read by the row of another glyph (each glyph given a random other row): -2.14 ± 2.93, as high as the own row in 4446 of 5000
+       by glyph: d: 1 lines (ch) -0.04, own row is 7. of 10; e: 4 lines (sh q o q) -0.43, own row is 5. of 10; o: 3 lines (q q sh) -1.18, own row is 8. of 10; r: 3 lines (ch d q) -1.27, own row is 8. of 10; s: 1 lines (q) -1.74, own row is 10. of 10; y: 5 lines (o o ch o y) -1.28, own row is 9. of 10
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +4.84 ± 3.78; seen at p < 0.05 in 59% of 300 runs
+    table of language A, first two glyphs: rows with 30+ words: y(3021) l(1894) r(1717) n(1396) o(575) s(462) m(159) d(141) e(32) t(30); margin glyphs with a row: d e o r s y (17 lines)
+       bits added by the row of the own glyph, sum over the lines: -8.10; glyphs permuted -4.06 ± 3.24, p 0.894
+       the same lines read by the row of another glyph (each glyph given a random other row): -3.33 ± 3.05, as high as the own row in 4597 of 5000
+       by glyph: d: 1 lines (cho) -0.02, own row is 5. of 10; e: 4 lines (sho qo oa qo) -0.65, own row is 5. of 10; o: 3 lines (qo qo sho) -0.82, own row is 8. of 10; r: 3 lines (cho dch qo) -1.76, own row is 9. of 10; s: 1 lines (qo) -1.37, own row is 10. of 10; y: 5 lines (ok och cho oa yk) -3.49, own row is 9. of 10
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +7.91 ± 3.83; seen at p < 0.05 in 92% of 300 runs
+
+  f76r, the line just under the glyph: 9 glyphs (s d q s o l k r s), 9 lines
+    table of hand 2, first glyph: rows with 30+ words: y(4450) n(1382) l(1375) r(1297) s(213) d(115) o(101) m(45); margin glyphs with a row: d l o r s (7 lines)
+       bits added by the row of the own glyph, sum over the lines: -0.93; glyphs permuted -5.93 ± 2.04, p 0.005
+       the same lines read by the row of another glyph (each glyph given a random other row): -3.50 ± 2.10, as high as the own row in 541 of 5000
+       by glyph: d: 1 lines (q) +0.33, own row is 2. of 8; l: 1 lines (sh) +0.69, own row is 1. of 8; o: 1 lines (d) +0.65, own row is 1. of 8; r: 1 lines (ch) +0.24, own row is 4. of 8; s: 3 lines (q ch o) -2.84, own row is 7. of 8
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +5.50 ± 3.84; seen at p < 0.05 in 81% of 300 runs
+    table of hand 2, first two glyphs: rows with 30+ words: y(4450) n(1382) l(1375) r(1297) s(213) d(115) o(101) m(45); margin glyphs with a row: d l o r s (7 lines)
+       bits added by the row of the own glyph, sum over the lines: -2.06; glyphs permuted -4.50 ± 1.84, p 0.085
+       the same lines read by the row of another glyph (each glyph given a random other row): -1.90 ± 1.95, as high as the own row in 2536 of 5000
+       by glyph: d: 1 lines (qo) +0.20, own row is 2. of 8; l: 1 lines (she) +0.75, own row is 1. of 8; o: 1 lines (dch) -0.96, own row is 6. of 8; r: 1 lines (che) +0.24, own row is 3. of 8; s: 3 lines (qo cho ot) -2.29, own row is 8. of 8
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +6.42 ± 3.27; seen at p < 0.05 in 94% of 300 runs
+    table of language B, first glyph: rows with 30+ words: y(9099) n(3536) r(2963) l(2903) o(484) s(473) d(308) m(107) k(53) e(44); margin glyphs with a row: d k l o r s (8 lines)
+       bits added by the row of the own glyph, sum over the lines: -0.71; glyphs permuted -5.88 ± 2.07, p 0.008
+       the same lines read by the row of another glyph (each glyph given a random other row): -3.18 ± 2.36, as high as the own row in 721 of 5000
+       by glyph: d: 1 lines (q) +0.41, own row is 2. of 10; k: 1 lines (s) +0.20, own row is 6. of 10; l: 1 lines (sh) +0.55, own row is 3. of 10; o: 1 lines (d) +0.71, own row is 1. of 10; r: 1 lines (ch) +0.06, own row is 5. of 10; s: 3 lines (q ch o) -2.64, own row is 9. of 10
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +4.77 ± 3.74; seen at p < 0.05 in 76% of 300 runs
+    table of language B, first two glyphs: rows with 30+ words: y(9099) n(3536) r(2963) l(2903) o(484) s(473) d(308) m(107) k(53) e(44); margin glyphs with a row: d k l o r s (8 lines)
+       bits added by the row of the own glyph, sum over the lines: -1.06; glyphs permuted -5.48 ± 1.72, p 0.003
+       the same lines read by the row of another glyph (each glyph given a random other row): -3.06 ± 2.47, as high as the own row in 1028 of 5000
+       by glyph: d: 1 lines (qo) +0.33, own row is 2. of 10; k: 1 lines (so) -0.49, own row is 5. of 10; l: 1 lines (she) +0.65, own row is 1. of 10; o: 1 lines (dch) +0.45, own row is 3. of 10; r: 1 lines (che) +0.07, own row is 4. of 10; s: 3 lines (qo cho ot) -2.06, own row is 9. of 10
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +6.53 ± 3.45; seen at p < 0.05 in 85% of 300 runs
+
+  f76r, every line of the block under the glyph: 9 glyphs (s d q s o l k r s), 26 lines
+    table of hand 2, first glyph: rows with 30+ words: y(4450) n(1382) l(1375) r(1297) s(213) d(115) o(101) m(45); margin glyphs with a row: d l o r s (20 lines)
+       bits added by the row of the own glyph, sum over the lines: -11.38; glyphs permuted -19.86 ± 3.65, p 0.013
+       the same lines read by the row of another glyph (each glyph given a random other row): -10.99 ± 4.43, as high as the own row in 2708 of 5000
+       by glyph: d: 2 lines (q sh) -0.55, own row is 3. of 8; l: 4 lines (sh d q sh) +0.33, own row is 1. of 8; o: 3 lines (d d q) +0.35, own row is 2. of 8; r: 5 lines (ch q ch s q) -5.21, own row is 7. of 8; s: 6 lines (q s ch q ch o) -6.31, own row is 8. of 8
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +14.00 ± 5.53; seen at p < 0.05 in 100% of 300 runs
+    table of hand 2, first two glyphs: rows with 30+ words: y(4450) n(1382) l(1375) r(1297) s(213) d(115) o(101) m(45); margin glyphs with a row: d l o r s (20 lines)
+       bits added by the row of the own glyph, sum over the lines: -11.24; glyphs permuted -14.68 ± 3.09, p 0.143
+       the same lines read by the row of another glyph (each glyph given a random other row): -8.18 ± 4.29, as high as the own row in 3777 of 5000
+       by glyph: d: 2 lines (qo she) -0.41, own row is 4. of 8; l: 4 lines (she da qo she) +0.66, own row is 1. of 8; o: 3 lines (dch dsh qo) -2.34, own row is 5. of 8; r: 5 lines (che qo che sa qo) -4.10, own row is 8. of 8; s: 6 lines (qo so cho qo che ot) -5.04, own row is 7. of 8
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +17.31 ± 5.17; seen at p < 0.05 in 100% of 300 runs
+    table of language B, first glyph: rows with 30+ words: y(9099) n(3536) r(2963) l(2903) o(484) s(473) d(308) m(107) k(53) e(44); margin glyphs with a row: d k l o r s (23 lines)
+       bits added by the row of the own glyph, sum over the lines: -12.55; glyphs permuted -19.23 ± 3.87, p 0.049
+       the same lines read by the row of another glyph (each glyph given a random other row): -10.74 ± 4.94, as high as the own row in 3248 of 5000
+       by glyph: d: 2 lines (q sh) -0.20, own row is 2. of 10; k: 3 lines (s q d) -2.08, own row is 7. of 10; l: 4 lines (sh d q sh) +0.29, own row is 1. of 10; o: 3 lines (d d q) +0.26, own row is 3. of 10; r: 5 lines (ch q ch s q) -5.19, own row is 9. of 10; s: 6 lines (q s ch q ch o) -5.62, own row is 9. of 10
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +12.98 ± 5.95; seen at p < 0.05 in 98% of 300 runs
+    table of language B, first two glyphs: rows with 30+ words: y(9099) n(3536) r(2963) l(2903) o(484) s(473) d(308) m(107) k(53) e(44); margin glyphs with a row: d k l o r s (23 lines)
+       bits added by the row of the own glyph, sum over the lines: -13.74; glyphs permuted -17.98 ± 3.41, p 0.117
+       the same lines read by the row of another glyph (each glyph given a random other row): -9.32 ± 5.47, as high as the own row in 3924 of 5000
+       by glyph: d: 2 lines (qo she) -0.15, own row is 3. of 10; k: 3 lines (so qo da) -1.05, own row is 5. of 10; l: 4 lines (she da qo she) +0.60, own row is 1. of 10; o: 3 lines (dch dsh qo) -2.61, own row is 7. of 10; r: 5 lines (che qo che sa qo) -4.61, own row is 10. of 10; s: 6 lines (qo so cho qo che ot) -5.91, own row is 9. of 10
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +17.27 ± 5.59; seen at p < 0.05 in 100% of 300 runs
+
+  f66r, best order-keeping pairing: 34 glyphs (y o s sh y d o p @169; x air d sh y p p y o d s p c @172; x t o @195; l r t o x p d), 32 lines
+    table of language B, first glyph: rows with 30+ words: y(9222) n(3607) r(2984) l(2929) o(484) s(477) d(312) m(107) k(53) e(44); margin glyphs with a row: d l o r s y (32 lines)
+       bits added by the row of the own glyph, sum over the lines: +6.16; glyphs permuted +1.20 ± 2.84, p 0.040
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +10.05 ± 3.75; seen at p < 0.05 in 82% of 300 runs
+    table of language B, first two glyphs: rows with 30+ words: y(9222) n(3607) r(2984) l(2929) o(484) s(477) d(312) m(107) k(53) e(44); margin glyphs with a row: d l o r s y (32 lines)
+       bits added by the row of the own glyph, sum over the lines: +0.27; glyphs permuted -1.27 ± 3.37, p 0.326
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +12.73 ± 4.30; seen at p < 0.05 in 93% of 300 runs
+  (37 s)
+
+=== t2
+  first words of lines 2+ of a paragraph read as letter + base; bits per line that the seam row 'after this letter' (from pairs inside lines of the same hand) adds on the beginning of the base
+
+  hand 1: 434 lines (y 161 d 123 s 75 o 75); words inside lines that end in the letter, share that are the letter alone / two glyphs: -y 2% / 14%, -d 19% / 3%, -s 38% / 6%, -o 11% / 37%
+
+   hand 1, first glyph
+     own row +0.296 bits per line; letters permuted among the lines -0.249 ± 0.056, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.166
+     planted (bases drawn from the row of their letter): +0.302 ± 0.045, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.296; worst -0.761
+     letter     row -y   row -l   row -r   row -n   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          +0.04*   -0.17    -0.53    -0.60    -0.02    -0.97    -0.57    -0.28     +0.10
+     d          -0.62    -0.05    +0.43    -0.10    -0.69    +0.53    +0.25*   +0.08     +0.33
+     s          -0.88    -0.29    +0.50    -0.24    -0.81    +0.98*   +0.47    +0.13     +0.45
+     o          -0.46    -0.39    -0.36    -0.66    +0.23*   -0.50    -0.30    -0.58     +0.58
+     after -y inside lines: ch 17% d 17% q 14% o 13% k 8% sh 6%   | base behind an extra y: ch 43% k 21% t 9% sh 9% d 7% o 7%
+     after -d inside lines: ch 21% o 15% sh 12% y 12% d 11% a 9%   | base behind an extra d: ch 43% o 22% sh 20% a 11% y 2% l 1%
+     after -s inside lines: ch 24% o 24% a 13% sh 12% y 8% d 6%   | base behind an extra s: o 55% a 25% ch 19% sh 1%
+     after -o inside lines: ch 13% k 13% d 13% r 10% l 8% q 7%   | base behind an extra o: ch 27% k 17% a 16% d 12% l 7% y 5%
+
+   hand 1, first glyph, beginnings on q left out of the table
+     own row +0.292 bits per line; letters permuted among the lines -0.251 ± 0.053, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.167
+     planted (bases drawn from the row of their letter): +0.313 ± 0.043, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.292; worst -0.793
+     letter     row -y   row -l   row -r   row -n   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          +0.13*   -0.20    -0.59    -0.59    -0.04    -1.06    -0.57    -0.29     +0.09
+     d          -0.54    -0.08    +0.37    -0.10    -0.71    +0.43    +0.24*   +0.06     +0.35
+     s          -0.80    -0.33    +0.44    -0.23    -0.83    +0.88*   +0.47    +0.12     +0.41
+     o          -0.48    -0.51    -0.50    -0.74    +0.14*   -0.64    -0.34    -0.63     +0.62
+
+   hand 1, first glyph, table from words of 3+ glyphs only
+     own row +0.229 bits per line; letters permuted among the lines -0.302 ± 0.052, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.134
+     planted (bases drawn from the row of their letter): +0.295 ± 0.048, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.229; worst -0.914
+     letter     row -y   row -l   row -r   row -n   row -o   row -s   row -m   row -d   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          +0.08*   -0.10    -0.40    -0.49    -0.22    -1.27    -0.20    -0.59     +0.09
+     d          -0.55    -0.01    +0.42    -0.03    -0.90    +0.47    +0.12    +0.22*    +0.26
+     s          -0.71    -0.20    +0.51    -0.06    -1.01    +0.79*   +0.31    +0.27     +0.32
+     o          -0.31    -0.26    -0.22    -0.48    -0.01*   -0.53    -0.43    -0.37     +0.72
+
+   hand 1, first two glyphs
+     own row +0.189 bits per line; letters permuted among the lines -0.287 ± 0.050, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.092
+     planted (bases drawn from the row of their letter): +0.545 ± 0.048, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 2. best; best: y<-y d<-s s<-d o<-o +0.204; worst -0.599
+     letter     row -y   row -l   row -r   row -n   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          +0.01*   -0.14    -0.54    -0.64    -0.07    -0.55    -0.42    -0.15     +0.16
+     d          -0.82    +0.03    +0.42    -0.20    -0.47    +0.68    -0.12*   -0.20     +0.80
+     s          -1.42    -0.26    +0.51    -0.51    -0.71    +1.21*   -0.01    -0.40     +0.76
+     o          -0.61    -0.41    -0.34    -0.78    +0.07*   -0.38    +0.08    -0.39     +0.72
+
+  hand 2: 377 lines (y 96 d 97 s 146 o 38); words inside lines that end in the letter, share that are the letter alone / two glyphs: -y 1% / 3%, -d 5% / 7%, -s 27% / 7%, -o 31% / 22%
+
+   hand 2, first glyph
+     own row +0.334 bits per line; letters permuted among the lines -0.425 ± 0.073, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.201
+     planted (bases drawn from the row of their letter): +0.678 ± 0.069, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 2. best; best: y<-o d<-d s<-s o<-y +0.343; worst -1.456
+     letter     row -y   row -n   row -l   row -r   row -s   row -d   row -o   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.27*   -1.30    +0.60    -0.82    -1.71    -1.73    +0.10    -0.61     +0.17
+     d          -1.20    +0.22    +0.18    +0.73    +0.35    -0.38*   -1.39    +0.01     +0.36
+     s          -1.37    -0.15    -0.37    +0.97    +1.12*   +0.31    -0.82    +0.10     +1.18
+     o          -0.16    -1.81    -0.20    -1.26    -1.23    -0.26    +0.68*   -0.47     +0.86
+     after -y inside lines: q 33% o 19% d 10% ch 9% l 7% sh 6%   | base behind an extra y: k 29% t 24% ch 20% sh 19% ckh 2% a 2%
+     after -d inside lines: q 26% o 24% y 13% a 11% l 7% ch 6%   | base behind an extra d: sh 38% ch 30% a 23% o 8% l 1%
+     after -s inside lines: a 46% o 23% ch 10% sh 8% y 4% q 3%   | base behind an extra s: o 51% a 40% sh 5% ch 3% k 1%
+     after -o inside lines: l 22% d 12% o 11% r 10% q 9% k 8%   | base behind an extra o: l 37% d 16% a 13% sh 11% k 5% ch 5%
+
+   hand 2, first glyph, beginnings on q left out of the table
+     own row +0.314 bits per line; letters permuted among the lines -0.429 ± 0.069, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.185
+     planted (bases drawn from the row of their letter): +0.651 ± 0.069, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.314; worst -1.352
+     letter     row -y   row -n   row -l   row -r   row -s   row -o   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.01*   -1.52    +0.42    -1.06    -1.88    -0.04    -1.53    -0.66     +0.14
+     d          -0.94    -0.01    -0.01    +0.49    +0.10    -1.49    -0.26*   -0.10     +0.45
+     s          -1.11    -0.39    -0.56    +0.73    +0.86*   -0.95    +0.42    -0.01     +1.04
+     o          -0.14    -2.15    -0.53    -1.61    -1.48    +0.48*   -0.22    -0.58     +0.88
+
+   hand 2, first glyph, table from words of 3+ glyphs only
+     own row +0.378 bits per line; letters permuted among the lines -0.246 ± 0.067, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.140
+     planted (bases drawn from the row of their letter): +0.576 ± 0.064, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 2. best; best: y<-o d<-d s<-s o<-y +0.424; worst -1.183
+     letter     row -y   row -n   row -l   row -r   row -s   row -d   row -o   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.24*   -1.17    +0.63    -0.74    -1.28    -1.60    +0.14    -0.45     +0.14
+     d          -1.10    +0.35    +0.21    +0.83    +0.59    -0.33*   -0.91    +0.16     +0.39
+     s          -1.18    +0.05    -0.30    +1.04    +1.25*   +0.47    -0.76    +0.23     +0.95
+     o          -0.11    -1.73    -0.19    -1.18    -0.85    -0.17    +0.41*   -0.31     +0.77
+
+   hand 2, first two glyphs
+     own row +0.268 bits per line; letters permuted among the lines -0.264 ± 0.054, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.139
+     planted (bases drawn from the row of their letter): +0.859 ± 0.057, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 2. best; best: y<-o d<-d s<-s o<-y +0.340; worst -1.077
+     letter     row -y   row -n   row -l   row -r   row -s   row -d   row -o   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.39*   -1.19    +0.66    -0.80    -0.70    -0.81    +0.02    -0.23     +0.21
+     d          -1.15    +0.24    +0.18    +0.70    +0.32    -0.31*   -0.56    -0.03     +0.65
+     s          -1.71    -0.57    -0.21    +1.12    +1.15*   +0.04    -0.37    -0.17     +1.32
+     o          -0.30    -1.87    -0.22    -1.08    -0.65    -0.06    +0.04*   -0.28     +1.30
+
+  hand 3: 344 lines (y 118 d 74 s 111 o 41); words inside lines that end in the letter, share that are the letter alone / two glyphs: -y 2% / 1%, -d 1% / 1%, -s 13% / 6%, -o 13% / 16%
+
+   hand 3, first glyph
+     own row +0.371 bits per line; letters permuted among the lines -0.487 ± 0.064, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.228
+     planted (bases drawn from the row of their letter): +0.430 ± 0.057, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.371; worst -1.304
+     letter     row -y   row -n   row -r   row -l   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.43*   -0.34    -0.27    +0.56    -0.83    -1.27    -0.46    -0.34     +0.17
+     d          -0.91    +0.42    +0.39    +0.02    -1.33    -0.09    -0.20*   +0.10     +0.12
+     s          -1.81    +0.05    +1.14    -0.60    -0.67    +1.46*   +0.03    -1.22     +0.77
+     o          -0.31    -1.43    -0.66    +0.13    +0.77*   -1.02    +0.03    -1.25     +0.90
+     after -y inside lines: q 31% o 22% ch 13% l 10% sh 5% d 5%   | base behind an extra y: ch 43% sh 22% k 19% t 9% a 3% s 1%
+     after -d inside lines: q 25% o 20% ch 15% a 10% l 10% sh 6%   | base behind an extra d: ch 35% sh 34% a 20% o 5% y 3% e 1%
+     after -s inside lines: a 44% o 27% ch 8% sh 6% q 6% l 4%   | base behind an extra s: a 67% o 26% sh 5% k 1% ch 1% y 1%
+     after -o inside lines: l 34% r 9% k 9% d 8% q 8% a 8%   | base behind an extra o: l 32% a 17% r 12% ch 10% d 7% sh 7%
+
+   hand 3, first glyph, beginnings on q left out of the table
+     own row +0.396 bits per line; letters permuted among the lines -0.460 ± 0.066, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.212
+     planted (bases drawn from the row of their letter): +0.408 ± 0.052, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.396; worst -1.299
+     letter     row -y   row -n   row -r   row -l   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.17*   -0.49    -0.46    +0.43    -0.97    -1.42    -0.34    -0.38     +0.13
+     d          -0.65    +0.26    +0.20    -0.11    -1.47    -0.27    -0.08*   +0.03     +0.13
+     s          -1.55    -0.10    +0.94    -0.72    -0.82    +1.26*   +0.14    -1.25     +0.72
+     o          -0.27    -1.72    -0.97    -0.14    +0.53*   -1.22    +0.04    -1.31     +0.91
+
+   hand 3, first glyph, table from words of 3+ glyphs only
+     own row +0.399 bits per line; letters permuted among the lines -0.447 ± 0.063, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.201
+     planted (bases drawn from the row of their letter): +0.431 ± 0.055, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.399; worst -1.297
+     letter     row -y   row -n   row -r   row -l   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.41*   -0.27    -0.12    +0.58    -1.15    -1.21    -0.37    -0.34     +0.15
+     d          -0.92    +0.45    +0.46    +0.08    -1.65    +0.01    -0.16*   +0.07     +0.08
+     s          -1.67    +0.19    +1.14    -0.47    -0.52    +1.47*   +0.17    -1.10     +0.69
+     o          -0.24    -1.35    -0.67    +0.08    +0.82*   -0.96    +0.12    -1.13     +1.13
+
+   hand 3, first two glyphs
+     own row +0.321 bits per line; letters permuted among the lines -0.380 ± 0.060, as high in 0 of 1000; the same seam after -y -d -s -o inside lines, held out: +0.160
+     planted (bases drawn from the row of their letter): +0.633 ± 0.047, seen at p < 0.05 in 100 of 100 runs
+     the 24 ways of giving the letters y d s o the rows y d s o: the own rows are 1. best; best: y<-y d<-d s<-s o<-o +0.321; worst -1.080
+     letter     row -y   row -n   row -r   row -l   row -o   row -s   row -d   row -m   planted   (mean bits; the own row is marked; planted = what the own row gives when the bases follow it)
+     y          -0.53*   -0.47    -0.31    +0.60    -0.52    -0.62    -0.33    -0.13     +0.21
+     d          -0.85    +0.37    +0.40    +0.12    -0.82    +0.09    -0.18*   +0.11     +0.41
+     s          -2.13    -0.69    +1.20    -0.30    -0.52    +1.52*   +0.04    -0.38     +1.02
+     o          -0.31    -1.72    -0.79    +0.18    +0.45*   -0.42    -0.03    -0.36     +1.18
+  (272 s)
+
+=== t3
+  bits (thousandths) that the last glyph of a word says about the next word, above the same with the targets shuffled inside the page (± sd of the shuffles): across the line end (last word of a line -> first word of the next line of the paragraph) and inside the line; 'same size' = pairs inside the line cut down to the number of pairs across
+
+  hand 1: 1250 line ends inside paragraphs, 9004 pairs inside lines
+     target                             across the line end     inside the line     inside, same size
+     extra letter (or none)                    -2 ± 7              +8 ± 0               +10 ± 5      
+     first glyph of the base                   +1 ± 10            +91 ± 2               +88 ± 10     
+     first two glyphs of the base             -27 ± 14           +116 ± 2               +94 ± 15     
+     first glyph of the whole word            -13 ± 9            +135 ± 3              +130 ± 9      
+     across the line end: next word on q after -y 15% (419), after another glyph 16%; next word with an extra letter after -y 33%, after another glyph 36%; base on k or t after -y 11%, after another glyph 12%
+     inside the line: next word on q after -y 14% (2847), after another glyph 7%; next word with an extra letter after -y 12%, after another glyph 12%; base on k or t after -y 16%, after another glyph 7%
+     planted: the first word of the next line replaced by a word that follows the same last glyph inside a line -> first glyph of the whole word +123 ± 10
+
+  hand 2: 1067 line ends inside paragraphs, 9578 pairs inside lines
+     target                             across the line end     inside the line     inside, same size
+     extra letter (or none)                    -7 ± 6              +8 ± 1                +3 ± 5      
+     first glyph of the base                   -5 ± 12           +185 ± 2              +185 ± 10     
+     first two glyphs of the base              -2 ± 16           +215 ± 3              +210 ± 14     
+     first glyph of the whole word             -6 ± 12           +261 ± 2              +250 ± 10     
+     across the line end: next word on q after -y 22% (482), after another glyph 20%; next word with an extra letter after -y 36%, after another glyph 35%; base on k or t after -y 13%, after another glyph 14%
+     inside the line: next word on q after -y 33% (4717), after another glyph 7%; next word with an extra letter after -y 12%, after another glyph 11%; base on k or t after -y 7%, after another glyph 6%
+     planted: the first word of the next line replaced by a word that follows the same last glyph inside a line -> first glyph of the whole word +263 ± 11
+
+  hand 3: 892 line ends inside paragraphs, 10517 pairs inside lines
+     target                             across the line end     inside the line     inside, same size
+     extra letter (or none)                    -2 ± 7              +4 ± 1                +2 ± 5      
+     first glyph of the base                  +10 ± 12           +201 ± 1              +201 ± 11     
+     first two glyphs of the base             -26 ± 18           +227 ± 3              +210 ± 18     
+     first glyph of the whole word             +0 ± 13           +241 ± 1              +231 ± 10     
+     across the line end: next word on q after -y 8% (306), after another glyph 7%; next word with an extra letter after -y 37%, after another glyph 39%; base on k or t after -y 12%, after another glyph 10%
+     inside the line: next word on q after -y 31% (4272), after another glyph 8%; next word with an extra letter after -y 6%, after another glyph 6%; base on k or t after -y 6%, after another glyph 7%
+     planted: the first word of the next line replaced by a word that follows the same last glyph inside a line -> first glyph of the whole word +303 ± 10
+  (19 s)
+
+=== t4
+
+  first glyph of the line: one-sidedness of the steps between two lines of a paragraph (sum of (a over b - b over a)^2 / both)
+     all, lines 4+                       1366 steps  one-sidedness   131 | pairs turned   78 ± 10  as high    0 of 1000 | place in paragraph kept   74 ± 10  as high   0 of 300 | q over ch 37:12  q over y 40:18  y over d 58:33
+     hand 1, lines 4+                     565 steps  one-sidedness    72 | pairs turned   50 ± 7   as high    2 of 1000 | place in paragraph kept   50 ± 7   as high   1 of 300 | q over ch 16:3  q over y 21:6  y over d 17:14
+     hand 2, lines 4+                     553 steps  one-sidedness    73 | pairs turned   57 ± 8   as high   27 of 1000 | place in paragraph kept   51 ± 7   as high   2 of 300 | q over ch 17:8  q over y 14:9  y over d 26:13
+     hand 3, lines 4+                     200 steps  one-sidedness    45 | pairs turned   44 ± 7   as high  409 of 1000 | place in paragraph kept   38 ± 6   as high  36 of 300 | q over ch 3:0  q over y 3:3  y over d 10:4
+     all, lines 2+                       2425 steps  one-sidedness   172 | pairs turned   85 ± 11  as high    0 of 1000 | place in paragraph kept   87 ± 10  as high   0 of 300 | q over ch 57:25  q over y 71:35  y over d 116:78
+     hand 1, lines 2+                     967 steps  one-sidedness    99 | pairs turned   57 ± 8   as high    0 of 1000 | place in paragraph kept   57 ± 8   as high   0 of 300 | q over ch 28:13  q over y 32:12  y over d 39:26
+     hand 2, lines 2+                     822 steps  one-sidedness    94 | pairs turned   65 ± 9   as high    0 of 1000 | place in paragraph kept   58 ± 8   as high   0 of 300 | q over ch 21:10  q over y 28:15  y over d 34:17
+     hand 3, lines 2+                     524 steps  one-sidedness    72 | pairs turned   53 ± 8   as high   21 of 1000 | place in paragraph kept   56 ± 7   as high   4 of 300 | q over ch 6:1  q over y 8:6  y over d 35:27
+     section S, lines 2+                  504 steps  one-sidedness    74 | pairs turned   52 ± 8   as high    5 of 1000 | place in paragraph kept   56 ± 7   as high   3 of 300 | q over ch 7:1  q over y 8:6  y over d 34:28
+     section H, lines 2+                 1050 steps  one-sidedness   102 | pairs turned   64 ± 9   as high    2 of 1000 | place in paragraph kept   66 ± 9   as high   0 of 300 | q over ch 30:14  q over y 28:15  y over d 42:27
+     section B, lines 2+                  520 steps  one-sidedness    59 | pairs turned   49 ± 7   as high  104 of 1000 | place in paragraph kept   47 ± 7   as high  14 of 300 | q over ch 15:8  q over y 23:12  y over d 14:5
+     all, line 1 over line 2              720 steps  one-sidedness   614 | pairs turned   60 ± 8   as high    0 of 1000 | place in paragraph kept  620 ± 8   as high 231 of 300 | q over ch 7:0  q over y 4:0  y over d 4:4
+     all, line 2 over line 3              600 steps  one-sidedness   155 | pairs turned   57 ± 8   as high    0 of 1000 | place in paragraph kept  154 ± 8   as high 130 of 300 | q over ch 8:7  q over y 7:13  y over d 35:29
+     all, line 3 over line 4              459 steps  one-sidedness    65 | pairs turned   54 ± 8   as high   96 of 1000 | place in paragraph kept   61 ± 7   as high  77 of 300 | q over ch 12:6  q over y 24:4  y over d 23:16
+     all, lines 4 to 6 over the next      726 steps  one-sidedness    89 | pairs turned   67 ± 8   as high    5 of 1000 | place in paragraph kept   64 ± 8   as high   1 of 300 | q over ch 18:6  q over y 24:15  y over d 34:18
+     all, lines 7+ over the next          640 steps  one-sidedness    90 | pairs turned   58 ± 9   as high    1 of 1000 | place in paragraph kept   54 ± 8   as high   0 of 300 | q over ch 19:6  q over y 16:3  y over d 24:15
+
+     first glyph of the line, all: glyphs q y d o s t sh ch; 5040 circular orders; order found on each half of the pages: q s y d t ch sh o | q ch sh t s d y o
+       steps one place ahead on the held-out pages 0.192 of the steps between different glyphs (one place back 0.166); all orders mean 0.143; orders as good or better 373 of 10080
+       place in paragraph kept: 0.161 ± 0.013, as high in 0 of 60
+       two lines lower, two places ahead on the same order: 0.143 (all orders 0.143; place kept 0.143 ± 0.008)
+       planted wheel, a step in 15% of lines: ahead 0.299 ± 0.011; two lines lower two places ahead 0.160
+       planted wheel, a step in 30% of lines: ahead 0.440 ± 0.009; two lines lower two places ahead 0.234
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.27 (kept +0.01 ± 0.07), ahead 0.145 (kept 0.074) [q y d]; 4: +0.20 (kept +0.01 ± 0.08), ahead 0.140 (kept 0.100) [q y ch d]; 5: +0.21 (kept -0.00 ± 0.06), ahead 0.169 (kept 0.117) [q ch s y d]; 6: +0.24 (kept +0.01 ± 0.05), ahead 0.183 (kept 0.136) [q ch o t y d]; 7: +0.22 (kept +0.01 ± 0.05), ahead 0.192 (kept 0.144) [q ch sh o t y d]; 8: +0.21 (kept +0.02 ± 0.05), ahead 0.192 (kept 0.150) [q ch s sh o t y d]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.085 (0.140, -8.8); 2: 0.193 (0.142, +6.6); 3: 0.170 (0.141, +3.3); 4: 0.176 (0.138, +3.9); 5: 0.160 (0.140, +2.0); 6: 0.183 (0.143, +3.1); 7: 0.164 (0.143, +1.6); 8: 0.143 (0.140, +0.2)
+
+     first glyph of the line, hand 1: glyphs o q y d sh s t ch; 5040 circular orders; order found on each half of the pages: o q ch d sh s t y | o q ch d sh s t y
+       steps one place ahead on the held-out pages 0.252 of the steps between different glyphs (one place back 0.145); all orders mean 0.143; orders as good or better 5 of 10080
+       place in paragraph kept: 0.164 ± 0.016, as high in 0 of 60
+       two lines lower, two places ahead on the same order: 0.148 (all orders 0.143; place kept 0.145 ± 0.015)
+       planted wheel, a step in 15% of lines: ahead 0.288 ± 0.022; two lines lower two places ahead 0.165
+       planted wheel, a step in 30% of lines: ahead 0.434 ± 0.013; two lines lower two places ahead 0.236
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.28 (kept -0.01 ± 0.11), ahead 0.184 (kept 0.079) [o q y]; 4: +0.17 (kept +0.02 ± 0.09), ahead 0.180 (kept 0.109) [o q ch y]; 5: +0.22 (kept -0.01 ± 0.09), ahead 0.193 (kept 0.126) [o q ch s y]; 6: +0.25 (kept +0.02 ± 0.09), ahead 0.216 (kept 0.133) [o q ch d sh y]; 7: +0.23 (kept -0.00 ± 0.09), ahead 0.222 (kept 0.140) [o q ch d sh s y]; 8: +0.24 (kept +0.02 ± 0.07), ahead 0.233 (kept 0.151) [o q ch d sh s t y]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.055 (0.139, -8.1); 2: 0.169 (0.139, +2.9); 3: 0.176 (0.145, +2.6); 4: 0.183 (0.143, +2.7); 5: 0.139 (0.142, -0.2); 6: 0.197 (0.148, +2.3); 7: 0.155 (0.146, +0.4); 8: 0.166 (0.144, +0.7)
+
+     first glyph of the line, hand 2: glyphs q s d y o t l sh; 5040 circular orders; order found on each half of the pages: q s l t sh o y d | q sh t s l o y d
+       steps one place ahead on the held-out pages 0.217 of the steps between different glyphs (one place back 0.162); all orders mean 0.143; orders as good or better 262 of 10080
+       place in paragraph kept: 0.173 ± 0.018, as high in 1 of 60
+       two lines lower, two places ahead on the same order: 0.157 (all orders 0.143; place kept 0.148 ± 0.016)
+       planted wheel, a step in 15% of lines: ahead 0.293 ± 0.029; two lines lower two places ahead 0.164
+       planted wheel, a step in 30% of lines: ahead 0.441 ± 0.021; two lines lower two places ahead 0.234
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.28 (kept +0.00 ± 0.12), ahead 0.171 (kept 0.096) [q y d]; 4: +0.16 (kept -0.02 ± 0.11), ahead 0.180 (kept 0.106) [q y d s]; 5: +0.21 (kept +0.02 ± 0.09), ahead 0.159 (kept 0.135) [q sh t y d]; 6: +0.15 (kept -0.02 ± 0.10), ahead 0.194 (kept 0.136) [q sh t y d s]; 7: +0.21 (kept +0.01 ± 0.07), ahead 0.198 (kept 0.146) [q sh t s o y d]; 8: +0.25 (kept +0.01 ± 0.08), ahead 0.214 (kept 0.149) [q sh t s l o y d]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.093 (0.140, -4.3); 2: 0.212 (0.142, +5.8); 3: 0.169 (0.134, +2.7); 4: 0.193 (0.135, +3.5); 5: 0.163 (0.140, +1.2); 6: 0.190 (0.136, +2.8); 7: 0.149 (0.139, +0.5); 8: 0.148 (0.142, +0.3)
+
+     first glyph of the line, hand 3: glyphs y d s o q t sh; 720 circular orders; order found on each half of the pages: y d s o q sh t | y d s q sh t o
+       steps one place ahead on the held-out pages 0.234 of the steps between different glyphs (one place back 0.182); all orders mean 0.167; orders as good or better 159 of 1440
+       place in paragraph kept: 0.185 ± 0.021, as high in 0 of 60
+       two lines lower, two places ahead on the same order: 0.173 (all orders 0.167; place kept 0.171 ± 0.026)
+       planted wheel, a step in 15% of lines: ahead 0.311 ± 0.036; two lines lower two places ahead 0.184
+       planted wheel, a step in 30% of lines: ahead 0.458 ± 0.029; two lines lower two places ahead 0.261
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.08 (kept +0.03 ± 0.15), ahead 0.125 (kept 0.093) [y sh o]; 4: +0.17 (kept +0.03 ± 0.14), ahead 0.163 (kept 0.117) [y sh d s]; 5: +0.12 (kept +0.03 ± 0.12), ahead 0.127 (kept 0.142) [y sh d t s]; 6: +0.24 (kept +0.01 ± 0.12), ahead 0.168 (kept 0.158) [y sh d q t s]; 7: +0.19 (kept +0.03 ± 0.10), ahead 0.206 (kept 0.173) [y t o q sh d s]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.124 (0.145, -1.6); 2: 0.208 (0.146, +3.3); 3: 0.181 (0.137, +2.1); 4: 0.121 (0.140, -0.7); 5: 0.199 (0.133, +2.3); 6: 0.154 (0.131, +0.7); 7: 0.214 (0.134, +2.3); 8: 0.110 (0.138, -0.8)
+
+  first glyph of the base: one-sidedness of the steps between two lines of a paragraph (sum of (a over b - b over a)^2 / both)
+     all, lines 4+                       1355 steps  one-sidedness   101 | pairs turned   90 ± 11  as high  141 of 1000 | place in paragraph kept   86 ± 10  as high  27 of 300 | q over ch 59:39  q over y 12:12  y over d 11:5
+     hand 1, lines 4+                     540 steps  one-sidedness    69 | pairs turned   67 ± 9   as high  382 of 1000 | place in paragraph kept   64 ± 8   as high  66 of 300 | q over ch 30:18  q over y 4:5  y over d 2:1
+     hand 2, lines 4+                     557 steps  one-sidedness    69 | pairs turned   75 ± 10  as high  705 of 1000 | place in paragraph kept   68 ± 9   as high 145 of 300 | q over ch 22:18  q over y 6:5  y over d 5:2
+     hand 3, lines 4+                     210 steps  one-sidedness    44 | pairs turned   57 ± 8   as high  959 of 1000 | place in paragraph kept   53 ± 7   as high 270 of 300 | q over ch 6:1  q over y 1:2  y over d 2:1
+     all, lines 2+                       2427 steps  one-sidedness   134 | pairs turned   98 ± 11  as high    1 of 1000 | place in paragraph kept   93 ± 12  as high   0 of 300 | q over ch 100:70  q over y 24:16  y over d 24:11
+     hand 1, lines 2+                     933 steps  one-sidedness    86 | pairs turned   73 ± 10  as high  100 of 1000 | place in paragraph kept   66 ± 9   as high   5 of 300 | q over ch 55:38  q over y 7:5  y over d 6:1
+     hand 2, lines 2+                     830 steps  one-sidedness    87 | pairs turned   82 ± 10  as high  326 of 1000 | place in paragraph kept   75 ± 10  as high  40 of 300 | q over ch 30:25  q over y 12:7  y over d 7:4
+     hand 3, lines 2+                     551 steps  one-sidedness    64 | pairs turned   68 ± 10  as high  632 of 1000 | place in paragraph kept   70 ± 9   as high 218 of 300 | q over ch 10:3  q over y 4:3  y over d 9:5
+     section S, lines 2+                  531 steps  one-sidedness    67 | pairs turned   68 ± 10  as high  558 of 1000 | place in paragraph kept   67 ± 9   as high 151 of 300 | q over ch 11:4  q over y 4:3  y over d 9:5
+     section H, lines 2+                 1018 steps  one-sidedness    87 | pairs turned   78 ± 10  as high  198 of 1000 | place in paragraph kept   75 ± 10  as high  34 of 300 | q over ch 59:39  q over y 8:6  y over d 8:4
+     section B, lines 2+                  527 steps  one-sidedness    65 | pairs turned   70 ± 9   as high  721 of 1000 | place in paragraph kept   64 ± 9   as high 137 of 300 | q over ch 23:21  q over y 11:7  y over d 1:0
+     all, line 1 over line 2              709 steps  one-sidedness   594 | pairs turned   74 ± 9   as high    0 of 1000 | place in paragraph kept  596 ± 9   as high 165 of 300 | q over ch 10:0  q over y 0:0  y over d 0:2
+     all, line 2 over line 3              611 steps  one-sidedness   150 | pairs turned   71 ± 9   as high    0 of 1000 | place in paragraph kept  155 ± 8   as high 209 of 300 | q over ch 13:21  q over y 2:3  y over d 8:3
+     all, line 3 over line 4              461 steps  one-sidedness    93 | pairs turned   70 ± 9   as high   13 of 1000 | place in paragraph kept   78 ± 8   as high  12 of 300 | q over ch 28:10  q over y 10:1  y over d 5:3
+     all, lines 4 to 6 over the next      718 steps  one-sidedness    76 | pairs turned   76 ± 10  as high  503 of 1000 | place in paragraph kept   76 ± 9   as high 144 of 300 | q over ch 31:22  q over y 5:8  y over d 8:3
+     all, lines 7+ over the next          637 steps  one-sidedness    76 | pairs turned   75 ± 10  as high  437 of 1000 | place in paragraph kept   69 ± 9   as high  63 of 300 | q over ch 28:17  q over y 7:4  y over d 3:2
+
+     first glyph of the base, all: glyphs q o ch sh d t a y; 5040 circular orders; order found on each half of the pages: q ch sh a y d t o | q ch a t y d sh o
+       steps one place ahead on the held-out pages 0.202 of the steps between different glyphs (one place back 0.160); all orders mean 0.143; orders as good or better 122 of 10080
+       place in paragraph kept: 0.152 ± 0.011, as high in 0 of 60
+       two lines lower, two places ahead on the same order: 0.141 (all orders 0.143; place kept 0.144 ± 0.011)
+       planted wheel, a step in 15% of lines: ahead 0.305 ± 0.011; two lines lower two places ahead 0.170
+       planted wheel, a step in 30% of lines: ahead 0.451 ± 0.011; two lines lower two places ahead 0.237
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.19 (kept -0.02 ± 0.08), ahead 0.128 (kept 0.069) [q ch d]; 4: +0.20 (kept +0.01 ± 0.06), ahead 0.125 (kept 0.088) [q ch o d]; 5: +0.18 (kept -0.02 ± 0.06), ahead 0.143 (kept 0.102) [q ch a o d]; 6: +0.15 (kept -0.02 ± 0.05), ahead 0.147 (kept 0.118) [q ch a sh o d]; 7: +0.16 (kept -0.00 ± 0.06), ahead 0.166 (kept 0.127) [q ch a y sh o d]; 8: +0.14 (kept -0.02 ± 0.06), ahead 0.178 (kept 0.142) [q ch a t y sh o d]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.084 (0.117, -5.8); 2: 0.164 (0.119, +6.3); 3: 0.143 (0.121, +3.1); 4: 0.144 (0.119, +2.9); 5: 0.143 (0.119, +2.3); 6: 0.151 (0.119, +2.7); 7: 0.153 (0.118, +2.7); 8: 0.141 (0.120, +1.4)
+
+     first glyph of the base, hand 1: glyphs o ch q sh d t k y; 5040 circular orders; order found on each half of the pages: o q ch sh d t k y | o q sh t y d k ch
+       steps one place ahead on the held-out pages 0.209 of the steps between different glyphs (one place back 0.148); all orders mean 0.143; orders as good or better 433 of 10080
+       place in paragraph kept: 0.167 ± 0.019, as high in 0 of 60
+       two lines lower, two places ahead on the same order: 0.167 (all orders 0.143; place kept 0.147 ± 0.016)
+       planted wheel, a step in 15% of lines: ahead 0.289 ± 0.025; two lines lower two places ahead 0.156
+       planted wheel, a step in 30% of lines: ahead 0.444 ± 0.016; two lines lower two places ahead 0.230
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.24 (kept -0.02 ± 0.08), ahead 0.218 (kept 0.085) [o q ch]; 4: +0.20 (kept +0.02 ± 0.09), ahead 0.172 (kept 0.106) [o d q ch]; 5: +0.16 (kept -0.02 ± 0.10), ahead 0.171 (kept 0.116) [o y d q ch]; 6: +0.18 (kept +0.01 ± 0.10), ahead 0.192 (kept 0.133) [o q sh t k ch]; 7: +0.19 (kept -0.01 ± 0.08), ahead 0.181 (kept 0.140) [o d q sh t k ch]; 8: +0.18 (kept -0.03 ± 0.09), ahead 0.210 (kept 0.144) [o q sh t y d k ch]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.088 (0.128, -3.7); 2: 0.164 (0.131, +3.1); 3: 0.159 (0.131, +2.2); 4: 0.158 (0.128, +1.9); 5: 0.136 (0.134, +0.1); 6: 0.177 (0.132, +2.0); 7: 0.160 (0.131, +1.3); 8: 0.117 (0.131, -0.5)
+
+     first glyph of the base, hand 2: glyphs q o sh t a d ch y; 5040 circular orders; order found on each half of the pages: q sh ch a d y t o | q sh t ch d y a o
+       steps one place ahead on the held-out pages 0.186 of the steps between different glyphs (one place back 0.181); all orders mean 0.143; orders as good or better 1130 of 10080
+       place in paragraph kept: 0.148 ± 0.018, as high in 1 of 60
+       two lines lower, two places ahead on the same order: 0.110 (all orders 0.143; place kept 0.142 ± 0.015)
+       planted wheel, a step in 15% of lines: ahead 0.309 ± 0.028; two lines lower two places ahead 0.165
+       planted wheel, a step in 30% of lines: ahead 0.460 ± 0.018; two lines lower two places ahead 0.238
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.10 (kept -0.03 ± 0.13), ahead 0.104 (kept 0.071) [q sh d]; 4: +0.01 (kept +0.00 ± 0.10), ahead 0.118 (kept 0.092) [q sh t d]; 5: +0.08 (kept -0.00 ± 0.09), ahead 0.113 (kept 0.104) [q sh t ch d]; 6: +0.07 (kept +0.00 ± 0.10), ahead 0.102 (kept 0.121) [q y sh t ch d]; 7: +0.11 (kept -0.01 ± 0.10), ahead 0.154 (kept 0.133) [q sh t ch a o d]; 8: -0.03 (kept -0.02 ± 0.09), ahead 0.123 (kept 0.140) [q y sh t ch a o d]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.084 (0.115, -3.4); 2: 0.181 (0.115, +7.2); 3: 0.128 (0.114, +1.1); 4: 0.147 (0.116, +2.2); 5: 0.147 (0.115, +1.9); 6: 0.155 (0.115, +2.3); 7: 0.118 (0.113, +0.2); 8: 0.158 (0.114, +2.3)
+
+     first glyph of the base, hand 3: glyphs o a sh d ch q t y; 5040 circular orders; order found on each half of the pages: o q ch t y sh a d | o q ch a y sh d t
+       steps one place ahead on the held-out pages 0.157 of the steps between different glyphs (one place back 0.121); all orders mean 0.143; orders as good or better 3244 of 10080
+       place in paragraph kept: 0.148 ± 0.022, as high in 16 of 60
+       two lines lower, two places ahead on the same order: 0.137 (all orders 0.143; place kept 0.142 ± 0.023)
+       planted wheel, a step in 15% of lines: ahead 0.279 ± 0.036; two lines lower two places ahead 0.160
+       planted wheel, a step in 30% of lines: ahead 0.451 ± 0.016; two lines lower two places ahead 0.242
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.03 (kept +0.01 ± 0.14), ahead 0.041 (kept 0.060) [a y ch]; 4: +0.16 (kept +0.04 ± 0.10), ahead 0.078 (kept 0.075) [a y ch sh]; 5: +0.15 (kept -0.03 ± 0.12), ahead 0.083 (kept 0.089) [o ch a y sh]; 6: +0.21 (kept +0.01 ± 0.14), ahead 0.113 (kept 0.117) [o ch a y sh t]; 7: +0.14 (kept +0.07 ± 0.12), ahead 0.127 (kept 0.138) [o ch a y sh d t]; 8: +0.22 (kept -0.02 ± 0.12), ahead 0.155 (kept 0.143) [o ch a y sh d q t]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.079 (0.103, -2.1); 2: 0.135 (0.103, +2.2); 3: 0.146 (0.103, +2.1); 4: 0.097 (0.104, -0.3); 5: 0.154 (0.101, +2.2); 6: 0.094 (0.105, -0.4); 7: 0.214 (0.113, +3.3); 8: 0.154 (0.101, +1.6)
+
+  extra letter (or none): one-sidedness of the steps between two lines of a paragraph (sum of (a over b - b over a)^2 / both)
+     all, lines 4+                        807 steps  one-sidedness    10 | pairs turned   10 ± 4   as high  406 of 1000 | place in paragraph kept    7 ± 3   as high  46 of 300 | y over d 16:11  o over d 1:4  s over y 9:13
+     hand 1, lines 4+                     335 steps  one-sidedness    10 | pairs turned   10 ± 4   as high  494 of 1000 | place in paragraph kept    7 ± 3   as high  64 of 300 | y over d 7:5  o over d 1:2  s over y 4:5
+     hand 2, lines 4+                     335 steps  one-sidedness     8 | pairs turned   10 ± 4   as high  629 of 1000 | place in paragraph kept    6 ± 3   as high  66 of 300 | y over d 7:4  o over d 0:1  s over y 2:5
+     all, lines 2+                       1458 steps  one-sidedness    21 | pairs turned   10 ± 4   as high   14 of 1000 | place in paragraph kept   11 ± 3   as high   4 of 300 | y over d 33:23  o over d 3:9  s over y 19:16
+     hand 1, lines 2+                     564 steps  one-sidedness     9 | pairs turned   10 ± 4   as high  563 of 1000 | place in paragraph kept    9 ± 3   as high 144 of 300 | y over d 13:10  o over d 2:4  s over y 5:5
+     hand 2, lines 2+                     486 steps  one-sidedness    10 | pairs turned   10 ± 4   as high  404 of 1000 | place in paragraph kept    7 ± 3   as high  45 of 300 | y over d 11:6  o over d 0:2  s over y 3:5
+     hand 3, lines 2+                     340 steps  one-sidedness     8 | pairs turned   10 ± 4   as high  648 of 1000 | place in paragraph kept   10 ± 3   as high 229 of 300 | y over d 6:5  o over d 1:3  s over y 7:6
+     section S, lines 2+                  335 steps  one-sidedness     8 | pairs turned   10 ± 4   as high  659 of 1000 | place in paragraph kept   10 ± 3   as high 219 of 300 | y over d 5:5  o over d 1:3  s over y 7:6
+     section H, lines 2+                  582 steps  one-sidedness    11 | pairs turned   10 ± 4   as high  331 of 1000 | place in paragraph kept    8 ± 4   as high  56 of 300 | y over d 15:7  o over d 2:4  s over y 3:4
+     section B, lines 2+                  315 steps  one-sidedness    14 | pairs turned   10 ± 4   as high  176 of 1000 | place in paragraph kept    7 ± 3   as high  12 of 300 | y over d 6:1  o over d 0:1  s over y 2:4
+     all, line 1 over line 2              332 steps  one-sidedness   286 | pairs turned    8 ± 4   as high    0 of 1000 | place in paragraph kept  282 ± 5   as high  60 of 300 | y over d 2:1  o over d 0:0  s over y 0:1
+     all, line 2 over line 3              387 steps  one-sidedness    35 | pairs turned   10 ± 4   as high    0 of 1000 | place in paragraph kept   35 ± 3   as high 137 of 300 | y over d 8:10  o over d 2:4  s over y 6:3
+     all, line 3 over line 4              264 steps  one-sidedness    18 | pairs turned   10 ± 4   as high   32 of 1000 | place in paragraph kept   12 ± 3   as high   7 of 300 | y over d 9:2  o over d 0:1  s over y 4:0
+     all, lines 4 to 6 over the next      417 steps  one-sidedness     4 | pairs turned   10 ± 4   as high  950 of 1000 | place in paragraph kept    9 ± 4   as high 283 of 300 | y over d 9:7  o over d 0:2  s over y 5:6
+     all, lines 7+ over the next          390 steps  one-sidedness    11 | pairs turned   10 ± 4   as high  325 of 1000 | place in paragraph kept    6 ± 3   as high  18 of 300 | y over d 7:4  o over d 1:2  s over y 4:7
+
+     extra letter (or none), all: glyphs - y s d o; 24 circular orders; order found on each half of the pages: - s o y d | - y o s d
+       steps one place ahead on the held-out pages 0.278 of the steps between different glyphs (one place back 0.253); all orders mean 0.250; orders as good or better 16 of 48
+       place in paragraph kept: 0.286 ± 0.012, as high in 44 of 60
+       two lines lower, two places ahead on the same order: 0.220 (all orders 0.250; place kept 0.218 ± 0.012)
+       planted wheel, a step in 15% of lines: ahead 0.408 ± 0.024; two lines lower two places ahead 0.251
+       planted wheel, a step in 30% of lines: ahead 0.548 ± 0.014; two lines lower two places ahead 0.313
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.07 (kept +0.03 ± 0.04), ahead 0.247 (kept 0.247) [- y o]; 4: +0.06 (kept +0.01 ± 0.05), ahead 0.231 (kept 0.261) [- y d o]; 5: +0.09 (kept +0.02 ± 0.05), ahead 0.316 (kept 0.256) [- y o s d]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.450 (0.463, -2.2); 2: 0.469 (0.457, +1.4); 3: 0.470 (0.459, +1.1); 4: 0.474 (0.454, +1.8); 5: 0.471 (0.453, +1.4); 6: 0.467 (0.444, +1.5); 7: 0.426 (0.445, -1.0); 8: 0.415 (0.445, -1.3)
+
+     extra letter (or none), hand 1: glyphs - y d o s; 24 circular orders; order found on each half of the pages: - y o s d | - y o s d
+       steps one place ahead on the held-out pages 0.345 of the steps between different glyphs (one place back 0.277); all orders mean 0.250; orders as good or better 2 of 48
+       place in paragraph kept: 0.303 ± 0.026, as high in 2 of 60
+       two lines lower, two places ahead on the same order: 0.190 (all orders 0.250; place kept 0.201 ± 0.018)
+       planted wheel, a step in 15% of lines: ahead 0.423 ± 0.027; two lines lower two places ahead 0.246
+       planted wheel, a step in 30% of lines: ahead 0.546 ± 0.017; two lines lower two places ahead 0.299
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.07 (kept +0.03 ± 0.07), ahead 0.292 (kept 0.221) [- y o]; 4: +0.05 (kept +0.02 ± 0.08), ahead 0.259 (kept 0.261) [- s y o]; 5: +0.08 (kept +0.04 ± 0.05), ahead 0.300 (kept 0.255) [- s y o d]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.449 (0.476, -2.7); 2: 0.465 (0.462, +0.2); 3: 0.468 (0.458, +0.7); 4: 0.470 (0.454, +0.8); 5: 0.437 (0.439, -0.1); 6: 0.438 (0.422, +0.6); 7: 0.374 (0.426, -1.7); 8: 0.386 (0.425, -1.1)
+
+     extra letter (or none), hand 2: glyphs - s d y; 6 circular orders; order found on each half of the pages: - s y d | - y d s
+       steps one place ahead on the held-out pages 0.339 of the steps between different glyphs (one place back 0.340); all orders mean 0.333; orders as good or better 8 of 12
+       place in paragraph kept: 0.347 ± 0.021, as high in 36 of 60
+       two lines lower, two places ahead on the same order: 0.329 (all orders 0.333; place kept 0.301 ± 0.024)
+       planted wheel, a step in 15% of lines: ahead 0.478 ± 0.019; two lines lower two places ahead 0.342
+       planted wheel, a step in 30% of lines: ahead 0.602 ± 0.015; two lines lower two places ahead 0.377
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: +0.05 (kept -0.01 ± 0.10), ahead 0.330 (kept 0.288) [- y s]; 4: +0.03 (kept -0.00 ± 0.05), ahead 0.356 (kept 0.332) [- y d s]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.464 (0.461, +0.2); 2: 0.467 (0.454, +1.1); 3: 0.470 (0.453, +1.1); 4: 0.475 (0.451, +1.4); 5: 0.488 (0.445, +2.2); 6: 0.484 (0.447, +1.9); 7: 0.435 (0.448, -0.5); 8: 0.416 (0.449, -1.1)
+
+     extra letter (or none), hand 3: glyphs - s y d; 6 circular orders; order found on each half of the pages: - s d y | - y d s
+       steps one place ahead on the held-out pages 0.321 of the steps between different glyphs (one place back 0.409); all orders mean 0.333; orders as good or better 9 of 12
+       place in paragraph kept: 0.341 ± 0.034, as high in 43 of 60
+       two lines lower, two places ahead on the same order: 0.307 (all orders 0.333; place kept 0.308 ± 0.042)
+       planted wheel, a step in 15% of lines: ahead 0.485 ± 0.037; two lines lower two places ahead 0.334
+       planted wheel, a step in 30% of lines: ahead 0.604 ± 0.020; two lines lower two places ahead 0.392
+       cycles by length, held out, (ahead - back) / (ahead + back) and the share of all steps: 3: -0.10 (kept +0.01 ± 0.10), ahead 0.291 (kept 0.304) [- y s]; 4: -0.08 (kept +0.01 ± 0.08), ahead 0.321 (kept 0.331) [- y d s]
+       the same value again k lines lower (place in paragraph kept, sd above it): 1: 0.431 (0.437, -0.4); 2: 0.462 (0.443, +0.9); 3: 0.451 (0.450, +0.1); 4: 0.461 (0.456, +0.2); 5: 0.485 (0.470, +0.5); 6: 0.462 (0.479, -0.5); 7: 0.485 (0.480, +0.1); 8: 0.451 (0.480, -0.7)
+  (317 s)
+
+=== t5
+  the classes the cipher writes with (ending by rank in the template B, rank mod 5): ain dy ol | edy al l | y ey r | ar eey or | - eedy am; never written: n
+  the classes t4 of todo_mechanism.py takes as known: or ar eey | ol ain dy | al l edy | am - eedy | n | r y ey
+
+  T4. why the search did not return the classes of the cipher
+
+   M2 cipher, Latin: 23000 words; the copy writes the same text as keyword_cipher.write: True
+     written word cut again by word_parts: core as chosen in 88% of words, ending as chosen in 90%
+     as t4 sees it (word cut again): 14 rare cores (2-6 occurrences), 111 pairs on different sheets; plaintext words per rare core 2.43; pairs with the same true class 77%, both from a mark 0%
+        unmerged 0.25; 5 classes found, held out 0.23 (random 0.22, 95 % 0.38); known classes 0.66; found against known, adjusted Rand 0.23; found: or ol al am ain dy | ar - eey | n | r l y ey edy | eedy
+     core and ending as the cipher chose them: 16 rare cores (2-6 occurrences), 113 pairs on different sheets; plaintext words per rare core 2.38; pairs with the same true class 73%, both from a mark 0%
+        unmerged 0.16; 5 classes found, held out 0.64 (random 0.16, 95 % 0.25); known classes 0.58; found against known, adjusted Rand 0.41; found: or ar n eey | ol al ain dy | am | r l - y ey edy | eedy
+     plaintext word in place of the core: 1755 rare cores (2-6 occurrences), 5314 pairs on different sheets; plaintext words per rare core 1.00; pairs with the same true class 100%, both from a mark 0%
+        unmerged 0.35; 5 classes found, held out 1.00 (random 0.36, 95 % 0.44); known classes 1.00; found against known, adjusted Rand 0.72; found: or ar am - eey eedy | ol ain dy | al l edy | n | r y ey
+
+   M2 cipher, Italian: 23000 words; the copy writes the same text as keyword_cipher.write: True
+     written word cut again by word_parts: core as chosen in 92% of words, ending as chosen in 94%
+     as t4 sees it (word cut again): 41 rare cores (2-6 occurrences), 171 pairs on different sheets; plaintext words per rare core 2.76; pairs with the same true class 39%, both from a mark 0%
+        unmerged 0.14; 5 classes found, held out 0.67 (random 0.12, 95 % 0.23); known classes 0.16; found against known, adjusted Rand 0.13; found: or ol al ar ain l - dy eey edy | am y ey | n | r | eedy
+     core and ending as the cipher chose them: 43 rare cores (2-6 occurrences), 201 pairs on different sheets; plaintext words per rare core 2.77; pairs with the same true class 42%, both from a mark 0%
+        unmerged 0.12; 5 classes found, held out 0.19 (random 0.12, 95 % 0.21); known classes 0.19; found against known, adjusted Rand 0.18; found: or ol al ain n l dy eey edy | ar | am y | r | - ey eedy
+     plaintext word in place of the core: 1076 rare cores (2-6 occurrences), 3312 pairs on different sheets; plaintext words per rare core 1.00; pairs with the same true class 100%, both from a mark 0%
+        unmerged 0.34; 5 classes found, held out 1.00 (random 0.33, 95 % 0.47); known classes 1.00; found against known, adjusted Rand 0.72; found: or ar am - eey eedy | ol ain dy | al l edy | n | r y ey
+
+  T4. the control mended: ciphers of keyword_cipher that write rare words more fully ('mixed', 'skeleton+vowel': core from the consonants, class from the last vowel) and a cipher in which every plaintext word has a core of its own ('keyword'); no marks; the written word cut again by word_parts, as with the manuscript
+     a) all 16 endings, classes of any size; b) the 12 full endings, classes of 2+ (as in t4 of todo_mechanism.py); agreement above chance: unmerged | classes found on half of the cores, measured on the rest (95 % of random partitions) | the known classes of the cipher | found against known, adjusted Rand
+     a) hand 1                       768 pairs; unmerged 0.34; 4 classes 0.63 (0.46)  5 classes 0.65 (0.42)  6 classes 0.57 (0.40); found: or ol l y ey eey | al ar am ain r - dy | n | edy | eedy
+     b) hand 1                       454 pairs; unmerged 0.30; 4 classes 0.49 (0.38)  5 classes 0.46 (0.36)  6 classes 0.34 (0.36); found: or ol y ey | al ar am ain | dy edy | eey eedy
+     a) hand 2                       481 pairs; unmerged 0.35; 4 classes 0.67 (0.48)  5 classes 0.62 (0.43)  6 classes 0.51 (0.44); found: or y dy ey edy | ol al ar am ain l - eedy | n | r | eey
+     b) hand 2                       317 pairs; unmerged 0.23; 4 classes 0.38 (0.29)  5 classes 0.24 (0.29)  6 classes 0.22 (0.29); found: or y dy ey edy | ol eey | al ar ain | am eedy
+     a) hand 3                       592 pairs; unmerged 0.31; 4 classes 0.69 (0.48)  5 classes 0.63 (0.42)  6 classes 0.53 (0.38); found: or ol al ar am ain y dy ey eey edy | n r | l | - | eedy
+     b) hand 3                       436 pairs; unmerged 0.23; 4 classes 0.43 (0.30)  5 classes 0.37 (0.28)  6 classes 0.24 (0.26); found: or al ar am ain | ol y dy | ey edy | eey eedy
+     a) Latin, mixed                1715 pairs; unmerged 0.05; 4 classes 0.32 (0.09)  5 classes 0.18 (0.08)  6 classes 0.25 (0.08); known classes 0.13; found against known, adjusted Rand 0.30; found: or ol al ar ain l dy | am edy eedy | n r y ey | - | eey
+     b) Latin, mixed                1628 pairs; unmerged 0.05; 4 classes 0.12 (0.10)  5 classes 0.08 (0.07)  6 classes 0.06 (0.07); known classes 0.12; found against known, adjusted Rand 0.20; found: or ar | ol al ain dy eey | am y | ey edy eedy
+     a) Latin, skeleton+vowel       1400 pairs; unmerged 0.15; 4 classes 0.31 (0.20)  5 classes 0.31 (0.18)  6 classes 0.31 (0.18); known classes 0.34; found against known, adjusted Rand 0.64; found: or ar - eey eedy | ol ain dy | al l edy | am r y ey | n
+     b) Latin, skeleton+vowel       1292 pairs; unmerged 0.17; 4 classes 0.32 (0.22)  5 classes 0.34 (0.20)  6 classes 0.20 (0.19); known classes 0.34; found against known, adjusted Rand 0.67; found: or ar eey eedy | ol ain dy | al edy | am y ey
+     a) Latin, keyword              5727 pairs; unmerged 0.20; 4 classes 0.56 (0.26)  5 classes 0.56 (0.27)  6 classes 0.56 (0.25); known classes 0.56; found against known, adjusted Rand 1.00; found: or ar eey | ol ain dy | al n l edy | am - eedy | r y ey
+     b) Latin, keyword              5058 pairs; unmerged 0.23; 4 classes 0.57 (0.31)  5 classes 0.57 (0.29)  6 classes 0.33 (0.27); known classes 0.57; found against known, adjusted Rand 0.78; found: or ar eey | ol ain dy | al am edy eedy | y ey
+     a) Italian, mixed              1605 pairs; unmerged 0.06; 4 classes 0.05 (0.10)  5 classes 0.06 (0.10)  6 classes 0.05 (0.10); known classes 0.14; found against known, adjusted Rand 0.18; found: or ar ain r y dy ey eey | ol al l | am | n edy eedy | -
+     b) Italian, mixed              1520 pairs; unmerged 0.06; 4 classes 0.13 (0.10)  5 classes 0.11 (0.09)  6 classes 0.08 (0.08); known classes 0.13; found against known, adjusted Rand 0.24; found: or ar | ol al ain | am eey edy eedy | y dy ey
+     a) Italian, skeleton+vowel     1021 pairs; unmerged 0.12; 4 classes 0.28 (0.18)  5 classes 0.29 (0.18)  6 classes 0.26 (0.15); known classes 0.27; found against known, adjusted Rand 0.27; found: or ol al ar ain l dy eey edy | am | n | r y ey eedy | -
+     b) Italian, skeleton+vowel     1132 pairs; unmerged 0.13; 4 classes 0.23 (0.18)  5 classes 0.24 (0.17)  6 classes 0.15 (0.16); known classes 0.25; found against known, adjusted Rand 0.24; found: or ain dy eey | ol al edy | ar am | y ey eedy
+     a) Italian, keyword            2825 pairs; unmerged 0.30; 4 classes 0.87 (0.41)  5 classes 0.87 (0.40)  6 classes 0.87 (0.36); known classes 0.88; found against known, adjusted Rand 0.72; found: or ar eey | ol am ain - dy eedy | al l edy | n | r y ey
+     b) Italian, keyword            2495 pairs; unmerged 0.35; 4 classes 0.86 (0.47)  5 classes 0.87 (0.47)  6 classes 0.48 (0.43); known classes 0.87; found against known, adjusted Rand 0.78; found: or ar eey | ol ain dy | al am edy eedy | y ey
+
+  T2. why the test did not find the marks of the cipher
+   M2 cipher, Latin: marks are 48% of the words; one mark is written in 9.6 different forms on average, the commonest form covers 24% of its uses; forms of the mark §a: qokkdy 502 okkdy 332 qokkol 329 qokkain 242 okkol 239 kkdy 193
+     top 60: 55 forms come from marks; correlation of a form with the other words of its ending: marks median +0.29, other words +0.12; flagged as marks 3
+   M2 cipher, Italian: marks are 64% of the words; one mark is written in 9.5 different forms on average, the commonest form covers 23% of its uses; forms of the mark §a: qokkdy 887 okkdy 626 kkdy 416 qokkol 332 qokkain 281 okkol 254
+     top 60: 59 forms come from marks; correlation of a form with the other words of its ending: marks median +0.29, other words +0.23; flagged as marks 3
+
+  T2. the control mended: every mark is one fixed word (the commonest words of the template by rank), the rest goes through the cipher as before
+     planted = the fixed words; found = planted words flagged as marks (even and 2 sd under core x ending); false = other words of the top 60 flagged
+     Latin, ordered, common 200 as 8 marks: marks 47% of words (chedy 9.7% ain 7.1% qokain 6.7% okain 5.9% chey 5.1% qokeedy 4.1% ol 4.1% dain 4.0%); planted in the top 60: 8; found 3; even 5; below parts 3; false 0; median z planted -1.3, others +1.1
+     Latin, ordered, common 50 as 4 marks: marks 32% of words (chedy 11.8% qokain 7.3% ain 7.1% okain 6.3%); planted in the top 60: 4; found 0; even 1; below parts 2; false 0; median z planted -2.3, others +1.2
+     Latin, ordered, common 8 as 8 marks: marks 19% of words (chedy 6.4% qokain 3.2% ain 2.6% okain 2.3% chey 1.6% dain 1.1% ol 1.0% qokeedy 0.8%); planted in the top 60: 8; found 1; even 3; below parts 1; false 0; median z planted +0.5, others +0.0
+     Latin, ordered, common 4 as 4 marks: marks 14% of words (chedy 6.4% qokain 3.2% ain 2.6% okain 2.3%); planted in the top 60: 4; found 2; even 2; below parts 2; false 0; median z planted -1.8, others +0.1
+     Latin, ordered, all words: marks 0% of words (); planted in the top 60: 0; found 0; even 0; below parts 0; false 0; median z planted +nan, others -0.0
+     Italian, ordered, common 200 as 8 marks: marks 61% of words (chedy 13.3% qokain 9.0% ain 7.9% okain 6.8% dain 6.6% chey 6.6% ol 5.7% qokeedy 5.4%); planted in the top 60: 8; found 2; even 6; below parts 2; false 0; median z planted -0.5, others +nan
+     Italian, ordered, common 50 as 4 marks: marks 42% of words (chedy 15.0% qokain 10.5% ain 8.7% okain 7.3%); planted in the top 60: 4; found 2; even 3; below parts 2; false 0; median z planted -1.3, others -0.0
+     Italian, ordered, common 8 as 8 marks: marks 22% of words (chedy 8.0% qokain 3.6% okain 2.2% ain 2.1% dain 2.0% chey 1.6% ol 1.5% qokeedy 1.3%); planted in the top 60: 8; found 1; even 3; below parts 1; false 0; median z planted +0.0, others -0.1
+     Italian, ordered, common 4 as 4 marks: marks 16% of words (chedy 8.0% qokain 3.6% okain 2.2% ain 2.1%); planted in the top 60: 4; found 2; even 2; below parts 2; false 0; median z planted -1.5, others +0.1
+     Italian, ordered, all words: marks 0% of words (); planted in the top 60: 0; found 0; even 0; below parts 0; false 0; median z planted +nan, others -0.0
+  (101 s)
+
+=== t6
+  five parts read off every word; words inside the line only (first and last word left out), lines with 3+ such words; distance = total variation between the two lines; deals = the words of the two lines dealt to them again
+
+  hand 1: 935 pairs of neighbouring lines, 719 pairs two apart
+   manuscript, neighbouring lines
+      distance above the deals, in sd: beginning +1.2 (0.367 against 0.362); closing glyph +2.6 (0.426 against 0.412); final y +1.7 (0.225 against 0.216); number of e +3.1 (0.223 against 0.210); tall glyph +2.3 (0.387 against 0.376)
+      per pair, in sd of its own deals: the most changed part +1.251, the second +0.516, mean of all +0.070; correlation of the changes of two different parts +0.078
+   manuscript, lines two apart
+      distance above the deals, in sd: beginning -0.0 (0.365 against 0.365); closing glyph +4.3 (0.455 against 0.428); final y +3.0 (0.241 against 0.221); number of e +2.8 (0.230 against 0.217); tall glyph +3.6 (0.410 against 0.388)
+      per pair, in sd of its own deals: the most changed part +1.352, the second +0.589, mean of all +0.116; correlation of the changes of two different parts +0.079
+   control, words of the two lines dealt again (10 runs, mean ± sd)
+      distance above the deals, in sd: beginning +0.3 ± 0.7; closing glyph -0.2 ± 0.8; final y -0.1 ± 0.6; number of e -0.2 ± 0.9; tall glyph -0.4 ± 0.6
+      per pair, in sd of its own deals: the most changed part +1.143 ± 0.024, the second +0.418 ± 0.015, mean of all -0.003 ± 0.012; correlation of the changes of two different parts +0.075 ± 0.015
+   planted, ONE part of the upper line redrawn from another line of the hand in 50 % of its words (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +0.2 ± 1.1; closing glyph +1.2 ± 1.0; final y +1.0 ± 0.7; number of e +1.6 ± 1.5; tall glyph +0.8 ± 1.0
+      per pair, in sd of its own deals: the most changed part +1.220 ± 0.032, the second +0.456 ± 0.025, mean of all +0.032 ± 0.013; correlation of the changes of two different parts +0.055 ± 0.007
+   planted, ONE part of the upper line redrawn from another line of the hand in all its words (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +5.9 ± 0.7; closing glyph +5.7 ± 1.9; final y +3.8 ± 0.7; number of e +5.4 ± 1.2; tall glyph +4.4 ± 0.6
+      per pair, in sd of its own deals: the most changed part +1.540 ± 0.033, the second +0.614 ± 0.029, mean of all +0.169 ± 0.017; correlation of the changes of two different parts +0.017 ± 0.015
+   planted, the WHOLE upper line taken from elsewhere in the hand (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +9.8 ± 1.3; closing glyph +10.1 ± 1.0; final y +6.2 ± 0.6; number of e +14.4 ± 1.8; tall glyph +7.1 ± 1.8
+      per pair, in sd of its own deals: the most changed part +1.654 ± 0.026, the second +0.822 ± 0.021, mean of all +0.312 ± 0.020; correlation of the changes of two different parts +0.088 ± 0.016
+
+  hand 2: 970 pairs of neighbouring lines, 819 pairs two apart
+   manuscript, neighbouring lines
+      distance above the deals, in sd: beginning -1.6 (0.352 against 0.359); closing glyph -0.6 (0.331 against 0.334); final y +0.7 (0.214 against 0.210); number of e -0.8 (0.270 against 0.274); tall glyph +3.2 (0.342 against 0.327)
+      per pair, in sd of its own deals: the most changed part +1.134, the second +0.420, mean of all +0.018; correlation of the changes of two different parts +0.179
+   manuscript, lines two apart
+      distance above the deals, in sd: beginning -2.3 (0.351 against 0.363); closing glyph -0.2 (0.337 against 0.338); final y -0.6 (0.209 against 0.212); number of e +1.2 (0.286 against 0.280); tall glyph +2.9 (0.346 against 0.332)
+      per pair, in sd of its own deals: the most changed part +1.135, the second +0.438, mean of all +0.012; correlation of the changes of two different parts +0.163
+   control, words of the two lines dealt again (10 runs, mean ± sd)
+      distance above the deals, in sd: beginning +0.1 ± 1.1; closing glyph -0.5 ± 0.9; final y +0.2 ± 1.0; number of e -0.5 ± 0.7; tall glyph +0.1 ± 1.1
+      per pair, in sd of its own deals: the most changed part +1.106 ± 0.033, the second +0.429 ± 0.022, mean of all -0.001 ± 0.014; correlation of the changes of two different parts +0.162 ± 0.014
+   planted, ONE part of the upper line redrawn from another line of the hand in 50 % of its words (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +1.6 ± 1.6; closing glyph +1.3 ± 0.4; final y +0.3 ± 1.5; number of e +1.3 ± 0.7; tall glyph +1.1 ± 0.8
+      per pair, in sd of its own deals: the most changed part +1.210 ± 0.042, the second +0.475 ± 0.023, mean of all +0.038 ± 0.022; correlation of the changes of two different parts +0.122 ± 0.011
+   planted, ONE part of the upper line redrawn from another line of the hand in all its words (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +4.9 ± 0.6; closing glyph +5.1 ± 0.6; final y +3.2 ± 0.6; number of e +4.5 ± 1.4; tall glyph +4.4 ± 1.3
+      per pair, in sd of its own deals: the most changed part +1.502 ± 0.016, the second +0.597 ± 0.030, mean of all +0.150 ± 0.011; correlation of the changes of two different parts +0.073 ± 0.012
+   planted, the WHOLE upper line taken from elsewhere in the hand (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +7.4 ± 1.9; closing glyph +7.7 ± 0.7; final y +6.0 ± 0.4; number of e +10.4 ± 0.8; tall glyph +9.2 ± 1.1
+      per pair, in sd of its own deals: the most changed part +1.513 ± 0.041, the second +0.747 ± 0.031, mean of all +0.273 ± 0.026; correlation of the changes of two different parts +0.176 ± 0.020
+
+  hand 3: 843 pairs of neighbouring lines, 554 pairs two apart
+   manuscript, neighbouring lines
+      distance above the deals, in sd: beginning +1.4 (0.310 against 0.304); closing glyph -0.4 (0.335 against 0.336); final y +2.6 (0.206 against 0.193); number of e +1.4 (0.275 against 0.267); tall glyph +7.7 (0.349 against 0.313)
+      per pair, in sd of its own deals: the most changed part +1.281, the second +0.547, mean of all +0.092; correlation of the changes of two different parts +0.179
+   manuscript, lines two apart
+      distance above the deals, in sd: beginning +0.3 (0.314 against 0.312); closing glyph +0.8 (0.349 against 0.345); final y +2.2 (0.211 against 0.197); number of e +2.9 (0.289 against 0.273); tall glyph +5.8 (0.364 against 0.326)
+      per pair, in sd of its own deals: the most changed part +1.314, the second +0.574, mean of all +0.105; correlation of the changes of two different parts +0.142
+   control, words of the two lines dealt again (10 runs, mean ± sd)
+      distance above the deals, in sd: beginning +0.1 ± 0.9; closing glyph -0.1 ± 0.9; final y -0.0 ± 0.8; number of e +0.2 ± 1.2; tall glyph -0.2 ± 0.9
+      per pair, in sd of its own deals: the most changed part +1.143 ± 0.034, the second +0.445 ± 0.023, mean of all +0.002 ± 0.018; correlation of the changes of two different parts +0.128 ± 0.014
+   planted, ONE part of the upper line redrawn from another line of the hand in 50 % of its words (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +1.2 ± 1.1; closing glyph +1.9 ± 1.1; final y +1.7 ± 0.9; number of e +1.2 ± 1.5; tall glyph +2.0 ± 0.5
+      per pair, in sd of its own deals: the most changed part +1.270 ± 0.035, the second +0.504 ± 0.035, mean of all +0.055 ± 0.020; correlation of the changes of two different parts +0.089 ± 0.020
+   planted, ONE part of the upper line redrawn from another line of the hand in all its words (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +4.5 ± 0.8; closing glyph +5.2 ± 1.2; final y +3.1 ± 1.2; number of e +5.8 ± 1.2; tall glyph +5.5 ± 1.4
+      per pair, in sd of its own deals: the most changed part +1.587 ± 0.019, the second +0.633 ± 0.033, mean of all +0.176 ± 0.017; correlation of the changes of two different parts +0.046 ± 0.008
+   planted, the WHOLE upper line taken from elsewhere in the hand (5 runs, mean ± sd)
+      distance above the deals, in sd: beginning +8.5 ± 0.8; closing glyph +9.0 ± 0.5; final y +8.1 ± 1.1; number of e +12.7 ± 0.8; tall glyph +10.9 ± 1.3
+      per pair, in sd of its own deals: the most changed part +1.651 ± 0.029, the second +0.858 ± 0.018, mean of all +0.345 ± 0.013; correlation of the changes of two different parts +0.161 ± 0.016
+  (130 s)
+
+=== t7
+  a) single-glyph words inside lines between two longer words; bits per place for three readings (0 = no better than the common beginnings and ends); tables from pairs of longer words of the same hand
+
+  hand 1: 493 single-glyph words of 10481 (4.7%); 337 stand between two longer words: s 146 y 51 r 46 o 35 d 21 l 16 sh 8 t 4 cth 2 ch 2
+     glyph     n       end  first   last   best reading (lead over the next, in its standard errors)        labels permuted: end / first / last          glyph + next word is a word (chance) | word before + glyph is a word (chance)
+     s       146     +0.63  +0.47  -2.13   end with no word               (+0.8)   -0.35 ± 0.12 / -0.58 ± 0.17 / -2.36 ± 0.21   51% (13%) | 12% (11%)
+     y        51     +0.22  +1.20  -2.64   first glyph of the next word   (+3.2)   -0.39 ± 0.15 / -0.78 ± 0.30 / -4.69 ± 0.46   61% (32%) | 35% (29%)
+     r        46     +0.39  +2.27  +1.55   first glyph of the next word   (+1.8)   -0.12 ± 0.17 / -0.03 ± 0.34 / -4.68 ± 0.61   30% (7%) | 57% (7%)
+     o        35     +0.90  +1.60  -2.47   first glyph of the next word   (+1.9)   -0.06 ± 0.14 / -2.00 ± 0.51 / -3.35 ± 0.33   66% (32%) | 3% (7%)
+     d        21     +0.25  +0.99  -1.43   first glyph of the next word   (+1.0)   -0.23 ± 0.24 / -1.09 ± 0.64 / -1.15 ± 0.57   67% (24%) | 10% (7%)
+     l        16     +0.03  +1.47  +1.54   last glyph of the word before  (+0.1)   -0.26 ± 0.18 / +0.10 ± 0.39 / -4.38 ± 1.12   38% (32%) | 75% (6%)
+     after a lone y the next word begins: k 47% t 18% ch 14% d 8% o 4%   | after a longer word on -y: ch 18% d 18% q 15% o 14% k 8%   | second glyph of words on y-: k 34% t 29% ch 16% d 6% p 4%
+     after a lone s the next word begins: o 30% ch 26% a 24% sh 10% d 4%   | after a longer word on -s: ch 24% o 21% sh 15% y 8% a 7%   | second glyph of words on s-: o 42% a 39% ch 12% k 2% y 1%
+     after a lone l the next word begins: ch 44% sh 12% d 12% cth 12% o 12%   | after a longer word on -l: ch 26% d 23% o 16% sh 11% q 7%   | second glyph of words on l-: o 33% ch 20% k 12% sh 12% d 12%
+     planted, the same number of places for every glyph, 100 runs: mean bits end / first / last, and how often the planted reading wins
+       s: end with no word: +0.34 / -1.22 / -2.41, wins in 100; first glyph of the next word: +1.07 / +2.62 / -1.44, wins in 100; last glyph of the word before: +0.32 / -1.29 / +3.81, wins in 100
+       y: end with no word: +0.09 / -1.80 / -4.61, wins in 100; first glyph of the next word: +0.75 / +2.79 / -3.71, wins in 100; last glyph of the word before: +0.10 / -3.11 / +5.40, wins in 100
+       r: end with no word: +0.13 / -0.97 / -5.84, wins in 100; first glyph of the next word: too few such words in the text; last glyph of the word before: +0.10 / +2.46 / +4.68, wins in 100
+       o: end with no word: +0.31 / -1.46 / -3.04, wins in 100; first glyph of the next word: +1.33 / +2.95 / -1.89, wins in 100; last glyph of the word before: +0.34 / -1.09 / +6.63, wins in 100
+       d: end with no word: +0.31 / -2.26 / -1.34, wins in 100; first glyph of the next word: +0.83 / +3.72 / -0.63, wins in 100; last glyph of the word before: +0.25 / -2.64 / +2.96, wins in 100
+       l: end with no word: +0.04 / -0.85 / -5.80, wins in 98; first glyph of the next word: -0.09 / +1.88 / -0.84, wins in 99; last glyph of the word before: +0.05 / +1.74 / +4.21, wins in 100
+
+  hand 2: 272 single-glyph words of 10806 (2.5%); 187 stand between two longer words: s 49 y 45 r 34 o 27 l 22 sh 2 ch 2 d 2 p 1 k 1
+     glyph     n       end  first   last   best reading (lead over the next, in its standard errors)        labels permuted: end / first / last          glyph + next word is a word (chance) | word before + glyph is a word (chance)
+     s        49     +2.31  +2.12  +0.69   end with no word               (+0.7)   +0.06 ± 0.28 / -0.85 ± 0.47 / -2.03 ± 0.45   84% (22%) | 18% (7%)
+     y        45     +0.01  -0.30  -3.46   end with no word               (+0.6)   -1.01 ± 0.17 / -1.69 ± 0.35 / -6.23 ± 0.47   49% (28%) | 56% (23%)
+     r        34     +1.22  +1.87  -3.26   first glyph of the next word   (+2.6)   +0.06 ± 0.32 / -0.97 ± 0.63 / -5.10 ± 0.66   74% (18%) | 18% (5%)
+     o        27     +0.83  +0.05  -0.21   end with no word               (+1.2)   -0.13 ± 0.16 / -2.83 ± 0.66 / -1.58 ± 0.35   67% (31%) | 7% (6%)
+     l        22     +0.50  +1.58  -3.17   first glyph of the next word   (+5.0)   -0.15 ± 0.18 / -1.15 ± 0.58 / -4.96 ± 0.68   77% (31%) | 18% (5%)
+     after a lone y the next word begins: k 18% ch 13% t 13% q 13% o 11%   | after a longer word on -y: q 34% o 20% d 10% ch 9% l 7%   | second glyph of words on y-: k 38% t 36% ch 8% sh 6% p 5%
+     after a lone s the next word begins: a 86% ch 8% o 2% d 2% y 2%   | after a longer word on -s: a 35% o 27% ch 12% sh 11% q 4%   | second glyph of words on s-: a 52% o 37% ch 5% sh 4% k 2%
+     after a lone l the next word begins: sh 32% ch 27% k 18% o 14% a 5%   | after a longer word on -l: o 23% ch 20% sh 17% d 9% q 9%   | second glyph of words on l-: ch 35% k 17% o 16% sh 16% d 6%
+     planted, the same number of places for every glyph, 100 runs: mean bits end / first / last, and how often the planted reading wins
+       s: end with no word: +0.87 / +0.07 / -1.96, wins in 100; first glyph of the next word: +1.65 / +2.39 / -1.15, wins in 100; last glyph of the word before: +0.85 / -3.34 / +7.02, wins in 100
+       y: end with no word: +0.16 / -3.11 / -6.02, wins in 100; first glyph of the next word: +0.16 / +3.55 / -5.66, wins in 100; last glyph of the word before: +0.16 / -2.34 / +5.88, wins in 100
+       r: end with no word: +0.48 / -0.52 / -5.65, wins in 100; first glyph of the next word: +0.99 / +1.83 / -4.91, wins in 100; last glyph of the word before: +0.33 / -2.06 / +8.61, wins in 100
+       o: end with no word: +0.61 / -2.11 / -1.04, wins in 100; first glyph of the next word: +0.96 / +3.08 / -0.68, wins in 100; last glyph of the word before: +0.60 / -4.42 / +6.40, wins in 100
+       l: end with no word: +0.17 / -1.15 / -5.70, wins in 100; first glyph of the next word: +0.51 / +1.39 / -5.13, wins in 100; last glyph of the word before: +0.11 / -1.75 / +7.49, wins in 100
+
+  hand 3: 321 single-glyph words of 11703 (2.7%); 222 stand between two longer words: l 86 y 43 r 29 o 26 s 25 ch 3 sh 2 k 2 a 2 e 1
+     glyph     n       end  first   last   best reading (lead over the next, in its standard errors)        labels permuted: end / first / last          glyph + next word is a word (chance) | word before + glyph is a word (chance)
+     l        86     +0.70  +1.93  -1.31   first glyph of the next word   (+5.4)   +0.20 ± 0.09 / +0.12 ± 0.25 / -3.45 ± 0.45   60% (26%) | 33% (5%)
+     y        43     -0.03  -1.07  -4.94   end with no word               (+2.2)   -0.71 ± 0.18 / -0.88 ± 0.41 / -5.63 ± 0.46   42% (23%) | 30% (19%)
+     r        29     +1.20  +2.75  -1.21   first glyph of the next word   (+5.7)   -0.07 ± 0.19 / -0.64 ± 0.56 / -3.85 ± 0.81   66% (14%) | 31% (4%)
+     o        26     +0.20  +0.37  -2.95   first glyph of the next word   (+0.3)   -0.12 ± 0.25 / -2.06 ± 0.69 / -3.17 ± 0.42   62% (27%) | 0% (4%)
+     s        25     +1.53  +1.80  +0.10   first glyph of the next word   (+1.2)   -0.61 ± 0.35 / -0.77 ± 0.48 / -2.02 ± 0.70   80% (20%) | 20% (8%)
+     after a lone y the next word begins: ch 21% o 14% q 12% d 12% k 12%   | after a longer word on -y: q 32% o 22% ch 13% l 9% sh 5%   | second glyph of words on y-: k 33% t 27% ch 20% sh 10% p 4%
+     after a lone s the next word begins: a 76% o 12% ch 8% sh 4%   | after a longer word on -s: a 41% o 29% ch 9% q 7% sh 6%   | second glyph of words on s-: a 66% o 25% sh 4% k 2% ch 2%
+     after a lone l the next word begins: k 37% ch 23% o 14% l 8% sh 7%   | after a longer word on -l: ch 21% o 21% q 11% sh 11% k 10%   | second glyph of words on l-: k 48% ch 23% o 9% sh 6% a 4%
+     planted, the same number of places for every glyph, 100 runs: mean bits end / first / last, and how often the planted reading wins
+       l: end with no word: +0.15 / -1.31 / -5.93, wins in 100; first glyph of the next word: +0.86 / +2.19 / -4.38, wins in 100; last glyph of the word before: +0.10 / +0.92 / +6.73, wins in 100
+       y: end with no word: +0.16 / -2.57 / -5.95, wins in 100; first glyph of the next word: +0.11 / +3.14 / -6.07, wins in 100; last glyph of the word before: +0.19 / -3.88 / +5.73, wins in 100
+       r: end with no word: +0.36 / -0.97 / -5.68, wins in 100; first glyph of the next word: +1.05 / +2.18 / -3.92, wins in 100; last glyph of the word before: +0.29 / -2.93 / +8.48, wins in 100
+       o: end with no word: +0.83 / -1.27 / -2.64, wins in 100; first glyph of the next word: +0.62 / +3.21 / -2.94, wins in 100; last glyph of the word before: +0.94 / -0.61 / +8.15, wins in 100
+       s: end with no word: +0.69 / +0.05 / -2.30, wins in 98; first glyph of the next word: +1.48 / +2.33 / -1.04, wins in 100; last glyph of the word before: +0.64 / +1.50 / +5.59, wins in 100
+
+  b) which glyphs stand alone; against the last glyph, the first glyph and all glyphs of the longer words of the paragraph text (hands 1 to 3)
+     last glyph of a longer word: y 41% n 17% l 16% r 15% o 3% m 3% s 2% d 2% g 0%; first glyph of a longer word: o 21% ch 17% q 16% d 10% sh 9% a 5% y 4% l 4% k 4%
+     place                                      signs   distance (half the sum of the differences of shares; 0 = the same, 1 = nothing in common) to the last / first / all glyphs of words / lone glyphs of the text, in brackets what the same number of signs drawn from that very distribution gives; then n and q: seen (expected if drawn from the last, from the first glyphs)
+     single-glyph words in the text              1086   0.42 (0.03) / 0.66 (0.04) / 0.55 (0.05) / 0.00 (0.04); n 3 (188.5, 0.0); q 0 (0.0, 172.2); signs that are rare or absent in words 0; s 27% y 22% l 15% o 13% r 12% d 4% sh 2% g 1%
+     extra letter of the first word of a line    1735   0.67 (0.02) / 0.49 (0.03) / 0.52 (0.04) / 0.39 (0.03); n 0 (301.2, 0.0); q 137 (0.0, 275.1); signs that are rare or absent in words 0; y 22% s 19% d 17% t 9% o 9% q 8% sh 5% ch 4%
+     column of f49v                                26   0.62 (0.19) / 0.71 (0.27) / 0.50 (0.31) / 0.49 (0.22); n 0 (4.5, 0.0); q 0 (0.0, 4.1); signs that are rare or absent in words 4; y 19% e 15% p 12% o 12% r 12% @140; 12% k 8% s 4%
+     column of f66r                                34   0.75 (0.17) / 0.54 (0.23) / 0.53 (0.27) / 0.57 (0.20); n 0 (5.9, 0.0); q 0 (0.0, 5.4); signs that are rare or absent in words 4; o 15% p 15% y 12% d 12% x 9% s 6% sh 6% t 6%
+     column of f76r                                 9   0.71 (0.30) / 0.57 (0.45) / 0.60 (0.52) / 0.35 (0.33); n 0 (1.6, 0.0); q 1 (0.0, 1.4); signs that are rare or absent in words 0; s 33% d 11% q 11% o 11% l 11% k 11% r 11%
+     f57v, ring 1 (lone glyphs)                    21   0.64 (0.21) / 0.45 (0.30) / 0.43 (0.35) / 0.41 (0.24); n 0 (3.6, 0.0); q 0 (0.0, 3.3); signs that are rare or absent in words 2; o 19% v 10% y 10% d 10% l 10% s 10% r 10% g 5%
+     f57v, ring 3 (lone glyphs)                    11   0.75 (0.28) / 0.49 (0.40) / 0.48 (0.48) / 0.54 (0.31); n 0 (1.9, 0.0); q 0 (0.0, 1.7); signs that are rare or absent in words 2; o 18% d 9% l 9% s 9% y 9% k 9% x 9% ch 9%
+     f57v, ring 4 (lone glyphs)                    28   0.56 (0.18) / 0.62 (0.27) / 0.55 (0.29) / 0.43 (0.21); n 0 (4.9, 0.0); q 0 (0.0, 4.4); signs that are rare or absent in words 3; l 18% r 11% s 11% o 7% d 7% y 7% x 7% v 4%
+     f57v, ring 2 (the series)                     68   0.69 (0.12) / 0.71 (0.17) / 0.61 (0.20) / 0.65 (0.14); n 0 (11.8, 0.0); q 0 (0.0, 10.8); signs that are rare or absent in words 21; r 12% o 6% l 6% d 6% v 6% x 6% k 6% m 6%
+
+  c) f57v, 20 items 'glyphs + word' (data/f57v_polozky.tsv): the last glyph of the group as the last glyph of a word before
+     v | saly  o d | soefchees  p o | rkedam  sh | ofol  s y | daiir  a r | opaiin  d o l | shkeal  o k | sher  o d | okeeod  l o | lkeeol  s y | chedaiin  k | eeety  x | deeodal  ch | kedar  @172; | daiin  y | soeos  l g | sos  v r | okeey  s | aiin  v | daiin
+    table of hand 1, longer words, first glyph: rows with 30+ words: y(2663) l(1677) r(1440) n(1276) o(459) s(256) m(123) d(106); margin glyphs with a row: d l o r s y (11 lines)
+       bits added by the row of the own glyph, sum over the lines: +6.07; glyphs permuted -3.68 ± 3.75, p 0.004
+       the same lines read by the row of another glyph (each glyph given a random other row): -5.09 ± 2.92, as high as the own row in 0 of 5000
+       by glyph: d: 2 lines (s o) -3.33, own row is 8. of 8; l: 1 lines (sh) +0.11, own row is 5. of 8; o: 2 lines (r l) +6.29, own row is 1. of 8; r: 2 lines (o o) +0.65, own row is 3. of 8; s: 1 lines (a) +2.12, own row is 1. of 8; y: 3 lines (d ch s) +0.22, own row is 2. of 8
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +2.11 ± 2.50; seen at p < 0.05 in 47% of 300 runs
+       the same glyph as the torn-off first glyph of the word (hand 1): 13 items with a known first glyph, +0.74 bits per item; glyph + word stands in the text as a word in 4 of them
+    table of hands 1 to 3, longer words, first glyph: rows with 30+ words: y(11363) n(4763) l(4446) r(4324) o(761) s(623) d(374) m(244) e(71) k(63) t(46) a(32); margin glyphs with a row: d k l o r s y (13 lines)
+       bits added by the row of the own glyph, sum over the lines: +9.23; glyphs permuted -3.84 ± 3.44, p 0.000
+       the same lines read by the row of another glyph (each glyph given a random other row): -4.64 ± 3.95, as high as the own row in 0 of 5000
+       by glyph: d: 2 lines (s o) -0.65, own row is 7. of 12; k: 2 lines (sh e) +2.79, own row is 1. of 12; l: 1 lines (sh) +0.41, own row is 5. of 12; o: 2 lines (r l) +3.89, own row is 1. of 12; r: 2 lines (o o) +0.52, own row is 2. of 12; s: 1 lines (a) +2.21, own row is 1. of 12; y: 3 lines (d ch s) +0.06, own row is 5. of 12
+       power: beginnings drawn from the row of the glyph planted into these lines: sum +3.82 ± 3.20; seen at p < 0.05 in 81% of 300 runs
+       the same glyph as the torn-off first glyph of the word (hands 1 to 3): 15 items with a known first glyph, +0.27 bits per item; glyph + word stands in the text as a word in 4 of them
+
+  d) f57v, neighbouring glyphs of a group before a word: how common the pair is as (last glyph, first glyph) of neighbouring words, as neighbours inside a word, as the first two and the last two glyphs of a word (hands 1 to 3; lift = seen / expected from the two glyphs apart)
+     o d (x2): across a space 108 of 761 words on -o, lift 1.61, 38. of 268 kinds of border, 0.40% of all borders; inside a word 1802, lift 1.24; words beginning od 0.69%; words ending od 0.57%
+     p o (x1): across a space 3 of 20 words on -p, lift 0.77, 168. of 268 kinds of border, 0.01% of all borders; inside a word 210, lift 1.36; words beginning po 0.55%; words ending po 0.01%  [too rare as an end or a beginning to count]
+     s y (x2): across a space 33 of 623 words on -s, lift 1.74, 68. of 268 kinds of border, 0.12% of all borders; inside a word 92, lift 0.70; words beginning sy 0.02%; words ending sy 0.18%
+     a r (x1): across a space 2 of 32 words on -a, lift 6.85, 180. of 268 kinds of border, 0.01% of all borders; inside a word 2690, lift 4.24; words beginning ar 0.41%; words ending ar 6.74%  [too rare as an end or a beginning to count]
+     d o (x1): across a space 77 of 374 words on -d, lift 0.93, 47. of 268 kinds of border, 0.28% of all borders; inside a word 417, lift 0.30; words beginning do 0.94%; words ending do 0.04%
+     o l (x1): across a space 102 of 761 words on -o, lift 3.34, 40. of 268 kinds of border, 0.37% of all borders; inside a word 4926, lift 3.51; words beginning ol 3.23%; words ending ol 9.01%
+     o k (x1): across a space 76 of 761 words on -o, lift 3.01, 48. of 268 kinds of border, 0.28% of all borders; inside a word 5298, lift 3.83; words beginning ok 6.65%; words ending ok 0.09%
+     l o (x1): across a space 870 of 4446 words on -l, lift 0.88, 10. of 268 kinds of border, 3.20% of all borders; inside a word 476, lift 0.95; words beginning lo 0.50%; words ending lo 0.09%
+     l g (x1): across a space 1 of 4446 words on -l, lift 6.12, 200. of 268 kinds of border, 0.00% of all borders; inside a word 12, lift 3.66; words beginning lg 0.00%; words ending lg 0.04%  [too rare as an end or a beginning to count]
+     v r (x1): across a space 0 of 0 words on -v, lift 89.09, never a border; inside a word 0, lift 6.37; words beginning vr 0.00%; words ending vr 0.00%  [too rare as an end or a beginning to count]
+     across a space: mean log2 lift of the 8 pairs of common glyphs +0.75; the second glyphs shuffled among the pairs -0.04 ± 0.36, as high in 13 of 2000
+     inside a word: mean log2 lift of the 8 pairs of common glyphs +0.19; the second glyphs shuffled among the pairs -1.54 ± 0.95, as high in 76 of 2000
+     the 6 different pairs together are 4.7% of all borders between longer words; as many kinds of border picked at random 2.2% ± 2.9%; the commonest 6 kinds 39.3%
+     glyphs of the groups: o 6 v 3 d 3 s 3 y 3 l 3 r 2 k 2 p 1 sh 1 a 1 x 1 ch 1 @172; 1 g 1; n among them 0, expected if drawn from the last glyphs of words 5.6
+  (16 s)

@@ -1,0 +1,9 @@
+latin_aegidius_corboliensis_medicaminum_a: Voynich B decoded
+latin_aegidius_corboliensis_medicaminum_b: real text, 62% of letter tokens systematically wrong (15 letters permuted)
+latin_aegidius_corboliensis_medicaminum_c: real text, 49% of letter tokens systematically wrong (9 letters permuted)
+judeoarabic_maimonides_guide_a: real text, 43% of letter tokens systematically wrong (10 letters permuted)
+judeoarabic_maimonides_guide_b: Voynich B decoded
+judeoarabic_maimonides_guide_c: real text, 63% of letter tokens systematically wrong (17 letters permuted)
+arabic_abu_bakr_baytar_kamil_sinaatayn_a: real text, 42% of letter tokens systematically wrong (18 letters permuted)
+arabic_abu_bakr_baytar_kamil_sinaatayn_b: Voynich B decoded
+arabic_abu_bakr_baytar_kamil_sinaatayn_c: real text, 60% of letter tokens systematically wrong (23 letters permuted)

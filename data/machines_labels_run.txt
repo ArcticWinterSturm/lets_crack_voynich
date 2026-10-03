@@ -1,0 +1,529 @@
+
+== LABELS: 918 labels of two glyphs or more (the first word of each); 391 fit front + e + back exactly
+   labels by section, hand and kind: A/4/plain 37, A/4/diagram 1, A/4/star 71, B/2/figure 62, B/2/tube or water 47, C/1/plain 5, C/4/plain 149, C/4/diagram 5, H/1/plain 2, H/1/plant 1, H/1/other 1, H/3/plant 1, H/5/plant 1, P/1/vessel 36, P/1/plant part 188, T/3/other 1, T/5/plain 16, T/5/other 1, Z/4/zodiac figure 293
+   first glyph of a label: o 62.9%  d 9.4%  y 7.7%  ch 5.7%  s 4.5%  a 2.0%  sh 1.4%  q 1.2%  k 1.0%  r 1.0%  l 1.0%  t 0.8%
+
+   hand 1: 233 labels against 10404 words of text in 1435 lines (paragraphs)
+     divergence of the label from each place in the text, bits (in brackets what two samples of that place differ by); * marks the nearest
+                                        first glyph             beginning           front piece            count of e            back piece            last glyph
+     first word of a line            0.252 (0.026)         0.178 (0.009)         0.429 (0.092)         0.021 (0.006)         0.288 (0.054)         0.125 (0.025) 
+     inside a line                   0.251 (0.036)         0.201 (0.009)         0.331 (0.098)         0.030 (0.005)         0.242 (0.066)         0.074 (0.024) 
+     last word of a line             0.216 (0.034)*        0.169 (0.009)*        0.291 (0.078)*        0.006 (0.005)*        0.195 (0.070)*        0.070 (0.020) 
+     after -y                        0.279 (0.033)         0.224 (0.009)         0.355 (0.102)         0.024 (0.005)         0.229 (0.064)         0.056 (0.027)*
+     after -n                        0.274 (0.030)         0.194 (0.010)         0.346 (0.092)         0.014 (0.005)         0.216 (0.066)         0.059 (0.025) 
+     after -l                        0.241 (0.036)         0.180 (0.008)         0.315 (0.085)         0.021 (0.005)         0.247 (0.061)         0.078 (0.020) 
+     after -r                        0.241 (0.031)         0.174 (0.010)         0.324 (0.089)         0.025 (0.006)         0.228 (0.064)         0.061 (0.022) 
+     after another glyph             0.242 (0.034)         0.201 (0.009)         0.334 (0.096)         0.022 (0.004)         0.248 (0.068)         0.059 (0.022) 
+     beginning of the labels: o 54%  - 19%  d 11%  s 10%  y 6%  q 0%
+        first word of a line   o 18%  - 32%  d 15%  s 6%  y 15%  q 0%
+        inside a line          o 16%  - 52%  d 13%  s 4%  y 5%  q 0%
+        last word of a line    o 15%  - 41%  d 27%  s 6%  y 5%  q 0%
+     count of e of the labels: - 90%  e 8%  ee 2%  eee 0%
+        first word of a line   - 81%  e 12%  ee 6%  eee 1%
+        inside a line          - 77%  e 16%  ee 6%  eee 1%
+        last word of a line    - 92%  e 6%  ee 2%  eee 0%
+     back piece of the labels: y 12%  ol 9%  or 7%  dy 6%  ar 6%  am 6%  al 5%  ary 5%
+        first word of a line   y 19%  ol 13%  or 17%  dy 1%  ar 4%  am 0%  al 1%  ary 0%
+        inside a line          y 25%  ol 16%  or 9%  dy 1%  ar 4%  am 1%  al 3%  ary 0%
+        last word of a line    y 19%  ol 4%  or 3%  dy 4%  ar 5%  am 6%  al 5%  ary 1%
+     the seam: beginnings before a tall glyph (120 labels); a row of the table per closing glyph of the word before
+                                 o     -    qo     y     q     d      n   divergence from the labels (floor)
+        labels                 80%    8%    0%   10%    1%    0%    120
+        after -y               27%   35%   28%    8%    1%    0%   1089   0.306 (0.016)
+        start of a line        18%   43%   27%   12%    0%    0%    632   0.394 (0.010)
+        after -l               45%   19%   22%   12%    0%    1%    356   0.185 (0.017)
+        after -n               45%    8%   28%   17%    1%    0%    317   0.193 (0.014)
+        after -r               52%    9%   18%   21%    0%    0%    301   0.150 (0.015)
+        after -o               11%   66%   15%    8%    0%    0%    178   0.492 (0.010)
+        after -s               50%    7%    7%   33%    3%    0%     60   0.127 (0.026)
+        nearest rows: after -s (+0.101), after -r (+0.136), after -l (+0.168)
+
+   hand 2: 109 labels against 10772 words of text in 1204 lines (paragraphs)
+     divergence of the label from each place in the text, bits (in brackets what two samples of that place differ by); * marks the nearest
+                                        first glyph             beginning           front piece            count of e            back piece            last glyph
+     first word of a line            0.390 (0.045)         0.365 (0.020)         0.513 (0.141)         0.066 (0.010)         0.221 (0.087)         0.068 (0.025) 
+     inside a line                   0.356 (0.054)         0.288 (0.018)         0.430 (0.141)         0.061 (0.011)         0.217 (0.079)         0.062 (0.040)*
+     last word of a line             0.250 (0.051)*        0.196 (0.021)*        0.342 (0.112)*        0.011 (0.011)*        0.254 (0.117)         0.134 (0.029) 
+     after -y                        0.332 (0.052)         0.297 (0.021)         0.431 (0.137)         0.049 (0.011)         0.196 (0.085)*        0.057 (0.032) 
+     after -n                        0.326 (0.043)         0.230 (0.019)         0.405 (0.114)         0.044 (0.009)         0.237 (0.088)         0.064 (0.038) 
+     after -l                        0.359 (0.051)         0.297 (0.017)         0.463 (0.110)         0.068 (0.008)         0.212 (0.086)         0.059 (0.027) 
+     after -r                        0.418 (0.044)         0.314 (0.017)         0.468 (0.112)         0.028 (0.011)         0.256 (0.098)         0.089 (0.039) 
+     after another glyph             0.390 (0.056)         0.328 (0.020)         0.469 (0.136)         0.020 (0.010)         0.298 (0.102)         0.114 (0.039) 
+     beginning of the labels: o 64%  d 19%  s 6%  - 6%  qo 3%  y 3%
+        first word of a line   o 9%  d 14%  s 14%  - 31%  qo 19%  y 12%
+        inside a line          o 23%  d 7%  s 2%  - 43%  qo 20%  y 4%
+        last word of a line    o 29%  d 13%  s 3%  - 40%  qo 12%  y 4%
+     count of e of the labels: - 84%  e 11%  ee 5%
+        first word of a line   - 60%  e 27%  ee 12%
+        inside a line          - 62%  e 27%  ee 11%
+        last word of a line    - 82%  e 14%  ee 4%
+     back piece of the labels: dy 22%  al 15%  y 13%  ol 10%  ar 5%  oly 5%  ary 4%  aiin 4%
+        first word of a line   dy 24%  al 3%  y 15%  ol 9%  ar 8%  oly 0%  ary 0%  aiin 11%
+        inside a line          dy 26%  al 6%  y 21%  ol 5%  ar 8%  oly 0%  ary 0%  aiin 8%
+        last word of a line    dy 17%  al 6%  y 17%  ol 3%  ar 4%  oly 1%  ary 2%  aiin 6%
+     the seam: beginnings before a tall glyph (58 labels); a row of the table per closing glyph of the word before
+                                qo     o     -     y     s     d      n   divergence from the labels (floor)
+        labels                  5%   90%    2%    3%    0%    0%     58
+        after -y               57%   25%   12%    5%    0%    0%   2277   0.401 (0.025)
+        start of a line        34%    7%   45%   14%    0%    0%    559   0.632 (0.022)
+        after -n               15%   66%    2%   16%    0%    0%    390   0.084 (0.027)
+        after -l               25%   30%   39%    6%    0%    0%    386   0.344 (0.018)
+        after -r               19%   56%    7%   18%    0%    0%    274   0.127 (0.021)
+        after -d               48%   32%    4%   16%    0%    0%     56   0.328 (0.020)
+        nearest rows: after -n (+0.057), after -r (+0.105), after -d (+0.308)
+
+   hand 4: 556 labels against 2719 words of text in 214 lines (paragraphs, circles and rays)
+     divergence of the label from each place in the text, bits (in brackets what two samples of that place differ by); * marks the nearest
+                                        first glyph             beginning           front piece            count of e            back piece            last glyph
+     first word of a line            0.129 (0.019)         0.063 (0.009)         0.221 (0.072)         0.029 (0.005)         0.206 (0.048)         0.092 (0.018) 
+     inside a line                   0.139 (0.014)         0.118 (0.004)         0.192 (0.041)         0.014 (0.002)         0.114 (0.031)         0.047 (0.011) 
+     last word of a line             0.165 (0.027)         0.111 (0.011)         0.253 (0.051)         0.021 (0.005)         0.141 (0.061)         0.049 (0.021)*
+     after -y                        0.137 (0.011)         0.104 (0.004)         0.207 (0.036)         0.023 (0.002)         0.106 (0.027)         0.048 (0.012) 
+     after -n                        0.094 (0.019)*        0.054 (0.010)*        0.192 (0.052)*        0.017 (0.005)         0.132 (0.041)         0.048 (0.018) 
+     after -l                        0.165 (0.016)         0.135 (0.004)         0.235 (0.039)         0.003 (0.002)*        0.140 (0.033)         0.048 (0.011) 
+     after -r                        0.193 (0.013)         0.138 (0.005)         0.243 (0.034)         0.005 (0.003)         0.107 (0.034)*        0.044 (0.014) 
+     after another glyph             0.189 (0.016)         0.143 (0.005)         0.240 (0.033)         0.007 (0.002)         0.146 (0.032)         0.048 (0.012) 
+     beginning of the labels: o 68%  - 14%  y 9%  d 7%  s 2%  qo 1%
+        first word of a line   o 43%  - 19%  y 12%  d 14%  s 8%  qo 3%
+        inside a line          o 36%  - 44%  y 5%  d 8%  s 3%  qo 3%
+        last word of a line    o 36%  - 34%  y 4%  d 17%  s 5%  qo 3%
+     count of e of the labels: - 76%  e 13%  ee 9%  eee 2%
+        first word of a line   - 59%  e 23%  ee 16%  eee 2%
+        inside a line          - 65%  e 20%  ee 13%  eee 1%
+        last word of a line    - 86%  e 7%  ee 6%  eee 1%
+     back piece of the labels: y 14%  dy 12%  ar 11%  al 8%  aiin 6%  ody 5%  am 5%  ol 4%
+        first word of a line   y 22%  dy 2%  ar 9%  al 5%  aiin 9%  ody 6%  am 1%  ol 8%
+        inside a line          y 21%  dy 6%  ar 10%  al 9%  aiin 8%  ody 5%  am 1%  ol 6%
+        last word of a line    y 20%  dy 7%  ar 9%  al 8%  aiin 5%  ody 1%  am 11%  ol 3%
+     the seam: beginnings before a tall glyph (361 labels); a row of the table per closing glyph of the word before
+                                 o     -     y    qo     d     q      n   divergence from the labels (floor)
+        labels                 84%    1%   14%    1%    0%    0%    361
+        after -y               72%   11%    8%    8%    0%    0%    418   0.072 (0.005)
+        start of a line        63%   19%   13%    5%    1%    0%    124   0.102 (0.012)
+        after -l               74%   10%    9%    7%    0%    0%    123   0.071 (0.011)
+        after -r               78%    2%   18%    3%    0%    0%    114   0.014 (0.011)
+        after -n               83%    2%   12%    3%    0%    1%    103   0.024 (0.013)
+        after -s               86%    4%    9%    2%    0%    0%     57   0.037 (0.029)
+        after -o               31%   48%   12%   10%    0%    0%     52   0.353 (0.020)
+        nearest rows: after -r (+0.003), after -s (+0.008), after -n (+0.010)
+
+   what the first glyph of a label says, bits above the first glyphs shuffled (labels with a rare first glyph count as 'other'; 300 shuffles)
+     the first glyph of a label carries 1.86 bits; the first glyph of a word inside a line of the text 2.25 bits
+     shuffled inside the page:
+     the kind of thing (912 labels)                              0.146 bits, shuffled  0.141, above +0.005 ( +1.1 sd, p 0.127)
+        planted                                                  0.408 bits, shuffled  0.350, above +0.059 (+11.5 sd, p 0.000)
+     the third of the page it stands in (order of the transliteration) (912 labels)  0.014 bits, shuffled  0.010, above +0.005 ( +1.2 sd, p 0.117)
+        planted                                                  0.173 bits, shuffled  0.009, above +0.165 (+47.2 sd, p 0.000)
+     the quarter of the ring (clock position) (408 labels)       0.054 bits, shuffled  0.044, above +0.011 ( +0.8 sd, p 0.200)
+        planted                                                  0.356 bits, shuffled  0.038, above +0.318 (+25.0 sd, p 0.000)
+     opens a ring or goes on in it (zodiac) (293 labels)         0.029 bits, shuffled  0.015, above +0.014 ( +1.8 sd, p 0.057)
+        planted                                                  0.103 bits, shuffled  0.013, above +0.090 (+15.7 sd, p 0.000)
+     its own tall glyph (912 labels)                             0.372 bits, shuffled  0.039, above +0.333 (+47.7 sd, p 0.000)
+        planted                                                  0.332 bits, shuffled  0.035, above +0.297 (+49.3 sd, p 0.000)
+     its own count of e (912 labels)                             0.032 bits, shuffled  0.019, above +0.013 ( +2.5 sd, p 0.017)
+        planted                                                  0.117 bits, shuffled  0.017, above +0.101 (+19.7 sd, p 0.000)
+     its own back piece (912 labels)                             0.236 bits, shuffled  0.204, above +0.032 ( +1.9 sd, p 0.047)
+        planted                                                  0.448 bits, shuffled  0.202, above +0.246 (+16.5 sd, p 0.000)
+     its own last glyph (912 labels)                             0.092 bits, shuffled  0.078, above +0.014 ( +1.3 sd, p 0.100)
+        planted                                                  0.212 bits, shuffled  0.078, above +0.134 (+14.4 sd, p 0.000)
+     shuffled inside the section and hand:
+     the kind of thing (915 labels)                              0.147 bits, shuffled  0.133, above +0.014 ( +2.6 sd, p 0.007)
+        planted                                                  0.422 bits, shuffled  0.338, above +0.084 (+13.5 sd, p 0.000)
+     the third of the page it stands in (order of the transliteration) (915 labels)  0.014 bits, shuffled  0.009, above +0.005 ( +1.2 sd, p 0.123)
+        planted                                                  0.224 bits, shuffled  0.010, above +0.214 (+52.6 sd, p 0.000)
+     the quarter of the ring (clock position) (408 labels)       0.054 bits, shuffled  0.044, above +0.010 ( +0.8 sd, p 0.187)
+        planted                                                  0.374 bits, shuffled  0.045, above +0.329 (+22.8 sd, p 0.000)
+     opens a ring or goes on in it (zodiac) (293 labels)         0.029 bits, shuffled  0.015, above +0.014 ( +1.8 sd, p 0.063)
+        planted                                                  0.103 bits, shuffled  0.013, above +0.090 (+15.6 sd, p 0.000)
+     the commonest back piece of the text of its page (887 labels)  0.071 bits, shuffled  0.049, above +0.022 ( +3.1 sd, p 0.003)
+        planted                                                  0.235 bits, shuffled  0.123, above +0.112 (+10.9 sd, p 0.000)
+     its own tall glyph (915 labels)                             0.373 bits, shuffled  0.035, above +0.338 (+48.8 sd, p 0.000)
+        planted                                                  0.276 bits, shuffled  0.035, above +0.241 (+36.7 sd, p 0.000)
+     its own count of e (915 labels)                             0.032 bits, shuffled  0.017, above +0.015 ( +2.8 sd, p 0.017)
+        planted                                                  0.114 bits, shuffled  0.016, above +0.098 (+22.9 sd, p 0.000)
+     its own back piece (915 labels)                             0.234 bits, shuffled  0.200, above +0.034 ( +2.3 sd, p 0.013)
+        planted                                                  0.479 bits, shuffled  0.208, above +0.271 (+18.5 sd, p 0.000)
+     its own last glyph (915 labels)                             0.091 bits, shuffled  0.077, above +0.014 ( +1.4 sd, p 0.087)
+        planted                                                  0.240 bits, shuffled  0.074, above +0.166 (+16.0 sd, p 0.000)
+     for comparison, words inside the lines of hand 1: own tall glyph  0.355 bits, shuffled  0.007, above +0.348 (+237.7 sd, p 0.000)
+     for comparison, words inside the lines of hand 1: own count of e  0.050 bits, shuffled  0.004, above +0.046 (+59.0 sd, p 0.000)
+     for comparison, words inside the lines of hand 1: own back piece  0.296 bits, shuffled  0.037, above +0.259 (+88.2 sd, p 0.000)
+     for comparison, words inside the lines of hand 2: own tall glyph  0.258 bits, shuffled  0.005, above +0.253 (+469.3 sd, p 0.000)
+     for comparison, words inside the lines of hand 2: own count of e  0.088 bits, shuffled  0.004, above +0.084 (+91.2 sd, p 0.000)
+     for comparison, words inside the lines of hand 2: own back piece  0.252 bits, shuffled  0.028, above +0.224 (+116.2 sd, p 0.000)
+     the label before it (pairs of labels that follow each other on a page with no text between):
+     last glyph of the label before -> first glyph (762 pairs)   0.130 bits, shuffled  0.095, above +0.035 ( +3.2 sd, p 0.000)
+        planted                                                  0.249 bits, shuffled  0.088, above +0.161 (+16.2 sd, p 0.000)
+     first glyph of the label before -> first glyph (762 pairs)  0.062 bits, shuffled  0.078, above -0.016 ( -1.1 sd, p 0.857)
+        planted                                                  0.248 bits, shuffled  0.060, above +0.187 (+16.0 sd, p 0.000)
+     back piece of the label before -> first glyph (762 pairs)   0.242 bits, shuffled  0.223, above +0.019 ( +1.0 sd, p 0.160)
+        planted                                                  0.566 bits, shuffled  0.226, above +0.340 (+22.1 sd, p 0.000)
+     for comparison, the text of hand 1: last glyph -> first glyph of the next word  0.168 bits, shuffled  0.033, above +0.135 (+63.4 sd, p 0.000)
+     for comparison, the text of hand 2: last glyph -> first glyph of the next word  0.286 bits, shuffled  0.026, above +0.261 (+162.6 sd, p 0.000)
+     the page as a setting: do the labels of one page share the first glyph?
+     page -> first glyph of its labels, shuffled inside the section  0.394 bits, shuffled  0.313, above +0.081 ( +5.8 sd, p 0.000)
+        planted                                                  0.569 bits, shuffled  0.283, above +0.286 (+21.2 sd, p 0.000)
+     sheet -> first glyph of its labels, shuffled inside the section  0.196 bits, shuffled  0.164, above +0.032 ( +3.2 sd, p 0.000)
+     page -> beginning of its labels, shuffled inside the section  0.347 bits, shuffled  0.267, above +0.081 ( +6.4 sd, p 0.000)
+     sheet -> beginning of its labels, shuffled inside the section  0.183 bits, shuffled  0.157, above +0.026 ( +2.9 sd, p 0.003)
+     page -> back piece of its labels, shuffled inside the section  1.155 bits, shuffled  1.090, above +0.065 ( +2.9 sd, p 0.000)
+     sheet -> back piece of its labels, shuffled inside the section  0.522 bits, shuffled  0.506, above +0.016 ( +1.0 sd, p 0.177)
+     page -> count of e of its labels, shuffled inside the section  0.188 bits, shuffled  0.136, above +0.052 ( +5.5 sd, p 0.000)
+     sheet -> count of e of its labels, shuffled inside the section  0.100 bits, shuffled  0.075, above +0.025 ( +4.0 sd, p 0.003)
+     pairs of labels of one page with the same first glyph: 47.4% over 43 pages with five labels or more
+        the same labels dealt to the pages of their section at random: 43.8% (sd 1.0%), as high in 1 of 300
+     for comparison, page -> first glyph of the words of the text, hand 1  0.139 bits, shuffled  0.057, above +0.082 (+30.4 sd, p 0.000)
+     for comparison, page -> first glyph of the words of the text, hand 2  0.108 bits, shuffled  0.057, above +0.051 (+40.9 sd, p 0.000)
+
+== SHEETS: how often each part of the word turns
+   bits a unit knows about the part beyond the unit above it (above the part shuffled inside that larger unit); in brackets the spread of the shuffles
+
+   hand 1: 10481 words in 10 quires, 27 sheets, 112 pages, 227 paragraphs, 1477 lines
+                     bits of the part             quire             sheet              page         paragraph              line    all levels
+     beginning                   2.15    +0.030 (0.000)    +0.038 (0.001)    +0.025 (0.003)    +0.006 (0.002)    +0.009 (0.006)         0.107
+     front piece                 4.68    +0.087 (0.002)    +0.071 (0.003)    +0.047 (0.004)    +0.025 (0.004)    +0.036 (0.007)         0.266
+     count of e                  0.95    +0.063 (0.001)    +0.012 (0.001)    +0.014 (0.001)    +0.006 (0.001)    +0.014 (0.004)         0.109
+     back piece                  3.94    +0.055 (0.002)    +0.055 (0.003)    +0.061 (0.003)    +0.024 (0.003)    +0.025 (0.005)         0.220
+     whole word                  9.64    +0.163 (0.007)    +0.070 (0.005)    +0.047 (0.004)    +0.013 (0.003)    +0.013 (0.003)         0.306
+
+   hand 2: 10806 words in 6 quires, 11 sheets, 46 pages, 169 paragraphs, 1228 lines
+                     bits of the part             quire             sheet              page         paragraph              line    all levels
+     beginning                   2.18    +0.039 (0.000)    +0.022 (0.001)    +0.019 (0.001)    +0.017 (0.003)    -0.005 (0.006)         0.093
+     front piece                 4.45    +0.082 (0.002)    +0.035 (0.001)    +0.044 (0.003)    +0.038 (0.005)    +0.020 (0.006)         0.218
+     count of e                  1.29    +0.033 (0.000)    +0.005 (0.000)    +0.014 (0.001)    +0.014 (0.001)    +0.013 (0.003)         0.080
+     back piece                  3.66    +0.107 (0.001)    +0.024 (0.001)    +0.036 (0.002)    +0.043 (0.004)    +0.025 (0.008)         0.235
+     whole word                  9.12    +0.258 (0.007)    +0.059 (0.003)    +0.078 (0.004)    +0.041 (0.005)    +0.013 (0.003)         0.449
+
+   hand 3: 11703 words in 3 quires, 8 sheets, 31 pages, 294 paragraphs, 1186 lines
+                     bits of the part             quire             sheet              page         paragraph              line    all levels
+     beginning                   1.95    +0.006 (0.000)    +0.013 (0.000)    +0.015 (0.001)    +0.021 (0.003)    +0.013 (0.003)         0.067
+     front piece                 4.38    +0.019 (0.001)    +0.060 (0.002)    +0.040 (0.002)    +0.064 (0.002)    +0.033 (0.004)         0.216
+     count of e                  1.36    +0.015 (0.000)    +0.012 (0.000)    +0.012 (0.001)    +0.023 (0.002)    +0.007 (0.004)         0.069
+     back piece                  3.93    +0.031 (0.001)    +0.070 (0.001)    +0.036 (0.002)    +0.056 (0.005)    +0.019 (0.006)         0.212
+     whole word                  9.86    +0.073 (0.005)    +0.127 (0.003)    +0.061 (0.004)    +0.039 (0.006)    +0.005 (0.002)         0.305
+
+   hand 123: 32990 words in 19 quires, 46 sheets, 189 pages, 690 paragraphs, 3891 lines
+                     bits of the part             quire             sheet              page         paragraph              line    all levels
+     beginning                   2.12    +0.024 (0.000)    +0.024 (0.000)    +0.019 (0.001)    +0.016 (0.001)    +0.004 (0.003)         0.087
+     front piece                 4.61    +0.061 (0.001)    +0.055 (0.001)    +0.044 (0.002)    +0.041 (0.002)    +0.031 (0.004)         0.232
+     count of e                  1.23    +0.036 (0.000)    +0.010 (0.000)    +0.013 (0.001)    +0.014 (0.001)    +0.012 (0.002)         0.086
+     back piece                  3.99    +0.064 (0.001)    +0.049 (0.001)    +0.045 (0.002)    +0.042 (0.002)    +0.025 (0.002)         0.225
+     whole word                 10.16    +0.162 (0.003)    +0.087 (0.002)    +0.063 (0.003)    +0.031 (0.003)    +0.011 (0.002)         0.354
+
+   controls on the back piece, hands 1 to 3
+     shuffled inside the hand                       -0.000   -0.000   -0.001   -0.001   -0.003   (quire, sheet, page, paragraph, line)
+     planted: a fifth of the words take the    +0.041   +0.099   -0.002   -0.003   +0.001   (sheet planted)
+     planted: a fifth of the words take the    +0.007   +0.011   +0.046   +0.096   -0.001   (paragraph planted)
+
+   is the favour of a sheet the same row of back pieces turned, another disc, or other weights on the same disc?
+     rank: mean rank correlation of the shares of two sheets; top: pairs of sheets with the same commonest piece;
+     placed / sorted: half the summed difference of the shares of two sheets with the pieces in place / with the shares sorted by size; bits: sheet -> piece
+                                                             rank     top   placed   sorted    bits
+     hand 1, back piece, 20 sheets of 300 words or more      0.73     65%    0.209    0.131   0.195
+        the pieces dealt to the sheets at random             0.85    100%    0.095    0.066   0.088
+        planted: disc turned to a random place per sheet     0.07      6%    0.490    0.069   0.538
+        planted: disc turned by one place or none            0.62     32%    0.249    0.075   0.204
+        planted: another disc per sheet (pieces exchanged)    0.00      6%    0.518    0.065   0.611
+        planted: four pieces of the disc exchanged           0.55     72%    0.251    0.070   0.220
+        planted: same disc, own weights per sheet            0.69     72%    0.244    0.145   0.148
+     hand 1, front piece, 20 sheets of 300 words or more     0.63     58%    0.212    0.126   0.304
+     hand 1, count of e, 20 sheets of 300 words or more      0.96    100%    0.147    0.147   0.083
+     hand 2, back piece, 11 sheets of 300 words or more      0.68     67%    0.222    0.132   0.165
+        the pieces dealt to the sheets at random             0.93    100%    0.075    0.060   0.035
+        planted: disc turned to a random place per sheet    -0.07      4%    0.583    0.049   0.707
+        planted: disc turned by one place or none            0.65     29%    0.262    0.047   0.265
+        planted: another disc per sheet (pieces exchanged)   -0.04      0%    0.563    0.056   0.663
+        planted: four pieces of the disc exchanged           0.65     65%    0.225    0.042   0.222
+        planted: same disc, own weights per sheet            0.67     44%    0.245    0.141   0.134
+     hand 2, front piece, 11 sheets of 300 words or more     0.72     18%    0.211    0.079   0.182
+     hand 2, count of e, 11 sheets of 300 words or more      1.00    100%    0.157    0.157   0.040
+     hand 3, back piece, 8 sheets of 300 words or more       0.75     39%    0.198    0.105   0.132
+        the pieces dealt to the sheets at random             0.92     75%    0.058    0.046   0.031
+        planted: disc turned to a random place per sheet    -0.03      7%    0.492    0.042   0.445
+        planted: disc turned by one place or none            0.64     18%    0.201    0.045   0.161
+        planted: another disc per sheet (pieces exchanged)    0.04      4%    0.452    0.048   0.432
+        planted: four pieces of the disc exchanged           0.40     54%    0.253    0.039   0.246
+        planted: same disc, own weights per sheet            0.73     39%    0.218    0.110   0.094
+     hand 3, front piece, 8 sheets of 300 words or more      0.85     57%    0.148    0.087   0.124
+     hand 3, count of e, 8 sheets of 300 words or more       1.00    100%    0.129    0.129   0.029
+
+   are the hands the same machine with another set of discs? half the summed difference of the shares, pieces in place / shares sorted by size
+                                                      front piece          count of e          back piece
+     hand 1 against hand 2                          0.291 / 0.179       0.161 / 0.161       0.383 / 0.107
+     hand 1 against hand 3                          0.320 / 0.102       0.153 / 0.153       0.330 / 0.091
+     hand 2 against hand 3                          0.180 / 0.119       0.050 / 0.050       0.140 / 0.122
+     hand 1, odd pages against even pages           0.070 / 0.043       0.015 / 0.015       0.045 / 0.032
+     hand 2, odd pages against even pages           0.094 / 0.058       0.010 / 0.010       0.055 / 0.046
+     hand 3, odd pages against even pages           0.055 / 0.039       0.020 / 0.020       0.072 / 0.051
+
+   the same split on 63 real texts (one per language group): the last two letters of the word; blocks of 4400, 1100, 275, 70 and 10 words stand for the quire, sheet, page, paragraph and line
+     quire      median +0.030, 5 % +0.012, 95 % +0.082
+     sheet      median +0.049, 5 % +0.023, 95 % +0.105
+     page       median +0.070, 5 % +0.039, 95 % +0.142
+     paragraph  median +0.070, 5 % +0.032, 95 % +0.116
+     line       median +0.002, 5 % -0.031, 95 % +0.079
+
+== GRAMMAR: the table front piece x count of e x back piece
+
+   hand 1: 10481 words, 8093 fit exactly, 5872 of them inside the 17 commonest front and back pieces
+     front disc: ch d sh o s cth ok qok - ot k qot ckh kch dch yk qotch
+     back disc:  y ol aiin or - o ar ody al ain r l am os oiin od om
+     cells of the table 17 x 3 x 17 = 867: used 417 (48%); used at least five times 179
+     cells where the margins promise five words or more: 228; of them empty 41, at most a fifth of the promise 29, so closed or nearly closed 31%
+     plane front x back (289 cells): used 235; promised five or more 186, of them closed (at most a fifth) 42 = 23%
+     count of e x back piece, times what the margins promise (. = promise under five):
+                   y    ol  aiin    or     -     o    ar   ody    al   ain     r     l    am    os  oiin    od    om
+        -        0.7   1.0   1.3   1.0   1.2   0.9   1.1   0.6   1.2   1.3   1.3   1.3   1.2   0.7   1.3   0.8   0.9
+        e        1.4   1.4   0.1   1.1   0.3   1.4   0.7   2.5   0.3   0.1   0.0   0.0   0.4   2.4   0.1   1.6   1.8
+        ee       3.0   0.6   0.1   0.8   0.1   0.7   0.4   1.5   0.1   0.0   0.0   0.0   0.3   1.2     .     .     .
+     front piece x count of e, times what the margins promise (. = promise under five):
+                   -     e    ee
+        ch       0.9   1.6   0.7
+        d        1.3   0.0   0.1
+        sh       0.8   1.7   1.2
+        o        1.2   0.0   0.5
+        s        1.3   0.0   0.0
+        cth      1.0   1.2   0.5
+        ok       0.7   1.7   2.4
+        qok      0.7   2.0   2.7
+        -        1.2   0.1   0.4
+        ot       1.0   0.9   1.7
+        k        0.7   1.2   3.7
+        qot      1.0   0.6   1.7
+        ckh      0.8   2.1   1.3
+        kch      1.1   1.0   0.3
+        dch      1.0   1.2   0.8
+        yk       0.6   1.3   5.0
+        qotch    1.1   0.8   0.3
+
+   hand 2: 10806 words, 8043 fit exactly, 6666 of them inside the 17 commonest front and back pieces
+     front disc: qok ch sh d o - ok ot qot s k qo t yk yt chckh y
+     back disc:  dy y aiin ar al ain l ol - r or ody am s d air ly
+     cells of the table 17 x 3 x 17 = 867: used 336 (39%); used at least five times 169
+     cells where the margins promise five words or more: 304; of them empty 115, at most a fifth of the promise 45, so closed or nearly closed 53%
+     plane front x back (289 cells): used 216; promised five or more 201, of them closed (at most a fifth) 76 = 38%
+     count of e x back piece, times what the margins promise (. = promise under five):
+                  dy     y  aiin    ar    al   ain     l    ol     -     r    or   ody    am     s     d   air    ly
+        -        0.1   0.6   1.6   1.5   1.6   1.6   1.6   1.1   1.5   1.6   1.1   0.7   1.6   0.2   0.4   1.6   1.6
+        e        2.6   1.3   0.0   0.1   0.1   0.0   0.0   1.2   0.1   0.0   1.1   1.8   0.0   1.5   1.6   0.0   0.0
+        ee       2.2   2.3   0.0   0.0   0.1   0.0   0.0   0.3   0.3   0.0   0.3   0.8   0.0   3.9   2.9   0.0   0.0
+     front piece x count of e, times what the margins promise (. = promise under five):
+                   -     e    ee
+        qok      0.9   0.9   1.9
+        ch       0.4   2.5   1.0
+        sh       0.3   2.7   1.3
+        d        1.6   0.0   0.1
+        o        1.6   0.0   0.1
+        -        1.6   0.0   0.1
+        ok       1.0   0.8   1.4
+        ot       0.9   1.1   1.1
+        qot      0.9   1.0   1.6
+        s        1.6   0.0   0.0
+        k        0.9   0.9   1.9
+        qo       1.5   0.1   0.5
+        t        1.0   1.2   0.8
+        yk       0.9   0.5   2.3
+        yt       0.9   1.0   1.8
+        chckh    1.3   0.6   0.1
+        y        1.6   0.0   0.0
+
+   hand 3: 11703 words, 7980 fit exactly, 6372 of them inside the 17 commonest front and back pieces
+     front disc: ch qok - ot ok sh d o qot k s t qo y yk opch qokch
+     back disc:  y dy aiin ar al ain ol l - ody o or air am r d s
+     cells of the table 17 x 3 x 17 = 867: used 404 (47%); used at least five times 192
+     cells where the margins promise five words or more: 302; of them empty 92, at most a fifth of the promise 50, so closed or nearly closed 47%
+     plane front x back (289 cells): used 228; promised five or more 205, of them closed (at most a fifth) 58 = 28%
+     count of e x back piece, times what the margins promise (. = promise under five):
+                   y    dy  aiin    ar    al   ain    ol     l     -   ody     o    or   air    am     r     d     s
+        -        0.3   0.2   1.7   1.5   1.5   1.6   0.9   1.7   1.6   0.5   0.4   0.9   1.7   1.5   1.7   0.2   0.3
+        e        1.5   2.4   0.0   0.3   0.4   0.1   1.9   0.0   0.1   2.2   1.7   1.5   0.0   0.2   0.0   2.2   1.4
+        ee       2.8   2.0   0.0   0.1   0.1   0.0   0.5   0.0   0.1   1.2   2.2   0.7   0.0   0.2   0.0   2.1   2.7
+     front piece x count of e, times what the margins promise (. = promise under five):
+                   -     e    ee
+        ch       0.5   2.5   0.8
+        qok      0.8   0.7   2.0
+        -        1.7   0.0   0.0
+        ot       1.0   0.9   1.3
+        ok       0.9   0.7   1.6
+        sh       0.4   2.6   1.0
+        d        1.7   0.0   0.0
+        o        1.6   0.0   0.2
+        qot      1.0   0.9   1.1
+        k        0.9   0.6   1.8
+        s        1.7   0.0   0.0
+        t        1.0   0.8   1.1
+        qo       1.2   0.1   1.5
+        y        1.6   0.1   0.0
+        yk       0.7   0.6   2.4
+        opch     0.5   2.8   0.5
+        qokch    0.8   2.3   0.1
+
+   hand 123: 32990 words, 24116 fit exactly, 18581 of them inside the 17 commonest front and back pieces
+     front disc: ch qok d sh - ok o ot s qot k cth qo t yk y yt
+     back disc:  y dy aiin ol ar al or ain - l o ody r am air s os
+     cells of the table 17 x 3 x 17 = 867: used 521 (60%); used at least five times 312
+     cells where the margins promise five words or more: 555; of them empty 161, at most a fifth of the promise 113, so closed or nearly closed 49%
+     plane front x back (289 cells): used 267; promised five or more 271, of them closed (at most a fifth) 80 = 30%
+     count of e x back piece, times what the margins promise (. = promise under five):
+                   y    dy  aiin    ol    ar    al    or   ain     -     l     o   ody     r    am   air     s    os
+        -        0.5   0.1   1.5   1.0   1.4   1.4   1.1   1.5   1.4   1.5   0.8   0.6   1.5   1.4   1.5   0.4   0.6
+        e        1.4   2.9   0.0   1.3   0.3   0.3   1.1   0.1   0.1   0.0   1.4   2.1   0.0   0.2   0.0   1.3   2.0
+        ee       2.7   2.4   0.0   0.4   0.1   0.1   0.5   0.0   0.1   0.0   1.4   1.2   0.0   0.1   0.0   3.6   1.2
+     front piece x count of e, times what the margins promise (. = promise under five):
+                   -     e    ee
+        ch       0.7   2.2   0.8
+        qok      0.8   1.0   2.2
+        d        1.5   0.0   0.0
+        sh       0.5   2.4   1.1
+        -        1.5   0.0   0.1
+        ok       0.9   0.9   1.7
+        o        1.5   0.0   0.2
+        ot       0.9   1.0   1.4
+        s        1.5   0.0   0.0
+        qot      0.9   0.9   1.4
+        k        0.8   0.9   2.1
+        cth      1.1   1.1   0.3
+        qo       1.2   0.2   1.0
+        t        1.0   1.1   1.0
+        yk       0.8   0.8   2.6
+        y        1.5   0.0   0.0
+        yt       0.9   0.9   1.7
+     plane front x back, times what the margins promise (. = promise under five; 0.0 to 0.2 is closed):
+                   y    dy  aiin    ol    ar    al    or   ain     -     l     o   ody     r    am   air     s    os
+        ch       1.3   1.6   0.1   2.1   0.5   0.4   2.1   0.1   0.1   0.2   2.0   2.0   0.1   0.4   0.0   3.0   3.0
+        qok      1.4   1.7   0.9   0.7   0.9   1.3   0.5   2.0   0.1   0.1   0.5   0.7   0.0   0.6   0.6   0.4   0.4
+        d        0.7   0.0   2.9   0.5   1.6   1.5   0.6   1.7   0.4   0.2   0.3   0.1   0.0   2.0   2.7   0.1   0.0
+        sh       1.5   1.9   0.1   1.6   0.4   0.3   1.5   0.1   0.5   0.0   3.3   1.7   0.0   0.2   0.0   0.7   1.4
+        -        0.0   0.0   2.3   0.0   2.5   2.2   0.0   1.2   0.0   2.3   0.0   0.0   3.2   2.6   2.6   0.1   0.1
+        ok       1.3   1.0   1.1   1.0   1.1   1.6   0.8   1.6   0.1   0.0   0.7   0.8   0.0   1.3   0.9   0.7   0.6
+        o        0.1   0.3   0.2   0.0   0.1   0.1   0.1   0.2   2.5   9.3   0.1   0.0  10.9   0.0   0.2   3.0   0.2
+        ot       1.2   1.2   0.9   0.9   1.2   1.6   0.7   1.3   0.2   0.0   0.5   1.1   0.0   2.0   1.2   0.5   1.4
+        s        0.3   0.0   1.2   0.9   1.1   0.8   1.3   1.4   7.9   0.1   0.3   0.2   0.0   0.6   2.0   0.0   0.5
+        qot      1.2   1.5   0.8   0.9   1.0   1.3   0.9   1.4   0.4   0.1   0.6   1.2   0.0   0.9   0.4   0.9   0.4
+        k        0.9   1.2   1.0   1.3   1.3   0.6   1.3   1.3   0.2   0.1   1.2   1.8   0.0   0.9   1.4   0.2     .
+        cth      2.5   0.3   0.2   1.9   0.5   0.3   2.5   0.2   0.2   0.1   2.3   1.8   0.1   0.1   0.0     .     .
+        qo       0.4   0.8   0.5   0.3   0.5   0.2   0.8   0.3   2.9   8.1   0.2   0.4   2.0   0.0   0.8     .     .
+        t        0.8   1.0   1.0   1.8   1.5   1.0   1.5   0.4   0.4   0.1   0.5   2.3   0.0   0.8   2.1     .     .
+        yk       1.3   1.0   1.1   1.2   1.4   0.5   1.1   0.7   0.5   0.1   1.0   1.8   0.0   1.1     .     .     .
+        y        0.0   0.2   0.1   0.0   0.0   0.0   0.2   0.0  18.6   0.2   0.1   0.1   0.0     .     .     .     .
+        yt       1.2   1.1   1.2   0.9   1.0   0.9   1.4   0.9   0.1   0.0   0.9   2.7   0.0     .     .     .     .
+     closed cells by front piece: ch: aiin ain - r air; qok: - l r; d: dy l ody r s os; sh: aiin ain l r air; -: y dy ol or - o ody s os; ok: - l r; o: y aiin ol ar al or ain o ody am air; ot: - l r; s: dy l ody r s; qot: l r; k: - l r s; cth: ain l r am air; qo: am; t: l r; yk: l r; y: y dy aiin ol ar al ain l o ody r; yt: - l r
+     closed cells per front piece: 5 3 6 5 9 3 11 3 5 2 4 5 1 2 2 11 3
+                                                            spread of the count per front piece    two front pieces share their closed pieces
+     manuscript                                                                             2.9                                          0.60
+     planted: band (two discs coupled)                                                      0.0                                          0.25
+     planted: two classes of front pieces, stops                                            2.3                                          0.56
+     the same number of closed cells laid at random                                         1.8                                          0.35
+     three stops against the 555 cells the margins promise five words or more (274 of them closed):
+        stop 1, a count of e needs a tall glyph or a bench before it: covers 106 cells, 96 of them closed; 111 words stand there against 1826 promised (0.06)
+        stop 2, after e the back piece starts with o or d, or is y or s: covers 107 cells, 93 of them closed; 261 words stand there against 1778 promised (0.15)
+        stop 3, a bare closing glyph or nothing needs a bare front piece: covers 32 cells, 24 of them closed; 147 words stand there against 1021 promised (0.14)
+        the three stops cover 213 of the 274 closed cells (78%); of the 245 cells they close, 213 are closed in the manuscript (87%)
+        the largest closed cells no stop covers (front, e, back: words against the promise): ch+-+aiin 47/247; qok+-+dy 3/226; d+-+dy 2/203; -+-+y 0/163; sh+-+aiin 20/162; -+-+dy 0/143; ok+-+dy 1/135; o+-+y 6/128; ot+-+dy 2/118; ch+-+ain 19/111; -+-+ol 0/88; sh+-+al 15/77; s+-+dy 0/74; sh+-+ain 9/73
+        over the whole table of 867 cells the stops close 435 (50%); the manuscript uses 521 cells, 378 of them open by the stops; words in cells closed by the stops: 3.1%
+
+== ECHO: how long a setting holds inside a line
+   run: mean length of a run of the same value; same: neighbours with the same value; both against the words of the line shuffled
+   lag 2..5: the same value two to five words apart, above the line shuffled (the line shuffled keeps what the whole line shares)
+   goes on: the share of runs of length 1, 2, 3 that go on by one more word (a setting that holds until something moves it keeps this level)
+
+   hand 1: 1346 lines of four words or more
+                                   run  mixed    same   mixed     sd   lag 2   lag 3   lag 4   lag 5   goes on after 1, 2, 3
+     beginning                   1.411  1.387   33.6%   32.2%   +3.8  +0.012  +0.004  -0.009  -0.009   23% 38% 38%   (line shuffled: 22% 32% 37%)
+     bench                       1.676  1.700   46.5%   47.5%   -2.3  +0.006  +0.008  +0.001  -0.000   32% 36% 36%   (line shuffled: 34% 41% 44%)
+     tall glyph                  1.625  1.627   44.3%   44.4%   -0.2  +0.001  -0.001  -0.002  +0.001   27% 41% 46%   (line shuffled: 28% 43% 47%)
+     front piece                 1.099  1.093   10.4%    9.8%   +2.5  +0.007  +0.001  -0.003  +0.000   8% 15% 15%   (line shuffled: 8% 13% 17%)
+     count of e                  2.471  2.477   68.6%   68.8%   -0.3  -0.006  -0.006  +0.008  -0.008   33% 46% 48%   (line shuffled: 35% 51% 55%)
+     back piece                  1.149  1.133   14.9%   13.5%   +6.3  +0.008  +0.006  -0.002  -0.012   12% 20% 30%   (line shuffled: 10% 17% 22%)
+     front without beginning     1.214  1.215   20.3%   20.4%   -0.3  +0.008  +0.003  -0.002  -0.002   15% 21% 20%   (line shuffled: 15% 23% 26%)
+     whole word                  1.009  1.009    1.0%    1.0%   +0.5  +0.001  +0.001  +0.000  -0.001   1% 4% 0%   (line shuffled: 1% 2% 0%)
+     front piece, against the page shuffled   the same value 1 to 5 words apart, above the page shuffled: +0.015 +0.017 +0.009 +0.004 +0.004
+     back piece, against the page shuffled    the same value 1 to 5 words apart, above the page shuffled: +0.026 +0.017 +0.016 +0.005 -0.001
+     count of e, against the page shuffled    the same value 1 to 5 words apart, above the page shuffled: +0.007 +0.003 +0.006 +0.019 +0.008
+     zero: front piece, mixed    1.089  1.091    9.4%    9.7%   -0.8  -0.002  +0.002  +0.002  +0.003
+     planted: held in 15 %       1.249  1.135   23.0%   13.7%  +30.7  -0.020  -0.035  -0.034  -0.031   19% 21% 22%
+
+   hand 2: 1187 lines of four words or more
+                                   run  mixed    same   mixed     sd   lag 2   lag 3   lag 4   lag 5   goes on after 1, 2, 3
+     beginning                   1.322  1.341   27.4%   28.6%   -3.2  +0.020  +0.010  +0.007  +0.005   21% 29% 30%   (line shuffled: 23% 28% 31%)
+     bench                       1.800  1.929   50.0%   54.2%  -12.6  +0.011  +0.009  +0.018  +0.003   30% 44% 48%   (line shuffled: 36% 50% 55%)
+     tall glyph                  1.625  1.623   43.3%   43.2%   +0.4  +0.007  -0.008  -0.002  -0.004   30% 42% 44%   (line shuffled: 30% 41% 47%)
+     front piece                 1.084  1.086    8.7%    8.9%   -0.7  +0.012  +0.007  +0.005  -0.005   7% 12% 20%   (line shuffled: 7% 11% 13%)
+     count of e                  1.832  1.843   51.1%   51.4%   -1.1  +0.002  -0.002  +0.003  -0.008   32% 41% 46%   (line shuffled: 34% 45% 51%)
+     back piece                  1.181  1.168   17.2%   16.1%   +4.5  +0.014  +0.005  -0.002  -0.006   13% 26% 34%   (line shuffled: 12% 20% 26%)
+     front without beginning     1.252  1.258   22.7%   23.1%   -1.1  +0.009  -0.001  -0.000  -0.007   16% 26% 30%   (line shuffled: 18% 26% 28%)
+     whole word                  1.009  1.011    1.0%    1.2%   -1.6  +0.003  +0.002  +0.003  -0.002   1% 6% 20%   (line shuffled: 1% 2% 0%)
+     front piece, against the page shuffled   the same value 1 to 5 words apart, above the page shuffled: +0.004 +0.020 +0.012 +0.011 +0.007
+     back piece, against the page shuffled    the same value 1 to 5 words apart, above the page shuffled: +0.027 +0.028 +0.018 +0.011 +0.005
+     count of e, against the page shuffled    the same value 1 to 5 words apart, above the page shuffled: +0.008 +0.014 +0.008 +0.014 +0.004
+     zero: front piece, mixed    1.089  1.087    9.2%    9.0%   +0.7  -0.000  +0.003  -0.006  -0.000
+     planted: held in 15 %       1.257  1.121   23.0%   12.2%  +31.8  -0.013  -0.027  -0.040  -0.032   20% 21% 23%
+
+   hand 3: 1167 lines of four words or more
+                                   run  mixed    same   mixed     sd   lag 2   lag 3   lag 4   lag 5   goes on after 1, 2, 3
+     beginning                   1.478  1.458   35.9%   34.9%   +2.6  +0.014  +0.007  +0.000  -0.005   27% 36% 40%   (line shuffled: 26% 36% 40%)
+     bench                       1.856  1.930   51.3%   53.5%   -7.2  +0.012  +0.000  +0.003  -0.001   32% 44% 52%   (line shuffled: 37% 49% 55%)
+     tall glyph                  1.604  1.581   41.9%   40.8%   +3.6  +0.005  -0.010  -0.012  -0.012   31% 41% 43%   (line shuffled: 29% 40% 44%)
+     front piece                 1.112  1.100   11.2%   10.1%   +4.5  +0.012  +0.006  +0.001  -0.005   9% 15% 10%   (line shuffled: 9% 14% 14%)
+     count of e                  1.830  1.812   50.4%   49.8%   +1.8  +0.004  -0.009  -0.009  -0.007   32% 43% 48%   (line shuffled: 34% 46% 52%)
+     back piece                  1.148  1.128   14.3%   12.6%   +5.5  +0.014  +0.005  +0.001  -0.003   12% 20% 28%   (line shuffled: 10% 17% 19%)
+     front without beginning     1.260  1.244   22.9%   21.8%   +2.9  +0.012  +0.001  -0.011  -0.017   18% 24% 31%   (line shuffled: 17% 24% 28%)
+     whole word                  1.007  1.006    0.8%    0.7%   +1.3  +0.002  +0.001  -0.000  -0.000   1% 3% 0%   (line shuffled: 1% 3% 0%)
+     front piece, against the page shuffled   the same value 1 to 5 words apart, above the page shuffled: +0.020 +0.025 +0.017 +0.013 +0.003
+     back piece, against the page shuffled    the same value 1 to 5 words apart, above the page shuffled: +0.032 +0.024 +0.016 +0.011 +0.006
+     count of e, against the page shuffled    the same value 1 to 5 words apart, above the page shuffled: +0.015 +0.015 +0.003 +0.003 +0.009
+     zero: front piece, mixed    1.101  1.100   10.2%   10.1%   +0.4  -0.001  -0.002  +0.002  +0.000
+     planted: held in 15 %       1.275  1.136   24.0%   13.3%  +38.4  -0.010  -0.028  -0.027  -0.027   21% 22% 23%
+
+   the same on 63 real texts in lines of ten words: the first two letters stand for the front piece, the last two for the back piece
+     first two letters, neighbours above the line shuffled    median -0.012, 5 % -0.021, 95 % +0.003
+     last two letters, neighbours above the line shuffled     median -0.009, 5 % -0.019, 95 % +0.007
+     first two letters, two apart                             median -0.002, 5 % -0.006, 95 % +0.004
+     last two letters, two apart                              median -0.001, 5 % -0.008, 95 % +0.005
+
+== MACHINES: 500 rows; one text of every language group written in Latin letters, 20000 words of each; medians
+   the manuscript in these columns: word gain 0.005; core gain 0.000 to 0.003; ending -> next core 0.030 (A), 0.082 (B); four cores 45 % (A), 53 % (B); different words in 20 000: 3290 (B)
+   machine                                        texts  facts  word gain  core gain  end->core  place->end  four cores   in B  length  kinds  reads back
+   P1 the label sets the disc                        50      9      0.231      0.026      0.032      -0.000         51%    55%    1.38    800       87.1%
+      word gain lowest 0.060, at most 0.025 in 0 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), word-bigram gain (bits) (50), top-10 word coverage (48), repeated bigrams vs shuffled (47), frequent words in bursts (47), ending climate (mbit) (36)
+   P2 the label is a word from the rest position     50     10      0.563      0.292      0.285       0.003         36%    45%    1.46   1274       87.1%
+      word gain lowest 0.239, at most 0.025 in 0 texts; fails in more than half: hapax share (50), word-bigram gain (bits) (50), ending climate (mbit) (49), ABA vs last-glyph chain (48), repeated bigrams vs shuffled (46), last glyph / word as predictor (45), coupling across line (mbit) (43), word boundary coupling (39), coupling inside line (mbit) (37), frequent words in bursts (36), type/token (9000 words) (35), Zipf top-20 length ratio (30), word entropy (bits) (27)
+   P3 back disc exchanged every sheet                50      9      0.113      0.020      0.016      -0.000         51%    55%    1.38    794       87.1%
+      word gain lowest 0.017, at most 0.025 in 2 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), top-10 word coverage (48), word-bigram gain (bits) (48), frequent words in bursts (47), repeated bigrams vs shuffled (43), ending climate (mbit) (41)
+   P4 back disc turned every sheet                   50    nan        nan        nan        nan         nan        nan%    54%    1.38    794       87.1%
+   P5 front disc turned on from where it stands      50      6      0.383      0.024      0.031       0.000         64%    45%    1.39    852       87.1%
+      word gain lowest 0.119, at most 0.025 in 0 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: qok after -y (50), k-stems: ok after -n (50), word-bigram gain (bits) (50), frequent words in bursts (50), ending climate (mbit) (50), ABA vs last-glyph chain (49), coupling across line (mbit) (47), top-10 word coverage (42), repeated bigrams vs shuffled (42), Zipf top-20 length ratio (32)
+   P6 stops between the rings                        50      8      0.660      0.095      0.142       0.000         68%    61%    1.35    378       82.3%
+      word gain lowest 0.281, at most 0.025 in 0 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), last glyph / word as predictor (50), word entropy (bits) (50), word-bigram gain (bits) (50), coupling inside line (mbit) (49), k-stems: ok after -n (49), ABA vs last-glyph chain (49), ending climate (mbit) (49), word boundary coupling (48), coupling across line (mbit) (45), frequent words in bursts (31)
+   P7 grille laid over the table                     50     10      0.134      0.020      0.034       0.000         59%    53%    1.42    806       87.3%
+      word gain lowest 0.025, at most 0.025 in 1 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), word-bigram gain (bits) (49), frequent words in bursts (46), top-10 word coverage (29), repeated bigrams vs shuffled (28)
+   P8 count of e as the carry of the back disc       50      9      0.330      0.043      0.027      -0.000         43%    50%    1.46    818       87.1%
+      word gain lowest 0.075, at most 0.025 in 0 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), repeated bigrams vs shuffled (50), word-bigram gain (bits) (50), frequent words in bursts (50), top-10 word coverage (48), ending climate (mbit) (45)
+   P9 list of the sheet and a wheel                  50      8      0.577      0.072      0.108       0.000         52%    45%    1.44    756       77.7%
+      word gain lowest 0.235, at most 0.025 in 0 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), last glyph / word as predictor (50), word-bigram gain (bits) (50), coupling inside line (mbit) (49), k-stems: ok after -n (49), word boundary coupling (48), repeated bigrams vs shuffled (47), ABA vs last-glyph chain (40), coupling across line (mbit) (36), top-10 word coverage (31), frequent words in bursts (31), ending climate (mbit) (31), k-stems: qok after -y (26)
+   P10 two sets of discs, one for each hand          50      8      0.820      0.093      0.145       0.000         65%    52%    1.44    615       87.1%
+      word gain lowest 0.404, at most 0.025 in 0 texts; fails in more than half: hapax share (50), type/token (9000 words) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), word-bigram gain (bits) (50), word boundary coupling (49), coupling inside line (mbit) (49), word entropy (bits) (49), ABA vs last-glyph chain (49), ending climate (mbit) (49), coupling across line (mbit) (46), repeated bigrams vs shuffled (33), frequent words in bursts (32)
+
+   the measures of the properties, the same function on the machines and on the manuscript (blocks of 300 words)
+     sheet rank: rank correlation of the shares of the back pieces of two blocks; sheet top: two blocks with the same commonest back piece;
+     sheet sorted: how far the sorted shares of two blocks are apart, above the same pieces dealt at random; sheet bits: block -> back piece, above dealing at random;
+     front held: neighbours in a line with the same front piece, above the line shuffled; seam bits: last glyph -> first glyph of the next word, above shuffling inside the block;
+     e back bits: count of e ~ back piece, above shuffling inside the block; e polar: words whose back piece takes e in under 5 % or over 60 % of its uses;
+     cells used: used cells of the table 17 x 3 x 17 of the manuscript; in closed cells: words in cells the three stops close; word sheet bits: block -> whole word above shuffling in the quire;
+     label same first: pairs of labels of a page with the same first glyph; label o: labels that begin with o; label first to page fashion: first glyph of the label -> commonest back piece of the text of its page, bits
+                                     sheet rank     sheet top  sheet sorted    sheet bits    front held     seam bits   e back bits       e polar    cells used in closed cel word sheet bi label same fi       label o label o befor label first t
+   manuscript, hand 1                     0.697         0.714         0.058         0.115         0.007         0.139         0.121         0.283         0.460         0.035         0.057         0.332         0.536         0.800         0.038
+   manuscript, hand 2                     0.675         0.563         0.061         0.147         0.001         0.258         0.418         0.664         0.400         0.019         0.107         0.528         0.642         0.897         0.045
+   manuscript, hand 3                     0.667         0.296         0.047         0.145         0.012         0.241         0.411         0.695         0.458         0.039         0.151                                                        
+   P1                                     0.003         0.061         0.044         0.212        -0.020         0.007         0.002         0.000         0.922         0.239         0.401         0.961         0.190         0.242         2.306
+   P2                                     0.724         0.796         0.012         0.025        -0.012         0.135         0.049         0.000         0.503         0.177         0.071         0.297         0.501         1.000         0.000
+   P3                                     0.002         0.059         0.043         0.365        -0.020         0.007         0.002         0.000         0.916         0.237         0.624                                                        
+   P4                                     0.002         0.060         0.041         0.367        -0.020         0.007         0.002         0.000         0.916         0.237         0.613                                                        
+   P5                                     0.679         0.736         0.011         0.024         0.077         0.007         0.044         0.000         0.983         0.194         0.015                                                        
+   P6                                     0.731         0.771         0.013         0.024        -0.020         0.052         0.133         0.358         0.437         0.000         0.085                                                        
+   P7                                     0.518         0.389         0.023         0.078        -0.020         0.019         0.034         0.000         0.930         0.235         0.509                                                        
+   P8                                    -0.001         0.061         0.042         0.366        -0.020         0.008         0.067         0.123         0.944         0.330         0.689                                                        
+   P9                                     0.538         0.570         0.020         0.059        -0.016         0.042         0.097         0.133         0.871         0.295         0.323                                                        
+   P10                                    0.690         0.595         0.012         0.026        -0.020         0.061         0.046         0.000         0.614         0.207         0.092                                                        
+   P10 with the discs of hand 1: written words found in Voynich A, median 54%
+   P9: written words that come from the list of the sheet, median 24%

@@ -1,0 +1,216 @@
+
+  supplement
+     glyphs in a word by the number of pieces, manuscript hands 2 and 3: 1 pieces 3.98, 2 pieces 5.09, 3 pieces 6.25
+     glyphs in a word by the number of pieces, hand 1: 1 pieces 3.29, 2 pieces 4.75, 3 pieces 5.87
+     glyphs in a word by the number of pieces, latin written a word for a word: 1 pieces 3.38, 2 pieces 7.39, 3 pieces 10.85
+     glyphs in a word by the number of pieces, italian written a word for a word: 1 pieces 3.62, 2 pieces 7.08, 3 pieces 10.28
+     glyphs in a word by the number of pieces, oldczech written a word for a word: 1 pieces 3.28, 2 pieces 7.27, 3 pieces 11.34
+     glyphs in a word by the number of pieces, mhg written a word for a word: 1 pieces 3.84, 2 pieces 7.15, 3 pieces 10.65
+     oldczech (the largest text of the group, 20000 words; no file of the group is above 400 kB): syllables in a word 1, 2, 3, more: 48%, 34%, 13%, 5%, mean 1.76; letters in a word mean 4.20, spread 2.33
+        written a word for a word: glyphs in a word mean 6.29, spread 3.84; pieces 1, 2, 3, more: 48%, 35%, 13%, 5%, cannot be cut 0%, mean 1.75; without e 73%; ten commonest words 26%; different words 3691, once 58%; words that would have to change length 38%
+     oldczech, written a word for a word: 2136 words stand once, 2136 can be cut; two common words (of 594) without a space: 12.2%, random strings 12.8%, ratio 0.95
+     oldczech, the text itself (pieces are syllables): 2260 words stand once, 2260 can be cut; two common words (of 611) without a space: 7.7%, random strings 4.4%, ratio 1.75
+     oldczech: words slope -0.86, ten commonest 26%, once 58%, different 3880; syllables slope -1.02, ten commonest 22%, once 34%, different 1234
+     what a glued pair would give, manuscript hands 2 and 3: of the pairs of neighbours 57.4% are two common words; 7.1% of the pairs written together are a word of the text, 2.5% a word that stands once
+        the same with the words in random order: 3.4% a word of the text, 1.6% a word that stands once
+
+  examples (tables from the first 20000 words of latin_herbarium_egerton747; the back disc at 5, on another sheet at 12)
+
+     W1
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chortear kalqokee cthr chair eeair
+           other:    chamteody krqokees cthaiin char eear
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-ci-pe ra-di-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chortear kalqokee cthr chair eeair shaindalqotain shoraldam chl qookeal oteeokos chl dteos chair kalo cheeocth chdyteos
+           other:    chamteody krqokees cthaiin char eear shairdrqotair shamrdol chos qosoker oteeykor chos dsteor char kros cheeycths chteor
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din | re-ci-fo-qe/re-ci-fo-qo-de/re-ci-pe/re-ci-po-de/… | ra-di-cem/ra-di-co-dem/ro-da-di-cem/ro-da-di-co-dem/… | et/o-det | fo-dum-ves-di/fo-dum-via/fo-dum-vo-des-di/fo-dum-vo-dia/… | dum-qal-ver/dum-qal-vo-der/dum-qal-vo-dum-dur/dum-qal-vo-dum-mo/… | et/o-det | co-qam-dur/co-qam-mo/co-qes-der/co-qes-dum-dur/… | in/o-din | vi-dum/vi-no/vo-di-dum/vo-di-no | al-bo/es-dam-bo/es-des-dum-bo/es-des-no-bo/… | o-co-don-qam-dur/o-co-don-qam-mo/o-co-don-qes-der/o-co-don-qes-dum-dur/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           vi       front 10 e 0 back  5   k + ∅ + al
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           bis      front 11 e 0 back 12   cth + ∅ + r
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  4 e 2 back 14   ∅ + ee + air
+
+     W2
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chortear ykdyokeear yty chr yeeair
+           other:    chamteody lqoeeody okair ykl teedy
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | an-ni-cis-nest-es/an-ni-cis-nest-est-o/an-ni-cis-nii-o/an-ni-cis-nis-est-es/… | ben-fen/ben-is/bis/fen-pen-fen/… | in/um-din | des-pad/des-pes-pin/die/do-pes-pad/…
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-ci-pe ra-di-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chortear ykdyokeear yty chr yeeair choryaroor qotrkodysaiin dy qoookeain ykeeschar l cthrokeol shaiin qosody ctheedyokos yorqoear
+           other:    chamteody lqoeeody okair ykl teedy oshko torykalqoam tody oodyye yteeosqokal oky dolteody cthy korol qoteeorshar odychel
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | an-ni-cis-nest-es/an-ni-cis-nest-est-o/an-ni-cis-nii-o/an-ni-cis-nis-est-es/… | ben-fen/ben-is/bis/fen-pen-fen/… | in/um-din | des-pad/des-pes-pin/die/do-pes-pad/… | re-cet-si-pe/re-cet-si-pet-pem/re-cet-si-pet-pet-sem/re-cet-si-pet-se/… | nio-sa-dan-his-cem/nio-sa-dan-his-cio-hem/nio-sa-dan-his-het-hem/nio-sa-dan-qio-hu-cem/… | cum/et/on-cet/on-gon | fa-do-do-va-del-di/fa-do-do-va-dia/fa-do-do-vel-di/fa-do-do-via/… | gis-ral-ven-ger/gis-ral-ver/gis-reius-gum-ven-ger/gis-reius-gum-ver/… | et | can-fo-fa-tan-fel-fi/can-fo-fa-tan-fua-fa-fi/can-fo-fa-tan-fua-fer/can-fo-fa-tan-fua-gan-fi/… | en-tin/in | vi-cis-ce-cur/vi-cis-ce-i-cin/vi-cis-ce-i-gi/vi-cis-ce-in/… | al-bio-gon/al-bio-ve/al-bo/al-bon-fe/… | en-li-le-qen-lor-ler/en-li-le-qen-lue/en-li-le-qor-ler/en-li-le-que/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           vi       front 14 e 0 back  1   yk + ∅ + dy
+           tae      front  5 e 2 back  4   ok + ee + ar
+           bis      front 15 e 0 back  0   yt + ∅ + y
+           in       front  0 e 0 back 12   ch + ∅ + r
+           die      front 16 e 2 back 14   y + ee + air
+
+     W3
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chortear kalqokee cthr chair eeair
+           other:    chamteody krqokees cthaiin char eear
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-ci-pe ra-di-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chortear kalqokee cthr chair eeair shaindalqotain shoraldam chl qookeal oteeokos chl dteos chair kalo cheeocth chdyteos
+           other:    chamteody krqokees cthaiin char eear shairdrqotair shamrdol chos qosoker oteeykor chos dsteor char kros cheeycths chteor
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | vi-fo-ves-des/vi-fo-vo-des-des/vi-fo-vo-dui/vi-fo-vui/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din | re-ci-fo-qe/re-ci-fo-qo-de/re-ci-pe/re-ci-po-de/… | ra-di-cem/ra-di-co-dem/ro-da-di-cem/ro-da-di-co-dem/… | et/o-det | fo-dum-ves-di/fo-dum-via/fo-dum-vo-des-di/fo-dum-vo-dia/… | dum-qal-ver/dum-qal-vo-der/dum-qal-vo-dum-dur/dum-qal-vo-dum-mo/… | et/o-det | co-qam-dur/co-qam-mo/co-qes-der/co-qes-dum-dur/… | in/o-din | vi-dum/vi-no/vo-di-dum/vo-di-no | al-bo/es-dam-bo/es-des-dum-bo/es-des-no-bo/… | o-co-don-qam-dur/o-co-don-qam-mo/o-co-don-qes-der/o-co-don-qes-dum-dur/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           vi       front 10 e 0 back  5   k + ∅ + al
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           bis      front 11 e 0 back 12   cth + ∅ + r
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  4 e 2 back 14   ∅ + ee + air
+        through a grille of 4 x 4, windows at [(0, 2), (1, 1), (1, 3), (3, 0)]
+           eeair            chair            chortear         qookeal         
+           kalo             kalqokee         shaindalqotain   cthr            
+           oteeokos         cheeocth         chl              shoraldam       
+           chair            dteos            chl              chdyteos        
+
+     W4
+        aqua
+           said:     a-qua
+           written:  chalqoeaiin
+           other:    chrqoel
+           read back: a-qua
+        aqua vitae bis in die
+           said:     a-qua vi-tae bis in die
+           written:  chalqoeaiin kqokee cthody chair sheear
+           other:    chrqoel ksqokees cthdy char sheeody
+           read back: a-qua | vi-tium | bi-ner/bi-ris/bis/bum-cus/… | i-rin/in | del-rac/di-rie/die/dium-rit
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua vi-tae bis in die re-pe ra-cem et fo-lia sal-viae et co-que in vi-no al-bo us-que
+           written:  chalqoeaiin kqokee cthody chair sheear orsor aldr chl tainotel okeelko chl dainqoeair chair koain cheelcthain chyqoeair
+           other:    chrqoel ksqokees cthdy char sheeody amsam rdaiin chos tairoteos okeeosky chos dairqoear char ksoair cheeoscthair chainqoear
+           read back: a-qua | vi-tium | bi-ner/bi-ris/bis/bum-cus/… | i-rin/in | del-rac/di-rie/die/dium-rit | nem-pe/re-pe | ra-cem | et/i-ret | fo-lia | sal-vum | et/i-ret | co-que | i-rin/in | vi-no/vum-ro | al-bo | us-que
+           a        front  0 e 0 back  5   ch + ∅ + al
+           qua      front 12 e 1 back  2   qo + e + aiin
+           vi       front 10 e 0 back  8   k + ∅ + ∅
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           bis      front 11 e 0 back 11   cth + ∅ + ody
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  3 e 2 back  4   sh + ee + ar
+
+     W5
+        aqua
+           said:     aqua
+           written:  yal
+           other:    yr
+           read back: aqua
+        aqua vitae bis in die
+           said:     aqua vi-tae bis in die
+           written:  yal cthealcheeam keody qokal otam
+           other:    yr cthercheeol kedy qokr otol
+           read back: aqua | vi-to-lus/vi-tun | bis | in | die
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     aqua vi-tae bis in die re-ci-pe ra-di-cem et folia sal-viae et coque in vino al-bo usque
+           written:  yal cthealcheeam keody qokal otam deainqokealqoteain deoroealqokeair chal ykl seerctheo chal kol qokal qoor sheerke ys
+           other:    yr cthercheeol kedy qokr otol deairqokerqoteair deamoerqokear chr ykos seeaiincthey chr ko qokr qoam sheeaiinkes yal
+           read back: aqua | vi-to-lus/vi-tun | bis | in | die | re-ci-pe | ra-di-cem | et | folia | sal-vu/so-lur-vu | et | coque | in | vino | al-bo/o-lur-bo | usque
+           aqua     front 16 e 0 back  5   y + ∅ + al
+           vi       front 11 e 1 back  5   cth + e + al
+           tae      front  0 e 2 back 13   ch + ee + am
+           bis      front 10 e 1 back 11   k + e + ody
+           in       front  1 e 0 back  5   qok + ∅ + al
+           die      front  7 e 0 back 13   ot + ∅ + am
+
+     W6
+        aqua
+           said:     a-qua
+           written:  chortear
+           other:    chamteody
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/…
+        aqua vitae bis in die
+           said:     a-qua tae-vi bis in die
+           written:  chortear qokeekal cthr chair eeair
+           other:    chamteody qokeeskr cthaiin char eear
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | fo-ves-des-vi/fo-ves-des-vo-di/fo-vo-des-des-vi/fo-vo-des-des-vo-di/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     a-qua tae-vi bis in die ci-re-pe cem-ra-di et lia-fo sal-viae et co-que in no-vi al-bo us-que
+           written:  chortear qokeekal cthr chair eeair dalshainqotain damshoral chl okealqo oteeokos chl dteos chair okal cheeocth chdyteos
+           other:    chamteody qokeeskr cthaiin char eear drshairqotair dolshamr chos okerqos oteeykor chos dsteor char oskr cheeycths chteor
+           read back: a-qes-dan/a-qo-des-dan/a-qo-dua/a-qua/… | fo-ves-des-vi/fo-ves-des-vo-di/fo-vo-des-des-vi/fo-vo-des-des-vo-di/… | bis/bo-dis | in/o-din | des-dad/des-des-din/die/dui-din | ci-re-fo-qe/ci-re-fo-qo-de/ci-re-pe/ci-re-po-de/… | cem-ra-di/cem-ro-da-di/cem-ro-dum-dis-di/cem-ro-nis-di/… | et/o-det | dum-ves-di-fo/dum-via-fo/dum-vo-des-di-fo/dum-vo-dia-fo/… | dum-qal-ver/dum-qal-vo-der/dum-qal-vo-dum-dur/dum-qal-vo-dum-mo/… | et/o-det | co-qam-dur/co-qam-mo/co-qes-der/co-qes-dum-dur/… | in/o-din | dum-vi/dum-vo-di/li/lo-di/… | al-bo/es-dam-bo/es-des-dum-bo/es-des-no-bo/… | o-co-don-qam-dur/o-co-don-qam-mo/o-co-don-qes-der/o-co-don-qes-dum-dur/…
+           a        front  0 e 0 back  6   ch + ∅ + or
+           qua      front 13 e 1 back  4   t + e + ar
+           tae      front  1 e 2 back  8   qok + ee + ∅
+           vi       front 10 e 0 back  5   k + ∅ + al
+           bis      front 11 e 0 back 12   cth + ∅ + r
+           in       front  0 e 0 back 14   ch + ∅ + air
+           die      front  4 e 2 back 14   ∅ + ee + air
+
+     W7
+        aqua
+           said:     aqua
+           written:  yal
+           other:    yr
+           read back: aqua
+        aqua vitae bis in die
+           said:     aqua vi-tae bis in die
+           written:  yal ctheqokees keo qokal otam
+           other:    yr cthesqokeeal key qokr otol
+           read back: aqua | vi-tom | bis | in | die
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     aqua vi-tae bis in die re-pe ra-cem et folia sal-viae et coque in vino al-bo usque
+           written:  yal ctheqokees keo qokal otam sheorqoteor shealdeair chal ykl oeerctheear chal kol qokal qoor cheerkeain ys
+           other:    yr cthesqokeeal key qokr otol sheamqoteam sherdear chr ykos oeeaiinctheeody chr ko qokr qoam cheeaiinkeair yal
+           read back: aqua | vi-tom | bis | in | die | re-pe | ra-cem | et | folia | sal-vue | et | coque | in | vino | al-bo | usque
+           aqua     front 16 e 0 back  5   y + ∅ + al
+           vi       front 11 e 1 back  8   cth + e + ∅
+           tae      front  1 e 2 back 15   qok + ee + s
+           bis      front 10 e 1 back 10   k + e + o
+           in       front  1 e 0 back  5   qok + ∅ + al
+           die      front  7 e 0 back 13   ot + ∅ + am
+
+     W8
+        aqua
+           said:     aqua
+           written:  yal
+           other:    yr
+           read back: aqua
+        aqua vitae bis in die
+           said:     aqua vi-tae bis in die
+           written:  yal ctheqokees keo qokal otam
+           other:    yr cthesqokeeal key qokr otol
+           read back: aqua | vi-tom | bis | in | die
+        aqua vitae bis in die recipe radicem et folia salviae et coque in vino albo usque
+           said:     aqua vi-tae bis in die re-pe ra-cem et folia sal-viae et coque in vino al-bo usque
+           written:  yal ctheqokees keo qokal otam sheorqoteor shealdeair chal ykl oeerctheear chal kol qokal qoor cheerkeain ys
+           other:    yr cthesqokeeal key qokr otol sheamqoteam sherdear chr ykos oeeaiinctheeody chr ko qokr qoam cheeaiinkeair yal
+           read back: aqua | vi-tom | bis | in | die | re-pe | ra-cem | et | folia | sal-vue | et | coque | in | vino | al-bo | usque
+           aqua     front 16 e 0 back  5   y + ∅ + al
+           vi       front 11 e 1 back  8   cth + e + ∅
+           tae      front  1 e 2 back 15   qok + ee + s
+           bis      front 10 e 1 back 10   k + e + o
+           in       front  1 e 0 back  5   qok + ∅ + al
+           die      front  7 e 0 back 13   ot + ∅ + am
+        through a grille of 4 x 4, windows at [(0, 2), (1, 1), (1, 3), (3, 0)]
+           otam             qokal            yal              ykl             
+           qoor             ctheqokees       sheorqoteor      okeo            
+           oeerctheear      cheerkeain       chal             shealdeair      
+           qokal            okol             chal             ys              

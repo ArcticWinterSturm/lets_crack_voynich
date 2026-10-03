@@ -1,0 +1,15 @@
+# f2r: herbář, ruka 1, arch A2
+
+f2r.1: kydainy ypchol [daiin](Popisek f66r.82, popisek; a 4 dalších.) otchal ypchaiin ckholsy
+f2r.2: dorchory chkar s shor cthy cto
+f2r.3: qotaiin cthey y [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chy [ydy](Popisek f84r.3, u postavy.) chaiin
+f2r.4: coaiidy chtod dy cphy dals chokaiin d
+f2r.5: otochor al shodaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.) ytchaiin [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f2r.6: [saiin](Popisek f66r.12, popisek.) dain d dkol sor ytoldy [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) dchy cthy
+f2r.7: shor ckhy [daiiny](Popisek fRos.22, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f2r.8: kydain shaiin qoy s [shol](Popisek f89r2.10, u kusu rostliny.) fodan yksh olsheey daiildy
+f2r.9: dls sho kol [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qokey ykody so [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) yky dain daiisol
+f2r.10: qoky cholaiin [shol](Popisek f89r2.10, u kusu rostliny.) sheky [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthey keol [saiin](Popisek f66r.12, popisek.) eaiin
+f2r.11: ychain [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chy dalor shan [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.) [olsaiin](Popisek f83r.46, u trubky, kádě nebo vody.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) ckhor
+f2r.12: [okol](Popisek f67v1.5, popisek; a 6 dalších.) chy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthor yor an chan [saiin](Popisek f66r.12, popisek.) chety chyky [sal](Popisek f70v1.3, u postavy v zodiaku.)
+f2r.13: sho ykeey [chey](Popisek f69r.8, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) chcthy

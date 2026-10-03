@@ -1,0 +1,13 @@
+# f45r: herbář, ruka 1, arch F4
+
+f45r.1: pykydal shaikhy [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) shey qop [char](Popisek f69r.9, popisek; a 3 dalších.) opchal ypchor ofchar
+f45r.2: shor cthy qoky qokol qokaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ykaiin [dar](Popisek f67v1.4, popisek; a 4 dalších.) om
+f45r.3: qo chcthy kchol [daiin](Popisek f66r.82, popisek; a 4 dalších.) qoaiin cthy chaiin ykeey cthom
+f45r.4: lor y kaiin [ykeol](Popisek f66r.5, popisek.) [ykeol](Popisek f66r.5, popisek.) cham
+f45r.5: kol sho pchor [kchey](Popisek f67r2.7, popisek.) ty opchaldy otshy qokchy dol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f45r.6: [otchar](Popisek f89v1.3, u kusu rostliny.) okchar [daiin](Popisek f66r.82, popisek; a 4 dalších.) [ytchody](Popisek f68r1.18, u hvězdy.) tcholol [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [dary](Popisek f66r.4, popisek; a 2 dalších.)
+f45r.7: lchar [qor](Popisek f66r.3, popisek.) y [kar](Popisek f73r.31, u postavy v zodiaku.) [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f45r.8: tchol cthy qodaiin cthy dain otydal [daiin](Popisek f66r.82, popisek; a 4 dalších.) g
+f45r.9: or chain dain ykolody ytaiin qotchol kol dy
+f45r.10: [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) yky [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) kair [daldy](Popisek f75v.22, u postavy; a 1 dalších.) dalor cheol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f45r.11: l [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) okcho laldan daldaiin

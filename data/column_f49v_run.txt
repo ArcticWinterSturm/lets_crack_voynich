@@ -1,0 +1,39 @@
+  column: p o r y e @140; k s p o r y e @140; @164; p o r y e @140; d y e k y
+     p      kshor shol cphokchol chcfhhy
+     o      qokchy qokchod sho ckhy
+     r      chotchy chcthy cthey koddy
+     y      okeodsho chotshol dam
+     e      shol shodaiin qotchar
+     @140;  qotchy chokchy choky
+     k      chotchy chodaiin dan
+     s      qoteees cheo daiin dol
+     p      ochor sheeod ksheo dl
+     o      qoksho daiin shckhy dar
+     r      dchol cthol daiin choky
+     y      ochokeey ckhey daiin dain chokag
+     e      qokeol chokeeody otol kcho s chol daiin
+     @140;  fchochor shol tchol opcheodal dchsy chotchy
+     @164;  dcho d chol chokchodaiin chokchy tchol okchokol
+     p      tchotchey chokeeodol rcheey otchodar dcho dchog
+     o      shocho oaiin sheo choty
+     r      qotcho cheol chol s cho chcthey dcheol chotchody
+     y      chokeo sho cheor cheokchet chor daiin dy daiin qokg
+     e      oaiin chy daiin chol chaiin kshardy chokchy
+     @140;  qokeaiin cheo chor choteey kcheol dain cho daisin
+     d      chokaiin cho dls chariin daiin chain dy chetcho dy
+     y      oaiin cheky cho rchseesy kchor sol chctho s
+     e      qotcheol chey chor chokaly chor dal chaiin d
+     k      chol chor ches chkalchy chokeeoky chokoran
+     y      ykchokeo r cheey daiin
+
+  best group of glyphs shared by the lines of one margin glyph, first word: oke in 4 of 5 lines under y, in 2 of the other 21
+     as strong or stronger with the margin glyphs shuffled: 600 of 5000
+
+  best group of glyphs shared by the lines of one margin glyph, any word: cha in 3 of 4 lines under e, in 1 of the other 22
+     as strong or stronger with the margin glyphs shuffled: 1716 of 5000
+
+  the three cycles: lines at the same place against lines at different places
+     shared words                       same - different -0.006; shuffled places as high in 3672 of 5000
+     shared cores                       same - different -0.002; shuffled places as high in 2634 of 5000
+     same first glyph                   same - different +0.019; shuffled places as high in 2627 of 5000
+     likeness of the number of words    same - different -0.207; shuffled places as high in 3850 of 5000

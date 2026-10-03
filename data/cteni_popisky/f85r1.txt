@@ -1,0 +1,37 @@
+# f85r1: text, ruka 2, arch N1
+
+f85r1.1: pdsheody shdol shey [otchdy](Popisek fRos.45, popisek; a 5 dalších.) [dshedy](Popisek f84r.12, u postavy.) soeeedy dchefoey sair [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) sodair shey
+f85r1.2: yoiin cheey qocthdy [otedy](Popisek fRos.72, popisek; a 9 dalších.) dol ar aiin okshd okchedy [otedy](Popisek fRos.72, popisek; a 9 dalších.) chckhdy [otam](Popisek f72r2.29, u postavy v zodiaku.)
+f85r1.3: tarar [otedy](Popisek fRos.72, popisek; a 9 dalších.) opcheey ykdair chy [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) qokchdy [otedy](Popisek fRos.72, popisek; a 9 dalších.) cheol [saiin](Popisek f66r.12, popisek.) [otedam](Popisek fRos.100, popisek.)
+f85r1.4: odeedaiin qokechy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chekchy olshedy qokeedy doltshdy [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [otchdy](Popisek fRos.45, popisek; a 5 dalších.) [ols](Popisek fRos.75, popisek; a 2 dalších.)
+f85r1.5: tchedy kchedy qodaiin [olkeedy](Popisek f82v.39, u postavy.) [oraiin](Popisek fRos.91, popisek.) olshedy [okchy](Popisek fRos.51, popisek; a 1 dalších.) kedy tedy tdam
+f85r1.6: roraiin shey pchey qokeey [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ol [shedy](Popisek f77v.2, u trubky, kádě nebo vody.)
+f85r1.7: pchedy [oraiin](Popisek fRos.91, popisek.) shefchdy qopar sheedy qokedy qotchedy kchdar ypchdy ldo
+f85r1.8: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chckhdy qotchdy opchsd qokchdy otchy qodal [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [shdar](Popisek f68r2.11, u hvězdy.) [oram](Popisek f88r.13, u kusu rostliny.)
+f85r1.9: tsheed lchey qokeshy [dair](Popisek f69r.14, popisek; a 1 dalších.) shedar [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qo ar chofchdy [ofar](Popisek f67r2.34, popisek.)
+f85r1.10: [dair](Popisek f69r.14, popisek; a 1 dalších.) chotaiin cheod cheolkeedy
+f85r1.11: pdar ol shdair qopcheedy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chdal [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) shefshoro raiin dolor aiin opakam
+f85r1.12: tdain [okeody](Popisek f72v2.15, u postavy v zodiaku; a 4 dalších.) lchdy lkor oeeseary [dar](Popisek f67v1.4, popisek; a 4 dalších.) shedaiin [oto](Popisek f69r.7, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) dlar am
+f85r1.13: rsheodar qocthy [kar](Popisek f73r.31, u postavy v zodiaku.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) ykeeeody qotal ol s aiin ol [daldy](Popisek f75v.22, u postavy; a 1 dalších.) shody
+f85r1.14: daror sheedy keody [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) s ar aiin cheedy [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [dar](Popisek f67v1.4, popisek; a 4 dalších.) al odaiiin
+f85r1.15: qokeeodaiin [chey](Popisek f69r.8, popisek.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) al dl sheokey cheokaiin ol keeo [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [olky](Popisek f80r.7, u postavy; a 1 dalších.)
+f85r1.16: shoiin qokar [okar](Popisek fRos.131, popisek; a 4 dalších.) y cheey
+f85r1.17: polky shey olkedaiin shor cphedy [dair](Popisek f69r.14, popisek; a 1 dalších.) shcphhy [opchey](Popisek f70v1.3, u postavy v zodiaku.) shtor aiinsham
+f85r1.18: olkeey otchey qokedy qodaiin chctahy checphey [otshey](Popisek f68r1.14, u hvězdy.) qokshey schdy [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f85r1.19: [okchy](Popisek fRos.51, popisek; a 1 dalších.) [okchdy](Popisek fRos.90, popisek; a 3 dalších.) otchedy [dam](Popisek f65r.1, u rostliny; a 1 dalších.) lam
+f85r1.20: pcheo y kshedy qocphdy qofol shdaldy dairar cheeteey otchedy qokchdy dy
+f85r1.21: daiir [cheody](Popisek f89r2.19, u kusu rostliny.) [oraiin](Popisek fRos.91, popisek.) ol [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) cheocthey [olor](Popisek f68r1.20, u hvězdy.) [otedy](Popisek fRos.72, popisek; a 9 dalších.) qotaiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chedy
+f85r1.22: ydair [tar](Popisek f70v1.2, u postavy v zodiaku.) chedy [oraiin](Popisek fRos.91, popisek.) ychedy [okedy](Popisek fRos.24, popisek; a 3 dalších.)
+f85r1.23: pchdaiin shodaiin shofshedy [yteody](Popisek f72v2.14, u postavy v zodiaku.) ypar [ches](Popisek f72r3.7, u postavy v zodiaku; a 1 dalších.) aiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dy qopar shetam
+f85r1.24: tedair [ykeedy](Popisek f72v1.21, u postavy v zodiaku; a 1 dalších.) dain cheedy qokar chedy [okar](Popisek fRos.131, popisek; a 4 dalších.) sheekeey qokedy olchedy
+f85r1.25: schedaiir [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) chcthdy qokaiin ykchedy
+f85r1.26: pchdair or shshdar qopchedy [opchdy](Popisek fRos.96, popisek; a 1 dalších.) qofchdy [dar](Popisek f67v1.4, popisek; a 4 dalších.) s aiin chcphdy [dar](Popisek f67v1.4, popisek; a 4 dalších.) or [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f85r1.27: ychedy shetshdy qotar [okedy](Popisek fRos.24, popisek; a 3 dalších.) [qokal](Popisek fRos.157, popisek; a 2 dalších.) [saiin](Popisek f66r.12, popisek.) ol karar odeeeg
+f85r1.28: kchedar yteol [okchdy](Popisek fRos.90, popisek; a 3 dalších.) qekedy [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) [odor](Popisek f101v.17, u kusu rostliny.) ar chedy [otechdy](Popisek f82v.1, u postavy.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) cphedy
+f85r1.29: [oees](Popisek f72v1.8, u postavy v zodiaku.) aiin ol keeody or s cheey qokchdy qotol [okar](Popisek fRos.131, popisek; a 4 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) otchy [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
+f85r1.30: dorchdy [oraiin](Popisek fRos.91, popisek.) okeder chcthy [okedy](Popisek fRos.24, popisek; a 3 dalších.) [chdy](Popisek fRos.151, popisek; a 2 dalších.) [chdy](Popisek fRos.151, popisek; a 2 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [otchdy](Popisek fRos.45, popisek; a 5 dalších.) otalom
+f85r1.31: podaiin [shdar](Popisek f68r2.11, u hvězdy.) ypchdar [dar](Popisek f67v1.4, popisek; a 4 dalších.) ypchdy qopol [dar](Popisek f67v1.4, popisek; a 4 dalších.) keshar dchdal [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [air](Popisek f66r.26, popisek; a 4 dalších.) y
+f85r1.32: ytor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shdy](Popisek fRos.66, popisek.) tody qotchdy otchol chees or eeodaiin or [aral](Popisek f72r3.32, u postavy v zodiaku.) olkam
+f85r1.33: raraiiin shey osaiin [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) ytar [otedy](Popisek fRos.72, popisek; a 9 dalších.) or aiin [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) olar [olkeedy](Popisek f82v.39, u postavy.)
+f85r1.34: ysheedy ksheey qokor or chod lkchedy qotody qokar shty [otarar](Popisek f101v.7, u kusu rostliny.)
+f85r1.35: s ar chedar olpchdy [otol](Popisek fRos.149, popisek; a 4 dalších.) otchedy

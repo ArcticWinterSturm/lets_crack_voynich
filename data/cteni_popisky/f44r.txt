@@ -1,0 +1,13 @@
+# f44r: herbář, ruka 1, arch F4
+
+f44r.1: tshodpy oraiphy koees ypsholy shy otoloaiin
+f44r.2: ydsh dyeees y ty [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) okchey qykchey dchy dy
+f44r.3: oair ekokeey kshotol [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ototaykal
+f44r.4: ychor ykchey [ykchy](Popisek f67r2.7, popisek.) [chody](Popisek f89v2.12, u kusu rostliny.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f44r.5: toy shysho qoteey [char](Popisek f69r.9, popisek; a 3 dalších.) cheeky [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) [ytey](Popisek f69r.13, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f44r.6: dshor y tchol shy o qotchy otchy [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f44r.7: qotch oqd [shol](Popisek f89r2.10, u kusu rostliny.) qotshy oyty chom
+f44r.8: pshy [opchey](Popisek f70v1.3, u postavy v zodiaku.) qopchy ofchey roiry sholos [ykchy](Popisek f67r2.7, popisek.)
+f44r.9: otchol ol dchckhy qoky qotchy qokchy qokyd
+f44r.10: qokchor [okchy](Popisek f67r2.5, popisek; a 1 dalších.) qoto ykol [choky](Popisek f99r.23, u kusu rostliny.) [choky](Popisek f99r.23, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f44r.11: ytsho qockhy [okchody](Popisek f68r3.21, u hvězdy.)

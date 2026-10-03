@@ -1,0 +1,13 @@
+# f47r: herbář, ruka 1, arch F2
+
+f47r.1: [oly](Popisek f69r.16, popisek.) sheaiin [shol](Popisek f89r2.10, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.)
+f47r.2: chokchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) choldy [dair](Popisek f69r.14, popisek; a 1 dalších.) chad aiin
+f47r.3: [dor](Popisek fRos.146, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chy chaiin ckhey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dain [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.)
+f47r.4: qokcheo cthey chokain [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) kchdal
+f47r.5: dain olshey chokolg
+f47r.6: folr [chey](Popisek f69r.8, popisek.) so [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) aiin [shol](Popisek f89r2.10, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) cholol
+f47r.7: schesy kchor cthaiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)
+f47r.8: shokeey chy tchod choy sho [chtchy](Popisek f89v2.25, u kusu rostliny.) ctham
+f47r.9: qoko kor chaiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) okcho kchorsy
+f47r.10: shy otcho keey tor [chey](Popisek f69r.8, popisek.) otchy tchol dain [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f47r.11: dsho cphy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [daiiny](Popisek fRos.22, popisek.)

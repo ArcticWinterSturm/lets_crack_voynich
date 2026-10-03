@@ -1,0 +1,42 @@
+# f77r: lázně, ruka 2, arch M3
+
+f77r.9: poldarais ol qokol [chey](Popisek f69r.8, popisek.) qopchedy qopchedy dylches olkedy [loly](Popisek f84r.5, u postavy.)
+f77r.10: [tolchd](Popisek f100v.1, u kusu rostliny.) ar shey qotaiin [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) qokol [chdy](Popisek f69r.14, popisek; a 2 dalších.) qokain chetey [sal](Popisek f70v1.3, u postavy v zodiaku.)
+f77r.11: qoteedy qokaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) shcthey qokeedy [oteedy](Popisek f82v.48, u trubky, kádě nebo vody; a 3 dalších.) cham
+f77r.12: solteedy qoteedy qodeedy chedaiin chedy shedaiin shealol ched
+f77r.13: qokeedy qol sheedy [shol](Popisek f89r2.10, u kusu rostliny.) tedy chedy lsheedy qokedy qolal chedy
+f77r.14: sokcheey sain sheeol qoteedy qokaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokeedy [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.)
+f77r.15: qokeedy [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qotol [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokaiin sheety qokeed y lchedy [lol](Popisek f75v.51, u trubky, kádě nebo vody.)
+f77r.16: sshedy qotaiin chedy qokaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qolcheedy qokeedy [lol](Popisek f75v.51, u trubky, kádě nebo vody.)
+f77r.17: qoteedy qoteedy qokedy sheed qeey [saiin](Popisek f66r.12, popisek.) sheety qokeedy [lol](Popisek f75v.51, u trubky, kádě nebo vody.)
+f77r.18: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheedy lshey qo l or chees sheckhedy qol cheedy qotaiin
+f77r.19: qokeedy lchey lsheey qokeedy qokeedy qokar qokeey laiin [chey](Popisek f69r.8, popisek.)
+f77r.20: qotain sheal qokeedy qoteey qokain [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) dalchedy
+f77r.21: chedaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokeedy qokedy qokeey chedy shear olaiiny
+f77r.22: qoteedy al lchedy r oin chy chedaiin cheey [okedy](Popisek f84r.4, u postavy; a 3 dalších.) qoky
+f77r.23: sheoky qokaiin chedy lchedy olshedy qokeedy chedy [qokal](Popisek f75v.25, u postavy; a 2 dalších.)
+f77r.24: [daiin](Popisek f66r.82, popisek; a 4 dalších.) dol shor cphey lfcheal shear qolchy
+f77r.25: [otedy](Popisek f77r.3, u trubky, kádě nebo vody; a 9 dalších.) qokar [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) [qokal](Popisek f75v.25, u postavy; a 2 dalších.) shedar [dal](Popisek f75v.23, u postavy; a 3 dalších.) chedy daror
+f77r.26: qoteedy qokeedy qokaiin chcthy lchedy qokaly
+f77r.27: solchedy qokain [okaiin](Popisek f83v.35, u trubky, kádě nebo vody; a 4 dalších.) [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qokeedy [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.)
+f77r.28: olchey qotey qokain olcheedy [sar](Popisek f100r.5, u kusu rostliny.) lom
+f77r.29: [saiin](Popisek f66r.12, popisek.) cheeol qokeedy qokeedy qotal
+f77r.30: qokaiin chckhey sa iin qolkain cheeky [lol](Popisek f75v.51, u trubky, kádě nebo vody.)
+f77r.31: qokain chckhy qokeey [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) qotary
+f77r.32: [qor](Popisek f66r.3, popisek.) [ain](Popisek fRos.3, popisek; a 1 dalších.) cheol ol chealor cheey qeteiiin [dary](Popisek f75v.30, u postavy; a 2 dalších.)
+f77r.33: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chedy qol keedy qoteeedy [sar](Popisek f100r.5, u kusu rostliny.) oiiiin cheety dy
+f77r.34: qokaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) chedy qolchedy qokaiin qokaiin checkhy raiin
+f77r.35: solkeey [okaiin](Popisek f83v.35, u trubky, kádě nebo vody; a 4 dalších.) chedy qokain sheedy qokaiin chedaiin chealy
+f77r.36: [dshedy](Popisek f84r.12, u postavy.) pchedy qotain chedy dolchl qokeedy qokol olchey
+f77r.37: teeolain [chey](Popisek f69r.8, popisek.) qoteedy qokain cheedy cheey lchedy
+f77r.38: pol [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qoeedy qokaiin chcphey qol ltaiin [shedy](Popisek f77v.2, u trubky, kádě nebo vody.) qol
+f77r.39: [olaiin](Popisek f82r.44, u postavy; a 2 dalších.) cheey sheckhey lsheey qykaiin sheedy laiin
+f77r.40: daiiin ol eeedy [okaiin](Popisek f83v.35, u trubky, kádě nebo vody; a 4 dalších.) sheeol qotaiin shody qoty
+f77r.41: [daiin](Popisek f66r.82, popisek; a 4 dalších.) sh qolchey [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) qotal r [ain](Popisek fRos.3, popisek; a 1 dalších.) chl s [arol](Popisek f99v.8, u kusu rostliny.)
+f77r.42: qokeedy [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) qokeedy qokeedy qokeey s aiin al
+f77r.43: d chee ol cheedy qotaiin qoteedy [qotedy](Popisek f75v.56, u trubky, kádě nebo vody.) raiin
+f77r.44: [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qepchedy qol cheedy qokear cheey [loly](Popisek f84r.5, u postavy.) dy
+f77r.45: qokaiin [ches](Popisek f72r3.7, u postavy v zodiaku; a 1 dalších.) lchear [dal](Popisek f75v.23, u postavy; a 3 dalších.) chr sl s [ain](Popisek fRos.3, popisek; a 1 dalších.) ol raiin lod
+f77r.46: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chlchpsheey tal cheol dag as [otey](Popisek f73r.21, u postavy v zodiaku.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f77r.47: ysheey [dal](Popisek f75v.23, u postavy; a 3 dalších.) saiisol [sal](Popisek f70v1.3, u postavy v zodiaku.) dalo tain [dary](Popisek f75v.30, u postavy; a 2 dalších.) dalo
+f77r.48: [sodar](Popisek f89r2.17, u kusu rostliny.) oloky

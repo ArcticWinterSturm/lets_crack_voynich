@@ -1,0 +1,23 @@
+# f49r: herbář, ruka 1, arch G1
+
+f49r.1: pychol dy shor [shol](Popisek f89r2.10, u kusu rostliny.) shtchy shorpchor [opchor](Popisek f100v.3, u kusu rostliny.) shor [kchy](Popisek f67r2.10, popisek.)
+f49r.2: qotor sho chotchy choshy qopchar qo [dor](Popisek fRos.146, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f49r.3: dsho [dchor](Popisek fRos.9, popisek.) [dchor](Popisek fRos.9, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dor](Popisek fRos.146, popisek.) cheoraiin
+f49r.4: ksho qodain chotshy dodar
+f49r.5: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sheor [chey](Popisek f69r.8, popisek.) teey qotan
+f49r.6: ol or sheees sheoty choldaiin
+f49r.7: qokeor cheey qokchy qotody
+f49r.8: chot [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) chy cheet qolsor
+f49r.9: oykeeey [chey](Popisek f69r.8, popisek.) kshey choroiin
+f49r.10: sho r choiin shor shor shy
+f49r.11: chotcheol [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.)
+f49r.12: podaiin cheo kcho [daiin](Popisek f66r.82, popisek; a 4 dalších.) chcthy
+f49r.13: cod [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) y tcheol [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthodd
+f49r.14: qo shoqoky shor sheor [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f49r.15: [ochol](Popisek f72r1.11, u postavy v zodiaku.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) dchodaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f49r.16: qocho cheey dchey qotchody
+f49r.17: [olol](Popisek f75v.52, u trubky, kádě nebo vody.) ol [chey](Popisek f69r.8, popisek.) [chey](Popisek f69r.8, popisek.) [kchy](Popisek f67r2.10, popisek.) qotchol chosory
+f49r.18: sheor cheol od cho dcheeey qot chotchy
+f49r.19: dcheo r cheey keolchey chokchol chokan
+f49r.20: qotcho chods cho chochy chs oriin
+f49r.21: odcho [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ety [shol](Popisek f89r2.10, u kusu rostliny.)

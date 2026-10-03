@@ -1,0 +1,10 @@
+# f38v: herbář, ruka 1, arch E3
+
+f38v.1: okchop [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shotol [oteol](Popisek f100r.20, u kusu rostliny.) okeea s [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) d aiin d
+f38v.2: choiin shey key sho oiin s [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ldy okeaiin o kom
+f38v.3: qokeey keor [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okey](Popisek f72v3.5, u postavy v zodiaku.) keey [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) s
+f38v.4: [okeey](Popisek f69r.8, popisek; a 5 dalších.) d aiin qokeey chotey tody [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) aiiin d
+f38v.5: qoty [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [oteeol](Popisek f71r.15, u postavy v zodiaku.) dody cheod [chody](Popisek f89v2.12, u kusu rostliny.)
+f38v.6: sho keeey key tey [daiin](Popisek f66r.82, popisek; a 4 dalších.) daiiin dain dain
+f38v.7: [daiin](Popisek f66r.82, popisek; a 4 dalších.) qol chy dain or [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain [daldy](Popisek f75v.22, u postavy; a 1 dalších.)
+f38v.8: o aiin [char](Popisek f69r.9, popisek; a 3 dalších.) chshol chokaiin

@@ -1,0 +1,114 @@
+  Voynich A: ending -> next core 0.030, place in line -> ending 0.026, four commonest cores 45% of the words
+  Voynich B: ending -> next core 0.082, place in line -> ending 0.045, four commonest cores 53% of the words
+
+  pairs: 63 texts
+     facts passed of 21: median 13, best 16 (oldnorse_brennu_njals_saga)
+     word gain: median 0.151, lowest 0.016, at most 0.025 in 1
+     core gain: median 0.055, lowest 0.009, at most 0.005 in 0
+     written words found in Voynich B: median 53%
+     glyphs per letter of the input: median 1.81
+     ending -> next core: median 0.022, lowest 0.008
+     place in line -> ending: median -0.000, lowest -0.002
+     four commonest cores: median 50% of the words, highest 62%
+     fails in more than half: hapax share (63), type/token (9000 words) (63), word-bigram gain (bits) (62), Zipf top-20 length ratio (61), top-10 word coverage (61), repeated bigrams vs shuffled (61), ending climate (mbit) (55)
+
+  syllables: 50 texts
+     facts passed of 21: median 10.0, best 12 (lombard_gagnola_storia_di_mila)
+     word gain: median 0.636, lowest 0.220, at most 0.025 in 0
+     core gain: median 0.521, lowest 0.216, at most 0.005 in 0
+     written words found in Voynich B: median 50%
+     glyphs per letter of the input: median 1.79
+     ending -> next core: median 0.046, lowest 0.010
+     place in line -> ending: median -0.000, lowest -0.001
+     four commonest cores: median 25% of the words, highest 35%
+     fails in more than half: word entropy (bits) (50), top-10 word coverage (50), repeated bigrams vs shuffled (50), word-bigram gain (bits) (50), frequent words in bursts (50), ending climate (mbit) (50), hapax share (49), ending agreement (neighbours) (45), last glyph / word as predictor (45), bits per glyph (44), Zipf top-20 length ratio (41)
+
+  triples: 63 texts
+     facts passed of 21: median 7, best 10 (polish_biblia_krolowej_zofii)
+     word gain: median 0.112, lowest 0.006, at most 0.025 in 5
+     core gain: median 0.014, lowest 0.001, at most 0.005 in 8
+     written words found in Voynich B: median 35%
+     glyphs per letter of the input: median 1.38
+     ending -> next core: median 0.009, lowest 0.001
+     place in line -> ending: median 0.000, lowest -0.002
+     four commonest cores: median 45% of the words, highest 58%
+     fails in more than half: bits per glyph (63), hapax share (63), word boundary coupling (63), coupling inside line (mbit) (63), word entropy (bits) (63), top-10 word coverage (63), k-stems: qok after -y (63), k-stems: ok after -n (63), ch-stems with a prefix (63), repeated bigrams vs shuffled (63), last glyph / word as predictor (62), word-bigram gain (bits) (58), ending climate (mbit) (56), Zipf top-20 length ratio (53)
+
+  consonants: 50 texts
+     facts passed of 21: median 12.0, best 15 (mhg_herbort_von_fritzlar_liet_)
+     word gain: median 0.065, lowest 0.024, at most 0.025 in 1
+     core gain: median 0.013, lowest 0.003, at most 0.005 in 3
+     written words found in Voynich B: median 51%
+     glyphs per letter of the input: median 1.81
+     ending -> next core: median 0.013, lowest 0.006
+     place in line -> ending: median 0.000, lowest -0.002
+     four commonest cores: median 54% of the words, highest 73%
+     fails in more than half: hapax share (50), type/token (9000 words) (50), Zipf top-20 length ratio (50), ending climate (mbit) (50), top-10 word coverage (49), word-bigram gain (bits) (49), word entropy (bits) (40), repeated bigrams vs shuffled (39)
+
+  both turn: 63 texts
+     facts passed of 21: median 13, best 14 (amharic_bible_nt)
+     word gain: median 0.011, lowest 0.003, at most 0.025 in 56
+     core gain: median 0.003, lowest 0.000, at most 0.005 in 49
+     written words found in Voynich B: median 52%
+     glyphs per letter of the input: median 1.89
+     ending -> next core: median 0.255, lowest 0.074
+     place in line -> ending: median -0.000, lowest -0.002
+     four commonest cores: median 34% of the words, highest 35%
+     fails in more than half: hapax share (63), type/token (9000 words) (63), last glyph / word as predictor (63), top-10 word coverage (63), frequent words in bursts (63), ending climate (mbit) (63), coupling across line (mbit) (62), ABA vs last-glyph chain (61)
+
+  syllables, both turn: 50 texts
+     facts passed of 21: median 11.0, best 13 (mhg_herbort_von_fritzlar_liet_)
+     word gain: median 0.001, lowest 0.000, at most 0.025 in 50
+     core gain: median 0.000, lowest 0.000, at most 0.005 in 50
+     written words found in Voynich B: median 44%
+     glyphs per letter of the input: median 1.92
+     ending -> next core: median 0.205, lowest 0.123
+     place in line -> ending: median -0.000, lowest -0.002
+     four commonest cores: median 15% of the words, highest 19%
+     fails in more than half: bits per glyph (50), last glyph / word as predictor (50), word entropy (bits) (50), top-10 word coverage (50), ending climate (mbit) (50), hapax share (49), repeated bigrams vs shuffled (48), ABA vs last-glyph chain (46), type/token (9000 words) (44), frequent words in bursts (42), coupling across line (mbit) (27)
+
+  syllables, step in line: 50 texts
+     facts passed of 21: median 10.0, best 13 (leonese_fuero_juzgo_fueros)
+     word gain: median 0.099, lowest 0.022, at most 0.025 in 2
+     core gain: median 0.040, lowest 0.012, at most 0.005 in 0
+     written words found in Voynich B: median 47%
+     glyphs per letter of the input: median 1.87
+     ending -> next core: median 0.051, lowest 0.015
+     place in line -> ending: median 0.050, lowest 0.009
+     four commonest cores: median 16% of the words, highest 20%
+     fails in more than half: bits per glyph (50), last glyph / word as predictor (50), word entropy (bits) (50), top-10 word coverage (50), repeated bigrams vs shuffled (50), hapax share (49), ABA vs last-glyph chain (49), word-bigram gain (bits) (48), ending agreement (neighbours) (40), type/token (9000 words) (38), Zipf top-20 length ratio (32), ending climate (mbit) (28)
+
+  syllables, running key: 50 texts
+     facts passed of 21: median 12.0, best 14 (latin_herbarium_egerton747)
+     word gain: median 0.000, lowest 0.000, at most 0.025 in 49
+     core gain: median 0.000, lowest 0.000, at most 0.005 in 49
+     written words found in Voynich B: median 36%
+     glyphs per letter of the input: median 2.02
+     ending -> next core: median 0.000, lowest -0.011
+     place in line -> ending: median -0.000, lowest -0.001
+     four commonest cores: median 9% of the words, highest 14%
+     fails in more than half: bits per glyph (50), last glyph / word as predictor (50), word entropy (bits) (50), top-10 word coverage (50), ending climate (mbit) (49), type/token (9000 words) (48), hapax share (46), repeated bigrams vs shuffled (41)
+
+  syllables, key from input: 50 texts
+     facts passed of 21: median 9.0, best 11 (hawaiian_baibala_nt_1868)
+     word gain: median 0.239, lowest 0.026, at most 0.025 in 0
+     core gain: median 0.260, lowest 0.066, at most 0.005 in 0
+     written words found in Voynich B: median 36%
+     glyphs per letter of the input: median 2.02
+     ending -> next core: median 0.058, lowest 0.007
+     place in line -> ending: median -0.000, lowest -0.001
+     four commonest cores: median 10% of the words, highest 19%
+     fails in more than half: bits per glyph (50), ending agreement (neighbours) (50), word entropy (bits) (50), top-10 word coverage (50), repeated bigrams vs shuffled (50), word-bigram gain (bits) (50), last glyph / word as predictor (49), ending climate (mbit) (49), type/token (9000 words) (48), hapax share (46), frequent words in bursts (45)
+
+  shuffled: 63 texts
+     facts passed of 21: median 14, best 15 (aljamiado_alcoran_toledo_1606_)
+     word gain: median 0.004, lowest 0.002, at most 0.025 in 63
+     core gain: median 0.000, lowest 0.000, at most 0.005 in 63
+     written words found in Voynich B: median 53%
+     glyphs per letter of the input: median 1.81
+     ending -> next core: median -0.000, lowest -0.003
+     place in line -> ending: median -0.000, lowest -0.002
+     four commonest cores: median 50% of the words, highest 62%
+     fails in more than half: hapax share (63), type/token (9000 words) (63), Zipf top-20 length ratio (63), top-10 word coverage (61), last glyph / word as predictor (56), ending climate (mbit) (54)
+
+[exited with code 0]

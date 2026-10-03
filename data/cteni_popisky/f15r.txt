@@ -1,0 +1,17 @@
+# f15r: herbář, ruka 1, arch B2
+
+f15r.1: tshor shey tchaly shy chtols shey [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f15r.2: otchor qokchor [oly](Popisek f69r.16, popisek.) [okor](Popisek f82r.34, u postavy; a 2 dalších.) shy koly
+f15r.3: qokaiin qotchy tydy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthy
+f15r.4: scheaiin chodaiin chl sol ckhaiin [sal](Popisek f70v1.3, u postavy v zodiaku.)
+f15r.5: qotchy r shor cthy [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy dy
+f15r.6: dchy ko kaiin [chdy](Popisek f69r.14, popisek; a 2 dalších.) [saiin](Popisek f66r.12, popisek.) [okear](Popisek f68r1.16, u hvězdy.)
+f15r.7: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shkaiin cthy sho keocthy
+f15r.8: shocthy [tol](Popisek f67r2.56, u hvězdy.) kaiin s dain ctholy
+f15r.9: octhain qokaiin [chos](Popisek f100v.13, u kusu rostliny.) [odaiin](Popisek f68r2.9, u hvězdy.) cthl s y
+f15r.10: ychain [chckhhy](Popisek f70v2.14, u postavy v zodiaku.) [okshy](Popisek f75v.18, u postavy.) saiiin dolchds
+f15r.11: [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) chl sy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) choross
+f15r.12: qotor shor tcheor chy cthaiin shan
+f15r.13: ykshol [dor](Popisek fRos.146, popisek.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) cthy dain sky shor shoty
+f15r.14: otcho [kchy](Popisek f67r2.10, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ithar ytol [dor](Popisek fRos.146, popisek.) dom
+f15r.15: qotchor chaiin chy kol daky

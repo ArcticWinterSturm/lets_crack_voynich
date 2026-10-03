@@ -1,0 +1,14 @@
+# f9v: herbář, ruka 1, arch B1
+
+f9v.1: fochor oporody [opy](Popisek fRos.64, popisek; a 1 dalších.) shor [daiin](Popisek f66r.82, popisek; a 4 dalších.) qopchypcho qofol [shol](Popisek f89r2.10, u kusu rostliny.) cfhol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f9v.2: [dchor](Popisek fRos.9, popisek.) qoaiin chkaiin cthor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cphol dy [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) qokaiin dy
+f9v.3: [ykey](Popisek f73v.28, u postavy v zodiaku; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ykaiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [oeees](Popisek f72v1.6, u postavy v zodiaku.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f9v.4: [ytey](Popisek f69r.13, popisek.) tch y kaiin cthor [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) toldy
+f9v.5: pchor ypcheey qotor ypchy olcfholy to ar [chty](Popisek f66r.82, popisek.) daiiin
+f9v.6: odol choy ksheody [chody](Popisek f89v2.12, u kusu rostliny.) dain otchy cthod yko
+f9v.7: qo [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ctchy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [dor](Popisek fRos.146, popisek.) daim
+f9v.8: soiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokcho rokyd [daly](Popisek fRos.37, popisek.)
+f9v.9: [daiin](Popisek f66r.82, popisek; a 4 dalších.) chy tor chyty [dary](Popisek f66r.4, popisek; a 2 dalších.) ytoldy
+f9v.10: [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) kchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chy kyty
+f9v.11: ychor chshoty [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) kaiin
+f9v.12: chkaiin ckhy [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)

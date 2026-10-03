@@ -1,0 +1,628 @@
+
+
+=== 1. loci: Loci of one sign and runs of single-sign words inside a locus; does a series repeat in them.
+
+  pages with loci that hold one sign:
+     f49v    section H hand 1  26 loci {'L0': 26}: p o r y e @140; k s p o @192; y e @140; @164; p o @192; y e @140; d y e k y
+     f66r    section T hand 5  33 loci {'L0': 33}: y o s sh y d o p @169; x d sh y p p y o d s p c @172; x t o @195; l r t o x p d
+     f69r    section C hand 4   5 loci {'L0': 5}: y d o l s
+             and loci of two signs: f69r.49 e d
+     f75v    section B hand 2   6 loci {'L0': 6}: s l l o r s
+     f76r    section T hand 2   9 loci {'L0': 9}: s d q s o l k r s
+
+  runs of three or more single-sign words inside one locus:
+     f11r.6     P0  from word  2,  3 signs: d s y
+     f13v.4     P0  from word  1,  3 signs: o l s
+     f36r.5     P0  from word  5,  3 signs: s o r
+     f57v.2     Cc  from word 44,  3 signs: d o l
+     f57v.3     Cc  from word  1, 68 signs: o l d r v x k m p @169;v t r @170; @171; y I @172; o l d r v x k m p @169;v t r @170; @171; y c @172; o l d r v x k m p @169;v t r @170; @171; y c @172; o l d r v x k m p @169;v t r @170; @171; y c @172;
+     f57v.5     Cc  from word  1,  5 signs: o v l r m
+     f57v.5     Cc  from word  7, 12 signs: d @170; c p s y l k x l r @171;
+     f57v.5     Cc  from word 20,  8 signs: o r a t l s d y
+     f57v.5     Cc  from word 33,  3 signs: x s l
+     fRos.62    Cc  from word 20,  4 signs: s y o d
+     fRos.62    Cc  from word 25,  3 signs: x k r
+     fRos.94    Cc  from word 26,  4 signs: o r a r
+     f102v2.19  P0  from word  6,  6 signs: o l o r o l
+     f111v.15   P0  from word 14,  3 signs: ? l s
+     f111v.18   P0  from word 10,  3 signs: o l r
+     f113r.35   P0  from word  1,  3 signs: y sh s
+     f115v.38   P0  from word  8,  3 signs: o l r
+
+  the same sign four times or more in a row along a line, spaces ignored: e 4 times: 9 places, o 9 times: 1 places
+     other than e: f70r1.1 o x 9
+
+  longest series that stands twice in one sequence (sequences of 6 signs or more), against its own signs shuffled:
+     f49v loci            26 signs  repeat of 6: p o @192; y e @140;      shuffled mean 1.81  p 0.001
+     f57v.3 word 1        68 signs  repeat of 18: @172; o l d r v x k m p @169;v t r @170; @171; y c @172; shuffled mean 2.21  p 0.001
+     f102v2.19 word 6      6 signs  repeat of 2: o l                      shuffled mean 0.71  p 0.354
+     f66r loci            33 signs  repeat of 2: sh y                     shuffled mean 1.94  p 0.906
+     f75v loci             6 signs  repeat of 0:                          shuffled mean 0.27  p 1.000
+     f76r loci             9 signs  repeat of 0:                          shuffled mean 0.00  p 1.000
+     f57v.5 word 7        12 signs  repeat of 0:                          shuffled mean 0.00  p 1.000
+     f57v.5 word 20        8 signs  repeat of 0:                          shuffled mean 0.00  p 1.000
+     shuffled manuscripts with a sequence as strong as the best: 1 of 1000
+
+  series of 3 signs that stand in two different sequences: 7; shuffled mean 3.43, as many or more in 47 of 1000
+     d o l        f57v.2 word 44, f69r loci
+     l o r        f102v2.19 word 6, f75v loci
+     o l r        f111v.18 word 10, f115v.38 word 8
+     o l s        f13v.4 word 1, f69r loci
+     o r a        f57v.5 word 20, fRos.94 word 26
+     y d o        f66r loci, f69r loci
+     y o d        f66r loci, fRos.62 word 20
+
+  series of 4 signs that stand in two different sequences: 0; shuffled mean 0.11, as many or more in 1000 of 1000
+
+
+=== 2. vertical: Signs read downwards: first, second and last sign of the lines, first sign of labels and of paragraphs.
+
+  first sign of a text line: 202 pages with 6 lines or more, 4107 lines; lines shuffled inside the page
+     longest series standing twice on one page (pages with the lowest p):
+        f42v     16 lines  repeat of 4: sh q ch o        shuffled mean 1.22  p 0.004
+        f102v2   17 lines  repeat of 4: p o d q          shuffled mean 1.73  p 0.006
+        f105v    38 lines  repeat of 5: p y d o p        shuffled mean 2.60  p 0.008
+        f4v      14 lines  repeat of 4: o sh q sh        shuffled mean 1.78  p 0.012
+        f30v     11 lines  repeat of 3: q ch o           shuffled mean 0.45  p 0.013
+        f4r      13 lines  repeat of 3: d o q            shuffled mean 0.67  p 0.013
+        pages with p of 0.01 or less: 3 of 202; shuffled manuscripts with a page as strong as the best: 217 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 14505, shuffled 10177 ± 189, as many or more in 0 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 1885, shuffled 1146 ± 46, as many or more in 0 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 245, shuffled 128 ± 13, as many or more in 0 of 1000
+     the same sign 1 lines lower: 267, shuffled 535 ± 19, as many or more in 1000 of 1000
+     the same sign 2 lines lower: 569, shuffled 509 ± 20, as many or more in 4 of 1000
+     the same sign 3 lines lower: 536, shuffled 485 ± 19, as many or more in 2 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): o q o q 10 (1.53); q ch o q 6 (0.51); t o q o 6 (0.59); p d q d 7 (1.03)
+        shuffled manuscripts with a series as far above chance as the best: 21 of 1000
+        o q o q starts at: f13v line 2, f23r line 7, f24r line 4, f35v line 8, f45v line 2, f55v line 2, f78v line 2, f83v line 27, f85r2 line 17, f108v line 16
+        q ch o q starts at: f28r line 3, f30v line 6, f49v line 18, f49v line 21, f78v line 20, f116r line 9
+     series of 5 that come back most above chance (count, shuffled mean): k o q o q 3 (0.03); d d q d sh 3 (0.06); t y t y o 4 (0.19); p s t t s 3 (0.08)
+        shuffled manuscripts with a series as far above chance as the best: 48 of 1000
+        k o q o q starts at: f13v line 1, f45v line 1, f55v line 1
+        d d q d sh starts at: f77r line 32, f108v line 21, f111r line 11
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 0.15, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.17, as many or more in 1000 of 1000
+
+  first sign of a text line: 202 pages with 6 lines or more, 4107 lines; lines shuffled inside the page, paragraph openings kept in place
+     longest series standing twice on one page (pages with the lowest p):
+        f42v     16 lines  repeat of 4: sh q ch o        shuffled mean 1.26  p 0.005
+        f102v2   17 lines  repeat of 4: p o d q          shuffled mean 1.77  p 0.007
+        f4v      14 lines  repeat of 4: o sh q sh        shuffled mean 1.94  p 0.013
+        f105v    38 lines  repeat of 5: p y d o p        shuffled mean 2.78  p 0.014
+        f2r      13 lines  repeat of 3: k d q            shuffled mean 0.45  p 0.015
+        f30v     11 lines  repeat of 3: q ch o           shuffled mean 0.60  p 0.015
+        pages with p of 0.01 or less: 2 of 202; shuffled manuscripts with a page as strong as the best: 223 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 14505, shuffled 10801 ± 194, as many or more in 0 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 1885, shuffled 1238 ± 48, as many or more in 0 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 245, shuffled 142 ± 14, as many or more in 0 of 1000
+     the same sign 1 lines lower: 267, shuffled 492 ± 19, as many or more in 1000 of 1000
+     the same sign 2 lines lower: 569, shuffled 492 ± 19, as many or more in 0 of 1000
+     the same sign 3 lines lower: 536, shuffled 503 ± 18, as many or more in 31 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): o q o q 10 (1.74); q ch o q 6 (0.52); y o q y 8 (1.41); q ch y t 3 (0.09)
+        shuffled manuscripts with a series as far above chance as the best: 44 of 1000
+        o q o q starts at: f13v line 2, f23r line 7, f24r line 4, f35v line 8, f45v line 2, f55v line 2, f78v line 2, f83v line 27, f85r2 line 17, f108v line 16
+        q ch o q starts at: f28r line 3, f30v line 6, f49v line 18, f49v line 21, f78v line 20, f116r line 9
+     series of 5 that come back most above chance (count, shuffled mean): k o q o q 3 (0.05); d d q d sh 3 (0.07); p s t t s 3 (0.07); t y t y o 4 (0.22)
+        shuffled manuscripts with a series as far above chance as the best: 158 of 1000
+        k o q o q starts at: f13v line 1, f45v line 1, f55v line 1
+        d d q d sh starts at: f77r line 32, f108v line 21, f111r line 11
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 0.16, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.21, as many or more in 1000 of 1000
+
+  second sign of a text line: 202 pages with 6 lines or more, 4107 lines; lines shuffled inside the page
+     longest series standing twice on one page (pages with the lowest p):
+        f78v     32 lines  repeat of 6: sh o e ch o e    shuffled mean 2.88  p 0.003
+        f54v     16 lines  repeat of 4: a a d o          shuffled mean 2.38  p 0.071
+        f24v     16 lines  repeat of 3: e o ch           shuffled mean 1.38  p 0.072
+        f30r     13 lines  repeat of 4: o o ch o         shuffled mean 2.53  p 0.107
+        f52v     14 lines  repeat of 3: ch t o           shuffled mean 1.59  p 0.119
+        f67r2    35 lines  repeat of 4: p o d t          shuffled mean 2.80  p 0.121
+        pages with p of 0.01 or less: 1 of 202; shuffled manuscripts with a page as strong as the best: 152 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 30086, shuffled 29900 ± 984, as many or more in 414 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 5902, shuffled 6024 ± 315, as many or more in 634 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 1137, shuffled 1208 ± 100, as many or more in 743 of 1000
+     the same sign 1 lines lower: 804, shuffled 823 ± 21, as many or more in 830 of 1000
+     the same sign 2 lines lower: 859, shuffled 783 ± 22, as many or more in 0 of 1000
+     the same sign 3 lines lower: 819, shuffled 741 ± 21, as many or more in 0 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): o ch k o 14 (4.12); ch l ch ch 6 (0.94); e l o ch 3 (0.20); l ch ch e 3 (0.22)
+        shuffled manuscripts with a series as far above chance as the best: 164 of 1000
+        o ch k o starts at: f2r line 10, f21r line 7, f22v line 11, f23v line 2, f37r line 3, f56v line 6, f84r line 17, f93r line 9, f105r line 31, f105v line 8, f108r line 21, f108v line 14, f111r line 48, f112v line 44
+        ch l ch ch starts at: f17v line 2, f22r line 4, f93r line 17, f104v line 27, f105r line 21, f106v line 12
+     series of 5 that come back most above chance (count, shuffled mean): a a a a ch 6 (0.97); sh o e ch o 3 (0.18); ch k ch a o 3 (0.27); ch ch e o o 3 (0.33)
+        shuffled manuscripts with a series as far above chance as the best: 668 of 1000
+        a a a a ch starts at: f76r line 37, f76v line 31, f107r line 33, f112r line 7, f112v line 16, f116r line 3
+        sh o e ch o starts at: f78v line 10, f78v line 16, f111r line 32
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 0.14, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.01, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.06, as many or more in 1000 of 1000
+
+  second sign of a text line: 202 pages with 6 lines or more, 4107 lines; lines shuffled inside the page, paragraph openings kept in place
+     longest series standing twice on one page (pages with the lowest p):
+        f78v     32 lines  repeat of 6: sh o e ch o e    shuffled mean 2.89  p 0.004
+        f24v     16 lines  repeat of 3: e o ch           shuffled mean 1.28  p 0.045
+        f47r     11 lines  repeat of 3: ch o o           shuffled mean 0.86  p 0.079
+        f54v     16 lines  repeat of 4: a a d o          shuffled mean 2.40  p 0.087
+        f67r2    35 lines  repeat of 4: p o d t          shuffled mean 2.81  p 0.121
+        f52v     14 lines  repeat of 3: ch t o           shuffled mean 1.62  p 0.126
+        pages with p of 0.01 or less: 1 of 202; shuffled manuscripts with a page as strong as the best: 190 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 30086, shuffled 29776 ± 943, as many or more in 363 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 5902, shuffled 5952 ± 292, as many or more in 563 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 1137, shuffled 1183 ± 94, as many or more in 684 of 1000
+     the same sign 1 lines lower: 804, shuffled 813 ± 22, as many or more in 653 of 1000
+     the same sign 2 lines lower: 859, shuffled 777 ± 22, as many or more in 0 of 1000
+     the same sign 3 lines lower: 819, shuffled 749 ± 20, as many or more in 1 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): o ch k o 14 (4.10); ch l ch ch 6 (1.13); l ch ch e 3 (0.23); e l o ch 3 (0.23)
+        shuffled manuscripts with a series as far above chance as the best: 166 of 1000
+        o ch k o starts at: f2r line 10, f21r line 7, f22v line 11, f23v line 2, f37r line 3, f56v line 6, f84r line 17, f93r line 9, f105r line 31, f105v line 8, f108r line 21, f108v line 14, f111r line 48, f112v line 44
+        ch l ch ch starts at: f17v line 2, f22r line 4, f93r line 17, f104v line 27, f105r line 21, f106v line 12
+     series of 5 that come back most above chance (count, shuffled mean): a a a a ch 6 (0.95); sh o e ch o 3 (0.17); ch k ch a o 3 (0.31); ch ch e o o 3 (0.39)
+        shuffled manuscripts with a series as far above chance as the best: 656 of 1000
+        a a a a ch starts at: f76r line 37, f76v line 31, f107r line 33, f112r line 7, f112v line 16, f116r line 3
+        sh o e ch o starts at: f78v line 10, f78v line 16, f111r line 32
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 0.15, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.01, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.05, as many or more in 1000 of 1000
+
+  last sign of a text line: 202 pages with 6 lines or more, 4107 lines; lines shuffled inside the page
+     longest series standing twice on one page (pages with the lowest p):
+        f75v     37 lines  repeat of 9: l y y y y n y y y shuffled mean 4.52  p 0.002
+        f111r    54 lines  repeat of 7: m m n y m y m    shuffled mean 4.32  p 0.012
+        f66v     13 lines  repeat of 4: m y y l          shuffled mean 1.86  p 0.019
+        f39r     16 lines  repeat of 4: g n y n          shuffled mean 1.88  p 0.021
+        f35v     21 lines  repeat of 5: n y r n n        shuffled mean 2.93  p 0.022
+        f22r     13 lines  repeat of 3: m n n            shuffled mean 0.94  p 0.052
+        pages with p of 0.01 or less: 1 of 202; shuffled manuscripts with a page as strong as the best: 110 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 49265, shuffled 49534 ± 1597, as many or more in 570 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 12518, shuffled 12349 ± 518, as many or more in 369 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 3029, shuffled 2998 ± 187, as many or more in 436 of 1000
+     the same sign 1 lines lower: 976, shuffled 972 ± 22, as many or more in 422 of 1000
+     the same sign 2 lines lower: 920, shuffled 922 ± 23, as many or more in 540 of 1000
+     the same sign 3 lines lower: 891, shuffled 874 ± 21, as many or more in 207 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): m n d n 3 (0.23); y l n l 8 (2.50); y s r r 3 (0.35); n d n n 4 (0.78)
+        shuffled manuscripts with a series as far above chance as the best: 780 of 1000
+        m n d n starts at: f53v line 6, f108r line 12, f112v line 37
+        y l n l starts at: f32r line 1, f76r line 41, f78r line 21, f79v line 39, f81r line 3, f83r line 38, f113r line 5, f113v line 4
+     series of 5 that come back most above chance (count, shuffled mean): y n g y m 3 (0.17); y d n y l 3 (0.19); r y y y l 9 (2.60); l n l n y 3 (0.32)
+        shuffled manuscripts with a series as far above chance as the best: 744 of 1000
+        y n g y m starts at: f85r1 line 25, f89r1 line 4, f107v line 23
+        y d n y l starts at: f17v line 5, f82r line 1, f114r line 16
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 1.73, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.10, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.02, as many or more in 1000 of 1000
+
+  last sign of a text line: 202 pages with 6 lines or more, 4107 lines; lines shuffled inside the page, paragraph openings kept in place
+     longest series standing twice on one page (pages with the lowest p):
+        f75v     37 lines  repeat of 9: l y y y y n y y y shuffled mean 4.53  p 0.002
+        f111r    54 lines  repeat of 7: m m n y m y m    shuffled mean 4.28  p 0.011
+        f39r     16 lines  repeat of 4: g n y n          shuffled mean 2.00  p 0.019
+        f66v     13 lines  repeat of 4: m y y l          shuffled mean 2.00  p 0.027
+        f35v     21 lines  repeat of 5: n y r n n        shuffled mean 3.01  p 0.035
+        f22r     13 lines  repeat of 3: m n n            shuffled mean 0.92  p 0.055
+        pages with p of 0.01 or less: 1 of 202; shuffled manuscripts with a page as strong as the best: 105 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 49265, shuffled 49297 ± 1488, as many or more in 502 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 12518, shuffled 12241 ± 511, as many or more in 290 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 3029, shuffled 2960 ± 185, as many or more in 335 of 1000
+     the same sign 1 lines lower: 976, shuffled 969 ± 22, as many or more in 370 of 1000
+     the same sign 2 lines lower: 920, shuffled 921 ± 22, as many or more in 518 of 1000
+     the same sign 3 lines lower: 891, shuffled 874 ± 21, as many or more in 222 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): m n d n 3 (0.25); y l n l 8 (2.60); y s r r 3 (0.37); g y l n 3 (0.39)
+        shuffled manuscripts with a series as far above chance as the best: 832 of 1000
+        m n d n starts at: f53v line 6, f108r line 12, f112v line 37
+        y l n l starts at: f32r line 1, f76r line 41, f78r line 21, f79v line 39, f81r line 3, f83r line 38, f113r line 5, f113v line 4
+     series of 5 that come back most above chance (count, shuffled mean): y d n y l 3 (0.20); y n g y m 3 (0.21); r y y y l 9 (2.65); y m r n n 3 (0.32)
+        shuffled manuscripts with a series as far above chance as the best: 844 of 1000
+        y d n y l starts at: f17v line 5, f82r line 1, f114r line 16
+        y n g y m starts at: f85r1 line 25, f89r1 line 4, f107v line 23
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 1.78, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.05, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.01, as many or more in 1000 of 1000
+
+  first sign of a label: 43 pages with 6 lines or more, 923 lines; lines shuffled inside the page
+     longest series standing twice on one page (pages with the lowest p):
+        f102v1   10 lines  repeat of 3: o d y            shuffled mean 1.00  p 0.060
+        f68r2    24 lines  repeat of 6: o o o o o ch     shuffled mean 3.95  p 0.109
+        f72r3    30 lines  repeat of 9: o o o o y o o o o shuffled mean 7.29  p 0.212
+        f102r2    7 lines  repeat of 2: k o              shuffled mean 0.54  p 0.271
+        f99v     25 lines  repeat of 5: o o d o o        shuffled mean 3.96  p 0.318
+        f75v     27 lines  repeat of 4: d d d q          shuffled mean 3.38  p 0.368
+        pages with p of 0.01 or less: 0 of 43; shuffled manuscripts with a page as strong as the best: 641 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 2729, shuffled 2523 ± 244, as many or more in 205 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 1239, shuffled 1262 ± 156, as many or more in 545 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 588, shuffled 639 ± 99, as many or more in 680 of 1000
+     the same sign 1 lines lower: 407, shuffled 400 ± 9, as many or more in 232 of 1000
+     the same sign 2 lines lower: 376, shuffled 380 ± 9, as many or more in 704 of 1000
+     the same sign 3 lines lower: 376, shuffled 360 ± 8, as many or more in 32 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): s o ch s 3 (0.17); o d o s 5 (1.18); d o s o 4 (1.22); y o o y 6 (2.41)
+        shuffled manuscripts with a series as far above chance as the best: 78 of 1000
+        s o ch s starts at: f100r line 2, f100r line 5, f102v2 line 2
+        o d o s starts at: f82r line 5, fRos line 60, f88r line 8, f89r2 line 1, f99r line 2
+     series of 5 that come back most above chance (count, shuffled mean): y o o y o 6 (1.47); o d o s o 4 (0.69); o o d o s 4 (0.72); o y o o y 5 (1.41)
+        shuffled manuscripts with a series as far above chance as the best: 303 of 1000
+        y o o y o starts at: f72v2 line 13, f72v1 line 13, f73r line 8, f73v line 14, fRos line 65, f89r2 line 16
+        o d o s o starts at: f82r line 5, fRos line 60, f88r line 8, f89r2 line 1
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 0.17, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.01, as many or more in 1000 of 1000
+
+  direction of the step between the first signs of two lines, lines 4 and deeper of a paragraph: 1366 steps between different signs
+     one-sidedness (sum of (a to b - b to a)^2 / both): 130; every pair turned round at random 77 ± 10, as high in 0 of 1000
+     most one-sided pairs (a to b : b to a): ch q 12:37; q y 41:18; d y 33:58; q sh 37:18; o s 26:11; t y 31:16; k o 4:0; s sh 4:12; d l 10:3; l q 2:8
+     three different signs in a row that also stand in both turned orders (count : count read upwards): y o q 12:8; d q s 11:8; o q y 10:5; q y o 10:1; d q o 9:4; q y d 9:3; y d q 9:1; q o y 8:12; s q d 8:11
+
+  first sign of a paragraph, down the page: 33 pages with 6 lines or more, 361 lines; lines shuffled inside the page
+     longest series standing twice on one page (pages with the lowest p):
+        f105r    10 lines  repeat of 3: p p k            shuffled mean 0.87  p 0.077
+        f67r2    13 lines  repeat of 3: o y o            shuffled mean 1.96  p 0.221
+        f107v    15 lines  repeat of 4: t p p p          shuffled mean 3.33  p 0.405
+        f104v    13 lines  repeat of 2: t p              shuffled mean 1.93  p 0.780
+        f108r    14 lines  repeat of 2: t p              shuffled mean 2.11  p 0.803
+        f103r    18 lines  repeat of 3: q p q            shuffled mean 3.20  p 0.814
+        pages with p of 0.01 or less: 0 of 33; shuffled manuscripts with a page as strong as the best: 500 of 1000
+     pairs of equal series of 3 anywhere in the manuscript: 773, shuffled 827 ± 112, as many or more in 672 of 1000
+     pairs of equal series of 4 anywhere in the manuscript: 295, shuffled 363 ± 64, as many or more in 872 of 1000
+     pairs of equal series of 5 anywhere in the manuscript: 96, shuffled 155 ± 36, as many or more in 976 of 1000
+     the same sign 1 lines lower: 141, shuffled 141 ± 6, as many or more in 525 of 1000
+     the same sign 2 lines lower: 130, shuffled 126 ± 6, as many or more in 286 of 1000
+     the same sign 3 lines lower: 109, shuffled 112 ± 6, as many or more in 712 of 1000
+     series of 4 that come back most above chance (count, shuffled mean): k t p t 3 (0.59); p p k t 4 (1.34); t p t p 7 (3.79); p p p k 7 (4.05)
+        shuffled manuscripts with a series as far above chance as the best: 407 of 1000
+        k t p t starts at: f106r line 7, f107v line 1, f113r line 7
+        p p k t starts at: f106r line 5, f107v line 6, f113r line 5, f114v line 9
+     series of 5 that come back most above chance (count, shuffled mean): k t p t p 3 (0.35); p p p k t 4 (0.71); p p p p k 4 (2.39); t p t p p 3 (1.87)
+        shuffled manuscripts with a series as far above chance as the best: 166 of 1000
+        k t p t p starts at: f106r line 7, f107v line 1, f113r line 7
+        p p p k t starts at: f106r line 4, f107v line 5, f113r line 4, f114v line 8
+     o r y e    downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r y e  downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     o r y      downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     r y e      downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+     p o r      downwards: 0, shuffled mean 0.00, as many or more in 1000 of 1000
+
+  first sign of a paragraph in page order through the manuscript: 740 paragraphs, {'p': 365, 't': 172, 'k': 78, 'o': 31, 'q': 26, 'd': 13, 'y': 12, 'c': 12}
+     pages shuffled inside the section: pairs of equal series of 3: 3743, shuffled 4014 ± 217, as many or more in 900 of 1000
+     pages shuffled inside the section: pairs of equal series of 4: 1481, shuffled 1570 ± 115, as many or more in 765 of 1000
+     pages shuffled inside the section: pairs of equal series of 5: 620, shuffled 596 ± 64, as many or more in 344 of 1000
+     pages shuffled inside the section: longest series standing twice: 12 (p p p p p p p k t p t p), shuffled mean 11.9, as long or longer in 574 of 1000
+     paragraphs shuffled inside the page: pairs of equal series of 3: 3743, shuffled 3929 ± 272, as many or more in 742 of 1000
+     paragraphs shuffled inside the page: pairs of equal series of 4: 1481, shuffled 1635 ± 144, as many or more in 860 of 1000
+     paragraphs shuffled inside the page: pairs of equal series of 5: 620, shuffled 714 ± 83, as many or more in 885 of 1000
+     paragraphs shuffled inside the page: longest series standing twice: 12 (p p p p p p p k t p t p), shuffled mean 12.6, as long or longer in 843 of 1000
+
+
+=== 3. ring: The series of f57v: its pieces elsewhere, and words whose signs run in its order.
+
+  the series: o l d r v x k m p @169; v t r @170; @171; y c @172;; the null is the same signs in 1000 random orders
+     pieces of 3 signs along the line, spaces ignored: 678; random orders mean 87.12, as many or more in 26 of 1000
+     pieces of 4 signs along the line, spaces ignored: 0; random orders mean 1.26, as many or more in 1000 of 1000
+     pieces of 5 signs along the line, spaces ignored: 0; random orders mean 0.01, as many or more in 1000 of 1000
+     pieces of 3 signs down the first signs of the text lines: 0; random orders mean 2.83, as many or more in 1000 of 1000
+     pieces of 4 signs down the first signs of the text lines: 0; random orders mean 0.05, as many or more in 1000 of 1000
+     pieces of 5 signs down the first signs of the text lines: 0; random orders mean 0.00, as many or more in 1000 of 1000
+        which pieces of 3: o l d 678
+
+  words of three signs or more written only with signs of the series: 1904 tokens, 339 different
+     words of 3+ signs in the order of the series, from o to the end: 473 tokens; random orders mean 179, median 163, as many or more in 41 of 1000
+     words of 3+ signs in the order of the series, inside one turn from any start: 814 tokens; random orders mean 534, median 531, as many or more in 63 of 1000
+     words of 4+ signs in the order of the series, from o to the end: 55 tokens; random orders mean 10, median 3, as many or more in 29 of 1000
+     words of 4+ signs in the order of the series, inside one turn from any start: 60 tokens; random orders mean 37, median 33, as many or more in 214 of 1000
+     commonest words in the order of the series: oty 118, oky 104, oly 61, ody 47, oldy 30, ldy 25, olky 23, lky 19, ory 16, opy 11, olr 4, old 3, odr 2, lty 2, rky 1, orky 1
+     commonest words against it: otol 82, okol 78, dor 68, otor 40, lor 39, lol 38, okor 35, olor 30, otody 26, yty 23, olol 18, okody 17, yky 16, ytol 15, ytor 14, ykol 14
+     neighbouring signs inside words that stand in the order of the series (signs that are twice in the series left out): 85.6%; random orders mean 49.8%, as high in 10 of 1000
+     the same for the order of the single signs of the fourth ring (o v l r m d @170; c p s y l k x l r @171; o r a t l s d y x s l): 90.9%
+
+
+=== 4. notes: Notes of the transcribers about margins, marks, numbers, keys and other hands.
+
+  comment lines:
+     f1r     There is a key-like sequence in the right margin apparently added after
+     f1r     the roman alphabet. It starts at the end of the second line and it
+     f1r     is not well aligned with the rest of the lines: a,b,c,d,e,f,g,h,
+     f1r     There is non-Voynich text at bottom of folio: the signature
+     f1r     At the end of the paragraphs there are further words (right justified)
+     f1r     Next to the end of the 1st line there is a thick non-Voynich symbol
+     f1r     The 2nd and 3rd paragraphs start with thick non-Voynich symbols.
+     f8r     last word(s) in each paragraph flushed to the right (signatures?)
+     f8v     gathering mark 1: 13mg (Primus)
+     f8v     end of quire I
+     f9r     last 3 words in last paragraph indented (signatures?)
+     f16v    gathering  mark 2: 29
+     f17r    has extraneous writing on top of page
+     f24v    gathering mark 3
+     f32v    gathering mark 4
+     f34r    aligned vertically. Their number is the same, but the ones on the right align
+     f40v    gathering mark 5
+     f46v    Plant ID: Boragine, Anchusa (has red mark along top of roots)
+     f48v    gathering mark 6
+     f49v    has a 'key-like' sequence
+     f49v    In the left margin there is a vertical sequence 1 2 3 4 5 aligned with
+     f56v    gathering mark 7
+     f57v    has `key-like' sequences
+     f57v    has extraneous writing ==> Saturn symbol in lower right corner
+     f57v    Four bands of circular text. Contains various sequences
+     f57v    meaning 'start here'. Inside innermost ring 8 labels,
+     f57v    numbered cf. Petersen.
+     f57v    Symbol in lower right corner: @255;
+     f58r    has one star near each paragraph
+     f58r    I suspect a key-like sequence in the last paragraph
+     f58r    Six-pointed star at start of this paragraph
+     f58r    Seven-pointed star at start of this paragraph
+     f58r    Eight-pointed star at start of this paragraph
+     f58r    Most lines in para seem to have extra first char
+     f65v    separates the lines of text into two columns, which are well-registered
+     f66r    has 'key-like' sequence
+     f66r    has non-Voynich writing
+     f66r    Normal text in paragraphs with, to the left, single characters
+     f66r    R In the bottom left hand corner, there is a picture of a woman lying down
+     f66r    R a different hand and a different alphabet.
+     f66r    R In the bottom right hand corner there is a symbol that looks like a number 2
+     f66r    Now individual characters in next column
+     f66v    gathering mark 8
+     f66v    Has extraneous writing
+     f67r1   Has gathering mark 9
+     f67r1   Has 'a' in upper right corner
+     f67r1   Rings numbered C1 to C3, outer to inner
+     f67r2   One outer circle in red ink, with 12 pieces of scattered writing in red ink.
+     f67r2   At NW of the circle there seems to be a line that marks the start of text (?)
+     f67r2   Has 'b' in upper right corner
+     f67r2   Outside ring, all in red ink:
+     f67r2   The following single line is in red ink
+     f67v2   This is plate XX in Newbold, and plate IV in Manly31. Newbold's folio number
+     f67v2   NE, SE, SW and NW corners, are four smaller circles. In the center of the
+     f67v2   The small circles in the corners contain between one and four human faces,
+     f68r1   Has 'a' in upper left corner
+     f68r2   Has 'b' in upper left corner.
+     f68r3   Has 'c' in upper left corner.
+     f68v3   Outer Circle, starting at the marker
+     f69r    Here is a segment that looks like one of these start indicators.
+     f70r1   Has 'a' in upper left corner.
+     f70r1   Radial texts were also numbered 1-6 by ThP
+     f70r2   Has 'b' in upper left corner.
+     f70v2   symbol for Pisces), two stars, a ``word'' of Voynich text and the word Mars
+     f70v2   in the Roman alphabet. Mars is French for March, Pisces is February 20th to
+     f70v1   Gathering mark 10
+     f70v1   symbol for Aries (dark) eating a plant, word "Abril" in the Roman
+     f70v1   alphabet. Abril is Spanish for April, Aries is March 20th to April 20th.
+     f71r    start markers.
+     f71v    the bull is the word ``May'' in the Roman alphabet. Between the
+     f72v1   Has gathering mark 11.
+     f75v    last character in first 5 lines aligned vertically reading slors
+     f76r    has 'key-like' sequence, here transcribed as L0 labels
+     f81r    Right margin of text is irregular; missing picture?
+     f84v    gathering mark 13
+     f85r1   folio mark 85
+     fRos    The following are block left of circle, left margin unreadable
+     f86v5   folio mark 86
+     f86v3   Has a circle divided in 3 and some extraneous writing
+     f86v3   gathering mark  14
+     f90v1   gathering  mark 15
+     f96v    gathering mark 17
+     f102v1  gathering number 19
+     f103r   gathering mark 20
+     f112v   First ten lines are indented by about one cm, probably because in this area
+     f116v   has "key-like" sequence
+     f116v   has extraneous writing mixed with voynich script
+
+  comments inside loci (clock positions, numbers and gaps left out):
+     f1r.1      P0  @254;
+     f1r.7      P0  @252;
+     f1r.11     P0  @253;
+     f1v.7      P0  bar over o
+     f2v.5      P0  mark above o
+     f6v.1      P0  funny o, @246;?
+     f18v.10    P0  spots near dom
+     f24v.3     P0  small e
+     f24v.6     P0  s above last a
+     f41r.3     P0  unclear
+     f44r.8     P0  separated ch
+     f46v.3     P0  funny d
+     f54v.1     P0  bar interrupted
+     f58r.15    P0  rare 'ed' in A language
+     f66r.37    L0  cf f57v seq.
+     f66r.38    L0  cf f57v?
+     f67r1.7    Cc  subscript
+     f67v1.1    L0  long tail m
+     f68v3.17   Pb  space
+     f68v2.8    Ro  star
+     f68v2.11   Ro  star
+     f68v2.14   Ro  star
+     f68v2.17   Ro  star
+     f68v1.2    Cc  10:00 cf ThP
+     f68v1.8    Ro  k on top of e
+     f72r2.6    Cc  long gap
+     f72r3.1    Cc  10:00 after wide gap
+     f72v2.24   Lz  nymph has no star
+     f72v2.27   Lz  nymph stands on barrel
+     f72v1.22   Cc  hole
+     f78v.25    P0  next line intruding
+     f81v.13    P0  s above e
+     f84r.3     Ln  3/low
+     f84r.4     Ln  3/high
+     f84r.5     Ln  3/high
+     f85r1.12   P0  raised
+     fRos.36    Cc  Spiral
+     fRos.112   L0  left of clock
+     fRos.113   Cc  above clock
+     fRos.114   Ca  below clock
+     fRos.115   L0  right of clock
+     fRos.133   Cc  long gap
+     fRos.137   Pb  VI
+     fRos.139   Pb  VII
+     fRos.142   Pb  VIII
+     fRos.146   L0  I
+     fRos.149   L0  II
+     fRos.152   L0  III
+     fRos.155   L0  IV
+     fRos.158   L0  V
+     f87v.16    P0  through plant
+     f89r2.13   P0  tear
+     f89r2.27   P0  gap and vertical jump
+     f89r2.32   Lf  faint
+     f89v1.5    P0  tear
+     f95v2.4    P0  next line intrudes
+     f95v1.7    P0  next line intrudes
+     f100r.16   Lf  126/1st half
+     f100r.18   Lf  126/2nd half
+     f102r2.13  Lc  top word
+     f102r2.14  Lc  middle word
+     f102r2.15  Lc  bottom word
+     f112r.1    P0  erased?
+     f113r.31   P0  next line intrudes
+     f116v.1    Lx  valsch vbren so nim gaf mich o
+
+
+=== 5. rare: Rare signs at the start or end of a line, locus or paragraph, and at a regular step of lines.
+
+  rare signs: 85 codes @NNN; and the letters x 41, b 15, v 15, j 14, u 9, z 9, I 1, iiii 1; 279 occurrences
+     rare signs in text lines: 184
+     first or last sign of a text line, line start: 13; with the word put at a random place of its page 6.6 ± 2.4, as many or more in 14 of 1000
+        by sign: {'@135;': 2, '@138;': 1, '@156;': 1, '@201;': 1, 'x': 1, '@159;': 1, '@176;': 1, '@177;': 1, '@180;': 1, '@183;': 1, '@199;': 1, '@187;': 1}
+        places: f10r.11 @135;; f10r.12 @135;; f15v.2 @138;; f42v.1 @156; (paragraph); f45r.9 @201;; f46r.7 x; f47r.1 @159; (paragraph); f78r.28 @176; (paragraph); f78v.1 @177; (paragraph); f87v.1 @180; (paragraph); f101r.3 @183; (paragraph); f105r.1 @199; (paragraph); f113v.15 @187;
+     first or last sign of a text line, line end: 19; with the word put at a random place of its page 7.5 ± 2.5, as many or more in 0 of 1000
+        by sign: {'u': 5, '@175;': 5, '@243;': 2, '@242;': 1, '@244;': 1, 'b': 1, '@210;': 1, '@208;': 1, '@197;': 1, 'j': 1}
+        places: f11v.4 u; f19r.2 @242;; f19r.5 @243;; f20r.5 @243;; f20v.9 @244;; f22r.6 b (paragraph); f58r.4 @210;; f76v.20 @175;; f83r.30 @208; (paragraph); f86v3.30 @175;; f86v3.35 @175;; f89r1.20 @197;; f89v1.9 u; f96v.1 j; f100r.15 u (paragraph); f100v.19 u; f108v.16 u; f111r.20 @175;; f111r.24 @175;
+     first sign of a paragraph: 7; last sign of a paragraph: 3
+     loci outside the text (labels, rings, rays) of more than one sign that open or close with a rare sign: f57v {'first': 1, 'last': 2}; f68r1 {'first': 1}; f68r2 {'last': 1}; f77v {'last': 1}; fRos {'last': 3, 'first': 1}
+
+  rare signs on every n-th line (pages and kinds of loci with three or more marked lines); longest even step against the same number of lines picked at random:
+     f105v P any rare sign         3 of  38 lines marked  longest: 3 lines from line 11 by 8  random mean 2.04  p 0.042
+     f22r P any rare sign          3 of  13 lines marked  longest: 3 lines from line 6 by 1  random mean 2.13  p 0.128
+     f55r P any rare sign          3 of  13 lines marked  longest: 3 lines from line 6 by 2  random mean 2.13  p 0.136
+     fRos C x                      4 of  12 lines marked  longest: 3 lines from line 4 by 2  random mean 2.48  p 0.448
+     f57v C x                      3 of   4 lines marked  longest: 3 lines from line 2 by 1  random mean 2.49  p 0.488
+     fRos L any rare sign          9 of 137 lines marked  longest: 3 lines from line 31 by 32  random mean 2.66  p 0.628
+     f49v L any rare sign          6 of  26 lines marked  longest: 3 lines from line 15 by 3  random mean 2.84  p 0.749
+     fRos C any rare sign          5 of  12 lines marked  longest: 3 lines from line 4 by 2  random mean 2.95  p 0.797
+     f42v P any rare sign          3 of  16 lines marked  longest: 2 lines from line 1 by 1  random mean 2.11  p 1.000
+     f46r P any rare sign          4 of  15 lines marked  longest: 2 lines from line 1 by 1  random mean 2.39  p 1.000
+     f46r P x                      3 of  15 lines marked  longest: 2 lines from line 1 by 1  random mean 2.09  p 1.000
+     f47r P any rare sign          3 of  11 lines marked  longest: 2 lines from line 1 by 6  random mean 2.14  p 1.000
+     f49v L @140;                  3 of  26 lines marked  longest: 2 lines from line 6 by 8  random mean 2.06  p 1.000
+     f66r L any rare sign          6 of  50 lines marked  longest: 2 lines from line 24 by 1  random mean 2.51  p 1.000
+     f66r L x                      3 of  50 lines marked  longest: 2 lines from line 25 by 14  random mean 2.03  p 1.000
+     f78r P any rare sign          3 of  41 lines marked  longest: 2 lines from line 5 by 21  random mean 2.04  p 1.000
+     fRos L x                      4 of 137 lines marked  longest: 2 lines from line 13 by 14  random mean 2.04  p 1.000
+     f86v6 P any rare sign         4 of  45 lines marked  longest: 2 lines from line 1 by 5  random mean 2.13  p 1.000
+     f105r P any rare sign         4 of  37 lines marked  longest: 2 lines from line 1 by 16  random mean 2.15  p 1.000
+     f111r P any rare sign         4 of  54 lines marked  longest: 2 lines from line 20 by 1  random mean 2.11  p 1.000
+     shuffled manuscripts with a case as strong as the best: 246 of 1000
+
+
+=== 6. lone: Words of one sign in the text lines: place in the line, step of lines, order.
+
+  words of one sign in text lines of three words or more: 1150; {'s': 310, 'y': 258, 'l': 165, 'o': 146, 'r': 139, 'd': 46, 'sh': 18, 'g': 12, 'ch': 8, 't': 7}
+     first word of the line 9.2%, last word 9.6%; a random place would give 11.0%
+
+  first word of the line: 122 pages or signs tested
+     f79r       5 of 12; random mean 1.06  p 0.002
+     f115r      5 of 12; random mean 1.09  p 0.004
+     f81r       3 of 5; random mean 0.48  p 0.008
+     f104r      5 of 17; random mean 1.58  p 0.015
+     f75v       3 of 7; random mean 0.64  p 0.018
+     f112v      3 of 7; random mean 0.64  p 0.024
+     cases with p of 0.01 or less: 3 of 122; shuffled manuscripts with a case as strong as the best: 77 of 1000
+
+  last word of the line: 122 pages or signs tested
+     f93r       4 of 15; random mean 1.37  p 0.049
+     f38v       3 of 10; random mean 0.96  p 0.060
+     f42v       3 of 10; random mean 0.91  p 0.065
+     f76r       4 of 17; random mean 1.63  p 0.071
+     f3v        2 of 6; random mean 0.58  p 0.106
+     f49v       2 of 7; random mean 0.64  p 0.117
+     cases with p of 0.01 or less: 0 of 122; shuffled manuscripts with a case as strong as the best: 923 of 1000
+
+  even step of lines: 120 pages or signs tested
+     f113r      14 of 51 lines marked, 6 lines from line 27 by 4; random mean 3.99  p 0.031
+     f26r       6 of 9 lines marked, 6 lines from line 3 by 1; random mean 3.95  p 0.050
+     f31r       5 of 15 lines marked, 4 lines from line 1 by 1; random mean 2.79  p 0.090
+     f6v        8 of 21 lines marked, 5 lines from line 9 by 2; random mean 3.63  p 0.117
+     f89r1      5 of 14 lines marked, 4 lines from line 4 by 3; random mean 2.89  p 0.121
+     f2r        5 of 13 lines marked, 4 lines from line 2 by 2; random mean 2.95  p 0.151
+     cases with p of 0.01 or less: 0 of 120; shuffled manuscripts with a case as strong as the best: 697 of 1000
+
+  same sign, even step of lines: 111 pages or signs tested
+     f113v r    3 of 49 lines marked, 3 lines from line 29 by 6; random mean 2.02  p 0.022
+     f49v s     3 of 26 lines marked, 3 lines from line 13 by 5; random mean 2.05  p 0.051
+     f26r s     6 of 9 lines marked, 6 lines from line 3 by 1; random mean 4.01  p 0.053
+     f104r o    4 of 45 lines marked, 3 lines from line 2 by 1; random mean 2.11  p 0.112
+     f23r g     3 of 10 lines marked, 3 lines from line 2 by 1; random mean 2.16  p 0.159
+     f105r r    4 of 37 lines marked, 3 lines from line 15 by 7; random mean 2.17  p 0.166
+     cases with p of 0.01 or less: 0 of 111; shuffled manuscripts with a case as strong as the best: 315 of 1000
+
+  series standing twice: 81 pages or signs tested
+     f89r2      7 lone signs, repeat of 3: s s o; random mean 1.05  p 0.081
+     f23v       7 lone signs, repeat of 2: l g; random mean 0.20  p 0.100
+     f38v       10 lone signs, repeat of 3: s d d; random mean 1.57  p 0.126
+     f78v       9 lone signs, repeat of 2: r d; random mean 0.30  p 0.149
+     f113v      17 lone signs, repeat of 3: a r l; random mean 2.05  p 0.251
+     f116r      25 lone signs, repeat of 4: y o l l; random mean 3.17  p 0.268
+     cases with p of 0.01 or less: 0 of 81; shuffled manuscripts with a case as strong as the best: 748 of 1000
+
+
+=== 7. heads: The first sign, word and line of every page against its sheet and quire.
+
+  first word of every page, by quire and sheet (quire + sheet number):
+     A: f1r/1 pachys  f1v/1 kchsy  f2r/2 kydainy  f2v/2 kooiin  f3r/3 tsheos  f3v/3 koaiin  f4r/4 kodalchy  f4v/4 pchooiin  f5r/4 kchody  f5v/4 k  f6r/3 poar  f6v/3 koary  f7r/2 pchodaiin  f7v/2 polyshy  f8r/1 pshol  f8v/1 c@216;hod
+     B: f9r/1 tydlo  f9v/1 pochor  f10r/2 pchocthy  f10v/2 paiin  f11r/3 tshol  f11v/3 poldchody  f13r/4 torshor  f13v/4 koair  f14r/3 pcho  f14v/3 pdychoiin  f15r/2 tshor  f15v/2 poror  f16r/1 pocheody  f16v/1 pchroiin
+     C: f17r/1 pshody  f17v/1 pchodol  f18r/2 pdrairdy  f18v/2 told  f19r/3 pchor  f19v/3 pochaiin  f20r/4 kdchody  f20v/4 paiis  f21r/4 pchor  f21v/4 toldshy  f22r/3 pol  f22v/3 pysaiinor  f23r/2 pydchdom  f23v/2 podairol  f24r/1 por  f24v/1 tchodar
+     D: f25r/1 pcholdy  f25v/1 poeeaiin  f26r/2 psheoky  f26v/2 pchedar  f27r/3 ksor  f27v/3 pochop  f28r/4 pchodar  f28v/4 kshol  f29r/4 posaiin  f29v/4 kooiin  f30r/3 okeeesy  f30v/3 c@132;hsc@133;hain  f31r/2 keedey  f31v/2 podair  f32r/1 pchaiin  f32v/1 kcheodaiin
+     E: f33r/1 tshdar  f33v/1 tar  f34r/2 pcheoepchy  f34v/2 kechdy  f35r/3 c@132;hoo  f35v/3 parchor  f36r/4 pcha@151;dan  f36v/4 pchar  f37r/4 tocphol  f37v/4 tshody  f38r/3 tolor  f38v/3 okchop  f39r/2 tedo  f39v/2 pdair  f40r/1 pchey  f40v/1 pchedain
+     F: f41r/1 pshey  f41v/1 pcheody  f42r/2 c@155;ho  f42v/2 @156;cho  f43r/3 tarodaiin  f43v/3 pdsairy  f44r/4 tshodpy  f44v/4 tsho  f45r/4 pykydal  f45v/4 korary  f46r/3 pcheocphy  f46v/3 pody  f47r/2 @159;chair  f47v/2 psheot  f48r/1 pshdaiin  f48v/1 pcheodchy
+     G: f49r/1 pychol  f49v/1 kshor  f50r/2 psheor  f50v/2 tchy  f51r/3 tsholdchy  f51v/3 poshody  f52r/4 tdokchcfhy  f52v/4 pchor  f53r/4 kodam  f53v/4 tshor  f54r/3 podaiin  f54v/3 pcheodar  f55r/2 podaiin  f55v/2 kcheedchdy  f56r/1 o@167;chal  f56v/1 kcheat
+     H: f57r/1 poeeockhey  f58r/2 kor  f58v/2 tol  f65v/2 cphy  f66r/1 pdaiin  f66v/1 okeodop
+     I: f67r1/1 teeodaiin  f67r2/1 opodchol  f67v2/1 tol  f68r1/1 shokchy  f68r2/1 tsheeor  f68v3/1 tchedy  f68v2/1 teeody
+     J: f69r/1 tcheeos  f70r2/1 otchey
+     M: f75r/1 kchedykary  f75v/1 pchedar  f76r/2 potchokor  f76v/2 polarar  f77r/3 poldarais  f77v/3 qetedy  f78r/4 tshedor  f78v/4 @177;ykedy  f79r/5 torain  f79v/5 poldshedy  f80r/5 pdol  f80v/5 pchedy  f81r/4 polchoy  f81v/4 par  f82r/3 qosheedy  f82v/3 tokol  f83r/2 tchedy  f83v/2 poldaky  f84r/1 kol  f84v/1 otdy
+     N: f85r1/1 pdsheody  f85r2/1 sain  fRos/1 kechy  f86v4/1 pcheodar  f86v6/1 pcheypchdar  f86v5/1 pshdal  f86v3/1 tchedy
+     O: f87r/1 poalshsal  f87v/1 @180;cheey  f88r/2 dorsheoy  f88v/2 teodal  f89r1/2 qoar  f89r2/2 qokcheody  f89v2/2 kosar  f89v1/2 koldal  f90r1/1 poleeol  f90r2/1 toealchs  f90v2/1 c@181;hdai@133;hy  f90v1/1 pcheor
+     Q: f93r/1 kodshol  f93v/1 possheody  f94r/2 tchedy  f94v/2 tshedy  f95r1/2 kshdor  f95r2/2 kshedy  f95v2/2 tchody  f95v1/2 c@132;holteedy  f96r/1 tor  f96v/1 psheessheeor
+     S: f99r/1 pcheody  f99v/1 sol  f100r/2 pcheol  f100v/2 c@132;hdeec@133;hy  f101r/2 pcheol  f101v/2 tolchor  f102r1/1 polaiin  f102r2/1 lsais  f102v2/1 podeesho  f102v1/1 poaiin
+     T: f103r/1 pchedal  f103v/1 pol  f104r/2 pchdar  f104v/2 pchdoiin  f105r/3 @199;aiin  f105v/3 polairy  f106r/4 pshdar  f106v/4 psheda  f107r/5 pchdlar  f107v/5 kaisar  f108r/6 teodeeor  f108v/6 pchedal  f111r/6 kcholchdar  f111v/6 koshey  f112r/5 polchey  f112v/5 keeoal  f113r/4 pches@186;chy  f113v/4 polorarom  f114r/3 tchedol  f114v/3 pchdol  f115r/2 pchhdar  f115v/2 tchedor  f116r/1 kchdpy
+
+  pairs of pages with the same value; the values are shuffled among the pages of one section and hand:
+     first sign                   same sheet:  115, shuffled  110.5 ±  6.7, as many or more in 272 of 1000
+     first sign                   same quire:  513, shuffled  482.8 ± 13.9, as many or more in 28 of 1000
+     first two signs              same sheet:   28, shuffled   29.1 ±  4.4, as many or more in 620 of 1000
+     first two signs              same quire:  134, shuffled  131.0 ±  8.6, as many or more in 382 of 1000
+     first word                   same sheet:    1, shuffled    0.8 ±  0.8, as many or more in 571 of 1000
+     first word                   same quire:    4, shuffled    2.2 ±  1.1, as many or more in 117 of 1000
+     last word of the first line  same sheet:    1, shuffled    1.0 ±  1.0, as many or more in 660 of 1000
+     last word of the first line  same quire:    7, shuffled    5.6 ±  1.9, as many or more in 267 of 1000
+     words shared by the first lines of two pages of one sheet (sum of shared / all): 4.44, shuffled 4.27 ± 0.45, as high in 347 of 1000
+     first signs of the pages of one quire in page order, pairs of equal series of 3: 214, shuffled 249.2 ± 43.5, as many or more in 788 of 1000
+     first signs of the pages of one quire in page order, pairs of equal series of 4: 77, shuffled 80.3 ± 19.3, as many or more in 543 of 1000
+        A: p k k k t k k p k k p k p p p c
+        B: t p p p t p t k p p t p p p
+        C: p p p t p p k p p t p p p p p t
+        D: p p p p k p p k p k o c k p p k
+        E: t t p k c p p p t t t o t p p p
+        F: p p c @156; t p t t p k p p @159; p p p
+        G: p k p t t p t p k t p p p k o k
+        H: p k t cph p o
+        I: t o t sh t t t
+        J: t o
+        M: k p p p p q t @177; t p p p p p q t t p k o
+        N: p s k p p p t
+        O: p @180; d t q q k k p t c p
+        Q: k p t t k k t c t p
+        S: p s p c p t p l p p
+        T: p p p p @199; p p p p k t p k k p k p p t p p t k
+     first signs of the pages of one sheet in page order, pairs of equal series of 3: 90, shuffled 82.0 ± 18.8, as many or more in 313 of 1000
+     first signs of the pages of one sheet in page order, pairs of equal series of 4: 15, shuffled 8.8 ± 3.8, as many or more in 77 of 1000
+     pieces of 3 of the series of f57v in the first signs of the pages: 0; of p o r y e: 0
+     pieces of 4 of the series of f57v in the first signs of the pages: 0; of p o r y e: 0

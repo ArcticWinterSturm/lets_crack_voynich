@@ -1,0 +1,94 @@
+sign	count	pages	kinds	alone	first	inside	last	in ligature	in the last word of a text line	sections	places
+g	151	91	odstavec 121, popisek 15, kruh 10, paprsek 5	14	2	9	126	0	95	herbář 70, recepty 23, kosmologie 17, farmacie 12, astronomie 10, lázně 7, text 6, zodiak 6	f3r.1 daimg; f3r.4 chag; f3r.8 dago; f3r.16 soleeg; f4v.9 cheog; f5v.2 ychopordg; f5v.6 dairodg; f8r.10 dairg; f8r.13 okokchodg; f11v.6 arg; f13r.1 dchg; f14r.12 chodalg; f14v.9 ctholdg; f17r.1 chog; f17r.4 opydg; f17r.6 cheteg; f17v.3 oldaig; f18r.3 ytcharg; f18r.11 g; f18v.1 ytdg; f18v.2 g; f23r.2 g; f23r.3 g; f23r.4 g; f23r.7 alg; f23v.2 otchg; f23v.3 qotcholg; f23v.7 ylg; f23v.8 g; f23v.9 g; f26v.3 g; f27r.9 tolg; f27v.4 cheesg; f32v.5 dosg; f34r.6 amg; f39r.4 okalcheg; f39r.8 daisog; f40r.5 dag; f40r.8 aig; f40r.8 dg
+x	41	17	odstavec 22, kruh 12, popisek 7	11	10	12	8	0	3	kosmologie 16, recepty 14, herbář 6, text 5	f46r.1 chepchx; f46r.2 xor; f46r.7 xol; f55r.8 xar; f55r.8 xaloeees; f57v.3 x; f57v.3 x; f57v.3 x; f57v.3 x; f57v.4 x; f57v.5 x; f57v.5 x; f66r.25 x; f66r.39 x; f66r.47 x; f66r.62 axor; f66r.65 chxar; fRos.14 ddsschx; fRos.29 dxar; fRos.36 opalxy; fRos.62 x; fRos.71 soshxor; fRos.94 xasashe; fRos.94 xar; fRos.105 xoltedy; fRos.122 xdar; f94r.7 xo{ckhh}y; f104r.34 cholxy; f105r.31 shx; f105v.19 rokaix; f105v.27 arxor; f106v.30 oeesysarx; f107r.32 salxar; f108r.1 toda{ih}x; f108v.6 kedarxy; f111r.21 ox; f111r.25 oxar; f113v.28 o{ih}ox; f114v.18 @189;shxam; f115v.19 lxor
+v	15	2	kruh 14, odstavec 1	8	3	0	4	0	0	kosmologie 14, herbář 1	f3r.9 vor; f57v.2 v; f57v.2 vs; f57v.2 v; f57v.3 v; f57v.3 @169;v; f57v.3 v; f57v.3 @169;v; f57v.3 v; f57v.3 @169;v; f57v.3 v; f57v.3 @169;v; f57v.4 vo; f57v.4 v; f57v.5 v
+b	15	14	odstavec 15	0	0	0	15	0	1	herbář 12, lázně 1, text 1, farmacie 1	f4v.8 oleeeb; f5r.3 oteeeb; f7v.4 choteeeb; f7v.7 okshodeeeb; f14r.12 oeeeb; f20r.5 cheeeb; f22r.6 ctheeb; f23v.11 cheeb; f29v.9 ykeeb; f30r.11 soeeb; f35v.18 qokeeeb; f42v.10 tcheeb; f83r.10 cheeb; f86v6.6 sheeeb; f88r.11 cheeb
+j	13	10	odstavec 10, popisek 2, kruh 1	0	1	8	4	0	4	herbář 5, recepty 3, kosmologie 2, astronomie 1, lázně 1, farmacie 1	f6r.11 olchaj; f6v.4 jajy; f6v.4 jajy; f24r.17 cthoj; f67r1.6 chetejy; f75r.26 ajy; fRos.10 sairojam; fRos.82 ofdaj; f88r.10 cheojam; f96v.1 osoj; f105r.31 aiijy; f105r.32 ajam; f106r.4 arojy
+@133;	11	11	odstavec 9, popisek 2	0	0	0	0	11	0	farmacie 4, herbář 3, astronomie 1, lázně 1, kosmologie 1, text 1	f30v.1 {c@132;h}s{c@133;h}ain; f68r2.7 o@167;olch{c@133;h}y; f80r.34 {c@132;h}{c@133;h}ey; fRos.33 o@213;ol{c@133;h}y; f86v6.13 {c@132;h}ol{c@133;h}y; f90v2.1 {c@181;h}da{i@133;h}y; f95v1.1 {c@133;h}oepaiin; f99v.37 so{c@133;h}ey; f100v.14 {c@132;h}dee{c@133;h}y; f101r.3 @183;ol{c@133;h}eol; f102r2.16 d{c@133;h}ody
+@132;	10	10	odstavec 10	0	0	0	0	10	0	herbář 4, farmacie 4, lázně 1, text 1	f8r.14 {c@132;h}o; f30v.1 {c@132;h}s{c@133;h}ain; f35r.1 {c@132;h}oo; f80r.34 {c@132;h}{c@133;h}ey; f86v6.13 {c@132;h}ol{c@133;h}y; f95v1.1 {c@132;h}olteedy; f99v.37 {c@132;}eol; f100r.12 {c@132;h}da; f100v.14 {c@132;h}dee{c@133;h}y; f102r2.16 {c@132;h}ol
+z	9	8	odstavec 4, kruh 3, popisek 2	0	2	6	1	0	0	kosmologie 3, zodiak 2, herbář 1, recepty 1, astronomie 1, farmacie 1	f17r.7 zepchy; f58r.24 tazain; f68r2.6 okozy; f69v.1 otaza; f70v1.1 zar; f70v1.4 otakaizan; f85r2.14 chzs; fRos.79 olz; f102r2.2 azg
+u	8	8	odstavec 7, kruh 1	1	0	0	7	0	5	farmacie 3, herbář 2, recepty 2, kosmologie 1	f11v.4 tu; f35v.6 chkcheeu; fRos.35 u; f89v1.9 du; f100r.15 dareu; f100v.19 du; f105v.11 chckhodu; f108v.16 teedu
+@172;	6	2	kruh 5, popisek 1	6	0	0	0	0	0	kosmologie 5, text 1	f57v.3 @172;; f57v.3 @172;; f57v.3 @172;; f57v.3 @172;; f57v.4 @172;; f66r.38 @172;
+@175;	6	4	odstavec 6	0	0	0	6	0	5	recepty 3, kosmologie 2, lázně 1	f76v.20 loiii@175;; f86v3.30 cheokaii@175;; f86v3.35 daiiraii@175;; f111r.20 kai@175;; f111r.24 ainai@175;; f112v.14 a@175;
+@196;	5	5	odstavec 4, popisek 1	0	0	0	0	5	0	herbář 4, astronomie 1	f8r.14 {c@196;h}ey; f8v.1 soo{c@196;h}; f35r.1 {c@196;h}y; f42r.1 ctha{ih}{c@196;h}y; f68r1.30 @167;oeeod{c@196;h}y
+@169;	5	2	kruh 4, popisek 1	1	4	0	0	0	0	kosmologie 4, text 1	f57v.3 @169;v; f57v.3 @169;v; f57v.3 @169;v; f57v.3 @169;v; f66r.24 @169;
+@170;	5	1	kruh 5	5	0	0	0	0	0	kosmologie 5	f57v.3 @170;; f57v.3 @170;; f57v.3 @170;; f57v.3 @170;; f57v.5 @170;
+@171;	5	1	kruh 5	5	0	0	0	0	0	kosmologie 5	f57v.3 @171;; f57v.3 @171;; f57v.3 @171;; f57v.3 @171;; f57v.5 @171;
+@192;	4	3	popisek 3, odstavec 1	2	1	1	0	0	0	herbář 2, text 1, zodiak 1	f1r.19 @192;chy; f49v.21 @192;; f49v.35 @192;; f72r3.6 oto@192;aiin
+@246;	4	4	odstavec 4	0	0	0	0	4	0	herbář 2, recepty 1, farmacie 1	f18r.3 {c@139;h}{@246;k}ey; f45r.8 {@246;thh}ey; f58v.3 sho{@246;k@191;@191;h}y; f102v1.12 {@246;kh}ey
+@140;	4	2	popisek 3, odstavec 1	3	0	0	1	0	0	herbář 4	f18v.2 shy@140;; f49v.11 @140;; f49v.27 @140;; f49v.41 @140;
+@162;	4	4	odstavec 3, kruh 1	0	0	0	0	4	0	herbář 2, zodiak 1, recepty 1	f22r.7 {c@162;@136;}; f48r.1 {c@162;h}y; f70v2.1 {c@162;h}o; f115r.22 {y@162;h}y
+@191;	4	3	odstavec 4	0	0	0	0	4	1	herbář 2, recepty 2	f42r.19 {ck@191;h}y; f47r.7 {ck@191;h}ey; f58v.3 sho{@246;k@191;@191;h}y; f58v.3 sho{@246;k@191;@191;h}y
+@206;	4	3	odstavec 4	1	3	0	0	0	1	recepty 3, lázně 1	f78r.40 @206;ol; f104v.39 @206;ar; f104v.39 @206;; f113v.15 @206;aiin
+@152;	3	3	odstavec 3	0	2	1	0	0	1	herbář 2, lázně 1	f11v.3 @152;ar; f36r.3 @152;aiin; f82v.24 l@152;l
+@138;	3	3	odstavec 3	0	2	0	1	0	0	herbář 2, farmacie 1	f15v.2 @138;chor; f26r.2 @138;aiin; f101v.23 keeol@138;
+@243;	3	3	odstavec 3	3	0	0	0	0	2	herbář 3	f19r.5 @243;; f20r.5 @243;; f49v.46 @243;
+@176;	3	2	odstavec 3	0	2	0	0	1	1	lázně 2, herbář 1	f26v.3 {c@176;h}dy; f78r.7 @176;am; f78r.28 @176;orain
+@167;	3	3	popisek 2, odstavec 1	0	1	2	0	0	0	astronomie 2, herbář 1	f56r.1 o@167;chal; f68r1.30 @167;oeeod{c@196;h}y; f68r2.7 o@167;olch{c@133;h}y
+@204;	3	2	kruh 3	0	0	0	0	3	0	kosmologie 2, astronomie 1	f68r3.1 qoeee{ct}{c@204;}g; f69v.1 {c@204;}teeo; f69v.2 yka{c@204;}
+@135;	2	1	odstavec 2	0	2	0	0	0	0	herbář 2	f10r.11 @135;otchoshor; f10r.12 @135;odaiin
+@148;	2	2	odstavec 2	0	0	0	0	2	0	herbář 2	f11r.5 {ch@148;h}y; f27r.5 {c@148;h}ar
+@154;	2	2	odstavec 2	0	0	1	1	0	0	herbář 2	f17r.4 tcho@154;; f40r.10 ka@154;ar
+@136;	2	2	odstavec 2	0	1	0	0	1	1	herbář 2	f22r.7 {c@162;@136;}; f46r.11 @136;yfchedy
+@145;	2	2	odstavec 2	0	0	2	0	0	1	herbář 1, recepty 1	f24r.7 q@145;kar; f105r.17 q@145;ky
+@146;	2	2	odstavec 2	0	1	1	0	0	1	herbář 1, lázně 1	f24v.1 o@146;am; f84r.27 @146;chedy
+@150;	2	2	odstavec 1, kruh 1	0	2	0	0	0	1	herbář 1, astronomie 1	f32r.12 @150;tol; f68v2.6 @150;eectheey
+@166;	2	2	odstavec 2	0	0	2	0	0	0	herbář 1, lázně 1	f55r.6 ke@166;y; f78v.10 qoke@166;dy
+@168;	2	2	odstavec 2	0	1	1	0	0	0	herbář 1, farmacie 1	f56r.1 chchs@168;y; f100r.12 @168;oto
+@178;	2	2	odstavec 2	0	0	0	0	2	0	kosmologie 1, text 1	f69r.3 {c@178;}ar; f85r1.9 qotd{c@178;}y
+@240;	2	1	kruh 2	2	0	0	0	0	0	kosmologie 2	f69v.3 @240;; f69v.3 @240;
+@197;	2	2	kruh 1, odstavec 1	0	0	1	1	0	1	zodiak 1, farmacie 1	f70v2.21 daii@197;amdy; f89r1.20 chtaii@197;
+@208;	2	2	odstavec 2	0	0	0	2	0	2	lázně 1, recepty 1	f83r.30 saii@208;; f104v.23 qotai@208;
+@185;	2	2	odstavec 2	0	1	1	0	0	1	text 1, recepty 1	f86v6.10 o@185;y; f112r.1 @185;arally
+@130;	1	1	odstavec 1	0	1	0	0	0	0	text 1	f1r.19 @130;tol
+@163;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f4r.2 @163;s
+@131;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f5r.2 oka{@131;o}s
+@216;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f8v.1 {c@216;h}od
+@134;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f9r.6 {c@134;h}odoral
+@137;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f14r.8 @137;chol
+@139;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f18r.3 {c@139;h}{@246;k}ey
+@241;	1	1	odstavec 1	1	0	0	0	0	0	herbář 1	f19r.2 @241;
+@242;	1	1	odstavec 1	0	0	0	1	0	1	herbář 1	f19r.2 cho@242;
+@244;	1	1	odstavec 1	0	0	0	1	0	1	herbář 1	f20v.9 d@244;
+@200;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f20v.11 {@200;ph}ol
+@203;	1	1	odstavec 1	0	0	1	0	0	0	herbář 1	f22r.8 do@203;iin
+@147;	1	1	odstavec 1	1	0	0	0	0	0	herbář 1	f25v.6 @147;
+@149;	1	1	odstavec 1	0	0	0	1	0	0	herbář 1	f31r.1 qokee@149;
+@151;	1	1	odstavec 1	0	0	1	0	0	0	herbář 1	f36r.1 pcha@151;dan
+@153;	1	1	odstavec 1	1	0	0	0	0	0	herbář 1	f38v.7 @153;
+@155;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f42r.1 {c@155;h}o
+@156;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f42v.1 @156;cho
+@245;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f42v.2 {c@245;h}y
+@190;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f44r.6 @190;cheekchy
+@201;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f45r.9 @201;or
+@159;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f47r.1 @159;chair
+@161;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f47r.8 @161;char
+@164;	1	1	popisek 1	1	0	0	0	0	0	herbář 1	f49v.29 @164;
+@165;	1	1	odstavec 1	0	0	0	1	0	0	herbář 1	f54r.11 cho@165;
+@193;	1	1	odstavec 1	0	0	0	1	0	0	herbář 1	f55r.10 or@193;
+@194;	1	1	odstavec 1	0	0	1	0	0	0	herbář 1	f55v.8 cho@194;ar
+I	1	1	kruh 1	1	0	0	0	0	0	kosmologie 1	f57v.3 I
+@210;	1	1	odstavec 1	0	0	0	1	0	1	recepty 1	f58r.4 sholala@210;
+@195;	1	1	popisek 1	1	0	0	0	0	0	text 1	f66r.42 @195;
+@231;	1	1	kruh 1	0	1	0	0	0	0	astronomie 1	f68r2.31 @231;@232;@233;@234;
+@232;	1	1	kruh 1	0	0	1	0	0	0	astronomie 1	f68r2.31 @231;@232;@233;@234;
+@233;	1	1	kruh 1	0	0	1	0	0	0	astronomie 1	f68r2.31 @231;@232;@233;@234;
+@234;	1	1	kruh 1	0	0	0	1	0	0	astronomie 1	f68r2.31 @231;@232;@233;@234;
+@211;	1	1	kruh 1	0	1	0	0	0	0	zodiak 1	f72r2.32 @211;y
+@212;	1	1	kruh 1	0	0	1	0	0	0	zodiak 1	f72r3.26 che@212;shees
+@174;	1	1	odstavec 1	1	0	0	0	0	0	text 1	f76r.50 @174;
+@177;	1	1	odstavec 1	0	1	0	0	0	0	lázně 1	f78v.1 @177;ykedy
+@207;	1	1	odstavec 1	0	0	0	0	1	0	lázně 1	f80r.11 {q@207;}polkain
+@213;	1	1	popisek 1	0	0	1	0	0	0	kosmologie 1	fRos.33 o@213;ol{c@133;h}y
+@214;	1	1	popisek 1	0	0	1	0	0	0	kosmologie 1	fRos.134 o@214;alda
+@179;	1	1	odstavec 1	0	0	0	0	1	0	text 1	f86v6.1 opor{c@179;h}y
+@180;	1	1	odstavec 1	0	1	0	0	0	0	herbář 1	f87v.1 @180;cheey
+@181;	1	1	odstavec 1	0	0	0	0	1	0	herbář 1	f90v2.1 {c@181;h}da{i@133;h}y
+@182;	1	1	odstavec 1	0	0	0	0	1	1	herbář 1	f90v1.7 poda{i@182;h}ey
+@183;	1	1	odstavec 1	0	1	0	0	0	0	farmacie 1	f101r.3 @183;ol{c@133;h}eol
+@184;	1	1	odstavec 1	0	1	0	0	0	0	farmacie 1	f101r.7 @184;cheolain
+@199;	1	1	odstavec 1	0	1	0	0	0	0	recepty 1	f105r.1 @199;aiin
+@186;	1	1	odstavec 1	0	0	1	0	0	0	recepty 1	f113r.1 pches@186;chy
+@187;	1	1	odstavec 1	0	1	0	0	0	0	recepty 1	f113v.15 @187;ar
+@188;	1	1	odstavec 1	0	0	1	0	0	0	recepty 1	f114r.1 o@188;aiin
+@189;	1	1	odstavec 1	0	1	0	0	0	1	recepty 1	f114v.18 @189;shxam

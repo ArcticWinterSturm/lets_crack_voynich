@@ -1,0 +1,18 @@
+# f56v: herbář, ruka 1, arch G1
+
+f56v.1: kcheat [shol](Popisek f89r2.10, u kusu rostliny.) [chey](Popisek f69r.8, popisek.) qokoiin shor qotcheol choror
+f56v.2: shodshey qoteeey qoteey [daiin](Popisek f66r.82, popisek; a 4 dalších.) qoteey cthar
+f56v.3: [ochey](Popisek f72r3.19, u postavy v zodiaku.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) qotchey [daiin](Popisek f66r.82, popisek; a 4 dalších.) choteeey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f56v.4: schy t [chey](Popisek f69r.8, popisek.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) d [eey](Popisek fRos.91, popisek.) tad dain
+f56v.5: qoteees sho kcheey s aiin
+f56v.6: chokchol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ckhos
+f56v.7: kchokchy ckchol [shol](Popisek f89r2.10, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) otchyd
+f56v.8: ykchor chokchy qokcho tcheey kol
+f56v.9: shotchot chokcho kcho kaiin [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
+f56v.10: ol [kchy](Popisek f67r2.10, popisek.) ksho shy ytol chotor y dy
+f56v.11: chotchey keeol [chey](Popisek f69r.8, popisek.) kchol tchain
+f56v.12: qokchey ctheey lkeey kcheeytain
+f56v.13: ykor aiin chorol sho [shol](Popisek f89r2.10, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f56v.14: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cheo kchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [choky](Popisek f99r.23, u kusu rostliny.) chotor
+f56v.15: otchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) chotaiin
+f56v.16: s o kchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)

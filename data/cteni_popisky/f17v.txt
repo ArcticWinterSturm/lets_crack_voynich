@@ -1,0 +1,25 @@
+# f17v: herbář, ruka 1, arch C1
+
+f17v.1: pchodol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) pchy opydaiin [odal](Popisek f72v1.10, u postavy v zodiaku; a 1 dalších.) dy
+f17v.2: ycheey keeor cthodal [okol](Popisek f67v1.5, popisek; a 6 dalších.) [odaiin](Popisek f68r2.9, u hvězdy.) [okal](Popisek f67r2.22, popisek; a 6 dalších.)
+f17v.3: oldaig [odaiin](Popisek f68r2.9, u hvězdy.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) oldaiin chockhol [olol](Popisek f75v.52, u trubky, kádě nebo vody.)
+f17v.4: kchor fchol cphol olcheol okeeey
+f17v.5: ychol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dolcheey tchol [dar](Popisek f67v1.4, popisek; a 4 dalších.) ckhy
+f17v.6: oekor or [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) or [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) d
+f17v.7: sor chkeey poiis [cheor](Popisek f102v2.11, u kusu rostliny.) os s aiin
+f17v.8: qokeey kchar ol dy choldaiin sy
+f17v.9: ycheol [shol](Popisek f89r2.10, u kusu rostliny.) kchol choltaiin ol
+f17v.10: oytor [okeor](Popisek f73v.10, u postavy v zodiaku.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) [okol](Popisek f67v1.5, popisek; a 6 dalších.) daiir ar
+f17v.11: qokcheo qokoiir ctheol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.)
+f17v.12: oy choy keaiin chckhey ol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)
+f17v.13: ykeor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthol chkor [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.)
+f17v.14: olo r [okeeol](Popisek f72v3.16, u postavy v zodiaku.) chodaiin [okeol](Popisek f72v1.32, u postavy v zodiaku.) tchory
+f17v.15: ychor cthy cheeky cheo [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) [oteol](Popisek f100r.20, u kusu rostliny.)
+f17v.16: okcheol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [okeol](Popisek f72v1.32, u postavy v zodiaku.) cthol otcheolom
+f17v.17: qoain [sar](Popisek f100r.5, u kusu rostliny.) she dol qopchaiin cthor
+f17v.18: [otor](Popisek f68r1.26, u hvězdy; a 2 dalších.) cheeor ol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [dor](Popisek fRos.146, popisek.) chr or eees
+f17v.19: dain [chey](Popisek f69r.8, popisek.) qoaiin cthor cholchom
+f17v.20: ykeey [okeey](Popisek f69r.8, popisek; a 5 dalších.) [cheor](Popisek f102v2.11, u kusu rostliny.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) sho [odaiin](Popisek f68r2.9, u hvězdy.)
+f17v.21: oal sheor sholor or shecthy [cpheor](Popisek f88v.3, u kusu rostliny.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f17v.22: qokeee [dar](Popisek f67v1.4, popisek; a 4 dalších.) [chey](Popisek f69r.8, popisek.) keeor cheeol ctheey cthy
+f17v.23: chkeey [okeor](Popisek f73v.10, u postavy v zodiaku.) [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) okeom

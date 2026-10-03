@@ -1,0 +1,126 @@
+
+hand 1: 10584 tokens, 103 illegible, 227 paragraphs
+
+  as written: 64 word types written 30+ times
+    all followers: sum of spike scores 607; N2 inside lines 575 ± 33 (z +1.0); N1 inside paragraphs 570 ± 34 (z +1.1); words above the 95th percentile of their own N2: 5 of 64 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 1, 7: 2, 8: 0, 9: 1, 10: 0, 11: 0
+      highest: chckhy S 25.6 at 9 (N2 12.1 ± 5.3); cheody S 19.3 at 5 (N2 10.0 ± 4.2); chokchy S 17.2 at 6 (N2 9.0 ± 4.1); ckhy S 15.4 at 6 (N2 7.9 ± 3.9); qokol S 15.4 at 10 (N2 8.8 ± 4.1); dchy S 14.5 at 11 (N2 8.5 ± 3.7); cho S 14.2 at 7 (N2 7.6 ± 4.2); ckhol S 15.1 at 7 (N2 8.4 ± 4.3)
+    unlike followers: sum of spike scores 598; N2 inside lines 549 ± 30 (z +1.6); N1 inside paragraphs 551 ± 34 (z +1.4); words above the 95th percentile of their own N2: 6 of 64 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 0, 7: 0, 8: 1, 9: 2, 10: 1, 11: 1
+      highest: dor S 22.3 at 9 (N2 8.5 ± 4.1); cheey S 16.1 at 9 (N2 7.4 ± 3.3); okal S 18.3 at 10 (N2 8.9 ± 3.6); kchor S 18.8 at 5 (N2 9.0 ± 4.2); chy S 17.7 at 8 (N2 9.2 ± 3.8); cheody S 20.4 at 11 (N2 10.0 ± 5.0); okor S 13.9 at 6 (N2 7.5 ± 3.4); dy S 14.6 at 10 (N2 8.0 ± 3.7)
+
+  planted, 0% of skips miscounted: 65 word types written 30+ times
+    all followers: sum of spike scores 567; N2 inside lines 578 ± 33 (z -0.3); N1 inside paragraphs 584 ± 36 (z -0.5); words above the 95th percentile of their own N2: 2 of 65 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 1, 8: 0, 9: 0, 10: 1, 11: 0
+      highest: dchy S 20.7 at 10 (N2 8.0 ± 3.5); qokor S 19.4 at 7 (N2 8.4 ± 4.4); cho S 14.1 at 6 (N2 8.0 ± 3.6); chckhy S 13.3 at 9 (N2 8.8 ± 4.2); dal S 16.4 at 8 (N2 10.6 ± 5.4); dy S 11.9 at 8 (N2 8.0 ± 4.0); choky S 12.1 at 9 (N2 9.1 ± 3.5); chokchy S 13.2 at 5 (N2 9.7 ± 4.4)
+      signal words among them 56: offset found right for 7, above their N2 for 1
+    unlike followers: sum of spike scores 559; N2 inside lines 556 ± 34 (z +0.1); N1 inside paragraphs 566 ± 33 (z -0.2); words above the 95th percentile of their own N2: 3 of 65 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 1, 7: 2, 8: 0, 9: 0, 10: 0, 11: 0
+      highest: qokor S 27.2 at 7 (N2 7.9 ± 3.1); dar S 19.6 at 7 (N2 9.4 ± 4.2); cho S 17.9 at 6 (N2 8.8 ± 3.9); aiin S 12.9 at 11 (N2 7.8 ± 3.7); chokchy S 16.0 at 5 (N2 9.8 ± 5.3); saiin S 15.6 at 7 (N2 9.9 ± 4.9); dal S 16.0 at 7 (N2 10.3 ± 5.1); r S 12.5 at 6 (N2 9.0 ± 3.5)
+      signal words among them 56: offset found right for 8, above their N2 for 2
+
+  planted, 5% of skips miscounted: 62 word types written 30+ times
+    all followers: sum of spike scores 504; N2 inside lines 547 ± 34 (z -1.3); N1 inside paragraphs 550 ± 32 (z -1.4); words above the 95th percentile of their own N2: 3 of 62 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 2, 8: 0, 9: 1, 10: 0, 11: 0
+      highest: okal S 21.6 at 9 (N2 10.3 ± 4.5); okor S 18.3 at 7 (N2 8.3 ± 4.1); oky S 17.3 at 7 (N2 9.4 ± 4.1); ckhy S 12.8 at 5 (N2 7.0 ± 3.4); dol S 14.9 at 10 (N2 9.3 ± 4.5); char S 10.2 at 6 (N2 6.3 ± 3.5); chaiin S 13.2 at 8 (N2 9.0 ± 4.4); dor S 17.2 at 5 (N2 12.3 ± 5.3)
+      signal words among them 55: offset found right for 4, above their N2 for 3
+    unlike followers: sum of spike scores 478; N2 inside lines 530 ± 30 (z -1.7); N1 inside paragraphs 530 ± 33 (z -1.6); words above the 95th percentile of their own N2: 1 of 62 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 1, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0
+      highest: dor S 25.2 at 6 (N2 11.0 ± 4.8); ckhy S 10.2 at 7 (N2 6.5 ± 3.3); okor S 13.0 at 7 (N2 7.4 ± 5.0); qokchy S 12.5 at 9 (N2 8.7 ± 4.0); okeol S 12.1 at 11 (N2 8.6 ± 3.9); chaiin S 13.2 at 8 (N2 9.6 ± 5.1); okal S 12.3 at 9 (N2 9.6 ± 4.0); chockhy S 10.5 at 6 (N2 8.3 ± 3.5)
+      signal words among them 55: offset found right for 6, above their N2 for 0
+
+  planted, 10% of skips miscounted: 61 word types written 30+ times
+    all followers: sum of spike scores 601; N2 inside lines 534 ± 31 (z +2.2); N1 inside paragraphs 536 ± 32 (z +2.0); words above the 95th percentile of their own N2: 2 of 61 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 0, 7: 0, 8: 1, 9: 0, 10: 0, 11: 0
+      highest: kchor S 46.2 at 5 (N2 10.3 ± 4.0); dar S 24.2 at 8 (N2 10.5 ± 4.3); char S 15.7 at 10 (N2 8.9 ± 4.1); chody S 19.4 at 6 (N2 11.2 ± 5.0); o S 16.8 at 7 (N2 10.1 ± 4.4); chodaiin S 16.3 at 6 (N2 9.6 ± 4.5); okol S 14.4 at 10 (N2 8.7 ± 3.8); dol S 14.4 at 10 (N2 8.4 ± 4.4)
+      signal words among them 54: offset found right for 10, above their N2 for 2
+    unlike followers: sum of spike scores 528; N2 inside lines 518 ± 28 (z +0.4); N1 inside paragraphs 520 ± 32 (z +0.3); words above the 95th percentile of their own N2: 1 of 61 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 1, 11: 0
+      highest: okol S 18.5 at 10 (N2 8.3 ± 3.6); choky S 13.6 at 10 (N2 8.5 ± 3.7); ckhy S 11.4 at 5 (N2 7.3 ± 3.1); char S 13.3 at 10 (N2 8.3 ± 3.8); ckhol S 13.8 at 5 (N2 9.2 ± 3.6); dor S 11.2 at 9 (N2 7.4 ± 3.1); chey S 11.5 at 6 (N2 7.0 ± 3.7); kchor S 15.4 at 8 (N2 10.1 ± 4.8)
+      signal words among them 54: offset found right for 11, above their N2 for 1
+
+hand 2: 10847 tokens, 41 illegible, 169 paragraphs
+
+  as written: 63 word types written 30+ times
+    all followers: sum of spike scores 544; N2 inside lines 463 ± 28 (z +2.9); N1 inside paragraphs 464 ± 29 (z +2.8); words above the 95th percentile of their own N2: 9 of 63 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 0, 7: 3, 8: 0, 9: 1, 10: 1, 11: 3
+      highest: lchey S 24.5 at 7 (N2 8.1 ± 3.8); okeey S 21.8 at 11 (N2 8.3 ± 3.8); oky S 21.4 at 9 (N2 8.0 ± 3.8); cheedy S 16.3 at 7 (N2 6.9 ± 3.1); ykedy S 23.8 at 5 (N2 9.7 ± 4.8); aiin S 15.5 at 11 (N2 6.3 ± 3.2); qokey S 16.3 at 11 (N2 7.6 ± 3.8); saiin S 16.5 at 10 (N2 8.5 ± 4.0)
+    unlike followers: sum of spike scores 500; N2 inside lines 454 ± 30 (z +1.6); N1 inside paragraphs 451 ± 30 (z +1.7); words above the 95th percentile of their own N2: 5 of 63 (3 by chance)
+      offsets of the spikes of those words: 5: 2, 6: 2, 7: 0, 8: 0, 9: 0, 10: 0, 11: 1
+      highest: chy S 28.2 at 5 (N2 9.6 ± 4.3); kar S 18.2 at 5 (N2 8.3 ± 3.9); cheey S 13.0 at 6 (N2 6.1 ± 2.7); qokey S 16.0 at 11 (N2 7.8 ± 4.0); okain S 14.5 at 6 (N2 7.7 ± 3.3); okeey S 15.2 at 11 (N2 8.3 ± 3.9); ykedy S 17.6 at 5 (N2 9.9 ± 4.6); olchedy S 11.8 at 9 (N2 6.9 ± 3.4)
+
+  planted, 0% of skips miscounted: 61 word types written 30+ times
+    all followers: sum of spike scores 452; N2 inside lines 455 ± 29 (z -0.1); N1 inside paragraphs 456 ± 27 (z -0.1); words above the 95th percentile of their own N2: 4 of 61 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 2, 8: 0, 9: 0, 10: 2, 11: 0
+      highest: qoky S 19.6 at 10 (N2 7.1 ± 3.6); qokol S 16.1 at 7 (N2 7.9 ± 3.7); or S 11.5 at 7 (N2 5.2 ± 2.8); qokeey S 13.6 at 10 (N2 7.1 ± 3.1); okeey S 15.0 at 6 (N2 7.8 ± 3.6); dy S 11.1 at 5 (N2 6.0 ± 2.7); kar S 15.6 at 11 (N2 8.9 ± 4.3); okaiin S 10.2 at 11 (N2 6.0 ± 2.7)
+      signal words among them 54: offset found right for 9, above their N2 for 4
+    unlike followers: sum of spike scores 423; N2 inside lines 436 ± 30 (z -0.4); N1 inside paragraphs 438 ± 29 (z -0.5); words above the 95th percentile of their own N2: 2 of 61 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 0, 8: 1, 9: 0, 10: 0, 11: 1
+      highest: kar S 21.1 at 11 (N2 8.2 ± 3.9); qoky S 12.9 at 8 (N2 6.4 ± 3.1); dy S 11.3 at 5 (N2 5.9 ± 2.8); kedy S 11.7 at 8 (N2 6.6 ± 3.1); okedy S 9.5 at 10 (N2 5.7 ± 2.8); cheol S 11.9 at 8 (N2 7.4 ± 3.4); dar S 9.0 at 10 (N2 5.6 ± 2.7); saiin S 9.4 at 11 (N2 6.5 ± 2.6)
+      signal words among them 54: offset found right for 7, above their N2 for 2
+
+  planted, 5% of skips miscounted: 58 word types written 30+ times
+    all followers: sum of spike scores 455; N2 inside lines 418 ± 28 (z +1.3); N1 inside paragraphs 422 ± 29 (z +1.1); words above the 95th percentile of their own N2: 6 of 58 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 0, 11: 1
+      highest: oky S 15.6 at 8 (N2 7.6 ± 3.3); dain S 13.4 at 6 (N2 6.6 ± 3.3); lchey S 18.4 at 9 (N2 8.5 ± 4.9); y S 13.2 at 11 (N2 6.8 ± 3.2); qoky S 13.9 at 5 (N2 6.6 ± 3.8); qokaiin S 13.2 at 7 (N2 6.9 ± 3.4); chckhy S 9.9 at 8 (N2 5.2 ± 2.6); ar S 11.4 at 8 (N2 6.1 ± 3.1)
+      signal words among them 51: offset found right for 9, above their N2 for 5
+    unlike followers: sum of spike scores 458; N2 inside lines 400 ± 27 (z +2.2); N1 inside paragraphs 410 ± 28 (z +1.7); words above the 95th percentile of their own N2: 5 of 58 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 1, 7: 1, 8: 0, 9: 1, 10: 1, 11: 1
+      highest: chdy S 15.5 at 6 (N2 6.2 ± 3.0); qokaiin S 17.4 at 7 (N2 6.7 ± 3.4); okey S 17.9 at 9 (N2 7.0 ± 3.9); kar S 18.0 at 10 (N2 8.2 ± 3.8); y S 12.4 at 11 (N2 5.7 ± 2.8); chckhy S 10.5 at 8 (N2 5.4 ± 2.8); ar S 10.4 at 8 (N2 5.5 ± 2.8); dal S 10.8 at 9 (N2 6.4 ± 2.9)
+      signal words among them 51: offset found right for 8, above their N2 for 4
+
+  planted, 10% of skips miscounted: 67 word types written 30+ times
+    all followers: sum of spike scores 605; N2 inside lines 528 ± 32 (z +2.5); N1 inside paragraphs 532 ± 31 (z +2.4); words above the 95th percentile of their own N2: 10 of 67 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 2, 7: 0, 8: 1, 9: 3, 10: 0, 11: 3
+      highest: l S 27.8 at 11 (N2 9.1 ± 4.4); okar S 20.5 at 9 (N2 8.6 ± 3.4); saiin S 22.6 at 9 (N2 9.7 ± 4.5); kaiin S 23.2 at 11 (N2 10.3 ± 4.5); okeedy S 16.6 at 6 (N2 8.0 ± 3.2); y S 16.4 at 11 (N2 8.0 ± 4.1); chckhy S 15.1 at 8 (N2 7.6 ± 3.7); ain S 15.7 at 6 (N2 8.6 ± 3.7)
+      signal words among them 58: offset found right for 11, above their N2 for 10
+    unlike followers: sum of spike scores 608; N2 inside lines 509 ± 32 (z +3.1); N1 inside paragraphs 513 ± 31 (z +3.1); words above the 95th percentile of their own N2: 7 of 67 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 2, 7: 1, 8: 2, 9: 1, 10: 0, 11: 0
+      highest: saiin S 39.5 at 9 (N2 9.4 ± 3.7); aiin S 20.2 at 8 (N2 6.2 ± 3.3); chckhy S 19.6 at 8 (N2 7.4 ± 3.6); kchedy S 20.2 at 7 (N2 8.3 ± 4.7); lchedy S 13.4 at 5 (N2 6.4 ± 3.0); ain S 19.0 at 6 (N2 8.7 ± 4.4); okeey S 15.3 at 6 (N2 8.3 ± 4.0); kaiin S 16.5 at 11 (N2 9.6 ± 4.7)
+      signal words among them 58: offset found right for 13, above their N2 for 7
+
+hand 3: 11765 tokens, 62 illegible, 294 paragraphs
+
+  as written: 65 word types written 30+ times
+    all followers: sum of spike scores 608; N2 inside lines 601 ± 36 (z +0.2); N1 inside paragraphs 591 ± 35 (z +0.5); words above the 95th percentile of their own N2: 6 of 65 (3 by chance)
+      offsets of the spikes of those words: 5: 2, 6: 2, 7: 1, 8: 0, 9: 0, 10: 0, 11: 1
+      highest: am S 25.7 at 5 (N2 10.2 ± 4.1); okain S 16.1 at 5 (N2 8.1 ± 3.4); cheedy S 21.5 at 6 (N2 10.8 ± 4.6); qokeey S 16.0 at 6 (N2 7.4 ± 3.7); r S 16.8 at 11 (N2 8.3 ± 4.0); kar S 17.5 at 7 (N2 9.0 ± 4.0); lkaiin S 14.1 at 5 (N2 8.2 ± 2.9); qokar S 14.6 at 9 (N2 8.8 ± 3.7)
+    unlike followers: sum of spike scores 555; N2 inside lines 586 ± 33 (z -0.9); N1 inside paragraphs 568 ± 32 (z -0.4); words above the 95th percentile of their own N2: 1 of 65 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 1, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0
+      highest: okam S 23.6 at 6 (N2 10.1 ± 4.9); cheedy S 17.7 at 6 (N2 9.5 ± 4.1); am S 18.7 at 5 (N2 10.3 ± 4.5); qokar S 14.6 at 9 (N2 8.4 ± 3.8); chey S 12.0 at 8 (N2 7.1 ± 3.2); lkeedy S 14.5 at 5 (N2 9.4 ± 4.1); okaiin S 13.5 at 5 (N2 9.6 ± 4.2); chedy S 8.5 at 6 (N2 6.0 ± 3.0)
+
+  planted, 0% of skips miscounted: 68 word types written 30+ times
+    all followers: sum of spike scores 663; N2 inside lines 624 ± 35 (z +1.1); N1 inside paragraphs 632 ± 35 (z +0.9); words above the 95th percentile of their own N2: 4 of 68 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 2, 7: 1, 8: 0, 9: 0, 10: 0, 11: 1
+      highest: okeey S 17.3 at 7 (N2 7.7 ± 3.5); am S 20.4 at 6 (N2 8.7 ± 4.7); chol S 16.4 at 11 (N2 8.5 ± 3.9); char S 19.2 at 6 (N2 9.7 ± 4.8); chckhy S 14.8 at 10 (N2 8.3 ± 3.7); lkaiin S 13.1 at 10 (N2 8.3 ± 3.1); cheey S 15.1 at 11 (N2 8.9 ± 4.0); qokey S 18.5 at 6 (N2 11.0 ± 5.2)
+      signal words among them 61: offset found right for 10, above their N2 for 4
+    unlike followers: sum of spike scores 623; N2 inside lines 600 ± 33 (z +0.7); N1 inside paragraphs 614 ± 36 (z +0.3); words above the 95th percentile of their own N2: 4 of 68 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 2, 8: 0, 9: 0, 10: 0, 11: 2
+      highest: cheey S 24.1 at 11 (N2 8.9 ± 4.7); chdy S 19.8 at 11 (N2 9.7 ± 3.9); okeedy S 18.3 at 7 (N2 8.5 ± 4.0); okeey S 15.0 at 7 (N2 8.0 ± 3.6); saiin S 15.8 at 8 (N2 9.0 ± 4.0); checkhy S 18.2 at 8 (N2 10.4 ± 5.3); qokchdy S 13.9 at 7 (N2 9.3 ± 4.4); raiin S 13.1 at 9 (N2 9.0 ± 4.1)
+      signal words among them 61: offset found right for 9, above their N2 for 4
+
+  planted, 5% of skips miscounted: 62 word types written 30+ times
+    all followers: sum of spike scores 510; N2 inside lines 567 ± 35 (z -1.6); N1 inside paragraphs 564 ± 33 (z -1.6); words above the 95th percentile of their own N2: 2 of 62 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 1, 8: 1, 9: 0, 10: 0, 11: 0
+      highest: dal S 19.2 at 8 (N2 10.1 ± 4.4); ain S 19.1 at 7 (N2 10.0 ± 4.4); qokeedy S 14.2 at 9 (N2 8.4 ± 3.9); okain S 11.8 at 8 (N2 7.8 ± 3.5); air S 12.8 at 10 (N2 8.8 ± 3.5); or S 12.5 at 10 (N2 9.3 ± 4.0); s S 17.1 at 5 (N2 12.5 ± 6.0); cheey S 12.3 at 10 (N2 9.4 ± 4.1)
+      signal words among them 57: offset found right for 6, above their N2 for 2
+    unlike followers: sum of spike scores 472; N2 inside lines 549 ± 33 (z -2.3); N1 inside paragraphs 545 ± 34 (z -2.2); words above the 95th percentile of their own N2: 0 of 62 (3 by chance)
+      offsets of the spikes of those words: 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0
+      highest: dain S 15.1 at 8 (N2 8.4 ± 4.3); saiin S 15.4 at 7 (N2 10.5 ± 4.3); keedy S 14.6 at 5 (N2 10.5 ± 4.2); qokain S 12.1 at 8 (N2 8.2 ± 4.0); raiin S 10.2 at 8 (N2 7.7 ± 3.5); dal S 12.5 at 8 (N2 10.0 ± 4.4); or S 10.5 at 10 (N2 8.5 ± 3.7); lkeedy S 11.9 at 7 (N2 9.6 ± 4.7)
+      signal words among them 57: offset found right for 6, above their N2 for 0
+
+  planted, 10% of skips miscounted: 67 word types written 30+ times
+    all followers: sum of spike scores 637; N2 inside lines 622 ± 32 (z +0.5); N1 inside paragraphs 623 ± 35 (z +0.4); words above the 95th percentile of their own N2: 4 of 67 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 1, 7: 1, 8: 0, 9: 0, 10: 0, 11: 1
+      highest: chody S 21.5 at 5 (N2 9.8 ± 3.8); raiin S 20.5 at 6 (N2 9.2 ± 4.1); aiin S 16.3 at 11 (N2 7.4 ± 3.3); cheal S 24.3 at 7 (N2 9.8 ± 5.4); dar S 16.8 at 5 (N2 10.2 ± 4.2); qokain S 13.9 at 5 (N2 8.4 ± 4.0); okchedy S 13.7 at 6 (N2 8.9 ± 3.5); oky S 16.0 at 9 (N2 10.7 ± 5.1)
+      signal words among them 60: offset found right for 7, above their N2 for 4
+    unlike followers: sum of spike scores 624; N2 inside lines 604 ± 34 (z +0.6); N1 inside paragraphs 606 ± 35 (z +0.5); words above the 95th percentile of their own N2: 2 of 67 (3 by chance)
+      offsets of the spikes of those words: 5: 1, 6: 1, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0
+      highest: chody S 25.4 at 5 (N2 9.7 ± 4.2); raiin S 18.9 at 6 (N2 9.4 ± 4.0); char S 20.0 at 5 (N2 11.0 ± 5.4); qokeedy S 13.7 at 5 (N2 8.4 ± 3.5); r S 14.6 at 8 (N2 8.9 ± 4.3); air S 13.6 at 10 (N2 8.8 ± 4.0); l S 14.5 at 7 (N2 9.1 ± 4.6); ar S 11.8 at 5 (N2 7.4 ± 3.9)
+      signal words among them 60: offset found right for 7, above their N2 for 2
+
+hands 1, 2 and 3: 33196 tokens, 206 illegible, 690 paragraphs
+
+  as written: 171 word types written 30+ times
+    all followers: sum of spike scores 1942; N2 inside lines 1781 ± 56 (z +2.9); N1 inside paragraphs 1756 ± 55 (z +3.3); words above the 95th percentile of their own N2: 15 of 171 (9 by chance)
+      offsets of the spikes of those words: 5: 2, 6: 2, 7: 3, 8: 2, 9: 3, 10: 1, 11: 2

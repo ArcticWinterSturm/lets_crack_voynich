@@ -1,0 +1,11 @@
+# f53r: herbář, ruka 1, arch G4
+
+f53r.1: kodam chocthody [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
+f53r.2: dol dain s cho she [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
+f53r.3: sho as chokan [ody](Popisek f70v2.6, u postavy v zodiaku.)
+f53r.4: ytchodaiin yky otchey otod
+f53r.5: oksh [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) cfhy cphodol ykody qokchod otcho qot [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
+f53r.6: [ykeodar](Popisek f67v1.7, popisek.) oqoor ocki [odor](Popisek f101v.17, u kusu rostliny.) chain qokod [ykchdy](Popisek f68r1.29, u hvězdy; a 1 dalších.) chees [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f53r.7: [sodar](Popisek f89r2.17, u kusu rostliny.) otos qoy tchy [otey](Popisek f73r.21, u postavy v zodiaku.) [chos](Popisek f100v.13, u kusu rostliny.) okod ykchody qokchy
+f53r.8: qotchol [dar](Popisek f67v1.4, popisek; a 4 dalších.) qoty chtor oltsho cto ykeeod o y toyd
+f53r.9: [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ctheees os [orol](Popisek f100r.18, u kusu rostliny.) chod qoty

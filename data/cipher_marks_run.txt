@@ -1,0 +1,159 @@
+  read back: all five ciphers return the input; 1156 words of the table, none with two readings
+  Voynich A: ending -> next core 0.030, place in line -> ending 0.026, four commonest cores 45%, different words in the first 11231: 2578, first glyph of a line the same one line below 0.38 and two below 1.15 of what chance gives
+  Voynich B: ending -> next core 0.082, place in line -> ending 0.045, four commonest cores 53%, different words in the first 20000: 3290, first glyph of a line the same one line below 0.68 and two below 1.35 of what chance gives
+
+  table: 63 texts
+     facts passed of 21: median 8, best 10
+     word gain: median 0.957, lowest 0.225, at most 0.025 in 0
+     core gain: median 0.258, lowest 0.067, at most 0.005 in 0
+     written words found in Voynich B: median 71%
+     glyphs per letter of the input: median 2.11, highest 2.45
+     ending -> next core: median 0.454, lowest 0.183, highest 0.944
+     place in line -> ending: median -0.000, highest 0.002
+     four commonest cores: median 46% of the words, lowest 30%, highest 64%
+     different words in 20000: median 518, highest 762
+     first glyph of a line the same one line below 1.01 and two below 1.01 of what chance gives
+     fails in more than half: hapax share (63), type/token (9000 words) (63), coupling across line (mbit) (63), last glyph / word as predictor (63), word-bigram gain (bits) (63), ending climate (mbit) (63), k-stems: ok after -n (61), word entropy (bits) (60), ABA vs last-glyph chain (60), frequent words in bursts (60), repeated bigrams vs shuffled (59), k-stems: qok after -y (55), top-10 word coverage (43)
+
+  quarters: 63 texts
+     facts passed of 21: median 6, best 10
+     word gain: median 0.419, lowest 0.061, at most 0.025 in 0
+     core gain: median 0.127, lowest 0.016, at most 0.005 in 0
+     written words found in Voynich B: median 58%
+     glyphs per letter of the input: median 2.16, highest 2.46
+     ending -> next core: median 0.147, lowest 0.063, highest 0.377
+     place in line -> ending: median -0.000, highest 0.002
+     four commonest cores: median 32% of the words, lowest 21%, highest 44%
+     different words in 20000: median 1145, highest 1270
+     first glyph of a line the same one line below 1.01 and two below 1.01 of what chance gives
+     fails in more than half: hapax share (63), word boundary coupling (63), coupling inside line (mbit) (63), last glyph / word as predictor (63), k-stems: ok after -n (63), repeated bigrams vs shuffled (63), word-bigram gain (bits) (63), ending climate (mbit) (63), top-10 word coverage (62), k-stems: qok after -y (62), frequent words in bursts (62), ABA vs last-glyph chain (58), type/token (9000 words) (49), bits per glyph (49), coupling across line (mbit) (37)
+
+  line marks: 63 texts
+     facts passed of 21: median 7, best 8
+     word gain: median 0.436, lowest 0.051, at most 0.025 in 0
+     core gain: median 0.098, lowest 0.013, at most 0.005 in 0
+     written words found in Voynich B: median 56%
+     glyphs per letter of the input: median 2.18, highest 2.51
+     ending -> next core: median 0.068, lowest -0.075, highest 0.318
+     place in line -> ending: median 0.000, highest 0.002
+     four commonest cores: median 35% of the words, lowest 23%, highest 51%
+     different words in 20000: median 1710, highest 2056
+     first glyph of a line the same one line below 0.00 and two below 1.33 of what chance gives
+     fails in more than half: hapax share (63), word boundary coupling (63), coupling inside line (mbit) (63), last glyph / word as predictor (63), top-10 word coverage (63), k-stems: ok after -n (63), repeated bigrams vs shuffled (63), word-bigram gain (bits) (63), frequent words in bursts (63), ending climate (mbit) (63), k-stems: qok after -y (62), coupling across line (mbit) (60), bits per glyph (58)
+
+  counting on: 63 texts
+     facts passed of 21: median 6, best 10
+     word gain: median 0.579, lowest 0.116, at most 0.025 in 0
+     core gain: median 0.201, lowest 0.039, at most 0.005 in 0
+     written words found in Voynich B: median 55%
+     glyphs per letter of the input: median 2.21, highest 2.50
+     ending -> next core: median 0.362, lowest 0.168, highest 0.740
+     place in line -> ending: median 0.007, highest 0.043
+     four commonest cores: median 28% of the words, lowest 21%, highest 40%
+     different words in 20000: median 786, highest 857
+     first glyph of a line the same one line below 1.01 and two below 1.01 of what chance gives
+     fails in more than half: hapax share (63), type/token (9000 words) (63), top-10 word coverage (63), k-stems: qok after -y (63), k-stems: ok after -n (63), repeated bigrams vs shuffled (63), word-bigram gain (bits) (63), frequent words in bursts (63), ending climate (mbit) (63), word boundary coupling (62), positional rigidity (58), ABA vs last-glyph chain (58), coupling inside line (mbit) (57), last glyph / word as predictor (51), ending agreement (neighbours) (42), bits per glyph (42)
+
+  headwords: 63 texts
+     facts passed of 21: median 7, best 11
+     word gain: median 0.922, lowest 0.370, at most 0.025 in 0
+     core gain: median 0.368, lowest 0.166, at most 0.005 in 0
+     written words found in Voynich B: median 64%
+     glyphs per letter of the input: median 2.11, highest 2.77
+     ending -> next core: median 0.415, lowest 0.231, highest 0.766
+     place in line -> ending: median -0.000, highest 0.002
+     four commonest cores: median 41% of the words, lowest 25%, highest 59%
+     different words in 20000: median 532, highest 768
+     first glyph of a line the same one line below 1.02 and two below 1.02 of what chance gives
+     fails in more than half: hapax share (63), type/token (9000 words) (63), coupling across line (mbit) (63), last glyph / word as predictor (63), word-bigram gain (bits) (63), ABA vs last-glyph chain (63), ending climate (mbit) (63), word entropy (bits) (61), k-stems: ok after -n (61), frequent words in bursts (59), repeated bigrams vs shuffled (58), k-stems: qok after -y (54), coupling inside line (mbit) (46), word boundary coupling (38), top-10 word coverage (37)
+
+  table without the count of e: 21 texts
+     facts passed of 21: median 8, best 10
+     word gain: median 0.626, lowest 0.278, at most 0.025 in 0
+     core gain: median 0.120, lowest 0.029, at most 0.005 in 0
+     written words found in Voynich B: median 81%
+     glyphs per letter of the input: median 1.78, highest 1.81
+     ending -> next core: median 0.279, lowest 0.097, highest 0.477
+     place in line -> ending: median -0.000, highest 0.001
+     four commonest cores: median 64% of the words, lowest 59%, highest 72%
+     different words in 20000: median 258, highest 286
+     first glyph of a line the same one line below 1.03 and two below 1.00 of what chance gives
+     fails in more than half: hapax share (21), type/token (9000 words) (21), coupling across line (mbit) (21), last glyph / word as predictor (21), word entropy (bits) (21), word-bigram gain (bits) (21), ABA vs last-glyph chain (21), ending climate (mbit) (21), k-stems: ok after -n (20), frequent words in bursts (20), k-stems: qok after -y (19), coupling inside line (mbit) (12), word length spread (11)
+
+  table, letters shuffled: 21 texts
+     facts passed of 21: median 9, best 11
+     word gain: median 0.000, lowest 0.000, at most 0.025 in 21
+     core gain: median 0.001, lowest 0.000, at most 0.005 in 21
+     written words found in Voynich B: median 69%
+     glyphs per letter of the input: median 2.13, highest 2.24
+     ending -> next core: median 0.012, lowest -0.000, highest 0.026
+     place in line -> ending: median -0.000, highest 0.001
+     four commonest cores: median 46% of the words, lowest 36%, highest 59%
+     different words in 20000: median 859, highest 865
+     first glyph of a line the same one line below 0.99 and two below 0.99 of what chance gives
+     fails in more than half: hapax share (21), type/token (9000 words) (21), word boundary coupling (21), coupling inside line (mbit) (21), top-10 word coverage (21), k-stems: qok after -y (21), k-stems: ok after -n (21), ABA vs last-glyph chain (21), frequent words in bursts (21), ending climate (mbit) (21), last glyph / word as predictor (19)
+
+  quarters, letters shuffled: 21 texts
+     facts passed of 21: median 8, best 11
+     word gain: median 0.000, lowest 0.000, at most 0.025 in 21
+     core gain: median 0.003, lowest 0.001, at most 0.005 in 16
+     written words found in Voynich B: median 58%
+     glyphs per letter of the input: median 2.16, highest 2.26
+     ending -> next core: median 0.008, lowest 0.002, highest 0.022
+     place in line -> ending: median 0.000, highest 0.001
+     four commonest cores: median 32% of the words, lowest 25%, highest 45%
+     different words in 20000: median 1299, highest 1321
+     first glyph of a line the same one line below 1.00 and two below 0.99 of what chance gives
+     fails in more than half: hapax share (21), word boundary coupling (21), coupling inside line (mbit) (21), last glyph / word as predictor (21), top-10 word coverage (21), k-stems: qok after -y (21), k-stems: ok after -n (21), frequent words in bursts (21), ending climate (mbit) (21), bits per glyph (19), Zipf top-20 length ratio (18), ABA vs last-glyph chain (18), word entropy (bits) (15)
+
+  line marks, letters shuffled: 21 texts
+     facts passed of 21: median 7, best 9
+     word gain: median 0.000, lowest 0.000, at most 0.025 in 21
+     core gain: median 0.004, lowest 0.002, at most 0.005 in 14
+     written words found in Voynich B: median 56%
+     glyphs per letter of the input: median 2.19, highest 2.30
+     ending -> next core: median -0.105, lowest -0.125, highest -0.080
+     place in line -> ending: median 0.000, highest 0.001
+     four commonest cores: median 34% of the words, lowest 29%, highest 50%
+     different words in 20000: median 2147, highest 2250
+     first glyph of a line the same one line below 0.00 and two below 1.33 of what chance gives
+     fails in more than half: bits per glyph (21), hapax share (21), word boundary coupling (21), coupling inside line (mbit) (21), top-10 word coverage (21), k-stems: qok after -y (21), k-stems: ok after -n (21), frequent words in bursts (21), ending climate (mbit) (21), coupling across line (mbit) (20), last glyph / word as predictor (19), word entropy (bits) (19), ABA vs last-glyph chain (14), Zipf top-20 length ratio (12)
+
+  counting on, letters shuffled: 21 texts
+     facts passed of 21: median 8, best 10
+     word gain: median 0.001, lowest 0.000, at most 0.025 in 21
+     core gain: median 0.012, lowest 0.003, at most 0.005 in 1
+     written words found in Voynich B: median 55%
+     glyphs per letter of the input: median 2.23, highest 2.32
+     ending -> next core: median 0.144, lowest 0.085, highest 0.239
+     place in line -> ending: median 0.001, highest 0.006
+     four commonest cores: median 27% of the words, lowest 24%, highest 39%
+     different words in 20000: median 866, highest 867
+     first glyph of a line the same one line below 1.00 and two below 1.00 of what chance gives
+     fails in more than half: hapax share (21), type/token (9000 words) (21), word boundary coupling (21), coupling inside line (mbit) (21), top-10 word coverage (21), k-stems: qok after -y (21), k-stems: ok after -n (21), ABA vs last-glyph chain (21), frequent words in bursts (21), ending climate (mbit) (21), positional rigidity (19), ending agreement (neighbours) (16), bits per glyph (14)
+
+  headwords, letters shuffled: 21 texts
+     facts passed of 21: median 10, best 10
+     word gain: median 0.003, lowest 0.000, at most 0.025 in 21
+     core gain: median 0.016, lowest 0.000, at most 0.005 in 3
+     written words found in Voynich B: median 67%
+     glyphs per letter of the input: median 2.17, highest 2.37
+     ending -> next core: median 0.017, lowest 0.002, highest 0.038
+     place in line -> ending: median 0.000, highest 0.000
+     four commonest cores: median 44% of the words, lowest 34%, highest 60%
+     different words in 20000: median 891, highest 899
+     first glyph of a line the same one line below 1.01 and two below 1.01 of what chance gives
+     fails in more than half: hapax share (21), type/token (9000 words) (21), word boundary coupling (21), coupling inside line (mbit) (21), last glyph / word as predictor (21), top-10 word coverage (21), k-stems: qok after -y (21), k-stems: ok after -n (21), ABA vs last-glyph chain (21), frequent words in bursts (21), ending climate (mbit) (21)
+
+  cipher                             texts  facts   words   cores  in B  length  end>core   place  4 cores  different  below  2 below
+  table                                 63      8   0.957   0.258   71%    2.11     0.454  -0.000      46%        518   1.01     1.01
+  quarters                              63      6   0.419   0.127   58%    2.16     0.147  -0.000      32%       1145   1.01     1.01
+  line marks                            63      7   0.436   0.098   56%    2.18     0.068   0.000      35%       1710   0.00     1.33
+  counting on                           63      6   0.579   0.201   55%    2.21     0.362   0.007      28%        786   1.01     1.01
+  headwords                             63      7   0.922   0.368   64%    2.11     0.415  -0.000      41%        532   1.02     1.02
+  table without the count of e          21      8   0.626   0.120   81%    1.78     0.279  -0.000      64%        258   1.03     1.00
+  table, letters shuffled               21      9   0.000   0.001   69%    2.13     0.012  -0.000      46%        859   0.99     0.99
+  quarters, letters shuffled            21      8   0.000   0.003   58%    2.16     0.008   0.000      32%       1299   1.00     0.99
+  line marks, letters shuffled          21      7   0.000   0.004   56%    2.19    -0.105   0.000      34%       2147   0.00     1.33
+  counting on, letters shuffled         21      8   0.001   0.012   55%    2.23     0.144   0.001      27%        866   1.00     1.00
+  headwords, letters shuffled           21     10   0.003   0.016   67%    2.17     0.017   0.000      44%        891   1.01     1.01

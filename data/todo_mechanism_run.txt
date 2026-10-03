@@ -1,0 +1,310 @@
+
+=== t1
+  axes: variance of axis 1-3 over the mean of the same words dealt at random; e2/e1, e3/e1: excess of axis 2, 3 over axis 1
+  ring: sd / mean of the distance from the centre in the plane of axes 1-2 (raw | scaled); a ring is low, a cloud about 0.5; gap: widest empty sector of that plane in degrees (two clumps of units leave a wide one)
+  arc: share of held-out units whose raised endings form one arc in the order found on the other units | random orders, mean and 95 % | sd above
+  next: mean correlation of neighbours on the circle found on the other units (favour of endings, held out) | random orders | sd above
+                                                         ax1   ax2   ax3  e2/e1  e3/e1   ring scaled  gap    arc  random  95 %    sd   next  random    sd
+  hand 1, herbal A, by sheets (23 units, 23 sheets)      9.7   5.8   3.4   0.44   0.18   0.35   0.33   68   0.09    0.03  0.09  +2.0   0.20   -0.02  +3.4
+    words dealt at random                                1.0   1.0   1.0    nan    nan   0.58   0.57   50   0.07    0.07  0.17  +0.0  -0.03   -0.05  +0.4   (sd of runs: ring 0.09, gap 8, arc 0.07, next 0.07, e2/e1 nan)
+    planted wheel, strength 2.46                         8.5   6.7   4.9   0.61   0.34   0.35   0.36   98   0.24    0.02  0.09  +6.0   0.21   -0.04  +4.0   (sd of runs: ring 0.05, gap 11, arc 0.07, next 0.04, e2/e1 0.09)
+    planted families, strength 0.47                      9.8   6.7   3.9   0.54   0.24   0.49   0.49   53   0.25    0.03  0.09  +6.7   0.35   -0.04  +5.2   (sd of runs: ring 0.08, gap 9, arc 0.09, next 0.06, e2/e1 0.18)
+    planted habits, strength 0.45                        6.6   5.5   4.8   0.66   0.45   0.48   0.47   47   0.03    0.02  0.09  +0.3   0.03   -0.03  +1.1   (sd of runs: ring 0.06, gap 8, arc 0.03, next 0.05, e2/e1 0.12)
+      order found on all units: ey eey dy - eedy edy n ain y or am r l ar al ol
+  hand 2, by pages (28 units, 8 sheets)                  9.1   4.7   4.1   0.34   0.24   0.50   0.51   66   0.04    0.03  0.08  +0.4   0.14   -0.05  +3.4
+    words dealt at random                                1.1   1.1   1.0    nan    nan   0.68   0.67   52   0.03    0.07  0.16  -0.7  -0.09   -0.06  -0.8   (sd of runs: ring 0.10, gap 17, arc 0.03, next 0.04, e2/e1 nan)
+    planted wheel, strength 2.75                         9.1   7.2   5.1   0.61   0.34   0.25   0.30   94   0.18    0.01  0.07  +6.2   0.10   -0.04  +1.9   (sd of runs: ring 0.05, gap 17, arc 0.13, next 0.08, e2/e1 0.17)
+    planted families, strength 0.56                     10.4   6.4   2.5   0.47   0.11   0.44   0.42   81   0.13    0.02  0.06  +4.6   0.31   -0.04  +4.2   (sd of runs: ring 0.10, gap 18, arc 0.10, next 0.12, e2/e1 0.17)
+    planted habits, strength 0.52                        7.7   6.4   4.9   0.65   0.39   0.42   0.41   72   0.02    0.02  0.08  -0.1   0.00   -0.03  +0.5   (sd of runs: ring 0.06, gap 16, arc 0.03, next 0.07, e2/e1 0.14)
+      order found on all units: dy am ar y l ey ol al edy n eedy eey ain r or -
+  hand 3, by pages (22 units, 6 sheets)                  8.6   4.9   3.7   0.42   0.23   0.32   0.33   61   0.00    0.01  0.05  -0.4  -0.01   -0.05  +0.4
+    words dealt at random                                1.0   1.0   1.0    nan    nan   0.50   0.49   51   0.11    0.06  0.17  +0.8  -0.06   -0.06  -0.0   (sd of runs: ring 0.08, gap 8, arc 0.08, next 0.05, e2/e1 nan)
+    planted wheel, strength 2.23                         9.5   7.0   4.6   0.57   0.29   0.31   0.34   99   0.08    0.02  0.09  +2.0  -0.01   -0.05  +0.4   (sd of runs: ring 0.11, gap 14, arc 0.08, next 0.13, e2/e1 0.15)
+    planted families, strength 0.42                     14.0   7.0   2.8   0.44   0.10   0.38   0.36   90   0.11    0.01  0.07  +4.0   0.24   -0.03  +3.0   (sd of runs: ring 0.09, gap 22, arc 0.08, next 0.10, e2/e1 0.20)
+    planted habits, strength 0.39                        8.8   7.1   6.1   0.67   0.45   0.40   0.41   87   0.04    0.02  0.07  +0.7  -0.04   -0.03  -0.1   (sd of runs: ring 0.11, gap 11, arc 0.03, next 0.10, e2/e1 0.17)
+      order found on all units: y edy eedy am or - dy r ain ol ar n l al eey ey
+  hand 2, by sheets (11 units, 11 sheets)               18.3   9.0   5.6   0.31   0.12   0.13   0.25  105   0.10    0.02  0.08  +2.6   0.29   -0.04  +3.0
+    words dealt at random                                0.9   0.9   1.0    nan    nan   0.63   0.62   83   0.07    0.06  0.21  +0.1  -0.07   -0.05  -0.3   (sd of runs: ring 0.10, gap 8, arc 0.09, next 0.06, e2/e1 nan)
+    planted wheel, strength 2.64                        13.2  11.3  10.0   0.59   0.35   0.26   0.30  102   0.27    0.01  0.08  +9.1   0.21   -0.04  +2.8   (sd of runs: ring 0.09, gap 17, arc 0.16, next 0.10, e2/e1 0.21)
+    planted families, strength 0.59                     16.9  15.0   9.1   0.63   0.24   0.45   0.45   88   0.40    0.01  0.06 +15.4   0.57   -0.02  +5.8   (sd of runs: ring 0.10, gap 19, arc 0.11, next 0.06, e2/e1 0.22)
+    planted habits, strength 0.49                        9.3  10.9  10.6   0.81   0.53   0.39   0.38   79   0.01    0.01  0.08  -0.1  -0.01   -0.03  +0.2   (sd of runs: ring 0.08, gap 9, arc 0.03, next 0.12, e2/e1 0.10)
+      order found on all units: eey ey l n or ain ar r am dy - y al eedy edy ol
+  hand 3, by sheets (7 units, 7 sheets)                 12.8  11.8   5.5   0.48   0.13   0.41   0.42  112   0.00    0.01  0.00  -0.2  -0.06   -0.03  -0.2
+    words dealt at random                                1.2   1.1   1.0    nan    nan   0.61   0.54  110   0.13    0.09  0.34  +0.2  -0.06   -0.05  -0.1   (sd of runs: ring 0.08, gap 13, arc 0.16, next 0.10, e2/e1 nan)
+    planted wheel, strength 2.04                        10.1  13.2  10.3   0.71   0.35   0.23   0.26  104   0.07    0.01  0.08  +2.0   0.04   -0.02  +0.5   (sd of runs: ring 0.11, gap 14, arc 0.10, next 0.20, e2/e1 0.14)
+    planted families, strength 0.36                     10.2   9.7   5.5   0.56   0.22   0.42   0.39   95   0.30    0.01  0.03 +13.3   0.33   -0.05  +3.3   (sd of runs: ring 0.13, gap 13, arc 0.18, next 0.21, e2/e1 0.25)
+    planted habits, strength 0.33                        7.6   8.9  10.5   0.66   0.50   0.39   0.38   91   0.00    0.01  0.05  -0.2  -0.12   -0.04  -0.8   (sd of runs: ring 0.13, gap 13, arc 0.00, next 0.11, e2/e1 0.12)
+      order found on all units: ain dy or ar y n eey al l ey edy eedy am ol - r
+  gen_e, blocks of 1100 (20 units, 20 sheets)           12.3  13.7  12.1   0.89   0.64   0.50   0.51   44   0.05    0.00  0.05  +3.2  -0.07   -0.04  -0.5
+  gen_e, blocks of 300 (76 units, 21 sheets)             5.8   6.1   5.1   0.91   0.65   0.53   0.53   15   0.04    0.02  0.04  +1.5  -0.01   -0.05  +1.2
+  gen_d, blocks of 1100 (20 units, 20 sheets)           22.2  20.1  18.9   0.71   0.55   0.42   0.41   50   0.00    0.00  0.05  -0.3  -0.03   -0.05  +0.2
+  gen_d, blocks of 300 (76 units, 21 sheets)             8.2   7.5   6.7   0.76   0.61   0.47   0.46   31   0.00    0.01  0.03  -0.7  -0.03   -0.05  +0.5
+  M2 cipher, Latin, blocks of 1100 (20 units, 20 sheets)  22.2  12.3  11.8   0.42   0.33   0.50   0.46   59   0.00    0.01  0.05  -0.4   0.06   -0.06  +2.1
+  M2 cipher, Latin, blocks of 300 (76 units, 21 sheets)   8.5   4.6   4.3   0.42   0.35   0.57   0.55   30   0.00    0.02  0.04  -0.9  -0.05   -0.05  +0.2
+  M2 cipher, Italian, blocks of 1100 (20 units, 20 sheets)  21.4  20.5  19.5   0.74   0.58   0.46   0.44   56   0.00    0.01  0.05  -0.3  -0.03   -0.05  +0.3
+  M2 cipher, Italian, blocks of 300 (76 units, 21 sheets)   8.8   6.9   6.4   0.66   0.54   0.49   0.48   19   0.00    0.01  0.04  -1.0  -0.05   -0.06  +0.1
+  82 period texts (first of every language group), blocks of the sizes of the hand 1 sheets, 15 commonest last-two-letter endings + other
+    texts, 5 %                                           1.7   1.6   1.5   0.20   0.14   0.39   0.37   38   0.00    0.02  0.09  -1.0  -0.09   -0.06  -0.6
+    texts, median                                        3.1   2.4   2.1   0.53   0.31   0.55   0.54   54   0.05    0.04  0.10  +0.1   0.02   -0.05  +1.3
+    texts, 95 %                                          6.6   3.8   3.0   0.90   0.65   0.78   0.69   94   0.11    0.06  0.15  +2.2   0.17   -0.01  +3.3
+  texts with the held-out arc share above 95 % of random orders: 3 of 82; with neighbours 2 sd above random orders: 20; with a ring under 0.35 (raw): 2
+  (40 s)
+
+=== t2
+  top 60 words, blocks of 200: d = clustering in neighbouring blocks (1 = coin toss); even = d within 95 % of random placement;
+  below = d more than 2 sd under what core x ending of the other words predict; marks = even and below; r = correlation with the other words of the ending
+
+  Voynich hand 1: 10481 words; d of the top 20: 1.39, predicted from parts 1.44; median z -0.01; median r +0.26
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 17 / 11 / 18 / 10 / 4; even: top 20 14, top 60 49; below parts 0; marks 0
+     marks (d / predicted): none
+     even (d / predicted): chor(1.07/1.47) s(1.33/1.17) chy(1.45/1.44) cho(1.25/1.37) chey(1.36/1.88) dy(0.77/1.20) ol(1.16/1.74) dar(1.18/1.39) cheol(1.48/1.61) ain(1.27/1.26) y(1.28/1.19) okol(0.91/1.26) cheey(0.96/1.53) okain(0.99/1.21) cheor(1.44/1.47) chody(0.88/1.65) qokol(1.33/1.30) o(1.36/1.83) ckhey(1.06/1.37) qoky(1.69/1.23) choky(0.67/1.67) r(0.74/1.20) chodain(1.32/1.15) okeol(1.75/1.51) dair(0.80/1.05) ckhor(1.43/1.35) okchy(1.50/1.65) cheo(0.50/2.03) dor(1.62/1.14) okeey(1.49/1.23) kol(1.56/1.03) chckhy(1.79/1.16) okchol(0.47/1.20) qokeey(0.70/1.22) kchol(1.36/1.17) sain(2.23/1.08) kchor(1.00/1.29) dam(1.59/1.80) char(1.46/1.31) d(1.56/1.62) qokeol(1.54/1.68) chockhy(0.47/1.05) cheody(2.24/1.46) kain(2.58/0.97) okal(0.33/1.23) ykchy(2.73/1.41) dchor(2.81/1.10) chokchy(2.74/0.99) qokain(0.40/1.06)
+     candidates of the document: chedy not in the top 60; ol rank 10, d 1.16, predicted 1.74 (z -1.3), even, r -0.00; l not in the top 60; chor rank 3, d 1.07, predicted 1.47 (z -1.4), even, r +0.11; daiin not in the top 60; dain rank 1, d 1.73, predicted 2.00 (z -0.7), not even, r +0.39
+
+  Voynich hand 2: 10806 words; d of the top 20: 1.70, predicted from parts 1.51; median z +0.37; median r +0.30
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 10 / 10 / 22 / 12 / 5; even: top 20 6, top 60 35; below parts 1; marks 0
+     marks (d / predicted): none
+     even (d / predicted): dain(1.34/1.44) okain(1.37/1.19) dar(0.87/1.41) qokar(1.35/1.30) ar(1.18/1.38) okar(1.37/1.24) cheey(1.31/1.53) dal(0.78/1.41) okal(1.10/1.28) sain(1.45/1.29) cheedy(1.55/1.47) y(1.05/1.16) s(1.35/1.24) chol(0.71/1.30) oky(1.64/1.14) kain(1.37/1.08) kedy(1.82/1.21) cheky(1.23/2.05) kar(0.80/1.20) okeey(1.43/1.46) olchedy(1.87/1.53) chy(2.36/1.05) al(1.58/1.18) qokol(0.24/1.19) r(1.10/1.26) qokchdy(1.16/1.81) dchedy(1.40/1.13) sol(1.43/1.10) okey(1.67/1.07) lchey(1.56/1.75) oly(1.83/1.15) o(1.62/1.16) l(0.50/1.25) dol(2.75/1.14) sar(1.00/1.11)
+     candidates of the document: chedy rank 1, d 1.55, predicted 2.10 (z -1.5), not even, r +0.57; ol rank 3, d 1.68, predicted 2.59 (z -2.1), not even, r +0.51; l rank 57, d 0.50, predicted 1.25 (z -0.7), even, r +0.27; chor not in the top 60; daiin not in the top 60; dain rank 6, d 1.34, predicted 1.44 (z -0.3), even, r -0.22
+
+  Voynich hand 3: 11703 words; d of the top 20: 1.38, predicted from parts 1.47; median z -0.01; median r +0.26
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 21 / 12 / 14 / 11 / 2; even: top 20 12, top 60 49; below parts 5; marks 5
+     marks (d / predicted): chedy(1.17/2.06) ol(0.85/1.58) chckhy(0.68/1.96) air(1.32/4.35) okair(0.25/2.44)
+     even (d / predicted): chedy(1.17/2.06) ain(0.91/1.42) dain(1.18/1.25) al(0.86/1.32) cheey(1.04/1.51) ol(0.85/1.58) okar(1.20/1.22) okeedy(1.04/1.82) l(0.89/1.40) chckhy(0.68/1.96) chol(1.20/1.37) okedy(1.52/1.27) kain(1.07/1.15) or(1.55/1.67) y(0.83/1.10) qokar(1.25/1.14) cheol(0.91/1.98) qokal(1.28/1.25) chdy(1.67/1.25) lchedy(1.60/1.77) lkain(1.39/1.29) sain(1.35/1.11) air(1.32/4.35) qokey(0.54/1.26) chedain(1.87/1.75) cheo(0.12/0.99) char(1.17/1.06) rain(0.84/1.32) cheody(0.87/1.44) dar(1.65/1.11) cheedy(2.23/1.41) oky(1.64/1.01) o(1.95/1.08) kar(0.40/1.14) keedy(0.71/1.72) okchedy(1.94/1.69) dal(1.00/1.05) okey(1.46/1.22) chal(1.78/1.02) r(1.00/1.26) s(1.23/1.02) qokchedy(1.58/1.49) checkhy(0.40/1.11) am(0.00/0.91) lkeey(1.83/1.60) dair(1.19/2.95) chody(2.07/1.11) okair(0.25/2.44) lkeedy(1.49/1.45)
+     candidates of the document: chedy rank 2, d 1.17, predicted 2.06 (z -2.4), even, r +0.29; ol rank 14, d 0.85, predicted 1.58 (z -2.1), even, r +0.05; l rank 17, d 0.89, predicted 1.40 (z -1.3), even, r +0.17; chor not in the top 60; daiin not in the top 60; dain rank 7, d 1.18, predicted 1.25 (z -0.3), even, r -0.06
+  hands 2 and 3, 43 words in both top lists: rank correlation of d +0.10
+  hands 2 and 3, 43 words in both top lists: rank correlation of z +0.32
+  hands 2 and 3, 43 words in both top lists: rank correlation of r +0.35
+  even: hand 2 24, hand 3 32, both 19 (al cheedy cheey chol dain dal dar kain kar l o okar okey oky qokar r s sain y); expected if unrelated 17.9
+  below: hand 2 1, hand 3 3, both 1 (ol); expected if unrelated 0.1
+  marks: hand 2 0, hand 3 3, both 0 (); expected if unrelated 0.0
+
+  gen_e: 11000 words; d of the top 20: 1.22, predicted from parts 1.35; median z -0.20; median r +0.25
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 29 / 11 / 7 / 9 / 4; even: top 20 16, top 60 49; below parts 2; marks 2
+     marks (d / predicted): ain(0.44/1.22) chody(0.63/3.05)
+     even (d / predicted): chedy(1.07/1.60) chey(1.31/1.78) qokain(1.01/1.27) okain(0.80/1.24) ain(0.44/1.22) dain(1.40/1.14) okeedy(0.83/1.26) qokeedy(0.96/1.36) okedy(1.38/1.14) qokar(0.82/1.21) ar(1.21/1.37) cheey(1.36/1.33) qokeey(1.12/1.20) qokal(0.77/1.39) chdy(1.06/1.10) qoky(1.08/1.14) okar(0.39/1.17) kain(1.00/1.15) qokey(1.09/1.20) okal(1.17/1.34) dar(1.40/1.22) okeey(1.71/1.20) kedy(0.99/1.08) oky(0.87/1.15) chody(0.63/3.05) olchedy(0.77/1.96) dal(1.11/1.38) cheor(1.04/2.70) cheody(2.23/1.85) cheo(1.21/2.89) air(1.84/2.17) ol(0.92/1.46) chy(0.44/1.19) qokchedy(0.78/1.09) char(1.27/1.09) kar(1.12/1.10) l(1.15/1.22) kal(1.23/1.17) chdain(1.68/2.17) ykain(1.27/1.06) qokchy(1.40/1.20) lchey(1.05/1.80) sain(1.00/1.04) keedy(0.67/1.09) okey(2.16/1.07) olkain(2.30/1.35) qokchdy(0.60/1.17) chain(1.12/1.02) okchey(1.75/1.20)
+
+  gen_d: 11000 words; d of the top 20: 1.26, predicted from parts 1.42; median z +0.05; median r +0.30
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 29 / 9 / 7 / 8 / 2; even: top 20 15, top 60 48; below parts 2; marks 2
+     marks (d / predicted): ol(1.38/2.59) chckhy(0.93/2.43)
+     even (d / predicted): ol(1.38/2.59) chey(1.10/1.35) okain(0.81/1.19) chckhy(0.93/2.43) dain(0.69/1.18) qokedy(1.05/1.22) qokeey(0.77/1.29) okeey(0.91/1.33) kain(1.12/1.13) okedy(1.26/1.19) okar(1.14/1.06) okeedy(1.25/1.43) al(1.43/1.36) dar(1.38/1.15) cheey(1.37/1.23) qokar(0.76/1.09) chdy(1.03/1.16) or(1.55/1.29) qokal(1.49/1.24) cheedy(0.95/1.19) qoky(0.47/1.10) qokey(0.33/1.08) kedy(2.09/1.20) keedy(1.98/1.28) chol(2.00/1.30) okal(1.63/1.16) dy(0.93/1.08) cheol(1.26/1.10) qol(0.47/1.27) lkain(1.87/1.05) lchedy(2.09/1.21) dal(0.50/1.31) sain(1.23/1.07) keey(0.50/1.08) cheody(0.50/1.84) kar(1.00/0.86) oky(1.16/1.06) chy(1.00/0.96) cheo(0.82/1.13) okey(1.00/0.94) okol(0.20/1.07) ched(0.75/1.11) cho(1.00/3.38) qokchey(0.60/0.94) ykain(1.23/0.95) pol(0.33/1.31) ykeedy(0.30/1.07) cheky(1.98/2.74)
+
+  hand 3, words shuffled: 11703 words; d of the top 20: 0.95, predicted from parts 1.01; median z -0.31; median r -0.01
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 43 / 3 / 6 / 3 / 2; even: top 20 20, top 60 55; below parts 0; marks 0
+     marks (d / predicted): none
+     even (d / predicted): okain(0.86/1.00) chedy(1.35/1.00) qokain(1.01/1.02) ain(0.79/0.97) chey(0.73/1.06) qokeey(0.96/1.01) dain(0.87/1.00) okeey(0.81/1.02) ar(0.87/0.98) qokeedy(0.85/1.02) al(0.68/1.02) cheey(0.95/1.01) ol(1.39/1.01) okal(0.90/1.00) okar(0.91/1.03) okeedy(1.01/1.02) chckhy(0.89/1.00) l(0.99/1.11) chol(0.71/1.01) okedy(1.49/1.00) qokedy(0.87/1.00) kain(0.95/0.99) qokar(0.73/1.00) y(0.86/1.01) cheol(1.15/1.01) qokal(0.30/0.98) chdy(0.45/0.98) lchedy(0.96/1.00) lkain(1.41/0.98) qoky(1.44/0.97) qokey(0.97/0.95) air(1.10/1.02) rain(0.67/1.45) chedain(1.44/1.26) char(0.67/1.01) cheo(0.83/0.94) cheedy(0.33/0.96) cheody(0.50/0.94) dar(1.80/0.86) oky(0.92/0.92) o(0.53/0.88) kar(0.00/0.84) keedy(0.67/0.89) okchedy(1.56/0.91) r(0.20/0.93) okey(2.90/0.84) checkhy(0.00/0.92) chal(2.90/0.78) s(0.00/0.78) dal(0.10/0.88) am(0.75/1.00) chody(1.00/1.01) okair(0.00/0.84) qokchdy(0.40/0.88) dair(1.93/1.03)
+
+  M2 cipher, Latin: 11000 words; d of the top 20: 1.07, predicted from parts 1.28; median z -0.38; median r +0.29
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 30 / 17 / 9 / 4 / 0; even: top 20 20, top 60 57; below parts 3; marks 3
+     marks (d / predicted): qokcheedy(0.77/1.59) okkdy(0.53/1.23) okch(1.02/2.72)
+     even (d / predicted): qokkdy(1.25/1.27) qokcheedy(0.77/1.59) qoklkdy(1.11/1.40) qokpchedy(1.19/1.17) qokkol(0.97/1.49) okkdy(0.53/1.23) okcheedy(1.31/1.29) qokeedy(1.03/1.22) qokcheeey(0.98/1.18) qokredy(1.21/1.12) qokkain(1.20/1.26) qokleedy(1.20/1.09) kkdy(1.33/1.11) oklkdy(1.28/1.24) okkol(1.08/1.36) qoklkol(0.88/1.36) okpchedy(1.23/1.23) okeedy(0.99/1.16) qoklkain(0.66/1.29) qokeal(1.14/1.49) qokpchal(0.93/1.17) okredy(1.25/1.08) okcheeey(0.82/1.08) okleedy(1.42/1.07) kcheedy(0.99/1.22) qokcham(0.99/1.24) qokpchl(1.36/1.52) okkain(1.22/1.28) klkdy(0.69/1.19) okpchal(0.29/1.20) okch(1.02/2.72) oklkol(1.21/1.26) kpchedy(0.85/1.19) qokral(1.33/1.08) kkol(0.46/1.19) keedy(1.73/1.07) oklkain(0.83/1.26) okcham(0.83/1.25) chckhdy(1.57/1.11) qokel(1.50/1.68) chckhey(0.61/1.14) kcham(1.20/1.20) klkol(1.18/1.28) okeal(1.57/1.32) chckhy(0.92/1.41) lkey(2.13/1.50) qokchear(0.69/1.26) kcheeey(1.39/1.03) okl(1.68/1.32) chckheey(1.50/1.06) kkain(0.33/1.29) qokrl(0.97/1.07) okcheor(2.04/1.28) kleedy(2.27/1.26) kpchal(0.00/1.08) okpchl(0.33/1.10) okel(0.00/1.82)
+     planted marks among the top 60: 55; flagged as marks 3, of them planted 3; planted that are even 52, below parts 3
+     planted / other words: median d 1.14 / 1.50; median z -0.46 / +0.51
+
+  M2 cipher, Italian: 11000 words; d of the top 20: 1.06, predicted from parts 1.28; median z -0.40; median r +0.28
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 39 / 13 / 5 / 3 / 0; even: top 20 18, top 60 54; below parts 3; marks 3
+     marks (d / predicted): qokel(0.70/1.64) okkain(0.57/1.28) qokche(0.47/1.20)
+     even (d / predicted): qokkdy(1.22/1.22) okkdy(0.83/1.13) qokkcheedy(0.77/1.19) qoklkdy(0.77/1.21) kkdy(0.98/1.06) qokchy(1.10/1.47) qoklchedy(1.24/1.11) qokeedy(1.08/1.53) qokkol(1.45/1.50) okkcheedy(0.90/1.08) qokkain(1.03/1.29) okchey(0.74/1.42) okeedy(1.38/1.36) qokchckhey(1.28/1.26) oklkdy(0.73/1.08) qokcheeedy(0.97/1.13) oklchedy(0.78/1.10) qokel(0.70/1.64) okkain(0.57/1.28) qokkcham(1.14/1.23) klkdy(0.72/1.09) qokchckhy(0.65/1.41) okkol(0.86/1.43) qokkch(1.22/1.11) qoklchal(1.19/1.22) qokche(0.47/1.20) qoklchl(1.23/1.13) qoklkol(1.27/1.40) qokeal(0.90/1.61) okcheeedy(1.08/1.13) kkcheedy(0.75/1.09) kkol(0.76/1.32) kchckhey(1.24/1.15) kchey(0.55/1.30) qokchr(0.92/1.37) okkcham(1.07/1.10) klchedy(0.96/1.04) oklchl(1.07/1.13) okchckhy(1.25/1.15) keedy(0.60/1.24) kchy(0.70/1.29) okkch(0.72/1.15) okel(0.83/1.51) qokcheam(0.68/1.18) klchl(0.91/1.06) okche(0.83/1.09) kchckhy(0.43/1.23) kcheeedy(0.90/1.18) oklkain(0.92/1.12) oklkol(1.67/1.21) okchr(1.36/1.35) chechedeey(1.27/1.59) qokchckhr(1.10/1.14) kkcham(1.27/1.09)
+     planted marks among the top 60: 59; flagged as marks 3, of them planted 3; planted that are even 53, below parts 3
+     planted / other words: median d 0.97 / 1.27; median z -0.43 / -0.37
+
+  gen_e + 4 fixed words put in evenly (6.5 % of places, 1 to 2.5 % each): 11000 words; d of the top 20: 1.13, predicted from parts 1.42; median z -0.21; median r +0.22
+     d under 1.15 / to 1.4 / to 1.8 / to 2.5 / above: 28 / 12 / 13 / 5 / 2; even: top 20 16, top 60 51; below parts 4; marks 4
+     marks (d / predicted): oky(0.70/1.37) cheody(1.13/3.17) ain(0.48/1.20) chody(0.76/3.25)
+     even (d / predicted): chedy(1.07/1.59) oky(0.70/1.37) qokain(1.01/1.22) cheody(1.13/3.17) okain(0.74/1.18) l(0.92/1.60) qokedy(1.38/1.17) ain(0.48/1.20) dain(1.32/1.14) okeedy(0.74/1.21) qokeedy(0.86/1.30) okedy(1.26/1.12) qokar(0.94/1.21) ar(1.24/1.25) cheey(1.14/1.38) qokeey(1.18/1.21) qokal(0.70/1.39) chdy(1.19/1.12) qoky(1.16/1.07) okar(0.81/1.14) kain(0.95/1.14) cheedy(1.55/1.19) qokey(1.05/1.16) al(1.64/1.33) okal(1.16/1.28) dar(1.55/1.15) kedy(0.81/1.08) okeey(1.29/1.29) chody(0.76/3.25) chor(1.56/1.40) olchedy(0.61/2.00) dal(1.15/1.34) cheor(0.70/2.54) air(1.84/2.32) ol(1.05/1.19) char(0.90/1.16) chy(0.55/1.11) qokchedy(0.78/1.10) cheo(1.42/1.36) kar(1.53/1.11) kal(1.23/1.18) qokchy(1.40/1.18) chdain(1.65/1.84) ykain(1.27/1.09) lchey(1.29/1.77) keedy(0.67/1.04) lkain(1.75/1.20) sain(1.00/0.97) qokchdy(0.60/1.08) okchey(1.75/1.05) qokol(1.00/1.04)
+     planted marks among the top 60: 4; flagged as marks 4, of them planted 2; planted that are even 3, below parts 2
+     planted / other words: median d 1.03 / 1.19; median z -2.13 / -0.19
+     10 such plantings: planted words flagged as marks 26 of 40 (even 37); other words flagged 2.1 per text
+  409 period texts, first 11 000 words: share of the 20 commonest words that are even: 5 % 0.40, median 0.70, 95 % 0.90
+     Voynich hand 1: 0.65; texts at or under it: 196 of 409
+     Voynich hand 2: 0.25; texts at or under it: 8 of 409
+     Voynich hand 3: 0.60; texts at or under it: 151 of 409
+  (14 s)
+
+=== t3
+  first: sorted shares of the 8 kinds of beginning after every key; distance of the rows from one common sorted profile, against rows drawn from that profile (a clean table only reorders the columns)
+  then: gain in bits, held out on even pages, from the digit before (g1), two before (g2), g1 at pairs 1-2, 3-4 of the line (in) and at pairs 2-3, 4-5 (across); train = objective reached on odd pages;
+  g1 with no relabelling = the same gain when the kind of beginning itself is the digit (what repeating the kind of beginning gives without any table)
+
+  Voynich hand 1: commonest three beginnings after -y 24%/20%/17%  -n 32%/17%/16%  -l 35%/22%/16%  -r/s 40%/21%/11%  -other 27%/18%/18%
+     distance from one sorted profile 531; rows drawn from it: mean 34, highest 66
+  Voynich hand 1                                 train 0.081   g1 +0.002   g2 -0.010   in -0.017   across +0.009   g1 with no relabelling +0.006
+    seam chain inside the page (mean of 6)       train 0.076   g1 -0.004   g2 -0.014   in -0.013   across -0.010   g1 with no relabelling -0.004   highest g1 +0.016
+    words shuffled inside the line (mean of 3)   train 0.065   g1 +0.002   g2 -0.020   in -0.006   across -0.007   g1 with no relabelling -0.005   highest g1 +0.009
+
+  Voynich hand 2: commonest three beginnings after -y 33%/19%/15%  -n 41%/36%/8%  -l 37%/22%/11%  -r/s 31%/29%/24%  -other 20%/17%/15%
+     distance from one sorted profile 821; rows drawn from it: mean 31, highest 64
+  Voynich hand 2                                 train 0.100   g1 +0.046   g2 +0.002   in +0.037   across +0.054   g1 with no relabelling +0.056
+    seam chain inside the page (mean of 6)       train 0.076   g1 +0.014   g2 -0.013   in +0.003   across +0.010   g1 with no relabelling +0.023   highest g1 +0.028
+    words shuffled inside the line (mean of 3)   train 0.060   g1 +0.004   g2 -0.011   in -0.005   across -0.006   g1 with no relabelling +0.002   highest g1 +0.006
+
+  Voynich hand 3: commonest three beginnings after -y 31%/22%/18%  -n 40%/33%/9%  -l 31%/20%/16%  -r/s 30%/28%/24%  -other 21%/17%/16%
+     distance from one sorted profile 686; rows drawn from it: mean 33, highest 59
+  Voynich hand 3                                 train 0.074   g1 +0.038   g2 -0.002   in +0.032   across +0.024   g1 with no relabelling +0.048
+    seam chain inside the page (mean of 6)       train 0.056   g1 +0.003   g2 -0.015   in -0.002   across -0.008   g1 with no relabelling +0.006   highest g1 +0.012
+    words shuffled inside the line (mean of 3)   train 0.045   g1 -0.012   g2 -0.014   in -0.017   across -0.019   g1 with no relabelling -0.000   highest g1 -0.005
+
+  gen_e: commonest three beginnings after -y 34%/21%/18%  -n 49%/30%/8%  -l 40%/19%/14%  -r/s 33%/28%/23%  -other 21%/19%/15%
+     distance from one sorted profile 1334; rows drawn from it: mean 32, highest 49
+  gen_e (no content)                             train 0.060   g1 +0.022   g2 +0.001   in +0.018   across +0.014   g1 with no relabelling +0.016
+    seam chain inside the page (mean of 3)       train 0.042   g1 +0.007   g2 -0.007   in +0.002   across +0.003   g1 with no relabelling +0.005   highest g1 +0.007
+
+  planted M4, latin, wrong words 0%: commonest three beginnings after -y 28%/25%/18%  -n 28%/25%/18%  -l 28%/25%/19%  -r/s 28%/25%/18%  -other 27%/25%/18%
+     distance from one sorted profile 6; rows drawn from it: mean 19, highest 38
+  planted M4, latin, wrong words 0%              train 0.156   g1 +0.105   g2 +0.029   in +0.443   across +0.034   g1 with no relabelling +0.022
+     digits read right on even pages: 85% (a random key reads 52%); the true key: train 0.126, g1 0.092, g2 0.027
+
+  planted M4, latin, wrong words 20%: commonest three beginnings after -y 26%/24%/21%  -n 28%/22%/21%  -l 27%/22%/20%  -r/s 26%/23%/19%  -other 27%/24%/19%
+     distance from one sorted profile 47; rows drawn from it: mean 32, highest 61
+  planted M4, latin, wrong words 20%             train 0.088   g1 +0.064   g2 +0.003   in +0.185   across +0.013   g1 with no relabelling +0.012
+     digits read right on even pages: 81% (a random key reads 52%); the true key: train 0.079, g1 0.058, g2 0.003
+
+  planted M4, italianmed, wrong words 0%: commonest three beginnings after -y 25%/20%/19%  -n 25%/21%/19%  -l 24%/22%/20%  -r/s 24%/20%/20%  -other 23%/21%/21%
+     distance from one sorted profile 15; rows drawn from it: mean 16, highest 38
+  planted M4, italianmed, wrong words 0%         train 0.170   g1 +0.138   g2 +0.011   in +0.500   across +0.026   g1 with no relabelling +0.023
+     digits read right on even pages: 94% (a random key reads 51%); the true key: train 0.130, g1 0.118, g2 0.005
+
+  planted M4, italianmed, wrong words 20%: commonest three beginnings after -y 26%/22%/20%  -n 28%/20%/19%  -l 29%/19%/17%  -r/s 28%/20%/16%  -other 28%/19%/18%
+     distance from one sorted profile 79; rows drawn from it: mean 30, highest 65
+  planted M4, italianmed, wrong words 20%        train 0.087   g1 +0.065   g2 -0.003   in +0.179   across +0.020   g1 with no relabelling +0.015
+     digits read right on even pages: 81% (a random key reads 51%); the true key: train 0.077, g1 0.063, g2 -0.002
+  (20 s)
+
+=== t4
+  share of the possible agreement above chance that two occurrences of a core (2-6 occurrences, different sheets) have in the ending: every ending its own class | best partition into 4, 5, 6 classes found on half of the cores, measured on the other half | random partitions of the same class sizes on the same half (mean, 95 %)
+  a) all 16 endings, classes of any size
+  Voynich hand 1             768 pairs   unmerged 0.34   4 classes 0.63 (random 0.33, 95 % 0.42)   5 classes 0.61 (random 0.33, 95 % 0.44)   6 classes 0.58 (random 0.33, 95 % 0.41)
+  Voynich hand 2             481 pairs   unmerged 0.35   4 classes 0.67 (random 0.33, 95 % 0.48)   5 classes 0.52 (random 0.35, 95 % 0.45)   6 classes 0.49 (random 0.35, 95 % 0.43)
+  Voynich hand 3             592 pairs   unmerged 0.31   4 classes 0.65 (random 0.29, 95 % 0.44)   5 classes 0.58 (random 0.30, 95 % 0.37)   6 classes 0.54 (random 0.30, 95 % 0.38)
+     hand 1, 5 classes on all cores: or ol l y ey eey eedy | al ar am ain - dy | n | r | edy
+     hand 2, 5 classes on all cores: or l y dy ey edy | ol al ar am ain - eey | n | r | eedy
+     hand 3, 5 classes on all cores: or ol al ar am ain l y dy ey eey edy | n | r | - | eedy
+  gen_e                      436 pairs   unmerged 0.29   4 classes 0.48 (random 0.29, 95 % 0.38)   5 classes 0.46 (random 0.28, 95 % 0.34)   6 classes 0.45 (random 0.28, 95 % 0.35)
+  M2 cipher, Latin           111 pairs   unmerged 0.25   4 classes 0.30 (random 0.20, 95 % 0.36)   5 classes 0.23 (random 0.20, 95 % 0.42)   6 classes 0.30 (random 0.20, 95 % 0.36)
+     known classes of the cipher: agreement above chance 0.66; partition found (5 classes, all cores) against the known one, adjusted Rand 0.23
+  M2 cipher, Italian         171 pairs   unmerged 0.14   4 classes 0.85 (random 0.14, 95 % 0.31)   5 classes 0.85 (random 0.14, 95 % 0.31)   6 classes 0.67 (random 0.13, 95 % 0.24)
+     known classes of the cipher: agreement above chance 0.16; partition found (5 classes, all cores) against the known one, adjusted Rand 0.13
+  b) the 12 full endings only (n, l, r and no ending left out: they belong to the cut of the core), every class at least 2 endings
+  Voynich hand 1             454 pairs   unmerged 0.30   4 classes 0.47 (random 0.30, 95 % 0.40)   5 classes 0.45 (random 0.29, 95 % 0.36)   6 classes 0.39 (random 0.30, 95 % 0.36)
+  Voynich hand 2             317 pairs   unmerged 0.23   4 classes 0.34 (random 0.23, 95 % 0.30)   5 classes 0.29 (random 0.23, 95 % 0.30)   6 classes 0.23 (random 0.23, 95 % 0.29)
+  Voynich hand 3             436 pairs   unmerged 0.23   4 classes 0.40 (random 0.23, 95 % 0.30)   5 classes 0.37 (random 0.23, 95 % 0.29)   6 classes 0.27 (random 0.23, 95 % 0.27)
+     hand 1, 4 classes on all cores: or eedy | ol y ey eey | al ar am ain | dy edy
+     hand 2, 4 classes on all cores: or y dy | ol al ar am ain | ey edy | eey eedy
+     hand 3, 4 classes on all cores: or al ar am ain | ol y dy | ey edy | eey eedy
+     classes of hand 2 used on hand 3: 0.42 (unmerged 0.23; random partitions 0.23, 95 % 0.31); same partition as hand 3's own, adjusted Rand 0.48
+     classes of hand 3 used on hand 2: 0.39 (unmerged 0.23; random partitions 0.23, 95 % 0.31); same partition as hand 2's own, adjusted Rand 0.48
+     classes of hand 1 used on hand 2: 0.36 (unmerged 0.23; random partitions 0.24, 95 % 0.34); same partition as hand 2's own, adjusted Rand 0.25
+     classes of hand 2 used on hand 1: 0.30 (unmerged 0.30; random partitions 0.29, 95 % 0.43); same partition as hand 1's own, adjusted Rand 0.25
+  gen_e                      356 pairs   unmerged 0.26   4 classes 0.29 (random 0.26, 95 % 0.33)   5 classes 0.25 (random 0.26, 95 % 0.30)   6 classes 0.24 (random 0.26, 95 % 0.29)
+  hand 3 + classes, 100%     436 pairs   unmerged 0.34   4 classes 1.00 (random 0.34, 95 % 0.49)   5 classes 0.83 (random 0.33, 95 % 0.44)   6 classes 0.53 (random 0.34, 95 % 0.45)
+     planted: 4 classes of 3 endings, every rare core has one and takes its ending from it in 100% of occurrences; the planted classes give 1.00; partition found against the planted one, adjusted Rand 1.00
+  hand 3 + classes, 50%      436 pairs   unmerged 0.17   4 classes 0.31 (random 0.17, 95 % 0.23)   5 classes 0.29 (random 0.17, 95 % 0.22)   6 classes 0.22 (random 0.17, 95 % 0.21)
+     planted: 4 classes of 3 endings, every rare core has one and takes its ending from it in 50% of occurrences; the planted classes give 0.36; partition found against the planted one, adjusted Rand 0.75
+  hand 3 + classes, 25%      436 pairs   unmerged 0.15   4 classes 0.23 (random 0.15, 95 % 0.20)   5 classes 0.21 (random 0.15, 95 % 0.19)   6 classes 0.12 (random 0.15, 95 % 0.18)
+     planted: 4 classes of 3 endings, every rare core has one and takes its ending from it in 25% of occurrences; the planted classes give 0.25; partition found against the planted one, adjusted Rand 0.30
+  79 period texts (first of every language group), 11 000 words, blocks of 1100, ending = last two letters (15 commonest + other), stem = the rest (3+ letters)
+     5 %      unmerged 0.57   5 classes held out 0.65   random partitions 0.56
+     median   unmerged 0.77   5 classes held out 0.85   random partitions 0.76
+     95 %     unmerged 0.92   5 classes held out 0.95   random partitions 0.92
+     texts where the found classes beat 95 % of random partitions: 61 of 79; where merging lifts the agreement over the unmerged endings: 71
+  (12 s)
+
+=== t5
+  lines under the same margin glyph against lines under different glyphs (mean likeness of line pairs), glyphs permuted among the lines (f49v) or among the blocks of lines that follow a glyph (f76r)
+
+  f49v: 26 lines under a glyph, 26 glyph places; glyphs: y×5 e×4 o×3 @140;×3 k×2 p×2 @192;×2 f×1 r×1 s×1 @164;×1 d×1
+     shared cores (Jaccard)       same 0.134  different 0.120  (25 same pairs)   p 0.249
+     ending profile (cosine)      same 0.537  different 0.463  (25 same pairs)   p 0.070
+     first word (1 - distance)    same 0.342  different 0.358  (25 same pairs)   p 0.619
+     first glyph the same         same 0.280  different 0.180  (25 same pairs)   p 0.163
+     planted palette of endings by glyph (gen_e A words): share of words taken from the palette -> runs seen at p < 0.05: 0.25: 43%, 0.50: 93%, 0.75: 100%, 1.00: 100%
+     planted palette of cores by glyph (gen_e A words): share of words taken from the palette -> runs seen at p < 0.05: 0.25: 17%, 0.50: 90%, 0.75: 100%, 1.00: 100%
+
+  f76r: 26 lines under a glyph, 9 glyph places; glyphs: s×3 d×1 q×1 o×1 l×1 k×1 r×1
+     shared cores (Jaccard)       same 0.200  different 0.275  (11 same pairs)   p 0.987
+     ending profile (cosine)      same 0.450  different 0.546  (11 same pairs)   p 0.891
+     first word (1 - distance)    same 0.484  different 0.315  (11 same pairs)   p 0.081
+     first glyph the same         same 0.091  different 0.250  (11 same pairs)   p 0.951
+     planted palette of endings by glyph (gen_e words): share of words taken from the palette -> runs seen at p < 0.05: 0.25: 12%, 0.50: 55%, 0.75: 70%, 1.00: 85%
+     planted palette of cores by glyph (gen_e words): share of words taken from the palette -> runs seen at p < 0.05: 0.25: 25%, 0.50: 33%, 0.75: 82%, 1.00: 97%
+
+  f66r: the column has 34 glyphs and the page 20 lines of text; the transliteration gives the column as a separate run of loci, so glyph and line cannot be paired. Not computed.
+  (12 s)
+
+=== t6
+  lines 2+ of paragraphs, the 8 commonest first glyphs; step = share of the transitions between different glyphs that go one or two places on along the circle, minus the share expected from the frequencies of the glyphs; order found on every other paragraph, measured on the rest
+
+  Voynich A: 1014 transitions, glyphs o d y q s sh t ch; same glyph under itself 5.9% (by frequency 15.3%); coupling 0.235 bit
+     held-out step excess +0.100; best order on all paragraphs: o s q y ch d t sh
+     lines shuffled inside the paragraph: +0.016 ± 0.018 (highest +0.076)
+     avoidance only (same glyph 0.39x, the rest by frequency): +0.005 ± 0.016 (highest +0.039)
+     planted step on a wheel in 27% of lines (same total coupling): +0.191 ± 0.022 (lowest +0.110)
+     planted step in 13% of lines: +0.076 ± 0.027 (lowest +0.015)
+     likings of pairs drawn at random, no circle (same total coupling): +0.097 ± 0.030 (highest +0.176); runs at or above the manuscript: 18 of 40
+     strongest transitions (lift, count): q→ch 2.8x (28), o→q 2.0x (79), d→t 1.8x (23), y→o 1.7x (58), y→d 1.6x (44), t→y 1.6x (18)
+
+  Voynich B: 1314 transitions, glyphs d y s q o t sh ch; same glyph under itself 12.2% (by frequency 15.7%); coupling 0.144 bit
+     held-out step excess +0.064; best order on all paragraphs: d s q sh ch o y t
+     lines shuffled inside the paragraph: +0.013 ± 0.015 (highest +0.051)
+     avoidance only (same glyph 0.78x, the rest by frequency): +0.002 ± 0.012 (highest +0.027)
+     planted step on a wheel in 21% of lines (same total coupling): +0.159 ± 0.013 (lowest +0.125)
+     planted step in 10% of lines: +0.063 ± 0.021 (lowest +0.023)
+     likings of pairs drawn at random, no circle (same total coupling): +0.087 ± 0.027 (highest +0.147); runs at or above the manuscript: 32 of 40
+     strongest transitions (lift, count): q→ch 3.2x (29), q→sh 2.4x (30), y→o 1.6x (35), d→q 1.6x (81), y→d 1.6x (67), t→y 1.5x (25)
+
+  gen_e (avoidance only): 1400 transitions, glyphs o ch y q d k s l; same glyph under itself 11.4% (by frequency 15.1%); coupling 0.034 bit
+     held-out step excess -0.013; best order on all paragraphs: o y l q s k d ch
+     lines shuffled inside the paragraph: +0.006 ± 0.014 (highest +0.034)
+     avoidance only (same glyph 0.75x, the rest by frequency): -0.001 ± 0.013 (highest +0.036)
+     planted step on a wheel in 4% of lines (same total coupling): +0.009 ± 0.016 (lowest -0.021)
+     planted step in 2% of lines: +0.002 ± 0.015 (lowest -0.026)
+     likings of pairs drawn at random, no circle (same total coupling): +0.012 ± 0.013 (highest +0.043); runs at or above the manuscript: 39 of 40
+     strongest transitions (lift, count): o→l 1.7x (16), s→d 1.4x (15), q→k 1.4x (25), k→q 1.4x (23), d→k 1.3x (21), ch→s 1.3x (19)
+  (13 s)
+
+=== t7
+  groups of 5+ labels (first word of the label, free variants merged); observed against 300 draws of as many words per group; for the page and sheet sources only groups whose page has enough text; an empty core does not count as the same core
+                                                             groups  pairs           same core %           mean distance       identical pairs
+  all sections
+     labels of the section                                       62   3117    3.66 | 2.84  +1.5 sd    0.68 | 0.70  -3.2 sd   22.00 | 10.15  +3.4 sd
+     line-final words of the page, o- form                       33   1219    3.36 | 2.95  +0.7 sd    0.71 | 0.76  -6.3 sd    6.00 | 17.46  -3.1 sd
+     the same, another page of the sheet                         35   1253    3.43 | 2.76  +1.3 sd    0.70 | 0.76  -5.9 sd    6.00 | 15.63  -2.4 sd
+     words of the page text of the label's length, o- form       58   2876    3.65 | 4.89  -1.8 sd    0.67 | 0.66  +0.7 sd   21.00 | 41.18  -3.0 sd
+  baths
+     labels of the section                                        8    454    6.83 | 5.37  +0.7 sd    0.68 | 0.68  -0.1 sd    4.00 | 2.06  +1.2 sd
+     line-final words of the page, o- form                        8    454    6.83 | 6.03  +0.5 sd    0.68 | 0.71  -1.2 sd    4.00 | 8.59  -1.6 sd
+     the same, another page of the sheet                          8    454    6.83 | 5.59  +0.8 sd    0.68 | 0.72  -1.8 sd    4.00 | 7.07  -1.0 sd
+     words of the page text of the label's length, o- form        8    454    6.83 | 15.79  -2.6 sd    0.68 | 0.63  +2.2 sd    4.00 | 15.23  -2.4 sd
+  zodiac
+     labels of the section                                       26   1657    3.92 | 3.12  +1.1 sd    0.64 | 0.68  -3.3 sd   15.00 | 6.37  +2.9 sd
+     line-final words of the page, o- form                        0   too few groups
+     the same, another page of the sheet                          3    100    4.00 | 2.14  +1.8 sd    0.57 | 0.79 -16.0 sd    1.00 | 1.12  -0.2 sd
+     words of the page text of the label's length, o- form       25   1612    3.97 | 3.17  +1.5 sd    0.64 | 0.66  -1.9 sd   15.00 | 20.16  -1.4 sd
+  pharma
+     labels of the section                                       22    632    0.95 | 0.96  -0.0 sd    0.72 | 0.75  -2.2 sd    1.00 | 0.73  +0.3 sd
+     line-final words of the page, o- form                       21    577    1.04 | 0.82  +0.9 sd    0.72 | 0.79  -8.6 sd    1.00 | 5.86  -3.1 sd
+     the same, another page of the sheet                         21    577    1.04 | 0.75  +1.0 sd    0.72 | 0.78  -4.2 sd    1.00 | 5.30  -2.1 sd
+     words of the page text of the label's length, o- form       21    622    0.96 | 2.87  -2.0 sd    0.72 | 0.67  +3.7 sd    1.00 | 6.92  -2.0 sd
+  astronomy and cosmology
+     labels of the section                                        6    374    3.21 | 1.59  +1.9 sd    0.75 | 0.75  +0.1 sd    2.00 | 0.81  +1.2 sd
+     line-final words of the page, o- form                        4    188    2.13 | 2.07  +0.1 sd    0.71 | 0.82  -5.1 sd    1.00 | 3.41  -1.2 sd
+     the same, another page of the sheet                          3    122    1.64 | 2.46  -0.6 sd    0.81 | 0.80  +0.6 sd    0.00 | 1.94  -1.3 sd
+     words of the page text of the label's length, o- form        4    188    2.13 | 0.98  +1.4 sd    0.71 | 0.76  -2.4 sd    1.00 | 0.67  +0.4 sd
+
+  controls, all sections: the same groups labelled otherwise, against draws from all the labels so made
+     real names, each once in a group                            62   3117    0.22 | 0.36  -1.1 sd    0.88 | 0.88  +0.5 sd    0.00 | 5.66  -2.4 sd
+     Roman numerals counting from 1                              62   3117    2.34 | 10.12 -11.8 sd    0.65 | 0.61  +4.2 sd    0.00 | 242.59 -15.2 sd
+     Roman numerals, values at random (1-30)                     62   3117    8.15 | 7.41  +1.1 sd    0.59 | 0.59  +0.5 sd  115.00 | 103.68  +1.2 sd
+     ten classes, the same odds in every group                   62   3117   19.96 | 19.99  -0.0 sd    0.51 | 0.50  +0.1 sd  579.00 | 577.52  +0.0 sd
+     ten classes, two favoured in every group                    62   3117   25.99 | 18.01  +6.8 sd    0.48 | 0.54  -4.8 sd  729.00 | 465.23  +8.4 sd
+
+  controls, baths: the same groups labelled otherwise, against draws from all the labels so made
+     real names, each once in a group                             8    454    0.00 | 0.35  -1.2 sd    0.87 | 0.87  +0.2 sd    0.00 | 1.32  -1.2 sd
+     Roman numerals counting from 1                               8    454    2.20 | 8.72  -4.5 sd    0.64 | 0.61  +1.1 sd    0.00 | 29.14  -5.7 sd
+     Roman numerals, values at random (1-30)                      8    454    5.07 | 5.88  -0.6 sd    0.62 | 0.61  +0.2 sd   11.00 | 12.17  -0.4 sd
+     ten classes, the same odds in every group                    8    454   21.81 | 20.45  +0.4 sd    0.55 | 0.57  -0.6 sd   86.00 | 78.39  +0.5 sd
+     ten classes, two favoured in every group                     8    454   32.82 | 24.75  +2.0 sd    0.51 | 0.53  -0.6 sd   94.00 | 76.74  +1.4 sd
+  (15 s)
+
+real	2m8,112s
+user	2m57,272s
+sys	0m0,698s

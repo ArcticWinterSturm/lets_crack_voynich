@@ -1,0 +1,686 @@
+{
+ "S1": {
+  "order": [
+   "et",
+   "recipe",
+   "aqua",
+   "in",
+   "vitae",
+   "folia",
+   "radicem",
+   "bis",
+   "die",
+   "albo",
+   "salviae",
+   "in",
+   "et",
+   "coque",
+   "vino"
+  ],
+  "steps": [
+   {
+    "word": "et",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "listed": false,
+    "prefix": "",
+    "row": "tch",
+    "column": "eody",
+    "body": "tcheody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "aqua",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "listed": false,
+    "prefix": "",
+    "row": "pch",
+    "column": "ody",
+    "body": "pchody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "listed": false,
+    "prefix": "",
+    "row": "tch",
+    "column": "am",
+    "body": "tcham",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "listed": false,
+    "prefix": "ol",
+    "row": "chckh",
+    "column": "d",
+    "body": "olchckhd",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "eed",
+    "body": "keed",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "listed": false,
+    "prefix": "",
+    "row": "",
+    "column": "eaiin",
+    "body": "eaiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "listed": false,
+    "prefix": "",
+    "row": "ch",
+    "column": "",
+    "body": "ch",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "aiin",
+    "body": "aiin",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "listed": true,
+    "prefix": "",
+    "row": "kch",
+    "column": "eody",
+    "body": "kcheody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "listed": true,
+    "prefix": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "taiin",
+     "tcheody",
+     "ykar",
+     "ol",
+     "pchody",
+     "kair",
+     "tcham",
+     "dolchckhd"
+    ],
+    [
+     "keed",
+     "seaiin",
+     "ch",
+     "ol",
+     "daiin",
+     "okcheody",
+     "cheey"
+    ]
+   ]
+  ],
+  "cells of aqua": [
+   15
+  ],
+  "rank of aqua": 15
+ },
+ "S2": {
+  "order": [
+   "aqua",
+   "vitae",
+   "bis",
+   "in",
+   "die",
+   "recipe",
+   "radicem",
+   "et",
+   "folia",
+   "salviae",
+   "et",
+   "coque",
+   "in",
+   "vino",
+   "albo"
+  ],
+  "steps": [
+   {
+    "word": "aqua",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vitae",
+    "listed": false,
+    "prefix": "",
+    "row": "tch",
+    "column": "ed",
+    "body": "tched",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "bis",
+    "listed": false,
+    "prefix": "ol",
+    "row": "p",
+    "column": "oly",
+    "body": "olpoly",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "listed": false,
+    "prefix": "",
+    "row": "kch",
+    "column": "ed",
+    "body": "kched",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "recipe",
+    "listed": false,
+    "prefix": "",
+    "row": "pch",
+    "column": "al",
+    "body": "pchal",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "radicem",
+    "listed": false,
+    "prefix": "",
+    "row": "pch",
+    "column": "ar",
+    "body": "pchar",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "ody",
+    "body": "ody",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "air",
+    "body": "kair",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "salviae",
+    "listed": false,
+    "prefix": "",
+    "row": "ch",
+    "column": "",
+    "body": "ch",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "et",
+    "listed": true,
+    "prefix": "",
+    "row": "p",
+    "column": "ar",
+    "body": "par",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "listed": false,
+    "prefix": "",
+    "row": "k",
+    "column": "om",
+    "body": "kom",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "in",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "l",
+    "body": "l",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "listed": true,
+    "prefix": "",
+    "row": "ch",
+    "column": "eey",
+    "body": "cheey",
+    "turn": [
+     0,
+     0
+    ]
+   },
+   {
+    "word": "albo",
+    "listed": false,
+    "prefix": "",
+    "row": "",
+    "column": "eaiin",
+    "body": "eaiin",
+    "turn": [
+     0,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "pkar",
+     "tched",
+     "dolpoly",
+     "l",
+     "okched",
+     "ypchal",
+     "pchar",
+     "sody",
+     "kair",
+     "ch"
+    ],
+    [
+     "opar",
+     "kom",
+     "ol",
+     "cheey",
+     "qeaiin"
+    ]
+   ]
+  ],
+  "cells of aqua": [
+   15
+  ],
+  "rank of aqua": 15
+ },
+ "S3": {
+  "order": [
+   "aqua",
+   "vitae",
+   "bis",
+   "in",
+   "die",
+   "recipe",
+   "radicem",
+   "et",
+   "folia",
+   "salviae",
+   "et",
+   "coque",
+   "in",
+   "vino",
+   "albo"
+  ],
+  "steps": [
+   {
+    "word": "aqua",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "ar",
+    "body": "kar",
+    "turn": [
+     3,
+     8
+    ]
+   },
+   {
+    "word": "vitae",
+    "listed": false,
+    "prefix": "",
+    "row": "p",
+    "column": "od",
+    "body": "pod",
+    "turn": [
+     34,
+     22
+    ]
+   },
+   {
+    "word": "bis",
+    "listed": false,
+    "prefix": "ol",
+    "row": "chckh",
+    "column": "ol",
+    "body": "olchckhol",
+    "turn": [
+     4,
+     24
+    ]
+   },
+   {
+    "word": "in",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "eeor",
+    "body": "eeor",
+    "turn": [
+     38,
+     0
+    ]
+   },
+   {
+    "word": "die",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "eed",
+    "body": "keed",
+    "turn": [
+     46,
+     8
+    ]
+   },
+   {
+    "word": "recipe",
+    "listed": false,
+    "prefix": "",
+    "row": "shckh",
+    "column": "edy",
+    "body": "shckhedy",
+    "turn": [
+     1,
+     20
+    ]
+   },
+   {
+    "word": "radicem",
+    "listed": false,
+    "prefix": "",
+    "row": "cth",
+    "column": "es",
+    "body": "cthes",
+    "turn": [
+     39,
+     20
+    ]
+   },
+   {
+    "word": "et",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "eor",
+    "body": "eor",
+    "turn": [
+     21,
+     0
+    ]
+   },
+   {
+    "word": "folia",
+    "listed": true,
+    "prefix": "",
+    "row": "chk",
+    "column": "aly",
+    "body": "chkaly",
+    "turn": [
+     23,
+     8
+    ]
+   },
+   {
+    "word": "salviae",
+    "listed": false,
+    "prefix": "",
+    "row": "",
+    "column": "am",
+    "body": "am",
+    "turn": [
+     17,
+     13
+    ]
+   },
+   {
+    "word": "et",
+    "listed": true,
+    "prefix": "",
+    "row": "t",
+    "column": "eol",
+    "body": "teol",
+    "turn": [
+     13,
+     0
+    ]
+   },
+   {
+    "word": "coque",
+    "listed": true,
+    "prefix": "",
+    "row": "shckh",
+    "column": "edy",
+    "body": "shckhedy",
+    "turn": [
+     1,
+     19
+    ]
+   },
+   {
+    "word": "in",
+    "listed": true,
+    "prefix": "",
+    "row": "",
+    "column": "aiiin",
+    "body": "aiiin",
+    "turn": [
+     31,
+     0
+    ]
+   },
+   {
+    "word": "vino",
+    "listed": true,
+    "prefix": "",
+    "row": "k",
+    "column": "eey",
+    "body": "keey",
+    "turn": [
+     6,
+     13
+    ]
+   },
+   {
+    "word": "albo",
+    "listed": false,
+    "prefix": "",
+    "row": "",
+    "column": "al",
+    "body": "al",
+    "turn": [
+     7,
+     0
+    ]
+   }
+  ],
+  "copied": [
+   [
+    [
+     "tkar",
+     "pod",
+     "solchckhol",
+     "seeor",
+     "okeed",
+     "shckhedy",
+     "cthes",
+     "yeor",
+     "chkaly",
+     "dam"
+    ],
+    [
+     "daiin",
+     "okcheody",
+     "tcheos",
+     "okeey",
+     "sal"
+    ]
+   ]
+  ],
+  "cells of aqua": [
+   15
+  ],
+  "rank of aqua": 15
+ }
+}

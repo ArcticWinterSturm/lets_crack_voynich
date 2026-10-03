@@ -1,0 +1,14 @@
+# f54r: herbář, ruka 1, arch G3
+
+f54r.1: podaiin shodal qopchol cfheody opcheol chocphy
+f54r.2: ytodaiin otchey otchey qockhodal sockhody [sar](Popisek f100r.5, u kusu rostliny.)
+f54r.3: daiir cthody [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) ekchody ol s or y ytchey [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f54r.4: tor [ockhol](Popisek f72v2.22, u postavy v zodiaku.) shokchy kol chom s [chey](Popisek f69r.8, popisek.) ctheotol
+f54r.5: [sar](Popisek f100r.5, u kusu rostliny.) sh okeodain chokey
+f54r.6: korare ckhos shofom cher chom kcheor she qkchol [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f54r.7: [dor](Popisek fRos.146, popisek.) s [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) ksheody sho or cheey chety sol desh [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f54r.8: toshey kodl ckho [dar](Popisek f67v1.4, popisek; a 4 dalších.) sheekal s aiin okeam etchal
+f54r.9: [oaiin](Popisek f72r1.4, u postavy v zodiaku.) or ol [sal](Popisek f70v1.3, u postavy v zodiaku.) qokor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ckhol s s sho [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f54r.10: tor ol dol or [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ckhol [okol](Popisek f67v1.5, popisek; a 6 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) ytchor ol koldy
+f54r.11: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okor](Popisek f82r.34, u postavy; a 2 dalších.) or ol ckhol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) or sho [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dom
+f54r.12: yor shodal o aiin al dol choek [air](Popisek f66r.26, popisek; a 4 dalších.) o ldam

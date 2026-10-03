@@ -1,0 +1,15 @@
+# f14r: herbář, ruka 1, arch B3
+
+f14r.1: pcho [daiin](Popisek f66r.82, popisek; a 4 dalších.) chopol shoiin [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain
+f14r.2: o ykeey soiiin chok qokchy da [okol](Popisek f67v1.5, popisek; a 6 dalších.)
+f14r.3: ydaiin olchy kchor [daiin](Popisek f66r.82, popisek; a 4 dalších.) [olol](Popisek f75v.52, u trubky, kádě nebo vody.)
+f14r.4: ochkchor kol shy [daiin](Popisek f66r.82, popisek; a 4 dalších.) dorody
+f14r.5: qokchol [dar](Popisek f67v1.4, popisek; a 4 dalších.) dalo qotolo
+f14r.6: ychol oir [okor](Popisek f82r.34, u postavy; a 2 dalších.) choor [ockhy](Popisek f68r1.21, u hvězdy.)
+f14r.7: otcho dain chckhy
+f14r.8: soshy shor cheos ykaiin s
+f14r.9: sody [chody](Popisek f89v2.12, u kusu rostliny.) [otchody](Popisek f71v.5, u postavy v zodiaku.) qotchy koiin sy sho ty dy
+f14r.10: qotchor chod shoty [chody](Popisek f89v2.12, u kusu rostliny.) dol dy dy okchydy
+f14r.11: dchokchy schol dy shey [dar](Popisek f67v1.4, popisek; a 4 dalších.) qoty ykeeyky
+f14r.12: oeeeb [chey](Popisek f69r.8, popisek.) keor [chey](Popisek f69r.8, popisek.) tchyky chodalg
+f14r.13: sodaiin chy [kchy](Popisek f67r2.10, popisek.) [kchy](Popisek f67r2.10, popisek.) [ykeody](Popisek f67r2.5, popisek; a 1 dalších.)

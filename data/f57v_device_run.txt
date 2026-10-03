@@ -1,0 +1,420 @@
+f57v as a drawing of discs
+
+1. items 'marks + word' as samples input -> output
+     ring 1  [v] saly       places of the marks in the series: 5        prefix s   core al      ending y     prepis
+     ring 1  [o d] soefchees  places of the marks in the series: 1 3      prefix s   core oefchees ending -     prepis
+     ring 1  [f o] rkedam     places of the marks in the series: 9 1      prefix -   core rked    ending am    prepis
+     ring 1  [sh] ofol       places of the marks in the series: -        prefix o   core f       ending ol    prepis
+     ring 1  [s y] daiir      places of the marks in the series: - 15     prefix d   core aii     ending r     prepis
+     ring 1  [a r] opaiin     places of the marks in the series: - 4/12   prefix o   core p       ending aiin  prepis
+     ring 1  [d o l] shkeal     places of the marks in the series: 3 1 2    prefix -   core shke    ending al    prepis
+     ring 1  [o k] sher       places of the marks in the series: 1 7      prefix -   core she     ending r     prepis
+     ring 3  [o d] okeeod     places of the marks in the series: 1 3      prefix o   core keeod   ending -     prepis
+     ring 3  [l o] lkeeol     places of the marks in the series: 2 1      prefix -   core lkee    ending ol    prepis
+     ring 3  [s y] chedaiin   places of the marks in the series: - 15     prefix -   core ched    ending aiin  prepis
+     ring 3  [k] eeety      places of the marks in the series: 7        prefix -   core eeet    ending y     prepis
+     ring 3  [x] deeodal    places of the marks in the series: 6        prefix d   core eeod    ending al    prepis
+     ring 3  [ch] kedar      places of the marks in the series: -        prefix -   core ked     ending ar    prepis
+     ring 3  [‹172›] daiin      places of the marks in the series: 17       prefix d   core -       ending aiin  prepis
+     ring 1  [y] soeos      places of the marks in the series: 15       prefix s   core oeos    ending -     sken
+     ring 1  [l g] sos        places of the marks in the series: 2 -      prefix s   core os      ending -     sken
+     ring 1  [v r] okeey      places of the marks in the series: 5 4/12   prefix o   core k       ending eey   sken
+     ring 1  [s] aiin       places of the marks in the series: -        prefix -   core -       ending aiin  sken
+     ring 3  [v] daiin      places of the marks in the series: 5        prefix d   core -       ending aiin  sken
+
+   ring 1: 12 items
+     first mark: 9 different, repeats that can test a rule: 3
+        first mark -> first glyph          explained 0 of 3; words shuffled: mean 0.46, as many or more in 100%
+        first mark -> first two glyphs     explained 0 of 3; words shuffled: mean 0.14, as many or more in 100%
+        first mark -> prefix (word_parts)  explained 0 of 3; words shuffled: mean 0.67, as many or more in 100%
+        first mark -> last glyph           explained 1 of 3; words shuffled: mean 0.32, as many or more in 29%
+        first mark -> last two glyphs      explained 0 of 3; words shuffled: mean 0.09, as many or more in 100%
+        first mark -> ending (word_parts)  explained 0 of 3; words shuffled: mean 0.22, as many or more in 100%
+     last mark: 10 different, repeats that can test a rule: 2
+        last mark -> first glyph          explained 1 of 2; words shuffled: mean 0.31, as many or more in 29%
+        last mark -> first two glyphs     explained 0 of 2; words shuffled: mean 0.09, as many or more in 100%
+        last mark -> prefix (word_parts)  explained 1 of 2; words shuffled: mean 0.46, as many or more in 41%
+        last mark -> last glyph           explained 0 of 2; words shuffled: mean 0.21, as many or more in 100%
+        last mark -> last two glyphs      explained 0 of 2; words shuffled: mean 0.06, as many or more in 100%
+        last mark -> ending (word_parts)  explained 0 of 2; words shuffled: mean 0.15, as many or more in 100%
+     all marks: 12 different, repeats that can test a rule: 0
+     the other way (the word is the input, the marks come out):
+        first glyph          -> first mark repeats 6, explained 0; shuffled: mean 0.45, as many or more in 100%
+        first glyph          -> last mark  repeats 6, explained 1; shuffled: mean 0.30, as many or more in 28%
+        first two glyphs     -> first mark repeats 2, explained 0; shuffled: mean 0.14, as many or more in 100%
+        first two glyphs     -> last mark  repeats 2, explained 0; shuffled: mean 0.09, as many or more in 100%
+        prefix (word_parts)  -> first mark repeats 8, explained 0; shuffled: mean 0.67, as many or more in 100%
+        prefix (word_parts)  -> last mark  repeats 8, explained 1; shuffled: mean 0.45, as many or more in 40%
+        last glyph           -> first mark repeats 6, explained 1; shuffled: mean 0.32, as many or more in 28%
+        last glyph           -> last mark  repeats 6, explained 0; shuffled: mean 0.21, as many or more in 100%
+        last two glyphs      -> first mark repeats 2, explained 0; shuffled: mean 0.09, as many or more in 100%
+        last two glyphs      -> last mark  repeats 2, explained 0; shuffled: mean 0.06, as many or more in 100%
+        ending (word_parts)  -> first mark repeats 4, explained 0; shuffled: mean 0.23, as many or more in 100%
+        ending (word_parts)  -> last mark  repeats 4, explained 0; shuffled: mean 0.15, as many or more in 100%
+
+   ring 3: 8 items
+     first mark: 8 different, repeats that can test a rule: 0
+     last mark: 8 different, repeats that can test a rule: 0
+     all marks: 8 different, repeats that can test a rule: 0
+     the other way (the word is the input, the marks come out):
+        first glyph          -> first mark repeats 2, explained 0; shuffled: mean 0.00, as many or more in 100%
+        first glyph          -> last mark  repeats 2, explained 0; shuffled: mean 0.00, as many or more in 100%
+        first two glyphs     -> first mark repeats 1, explained 0; shuffled: mean 0.00, as many or more in 100%
+        first two glyphs     -> last mark  repeats 1, explained 0; shuffled: mean 0.00, as many or more in 100%
+        prefix (word_parts)  -> first mark repeats 5, explained 0; shuffled: mean 0.00, as many or more in 100%
+        prefix (word_parts)  -> last mark  repeats 5, explained 0; shuffled: mean 0.00, as many or more in 100%
+        last glyph           -> first mark repeats 3, explained 0; shuffled: mean 0.00, as many or more in 100%
+        last glyph           -> last mark  repeats 3, explained 0; shuffled: mean 0.00, as many or more in 100%
+        last two glyphs      -> first mark repeats 2, explained 0; shuffled: mean 0.00, as many or more in 100%
+        last two glyphs      -> last mark  repeats 2, explained 0; shuffled: mean 0.00, as many or more in 100%
+        ending (word_parts)  -> first mark repeats 2, explained 0; shuffled: mean 0.00, as many or more in 100%
+        ending (word_parts)  -> last mark  repeats 2, explained 0; shuffled: mean 0.00, as many or more in 100%
+
+   both rings as one setting: 20 items
+     first mark: 13 different, repeats that can test a rule: 7
+        first mark -> first glyph          explained 0 of 7; words shuffled: mean 0.98, as many or more in 100%
+        first mark -> first two glyphs     explained 0 of 7; words shuffled: mean 0.36, as many or more in 100%
+        first mark -> prefix (word_parts)  explained 1 of 7; words shuffled: mean 2.24, as many or more in 96%
+        first mark -> last glyph           explained 2 of 7; words shuffled: mean 1.26, as many or more in 37%
+        first mark -> last two glyphs      explained 1 of 7; words shuffled: mean 0.66, as many or more in 53%
+        first mark -> ending (word_parts)  explained 2 of 7; words shuffled: mean 1.01, as many or more in 26%
+     last mark: 13 different, repeats that can test a rule: 7
+        last mark -> first glyph          explained 1 of 7; words shuffled: mean 0.80, as many or more in 59%
+        last mark -> first two glyphs     explained 0 of 7; words shuffled: mean 0.29, as many or more in 100%
+        last mark -> prefix (word_parts)  explained 3 of 7; words shuffled: mean 1.89, as many or more in 27%
+        last mark -> last glyph           explained 0 of 7; words shuffled: mean 1.04, as many or more in 100%
+        last mark -> last two glyphs      explained 0 of 7; words shuffled: mean 0.55, as many or more in 100%
+        last mark -> ending (word_parts)  explained 1 of 7; words shuffled: mean 0.83, as many or more in 61%
+     all marks: 17 different, repeats that can test a rule: 3
+        all marks -> first glyph          explained 0 of 3; words shuffled: mean 0.30, as many or more in 100%
+        all marks -> first two glyphs     explained 0 of 3; words shuffled: mean 0.11, as many or more in 100%
+        all marks -> prefix (word_parts)  explained 0 of 3; words shuffled: mean 0.72, as many or more in 100%
+        all marks -> last glyph           explained 0 of 3; words shuffled: mean 0.39, as many or more in 100%
+        all marks -> last two glyphs      explained 0 of 3; words shuffled: mean 0.21, as many or more in 100%
+        all marks -> ending (word_parts)  explained 1 of 3; words shuffled: mean 0.31, as many or more in 28%
+     the other way (the word is the input, the marks come out):
+        first glyph          -> first mark repeats 10, explained 0; shuffled: mean 0.95, as many or more in 100%
+        first glyph          -> last mark  repeats 10, explained 1; shuffled: mean 0.77, as many or more in 58%
+        first two glyphs     -> first mark repeats 5, explained 0; shuffled: mean 0.37, as many or more in 100%
+        first two glyphs     -> last mark  repeats 5, explained 0; shuffled: mean 0.30, as many or more in 100%
+        prefix (word_parts)  -> first mark repeats 16, explained 1; shuffled: mean 1.88, as many or more in 96%
+        prefix (word_parts)  -> last mark  repeats 16, explained 2; shuffled: mean 1.56, as many or more in 50%
+        last glyph           -> first mark repeats 13, explained 2; shuffled: mean 1.22, as many or more in 35%
+        last glyph           -> last mark  repeats 13, explained 0; shuffled: mean 1.00, as many or more in 100%
+        last two glyphs      -> first mark repeats 7, explained 1; shuffled: mean 0.63, as many or more in 53%
+        last two glyphs      -> last mark  repeats 7, explained 0; shuffled: mean 0.52, as many or more in 100%
+        ending (word_parts)  -> first mark repeats 11, explained 2; shuffled: mean 0.96, as many or more in 23%
+        ending (word_parts)  -> last mark  repeats 11, explained 1; shuffled: mean 0.79, as many or more in 60%
+
+   control with a planted rule (first mark -> front piece, last mark -> back piece), the marks as on the page:
+     ring 1, first mark -> first glyph: explained 3 of 3; shuffled mean 0.23, as many or more in 0.0%
+     ring 1, last mark -> last glyph: explained 2 of 2; shuffled mean 0.19, as many or more in 0.8%
+     ring 3, first mark: no mark repeats, the planted rule cannot be seen
+     ring 3, last mark: no mark repeats, the planted rule cannot be seen
+
+   the word contains its marks: all of them in 2 of 20 items (shuffled 1.76, as many or more 55%); at least one in 5 (shuffled 6.45, as many or more 89%)
+
+   marks as numbers of places: 25 of 32 marks of the items stand in the series of seventeen; outside it: a ch g s s s sh
+   items with two or three marks: 11; the same group twice inside one ring: 0 (a rule 'pair of places -> word' cannot be tested inside a ring)
+   place of the first mark against length of the word: correlation -0.12 over 14 items; shuffled as strong or stronger in 67%
+   place of the first mark against count of e in the word: correlation -0.31 over 14 items; shuffled as strong or stronger in 29%
+   ring 3 as ring 1 turned by k places (first mark -> first glyph of the word): best k = 4 with 1 of 6 items agreeing; words of ring 1 shuffled: mean of the best 1.00, as many or more in 100%
+   the same marks in both rings: [v] ring 1 saly (s/al/y), ring 3 daiin (d/-/aiin)
+   the same marks in both rings: [o d] ring 1 soefchees (s/oefchees/-), ring 3 okeeod (o/keeod/-)
+   the same marks in both rings: [s y] ring 1 daiir (d/aii/r), ring 3 chedaiin (-/ched/aiin)
+
+2. the series of seventeen as the rim of a disc
+   17 commonest front pieces: ch qok d sh - ok o ot s qot k cth qo t yk yt y
+   17 commonest back pieces:  y dy aiin ol ar al or ain - l o ody r am air s os
+   first glyphs of the front pieces: ch cth d k o q s sh t y; last glyphs of the back pieces: l m n o r s y
+   alphabet of the text (glyphs standing 20 times or more in paragraphs of hands 1 to 3): 25: o 14.8% e 11.8% y 10.6% a 8.5% d 7.7% ch 6.7% l 6.3% k 6.1% i 4.5% r 4.3% n 3.9% q 3.6% t 3.4% sh 2.8% s 1.5% p 0.8% m 0.6% cth 0.6% ckh 0.6% f 0.2% h 0.1% cph 0.1% g 0.1% c 0.1% cfh 0.0%
+   of the 17 marks: first glyph of a front piece 5 (o d k t y), last glyph of a back piece 6 (o l r m r y), one or the other 9, anywhere in a piece 9
+   marks of the series that are glyphs of the alphabet: 10 different (c d k l m o p r t y; p and f are one place); never or almost never in the text: v x ‹169› ‹170› ‹171› ‹172›
+   of these 10: first glyph of a front piece 5, last glyph of a back piece 5, one or the other 8, anywhere in a piece 8
+   10 random different glyphs of the alphabet, every glyph as likely:
+        first glyph of a front piece   series  5, random mean 4.00, as many or more in 34%, as few or fewer in 89%
+        last glyph of a back piece     series  5, random mean 2.80, as many or more in 6%, as few or fewer in 99%
+        one or the other               series  8, random mean 5.60, as many or more in 5%, as few or fewer in 99%
+        anywhere in a piece            series  8, random mean 6.40, as many or more in 17%, as few or fewer in 97%
+   10 random different glyphs drawn by their frequency in the text:
+        first glyph of a front piece   series  5, random mean 5.57, as many or more in 88%, as few or fewer in 47%
+        last glyph of a back piece     series  5, random mean 3.86, as many or more in 23%, as few or fewer in 97%
+        one or the other               series  8, random mean 7.42, as many or more in 46%, as few or fewer in 92%
+        anywhere in a piece            series  8, random mean 8.77, as many or more in 97%, as few or fewer in 27%
+   share of the glyphs of the text that are marks of the series: 54.9%; common glyphs the series lacks: e 11.8% a 8.5% ch 6.7% i 4.5% n 3.9% q 3.6% sh 2.8% s 1.5% cth 0.6% ckh 0.6%
+   the places of the word and which of their glyphs the series has (p and f counted as one place of the series):
+        beginning      has o d y      lacks q s
+        bench          has -          lacks ch sh
+        tall glyph     has k t p f    lacks -
+        count of e     has -          lacks e
+        a/o            has o          lacks a
+        count of i     has -          lacks i
+        d              has d          lacks -
+        closing glyph  has r l m      lacks n s
+        y              has y          lacks -
+   four repetitions against the four figures (angle of the middle of the repetition, angle of the head of the figure under it):
+         308.6 to   46.3  middle  357.5  head   12  apart 14.5  start from the diagonal  -6.4
+          46.3 to  135.2  middle   90.8  head   95  apart  4.2  start from the diagonal  +1.3
+         135.2 to  219.9  middle  177.6  head  178  apart  0.4  start from the diagonal  +0.2
+         219.9 to  308.6  middle  264.2  head  273  apart  8.8  start from the diagonal  -5.1
+   room on the rim: mean pitch of the four repetitions 5.77, 5.27, 5.03, 4.87 degrees; at the pitch of the first repetition the rim holds 62 marks = 3.67 repetitions; at the mean pitch 68 marks
+
+3. the empty bands and the radii
+   depth of the eight drawn circles, measured the same way (grey levels under the background): -42 -50 -33 -22 -26 -6 -11 -26
+   band                         ink      deepest concentric trace   small dots per 100 000 points   roughness
+   empty band 601 to 677                                         1.90%     -2.0 (8% of a drawn circle)     43.8    7.97
+   empty band 783 to 871                                         1.96%     -2.6 (10% of a drawn circle)     41.7    7.98
+   empty band 971 to 1069                                        2.59%     -2.7 (10% of a drawn circle)     64.6    8.31
+   written ring 514 to 601                                      15.16%     -1.2 (5% of a drawn circle)     51.1   10.17
+   written ring 677 to 783                                      13.01%     -4.2 (16% of a drawn circle)     71.8    9.73
+   written ring 871 to 971                                      11.89%     -0.5 (2% of a drawn circle)     84.1    9.66
+   written ring 1069 to 1180                                    11.86%     -4.6 (17% of a drawn circle)    147.5    9.81
+   bare parchment outside, 1200 to 1275, 115 to 250 degrees      2.25%     -3.5 (13% of a drawn circle)     41.5    7.78
+   empty bands by quarters (ink share; the tails of tall glyphs of the neighbouring rings reach into the bands):
+        601 to 677:   0- 90: 1.91% (middle third 2.41%)   90-180: 2.15% (middle third 2.70%)  180-270: 1.51% (middle third 1.96%)  270-360: 2.00% (middle third 2.37%)
+        783 to 871:   0- 90: 1.65% (middle third 1.67%)   90-180: 1.43% (middle third 1.73%)  180-270: 2.28% (middle third 2.33%)  270-360: 2.49% (middle third 2.81%)
+        971 to 1069:   0- 90: 2.37% (middle third 2.51%)   90-180: 1.96% (middle third 2.01%)  180-270: 3.30% (middle third 3.36%)  270-360: 2.74% (middle third 3.04%)
+   radii 514 601 677 783 871 971 1069 1180; steps 87 76 106 88 100 98 111; mean step 95.1, spread 11.2 (12%)
+   radius as a share of the outermost: 0.436 0.509 0.574 0.664 0.738 0.823 0.906 1.000
+   radii within 1 % of a simple fraction of the outermost (denominators 2 to 6): 2 of 7; random radii (same span, steps of 60 points or more): mean 1.64, as many or more in 53%
+   all radii as multiples of one unit (unit 60 to 130 points, mean distance from a whole number of units): 0.121; random radii 0.145, as good or better in 21%
+   equal steps (distance from a straight ladder, points): 9.5; random radii 22.2, as good or better in 1%
+   widths of the written rings 87 106 100 111, of the empty bands 76 88 98; rim lengths of the written rings (middle radius): 3503 4587 5787 7065; areas in millions of points: 0.30 0.49 0.58 0.78
+
+4. the fourth ring
+   pieces: o v l r m aiin d ‹170› c f s y l k x l r ‹171› ar o r a t l s d y dar teodar otodal sheky oteeody x s l
+   single glyphs 28, words 7 (aiin ar dar teodar otodal sheky oteeody); different single glyphs 16
+   counts: l×5 r×3 s×3 o×2 d×2 y×2 x×2 v×1 m×1 ‹170›×1 c×1 f×1 k×1 ‹171›×1 a×1 t×1
+   single glyphs that stand in the series: 24 of 28; outside it: s a s s; marks of the series the fourth ring lacks: ‹169› ‹172›
+   first seventeen single glyphs: o v l r m d ‹170› c f s y l k x l r ‹171›: 14 different (a second disc of seventeen would have 17)
+   runs of single glyphs between the words: o v l r m (5) | d ‹170› c f s y l k x l r ‹171› (12) | o r a t l s d y (8) | x s l (3)
+   places in the series: 1 5 2 4 8 3 13 16 9 - 15 2 7 6 2 4 14 1 4 - 11 2 - 3 15 6 - 2
+   neighbours in the order of the series       0; shuffled mean 1.44, as many or more in 100%
+   neighbours in the reversed order (mirror)   1; shuffled mean 1.42, as many or more in 78%
+   longest rising run                          3; shuffled mean 3.24, as many or more in 91%
+   longest falling run                         3; shuffled mean 3.24, as many or more in 91%
+   pairs standing twice or more: l r×2; triples standing twice: none
+   pairs repeated: 1; shuffled mean 0.86, as many or more in 63%
+   control, a ring that repeats the series: neighbours in order 27 of 27, longest rising run 17
+
+5. the eight inscriptions
+     otodaram    8 glyphs   prefix o   core todar    ending am
+     oparairdly  10 glyphs   prefix o   core parairdl ending y
+     olkeedal    8 glyphs   prefix o   core lkeed    ending al
+     otardaly    8 glyphs   prefix o   core tardal   ending y
+     arkaldy     7 glyphs   prefix -   core arkal    ending dy
+     ara?arar    8 glyphs   prefix -   core ara?ar   ending ar
+     okeely      6 glyphs   prefix o   core keel     ending y
+     ocfhor      4 glyphs   prefix o   core cfh      ending or
+     okear       5 glyphs   prefix o   core ke       ending ar
+   inscriptions of other pages with circles (sections C, A, Z; labels and rays; words of 5 letters or more): 736 words on 26 pages
+   mean distance of two inscriptions (0 same, 1 nothing in common) f57v 0.719; nine random from all pages 0.759 (as alike or more in 21%); nine of the same lengths 0.752 (22%); nine from one page (26 pages) 0.713 (48%)
+   share beginning with o                                         f57v 0.778; nine random from all pages 0.580 (as alike or more in 20%); nine of the same lengths 0.628 (29%); nine from one page (26 pages) 0.604 (36%)
+   pairs with the same last glyph                                 f57v 0.250; nine random from all pages 0.298 (as alike or more in 59%); nine of the same lengths 0.260 (49%); nine from one page (26 pages) 0.304 (61%)
+   pairs with the same last two glyphs                            f57v 0.111; nine random from all pages 0.073 (as alike or more in 26%); nine of the same lengths 0.079 (29%); nine from one page (26 pages) 0.081 (31%)
+   the four labels of the figures all begin with o; share of inscriptions beginning with o on the other pages 58%, so four of four by chance 11%
+   patterns of repeated glyphs (the same input under four settings of a turned disc would give the same pattern): otodaram 1.2.1.3.4.5.4.6  oparairdly 1.2.3.4.3.5.4.6.7.8  olkeedal 1.2.3.4.4.5.6.2  otardaly 1.2.3.4.5.3.6.7
+   glyphs of the inscriptions that are marks of the series: 42 of 64
+   control, one input (AMICUS) under four settings of the disc of seventeen: patterns 1.2.3.4.5.6 1.2.3.4.5.6 1.2.3.4.5.6 1.2.3.4.5.6; begin with the same glyph: False
+
+6. three devices built from the page
+   the page gives no alphabet of the input; assumed: the 17 marks are 17 Latin letters in the order of the alphabet (A B C D E F G I L M N O P R S T U; H dropped, Q and K written C, X and Z written S, Y and J written I, V written U)
+
+   device 1: a disc of seventeen marks against a ring of seventeen letters, setting = how far the disc is turned
+     setting 0: A=o B=l C=d D=r E=v F=x G=k I=m L=p M=‹169› N=t O=r2 P=‹170› R=‹171› S=y T=c U=‹172›
+     AQUA -> A C U A -> o d ‹172› o
+     setting 4: A=v B=x C=k D=m E=p F=‹169› G=t I=r2 L=‹170› M=‹171› N=y O=c P=‹172› R=o S=l T=d U=r
+     AQUA -> A C U A -> v k r v
+     'aqua vitae est medicina omnium infirmitatum' at setting 0 -> o d ‹172› o . ‹172› m c o v . v y c . ‹169› v r m d m t o . r2 ‹169› t m ‹172› ‹169› . m t x m ‹171› ‹169› m c o c ‹172› ‹169›
+     read back (setting 0; r is two marks of the series that the transliteration cannot tell apart, read as D; a dot is a glyph that is not on the disc):
+        f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+                  L··S· SG·B ·D ·N··· ·AB ·ADS ·D·· S GAD ·ABCS
+        f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+                  ·ADS ··D AD S G··D ·N··· ··D ··· ··D ··D C··
+        f1r.3     syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+                  ·S··D ··GS AD SG··· ·AC ·A·DS ··· C·D··· ·S
+        f49v.2    kshor shol cphokchol chcfhhy
+                  G·AD ·AB ·AG·AB ···S
+        f49v.4    qokchy qokchod sho ckhy
+                  ·AG·S ·AG·AC ·A ·S
+        f49v.6    chotchy chcthy cthey koddy
+                  ·AN·S ··S ··S GACCS
+        f58r.1    kor cholfy shofchy otoralchy chofchol sholy otaly dal m
+                  GAD ·ABLS ·AL·S ANAD·B·S ·AL·AB ·ABS AN·BS C·B I
+        f58r.2    dshodal or ckhy olchear char tal ytal ytar olchokal
+                  C·AC·B AD ·S AB···D ··D N·B SN·B SN·D AB·AG·B
+        f58r.3    ykechod dalaldam ytam choty otchy otaly shoty s
+                  SG··AC C·B·BC·I SN·I ·ANS AN·S AN·BS ·ANS ·
+     device 1: what comes out
+        f1r           208 words, glyphs read 51%, words read whole 12%, different letters used 10 of 17, most common A 29% S 20% C 15% D 11% G 10%; distance of the sorted frequencies from latin 0.34, italian 0.34; neighbouring letters share 0.59 bit (144 pairs)
+        f49v          142 words, glyphs read 52%, words read whole 7%, different letters used 9 of 17, most common A 38% C 14% S 12% G 12% B 10%; distance of the sorted frequencies from latin 0.36, italian 0.35; neighbouring letters share 0.47 bit (115 pairs)
+        f58r          377 words, glyphs read 59%, words read whole 6%, different letters used 10 of 17, most common A 24% B 21% S 16% D 11% C 8%; distance of the sorted frequencies from latin 0.30, italian 0.30; neighbouring letters share 0.76 bit (400 pairs)
+        whole text  34863 words, glyphs read 55%, words read whole 11%, different letters used 12 of 17, most common A 27% S 19% C 14% B 11% G 11%; distance of the sorted frequencies from latin 0.32, italian 0.32; neighbouring letters share 0.89 bit (34005 pairs)
+        scale of the distance: two halves of the Latin text 0.01; Latin against Italian 0.05; Latin against 17 equally common letters 0.24; Latin written with the device and read back 0.00
+        latin_gesta_romanorum: neighbouring letters share 0.61 bit; the same letters shuffled 0.00
+        italian_novellino: neighbouring letters share 0.66 bit; the same letters shuffled -0.00
+     how often every mark of the disc stands in the text: o=14.78% l=6.27% d=7.85% r=4.33% v=0.00% x=0.01% k=6.08% m=0.62% p=1.09% ‹169›=0.00% t=3.40% ‹170›=0.00% ‹171›=0.00% y=10.66% c=0.07% ‹172›=0.00%; marks under 0,1 %: 7
+     latin_gesta_romanorum: rarest of the 17 letters 0.84%; letters under 0,1 %: 0
+     italian_novellino: rarest of the 17 letters 0.79%; letters under 0,1 %: 0
+
+   device 2: the second ring against the fourth ring as they stand on the page, setting = quarter (figure)
+     quarter 1: o>v l>l d>r r>r v>m x>m k>aiin m>aiin p>aiin ‹169›>d t>‹170› r2>c ‹170›>f ‹171›>s y>y c>l ‹172›>l   different outputs 11 of 17
+       AQUA -> v r l v
+     quarter 2: o>k l>x d>x r>l v>l x>r k>‹171› m>‹171› p>‹171› ‹169›>ar t>ar r2>o ‹170›>r ‹171›>a y>t c>l ‹172›>l   different outputs 9 of 17
+       AQUA -> k x l k
+     quarter 3: o>s l>s d>d r>y v>y x>dar k>dar m>dar p>teodar ‹169›>teodar t>teodar r2>teodar ‹170›>teodar ‹171›>otodal y>otodal c>otodal ‹172›>otodal   different outputs 6 of 17
+       AQUA -> s d otodal s
+     quarter 4: o>otodal l>otodal d>sheky r>sheky v>sheky x>sheky k>sheky m>oteeody p>oteeody ‹169›>oteeody t>oteeody r2>x ‹170›>x ‹171›>l y>l c>o ‹172›>o   different outputs 6 of 17
+       AQUA -> otodal sheky o otodal
+     'aqua vitae est medicina omnium infirmitatum' at quarter 1 -> v r l v . l aiin l v m . m y l . d m r aiin r aiin ‹170› v . c d ‹170› aiin l d . aiin ‹170› m aiin s d aiin l v l l d
+     quarter 1 read back on the whole text: words that are an output as they stand 4.0%; glyphs that are an output 31.5%, each standing for 1.55 letters on average; outputs: v=A l=BTU r=CD m=EF aiin=GIL d=M ‹170›=N c=O f=P s=R y=S
+     quarter 2 read back on the whole text: words that are an output as they stand 2.3%; glyphs that are an output 43.4%, each standing for 1.53 letters on average; outputs: k=A x=BC l=DETU r=FP ‹171›=GIL ar=MN o=O a=R t=S
+     quarter 3 read back on the whole text: words that are an output as they stand 2.6%; glyphs that are an output 20.0%, each standing for 1.61 letters on average; outputs: s=AB d=C y=DE dar=FGI teodar=LMNOP otodal=RSTU
+     quarter 4 read back on the whole text: words that are an output as they stand 1.0%; glyphs that are an output 21.1%, each standing for 2.00 letters on average; outputs: otodal=AB sheky=CDEFG oteeody=ILMN x=OP l=RS o=TU
+     read back (quarter 1, the first letter that fits; a dot is a glyph that is no output):
+        f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+                  P··SR S··B ·C ····· ··B ··CS ·C·R S ··C ··BMS
+        f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+                  R·CS ··C ·C S ···C ····· ··C ·R· ··C ··C M··
+        f49v.2    kshor shol cphokchol chcfhhy
+                  ···C ··B ·····B ···S
+        f49v.4    qokchy qokchod sho ckhy
+                  ····S ·····M ·· ·S
+        f58r.1    kor cholfy shofchy otoralchy chofchol sholy otaly dal m
+                  ··C ··BPS ··P·S ···C·B·S ··P··B ··BS ···BS M·B E
+        f58r.2    dshodal or ckhy olchear char tal ytal ytar olchokal
+                  M··M·B ·C ·S ·B···C ··C ··B S··B S··C ·B····B
+     device 2, quarter 1: what comes out
+        f1r           208 words, glyphs read 31%, words read whole 5%, different letters used 8 of 17, most common S 32% M 24% C 18% B 13% R 9%; distance of the sorted frequencies from latin 0.46, italian 0.45; neighbouring letters share nan bit (34 pairs)
+        f49v          142 words, glyphs read 24%, words read whole 8%, different letters used 7 of 17, most common M 31% S 27% B 21% C 13% R 8%; distance of the sorted frequencies from latin 0.49, italian 0.47; neighbouring letters share nan bit (15 pairs)
+        f58r          377 words, glyphs read 37%, words read whole 3%, different letters used 8 of 17, most common B 33% S 25% C 17% M 13% E 5%; distance of the sorted frequencies from latin 0.47, italian 0.45; neighbouring letters share 0.21 bit (98 pairs)
+        whole text  34863 words, glyphs read 32%, words read whole 4%, different letters used 9 of 17, most common S 34% M 25% B 20% C 14% R 5%; distance of the sorted frequencies from latin 0.50, italian 0.47; neighbouring letters share 0.33 bit (8224 pairs)
+        scale of the distance: two halves of the Latin text 0.01; Latin against Italian 0.05; Latin against 17 equally common letters 0.24; Latin written with the device and read back 0.00
+        latin_gesta_romanorum: neighbouring letters share 0.61 bit; the same letters shuffled 0.00
+        italian_novellino: neighbouring letters share 0.66 bit; the same letters shuffled 0.00
+
+   device 3: the table of items, a group of marks -> a word, one column for ring 1 and one for ring 3
+     [v      ] letters E    ring 1: saly             ring 3: daiin
+     [o d    ] letters AC   ring 1: soefchees        ring 3: okeeod
+     [f o    ] letters LA   ring 1: rkedam           ring 3: -
+     [sh     ] letters ?    ring 1: ofol             ring 3: -
+     [s y    ] letters ?S   ring 1: daiir            ring 3: chedaiin
+     [a r    ] letters ?D   ring 1: opaiin           ring 3: -
+     [d o l  ] letters CAB  ring 1: shkeal           ring 3: -
+     [o k    ] letters AG   ring 1: sher             ring 3: -
+     [l o    ] letters BA   ring 1: -                ring 3: lkeeol
+     [k      ] letters G    ring 1: -                ring 3: eeety
+     [x      ] letters F    ring 1: -                ring 3: deeodal
+     [ch     ] letters ?    ring 1: -                ring 3: kedar
+     [‹172›  ] letters U    ring 1: -                ring 3: daiin
+     [y      ] letters S    ring 1: soeos            ring 3: -
+     [l g    ] letters B?   ring 1: sos              ring 3: -
+     [v r    ] letters ED   ring 1: okeey            ring 3: -
+     [s      ] letters ?    ring 1: aiin             ring 3: -
+     groups of marks: 17; groups all of whose marks stand in the series (so that they can be letters): 11; as letters: AC AG BA CAB E ED EO F G LA S U
+     AQUA -> ACUA -> pairs AC UA -> marks [o d] [‹172› o] -> ring 1: soefchees + (not in the table); ring 3: okeeod + (not in the table)
+     'aqua vitae est medicina omnium infirmitatum' with the column of ring 1 -> soefchees [UA?] . [UI?] [TA?] saly . [ES?] [T?] . [ME?] [DI?] [CI?] [NA?] . [OM?] [NI?] [UM?] . [IN?] [FI?] [RM?] [IT?] [AT?] [UM?]
+     'aqua vitae est medicina omnium infirmitatum' with the column of ring 3 -> okeeod [UA?] . [UI?] [TA?] daiin . [ES?] [T?] . [ME?] [DI?] [CI?] [NA?] . [OM?] [NI?] [UM?] . [IN?] [FI?] [RM?] [IT?] [AT?] [UM?]
+     latin_gesta_romanorum: 5.8% of the pairs of letters are in the table (221 different pairs in the text, the table has 6 pairs and 5 single letters)
+     italian_novellino: 9.1% of the pairs of letters are in the table (218 different pairs in the text, the table has 6 pairs and 5 single letters)
+     the words of the items in the paragraph text of the whole manuscript: saly=2 soefchees=0 rkedam=0 ofol=0 daiir=17 opaiin=9 shkeal=0 sher=0 okeeod=0 lkeeol=2 chedaiin=33 eeety=0 deeodal=0 kedar=3 daiin=817 soeos=0 sos=3 okeey=159 aiin=459
+     words of the items                              19 different, standing in the paragraph text: 53%, five times or more: 32%
+     the other words of rings 1 and 3                30 different, standing in the paragraph text: 67%, five times or more: 53%
+     words of the circular texts of other pages    1052 different, standing in the paragraph text: 54%, five times or more: 32%
+     f1r: 8 of 208 words are words of the table (daiin okeey)
+     f49v: 10 of 142 words are words of the table (daiin)
+     f58r: 9 of 377 words are words of the table (aiin daiin daiir)
+     whole text: 4.3% of the words are words of the table (daiin and aiin make 3.7%)
+
+   device 3b: the marks number the places of two discs of pieces (first mark = front piece, second mark = back piece); which piece stands at which mark the page does not say, the order here is by frequency
+     front disc: A=ch B=qok C=d D=sh E=- F=ok G=o I=ot L=s M=qot N=k O=cth P=qo R=t S=yk T=yt U=y
+     back disc:  A=y B=dy C=aiin D=ol E=ar F=al G=or I=ain L=- M=l N=o O=ody P=r R=am S=air T=s U=os
+        f1r           208 words, read whole 52%; sorted frequencies of the front letters against latin 0.19, italian 0.19; of the back letters latin 0.16, italian 0.14; front and back letter share 0.52 bit
+        f49v          142 words, read whole 47%; sorted frequencies of the front letters against latin 0.46, italian 0.45; of the back letters latin 0.31, italian 0.30; front and back letter share 0.36 bit
+        f58r          377 words, read whole 44%; sorted frequencies of the front letters against latin 0.13, italian 0.13; of the back letters latin 0.21, italian 0.19; front and back letter share 0.28 bit
+        whole text  34863 words, read whole 57%; sorted frequencies of the front letters against latin 0.09, italian 0.08; of the back letters latin 0.14, italian 0.12; front and back letter share 0.65 bit
+        f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+                  ·· SF EE ·· DD D· ·· UL NG ··
+        f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+                  L· ·E GP UL NS ·C DE ·· OE OE C·
+        f49v.2    kshor shol cphokchol chcfhhy
+                  ·G DD ·· ··
+        f49v.4    qokchy qokchod sho ckhy
+                  ·A ·· DN ·A
+        f58r.1    kor cholfy shofchy otoralchy chofchol sholy otaly dal m
+                  NG ·· ·· ·· ·· D· I· CF E·
+        f58r.2    dshodal or ckhy olchear char tal ytal ytar olchokal
+                  ·· GP ·A ·· AE RF TF TE ··
+        latin_gesta_romanorum: the two letters of a pair share 0.67 bit
+        italian_novellino: the two letters of a pair share 0.69 bit
+
+7. the chain: one word passed from figure to figure through four settings
+   places (clockwise from the top): gap top-right otodaram / ara?arar; gap right-bottom oparairdly / okeely; gap bottom-left olkeedal / ocfhorokear; gap left-top otardaly / arkaldy
+   by pieces:
+        otodaram     first glyph o   second t   count of e 0  ending am   length 8
+        oparairdly   first glyph o   second p   count of e 0  ending y    length 10
+        olkeedal     first glyph o   second l   count of e 2  ending al   length 8
+        otardaly     first glyph o   second t   count of e 0  ending y    length 8
+        ara?arar     first glyph a   second r   count of e 0  ending ar   length 8
+        okeely       first glyph o   second k   count of e 2  ending y    length 6
+        ocfhorokear  first glyph o   second cfh count of e 1  ending ar   length 9
+        arkaldy      first glyph a   second r   count of e 0  ending dy   length 7
+   round the rim, clockwise:
+        otodaram     -> oparairdly   7 operations of 10: t→p(+15) o→a d→r(+1) +i +d a→l m→y(+7)
+        oparairdly   -> olkeedal     8 operations of 10: −p −a r→l(+15) a→k i→e r→e l→a y→l(+4)
+        olkeedal     -> otardaly     5 operations of 8: −l k→t(+4) e→a e→r +y
+        otardaly     -> otodaram     5 operations of 8: −a r→o(+14) +r l→a y→m(+10)
+        (against the clock the same steps run backwards: every x→y becomes y→x, + becomes −; the measures below do not change)
+   the rays, clockwise:
+        ara?arar     -> okeely       8 operations of 8: −a −r a→o ?→k a→e r→e a→l r→y(+11)
+        okeely       -> ocfhorokear  7 operations of 9: +o +cfh +r k→o(+11) e→k l→a y→r(+6)
+        ocfhorokear  -> arkaldy      8 operations of 9: −o −cfh o→a o→k(+6) k→a e→l a→d r→y(+11)
+        arkaldy      -> ara?arar     5 operations of 8: +a k→? l→r(+2) d→a y→r(+6)
+        (against the clock the same steps run backwards: every x→y becomes y→x, + becomes −; the measures below do not change)
+   rim and ray in turn, clockwise:
+        otodaram     -> ara?arar     5 operations of 8: o→a t→r(+10) o→a d→? m→r(+13)
+        ara?arar     -> oparairdly   7 operations of 10: +o +p ?→i a→r r→d(+16) a→l r→y(+11)
+        oparairdly   -> okeely       7 operations of 10: −p −a −r −a i→k r→e d→e
+        okeely       -> olkeedal     4 operations of 8: +l +d l→a y→l(+4)
+        olkeedal     -> ocfhorokear  7 operations of 9: +cfh l→o(+16) k→r(+14) e→o e→k d→e l→r(+2)
+        ocfhorokear  -> otardaly     7 operations of 9: cfh→t o→a −o k→d(+13) e→a a→l r→y(+11)
+        otardaly     -> arkaldy      4 operations of 8: −o −t d→k(+4) +d
+        arkaldy      -> otodaram     7 operations of 8: +o a→t r→o(+14) k→d(+13) l→r(+2) d→a y→m(+10)
+        (against the clock the same steps run backwards: every x→y becomes y→x, + becomes −; the measures below do not change)
+   round the rim (4 words): control = as many random inscriptions of other pages with circles (736 words, 26 pages), each of the length of the f57v word at its place give or take one glyph
+        mean step (share of the word rewritten)          f57v  0.69; random from all pages  0.75 (as regular or more in 23%); from one page  0.70 (45%)
+        operations standing in two or more steps         f57v  2.00; random from all pages  0.88 (as regular or more in 23%); from one page  0.84 (23%)
+        the same, at the same place of the word          f57v  1.00; random from all pages  0.15 (as regular or more in 12%); from one page  0.15 (13%)
+        all begin with the same glyph                    f57v  1.00; random from all pages  0.19 (as regular or more in 19%); from one page  0.24 (24%)
+        different second glyphs                          f57v  3.00; random from all pages  3.23 (as regular or more in 62%); from one page  3.02 (62%)
+        replacements that are one shift along the series f57v  2.00; random from all pages  1.64 (as regular or more in 56%); from one page  1.63 (55%)
+        operations standing in two or more steps: −a×2 l→a×2
+   the rays (4 words): control = as many random inscriptions of other pages with circles (736 words, 26 pages), each of the length of the f57v word at its place give or take one glyph
+        mean step (share of the word rewritten)          f57v  0.82; random from all pages  0.74 (as regular or more in 81%); from one page  0.70 (87%)
+        operations standing in two or more steps         f57v  2.00; random from all pages  0.94 (as regular or more in 25%); from one page  0.97 (27%)
+        the same, at the same place of the word          f57v  0.00; random from all pages  0.27 (as regular or more in 100%); from one page  0.24 (100%)
+        all begin with the same glyph                    f57v  0.00; random from all pages  0.19 (as regular or more in 100%); from one page  0.26 (100%)
+        different second glyphs                          f57v  3.00; random from all pages  3.18 (as regular or more in 64%); from one page  2.98 (71%)
+        replacements that are one shift along the series f57v  3.00; random from all pages  1.51 (as regular or more in 5%); from one page  1.44 (5%)
+        operations standing in two or more steps: r→y×2 y→r×2
+   rim and ray in turn (8 words): control = as many random inscriptions of other pages with circles (736 words, 26 pages), each of the length of the f57v word at its place give or take one glyph
+        mean step (share of the word rewritten)          f57v  0.68; random from all pages  0.75 (as regular or more in 16%); from one page  0.74 (18%)
+        operations standing in two or more steps         f57v  9.00; random from all pages  4.94 (as regular or more in 5%); from one page  5.21 (7%)
+        the same, at the same place of the word          f57v  2.00; random from all pages  1.40 (as regular or more in 40%); from one page  1.49 (43%)
+        all begin with the same glyph                    f57v  0.00; random from all pages  0.04 (as regular or more in 100%); from one page  0.06 (100%)
+        different second glyphs                          f57v  6.00; random from all pages  5.09 (as regular or more in 91%); from one page  5.12 (91%)
+        replacements that are one shift along the series f57v  3.00; random from all pages  2.43 (as regular or more in 41%); from one page  2.34 (37%)
+        operations standing in two or more steps: o→a×2 a→l×2 r→y×2 +o×2 d→e×2 +d×2 l→r×2 k→d×2 −o×2
+   the four rim inscriptions: begin with the same glyph and have 3 or fewer different second glyphs and a mean step of 0.69 or less: random four from all pages 7.9%; four beginning with o among them 19.5%
+   second glyph round the rim: t → p → l → t → t; as a rule 'glyph -> next glyph': t gives p/t, p gives l, l gives t; one rule for all four steps: False; places in the series 11 9 2 11, steps 15 10 9 0
+   control with a planted chain (AMICUS written at settings 0, 4, 8, 12 of the disc of seventeen): mean step 1.00, replacements that are one shift 15 of 24; turned four times by 4 places the word comes back after 17 turns, not after 4 (17 has no divisor 4)
+   the pairs of rings 1 and 3 under the same marks:
+        [v] saly       -> daiin      3 operations of 4: s→d l→ii y→n;  by pieces s/al/y -> d/-/aiin
+        [o d] soefchees  -> okeeod     6 operations of 8: −s −e f→k ch→e e→o s→d;  by pieces s/oefchees/- -> o/keeod/-
+        [s y] daiir      -> chedaiin   3 operations of 6: +ch +e r→n;  by pieces d/aii/r -> -/ched/aiin
+        operations common to two of the 3 rewritings: 1; random words of ring 1 against random words of ring 3: mean 0.79, as many or more in 53%
+   hands (angle, distance from the centre): horní 37° 464; horní 310° 248; pravá 119° 257; dolní 137° 276; dolní 215° 463; levá 236° 367
+        gap 12° to 93°: hands horní at 37°
+        gap 93° to 182°: hands pravá at 119°, dolní at 137°
+        gap 182° to 270°: hands dolní at 215°, levá at 236°
+        gap 270° to 12°: hands horní at 310°

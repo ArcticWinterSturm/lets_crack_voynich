@@ -1,0 +1,8 @@
+# f38r: herbář, ruka 1, arch E3
+
+f38r.1: tolor [chockhy](Popisek f73r.2, u postavy v zodiaku.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) choiin okshol [oly](Popisek f69r.16, popisek.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
+f38r.2: okshey chodys ytoiin [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) cthar
+f38r.3: qokor [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) qo kchol chokokor
+f38r.4: ychok [chey](Popisek f69r.8, popisek.) chckh chy chko r [odaiin](Popisek f68r2.9, u hvězdy.) d aiin sy
+f38r.5: o kor [chey](Popisek f69r.8, popisek.) kain [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ctho dain ckholdy
+f38r.6: ysho sho kos [daiin](Popisek f66r.82, popisek; a 4 dalších.) okoy chochor [daiin](Popisek f66r.82, popisek; a 4 dalších.)

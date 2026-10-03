@@ -1,0 +1,30 @@
+  Voynich A: ending -> next core 0.030, place in line -> ending 0.026, four commonest cores 45% of the words
+  Voynich A: 11231 words; first 10000: 2378 different words, 68% of them stand once; first 11231: 2578 different words, 67% of them stand once
+  Voynich B: ending -> next core 0.082, place in line -> ending 0.045, four commonest cores 53% of the words
+  Voynich B: 23084 words; first 10000: 1807 different words, 65% of them stand once; first 20000: 3290 different words, 65% of them stand once
+
+  syllables, two discs: 50 texts
+     facts passed of 21: median 10.0, best 11 (romansh_chiampel_psalter_1562)
+     word gain: median 0.277, lowest 0.067, at most 0.025 in 0
+     core gain: median 0.032, lowest 0.005, at most 0.005 in 1
+     written words found in Voynich B: median 55%
+     glyphs per letter of the input: median 1.38
+     ending -> next core: median 0.026, lowest 0.011
+     place in line -> ending: median -0.000, lowest -0.001
+     four commonest cores: median 51% of the words, highest 66%
+     different words in the first 10000: median 723.0, lowest 337, highest 823; of them standing once: median 14%
+     different words in the first 20000: median 797.0, lowest 397, highest 851; of them standing once: median 8%
+     fails in more than half: hapax share (50), type/token (9000 words) (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), word-bigram gain (bits) (50), top-10 word coverage (48), repeated bigrams vs shuffled (48), frequent words in bursts (48), ending climate (mbit) (40)
+
+  syllables, two discs, both turn: 50 texts
+     facts passed of 21: median 9.0, best 11 (tagalog_bible_nt_1905)
+     word gain: median 0.003, lowest 0.000, at most 0.025 in 48
+     core gain: median 0.002, lowest 0.000, at most 0.005 in 42
+     written words found in Voynich B: median 44%
+     glyphs per letter of the input: median 1.39
+     ending -> next core: median 0.072, lowest 0.042
+     place in line -> ending: median -0.000, lowest -0.001
+     four commonest cores: median 51% of the words, highest 60%
+     different words in the first 10000: median 823.0, lowest 519, highest 857; of them standing once: median 10%
+     different words in the first 20000: median 855.0, lowest 630, highest 858; of them standing once: median 2%
+     fails in more than half: bits per glyph (50), hapax share (50), type/token (9000 words) (50), coupling across line (mbit) (50), top-10 word coverage (50), k-stems: ok after -n (50), frequent words in bursts (50), ending climate (mbit) (50), coupling inside line (mbit) (46), Zipf top-20 length ratio (45), ABA vs last-glyph chain (44), word boundary coupling (42)

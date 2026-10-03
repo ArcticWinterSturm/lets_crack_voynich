@@ -1,0 +1,105 @@
+  power: 20 texts of 11000 units, N tried from 8 to 200, shifts 1 to 24
+  found = the highest measure stands at the right N (or, for the shuffled text, anywhere) and is at least 12.0 standard deviations
+
+  folding
+     plain words     N   9: right N in 19 of 20 (95%), right N or its multiple 95%; z at the best N median   29.3, lowest   10.7; shuffled: found in 0 (0%), z median   4.8, highest   6.7
+     plain words     N  16: right N in 19 of 20 (95%), right N or its multiple 95%; z at the best N median   32.6, lowest   14.4; shuffled: found in 0 (0%), z median   5.6, highest   7.2
+     plain words     N  25: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   36.1, lowest   17.4; shuffled: found in 0 (0%), z median   4.7, highest   8.8
+     plain words     N  36: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   34.0, lowest   13.1; shuffled: found in 0 (0%), z median   4.9, highest   8.0
+     syllable table  N   9: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   84.9, lowest   38.5; shuffled: found in 0 (0%), z median   4.2, highest   8.0
+     syllable table  N  16: right N in 19 of 20 (95%), right N or its multiple 95%; z at the best N median   84.5, lowest   45.2; shuffled: found in 0 (0%), z median   4.2, highest   8.4
+     syllable table  N  25: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   81.3, lowest   45.5; shuffled: found in 0 (0%), z median   4.6, highest   6.7
+     syllable table  N  36: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   75.4, lowest   37.3; shuffled: found in 0 (0%), z median   4.3, highest   6.8
+     syllable table  N  64: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   64.7, lowest   38.3; shuffled: found in 0 (0%), z median   4.5, highest   6.9
+     syllable table  N 100: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   57.2, lowest   33.5; shuffled: found in 0 (0%), z median   4.2, highest   5.9
+
+  spectrum
+     plain words     N   9: right N in 19 of 20 (95%), right N or its multiple 95%; z at the best N median   28.7, lowest    9.4; shuffled: found in 0 (0%), z median   6.5, highest  10.2
+     plain words     N  16: right N in 18 of 20 (90%), right N or its multiple 90%; z at the best N median   29.5, lowest   10.6; shuffled: found in 0 (0%), z median   6.6, highest   9.8
+     plain words     N  25: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   27.0, lowest   12.1; shuffled: found in 0 (0%), z median   7.2, highest  10.1
+     plain words     N  36: right N in 12 of 20 (60%), right N or its multiple 60%; z at the best N median   26.0, lowest   10.4; shuffled: found in 2 (10%), z median   6.9, highest  12.6
+     syllable table  N   9: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   79.1, lowest   38.5; shuffled: found in 0 (0%), z median   5.6, highest   8.7
+     syllable table  N  16: right N in 19 of 20 (95%), right N or its multiple 95%; z at the best N median   77.9, lowest   36.6; shuffled: found in 0 (0%), z median   5.6, highest   9.7
+     syllable table  N  25: right N in 20 of 20 (100%), right N or its multiple 100%; z at the best N median   59.7, lowest   30.2; shuffled: found in 0 (0%), z median   5.5, highest   9.7
+     syllable table  N  36: right N in  6 of 20 (30%), right N or its multiple 30%; z at the best N median   50.6, lowest   27.8; shuffled: found in 0 (0%), z median   5.6, highest   8.4
+     syllable table  N  64: right N in 10 of 20 (50%), right N or its multiple 50%; z at the best N median   38.2, lowest   18.3; shuffled: found in 0 (0%), z median   6.1, highest   9.2
+     syllable table  N 100: right N in  5 of 20 (25%), right N or its multiple 25%; z at the best N median   26.6, lowest   11.6; shuffled: found in 0 (0%), z median   5.6, highest   8.9
+
+  folding, other cases (syllable table)
+     the text in the order of speech, no grille: found in 0 of 10, z highest 10.4
+     (the other cases are tried on N = 8, 12, 16 ... 200 only, so 9 and 25 are found as 36 and 100)
+     unfinished, pages known            N   9: right N or its multiple in 10 of 10 (100%), z median   32.7
+     unfinished, pages known            N  16: right N or its multiple in 10 of 10 (100%), z median   96.4
+     unfinished, pages known            N  25: right N or its multiple in 10 of 10 (100%), z median   33.0
+     unfinished, pages known            N  36: right N or its multiple in 10 of 10 (100%), z median   88.2
+     unfinished, pages not known        N   9: right N or its multiple in  0 of 10 (0%), z median    4.7
+     unfinished, pages not known        N  16: right N or its multiple in  0 of 10 (0%), z median    4.8
+     unfinished, pages not known        N  25: right N or its multiple in  0 of 10 (0%), z median    5.0
+     unfinished, pages not known        N  36: right N or its multiple in  0 of 10 (0%), z median    4.0
+     filled down the columns            N   9: right N or its multiple in 10 of 10 (100%), z median   34.9
+     filled down the columns            N  16: right N or its multiple in 10 of 10 (100%), z median   71.1
+     filled down the columns            N  25: right N or its multiple in 10 of 10 (100%), z median   26.8
+     filled down the columns            N  36: right N or its multiple in 10 of 10 (100%), z median   52.3
+     a word lost in every second block  N   9: right N or its multiple in  0 of 10 (0%), z median    4.5
+     a word lost in every second block  N  16: right N or its multiple in  0 of 10 (0%), z median    4.2
+     a word lost in every second block  N  25: right N or its multiple in  0 of 10 (0%), z median    3.6
+     a word lost in every second block  N  36: right N or its multiple in  0 of 10 (0%), z median    4.8
+
+  the machines (syllable table), folding
+     G2 pieces 6x6     words  : best N [(18, 1), (93, 1), (116, 1), (29, 1)], z median    4.8, at least 12.0 in 1 of 10
+     G2 pieces 6x6     pieces : best N [(18, 10)], z median   78.5, at least 12.0 in 10 of 10
+     G3 strip 2x8      words  : best N [(16, 5), (8, 5)], z median   88.0, at least 12.0 in 10 of 10
+     G4 size by sheet  words  : best N [(10, 2), (198, 1), (146, 1), (59, 1)], z median    7.4, at least 12.0 in 0 of 10
+
+  the older measure: bits added by the word `gap` places back, above the page shuffled (gaps 1 2 3 4 6 8 12), median over the texts
+     in the order of speech    0.884  0.377  0.182  0.115  0.046  0.031  0.020
+     grille of   9 cells       0.144  0.076  0.066  0.034  0.033  0.018  0.011   lowest of the highest gap value: 0.038
+     grille of  16 cells       0.084  0.057  0.035  0.036  0.030  0.018  0.008   lowest of the highest gap value: 0.057
+     grille of  25 cells       0.079  0.021  0.030  0.038  0.023  0.015  0.009   lowest of the highest gap value: 0.056
+     grille of  36 cells       0.070  0.047  0.021  0.025  0.017  0.007  0.008   lowest of the highest gap value: 0.068
+
+  the manuscript, paragraph text, N tried from 8 to 200: the best N by folding, its z, and how far it stands above the other N; the same for the page shuffled
+     hand 1  front against back piece whole hand  best N   8  z   3.6  above the others  3.1   shuffled: N 104 z   3.7   spectrum: N 153 z   8.0   z at 9/16/25/36/64/100/144:   0.8   1.4   0.8  -1.4   0.3   2.5  -0.7
+     hand 1  front against back piece page        best N  68  z   6.8  above the others  1.9   shuffled: N  31 z   5.3   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   0.5   3.4   4.2   2.2   5.2  -0.8  -0.1
+     hand 1  front against back piece paragraph   best N  30  z   7.9  above the others  3.1   shuffled: N  24 z   2.3   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:  -0.5   6.5   7.8   3.3   3.1   nan   nan
+     hand 1  front against back piece line        best N  38  z   6.7  above the others  1.8   shuffled: N  47 z   3.5   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   3.0   3.9   2.4   5.6   4.9  -1.6  -0.1
+     hand 1  whole words              whole hand  best N  80  z   5.2  above the others  3.6   shuffled: N  69 z   4.7   spectrum: N 161 z   8.4   z at 9/16/25/36/64/100/144:   1.6   3.6   2.3   1.3   2.4  -0.8   3.0
+     hand 1  whole words              page        best N   9  z   5.5  above the others  3.3   shuffled: N  17 z   3.4   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   5.5   1.8   2.7   2.8   1.7  -0.8   0.1
+     hand 1  whole words              paragraph   best N  45  z   5.2  above the others  1.2   shuffled: N  18 z   1.6   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   0.6   1.9   2.7   4.6   2.6   nan   nan
+     hand 1  whole words              line        best N  66  z   4.2  above the others  2.8   shuffled: N 137 z   1.4   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   2.3   0.3   2.0   1.9   2.9   1.6   0.1
+     hand 1  without beginning        whole hand  best N  22  z   5.8  above the others  2.7   shuffled: N  44 z   3.5   spectrum: N 161 z  10.3   z at 9/16/25/36/64/100/144:   2.4  -0.0   1.9   1.6   1.8   0.2   1.1
+     hand 1  without beginning        page        best N  25  z   5.1  above the others  2.1   shuffled: N   8 z   2.7   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   3.9   0.9   5.1   1.6   0.5   3.5   0.9
+     hand 1  without beginning        paragraph   best N  19  z   4.1  above the others  2.0   shuffled: N  71 z   2.4   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   0.3   1.3   2.7   2.2   1.0   nan   nan
+     hand 1  without beginning        line        best N 106  z   4.8  above the others  1.7   shuffled: N  42 z   2.9   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.5  -0.2  -1.2   0.8   3.4   4.1   0.9
+     hand 2  front against back piece whole hand  best N  81  z   4.6  above the others  2.8   shuffled: N 146 z   4.5   spectrum: N 178 z   7.5   z at 9/16/25/36/64/100/144:   2.4   1.7   2.0   0.4  -2.6  -0.3   0.7
+     hand 2  front against back piece page        best N  37  z   7.7  above the others  3.3   shuffled: N 159 z   5.6   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.1   1.6   1.3   4.7   3.5   2.0   2.6
+     hand 2  front against back piece paragraph   best N  34  z  18.7  above the others  3.3   shuffled: N  53 z   5.5   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   4.5   5.0  10.4  15.8   8.0  -2.1   1.0
+     hand 2  front against back piece line        best N  10  z  13.4  above the others  5.0   shuffled: N  67 z   6.0   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:  11.2   6.7   5.9   4.1   4.0   5.0   2.6
+     hand 2  whole words              whole hand  best N  74  z   5.0  above the others  2.8   shuffled: N 161 z   4.2   spectrum: N 199 z  11.5   z at 9/16/25/36/64/100/144:  -0.4   0.8   1.2   1.4   2.0   0.1  -2.3
+     hand 2  whole words              page        best N 177  z   5.8  above the others  1.8   shuffled: N   8 z   4.1   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.7   1.5   0.2   0.5   4.0   1.2   4.3
+     hand 2  whole words              paragraph   best N 140  z   3.7  above the others  2.4   shuffled: N  20 z   4.8   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   0.1   0.2  -0.8   0.2  -1.8  -0.1   3.2
+     hand 2  whole words              line        best N 171  z   5.5  above the others  2.1   shuffled: N  19 z   4.3   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   2.3   2.6   0.1  -0.1  -0.7  -1.3   2.9
+     hand 2  without beginning        whole hand  best N 154  z   4.5  above the others  2.6   shuffled: N  47 z   4.9   spectrum: N 200 z   7.4   z at 9/16/25/36/64/100/144:   1.3   0.1  -2.2   0.4  -0.4  -1.8  -0.6
+     hand 2  without beginning        page        best N  41  z   5.3  above the others  3.3   shuffled: N 145 z   4.4   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.9   0.7  -0.7   0.1   0.7  -1.0   0.3
+     hand 2  without beginning        paragraph   best N  44  z   5.9  above the others  2.2   shuffled: N  10 z   3.9   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.2   3.2   5.4   2.7   2.7  -0.1   4.5
+     hand 2  without beginning        line        best N  17  z   4.4  above the others  3.3   shuffled: N  19 z   4.8   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.1   2.4   2.0  -1.2   0.4   0.9  -0.8
+     hand 3  front against back piece whole hand  best N  77  z   3.6  above the others  2.9   shuffled: N  14 z   5.8   spectrum: N 185 z   8.2   z at 9/16/25/36/64/100/144:   0.6   2.9   0.8  -0.5   1.1   0.1  -1.5
+     hand 3  front against back piece page        best N  14  z   3.1  above the others  2.3   shuffled: N  13 z   3.8   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.9  -0.3   1.0   0.3   0.9   0.8  -1.3
+     hand 3  front against back piece paragraph   best N  20  z  15.8  above the others  5.7   shuffled: N  46 z   3.3   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   4.3   9.4  11.5   7.0  -0.0  -1.2   0.1
+     hand 3  front against back piece line        best N   8  z   8.3  above the others  5.2   shuffled: N  94 z   4.0   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   8.0   3.8   1.7   0.1   1.5   1.8  -0.7
+     hand 3  whole words              whole hand  best N  16  z   5.3  above the others  3.0   shuffled: N  10 z   4.7   spectrum: N 112 z   7.0   z at 9/16/25/36/64/100/144:   1.2   5.3   2.4   1.3   2.9   2.7   2.6
+     hand 3  whole words              page        best N   8  z   3.7  above the others  3.3   shuffled: N 159 z   3.7   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:  -1.8   1.3   0.7   0.1   1.0   1.8   0.7
+     hand 3  whole words              paragraph   best N  96  z   5.3  above the others  3.8   shuffled: N  57 z   3.5   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   0.3   2.1  -1.2   0.4   1.1   1.9   2.2
+     hand 3  whole words              line        best N  12  z   6.2  above the others  3.3   shuffled: N 112 z   2.5   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   4.6   3.4   1.9   0.7  -2.4   0.2  -0.7
+     hand 3  without beginning        whole hand  best N 190  z   4.9  above the others  3.3   shuffled: N  14 z   4.1   spectrum: N 123 z   7.0   z at 9/16/25/36/64/100/144:   2.5  -0.5   3.3   1.3  -1.2   1.8   2.4
+     hand 3  without beginning        page        best N  15  z   4.6  above the others  2.9   shuffled: N  15 z   3.2   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:  -0.2   1.6   1.8  -0.6   0.9   0.7  -1.8
+     hand 3  without beginning        paragraph   best N  96  z   7.2  above the others  4.4   shuffled: N   8 z   5.3   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   0.1   3.4   1.6   2.3   2.5   2.1   1.9
+     hand 3  without beginning        line        best N 105  z   3.6  above the others  2.4   shuffled: N  61 z   3.9   spectrum: only for the whole hand   z at 9/16/25/36/64/100/144:   1.2   0.0   0.9  -0.8  -0.3   1.2   0.1
+
+  front against back piece, without what the start of a paragraph or a line brings: best N, z, and z at 9/16/25/36
+     hand 1  paragraphs without their first line: best N  20  z   6.9     0.7   2.7   2.3   1.8
+     hand 1  blocks from the second word of a line: best N  38  z   6.3     4.1   3.1   2.5   5.2
+     hand 2  paragraphs without their first line: best N  37  z   5.9     1.4   2.2   3.2   4.2
+     hand 2  blocks from the second word of a line: best N  10  z   9.9     5.5   4.7   5.2   2.5
+     hand 3  paragraphs without their first line: best N  14  z   4.5     1.1   2.7  -0.9   2.2
+     hand 3  blocks from the second word of a line: best N   9  z   6.0     6.0   3.4   1.7  -0.2

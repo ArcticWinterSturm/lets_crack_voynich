@@ -1,0 +1,325 @@
+folio	plant_latin	sources	agreement	confidence	names_latin	names_italian	names_german	names_french_occitan_catalan	names_greek	names_arabic	names_hebrew	names_other
+f1v	Atropa belladonna	ELV+Petersen;voynich.ninja;Sherwood(agrees);Velinska(agrees)	2	medium	solatrum|solatrum mortale|strignum|morella	solatro|morella|belladonna	nachtschade|nahtschate|tollkraut	morelle|morela	strychnos|strychnon	inab al-thalab		
+f1v	Hypericum	Velinska	1	low	hypericum|ypericon|herba sancti iohannis|perforata|fuga daemonum	iperico|perforata|erba di san giovanni|pilatro	johanniskraut|sant johans krut|hartheu|harthaw	millepertuis|herbe saint jehan|trescalan|pericó	hyperikon|askyron|androsaimon	hiyufariqun		třezalka|dziurawiec
+f1v	Ipomoea arborescens	Tucker&Talbert	1	low								
+f2r	Centaurea	O'Neill;Holm;ELV;Sherwood;voynich.ninja;Velinska(agrees);Bax(agrees);JKP(agrees)	5	high	centaurea|centaurea maior|iacea|iacea nigra|cyanus	centaurea|centaurea maggiore|fiordaliso|ciano	kornblume|tusentgulden	centauree|centoire|bleuet|blavet	kentaurion|kentaureion|kyanos	qanturiyun		kantaron|chrpa|chaber
+f2v	Nymphoides	ELV;Sherwood;Tucker&Talbert;Zandbergen;Velinska(agrees)	4	high	nenufar|nymphaea	nenufaro|ninfea	seeblume|seblume	nenufar|nenuphar	nymphaia	nilufar|ninufar		nilufar|leknín
+f2v	Nymphaea	voynich.ninja;Petersen;JKP(agrees)	2	medium	nenufar|nymphaea	nenufaro|ninfea	seeblume|seblume	nenufar|nenuphar	nymphaia	nilufar|ninufar		nilufar|leknín
+f3r	Amaranthus tricolor	SteveD;Velinska(agrees)	1	low	amaranthus|blitum|flos amoris	amaranto|blito|fiorvelluto	tausendschön|meier	amarante|blette|passevelours	amarantos|bliton			
+f3r	Celosia argentea	Sherwood	1	low								
+f3r	Origanum dictamnus	ELV+Petersen	1	low	dictamnus|dictamnum|diptamnus creticus	dittamo|dittamo cretico	diptam	dictame|dictam de crete	diktamnos|diktamnon	mashkatramashir		
+f3v	Helleborus	Sherwood;Bax(agrees)	1	low	elleborus|elleborus niger|elleborus albus|veratrum	elleboro|eleboro	nieswurz|nieswurtz|christwurz|sitterwurz	ellebore|elebore|varaire	helleboros|helleboros melas	kharbaq|kharbaq aswad		kharbaq|harbak|čemeřice|ciemiernik|hunyor
+f4r	Andromeda polifolia	Velinska	1	low								
+f4r	Centaurium erythraea	O'Neill	1	low	centaurea minor|centaurium|fel terrae|febrifuga	centaurea minore|biondella|fiele di terra	tausendgüldenkraut|tusentguldin|erdgalle|fieberkraut	petite centauree|centoire|fel de terre	kentaurion mikron	qanturiyun saghir		zeměžluč|centuria|tysiącznik
+f4r	Hypericum	ELV+Petersen	1	low	hypericum|ypericon|herba sancti iohannis|perforata|fuga daemonum	iperico|perforata|erba di san giovanni|pilatro	johanniskraut|sant johans krut|hartheu|harthaw	millepertuis|herbe saint jehan|trescalan|pericó	hyperikon|askyron|androsaimon	hiyufariqun		třezalka|dziurawiec
+f4r	Linum usitatissimum	SteveD	1	low	linum|semen lini	lino	flachs|lein|lin	lin|li	linon	kattan|bazr al-kattan	pishtan	katan|keten|len|len
+f4r	Saxifraga cespitosa	Sherwood	1	low	saxifraga|saxifragia	sassifraga|sassifragia	steinbrech|steinbreche	saxifrage|saxifraga	saxiphragon			lomikámen
+f4v	Clematis	O'Donovan;SteveD;Velinska(agrees)	2	medium	clematis|vitalba|viticella|flammula	vitalba|clematide|viorna	waldrebe|lyne|liene	viorne|clematite|vidalba	klematis			
+f4v	Campanula rapunculus	Sherwood	1	low	campanula|rapunculus|rapuntium	campanella|raperonzolo|raponzolo	glockenblume|rapunzel	raiponce|campanule				
+f4v	Cobaea	Tucker&Talbert	1	low								
+f4v	Convolvulus scammonia	ELV+Petersen	1	low	scamonea|scammonia|diagridium	scamonea|scammonea	scamonie	escamonee|scamonee|escamonea	skammonia	saqmuniya|mahmuda		saqmuniya|mahmuda|mahmude
+f5r	Paris quadrifolia	ELV+Petersen;voynich.ninja;Velinska(agrees)	2	medium	herba paris|uva versa|uva vulpina	uva di volpe|erba paris	einbeere|einber|wolfsbeere	herbe a paris|raisin de renard				
+f5r	Arnica montana	Sherwood	1	low								
+f5v	Geranium	ELV	1	low	geranium|gratia dei|pes columbinus|herba roberti|rostrum ciconiae|acus muscata	geranio|rostro di cicogna|pie colombino	storchschnabel|storkensnabel|gotsgnad|ruprechtskraut	bec de grue|herbe robert	geranion			
+f5v	Jatropha cathartica	Tucker&Talbert	1	low								
+f5v	Malva sylvestris	Sherwood;Velinska(agrees)	1	low	malva|malva silvestris|althea|bismalva|malvaviscus	malva|malvavischio|altea	pappel|papele|bappel|ibisch|eibisch	mauve|malve|guimauve|malva	malache|althaia	khubbazi|khubbaza|khitmi	helmit	panirak|khatmi|ebegümeci|hatmi|sléz|ślaz|mályva
+f5v	Parietaria	O'Neill	1	low	parietaria|paritaria|vitriola|herba muralis|perdicium|helxine	parietaria|paritaria|vetriola|vitriuola	tag und nacht|glaskraut|sant peters krut	paritoire|parietaire|morella roquera	helxine|perdikion	hashishat al-zujaj		
+f6r	Acanthus mollis	Sherwood	1	low	acanthus|branca ursina	acanto|branca orsina	bärenklau|berenclaw	acanthe|branche ursine|branca ursina	akanthos			
+f6r	Aristolochia	ELV	1	low	aristologia|aristolochia longa|aristolochia rotunda|malum terrae	aristologia|aristolochia|strologia	osterluzei|holwurz|hohlwurz|biberwurz	aristoloche|sarrasine	aristolocheia	zarawand		zaravand|podražec|kokornak
+f6r	Philodendron	DanaScott	1	low								
+f6r	Reseda lutea	Velinska	1	low	reseda|luteola|herba lutea	reseda|guadarella|erba guada	wau|waude|streichkraut	gaude|reseda|gauda				
+f6r	Vincetoxicum	Petersen	1	low	vincetoxicum|asclepias|hirundinaria	vincetossico|asclepiade	schwalbenwurz|swalwenwurz	dompte-venin	asklepias			
+f6v	Ricinus communis	ELV+Petersen;Zandbergen;voynich.ninja;Velinska(agrees);JKP(agrees)	3	high	ricinus|palma christi|cataputia maior|kerva|kiki	ricino|palma christi|mirasole	wunderbaum|kreuzbaum	palma christi|ricin	kiki|kroton	khirwa	qiqayon	bidanjir
+f6v	Cnidoscolus	Tucker&Talbert	1	low								
+f6v	Eryngium maritimum	Sherwood	1	low	eryngium|iringus|yringus|centum capita	eringio|iringo|calcatreppola	mannstreu|manstrew	panicaut	eryngion	qirsanna		
+f7r	Geropogon hybridus	SteveD;Velinska(agrees)	1	low	barba hirci|barba hircina|tragopogon	barba di becco|sassefrica	bocksbart	barbe de bouc|salsifis	tragopogon			
+f7r	Nymphaea alba	Petersen	1	low	nenufar|nymphaea	nenufaro|ninfea	seeblume|seblume	nenufar|nenuphar	nymphaia	nilufar|ninufar		nilufar|leknín
+f7r	Paeonia	ELV	1	low	peonia|paeonia|pionia	peonia|pionia	peonie|benedictenrose|pfingstrose	pivoine|pioine|peone|peonia	paionia|glykyside	fawaniya|ud al-salib		fawaniya|pivoňka|piwonia|bazsarózsa
+f7r	Trientalis europaea	Sherwood	1	low								
+f7v	Myrica gale	Sherwood	1	low								
+f7v	Persicaria	ELV+Petersen	1	low	poligonia|polygonum|centumnodia|centinodia|proserpinaca|sanguinaria|corrigiola|lingua passerina	centinodia|correggiola|sanguinaria	wegetrete|wegetritt|weggras	renouee|corrigiole|centinode	polygonon	asa al-rai|batbat		truskavec|rdest
+f7v	Rhododendron hirsutum	Velinska	1	low			alprose|alpenrose		rhododendron			
+f8r	Atriplex	ELV+Petersen	1	low	atriplex|atriplex hortensis|chrysolachanon	atriplice|atrepice|trepice	melde|melte|milte	arroche|arrace|armol|armoll	atraphaxys|chrysolachanon	qataf|sarmaq		sarmaq|lebeda|łoboda|laboda
+f8r	Cucumis sativus	Velinska	1	low	cucumer|cucumis	cocomero|cedriolo|cetriuolo	kukumer	concombre|cocombre|cogombre	sikyos|sikys	qiththa|khiyar	qishu'im	khiyar|hıyar|okurka|ogórek|uborka
+f8r	Pisum sativum	Sherwood	1	low	pisum|pisa	pisello|bisi|rubiglia	erbse|erweiz|arweiz	pois|pese|pèsol	pisos|pison			hrách|groch|borsó
+f8r	Prenanthes	O'Neill	1	low								
+f8v	Silene	Petersen;Velinska(agrees)	1	low	behen album|papaver spumeum	been bianco						
+f8v	Symphytum officinale	Sherwood	1	low	consolida maior|symphytum	consolida maggiore|sinfito	beinwell|wallwurz|walwurz|schwarzwurz	consoude|consolde|consolda	symphyton			kostival|żywokost|nadálytő
+f9r	Chelidonium majus	Petersen	1	low	celidonia|chelidonia maior|hirundinaria	celidonia|cenerognola	schellkraut|schellwurz|schelwurtz	chelidoine|celidoine|esclaire|celidonia	chelidonion	mamiran		mamiran|vlaštovičník|celidonie|jaskółcze ziele|glistnik
+f9r	Delphinium	ELV	1	low	consolida regalis|calcatrippa	consolida reale|sprone di cavaliere	rittersporn	pied d'alouette				
+f9r	Ricinus communis	Sherwood	1	low	ricinus|palma christi|cataputia maior|kerva|kiki	ricino|palma christi|mirasole	wunderbaum|kreuzbaum	palma christi|ricin	kiki|kroton	khirwa	qiqayon	bidanjir
+f9r	Vitis vinifera	Velinska	1	low	vitis|vitis vinifera|uva	vite|uva	weinrebe|rebe|winrebe	vigne|vit|vinha|vinya	ampelos	karm	gefen	tak|asma|réva|winorośl|szőlő
+f9v	Viola tricolor	ELV+Petersen;O'Neill;DanaScott;Zandbergen;voynich.ninja;Tucker&Talbert;Sherwood(agrees);Velinska(agrees);JKP(agrees)	6	high	viola|viola purpurea|herba trinitatis|iacea	viola|viola mammola|viole	viol|veyel|viole|freisamkraut|dreifaltigkeitsblume	violete|viole|violeta|pensee	ion	banafsaj		banafsha|menekşe|fiala|fiola|fiołek|ibolya
+f10r	Centaurea cyanus	Velinska	1	low	centaurea|centaurea maior|iacea|iacea nigra|cyanus	centaurea|centaurea maggiore|fiordaliso|ciano	kornblume|tusentgulden	centauree|centoire|bleuet|blavet	kentaurion|kentaureion|kyanos	qanturiyun		kantaron|chrpa|chaber
+f10r	Cichorium pumilum	Sherwood	1	low	cichorea|cicorea|intybus|solsequium|sponsa solis|endivia	cicoria|cicorea|radicchio|endivia	wegwarte|wegwart|wegweis	cicoree|chicoree|cicoria|xicoira	kichorion|seris	hindiba	olesh	kasni|hindiba|čekanka|podróżnik|cykoria|katáng
+f10r	Scabiosa	Petersen	1	low	scabiosa	scabiosa|scabbiosa	scabiose|grindkraut|apostemkraut	scabieuse				
+f10v	Helleborus	ELV+Petersen	1	low	elleborus|elleborus niger|elleborus albus|veratrum	elleboro|eleboro	nieswurz|nieswurtz|christwurz|sitterwurz	ellebore|elebore|varaire	helleboros|helleboros melas	kharbaq|kharbaq aswad		kharbaq|harbak|čemeřice|ciemiernik|hunyor
+f10v	Linnaea borealis	Sherwood;Velinska(agrees)	1	low								
+f11r	Rosmarinus officinalis	Sherwood	1	low	rosmarinus|ros marinus|anthos|libanotis|dendrolibanum	rosmarino|ramerino|osmarin	rosmarin|rosmarein	romarin|rosmarin|romani|romanin	libanotis|dendrolibanon	iklil al-jabal		rozmarýn|rozmaryn
+f11r	Silene	Petersen	1	low	behen album|papaver spumeum	been bianco						
+f11v	Curcuma longa	Sherwood;Velinska(agrees)	1	low	curcuma|terra merita|cyperus indicus	curcuma	gelbwurz|gilbwurz	curcuma|terre merite		kurkum|uruq sufr|hurd		zard chuba|zerdeçal
+f11v	Leonurus	Petersen	1	low	cardiaca	cardiaca	herzgespann|herzgespan	agripaume				
+f13r	Petasites	ELV+Petersen;Tucker&Talbert	2	medium	tussilago|ungula caballina|farfara|petasites|bechion	farfara|farfaro|farfaraccio|unghia cavallina	huflattich|huoflatich|pestilenzwurz|rosshub	pas d'asne	bechion|petasites			podběl|devětsil|podbiał
+f13r	Musa	Sherwood;Velinska(agrees)	1	low	musa|poma paradisi	musa|muse|pomo di paradiso		pomme de paradis		mawz		mawz|muz
+f13v	Lonicera	Sherwood;Velinska(agrees)	1	low	caprifolium|matrisilva|periclymenon	caprifoglio|madreselva|vincibosco	geissblatt|geisblat	chevrefeuille|chievrefueil|mare-selva|maire-selva	periklymenon			
+f13v	Sedum	Petersen	1	low	crassula minor|vermicularis|sedum	vermicolare|semprevivo minore	mauerpfeffer|fetthenne	orpin|vermiculaire	aeizoon mikron			
+f14r	Sagittaria	Petersen	1	low	sagittaria	sagittaria	pfeilkraut					
+f14r	Scorzonera	Sherwood	1	low								
+f14v	Stachys officinalis	Sherwood;SteveD;Velinska(agrees)	2	medium	betonica|vetonica|bettonica	betonica|bettonica|brettonica	betonie|batonie|batenig	betoine|betonica	kestron			bukvice|bukwica|bakfű
+f14v	Botrychium	ELV	1	low	lunaria|lunaria minor|lunaria botrytis	lunaria	mondraute|monkraut|mondkraut	lunaire				
+f15r	Carlina vulgaris	Velinska	1	low	carduus|cardo	cardo	distel	chardon|cardon	akantha|skolymos	shawk		bodlák|oset
+f15r	Sonchus oleraceus	Sherwood	1	low	sonchus|lactucella|lactuca leporina	cicerbita|sonco|crespigno	gänsedistel|hasenkohl|sudistel	laiteron|laceron	sonchos			
+f15v	Paris quadrifolia	Petersen;Sherwood	2	medium	herba paris|uva versa|uva vulpina	uva di volpe|erba paris	einbeere|einber|wolfsbeere	herbe a paris|raisin de renard				
+f15v	Spigelia anthelmia	Novacna;JKP;Velinska(agrees)	2	medium								
+f15v	Lilium	ELV	1	low	lilium|lilium album	giglio	lilie|gilge|lilgen	lis|lili|lliri	krinon|leirion	susan|sawsan	shoshan	susan|zambak|lilie|lilia|liliom
+f16r	Cannabis sativa	Petersen;Sherwood;voynich.ninja;Velinska(agrees);JKP(agrees)	3	high	canabis|canapus|cannabus	canapa|canape|canevo	hanf|hanif	chanvre|chenevis|canebe|cànem	kannabis	qinnab|shahdanaj	qanbus	konopě|konopie|kender|kenevir|shahdanah
+f16r	Aconitum	ELV	1	low	aconitum|napellus|luparia	aconito|napello|luparia	eisenhut|wolfswurz	aconit|tue loup|napel	akoniton	khaniq al-dhib|bish		bish|oměj|šalamounek|tojad
+f16r	Juniperus oxycedrus	Bax	1	low	iuniperus|juniperus|oxycedrus	ginepro|zinepro	wacholder|wecholter|kranewitt|kranwit	genevre|genievre|genibre|ginebre	arkeuthos|kedros	arar	arar	abhal|ardıç|jalovec|jałowiec|boróka
+f16v	Eryngium	ELV;Tucker&Talbert;Velinska(agrees)	2	medium	eryngium|iringus|yringus|centum capita	eringio|iringo|calcatreppola	mannstreu|manstrew	panicaut	eryngion	qirsanna		
+f16v	Centaurea nigra	Velinska	1	low	centaurea|centaurea maior|iacea|iacea nigra|cyanus	centaurea|centaurea maggiore|fiordaliso|ciano	kornblume|tusentgulden	centauree|centoire|bleuet|blavet	kentaurion|kentaureion|kyanos	qanturiyun		kantaron|chrpa|chaber
+f16v	Chrysanthemum	Sherwood	1	low								
+f17r	Artemisia dracunculus	Velinska	1	low	dracunculus hortensis|tarchon	dragoncello|targone	dragun|estragon	estragon|targon		tarkhun		tarkhun
+f17r	Catananche caerulea	Sherwood	1	low								
+f17v	Dioscorea communis	ELV+Petersen;Sherwood;Tucker&Talbert;voynich.ninja;Velinska(agrees)	4	high	tamus|vitis nigra|brionia nigra|sigillum sanctae mariae	tamaro|vite nera|brionia nera	schmerwurz	seel nostre dame	ampelos melaina|bryonia melaina	fashirshin		
+f17v	Rumex acetosella	JKP	1	low	lapathum|rumex|acetosa|lapacium acutum	romice|lapazio|acetosa|rombice	ampfer|menwelwurz|grindwurz|sauerampfer	parelle|oseille|paradella	lapathon|oxalis	hummad		torshak|šťovík|szczaw|sóska
+f18r	Calendula officinalis	ELV+Petersen;O'Neill;voynich.ninja;Velinska(agrees);JKP(agrees)	3	high	calendula|kalendula|caltha|sponsa solis|solsequium	calendula|fiorrancio|calta	ringelblume|ringele|goltblume	souci|soucie|solsequie				
+f18r	Aster alpinus	Sherwood;voynich.ninja;ELV(agrees)	2	medium								
+f18v	Leontopodium	Velinska	1	low	leontopodium|pes leonis	pie di leone		pied de lion	leontopodion			
+f18v	Malva	voynich.ninja;JKP(agrees)	1	low	malva|malva silvestris|althea|bismalva|malvaviscus	malva|malvavischio|altea	pappel|papele|bappel|ibisch|eibisch	mauve|malve|guimauve|malva	malache|althaia	khubbazi|khubbaza|khitmi	helmit	panirak|khatmi|ebegümeci|hatmi|sléz|ślaz|mályva
+f18v	Telfairia	Sherwood	1	low								
+f19r	Polemonium caeruleum	Sherwood;Velinska(agrees)	1	low								
+f19v	Draba nivalis	Sherwood	1	low								
+f19v	Galium aparine	Velinska	1	low	aparine|rubea minor|philanthropos	aparine|attaccamani|speronella	klebkraut|klebekraut	gratteron|grateron	aparine			
+f20r	Arctostaphylos	ELV	1	low								
+f20r	Astragalus hypoglottis	Sherwood	1	low								
+f20r	Polytrichum	O'Neill	1	low								
+f20r	Vaccinium myrtillus	Velinska	1	low	mirtillus|vaccinium	mirtillo|bagole	heidelbeere|heidelber	airelle|myrtille|nabiu				borůvka|borówka
+f20v	Cynara cardunculus	Sherwood	1	low	cinara|carduus domesticus|scolymus	carciofo|cardone|articiocco	artischocke|strobildorn|welschdistel	artichaut|cardon|carxofa	kinara|skolymos	kharshuf|harshaf		kangar|enginar
+f20v	Tragopogon	ELV+Petersen	1	low	barba hirci|barba hircina|tragopogon	barba di becco|sassefrica	bocksbart	barbe de bouc|salsifis	tragopogon			
+f21r	Polygonum aviculare	Petersen;Zandbergen;voynich.ninja;Velinska	4	high	poligonia|polygonum|centumnodia|centinodia|proserpinaca|sanguinaria|corrigiola|lingua passerina	centinodia|correggiola|sanguinaria	wegetrete|wegetritt|weggras	renouee|corrigiole|centinode	polygonon	asa al-rai|batbat		truskavec|rdest
+f21r	Herniaria	ELV;voynich.ninja	2	medium	herniaria|millegrana	erniaria	bruchkraut|harnkraut|tausendkorn	herniole|turquette				
+f21r	Anagallis arvensis	Sherwood	1	low	anagallis|morsus gallinae	anagallide|centonchio|morso di gallina	gauchheil|hünerdarm|hunerbiss	mouron	anagallis	anaghalis		
+f21v	Dictamnus albus	Sherwood	1	low	diptamnus|diptamus|dictamnus albus|fraxinella	dittamo|dittamo bianco|frassinella	diptam|dictam|weisswurz	dictame|dictam blanc|fraxinelle	diktamnon	mashkatramashir		
+f21v	Saxifraga	Petersen	1	low	saxifraga|saxifragia	sassifraga|sassifragia	steinbrech|steinbreche	saxifrage|saxifraga	saxiphragon			lomikámen
+f21v	Sedum	ELV;Velinska(agrees)	1	low	crassula minor|vermicularis|sedum	vermicolare|semprevivo minore	mauerpfeffer|fetthenne	orpin|vermiculaire	aeizoon mikron			
+f22r	Hylotelephium maximum	Velinska	1	low	crassula|crassula maior|fabaria|telephium	fava grassa|crassula	fetthenne|wundkraut	orpin|reprise	telephion			
+f22r	Verbena officinalis	Sherwood	1	low	verbena|verbenaca|herba sacra|hierobotane|peristereon|columbina	verbena|vermena|verminaca|erba colombina	eisenkraut|isenkrut|isenhart	verveine|vervaine|berbena	peristereon|hiera botane	ray al-hamam		sporýš|železník|werbena|koszyszczko|vasfű
+f22v	Pulsatilla alpina	Velinska	1	low	pulsatilla|herba venti	pulsatilla	küchenschelle|kuhschelle	coquelourde|pulsatille				
+f22v	Sedum	ELV	1	low	crassula minor|vermicularis|sedum	vermicolare|semprevivo minore	mauerpfeffer|fetthenne	orpin|vermiculaire	aeizoon mikron			
+f22v	Tulipa	Sherwood	1	low								
+f23r	Veronica	ELV+Petersen;voynich.ninja	2	medium	veronica	veronica	ehrenpreis|erenbris	veronique				
+f23r	Dasiphora fruticosa	Velinska	1	low								
+f23r	Pulsatilla vulgaris	Sherwood	1	low	pulsatilla|herba venti	pulsatilla	küchenschelle|kuhschelle	coquelourde|pulsatille				
+f23r	Ribes malvaceum	Tucker&Talbert	1	low								
+f23v	Borago officinalis	Sherwood;Velinska(agrees)	1	low	borago|borrago|buglossa|lingua bovis	borragine|borrana|boragine	borretsch|burretsch|borrich	bourrache|borrache|borratja|borratge	bouglosson	lisan al-thawr		gav zaban|brutnák|borak
+f23v	Passiflora	Tucker&Talbert	1	low								
+f24r	Silene	ELV+Petersen;Tucker&Talbert;SteveD;Velinska(agrees)	3	high	behen album|papaver spumeum	been bianco						
+f24r	Cucumis sativus	Sherwood	1	low	cucumer|cucumis	cocomero|cedriolo|cetriuolo	kukumer	concombre|cocombre|cogombre	sikyos|sikys	qiththa|khiyar	qishu'im	khiyar|hıyar|okurka|ogórek|uborka
+f24v	Ficus religiosa	Sherwood	1	low								
+f24v	Lychnis	ELV	1	low								
+f25r	Mentha	Petersen;O'Neill	2	medium	menta|mentastrum|sisymbrium|menta romana|balsamita	menta|mentastro	minze|münze|rossminze|bachminze	mente|menthe|menta	hedyosmon|minthe|kalaminthe	nana|fudanaj	minta	máta|mięta|menta|nane|pudina
+f25r	Urtica	ELV+Petersen;Tucker&Talbert	2	medium	urtica|urtica maior|acalife	ortica|ortiga	nessel|nezzel|brennnessel	ortie|ortiga	akalyphe|knide	qurrays|anjura	sirpad	kopřiva|pokrzywa|csalán|ısırgan|gazna
+f25r	Coffea arabica	SteveD	1	low								
+f25r	Commiphora wightii	Velinska	1	low								
+f25r	Parietaria	ELV	1	low	parietaria|paritaria|vitriola|herba muralis|perdicium|helxine	parietaria|paritaria|vetriola|vitriuola	tag und nacht|glaskraut|sant peters krut	paritoire|parietaire|morella roquera	helxine|perdikion	hashishat al-zujaj		
+f25r	Thymus	Sherwood	1	low	thymus|timus|serpillum|serpyllum	timo|serpillo|sermollino|pepolino	quendel|quenel|thymian	thym|serpolet|farigola|ferigola	thymos|herpyllos	hasha|nammam		avishan|kekik|mateřídouška|dymián|macierzanka|tymian
+f25v	Plantago	ELV+Petersen;voynich.ninja	2	medium	plantago|plantago maior|arnoglossa|lingua agni|quinquenervia|lanceolata	piantaggine|piantagine|petacciuola|cinquenervi|lanciuola	wegerich|wegbreit	plantain|plantatge	arnoglosson	lisan al-hamal		jitrocel|babka|útifű|barhang
+f25v	Isatis tinctoria	Sherwood	1	low	isatis|glastum|guadum	guado|glasto	waid|weit	guede|pastel	isatis	nil|wasma	isatis	boryt|urzet
+f25v	Leontopodium	Petersen	1	low	leontopodium|pes leonis	pie di leone		pied de lion	leontopodion			
+f26r	Gnaphalium	Petersen	1	low								
+f26r	Hylotelephium telephium	voynich.ninja;JKP(agrees)	1	low	crassula|crassula maior|fabaria|telephium	fava grassa|crassula	fetthenne|wundkraut	orpin|reprise	telephion			
+f26r	Prunella vulgaris	Sherwood	1	low	brunella|prunella|consolida minor	brunella|consolida minore	braunelle|brunelle|gottheil	brunelle|petite consoude				
+f26r	Veronica austriaca	Velinska	1	low	veronica	veronica	ehrenpreis|erenbris	veronique				
+f26v	Lens culinaris	Sherwood	1	low	lens|lenticula	lenticchia|lente	linse|linsen	lentille|lentilha|llentia	phakos	adas	adashim|adasha	adas|mercimek|čočka|soczewica|lencse
+f26v	Verbena	Petersen	1	low	verbena|verbenaca|herba sacra|hierobotane|peristereon|columbina	verbena|vermena|verminaca|erba colombina	eisenkraut|isenkrut|isenhart	verveine|vervaine|berbena	peristereon|hiera botane	ray al-hamam		sporýš|železník|werbena|koszyszczko|vasfű
+f27r	Asarum europaeum	Petersen;Zandbergen	2	medium	asarum|asara baccara|baccara|vulgago	asaro|baccara|bacchera	haselwurz|haselwurtz	cabaret|asaret	asaron	asarun		asarun|kopytník|kopytnik
+f27r	Alliaria petiolata	Velinska	1	low								
+f27r	Centella asiatica	Mazars&Wiart;Velinska(agrees)	1	low								
+f27r	Colchicum autumnale	Bax	1	low	hermodactylus|colchicum|ephemerum	ermodattilo|colchico	zeitlose|zitlose|herbstzeitlose	hermodacte|hermodactyle|tue chien	kolchikon|ephemeron|hermodaktylos	surinjan		surinjan
+f27r	Datura	ELV	1	low								
+f27r	Spinacia oleracea	Sherwood	1	low	spinachia|spinargium|spinacia	spinaci|spinace	spinat|binetsch	espinoche|espinard|espinarc|espinac		isfanakh		esfenaj|aspanakh|ıspanak|špenát|szpinak
+f27v	Clematis vitalba	Velinska	1	low	clematis|vitalba|viticella|flammula	vitalba|clematide|viorna	waldrebe|lyne|liene	viorne|clematite|vidalba	klematis			
+f27v	Dianthus superbus	Sherwood	1	low	tunica	garofano|viola garofanata	nelke|negelin|grasblume	oeillet|clavell				
+f28r	Arisaema triphyllum	Velinska	1	low								
+f28r	Aristolochia	Sherwood	1	low	aristologia|aristolochia longa|aristolochia rotunda|malum terrae	aristologia|aristolochia|strologia	osterluzei|holwurz|hohlwurz|biberwurz	aristoloche|sarrasine	aristolocheia	zarawand		zaravand|podražec|kokornak
+f28r	Arum	Petersen	1	low	aron|arum|iarus|pes vituli|barba aaron|serpentaria minor	aro|gigaro|giaro|pan di serpe	aron|pfaffenpint|zehrwurz	arum|pied de veau|sarriassa	aron	luf	luf	luf
+f28r	Rumex	ELV	1	low	lapathum|rumex|acetosa|lapacium acutum	romice|lapazio|acetosa|rombice	ampfer|menwelwurz|grindwurz|sauerampfer	parelle|oseille|paradella	lapathon|oxalis	hummad		torshak|šťovík|szczaw|sóska
+f28v	Arnica	ELV	1	low								
+f28v	Jasminum angustifolium	Velinska	1	low								
+f28v	Rhododendron	Sherwood	1	low			alprose|alpenrose		rhododendron			
+f29r	Arctium lappa	ELV+Petersen;Velinska(agrees)	1	low	lappa|lappa maior|bardana|personata	bardana|lappola|lappa	klette|grosse klette	bardane|gleteron	arkeion|arktion	araqitun		lopuch|łopian|bojtorján
+f29r	Lactuca sativa	Sherwood	1	low	lactuca	lattuga|latuca	lattich|latich|lattuch	laitue|lachuga|lletuga	thridax	khass	hazeret|hasa	kahu|marul|locika|sałata|łoczyga|saláta
+f29r	Ptilostemon casabonae	Velinska	1	low	carduus|cardo	cardo	distel	chardon|cardon	akantha|skolymos	shawk		bodlák|oset
+f29v	Nigella sativa	Sherwood;Velinska(agrees);Bax(agrees)	1	low	nigella|git|gith|melanthium|ciminum nigrum	nigella|git|melantio	schwarzkümmel|swarzkumel	nielle|neele|niella	melanthion	shuniz|habba sawda	qetzah	siyah daneh|shuniz|çörek otu|černucha|czarnuszka
+f30r	Menyanthes trifoliata	ELV+Petersen	1	low	trifolium fibrinum|trifolium palustre	trifoglio fibrino	bitterklee|biberklee|fieberklee					
+f30r	Prunella vulgaris	Sherwood	1	low	brunella|prunella|consolida minor	brunella|consolida minore	braunelle|brunelle|gottheil	brunelle|petite consoude				
+f30v	Borago	Petersen	1	low	borago|borrago|buglossa|lingua bovis	borragine|borrana|boragine	borretsch|burretsch|borrich	bourrache|borrache|borratja|borratge	bouglosson	lisan al-thawr		gav zaban|brutnák|borak
+f30v	Cuscuta europaea	Sherwood	1	low	cuscuta|podagra lini|epithymum	cuscuta|epitimo	flachsseide|sidenkrut|filzkraut	cuscute|goutte de lin	epithymon	kushuth|aftimun		kashuth|aftimun
+f30v	Lithospermum	ELV	1	low	milium solis|granum solis|lithospermum	miglio del sole|migliasole	meerhirse|steinsame|steinhirse	gremil|mill del sol	lithospermon			
+f30v	Penthorum sedoides	Tucker&Talbert	1	low								
+f30v	Urtica membranacea	SteveD;Velinska(agrees)	1	low	urtica|urtica maior|acalife	ortica|ortiga	nessel|nezzel|brennnessel	ortie|ortiga	akalyphe|knide	qurrays|anjura	sirpad	kopřiva|pokrzywa|csalán|ısırgan|gazna
+f31r	Erigeron acris	Sherwood	1	low								
+f31r	Gossypium	Bax	1	low	bombax|bombix|cotum|gossipium	cotone|bambagia|bombace	baumwolle|boumwolle	coton|coto	bambakion|xylon	qutn	tzemer gefen	panba|pamuk|bavlna|bawełna|pamut
+f31r	Hyoscyamus	ELV+Petersen	1	low	iusquiamus|jusquiamus|hyoscyamus|cassilago|dens caballinus|symphoniaca|caniculata	giusquiamo|iusquiamo|dente cavallino	bilsenkraut|bilse|bilsen	jusquiame|hanebane	hyoskyamos	banj		bang|banotu|blín|lulek|szalej|beléndek
+f31v	Heracleum	Petersen	1	low	branca ursina|spondylium	branca orsina	bärenklau|berenklaw	berce|branche ursine	sphondylion			
+f31v	Hyoscyamus niger	Velinska	1	low	iusquiamus|jusquiamus|hyoscyamus|cassilago|dens caballinus|symphoniaca|caniculata	giusquiamo|iusquiamo|dente cavallino	bilsenkraut|bilse|bilsen	jusquiame|hanebane	hyoskyamos	banj		bang|banotu|blín|lulek|szalej|beléndek
+f31v	Valeriana	Sherwood	1	low	valeriana|fu|phu|amantilla|marinella	valeriana|fu	baldrian|denemarcha	valeriane	phou	fu		kozlík|kozłek
+f32r	Mentha	ELV+Petersen;O'Neill	2	medium	menta|mentastrum|sisymbrium|menta romana|balsamita	menta|mentastro	minze|münze|rossminze|bachminze	mente|menthe|menta	hedyosmon|minthe|kalaminthe	nana|fudanaj	minta	máta|mięta|menta|nane|pudina
+f32r	Prunella vulgaris	Petersen;voynich.ninja;JKP(agrees)	2	medium	brunella|prunella|consolida minor	brunella|consolida minore	braunelle|brunelle|gottheil	brunelle|petite consoude				
+f32r	Lantana camara	DanaScott;Velinska(agrees)	1	low								
+f32r	Ocimum campechianum	Tucker&Talbert	1	low								
+f32r	Veronica triphyllos	Sherwood	1	low	veronica	veronica	ehrenpreis|erenbris	veronique				
+f32v	Campanula	Petersen;Sherwood	2	medium	campanula|rapunculus|rapuntium	campanella|raperonzolo|raponzolo	glockenblume|rapunzel	raiponce|campanule				
+f32v	Ipomoea pubescens	Tucker&Talbert	1	low								
+f32v	Malva	ELV	1	low	malva|malva silvestris|althea|bismalva|malvaviscus	malva|malvavischio|altea	pappel|papele|bappel|ibisch|eibisch	mauve|malve|guimauve|malva	malache|althaia	khubbazi|khubbaza|khitmi	helmit	panirak|khatmi|ebegümeci|hatmi|sléz|ślaz|mályva
+f32v	Wahlenbergia hederacea	Velinska	1	low	campanula|rapunculus|rapuntium	campanella|raperonzolo|raponzolo	glockenblume|rapunzel	raiponce|campanule				
+f33r	Silene	Sherwood;Velinska	2	medium	behen album|papaver spumeum	been bianco						
+f33r	Mandragora	ELV	1	low	mandragora|mandragora mas|mandragora femina	mandragora|mandragola	alraun|alrune|alraune	mandragore|mandegloire|mandragora	mandragoras	yabruh|luffah|tuffah al-jinn	duda'im|yavruah	mardum giyah|mehr giyah|adamotu|mandragora|pokrzyk
+f33v	Psacalium peltigerum	Tucker&Talbert	1	low								
+f33v	Scabiosa	ELV+Petersen;Velinska(agrees)	1	low	scabiosa	scabiosa|scabbiosa	scabiose|grindkraut|apostemkraut	scabieuse				
+f33v	Tanacetum parthenium	Sherwood	1	low	matricaria|febrifuga|parthenium|amarella	matricale|amarella|marella	mutterkraut|metram|meter	matricaire|espargoute	parthenion	uqhuwan		
+f34r	Anemone hortensis	Sherwood	1	low	anemone|herba venti	anemone		anemone	anemone	shaqaiq al-numan		
+f34r	Astrantia	Velinska	1	low								
+f34r	Scabiosa	ELV+Petersen	1	low	scabiosa	scabiosa|scabbiosa	scabiose|grindkraut|apostemkraut	scabieuse				
+f34v	Eryngium	ELV	1	low	eryngium|iringus|yringus|centum capita	eringio|iringo|calcatreppola	mannstreu|manstrew	panicaut	eryngion	qirsanna		
+f34v	Lunaria annua	Sherwood;Velinska(agrees)	1	low	lunaria|lunaria maior	lunaria	mondviole	lunaire				
+f35r	Caryota urens	Velinska	1	low								
+f35r	Cichorium intybus	Sherwood	1	low	cichorea|cicorea|intybus|solsequium|sponsa solis|endivia	cicoria|cicorea|radicchio|endivia	wegwarte|wegwart|wegweis	cicoree|chicoree|cicoria|xicoira	kichorion|seris	hindiba	olesh	kasni|hindiba|čekanka|podróżnik|cykoria|katáng
+f35v	Quercus with Hedera	ELV+Petersen;Zandbergen;voynich.ninja;Velinska(agrees)	3	high	quercus|robur|glans|uva quercina|hedera|edera arborea	quercia|rovere|ghianda|edera|ellera	eiche|eich|ebheu|epheu	chesne|roure|ierre|lierre	drys|balanos|kissos	ballut|qissus|lablab	alon	dub|dąb|tölgy|meşe|balut
+f35v	Ribes nigrum	Sherwood	1	low								
+f36r	Geranium	ELV;SteveD;Velinska(agrees)	2	medium	geranium|gratia dei|pes columbinus|herba roberti|rostrum ciconiae|acus muscata	geranio|rostro di cicogna|pie colombino	storchschnabel|storkensnabel|gotsgnad|ruprechtskraut	bec de grue|herbe robert	geranion			
+f36r	Delphinium staphisagria	Sherwood	1	low	staphisagria|stafisagria|herba pedicularis	stafisagria|strafizzeca	läusekraut|stephanskörner	staphisaigre|estafisagre	staphis agria	zabib al-jabal|mawizaj		mawizak
+f36v	Alchemilla alpina	Velinska	1	low	alchimilla|pes leonis|leontopodium|stellaria	alchimilla|pie di leone|stellaria	sinau|sinnau|frauenmantel|unser frauen mantel	pied de lion				
+f36v	Cannabis	ELV	1	low	canabis|canapus|cannabus	canapa|canape|canevo	hanf|hanif	chanvre|chenevis|canebe|cànem	kannabis	qinnab|shahdanaj	qanbus	konopě|konopie|kender|kenevir|shahdanah
+f36v	Dorstenia contrajerva	Tucker&Talbert	1	low								
+f36v	Lamium amplexicaule	Sherwood	1	low								
+f37r	Chenopodium capitatum	Velinska	1	low	blitum|atriplex silvestris	blito						
+f37r	Mentha longifolia	Sherwood	1	low	menta|mentastrum|sisymbrium|menta romana|balsamita	menta|mentastro	minze|münze|rossminze|bachminze	mente|menthe|menta	hedyosmon|minthe|kalaminthe	nana|fudanaj	minta	máta|mięta|menta|nane|pudina
+f37r	Sambucus ebulus	ELV	1	low	sambucus|ebulus|actis	sambuco|ebbio|ebulo	holunder|holder|attich	sureau|seu|hieble|sauc	akte|chamaiakte	khaman		bez|chebdí|hebd|bodza
+f37r	Valeriana	Petersen	1	low	valeriana|fu|phu|amantilla|marinella	valeriana|fu	baldrian|denemarcha	valeriane	phou	fu		kozlík|kozłek
+f37v	Emilia fosbergii	Sherwood	1	low								
+f38r	Etlingera elatior	Velinska	1	low								
+f38v	Cynara	ELV	1	low	cinara|carduus domesticus|scolymus	carciofo|cardone|articiocco	artischocke|strobildorn|welschdistel	artichaut|cardon|carxofa	kinara|skolymos	kharshuf|harshaf		kangar|enginar
+f38v	Euphorbia myrsinites	Sherwood	1	low	tithymalus|esula|lactaria	titimalo|titimaglio|esula	wolfsmilch|wolfsmilich	tithymale|espurge|lleteresa	tithymalos	yattu|shubrum		
+f38v	Lactuca	Petersen	1	low	lactuca	lattuga|latuca	lattich|latich|lattuch	laitue|lachuga|lletuga	thridax	khass	hazeret|hasa	kahu|marul|locika|sałata|łoczyga|saláta
+f39r	Colchicum	ELV	1	low	hermodactylus|colchicum|ephemerum	ermodattilo|colchico	zeitlose|zitlose|herbstzeitlose	hermodacte|hermodactyle|tue chien	kolchikon|ephemeron|hermodaktylos	surinjan		surinjan
+f39r	Erythronium dens-canis	SteveD;Velinska(agrees)	1	low								
+f39v	Primula	ELV	1	low	primula veris|herba paralysis|herba sancti petri|arthetica	primavera|fior di primavera|primola	himmelschlüssel|schlüsselblume|slüzzelbluome	primerole|primevere|coucou				
+f40r	Erodium malacoides	Sherwood	1	low	geranium|gratia dei|pes columbinus|herba roberti|rostrum ciconiae|acus muscata	geranio|rostro di cicogna|pie colombino	storchschnabel|storkensnabel|gotsgnad|ruprechtskraut	bec de grue|herbe robert	geranion			
+f40r	Primula	ELV	1	low	primula veris|herba paralysis|herba sancti petri|arthetica	primavera|fior di primavera|primola	himmelschlüssel|schlüsselblume|slüzzelbluome	primerole|primevere|coucou				
+f40v	Celosia cristata	Velinska	1	low	amaranthus|blitum|flos amoris	amaranto|blito|fiorvelluto	tausendschön|meier	amarante|blette|passevelours	amarantos|bliton			
+f40v	Crocus vernus	Sherwood	1	low	crocus|crocus hortensis|safranum	zafferano|croco|gruogo	safran|saffran	safran|safra	krokos	zafaran|kurkum	karkom	zafaran|safran|šafrán|szafran|sáfrány
+f40v	Helianthus tuberosus	Petersen	1	low								
+f41r	Agrimonia eupatoria	SteveD	1	low	agrimonia|eupatorium|ferraria minor	agrimonia|acrimonia	odermennig|odermenig|agermeng	aigremoine|agrimoine|agrimonia	eupatorion	ghafith		ghafit|řepík|rzepik
+f41r	Anethum graveolens	Velinska	1	low	anethum|anetum	aneto|anito	dill|tille|dille	aneth|anet	anethon	shibitt	shevet	shevid|dereotu|kopr|koper|kapor
+f41r	Carduus	ELV+Petersen	1	low	carduus|cardo	cardo	distel	chardon|cardon	akantha|skolymos	shawk		bodlák|oset
+f41r	Origanum vulgare	Sherwood	1	low	origanum	origano|regamo	dost|doste|wolgemut	origan|marjolaine sauvage|orenga	origanon|origanos	satar|zatar		dobromysl|lebiodka
+f41v	Coriandrum sativum	Sherwood;Bax(agrees)	1	low	coriandrum|coliandrum	coriandro|coriandolo|curiandolo	koriander|coliander	coriandre|coliandre|celiandre	korion|koriannon	kuzbara|kuzbura	gad|kusbar	gishniz|kişniş|koriandr|kolendra|koriander
+f41v	Daucus	ELV	1	low	daucus|pastinaca|baucia	carota|pastinaca	möhre|morhe|morchen	carotte|pastenade|pastanaga|pastenaga	daukos|staphylinos	jazar|dawqu		zardak|gazar|havuç|mrkev|marchew
+f41v	Petasites frigidus	SteveD;Velinska(agrees)	1	low	tussilago|ungula caballina|farfara|petasites|bechion	farfara|farfaro|farfaraccio|unghia cavallina	huflattich|huoflatich|pestilenzwurz|rosshub	pas d'asne	bechion|petasites			podběl|devětsil|podbiał
+f42r	Arum	Petersen;SteveD	2	medium	aron|arum|iarus|pes vituli|barba aaron|serpentaria minor	aro|gigaro|giaro|pan di serpe	aron|pfaffenpint|zehrwurz	arum|pied de veau|sarriassa	aron	luf	luf	luf
+f42r	Fragaria vesca	Velinska	1	low	fragaria|fraga	fragola|fragaria|fraga	erdbeere|erper|erdber	fraisier|fraise|fraga|maduixa				jahoda|poziomka|eper
+f42r	Ranunculus	ELV	1	low	ranunculus|pes corvi|apium risus|flammula	ranuncolo|pie corvino	hahnenfuss|hanenfuoz	renoncule|bassinet	batrachion	kabikaj		kabikaj
+f42v	Aquilegia vulgaris	ELV;Sherwood	2	medium	aquilegia|aquileia|columbina	aquilegia|aquilina	akelei|aglei|ageley	ancolie				orlíček|orlik
+f42v	Calathea	Tucker&Talbert	1	low								
+f42v	Centaurea solstitialis	Velinska	1	low	centaurea|centaurea maior|iacea|iacea nigra|cyanus	centaurea|centaurea maggiore|fiordaliso|ciano	kornblume|tusentgulden	centauree|centoire|bleuet|blavet	kentaurion|kentaureion|kyanos	qanturiyun		kantaron|chrpa|chaber
+f42v	Ranunculus	Petersen	1	low	ranunculus|pes corvi|apium risus|flammula	ranuncolo|pie corvino	hahnenfuss|hanenfuoz	renoncule|bassinet	batrachion	kabikaj		kabikaj
+f43r	Cupressus	Velinska	1	low	cupressus|cypressus	cipresso|arcipresso	zypresse|cipresse	cypres|cipres|xiprer	kyparissos	sarw	berosh	sarv|servi|cypřiš|cyprys
+f43r	Gnaphalium	Petersen	1	low								
+f43r	Stellaria media	Sherwood	1	low								
+f43v	Dipsacus fullonum	voynich.ninja;Velinska	2	medium	virga pastoris|dipsacus|labrum veneris|cardo fullonum	cardo|scardaccione|dissaco|verga di pastore	karde|karten|weberkarde|kartendistel	chardon a foulon|cardon|verge a pasteur	dipsakos			štětka|szczeć
+f43v	Bistorta officinalis	ELV+Petersen	1	low	bistorta|serpentaria|colubrina	bistorta	natterwurz|naterwurtz|schlangenwurz	bistorte				
+f43v	Elytrigia repens	Sherwood	1	low								
+f43v	Lunaria	Zandbergen	1	low	lunaria|lunaria maior	lunaria	mondviole	lunaire				
+f44r	Mandragora officinarum	Sherwood	1	low	mandragora|mandragora mas|mandragora femina	mandragora|mandragola	alraun|alrune|alraune	mandragore|mandegloire|mandragora	mandragoras	yabruh|luffah|tuffah al-jinn	duda'im|yavruah	mardum giyah|mehr giyah|adamotu|mandragora|pokrzyk
+f44r	Veratrum	ELV+Petersen	1	low	elleborus albus|veratrum	elleboro bianco|veratro	weisse nieswurz|germer|hemer	ellebore blanc|varaire|veraire	helleboros leukos	kharbaq abyad		kýchavice|ciemierzyca
+f44v	Apium graveolens	Sherwood	1	low	apium|apium domesticum|selinum	appio|apio|sedano	eppich|epf|epich	ache|api	selinon	karafs	karpas	karafs|kereviz|miřík|opich|zeller
+f45r	Atriplex hortensis	Sherwood	1	low	atriplex|atriplex hortensis|chrysolachanon	atriplice|atrepice|trepice	melde|melte|milte	arroche|arrace|armol|armoll	atraphaxys|chrysolachanon	qataf|sarmaq		sarmaq|lebeda|łoboda|laboda
+f45r	Glycyrrhiza	ELV	1	low	liquiritia|glycyrrhiza|dulcis radix	liquirizia|regolizia|rigolizia	süssholz|suzholz|lackritze	reglisse|recolice|regalecia|regalèssia	glykyrrhiza	sus|irq al-sus	shush	shirin bayan|meyan|lékořice|sladké dřevo|lukrecja|édesgyökér
+f45r	Salvia cacaliifolia	Tucker&Talbert	1	low								
+f45v	Hyptis albida	Tucker&Talbert	1	low								
+f45v	Lavandula angustifolia	Sherwood	1	low	lavandula|lavendula|spica|pseudonardus	lavanda|spigo|spighetta	lavendel|lavander|spik	lavande|espic|espigol		khuzama		
+f45v	Teucrium chamaedrys	ELV+Petersen	1	low	chamaedrys|camedreos|quercula minor|trixago	camedrio|querciola|calamandrea	gamander|gamenderlin	germandree|gamandree	chamaidrys	kamadriyus		kamadriyus
+f46r	Leucanthemum vulgare	Sherwood	1	low								
+f46r	Vincetoxicum	ELV+Petersen	1	low	vincetoxicum|asclepias|hirundinaria	vincetossico|asclepiade	schwalbenwurz|swalwenwurz	dompte-venin	asklepias			
+f46v	Anchusa	Petersen	1	low	buglossa|anchusa|lingua bovis	buglossa|lingua di bue	ochsenzunge|ochsenzung	buglosse|langue de boeuf	anchousa|bouglosson	lisan al-thawr|shinjar		gav zaban
+f46v	Inula conyza	Sherwood	1	low								
+f46v	Tanacetum balsamita	Velinska	1	low	balsamita|costus hortensis|menta sarracenica|herba sanctae mariae	erba di santa maria|menta greca|balsamita	frauenminze|balsamkraut|frauenmüntz	coq|herbe au coq|menthe coq				
+f47r	Sempervivum tectorum	Sherwood	1	low	sempervivum|semperviva|barba iovis|aizoon	semprevivo|sopravvivolo|barba di giove	hauswurz|huswurz|donnerbart	joubarbe	aeizoon	hayy al-alam		netřesk
+f47v	Doronicum pardalianches	Petersen;Holm	2	medium	doronicum|doronicum romanum	doronico	gemswurz			darunaj		darunak
+f47v	Anchusa	ELV	1	low	buglossa|anchusa|lingua bovis	buglossa|lingua di bue	ochsenzunge|ochsenzung	buglosse|langue de boeuf	anchousa|bouglosson	lisan al-thawr|shinjar		gav zaban
+f47v	Pulmonaria officinalis	Sherwood	1	low	pulmonaria	polmonaria	lungenkraut|lungenkrut	pulmonaire				
+f48r	Adonis vernalis	Sherwood	1	low								
+f48r	Hyoscyamus	ELV	1	low	iusquiamus|jusquiamus|hyoscyamus|cassilago|dens caballinus|symphoniaca|caniculata	giusquiamo|iusquiamo|dente cavallino	bilsenkraut|bilse|bilsen	jusquiame|hanebane	hyoskyamos	banj		bang|banotu|blín|lulek|szalej|beléndek
+f48v	Geum	ELV	1	low								
+f48v	Ruta graveolens	Sherwood	1	low	ruta|ruta hortensis|piganum	ruta|ruda	raute|rute|weinraute	rue|ruda	peganon	sadhab	pegam	sodab|sedef otu|routa|ruta
+f49r	Convolvulus scammonia	ELV+Petersen	1	low	scamonea|scammonia|diagridium	scamonea|scammonea	scamonie	escamonee|scamonee|escamonea	skammonia	saqmuniya|mahmuda		saqmuniya|mahmuda|mahmude
+f49r	Cuscuta	voynich.ninja;JKP(agrees)	1	low	cuscuta|podagra lini|epithymum	cuscuta|epitimo	flachsseide|sidenkrut|filzkraut	cuscute|goutte de lin	epithymon	kushuth|aftimun		kashuth|aftimun
+f49r	Dioscorea communis	Holm	1	low	tamus|vitis nigra|brionia nigra|sigillum sanctae mariae	tamaro|vite nera|brionia nera	schmerwurz	seel nostre dame	ampelos melaina|bryonia melaina	fashirshin		
+f49r	Nymphaea caerulea	Sherwood	1	low	nenufar|nymphaea	nenufaro|ninfea	seeblume|seblume	nenufar|nenuphar	nymphaia	nilufar|ninufar		nilufar|leknín
+f49v	Cyclamen	Holm	1	low	cyclamen|panis porcinus|malum terrae|artanita	ciclamino|pan porcino|artanita	schweinbrot|sweinbrot|erdapfel	pain de pourceau|cyclamen|pa porci	kyklaminos	bakhur maryam|artanitha		brambořík|svinský chléb
+f49v	Lunaria	ELV+Petersen	1	low	lunaria|lunaria maior	lunaria	mondviole	lunaire				
+f50r	Astrantia major	Sherwood	1	low								
+f50v	Gentiana	Sherwood	1	low	gentiana|genciana	genziana	enzian|entian|bitterwurz	gentiane|genciana	gentiane	jantiyana		jantiyana|hořec|goryczka
+f50v	Phyteuma	Velinska	1	low								
+f51r	Cakile maritima	Sherwood	1	low								
+f51r	Mandragora	Manley	1	low	mandragora|mandragora mas|mandragora femina	mandragora|mandragola	alraun|alrune|alraune	mandragore|mandegloire|mandragora	mandragoras	yabruh|luffah|tuffah al-jinn	duda'im|yavruah	mardum giyah|mehr giyah|adamotu|mandragora|pokrzyk
+f51v	Salvia officinalis	Sherwood	1	low	salvia|elelisphacos|lilifagus	salvia	salbei|salbey|selve	sauge|salvia	elelisphakon			šalvěj|szałwia|zsálya
+f51v	Symphytum	ELV	1	low	consolida maior|symphytum	consolida maggiore|sinfito	beinwell|wallwurz|walwurz|schwarzwurz	consoude|consolde|consolda	symphyton			kostival|żywokost|nadálytő
+f51v	Verbascum	Petersen	1	low	tapsus barbatus|verbascum|flosmus|candela regis	tasso barbasso|verbasco	königskerze|wullkraut|wullena	bouillon blanc|molene|moleine	phlomos	busir		busir|divizna|dziewanna|ökörfarkkóró
+f52r	Anemone coronaria	Sherwood	1	low	anemone|herba venti	anemone		anemone	anemone	shaqaiq al-numan		
+f52r	Aristolochia	ELV	1	low	aristologia|aristolochia longa|aristolochia rotunda|malum terrae	aristologia|aristolochia|strologia	osterluzei|holwurz|hohlwurz|biberwurz	aristoloche|sarrasine	aristolocheia	zarawand		zaravand|podražec|kokornak
+f52v	Acanthus	ELV	1	low	acanthus|branca ursina	acanto|branca orsina	bärenklau|berenclaw	acanthe|branche ursine|branca ursina	akanthos			
+f52v	Heliotropium europaeum	Velinska	1	low	heliotropium|verrucaria|solsequium|mirasol	eliotropio|verrucaria|girasole	sonnenwende|warzenkraut	tournesol|heliotrope|verrucaire	heliotropion			
+f52v	Matteuccia struthiopteris	JKP	1	low								
+f52v	Polystichum setiferum	Sherwood	1	low								
+f53r	Achillea ptarmica	Sherwood	1	low								
+f53r	Anchusa	Velinska	1	low	buglossa|anchusa|lingua bovis	buglossa|lingua di bue	ochsenzunge|ochsenzung	buglosse|langue de boeuf	anchousa|bouglosson	lisan al-thawr|shinjar		gav zaban
+f53r	Inula helenium	ELV+Petersen	1	low	enula|enula campana|helenium	enula|enola campana|ella	alant|alantwurz	aunee|eaune|enule campane	helenion	rasan		rasan|oman
+f53v	Hieracium	Petersen;Sherwood	2	medium	hieracium|pilosella|auricula muris	pelosella|pilosella	habichtskraut|mausöhrlein	piloselle|oreille de souris	hierakion			
+f53v	Epilobium	Velinska	1	low								
+f54r	Cirsium	ELV+Petersen;Sherwood	2	medium	carduus|cardo	cardo	distel	chardon|cardon	akantha|skolymos	shawk		bodlák|oset
+f54v	Perovskia atriplicifolia	Sherwood	1	low								
+f55r	Aquilegia atrata	Velinska	1	low	aquilegia|aquileia|columbina	aquilegia|aquilina	akelei|aglei|ageley	ancolie				orlíček|orlik
+f55r	Fumaria officinalis	Sherwood	1	low	fumus terrae|fumaria|capnos	fumosterno|fummosterno|fumaria	erdrauch|ertrouch|taubenkropf	fumeterre|fumterra	kapnos	shahtaraj		shahtara|şahtere|zemědým
+f55v	Allium ursinum	Velinska	1	low	allium ursinum	aglio orsino	bärlauch|ramser	ail des ours				
+f55v	Brassica oleracea	Sherwood	1	low	brassica|caulis|caules	cavolo|verza|cavolfiore	kohl|kol|köl	chou|caul|col	krambe	kurunb	keruv	karam|kalam|lahana|zelí|kapusta|káposzta
+f56r	Borago	ELV+Petersen	1	low	borago|borrago|buglossa|lingua bovis	borragine|borrana|boragine	borretsch|burretsch|borrich	bourrache|borrache|borratja|borratge	bouglosson	lisan al-thawr		gav zaban|brutnák|borak
+f56r	Drosera	Sherwood	1	low	ros solis|rorella		sonnentau	rossolis				
+f56r	Phacelia campanularia	Tucker&Talbert	1	low								
+f56v	Aristolochia	ELV	1	low	aristologia|aristolochia longa|aristolochia rotunda|malum terrae	aristologia|aristolochia|strologia	osterluzei|holwurz|hohlwurz|biberwurz	aristoloche|sarrasine	aristolocheia	zarawand		zaravand|podražec|kokornak
+f56v	Cycas revoluta	Sherwood	1	low								
+f57r	Geranium	ELV	1	low	geranium|gratia dei|pes columbinus|herba roberti|rostrum ciconiae|acus muscata	geranio|rostro di cicogna|pie colombino	storchschnabel|storkensnabel|gotsgnad|ruprechtskraut	bec de grue|herbe robert	geranion			
+f57r	Sherardia arvensis	Sherwood	1	low								
+f65r	Alchemilla vulgaris	Sherwood	1	low	alchimilla|pes leonis|leontopodium|stellaria	alchimilla|pie di leone|stellaria	sinau|sinnau|frauenmantel|unser frauen mantel	pied de lion				
+f65r	Comarum palustre	Velinska	1	low								
+f65r	Filipendula vulgaris	Petersen	1	low	filipendula|oenanthe	filipendola	filipendel|roter steinbrech	filipendule				
+f65r	Geranium	ELV	1	low	geranium|gratia dei|pes columbinus|herba roberti|rostrum ciconiae|acus muscata	geranio|rostro di cicogna|pie colombino	storchschnabel|storkensnabel|gotsgnad|ruprechtskraut	bec de grue|herbe robert	geranion			
+f65r	Valeriana albonervata	Tucker&Talbert	1	low								
+f65v	Matricaria chamomilla	ELV+Petersen;voynich.ninja	2	medium	camomilla|chamaemelum|anthemis	camomilla|camamilla	kamille|camillen|gamillen	camomille|camamille|camamilla	chamaimelon|anthemis	babunaj	babunag	babuna|papatya|heřmánek|rmen|rumianek|székfű
+f65v	Centaurea cyanus	Sherwood	1	low	centaurea|centaurea maior|iacea|iacea nigra|cyanus	centaurea|centaurea maggiore|fiordaliso|ciano	kornblume|tusentgulden	centauree|centoire|bleuet|blavet	kentaurion|kentaureion|kyanos	qanturiyun		kantaron|chrpa|chaber
+f65v	Scandix pecten-veneris	Velinska	1	low								
+f65v	Tragopogon	JKP	1	low	barba hirci|barba hircina|tragopogon	barba di becco|sassefrica	bocksbart	barbe de bouc|salsifis	tragopogon			
+f66v	Aristolochia	ELV	1	low	aristologia|aristolochia longa|aristolochia rotunda|malum terrae	aristologia|aristolochia|strologia	osterluzei|holwurz|hohlwurz|biberwurz	aristoloche|sarrasine	aristolocheia	zarawand		zaravand|podražec|kokornak
+f66v	Primula	Petersen	1	low	primula veris|herba paralysis|herba sancti petri|arthetica	primavera|fior di primavera|primola	himmelschlüssel|schlüsselblume|slüzzelbluome	primerole|primevere|coucou				
+f66v	Satureja montana	Sherwood	1	low	satureia|thymbra	santoreggia|savoreggia|peverella	saturei|bohnenkraut	sarriette|sadree|sajolida|sadreia	thymbra			saturejka|cząber
+f87r	Satureja hortensis	Sherwood	1	low	satureia|thymbra	santoreggia|savoreggia|peverella	saturei|bohnenkraut	sarriette|sadree|sajolida|sadreia	thymbra			saturejka|cząber
+f87v	Primula	Petersen;Sherwood;JKP;Velinska(agrees)	3	high	primula veris|herba paralysis|herba sancti petri|arthetica	primavera|fior di primavera|primola	himmelschlüssel|schlüsselblume|slüzzelbluome	primerole|primevere|coucou				
+f87v	Bellis perennis	Velinska;JKP	2	medium	bellis|consolida minor|primula veris	margherita|pratolina|primo fiore	masslieben|zeitlose|gensblume	marguerite|pasquerette				sedmikráska|stokrotka
+f87v	Pedicularis	Sherwood	1	low								
+f87v	Pistacia lentiscus	Velinska	1	low	lentiscus|mastix	lentisco|lentischio|mastice	mastixbaum	lentisque|mastic|llentiscle	schinos|mastiche	mastaka|daru		mastaki|sakız
+f87v	Tanacetum vulgare	Petersen	1	low	tanacetum|athanasia|tanazita	tanaceto|atanasia	rainfarn|reinfan|reinefane	tanaisie|tanesie|athanasie				vratič|wrotycz
+f90r1	Papaver somniferum	ELV+Petersen;Holm	2	medium	papaver|papaver album|papaver nigrum|opium|miconium	papavero|papavaro	mohn|magsame|mahen	pavot|papaver|cascall	mekon	khashkhash	pereg	khashkhash|haşhaş|mák|mak
+f90r2	Artemisia absinthium	Petersen	1	low	absinthium|absinthium ponticum|centonica	assenzio|assenzo|ascenzo	wermut|wermuot|wormet	aluisne|absinthe|aloine|donzell|aussent	apsinthion	afsantin	la'anah	afsantin|pelin|pelyněk|piołun|üröm
+f93r	Helianthus annuus	O'Neill;Tucker&Talbert	2	medium								
+f93r	Cynara cardunculus	Sherwood	1	low	cinara|carduus domesticus|scolymus	carciofo|cardone|articiocco	artischocke|strobildorn|welschdistel	artichaut|cardon|carxofa	kinara|skolymos	kharshuf|harshaf		kangar|enginar
+f93r	Helichrysum arenarium	Velinska	1	low								
+f93v	Lupinus	Sherwood	1	low	lupinus	lupino	feigbohne|wolfsbohne|vicbone	lupin|llobí	thermos	turmus	turmus	vlčí bob|łubin
+f93v	Manihot rubricaulis	Tucker&Talbert	1	low								
+f94r	Botrychium lunaria	Petersen;Sherwood;DanaScott;Velinska(agrees)	3	high	lunaria|lunaria minor|lunaria botrytis	lunaria	mondraute|monkraut|mondkraut	lunaire				
+f95v1	Artemisia absinthium	Petersen	1	low	absinthium|absinthium ponticum|centonica	assenzio|assenzo|ascenzo	wermut|wermuot|wormet	aluisne|absinthe|aloine|donzell|aussent	apsinthion	afsantin	la'anah	afsantin|pelin|pelyněk|piołun|üröm
+f95v2	Actaea	ELV+Petersen	1	low	christophoriana|herba sancti christophori		christophskraut|christoffelskraut	herbe saint christophe				
+f96r	Angelica archangelica	Sherwood	1	low	angelica|archangelica	angelica	angelika|engelwurz|brustwurz	angelique				
+f96r	Dipsacus	O'Neill	1	low	virga pastoris|dipsacus|labrum veneris|cardo fullonum	cardo|scardaccione|dissaco|verga di pastore	karde|karten|weberkarde|kartendistel	chardon a foulon|cardon|verge a pasteur	dipsakos			štětka|szczeć
+f96v	Chenopodium bonus-henricus	Petersen;DanaScott;O'Donovan;Velinska(agrees)	3	high	bonus henricus|tota bona	buon enrico|tutta buona	guter heinrich|schmerbel	bon henri|toute bonne				
+f96v	Dioscorea	Sherwood;Tucker&Talbert	2	medium	tamus|vitis nigra|brionia nigra|sigillum sanctae mariae	tamaro|vite nera|brionia nera	schmerwurz	seel nostre dame	ampelos melaina|bryonia melaina	fashirshin		

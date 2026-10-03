@@ -1,0 +1,41 @@
+# f58v: recepty, ruka 3, arch H2
+
+f58v.1: [tol](Popisek f67r2.56, u hvězdy.) shokchy [opaiin](Popisek f73r.19, u postavy v zodiaku; a 1 dalších.) [opaiin](Popisek f73r.19, u postavy v zodiaku; a 1 dalších.) chofaly ypar [ypal](Popisek f73v.32, u postavy v zodiaku; a 1 dalších.) [opal](Popisek f72v3.30, u postavy v zodiaku; a 1 dalších.) [opaldaiin](Popisek f89v1.24, u kusu rostliny.)
+f58v.2: [dair](Popisek f69r.14, popisek; a 1 dalších.) or chhaiin tair y qotalody s aiin [okeody](Popisek f72v2.15, u postavy v zodiaku; a 4 dalších.) qotair ar alor orky
+f58v.3: todal qotain qokeol [okey](Popisek f72v3.5, u postavy v zodiaku.) qokalchal [daly](Popisek fRos.37, popisek.) ar [aim](Popisek f72v2.5, u postavy v zodiaku.)
+f58v.4: or aiin [okair](Popisek f69r.15, popisek.) y [dair](Popisek f69r.14, popisek; a 1 dalších.) al [qokal](Popisek f66r.13, popisek; a 2 dalších.) qokaiin qokaly [okar](Popisek f67r2.3, popisek; a 4 dalších.) olkaly [okal](Popisek f67r2.22, popisek; a 6 dalších.)
+f58v.5: faiir ofas ar qotaiin sholy qotaiin yqokaly [okal](Popisek f67r2.22, popisek; a 6 dalších.) qokaly [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.)
+f58v.6: qokair ar [aly](Popisek f71v.9, u postavy v zodiaku.) shor [daiin](Popisek f66r.82, popisek; a 4 dalších.) choly [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) ykaiin org fchey [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
+f58v.7: y [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokeey qokar lchedy qokalor sheols oteor aiin cheky
+f58v.8: taiin ckhey [daldy](Popisek f75v.22, u postavy; a 1 dalších.) qokair alar [ytal](Popisek f69r.10, popisek; a 1 dalších.) aiin [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) ykaiin [ykaly](Popisek f66r.10, popisek; a 1 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f58v.9: salal qolaiin chockhey tcholy qokaiin qokaiinos orcheey olaly
+f58v.10: ykair shey key ctholy qotalom qokals qokaiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) [okaldy](Popisek f72r2.27, u postavy v zodiaku; a 2 dalších.) [ory](Popisek f72r3.18, u postavy v zodiaku; a 1 dalších.)
+f58v.11: tchol [shol](Popisek f89r2.10, u kusu rostliny.) tor qokair or y ykaiin dory okaiir chodaiin otals
+f58v.12: oreeey cheekey cheal qokey chedal dy tolair [opchey](Popisek f70v1.3, u postavy v zodiaku.) poaly cfhy
+f58v.13: qoeear alkeain [ytal](Popisek f69r.10, popisek; a 1 dalších.) [chos](Popisek f100v.13, u kusu rostliny.) alor [okal](Popisek f67r2.22, popisek; a 6 dalších.) chcthy tal ckhhy [kar](Popisek f73r.31, u postavy v zodiaku.)
+f58v.14: [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) [air](Popisek f66r.26, popisek; a 4 dalších.) alor [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) oeear sho qotal [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) tal ar [tar](Popisek f70v1.2, u postavy v zodiaku.) aropam
+f58v.15: qot oiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) [aral](Popisek f72r3.32, u postavy v zodiaku.) s [air](Popisek f66r.26, popisek; a 4 dalších.) qoal talchos [okal](Popisek f67r2.22, popisek; a 6 dalších.) cho ytam [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f58v.16: ykam qokair [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.) [qokal](Popisek f66r.13, popisek; a 2 dalších.) chaly cheockhey olaly taldar al
+f58v.17: [daiin](Popisek f66r.82, popisek; a 4 dalších.) alal [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) qokar [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) chodol qokeal cheol [chos](Popisek f100v.13, u kusu rostliny.) okeeam
+f58v.18: taiin chal sheal qockhy [dar](Popisek f67v1.4, popisek; a 4 dalších.) aiin ockhey qokeey qoaiin [aral](Popisek f72r3.32, u postavy v zodiaku.)
+f58v.19: [okain](Popisek f67r2.28, popisek; a 3 dalších.) chokal sheoldy qokor olkam cheol [dar](Popisek f67v1.4, popisek; a 4 dalších.) chokeey [okalchy](Popisek f82v.40, u postavy.)
+f58v.20: tolain ar ykeain qokeey [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) ar chhty chkalarol
+f58v.21: olain olalor [odaiin](Popisek f68r2.9, u hvězdy.) qetair [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [qokal](Popisek f66r.13, popisek; a 2 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) [otam](Popisek f72r2.29, u postavy v zodiaku.)
+f58v.22: [okar](Popisek f67r2.3, popisek; a 4 dalších.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) shekealy
+f58v.23: pchshy sheoltey shopalchedy sheolkeal qokar aldaiin qokalar [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f58v.24: [qokal](Popisek f66r.13, popisek; a 2 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [qokal](Popisek f66r.13, popisek; a 2 dalších.) cham qokalcheal [okor](Popisek f82r.34, u postavy; a 2 dalších.) [air](Popisek f66r.26, popisek; a 4 dalších.) [ain](Popisek fRos.3, popisek; a 1 dalších.) ar als [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.) [daly](Popisek fRos.37, popisek.)
+f58v.25: qotain [okeor](Popisek f73v.10, u postavy v zodiaku.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) qokeol [okeoly](Popisek f70v2.18, u postavy v zodiaku; a 2 dalších.) qokaly qokair or tas ykal
+f58v.26: [ykaly](Popisek f66r.10, popisek; a 1 dalších.) [qokal](Popisek f66r.13, popisek; a 2 dalších.) ol al qokeos [okal](Popisek f67r2.22, popisek; a 6 dalších.) ar [okos](Popisek f68r3.13, u hvězdy; a 1 dalších.) al [shekar](Popisek f84r.2, u postavy.) qokair [alam](Popisek f65r.1, u rostliny.)
+f58v.27: qokar s aiin al y qokchedy qoekaly [odaiin](Popisek f68r2.9, u hvězdy.) qokar [char](Popisek f69r.9, popisek; a 3 dalších.) alaiinom
+f58v.28: ycheockhy [okey](Popisek f72v3.5, u postavy v zodiaku.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) [otaly](Popisek f70v2.15, u postavy v zodiaku; a 8 dalších.) [okaldy](Popisek f72r2.27, u postavy v zodiaku; a 2 dalších.) [okeor](Popisek f73v.10, u postavy v zodiaku.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.)
+f58v.29: polal keeo o leeckhey dalar [ykeeody](Popisek f73v.18, u postavy v zodiaku.) choar ckhar yfair [alam](Popisek f65r.1, u rostliny.)
+f58v.30: [daiin](Popisek f66r.82, popisek; a 4 dalších.) sheoikhy [ykey](Popisek f73v.28, u postavy v zodiaku; a 1 dalších.) sheky [qokal](Popisek f66r.13, popisek; a 2 dalších.) qokeey [okain](Popisek f67r2.28, popisek; a 3 dalších.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) ol [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f58v.31: tcheor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [kar](Popisek f73r.31, u postavy v zodiaku.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) qokeey [qokal](Popisek f66r.13, popisek; a 2 dalších.) [shol](Popisek f89r2.10, u kusu rostliny.) qokain ar oetalchg
+f58v.32: psheey qoty qokar qokey ky [ykar](Popisek f67r2.9, popisek.) cheal [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) kol olchedy
+f58v.33: qoair [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ar [chey](Popisek f69r.8, popisek.)
+f58v.34: [tol](Popisek f67r2.56, u hvězdy.) sheo keo ar qofcheal [dar](Popisek f67v1.4, popisek; a 4 dalších.) aiphey opchal shockhy [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.)
+f58v.35: [daiin](Popisek f66r.82, popisek; a 4 dalších.) [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) [chey](Popisek f69r.8, popisek.) [okeey](Popisek f69r.8, popisek; a 5 dalších.) qokeeos olar sheo [daly](Popisek fRos.37, popisek.) dalychs
+f58v.36: tcheody [okeor](Popisek f73v.10, u postavy v zodiaku.) [ockhy](Popisek f68r1.21, u hvězdy.) [qokal](Popisek f66r.13, popisek; a 2 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) shokey qokeey dalar
+f58v.37: olkeey [okar](Popisek f67r2.3, popisek; a 4 dalších.) ar [choky](Popisek f99r.23, u kusu rostliny.) [otair](Popisek f72r2.14, u postavy v zodiaku; a 1 dalších.) [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) chokey cheeky dalar
+f58v.38: [ykeeody](Popisek f73v.18, u postavy v zodiaku.) qokar qoky keey qokol [okal](Popisek f67r2.22, popisek; a 6 dalších.) [okor](Popisek f82r.34, u postavy; a 2 dalších.) cheky sydy
+f58v.39: oshar qokain [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.) shear cher sarols

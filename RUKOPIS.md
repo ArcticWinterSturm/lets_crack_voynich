@@ -1,0 +1,156 @@
+# Rukopis, písmo a přepis
+
+Pro čtenáře, kteří Voynichův rukopis neznají: co to je, odkud se vzal, jak vypadá jeho písmo a jak se z něj dělá text, se kterým se dá počítat. Historické údaje v téhle kapitole jsou z literatury, v projektu jsme je neověřovali; naše vlastní měření začínají až v `VLASTNOSTI.md`.
+
+## Co to je
+
+Kniha psaná neznámým písmem, kterou nikdo nepřečetl. Leží v knihovně vzácných tisků a rukopisů Yaleovy univerzity (Beinecke Library) pod signaturou MS 408 a celá je naskenovaná a volně k prohlížení.
+
+- **Materiál:** pergamen, asi 23 × 16 cm, zhruba 240 stran. Část listů chybí (číslování jde do 116, dochovaných listů je kolem stovky) a několik listů je rozkládacích.
+- **Stáří:** radiokarbonové datování pergamenu (2009) dalo roky 1404–1438. Písmo a číslování složek odpovídají 15. století.
+- **Kde vznikl:** neví se. Kresby (hradby s cimbuřím ve tvaru vlaštovčího ocasu, oblečení) ukazují na severní Itálii nebo její okolí.
+- **Kdo ho psal:** pět písařů; podrobně v `PISARI.md`.
+- **Rozsah textu:** asi 35 tisíc slov. Písmo je plynulé a skoro bez oprav.
+
+## Co v něm je
+
+Podle kreseb se kniha dělí na oddíly. Názvy jsou pracovní; co v oddílech opravdu je, nikdo neví.
+
+**Herbář.** Na každé stránce jedna rostlina a kolem ní text. Rostliny většinou nejdou určit; mezi těch pár uznávaných patří violka na f9v.
+
+![f9v, herbář](data/scans/f9v.jpg)
+
+**Lázně.** Nahé postavy v kádích a bazénech propojených trubkami, s popisky u postav.
+
+![f78r, lázně](data/scans/f78r.jpg)
+
+**Kruhy: astronomie, zodiak, kosmologie.** Kruhové diagramy s textem po obvodu; u zodiaku znamení uprostřed a kolem postavy s popisky.
+
+![f67r, kruhový diagram](data/scans/f67r.jpg)
+
+**Farmacie.** Nádoby a vedle nich kořeny a listy, u každého kousku slovo.
+
+![f88r, farmacie](data/scans/f88r.jpg)
+
+**Recepty.** Konec knihy: stránky jen s textem v krátkých odstavcích, na okraji hvězdičky.
+
+![f103r, recepty](data/scans/f103r.jpg)
+
+## Odkud se vzal
+
+Co se stalo s knihou prvních dvě stě let, se neví. První jistá stopa vede do Prahy.
+
+- **Kolem 1600, Praha.** Na první stránce je pod ultrafialovým světlem vidět jméno Jakuba Hořčického z Tepence, lékárníka a chemika císaře Rudolfa II. Podle pozdějšího dopisu knihu koupil sám Rudolf za 600 dukátů; to je údaj z druhé ruky.
+- **1639.** Pražský alchymista Jiří Bareš píše do Říma učenci Athanasiu Kircherovi, že má knihu v neznámém písmu, a prosí o pomoc s rozluštěním. Je to první dochovaná zmínka o rukopisu.
+- **1665.** Jan Marek Marci, lékař a rektor pražské univerzity, který knihu po Barešovi zdědil, ji posílá Kircherovi. V průvodním dopise stojí příběh o Rudolfovi a domněnka, že autorem je Roger Bacon.
+- **Do roku 1912** leží u jezuitů v Itálii.
+- **1912.** Kupuje ji antikvář Wilfrid Voynich; odtud jméno. Po něm ji má jeho žena Ethel, pak další majitelé, a roku 1969 ji antikvář H. P. Kraus daruje Yaleově univerzitě.
+
+Rudolf II. tedy rukopis nanejvýš koupil. Vznikl o 150 let dřív, takže podvrh vyrobený pro císaře to být nemůže.
+
+## Kdo ho zkoušel přečíst
+
+Skoro každý, kdo se o šifry zajímal. Filolog William Newbold oznámil roku 1921 rozluštění přes mikroskopické tahy v písmenech; ukázalo se, že četl praskliny v inkoustu. Rukopisem se zabývali přední vojenští kryptologové 20. století (William Friedman, John Tiltman) a nerozlomili ho. Prescott Currier si v 70. letech všiml, že text má dvě podoby, kterým se dodnes říká „jazyk“ A a B. Lisa Fagin Davis roku 2020 rozlišila podle tvaru písma pět písařů. Každých pár let někdo ohlásí rozluštění; žádné neprošlo kontrolou ostatních.
+
+Tenhle projekt rukopis neluští. Měří, co text dělá, a vyškrtává, co to být nemůže; viz `HYPOTEZY.md`.
+
+## Písmo
+
+Znaků, které se běžně opakují, je asi dvacet až pětadvacet. Nepodobají se žádné známé abecedě, i když jednotlivé tvary připomínají latinské zkratky a číslice té doby. Píše se zleva doprava, v řádcích, se slovy oddělenými mezerou.
+
+Přehled běžných znaků a písmen, kterými je zapisuje přepis:
+
+![znaky rukopisu a jejich písmena v přepisu](images/paralely/abeceda.png)
+
+Několik věcí, které jsou na písmu vidět na první pohled:
+
+- **Vysoké znaky se smyčkami** (říká se jim gallows, šibenice): čtyři tvary, které vyčnívají nad řádek. Ve slově bývá nejvýš jeden.
+- **Znaky s pevným místem:** tvar podobný čtyřce stojí jen na začátku slova, tvar podobný devítce hlavně na konci.
+- **Řady krátkých čárek** zakončené obloučkem, na konci slov.
+- **Zdobené první řádky odstavců** s protaženými vysokými znaky.
+
+Jeden řádek rukopisu s písmeny přepisu pod každým znakem:
+
+![f82r.6, znaky s přepisem](images/paralely/f82r.6_popis.png)
+
+## Přepis
+
+Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá se to ručně: člověk se dívá na stránku a každý znak zapíše dohodnutým písmenem latinky.
+
+**EVA.** Nejrozšířenější dohoda se jmenuje EVA a navrhli ji koncem 90. let René Zandbergen a Gabriel Landini. Písmena jsou vybraná tak, aby se znaku trochu podobala a aby se slova dala vyslovit. Nic víc: `qokeedy` není výslovnost, je to jméno pro tvar. Když v tomhle projektu stojí, že slovo „končí na `-y`“, znamená to „končí znakem podobným devítce“.
+
+**Jedno písmeno není vždy jeden znak.** EVA zapisuje jednotlivé tahy, takže některé znaky rukopisu mají v přepisu dvě nebo tři písmena: `ch` a `sh` jsou jeden tvar, `ckh` a `cth` jsou vysoký znak vrostlý do `ch`, řada čárek je `i`, `ii` nebo `iii`. Naše skripty proto čtou `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` a běhy `i` jako jeden znak.
+
+**Soubor, ze kterého měříme.** Přepis Zandbergena a Landiniho, verze 3b z 13. 5. 2025: `data/ZL3b-n.txt`, 227 stránek. Řádek rukopisu v něm vypadá takhle:
+
+```
+<f82r.6,+P0>      sar.shedy.qol.shedaiin.sheckhy.okal.sheky.qotaiin.chedol
+```
+
+- `f82r` je stránka: list 82, přední strana (`r` recto, `v` verso). `.6` je šestý řádek na stránce.
+- `P` znamená řádek odstavce; popisky u obrázků mají `L`, texty v kruzích `C`.
+- Tečka je mezera, kterou přepisovatel považuje za jistou, čárka mezera nejistá. My bereme obojí jako hranici slova a u hlavních výsledků kontrolujeme, že platí i jen s jistými mezerami.
+- U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
+
+**Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že mezery jdou z velké části odhadnout z okolních znaků (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
+
+## Dvě podoby textu: A a B
+
+Kdo si položí vedle sebe stránku z herbáře a stránku z lázní, vidí stejné písmo, ale jiná slova. V 70. letech si toho všiml Prescott Currier a nazval to „jazyk A“ a „jazyk B“. Slovo jazyk je zavádějící a zůstalo jen ze zvyku; lepší je říkat dvě podoby téhož textu. Přepis má u každé stránky napsáno, ke které podobě patří.
+
+**Jak to vypadá.** Dva řádky podoby A (herbář, f3r) a dva řádky podoby B (lázně, f78r):
+
+```
+A:  ycheor chor dam qotcham cham
+    ochor qocheor chol daiin cthy
+
+B:  qokeedy qokedy shedy tchedy otar olkedy dam
+    qckhedy cheky dol chedy qokedy qokain olkedy
+```
+
+V A se pořád vrací `chol`, `chor`, `daiin`. V B `chedy`, `shedy`, `qokeedy`, `qokedy`. Stačí pár řádků a pozná se to od pohledu.
+
+**Kolik čeho je.** Podoba A má 114 stránek a asi 11 tisíc slov běžného textu, podoba B 83 stránek a 23 tisíc slov. Třicet stránek (hlavně kruhy a popisky) určených není.
+
+| | A | B |
+|---|---|---|
+| nejčastější slova | `daiin` 4,4 %, `chol` 2,4 %, `chor` 1,6 % | `chedy` 2,1 %, `ol` 1,8 %, `shedy` 1,8 %, `qokeedy` 1,3 % |
+| slova obsahující `ed` | 0,3 % | 20,7 % |
+| slova končící na `-dy` | 6,6 % | 23,8 % |
+| slova končící na `-ol`, `-or` | 24,3 % | 10,9 % |
+| slova začínající na `qo-` | 9,7 % | 17,6 % |
+| `ch`/`sh` následované `o` (`cho-`, `sho-`) | 14,1 % | 2,9 % |
+| `ch`/`sh` následované `e` (`che-`, `she-`) | 7,9 % | 14,9 % |
+| slova obsahující `lk` | 0,3 % | 4,2 % |
+
+Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji má každé páté slovo.
+
+**Kde která je.**
+
+- **A:** většina herbáře a celá farmacie. Píše ji ruka 1.
+- **B:** lázně, recepty na konci knihy, menší část herbáře. Píšou ji ruce 2, 3 a 5.
+- V herbáři jsou stránky A a B promíchané, ale ne nahodile: celý arch pergamenu je vždy jedna podoba a jedna ruka. Když se archy složily do knihy, dostaly se stránky A a B vedle sebe.
+- Ruka 3 napsala hlavně B, ale i 750 slov A.
+
+**Co to není.** Dva různé jazyky ani dvě různé šifry.
+
+- Slovník je z velké části společný. Slova, která se vyskytují v obou podobách, pokrývají tři čtvrtiny textu A a dvě třetiny textu B.
+- Jádra slov jsou stejná a mají stejné oblíbené koncovky. Rozdíl je v tom, která koncovka se zrovna nosí: část koncovek s `o` v A odpovídá koncovkám s `e` v B (`chol` ↔ `chedy`).
+- Všechna pravidla popsaná ve `VLASTNOSTI.md` platí v obou podobách: pevná místa znaků, stavba slova, značky řádku, žádná návaznost slov. Liší se síla švu mezi slovy (v B silný, v A slabý) a pár řádků v tabulce „po kterém konci přijde který začátek“.
+- Vzdálenost mezi A a B je menší než kolísání uvnitř samotné A, a mnohem menší než mezi dvěma příbuznými jazyky.
+
+**Co to tedy je.** Jistě se neví. Čísla říkají tohle:
+
+- **Přechod je plynulý, se dvěma hrby.** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
+- **Jde to za archem a za rukou, ne za obrázkem.** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
+- **Styl ruky je silnější než podoba.** Ruka 3 má svůj šev a své zvyky na konci řádku v A i v B.
+
+To sedí na zvyk, který se měnil: buď časem (jedna dílna, která psala nejdřív po svém a pak jinak), nebo mezi lidmi (každý písař měl svou oblibu). Na dva obsahy (jiné téma = jiná slova) to sedí hůř, protože stejné téma podle kreseb, herbář, existuje v obou podobách. Podrobně v `PISARI.md` a ve `docs/FAKTA.md`, řádky H1, H2 a H7; v literatuře to od roku 1998 sleduje René Zandbergen.
+
+Skeny všech stránek, které v projektu jsou, najdeš v galerii prezentace (`data/scans/`).
+
+## Co si přečíst dál
+
+- **Web voynich.nu** (René Zandbergen): nejúplnější přehled dějin rukopisu, jeho popisu, přepisů a rozborů.
+- **Snímky celého rukopisu** v digitální knihovně Yaleovy univerzity (Beinecke MS 408).
+- **Seznam literatury:** `docs/reserse/LITERATURA.md`, dvě stě položek po tématech (přehledy, rukopis jako předmět, přepisy, statistika textu, šifry a generátory, obrázky, ohlášená rozluštění), s odkazy a s poznámkou, jak je která položka doložená. Úplný není: chybí hlavně starší tisky, práce mimo angličtinu a většina blogů a fór.

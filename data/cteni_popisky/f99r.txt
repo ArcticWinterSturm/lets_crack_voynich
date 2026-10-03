@@ -1,0 +1,20 @@
+# f99r: farmacie, ruka 1, arch S1
+
+f99r.15: pcheody [oteody](Popisek f73v.2, u postavy v zodiaku; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [cpheey](Popisek f67r2.66, popisek.) tshol [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) cfheol [olaiin](Popisek f89v1.23, u kusu rostliny; a 2 dalších.) [sar](Popisek f100r.5, u kusu rostliny.)
+f99r.16: saroshy shor s shor [sheol](Popisek f89v2.5, u kusu rostliny; a 1 dalších.) kolsheol qoeol sholkol ckhol ckhory
+f99r.17: dcheor chr al yckhy [okeol](Popisek f72v1.32, u postavy v zodiaku.) ckhor [oraiin](Popisek fRos.91, popisek.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) qokeeor chory
+f99r.18: qokeor [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) ykol cheey [chody](Popisek f89v2.12, u kusu rostliny.) ckhol [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okeoly](Popisek f99r.25, u kusu rostliny; a 2 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) ckhy
+f99r.28: kodaiin [opchey](Popisek f70v1.3, u postavy v zodiaku.) qoky [dar](Popisek f99r.35, u kusu rostliny; a 4 dalších.) otchor opsho [okeol](Popisek f72v1.32, u postavy v zodiaku.) [sheol](Popisek f89v2.5, u kusu rostliny; a 1 dalších.) oteoefol
+f99r.29: dsheol ckhey ckheol [okeol](Popisek f72v1.32, u postavy v zodiaku.) ctheol qokey ckhol [okeol](Popisek f72v1.32, u postavy v zodiaku.) [okeey](Popisek f69r.8, popisek; a 5 dalších.) dald
+f99r.30: [tol](Popisek f67r2.56, u hvězdy.) [cheody](Popisek f89r2.19, u kusu rostliny.) qokol [okoly](Popisek f70v1.13, u postavy v zodiaku.) [okoldy](Popisek f68r1.28, u hvězdy; a 1 dalších.) qokoly [qokal](Popisek f66r.13, popisek; a 2 dalších.) okchol qokold
+f99r.31: chees [okeey](Popisek f69r.8, popisek; a 5 dalších.) qotol [sheol](Popisek f89v2.5, u kusu rostliny; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) qotol [okeol](Popisek f72v1.32, u postavy v zodiaku.)
+f99r.41: tsheeor cpheol ckey pchol ckhey ypchol [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) choly qotocthey qkory
+f99r.42: sol [sheol](Popisek f89v2.5, u kusu rostliny; a 1 dalších.) keshey qokeeey chs [chey](Popisek f69r.8, popisek.) dalchey ctheey [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheom
+f99r.43: [daiin](Popisek f66r.82, popisek; a 4 dalších.) cheeokeey checkhey [dor](Popisek fRos.146, popisek.) [oldy](Popisek f99v.4, u kusu rostliny.) [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) keody okeeey s aiin [ols](Popisek f67r2.2, popisek; a 2 dalších.)
+f99r.44: qokey chkeey [chey](Popisek f69r.8, popisek.) ckhey ckhey ykeey oiin [air](Popisek f66r.26, popisek; a 4 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) oeksa
+f99r.47: [tol](Popisek f67r2.56, u hvězdy.) keey ctheey
+f99r.48: [ykeol](Popisek f66r.5, popisek.) [okeol](Popisek f72v1.32, u postavy v zodiaku.) ockhey [chol](Popisek f89r1.12, u kusu rostliny; a 1 dalších.) cheodal okeo r alcheeg [orar](Popisek f101v.6, u kusu rostliny.)
+f99r.49: okeeey keey keear [okeey](Popisek f69r.8, popisek; a 5 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okeol](Popisek f72v1.32, u postavy v zodiaku.) s aiin olaiir oolsal
+f99r.50: qokeeo [okeey](Popisek f69r.8, popisek; a 5 dalších.) qokeey okesy qokeeo [sar](Popisek f100r.5, u kusu rostliny.) sheseky or al
+f99r.51: yshaiin ykhey [octhey](Popisek f68r1.13, u hvězdy.) dy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okor](Popisek f99r.8, u kusu rostliny; a 2 dalších.) [okeey](Popisek f69r.8, popisek; a 5 dalších.) shctysh
+f99r.52: ychor [ols](Popisek f67r2.2, popisek; a 2 dalších.) or agairom

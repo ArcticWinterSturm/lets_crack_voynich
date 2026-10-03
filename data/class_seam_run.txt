@@ -1,0 +1,21 @@
+
+  hand 1: 10172 words, 2129 word types; held-out gain of the class bigram, bits a word
+    as written                   0.011   (train MI 1.131)
+    seam kept, 10 shuffles       0.002 ± 0.002   least -0.001   most 0.006   written above the null by +4.0 sd
+    letters planted at 100%     -0.004   (-0.005, -0.001, -0.006)   places that got their letter 73%   above the most of the nulls in 0 of 3
+    letters planted at  50%     -0.002   (-0.004, -0.001, -0.002)   places that got their letter 74%   above the most of the nulls in 0 of 3
+    letters planted at  25%      0.000   (0.003, 0.001, -0.002)   places that got their letter 74%   above the most of the nulls in 0 of 3
+
+  hand 2: 10770 words, 1629 word types; held-out gain of the class bigram, bits a word
+    as written                   0.123   (train MI 1.050)
+    seam kept, 10 shuffles       0.080 ± 0.010   least 0.062   most 0.092   written above the null by +4.2 sd
+    letters planted at 100%      0.060   (0.071, 0.063, 0.047)   places that got their letter 75%   above the most of the nulls in 0 of 3
+    letters planted at  50%      0.054   (0.059, 0.052, 0.052)   places that got their letter 73%   above the most of the nulls in 0 of 3
+    letters planted at  25%      0.075   (0.075, 0.078, 0.073)   places that got their letter 74%   above the most of the nulls in 0 of 3
+
+  hand 3: 11481 words, 2259 word types; held-out gain of the class bigram, bits a word
+    as written                   0.082   (train MI 1.075)
+    seam kept, 10 shuffles       0.061 ± 0.004   least 0.056   most 0.068   written above the null by +5.0 sd
+    letters planted at 100%      0.052   (0.049, 0.063, 0.044)   places that got their letter 79%   above the most of the nulls in 0 of 3
+    letters planted at  50%      0.048   (0.041, 0.054, 0.049)   places that got their letter 78%   above the most of the nulls in 0 of 3
+    letters planted at  25%      0.057   (0.053, 0.057, 0.062)   places that got their letter 79%   above the most of the nulls in 0 of 3

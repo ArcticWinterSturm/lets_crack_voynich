@@ -1,0 +1,506 @@
+
+  hand 1: 10481 words of paragraph text, 77.8% fit the pattern, 27 sheets, 112 pages, 227 paragraphs, 1477 lines
+   1. the ladder (bits above the same words shuffled inside the next coarser unit)
+     part          bits   sheet    page paragr.    line neighb.  | place in line first line
+     beginning     2.21   0.061   0.028   0.006  -0.002   0.004  |         0.046      0.002
+     front piece   4.73   0.156   0.050   0.024   0.011   0.094  |         0.123      0.074
+     count of e    1.00   0.094   0.015   0.007   0.014   0.008  |         0.012      0.002
+     back piece    3.88   0.126   0.067   0.029   0.018   0.026  |         0.075      0.003
+     first glyph   3.47   0.105   0.042   0.012   0.027   0.043  |         0.086      0.042
+     last glyph    2.74   0.073   0.046   0.013   0.020   0.000  |         0.056      0.001
+   2. the memory: the same part of two words (bits above shuffling; inside the line the words inside it are shuffled, at the edges the second words of the pairs of the page)
+     part             n+1     n+2     n+3   break    left   right
+     beginning      0.005  -0.002   0.001   0.001   0.142  -0.037
+     front piece    0.089   0.005  -0.020   0.016  -0.013  -0.104
+     count of e     0.007  -0.005  -0.003  -0.003  -0.022  -0.008
+     back piece     0.027  -0.001   0.006  -0.010  -0.045  -0.127
+     first glyph    0.042   0.005   0.001   0.003   0.147  -0.056
+     last glyph     0.002  -0.001   0.002   0.004  -0.055  -0.053
+   3. the seam: a part of a word against a part of the next word, inside the line (any place, shuffled inside the line) and across the break
+       last glyph -> first glyph  inside  0.133   across the break -0.015
+       last glyph -> beginning    inside  0.039   across the break -0.007
+       back piece -> beginning    inside  0.055   across the break  0.049
+       back piece -> front piece  inside  0.140   across the break  0.006
+      front piece -> front piece  inside  0.065   across the break  0.031
+       back piece -> back piece   inside  0.029   across the break -0.012
+       back piece -> count of e   inside  0.001   across the break  0.002
+   4. the edges: share of a value at the edge against the words inside the line (the three largest moves of every part)
+     first word of a line (1209 words, 22% do not fit the pattern; inside 19%)
+        beginning     0.40 bits apart   - 18% / 50%   y 17% / 5%   qo 18% / 10%
+        front piece   1.08 bits apart   ch 3% / 19%   ych 6% / 0%   cth 0% / 5%
+        count of e    0.02 bits apart   e 12% / 18%   - 80% / 75%   eee 1% / 1%
+        back piece    0.18 bits apart   or 19% / 10%   y 17% / 24%   o 10% / 5%
+        first glyph   0.50 bits apart   ch 6% / 23%   y 17% / 5%   q 16% / 10%
+        last glyph    0.11 bits apart   y 25% / 33%   r 24% / 16%   l 15% / 20%
+     first word of a paragraph (227 words, 57% do not fit the pattern; inside 19%)
+        beginning     0.30 bits apart   - 78% / 50%   d 2% / 15%   o 7% / 16%
+        front piece   3.24 bits apart   ch 0% / 19%   pch 16% / 0%   tsh 12% / 0%
+        count of e    0.02 bits apart   ee 3% / 7%   - 79% / 75%   eee 1% / 1%
+        back piece    0.79 bits apart   y 6% / 24%   or 22% / 10%   ol 30% / 18%
+        first glyph   3.18 bits apart   p 40% / 1%   ch 0% / 23%   t 22% / 2%
+        last glyph    0.10 bits apart   y 25% / 33%   r 24% / 16%   n 17% / 14%
+     last word of a line (1435 words, 33% do not fit the pattern; inside 19%)
+        beginning     0.19 bits apart   d 33% / 15%   - 36% / 50%   qo 6% / 10%
+        front piece   0.38 bits apart   d 32% / 13%   ch 9% / 19%   sh 4% / 10%
+        count of e    0.11 bits apart   - 90% / 75%   e 7% / 18%   ee 2% / 7%
+        back piece    0.63 bits apart   ol 4% / 18%   aiin 17% / 10%   or 3% / 10%
+        first glyph   0.20 bits apart   d 27% / 13%   ch 15% / 23%   sh 5% / 10%
+        last glyph    0.42 bits apart   l 9% / 20%   m 10% / 2%   n 22% / 14%
+     variety of whole words at the edges: words, different words, share of the ten commonest, share of the words that stand once in their place
+        first word of a line   first 1209 words: 611 different, ten commonest 16%, standing once 37%   daiin 55 sho 29 or 19 qotchy 16 dain 14 ol 13 dar 13 ychor 13
+        last word of a line    first 1209 words: 658 different, ten commonest 23%, standing once 44%   daiin 93 dy 42 cthy 25 dar 22 dal 22 s 21 dam 20 dain 16
+        inside                 first 1209 words: 579 different, ten commonest 21%, standing once 35%   chol 51 chor 45 daiin 38 shol 29 s 20 chy 20 cthy 17 sho 14
+   5. does an edge word set the line? (bits a part of the edge word says about a part of every word inside the line, above the words dealt again inside the page; for the paragraph inside the sheet)
+     first glyph of the line       beginning 0.001  front piece 0.056  count of e 0.001  back piece 0.006  first glyph 0.026  last glyph 0.001
+        inside every page, lines kept wholebeginning -0.000  front piece 0.017  count of e -0.006  back piece 0.001  first glyph 0.009  last glyph -0.003
+     beginning of the first word   beginning 0.001  front piece 0.014  count of e 0.002  back piece 0.002  first glyph 0.010  last glyph -0.002
+        inside every page, lines kept wholebeginning -0.006  front piece -0.001  count of e -0.003  back piece 0.001  first glyph -0.010  last glyph 0.001
+     back piece of the last word   beginning -0.001  front piece 0.009  count of e -0.001  back piece 0.012  first glyph 0.002  last glyph -0.002
+        inside every page, lines kept wholebeginning -0.007  front piece -0.007  count of e 0.006  back piece 0.009  first glyph -0.010  last glyph 0.001
+     last glyph of the line        beginning 0.003  front piece -0.001  count of e 0.000  back piece 0.001  first glyph -0.001  last glyph 0.000
+        inside every page, lines kept wholebeginning 0.002  front piece -0.003  count of e -0.002  back piece 0.017  first glyph 0.005  last glyph 0.016
+     first glyph of the paragraph  beginning -0.000  front piece 0.013  count of e 0.004  back piece 0.007  first glyph 0.008  last glyph 0.003
+        inside every page, lines kept wholebeginning 0.002  front piece -0.006  count of e 0.000  back piece -0.005  first glyph 0.003  last glyph 0.002
+     last glyph of the line against the number of words in the line: -0.000 bits
+
+  hand 2: 10806 words of paragraph text, 74.8% fit the pattern, 11 sheets, 46 pages, 169 paragraphs, 1228 lines
+   1. the ladder (bits above the same words shuffled inside the next coarser unit)
+     part          bits   sheet    page paragr.    line neighb.  | place in line first line
+     beginning     2.25   0.072   0.023   0.018  -0.014   0.021  |         0.050      0.000
+     front piece   4.55   0.141   0.051   0.047  -0.000   0.181  |         0.119      0.059
+     count of e    1.34   0.039   0.017   0.016   0.012  -0.002  |         0.010      0.002
+     back piece    3.64   0.130   0.049   0.049   0.014   0.045  |         0.081      0.007
+     first glyph   3.30   0.103   0.032   0.018   0.007   0.063  |         0.115      0.025
+     last glyph    2.21   0.061   0.015   0.023   0.005   0.006  |         0.043      0.004
+   2. the memory: the same part of two words (bits above shuffling; inside the line the words inside it are shuffled, at the edges the second words of the pairs of the page)
+     part             n+1     n+2     n+3   break    left   right
+     beginning      0.022   0.013  -0.006  -0.009   0.095  -0.021
+     front piece    0.176   0.003   0.017   0.010   0.136  -0.047
+     count of e    -0.003   0.000   0.002   0.006   0.022  -0.006
+     back piece     0.041   0.008   0.003   0.028   0.011  -0.032
+     first glyph    0.062   0.002  -0.001  -0.009   0.122  -0.006
+     last glyph     0.005   0.001   0.000   0.006   0.010   0.005
+   3. the seam: a part of a word against a part of the next word, inside the line (any place, shuffled inside the line) and across the break
+       last glyph -> first glyph  inside  0.252   across the break -0.008
+       last glyph -> beginning    inside  0.157   across the break -0.009
+       back piece -> beginning    inside  0.172   across the break -0.022
+       back piece -> front piece  inside  0.252   across the break  0.029
+      front piece -> front piece  inside  0.165   across the break  0.021
+       back piece -> back piece   inside  0.026   across the break  0.019
+       back piece -> count of e   inside  0.010   across the break  0.032
+   4. the edges: share of a value at the edge against the words inside the line (the three largest moves of every part)
+     first word of a line (1038 words, 24% do not fit the pattern; inside 22%)
+        beginning     0.61 bits apart   - 18% / 39%   o 8% / 22%   s 15% / 3%
+        front piece   1.39 bits apart   s 14% / 2%   ch 3% / 11%   sh 4% / 10%
+        count of e    0.00 bits apart   ee 13% / 12%   - 59% / 60%   e 27% / 28%
+        back piece    0.22 bits apart   y 13% / 18%   ol 9% / 5%   aiin 13% / 8%
+        first glyph   0.90 bits apart   s 16% / 2%   o 10% / 23%   ch 3% / 15%
+        last glyph    0.04 bits apart   y 42% / 50%   n 20% / 15%   r 16% / 14%
+     first word of a paragraph (169 words, 61% do not fit the pattern; inside 22%)
+        beginning     0.25 bits apart   - 61% / 39%   qo 17% / 24%   o 15% / 22%
+        front piece   3.60 bits apart   pch 17% / 0%   p 12% / 0%   ch 0% / 11%
+        count of e    0.01 bits apart   e 30% / 28%   - 58% / 60%   eee 0% / 1%
+        back piece    0.93 bits apart   y 6% / 18%   ol 17% / 5%   or 9% / 2%
+        first glyph   3.93 bits apart   p 53% / 1%   t 20% / 2%   o 7% / 23%
+        last glyph    0.08 bits apart   r 21% / 14%   n 10% / 15%   y 46% / 50%
+     last word of a line (1204 words, 41% do not fit the pattern; inside 22%)
+        beginning     0.09 bits apart   - 31% / 39%   d 16% / 8%   qo 17% / 24%
+        front piece   0.26 bits apart   d 16% / 7%   sh 4% / 10%   qok 10% / 15%
+        count of e    0.13 bits apart   - 79% / 60%   e 15% / 28%   ee 5% / 12%
+        back piece    0.99 bits apart   dy 15% / 27%   am 11% / 0%   ly 5% / 0%
+        first glyph   0.22 bits apart   q 12% / 21%   sh 4% / 12%   d 13% / 7%
+        last glyph    0.53 bits apart   m 14% / 1%   r 8% / 14%   y 47% / 50%
+     variety of whole words at the edges: words, different words, share of the ten commonest, share of the words that stand once in their place
+        first word of a line   first 1038 words: 476 different, ten commonest 21%, standing once 33%   daiin 33 sol 24 qokeedy 23 saiin 21 dshedy 21 qokain 21 qokaiin 20 y 19
+        last word of a line    first 1038 words: 508 different, ten commonest 16%, standing once 35%   ol 27 oly 25 dy 24 qoky 18 chedy 15 daiin 13 dal 12 shedy 12
+        inside                 first 1038 words: 463 different, ten commonest 23%, standing once 31%   aiin 36 or 33 ar 31 chedy 25 dar 23 s 22 daiin 21 chdy 19
+   5. does an edge word set the line? (bits a part of the edge word says about a part of every word inside the line, above the words dealt again inside the page; for the paragraph inside the sheet)
+     first glyph of the line       beginning -0.001  front piece 0.037  count of e 0.002  back piece 0.011  first glyph 0.006  last glyph 0.005
+        inside every page, lines kept wholebeginning -0.001  front piece 0.002  count of e -0.002  back piece -0.006  first glyph -0.005  last glyph 0.002
+     beginning of the first word   beginning -0.000  front piece 0.008  count of e 0.001  back piece 0.007  first glyph 0.002  last glyph 0.004
+        inside every page, lines kept wholebeginning -0.002  front piece -0.009  count of e -0.002  back piece -0.013  first glyph -0.008  last glyph -0.000
+     back piece of the last word   beginning -0.000  front piece 0.022  count of e 0.008  back piece 0.006  first glyph 0.010  last glyph 0.012
+        inside every page, lines kept wholebeginning -0.006  front piece 0.021  count of e 0.002  back piece -0.006  first glyph 0.004  last glyph 0.006
+     last glyph of the line        beginning 0.001  front piece 0.001  count of e 0.001  back piece 0.002  first glyph -0.001  last glyph 0.001
+        inside every page, lines kept wholebeginning 0.005  front piece -0.003  count of e -0.000  back piece -0.002  first glyph 0.001  last glyph -0.002
+     first glyph of the paragraph  beginning 0.002  front piece 0.007  count of e 0.002  back piece 0.017  first glyph 0.003  last glyph 0.001
+        inside every page, lines kept wholebeginning -0.002  front piece -0.020  count of e -0.001  back piece -0.009  first glyph -0.005  last glyph -0.006
+     last glyph of the line against the number of words in the line: 0.009 bits
+
+  hand 3: 11703 words of paragraph text, 69.2% fit the pattern, 8 sheets, 31 pages, 294 paragraphs, 1186 lines
+   1. the ladder (bits above the same words shuffled inside the next coarser unit)
+     part          bits   sheet    page paragr.    line neighb.  | place in line first line
+     beginning     2.07   0.019   0.016   0.025   0.015   0.007  |         0.091      0.008
+     front piece   4.53   0.088   0.037   0.071   0.027   0.159  |         0.151      0.083
+     count of e    1.46   0.034   0.017   0.024   0.008   0.012  |         0.010      0.004
+     back piece    3.94   0.119   0.047   0.065   0.011   0.070  |         0.089      0.014
+     first glyph   3.30   0.051   0.034   0.041   0.027   0.056  |         0.153      0.048
+     last glyph    2.44   0.035   0.020   0.026   0.006   0.016  |         0.072      0.005
+   2. the memory: the same part of two words (bits above shuffling; inside the line the words inside it are shuffled, at the edges the second words of the pairs of the page)
+     part             n+1     n+2     n+3   break    left   right
+     beginning      0.006   0.003   0.009   0.016   0.011  -0.026
+     front piece    0.161  -0.013  -0.006   0.023  -0.010  -0.015
+     count of e     0.011   0.005  -0.001   0.016   0.000   0.002
+     back piece     0.072   0.002  -0.004  -0.021   0.020   0.028
+     first glyph    0.056   0.008   0.003  -0.008   0.040  -0.029
+     last glyph     0.015   0.002  -0.003   0.003   0.005  -0.001
+   3. the seam: a part of a word against a part of the next word, inside the line (any place, shuffled inside the line) and across the break
+       last glyph -> first glyph  inside  0.236   across the break  0.004
+       last glyph -> beginning    inside  0.131   across the break  0.003
+       back piece -> beginning    inside  0.166   across the break -0.002
+       back piece -> front piece  inside  0.253   across the break -0.005
+      front piece -> front piece  inside  0.154   across the break  0.007
+       back piece -> back piece   inside  0.058   across the break  0.001
+       back piece -> count of e   inside  0.018   across the break  0.023
+   4. the edges: share of a value at the edge against the words inside the line (the three largest moves of every part)
+     first word of a line (888 words, 26% do not fit the pattern; inside 28%)
+        beginning     1.45 bits apart   - 14% / 45%   d 24% / 3%   y 22% / 3%
+        front piece   2.19 bits apart   d 16% / 3%   s 14% / 1%   - 1% / 12%
+        count of e    0.02 bits apart   e 19% / 25%   - 62% / 57%   ee 18% / 17%
+        back piece    0.33 bits apart   dy 10% / 18%   aiin 18% / 11%   y 12% / 19%
+        first glyph   1.59 bits apart   y 22% / 2%   d 20% / 3%   ch 3% / 18%
+        last glyph    0.09 bits apart   y 31% / 42%   n 30% / 19%   l 11% / 15%
+     first word of a paragraph (294 words, 69% do not fit the pattern; inside 28%)
+        beginning     0.64 bits apart   - 80% / 45%   o 1% / 26%   qo 5% / 22%
+        front piece   4.22 bits apart   pch 18% / 0%   p 15% / 0%   ch 0% / 14%
+        count of e    0.12 bits apart   e 41% / 25%   - 47% / 57%   ee 12% / 17%
+        back piece    0.78 bits apart   ol 17% / 5%   y 10% / 19%   aiin 2% / 11%
+        first glyph   4.11 bits apart   p 57% / 1%   t 24% / 2%   o 2% / 24%
+        last glyph    0.12 bits apart   r 28% / 15%   y 32% / 42%   n 14% / 19%
+     last word of a line (1182 words, 49% do not fit the pattern; inside 28%)
+        beginning     0.11 bits apart   d 10% / 3%   - 38% / 45%   qo 16% / 22%
+        front piece   0.28 bits apart   d 10% / 3%   qok 8% / 13%   sh 4% / 8%
+        count of e    0.15 bits apart   - 78% / 57%   e 15% / 25%   ee 7% / 17%
+        back piece    1.34 bits apart   am 18% / 0%   aiin 6% / 11%   ar 4% / 8%
+        first glyph   0.17 bits apart   q 10% / 19%   a 14% / 9%   sh 3% / 8%
+        last glyph    0.95 bits apart   m 23% / 1%   n 12% / 19%   r 8% / 15%
+     variety of whole words at the edges: words, different words, share of the ten commonest, share of the words that stand once in their place
+        first word of a line   first 888 words: 482 different, ten commonest 23%, standing once 41%   daiin 56 saiin 28 y 27 sain 20 dain 19 sar 14 dair 12 ol 11
+        last word of a line    first 888 words: 569 different, ten commonest 12%, standing once 49%   am 26 dam 12 al 12 otam 11 dal 9 alam 9 chedy 8 y 8
+        inside                 first 888 words: 488 different, ten commonest 16%, standing once 40%   ar 26 okal 18 chdy 16 or 14 aiin 12 ol 11 chol 11 qokar 11
+   5. does an edge word set the line? (bits a part of the edge word says about a part of every word inside the line, above the words dealt again inside the page; for the paragraph inside the sheet)
+     first glyph of the line       beginning 0.003  front piece 0.056  count of e 0.003  back piece 0.006  first glyph 0.018  last glyph -0.001
+        inside every page, lines kept wholebeginning 0.003  front piece 0.015  count of e 0.003  back piece 0.006  first glyph 0.012  last glyph 0.003
+     beginning of the first word   beginning 0.001  front piece 0.018  count of e -0.002  back piece -0.001  first glyph 0.009  last glyph -0.001
+        inside every page, lines kept wholebeginning 0.005  front piece -0.006  count of e -0.004  back piece -0.014  first glyph -0.001  last glyph -0.007
+     back piece of the last word   beginning -0.001  front piece -0.005  count of e 0.002  back piece 0.019  first glyph 0.001  last glyph 0.007
+        inside every page, lines kept wholebeginning 0.000  front piece -0.009  count of e -0.003  back piece 0.012  first glyph -0.001  last glyph 0.006
+     last glyph of the line        beginning -0.001  front piece 0.003  count of e 0.001  back piece 0.005  first glyph 0.001  last glyph 0.003
+        inside every page, lines kept wholebeginning 0.002  front piece 0.007  count of e 0.001  back piece -0.002  first glyph 0.001  last glyph -0.001
+     first glyph of the paragraph  beginning -0.001  front piece 0.007  count of e 0.011  back piece 0.006  first glyph -0.001  last glyph 0.005
+        inside every page, lines kept wholebeginning -0.000  front piece 0.002  count of e 0.003  back piece -0.001  first glyph -0.003  last glyph 0.001
+     last glyph of the line against the number of words in the line: 0.049 bits
+
+  6. the first glyph of the line under the first glyph of the line above (lines of one paragraph)
+     hand 1      from line 2  1023 steps   same  5.5% (shuffled 13.6%)   lean  253 (coin 152.8 ± 18.7, as high in 0 of 1000; place kept 152.5 ± 16.1, as high in 0 of 300)   q over ch 28:13   best ring 31%   bits 0.213
+                             most one-way pairs (upper over lower : turned over): o/q 78:46  q/y 32:12  o/y 35:55  d/q 40:24  d/sh 23:7  ch/q 13:28
+     hand 1      line 1 to 2   227 steps   same  1.3% (shuffled  3.4%)   lean  206 (coin  70.1 ±  9.0, as high in 0 of 1000; place kept 207.8 ±  3.1, as high in 237 of 300)   q over ch 2:0   best ring 36%   bits 0.099
+     hand 1      line 2 to 3   225 steps   same  5.8% (shuffled 12.2%)   lean  116 (coin  62.7 ±  8.5, as high in 0 of 1000; place kept 111.2 ±  5.4, as high in 61 of 300)   q over ch 3:6   best ring 37%   bits 0.144
+     hand 1      line 3 to 4   200 steps   same  5.0% (shuffled 13.0%)   lean   68 (coin  59.5 ±  8.0, as high in 169 of 1000; place kept  64.8 ±  6.4, as high in 96 of 300)   q over ch 9:4   best ring 38%   bits 0.245
+     hand 1      from line 4   598 steps   same  5.5% (shuffled 14.4%)   lean  157 (coin 114.1 ± 14.1, as high in 6 of 1000; place kept 103.4 ± 13.6, as high in 0 of 300)   q over ch 16:3   best ring 31%   bits 0.173
+     hand 2      from line 2   896 steps   same  9.2% (shuffled 15.9%)   lean  208 (coin 149.9 ± 16.4, as high in 1 of 1000; place kept 142.9 ± 13.4, as high in 0 of 300)   q over ch 21:10   best ring 29%   bits 0.172
+                             most one-way pairs (upper over lower : turned over): d/q 56:35  d/y 17:34  q/sh 23:8  q/y 28:15  ch/q 10:21  o/q 31:20
+     hand 2      line 1 to 2   163 steps   same  4.3% (shuffled  6.5%)   lean  144 (coin  50.2 ±  7.1, as high in 0 of 1000; place kept 141.7 ±  3.9, as high in 97 of 300)   q over ch 2:0   best ring 26%   bits 0.067
+     hand 2      line 2 to 3   157 steps   same  8.3% (shuffled 15.3%)   lean   80 (coin  52.2 ±  7.3, as high in 0 of 1000; place kept  71.7 ±  4.8, as high in 17 of 300)   q over ch 3:1   best ring 37%   bits 0.176
+     hand 2      line 3 to 4   144 steps   same 11.8% (shuffled 15.8%)   lean   55 (coin  53.0 ±  6.1, as high in 425 of 1000; place kept  52.8 ±  5.4, as high in 115 of 300)   q over ch 1:1   best ring 33%   bits 0.012
+     hand 2      from line 4   595 steps   same  8.7% (shuffled 16.0%)   lean  149 (coin 118.5 ± 13.6, as high in 15 of 1000; place kept 112.3 ± 13.1, as high in 2 of 300)   q over ch 17:8   best ring 30%   bits 0.192
+     hand 3      from line 2   598 steps   same 12.4% (shuffled 15.8%)   lean  140 (coin 112.5 ± 13.5, as high in 28 of 1000; place kept 124.2 ± 12.6, as high in 36 of 300)   q over ch 6:1   best ring 26%   bits 0.067
+                             most one-way pairs (upper over lower : turned over): d/q 18:5  o/q 17:6  o/s 18:8  d/s 26:16  d/y 27:35  s/y 17:10
+     hand 3      line 1 to 2   294 steps   same  2.7% (shuffled  3.4%)   lean  272 (coin  70.6 ± 10.1, as high in 0 of 1000; place kept 268.6 ±  3.4, as high in 53 of 300)   q over ch 3:0   best ring 30%   bits 0.051
+     hand 3      line 2 to 3   243 steps   same 14.4% (shuffled 16.5%)   lean   88 (coin  63.8 ±  8.3, as high in 3 of 1000; place kept  84.4 ±  6.6, as high in 96 of 300)   q over ch 2:0   best ring 28%   bits 0.088
+     hand 3      line 3 to 4   129 steps   same 10.1% (shuffled 14.9%)   lean   46 (coin  46.4 ±  6.3, as high in 577 of 1000; place kept  43.1 ±  6.2, as high in 95 of 300)   q over ch 1:1   best ring 33%   bits 0.072
+     hand 3      from line 4   226 steps   same 11.5% (shuffled 15.5%)   lean   72 (coin  69.8 ±  8.3, as high in 430 of 1000; place kept  60.3 ±  8.4, as high in 29 of 300)   q over ch 3:0   best ring 29%   bits 0.048
+     section H   from line 2  1074 steps   same  5.8% (shuffled 13.4%)   lean  254 (coin 163.4 ± 18.7, as high in 0 of 1000; place kept 162.8 ± 17.1, as high in 0 of 300)   q over ch 29:13   best ring 30%   bits 0.208
+                             most one-way pairs (upper over lower : turned over): o/q 77:47  o/y 38:56  ch/q 13:29  d/y 26:41  o/s 19:4  q/y 26:13
+     section H   line 2 to 3   232 steps   same  6.5% (shuffled 11.7%)   lean  121 (coin  68.7 ±  8.9, as high in 0 of 1000; place kept 112.9 ±  5.8, as high in 27 of 300)   q over ch 4:6   best ring 36%   bits 0.190
+     section P   from line 2   136 steps   same  5.1% (shuffled 12.4%)   lean   47 (coin  44.4 ±  7.0, as high in 401 of 1000; place kept  43.2 ±  5.5, as high in 71 of 300)   q over ch 1:0   best ring 35%   bits 0.202
+                             most one-way pairs (upper over lower : turned over): d/q 9:1  q/y 8:1  o/q 7:3  d/t 7:3  ch/y 0:2  o/y 3:5
+     section B   from line 2   563 steps   same  9.1% (shuffled 16.8%)   lean  124 (coin 104.4 ± 13.2, as high in 82 of 1000; place kept  99.6 ± 12.8, as high in 13 of 300)   q over ch 15:8   best ring 35%   bits 0.182
+                             most one-way pairs (upper over lower : turned over): d/q 44:29  q/y 23:12  o/q 22:12  d/y 5:14  ch/q 8:15  q/sh 14:7
+     section B   line 2 to 3    85 steps   same  5.9% (shuffled 16.5%)   lean   42 (coin  32.2 ±  5.1, as high in 40 of 1000; place kept  41.3 ±  3.5, as high in 135 of 300)   q over ch 2:1   best ring 46%   bits 0.084
+     section S   from line 2   561 steps   same 12.8% (shuffled 16.2%)   lean  139 (coin 109.3 ± 12.8, as high in 11 of 1000; place kept 118.4 ± 11.5, as high in 19 of 300)   q over ch 6:1   best ring 26%   bits 0.057
+                             most one-way pairs (upper over lower : turned over): o/q 17:6  d/q 16:5  o/s 18:8  d/s 25:16  o/y 26:18  d/y 25:33
+     section S   line 2 to 3   229 steps   same 14.8% (shuffled 16.8%)   lean   85 (coin  61.2 ±  8.1, as high in 4 of 1000; place kept  80.9 ±  6.9, as high in 80 of 300)   q over ch 2:0   best ring 29%   bits 0.091
+     hands 1 2 3 from line 2  2517 steps   same  8.4% (shuffled 14.9%)   lean  477 (coin 264.5 ± 28.7, as high in 0 of 1000; place kept 305.5 ± 22.7, as high in 0 of 300)   q over ch 55:24   best ring 25%   bits 0.134
+                             most one-way pairs (upper over lower : turned over): o/q 126:72  d/q 114:64  d/y 70:108  q/y 68:33  ch/q 24:55  o/s 46:18
+     the same pairs in every hand (upper over lower : turned over), lines from the second of a paragraph
+        q over ch:  hand 1 28:13   hand 2 21:10   hand 3 6:1
+        q over y:  hand 1 32:12   hand 2 28:15   hand 3 8:6
+        y over d:  hand 1 39:26   hand 2 34:17   hand 3 35:27
+        q over sh:  hand 1 18:16   hand 2 23:8   hand 3 8:4
+        o over s:  hand 1 19:4   hand 2 9:6   hand 3 18:8
+        o over q:  hand 1 78:46   hand 2 31:20   hand 3 17:6
+        d over q:  hand 1 40:24   hand 2 56:35   hand 3 18:5
+        s over q:  hand 1 19:12   hand 2 47:43   hand 3 7:7
+     steps along the ring d, q, y (d over q, q over y, y over d) against the steps the other way round
+        hand 1: 111:62; three lines in a row along the ring 14, the other way 2
+        hand 2: 118:67; three lines in a row along the ring 21, the other way 6
+        hand 3: 61:38; three lines in a row along the ring 4, the other way 0
+     the same first glyph three lines in a row (lines from the second of a paragraph), against two steps free of each other
+        hand 1: 3 of 798 places; two free steps would give 2.4; a column of pairs that never repeat inside a pair would give 0
+        hand 2: 10 of 739 places; two free steps would give 6.2; a column of pairs that never repeat inside a pair would give 0
+        hand 3: 3 of 355 places; two free steps would give 5.4; a column of pairs that never repeat inside a pair would give 0
+     lags: share of lines with the same first glyph 1, 2, 3, 4 lines below (shuffled inside the paragraph)
+        hand 1:  1: 5.5% (13.5% ± 0.8%)   2: 16.9% (14.0% ± 1.0%)   3: 17.6% (14.3% ± 1.3%)   4: 18.3% (14.6% ± 1.6%)
+        hand 2:  1: 9.2% (15.8% ± 1.1%)   2: 21.2% (15.8% ± 1.0%)   3: 16.6% (16.1% ± 1.2%)   4: 19.1% (16.1% ± 1.5%)
+        hand 3:  1: 12.4% (15.8% ± 1.1%)   2: 20.8% (15.3% ± 1.7%)   3: 18.1% (15.6% ± 2.2%)   4: 12.1% (15.3% ± 2.6%)
+     the second word of the line, as a control (the same measure on its first glyph)
+        hand 1: 1015 steps, same 18.0%, lean 180 (coin 186.2 ± 17.4, as high in 656 of 1000)
+        hand 2: 885 steps, same 20.1%, lean 157 (coin 148.0 ± 15.7, as high in 286 of 1000)
+        hand 3: 597 steps, same 20.3%, lean 110 (coin 108.9 ± 13.2, as high in 472 of 1000)
+
+  7. controls of the ladder (hand 2)
+     text                                 sheet    page paragr.    line neighb.  | place in line first line
+     shuffled over the hand              -0.003   0.000   0.001   0.008   0.001  |         0.001     -0.000
+     planted: one value per sheet         0.271   0.002  -0.003  -0.012  -0.004  |         0.000      0.000
+     planted: one value per line          0.006   0.013   0.044   0.228  -0.003  |        -0.000     -0.000
+     planted: copied from the neighbour   0.005   0.012   0.041   0.293   0.271  |         0.000      0.000
+     planted: own value at the line start  -0.001  -0.001  -0.001  -0.014  -0.001  |         0.113      0.000
+
+  8. the measures of the edges on the manuscript, on the manuscript shuffled over the hand, and on every machine (medians)
+                                                hand 1           hand 2           hand 3  hand 1 shuffled  hand 2 shuffled  hand 3 shuffled      O1      O2      O3      O4      O5      O6      O7      O8      O9     O10
+     line -> back piece                          0.015            0.018            0.012            0.001            0.004           -0.014   0.171  -0.005   0.174  -0.004  -0.002  -0.027   0.003   0.200  -0.016  -0.003
+     mark -> back piece                         -0.007           -0.002            0.003            0.010            0.006           -0.005   0.158   0.005   0.002   0.005  -0.005   0.001   0.008   0.141   0.003   0.005
+     paragraph glyph -> front piece             -0.008           -0.015            0.005            0.004           -0.005           -0.001   0.001  -0.001   0.001   0.092   0.002  -0.001  -0.000   0.000   0.000   0.000
+     seam inside                                 0.133            0.254            0.236           -0.001            0.001           -0.001   0.004   0.106   0.005   0.002   0.007   0.003   0.028   0.004   0.004   0.109
+     seam across                                -0.012           -0.002           -0.005            0.006           -0.001            0.003  -0.000  -0.002   0.003  -0.004   0.003  -0.000   0.007   0.002   0.001  -0.002
+     back -> front inside                        0.134            0.245            0.256            0.008            0.005           -0.014  -0.010   0.348   0.001  -0.002  -0.004   0.002   0.069  -0.010   0.003   0.334
+     front piece n+2                             0.017           -0.006           -0.004           -0.006            0.016            0.004   0.022   0.001   0.024  -0.000   0.021   0.021   0.021   0.021   0.025   0.001
+     last glyph ~ words in line                 -0.005            0.014            0.049            0.005           -0.009            0.017   0.004   0.001  -0.002   0.001   0.002   0.001  -0.001  -0.000   2.244   0.001
+     m at the end                                0.102            0.135            0.234            0.031            0.016            0.035   0.000   0.237   0.000   0.000   0.000   0.378   0.000   0.000   0.169   0.239
+     m inside                                    0.016            0.005            0.008            0.027            0.019            0.030   0.000   0.000   0.000   0.000   0.000   0.000   0.000   0.000   0.000   0.000
+     no e at the end                             0.900            0.793            0.779            0.773            0.611            0.601   0.794   0.801   0.806   0.801   0.805   1.000   0.807   0.796   1.000   0.803
+     no e inside                                 0.751            0.596            0.569            0.776            0.610            0.585   0.807   0.806   0.805   0.807   0.805   0.805   0.807   0.806   0.804   0.806
+     first glyph of the line apart               0.497            0.903            1.592            0.017            0.017            0.042   0.606   0.301   0.006   0.006   0.860   2.485   0.005   0.947   0.005   0.596
+     last glyph of the line apart                0.417            0.529            0.952            0.014            0.012            0.013   0.005   3.039   0.004   0.004   0.004   5.456   0.006   0.004   2.426   3.066
+     same under same                             0.055            0.092            0.124            0.110            0.128            0.139   0.071   0.142   0.147   0.156   0.123   0.403   0.123   0.052   0.152   0.163
+     same under same, shuffled                   0.133            0.157            0.156            0.105            0.127            0.132   0.136   0.149   0.144   0.161   0.156   0.405   0.123   0.074   0.149   0.197
+     lean over coin (sd)                         5.774            3.547            1.937           -0.229            0.459           -1.796  -0.108  -1.057  -0.835  -1.851   0.152  -0.703   0.179  51.257  -1.171   1.592
+     best ring                                   0.306            0.295            0.258            0.215            0.265            0.263   0.258   0.244   0.237   0.245   0.295   0.491   0.233   0.767   0.233   0.320
+
+  9. the machines measured as the family of ciphers (medians over the texts)
+
+  O1 wheel set by the line mark: 9 texts
+     facts passed of 21: median 10, best 11
+     word gain: median 0.196, lowest 0.120, at most 0.025 in 0
+     core gain: median 0.036, lowest 0.006
+     ending -> next core: median 0.010; place in line -> ending: median -0.000
+     four commonest cores: median 45%; written words found in Voynich B: median 50%
+     glyphs per letter of the input: median 1.40; different words in 20 000: median 1459
+     fails in more than half: hapax share (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), top-10 word coverage (9), k-stems: ok after -n (9), word-bigram gain (bits) (9), bits per glyph (8), repeated bigrams vs shuffled (8), ending agreement (neighbours) (6), ending climate (mbit) (6)
+
+  O2 chain with a stop: 9 texts
+     facts passed of 21: median 10, best 10
+     word gain: median 0.007, lowest 0.002, at most 0.025 in 8
+     core gain: median 0.002, lowest 0.001
+     ending -> next core: median 0.065; place in line -> ending: median 0.017
+     four commonest cores: median 46%; written words found in Voynich B: median 43%
+     glyphs per letter of the input: median 1.37; different words in 20 000: median 987
+     fails in more than half: bits per glyph (9), hapax share (9), type/token (9000 words) (9), Zipf top-20 length ratio (9), top-10 word coverage (9), k-stems: ok after -n (9), ABA vs last-glyph chain (9), frequent words in bursts (9), ending climate (mbit) (9), coupling inside line (mbit) (8), word boundary coupling (7)
+
+  O3 strip moved line by line: 9 texts
+     facts passed of 21: median 9, best 12
+     word gain: median 0.214, lowest 0.117, at most 0.025 in 0
+     core gain: median 0.026, lowest 0.008
+     ending -> next core: median 0.027; place in line -> ending: median -0.000
+     four commonest cores: median 46%; written words found in Voynich B: median 53%
+     glyphs per letter of the input: median 1.37; different words in 20 000: median 787
+     fails in more than half: hapax share (9), type/token (9000 words) (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), top-10 word coverage (9), k-stems: ok after -n (9), word-bigram gain (bits) (9), repeated bigrams vs shuffled (8), bits per glyph (5)
+
+  O4 paragraph key by the tall glyph: 9 texts
+     facts passed of 21: median 7, best 8
+     word gain: median 0.094, lowest 0.033, at most 0.025 in 0
+     core gain: median 0.009, lowest 0.004
+     ending -> next core: median -0.028; place in line -> ending: median 0.000
+     four commonest cores: median 49%; written words found in Voynich B: median 46%
+     glyphs per letter of the input: median 1.38; different words in 20 000: median 1151
+     fails in more than half: bits per glyph (9), hapax share (9), type/token (9000 words) (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), top-10 word coverage (9), k-stems: qok after -y (9), k-stems: ok after -n (9), repeated bigrams vs shuffled (9), word-bigram gain (bits) (9), frequent words in bursts (9), Zipf top-20 length ratio (8), ending climate (mbit) (6)
+
+  O5 two passes, the column is a second message: 9 texts
+     facts passed of 21: median 10, best 10
+     word gain: median 0.265, lowest 0.150, at most 0.025 in 0
+     core gain: median 0.041, lowest 0.012
+     ending -> next core: median -0.008; place in line -> ending: median 0.000
+     four commonest cores: median 44%; written words found in Voynich B: median 51%
+     glyphs per letter of the input: median 1.37; different words in 20 000: median 1520
+     fails in more than half: hapax share (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), k-stems: ok after -n (9), word-bigram gain (bits) (9), frequent words in bursts (9), bits per glyph (8), top-10 word coverage (8), repeated bigrams vs shuffled (8), ending climate (mbit) (7), Zipf top-20 length ratio (5)
+
+  O6 words without a message at the edges: 9 texts
+     facts passed of 21: median 9, best 12
+     word gain: median 0.184, lowest 0.102, at most 0.025 in 0
+     core gain: median 0.024, lowest 0.005
+     ending -> next core: median 0.016; place in line -> ending: median 0.262
+     four commonest cores: median 57%; written words found in Voynich B: median 57%
+     glyphs per letter of the input: median 1.71; different words in 20 000: median 749
+     fails in more than half: hapax share (9), type/token (9000 words) (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), k-stems: ok after -n (9), word-bigram gain (bits) (9), word boundary coupling (8), word entropy (bits) (8), repeated bigrams vs shuffled (7), ABA vs last-glyph chain (7), frequent words in bursts (7)
+
+  O7 seam as a check sign: 9 texts
+     facts passed of 21: median 8, best 9
+     word gain: median 0.360, lowest 0.207, at most 0.025 in 0
+     core gain: median 0.104, lowest 0.069
+     ending -> next core: median 0.056; place in line -> ending: median 0.000
+     four commonest cores: median 30%; written words found in Voynich B: median 48%
+     glyphs per letter of the input: median 1.43; different words in 20 000: median 1458
+     fails in more than half: hapax share (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), Zipf top-20 length ratio (9), k-stems: qok after -y (9), k-stems: ok after -n (9), repeated bigrams vs shuffled (9), word-bigram gain (bits) (9), frequent words in bursts (9), bits per glyph (8), top-10 word coverage (8), ending climate (mbit) (6)
+
+  O8 line counter: 9 texts
+     facts passed of 21: median 9, best 11
+     word gain: median 0.209, lowest 0.115, at most 0.025 in 0
+     core gain: median 0.028, lowest 0.009
+     ending -> next core: median -0.003; place in line -> ending: median 0.000
+     four commonest cores: median 46%; written words found in Voynich B: median 50%
+     glyphs per letter of the input: median 1.41; different words in 20 000: median 1624
+     fails in more than half: hapax share (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), top-10 word coverage (9), k-stems: ok after -n (9), word-bigram gain (bits) (9), ending climate (mbit) (9), bits per glyph (8), repeated bigrams vs shuffled (8), frequent words in bursts (7), ending agreement (neighbours) (6), Zipf top-20 length ratio (5)
+
+  O9 check word at the end of the line: 9 texts
+     facts passed of 21: median 10, best 11
+     word gain: median 0.224, lowest 0.120, at most 0.025 in 0
+     core gain: median 0.031, lowest 0.006
+     ending -> next core: median 0.022; place in line -> ending: median 0.161
+     four commonest cores: median 52%; written words found in Voynich B: median 55%
+     glyphs per letter of the input: median 1.52; different words in 20 000: median 755
+     fails in more than half: hapax share (9), type/token (9000 words) (9), word boundary coupling (9), coupling inside line (mbit) (9), last glyph / word as predictor (9), k-stems: ok after -n (9), word-bigram gain (bits) (9), repeated bigrams vs shuffled (7), top-10 word coverage (7), word entropy (bits) (6), ending climate (mbit) (6), ABA vs last-glyph chain (5)
+
+  O10 chain with a stop and the habits of the edges: 9 texts
+     facts passed of 21: median 11, best 12
+     word gain: median 0.010, lowest 0.004, at most 0.025 in 8
+     core gain: median 0.003, lowest 0.002
+     ending -> next core: median 0.040; place in line -> ending: median 0.017
+     four commonest cores: median 45%; written words found in Voynich B: median 42%
+     glyphs per letter of the input: median 1.40; different words in 20 000: median 1359
+     fails in more than half: bits per glyph (9), hapax share (9), top-10 word coverage (9), k-stems: ok after -n (9), frequent words in bursts (9), ending climate (mbit) (9), coupling inside line (mbit) (8), Zipf top-20 length ratio (8), ABA vs last-glyph chain (7), word boundary coupling (6), repeated bigrams vs shuffled (5)
+
+  10. AQUA and a sentence by every machine (syllable tables from latin_herbarium_egerton747)
+     front ring: ch qok d sh - ok o ot s qot k cth qo t yk yt y
+     back ring:  y dy aiin ol ar al or ain - l o ody r air s os d
+     bare cores: - k ch t sh kch tch lk l s cth lch d pch r ckh p
+
+     O1 wheel set by the line mark
+        aqua: ochdy tes      on another sheet: och tear
+        ochdy tes ky qokaiin
+           a     front  0 back  1   o + ch + - + dy = ochdy
+           qua   front 13 back 14   - + t + e + s = tes
+           vi    front 10 back  0   - + k + - + y = ky
+           te    front  1 back  2   - + qok + - + aiin = qokaiin
+        dcthdy chol eear
+           bis   front 11 back  1   d + cth + - + dy = dcthdy
+           in    front  0 back  3   - + ch + - + ol = chol
+           die   front  4 back  4   - + - + ee + ar = eear
+        read back by trial: 354 of 376 words in one way only (94%)
+
+     O2 chain with a stop
+        aqua: chor deaiin      on another sheet: chair qotel
+        chor deaiin qoain saiin
+           a     front  0 back  6   - + ch + - + or = chor
+           qua   front  2 back  2   - + d + e + aiin = deaiin
+           vi    front 12 back  7   - + qo + - + ain = qoain
+           te    front  8 back  2   - + s + - + aiin = saiin
+        cthr qo qoeeo
+           bis   front 11 back 12   - + cth + - + r = cthr
+           in    front 12 back  8   - + qo + - + - = qo
+           die   front 12 back 10   - + qo + ee + o = qoeeo
+        read back by trial: 359 of 376 words in one way only (95%)
+
+     O3 strip moved line by line
+        aqua: chor teaiin      on another sheet: chair tel
+        chor teaiin kal qokain
+           a     front  0 back  6   - + ch + - + or = chor
+           qua   front 13 back  2   - + t + e + aiin = teaiin
+           vi    front 10 back  5   - + k + - + al = kal
+           te    front  1 back  7   - + qok + - + ain = qokain
+        cthair chos eed
+           bis   front 11 back 13   - + cth + - + air = cthair
+           in    front  0 back 15   - + ch + - + os = chos
+           die   front  4 back 16   - + - + ee + d = eed
+        read back by trial: 358 of 376 words in one way only (95%)
+
+     O4 paragraph key by the tall glyph
+        aqua: ksor eaiin      on another sheet: ksair el
+        ksor eaiin qokal qotain
+           a     front  8 back  6   k + s + - + or = ksor
+           qua   front  4 back  2   - + - + e + aiin = eaiin
+           vi    front  1 back  5   - + qok + - + al = qokal
+           te    front  9 back  7   - + qot + - + ain = qotain
+        dr ss qoeeos
+           bis   front  2 back 12   - + d + - + r = dr
+           in    front  8 back 14   - + s + - + s = ss
+           die   front 12 back 15   - + qo + ee + os = qoeeos
+        read back by trial: 363 of 376 words in one way only (97%)
+
+     O5 two passes, the column is a second message
+        aqua: ychor teaiin      on another sheet: ychair tel
+        ychor teaiin kal qokain
+           a     front  0 back  6   y + ch + - + or = ychor
+           qua   front 13 back  2   - + t + e + aiin = teaiin
+           vi    front 10 back  5   - + k + - + al = kal
+           te    front  1 back  7   - + qok + - + ain = qokain
+        cthr chs eeos
+           bis   front 11 back 12   - + cth + - + r = cthr
+           in    front  0 back 14   - + ch + - + s = chs
+           die   front  4 back 15   - + - + ee + os = eeos
+        read back by trial: 355 of 376 words in one way only (94%)
+
+     O6 words without a message at the edges
+        aqua: y chor teaiin oly      on another sheet: y chair tel oly
+        y chor teaiin kal qokain oly
+           a     front  0 back  6   - + ch + - + or = chor
+           qua   front 13 back  2   - + t + e + aiin = teaiin
+           vi    front 10 back  5   - + k + - + al = kal
+           te    front  1 back  7   - + qok + - + ain = qokain
+        daiin cthr chs eeos aiin
+           bis   front 11 back 12   - + cth + - + r = cthr
+           in    front  0 back 14   - + ch + - + s = chs
+           die   front  4 back 15   - + - + ee + os = eeos
+        read back by trial: 284 of 296 words in one way only (96%)
+
+     O7 seam as a check sign
+        aqua: or pcheaiin      on another sheet: air opchel
+        or pcheaiin cthal kain
+           a     front  0 back  6   - + - + - + or = or
+           qua   front 13 back  2   - + pch + e + aiin = pcheaiin
+           vi    front 10 back  5   - + cth + - + al = cthal
+           te    front  1 back  7   - + k + - + ain = kain
+        lchr s sheeos
+           bis   front 11 back 12   - + lch + - + r = lchr
+           in    front  0 back 14   - + - + - + s = s
+           die   front  4 back 15   - + sh + ee + os = sheeos
+        read back by trial: 373 of 376 words in one way only (99%)
+
+     O8 line counter
+        aqua: chor teaiin      on another sheet: chair tel
+        chor teaiin kal qokain
+           a     front  0 back  6   - + ch + - + or = chor
+           qua   front 13 back  2   - + t + e + aiin = teaiin
+           vi    front 10 back  5   - + k + - + al = kal
+           te    front  1 back  7   - + qok + - + ain = qokain
+        ycthos chy eedy
+           bis   front 11 back 15   y + cth + - + os = ycthos
+           in    front  0 back  0   - + ch + - + y = chy
+           die   front  4 back  1   - + - + ee + dy = eedy
+        read back by trial: 363 of 376 words in one way only (97%)
+
+     O9 check word at the end of the line
+        aqua: chor teaiin dal      on another sheet: chair tel dal
+        chor teaiin kal qokain dy
+           a     front  0 back  6   - + ch + - + or = chor
+           qua   front 13 back  2   - + t + e + aiin = teaiin
+           vi    front 10 back  5   - + k + - + al = kal
+           te    front  1 back  7   - + qok + - + ain = qokain
+        cthr chs eeos dar
+           bis   front 11 back 12   - + cth + - + r = cthr
+           in    front  0 back 14   - + ch + - + s = chs
+           die   front  4 back 15   - + - + ee + os = eeos
+        read back by trial: 326 of 336 words in one way only (97%)
+
+     O10 chain with a stop and the habits of the edges
+        aqua: pchor deaiin      on another sheet: pchair qotel
+        pchor deaiin qoain saiin
+           a     front  0 back  6   p + ch + - + or = pchor
+           qua   front  2 back  2   - + d + e + aiin = deaiin
+           vi    front 12 back  7   - + qo + - + ain = qoain
+           te    front  8 back  2   - + s + - + aiin = saiin
+        cthr qo qoeeo
+           bis   front 11 back 12   - + cth + - + r = cthr
+           in    front 12 back  8   - + qo + - + - = qo
+           die   front 12 back 10   - + qo + ee + o = qoeeo
+        read back by trial: 359 of 376 words in one way only (95%)

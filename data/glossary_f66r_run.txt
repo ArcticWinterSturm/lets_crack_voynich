@@ -1,0 +1,28 @@
+  32 lines of text; word, glyph at its place, glyph below, line of text at its height:
+     rary    y      o      pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+     sals    s      sh     ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+     qor     y      d      qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+     dary    f      @169;  tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+     ykeol   x      air    qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+     saly    sh     y      ol cheeky daiir chky axor akar ih y daiin
+     salf    f      f      dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+     fary    y      o      shor shckheody dal shedy qokor al shes
+     qotesy  d      s      psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+     ykaly   c      @172;  todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+     doly    x      t      sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+     saiin   o      @195;  ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+     qokal   r      t      daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+     qolsa   o      x      dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+     raral   p      d      daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+
+     word ends with the glyph at its place                       4.00   dealt again  1.66   as high in 662 of 20000
+     word ends with that glyph or the one below                  5.00   dealt again  2.19   as high in 405 of 20000
+     word begins with that glyph or the one below                1.00   dealt again  1.74   as high in 17266 of 20000
+     word holds the glyph at its place                           5.00   dealt again  3.54   as high in 4869 of 20000
+     likeness of words at the same pair of glyphs                0.75   dealt again  0.25   as high in 1138 of 20000
+     word found in its line of text                              0.00   dealt again  0.00   as high in 20000 of 20000
+     a word one glyph away found in its line                     2.00   dealt again  1.20   as high in 6890 of 20000
+     nearest word of its line (mean distance, lower = closer)    2.67   dealt again  2.78   as high in 6243 of 20000
+
+     words of the column with a near twin in the text of the page: 11 of 15; words of the same length from the rest of hand 5: mean 12.8, as few or fewer in 303 of 2000
+     words of the column that stand in the text of the page as they are: 2 of 15

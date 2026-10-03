@@ -1,0 +1,23 @@
+# f35v: herbář, ruka 1, arch E3
+
+f35v.1: parchor chocthy roaiin ar
+f35v.2: qotchy o tchey kchor [yty](Popisek f72v3.32, u postavy v zodiaku.)
+f35v.3: [dchor](Popisek fRos.9, popisek.) choty chyty [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f35v.4: ytchy qotchy dchy cthy
+f35v.5: dchokchy chocthy chckhor
+f35v.6: [shol](Popisek f89r2.10, u kusu rostliny.) tcheey chkcheeu chcthaiin
+f35v.7: tcho tchor [shol](Popisek f89r2.10, u kusu rostliny.) sho co kol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f35v.8: [oaiin](Popisek f72r1.4, u postavy v zodiaku.) tchor cho chotchy dchold
+f35v.9: qokchaiin cho ksho l choiin
+f35v.10: okcheey [chosar](Popisek f72r2.28, u postavy v zodiaku.) shory
+f35v.11: qotcheeaiin chodaiin
+f35v.12: dchaiin d aiin d aiin [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) s
+f35v.13: ol [char](Popisek f69r.9, popisek; a 3 dalších.) od ar chear
+f35v.14: tcheain shy [tar](Popisek f70v1.2, u postavy v zodiaku.) dain
+f35v.15: ykol cheol [okchy](Popisek f67r2.5, popisek; a 1 dalších.) tch
+f35v.16: ydaiin [okeey](Popisek f69r.8, popisek; a 5 dalších.) d aiin
+f35v.17: [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain chkaly choly
+f35v.18: [daiin](Popisek f66r.82, popisek; a 4 dalších.) qokeeeb chokeeo r
+f35v.19: schokey y keol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f35v.20: sodaiin shy dchy ckhy [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f35v.21: doiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.)

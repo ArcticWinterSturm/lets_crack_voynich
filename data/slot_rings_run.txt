@@ -1,0 +1,68 @@
+
+  hand 1: 10481 words, 77.8% fit the pattern, 1317 different settings
+     beginning  options above 2 %: 6   bits 2.21   - 45% d 17% o 16% qo 11% y 6% s 5%
+     bench      options above 2 %: 3   bits 1.16   - 70% ch 20% sh 10%
+     tall       options above 2 %: 5   bits 1.86   - 58% k 18% t 12% cth 5% ckh 3% p 2%
+     bench 2    options above 2 %: 2   bits 0.60   - 88% ch 10% sh 2%
+     e          options above 2 %: 3   bits 1.00   - 78% e 16% ee 6% eee 1%
+     a/o        options above 2 %: 3   bits 1.55   o 41% - 35% a 24%
+     i          options above 2 %: 3   bits 0.79   - 84% ii 13% i 3% iii 0%
+     d          options above 2 %: 2   bits 0.32   - 94% d 6%
+     closing    options above 2 %: 6   bits 2.14   - 40% l 21% r 18% n 16% s 3% m 3%
+     y          options above 2 %: 2   bits 0.87   - 71% y 29%
+     bits of a word: 8.46; if the places were free of each other: 12.50; settings possible: 116640
+     places tied inside the word (bits, the strongest):  a/o~closing 0.588  i~closing 0.524  closing~y 0.402  beginning~tall 0.359  a/o~i 0.312  a/o~y 0.283  beginning~bench 0.266  tall~bench 2 0.227
+     place of a word -> place of the next word (bits, the strongest):  closing->tall 0.029  closing->beginning 0.024  y->tall 0.021  tall->tall 0.020  y->beginning 0.019  closing->bench 0.017  y->bench 0.012  a/o->tall 0.011
+     kept from word to word (same place):  beginning 0.005  bench 0.004  tall 0.020  bench 2 0.008  e 0.011  a/o 0.007  i -0.002  d 0.001  closing 0.007  y 0.007
+     first word of a line, against words inside (1042 words; 393 do not fit):  beginning -: 23% against 50%  a/o o: 55% against 42%  bench 2 -: 77% against 89%  tall t: 21% against 11%
+     last word of a line, against words inside (962 words; 473 do not fit):  a/o a: 45% against 21%  beginning d: 33% against 15%  bench -: 83% against 67%  e -: 90% against 75%
+     count of e in neighbouring words: the same 68.1% (shuffled 62.2%), one apart 23.4% (shuffled 26.8%)
+     count of i in neighbouring words: the same 72.0% (shuffled 72.3%), one apart 5.6% (shuffled 5.8%)
+
+  hand 2: 10806 words, 74.8% fit the pattern, 935 different settings
+     beginning  options above 2 %: 6   bits 2.25   - 36% qo 23% o 21% d 9% y 6% s 4%
+     bench      options above 2 %: 3   bits 1.05   - 75% ch 14% sh 11%
+     tall       options above 2 %: 5   bits 1.84   - 50% k 28% t 14% p 3% ckh 2% cth 1%
+     bench 2    options above 2 %: 2   bits 0.40   - 93% ch 5% sh 1%
+     e          options above 2 %: 3   bits 1.34   - 61% e 27% ee 11% eee 1%
+     a/o        options above 2 %: 3   bits 1.31   - 58% a 32% o 10%
+     i          options above 2 %: 3   bits 0.83   - 84% ii 9% i 7% iii 1%
+     d          options above 2 %: 2   bits 0.86   - 71% d 29%
+     closing    options above 2 %: 4   bits 1.94   - 50% l 18% n 15% r 14% s 2% m 1%
+     y          options above 2 %: 2   bits 1.00   - 53% y 47%
+     bits of a word: 7.82; if the places were free of each other: 12.83; settings possible: 77760
+     places tied inside the word (bits, the strongest):  closing~y 0.662  a/o~closing 0.645  i~closing 0.563  a/o~y 0.414  beginning~tall 0.401  d~closing 0.368  e~closing 0.368  beginning~bench 0.347
+     place of a word -> place of the next word (bits, the strongest):  closing->beginning 0.142  y->beginning 0.140  e->beginning 0.107  d->beginning 0.080  closing->tall 0.077  a/o->beginning 0.075  y->tall 0.072  e->tall 0.053
+     kept from word to word (same place):  beginning 0.025  bench 0.021  tall 0.025  bench 2 0.009  e 0.003  a/o -0.002  i -0.000  d 0.009  closing 0.005  y 0.001
+     first word of a line, against words inside (857 words; 347 do not fit):  beginning -: 21% against 39%  a/o o: 20% against 9%  y y: 40% against 48%  bench 2 -: 86% against 94%
+     last word of a line, against words inside (707 words; 497 do not fit):  e -: 79% against 60%  d -: 84% against 70%  closing -: 38% against 52%  a/o a: 44% against 31%
+     count of e in neighbouring words: the same 48.4% (shuffled 45.3%), one apart 38.7% (shuffled 39.6%)
+     count of i in neighbouring words: the same 71.3% (shuffled 71.4%), one apart 12.9% (shuffled 12.9%)
+
+  hand 3: 11703 words, 69.2% fit the pattern, 1169 different settings
+     beginning  options above 2 %: 6   bits 2.07   - 42% o 25% qo 21% d 6% y 5% s 2%
+     bench      options above 2 %: 3   bits 1.05   - 75% ch 16% sh 9%
+     tall       options above 2 %: 4   bits 1.89   - 47% k 28% t 18% p 4% ckh 2% cth 1%
+     bench 2    options above 2 %: 2   bits 0.45   - 92% ch 7% sh 1%
+     e          options above 2 %: 3   bits 1.46   - 59% e 24% ee 16% eee 1%
+     a/o        options above 2 %: 3   bits 1.45   - 47% a 39% o 15%
+     i          options above 2 %: 3   bits 0.99   - 79% ii 12% i 9% iii 1%
+     d          options above 2 %: 2   bits 0.76   - 78% d 22%
+     closing    options above 2 %: 6   bits 2.04   - 46% n 18% l 17% r 15% m 2% s 2%
+     y          options above 2 %: 2   bits 0.97   - 59% y 41%
+     bits of a word: 8.34; if the places were free of each other: 13.13; settings possible: 93312
+     places tied inside the word (bits, the strongest):  a/o~closing 0.663  i~closing 0.606  closing~y 0.590  a/o~y 0.419  beginning~tall 0.401  e~closing 0.370  a/o~i 0.311  e~a/o 0.300
+     place of a word -> place of the next word (bits, the strongest):  y->beginning 0.122  closing->beginning 0.116  e->beginning 0.077  d->beginning 0.071  a/o->beginning 0.066  y->tall 0.064  closing->tall 0.060  d->tall 0.045
+     kept from word to word (same place):  beginning 0.018  bench 0.009  tall 0.040  bench 2 0.017  e 0.016  a/o 0.007  i 0.002  d 0.014  closing 0.018  y 0.011
+     first word of a line, against words inside (746 words; 436 do not fit):  beginning -: 23% against 45%  tall -: 63% against 45%  a/o -: 35% against 49%  y y: 28% against 42%
+     last word of a line, against words inside (597 words; 585 do not fit):  closing m: 22% against 1%  e -: 78% against 57%  a/o a: 51% against 37%  tall k: 22% against 30%
+     count of e in neighbouring words: the same 47.5% (shuffled 42.4%), one apart 35.7% (shuffled 36.4%)
+     count of i in neighbouring words: the same 62.5% (shuffled 64.0%), one apart 16.0% (shuffled 16.0%)
+
+  f49v: does the line under a margin glyph carry that glyph in more of its words? (26 lines)
+     share of the words of the line with the glyph, own line minus other lines: -0.038; glyphs permuted: +0.001, as high in 4029 of 5000
+     p (tall glyph): lines under it 0% of words with the glyph, other lines 1%
+     o (beginning): lines under it 67% of words with the glyph, other lines 67%
+     r (closing glyph): lines under it 0% of words with the glyph, other lines 14%
+     y (last place): lines under it 25% of words with the glyph, other lines 30%
+     e (count of e): lines under it 13% of words with the glyph, other lines 24%

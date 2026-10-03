@@ -1,0 +1,74 @@
+== fingerprints, plaintext Italian
+                                              bits     len  len_sd   rigid  st-end    once certain     ttr   hapax  repeat  bnd_mi   nb_mi
+  Voynich B merged                            1.89    4.38    1.54    0.80    0.83    0.99    0.08    0.19    0.66    0.01    0.24     177
+  Voynich B raw EVA                           2.04    4.46    1.58    0.81    1.13    1.00    0.07    0.24    0.69    0.01    0.25     119
+  H0 plain letters                            3.16    4.81    2.75    0.65    1.09    0.90    0.01    0.30    0.67    0.00    0.10     361
+  H1 reversed words                           3.16    4.81    2.75    0.65   -1.09    0.90    0.01    0.30    0.67    0.00    0.06     361
+  H2 rotated words                            3.46    4.81    2.75    0.62   -0.14    0.90    0.01    0.30    0.67    0.00    0.08     361
+  H3 swapped letter pairs                     3.58    4.81    2.75    0.63   -0.13    0.90    0.01    0.30    0.67    0.00    0.09     361
+  H4 interleaved letters                      3.63    4.81    2.75    0.65    0.33    0.90    0.00    0.30    0.67    0.00    0.10     361
+  H5 run together, re-split                   3.54    4.81    1.51    0.59   -0.03    0.94    0.01    0.84    0.89    0.00    0.68      17
+  H6 syllables as words                       2.81    2.34    0.69    0.68    0.60    1.00    0.01    0.08    0.33    0.00    0.50     841
+  H7 letter -> 2-glyph code                   2.35    9.62    5.51    0.79    0.80    0.96    0.19    0.30    0.67    0.00    0.05     361
+  H8 letter -> 2-glyph code, 2 homophones     2.97    9.62    5.51    0.79    0.64    0.87    0.06    0.59    0.86    0.00    0.04     -42
+  H9 la/ma padding                            2.28    9.33    5.23    0.81    0.30    0.90    0.27    0.30    0.67    0.00    0.07     361
+  H10 syllable block script                   2.06    3.00    0.00    1.00    2.25    1.00    0.13    0.08    0.33    0.00    0.47     841
+  H11 block script + variants + q-glue        2.37    3.69    0.67    0.91    2.37    1.00    0.02    0.25    0.48    0.00    0.69      39
+  H12 Naibbe-like chunks                      2.41    3.50    0.50    0.86    3.03    1.00    0.01    0.09    0.22    0.00    0.01     150
+  H13 no vowels (abjad)                       3.13    3.40    1.99    0.58    0.32    0.90    0.01    0.25    0.64    0.00    0.07     377
+  H14 abjad + final letter forms              3.03    3.40    1.99    0.83    0.80    1.00    0.01    0.25    0.64    0.00    0.10     377
+  H15 medieval contraction                    2.99    3.80    1.42    0.66    1.09    1.00    0.01    0.23    0.53    0.00    0.10     356
+  H16 abjad + finals + half the letters as 2 glyphs    2.28    4.95    2.94    0.87    0.56    1.00    0.15    0.25    0.64    0.00    0.09     377
+
+== distance to Voynich B merged (0 = identical fingerprint); all features | only features not used to design H11
+  Italian  H16 abjad + finals + half the letters as 2 glyphs 0.208   0.250
+  Italian  H14 abjad + final letter forms           0.213   0.231
+  Occitan  H16 abjad + finals + half the letters as 2 glyphs 0.213   0.303
+  Latin    H14 abjad + final letter forms           0.220   0.221
+  Latin    H15 medieval contraction                 0.240   0.234
+  Latin    H16 abjad + finals + half the letters as 2 glyphs 0.242   0.299
+  Latin    H13 no vowels (abjad)                    0.244   0.221
+  Occitan  H10 syllable block script                0.248   0.304
+  Italian  H15 medieval contraction                 0.248   0.251
+  Occitan  H15 medieval contraction                 0.257   0.250
+  Occitan  H6 syllables as words                    0.272   0.288
+  Occitan  H12 Naibbe-like chunks                   0.273   0.288
+  Occitan  H11 block script + variants + q-glue     0.274   0.260
+  Italian  H12 Naibbe-like chunks                   0.277   0.295
+  Latin    H12 Naibbe-like chunks                   0.282   0.316
+  Italian  H11 block script + variants + q-glue     0.288   0.275
+  Occitan  H13 no vowels (abjad)                    0.291   0.286
+  Latin    H11 block script + variants + q-glue     0.296   0.292
+  Occitan  H0 plain letters                         0.298   0.318
+  Italian  H0 plain letters                         0.299   0.266
+  Italian  H13 no vowels (abjad)                    0.302   0.231
+  Latin    H0 plain letters                         0.304   0.265
+  Italian  H7 letter -> 2-glyph code                0.307   0.427
+  Latin    H10 syllable block script                0.313   0.427
+  Occitan  H14 abjad + final letter forms           0.320   0.286
+  Occitan  H4 interleaved letters                   0.326   0.318
+  Italian  H4 interleaved letters                   0.327   0.266
+  Occitan  H1 reversed words                        0.328   0.318
+  Latin    H4 interleaved letters                   0.334   0.265
+  Italian  H6 syllables as words                    0.335   0.418
+  Italian  H1 reversed words                        0.336   0.266
+  Italian  H2 rotated words                         0.336   0.266
+  Italian  H10 syllable block script                0.336   0.425
+  Latin    H2 rotated words                         0.336   0.265
+  Latin    H6 syllables as words                    0.337   0.412
+  Latin    H7 letter -> 2-glyph code                0.338   0.449
+  Occitan  H2 rotated words                         0.338   0.318
+  Italian  H3 swapped letter pairs                  0.339   0.266
+  Occitan  H3 swapped letter pairs                  0.341   0.318
+  Latin    H1 reversed words                        0.341   0.265
+  Latin    H3 swapped letter pairs                  0.342   0.265
+  Occitan  H7 letter -> 2-glyph code                0.350   0.481
+  Italian  H9 la/ma padding                         0.353   0.415
+  Occitan  H9 la/ma padding                         0.355   0.458
+  Latin    H9 la/ma padding                         0.381   0.435
+  Occitan  H8 letter -> 2-glyph code, 2 homophones  0.398   0.512
+  Italian  H8 letter -> 2-glyph code, 2 homophones  0.399   0.534
+  Latin    H5 run together, re-split                0.421   0.438
+  Italian  H5 run together, re-split                0.421   0.381
+  Occitan  H5 run together, re-split                0.424   0.385
+  Latin    H8 letter -> 2-glyph code, 2 homophones  0.426   0.600

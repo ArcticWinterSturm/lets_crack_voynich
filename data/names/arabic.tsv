@@ -1,0 +1,116 @@
+name	kind	source	skeleton
+hamal	sign:aries	fa.wikipedia منطقةالبروج (Arabic names)	حمل
+thawr	sign:taurus	fa.wikipedia منطقةالبروج (Arabic names)	ثور
+jawza	sign:gemini	fa.wikipedia منطقةالبروج (Arabic names)	جوزاء
+saratan	sign:cancer	fa.wikipedia منطقةالبروج (Arabic names)	سرطان
+asad	sign:leo	fa.wikipedia منطقةالبروج (Arabic names)	اسد
+sunbula	sign:virgo	fa.wikipedia منطقةالبروج (Arabic names)	سنبلة
+mizan	sign:libra	fa.wikipedia منطقةالبروج (Arabic names)	ميزان
+aqrab	sign:scorpio	fa.wikipedia منطقةالبروج (Arabic names)	عقرب
+qaws	sign:sagittarius	fa.wikipedia منطقةالبروج (Arabic names)	قوس
+jady	sign:capricorn	fa.wikipedia منطقةالبروج (Arabic names)	جدي
+dalw	sign:aquarius	fa.wikipedia منطقةالبروج (Arabic names)	دلو
+hut	sign:pisces	fa.wikipedia منطقةالبروج (Arabic names)	حوت
+alhamal	sign:aries	fa.wikipedia منطقةالبروج (Arabic names), with the article	الحمل
+althawr	sign:taurus	fa.wikipedia منطقةالبروج (Arabic names), with the article	الثور
+aljawza	sign:gemini	fa.wikipedia منطقةالبروج (Arabic names), with the article	الجوزاء
+alsaratan	sign:cancer	fa.wikipedia منطقةالبروج (Arabic names), with the article	السرطان
+alasad	sign:leo	fa.wikipedia منطقةالبروج (Arabic names), with the article	الاسد
+alsunbula	sign:virgo	fa.wikipedia منطقةالبروج (Arabic names), with the article	السنبلة
+almizan	sign:libra	fa.wikipedia منطقةالبروج (Arabic names), with the article	الميزان
+alaqrab	sign:scorpio	fa.wikipedia منطقةالبروج (Arabic names), with the article	العقرب
+alqaws	sign:sagittarius	fa.wikipedia منطقةالبروج (Arabic names), with the article	القوس
+aljady	sign:capricorn	fa.wikipedia منطقةالبروج (Arabic names), with the article	الجدي
+aldalw	sign:aquarius	fa.wikipedia منطقةالبروج (Arabic names), with the article	الدلو
+alhut	sign:pisces	fa.wikipedia منطقةالبروج (Arabic names), with the article	الحوت
+adhra	sign:virgo	al-ʿadhrāʾ, the other Arabic name of Virgo, general knowledge	عذراء
+aladhra	sign:virgo	al-ʿadhrāʾ, the other Arabic name of Virgo, general knowledge	العذراء
+kanunalthani	month:1	en.wikipedia Arabic names of Gregorian months (Syriac names)	كانونالثاني
+shubat	month:2	en.wikipedia Arabic names of Gregorian months (Syriac names)	شباط
+adhar	month:3	en.wikipedia Arabic names of Gregorian months (Syriac names)	آذار
+nisan	month:4	en.wikipedia Arabic names of Gregorian months (Syriac names)	نيسان
+ayyar	month:5	en.wikipedia Arabic names of Gregorian months (Syriac names)	أيار
+haziran	month:6	en.wikipedia Arabic names of Gregorian months (Syriac names)	حزيران
+tammuz	month:7	en.wikipedia Arabic names of Gregorian months (Syriac names)	تموز
+ab	month:8	en.wikipedia Arabic names of Gregorian months (Syriac names)	آب
+aylul	month:9	en.wikipedia Arabic names of Gregorian months (Syriac names)	أيلول
+tishrinalawwal	month:10	en.wikipedia Arabic names of Gregorian months (Syriac names)	تشرينالأول
+tishrinalthani	month:11	en.wikipedia Arabic names of Gregorian months (Syriac names)	تشرينالثاني
+kanunalawwal	month:12	en.wikipedia Arabic names of Gregorian months (Syriac names)	كانونالأول
+kanun	month:1	short form	كانون
+tishrin	month:10	short form	تشرين
+muharram	month	en.wikipedia Islamic calendar	محرم
+safar	month	en.wikipedia Islamic calendar	صفر
+rabialawwal	month	en.wikipedia Islamic calendar	ربيعالأول
+rabialthani	month	en.wikipedia Islamic calendar	ربيعالثاني
+jumadaalula	month	en.wikipedia Islamic calendar	جمادىالأولى
+jumadaalthaniya	month	en.wikipedia Islamic calendar	جمادىالثانية
+rajab	month	en.wikipedia Islamic calendar	رجب
+shaban	month	en.wikipedia Islamic calendar	شعبان
+ramadan	month	en.wikipedia Islamic calendar	رمضان
+shawwal	month	en.wikipedia Islamic calendar	شوال
+dhualqada	month	en.wikipedia Islamic calendar	ذوالقعدة
+dhualhijja	month	en.wikipedia Islamic calendar	ذوالحجة
+rabi	month	en.wikipedia Islamic calendar	ربيع
+jumada	month	en.wikipedia Islamic calendar	جمادى
+zuhal	planet	Arabic planet names, general knowledge, not looked up in this run	زحل
+mushtari	planet	Arabic planet names, general knowledge, not looked up in this run	مشتري
+mirrikh	planet	Arabic planet names, general knowledge, not looked up in this run	مريخ
+shams	planet	Arabic planet names, general knowledge, not looked up in this run	شمس
+zuhara	planet	Arabic planet names, general knowledge, not looked up in this run	زهرة
+utarid	planet	Arabic planet names, general knowledge, not looked up in this run	عطارد
+qamar	planet	Arabic planet names, general knowledge, not looked up in this run	قمر
+almushtari	planet	Arabic planet names, general knowledge, not looked up in this run	المشتري
+almirrikh	planet	Arabic planet names, general knowledge, not looked up in this run	المريخ
+alshams	planet	Arabic planet names, general knowledge, not looked up in this run	الشمس
+alzuhara	planet	Arabic planet names, general knowledge, not looked up in this run	الزهرة
+alqamar	planet	Arabic planet names, general knowledge, not looked up in this run	القمر
+alsharatan	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الشرطان
+albutayn	mansion	en.wikipedia Lunar station (manāzil al-qamar)	البطين
+althurayya	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الثريا
+aldabaran	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الدبران
+alhaqa	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الهقعة
+alhana	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الهنعة
+aldhira	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الذراع
+alnathra	mansion	en.wikipedia Lunar station (manāzil al-qamar)	النثرة
+altarf	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الطرف
+aljabha	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الجبهة
+alzubra	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الزبرة
+alsarfa	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الصرفة
+alawwa	mansion	en.wikipedia Lunar station (manāzil al-qamar)	العواء
+alsimak	mansion	en.wikipedia Lunar station (manāzil al-qamar)	السماك
+alghafr	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الغفر
+alzubana	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الزبانى
+aliklil	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الإكليل
+alqalb	mansion	en.wikipedia Lunar station (manāzil al-qamar)	القلب
+alshawla	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الشولة
+alnaaim	mansion	en.wikipedia Lunar station (manāzil al-qamar)	النعائم
+albalda	mansion	en.wikipedia Lunar station (manāzil al-qamar)	البلدة
+sadaldhabih	mansion	en.wikipedia Lunar station (manāzil al-qamar)	سعدالذابح
+sadbula	mansion	en.wikipedia Lunar station (manāzil al-qamar)	سعدبلع
+sadalsuud	mansion	en.wikipedia Lunar station (manāzil al-qamar)	سعدالسعود
+sadalakhbiya	mansion	en.wikipedia Lunar station (manāzil al-qamar)	سعدالأخبية
+alfarghalawwal	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الفرغالأول
+alfarghalthani	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الفرغالثاني
+batnalhut	mansion	en.wikipedia Lunar station (manāzil al-qamar)	بطنالحوت
+alrisha	mansion	en.wikipedia Lunar station (manāzil al-qamar)	الرشاء
+alghul	star	en.wikipedia List of Arabic star names (Arabic originals)	الغول
+altair	star	en.wikipedia List of Arabic star names (Arabic originals)	الطائر
+alwaqi	star	en.wikipedia List of Arabic star names (Arabic originals)	الواقع
+rijl	star	en.wikipedia List of Arabic star names (Arabic originals)	رجل
+suhayl	star	en.wikipedia List of Arabic star names (Arabic originals)	سهيل
+alfard	star	en.wikipedia List of Arabic star names (Arabic originals)	الفرد
+alfakka	star	en.wikipedia List of Arabic star names (Arabic originals)	الفكة
+alghurab	star	en.wikipedia List of Arabic star names (Arabic originals)	الغراب
+alghumaysa	star	en.wikipedia List of Arabic star names (Arabic originals)	الغميصاء
+aljanb	star	en.wikipedia List of Arabic star names (Arabic originals)	الجنب
+alminkhar	star	en.wikipedia List of Arabic star names (Arabic originals)	المنخر
+almaraqq	star	en.wikipedia List of Arabic star names (Arabic originals)	المراق
+alkawkab	star	en.wikipedia List of Arabic star names (Arabic originals)	الكوكب
+althuban	star	en.wikipedia List of Arabic star names (Arabic originals)	الثعبان
+altinnin	star	en.wikipedia List of Arabic star names (Arabic originals)	التنين
+fumalhut	star	en.wikipedia List of Arabic star names (Arabic originals)	فمالحوت
+dhanab	star	en.wikipedia List of Arabic star names (Arabic originals)	ذنب
+alsaid	star	en.wikipedia List of Arabic star names (Arabic originals)	الساعد
+alanf	star	en.wikipedia List of Arabic star names (Arabic originals)	الأنف
+markab	star	en.wikipedia List of Arabic star names (Arabic originals)	مركب

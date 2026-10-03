@@ -1,0 +1,13 @@
+# f33v: herbář, ruka 2, arch E1
+
+f33v.1: [tar](Popisek f70v1.2, u postavy v zodiaku.) ar [daiin](Popisek f66r.82, popisek; a 4 dalších.) ydain cthey dols sheky ar aiin cs
+f33v.2: kchdy [dam](Popisek f65r.1, u rostliny; a 1 dalších.) dy [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) dain [chdy](Popisek f69r.14, popisek; a 2 dalších.) ytam [otam](Popisek f72r2.29, u postavy v zodiaku.) cham
+f33v.3: [dar](Popisek f67v1.4, popisek; a 4 dalších.) chckhy dy dyky ckhdy [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) dy kam dy
+f33v.4: tokar [shdy](Popisek fRos.66, popisek.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) qokar shd [otody](Popisek f70v2.9, u postavy v zodiaku; a 2 dalších.) chedy [ykedy](Popisek f75v.35, u postavy; a 1 dalších.) dodl dain
+f33v.5: tchdy [chody](Popisek f89v2.12, u kusu rostliny.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) chckhy [dor](Popisek fRos.146, popisek.) arl cthy dy ty dy [ykar](Popisek f67r2.9, popisek.) cheky dy
+f33v.6: ycheo [dar](Popisek f67v1.4, popisek; a 4 dalších.) [olaiin](Popisek f72r3.24, u postavy v zodiaku; a 2 dalších.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.) [oldy](Popisek f99v.4, u kusu rostliny.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) [chdy](Popisek f69r.14, popisek; a 2 dalších.)
+f33v.7: tshdy shefchdy [shckhdy](Popisek fRos.153, popisek.) oltedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) cheol orain chdyshdy porar
+f33v.8: [dar](Popisek f67v1.4, popisek; a 4 dalších.) ar [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) keedy [okchy](Popisek f67r2.5, popisek; a 1 dalších.) [okar](Popisek f67r2.3, popisek; a 4 dalších.) [okedy](Popisek f72v1.28, u postavy v zodiaku; a 3 dalších.) chy [daiin](Popisek f66r.82, popisek; a 4 dalších.) dy dy [dar](Popisek f67v1.4, popisek; a 4 dalších.) aiin [okary](Popisek f72v3.27, u postavy v zodiaku; a 4 dalších.)
+f33v.9: [sar](Popisek f100r.5, u kusu rostliny.) or aiin [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) or shkair [shol](Popisek f89r2.10, u kusu rostliny.) or chckhy ar aiin [okain](Popisek f67r2.28, popisek; a 3 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) dy
+f33v.10: lcho ar or [chey](Popisek f69r.8, popisek.) lodaiin o or [okeedy](Popisek f73r.11, u postavy v zodiaku.) [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.)
+f33v.11: [tar](Popisek f70v1.2, u postavy v zodiaku.) al keey [oram](Popisek f88r.13, u kusu rostliny.)

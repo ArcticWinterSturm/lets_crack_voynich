@@ -1,0 +1,30 @@
+# f1r: text, ruka 1, arch A1
+
+f1r.1: fachys ykal ar ataiin [shol](Popisek f89r2.10, u kusu rostliny.) shory cthres y kor sholdy
+f1r.2: [sory](Popisek f99r.39, u kusu rostliny.) ckhar or y kair chtaiin [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) ase cthar cthar [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)
+f1r.3: syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+f1r.4: soiin [oteey](Popisek f72r3.9, u postavy v zodiaku; a 3 dalších.) [oteos](Popisek f69r.5, popisek; a 1 dalších.) roloty cthiar [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) or [okan](Popisek f80r.10, u postavy.)
+f1r.5: sair y chear cthaiin cphar cfhaiin
+f1r.6: ydaraishy
+f1r.7: odar cy [shol](Popisek f89r2.10, u kusu rostliny.) cphoy oydar sh s cfhoaiin shodary
+f1r.8: yshey shody okchoy otchol chocthy os chy dain [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) kos
+f1r.9: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shos cfhol shody
+f1r.10: dain os teody
+f1r.11: ydain cphesaiin [ols](Popisek f67r2.2, popisek; a 2 dalších.) cphey ytain shoshy cphodal es
+f1r.12: oksho kshoy otairin [oteol](Popisek f100r.20, u kusu rostliny.) [okan](Popisek f80r.10, u postavy.) shodain sckhey [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f1r.13: shoy ckhey kodaiin cphy cphodaiils cthey sho oldain d
+f1r.14: dain oiin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [odaiin](Popisek f68r2.9, u hvězdy.) chodain [chdy](Popisek f69r.14, popisek; a 2 dalších.) [okain](Popisek f67r2.28, popisek; a 3 dalších.) cthy kod
+f1r.15: [daiin](Popisek f66r.82, popisek; a 4 dalších.) shckhey ckeo r [char](Popisek f69r.9, popisek; a 3 dalších.) shey kol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kor chal
+f1r.16: sho [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) shodan kshy [kchy](Popisek f67r2.10, popisek.) d or chodaiin sho koeam
+f1r.17: ycho tchey chekain sheo pshol dydyd cthy daictoy
+f1r.18: yto [shol](Popisek f89r2.10, u kusu rostliny.) she kodshey cphealy [dar](Popisek f67v1.4, popisek; a 4 dalších.) [ain](Popisek fRos.3, popisek; a 1 dalších.) dain ckhyds
+f1r.19: dchar shcthaiin okaiir [chey](Popisek f69r.8, popisek.) cthols dlocto
+f1r.20: shok [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) [chey](Popisek f69r.8, popisek.) dain ckhey
+f1r.21: [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) daiiin
+f1r.22: cpho shaiin shokcheey [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) tshodeesy shey pydeey cha ro [dar](Popisek f67v1.4, popisek; a 4 dalších.)
+f1r.23: ydoin [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dain cthal [dar](Popisek f67v1.4, popisek; a 4 dalších.) shear kaiin [dar](Popisek f67v1.4, popisek; a 4 dalších.) shey cthar
+f1r.24: cho kaiin shoaiin [okol](Popisek f67v1.5, popisek; a 6 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) far cthol [daiin](Popisek f66r.82, popisek; a 4 dalších.) ctholdar
+f1r.25: ycheey [okeey](Popisek f69r.8, popisek; a 5 dalších.) [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) okchey kokaiin [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f1r.26: dcheo shody koshey cthy ok [chey](Popisek f69r.8, popisek.) keey keey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) chtor
+f1r.27: [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) chok choty chotey
+f1r.28: dchaiin

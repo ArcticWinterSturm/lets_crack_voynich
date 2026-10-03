@@ -1,0 +1,9 @@
+judeoarabic_maimonides_guide_a: recipe without content 3.45; 18 signs -> 15 letters: e>י o>ל k>מ y>ה d>ת a>ר ch>ו l>א q>א i>כ n>ה r>א ckh>ב s>ח p>ק m>ד cph>פ g>ם
+judeoarabic_maimonides_guide_b: Voynich B, + spaces and line forms undone 3.54; 23 signs -> 21 letters: y>ה o>ו d>א e>י k>א ch>ב a>ל l>ת q>ק r>ד i>מ n>ר s>א ckh>ע m>ם p>ש h>נ cph>פ g>ג c>ח x>צ j>ז iiii>כ
+judeoarabic_maimonides_guide_c: real text, 8 % letters wrong 
+latin_aegidius_corboliensis_medicaminum_a: recipe without content 3.47; 18 signs -> 14 letters: e>r o>u k>i y>s d>i a>n ch>e l>t q>q i>a n>m r>o ckh>u s>a p>c m>e cph>p g>l
+latin_aegidius_corboliensis_medicaminum_b: Voynich B, + spaces and line forms undone 3.14; 23 signs -> 19 letters: y>a o>e d>t e>i k>r ch>u a>i l>t q>p r>s i>o n>n s>m ckh>l m>c p>g h>d cph>b g>x c>f x>d j>d iiii>q
+latin_aegidius_corboliensis_medicaminum_c: real text, 8 % letters wrong 
+arabic_abu_bakr_baytar_kamil_sinaatayn_a: recipe without content 3.46; 18 signs -> 17 letters: e>ي o>ا k>ل y>ه d>ر a>ا ch>ب l>ك q>و i>ح n>د r>ن ckh>ع s>ف p>س m>ت cph>ق g>م
+arabic_abu_bakr_baytar_kamil_sinaatayn_b: real text, 8 % letters wrong 
+arabic_abu_bakr_baytar_kamil_sinaatayn_c: Voynich B, + spaces and line forms undone 3.35; 23 signs -> 21 letters: y>ه o>ا d>ر e>ي k>ل ch>و a>ا l>ب q>و r>ن i>م n>ة s>د ckh>س m>ت p>ق h>ك cph>ف g>ح c>ع x>ج j>ط iiii>ش

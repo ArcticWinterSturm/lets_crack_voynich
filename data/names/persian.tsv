@@ -1,0 +1,35 @@
+name	kind	source	skeleton
+barre	sign:aries	fa.wikipedia منطقةالبروج (Persian names)	بره
+gav	sign:taurus	fa.wikipedia منطقةالبروج (Persian names)	گاو
+dopeykar	sign:gemini	fa.wikipedia منطقةالبروج (Persian names)	دوپیکر
+kharchang	sign:cancer	fa.wikipedia منطقةالبروج (Persian names)	خرچنگ
+shir	sign:leo	fa.wikipedia منطقةالبروج (Persian names)	شیر
+dushize	sign:virgo	fa.wikipedia منطقةالبروج (Persian names)	دوشیزه
+tarazu	sign:libra	fa.wikipedia منطقةالبروج (Persian names)	ترازو
+kazhdom	sign:scorpio	fa.wikipedia منطقةالبروج (Persian names)	کژدم
+kamangir	sign:sagittarius	fa.wikipedia منطقةالبروج (Persian names)	کمانگیر
+bozghale	sign:capricorn	fa.wikipedia منطقةالبروج (Persian names)	بزغاله
+abriz	sign:aquarius	fa.wikipedia منطقةالبروج (Persian names)	آبریز
+mahi	sign:pisces	fa.wikipedia منطقةالبروج (Persian names)	ماهی
+khushe	sign:virgo	older Persian name (al-Biruni), general knowledge	خوشه
+kaman	sign:sagittarius	older Persian name (al-Biruni), general knowledge	کمان
+dul	sign:aquarius	older Persian name (al-Biruni), general knowledge	دول
+farvardin	month:4	en.wikipedia Iranian calendars	فروردین
+ordibehesht	month:5	en.wikipedia Iranian calendars	اردیبهشت
+khordad	month:6	en.wikipedia Iranian calendars	خرداد
+tir	month:7	en.wikipedia Iranian calendars	تیر
+amordad	month:8	en.wikipedia Iranian calendars	امرداد
+shahrivar	month:9	en.wikipedia Iranian calendars	شهریور
+mehr	month:10	en.wikipedia Iranian calendars	مهر
+aban	month:11	en.wikipedia Iranian calendars	آبان
+azar	month:12	en.wikipedia Iranian calendars	آذر
+dey	month:1	en.wikipedia Iranian calendars	دی
+bahman	month:2	en.wikipedia Iranian calendars	بهمن
+esfand	month:3	en.wikipedia Iranian calendars	اسفند
+mordad	month:8	common form of Amordad	مرداد
+keyvan	planet	Persian planet names, general knowledge, not looked up in this run	کیوان
+hormozd	planet	Persian planet names, general knowledge, not looked up in this run	هرمزد
+bahram	planet	Persian planet names, general knowledge, not looked up in this run	بهرام
+khorshid	planet	Persian planet names, general knowledge, not looked up in this run	خورشید
+nahid	planet	Persian planet names, general knowledge, not looked up in this run	ناهید
+mah	planet	Persian planet names, general knowledge, not looked up in this run	ماه

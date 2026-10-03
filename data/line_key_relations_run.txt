@@ -1,0 +1,90 @@
+
+hand 1: 1074 lines not beginning with a tall glyph; bits by which a relation differs between lines by their first glyph, against the first glyphs dealt among the lines of a page
+  as written
+    beginning -> core            0.0284   (dealt 0.0277 ± 0.0023)   z +0.3
+    core -> ending               0.0661   (dealt 0.0688 ± 0.0033)   z -0.8
+    beginning -> ending          0.0538   (dealt 0.0524 ± 0.0029)   z +0.5
+    place -> beginning           0.0268   (dealt 0.0260 ± 0.0022)   z +0.3
+    place -> ending              0.0681   (dealt 0.0705 ± 0.0038)   z -0.6
+    place -> core                0.0532   (dealt 0.0554 ± 0.0036)   z -0.6
+    place -> tall glyph          0.0052   (dealt 0.0044 ± 0.0009)   z +0.9
+    seam: last -> next first     0.0937   (dealt 0.0839 ± 0.0035)   z +2.8
+    ending -> next beginning     0.0703   (dealt 0.0653 ± 0.0037)   z +1.3
+    ending -> next core          0.1230   (dealt 0.1230 ± 0.0046)   z +0.0
+    core -> next core            0.0994   (dealt 0.0994 ± 0.0046)   z +0.0
+    ending -> next ending        0.1553   (dealt 0.1547 ± 0.0055)   z +0.1
+    tall -> next tall            0.0008   (dealt 0.0007 ± 0.0004)   z +0.0
+  planted: beginnings moved along the line by the key
+    beginning -> core            0.1358   (dealt 0.0422 ± 0.0027)   z +34.2
+    core -> ending               0.0669   (dealt 0.0675 ± 0.0034)   z -0.2
+    beginning -> ending          0.0825   (dealt 0.0544 ± 0.0026)   z +10.7
+    place -> beginning           0.0515   (dealt 0.0266 ± 0.0021)   z +11.7
+    place -> ending              0.0686   (dealt 0.0708 ± 0.0036)   z -0.6
+    place -> core                0.0538   (dealt 0.0549 ± 0.0033)   z -0.3
+    place -> tall glyph          0.0052   (dealt 0.0043 ± 0.0010)   z +0.9
+    seam: last -> next first     0.1347   (dealt 0.0899 ± 0.0040)   z +11.1
+    ending -> next beginning     0.1025   (dealt 0.0616 ± 0.0035)   z +11.8
+    ending -> next core          0.1217   (dealt 0.1221 ± 0.0047)   z -0.1
+    core -> next core            0.0979   (dealt 0.0983 ± 0.0044)   z -0.1
+    ending -> next ending        0.1550   (dealt 0.1560 ± 0.0056)   z -0.2
+    tall -> next tall            0.0008   (dealt 0.0007 ± 0.0004)   z +0.1
+
+hand 2: 932 lines not beginning with a tall glyph; bits by which a relation differs between lines by their first glyph, against the first glyphs dealt among the lines of a page
+  as written
+    beginning -> core            0.0246   (dealt 0.0215 ± 0.0020)   z +1.6
+    core -> ending               0.0729   (dealt 0.0712 ± 0.0033)   z +0.5
+    beginning -> ending          0.0558   (dealt 0.0563 ± 0.0027)   z -0.2
+    place -> beginning           0.0281   (dealt 0.0256 ± 0.0021)   z +1.2
+    place -> ending              0.0782   (dealt 0.0727 ± 0.0037)   z +1.5
+    place -> core                0.0544   (dealt 0.0536 ± 0.0032)   z +0.3
+    place -> tall glyph          0.0052   (dealt 0.0042 ± 0.0010)   z +1.0
+    seam: last -> next first     0.0513   (dealt 0.0553 ± 0.0027)   z -1.5
+    ending -> next beginning     0.0603   (dealt 0.0605 ± 0.0033)   z -0.1
+    ending -> next core          0.1323   (dealt 0.1291 ± 0.0042)   z +0.8
+    core -> next core            0.0896   (dealt 0.0850 ± 0.0039)   z +1.2
+    ending -> next ending        0.1880   (dealt 0.1865 ± 0.0058)   z +0.3
+    tall -> next tall            0.0000   (dealt 0.0006 ± 0.0004)   z -1.3
+  planted: beginnings moved along the line by the key
+    beginning -> core            0.1309   (dealt 0.0400 ± 0.0024)   z +37.5
+    core -> ending               0.0724   (dealt 0.0711 ± 0.0034)   z +0.4
+    beginning -> ending          0.0852   (dealt 0.0569 ± 0.0028)   z +10.0
+    place -> beginning           0.0408   (dealt 0.0252 ± 0.0022)   z +7.2
+    place -> ending              0.0790   (dealt 0.0728 ± 0.0036)   z +1.7
+    place -> core                0.0549   (dealt 0.0538 ± 0.0029)   z +0.4
+    place -> tall glyph          0.0052   (dealt 0.0043 ± 0.0010)   z +0.9
+    seam: last -> next first     0.0985   (dealt 0.0612 ± 0.0032)   z +11.8
+    ending -> next beginning     0.1326   (dealt 0.0649 ± 0.0034)   z +19.8
+    ending -> next core          0.1325   (dealt 0.1287 ± 0.0049)   z +0.8
+    core -> next core            0.0902   (dealt 0.0847 ± 0.0038)   z +1.4
+    ending -> next ending        0.1876   (dealt 0.1870 ± 0.0060)   z +0.1
+    tall -> next tall            0.0000   (dealt 0.0005 ± 0.0004)   z -1.2
+
+hand 3: 840 lines not beginning with a tall glyph; bits by which a relation differs between lines by their first glyph, against the first glyphs dealt among the lines of a page
+  as written
+    beginning -> core            0.0192   (dealt 0.0198 ± 0.0016)   z -0.4
+    core -> ending               0.0787   (dealt 0.0796 ± 0.0036)   z -0.2
+    beginning -> ending          0.0489   (dealt 0.0519 ± 0.0025)   z -1.2
+    place -> beginning           0.0244   (dealt 0.0240 ± 0.0019)   z +0.2
+    place -> ending              0.0788   (dealt 0.0729 ± 0.0032)   z +1.8
+    place -> core                0.0582   (dealt 0.0530 ± 0.0031)   z +1.7
+    place -> tall glyph          0.0057   (dealt 0.0042 ± 0.0009)   z +1.6
+    seam: last -> next first     0.0582   (dealt 0.0570 ± 0.0030)   z +0.4
+    ending -> next beginning     0.0550   (dealt 0.0560 ± 0.0031)   z -0.3
+    ending -> next core          0.1214   (dealt 0.1220 ± 0.0045)   z -0.1
+    core -> next core            0.0810   (dealt 0.0840 ± 0.0037)   z -0.8
+    ending -> next ending        0.1827   (dealt 0.1816 ± 0.0052)   z +0.2
+    tall -> next tall            0.0008   (dealt 0.0006 ± 0.0005)   z +0.3
+  planted: beginnings moved along the line by the key
+    beginning -> core            0.1163   (dealt 0.0359 ± 0.0023)   z +34.4
+    core -> ending               0.0783   (dealt 0.0795 ± 0.0033)   z -0.3
+    beginning -> ending          0.0671   (dealt 0.0542 ± 0.0025)   z +5.1
+    place -> beginning           0.0352   (dealt 0.0251 ± 0.0020)   z +5.0
+    place -> ending              0.0790   (dealt 0.0727 ± 0.0034)   z +1.8
+    place -> core                0.0579   (dealt 0.0527 ± 0.0030)   z +1.7
+    place -> tall glyph          0.0057   (dealt 0.0041 ± 0.0009)   z +1.9
+    seam: last -> next first     0.0936   (dealt 0.0626 ± 0.0033)   z +9.5
+    ending -> next beginning     0.0890   (dealt 0.0592 ± 0.0032)   z +9.2
+    ending -> next core          0.1222   (dealt 0.1216 ± 0.0048)   z +0.1
+    core -> next core            0.0812   (dealt 0.0845 ± 0.0035)   z -0.9
+    ending -> next ending        0.1828   (dealt 0.1818 ± 0.0052)   z +0.2
+    tall -> next tall            0.0008   (dealt 0.0006 ± 0.0004)   z +0.5

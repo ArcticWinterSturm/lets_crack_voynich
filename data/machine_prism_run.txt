@@ -1,0 +1,96 @@
+  the tool: beginning 6; bench 3; tall 6; bench 2 2; e 3; a/o 3; i 3; d 2; closing 6; y 2
+     settings: 139968; written apart from every other (read back by the pattern): 135992
+     order of turning, the fastest ring first (by the share of rest in hands 1, 2, 3): beginning, closing, a/o, tall, y, e, bench, d, i, bench 2
+     three pieces: 210 front settings, 26 of the counts, 24 back settings; 131040 words, 48 of them written by two settings
+  manuscript, hand 1
+     share of rest on every place:  beginning 45%  bench 70%  tall 58%  bench 2 88%  e 78%  a/o 35%  i 84%  d 94%  closing 40%  y 71%
+     strongest front tie 0.359, strongest back tie 0.589, strongest tie of a front and a back place 0.151;  a/o~closing 0.589  i~closing 0.523  closing~y 0.403  beginning~tall 0.359  a/o~i 0.312
+     bits of a word: 8.46; if the places were free of each other: 12.50; different settings: 1317; 77.8% of the words fit the pattern
+  manuscript, hand 2
+     share of rest on every place:  beginning 36%  bench 75%  tall 50%  bench 2 93%  e 61%  a/o 58%  i 84%  d 71%  closing 50%  y 53%
+     strongest front tie 0.401, strongest back tie 0.662, strongest tie of a front and a back place 0.118;  closing~y 0.662  a/o~closing 0.644  i~closing 0.564  a/o~y 0.415  beginning~tall 0.401
+     bits of a word: 7.82; if the places were free of each other: 12.83; different settings: 935; 74.8% of the words fit the pattern
+  manuscript, hand 3
+     share of rest on every place:  beginning 42%  bench 75%  tall 47%  bench 2 92%  e 59%  a/o 47%  i 79%  d 78%  closing 46%  y 59%
+     strongest front tie 0.401, strongest back tie 0.663, strongest tie of a front and a back place 0.080;  a/o~closing 0.663  i~closing 0.605  closing~y 0.590  a/o~y 0.419  beginning~tall 0.401
+     bits of a word: 8.34; if the places were free of each other: 13.13; different settings: 1169; 69.2% of the words fit the pattern
+  control, hand 2 with every place dealt among the words of the page on its own
+     share of rest on every place:  beginning 36%  bench 75%  tall 50%  bench 2 93%  e 61%  a/o 58%  i 84%  d 71%  closing 50%  y 53%
+     strongest front tie 0.000, strongest back tie 0.001, strongest tie of a front and a back place 0.001;  tall~closing 0.001  e~d 0.001  beginning~d 0.001  tall~a/o 0.001  d~y 0.001
+     bits of a word: 11.37; if the places were free of each other: 12.83; different settings: 4174; 100.0% of the words fit the pattern
+  control, words drawn from free rings with the shares of hand 2
+     share of rest on every place:  beginning 36%  bench 75%  tall 51%  bench 2 93%  e 62%  a/o 58%  i 83%  d 72%  closing 50%  y 53%
+     strongest front tie 0.000, strongest back tie 0.000, strongest tie of a front and a back place 0.001;  tall~i 0.001  tall~e 0.001  tall~closing 0.000  e~closing 0.000  a/o~i 0.000
+     bits of a word: 11.88; if the places were free of each other: 12.82; different settings: 7691; 100.0% of the words fit the pattern
+  control, the same with a tie planted: y stands exactly when the closing ring rests
+     share of rest on every place:  beginning 36%  bench 75%  tall 51%  bench 2 93%  e 62%  a/o 58%  i 83%  d 72%  closing 50%  y 50%
+     strongest front tie 0.000, strongest back tie 1.000, strongest tie of a front and a back place 0.001;  closing~y 1.000  tall~i 0.001  tall~e 0.001  tall~closing 0.000  e~closing 0.000
+     bits of a word: 11.16; if the places were free of each other: 12.82; different settings: 5897; 100.0% of the words fit the pattern
+
+  syllable as a number: 50 texts
+     facts passed of 21: median 4.0, best 7
+     word gain: median 0.939, lowest 0.384
+     core gain: median 0.028, lowest 0.005
+     ending -> next core: median 0.048;  place in line -> ending: median -0.000
+     four commonest cores: median 61% of the words
+     written words found in Voynich B: median 55%
+     glyphs per letter of the input: median 0.97
+     different words in the first 10000: median 838.0, in 20000: median 1113.5; of them standing once: median 32%
+     read back: median 100.0% of the written words, lowest 100.0%;  units that have a setting of their own: median 100.0%
+     share of rest on every place:  beginning 13%  bench 100%  tall 71%  bench 2 100%  e 100%  a/o 59%  i 100%  d 100%  closing 26%  y 97%
+     places tied inside the word: strongest front tie median 0.004, strongest back tie median 0.014, strongest tie of a front and a back place 0.042
+     strongest tie of any two places: median 0.042;  which: tall~a/o (45), tall~y (3), beginning~closing (2)
+     bits of a word: median 7.91; if the places were free of each other: 8.08; different settings: 1113.5
+     rings turned from one word to the next: median 2.72 of 10
+     fails in more than half: hapax share (50), word boundary coupling (50), coupling inside line (mbit) (50), last glyph / word as predictor (50), k-stems: ok after -n (50), ch-stems with a prefix (50), word-bigram gain (bits) (50), word length spread (49), ABA vs last-glyph chain (49), ending climate (mbit) (49), bits per glyph (48), Zipf top-20 length ratio (46), repeated bigrams vs shuffled (43), word entropy (bits) (41), k-stems: qok after -y (41), type/token (9000 words) (39), coupling across line (mbit) (34), frequent words in bursts (33)
+
+  syllable in three pieces: 50 texts
+     facts passed of 21: median 4.0, best 9
+     word gain: median 0.863, lowest 0.476
+     core gain: median 0.317, lowest 0.115
+     ending -> next core: median 0.168;  place in line -> ending: median -0.000
+     four commonest cores: median 40% of the words
+     written words found in Voynich B: median 28%
+     glyphs per letter of the input: median 1.25
+     different words in the first 10000: median 810.0, in 20000: median 1062.0; of them standing once: median 30%
+     read back: median 98.3% of the written words, lowest 87.9%;  units that have a setting of their own: median 98.6%
+     share of rest on every place:  beginning 21%  bench 99%  tall 57%  bench 2 100%  e 56%  a/o 26%  i 92%  d 99%  closing 60%  y 94%
+     places tied inside the word: strongest front tie median 0.017, strongest back tie median 0.037, strongest tie of a front and a back place 0.068
+     strongest tie of any two places: median 0.143;  which: e~a/o (42), beginning~a/o (3), beginning~closing (3)
+     bits of a word: median 7.90; if the places were free of each other: 9.65; different settings: 1062.0
+     rings turned from one word to the next: median 3.56 of 10
+     fails in more than half: positional rigidity (50), hapax share (50), coupling across line (mbit) (50), ch-stems with a prefix (50), word-bigram gain (bits) (50), ending climate (mbit) (50), ABA vs last-glyph chain (49), bits per glyph (48), last glyph / word as predictor (46), repeated bigrams vs shuffled (43), k-stems: ok after -n (43), type/token (9000 words) (42), k-stems: qok after -y (42), word entropy (bits) (41), coupling inside line (mbit) (35), frequent words in bursts (33), word boundary coupling (32), Zipf top-20 length ratio (29)
+
+  syllable as a number
+     aqua  ->  qo am   (1.00 glyphs per letter; read back: a qua)
+        a      places in the lists (from 0) [1]  parts   rings qo - - - - - - - - -  turned: beginning  ->  qo
+        qua    places in the lists (from 0) [64]  parts   rings - - - - - a - - m -  turned: beginning, a/o, closing  ->  am
+     aqua vite bis in die  ->  qo am sal r sta s dtan   (1.00 glyphs per letter; read back: a qua vi te bis in die)
+        a      places in the lists (from 0) [1]  parts   rings qo - - - - - - - - -  turned: beginning  ->  qo
+        qua    places in the lists (from 0) [64]  parts   rings - - - - - a - - m -  turned: beginning, a/o, closing  ->  am
+        vi     places in the lists (from 0) [45]  parts   rings s - - - - a - - l -  turned: beginning, closing  ->  sal
+        te     places in the lists (from 0) [17]  parts   rings - - - - - - - - r -  turned: beginning, a/o, closing  ->  r
+        bis    places in the lists (from 0) [249]  parts   rings s - t - - a - - - -  turned: beginning, tall, a/o, closing  ->  sta
+        in     places in the lists (from 0) [4]  parts   rings s - - - - - - - - -  turned: tall, a/o  ->  s
+        die    places in the lists (from 0) [259]  parts   rings d - t - - a - - n -  turned: beginning, tall, a/o, closing  ->  dtan
+     aqua with the lists made from latin_legenda_aurea:  dn sks
+
+  word as a number
+     aqua  ->  yn   (0.50 glyphs per letter; read back: aqua)
+        aqua   places in the lists (from 0) [15]  parts   rings y - - - - - - - n -  turned: beginning, closing  ->  yn
+     aqua vite bis in die: not in the list of words: vite
+     aqua with the lists made from latin_legenda_aurea:  dckhom
+
+  syllable in three pieces
+     aqua  ->  e otii   (1.00 glyphs per letter; read back: a qua)
+        a      places in the lists (from 0) [0, 2, 0]  parts ('', 'a', '')  rings - - - - e - - - - -  turned: e  ->  e
+        qua    places in the lists (from 0) [13, 8, 0]  parts ('q', 'ua', '')  rings o - t - - - ii - - -  turned: beginning, tall, e, i  ->  otii
+     aqua vite bis in die  ->  e otii yko oa skon or yaii   (1.12 glyphs per letter; read back: a qua vi te bis in die)
+        a      places in the lists (from 0) [0, 2, 0]  parts ('', 'a', '')  rings - - - - e - - - - -  turned: e  ->  e
+        qua    places in the lists (from 0) [13, 8, 0]  parts ('q', 'ua', '')  rings o - t - - - ii - - -  turned: beginning, tall, e, i  ->  otii
+        vi     places in the lists (from 0) [10, 1, 0]  parts ('v', 'i', '')  rings y - k - - o - - - -  turned: beginning, tall, a/o, i  ->  yko
+        te     places in the lists (from 0) [1, 0, 0]  parts ('t', 'e', '')  rings o - - - - a - - - -  turned: beginning, tall, a/o  ->  oa
+        bis    places in the lists (from 0) [11, 1, 2]  parts ('b', 'i', 's')  rings s - k - - o - - n -  turned: beginning, tall, a/o, closing  ->  skon
+        in     places in the lists (from 0) [0, 1, 3]  parts ('', 'i', 'n')  rings - - - - - o - - r -  turned: beginning, tall, closing  ->  or
+        die    places in the lists (from 0) [4, 9, 0]  parts ('d', 'ie', '')  rings y - - - - a ii - - -  turned: beginning, a/o, i, closing  ->  yaii
+     aqua with the lists made from latin_legenda_aurea:  e skeeii

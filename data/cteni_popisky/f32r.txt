@@ -1,0 +1,21 @@
+# f32r: herbář, ruka 1, arch D1
+
+f32r.1: fchaiin shykeody daiiody dain sho tchy [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) qopy
+f32r.2: [okor](Popisek f82r.34, u postavy; a 2 dalších.) [okchor](Popisek f68r2.15, u hvězdy.) sheor ckhy [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) dshodar qotchol
+f32r.3: qokchor [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) cthol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) dol dcheodain [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f32r.4: schor dshor ytsho dain [daiin](Popisek f66r.82, popisek; a 4 dalších.) choddal
+f32r.5: qotchy qokchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f32r.6: fcho tcheychedy
+f32r.7: [otol](Popisek f68r1.25, u hvězdy; a 4 dalších.) dol ol [dair](Popisek f69r.14, popisek; a 1 dalších.)
+f32r.8: qo ar [daiin](Popisek f66r.82, popisek; a 4 dalších.) [dam](Popisek f65r.1, u rostliny; a 1 dalších.)
+f32r.9: dytchor [dary](Popisek f66r.4, popisek; a 2 dalších.)
+f32r.10: [dchor](Popisek fRos.9, popisek.) ctho [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f32r.11: shos chckhol n
+f32r.12: shodaiin
+f32r.13: otcho rol dain [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthy
+f32r.14: schey qot shey [daiin](Popisek f66r.82, popisek; a 4 dalších.) cths
+f32r.15: qokchy qotol [doiir](Popisek f84r.6, u postavy.) ol
+f32r.16: otchol [chey](Popisek f69r.8, popisek.) soty
+f32r.17: chokeol dchoty
+f32r.18: doiin sho shy
+f32r.19: dol [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) [dan](Popisek f71v.10, u postavy v zodiaku; a 1 dalších.)

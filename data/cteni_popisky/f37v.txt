@@ -1,0 +1,25 @@
+# f37v: herbář, ruka 1, arch E4
+
+f37v.1: tshody qocthy qotoldy chopdain sol
+f37v.2: [dor](Popisek fRos.146, popisek.) [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) cthor orchochor [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.3: qokchon shy chon [daiin](Popisek f66r.82, popisek; a 4 dalších.) dy
+f37v.4: dshor dytory dshor [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.5: [dchor](Popisek fRos.9, popisek.) qotol ykchon dain
+f37v.6: yokor ytchor [saiin](Popisek f66r.12, popisek.) [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
+f37v.7: qotchor [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.8: qotor choiin chetchy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.9: [dor](Popisek fRos.146, popisek.) [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) sho daiiin [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.10: soiin [chey](Popisek f69r.8, popisek.) o koiin [chey](Popisek f69r.8, popisek.) tom
+f37v.11: qotoiin choror cthol [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.12: [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) shyly sheaiin do tody
+f37v.13: sotoiiin
+f37v.14: todain cphaiin cphorods
+f37v.15: soiiin cheoky [daiin](Popisek f66r.82, popisek; a 4 dalších.) dain
+f37v.16: qotor [daiin](Popisek f66r.82, popisek; a 4 dalších.) chotaiin
+f37v.17: sokchor qokoiiin ykeeols
+f37v.18: oyteey [daiin](Popisek f66r.82, popisek; a 4 dalších.) daiinody
+f37v.19: [daiin](Popisek f66r.82, popisek; a 4 dalších.) qkaiin qotal [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f37v.20: y chockahy ykol [daiin](Popisek f66r.82, popisek; a 4 dalších.) s
+f37v.21: oshctho do [daiin](Popisek f66r.82, popisek; a 4 dalších.) cthols
+f37v.22: qotol ytoiin chocthhy
+f37v.23: yto [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.)

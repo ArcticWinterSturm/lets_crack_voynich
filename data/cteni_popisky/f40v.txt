@@ -1,0 +1,21 @@
+# f40v: herbář, ruka 2, arch E1
+
+f40v.1: pchedain chefaiin [oldy](Popisek f99v.4, u kusu rostliny.)
+f40v.2: todar qokaiin ol arag
+f40v.3: s [air](Popisek f66r.26, popisek; a 4 dalších.) [ain](Popisek fRos.3, popisek; a 1 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) [okam](Popisek f72r2.25, u postavy v zodiaku; a 2 dalších.)
+f40v.4: taraiin [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) chckhy
+f40v.5: solaiin [okar](Popisek f67r2.3, popisek; a 4 dalších.) [oly](Popisek f69r.16, popisek.) chckhy
+f40v.6: qoeedaiin ol chedy [daiin](Popisek f66r.82, popisek; a 4 dalších.)
+f40v.7: shody qokol chedy s ar
+f40v.8: chodaiin chkalykedy [okal](Popisek f67r2.22, popisek; a 6 dalších.)
+f40v.9: tchy pchody pchdy kor ol
+f40v.10: tchkaiin tchedy qokaiin [oraiin](Popisek fRos.91, popisek.)
+f40v.11: schedy qokol chedy dalor aithy
+f40v.12: ycheekeey [daiin](Popisek f66r.82, popisek; a 4 dalších.) [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.)
+f40v.13: toees chedy kedy olfchedy qokedy [daiin](Popisek f66r.82, popisek; a 4 dalších.) chefain
+f40v.14: [saiin](Popisek f66r.12, popisek.) o lchey kchedy [okar](Popisek f67r2.3, popisek; a 4 dalších.) qokchdy dy qokees am [chdy](Popisek f69r.14, popisek; a 2 dalších.)
+f40v.15: qokchey qody or aiiin o kaiin o ckhy sheod faimy
+f40v.16: [shol](Popisek f89r2.10, u kusu rostliny.) kedy lor ar [okar](Popisek f67r2.3, popisek; a 4 dalších.) qoky kedy r [yteey](Popisek f69r.14, popisek.) qokam
+f40v.17: tochey qokeedy qokaiin [okeos](Popisek f73r.20, u postavy v zodiaku; a 2 dalších.) qokar [okees](Popisek f70v2.20, u postavy v zodiaku.) ar [oky](Popisek f68r3.15, u hvězdy; a 7 dalších.)
+f40v.18: [saiin](Popisek f66r.12, popisek.) [otain](Popisek f72r1.9, u postavy v zodiaku; a 1 dalších.) chckhy [okal](Popisek f67r2.22, popisek; a 6 dalších.) [okair](Popisek f69r.15, popisek.) [arol](Popisek f99v.8, u kusu rostliny.) qokey [okary](Popisek f72v3.27, u postavy v zodiaku; a 4 dalších.)
+f40v.19: pchedy [chetar](Popisek f69r.17, popisek.) ofair [arody](Popisek f88v.4, u kusu rostliny.)

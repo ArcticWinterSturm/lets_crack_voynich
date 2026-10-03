@@ -1,0 +1,21 @@
+
+  hand 1: 10172 words, 2129 word types; held-out gain of the class bigram, bits a word
+    as written                  -0.008   (train MI 1.069)
+    seam kept, 10 shuffles      -0.013 ± 0.002   least -0.017   most -0.010   written above the null by +2.3 sd
+    letters planted at 100%     -0.032   (-0.031, -0.033, -0.032)   places that got their letter 73%   above the most of the nulls in 0 of 3
+    letters planted at  50%     -0.028   (-0.029, -0.026, -0.030)   places that got their letter 74%   above the most of the nulls in 0 of 3
+    letters planted at  25%     -0.022   (-0.020, -0.021, -0.024)   places that got their letter 74%   above the most of the nulls in 0 of 3
+
+  hand 2: 10770 words, 1629 word types; held-out gain of the class bigram, bits a word
+    as written                   0.074   (train MI 0.960)
+    seam kept, 10 shuffles       0.045 ± 0.008   least 0.033   most 0.064   written above the null by +3.4 sd
+    letters planted at 100%     -0.016   (-0.016, -0.017, -0.017)   places that got their letter 75%   above the most of the nulls in 0 of 3
+    letters planted at  50%     -0.003   (-0.001, 0.001, -0.009)   places that got their letter 73%   above the most of the nulls in 0 of 3
+    letters planted at  25%      0.017   (0.027, 0.021, 0.002)   places that got their letter 74%   above the most of the nulls in 0 of 3
+
+  hand 3: 11481 words, 2259 word types; held-out gain of the class bigram, bits a word
+    as written                   0.032   (train MI 1.031)
+    seam kept, 10 shuffles       0.020 ± 0.005   least 0.011   most 0.029   written above the null by +2.2 sd
+    letters planted at 100%     -0.024   (-0.025, -0.020, -0.026)   places that got their letter 79%   above the most of the nulls in 0 of 3
+    letters planted at  50%     -0.013   (-0.012, -0.013, -0.015)   places that got their letter 78%   above the most of the nulls in 0 of 3
+    letters planted at  25%     -0.004   (-0.006, -0.003, -0.002)   places that got their letter 79%   above the most of the nulls in 0 of 3

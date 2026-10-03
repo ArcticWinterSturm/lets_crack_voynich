@@ -1,0 +1,73 @@
+  step 1: 50 texts in Latin script, 20000 words of each; named: latin = latin_herbarium_egerton747, italian = italian_boccaccio_comento_inferno, mhg = mhg_herbort_von_fritzlar_liet_von
+
+  (a) the length of the word, in glyphs and in pieces (a piece is one setting of two discs of 17 and a counter of e)
+     hand 1: 10481 words; glyphs in a word mean 3.98, spread 1.51; pieces 1, 2, 3, more: 55%, 26%, 5%, 0%, cannot be cut 15%, mean 1.42; without e 76%; ten commonest words 17%; different words 2985, once 68%
+        share of the words by glyphs 1..12: 5% 10% 23% 28% 18% 10% 4% 1% 0% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 65%, 22%, 2%, 0%, cannot be cut 11%, mean 1.31
+     hand 2: 10806 words; glyphs in a word mean 4.36, spread 1.53; pieces 1, 2, 3, more: 60%, 25%, 3%, 0%, cannot be cut 11%, mean 1.37; without e 58%; ten commonest words 18%; different words 2432, once 68%
+        share of the words by glyphs 1..12: 3% 9% 18% 26% 21% 16% 6% 1% 0% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 66%, 25%, 2%, 0%, cannot be cut 6%, mean 1.32
+     hand 3: 11703 words; glyphs in a word mean 4.60, spread 1.60; pieces 1, 2, 3, more: 54%, 28%, 5%, 0%, cannot be cut 12%, mean 1.45; without e 57%; ten commonest words 13%; different words 3302, once 69%
+        share of the words by glyphs 1..12: 3% 7% 15% 23% 24% 19% 7% 2% 1% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 60%, 29%, 3%, 0%, cannot be cut 8%, mean 1.38
+     hand 23: 22509 words; glyphs in a word mean 4.49, spread 1.57; pieces 1, 2, 3, more: 57%, 27%, 4%, 0%, cannot be cut 12%, mean 1.41; without e 57%; ten commonest words 15%; different words 4706, once 68%
+        share of the words by glyphs 1..12: 3% 8% 17% 24% 23% 17% 7% 2% 0% 0% 0% 0%
+        with the wide discs (2078 words of one setting): pieces 1, 2, 3, more: 63%, 27%, 3%, 0%, cannot be cut 7%, mean 1.35
+     control, the glyphs of every word of hands 2 and 3 shuffled: pieces 1, 2, 3, more: 9%, 20%, 16%, 6%, cannot be cut 49%, mean 2.36
+     planted, 3000 pairs of one-piece words glued: pieces 1, 2, 3, more: 1%, 99%, 0%, 0%, cannot be cut 0%, mean 1.99
+     latin: syllables in a word 1, 2, 3, more: 29%, 33%, 23%, 15%, mean 2.28; letters in a word mean 5.68, spread 2.78
+        written a word for a word: glyphs in a word mean 8.31, spread 4.68; pieces 1, 2, 3, more: 29%, 33%, 23%, 15%, cannot be cut 0%, mean 2.27; without e 53%; ten commonest words 21%; different words 4543, once 57%; words that would have to change length 51%
+     italian: syllables in a word 1, 2, 3, more: 39%, 30%, 20%, 11%, mean 2.06; letters in a word mean 4.78, spread 2.74
+        written a word for a word: glyphs in a word mean 7.12, spread 4.16; pieces 1, 2, 3, more: 41%, 29%, 20%, 10%, cannot be cut 0%, mean 2.03; without e 69%; ten commonest words 21%; different words 4209, once 61%; words that would have to change length 40%
+     mhg: syllables in a word 1, 2, 3, more: 64%, 29%, 7%, 1%, mean 1.45; letters in a word mean 3.97, spread 1.86
+        written a word for a word: glyphs in a word mean 4.67, spread 2.43; pieces 1, 2, 3, more: 64%, 29%, 6%, 1%, cannot be cut 0%, mean 1.43; without e 64%; ten commonest words 21%; different words 2956, once 54%; words that would have to change length 17%
+     median of 50 texts: syllables in a word 1, 2, 3, more: 48%, 30%, 14%, 5%, mean 1.75 (1.05 .. 4.18)
+        written a word for a word: glyphs in a word mean 6.28, spread 3.71 (lowest 1.32); pieces 1, 2, 3, more: 48%, 30%, 14%, 5%, mean 1.75; words that would have to change length 38% (lowest 12%)
+        texts with the spread of glyphs at most that of the manuscript (1.56): 1 of 50; with at least as many one-piece words (58%): 13
+
+  (b) are the words that stand once two common words without a space? (common: at least 5 times in the 20000 words)
+     manuscript, hands 2 and 3: 2882 words stand once, 1858 can be cut; two common words (of 539) without a space: 54.0%, random strings 44.1%, ratio 1.22
+     manuscript, hand 1: 2041 words stand once, 1275 can be cut; two common words (of 320) without a space: 45.3%, random strings 33.4%, ratio 1.35
+     control, the same words in random order (must not change): 2882 words stand once, 1858 can be cut; two common words (of 539) without a space: 54.0%, random strings 44.3%, ratio 1.22
+     planted, one pair of neighbours in twenty glued: 3518 words stand once, 2402 can be cut; two common words (of 502) without a space: 54.7%, random strings 42.8%, ratio 1.28
+     latin, written a word for a word: 2607 words stand once, 2607 can be cut; two common words (of 700) without a space: 1.6%, random strings 0.9%, ratio 1.67
+     latin, the text itself (pieces are syllables): 2633 words stand once, 2633 can be cut; two common words (of 708) without a space: 1.4%, random strings 0.3%, ratio 5.43
+     italian, written a word for a word: 2574 words stand once, 2574 can be cut; two common words (of 573) without a space: 5.3%, random strings 4.2%, ratio 1.25
+     italian, the text itself (pieces are syllables): 2632 words stand once, 2632 can be cut; two common words (of 579) without a space: 4.1%, random strings 2.0%, ratio 2.01
+     mhg, written a word for a word: 1595 words stand once, 1595 can be cut; two common words (of 567) without a space: 28.3%, random strings 22.9%, ratio 1.24
+     mhg, the text itself (pieces are syllables): 1959 words stand once, 1959 can be cut; two common words (of 601) without a space: 9.7%, random strings 4.3%, ratio 2.27
+     median of 50 texts, written a word for a word: two common words 6.5%, random strings 6.4%, ratio median 1.18 (0.75 .. 33.75)
+     median of 50 texts, the texts themselves: two common words 4.8%, random strings 1.9%, ratio median 2.57 (1.11 .. 92.01)
+     planted in latin_herbarium_egerton747 written a word for a word, one pair in twenty glued: 3399 words stand once, 3399 can be cut; two common words (of 628) without a space: 11.7%, random strings 1.0%, ratio 12.14
+
+  (c) the curve of frequencies: slope over the 300 commonest, share of the ten commonest, share standing once, different words (in 20000)
+     Voynich B (free variants merged): slope -1.04, ten commonest 22%, once 65%, different 3290
+     Voynich A (11 231 words): slope -0.96, ten commonest 20%, once 67%, different 2578
+     hands 2 and 3 as transcribed: slope -0.91, ten commonest 15%, once 68%, different 4261
+     control, 3000 words all equally common: slope -0.11, ten commonest 1%, once 1%, different 2996
+     planted, 5000 words with frequency 1 / rank: slope -0.99, ten commonest 32%, once 43%, different 3152
+     latin: words slope -0.85, ten commonest 21%, once 57%, different 4583; syllables slope -0.95, ten commonest 19%, once 24%, different 975
+     italian: words slope -0.94, ten commonest 20%, once 62%, different 4276; syllables slope -1.09, ten commonest 22%, once 30%, different 863
+     mhg: words slope -0.96, ten commonest 21%, once 57%, different 3454; syllables slope -0.98, ten commonest 23%, once 43%, different 1624
+     median of 50 texts, words: slope -0.94, ten commonest 22%, once 57%, different 3442.5; slope -1.25 .. -0.39, ten commonest 1% .. 42%, once 19% .. 89%
+     median of 50 texts, syllables: slope -1.01, ten commonest 24%, once 32%, different 1113.5; slope -1.90 .. -0.71, ten commonest 13% .. 46%, once 17% .. 55%
+     slope: the words are nearer to the manuscript than the syllables in 21 of 50 texts
+     ten commonest: the words are nearer to the manuscript than the syllables in 21 of 50 texts
+     standing once: the words are nearer to the manuscript than the syllables in 49 of 50 texts
+     different words: the words are nearer to the manuscript than the syllables in 37 of 50 texts
+
+  (d) are the labels made of more pieces than the words of the paragraph text? (all hands)
+     labels: 1164 words, 837 different; pieces mean 1.82, not one piece 70% (of that cannot be cut 21%), glyphs mean 4.91
+     labels, every different word once: pieces mean 2.08, not one piece 84% (of that cannot be cut 26%), glyphs mean 5.40
+     paragraph text: 34863 words; pieces mean 1.42, not one piece 44% (of that cannot be cut 13%), glyphs mean 4.33
+     paragraph text, every different word once (7022): pieces mean 2.21, not one piece 93% (of that cannot be cut 33%), glyphs mean 5.51
+     paragraph text, words that stand once (4776): pieces mean 2.43, not one piece 98% (of that cannot be cut 38%), glyphs mean 5.83
+     labels that never stand in the paragraph text (447): pieces mean 2.60, not one piece 100% (of that cannot be cut 38%), glyphs mean 6.19
+     control, 1164 words drawn from the paragraph text, 300 times: not one piece 44%, highest 49%; the labels have 70%
+     control, 837 different words drawn from the different words of the text: not one piece 92%, highest 95%; the different labels have 84%
+     planted, a sample of the text with three pairs in ten glued: pieces mean 1.79, not one piece 60% (of that cannot be cut 18%), glyphs mean 5.58
+     section A: labels (148) pieces mean 1.98, not one piece 78% (of that cannot be cut 17%), glyphs mean 4.85; text (279) pieces mean 1.57, not one piece 54% (of that cannot be cut 15%), glyphs mean 4.42
+     section B: labels (126) pieces mean 1.86, not one piece 68% (of that cannot be cut 7%), glyphs mean 4.90; text (6240) pieces mean 1.35, not one piece 38% (of that cannot be cut 9%), glyphs mean 4.46
+     section C: labels (212) pieces mean 1.73, not one piece 71% (of that cannot be cut 29%), glyphs mean 4.90; text (694) pieces mean 1.44, not one piece 45% (of that cannot be cut 12%), glyphs mean 4.34
+     section P: labels (241) pieces mean 2.05, not one piece 80% (of that cannot be cut 23%), glyphs mean 5.44; text (2306) pieces mean 1.31, not one piece 39% (of that cannot be cut 15%), glyphs mean 4.30
+     section T: labels (62) pieces mean 1.29, not one piece 40% (of that cannot be cut 23%), glyphs mean 2.19; text (2284) pieces mean 1.40, not one piece 43% (of that cannot be cut 14%), glyphs mean 4.29

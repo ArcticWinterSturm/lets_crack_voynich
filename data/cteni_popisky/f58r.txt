@@ -1,0 +1,43 @@
+# f58r: recepty, ruka 3, arch H2
+
+f58r.1: kor cholfy shofchy otoralchy chofchol sholy [otaly](Popisek f70v2.15, u postavy v zodiaku; a 8 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) m
+f58r.2: dshodal or ckhy olchear [char](Popisek f69r.9, popisek; a 3 dalších.) tal [ytal](Popisek f69r.10, popisek; a 1 dalších.) ytar olchokal
+f58r.3: ykechod dalaldam ytam choty otchy [otaly](Popisek f70v2.15, u postavy v zodiaku; a 8 dalších.) shoty s
+f58r.4: dshor sholar aiin shalom shaly dalchy oteom [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.)
+f58r.5: [qor](Popisek f66r.3, popisek.) dchair am [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [char](Popisek f69r.9, popisek; a 3 dalších.) ar al [char](Popisek f69r.9, popisek; a 3 dalších.) ar [ary](Popisek f67v1.3, popisek; a 5 dalších.) ytalar cham
+f58r.6: torchey [otaiin](Popisek f71v.7, u postavy v zodiaku; a 1 dalších.) chary oteor y [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) dalchor ykeey choltam
+f58r.7: [saiin](Popisek f66r.12, popisek.) cholkeey [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) shom sholteol ytalody [otey](Popisek f73r.21, u postavy v zodiaku.) cheoly o tchy
+f58r.8: toleeshal oleeam dalor chy oteodchy yteochy [otey](Popisek f73r.21, u postavy v zodiaku.) [kal](Popisek f77v.1, u trubky, kádě nebo vody.) dy [alam](Popisek f65r.1, u rostliny.)
+f58r.9: sholaiin cheey yteodaiin qoar aiin arary [sheey](Popisek f68r2.29, u hvězdy; a 1 dalších.) [daiin](Popisek f66r.82, popisek; a 4 dalších.) e [alam](Popisek f65r.1, u rostliny.)
+f58r.10: tal ar am [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.) chepchey [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) [aldy](Popisek f67v1.5, popisek.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) cheam qokaiin ote sy
+f58r.11: qocphody qokalam chairal qoctaiin otalal dalor [orar](Popisek f101v.6, u kusu rostliny.)
+f58r.12: shoar ar choldal otalchal [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) choldy okalys airaldy [shar](Popisek f71v.16, u postavy v zodiaku; a 1 dalších.)
+f58r.13: ytar sheear [cheoldy](Popisek f72v2.9, u postavy v zodiaku; a 1 dalších.) [ykeol](Popisek f66r.5, popisek.) cheal [cheody](Popisek f89r2.19, u kusu rostliny.) chal chaiin ol [oly](Popisek f69r.16, popisek.)
+f58r.14: [sharam](Popisek f72r1.11, u postavy v zodiaku.) [okair](Popisek f69r.15, popisek.) chekaiin ytchaly dalchal ykal [okalal](Popisek f70v1.5, u postavy v zodiaku.) [oly](Popisek f69r.16, popisek.) chal
+f58r.15: daiir shal qopaim cholaly dy [shedy](Popisek f77v.2, u trubky, kádě nebo vody.)
+f58r.16: typchey ar [air](Popisek f66r.26, popisek; a 4 dalších.) ytashy qotyshey pchdy dshaly pydaly [choky](Popisek f99r.23, u kusu rostliny.) [opy](Popisek fRos.64, popisek; a 1 dalších.)
+f58r.17: ysholshy qotoly [daiin](Popisek f66r.82, popisek; a 4 dalších.) ykal dalchdy qoky [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [ytchody](Popisek f68r1.18, u hvězdy.) s olar [aly](Popisek f71v.9, u postavy v zodiaku.)
+f58r.18: [darar](Popisek f99r.3, u kusu rostliny.) [shol](Popisek f89r2.10, u kusu rostliny.) cholraly cholaiin [odaiin](Popisek f68r2.9, u hvězdy.) chaly dalar aiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.)
+f58r.19: todal qotey chaly [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) qokaldy [otary](Popisek f68r3.14, u hvězdy.) [okalal](Popisek f70v1.5, u postavy v zodiaku.) chees chal ochaly
+f58r.20: ysheockhy olchey oleesey alaiin olkeal [daldy](Popisek f75v.22, u postavy; a 1 dalších.) [otalar](Popisek f70v2.24, u postavy v zodiaku.) ar arodaim
+f58r.21: tcheos ycheor sheain [okey](Popisek f72v3.5, u postavy v zodiaku.) qotaily [daiin](Popisek f66r.82, popisek; a 4 dalších.) chy cholkor olkeol [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.)
+f58r.22: dcholy ytar [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) qoaiir chalolky [osal](Popisek fRos.41, popisek; a 1 dalších.) chotam chal olseeg
+f58r.23: [shol](Popisek f89r2.10, u kusu rostliny.) aleedy chotar [okeal](Popisek f72r2.16, u postavy v zodiaku.) sheody qokalchar [otal](Popisek f70v2.16, u postavy v zodiaku; a 6 dalších.) [choky](Popisek f99r.23, u kusu rostliny.) [sar](Popisek f100r.5, u kusu rostliny.)
+f58r.24: tazain oteeos [okeal](Popisek f72r2.16, u postavy v zodiaku.) ar otalor cheoekar cheky otakas
+f58r.25: oar cheekey oteeoaly [otar](Popisek f67r2.57, u hvězdy; a 5 dalších.) alkar or aldar
+f58r.26: kshar shoky opcheear ofadain opsheolaiin opydaiin podaiir
+f58r.27: yteor [oty](Popisek f70v2.5, u postavy v zodiaku; a 2 dalších.) chaltar ar sheeetchy tal al chear chear [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ar am
+f58r.28: yshealkair odalaly dalal chy s [air](Popisek f66r.26, popisek; a 4 dalších.) shokar olaldy okalody
+f58r.29: odalar [cheor](Popisek f102v2.11, u kusu rostliny.) [sar](Popisek f100r.5, u kusu rostliny.) alol [daly](Popisek fRos.37, popisek.) cheom [chor](Popisek f99v.28, u kusu rostliny; a 1 dalších.) ar aldam chal cheal r omy
+f58r.30: ytor ar alom qokalor [chdy](Popisek f69r.14, popisek; a 2 dalších.) [dair](Popisek f69r.14, popisek; a 1 dalších.) [chody](Popisek f89v2.12, u kusu rostliny.) cheol [okolchy](Popisek f68r3.17, u hvězdy.) [otaldy](Popisek f70v2.17, u postavy v zodiaku; a 2 dalších.)
+f58r.31: odshchol taiin [okal](Popisek f67r2.22, popisek; a 6 dalších.) or [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) ol ekar otarchol [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) kam [qokal](Popisek f66r.13, popisek; a 2 dalších.)
+f58r.32: oqotaly qokaiin chtaldy qoky [dar](Popisek f67v1.4, popisek; a 4 dalších.) al [chol](Popisek f68r2.25, u hvězdy; a 1 dalších.) taly qokaldy
+f58r.33: schocthhy dalols qokalos [cheor](Popisek f102v2.11, u kusu rostliny.) oekeody qokaly qokar dy
+f58r.34: yssheol chokey dalol shokalol qokaly kaldy ytaipom
+f58r.35: dtos [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qokor sharal ckhol [shol](Popisek f89r2.10, u kusu rostliny.) ar aiin sheoctham
+f58r.36: skaiin shokal [chockhy](Popisek f73r.2, u postavy v zodiaku.) qoky chcthy ykeeshy shoekar
+f58r.37: opolkeor olchocfhy cphol chykaldy cholols chkaiin olfcham
+f58r.38: s ysheos [okaly](Popisek f72r2.10, u postavy v zodiaku; a 4 dalších.) cheos [otey](Popisek f73r.21, u postavy v zodiaku.) [ykar](Popisek f67r2.9, popisek.) ls aiin [okaiin](Popisek f72r3.12, u postavy v zodiaku; a 4 dalších.) ytolkal
+f58r.39: dtshol dytal [okar](Popisek f67r2.3, popisek; a 4 dalších.) [olol](Popisek f75v.52, u trubky, kádě nebo vody.) [sheol](Popisek f73v.7, u postavy v zodiaku; a 1 dalších.) qockhy qokaly salol [dalam](Popisek f67v2.19, v diagramu.)
+f58r.40: yroleeey ar airaly pchody tshaly alols [ykaly](Popisek f66r.10, popisek; a 1 dalších.) [kar](Popisek f73r.31, u postavy v zodiaku.) [aram](Popisek f67r2.1, popisek.)
+f58r.41: [dchol](Popisek f68r2.12, u hvězdy; a 1 dalších.) chokal [saiin](Popisek f66r.12, popisek.) [dal](Popisek f67r2.58, u hvězdy; a 3 dalších.) [okal](Popisek f67r2.22, popisek; a 6 dalších.) s alchey
