@@ -157,7 +157,7 @@ Co naopak volné není: počet `e` a volbu `a`/`o` v koncovce jádro předpoví 
 | [hesla ve zkratce](HYPOTEZY.md#hesla-ve-zkratce) | v jádrech zůstane pořadí hesel (medián 0,047 bitu); píše slova, která v rukopisu nejsou |
 | klíč po stránkách nebo arších, který mění význam koncovek nebo jader | H17 |
 
-Ze 68 strojů v `docs/hypotezy_agenti/mechanismus.md` nevyrobí celý rukopis žádný.
+Ze 74 strojů v `docs/hypotezy_agenti/mechanismus.md` nevyrobí celý rukopis žádný.
 
 ## Co šifra ještě být může
 

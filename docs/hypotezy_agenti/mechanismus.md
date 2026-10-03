@@ -13,7 +13,7 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 - **Nejblíž jsou stroje s řetězem s dorazem** (O10, O2, M7 B): všechny čtyři míry v pásmu rukopisu při zápisu 1,4 znaku na písmeno vstupu. Padají na slovníku, který mají třikrát až čtyřikrát menší.
 - **Přeházení celých slov mřížkou** srazí návaznost bez stopy stavu (W3, W8, G1), ale [test periody](../../EXPERIMENTY.md#je-v-textu-videt-kolo-s-periodou) mřížku 3 × 3 až 6 × 6 v rukopisu nenajde, a délku slova to nespraví.
 - **[Řada značek](../pozorovani/rada_znacek.md)** (sloupec na f49v, kruh na f57v, sloupce na f66r) jako klíč nikam nevede: šifry nad ní (M8 až M11), tři pomůcky postavené doslova podle f57v (F1 až F3) i test T5 padají.
-- **Jako popis stavby slova** obstojí tři části na jedné ose se zarážkami (P6) a klidová poloha pro popisek (P2). Jako šifra nesedí žádný z 68 strojů.
+- **Jako popis stavby slova** obstojí tři části na jedné ose se zarážkami (P6) a klidová poloha pro popisek (P2). Jako šifra nesedí žádný z 74 strojů.
 - **Nejblíž celku je list se seznamem slov a zkratkou jedním políčkem, mřížka měněná po arších a pravidla opisu (S1, skupina h):** pořadí, četnosti, délka slova, šev, okraje řádku a popisky najednou; chybí slova stojící jednou (34 % proti 65 %) a obliba archu (třetina).
 
 > !! **Žádný stroj nevyrobí rukopis celý.** Každý padá aspoň na jedné ze čtyř věcí: pořadí řeči (návaznost slov), četnosti jader, velikost slovníku, délka zápisu nebo slova. Stroje, které splní první dvě, mají malý slovník (kotouče se sedmnácti kusy umí kolem 860 slov); stroje se slovníkem slov mají jinou délku slova. Řádek, odstavec, popisek ani značka na okraji v rukopisu nic nenastavují.
@@ -2439,7 +2439,7 @@ opis    tkar pod solchckhol seeor okeed shckhedy cthes yeor chkaly dam / daiin o
 
 - **Pořadí řeči schová bez stopy jen přeházení celých slov.** Stav po slově (S3, M7 B, O2) nechá stopu nebo srovná jádra, dvojníky (S2) pořadí jen rozředí, pevné krokování po slově vylučují periody kol.
 - **Délka slova, šev, okraje řádku a popisky jsou vyřešené:** jedno políčko na slovo, krátká předpona a pravidla opisu je dají u všech tří strojů, nezávisle na tom, jak se schovává pořadí.
-- **Zbývají dvě věci, které nesplní žádný z 68 strojů:** slovník s dvěma třetinami slov stojících jednou (zkratka jedním políčkem slévá vzácná slova, hláskování po slabikách dá dlouhá slova) a obliba archu bez otáčení (pevný list dá třetinu). Obojí by mohlo mít společnou příčinu, kterou list nemá: vzácná slova psaná pokaždé trochu jinak podle archu. To je další otázka, ne výsledek.
+- **Zbývají dvě věci, které nesplní žádný z 74 strojů:** slovník s dvěma třetinami slov stojících jednou (zkratka jedním políčkem slévá vzácná slova, hláskování po slabikách dá dlouhá slova) a obliba archu bez otáčení (pevný list dá třetinu). Obojí by mohlo mít společnou příčinu, kterou list nemá: vzácná slova psaná pokaždé trochu jinak podle archu. To je další otázka, ne výsledek.
 
 ### Stroje S4 až S8: velký list, přívěsek a dlouhé kotouče
 
@@ -2599,7 +2599,11 @@ Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik z
 |---|---|---|---|---|---|---|---|---|---|---|
 | **rukopis** | | | 4 | 0,005 | 45 / 53 % | 3 290 | | 21 | | |
 | S1 list se seznamem, mřížka po arších, opis | syntéza | tabulka, mřížka | 4 | 0,000 | 41 % | 2 108 | 0,89 | 13 | nejbližší celek, nerozhodnuto | slova jednou, arch |
+| S5a velký list, přívěsek nese konec slova, mřížka | dvě vrstvy slovníku | tabulka, mřížka | 4 | 0,000 | 40 % | 3 064 | 0,94 | 12 | zlepšení S1, nerozhodnuto | slova jednou, arch |
+| S4 velký list (1 016 políček), mřížka po arších | velikost listu | tabulka, mřížka | 4 | 0,000 | 41 % | 2 790 | 0,88 | 12 | nedává jako oprava | slova jednou, arch |
+| S8 list jako úplný glosář, přívěsek = dávka | horní mez slovníku | tabulka, mřížka | 4 | 0,000 | 41 % | 4 750 | 0,91 | 12 | nedává (jako mez ano) | lokalita slov |
 | W8 nomenklátor, zkratka, mřížka, šev | slovo = slovo textu | tabulka, kotouč, mřížka | 4 | 0,001 | 40 % | 5 743 | 1,17 | 7,5 | nedává | délka slova |
+| S5b velký list, přívěsek podle módy archu | obliba archu bez otáčení | tabulka, mřížka | 3 | 0,000 | 31 % | 4 550 | 0,96 | 10 | nedává | jádra, arch |
 | G2 čtverec z půlek | stavba slova | mřížka, kotouč | 3 | 0,000 | 52 % | 808 | 1,4 | 11,5 | nedává | slovník |
 | O10 řetěz a zvyky okrajů | šev, okraje řádku | kotouč | 3 | 0,010 | 45 % | 1 359 | 1,40 | 11 | nerozhodnuto | slovník |
 | O2 řetěz s dorazem | šev | kotouč | 3 | 0,007 | 46 % | 987 | 1,37 | 10 | dává smysl jako kostra | slovník |
@@ -2608,6 +2612,8 @@ Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik z
 | G1 čtverec, slovo v okénku | návaznost při nerovných četnostech | mřížka | 3 | 0,042 / 0,016 | 24 % | 2 731 | 1,7 | 7 | nerozhodnuto jako myšlenka | perioda |
 | G3 pásek přes dva řádky | řádek jako jednotka | mřížka | 3 | 0,019 | 24 % | 2 694 | 1,7 | 7 | nedává | perioda |
 | W3 mřížka slov | nulová návaznost | kotouč, mřížka | 3 | 0,008 | 23 % | 7 956 | 1,46 | 5,5 | nedává | délka slova |
+| S7 dlouhé kotouče, přívěsek, mřížka | delší kotouče | kotouč, mřížka | 2 | 0,000 | 33 % | 1 988 | 0,97 | 14 | nedává | slovník, vazba kusů |
+| S6 dlouhé kotouče na řetězu | delší kotouče, řetěz | kotouč | 2 | 0,330 | 36 % | 2 096 | 0,88 | 10 | nedává | návaznost, stopa |
 | dvojice, oba kruhy se točí | nulová návaznost | kotouč | 2 | 0,011 | 34 % | | 1,89 | 13 | nedává | stopa |
 | M1 kotouč se třemi kruhy | obliba po arších | kotouč | 2 | 0,151 | 50 % | nejvýš 324 | 1,81 | 13 | nedává | návaznost |
 | souhlásky | úspornost | kotouč | 2 | 0,065 | 54 % | | 1,81 | 12 | nedává | návaznost |
@@ -2667,4 +2673,4 @@ Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik z
 | F2 druhý proti čtvrtému prstenci | prstence f57v | kotouč | | | | | 1,0 | | nedává | čitelnost |
 | F3 tabulka položek | položky f57v | tabulka | | | | | | | nedává | pokrytí |
 
-V tabulce je 68 strojů. Dva dávají smysl jako popis části textu (P2 popisky a šev, P6 stavba slova), dva jako kostra nebo celek, který zůstává nerozhodnutý (O2, O10), mřížka G1 jako myšlenka a S1 jako nejbližší celek (skupina h); jako šifra, která vyrobí celý rukopis, nesedí žádný.
+V tabulce je 74 strojů. Dva dávají smysl jako popis části textu (P2 popisky a šev, P6 stavba slova), dva jako kostra nebo celek, který zůstává nerozhodnutý (O2, O10), mřížka G1 jako myšlenka a S1 jako nejbližší celek (skupina h); jako šifra, která vyrobí celý rukopis, nesedí žádný.
