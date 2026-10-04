@@ -1,5 +1,7 @@
 # Řada značek: f57v, f49v, f66r
 
+> !! **Vysoká priorita.** Dvě místa, kde si písař nejspíš zapsal řadu značek: sloupec před řádky na f49v (`p o r y e ɔ` třikrát ve stejném pořadí, s připsanými číslicemi 1 až 5) a kruh sedmnácti jednotlivých znaků na f57v, čtyřikrát dokola. Náhodná písmena si nikdo na okraj nepíše; je to kandidát na zapsané nastavení pomůcky.
+
 Pracovní spis k jedné věci: třem místům rukopisu, kde si písař nejspíš zapsal řadu jednotlivých značek v pevném pořadí. Je to jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Tady se sbírá všechno, co o těch místech víme, co se zkoušelo, co zbývá a co se právě dělá. Podrobná měření zůstávají ve svých dokumentech a odtud se na ně odkazuje.
 
 ![f57v, nákres čtyř prstenců s přepisem do latinky; jednotlivé znaky žlutě, řada sedmnácti očíslovaná v každé čtvrtině](images/cisla/f57v_prepis.svg)

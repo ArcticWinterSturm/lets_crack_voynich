@@ -2,13 +2,7 @@
 
 Stav k 4. 10. 2026. Hobby výzkum RemoteFox a Claude: neluštíme, vyškrtáváme, co to být nemůže, a měříme, co text dělá. Každý test nejdřív musí ukázat správnou odpověď na textu, kde ji známe.
 
-> !! **Vysoká priorita: dvě místa, kde si písař nejspíš zapsal řadu značek.** Na okraji f49v stojí před řádky řada `p o r y e ɔ`, třikrát přesně ve stejném pořadí, a někdo k ní připsal arabské 1 až 5. Na f57v je v kruhu řada sedmnácti jednotlivých znaků čtyřikrát dokola. Náhodná písmena si nikdo na okraj nepíše; je to kandidát na zapsané nastavení pomůcky. Obě řady berou ze společné zásoby tvarů (kruh i sloupec rozlišují stejné dva tvary znaku `r`); pořadí kruhu sloupec nedrží. Na skenu f49v ve dvojnásobném rozlišení je vidět, že `e` a oblouček ze sloupce v kruhu protějšek nemají a že číslice mají tvary jako čísla listů, i když odstínem jsou blíž sloupci (`docs/pozorovani/skeny_dluhy.md`). Na f66r je třetí sloupec značek z téže zásoby a vedle něj sloupec slov, který vypadá jako tabulka. V ostatních prstencích f57v je třetina kusů jednotlivý znak (jinde 3 %) a znaky jdou po dvou, za nimi slovo. Proměření skenu ukázalo, že prstence vůči sobě zarovnané nejsou, takže to není tabulka čtená po paprsku; je to spíš text, který značky vyjmenovává vedle slov (`docs/pozorovani/f57v_kotouc.md`; nákres stránky s přepisem do latinky je `images/cisla/f57v_prepis.svg`). [Stupnice uvnitř kreseb](EXPERIMENTY.md#pocitaji-stupnice-uvnitr-kreseb) (čárky, rámečky, kroužky na f67r2, f67v, rozetách, f70r1 a f69r) jsou spočítané: žádná neroste jako počítadlo a sedmnáctka v nich není. Všechno pohromadě: `docs/pozorovani/rada_znacek.md`. Dál `docs/hypotezy_agenti/mechanismus.md` (skupina (b), test T5) a `docs/pozorovani/cisla.md`. Všechno k těmhle místům, včetně toho, co se zkoušelo a co dál, je v pracovním spisu [Řada značek](ZNACKY.md).
-
-![Okraj f49v: sloupec značek před řádky a připsané číslice 1 až 5](images/znacky/f49v_sloupec_a_cislice.jpg)
-
-![Sedmnáct znaků kruhu f57v ve čtyřech průchodech](images/znacky/f57v_rada_17x4.jpg)
-
-![Sloupec značek na f66r vedle sloupce slov](images/znacky/f66r_sloupce_polohy.jpg)
+Nejvyšší prioritu má teď [řada značek na f57v, f49v a f66r](ZNACKY.md): jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Má vlastní pracovní spis.
 
 ## Jak to číst
 
