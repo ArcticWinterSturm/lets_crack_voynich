@@ -14,6 +14,7 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 - **Přeházení celých slov mřížkou** srazí návaznost bez stopy stavu (W3, W8, G1), ale [test periody](../../EXPERIMENTY.md#je-v-textu-videt-kolo-s-periodou) mřížku 3 × 3 až 6 × 6 v rukopisu nenajde, a délku slova to nespraví.
 - **[Řada značek](../pozorovani/rada_znacek.md)** (sloupec na f49v, kruh na f57v, sloupce na f66r) jako klíč nikam nevede: šifry nad ní (M8 až M11), tři pomůcky postavené doslova podle f57v (F1 až F3) i test T5 padají.
 - **Jako popis stavby slova** obstojí tři části na jedné ose se zarážkami (P6) a klidová poloha pro popisek (P2). Jako šifra nesedí žádný z 74 strojů.
+- **Proti rukopisu s rozdělenými slitými slovy** (`docs/pozorovani/odlity_korpus.md`, tabulka [na konci](#souhrnna-tabulka-proti-odlitemu-rukopisu)) nesedí taky nic: S1 a jeho zlepšení vypadnou na čtyřech jádrech, do čtyř pásem se vejde mřížka nad slabikami. Body výš a níž jsou proti rukopisu, jak je psán.
 - **Nejblíž celku je list se seznamem slov a zkratkou jedním políčkem, mřížka měněná po arších a pravidla opisu (S1, skupina h):** pořadí, četnosti, délka slova, šev, okraje řádku a popisky najednou; chybí slova stojící jednou (34 % proti 65 %) a obliba archu (třetina).
 
 > !! **Žádný stroj nevyrobí rukopis celý.** Každý padá aspoň na jedné ze čtyř věcí: pořadí řeči (návaznost slov), četnosti jader, velikost slovníku, délka zápisu nebo slova. Stroje, které splní první dvě, mají malý slovník (kotouče se sedmnácti kusy umí kolem 860 slov); stroje se slovníkem slov mají jinou délku slova. Řádek, odstavec, popisek ani značka na okraji v rukopisu nic nenastavují.
@@ -2228,7 +2229,7 @@ Otázka RemoteFox: mohla by rukopis [vyrobit úsporná šifra postavená na tře
 
 ## (h) Syntéza: co z toho plyne pro pomůcku
 
-> !! **Nejblíž rukopisu je list se seznamem slov, jehož slova přehází mřížka měněná po arších, s pravidly opisu (S1).** Splní všechny čtyři míry [souhrnné tabulky](#souhrnna-tabulka-vsech-stroju) na 50 textech (návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno), délku slova, [šev](../../VLASTNOSTI.md#sev-mezi-slovy), okraje řádku i [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) a [test periody](#test-periody-jde-mrizka-poznat) ho nenajde. Padá na podílu slov stojících jednou (34 % proti 65 %), na slovníku o třetinu menším a na oblibě archu, která je třikrát slabší. Dvojníky slov (S2) pořadí řeči neschovají, řetěz nad listem (S3) nechá stopu a srovná jádra. Nic se v pomůcce neotáčí po řádcích, po arších ani pevně po slově.
+> !! **Nejblíž rukopisu je list se seznamem slov, jehož slova přehází mřížka měněná po arších, s pravidly opisu (S1).** Splní všechny čtyři míry [souhrnné tabulky](#souhrnna-tabulka-vsech-stroju-proti-rukopisu-jak-je-psan) na 50 textech (návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno), délku slova, [šev](../../VLASTNOSTI.md#sev-mezi-slovy), okraje řádku i [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) a [test periody](#test-periody-jde-mrizka-poznat) ho nenajde. Padá na podílu slov stojících jednou (34 % proti 65 %), na slovníku o třetinu menším a na oblibě archu, která je třikrát slabší. Dvojníky slov (S2) pořadí řeči neschovají, řetěz nad listem (S3) nechá stopu a srovná jádra. Nic se v pomůcce neotáčí po řádcích, po arších ani pevně po slově.
 
 Oddíl má tři části: co z nedotažených věcí šlo dotestovat, co každý závěr říká o fyzické pomůcce, a tři stroje složené z toho, co v jednotlivých strojích fungovalo.
 
@@ -2591,7 +2592,99 @@ opis    paiin dalkair qokar ol setchol okair okeain opcheeody okshey cthes / qet
 - **Řetěz nad dlouhými kotouči je horší než nad krátkými.**
 - Dávka neprošla nezávislou recenzí.
 
-## Souhrnná tabulka všech strojů
+## Stroje proti rukopisu s rozdělenými slitými slovy
+
+> !! **Proti rukopisu s rozdělenými slitými slovy nesedí taky nic, jen jinak.** Odlitý rukopis má menší slovník (1 894 slov na 20 000), čtyři jádra dělají 69 % slov a návaznost slov v B je 0,033. List se seznamem slov (S1, S4, S5a, S8) tím vypadne z pásma čtyř jader (45 až 48 %) a ztratí první místo; do všech čtyř pásem se vejde mřížka nad slabikami (G1, G4), mimo tabulku Naibbe a návod pro písaře. Slova psaná jednou (63 % u opatrného řezu) nemá žádný stroj.
+
+Krátký kus (`l`, `ol`, `r`…) se v rukopisu píše dohromady s dalším slovem (`docs/FAKTA.md` A17) a všechny stroje se měřily proti téhle slité podobě. `docs/pozorovani/odlity_korpus.md` má rukopis s rozdělenými slitými slovy, jeho vlastnosti vedle sebe a přeměřené stroje; tady je jen nová souhrnná tabulka. Stroj se před měřením rozřízne stejnou funkcí jako rukopis. Pásma čtyř měr jsou z odlitého rukopisu: návaznost slov −0,013 až 0,053, čtyři jádra 50 až 74 %, aspoň 1 151 různých slov, délka do 2,0. V závorce je táž míra na textu, jak ho stroj napsal, proti rukopisu jak je psán a na týchž textech (ty jsou výběrem z textů staré tabulky, proto se čísla od ní mírně liší). Skript `scripts/unglued_machines.py`, výpisy `data/unglued/machines_summary_run.txt` a `data/unglued/machines_table_run.txt`, řádky `data/unglued/machines_runs.jsonl`.
+
+### Souhrnná tabulka proti odlitému rukopisu
+
+| nové místo | staré | stroj | textů | slov rozříznuto | v pásmu (dřív) | návaznost slov (dřív) | čtyři jádra (dřív) | různých slov na 20 000 (dřív) | z nich jednou (dřív) | fakta z 21 (dřív) | na čem padá teď (dřív) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| | | **rukopis odlitý opatrně, B (A)** | | 17,9 % | 4 | 0,033 (A 0,007) | 69 % (A 55 %) | 1 894 (A 1 764) | 63 % | 21 (A 14) | |
+| 1 | 12 | G1 čtverec, slovo v okénku | 13 | 29 % | 4 (3) | 0,049 (0,028) | 56 % (27 %) | 1 389 (2 451) | 32 % (33 %) | 10 (7) | slova jednou, lokalita slov (perioda) |
+| 2 | 36 | G4 mřížka podle archu | 13 | 30 % | 4 (2) | 0,052 (0,031) | 57 % (27 %) | 1 348 (2 425) | 31 % (32 %) | 10 (6) | slova jednou, lokalita slov (návaznost) |
+| 3 | 17 | dvojice, oba kruhy se točí | 10 | 21 % | 3 (2) | 0,036 (0,014) | 61 % (34 %) | 420 (487) | 0 % (0 %) | 14 (12,5) | slovník (stopa) |
+| 4 | 51 | jen první slabika | 10 | 27 % | 3 (1) | 0,250 (0,284) | 58 % (31 %) | 1 884 (3 205) | 37 % (37 %) | 12,5 (10) | návaznost (návaznost) |
+| 5 | 1 | S1 list se seznamem, mřížka po arších, opis | 25 | 10 % | 3 (4) | 0,011 (0,000) | 48 % (44 %) | 1 565 (2 093) | 33 % (34 %) | 12 (13) | jádra (slova jednou, arch) |
+| 6 | 3 | S4 velký list (1 016 políček), mřížka po arších | 25 | 6 % | 3 (4) | 0,006 (0,000) | 46 % (43 %) | 2 238 (2 781) | 37 % (38 %) | 12 (13) | jádra (slova jednou, arch) |
+| 7 | 4 | S8 list jako úplný glosář, přívěsek = dávka | 25 | 8 % | 3 (4) | 0,001 (0,000) | 48 % (43 %) | 2 850 (4 410) | 50 % (63 %) | 12 (12) | jádra (lokalita slov) |
+| 8 | 50 | běžící klíč u poloviny slov | 10 | 33 % | 3 (1) | 0,055 (0,032) | 50 % (18 %) | 2 662 (4 699) | 44 % (42 %) | 11,5 (9,5) | návaznost (jádra) |
+| 9 | 7 | G2 čtverec z půlek | 13 | 0 % | 3 (3) | 0,001 (0,001) | 53 % (53 %) | 783 (783) | 11 % (11 %) | 11 (11) | slovník (slovník) |
+| 10 | 20 | běžící klíč u tří čtvrtin slov | 10 | 35 % | 3 (2) | 0,021 (0,000) | 44 % (10 %) | 3 156 (5 502) | 42 % (40 %) | 11 (12) | jádra (jádra) |
+| 11 | 46 | M6 A slabiky, kotouč za arch | 10 | 29 % | 3 (1) | 0,400 (0,611) | 56 % (27 %) | 2 080 (3 554) | 41 % (40 %) | 11 (9,5) | návaznost (návaznost) |
+| 12 | 53 | řádek na přeskáčku | 10 | 29 % | 3 (1) | 0,154 (0,163) | 56 % (27 %) | 2 107 (3 580) | 41 % (41 %) | 11 (9) | návaznost (návaznost) |
+| 13 | 15 | S7 dlouhé kotouče, přívěsek, mřížka | 10 | 12 % | 3 (2) | 0,041 (0,001) | 43 % (32 %) | 1 490 (1 922) | 40 % (41 %) | 11 (13,5) | jádra (slovník, vazba kusů) |
+| 14 | 52 | běžící klíč u čtvrtiny slov | 10 | 31 % | 3 (1) | 0,149 (0,188) | 53 % (23 %) | 2 419 (4 243) | 43 % (43 %) | 10,5 (9) | návaznost (návaznost) |
+| 15 | 6 | S5b velký list, přívěsek podle módy archu | 10 | 22 % | 3 (3) | 0,008 (0,000) | 49 % (31 %) | 2 614 (4 528) | 49 % (51 %) | 10,5 (10,5) | jádra (jádra, arch) |
+| 16 | 2 | S5a velký list, přívěsek nese konec slova, mřížka | 25 | 5 % | 3 (4) | 0,011 (0,000) | 45 % (43 %) | 2 631 (2 963) | 42 % (42 %) | 10 (12) | jádra (slova jednou, arch) |
+| 17 | 13 | G3 pásek přes dva řádky | 13 | 30 % | 3 (3) | 0,060 (0,045) | 56 % (27 %) | 1 417 (2 509) | 31 % (32 %) | 10 (6) | návaznost (perioda) |
+| 18 | 8 | O10 řetěz a zvyky okrajů | 9 | 0 % | 3 (3) | 0,011 (0,010) | 45 % (45 %) | 1 313 (1 359) | 22 % (23 %) | 9 (11) | jádra (slovník) |
+| 19 | 21 | M6 B slabiky, točí se po slově | 10 | 30 % | 3 (2) | 0,020 (0,002) | 45 % (15 %) | 2 430 (4 067) | 42 % (41 %) | 9 (11) | jádra (jádra) |
+| 20 | 10 | M7 B dva kotouče, točí se po slově | 25 | 0 % | 3 (3) | 0,004 (0,004) | 52 % (52 %) | 853 (853) | 2 % (2 %) | 8 (9) | slovník (slovník) |
+| 21 | 5 | W8 nomenklátor, zkratka, mřížka, šev | 13 | 2 % | 3 (4) | 0,017 (0,004) | 44 % (43 %) | 3 871 (4 133) | 71 % (71 %) | 7 (8) | jádra (délka slova) |
+| 22 | 37 | trojice písmen | 10 | 15 % | 3 (2) | 0,120 (0,124) | 62 % (47 %) | 1 376 (1 736) | 9 % (8 %) | 6 (7) | návaznost (návaznost) |
+| 23 | 11 | W2 otočení po slově | 4 | 11 % | 3 (3) | 0,004 (0,000) | 35 % (23 %) | 8 078 (11 520) | 89 % (90 %) | 4,5 (7) | jádra (slovník) |
+| 24 | 62 | M7b a hranol, slabika jako číslo | 10 | 0 % | 3 (1) | 0,955 (0,955) | 57 % (57 %) | 1 248 (1 248) | 32 % (32 %) | 4,5 (3,5) | návaznost (vazby) |
+| 25 | 18 | M1 kotouč se třemi kruhy | 10 | 15 % | 2 (2) | 0,149 (0,165) | 70 % (52 %) | 414 (484) | 2 % (1 %) | 15 (13) | návaznost, slovník (návaznost) |
+| 26 | 19 | souhlásky | 10 | 14 % | 2 (2) | 0,085 (0,070) | 70 % (54 %) | 402 (472) | 2 % (2 %) | 15 (13) | návaznost, slovník (návaznost) |
+| 27 | 45 | výplň | 10 | 19 % | 2 (1) | 0,060 (0,079) | 65 % (47 %) | 1 776 (2 878) | 44 % (44 %) | 12 (11) | návaznost, délka (návaznost) |
+| 28 | 44 | M6 C slabiky, běžící klíč | 10 | 35 % | 2 (1) | 0,022 (0,000) | 44 % (10 %) | 3 084 (5 491) | 42 % (41 %) | 11 (11) | jádra, délka (jádra) |
+| 29 | 49 | slabiky, krok po řádku | 10 | 33 % | 2 (1) | 0,099 (0,091) | 49 % (16 %) | 2 273 (3 891) | 44 % (41 %) | 10,5 (10) | návaznost, jádra (návaznost) |
+| 30 | 48 | P7 mřížka na tabulce | 10 | 0 % | 2 (1) | 0,115 (0,115) | 56 % (56 %) | 829 (829) | 5 % (5 %) | 10,5 (10) | návaznost, slovník (arch) |
+| 31 | 23 | S3 list na řetězu s dorazem | 10 | 10 % | 2 (2) | 0,075 (0,055) | 26 % (19 %) | 1 716 (2 706) | 31 % (40 %) | 10 (11) | návaznost, jádra (stopa, jádra) |
+| 32 | 33 | O6 výplň na okrajích | 9 | 0 % | 2 (2) | 0,184 (0,184) | 57 % (57 %) | 749 (749) | 9 % (9 %) | 10 (9) | návaznost, slovník (rozmanitost) |
+| 33 | 26 | O9 kontrolní slovo | 9 | 0 % | 2 (2) | 0,224 (0,224) | 52 % (52 %) | 755 (755) | 8 % (8 %) | 10 (10) | návaznost, slovník (konec řádku) |
+| 34 | 47 | P2 klidová poloha | 10 | 0 % | 2 (1) | 0,560 (0,560) | 36 % (36 %) | 1 342 (1 342) | 26 % (26 %) | 9,5 (9,5) | návaznost, jádra (návaznost) |
+| 35 | 58 | P10 dvě sady kotoučů | 10 | 0 % | 2 (1) | 0,833 (0,833) | 63 % (63 %) | 652 (652) | 13 % (13 %) | 9,5 (8) | návaznost, slovník (návaznost) |
+| 36 | 9 | O2 řetěz s dorazem | 9 | 0 % | 2 (3) | 0,007 (0,007) | 46 % (46 %) | 987 (987) | 7 % (7 %) | 9 (10) | jádra, slovník (slovník) |
+| 37 | 22 | S2 list s dvojníky slov | 10 | 12 % | 2 (2) | 0,247 (0,191) | 46 % (40 %) | 1 399 (1 996) | 35 % (35 %) | 9 (11) | návaznost, jádra (návaznost) |
+| 38 | 25 | O5 sloupec jako druhá zpráva | 9 | 3 % | 2 (2) | 0,255 (0,265) | 46 % (44 %) | 1 186 (1 520) | 27 % (36 %) | 9 (10) | návaznost, jádra (směr) |
+| 39 | 57 | P6 zarážky | 10 | 0 % | 2 (1) | 0,638 (0,638) | 67 % (67 %) | 388 (388) | 6 % (6 %) | 9 (8) | návaznost, slovník (návaznost) |
+| 40 | 35 | P9 seznam archu | 10 | 0 % | 2 (2) | 0,547 (0,547) | 51 % (51 %) | 781 (781) | 5 % (5 %) | 9 (8) | návaznost, slovník (arch) |
+| 41 | 16 | S6 dlouhé kotouče na řetězu | 10 | 0 % | 2 (2) | 0,312 (0,312) | 36 % (36 %) | 2 126 (2 136) | 30 % (30 %) | 8 (10) | návaznost, jádra (návaznost, stopa) |
+| 42 | 24 | O1 značka řádku | 9 | 2 % | 2 (2) | 0,199 (0,196) | 46 % (45 %) | 1 191 (1 459) | 25 % (31 %) | 8 (10) | návaznost, jádra (značka) |
+| 43 | 34 | O8 počítadlo řádků | 9 | 3 % | 2 (2) | 0,213 (0,209) | 47 % (46 %) | 1 272 (1 624) | 27 % (36 %) | 7 (9) | návaznost, jádra (kruh) |
+| 44 | 41 | W4 zkratka | 4 | 22 % | 2 (2) | 0,206 (0,176) | 40 % (24 %) | 3 737 (7 060) | 64 % (66 %) | 6,5 (5) | návaznost, jádra (návaznost) |
+| 45 | 61 | W6 slabiky podle kotouče | 4 | 12 % | 2 (1) | 0,257 (0,212) | 34 % (24 %) | 5 804 (7 882) | 71 % (71 %) | 6,5 (5,5) | návaznost, jádra (návaznost) |
+| 46 | 40 | W7 nomenklátor a zkratka | 4 | 2 % | 2 (2) | 0,084 (0,069) | 39 % (39 %) | 5 366 (5 771) | 74 % (74 %) | 6 (5,5) | návaznost, jádra (návaznost) |
+| 47 | 60 | P5 přední kotouč se nevrací | 10 | 0 % | 2 (1) | 0,362 (0,362) | 61 % (61 %) | 854 (854) | 1 % (1 %) | 6 (6) | návaznost, slovník (setrvačnost) |
+| 48 | 42 | W1 slabiky za sebou | 4 | 13 % | 2 (2) | 0,223 (0,168) | 34 % (23 %) | 5 596 (8 012) | 71 % (72 %) | 5,5 (4,5) | návaznost, jádra (návaznost) |
+| 49 | 14 | W3 mřížka slov | 4 | 13 % | 2 (3) | 0,084 (0,008) | 35 % (23 %) | 5 514 (7 956) | 71 % (72 %) | 5 (5,5) | návaznost, jádra (délka slova) |
+| 50 | 39 | W5 seznam a hláskování | 4 | 1 % | 2 (2) | 0,062 (0,058) | 39 % (39 %) | 6 067 (6 225) | 79 % (79 %) | 5 (5,5) | návaznost, jádra (délka slova) |
+| 51 | 43 | M7b b hranol, slabika po kusech | 10 | 0 % | 2 (2) | 0,887 (0,887) | 37 % (37 %) | 1 172 (1 172) | 31 % (31 %) | 5 (3,5) | návaznost, jádra (vazby) |
+| 52 | 32 | O3 pásek po řádcích | 9 | 0 % | 1 (2) | 0,214 (0,214) | 46 % (46 %) | 787 (787) | 8 % (8 %) | 10 (9) | návaznost, jádra, slovník (řádek) |
+| 53 | 64 | slabiky, klíč ze vstupu | 10 | 33 % | 1 (0) | 0,189 (0,216) | 43 % (11 %) | 3 026 (5 253) | 43 % (39 %) | 9,5 (9) | návaznost, jádra, délka (návaznost) |
+| 54 | 27 | M7 A dva kotouče za arch (= P4) | 10 | 0 % | 1 (2) | 0,249 (0,249) | 50 % (50 %) | 818 (818) | 6 % (6 %) | 9 (9) | návaznost, jádra, slovník (návaznost) |
+| 55 | 30 | P3 vyměněný kotouč | 10 | 0 % | 1 (2) | 0,101 (0,101) | 49 % (49 %) | 822 (822) | 6 % (6 %) | 9 (9) | návaznost, jádra, slovník (arch) |
+| 56 | 31 | P8 `e` jako přenos | 10 | 0 % | 1 (2) | 0,297 (0,297) | 42 % (42 %) | 834 (834) | 4 % (4 %) | 9 (10) | návaznost, jádra, slovník (`e`) |
+| 57 | 29 | P1 popisek nastavuje kotouč | 10 | 0 % | 1 (2) | 0,188 (0,188) | 48 % (48 %) | 821 (821) | 5 % (5 %) | 8,5 (8,5) | návaznost, jádra, slovník (popisky) |
+| 58 | 54 | holá tabulka 17 × 17 | 10 | 15 % | 1 (1) | 0,937 (1,024) | 65 % (48 %) | 410 (522) | 9 % (11 %) | 8,5 (8) | návaznost, slovník, délka (návaznost) |
+| 59 | 56 | O7 kontrolní znak | 9 | 15 % | 1 (1) | 0,293 (0,360) | 44 % (30 %) | 1 062 (1 458) | 17 % (17 %) | 8 (8) | návaznost, jádra, slovník (šev) |
+| 60 | 66 | M8 kolo se čtyřmi zastávkami | 10 | 21 % | 1 (0) | 0,407 (0,466) | 53 % (32 %) | 837 (1 126) | 12 % (11 %) | 8 (6) | návaznost, slovník, délka (návaznost) |
+| 61 | 59 | M11 list s hesly | 10 | 17 % | 1 (1) | 0,938 (1,016) | 61 % (42 %) | 426 (530) | 11 % (12 %) | 8 (7) | návaznost, slovník, délka (návaznost) |
+| 62 | 55 | holá tabulka bez počítadla `e` | 10 | 16 % | 1 (1) | 0,591 (0,622) | 84 % (66 %) | 188 (252) | 3 % (4 %) | 8 (7,5) | návaznost, jádra, slovník (návaznost) |
+| 63 | 38 | O4 klíč odstavce | 9 | 0 % | 1 (2) | 0,094 (0,094) | 49 % (49 %) | 1 117 (1 151) | 23 % (24 %) | 7 (7) | návaznost, jádra, slovník (odstavec) |
+| 64 | 65 | M9 posuvný pásek | 10 | 22 % | 1 (0) | 0,445 (0,515) | 54 % (36 %) | 1 129 (1 682) | 30 % (33 %) | 6,5 (7) | návaznost, slovník, délka (návaznost) |
+| 65 | 63 | indikátor | 10 | 4 % | 0 (0) | 0,057 (0,046) | 81 % (76 %) | 408 (480) | 6 % (5 %) | 16 (14) | návaznost, jádra, slovník, délka (délka) |
+| 66 | 67 | M10 kolo s ukazatelem | 10 | 25 % | 0 (0) | 0,597 (0,694) | 50 % (28 %) | 590 (788) | 5 % (4 %) | 7 (6) | návaznost, jádra, slovník, délka (návaznost) |
+
+V tabulce je 66 strojů; P4 je totéž co M7 A a sedm strojů z konce staré tabulky (M2, M3, M4, M5, F1, F2, F3) se na tyhle míry neměřilo. Mimo starou tabulku:
+
+| mimo starou tabulku | textů | slov rozříznuto | v pásmu | návaznost slov | čtyři jádra | různých slov na 20 000 | z nich jednou | fakta z 21 | koncovka → jádro | šev | vlastní slova | na čem padá |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| návod pro písaře (`gen_e`), tři běhy | 3 | 19 % | 4 | 0,025 | 71 % | 1 391 | 52 % | 20 | 0,121 | 0,337 | 0,18 | slova jednou, lokalita slov |
+| Naibbe, autorovy tabulky | 11 | 20 % | 4 | 0,051 | 61 % | 2 007 | 43 % | 12 | 0,093 | 0,121 | 0,00 | slova jednou, arch |
+| kontrola: zamíchaná písmena (rodina šifer) | 25 | 15 % | 3 | 0,019 | 70 % | 416 | 1 % | 16 | 0,057 | 0,414 | 0,00 | slovník |
+| Naibbe, tabulka opisovaná od sousedů (p = 0,9) | 10 | 20 % | 3 | 0,093 | 60 % | 2 080 | 42 % | 14 | 0,102 | 0,126 | 0,02 | návaznost |
+| kontrola: S1 nad zamíchanými slovy vstupu | 25 | 10 % | 3 | 0,008 | 48 % | 1 573 | 34 % | 12 | 0,051 | 0,150 | 0,00 | jádra |
+| kontrola: S8 nad zamíchanými slovy vstupu | 25 | 8 % | 3 | 0,000 | 48 % | 2 865 | 50 % | 11 | −0,005 | 0,128 | 0,00 | jádra |
+| kontrola: S5a nad zamíchanými slovy vstupu | 25 | 4 % | 3 | 0,009 | 45 % | 2 619 | 42 % | 10 | 0,042 | 0,139 | 0,00 | jádra |
+
+Při shodě v pásmech rozhoduje počet faktů síta s rozsahy posunutými pro odlitý rukopis. Zamíchaná písmena splní 16 faktů, tedy víc než všechny stroje nad textem kromě indikátoru; pořadí uvnitř skupiny se stejným počtem pásem proto neříká skoro nic. Pásmo návaznosti nevyřadí žádný stroj, který měl dřív nulu, a S1 je pod pásmem čtyř jader o dva body.
+
+## Souhrnná tabulka všech strojů proti rukopisu, jak je psán
 
 Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik ze čtyř měr stroj splní (návaznost slov do 0,025, čtyři jádra 40 až 58 %, aspoň 2 000 různých slov na 20 000, délka do 2,0), při shodě rozhoduje počet faktů. Stroje, které na tyhle míry měřené nejsou, jsou na konci. Fakta jsou mediány z různých sad textů (rodina šifer a M 50 až 63 textů, O 9 textů, W 4 texty, G 12 textů), takže mezi skupinami jsou srovnatelná jen zhruba. Kontrola se zamíchanými písmeny stroj není a v tabulce chybí. Pomůcka: kotouč (kruhy na čepu), pásek, tabulka (list), mřížka, hranol.
 

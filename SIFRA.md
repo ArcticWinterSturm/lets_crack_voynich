@@ -6,11 +6,11 @@ Dvě věci předem. Všechno, co tu stojí, platí i pro postup bez obsahu: popi
 
 ## Krátce
 
-- **Jednotka je slovo, ne slabika a ne znak.** Slovník je velký a otevřený jako slovník slov.
+- **Jednotka je slovo, ne slabika a ne znak.** Slovník je velký a otevřený jako slovník slov; po rozdělení slitých slov je ale skoro poloviční (1 894 různých slov na 20 000 místo 3 290).
 - **Slovo je jedno políčko tabulky,** ne tři kola točená každé zvlášť: části slova jsou svázané a polovina kombinací chybí.
 - **Stav má jeden článek a žije uvnitř řádku:** konec slova řídí začátek dalšího a to, jestli další slovo dostane vysoký znak. Na konci řádku se vrací do klidu.
 - **Klíč není.** Řádek, odstavec, stránka ani arch nic nepřepínají; mezi archy se mění, jak často se co píše, ne co který tvar znamená. Žádná perioda.
-- **Pořadí vstupu ve výstupu není,** a vzácné slovo se v okolí nevrací.
+- **Pořadí vstupu ve výstupu není,** a vzácné slovo se v okolí nevrací. Po rozdělení slitých slov je v podobě B vidět vazba krátkého kusu (`l`, `ol`, `r`) na slovo za ním (0,033 bitu); mezi plnými slovy pořadí dál není.
 - **[Volné tvary](EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno) nenesou nic.**
 - **Psalo se to z hlavy, plynule, [pěti lidmi](PISARI.md),** skoro bez oprav.
 
@@ -28,7 +28,8 @@ Dvě věci předem. Všechno, co tu stojí, platí i pro postup bez obsahu: popi
 | z kolika kusů slovo je | jeden 57 %, dva 27 %, tři 4 %; druhý kus má asi jeden znak | přívěsek (`o`, `y`, `l`, `d`, `s`), ne další slabika |
 | [slepence](EXPERIMENTY.md#slepena-slova-je-slovo-nejmensi-jednotka) | slovo psané jednou jde rozříznout na dvě běžná slova v 33 až 41 % (zamíchaná písmena 4 až 5 %); běžné delší slovo v 79 až 80 % (P4) | mezera není spolehlivá hranice jednotky |
 | slovník je ze dvou vrstev | do vzorce tří částí padne 72 % slov a jen třetina slovníku (1 397 různých); zbylých 28 % slov nese dvě třetiny slovníku a z 81 % jde rozříznout na dvě slova ve vzorci (`lchedy`, `olkeedy`). Jedno nastavení a u čtvrtiny slov krátké druhé dá 3 905 různých slov, 58 % jednou a délku 4,58 ± 1,65; rukopis 4 261, 68 %, 4,48 ± 1,56 (A16) | malý slovník kotoučů není překážka: stačí krátký přívěsek u čtvrtiny slov. Kusů je 124 předních a 81 zadních, ne sedmnáct |
-| slitá slova jsou psaní mezer, ne slovník | krátký kus se píše dohromady s dalším slovem podle toho, který to je: `l` 90 %, `ol` 71 %, `ar` 31 %; kde stojí zvlášť, je mezera nejistá ve 36 až 62 % (jinde 8 %). Po rozříznutí slitých slov 2 069 různých slov a 57 % jednou místo 4 397 a 69 % (A17) | jednotka je menší než psané slovo; počet slov psaných jednou je z poloviny věc mezer a stroj se má měřit proti 46 až 57 % |
+| slitá slova jsou psaní mezer, ne slovník | krátký kus se píše dohromady s dalším slovem podle toho, který to je: `l` 90 %, `ol` 71 %, `ar` 31 %; kde stojí zvlášť, je mezera nejistá ve 36 až 62 % (jinde 8 %). Po rozříznutí slitých slov 2 069 různých slov a 57 % jednou místo 4 397 a 69 % (A17) | jednotka je menší než psané slovo; čísla 2 069 a 57 % jsou z volného řezu, který řeže i slova, jež jsou jedno (další řádek) |
+| [po rozdělení slitých slov](docs/pozorovani/odlity_korpus.md) | opatrný řez (jen kusy, které rukopis píše i zvlášť; 17,9 % slov): B má 1 894 různých slov na 20 000 místo 3 290, jednou 63 % (volný řez 1 462 a 55 %), délka slova 3,7 znaku místo 4,4, čtyři jádra 69 % místo 53 %. Funkce vrátí 85 % známých hranic (A18, A19) | velikost slovníku byla z velké části věc mezer: odlitý rukopis leží mezi slovy jazyků (3 442) a slabikami (1 114). Slova psaná jednou drží; nese je desetina slov mimo vzorec (`odaiin`, `choky`, `cheky`) |
 | [mezera je daná okolím](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) | ze dvou znaků vlevo a vpravo jde vrátit s přesností 94 až 96 % (E11) | mezera sama nic nenese |
 | délka zápisu | podmínka zadání, ne měření: nejvýš asi dva znaky na písmeno vstupu | šifry „písmeno na slovo“ jsou kapacitou drahé: 35 tisíc slov je pár stran textu |
 
@@ -115,6 +116,7 @@ Co naopak volné není: počet `e` a volbu `a`/`o` v koncovce jádro předpoví 
 |---|---|---|
 | [předchozí slovo nenapovídá další](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) | 0,005 bitu (B), 0,003 (A); 503 textů nejméně 0,020, typicky 0,25 (F1) | pořadí vstupu ve výstupu není, nebo je schované |
 | platí i s mírou, která sloučí volné tvary | 0,001 až 0,002; skutečný text v písmu se dvěma tvary na znak nejméně 0,05 u 35 z 35 jazyků | nula není slepota míry |
+| [po rozdělení slitých slov nula v B není](docs/pozorovani/odlity_korpus.md) | B 0,033 (ruce 2 a 3: 0,021 a 0,022), A 0,007; volný řez B 0,045. Bez odříznutých kusů 0,006, bez všech slov typu kusu 0,000 až 0,001 (A19) | nulová návaznost v B stála na tom, že kus a jeho slovo jsou psané jako jedno. Vazba je mezi kusem (`l`, `ol`, `r`) a slovem za ním; mezi plnými slovy pořadí dál není. Texty mají nejméně 0,020, typicky 0,25 |
 | žádný směr v pořadí | 0,14 až 0,18; texty nejméně 0,37 (F14) | |
 | [žádné opakované řady](EXPERIMENTY.md#opakovane-rady-tri-az-sesti-slov) | čtveřice slov 0 až 1 z tisíce u rukou 1 a 3; texty typicky 87. Ruka 2 má 29, ale z šesti nejčastějších slov (F18, P41) | pevný zápis v pořadí řeči by řady zachoval |
 | přeskládání | vedle, pod sebou, šikmo, do 300 slov: nic (E7, E8, E15) | |
@@ -162,6 +164,7 @@ Ze 74 strojů v `docs/hypotezy_agenti/mechanismus.md` nevyrobí celý rukopis ž
 
 ## Co šifra ještě být může
 
+- **Proti [rukopisu s rozdělenými slitými slovy](docs/pozorovani/odlity_korpus.md) (4. 10.) nesedí taky nic.** List se seznamem slov (S1, S4, S5a, S8) má po řezu čtyři jádra 45 až 48 % proti 55 % (A) a 69 % (B) a slov psaných jednou 33 až 50 % proti 63 %; slovník mu sedí líp než dřív. Do čtyř pásem souhrnné tabulky se vejde mřížka nad slabikami, Naibbe a návod pro písaře, každý s jinou dírou. Body níž popisují stroje proti rukopisu, jak je psán.
 - **[List se seznamem slov a přeházení celých slov](docs/hypotezy_agenti/mechanismus.md#stroje-s1-az-s3)** (stroj S1). Splní pořadí, četnosti jader, délku slova, šev, okraje řádku a popisky. Chybí mu slova psaná jednou (34 % proti 65 %) a obliba archu (třetina). Nulová návaznost u něj plyne z přeházení samého a tvar slova má z tabulek odečtených z rukopisu. Na slovech vázaných na odstavec leží rukopis pod 43 z 50 textů zapsaných S1.
 - **List s velkým seznamem a přívěskem (S5a)** je nejlepší zlepšení S1: 3 064 slov, 42 % jednou, délka slova sedí. Stroje S4 až S8 ale ukázaly mez: slova psaná jednou spraví jen glosář, kde má každé slovo vstupu vlastní tvar (S8, 64 %), a ten vrátí téma stránky, které rukopis nemá. Šifra, která píše slovo za slovo, tedy nemůže mít obojí; vzácné tvary rukopisu musí pocházet odjinud než ze vzácných slov vstupu.
 - **[Písmeno nebo jiná malá jednotka na slovo](docs/pozorovani/poradi_slov.md#3b-primy-utok-na-sifru-pismeno-na-slovo), s volnou výplní.** Vyloučené jen s jednou pevnou tabulkou. Hledání tříd ji od rukopisu neodliší: nemá na to sílu. Proti mluví kapacita a útok s přechody evropských jazyků (+0,01 proti +0,28 u simulace).
