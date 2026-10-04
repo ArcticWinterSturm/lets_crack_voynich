@@ -76,7 +76,7 @@ Zvlášť zkoušená podoba (4. 10.): mezera by ve skutečnosti stála až před
 
 ### Výplň a rozvláčná záměna
 
-„Každé druhé písmeno je vata“ ([hra typu la-ma](EXPERIMENTY.md#vypln-typu-la-ma-ktere-casti-slova-nesou-informaci)) nebo „písmeno = pevná skupina znaků“. Skoro prázdných znaků je 8 %, na úroveň jazyka by jich muselo být 40 %. A po rozřezání na skupiny by se otisk vrátil k jazyku; nevrátí (A10, oddíl L). Po rozdělení slitých slov nepřeměřeno; míra je na znacích uvnitř slova a ty řez nemění.
+„Každé druhé písmeno je vata“ ([hra typu la-ma](EXPERIMENTY.md#vypln-typu-la-ma-ktere-casti-slova-nesou-informaci)) nebo „písmeno = pevná skupina znaků“. Skoro prázdných znaků je 8 %, na úroveň jazyka by jich muselo být 40 %. A po rozřezání na skupiny by se otisk vrátil k jazyku; nevrátí (A10, oddíl L). Po rozdělení slitých slov přeměřeno a drží: skoro jistých znaků je 9,6 % před řezem i po něm (jazyky 0 až 3 %).
 
 ### Písmeno → slovo z tabulky (Trithemius)
 
