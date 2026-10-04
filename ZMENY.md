@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026 večer: nic neběží. Měření strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`) se zastavilo po dvou hodinách na 434 z 822 běhů (30 strojů a kontrol z necelých sedmdesáti); uložené je v `data/metrics/machines.jsonl` a po novém spuštění naváže. Průběžné pořadí z toho, co je změřeno: `data/metrics/summary_partial_run.txt`. Stránka `docs/system/vysledky_stroju.md` vznikne, až bude měření celé.
+Stav k 4. 10. 2026 večer: běží dvě věci. (1) Měření strojů proti čtyřem referenčním tabulkám pokračuje od 434. běhu z 822 (`scripts/metrics.py machines`; průběžné pořadí je v `data/metrics/summary_partial_run.txt`). (2) Test řady značek jen na oddělených znacích řádku (`scripts/marks_order.py`), první krok ze spisu [Řada značek](ZNACKY.md#co-dal): jdou znaky navíc pod sebou v pevném pořadí, třeba v pořadí kruhu z f57v?
 
 Hotové věci jsou hned níž.
 
