@@ -307,9 +307,9 @@ Stav k 4. 10. 2026. ▲ popisuje text nejlíp · ○ otevřené · ▽ oslabeno 
 | záměna písmen jedna ku jedné | ✖ | A1, A2, [lamač na 463 textech](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum). Po řezu drží; míra je na znacích (bity na znak 1,89 → 1,79 až 1,84) |
 | záměna celých slov, kódová kniha, zkratky podle pravidla | ✖ pro ruce 1 a 3 | F1, F18. Po řezu drží: mezi plnými slovy návaznost 0,006, opakované dvojice 1,13 až 1,15krát (A19, C10) |
 | slabika = slovo | ✖, po řezu z jiného důvodu | jak je psán: slovník slabik je malý, rukopisu velký (C2, I1). Po řezu je slovník velký jako u slabik (834 až 995 různých v 10 000; slabiky 545 až 1 362); drží na pořadí (opakované dvojice 1,13 až 1,15krát, slabiky nejméně 1,57krát) a na růstu slovníku (1,58 až 1,72krát, slabiky nejvýš 1,47krát) (C10) |
-| přeházení písmen, slov, sloupců; čtení svisle a šikmo | ✖ pro text, jak je psán | A2, E7, E8, E15; po řezu nepřeměřeno |
+| přeházení písmen, slov, sloupců; čtení svisle a šikmo | ✖ pro text, jak je psán | A2, E7, E8, E15; po řezu přeměřeno, drží (slovo nad → slovo pod nejvýš 0,008 bitu) |
 | `q` nebo vysoký znak jako skrytá mezera | ✖ | I9, D10 |
-| výplň typu la/ma, rozvláčná záměna po znacích | ✖ pro text, jak je psán | A10; po řezu nepřeměřeno, míra je na znacích uvnitř slova a ty řez nemění |
+| výplň typu la/ma, rozvláčná záměna po znacích | ✖ pro text, jak je psán | A10; po řezu přeměřeno, drží (skoro jistých znaků 9,6 % před řezem i po něm) |
 | písmeno → slovo z jedné tabulky | ✖ | C3, H3. Po řezu drží: slovník roste dál (C10), častá slova se shlukují 1,33 až 1,35krát (pevná tabulka 0,9 až 1,0) |
 | slova psaná jednou jako překlepy písaře | ✖ pro překlepy stejně časté všude | 55 % jde rozdělit na dvě nebo tři slova vzorce, 16 % má vzácný nebo nečitelný znak; stojí na okrajích řádku a rozptyl po stránkách mají 4,6krát nad náhodou (zasazené překlepy 0,9). Blízkost běžnému slovu nerozhodne nic (A20) |
 | víc náhodných zápisů téhož slova | ✖ | F12 |
@@ -320,14 +320,14 @@ Stav k 4. 10. 2026. ▲ popisuje text nejlíp · ○ otevřené · ▽ oslabeno 
 | vymyšlená slova, lidský nesmysl | ✖ | C9 |
 | stránka nebo odstavec má téma (vlastní opakované slovo) | ✖ | P39, P14, P43; po řezu drží (vlastní slova 0,02 až 0,04, vázaná slova 1,05 až 1,10krát; A19) |
 | klíč posouvaný po slovech, běžící klíč, klíč po řádcích | ✖ | F20. Klíč po slovech po řezu přeměřen, drží: žádná perioda 2 až 40, nejvýš 1,10 (texty s klíčem 1,39 až 1,70) |
-| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy v řádku; poslední znak slova nepřepíná abecedy. Znak na začátku řádku a odstavce je oddělitelný znak navíc před běžným slovem (A21). Párování po stránkách a arších po řezu nepřeměřeno |
+| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy v řádku; poslední znak slova nepřepíná abecedy. Znak na začátku řádku a odstavce je oddělitelný znak navíc před běžným slovem (A21). Párování po řezu přeměřeno: přejmenování sady drží, ale dvě až pět podobných koncovek si mezi stranami obliby mění místa.|
 | kolo krokované po slově nebo po řádku | ✖ když řídí aspoň polovinu slov | žádná perioda 2 až 40 (`docs/pozorovani/periody_kol.md`); po řezu přeměřeno, drží (nejvýš 4,1 při prahu 5) |
 | otočná mřížka pevné velikosti | ✖ pro čtverce 3 × 3 až 6 × 6 na textu, jak je psán; po řezu nejisté | jak je psán: test periody ji najde v 95 až 100 % případů, v rukopisu nic (G1 až G4). Po řezu má test u rukou 2 a 3 signál vázaný na řádek (z 9 až 17; psaný text 6 až 10, nejslabší zasazená mřížka 10,7) s nejlepší velikostí 8 až 9; nejspíš měří místo slova v řádku, kontrola na to chybí |
 | šev jako klíč | ✖ | test T3 |
 | šifra v pořadí řeči nad třemi částmi slova | ✖ pro zkoušené šifry; po řezu drží | nechá návaznost 0,07 až 0,94 bitu, rukopis 0,005. Po řezu má rukopis 0,031 až 0,045, i když jen díky odříznutým kusům. V měření strojů proti tabulkám čtyř podob rukopisu mají tyhle šifry (M6 A, B, C) v rozsahu 9 až 15 měr z 36 |
 | kotouče se sedmnácti kusy (M7) | ✖; po řezu drží | umí nejvýš 867 slov; rukopis 3 290, po řezu 1 317 až 1 708. V měření strojů proti tabulkám čtyř podob rukopisu mají v rozsahu 7 až 10 měr z 36 |
 | stav měněný po každém slově | ✖ pro zkoušené šifry | nechá stopu (koncovka → další jádro 0,2 bitu proti 0,03 až 0,08) nebo srovná jádra naplocho (9 až 34 % proti 45 až 53 %). Po řezu: stopa 0,112 až 0,116, čtyři jádra 70 až 73 %; na jádrech padá víc než dřív |
-| hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel; píše slova, která v rukopisu nejsou. Po řezu nepřeměřeno; návaznost jader rukopisu vzrostla z 0,003 na 0,011 až 0,012, hesla mají medián 0,047 |
+| hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel; píše slova, která v rukopisu nejsou. Po řezu přeměřeno: mezi plnými slovy drží slabě jako dřív (rukopis 0,000 až 0,003, šifra medián 0,040); na celém rozděleném textu test nemá sílu. |
 | slovo jako index do stromového slovníku v pořadí řeči | ✖ | `tree_index.py`; stavba slova sedí |
 | slovo jako číslo položky nebo políčko tabulky v řadě | ✖ | F19, I18; jádro a koncovka jsou svázané (G10) |
 | popisky jako čísla, známé názvy nebo jména věcí | ✖ | I18, I20, P15, P16 |

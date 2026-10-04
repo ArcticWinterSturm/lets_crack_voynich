@@ -1,0 +1,37 @@
+form loose; words read: hand 1 12423 (written 10481), hand 2 13238 (written 10806), hand 3 14907 (written 11703), paragraphs A 13492 (written 11337), paragraphs B 28975 (written 23188)
+
+information a unit carries given the rest of its word (bits; 0 = fully predictable)
+
+== Latin letters: mean 0.35 bits over 34387 measured units
+  least informative: p 0.08, l 0.11, r 0.13, q 0.20, n 0.21, u 0.22, e 0.22, t 0.30
+  most informative:  a 0.41, h 0.42, i 0.49, o 0.50, c 0.53, b 0.61, d 1.04, x 2.08
+
+== Czech in la/ma (calibration)
+  padding letters: mean 0.00 bits (n=26192)
+  content letters: mean 0.70 bits (n=31163)
+
+== Voynich B glyphs (variants merged): mean 0.87 bits over 88696 measured units
+  least informative: i 0.07, n 0.24, q 0.30, a 0.44, y 0.54, e 0.68, k 0.80, o 0.85
+  most informative:  ch 1.07, l 1.09, d 1.09, r 1.80, p 2.96, ckh 3.36, m 3.64, s 4.07
+
+== Voynich B by position
+  first    1.29 bits (n=26337)
+  inner 1  0.54 bits (n=17621)
+  inner 2  0.49 bits (n=11869)
+  inner 3  0.51 bits (n=9409)
+  last     0.98 bits (n=23460)
+    q    0.30 bits (n=3546)
+    o    0.85 bits (n=11333)
+    k    0.80 bits (n=8920)
+    p    2.96 bits (n=902)
+    ckh  3.36 bits (n=766)
+    ch   1.07 bits (n=7600)
+    e    0.68 bits (n=11366)
+    d    1.09 bits (n=7679)
+    y    0.54 bits (n=9733)
+    a    0.44 bits (n=8029)
+    i    0.07 bits (n=4059)
+    n    0.24 bits (n=3719)
+    l    1.09 bits (n=5700)
+    r    1.80 bits (n=3670)
+    s    4.07 bits (n=1035)

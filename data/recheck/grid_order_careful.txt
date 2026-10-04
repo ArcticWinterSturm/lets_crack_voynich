@@ -1,0 +1,18 @@
+form careful; words read: hand 1 11915 (written 10481), hand 2 12783 (written 10806), hand 3 14265 (written 11703), paragraphs A 12957 (written 11337), paragraphs B 27786 (written 23188)
+
+  bits the word above (line n, place k) adds to the word at line n+1, place k+shift; above the lines shuffled inside
+                                                -3      -2      -1       0       1       2       3
+  Voynich A, whole word, from line start    -0.005   0.001   0.002   0.001   0.001   0.002   0.007
+  Voynich A, whole word, from line end       0.005   0.002   0.000   0.005  -0.002   0.005  -0.000
+  Voynich A, core, from line start          -0.006  -0.008   0.007   0.007   0.005   0.012  -0.015
+  Voynich A, core, from line end            -0.006   0.004  -0.006   0.005  -0.001   0.005   0.010
+  Voynich B, whole word, from line start     0.000   0.002   0.001   0.008   0.000  -0.003   0.005
+  Voynich B, whole word, from line end      -0.000   0.001  -0.002   0.004  -0.002  -0.002   0.001
+  Voynich B, core, from line start          -0.009   0.009   0.001   0.008   0.008  -0.003   0.011
+  Voynich B, core, from line end            -0.000   0.003  -0.007   0.002   0.005   0.002   0.005
+  517 texts written along the lines, 5 %    -0.002  -0.003  -0.003  -0.004  -0.004  -0.004  -0.005
+  517 texts written along the lines, median   0.003   0.002   0.002   0.001   0.001   0.000  -0.000
+  517 texts written along the lines, 95 %    0.031   0.027   0.023   0.019   0.018   0.010   0.011
+  517 texts written down the columns, 5 %   -0.008  -0.006  -0.002   0.068  -0.004  -0.007  -0.007
+  517 texts written down the columns, median  -0.002  -0.001   0.004   0.186   0.002  -0.001  -0.002
+  517 texts written down the columns, 95 %   0.006   0.009   0.041   0.459   0.025   0.008   0.005

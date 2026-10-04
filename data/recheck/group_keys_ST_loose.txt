@@ -1,0 +1,110 @@
+form loose; words read: hand 1 12423 (written 10481), hand 2 13238 (written 10806), hand 3 14907 (written 11703), paragraphs A 13492 (written 11337), paragraphs B 28975 (written 23188)
+
+sections: ST; words by hand: 1 249, 2 2189, 3 14172; hands measured: 2 3
+
+SHARPER: index of coincidence inside the groups; in brackets the same lines dealt to groups of the same sizes (mean ± sd), z
+
+  hand 2: 166 lines, 4 pages, 2 sheets
+    beginning  whole hand 0.3110
+      by first glyph of the line  0.3244   (0.3244 ± 0.0010)   z +0.0   +0.0%
+      by page                     0.3173   (0.3151 ± 0.0004)   z +5.6   +0.7%
+      by sheet                    0.3150   (0.3111 ± 0.0002)   z +15.8   +1.3%
+    core       whole hand 0.1868
+      by first glyph of the line  0.1982   (0.1936 ± 0.0011)   z +4.3   +2.4%
+      by page                     0.1936   (0.1908 ± 0.0003)   z +8.1   +1.4%
+      by sheet                    0.1907   (0.1870 ± 0.0004)   z +10.0   +2.0%
+    ending     whole hand 0.0770
+      by first glyph of the line  0.0791   (0.0796 ± 0.0007)   z -0.8   -0.7%
+      by page                     0.0866   (0.0843 ± 0.0002)   z +9.5   +2.6%
+      by sheet                    0.0843   (0.0771 ± 0.0002)   z +45.7   +9.3%
+    word       whole hand 0.0129
+      by first glyph of the line  0.0157   (0.0151 ± 0.0003)   z +2.0   +4.1%
+      by page                     0.0169   (0.0162 ± 0.0001)   z +6.1   +4.0%
+      by sheet                    0.0162   (0.0130 ± 0.0001)   z +38.5   +24.7%
+
+  hand 3: 1117 lines, 24 pages, 7 sheets
+    beginning  whole hand 0.3660
+      by first glyph of the line  0.3827   (0.3827 ± 0.0002)   z +0.0   +0.0%
+      by page                     0.3730   (0.3698 ± 0.0002)   z +19.4   +0.9%
+      by sheet                    0.3697   (0.3661 ± 0.0001)   z +34.0   +1.0%
+    core       whole hand 0.1562
+      by first glyph of the line  0.1638   (0.1628 ± 0.0002)   z +5.2   +0.6%
+      by page                     0.1617   (0.1599 ± 0.0002)   z +10.1   +1.2%
+      by sheet                    0.1598   (0.1563 ± 0.0001)   z +35.6   +2.2%
+    ending     whole hand 0.0797
+      by first glyph of the line  0.0798   (0.0791 ± 0.0001)   z +5.7   +0.8%
+      by page                     0.0919   (0.0886 ± 0.0001)   z +23.9   +3.7%
+      by sheet                    0.0885   (0.0798 ± 0.0001)   z +107.3   +10.9%
+    word       whole hand 0.0110
+      by first glyph of the line  0.0125   (0.0123 ± 0.0000)   z +5.5   +2.1%
+      by page                     0.0143   (0.0131 ± 0.0001)   z +19.4   +8.8%
+      by sheet                    0.0131   (0.0110 ± 0.0000)   z +70.1   +18.9%
+
+
+RENAMED: endings matched between two sets by their profile over cores (and cores by their profile over endings)
+  moved = symbols matched with another symbol than themselves; gain = what the matching adds to the sum of cosines over 'every symbol is itself'
+  null = both sets dealt anew (40 times); planted = the 8 commonest endings of the second set turned by one step
+
+  hand 2 against hands 3 (2189 and 14172 words)
+    endings: moved 4, gain 0.007 (null 0.005 ± 0.008, z +0.2; null moved 1.6); planted moved 10, gain 3.180 (z +393.8)
+        moved: aiin -> am (0.98; itself 1.00); ain -> aiin (0.98; itself 0.99); am -> ar (0.98; itself 0.97); ar -> ain (0.99; itself 0.97)
+    cores: moved 0, gain 0.000 (null 0.003 ± 0.020, z -0.2; null moved 0.1); planted moved 2, gain 0.378 (z +18.3)
+  hand 2, pages on the two sides of the fashion (1124 and 1065 words)
+    endings: moved 2, gain 0.014 (null 0.025 ± 0.023, z -0.5; null moved 3.2); planted moved 8, gain 3.376 (z +148.7)
+        moved: aiin -> al (0.88; itself 0.85); al -> aiin (0.96; itself 0.97)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 2, gain 0.126 (z +63.2)
+  hand 2, sheet M2 against the others (680 and 1509 words)
+    endings: moved 2, gain 0.039 (null 0.009 ± 0.018, z +1.7; null moved 0.9); planted moved 6, gain 1.277 (z +72.1)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 2, gain 0.079 (z +39.3)
+  hand 2, sheet N1 against the others (1509 and 680 words)
+    endings: moved 2, gain 0.039 (null 0.008 ± 0.015, z +2.0; null moved 1.1); planted moved 4, gain 2.547 (z +168.6)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 3, gain 0.357 (z +178.7)
+  hand 3, pages on the two sides of the fashion (7373 and 6799 words)
+    endings: moved 2, gain 0.064 (null 0.005 ± 0.007, z +8.5; null moved 2.0); planted moved 9, gain 3.885 (z +558.8)
+        moved: al -> am (0.99; itself 0.95); am -> al (0.99; itself 0.97)
+    cores: moved 2, gain 0.002 (null 0.016 ± 0.022, z -0.6; null moved 3.1); planted moved 9, gain 1.285 (z +59.0)
+        moved: ai -> kai (1.00; itself 1.00); kai -> ai (1.00; itself 1.00)
+  hand 3, lines beginning with y against the others (2134 and 10921 words)
+    endings: moved 2, gain 0.001 (null 0.007 ± 0.008, z -0.8; null moved 2.4); planted moved 7, gain 3.240 (z +431.0)
+        moved: al -> ar (1.00; itself 1.00); ar -> al (0.99; itself 0.99)
+    cores: moved 0, gain 0.000 (null 0.002 ± 0.013, z -0.2; null moved 0.1); planted moved 5, gain 0.888 (z +70.7)
+  hand 3, lines beginning with d against the others (2010 and 11045 words)
+    endings: moved 4, gain 0.054 (null 0.007 ± 0.009, z +5.2; null moved 1.8); planted moved 9, gain 3.460 (z +379.9)
+        moved: aiin -> ar (0.99; itself 1.00); al -> am (1.00; itself 0.99); am -> aiin (0.97; itself 0.91); ar -> al (1.00; itself 1.00)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 5, gain 0.567 (z +283.6)
+  hand 3, lines beginning with p against the others (2288 and 10767 words)
+    endings: moved 4, gain 0.027 (null 0.008 ± 0.014, z +1.4; null moved 2.1); planted moved 9, gain 3.074 (z +226.1)
+        moved: al -> ar (0.99; itself 0.99); ar -> al (1.00; itself 0.99); edy -> ey (0.87; itself 0.91); ey -> edy (0.88; itself 0.82)
+    cores: moved 0, gain 0.000 (null 0.002 ± 0.009, z -0.2; null moved 0.1); planted moved 5, gain 0.383 (z +44.1)
+  hand 3, lines beginning with o against the others (1750 and 11305 words)
+    endings: moved 0, gain 0.000 (null 0.007 ± 0.011, z -0.7; null moved 1.7); planted moved 8, gain 2.715 (z +238.8)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z -0.1; null moved 0.1); planted moved 2, gain 0.204 (z +101.9)
+  hand 3, lines beginning with s against the others (1467 and 11588 words)
+    endings: moved 2, gain 0.000 (null 0.005 ± 0.008, z -0.6; null moved 1.5); planted moved 7, gain 3.554 (z +436.9)
+        moved: al -> ar (1.00; itself 1.00); ar -> al (0.99; itself 0.99)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 2, gain 0.126 (z +63.2)
+  hand 3, lines beginning with k against the others (1530 and 11525 words)
+    endings: moved 2, gain 0.008 (null 0.003 ± 0.008, z +0.7; null moved 1.1); planted moved 7, gain 2.581 (z +318.7)
+        moved: al -> ar (0.99; itself 0.99); ar -> al (1.00; itself 0.99)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 5, gain 0.459 (z +229.4)
+  hand 3, sheet H2 against the others (963 and 13209 words)
+    endings: moved 2, gain 0.027 (null 0.005 ± 0.009, z +2.5; null moved 1.6); planted moved 5, gain 1.354 (z +153.6)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 2, gain 0.081 (z +40.7)
+  hand 3, sheet T1 against the others (1872 and 12300 words)
+    endings: moved 4, gain 0.018 (null 0.006 ± 0.009, z +1.3; null moved 2.0); planted moved 8, gain 2.779 (z +296.4)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 4, gain 0.732 (z +365.9)
+  hand 3, sheet T2 against the others (1748 and 12424 words)
+    endings: moved 2, gain 0.001 (null 0.007 ± 0.011, z -0.6; null moved 2.0); planted moved 8, gain 2.835 (z +261.0)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z -0.0; null moved 0.1); planted moved 2, gain 0.273 (z +136.5)
+  hand 3, sheet T3 against the others (2061 and 12111 words)
+    endings: moved 4, gain 0.080 (null 0.009 ± 0.015, z +4.8; null moved 2.0); planted moved 8, gain 2.680 (z +179.5)
+    cores: moved 0, gain 0.000 (null 0.000 ± 0.002, z +0.0; null moved 0.0); planted moved 3, gain 0.467 (z +233.6)
+  hand 3, sheet T4 against the others (2462 and 11710 words)
+    endings: moved 3, gain 0.018 (null 0.011 ± 0.020, z +0.4; null moved 2.5); planted moved 8, gain 3.080 (z +154.6)
+    cores: moved 0, gain 0.000 (null 0.001 ± 0.002, z -0.3; null moved 0.1); planted moved 3, gain 0.750 (z +353.9)
+  hand 3, sheet T5 against the others (2213 and 11959 words)
+    endings: moved 2, gain 0.002 (null 0.009 ± 0.012, z -0.6; null moved 2.1); planted moved 8, gain 3.397 (z +284.2)
+    cores: moved 0, gain 0.000 (null 0.001 ± 0.007, z -0.2; null moved 0.1); planted moved 4, gain 0.504 (z +75.1)
+  hand 3, sheet T6 against the others (2853 and 11319 words)
+    endings: moved 5, gain 0.010 (null 0.010 ± 0.011, z +0.1; null moved 2.7); planted moved 9, gain 4.034 (z +374.0)
+    cores: moved 0, gain 0.000 (null 0.002 ± 0.008, z -0.2; null moved 0.1); planted moved 3, gain 0.393 (z +49.7)

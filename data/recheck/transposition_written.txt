@@ -1,0 +1,14 @@
+form written; words read: hand 1 10481 (written 10481), hand 2 10806 (written 10806), hand 3 11703 (written 11703), paragraphs A 11337 (written 11337), paragraphs B 23188 (written 23188)
+
+dependence between word pairs (mutual information above shuffled text, millibits)
+  pair                      Latin  Latin transposed  Voynich B
+  vertical (line below)         4               166         20
+  horizontal, 1 apart         207                 8        178
+  horizontal, 2 apart          44                -2         27
+  horizontal, 3 apart          22                -7         19
+  horizontal, 4 apart          11                 3         11
+  horizontal, 5 apart           6                -2          9
+  horizontal, 6 apart           5                 3          7
+  horizontal, 8 apart           5                 3          7
+  horizontal, 10 apart          4               166          5
+  horizontal, 12 apart         -0                 1          8

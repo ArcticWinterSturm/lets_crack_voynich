@@ -1,0 +1,30 @@
+E7 again: dependence of two words of a line by their distance (millibits above the words shuffled inside the page)
+                                                    1      2      3      4   d2/d1   words
+  Voynich A, written                               87     28     -4     13    0.32   11337
+  Voynich A, written, shuffled inside the lines     21     31     27     22    1.50   11337
+  Voynich A, careful                              179     15     -2    -18    0.09   12957
+  Voynich A, careful, shuffled inside the lines     23     14     26     18    0.62   12957
+  Voynich A, loose                                179     10    -14    -12    0.05   13492
+  Voynich A, loose, shuffled inside the lines      12     13     15     14    1.09   13492
+  Voynich A, rest                                  93     19    -23    -19    0.21   11337
+  Voynich A, rest, shuffled inside the lines       21     12     10     34    0.59   11337
+  Voynich B, written                              138     23     10     -1    0.17   23188
+  Voynich B, written, shuffled inside the lines     13     16     20      8    1.23   23188
+  Voynich B, careful                              283     38      3     -3    0.13   27786
+  Voynich B, careful, shuffled inside the lines     23     24     21     17    1.04   27786
+  Voynich B, loose                                332     41     12     -4    0.12   28975
+  Voynich B, loose, shuffled inside the lines      24     17     25     12    0.73   28975
+  Voynich B, rest                                 141     22     12      4    0.16   23188
+  Voynich B, rest, shuffled inside the lines       14     12     31     36    0.80   23188
+  Latin                                           205     37     17      9    0.18   20570
+  Latin, shuffled inside the lines                 13      0     13     24    0.04   20570
+  German                                          291    100     51     35    0.34   10520
+  German, shuffled inside the lines                58     39     33     43    0.68   10520
+  Old Czech                                       351    107     51     32    0.31   23000
+  Old Czech, shuffled inside the lines             35     27     22     32    0.76   23000
+  Czech                                           247     40     18     11    0.16   23000
+  Czech, shuffled inside the lines                  3     16     23     27    5.03   23000
+  Italian                                         489     98     40     10    0.20   23000
+  Italian, shuffled inside the lines               23     15     30     26    0.66   23000
+  Spanish                                         867    347    205    137    0.40   23000
+  Spanish, shuffled inside the lines               79     71     62     77    0.90   23000

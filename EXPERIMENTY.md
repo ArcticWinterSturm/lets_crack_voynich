@@ -1909,6 +1909,30 @@ Počet měr v rozsahu je hrubé číslo: míry nejsou nezávislé (šev se měř
 
 **Soubory:** `scripts/metrics.py`, `data/metrics/machines.jsonl`, `data/metrics/machines_*.tsv`, `data/metrics/summary_run.txt`, `docs/system/vysledky_stroju.md`
 
+### Drží čtyři vyloučení šifer i po rozdělení slitých slov?
+Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
+
+**Výsledek:** **přeskládání a výplň drží; hesla drží slabě a jen mezi plnými slovy; klíč po arších drží s výhradou.**
+
+| třída | jak je psán | opatrně | volně | kontrola |
+|---|---|---|---|---|
+| přeskládání: vazba vedle sebe / pod sebou (tisíciny bitu) | 178 / 20 | 372 / 40 | 435 / 39 | latina po sloupcích 8 / 166 |
+| přeskládání: slovo nad → slovo pod (bity) | do 0,003 | do 0,008 | do 0,006 | texty po sloupcích nejméně 0,068 |
+| výplň: skoro jisté znaky | 9,6 % | 9,6 % | 9,6 % | jazyky 0 až 3 % |
+| hesla: návaznost jader, rukopis B | 0,003 | 0,011 | 0,012 | šifra rozříznutá stejně nejméně 0,084 a 0,106 |
+| hesla: totéž bez odříznutých kusů | | 0,003 | | šifra medián 0,040, nejméně 0,005 |
+| klíč: přesunuto koncovek, ruce 1 / 2 / 3 | 0 / 0 / 0 | 2 / 5 / 2 | 2 / 5 / 3 | zamíchané sady přesunou 1 až 3 |
+| klíč: zisk párování | 0 | do 0,041 | do 0,104 | zasazené pootočení 3,4 až 5,2 |
+
+- **Hesla:** na celém rozděleném textu test nemá sílu. I šifra, jejíž slova se před zápisem zamíchala, dá po řezu návaznost jader 0,065 (opatrně) a 0,138 (volně), protože řez dělá z jednoho slova dvojici sousedních jader. Mezi plnými slovy vychází totéž co před řezem.
+- **Klíč po arších:** vyměňují se `al`, `am`, `ar`, `ol`, `or`, `aiin`, tedy koncovky s téměř stejným profilem, které řez zároveň odřezává jako samostatná slova. U volného řezu je to u rukou 2 a 3 nad zamíchanými sadami (+4,7 a +7,9 odchylky), zisk je ale nejvýš třicetina toho, co dá zasazený klíč. Nejspíš jde o oblibu kusů; kontrola, která by prohodila jen dvě podobné koncovky, chybí.
+- **Stránky bez kreseb, ruka 3:** po řezu +10,7 a +8,5 odchylky, přesouvá se `al` ↔ `am`.
+- **Přeskládání:** polovinu nárůstu vazby u sousedů dělá řez sám; bez odříznutých kusů je křivka stejná jako na psaném textu. Svislá vazba vzrostla z 20 na 40 tisícin bitu; nula tam nedrží místo slova v řádku a zvlášť se to nerozebíralo.
+
+Původní měření E7 a podíl skoro jistých znaků neměly skript a změřily se znovu; stará čísla E7 se přesně nezopakovala (138 / 23 / 10 místo 146 / 45 / 33). Kontroly na latině a srovnávacích textech jsou převzaté. Žádný ze starých skriptů neukládá mezipaměť a žádný sledovaný soubor se nezměnil. Nezávislou recenzí neprošlo.
+
+**Soubory:** `scripts/recheck_exclusions.py`, `data/recheck/`, `docs/pozorovani/vylouceni_po_rezu.md`, FAKTA E7, E8, E15, A10, H17
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka

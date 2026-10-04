@@ -3221,3 +3221,14 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - obliba koncovek stránky v popiscích: korelace +0,127 (+2,4); slova vytažená z textu stránky +0,343 ± 0,060; lázně +0,29 proti +0,33, zodiak −0,08 proti +0,31.
 - dvě chyby opravené během práce: nula u záměny napoprvé vyráběla zdvojená slova; kontrola u obliby stránky srovnávala slova s textem, ze kterého byla vylosována (+0,57 místo +0,34).
 - → klíč podle stránky nad částí slova se společným seznamem věcí není; klíč nad celým slovem test nevidí; sdílené popisky vypadají jako obecná slova.
+
+### Drží čtyři vyloučení šifer i po rozdělení slitých slov? (`scripts/recheck_exclusions.py`, `data/recheck/`, `docs/pozorovani/vylouceni_po_rezu.md`; spočítal subagent)
+- přečtená slova: podoba B 23 188 psaný, 27 786 opatrně, 28 975 volně; ruce 1 / 2 / 3: 10 481 / 10 806 / 11 703 → 11 915 / 12 783 / 14 265 → 12 423 / 13 238 / 14 907.
+- E8, B, vedle sebe / pod sebou (mbit): 178 / 20 → 372 / 40 → 435 / 39; latina 207 / 4, latina po sloupcích 8 / 166.
+- E15, posun 0, celé slovo, A / B (bity): 0,002 / 0,003 → 0,001 / 0,008 → 0,001 / 0,006; 517 textů po sloupcích 5 % 0,068, medián 0,186.
+- E7, B, vzdálenost 1 / 2 / 3 / 4 (mbit): 138 / 23 / 10 / −1 → 283 / 38 / 3 / −3 → 332 / 41 / 12 / −4; zamíchaný v řádku 8 až 25; bez odříznutých kusů 141 / 22 / 12 / 4. Stará čísla 146 / 45 / 33 se přesně nezopakovala (míra postavená znovu, původní skript není).
+- A10: skoro jisté znaky 9,6 % ve všech třech podobách (po písmenech EVA 8,7 %); bity na znak 2,12 → 2,06 → 2,08; `i` / `n` / `q` 0,03 / 0,20 / 0,30 → 0,03 / 0,21 / 0,28 → 0,07 / 0,24 / 0,30.
+- hesla ve zkratce, návaznost jader: rukopis B 0,003 → 0,011 → 0,012; šifra jak zapsaná nejméně 0,009, medián 0,047; obojí opatrně rozříznuté: šifra 0,084 / 0,150, šifra se zamíchanými slovy 0,007 / 0,065; volně 0,106 / 0,164 a 0,089 / 0,138; bez odříznutých kusů rukopis 0,003, šifra 0,005 / 0,040, zamíchaná 0,000.
+- H17, přesunuto koncovek, ruce 1 / 2 / 3: 0 / 0 / 0 → 2 / 5 / 2 (z −0,2 / +1,3 / −0,8) → 2 / 5 / 3 (z +0,8 / +4,7 / +7,9); zisk nejvýš 0,104, zasazené pootočení 3,4 až 5,2 (z +112 až +737); bez odříznutých kusů 0 / 0 / 3.
+- H17, stránky bez kreseb, ruka 3: z −0,0 → +10,7 → +8,5; bez kusů +3,9; přesouvá se `al` ↔ `am`.
+- → přeskládání a výplň drží; hesla drží jen mezi plnými slovy, s kusy test nemá sílu; klíč po arších jako přejmenování sady drží, ale po řezu si pár podobných koncovek mění místa.
