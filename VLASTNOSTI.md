@@ -66,7 +66,17 @@ Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde
 
 **[První slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic).** Je to běžné slovo, před které se přidalo `y`, `d`, `s` nebo `o`. Které, to záleží na slově, ke kterému se lepí: před `t` je to `y` (93 %), před `l` je to `o` (84 %), před `a` je to `s`. [Pravidlo, které znak sejme](docs/pozorovani/normalizovany_korpus.md), jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y` 237krát, `d` 214krát, `t` 157krát, `s` 156krát, `p` 37krát); u druhých slov řádku, kde žádný znak navíc být nemá, u 2,1 %. (E3, E14, A21)
 
-**[Začátek řádku se vyhýbá začátku řádku nad sebou](EXPERIMENTY.md#opisoval-pisar-z-radku-nad-sebou).** Stejným znakem pod sebou řádky skoro nezačínají (v A 5,5 % místo 14 %), po řádku na `o` často přijde řádek na `q`. Platí to jen o jeden řádek; ob řádek už nic. (E12)
+**Co ten znak navíc je a co není.** Změřeno jen na znacích skutečně přidaných navíc (508 ve 174 odstavcích, [zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), A23):
+
+- **Není to řada.** Znaky pod sebou nejdou v žádném pevném pořadí, ani v pořadí kruhu z f57v. Test zasazenou řadu najde s odchylkou +11, rukopis má −1,8.
+- **Nevyhýbá se znaku o řádek výš.** Stejný znak pod sebou stojí ve 29 % dvojic, tolik co náhodou.
+- **Není to šev.** Uvnitř řádku končí slovo před `ch` na `y`, `n`, `l` nebo `r`. Jako znak navíc `n`, `l` a `r` nestojí nikdy.
+- **Má oblibu podle slova za sebou, ale není jím určený.** Před `ch` bývá `y` (40 %) nebo `d` (33 %), před `o` bývá `s` (58 %), před `a` bývá `t` (57 %). Znak nese 2,16 bitu a začátek slova z toho vysvětlí 0,45; s rukou asi 0,6. Zbylých 1,6 bitu nevysvětluje nic, co jsme měřili.
+- **Stojí jen na začátku řádku,** tedy přesně tam, kde se vazba mezi slovy přetrhne.
+
+Co z toho plyne, je výklad, ne měření. Jazyk o koncích řádků neví, takže věc vázaná na začátek řádku patří k psaní na stránku, ne k větě. Značka nastavení, která by se s řádkem posouvala, to není. Zůstávají dvě možnosti, mezi kterými měření zatím nerozhodlo: buď je to ozdoba nebo zvyk písaře, kterou si volí volně a jen s oblibou podle slova, nebo krátká jednotka textu (jednoznakové slovo), která se na začátku řádku lepí k prvnímu slovu.
+
+**[Začátek řádku se vyhýbá začátku řádku nad sebou](EXPERIMENTY.md#opisoval-pisar-z-radku-nad-sebou).** Stejným znakem pod sebou řádky skoro nezačínají (v A 5,5 % místo 14 %), po řádku na `o` často přijde řádek na `q`. Platí to jen o jeden řádek; ob řádek už nic. Týká se to prvních znaků všech řádků, tedy hlavně obyčejných začátků slov; u znaků přidaných navíc vyhýbání není (A23). (E12)
 
 **[Na konci řádku stojí](EXPERIMENTY.md#am-a-g-na-konci-radku) `-m`.** Koncovka `-am` je na konci řádku v 15–20 % slov, uprostřed skoro nikdy. (E4)
 

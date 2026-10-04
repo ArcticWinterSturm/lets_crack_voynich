@@ -160,7 +160,7 @@ Popisky se po rozdělení slitých slov nepřeměřovaly: sada měr v `docs/syst
 Dva požadavky z praxe ručního šifrování (RemoteFox, 4. 10.). Nejsou to měření, ale každý návrh šifry by je měl splnit:
 
 - **Čte se bez otevřeného mezikroku.** Pomalé čtení se u vážné věci snese. Dešifrování na papír ne: otevřený text by zůstal ležet a tajení by ztratilo smysl. Šifra tedy musí jít číst slovo po slovu z hlavy nebo s pomůckou, která čtení zrychlí (kotouč, tabulka). Výhrada: vosková tabulka se dá smazat. Obrázky jsou otevřené, takže se neskrývá, o čem kniha je, jen co přesně říká.
-- **Chyba nezničí víc než slovo.** Opravy v textu skoro nejsou, zkomolené slovo tedy zůstalo stát a čtenář musel umět pokračovat. V rukopisu tomu odpovídají dvě změřené věci: vazba mezi slovy končí na konci řádku (E1), a jediný prokázaný stav se čte z konce právě napsaného slova, které čtenář vidí na stránce. První znak řádku k tomu potřeba není a sám nic nenastavuje (H17).
+- **Chyba nezničí víc než slovo.** Opravy v textu skoro nejsou, zkomolené slovo tedy zůstalo stát a čtenář musel umět pokračovat. V rukopisu tomu odpovídají dvě změřené věci: vazba mezi slovy končí na konci řádku (E1), a jediný prokázaný stav se čte z konce právě napsaného slova, které čtenář vidí na stránce. První znak řádku k tomu potřeba není a sám nic nenastavuje (H17). Znaky přidané navíc před první slovo řádku netvoří řadu ani nenesou stav (A23); jako značka „tady začíná řádek, začni od klidu“ obstojí, jako značka „nastav se na tuhle polohu“ ne.
 
 ## Co je jako šifra vyloučené
 

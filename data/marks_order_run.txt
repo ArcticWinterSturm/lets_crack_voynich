@@ -40,6 +40,7 @@ what the extra glyph of a line goes with (801 lines)
   hand                                 0.103 bits, shuffled 0.019 ± 0.005
   kind of page                         0.095 bits, shuffled 0.023 ± 0.006
   line of more than 5 words            0.009 bits, shuffled 0.003 ± 0.002
+  the extra glyph carries 2.15 bits; the beginning of the word takes 0.45 of them, the beginning and the hand 0.61; left 1.54
 
   the word begins with        y      d      t      s      p   lines
   ch                        40%    33%    16%     6%     6%     343

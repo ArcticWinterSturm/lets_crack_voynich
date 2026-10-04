@@ -622,7 +622,7 @@ Tabulka přechodů „první znak řádku → první znak řádku pod ním“ pr
 ### Jdou znaky navíc před řádky pod sebou v pevném pořadí?
 Staré testy řady značek (T5, T6) braly první znak každého řádku, ale znak přidaný navíc je to jen u čtvrtiny řádků (A21). Test se zopakoval jen na oddělených znacích: 174 odstavců s aspoň dvěma takovými řádky, 508 znaků (`d p s t y`), 334 dvojic „označený řádek a nejbližší další označený“. Šest měr, každá proti týmž řádkům zamíchaným uvnitř odstavce; a tytéž míry na zasazené řadě, která se posouvá s každým označeným řádkem nebo s každým řádkem (30 % znaků náhodných), a na náhodných znacích, které se jen vyhýbají znaku nad sebou.
 
-**Výsledek:** **řada to není. Znak navíc se neřídí znakem o řádek výš, ale slovem, před kterým stojí.**
+**Výsledek:** **řada to není. Znak navíc se neřídí znakem o řádek výš; zčásti jde za slovem, před kterým stojí, z větší části není určený ničím, co jsme měřili.**
 
 | míra (odchylka od zamíchaného) | rukopis | zasazená řada, krok po značce | zasazená řada, krok po řádku | jen vyhýbání |
 |---|---|---|---|---|
@@ -647,7 +647,9 @@ Staré testy řady značek (T5, T6) braly první znak každého řádku, ale zna
 
 **Konec slova, které tam není, to taky není.** Uvnitř řádku stojí před slovy na `ch` slovo končící na `y` (29 %), `n` (24 %), `l` (20 %) nebo `r` (18 %); před slovy na `o` na `y` (35 %), `n` (23 %), `r` (19 %). Znak navíc je před `ch` `y` nebo `d` a před `o` `s` nebo `t`; `n`, `l` a `r` jako znak navíc nestojí nikdy. Znak navíc tedy není levá půlka švu.
 
-Znak navíc se chová jako vlastní začátek slova, který se bere podle toho, co následuje, a stojí jen na začátku řádku. Není to značka s vlastním pořadím ani obdoba švu uvnitř řádku. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
+**Kolik z něj je určené.** Znak navíc nese 2,16 bitu. Začátek slova za ním z toho vezme asi 0,45, začátek slova a ruka dohromady asi 0,6. Zbývá kolem 1,6 bitu na označený řádek, které nevysvětluje slovo za ním, ruka, druh stránky, znak o řádek výš ani znak před odstavcem.
+
+Znak navíc tedy není značka s vlastním pořadím, není to obdoba švu a není to ani tvar, který by slovo za ním jednoznačně určovalo. Má oblibu podle slova a jinak je volný. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
 
 **Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Řada značek](ZNACKY.md)
 

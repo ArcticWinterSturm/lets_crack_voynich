@@ -12,7 +12,7 @@ Pracovní spis k jedné věci: třem místům rukopisu, kde si písař nejspíš
 - **Co víme jistě.** Všechna tři místa berou ze společné zásoby tvarů, včetně vzácných znaků, které se v běžném textu skoro nevyskytují. Kruh i sloupec na f49v rozlišují stejné dva tvary znaku, který přepis píše `r`.
 - **Co se nepotvrdilo.** Sloupec na f49v nejde v pořadí kruhu. Značka před řádkem o obsahu řádku nic měřitelného neříká. f57v není tabulka, kde se proti značce čte slovo ze sousedního prstence.
 - **Co je nové (4. 10.).** Umíme oddělit znak přidaný navíc před první slovo řádku od obyčejného začátku slova. Staré testy to neuměly a hledaly řadu v proudu, kde tři čtvrtiny položek byly šum.
-- **Test na oddělených znacích (4. 10. večer): řada to není.** Znaky navíc před řádky nejdou pod sebou v žádném pevném pořadí, ani v pořadí kruhu, a ani se nevyhýbají znaku o řádek výš. Řídí se prvním znakem slova, před kterým stojí (A23).
+- **Test na oddělených znacích (4. 10. večer): řada to není.** Znaky navíc před řádky nejdou pod sebou v žádném pevném pořadí, ani v pořadí kruhu, a ani se nevyhýbají znaku o řádek výš. Zčásti jdou za prvním znakem slova, před kterým stojí (0,45 bitu z 2,16), zbytek neurčuje nic, co jsme měřili (A23).
 - **Co dál.** Zjistit, jestli je znak navíc šev prvního slova řádku. Viz [Co dál](#co-dal).
 
 ## Tři místa

@@ -215,6 +215,12 @@ def goes_with(rng: random.Random) -> None:
         mixed = [information(Counter(zip(rng.sample(glyphs, len(glyphs)), values))) for _ in range(SHUFFLES)]
         print(f"  {label:<36} {information(Counter(zip(glyphs, values))):.3f} bits, shuffled {statistics.fmean(mixed):.3f} ± {statistics.pstdev(mixed):.3f}")
 
+    whole = Counter(glyphs)
+    own = -sum(n / len(glyphs) * math.log2(n / len(glyphs)) for n in whole.values())
+    with_word = information(Counter(zip(glyphs, views["first glyph of the word behind it"])))
+    with_both = information(Counter(zip(glyphs, zip(views["first glyph of the word behind it"], views["hand"]))))
+    print(f"  the extra glyph carries {own:.2f} bits; the beginning of the word takes {with_word:.2f} of them, the beginning and the hand {with_both:.2f}; left {own - with_both:.2f}")
+
     seen = Counter(zip(views["first glyph of the word behind it"], glyphs))
     marks = [g for g, _ in Counter(glyphs).most_common()]
     starts = Counter(views["first glyph of the word behind it"])
