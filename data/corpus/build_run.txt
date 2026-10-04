@@ -1,0 +1,15 @@
+letters: a glyph is taken off when the rest stands inside lines 5 times and more and 10 times as often as the whole word
+
+  paragraph: 712 words, glyphs p x93.4 f x17.8 t x13.0 k x3.0
+    taken off 324 (45.5%): p 182, t 94, k 34, f 14
+    kchor -> chor (199), tsheos -> sheos (10), pcheol -> cheol (157), koaiin -> oaiin (14), tchor -> chor (199), pydaiin -> ydaiin (9), kchody -> chody (86), tchody -> chody (86), fchodaiin -> chodaiin (41), kchor -> chor (199), pshol -> shol (163), pchar -> char (74)
+
+  line: 3319 words, glyphs s x4.9 y x4.8 t x3.6 p x2.7 d x2.2
+    taken off 801 (24.1%): y 237, d 214, t 157, s 156, p 37
+    sory -> ory (14), yshey -> shey (263), ycho -> cho (70), dchar -> char (74), ycheey -> cheey (174), dcheo -> cheo (67), dls -> ls (12), ychain -> chain (18), ycheor -> cheor (81), schey -> chey (332), ysheor -> sheor (41), ydar -> dar (249)
+
+  second word (control): 4037 words, glyphs s x4.9 y x4.8 t x3.6 p x2.7 d x2.2
+    taken off 85 (2.1%): t 32, d 21, y 14, s 11, p 7
+    tchey -> chey (332), yodaiin -> odaiin (52), taiin -> aiin (459), ychol -> chol (360), ychear -> chear (47), dykchy -> ykchy (17), schol -> chol (360), tol -> ol (500), ydain -> dain (162), dshy -> shy (91), tchey -> chey (332), tsho -> sho (87)
+39026 words written to corpus/tokens.tsv; unreadable 308, rare glyph 588
+cut carefully 6929, loosely 9297

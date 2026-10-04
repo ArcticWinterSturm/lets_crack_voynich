@@ -1,0 +1,33 @@
+
+the whole manuscript
+                                          as transcribed                     free variants merged      
+                               words different  once of words  outside   different  once of words
+  as written                   39026      8291   70%    14.8%    28.4%        6584   68%    11.5%
+  without noise                38130      7578   68%    13.5%    26.8%        5906   66%    10.2%
+  and without the letters      38130      7340   69%    13.3%    26.5%        5771   67%    10.2%
+  and cut carefully            45290      4648   67%     6.9%     8.9%        3638   67%     5.4%
+  and cut loosely              47349      3603   55%     4.2%     1.9%        2604   55%     3.0%
+  cut carefully only           46235      5464   69%     8.1%    10.9%        4360   69%     6.5%
+  cut loosely only             48323      4386   60%     5.5%     3.7%        3309   62%     4.2%
+
+text of paragraphs
+                                          as transcribed                     free variants merged      
+                               words different  once of words  outside   different  once of words
+  as written                   35075      7202   69%    14.1%    27.0%        5635   67%    10.7%
+  without noise                34390      6635   67%    12.9%    25.5%        5098   64%     9.5%
+  and without the letters      34390      6386   68%    12.6%    25.3%        4953   66%     9.5%
+  and cut carefully            40656      4048   65%     6.4%     8.2%        3109   64%     4.9%
+  and cut loosely              42401      3210   54%     4.1%     1.6%        2277   53%     2.9%
+  cut carefully only           41383      4733   67%     7.6%    10.0%        3703   67%     6.0%
+  cut loosely only             43164      3853   58%     5.2%     3.2%        2846   59%     3.9%
+
+language B, first 20000 paragraph words
+                                          as transcribed                     free variants merged      
+                               words different  once of words  outside   different  once of words
+  as written                   20000      4277   68%    14.5%    27.7%        3342   65%    10.9%
+  without noise                20000      4115   67%    13.8%    26.8%        3176   64%    10.1%
+  and without the letters      20000      3936   68%    13.3%    26.6%        3058   65%     9.9%
+  and cut carefully            20000      2233   63%     7.0%     7.7%        1708   63%     5.4%
+  and cut loosely              20000      1827   55%     5.0%     1.6%        1317   53%     3.5%
+  cut carefully only           20000      2502   64%     8.0%     9.1%        1935   64%     6.2%
+  cut loosely only             20000      2061   57%     5.9%     2.6%        1512   56%     4.2%

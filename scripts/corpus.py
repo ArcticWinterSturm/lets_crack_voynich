@@ -1,0 +1,311 @@
+"""
+The normalized corpus: one table of the words of the manuscript with their place and with layers (RemoteFox, 4 Oct 2026)
+
+The transliteration is kept as it is. Every word gets a row in corpus/tokens.tsv with where it stands and with
+what each normalization makes of it, so that a script asks for the text with the layers it wants and nothing is
+ever overwritten. The layers, in the order they are applied:
+
+noise     A word with an unreadable or rare glyph (? g x v b j z u, a broken ligature c or h) is marked; the
+          layer leaves the word out.
+letters   The glyph in front of the first word of a line or of a paragraph. A glyph counts when it starts the
+          first word of the line (of the paragraph) at least ENRICHED times as often as a word inside the line.
+          It is taken off when the rest of the word stands inside lines at least REST_FLOOR times and at least
+          RATIO times as often as the whole word does. The same rule on the second word of the line shows how
+          often it fires where there is no such glyph.
+careful   The glued words cut apart by the careful rule of scripts/unglued.py (only pieces the manuscript also
+loose     writes apart), or by the loose rule (every cut into two words of the pattern).
+merged    The free variants merged as lines.voynich_paragraphs does (t->k, f->p, sh->ch, ii/iii->i...). Not
+          stored, applied on reading.
+
+Modes:
+build   Write the table and print the rules: the glyphs of the line and of the paragraph, how often the rule
+        fires, the control on the second word, examples.
+table   Vocabulary and the words written once after every layer, on the whole text, on the text of paragraphs
+        and on the first SIZE paragraph words of language B (the sample the machines are measured against).
+
+Reading: tokens() gives the rows, words_of(token, layers) the words of one row, lines(layers, ...) the text.
+
+Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build > corpus/build_run.txt
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+import functools
+from pathlib import Path
+from lines import GLYPHS
+from slot_rings import cut
+from q_marker import LOCUS
+from variants import merge
+from unglued import cut_by
+from q_marker import tokenize
+from q_marker import PAGE_VAR
+from q_marker import INLINE_TAG
+from q_marker import RARE_GLYPH
+from lines import FREE_VARIANTS
+from collections import Counter
+from q_marker import ALTERNATIVE
+from q_marker import PAGE_HEADER
+from dataclasses import fields
+from dataclasses import dataclass
+from q_marker import INLINE_COMMENT
+from unglued import manuscript_cutter
+
+SOURCE = Path("ZL3b-n.txt")
+TABLE = Path("corpus/tokens.tsv")
+LAYERS = ("noise", "letters", "careful", "loose", "merged")
+RARE = set("gxvbjzuch")
+ENRICHED = 1.5
+GLYPH_FLOOR = 20
+REST_FLOOR = 5
+RATIO = 10
+SIZE = 20000
+SHOWN = 12
+BREAK = "/"
+EDGE = "|"
+STACKS = (
+    ("as written", ()),
+    ("without noise", ("noise",)),
+    ("and without the letters", ("noise", "letters")),
+    ("and cut carefully", ("noise", "letters", "careful")),
+    ("and cut loosely", ("noise", "letters", "loose")),
+    ("cut carefully only", ("careful",)),
+    ("cut loosely only", ("loose",)),
+)
+
+Word = tuple[str, ...]
+
+
+def main() -> None:
+    mode = sys.argv[1] if len(sys.argv) > 1 else "build"
+    if mode == "build":
+        build()
+    elif mode == "table":
+        table()
+    else:
+        raise ValueError(f"unknown mode {mode}")
+
+
+def build() -> None:
+    rows = read_source()
+    mark_letters(rows)
+    cutter = manuscript_cutter()
+    for row in rows:
+        row.careful, row.loose = cuts(cutter, row.written, row.noise)
+        row.careful_stem, row.loose_stem = cuts(cutter, row.stem, row.noise)
+
+    TABLE.parent.mkdir(exist_ok=True)
+    names = [f.name for f in fields(Token)]
+    TABLE.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
+    seen = Counter(row.noise for row in rows)
+    print(f"{len(rows)} words written to {TABLE}; unreadable {seen['unreadable']}, rare glyph {seen['rare']}")
+    print(f"cut carefully {sum(' ' in row.careful for row in rows)}, loosely {sum(' ' in row.loose for row in rows)}")
+
+
+def read_source() -> list[Token]:
+    out, page, name = [], {}, ""
+    for raw in SOURCE.read_text(encoding="latin-1").splitlines():
+        header = PAGE_HEADER.match(raw)
+        if header:
+            name, page = header.group(1), dict(PAGE_VAR.findall(header.group(2)))
+            continue
+
+        locus = LOCUS.match(raw)
+        if locus:
+            out += locus_tokens(locus, name, page)
+    return out
+
+
+def locus_tokens(locus: re.Match, name: str, page: dict[str, str]) -> list[Token]:
+    text = locus.group(6)
+    words, spaces = separated(text)
+    if words != tokenize(text):
+        raise ValueError(f"{name}.{locus.group(2)}: the words do not read as q_marker.tokenize reads them")
+
+    opens, closes = int("<%>" in text), int("<$>" in text)
+    return [
+        Token(name, locus.group(2), locus.group(4), page.get("L", "-"), page.get("H", "-"), page.get("I", "-"), page.get("Q", "-"), k + 1, len(words), opens, closes, spaces[k], spaces[k + 1], word, noise_of(word))
+        for k, word in enumerate(words)
+    ]
+
+
+def separated(text: str) -> tuple[list[str], list[str]]:
+    """
+    The words of a locus as q_marker.tokenize gives them, and the spaces around them: one more than the words,
+    with the edge of the line at both ends and a break by a drawing kept apart from a space.
+    """
+    text = INLINE_COMMENT.sub("", text)
+    text = text.replace("<->", BREAK).replace("<~>", BREAK)
+    text = INLINE_TAG.sub("", text)
+    text = ALTERNATIVE.sub(r"\1", text)
+    text = RARE_GLYPH.sub("?", text)
+    text = text.replace("{", "").replace("}", "").replace("'", "")
+    parts = re.split(rf"([.,{BREAK}])", text)
+    words, spaces = [], [EDGE]
+    for word, space in zip(parts[0::2], parts[1::2] + [EDGE]):
+        if word:
+            words.append(word)
+            spaces.append(space)
+        elif space == BREAK:
+            spaces[-1] = BREAK
+    spaces[-1] = EDGE
+    return words, spaces
+
+
+def noise_of(word: str) -> str:
+    if "?" in word:
+        return "unreadable"
+    return "rare" if RARE & set(GLYPHS.findall(word)) else "-"
+
+
+def mark_letters(rows: list[Token]) -> None:
+    text = [row for row in rows if row.kind == "P" and row.noise == "-" and row.length > 1]
+    inside = Counter(row.written for row in text if row.place > 1)
+    firsts = Counter(first_glyph(row.written) for row in text if row.place > 1)
+    places = {
+        "paragraph": [row for row in text if row.place == 1 and row.opens],
+        "line": [row for row in text if row.place == 1 and not row.opens],
+        "second word (control)": [row for row in text if row.place == 2],
+    }
+    print(f"letters: a glyph is taken off when the rest stands inside lines {REST_FLOOR} times and more and {RATIO} times as often as the whole word")
+    for label, group in places.items():
+        glyphs = enriched(group if "control" not in label else places["line"], firsts)
+        hits = [(row, taken) for row in group if (taken := letter_of(row.written, glyphs, inside))]
+        seen = Counter(taken for _, taken in hits)
+        print(f"\n  {label}: {len(group)} words, glyphs " + " ".join(f"{g} x{ratio:.1f}" for g, ratio in sorted(glyphs.items(), key=lambda item: -item[1])))
+        print(f"    taken off {len(hits)} ({len(hits) / len(group):.1%}): " + ", ".join(f"{g} {n}" for g, n in seen.most_common()))
+        print("    " + ", ".join(f"{row.written} -> {row.written[len(taken):]} ({inside[row.written[len(taken):]]})" for row, taken in hits[:SHOWN]))
+        if "control" in label:
+            continue
+
+        for row, taken in hits:
+            row.letter, row.stem = f"{label[0].upper()}:{taken}", row.written[len(taken) :]
+
+
+def first_glyph(word: str) -> str:
+    return GLYPHS.match(word).group()
+
+
+def enriched(group: list[Token], firsts: Counter) -> dict[str, float]:
+    seen = Counter(first_glyph(row.written) for row in group)
+    whole = sum(firsts.values())
+    ratios = {g: (n / len(group)) / max(firsts[g] / whole, 1 / whole) for g, n in seen.items() if n >= GLYPH_FLOOR}
+    return {g: ratio for g, ratio in ratios.items() if ratio >= ENRICHED}
+
+
+def letter_of(word: str, glyphs: dict[str, float], inside: Counter) -> str | None:
+    glyph = first_glyph(word)
+    rest = word[len(glyph) :]
+    if glyph in glyphs and inside[rest] >= REST_FLOOR and inside[rest] >= RATIO * inside[word]:
+        return glyph
+    return None
+
+
+def cuts(cutter, word: str, noise: str) -> tuple[str, str]:
+    if noise == "unreadable":
+        return word, word
+
+    glyphs = tuple(GLYPHS.findall(word))
+    return tuple(" ".join("".join(part) for part in cut_by(cutter, form, glyphs)) for form in ("careful", "loose"))
+
+
+def table() -> None:
+    rows = tokens()
+    samples = {
+        "the whole manuscript": rows,
+        "text of paragraphs": [row for row in rows if row.kind == "P"],
+        f"language B, first {SIZE} paragraph words": [row for row in rows if row.kind == "P" and row.language == "B"],
+    }
+    for label, sample in samples.items():
+        print(f"\n{label}")
+        print(f"  {'':<26} {'as transcribed':^40}   {'free variants merged':^31}")
+        print(f"  {'':<26} {'words':>7} {'different':>9} {'once':>5} {'of words':>8} {'outside':>8}   {'different':>9} {'once':>5} {'of words':>8}")
+        for name, layers in STACKS:
+            limit = SIZE if "first" in label else None
+            plain = [w for row in sample for w in words_of(row, layers)][:limit]
+            merged = [w for row in sample for w in words_of(row, layers + ("merged",))][:limit]
+            outside = sum(1 for w in plain if not cut(w)) / len(plain)
+            print(f"  {name:<26} {len(plain):>7} {vocabulary(plain)} {outside:>8.1%}   {vocabulary(merged)}")
+
+
+def vocabulary(words: list[Word]) -> str:
+    seen = Counter(words)
+    once = sum(1 for n in seen.values() if n == 1)
+    return f"{len(seen):>9} {once / len(seen):>5.0%} {once / len(words):>8.1%}"
+
+
+@functools.lru_cache
+def tokens() -> tuple[Token, ...]:
+    lines = TABLE.read_text().splitlines()
+    kinds = [f.type for f in fields(Token)]
+    return tuple(Token(*(int(value) if kind == "int" else value for kind, value in zip(kinds, line.split("\t")))) for line in lines[1:])
+
+
+def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
+    """
+    The words one row gives under the layers: none when the noise layer drops it, several when it is cut.
+    """
+    if "noise" in layers and token.noise != "-":
+        return []
+
+    stem = "letters" in layers
+    if "loose" in layers:
+        text = token.loose_stem if stem else token.loose
+    elif "careful" in layers:
+        text = token.careful_stem if stem else token.careful
+    else:
+        text = token.stem if stem else token.written
+    return [glyphs_of(part, "merged" in layers) for part in text.split()]
+
+
+@functools.lru_cache(maxsize=None)
+def glyphs_of(word: str, merged: bool) -> Word:
+    return tuple(GLYPHS.findall(merge(word, VARIANTS) if merged else word))
+
+
+def lines(layers: tuple[str, ...] = (), kind: str = "P", hands: str | None = None, language: str | None = None) -> list[list[Word]]:
+    """
+    The text as lines of words under the layers; kind is the kind of locus (P text, L labels, C R circles).
+    """
+    out: dict[tuple[str, str], list[Word]] = {}
+    for token in tokens():
+        if token.kind not in kind or (hands and token.hand not in hands) or (language and token.language != language):
+            continue
+        out.setdefault((token.page, token.locus), []).extend(words_of(token, layers))
+    return [line for line in out.values() if line]
+
+
+@dataclass
+class Token:
+    page: str
+    locus: str
+    kind: str
+    language: str
+    hand: str
+    picture: str
+    quire: str
+    place: int
+    length: int
+    opens: int
+    closes: int
+    before: str
+    after: str
+    written: str
+    noise: str
+    letter: str = "-"
+    stem: str = ""
+    careful: str = ""
+    loose: str = ""
+    careful_stem: str = ""
+    loose_stem: str = ""
+
+    def __post_init__(self) -> None:
+        self.stem = self.stem or self.written
+
+
+VARIANTS = dict(FREE_VARIANTS, sh="ch")
+
+
+if __name__ == "__main__":
+    main()

@@ -1714,6 +1714,21 @@ Kontrola se zasazenými překlepy je hrubá: stejná míra všude, žádný mode
 
 **Soubory:** `scripts/rare_words.py`, `data/rare_words_run.txt`, FAKTA A20
 
+### Normalizovaný korpus: co udělají vrstvy se slovníkem?
+Všechna slova rukopisu se uložila do jedné tabulky s polohou a s vrstvami úprav: šum přepisu, znak navíc před prvním slovem řádku a odstavce, opatrný a volný řez slitých slov, sloučení volných variant. Znak se sejme, když začíná první slovo řádku (odstavce) aspoň 1,5krát častěji než slovo uvnitř a zbytek slova stojí uvnitř řádků aspoň pětkrát a desetkrát častěji než celé slovo. Kontrola: totéž pravidlo na druhém slově řádku. Slovník se měřil po každé vrstvě.
+
+**Výsledek:** **znak navíc je skutečný; slovník spadne na polovinu až třetinu, podíl slov psaných jednou drží.**
+
+- **Řádek:** znak sejmut u 801 z 3 319 prvních slov (24,1 %), u druhého slova řádku u 2,1 %. `y` 237, `d` 214, `t` 157, `s` 156, `p` 37.
+- **Odstavec:** u 324 ze 712 prvních slov (45,5 %). `p` 182, `t` 94, `k` 34, `f` 14.
+- **Slovník, prvních 20 000 slov B, varianty sloučené:** 3 342 různých slov a 65 % jednou; bez šumu 3 176 a 64 %; bez znaků navíc 3 058 a 65 %; s opatrným řezem 1 708 a 63 %; s volným 1 317 a 53 %.
+- **Jednou ze všech slov textu:** 10,9 % → 5,4 % (opatrný) → 3,5 % (volný).
+- **Odhad z A20 nevyšel:** čekalo se 38 až 40 % slov psaných jednou. Řez rozpustí i slova psaná víckrát a kusy po něm dají nová slova psaná jednou.
+
+Pravidlo sejme jen znak před běžným slovem. Řez používá kusy naučené na textu se znaky navíc.
+
+**Soubory:** `scripts/corpus.py`, `data/corpus/tokens.tsv`, `data/corpus/build_run.txt`, `data/corpus/table_run.txt`, `docs/pozorovani/normalizovany_korpus.md`, FAKTA A21, A22
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka
