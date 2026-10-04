@@ -27,7 +27,7 @@ Tabulka má u každé míry rozsah pro jazyk B a pro jazyk A.
 
 - **Odkud je rozsah:** od nejnižší po nejvyšší hodnotu jazyka a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty. Říká, jak moc se liší dva kusy téhož rukopisu.
 - **Co se počítá:** kolik z 36 měr má stroj v rozsahu B a které jsou mimo. Dvě míry rozsah nemají: počet slov a podíl slov známých z B.
-- **Pořadí strojů:** podle počtu měr v rozsahu. Výsledky budou v `docs/system/vysledky_stroju.md`, až měření všech strojů doběhne (822 běhů, několik hodin).
+- **Pořadí strojů:** podle počtu měr v rozsahu. Výsledky jsou ve [výsledcích strojů](vysledky_stroju.md) (822 běhů, 68 strojů a pět kontrol).
 
 ## Co o tom vědět
 
