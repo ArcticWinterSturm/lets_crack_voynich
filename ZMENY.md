@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026 v noci: nic neběží.
+Stav k 5. 10. 2026 po půlnoci: běží čtyři věci, každou dělá jeden subagent. (1) Opakované popisky očima: u čeho všeho stojí stejné slovo (`docs/pozorovani/popisky_opakovane.md`). (2) Popisky jako páka na klíč podle stránky: existuje pravidlo, které popisek jedné stránky převede na popisek druhé? (`docs/pozorovani/popisky_klic.md`). (3) Řádek jako jednotka: konec řádku, místo slova v řádku a kontrola k testu mřížky (`docs/pozorovani/radek_jednotka.md`). (4) Vyloučení označená „nepřeměřeno“ na rozděleném textu (`docs/pozorovani/vylouceni_po_rezu.md`). Výsledky do pokusů, faktů a změn se zapíšou po kontrole.
 
 Hotové věci jsou hned níž.
 
