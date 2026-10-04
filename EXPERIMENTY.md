@@ -1891,21 +1891,21 @@ Všech 68 strojů a šifer a pět kontrol prošlo [jednou cestou měření](SYST
 | list se seznamem slov S1 | 18 | 18 | 17 | 15 |
 | velký list s přívěskem S5a | 18 | 19 | 13 | 15 |
 | kotouče a mřížka S7 | 20 | 20 | 15 | 15 |
-| kotouče po sedmnácti M7 A / B | 10 / 10 | – | 10 / 8 | – |
-| řetěz s dorazem O2 / O10 | – | 10 / – | 9 / 10 | – |
-| mřížka nad slabikami G1 | – | – | 10 | – |
+| kotouče po sedmnácti M7 A / B | 9 / 10 | 9 / 9 | 10 / 8 | 7 / 9 |
+| řetěz s dorazem O2 / O10 | 10 / 7 | 10 / 8 | 9 / 10 | 10 / 9 |
+| mřížka nad slabikami G1 | 7 | 6 | 10 | 9 |
 | kontrola: zamíchaná písmena | 11 | 12 | 18 | 17 |
 
-(Pomlčka: hodnota je v `docs/system/vysledky_stroju.md`, tady jen výběr.)
+(Výběr; všechny stroje jsou v `docs/system/vysledky_stroju.md`.)
 
 - **Všech 68 strojů, opatrně rozdělený text:** nejméně 3, medián 10, nejvíc 17 měr z 36. Proti textu, jak je psán: 3, 9 a 20.
 - **Na čem padají skoro všechny** (z 68 strojů, text jak je psán): slova psaná jednou 66, `ch` s předponou 66, vzácná slova na začátku řádku 66, koncovka → další jádro 65, vazba přes mezeru 64, obliba koncovek 64, poslední znak proti slovu 63, šev uvnitř řádku 62. Tedy šev ve všech podobách, slova psaná jednou a obliba koncovek.
 - **Na čem skoro žádný:** pevnost pozic znaků 7, šev přes konec řádku 17, vlastní opakovaná slova 18, shoda koncovek sousedů 25, čtyři nejčastější jádra 30.
 - **Návod pro písaře** má mimo rozsah proti opatrně rozdělenému textu sedm měr: obě míry slov psaných jednou, délku častých slov, návaznost jader, vzácná slova na začátku řádku a obě míry tématu (drží se vlastních slov víc než rukopis).
 - **Zamíchaná písmena** jsou proti rozdělenému textu druhá až třetí, před všemi šiframi nad skutečným textem. Řez rukopisu ho šifrám vzdálil a kontrole přiblížil.
-- **Dvě vyloučení, která po řezu čekala na tohle měření, drží:** kotouče po sedmnácti (M7) mají 8 až 10 měr z 36, šifry v pořadí řeči nad částmi slova (M6) 10 až 15.
+- **Dvě vyloučení, která po řezu čekala na tohle měření, drží:** kotouče po sedmnácti (M7) mají 7 až 10 měr z 36, šifry v pořadí řeči nad částmi slova (M6) 10 až 15.
 
-Počet měr v rozsahu je hrubé číslo: míry nejsou nezávislé (šev se měří čtyřmi způsoby) a rozsahy z půlek jsou u některých měr úzké. Návod běžel jen na třech semínkách. Stroj se řeže kusy naučenými na rukopisu.
+Počet měr v rozsahu je hrubé číslo: míry nejsou nezávislé (šev se měří čtyřmi způsoby) a rozsahy z půlek jsou u některých měr úzké. Návod běžel jen na třech semínkách a jeho tabulky tvarů slov jsou odečtené z rukopisu, takže část náskoku má z toho, jak je postavený, ne z toho, že by postup uhodl. Stroj se řeže kusy naučenými na rukopisu.
 
 **Soubory:** `scripts/metrics.py`, `data/metrics/machines.jsonl`, `data/metrics/machines_*.tsv`, `data/metrics/summary_run.txt`, `docs/system/vysledky_stroju.md`
 

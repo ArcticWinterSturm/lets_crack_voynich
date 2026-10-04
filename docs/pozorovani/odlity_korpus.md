@@ -4,7 +4,7 @@
 
 *Pozorování, 4. 10. 2026. Otázka RemoteFox: stroje a šifry se měřily proti rukopisu, ve kterém je krátký kus (`l`, `ol`, `r`…) psaný dohromady s dalším slovem ([slitá slova jsou psaní mezer](../../EXPERIMENTY.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer), `docs/FAKTA.md` A17). Sedí něco, když se slitá slova rozdělí? Skripty `scripts/unglued.py` (korpus, kontrola, vlastnosti) a `scripts/unglued_machines.py` (stroje), výpisy v `data/unglued/`.*
 
-**Co na tenhle dokument navazuje.** Od 4. 10. večer jsou oba řezy vrstvou [normalizovaného korpusu](normalizovany_korpus.md) (`data/corpus/tokens.tsv`, čte se přes `scripts/corpus.py`) a měření má jednu cestu: [Jak měříme](../../SYSTEM.md), [korpusy](../system/korpusy.md), [stroje](../system/stroje.md). Soubory `data/unglued/*.txt` zůstávají, nové skripty ale čtou z `scripts/corpus.py`. Čísla se mírně liší: korpus „opatrně rozdělený“ má v novém systému navíc sejmutý šum přepisu a znak navíc na začátku řádku a odstavce, takže různých slov na 20 000 v B je tady 1 894 a tam 1 708 (A22). Srovnání strojů níž, se čtyřmi ručně zvolenými pásmy, je dřívější srovnání a zůstává jako záznam; měření strojů proti tabulkám s rozsahy z půlek právě běží a jeho výsledek tu není.
+**Co na tenhle dokument navazuje.** Od 4. 10. večer jsou oba řezy vrstvou [normalizovaného korpusu](normalizovany_korpus.md) (`data/corpus/tokens.tsv`, čte se přes `scripts/corpus.py`) a měření má jednu cestu: [Jak měříme](../../SYSTEM.md), [korpusy](../system/korpusy.md), [stroje](../system/stroje.md). Soubory `data/unglued/*.txt` zůstávají, nové skripty ale čtou z `scripts/corpus.py`. Čísla se mírně liší: korpus „opatrně rozdělený“ má v novém systému navíc sejmutý šum přepisu a znak navíc na začátku řádku a odstavce, takže různých slov na 20 000 v B je tady 1 894 a tam 1 708 (A22). Srovnání strojů níž, se čtyřmi ručně zvolenými pásmy, je dřívější srovnání a zůstává jako záznam; měření strojů proti tabulkám s rozsahy z půlek doběhlo a je ve [výsledcích strojů](../system/vysledky_stroju.md): nesedí žádný stroj, šifry nad skutečným textem mají v rozsahu rukopisu nejvýš 20 měr z 36, návod pro písaře 25 až 30.
 
 ## Tabulka 1: vlastnosti rukopisu, jak je psán a odlitý
 
@@ -197,8 +197,8 @@ Rozsahy 21 faktů jsou v `scripts/facts.py` dané z půlek slité podoby B. Pro 
 
 **Co je z mezí od té doby dodělané (4. 10. večer).**
 
-- **Ručně zvolená pásma:** nahradily je rozsahy z půlek téhož textu, pro každou míru a každý ze čtyř korpusů (`docs/system/tabulky.md`). Hotové jsou tabulky rukopisu; stroje se proti nim teprve měří.
-- **Volná podoba jen pro sedmnáct strojů:** běžící měření bere všechny stroje proti všem čtyřem korpusům, tedy i proti volně rozdělenému. Výsledek ještě není.
+- **Ručně zvolená pásma:** nahradily je rozsahy z půlek téhož textu, pro každou míru a každý ze čtyř korpusů (`docs/system/tabulky.md`). Hotové jsou tabulky rukopisu i měření strojů proti nim ([výsledky strojů](../system/vysledky_stroju.md)).
+- **Volná podoba jen pro sedmnáct strojů:** nové měření vzalo všechny stroje proti všem čtyřem korpusům, tedy i proti volně rozdělenému (822 běhů, 68 strojů a šifer, pět kontrol). Proti volně rozdělenému textu má návod pro písaře 30 měr z 36 v rozsahu, Naibbe 17, S1 a S5a 15, kontrola se zamíchanými písmeny 17.
 - **Slova psaná jednou, která žádný stroj nemá:** rozebraná zvlášť. Z větší části jsou to slitá slova, která opatrný řez nechal, a šum přepisu, a stojí na okrajích řádku (A20).
 - **Šum přepisu a znak navíc na začátku řádku:** jsou z nich vrstvy normalizovaného korpusu (A21, A22).
 - **Vyloučené třídy šifer a periody po řezu:** prošlé znovu. Nic se nevrátilo do hry, tři vyloučení stojí na jiném důvodu, mřížka pevné velikosti je nejistá a čtyři třídy přeměřené nejsou ([SIFRA](../../SIFRA.md#co-je-jako-sifra-vyloucene), C10).

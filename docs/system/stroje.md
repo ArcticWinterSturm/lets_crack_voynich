@@ -6,7 +6,7 @@
 
 1. **Stroj napíše text.** Většina strojů šifruje skutečné texty v jazycích; každý stroj se pouští na několik textů (4 až 25) a bere se medián.
 2. **Text projde stejnou úpravou jako korpus.** Viz níž.
-3. **Změří se stejnou sadou.** Týchž [38 měr](miry.md) jako rukopis, stejnou funkcí.
+3. **Změří se stejnou sadou.** Týchž [38 měr](miry.md) jako rukopis, stejnou funkcí. S tabulkou se porovnává 36 z nich; počet slov a podíl slov známých z B rozsah nemají.
 4. **Porovná se s tabulkou toho korpusu.** U každé míry: je medián stroje v rozsahu jazyka B?
 
 ## Stejná úprava jako korpus

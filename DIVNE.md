@@ -54,7 +54,7 @@ Seznam rozporů. Každá položka říká, čemu se text podobá a v čem tomu z
 
 - **Žádný text nemá dvě těžké vlastnosti najednou.** Čínština má málo informace na znak a pevnou stavbu slova, ale žádný šev a silné pořadí slov. Sanskrt má šev řízený hláskou a slabé pořadí, ale obyčejné znaky. Keltské jazyky mají šev, ale spouštěný slovem.
 - **Nejlepší skutečný text projde 9 z 18 obecných testů.** Medián 503 textů je 4. Podoba B projde všech 18 na obou půlkách. [Zápis](EXPERIMENTY.md#chova-se-nektery-skutecny-text-jako-voynich-sito-na-kazdem-textu).
-- **Žádný ze 74 strojů a šifer rukopis nenapíše** ([přehled strojů](docs/hypotezy_agenti/mechanismus.md)). Nejblíž je list se seznamem slov a přeházením; padá na slovech psaných jednou a na oblibě archu.
+- **Žádný ze 74 strojů a šifer rukopis nenapíše** ([přehled strojů](docs/hypotezy_agenti/mechanismus.md)). Ze šifer nad skutečným textem jsou nejblíž list se seznamem slov a přeházením a šifra Naibbe; padají na švu a na slovech psaných jednou. Celkově je nejblíž návod pro písaře, tedy postup bez obsahu. V novém měření všech strojů proti čtyřem podobám rukopisu nesedí taky nic: šifry nad skutečným textem mají v rozsahu rukopisu nejvýš 20 měr z 36 a nejblíž je návod pro písaře, tedy postup bez obsahu, s 25 až 30 ([výsledky strojů](docs/system/vysledky_stroju.md)).
 - **Text psaný podle našeho nejlepšího návodu poznají čtenáři od rukopisu.** Osm z devíti ([zápis](EXPERIMENTY.md#slepe-srovnani-rukopis-navod)). Návod sám: [návod pro písaře](docs/gramatika/navod_pisare.md).
 - **Co pomůže jedné vlastnosti, rozbije druhou.** Stroj, který schová pořadí slov, srovná četnosti jader naplocho. Stroj, který udrží vzácná slova, vrátí téma stránky. Podrobně v [Vlastnostech šifry](SIFRA.md).
 

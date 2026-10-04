@@ -4,7 +4,7 @@ Otázka RemoteFox: jaká pomůcka se stavem vyrobí text s naměřenými vlastno
 
 Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčku, která slova jsou v seznamu) jsou vymyšlené: seřazené podle četnosti v zapisovaném textu, nejčastější na nejčastější kus rukopisu. Jde o to, aby byl vidět postup a aby měření mělo co měřit; nejsou to odhady skutečných tabulek. Ve všech pomůckách se zapisuje slovo *aqua*, aby šly srovnat. Příklady počítají skripty uvedené u každé skupiny, takže nakreslená pomůcka opravdu dává nakreslená slova.
 
-**Proti čemu se tu měří.** Čísla rukopisu na téhle stránce jsou z textu, jak je psán, tedy se slitými slovy nerozdělenými; výjimkou je [tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu) u konce. Od 4. 10. 2026 má měření jednu cestu se čtyřmi podobami rukopisu a tabulkou měr pro každou z nich: [Jak měříme](../../SYSTEM.md). Stroje se touhle cestou právě měří a výsledek tu ještě není; obě souhrnné tabulky na konci jsou dřívější srovnání a zůstávají jako záznam.
+**Proti čemu se tu měří.** Čísla rukopisu na téhle stránce jsou z textu, jak je psán, tedy se slitými slovy nerozdělenými; výjimkou je [tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu) u konce. Od 4. 10. 2026 má měření jednu cestu se čtyřmi podobami rukopisu a tabulkou měr pro každou z nich: [Jak měříme](../../SYSTEM.md). Všechny stroje touhle cestou prošly a nesedí žádný: šifry nad skutečným textem mají v rozsahu rukopisu nejvýš 20 měr z 36, návod pro písaře 25 až 30 ([výsledky strojů](../system/vysledky_stroju.md)). Obě souhrnné tabulky na konci jsou dřívější srovnání a zůstávají jako záznam.
 
 ## Shrnutí
 
@@ -1066,7 +1066,7 @@ aqua: chor deaiin          (jiný arch: chair qotel)
    cthr qo qoeeo
 ```
 
-**Co změřeno.** Šev uvnitř řádku 0,106 bitu (rukopis 0,133 / 0,254 / 0,236), přes zlom −0,002; zadní kus → přední kus 0,348 (0,134 až 0,256), tedy silnější; slovo o dvě dál 0,001. Návaznost slov 0,007 (8 textů z 9 do 0,025; jeden 0,086), jader 0,002, koncovka → jádro 0,065, místo v řádku → koncovka 0,017, čtyři jádra 46 %: všechno v pásmu rukopisu. `m` na konci řádku 24 % (rukopis 10 až 23 %). Slov bez `e` na konci řádku 80 % jako uvnitř (rukopis 78 až 90 % proti 57 až 75 %); první slovo řádku se liší od vnitřku jen o 0,30 bitu. Délka 1,37, fakta 10 (8 až 10); padá na slovníku (987 různých slov), podílu jednorázových slov, bitech na znak, oblibě koncovek po arších a shlucích častých slov. Bez návratu do klidu je to M7 B (9 faktů).
+**Co změřeno.** Šev uvnitř řádku 0,106 bitu (rukopis 0,133 / 0,254 / 0,236), přes zlom −0,002; zadní kus → přední kus 0,348 (0,134 až 0,256), tedy silnější; slovo o dvě dál 0,001. Návaznost slov 0,007 (8 textů z 9 do 0,025; jeden 0,086), jader 0,002, koncovka → jádro 0,065, místo v řádku → koncovka 0,017, čtyři jádra 46 %: všechno v pásmu rukopisu. `m` na konci řádku 24 % (rukopis 10 až 23 %). Slov bez `e` na konci řádku 80 % jako uvnitř (rukopis 78 až 90 % proti 57 až 75 %); první slovo řádku se liší od vnitřku jen o 0,30 bitu. Délka 1,37, fakta 10 (7 až 10); padá na slovníku (987 různých slov), podílu jednorázových slov, bitech na znak, oblibě koncovek po arších a shlucích častých slov. Bez návratu do klidu je to M7 B (9 faktů).
 
 **Verdikt: dává smysl jako kostra:** jediný druh stroje, který schová pořadí řeči a nechá šev jen uvnitř řádku; sám nestačí, slovník má třikrát menší a konec řádku bez `e` nevyrobí.
 
@@ -2606,7 +2606,7 @@ Krátký kus (`l`, `ol`, `r`…) se v rukopisu píše dohromady s dalším slove
 
 ### Souhrnná tabulka proti odlitému rukopisu
 
-Tabulka měří proti rukopisu odlitému opatrně (`data/unglued/careful.txt`), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání z noci 4. 10. 2026 a zůstává jako záznam. Dnešní cesta měření je v [Jak měříme](../../SYSTEM.md): stroje proti tabulkám čtyř korpusů s rozsahy z půlek; to měření právě běží a jeho výsledek tu není. Korpus „opatrně rozdělený“ má tam navíc sejmutý šum a znak navíc na začátku řádku a odstavce, proto se jeho čísla od zdejších mírně liší (různých slov na 20 000 v B 1 708 místo 1 894).
+Tabulka měří proti rukopisu odlitému opatrně (`data/unglued/careful.txt`), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání z noci 4. 10. 2026 a zůstává jako záznam. Dnešní cesta měření je v [Jak měříme](../../SYSTEM.md): stroje proti tabulkám čtyř korpusů s rozsahy z půlek; výsledek je ve [výsledcích strojů](../system/vysledky_stroju.md) a nesedí v něm žádný stroj. Korpus „opatrně rozdělený“ má tam navíc sejmutý šum a znak navíc na začátku řádku a odstavce, proto se jeho čísla od zdejších mírně liší (různých slov na 20 000 v B 1 708 místo 1 894).
 
 | nové místo | staré | stroj | textů | slov rozříznuto | v pásmu (dřív) | návaznost slov (dřív) | čtyři jádra (dřív) | různých slov na 20 000 (dřív) | z nich jednou (dřív) | fakta z 21 (dřív) | na čem padá teď (dřív) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2694,7 +2694,7 @@ Při shodě v pásmech rozhoduje počet faktů síta s rozsahy posunutými pro o
 
 ## Souhrnná tabulka všech strojů proti rukopisu, jak je psán
 
-Tabulka měří proti rukopisu, jak je psán (slitá slova nerozdělená, volné varianty sloučené), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání a zůstává jako záznam; dnešní cesta měření s rozsahy z půlek je v [Jak měříme](../../SYSTEM.md) a stroje se jí právě měří.
+Tabulka měří proti rukopisu, jak je psán (slitá slova nerozdělená, volné varianty sloučené), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání a zůstává jako záznam; dnešní cesta měření s rozsahy z půlek je v [Jak měříme](../../SYSTEM.md) a její výsledek ve [výsledcích strojů](../system/vysledky_stroju.md).
 
 Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik ze čtyř měr stroj splní (návaznost slov do 0,025, čtyři jádra 40 až 58 %, aspoň 2 000 různých slov na 20 000, délka do 2,0), při shodě rozhoduje počet faktů. Stroje, které na tyhle míry měřené nejsou, jsou na konci. Fakta jsou mediány z různých sad textů (rodina šifer a M 50 až 63 textů, O 9 textů, W 4 texty, G 12 textů), takže mezi skupinami jsou srovnatelná jen zhruba. Kontrola se zamíchanými písmeny stroj není a v tabulce chybí. Pomůcka: kotouč (kruhy na čepu), pásek, tabulka (list), mřížka, hranol.
 
