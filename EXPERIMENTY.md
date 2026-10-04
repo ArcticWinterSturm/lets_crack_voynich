@@ -1698,6 +1698,22 @@ Otázka RemoteFox. 66 strojů a šifer ze souhrnné tabulky (bez P4, které je M
 
 **Soubory:** `scripts/unglued_machines.py`, `data/unglued/machines_summary_run.txt`, `data/unglued/machines_table_run.txt`, `data/unglued/machines_runs.jsonl`, `docs/pozorovani/odlity_korpus.md`, `docs/hypotezy_agenti/mechanismus.md` (souhrnná tabulka proti odlitému rukopisu)
 
+### Jsou slova psaná jednou překlepy, slitá slova, nebo výjimky?
+Žádný stroj nepíše tolik slov jednou jako rukopis. Zkoušelo se, co ta slova jsou: třída podle vzorce slova, vzdálenost od běžného slova (psaného pětkrát a víc), místo na řádku a stránce, shluky a sousedé. Vzdálenost a shluky se měřily i na rukopisu se slovy vzorce znovu složenými z nezávislých kusů, na rukopisu bez slov psaných jednou se zasazenými překlepy (jeden znak změněný, vynechaný nebo přidaný, stejně často jako slova jednou) a na 30 textech v jazycích. Celý rukopis, opatrně odlitá podoba: 46 235 slov, 5 464 různých, 3 765 jednou.
+
+**Výsledek:** **překlepy to nejsou. Z větší části jsou to dál slitá slova a šum přepisu, a hromadí se na okrajích řádku.**
+
+- **Třídy:** 45 % jde rozdělit na dvě slova vzorce, 10 % na tři, 16 % má vzácný nebo nečitelný znak, 22 % je slovo vzorce s neobvyklým kusem a 6 % slovo vzorce z obvyklých kusů. U slov psaných pětkrát a víc je to 12 / 0 / 1 / 30 / 57 %.
+- **Blízkost běžnému slovu:** jeden znak od běžného slova leží 51 % (texty 5 až 34 %, medián 25 %). Rukopis z nezávislých kusů dá 53 %, zasazené překlepy 92 %. Slova psaná dvakrát až čtyřikrát: 91 %. Slovník je tak hustý, že blízkost překlep od vzácného nastavení neodliší.
+- **Druh rozdílu:** skoro vždy znak navíc (`+e`, `+ch`, `+y`, `+o`, `+d`, `+sh`), ne záměna podobných znaků. Deset nejčastějších druhů dělá 36 % (texty 35 %, překlepy 41 %).
+- **Místo v textu odstavců:** první slovo řádku 14,8 %, poslední 12,3 %, uvnitř řádku 5,7 %; první slovo odstavce 35,5 %; první řádek odstavce 13,1 %, ostatní řádky 5,8 %. Ruka 1 / 2 / 3: 9,5 / 4,9 / 7,3 %. Popisky 18,1 %. U nejisté mezery míň (5,5 %), u přerušení kresbou v psané podobě víc (16,6 % proti 13,1 %).
+- **Shluky:** rozptyl po stránkách je 4,6krát nad náhodou (texty medián 3,5; překlepy 0,9). Slovo psané jednou stojí po slově psaném jednou 1,40krát častěji než na zamíchané stránce (texty 1,15; překlepy 0,88).
+- **Sousedé:** slovo o jeden znak jiné ve stejném nebo sousedním řádku má 9 % z nich, na zamíchané stránce taky 9 %. Opis sousedního slova s chybou to není.
+
+Kontrola se zasazenými překlepy je hrubá: stejná míra všude, žádný model ruky. Písaře, který chybuje jen někde, nevylučuje. „Jde rozdělit na dvě slova vzorce“ platí i pro 12 % běžných slov, takže ne všech 55 % jsou slití.
+
+**Soubory:** `scripts/rare_words.py`, `data/rare_words_run.txt`, FAKTA A20
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka

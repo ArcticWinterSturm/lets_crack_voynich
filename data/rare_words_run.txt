@@ -1,0 +1,173 @@
+
+classes, written: 39001 words, 8112 different, 5617 once (69% of the different words, 14.4% of the words)
+    written once                 pattern, usual pieces 5%, pattern, an unusual piece 14%, two words of the pattern 59%, three words of the pattern 14%, rare glyph 6%, other 2%
+    written 5 times and more     pattern, usual pieces 48%, pattern, an unusual piece 20%, two words of the pattern 31%, three words of the pattern 0%, rare glyph 0%, other 0%
+
+classes, careful: 46235 words, 5464 different, 3765 once (69% of the different words, 8.1% of the words)
+    written once                 pattern, usual pieces 6%, pattern, an unusual piece 22%, two words of the pattern 45%, three words of the pattern 10%, rare glyph 16%, other 1%
+    written 5 times and more     pattern, usual pieces 57%, pattern, an unusual piece 30%, two words of the pattern 12%, three words of the pattern 0%, rare glyph 1%, other 0%
+
+classes, loose: 48323 words, 4386 different, 2639 once (60% of the different words, 5.5% of the words)
+    written once                 pattern, usual pieces 8%, pattern, an unusual piece 36%, two words of the pattern 0%, three words of the pattern 29%, rare glyph 24%, other 2%
+    written 5 times and more     pattern, usual pieces 67%, pattern, an unusual piece 32%, two words of the pattern 0%, three words of the pattern 0%, rare glyph 1%, other 0%
+
+near and company, on the careful form and on what could have written it
+  different words; written once (share of them); once and one glyph from a common word; the same for words written 2 to 4 times;
+  share of the 10 commonest kinds of difference; runs (once after once, against the page shuffled); pages (spread of the count over pages, 1 = chance);
+  a word one glyph away in the same or the next line; the same with the page shuffled
+                                      words  once   near    2-4   top   runs  pages beside  shuf.
+  manuscript                           5464   69%    51%    91%   36%   1.40   4.58     9%     9%
+  independent pieces                   6747   63%    53%    94%   39%   1.18   2.86     5%     5%
+  planted slips                        3400   46%    92%    93%   41%   0.88   0.94    25%    24%
+  sanskrit_pancatantra                14881   77%     5%    15%   35%   1.12   4.25     1%     1%
+  latin_bacon_secretum_secretorum      8719   60%    11%    22%   33%   0.91   5.33     3%     1%
+  aragonese_heredia_orosio_eutropio    5620   59%    13%    21%   37%   0.66   2.17     3%     2%
+  castilian_cirugia_guido_cauliaco     5094   57%    14%    27%   39%   1.28   4.53     3%     2%
+  italian_boccaccio_comento_inferno    6457   59%    14%    27%   33%   1.14   5.05     2%     1%
+  armenian_khorenatsi_patmutiun_hayo  10415   67%    14%    27%   39%   1.01   3.65     3%     2%
+  castilian_cura_piedra_gutierrez      4302   53%    17%    28%   40%   1.27   3.79     4%     2%
+  greekvern_machairas_kronaka          5720   62%    17%    27%   32%   0.69   3.60     3%     2%
+  me_chaucer_boece                     4888   59%    20%    36%   32%   0.65   5.52     3%     2%
+  frm_journal_dun_bourgeois_de_paris   4022   53%    20%    30%   34%   0.73   1.97     2%     2%
+  castilian_verse_libro_alexandre      6712   59%    21%    35%   33%   0.91   1.80     3%     2%
+  oldczech_kazani_dzikovska            6517   57%    21%    36%   32%   1.15   1.98     4%     2%
+  portuguese_lopes_cronica_joao_i_pa   4226   55%    22%    29%   29%   0.83   3.04     3%     3%
+  albanian_bogdani_cuneus_prophetaru   6010   60%    23%    37%   34%   0.96   3.34     4%     2%
+  castilian_lucidario_sancho_iv        3524   52%    25%    39%   32%   1.30   3.23     6%     3%
+  breton_sarmoniou_quere               4831   52%    25%    40%   23%   1.33   3.21     3%     2%
+  castilian_libro_ajedrez_dados_tabl   1087   47%    25%    36%   43%   1.26  24.35     6%     5%
+  me_lydgate_pilgrimage_of_life_of_m   4515   53%    26%    41%   39%   0.86   3.60     5%     2%
+  lombard_burigozzo_cronica_milanese   5362   63%    27%    39%   22%   0.98   1.79     4%     3%
+  occitan_leys_damors                  6501   61%    27%    41%   31%   1.24   4.99    10%     4%
+  mdu_ars_moriendi_1488                4388   52%    28%    42%   40%   1.11   1.98     4%     3%
+  me_three_kings_sons                  3191   49%    28%    41%   36%   1.09   1.82     3%     2%
+  arabic_dhahabi_tibb_nabawi           9987   64%    29%    50%   35%   1.35   3.30     7%     3%
+  persian_najjar_qazwini_yawaqit_ulu   8436   65%    29%    49%   40%   1.30   6.32     8%     4%
+  hebrew_maalot_hamiddot               9253   62%    31%    53%   42%   1.40   6.47    11%     4%
+  arabic_razi_mansuri                  9149   59%    31%    46%   39%   1.24   4.37     6%     3%
+  arabic_ibn_nafis_sharh_tashrih       6101   54%    33%    48%   53%   1.53   2.80     8%     4%
+  hebrew_sefer_hasidim                 9970   63%    34%    57%   43%   1.21   2.37    11%     4%
+  judeoarabic_maimonides_guide         7491   61%    34%    56%   41%   1.52   5.47     8%     4%
+  chinese_mengxi_bitan                  912   11%    99%   100%   25%   5.63   1.82    23%    22%
+  median of 30 texts                   5865   59%    25%    38%   35%   1.15   3.47     4%     2%
+
+kinds: what differs between a word written once and the commonest word one glyph away (1931 words; x>y the common word has x, +x the rare word has x more, -x it has x less)
+    +e        103   5%   ase (as 13), eaiin (aiin 1095), dey (dy 689), oeeees (oeees 12)
+    +ch       102   5%   ytchaiin (ytaiin 39), qotcham (qotam 12), ychtaiin (ytaiin 39), kcham (kam 31)
+    +y         88   5%   qoykeeey (qokeeey 28), ychar (char 103), shealy (sheal 23), oykeey (okeey 193)
+    +o         86   4%   okchoy (okchy 34), taor (tar 71), koaiin (kaiin 188), qotoy (qoty 92)
+    +d         69   4%   dold (dol 156), deees (eees 15), okyd (oky 119), chodl (chol 505)
+    +sh        62   3%   qokshol (qokol 107), shkchor (kchor 23), otshal (otal 188), oksheo (okeo 31)
+    +k         53   3%   dksheey (dsheey 8), dkol (dol 156), qko (qo 53), kyty (yty 27)
+    +s         45   2%   sckhey (ckhey 36), kchsy (kchy 59), schody (chody 96), seees (eees 15)
+    +t         44   2%   chtod (chod 96), tsheos (sheos 15), tchty (tchy 36), chtoiin (choiin 13)
+    +f         43   2%   fchoy (choy 9), fochor (ochor 7), fshody (shody 55), fychey (ychey 17)
+    +p         41   2%   potoy (otoy 5), pshod (shod 13), ypcheey (ycheey 20), pchaiin (chaiin 50)
+    +l         37   2%   daiildy (daiidy 7), oldaiin (odaiin 79), olkeol (okeol 72), olkar (okar 161)
+    +?         36   2%   ?chy (chy 366), ?o (o 365), ?odaiin (odaiin 79), qot?y (qoty 92)
+    +ckh       34   2%   chckhan (chan 12), shckhol (shol 230), ckholy (oly 78), chckhaly (chaly 5)
+    +a         33   2%   chakchy (chkchy 6), ador (dor 87), adair (dair 138), alor (lor 9)
+    o>e        31   2%   ekshy (okshy 11), etedy (otedy 169), ekchody (okchody 6), ekar (okar 161)
+  common words with the most words written once around them (rare neighbours / written):
+    chey 17/527, okal 16/208, qokeey 16/310, dy 15/689, chedy 15/734, okeey 14/193, qoky 13/151, cheey 13/223, shedy 13/527, aiin 12/1095, cheody 12/96, cheol 12/219, chol 12/505, cheos 12/42, otar 12/182, chody 11/96
+
+place, written: share of the words that are written once (words in the group)
+    all words                      14.4%  (39001)
+    text of paragraphs             13.1%  (35051)
+    labels                         36.9%  (1199)
+    circles and rays               21.0%  (2751)
+    first word of the line         22.4%  (3658)
+    second word of the line        10.1%  (3658)
+    inside the line                 9.9%  (18870)
+    word before the last           11.6%  (3658)
+    last word of the line          22.3%  (3658)
+    first line of a paragraph      22.6%  (6891)
+    first word of a paragraph      48.6%  (740)
+    last line of a paragraph       12.6%  (4473)
+    other lines                    10.4%  (23687)
+    beside an uncertain space       8.4%  (4657)
+    beside a break by a drawing    16.6%  (1406)
+    hand 1                         14.9%  (10569)
+    hand 2                          9.6%  (10839)
+    hand 3                         14.1%  (11765)
+    hand 4                         19.5%  (544)
+    hand 5                         17.4%  (873)
+    hand ?                         13.4%  (461)
+    page kind A                    20.8%  (279)
+    page kind B                     8.5%  (6259)
+    page kind C                    13.9%  (703)
+    page kind H                    14.3%  (11530)
+    page kind P                    14.1%  (2339)
+    page kind S                    14.2%  (11646)
+    page kind T                    12.4%  (2295)
+
+place, careful: share of the words that are written once (words in the group)
+    all words                       8.1%  (46235)
+    text of paragraphs              7.4%  (41383)
+    labels                         18.1%  (1581)
+    circles and rays               13.1%  (3271)
+    first word of the line         14.8%  (3815)
+    second word of the line         5.5%  (3815)
+    inside the line                 5.7%  (25079)
+    word before the last            5.5%  (3815)
+    last word of the line          12.3%  (3815)
+    first line of a paragraph      13.1%  (8323)
+    first word of a paragraph      35.5%  (740)
+    last line of a paragraph        6.6%  (5380)
+    other lines                     5.8%  (27680)
+    beside an uncertain space       5.5%  (4674)
+    hand 1                          9.5%  (12018)
+    hand 2                          4.9%  (12824)
+    hand 3                          7.3%  (14327)
+    hand 4                         11.9%  (641)
+    hand 5                         11.9%  (1005)
+    hand ?                          6.2%  (568)
+    page kind A                    12.9%  (333)
+    page kind B                     4.0%  (7465)
+    page kind C                     7.9%  (824)
+    page kind H                     9.0%  (13139)
+    page kind P                     9.1%  (2690)
+    page kind S                     7.2%  (14216)
+    page kind T                     6.8%  (2716)
+
+examples: 40 of the 3049 words written once in the text of paragraphs, with the line around them
+    f39v.6     hand 2  word 5/10  kedy okchey shor [qoykam] cho ckhcfhhy or                  two words of the pattern   qokam 27x, +y
+    f76v.4     hand 2  word 9/17  cthy daiin okor [chpchedy] cpchy oty ol                    pattern, an unusual piece  opchedy 50x, o>ch
+    f8v.1      hand 1  word 1/11  [c?hod] sooc?h sol shol                                    rare glyph                 nothing common one glyph away
+    f53r.5     hand 1  word 1/9  [oksh] otol cfhy cphodol                                   pattern, an unusual piece  oky 119x, y>sh
+    f80v.34    hand 2  word 9/13  shey cthor y [lchdy] ol kain shcthy                        two words of the pattern   chdy 217x, +l
+    f94r.1     hand 3  word 6/10  ched aiin dsheedy [qopchedal] keodaiin otal aiin           two words of the pattern   nothing common one glyph away
+    f75v.40    hand 2  word 1/14  [dlshedy] qokain dal qol                                   two words of the pattern   dshedy 34x, +l
+    f116r.13   hand 3  word 5/12  ain tey chetain [shtchey] okey chedy qoteedy               pattern, an unusual piece  otchey 33x, o>sh
+    f116r.29   hand 3  word 3/17  cthan cheey [lkeeal] l shey chl                            two words of the pattern   nothing common one glyph away
+    f39r.6     hand 2  word 9/14  kchdy dy dy [opchekaiin] sho ckhhy shdal                   two words of the pattern   nothing common one glyph away
+    f111v.31   hand 3  word 1/18  [pochey] oteain chek ain                                   two words of the pattern   pchey 15x, +o
+    f85r2.15   hand 2  word 1/5  [ypshedy] dar chedy or                                     pattern, an unusual piece  ypchedy 12x, ch>sh
+    f115v.5    hand 3  word 6/6  qoteey otar chl [oleed]                                    two words of the pattern   oteed 19x, t>l
+    f86v5.26   hand 2  word 1/12  [pochor] aiir sho ar                                       two words of the pattern   pchor 15x, +o
+    f93v.7     hand 1  word 11/11  ctheos sho dain [qokeeam]                                  pattern, usual pieces      nothing common one glyph away
+    f47v.7     hand 1  word 3/3  pchodaiin dair [dcthy]                                     pattern, an unusual piece  dy 689x, +cth
+    f103v.10   hand 3  word 3/15  or cheey [qokeeshy] okeey l oiin                           two words of the pattern   qokeey 310x, +sh
+    f25r.3     hand 1  word 3/9  qotchy qotshy [cheesees] sheear s chain                    two words of the pattern   nothing common one glyph away
+    f94r.7     hand 3  word 10/13  al s o [xockhhy] ol kain am                                rare glyph                 nothing common one glyph away
+    f3v.4      hand 1  word 10/10  do r chear [een]                                           pattern, an unusual piece  eey 11x, y>n
+    f28v.7     hand 1  word 9/11  sho tco chy [chtshy] dair am                               pattern, an unusual piece  chty 13x, +sh
+    f113r.34   hand 3  word 1/14  [palshsar] l shdaiin otshsaiin                             three words of the pattern nothing common one glyph away
+    f78r.7     hand 2  word 9/9  qokedy qokedy s [?am]                                      rare glyph                 am 282x, +?
+    f15r.9     hand 1  word 5/7  qokaiin chos odaiin [cthl] s y                             pattern, usual pieces      ol 1750x, o>cth
+    f105r.33   hand 3  word 1/14  [okeeodair] oteey l keey                                   two words of the pattern   nothing common one glyph away
+    f80r.17    hand 2  word 5/15  olky sheckhy sheky [shkeol] qokar sheky chetain            pattern, an unusual piece  sheol 128x, +k
+    f85r1.12   hand 2  word 7/15  chdy l kor [oeeseary] dar shed aiin                        two words of the pattern   nothing common one glyph away
+    f67r2.41   hand 4  word 1/3  [ytoeopchey] chek ody                                      three words of the pattern nothing common one glyph away
+    f108r.29   hand 3  word 4/9  polchedy okedy qopchedy [okeolkey] teedy qotaiin otedy     two words of the pattern   nothing common one glyph away
+    f105v.6    hand 3  word 9/13  al dar ar [daiiidy] otedy oteody ykaiin                    pattern, an unusual piece  daiidy 7x, ii>iii
+    f1r.25     hand 1  word 8/9  okchey kokaiin o?chol [k?dchy] dal                         rare glyph                 nothing common one glyph away
+    f85r1.5    hand 2  word 14/14  okchy kedy tedy [tdam]                                     two words of the pattern   dam 132x, +t
+    f85r1.1    hand 2  word 8/13  otchdy dshedy soeeedy [dchefoey] sair shedy s              three words of the pattern nothing common one glyph away
+    f114r.26   hand 3  word 13/15  kaiin okaiin cheody [airoy] ol am                          two words of the pattern   nothing common one glyph away
+    f100r.24   hand 1  word 3/12  saiichor sheor [qockhody] odeor yk sheey                   pattern, an unusual piece  qotody 11x, t>ckh
+    f86v6.37   hand 2  word 12/14  qokal ol kaiin [octhear] l o                               pattern, an unusual piece  okear 9x, k>cth
+    f24r.7     hand 1  word 1/7  [q?kar] chtar s cheor                                      rare glyph                 qokar 162x, o>?
+    f66v.9     hand 5  word 3/8  pody sheody [chpadar] sheey fchdly cheoseesey              two words of the pattern   nothing common one glyph away
+    f3r.3      hand 1  word 2/5  ochor [qocheor] chol daiin cthy                            pattern, an unusual piece  qokeor 21x, k>ch
+    f78v.9     hand 2  word 2/13  y [cheolk] o l keedy                                       two words of the pattern   cheol 219x, +k
