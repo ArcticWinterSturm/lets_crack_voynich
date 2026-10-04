@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026 večer: běží měření strojů proti čtyřem referenčním tabulkám, pokračuje od 434. běhu z 822 (`scripts/metrics.py machines`; průběžné pořadí je v `data/metrics/summary_partial_run.txt`).
+Stav k 4. 10. 2026 v noci: běží tři věci. (1) Měření strojů proti čtyřem referenčním tabulkám, 634 z 822 běhů (`scripts/metrics.py machines`). (2) Sanskrt jako kandidát: stejné míry na sanskrtských textech po slovech a po slabikách proti čtyřem podobám rukopisu (`scripts/sanskrit_check.py`). (3) Subagent stahuje ukázky indických písem 14. a 15. století a srovnává je očima se znaky rukopisu (`docs/pozorovani/sanskrt_pismo.md`).
 
 Hotové věci jsou hned níž.
 
