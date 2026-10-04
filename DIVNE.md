@@ -17,7 +17,7 @@ Seznam rozporů. Každá položka říká, čemu se text podobá a v čem tomu z
 - **Častá slova nejsou kratší.** V každém jazyce jsou: dvacet nejčastějších slov má 0,44 až 0,67 průměrné délky. V podobě B mají 0,96. Na jádrech slov přitom zkracování platí jako v jazycích (C5).
 - **Sousední slova se neshodují v koncovce.** Románské a slovanské jazyky mají shodu 1,36 až 1,71krát nad náhodu, rukopis 1,04 (G1).
 - **Stránka nemá téma.** Slova se drží svého úseku jen 1,08 až 1,15krát víc než při rozdání náhodou; skutečné texty mají medián 1,5 a nejméně 1,11 (P43). Co se drží pohromadě, je obliba koncovek, a jde za [archem pergamenu](VLASTNOSTI.md#stranka-arch-podoby-a-a-b), ne za obrázkem (H5).
-- **Popisky vypadají jako jména, ale nejdou přiřadit.** 87 % popisků je jedno slovo, jen 13 % patří mezi sto nejčastějších slov textu a 47 % se v textu vůbec nevyskytuje (I1, I2). Vypadá to jako názvy. Stejné slovo ale stojí u různých druhů věcí a v lázních se tři čtvrtiny popisků v textu najdou (I11).
+- **Popisky vypadají jako jména, ale nejdou přiřadit.** 87 % popisků je jedno slovo, jen 13 % patří mezi sto nejčastějších slov textu a 47 % se v textu vůbec nevyskytuje (I1, I2). Vypadá to jako názvy. Stejné slovo ale stojí u různých druhů věcí a v lázních se tři čtvrtiny popisků v textu najdou (I11). Všechny popisky po stránkách, s výřezy kreseb, jsou v [přehledu popisků](docs/popisky/PREHLED.md).
 
 ## Vypadá to jako šifra, ale
 
