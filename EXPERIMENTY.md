@@ -619,6 +619,36 @@ Tabulka přechodů „první znak řádku → první znak řádku pod ním“ pr
 
 **Soubory:** `scripts/todo_mechanism.py t6`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T6), FAKTA E21
 
+### Jdou znaky navíc před řádky pod sebou v pevném pořadí?
+Staré testy řady značek (T5, T6) braly první znak každého řádku, ale znak přidaný navíc je to jen u čtvrtiny řádků (A21). Test se zopakoval jen na oddělených znacích: 174 odstavců s aspoň dvěma takovými řádky, 508 znaků (`d p s t y`), 334 dvojic „označený řádek a nejbližší další označený“. Šest měr, každá proti týmž řádkům zamíchaným uvnitř odstavce; a tytéž míry na zasazené řadě, která se posouvá s každým označeným řádkem nebo s každým řádkem (30 % znaků náhodných), a na náhodných znacích, které se jen vyhýbají znaku nad sebou.
+
+**Výsledek:** **řada to není. Znak navíc se neřídí znakem o řádek výš, ale slovem, před kterým stojí.**
+
+| míra (odchylka od zamíchaného) | rukopis | zasazená řada, krok po značce | zasazená řada, krok po řádku | jen vyhýbání |
+|---|---|---|---|---|
+| stejný znak pod sebou | 29 % (−1,6) | 10 % | 15 % | 0 % (−7,5) |
+| jednostrannost dvojic | −0,6 | +12,1 | +3,0 | 0,0 |
+| nejlepší kruhové pořadí, krok o jedno | −1,8 | +11,2 | +3,8 | +0,6 |
+| totéž, když pořadím hýbe každý řádek | +1,7 | +3,5 | +14,9 | +1,2 |
+| co znak říká o dalším (bity) | 0,070 (−1,2) | 0,547 (+21,9) | 0,079 (+4,1) | 0,385 (+12,1) |
+
+- **Pořadí kruhu z f57v** mezi znaky, které mají oba (`d p t y`): druhé místo ze šesti možných pořadí, odchylka +0,2. Sloupec z f49v má se znaky řádku společné jen `p` a `y`, takže se zkoušet nedá.
+- **Znaky se ani nevyhýbají.** Stejný znak pod sebou stojí ve 29 % dvojic, tolik co při zamíchání. Vyhýbání a směr, které se dřív našly u prvních znaků řádků, tedy patří začátkům slov, ne znakům navíc.
+- **Znak před odstavcem** o znaku prvního označeného řádku pod sebou nic neříká (0,084 bitu, zamíchané 0,124 ± 0,039).
+- **Po rukách** vychází totéž; test tam zasazenou řadu najde s odchylkou 4 až 8.
+- **S čím znak jde:** s prvním znakem slova za sebou 0,447 bitu (zamíchané 0,039), s rukou 0,103, s druhem stránky 0,095, s délkou řádku 0,009.
+
+| slovo začíná na | `y` | `d` | `t` | `s` | `p` | řádků |
+|---|---|---|---|---|---|---|
+| `ch` | 40 % | 33 % | 16 % | 6 % | 6 % | 343 |
+| `o` | 6 % | 2 % | 29 % | 58 % | 5 % | 199 |
+| `sh` | 32 % | 51 % | 7 % | 9 % | 1 % | 175 |
+| `a` | 18 % | 4 % | 57 % | 4 % | 16 % | 49 |
+
+Znak navíc se tedy chová jako začátek slova závislý na tom, co následuje, podobně jako šev uvnitř řádku, ne jako značka s vlastním pořadím. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
+
+**Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Řada značek](ZNACKY.md)
+
 ## 6. Pořadí slov
 
 ### Otisk jazyka přes graf „co za čím následuje“

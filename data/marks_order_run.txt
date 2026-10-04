@@ -1,0 +1,50 @@
+
+hands 123: 174 paragraphs, 1375 lines after the first, 508 with an extra glyph (d p s t y)
+                                                same            skew           cycle         by line            ring            bits   pairs
+  manuscript                           0.290 ( -1.6)   0.114 ( -0.6)   0.215 ( -1.8)   0.211 ( +1.7)   0.381 ( +0.2)   0.070 ( -1.2)     334
+  planted row, moves with a mark       0.096 ( -0.9)   0.583 (+12.1)   0.649 (+11.2)   0.333 ( +3.5)   0.130 ( -6.5)   0.547 (+21.9)     334
+  planted row, moves with a line       0.147 ( -1.6)   0.242 ( +3.0)   0.354 ( +3.8)   0.577 (+14.9)   0.246 ( -2.7)   0.079 ( +4.1)     334
+  random, avoiding the one above       0.000 ( -7.5)   0.126 ( +0.0)   0.263 ( +0.6)   0.261 ( +1.2)   0.318 ( -1.0)   0.385 (+12.1)     334
+  ring of f57v (d p t y): 139 pairs of different glyphs, place 2 of 6 orders; d y t p 0.381, d p t y 0.381, d t p y 0.338, d y p t 0.324, d p y t 0.317, d t y p 0.259
+  glyph of the paragraph against the first marked line under it: 75 paragraphs, 0.084 bits, shuffled 0.124 ± 0.039
+
+hands 1: 64 paragraphs, 532 lines after the first, 187 with an extra glyph (d p s t y)
+                                                same            skew           cycle         by line            ring            bits   pairs
+  manuscript                           0.301 ( -0.1)   0.163 ( -0.4)   0.224 ( -0.9)   0.191 ( +0.4)   0.414 ( +0.4)   0.051 ( -1.1)     123
+  planted row, moves with a mark       0.114 ( +0.6)   0.651 ( +7.4)   0.624 ( +6.6)   0.236 ( +0.3)   0.197 ( -1.5)   0.657 (+12.0)     123
+  planted row, moves with a line       0.154 ( -1.0)   0.154 ( -1.1)   0.230 ( -0.4)   0.509 ( +6.9)   0.250 ( -1.2)   0.094 ( -0.1)     123
+  random, avoiding the one above       0.000 ( -4.9)   0.252 ( +1.6)   0.277 ( -0.2)   0.255 ( +0.8)   0.338 ( -0.7)   0.533 ( +7.8)     123
+  ring of f57v (d p t y): 58 pairs of different glyphs, place 1 of 6 orders; d p t y 0.414, d y t p 0.397, d p y t 0.328, d t y p 0.310, d y p t 0.293, d t p y 0.259
+  glyph of the paragraph against the first marked line under it: 25 paragraphs, 0.227 bits, shuffled 0.278 ± 0.100
+
+hands 2: 72 paragraphs, 617 lines after the first, 230 with an extra glyph (d p s t y)
+                                                same            skew           cycle         by line            ring            bits   pairs
+  manuscript                           0.266 ( -2.2)   0.138 ( -1.2)   0.242 ( +0.2)   0.192 ( +0.7)   0.333 ( +0.0)   0.046 ( -1.9)     158
+  planted row, moves with a mark       0.120 ( +0.1)   0.583 ( +7.4)   0.621 ( +8.1)   0.228 ( +0.0)   0.289 ( -0.7)   0.545 (+12.9)     158
+  planted row, moves with a line       0.108 ( -2.8)   0.277 ( +1.6)   0.383 ( +3.2)   0.517 ( +7.7)   0.259 ( -1.2)   0.156 ( +3.1)     158
+  random, avoiding the one above       0.000 ( -5.8)   0.165 ( -0.6)   0.222 ( -0.8)   0.191 ( -0.7)   0.324 ( +0.7)   0.384 ( +8.7)     158
+  ring of f57v (d p t y): 57 pairs of different glyphs, place 3 of 6 orders; d t p y 0.386, d y t p 0.351, d p t y 0.333, d y p t 0.316, d p y t 0.316, d t y p 0.298
+  glyph of the paragraph against the first marked line under it: 29 paragraphs, 0.243 bits, shuffled 0.224 ± 0.078
+
+hands 3: 38 paragraphs, 226 lines after the first, 91 with an extra glyph (d p s t y)
+                                                same            skew           cycle         by line            ring            bits   pairs
+  manuscript                           0.340 ( -0.4)   0.314 ( -0.6)   0.225 ( -0.8)   0.122 ( -0.7)   0.417 ( +0.0)   0.424 ( +0.7)      53
+  planted row, moves with a mark       0.113 ( +0.0)   0.702 ( +4.6)   0.743 ( +4.3)   0.145 ( -1.1)   0.308 ( +0.1)   0.939 ( +5.3)      53
+  planted row, moves with a line       0.075 ( -0.5)   0.388 ( +0.5)   0.225 ( -0.1)   0.563 ( +4.9)   0.222 ( -1.0)   0.322 ( +0.8)      53
+  random, avoiding the one above       0.000 ( -2.2)   0.283 ( -0.5)   0.301 ( +0.8)   0.270 ( +0.5)   0.410 ( +0.2)   0.577 ( +2.1)      53
+  ring of f57v (d p t y): 24 pairs of different glyphs, place 4 of 6 orders; d y t p 0.417, d y p t 0.417, d t p y 0.417, d p t y 0.417, d p y t 0.292, d t y p 0.042
+  glyph of the paragraph against the first marked line under it: 21 paragraphs, 0.193 bits, shuffled 0.274 ± 0.107
+
+what the extra glyph of a line goes with (801 lines)
+  first glyph of the word behind it    0.447 bits, shuffled 0.039 ± 0.006
+  hand                                 0.103 bits, shuffled 0.019 ± 0.005
+  kind of page                         0.095 bits, shuffled 0.023 ± 0.006
+  line of more than 5 words            0.009 bits, shuffled 0.003 ± 0.002
+
+  the word begins with        y      d      t      s      p   lines
+  ch                        40%    33%    16%     6%     6%     343
+  o                          6%     2%    29%    58%     5%     199
+  sh                        32%    51%     7%     9%     1%     175
+  a                         18%     4%    57%     4%    16%      49
+  d                         83%     6%    11%     0%     0%      18
+  y                          0%    80%     0%    20%     0%       5

@@ -12,7 +12,8 @@ Pracovní spis k jedné věci: třem místům rukopisu, kde si písař nejspíš
 - **Co víme jistě.** Všechna tři místa berou ze společné zásoby tvarů, včetně vzácných znaků, které se v běžném textu skoro nevyskytují. Kruh i sloupec na f49v rozlišují stejné dva tvary znaku, který přepis píše `r`.
 - **Co se nepotvrdilo.** Sloupec na f49v nejde v pořadí kruhu. Značka před řádkem o obsahu řádku nic měřitelného neříká. f57v není tabulka, kde se proti značce čte slovo ze sousedního prstence.
 - **Co je nové (4. 10.).** Umíme oddělit znak přidaný navíc před první slovo řádku od obyčejného začátku slova. Staré testy to neuměly a hledaly řadu v proudu, kde tři čtvrtiny položek byly šum.
-- **Co dál.** Pustit testy řady znovu jen na oddělených znacích. Viz [Co dál](#co-dal).
+- **Test na oddělených znacích (4. 10. večer): řada to není.** Znaky navíc před řádky nejdou pod sebou v žádném pevném pořadí, ani v pořadí kruhu, a ani se nevyhýbají znaku o řádek výš. Řídí se prvním znakem slova, před kterým stojí (A23).
+- **Co dál.** Zjistit, jestli je znak navíc šev prvního slova řádku. Viz [Co dál](#co-dal).
 
 ## Tři místa
 
@@ -58,7 +59,7 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 3. **Vzácné znaky jsou společné.** `@169` a `@172` stojí v kruhu i ve sloupci na f66r, a na f66r jdou `c` a `@172` za sebou stejně jako 16. a 17. místo kruhu.
 4. **Někdo to očísloval.** Arabské 1 až 5 u sloupce na f49v znamenají, že někdo, písař nebo pozdější čtenář, v těch znacích viděl řadu s pořadím.
 5. **Řádky na f49v skoro nezačínají znaky, které jinde řádky začínají.** Na `y`, `d` nebo `s` jich tam začíná 12 %; medián stránek téže ruky je 38 % a stejně málo nebo míň má jen 5 stránek z 88. Vypadá to, že na f49v je značka řádku napsaná zvlášť na okraji místo přilepená k prvnímu slovu.
-6. **První znak řádku se pod sebou střídá, a se směrem.** Stejný znak pod sebou stojí 267krát místo čekaných 492. `q` nad `ch` 37krát, obráceně 12krát; `y` nad `d` 58krát, obráceně 33krát. Tak se chová značka, která se s každým řádkem posouvá.
+6. **První znak řádku se pod sebou střídá, a se směrem.** Stejný znak pod sebou stojí 267krát místo čekaných 492. `q` nad `ch` 37krát, obráceně 12krát; `y` nad `d` 58krát, obráceně 33krát. Vypadalo to jako značka, která se s každým řádkem posouvá. Test z 4. 10. ale ukázal, že u oddělených znaků navíc tohle střídání není (stejný znak pod sebou 29 %, tolik co náhodou); patří tedy začátkům slov, ne značce.
 7. **Znak navíc před prvním slovem řádku je skutečný a dá se oddělit.** U 24,1 % prvních slov řádku stojí před běžným slovem jeden znak navíc (`y`, `d`, `t`, `s`, `p`); stejné pravidlo na druhém slově řádku zasáhne jen u 2,1 % (FAKTA A21).
 8. **Sedmnáct.** Kruh má sedmnáct značek a slovo rukopisu se skládá z kusů, kterých je nad 1 % výskytů také sedmnáct vpředu a sedmnáct vzadu. To druhé číslo ale závisí na našem prahu, takže je to shoda k zapamatování, ne doklad.
 
@@ -75,6 +76,7 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 | Jdou začátky řádků pod sebou po kruhu? (T6) | kruh se nepotvrdil; stejný krok dají oblíbené dvojice bez kruhu | [zápis](EXPERIMENTY.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6) |
 | Je f57v doslovný nákres kotoučů? (F1 až F3) | stroje postavené doslova podle stránky rukopis nenapíšou | [zápis](EXPERIMENTY.md#je-f57v-doslovny-nakres-kotoucu-f1-az-f3) |
 | Čte se na f57v proti značce slovo ze sousedního prstence? | ne; prstence nejsou zarovnané, stejné slovo proti téže značce 0krát ze 102 | [zápis](EXPERIMENTY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo) |
+| Jdou znaky navíc před řádky v pevném pořadí? (4. 10.) | ne; zasazenou řadu test najde s odchylkou +11 až +15, rukopis má −1,8; znak jde za slovem, před kterým stojí | [zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi) |
 | Je f66r slovník znak ↔ slovo? | slabé; slovo končí znakem u sebe 4krát z 15 | [zápis](EXPERIMENTY.md#je-f66r-slovnik-znak-slovo) |
 
 Skoro všechno dopadlo „ne“ nebo „slabé“. Proč to přesto nepovažujeme za uzavřené, je v dalším oddílu.
@@ -90,21 +92,24 @@ T6 zkoušel, jestli první znaky řádků pod sebou jdou po kruhu, a bral všech
 
 Od 4. 10. je znak navíc oddělený v [normalizovaném korpusu](docs/pozorovani/normalizovany_korpus.md): 801 řádků ho má, u každého víme který. Testy se dají pustit znovu jen na nich.
 
-Druhá věc: bod 5 výš. Na f49v řádky skoro nezačínají znaky, které se jinde přidávají, a místo toho stojí značka na okraji. Sloupec na f49v by pak byl totéž co znak navíc, jen napsaný zvlášť. To je domněnka, změřená není.
+**Jak to dopadlo.** Test se pustil týž večer jen na 508 oddělených znacích ([zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi)). Řada v nich není: žádné pevné pořadí, žádné vyhýbání, pořadí kruhu z f57v vyšlo jako náhodné. Zasazenou řadu přitom test najde spolehlivě. Znak navíc se místo toho řídí slovem, před kterým stojí: před `ch` je to `y` nebo `d`, před `o` je to `s`, před `a` je to `t`. Chová se tedy jako kus slova, ne jako značka řádku.
+
+Druhá věc: bod 5 výš. Na f49v řádky skoro nezačínají znaky, které se jinde přidávají, a místo toho stojí značka na okraji. Sloupec na f49v by pak byl totéž co znak navíc, jen napsaný zvlášť. To je domněnka, změřená není, a výsledek výš jí ubírá: sloupec na f49v pevné pořadí má, znaky navíc jinde ho nemají.
 
 ## Co dál
 
 V tomhle pořadí:
 
-1. **Řada jen z oddělených znaků.** Vzít 801 řádků se znakem navíc a zkusit, jestli znaky pod sebou jdou v pořadí sloupce z f49v, kruhu z f57v, nebo v jiném pevném pořadí. Kontrola: stejné znaky zamíchané uvnitř odstavce, a zasazená řada, aby bylo vidět, že ji test najde.
-2. **Řádky bez znaku navíc.** Jsou to prázdná místa řady, nebo řádky, kde znak splynul se začátkem slova? Zkusit, jestli se pořadí zlepší, když se u nich jako značka vezme první znak slova, a jestli se zhorší, když se vynechají.
-3. **Odstavec.** Začíná řada v každém odstavci od stejného místa? Váže se první znak odstavce (`p`, `t`, `k`, `f`) na to, čím pokračují řádky pod ním?
+1. **Je znak navíc šev prvního slova?** Uvnitř řádku závisí začátek slova na konci slova před ním. První slovo řádku žádné slovo před sebou nemá. Zkusit, jestli znak navíc stojí před stejnými začátky slov, před kterými uvnitř řádku stojí slova končící týmž znakem (`-y` před `ch`, `-s` před `o`). Kdyby ano, je znak navíc „konec slova, které tam není“, tedy věc švu, ne značka.
+2. **Co je znak navíc a co obyčejné slovo.** `t` a `s` před `o` a `t` před `a` můžou být slova na `to-`, `so-`, `ta-`. Oddělit je od `y` a `d` před `ch` a `sh` a zopakovat test pořadí na každé skupině zvlášť.
+3. **Odstavec.** Váže se první znak odstavce (`p`, `t`, `k`, `f`) na slovo za sebou stejně jako znak řádku? Na znak prvního označeného řádku pod sebou se neváže.
 4. **f49v zblízka.** Značka na okraji proti prvnímu slovu svého řádku: má první slovo znak navíc, nebo je bez něj? Dvacet šest řádků se dá projít ručně.
 5. **f57v, první a třetí prstenec.** Skupiny jednotlivých znaků se slovem za nimi (`docs/pozorovani/f57v_kotouc.md`, oddíl 8): je slovo za skupinou běžné slovo s těmi znaky přidanými navíc?
 6. **Co zbývá z dřívějška.** Kdo a kdy psal číslice 1 až 5 na f49v. Proč sloupec bere z kruhu právě místa 1, 4, 9, 12 a 15. Kde řada na f57v začíná vůči čtyřem postavám.
 
 ## Deník
 
+- **4. 10. 2026, večer.** První krok hotový: řada z oddělených znaků není ([zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), A23). Znak navíc jde za prvním znakem slova, před kterým stojí (0,447 bitu). Domněnka „sloupec na f49v je znak řádku psaný zvlášť“ tím zeslábla. Kroky přepsané: další je otázka, jestli je znak navíc šev prvního slova.
 - **4. 10. 2026.** Spis založen. Shromážděno, co je rozepsané ve čtyřech dokumentech a deseti zápisech pokusů. Nový úhel: znak navíc na začátku řádku jde oddělit (A21), staré testy řady ho míchaly s obyčejnými začátky slov. Test T6 ověřen ve skriptu: bral první znak každého řádku.
 
 ## Podklady
