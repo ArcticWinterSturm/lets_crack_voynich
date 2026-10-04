@@ -282,6 +282,11 @@ def markdown() -> None:
     tables_ = {stack: stored_table(stack) for stack in STACKS}
     out = ["# Referenční tabulky měr", "", "Třetí box [systému měření](../../SYSTEM.md): co naměří stejná sada měr na každé ze čtyř podob rukopisu. Proti těmhle číslům se zkoušejí stroje. Stránku vyrábí `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje.", ""]
     out += how_to_read(tables_["written"])
+    out += ["## Čtyři korpusy vedle sebe", "", "Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět, co která úprava textu s mírou udělá. Podrobné tabulky s jazykem A, půlkami, rukama a rozsahem pro stroje jsou pod tím, pro každý korpus zvlášť.", ""]
+    for group in GROUPS:
+        out += [f"### {group}", "", "| míra | co říká | " + " | ".join(CZECH_STACKS[stack].lower() for stack in STACKS) + " |", "|---|---|" + "---|" * len(STACKS)]
+        out += [f"| {czech_name} | {meaning} | " + " | ".join(told(tables_[stack][name]["B"], kind) for stack in STACKS) + " |" for name, (kind, czech_name, meaning, where) in MEASURES.items() if where == group]
+        out.append("")
     for stack in STACKS:
         out += [f"## {CZECH_STACKS[stack]}", "", f"Co tahle podoba je: [korpusy](korpusy.md#{corpus_anchor(stack)}). Slov v odstavcích: jazyk A {count(tables_[stack]['words']['A'])}, jazyk B {count(tables_[stack]['words']['B'])}.", ""]
         for group in GROUPS:
@@ -320,6 +325,8 @@ def how_to_read(table: dict[str, dict[str, float]]) -> list[str]:
         "## Jak tabulky číst",
         "",
         "Každý řádek je jedna míra, každá tabulka jedna skupina měr. Co která míra počítá podrobně, je v [seznamu měr](miry.md).",
+        "",
+        "Stránka má dvě osy. **Korpus** říká, jak je text upravený (jak je psán, očištěný, opatrně nebo volně rozdělený); každý korpus má níž vlastní oddíl. **Sloupce** uvnitř oddílu říkají, která část rukopisu se měřila:",
         "",
         "- **A, B:** dva „jazyky“ rukopisu, tedy dvě skupiny stránek, které se liší slovníkem a pravopisem (A píše hlavně ruka 1, B ruce 2 a 3). Měří se jen text odstavců, bez popisků.",
         "- **Půlky B:** jazyk B rozdělený v půli na první a druhou část. Rozdíl mezi nimi ukazuje, jak moc míra kolísá uvnitř jednoho textu.",

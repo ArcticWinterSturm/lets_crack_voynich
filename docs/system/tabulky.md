@@ -6,6 +6,8 @@ Třetí box [systému měření](../../SYSTEM.md): co naměří stejná sada mě
 
 Každý řádek je jedna míra, každá tabulka jedna skupina měr. Co která míra počítá podrobně, je v [seznamu měr](miry.md).
 
+Stránka má dvě osy. **Korpus** říká, jak je text upravený (jak je psán, očištěný, opatrně nebo volně rozdělený); každý korpus má níž vlastní oddíl. **Sloupce** uvnitř oddílu říkají, která část rukopisu se měřila:
+
 - **A, B:** dva „jazyky“ rukopisu, tedy dvě skupiny stránek, které se liší slovníkem a pravopisem (A píše hlavně ruka 1, B ruce 2 a 3). Měří se jen text odstavců, bez popisků.
 - **Půlky B:** jazyk B rozdělený v půli na první a druhou část. Rozdíl mezi nimi ukazuje, jak moc míra kolísá uvnitř jednoho textu.
 - **Ruce 1 / 2 / 3:** tři písaři, kteří napsali většinu textu.
@@ -15,6 +17,73 @@ Každý řádek je jedna míra, každá tabulka jedna skupina měr. Co která m�
 Příklad, šev v podobě „jak je psán“: poslední znak slova říká o prvním znaku dalšího slova 0,137 bitu v jazyce A a 0,244 bitu v jazyce B. Půlky B mají 0,239 bitu a 0,258 bitu, takže stroj sedí, když má 0,221 bitu až 0,277 bitu. Stroj bez švu (0 bitů) na té míře padá.
 
 Druhý příklad, slova psaná jednou: v prvních 10 000 slovech B se 65 % různých slov vyskytne jen jednou; stroj musí mít 62 % až 70 %.
+
+## Čtyři korpusy vedle sebe
+
+Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět, co která úprava textu s mírou udělá. Podrobné tabulky s jazykem A, půlkami, rukama a rozsahem pro stroje jsou pod tím, pro každý korpus zvlášť.
+
+### Znaky a slovo
+
+| míra | co říká | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
+|---|---|---|---|---|---|
+| bity na znak | kolik informace nese jeden znak, když znám znak před ním | 1,89 | 1,84 | 1,79 | 1,82 |
+| pevnost pozic znaků | jak často stojí znak na svém obvyklém místě ve slově (začátek, vnitřek, konec) | 80 % | 81 % | 82 % | 79 % |
+| délka slova | průměrný počet znaků ve slově | 4,50 | 4,46 | 3,71 | 3,56 |
+| rozptyl délky slova | jak moc se délky slov liší (první část textu) | 1,54 | 1,54 | 1,58 | 1,55 |
+| rozptyl délky, celý text | totéž na celém textu | 1,57 | 1,58 | 1,63 | 1,60 |
+| délka nejčastějších slov | délka dvaceti nejčastějších slov proti průměru; pod 1 jsou častá slova kratší | 0,95krát | 0,95krát | 0,94krát | 0,91krát |
+| slova mimo vzorec | slova, která nejdou zapsat jako přední kus + počet `e` + zadní kus | 28 % | 27 % | 8,0 % | 1,7 % |
+| čtyři nejčastější jádra | kolik slov má jedno ze čtyř nejčastějších jader | 54 % | 54 % | 70 % | 73 % |
+| vazba předního a zadního kusu | co přední kus slova říká o zadním | 0,326 bitu | 0,341 bitu | 0,724 bitu | 0,722 bitu |
+
+### Slovník
+
+| míra | co říká | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
+|---|---|---|---|---|---|
+| slov ve vzorku | kolik slov se měřilo | 23 084 | 22 873 | 27 485 | 28 621 |
+| různých slov | kolik různých slov je v prvních 10 000 slovech | 1 807 | 1 674 | 995 | 834 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 65 % | 65 % | 62 % | 55 % |
+| jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 11 % | 9,8 % | 4,9 % | 3,2 % |
+| jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 66 % | 65 % | 61 % | 54 % |
+| různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 19 % | 18 % | 10 % | 8,8 % |
+| entropie slov | jak rovnoměrně se slova střídají, v bitech na slovo | 8,91 | 8,72 | 7,50 | 7,38 |
+| deset nejčastějších slov | kolik textu dělá deset nejčastějších slov | 23 % | 25 % | 34 % | 34 % |
+| slova známá z B | kolik slov vzorku se vyskytuje i v jazyce B | 100 % | 100 % | 100 % | 100 % |
+
+### Šev mezi slovy
+
+| míra | co říká | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
+|---|---|---|---|---|---|
+| šev | co poslední znak slova říká o prvním znaku dalšího, nad zamíchaný text | 0,244 bitu | 0,242 bitu | 0,352 bitu | 0,408 bitu |
+| vazba přes mezeru (síto) | totéž bez odečtení náhody | 0,239 bitu | 0,219 bitu | 0,291 bitu | 0,360 bitu |
+| šev uvnitř řádku | šev jen mezi slovy téhož řádku | 247 mbit | 244 mbit | 353 mbit | 410 mbit |
+| šev přes konec řádku | šev mezi posledním slovem řádku a prvním slovem dalšího | 5 mbit | 6 mbit | 8 mbit | 7 mbit |
+| poslední znak proti slovu | kolikrát líp předpoví začátek dalšího slova poslední znak než celé slovo | 1,38krát | 1,30krát | 1,17krát | 1,12krát |
+| `qok` po `-y` | jak často má slovo na `k` po slově na `-y` podobu `qok` | 59 % | 59 % | 58 % | 59 % |
+| `ok` po `-n` | jak často má slovo na `k` po slově na `-n` podobu `ok` | 74 % | 74 % | 74 % | 74 % |
+| `ch` s předponou | jak často má slovo na `ch` před sebou `o` nebo `qo` | 1,0 % | 1,0 % | 0,9 % | 1,1 % |
+| koncovka → další jádro | co koncovka slova říká o jádru dalšího slova | 0,082 bitu | 0,085 bitu | 0,116 bitu | 0,112 bitu |
+
+### Pořadí slov
+
+| míra | co říká | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
+|---|---|---|---|---|---|
+| návaznost slov | co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak | 0,005 bitu | 0,004 bitu | 0,031 bitu | 0,045 bitu |
+| návaznost jader | totéž pro jádra slov | 0,003 bitu | 0,002 bitu | 0,011 bitu | 0,012 bitu |
+| opakované dvojice | kolikrát častěji se dvojice sousedních slov opakuje než v zamíchaném textu | 1,24krát | 1,19krát | 1,13krát | 1,13krát |
+| slovo ob jedno | kolikrát častěji se slovo vrátí ob jedno, než by dal samotný šev | 2,47krát | 2,45krát | 2,27krát | 2,10krát |
+| shoda koncovek sousedů | kolikrát častěji mají sousední slova stejnou koncovku než náhodou | 1,04krát | 1,04krát | 0,99krát | 0,95krát |
+
+### Stránka a arch
+
+| míra | co říká | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
+|---|---|---|---|---|---|
+| shluky častých slov | drží se častá slova v sousedních blocích 200 slov; 1 = hod mincí | 1,54krát | 1,50krát | 1,34krát | 1,33krát |
+| obliba koncovek | co blok sta slov říká o koncovce slova | 169 mbit | 168 mbit | 161 mbit | 159 mbit |
+| arch → zadní kus | co blok 300 slov říká o zadním kusu slova | 0,123 bitu | 0,130 bitu | 0,125 bitu | 0,131 bitu |
+| vlastní opakovaná slova | kolik úseků po 90 slovech má slovo, které se opakuje jen v nich (téma) | 1,6 % | 1,6 % | 1,0 % | 0,0 % |
+| slova vázaná na úsek | kolikrát víc se slova drží svého úseku než při rozdání náhodou; 1 = žádné téma | 1,10krát | 1,04krát | 1,04krát | 1,04krát |
+| jednou: začátek řádku | kolikrát častěji stojí slovo psané jednou na začátku řádku než uvnitř | 2,43krát | 2,11krát | 2,57krát | 2,50krát |
 
 ## Jak je psán
 
