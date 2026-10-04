@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 nad ránem: nic neběží. Pět nočních úloh je hotových a zapsaných níž.
+Stav k 5. 10. 2026 nad ránem: běží tři věci. (1) Druhé kolo stroje se samosrovnáním: začátek řádku, obliba koncovek po arších a slova psaná jednou jako vedlejší účinek postupu (`docs/pozorovani/stroj_samosrovnani.md`). (2) Nezávislá recenze tří nočních výsledků: popisky a klíč, řádek jako jednotka, vyloučení po řezu (`docs/pozorovani/recenze_2026-10-05_a.md`). (3) Nezávislá recenze systému měření a výsledků ze 4. 10., včetně kontroly, jestli rukopis projde vlastními rozsahy (`docs/pozorovani/recenze_2026-10-05_b.md`).
 
 Hotové věci jsou hned níž.
 
