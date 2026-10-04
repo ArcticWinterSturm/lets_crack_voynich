@@ -1,0 +1,202 @@
+
+careful form: the manuscript cut, gain of the next word -0.013 to 0.053, four cores 50% to 74%, different words at least 1151, length at most 2.0
+  manuscript A: facts 14  word gain 0.007  core gain 0.002  ending->core 0.060  four 55%  kinds  1764  once 63%  spread 1.43  outside 10%  in B 88%  seam 0.188  binding 0.579  own 0.01  bound 1.15  sheet 0.136
+  manuscript B: facts 21  word gain 0.033  core gain 0.011  ending->core 0.111  four 69%  kinds  1894  once 63%  spread 1.64  outside 9%  in B 100%  seam 0.348  binding 0.700  own 0.01  bound 1.05  sheet 0.126
+
+  new old  machine                           texts   cut band was facts  was   gain    was  four  was  kinds    was  once outside ending->core   own bound  fails on now (was)
+    1  12  G1 square, word in a window          13   29%    4   3  10.0    7  0.0490,042 / 0,016   56%  24%   1389   2731   32%     20%        0.119  0.16  1.09  nothing of the four (perioda)
+    2  36  G4 grille by sheet                   13   30%    4   2  10.0    8  0.052  0,017   57%  24%   1348      -   31%     21%        0.123  0.14  1.10  nothing of the four (návaznost)
+    3  17  pairs, both rings turn               10   21%    3   2  14.0   13  0.036  0,011   61%  34%    420      -    0%      1%        0.277  0.00  1.00  kinds (stopa)
+    4  51  first syllables only                 10   27%    3   1  12.5   10  0.250  0,279   58%  32%   1884      -   37%     19%        0.108  0.13  1.17  word gain (návaznost)
+    5   1  S1 list, grille by sheet, copying    25   10%    3   4  12.0   13  0.011  0,000   48%  41%   1565   2108   33%      3%        0.054  0.01  1.24  four (slova jednou, arch)
+    6   3  S4 large sheet                       25    6%    3   4  12.0   12  0.006  0,000   46%  41%   2238   2790   37%      3%        0.023  0.03  1.32  four (slova jednou, arch)
+    7   4  S8 sheet as a full glossary          25    8%    3   4  12.0   12  0.001  0,000   48%  41%   2850   4750   50%      6%       -0.003  0.08  1.35  four (lokalita slov)
+    8  50  running key on a half                10   33%    3   1  11.5   10  0.055  0,032   50%  17%   2662      -   44%     26%        0.122  0.04  1.09  word gain (jádra)
+    9   7  G2 square of halves                  13    0%    3   3  11.0 11,5  0.001  0,000   53%  52%    783    808   11%      0%        0.000  0.00  0.96  kinds (slovník)
+   10  20  running key on three quarters        10   35%    3   2  11.0   12  0.021  0,000   44%   9%   3156      -   42%     33%        0.143  0.01  1.10  four (jádra)
+   11  46  M6 A syllables                       10   29%    3   1  11.0   10  0.400  0,636   56%  25%   2080      -   41%     22%        0.130  0.14  1.19  word gain (návaznost)
+   12  53  line by leaps                        10   29%    3   1  11.0    9  0.154  0,164   56%  25%   2107      -   41%     21%        0.118  0.13  1.17  word gain (návaznost)
+   13  15  S7 long discs, appendage, grille     10   12%    3   2  11.0   14  0.041  0,000   43%  33%   1490   1988   40%     14%        0.093  0.03  1.21  four (slovník, vazba kusů)
+   14  52  running key on a quarter             10   31%    3   1  10.5    9  0.149  0,198   53%  21%   2419      -   43%     24%        0.121  0.07  1.15  word gain (návaznost)
+   15   6  S5b appendage by fashion             10   22%    3   3  10.5   10  0.008  0,000   49%  31%   2614   4550   49%      9%        0.036  0.02  1.26  four (jádra, arch)
+   16   2  S5a large sheet, appendage           25    5%    3   4  10.0   12  0.011  0,000   45%  40%   2631   3064   42%     14%        0.047  0.04  1.34  four (slova jednou, arch)
+   17  13  G3 strip over two lines              13   30%    3   3  10.0    7  0.060  0,019   56%  24%   1417   2694   31%     20%        0.116  0.15  1.10  word gain (perioda)
+   18   8  O10 chain and habits of the edges     9    0%    3   3   9.0   11  0.011  0,010   45%  45%   1313   1359   22%      1%        0.041  0.00  1.00  four (slovník)
+   19  21  M6 B syllables, both turn            10   30%    3   2   9.0   11  0.020  0,001   45%  15%   2430      -   42%     31%        0.257  0.00  1.02  four (jádra)
+   20  10  M7 B two discs, both turn            25    0%    3   3   8.0    9  0.004  0,003   52%  51%    853    855    2%      0%        0.073  0.00  0.99  kinds (slovník)
+   21   5  W8 nomenclator, grille, seam         13    2%    3   4   7.0  7,5  0.017  0,001   44%  40%   3871   5743   71%     22%        0.013  0.77  1.34  four (délka slova)
+   22  37  triples of letters                   10   15%    3   2   6.0    7  0.120  0,112   62%  45%   1376      -    9%      7%        0.090  0.00  0.98  word gain (návaznost)
+   23  11  W2 turned after every word            4   11%    3   3   4.5    7  0.004  0,000   35%  23%   8078  11520   89%     37%        0.073  0.01  0.99  four (slovník)
+   24  62  M7b a prism, syllable as a number    10    0%    3   1   4.5    4  0.955  0,939   57%  61%   1248   1114   32%      0%        0.053  0.01  1.06  word gain (vazby)
+   25  18  M1 pairs of letters                  10   15%    2   2  15.0   13  0.149  0,151   70%  50%    414nejvýš324    2%      0%        0.073  0.00  0.94  word gain, kinds (návaznost)
+   26  19  consonants                           10   14%    2   2  15.0   12  0.085  0,065   70%  54%    402      -    2%      0%        0.059  0.00  0.97  word gain, kinds (návaznost)
+   27  45  syllables with fillers               10   19%    2   1  12.0   11  0.060  0,082   65%  45%   1776      -   44%     15%        0.057  0.10  1.06  word gain, length (návaznost)
+   28  44  M6 C syllables, running key          10   35%    2   1  11.0   12  0.022  0,000   44%   9%   3084      -   42%     33%        0.141  0.02  1.13  four, length (jádra)
+   29  49  syllables, step in line              10   33%    2   1  10.5   10  0.099  0,099   49%  16%   2273      -   44%     25%        0.164  0.02  1.10  word gain, four (návaznost)
+   30  48  P7 grille on the table               10    0%    2   1  10.5   10  0.115  0,134   56%  59%    829    806    5%      0%        0.035  0.00  1.11  word gain, kinds (arch)
+   31  23  S3 sheet on a chain                  10   10%    2   2  10.0   11  0.075  0,060   26%  18%   1716   2722   31%      2%        0.296  0.00  1.05  word gain, four (stopa, jádra)
+   32  33  O6 filler on the edges                9    0%    2   2  10.0    9  0.184  0,184   57%  57%    749      -    9%      0%        0.016  0.00  1.03  word gain, kinds (rozmanitost)
+   33  26  O9 check word                         9    0%    2   2  10.0   10  0.224  0,224   52%  52%    755      -    8%      0%        0.022  0.00  1.05  word gain, kinds (konec řádku)
+   34  47  P2 rest position                     10    0%    2   1   9.5   10  0.560  0,563   36%  36%   1342   1274   26%      0%        0.272  0.02  1.21  word gain, four (návaznost)
+   35  58  P10 two sets of discs                10    0%    2   1   9.5    8  0.833  0,820   63%  65%    652    615   13%      0%        0.136  0.01  1.18  word gain, kinds (návaznost)
+   36   9  O2 chain with a stop                  9    0%    2   3   9.0   10  0.007  0,007   46%  46%    987    987    7%      0%        0.065  0.00  1.00  four, kinds (slovník)
+   37  22  S2 sheet with doubles                10   12%    2   2   9.0   11  0.247  0,177   46%  39%   1399   2022   35%      3%        0.195  0.01  1.20  word gain, four (návaznost)
+   38  25  O5 column as a second message         9    3%    2   2   9.0   10  0.255  0,265   46%  44%   1186      -   27%      1%        0.011  0.01  1.03  word gain, four (směr)
+   39  57  P6 stops                             10    0%    2   1   9.0    8  0.638  0,660   67%  68%    388    378    6%      0%        0.139  0.00  1.12  word gain, kinds (návaznost)
+   40  35  P9 list of the sheet                 10    0%    2   2   9.0    8  0.547  0,577   51%  52%    781    756    5%      0%        0.107  0.00  1.11  word gain, kinds (arch)
+   41  16  S6 long discs on a chain             10    0%    2   2   8.0   10  0.312  0,330   36%  36%   2126   2096   30%      1%        0.632  0.00  1.02  word gain, four (návaznost, stopa)
+   42  24  O1 mark of the line                   9    2%    2   2   8.0   10  0.199  0,196   46%  45%   1191      -   25%      1%        0.019  0.00  1.03  word gain, four (značka)
+   43  34  O8 counter of lines                   9    3%    2   2   7.0    9  0.213  0,209   47%  46%   1272      -   27%      2%        0.014  0.00  0.94  word gain, four (kruh)
+   44  41  W4 abbreviation                       4   22%    2   2   6.5    5  0.206  0,176   40%  24%   3737   7060   64%     27%        0.080  0.38  1.19  word gain, four (návaznost)
+   45  61  W6 syllables by the disc              4   12%    2   1   6.5  5,5  0.257  0,212   34%  24%   5804      -   71%     39%        0.071  0.62  1.23  word gain, four (návaznost)
+   46  40  W7 nomenclator and abbreviation       4    2%    2   2   6.0  5,5  0.084  0,069   39%  39%   5366   5771   74%     31%        0.021  0.54  1.28  word gain, four (návaznost)
+   47  60  P5 front disc does not return        10    0%    2   1   6.0    6  0.362  0,383   61%  64%    854    852    1%      0%        0.038  0.00  1.06  word gain, kinds (setrvačnost)
+   48  42  W1 syllables one after another        4   13%    2   2   5.5  4,5  0.223  0,168   34%  23%   5596   8012   71%     36%        0.076  0.59  1.27  word gain, four (návaznost)
+   49  14  W3 grille of words                    4   13%    2   3   5.0  5,5  0.084  0,008   35%  23%   5514   7956   71%     36%        0.029  0.53  1.21  word gain, four (délka slova)
+   50  39  W5 list and spelling                  4    1%    2   2   5.0  5,5  0.062  0,058   39%  39%   6067   6225   79%     32%        0.013  0.71  1.23  word gain, four (délka slova)
+   51  43  M7b b prism, syllable in pieces      10    0%    2   2   5.0    4  0.887  0,863   37%  40%   1172   1062   31%      0%        0.167  0.05  1.23  word gain, four (vazby)
+   52  32  O3 strip by lines                     9    0%    1   2  10.0    9  0.214  0,214   46%  46%    787      -    8%      0%        0.027  0.00  0.95  word gain, four, kinds (řádek)
+   53  64  syllables, key from input            10   33%    1   0   9.5    9  0.189  0,239   43%  10%   3026      -   43%     34%        0.186  0.10  1.31  word gain, four, length (návaznost)
+   54  27  M7 A two discs by the sheet          10    0%    1   2   9.0   10  0.249  0,277   50%  51%    818    797    6%      0%        0.022  0.00  1.08  word gain, four, kinds (návaznost)
+   55  30  P3 disc exchanged                    10    0%    1   2   9.0    9  0.101  0,113   49%  51%    822    794    6%      0%        0.014  0.00  1.08  word gain, four, kinds (arch)
+   56  31  P8 e as a carry                      10    0%    1   2   9.0    9  0.297  0,330   42%  43%    834    818    4%      0%        0.026  0.00  1.04  word gain, four, kinds (`e`)
+   57  29  P1 label sets the disc               10    0%    1   2   8.5    9  0.188  0,231   48%  51%    821    800    5%      0%        0.028  0.00  1.19  word gain, four, kinds (popisky)
+   58  54  bare table 17 x 17                   10   15%    1   1   8.5    8  0.937  0,957   65%  46%    410    518    9%      1%        0.401  0.00  1.05  word gain, kinds, length (návaznost)
+   59  56  O7 check glyph                        9   15%    1   1   8.0    8  0.293  0,360   44%  30%   1062      -   17%      3%        0.086  0.01  1.11  word gain, four, kinds (šev)
+   60  66  M8 wheel with four stops             10   21%    1   0   8.0    6  0.407  0,419   53%  32%    837   1145   12%      2%        0.186  0.00  1.03  word gain, kinds, length (návaznost)
+   61  59  M11 sheet with headwords             10   17%    1   1   8.0    7  0.938  0,922   61%  41%    426    532   11%      4%        0.497  0.00  1.06  word gain, kinds, length (návaznost)
+   62  55  bare table without e                 10   16%    1   1   8.0    8  0.591  0,626   84%  64%    188    258    3%      0%        0.234  0.00  1.02  word gain, four, kinds (návaznost)
+   63  38  O4 key of the paragraph               9    0%    1   2   7.0    7  0.094  0,094   49%  49%   1117      -   23%      1%       -0.027  0.00  1.20  word gain, four, kinds (odstavec)
+   64  65  M9 sliding strip                     10   22%    1   0   6.5    7  0.445  0,436   54%  35%   1129   1710   30%      5%        0.142  0.00  0.90  word gain, kinds, length (návaznost)
+   65  63  indicator                            10    4%    0   0  16.0   14  0.057  0,042   81%  76%    408      -    6%      0%        0.012  0.00  0.94  word gain, four, kinds, length (délka)
+   66  67  M10 wheel with a pointer             10   25%    0   0   7.0    6  0.597  0,579   50%  28%    590    786    5%      3%        0.341  0.00  1.00  word gain, four, kinds, length (návaznost)
+
+  not in the old table (controls, Naibbe, the recipe):
+      the scribe's recipe (gen_e)               3   19%    4   20.0  facts 20  word gain 0.025  core gain 0.027  ending->core 0.121  four 71%  kinds  1391  once 52%  spread 1.58  outside 8%  in B 95%  seam 0.337  binding 0.612  own 0.18  bound 1.46  sheet 0.105  fails on: nothing of the four
+      Naibbe, the author's tables              11   20%    4   12.0  facts 12  word gain 0.051  core gain 0.009  ending->core 0.093  four 61%  kinds  2007  once 43%  spread 1.61  outside 12%  in B 80%  seam 0.121  binding 0.614  own 0.00  bound 1.01  sheet 0.000  fails on: nothing of the four
+      control: shuffled letters                25   15%    3   16.0  facts 16  word gain 0.019  core gain 0.004  ending->core 0.057  four 70%  kinds   416  once 1%  spread 1.55  outside 1%  in B 60%  seam 0.414  binding 0.357  own 0.00  bound 0.97  sheet 0.128  fails on: kinds
+      Naibbe, table copied in 9 of 10          10   20%    3   14.0  facts 14.0  word gain 0.093  core gain 0.013  ending->core 0.102  four 60%  kinds 2080.5  once 42%  spread 1.64  outside 12%  in B 79%  seam 0.126  binding 0.637  own 0.02  bound 1.54  sheet 0.039  fails on: word gain
+      control: S1 over shuffled words          25   10%    3   12.0  facts 12  word gain 0.008  core gain 0.003  ending->core 0.051  four 48%  kinds  1573  once 34%  spread 1.35  outside 3%  in B 54%  seam 0.150  binding 0.684  own 0.00  bound 0.99  sheet -0.000  fails on: four
+      control: S8 over shuffled words          25    8%    3   11.0  facts 11  word gain 0.000  core gain 0.000  ending->core -0.005  four 48%  kinds  2865  once 50%  spread 1.42  outside 6%  in B 52%  seam 0.128  binding 0.594  own 0.00  bound 1.00  sheet 0.012  fails on: four
+      control: S5a over shuffled words         25    4%    3   10.0  facts 10  word gain 0.009  core gain 0.006  ending->core 0.042  four 45%  kinds  2619  once 42%  spread 1.61  outside 15%  in B 49%  seam 0.139  binding 0.589  own 0.00  bound 1.02  sheet -0.000  fails on: four
+
+  all measures, the first of the table (medians):
+      G1 square, word in a window       facts 10  word gain 0.049  core gain 0.014  ending->core 0.119  four 56%  kinds  1389  once 32%  spread 1.61  outside 20%  in B 67%  seam 0.056  binding 0.330  own 0.16  bound 1.09  sheet 0.972
+      G4 grille by sheet                facts 10  word gain 0.052  core gain 0.013  ending->core 0.123  four 57%  kinds  1348  once 31%  spread 1.64  outside 21%  in B 66%  seam 0.055  binding 0.331  own 0.14  bound 1.10  sheet 0.915
+      pairs, both rings turn            facts 14.0  word gain 0.036  core gain 0.025  ending->core 0.277  four 61%  kinds 420.5  once 0%  spread 1.58  outside 1%  in B 61%  seam 0.477  binding 0.345  own 0.00  bound 1.00  sheet -0.001
+      first syllables only              facts 12.5  word gain 0.250  core gain 0.084  ending->core 0.108  four 58%  kinds 1883.5  once 37%  spread 1.82  outside 19%  in B 67%  seam 0.314  binding 0.331  own 0.13  bound 1.17  sheet 0.738
+      S1 list, grille by sheet, copying facts 12  word gain 0.011  core gain 0.004  ending->core 0.054  four 48%  kinds  1565  once 33%  spread 1.35  outside 3%  in B 54%  seam 0.151  binding 0.682  own 0.01  bound 1.24  sheet 0.041
+      S4 large sheet                    facts 12  word gain 0.006  core gain 0.001  ending->core 0.023  four 46%  kinds  2238  once 37%  spread 1.36  outside 3%  in B 51%  seam 0.118  binding 0.661  own 0.03  bound 1.32  sheet 0.053
+      S8 sheet as a full glossary       facts 12  word gain 0.001  core gain 0.000  ending->core -0.003  four 48%  kinds  2850  once 50%  spread 1.42  outside 6%  in B 52%  seam 0.128  binding 0.592  own 0.08  bound 1.35  sheet 0.053
+      running key on a half             facts 11.5  word gain 0.055  core gain 0.017  ending->core 0.122  four 50%  kinds 2661.5  once 44%  spread 1.89  outside 26%  in B 62%  seam 0.273  binding 0.301  own 0.04  bound 1.09  sheet 0.536
+      G2 square of halves               facts 11  word gain 0.001  core gain 0.002  ending->core 0.000  four 53%  kinds   783  once 11%  spread 1.23  outside 0%  in B 56%  seam -0.000  binding 0.045  own 0.00  bound 0.96  sheet 0.500
+      running key on three quarters     facts 11.0  word gain 0.021  core gain 0.008  ending->core 0.143  four 44%  kinds 3155.5  once 42%  spread 1.97  outside 33%  in B 59%  seam 0.270  binding 0.301  own 0.01  bound 1.10  sheet 0.351
+      M6 A syllables                    facts 11.0  word gain 0.400  core gain 0.190  ending->core 0.130  four 56%  kinds 2079.5  once 41%  spread 1.84  outside 22%  in B 65%  seam 0.293  binding 0.322  own 0.14  bound 1.19  sheet 0.808
+      line by leaps                     facts 11.0  word gain 0.154  core gain 0.053  ending->core 0.118  four 56%  kinds 2107.0  once 41%  spread 1.88  outside 21%  in B 65%  seam 0.292  binding 0.328  own 0.13  bound 1.17  sheet 0.798
+
+  facts that fail in more than half of the texts, the first of the table:
+      G1 square, word in a window       hapax share (13), word boundary coupling (13), coupling inside line (mbit) (13), last glyph / word as predictor (13), k-stems: qok after -y (13), k-stems: ok after -n (13), frequent words in bursts (13), ending climate (mbit) (13), ending agreement (neighbours) (10), word-bigram gain (bits) (9), Zipf top-20 length ratio (9)
+      G4 grille by sheet                hapax share (13), word boundary coupling (13), coupling inside line (mbit) (13), last glyph / word as predictor (13), k-stems: qok after -y (13), k-stems: ok after -n (13), frequent words in bursts (13), ending climate (mbit) (13), ending agreement (neighbours) (12), word-bigram gain (bits) (9)
+      pairs, both rings turn            hapax share (10), coupling across line (mbit) (10), top-10 word coverage (10), ABA vs last-glyph chain (10), frequent words in bursts (10), ending climate (mbit) (10)
+      first syllables only              hapax share (10), Zipf top-20 length ratio (10), repeated bigrams vs shuffled (10), word-bigram gain (bits) (10), ending climate (mbit) (10), frequent words in bursts (9), ending agreement (neighbours) (8), top-10 word coverage (8)
+      S1 list, grille by sheet, copying hapax share (25), word boundary coupling (25), coupling inside line (mbit) (25), top-10 word coverage (25), ending climate (mbit) (24), frequent words in bursts (23), bits per glyph (22), word entropy (bits) (21), ABA vs last-glyph chain (16)
+      S4 large sheet                    hapax share (25), word boundary coupling (25), coupling inside line (mbit) (25), top-10 word coverage (25), ending climate (mbit) (24), bits per glyph (23), word entropy (bits) (22), frequent words in bursts (20), type/token (9000 words) (15)
+      S8 sheet as a full glossary       coupling inside line (mbit) (25), top-10 word coverage (25), word boundary coupling (24), bits per glyph (23), type/token (9000 words) (23), word entropy (bits) (23), hapax share (20), ending climate (mbit) (18), frequent words in bursts (13)
+      running key on a half             bits per glyph (10), Zipf top-20 length ratio (10), word entropy (bits) (10), ending climate (mbit) (10), word length spread (9), hapax share (8), type/token (9000 words) (8), top-10 word coverage (7), word-bigram gain (bits) (6)
+      G2 square of halves               hapax share (13), word boundary coupling (13), coupling inside line (mbit) (13), last glyph / word as predictor (13), top-10 word coverage (13), k-stems: ok after -n (13), ending climate (mbit) (11), frequent words in bursts (9), word length spread (9), word entropy (bits) (8), ending agreement (neighbours) (7)
+      running key on three quarters     bits per glyph (10), word length spread (10), type/token (9000 words) (10), Zipf top-20 length ratio (10), word entropy (bits) (10), top-10 word coverage (10), repeated bigrams vs shuffled (9), ending climate (mbit) (9), hapax share (8), word boundary coupling (6)
+      M6 A syllables                    hapax share (10), Zipf top-20 length ratio (10), repeated bigrams vs shuffled (10), word-bigram gain (bits) (10), ending climate (mbit) (10), bits per glyph (8), ending agreement (neighbours) (8), frequent words in bursts (8), word entropy (bits) (6), top-10 word coverage (6)
+      line by leaps                     hapax share (10), Zipf top-20 length ratio (10), word-bigram gain (bits) (10), ending climate (mbit) (10), repeated bigrams vs shuffled (9), ending agreement (neighbours) (8), frequent words in bursts (8), word entropy (bits) (7), top-10 word coverage (7), bits per glyph (7), word length spread (6)
+
+  as made, against the manuscript as written (the old measure repeated on the same texts): facts, gain, four, kinds; and the old table
+      G1 square, word in a window       facts  7.0 (7)  gain 0.028 (0,042 / 0,016)  four 27% (24%)  kinds 2451 (2731)  once 33%
+      G4 grille by sheet                facts  6.0 (8)  gain 0.031 (0,017)  four 27% (24%)  kinds 2425 (-)  once 32%
+      pairs, both rings turn            facts 12.5 (13)  gain 0.014 (0,011)  four 34% (34%)  kinds 487 (-)  once 0%
+      first syllables only              facts 10.0 (10)  gain 0.284 (0,279)  four 31% (32%)  kinds 3205 (-)  once 37%
+      S1 list, grille by sheet, copying facts 13.0 (13)  gain 0.000 (0,000)  four 44% (41%)  kinds 2093 (2108)  once 34%
+      S4 large sheet                    facts 13.0 (12)  gain 0.000 (0,000)  four 43% (41%)  kinds 2781 (2790)  once 38%
+      S8 sheet as a full glossary       facts 12.0 (12)  gain 0.000 (0,000)  four 43% (41%)  kinds 4410 (4750)  once 63%
+      running key on a half             facts  9.5 (10)  gain 0.032 (0,032)  four 18% (17%)  kinds 4699 (-)  once 42%
+      G2 square of halves               facts 11.0 (11,5)  gain 0.001 (0,000)  four 53% (52%)  kinds 783 (808)  once 11%
+      running key on three quarters     facts 12.0 (12)  gain 0.000 (0,000)  four 10% (9%)  kinds 5502 (-)  once 40%
+      M6 A syllables                    facts  9.5 (10)  gain 0.611 (0,636)  four 27% (25%)  kinds 3554 (-)  once 40%
+      line by leaps                     facts  9.0 (9)  gain 0.163 (0,164)  four 27% (25%)  kinds 3580 (-)  once 41%
+      the scribe's recipe (gen_e)       facts 20.0 (-)  gain 0.002 (-)  four 52% (-)  kinds 2260 (-)  once 52%
+      Naibbe, the author's tables       facts 12.0 (-)  gain 0.005 (-)  four 48% (-)  kinds 3226 (-)  once 42%
+      control: shuffled letters         facts 14.0 (-)  gain 0.005 (-)  four 52% (-)  kinds 486 (-)  once 1%
+      Naibbe, table copied in 9 of 10   facts 14.0 (-)  gain 0.034 (-)  four 47% (-)  kinds 3310 (-)  once 42%
+      control: S1 over shuffled words   facts 12.0 (-)  gain 0.000 (-)  four 44% (-)  kinds 2122 (-)  once 34%
+      control: S8 over shuffled words   facts 11.0 (-)  gain 0.000 (-)  four 43% (-)  kinds 4439 (-)  once 63%
+      control: S5a over shuffled words  facts 12.0 (-)  gain 0.000 (-)  four 43% (-)  kinds 2951 (-)  once 42%
+
+  in the old table and not measured here (8): P4 pootočený kotouč (= M7 A); M2 zkratka hesla; M3 slovo jako číslo; M5 síť s věncem; M4 šev jako klíč; F1 kotouč sedmnácti značek; F2 druhý proti čtvrtému prstenci; F3 tabulka položek
+
+loose form: the manuscript cut, gain of the next word -0.011 to 0.065, four cores 53% to 76%, different words at least 889, length at most 2.0
+  manuscript A: facts 13  word gain 0.009  core gain 0.001  ending->core 0.067  four 58%  kinds  1487  once 55%  spread 1.43  outside 3%  in B 92%  seam 0.261  binding 0.536  own 0.02  bound 1.17  sheet 0.135
+  manuscript B: facts 21  word gain 0.045  core gain 0.012  ending->core 0.113  four 71%  kinds  1462  once 55%  spread 1.61  outside 2%  in B 100%  seam 0.410  binding 0.703  own 0.00  bound 1.16  sheet 0.128
+
+  new old  machine                           texts   cut band was facts  was   gain    was  four  was  kinds    was  once outside ending->core   own bound  fails on now (was)
+    1   1  S1 list, grille by sheet, copying    25   12%    3   4  12.0   13  0.006  0,000   50%  41%   1271   2108   23%      0%        0.081  0.00  1.22  four (slova jednou, arch)
+    2   2  S5a large sheet, appendage           25   19%    3   4  11.0   12  0.031  0,000   48%  40%   1705   3064   28%      1%        0.195  0.01  1.30  four (slova jednou, arch)
+    3   4  S8 sheet as a full glossary          25   13%    3   4  11.0   12  0.000  0,000   48%  41%   2037   4750   25%      0%        0.022  0.00  1.32  four (lokalita slov)
+    4   3  S4 large sheet                       25    8%    3   4  10.0   12  0.005  0,000   47%  41%   1900   2790   28%      0%        0.057  0.02  1.29  four (slova jednou, arch)
+    5   9  O2 chain with a stop                  9    0%    3   3   9.0   10  0.007  0,007   46%  46%    987    987    7%      0%        0.065  0.00  1.00  four (slovník)
+    6   5  W8 nomenclator, grille, seam         13   24%    3   4   8.0  7,5  0.065  0,001   41%  40%    982   5743   15%      0%        0.015  0.01  1.06  four (délka slova)
+    7   8  O10 chain and habits of the edges     9    1%    3   3   8.0   11  0.010  0,010   46%  45%   1176   1359   13%      0%        0.059  0.00  0.98  four (slovník)
+    8  12  G1 square, word in a window          13   50%    2   3  13.0    7  0.0870,042 / 0,016   67%  24%    759   2731   29%      1%        0.157  0.05  0.98  word gain, kinds (perioda)
+    9   7  G2 square of halves                  13    0%    2   3  10.0 11,5  0.001  0,000   53%  52%    783    808   11%      0%        0.000  0.00  0.96  four, kinds (slovník)
+   10  10  M7 B two discs, both turn            25    0%    2   3   7.0    9  0.004  0,003   52%  51%    853    855    2%      0%        0.073  0.00  0.99  four, kinds (slovník)
+
+  not in the old table (controls, Naibbe, the recipe):
+      the scribe's recipe (gen_e)               3   26%    4   20.0  facts 20  word gain 0.045  core gain 0.030  ending->core 0.120  four 75%  kinds  1049  once 43%  spread 1.56  outside 1%  in B 97%  seam 0.417  binding 0.588  own 0.10  bound 1.50  sheet 0.105  fails on: nothing of the four
+      control: shuffled letters                25   15%    3   15.0  facts 15  word gain 0.020  core gain 0.003  ending->core 0.062  four 70%  kinds   415  once 1%  spread 1.55  outside 0%  in B 64%  seam 0.420  binding 0.372  own 0.00  bound 0.97  sheet 0.130  fails on: kinds
+      Naibbe, table copied in 9 of 10          10   27%    3   14.0  facts 14.0  word gain 0.108  core gain 0.009  ending->core 0.103  four 65%  kinds 1733.0  once 35%  spread 1.62  outside 2%  in B 87%  seam 0.202  binding 0.652  own 0.01  bound 1.43  sheet 0.040  fails on: word gain
+      Naibbe, the author's tables              11   27%    3   12.0  facts 12  word gain 0.071  core gain 0.006  ending->core 0.090  four 66%  kinds  1662  once 35%  spread 1.61  outside 2%  in B 87%  seam 0.195  binding 0.641  own 0.00  bound 0.98  sheet -0.000  fails on: word gain
+      control: S1 over shuffled words          25   12%    3   11.0  facts 11  word gain 0.005  core gain 0.001  ending->core 0.083  four 49%  kinds  1274  once 24%  spread 1.31  outside 0%  in B 58%  seam 0.170  binding 0.711  own 0.00  bound 0.99  sheet -0.000  fails on: four
+      control: S5a over shuffled words         25   19%    3   10.0  facts 10  word gain 0.027  core gain 0.036  ending->core 0.189  four 48%  kinds  1699  once 27%  spread 1.35  outside 1%  in B 56%  seam 0.262  binding 0.786  own 0.00  bound 0.99  sheet -0.000  fails on: four
+      control: S8 over shuffled words          25   14%    3   10.0  facts 10  word gain 0.000  core gain 0.000  ending->core 0.020  four 47%  kinds  2039  once 25%  spread 1.33  outside 0%  in B 56%  seam 0.206  binding 0.689  own 0.00  bound 1.00  sheet 0.017  fails on: four
+
+  all measures, the first of the table (medians):
+      S1 list, grille by sheet, copying facts 12  word gain 0.006  core gain 0.001  ending->core 0.081  four 50%  kinds  1271  once 23%  spread 1.31  outside 0%  in B 58%  seam 0.171  binding 0.723  own 0.00  bound 1.22  sheet 0.042
+      S5a large sheet, appendage        facts 11  word gain 0.031  core gain 0.039  ending->core 0.195  four 48%  kinds  1705  once 28%  spread 1.35  outside 1%  in B 57%  seam 0.257  binding 0.787  own 0.01  bound 1.30  sheet 0.048
+      S8 sheet as a full glossary       facts 11  word gain 0.000  core gain 0.001  ending->core 0.022  four 48%  kinds  2037  once 25%  spread 1.33  outside 0%  in B 56%  seam 0.206  binding 0.687  own 0.00  bound 1.32  sheet 0.059
+      S4 large sheet                    facts 10  word gain 0.005  core gain 0.001  ending->core 0.057  four 47%  kinds  1900  once 28%  spread 1.32  outside 0%  in B 53%  seam 0.138  binding 0.699  own 0.02  bound 1.29  sheet 0.048
+      O2 chain with a stop              facts  9  word gain 0.007  core gain 0.002  ending->core 0.065  four 46%  kinds   987  once 7%  spread 1.30  outside 0%  in B 48%  seam 0.106  binding 0.025  own 0.00  bound 1.00  sheet 0.004
+      W8 nomenclator, grille, seam      facts  8  word gain 0.065  core gain 0.060  ending->core 0.015  four 41%  kinds   982  once 15%  spread 1.32  outside 0%  in B 50%  seam 0.048  binding 0.017  own 0.01  bound 1.06  sheet 0.557
+      O10 chain and habits of the edges facts  8  word gain 0.010  core gain 0.003  ending->core 0.059  four 46%  kinds  1176  once 13%  spread 1.32  outside 0%  in B 47%  seam 0.113  binding 0.048  own 0.00  bound 0.98  sheet 0.006
+      G1 square, word in a window       facts 13  word gain 0.087  core gain 0.049  ending->core 0.157  four 67%  kinds   759  once 29%  spread 1.29  outside 1%  in B 82%  seam 0.327  binding 0.393  own 0.05  bound 0.98  sheet 0.903
+      G2 square of halves               facts 10  word gain 0.001  core gain 0.002  ending->core 0.000  four 53%  kinds   783  once 11%  spread 1.23  outside 0%  in B 61%  seam -0.000  binding 0.045  own 0.00  bound 0.96  sheet 0.500
+      M7 B two discs, both turn         facts  7  word gain 0.004  core gain 0.002  ending->core 0.073  four 52%  kinds   853  once 2%  spread 1.28  outside 0%  in B 49%  seam 0.094  binding 0.023  own 0.00  bound 0.99  sheet 0.000
+
+  facts that fail in more than half of the texts, the first of the table:
+      S1 list, grille by sheet, copying hapax share (25), word boundary coupling (25), coupling inside line (mbit) (25), top-10 word coverage (24), ending climate (mbit) (24), word-bigram gain (bits) (22), bits per glyph (21), frequent words in bursts (21), word entropy (bits) (19)
+      S5a large sheet, appendage        hapax share (25), top-10 word coverage (25), frequent words in bursts (24), ending climate (mbit) (24), bits per glyph (23), coupling inside line (mbit) (23), word entropy (bits) (22), word boundary coupling (20), Zipf top-20 length ratio (19), ABA vs last-glyph chain (13)
+      S8 sheet as a full glossary       coupling inside line (mbit) (25), word-bigram gain (bits) (25), bits per glyph (23), hapax share (23), type/token (9000 words) (23), word entropy (bits) (23), top-10 word coverage (23), word boundary coupling (22), ending climate (mbit) (17), repeated bigrams vs shuffled (15)
+      S4 large sheet                    hapax share (25), word boundary coupling (25), coupling inside line (mbit) (25), top-10 word coverage (25), word-bigram gain (bits) (24), ending climate (mbit) (24), bits per glyph (22), word entropy (bits) (22), frequent words in bursts (21), type/token (9000 words) (18)
+      O2 chain with a stop              bits per glyph (9), hapax share (9), Zipf top-20 length ratio (9), word entropy (bits) (9), top-10 word coverage (9), k-stems: ok after -n (9), frequent words in bursts (9), ending climate (mbit) (9), word boundary coupling (8), coupling inside line (mbit) (8), word-bigram gain (bits) (7), ABA vs last-glyph chain (7), repeated bigrams vs shuffled (5)
+      W8 nomenclator, grille, seam      hapax share (13), word boundary coupling (13), coupling inside line (mbit) (13), word entropy (bits) (13), top-10 word coverage (13), repeated bigrams vs shuffled (13), frequent words in bursts (13), ending climate (mbit) (13), ending agreement (neighbours) (11), k-stems: ok after -n (11), word-bigram gain (bits) (10), ABA vs last-glyph chain (9), bits per glyph (8)
+      O10 chain and habits of the edges bits per glyph (9), hapax share (9), Zipf top-20 length ratio (9), word entropy (bits) (9), top-10 word coverage (9), k-stems: ok after -n (9), frequent words in bursts (9), ending climate (mbit) (9), word boundary coupling (8), coupling inside line (mbit) (8), repeated bigrams vs shuffled (8), word-bigram gain (bits) (8), ABA vs last-glyph chain (5)
+      G1 square, word in a window       hapax share (13), k-stems: qok after -y (13), k-stems: ok after -n (13), ending climate (mbit) (13), word-bigram gain (bits) (11), Zipf top-20 length ratio (11), frequent words in bursts (10), bits per glyph (7)
+      G2 square of halves               hapax share (13), word boundary coupling (13), ending agreement (neighbours) (13), coupling inside line (mbit) (13), last glyph / word as predictor (13), top-10 word coverage (13), k-stems: ok after -n (13), word entropy (bits) (12), word-bigram gain (bits) (11), ending climate (mbit) (11), frequent words in bursts (9)
+      M7 B two discs, both turn         bits per glyph (25), hapax share (25), coupling across line (mbit) (25), word entropy (bits) (25), top-10 word coverage (25), k-stems: ok after -n (25), frequent words in bursts (25), ending climate (mbit) (25), coupling inside line (mbit) (24), Zipf top-20 length ratio (23), word-bigram gain (bits) (23), word boundary coupling (22), ABA vs last-glyph chain (20), ending agreement (neighbours) (14)
+
+  as made, against the manuscript as written (the old measure repeated on the same texts): facts, gain, four, kinds; and the old table
+      S1 list, grille by sheet, copying facts 13.0 (13)  gain 0.000 (0,000)  four 44% (41%)  kinds 2093 (2108)  once 34%
+      S5a large sheet, appendage        facts 12.0 (12)  gain 0.000 (0,000)  four 43% (40%)  kinds 2963 (3064)  once 42%
+      S8 sheet as a full glossary       facts 12.0 (12)  gain 0.000 (0,000)  four 43% (41%)  kinds 4410 (4750)  once 63%
+      S4 large sheet                    facts 13.0 (12)  gain 0.000 (0,000)  four 43% (41%)  kinds 2781 (2790)  once 38%
+      O2 chain with a stop              facts 10.0 (10)  gain 0.007 (0,007)  four 46% (46%)  kinds 987 (987)  once 7%
+      W8 nomenclator, grille, seam      facts  8.0 (7,5)  gain 0.004 (0,001)  four 43% (40%)  kinds 4133 (5743)  once 71%
+      O10 chain and habits of the edges facts 11.0 (11)  gain 0.010 (0,010)  four 45% (45%)  kinds 1359 (1359)  once 23%
+      G1 square, word in a window       facts  7.0 (7)  gain 0.028 (0,042 / 0,016)  four 27% (24%)  kinds 2451 (2731)  once 33%
+      G2 square of halves               facts 11.0 (11,5)  gain 0.001 (0,000)  four 53% (52%)  kinds 783 (808)  once 11%
+      M7 B two discs, both turn         facts  9.0 (9)  gain 0.004 (0,003)  four 52% (51%)  kinds 853 (855)  once 2%
+      the scribe's recipe (gen_e)       facts 20.0 (-)  gain 0.002 (-)  four 52% (-)  kinds 2260 (-)  once 52%
+      control: shuffled letters         facts 14.0 (-)  gain 0.005 (-)  four 52% (-)  kinds 486 (-)  once 1%
+      Naibbe, table copied in 9 of 10   facts 14.0 (-)  gain 0.034 (-)  four 47% (-)  kinds 3310 (-)  once 42%
+      Naibbe, the author's tables       facts 12.0 (-)  gain 0.005 (-)  four 48% (-)  kinds 3226 (-)  once 42%
+      control: S1 over shuffled words   facts 12.0 (-)  gain 0.000 (-)  four 44% (-)  kinds 2122 (-)  once 34%
+      control: S5a over shuffled words  facts 12.0 (-)  gain 0.000 (-)  four 43% (-)  kinds 2951 (-)  once 42%
+      control: S8 over shuffled words   facts 11.0 (-)  gain 0.000 (-)  four 43% (-)  kinds 4439 (-)  once 63%
+
+  in the old table and not measured here (8): P4 pootočený kotouč (= M7 A); M2 zkratka hesla; M3 slovo jako číslo; M5 síť s věncem; M4 šev jako klíč; F1 kotouč sedmnácti značek; F2 druhý proti čtvrtému prstenci; F3 tabulka položek

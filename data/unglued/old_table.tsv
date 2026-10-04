@@ -1,0 +1,74 @@
+ S1 list se seznamem, mřížka po arších, opis | 4 | 0,000 | 41 % | 2 108 | 0,89 | 13 | slova jednou, arch 
+ S5a velký list, přívěsek nese konec slova, mřížka | 4 | 0,000 | 40 % | 3 064 | 0,94 | 12 | slova jednou, arch 
+ S4 velký list (1 016 políček), mřížka po arších | 4 | 0,000 | 41 % | 2 790 | 0,88 | 12 | slova jednou, arch 
+ S8 list jako úplný glosář, přívěsek = dávka | 4 | 0,000 | 41 % | 4 750 | 0,91 | 12 | lokalita slov 
+ W8 nomenklátor, zkratka, mřížka, šev | 4 | 0,001 | 40 % | 5 743 | 1,17 | 7,5 | délka slova 
+ S5b velký list, přívěsek podle módy archu | 3 | 0,000 | 31 % | 4 550 | 0,96 | 10 | jádra, arch 
+ G2 čtverec z půlek | 3 | 0,000 | 52 % | 808 | 1,4 | 11,5 | slovník 
+ O10 řetěz a zvyky okrajů | 3 | 0,010 | 45 % | 1 359 | 1,40 | 11 | slovník 
+ O2 řetěz s dorazem | 3 | 0,007 | 46 % | 987 | 1,37 | 10 | slovník 
+ M7 B dva kotouče, točí se po slově | 3 | 0,003 | 51 % | 855 | 1,39 | 9 | slovník 
+ W2 otočení po slově | 3 | 0,000 | 23 % | 11 520 | 1,46 | 7 | slovník 
+ G1 čtverec, slovo v okénku | 3 | 0,042 / 0,016 | 24 % | 2 731 | 1,7 | 7 | perioda 
+ G3 pásek přes dva řádky | 3 | 0,019 | 24 % | 2 694 | 1,7 | 7 | perioda 
+ W3 mřížka slov | 3 | 0,008 | 23 % | 7 956 | 1,46 | 5,5 | délka slova 
+ S7 dlouhé kotouče, přívěsek, mřížka | 2 | 0,000 | 33 % | 1 988 | 0,97 | 14 | slovník, vazba kusů 
+ S6 dlouhé kotouče na řetězu | 2 | 0,330 | 36 % | 2 096 | 0,88 | 10 | návaznost, stopa 
+ dvojice, oba kruhy se točí | 2 | 0,011 | 34 % | | 1,89 | 13 | stopa 
+ M1 kotouč se třemi kruhy | 2 | 0,151 | 50 % | nejvýš 324 | 1,81 | 13 | návaznost 
+ souhlásky | 2 | 0,065 | 54 % | | 1,81 | 12 | návaznost 
+ běžící klíč u tří čtvrtin slov | 2 | 0,000 | 9 % | | 2,0 | 12 | jádra 
+ M6 B slabiky, točí se po slově | 2 | 0,001 | 15 % | | 1,92 | 11 | jádra 
+ S2 list s dvojníky slov | 2 | 0,177 | 39 % | 2 022 | 0,91 | 11 | návaznost 
+ S3 list na řetězu s dorazem | 2 | 0,060 | 18 % | 2 722 | 0,94 | 11 | stopa, jádra 
+ O1 značka řádku | 2 | 0,196 | 45 % | | 1,40 | 10 | značka 
+ O5 sloupec jako druhá zpráva | 2 | 0,265 | 44 % | | 1,37 | 10 | směr 
+ O9 kontrolní slovo | 2 | 0,224 | 52 % | | 1,52 | 10 | konec řádku 
+ M7 A dva kotouče za arch (= P4) | 2 | 0,277 | 51 % | 797 | 1,38 | 10 | návaznost 
+ P4 pootočený kotouč (= M7 A) | 2 | 0,277 | 51 % | 797 | 1,38 | 10 | arch 
+ P1 popisek nastavuje kotouč | 2 | 0,231 | 51 % | 800 | 1,38 | 9 | popisky 
+ P3 vyměněný kotouč | 2 | 0,113 | 51 % | 794 | 1,38 | 9 | arch 
+ P8 `e` jako přenos | 2 | 0,330 | 43 % | 818 | 1,46 | 9 | `e` 
+ O3 pásek po řádcích | 2 | 0,214 | 46 % | | 1,37 | 9 | řádek 
+ O6 výplň na okrajích | 2 | 0,184 | 57 % | | 1,71 | 9 | rozmanitost 
+ O8 počítadlo řádků | 2 | 0,209 | 46 % | | 1,41 | 9 | kruh 
+ P9 seznam archu | 2 | 0,577 | 52 % | 756 | 1,44 | 8 | arch 
+ G4 mřížka podle archu | 2 | 0,017 | 24 % | | 1,7 | 8 | návaznost 
+ trojice písmen | 2 | 0,112 | 45 % | | 1,38 | 7 | návaznost 
+ O4 klíč odstavce | 2 | 0,094 | 49 % | | 1,38 | 7 | odstavec 
+ W5 seznam a hláskování | 2 | 0,058 | 39 % | 6 225 | 1,39 | 5,5 | délka slova 
+ W7 nomenklátor a zkratka | 2 | 0,069 | 39 % | 5 771 | 1,17 | 5,5 | návaznost 
+ W4 zkratka | 2 | 0,176 | 24 % | 7 060 | 1,21 | 5 | návaznost 
+ W1 slabiky za sebou | 2 | 0,168 | 23 % | 8 012 | 1,46 | 4,5 | návaznost 
+ M7b b hranol, slabika po kusech | 2 | 0,863 | 40 % | 1 062 | 1,25 | 4 | vazby 
+ M6 C slabiky, běžící klíč | 1 | 0,000 | 9 % | | 2,02 | 12 | jádra 
+ výplň | 1 | 0,082 | 45 % | | 2,4 | 11 | návaznost 
+ M6 A slabiky, kotouč za arch | 1 | 0,636 | 25 % | | 1,79 | 10 | návaznost 
+ P2 klidová poloha | 1 | 0,563 | 36 % | 1 274 | 1,46 | 10 | návaznost 
+ P7 mřížka na tabulce | 1 | 0,134 | 59 % | 806 | 1,42 | 10 | arch 
+ slabiky, krok po řádku | 1 | 0,099 | 16 % | | 1,87 | 10 | návaznost 
+ běžící klíč u poloviny slov | 1 | 0,032 | 17 % | | 1,9 | 10 | jádra 
+ jen první slabika | 1 | 0,279 | 32 % | | 1,7 | 10 | návaznost 
+ běžící klíč u čtvrtiny slov | 1 | 0,198 | 21 % | | 1,9 | 9 | návaznost 
+ řádek na přeskáčku | 1 | 0,164 | 25 % | | 1,8 | 9 | návaznost 
+ holá tabulka 17 × 17 | 1 | 0,957 | 46 % | 518 | 2,11 | 8 | návaznost 
+ holá tabulka bez počítadla `e` | 1 | 0,626 | 64 % | 258 | 1,78 | 8 | návaznost 
+ O7 kontrolní znak | 1 | 0,360 | 30 % | | 1,43 | 8 | šev 
+ P6 zarážky | 1 | 0,660 | 68 % | 378 | 1,35 | 8 | návaznost 
+ P10 dvě sady kotoučů | 1 | 0,820 | 65 % | 615 | 1,44 | 8 | návaznost 
+ M11 list s hesly | 1 | 0,922 | 41 % | 532 | 2,11 | 7 | návaznost 
+ P5 přední kotouč se nevrací | 1 | 0,383 | 64 % | 852 | 1,39 | 6 | setrvačnost 
+ W6 slabiky podle kotouče | 1 | 0,212 | 24 % | | 1,46 | 5,5 | návaznost 
+ M7b a hranol, slabika jako číslo | 1 | 0,939 | 61 % | 1 114 | 0,97 | 4 | vazby 
+ indikátor | 0 | 0,042 | 76 % | | 3,3 | 14 | délka 
+ slabiky, klíč ze vstupu | 0 | 0,239 | 10 % | | 2,02 | 9 | návaznost 
+ M9 posuvný pásek | 0 | 0,436 | 35 % | 1 710 | 2,18 | 7 | návaznost 
+ M8 kolo se čtyřmi zastávkami | 0 | 0,419 | 32 % | 1 145 | 2,16 | 6 | návaznost 
+ M10 kolo s ukazatelem | 0 | 0,579 | 28 % | 786 | 2,21 | 6 | návaznost 
+ M2 zkratka hesla | | | | | pod 1 | 17 | čitelnost 
+ M3 slovo jako číslo | | | | | pod 1 | | popisky 
+ M5 síť s věncem | | | | nejvýš 24 | 3,8 | | slovník 
+ M4 šev jako klíč | | | | | 9,8 | | délka 
+ F1 kotouč sedmnácti značek | | | | | 1,0 | | znaky 
+ F2 druhý proti čtvrtému prstenci | | | | | 1,0 | | čitelnost 
+ F3 tabulka položek | | | | | | | pokrytí 
