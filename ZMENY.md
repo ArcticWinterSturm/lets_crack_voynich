@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026: běží dvě věci. (1) Měření všech strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`, 822 běhů, do pozdního večera). (2) Revize tabulky „Co je jako šifra vyloučené“ v `SIFRA.md`: která vyloučení stála na číslech, jež normalizace korpusu změnila (slovník, délka slova, návaznost, čtyři jádra), a musí se přeměřit; nejdřív slabika na slovo.
+Stav k 4. 10. 2026: běží měření všech strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`, 822 běhů, do noci; ukládá průběžně do `data/metrics/machines.jsonl`). Až doběhne, vznikne `docs/system/vysledky_stroju.md`.
 
 Hotové věci jsou hned níž.
 
