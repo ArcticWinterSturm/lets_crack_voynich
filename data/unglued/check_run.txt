@@ -1,0 +1,41 @@
+paragraph text of hands 2 and 3: 22509 words; the function learns its counts and its pieces from the glued text it is given (on its own 0.10%, apart 5%, rest floor 2)
+
+truth 1: the words of the pattern only (every word is one word), glued with the shares of the loose cut
+    front pieces glued (63): che 100%, ch 98%, she 97%, t 96%, qe 96%, p 92%, chee 92%, sh 92%, l 88%, d 83%, a 83%, r 76%, pol 69%, qo 68%, cho 67%, ol 64%, shee 62%, o 58%, sol 49%, sho 46%, al 44%, tol 42%, qol 38%, sal 36%
+    tail pieces glued (48): k 88%, ky 85%, ty 73%, d 71%, chy 62%, am 49%, shy 48%, dy 46%, al 38%, ar 35%, s 31%, o 30%, ain 27%, ody 27%, or 20%, kal 20%, air 16%, aiin 15%, r 12%, tar 12%, ol 12%, shdy 8%, chal 8%, chdy 8%
+    truth 16182 words, 1504 different, 47% once, length 4.10 ± 1.45
+    glued 15013 words, 2296 different, 61% once, length 4.42 ± 1.45; outside the pattern 7.3%
+    careful  1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 85.2%, wrong place 1.8%, missed 13.0%; whole words cut beside 0 of 13844 (0.00%)
+             cut back 15983 words, 1609 different, 52% once, length 4.15 ± 1.45
+    loose    1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 95.2%, wrong place 4.8%, missed 0.0%; whole words cut beside 0 of 13844 (0.00%)
+             cut back 16112 words, 1537 different, 47% once, length 4.12 ± 1.43
+  the thresholds on truth 1 (truth 1 has no single words outside the pattern, so it cannot punish a low threshold):
+    on its own 0.05%, apart 0.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 91.2%, wrong place 2.9%, missed 5.9%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.05%, apart 2.5%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 85.4%, wrong place 2.1%, missed 12.6%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.05%, apart 5.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 85.4%, wrong place 2.1%, missed 12.6%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.05%, apart 10.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 76.8%, wrong place 1.5%, missed 21.7%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.05%, apart 20.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 66.4%, wrong place 0.7%, missed 32.8%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.10%, apart 0.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 89.4%, wrong place 2.5%, missed 8.1%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.10%, apart 2.5%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 85.2%, wrong place 1.8%, missed 13.0%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.10%, apart 5.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 85.2%, wrong place 1.8%, missed 13.0%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.10%, apart 10.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 76.6%, wrong place 1.2%, missed 22.2%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.10%, apart 20.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 66.4%, wrong place 0.7%, missed 32.8%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.20%, apart 0.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 66.9%, wrong place 3.2%, missed 29.9%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.20%, apart 2.5%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 64.6%, wrong place 3.0%, missed 32.4%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.20%, apart 5.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 64.6%, wrong place 3.0%, missed 32.4%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.20%, apart 10.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 64.4%, wrong place 0.9%, missed 34.7%; whole words cut beside 0 of 13844 (0.00%)
+    on its own 0.20%, apart 20.0%: 1169 glued words, 70 of them fit the pattern and cannot be seen (6%); of the 1099 visible: right 62.1%, wrong place 0.6%, missed 37.2%; whole words cut beside 0 of 13844 (0.00%)
+
+truth 2: the careful corpus (keeps the words outside the pattern held for one word), glued with the shares of the careful cut; circular for the careful form
+    front pieces glued (64): qod 97%, che 97%, chd 95%, chod 91%, l 88%, sho 80%, r 77%, ched 77%, shd 75%, she 71%, ol 64%, shed 59%, cheo 59%, shek 52%, pol 48%, sheo 48%, al 45%, tol 42%, qol 37%, sol 36%, cho 36%, s 35%, or 30%, dy 27%
+    tail pieces glued (35): d 65%, am 51%, chy 50%, dy 48%, al 44%, ar 38%, shy 36%, o 35%, s 32%, ody 31%, ain 26%, or 23%, r 16%, tar 15%, ol 15%, aiin 13%, dam 12%, l 9%, dar 9%, chal 8%, keey 7%, chdy 7%, kain 7%, kar 5%
+    truth 20000 words, 2436 different, 63% once, length 3.71 ± 1.60
+    glued 20000 words, 4128 different, 69% once, length 4.36 ± 1.60; outside the pattern 25.4%
+    careful  3906 glued words, 85 of them fit the pattern and cannot be seen (2%); of the 3821 visible: right 90.2%, wrong place 2.4%, missed 7.5%; whole words cut beside 345 of 19236 (1.79%)
+             cut back 20000 words, 2379 different, 65% once, length 3.70 ± 1.61
+    loose    3906 glued words, 85 of them fit the pattern and cannot be seen (2%); of the 3821 visible: right 81.7%, wrong place 11.4%, missed 6.9%; whole words cut beside 1708 of 19236 (8.88%)
+             cut back 20000 words, 1942 different, 56% once, length 3.54 ± 1.57
+
+control without glue: truth 1 as it is, nothing glued; every cut is a cut beside
+    careful  16182 whole words, cut beside 0 (0.00%)
+    loose    16182 whole words, cut beside 0 (0.00%)

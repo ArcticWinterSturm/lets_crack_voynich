@@ -1,0 +1,110 @@
+38718 words in all loci, 8048 different; outside the pattern 27.9%
+
+pieces: words that stand on their own at least 0.10% of the words (39 times) and could be cut off a word outside the pattern;
+a piece is taken when at least 5% of the places where it meets such a word are written apart (side: in front of the word, or behind it as a tail)
+    front o        on its own  200   glued  1313   apart   26   apart   2%   -
+    front l        on its own  188   glued  1135   apart  131   apart  10%   taken
+    front ol       on its own  561   glued   881   apart  289   apart  25%   taken
+    tail  y        on its own  306   glued   721   apart    4   apart   1%   -
+    front cho      on its own   79   glued   657   apart   27   apart   4%   -
+    tail  aiin     on its own  504   glued   477   apart  105   apart  18%   taken
+    tail  ar       on its own  403   glued   466   apart  123   apart  21%   taken
+    tail  al       on its own  261   glued   379   apart  100   apart  21%   taken
+    tail  dy       on its own  275   glued   373   apart   94   apart  20%   taken
+    front d        on its own   67   glued   331   apart    2   apart   1%   -
+    front r        on its own  169   glued   315   apart   88   apart  22%   taken
+    front qo       on its own   52   glued   301   apart    5   apart   2%   -
+    tail  l        on its own  188   glued   216   apart   25   apart  10%   taken
+    front sho      on its own  125   glued   215   apart   22   apart   9%   taken
+    tail  or       on its own  390   glued   211   apart   85   apart  29%   taken
+    tail  r        on its own  169   glued   209   apart   20   apart   9%   taken
+    tail  ol       on its own  561   glued   205   apart  134   apart  40%   taken
+    tail  am       on its own   86   glued   196   apart   30   apart  13%   taken
+    front al       on its own  261   glued   194   apart   70   apart  27%   taken
+    tail  ain      on its own  113   glued   177   apart   18   apart   9%   taken
+    front s        on its own  350   glued   173   apart   25   apart  13%   taken
+    front or       on its own  390   glued   169   apart  181   apart  52%   taken
+    tail  chy      on its own  164   glued   161   apart   28   apart  15%   taken
+    tail  s        on its own  350   glued   143   apart   59   apart  29%   taken
+    front y        on its own  306   glued   140   apart   24   apart  15%   taken
+    front cheo     on its own   77   glued   130   apart   22   apart  14%   taken
+    front ar       on its own  403   glued   119   apart  124   apart  51%   taken
+    tail  o        on its own  200   glued   116   apart   33   apart  22%   taken
+    tail  cthy     on its own  103   glued   107   apart    6   apart   5%   taken
+    tail  d        on its own   67   glued    89   apart    9   apart   9%   taken
+    tail  dar      on its own  323   glued    88   apart   26   apart  23%   taken
+    front qol      on its own  142   glued    78   apart   64   apart  45%   taken
+    tail  chey     on its own  352   glued    76   apart   44   apart  37%   taken
+    tail  dal      on its own  242   glued    68   apart   16   apart  19%   taken
+    front chol     on its own  395   glued    60   apart   68   apart  53%   taken
+    front dal      on its own  242   glued    58   apart   42   apart  42%   taken
+    tail  ody      on its own   47   glued    57   apart    9   apart  14%   taken
+    tail  shy      on its own   98   glued    54   apart    7   apart  11%   taken
+    front dy       on its own  275   glued    51   apart   24   apart  32%   taken
+    front sheo     on its own   48   glued    49   apart    3   apart   6%   taken
+    front sol      on its own   67   glued    45   apart   21   apart  32%   taken
+    tail  daiin    on its own  849   glued    37   apart    9   apart  20%   taken
+    tail  chdy     on its own  146   glued    36   apart   16   apart  31%   taken
+    front dol      on its own  109   glued    29   apart   13   apart  31%   taken
+    tail  dam      on its own   88   glued    29   apart    8   apart  22%   taken
+    front dar      on its own  323   glued    28   apart   41   apart  59%   taken
+    tail  shey     on its own  278   glued    27   apart   17   apart  39%   taken
+    front chy      on its own  164   glued    27   apart   24   apart  47%   taken
+    tail  air      on its own   84   glued    27   apart    1   apart   4%   -
+    front tol      on its own   45   glued    23   apart    2   apart   8%   taken
+    tail  kar      on its own   59   glued    22   apart    3   apart  12%   taken
+    front sal      on its own   49   glued    22   apart    0   apart   0%   -
+    tail  lor      on its own   39   glued    20   apart    1   apart   5%   -
+    front shol     on its own  186   glued    18   apart   16   apart  47%   taken
+    tail  dain     on its own  214   glued    17   apart    2   apart  11%   taken
+    front sor      on its own   51   glued    16   apart    9   apart  36%   taken
+    tail  shdy     on its own   45   glued    15   apart    3   apart  17%   taken
+    tail  chor     on its own  211   glued    14   apart   13   apart  48%   taken
+    front chor     on its own  211   glued    14   apart   17   apart  55%   taken
+    front oty      on its own  118   glued    13   apart    3   apart  19%   taken
+    tail  chedy    on its own  507   glued    12   apart   31   apart  72%   taken
+    tail  chol     on its own  395   glued    11   apart    3   apart  21%   taken
+    front sar      on its own   81   glued    11   apart   14   apart  56%   taken
+    tail  keey     on its own   56   glued    11   apart    2   apart  15%   taken
+    front chal     on its own   49   glued    11   apart    1   apart   8%   taken
+    front shy      on its own   98   glued    10   apart    0   apart   0%   -
+    tail  cho      on its own   79   glued    10   apart    3   apart  23%   taken
+    tail  tar      on its own   42   glued    10   apart    1   apart   9%   taken
+    tail  kain     on its own   43   glued    10   apart    2   apart  17%   taken
+    tail  dol      on its own  109   glued     9   apart    0   apart   0%   -
+    102 pieces taken of 158 met: l-, ol-, -aiin, -ar, -al, -dy, r-, -l, sho-, -or, -r, -ol, -am, al-, -ain, s-, or-, -chy, -s, y-, cheo-, ar-, -o, -cthy, -d, -dar, qol-, -chey, -dal, chol-, dal-, -ody, -shy, dy-, sheo-, sol-, -daiin, -chdy, dol-, -dam, dar-, -shey, chy-, tol-, -kar, shol-, -dain, sor-, -shdy, chor-, -chor, oty-, -chedy, -keey, sar-, -chol, chal-, -cho, -tar, -kain, -sho, -aiiin, -shedy, cheol-, otar-, -chal, -shol, dor-, shor-, air-, chey-, -oly, otol-, shey-, tar-, -ches, -char, -kaiin, -dor, -oky, lor-, okal-, -sar, char-, otal-, chos-, -oty, chdy-, -chos, ain-, chedy-, okeey-, -okar, -sal, oteey-, cthol-, -lshedy, shedy-, -tedy, okar-, -lkaiin, -chckhy
+
+the careful form cuts 6649 words in two and 280 in three (17.9% of the words); the loose form cuts 24.0%
+
+threshold: the share of the words the careful form cuts, by the share a piece must stand on its own (rows) and the share it must be written apart (columns 0.0% / 2.5% / 5.0% / 10.0% / 20.0%)
+    on its own 0.05%: 21.8% (241 pieces) / 19.7% (141 pieces) / 18.3% (135 pieces) / 16.9% (123 pieces) / 10.9% (87 pieces)
+    on its own 0.10%: 20.6% (158 pieces) / 18.6% (105 pieces) / 17.9% (102 pieces) / 16.5% (93 pieces) / 10.7% (69 pieces)
+    on its own 0.20%: 19.5% (105 pieces) / 18.0% (77 pieces) / 17.3% (75 pieces) / 16.3% (71 pieces) / 10.4% (55 pieces)
+
+stored: unglued/careful.txt, unglued/loose.txt, unglued/rest.txt
+
+cut words by hand, paragraph text: words as written, cut by the careful form, cut by the loose form, outside the pattern before / after careful / after loose
+    hand 1:  10481 words; careful cuts 13.0% (11915 words after), loose cuts 18.5% (12423 after); outside the pattern 22.2% / 10.0% / 3.1%
+    hand 2:  10806 words; careful cuts 17.8% (12783 words after), loose cuts 22.5% (13238 after); outside the pattern 25.2% / 7.7% / 2.2%
+    hand 3:  11703 words; careful cuts 21.1% (14265 words after), loose cuts 27.4% (14907 after); outside the pattern 30.8% / 9.9% / 2.7%
+    hand 4:    540 words; careful cuts 17.4% (637 words after), loose cuts 27.4% (688 after); outside the pattern 33.3% / 16.5% / 4.7%
+    hand 5:    873 words; careful cuts 14.5% (1004 words after), loose cuts 27.1% (1110 after); outside the pattern 31.2% / 16.4% / 3.2%
+    hand None:    460 words; careful cuts 22.4% (567 words after), loose cuts 27.4% (586 after); outside the pattern 31.5% / 10.1% / 3.2%
+
+pairs made by a cut in two that also stand apart as neighbours somewhere in the transliteration (cut words / different pairs)
+    careful                                 6649 cut words, 51% stand apart too;  2756 different pairs, 29%
+    loose only                              2895 cut words, 5% stand apart too;  1843 different pairs, 2%
+    loose, where careful cuts elsewhere     1843 cut words, 9% stand apart too;   828 different pairs, 3%
+    commonest cut by the loose form only: o+daiin 66, che+ky 66, che+ckhy 48, ch+oky 40, ch+oty 39, she+ky 34, she+ckhy 33, chee+ky 25, ch+ockhy 23, che+ty 22, o+dain 17, ch+daiin 17, shee+ky 15, qoke+chy 13, oted+ar 13, ch+okeey 12, pched+ar 11, che+ckhey 11, she+k 10, che+ockhy 10, ch+dain 9, ch+oteey 9, she+ty 9, ch+otey 8
+
+words outside the pattern that the careful form leaves whole: 3860 (10.0% of the words), 2684 different, 87% of the different ones once
+    two words of the pattern, but not a piece and a word        2463 (64%), 1732 different: odaiin 66, choky 40, choty 39, cheeky 25, chockhy 23, odain 17, chdaiin 17, sheeky 15, qokechy 13, otedar 13, chokeey 12, pchedar 11
+    a rare glyph or a broken ligature (g x v c b j z u h)        553 (14%),  437 different: g 14, x 11, chckhhy 8, v 8, c 6, cto 5, cty 4, shcthhy 4, aithy 4, cthhy 4, ckhhy 4, chcthhy 4
+    e between the bench and the tall glyph (cheky, checkhy)      432 (11%),  111 different: cheky 66, checkhy 48, sheky 34, sheckhy 33, chety 22, checkhey 11, shek 10, shety 9, chepy 8, chekey 7, chetey 7, shekeey 6
+    three words of the pattern                                   383 (10%),  375 different: choeky 3, choety 2, sheoeky 2, olkedaiin 2, ykolairol 2, lkedal 2, lkedain 2, fachys 1, cphodaiils 1, lchiody 1, chokoishe 1, tsheoarom 1
+    other                                                         29 (1%),   29 different: ydaraishy 1, oesearies 1, olalade 1, shoekechy 1, shokeolls 1, okechdaral 1, oteoodalry 1, choetchaldy 1, poleedaran 1, oiiiin 1, torolshsdy 1, oloqorain 1
+
+words outside the pattern that the loose form leaves whole: 1492 (3.9% of the words), 1324 different, 93% of the different ones once
+    three words of the pattern                                   863 (58%),  813 different: lodaiin 4, raraiin 4, choeky 3, olkeechy 3, rorol 3, lcheckhy 3, rcheky 3, rodaiin 3, lkechedy 3, raram 3, cholols 2, choety 2
+    a rare glyph or a broken ligature (g x v c b j z u h)        589 (39%),  471 different: g 14, x 11, chckhhy 8, v 8, c 6, cto 5, cty 4, shcthhy 4, aithy 4, cthhy 4, ckhhy 4, chcthhy 4
+    other                                                         40 (3%),   40 different: ydaraishy 1, oesearies 1, olalade 1, shoekechy 1, shokeolls 1, okechdaral 1, oteoodalry 1, choetchaldy 1, solalald 1, poleedaran 1, oiiiin 1, rorarol 1

@@ -1,0 +1,147 @@
+the sieve: value on the first half of B, the second half of B and A; the old range, and the range moved for the cut form
+  fact                                   old range               written B1 / B2 / A               careful B1 / B2 / A                 loose B1 / B2 / A       range careful         range loose
+  bits per glyph                      1.70 to 2.15                1.89 / 1.96 / 2.16                1.84 / 1.89 / 2.09                1.87 / 1.92 / 2.12        1.64 to 2.09        1.67 to 2.12
+  positional rigidity                0.750 to 1.00             0.804 / 0.800 / 0.773             0.810 / 0.791 / 0.780             0.789 / 0.777 / 0.769       0.748 to 1.00       0.731 to 1.00
+  word length spread                  1.20 to 1.75                1.54 / 1.62 / 1.48                1.59 / 1.71 / 1.37                1.56 / 1.66 / 1.36        1.27 to 1.82        1.23 to 1.78
+  hapax share                       0.580 to 0.740             0.658 / 0.662 / 0.683             0.623 / 0.628 / 0.617             0.556 / 0.549 / 0.538      0.545 to 0.705      0.473 to 0.633
+  type/token (9000 words)           0.120 to 0.260             0.192 / 0.245 / 0.241             0.117 / 0.144 / 0.150             0.097 / 0.116 / 0.124      0.031 to 0.171      0.008 to 0.148
+  word boundary coupling            0.150 to 0.450             0.239 / 0.264 / 0.139             0.304 / 0.376 / 0.191             0.368 / 0.440 / 0.256      0.239 to 0.539      0.303 to 0.603
+  ending agreement (neighbours)      0.900 to 1.10                1.03 / 1.05 / 1.14               0.974 / 1.03 / 1.12              0.919 / 0.953 / 1.06       0.861 to 1.06      0.794 to 0.994
+  coupling inside line (mbit)           150 to 600                   243 / 259 / 138                   335 / 379 / 191                   402 / 452 / 263          256 to 706          326 to 776
+  coupling across line (mbit)         -30 to 25.00               10.74 / 3.38 / 2.21                8.90 / 6.54 / 3.83               12.43 / 6.46 / 3.05     -29.34 to 25.66     -27.61 to 27.39
+  last glyph / word as predictor      1.05 to 3.00                1.25 / 1.54 / 1.28                1.15 / 1.27 / 1.26                1.09 / 1.27 / 1.46       0.867 to 2.82       0.835 to 2.78
+  Zipf top-20 length ratio           0.800 to 1.20             0.932 / 0.895 / 0.699             0.901 / 0.936 / 0.685             0.981 / 0.936 / 0.699       0.805 to 1.20       0.845 to 1.24
+  word entropy (bits)                 8.40 to 9.60                8.62 / 9.07 / 9.11                7.53 / 7.82 / 8.20                7.41 / 7.70 / 8.09        7.23 to 8.43        7.12 to 8.32
+  top-10 word coverage              0.180 to 0.280             0.234 / 0.200 / 0.203             0.321 / 0.303 / 0.268             0.317 / 0.295 / 0.259      0.275 to 0.375      0.269 to 0.369
+  k-stems: qok after -y              0.450 to 1.00             0.601 / 0.568 / 0.331             0.590 / 0.562 / 0.315             0.600 / 0.568 / 0.328       0.441 to 1.00       0.449 to 1.00
+  k-stems: ok after -n               0.550 to 1.00             0.786 / 0.711 / 0.574             0.786 / 0.710 / 0.574             0.786 / 0.711 / 0.574       0.549 to 1.00       0.550 to 1.00
+  ch-stems with a prefix            0.000 to 0.030             0.010 / 0.011 / 0.015             0.009 / 0.010 / 0.015             0.010 / 0.013 / 0.027      0.000 to 0.029      0.000 to 0.031
+  repeated bigrams vs shuffled        1.00 to 1.60                1.26 / 1.46 / 1.31                1.16 / 1.25 / 1.19                1.17 / 1.28 / 1.21        1.00 to 1.45        1.00 to 1.47
+  word-bigram gain (bits)          -0.020 to 0.025             0.002 / 0.002 / 0.003             0.025 / 0.018 / 0.007             0.033 / 0.035 / 0.009     -0.001 to 0.044      0.012 to 0.057
+  ABA vs last-glyph chain             1.50 to 4.00                2.33 / 2.07 / 1.86                2.26 / 1.86 / 1.93                2.03 / 1.96 / 2.01        1.36 to 3.86        1.29 to 3.79
+  frequent words in bursts            1.25 to 2.00                1.62 / 1.35 / 1.42                1.50 / 1.37 / 1.50                1.61 / 1.34 / 1.46        1.20 to 1.95        1.24 to 1.99
+  ending climate (mbit)                  70 to 200                   175 / 125 / 162                   161 / 115 / 174                   169 / 112 / 169           58 to 188           61 to 191
+  written: the halves of B pass 21 and 21 of 21 with the old ranges (fail: none), 21 and 21 with the ranges of the form; A passes 15 with the old and 15 with the ranges of the form
+  careful: the halves of B pass 18 and 19 of 21 with the old ranges (fail: top-10 word coverage, type/token (9000 words), word entropy (bits)), 21 and 21 with the ranges of the form; A passes 17 with the old and 14 with the ranges of the form
+  loose: the halves of B pass 16 and 16 of 21 with the old ranges (fail: hapax share, top-10 word coverage, type/token (9000 words), word entropy (bits), word-bigram gain (bits)), 21 and 21 with the ranges of the form; A passes 17 with the old and 13 with the ranges of the form
+
+properties by hand 1 / 2 / 3 or by language A / B; written | careful | loose
+  words of paragraph text                                   10481 / 10806 / 11703             11915 / 12783 / 14265             12423 / 13238 / 14907             
+  words that fit the pattern                                77.8% / 74.8% / 69.2%             90.0% / 92.3% / 90.1%             96.9% / 97.8% / 97.3%             
+  front pieces above 1 % of the fitting words               24 / 17 / 15                      22 / 15 / 14                      23 / 15 / 13                      
+  the 17 commonest front pieces cover                       78.8% / 86.6% / 85.0%             81.9% / 89.5% / 88.7%             79.6% / 87.9% / 87.3%             
+  back pieces above 1 %                                     14 / 13 / 16                      15 / 14 / 16                      14 / 14 / 16                      
+  the 17 commonest back pieces cover                        92.5% / 95.9% / 94.2%             93.0% / 96.4% / 95.4%             92.9% / 96.1% / 94.7%             
+  fitting words without e                                   78% / 61% / 59%                   81% / 67% / 66%                   80% / 65% / 65%                   
+  front ~ back piece (bits above the page shuffled)         0.559 / 0.744 / 0.584             0.705 / 0.897 / 0.766             0.558 / 0.824 / 0.674             
+  count of e ~ back piece (bits above the page shuffled)    0.124 / 0.487 / 0.483             0.126 / 0.472 / 0.473             0.114 / 0.437 / 0.424             
+  bits of a fitting word                                    8.46 / 7.82 / 8.34                8.22 / 7.53 / 7.91                8.50 / 7.78 / 8.25                
+  cells of the table 17 x 3 x 17 used                       46% / 40% / 46%                   47% / 41% / 47%                   52% / 46% / 54%                   
+  words in the cells closed by the three stops              3.5% / 1.9% / 3.9%                2.8% / 1.9% / 3.1%                10.5% / 7.1% / 9.9%               
+  different words in the first 10000 (as transcribed)       2895 / 2265 / 2952                1920 / 1335 / 1741                1665 / 1168 / 1494                
+  of them once                                              69% / 68% / 69%                   62% / 62% / 63%                   55% / 57% / 57%                   
+  length of the word in glyphs                              3.98 / 4.36 / 4.60                3.50 / 3.69 / 3.78                3.35 / 3.56 / 3.61                
+  spread of the length                                      1.51 / 1.53 / 1.60                1.43 / 1.58 / 1.68                1.42 / 1.56 / 1.64                
+  sheet -> back piece (bits)                                0.115 / 0.147 / 0.145             0.121 / 0.146 / 0.157             0.114 / 0.142 / 0.150             
+  sheet -> first glyph after the beginning (bits)           0.100 / 0.076 / 0.082             0.095 / 0.083 / 0.068             0.095 / 0.082 / 0.075             
+  sheet -> word (bits above the quire)                      0.057 / 0.107 / 0.151             0.067 / 0.119 / 0.171             0.079 / 0.121 / 0.178             
+  rank correlation of back pieces between sheets            0.70 / 0.68 / 0.67                0.74 / 0.73 / 0.65                0.73 / 0.74 / 0.69                
+  seam, last glyph -> first glyph (bits above the page)     0.138 / 0.257 / 0.238             0.194 / 0.345 / 0.351             0.266 / 0.412 / 0.420             
+  same front piece in neighbours, above the line shuffled   +0.007 / +0.001 / +0.012          +0.005 / -0.012 / -0.006          -0.005 / -0.016 / -0.010          
+  gain of the next word (bits)                              0.002 / 0.003 / 0.002             0.006 / 0.021 / 0.022             0.006 / 0.033 / 0.033             
+  gain of the next core (bits)                              0.000 / 0.001 / 0.001             0.002 / 0.007 / 0.004             0.001 / 0.007 / 0.004             
+  own repeated words a document of 90 words                 0.07 / 0.05 / 0.01                0.04 / 0.02 / 0.02                0.04 / 0.01 / 0.01                
+  words bound to a paragraph, ratio to the deal             1.13 / 1.15 / 1.08                1.05 / 1.10 / 1.09                1.16 / 1.07 / 1.09                
+  A / B: words                                              11231 / 23084                     12851 / 27682                     13386 / 28871                     
+  A / B: different words in the first 20000 (merged)        2578 / 3290                       1764 / 1894                       1487 / 1462                       
+  A / B: of them once                                       67% / 65%                         63% / 63%                         55% / 55%                         
+  A / B: gain of the next word (bits)                       0.003 / 0.005                     0.007 / 0.033                     0.009 / 0.045                     
+  A / B: gain of the next core (bits)                       0.000 / 0.003                     0.002 / 0.011                     0.001 / 0.012                     
+  A / B: ending -> next core (bits)                         0.030 / 0.082                     0.060 / 0.111                     0.067 / 0.113                     
+  A / B: four commonest cores                               45% / 53%                         55% / 69%                         58% / 71%                         
+  A / B: front ~ back piece (bits above blocks of 300)      0.349 / 0.325                     0.577 / 0.701                     0.536 / 0.704                     
+  A / B: first word of a line without a beginning           23% / 21%                         22% / 21%                         22% / 21%                         
+  A / B: words inside the line without a beginning          52% / 47%                         53% / 53%                         48% / 52%                         
+  A / B: last word of a line without e                      87% / 76%                         89% / 79%                         90% / 81%                         
+  A / B: words inside the line without e                    74% / 54%                         77% / 62%                         78% / 63%                         
+  A / B: last word of a line ends in m                      11% / 18%                         11% / 18%                         11% / 18%                         
+  A / B: words inside the line end in m                     1.8% / 0.6%                       1.6% / 0.5%                       1.5% / 0.5%                       
+  A / B: first word of a paragraph on a tall glyph          82% / 84%                         82% / 84%                         82% / 84%                         
+  A / B: same first glyph one line below, ratio             0.40 / 0.68                       0.38 / 0.67                       0.40 / 0.67                       
+  A / B: repeated runs of three words, ratio to shuffled    3.46 / 4.57                       2.32 / 2.88                       3.01 / 3.22                       
+
+gain of the next word and of the next core, A / B; piece types left out: 56
+  as written                                    A: 11231 words, word 0.003, core 0.000   B: 23084 words, word 0.005, core 0.003
+  careful                                       A: 12851 words, word 0.007, core 0.002   B: 27682 words, word 0.033, core 0.011
+  loose                                         A: 13386 words, word 0.009, core 0.001   B: 28871 words, word 0.045, core 0.012
+  careful, cut-off pieces left out (rest)       A: 11231 words, word 0.004, core 0.001   B: 23084 words, word 0.006, core 0.003
+  as written, words of a piece type left out    A: 7164 words, word 0.000, core 0.001   B: 15494 words, word 0.001, core 0.000
+  careful, words of a piece type left out       A: 6574 words, word 0.000, core 0.000   B: 13607 words, word 0.000, core 0.001
+
+how deep the seam reaches (scripts/seam_depth.py), written, spaces made regular
+ hand 1
+  next word any, share with a tall glyph after a word ending in: -y 56% (null 53%, z +5.0, 2825 places); -n 50% (null 48%, z +2.9, 1352 places); -l 34% (null 36%, z -3.9, 1891 places); -r 38% (null 41%, z -3.4, 1584 places); -s 34% (null 39%, z -3.4, 417 places); -o 56% (null 56%, z +0.1, 293 places); -m 40% (null 39%, z +0.5, 136 places); -d 37% (null 39%, z -0.6, 105 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 32% (null 28%, z +3.0, 685 places); -n 33% (null 29%, z +2.8, 426 places); -l 18% (null 22%, z -3.1, 691 places); -r 19% (null 23%, z -2.5, 684 places); -s 20% (null 23%, z -1.1, 172 places); -o 28% (null 29%, z -0.2, 107 places); -m 13% (null 18%, z -1.0, 46 places); -d 22% (null 28%, z -0.9, 49 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 82% (null 73%, z +6.6, 384 places); -n 68% (null 62%, z +2.3, 231 places); -l 54% (null 60%, z -3.2, 327 places); -r 51% (null 56%, z -2.8, 339 places); -s 40% (null 54%, z -3.9, 90 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 89% (null 88%, z +1.5, 405 places); -n 87% (null 88%, z -0.7, 124 places); -l 80% (null 80%, z +0.1, 119 places); -r 81% (null 82%, z -0.6, 78 places); -o 82% (null 82%, z -0.1, 44 places)
+ hand 2
+  next word any, share with a tall glyph after a word ending in: -y 60% (null 58%, z +6.9, 4747 places); -n 51% (null 46%, z +5.6, 1470 places); -l 32% (null 38%, z -10.1, 1477 places); -r 34% (null 37%, z -4.9, 1461 places); -s 24% (null 27%, z -1.5, 191 places); -o 60% (null 63%, z -0.4, 40 places); -m 52% (null 50%, z +0.7, 44 places); -d 78% (null 70%, z +2.0, 77 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 35% (null 30%, z +3.4, 691 places); -n 39% (null 29%, z +6.5, 603 places); -l 14% (null 26%, z -10.3, 700 places); -r 28% (null 31%, z -1.7, 465 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 72% (null 66%, z +7.0, 916 places); -n 66% (null 64%, z +1.9, 526 places); -l 56% (null 61%, z -2.5, 318 places); -r 50% (null 59%, z -6.0, 440 places); -s 45% (null 48%, z -0.6, 47 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 88% (null 88%, z -0.0, 1563 places); -n 86% (null 86%, z +0.0, 77 places); -l 83% (null 85%, z -0.8, 120 places); -r 87% (null 85%, z +0.8, 63 places)
+ hand 3
+  next word any, share with a tall glyph after a word ending in: -y 68% (null 65%, z +10.5, 4275 places); -n 54% (null 51%, z +5.6, 2129 places); -l 46% (null 50%, z -6.9, 1436 places); -r 40% (null 41%, z -2.1, 1803 places); -s 28% (null 37%, z -4.1, 241 places); -o 52% (null 61%, z -3.4, 128 places); -m 42% (null 47%, z -1.2, 78 places); -d 62% (null 59%, z +1.0, 144 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 36% (null 29%, z +6.5, 755 places); -n 37% (null 32%, z +4.2, 847 places); -l 16% (null 27%, z -7.0, 579 places); -r 24% (null 28%, z -2.1, 445 places); -d 32% (null 25%, z +1.2, 41 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 84% (null 79%, z +6.5, 938 places); -n 80% (null 76%, z +2.8, 692 places); -l 72% (null 74%, z -1.2, 303 places); -r 73% (null 76%, z -2.1, 508 places); -s 51% (null 71%, z -3.8, 67 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 90% (null 89%, z +1.1, 1336 places); -n 89% (null 90%, z -0.4, 177 places); -l 90% (null 91%, z -0.5, 153 places); -r 93% (null 88%, z +1.6, 94 places); -d 88% (null 89%, z -0.3, 40 places)
+
+how deep the seam reaches (scripts/seam_depth.py), written, spaces as they are
+ hand 1
+  next word any, share with a tall glyph after a word ending in: -y 56% (null 53%, z +5.7, 2847 places); -n 49% (null 46%, z +4.5, 1342 places); -l 35% (null 37%, z -2.3, 1767 places); -r 37% (null 39%, z -3.1, 1556 places); -s 31% (null 36%, z -4.8, 436 places); -o 45% (null 46%, z -0.7, 588 places); -m 42% (null 41%, z +0.5, 135 places); -d 35% (null 37%, z -0.8, 143 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 31% (null 27%, z +2.6, 678 places); -n 31% (null 26%, z +4.5, 425 places); -l 18% (null 22%, z -2.6, 623 places); -r 20% (null 23%, z -2.8, 645 places); -s 18% (null 24%, z -2.4, 157 places); -o 26% (null 28%, z -0.6, 112 places); -m 18% (null 22%, z -0.9, 45 places); -d 26% (null 30%, z -0.8, 47 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 79% (null 71%, z +4.8, 383 places); -n 67% (null 63%, z +1.8, 227 places); -l 61% (null 64%, z -1.0, 282 places); -r 54% (null 57%, z -1.3, 310 places); -s 38% (null 50%, z -4.4, 103 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 88% (null 87%, z +1.2, 405 places); -n 84% (null 84%, z +0.1, 124 places); -l 81% (null 81%, z -0.2, 118 places); -r 79% (null 80%, z -0.3, 78 places); -o 82% (null 86%, z -1.6, 44 places)
+ hand 2
+  next word any, share with a tall glyph after a word ending in: -y 60% (null 57%, z +8.0, 4717 places); -n 49% (null 45%, z +5.2, 1467 places); -l 38% (null 44%, z -6.9, 1442 places); -r 35% (null 39%, z -4.0, 1357 places); -s 23% (null 24%, z -0.9, 223 places); -o 39% (null 42%, z -1.5, 109 places); -m 49% (null 47%, z +0.5, 45 places); -d 59% (null 56%, z +1.3, 125 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 35% (null 31%, z +3.7, 697 places); -n 38% (null 30%, z +6.3, 602 places); -l 16% (null 26%, z -7.9, 534 places); -r 29% (null 32%, z -1.5, 448 places); -s 15% (null 27%, z -1.6, 40 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 71% (null 64%, z +6.9, 914 places); -n 63% (null 60%, z +1.5, 523 places); -l 51% (null 60%, z -3.5, 319 places); -r 50% (null 58%, z -5.3, 412 places); -s 49% (null 47%, z +0.4, 51 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 87% (null 87%, z +0.7, 1557 places); -n 84% (null 86%, z -0.7, 77 places); -l 83% (null 87%, z -1.3, 119 places); -r 87% (null 87%, z +0.0, 63 places)
+ hand 3
+  next word any, share with a tall glyph after a word ending in: -y 67% (null 64%, z +8.3, 4272 places); -n 53% (null 50%, z +4.9, 2113 places); -l 49% (null 54%, z -6.1, 1528 places); -r 42% (null 42%, z -0.8, 1662 places); -s 28% (null 36%, z -3.9, 248 places); -o 41% (null 44%, z -2.1, 338 places); -m 40% (null 46%, z -1.5, 78 places); -d 55% (null 52%, z +1.1, 163 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 34% (null 29%, z +4.1, 774 places); -n 35% (null 30%, z +3.9, 845 places); -l 16% (null 26%, z -6.5, 470 places); -r 23% (null 27%, z -2.5, 429 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 84% (null 77%, z +6.0, 934 places); -n 78% (null 77%, z +1.3, 688 places); -l 70% (null 76%, z -3.1, 305 places); -r 76% (null 76%, z +0.3, 474 places); -s 49% (null 72%, z -4.1, 67 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 90% (null 89%, z +1.4, 1335 places); -n 89% (null 89%, z -0.3, 177 places); -l 90% (null 91%, z -1.0, 153 places); -r 93% (null 87%, z +1.8, 94 places); -d 88% (null 86%, z +0.3, 40 places)
+
+how deep the seam reaches (scripts/seam_depth.py), careful, spaces as they are
+ hand 1
+  next word any, share with a tall glyph after a word ending in: -y 53% (null 50%, z +10.3, 3014 places); -n 46% (null 43%, z +5.0, 1353 places); -l 28% (null 30%, z -4.6, 2187 places); -r 32% (null 34%, z -3.0, 1736 places); -s 30% (null 34%, z -4.1, 484 places); -o 40% (null 41%, z -1.6, 890 places); -m 40% (null 36%, z +1.6, 139 places); -d 15% (null 19%, z -3.3, 305 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 26% (null 21%, z +6.0, 700 places); -n 27% (null 22%, z +3.6, 426 places); -l 13% (null 16%, z -2.8, 703 places); -r 16% (null 17%, z -1.3, 685 places); -s 16% (null 19%, z -1.7, 162 places); -o 19% (null 22%, z -1.3, 140 places); -m 13% (null 14%, z -0.4, 45 places); -d 13% (null 21%, z -1.8, 61 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 78% (null 66%, z +7.1, 399 places); -n 64% (null 57%, z +2.9, 233 places); -l 48% (null 54%, z -4.4, 361 places); -r 46% (null 51%, z -2.6, 363 places); -s 38% (null 47%, z -3.3, 132 places); -o 44% (null 51%, z -1.1, 45 places); -d 25% (null 45%, z -4.2, 44 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 88% (null 86%, z +2.2, 405 places); -n 84% (null 84%, z -0.2, 124 places); -l 78% (null 79%, z -0.7, 118 places); -r 79% (null 80%, z -0.2, 78 places); -o 82% (null 86%, z -1.3, 45 places)
+ hand 2
+  next word any, share with a tall glyph after a word ending in: -y 55% (null 52%, z +10.7, 4809 places); -n 43% (null 37%, z +9.6, 1476 places); -l 33% (null 39%, z -13.9, 2657 places); -r 26% (null 28%, z -3.7, 1642 places); -s 23% (null 24%, z -0.4, 270 places); -o 36% (null 38%, z -1.3, 171 places); -m 43% (null 39%, z +1.1, 49 places); -d 23% (null 25%, z -1.4, 296 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 31% (null 24%, z +5.6, 704 places); -n 35% (null 24%, z +8.5, 602 places); -l 9% (null 20%, z -10.8, 977 places); -r 23% (null 24%, z -0.7, 511 places); -s 20% (null 21%, z -0.1, 44 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 64% (null 53%, z +11.3, 917 places); -n 51% (null 47%, z +2.3, 528 places); -l 27% (null 39%, z -7.7, 486 places); -r 33% (null 42%, z -5.4, 495 places); -s 44% (null 47%, z -0.7, 77 places); -d 35% (null 47%, z -2.3, 52 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 86% (null 86%, z +0.4, 1559 places); -n 81% (null 83%, z -0.7, 77 places); -l 82% (null 83%, z -0.2, 120 places); -r 87% (null 85%, z +0.6, 63 places)
+ hand 3
+  next word any, share with a tall glyph after a word ending in: -y 59% (null 56%, z +11.8, 4373 places); -n 48% (null 43%, z +8.8, 2134 places); -l 43% (null 48%, z -15.7, 2829 places); -r 30% (null 31%, z -2.7, 2086 places); -s 23% (null 29%, z -3.8, 290 places); -o 32% (null 33%, z -2.3, 541 places); -m 34% (null 38%, z -1.1, 86 places); -d 16% (null 17%, z -0.6, 510 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 27% (null 22%, z +4.5, 797 places); -n 32% (null 24%, z +6.4, 847 places); -l 8% (null 18%, z -10.5, 800 places); -r 18% (null 20%, z -1.4, 466 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 80% (null 70%, z +11.7, 940 places); -n 73% (null 65%, z +8.6, 695 places); -l 47% (null 61%, z -10.9, 459 places); -r 56% (null 62%, z -3.8, 580 places); -s 45% (null 60%, z -3.9, 84 places); -d 39% (null 54%, z -2.6, 61 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 90% (null 89%, z +2.2, 1337 places); -n 89% (null 89%, z -0.2, 177 places); -l 89% (null 89%, z -0.3, 153 places); -r 91% (null 88%, z +1.3, 94 places); -d 88% (null 87%, z +0.0, 40 places)
+
+how deep the seam reaches (scripts/seam_depth.py), loose, spaces as they are
+ hand 1
+  next word any, share with a tall glyph after a word ending in: -y 49% (null 47%, z +6.5, 2932 places); -n 42% (null 40%, z +4.2, 1350 places); -l 26% (null 27%, z -3.9, 2190 places); -r 28% (null 30%, z -4.9, 1739 places); -s 27% (null 31%, z -4.4, 463 places); -o 30% (null 29%, z +0.5, 899 places); -m 37% (null 33%, z +2.1, 142 places); -d 22% (null 25%, z -2.4, 271 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 12% (null 10%, z +3.0, 679 places); -n 15% (null 11%, z +5.1, 426 places); -l 5% (null 7%, z -1.8, 703 places); -r 6% (null 8%, z -2.9, 682 places); -s 3% (null 6%, z -1.5, 157 places); -o 11% (null 10%, z +0.0, 114 places); -m 9% (null 8%, z +0.1, 46 places); -d 6% (null 11%, z -1.6, 54 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 77% (null 67%, z +4.9, 395 places); -n 64% (null 60%, z +1.5, 232 places); -l 48% (null 56%, z -3.3, 356 places); -r 46% (null 53%, z -4.6, 360 places); -s 42% (null 51%, z -3.4, 125 places); -o 52% (null 56%, z -0.5, 40 places); -d 31% (null 49%, z -3.4, 45 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 85% (null 84%, z +1.3, 405 places); -n 81% (null 81%, z +0.3, 124 places); -l 76% (null 74%, z +0.7, 119 places); -r 76% (null 76%, z -0.3, 78 places); -o 70% (null 74%, z -1.6, 50 places)
+ hand 2
+  next word any, share with a tall glyph after a word ending in: -y 53% (null 50%, z +13.7, 4749 places); -n 36% (null 32%, z +4.8, 1476 places); -l 33% (null 37%, z -12.4, 2672 places); -r 21% (null 25%, z -5.3, 1620 places); -s 16% (null 19%, z -2.3, 240 places); -o 22% (null 24%, z -1.1, 205 places); -m 44% (null 41%, z +0.7, 48 places); -d 38% (null 36%, z +1.5, 237 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 17% (null 12%, z +4.3, 697 places); -n 18% (null 11%, z +7.7, 603 places); -l 5% (null 11%, z -9.7, 968 places); -r 10% (null 12%, z -1.9, 505 places); -s 5% (null 11%, z -1.2, 40 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 63% (null 53%, z +12.3, 917 places); -n 51% (null 48%, z +1.9, 528 places); -l 28% (null 39%, z -8.6, 476 places); -r 33% (null 43%, z -6.5, 486 places); -s 34% (null 42%, z -1.8, 59 places); -d 49% (null 56%, z -1.3, 41 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 85% (null 85%, z +0.6, 1561 places); -n 79% (null 82%, z -1.1, 77 places); -l 82% (null 83%, z -0.4, 120 places); -r 84% (null 81%, z +1.1, 63 places)
+ hand 3
+  next word any, share with a tall glyph after a word ending in: -y 57% (null 54%, z +8.5, 4309 places); -n 42% (null 38%, z +8.2, 2134 places); -l 43% (null 48%, z -11.5, 2848 places); -r 27% (null 29%, z -2.8, 2045 places); -s 22% (null 27%, z -3.0, 274 places); -o 22% (null 22%, z -1.3, 561 places); -m 28% (null 32%, z -1.7, 87 places); -d 22% (null 21%, z +0.6, 405 places)
+  next word begins with ch, share with a tall glyph after a word ending in: -y 13% (null 10%, z +4.2, 775 places); -n 17% (null 12%, z +7.0, 846 places); -l 4% (null 10%, z -9.3, 792 places); -r 9% (null 9%, z -0.3, 465 places)
+  next word begins with o, share with a tall glyph after a word ending in: -y 79% (null 71%, z +8.1, 937 places); -n 72% (null 65%, z +6.5, 694 places); -l 48% (null 63%, z -10.6, 447 places); -r 58% (null 64%, z -4.2, 559 places); -s 44% (null 58%, z -3.0, 78 places); -d 52% (null 56%, z -1.0, 46 places)
+  next word begins with q, share with a tall glyph after a word ending in: -y 89% (null 88%, z +1.6, 1339 places); -n 88% (null 87%, z +0.2, 177 places); -l 88% (null 90%, z -0.8, 153 places); -r 90% (null 89%, z +0.5, 94 places); -d 88% (null 86%, z +0.3, 40 places)
