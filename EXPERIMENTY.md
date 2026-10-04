@@ -732,7 +732,7 @@ Pro každé místo v řádku (první, druhé, třetí, uvnitř, třetí od konce
 
 - **Poslední slovo řádku:** psané jednou v 16,1 / 11,4 / 18,9 % případů (uvnitř 7,6 / 3,7 / 6,3 %) a slité v 18 / 34 / 38 % (uvnitř 9 / 15 / 18 %).
 - **Druhé slovo řádku** má začátek ve 33 / 48 / 37 % případů, slovo uvnitř ve 48 / 56 / 49 %. Ze švu by vyšlo 47 / 55 / 47 %, šev to tedy není.
-- **Jen u ruky 2 záleží na prvním slově:** za prvním slovem se začátkem má druhé začátek ve 43,7 %, za prvním bez začátku v 56,6 % (−3,7 odchylky; na řádcích bez slitých slov −5,2). U rukou 1 a 3 je druhé slovo chudé vždy.
+- **U ruky 2 záleží na prvním slově:** za prvním slovem se začátkem má druhé začátek ve 43,7 %, za prvním bez začátku v 56,6 % (−3,7 odchylky; na řádcích bez slitých slov −5,2). U rukou 1 a 3 je druhé slovo chudé vždy. Podle recenze se ale proti zvyku ruky uvnitř řádku okraj posouvá u všech tří rukou stejně (o −6,2 / −7,3 / −5,6 bodu); zvláštní na ruce 2 je jen znaménko jejího zvyku.
 - **Kontrola:** posun o 11 až 18 bodů na jednom místě test vidí (5 až 16 odchylek), posun o 4 až 5 bodů ne.
 
 **Soubory:** `scripts/line_unit.py place`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`, FAKTA A26, A27
@@ -740,7 +740,9 @@ Pro každé místo v řádku (první, druhé, třetí, uvnitř, třetí od konce
 ### Dělá se na konci řádku se slovem něco jako na začátku?
 Dvojče pravidla pro znak navíc: konec slova je označený, když jím poslední slovo řádku končí aspoň 1,5krát častěji než slovo před koncem. U takového slova se poslední znak sejme nebo zamění, když výsledek stojí před koncem řádků aspoň pětkrát a desetkrát častěji než slovo, jak je psáno; třetí druh doplňuje koncovku (zkrácené slovo). Plané zásahy: totéž na předposledním slově. Kontrola: nalezené změny zasazené obráceně na předposlední slova.
 
-**Výsledek:** **na konci řádku se poslední znak přidává nebo zaměňuje; zkrácení vidět není. Přebytek slov psaných jednou tím nezmizí.**
+**Výsledek:** **na konci řádku stojí víc slov s určitými konci (`am`, `m`, `ry`, `ly`); že se tam znak přidává nebo zaměňuje, je čtení, které test neprokázal. Zkrácení vidět není. Přebytek slov psaných jednou nezmizí.**
+
+[Recenze](docs/pozorovani/recenze_2026-10-05_a.md) ukázala, že tabulka níž neměří to, co jsem z ní četla. Konce se vybírají jako častější u posledního slova a pravidlo smí zasáhnout jen je; označený konec má 30,8 % posledních slov a 8,6 % předposledních. Slovo s takovým koncem je přitom „opravitelné“ skoro stejně často na konci řádku jako jinde (`m`: 48 % u posledního slova, 56 % u předposledního, 42 % uvnitř). Jistý fakt je tedy jen to, že na konci řádku je těch konců třikrát až čtyřikrát víc. Se stejnou referencí pro obě místa vychází planých zásahů 4,4 %, ne 3,5 %.
 
 | zásah | poslední slovo | předposlední slovo (plané zásahy) | příklady |
 |---|---|---|---|
@@ -1974,7 +1976,7 @@ Počet měr v rozsahu je hrubé číslo: míry nejsou nezávislé (šev se měř
 | klíč: zisk párování | 0 | do 0,041 | do 0,104 | zasazené pootočení 3,4 až 5,2 |
 
 - **Hesla:** na celém rozděleném textu test nemá sílu. I šifra, jejíž slova se před zápisem zamíchala, dá po řezu návaznost jader 0,065 (opatrně) a 0,138 (volně), protože řez dělá z jednoho slova dvojici sousedních jader. Mezi plnými slovy vychází totéž co před řezem.
-- **Klíč po arších:** vyměňují se `al`, `am`, `ar`, `ol`, `or`, `aiin`, tedy koncovky s téměř stejným profilem, které řez zároveň odřezává jako samostatná slova. U volného řezu je to u rukou 2 a 3 nad zamíchanými sadami (+4,7 a +7,9 odchylky), zisk je ale nejvýš třicetina toho, co dá zasazený klíč. Nejspíš jde o oblibu kusů; kontrola, která by prohodila jen dvě podobné koncovky, chybí.
+- **Klíč po arších:** vyměňují se `al`, `am`, `ar`, `ol`, `or`, `aiin`, tedy koncovky s téměř stejným profilem, které řez zároveň odřezává jako samostatná slova. U volného řezu je to u rukou 2 a 3 nad zamíchanými sadami (+4,7 a +7,9 odchylky), zisk je ale nejvýš třicetina toho, co dá zasazený klíč. [Recenze](docs/pozorovani/recenze_2026-10-05_a.md): ta nula míchá řádky, kdežto strany obliby jsou celé stránky. Proti náhodným půlkám z celých stránek drží jen ruka 2; u ruky 3 vyjde stejně vysoko 2 % půlek (asi +3,4 místo +7,9) a u stránek bez kreseb 1 % (asi +3,8 místo +10,7). Nejspíš jde o oblibu kusů; kontrola, která by prohodila jen dvě podobné koncovky, chybí.
 - **Stránky bez kreseb, ruka 3:** po řezu +10,7 a +8,5 odchylky, přesouvá se `al` ↔ `am`.
 - **Přeskládání:** polovinu nárůstu vazby u sousedů dělá řez sám; bez odříznutých kusů je křivka stejná jako na psaném textu. Svislá vazba vzrostla z 20 na 40 tisícin bitu; nula tam nedrží místo slova v řádku a zvlášť se to nerozebíralo.
 
@@ -2564,7 +2566,7 @@ Mezi „obecná slova“ a „klíč podle stránky“ oči nerozhodnou; obě č
 ### Jsou popisky jména věcí zapsaná klíčem podle stránky?
 Námět RemoteFox: stejná věc má na každé stránce jiný popisek a existuje pravidlo, které popisek stránky A převede na popisek stránky B. Pět zkoušek, každá proti zamíchání a se zasazeným klíčem (pevný seznam třiceti věcí napsaný na každou stránku zodiaku klíčem stránky nad osmi koncovkami, jednou jako permutace, jednou jako krok po kruhu; drží se ho 100, 70, 50 nebo 25 % popisků) a s opačnou kontrolou (popisky složené náhodně z obliby stránky).
 
-**Výsledek:** **v silné podobě neplatí; ve slabších test nemá sílu. Žádná z pěti zkoušek pravidlo nenašla.**
+**Výsledek:** **v silné podobě neplatí; ve slabších test nemá sílu. Žádná z pěti zkoušek pravidlo nenašla.** ([Recenze](docs/pozorovani/recenze_2026-10-05_a.md) opravila tři věty níž; jsou označené.)
 
 | zkouška | rukopis (odchylka od zamíchaného) | zasazený klíč | pozorování |
 |---|---|---|---|
@@ -2574,10 +2576,10 @@ Námět RemoteFox: stejná věc má na každé stránce jiný popisek a existuje
 | totéž, všech 43 stránek: koncovka / začátek / vysoký znak | −2,5 / −6,1 / −2,5 | | 903 dvojic stránek |
 | 40 párů „táž rostlina ve farmacii a v herbáři“, průměrné pořadí vlastní stránky | 0,50; s volnou koncovkou 0,51 | 10 pravých párů ze 40 najde v 98 %, 5 ve 22 % | |
 
-- **Stránky sdílejí celá slova, ne slova s vyměněnou částí:** stejných slov mezi dvojicemi stránek je 367 proti 300 při rozdání; záměna části nevysvětlí nic navíc.
-- **Sdílí se spíš míň než náhodou:** 377 sdílení proti 433 ± 16 při rozdání. Stránky, které popisek sdílejí, nemají společného nic kromě oddílu.
-- **Sdílené popisky jsou běžná slova textu:** medián 14 výskytů v textu a jen 8 % v textu není. Popisky, které stojí na jediné stránce, mají medián 0 a 60 % jich v textu není. To podporuje čtení „obecná slova“ u sdílených popisků.
-- **Oblibu koncovek své stránky nosí popisky slabě:** korelace +0,13 proti +0,34 u slov vytažených z textu stránky; jen v lázních stejně jako text (+0,29 proti +0,33), v zodiaku vůbec (−0,08 proti +0,31). Čtení „popisek je jen slovo v oblibě stránky“ tím zesláblo.
+- **Stránky sdílejí celá slova, ne slova s vyměněnou částí:** stejných slov mezi dvojicemi stránek je 367 proti 300 při rozdání; záměna části nevysvětlí nic navíc. Záporné odchylky v tabulce (až −6,1) jsou zčásti vlastnost míry: mezi dvojicemi nestejných slov vychází −0,8 až −2,0. Zasazený klíč je jen nad koncovkami v zodiaku; pro začátek, vysoký znak a ostatní oddíly kontrola není, tam je výsledek jen slabý.
+- **Popisek se opakuje hlavně uvnitř své stránky** (opraveno recenzí): na téže stránce se slovo jako popisek vrací 35krát proti 17,6 ± 3,8 při rozdání (+4,6 odchylky). Původní věta „mezi stránkami se sdílí míň než náhodou (377 proti 433)“ byla vlastnost nuly, ne rukopisu. Stránky, které popisek sdílejí, nemají společného nic kromě oddílu.
+- **Sdílené popisky jsou běžná slova textu:** medián 14 výskytů v textu a jen 8 % v textu není. Popisky, které stojí na jediné stránce, mají medián 0 a 60 % jich v textu není. Mezi čteními to ale nerozhoduje: slovo, které stojí na víc stránkách, je častější už výběrem.
+- **Oblibu koncovek své stránky nosí popisky slabě:** korelace +0,13 proti +0,34 u slov vytažených z textu stránky; jen v lázních stejně jako text (+0,29 proti +0,33), v zodiaku vůbec (−0,08 proti +0,31). Polovinu toho rozdílu dělá druh slova: slova na `ok-` a `ot-` vytažená z textu mají +0,20, popisky +0,11. Že by čtení „popisek je jen slovo v oblibě stránky“ zesláblo, podložené není.
 
 Test nevidí: klíč nad celým slovem (všechny zkoušky kromě první potřebují, aby z popisku něco zůstalo stát), jiný seznam věcí na každé stránce zodiaku, klíč nad jádry (79 % jader stojí mezi popisky své stránky jednou), klíč, kterého se drží míň než polovina popisků, a prstence zodiaku začínající každý jinde. Míra z H17 na popiscích sílu nemá. Nezávislou recenzí neprošlo.
 

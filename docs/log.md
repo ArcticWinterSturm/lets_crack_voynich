@@ -3259,3 +3259,15 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - okraj řádku u stroje: začátek nebo vysoký znak u 53 % prvních slov proti 62 % vnitřních; rukopis 88 % proti 59 %.
 - předpovědi v hlavičce skriptu, dvě nevyšly (kotouč celých slov šev nedá; první slovo řádku má začátek méně často).
 - → šev a jeho přetržení na konci řádku padají z postupu samy, když stav mění začátek slova; pořadí řeči, slova psaná jednou a obliba archu ne.
+
+### Nezávislá recenze tří nočních výsledků (`docs/pozorovani/recenze_2026-10-05_a.md`; recenzoval subagent, čísla „přepočet“ jsou z jeho malých výpočtů, ne z výpisů)
+- popisky, sdílení mezi stránkami 377 proti 433 ± 16: vlastnost nuly (rozdává i opakování uvnitř stránky); nula, která nechá slova stránky různá, dá 377,0 ± 0,0. Uvnitř stránky se popisek opakuje 35× proti 17,6 ± 3,8 (+4,6), uvnitř oddílu 23,2 ± 3,6 (+3,3).
+- popisky, záměna části slova −1,6 až −6,1: mezi nestejnými dvojicemi −0,8 až −2,0; zasazená kontrola jen pro koncovky v zodiaku.
+- popisky, obliba stránky: popisky +0,106, slova `ok-`/`ot-` z textu +0,200 ± 0,028, libovolná slova +0,310; popisků na `ok-`/`ot-` je 38 %.
+- zodiak, zasazený klíč při 70 %: pět opakování +7,4 až +14,1 (permutace +8,4 až +15,8), při 60 % +2,0 až +8,2; původní „+2,1“ bylo jedno nešťastné losování.
+- konec řádku: označený konec má 30,8 % posledních slov a 8,6 % předposledních; „opravitelné“ poslední / předposlední / uvnitř: `m` 48 / 56 / 42 %, `ly` 80 / 72 / 59 %, `ry` 78 / 90 / 54 %; plané zásahy se společnou referencí 4,4 % místo 3,5 %; kontrola konce se znovu neučí a měří vratnost, ne nalezení.
+- druhé slovo řádku: okraj proti zvyku ruky −6,2 / −7,3 / −5,6 bodu u rukou 1 / 2 / 3; závislost u ruky 2 přežije míchání uvnitř stránky (−3,8; bez slitých −5,1).
+- vnitřek řádku na místech 4 až n−3: 30 čísel, největší +2,9.
+- klíč po arších po řezu proti 200 náhodným půlkám z celých stránek: volný řez ruka 2 drží (0 z 200), ruka 3 2 % (asi +3,4 místo +7,9), stránky bez kreseb ruka 3 1 % (asi +3,8 místo +10,7 a +4,9 místo +8,5).
+- obstálo: zarovnání v zodiaku a jeho nula; opačná kontrola; vnitřek řádku prázdný; sejmuté `y` stojí ve všech 198 případech za `l` (113) nebo `r` (85); přebytek slov psaných jednou; čtení mřížky −1,2 až +1,0; že se rozdělený text opravdu četl.
+- → žádný ze tří hlavních závěrů nepadá; opraveny dvě věty (sdílení popisků, co měří pravidlo konce řádku) a čtyři zeslabeny.
