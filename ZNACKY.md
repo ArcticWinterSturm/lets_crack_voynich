@@ -109,7 +109,7 @@ V tomhle pořadí:
 
 ## Podklady
 
-- **Rozbory:** `docs/pozorovani/rada_znacek.md` (tři místa, srovnání tvarů a pořadí), `docs/pozorovani/f57v_kotouc.md` (úhly, zarovnání prstenců, čtvrtiny), `docs/pozorovani/skeny_dluhy.md` (sken f49v v plném rozlišení, číslice, stupnice v kresbách), `docs/pozorovani/cisla.md` (tvary znaků), `docs/pozorovani/znacky_nastaveni.md` a `docs/pozorovani/okraje_skenu.md` (hledání dalších míst).
+- **Rozbory:** `docs/pozorovani/rada_znacek.md` (tři místa, srovnání tvarů a pořadí), `docs/pozorovani/f57v_kotouc.md` (úhly, zarovnání prstenců, čtvrtiny), `docs/pozorovani/skeny_dluhy.md` (sken f49v v plném rozlišení, číslice, stupnice v kresbách), `docs/pozorovani/cisla.md` (tvary znaků), `docs/pozorovani/znacky_nastaveni.md` a `docs/pozorovani/okraje_skenu.md` (hledání dalších míst), `docs/pozorovani/ocima_kontroly.md` (sloupec na f66r prohlédnutý na skenu, oddíl 2).
 - **Stroje podle f57v:** `docs/hypotezy_agenti/mechanismus.md`, stroje F1 až F3 a testy T5, T6.
 - **Skripty:** `scripts/column_f49v.py`, `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `scripts/margin_key.py`, `scripts/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/glossary_f66r.py`, `scripts/line_initials.py`; test T6 je v `scripts/todo_mechanism.py`.
 - **Data:** `data/f57v_prstence.tsv` (každé slovo a znak čtyř prstenců s úhlem), `data/f57v_polozky.tsv` (skupiny znaků se slovem za nimi), `data/corpus/tokens.tsv` (sloupec `letter`: oddělený znak řádku a odstavce).
