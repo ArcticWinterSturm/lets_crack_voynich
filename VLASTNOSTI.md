@@ -85,6 +85,10 @@ Co z toho plyne, je výklad, ne měření. Jazyk o koncích řádků neví, tak�
 
 **[Začátek řádku se vyhýbá začátku řádku nad sebou](EXPERIMENTY.md#opisoval-pisar-z-radku-nad-sebou).** Stejným znakem pod sebou řádky skoro nezačínají (v A 5,5 % místo 14 %), po řádku na `o` často přijde řádek na `q`. Platí to jen o jeden řádek; ob řádek už nic. Týká se to prvních znaků všech řádků, tedy hlavně obyčejných začátků slov; u znaků přidaných navíc vyhýbání není (A23). (E12)
 
+**Okraje řádku jsou zvláštní, vnitřek ne.** Co místo v řádku říká o začátku, jádru a koncovce slova, je skoro celé na prvním a posledním slově; bez nich zbyde kolem setiny bitu. Poslední slovo řádku je psané jednou dvakrát až třikrát častěji než slovo uvnitř a slité dvakrát častěji. Druhé slovo řádku má začátků míň než slovo uvnitř (33 / 48 / 37 % proti 48 / 56 / 49 % u rukou 1 / 2 / 3). ([zápis](EXPERIMENTY.md#co-rika-misto-slova-v-radku-o-slove), A26, A27)
+
+**Na konci řádku se poslední znak slova přidává nebo zaměňuje.** U 15,7 % posledních slov řádku pravidlo najde znak, který tam jinde nestojí; u předposledních slov u 3,5 %. Buď je přidané `y` (`oly` místo `ol`, `ary` místo `ar`), nebo `m` stojí místo `r` nebo `l` (`okam`). Zkrácení slova na konci řádku vidět není. Přebytek slov psaných jednou na konci řádku tím nezmizí; z větší části jsou to slepence. ([zápis](EXPERIMENTY.md#dela-se-na-konci-radku-se-slovem-neco-jako-na-zacatku), A28, A29)
+
 **[Na konci řádku stojí](EXPERIMENTY.md#am-a-g-na-konci-radku) `-m`.** Koncovka `-am` je na konci řádku v 15–20 % slov, uprostřed skoro nikdy. (E4)
 
 **[První řádek odstavce je zdobený](EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** První slovo odstavce začíná vysokým znakem (`p` 45 %, `t` 23 %), a `p` a `f` se hromadí v celém prvním řádku, i uvnitř slov. Pod zdobeným znakem je běžné slovo: stejné pravidlo sejme znak u 45,5 % prvních slov odstavce (`p` 182krát, `t` 94krát, `k` 34krát, `f` 14krát). (E5, E13, A21)

@@ -719,6 +719,55 @@ Zbývá desetina řádků, které začínají holým `ch` nebo `sh`. Jestli jsou
 
 **Soubory:** `scripts/line_start.py`, `data/line_start_run.txt`, FAKTA A25
 
+### Co říká místo slova v řádku o slově?
+Pro každé místo v řádku (první, druhé, třetí, uvnitř, třetí od konce, předposlední, poslední; řádky aspoň šesti slov, bez prvních řádků odstavců) se měřil podíl slov se začátkem, délka, podíl slov psaných jednou a slitých, a co místo říká o začátku, jádru a koncovce. Nula: slova zamíchaná uvnitř řádku. Čtyři korpusy, ruce 1, 2, 3. Kontrola: slovo se začátkem přesunuté na třetí místo v desetině až šesti desetinách řádků.
+
+**Výsledek:** **zvláštní jsou okraje řádku, vnitřek skoro ne.**
+
+| co místo říká (bity nad zamíchaným, ruce 1 / 2 / 3) | všechna místa | bez prvního a posledního slova |
+|---|---|---|
+| o začátku slova | 0,044 / 0,024 / 0,064 | 0,017 / 0,006 / 0,006 |
+| o jádru | 0,067 / 0,067 / 0,089 | 0,016 / 0,008 / 0,023 |
+| o koncovce | 0,064 / 0,060 / 0,090 | 0,007 / 0,006 / 0,016 |
+
+- **Poslední slovo řádku:** psané jednou v 16,1 / 11,4 / 18,9 % případů (uvnitř 7,6 / 3,7 / 6,3 %) a slité v 18 / 34 / 38 % (uvnitř 9 / 15 / 18 %).
+- **Druhé slovo řádku** má začátek ve 33 / 48 / 37 % případů, slovo uvnitř ve 48 / 56 / 49 %. Ze švu by vyšlo 47 / 55 / 47 %, šev to tedy není.
+- **Jen u ruky 2 záleží na prvním slově:** za prvním slovem se začátkem má druhé začátek ve 43,7 %, za prvním bez začátku v 56,6 % (−3,7 odchylky; na řádcích bez slitých slov −5,2). U rukou 1 a 3 je druhé slovo chudé vždy.
+- **Kontrola:** posun o 11 až 18 bodů na jednom místě test vidí (5 až 16 odchylek), posun o 4 až 5 bodů ne.
+
+**Soubory:** `scripts/line_unit.py place`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`, FAKTA A26, A27
+
+### Dělá se na konci řádku se slovem něco jako na začátku?
+Dvojče pravidla pro znak navíc: konec slova je označený, když jím poslední slovo řádku končí aspoň 1,5krát častěji než slovo před koncem. U takového slova se poslední znak sejme nebo zamění, když výsledek stojí před koncem řádků aspoň pětkrát a desetkrát častěji než slovo, jak je psáno; třetí druh doplňuje koncovku (zkrácené slovo). Plané zásahy: totéž na předposledním slově. Kontrola: nalezené změny zasazené obráceně na předposlední slova.
+
+**Výsledek:** **na konci řádku se poslední znak přidává nebo zaměňuje; zkrácení vidět není. Přebytek slov psaných jednou tím nezmizí.**
+
+| zásah | poslední slovo | předposlední slovo (plané zásahy) | příklady |
+|---|---|---|---|
+| sejmutí znaku | 7,6 % | 1,4 % | `oly` → `ol` 39krát, `ary` → `ar` 16krát |
+| záměna znaku | 8,9 % | 1,4 % | `m` → `r` 146krát, `m` → `l` 115krát |
+| doplnění koncovky | 1,3 % | 1,4 % | |
+| vše | 15,7 % | 3,5 % | |
+
+- **Označené konce:** `am` 20krát častěji, `m` 18krát, `ry` a `im` 12krát, `om` 10krát, `ly` 5krát.
+- **Kontrola:** zasazené sejmutí pravidlo vrátí v 69 % (u běžných slov v 91 %). Záměnu pozná v 52 % a správné slovo vrátí ve 32 %, protože `okam` jde číst jako `okal` i `okar`. Jako vrstva korpusu se proto hodí sejmutí `y` a jen označení `m`.
+- **Slova psaná jednou, poslední slovo proti slovu uvnitř:** 17,3 proti 7,1 % (18,5 odchylky). Po pravidlu 15,9 %, po opatrném řezu 8,4 proti 3,8 %, po volném 6,7 proti 2,1 %. Délka slova nevysvětlí nic. Zbylá slova jsou z větší části slepence: 61 % jich opatrný řez dělí (uvnitř 40 %).
+
+Pravidlo nezasáhne u vzácných slov a neví, co `m` nahrazuje.
+
+**Soubory:** `scripts/line_unit.py end`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`, FAKTA A28, A29
+
+### Je signál testu mřížky po řezu něco víc než místo slova v řádku?
+Po rozdělení slitých slov dával test mřížky u rukou 2 a 3 signál vázaný na řádek (9 až 17 odchylek). Stejná statistika se změřila proti pěti nulám: zamíchaná celá stránka; slova rozdaná mezi stejná místa od začátku řádku; totéž a poslední slovo zůstává poslední; stejné místo a délka řádku napříč rukou; stejné místo a šev napříč rukou. Kontrola: rukopis sám přeskládaný mřížkou o devíti oknech ve čtvrtině, polovině a ve všech blocích.
+
+**Výsledek:** **signál je místo slova v řádku. Vyloučení mřížky tím ale nezesílilo.**
+
+- **Proti zamíchané stránce:** až +11,8 odchylky. **Proti nule, která drží místo od začátku řádku:** −0,3 až +5,3. **Když drží i to, jestli je slovo poslední:** −1,2 až +1,0. Zbytek signálu tedy dělalo poslední slovo řádku.
+- **Napříč rukou** (délka řádku, šev): −3,1 až +0,2.
+- **Kontrola je slabá:** proti nule držící místo je vidět jen mřížka přes všechny bloky (+2,6 až +5,4), ve čtvrtině a polovině bloků ne. Mřížka nad textem, kde slova na sebe nenavazují, nebyla tímhle testem dobře vidět ani dřív.
+
+**Soubory:** `scripts/line_unit.py grille`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`, FAKTA E23
+
 ## 6. Pořadí slov
 
 ### Otisk jazyka přes graf „co za čím následuje“

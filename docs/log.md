@@ -3232,3 +3232,17 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - H17, přesunuto koncovek, ruce 1 / 2 / 3: 0 / 0 / 0 → 2 / 5 / 2 (z −0,2 / +1,3 / −0,8) → 2 / 5 / 3 (z +0,8 / +4,7 / +7,9); zisk nejvýš 0,104, zasazené pootočení 3,4 až 5,2 (z +112 až +737); bez odříznutých kusů 0 / 0 / 3.
 - H17, stránky bez kreseb, ruka 3: z −0,0 → +10,7 → +8,5; bez kusů +3,9; přesouvá se `al` ↔ `am`.
 - → přeskládání a výplň drží; hesla drží jen mezi plnými slovy, s kusy test nemá sílu; klíč po arších jako přejmenování sady drží, ale po řezu si pár podobných koncovek mění místa.
+
+### Řádek jako jednotka: místo slova, konec řádku, kontrola k mřížce (`scripts/line_unit.py`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`; FAKTA A26 až A29, E23; spočítal subagent)
+- výpis je složený ze tří běhů téhož skriptu (`place`, `end`, `grille`); plný běh trvá asi 45 minut a jako celek ověřený není.
+- místo ~ část slova, očištěný korpus, ruce 1 / 2 / 3, bity nad slovy zamíchanými uvnitř řádku (60×): začátek 0,044 / 0,024 / 0,064, jádro 0,067 / 0,067 / 0,089, koncovka 0,064 / 0,060 / 0,090; bez prvního a posledního slova 0,017 / 0,006 / 0,006, 0,016 / 0,008 / 0,023, 0,007 / 0,006 / 0,016.
+- poslední slovo: jednou 16,1 / 11,4 / 18,9 % (uvnitř 7,6 / 3,7 / 6,3 %), slité 18 / 34 / 38 % (uvnitř 9 / 15 / 18 %).
+- druhé slovo se začátkem 33,2 / 48,4 / 37,1 %, uvnitř 48,3 / 56,4 / 49,0 %, předpověď ze švu 46,7 / 55,1 / 46,8 %; ruka 2: za prvním slovem se začátkem 43,7 %, bez něj 56,6 % (−3,7 odchylky; bez slitých slov 40,1 proti 59,8 %, −5,2); ruce 1 a 3 +1,2 a −0,4.
+- kontrola místa: posun o 4 až 5 bodů −1,2 až +5,6 odchylky, o 11 až 18 bodů 5 až 16, o 24 až 35 bodů 28 až 65.
+- konec řádku, označené konce: `am` 20×, `m` 18×, `ry` 12×, `im` 12×, `om` 10×, `ly` 5×, `ls` 5×, `an` 4×.
+- zásahy poslední / předposlední slovo, očištěný: sejmutí 7,6 / 1,4 % (198 z 295 je `y`), záměna 8,9 / 1,4 % (`m` → `r` 146, `m` → `l` 115), doplnění 1,3 / 1,4 %, vše 15,7 / 3,5 %; ostatní korpusy 16,7 / 3,3, 16,4 / 2,1, 17,7 / 3,4 %.
+- kontrola konce: sejmutí vráceno v 69 % (běžná slova 91 %); záměna zasáhne 52 %, správně vrátí 32 %.
+- slova psaná jednou, poslední / uvnitř: očištěný 17,3 / 7,1 % (18,5 odchylky), po pravidlu 15,9 %, horní mez bez prahů 14,1 %; opatrně 8,4 / 3,8 %, volně 6,7 / 2,1 %; 61 % zbylých opatrný řez dělí (uvnitř 40 %).
+- mřížka, bloky od druhého slova, N 8 až 12, rukopis v odchylkách nuly: zamíchaná stránka až +11,8; místo od začátku −0,3 až +5,3; a poslední slovo zůstává poslední −1,2 až +1,0; napříč rukou −3,1 až +0,2; bloky od prvního slova −2,4 až +1,1.
+- kontrola mřížky: rukopis přeskládaný mřížkou 9 oken ve všech blocích +3,2 / +5,4 / −0,1 (opatrně) a +2,6 / +4,0 / +3,7 (volně); čtvrtinu a polovinu bloků test nevidí.
+- → okraje řádku jsou zvláštní, vnitřek ne; na konci řádku se znak přidává nebo zaměňuje; signál mřížky po řezu byl místo slova v řádku.

@@ -1,0 +1,638 @@
+PLACE IN THE LINE: lines of at least 6 words, first lines of paragraphs left out, free variants merged
+bits = I(place; part) over the same lines with the words shuffled inside the line, 60 times (z in brackets)
+
+written, hand 1: 818 lines, 6926 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings    y    -   ol  ain   or   dy   ey  eey   ar
+  first               818     75.1%   13.0%   45%    82%   4.27 11.6% 11.5%               15%  20%   1%  18%  15%   6%  25%            13%  18%  13%  13%  17%   3%   5%   5%   4%
+  second              818     32.9%   43.5%   41%    84%   3.68  7.0%  9.5%                7%  14%   0%   8%   3%   1%  67%            15%  16%  16%  10%  14%   4%   5%   6%   4%
+  third               818     39.2%   36.1%   48%    86%   3.81  7.0% 10.8%               11%  14%   0%   9%   3%   2%  61%            20%  14%  19%  11%   9%   5%   7%   4%   2%
+  inside             2018     47.3%   30.0%   43%    84%   3.82  8.0%  9.4%               11%  16%   0%  14%   4%   2%  53%            17%  16%  16%  13%   8%   6%   6%   5%   3%
+  third from end      818     49.3%   26.9%   45%    84%   3.76  9.0% 10.9%                8%  16%   1%  17%   5%   2%  51%            18%  16%  15%  15%   7%   5%   5%   4%   3%
+  before last         818     47.7%   28.6%   43%    84%   3.80  7.9% 11.2%                6%  14%   0%  20%   4%   3%  52%            18%  16%  13%  17%   8%   6%   4%   3%   5%
+  last                818     57.2%   18.1%   37%    80%   3.91 19.4% 17.5%                5%  14%   0%  29%   5%   4%  43%            22%  20%   4%  19%   2%   7%   1%   0%   6%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0619 (  +66.6)        0.0315 (  +32.9)        0.0170 (  +19.0)
+  core                            0.0750 (  +20.4)        0.0599 (  +15.1)        0.0124 (   +3.0)
+  ending                          0.0638 (  +42.4)        0.0609 (  +43.0)        0.0070 (   +4.3)
+  length                          0.0102 (  +10.0)        0.0005 (   +0.5)       -0.0002 (   -0.2)
+  written once                    0.0096 (  +25.0)        0.0106 (  +28.3)       -0.0002 (   -0.6)
+  glued                           0.0031 (   +6.8)        0.0037 (   +7.9)       -0.0003 (   -0.6)
+  tall glyph                      0.0014 (   +2.8)        0.0015 (   +2.8)        0.0002 (   +0.3)
+  control: beginnings at the third place of a shuffled text raised from 48.5% to 52.9%: -0.0001 bits over the null without first and last (z -0.1)
+  control: beginnings at the third place of a shuffled text raised from 47.3% to 63.4%: 0.0097 bits over the null without first and last (z +9.4)
+  control: beginnings at the third place of a shuffled text raised from 50.5% to 77.3%: 0.0430 bits over the null without first and last (z +51.4)
+  second word: with a beginning 32.9%, a word inside the line 47.8%
+    foretold from the last glyph of the word before        46.4%
+    foretold from whether the word before has a beginning  50.9%
+    foretold from both                                     49.6%
+    inside the line: after a word with a beginning 53.6%, after a word without 42.9%
+    lines whose first two words are not glued (not pieces of a glued word): 659, second with a beginning 32.8%
+    first word has a beginning, all lines                  614 lines, second with a beginning 34.4%; otherwise  204 lines, 28.4%; difference +5.9% (z +1.6 against second words dealt to other lines)
+    first word has a beginning, not glued                  508 lines, second with a beginning 34.3%; otherwise  151 lines, 27.8%; difference +6.4% (z +1.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     178 lines, second with a beginning 36.0%; otherwise  640 lines, 32.0%; difference +3.9% (z +1.0 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     146 lines, second with a beginning 37.7%; otherwise  513 lines, 31.4%; difference +6.3% (z +1.5 against second words dealt to other lines)
+
+written, hand 2: 913 lines, 8696 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings  edy  ain    y   ar   ey    -   al eedy   dy
+  first               913     73.8%    6.0%   46%    94%   4.74  9.0% 16.9%               22%   9%   0%  17%  12%  15%  26%            16%  19%   5%   8%   6%   6%   4%   6%   3%
+  second              913     48.3%   34.1%   44%    95%   4.20  3.4% 13.4%               21%  19%   1%   4%   3%   1%  52%            16%  13%  10%   8%   9%   5%   4%   7%   4%
+  third               913     54.5%   28.9%   53%    95%   4.46  4.7% 15.3%               24%  20%   1%   5%   3%   1%  45%            16%  15%  11%   6%   8%   5%   6%   8%   5%
+  inside             3218     55.5%   26.5%   49%    94%   4.18  4.2% 14.9%               19%  23%   1%   7%   3%   2%  44%            15%  15%  12%   8%   7%   6%   6%   4%   6%
+  third from end      913     59.8%   22.3%   54%    94%   4.31  4.9% 15.6%               21%  26%   1%   7%   4%   2%  40%            16%  15%  12%  10%   6%   6%   6%   6%   4%
+  before last         913     54.4%   24.3%   54%    96%   4.35  4.3% 18.0%               19%  23%   0%   8%   2%   2%  46%            16%  17%  12%  10%   5%   4%   6%   7%   5%
+  last                913     58.8%   12.7%   36%    91%   4.07 12.4% 33.3%               12%  29%   0%  12%   3%   3%  41%             8%  11%  22%   4%   3%   9%   5%   2%   7%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0612 (  +74.8)        0.0126 (  +14.2)        0.0054 (   +6.0)
+  core                            0.0758 (  +32.3)        0.0599 (  +25.8)        0.0083 (   +3.3)
+  ending                          0.0661 (  +47.6)        0.0577 (  +41.1)        0.0061 (   +4.0)
+  length                          0.0162 (  +17.3)        0.0049 (   +5.0)        0.0020 (   +1.7)
+  written once                    0.0082 (  +23.4)        0.0075 (  +21.0)       -0.0001 (   -0.2)
+  glued                           0.0132 (  +44.6)        0.0147 (  +48.1)        0.0004 (   +1.5)
+  tall glyph                      0.0076 (  +20.2)        0.0083 (  +20.1)        0.0025 (   +5.7)
+  control: beginnings at the third place of a shuffled text raised from 55.8% to 59.4%: 0.0004 bits over the null without first and last (z +0.4)
+  control: beginnings at the third place of a shuffled text raised from 58.5% to 69.9%: 0.0073 bits over the null without first and last (z +8.1)
+  control: beginnings at the third place of a shuffled text raised from 58.5% to 80.0%: 0.0260 bits over the null without first and last (z +27.6)
+  second word: with a beginning 48.3%, a word inside the line 56.1%
+    foretold from the last glyph of the word before        54.8%
+    foretold from whether the word before has a beginning  55.1%
+    foretold from both                                     54.7%
+    inside the line: after a word with a beginning 53.7%, after a word without 59.1%
+    lines whose first two words are not glued (not pieces of a glued word): 656, second with a beginning 47.1%
+    first word has a beginning, all lines                  674 lines, second with a beginning 47.3%; otherwise  239 lines, 51.0%; difference -3.7% (z -1.0 against second words dealt to other lines)
+    first word has a beginning, not glued                  503 lines, second with a beginning 44.9%; otherwise  153 lines, 54.2%; difference -9.3% (z -2.0 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     244 lines, second with a beginning 54.9%; otherwise  669 lines, 45.9%; difference +9.0% (z +2.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     181 lines, second with a beginning 55.8%; otherwise  475 lines, 43.8%; difference +12.0% (z +2.7 against second words dealt to other lines)
+
+written, hand 3: 801 lines, 8231 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings  ain    -    y   ar  eey  edy   al   ey eedy
+  first               801     77.9%    7.7%   32%    89%   4.65 14.9% 19.1%                7%  16%   1%  21%  19%  15%  22%            28%  11%   7%   9%   8%   5%   3%   4%   3%
+  second              801     36.6%   39.2%   39%    88%   4.31  6.5% 18.6%               13%  19%   0%   2%   2%   0%  63%            19%  12%   6%   6%   9%   6%   6%  10%   5%
+  third               801     47.9%   29.1%   53%    94%   4.61  6.2% 19.5%               20%  20%   0%   4%   2%   0%  52%            21%   6%   9%   7%  13%   7%   6%   7%   5%
+  inside             3425     48.6%   26.7%   55%    93%   4.49  6.6% 18.3%               19%  24%   0%   3%   2%   0%  51%            20%   7%   7%   8%   8%   9%   8%   6%   6%
+  third from end      801     50.2%   23.7%   56%    92%   4.42  5.1% 20.8%               15%  29%   0%   3%   2%   1%  50%            20%   8%   8%  12%   6%   9%   8%   5%   4%
+  before last         801     47.7%   22.5%   55%    94%   4.37  6.6% 19.9%               13%  26%   0%   4%   2%   1%  52%            23%   6%   9%  11%   7%   8%   8%   3%   5%
+  last                801     45.7%   17.6%   42%    88%   4.41 20.8% 37.7%                9%  26%   0%   7%   2%   1%  54%            11%  12%  17%   4%   2%   5%   8%   1%   3%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.1139 ( +126.7)        0.0109 (  +11.6)        0.0062 (   +6.8)
+  core                            0.0911 (  +25.9)        0.0702 (  +19.1)        0.0225 (   +6.8)
+  ending                          0.0938 (  +88.6)        0.0913 (  +78.4)        0.0162 (  +12.9)
+  length                          0.0084 (  +10.0)        0.0030 (   +3.5)        0.0007 (   +0.7)
+  written once                    0.0164 (  +44.2)        0.0147 (  +41.1)       -0.0003 (   -0.8)
+  glued                           0.0113 (  +27.1)        0.0125 (  +29.8)       -0.0004 (   -0.8)
+  tall glyph                      0.0184 (  +61.1)        0.0096 (  +33.9)        0.0072 (  +24.4)
+  control: beginnings at the third place of a shuffled text raised from 51.2% to 56.4%: -0.0004 bits over the null without first and last (z -0.6)
+  control: beginnings at the third place of a shuffled text raised from 51.2% to 64.9%: 0.0091 bits over the null without first and last (z +10.9)
+  control: beginnings at the third place of a shuffled text raised from 51.1% to 77.8%: 0.0331 bits over the null without first and last (z +47.4)
+  second word: with a beginning 36.6%, a word inside the line 48.7%
+    foretold from the last glyph of the word before        46.5%
+    foretold from whether the word before has a beginning  49.9%
+    foretold from both                                     47.4%
+    inside the line: after a word with a beginning 50.8%, after a word without 46.8%
+    lines whose first two words are not glued (not pieces of a glued word): 531, second with a beginning 39.0%
+    first word has a beginning, all lines                  624 lines, second with a beginning 37.2%; otherwise  177 lines, 34.5%; difference +2.7% (z +0.7 against second words dealt to other lines)
+    first word has a beginning, not glued                  429 lines, second with a beginning 39.4%; otherwise  102 lines, 37.3%; difference +2.1% (z +0.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     183 lines, second with a beginning 40.4%; otherwise  618 lines, 35.4%; difference +5.0% (z +1.3 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     120 lines, second with a beginning 45.8%; otherwise  411 lines, 37.0%; difference +8.9% (z +1.9 against second words dealt to other lines)
+
+clean, hand 1: 797 lines, 6674 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings    y    -   ol  ain   or   dy   ey  eey   ar
+  first               797     64.9%   27.1%   41%    82%   4.03  9.0% 10.0%               15%  26%   1%  13%   7%   3%  35%            13%  18%  11%  14%  16%   3%   5%   5%   4%
+  second              797     33.2%   43.2%   41%    84%   3.66  6.5%  9.8%                7%  15%   0%   8%   3%   1%  67%            16%  16%  16%  10%  13%   5%   5%   6%   3%
+  third               797     39.5%   36.3%   47%    86%   3.80  6.3% 10.8%               11%  14%   0%   9%   3%   2%  60%            20%  14%  18%  12%   9%   5%   7%   4%   2%
+  inside             1892     47.6%   30.0%   42%    85%   3.80  7.6%  9.1%               11%  16%   0%  14%   4%   2%  52%            16%  15%  17%  12%   9%   6%   6%   5%   4%
+  third from end      797     50.1%   27.4%   43%    85%   3.74  7.8% 10.8%                8%  15%   1%  19%   5%   2%  50%            18%  15%  16%  16%   7%   6%   6%   4%   3%
+  before last         797     48.4%   28.5%   43%    84%   3.80  7.7% 11.7%                7%  16%   0%  19%   4%   3%  52%            17%  16%  13%  17%   9%   6%   4%   4%   5%
+  last                797     57.7%   18.4%   36%    84%   3.87 16.1% 17.6%                5%  15%   0%  30%   4%   4%  42%            22%  16%   5%  21%   3%   8%   1%   0%   6%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0435 (  +45.5)        0.0323 (  +35.9)        0.0165 (  +18.3)
+  core                            0.0671 (  +18.4)        0.0556 (  +15.3)        0.0156 (   +4.2)
+  ending                          0.0643 (  +38.5)        0.0602 (  +33.0)        0.0065 (   +3.4)
+  length                          0.0055 (   +5.1)        0.0014 (   +1.3)        0.0005 (   +0.5)
+  written once                    0.0058 (  +17.2)        0.0067 (  +20.4)       -0.0003 (   -0.8)
+  glued                           0.0034 (   +8.2)        0.0040 (   +9.2)       -0.0001 (   -0.3)
+  tall glyph                      0.0012 (   +2.4)        0.0014 (   +2.6)       -0.0000 (   -0.1)
+  control: beginnings at the third place of a shuffled text raised from 48.4% to 52.7%: 0.0012 bits over the null without first and last (z +1.3)
+  control: beginnings at the third place of a shuffled text raised from 46.3% to 58.3%: 0.0056 bits over the null without first and last (z +5.3)
+  control: beginnings at the third place of a shuffled text raised from 44.4% to 71.5%: 0.0301 bits over the null without first and last (z +30.7)
+  second word: with a beginning 33.2%, a word inside the line 48.3%
+    foretold from the last glyph of the word before        46.7%
+    foretold from whether the word before has a beginning  50.2%
+    foretold from both                                     48.6%
+    inside the line: after a word with a beginning 53.8%, after a word without 43.6%
+    lines whose first two words are not glued (not pieces of a glued word): 650, second with a beginning 33.2%
+    first word has a beginning, all lines                  517 lines, second with a beginning 34.6%; otherwise  280 lines, 30.7%; difference +3.9% (z +1.2 against second words dealt to other lines)
+    first word has a beginning, not glued                  426 lines, second with a beginning 34.7%; otherwise  224 lines, 30.4%; difference +4.4% (z +1.2 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     172 lines, second with a beginning 35.5%; otherwise  625 lines, 32.6%; difference +2.8% (z +0.7 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     151 lines, second with a beginning 37.1%; otherwise  499 lines, 32.1%; difference +5.0% (z +1.2 against second words dealt to other lines)
+
+clean, hand 2: 910 lines, 8614 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings  edy  ain    y   ar   ey    -   al eedy    l
+  first               910     64.1%   22.3%   37%    94%   4.46  7.6% 16.5%               22%  17%   0%  10%   7%   8%  36%            16%  19%   5%   8%   6%   6%   4%   6%   6%
+  second              910     48.4%   33.7%   45%    95%   4.21  3.6% 13.4%               21%  19%   1%   4%   3%   1%  52%            16%  13%  10%   8%   9%   5%   4%   7%   7%
+  third               910     55.1%   28.5%   53%    95%   4.45  4.7% 15.5%               25%  20%   1%   5%   3%   1%  45%            16%  15%  11%   7%   8%   5%   6%   8%   5%
+  inside             3154     55.6%   26.4%   49%    94%   4.18  3.7% 15.2%               19%  23%   1%   7%   3%   2%  44%            16%  15%  12%   8%   7%   6%   6%   4%   5%
+  third from end      910     60.4%   22.5%   54%    94%   4.30  4.6% 15.4%               21%  26%   1%   7%   4%   2%  40%            16%  15%  12%  11%   5%   6%   6%   6%   6%
+  before last         910     55.1%   24.1%   54%    96%   4.35  4.1% 17.9%               20%  24%   0%   8%   2%   2%  45%            16%  18%  11%  10%   6%   4%   6%   7%   4%
+  last                910     58.8%   13.0%   37%    92%   4.07 11.4% 33.5%               12%  29%   0%  12%   3%   3%  41%             8%  11%  23%   5%   3%   8%   5%   2%   5%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0238 (  +29.0)        0.0123 (  +13.4)        0.0055 (   +5.6)
+  core                            0.0672 (  +25.9)        0.0589 (  +21.5)        0.0081 (   +2.8)
+  ending                          0.0604 (  +53.4)        0.0569 (  +47.3)        0.0058 (   +4.4)
+  length                          0.0087 (   +8.2)        0.0053 (   +4.6)        0.0020 (   +1.5)
+  written once                    0.0068 (  +19.0)        0.0066 (  +18.1)       -0.0002 (   -0.5)
+  glued                           0.0133 (  +42.9)        0.0149 (  +45.7)        0.0002 (   +0.8)
+  tall glyph                      0.0103 (  +31.0)        0.0078 (  +22.8)        0.0024 (   +6.1)
+  control: beginnings at the third place of a shuffled text raised from 56.7% to 59.8%: -0.0010 bits over the null without first and last (z -1.2)
+  control: beginnings at the third place of a shuffled text raised from 56.3% to 68.5%: 0.0072 bits over the null without first and last (z +7.9)
+  control: beginnings at the third place of a shuffled text raised from 58.0% to 82.1%: 0.0343 bits over the null without first and last (z +37.3)
+  second word: with a beginning 48.4%, a word inside the line 56.4%
+    foretold from the last glyph of the word before        55.1%
+    foretold from whether the word before has a beginning  56.0%
+    foretold from both                                     55.0%
+    inside the line: after a word with a beginning 54.0%, after a word without 59.5%
+    lines whose first two words are not glued (not pieces of a glued word): 658, second with a beginning 47.0%
+    first word has a beginning, all lines                  583 lines, second with a beginning 43.7%; otherwise  327 lines, 56.6%; difference -12.8% (z -3.7 against second words dealt to other lines)
+    first word has a beginning, not glued                  429 lines, second with a beginning 40.1%; otherwise  229 lines, 59.8%; difference -19.7% (z -5.2 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     244 lines, second with a beginning 54.9%; otherwise  666 lines, 45.9%; difference +9.0% (z +2.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     184 lines, second with a beginning 54.9%; otherwise  474 lines, 43.9%; difference +11.0% (z +2.5 against second words dealt to other lines)
+
+clean, hand 3: 800 lines, 8149 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings  ain   ar    -    y  eey  edy   al   ey eedy
+  first               800     64.0%   24.5%   28%    88%   4.42 12.6% 17.9%                7%  20%   1%  15%  10%  12%  36%            28%   9%  12%   7%   8%   5%   3%   4%   4%
+  second              800     37.1%   38.9%   39%    89%   4.31  6.8% 18.8%               13%  19%   0%   2%   2%   0%  63%            19%   6%  11%   5%   9%   6%   7%  10%   5%
+  third               800     47.5%   29.5%   53%    93%   4.58  5.2% 19.5%               20%  20%   0%   4%   2%   0%  52%            21%   7%   7%   8%  13%   6%   6%   7%   5%
+  inside             3349     48.8%   26.5%   55%    93%   4.49  6.3% 18.4%               19%  24%   0%   3%   2%   0%  51%            20%   8%   7%   7%   9%   9%   8%   6%   6%
+  third from end      800     50.4%   24.4%   56%    92%   4.43  4.9% 20.9%               15%  29%   0%   3%   2%   1%  50%            20%  12%   8%   8%   6%   9%   8%   5%   4%
+  before last         800     48.6%   21.6%   55%    94%   4.37  6.5% 20.1%               14%  27%   0%   4%   2%   1%  51%            23%  11%   6%   9%   7%   8%   8%   3%   5%
+  last                800     45.5%   18.4%   42%    90%   4.40 18.9% 37.9%               10%  26%   0%   7%   2%   1%  55%            12%   5%  10%  16%   3%   5%   8%   2%   3%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0640 (  +67.7)        0.0109 (  +11.5)        0.0063 (   +6.6)
+  core                            0.0886 (  +34.0)        0.0679 (  +24.5)        0.0227 (   +7.9)
+  ending                          0.0904 (  +82.0)        0.0879 (  +66.1)        0.0162 (  +11.0)
+  length                          0.0078 (   +7.7)        0.0026 (   +2.5)       -0.0002 (   -0.2)
+  written once                    0.0132 (  +33.6)        0.0125 (  +33.0)       -0.0000 (   -0.1)
+  glued                           0.0117 (  +37.7)        0.0126 (  +36.5)       -0.0003 (   -1.0)
+  tall glyph                      0.0243 (  +73.4)        0.0097 (  +32.2)        0.0074 (  +26.7)
+  control: beginnings at the third place of a shuffled text raised from 54.0% to 57.9%: 0.0040 bits over the null without first and last (z +5.6)
+  control: beginnings at the third place of a shuffled text raised from 50.0% to 64.6%: 0.0121 bits over the null without first and last (z +15.3)
+  control: beginnings at the third place of a shuffled text raised from 51.5% to 77.4%: 0.0382 bits over the null without first and last (z +46.3)
+  second word: with a beginning 37.1%, a word inside the line 49.0%
+    foretold from the last glyph of the word before        46.8%
+    foretold from whether the word before has a beginning  49.6%
+    foretold from both                                     47.1%
+    inside the line: after a word with a beginning 51.0%, after a word without 47.1%
+    lines whose first two words are not glued (not pieces of a glued word): 538, second with a beginning 39.6%
+    first word has a beginning, all lines                  512 lines, second with a beginning 36.5%; otherwise  288 lines, 38.2%; difference -1.7% (z -0.4 against second words dealt to other lines)
+    first word has a beginning, not glued                  351 lines, second with a beginning 37.6%; otherwise  187 lines, 43.3%; difference -5.7% (z -1.3 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     183 lines, second with a beginning 41.5%; otherwise  617 lines, 35.8%; difference +5.7% (z +1.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     128 lines, second with a beginning 46.1%; otherwise  410 lines, 37.6%; difference +8.5% (z +1.6 against second words dealt to other lines)
+
+careful, hand 1: 906 lines, 8121 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings    -    y   ol  ain   or   ey   dy    l   ar
+  first               906     62.4%   27.9%   39%    78%   3.72  6.3% 11.7%               14%  25%   1%  13%   6%   3%  38%            22%  11%  10%  13%  15%   4%   2%   5%   3%
+  second              906     30.9%   42.9%   36%    79%   3.30  2.8% 21.9%                6%  14%   0%   8%   2%   0%  69%            21%  14%  15%   8%  13%   4%   4%   4%   4%
+  third               906     37.1%   35.7%   42%    81%   3.40  4.6% 21.2%                9%  14%   0%   9%   3%   2%  63%            19%  19%  16%  11%   8%   6%   3%   4%   3%
+  inside             2685     45.6%   28.8%   38%    82%   3.40  4.4% 23.7%               10%  16%   0%  14%   3%   2%  54%            18%  17%  15%  11%   7%   5%   5%   4%   3%
+  third from end      906     45.7%   28.5%   37%    78%   3.33  3.6% 23.3%                7%  14%   0%  20%   4%   1%  54%            22%  17%  14%  14%   7%   5%   4%   3%   3%
+  before last         906     45.8%   26.6%   39%    82%   3.34  4.2% 31.8%                5%  16%   0%  18%   4%   2%  54%            18%  16%  14%  14%   7%   4%   4%   4%   5%
+  last                906     57.3%   13.7%   31%    84%   3.33  7.9% 20.8%                4%  14%   0%  32%   3%   4%  43%            16%  25%   4%  21%   2%   1%   5%   1%   6%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0450 (  +59.8)        0.0345 (  +43.9)        0.0159 (  +19.1)
+  core                            0.0564 (  +18.9)        0.0479 (  +17.6)        0.0126 (   +4.5)
+  ending                          0.0619 (  +49.6)        0.0565 (  +42.4)        0.0079 (   +5.8)
+  length                          0.0076 (   +9.4)        0.0019 (   +2.3)        0.0012 (   +1.2)
+  written once                    0.0024 (   +7.3)        0.0024 (   +6.4)        0.0001 (   +0.3)
+  glued                           0.0098 (  +32.3)        0.0035 (  +10.0)        0.0035 (   +9.8)
+  tall glyph                      0.0014 (   +3.3)        0.0017 (   +3.6)       -0.0002 (   -0.4)
+  control: beginnings at the third place of a shuffled text raised from 45.7% to 50.1%: 0.0023 bits over the null without first and last (z +3.4)
+  control: beginnings at the third place of a shuffled text raised from 45.0% to 58.6%: 0.0075 bits over the null without first and last (z +9.3)
+  control: beginnings at the third place of a shuffled text raised from 48.7% to 74.9%: 0.0438 bits over the null without first and last (z +61.4)
+  second word: with a beginning 30.9%, a word inside the line 45.7%
+    foretold from the last glyph of the word before        44.1%
+    foretold from whether the word before has a beginning  47.6%
+    foretold from both                                     46.0%
+    inside the line: after a word with a beginning 51.4%, after a word without 41.1%
+    lines whose first two words are not glued (not pieces of a glued word): 708, second with a beginning 32.6%
+    first word has a beginning, all lines                  565 lines, second with a beginning 33.3%; otherwise  341 lines, 27.0%; difference +6.3% (z +2.0 against second words dealt to other lines)
+    first word has a beginning, not glued                  455 lines, second with a beginning 34.5%; otherwise  253 lines, 29.2%; difference +5.3% (z +1.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     192 lines, second with a beginning 34.4%; otherwise  714 lines, 30.0%; difference +4.4% (z +1.1 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     164 lines, second with a beginning 36.6%; otherwise  544 lines, 31.4%; difference +5.2% (z +1.3 against second words dealt to other lines)
+
+careful, hand 2: 961 lines, 10469 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings    l  edy  ain    y    -   ar   al   ey    r
+  first               961     63.5%   21.7%   34%    92%   3.88  4.0% 16.9%               22%  18%   0%  10%   7%   7%  37%            15%  14%  16%   5%   8%   7%   3%   5%   6%
+  second              961     40.7%   36.4%   36%    91%   3.69  2.7% 29.1%               16%  18%   1%   3%   2%   1%  59%            13%  14%  11%   8%   9%   7%   4%   7%   4%
+  third               961     48.5%   29.3%   44%    93%   3.79  2.4% 27.0%               21%  19%   1%   5%   3%   1%  52%            13%  15%  13%  10%   7%   6%   5%   7%   4%
+  inside             4703     49.8%   26.7%   42%    92%   3.60  1.7% 31.0%               17%  22%   1%   7%   2%   2%  50%            13%  13%  13%  11%   8%   7%   7%   6%   5%
+  third from end      961     51.6%   24.1%   49%    93%   3.76  2.2% 27.1%               17%  23%   0%   7%   3%   1%  48%            10%  15%  12%  12%   7%   9%   6%   5%   5%
+  before last         961     49.3%   19.4%   36%    95%   3.29  1.7% 45.9%               12%  25%   0%   8%   2%   1%  51%            21%  11%  13%   8%   5%   9%   7%   4%   6%
+  last                961     54.7%   17.4%   32%    92%   3.35  5.1% 34.2%               10%  25%   0%  14%   2%   2%  45%             7%   9%  12%  26%   8%   4%   5%   3%   4%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0245 (  +41.6)        0.0123 (  +19.6)        0.0055 (   +8.8)
+  core                            0.0438 (  +28.5)        0.0383 (  +26.6)        0.0106 (   +6.7)
+  ending                          0.0590 (  +56.8)        0.0567 (  +60.0)        0.0081 (   +9.2)
+  length                          0.0126 (  +14.3)        0.0092 (  +11.0)        0.0045 (   +5.6)
+  written once                    0.0025 (   +9.2)        0.0022 (   +7.9)        0.0000 (   +0.1)
+  glued                           0.0135 (  +30.5)        0.0073 (  +14.2)        0.0081 (  +16.3)
+  tall glyph                      0.0062 (  +18.4)        0.0058 (  +16.0)        0.0036 (  +11.4)
+  control: beginnings at the third place of a shuffled text raised from 54.1% to 58.7%: 0.0025 bits over the null without first and last (z +3.2)
+  control: beginnings at the third place of a shuffled text raised from 53.4% to 67.2%: 0.0114 bits over the null without first and last (z +16.0)
+  control: beginnings at the third place of a shuffled text raised from 51.2% to 78.9%: 0.0314 bits over the null without first and last (z +37.5)
+  second word: with a beginning 40.7%, a word inside the line 50.0%
+    foretold from the last glyph of the word before        48.9%
+    foretold from whether the word before has a beginning  49.2%
+    foretold from both                                     48.6%
+    inside the line: after a word with a beginning 47.2%, after a word without 52.8%
+    lines whose first two words are not glued (not pieces of a glued word): 681, second with a beginning 46.7%
+    first word has a beginning, all lines                  610 lines, second with a beginning 35.9%; otherwise  351 lines, 49.0%; difference -13.1% (z -4.0 against second words dealt to other lines)
+    first word has a beginning, not glued                  447 lines, second with a beginning 39.8%; otherwise  234 lines, 59.8%; difference -20.0% (z -5.2 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     257 lines, second with a beginning 46.7%; otherwise  704 lines, 38.5%; difference +8.2% (z +2.5 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     191 lines, second with a beginning 55.0%; otherwise  490 lines, 43.5%; difference +11.5% (z +2.8 against second words dealt to other lines)
+
+careful, hand 3: 839 lines, 10158 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings  ain    -    l   al   ar    y  eey  edy    r
+  first               839     61.4%   24.6%   24%    84%   3.80  6.6% 18.1%                7%  20%   1%  15%   9%  10%  39%            23%  16%   8%   2%   7%   7%   7%   5%   7%
+  second              839     31.9%   36.2%   31%    85%   3.58  3.3% 33.4%               10%  16%   0%   3%   2%   0%  68%            16%  15%  11%   8%   7%   5%   9%   5%   4%
+  third               839     39.8%   30.4%   41%    87%   3.78  3.3% 34.2%               15%  19%   0%   4%   1%   0%  60%            16%  13%  11%   6%   5%   8%   9%   5%   3%
+  inside             5124     42.1%   24.9%   45%    89%   3.71  2.7% 35.9%               15%  22%   0%   3%   1%   0%  58%            16%  11%  11%   8%   8%   6%   7%   7%   5%
+  third from end      839     43.6%   24.0%   45%    90%   3.71  2.1% 33.6%               12%  25%   0%   4%   2%   1%  56%            18%  10%   7%   8%  10%   8%   6%   8%   7%
+  before last         839     39.6%   16.0%   35%    91%   3.23  2.6% 50.7%                9%  24%   0%   3%   1%   1%  60%            16%   9%  16%  12%  12%   6%   4%   5%   8%
+  last                839     43.1%   17.5%   37%    90%   3.52  8.9% 38.5%                8%  24%   0%   9%   1%   1%  57%            13%  10%   3%   8%   5%  18%   3%   5%   3%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0503 (  +77.7)        0.0087 (  +14.3)        0.0043 (   +7.6)
+  core                            0.0589 (  +35.5)        0.0470 (  +25.8)        0.0264 (  +14.2)
+  ending                          0.0889 (  +89.6)        0.0850 (  +82.0)        0.0209 (  +21.3)
+  length                          0.0176 (  +24.8)        0.0134 (  +19.9)        0.0076 (  +10.5)
+  written once                    0.0059 (  +21.1)        0.0050 (  +18.3)       -0.0001 (   -0.2)
+  glued                           0.0144 (  +47.2)        0.0056 (  +18.5)        0.0062 (  +20.1)
+  tall glyph                      0.0131 (  +42.2)        0.0062 (  +18.4)        0.0062 (  +17.1)
+  control: beginnings at the third place of a shuffled text raised from 40.2% to 46.4%: 0.0006 bits over the null without first and last (z +0.9)
+  control: beginnings at the third place of a shuffled text raised from 42.3% to 60.1%: 0.0095 bits over the null without first and last (z +16.2)
+  control: beginnings at the third place of a shuffled text raised from 41.6% to 76.8%: 0.0396 bits over the null without first and last (z +64.8)
+  second word: with a beginning 31.9%, a word inside the line 42.0%
+    foretold from the last glyph of the word before        41.7%
+    foretold from whether the word before has a beginning  42.8%
+    foretold from both                                     42.1%
+    inside the line: after a word with a beginning 44.5%, after a word without 40.2%
+    lines whose first two words are not glued (not pieces of a glued word): 559, second with a beginning 38.8%
+    first word has a beginning, all lines                  515 lines, second with a beginning 31.1%; otherwise  324 lines, 33.3%; difference -2.3% (z -0.7 against second words dealt to other lines)
+    first word has a beginning, not glued                  360 lines, second with a beginning 36.9%; otherwise  199 lines, 42.2%; difference -5.3% (z -1.3 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     191 lines, second with a beginning 35.1%; otherwise  648 lines, 31.0%; difference +4.1% (z +1.1 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     133 lines, second with a beginning 45.9%; otherwise  426 lines, 36.6%; difference +9.2% (z +1.9 against second words dealt to other lines)
+
+loose, hand 1: 940 lines, 8631 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings    -    y   ol  ain   or   ey   dy   ar  eey
+  first               940     60.9%   28.0%   35%    72%   3.42  2.4% 11.6%               14%  23%   1%  13%   6%   3%  39%            28%   9%  11%  12%  14%   4%   2%   4%   4%
+  second              940     37.7%   38.8%   35%    76%   3.22  2.3% 20.5%                5%  19%   1%   9%   3%   1%  62%            24%  13%  14%   9%  12%   5%   4%   4%   5%
+  third               940     41.0%   34.5%   41%    76%   3.28  2.8% 19.3%                8%  17%   1%  10%   3%   1%  59%            24%  17%  16%  10%   9%   5%   3%   3%   4%
+  inside             2991     48.3%   27.6%   38%    77%   3.28  2.4% 21.0%                9%  18%   1%  15%   4%   2%  52%            23%  16%  15%  11%   7%   5%   4%   3%   4%
+  third from end      940     47.3%   27.3%   38%    75%   3.19  2.1% 20.1%                6%  17%   1%  18%   4%   2%  53%            25%  17%  14%  13%   6%   5%   4%   3%   3%
+  before last         940     49.9%   23.7%   37%    76%   3.17  2.3% 28.1%                5%  17%   0%  19%   5%   3%  50%            24%  15%  13%  13%   7%   3%   4%   6%   3%
+  last                940     61.3%   11.7%   33%    84%   3.36  6.5% 20.2%                4%  17%   0%  31%   4%   4%  39%            16%  24%   4%  21%   3%   2%   6%   5%   0%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0347 (  +57.1)        0.0286 (  +43.8)        0.0122 (  +16.9)
+  core                            0.0616 (  +26.7)        0.0524 (  +22.9)        0.0116 (   +4.8)
+  ending                          0.0615 (  +51.2)        0.0562 (  +46.4)        0.0069 (   +5.3)
+  length                          0.0067 (   +8.5)        0.0042 (   +4.8)        0.0008 (   +0.9)
+  written once                    0.0027 (   +7.9)        0.0031 (   +9.3)       -0.0005 (   -1.3)
+  glued                           0.0065 (  +21.6)        0.0022 (   +7.5)        0.0025 (   +8.8)
+  tall glyph                      0.0007 (   +1.7)        0.0006 (   +1.5)        0.0001 (   +0.3)
+  control: beginnings at the third place of a shuffled text raised from 47.8% to 52.7%: 0.0001 bits over the null without first and last (z +0.1)
+  control: beginnings at the third place of a shuffled text raised from 46.4% to 62.0%: 0.0073 bits over the null without first and last (z +13.0)
+  control: beginnings at the third place of a shuffled text raised from 48.1% to 76.3%: 0.0364 bits over the null without first and last (z +52.5)
+  second word: with a beginning 37.7%, a word inside the line 48.4%
+    foretold from the last glyph of the word before        49.0%
+    foretold from whether the word before has a beginning  48.7%
+    foretold from both                                     49.6%
+    inside the line: after a word with a beginning 49.3%, after a word without 47.7%
+    lines whose first two words are not glued (not pieces of a glued word): 746, second with a beginning 35.1%
+    first word has a beginning, all lines                  572 lines, second with a beginning 32.2%; otherwise  368 lines, 46.2%; difference -14.0% (z -4.4 against second words dealt to other lines)
+    first word has a beginning, not glued                  462 lines, second with a beginning 32.9%; otherwise  284 lines, 38.7%; difference -5.8% (z -1.7 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     202 lines, second with a beginning 37.1%; otherwise  738 lines, 37.8%; difference -0.7% (z -0.2 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     174 lines, second with a beginning 36.2%; otherwise  572 lines, 34.8%; difference +1.4% (z +0.4 against second words dealt to other lines)
+
+loose, hand 2: 968 lines, 10829 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings    l  edy  ain    -    y   ar   al   ey    r
+  first               968     63.7%   22.0%   33%    89%   3.82  2.6% 16.5%               21%  17%   1%  10%   8%   8%  36%            14%  13%  16%  11%   4%   6%   4%   5%   5%
+  second              968     42.7%   36.2%   33%    88%   3.55  1.3% 26.2%               15%  16%   1%   6%   3%   1%  57%            12%  14%  11%  12%   7%   7%   4%   7%   4%
+  third               968     49.0%   28.3%   42%    89%   3.65  1.5% 24.6%               20%  19%   1%   6%   3%   1%  51%            13%  14%  12%  11%   8%   6%   4%   7%   4%
+  inside             5021     50.3%   25.9%   41%    88%   3.48  1.1% 28.3%               16%  21%   1%   8%   3%   2%  50%            12%  12%  12%  12%  10%   7%   6%   6%   4%
+  third from end      968     50.4%   23.7%   47%    89%   3.61  1.2% 25.0%               16%  21%   1%   8%   3%   1%  50%            10%  16%  11%  11%  11%   9%   6%   5%   4%
+  before last         968     50.1%   17.8%   36%    92%   3.20  1.1% 43.0%               12%  26%   1%   8%   2%   1%  50%            21%  10%  13%   8%   7%  10%   7%   3%   6%
+  last                968     55.2%   15.9%   32%    92%   3.33  4.9% 34.1%               10%  24%   0%  15%   3%   3%  45%             7%   9%  12%   8%  26%   4%   5%   3%   4%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0222 (  +39.7)        0.0095 (  +16.5)        0.0034 (   +6.4)
+  core                            0.0475 (  +27.3)        0.0447 (  +24.0)        0.0100 (   +5.7)
+  ending                          0.0617 (  +57.5)        0.0595 (  +55.0)        0.0111 (   +9.9)
+  length                          0.0127 (  +15.5)        0.0089 (  +10.3)        0.0038 (   +4.6)
+  written once                    0.0036 (  +15.6)        0.0037 (  +16.1)       -0.0002 (   -0.9)
+  glued                           0.0123 (  +26.2)        0.0078 (  +16.2)        0.0079 (  +14.6)
+  tall glyph                      0.0060 (  +23.0)        0.0054 (  +20.4)        0.0037 (  +13.3)
+  control: beginnings at the third place of a shuffled text raised from 52.8% to 58.2%: 0.0025 bits over the null without first and last (z +3.6)
+  control: beginnings at the third place of a shuffled text raised from 50.7% to 67.0%: 0.0093 bits over the null without first and last (z +13.4)
+  control: beginnings at the third place of a shuffled text raised from 54.3% to 82.6%: 0.0372 bits over the null without first and last (z +56.3)
+  second word: with a beginning 42.7%, a word inside the line 50.3%
+    foretold from the last glyph of the word before        48.9%
+    foretold from whether the word before has a beginning  49.3%
+    foretold from both                                     48.5%
+    inside the line: after a word with a beginning 46.6%, after a word without 54.0%
+    lines whose first two words are not glued (not pieces of a glued word): 699, second with a beginning 46.5%
+    first word has a beginning, all lines                  617 lines, second with a beginning 36.0%; otherwise  351 lines, 54.4%; difference -18.4% (z -5.5 against second words dealt to other lines)
+    first word has a beginning, not glued                  452 lines, second with a beginning 39.8%; otherwise  247 lines, 58.7%; difference -18.9% (z -4.4 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     260 lines, second with a beginning 49.2%; otherwise  708 lines, 40.3%; difference +9.0% (z +2.5 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     195 lines, second with a beginning 54.4%; otherwise  504 lines, 43.5%; difference +10.9% (z +2.6 against second words dealt to other lines)
+
+loose, hand 3: 849 lines, 10572 words
+  place             words beginning bare ch  tall ending length  once glued   beginnings   qo    o    q    d    y    s    -   endings  ain    -    l   al   ar    y  eey  edy    r
+  first               849     61.7%   24.1%   24%    78%   3.67  4.0% 18.0%                7%  19%   1%  15%  10%  11%  38%            22%  22%   8%   2%   7%   5%   7%   4%   7%
+  second              849     34.7%   35.3%   26%    82%   3.36  1.4% 31.7%                9%  16%   1%   6%   2%   0%  65%            16%  18%  10%   8%   7%   4%   8%   4%   4%
+  third               849     42.9%   29.4%   41%    82%   3.68  2.5% 29.4%               15%  20%   1%   4%   2%   0%  57%            17%  18%  10%   5%   5%   7%   9%   5%   3%
+  inside             5478     44.2%   24.7%   44%    85%   3.56  1.5% 33.0%               14%  22%   1%   6%   2%   1%  56%            16%  15%  10%   8%   7%   6%   7%   7%   5%
+  third from end      849     47.2%   21.9%   45%    89%   3.61  1.4% 29.8%               12%  24%   1%   8%   2%   1%  53%            18%  11%   8%   7%  10%   8%   6%   8%   6%
+  before last         849     43.0%   17.2%   35%    86%   3.18  1.9% 44.3%                9%  24%   0%   6%   2%   1%  57%            15%  14%  16%  11%  11%   5%   3%   5%   7%
+  last                849     45.2%   15.8%   37%    90%   3.51  7.8% 38.2%                8%  24%   0%  11%   2%   1%  55%            13%  10%   3%   8%   5%  18%   3%   6%   3%
+  bits over the null                    all places       without the first  without first and last
+  beginning                       0.0436 (  +71.5)        0.0078 (  +12.5)        0.0043 (   +7.2)
+  core                            0.0671 (  +39.1)        0.0552 (  +33.1)        0.0253 (  +14.2)
+  ending                          0.0896 ( +102.5)        0.0850 ( +101.7)        0.0224 (  +26.9)
+  length                          0.0169 (  +24.4)        0.0139 (  +20.8)        0.0064 (  +10.6)
+  written once                    0.0067 (  +24.0)        0.0066 (  +21.9)       -0.0000 (   -0.0)
+  glued                           0.0106 (  +48.6)        0.0043 (  +20.3)        0.0042 (  +19.6)
+  tall glyph                      0.0151 (  +68.5)        0.0091 (  +41.4)        0.0096 (  +47.1)
+  control: beginnings at the third place of a shuffled text raised from 45.0% to 50.5%: -0.0001 bits over the null without first and last (z -0.2)
+  control: beginnings at the third place of a shuffled text raised from 43.0% to 60.0%: 0.0076 bits over the null without first and last (z +11.5)
+  control: beginnings at the third place of a shuffled text raised from 46.3% to 77.9%: 0.0355 bits over the null without first and last (z +59.9)
+  second word: with a beginning 34.7%, a word inside the line 44.4%
+    foretold from the last glyph of the word before        43.6%
+    foretold from whether the word before has a beginning  44.4%
+    foretold from both                                     43.8%
+    inside the line: after a word with a beginning 44.4%, after a word without 44.5%
+    lines whose first two words are not glued (not pieces of a glued word): 574, second with a beginning 38.5%
+    first word has a beginning, all lines                  524 lines, second with a beginning 28.4%; otherwise  325 lines, 44.9%; difference -16.5% (z -4.9 against second words dealt to other lines)
+    first word has a beginning, not glued                  364 lines, second with a beginning 34.3%; otherwise  210 lines, 45.7%; difference -11.4% (z -2.6 against second words dealt to other lines)
+    first word had an extra glyph taken off, all lines     191 lines, second with a beginning 45.0%; otherwise  658 lines, 31.8%; difference +13.3% (z +3.6 against second words dealt to other lines)
+    first word had an extra glyph taken off, not glued     133 lines, second with a beginning 47.4%; otherwise  441 lines, 35.8%; difference +11.5% (z +2.3 against second words dealt to other lines)
+
+
+THE END OF THE LINE: text of paragraphs, all hands, lines of at least 4 words, words as transcribed
+a kind fires when the restored word stands before the end of lines 5 times and more and 10 times as often as the word as written
+
+written: 3894 lines; tails of the last word against a word before the end: g x28.2 am x20.4 m x17.9 ry x11.9 im x11.7 om x9.8 ly x5.2 an x4.5 ls x4.2 ty x1.9 ky x1.7 d x1.7
+  glued (the careful cut divides it): last 29.0%, last without such a tail 30.1%, before last 17.1%, inside 15.4%
+  off    last word  312 (8.0%), before last 1.2%, third from end 1.2%; hands 1 / 2 / 3 7.4% / 9.6% / 6.7%; last line of a paragraph 5.1%
+         changes: y>0 196, m>0 41, d>0 30, s>0 23, g>0 22
+         oly -> ol 39, ary -> ar 16, om -> o 14, daly -> dal 13, dary -> dar 10, ory -> or 9, aly -> al 9, ols -> ol 8, chom -> cho 6, dom -> do 6, okaly -> okal 6, okary -> okar 5
+         control: 195 words before the last changed the other way; the rule fired on 71%, undone to the same word 138 (71%), of the 149 that were usual words 93%; restored to another word 0; hits on unchanged words 47 (1.3%)
+  swap   last word  380 (9.8%), before last 1.4%, third from end 1.4%; hands 1 / 2 / 3 9.1% / 7.8% / 12.3%; last line of a paragraph 5.4%
+         changes: m>r 155, m>l 106, n>r 21, m>n 18, d>l 15, d>y 15, g>y 12, g>l 11, g>r 10, d>r 4, n>l 3, d>k 3
+         am -> ar 57, qokam -> qokal 20, okam -> okal 20, om -> ol 14, ram -> rar 12, cham -> char 11, dan -> dar 9, oram -> oral 9, sam -> sar 8, qotam -> qotar 8, chom -> chol 6, dom -> dol 6
+         control: 54 words before the last changed the other way; the rule fired on 52%, undone to the same word 15 (28%), of the 39 that were usual words 38%; restored to another word 13; hits on unchanged words 56 (1.5%)
+  short  last word   49 (1.3%), before last 1.3%, third from end 1.7%; hands 1 / 2 / 3 2.2% / 0.8% / 0.7%; last line of a paragraph 0.7%
+         changes: 0>aiin 22, 0>y 18, 0>l 3, 0>r 3, 0>edy 2, 0>n 1
+         d -> daiin 12, qod -> qodaiin 4, lched -> lchedy 4, yd -> ydaiin 3, od -> odaiin 2, da -> dar 2, chd -> chdy 2, okai -> okain 1, oka -> okal 1, cthd -> cthdy 1, yko -> ykol 1, chold -> choldy 1
+         control: 80 words before the last changed the other way; the rule fired on 76%, undone to the same word 44 (55%), of the 68 that were usual words 65%; restored to another word 17; hits on unchanged words 49 (1.3%)
+  written once: first 17.2%, second 7.6%, inside 7.6%, before last 8.7%, last 19.2%
+    last minus inside +11.6% (z +22.9 against the order shuffled inside the line); words inside of the lengths of the last words 7.6%
+    last words: with a tail of the end of a line 32.8%, written once among them 26.9%, among the others 15.5%
+    words inside: with a tail of the end of a line 6.7%, written once among them 17.5%, among the others 6.9%
+    written once, no tail of the end, last: 405 words, glued 57%, outside the pattern of a word 89%: daictoy ckhyds dlocto ctholdar lchiody ckholsy daiildy daiisol eaiin dolody damo dago
+    written once, no tail of the end, inside: 1199 words, glued 38%, outside the pattern of a word 83%: cthres ase cthiar oydar okchoy otairin ckeo kodshey tshodeesy pydeey lkody dksheey
+    after off    last word: fired 8.0%, written once 19.2% -> 17.8%; before last (blind): fired 1.2%, 8.7% -> 8.5%
+    after swap   last word: fired 9.8%, written once 19.2% -> 18.4%; before last (blind): fired 1.4%, 8.7% -> 8.6%
+    after short  last word: fired 1.3%, written once 19.2% -> 19.1%; before last (blind): fired 1.3%, 8.7% -> 8.5%
+    after all    last word: fired 16.7%, written once 19.2% -> 17.2%; before last (blind): fired 3.3%, 8.7% -> 8.3%
+    after free   last word: fired 23.3%, written once 19.2% -> 15.0%; before last (blind): fired 4.5%, 8.7% -> 8.2%
+
+clean: 3875 lines; tails of the last word against a word before the end: am x20.2 m x17.6 ry x12.4 im x11.6 om x9.5 ly x5.2 ls x4.6 an x4.4 ty x1.8 ky x1.7 d x1.7
+  glued (the careful cut divides it): last 29.4%, last without such a tail 29.8%, before last 17.2%, inside 15.5%
+  off    last word  295 (7.6%), before last 1.4%, third from end 1.1%; hands 1 / 2 / 3 6.7% / 9.6% / 6.3%; last line of a paragraph 5.1%
+         changes: y>0 198, m>0 42, d>0 31, s>0 24
+         oly -> ol 39, ary -> ar 16, om -> o 14, daly -> dal 13, dary -> dar 10, aly -> al 10, ory -> or 9, ols -> ol 8, chom -> cho 6, dom -> do 6, okaly -> okal 6, cheom -> cheo 6
+         control: 186 words before the last changed the other way; the rule fired on 69%, undone to the same word 129 (69%), of the 141 that were usual words 91%; restored to another word 0; hits on unchanged words 55 (1.5%)
+  swap   last word  343 (8.9%), before last 1.4%, third from end 1.4%; hands 1 / 2 / 3 8.1% / 7.1% / 11.6%; last line of a paragraph 5.3%
+         changes: m>r 146, m>l 115, n>r 21, m>n 18, d>l 15, d>y 15, d>r 4, n>l 3, d>k 3, m>y 2, m>o 1
+         am -> ar 57, qokam -> qokal 20, okam -> okal 20, om -> ol 14, ram -> rar 12, cham -> char 11, dan -> dar 9, oram -> oral 9, sam -> sar 8, qotam -> qotar 8, chom -> chol 6, dom -> dol 6
+         control: 66 words before the last changed the other way; the rule fired on 52%, undone to the same word 21 (32%), of the 49 that were usual words 43%; restored to another word 13; hits on unchanged words 55 (1.4%)
+  short  last word   49 (1.3%), before last 1.4%, third from end 1.6%; hands 1 / 2 / 3 2.2% / 0.8% / 0.7%; last line of a paragraph 0.7%
+         changes: 0>aiin 22, 0>y 19, 0>l 3, 0>r 3, 0>n 1, 0>edy 1
+         d -> daiin 12, qod -> qodaiin 4, lched -> lchedy 4, yd -> ydaiin 3, od -> odaiin 2, da -> dar 2, chd -> chdy 2, okai -> okain 1, oka -> okal 1, cthd -> cthdy 1, yko -> ykol 1, chold -> choldy 1
+         control: 78 words before the last changed the other way; the rule fired on 77%, undone to the same word 42 (54%), of the 67 that were usual words 63%; restored to another word 18; hits on unchanged words 53 (1.4%)
+  written once: first 14.7%, second 7.5%, inside 7.1%, before last 8.2%, last 17.3%
+    last minus inside +10.2% (z +18.5 against the order shuffled inside the line); words inside of the lengths of the last words 7.1%
+    last words: with a tail of the end of a line 30.8%, written once among them 23.5%, among the others 14.6%
+    words inside: with a tail of the end of a line 6.6%, written once among them 17.2%, among the others 6.4%
+    written once, no tail of the end, last: 391 words, glued 61%, outside the pattern of a word 88%: ckhyds ctholdar lchiody ckholsy daiildy daiisol eaiin dolody damo oporar een ckha
+    written once, no tail of the end, inside: 1091 words, glued 40%, outside the pattern of a word 81%: cthres ase cthiar oydar okchoy otairin kodshey tshodeesy pydeey lkody dksheey chodo
+    after off    last word: fired 7.6%, written once 17.3% -> 16.3%; before last (blind): fired 1.4%, 8.2% -> 8.0%
+    after swap   last word: fired 8.9%, written once 17.3% -> 16.9%; before last (blind): fired 1.4%, 8.2% -> 8.1%
+    after short  last word: fired 1.3%, written once 17.3% -> 17.2%; before last (blind): fired 1.4%, 8.2% -> 8.0%
+    after all    last word: fired 15.7%, written once 17.3% -> 15.9%; before last (blind): fired 3.5%, 8.2% -> 7.8%
+    after free   last word: fired 21.9%, written once 17.3% -> 14.1%; before last (blind): fired 4.5%, 8.2% -> 7.7%
+
+careful: 3965 lines; tails of the last word against a word before the end: am x21.2 m x19.7 ry x14.0 im x12.8 om x9.3 ly x6.1 an x5.4 ty x2.0 ky x2.0
+  glued (the careful cut divides it): last 29.9%, last without such a tail 32.3%, before last 41.8%, inside 30.8%
+  off    last word  270 (6.8%), before last 0.9%, third from end 0.8%; hands 1 / 2 / 3 5.8% / 9.0% / 5.9%; last line of a paragraph 5.3%
+         changes: y>0 214, m>0 56
+         oly -> ol 48, om -> o 28, ary -> ar 18, ory -> or 15, daly -> dal 14, aly -> al 14, dary -> dar 11, dom -> do 8, chom -> cho 7, chory -> chor 6, okaly -> okal 6, cheom -> cheo 6
+         control: 196 words before the last changed the other way; the rule fired on 85%, undone to the same word 166 (85%), of the 173 that were usual words 96%; restored to another word 0; hits on unchanged words 36 (1.0%)
+  swap   last word  419 (10.6%), before last 0.5%, third from end 0.5%; hands 1 / 2 / 3 7.3% / 9.4% / 15.7%; last line of a paragraph 6.9%
+         changes: m>r 256, m>l 120, n>r 20, m>n 16, n>l 5, m>y 2
+         am -> ar 172, om -> ol 28, kam -> kar 24, okam -> okal 23, qokam -> qokal 21, cham -> char 14, dan -> dar 10, tam -> tar 9, sam -> sar 8, dom -> dol 8, qotam -> qotal 8, chom -> chol 7
+         control: 65 words before the last changed the other way; the rule fired on 55%, undone to the same word 12 (18%), of the 55 that were usual words 22%; restored to another word 24; hits on unchanged words 20 (0.5%)
+  short  last word   17 (0.4%), before last 0.7%, third from end 1.0%; hands 1 / 2 / 3 0.9% / 0.2% / 0.2%; last line of a paragraph 0.3%
+         changes: 0>l 6, 0>y 5, 0>r 3, 0>n 1, 0>aiin 1, 0>al 1
+         do -> dol 5, da -> dar 2, okai -> okain 1, oka -> okal 1, cthd -> cthdy 1, k -> kaiin 1, chcth -> chcthy 1, ka -> kar 1, cheked -> chekedy 1, cth -> cthy 1, ot -> otal 1, chcthd -> chcthdy 1
+         control: 82 words before the last changed the other way; the rule fired on 55%, undone to the same word 29 (35%), of the 77 that were usual words 38%; restored to another word 16; hits on unchanged words 29 (0.7%)
+  written once: first 9.7%, second 3.7%, inside 3.8%, before last 3.7%, last 8.4%
+    last minus inside +4.5% (z +10.5 against the order shuffled inside the line); words inside of the lengths of the last words 3.5%
+    last words: with a tail of the end of a line 26.9%, written once among them 13.1%, among the others 6.6%
+    words inside: with a tail of the end of a line 4.1%, written once among them 11.5%, among the others 3.5%
+    written once, no tail of the end, last: 192 words, glued 8%, outside the pattern of a word 73%: lchiody ckholsy daiildy eaiin een ckha ytoy chtody ychos cthd otariin dolas
+    written once, no tail of the end, inside: 819 words, glued 4%, outside the pattern of a word 70%: cthres ase cthiar okchoy cphesaiin otairin cphodaiils tshodeesy pydeey ckhockhy dksheey schody
+    after off    last word: fired 6.8%, written once 8.4% -> 8.2%; before last (blind): fired 0.9%, 3.7% -> 3.7%
+    after swap   last word: fired 10.6%, written once 8.4% -> 8.1%; before last (blind): fired 0.5%, 3.7% -> 3.7%
+    after short  last word: fired 0.4%, written once 8.4% -> 8.3%; before last (blind): fired 0.7%, 3.7% -> 3.6%
+    after all    last word: fired 16.4%, written once 8.4% -> 7.8%; before last (blind): fired 2.1%, 3.7% -> 3.5%
+    after free   last word: fired 20.4%, written once 8.4% -> 7.3%; before last (blind): fired 3.2%, 3.7% -> 3.6%
+
+loose: 3993 lines; tails of the last word against a word before the end: m x20.5 am x20.4 ry x15.0 im x13.3 om x7.7 ly x6.3 an x5.6 ty x2.6 ky x2.5 iiin x1.6
+  glued (the careful cut divides it): last 29.7%, last without such a tail 31.7%, before last 37.6%, inside 27.4%
+  off    last word  304 (7.6%), before last 1.0%, third from end 0.9%; hands 1 / 2 / 3 6.4% / 9.7% / 7.0%; last line of a paragraph 7.1%
+         changes: y>0 234, m>0 70
+         oly -> ol 49, om -> o 43, ary -> ar 20, daly -> dal 19, aly -> al 17, ory -> or 16, dary -> dar 13, chom -> cho 8, chory -> chor 7, okaly -> okal 7, cheom -> cheo 6, okary -> okar 5
+         control: 218 words before the last changed the other way; the rule fired on 89%, undone to the same word 195 (89%), of the 200 that were usual words 98%; restored to another word 0; hits on unchanged words 40 (1.1%)
+  swap   last word  441 (11.0%), before last 0.5%, third from end 0.5%; hands 1 / 2 / 3 8.0% / 9.6% / 16.2%; last line of a paragraph 6.9%
+         changes: m>r 246, m>l 141, m>n 23, n>r 22, n>l 6, m>y 2, m>k 1
+         am -> ar 160, om -> ol 43, kam -> kar 30, okam -> okal 25, qokam -> qokal 21, cham -> char 14, dan -> dar 13, tam -> tar 13, sam -> sar 9, chom -> chol 8, qotam -> qotal 8, dom -> dol 7
+         control: 56 words before the last changed the other way; the rule fired on 54%, undone to the same word 17 (30%), of the 51 that were usual words 33%; restored to another word 13; hits on unchanged words 19 (0.5%)
+  short  last word   33 (0.8%), before last 2.0%, third from end 1.2%; hands 1 / 2 / 3 1.1% / 0.7% / 0.4%; last line of a paragraph 0.3%
+         changes: 0>y 19, 0>l 8, 0>r 5, 0>n 1
+         ched -> chedy 6, do -> dol 5, chd -> chdy 5, da -> dar 2, a -> ar 2, okai -> okain 1, ckha -> ckhal 1, oka -> okal 1, cthd -> cthdy 1, yko -> ykol 1, dod -> dody 1, chcth -> chcthy 1
+         control: 79 words before the last changed the other way; the rule fired on 39%, undone to the same word 24 (30%), of the 71 that were usual words 34%; restored to another word 7; hits on unchanged words 79 (2.0%)
+  written once: first 5.0%, second 2.3%, inside 2.1%, before last 2.2%, last 6.7%
+    last minus inside +4.5% (z +14.6 against the order shuffled inside the line); words inside of the lengths of the last words 2.5%
+    last words: with a tail of the end of a line 26.8%, written once among them 7.4%, among the others 6.4%
+    words inside: with a tail of the end of a line 3.7%, written once among them 6.3%, among the others 2.0%
+    written once, no tail of the end, last: 187 words, glued 52%, outside the pattern of a word 67%: yds lchiody eaiin een ckha ytoy chtody ots chotols ychos olshocthy etyd
+    written once, no tail of the end, inside: 490 words, glued 26%, outside the pattern of a word 44%: cthi okchoy cphodaiils deesy dksheey schody ypchaiin dkol seees chkoy ckhoy skaiiodar
+    after off    last word: fired 7.6%, written once 6.7% -> 6.4%; before last (blind): fired 1.0%, 2.2% -> 2.2%
+    after swap   last word: fired 11.0%, written once 6.7% -> 6.5%; before last (blind): fired 0.5%, 2.2% -> 2.2%
+    after short  last word: fired 0.8%, written once 6.7% -> 6.6%; before last (blind): fired 2.0%, 2.2% -> 2.1%
+    after all    last word: fired 17.7%, written once 6.7% -> 6.2%; before last (blind): fired 3.4%, 2.2% -> 2.1%
+    after free   last word: fired 21.4%, written once 6.7% -> 5.8%; before last (blind): fired 3.0%, 2.2% -> 2.1%
+
+
+THE GRILLE TEST AGAINST THE PLACE IN THE LINE: front piece against back piece, folding, N from 8 to 100, 30 shuffles for every null
+for the text and for every null: the highest z over all N, the highest z over N 8 to 12, z at N 8 and 9; in brackets the text in standard deviations of the null
+
+  written, hand 1, blocks from the second word of a line: 10481 words; the text: best N 38 z 6.3, near the line 4.1, N 8 4.1, N 9 4.1
+     the whole page shuffled                              words moved  98%   best    4.3 ±  1.4 (  +1.4)   near    2.5 ±  1.5 (  +1.0)   N 8    1.7 ±  1.5 (  +1.7)   N 9    1.4 ±  1.7 (  +1.6)
+     place from the start, first line, inside the page    words moved  79%   best    5.6 ±  1.0 (  +0.6)   near    4.6 ±  1.6 (  -0.3)   N 8    3.1 ±  1.5 (  +0.7)   N 9    3.8 ±  1.6 (  +0.2)
+     place, last or not, first line, inside the page      words moved  72%   best    6.3 ±  1.3 (  -0.0)   near    6.0 ±  1.5 (  -1.2)   N 8    5.0 ±  2.0 (  -0.4)   N 9    4.5 ±  1.9 (  -0.2)
+     place, line length, first line, inside the hand      words moved  94%   best    6.9 ±  1.8 (  -0.4)   near    6.4 ±  2.1 (  -1.0)   N 8    5.7 ±  2.5 (  -0.6)   N 9    5.2 ±  1.9 (  -0.6)
+     place, last or not, first line, seam, inside the hand words moved  58%   best    6.8 ±  1.4 (  -0.4)   near    6.7 ±  1.5 (  -1.7)   N 8    6.3 ±  1.5 (  -1.5)   N 9    4.9 ±  1.6 (  -0.5)
+
+  written, hand 1, blocks from the first word of a line: 10481 words; the text: best N 38 z 6.7, near the line 4.5, N 8 3.8, N 9 3.0
+     the whole page shuffled                              words moved  98%   best    4.3 ±  1.4 (  +1.8)   near    2.3 ±  1.4 (  +1.5)   N 8    1.2 ±  1.5 (  +1.7)   N 9    1.4 ±  1.5 (  +1.1)
+     place from the start, first line, inside the page    words moved  79%   best    7.1 ±  1.6 (  -0.2)   near    5.6 ±  2.2 (  -0.5)   N 8    3.7 ±  1.4 (  +0.0)   N 9    3.6 ±  1.5 (  -0.4)
+     place, last or not, first line, inside the page      words moved  72%   best    7.3 ±  1.3 (  -0.4)   near    6.5 ±  1.7 (  -1.2)   N 8    5.3 ±  2.0 (  -0.8)   N 9    4.1 ±  2.0 (  -0.5)
+     place, line length, first line, inside the hand      words moved  94%   best    9.6 ±  2.3 (  -1.3)   near    9.4 ±  2.4 (  -2.0)   N 8    8.7 ±  2.9 (  -1.7)   N 9    7.3 ±  2.2 (  -1.9)
+     place, last or not, first line, seam, inside the hand words moved  58%   best    7.2 ±  1.2 (  -0.4)   near    6.8 ±  1.4 (  -1.6)   N 8    6.4 ±  1.6 (  -1.7)   N 9    4.5 ±  1.5 (  -1.0)
+
+  written, hand 2, blocks from the second word of a line: 10806 words; the text: best N 10 z 9.9, near the line 9.9, N 8 7.5, N 9 5.5
+     the whole page shuffled                              words moved  98%   best    4.3 ±  1.0 (  +5.5)   near    2.9 ±  1.4 (  +4.9)   N 8    1.9 ±  1.4 (  +4.1)   N 9    1.9 ±  1.5 (  +2.4)
+     place from the start, first line, inside the page    words moved  89%   best    7.7 ±  1.8 (  +1.2)   near    7.4 ±  1.9 (  +1.3)   N 8    5.9 ±  1.6 (  +1.0)   N 9    5.8 ±  1.6 (  -0.2)
+     place, last or not, first line, inside the page      words moved  85%   best   12.8 ±  2.4 (  -1.2)   near   12.8 ±  2.4 (  -1.2)   N 8   11.3 ±  2.5 (  -1.6)   N 9    9.8 ±  1.9 (  -2.2)
+     place, line length, first line, inside the hand      words moved  97%   best   12.0 ±  1.5 (  -1.4)   near   12.0 ±  1.5 (  -1.4)   N 8   10.8 ±  2.0 (  -1.7)   N 9   10.4 ±  2.0 (  -2.5)
+     place, last or not, first line, seam, inside the hand words moved  62%   best   15.7 ±  2.0 (  -2.9)   near   15.7 ±  2.0 (  -2.9)   N 8   14.0 ±  2.0 (  -3.2)   N 9   13.1 ±  1.6 (  -4.8)
+
+  written, hand 2, blocks from the first word of a line: 10806 words; the text: best N 10 z 13.4, near the line 13.4, N 8 12.1, N 9 11.2
+     the whole page shuffled                              words moved  98%   best    4.3 ±  1.1 (  +8.3)   near    2.7 ±  1.4 (  +7.5)   N 8    1.6 ±  1.3 (  +7.9)   N 9    1.8 ±  1.5 (  +6.3)
+     place from the start, first line, inside the page    words moved  89%   best   13.6 ±  2.6 (  -0.1)   near   13.6 ±  2.6 (  -0.0)   N 8   13.3 ±  2.7 (  -0.4)   N 9   11.9 ±  1.8 (  -0.4)
+     place, last or not, first line, inside the page      words moved  85%   best   19.0 ±  2.3 (  -2.4)   near   19.0 ±  2.3 (  -2.4)   N 8   18.8 ±  2.5 (  -2.7)   N 9   16.2 ±  2.3 (  -2.1)
+     place, line length, first line, inside the hand      words moved  97%   best   18.0 ±  2.4 (  -1.9)   near   18.0 ±  2.4 (  -1.9)   N 8   17.7 ±  2.5 (  -2.3)   N 9   15.6 ±  2.9 (  -1.5)
+     place, last or not, first line, seam, inside the hand words moved  62%   best   18.6 ±  2.3 (  -2.3)   near   18.6 ±  2.3 (  -2.3)   N 8   17.7 ±  2.6 (  -2.2)   N 9   17.2 ±  2.3 (  -2.6)
+
+  written, hand 3, blocks from the second word of a line: 11703 words; the text: best N 9 z 6.0, near the line 6.0, N 8 5.9, N 9 6.0
+     the whole page shuffled                              words moved  99%   best    3.6 ±  1.0 (  +2.4)   near    1.8 ±  1.2 (  +3.4)   N 8    1.1 ±  1.4 (  +3.4)   N 9    1.0 ±  1.4 (  +3.6)
+     place from the start, first line, inside the page    words moved  92%   best    5.3 ±  1.2 (  +0.6)   near    4.6 ±  1.5 (  +0.9)   N 8    3.2 ±  1.6 (  +1.6)   N 9    3.3 ±  1.8 (  +1.5)
+     place, last or not, first line, inside the page      words moved  89%   best    6.7 ±  1.9 (  -0.4)   near    6.4 ±  2.1 (  -0.2)   N 8    4.7 ±  1.9 (  +0.6)   N 9    5.3 ±  2.0 (  +0.4)
+     place, line length, first line, inside the hand      words moved  97%   best    8.7 ±  2.0 (  -1.4)   near    8.7 ±  2.0 (  -1.3)   N 8    7.0 ±  1.8 (  -0.6)   N 9    7.2 ±  1.6 (  -0.8)
+     place, last or not, first line, seam, inside the hand words moved  66%   best    7.9 ±  1.3 (  -1.5)   near    7.8 ±  1.3 (  -1.4)   N 8    6.8 ±  1.6 (  -0.6)   N 9    6.2 ±  1.7 (  -0.2)
+
+  written, hand 3, blocks from the first word of a line: 11703 words; the text: best N 8 z 8.3, near the line 8.3, N 8 8.3, N 9 8.0
+     the whole page shuffled                              words moved  99%   best    3.6 ±  1.1 (  +4.3)   near    1.9 ±  1.4 (  +4.7)   N 8    1.1 ±  1.6 (  +4.4)   N 9    1.0 ±  1.4 (  +5.1)
+     place from the start, first line, inside the page    words moved  92%   best    8.0 ±  1.6 (  +0.2)   near    7.5 ±  1.9 (  +0.4)   N 8    7.5 ±  1.9 (  +0.4)   N 9    5.8 ±  1.8 (  +1.2)
+     place, last or not, first line, inside the page      words moved  89%   best    9.4 ±  1.9 (  -0.6)   near    9.1 ±  2.2 (  -0.4)   N 8    9.0 ±  2.2 (  -0.3)   N 9    7.3 ±  2.2 (  +0.3)
+     place, line length, first line, inside the hand      words moved  97%   best   13.6 ±  3.3 (  -1.6)   near   13.6 ±  3.3 (  -1.6)   N 8   13.5 ±  3.3 (  -1.6)   N 9   11.7 ±  2.5 (  -1.4)
+     place, last or not, first line, seam, inside the hand words moved  66%   best    9.0 ±  1.7 (  -0.4)   near    8.6 ±  1.7 (  -0.2)   N 8    8.1 ±  1.9 (  +0.1)   N 9    7.4 ±  1.6 (  +0.4)
+
+  careful, hand 1, blocks from the second word of a line: 11915 words; the text: best N 76 z 9.5, near the line 7.0, N 8 7.0, N 9 6.5
+     the whole page shuffled                              words moved  97%   best    3.9 ±  1.1 (  +5.1)   near    2.2 ±  1.3 (  +3.7)   N 8    0.7 ±  1.5 (  +4.2)   N 9    0.9 ±  1.6 (  +3.5)
+     place from the start, first line, inside the page    words moved  78%   best    5.5 ±  1.1 (  +3.6)   near    3.7 ±  1.2 (  +2.7)   N 8    2.4 ±  1.2 (  +3.7)   N 9    2.7 ±  1.1 (  +3.3)
+     place, last or not, first line, inside the page      words moved  72%   best    6.5 ±  0.9 (  +3.2)   near    5.7 ±  1.5 (  +0.9)   N 8    4.8 ±  1.7 (  +1.3)   N 9    4.9 ±  1.6 (  +1.0)
+     place, line length, first line, inside the hand      words moved  94%   best    7.3 ±  1.6 (  +1.4)   near    6.8 ±  1.7 (  +0.1)   N 8    5.7 ±  1.6 (  +0.8)   N 9    5.9 ±  2.0 (  +0.3)
+     place, last or not, first line, seam, inside the hand words moved  49%   best    8.4 ±  1.7 (  +0.6)   near    8.0 ±  1.7 (  -0.6)   N 8    7.7 ±  1.9 (  -0.3)   N 9    7.0 ±  1.6 (  -0.3)
+
+  careful, hand 1, blocks from the first word of a line: 11915 words; the text: best N 8 z 10.7, near the line 10.7, N 8 10.7, N 9 9.0
+     the whole page shuffled                              words moved  97%   best    3.9 ±  1.0 (  +7.1)   near    2.2 ±  1.2 (  +6.9)   N 8    0.8 ±  1.5 (  +6.9)   N 9    1.0 ±  1.6 (  +4.9)
+     place from the start, first line, inside the page    words moved  78%   best    8.5 ±  1.5 (  +1.5)   near    7.3 ±  2.0 (  +1.7)   N 8    5.9 ±  2.0 (  +2.4)   N 9    5.4 ±  1.7 (  +2.1)
+     place, last or not, first line, inside the page      words moved  72%   best    9.5 ±  1.3 (  +1.0)   near    8.8 ±  1.8 (  +1.1)   N 8    7.6 ±  2.2 (  +1.4)   N 9    7.1 ±  2.0 (  +0.9)
+     place, line length, first line, inside the hand      words moved  94%   best   12.2 ±  1.8 (  -0.8)   near   12.0 ±  1.7 (  -0.7)   N 8   11.0 ±  1.9 (  -0.2)   N 9   10.6 ±  2.1 (  -0.8)
+     place, last or not, first line, seam, inside the hand words moved  49%   best   10.4 ±  1.7 (  +0.2)   near    9.6 ±  1.9 (  +0.6)   N 8    9.4 ±  2.1 (  +0.6)   N 9    7.5 ±  1.6 (  +0.9)
+
+  careful, hand 2, blocks from the second word of a line: 12783 words; the text: best N 71 z 15.1, near the line 10.4, N 8 6.4, N 9 7.0
+     the whole page shuffled                              words moved  97%   best    4.4 ±  0.9 ( +12.0)   near    2.0 ±  1.2 (  +7.0)   N 8    1.3 ±  1.4 (  +3.7)   N 9    0.9 ±  1.3 (  +4.8)
+     place from the start, first line, inside the page    words moved  88%   best    8.2 ±  1.8 (  +3.8)   near    5.4 ±  1.7 (  +3.0)   N 8    3.8 ±  1.6 (  +1.6)   N 9    3.7 ±  1.6 (  +2.0)
+     place, last or not, first line, inside the page      words moved  84%   best   10.1 ±  2.0 (  +2.6)   near    8.4 ±  2.1 (  +1.0)   N 8    6.9 ±  1.6 (  -0.3)   N 9    6.5 ±  1.8 (  +0.3)
+     place, line length, first line, inside the hand      words moved  95%   best   10.9 ±  1.6 (  +2.6)   near   10.1 ±  1.8 (  +0.2)   N 8    8.8 ±  1.8 (  -1.3)   N 9    8.6 ±  1.8 (  -0.9)
+     place, last or not, first line, seam, inside the hand words moved  49%   best   13.0 ±  2.0 (  +1.1)   near   13.0 ±  2.0 (  -1.3)   N 8   11.0 ±  1.7 (  -2.6)   N 9   12.1 ±  1.9 (  -2.7)
+
+  careful, hand 2, blocks from the first word of a line: 12783 words; the text: best N 8 z 26.8, near the line 26.8, N 8 26.8, N 9 23.5
+     the whole page shuffled                              words moved  97%   best    4.4 ±  0.8 ( +28.0)   near    2.0 ±  1.1 ( +23.0)   N 8    1.2 ±  1.4 ( +18.7)   N 9    1.1 ±  1.3 ( +16.9)
+     place from the start, first line, inside the page    words moved  88%   best   26.8 ±  3.9 (  +0.0)   near   26.8 ±  3.9 (  +0.0)   N 8   26.7 ±  3.9 (  +0.0)   N 9   22.8 ±  3.7 (  +0.2)
+     place, last or not, first line, inside the page      words moved  84%   best   29.3 ±  3.6 (  -0.7)   near   29.3 ±  3.6 (  -0.7)   N 8   29.3 ±  3.6 (  -0.7)   N 9   25.2 ±  3.6 (  -0.5)
+     place, line length, first line, inside the hand      words moved  95%   best   25.2 ±  3.3 (  +0.5)   near   25.2 ±  3.3 (  +0.5)   N 8   25.2 ±  3.3 (  +0.5)   N 9   21.7 ±  3.3 (  +0.5)
+     place, last or not, first line, seam, inside the hand words moved  49%   best   29.6 ±  3.2 (  -0.9)   near   29.6 ±  3.2 (  -0.9)   N 8   29.3 ±  3.2 (  -0.8)   N 9   28.0 ±  3.0 (  -1.5)
+
+  careful, hand 3, blocks from the second word of a line: 14265 words; the text: best N 19 z 9.0, near the line 6.4, N 8 5.7, N 9 4.6
+     the whole page shuffled                              words moved  98%   best    4.3 ±  1.1 (  +4.3)   near    1.9 ±  1.3 (  +3.5)   N 8    1.4 ±  1.4 (  +3.1)   N 9    1.1 ±  1.3 (  +2.7)
+     place from the start, first line, inside the page    words moved  91%   best    6.0 ±  1.7 (  +1.8)   near    4.5 ±  2.0 (  +1.0)   N 8    3.4 ±  1.6 (  +1.4)   N 9    4.0 ±  2.0 (  +0.3)
+     place, last or not, first line, inside the page      words moved  88%   best    8.7 ±  1.5 (  +0.2)   near    8.4 ±  1.7 (  -1.1)   N 8    6.6 ±  1.9 (  -0.5)   N 9    7.6 ±  1.9 (  -1.5)
+     place, line length, first line, inside the hand      words moved  96%   best   12.2 ±  1.9 (  -1.8)   near   12.2 ±  1.9 (  -3.1)   N 8   11.1 ±  1.8 (  -3.0)   N 9   11.7 ±  2.0 (  -3.6)
+     place, last or not, first line, seam, inside the hand words moved  51%   best    9.8 ±  1.4 (  -0.6)   near    9.4 ±  1.6 (  -1.9)   N 8    8.5 ±  1.6 (  -1.8)   N 9    8.7 ±  1.7 (  -2.4)
+
+  careful, hand 3, blocks from the first word of a line: 14265 words; the text: best N 19 z 17.6, near the line 16.7, N 8 16.7, N 9 13.1
+     the whole page shuffled                              words moved  98%   best    4.4 ±  1.2 ( +11.3)   near    2.2 ±  1.6 (  +9.1)   N 8    1.8 ±  1.6 (  +9.5)   N 9    1.6 ±  1.5 (  +7.7)
+     place from the start, first line, inside the page    words moved  91%   best   21.0 ±  3.5 (  -1.0)   near   21.0 ±  3.5 (  -1.3)   N 8   21.0 ±  3.5 (  -1.3)   N 9   17.0 ±  3.3 (  -1.2)
+     place, last or not, first line, inside the page      words moved  88%   best   24.7 ±  4.1 (  -1.7)   near   24.7 ±  4.1 (  -2.0)   N 8   24.7 ±  4.1 (  -2.0)   N 9   20.9 ±  3.6 (  -2.2)
+     place, line length, first line, inside the hand      words moved  96%   best   30.2 ±  3.9 (  -3.3)   near   30.2 ±  3.9 (  -3.5)   N 8   30.2 ±  3.9 (  -3.5)   N 9   25.7 ±  3.9 (  -3.3)
+     place, last or not, first line, seam, inside the hand words moved  51%   best   20.4 ±  2.8 (  -1.0)   near   20.4 ±  2.8 (  -1.4)   N 8   20.4 ±  2.8 (  -1.4)   N 9   17.0 ±  2.3 (  -1.8)
+
+  loose, hand 1, blocks from the second word of a line: 12423 words; the text: best N 8 z 6.3, near the line 6.3, N 8 6.3, N 9 4.4
+     the whole page shuffled                              words moved  97%   best    3.7 ±  1.1 (  +2.5)   near    2.0 ±  1.3 (  +3.5)   N 8    1.0 ±  1.4 (  +3.9)   N 9    1.1 ±  1.3 (  +2.6)
+     place from the start, first line, inside the page    words moved  78%   best    4.3 ±  1.3 (  +1.6)   near    3.0 ±  1.2 (  +2.9)   N 8    2.6 ±  1.4 (  +2.7)   N 9    1.7 ±  1.1 (  +2.4)
+     place, last or not, first line, inside the page      words moved  73%   best    7.0 ±  1.4 (  -0.4)   near    6.6 ±  1.6 (  -0.2)   N 8    6.4 ±  1.7 (  -0.0)   N 9    5.5 ±  1.7 (  -0.7)
+     place, line length, first line, inside the hand      words moved  93%   best    9.7 ±  2.4 (  -1.4)   near    9.7 ±  2.4 (  -1.4)   N 8    8.7 ±  2.2 (  -1.0)   N 9    8.5 ±  2.7 (  -1.5)
+     place, last or not, first line, seam, inside the hand words moved  46%   best   11.9 ±  1.8 (  -3.1)   near   11.9 ±  1.8 (  -3.1)   N 8   11.7 ±  1.9 (  -2.8)   N 9   10.6 ±  1.4 (  -4.3)
+
+  loose, hand 1, blocks from the first word of a line: 12423 words; the text: best N 13 z 5.7, near the line 4.4, N 8 4.4, N 9 4.2
+     the whole page shuffled                              words moved  97%   best    3.8 ±  1.1 (  +1.7)   near    2.0 ±  1.2 (  +2.0)   N 8    0.8 ±  1.4 (  +2.5)   N 9    1.1 ±  1.3 (  +2.5)
+     place from the start, first line, inside the page    words moved  78%   best    4.4 ±  1.3 (  +1.0)   near    2.9 ±  1.1 (  +1.3)   N 8    2.2 ±  1.3 (  +1.7)   N 9    1.8 ±  1.3 (  +1.9)
+     place, last or not, first line, inside the page      words moved  73%   best    7.1 ±  1.4 (  -1.0)   near    6.6 ±  1.6 (  -1.4)   N 8    6.1 ±  1.7 (  -1.0)   N 9    5.7 ±  1.9 (  -0.8)
+     place, line length, first line, inside the hand      words moved  93%   best   11.0 ±  2.5 (  -2.2)   near   11.0 ±  2.5 (  -2.6)   N 8   10.4 ±  2.6 (  -2.4)   N 9    9.3 ±  2.3 (  -2.2)
+     place, last or not, first line, seam, inside the hand words moved  46%   best   10.7 ±  1.5 (  -3.3)   near   10.5 ±  1.6 (  -3.8)   N 8   10.0 ±  1.7 (  -3.2)   N 9   10.0 ±  1.6 (  -3.6)
+
+  loose, hand 2, blocks from the second word of a line: 13238 words; the text: best N 9 z 12.6, near the line 12.6, N 8 12.1, N 9 12.6
+     the whole page shuffled                              words moved  97%   best    4.0 ±  1.1 (  +8.2)   near    1.9 ±  1.1 (  +9.7)   N 8    1.2 ±  1.1 ( +10.3)   N 9    1.1 ±  1.0 ( +11.8)
+     place from the start, first line, inside the page    words moved  88%   best    8.7 ±  1.1 (  +3.5)   near    7.7 ±  1.6 (  +3.2)   N 8    6.1 ±  1.7 (  +3.5)   N 9    6.0 ±  1.9 (  +3.6)
+     place, last or not, first line, inside the page      words moved  84%   best   14.0 ±  2.2 (  -0.6)   near   13.9 ±  2.3 (  -0.5)   N 8   12.6 ±  2.5 (  -0.2)   N 9   12.6 ±  2.5 (  +0.0)
+     place, line length, first line, inside the hand      words moved  95%   best   17.3 ±  2.2 (  -2.1)   near   17.3 ±  2.2 (  -2.1)   N 8   16.5 ±  2.6 (  -1.7)   N 9   15.8 ±  2.2 (  -1.5)
+     place, last or not, first line, seam, inside the hand words moved  45%   best   18.3 ±  2.7 (  -2.1)   near   18.3 ±  2.7 (  -2.1)   N 8   18.0 ±  2.6 (  -2.2)   N 9   17.2 ±  2.3 (  -2.0)
+
+  loose, hand 2, blocks from the first word of a line: 13238 words; the text: best N 8 z 26.6, near the line 26.6, N 8 26.6, N 9 23.4
+     the whole page shuffled                              words moved  97%   best    4.0 ±  1.0 ( +22.9)   near    1.8 ±  1.2 ( +20.7)   N 8    0.9 ±  1.2 ( +20.7)   N 9    1.1 ±  1.0 ( +22.8)
+     place from the start, first line, inside the page    words moved  88%   best   21.7 ±  2.9 (  +1.7)   near   21.7 ±  2.9 (  +1.7)   N 8   21.5 ±  3.0 (  +1.7)   N 9   18.8 ±  3.0 (  +1.5)
+     place, last or not, first line, inside the page      words moved  84%   best   28.7 ±  3.8 (  -0.6)   near   28.7 ±  3.8 (  -0.6)   N 8   28.7 ±  3.8 (  -0.6)   N 9   25.4 ±  3.8 (  -0.5)
+     place, line length, first line, inside the hand      words moved  95%   best   25.2 ±  4.1 (  +0.3)   near   25.2 ±  4.1 (  +0.3)   N 8   24.9 ±  3.8 (  +0.4)   N 9   23.0 ±  3.9 (  +0.1)
+     place, last or not, first line, seam, inside the hand words moved  45%   best   29.6 ±  3.6 (  -0.9)   near   29.6 ±  3.6 (  -0.9)   N 8   29.6 ±  3.6 (  -0.8)   N 9   25.4 ±  3.1 (  -0.7)
+
+  loose, hand 3, blocks from the second word of a line: 14907 words; the text: best N 8 z 17.1, near the line 17.1, N 8 17.1, N 9 15.9
+     the whole page shuffled                              words moved  98%   best    4.3 ±  0.8 ( +15.3)   near    1.6 ±  1.3 ( +11.8)   N 8    0.8 ±  1.4 ( +11.3)   N 9    0.9 ±  1.4 ( +10.7)
+     place from the start, first line, inside the page    words moved  91%   best    7.5 ±  1.7 (  +5.8)   near    7.2 ±  1.9 (  +5.3)   N 8    5.1 ±  2.0 (  +6.0)   N 9    4.9 ±  1.8 (  +6.3)
+     place, last or not, first line, inside the page      words moved  88%   best   18.2 ±  2.2 (  -0.5)   near   18.2 ±  2.2 (  -0.5)   N 8   16.4 ±  2.5 (  +0.3)   N 9   15.9 ±  2.3 (  +0.0)
+     place, line length, first line, inside the hand      words moved  96%   best   20.1 ±  2.1 (  -1.4)   near   20.1 ±  2.1 (  -1.4)   N 8   19.0 ±  2.1 (  -0.9)   N 9   18.6 ±  2.4 (  -1.1)
+     place, last or not, first line, seam, inside the hand words moved  46%   best   20.8 ±  2.0 (  -1.9)   near   20.8 ±  2.0 (  -1.9)   N 8   19.1 ±  2.0 (  -1.0)   N 9   19.0 ±  2.1 (  -1.4)
+
+  loose, hand 3, blocks from the first word of a line: 14907 words; the text: best N 8 z 18.7, near the line 18.7, N 8 18.7, N 9 17.9
+     the whole page shuffled                              words moved  98%   best    4.3 ±  0.8 ( +17.9)   near    1.7 ±  1.5 ( +11.4)   N 8    1.0 ±  1.6 ( +11.4)   N 9    1.0 ±  1.6 ( +10.5)
+     place from the start, first line, inside the page    words moved  91%   best   12.6 ±  2.9 (  +2.1)   near   12.5 ±  2.9 (  +2.1)   N 8   12.4 ±  3.1 (  +2.0)   N 9   10.9 ±  2.9 (  +2.5)
+     place, last or not, first line, inside the page      words moved  88%   best   22.7 ±  3.2 (  -1.2)   near   22.7 ±  3.2 (  -1.2)   N 8   22.4 ±  3.4 (  -1.1)   N 9   21.0 ±  3.2 (  -1.0)
+     place, line length, first line, inside the hand      words moved  96%   best   28.1 ±  2.7 (  -3.4)   near   28.1 ±  2.7 (  -3.4)   N 8   28.0 ±  2.8 (  -3.3)   N 9   25.8 ±  3.0 (  -2.6)
+     place, last or not, first line, seam, inside the hand words moved  46%   best   22.7 ±  2.4 (  -1.7)   near   22.7 ±  2.4 (  -1.7)   N 8   22.5 ±  2.6 (  -1.5)   N 9   21.2 ±  2.2 (  -1.5)
+
+  control: the same text written through a grille of 9 cells (blocks from the second word of a line, the words of a block put into a fixed order); z at N 9 against the planted text dealt by place (last or not, first line) inside the page, and the best N; 0% is the text itself
+     careful  hand 1    0% of the blocks through the grille: z at N 9    6.5, null   4.0 ± 1.1 (  +2.4); best N 76 z 9.5
+     careful  hand 1   25% of the blocks through the grille: z at N 9    5.9, null   3.8 ± 0.9 (  +2.2); best N 66 z 7.2
+     careful  hand 1   50% of the blocks through the grille: z at N 9    4.4, null   2.8 ± 1.6 (  +1.0); best N 39 z 6.8
+     careful  hand 1  100% of the blocks through the grille: z at N 9    9.1, null   3.4 ± 1.8 (  +3.2); best N 9 z 9.1
+     careful  hand 2    0% of the blocks through the grille: z at N 9    7.0, null   6.7 ± 1.9 (  +0.2); best N 71 z 15.1
+     careful  hand 2   25% of the blocks through the grille: z at N 9    8.0, null   6.0 ± 2.0 (  +1.0); best N 71 z 15.8
+     careful  hand 2   50% of the blocks through the grille: z at N 9    8.4, null   6.0 ± 1.6 (  +1.5); best N 71 z 13.0
+     careful  hand 2  100% of the blocks through the grille: z at N 9   14.7, null   6.3 ± 1.6 (  +5.4); best N 9 z 14.7
+     careful  hand 3    0% of the blocks through the grille: z at N 9    4.6, null   7.2 ± 1.1 (  -2.3); best N 19 z 9.0
+     careful  hand 3   25% of the blocks through the grille: z at N 9    4.1, null   5.7 ± 1.1 (  -1.4); best N 17 z 6.7
+     careful  hand 3   50% of the blocks through the grille: z at N 9    6.4, null   8.2 ± 2.0 (  -0.9); best N 17 z 10.4
+     careful  hand 3  100% of the blocks through the grille: z at N 9    6.2, null   6.4 ± 2.2 (  -0.1); best N 19 z 7.6
+     loose    hand 1    0% of the blocks through the grille: z at N 9    4.4, null   5.9 ± 2.3 (  -0.7); best N 8 z 6.3
+     loose    hand 1   25% of the blocks through the grille: z at N 9    3.9, null   3.0 ± 1.7 (  +0.5); best N 8 z 5.1
+     loose    hand 1   50% of the blocks through the grille: z at N 9    1.6, null   2.7 ± 1.3 (  -0.9); best N 54 z 3.5
+     loose    hand 1  100% of the blocks through the grille: z at N 9    5.4, null   2.0 ± 1.3 (  +2.6); best N 9 z 5.4
+     loose    hand 2    0% of the blocks through the grille: z at N 9   12.6, null  12.8 ± 2.6 (  -0.1); best N 9 z 12.6
+     loose    hand 2   25% of the blocks through the grille: z at N 9   12.2, null  10.5 ± 2.3 (  +0.8); best N 9 z 12.2
+     loose    hand 2   50% of the blocks through the grille: z at N 9    8.7, null   8.8 ± 2.5 (  -0.1); best N 29 z 9.5
+     loose    hand 2  100% of the blocks through the grille: z at N 9   17.9, null   8.7 ± 2.3 (  +4.0); best N 9 z 17.9
+     loose    hand 3    0% of the blocks through the grille: z at N 9   15.9, null  15.1 ± 1.5 (  +0.6); best N 8 z 17.1
+     loose    hand 3   25% of the blocks through the grille: z at N 9   13.2, null  12.8 ± 2.9 (  +0.2); best N 12 z 15.9
+     loose    hand 3   50% of the blocks through the grille: z at N 9   14.6, null  14.3 ± 2.5 (  +0.1); best N 12 z 16.5
+     loose    hand 3  100% of the blocks through the grille: z at N 9   22.2, null  12.0 ± 2.7 (  +3.7); best N 10 z 23.7
