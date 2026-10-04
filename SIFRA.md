@@ -158,6 +158,8 @@ Po rozdělení slitých slov se přeměřily jen tři testy periody (klíč po s
 
 Co ukázal průchod očima (4. 10., I28): stejné slovo stojí i na jedné stránce u dvou různě vypadajících věcí (`oky` u dvou kořenů na f99r, `okeody` na f102v1, `daldy` a `dal` u dvou žen na f75v). Uvnitř jedné stránky je klíč jeden, takže čtení „jméno věci pod klíčem stránky“ tohle nevysvětlí; obecná slova ano. Jinak oči mezi čteními nerozhodnou.
 
+Co ukázalo hledání pravidla (5. 10., [zápis](EXPERIMENTY.md#jsou-popisky-jmena-veci-zapsana-klicem-podle-stranky), I29): pravidlo mezi stránkami se nenašlo. Klíč podle stránky, který by měnil koncovku nad společným seznamem věcí, by test v zodiaku viděl s odchylkou +49 až +61; rukopis má +0,9. Jedna záměna začátku, koncovky nebo vysokého znaku mezi dvěma stránkami nevysvětlí nic (−1,6 až −6,1). Stránky sdílejí celá slova, a sdílené popisky jsou běžná slova textu (medián 14 výskytů), kdežto popisky z jediné stránky v textu většinou nejsou. To sedí na obecná slova. Otevřené zůstává jen to, co test nevidí: klíč nad celým slovem a jiný seznam věcí na každé stránce.
+
 Co už víme a co druhé čtení brzdí: obliba koncovek archu se nechová jako klíč, který přehazuje významy (H17), a klíč „znak řádku × stránka“ v textu není (A24). Popisky samy se takhle ale nezkoušely. Jak na to: vzít dvojice „stejný popisek, různé věci, různé stránky“ a dvojice „stejná věc, různé stránky“ (rostliny nakreslené v herbáři i ve farmacii) a hledat, čím se ty stránky liší a jestli jedno pravidlo převádí popisky mezi nimi. Je to v [TODO](TODO.md#ted).
 
 Popisky se po rozdělení slitých slov nepřeměřovaly: sada měr v `docs/system/tabulky.md` bere jen text odstavců. Čísla v tabulce platí pro popisky, jak jsou psané.

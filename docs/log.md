@@ -3209,3 +3209,15 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - na jedné stránce u dvou různých věcí: `oky` f99r, `okeody` f102v1, `daldy` a `dal` f75v.
 - dvojic „stejné slovo, jiná věc, jiná stránka“ 275 u 70 slov: postava × rostlina 79, postava × růžice 42, postava × pás diagramu 35, postava × voda 29.
 - → jména věcí to nejsou; mezi obecnými slovy a klíčem podle stránky oči nerozhodnou, stejné slovo u dvou věcí na téže stránce mluví spíš pro obecná slova.
+
+### Jsou popisky jména věcí zapsaná klíčem podle stránky? (`scripts/label_key.py`, `data/label_key_run.txt`, `docs/pozorovani/popisky_klic.md`; FAKTA I29; námět RemoteFox, spočítal subagent)
+- zodiak, koncovka na stejném místě dvou stránek při nejlepším pootočení a směru: 1,606 proti 1,595 ± 0,013 bitu (+0,9); 34 dvojic stránek, 923 míst, 200 zamíchání uvnitř prstence. Zasazený klíč +48,9 (permutace) a +60,9 (krok po kruhu); při 70 % popisků +8,2 a +2,1; při 50 % +0,7 a +1,4. Když každý prstenec začíná jinde, +5,9 a +6,7 jen při 100 %.
+- ostatních šest rysů, obě zarovnání: −1,7 až +1,0.
+- jedna záměna koncovky mezi dvěma stránkami, zodiak: zisk 0,281 proti 0,314 ± 0,021 (−1,6); zasazený klíč +46,7 a +40,2, při 50 % +9,2 a +7,2, při 25 % −2,0 a +0,5. Všech 43 stránek: koncovka −2,5, začátek −6,1, vysoký znak −2,5; stejných slov 367 proti 300.
+- míra z H17 na popiscích: zodiak −1,3, farmacie +0,7; zasazený klíč +0,1 a −0,6, tedy bez síly.
+- 40 párů rostlin: pořadí vlastní herbářové stránky 0,499 psané, 0,509 s volnou koncovkou, 0,443 s volným vysokým znakem (p 0,09); kontrola najde 10 pravých párů ze 40 v 98 %, 5 ve 22 %. Pět silných párů 0,261 (p 0,023).
+- stránky sdílející popisek: stejný oddíl +3,0 (uvnitř oddílu −2,2), ostatních sedm vlastností do ±2,3; sdílení 377 proti 432,8 ± 15,8.
+- sdílená slova v textu: medián 14 výskytů, 8 % v textu není; slova z jedné stránky medián 0, 60 % není.
+- obliba koncovek stránky v popiscích: korelace +0,127 (+2,4); slova vytažená z textu stránky +0,343 ± 0,060; lázně +0,29 proti +0,33, zodiak −0,08 proti +0,31.
+- dvě chyby opravené během práce: nula u záměny napoprvé vyráběla zdvojená slova; kontrola u obliby stránky srovnávala slova s textem, ze kterého byla vylosována (+0,57 místo +0,34).
+- → klíč podle stránky nad částí slova se společným seznamem věcí není; klíč nad celým slovem test nevidí; sdílené popisky vypadají jako obecná slova.

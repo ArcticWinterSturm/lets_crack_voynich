@@ -2461,6 +2461,28 @@ Mezi „obecná slova“ a „klíč podle stránky“ oči nerozhodnou; obě č
 
 **Soubory:** `scripts/label_crops.py`, `docs/pozorovani/popisky_opakovane.md`, `images/popisky_opakovane/`, FAKTA I28
 
+### Jsou popisky jména věcí zapsaná klíčem podle stránky?
+Námět RemoteFox: stejná věc má na každé stránce jiný popisek a existuje pravidlo, které popisek stránky A převede na popisek stránky B. Pět zkoušek, každá proti zamíchání a se zasazeným klíčem (pevný seznam třiceti věcí napsaný na každou stránku zodiaku klíčem stránky nad osmi koncovkami, jednou jako permutace, jednou jako krok po kruhu; drží se ho 100, 70, 50 nebo 25 % popisků) a s opačnou kontrolou (popisky složené náhodně z obliby stránky).
+
+**Výsledek:** **v silné podobě neplatí; ve slabších test nemá sílu. Žádná z pěti zkoušek pravidlo nenašla.**
+
+| zkouška | rukopis (odchylka od zamíchaného) | zasazený klíč | pozorování |
+|---|---|---|---|
+| zodiak: koncovka na stejném místě dvou stránek, nejlepší pootočení a směr | +0,9 | +48,9 a +60,9; při 70 % popisků +8,2 a +2,1; při 50 % nic | 34 dvojic stránek, 923 míst |
+| totéž, ostatních šest rysů slova | −1,7 až +1,0 | | |
+| jedna záměna koncovky mezi dvěma stránkami, zodiak | −1,6 | +46,7 a +40,2; při 50 % +9,2 a +7,2; při 25 % nic | 66 dvojic stránek |
+| totéž, všech 43 stránek: koncovka / začátek / vysoký znak | −2,5 / −6,1 / −2,5 | | 903 dvojic stránek |
+| 40 párů „táž rostlina ve farmacii a v herbáři“, průměrné pořadí vlastní stránky | 0,50; s volnou koncovkou 0,51 | 10 pravých párů ze 40 najde v 98 %, 5 ve 22 % | |
+
+- **Stránky sdílejí celá slova, ne slova s vyměněnou částí:** stejných slov mezi dvojicemi stránek je 367 proti 300 při rozdání; záměna části nevysvětlí nic navíc.
+- **Sdílí se spíš míň než náhodou:** 377 sdílení proti 433 ± 16 při rozdání. Stránky, které popisek sdílejí, nemají společného nic kromě oddílu.
+- **Sdílené popisky jsou běžná slova textu:** medián 14 výskytů v textu a jen 8 % v textu není. Popisky, které stojí na jediné stránce, mají medián 0 a 60 % jich v textu není. To podporuje čtení „obecná slova“ u sdílených popisků.
+- **Oblibu koncovek své stránky nosí popisky slabě:** korelace +0,13 proti +0,34 u slov vytažených z textu stránky; jen v lázních stejně jako text (+0,29 proti +0,33), v zodiaku vůbec (−0,08 proti +0,31). Čtení „popisek je jen slovo v oblibě stránky“ tím zesláblo.
+
+Test nevidí: klíč nad celým slovem (všechny zkoušky kromě první potřebují, aby z popisku něco zůstalo stát), jiný seznam věcí na každé stránce zodiaku, klíč nad jádry (79 % jader stojí mezi popisky své stránky jednou), klíč, kterého se drží míň než polovina popisků, a prstence zodiaku začínající každý jinde. Míra z H17 na popiscích sílu nemá. Nezávislou recenzí neprošlo.
+
+**Soubory:** `scripts/label_key.py`, `data/label_key_run.txt`, `docs/pozorovani/popisky_klic.md`, FAKTA I29
+
 ## 16. Rešerše
 
 ### Aljamiado a směr čtení

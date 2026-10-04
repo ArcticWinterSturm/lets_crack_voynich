@@ -1,0 +1,335 @@
+54 pages with label words, 1037 label words of three and more glyphs; zodiac: 12 pages, rings f70v2 19+10+1, f70v1 10+5, f71r 10+5, f71v 10+5, f72r1 10+5, f72r2 5+15+9, f72r3 12+11+7, f72v3 18+12, f72v2 18+12, f72v1 20+10, f73r 4+16+10, f73v 4+16+10
+
+
+ALIGNED: bits a feature of the label at a place of one zodiac page says about the feature at the same place of another page
+  mean over the pairs of pages of the same size; in brackets the labels shuffled inside their ring (200 times, mean ± sd), then z
+
+  manuscript (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.121 (0.112 ± 0.012) z  +0.8    best turn 0.295 (0.296 ± 0.012) z  -0.1
+    head of the core  start as transcribed 0.964 (0.980 ± 0.021) z  -0.7    best turn 1.278 (1.289 ± 0.014) z  -0.8
+    ending            start as transcribed 1.301 (1.295 ± 0.024) z  +0.3    best turn 1.606 (1.595 ± 0.013) z  +0.9
+    length            start as transcribed 0.594 (0.614 ± 0.021) z  -0.9    best turn 0.931 (0.930 ± 0.015) z  +0.1
+    first glyph       start as transcribed 0.212 (0.197 ± 0.017) z  +0.9    best turn 0.447 (0.453 ± 0.012) z  -0.5
+    last glyph        start as transcribed 0.705 (0.682 ± 0.023) z  +1.0    best turn 0.991 (0.990 ± 0.013) z  +0.1
+    tall glyph        start as transcribed 0.491 (0.492 ± 0.021) z  -0.1    best turn 0.760 (0.784 ± 0.014) z  -1.7
+
+  control: labels dealt from the fashion of the page (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.089 (0.091 ± 0.009) z  -0.2    best turn 0.252 (0.256 ± 0.011) z  -0.5
+    head of the core  start as transcribed 0.695 (0.691 ± 0.021) z  +0.2    best turn 0.985 (0.980 ± 0.015) z  +0.3
+    ending            start as transcribed 1.049 (1.050 ± 0.020) z  -0.1    best turn 1.321 (1.343 ± 0.014) z  -1.6
+    length            start as transcribed 0.827 (0.829 ± 0.022) z  -0.1    best turn 1.129 (1.147 ± 0.014) z  -1.3
+    first glyph       start as transcribed 0.174 (0.188 ± 0.017) z  -0.8    best turn 0.425 (0.421 ± 0.010) z  +0.5
+    last glyph        start as transcribed 0.469 (0.479 ± 0.022) z  -0.4    best turn 0.737 (0.761 ± 0.013) z  -1.9
+    tall glyph        start as transcribed 0.417 (0.394 ± 0.017) z  +1.3    best turn 0.679 (0.666 ± 0.013) z  +1.0
+
+  planted: permutation of endings, 100% of the labels follow, start of the page lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.070 (0.078 ± 0.009) z  -0.8    best turn 0.212 (0.223 ± 0.010) z  -1.0
+    head of the core  start as transcribed 0.809 (0.749 ± 0.022) z  +2.8    best turn 1.052 (1.041 ± 0.014) z  +0.8
+    ending            start as transcribed 1.726 (1.733 ± 0.018) z  -0.4    best turn 2.555 (1.986 ± 0.012) z +48.9
+    length            start as transcribed 0.927 (0.911 ± 0.023) z  +0.7    best turn 1.209 (1.223 ± 0.013) z  -1.0
+    first glyph       start as transcribed 0.140 (0.135 ± 0.011) z  +0.4    best turn 0.319 (0.319 ± 0.010) z  -0.0
+    last glyph        start as transcribed 0.860 (0.858 ± 0.022) z  +0.1    best turn 1.307 (1.164 ± 0.013) z +10.9
+    tall glyph        start as transcribed 0.360 (0.364 ± 0.017) z  -0.2    best turn 0.639 (0.638 ± 0.014) z  +0.1
+
+  planted: permutation of endings, 70% of the labels follow, start of the page lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.070 (0.084 ± 0.010) z  -1.5    best turn 0.224 (0.233 ± 0.012) z  -0.7
+    head of the core  start as transcribed 0.707 (0.708 ± 0.020) z  -0.1    best turn 0.991 (0.996 ± 0.013) z  -0.4
+    ending            start as transcribed 1.730 (1.712 ± 0.018) z  +1.0    best turn 2.070 (1.971 ± 0.012) z  +8.2
+    length            start as transcribed 0.803 (0.748 ± 0.024) z  +2.3    best turn 1.048 (1.065 ± 0.013) z  -1.3
+    first glyph       start as transcribed 0.109 (0.127 ± 0.012) z  -1.5    best turn 0.306 (0.319 ± 0.012) z  -1.1
+    last glyph        start as transcribed 0.815 (0.790 ± 0.022) z  +1.1    best turn 1.096 (1.092 ± 0.014) z  +0.3
+    tall glyph        start as transcribed 0.362 (0.370 ± 0.017) z  -0.5    best turn 0.647 (0.648 ± 0.015) z  -0.1
+
+  planted: permutation of endings, 50% of the labels follow, start of the page lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.090 (0.085 ± 0.009) z  +0.6    best turn 0.226 (0.219 ± 0.010) z  +0.7
+    head of the core  start as transcribed 0.753 (0.761 ± 0.021) z  -0.4    best turn 1.063 (1.050 ± 0.014) z  +0.9
+    ending            start as transcribed 1.239 (1.269 ± 0.024) z  -1.3    best turn 1.568 (1.559 ± 0.013) z  +0.7
+    length            start as transcribed 0.762 (0.776 ± 0.020) z  -0.7    best turn 1.075 (1.084 ± 0.015) z  -0.6
+    first glyph       start as transcribed 0.137 (0.129 ± 0.012) z  +0.7    best turn 0.300 (0.291 ± 0.010) z  +0.9
+    last glyph        start as transcribed 0.782 (0.808 ± 0.021) z  -1.2    best turn 1.115 (1.104 ± 0.014) z  +0.8
+    tall glyph        start as transcribed 0.380 (0.406 ± 0.019) z  -1.3    best turn 0.689 (0.680 ± 0.014) z  +0.6
+
+  planted: permutation of endings, 100% of the labels follow, start of every ring lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.077 (0.080 ± 0.008) z  -0.3    best turn 0.215 (0.199 ± 0.008) z  +2.0
+    head of the core  start as transcribed 0.629 (0.644 ± 0.020) z  -0.7    best turn 0.895 (0.908 ± 0.012) z  -1.1
+    ending            start as transcribed 1.372 (1.342 ± 0.022) z  +1.4    best turn 1.717 (1.638 ± 0.013) z  +5.9
+    length            start as transcribed 0.681 (0.655 ± 0.022) z  +1.1    best turn 0.959 (0.962 ± 0.014) z  -0.2
+    first glyph       start as transcribed 0.102 (0.105 ± 0.009) z  -0.3    best turn 0.249 (0.238 ± 0.009) z  +1.2
+    last glyph        start as transcribed 0.504 (0.465 ± 0.020) z  +1.9    best turn 0.773 (0.738 ± 0.013) z  +2.7
+    tall glyph        start as transcribed 0.346 (0.350 ± 0.017) z  -0.2    best turn 0.591 (0.593 ± 0.013) z  -0.2
+
+  planted: permutation of endings, 70% of the labels follow, start of every ring lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.115 (0.102 ± 0.010) z  +1.3    best turn 0.260 (0.261 ± 0.012) z  -0.1
+    head of the core  start as transcribed 0.773 (0.780 ± 0.021) z  -0.3    best turn 1.072 (1.064 ± 0.011) z  +0.7
+    ending            start as transcribed 1.629 (1.611 ± 0.020) z  +0.9    best turn 1.888 (1.878 ± 0.013) z  +0.8
+    length            start as transcribed 0.754 (0.713 ± 0.022) z  +1.8    best turn 1.029 (1.025 ± 0.015) z  +0.2
+    first glyph       start as transcribed 0.190 (0.166 ± 0.012) z  +2.0    best turn 0.366 (0.363 ± 0.012) z  +0.2
+    last glyph        start as transcribed 0.790 (0.747 ± 0.021) z  +2.0    best turn 1.105 (1.062 ± 0.015) z  +2.9
+    tall glyph        start as transcribed 0.425 (0.416 ± 0.017) z  +0.5    best turn 0.706 (0.694 ± 0.012) z  +1.0
+
+  planted: permutation of endings, 50% of the labels follow, start of every ring lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.076 (0.078 ± 0.009) z  -0.3    best turn 0.212 (0.209 ± 0.009) z  +0.4
+    head of the core  start as transcribed 0.721 (0.718 ± 0.021) z  +0.1    best turn 0.999 (0.992 ± 0.013) z  +0.6
+    ending            start as transcribed 1.494 (1.512 ± 0.018) z  -1.0    best turn 1.764 (1.785 ± 0.012) z  -1.9
+    length            start as transcribed 0.674 (0.709 ± 0.022) z  -1.6    best turn 1.024 (1.029 ± 0.013) z  -0.4
+    first glyph       start as transcribed 0.137 (0.136 ± 0.012) z  +0.1    best turn 0.294 (0.294 ± 0.010) z  +0.0
+    last glyph        start as transcribed 0.610 (0.614 ± 0.022) z  -0.1    best turn 0.894 (0.908 ± 0.014) z  -1.0
+    tall glyph        start as transcribed 0.399 (0.412 ± 0.017) z  -0.7    best turn 0.676 (0.677 ± 0.013) z  -0.1
+
+  planted: step along a ring of endings, 100% of the labels follow, start of the page lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.074 (0.086 ± 0.010) z  -1.2    best turn 0.232 (0.246 ± 0.015) z  -1.0
+    head of the core  start as transcribed 0.690 (0.666 ± 0.019) z  +1.3    best turn 0.952 (0.949 ± 0.013) z  +0.2
+    ending            start as transcribed 1.489 (1.513 ± 0.022) z  -1.1    best turn 2.572 (1.802 ± 0.013) z +60.9
+    length            start as transcribed 0.883 (0.900 ± 0.023) z  -0.8    best turn 1.234 (1.219 ± 0.014) z  +1.1
+    first glyph       start as transcribed 0.114 (0.123 ± 0.011) z  -0.9    best turn 0.302 (0.316 ± 0.012) z  -1.2
+    last glyph        start as transcribed 0.642 (0.656 ± 0.020) z  -0.7    best turn 1.244 (0.964 ± 0.014) z +20.6
+    tall glyph        start as transcribed 0.348 (0.338 ± 0.018) z  +0.6    best turn 0.623 (0.603 ± 0.014) z  +1.4
+
+  planted: step along a ring of endings, 70% of the labels follow, start of the page lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.075 (0.071 ± 0.009) z  +0.5    best turn 0.212 (0.213 ± 0.012) z  -0.0
+    head of the core  start as transcribed 0.703 (0.725 ± 0.019) z  -1.2    best turn 1.022 (1.000 ± 0.013) z  +1.7
+    ending            start as transcribed 1.859 (1.864 ± 0.017) z  -0.3    best turn 2.140 (2.114 ± 0.012) z  +2.1
+    length            start as transcribed 0.794 (0.803 ± 0.023) z  -0.4    best turn 1.101 (1.112 ± 0.013) z  -0.9
+    first glyph       start as transcribed 0.119 (0.119 ± 0.011) z  -0.1    best turn 0.296 (0.299 ± 0.012) z  -0.2
+    last glyph        start as transcribed 0.642 (0.630 ± 0.020) z  +0.6    best turn 0.983 (0.936 ± 0.013) z  +3.5
+    tall glyph        start as transcribed 0.302 (0.333 ± 0.017) z  -1.8    best turn 0.604 (0.596 ± 0.013) z  +0.6
+
+  planted: step along a ring of endings, 50% of the labels follow, start of the page lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.088 (0.109 ± 0.010) z  -2.1    best turn 0.260 (0.275 ± 0.011) z  -1.3
+    head of the core  start as transcribed 0.801 (0.790 ± 0.020) z  +0.5    best turn 1.056 (1.063 ± 0.012) z  -0.6
+    ending            start as transcribed 1.206 (1.173 ± 0.020) z  +1.7    best turn 1.490 (1.471 ± 0.013) z  +1.4
+    length            start as transcribed 0.603 (0.611 ± 0.022) z  -0.4    best turn 0.936 (0.916 ± 0.013) z  +1.5
+    first glyph       start as transcribed 0.158 (0.182 ± 0.015) z  -1.7    best turn 0.375 (0.390 ± 0.012) z  -1.2
+    last glyph        start as transcribed 0.694 (0.667 ± 0.021) z  +1.3    best turn 0.962 (0.964 ± 0.014) z  -0.1
+    tall glyph        start as transcribed 0.395 (0.374 ± 0.019) z  +1.1    best turn 0.651 (0.638 ± 0.014) z  +0.9
+
+  planted: step along a ring of endings, 100% of the labels follow, start of every ring lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.109 (0.097 ± 0.011) z  +1.1    best turn 0.293 (0.258 ± 0.011) z  +3.1
+    head of the core  start as transcribed 0.715 (0.742 ± 0.018) z  -1.5    best turn 1.018 (1.030 ± 0.012) z  -1.0
+    ending            start as transcribed 1.103 (1.093 ± 0.022) z  +0.4    best turn 1.479 (1.389 ± 0.013) z  +6.7
+    length            start as transcribed 0.744 (0.729 ± 0.022) z  +0.7    best turn 1.045 (1.037 ± 0.015) z  +0.6
+    first glyph       start as transcribed 0.158 (0.146 ± 0.014) z  +0.9    best turn 0.390 (0.355 ± 0.010) z  +3.5
+    last glyph        start as transcribed 0.571 (0.545 ± 0.019) z  +1.4    best turn 0.887 (0.837 ± 0.012) z  +4.0
+    tall glyph        start as transcribed 0.441 (0.442 ± 0.018) z  -0.1    best turn 0.719 (0.727 ± 0.013) z  -0.6
+
+  planted: step along a ring of endings, 70% of the labels follow, start of every ring lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.065 (0.070 ± 0.008) z  -0.6    best turn 0.204 (0.201 ± 0.011) z  +0.2
+    head of the core  start as transcribed 0.729 (0.717 ± 0.020) z  +0.6    best turn 1.016 (1.008 ± 0.013) z  +0.7
+    ending            start as transcribed 1.304 (1.315 ± 0.022) z  -0.5    best turn 1.619 (1.605 ± 0.014) z  +1.0
+    length            start as transcribed 0.767 (0.738 ± 0.023) z  +1.2    best turn 1.026 (1.053 ± 0.014) z  -1.8
+    first glyph       start as transcribed 0.129 (0.116 ± 0.012) z  +1.0    best turn 0.297 (0.294 ± 0.012) z  +0.2
+    last glyph        start as transcribed 0.648 (0.637 ± 0.022) z  +0.5    best turn 0.939 (0.928 ± 0.013) z  +0.8
+    tall glyph        start as transcribed 0.412 (0.387 ± 0.019) z  +1.3    best turn 0.672 (0.664 ± 0.013) z  +0.6
+
+  planted: step along a ring of endings, 50% of the labels follow, start of every ring lost (34 pairs of pages, 923 places)
+    beginning         start as transcribed 0.062 (0.072 ± 0.008) z  -1.1    best turn 0.213 (0.223 ± 0.011) z  -0.9
+    head of the core  start as transcribed 0.733 (0.723 ± 0.021) z  +0.5    best turn 0.997 (1.001 ± 0.012) z  -0.3
+    ending            start as transcribed 1.687 (1.690 ± 0.017) z  -0.2    best turn 1.956 (1.950 ± 0.012) z  +0.5
+    length            start as transcribed 0.711 (0.688 ± 0.022) z  +1.1    best turn 1.002 (0.993 ± 0.015) z  +0.6
+    first glyph       start as transcribed 0.115 (0.129 ± 0.013) z  -1.1    best turn 0.318 (0.323 ± 0.011) z  -0.4
+    last glyph        start as transcribed 0.712 (0.720 ± 0.020) z  -0.4    best turn 1.011 (1.029 ± 0.014) z  -1.3
+    tall glyph        start as transcribed 0.370 (0.365 ± 0.017) z  +0.3    best turn 0.633 (0.640 ± 0.014) z  -0.5
+
+
+SUBSTITUTED: pairs of label words of two pages with the same rest and another or the same value of the slot
+  pairs = with the same rest; identical = the same value; explained = by the best single substitution between the two pages;
+  gain = (explained - identical) / pairs; in brackets the gain with the slot values dealt again inside every page (100 times, mean ± sd), then z
+
+  zodiac (12 pages, 66 pairs of pages, 316 different label words)
+    beginning   pairs    83  identical   58 (dealt   42.5)  explained    67  gain 0.108 (0.233 ± 0.061) z  -2.1
+    core        pairs  2878  identical   58 (dealt   35.0)  explained   823  gain 0.266 (0.270 ± 0.005) z  -0.8
+    ending      pairs   413  identical   58 (dealt   47.4)  explained   174  gain 0.281 (0.314 ± 0.021) z  -1.6
+    tall glyph  pairs   132  identical   51 (dealt   44.7)  explained    88  gain 0.280 (0.323 ± 0.046) z  -0.9
+
+  pharma (13 pages, 78 pairs of pages, 225 different label words)
+    beginning   pairs    27  identical   17 (dealt   10.4)  explained    25  gain 0.296 (0.484 ± 0.099) z  -1.9
+    core        pairs   967  identical   17 (dealt    6.5)  explained   431  gain 0.428 (0.444 ± 0.005) z  -3.1
+    ending      pairs   108  identical   17 (dealt   14.8)  explained    74  gain 0.528 (0.523 ± 0.049) z  +0.1
+    tall glyph  pairs    28  identical   15 (dealt    9.4)  explained    23  gain 0.286 (0.471 ± 0.087) z  -2.1
+
+  baths (8 pages, 28 pairs of pages, 104 different label words)
+    beginning   pairs    22  identical   10 (dealt    7.6)  explained    14  gain 0.182 (0.302 ± 0.092) z  -1.3
+    core        pairs   231  identical   10 (dealt    5.6)  explained   104  gain 0.407 (0.434 ± 0.015) z  -1.8
+    ending      pairs    78  identical   10 (dealt    8.9)  explained    40  gain 0.385 (0.393 ± 0.042) z  -0.2
+    tall glyph  pairs    19  identical    9 (dealt    9.0)  explained    13  gain 0.211 (0.267 ± 0.093) z  -0.6
+
+  astronomy and cosmology (9 pages, 36 pairs of pages, 306 different label words)
+    beginning   pairs    38  identical   21 (dealt   11.9)  explained    28  gain 0.184 (0.368 ± 0.083) z  -2.2
+    core        pairs  1187  identical   21 (dealt    7.5)  explained   286  gain 0.223 (0.231 ± 0.003) z  -2.4
+    ending      pairs   129  identical   21 (dealt   13.0)  explained    56  gain 0.271 (0.333 ± 0.033) z  -1.9
+    tall glyph  pairs    40  identical   10 (dealt    9.4)  explained    21  gain 0.275 (0.304 ± 0.061) z  -0.5
+
+  all pages with labels (43 pages, 903 pairs of pages, 972 different label words)
+    beginning   pairs   620  identical  367 (dealt  229.0)  explained   509  gain 0.229 (0.380 ± 0.025) z  -6.1
+    core        pairs 19721  identical  367 (dealt  185.8)  explained  6010  gain 0.286 (0.293 ± 0.002) z  -3.7
+    ending      pairs  2777  identical  367 (dealt  299.8)  explained  1299  gain 0.336 (0.360 ± 0.010) z  -2.5
+    tall glyph  pairs   733  identical  285 (dealt  244.0)  explained   505  gain 0.300 (0.354 ± 0.022) z  -2.5
+
+  control: zodiac labels dealt from the fashion of the page (12 pages, 66 pairs of pages, 270 different label words)
+    beginning   pairs    45  identical   22 (dealt   25.2)  explained    32  gain 0.222 (0.177 ± 0.066) z  +0.7
+    core        pairs  2591  identical   22 (dealt   22.2)  explained   557  gain 0.206 (0.209 ± 0.003) z  -0.9
+    ending      pairs   161  identical   22 (dealt   19.4)  explained    75  gain 0.329 (0.347 ± 0.028) z  -0.6
+    tall glyph  pairs    53  identical   20 (dealt   18.9)  explained    39  gain 0.358 (0.387 ± 0.079) z  -0.4
+
+  planted on the zodiac: permutation of endings, 100% of the labels follow (12 pages, 66 pairs of pages, 279 different label words)
+    beginning   pairs   171  identical  165 (dealt   90.1)  explained   166  gain 0.006 (0.137 ± 0.028) z  -4.7
+    core        pairs  2497  identical  165 (dealt   96.4)  explained   693  gain 0.211 (0.238 ± 0.004) z  -6.4
+    ending      pairs  1336  identical  165 (dealt  172.8)  explained  1199  gain 0.774 (0.273 ± 0.011) z +46.7
+    tall glyph  pairs   143  identical  113 (dealt   38.7)  explained   131  gain 0.126 (0.406 ± 0.041) z  -6.9
+
+  planted on the zodiac: permutation of endings, 50% of the labels follow (12 pages, 66 pairs of pages, 264 different label words)
+    beginning   pairs    92  identical   76 (dealt   66.5)  explained    80  gain 0.043 (0.111 ± 0.051) z  -1.3
+    core        pairs  2572  identical   76 (dealt   48.9)  explained   705  gain 0.245 (0.256 ± 0.004) z  -3.1
+    ending      pairs   520  identical   76 (dealt   59.5)  explained   389  gain 0.602 (0.429 ± 0.019) z  +9.2
+    tall glyph  pairs    74  identical   45 (dealt   28.6)  explained    60  gain 0.203 (0.368 ± 0.065) z  -2.6
+
+  planted on the zodiac: permutation of endings, 25% of the labels follow (12 pages, 66 pairs of pages, 237 different label words)
+    beginning   pairs    71  identical   58 (dealt   36.0)  explained    63  gain 0.070 (0.260 ± 0.071) z  -2.7
+    core        pairs  1760  identical   58 (dealt   26.4)  explained   605  gain 0.311 (0.329 ± 0.007) z  -2.6
+    ending      pairs   268  identical   58 (dealt   32.4)  explained   168  gain 0.410 (0.460 ± 0.024) z  -2.0
+    tall glyph  pairs   110  identical   57 (dealt   37.9)  explained    81  gain 0.218 (0.334 ± 0.059) z  -2.0
+
+  planted on the zodiac: step along a ring of endings, 100% of the labels follow (12 pages, 66 pairs of pages, 278 different label words)
+    beginning   pairs   219  identical  211 (dealt  124.9)  explained   211  gain 0.000 (0.125 ± 0.048) z  -2.6
+    core        pairs  2219  identical  211 (dealt  105.0)  explained   583  gain 0.168 (0.225 ± 0.005) z -10.7
+    ending      pairs  1444  identical  211 (dealt  162.1)  explained  1156  gain 0.654 (0.268 ± 0.010) z +40.2
+    tall glyph  pairs   306  identical  208 (dealt   83.9)  explained   253  gain 0.147 (0.315 ± 0.039) z  -4.4
+
+  planted on the zodiac: step along a ring of endings, 50% of the labels follow (12 pages, 66 pairs of pages, 263 different label words)
+    beginning   pairs    88  identical   69 (dealt   43.0)  explained    81  gain 0.136 (0.267 ± 0.056) z  -2.3
+    core        pairs  1652  identical   69 (dealt   31.2)  explained   625  gain 0.337 (0.358 ± 0.006) z  -3.7
+    ending      pairs   443  identical   69 (dealt   49.5)  explained   360  gain 0.657 (0.507 ± 0.021) z  +7.2
+    tall glyph  pairs    69  identical   54 (dealt   21.9)  explained    61  gain 0.101 (0.442 ± 0.065) z  -5.3
+
+  planted on the zodiac: step along a ring of endings, 25% of the labels follow (12 pages, 66 pairs of pages, 234 different label words)
+    beginning   pairs    47  identical   40 (dealt   29.9)  explained    44  gain 0.085 (0.174 ± 0.076) z  -1.2
+    core        pairs  2061  identical   40 (dealt   22.6)  explained   643  gain 0.293 (0.296 ± 0.004) z  -0.8
+    ending      pairs   239  identical   40 (dealt   31.1)  explained   163  gain 0.515 (0.500 ± 0.028) z  +0.5
+    tall glyph  pairs    78  identical   37 (dealt   24.6)  explained    57  gain 0.256 (0.373 ± 0.061) z  -1.9
+
+  cores standing once among the labels of their page (pages with 10 and more label words): mean share 79%, least 34%
+
+
+RENAMED: endings of the labels matched between the two halves of a section by their company (as group_keys.py does for the text)
+  endings standing 6 times and more in both halves; moved = matched with another ending; gain over 'every ending is itself';
+  null = the labels dealt anew into two sets (100 times); planted = the commonest endings of the second half turned by a step
+
+  zodiac: 173 and 156 label words (6 and 6 pages), 7 endings matched
+    manuscript moved 5, gain 0.115 (dealt 0.416 ± 0.225, moved 5.2) z -1.3
+    planted    moved 4, gain 0.427 z +0.1
+
+  pharma: 120 and 107 label words (7 and 6 pages), 7 endings matched
+    manuscript moved 6, gain 1.014 (dealt 0.748 ± 0.374, moved 5.2) z +0.7
+    planted    moved 4, gain 0.516 z -0.6
+
+  baths: 62 and 44 label words (4 and 4 pages), 1 endings matched
+    manuscript moved 0, gain 0.000 (dealt 0.090 ± 0.131, moved 0.9) z -0.7
+    planted    moved 0, gain 0.000 z -0.7
+
+  astronomy and cosmology: 95 and 229 label words (5 and 4 pages), 5 endings matched
+    manuscript moved 4, gain 0.045 (dealt 0.465 ± 0.257, moved 4.2) z -1.6
+    planted    moved 2, gain 0.201 z -1.0
+
+
+PAIRS: the same plant in the pharma section and in the herbal; rank of the herbal page of the plant among all herbal pages
+  by the nearest word to the label (0 nearest, 0.5 no relation); p = share of random herbal pages with a mean rank as low
+
+  literature, strong (5 pairs)
+    as written                   mean rank 0.261  p 0.0230
+    ending free                  mean rank 0.408  p 0.2290
+    beginning free               mean rank 0.473  p 0.4338
+    beginning and ending free    mean rank 0.442  p 0.3267
+    tall glyph free              mean rank 0.224  p 0.0088
+
+  literature, weak (24 pairs)
+    as written                   mean rank 0.527  p 0.6877
+    ending free                  mean rank 0.497  p 0.4723
+    beginning free               mean rank 0.505  p 0.5248
+    beginning and ending free    mean rank 0.489  p 0.3875
+    tall glyph free              mean rank 0.442  p 0.1405
+
+  judged from the pictures (11 pairs)
+    as written                   mean rank 0.546  p 0.7238
+    ending free                  mean rank 0.581  p 0.8407
+    beginning free               mean rank 0.526  p 0.6318
+    beginning and ending free    mean rank 0.540  p 0.6927
+    tall glyph free              mean rank 0.545  p 0.7225
+
+  all (40 pairs)
+    as written                   mean rank 0.499  p 0.4855
+    ending free                  mean rank 0.509  p 0.5893
+    beginning free               mean rank 0.507  p 0.5725
+    beginning and ending free    mean rank 0.497  p 0.4730
+    tall glyph free              mean rank 0.443  p 0.0880
+
+  planted: the label with another ending written into the herbal page of a share of the 40 pairs (form 'ending free'); found = p under 0.05, 40 trials
+    40 of 40 pairs real: mean rank 0.023, found in 100% of trials
+    20 of 40 pairs real: mean rank 0.272, found in 100% of trials
+    10 of 40 pairs real: mean rank 0.388, found in 98% of trials
+     5 of 40 pairs real: mean rank 0.448, found in 22% of trials
+
+
+SHARED: what the pages with the same label word have in common
+  1037 label words on 54 pages, 801 different; on two and more pages 111; pairs of pages sharing a word 265 (weight 377), sharing it at another kind of thing 210 (weight 285)
+  occurrences in the other text: words on two and more pages median 14, words on one page median 0.0; never in the text 8% and 60%
+  weighted mean of the property over the sharing pairs; in brackets the label words dealt among the places (200 times, mean ± sd), then z
+
+  any shared label word
+    dealt among all places: weight 432.8 ± 15.8 (manuscript 377)
+    dealt among places of the section: weight 414.5 ± 13.9 (manuscript 377)
+    same section                               0.244 (265 pairs)   all places 0.189 ± 0.018 z  +3.0   places of the section 0.264 ± 0.009 z  -2.2
+    same hand                                  0.438 (265 pairs)   all places 0.427 ± 0.028 z  +0.4   places of the section 0.448 ± 0.009 z  -1.1
+    same quire                                 0.130 (265 pairs)   all places 0.100 ± 0.015 z  +2.0   places of the section 0.136 ± 0.013 z  -0.5
+    same sheet                                 0.111 (265 pairs)   all places 0.081 ± 0.014 z  +2.2   places of the section 0.109 ± 0.013 z  +0.2
+    endings of the text (cosine)               0.712 (262 pairs)   all places 0.721 ± 0.009 z  -1.1   places of the section 0.721 ± 0.006 z  -1.4
+    20 commonest words of the text (Jaccard)   0.075 (262 pairs)   all places 0.068 ± 0.003 z  +2.3   places of the section 0.071 ± 0.003 z  +1.4
+    first glyphs of the lines (cosine)         0.622 ( 87 pairs)   all places 0.584 ± 0.019 z  +2.0   places of the section 0.588 ± 0.016 z  +2.1
+    letters before the lines (cosine)          0.604 ( 25 pairs)   all places 0.602 ± 0.034 z  +0.0   places of the section 0.606 ± 0.034 z  -0.1
+
+  shared at another kind of thing
+    dealt among all places: weight 353.2 ± 15.8 (manuscript 285)
+    dealt among places of the section: weight 307.9 ± 10.1 (manuscript 285)
+    same section                               0.039 (210 pairs)   all places 0.037 ± 0.010 z  +0.2   places of the section 0.041 ± 0.010 z  -0.3
+    same hand                                  0.270 (210 pairs)   all places 0.310 ± 0.029 z  -1.4   places of the section 0.272 ± 0.013 z  -0.1
+    same quire                                 0.039 (210 pairs)   all places 0.031 ± 0.009 z  +0.8   places of the section 0.037 ± 0.009 z  +0.2
+    same sheet                                 0.025 (210 pairs)   all places 0.023 ± 0.008 z  +0.3   places of the section 0.022 ± 0.007 z  +0.3
+    endings of the text (cosine)               0.674 (207 pairs)   all places 0.698 ± 0.010 z  -2.5   places of the section 0.686 ± 0.008 z  -1.5
+    20 commonest words of the text (Jaccard)   0.065 (207 pairs)   all places 0.061 ± 0.003 z  +1.3   places of the section 0.063 ± 0.003 z  +0.7
+    first glyphs of the lines (cosine)         0.594 ( 71 pairs)   all places 0.567 ± 0.020 z  +1.3   places of the section 0.570 ± 0.018 z  +1.4
+    letters before the lines (cosine)          0.596 ( 21 pairs)   all places 0.599 ± 0.037 z  -0.1   places of the section 0.606 ± 0.039 z  -0.2
+
+
+CARRIED: correlation of the shares of a slot among the labels of a page with the shares in its other text (both centred in the section)
+  pages with 5 label words and 30 words of other text; in brackets the text dealt among the pages of the section (200 times), then z;
+  sheet = the same with the text of the other pages of the sheet instead of the page itself;
+  drawn from the text = as many words as the page has label words taken out of its text and compared with the rest of the text (30 times): what r a label that is a word of its page would give
+
+  zodiac (12 pages, 329 label words, 947 words of text)
+    beginning          r +0.419 (+0.024 ± 0.167) z  +2.4   sheet r +0.155 (12 pages)   drawn from the text r +0.161 ± 0.178
+    head of the core   r -0.031 (+0.024 ± 0.149) z  -0.4   sheet r +0.016 (12 pages)   drawn from the text r +0.201 ± 0.081
+    ending             r -0.082 (+0.009 ± 0.117) z  -0.8   sheet r +0.150 (12 pages)   drawn from the text r +0.307 ± 0.067
+    tall glyph         r -0.201 (+0.004 ± 0.194) z  -1.1   sheet r -0.090 (12 pages)   drawn from the text r +0.321 ± 0.131
+
+  pharma (13 pages, 227 label words, 1844 words of text)
+    beginning          r +0.216 (-0.003 ± 0.191) z  +1.1   sheet r -0.134 (13 pages)   drawn from the text r +0.430 ± 0.123
+    head of the core   r +0.145 (-0.003 ± 0.104) z  +1.4   sheet r +0.212 (13 pages)   drawn from the text r +0.377 ± 0.072
+    ending             r +0.136 (-0.001 ± 0.094) z  +1.4   sheet r +0.046 (13 pages)   drawn from the text r +0.348 ± 0.072
+    tall glyph         r +0.094 (+0.002 ± 0.122) z  +0.8   sheet r +0.209 (13 pages)   drawn from the text r +0.381 ± 0.121
+
+  baths (8 pages, 106 label words, 2621 words of text)
+    beginning          r -0.143 (-0.006 ± 0.227) z  -0.6   sheet r -0.492 (6 pages)   drawn from the text r +0.384 ± 0.143
+    head of the core   r +0.319 (+0.003 ± 0.127) z  +2.5   sheet r +0.053 (6 pages)   drawn from the text r +0.181 ± 0.154
+    ending             r +0.285 (+0.001 ± 0.134) z  +2.1   sheet r +0.081 (6 pages)   drawn from the text r +0.332 ± 0.091
+    tall glyph         r +0.464 (+0.025 ± 0.253) z  +1.7   sheet r -0.269 (6 pages)   drawn from the text r +0.290 ± 0.220
+
+  astronomy and cosmology (9 pages, 324 label words, 1074 words of text)
+    beginning          r +0.010 (-0.031 ± 0.303) z  +0.1   sheet r -0.113 (6 pages)   drawn from the text r +0.635 ± 0.090
+    head of the core   r +0.093 (-0.005 ± 0.110) z  +0.9   sheet r +0.047 (6 pages)   drawn from the text r +0.374 ± 0.096
+    ending             r +0.143 (+0.003 ± 0.091) z  +1.5   sheet r -0.212 (6 pages)   drawn from the text r +0.457 ± 0.102
+    tall glyph         r -0.213 (+0.015 ± 0.255) z  -0.9   sheet r +0.084 (6 pages)   drawn from the text r +0.464 ± 0.173
+
+  all pages with labels (43 pages, 1007 label words, 6780 words of text)
+    beginning          r +0.115 (-0.001 ± 0.125) z  +0.9   sheet r -0.107 (40 pages)   drawn from the text r +0.437 ± 0.065
+    head of the core   r +0.107 (+0.005 ± 0.066) z  +1.5   sheet r +0.072 (40 pages)   drawn from the text r +0.294 ± 0.044
+    ending             r +0.127 (-0.005 ± 0.054) z  +2.4   sheet r +0.041 (40 pages)   drawn from the text r +0.343 ± 0.060
+    tall glyph         r -0.010 (+0.004 ± 0.099) z  -0.1   sheet r +0.022 (40 pages)   drawn from the text r +0.339 ± 0.089
