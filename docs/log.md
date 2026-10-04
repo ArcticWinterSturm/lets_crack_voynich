@@ -3246,3 +3246,16 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - mřížka, bloky od druhého slova, N 8 až 12, rukopis v odchylkách nuly: zamíchaná stránka až +11,8; místo od začátku −0,3 až +5,3; a poslední slovo zůstává poslední −1,2 až +1,0; napříč rukou −3,1 až +0,2; bloky od prvního slova −2,4 až +1,1.
 - kontrola mřížky: rukopis přeskládaný mřížkou 9 oken ve všech blocích +3,2 / +5,4 / −0,1 (opatrně) a +2,6 / +4,0 / +3,7 (volně); čtvrtinu a polovinu bloků test nevidí.
 - → okraje řádku jsou zvláštní, vnitřek ne; na konci řádku se znak přidává nebo zaměňuje; signál mřížky po řezu byl místo slova v řádku.
+
+### Padají pravidelnosti rukopisu samy z šifry, která se srovnává podle posledního znaku? (`scripts/machines_selfsync.py`, `data/machines_selfsync_run.txt`, `docs/pozorovani/stroj_samosrovnani.md`; otázka RemoteFox, spočítal subagent)
+- 110 běhů: 11 strojů × 10 textů, 20 000 slov, 36 měr, čtyři korpusy; asi 50 minut.
+- měr v rozsahu (psaný / očištěný / opatrně / volně): N0 zásoba tvarů bez stavu 12 / 14 / 14 / 16; D1 kotouč celých slov 16 / 16 / 16 / 16; P1 začátek podle posledního znaku 15 / 14 / 18 / 21; P1x bez návratu do klidu 14 / 13 / 17 / 19; P2 se sléváním 16 / 14 / 17 / 22; L1 dvojice písmen 10 / 12 / 13 / 16; M2 nomenklátor 12 / 11 / 17 / 18; W2 heslo pro slovo 11 / 9 / 11 / 13; P3 na přeskáčku 17 / 15 / 20 / 23; P4 na přeskáčku a slévání 19 / 16 / 21 / 23; P1s zamíchaný vstup 17 / 17 / 20 / 22.
+- šev (bity): N0 0,021, D1 0,012, P1 0,355, P1x 0,356, P2 0,349, P3 0,346, P4 0,336, W2 0,724; rukopis 0,245.
+- přes konec řádku (mbit): N0 18,5, P1 31,3, P1x 337, P3 1,9, P4 5,1; rukopis 4,9.
+- různých slov / jednou: N0 923 / 35 %, P1 1 471 / 41 %, P2 1 751 / 48 %, P4 1 934 / 52 %, W2 2 658 / 60 %; rukopis 1 807 / 65 %.
+- návaznost slov: N0 1,12, P1 1,19, P3 0,039, P4 0,036, P1s 0,005; rukopis 0,005.
+- čtení zpět: 100 % písmen (N0, D1, P1, L1, P3), 98,7 % P2, 99,1 % M2, 96,6 % P4, 89,4 % W2; poškozený znak 1,04 až 1,08 jednotky.
+- O2 a O10: slovník 911 a 1 153, slova jednou 14 a 26 %, deset nejčastějších slov 5,7 % proti 23 %, vazba kusů 0,025 proti 0,33, obliba koncovek 2,8 mbit proti 169, šev 0,106.
+- okraj řádku u stroje: začátek nebo vysoký znak u 53 % prvních slov proti 62 % vnitřních; rukopis 88 % proti 59 %.
+- předpovědi v hlavičce skriptu, dvě nevyšly (kotouč celých slov šev nedá; první slovo řádku má začátek méně často).
+- → šev a jeho přetržení na konci řádku padají z postupu samy, když stav mění začátek slova; pořadí řeči, slova psaná jednou a obliba archu ne.

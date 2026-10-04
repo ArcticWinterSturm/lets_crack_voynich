@@ -1982,6 +1982,33 @@ Původní měření E7 a podíl skoro jistých znaků neměly skript a změřily
 
 **Soubory:** `scripts/recheck_exclusions.py`, `data/recheck/`, `docs/pozorovani/vylouceni_po_rezu.md`, FAKTA E7, E8, E15, A10, H17
 
+### Padají pravidelnosti rukopisu samy z šifry, která se srovnává podle posledního znaku?
+Otázka RemoteFox a požadavek z [Provedení](SIFRA.md#provedeni): pravidla nikdo nehlídal, musí z postupu padat sama. Zkoušená šifra: řádek tabulky pro další slovo určuje poslední znak právě napsaného slova, který je vidět na stránce, a každý řádek písma začíná z klidové polohy. Jedenáct strojů nad deseti texty z různých jazyků, 20 000 slov, měřeno [jednou cestou měření](SYSTEM.md) (36 měr, čtyři korpusy). Stroje si z rukopisu berou zásobu tvarů podle četnosti, začátky možné před daným tělem slova a časté poslední znaky; žádnou tabulku „co po čem“. Kontroly: zásoba tvarů bez stavu, postup bez návratu do klidu, zamíchaný vstup.
+
+**Výsledek:** **šev z postupu padá sám, pořadí řeči ne. Nesedí žádná varianta, nejlepší je nad dosavadními šiframi po řezu.**
+
+| stroj | měr z 36 (psaný / očištěný / opatrně / volně) | šev (bity) | přes konec řádku (mbit) | různých slov | z nich jednou | návaznost slov |
+|---|---|---|---|---|---|---|
+| rukopis B | | 0,245 | 5 | 1 807 | 65 % | 0,005 |
+| zásoba tvarů bez stavu | 12 / 14 / 14 / 16 | 0,021 | 19 | 923 | 35 % | 1,12 |
+| kotouč celých slov podle posledního znaku | 16 / 16 / 16 / 16 | 0,012 | 9 | 854 | 24 % | 0,38 |
+| začátek slova podle posledního znaku (P1) | 15 / 14 / 18 / 21 | 0,355 | 31 | 1 471 | 41 % | 1,19 |
+| totéž bez návratu do klidu | 14 / 13 / 17 / 19 | 0,356 | 337 | 1 417 | 40 % | 1,25 |
+| P1 a řádek psaný na přeskáčku a slévání krátkých slov (P4) | 19 / 16 / 21 / 23 | 0,336 | 5 | 1 934 | 52 % | 0,036 |
+| řetěz s dorazem O2 (dřívější) | 10 / 10 / 9 / 10 | | | | | |
+| list se seznamem slov S1 | 18 / 18 / 17 / 15 | | | | | |
+| návod pro písaře | 25 / 25 / 29 / 30 | | | | | |
+
+- **Co z postupu padá samo:** šev uvnitř řádku (0,02 → 0,35 bitu), nula přes konec řádku díky návratu do klidu (bez něj 337 milibitů), to, že poslední znak předpoví začátek dalšího slova líp než celé slovo, a růst slovníku.
+- **Šev je věc začátku slova:** kotouč, který podle posledního znaku otáčí celá slova, šev nedá (0,012). Vznikne, jen když stav mění samotný začátek slova. Sedí to s D19.
+- **Co nepadá:** pořadí řeči (návaznost slov 1,19 bitu; psaní řádku na přeskáčku ji stáhne na 0,036, pořád pětkrát nad rozsahem rukopisu), podíl slov psaných jednou (nejvýš 52 % proti 65 %), obliba koncovek po arších (36 milibitů proti 169), slovo ob jedno, a okraj řádku (první slovo má u stroje začátek méně často než vnitřek, v rukopisu častěji).
+- **Proč dřív padaly O2 a O10:** kruhy po sedmnácti dají malý slovník a krátká slova, a řetěz, který otáčí oba kruhy o polohu napsaného slova, srovná četnosti naplocho (deset nejčastějších slov 5,7 % proti 23 %). Četnosti jader to nebyly.
+- **Čtení zpět:** 100 % písmen vstupu (se sléváním 97 až 99 %); poškozený znak stojí 1,06 jednotky. Čtyři kroky na slovo se seznamem slabik a tabulkou 12 × 6.
+
+Meze: velikost švu jde naladit a není to nález; počet měr dělá z velké části zásoba tvarů (bez postupu 12 až 16), postup přidává 2 až 7; psaní na přeskáčku se neměřilo proti testům přeskládání; deset textů, jedno semeno; návrh se vybíral na dvou textech podle švu a slovníku. Nezávislou recenzí neprošlo.
+
+**Soubory:** `scripts/machines_selfsync.py`, `data/machines_selfsync_run.txt`, `docs/pozorovani/stroj_samosrovnani.md`
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka
