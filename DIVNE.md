@@ -67,6 +67,7 @@ Námitky RemoteFox z debaty 3. a 4. 10. Nejsou to měření, ale každé vysvět
 - **Dobré šifry tehdy nebyly.** Všechny dobové šifry se dnes lámou snadno. Aby tahle odolala, musel by ji někdo navrhnout proti rozborům, které vznikly o stovky let později.
 - **Šifra se musí dát číst.** Co nejde rychle přečíst zpět, pisatel ani adresát nepoužije. U vážné věci snese pomalé čtení, ale ne dešifrování na papír, který pak zůstane ležet.
 - **Obrázky jsou otevřené.** Kdo skrývá text, obvykle neukáže, o čem je. Tady je vidět, že jde o rostliny, lázně a hvězdy; skryté je jen to, co se o nich říká.
+- **Pravidla nikdo nehlídal, a přesto drží.** Skládat slova podle předpisu je bez počítače mechanická práce na papíře. Při ní se chybuje, chyby nikdo nevidí a nejdou snadno ověřit. A nebyl důvod se snažit: stovky let by nikdo nepoznal rozdíl proti hodu kostkou. Pravidla, která text drží, tedy nemohl nikdo dodržovat vědomě. Musí z postupu padat sama, jako vedlejší účinek: řeči, zvyku ruky, nebo pomůcky.
 - **Náhoda by vypadala jinak.** Text, který by vznikl bez pravidel, by měl spoustu chyb a žádnou stavbu. Tenhle má stavbu všude a chyby skoro žádné.
 
 ## Kam dál

@@ -167,9 +167,10 @@ Popisky se po rozdělení slitých slov nepřeměřovaly: sada měr v `docs/syst
 - **[Tvar slova se řídí řádkem písma](docs/clanky/NAMETY.md#5-radek-pisma-ridi-tvar-slova),** a řádky se lámou podle kresby. Text tedy vznikal při psaní na stránku, ne předem.
 - **[Styl jde za rukou](docs/clanky/NAMETY.md#7-styl-jde-za-rukou-ne-za-jazykem),** ne za předlohou: síla švu, `-am`, počet čárek (H11).
 
-Dva požadavky z praxe ručního šifrování (RemoteFox, 4. 10.). Nejsou to měření, ale každý návrh šifry by je měl splnit:
+Tři požadavky z praxe ručního šifrování (RemoteFox, 4. 10.). Nejsou to měření, ale každý návrh šifry by je měl splnit:
 
 - **Čte se bez otevřeného mezikroku.** Pomalé čtení se u vážné věci snese. Dešifrování na papír ne: otevřený text by zůstal ležet a tajení by ztratilo smysl. Šifra tedy musí jít číst slovo po slovu z hlavy nebo s pomůckou, která čtení zrychlí (kotouč, tabulka). Výhrada: vosková tabulka se dá smazat. Obrázky jsou otevřené, takže se neskrývá, o čem kniha je, jen co přesně říká.
+- **Pravidla musí padat z postupu sama.** Jemné pravidelnosti textu (šev, řádek, obliba archu) nikdo v patnáctém století neviděl a nemohl zkontrolovat, a nebyl důvod je držet: od hodu kostkou by je nikdo nerozeznal. Přesto drží u všech rukou. Postup, kde by je písař musel hlídat hlavou, tedy nepřichází v úvahu; pravidelnosti musí být vedlejší účinek toho, jak text vzniká. To platí pro šifru i pro postup bez obsahu a vyřazuje náš návod pro písaře jako doslovný popis toho, co písař dělal.
 - **Chyba nezničí víc než slovo.** Opravy v textu skoro nejsou, zkomolené slovo tedy zůstalo stát a čtenář musel umět pokračovat. V rukopisu tomu odpovídají dvě změřené věci: vazba mezi slovy končí na konci řádku (E1), a jediný prokázaný stav se čte z konce právě napsaného slova, které čtenář vidí na stránce. První znak řádku k tomu potřeba není a sám nic nenastavuje (H17). Znaky přidané navíc před první slovo řádku netvoří řadu ani nenesou stav (A23); jako značka „tady začíná řádek, začni od klidu“ obstojí, jako značka „nastav se na tuhle polohu“ ne.
 
 ## Co je jako šifra vyloučené
