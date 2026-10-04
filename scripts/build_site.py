@@ -69,10 +69,11 @@ SECTION_TITLES = {
 MANIFEST_SECTION = "Korpusy"
 PINNED_DOCUMENTS = [
     "KARTA.md",
+    "RUKOPIS.md",
+    "DIVNE.md",
     "ZMENY.md",
     "ZNACKY.md",
     "SYSTEM.md",
-    "RUKOPIS.md",
     "VLASTNOSTI.md",
     "HYPOTEZY.md",
     "SIFRA.md",
@@ -94,8 +95,9 @@ PINNED_DOCUMENTS = [
     "data/JAZYKY.md",
 ]
 HOME_CARDS = [
-    ("ZMENY.md", "Co je nového", "výsledky podle data, nejnovější nahoře"),
     ("RUKOPIS.md", "Rukopis", "historie, znaky, přepis"),
+    ("DIVNE.md", "Co je na rukopisu divné", "vypadá to jako jazyk, šifra i nesmysl, a není to nic z toho"),
+    ("ZMENY.md", "Co je nového", "výsledky podle data, nejnovější nahoře"),
     ("VLASTNOSTI.md", "Vlastnosti", "co text dělá a nedělá"),
     ("HYPOTEZY.md", "Hypotézy", "co to není, co to může být a proč"),
     ("SIFRA.md", "Vlastnosti šifry", "co by šifra musela umět: jednotka, stav, klíč, pořadí"),
@@ -122,6 +124,8 @@ UNLINKED_SOURCES = (
 # of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
 CODED_SOURCES = (
     "KARTA.md",
+    "DIVNE.md",
+    "ZNACKY.md",
     "ZMENY.md",
     "VLASTNOSTI.md",
     "HYPOTEZY.md",

@@ -1,0 +1,74 @@
+# Co je na rukopisu divné
+
+Seznam rozporů. Každá položka říká, čemu se text podobá a v čem tomu zároveň odporuje, s číslem a odkazem na měření. Nejsou tu výklady, co rukopis je; ty má [Hypotézy](HYPOTEZY.md). Tady je jen to, co nesedí. Stav k 4. 10. 2026.
+
+## Krátce
+
+- **Vypadá to jako jazyk,** ale pořadí slov nenese nic, nic se neopakuje a stránka nemá téma.
+- **Vypadá to jako šifra,** ale znak nese příliš málo, klíč ani perioda v textu nejsou a žádná záměna to nerozlomí.
+- **Vypadá to jako nesmysl,** ale pět písařů drží stejná jemná pravidla a skoro nic neopravují.
+- **Několik vlastností nemá obdobu** v žádném z pěti set textů, které jsme měřili, a žádný z nich nemá dvě těžké vlastnosti najednou.
+- **Žádný ze 74 strojů a šifer,** které jsme postavili, takový text nenapíše.
+
+## Vypadá to jako jazyk, ale
+
+- **Slovník ano, věty ne.** Slovo nese stejně informace jako slovo jazyka (8,9 bitu; jazyky 8,3 až 11,3; C1), slovník je otevřený a dvě třetiny různých slov stojí jen jednou (C2, C3). Předchozí slovo ale o dalším neřekne nic: 0,005 bitu. Z 503 skutečných textů má nejnižší 0,020, druhý nejnižší 0,031 a medián 0,25 (F1).
+- **Nic se neopakuje.** Stejná čtveřice slov za sebou se na tisíc čtveřic najde 0 až 0,8krát. Skutečné texty mají nejméně 1,0 a medián 87. Platí to pro ruce 1 a 3; ruka 2 se po srovnání mezer dostane do rozsahu textů, ale její opakované řady jsou ze šesti nejčastějších slov (F18).
+- **Častá slova nejsou kratší.** V každém jazyce jsou: dvacet nejčastějších slov má 0,44 až 0,67 průměrné délky. V podobě B mají 0,96. Na jádrech slov přitom zkracování platí jako v jazycích (C5).
+- **Sousední slova se neshodují v koncovce.** Románské a slovanské jazyky mají shodu 1,36 až 1,71krát nad náhodu, rukopis 1,04 (G1).
+- **Stránka nemá téma.** Slova se drží svého úseku jen 1,08 až 1,15krát víc než při rozdání náhodou; skutečné texty mají medián 1,5 a nejméně 1,11 (P43). Co se drží pohromadě, je obliba koncovek, a jde za [archem pergamenu](VLASTNOSTI.md#stranka-arch-podoby-a-a-b), ne za obrázkem (H5).
+- **Popisky vypadají jako jména, ale nejdou přiřadit.** 87 % popisků je jedno slovo, jen 13 % patří mezi sto nejčastějších slov textu a 47 % se v textu vůbec nevyskytuje (I1, I2). Vypadá to jako názvy. Stejné slovo ale stojí u různých druhů věcí a v lázních se tři čtvrtiny popisků v textu najdou (I11).
+
+## Vypadá to jako šifra, ale
+
+- **Znak nese příliš málo.** 1,7 až 2,15 bitu na znak. Z 503 textů se tam vejdou tři, všechny klasická čínština psaná po slabikách; ostatní začínají na 2,69.
+- **Znaky mají ve slově pevná místa.** Pevnost pozic 0,80; běžné texty 0,58 až 0,71 (A3). Slovo je skoro celé popsané pravidlem, který znak smí po kterém: poměr 1,14 proti 1,6 až 2,0 u jazyků (A5). Šifra, která nahrazuje písmena, by stavbu slova vzala z jazyka, ne takhle pevnou.
+- **Záměna to není.** Lamač přísné záměny rozlomí každý ze 463 zkušebních textů. Rukopis nerozlomí pod žádným jazykem ([zápis](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum)).
+- **Klíč ani perioda.** Klíč posouvaný po slovech by zvedl shodu na násobcích periody na 1,39 až 1,70; rukopis má 1,00 (F20). Kolo krokované po slově, řádku nebo archu nechá periodu; žádná nepřešla práh. Platí to i po rozdělení slitých slov.
+- **Slovník není z tabulky.** Šifra, která píše slovo za písmeno z pevné tabulky, má uzavřený slovník a slova rozprostřená rovnoměrně. Rukopis má slovník otevřený a častá slova se shlukují (C3, H3).
+
+## Vypadá to jako nesmysl, ale
+
+- **Pět písařů, stejná pravidla.** U všech rukou stojí `q` na začátku slova v 98 až 100 % a `n` na konci v 97,5 až 100 %. Hlavní výsledky platí u každé ruky zvlášť (H11, H12, [Písaři](PISARI.md)).
+- **Skoro žádné opravy.** Přepis značí 34 možných oprav na 5 225 řádcích; zásah písaře je možný u 13 a jistý u 3. Žádná nemění běžné slovo na jiné běžné (P35). Kdo opisuje nebo vymýšlí, chybuje častěji.
+- **Pravidla jsou jemná a mají přesné hranice.** Konec slova řídí začátek dalšího: 0,24 bitu, jazyky kolem 0,10 (D1). A přesně na konci řádku to přestane: uvnitř řádku 247 milibitů, přes konec řádku 5. Zalomená italština má 67 a 44 (E1).
+- **Vzácná slova nejsou překlepy.** Slovo psané jednou stojí na začátku řádku ve 14,8 % případů, na konci ve 12,3 %, uvnitř v 5,7 %. Překlep by padal všude stejně (A20).
+- **Zamíchaná písmena jsou rukopisu blíž než šifry.** Text ze stejných písmen v náhodném pořadí splní 14 našich testů z 21. Šifry nad skutečným textem splní 7 až 13. Těžké testy ale nesplní ani jedno.
+
+## Co nemá obdobu
+
+- **Poslední znak ví víc než celé slovo.** Začátek dalšího slova předpoví poslední znak 1,38krát líp než slovo, ve kterém stojí. Z 503 textů to má devět. Velština a irština mají taky silnou vazbu přes mezeru, ale spouští ji konkrétní slovo, ne znak ([šev](VLASTNOSTI.md#sev-mezi-slovy)).
+- **Jedno jádro ve třech podobách podle souseda.** Po slově na `-y` má jádro na `k` podobu `qok` v 59 % případů, po slově na `-n` podobu `ok` v 74 %, po slově na `-o` holé `k` v 53 % (D2).
+- **Čtyři jádra dělají polovinu textu.** 54 % slov má jedno ze čtyř nejčastějších jader; po rozdělení slitých slov 70 %.
+- **Mezera není pevná.** Krátké kusy (`l`, `ol`, `r`, `ar`) se lepí k sousednímu slovu podle zvyku: `l` v 90 % případů, `ar` v 31 % (A17). Když se rozdělí, je slovník velký jako u slabik, roste dál jako u slov a pořadí je slabší než u obojího (C10).
+- **Řádek je jednotka.** Před prvním slovem čtvrtiny řádků stojí znak navíc, který ke slovu nepatří (24,1 %; na druhém slově řádku 2,1 %). Před prvním slovem odstavce stojí vysoký znak ve 45,5 % případů (A21). Vazba mezi slovy se na konci řádku přetrhne.
+- **Dva „jazyky“, které jsou jeden.** Podoby A a B se liší slovníkem a pravopisem, ale jsou si blíž než dvě půlky podoby A: vzdálenost 2,00 proti 2,66. Různé jazyky mají 2,5 až 3,9 (H1, H2).
+- **Řady značek.** Na f57v, f49v a f66r stojí řady jednotlivých znaků v pevném pořadí. Mají vlastní spis: [Řada značek](ZNACKY.md).
+
+![Sedmnáct znaků kruhu f57v ve čtyřech průchodech](images/znacky/f57v_rada_17x4.jpg)
+
+## Dohromady
+
+- **Žádný text nemá dvě těžké vlastnosti najednou.** Čínština má málo informace na znak a pevnou stavbu slova, ale žádný šev a silné pořadí slov. Sanskrt má šev řízený hláskou a slabé pořadí, ale obyčejné znaky. Keltské jazyky mají šev, ale spouštěný slovem.
+- **Nejlepší skutečný text projde 9 z 18 obecných testů.** Medián 503 textů je 4. Podoba B projde všech 18 na obou půlkách.
+- **Žádný ze 74 strojů a šifer rukopis nenapíše** ([přehled strojů](docs/hypotezy_agenti/mechanismus.md)). Nejblíž je list se seznamem slov a přeházením; padá na slovech psaných jednou a na oblibě archu.
+- **Text psaný podle našeho nejlepšího návodu poznají čtenáři od rukopisu.** Osm z devíti ([zápis](EXPERIMENTY.md#slepe-srovnani-rukopis-navod)).
+- **Co pomůže jedné vlastnosti, rozbije druhou.** Stroj, který schová pořadí slov, srovná četnosti jader naplocho. Stroj, který udrží vzácná slova, vrátí téma stránky. Podrobně v [Vlastnostech šifry](SIFRA.md).
+
+## Lidská stránka
+
+Námitky RemoteFox z debaty 3. a 4. 10. Nejsou to měření, ale každé vysvětlení jim musí vyhovět:
+
+- **Pravidla na pár stran.** Popis tvaru slova, švu, řádku a archu zabere několik stran. Tolik pravidel v patnáctém století neměla ani ústava státu. Kdo by je vymyslel a proč?
+- **Pět lidí je drželo.** Vymyšlenou řeč pět písařů nenaučíš tak, aby nechybovali. A písař, který přepisuje tabulku, v níž nevidí smysl, chybuje víc, ne míň.
+- **Dobré šifry tehdy nebyly.** Všechny dobové šifry se dnes lámou snadno. Aby tahle odolala, musel by ji někdo navrhnout proti rozborům, které vznikly o stovky let později.
+- **Šifra se musí dát číst.** Co nejde rychle přečíst zpět, pisatel ani adresát nepoužije. U vážné věci snese pomalé čtení, ale ne dešifrování na papír, který pak zůstane ležet.
+- **Obrázky jsou otevřené.** Kdo skrývá text, obvykle neukáže, o čem je. Tady je vidět, že jde o rostliny, lázně a hvězdy; skryté je jen to, co se o nich říká.
+- **Náhoda by vypadala jinak.** Text, který by vznikl bez pravidel, by měl spoustu chyb a žádnou stavbu. Tenhle má stavbu všude a chyby skoro žádné.
+
+## Kam dál
+
+- Co text dělá, podrobně a s čísly: [Vlastnosti](VLASTNOSTI.md).
+- Co to není a co to může být: [Hypotézy](HYPOTEZY.md).
+- Co by musela umět šifra: [Vlastnosti šifry](SIFRA.md).
+- Všechna čísla: [Tabulky měření](docs/FAKTA.md).
