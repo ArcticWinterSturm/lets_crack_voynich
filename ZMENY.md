@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026: běží měření všech strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`, 822 běhů, do noci; ukládá průběžně do `data/metrics/machines.jsonl`). Až doběhne, vznikne `docs/system/vysledky_stroju.md`.
+Stav k 4. 10. 2026: běží dvě věci. (1) Měření všech strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`, 822 běhů, do noci); až doběhne, vznikne `docs/system/vysledky_stroju.md`. (2) Úklid přehledových dokumentů (KARTA, VLASTNOSTI, HYPOTEZY, SIFRA, TODO, mechanismus a další) podle výsledků z 3. a 4. 10.: rozdělená slitá slova, normalizovaný korpus, systém měření, revize vyloučených tříd.
 
 Hotové věci jsou hned níž.
 
