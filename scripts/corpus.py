@@ -6,7 +6,8 @@ what each normalization makes of it, so that a script asks for the text with the
 ever overwritten. The layers, in the order they are applied:
 
 noise     A word with an unreadable or rare glyph (? g x v b j z u, a broken ligature c or h) is marked; the
-          layer leaves the word out.
+          layer leaves the word out. The layer "unreadable" leaves out only the words with ?, as the old
+          readers of the transliteration do.
 letters   The glyph in front of the first word of a line or of a paragraph. A glyph counts when it starts the
           first word of the line (of the paragraph) at least ENRICHED times as often as a word inside the line.
           It is taken off when the rest of the word stands inside lines at least REST_FLOOR times and at least
@@ -23,7 +24,9 @@ build   Write the table and print the rules: the glyphs of the line and of the p
 table   Vocabulary and the words written once after every layer, on the whole text, on the text of paragraphs
         and on the first SIZE paragraph words of language B (the sample the machines are measured against).
 
-Reading: tokens() gives the rows, words_of(token, layers) the words of one row, lines(layers, ...) the text.
+Reading: tokens() gives the rows, words_of(token, layers) the words of one row, lines(layers, ...) the text by
+lines and paragraphs(layers, ...) by paragraphs, cut the way lines.voynich_paragraphs cuts them. letters_off(text)
+is the rule of the letters for a text that is not in the table (a machine).
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build > corpus/build_run.txt
 """
@@ -54,7 +57,7 @@ from unglued import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")
-LAYERS = ("noise", "letters", "careful", "loose", "merged")
+LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "merged")
 RARE = set("gxvbjzuch")
 ENRICHED = 1.5
 GLYPH_FLOOR = 20
@@ -125,7 +128,7 @@ def locus_tokens(locus: re.Match, name: str, page: dict[str, str]) -> list[Token
 
     opens, closes = int("<%>" in text), int("<$>" in text)
     return [
-        Token(name, locus.group(2), locus.group(4), page.get("L", "-"), page.get("H", "-"), page.get("I", "-"), page.get("Q", "-"), k + 1, len(words), opens, closes, spaces[k], spaces[k + 1], word, noise_of(word))
+        Token(name, locus.group(2), locus.group(4), locus.group(3), page.get("L", "-"), page.get("H", "-"), page.get("I", "-"), page.get("Q", "-"), k + 1, len(words), opens, closes, spaces[k], spaces[k + 1], word, noise_of(word))
         for k, word in enumerate(words)
     ]
 
@@ -170,7 +173,7 @@ def mark_letters(rows: list[Token]) -> None:
     }
     print(f"letters: a glyph is taken off when the rest stands inside lines {REST_FLOOR} times and more and {RATIO} times as often as the whole word")
     for label, group in places.items():
-        glyphs = enriched(group if "control" not in label else places["line"], firsts)
+        glyphs = enriched([row.written for row in (group if "control" not in label else places["line"])], firsts)
         hits = [(row, taken) for row in group if (taken := letter_of(row.written, glyphs, inside))]
         seen = Counter(taken for _, taken in hits)
         print(f"\n  {label}: {len(group)} words, glyphs " + " ".join(f"{g} x{ratio:.1f}" for g, ratio in sorted(glyphs.items(), key=lambda item: -item[1])))
@@ -187,8 +190,8 @@ def first_glyph(word: str) -> str:
     return GLYPHS.match(word).group()
 
 
-def enriched(group: list[Token], firsts: Counter) -> dict[str, float]:
-    seen = Counter(first_glyph(row.written) for row in group)
+def enriched(group: list[str], firsts: Counter) -> dict[str, float]:
+    seen = Counter(first_glyph(word) for word in group)
     whole = sum(firsts.values())
     ratios = {g: (n / len(group)) / max(firsts[g] / whole, 1 / whole) for g, n in seen.items() if n >= GLYPH_FLOOR}
     return {g: ratio for g, ratio in ratios.items() if ratio >= ENRICHED}
@@ -200,6 +203,24 @@ def letter_of(word: str, glyphs: dict[str, float], inside: Counter) -> str | Non
     if glyph in glyphs and inside[rest] >= REST_FLOOR and inside[rest] >= RATIO * inside[word]:
         return glyph
     return None
+
+
+def letters_off(text: list[list[list[Word]]]) -> list[list[list[Word]]]:
+    """
+    The rule of the letters on a text given as paragraphs of lines of words, learned from the text itself.
+    """
+    spelled = [[["".join(w) for w in line] for line in paragraph] for paragraph in text]
+    long = [(k, line) for paragraph in spelled for k, line in enumerate(paragraph) if len(line) > 1]
+    inside = Counter(w for _, line in long for w in line[1:])
+    firsts = Counter(first_glyph(w) for _, line in long for w in line[1:])
+    glyphs = {True: enriched([line[0] for k, line in long if k == 0], firsts), False: enriched([line[0] for k, line in long if k > 0], firsts)}
+    out = []
+    for paragraph in spelled:
+        out.append([])
+        for k, line in enumerate(paragraph):
+            taken = letter_of(line[0], glyphs[k == 0], inside) if len(line) > 1 else None
+            out[-1].append([tuple(GLYPHS.findall(w[len(taken) :] if taken and at == 0 else w)) for at, w in enumerate(line)])
+    return out
 
 
 def cuts(cutter, word: str, noise: str) -> tuple[str, str]:
@@ -249,6 +270,9 @@ def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
     if "noise" in layers and token.noise != "-":
         return []
 
+    if "unreadable" in layers and token.noise == "unreadable":
+        return []
+
     stem = "letters" in layers
     if "loose" in layers:
         text = token.loose_stem if stem else token.loose
@@ -276,11 +300,34 @@ def lines(layers: tuple[str, ...] = (), kind: str = "P", hands: str | None = Non
     return [line for line in out.values() if line]
 
 
+def paragraphs(layers: tuple[str, ...] = (), language: str | None = None, hands: str | None = None) -> list[list[list[Word]]]:
+    """
+    The text of paragraphs as paragraphs of lines of words, cut the way lines.voynich_paragraphs cuts it.
+    """
+    out: list[list[list[Word]]] = []
+    here, open_paragraph, closing = None, False, False
+    for token in tokens():
+        if token.kind != "P" or (language and token.language != language) or (hands and token.hand not in hands):
+            continue
+
+        if (token.page, token.locus) != here:
+            if here is None or token.page != here[0] or closing:
+                open_paragraph = False
+            if token.opens or token.mark in "@*" or not open_paragraph:
+                out.append([])
+                open_paragraph = True
+            out[-1].append([])
+            here, closing = (token.page, token.locus), bool(token.closes)
+        out[-1][-1].extend(words_of(token, layers))
+    return [kept for kept in ([line for line in paragraph if line] for paragraph in out) if kept]
+
+
 @dataclass
 class Token:
     page: str
     locus: str
     kind: str
+    mark: str
     language: str
     hand: str
     picture: str

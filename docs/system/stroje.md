@@ -1,0 +1,37 @@
+# Stroje: jak se zkouší proti tabulkám
+
+Čtvrtý box [systému měření](../../SYSTEM.md). Stroj je cokoli, co umí napsat text podobný rukopisu: kotouče, mřížky, list se seznamem slov, šifra nad skutečným textem, návod pro písaře. Popsané jsou v [`docs/hypotezy_agenti/mechanismus.md`](../hypotezy_agenti/mechanismus.md).
+
+## Postup
+
+1. **Stroj napíše text.** Většina strojů šifruje skutečné texty v jazycích; každý stroj se pouští na několik textů (4 až 25) a bere se medián.
+2. **Text projde stejnou úpravou jako korpus.** Viz níž.
+3. **Změří se stejnou sadou.** Týchž [38 měr](miry.md) jako rukopis, stejnou funkcí.
+4. **Porovná se s tabulkou toho korpusu.** U každé míry: je medián stroje v rozsahu jazyka B?
+
+## Stejná úprava jako korpus
+
+Proti tabulce „opatrně rozdělený“ nejde postavit nerozdělený výstup stroje; srovnával by se rozříznutý rukopis s nerozříznutým strojem. Text stroje proto projde týmiž vrstvami:
+
+| vrstva | u rukopisu | u stroje |
+|---|---|---|
+| šum | vynechají se slova se vzácným nebo nečitelným znakem | nic; stroj šum nepíše |
+| znak navíc | pravidlo naučené na rukopisu | totéž pravidlo, naučené na textu stroje |
+| řez slitých slov | kusy naučené na rukopisu | kusy rukopisu, samostatná slova z textu stroje |
+
+Stroj, který znak navíc na začátku řádku nepíše, o nic nepřijde: pravidlo u něj zasáhne jen tak často jako u druhých slov řádku.
+
+## Kdy stroj sedí
+
+Tabulka má u každé míry rozsah pro jazyk B a pro jazyk A.
+
+- **Odkud je rozsah:** od nejnižší po nejvyšší hodnotu jazyka a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty. Říká, jak moc se liší dva kusy téhož rukopisu.
+- **Co se počítá:** kolik z 36 měr má stroj v rozsahu B a které jsou mimo. Dvě míry rozsah nemají: počet slov a podíl slov známých z B.
+- **Pořadí strojů:** podle počtu měr v rozsahu. Výsledky budou v `docs/system/vysledky_stroju.md`, až měření všech strojů doběhne (822 běhů, několik hodin).
+
+## Co o tom vědět
+
+- **Počet měr v rozsahu je hrubé číslo.** Míry nejsou nezávislé (šev se měří čtyřmi způsoby) a nejsou stejně důležité. Důležitější je seznam měr mimo rozsah.
+- **Rozsah z půlek je úzký u měr, které se mezi půlkami neliší,** a široký u těch, které závisí na délce textu. Stroj tak může vypadnout na míře, kde je od rukopisu o vlas.
+- **Řez stroje používá kusy rukopisu.** Šifry, jejichž tabulky jsou odečtené ze slitého rukopisu, se proto řežou víc, než by měly.
+- **Dřívější srovnání:** [66 strojů proti rozdělenému rukopisu](../pozorovani/odlity_korpus.md) z 4. 10. měřilo čtyři pásma zvolená ručně. Tenhle systém je nahrazuje rozsahy z dat.
