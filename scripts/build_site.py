@@ -70,6 +70,7 @@ MANIFEST_SECTION = "Korpusy"
 PINNED_DOCUMENTS = [
     "KARTA.md",
     "ZMENY.md",
+    "ZNACKY.md",
     "SYSTEM.md",
     "RUKOPIS.md",
     "VLASTNOSTI.md",
@@ -99,6 +100,7 @@ HOME_CARDS = [
     ("HYPOTEZY.md", "Hypotézy", "co to není, co to může být a proč"),
     ("SIFRA.md", "Vlastnosti šifry", "co by šifra musela umět: jednotka, stav, klíč, pořadí"),
     ("PISARI.md", "Písaři", "pět rukou a čím se liší"),
+    ("ZNACKY.md", "Řada značek", "f57v, f49v, f66r: zapsané nastavení pomůcky? pracovní spis"),
     ("SYSTEM.md", "Jak měříme", "korpusy, míry, tabulky a stroje: jedna cesta měření"),
     ("TODO.md", "Co dál", "otevřené otázky a plány"),
     ("EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),

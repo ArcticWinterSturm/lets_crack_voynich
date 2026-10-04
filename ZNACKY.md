@@ -1,0 +1,114 @@
+# Řada značek: f57v, f49v, f66r
+
+Pracovní spis k jedné věci: třem místům rukopisu, kde si písař nejspíš zapsal řadu jednotlivých značek v pevném pořadí. Je to jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Tady se sbírá všechno, co o těch místech víme, co se zkoušelo, co zbývá a co se právě dělá. Podrobná měření zůstávají ve svých dokumentech a odtud se na ně odkazuje.
+
+![f57v, nákres čtyř prstenců s přepisem do latinky; jednotlivé znaky žlutě, řada sedmnácti očíslovaná v každé čtvrtině](images/cisla/f57v_prepis.svg)
+
+## Krátce
+
+- **Co tam je.** Na f57v stojí v kruhu řada sedmnácti jednotlivých znaků čtyřikrát dokola. Na f49v stojí před každým řádkem jeden znak a řada `p o r y e ɔ` se v tom sloupci opakuje třikrát ve stejném pořadí. Na f66r je sloupec 34 jednotlivých znaků a vedle něj sloupec 15 slov.
+- **Co víme jistě.** Všechna tři místa berou ze společné zásoby tvarů, včetně vzácných znaků, které se v běžném textu skoro nevyskytují. Kruh i sloupec na f49v rozlišují stejné dva tvary znaku, který přepis píše `r`.
+- **Co se nepotvrdilo.** Sloupec na f49v nejde v pořadí kruhu. Značka před řádkem o obsahu řádku nic měřitelného neříká. f57v není tabulka, kde se proti značce čte slovo ze sousedního prstence.
+- **Co je nové (4. 10.).** Umíme oddělit znak přidaný navíc před první slovo řádku od obyčejného začátku slova. Staré testy to neuměly a hledaly řadu v proudu, kde tři čtvrtiny položek byly šum.
+- **Co dál.** Pustit testy řady znovu jen na oddělených znacích. Viz [Co dál](#co-dal).
+
+## Tři místa
+
+### f57v: kruh
+
+V druhém prstenci zvenku stojí sedmnáct jednotlivých znaků, čtyřikrát dokola ve stejném pořadí:
+
+```
+o l d r v x k m p @169 t r @170 @171 y c @172
+```
+
+`p` se v jedné čtvrtině píše jako `f`. Čísla za zavináčem jsou vzácné znaky, které přepis neumí zapsat písmenem.
+
+![f57v, kruhy; druhý prstenec zvenku je řada jednotlivých znaků](images/cisla/f57v_kruhy.jpg)
+
+![Sedmnáct znaků kruhu f57v ve čtyřech průchodech](images/znacky/f57v_rada_17x4.jpg)
+
+Ostatní tři prstence jsou text, ale zvláštní: jednotlivých znaků je v prvním prstenci 32 %, ve třetím 35 % a ve čtvrtém 79 %. Jiné kruhové texty rukopisu mají medián 3 % a nejvíc 17 %.
+
+### f49v: sloupec před řádky
+
+Před každým z 26 řádků stojí jeden znak. Vedle druhého až šestého znaku jsou bledé arabské číslice 1 až 5.
+
+```
+f o r y e ɔ | k s | p o 2 y e ɔ | @164 | p o 2 y e ɔ | d y e k y
+```
+
+![Okraj f49v: sloupec značek před řádky a připsané číslice 1 až 5](images/znacky/f49v_sloupec_a_cislice.jpg)
+
+### f66r: sloupec znaků a sloupec slov
+
+```
+znaky: y o s sh y d o f @169 x air d sh y f f y o d s f c @172 x t o @195 l r t o x p d
+slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qolsa raral
+```
+
+![Sloupec značek na f66r vedle sloupce slov](images/znacky/f66r_sloupce_polohy.jpg)
+
+## Proč je to podezřelé
+
+1. **Jednotlivé znaky se jinde nepíšou.** Rukopis píše slova. Řada samostatných znaků stojí jen na těchhle místech.
+2. **Pořadí je pevné a opakuje se.** Čtyřikrát na f57v, třikrát na f49v. Náhodná písmena si nikdo čtyřikrát stejně neopíše.
+3. **Vzácné znaky jsou společné.** `@169` a `@172` stojí v kruhu i ve sloupci na f66r, a na f66r jdou `c` a `@172` za sebou stejně jako 16. a 17. místo kruhu.
+4. **Někdo to očísloval.** Arabské 1 až 5 u sloupce na f49v znamenají, že někdo, písař nebo pozdější čtenář, v těch znacích viděl řadu s pořadím.
+5. **Řádky na f49v skoro nezačínají znaky, které jinde řádky začínají.** Na `y`, `d` nebo `s` jich tam začíná 12 %; medián stránek téže ruky je 38 % a stejně málo nebo míň má jen 5 stránek z 88. Vypadá to, že na f49v je značka řádku napsaná zvlášť na okraji místo přilepená k prvnímu slovu.
+6. **První znak řádku se pod sebou střídá, a se směrem.** Stejný znak pod sebou stojí 267krát místo čekaných 492. `q` nad `ch` 37krát, obráceně 12krát; `y` nad `d` 58krát, obráceně 33krát. Tak se chová značka, která se s každým řádkem posouvá.
+7. **Znak navíc před prvním slovem řádku je skutečný a dá se oddělit.** U 24,1 % prvních slov řádku stojí před běžným slovem jeden znak navíc (`y`, `d`, `t`, `s`, `p`); stejné pravidlo na druhém slově řádku zasáhne jen u 2,1 % (FAKTA A21).
+8. **Sedmnáct.** Kruh má sedmnáct značek a slovo rukopisu se skládá z kusů, kterých je nad 1 % výskytů také sedmnáct vpředu a sedmnáct vzadu. To druhé číslo ale závisí na našem prahu, takže je to shoda k zapamatování, ne doklad.
+
+## Co se zkoušelo
+
+| otázka | výsledek | zápis |
+|---|---|---|
+| Jsou sloupce písmen na okrajích abeceda? | ne; písmena se opakují, na f49v periodicky | [zápis](EXPERIMENTY.md#sloupce-pismen-na-okraji-stranek) |
+| Co je řada na f57v? | sedmnáct znaků čtyřikrát za sebou, několik z nich jinde skoro není | [zápis](EXPERIMENTY.md#kruh-na-f57v) |
+| Říká značka na f49v něco o svém řádku? (T5) | nic měřitelného; test by viděl jen vliv na polovinu slov řádku | [zápis](EXPERIMENTY.md#rika-sloupec-znaku-na-f49v-neco-o-svych-radcich-t5) |
+| Je sloupec na f49v táž řada jako kruh? | společné tvary ano, pořadí ne | [zápis](EXPERIMENTY.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) |
+| Co ukáže sken f49v v plném rozlišení? | `e` a oblouček ze sloupce v kruhu protějšek nemají; číslice mají tvary jako foliace, odstín bledší | [zápis](EXPERIMENTY.md#co-ukaze-sken-f49v-v-plnem-rozliseni) |
+| Jsou jinde další zapsané značky? | ne; hledání samo najde f49v a f57v a nic dalšího | [zápis](EXPERIMENTY.md#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
+| Jdou začátky řádků pod sebou po kruhu? (T6) | kruh se nepotvrdil; stejný krok dají oblíbené dvojice bez kruhu | [zápis](EXPERIMENTY.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6) |
+| Je f57v doslovný nákres kotoučů? (F1 až F3) | stroje postavené doslova podle stránky rukopis nenapíšou | [zápis](EXPERIMENTY.md#je-f57v-doslovny-nakres-kotoucu-f1-az-f3) |
+| Čte se na f57v proti značce slovo ze sousedního prstence? | ne; prstence nejsou zarovnané, stejné slovo proti téže značce 0krát ze 102 | [zápis](EXPERIMENTY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo) |
+| Je f66r slovník znak ↔ slovo? | slabé; slovo končí znakem u sebe 4krát z 15 | [zápis](EXPERIMENTY.md#je-f66r-slovnik-znak-slovo) |
+
+Skoro všechno dopadlo „ne“ nebo „slabé“. Proč to přesto nepovažujeme za uzavřené, je v dalším oddílu.
+
+## Co mění 4. říjen
+
+Testy T5 a T6 a hledání dalších řad pracovaly s **prvním znakem řádku**. To jsou ale dvě různé věci smíchané dohromady:
+
+- u čtvrtiny řádků je první znak přidaný navíc před běžné slovo (`yshey` = `y` + `shey`),
+- u zbylých tří čtvrtin je to obyčejný začátek slova, který s žádnou řadou nesouvisí.
+
+T6 zkoušel, jestli první znaky řádků pod sebou jdou po kruhu, a bral všechny řádky. Jestli řadu tvoří jen přidané znaky, hledal ji v proudu, kde tři položky ze čtyř byly šum. Jeho „nepotvrdilo se“ má proto malou váhu.
+
+Od 4. 10. je znak navíc oddělený v [normalizovaném korpusu](docs/pozorovani/normalizovany_korpus.md): 801 řádků ho má, u každého víme který. Testy se dají pustit znovu jen na nich.
+
+Druhá věc: bod 5 výš. Na f49v řádky skoro nezačínají znaky, které se jinde přidávají, a místo toho stojí značka na okraji. Sloupec na f49v by pak byl totéž co znak navíc, jen napsaný zvlášť. To je domněnka, změřená není.
+
+## Co dál
+
+V tomhle pořadí:
+
+1. **Řada jen z oddělených znaků.** Vzít 801 řádků se znakem navíc a zkusit, jestli znaky pod sebou jdou v pořadí sloupce z f49v, kruhu z f57v, nebo v jiném pevném pořadí. Kontrola: stejné znaky zamíchané uvnitř odstavce, a zasazená řada, aby bylo vidět, že ji test najde.
+2. **Řádky bez znaku navíc.** Jsou to prázdná místa řady, nebo řádky, kde znak splynul se začátkem slova? Zkusit, jestli se pořadí zlepší, když se u nich jako značka vezme první znak slova, a jestli se zhorší, když se vynechají.
+3. **Odstavec.** Začíná řada v každém odstavci od stejného místa? Váže se první znak odstavce (`p`, `t`, `k`, `f`) na to, čím pokračují řádky pod ním?
+4. **f49v zblízka.** Značka na okraji proti prvnímu slovu svého řádku: má první slovo znak navíc, nebo je bez něj? Dvacet šest řádků se dá projít ručně.
+5. **f57v, první a třetí prstenec.** Skupiny jednotlivých znaků se slovem za nimi (`docs/pozorovani/f57v_kotouc.md`, oddíl 8): je slovo za skupinou běžné slovo s těmi znaky přidanými navíc?
+6. **Co zbývá z dřívějška.** Kdo a kdy psal číslice 1 až 5 na f49v. Proč sloupec bere z kruhu právě místa 1, 4, 9, 12 a 15. Kde řada na f57v začíná vůči čtyřem postavám.
+
+## Deník
+
+- **4. 10. 2026.** Spis založen. Shromážděno, co je rozepsané ve čtyřech dokumentech a deseti zápisech pokusů. Nový úhel: znak navíc na začátku řádku jde oddělit (A21), staré testy řady ho míchaly s obyčejnými začátky slov. Test T6 ověřen ve skriptu: bral první znak každého řádku.
+
+## Podklady
+
+- **Rozbory:** `docs/pozorovani/rada_znacek.md` (tři místa, srovnání tvarů a pořadí), `docs/pozorovani/f57v_kotouc.md` (úhly, zarovnání prstenců, čtvrtiny), `docs/pozorovani/skeny_dluhy.md` (sken f49v v plném rozlišení, číslice, stupnice v kresbách), `docs/pozorovani/cisla.md` (tvary znaků), `docs/pozorovani/znacky_nastaveni.md` a `docs/pozorovani/okraje_skenu.md` (hledání dalších míst).
+- **Stroje podle f57v:** `docs/hypotezy_agenti/mechanismus.md`, stroje F1 až F3 a testy T5, T6.
+- **Skripty:** `scripts/column_f49v.py`, `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `scripts/margin_key.py`, `scripts/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/glossary_f66r.py`, `scripts/line_initials.py`; test T6 je v `scripts/todo_mechanism.py`.
+- **Data:** `data/f57v_prstence.tsv` (každé slovo a znak čtyř prstenců s úhlem), `data/f57v_polozky.tsv` (skupiny znaků se slovem za nimi), `data/corpus/tokens.tsv` (sloupec `letter`: oddělený znak řádku a odstavce).
+- **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.
