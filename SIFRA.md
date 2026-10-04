@@ -140,6 +140,8 @@ Po rozdělení slitých slov se přeměřily jen tři testy periody (klíč po s
 
 ## Popisky
 
+> !! **Silné podezření na klíč podle stránky.** Stejné slovo stojí jako popisek na různých stránkách u úplně jiných věcí: `otedy` u postavy v zodiaku, u postavy v lázni i u trubky s vodou; `okol` u postavy, u kusu rostliny i v diagramu; `otol` u hvězdy, u trubky i u kusu rostliny. Ze 121 slov, která jsou popiskem víckrát, je to tak u většiny (55 z 85 zkoumaných). Buď jsou ta slova tak obecná, že nic nepojmenují, nebo šifra dává různým věcem stejný zápis podle toho, na které stránce se píše: „jablko“ je na jedné stránce `otoldy` a na jiné `dar`, a `otoldy` jinde znamená něco jiného. Popisky navíc nosí oblibu koncovek své stránky, což k tomu druhému čtení sedí. Je to námět RemoteFox ze 4. 10.; co mluví proti a jak to rozhodnout, je pod tabulkou.
+
 | vlastnost | změřeno |
 |---|---|
 | [popisek](docs/popisky/PREHLED.md) je slovo bez souseda | začátek `ok-`/`ot-` (92 %), konec jako poslední slovo řádku (D9, D16) |
@@ -147,6 +149,14 @@ Po rozdělení slitých slov se přeměřily jen tři testy periody (klíč po s
 | totéž slovo u různých věcí | 55 z 85 slov, která jsou popiskem víckrát |
 | nejsou to čísla, názvy ani jména | [zodiak není řada](EXPERIMENTY.md#jsou-popisky-zodiaku-ciselna-rada-stupne-dny); dosazování názvů v jedenácti jazycích přečte 4 až 7 popisků z 380 (I18, I20) |
 | nosí módu své stránky | [popisky jedné kresby nejsou řada jednoho jádra](EXPERIMENTY.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7) (T7) |
+
+**Tři čtení a co mezi nimi rozhodne.**
+
+- **Obecná slova.** Popisek říká něco jako „horký“, „první“ nebo „část“, ne jméno věci. Mluví pro to, že časté popisky jsou zároveň častá slova textu (`otedy` na 130 řádcích, `dar` na 267). Mluví proti tomu, že 47 % popisků se v textu nevyskytuje vůbec (I2).
+- **Klíč podle stránky.** Stejná věc má na každé stránce jiný zápis a stejný zápis znamená na každé stránce něco jiného. Předpověď: tatáž věc nakreslená na dvou stránkách má různé popisky a mezi stránkami existuje pravidlo, které jeden převede na druhý.
+- **Žádný obsah.** Popisek je jen slovo v oblibě své stránky. Pak žádné pravidlo mezi stránkami není.
+
+Co už víme a co druhé čtení brzdí: obliba koncovek archu se nechová jako klíč, který přehazuje významy (H17), a klíč „znak řádku × stránka“ v textu není (A24). Popisky samy se takhle ale nezkoušely. Jak na to: vzít dvojice „stejný popisek, různé věci, různé stránky“ a dvojice „stejná věc, různé stránky“ (rostliny nakreslené v herbáři i ve farmacii) a hledat, čím se ty stránky liší a jestli jedno pravidlo převádí popisky mezi nimi. Je to v [TODO](TODO.md#ted).
 
 Popisky se po rozdělení slitých slov nepřeměřovaly: sada měr v `docs/system/tabulky.md` bere jen text odstavců. Čísla v tabulce platí pro popisky, jak jsou psané.
 
