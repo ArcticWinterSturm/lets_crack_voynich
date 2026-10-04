@@ -1,0 +1,55 @@
+
+the extra glyph: 717 lines of at least 4 words; glyphs y 216, d 187, t 144, s 134, p 36
+
+unit: page; 98 units with three lines and more, 605 lines, 670 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         -0.0012 ( -0.6)     -0.0151 ( +1.4)     -0.0026 ( +1.1)     +0.2463 ( +9.4)
+  planted, 50% of the words          +0.5060 (+26.2)     -0.0151 ( +1.4)     -0.0026 ( +1.3)     +0.2463 ( +8.9)
+  planted, 20% of the words          +0.1037 ( +9.8)     -0.0151 ( +1.6)     -0.0026 ( +1.2)     +0.2463 ( +8.8)
+  planted, 10% of the words          +0.0426 ( +3.5)     -0.0151 ( +1.3)     -0.0026 ( +1.3)     +0.2463 ( +9.1)
+
+unit: sheet; 44 units with three lines and more, 713 lines, 2337 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         +0.0104 ( +1.7)     -0.0134 ( +2.2)     -0.0007 ( +2.0)     +0.2726 (+15.7)
+  planted, 50% of the words          +0.5389 (+51.0)     -0.0134 ( +2.4)     -0.0007 ( +2.1)     +0.2726 (+15.2)
+  planted, 20% of the words          +0.1379 (+20.5)     -0.0134 ( +2.3)     -0.0007 ( +1.9)     +0.2726 (+15.9)
+  planted, 10% of the words          +0.0423 ( +6.3)     -0.0134 ( +2.2)     -0.0007 ( +2.1)     +0.2726 (+15.4)
+
+unit: hand; 3 units with three lines and more, 717 lines, 21770 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         +0.0161 ( +4.8)     -0.0141 ( +0.0)     -0.0009 ( +1.1)     +0.2475 (+28.5)
+  planted, 50% of the words         +0.5646 (+172.6)     -0.0141 ( -0.0)     -0.0009 ( +1.2)     +0.2475 (+29.4)
+  planted, 20% of the words          +0.1218 (+39.1)     -0.0141 ( +0.0)     -0.0009 ( +1.2)     +0.2475 (+29.1)
+  planted, 10% of the words          +0.0513 (+16.6)     -0.0141 ( +0.1)     -0.0009 ( +1.1)     +0.2475 (+29.7)
+
+the first glyph of every line: 3578 lines of at least 4 words; glyphs d 553, y 529, o 497, q 495, k 443, p 388, s 375, ch 298
+
+unit: page; 189 units with three lines and more, 3578 lines, 7814 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         +0.0066 ( +3.4)     +0.0116 ( +3.0)     +0.0069 ( +3.6)    +1.0000 (+206.3)
+  planted, 50% of the words         +0.5571 (+138.9)     +0.0116 ( +2.9)     +0.0069 ( +3.6)    +1.0000 (+197.8)
+  planted, 20% of the words          +0.1396 (+47.7)     +0.0116 ( +2.8)     +0.0069 ( +3.9)    +1.0000 (+193.0)
+  planted, 10% of the words          +0.0456 (+16.0)     +0.0116 ( +3.1)     +0.0069 ( +3.8)    +1.0000 (+183.8)
+
+unit: sheet; 46 units with three lines and more, 3578 lines, 30319 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         +0.0092 ( +5.1)     +0.0133 ( +5.4)     +0.0068 ( +6.0)    +1.0000 (+369.8)
+  planted, 50% of the words         +0.5578 (+221.6)     +0.0133 ( +5.0)     +0.0068 ( +5.5)    +1.0000 (+386.4)
+  planted, 20% of the words          +0.1502 (+70.8)     +0.0133 ( +5.4)     +0.0068 ( +5.5)    +1.0000 (+391.1)
+  planted, 10% of the words          +0.0489 (+27.3)     +0.0133 ( +5.2)     +0.0068 ( +5.6)    +1.0000 (+382.5)
+
+the first glyph of every line but the first of a paragraph: 2918 lines of at least 4 words; glyphs d 541, y 520, o 474, q 465, s 365, ch 289, k 220, p 44
+
+unit: page; 189 units with three lines and more, 2918 lines, 6067 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         +0.0019 ( +2.0)     +0.0017 ( +1.2)     +0.0037 ( +2.4)    +1.0000 (+141.8)
+  planted, 50% of the words          +0.5580 (+97.4)     +0.0017 ( +1.3)     +0.0037 ( +2.4)    +1.0000 (+137.0)
+  planted, 20% of the words          +0.1256 (+38.8)     +0.0017 ( +1.3)     +0.0037 ( +2.2)    +1.0000 (+145.1)
+  planted, 10% of the words          +0.0414 (+12.7)     +0.0017 ( +1.2)     +0.0037 ( +2.1)    +1.0000 (+149.6)
+
+unit: sheet; 46 units with three lines and more, 2918 lines, 23213 pairs with the same glyph
+                                             endings               cores               words          first word
+  manuscript                         +0.0058 ( +2.4)     +0.0027 ( +2.4)     +0.0045 ( +3.3)    +1.0000 (+295.5)
+  planted, 50% of the words         +0.5542 (+206.8)     +0.0027 ( +2.4)     +0.0045 ( +2.9)    +1.0000 (+279.6)
+  planted, 20% of the words          +0.1465 (+61.5)     +0.0027 ( +2.3)     +0.0045 ( +3.4)    +1.0000 (+316.9)
+  planted, 10% of the words          +0.0422 (+18.6)     +0.0027 ( +2.3)     +0.0045 ( +2.9)    +1.0000 (+299.0)

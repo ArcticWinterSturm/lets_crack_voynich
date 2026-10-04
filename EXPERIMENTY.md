@@ -657,6 +657,28 @@ Znak navíc tedy není značka s vlastním pořadím, není to obdoba švu a nen
 
 **Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Řada značek](ZNACKY.md)
 
+### Dva klíče naráz: znamená znak řádku něco uvnitř své stránky?
+Tip RemoteFox: klíče jsou dva, znak na začátku řádku a stránka. Stejný znak by pak na různých stránkách znamenal různé věci a počítání přes celý rukopis by to smazalo. Zkoušelo se to přímo: jsou si uvnitř jedné stránky (archu, ruky) dva řádky se stejným znakem podobnější než dva řádky s různým? Podobnost ve čtyřech pohledech: koncovky slov za prvním slovem, jejich jádra, slova sama, a jestli první slova začínají stejně. Nula: znaky zamíchané uvnitř stránky. Kontrola: zasazený klíč, kde znak × stránka nastaví koncovku u poloviny, pětiny nebo desetiny slov řádku. Dvě čtení klíče: znak přidaný navíc (717 řádků) a první znak každého řádku (3 578 řádků), to druhé i bez prvních řádků odstavců.
+
+**Výsledek:** **klíč „znak × stránka“ v textu není, aspoň ne takový, který by měnil četnosti.**
+
+| odchylka od zamíchaného, koncovky / jádra / slova | stránka | arch |
+|---|---|---|
+| znak navíc | −0,6 / +1,4 / +1,1 | +1,7 / +2,2 / +2,0 |
+| první znak každého řádku | +3,4 / +3,0 / +3,6 | +5,1 / +5,4 / +6,0 |
+| totéž bez prvních řádků odstavců | +2,0 / +1,2 / +2,4 | +2,4 / +2,4 / +3,3 |
+| zasazený klíč, 10 % slov (koncovky) | +3,4 až +15,8 | +6,5 až +26,8 |
+| zasazený klíč, 20 % slov (koncovky) | +10,7 až +54,7 | +18,0 až +70,3 |
+
+- **Znak navíc:** na stránce nic. Klíč, který by nastavoval pětinu koncovek, by test viděl s odchylkou +10,7; desetinu už jen na hraně (+3,4), na archu jistě (+6,5).
+- **První znak každého řádku:** malý signál, ale dělají ho hlavně první řádky odstavců, které začínají vysokým znakem a mají vlastní slova. Bez nich zbyde +1 až +3 a velikost rozdílu je dvacetina až desetina toho, co udělá klíč nad desetinou slov.
+- **Co v pohledu „první slovo“ vychází silně** (+9 až +33), je známá věc: znak jde s tím, jak začíná slovo za ním (A23).
+- **U ruky jako celku** mají řádky se stejným znakem navíc o něco podobnější koncovky (+4,8). Na stránce to mizí, takže to dělá rozdíl mezi archy: obliba koncovek i obliba znaků se mezi archy liší.
+
+Test vidí jen klíč, který mění četnosti koncovek, jader nebo slov řádku. Klíč, který by měnil význam a četnosti nechal, nevidí; a u znaků navíc je na stránku průměrně šest řádků.
+
+**Soubory:** `scripts/marks_page.py`, `data/marks_page_run.txt`, FAKTA A24, [spis Řada značek](ZNACKY.md)
+
 ## 6. Pořadí slov
 
 ### Otisk jazyka přes graf „co za čím následuje“

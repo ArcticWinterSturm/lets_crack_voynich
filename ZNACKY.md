@@ -77,6 +77,7 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 | Je f57v doslovný nákres kotoučů? (F1 až F3) | stroje postavené doslova podle stránky rukopis nenapíšou | [zápis](EXPERIMENTY.md#je-f57v-doslovny-nakres-kotoucu-f1-az-f3) |
 | Čte se na f57v proti značce slovo ze sousedního prstence? | ne; prstence nejsou zarovnané, stejné slovo proti téže značce 0krát ze 102 | [zápis](EXPERIMENTY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo) |
 | Jdou znaky navíc před řádky v pevném pořadí? (4. 10.) | ne; zasazenou řadu test najde s odchylkou +11 až +15, rukopis má −1,8; znak jde za slovem, před kterým stojí | [zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi) |
+| Jsou klíče dva, znak řádku a stránka? (4. 10.) | ne; uvnitř stránky si řádky se stejným znakem nejsou podobnější (−0,6 až +2,4 odchylky), zasazený klíč nad pětinou slov test vidí s +11 až +55 | [zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky) |
 | Je f66r slovník znak ↔ slovo? | slabé; slovo končí znakem u sebe 4krát z 15 | [zápis](EXPERIMENTY.md#je-f66r-slovnik-znak-slovo) |
 
 Skoro všechno dopadlo „ne“ nebo „slabé“. Proč to přesto nepovažujeme za uzavřené, je v dalším oddílu.
@@ -110,6 +111,7 @@ V tomhle pořadí:
 
 ## Deník
 
+- **4. 10. 2026, pozdě v noci.** Druhý tip RemoteFox: dva klíče, znak řádku a stránka. Změřeno uvnitř stránky a archu ([zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), A24): řádky se stejným znakem si podobnější nejsou. Klíč znak × stránka, který by měnil četnosti u pětiny slov, by test viděl. Malý signál u prvního znaku všech řádků dělají první řádky odstavců.
 - **4. 10. 2026, v noci.** Tip RemoteFox: písař si na začátku řádku vymyslí náhodný znak a od něj šifruje dál. První půlka drží (znak nic nepředpoví, 1,5 bitu volných). Druhá ne: slovo za znakem na něj nenavazuje jako na konec slova (po `-y` začíná další slovo na `q` ve 28 %, po znaku navíc `y` nikdy). Nové pozorování: řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe.
 - **4. 10. 2026, později večer.** Znak navíc není ani „konec slova, které tam není“: uvnitř řádku stojí před stejnými začátky slov jiné konce (`n`, `l`, `r`), které se jako znak navíc neobjeví nikdy. Zbývá oddělit skutečné znaky navíc od obyčejných slov na `to-`, `so-`, `ta-` a podívat se na odstavec a na f49v zblízka.
 - **4. 10. 2026, večer.** První krok hotový: řada z oddělených znaků není ([zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), A23). Znak navíc jde za prvním znakem slova, před kterým stojí (0,447 bitu). Domněnka „sloupec na f49v je znak řádku psaný zvlášť“ tím zeslábla. Kroky přepsané: další je otázka, jestli je znak navíc šev prvního slova.

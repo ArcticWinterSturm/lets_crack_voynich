@@ -180,7 +180,7 @@ Tabulka vznikla proti textu, jak je psán. Třetí sloupec říká, co s každý
 | [kotouče se sedmnácti kusy](EXPERIMENTY.md#vyrobi-rukopis-dva-kotouce-po-sedmnacti-a-pocitadlo-e-m7-treti-davka) | umí nejvýš 867 slov; rukopis 3 290 | oslabeno; rukopis má 1 317 až 1 708 různých slov na 20 000, kotouče umí 867. Rozhodne měření strojů |
 | otočná mřížka pevné velikosti | test periody | nejisté. Po řezu test periody ukazuje u rukou 2 a 3 signál vázaný na řádek (bloky od druhého slova řádku: z 9 až 17, na psaném textu 6 až 10; zamíchaný text 4 až 6; zasazená mřížka nejméně 10,7, typicky 29 až 36). Nejlepší velikost vychází 8 až 9, tedy nejmenší zkoušená a blízká délce řádku, takže to nejspíš měří místo slova v řádku, ne mřížku. Signál vázaný na odstavec (z až 39) je celý z prvního řádku odstavce: bez něj spadne na 2,8 až 5,0. Chybí kontrola, která drží místo v řádku (`data/recheck/grille_test_*.txt`) |
 | [hesla ve zkratce](HYPOTEZY.md#hesla-ve-zkratce) | v jádrech zůstane pořadí hesel (medián 0,047 bitu); píše slova, která v rukopisu nejsou | nepřeměřeno; návaznost jader rukopisu vzrostla z 0,003 na 0,011 až 0,012, šifra má 0,047 |
-| klíč po stránkách nebo arších, který mění význam koncovek nebo jader | H17 | nepřeměřeno |
+| klíč po stránkách nebo arších, který mění význam koncovek nebo jader | H17 | párování H17 nepřeměřeno. Nově zkoušená dvojice klíčů „znak na začátku řádku × stránka“ v textu není: uvnitř stránky si řádky se stejným znakem nejsou podobnější, klíč nad pětinou slov by test viděl ([A24](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky)) |
 
 Ze 74 strojů v `docs/hypotezy_agenti/mechanismus.md` nevyrobí celý rukopis žádný.
 
