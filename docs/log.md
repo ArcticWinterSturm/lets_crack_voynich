@@ -3195,3 +3195,17 @@ Měření strojů skončilo tím, že nesedí nic a nejblíž je návod pro pís
 - stavba písma: linka nad znaky, značky nad a pod, spřežky pod sebou, přes 45 znaků proti 20 až 25.
 - čtení očima, ne měření.
 - → předloha mezi nimi není; o jazyku pod písmem to neříká nic.
+
+## 5. 10. 2026, noc: popisky, řádek, zbylá vyloučení
+
+RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžely souběžně, každou dělal jeden subagent a výsledky se zapisovaly po kontrole.
+
+### Stojí stejný popisek u stejné věci? Všech 121 opakovaných popisků očima (`scripts/label_crops.py`, `docs/pozorovani/popisky_opakovane.md`; FAKTA I28; otázka RemoteFox, prohlédl subagent)
+- 121 slov, 357 výskytů; výřez u 331, bez výřezu 18 (12 na růžicích), osm na f66r viděno jen na celé stránce.
+- úplně jiné věci 75 slov (62 %), stejný druh 28, podobné 4, nejde poznat 14; u slov s třemi a více výskyty úplně jiné věci 39 ze 45.
+- ze 28 slov „stejný druh“ je 17 jen v zodiaku; 5 u nahé ženy v zodiaku i lázních, 3 u kořenů, 1 u hvězdy.
+- stejná věc jen `dar` na f99r a f99v (týž kořen na líci a rubu).
+- u jednoho druhu podle přepisu 36 slov, po zamíchání 21,4 ± 3,9 (zamíchání nedrží oblibu stránky).
+- na jedné stránce u dvou různých věcí: `oky` f99r, `okeody` f102v1, `daldy` a `dal` f75v.
+- dvojic „stejné slovo, jiná věc, jiná stránka“ 275 u 70 slov: postava × rostlina 79, postava × růžice 42, postava × pás diagramu 35, postava × voda 29.
+- → jména věcí to nejsou; mezi obecnými slovy a klíčem podle stránky oči nerozhodnou, stejné slovo u dvou věcí na téže stránce mluví spíš pro obecná slova.

@@ -4,9 +4,13 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 po půlnoci: běží čtyři věci, každou dělá jeden subagent. (1) Opakované popisky očima: u čeho všeho stojí stejné slovo (`docs/pozorovani/popisky_opakovane.md`). (2) Popisky jako páka na klíč podle stránky: existuje pravidlo, které popisek jedné stránky převede na popisek druhé? (`docs/pozorovani/popisky_klic.md`). (3) Řádek jako jednotka: konec řádku, místo slova v řádku a kontrola k testu mřížky (`docs/pozorovani/radek_jednotka.md`). (4) Vyloučení označená „nepřeměřeno“ na rozděleném textu (`docs/pozorovani/vylouceni_po_rezu.md`). Výsledky do pokusů, faktů a změn se zapíšou po kontrole.
+Stav k 5. 10. 2026 po půlnoci: běží tři věci (čtvrtá, opakované popisky očima, je hotová), každou dělá jeden subagent. (1) Opakované popisky očima: u čeho všeho stojí stejné slovo (`docs/pozorovani/popisky_opakovane.md`). (2) Popisky jako páka na klíč podle stránky: existuje pravidlo, které popisek jedné stránky převede na popisek druhé? (`docs/pozorovani/popisky_klic.md`). (3) Řádek jako jednotka: konec řádku, místo slova v řádku a kontrola k testu mřížky (`docs/pozorovani/radek_jednotka.md`). (4) Vyloučení označená „nepřeměřeno“ na rozděleném textu (`docs/pozorovani/vylouceni_po_rezu.md`). Výsledky do pokusů, faktů a změn se zapíšou po kontrole.
 
 Hotové věci jsou hned níž.
+
+## 5. 10. 2026
+
+- **Opakované popisky očima: stejné slovo stojí u úplně jiných věcí u 75 slov ze 121, a někdy i na jedné stránce.** Prohlédnuto všech 357 výskytů na výřezech ze skenů. U slov, která jsou popiskem aspoň třikrát, je to 39 ze 45. Stejná věc pod stejným slovem je jen jedna (`dar` u téhož kořene na líci a rubu listu 99). Nové proti dřívějšku: `oky` na f99r a `okeody` na f102v1 stojí na téže stránce u dvou různých kořenů, `daldy` a `dal` na f75v u dvou různých žen. Klíč podle stránky by na jedné stránce dal různým věcem různá jména, takže tohle mluví spíš pro obecná slova. Dokument s galerií: [opakované popisky](docs/pozorovani/popisky_opakovane.md); zápis: [EXPERIMENTY](EXPERIMENTY.md#stoji-stejny-popisek-u-stejne-veci-vsech-121-opakovanych-popisku-ocima), FAKTA I28.
 
 ## 4. 10. 2026
 

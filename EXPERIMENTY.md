@@ -2445,6 +2445,22 @@ Skupiny aspoň pěti popisků jedné kresby (62 skupin, 3 117 dvojic): podíl dv
 
 **Soubory:** `scripts/todo_mechanism.py t7`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T7), FAKTA I27
 
+### Stojí stejný popisek u stejné věci? (všech 121 opakovaných popisků očima)
+Otázka RemoteFox k podezření na klíč podle stránky ([Vlastnosti šifry, popisky](SIFRA.md#popisky)). Ke každému ze 121 slov, která jsou popiskem aspoň dvakrát (357 výskytů), se vyřízly všechny výskyty ze skenů vedle sebe a prohlédly: co je u popisku nakreslené a jestli jde o stejnou věc, stejný druh, podobnou, nebo úplně jinou. Výřez byl k dispozici u 331 výskytů; 18 chybí (12 na růžicích). Posuzovala jedna čtenářka, ne naslepo.
+
+**Výsledek:** **stejné slovo stojí u úplně jiných věcí u 75 slov ze 121 (62 %); u slov, která jsou popiskem aspoň třikrát, u 39 ze 45 (87 %).**
+
+- **Stejný druh věci:** 28 slov, ale 17 z nich je jen v zodiaku, kde jsou u všech popisků postavy. Zbývá 5 slov u nahé ženy v zodiaku i v lázních (`okaly`, `okaldy`, `oty`, `okolshy`, `ory`), 3 u kořenů (`otoldy`, `otoky`, `chor`; kořeny si podobné nejsou) a 1 u hvězdy (`dchol`).
+- **Stejná věc:** u žádného celého slova. Jediná dvojice je `dar` na líci a rubu listu 99, u téhož tmavě červeného kořene.
+- **Proti náhodě slabý přebytek:** u jednoho druhu stojí 36 slov, po zamíchání slov mezi popisky 21,4 ± 3,9. Zamíchání ale nedrží oblibu stránky a oddílu, takže přebytek může být jen ona.
+- **Na jedné stránce stojí stejné slovo u dvou různých věcí:** `oky` na f99r u dvou různě vypadajících kořenů, `okeody` na f102v1 u dvou sousedních různých kořenů, `daldy` a `dal` na f75v pokaždé u dvou různých žen téže řady. To mluví proti čtení „jméno věci pod klíčem stránky“: uvnitř jedné stránky je klíč jeden a dvě různé věci by měly dostat různá jména.
+- **Dvojic „stejné slovo, úplně jiná věc, různé stránky“ je 275** u 70 slov: postava × kus rostliny 79, postava × růžice 42, postava × pás diagramu 35, postava × voda 29.
+- **Co mají věci se stejným slovem společného:** tvar, barva ani velikost nic. Opakovaná slova stojí pohromadě v řadách stejných věcí (přihrádky nad ženami na f75v, řada postav na f80r, sedm hvězd na f68r1). Ve víceslovném popisku si slovo drží místo: `ary`, `arar`, `shar`, `dan` vždy poslední, `otar`, `oteos`, `otair` vždy první.
+
+Mezi „obecná slova“ a „klíč podle stránky“ oči nerozhodnou; obě čtení předpovídají stejné slovo u různých věcí na různých stránkách. Kam popisek patří, je místy nejisté (v zodiaku stojí mezi dvěma postavami, v lázních u okraje kádě).
+
+**Soubory:** `scripts/label_crops.py`, `docs/pozorovani/popisky_opakovane.md`, `images/popisky_opakovane/`, FAKTA I28
+
 ## 16. Rešerše
 
 ### Aljamiado a směr čtení
