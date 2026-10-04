@@ -679,6 +679,28 @@ Test vidí jen klíč, který mění četnosti koncovek, jader nebo slov řádku
 
 **Soubory:** `scripts/marks_page.py`, `data/marks_page_run.txt`, FAKTA A24, [spis Řada značek](ZNACKY.md)
 
+### Čím řádek začíná: slovem se začátkem, nebo holým?
+Znak navíc jde sejmout u čtvrtiny prvních slov řádku (A21), což vypadá jako ozdoba dávaná nahodile. Námitka RemoteFox: člověk nezdobí nahodile; dělá to u všech, u žádného, nebo u většiny. Spočítalo se to proto obráceně, na slovech, jak jsou psána: co stojí na místě, kde slovo může mít začátek (`q`, `o`, `d`, `y`, `s`). Každé slovo odstavců v řádcích o čtyřech a více slovech je buď se začátkem, nebo bez něj a začíná vysokým znakem, nebo holé (začíná na `ch`, `sh`, `a` nebo jinak).
+
+**Výsledek:** **dělá se to u většiny řádků. Řádek začíná slovem se začátkem nebo vysokým znakem v 84 % případů, slovo uvnitř řádku v 60 %.**
+
+| místo slova | se začátkem | vysoký znak | holé `ch`, `sh` | holé `a` | holé jiné | slov |
+|---|---|---|---|---|---|---|
+| uvnitř řádku | 51 % | 9 % | 27 % | 5 % | 8 % | 22 127 |
+| první slovo řádku | 75 % | 9 % | 10 % | 0 % | 5 % | 3 161 |
+| druhé slovo řádku | 39 % | 9 % | 39 % | 6 % | 7 % | 3 875 |
+| poslední slovo řádku | 55 % | 8 % | 17 % | 9 % | 11 % | 3 875 |
+| první slovo odstavce | 13 % | 85 % | 2 % | 0 % | 1 % | 714 |
+
+- **Všechny tři ruce stejně:** první slovo řádku má začátek v 75, 74 a 77 % případů.
+- **Čtvrtina se znakem navíc je jen viditelná část.** U většiny řádků už první slovo začátek má samo; přídavek je vidět jen tam, kde by ho jinak nemělo.
+- **Druhé slovo řádku má začátků míň než jinde** (39 % proti 51 %) a holých `ch`, `sh` víc (39 % proti 27 %).
+- **Odstavec totéž s vysokým znakem:** 85 % prvních slov odstavce začíná vysokým znakem, holé jsou 3 %.
+
+Zbývá desetina řádků, které začínají holým `ch` nebo `sh`. Jestli jsou to výjimky s důvodem (krátké řádky, řádky u kresby, určitá slova), změřeno není.
+
+**Soubory:** `scripts/line_start.py`, `data/line_start_run.txt`, FAKTA A25
+
 ## 6. Pořadí slov
 
 ### Otisk jazyka přes graf „co za čím následuje“

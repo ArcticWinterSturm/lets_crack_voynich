@@ -1,60 +1,70 @@
 """
-Is the first word of a line an ordinary word with something added in front?
+How does a line begin: with a word that has its beginning, or with a bare one? (RemoteFox, 4 Oct 2026)
 
-Line-initial words (not in the first line of a paragraph) are looked up in the
-vocabulary of words from the middle of lines, as they are and with their first glyph
-cut off. Control: middle-of-line words from the first half of the text, looked up in
-the middle-of-line vocabulary of the second half, treated the same way.
+An extra glyph can be taken off the first word of a quarter of the lines (FAKTA A21), which looks like an
+ornament put on at random. A person does not decorate at random: all of them, none, or most. Counted the other
+way round, on the words as written: what stands at the place where a word may have its beginning (q, o, d, y, s;
+word_parts.parts)? Every word of the text of paragraphs, in lines of at least LEAST words, is one of:
 
-Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/line_start.py
+beginning   the word has a beginning,
+tall        it has none and starts with a tall glyph (t k p f and their benches),
+bare        it has none and starts with ch or sh, with a, or with something else.
+
+By the place of the word in the line (first, second, inside, last; the first word of a paragraph apart) and,
+for the first word of a line, by hand.
+
+Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/line_start.py > line_start_run.txt
 """
 
 from __future__ import annotations
 
+import corpus
+from lines import GLYPHS
+from word_parts import parts
 from collections import Counter
-from lines import voynich_paragraphs
 
-Word = tuple[str, ...]
+LEAST = 4
+HANDS = "123"
+TALL = {"t", "k", "p", "f", "cth", "ckh", "cph", "cfh"}
+KINDS = ("beginning", "tall", "bare ch/sh", "bare a", "bare other")
+PLACES = ("inside the line", "first of a line", "second of a line", "last of a line", "first of a paragraph")
 
 
 def main() -> None:
-    for language in ("A", "B"):
-        paragraphs = voynich_paragraphs(language)
-        starts = [line[0] for p in paragraphs for line in p[1:] if len(line) > 2]
-        middles = [w for p in paragraphs for line in p for w in line[1:-1]]
-        half = len(middles) // 2
-        first_half, vocabulary = middles[:half], Counter(middles[half:])
-        full_vocabulary = Counter(middles)
+    lines: dict[tuple[str, str], list] = {}
+    for token in corpus.tokens():
+        if token.kind == "P" and token.noise == "-":
+            lines.setdefault((token.page, token.locus), []).append(token)
 
-        print(f"\n== Voynich {language}: {len(starts)} line starts, {len(middles)} middle words")
-        print(f"  {'':<22}{'as is':>8}{'minus 1st glyph':>17}")
-        for name, words, lookup in (("line starts", starts, full_vocabulary), ("middle (control)", first_half, vocabulary)):
-            as_is = found(words, lookup)
-            cut = found([w[1:] for w in words if len(w) > 1], lookup)
-            print(f"  {name:<22}{as_is:8.0%}{cut:17.0%}")
+    places = {place: Counter() for place in PLACES}
+    hands = {hand: Counter() for hand in HANDS}
+    for line in lines.values():
+        if len(line) < LEAST:
+            continue
 
-        report_first_glyphs(starts, first_half, full_vocabulary)
+        first = line[0]
+        places["first of a paragraph" if first.opens else "first of a line"][kind_of(first.written)] += 1
+        places["second of a line"][kind_of(line[1].written)] += 1
+        places["last of a line"][kind_of(line[-1].written)] += 1
+        for token in line[2:-1]:
+            places["inside the line"][kind_of(token.written)] += 1
+        if not first.opens and first.hand in hands:
+            hands[first.hand][kind_of(first.written)] += 1
+
+    print(f"{'':<26}" + "".join(f"{kind:>12}" for kind in KINDS) + f"{'words':>8}")
+    for label, seen in [*places.items(), *((f"first of a line, hand {hand}", seen) for hand, seen in hands.items())]:
+        whole = sum(seen.values())
+        print(f"{label:<26}" + "".join(f"{seen[kind] / whole:>12.0%}" for kind in KINDS) + f"{whole:>8}")
 
 
-def found(words: list[Word], vocabulary: Counter) -> float:
-    return sum(1 for w in words if vocabulary[w] > 0) / len(words)
+def kind_of(word: str) -> str:
+    glyphs = tuple(GLYPHS.findall(word))
+    if "".join(parts(glyphs)[0]).strip("-"):
+        return "beginning"
 
-
-def report_first_glyphs(starts: list[Word], middles: list[Word], vocabulary: Counter) -> None:
-    """
-    Which first glyphs are over-represented at line start, and does cutting them off leave a known word?
-    """
-    at_start = Counter(w[0] for w in starts)
-    in_middle = Counter(w[0] for w in middles)
-    print("  first glyph   start  middle   ratio   start word known / known after cut")
-    for glyph, count in at_start.most_common(10):
-        with_glyph = [w for w in starts if w[0] == glyph]
-        start_share = count / len(starts)
-        middle_share = in_middle[glyph] / len(middles)
-        print(
-            f"  {glyph:<12}{start_share:7.0%}{middle_share:8.0%}{start_share / max(middle_share, 1e-9):8.1f}"
-            f"   {found(with_glyph, vocabulary):6.0%} / {found([w[1:] for w in with_glyph if len(w) > 1], vocabulary):6.0%}"
-        )
+    if glyphs[0] in TALL:
+        return "tall"
+    return "bare ch/sh" if glyphs[0] in ("ch", "sh") else "bare a" if glyphs[0] == "a" else "bare other"
 
 
 if __name__ == "__main__":

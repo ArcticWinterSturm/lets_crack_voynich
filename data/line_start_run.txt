@@ -1,0 +1,9 @@
+                             beginning        tall  bare ch/sh      bare a  bare other   words
+inside the line                    51%          9%         27%          5%          8%   22127
+first of a line                    75%          9%         10%          0%          5%    3161
+second of a line                   39%          9%         39%          6%          7%    3875
+last of a line                     55%          8%         17%          9%         11%    3875
+first of a paragraph               13%         85%          2%          0%          1%     714
+first of a line, hand 1            75%          8%         14%          0%          3%    1116
+first of a line, hand 2            74%         12%          6%          0%          8%    1025
+first of a line, hand 3            77%          8%          8%          1%          6%     873

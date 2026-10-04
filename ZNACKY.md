@@ -111,6 +111,7 @@ V tomhle pořadí:
 
 ## Deník
 
+- **4. 10. 2026, pozdě v noci, podruhé.** Námitka RemoteFox: ozdoba se nedělá nahodile u čtvrtiny řádků. Počítáno obráceně ([zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), A25): první slovo řádku má začátek nebo vysoký znak v 84 % případů (uvnitř řádku 60 %), u všech rukou stejně. Znak navíc je jen viditelná část pravidla „řádek začíná slovem se začátkem“.
 - **4. 10. 2026, pozdě v noci.** Druhý tip RemoteFox: dva klíče, znak řádku a stránka. Změřeno uvnitř stránky a archu ([zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), A24): řádky se stejným znakem si podobnější nejsou. Klíč znak × stránka, který by měnil četnosti u pětiny slov, by test viděl. Malý signál u prvního znaku všech řádků dělají první řádky odstavců.
 - **4. 10. 2026, v noci.** Tip RemoteFox: písař si na začátku řádku vymyslí náhodný znak a od něj šifruje dál. První půlka drží (znak nic nepředpoví, 1,5 bitu volných). Druhá ne: slovo za znakem na něj nenavazuje jako na konec slova (po `-y` začíná další slovo na `q` ve 28 %, po znaku navíc `y` nikdy). Nové pozorování: řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe.
 - **4. 10. 2026, později večer.** Znak navíc není ani „konec slova, které tam není“: uvnitř řádku stojí před stejnými začátky slov jiné konce (`n`, `l`, `r`), které se jako znak navíc neobjeví nikdy. Zbývá oddělit skutečné znaky navíc od obyčejných slov na `to-`, `so-`, `ta-` a podívat se na odstavec a na f49v zblízka.
