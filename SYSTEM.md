@@ -4,15 +4,6 @@ Od 4. 10. 2026 má měření jednu cestu. Rukopis existuje ve čtyřech podobác
 
 ![Schéma měření: korpusy, jedna sada měr, tabulka pro každý korpus, stroje proti tabulkám](docs/system/system.svg)
 
-Totéž jako text:
-
-| 1. Korpusy | | 2. Měření | | 3. Tabulky | | 4. Stroje |
-|---|---|---|---|---|---|---|
-| [jak je psán](docs/system/korpusy.md#jak-je-psan) | → | [jedna sada měr](docs/system/miry.md), stejná pro všechny podoby | → | [tabulka: jak je psán](docs/system/tabulky.md#jak-je-psan) | ← | [stroj nebo šifra](docs/system/stroje.md) napíše text |
-| [očištěný](docs/system/korpusy.md#ocisteny) | → | [znaky a slovo](docs/system/miry.md#znaky-a-slovo) | → | [tabulka: očištěný](docs/system/tabulky.md#ocisteny) | ← | text projde [stejnou úpravou](docs/system/stroje.md#stejna-uprava-jako-korpus) jako korpus |
-| [opatrně rozdělený](docs/system/korpusy.md#opatrne-rozdeleny) | → | [slovník](docs/system/miry.md#slovnik), [šev](docs/system/miry.md#sev-mezi-slovy), [pořadí](docs/system/miry.md#poradi-slov) | → | [tabulka: opatrně rozdělený](docs/system/tabulky.md#opatrne-rozdeleny) | ← | změří se [stejnou sadou](docs/system/miry.md) |
-| [volně rozdělený](docs/system/korpusy.md#volne-rozdeleny) | → | [stránka a arch](docs/system/miry.md#stranka-a-arch) | → | [tabulka: volně rozdělený](docs/system/tabulky.md#volne-rozdeleny) | ← | [sedí, když je v rozsahu](docs/system/stroje.md#kdy-stroj-sedi) |
-
 ## Proč to tak je
 
 Dřív měl každý pokus vlastní čtení přepisu a vlastní čísla. Když se ukázalo, že [slitá slova jsou zvyk v psaní mezer](docs/pozorovani/odlity_korpus.md), muselo se 66 strojů přeměřit ručně psaným skriptem. Každá další úprava textu by znamenala totéž znovu. Teď je úprava textu jeden box vlevo a zbytek se přepočítá sám.
