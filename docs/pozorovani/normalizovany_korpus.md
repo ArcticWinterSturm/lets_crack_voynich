@@ -2,6 +2,8 @@
 
 Jedna tabulka všech slov rukopisu s polohou a s vrstvami úprav. Přepis se nemění; každá úprava je vrstva, která jde zapnout a vypnout, a skript si řekne o text s těmi vrstvami, které chce. Postaveno 4. 10. 2026 (`scripts/corpus.py`, tabulka `data/corpus/tokens.tsv`, 39 026 slov).
 
+Korpus je první box [systému měření](../../SYSTEM.md). Čtyři korpusy, které se z vrstev skládají (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), popisuje [stránka o korpusech](../system/korpusy.md).
+
 ## Krátce
 
 - **Znak navíc před prvním slovem řádku je skutečný.** Pravidlo ho sejme u 24,1 % prvních slov řádku, u druhých slov řádku (kontrola) u 2,1 %. Jsou to `y`, `d`, `t`, `s`, `p`.
@@ -13,6 +15,7 @@ Jedna tabulka všech slov rukopisu s polohou a s vrstvami úprav. Přepis se nem
 
 | vrstva | co dělá | kolik slov | jak je ověřená |
 |---|---|---|---|
+| `unreadable` | vynechá jen slovo s nečitelným znakem; tak čtou přepis staré skripty a tak je složený korpus „jak je psán“ | 308 slov | `tests/test_corpus.py`: do slova text starého čtenáře |
 | `noise` | vynechá slovo s nečitelným znakem (308) nebo se vzácným znakem a rozpadlou ligaturou (588) | 2,3 % | jen příznak |
 | `letters` | sejme znak před prvním slovem řádku nebo odstavce, když zbytek stojí uvnitř řádků aspoň pětkrát a desetkrát častěji než celé slovo | 1 125 slov | totéž pravidlo na druhém slově řádku: 2,1 % |
 | `careful` | rozdělí slité slovo, jen kusy, které rukopis píše i zvlášť | 6 929 slov | `docs/pozorovani/odlity_korpus.md`: 85 až 90 % hranic správně |
@@ -41,6 +44,7 @@ Celý rukopis, jak je přepsán (bez slučování): 8 291 různých slov a 70 % 
 |---|---|
 | `page`, `locus` | stránka a číslo řádku přepisu |
 | `kind` | druh textu: `P` odstavec, `L` popisek, `C` kruh, `R` paprsek |
+| `mark` | značka lokusu z přepisu, hlavně `@`, `+`, `*`, `=`; `@` a `*` začínají nový odstavec. Sloupec přibyl dodatečně |
 | `language`, `hand`, `picture`, `quire` | jazyk A nebo B, ruka, druh stránky, složka (z hlavičky stránky) |
 | `place`, `length` | pořadí slova v řádku a počet slov řádku |
 | `opens`, `closes` | řádek začíná nebo končí odstavec |
@@ -59,7 +63,14 @@ import corpus
 text = corpus.lines(("noise", "letters", "careful", "merged"), kind="P", hands="23")
 for token in corpus.tokens():
     words = corpus.words_of(token, ("letters", "loose"))
+
+paragraphs = corpus.paragraphs(("unreadable", "merged"), language="B")
+cleaned = corpus.letters_off(machine_text)
 ```
+
+- `corpus.lines(layers, kind, hands, language)` vrací text po řádcích.
+- `corpus.paragraphs(layers, language, hands)` vrací text odstavců jako odstavce řádků slov, řezaný stejně jako `lines.voynich_paragraphs`. Tenhle tvar berou míry v `scripts/metrics.py`.
+- `corpus.letters_off(text)` použije pravidlo znaku navíc na text, který v tabulce není, tedy na výstup stroje. Bere odstavce řádků slov a pravidlo se učí z toho textu samotného.
 
 Spouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build` postaví tabulku, `table` změří slovník.
 

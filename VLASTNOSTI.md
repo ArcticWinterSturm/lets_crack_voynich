@@ -14,6 +14,8 @@ Tři věci o rukopisu je dobré vědět předem:
 
 Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde odpověď známe: 675 dobových textů v 87 jazykových skupinách (`data/JAZYKY.md`), od latinských herbářů po čínštinu a sanskrt. A pak na stejném textu se zamíchanými slovy, kde nesmí ukázat nic.
 
+**Čtyři podoby téhož textu.** Čísla v téhle kapitole jsou měřená na textu, jak je psán, tedy s mezerami podle přepisu. Od 4. 10. 2026 se totéž měří ještě na třech upravených podobách: očištěné (bez slov se vzácným znakem a bez znaku navíc před prvním slovem řádku a odstavce), opatrně rozdělené a volně rozdělené (viz [slitá slova](#slovo) níž). Kde rozdělení vlastnost mění, je to u ní napsáno. Nemění se bity na znak, pevná místa znaků, okraje řádku, obliba archu ani návrat slova ob jedno. Popis podob je v `docs/system/korpusy.md`, všechny míry ve všech čtyřech podobách a po rukách v `docs/system/tabulky.md`.
+
 ## Znaky
 
 **Po každém znaku je skoro jasné, co přijde.** Znak nese 1,9 bitu informace; texty v hláskových písmech mají 2,7 až 3,5. Jedinou výjimkou v celém korpusu je klasická čínština přepsaná po slabikách s tónem (2,1). (A2)
@@ -30,15 +32,17 @@ Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde
 
 **[Slovo má tři přihrádky: začátek, jádro, koncovka](EXPERIMENTY.md#ma-slovo-stavbu-predpona-jadro-koncovka).** Začátků je sedm (`qo`, `o`, `q`, `d`, `y`, `s` a nic), koncovek šestnáct (`edy eedy dy ey eey y ain aiin ol ar or al am n l r`). Mezi nimi je jádro. Slovo `qokeedy` je `qo` + `k` + `eedy`; `okain` je `o` + `k` + `ain`; `chedy` je nic + `ch` + `edy`. Celý rozpis je v `docs/gramatika/KATALOG.md`. (A4)
 
-**Polovinu všech slov dělají čtyři jádra:** `k`, prázdné jádro, `ch` a `kch`. Na 80 % slov stačí 51 jader. [Tabulka „začátek × koncovka“](EXPERIMENTY.md#katalog-casti-slova-je-slovo-policko-v-mrizce) je u častého jádra skoro plná: u `k` je obsazeno 74 ze 112 políček. [Tři čtenáři, kteří si text rozebírali očima jako lingvisté](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku), nenašli jediné nepravidelné slovo. (G11, C6)
+**Polovinu všech slov dělají čtyři jádra:** `k`, prázdné jádro, `ch` a `kch`. Na 80 % slov stačí 51 jader. [Tabulka „začátek × koncovka“](EXPERIMENTY.md#katalog-casti-slova-je-slovo-policko-v-mrizce) je u častého jádra skoro plná: u `k` je obsazeno 74 ze 112 políček. [Tři čtenáři, kteří si text rozebírali očima jako lingvisté](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku), nenašli jediné nepravidelné slovo. Po rozdělení slitých slov dělají čtyři jádra v podobě B 70 % slov místo 54 % (volným řezem 73 %), protože odříznutý krátký kus má jádro prázdné. (G11, C6, A19)
 
 **Koncovek je málo a jdou skoro na všechno.** 11 až 24 různých konců pokryje 90 % slov; texty jich potřebují 26 a víc. [Jeden kmen přitom bere dvě až tři různé koncovky](EXPERIMENTY.md#typologie-koncovek-kolik-je-koncu-a-kolik-jich-bere-jeden-kmen), víc než v kterémkoli jazyce. Tu kombinaci má v korpusu jen čínština po slabikách, kde je „koncovka“ rým a tón. (G5)
 
-**Začátek a konec téhož slova o sobě skoro nevědí.** Jádro o koncovce něco říká, začátek o koncovce skoro nic. Přihrádky se plní každá zvlášť. (G10)
+**Začátek a konec téhož slova o sobě skoro nevědí.** Jádro o koncovce něco říká, začátek o koncovce skoro nic. Přihrádky se plní každá zvlášť. To platí pro začátek a koncovku. V jiném řezu téhož slova (přední kus, počet `e`, zadní kus; `docs/pozorovani/krouzky.md`) o sobě přední a zadní kus vědí: 0,33 bitu v podobě B, a po rozdělení slitých slov 0,72 bitu. (G10, A19)
 
-**Slova jsou skoro stejně dlouhá,** kolem 4,4 znaku, s malým rozptylem. A častá slova nejsou kratší než vzácná, což v jazycích platí vždycky; tady to platí jen pro jádra. (A6, C5)
+**Slova jsou skoro stejně dlouhá,** kolem 4,4 znaku, s malým rozptylem. A častá slova nejsou kratší než vzácná, což v jazycích platí vždycky; tady to platí jen pro jádra. Po rozdělení slitých slov je slovo kratší (v podobě B 4,5 → 3,7 znaku, volným řezem 3,6); rozptyl délky se nemění a častá slova kratší nejsou dál. (A6, C5, A19)
 
-**[Slovo není nejmenší jednotka](EXPERIMENTY.md#slepena-slova-je-slovo-nejmensi-jednotka).** Čtyři z pěti běžných delších slov jdou rozříznout na dvě slova, která se každé běžně vyskytují samostatně (v textech jedno z osmi). Slova, která jsou v rukopisu jen jednou, jsou z třetiny až dvou pětin dvě slova napsaná bez mezery. Čtenáři to vidí i naopak: `otaram` vedle `otar am`, `cheol kain` vedle `cheo lkain`. (oddíl P, řádek P4)
+**[Slovo není nejmenší jednotka](EXPERIMENTY.md#slepena-slova-je-slovo-nejmensi-jednotka).** Čtyři z pěti běžných delších slov jdou rozříznout na dvě slova, která se každé běžně vyskytují samostatně (v textech jedno z osmi). Slova, která jsou v rukopisu jen jednou, jsou asi z poloviny dvě slova napsaná bez mezery. Čtenáři to vidí i naopak: `otaram` vedle `otar am`, `cheol kain` vedle `cheo lkain`. (oddíl P, řádek P4; A17)
+
+**[Slitá slova jsou zvyk v psaní mezer](EXPERIMENTY.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer), ne nahodilá chyba.** Krátký kus se píše dohromady s dalším slovem podle toho, který to je: `l` v 90 % případů, `r` v 78 %, `ol` v 71 %, `ar` v 31 %. Kde takový kus stojí zvlášť, váhali přepisovatelé u mezery ve 36 až 62 % míst (v celém textu v 8 %). [Slitá slova jdou rozdělit zpět](EXPERIMENTY.md#jak-rozdelit-slita-slova-zpet-a-kolik-jich-je-odlity-korpus) dvěma způsoby. Opatrný řez bere jen kusy, které rukopis píše i zvlášť (`l`, `ol`, `r`, `or`, `ar`, `al`, vzadu `aiin`, `dy`), a rozdělí 17,9 % slov; volný rozdělí každé slovo, které jde složit ze dvou slov běžné stavby, 24,0 % slov, a je to horní mez. Na textu se známými hranicemi vrátí opatrný řez 85 % hranic správně, volný 95 %, ale volný řeže i slova, která jsou jedno. Řádek f50r.4 končí `or ar alol keodaiin ols`; opatrně rozdělený `or ar al ol keodaiin ol s`. Co která vlastnost textu dělá po rozdělení, je v `docs/pozorovani/odlity_korpus.md`. (A17, A18, A19)
 
 **Konec i začátek patří slovu míň než v jazycích.** [Když se stejný kmen objeví na jiném archu](EXPERIMENTY.md#drzi-si-kmen-svou-koncovku-a-zacatek-na-jinem-archu), má stejný konec jen ve 28–35 % toho, co je nad náhodu možné, a stejný začátek ve 32–51 %. Texty mají typicky 70 % a 95 %; i těch nejvolnějších pět procent textů má 48 % a 68 %. Slovo si tedy svou koncovku nenese s sebou tak, jako si ji nese slovo jazyka. (G12)
 
@@ -46,35 +50,39 @@ Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde
 
 **Začátek slova se řídí posledním znakem slova před ním.** Po slově na `-y` začíná další na `qo-` v 31 % případů, 1,7× častěji než jinde. Po `-n` přijde `ch-` nebo `o-` (75 %). Po `-s` a `-r` přijde slovo na `a` třikrát až šestkrát častěji. Totéž jádro tak má [tři podoby podle souseda](EXPERIMENTY.md#tri-podoby-jader-na-k-jadra-na-ch-bez-predpony): po `-y` nejčastěji `qok…`, po `-n` `ok…`, po `-o` holé `k…`. Souvislý výklad je v `docs/pozorovani/hranice_slov.md`. (D1, D2, D15)
 
-**[Rozhoduje znak, ne slovo](EXPERIMENTY.md#rozhoduje-posledni-znak-nebo-to-jake-slovo-predchazi).** Poslední znak předpoví začátek dalšího slova líp než celé předchozí slovo. V jazycích je to obráceně; podobně se chová jen řecké pohyblivé ν a sanskrtské spojování hlásek. Platí to i u slov, která jsou v rukopisu jednou. (D5, D7)
+**[Rozhoduje znak, ne slovo](EXPERIMENTY.md#rozhoduje-posledni-znak-nebo-to-jake-slovo-predchazi).** Poslední znak předpoví začátek dalšího slova líp než celé předchozí slovo. V jazycích je to obráceně; podobně se chová jen řecké pohyblivé ν a sanskrtské spojování hlásek. Platí to i u slov, která jsou v rukopisu jednou. Po rozdělení slitých slov se náskok znaku před slovem zmenší (v podobě B z 1,38násobku na 1,17) a u ruky 2 zmizí (1,00). (D5, D7; `docs/system/tabulky.md`)
 
 **[Je to sklon, ne zákon](EXPERIMENTY.md#jak-prisny-je-sev).** Znalost posledního znaku zvedne úspěšnost odhadu začátku dalšího slova z 25 na 34 %. Nic dalšího (dva znaky, celá koncovka, místo v řádku) už nepřidá. V podobě A je šev mnohem slabší. (D14)
 
+**[Po rozdělení slitých slov je šev silnější](EXPERIMENTY.md#ktere-vlastnosti-textu-byly-vec-slitych-slov).** Poslední znak říká o prvním znaku dalšího slova v podobě B 0,24 bitu; po opatrném řezu 0,35, po volném 0,41 (v podobě A 0,14 → 0,19). Odříznutý kus stojí před svým slovem a ta vazba byla dřív schovaná uvnitř slova. Přes konec řádku zůstává šev nulový. (A19)
+
 **[I konec slova závisí na tom, co následuje](EXPERIMENTY.md#zavisi-koncovka-na-tom-jestli-za-slovem-neco-nasleduje).** Slovo, za kterým nic není (popisek, konec řádku), končí dvakrát častěji na `-y` a skoro nikdy na `-ey` nebo `-eey`. [Osamocené slovo](EXPERIMENTY.md#jaky-tvar-ma-slovo-o-samote-popisky) má výchozí podobu `ok-`. Totéž slovo tedy vychází jinak podle toho, co stojí před ním i za ním. (D16, D9)
 
-**[Mezera je skoro daná okolními znaky](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky).** Když mezery smažu, dají se z dvou znaků vlevo a vpravo vrátit s přesností 94–96 %. (E11)
+**[Mezera je skoro daná okolními znaky](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky).** Když mezery smažu, dají se z dvou znaků vlevo a vpravo vrátit s přesností 94–96 %. Nestálá je mezera právě u krátkých kusů, které se jednou píšou zvlášť a jindy dohromady s dalším slovem (viz [slitá slova](#slovo)). (E11, A17)
 
 ## Řádek a odstavec
 
 **Řádek písma je jednotka.** Na konci řádku se šev přeruší: vazba mezi posledním slovem řádku a prvním slovem dalšího je nulová. Přitom [řádky vyplňují šířku stránky](EXPERIMENTY.md#vyplnuji-radky-sirku-stranky) a lámou se podle kresby, takže to nejsou verše ani věty. Zalomená próza si vazbu přes konec řádku drží. (E1, E2, E6)
 
-**[První slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic).** Je to běžné slovo, před které se přidalo `y`, `d`, `s` nebo `o`. Které, to záleží na slově, ke kterému se lepí: před `t` je to `y` (93 %), před `l` je to `o` (84 %), před `a` je to `s`. (E3, E14)
+**[První slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic).** Je to běžné slovo, před které se přidalo `y`, `d`, `s` nebo `o`. Které, to záleží na slově, ke kterému se lepí: před `t` je to `y` (93 %), před `l` je to `o` (84 %), před `a` je to `s`. [Pravidlo, které znak sejme](docs/pozorovani/normalizovany_korpus.md), jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y` 237krát, `d` 214krát, `t` 157krát, `s` 156krát, `p` 37krát); u druhých slov řádku, kde žádný znak navíc být nemá, u 2,1 %. (E3, E14, A21)
 
 **[Začátek řádku se vyhýbá začátku řádku nad sebou](EXPERIMENTY.md#opisoval-pisar-z-radku-nad-sebou).** Stejným znakem pod sebou řádky skoro nezačínají (v A 5,5 % místo 14 %), po řádku na `o` často přijde řádek na `q`. Platí to jen o jeden řádek; ob řádek už nic. (E12)
 
 **[Na konci řádku stojí](EXPERIMENTY.md#am-a-g-na-konci-radku) `-m`.** Koncovka `-am` je na konci řádku v 15–20 % slov, uprostřed skoro nikdy. (E4)
 
-**[První řádek odstavce je zdobený](EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** První slovo odstavce začíná vysokým znakem (`p` 45 %, `t` 23 %), a `p` a `f` se hromadí v celém prvním řádku, i uvnitř slov. Pod zdobeným znakem je běžné slovo. (E5, E13)
+**[První řádek odstavce je zdobený](EXPERIMENTY.md#znaci-zdobne-p-f-zacatek-odstavce).** První slovo odstavce začíná vysokým znakem (`p` 45 %, `t` 23 %), a `p` a `f` se hromadí v celém prvním řádku, i uvnitř slov. Pod zdobeným znakem je běžné slovo: stejné pravidlo sejme znak u 45,5 % prvních slov odstavce (`p` 182krát, `t` 94krát, `k` 34krát, `f` 14krát). (E5, E13, A21)
 
 ## Pořadí slov
 
 **Předchozí slovo nenapovídá, jaké bude další.** Tohle je nejtvrdší vlastnost celého textu. V každém jazyce pomůže [znalost slova odhadnout slovo následující](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova); u 503 textů korpusu je ten zisk nejméně 0,020 bitu a typicky 0,25. Voynich má 0,005. Co mezi sousedy přece jen je, je celé ve švu (poslední znak → první znak) a v nestálých mezerách. Ob jedno slovo, pod sebou ani šikmo není nic. Souvislý výklad je v `docs/pozorovani/poradi_slov.md`. (F1, F4, F16, E15)
 
+**[Po rozdělení slitých slov návaznost v podobě B vzroste, pořadí celých slov ale zůstává náhodné](EXPERIMENTY.md#ktere-vlastnosti-textu-byly-vec-slitych-slov).** Opatrný řez dá v B 0,033 bitu místo 0,005, volný 0,045; to už je nad nejnižším ze skutečných textů (0,020). Podoba A stoupne jen na 0,007. Celý vzrůst dělají odříznuté krátké kusy: `l` nebo `ol` je slovo se silnou vazbou na to, co následuje, a rukopis, jak je psán, tu vazbu schovává dovnitř slova. Když se odříznuté kusy vynechají, zůstane mezi plnými slovy 0,006 bitu (v A 0,004). Platí to pro tenhle řez; „bez kusů“ měří text s dírami. (A19)
+
 **Platí to u každého písaře zvlášť,** v každém oddílu, na jádrech bez koncovek, a i když vyhodím častá slova a nechám jen vzácná. (F2, F13, H12)
 
 **[Sousední slova se neshodují v koncovkách](EXPERIMENTY.md#shoduji-se-koncovky-sousednich-slov).** V románských a slovanských jazycích sdílí přídavné a podstatné jméno koncovku; tady sousedé sdílejí koncovku jen tolik, kolik dá náhoda. (G1, G2)
 
-**Skoro žádná ustálená spojení ani formule.** [Opakovaných dvojic slov](EXPERIMENTY.md#opakovane-dvojice-slov) je nejméně ze všech textů. Řada čtyř slov se v rukopisu skoro nikdy nevrátí doslova (0–1 pozice z tisíce; texty typicky 87). [Výjimkou je ruka 2 v lázních](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je): když srovnám mezery a sloučím volné tvary, má opakovaných čtveřic jako slabší skutečné texty, ale jsou složené z šesti nejčastějších slov. (F5, F18, E10)
+**Skoro žádná ustálená spojení ani formule.** [Opakovaných dvojic slov](EXPERIMENTY.md#opakovane-dvojice-slov) je nejméně ze všech textů (1,24krát víc než v zamíchaném textu; po rozdělení slitých slov 1,13krát). Řada čtyř slov se v rukopisu skoro nikdy nevrátí doslova (0–1 pozice z tisíce; texty typicky 87). [Výjimkou je ruka 2 v lázních](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je): když srovnám mezery a sloučím volné tvary, má opakovaných čtveřic jako slabší skutečné texty, ale jsou složené z šesti nejčastějších slov. (F5, F18, E10)
 
 **[Slovo se rádo vrátí ob jedno](EXPERIMENTY.md#opakovani-slova-ob-jedno-aba)** (`chedy qokain chedy`), 2,6× častěji než náhodou. A [do tří čtyř slov se vrací stejné jádro](EXPERIMENTY.md#ozvena-vraci-se-stejne-jadro). To je všechno, co sousedé mají společného. (F6)
 
@@ -82,15 +90,30 @@ Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde
 
 ## Slovník
 
-**Bohatý jako u jazyka.** Slovo nese asi 9 bitů informace, stejně jako slovo běžného textu. Dvě třetiny různých slov se vyskytnou jen jednou, deset nejčastějších pokryje 23 % textu, a nová slova přibývají celou dobu. [Lidé, kteří schválně píšou nesmysly](EXPERIMENTY.md#je-text-moc-nebo-malo-nahodny-lide-pisici-nesmysly), a [dobové „magické“ texty z vymyšlených slov](EXPERIMENTY.md#dobove-texty-z-neznamych-slov) vypadají jinak: slova se jim skoro neopakují. (C1–C4, C9)
+**Bohatý jako u jazyka, když se čte, jak je psán.** Slovo nese asi 9 bitů informace, stejně jako slovo běžného textu. Dvě třetiny různých slov se vyskytnou jen jednou, deset nejčastějších pokryje 23 % textu, a nová slova přibývají celou dobu. [Lidé, kteří schválně píšou nesmysly](EXPERIMENTY.md#je-text-moc-nebo-malo-nahodny-lide-pisici-nesmysly), a [dobové „magické“ texty z vymyšlených slov](EXPERIMENTY.md#dobove-texty-z-neznamych-slov) vypadají jinak: slova se jim skoro neopakují. (C1–C4, C9)
 
 Málo informace má tedy znak, ne slovo. To je častá záměna: text není „chudý“, je předvídatelný uvnitř slov.
+
+**[Velikost slovníku je z velké části věc mezer](EXPERIMENTY.md#normalizovany-korpus-co-udelaji-vrstvy-se-slovnikem).** Prvních 20 000 slov podoby B:
+
+| text | různých slov | z nich jednou | jednou ze všech slov |
+|---|---|---|---|
+| jak je psán | 3 342 | 65 % | 10,9 % |
+| očištěný (bez šumu přepisu a znaků navíc) | 3 058 | 65 % | 9,9 % |
+| opatrně rozdělený | 1 708 | 63 % | 5,4 % |
+| volně rozdělený | 1 317 | 53 % | 3,5 % |
+
+Slovník tedy spadne na polovinu až třetinu, ale podíl slov psaných jednou skoro ne: řez rozpustí i slova psaná víckrát a kusy po něm dají nová slova psaná jednou. Slovo po rozdělení nese 7,5 bitu místo 8,9 a deset nejčastějších slov dělá 34 % textu místo 23 %. (A19, A22)
+
+**[Rozdělený rukopis má slovník velký jako slabiky, otevřený jako slova](EXPERIMENTY.md#je-slovo-slabika-kdyz-se-slita-slova-rozdeli).** V 10 000 slovech má 995 různých slov (volným řezem 834); slabiky 40 textů mají 545 až 1 362, slova týchž textů 1 149 až 3 455. Jednou je z nich ale psáno 62 % (55 %), u slabik nejvýš 47 %, a slovník roste dál: z 10 000 na 20 000 slov 1,72krát (1,58krát), u slabik nejvýš 1,47krát. Pořadí je přitom slabší než u slabik i u slov: dvojice sousedů se opakují 1,13krát až 1,15krát častěji než v zamíchaném textu, u slabik nejméně 1,57krát, u slov nejméně 1,35krát. Výhrada: část slov psaných jednou jsou zbylá slití a šum přepisu, takže otevřenost slovníku je zčásti věc mezer; a dělení srovnávacích textů na slabiky je hrubé. (C10)
+
+**[Slova psaná jednou nejsou překlepy](EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky).** V opatrně rozděleném rukopisu jich zbývá 3 765. Z nich 55 % jde rozdělit na dvě nebo tři slova běžné stavby, takže jsou to z větší části slití, která opatrný řez nechal (totéž ale platí i pro 12 % běžných slov, všech 55 % to tedy není); 16 % má vzácný nebo nečitelný znak; slovo složené z obvyklých kusů je jen 6 %. Jeden znak od běžného slova jich leží 51 %, ale stejně tolik dá i text složený z nezávislých kusů (53 %; zasazené překlepy 92 %), takže blízkost nic nerozhodne. Proti překlepům mluví místo: slovem psaným jednou je 14,8 % prvních slov řádku, 12,3 % posledních a 5,7 % slov uvnitř řádku; u prvních slov odstavce 35,5 %. A hromadí se na některých stránkách (rozptyl 4,6krát nad náhodou; zasazené překlepy 0,9). Kontrola se zasazenými překlepy je hrubá: písaře, který chybuje jen někde, nevylučuje. (A20)
 
 ## Stránka, arch, podoby A a B
 
 **[Častá slova se shlukují](EXPERIMENTY.md#shlukuji-se-casta-slova).** Na jednom místě je hodně `qokeedy`, o pár stránek dál skoro žádné. [Shlukují se celé rodiny tvarů](EXPERIMENTY.md#co-se-shlukuje-slova-nebo-rodiny-tvaru) se stejnou koncovkou, ne jednotlivá slova. (H3, H4)
 
-**[Jednotkou je arch pergamenu](EXPERIMENTY.md#je-jednotkou-arch-pergamenu), ne obrázek.** Arch je velký list přeložený napůl, takže jeho dvě půlky leží v knize daleko od sebe. Stránky téhož archu jsou si přesto podobné koncovkami i vzácnými slovy víc než sousední stránky z jiného archu. [Text tedy jde za tím, jak se kniha vyráběla, ne za tím, co je nakresleno](EXPERIMENTY.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou). (H5, H6)
+**[Jednotkou je arch pergamenu](EXPERIMENTY.md#je-jednotkou-arch-pergamenu), ne obrázek.** Arch je velký list přeložený napůl, takže jeho dvě půlky leží v knize daleko od sebe. Stránky téhož archu jsou si přesto podobné koncovkami i vzácnými slovy víc než sousední stránky z jiného archu. [Text tedy jde za tím, jak se kniha vyráběla, ne za tím, co je nakresleno](EXPERIMENTY.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou). Rozdělení slitých slov na tom nic nemění. (H5, H6, A19)
 
 **[A a B jsou jeden slovník ve dvou podobách](EXPERIMENTY.md#jsou-a-a-b-dva-jazyky).** Jádra jsou stejná a drží si své oblíbené koncovky; část koncovek s `o` v A odpovídá koncovkám s `e` v B (`chol` ↔ `chedy`). [Přechod je plynulý, se dvěma hrby](EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che). (H1, H7)
 
@@ -119,6 +142,8 @@ Tři věci najednou:
 3. tuhá pravidla pod úrovní slova, jako by to byl stroj.
 
 Každou dvojici jde vyrobit. [Všechny tři najednou nemá žádný z 503 skutečných textů](EXPERIMENTY.md#chova-se-nektery-skutecny-text-jako-voynich-sito-na-kazdem-textu): nejlepší projde 9 z 18 obecných měřítek (Voynich všemi). Čínština psaná po slabikách má znaky a stavbu slova, ale silnou návaznost a žádný šev. Sanskrt má šev řízený hláskou a slabou návaznost, ale běžné znaky. Keltské jazyky mají šev, ale spouští ho konkrétní slovo, ne znak.
+
+Rozdělení slitých slov ten rozpor posune, ale nezruší. Slovník už není velký jako u slov jazyka, je velký jako u slabik; zůstává ale otevřený, s 53 až 63 % slov psaných jednou. Návaznost v podobě B už není nulová, ale dělají ji jen odříznuté krátké kusy; celá slova na sebe nenavazují dál. A pravidla pod úrovní slova jsou po rozdělení ještě tužší: čtyři jádra dělají 70 % slov, šev je silnější. Žádný ze strojů a šifer, které jsme zkoušeli, [nesedí ani na rozdělený rukopis](EXPERIMENTY.md#sedi-nektery-stroj-nebo-sifra-na-rukopis-s-rozdelenymi-slitymi-slovy).
 
 Co z toho plyne, rozebírá `HYPOTEZY.md`.
 

@@ -1,6 +1,6 @@
 # Písaři
 
-Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (2020) a přepis ZL3b má u každé stránky číslo ruky. Tahle stránka říká, kdo co napsal, co mají ruce společné, čím se liší a co jsme na nich měřili. Čísla jsou ve `docs/FAKTA.md` (řádky H11, H12, B3, B4, D8, F18) a v `docs/log.md`.
+Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (2020) a přepis ZL3b má u každé stránky číslo ruky. Tahle stránka říká, kdo co napsal, co mají ruce společné, čím se liší a co jsme na nich měřili. Čísla jsou ve `docs/FAKTA.md` (řádky H11, H12, B3, B4, D8, F18, A18 až A20) a v `docs/log.md`; všechny míry po rukách ve čtyřech podobách textu jsou v `docs/system/tabulky.md`.
 
 ## Kdo co napsal
 
@@ -24,11 +24,13 @@ Základ písma. U každé ruky zvlášť platí:
 
 - `q` stojí na začátku slova (98–100 %), `n` na konci (97,5–100 %),
 - dva vysoké znaky v jednom slově skoro nejsou (0,7–2,5 % slov),
-- [první slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) `y`, `s` nebo `d` (36–52 % řádků; uvnitř řádku 6–22 %),
+- [první slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) `y`, `s` nebo `d` (36–52 % řádků; uvnitř řádku 6–22 %); v celém rukopisu jde znak sejmout tak, že zbyde běžné slovo, u 24,1 % prvních slov řádku a u 45,5 % prvních slov odstavce (FAKTA A21; po rukách neměřeno),
 - na konci řádku stojí `-am`,
 - [slovo má stejné přihrádky začátek, jádro, koncovka](EXPERIMENTY.md#ma-slovo-stavbu-predpona-jadro-koncovka).
 
-A taky hlavní vlastnosti textu: u všech tří velkých rukou [předchozí slovo nenapovídá další](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (zisk 0,002–0,003 bitu), [častá slova se shlukují](EXPERIMENTY.md#shlukuji-se-casta-slova) (1,40–1,70), dvě třetiny slov jsou jednorázové.
+A taky hlavní vlastnosti textu: u všech tří velkých rukou [předchozí slovo nenapovídá další](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (zisk 0,002–0,003 bitu), [častá slova se shlukují](EXPERIMENTY.md#shlukuji-se-casta-slova) (1,40–1,70), dvě třetiny různých slov jsou psané jen jednou (67 / 65 / 66 %; po rozdělení slitých slov 60 / 60 / 63 %).
+
+Všechny tři velké ruce taky [slévají krátké kusy s dalším slovem](EXPERIMENTY.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer) a po rozdělení mají slovník asi poloviční (různých slov v prvních 10 000: 2 306 / 1 771 / 2 365 → 1 304 / 902 / 1 240). Liší se v tom, jak často to dělají; viz tabulka níž.
 
 ## Čím se liší
 
@@ -41,8 +43,11 @@ A taky hlavní vlastnosti textu: u všech tří velkých rukou [předchozí slov
 | `t` místo `k` | 41 % | 33 % | 35–37 % | 42 % | 35 % |
 | různých konců na 90 % slov (okna 500 slov) | 20 | 11 | 14 | 19 | 19 |
 | bity na znak (okna 500 slov) | 2,05 | 1,70 | 1,87 | 2,11 | 2,00 |
+| [slitá slova](EXPERIMENTY.md#jak-rozdelit-slita-slova-zpet-a-kolik-jich-je-odlity-korpus): kolik slov rozdělí opatrný řez (volný) | 13,0 % (18,5 %) | 17,8 % (22,5 %) | 21,1 % (27,4 %) | neměřeno | neměřeno |
+| [slova psaná jednou](EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky), podíl ze slov odstavců po opatrném rozdělení | 9,5 % | 4,9 % | 7,3 % | neměřeno | neměřeno |
+| návaznost slov, jak je psáno → po opatrném rozdělení (bity) | 0,002 → 0,006 | 0,003 → 0,021 | 0,002 → 0,022 | neměřeno | neměřeno |
 
-Ruce se dělí na dvě skupiny. **Ruce 2 a 3** mají silný šev, málo koncovek a předvídatelnější znaky. **Ruce 1, 4 a 5** mají šev slabý a koncovek víc. Ruka 5 se podle slovníku počítá k [podobě B](RUKOPIS.md#dve-podoby-textu-a-a-b), ale švem a počtem koncovek patří k ruce 1.
+Ruce se dělí na dvě skupiny. **Ruce 2 a 3** mají silný šev, málo koncovek a předvídatelnější znaky. **Ruce 1, 4 a 5** mají šev slabý a koncovek víc. Stejně se dělí i slévání: ruka 1 slévá nejméně a po rozdělení u ní návaznost slov skoro nestoupne, u rukou 2 a 3 stoupne sedmkrát a jedenáctkrát. Ten vzrůst dělají odříznuté krátké kusy; bez nich zůstává v podobě B 0,006 bitu (po rukách to změřeno není). Šev po rozdělení zesílí u všech tří (0,14 / 0,26 / 0,24 → 0,20 / 0,35 / 0,35 bitu) a pořadí rukou drží. Slov psaných jednou má nejvíc ruka 1 a nejméně ruka 2; to pořadí je jiné než u slévání, kde je ruka 1 nejníž. Ruka 5 se podle slovníku počítá k [podobě B](RUKOPIS.md#dve-podoby-textu-a-a-b), ale švem a počtem koncovek patří k ruce 1.
 
 Ruka 3 píše obě podoby textu, A i B, a v obou má svůj šev a své `-am`. [Styl tedy jde za rukou, ne za „jazykem“ A nebo B.](docs/clanky/NAMETY.md#7-styl-jde-za-rukou-ne-za-jazykem)
 
@@ -68,6 +73,7 @@ Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, n
 - **[Setrvačnost ruky u volných tvarů](EXPERIMENTY.md#voli-se-k-t-kostkou-nebo-rukou) a počet čárek v `aiin`** (`scripts/coin_test.py`).
 - **Návaznost slov, koncovky a opakované řady po rukách** (`scripts/word_distance.py`, `scripts/ending_channel.py`, `scripts/repeats.py`, `scripts/order_beyond_seam.py`).
 - **Čtení očima po rukách:** [tři čtenáři dostali každý jednu ruku a zkusili sepsat gramatiku](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku): `docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`. Všichni tři došli k témuž: tvarosloví ano, skladba ne.
+- **[Slitá slova](EXPERIMENTY.md#ktere-vlastnosti-textu-byly-vec-slitych-slov) a [slova psaná jednou](EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky) po rukách** (`scripts/unglued.py`, `scripts/rare_words.py`, `scripts/metrics.py`): kolik která ruka slévá a co se u ní po rozdělení změní; `docs/pozorovani/odlity_korpus.md`, `docs/system/tabulky.md`.
 - **[Písařské opravy v přepisu](EXPERIMENTY.md#pisarske-opravy-v-prepisu)** (log, „Písařské opravy v přepisu“): dvacet míst; bez srovnání s jinými rukopisy to nic nerozhoduje.
 
 Ruka 4 zvlášť: její čísla v tabulce jsou z odstavců (540 slov). Většinu textu ale píše do prstenců zodiaku, a ty se chovají jinak. Písmo a stavba slova jsou stejné, jenže [prstenec není řádek](EXPERIMENTY.md#ruka-4-je-prstenec-radek): na začátku nemá značku `y`/`s`/`d`, tři čtvrtiny prstenců začínají slovem na `o-` jako popisky, `qo-` skoro chybí a šev je slabý jako u ruky 1. Slovníkem leží mezi podobou A a B (`scripts/todo_debts.py`, FAKTA H13).

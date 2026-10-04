@@ -56,7 +56,7 @@ Tenhle projekt rukopis neluští. Měří, co text dělá, a vyškrtává, co to
 
 ## Písmo
 
-Znaků, které se běžně opakují, je asi dvacet až pětadvacet. Nepodobají se žádné známé abecedě, i když jednotlivé tvary připomínají latinské zkratky a číslice té doby. Píše se zleva doprava, v řádcích, se slovy oddělenými mezerou.
+Znaků, které se běžně opakují, je asi dvacet až pětadvacet. Nepodobají se žádné známé abecedě, i když jednotlivé tvary připomínají latinské zkratky a číslice té doby. Píše se zleva doprava, v řádcích, se slovy oddělenými mezerou. Mezera ale není všude stejně pevná: krátké kusy jako `l`, `ol`, `r` nebo `ar` se píšou jednou zvlášť a jindy dohromady s dalším slovem (viz [přepis](#prepis)).
 
 Přehled běžných znaků a písmen, kterými je zapisuje přepis:
 
@@ -97,6 +97,19 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 - U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
 
 **Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
+
+**Mezera a slitá slova.** [Krátký kus se píše dohromady s dalším slovem podle toho, který to je](EXPERIMENTY.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer): `l` v 90 % případů, `ol` v 71 %, `ar` v 31 %. Kde takový kus stojí zvlášť, mají přepisovatelé nejistou mezeru ve 36 až 62 % míst; v celém textu v 8 %. Je to tedy zvyk v psaní mezer, ne chyba přepisu ani písaře, a „slovo“ přepisu jsou dost často dvě slova bez mezery. Slovník rukopisu je tím asi dvakrát větší, než jaký vyjde po rozdělení (`docs/FAKTA.md`, řádky A17 až A19 a A22).
+
+**Čtyři podoby téhož textu.** Přepis se nikdy nepřepisuje. Každé slovo je v jedné tabulce (`data/corpus/tokens.tsv`, 39 026 slov) s polohou a s tím, co z něj udělá která úprava, a měří se na čtyřech podobách: jak je psán, očištěný, opatrně rozdělený a volně rozdělený. Řádek f50r.4 ruky 2:
+
+| podoba | text | co se změnilo |
+|---|---|---|
+| jak je psán | `tchdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` | nic |
+| očištěný | `chdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` | pryč je znak navíc před prvním slovem řádku nebo odstavce a slova se vzácným znakem (2,3 % slov) |
+| opatrně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` | slitá slova rozdělená tam, kde rukopis sám píše kus i zvlášť (17,9 % slov) |
+| volně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` | rozdělené každé slovo, které jde složit ze dvou slov běžné stavby (24 % slov); horní mez, řeže i vedle |
+
+Znak navíc je skutečný: pravidlo, které ho sejme, jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y`, `d`, `t`, `s`, `p`) a u 45,5 % prvních slov odstavce (`p`, `t`, `k`, `f`); u druhých slov řádku, kde být nemá, u 2,1 %. Podrobně v `docs/system/korpusy.md` a `docs/pozorovani/normalizovany_korpus.md`; co rozdělení dělá s vlastnostmi textu, je ve `VLASTNOSTI.md`.
 
 ## Dvě podoby textu: A a B
 
@@ -140,7 +153,7 @@ Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji m
 
 - Slovník je z velké části společný. Slova, která se vyskytují v obou podobách, pokrývají tři čtvrtiny textu A a dvě třetiny textu B.
 - Jádra slov jsou stejná a mají stejné oblíbené koncovky. Rozdíl je v tom, která koncovka se zrovna nosí: část koncovek s `o` v A odpovídá koncovkám s `e` v B (`chol` ↔ `chedy`).
-- Všechna pravidla popsaná ve `VLASTNOSTI.md` platí v obou podobách: pevná místa znaků, stavba slova, značky řádku, žádná návaznost slov. Liší se [síla švu mezi slovy](VLASTNOSTI.md#sev-mezi-slovy) (v B silný, v A slabý) a pár řádků v tabulce „po kterém konci přijde který začátek“.
+- Všechna pravidla popsaná ve `VLASTNOSTI.md` platí v obou podobách: pevná místa znaků, stavba slova, značky řádku, žádná návaznost slov. Liší se [síla švu mezi slovy](VLASTNOSTI.md#sev-mezi-slovy) (v B silný, v A slabý) a pár řádků v tabulce „po kterém konci přijde který začátek“. Po rozdělení slitých slov se liší i návaznost slov: v A zůstane skoro nulová (0,007 bitu), v B stoupne na 0,033. Dělají to odříznuté krátké kusy, kterých je v B víc (opatrný řez dělí u ruky 1 13,0 % slov, u rukou 2 a 3 17,8 a 21,1 %); mezi celými slovy zůstává v B 0,006 bitu (`docs/FAKTA.md`, řádek A19).
 - Vzdálenost mezi A a B je menší než kolísání uvnitř samotné A, a mnohem menší než mezi dvěma příbuznými jazyky.
 
 **Co to tedy je.** Jistě se neví. Čísla říkají tohle:

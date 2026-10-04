@@ -32,7 +32,11 @@ V noci 2. 10. 2026 prošel souhrn třemi nezávislými recenzemi a každá našl
 10. Mezi archy, stránkami ani řádky se nic nepřepíná: mění se, jak často se který tvar píše, ne co který tvar znamená.
 11. [Pět písařů](PISARI.md) to drží plynule a skoro bez chyb, takže platné slovo poznali.
 
+Body 1 a 5 jsou psané pro text, jak je psán. Po [rozdělení slitých slov](docs/pozorovani/odlity_korpus.md) (4. 10.) je slovník velký jako u slabik, ale dál roste jako u slov (C10), a v podobě B je vidět vazba krátkého kusu (`l`, `ol`, `r`) na slovo za ním: návaznost slov 0,033 místo 0,005. Mezi plnými slovy zůstává 0,006, takže bod 1 pro ně platí dál (A19). K bodu 3: značka na začátku řádku a odstavce je skutečný znak navíc, po jehož sejmutí zbyde běžné slovo (A21).
+
 ## Co to není
+
+Všechna vyškrtnutí níž vznikla proti textu, jak je psán. Slitá slova jsou ale zvyk v psaní mezer (A17), a když se rozdělí, je text jiný: slovník klesne na polovinu až třetinu (A22), slovo se zkrátí ze 4,4 až 4,5 znaku na 3,6 až 3,7 a čtyři nejčastější jádra dělají v podobě B kolem 70 % slov místo 53 % (A19). Revize ze 4. 10. prošla vyloučené třídy šifer jednu po druhé: do hry se nevrátilo nic, ale několik vyškrtnutí stojí na jiném důvodu, několik je oslabených a několik se po řezu nepřeměřilo. U každé hypotézy je to dopsané; souhrn je v tabulce v [SIFRA](SIFRA.md#co-je-jako-sifra-vyloucene). Čísla po řezu platí pro tenhle řez (opatrný vrátí 85 % známých hranic, A18).
 
 ### Záměna písmen: každé písmeno jazyka má svůj znak
 
@@ -46,33 +50,41 @@ Tedy: někdo mluví italsky, hebrejsky nebo čínsky a zapisuje to neznámou abe
 
 Zkoušeli jsme i jazyky, které jsou Voynichu stavbou nejblíž. Čínština a vietnamština psané po slabikách mají předvídatelné znaky a málo koncovek, ale návaznost slov 50–150× silnější. Sanskrt má spojování hlásek na hranici slov, ale běžné znaky. Keltské jazyky mění začátek slova podle souseda, ale spouští to konkrétní slovo, ne znak. Jazyky s příponami (maďarština, finština, baskičtina) vycházejí jako čeština. Žádný text nemá dvě z těžkých vlastností najednou (oddíl M).
 
+Po rozdělení slitých slov má podoba B návaznost 0,033, tedy nad nejnižším ze srovnávacích textů. Celý vzrůst ale dělají odříznuté krátké kusy: bez nich je to 0,006 (A19). A dvojice sousedních slov se opakují jen 1,13 až 1,15krát častěji než v zamíchaném textu; slova 40 textů nejméně 1,35krát (C10). Vyškrtnutí drží.
+
 ### Kódová kniha, záměna celých slov, pevné zkratky
 
-Slovo jazyka → jedno slovo rukopisu. Takový zápis zachová pořadí slov, a tím i návaznost a opakované řady: stejná věta dá pokaždé stejnou řadu slov. Řada čtyř slov se ale v rukopisu doslova skoro nevrátí (ruce 1 a 3: 0–1 pozice z tisíce; texty typicky 87). Pro ruku 2 to po sloučení volných tvarů neplatí, viz „Co zůstává ve hře“ (F1, F18).
+Slovo jazyka → jedno slovo rukopisu. Takový zápis zachová pořadí slov, a tím i návaznost a opakované řady: stejná věta dá pokaždé stejnou řadu slov. Řada čtyř slov se ale v rukopisu doslova skoro nevrátí (ruce 1 a 3: 0–1 pozice z tisíce; texty typicky 87). Pro ruku 2 to po sloučení volných tvarů neplatí, viz „Co zůstává ve hře“ (F1, F18). Po rozdělení slitých slov to drží ze stejného důvodu jako u jazyka psaného slovo za slovo: mezi plnými slovy je návaznost 0,006 a opakovaných dvojic je míň než ve kterémkoli ze 40 textů (A19, C10).
 
 ### Slabika jako slovo
 
 Pak by „slova“ měla slovník slabik: málo různých, skoro žádná jednorázová. Voynich má jednorázových slov dvě třetiny, jako slova jazyka (slabiky 0,33). A dosazování slabik dává u Voynichu stejně „skutečných slov“ jako u zamíchaného Voynichu (C2).
 
+Tenhle důvod platil pro text, jak je psán. [Po rozdělení slitých slov](EXPERIMENTY.md#je-slovo-slabika-kdyz-se-slita-slova-rozdeli) už velikost slovníku nerozhoduje: rukopis má 834 až 995 různých slov v 10 000, slabiky 40 textů 545 až 1 362. Slabika to není dál, ale ze dvou jiných důvodů. Pořadí: dvojice sousedů se opakují 1,13 až 1,15krát častěji než v zamíchaném textu, u slabik nejméně 1,57krát. A růst slovníku: z 10 000 na 20 000 slov naroste 1,58 až 1,72krát, u slabik nejvýš 1,47krát; slov psaných jednou je 55 až 62 % různých slov proti nejvýš 47 % (C10). Výhrada: část slov psaných jednou jsou zbylá slití a šum přepisu (A20), takže otevřenost slovníku je zčásti věc mezer, a dělení textů na slabiky je hrubé.
+
 ### Přeskládaný text
 
-Písmena přeházená uvnitř slova by rozbila pevná místa znaků. Slova přeházená v řádku by smazala rozdíl mezi vzdáleností 1 a 2, který text má. [Text psaný po sloupcích nebo čtený svisle a šikmo](EXPERIMENTY.md#text-zapsany-do-tabulky-a-cteny-po-sloupcich) by měl návaznost pod sebou; není tam žádná (transponovaná latina ji má). Pořadí rozbité na dálku do 300 slov taky ne (A2, E7, E8, E15).
+Písmena přeházená uvnitř slova by rozbila pevná místa znaků. Slova přeházená v řádku by smazala rozdíl mezi vzdáleností 1 a 2, který text má. [Text psaný po sloupcích nebo čtený svisle a šikmo](EXPERIMENTY.md#text-zapsany-do-tabulky-a-cteny-po-sloupcich) by měl návaznost pod sebou; není tam žádná (transponovaná latina ji má). Pořadí rozbité na dálku do 300 slov taky ne (A2, E7, E8, E15). Po rozdělení slitých slov se tyhle testy nepřeměřily; řez mění, kolikáté slovo které je, takže vyškrtnutí zatím platí jen pro text, jak je psán.
 
 ### Skryté mezery, mezery na špatném místě
 
 `q` [jako tajná mezera nefunguje](EXPERIMENTY.md#je-q-skryta-mezera-mezi-slovy) (slova na `q` se sobě nevyhýbají). Vysoký znak jako oddělovač taky ne. Mezery jsou sice nestálé u krátkých kousků (`s ain` vedle `sain`), ale když je srovnám, text se jazyku nepřiblíží (I9, D10).
 
+Od 3. a 4. 10. je to změřené důkladněji. Krátký kus se píše dohromady s dalším slovem podle toho, který to je (`l` v 90 %, `ol` v 71 %, `ar` v 31 %), je to tedy zvyk, ne nahodilá chyba (A17). Po rozdělení se změní slovník, délka slova i četnosti jader, a v podobě B se objeví vazba kusu na slovo za ním. Mezi plnými slovy ale pořadí dál není (0,006), takže jazyku se text nepřiblíží ani tak (A19).
+
 ### Výplň a rozvláčná záměna
 
-„Každé druhé písmeno je vata“ ([hra typu la-ma](EXPERIMENTY.md#vypln-typu-la-ma-ktere-casti-slova-nesou-informaci)) nebo „písmeno = pevná skupina znaků“. Skoro prázdných znaků je 8 %, na úroveň jazyka by jich muselo být 40 %. A po rozřezání na skupiny by se otisk vrátil k jazyku; nevrátí (A10, oddíl L).
+„Každé druhé písmeno je vata“ ([hra typu la-ma](EXPERIMENTY.md#vypln-typu-la-ma-ktere-casti-slova-nesou-informaci)) nebo „písmeno = pevná skupina znaků“. Skoro prázdných znaků je 8 %, na úroveň jazyka by jich muselo být 40 %. A po rozřezání na skupiny by se otisk vrátil k jazyku; nevrátí (A10, oddíl L). Po rozdělení slitých slov nepřeměřeno; míra je na znacích uvnitř slova a ty řez nemění.
 
 ### Písmeno → slovo z tabulky (Trithemius)
 
-Každé písmeno zprávy se zapíše jako celé slovo z tabulky. S jedním pevným klíčem by častá slova byla v textu rozprostřená rovnoměrně; ve Voynichu se shlukují po arších. A slovník by byl uzavřený (jen slova z tabulky); je otevřený. S mnoha tabulkami, které se střídají po arších, to vyloučit neumíme, viz níže (H3, C3).
+Každé písmeno zprávy se zapíše jako celé slovo z tabulky. S jedním pevným klíčem by častá slova byla v textu rozprostřená rovnoměrně; ve Voynichu se shlukují po arších. A slovník by byl uzavřený (jen slova z tabulky); je otevřený. S mnoha tabulkami, které se střídají po arších, to vyloučit neumíme, viz níže (H3, C3). Po rozdělení slitých slov obojí drží: slovník roste dál (C10) a častá slova se shlukují 1,33 až 1,35krát (šifra s pevnou tabulkou 0,9 až 1,0).
 
 ### Klíč, který se posouvá
 
 [Tabulka s klíčem, který se mění s každým slovem](EXPERIMENTY.md#klic-ktery-se-posouva-s-kazdym-slovem), by nechala periodu; žádná perioda 2–40 tam není. Běžící klíč s restartem na odstavci nebo stránce taky ne. [Klíč po řádcích, zapsaný prvním znakem řádku](EXPERIMENTY.md#klic-po-radcich-zapsany-prvnim-znakem-radku): řádky se stejným prvním znakem se sobě nepodobají víc než jiné (F20).
+
+Klíč po slovech je přeměřený i po rozdělení slitých slov, protože řez mění, kolikáté slovo které je. Drží: žádná perioda 2 až 40 nevyskočila, nejvýš 1,10 (texty bez klíče 1,05 až 1,09, s klíčem 1,39 až 1,70; `data/recheck/period_key_*.txt`).
 
 ### Řídká zpráva schovaná ve výplni
 
@@ -119,6 +131,10 @@ První slovo herbářové stránky není jméno rostliny: totéž slovo stojí n
 
 První znak řádku nemění četnosti slov v řádku, a nemění ani vztahy uvnitř řádku: třináct vztahů (uvnitř slova, mezi sousedy, podle místa v řádku) se podle něj neliší, kdežto zasazený klíč, který četnosti nechá a jen posune začátky slov po řádku, test najde. Poslední znak slova, jediné místo s prokazatelnou vazbou na souseda, abecedy nepřepíná: další slovo je podle něj ostřejší o 1,5 až 4 %, klíč dá 24 až 34 % (`scripts/line_key_relations.py`, `scripts/seam_key.py`). [Kolo krokované po slově nebo po řádku periodu v textu nenechalo](EXPERIMENTY.md#je-v-textu-videt-kolo-s-periodou) (`docs/pozorovani/periody_kol.md`).
 
+Co přibylo 4. 10. Znak na začátku řádku a odstavce je skutečný znak navíc: jde sejmout u 24,1 % prvních slov řádku (u druhých slov řádku u 2,1 %) a u 45,5 % prvních slov odstavce, a zbyde po něm běžné slovo (A21). Že to není klíč, platí z měření výš; nově je to oddělitelný znak před běžným slovem. Kola krokovaná po slově, řádku a archu jsou přeměřená po rozdělení slitých slov a drží: nejvyšší skóre 4,1 při prahu 5 (`data/recheck/wheel_periods_*.txt`). Párování koncovek a jader mezi stránkami a archy (H17) se po řezu nepřeměřilo.
+
+U otočné mřížky pevné velikosti je to po řezu nejisté. Na textu, jak je psán, ji test periody nenašel. Po řezu ukazuje u rukou 2 a 3 signál vázaný na řádek: na blocích od druhého slova řádku z 9 až 17 (psaný text 6 až 10, zamíchaný 4 až 6, nejslabší zasazená mřížka 10,7, typicky 29 až 36). Nejlepší velikost vychází 8 až 9, tedy nejmenší zkoušená a blízká délce řádku, takže to nejspíš měří místo slova v řádku, ne mřížku. Kontrola, která by místo v řádku držela, chybí (`data/recheck/grille_test_*.txt`).
+
 Platí pro klíč nad koncovkami a jádry. Klíč nad celými slovy, kolo krokované jen po arších a slabý klíč u malé části slov testy nevidí.
 
 ### Nuly poznatelné od oka a symbol z části slova
@@ -147,7 +163,7 @@ Pro: tvar slova se řídí místem v řádku písma a řádky se lámou podle kr
 
 Proti a výhrady: to skóre je z větší části kruh, protože tabulky návodu jsou spočítané z Voynichu (pytel slov z B dá 13, tabulky bez laděných voleb 15). [Osm z devíti čtenářů naslepo rukopis od návodu rozezná](EXPERIMENTY.md#slepe-srovnani-rukopis-navod). Návod neumí tvary na konci řádku a má poloviční směr v pořadí slov. A hlavně cena: pergamen z celého stáda, měsíce práce pěti lidí. Na podvod stačí cokoli; tahle struktura k oklamání nebyla potřeba.
 
-Od 3. 10. je proti návodu další věc, a měří se na rysu, podle kterého se neladil. Návod nově vyrobená slova znovu používá v okolí: má 0,31 až 0,37 vlastního opakovaného slova na 90 slov a slov vázaných na odstavec 1,5krát víc než po rozdání. Rukopis má 0,01 až 0,07 a 1,08 až 1,15 (P43). Postup bez obsahu tím nepadá, padá tenhle jeho zápis: generátor nesmí mít paměť ani na slova, která sám vyrobil.
+Od 3. 10. je proti návodu další věc, a měří se na rysu, podle kterého se neladil. Návod nově vyrobená slova znovu používá v okolí: má 0,31 až 0,37 vlastního opakovaného slova na 90 slov a slov vázaných na odstavec 1,5krát víc než po rozdání. Rukopis má 0,01 až 0,07 a 1,08 až 1,15 (P43). Postup bez obsahu tím nepadá, padá tenhle jeho zápis: generátor nesmí mít paměť ani na slova, která sám vyrobil. Proti rukopisu s rozdělenými slitými slovy (4. 10.) to vychází stejně: návod splní 20 faktů z 21 a vejde se do čtyř pásem souhrnné tabulky, ale vlastního opakovaného slova má 0,18 na dokument proti 0,01 a vázaných slov 1,46krát proti 1,05krát.
 
 ### Hesla ve zkratce
 
@@ -165,6 +181,8 @@ Co z toho zbylo [po páté recenzi](EXPERIMENTY.md#pata-recenze-hesla-ve-zkratce
 K tomu starší výhrady: tabulky jader a koncovek jsou spočítané z Voynichu; čtyři jádra pokrývají polovinu slov, na hesla málo; odstavec receptů se nechová jako heslo o jedné věci; popisky u kreseb nevypadají jako zkrácená jména věcí.
 
 Hesla psaná v pořadí touhle zkratkou se tedy od rukopisu odlišit dají, a v jejich neprospěch. Nevyřízená zůstává jen obecnější myšlenka, že slovo je notace něčeho, co nemá pořadí řeči.
+
+To všechno je proti textu, jak je psán; po rozdělení slitých slov se hesla nepřeměřila. Dvě čísla rukopisu, o která se srovnání opírá, se přitom řezem pohnula: návaznost jader vzrostla z 0,003 na 0,011 až 0,012 (hesla medián 0,047) a čtyři jádra pokrývají v podobě B 69 % slov místo poloviny (A19). Co by to udělalo s hesly zapsanými a rozříznutými stejně, nevíme.
 
 ### Zápis se stavem
 
@@ -186,11 +204,22 @@ Dvě věci k tomu přibyly.
 
 **Slovník rukopisu odpovídá slovu za slovo textu.** [Jak by malé kotouče daly tak velký slovník](EXPERIMENTY.md#jak-by-dva-male-kotouce-daly-slovnik-rukopisu), je spočítané na slabikách 50 textů (`scripts/vocabulary_of_discs.py`). Jedno nastavení na slabiku dá 794 různých slov a 13 % jednorázových. Když se vzácné slabiky hláskují dvěma nastaveními v jednom slově, vyjde 1 114 a 32 %, s volnými tvary písaře 2 392 a 41 %. Teprve když je psané slovo celé slovo textu, tedy nastavení jeho slabik psaná dohromady, vyjde 3 425 a 57 %, s volnými tvary 5 396 a 65 %. Slova těch textů sama mají 3 442 a 57 %. Jednotkou psaného slova by tedy muselo být slovo textu, ne slabika. Takové šifry jsou změřené (stroje W1 až W8): slovník vyjde, ale slovo složené z nastavení slabik je moc různě dlouhé (rozptyl délky 3,7 proti 1,6 v rukopisu) a píše v pořadí řeči (návaznost 0,168); když se k tomu přidá otočení po slově nebo mřížka, pořadí zmizí (0,000 až 0,008), ale čtyři jádra dělají jen 23 % slov a různých slov je 8 až 11 tisíc. Nejblíž z nich je seznam běžných slov se zkratkou, mřížkou a švem při opisu (W8: návaznost 0,001, čtyři jádra 40 %), a padá na délce slova (rozptyl 2,68). Délku spraví až jedno políčko tabulky na slovo (S1, rozptyl 1,43), za cenu slov psaných jednou (34 % proti 65 %).
 
+**Co s tím udělalo rozdělení slitých slov (4. 10.).** Čísla výš jsou proti textu, jak je psán, a po řezu se pohnuly:
+
+- Šifra v pořadí řeči: oslabeno. Rukopis má po řezu návaznost slov 0,031 až 0,045 proti nejméně 0,07 u šifer, mezera je tedy mnohem užší než dřív. Ten nárůst ale dělají jen odříznuté kusy; mezi plnými slovy je 0,006.
+- Stav měněný po každém slově: na četnostech jader padá víc než dřív. Čtyři jádra dělají v rukopisu 70 až 73 % slov (šifry 9 až 34 %); koncovka → další jádro 0,112 až 0,116 (šifry 0,2).
+- Kotouče po sedmnácti: oslabeno. Rukopis má po všech vrstvách 1 317 až 1 708 různých slov na 20 000 (A22), kotouče umí 867. Slov psaných jednou má rukopis dál 63 % (opatrný řez; volný 53 až 55 %), kotouče 2 %.
+- Slovník jako u slov textu: velikostí už ne. Rozdělený rukopis leží mezi slovy jazyků a slabikami (1 894 různých slov na 20 000; slova 3 442, slabiky 1 114), otevřený zůstává jako u slov (C10). A už 3. 10. vyšlo, že malý slovník kotoučů není překážka sám o sobě: jedno nastavení na slovo a u čtvrtiny slov krátké druhé dá 3 905 různých slov a 58 % jednou (A16).
+
+U šifer v pořadí řeči a u kotoučů rozhodne [měření všech strojů proti tabulkám čtyř podob rukopisu](SYSTEM.md). To teď běží a výsledek ještě není.
+
 Rodina úsporných šifer má osmnáct členů a jednu kontrolu; se stroji z 3. 10. je to 74 strojů, ne důkaz o všech. Žádný nevyrobí rukopis celý: stroje, které splní pořadí a četnosti jader, mají malý slovník nebo špatnou délku slova, a stroj s jedním políčkem na slovo (S1) nemá slova psaná jednou ani oblibu archu. Konkrétní mechanismy, tabulka měření a testy, které by zápis se stavem odlišily od postupu bez obsahu, jsou v `docs/hypotezy_agenti/mechanismus.md`.
 
 ### Rozvláčná šifra: Naibbe a dva kralykovy návrhy
 
-Kralykova úvaha (3. 10.): šifra slovo po slově předvídatelnost řeči nezakryje, takže buď míchá pořadí, nebo je silně rozvláčná. Vzorem je šifra Naibbe (Greshko 2025): jedno nebo dvě písmena se píšou jedním slovem ze šesti tabulek, tabulku volí karta, výplň žádná; tabulky jsou veřejné a sami jsme ji neměřili. Kralyk navrhuje dvě podoby a ke každé pokus. V první volbu tabulky neurčuje karta, ale opis od sousedních slov; ve druhé je signál řídký, platí jedno slovo a za ním je 5 až 10 slov vaty, jejichž počet to slovo určuje. Obě sedí na nulovou návaznost slov, chybějící opakované řady a na to, že text nemá klíč ani periodu; první navíc na volné tvary `k`/`t`, které v tabulkách Naibbe nenesou nic. Obě visí na švu, který z opisování neplyne (soused dostane stejný začátek, ne začátek podle posledního znaku slova před tím), na délce zápisu (asi tři a asi šest znaků na písmeno vstupu proti podmínce dvou) a na tom, že opisování vrací vzácná slova do okolí, což rukopis nedělá. První navíc na proudu jader a koncovek, kde by u slov za jedno písmeno měl být vidět sled písmen, a na slovníku; druhá na tom, že většina textu by byla vata, takže všechno ostatní by vysvětloval písař, ne šifra. Nic z toho není změřené na samotné šifře, proto „otevřené“; co už máme změřené jinou cestou, co ne a šest testů, které by rozhodly, je v `docs/hypotezy_agenti/kralyk.md`. Test pevného odstupu pro druhou podobu se počítá (`scripts/fixed_offset.py`).
+Kralykova úvaha (3. 10.): šifra slovo po slově předvídatelnost řeči nezakryje, takže buď míchá pořadí, nebo je silně rozvláčná. Vzorem je šifra Naibbe (Greshko 2025): jedno nebo dvě písmena se píšou jedním slovem ze šesti tabulek, tabulku volí karta, výplň žádná; tabulky jsou veřejné a sami jsme ji neměřili. Kralyk navrhuje dvě podoby a ke každé pokus. V první volbu tabulky neurčuje karta, ale opis od sousedních slov; ve druhé je signál řídký, platí jedno slovo a za ním je 5 až 10 slov vaty, jejichž počet to slovo určuje. Obě sedí na nulovou návaznost slov, chybějící opakované řady a na to, že text nemá klíč ani periodu; první navíc na volné tvary `k`/`t`, které v tabulkách Naibbe nenesou nic. Obě visí na švu, který z opisování neplyne (soused dostane stejný začátek, ne začátek podle posledního znaku slova před tím), na délce zápisu (asi tři a asi šest znaků na písmeno vstupu proti podmínce dvou) a na tom, že opisování vrací vzácná slova do okolí, což rukopis nedělá. První navíc na proudu jader a koncovek, kde by u slov za jedno písmeno měl být vidět sled písmen, a na slovníku; druhá na tom, že většina textu by byla vata, takže všechno ostatní by vysvětloval písař, ne šifra. Rozbor proti měřením a šest testů, které by rozhodly, je v `docs/hypotezy_agenti/kralyk.md`.
+
+**Změřeno 3. 10.** Naibbe z autorových tabulek trefí návaznost slov (0,006), četnosti jader a velikost slovníku, ale nemá šev (0,005 proti 0,245) a slov psaných jednou má 41 % místo 65 %; opis tabulky od sousedů nespraví ani jedno. Rukopis přečtený těmi tabulkami sled písmen nenese (+0,012 bitu; šifra +0,588). Platí pro Greshkovy tabulky, šifru téhož typu s jinými test nevidí. U řídké šifry test pevného odstupu sílu neměl (`scripts/fixed_offset.py`), rozhodly jiné: přeskok podle rysu slova poznatelného od oka v rukopisu není (zasazený řetěz nalezen ve 14 případech ze 14) a vata psaná opisem platného slova taky ne. Otevřený zůstává přeskok podle celého slova, stálý přeskok a kombinace rysů (`scripts/naibbe_tests.py`, `scripts/kralyk_tests.py`).
 
 **Co k tomu přibylo 4. 10.** Stroje se dosud měřily proti rukopisu, kde je krátký kus psaný dohromady s dalším slovem. Proti [rukopisu s rozdělenými slitými slovy](docs/pozorovani/odlity_korpus.md) nesedí taky žádný: list se seznamem slov vypadne na čtyřech jádrech, mřížka nad slabikami, Naibbe a návod pro písaře se vejdou do čtyř pásem souhrnné tabulky a padají na slovech psaných jednou, švu, oblibě archu nebo lokalitě slov. Nulová návaznost slov v podobě B byla z velké části věc mezer (0,033 po řezu; mezi plnými slovy 0,006).
 
@@ -224,7 +253,7 @@ Třeba první písmeno každého slova. Statisticky neviditelná i při plné hu
 
 **Náhoda se špatně předstírá.** Kdo se o náhodu snaží vědomě, vyrobí text moc nebo málo náhodný. Voynich leží v úzkém pásmu: slova skoro jako kostka, znaky tuhá pravidla, slovník jako jazyk. Text bez obsahu by tedy nevznikl improvizací, ale naučeným postupem.
 
-**Kdo to psal.** Úvaha z rozhovoru 3. 10., ne měření. Pár stran pravidel se ve středověku nikdo neučil, a naučenou pseudořeč by [pět písařů](PISARI.md) nedrželo bez chyb. Kdo opisuje něco, čemu nerozumí, dělá chyby a nevidí je; tady skoro nejsou (`q` jinde než na začátku 0,6 %, [jistý zásah písaře](docs/pozorovani/opravy.md) na třech místech z 38 tisíc slov). Písaři tedy platné slovo poznali a písmo, které jinde neexistuje, měli v ruce: nebyli to najatí opisovači, ale uživatelé systému. Na úrovni slova je tam kompetence, nad slovem nic. Z toho plyne nejspíš šifra, která nad slovem vypadá jako losování, a protože dobré šifry tehdy nebyly, musela by být hloupá a rozvláčná: malý kus slova nese zprávu a zbytek si písař volí podle vkusu. To by vysvětlilo oblibu archu, nerovné četnosti i to, že se vzácné slovo nevrací. Kde ten kus je, nevíme: jednotlivé části slova i jejich dvojice jsou změřené a pořadí nenesou.
+**Kdo to psal.** Úvaha z rozhovoru 3. 10., ne měření. Pár stran pravidel se ve středověku nikdo neučil, a naučenou pseudořeč by [pět písařů](PISARI.md) nedrželo bez chyb. Kdo opisuje něco, čemu nerozumí, dělá chyby a nevidí je; tady skoro nejsou (`q` jinde než na začátku 0,6 %, [jistý zásah písaře](docs/pozorovani/opravy.md) na třech místech z 38 tisíc slov). Ani slova psaná jednou nejsou překlepy, to je od 4. 10. změřené: 55 % z nich jde rozdělit na dvě nebo tři slova vzorce, 16 % má vzácný nebo nečitelný znak, hromadí se na okrajích řádku (první slovo 14,8 %, poslední 12,3 %, uvnitř 5,7 %) a jejich rozptyl po stránkách je 4,6krát nad náhodou, u zasazených překlepů 0,9krát (A20). Kontrola je hrubá: písaře, který chybuje jen někde, nevylučuje. Písaři tedy platné slovo poznali a písmo, které jinde neexistuje, měli v ruce: nebyli to najatí opisovači, ale uživatelé systému. Na úrovni slova je tam kompetence, nad slovem nic. Z toho plyne nejspíš šifra, která nad slovem vypadá jako losování, a protože dobré šifry tehdy nebyly, musela by být hloupá a rozvláčná: malý kus slova nese zprávu a zbytek si písař volí podle vkusu. To by vysvětlilo oblibu archu, nerovné četnosti i to, že se vzácné slovo nevrací. Kde ten kus je, nevíme: jednotlivé části slova i jejich dvojice jsou změřené a pořadí nenesou.
 
 Pohled RemoteFox se během práce posunul od „jazyk a šifra“ k „propracovaný nesmysl“, s tím, že cenu zakázky to nevysvětluje. Pracovní zadání od 2. 10. je přesto: předpokládat normální jazyk a hledat převod, který písař zvládne z hlavy.
 
@@ -234,17 +263,17 @@ Z textu samotného zatím mezi „postupem bez obsahu“, „hesly ve zkratce“
 
 ## Příloha: přehled hypotéz se stavem
 
-Stav k 3. 10. 2026 večer. ▲ popisuje text nejlíp · ○ otevřené · ▽ oslabeno (test má malou sílu, nebo proti mluví jen část měření) · ✖ vyloučeno měřením, v rozsahu uvedeném ve sloupci stav. Kódy vedou do tabulek měření (`docs/FAKTA.md`) a ke strojům (`docs/hypotezy_agenti/mechanismus.md`). Testy ke dvěma kralykovým návrhům se počítají a řádky se podle nich upraví.
+Stav k 4. 10. 2026. ▲ popisuje text nejlíp · ○ otevřené · ▽ oslabeno (test má malou sílu, nebo proti mluví jen část měření) · ✖ vyloučeno měřením, v rozsahu uvedeném ve sloupci stav. Kódy vedou do tabulek měření (`docs/FAKTA.md`) a ke strojům (`docs/hypotezy_agenti/mechanismus.md`). Vyloučení vznikla proti textu, jak je psán; kde s nimi rozdělení slitých slov (4. 10.) něco udělalo, stojí to u řádku. „Nepřeměřeno“ znamená, že vyloučení zatím platí jen pro text, jak je psán. Měření všech strojů proti tabulkám čtyř podob rukopisu (`SYSTEM.md`) běží a výsledek ještě není; řádky, které na něm visí, se podle něj upraví.
 
 ### Co popisuje text nejlíp a co je otevřené
 
 | hypotéza | stav | co ji shazuje nebo drží |
 |---|---|---|
-| postup bez čitelného obsahu: pravidla o tvaru slova a sousedech, obliba po arších | ▲ | popisuje text nejlíp a nepotřebuje nic navíc. Jeho zápis jako [návod pro písaře](docs/gramatika/navod_pisare.md) ale neobstál: skóre je z větší části kruh (N16), osm z devíti čtenářů ho od rukopisu rozezná a na lokalitě slov padá (P43). Nevysvětluje cenu zakázky ani to, že písaři platné slovo poznali |
+| postup bez čitelného obsahu: pravidla o tvaru slova a sousedech, obliba po arších | ▲ | popisuje text nejlíp a nepotřebuje nic navíc. Jeho zápis jako [návod pro písaře](docs/gramatika/navod_pisare.md) ale neobstál: skóre je z větší části kruh (N16), osm z devíti čtenářů ho od rukopisu rozezná a na lokalitě slov padá (P43), i proti rukopisu s rozdělenými slitými slovy (20 faktů z 21, ale vlastní opakované slovo 0,18 proti 0,01). Nevysvětluje cenu zakázky ani to, že písaři platné slovo poznali |
 | list se seznamem slov, mřížka měněná po arších a pravidla opisu (stroj S1) | ○ nejbližší celek | splní pořadí, četnosti jader, délku slova, šev, okraje řádku a popisky; chybí slova psaná jednou (34 % proti 65 %) a obliba archu (třetina). Nulová návaznost plyne z přeházení samého a tvar slova má z tabulek odečtených z rukopisu. Na slovech vázaných na odstavec leží rukopis pod 43 z 50 textů zapsaných S1 (P43). Proti rukopisu s rozdělenými slitými slovy má čtyři jádra 48 % proti 55 a 69 % a slov jednou 33 % proti 63 %; slovník sedí líp (1 565 proti 1 894) |
 | totéž s velkým listem a přívěskem (S4 až S8) | ○ zúženo | přívěsek nesoucí konec slova (S5a) zlepší slovník (3 064 slov, 42 % jednou) a délku slova; na 64 % slov jednou se dostane jen úplný glosář (S8) a ten vrátí vlastní slova dokumentu (0,28 proti 0,01 až 0,07). Slovo za slovo tedy nedá slova psaná jednou a chybějící téma naráz |
 | písmeno nebo jiná malá jednotka na slovo, zbytek slova volí písař (homofony) | ○ | sedělo by na oblibu archu, nerovné četnosti a na to, že se vzácné slovo nevrací. Slepé hledání tříd na to nemá sílu (`class_seam.py`). Proti: kapacita (35 tisíc písmen je pár stran), útok s přechody evropských jazyků (+0,01 proti +0,28 u simulace), a jednotlivé části slova ani jejich dvojice pořadí nenesou |
-| šifra Naibbe s Greshkovými tabulkami, i s tabulkou opisovanou od sousedů (kralyk) | ✖ pro tyhle tabulky | trefí návaznost slov (0,006), četnosti jader a velikost slovníku, ale nemá šev (0,005 proti 0,245) a slov psaných jednou má 41 %; opis nespraví ani jedno. Rukopis rozložený těmi tabulkami sled písmen nenese (+0,012 bitu; šifra +0,588). Šifru téhož typu s jinými tabulkami test nevidí; `docs/hypotezy_agenti/kralyk.md` |
+| šifra Naibbe s Greshkovými tabulkami, i s tabulkou opisovanou od sousedů (kralyk) | ✖ pro tyhle tabulky | trefí návaznost slov (0,006), četnosti jader a velikost slovníku, ale nemá šev (0,005 proti 0,245) a slov psaných jednou má 41 %; opis nespraví ani jedno. Rukopis rozložený těmi tabulkami sled písmen nenese (+0,012 bitu; šifra +0,588). Šifru téhož typu s jinými tabulkami test nevidí; `docs/hypotezy_agenti/kralyk.md`. Proti rukopisu s rozdělenými slitými slovy se vejde do čtyř pásem souhrnné tabulky (návaznost 0,051, čtyři jádra 61 %, 2 007 slov) a šev má 0,121, ale slov psaných jednou 43 % proti 63 % a oblibu archu žádnou |
 | řídká šifra s pevným odstupem: platné slovo a 5 až 10 slov vaty (kralyk) | ○ zúženo | přeskok podle rysu slova poznatelného od oka není (zasazený řetěz nalezen ve 14 případech ze 14, v rukopisu žádný rys) a vata psaná opisem platného slova taky ne. Zbývá přeskok podle celého slova, na který test pevného odstupu nemá sílu, stálý přeskok a kombinace rysů. Hotové míry vzdálenosti a návaznosti řetěz nevidí; `docs/hypotezy_agenti/kralyk.md` |
 | písmo se třemi a více tvary na písmeno, varianty celých slov | ○ | pro jeden volný druhý tvar na znak vyloučeno (návaznost u 35 z 35 jazyků nejméně 0,05 bitu, rukopis 0,001 až 0,002); dál neměřeno; lamač, který písmena slévá a štěpí, není spolehlivý |
 | mřížka, jejíž velikost se mění po arších; kolo krokované jen po arších | ○ | [test periody](EXPERIMENTY.md#otocna-mrizka-a-test-periody-g1-az-g4) je nevidí (28, 11 a 8 archů na ruku) |
@@ -269,28 +298,31 @@ Stav k 3. 10. 2026 večer. ▲ popisuje text nejlíp · ○ otevřené · ▽ os
 
 | hypotéza | stav | co ji shazuje nebo drží |
 |---|---|---|
-| přirozený jazyk psaný vlastním písmem, slovo za slovo | ✖ | F1, G1, G5 |
-| záměna písmen jedna ku jedné | ✖ | A1, A2, [lamač na 463 textech](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum) |
-| záměna celých slov, kódová kniha, zkratky podle pravidla | ✖ pro ruce 1 a 3 | F1, F18 |
-| slabika = slovo | ✖ | C2, I1 |
-| přeházení písmen, slov, sloupců; čtení svisle a šikmo | ✖ | A2, E7, E8, E15 |
+| přirozený jazyk psaný vlastním písmem, slovo za slovo | ✖ | F1, G1, G5. Po řezu drží: návaznost v B stoupla na 0,033, ale jen díky odříznutým kusům; mezi plnými slovy 0,006 a opakované dvojice 1,13 až 1,15krát proti nejméně 1,35krát u slov 40 textů (A19, C10) |
+| záměna písmen jedna ku jedné | ✖ | A1, A2, [lamač na 463 textech](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum). Po řezu drží; míra je na znacích (bity na znak 1,89 → 1,79 až 1,84) |
+| záměna celých slov, kódová kniha, zkratky podle pravidla | ✖ pro ruce 1 a 3 | F1, F18. Po řezu drží: mezi plnými slovy návaznost 0,006, opakované dvojice 1,13 až 1,15krát (A19, C10) |
+| slabika = slovo | ✖, po řezu z jiného důvodu | jak je psán: slovník slabik je malý, rukopisu velký (C2, I1). Po řezu je slovník velký jako u slabik (834 až 995 různých v 10 000; slabiky 545 až 1 362); drží na pořadí (opakované dvojice 1,13 až 1,15krát, slabiky nejméně 1,57krát) a na růstu slovníku (1,58 až 1,72krát, slabiky nejvýš 1,47krát) (C10) |
+| přeházení písmen, slov, sloupců; čtení svisle a šikmo | ✖ pro text, jak je psán | A2, E7, E8, E15; po řezu nepřeměřeno |
 | `q` nebo vysoký znak jako skrytá mezera | ✖ | I9, D10 |
-| výplň typu la/ma, rozvláčná záměna po znacích | ✖ | A10 |
-| písmeno → slovo z jedné tabulky | ✖ | C3, H3 |
+| výplň typu la/ma, rozvláčná záměna po znacích | ✖ pro text, jak je psán | A10; po řezu nepřeměřeno, míra je na znacích uvnitř slova a ty řez nemění |
+| písmeno → slovo z jedné tabulky | ✖ | C3, H3. Po řezu drží: slovník roste dál (C10), častá slova se shlukují 1,33 až 1,35krát (pevná tabulka 0,9 až 1,0) |
+| slova psaná jednou jako překlepy písaře | ✖ pro překlepy stejně časté všude | 55 % jde rozdělit na dvě nebo tři slova vzorce, 16 % má vzácný nebo nečitelný znak; stojí na okrajích řádku a rozptyl po stránkách mají 4,6krát nad náhodou (zasazené překlepy 0,9). Blízkost běžnému slovu nerozhodne nic (A20) |
 | víc náhodných zápisů téhož slova | ✖ | F12 |
 | zápis bez samohlásek nad románským jazykem | ✖ jako celé vysvětlení | F1, N10 |
 | jazyk s příponami; severoitalské nářečí foneticky | ✖ ve tvaru slovo = slovo | F1, N3 |
 | verš; seznam nebo tabulka s pořadím | ✖ | E6, F11, F15 |
 | opisování s obměnou (Timm a Schinner), i uvnitř archu | ✖ | F6, F8, D13, F21 |
 | vymyšlená slova, lidský nesmysl | ✖ | C9 |
-| stránka nebo odstavec má téma (vlastní opakované slovo) | ✖ | P39, P14, P43 |
-| klíč posouvaný po slovech, běžící klíč, klíč po řádcích | ✖ | F20 |
-| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy v řádku; poslední znak slova nepřepíná abecedy |
-| kolo krokované po slově nebo po řádku | ✖ když řídí aspoň polovinu slov | žádná perioda 2 až 40 (`docs/pozorovani/periody_kol.md`) |
-| otočná mřížka pevné velikosti | ✖ pro čtverce 3 × 3 až 6 × 6 | test periody ji najde v 95 až 100 % případů, v rukopisu nic (G1 až G4) |
+| stránka nebo odstavec má téma (vlastní opakované slovo) | ✖ | P39, P14, P43; po řezu drží (vlastní slova 0,02 až 0,04, vázaná slova 1,05 až 1,10krát; A19) |
+| klíč posouvaný po slovech, běžící klíč, klíč po řádcích | ✖ | F20. Klíč po slovech po řezu přeměřen, drží: žádná perioda 2 až 40, nejvýš 1,10 (texty s klíčem 1,39 až 1,70) |
+| klíč nebo pootočený kotouč po řádcích, stránkách nebo arších | ✖ pro koncovky a jádra | H17; první znak řádku nemění četnosti ani vztahy v řádku; poslední znak slova nepřepíná abecedy. Znak na začátku řádku a odstavce je oddělitelný znak navíc před běžným slovem (A21). Párování po stránkách a arších po řezu nepřeměřeno |
+| kolo krokované po slově nebo po řádku | ✖ když řídí aspoň polovinu slov | žádná perioda 2 až 40 (`docs/pozorovani/periody_kol.md`); po řezu přeměřeno, drží (nejvýš 4,1 při prahu 5) |
+| otočná mřížka pevné velikosti | ✖ pro čtverce 3 × 3 až 6 × 6 na textu, jak je psán; po řezu nejisté | jak je psán: test periody ji najde v 95 až 100 % případů, v rukopisu nic (G1 až G4). Po řezu má test u rukou 2 a 3 signál vázaný na řádek (z 9 až 17; psaný text 6 až 10, nejslabší zasazená mřížka 10,7) s nejlepší velikostí 8 až 9; nejspíš měří místo slova v řádku, kontrola na to chybí |
 | šev jako klíč | ✖ | test T3 |
-| šifra v pořadí řeči nad třemi částmi slova; stav měněný po každém slově | ✖ pro 21 zkoušených šifer | první nechá návaznost 0,07 až 0,94 bitu, druhý nechá stopu nebo srovná jádra; kotouče se sedmnácti kusy umí nejvýš 867 slov (M7) |
-| hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel; píše slova, která v rukopisu nejsou |
+| šifra v pořadí řeči nad třemi částmi slova | ✖ pro zkoušené šifry na textu, jak je psán; po řezu oslabené | nechá návaznost 0,07 až 0,94 bitu, rukopis 0,005. Po řezu má rukopis 0,031 až 0,045, i když jen díky odříznutým kusům. Rozhodne měření strojů proti tabulkám, které běží |
+| kotouče se sedmnácti kusy (M7) | ✖ na textu, jak je psán; po řezu oslabené | umí nejvýš 867 slov; rukopis 3 290, po řezu 1 317 až 1 708. Rozhodne měření strojů proti tabulkám, které běží |
+| stav měněný po každém slově | ✖ pro zkoušené šifry | nechá stopu (koncovka → další jádro 0,2 bitu proti 0,03 až 0,08) nebo srovná jádra naplocho (9 až 34 % proti 45 až 53 %). Po řezu: stopa 0,112 až 0,116, čtyři jádra 70 až 73 %; na jádrech padá víc než dřív |
+| hesla ve zkratce, běžná slova značkami | ✖ slabě | skóre síta dá i šum bez jazyka; v jádrech zůstává pořadí hesel; píše slova, která v rukopisu nejsou. Po řezu nepřeměřeno; návaznost jader rukopisu vzrostla z 0,003 na 0,011 až 0,012, hesla mají medián 0,047 |
 | slovo jako index do stromového slovníku v pořadí řeči | ✖ | `tree_index.py`; stavba slova sedí |
 | slovo jako číslo položky nebo políčko tabulky v řadě | ✖ | F19, I18; jádro a koncovka jsou svázané (G10) |
 | popisky jako čísla, známé názvy nebo jména věcí | ✖ | I18, I20, P15, P16 |

@@ -78,4 +78,4 @@ Seznam vznikl proti textu, jak je psán. Po rozdělení slitých slov se do hry 
 
 ## Co by rozhodlo
 
-[Záchytný bod zvenku](TODO.md#1-zachytne-body-zvenku) (táž věc nakreslená dvakrát a slovo u obou kreseb, s páry určenými lidmi; [písařské opravy na skenech](docs/pozorovani/opravy.md)), nebo mechanismus, který předpoví něco jiného než postup bez obsahu. Podrobně v `TODO.md`.
+[Záchytný bod zvenku](TODO.md#4-zachytne-body-zvenku) (táž věc nakreslená dvakrát a slovo u obou kreseb, s páry určenými lidmi; [písařské opravy na skenech](docs/pozorovani/opravy.md)), nebo mechanismus, který předpoví něco jiného než postup bez obsahu. Podrobně v `TODO.md`.

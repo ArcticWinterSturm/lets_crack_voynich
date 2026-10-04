@@ -4,12 +4,14 @@ Otázka RemoteFox: jaká pomůcka se stavem vyrobí text s naměřenými vlastno
 
 Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčku, která slova jsou v seznamu) jsou vymyšlené: seřazené podle četnosti v zapisovaném textu, nejčastější na nejčastější kus rukopisu. Jde o to, aby byl vidět postup a aby měření mělo co měřit; nejsou to odhady skutečných tabulek. Ve všech pomůckách se zapisuje slovo *aqua*, aby šly srovnat. Příklady počítají skripty uvedené u každé skupiny, takže nakreslená pomůcka opravdu dává nakreslená slova.
 
+**Proti čemu se tu měří.** Čísla rukopisu na téhle stránce jsou z textu, jak je psán, tedy se slitými slovy nerozdělenými; výjimkou je [tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu) u konce. Od 4. 10. 2026 má měření jednu cestu se čtyřmi podobami rukopisu a tabulkou měr pro každou z nich: [Jak měříme](../../SYSTEM.md). Stroje se touhle cestou právě měří a výsledek tu ještě není; obě souhrnné tabulky na konci jsou dřívější srovnání a zůstávají jako záznam.
+
 ## Shrnutí
 
 - **Slovo** je přední kus, počet `e` a zadní kus. Přední kus má kolem sedmnácti běžných nastavení, zadní kolem patnácti, ale části jsou svázané (0,56 až 0,74 bitu) a zavřené kombinace tvoří třídy, které popíšou tři zarážky.
-- **Slovník** je slovník slov, ne slabik: 3 290 různých slov na 20 000, dvě třetiny jen jednou. Délka slova je přitom úzká (rozptyl 1,56 znaku); druhý kus slova je krátký přívěsek, ne další slabika.
+- **Slovník** je slovník slov, ne slabik: 3 290 různých slov na 20 000, dvě třetiny jen jednou. To platí pro text, jak je psán: po opatrném rozdělení slitých slov je různých slov 1 894, slovník je velký jako u slabik (v prvních 10 000 slovech 995, slabiky 545 až 1 362) a slovům odpovídá už jen tím, že slovník dál roste, a podílem slov psaných jednou (A19, C10; `docs/pozorovani/odlity_korpus.md`). Délka slova je přitom úzká (rozptyl 1,56 znaku); druhý kus slova je krátký přívěsek, ne další slabika.
 - **Řádek ani odstavec nic nenastavují.** [Arch](../../VLASTNOSTI.md#stranka-arch-podoby-a-a-b) mění četnosti kusů, ne jejich pořadí. Mezi slovy vede [šev](../../VLASTNOSTI.md#sev-mezi-slovy) o jednom článku, který se na konci řádku přetrhne. [Popisek](../../VLASTNOSTI.md#popisky-a-obrazky) je slovo bez souseda.
-- **Rukopis má zároveň nulovou návaznost slov (0,005 bitu) a nerovné četnosti jader** (čtyři nejčastější dělají 45 až 53 % slov). Šifra psaná v pořadí řeči padá na návaznosti; stav měněný po každém slově pořadí schová, ale buď nechá stopu (koncovka prozradí další jádro), nebo srovná jádra naplocho.
+- **Rukopis má zároveň nulovou návaznost slov (0,005 bitu) a nerovné četnosti jader** (čtyři nejčastější dělají 45 až 53 % slov). Obojí je změřeno na textu, jak je psán: po opatrném rozdělení slitých slov je návaznost v podobě B 0,033 (mezi plnými slovy 0,006) a čtyři jádra dělají 69 % slov (A19). Šifra psaná v pořadí řeči padá na návaznosti; stav měněný po každém slově pořadí schová, ale buď nechá stopu (koncovka prozradí další jádro), nebo srovná jádra naplocho.
 - **Nejblíž jsou stroje s řetězem s dorazem** (O10, O2, M7 B): všechny čtyři míry v pásmu rukopisu při zápisu 1,4 znaku na písmeno vstupu. Padají na slovníku, který mají třikrát až čtyřikrát menší.
 - **Přeházení celých slov mřížkou** srazí návaznost bez stopy stavu (W3, W8, G1), ale [test periody](../../EXPERIMENTY.md#je-v-textu-videt-kolo-s-periodou) mřížku 3 × 3 až 6 × 6 v rukopisu nenajde, a délku slova to nespraví.
 - **[Řada značek](../pozorovani/rada_znacek.md)** (sloupec na f49v, kruh na f57v, sloupce na f66r) jako klíč nikam nevede: šifry nad ní (M8 až M11), tři pomůcky postavené doslova podle f57v (F1 až F3) i test T5 padají.
@@ -22,6 +24,8 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 ## Co text od pomůcky vyžaduje
 
 Čísla jsou z měření rukopisu, [ruce 1 / 2 / 3](../../PISARI.md) odstavcového textu, kde není řečeno jinak; bity jsou nad týmž textem zamíchaným uvnitř větší jednotky. Podrobnosti jsou u skupin strojů níž a v `docs/pozorovani/krouzky.md`.
+
+Tabulka měří text, jak je psán, se slitými slovy nerozdělenými. Rozdělení mění řádky o velikosti slovníku, délce slova, svázanosti částí, návaznosti slov, četnostech jader a švu; arch, okraje řádku a zarážky drží (`docs/pozorovani/odlity_korpus.md`, tabulka 1). Dnešní cesta měření je v [Jak měříme](../../SYSTEM.md); z téhle tabulky je v ní zatím jen část (šev, vazba kusů, arch po blocích 300 slov).
 
 | vlastnost textu | změřeno | co musí pomůcka mít |
 |---|---|---|
@@ -113,11 +117,11 @@ U M1 a M7 A vyjde totéž slovo na každém archu jinak, u M2 z *aqua* zbude jed
 **Jak se měří.** Stroj zapíše srovnávací texty z `data/period` (po jednom z každé jazykové skupiny; počet textů je u každé skupiny), z každého 20 000 slov, a zápis se měří stejně jako rukopis. Čísla jsou mediány přes texty.
 
 - **fakta z 21:** kolik vlastností rukopisu ze síta `scripts/facts.py` zápis splní;
-- **návaznost slov:** kolik bitů říká předchozí slovo o dalším (rukopis 0,005);
+- **návaznost slov:** kolik bitů říká předchozí slovo o dalším (rukopis, jak je psán, 0,005);
 - **návaznost jader:** totéž jen na jádrech slov (rukopis 0,000 až 0,003);
 - **koncovka → jádro:** kolik bitů říká koncovka slova o jádru dalšího slova nad tímtéž textem zamíchaným v blocích po 300 slovech; stopa, kterou nechá stav řízený právě napsaným slovem (rukopis 0,030 v A, 0,082 v B);
 - **čtyři jádra:** díl slov, který dělají čtyři nejčastější jádra (rukopis 45 % v A, 53 % v B);
-- **různých slov na 20 000** (rukopis B 3 290) a **slova doložená v B:** díl napsaných slov, která v rukopisu podoby B stojí;
+- **různých slov na 20 000** (rukopis B, jak je psán, 3 290) a **slova doložená v B:** díl napsaných slov, která v rukopisu podoby B stojí;
 - **délka:** znaků zápisu na písmeno vstupu.
 
 Hranice pro délku je podmínka zadání: zápis několikrát delší než vstup by písař šetřící pergamen nepsal.
@@ -1679,7 +1683,7 @@ Popisky a arch nepotřebují žádnou zvláštní část pomůcky: popisek je sl
 
 ## (e) Psané slovo = slovo textu (W1 až W8)
 
-> !! **Na slovník sedí, na délku slova ne.** Podíl jednorázových slov (rukopis 65 %, slova jazyků 57 %, slabiky 32 %) i počet různých slov odpovídá slovům, ne slabikám. Slovo složené z nastavení kotoučů po slabikách má ale rozptyl délky v mediánu 3,7 znaku, rukopis 1,56: v rukopisu přidá každý další kus slova jen asi jeden znak, ve slově ze slabik tři a půl. Žádný z osmi strojů nesplní zároveň délku slova, slovník a nulovou návaznost.
+> !! **Na slovník sedí, na délku slova ne.** Podíl jednorázových slov (rukopis 65 %, slova jazyků 57 %, slabiky 32 %) i počet různých slov odpovídá slovům, ne slabikám. Slovo složené z nastavení kotoučů po slabikách má ale rozptyl délky v mediánu 3,7 znaku, rukopis 1,56: v rukopisu přidá každý další kus slova jen asi jeden znak, ve slově ze slabik tři a půl. Žádný z osmi strojů nesplní zároveň délku slova, slovník a nulovou návaznost. Slovník a návaznost jsou tu z textu, jak je psán; po rozdělení slitých slov je slovník velký jako u slabik a návaznost v podobě B 0,033 (A19, C10).
 
 Měří `scripts/machines_words.py`, výpis `data/machines_words_run.txt`, mezivýsledky v `data/machines_words/`. Kus je jedno nastavení dvou kotoučů z M7 (přední kus, počet `e`, zadní kus); takový kotouč umí 859 různých slov. Každé slovo se rozloží na co nejmenší počet kusů. Rukopis je odstavcový text [rukou 2 a 3](../../PISARI.md#kdo-co-napsal), jak je přepsaný (22 509 slov); srovnávací texty jsou skupiny psané latinkou s textem nad 400 kB (50 textů, 20 000 slov z každého; čeština z největšího staročeského textu). „Zápis slovo za slovo“ je stroj W1.
 
@@ -1724,7 +1728,7 @@ Míra „slovo = slovo textu“ ani nepotvrdí, ani nevyvrátí: poměr 1,18 dá
 | slova textů, medián 50 | −0,94 (−1,25 až −0,39) | 22 % | 57 % (19 až 89) | 3 442 |
 | slabiky textů, medián 50 | −1,01 (−1,90 až −0,71) | 24 % | 32 % (17 až 55) | 1 114 |
 
-Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech z 50, počet různých ve 37 z 50; sklon a deset nejčastějších nerozliší. Slovník rukopisu je slovník slov, ne slabik. Malé kotouče s jedním nastavením na slabiku dají 794 různých slov a 13 % jednou, kotouč bez otáčení se slovem textu 3 425 a 57 % (`scripts/vocabulary_of_discs.py`, `data/vocabulary_of_discs_run.txt`).
+Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech z 50, počet různých ve 37 z 50; sklon a deset nejčastějších nerozliší. Slovník rukopisu je slovník slov, ne slabik; to platí pro text, jak je psán (po rozdělení slitých slov viz C10). Malé kotouče s jedním nastavením na slabiku dají 794 různých slov a 13 % jednou, kotouč bez otáčení se slovem textu 3 425 a 57 % (`scripts/vocabulary_of_discs.py`, `data/vocabulary_of_discs_run.txt`).
 
 ### Popisky jako jména (změřeno)
 
@@ -2231,6 +2235,8 @@ Otázka RemoteFox: mohla by rukopis [vyrobit úsporná šifra postavená na tře
 
 > !! **Nejblíž rukopisu je list se seznamem slov, jehož slova přehází mřížka měněná po arších, s pravidly opisu (S1).** Splní všechny čtyři míry [souhrnné tabulky](#souhrnna-tabulka-vsech-stroju-proti-rukopisu-jak-je-psan) na 50 textech (návaznost slov 0,000, čtyři jádra 41 %, 2 108 různých slov, 0,89 znaku na písmeno), délku slova, [šev](../../VLASTNOSTI.md#sev-mezi-slovy), okraje řádku i [popisky](../../VLASTNOSTI.md#popisky-a-obrazky) a [test periody](#test-periody-jde-mrizka-poznat) ho nenajde. Padá na podílu slov stojících jednou (34 % proti 65 %), na slovníku o třetinu menším a na oblibě archu, která je třikrát slabší. Dvojníky slov (S2) pořadí řeči neschovají, řetěz nad listem (S3) nechá stopu a srovná jádra. Nic se v pomůcce neotáčí po řádcích, po arších ani pevně po slově.
 
+Platí proti textu, jak je psán. Proti rukopisu s rozdělenými slitými slovy S1 vypadne z pásma čtyř jader a první místo ztratí ([tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu)).
+
 Oddíl má tři části: co z nedotažených věcí šlo dotestovat, co každý závěr říká o fyzické pomůcce, a tři stroje složené z toho, co v jednotlivých strojích fungovalo.
 
 ### Dotestované věci
@@ -2600,6 +2606,8 @@ Krátký kus (`l`, `ol`, `r`…) se v rukopisu píše dohromady s dalším slove
 
 ### Souhrnná tabulka proti odlitému rukopisu
 
+Tabulka měří proti rukopisu odlitému opatrně (`data/unglued/careful.txt`), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání z noci 4. 10. 2026 a zůstává jako záznam. Dnešní cesta měření je v [Jak měříme](../../SYSTEM.md): stroje proti tabulkám čtyř korpusů s rozsahy z půlek; to měření právě běží a jeho výsledek tu není. Korpus „opatrně rozdělený“ má tam navíc sejmutý šum a znak navíc na začátku řádku a odstavce, proto se jeho čísla od zdejších mírně liší (různých slov na 20 000 v B 1 708 místo 1 894).
+
 | nové místo | staré | stroj | textů | slov rozříznuto | v pásmu (dřív) | návaznost slov (dřív) | čtyři jádra (dřív) | různých slov na 20 000 (dřív) | z nich jednou (dřív) | fakta z 21 (dřív) | na čem padá teď (dřív) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | | | **rukopis odlitý opatrně, B (A)** | | 17,9 % | 4 | 0,033 (A 0,007) | 69 % (A 55 %) | 1 894 (A 1 764) | 63 % | 21 (A 14) | |
@@ -2685,6 +2693,8 @@ V tabulce je 66 strojů; P4 je totéž co M7 A a sedm strojů z konce staré tab
 Při shodě v pásmech rozhoduje počet faktů síta s rozsahy posunutými pro odlitý rukopis. Zamíchaná písmena splní 16 faktů, tedy víc než všechny stroje nad textem kromě indikátoru; pořadí uvnitř skupiny se stejným počtem pásem proto neříká skoro nic. Pásmo návaznosti nevyřadí žádný stroj, který měl dřív nulu, a S1 je pod pásmem čtyř jader o dva body.
 
 ## Souhrnná tabulka všech strojů proti rukopisu, jak je psán
+
+Tabulka měří proti rukopisu, jak je psán (slitá slova nerozdělená, volné varianty sloučené), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání a zůstává jako záznam; dnešní cesta měření s rozsahy z půlek je v [Jak měříme](../../SYSTEM.md) a stroje se jí právě měří.
 
 Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik ze čtyř měr stroj splní (návaznost slov do 0,025, čtyři jádra 40 až 58 %, aspoň 2 000 různých slov na 20 000, délka do 2,0), při shodě rozhoduje počet faktů. Stroje, které na tyhle míry měřené nejsou, jsou na konci. Fakta jsou mediány z různých sad textů (rodina šifer a M 50 až 63 textů, O 9 textů, W 4 texty, G 12 textů), takže mezi skupinami jsou srovnatelná jen zhruba. Kontrola se zamíchanými písmeny stroj není a v tabulce chybí. Pomůcka: kotouč (kruhy na čepu), pásek, tabulka (list), mřížka, hranol.
 

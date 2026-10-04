@@ -24,7 +24,7 @@ Seřazeno podle toho, jak silný a hotový námět je.
 
 **Co by bylo nové.** Šíře: jedna sada měr, stovky textů, typologicky vzdálené jazyky, a výsledek „každou vlastnost někdo má, kombinaci nikdo“. [Typologická kalibrace koncovek](../../EXPERIMENTY.md#typologie-koncovek-kolik-je-koncu-a-kolik-jich-bere-jeden-kmen) (kolik konců pokryje 90 % slov, kolik konců bere jeden kmen) v literatuře podle rešerše není.
 
-**Co chybí.** Korpus má nerovné žánry a edice (verš proti próze, moderní přepisy). Tři vlastnosti [síta](../../EXPERIMENTY.md#sito-faktu) se dají měřit jen na Voynichových znacích. Síto bylo laděné tak, aby jím italština neprošla; chce to říct otevřeně a ukázat i jednotlivé míry, ne jen skóre.
+**Co chybí.** Korpus má nerovné žánry a edice (verš proti próze, moderní přepisy). Tři vlastnosti [síta](../../EXPERIMENTY.md#sito-faktu) se dají měřit jen na Voynichových znacích. Síto bylo laděné tak, aby jím italština neprošla; chce to říct otevřeně a ukázat i jednotlivé míry, ne jen skóre. Rozsahy síta jsou z textu, jak je psán: po opatrném rozdělení slitých slov splní půlky podoby B jen 18 a 19 z 21 a posunou se míry slovníku a návaznosti slov (A19; [tabulky měr pro čtyři podoby textu](../system/tabulky.md)).
 
 ## 3. Čím se nulová návaznost slov nedá vysvětlit
 
@@ -39,6 +39,8 @@ Seřazeno podle toho, jak silný a hotový námět je.
 (`docs/FAKTA.md` F1, F11, F12, F13, F16, F17, oddíl L; `docs/pozorovani/poradi_slov.md`.)
 
 **Co je známé.** Samotná nulová návaznost (Reddy a Knight 2011; Rozanova a Temerev 2026 se stejnými kontrolami). Naše měření je z velké části nezávislé zopakování jinou metodou.
+
+**Výhrada od 4. 10. 2026.** Nulová návaznost platí pro text, jak je psán: po opatrném rozdělení slitých slov má podoba B 0,033 bitu místo 0,005 (mezi plnými slovy 0,006) a slovník 1 894 různých slov místo 3 290, takže námět musí říct, na které podobě textu stojí (A19; [rukopis s rozdělenými slitými slovy](../pozorovani/odlity_korpus.md)).
 
 **Co by bylo nové.** Vylučovací část: kontroly na seznamech, na nestálém pravopisu, na víc zápisech slova a na rodině písem. A test, že celou vazbu sousedů unese poslední znak a první znak (zbytek slova nepřidá nic).
 
@@ -102,7 +104,7 @@ Seřazeno podle toho, jak silný a hotový námět je.
 
 **Co by bylo nové.** Obě míry s kalibrací na textech. Novost neověřena.
 
-**Co chybí.** Rešerše. První verze téhle míry měla chybu (různé řezy pro Voynich a pro texty) a opravila ji až recenze; chce to ještě jednu nezávislou kontrolu.
+**Co chybí.** Rešerše. První verze téhle míry měla chybu (různé řezy pro Voynich a pro texty) a opravila ji až recenze; chce to ještě jednu nezávislou kontrolu. Druhé číslo je od 3. 10. vysvětlené jako zvyk v psaní mezer (krátký kus psaný dohromady s dalším slovem); ani jedno z obou čísel na textu s rozdělenými slitými slovy změřené není (A17, A18; [rukopis s rozdělenými slitými slovy](../pozorovani/odlity_korpus.md)).
 
 ## Co na článek není
 
