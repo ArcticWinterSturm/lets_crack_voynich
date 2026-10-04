@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 v noci: běží dvě věci, každou dělá jeden subagent. (1) Řádek jako jednotka: konec řádku, místo slova v řádku a kontrola k testu mřížky (`docs/pozorovani/radek_jednotka.md`). (2) Vyloučení označená „nepřeměřeno“ na rozděleném textu (`docs/pozorovani/vylouceni_po_rezu.md`).
+Stav k 5. 10. 2026 v noci: běží tři věci, každou dělá jeden subagent. (1) Řádek jako jednotka: konec řádku, místo slova v řádku a kontrola k testu mřížky (`docs/pozorovani/radek_jednotka.md`). (2) Vyloučení označená „nepřeměřeno“ na rozděleném textu (`docs/pozorovani/vylouceni_po_rezu.md`). (3) Stroj, u kterého šev a začátek řádku padají z postupu samy: šifra, kde se zápis dalšího slova vybírá podle posledního znaku právě napsaného slova (`docs/pozorovani/stroj_samosrovnani.md`).
 
 Hotové věci jsou hned níž.
 
