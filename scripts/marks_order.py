@@ -24,6 +24,8 @@ drawn at random), and glyphs drawn at random that only avoid the glyph of the ma
 Then the glyph in front of the paragraph against the glyph of the first marked line under it, and what the
 extra glyph of a line goes with instead: the first glyph of the word behind it, the hand, the kind of page, the
 length of the line (bits against the same glyphs shuffled), with the table of the glyph by the beginning of the word.
+And whether the extra glyph is the end of a word that is not there: before the same beginnings, the last glyph
+of the word before inside the line.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/marks_order.py > marks_order_run.txt
 """
@@ -219,6 +221,20 @@ def goes_with(rng: random.Random) -> None:
     print(f"\n  {'the word begins with':<22}" + "".join(f"{g:>7}" for g in marks) + f"{'lines':>8}")
     for start, whole in starts.most_common(6):
         print(f"  {start:<22}" + "".join(f"{seen[start, g] / whole:>7.0%}" for g in marks) + f"{whole:>8}")
+
+    before = Counter()
+    lines: dict[tuple[str, str], list] = {}
+    for token in corpus.tokens():
+        if token.kind == "P" and token.noise == "-":
+            lines.setdefault((token.page, token.locus), []).append(token)
+    for line in lines.values():
+        for a, b in zip(line, line[1:]):
+            before[GLYPHS.match(b.written).group(), GLYPHS.findall(a.written)[-1]] += 1
+    print("\n  the last glyph of the word before, inside the line, in front of the same beginnings")
+    for start, _ in starts.most_common(4):
+        ends = Counter({glyph: n for (s, glyph), n in before.items() if s == start})
+        whole = sum(ends.values())
+        print(f"  {start:<22}" + "  ".join(f"{glyph} {n / whole:.0%}" for glyph, n in ends.most_common(6)) + f"   ({whole} pairs)")
 
 
 if __name__ == "__main__":

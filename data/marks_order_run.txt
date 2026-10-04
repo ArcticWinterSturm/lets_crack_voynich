@@ -48,3 +48,9 @@ what the extra glyph of a line goes with (801 lines)
   a                         18%     4%    57%     4%    16%      49
   d                         83%     6%    11%     0%     0%      18
   y                          0%    80%     0%    20%     0%       5
+
+  the last glyph of the word before, inside the line, in front of the same beginnings
+  ch                    y 29%  n 24%  l 20%  r 18%  s 3%  o 2%   (5378 pairs)
+  o                     y 35%  n 23%  r 19%  l 14%  s 4%  d 1%   (6551 pairs)
+  sh                    y 26%  n 23%  r 22%  l 21%  s 3%  o 2%   (2827 pairs)
+  a                     r 48%  s 16%  n 14%  l 9%  y 6%  o 3%   (1755 pairs)

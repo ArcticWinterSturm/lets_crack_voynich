@@ -645,7 +645,9 @@ Staré testy řady značek (T5, T6) braly první znak každého řádku, ale zna
 | `sh` | 32 % | 51 % | 7 % | 9 % | 1 % | 175 |
 | `a` | 18 % | 4 % | 57 % | 4 % | 16 % | 49 |
 
-Znak navíc se tedy chová jako začátek slova závislý na tom, co následuje, podobně jako šev uvnitř řádku, ne jako značka s vlastním pořadím. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
+**Konec slova, které tam není, to taky není.** Uvnitř řádku stojí před slovy na `ch` slovo končící na `y` (29 %), `n` (24 %), `l` (20 %) nebo `r` (18 %); před slovy na `o` na `y` (35 %), `n` (23 %), `r` (19 %). Znak navíc je před `ch` `y` nebo `d` a před `o` `s` nebo `t`; `n`, `l` a `r` jako znak navíc nestojí nikdy. Znak navíc tedy není levá půlka švu.
+
+Znak navíc se chová jako vlastní začátek slova, který se bere podle toho, co následuje, a stojí jen na začátku řádku. Není to značka s vlastním pořadím ani obdoba švu uvnitř řádku. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
 
 **Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Řada značek](ZNACKY.md)
 

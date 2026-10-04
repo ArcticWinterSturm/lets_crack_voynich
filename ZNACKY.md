@@ -100,7 +100,8 @@ Druhá věc: bod 5 výš. Na f49v řádky skoro nezačínají znaky, které se j
 
 V tomhle pořadí:
 
-1. **Je znak navíc šev prvního slova?** Uvnitř řádku závisí začátek slova na konci slova před ním. První slovo řádku žádné slovo před sebou nemá. Zkusit, jestli znak navíc stojí před stejnými začátky slov, před kterými uvnitř řádku stojí slova končící týmž znakem (`-y` před `ch`, `-s` před `o`). Kdyby ano, je znak navíc „konec slova, které tam není“, tedy věc švu, ne značka.
+0. **Hotovo 4. 10. večer: šev prvního slova to není.** Uvnitř řádku končí slovo před `ch` na `y`, `n`, `l` nebo `r`; znak navíc před `ch` je `y` nebo `d`, a `n`, `l`, `r` jako znak navíc nestojí nikdy. Znak navíc je vlastní věc začátku řádku.
+1. **(zodpovězeno bodem 0)** Je znak navíc šev prvního slova? Uvnitř řádku závisí začátek slova na konci slova před ním. První slovo řádku žádné slovo před sebou nemá. Zkusit, jestli znak navíc stojí před stejnými začátky slov, před kterými uvnitř řádku stojí slova končící týmž znakem (`-y` před `ch`, `-s` před `o`). Kdyby ano, je znak navíc „konec slova, které tam není“, tedy věc švu, ne značka.
 2. **Co je znak navíc a co obyčejné slovo.** `t` a `s` před `o` a `t` před `a` můžou být slova na `to-`, `so-`, `ta-`. Oddělit je od `y` a `d` před `ch` a `sh` a zopakovat test pořadí na každé skupině zvlášť.
 3. **Odstavec.** Váže se první znak odstavce (`p`, `t`, `k`, `f`) na slovo za sebou stejně jako znak řádku? Na znak prvního označeného řádku pod sebou se neváže.
 4. **f49v zblízka.** Značka na okraji proti prvnímu slovu svého řádku: má první slovo znak navíc, nebo je bez něj? Dvacet šest řádků se dá projít ručně.
@@ -109,6 +110,7 @@ V tomhle pořadí:
 
 ## Deník
 
+- **4. 10. 2026, později večer.** Znak navíc není ani „konec slova, které tam není“: uvnitř řádku stojí před stejnými začátky slov jiné konce (`n`, `l`, `r`), které se jako znak navíc neobjeví nikdy. Zbývá oddělit skutečné znaky navíc od obyčejných slov na `to-`, `so-`, `ta-` a podívat se na odstavec a na f49v zblízka.
 - **4. 10. 2026, večer.** První krok hotový: řada z oddělených znaků není ([zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), A23). Znak navíc jde za prvním znakem slova, před kterým stojí (0,447 bitu). Domněnka „sloupec na f49v je znak řádku psaný zvlášť“ tím zeslábla. Kroky přepsané: další je otázka, jestli je znak navíc šev prvního slova.
 - **4. 10. 2026.** Spis založen. Shromážděno, co je rozepsané ve čtyřech dokumentech a deseti zápisech pokusů. Nový úhel: znak navíc na začátku řádku jde oddělit (A21), staré testy řady ho míchaly s obyčejnými začátky slov. Test T6 ověřen ve skriptu: bral první znak každého řádku.
 
