@@ -1,177 +1,285 @@
 # Referenční tabulky měr
 
-Vyrobeno skriptem `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje. Co která míra znamená, je v [seznamu měr](miry.md), co je který korpus, v [korpusech](korpusy.md).
+Třetí box [systému měření](../../SYSTEM.md): co naměří stejná sada měr na každé ze čtyř podob rukopisu. Proti těmhle číslům se zkoušejí stroje. Stránku vyrábí `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje.
 
-Sloupce: jazyk A a B, jejich první a druhá půlka, ruce 1 až 3. Rozsah je to, do čeho se musí vejít stroj: od nejnižší po nejvyšší hodnotu jazyka a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty.
+## Jak tabulky číst
+
+Každý řádek je jedna míra, každá tabulka jedna skupina měr. Co která míra počítá podrobně, je v [seznamu měr](miry.md).
+
+- **A, B:** dva „jazyky“ rukopisu, tedy dvě skupiny stránek, které se liší slovníkem a pravopisem (A píše hlavně ruka 1, B ruce 2 a 3). Měří se jen text odstavců, bez popisků.
+- **Půlky B:** jazyk B rozdělený v půli na první a druhou část. Rozdíl mezi nimi ukazuje, jak moc míra kolísá uvnitř jednoho textu.
+- **Ruce 1 / 2 / 3:** tři písaři, kteří napsali většinu textu.
+- **Stroj musí být mezi:** rozsah, do kterého se musí vejít stroj, aby v té míře „seděl“. Bere se od nejnižší po nejvyšší hodnotu z B a jeho dvou půlek a na obě strany se rozšíří o jejich rozpětí, nejméně o 5 % hodnoty.
+- **Jednotky:** procenta jsou podíly; bity a milibity říkají, kolik informace jedna věc nese o druhé (0 = nic); „krát“ je poměr proti náhodě nebo proti zamíchanému textu (1 = jako náhoda).
+
+Příklad, šev v podobě „jak je psán“: poslední znak slova říká o prvním znaku dalšího slova 0,137 bitu v jazyce A a 0,244 bitu v jazyce B. Půlky B mají 0,239 bitu a 0,258 bitu, takže stroj sedí, když má 0,221 bitu až 0,277 bitu. Stroj bez švu (0 bitů) na té míře padá.
+
+Druhý příklad, slova psaná jednou: v prvních 10 000 slovech B se 65 % různých slov vyskytne jen jednou; stroj musí mít 62 % až 70 %.
 
 ## Jak je psán
 
-| míra | A | A1 | A2 | B | B1 | B2 | ruka 1 | ruka 2 | ruka 3 | rozsah B | rozsah A |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| slov | 11231 | 5055 | 6176 | 23084 | 13580 | 9504 | 10481 | 10806 | 11703 | – | – |
-| bity na znak | 2,158 | 2,123 | 2,165 | 1,887 | 1,887 | 1,962 | 2,147 | 1,834 | 1,959 | 1,792 až 2,056 | 2,015 až 2,273 |
-| pevnost pozic znaků | 0,7728 | 0,7706 | 0,7783 | 0,8035 | 0,8035 | 0,8002 | 0,7748 | 0,8076 | 0,8007 | 0,7601 až 0,8437 | 0,732 až 0,8169 |
-| rozptyl délky slova (první část textu) | 1,479 | 1,425 | 1,567 | 1,539 | 1,539 | 1,621 | 1,478 | 1,534 | 1,591 | 1,457 až 1,703 | 1,283 až 1,709 |
-| podíl slov psaných jednou | 0,6831 | 0,6682 | 0,6915 | 0,6582 | 0,6582 | 0,6624 | 0,6681 | 0,6475 | 0,6613 | 0,6253 až 0,6953 | 0,634 až 0,7257 |
-| různých slov na slovo (9 000 slov) | 0,2412 | 0,2635 | 0,2908 | 0,1924 | 0,1924 | 0,2452 | 0,2347 | 0,1781 | 0,2421 | 0,1397 až 0,298 | 0,1916 až 0,3404 |
-| vazba přes mezeru | 0,1392 | 0,1579 | 0,1481 | 0,2389 | 0,2389 | 0,2639 | 0,1365 | 0,2461 | 0,2495 | 0,2138 až 0,289 | 0,1205 až 0,1767 |
-| shoda koncovek sousedů | 1,138 | 1,182 | 1,099 | 1,04 | 1,035 | 1,05 | 1,136 | 1,018 | 1,056 | 0,9826 až 1,102 | 1,017 až 1,264 |
-| vazba uvnitř řádku (mbit) | 138,1 | 144 | 140,5 | 246,6 | 243,4 | 259,4 | 138,7 | 262,4 | 239,3 | 227,4 až 275,4 | 131,2 až 151 |
-| vazba přes konec řádku (mbit) | 2,214 | 6,351 | 4,959 | 4,892 | 10,74 | 3,382 | 0,5009 | 5,532 | 2,701 | −3,975 až 18,09 | −1,923 až 10,49 |
-| poslední znak proti slovu | 1,284 | 1,455 | 1,453 | 1,378 | 1,252 | 1,54 | 1,298 | 1,228 | 1,475 | 0,963 až 1,829 | 1,113 až 1,625 |
-| délka dvaceti nejčastějších slov | 0,6988 | 0,7645 | 0,7294 | 0,9451 | 0,9317 | 0,8954 | 0,7169 | 0,9398 | 0,8582 | 0,8457 až 0,9948 | 0,6331 až 0,8301 |
-| entropie slov (bity) | 9,108 | 8,47 | 9,093 | 8,913 | 8,619 | 9,065 | 8,996 | 8,401 | 9,149 | 8,172 až 9,512 | 7,832 až 9,745 |
-| pokrytí deseti nejčastějšími slovy | 0,2027 | 0,251 | 0,1831 | 0,2341 | 0,2341 | 0,2001 | 0,2124 | 0,2463 | 0,1975 | 0,1662 až 0,268 | 0,1152 až 0,3189 |
-| `qok` po `-y` | 0,3313 | 0,2771 | 0,3695 | 0,5886 | 0,6013 | 0,5684 | 0,3224 | 0,6247 | 0,5506 | 0,5355 až 0,6342 | 0,1847 až 0,4619 |
-| `ok` po `-n` | 0,5736 | 0,4867 | 0,6382 | 0,7428 | 0,7863 | 0,7111 | 0,563 | 0,7822 | 0,7268 | 0,636 až 0,8614 | 0,3353 až 0,7896 |
-| `ch` s předponou | 0,01533 | 0,01646 | 0,01431 | 0,01011 | 0,009651 | 0,01076 | 0,01553 | 0,00891 | 0,01187 | 0,00854 až 0,01187 | 0,01216 až 0,01861 |
-| opakované dvojice proti zamíchaným | 1,311 | 1,286 | 1,425 | 1,242 | 1,257 | 1,461 | 1,288 | 1,249 | 1,391 | 1,023 až 1,68 | 1,148 až 1,563 |
-| návaznost slov (bity) | 0,002603 | 0,003812 | 0,0006662 | 0,004545 | 0,002058 | 0,001789 | 0,002126 | 0,003164 | 0,001895 | −0,0009669 až 0,007302 | −0,00248 až 0,006958 |
-| řetěz ABA | 1,862 | 1,392 | 1,853 | 2,467 | 2,334 | 2,072 | 2,011 | 2,324 | 2,276 | 1,678 až 2,861 | 0,9225 až 2,331 |
-| shluky častých slov | 1,425 | 1,505 | 1,426 | 1,543 | 1,616 | 1,345 | 1,44 | 1,702 | 1,398 | 1,074 až 1,887 | 1,344 až 1,585 |
-| obliba koncovek (mbit) | 162 | 124,1 | 159,4 | 168,7 | 174,5 | 125,3 | 149 | 171,8 | 149,7 | 76,02 až 223,8 | 86,14 až 200 |
-| návaznost jader (bity) | 0,0004868 | 0 | 0,00214 | 0,002652 | 0,002026 | 0,00137 | 0,0002389 | 0,001056 | 0,001242 | 8,884e−05 až 0,003933 | −0,00214 až 0,00428 |
-| koncovka → další jádro (bity) | 0,02993 | 0,02449 | 0,03945 | 0,08158 | 0,07905 | 0,0759 | 0,0279 | 0,07936 | 0,06944 | 0,07022 až 0,08727 | 0,009534 až 0,05441 |
-| čtyři nejčastější jádra | 0,4535 | 0,5019 | 0,4139 | 0,535 | 0,5743 | 0,4787 | 0,4563 | 0,5927 | 0,4859 | 0,3832 až 0,6699 | 0,3258 až 0,5899 |
-| různých slov v prvních 10 000 | 2378 | 1332 | 1796 | 1807 | 1807 | 2270 | 2306 | 1771 | 2365 | 1344 až 2733 | 286 až 3424 |
-| z nich jednou | 0,6779 | 0,6682 | 0,6915 | 0,6547 | 0,6547 | 0,6652 | 0,667 | 0,646 | 0,6605 | 0,6219 až 0,6979 | 0,6343 až 0,7254 |
-| jednou ze všech slov | 0,1548 | 0,1761 | 0,2011 | 0,1054 | 0,1125 | 0,1589 | 0,1517 | 0,1133 | 0,1502 | 0,05183 až 0,2124 | 0,1086 až 0,2474 |
-| jednou: začátek řádku proti vnitřku | 1,832 | 1,729 | 1,676 | 2,427 | 2,263 | 2,431 | 1,846 | 2,335 | 2,351 | 2,095 až 2,598 | 1,519 až 1,989 |
-| délka slova | 4,007 | 3,793 | 4,182 | 4,497 | 4,401 | 4,635 | 3,976 | 4,363 | 4,603 | 4,166 až 4,869 | 3,405 až 4,57 |
-| rozptyl délky slova (celý text) | 1,517 | 1,425 | 1,567 | 1,575 | 1,534 | 1,622 | 1,508 | 1,533 | 1,601 | 1,447 až 1,709 | 1,283 až 1,709 |
-| mimo vzorec | 0,2297 | 0,2 | 0,254 | 0,2813 | 0,2604 | 0,3112 | 0,2222 | 0,2516 | 0,3082 | 0,2095 až 0,3621 | 0,146 až 0,3081 |
-| slov známých z B | 0,8073 | 0,8111 | 0,8042 | 1 | 1 | 1 | 0,808 | 1 | 0,9862 | – | – |
-| šev (bity) | 0,1372 | 0,1447 | 0,1379 | 0,2445 | 0,2393 | 0,2581 | 0,1394 | 0,2585 | 0,2395 | 0,2206 až 0,2769 | 0,1297 až 0,1522 |
-| vazba předního a zadního kusu (bity) | 0,3447 | 0,3201 | 0,3636 | 0,3255 | 0,3737 | 0,2654 | 0,3532 | 0,394 | 0,2672 | 0,1572 až 0,4819 | 0,2767 až 0,407 |
-| vlastní opakovaná slova | 0,04839 | 0,03571 | 0,07353 | 0,01562 | 0,04667 | 0,05714 | 0,05172 | 0,05 | 0,03077 | −0,02589 až 0,09866 | −0,002101 až 0,1113 |
-| slova vázaná na odstavec | 1,167 | 1,175 | 1,152 | 1,1 | 1,124 | 1,085 | 1,124 | 1,115 | 1,122 | 1,03 až 1,179 | 1,094 až 1,233 |
-| arch → zadní kus (bity) | 0,1256 | 0,07432 | 0,1344 | 0,1234 | 0,1202 | 0,08138 | 0,09538 | 0,1209 | 0,1135 | 0,0394 až 0,1653 | 0,01426 až 0,1944 |
+Co tahle podoba je: [korpusy](korpusy.md#jak-je-psan). Slov v odstavcích: jazyk A 11 231, jazyk B 23 084.
+
+### Znaky a slovo
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| bity na znak | kolik informace nese jeden znak, když znám znak před ním | 2,16 | 1,89 | 1,89 / 1,96 | 2,15 / 1,83 / 1,96 | 1,79 až 2,06 |
+| pevnost pozic znaků | jak často stojí znak na svém obvyklém místě ve slově (začátek, vnitřek, konec) | 77 % | 80 % | 80 / 80 % | 77 / 81 / 80 % | 76 až 84 % |
+| délka slova | průměrný počet znaků ve slově | 4,01 | 4,50 | 4,40 / 4,63 | 3,98 / 4,36 / 4,60 | 4,17 až 4,87 |
+| rozptyl délky slova | jak moc se délky slov liší (první část textu) | 1,48 | 1,54 | 1,54 / 1,62 | 1,48 / 1,53 / 1,59 | 1,46 až 1,70 |
+| rozptyl délky, celý text | totéž na celém textu | 1,52 | 1,57 | 1,53 / 1,62 | 1,51 / 1,53 / 1,60 | 1,45 až 1,71 |
+| délka nejčastějších slov | délka dvaceti nejčastějších slov proti průměru; pod 1 jsou častá slova kratší | 0,70krát | 0,95krát | 0,93 / 0,90krát | 0,72 / 0,94 / 0,86krát | 0,85 až 0,99krát |
+| slova mimo vzorec | slova, která nejdou zapsat jako přední kus + počet `e` + zadní kus | 23 % | 28 % | 26 / 31 % | 22 / 25 / 31 % | 21 až 36 % |
+| čtyři nejčastější jádra | kolik slov má jedno ze čtyř nejčastějších jader | 45 % | 54 % | 57 / 48 % | 46 / 59 / 49 % | 38 až 67 % |
+| vazba předního a zadního kusu | co přední kus slova říká o zadním | 0,345 bitu | 0,326 bitu | 0,374 / 0,265 bitu | 0,353 / 0,394 / 0,267 bitu | 0,157 až 0,482 bitu |
+
+### Slovník
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| slov ve vzorku | kolik slov se měřilo | 11 231 | 23 084 | 13 580 / 9 504 | 10 481 / 10 806 / 11 703 | bez rozsahu |
+| různých slov | kolik různých slov je v prvních 10 000 slovech | 2 378 | 1 807 | 1 807 / 2 270 | 2 306 / 1 771 / 2 365 | 1 344 až 2 733 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 68 % | 65 % | 65 / 67 % | 67 / 65 / 66 % | 62 až 70 % |
+| jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 15 % | 11 % | 11 / 16 % | 15 / 11 / 15 % | 5,2 až 21 % |
+| jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 68 % | 66 % | 66 / 66 % | 67 / 65 / 66 % | 63 až 70 % |
+| různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 24 % | 19 % | 19 / 25 % | 23 / 18 / 24 % | 14 až 30 % |
+| entropie slov | jak rovnoměrně se slova střídají, v bitech na slovo | 9,11 | 8,91 | 8,62 / 9,06 | 9,00 / 8,40 / 9,15 | 8,17 až 9,51 |
+| deset nejčastějších slov | kolik textu dělá deset nejčastějších slov | 20 % | 23 % | 23 / 20 % | 21 / 25 / 20 % | 17 až 27 % |
+| slova známá z B | kolik slov vzorku se vyskytuje i v jazyce B | 81 % | 100 % | 100 / 100 % | 81 / 100 / 99 % | bez rozsahu |
+
+### Šev mezi slovy
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| šev | co poslední znak slova říká o prvním znaku dalšího, nad zamíchaný text | 0,137 bitu | 0,244 bitu | 0,239 / 0,258 bitu | 0,139 / 0,259 / 0,239 bitu | 0,221 až 0,277 bitu |
+| vazba přes mezeru (síto) | totéž bez odečtení náhody | 0,139 bitu | 0,239 bitu | 0,239 / 0,264 bitu | 0,137 / 0,246 / 0,249 bitu | 0,214 až 0,289 bitu |
+| šev uvnitř řádku | šev jen mezi slovy téhož řádku | 138 mbit | 247 mbit | 243 / 259 mbit | 139 / 262 / 239 mbit | 227 až 275 mbit |
+| šev přes konec řádku | šev mezi posledním slovem řádku a prvním slovem dalšího | 2 mbit | 5 mbit | 11 / 3 mbit | 1 / 6 / 3 mbit | −4 až 18 mbit |
+| poslední znak proti slovu | kolikrát líp předpoví začátek dalšího slova poslední znak než celé slovo | 1,28krát | 1,38krát | 1,25 / 1,54krát | 1,30 / 1,23 / 1,48krát | 0,96 až 1,83krát |
+| `qok` po `-y` | jak často má slovo na `k` po slově na `-y` podobu `qok` | 33 % | 59 % | 60 / 57 % | 32 / 62 / 55 % | 54 až 63 % |
+| `ok` po `-n` | jak často má slovo na `k` po slově na `-n` podobu `ok` | 57 % | 74 % | 79 / 71 % | 56 / 78 / 73 % | 64 až 86 % |
+| `ch` s předponou | jak často má slovo na `ch` před sebou `o` nebo `qo` | 1,5 % | 1,0 % | 1,0 / 1,1 % | 1,6 / 0,9 / 1,2 % | 0,9 až 1,2 % |
+| koncovka → další jádro | co koncovka slova říká o jádru dalšího slova | 0,030 bitu | 0,082 bitu | 0,079 / 0,076 bitu | 0,028 / 0,079 / 0,069 bitu | 0,070 až 0,087 bitu |
+
+### Pořadí slov
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| návaznost slov | co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak | 0,003 bitu | 0,005 bitu | 0,002 / 0,002 bitu | 0,002 / 0,003 / 0,002 bitu | −0,001 až 0,007 bitu |
+| návaznost jader | totéž pro jádra slov | 0,000 bitu | 0,003 bitu | 0,002 / 0,001 bitu | 0,000 / 0,001 / 0,001 bitu | 0,000 až 0,004 bitu |
+| opakované dvojice | kolikrát častěji se dvojice sousedních slov opakuje než v zamíchaném textu | 1,31krát | 1,24krát | 1,26 / 1,46krát | 1,29 / 1,25 / 1,39krát | 1,02 až 1,68krát |
+| slovo ob jedno | kolikrát častěji se slovo vrátí ob jedno, než by dal samotný šev | 1,86krát | 2,47krát | 2,33 / 2,07krát | 2,01 / 2,32 / 2,28krát | 1,68 až 2,86krát |
+| shoda koncovek sousedů | kolikrát častěji mají sousední slova stejnou koncovku než náhodou | 1,14krát | 1,04krát | 1,03 / 1,05krát | 1,14 / 1,02 / 1,06krát | 0,98 až 1,10krát |
+
+### Stránka a arch
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| shluky častých slov | drží se častá slova v sousedních blocích 200 slov; 1 = hod mincí | 1,43krát | 1,54krát | 1,62 / 1,34krát | 1,44 / 1,70 / 1,40krát | 1,07 až 1,89krát |
+| obliba koncovek | co blok sta slov říká o koncovce slova | 162 mbit | 169 mbit | 174 / 125 mbit | 149 / 172 / 150 mbit | 76 až 224 mbit |
+| arch → zadní kus | co blok 300 slov říká o zadním kusu slova | 0,126 bitu | 0,123 bitu | 0,120 / 0,081 bitu | 0,095 / 0,121 / 0,114 bitu | 0,039 až 0,165 bitu |
+| vlastní opakovaná slova | kolik úseků po 90 slovech má slovo, které se opakuje jen v nich (téma) | 4,8 % | 1,6 % | 4,7 / 5,7 % | 5,2 / 5,0 / 3,1 % | 0,0 až 9,9 % |
+| slova vázaná na úsek | kolikrát víc se slova drží svého úseku než při rozdání náhodou; 1 = žádné téma | 1,17krát | 1,10krát | 1,12 / 1,08krát | 1,12 / 1,11 / 1,12krát | 1,03 až 1,18krát |
+| jednou: začátek řádku | kolikrát častěji stojí slovo psané jednou na začátku řádku než uvnitř | 1,83krát | 2,43krát | 2,26 / 2,43krát | 1,85 / 2,33 / 2,35krát | 2,10 až 2,60krát |
 
 ## Očištěný
 
-| míra | A | A1 | A2 | B | B1 | B2 | ruka 1 | ruka 2 | ruka 3 | rozsah B | rozsah A |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| slov | 10985 | 4940 | 6045 | 22873 | 13457 | 9416 | 10246 | 10711 | 11591 | – | – |
-| bity na znak | 2,094 | 2,053 | 2,103 | 1,836 | 1,836 | 1,915 | 2,083 | 1,782 | 1,916 | 1,744 až 2,007 | 1,948 až 2,208 |
-| pevnost pozic znaků | 0,7826 | 0,7829 | 0,7854 | 0,8093 | 0,8093 | 0,8078 | 0,7848 | 0,8128 | 0,8081 | 0,7673 až 0,8497 | 0,7435 až 0,8246 |
-| rozptyl délky slova (první část textu) | 1,469 | 1,406 | 1,568 | 1,54 | 1,54 | 1,623 | 1,475 | 1,535 | 1,594 | 1,457 až 1,706 | 1,244 až 1,729 |
-| podíl slov psaných jednou | 0,6763 | 0,6613 | 0,6873 | 0,6533 | 0,6533 | 0,665 | 0,6656 | 0,638 | 0,663 | 0,6206 až 0,6977 | 0,6275 až 0,7211 |
-| různých slov na slovo (9 000 slov) | 0,2193 | 0,2409 | 0,2677 | 0,1772 | 0,1772 | 0,2279 | 0,2143 | 0,163 | 0,2252 | 0,1266 až 0,2786 | 0,171 až 0,316 |
-| vazba přes mezeru | 0,1322 | 0,1472 | 0,1366 | 0,2193 | 0,2193 | 0,2402 | 0,1268 | 0,2267 | 0,227 | 0,1985 až 0,261 | 0,1171 až 0,1622 |
-| shoda koncovek sousedů | 1,154 | 1,176 | 1,131 | 1,045 | 1,031 | 1,063 | 1,141 | 1,022 | 1,047 | 0,9791 až 1,115 | 1,073 až 1,234 |
-| vazba uvnitř řádku (mbit) | 138,8 | 145,1 | 140,4 | 243,6 | 241 | 255,1 | 139,8 | 260,3 | 235,6 | 226,9 až 269,2 | 131,8 až 152 |
-| vazba přes konec řádku (mbit) | 2,832 | 22,56 | −17,92 | 6,233 | 10,05 | −10,26 | 1,456 | 3,514 | −4,121 | −30,57 až 30,36 | −58,4 až 63,04 |
-| poslední znak proti slovu | 1,122 | 1,33 | 1,205 | 1,298 | 1,181 | 1,473 | 1,154 | 1,165 | 1,404 | 0,8886 až 1,765 | 0,9144 až 1,539 |
-| délka dvaceti nejčastějších slov | 0,7083 | 0,7758 | 0,7266 | 0,9526 | 0,9397 | 0,9018 | 0,7269 | 0,948 | 0,8648 | 0,851 až 1,003 | 0,6408 až 0,8434 |
-| entropie slov (bity) | 8,834 | 8,202 | 8,848 | 8,721 | 8,413 | 8,886 | 8,716 | 8,195 | 8,963 | 7,94 až 9,358 | 7,556 až 9,494 |
-| pokrytí deseti nejčastějšími slovy | 0,2224 | 0,2741 | 0,203 | 0,2518 | 0,2518 | 0,2076 | 0,233 | 0,2651 | 0,2053 | 0,1634 až 0,296 | 0,1319 až 0,3452 |
-| `qok` po `-y` | 0,3337 | 0,2794 | 0,3718 | 0,59 | 0,6032 | 0,5691 | 0,3244 | 0,6258 | 0,5517 | 0,535 až 0,6373 | 0,1871 až 0,4641 |
-| `ok` po `-n` | 0,5779 | 0,4955 | 0,6382 | 0,7401 | 0,7848 | 0,7074 | 0,569 | 0,7815 | 0,7236 | 0,63 až 0,8622 | 0,3528 až 0,7808 |
-| `ch` s předponou | 0,01441 | 0,01535 | 0,01354 | 0,009619 | 0,009041 | 0,01045 | 0,01457 | 0,008722 | 0,0111 | 0,007634 až 0,01185 | 0,01174 až 0,01715 |
-| opakované dvojice proti zamíchaným | 1,245 | 1,207 | 1,33 | 1,191 | 1,211 | 1,394 | 1,203 | 1,219 | 1,335 | 0,9874 až 1,597 | 1,085 až 1,452 |
-| návaznost slov (bity) | 0,001423 | 0,001142 | 0,000444 | 0,003825 | 0,001895 | 0,001488 | 0,0009716 | 0,003281 | 0,001592 | −0,0008483 až 0,006161 | −0,0005346 až 0,002401 |
-| řetěz ABA | 1,733 | 1,595 | 1,909 | 2,447 | 2,407 | 2,326 | 1,701 | 2,224 | 2,065 | 2,204 až 2,569 | 1,281 až 2,223 |
-| shluky častých slov | 1,466 | 1,478 | 1,551 | 1,496 | 1,616 | 1,424 | 1,519 | 1,589 | 1,304 | 1,232 až 1,807 | 1,38 až 1,637 |
-| obliba koncovek (mbit) | 163,4 | 126,3 | 159,9 | 167,8 | 174 | 128,9 | 145,6 | 161 | 147,6 | 83,78 až 219,1 | 89,09 až 200,6 |
-| návaznost jader (bity) | 0,001814 | 0,0009119 | 0,004813 | 0,002175 | 0,0009826 | 0,001408 | 0,001451 | 0,0005844 | 0,001189 | −0,0002099 až 0,003367 | −0,002989 až 0,008713 |
-| koncovka → další jádro (bity) | 0,03417 | 0,02576 | 0,03914 | 0,08466 | 0,08497 | 0,08149 | 0,03141 | 0,08676 | 0,08208 | 0,07726 až 0,0892 | 0,01238 až 0,05252 |
-| čtyři nejčastější jádra | 0,4682 | 0,5194 | 0,4276 | 0,5439 | 0,5843 | 0,4863 | 0,4716 | 0,6049 | 0,4943 | 0,3883 až 0,6823 | 0,3358 až 0,6112 |
-| různých slov v prvních 10 000 | 2167 | 1190 | 1618 | 1674 | 1674 | 2098 | 2087 | 1627 | 2214 | 1250 až 2522 | 213 až 3144 |
-| z nich jednou | 0,6737 | 0,6613 | 0,6873 | 0,6493 | 0,6493 | 0,6673 | 0,6598 | 0,6361 | 0,6603 | 0,6169 až 0,6998 | 0,6277 až 0,721 |
-| jednou ze všech slov | 0,1397 | 0,1593 | 0,184 | 0,09828 | 0,1039 | 0,1487 | 0,1361 | 0,1031 | 0,1408 | 0,04788 až 0,1991 | 0,09552 až 0,2282 |
-| jednou: začátek řádku proti vnitřku | 1,593 | 1,524 | 1,329 | 2,108 | 1,865 | 1,94 | 1,595 | 1,815 | 1,923 | 1,623 až 2,351 | 1,065 až 1,857 |
-| délka slova | 3,953 | 3,738 | 4,129 | 4,461 | 4,363 | 4,602 | 3,921 | 4,325 | 4,568 | 4,124 až 4,841 | 3,347 až 4,52 |
-| rozptyl délky slova (celý text) | 1,51 | 1,406 | 1,568 | 1,577 | 1,536 | 1,623 | 1,5 | 1,534 | 1,602 | 1,45 až 1,71 | 1,244 až 1,729 |
-| mimo vzorec | 0,2091 | 0,1779 | 0,2346 | 0,273 | 0,2519 | 0,3031 | 0,2009 | 0,2434 | 0,2997 | 0,2007 až 0,3543 | 0,1213 až 0,2912 |
-| slov známých z B | 0,8289 | 0,8334 | 0,8251 | 1 | 1 | 1 | 0,8301 | 1 | 0,9873 | – | – |
-| šev (bity) | 0,1371 | 0,1452 | 0,1377 | 0,2424 | 0,238 | 0,2543 | 0,1393 | 0,2571 | 0,2346 | 0,2218 až 0,2705 | 0,129 až 0,1533 |
-| vazba předního a zadního kusu (bity) | 0,3885 | 0,3634 | 0,4013 | 0,3406 | 0,39 | 0,2759 | 0,397 | 0,4164 | 0,2804 | 0,1617 až 0,5042 | 0,3256 až 0,4391 |
-| vlastní opakovaná slova | 0,03279 | 0 | 0,1045 | 0,01575 | 0,04027 | 0,02885 | 0,0531 | 0,04202 | 0,03125 | −0,008772 až 0,06479 | −0,1045 až 0,209 |
-| slova vázaná na odstavec | 1,107 | 1,156 | 1,078 | 1,045 | 1,07 | 1,061 | 1,117 | 1,114 | 1,055 | 0,9925 až 1,122 | 1 až 1,234 |
-| arch → zadní kus (bity) | 0,1363 | 0,08045 | 0,1444 | 0,1298 | 0,1258 | 0,08801 | 0,09198 | 0,1208 | 0,1113 | 0,04621 až 0,1716 | 0,01648 až 0,2084 |
+Co tahle podoba je: [korpusy](korpusy.md#ocisteny). Slov v odstavcích: jazyk A 10 985, jazyk B 22 873.
+
+### Znaky a slovo
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| bity na znak | kolik informace nese jeden znak, když znám znak před ním | 2,09 | 1,84 | 1,84 / 1,92 | 2,08 / 1,78 / 1,92 | 1,74 až 2,01 |
+| pevnost pozic znaků | jak často stojí znak na svém obvyklém místě ve slově (začátek, vnitřek, konec) | 78 % | 81 % | 81 / 81 % | 78 / 81 / 81 % | 77 až 85 % |
+| délka slova | průměrný počet znaků ve slově | 3,95 | 4,46 | 4,36 / 4,60 | 3,92 / 4,33 / 4,57 | 4,12 až 4,84 |
+| rozptyl délky slova | jak moc se délky slov liší (první část textu) | 1,47 | 1,54 | 1,54 / 1,62 | 1,48 / 1,53 / 1,59 | 1,46 až 1,71 |
+| rozptyl délky, celý text | totéž na celém textu | 1,51 | 1,58 | 1,54 / 1,62 | 1,50 / 1,53 / 1,60 | 1,45 až 1,71 |
+| délka nejčastějších slov | délka dvaceti nejčastějších slov proti průměru; pod 1 jsou častá slova kratší | 0,71krát | 0,95krát | 0,94 / 0,90krát | 0,73 / 0,95 / 0,86krát | 0,85 až 1,00krát |
+| slova mimo vzorec | slova, která nejdou zapsat jako přední kus + počet `e` + zadní kus | 21 % | 27 % | 25 / 30 % | 20 / 24 / 30 % | 20 až 35 % |
+| čtyři nejčastější jádra | kolik slov má jedno ze čtyř nejčastějších jader | 47 % | 54 % | 58 / 49 % | 47 / 60 / 49 % | 39 až 68 % |
+| vazba předního a zadního kusu | co přední kus slova říká o zadním | 0,389 bitu | 0,341 bitu | 0,390 / 0,276 bitu | 0,397 / 0,416 / 0,280 bitu | 0,162 až 0,504 bitu |
+
+### Slovník
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| slov ve vzorku | kolik slov se měřilo | 10 985 | 22 873 | 13 457 / 9 416 | 10 246 / 10 711 / 11 591 | bez rozsahu |
+| různých slov | kolik různých slov je v prvních 10 000 slovech | 2 167 | 1 674 | 1 674 / 2 098 | 2 087 / 1 627 / 2 214 | 1 250 až 2 522 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 67 % | 65 % | 65 / 67 % | 66 / 64 / 66 % | 62 až 70 % |
+| jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 14 % | 9,8 % | 10 / 15 % | 14 / 10 / 14 % | 4,8 až 20 % |
+| jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 68 % | 65 % | 65 / 66 % | 67 / 64 / 66 % | 62 až 70 % |
+| různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 22 % | 18 % | 18 / 23 % | 21 / 16 / 23 % | 13 až 28 % |
+| entropie slov | jak rovnoměrně se slova střídají, v bitech na slovo | 8,83 | 8,72 | 8,41 / 8,89 | 8,72 / 8,20 / 8,96 | 7,94 až 9,36 |
+| deset nejčastějších slov | kolik textu dělá deset nejčastějších slov | 22 % | 25 % | 25 / 21 % | 23 / 27 / 21 % | 16 až 30 % |
+| slova známá z B | kolik slov vzorku se vyskytuje i v jazyce B | 83 % | 100 % | 100 / 100 % | 83 / 100 / 99 % | bez rozsahu |
+
+### Šev mezi slovy
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| šev | co poslední znak slova říká o prvním znaku dalšího, nad zamíchaný text | 0,137 bitu | 0,242 bitu | 0,238 / 0,254 bitu | 0,139 / 0,257 / 0,235 bitu | 0,222 až 0,271 bitu |
+| vazba přes mezeru (síto) | totéž bez odečtení náhody | 0,132 bitu | 0,219 bitu | 0,219 / 0,240 bitu | 0,127 / 0,227 / 0,227 bitu | 0,199 až 0,261 bitu |
+| šev uvnitř řádku | šev jen mezi slovy téhož řádku | 139 mbit | 244 mbit | 241 / 255 mbit | 140 / 260 / 236 mbit | 227 až 269 mbit |
+| šev přes konec řádku | šev mezi posledním slovem řádku a prvním slovem dalšího | 3 mbit | 6 mbit | 10 / −10 mbit | 1 / 4 / −4 mbit | −31 až 30 mbit |
+| poslední znak proti slovu | kolikrát líp předpoví začátek dalšího slova poslední znak než celé slovo | 1,12krát | 1,30krát | 1,18 / 1,47krát | 1,15 / 1,17 / 1,40krát | 0,89 až 1,76krát |
+| `qok` po `-y` | jak často má slovo na `k` po slově na `-y` podobu `qok` | 33 % | 59 % | 60 / 57 % | 32 / 63 / 55 % | 54 až 64 % |
+| `ok` po `-n` | jak často má slovo na `k` po slově na `-n` podobu `ok` | 58 % | 74 % | 78 / 71 % | 57 / 78 / 72 % | 63 až 86 % |
+| `ch` s předponou | jak často má slovo na `ch` před sebou `o` nebo `qo` | 1,4 % | 1,0 % | 0,9 / 1,0 % | 1,5 / 0,9 / 1,1 % | 0,8 až 1,2 % |
+| koncovka → další jádro | co koncovka slova říká o jádru dalšího slova | 0,034 bitu | 0,085 bitu | 0,085 / 0,081 bitu | 0,031 / 0,087 / 0,082 bitu | 0,077 až 0,089 bitu |
+
+### Pořadí slov
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| návaznost slov | co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak | 0,001 bitu | 0,004 bitu | 0,002 / 0,001 bitu | 0,001 / 0,003 / 0,002 bitu | −0,001 až 0,006 bitu |
+| návaznost jader | totéž pro jádra slov | 0,002 bitu | 0,002 bitu | 0,001 / 0,001 bitu | 0,001 / 0,001 / 0,001 bitu | −0,000 až 0,003 bitu |
+| opakované dvojice | kolikrát častěji se dvojice sousedních slov opakuje než v zamíchaném textu | 1,25krát | 1,19krát | 1,21 / 1,39krát | 1,20 / 1,22 / 1,33krát | 0,99 až 1,60krát |
+| slovo ob jedno | kolikrát častěji se slovo vrátí ob jedno, než by dal samotný šev | 1,73krát | 2,45krát | 2,41 / 2,33krát | 1,70 / 2,22 / 2,06krát | 2,20 až 2,57krát |
+| shoda koncovek sousedů | kolikrát častěji mají sousední slova stejnou koncovku než náhodou | 1,15krát | 1,04krát | 1,03 / 1,06krát | 1,14 / 1,02 / 1,05krát | 0,98 až 1,11krát |
+
+### Stránka a arch
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| shluky častých slov | drží se častá slova v sousedních blocích 200 slov; 1 = hod mincí | 1,47krát | 1,50krát | 1,62 / 1,42krát | 1,52 / 1,59 / 1,30krát | 1,23 až 1,81krát |
+| obliba koncovek | co blok sta slov říká o koncovce slova | 163 mbit | 168 mbit | 174 / 129 mbit | 146 / 161 / 148 mbit | 84 až 219 mbit |
+| arch → zadní kus | co blok 300 slov říká o zadním kusu slova | 0,136 bitu | 0,130 bitu | 0,126 / 0,088 bitu | 0,092 / 0,121 / 0,111 bitu | 0,046 až 0,172 bitu |
+| vlastní opakovaná slova | kolik úseků po 90 slovech má slovo, které se opakuje jen v nich (téma) | 3,3 % | 1,6 % | 4,0 / 2,9 % | 5,3 / 4,2 / 3,1 % | 0,0 až 6,5 % |
+| slova vázaná na úsek | kolikrát víc se slova drží svého úseku než při rozdání náhodou; 1 = žádné téma | 1,11krát | 1,04krát | 1,07 / 1,06krát | 1,12 / 1,11 / 1,05krát | 0,99 až 1,12krát |
+| jednou: začátek řádku | kolikrát častěji stojí slovo psané jednou na začátku řádku než uvnitř | 1,59krát | 2,11krát | 1,86 / 1,94krát | 1,59 / 1,81 / 1,92krát | 1,62 až 2,35krát |
 
 ## Opatrně rozdělený
 
-| míra | A | A1 | A2 | B | B1 | B2 | ruka 1 | ruka 2 | ruka 3 | rozsah B | rozsah A |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| slov | 12553 | 5529 | 7024 | 27485 | 15953 | 11532 | 11630 | 12693 | 14160 | – | – |
-| bity na znak | 2,035 | 2,01 | 2,046 | 1,791 | 1,791 | 1,851 | 2,026 | 1,736 | 1,872 | 1,701 až 1,941 | 1,908 až 2,148 |
-| pevnost pozic znaků | 0,7899 | 0,7943 | 0,796 | 0,815 | 0,815 | 0,7963 | 0,795 | 0,8229 | 0,7966 | 0,7555 až 0,8558 | 0,7504 až 0,8355 |
-| rozptyl délky slova (první část textu) | 1,348 | 1,32 | 1,466 | 1,577 | 1,577 | 1,707 | 1,351 | 1,577 | 1,651 | 1,447 až 1,837 | 1,174 až 1,611 |
-| podíl slov psaných jednou | 0,598 | 0,5708 | 0,6115 | 0,6132 | 0,6132 | 0,6189 | 0,5923 | 0,6058 | 0,6266 | 0,5825 až 0,6495 | 0,5301 až 0,6522 |
-| různých slov na slovo (9 000 slov) | 0,1338 | 0,1559 | 0,1565 | 0,1046 | 0,1046 | 0,1318 | 0,1336 | 0,095 | 0,1303 | 0,07733 až 0,159 | 0,1111 až 0,1791 |
-| vazba přes mezeru | 0,1814 | 0,2028 | 0,1837 | 0,291 | 0,291 | 0,3631 | 0,1877 | 0,3041 | 0,3317 | 0,2189 až 0,4352 | 0,16 až 0,2243 |
-| shoda koncovek sousedů | 1,096 | 1,143 | 1,078 | 0,9907 | 0,9792 | 1,029 | 1,109 | 0,9596 | 1,011 | 0,9297 až 1,078 | 1,013 až 1,208 |
-| vazba uvnitř řádku (mbit) | 191,1 | 208,5 | 192 | 352,7 | 337,7 | 381,9 | 197,8 | 353,7 | 353,7 | 293,6 až 426 | 173,8 až 225,8 |
-| vazba přes konec řádku (mbit) | 2,095 | 15,85 | −10,75 | 7,903 | 10,94 | −6,524 | 1,913 | 3,991 | −0,9091 | −23,98 až 28,39 | −37,35 až 42,44 |
-| poslední znak proti slovu | 1,152 | 1,165 | 1,036 | 1,167 | 1,045 | 1,225 | 1,077 | 1,005 | 1,233 | 0,8656 až 1,405 | 0,9075 až 1,294 |
-| délka dvaceti nejčastějších slov | 0,6938 | 0,7486 | 0,7317 | 0,9427 | 0,9102 | 0,9448 | 0,7527 | 0,9179 | 0,9495 | 0,8631 až 0,9919 | 0,639 až 0,8034 |
-| entropie slov (bity) | 7,955 | 7,562 | 7,92 | 7,498 | 7,337 | 7,644 | 7,898 | 7,156 | 7,694 | 6,962 až 8,019 | 7,164 až 8,353 |
-| pokrytí deseti nejčastějšími slovy | 0,2887 | 0,3189 | 0,2659 | 0,3393 | 0,3393 | 0,3155 | 0,2925 | 0,3486 | 0,3113 | 0,2916 až 0,3632 | 0,213 až 0,3718 |
-| `qok` po `-y` | 0,3198 | 0,2645 | 0,3593 | 0,5805 | 0,5913 | 0,563 | 0,3106 | 0,6136 | 0,5444 | 0,534 až 0,6203 | 0,1697 až 0,454 |
-| `ok` po `-n` | 0,5779 | 0,4955 | 0,6382 | 0,7393 | 0,7848 | 0,7061 | 0,569 | 0,7815 | 0,7225 | 0,6274 až 0,8635 | 0,3528 až 0,7808 |
-| `ch` s předponou | 0,01438 | 0,01663 | 0,01236 | 0,00867 | 0,0081 | 0,00952 | 0,01466 | 0,007862 | 0,01001 | 0,00668 až 0,01094 | 0,008101 až 0,02089 |
-| opakované dvojice proti zamíchaným | 1,176 | 1,197 | 1,202 | 1,126 | 1,138 | 1,198 | 1,181 | 1,139 | 1,194 | 1,053 až 1,271 | 1,118 až 1,261 |
-| návaznost slov (bity) | 0,004552 | 0,00495 | 0,003914 | 0,03091 | 0,0229 | 0,01823 | 0,004671 | 0,02058 | 0,02216 | 0,005551 až 0,04359 | 0,002879 až 0,005986 |
-| řetěz ABA | 1,847 | 1,912 | 1,778 | 2,27 | 2,051 | 1,853 | 1,721 | 2,003 | 1,945 | 1,436 až 2,686 | 1,643 až 2,047 |
-| shluky častých slov | 1,439 | 1,55 | 1,553 | 1,345 | 1,44 | 1,425 | 1,555 | 1,545 | 1,463 | 1,25 až 1,535 | 1,325 až 1,667 |
-| obliba koncovek (mbit) | 179 | 130,9 | 175,2 | 160,7 | 158,8 | 121,1 | 151,8 | 157,5 | 148,3 | 81,39 až 200,4 | 82,83 až 227,1 |
-| návaznost jader (bity) | 0,00437 | 0,0007385 | 0,004734 | 0,01121 | 0,009405 | 0,007038 | 0,004359 | 0,006125 | 0,005216 | 0,002868 až 0,01538 | −0,003257 až 0,00873 |
-| koncovka → další jádro (bity) | 0,05744 | 0,04332 | 0,06395 | 0,1156 | 0,11 | 0,1245 | 0,05648 | 0,1177 | 0,1147 | 0,0955 až 0,139 | 0,0227 až 0,08457 |
-| čtyři nejčastější jádra | 0,5623 | 0,5885 | 0,5437 | 0,7016 | 0,7322 | 0,6592 | 0,5568 | 0,7523 | 0,6657 | 0,5862 až 0,8052 | 0,4989 až 0,6334 |
-| různých slov v prvních 10 000 | 1309 | 862 | 1099 | 995 | 995 | 1286 | 1304 | 902 | 1240 | 704 až 1577 | 415 až 1756 |
-| z nich jednou | 0,6035 | 0,5708 | 0,6115 | 0,6221 | 0,6221 | 0,6205 | 0,5959 | 0,6042 | 0,6258 | 0,5894 až 0,6532 | 0,5301 až 0,6522 |
-| jednou ze všech slov | 0,07488 | 0,08899 | 0,09567 | 0,04937 | 0,05247 | 0,07388 | 0,07524 | 0,05082 | 0,0685 | 0,02486 až 0,09839 | 0,05409 až 0,1165 |
-| jednou: začátek řádku proti vnitřku | 1,844 | 1,709 | 1,545 | 2,568 | 2,265 | 2,425 | 1,782 | 2,283 | 2,544 | 1,963 až 2,87 | 1,247 až 2,142 |
-| délka slova | 3,459 | 3,34 | 3,554 | 3,713 | 3,68 | 3,757 | 3,454 | 3,65 | 3,739 | 3,495 až 3,943 | 3,126 až 3,767 |
-| rozptyl délky slova (celý text) | 1,407 | 1,32 | 1,466 | 1,633 | 1,575 | 1,709 | 1,402 | 1,57 | 1,67 | 1,442 až 1,842 | 1,174 až 1,611 |
-| mimo vzorec | 0,08229 | 0,07253 | 0,08998 | 0,08019 | 0,07503 | 0,08732 | 0,081 | 0,06689 | 0,08778 | 0,06274 až 0,09961 | 0,05508 až 0,1074 |
-| slov známých z B | 0,9007 | 0,8987 | 0,9022 | 1 | 1 | 1 | 0,8994 | 1 | 0,9941 | – | – |
-| šev (bity) | 0,1891 | 0,208 | 0,1927 | 0,3516 | 0,3368 | 0,3808 | 0,1969 | 0,3503 | 0,3533 | 0,2928 až 0,4249 | 0,1701 až 0,227 |
-| vazba předního a zadního kusu (bity) | 0,6208 | 0,5392 | 0,6821 | 0,7243 | 0,7811 | 0,652 | 0,6243 | 0,8084 | 0,6443 | 0,5229 až 0,9101 | 0,3964 až 0,825 |
-| vlastní opakovaná slova | 0,007194 | 0 | 0,03846 | 0,009836 | 0,0226 | 0,03125 | 0,007752 | 0,02128 | 0,01911 | −0,01158 až 0,05266 | −0,03846 až 0,07692 |
-| slova vázaná na odstavec | 1,155 | 1,051 | 1,099 | 1,038 | 0,968 | 1,021 | 1,088 | 0,9211 | 1,133 | 0,8985 až 1,107 | 0,9474 až 1,259 |
-| arch → zadní kus (bity) | 0,1372 | 0,07802 | 0,1452 | 0,1251 | 0,1189 | 0,09336 | 0,09714 | 0,1153 | 0,1313 | 0,06161 až 0,1568 | 0,01085 až 0,2124 |
+Co tahle podoba je: [korpusy](korpusy.md#opatrne-rozdeleny). Slov v odstavcích: jazyk A 12 553, jazyk B 27 485.
+
+### Znaky a slovo
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| bity na znak | kolik informace nese jeden znak, když znám znak před ním | 2,04 | 1,79 | 1,79 / 1,85 | 2,03 / 1,74 / 1,87 | 1,70 až 1,94 |
+| pevnost pozic znaků | jak často stojí znak na svém obvyklém místě ve slově (začátek, vnitřek, konec) | 79 % | 82 % | 82 / 80 % | 80 / 82 / 80 % | 76 až 86 % |
+| délka slova | průměrný počet znaků ve slově | 3,46 | 3,71 | 3,68 / 3,76 | 3,45 / 3,65 / 3,74 | 3,50 až 3,94 |
+| rozptyl délky slova | jak moc se délky slov liší (první část textu) | 1,35 | 1,58 | 1,58 / 1,71 | 1,35 / 1,58 / 1,65 | 1,45 až 1,84 |
+| rozptyl délky, celý text | totéž na celém textu | 1,41 | 1,63 | 1,57 / 1,71 | 1,40 / 1,57 / 1,67 | 1,44 až 1,84 |
+| délka nejčastějších slov | délka dvaceti nejčastějších slov proti průměru; pod 1 jsou častá slova kratší | 0,69krát | 0,94krát | 0,91 / 0,94krát | 0,75 / 0,92 / 0,95krát | 0,86 až 0,99krát |
+| slova mimo vzorec | slova, která nejdou zapsat jako přední kus + počet `e` + zadní kus | 8,2 % | 8,0 % | 7,5 / 8,7 % | 8,1 / 6,7 / 8,8 % | 6,3 až 10,0 % |
+| čtyři nejčastější jádra | kolik slov má jedno ze čtyř nejčastějších jader | 56 % | 70 % | 73 / 66 % | 56 / 75 / 67 % | 59 až 81 % |
+| vazba předního a zadního kusu | co přední kus slova říká o zadním | 0,621 bitu | 0,724 bitu | 0,781 / 0,652 bitu | 0,624 / 0,808 / 0,644 bitu | 0,523 až 0,910 bitu |
+
+### Slovník
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| slov ve vzorku | kolik slov se měřilo | 12 553 | 27 485 | 15 953 / 11 532 | 11 630 / 12 693 / 14 160 | bez rozsahu |
+| různých slov | kolik různých slov je v prvních 10 000 slovech | 1 309 | 995 | 995 / 1 286 | 1 304 / 902 / 1 240 | 704 až 1 577 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 60 % | 62 % | 62 / 62 % | 60 / 60 / 63 % | 59 až 65 % |
+| jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 7,5 % | 4,9 % | 5,2 / 7,4 % | 7,5 / 5,1 / 6,9 % | 2,5 až 9,8 % |
+| jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 60 % | 61 % | 61 / 62 % | 59 / 61 / 63 % | 58 až 65 % |
+| různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 13 % | 10 % | 10 / 13 % | 13 / 9,5 / 13 % | 7,7 až 16 % |
+| entropie slov | jak rovnoměrně se slova střídají, v bitech na slovo | 7,96 | 7,50 | 7,34 / 7,64 | 7,90 / 7,16 / 7,69 | 6,96 až 8,02 |
+| deset nejčastějších slov | kolik textu dělá deset nejčastějších slov | 29 % | 34 % | 34 / 32 % | 29 / 35 / 31 % | 29 až 36 % |
+| slova známá z B | kolik slov vzorku se vyskytuje i v jazyce B | 90 % | 100 % | 100 / 100 % | 90 / 100 / 99 % | bez rozsahu |
+
+### Šev mezi slovy
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| šev | co poslední znak slova říká o prvním znaku dalšího, nad zamíchaný text | 0,189 bitu | 0,352 bitu | 0,337 / 0,381 bitu | 0,197 / 0,350 / 0,353 bitu | 0,293 až 0,425 bitu |
+| vazba přes mezeru (síto) | totéž bez odečtení náhody | 0,181 bitu | 0,291 bitu | 0,291 / 0,363 bitu | 0,188 / 0,304 / 0,332 bitu | 0,219 až 0,435 bitu |
+| šev uvnitř řádku | šev jen mezi slovy téhož řádku | 191 mbit | 353 mbit | 338 / 382 mbit | 198 / 354 / 354 mbit | 294 až 426 mbit |
+| šev přes konec řádku | šev mezi posledním slovem řádku a prvním slovem dalšího | 2 mbit | 8 mbit | 11 / −7 mbit | 2 / 4 / −1 mbit | −24 až 28 mbit |
+| poslední znak proti slovu | kolikrát líp předpoví začátek dalšího slova poslední znak než celé slovo | 1,15krát | 1,17krát | 1,04 / 1,23krát | 1,08 / 1,00 / 1,23krát | 0,87 až 1,41krát |
+| `qok` po `-y` | jak často má slovo na `k` po slově na `-y` podobu `qok` | 32 % | 58 % | 59 / 56 % | 31 / 61 / 54 % | 53 až 62 % |
+| `ok` po `-n` | jak často má slovo na `k` po slově na `-n` podobu `ok` | 58 % | 74 % | 78 / 71 % | 57 / 78 / 72 % | 63 až 86 % |
+| `ch` s předponou | jak často má slovo na `ch` před sebou `o` nebo `qo` | 1,4 % | 0,9 % | 0,8 / 1,0 % | 1,5 / 0,8 / 1,0 % | 0,7 až 1,1 % |
+| koncovka → další jádro | co koncovka slova říká o jádru dalšího slova | 0,057 bitu | 0,116 bitu | 0,110 / 0,124 bitu | 0,056 / 0,118 / 0,115 bitu | 0,096 až 0,139 bitu |
+
+### Pořadí slov
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| návaznost slov | co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak | 0,005 bitu | 0,031 bitu | 0,023 / 0,018 bitu | 0,005 / 0,021 / 0,022 bitu | 0,006 až 0,044 bitu |
+| návaznost jader | totéž pro jádra slov | 0,004 bitu | 0,011 bitu | 0,009 / 0,007 bitu | 0,004 / 0,006 / 0,005 bitu | 0,003 až 0,015 bitu |
+| opakované dvojice | kolikrát častěji se dvojice sousedních slov opakuje než v zamíchaném textu | 1,18krát | 1,13krát | 1,14 / 1,20krát | 1,18 / 1,14 / 1,19krát | 1,05 až 1,27krát |
+| slovo ob jedno | kolikrát častěji se slovo vrátí ob jedno, než by dal samotný šev | 1,85krát | 2,27krát | 2,05 / 1,85krát | 1,72 / 2,00 / 1,95krát | 1,44 až 2,69krát |
+| shoda koncovek sousedů | kolikrát častěji mají sousední slova stejnou koncovku než náhodou | 1,10krát | 0,99krát | 0,98 / 1,03krát | 1,11 / 0,96 / 1,01krát | 0,93 až 1,08krát |
+
+### Stránka a arch
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| shluky častých slov | drží se častá slova v sousedních blocích 200 slov; 1 = hod mincí | 1,44krát | 1,34krát | 1,44 / 1,43krát | 1,55 / 1,54 / 1,46krát | 1,25 až 1,53krát |
+| obliba koncovek | co blok sta slov říká o koncovce slova | 179 mbit | 161 mbit | 159 / 121 mbit | 152 / 158 / 148 mbit | 81 až 200 mbit |
+| arch → zadní kus | co blok 300 slov říká o zadním kusu slova | 0,137 bitu | 0,125 bitu | 0,119 / 0,093 bitu | 0,097 / 0,115 / 0,131 bitu | 0,062 až 0,157 bitu |
+| vlastní opakovaná slova | kolik úseků po 90 slovech má slovo, které se opakuje jen v nich (téma) | 0,7 % | 1,0 % | 2,3 / 3,1 % | 0,8 / 2,1 / 1,9 % | 0,0 až 5,3 % |
+| slova vázaná na úsek | kolikrát víc se slova drží svého úseku než při rozdání náhodou; 1 = žádné téma | 1,16krát | 1,04krát | 0,97 / 1,02krát | 1,09 / 0,92 / 1,13krát | 0,90 až 1,11krát |
+| jednou: začátek řádku | kolikrát častěji stojí slovo psané jednou na začátku řádku než uvnitř | 1,84krát | 2,57krát | 2,27 / 2,42krát | 1,78 / 2,28 / 2,54krát | 1,96 až 2,87krát |
 
 ## Volně rozdělený
 
-| míra | A | A1 | A2 | B | B1 | B2 | ruka 1 | ruka 2 | ruka 3 | rozsah B | rozsah A |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| slov | 13104 | 5760 | 7344 | 28621 | 16597 | 12024 | 12153 | 13126 | 14774 | – | – |
-| bity na znak | 2,062 | 2,043 | 2,078 | 1,819 | 1,819 | 1,871 | 2,061 | 1,763 | 1,899 | 1,728 až 1,962 | 1,939 až 2,181 |
-| pevnost pozic znaků | 0,7785 | 0,7836 | 0,7844 | 0,7949 | 0,7949 | 0,7831 | 0,7806 | 0,8038 | 0,7815 | 0,7433 až 0,8347 | 0,7396 až 0,8233 |
-| rozptyl délky slova (první část textu) | 1,346 | 1,322 | 1,46 | 1,555 | 1,555 | 1,659 | 1,352 | 1,554 | 1,606 | 1,451 až 1,764 | 1,183 až 1,599 |
-| podíl slov psaných jednou | 0,4985 | 0,4775 | 0,5207 | 0,5403 | 0,5403 | 0,5386 | 0,4883 | 0,5381 | 0,5489 | 0,5116 až 0,5673 | 0,4343 až 0,5639 |
-| různých slov na slovo (9 000 slov) | 0,1099 | 0,1313 | 0,1315 | 0,08822 | 0,08822 | 0,1064 | 0,109 | 0,08156 | 0,1069 | 0,07 až 0,1247 | 0,08824 až 0,1532 |
-| vazba přes mezeru | 0,2502 | 0,2492 | 0,2616 | 0,3605 | 0,3605 | 0,4248 | 0,2596 | 0,3684 | 0,3803 | 0,2962 až 0,4892 | 0,2367 až 0,2741 |
-| shoda koncovek sousedů | 1,063 | 1,12 | 1,054 | 0,9522 | 0,9351 | 0,9694 | 1,074 | 0,9244 | 0,9636 | 0,8875 až 1,017 | 0,9876 až 1,187 |
-| vazba uvnitř řádku (mbit) | 265,7 | 264 | 277,6 | 409,9 | 400,1 | 449,9 | 271,4 | 414,6 | 418,5 | 350,3 až 499,7 | 250,4 až 291,1 |
-| vazba přes konec řádku (mbit) | 4,644 | 23,27 | −14,44 | 7,454 | 11,85 | −10,05 | 2,237 | 2,357 | −5,21 | −31,94 až 33,74 | −52,15 až 60,98 |
-| poslední znak proti slovu | 1,332 | 1,407 | 1,357 | 1,121 | 1,039 | 1,21 | 1,398 | 1,008 | 1,189 | 0,8693 až 1,38 | 1,256 až 1,483 |
-| délka dvaceti nejčastějších slov | 0,7544 | 0,8266 | 0,7062 | 0,9116 | 0,9752 | 0,9018 | 0,7563 | 0,9917 | 0,9488 | 0,8285 až 1,049 | 0,5857 až 0,9471 |
-| entropie slov (bity) | 7,852 | 7,488 | 7,841 | 7,381 | 7,235 | 7,552 | 7,794 | 7,078 | 7,587 | 6,866 až 7,921 | 7,096 až 8,244 |
-| pokrytí deseti nejčastějšími slovy | 0,2792 | 0,3116 | 0,255 | 0,3369 | 0,3369 | 0,3048 | 0,2831 | 0,3469 | 0,2914 | 0,2726 až 0,3691 | 0,1984 až 0,3682 |
-| `qok` po `-y` | 0,332 | 0,2767 | 0,3709 | 0,589 | 0,6017 | 0,5685 | 0,3219 | 0,6254 | 0,5507 | 0,5353 až 0,6349 | 0,1825 až 0,4652 |
-| `ok` po `-n` | 0,5779 | 0,4955 | 0,6382 | 0,7401 | 0,7848 | 0,7074 | 0,569 | 0,7815 | 0,7236 | 0,63 až 0,8622 | 0,3528 až 0,7808 |
-| `ch` s předponou | 0,02592 | 0,02805 | 0,02401 | 0,01064 | 0,00954 | 0,01225 | 0,02687 | 0,009119 | 0,01189 | 0,006828 až 0,01496 | 0,01996 až 0,0321 |
-| opakované dvojice proti zamíchaným | 1,214 | 1,237 | 1,261 | 1,134 | 1,147 | 1,237 | 1,189 | 1,169 | 1,221 | 1,031 až 1,341 | 1,153 až 1,322 |
-| návaznost slov (bity) | 0,006845 | 0,004985 | 0,007782 | 0,04491 | 0,03275 | 0,03647 | 0,005074 | 0,03419 | 0,03525 | 0,02059 až 0,05706 | 0,002189 až 0,01058 |
-| řetěz ABA | 2,014 | 1,63 | 1,899 | 2,098 | 2,034 | 1,852 | 2,172 | 2,14 | 1,967 | 1,607 až 2,343 | 1,247 až 2,397 |
-| shluky častých slov | 1,591 | 1,565 | 1,526 | 1,332 | 1,434 | 1,33 | 1,63 | 1,625 | 1,303 | 1,226 až 1,538 | 1,447 až 1,671 |
-| obliba koncovek (mbit) | 168,6 | 123,9 | 171,4 | 159,4 | 166,2 | 115,1 | 140,4 | 162,2 | 148 | 64,11 až 217,2 | 76,38 až 218,9 |
-| návaznost jader (bity) | 0,002798 | 0,002142 | 0,003159 | 0,01208 | 0,01115 | 0,006742 | 0,003283 | 0,007076 | 0,004023 | 0,001408 až 0,01741 | 0,001126 až 0,004175 |
-| koncovka → další jádro (bity) | 0,06366 | 0,06079 | 0,06408 | 0,1124 | 0,1151 | 0,1191 | 0,06434 | 0,1231 | 0,1105 | 0,1056 až 0,1259 | 0,05751 až 0,06736 |
-| čtyři nejčastější jádra | 0,5948 | 0,6267 | 0,576 | 0,7276 | 0,7556 | 0,689 | 0,591 | 0,7731 | 0,6976 | 0,6225 až 0,8222 | 0,5252 až 0,6775 |
-| různých slov v prvních 10 000 | 1062 | 756 | 966 | 834 | 834 | 1023 | 1065 | 772 | 1008 | 645 až 1212 | 450 až 1368 |
-| z nich jednou | 0,4944 | 0,4775 | 0,5207 | 0,5456 | 0,5456 | 0,5298 | 0,5052 | 0,535 | 0,5417 | 0,5025 až 0,5728 | 0,4343 až 0,5639 |
-| jednou ze všech slov | 0,04861 | 0,06267 | 0,06849 | 0,03155 | 0,03561 | 0,05048 | 0,04921 | 0,03771 | 0,04616 | 0,01262 až 0,06941 | 0,02873 až 0,08837 |
-| jednou: začátek řádku proti vnitřku | 1,509 | 1,237 | 1,281 | 2,498 | 2,173 | 2,555 | 1,449 | 2,187 | 2,527 | 1,791 až 2,937 | 0,9656 až 1,781 |
-| délka slova | 3,314 | 3,206 | 3,399 | 3,565 | 3,538 | 3,604 | 3,306 | 3,529 | 3,584 | 3,359 až 3,782 | 3,013 až 3,592 |
-| rozptyl délky slova (celý text) | 1,404 | 1,322 | 1,46 | 1,602 | 1,558 | 1,659 | 1,401 | 1,554 | 1,628 | 1,456 až 1,761 | 1,183 až 1,599 |
-| mimo vzorec | 0,01358 | 0,01024 | 0,0162 | 0,01733 | 0,01506 | 0,02046 | 0,01242 | 0,01463 | 0,0197 | 0,009667 až 0,02586 | 0,004282 až 0,02216 |
-| slov známých z B | 0,9334 | 0,934 | 0,9329 | 1 | 1 | 1 | 0,9329 | 1 | 0,9959 | – | – |
-| šev (bity) | 0,2637 | 0,2618 | 0,2774 | 0,4083 | 0,3975 | 0,4487 | 0,2706 | 0,412 | 0,4187 | 0,3463 až 0,4999 | 0,2461 až 0,293 |
-| vazba předního a zadního kusu (bity) | 0,5817 | 0,5159 | 0,6317 | 0,7217 | 0,7739 | 0,6566 | 0,5828 | 0,8029 | 0,6476 | 0,5392 až 0,8913 | 0,4002 až 0,7474 |
-| vlastní opakovaná slova | 0,02069 | 0,01562 | 0,06173 | 0 | 0,0163 | 0,007519 | 0,007407 | 0,01379 | 0,006098 | −0,0163 až 0,03261 | −0,03048 až 0,1078 |
-| slova vázaná na odstavec | 1,158 | 1,078 | 1,2 | 1,04 | 1,011 | 1,12 | 1,048 | 1,088 | 1,176 | 0,9023 až 1,228 | 0,9558 až 1,323 |
-| arch → zadní kus (bity) | 0,1375 | 0,07854 | 0,1554 | 0,1308 | 0,1285 | 0,1001 | 0,0949 | 0,118 | 0,1243 | 0,0695 až 0,1614 | 0,001716 až 0,2322 |
+Co tahle podoba je: [korpusy](korpusy.md#volne-rozdeleny). Slov v odstavcích: jazyk A 13 104, jazyk B 28 621.
+
+### Znaky a slovo
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| bity na znak | kolik informace nese jeden znak, když znám znak před ním | 2,06 | 1,82 | 1,82 / 1,87 | 2,06 / 1,76 / 1,90 | 1,73 až 1,96 |
+| pevnost pozic znaků | jak často stojí znak na svém obvyklém místě ve slově (začátek, vnitřek, konec) | 78 % | 79 % | 79 / 78 % | 78 / 80 / 78 % | 74 až 83 % |
+| délka slova | průměrný počet znaků ve slově | 3,31 | 3,56 | 3,54 / 3,60 | 3,31 / 3,53 / 3,58 | 3,36 až 3,78 |
+| rozptyl délky slova | jak moc se délky slov liší (první část textu) | 1,35 | 1,55 | 1,55 / 1,66 | 1,35 / 1,55 / 1,61 | 1,45 až 1,76 |
+| rozptyl délky, celý text | totéž na celém textu | 1,40 | 1,60 | 1,56 / 1,66 | 1,40 / 1,55 / 1,63 | 1,46 až 1,76 |
+| délka nejčastějších slov | délka dvaceti nejčastějších slov proti průměru; pod 1 jsou častá slova kratší | 0,75krát | 0,91krát | 0,98 / 0,90krát | 0,76 / 0,99 / 0,95krát | 0,83 až 1,05krát |
+| slova mimo vzorec | slova, která nejdou zapsat jako přední kus + počet `e` + zadní kus | 1,4 % | 1,7 % | 1,5 / 2,0 % | 1,2 / 1,5 / 2,0 % | 1,0 až 2,6 % |
+| čtyři nejčastější jádra | kolik slov má jedno ze čtyř nejčastějších jader | 59 % | 73 % | 76 / 69 % | 59 / 77 / 70 % | 62 až 82 % |
+| vazba předního a zadního kusu | co přední kus slova říká o zadním | 0,582 bitu | 0,722 bitu | 0,774 / 0,657 bitu | 0,583 / 0,803 / 0,648 bitu | 0,539 až 0,891 bitu |
+
+### Slovník
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| slov ve vzorku | kolik slov se měřilo | 13 104 | 28 621 | 16 597 / 12 024 | 12 153 / 13 126 / 14 774 | bez rozsahu |
+| různých slov | kolik různých slov je v prvních 10 000 slovech | 1 062 | 834 | 834 / 1 023 | 1 065 / 772 / 1 008 | 645 až 1 212 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 49 % | 55 % | 55 / 53 % | 51 / 54 / 54 % | 50 až 57 % |
+| jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 4,9 % | 3,2 % | 3,6 / 5,0 % | 4,9 / 3,8 / 4,6 % | 1,3 až 6,9 % |
+| jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 50 % | 54 % | 54 / 54 % | 49 / 54 / 55 % | 51 až 57 % |
+| různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 11 % | 8,8 % | 8,8 / 11 % | 11 / 8,2 / 11 % | 7,0 až 12 % |
+| entropie slov | jak rovnoměrně se slova střídají, v bitech na slovo | 7,85 | 7,38 | 7,24 / 7,55 | 7,79 / 7,08 / 7,59 | 6,87 až 7,92 |
+| deset nejčastějších slov | kolik textu dělá deset nejčastějších slov | 28 % | 34 % | 34 / 30 % | 28 / 35 / 29 % | 27 až 37 % |
+| slova známá z B | kolik slov vzorku se vyskytuje i v jazyce B | 93 % | 100 % | 100 / 100 % | 93 / 100 / 100 % | bez rozsahu |
+
+### Šev mezi slovy
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| šev | co poslední znak slova říká o prvním znaku dalšího, nad zamíchaný text | 0,264 bitu | 0,408 bitu | 0,398 / 0,449 bitu | 0,271 / 0,412 / 0,419 bitu | 0,346 až 0,500 bitu |
+| vazba přes mezeru (síto) | totéž bez odečtení náhody | 0,250 bitu | 0,360 bitu | 0,360 / 0,425 bitu | 0,260 / 0,368 / 0,380 bitu | 0,296 až 0,489 bitu |
+| šev uvnitř řádku | šev jen mezi slovy téhož řádku | 266 mbit | 410 mbit | 400 / 450 mbit | 271 / 415 / 418 mbit | 350 až 500 mbit |
+| šev přes konec řádku | šev mezi posledním slovem řádku a prvním slovem dalšího | 5 mbit | 7 mbit | 12 / −10 mbit | 2 / 2 / −5 mbit | −32 až 34 mbit |
+| poslední znak proti slovu | kolikrát líp předpoví začátek dalšího slova poslední znak než celé slovo | 1,33krát | 1,12krát | 1,04 / 1,21krát | 1,40 / 1,01 / 1,19krát | 0,87 až 1,38krát |
+| `qok` po `-y` | jak často má slovo na `k` po slově na `-y` podobu `qok` | 33 % | 59 % | 60 / 57 % | 32 / 63 / 55 % | 54 až 63 % |
+| `ok` po `-n` | jak často má slovo na `k` po slově na `-n` podobu `ok` | 58 % | 74 % | 78 / 71 % | 57 / 78 / 72 % | 63 až 86 % |
+| `ch` s předponou | jak často má slovo na `ch` před sebou `o` nebo `qo` | 2,6 % | 1,1 % | 1,0 / 1,2 % | 2,7 / 0,9 / 1,2 % | 0,7 až 1,5 % |
+| koncovka → další jádro | co koncovka slova říká o jádru dalšího slova | 0,064 bitu | 0,112 bitu | 0,115 / 0,119 bitu | 0,064 / 0,123 / 0,111 bitu | 0,106 až 0,126 bitu |
+
+### Pořadí slov
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| návaznost slov | co předchozí slovo říká o dalším nad to, co řekne jeho první a poslední znak | 0,007 bitu | 0,045 bitu | 0,033 / 0,036 bitu | 0,005 / 0,034 / 0,035 bitu | 0,021 až 0,057 bitu |
+| návaznost jader | totéž pro jádra slov | 0,003 bitu | 0,012 bitu | 0,011 / 0,007 bitu | 0,003 / 0,007 / 0,004 bitu | 0,001 až 0,017 bitu |
+| opakované dvojice | kolikrát častěji se dvojice sousedních slov opakuje než v zamíchaném textu | 1,21krát | 1,13krát | 1,15 / 1,24krát | 1,19 / 1,17 / 1,22krát | 1,03 až 1,34krát |
+| slovo ob jedno | kolikrát častěji se slovo vrátí ob jedno, než by dal samotný šev | 2,01krát | 2,10krát | 2,03 / 1,85krát | 2,17 / 2,14 / 1,97krát | 1,61 až 2,34krát |
+| shoda koncovek sousedů | kolikrát častěji mají sousední slova stejnou koncovku než náhodou | 1,06krát | 0,95krát | 0,94 / 0,97krát | 1,07 / 0,92 / 0,96krát | 0,89 až 1,02krát |
+
+### Stránka a arch
+
+| míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
+|---|---|---|---|---|---|---|
+| shluky častých slov | drží se častá slova v sousedních blocích 200 slov; 1 = hod mincí | 1,59krát | 1,33krát | 1,43 / 1,33krát | 1,63 / 1,62 / 1,30krát | 1,23 až 1,54krát |
+| obliba koncovek | co blok sta slov říká o koncovce slova | 169 mbit | 159 mbit | 166 / 115 mbit | 140 / 162 / 148 mbit | 64 až 217 mbit |
+| arch → zadní kus | co blok 300 slov říká o zadním kusu slova | 0,138 bitu | 0,131 bitu | 0,129 / 0,100 bitu | 0,095 / 0,118 / 0,124 bitu | 0,070 až 0,161 bitu |
+| vlastní opakovaná slova | kolik úseků po 90 slovech má slovo, které se opakuje jen v nich (téma) | 2,1 % | 0,0 % | 1,6 / 0,8 % | 0,7 / 1,4 / 0,6 % | 0,0 až 3,3 % |
+| slova vázaná na úsek | kolikrát víc se slova drží svého úseku než při rozdání náhodou; 1 = žádné téma | 1,16krát | 1,04krát | 1,01 / 1,12krát | 1,05 / 1,09 / 1,18krát | 0,90 až 1,23krát |
+| jednou: začátek řádku | kolikrát častěji stojí slovo psané jednou na začátku řádku než uvnitř | 1,51krát | 2,50krát | 2,17 / 2,56krát | 1,45 / 2,19 / 2,53krát | 1,79 až 2,94krát |
