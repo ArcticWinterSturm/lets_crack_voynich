@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026: běží měření všech strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`, 822 běhů, do noci; ukládá průběžně do `data/metrics/machines.jsonl`). Až doběhne, vznikne `docs/system/vysledky_stroju.md`.
+Stav k 4. 10. 2026 večer: nic neběží. Měření strojů proti čtyřem referenčním tabulkám (`scripts/metrics.py machines`) se zastavilo po dvou hodinách na 434 z 822 běhů (30 strojů a kontrol z necelých sedmdesáti); uložené je v `data/metrics/machines.jsonl` a po novém spuštění naváže. Průběžné pořadí z toho, co je změřeno: `data/metrics/summary_partial_run.txt`. Stránka `docs/system/vysledky_stroju.md` vznikne, až bude měření celé.
 
 Hotové věci jsou hned níž.
 
