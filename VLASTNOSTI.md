@@ -66,6 +66,8 @@ Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde
 
 **[První slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic).** Je to běžné slovo, před které se přidalo `y`, `d`, `s` nebo `o`. Které, to záleží na slově, ke kterému se lepí: před `t` je to `y` (93 %), před `l` je to `o` (84 %), před `a` je to `s`. [Pravidlo, které znak sejme](docs/pozorovani/normalizovany_korpus.md), jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y` 237krát, `d` 214krát, `t` 157krát, `s` 156krát, `p` 37krát); u druhých slov řádku, kde žádný znak navíc být nemá, u 2,1 %. (E3, E14, A21)
 
+**Začátek slova patří ke svému slovu.** I když ho ovlivňuje konec slova před ním, s vlastním jádrem je svázaný třikrát až patnáctkrát silněji (0,57 bitu proti 0,04 až 0,15). Mezera tedy nestojí „o kus vedle“, až před jádrem. ([zápis](EXPERIMENTY.md#je-skutecna-mezera-az-pred-jadrem-dalsiho-slova), D19)
+
 **Řádek začíná slovem, které má začátek.** První slovo řádku má na místě začátku `q`, `o`, `d`, `y` nebo `s` v 75 % případů a v dalších 9 % začíná vysokým znakem; slovo uvnitř řádku má začátek v 51 %. Holým `ch` nebo `sh` začíná desetina řádků, uvnitř řádku 27 % slov. Platí to stejně u všech tří rukou (75, 74 a 77 %). Čtvrtina řádků se znakem navíc je tedy jen ta část, kde je zvyk vidět: u většiny řádků už první slovo začátek má samo. Druhé slovo řádku má naopak začátků míň než jinde (39 %). ([zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), A25)
 
 **Co ten znak navíc je a co není.** Změřeno jen na znacích skutečně přidaných navíc (508 ve 174 odstavcích, [zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), A23):

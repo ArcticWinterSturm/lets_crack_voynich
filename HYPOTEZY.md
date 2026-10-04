@@ -72,6 +72,8 @@ Písmena přeházená uvnitř slova by rozbila pevná místa znaků. Slova přeh
 
 Od 3. a 4. 10. je to změřené důkladněji. Krátký kus se píše dohromady s dalším slovem podle toho, který to je (`l` v 90 %, `ol` v 71 %, `ar` v 31 %), je to tedy zvyk, ne nahodilá chyba (A17). Po rozdělení se změní slovník, délka slova i četnosti jader, a v podobě B se objeví vazba kusu na slovo za ním. Mezi plnými slovy ale pořadí dál není (0,006), takže jazyku se text nepřiblíží ani tak (A19).
 
+Zvlášť zkoušená podoba (4. 10.): mezera by ve skutečnosti stála až před jádrem dalšího slova a začátek slova by patřil ke slovu před sebou. Neplatí: začátek je s vlastním jádrem svázaný 0,57 bitu, s koncovkou slova před sebou 0,04 až 0,12 ([zápis](EXPERIMENTY.md#je-skutecna-mezera-az-pred-jadrem-dalsiho-slova), D19).
+
 ### Výplň a rozvláčná záměna
 
 „Každé druhé písmeno je vata“ ([hra typu la-ma](EXPERIMENTY.md#vypln-typu-la-ma-ktere-casti-slova-nesou-informaci)) nebo „písmeno = pevná skupina znaků“. Skoro prázdných znaků je 8 %, na úroveň jazyka by jich muselo být 40 %. A po rozřezání na skupiny by se otisk vrátil k jazyku; nevrátí (A10, oddíl L). Po rozdělení slitých slov nepřeměřeno; míra je na znacích uvnitř slova a ty řez nemění.

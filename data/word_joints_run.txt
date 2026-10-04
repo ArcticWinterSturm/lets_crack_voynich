@@ -1,0 +1,8 @@
+                             written A   written B   careful A   careful B
+beginning ~ core                 0.579       0.571       0.587       0.474
+core ~ ending                    0.904       1.007       1.058       1.180
+beginning ~ ending               0.114       0.089       0.190       0.140
+ending ~ next beginning          0.037       0.116       0.044       0.154
+ending ~ next core               0.067       0.117       0.082       0.138
+core ~ next beginning            0.044       0.072       0.039       0.104
+core ~ next core                 0.133       0.184       0.087       0.142

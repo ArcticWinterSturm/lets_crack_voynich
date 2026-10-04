@@ -353,6 +353,24 @@ Vazba sousedních slov zvlášť pro začátky, jádra a konce (první měření
 
 **Soubory:** `docs/log.md`
 
+### Je skutečná mezera až před jádrem dalšího slova?
+Otázka RemoteFox. Konec slova říká něco o začátku dalšího (šev). Kdyby začátek (`q`, `o`, `d`, `y`, `s`) patřil ke slovu před sebou, stála by mezera ve skutečnosti až před jádrem a začátek by se vázal na předchozí koncovku víc než na vlastní jádro. Změřilo se, co která část slova říká o které, v bitech nad zamíchanými částmi.
+
+**Výsledek:** **ne. Začátek patří ke svému slovu.**
+
+| co o čem | A, jak je psán | B, jak je psán | A, opatrně rozdělený | B, opatrně rozdělený |
+|---|---|---|---|---|
+| začátek ~ vlastní jádro | 0,579 | 0,571 | 0,587 | 0,474 |
+| jádro ~ koncovka | 0,904 | 1,007 | 1,058 | 1,180 |
+| začátek ~ koncovka téhož slova | 0,114 | 0,089 | 0,190 | 0,140 |
+| koncovka ~ začátek dalšího slova | 0,037 | 0,116 | 0,044 | 0,154 |
+| koncovka ~ jádro dalšího slova | 0,067 | 0,117 | 0,082 | 0,138 |
+| jádro ~ začátek dalšího slova | 0,044 | 0,072 | 0,039 | 0,104 |
+
+Začátek je s vlastním jádrem svázaný třikrát až patnáctkrát silněji než s koncovkou slova před sebou. Šev je skutečný, ale proti vazbám uvnitř slova malý. A přes mezeru nejde jen z koncovky na začátek: koncovka říká o jádru dalšího slova stejně nebo víc než o jeho začátku.
+
+**Soubory:** `scripts/word_joints.py`, `data/word_joints_run.txt`, FAKTA D19
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?
@@ -1337,6 +1355,30 @@ Skutečná hebrejština a arabština a italština přepsaná oběma písmy.
 **Výsledek:** **platí** zčásti. Arabský typ písma (tvary podle pozice u všech písmen) dá pevnost pozic 0,78–0,81; hebrejský s pěti koncovými tvary jen 0,64–0,71. Starší „dobrá shoda se zápisem bez samohlásek“ staženo: simulace dala koncový tvar každému písmenu.
 
 **Soubory:** `scripts/real_scripts.py`, `docs/log.md`, FAKTA A3, N10
+
+### Sanskrt jako kandidát, po slovech a po slabikách
+Otázka RemoteFox: nemůže to být sanskrt zapsaný zvláštním písmem? Z měřených jazyků je sanskrt se sandhi rukopisu nejblíž ve švu a ve slabém pořadí slov. Vlastní písmo by změnilo všechno, co se počítá na znacích, takže se bralo jen to, co žádné písmo nezmění: velikost a růst slovníku, jednotky psané jednou, opakované dvojice sousedů a co jednotka říká o další. Tři sanskrtské texty (dva lékařské, Paňčatantra), dva pálijské a tibetský lékařský svazek, po slovech a po slabikách, proti jazyku B ve třech podobách. Prvních 20 000 jednotek.
+
+**Výsledek:** **nesedí ani po slovech, ani po slabikách, a padá na tomtéž co ostatní jazyky: sousedé se opakují.**
+
+| | různých v 10 000 | z nich jednou | růst na 20 000 | délka | opakované dvojice | co jednotka říká o další |
+|---|---|---|---|---|---|---|
+| rukopis B, jak je psán | 1 807 | 65 % | 1,82krát | 4,5 | 1,24krát | 0,142 |
+| rukopis B, opatrně rozdělený | 995 | 62 % | 1,72krát | 3,7 | 1,13krát | 0,286 |
+| sanskrt, slova (tři texty) | 5 301 až 6 667 | 81 až 85 % | 1,71 až 1,92krát | 8,1 až 11,1 | 2,76 až 4,37krát | 0,024 až 0,153 |
+| sanskrt, slabiky | 1 308 až 1 820 | 42 až 46 % | 1,33 až 1,39krát | 2,8 až 3,0 | 2,46 až 3,13krát | 0,229 až 0,381 |
+| páli, slova | 3 175 a 5 261 | 62 a 77 % | 1,76 a 1,80krát | 7,8 a 9,5 | 4,16 a 6,62krát | 0,549 a 0,065 |
+| páli, slabiky | 718 a 650 | 31 % | 1,24 a 1,38krát | 2,6 | 2,17 a 2,11krát | 0,749 a 0,502 |
+| tibetština, slabiky | 1 211 | 34 % | 1,35krát | 3,2 | 1,75krát | 0,567 |
+
+- **Po slovech** je sanskrt úplně jinde: slova jsou dvakrát delší (sandhi a složeniny je slévají), slovník trojnásobný a čtyři slova z pěti stojí jen jednou.
+- **Po slabikách** se velikostí slovníku blíží rukopisu, jak je psán (1 308 až 1 820 proti 1 807), ale slabiky psané jednou jsou vzácnější (42 až 46 % proti 62 až 65 %) a slovník roste pomaleji.
+- **Sousedé se opakují dvakrát až čtyřikrát častěji než v zamíchaném textu,** po slovech i po slabikách. Rukopis má 1,13 až 1,24krát. To je stejná překážka jako u všech jazyků (C10) a žádné písmo ji neodstraní.
+- **Tibetština** po slabikách je z těchhle textů nejblíž v opakovaných dvojicích (1,75krát), ale slabika tam o další říká čtyřikrát víc než slovo rukopisu.
+
+Dělení na slabiky je hrubé (přepis píše dlouhé samohlásky a přídechové souhlásky dvěma písmeny). Řádek jako jednotku tohle neměří; texty nemají zachované řádky.
+
+**Soubory:** `scripts/sanskrit_check.py`, `data/sanskrit_check_run.txt`, FAKTA C11; tvary písem očima: `docs/pozorovani/sanskrt_pismo.md`
 
 ## 11. Šifry a převody „z hlavy“
 
