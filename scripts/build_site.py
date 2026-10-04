@@ -496,6 +496,11 @@ class Site:
             return
 
         source = target[0]
+        if suffix_of(source) == ".svg" and "<a " in (ROOT / source).read_text(encoding="utf-8"):
+            image.type = "html_inline"
+            image.content = self.inline_diagram(document, source)
+            return
+
         if (
             suffix_of(source) != ".svg"
             and (ROOT / source).is_file()
@@ -506,6 +511,22 @@ class Site:
             source = preview
         image.attrSet("src", relative_href(document.out, source))
         image.attrSet("loading", "lazy")
+
+    def inline_diagram(self, document: Document, source: str) -> str:
+        """
+        An SVG with links goes into the page itself (links inside an <img> do not work); its links are
+        paths from the project root and are rewritten and checked like the links of the text.
+        """
+
+        def rewritten(found: re.Match) -> str:
+            path, _, fragment = found.group(1).partition("#")
+            target = self.resolve_reference(document, unquote(path))
+            if target is None:
+                self.missing_references.append((source, found.group(1)))
+                return 'class="missing"'
+            return f'href="{relative_href(document.out, target[0], fragment or target[1])}"'
+
+        return re.sub(r'href="(?!#)([^"]+)"', rewritten, (ROOT / source).read_text(encoding="utf-8"))
 
     def link_code_path(self, document: Document, code: Token) -> None:
         content = code.content

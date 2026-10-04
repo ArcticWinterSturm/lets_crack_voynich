@@ -2,6 +2,10 @@
 
 Od 4. 10. 2026 má měření jednu cestu. Rukopis existuje ve čtyřech podobách, na každou se pustí stejná sada měr, výsledkem je tabulka pro každou podobu a stroje se zkoušejí proti těm tabulkám. Každé políčko níž vede na stránku, která ho popisuje.
 
+![Schéma měření: korpusy, jedna sada měr, tabulka pro každý korpus, stroje proti tabulkám](docs/system/system.svg)
+
+Totéž jako text:
+
 | 1. Korpusy | | 2. Měření | | 3. Tabulky | | 4. Stroje |
 |---|---|---|---|---|---|---|
 | [jak je psán](docs/system/korpusy.md#jak-je-psan) | → | [jedna sada měr](docs/system/miry.md), stejná pro všechny podoby | → | [tabulka: jak je psán](docs/system/tabulky.md#jak-je-psan) | ← | [stroj nebo šifra](docs/system/stroje.md) napíše text |
@@ -32,6 +36,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts uv run --
 | změřit stroje | `../scripts/metrics.py machines` | `data/metrics/machines.jsonl` (hodiny; navazuje, kde skončil) |
 | seřadit stroje | `../scripts/metrics.py summary` | `data/metrics/machines_*.tsv` |
 | stránky s tabulkami | `../scripts/metrics.py markdown` | `docs/system/tabulky.md`, `docs/system/vysledky_stroju.md` |
+| schéma nahoře | `../scripts/system_diagram.py` | `docs/system/system.svg` (korpusy bere ze seznamu v `metrics.py`) |
 
 ## Jak přidat další věc
 
