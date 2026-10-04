@@ -150,21 +150,23 @@ Dva požadavky z praxe ručního šifrování (RemoteFox, 4. 10.). Nejsou to mě
 
 ## Co je jako šifra vyloučené
 
-| třída | na čem padá |
-|---|---|
-| záměna jeden znak za jedno písmeno | [lamač rozlomí každý ze 463 textů](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum), rukopis pod žádným; znaky mají pevná místa (A1, A2) |
-| slovo za slovo: [kódová kniha, zkratky podle pravidla](HYPOTEZY.md#kodova-kniha-zamena-celych-slov-pevne-zkratky), index do slovníku | pořadí slov a opakované řady by zůstaly (F1, F18) |
-| slabika na slovo | slovník slabik je malý; [dosazování](EXPERIMENTY.md#dosazovani-slabik-slovo-gulas-slovo) nedá nic nad zamíchaný text (C2) |
-| [výplň, rozvláčná záměna](HYPOTEZY.md#vypln-a-rozvlacna-zamena) | skoro prázdných znaků je 8 %, muselo by jich být 40 % (A10) |
-| [písmeno na slovo z jedné tabulky](HYPOTEZY.md#pismeno-slovo-z-tabulky-trithemius) | slovník by byl uzavřený a slova rozprostřená rovnoměrně (C3, H3) |
-| přeskládání písmen, slov, sloupců | E7, E8, E15 |
-| klíč posouvaný po slovech nebo řádcích | F20, periody kol |
-| [šifra v pořadí řeči nad třemi částmi slova](EXPERIMENTY.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova) | nechá návaznost 0,07 až 0,94 bitu |
-| stav měněný po každém slově | pořadí schová, ale nechá stopu (koncovka → další jádro 0,2 bitu proti 0,03 až 0,08) nebo srovná jádra naplocho (9 až 34 % proti 45 až 53 %) |
-| [kotouče se sedmnácti kusy](EXPERIMENTY.md#vyrobi-rukopis-dva-kotouce-po-sedmnacti-a-pocitadlo-e-m7-treti-davka) | umí nejvýš 867 slov; rukopis 3 290 |
-| otočná mřížka pevné velikosti | test periody |
-| [hesla ve zkratce](HYPOTEZY.md#hesla-ve-zkratce) | v jádrech zůstane pořadí hesel (medián 0,047 bitu); píše slova, která v rukopisu nejsou |
-| klíč po stránkách nebo arších, který mění význam koncovek nebo jader | H17 |
+Tabulka vznikla proti textu, jak je psán. Třetí sloupec říká, co s každým vyloučením udělalo rozdělení slitých slov: slovník klesl na polovinu až třetinu, slovo se zkrátilo ze 4,5 na 3,6 znaku a čtyři nejčastější jádra pokrývají 70 % slov místo 54 %.
+
+| třída | na čem padá (text, jak je psán) | po rozdělení slitých slov (4. 10.) |
+|---|---|---|
+| záměna jeden znak za jedno písmeno | [lamač rozlomí každý ze 463 textů](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum), rukopis pod žádným; znaky mají pevná místa (A1, A2) | drží; míra je na znacích (bity na znak 1,89 → 1,79 až 1,84) |
+| slovo za slovo: [kódová kniha, zkratky podle pravidla](HYPOTEZY.md#kodova-kniha-zamena-celych-slov-pevne-zkratky), index do slovníku | pořadí slov a opakované řady by zůstaly (F1, F18) | drží; návaznost celých slov bez odříznutých kusů je 0,006 a dvojice sousedů se opakují jen 1,13 až 1,15krát častěji než v zamíchaném textu (slova 40 textů nejméně 1,35krát) |
+| slabika na slovo | slovník slabik je malý; [dosazování](EXPERIMENTY.md#dosazovani-slabik-slovo-gulas-slovo) nedá nic nad zamíchaný text (C2) | důvod se změnil. Slovník už je velký jako u slabik (834 až 995 různých v 10 000; slabiky 545 až 1 362). Drží na pořadí (opakované dvojice 1,13 až 1,15krát; slabiky nejméně 1,57krát) a na růstu slovníku (1,58 až 1,72krát z 10 000 na 20 000; slabiky nejvýš 1,47krát) ([C10](EXPERIMENTY.md#je-slovo-slabika-kdyz-se-slita-slova-rozdeli)) |
+| [výplň, rozvláčná záměna](HYPOTEZY.md#vypln-a-rozvlacna-zamena) | skoro prázdných znaků je 8 %, muselo by jich být 40 % (A10) | nepřeměřeno; míra je na znacích uvnitř slova, které řez nemění |
+| [písmeno na slovo z jedné tabulky](HYPOTEZY.md#pismeno-slovo-z-tabulky-trithemius) | slovník by byl uzavřený a slova rozprostřená rovnoměrně (C3, H3) | drží; slovník roste dál (C10) a častá slova se shlukují 1,33 až 1,35krát (šifra s pevnou tabulkou 0,9 až 1,0) |
+| přeskládání písmen, slov, sloupců | E7, E8, E15 | nepřeměřeno |
+| klíč posouvaný po slovech nebo řádcích | F20, periody kol | přeměřuje se; řez mění, kolikáté slovo které je, a test periody po slovech se tím mohl rozmazat |
+| [šifra v pořadí řeči nad třemi částmi slova](EXPERIMENTY.md#muze-rukopis-vyrobit-usporna-sifra-na-trech-castech-slova) | nechá návaznost 0,07 až 0,94 bitu | oslabeno; rukopis má po řezu návaznost 0,031 až 0,045 proti nejméně 0,07 u šifer, ten nárůst ale dělají jen odříznuté kusy. Rozhodne [měření strojů proti tabulkám](SYSTEM.md) |
+| stav měněný po každém slově | pořadí schová, ale nechá stopu (koncovka → další jádro 0,2 bitu proti 0,03 až 0,08) nebo srovná jádra naplocho (9 až 34 % proti 45 až 53 %) | pásma se posunula; koncovka → další jádro 0,112 až 0,116 (šifry 0,2), čtyři jádra 70 až 73 % (šifry 9 až 34 %). Na jádrech padá víc než dřív |
+| [kotouče se sedmnácti kusy](EXPERIMENTY.md#vyrobi-rukopis-dva-kotouce-po-sedmnacti-a-pocitadlo-e-m7-treti-davka) | umí nejvýš 867 slov; rukopis 3 290 | oslabeno; rukopis má 1 317 až 1 708 různých slov na 20 000, kotouče umí 867. Rozhodne měření strojů |
+| otočná mřížka pevné velikosti | test periody | přeměřuje se, ze stejného důvodu jako klíč po slovech |
+| [hesla ve zkratce](HYPOTEZY.md#hesla-ve-zkratce) | v jádrech zůstane pořadí hesel (medián 0,047 bitu); píše slova, která v rukopisu nejsou | nepřeměřeno; návaznost jader rukopisu vzrostla z 0,003 na 0,011 až 0,012, šifra má 0,047 |
+| klíč po stránkách nebo arších, který mění význam koncovek nebo jader | H17 | nepřeměřeno |
 
 Ze 74 strojů v `docs/hypotezy_agenti/mechanismus.md` nevyrobí celý rukopis žádný.
 

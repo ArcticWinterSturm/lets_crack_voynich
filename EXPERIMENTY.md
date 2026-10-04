@@ -1017,6 +1017,31 @@ Zkratka hesla (M2) čeká malou stálou množinu slov, která se neshlukují, i 
 
 **Soubory:** `scripts/todo_mechanism.py t2`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T2), FAKTA oddíl L
 
+### Je slovo slabika, když se slitá slova rozdělí?
+„Slovo je slabika“ se odložilo, protože slabiky mají malý uzavřený slovník a rukopis velký otevřený (C2). To se měřilo na textu, jak je psán. Po rozdělení slitých slov má rukopis polovinu až třetinu slovníku, takže se totéž změřilo znovu: jazyk B ve čtyřech korpusech proti proudu slabik 40 textů v latince (dělení u samohlásek, slabiky za sebou bez mezer) a proti slovům týchž textů. Vždy prvních 20 000 jednotek.
+
+**Výsledek:** **slabika to není, ale z jiného důvodu než dřív.** Velikostí slovníku rozdělený rukopis mezi slabiky patří. Nepatří tam pořadím a tím, jak slovník roste.
+
+| míra | rukopis, jak je psán | opatrně rozdělený | volně rozdělený | slabiky (nejméně / medián / nejvíc) | slova (nejméně / medián / nejvíc) |
+|---|---|---|---|---|---|
+| různých jednotek v 10 000 | 1 807 | 995 | 834 | 545 / 813 / 1 362 | 1 149 / 2 050 / 3 455 |
+| z nich jednou | 65 % | 62 % | 55 % | 26 / 35 / 47 % | 44 / 59 / 70 % |
+| jednou ze všech jednotek | 11,8 % | 6,2 % | 4,5 % | 1,6 / 2,9 / 5,7 % | 5,1 / 12,3 / 22,4 % |
+| růst slovníku z 10 000 na 20 000 | 1,82krát | 1,72krát | 1,58krát | 1,23 / 1,30 / 1,47krát | 1,33 / 1,57 / 1,82krát |
+| entropie jednotky (bity) | 8,91 | 7,50 | 7,38 | 7,38 / 7,86 / 8,69 | 7,83 / 8,96 / 10,51 |
+| deset nejčastějších | 22 % | 32 % | 31 % | 17 / 24 / 29 % | 13 / 25 / 35 % |
+| délka jednotky | 4,48 | 3,70 | 3,55 | 2,31 / 2,54 / 2,99 | 3,83 / 4,40 / 6,00 |
+| opakované dvojice proti zamíchaným | 1,24krát | 1,13krát | 1,15krát | 1,57 / 1,90 / 2,69krát | 1,35 / 1,82 / 4,54krát |
+| co jednotka říká o další (bity) | 0,142 | 0,286 | 0,350 | 0,350 / 0,547 / 0,920 | 0,144 / 0,426 / 0,869 |
+
+- **Co se mezi slabiky vešlo:** počet různých jednotek, entropie a u volného řezu i podíl jednotek psaných jednou ze všech.
+- **Co se nevešlo:** podíl různých jednotek psaných jednou (55 až 62 % proti nejvýš 47 %), růst slovníku (1,58 až 1,72krát proti nejvýš 1,47krát) a opakované dvojice (1,13 až 1,15krát proti nejméně 1,57krát).
+- **Pořadí je slabší než u slabik i u slov.** Dvojice sousedů se v rukopisu opakují míň než ve kterémkoli ze 40 textů, ať se čtou po slabikách, nebo po slovech.
+
+Rozdělený rukopis je tedy směs: slovník velký jako slabiky, otevřený jako slova, pořadí slabší než obojí. Výhrada: část slov psaných jednou jsou zbylá slití a šum (A20), takže otevřenost slovníku je zčásti věc přepisu a mezer. Dělení na slabiky je hrubé (jen podle samohlásek, bez pravidel jazyka).
+
+**Soubory:** `scripts/syllable_units.py`, `data/syllable_units_run.txt`, FAKTA C10
+
 ## 9. A a B, písaři, arch
 
 ### Jsou A a B dva jazyky?

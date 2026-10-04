@@ -59,6 +59,7 @@ Stav: ✔ drží · ⚠ drží s výhradou · ✖ staženo ([oddíl N](#n-stazen
 | C7 ✔ | Hapaxy jsou delší a pro pravidla písma méně pravděpodobné | 6,0 vs 4,9 glyfu; část krátkých hapaxů jsou zlomky se vzácnými glyfy (šum přepisu) | `gen_a.py`, log |
 | C9 ✔ | Bohatost slovníku v malém okně leží v pásmu skutečných textů; [lidé píšící nesmysly](../EXPERIMENTY.md#je-text-moc-nebo-malo-nahodny-lide-pisici-nesmysly) jsou rozházení kolem | okna 150 slov, podíl různých slov: Voynich 0,57–0,72; 481 textů 0,57–0,82 (medián 0,67); 36 lidí 0,47–0,98 (medián 0,81), v pásmu textů 16 z nich; opakované dvojice Voynich 0,03–0,07, texty medián 0,07 | `human_randomness.py`; `gen_a` 0,71, zamíchaný B 0,72 |
 | C8 ✔ | Výsledky nezávisí na slučování variant ani na nejistých mezerách | surové EVA: zisk slova B 0,001, A 0,002; jen jisté mezery: `qo` po `-y` ×3,88 | log „Robustnost“ |
+| C10 | Po rozdělení slitých slov má rukopis slovník velký jako slabiky, otevřený jako slova a pořadí slabší než obojí | jazyk B, prvních 20 000 slov, opatrný / volný řez proti slabikám 40 textů (nejméně až nejvíc): různých v 10 000 995 / 834 (545–1 362); z nich jednou 62 / 55 % (26–47 %); růst slovníku na 20 000 1,72 / 1,58krát (1,23–1,47); opakované dvojice 1,13 / 1,15krát (1,57–2,69; slova 1,35–4,54) | `syllable_units.py` |
 
 ## D. Hranice slov
 
