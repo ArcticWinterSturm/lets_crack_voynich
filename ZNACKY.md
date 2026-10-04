@@ -110,6 +110,7 @@ V tomhle pořadí:
 
 ## Deník
 
+- **4. 10. 2026, v noci.** Tip RemoteFox: písař si na začátku řádku vymyslí náhodný znak a od něj šifruje dál. První půlka drží (znak nic nepředpoví, 1,5 bitu volných). Druhá ne: slovo za znakem na něj nenavazuje jako na konec slova (po `-y` začíná další slovo na `q` ve 28 %, po znaku navíc `y` nikdy). Nové pozorování: řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe.
 - **4. 10. 2026, později večer.** Znak navíc není ani „konec slova, které tam není“: uvnitř řádku stojí před stejnými začátky slov jiné konce (`n`, `l`, `r`), které se jako znak navíc neobjeví nikdy. Zbývá oddělit skutečné znaky navíc od obyčejných slov na `to-`, `so-`, `ta-` a podívat se na odstavec a na f49v zblízka.
 - **4. 10. 2026, večer.** První krok hotový: řada z oddělených znaků není ([zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), A23). Znak navíc jde za prvním znakem slova, před kterým stojí (0,447 bitu). Domněnka „sloupec na f49v je znak řádku psaný zvlášť“ tím zeslábla. Kroky přepsané: další je otázka, jestli je znak navíc šev prvního slova.
 - **4. 10. 2026.** Spis založen. Shromážděno, co je rozepsané ve čtyřech dokumentech a deseti zápisech pokusů. Nový úhel: znak navíc na začátku řádku jde oddělit (A21), staré testy řady ho míchaly s obyčejnými začátky slov. Test T6 ověřen ve skriptu: bral první znak každého řádku.

@@ -647,6 +647,10 @@ Staré testy řady značek (T5, T6) braly první znak každého řádku, ale zna
 
 **Konec slova, které tam není, to taky není.** Uvnitř řádku stojí před slovy na `ch` slovo končící na `y` (29 %), `n` (24 %), `l` (20 %) nebo `r` (18 %); před slovy na `o` na `y` (35 %), `n` (23 %), `r` (19 %). Znak navíc je před `ch` `y` nebo `d` a před `o` `s` nebo `t`; `n`, `l` a `r` jako znak navíc nestojí nikdy. Znak navíc tedy není levá půlka švu.
 
+**Náhodný znak, od kterého se pak píše dál jako od konce slova, to taky není** (tip RemoteFox). Kdyby znak navíc hrál roli konce předchozího slova, začínalo by slovo za ním tak, jak uvnitř řádku začínají slova po stejném znaku. Nezačíná: po slově na `-y` začíná další slovo na `q` ve 28 % a na `ch` ve 13 %; po znaku navíc `y` na `ch` v 58 %, na `sh` ve 24 % a na `q` nikdy. Rozdíl rozdělení je 0,66 u `y`, 0,72 u `d` a 0,51 u `s` (0 = stejné, 1 = nic společného) a není menší než proti jakémukoli slovu. Náhodná volba znaku s tím v rozporu není; v rozporu je jen to, že by se na něj slovo navazovalo švem.
+
+**Čím řádek začíná.** První slovo bez znaku navíc začíná na `ch` v 6 % (uvnitř řádku 18 %) a na `a` v 1 % (6 %), zato na `y` ve 14 % (4 %), na `d` v 16 % (9 %) a na `s` v 10 % (3 %). Řádek tedy holým `ch`, `sh` nebo `a` skoro nezačíná; takové slovo dostane znak před sebe.
+
 **Kolik z něj je určené.** Znak navíc nese 2,16 bitu. Začátek slova za ním z toho vezme asi 0,45, začátek slova a ruka dohromady asi 0,6. Zbývá kolem 1,6 bitu na označený řádek, které nevysvětluje slovo za ním, ruka, druh stránky, znak o řádek výš ani znak před odstavcem.
 
 Znak navíc tedy není značka s vlastním pořadím, není to obdoba švu a není to ani tvar, který by slovo za ním jednoznačně určovalo. Má oblibu podle slova a jinak je volný. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.

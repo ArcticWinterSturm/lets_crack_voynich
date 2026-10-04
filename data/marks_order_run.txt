@@ -55,3 +55,13 @@ what the extra glyph of a line goes with (801 lines)
   o                     y 35%  n 23%  r 19%  l 14%  s 4%  d 1%   (6551 pairs)
   sh                    y 26%  n 23%  r 22%  l 21%  s 3%  o 2%   (2827 pairs)
   a                     r 48%  s 16%  n 14%  l 9%  y 6%  o 3%   (1755 pairs)
+
+  how a word begins (ch sh o q d a y s); the last number is half the sum of the differences from the row above
+  any word inside the line           18%   9%  22%  16%   9%   6%   4%   3%
+  first word without an extra glyph   6%   7%  20%  19%  16%   1%  14%  10%   0.29
+  after a word ending in y           13%   6%  19%  28%  10%   1%   3%   3%
+  after the extra glyph y            58%  24%   5%   0%   6%   4%   0%   1%   0.66
+  after a word ending in d           14%   8%  19%  20%   5%  10%  10%   2%
+  after the extra glyph d            52%  42%   2%   0%   0%   1%   2%   0%   0.72
+  after a word ending in s           16%   9%  25%   3%   3%  29%   6%   2%
+  after the extra glyph s            12%  10%  74%   0%   0%   1%   1%   0%   0.51

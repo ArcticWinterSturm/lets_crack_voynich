@@ -25,7 +25,9 @@ Then the glyph in front of the paragraph against the glyph of the first marked l
 extra glyph of a line goes with instead: the first glyph of the word behind it, the hand, the kind of page, the
 length of the line (bits against the same glyphs shuffled), with the table of the glyph by the beginning of the word.
 And whether the extra glyph is the end of a word that is not there: before the same beginnings, the last glyph
-of the word before inside the line.
+of the word before inside the line; and the other way round (a glyph drawn at random that the first word then
+follows as it follows the end of a word): how the word begins after the extra glyph, after a word ending in the
+same glyph inside the line, and at the start of a line without an extra glyph.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/marks_order.py > marks_order_run.txt
 """
@@ -241,6 +243,39 @@ def goes_with(rng: random.Random) -> None:
         ends = Counter({glyph: n for (s, glyph), n in before.items() if s == start})
         whole = sum(ends.values())
         print(f"  {start:<22}" + "  ".join(f"{glyph} {n / whole:.0%}" for glyph, n in ends.most_common(6)) + f"   ({whole} pairs)")
+
+    after: dict[str, Counter] = {}
+    marked: dict[str, Counter] = {}
+    bare, anywhere = Counter(), Counter()
+    for line in lines.values():
+        for a, b in zip(line, line[1:]):
+            after.setdefault(GLYPHS.findall(a.written)[-1], Counter())[GLYPHS.match(b.written).group()] += 1
+            anywhere[GLYPHS.match(b.written).group()] += 1
+        first = line[0]
+        if first.opens:
+            continue
+
+        if first.letter.startswith("L:"):
+            marked.setdefault(first.letter[2:], Counter())[GLYPHS.match(first.stem).group()] += 1
+        else:
+            bare[GLYPHS.match(first.written).group()] += 1
+    shown = ("ch", "sh", "o", "q", "d", "a", "y", "s")
+    print("\n  how a word begins (" + " ".join(shown) + "); the last number is half the sum of the differences from the row above")
+    print(f"  {'any word inside the line':<34}" + shares(anywhere, shown))
+    print(f"  {'first word without an extra glyph':<34}" + shares(bare, shown) + f"   {apart(bare, anywhere):.2f}")
+    for glyph in "yds":
+        print(f"  {'after a word ending in ' + glyph:<34}" + shares(after[glyph], shown))
+        print(f"  {'after the extra glyph ' + glyph:<34}" + shares(marked[glyph], shown) + f"   {apart(marked[glyph], after[glyph]):.2f}")
+
+
+def shares(seen: Counter, keys: tuple[str, ...]) -> str:
+    whole = sum(seen.values())
+    return " ".join(f"{seen[key] / whole:>4.0%}" for key in keys)
+
+
+def apart(a: Counter, b: Counter) -> float:
+    whole_a, whole_b = sum(a.values()), sum(b.values())
+    return sum(abs(a[key] / whole_a - b[key] / whole_b) for key in set(a) | set(b)) / 2
 
 
 if __name__ == "__main__":

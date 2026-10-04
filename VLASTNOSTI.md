@@ -72,9 +72,11 @@ Každé měření má stejné dvě pojistky. Nejdřív se pustí na textech, kde
 - **Nevyhýbá se znaku o řádek výš.** Stejný znak pod sebou stojí ve 29 % dvojic, tolik co náhodou.
 - **Není to šev.** Uvnitř řádku končí slovo před `ch` na `y`, `n`, `l` nebo `r`. Jako znak navíc `n`, `l` a `r` nestojí nikdy.
 - **Má oblibu podle slova za sebou, ale není jím určený.** Před `ch` bývá `y` (40 %) nebo `d` (33 %), před `o` bývá `s` (58 %), před `a` bývá `t` (57 %). Znak nese 2,16 bitu a začátek slova z toho vysvětlí 0,45; s rukou asi 0,6. Zbylých 1,6 bitu nevysvětluje nic, co jsme měřili.
+- **Slovo za ním na něj nenavazuje jako na konec slova.** Po slově na `-y` začíná další slovo často na `q` (28 %); po znaku navíc `y` na `q` nikdy a na `ch` v 58 %.
+- **Řádek skoro nezačíná holým `ch`, `sh` nebo `a`.** První slovo bez znaku navíc začíná na `ch` v 6 %, uvnitř řádku 18 %. Slovo s takovým začátkem dostane na začátku řádku znak před sebe.
 - **Stojí jen na začátku řádku,** tedy přesně tam, kde se vazba mezi slovy přetrhne.
 
-Co z toho plyne, je výklad, ne měření. Jazyk o koncích řádků neví, takže věc vázaná na začátek řádku patří k psaní na stránku, ne k větě. Značka nastavení, která by se s řádkem posouvala, to není. Zůstávají dvě možnosti, mezi kterými měření zatím nerozhodlo: buď je to ozdoba nebo zvyk písaře, kterou si volí volně a jen s oblibou podle slova, nebo krátká jednotka textu (jednoznakové slovo), která se na začátku řádku lepí k prvnímu slovu.
+Co z toho plyne, je výklad, ne měření. Jazyk o koncích řádků neví, takže věc vázaná na začátek řádku patří k psaní na stránku, ne k větě. Značka nastavení, která by se s řádkem posouvala, to není. Zůstávají tři možnosti, mezi kterými měření zatím nerozhodlo: ozdoba nebo zvyk písaře; krátká jednotka textu (jednoznakové slovo), která se na začátku řádku lepí k prvnímu slovu; nebo znak zvolený náhodně, kterým písař řádek začne, když by jinak začínal na `ch`, `sh` nebo `a`. Ta třetí sedí na čísla nejlíp: vysvětlí, proč znak nic nepředpoví, proč netvoří řadu a proč stojí jen před některými začátky slov.
 
 **[Začátek řádku se vyhýbá začátku řádku nad sebou](EXPERIMENTY.md#opisoval-pisar-z-radku-nad-sebou).** Stejným znakem pod sebou řádky skoro nezačínají (v A 5,5 % místo 14 %), po řádku na `o` často přijde řádek na `q`. Platí to jen o jeden řádek; ob řádek už nic. Týká se to prvních znaků všech řádků, tedy hlavně obyčejných začátků slov; u znaků přidaných navíc vyhýbání není (A23). (E12)
 
