@@ -4,12 +4,13 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 4. 10. 2026 v noci: běží jedna věc. Subagent stahuje ukázky indických písem 14. a 15. století a srovnává je očima se znaky rukopisu (`docs/pozorovani/sanskrt_pismo.md`). Měření strojů je hotové.
+Stav k 4. 10. 2026 v noci: nic neběží.
 
 Hotové věci jsou hned níž.
 
 ## 4. 10. 2026
 
+- **Indická písma proti znakům rukopisu, očima: předloha mezi nimi není.** Patnáct písem v tabulkách a třináct listů (tři přesně z doby rukopisu: 1407, 1408 a asi 1465), prohlédnuto znak po znaku. Shoda ve stavbě u víc znaků naráz není u žádného; jen osm slabých podob u nejjednodušších tvarů (kroužek, devítka, osmička, vlnka), rozházených mezi šest písem. Vysoké znaky se dvěma smyčkami a lavice `ch` nemají protějšek nikde. Stavba písma mluví proti ještě víc: linka nad znaky, značky nad a pod, spřežky pod sebou, přes 45 znaků proti 20 až 25, text psaný souvisle. O jazyku pod písmem to neříká nic; to řeší měření výš. Je to čtení očima, ne měření. Dokument s obrázky: [sanskrt a indická písma](docs/pozorovani/sanskrt_pismo.md).
 - **Stroje proti čtyřem tabulkám: nesedí nic, a nejblíž je postup bez obsahu.** Doběhlo všech 822 běhů (68 strojů a šifer, pět kontrol). Šifry nad skutečným textem mají v rozsahu rukopisu nejvýš 20 měr z 36 a medián 9 až 10; návod pro písaře 25 až 30 (běžel třikrát a jeho tabulky jsou odečtené z rukopisu, takže část náskoku má z konstrukce). Skoro všechny stroje padají na švu ve všech jeho podobách, na slovech psaných jednou a na oblibě koncovek. Proti rozdělenému textu je kontrola se zamíchanými písmeny (17 až 18) před všemi šiframi. Kotouče po sedmnácti a šifry v pořadí řeči, které po rozdělení slitých slov čekaly na tohle měření, vyloučené zůstávají (7 až 15 měr). Výsledky po strojích: [výsledky strojů](docs/system/vysledky_stroju.md); zápis: [EXPERIMENTY](EXPERIMENTY.md#sedi-nektery-stroj-na-nekterou-ze-ctyr-podob-rukopisu-system-mereni).
 - **Popisky: podezření na klíč podle stránky je teď zvýrazněné a má plán.** Stejné slovo stojí jako popisek na různých stránkách u úplně jiných věcí (55 z 85 slov, která jsou popiskem víckrát). Dosud jsme to četli jen jako „nejsou to jména“. Námět RemoteFox: může to být i šifra, která stejné věci dává na každé stránce jiný zápis. Rozepsáno ve [Vlastnostech šifry](SIFRA.md#popisky) se třemi čteními a tím, co mezi nimi rozhodne; kroky jsou v [TODO](TODO.md#ted) jako bod 3. Změřené to zatím není.
 - **Mezera nestojí až před jádrem dalšího slova.** Začátek slova (`q`, `o`, `d`, `y`, `s`) je s vlastním jádrem svázaný 0,57 až 0,58 bitu, s koncovkou slova před sebou 0,04 až 0,12. Patří tedy ke svému slovu; šev je skutečný, ale proti vazbám uvnitř slova malý. Zápis: [EXPERIMENTY](EXPERIMENTY.md#je-skutecna-mezera-az-pred-jadrem-dalsiho-slova), FAKTA D19.
