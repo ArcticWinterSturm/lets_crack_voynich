@@ -1,0 +1,159 @@
+3915 lines of the text of paragraphs with at least two words and a readable last word
+
+
+WORDS: count at the end of a line / before a drawing / elsewhere
+  ly: 152 words at the end, 64 different: oly 39/7/10, daly 13/1/12, aly 9/0/9, ly 8/2/2, okaly 6/1/9, qoly 5/0/1, loly 4/0/1, choly 3/1/8, chealy 3/0/0, qokaly 3/3/11, olaly 2/0/1, doly 2/0/1, opoly 2/0/0, chdaly 2/1/0, otaly 2/0/7, koly 1/0/0, ctholy 1/0/3, ckholy 1/0/0
+  ry: 122 words at the end, 54 different: ary 16/1/1, dary 11/1/4, ry 9/0/2, ory 9/0/6, chory 7/2/2, okary 5/0/2, chary 4/0/1, shory 4/0/1, sary 4/1/1, opary 3/0/0, cthory 2/0/0, dory 2/0/2, kary 2/0/2, otary 2/0/3, sairy 2/0/1, dairy 2/0/0, shodary 1/0/0, okorory 1/0/0
+  m: 621 words at the end, 245 different: am 57/2/14, dam 54/6/22, otam 28/0/17, qokam 21/0/4, okam 20/0/8, om 14/0/6, ram 12/0/0, cham 11/0/7, oram 9/0/0, alam 9/0/1, sam 8/0/1, olkam 8/0/3, qotam 8/0/3, ytam 7/0/5, aram 6/0/2, dom 6/1/0, chdam 6/0/4, chom 5/0/7
+  words in ly, ry that stand elsewhere 5 times and more, per 1000 at the end / elsewhere: oly 10.0/0.35, daly 3.3/0.42, ory 2.3/0.21, aly 2.3/0.32, okaly 1.5/0.32, choly 0.8/0.28, qokaly 0.8/0.39, otaly 0.5/0.25
+  of the words at the end of a line: stand nowhere else / written once in the text (z against the words shuffled inside the line)
+    ly, ry     274 words   31.4% (-0.7)   27.0% (-1.5)
+    m          621 words   41.9% (+3.4)   25.3% (-0.2)
+    other     3020 words   22.6% (+18.9)   20.5% (+16.3)
+  lines (the word in ly, ry in brackets; / is a break by a drawing):
+    margin               f1r.7 (hand 1): odar shol cphoy oydar sh s cfhoaiin [shodary]
+    margin               f3v.1 (hand 1): koaiin cphor qotoy sha ckhol ykoaiin s [oly]
+    before a drawing     f4v.2 (hand 1): ol chey chy cthy shkchor sheo [cheory] / choldy
+    margin               f6r.9 (hand 1): dar sheol skaiiodar otaiin [chory]
+    before a drawing     f8v.3 (hand 1): qody cheal sy / [chory] / chear shol chaiin shaiin dolas
+    before a drawing     f9r.1 (hand 1): tydlo choly cthor orchey s shy odaiin [sary] / shor cthy
+    margin               f9v.8 (hand 1): soiin daiin qokcho rokyd / [daly]
+    before a drawing     f13r.9 (hand 1): oldy shey chol doiin [ykoly] / okchal daldy
+    end of a paragraph   f20v.11 (hand 1): okoiin chey [chory]
+    end of a paragraph   f23r.11 (hand 1): ykyka [dalory]
+    end of a paragraph   f23v.5 (hand 1): dor chear shor dol [oaldary]
+    end of a paragraph   f24r.20 (hand 1): sam [chorly]
+
+
+WHERE: words per 1000, last word of a line / the words before it (z of the last word against the words shuffled inside the line); groups of at least 40 lines
+  hand -      45 lines   ly, ry:   66.7 /   2.4 ( +4.3)   m:  155.6 /   2.4 ( +8.8)
+  hand 1    1377 lines   ly, ry:   46.5 /  10.8 (+11.0)   m:  105.3 /  15.5 (+19.5)
+  hand 2    1174 lines   ly, ry:   97.1 /   7.6 (+20.3)   m:  138.0 /   4.7 (+31.7)
+  hand 3    1141 lines   ly, ry:   70.1 /   9.9 (+14.6)   m:  239.3 /   7.4 (+44.9)
+  hand 4      90 lines   ly, ry:   55.6 /  10.0 ( +3.3)   m:  177.8 /  14.9 ( +7.3)
+  hand 5      88 lines   ly, ry:   90.9 /  22.2 ( +5.0)   m:  204.5 /   8.3 (+10.0)
+  page A      49 lines   ly, ry:   40.8 /   9.3 ( +1.6)   m:  122.4 /  13.9 ( +5.3)
+  page B     719 lines   ly, ry:  125.2 /   6.9 (+20.6)   m:   79.3 /   0.2 (+19.3)
+  page C      98 lines   ly, ry:   81.6 /   3.8 ( +5.0)   m:  265.3 /   9.5 (+11.4)
+  page H    1508 lines   ly, ry:   45.1 /  10.6 (+10.1)   m:  130.0 /  15.4 (+27.3)
+  page P     205 lines   ly, ry:   73.2 /  11.7 ( +5.0)   m:  141.5 /  11.7 (+12.0)
+  page S    1119 lines   ly, ry:   68.8 /   9.9 (+16.1)   m:  238.6 /   7.5 (+45.3)
+  page T     217 lines   ly, ry:   64.5 /  10.6 ( +5.5)   m:  184.3 /   5.5 (+17.6)
+  language -      85 lines   ly, ry:   58.8 /   9.7 ( +3.4)   m:  200.0 /  12.1 ( +8.0)
+  language A    1454 lines   ly, ry:   50.2 /  16.0 ( +8.8)   m:  114.9 /  16.7 (+21.0)
+  language B    2376 lines   ly, ry:   82.5 /   6.7 (+30.2)   m:  183.9 /   5.3 (+53.5)
+
+
+STOPS: words per 1000 at the margin / at the end of a paragraph / before a drawing / elsewhere
+  z of the two ends against the words shuffled inside the line, of the other two against the words before the last shuffled among themselves
+  hands 123: places 3042 / 650 / 629 / 26901
+    ly, ry    71.3 (+23.5) /   63.1 ( +8.9) /   52.5 (+10.8) /    8.4 (-10.8)
+    m        171.6 (+52.9) /   89.2 (+13.6) /   27.0 ( +3.2) /    8.5 ( -3.2)
+  hands 1: places 1168 / 209 / 455 / 7824
+    ly, ry    44.5 ( +7.0) /   57.4 ( +4.7) /   39.6 ( +5.8) /    9.1 ( -5.8)
+    m        103.6 (+19.4) /  114.8 ( +7.1) /   26.4 ( +2.6) /   14.8 ( -2.6)
+  hands 2: places 1020 / 154 / 152 / 9062
+    ly, ry   106.9 (+21.4) /   32.5 ( +2.1) /   98.7 ( +8.0) /    6.1 ( -8.0)
+    m        150.0 (+42.1) /   58.4 ( +5.8) /   32.9 ( +1.1) /    4.2 ( -1.1)
+  hands 3: places 854 / 287 / 22 / 10015
+    ly, ry    65.6 (+10.5) /   83.6 ( +9.0) /    0.0 ( -0.6) /    9.9 ( +0.6)
+    m        290.4 (+45.1) /   87.1 ( +8.7) /    0.0 ( +0.0) /    7.4 ( +0.0)
+
+
+LENGTH: glyphs of the line over the median of the lines of its page; lines not broken by a drawing
+  lines that close a paragraph: 636, mean 0.64, under 0.85 of the median 85%
+  lines that end at the margin, by the last word (z against the kinds dealt again among the lines of the page, and one deviation of that null):
+             lines            whole line              under 0.85        without the last      glyphs of the last
+    ly, ry     199  0.99 ( -1.2, ±0.011)    0.13 ( +0.6, ±0.018)    0.87 ( -1.5, ±0.011)    4.17 ( +0.6, ±0.102)
+    m          467  1.00 ( +1.2, ±0.005)    0.07 ( -0.5, ±0.010)    0.90 ( +0.9, ±0.005)    4.30 ( +1.0, ±0.062)
+    other     2012  1.01 ( -0.1, ±0.002)    0.11 ( +0.1, ±0.003)    0.88 ( +0.3, ±0.002)    4.11 ( -1.2, ±0.017)
+
+
+BEFORE: the word in front of the last word
+  ly, ry: 272 lines; in front most often (share there / in front of the other last words): daiin 1.8%/3.3%, aiin 1.8%/2.0%, or 1.8%/0.8%, qokar 1.8%/0.4%, ar 1.5%/1.2%, ol 1.5%/1.3%, dar 1.5%/0.9%, chedy 1.5%/1.9%
+    last glyph of the word in front: chi-square 8.3, dealt again 7.8 ± 4.1 (z +0.1); control with a word in l in front of 20% of the lines: z +11.2
+    the word in front is the same word without y (ol oly): 4 lines, dealt again 2.0 ± 1.2
+  m: 608 lines; in front most often (share there / in front of the other last words): daiin 3.3%/3.2%, aiin 3.1%/1.8%, ar 2.6%/1.0%, chedy 2.1%/1.9%, dar 1.3%/0.9%, al 1.3%/0.5%, ol 1.2%/1.4%, otar 1.0%/0.6%
+    last glyph of the word in front: chi-square 29.9, dealt again 10.4 ± 4.4 (z +4.4); control with a word in l in front of 20% of the lines: z +21.4
+
+
+ADDED: is y added to a word in l or r? cleaned corpus, free variants merged, lines of at least six words that do not open a paragraph
+  words per 1000 by the end of the word, last / before the last / inside (z of the last place against the words shuffled inside the line)
+
+  hands 123: 2513 lines
+    al                      64.5 /   57.7 /   52.3   (  +2.4)
+    ar                      52.1 /   86.7 /   68.2   (  -3.3)
+    ol                      45.0 /   86.0 /  105.3   (  -9.6)
+    or                      30.6 /   48.5 /   62.2   (  -7.4)
+    aly                     13.9 /    4.8 /    3.6   (  +6.4)
+    ary                     13.9 /    1.6 /    0.9   ( +13.3)
+    oly                     19.5 /    3.2 /    1.9   ( +14.3)
+    ory                      8.8 /    1.2 /    0.6   (  +8.9)
+    l or r after a or o    192.2 /  278.9 /  288.1   ( -11.5)
+    the same with y         56.1 /   10.7 /    7.1   ( +19.5)
+    both                   248.3 /  289.7 /  295.2   (  -5.8)
+    families X, Xy over the stems:
+    the manuscript: chi-square 224 over 43 stems
+    shuffled inside the line: 48 ± 10; the manuscript stands +17.0 deviations from it
+    y planted (added to 24% of the last words in l or r): 50 ± 10; the manuscript stands +17.3 deviations from it
+    other words planted (6.6% of the last words replaced by a real last word in ly, ry): 83 ± 18; the manuscript stands +7.9 deviations from it
+
+  hands 1: 797 lines
+    al                      62.7 /   35.1 /   23.0   (  +5.9)
+    ar                      60.2 /   47.7 /   32.7   (  +3.6)
+    ol                      46.4 /  138.0 /  176.8   (  -9.0)
+    or                      27.6 /   96.6 /  118.3   (  -7.7)
+    aly                      1.3 /    0.0 /    1.8   (  -0.3)
+    ary                      8.8 /    1.3 /    0.8   (  +4.9)
+    oly                      8.8 /    3.8 /    3.1   (  +2.2)
+    ory                     11.3 /    3.8 /    1.4   (  +4.4)
+    l or r after a or o    197.0 /  317.4 /  350.8   (  -7.8)
+    the same with y         30.1 /    8.8 /    7.1   (  +6.2)
+    both                   227.1 /  326.2 /  357.9   (  -6.8)
+    families X, Xy over the stems:
+    the manuscript: chi-square 169 over 20 stems
+    shuffled inside the line: 23 ± 8; the manuscript stands +18.3 deviations from it
+    y planted (added to 14% of the last words in l or r): 22 ± 7; the manuscript stands +20.2 deviations from it
+    other words planted (3.4% of the last words replaced by a real last word in ly, ry): 25 ± 7; the manuscript stands +19.3 deviations from it
+
+  hands 2: 916 lines
+    al                      52.4 /   61.1 /   55.8   (  -0.5)
+    ar                      45.9 /   99.3 /   79.3   (  -4.0)
+    ol                      62.2 /   66.6 /   94.5   (  -3.0)
+    or                      39.3 /   33.8 /   43.9   (  -0.3)
+    aly                     16.4 /    4.4 /    3.2   (  +5.4)
+    ary                     17.5 /    2.2 /    0.7   (  +8.1)
+    oly                     38.2 /    4.4 /    1.6   ( +12.3)
+    ory                      9.8 /    0.0 /    0.3   (  +7.3)
+    l or r after a or o    199.8 /  260.9 /  273.5   (  -4.2)
+    the same with y         81.9 /   10.9 /    5.8   ( +15.9)
+    both                   281.7 /  271.8 /  279.3   (  +0.7)
+    families X, Xy over the stems:
+    the manuscript: chi-square 62 over 20 stems
+    shuffled inside the line: 21 ± 8; the manuscript stands +5.1 deviations from it
+    y planted (added to 30% of the last words in l or r): 18 ± 8; the manuscript stands +5.8 deviations from it
+    other words planted (9.5% of the last words replaced by a real last word in ly, ry): 52 ± 17; the manuscript stands +0.6 deviations from it
+
+  hands 3: 800 lines
+    al                      80.0 /   76.2 /   71.3   (  +0.8)
+    ar                      51.2 /  111.2 /   84.3   (  -3.1)
+    ol                      23.8 /   56.2 /   61.2   (  -3.9)
+    or                      23.8 /   17.5 /   37.9   (  -2.0)
+    aly                     23.8 /   10.0 /    5.5   (  +5.0)
+    ary                     15.0 /    1.2 /    1.1   (  +6.7)
+    oly                      8.8 /    1.2 /    1.4   (  +4.5)
+    ory                      5.0 /    0.0 /    0.5   (  +4.9)
+    l or r after a or o    178.8 /  261.2 /  254.7   (  -4.5)
+    the same with y         52.5 /   12.5 /    8.4   ( +10.1)
+    both                   231.2 /  273.8 /  263.1   (  -2.0)
+    families X, Xy over the stems:
+    the manuscript: chi-square 35 over 17 stems
+    shuffled inside the line: 18 ± 7; the manuscript stands +2.5 deviations from it
+    y planted (added to 24% of the last words in l or r): 18 ± 6; the manuscript stands +2.8 deviations from it
+    other words planted (6.4% of the last words replaced by a real last word in ly, ry): 26 ± 10; the manuscript stands +0.9 deviations from it
+
+
+NEXT: the first word of the next line of the page, by the last word of this line (share ± one deviation)
+  ly, ry     255 lines   begins with y 14.9% ± 2.2%   has an extra glyph taken off 28.2% ± 2.8%
+  m          593 lines   begins with y 19.4% ± 1.6%   has an extra glyph taken off 27.5% ± 1.8%
+  other     2808 lines   begins with y 14.7% ± 0.7%   has an extra glyph taken off 26.8% ± 0.8%

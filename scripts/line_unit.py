@@ -22,13 +22,23 @@ end     The rule of the end of a line, the twin of the rule of the letters in co
         off    the final glyph of a marked tail is taken off (oly -> ol),
         swap   it is replaced by another final glyph (okam -> okal),
         short  an ending of word_parts.ENDINGS is added (the last word was cut short).
-        Every kind fires only when the restored word has no marked tail and stands before the end of lines
-        REST_FLOOR times and more and RATIO times as often as the word as written. Blind hits: the same rule on
-        the word before the last. Control: the changes the rule finds are done the other way round to the word
-        before the last in PLANTED of the lines and the rule must undo them. Then the share of words written
-        once at the end of a line before and after the rule, against the word before the last, against words
-        inside of the same lengths, and against the order shuffled inside the line; "free" is the bound, off or
-        swap with no floor.
+        Every kind fires only when the restored word has no marked tail and stands in the reference REST_FLOOR
+        times and more and RATIO times as often as the word as written. The reference is one for every place
+        the rule is tried at: the words before the last TESTED words of the lines (review of 5 Oct 2026,
+        finding 2.2: with a reference of its own the word before the last was blocked by the oly and okam of
+        the ends of lines). Blind hits: the same rule on the word before the last and on the third from the end.
+        Off and swap can fire only on a word with a marked tail, and the tails are picked as commoner at the end,
+        so the ratio of hits to blind hits repeats the ratio of the tails (finding 2.1). Printed beside it: how
+        many words have a marked tail at each place, on how many of those the kind fires, and the hits with the
+        tails learned on the other half of the lines.
+        Control (finding 2.3): a text with no habit at the end is made of the same lines, the last word dropped
+        and the rest shuffled inside the line. The habit of the kind is planted on its last word in each share
+        of PLANTED of the lines (y added after l or r; a final r or l turned into m; an ending of
+        word_parts.ENDINGS cut off). The tails are learned again from the planted text and the rule must undo
+        the changes; the share 0 shows what the rule finds where nothing was planted.
+        Then the share of words written once at the end of a line before and after the rule, against the word
+        before the last, against words inside of the same lengths, and against the order shuffled inside the
+        line; "free" is the bound, off or swap with no floor.
         The rule reads the words as transcribed (not merged); words written once are counted with the free
         variants merged, over the whole text of paragraphs. The functions end_tails, marked, inside_words,
         final_glyphs and restored are written to be moved to corpus.py.
@@ -70,7 +80,9 @@ LEAST = 6
 LEAST_END = 4
 SHUFFLES = 60
 DEALS = 200
-PLANTED = 0.1
+PLANTED = (0.0, 0.05, 0.1, 0.2, 0.4)
+TESTED = 3
+HABIT_AFTER = ("l", "r")
 PLANTED_PLACE = (0.1, 0.3, 0.6)
 CORE_FLOOR = 5
 SHOWN = 12
@@ -236,7 +248,7 @@ def show_dependence(name: str, pairs: list[tuple[Seen, Seen]], test, rng: random
 
 def line_end() -> None:
     print(f"\n\nTHE END OF THE LINE: text of paragraphs, all hands, lines of at least {LEAST_END} words, words as transcribed")
-    print(f"a kind fires when the restored word stands before the end of lines {corpus.REST_FLOOR} times and more and {corpus.RATIO} times as often as the word as written")
+    print(f"a kind fires when the restored word stands before the last {TESTED} words of lines {corpus.REST_FLOOR} times and more and {corpus.RATIO} times as often as the word as written")
     for stack in STACKS:
         rng = random.Random(f"end {stack}")
         lines = [line for line in text_lines(stack, False) if len(line.words) >= LEAST_END]
@@ -273,11 +285,12 @@ def marked(word: Word, tails: dict[Word, float]) -> bool:
     return any(tail in tails for tail in tails_of(word))
 
 
-def inside_words(lines: list[list[Word]], at: int = 1) -> Counter:
+def inside_words(lines: list[list[Word]]) -> Counter:
     """
-    How often every word stands in a line anywhere but `at` places from its end (1 = the last word).
+    How often every word stands before the last TESTED words of a line: the one reference for every place the
+    rule is tried at, with none of the tried words in it.
     """
-    return Counter(word for line in lines for word in line[: len(line) - at] + line[len(line) - at + 1 :])
+    return Counter(word for line in lines for word in line[:-TESTED])
 
 
 def restored(word: Word, kind: str, tails: dict[Word, float], inside: Counter, finals: tuple[str, ...]) -> Word | None:
@@ -289,8 +302,8 @@ def restored(word: Word, kind: str, tails: dict[Word, float], inside: Counter, f
         kind: "off" takes the final glyph of a marked tail off, "swap" replaces it, "short" adds an ending.
             "free" is not a rule but a bound: off or swap with no floor, whenever the result is a commoner word.
         tails: The tails of the end of a line (end_tails).
-        inside: The count of every word before the end of lines (inside_words).
-        finals: The glyphs words before the end of lines end with (final_glyphs).
+        inside: The count of every word of the reference (inside_words).
+        finals: The glyphs the words of the reference end with (final_glyphs).
     """
     if kind == "short":
         tried = [word + ending for ending in ENDINGS]
@@ -329,16 +342,17 @@ def show_kind(lines: list[TextLine], words: list[list[Word]], tails: dict[Word, 
     by_hand = " / ".join(f"{share(k in last for k, line in enumerate(lines) if line.hand == hand):.1%}" for hand in HANDS)
     closing = share(k in last for k, line in enumerate(lines) if line.closing)
     print(f"  {kind:<6} last word {len(last):>4} ({len(last) / len(lines):.1%}), before last {len(hits[2]) / len(lines):.1%}, third from end {len(hits[3]) / len(lines):.1%}; hands 1 / 2 / 3 {by_hand}; last line of a paragraph {closing:.1%}")
+    if kind != "short":
+        show_tails(words, tails, kind, hits)
     changes = Counter(change_of(words[k][-1], new) for k, new in last.items())
     print("         changes: " + ", ".join(f"{a or '0'}>{b or '0'} {n}" for (a, b), n in changes.most_common(SHOWN)))
     seen = Counter((words[k][-1], new) for k, new in last.items())
     print("         " + ", ".join(f"{''.join(old)} -> {''.join(new)} {n}" for (old, new), n in seen.most_common(SHOWN)))
-    if changes:
-        show_planted_end(words, tails, kind, changes, rng)
+    show_planted_end(words, kind, rng)
 
 
 def fired(words: list[list[Word]], kind: str, tails: dict[Word, float], at: int) -> dict[int, Word]:
-    inside = inside_words(words, at)
+    inside = inside_words(words)
     finals = final_glyphs(inside)
     out = {}
     for k, line in enumerate(words):
@@ -348,6 +362,27 @@ def fired(words: list[list[Word]], kind: str, tails: dict[Word, float], at: int)
     return out
 
 
+def show_tails(words: list[list[Word]], tails: dict[Word, float], kind: str, hits: dict[int, dict[int, Word]]) -> None:
+    """
+    What the hits owe to the tails: how many words carry a marked tail at each place, on how many of those the
+    kind fires, and the hits when the tails of a line are learned on the other half of the lines.
+    """
+    places = tuple(hits)
+    carried = {at: sum(marked(line[-at], tails) for line in words) for at in places}
+    inside = inside_words(words)
+    finals = final_glyphs(inside)
+    halves = [end_tails(words[k::2]) for k in (0, 1)]
+    crossed = {at: sum(restored(line[-at], kind, halves[1 - k % 2], inside, finals) is not None for k, line in enumerate(words)) for at in places}
+    print(
+        "         last / before last / third from end: a marked tail "
+        + " / ".join(f"{carried[at] / len(words):.1%}" for at in places)
+        + "; of the words with a marked tail the kind fires on "
+        + " / ".join(f"{len(hits[at]) / max(carried[at], 1):.0%}" for at in places)
+        + "; with the tails learned on the other half of the lines "
+        + " / ".join(f"{crossed[at] / len(words):.1%}" for at in places)
+    )
+
+
 def change_of(old: Word, new: Word) -> tuple[str, str]:
     same = 0
     while same < min(len(old), len(new)) and old[same] == new[same]:
@@ -355,38 +390,46 @@ def change_of(old: Word, new: Word) -> tuple[str, str]:
     return "".join(old[same:]), "".join(new[same:])
 
 
-def show_planted_end(words: list[list[Word]], tails: dict[Word, float], kind: str, changes: Counter, rng: random.Random) -> None:
+def show_planted_end(words: list[list[Word]], kind: str, rng: random.Random) -> None:
     """
-    The control: the changes the rule found, done the other way round to the word before the last in PLANTED of
-    the lines; the rule (learned again, with the word before the last as the end) must undo them.
+    The control: the lines without their last word and shuffled inside (no habit at the end), the habit of the
+    kind planted on the new last word in a share of the lines, the tails learned again from that text.
     """
-    planted = [list(line) for line in words]
-    truth = {}
-    pairs, weights = zip(*changes.items())
-    common = inside_words(words, 2)
-    for k, line in enumerate(planted):
-        if rng.random() >= PLANTED:
-            continue
+    for part in PLANTED:
+        planted = [rng.sample(line[:-1], len(line) - 1) for line in words]
+        common = inside_words(planted)
+        truth = {}
+        for k, line in enumerate(planted):
+            new = habit(line[-1], kind)
+            if new and rng.random() < part:
+                truth[k] = line[-1]
+                line[-1] = new
 
-        tail, restored_tail = rng.choices(pairs, weights)[0]
-        word = "".join(line[-2])
-        if not word.endswith(restored_tail) or len(word) <= len(restored_tail):
-            continue
+        tails = end_tails(planted)
+        found = fired(planted, kind, tails, 1)
+        right = sum(found.get(k) == old for k, old in truth.items())
+        usual = [k for k, old in truth.items() if common[old] >= corpus.REST_FLOOR]
+        wrong = sum(k in found and found[k] != old for k, old in truth.items())
+        other = sum(k not in truth for k in found)
+        learned = " ".join(f"{''.join(t)} x{ratio:.1f}" for t, ratio in sorted(tails.items(), key=lambda item: -item[1])[:SHOWN]) or "none"
+        print(
+            f"         control, planted in {part:.0%} of the lines: {len(truth)} last words changed ({len(truth) / len(planted):.1%}); tails learned again: {learned}; "
+            f"the rule fired on {share(k in found for k in truth):.0%}, undone to the same word {right} ({right / max(len(truth), 1):.0%}), "
+            f"of the {len(usual)} that were usual words {sum(found.get(k) == truth[k] for k in usual) / max(len(usual), 1):.0%}; restored to another word {wrong}; hits on unchanged words {other} ({other / (len(planted) - len(truth)):.1%})"
+        )
 
-        new = corpus.glyphs_of(word[: len(word) - len(restored_tail)] + tail, False)
-        if new and new != line[-2] and (kind == "short" or marked(new, tails)):
-            truth[k] = (line[-2], common[line[-2]] >= corpus.REST_FLOOR)
-            line[-2] = new
 
-    found = fired(planted, kind, tails, 2)
-    right = sum(found.get(k) == old for k, (old, _) in truth.items())
-    usual = [k for k, (_, often) in truth.items() if often]
-    wrong = sum(k in found and found[k] != old for k, (old, _) in truth.items())
-    other = sum(k not in truth for k in found)
-    print(
-        f"         control: {len(truth)} words before the last changed the other way; the rule fired on {share(k in found for k in truth):.0%}, undone to the same word {right} ({right / max(len(truth), 1):.0%}), "
-        f"of the {len(usual)} that were usual words {sum(found.get(k) == truth[k][0] for k in usual) / max(len(usual), 1):.0%}; restored to another word {wrong}; hits on unchanged words {other} ({other / (len(words) - len(truth)):.1%})"
-    )
+def habit(word: Word, kind: str) -> Word | None:
+    """
+    The word as the habit of the kind would write it at the end of a line, None when the habit has nothing to change.
+    """
+    if kind == "short":
+        ending = next((e for e in ENDINGS if word[-len(e) :] == e and len(word) > len(e)), None)
+        return word[: -len(ending)] if ending else None
+
+    if word[-1] not in HABIT_AFTER or len(word) < 2:
+        return None
+    return word + ("y",) if kind == "off" else word[:-1] + ("m",)
 
 
 def show_once(stack: str, lines: list[TextLine], words: list[list[Word]], tails: dict[Word, float], rng: random.Random) -> None:

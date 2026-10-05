@@ -1,0 +1,164 @@
+
+
+THE END OF THE LINE: text of paragraphs, all hands, lines of at least 4 words, words as transcribed
+a kind fires when the restored word stands before the last 3 words of lines 5 times and more and 10 times as often as the word as written
+
+written: 3894 lines; tails of the last word against a word before the end: g x28.2 am x20.4 m x17.9 ry x11.9 im x11.7 om x9.8 ly x5.2 an x4.5 ls x4.2 ty x1.9 ky x1.7 d x1.7
+  glued (the careful cut divides it): last 29.0%, last without such a tail 30.1%, before last 17.1%, inside 15.4%
+  off    last word  304 (7.8%), before last 1.6%, third from end 1.6%; hands 1 / 2 / 3 7.5% / 9.4% / 6.3%; last line of a paragraph 5.4%
+         last / before last / third from end: a marked tail 32.8% / 8.7% / 7.5%; of the words with a marked tail the kind fires on 24% / 18% / 21%; with the tails learned on the other half of the lines 6.9% / 1.3% / 1.2%
+         changes: y>0 192, m>0 43, d>0 28, s>0 21, g>0 20
+         oly -> ol 39, ary -> ar 16, om -> o 14, daly -> dal 13, dary -> dar 10, ory -> or 9, aly -> al 9, ols -> ol 8, chom -> cho 6, dom -> do 6, okaly -> okal 6, okary -> okar 5
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 0 (0.0%)
+         control, planted in 5% of the lines: 61 last words changed (1.6%); tails learned again: ry x3.5 ly x2.2; the rule fired on 67%, undone to the same word 41 (67%), of the 43 that were usual words 95%; restored to another word 0; hits on unchanged words 24 (0.6%)
+         control, planted in 10% of the lines: 106 last words changed (2.7%); tails learned again: ry x7.2 ly x2.7; the rule fired on 68%, undone to the same word 72 (68%), of the 76 that were usual words 95%; restored to another word 0; hits on unchanged words 22 (0.6%)
+         control, planted in 20% of the lines: 244 last words changed (6.3%); tails learned again: ry x14.8 ly x5.5; the rule fired on 66%, undone to the same word 160 (66%), of the 167 that were usual words 96%; restored to another word 0; hits on unchanged words 20 (0.5%)
+         control, planted in 40% of the lines: 477 last words changed (12.2%); tails learned again: ry x25.7 ly x10.4; the rule fired on 73%, undone to the same word 348 (73%), of the 361 that were usual words 96%; restored to another word 0; hits on unchanged words 20 (0.6%)
+  swap   last word  388 (10.0%), before last 2.2%, third from end 1.7%; hands 1 / 2 / 3 9.1% / 8.2% / 12.5%; last line of a paragraph 4.9%
+         last / before last / third from end: a marked tail 32.8% / 8.7% / 7.5%; of the words with a marked tail the kind fires on 30% / 25% / 22%; with the tails learned on the other half of the lines 8.9% / 1.6% / 1.2%
+         changes: m>r 148, m>l 128, n>r 21, m>n 18, d>l 14, d>y 13, g>y 11, g>l 10, g>r 9, n>l 3, d>k 3, d>r 3
+         am -> ar 57, otam -> otal 28, qokam -> qokal 20, okam -> okal 20, om -> ol 14, ram -> rar 12, cham -> char 11, dan -> dar 9, sam -> sar 8, qotam -> qotar 8, ytam -> ytar 7, chom -> chol 6
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 0 (0.0%)
+         control, planted in 5% of the lines: 52 last words changed (1.3%); tails learned again: om x4.3 m x2.8 am x2.5 od x1.5; the rule fired on 58%, undone to the same word 13 (25%), of the 35 that were usual words 37%; restored to another word 17; hits on unchanged words 33 (0.9%)
+         control, planted in 10% of the lines: 142 last words changed (3.6%); tails learned again: om x10.1 m x5.5 am x3.2 od x1.8; the rule fired on 70%, undone to the same word 50 (35%), of the 97 that were usual words 52%; restored to another word 49; hits on unchanged words 38 (1.0%)
+         control, planted in 20% of the lines: 235 last words changed (6.0%); tails learned again: om x13.7 m x8.2 am x5.7 od x1.7; the rule fired on 69%, undone to the same word 97 (41%), of the 169 that were usual words 57%; restored to another word 65; hits on unchanged words 35 (1.0%)
+         control, planted in 40% of the lines: 459 last words changed (11.8%); tails learned again: om x28.5 m x13.5 am x6.9 cho x1.9 chy x1.5; the rule fired on 65%, undone to the same word 165 (36%), of the 334 that were usual words 49%; restored to another word 134; hits on unchanged words 11 (0.3%)
+  short  last word   43 (1.1%), before last 1.3%, third from end 1.6%; hands 1 / 2 / 3 2.2% / 0.6% / 0.4%; last line of a paragraph 0.3%
+         changes: 0>aiin 18, 0>y 14, 0>l 4, 0>r 4, 0>edy 2, 0>n 1
+         d -> daiin 12, lched -> lchedy 4, do -> dol 3, yd -> ydaiin 3, od -> odaiin 2, da -> dar 2, chd -> chdy 2, okai -> okain 1, oka -> okal 1, cthd -> cthdy 1, k -> kaiin 1, chcth -> chcthy 1
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 51 (1.3%)
+         control, planted in 5% of the lines: 164 last words changed (4.2%); tails learned again: k x3.8 t x3.6 e x2.5; the rule fired on 68%, undone to the same word 30 (18%), of the 115 that were usual words 26%; restored to another word 82; hits on unchanged words 49 (1.3%)
+         control, planted in 10% of the lines: 338 last words changed (8.7%); tails learned again: ch x27.2 ok x10.3 k x6.4 t x5.6 e x2.9; the rule fired on 70%, undone to the same word 62 (18%), of the 246 that were usual words 25%; restored to another word 174; hits on unchanged words 47 (1.3%)
+         control, planted in 20% of the lines: 667 last words changed (17.1%); tails learned again: ch x46.4 ckh x35.7 ok x20.1 sh x17.7 k x12.8 t x8.6 ot x6.2 e x5.5 cho x2.1 od x1.8; the rule fired on 66%, undone to the same word 103 (15%), of the 483 that were usual words 21%; restored to another word 334; hits on unchanged words 59 (1.8%)
+         control, planted in 40% of the lines: 1392 last words changed (35.7%); tails learned again: ii x197.2 ch x97.1 kch x86.1 ckh x79.3 lk x78.2 tch x70.3 ai x47.6 ok x33.5 i x33.0 k x26.1 sh x23.2 t x17.4; the rule fired on 65%, undone to the same word 251 (18%), of the 1020 that were usual words 25%; restored to another word 658; hits on unchanged words 42 (1.7%)
+  written once: first 17.2%, second 7.6%, inside 7.6%, before last 8.7%, last 19.2%
+    last minus inside +11.6% (z +21.6 against the order shuffled inside the line); words inside of the lengths of the last words 7.6%
+    last words: with a tail of the end of a line 32.8%, written once among them 26.9%, among the others 15.5%
+    words inside: with a tail of the end of a line 6.7%, written once among them 17.5%, among the others 6.9%
+    written once, no tail of the end, last: 405 words, glued 57%, outside the pattern of a word 89%: daictoy ckhyds dlocto ctholdar lchiody ckholsy daiildy daiisol eaiin dolody damo dago
+    written once, no tail of the end, inside: 1199 words, glued 38%, outside the pattern of a word 83%: cthres ase cthiar oydar okchoy otairin ckeo kodshey tshodeesy pydeey lkody dksheey
+    after off    last word: fired 7.8%, written once 19.2% -> 18.1%; before last (blind): fired 1.6%, 8.7% -> 8.5%
+    after swap   last word: fired 10.0%, written once 19.2% -> 18.6%; before last (blind): fired 2.2%, 8.7% -> 8.6%
+    after short  last word: fired 1.1%, written once 19.2% -> 19.2%; before last (blind): fired 1.3%, 8.7% -> 8.6%
+    after all    last word: fired 16.8%, written once 19.2% -> 17.6%; before last (blind): fired 4.4%, 8.7% -> 8.3%
+    after free   last word: fired 22.8%, written once 19.2% -> 15.4%; before last (blind): fired 4.5%, 8.7% -> 8.2%
+
+clean: 3875 lines; tails of the last word against a word before the end: am x20.2 m x17.6 ry x12.4 im x11.6 om x9.5 ly x5.2 ls x4.6 an x4.4 ty x1.8 ky x1.7 d x1.7
+  glued (the careful cut divides it): last 29.4%, last without such a tail 29.8%, before last 17.2%, inside 15.5%
+  off    last word  290 (7.5%), before last 1.6%, third from end 1.5%; hands 1 / 2 / 3 6.7% / 9.3% / 6.3%; last line of a paragraph 5.6%
+         last / before last / third from end: a marked tail 30.8% / 8.6% / 7.5%; of the words with a marked tail the kind fires on 24% / 19% / 21%; with the tails learned on the other half of the lines 6.9% / 1.4% / 1.3%
+         changes: y>0 195, m>0 45, d>0 28, s>0 22
+         oly -> ol 39, ary -> ar 16, om -> o 14, daly -> dal 13, dary -> dar 10, aly -> al 10, ory -> or 9, ols -> ol 8, chom -> cho 6, dom -> do 6, okaly -> okal 6, cheom -> cheo 6
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: cho x2.2 od x1.5; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 8 (0.2%)
+         control, planted in 5% of the lines: 70 last words changed (1.8%); tails learned again: ry x5.4 ly x2.4; the rule fired on 69%, undone to the same word 48 (69%), of the 49 that were usual words 98%; restored to another word 0; hits on unchanged words 24 (0.6%)
+         control, planted in 10% of the lines: 132 last words changed (3.4%); tails learned again: ry x8.9 ly x3.6 am x1.8; the rule fired on 70%, undone to the same word 93 (70%), of the 97 that were usual words 96%; restored to another word 0; hits on unchanged words 21 (0.6%)
+         control, planted in 20% of the lines: 258 last words changed (6.7%); tails learned again: ry x14.8 ly x6.2; the rule fired on 69%, undone to the same word 177 (69%), of the 193 that were usual words 92%; restored to another word 0; hits on unchanged words 21 (0.6%)
+         control, planted in 40% of the lines: 480 last words changed (12.4%); tails learned again: ry x27.2 ly x10.4; the rule fired on 74%, undone to the same word 354 (74%), of the 366 that were usual words 97%; restored to another word 0; hits on unchanged words 20 (0.6%)
+  swap   last word  420 (10.8%), before last 2.5%, third from end 1.9%; hands 1 / 2 / 3 9.9% / 9.1% / 13.3%; last line of a paragraph 5.6%
+         last / before last / third from end: a marked tail 30.8% / 8.6% / 7.5%; of the words with a marked tail the kind fires on 35% / 28% / 26%; with the tails learned on the other half of the lines 10.4% / 2.3% / 1.9%
+         changes: m>r 196, m>l 143, n>r 23, m>n 18, d>l 14, d>y 13, d>r 4, n>l 3, d>k 3, m>y 2, m>o 1
+         am -> ar 57, dam -> dar 52, otam -> otal 28, qokam -> qokal 20, okam -> okal 20, om -> ol 14, ram -> rar 12, cham -> char 11, dan -> dar 9, oram -> oral 9, sam -> sar 8, qotam -> qotar 8
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 0 (0.0%)
+         control, planted in 5% of the lines: 60 last words changed (1.5%); tails learned again: om x3.6 m x3.0 am x2.5; the rule fired on 65%, undone to the same word 20 (33%), of the 41 that were usual words 49%; restored to another word 19; hits on unchanged words 30 (0.8%)
+         control, planted in 10% of the lines: 120 last words changed (3.1%); tails learned again: om x10.0 m x4.7 am x2.6; the rule fired on 70%, undone to the same word 44 (37%), of the 89 that were usual words 49%; restored to another word 40; hits on unchanged words 14 (0.4%)
+         control, planted in 20% of the lines: 216 last words changed (5.6%); tails learned again: om x17.1 m x7.4 am x3.5; the rule fired on 70%, undone to the same word 86 (40%), of the 165 that were usual words 52%; restored to another word 66; hits on unchanged words 17 (0.5%)
+         control, planted in 40% of the lines: 524 last words changed (13.5%); tails learned again: om x35.5 m x16.6 am x9.6 od x1.6 shy x1.6; the rule fired on 68%, undone to the same word 213 (41%), of the 394 that were usual words 54%; restored to another word 141; hits on unchanged words 36 (1.1%)
+  short  last word   46 (1.2%), before last 1.4%, third from end 1.6%; hands 1 / 2 / 3 2.3% / 0.6% / 0.5%; last line of a paragraph 0.3%
+         changes: 0>aiin 18, 0>y 15, 0>l 6, 0>r 5, 0>n 1, 0>edy 1
+         d -> daiin 12, do -> dol 4, lched -> lchedy 4, yd -> ydaiin 3, od -> odaiin 2, da -> dar 2, chd -> chdy 2, okai -> okain 1, oka -> okal 1, cthd -> cthdy 1, k -> kaiin 1, chcth -> chcthy 1
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 50 (1.3%)
+         control, planted in 5% of the lines: 167 last words changed (4.3%); tails learned again: ok x7.7 k x5.1 t x3.1 e x2.9; the rule fired on 71%, undone to the same word 31 (19%), of the 126 that were usual words 25%; restored to another word 88; hits on unchanged words 72 (1.9%)
+         control, planted in 10% of the lines: 327 last words changed (8.4%); tails learned again: ch x19.6 ok x7.8 k x6.1 e x4.9 t x4.5; the rule fired on 64%, undone to the same word 55 (17%), of the 217 that were usual words 25%; restored to another word 154; hits on unchanged words 50 (1.4%)
+         control, planted in 20% of the lines: 675 last words changed (17.4%); tails learned again: ch x30.5 sh x14.8 ok x11.4 k x10.9 t x10.5 ot x8.3 e x5.5 od x1.8 eo x1.7 d x1.6 o x1.6; the rule fired on 64%, undone to the same word 111 (16%), of the 482 that were usual words 23%; restored to another word 321; hits on unchanged words 42 (1.3%)
+         control, planted in 40% of the lines: 1358 last words changed (35.0%); tails learned again: kch x174.5 ii x154.3 ch x109.0 tch x90.6 ckh x48.6 i x47.0 ok x34.4 sh x28.9 k x26.3 t x17.4 ot x13.4 e x8.9; the rule fired on 69%, undone to the same word 250 (18%), of the 1016 that were usual words 25%; restored to another word 685; hits on unchanged words 65 (2.6%)
+  written once: first 14.7%, second 7.5%, inside 7.1%, before last 8.2%, last 17.3%
+    last minus inside +10.2% (z +18.5 against the order shuffled inside the line); words inside of the lengths of the last words 7.1%
+    last words: with a tail of the end of a line 30.8%, written once among them 23.5%, among the others 14.6%
+    words inside: with a tail of the end of a line 6.6%, written once among them 17.2%, among the others 6.4%
+    written once, no tail of the end, last: 391 words, glued 61%, outside the pattern of a word 88%: ckhyds ctholdar lchiody ckholsy daiildy daiisol eaiin dolody damo oporar een ckha
+    written once, no tail of the end, inside: 1091 words, glued 40%, outside the pattern of a word 81%: cthres ase cthiar oydar okchoy otairin kodshey tshodeesy pydeey lkody dksheey chodo
+    after off    last word: fired 7.5%, written once 17.3% -> 16.5%; before last (blind): fired 1.6%, 8.2% -> 8.1%
+    after swap   last word: fired 10.8%, written once 17.3% -> 17.0%; before last (blind): fired 2.5%, 8.2% -> 8.1%
+    after short  last word: fired 1.2%, written once 17.3% -> 17.3%; before last (blind): fired 1.4%, 8.2% -> 8.1%
+    after all    last word: fired 17.7%, written once 17.3% -> 16.3%; before last (blind): fired 4.7%, 8.2% -> 7.8%
+    after free   last word: fired 21.4%, written once 17.3% -> 14.5%; before last (blind): fired 4.5%, 8.2% -> 7.7%
+
+careful: 3965 lines; tails of the last word against a word before the end: am x21.2 m x19.7 ry x14.0 im x12.8 om x9.3 ly x6.1 an x5.4 ty x2.0 ky x2.0
+  glued (the careful cut divides it): last 29.9%, last without such a tail 32.3%, before last 41.8%, inside 30.8%
+  off    last word  262 (6.6%), before last 1.0%, third from end 0.9%; hands 1 / 2 / 3 5.4% / 8.8% / 5.9%; last line of a paragraph 5.2%
+         last / before last / third from end: a marked tail 26.9% / 5.6% / 5.3%; of the words with a marked tail the kind fires on 25% / 18% / 17%; with the tails learned on the other half of the lines 6.6% / 1.0% / 0.9%
+         changes: y>0 211, m>0 51
+         oly -> ol 48, om -> o 28, ary -> ar 18, ory -> or 15, daly -> dal 14, aly -> al 14, dary -> dar 11, chom -> cho 7, chory -> chor 6, okaly -> okal 6, cheom -> cheo 6, okary -> okar 5
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: os x1.6; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 5 (0.1%)
+         control, planted in 5% of the lines: 55 last words changed (1.4%); tails learned again: ry x3.9 ly x2.2 t x1.5; the rule fired on 85%, undone to the same word 47 (85%), of the 48 that were usual words 98%; restored to another word 0; hits on unchanged words 24 (0.6%)
+         control, planted in 10% of the lines: 121 last words changed (3.1%); tails learned again: ry x7.4 ly x3.3 ot x2.2 t x1.7; the rule fired on 93%, undone to the same word 112 (93%), of the 113 that were usual words 99%; restored to another word 0; hits on unchanged words 17 (0.4%)
+         control, planted in 20% of the lines: 265 last words changed (6.7%); tails learned again: ry x15.8 ly x7.4; the rule fired on 87%, undone to the same word 230 (87%), of the 239 that were usual words 96%; restored to another word 0; hits on unchanged words 22 (0.6%)
+         control, planted in 40% of the lines: 538 last words changed (13.6%); tails learned again: ry x32.2 ly x13.4 am x1.9 m x1.5; the rule fired on 88%, undone to the same word 472 (88%), of the 480 that were usual words 98%; restored to another word 0; hits on unchanged words 29 (0.8%)
+  swap   last word  449 (11.3%), before last 1.5%, third from end 1.0%; hands 1 / 2 / 3 7.7% / 10.4% / 16.6%; last line of a paragraph 7.3%
+         last / before last / third from end: a marked tail 26.9% / 5.6% / 5.3%; of the words with a marked tail the kind fires on 42% / 27% / 19%; with the tails learned on the other half of the lines 10.7% / 1.3% / 0.9%
+         changes: m>r 257, m>l 149, n>r 20, m>n 16, n>l 5, m>y 2
+         am -> ar 172, om -> ol 28, otam -> otal 28, kam -> kar 24, okam -> okal 23, qokam -> qokal 21, cham -> char 14, dan -> dar 10, tam -> tar 9, sam -> sar 8, dom -> dol 8, qotam -> qotal 8
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: chy x1.5; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 0 (0.0%)
+         control, planted in 5% of the lines: 72 last words changed (1.8%); tails learned again: om x5.8 m x3.5 am x2.2; the rule fired on 79%, undone to the same word 34 (47%), of the 63 that were usual words 54%; restored to another word 23; hits on unchanged words 22 (0.6%)
+         control, planted in 10% of the lines: 145 last words changed (3.7%); tails learned again: om x8.0 m x5.7 am x3.6; the rule fired on 79%, undone to the same word 69 (48%), of the 128 that were usual words 54%; restored to another word 46; hits on unchanged words 19 (0.5%)
+         control, planted in 20% of the lines: 236 last words changed (6.0%); tails learned again: om x17.7 m x9.0 am x5.6 t x1.6; the rule fired on 82%, undone to the same word 120 (51%), of the 203 that were usual words 59%; restored to another word 74; hits on unchanged words 28 (0.8%)
+         control, planted in 40% of the lines: 534 last words changed (13.5%); tails learned again: om x35.1 m x19.3 im x18.3 am x9.9; the rule fired on 85%, undone to the same word 274 (51%), of the 477 that were usual words 57%; restored to another word 179; hits on unchanged words 26 (0.8%)
+  short  last word   15 (0.4%), before last 0.8%, third from end 0.9%; hands 1 / 2 / 3 0.9% / 0.2% / 0.1%; last line of a paragraph 0.2%
+         changes: 0>l 6, 0>y 3, 0>r 3, 0>n 1, 0>aiin 1, 0>edy 1
+         do -> dol 5, da -> dar 2, okai -> okain 1, oka -> okal 1, cthd -> cthdy 1, k -> kaiin 1, chcth -> chcthy 1, ka -> kar 1, cth -> cthy 1, ot -> otedy 1
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: t x1.7; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 31 (0.8%)
+         control, planted in 5% of the lines: 130 last words changed (3.3%); tails learned again: t x2.4 ot x2.1 chy x1.6; the rule fired on 62%, undone to the same word 29 (22%), of the 114 that were usual words 25%; restored to another word 51; hits on unchanged words 33 (0.9%)
+         control, planted in 10% of the lines: 300 last words changed (7.6%); tails learned again: ch x15.2 ok x3.4 k x2.8 t x2.8 e x2.1; the rule fired on 62%, undone to the same word 54 (18%), of the 252 that were usual words 21%; restored to another word 133; hits on unchanged words 17 (0.5%)
+         control, planted in 20% of the lines: 675 last words changed (17.0%); tails learned again: ch x37.5 ok x5.7 t x4.6 k x4.5 ot x3.6 e x3.1 cho x2.6; the rule fired on 62%, undone to the same word 103 (15%), of the 564 that were usual words 18%; restored to another word 315; hits on unchanged words 29 (0.9%)
+         control, planted in 40% of the lines: 1340 last words changed (33.8%); tails learned again: ii x546.1 i x81.5 kch x57.1 ch x47.5 tch x38.0 ok x10.7 t x8.8 k x8.5 e x5.5 ot x5.5 ek x1.8 os x1.6; the rule fired on 62%, undone to the same word 260 (19%), of the 1140 that were usual words 23%; restored to another word 574; hits on unchanged words 43 (1.6%)
+  written once: first 9.7%, second 3.7%, inside 3.8%, before last 3.7%, last 8.4%
+    last minus inside +4.5% (z +12.6 against the order shuffled inside the line); words inside of the lengths of the last words 3.5%
+    last words: with a tail of the end of a line 26.9%, written once among them 13.1%, among the others 6.6%
+    words inside: with a tail of the end of a line 4.1%, written once among them 11.5%, among the others 3.5%
+    written once, no tail of the end, last: 192 words, glued 8%, outside the pattern of a word 73%: lchiody ckholsy daiildy eaiin een ckha ytoy chtody ychos cthd otariin dolas
+    written once, no tail of the end, inside: 819 words, glued 4%, outside the pattern of a word 70%: cthres ase cthiar okchoy cphesaiin otairin cphodaiils tshodeesy pydeey ckhockhy dksheey schody
+    after off    last word: fired 6.6%, written once 8.4% -> 8.2%; before last (blind): fired 1.0%, 3.7% -> 3.7%
+    after swap   last word: fired 11.3%, written once 8.4% -> 8.2%; before last (blind): fired 1.5%, 3.7% -> 3.7%
+    after short  last word: fired 0.4%, written once 8.4% -> 8.3%; before last (blind): fired 0.8%, 3.7% -> 3.6%
+    after all    last word: fired 17.0%, written once 8.4% -> 8.0%; before last (blind): fired 3.2%, 3.7% -> 3.5%
+    after free   last word: fired 20.5%, written once 8.4% -> 7.4%; before last (blind): fired 3.4%, 3.7% -> 3.6%
+
+loose: 3993 lines; tails of the last word against a word before the end: m x20.5 am x20.4 ry x15.0 im x13.3 om x7.7 ly x6.3 an x5.6 ty x2.6 ky x2.5 iiin x1.6
+  glued (the careful cut divides it): last 29.7%, last without such a tail 31.7%, before last 37.6%, inside 27.4%
+  off    last word  302 (7.6%), before last 1.1%, third from end 1.0%; hands 1 / 2 / 3 6.4% / 9.6% / 6.9%; last line of a paragraph 6.8%
+         last / before last / third from end: a marked tail 26.8% / 5.1% / 4.9%; of the words with a marked tail the kind fires on 28% / 21% / 20%; with the tails learned on the other half of the lines 7.6% / 1.1% / 1.0%
+         changes: y>0 232, m>0 70
+         oly -> ol 49, om -> o 43, ary -> ar 20, daly -> dal 19, aly -> al 17, ory -> or 16, dary -> dar 13, chom -> cho 8, chory -> chor 7, okaly -> okal 7, cheom -> cheo 6, okary -> okar 5
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 0 (0.0%)
+         control, planted in 5% of the lines: 60 last words changed (1.5%); tails learned again: ry x3.3 ly x2.4 am x1.7; the rule fired on 92%, undone to the same word 55 (92%), of the 55 that were usual words 100%; restored to another word 0; hits on unchanged words 16 (0.4%)
+         control, planted in 10% of the lines: 124 last words changed (3.1%); tails learned again: ry x8.5 ly x4.3; the rule fired on 87%, undone to the same word 108 (87%), of the 110 that were usual words 98%; restored to another word 0; hits on unchanged words 28 (0.7%)
+         control, planted in 20% of the lines: 230 last words changed (5.8%); tails learned again: ry x17.4 ly x7.0; the rule fired on 86%, undone to the same word 197 (86%), of the 202 that were usual words 98%; restored to another word 0; hits on unchanged words 34 (0.9%)
+         control, planted in 40% of the lines: 523 last words changed (13.1%); tails learned again: ry x32.3 ly x14.0 chy x1.5; the rule fired on 89%, undone to the same word 464 (89%), of the 471 that were usual words 99%; restored to another word 0; hits on unchanged words 29 (0.8%)
+  swap   last word  479 (12.0%), before last 1.4%, third from end 1.0%; hands 1 / 2 / 3 8.5% / 10.7% / 17.4%; last line of a paragraph 7.5%
+         last / before last / third from end: a marked tail 26.8% / 5.1% / 4.9%; of the words with a marked tail the kind fires on 45% / 27% / 21%; with the tails learned on the other half of the lines 11.5% / 1.3% / 0.9%
+         changes: m>r 252, m>l 172, n>r 23, m>n 23, n>l 6, m>y 2, m>k 1
+         am -> ar 160, om -> ol 43, otam -> otal 31, kam -> kar 30, okam -> okal 25, qokam -> qokal 21, cham -> char 14, dan -> dar 13, tam -> tar 13, sam -> sar 9, chom -> chol 8, ytam -> ytar 8
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: none; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 0 (0.0%)
+         control, planted in 5% of the lines: 61 last words changed (1.5%); tails learned again: om x5.2 m x3.3 am x2.8; the rule fired on 79%, undone to the same word 29 (48%), of the 50 that were usual words 58%; restored to another word 19; hits on unchanged words 23 (0.6%)
+         control, planted in 10% of the lines: 124 last words changed (3.1%); tails learned again: om x11.4 m x5.7 am x3.7; the rule fired on 79%, undone to the same word 56 (45%), of the 108 that were usual words 52%; restored to another word 42; hits on unchanged words 28 (0.7%)
+         control, planted in 20% of the lines: 245 last words changed (6.1%); tails learned again: om x21.1 m x9.5 am x5.0; the rule fired on 80%, undone to the same word 117 (48%), of the 215 that were usual words 54%; restored to another word 80; hits on unchanged words 23 (0.6%)
+         control, planted in 40% of the lines: 545 last words changed (13.6%); tails learned again: om x42.9 m x20.0 am x10.6; the rule fired on 82%, undone to the same word 270 (50%), of the 494 that were usual words 55%; restored to another word 178; hits on unchanged words 25 (0.7%)
+  short  last word   90 (2.3%), before last 2.6%, third from end 1.7%; hands 1 / 2 / 3 3.8% / 1.5% / 1.0%; last line of a paragraph 0.6%
+         changes: 0>aiin 40, 0>y 36, 0>l 8, 0>r 5, 0>n 1
+         d -> daiin 40, od -> ody 13, ched -> chedy 6, do -> dol 5, chd -> chdy 5, yd -> ydy 4, da -> dar 2, a -> ar 2, okai -> okain 1, ckha -> ckhal 1, oka -> okal 1, cthd -> cthdy 1
+         control, planted in 0% of the lines: 0 last words changed (0.0%); tails learned again: chy x1.5; the rule fired on 0%, undone to the same word 0 (0%), of the 0 that were usual words 0%; restored to another word 0; hits on unchanged words 60 (1.5%)
+         control, planted in 5% of the lines: 165 last words changed (4.1%); tails learned again: k x3.6 ch x2.7; the rule fired on 27%, undone to the same word 19 (12%), of the 153 that were usual words 12%; restored to another word 25; hits on unchanged words 57 (1.5%)
+         control, planted in 10% of the lines: 318 last words changed (8.0%); tails learned again: ok x12.1 k x7.1 t x6.8 ch x4.1; the rule fired on 24%, undone to the same word 24 (8%), of the 280 that were usual words 9%; restored to another word 51; hits on unchanged words 47 (1.3%)
+         control, planted in 20% of the lines: 594 last words changed (14.9%); tails learned again: ok x20.6 ii x16.5 k x12.2 i x8.9 t x7.1 ch x6.2; the rule fired on 29%, undone to the same word 72 (12%), of the 536 that were usual words 13%; restored to another word 103; hits on unchanged words 81 (2.4%)
+         control, planted in 40% of the lines: 1213 last words changed (30.4%); tails learned again: tch x46.9 kch x44.8 ok x44.5 k x26.2 ii x25.6 t x15.5 i x11.8 ot x11.7 ch x10.8 ee x1.7 eo x1.6; the rule fired on 30%, undone to the same word 145 (12%), of the 1087 that were usual words 13%; restored to another word 218; hits on unchanged words 57 (2.1%)
+  written once: first 5.0%, second 2.3%, inside 2.1%, before last 2.2%, last 6.7%
+    last minus inside +4.5% (z +15.0 against the order shuffled inside the line); words inside of the lengths of the last words 2.5%
+    last words: with a tail of the end of a line 26.8%, written once among them 7.4%, among the others 6.4%
+    words inside: with a tail of the end of a line 3.7%, written once among them 6.3%, among the others 2.0%
+    written once, no tail of the end, last: 187 words, glued 52%, outside the pattern of a word 67%: yds lchiody eaiin een ckha ytoy chtody ots chotols ychos olshocthy etyd
+    written once, no tail of the end, inside: 490 words, glued 26%, outside the pattern of a word 44%: cthi okchoy cphodaiils deesy dksheey schody ypchaiin dkol seees chkoy ckhoy skaiiodar
+    after off    last word: fired 7.6%, written once 6.7% -> 6.4%; before last (blind): fired 1.1%, 2.2% -> 2.2%
+    after swap   last word: fired 12.0%, written once 6.7% -> 6.6%; before last (blind): fired 1.4%, 2.2% -> 2.2%
+    after short  last word: fired 2.3%, written once 6.7% -> 6.6%; before last (blind): fired 2.6%, 2.2% -> 2.1%
+    after all    last word: fired 20.1%, written once 6.7% -> 6.4%; before last (blind): fired 5.0%, 2.2% -> 2.1%
+    after free   last word: fired 21.3%, written once 6.7% -> 5.9%; before last (blind): fired 3.0%, 2.2% -> 2.1%

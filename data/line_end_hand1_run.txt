@@ -1,0 +1,94 @@
+FAMILY: the families of A30 by the glyph in front of the final r, l or m; words per 1000, last word / the words inside (ratio); share of the family inside
+  hand 1: 44 families, all 232 / 320 (0.73)   a: 137 / 44 (3.10), 14%   o: 88 / 267 (0.33), 83%   other: 8 / 9 (0.85), 3%
+  hand 2: 38 families, all 252 / 249 (1.01)   a: 154 / 119 (1.30), 48%   o: 90 / 121 (0.74), 49%   other: 9 / 9 (0.92), 4%
+  hand 3: 43 families, all 229 / 222 (1.03)   a: 189 / 126 (1.50), 57%   o: 32 / 75 (0.43), 34%   other: 8 / 21 (0.35), 10%
+  standardized: the family of one hand inside the line with the ratios of another hand; the weight at the end it gives, over the weight inside
+    words of hand 1: ratios of hand 1 0.73, ratios of hand 2 0.82, ratios of hand 3 0.58
+    words of hand 2: ratios of hand 1 1.67, ratios of hand 2 1.01, ratios of hand 3 0.94
+    words of hand 3: ratios of hand 1 1.95, ratios of hand 2 1.07, ratios of hand 3 1.03
+
+
+ENDINGS: words per 1000 by the end of the word, last / before the last / inside (z of the last place against the words shuffled inside the line)
+
+  hand 1: 749 lines
+    ol, or          68.1 /  228.3 /  296.0   ( -13.7)
+    al, ar         124.2 /   82.8 /   55.0   (  +6.6)
+    am, om         120.2 /   13.4 /   11.7   ( +18.1)
+    other l, r, m   18.7 /   32.0 /   25.1   (  -1.0)
+    ly, ry          36.0 /    9.3 /    7.9   (  +7.1)
+    edy              2.7 /    1.3 /    1.0   (  +1.1)
+    dy             122.8 /   69.4 /   55.8   (  +7.6)
+    ey              10.7 /   78.8 /  105.0   (  -9.0)
+    other y        138.9 /  153.5 /  150.4   (  -1.2)
+    aiin, ain      206.9 /  174.9 /  124.5   (  +6.4)
+    other n         36.0 /    9.3 /   17.6   (  +3.5)
+    s               45.4 /   56.1 /   50.2   (  -0.5)
+    d               42.7 /   21.4 /   14.4   (  +5.0)
+    o               14.7 /   48.1 /   67.6   (  -5.3)
+    other           12.0 /   21.4 /   17.8   (  -1.3)
+
+  hand 2: 891 lines
+    ol, or         103.3 /  101.0 /  138.1   (  -2.6)
+    al, ar          95.4 /  162.7 /  134.0   (  -2.8)
+    am, om         145.9 /   11.2 /    3.4   ( +26.4)
+    other l, r, m   25.8 /   21.3 /   23.2   (  +1.0)
+    ly, ry          96.5 /   10.1 /    6.3   ( +19.1)
+    edy            108.9 /  237.9 /  215.5   (  -9.3)
+    dy              99.9 /   49.4 /   55.1   (  +5.8)
+    ey              40.4 /   94.3 /  119.9   (  -6.6)
+    other y        107.7 /   96.5 /   91.6   (  +1.9)
+    aiin, ain      111.1 /  175.1 /  152.1   (  -3.3)
+    other n         10.1 /    3.4 /    5.5   (  +1.8)
+    s               22.4 /   20.2 /   22.6   (  +0.2)
+    d               15.7 /   10.1 /   13.0   (  +0.6)
+    o               12.3 /    4.5 /   12.1   (  +0.5)
+    other            4.5 /    2.2 /    7.3   (  -0.7)
+
+  hand 3: 768 lines
+    ol, or          48.2 /   71.6 /   99.5   (  -3.8)
+    al, ar         123.7 /  188.8 /  155.3   (  -2.8)
+    am, om         234.4 /   22.1 /    6.2   ( +34.5)
+    other l, r, m   39.1 /   49.5 /   46.2   (  -0.9)
+    ly, ry          66.4 /   13.0 /    9.4   ( +12.1)
+    edy             76.8 /  138.0 /  130.2   (  -4.6)
+    dy              84.6 /   39.1 /   45.8   (  +4.0)
+    ey              40.4 /  104.2 /  148.6   (  -7.6)
+    other y         97.7 /   71.6 /   60.1   (  +3.2)
+    aiin, ain      110.7 /  233.1 /  208.2   (  -6.3)
+    other n         10.4 /    9.1 /    8.3   (  +0.7)
+    s               35.2 /   24.7 /   24.5   (  +1.8)
+    d               20.8 /   10.4 /   15.4   (  +1.8)
+    o                9.1 /   16.9 /   32.9   (  -3.1)
+    other            2.6 /    7.8 /    9.5   (  -1.9)
+
+
+SPLITS: words per 1000, last word / the words before it, ratio (z of the last word against the words shuffled inside the line); groups of at least 40 lines
+                                 lines               o and r or l               the same, no ch or sh in front             a and r, l or m                      any r, l or m            
+  hand 1                           749          68 /  287  0.24 (-12.9)             51 /  176  0.29 ( -8.7)            208 /   66  3.16 (+12.1)            331 /  384  0.86 ( -2.6)      
+  hand 1, herbal                   582          65 /  273  0.24 (-10.5)             50 /  162  0.31 ( -6.6)            186 /   63  2.97 ( +9.0)            308 /  367  0.84 ( -2.8)      
+  hand 1, pharmacy                 152          79 /  335  0.24 ( -6.2)             59 /  225  0.26 ( -4.5)            283 /   70  4.05 ( +8.5)            414 /  434  0.95 ( -0.4)      
+  hand 1, broken by a drawing      301          66 /  266  0.25 ( -8.3)             56 /  159  0.35 ( -4.5)            199 /   68  2.92 ( +8.4)            322 /  364  0.89 ( -1.4)      
+  hand 1, not broken               448          69 /  300  0.23 (-10.5)             47 /  187  0.25 ( -7.1)            214 /   64  3.34 (+10.4)            337 /  396  0.85 ( -2.2)      
+  hand 1, 6 or 7 words             310          81 /  285  0.28 ( -9.0)             61 /  176  0.35 ( -5.2)            200 /   70  2.87 ( +9.1)            355 /  384  0.92 ( -1.1)      
+  hand 1, 8 or 9 words             270          56 /  270  0.21 ( -8.6)             41 /  153  0.27 ( -5.5)            207 /   57  3.61 ( +8.3)            289 /  352  0.82 ( -2.2)      
+  hand 1, 10 words and more        169          65 /  307  0.21 ( -6.7)             47 /  203  0.23 ( -4.9)            225 /   72  3.14 ( +7.1)            355 /  419  0.85 ( -1.7)      
+  hand 1, under 0.85 of the page    58          69 /  300  0.23 ( -3.7)             69 /  189  0.36 ( -2.2)            241 /   84  2.87 ( +3.4)            379 /  434  0.87 ( -0.8)      
+  hand 1, a full line              265          72 /  297  0.24 ( -6.8)             53 /  186  0.28 ( -4.8)            230 /   66  3.51 ( +9.9)            358 /  392  0.91 ( -0.9)      
+  hand 1, closes a paragraph        69          58 /  331  0.18 ( -5.1)             58 /  219  0.27 ( -3.5)            159 /   57  2.79 ( +3.2)            290 /  437  0.66 ( -2.7)      
+  hand 1, does not close           680          69 /  282  0.24 (-13.5)             50 /  172  0.29 ( -7.9)            213 /   67  3.20 (+12.7)            335 /  378  0.89 ( -1.9)      
+  hand 3, language A                68          15 /  137  0.11 ( -2.9)              0 /   92  0.00 ( -2.5)            485 /  328  1.48 ( +2.7)            559 /  524  1.07 ( +0.5)      
+  hand 3, language B               696          52 /   93  0.55 ( -3.7)             43 /   63  0.68 ( -2.1)            325 /  152  2.14 (+10.8)            435 /  292  1.49 ( +7.8)      
+  hand 2, herbal                   161          43 /   96  0.45 ( -2.3)             31 /   75  0.41 ( -2.2)            280 /  180  1.55 ( +3.1)            354 /  307  1.15 ( +1.4)      
+  hand 2, baths                    566         141 /  151  0.94 ( -0.5)            133 /  126  1.05 ( +0.6)            168 /  110  1.52 ( +4.6)            352 /  282  1.25 ( +3.8)      
+  hand 2, broken by a drawing      101          69 /  105  0.66 ( -1.1)             69 /   97  0.72 ( -0.9)            257 /  166  1.55 ( +3.1)            356 /  295  1.21 ( +1.5)      
+  hand 2, closes a paragraph        87         138 /  161  0.86 ( -0.6)            103 /  118  0.87 ( -0.6)            161 /  149  1.08 ( +0.3)            310 /  341  0.91 ( -0.5)      
+  hand 3, closes a paragraph       200          50 /   98  0.51 ( -2.1)             35 /   64  0.55 ( -1.7)            160 /  150  1.06 ( +0.3)            235 /  304  0.77 ( -2.5)      
+
+
+WORDS: count at the end of a line and the count expected there from the rate before the end; all lines of at least six words
+  hands 1: 928 lines
+    ends lines most: daiin 66 (39), dy 41 (8), dar 24 (8), dal 17 (5), dam 17 (2), s 14 (19), cthy 13 (7), dain 13 (8), am 11 (0), aiin 11 (7), d 10 (3), y 10 (7), sy 8 (2), chaiin 8 (4), ar 7 (2), oty 7 (3)
+    missing most:    shol 0 (13), sho 0 (12), chol 0 (29), r 0 (5), cho 0 (7), cheey 0 (5), sheey 0 (5), qokol 0 (5), ol 1 (12), chey 1 (10), o 1 (7), chor 3 (20), cheor 1 (6), dor 1 (6), otol 1 (4), chy 3 (12)
+  hands 23: 2085 lines
+    ends lines most: am 42 (1), oly 34 (1), ol 32 (45), dy 31 (9), chedy 28 (52), qoky 24 (9), al 23 (17), otam 22 (1), dam 22 (1), daiin 21 (28), y 21 (14), dal 19 (11), qokam 19 (0), aiin 18 (38), shedy 17 (46), okam 16 (1)
+    missing most:    chedar 0 (5), sheedy 0 (9), o 0 (8), cheo 0 (5), shol 0 (6), shckhy 0 (6), qokol 0 (5), olkeey 0 (4), l 1 (14), cheol 1 (11), chol 1 (11), qokeedy 4 (31), otedy 2 (13), kaiin 1 (6), air 1 (6), qokchdy 1 (5)

@@ -3377,3 +3377,17 @@ Námět RemoteFox: subagent bez informací, jen obrázky, a otázka „žiješ v
 - „splní čtyři míry na 50 textech“: medián; po textech 14 z 50, čtyři jádra 41,1 % proti hraně 40 %.
 - neprověřeno: vnitřky strojů O, P, W (asi 4 100 řádků), `owed_tests.py` a T1 až T7, měření pořadí po arších.
 - → opraveno 14 vět v `KARTA.md`, `SIFRA.md`, `HYPOTEZY.md`, `mechanismus.md`; do TODO: přepočítat míru s novou nulou, pustit test periody po arších na rukopisu.
+
+### Konec řádku po kmenech: `m`, `ly`, `ry`, ruka 1, vrstva `ends` (`scripts/line_end_m.py`, `line_end_y.py`, `line_end_hand1.py`, `corpus.py`, `line_unit.py end`; výstupy `data/line_end_*_run.txt`, `data/line_unit_end_run.txt`; `docs/pozorovani/konec_radku_m.md`; FAKTA A28, A30 až A33; subagent)
+
+- A30 nedrží, jak bylo psáno. Součet 270 / 275 reprodukován, ale po koncích (poslední / uvnitř, na tisíc): `-am` 135 / 5, `-ar` 52 / 68, `-al` 65 / 52, `-om` 25 / 2, `-or` 31 / 62, `-ol` 45 / 105.
+- chí kvadrát vah přes 39 kmenů: rukopis 401; zamíchaný 48 ± 12; zasazená záměna 47 ± 11 (rukopis +32,8 odchylky); zasazená jiná slova 157 ± 33. Po rukou proti záměně +34,3 / +3,7 / +9,3, proti jiným slovům +14,1 / −0,7 / +2,0.
+- bez prahu na běžné kmeny 382 / 327 (+6,3).
+- `y`: rukopis 224, zasazené `y` 50 ± 10, jiná slova 83 ± 18; ruka 2 součty 282 / 279.
+- uhodnout `r`/`l` (8 389 slov, bez jednoho): vždy častější 51,2 %, váženo kmeny posledních `m` „vždy r“ 55,7 %; rodina kmene 61,9 (váženo 58,4); kmen + stránka + znak před 63,8 (60,2). Jednostranné rodiny 10:1 rozhodnou 3,9 % slov na 93,1 %.
+- vrstva `ends`: 3 915 posledních slov, 621 na `-m`, 381 označeno, 15 rozhodnuto; předposlední slovo 72 na `-m`, 55 označeno. 22 starých sloupců `tokens.tsv` beze změny; testů 14.
+- slovník B s vrstvou: psaný 3 290 → 3 287, očištěný 3 058 → 3 055, opatrný 1 708 → 1 706, volný 1 317 → 1 316; podíl jednou se nemění.
+- `-ly`, `-ry`: na tisíc okraj / konec odstavce / před kresbou / jinde 71 / 63 / 52 / 8; `-m` 172 / 89 / 27 / 8,5. Slovo před: +0,1 odchylky (zasazeno +11,2).
+- ruka 1: `o`-kmeny konec / vnitřek 0,33 (83 % rodiny), `a`-kmeny 3,10; ruce 2 a 3 0,74 a 1,30, 0,43 a 1,50. Přepočet se složením jiné ruky: 0,82 a 0,58 (skutečnost 0,73).
+- `line_unit.py end` po opravě: vše 17,7 / 4,7 % (dřív 15,7 / 3,5), záměna 10,8 / 2,5, A29 po pravidle 16,3 %.
+- → záměna ani jiná slova z počtů nerozhodnuto; opraveny KARTA, VLASTNOSTI, FAKTA, EXPERIMENTY, TODO.

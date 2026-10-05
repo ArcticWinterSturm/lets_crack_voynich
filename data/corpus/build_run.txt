@@ -11,5 +11,16 @@ letters: a glyph is taken off when the rest stands inside lines 5 times and more
   second word (control): 4037 words, glyphs s x4.9 y x4.8 t x3.6 p x2.7 d x2.2
     taken off 85 (2.1%): t 32, d 21, y 14, s 11, p 7
     tchey -> chey (332), yodaiin -> odaiin (52), taiin -> aiin (459), ychol -> chol (360), ychear -> chear (47), dykchy -> ykchy (17), schol -> chol (360), tol -> ol (500), ydain -> dain (162), dshy -> shy (91), tchey -> chey (332), tsho -> sho (87)
+
+ends: a last word in m is marked when its forms in r and l stand before the last two words of lines 5 times and more and 10 times as often as the word itself
+      the glyph is decided when one form is 10 times as common as the other
+
+  last word: 3915 words, 621 end in m (15.9%)
+    marked 381 (9.7% of the words, 61% of those in m); decided 15: m>r 14, m>l 1
+    am m>rl (277 162), cham m>rl (66 36), sam m>rl (50 26), am m>rl (277 162), chom m>lr (351 222), chom m>lr (351 222), chom m>lr (351 222), cthom m>lr (38 32), dam m>rl (207 135), qokom m>lr (87 26), dam m>rl (207 135), kam m>rl (44 20)
+
+  word before the last (control): 3965 words, 72 end in m (1.8%)
+    marked 55 (1.4% of the words, 76% of those in m); decided 2: m>r 2
+    cham m>rl (66 36), cham m>rl (66 36), cthom m>lr (38 32), shom m>lr (172 104), otchom m>lr (28 13), cthom m>lr (38 32), m m>lr (144 112), qokam m>lr (156 134), dam m>rl (207 135), shom m>lr (172 104), okchom m>rl (14 9), okam m>rl (109 99)
 39026 words written to corpus/tokens.tsv; unreadable 308, rare glyph 588
 cut carefully 6929, loosely 9297

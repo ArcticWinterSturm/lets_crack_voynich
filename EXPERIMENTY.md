@@ -773,7 +773,7 @@ Po rozdělení slitých slov dával test mřížky u rukou 2 a 3 signál vázan�
 ### Přidává se na konci řádku znak, nebo tam stojí jiná slova?
 Test, který podle recenze chyběl u konce řádku. Když se znak přidává nebo zaměňuje, musí na konci řádku obyčejného tvaru ubýt o tolik, o kolik pozměněného přibude. Rodina je kmen se svými tvary: pro `y` slovo na `-l` nebo `-r` a totéž s `y`; pro `m` tvary na `-r`, `-l` a `-m`. Jen rodiny, jejichž obyčejné tvary stojí uvnitř řádků aspoň pětkrát. Měří se, kolik slov rodiny stojí na daném místě řádku na tisíc slov a kolik z nich je pozměněný tvar; proti slovům zamíchaným uvnitř řádku. Očištěný korpus, řádky aspoň šesti slov bez prvních řádků odstavců.
 
-**Výsledek:** **`m` na konci řádku stojí místo `r` nebo `l`: to platí. Přidané `y` se nepotvrdilo.**
+**Výsledek (opraven týž den, viz [další zápis](#stoji-m-na-konci-radku-opravdu-misto-r-nebo-l-po-kmenech)):** **součet rodiny na konci řádku sedí, ale záměnu `m` za `r` nebo `l` to nedokazuje.** Původní závěr „`m` stojí místo `r` nebo `l`: to platí; přidané `y` se nepotvrdilo“ byl silnější než čísla.
 
 | na tisíc slov, všechny ruce | poslední slovo | předposlední | uvnitř řádku |
 |---|---|---|---|
@@ -789,6 +789,32 @@ Test, který podle recenze chyběl u konce řádku. Když se znak přidává neb
 Co `m` nahrazuje (`r`, nebo `l`), z toho nevyplývá. Rodiny jsou vybrané podle slov uvnitř řádků, takže vzácné kmeny v testu nejsou.
 
 **Soubory:** `scripts/line_end_shift.py`, `data/line_end_shift_run.txt`, FAKTA A30
+
+### Stojí `m` na konci řádku opravdu místo `r` nebo `l`? (po kmenech)
+Dotažení předchozího zápisu a čtyři úkoly k němu: vrstva korpusu pro `m` na konci řádku, co jsou slova na `-ly` a `-ry`, proč se ruka 1 chová jinak, a oprava kontrol v `scripts/line_unit.py` podle recenze. Váha rodiny se počítá zvlášť pro každý kmen a porovnává se s textem, kde je záměna zasazená (`r`/`l` → `m` na zamíchaném textu), a s textem, kde na konci řádku stojí jiná slova.
+
+**Výsledek:** **rovnováha 270 proti 275 je součet dvou opačných posunů. Záměna z počtů neplyne a vyloučená není; u `y` vychází totéž.**
+
+| na tisíc slov, všechny ruce | poslední slovo | uvnitř řádku |
+|---|---|---|
+| slova na `-am` | 135 | 5 |
+| slova na `-ar` | 52 | 68 |
+| slova na `-al` | 65 | 52 |
+| slova na `-om` | 25 | 2 |
+| slova na `-or` | 31 | 62 |
+| slova na `-ol` | 45 | 105 |
+
+- **Po kmenech:** nerovnost vah přes 39 kmenů dá chí kvadrát 401; zamíchaný text 48 ± 12, zasazená záměna 47 ± 11, zasazená jiná slova 157 ± 33. Rukopis není jako záměna. U rukou 2 a 3 je blíž čtení „stojí tam jiná slova“ (−0,7 a +2,0 odchylky), u ruky 1 nesedí ani to (+14,1).
+- **Bez prahu na běžné kmeny** rodina na konci řádku přibývá (382 proti 327, +6,3): slova jako `ram`, `oram`, `alam`, `olkam`.
+- **`y`:** stejný obraz (rukopis 224, zasazené `y` 50 ± 10, zasazená jiná slova 83 ± 18). U ruky 2 se součty pro `y` dokonce přesně vyrovnají (282 proti 279). Rozdíl „`m` je záměna, `y` je navíc“ byl jen volba, komu se připíše jediný úbytek slov na `-l` a `-r`.
+- **Uhodnout `r`, nebo `l`:** z kmene, stránky a sousedního znaku 58 až 60 %, když „vždycky `r`“ dá 56 %. Vrstva `ends` v korpusu proto slovo jen označí: z 621 posledních slov na `-m` označí 381 a rozhodne 15. Na předposledním slově označí stejným pravidlem 55 ze 72, takže označení neznamená „tohle slovo bylo změněno“. Slovník se vrstvou skoro nezmění (B: 3 058 → 3 055 různých slov).
+- **Slova na `-ly` a `-ry`:** 274 na koncích řádků, 118 různých, 69 % z nich stojí i jinde. Stojí všude, kde psaní končí: u okraje 71 na tisíc, na konci odstavce 63, před kresbou 52, jinde 8. Slova na `-m` hlavně u okraje (172, 89, 27, jinde 8,5). S délkou řádku ani se slovem před sebou nesouvisí (kontrola se zasazenou vazbou +11,2 odchylky, rukopis +0,1).
+- **Ruka 1:** úbytek rodiny dělá složení, ne druh stránky, kresba ani délka řádku. Slova na `-ol` a `-or` se konci řádku vyhýbají u všech rukou (poměr konec ku vnitřku 0,33 / 0,74 / 0,43), slova na `-al`, `-ar`, `-am` tam přibývají (3,10 / 1,30 / 1,50); u ruky 1 je 83 % rodiny na `o`.
+- **Opravené kontroly konce řádku** (`line_unit.py end`): „opravitelných“ posledních slov 17,7 % a předposledních 4,7 % (dřív 15,7 a 3,5). Pravidlo pro zkrácení by zkrácení nevidělo, takže „zkrácení vidět není“ je slabé.
+
+Co z počtů nejde říct: jestli se na konci řádku znak mění, nebo tam stojí jiná slova. Kdyby konec řádku přitahoval slova na `a` + `r`/`l` a část z nich se psala s `m`, vyšla by stejná čísla.
+
+**Soubory:** `scripts/line_end_m.py`, `scripts/line_end_y.py`, `scripts/line_end_hand1.py`, `scripts/corpus.py` (vrstva `ends`), `scripts/line_unit.py end`; výstupy `data/line_end_m_run.txt`, `data/line_end_y_run.txt`, `data/line_end_hand1_run.txt`, `data/line_unit_end_run.txt`; [dokument](docs/pozorovani/konec_radku_m.md); FAKTA A30 až A33
 
 ## 6. Pořadí slov
 

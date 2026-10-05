@@ -15,6 +15,16 @@ letters   The glyph in front of the first word of a line or of a paragraph. A gl
           often it fires where there is no such glyph.
 careful   The glued words cut apart by the careful rule of scripts/unglued.py (only pieces the manuscript also
 loose     writes apart), or by the loose rule (every cut into two words of the pattern).
+ends      The m that ends the last word of a line, read as r or l. A word is marked when it is the last of a line
+          of the text of paragraphs, ends in m, and its forms in r and in l together stand before the last two
+          words of lines at least REST_FLOOR times and at least RATIO times as often as the word itself. Which
+          of the two m stands for cannot be read from the text (hidden on words inside lines it is guessed right
+          six times in ten, scripts/line_end_m.py), so the mark says "m>r" or "m>l" only when one form is RATIO
+          times as common as the other, and the layer changes only those words. Otherwise the mark carries both
+          glyphs, the commoner first ("m>lr"), and the word stays as written. The layer replaces a glyph, so it
+          has its own columns (end, restored and the two cuts of the restored word) and the columns of the
+          other layers do not know about it. The same rule on the word before the last shows how often it
+          fires where the habit is not.
 merged    The free variants merged as lines.voynich_paragraphs does (t->k, f->p, sh->ch, ii/iii->i...). Not
           stored, applied on reading.
 
@@ -57,12 +67,14 @@ from unglued import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")
-LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "merged")
+LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "ends", "merged")
 RARE = set("gxvbjzuch")
 ENRICHED = 1.5
 GLYPH_FLOOR = 20
 REST_FLOOR = 5
 RATIO = 10
+END = "m"
+STANDS_FOR = ("r", "l")
 SIZE = 20000
 SHOWN = 12
 BREAK = "/"
@@ -93,10 +105,12 @@ def main() -> None:
 def build() -> None:
     rows = read_source()
     mark_letters(rows)
+    mark_ends(rows)
     cutter = manuscript_cutter()
     for row in rows:
         row.careful, row.loose = cuts(cutter, row.written, row.noise)
         row.careful_stem, row.loose_stem = cuts(cutter, row.stem, row.noise)
+        row.careful_restored, row.loose_restored = cuts(cutter, row.restored, row.noise) if decided(row) else (row.careful, row.loose)
 
     TABLE.parent.mkdir(exist_ok=True)
     names = [f.name for f in fields(Token)]
@@ -205,6 +219,51 @@ def letter_of(word: str, glyphs: dict[str, float], inside: Counter) -> str | Non
     return None
 
 
+def mark_ends(rows: list[Token]) -> None:
+    text = [row for row in rows if row.kind == "P" and row.noise == "-" and row.length > 1]
+    inside = Counter(row.stem for row in text if row.place < row.length - 1)
+    places = {
+        "last word": [row for row in text if row.place == row.length],
+        "word before the last (control)": [row for row in text if row.place == row.length - 1 and row.length > 2],
+    }
+    print(f"\nends: a last word in {END} is marked when its forms in {' and '.join(STANDS_FOR)} stand before the last two words of lines {REST_FLOOR} times and more and {RATIO} times as often as the word itself")
+    print(f"      the glyph is decided when one form is {RATIO} times as common as the other")
+    for label, group in places.items():
+        hits = [(row, found) for row in group if (found := end_of(row.stem, inside))]
+        with_end = sum(row.stem.endswith(END) for row in group)
+        sure = [(row, found) for row, found in hits if len(found) == 1]
+        seen = Counter(found for _, found in sure)
+        print(f"\n  {label}: {len(group)} words, {with_end} end in {END} ({with_end / len(group):.1%})")
+        print(f"    marked {len(hits)} ({len(hits) / len(group):.1%} of the words, {len(hits) / max(with_end, 1):.0%} of those in {END}); decided {len(sure)}: " + ", ".join(f"{END}>{g} {n}" for g, n in seen.most_common()))
+        print("    " + ", ".join(f"{row.stem} {END}>{found} ({' '.join(str(inside[row.stem[:-1] + g]) for g in found)})" for row, found in hits[:SHOWN]))
+        if "control" in label:
+            continue
+
+        for row, found in hits:
+            row.end = f"{END}>{found}"
+            if len(found) == 1:
+                row.restored = row.stem[: -len(END)] + found
+
+
+def end_of(word: str, inside: Counter) -> str | None:
+    """
+    What the m at the end of a word may stand for: one glyph when the family decides, both (the commoner first)
+    when it does not, None when the word is not marked.
+    """
+    if not word.endswith(END):
+        return None
+
+    family = sorted(STANDS_FOR, key=lambda glyph: -inside[word[: -len(END)] + glyph])
+    often, seldom = (inside[word[: -len(END)] + glyph] for glyph in family)
+    if often + seldom < REST_FLOOR or often + seldom < RATIO * inside[word]:
+        return None
+    return family[0] if often >= REST_FLOOR and often >= RATIO * seldom else "".join(family)
+
+
+def decided(token: Token) -> bool:
+    return token.restored != token.written
+
+
 def letters_off(text: list[list[list[Word]]]) -> list[list[list[Word]]]:
     """
     The rule of the letters on a text given as paragraphs of lines of words, learned from the text itself.
@@ -273,13 +332,13 @@ def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
     if "unreadable" in layers and token.noise == "unreadable":
         return []
 
-    stem = "letters" in layers
+    kept = "restored" if "ends" in layers and decided(token) else "stem" if "letters" in layers else ""
     if "loose" in layers:
-        text = token.loose_stem if stem else token.loose
+        text = getattr(token, f"loose_{kept}" if kept else "loose")
     elif "careful" in layers:
-        text = token.careful_stem if stem else token.careful
+        text = getattr(token, f"careful_{kept}" if kept else "careful")
     else:
-        text = token.stem if stem else token.written
+        text = getattr(token, kept or "written")
     return [glyphs_of(part, "merged" in layers) for part in text.split()]
 
 
@@ -346,9 +405,14 @@ class Token:
     loose: str = ""
     careful_stem: str = ""
     loose_stem: str = ""
+    end: str = "-"
+    restored: str = ""
+    careful_restored: str = ""
+    loose_restored: str = ""
 
     def __post_init__(self) -> None:
         self.stem = self.stem or self.written
+        self.restored = self.restored or self.written
 
 
 VARIANTS = dict(FREE_VARIANTS, sh="ch")

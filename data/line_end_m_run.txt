@@ -1,0 +1,170 @@
+CLASSES: words per 1000 ending in a or o and r, l or m; last / before the last / inside (z of the last place against the words shuffled inside the line)
+
+  hands 123: 2513 lines
+    ar                      52.1 /   86.7 /   68.2   (  -3.3)
+    al                      64.5 /   57.7 /   52.3   (  +3.3)
+    am                     134.9 /   13.5 /    4.9   ( +49.7)
+    or                      30.6 /   48.5 /   62.2   (  -7.4)
+    ol                      45.0 /   86.0 /  105.3   ( -10.0)
+    om                      25.1 /    2.0 /    1.8   ( +15.9)
+    a and r, l or m        251.5 /  158.0 /  125.4   ( +20.1)
+    o and r, l or m        100.7 /  136.5 /  169.4   (  -9.6)
+    r or l after anything  212.9 /  311.6 /  319.5   ( -11.0)
+    m after anything       169.5 /   17.1 /    7.5   ( +54.5)
+    r, l or m              382.4 /  328.7 /  326.9   (  +6.3)
+
+  hands 1: 797 lines
+    ar                      60.2 /   47.7 /   32.7   (  +3.6)
+    al                      62.7 /   35.1 /   23.0   (  +5.7)
+    am                      79.0 /    7.5 /    6.7   ( +15.9)
+    or                      27.6 /   96.6 /  118.3   (  -7.3)
+    ol                      46.4 /  138.0 /  176.8   (  -8.8)
+    om                      36.4 /    5.0 /    4.9   (  +8.6)
+    a and r, l or m        202.0 /   90.3 /   62.4   ( +13.0)
+    o and r, l or m        110.4 /  239.6 /  300.0   ( -11.4)
+    r or l after anything  210.8 /  346.3 /  375.6   (  -9.5)
+    m after anything       121.7 /   15.1 /   13.2   ( +17.4)
+    r, l or m              332.5 /  361.4 /  388.8   (  -2.8)
+
+  hands 2: 916 lines
+    ar                      45.9 /   99.3 /   79.3   (  -4.1)
+    al                      52.4 /   61.1 /   55.8   (  -0.3)
+    am                     122.3 /   10.9 /    3.7   ( +28.3)
+    or                      39.3 /   33.8 /   43.9   (  -0.2)
+    ol                      62.2 /   66.6 /   94.5   (  -3.5)
+    om                      19.7 /    0.0 /    0.0   ( +11.8)
+    a and r, l or m        220.5 /  171.4 /  138.7   (  +6.5)
+    o and r, l or m        121.2 /  100.4 /  138.4   (  -1.1)
+    r or l after anything  221.6 /  281.7 /  296.1   (  -4.2)
+    m after anything       147.4 /   10.9 /    4.2   ( +30.5)
+    r, l or m              369.0 /  292.6 /  300.3   (  +5.0)
+
+  hands 3: 800 lines
+    ar                      51.2 /  111.2 /   84.3   (  -3.3)
+    al                      80.0 /   76.2 /   71.3   (  +1.2)
+    am                     205.0 /   22.5 /    4.7   ( +34.9)
+    or                      23.8 /   17.5 /   37.9   (  -2.0)
+    ol                      23.8 /   56.2 /   61.2   (  -4.1)
+    om                      20.0 /    1.2 /    1.4   (  +9.0)
+    a and r, l or m        336.2 /  210.0 /  160.3   ( +12.3)
+    o and r, l or m         67.5 /   75.0 /  100.5   (  -3.0)
+    r or l after anything  205.0 /  311.2 /  300.4   (  -5.6)
+    m after anything       242.5 /   26.2 /    6.4   ( +39.4)
+    r, l or m              447.5 /  337.5 /  306.8   (  +8.3)
+
+
+STEMS: the forms in r, l and m of one stem, per 1000 words, last word / the words before it; in brackets the count at the end and the count expected from the rate before the end
+
+  hands 123: 2513 lines; all the families together 382 / 327
+    stem                 r             l             m       r + l + m   (at the end r l m; expected r + l + m)
+    o           5.2 / 14.8   10.7 / 21.7    3.6 /  0.2     19.5 / 36.7   (13 27 9; 92)
+    cho         1.2 / 10.2    0.4 / 19.6    1.6 /  0.3      3.2 / 30.2   (3 1 4; 76)
+    a           8.0 / 11.3    9.6 /  6.8   15.9 /  0.5     33.4 / 18.7   (20 24 40; 47)
+    oka         2.8 /  9.2    6.0 /  9.2   15.5 /  0.9     24.3 / 19.3   (7 15 39; 48)
+    da         13.9 /  8.1   11.5 /  5.7   12.7 /  0.9     38.2 / 14.6   (35 29 32; 37)
+    qoka        2.0 /  7.4    6.0 /  8.2    8.4 /  0.3     16.3 / 15.9   (5 15 21; 40)
+    cheo        1.2 /  4.7    2.8 /  9.8    2.4 /  0.3      6.4 / 14.8   (3 7 6; 37)
+    (none)      1.6 /  4.8    1.2 /  6.1    1.2 /  0.0      4.0 / 10.9   (4 3 3; 27)
+    oko         0.4 /  2.0    2.4 /  4.4    0.0 /  0.1      2.8 /  6.5   (1 6 0; 16)
+    qo          0.4 /  0.7    2.8 /  5.8    0.0 /  0.0      3.2 /  6.5   (1 7 0; 16)
+    do          1.2 /  2.3    2.0 /  3.8    1.6 /  0.0      4.8 /  6.1   (3 5 4; 15)
+    cha         1.2 /  3.4    3.6 /  1.9    4.0 /  0.2      8.8 /  5.5   (3 9 10; 14)
+    qoko        0.0 /  1.3    0.0 /  4.7    0.4 /  0.0      0.4 /  6.1   (0 0 1; 15)
+    ka          1.2 /  3.0    0.8 /  1.6    3.2 /  0.1      5.2 /  4.7   (3 2 8; 12)
+    the manuscript: chi-square 401 over 39 stems
+    shuffled inside the line: 48 ± 12; the manuscript stands +30.6 deviations from it
+    swap planted (r or l to m in 44% of the last words in r or l): 47 ± 11; the manuscript stands +32.8 deviations from it
+    other words planted (17.0% of the last words replaced by a real last word in m): 157 ± 33; the manuscript stands +7.5 deviations from it
+
+  hands 1: 797 lines; all the families together 332 / 385
+    the manuscript: chi-square 278 over 20 stems
+    shuffled inside the line: 23 ± 7; the manuscript stands +34.9 deviations from it
+    swap planted (r or l to m in 37% of the last words in r or l): 23 ± 7; the manuscript stands +34.3 deviations from it
+    other words planted (12.2% of the last words replaced by a real last word in m): 48 ± 16; the manuscript stands +14.1 deviations from it
+
+  hands 2: 916 lines; all the families together 369 / 299
+    the manuscript: chi-square 45 over 15 stems
+    shuffled inside the line: 19 ± 6; the manuscript stands +4.3 deviations from it
+    swap planted (r or l to m in 40% of the last words in r or l): 19 ± 7; the manuscript stands +3.7 deviations from it
+    other words planted (14.7% of the last words replaced by a real last word in m): 62 ± 24; the manuscript stands -0.7 deviations from it
+
+  hands 3: 800 lines; all the families together 448 / 310
+    the manuscript: chi-square 73 over 15 stems
+    shuffled inside the line: 16 ± 7; the manuscript stands +7.9 deviations from it
+    swap planted (r or l to m in 54% of the last words in r or l): 15 ± 6; the manuscript stands +9.3 deviations from it
+    other words planted (24.2% of the last words replaced by a real last word in m): 43 ± 15; the manuscript stands +2.0 deviations from it
+
+
+GUESS: the final r or l hidden on 8389 words before the last two of a line (4096 r, 4293 l); share guessed right
+  weighted = to the stems of the last words in m (worth 1448 words; one deviation of a share is about 0.5% and 1.3%)
+    always the commoner glyph (baseline)     51.2%   weighted 44.3%
+    always r (baseline under the weights)    48.8%   weighted 55.7%
+    the commoner of the hand                 52.7%   weighted 49.5%
+    the commoner on the page                 58.9%   weighted 57.0%
+    the family of the stem                   61.9%   weighted 58.4%
+    the family within the hand               60.8%   weighted 56.8%
+    the family on the page                   61.7%   weighted 58.2%
+    the family after the same last glyph     60.0%   weighted 55.8%
+    naive Bayes: stem                        61.1%   weighted 59.0%
+    naive Bayes: stem, page                  63.5%   weighted 59.7%
+    naive Bayes: stem, page, glyph before    63.4%   weighted 59.9%
+  only where the family is one-sided: share of the words decided, right among them (weighted: decided, right)
+    commoner form 5 times and  1 times the other: 80.4%, 63.0%   (73.5%, 59.1%)
+    commoner form 5 times and  2 times the other: 19.6%, 70.9%   (13.4%, 59.2%)
+    commoner form 5 times and  3 times the other: 11.1%, 79.1%   ( 6.2%, 76.5%)
+    commoner form 5 times and  5 times the other:  6.9%, 87.1%   ( 4.4%, 86.6%)
+    commoner form 5 times and 10 times the other:  3.9%, 93.1%   ( 3.0%, 94.9%)
+
+
+LAYER: what corpus.py marked (corpus/tokens.tsv)
+  hand   last words   in m  marked  decided
+  all          3915    621     381       15   in m 15.9%, marked 61% of them
+  1            1377    145      99        3   in m 10.5%, marked 68% of them
+  2            1174    162     107        3   in m 13.8%, marked 66% of them
+  3            1141    273     151        9   in m 23.9%, marked 55% of them
+  4              90     16       9        0   in m 17.8%, marked 56% of them
+  5              88     18      10        0   in m 20.5%, marked 56% of them
+  marked most: am m>rl 57, dam m>rl 54, otam m>rl 28, qokam m>lr 21, okam m>rl 20, om m>lr 14, ram m>rl 12, cham m>rl 11, oram m>lr 9, sam m>rl 8, qotam m>rl 8, dom m>lr 6, chdam m>lr 6, chom m>lr 5
+  decided: daim -> dair 4, aim -> air 4, saim -> sair 1, okaim -> okair 1, otaim -> otair 1, qokaim -> qokair 1, chetam -> chetar 1, dm -> dl 1, lm -> lr 1
+  in m and not marked: 240 words, 176 different; the careful cut divides 55% of them (of the marked 19%)
+    alam 9, olkam 8, ytam 7, aram 6, daram 5, odam 4, dalam 4, lam 4, alkam 4, darom 3, otaram 3, lcheam 3, raram 3, keam 2
+  lines:
+    f1v.1 (hand 1): kchsy chydaiin ol o l tchey char cfhar am   [m>rl]
+    f3r.2 (hand 1): ycheor chor dam qotcham cham   [m>rl]
+    f3v.6 (hand 1): or cheor kor chodaly chom   [m>lr]
+    f4r.2 (hand 1): dchor shol shol cthol shtchy chaiin choraiin chom   [m>lr]
+    f6r.3 (hand 1): foeear kshor choky os cheoeees ykeor ytaiin dam   [m>rl]
+    f6v.8 (hand 1): ychor chor okchey qokom   [m>lr]
+    f8r.4 (hand 1): qotor chor chor sheey dchol shesed chof chy dam   [m>rl]
+    f9v.7 (hand 1): qo chol chol daiin otal dor daim   [m>r]
+
+
+VOCABULARY: free variants merged; words, different words, written once of the different and of all words
+
+  text of paragraphs: 381 words marked, 15 decided
+    written  without the layer                         34863   5458  65.8% 10.30%
+    written  with the layer                            34863   5454  65.8% 10.29%
+    written  every marked word as the commoner form    34863   5435  66.1% 10.30%
+    clean    without the layer                         34390   4953  65.9%  9.49%
+    clean    with the layer                            34390   4949  65.9%  9.48%
+    clean    every marked word as the commoner form    34390   4930  66.2%  9.49%
+    careful  without the layer                         40656   3109  64.4%  4.92%
+    careful  with the layer                            40656   3105  64.4%  4.92%
+    careful  every marked word as the commoner form    40659   3098  64.6%  4.92%
+    loose    without the layer                         42401   2277  53.4%  2.87%
+    loose    with the layer                            42401   2274  53.3%  2.86%
+    loose    every marked word as the commoner form    42401   2271  53.6%  2.87%
+
+  language B, first 20000 paragraph words: 264 words marked, 11 decided
+    written  without the layer                         20000   3290  64.8% 10.66%
+    written  with the layer                            20000   3287  64.8% 10.66%
+    written  every marked word as the commoner form    20000   3268  65.2% 10.65%
+    clean    without the layer                         20000   3058  64.9%  9.93%
+    clean    with the layer                            20000   3055  65.0%  9.93%
+    clean    every marked word as the commoner form    20000   3036  65.3%  9.92%
+    careful  without the layer                         20000   1708  62.7%  5.36%
+    careful  with the layer                            20000   1706  62.7%  5.35%
+    careful  every marked word as the commoner form    20000   1698  62.8%  5.33%
+    loose    without the layer                         20000   1317  52.8%  3.48%
+    loose    with the layer                            20000   1316  52.9%  3.48%
+    loose    every marked word as the commoner form    20000   1313  53.0%  3.48%

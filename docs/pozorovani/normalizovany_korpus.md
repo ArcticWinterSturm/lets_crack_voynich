@@ -78,7 +78,7 @@ Spouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scr
 
 Čtyři úpravy, které jsou samy hypotézou a každá potřebuje vlastní kontrolu:
 
-- **Konec řádku.** Poslední slovo řádku je psané jednou dvakrát častěji než slovo uvnitř.
+- **Konec řádku.** Poslední slovo řádku je psané jednou dvakrát častěji než slovo uvnitř. Od 5. 10. má korpus pro konec řádku pomocnou vrstvu `ends` (sloupce `end`, `restored`, `careful_restored`, `loose_restored` v `data/corpus/tokens.tsv`): poslední slovo řádku na `-m`, jehož tvar na `-r` nebo `-l` je uvnitř řádků běžný, označí, a jen v 15 případech z 381 rozhodne, který znak by tam byl. Do čtyř korpusů měření nepatří, protože není jisté, že se na konci řádku něco mění ([dokument](konec_radku_m.md), `docs/FAKTA.md` A30, A31).
 - **Počet čárek.** `aiin` proti `aiiin`, `ee` proti `eee`.
 - **Pravopis ruky.** Ruka 1 píše `ain`, `or`, `cho`, kde ruce 2 a 3 píšou `aiin`, `ol`, `cheo` (H17).
 - **Začátek slova podle předchozího konce.** `k`, `ok` a `qok` se střídají podle toho, čím končí slovo před nimi (D2).
