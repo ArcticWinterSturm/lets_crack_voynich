@@ -3317,3 +3317,11 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - všech 68 strojů, nejméně / medián / nejvíc: 3 / 10 / 20, 3 / 10 / 19, 3 / 10 / 17, 3 / 11 / 17.
 - padá nejčastěji (jak je psán, z 68): slova jednou 67, `qok` po `-y` 67, `ok` po `-n` 67, `ch` s předponou 67, jednou na začátku řádku 67, koncovka → další jádro 65, vazba přes mezeru 63.
 - → typický stroj má polovinu měr proti kusu rukopisu; nejlepší šifry jsou o 3 až 9 měr níž; návod pro písaře se počtem od kusu rukopisu nepozná.
+
+### Jaký strop má škála měr: stejnorodý vzorek proti jiné části rukopisu (`scripts/metrics.py tables`, `summary`; `data/metrics/summary_run.txt`)
+- širší rozsahy z víc kusů (B, půlky, čtvrtiny; nejmenší až největší hodnota ± 5 %) nepomohly: půlka a její čtvrtiny proti druhé půlce 14 až 24 měr z 36.
+- B po stránkách střídavě (83 stránek; sudé 11 354 slov, liché 11 730): liché proti rozsahu ze sudých / sudé proti rozsahu z lichých 35 / 35 (psaný), 34 / 32 (očištěný), 34 / 33 (opatrně), 30 / 34 (volně).
+- liché stránky proti rozsahu B z tabulky (B, B1, B2): 36 / 36 / 36 / 36.
+- pro srovnání: B2 proti rozsahu z B1 23 / 25 / 26 / 25; B1 proti B2 26 / 28 / 21 / 21; A proti B 24 / 23 / 18 / 17; ruka 1 proti B 24 / 23 / 19 / 16.
+- do tabulek přibyly vzorky sudé, liché a čtvrtiny po stránkách; stroje se znovu neměřily (rozsahy pro ně se nezměnily).
+- → strop 36 platí pro vzorek téhož textu; 21 až 28 je vzdálenost dvou částí rukopisu (jiná ruka a oddíl), ne šum škály.

@@ -1954,11 +1954,13 @@ Všech 68 strojů a šifer a pět kontrol prošlo [jednou cestou měření](SYST
 
 Tohle je druhý běh, z 5. 10. První běh ze 4. 10. měl chybu (text stroje se na rozdíl od rukopisu neslučoval ve volných variantách znaků) a jeho výsledek se četl proti stropu 36, který škála nemá; obojí našla nezávislá [recenze](docs/pozorovani/recenze_2026-10-05_b.md). Starý běh je odložený v `data/metrics/machines_unmerged*`.
 
-**Výsledek:** **typický stroj je od rukopisu daleko; nejlepší šifry jsou o 3 až 9 měr pod tím, co má jiný kus rukopisu; návod pro písaře se počtem měr od kusu rukopisu nepozná.**
+**Výsledek:** **stejnorodý vzorek rukopisu má 36 měr z 36, jiná část rukopisu 21 až 28, jazyk A 17 až 24. Návod pro písaře (25 až 30) je tak blízko jako jiná část rukopisu, nejlepší šifry (16 až 20) jako jazyk A, typický stroj (10) daleko.**
 
 | kdo | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
 |---|---|---|---|---|
-| druhá půlka B proti rozsahu z první | 23 | 25 | 26 | 25 |
+| liché stránky B proti rozsahu B z tabulky (stejnorodý vzorek) | 36 | 36 | 36 | 36 |
+| liché stránky B proti rozsahu ze sudých a naopak (mimo vzorek) | 35 / 35 | 34 / 32 | 34 / 33 | 30 / 34 |
+| druhá půlka B proti rozsahu z první (jiná část: jiná ruka a oddíl) | 23 | 25 | 26 | 25 |
 | první půlka B proti rozsahu z druhé | 26 | 28 | 21 | 21 |
 | jazyk A proti rozsahu B | 24 | 23 | 18 | 17 |
 | návod pro písaře (3 běhy) | 25 | 25 | 29 | 30 |
@@ -1974,10 +1976,10 @@ Tohle je druhý běh, z 5. 10. První běh ze 4. 10. měl chybu (text stroje se 
 | kontrola: zamíchaná písmena | 9 | 11 | 16 | 17 |
 | všech 68 strojů: nejméně / medián / nejvíc | 3 / 10 / 20 | 3 / 10 / 19 | 3 / 10 / 17 | 3 / 11 / 17 |
 
-- **Jak tu škálu číst:** rukopis sám nemá 36 z 36. Když se rozsah vezme stejným pravidlem z jedné půlky B a zkouší se druhá, projde 21 až 28 měr. Jazyk A proti rozsahu B má 17 až 24.
-- **Typický stroj:** medián 10 až 11 měr, tedy polovina toho, co má jiný kus rukopisu.
-- **Nejlepší šifry nad skutečným textem** (Naibbe, S5a): 16 až 20. To je o 3 až 9 měr pod půlkou B a na úrovni jazyka A proti B.
-- **Návod pro písaře:** 25 až 30, tedy stejně jako půlka rukopisu proti druhé půlce. Počtem měr se od rukopisu nepozná. Je to ale model naučený na rukopisu a běžel třikrát.
+- **Jak tu škálu číst:** stejnorodý vzorek téhož textu (každá druhá stránka B) má proti rozsahům z tabulky 36 z 36, a mimo vzorek, proti rozsahu jen z ostatních stránek, 30 až 35. Jiná část rukopisu má 21 až 28: půlky B jdou za sebou, první je hlavně ruka 2 a druhá ruka 3, takže to nejsou dva vzorky téhož. Jazyk A proti rozsahu B má 17 až 24. Recenze, která upozornila na strop „kolem 26“, měřila tu druhou věc.
+- **Typický stroj:** medián 10 až 11 měr, míň než polovina toho, co má jiná část rukopisu.
+- **Nejlepší šifry nad skutečným textem** (Naibbe, S5a): 16 až 20. To je na úrovni jazyka A proti B a o 16 až 20 měr pod vzorkem téhož textu.
+- **Návod pro písaře:** 25 až 30, tedy tolik co jiná část rukopisu, a o 6 až 11 měr pod vzorkem téhož textu. Je to model naučený na rukopisu a běžel třikrát.
 - **Na čem padají skoro všechny stroje** (z 68, jak je psán): slova psaná jednou 67, `qok` po `-y` 67, `ok` po `-n` 67, `ch` s předponou 67, vzácná slova na začátku řádku 67, koncovka → další jádro 65, vazba přes mezeru 63. Tedy šev ve všech podobách a slova psaná jednou.
 - **Návod pro písaře má mimo rozsah** (opatrně rozdělený text): obě míry slov psaných jednou, délku častých slov, návaznost jader, vzácná slova na začátku řádku a obě míry tématu.
 - **Zamíchaná písmena** mají proti rozdělenému textu 16 až 17, stejně jako nejlepší šifry.

@@ -39,7 +39,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts uv run --
 
 - **Stejný text jako dřív.** Korpus „jak je psán“ dává do slova stejné odstavce jako starý čtenář přepisu (`tests/test_corpus.py`), takže 21 faktů síta vychází stejně jako před přestavbou.
 - **Každá vrstva má kontrolu planých zásahů.** Znak navíc: 24,1 % prvních slov řádku proti 2,1 % u druhých slov. Řez slitých slov: 85 až 90 % hranic správně na textech, kde jsou hranice známé.
-- **Strop škály je změřený.** Kolik měr projde, když se rozsah vezme z jedné půlky rukopisu a zkouší se druhá: 21 až 28 z 36. Proti tomu se má číst každý počet u stroje.
+- **Škála má změřené reference.** Stejnorodý vzorek téhož textu (každá druhá stránka B) má 36 měr z 36, mimo vzorek 30 až 35; jiná část rukopisu (jiná ruka a oddíl) 21 až 28; jazyk A 17 až 24. Proti tomu se má číst každý počet u stroje.
 - **Rozsahy jsou z dat.** Od nejnižší po nejvyšší hodnotu jazyka a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty.
 
 ## Co v systému zatím není

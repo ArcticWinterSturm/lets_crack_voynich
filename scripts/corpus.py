@@ -300,14 +300,14 @@ def lines(layers: tuple[str, ...] = (), kind: str = "P", hands: str | None = Non
     return [line for line in out.values() if line]
 
 
-def paragraphs(layers: tuple[str, ...] = (), language: str | None = None, hands: str | None = None) -> list[list[list[Word]]]:
+def paragraphs(layers: tuple[str, ...] = (), language: str | None = None, hands: str | None = None, pages: frozenset[str] | None = None) -> list[list[list[Word]]]:
     """
     The text of paragraphs as paragraphs of lines of words, cut the way lines.voynich_paragraphs cuts it.
     """
     out: list[list[list[Word]]] = []
     here, open_paragraph, closing = None, False, False
     for token in tokens():
-        if token.kind != "P" or (language and token.language != language) or (hands and token.hand not in hands):
+        if token.kind != "P" or (language and token.language != language) or (hands and token.hand not in hands) or (pages is not None and token.page not in pages):
             continue
 
         if (token.page, token.locus) != here:

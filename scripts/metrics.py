@@ -16,7 +16,8 @@ the pieces of the manuscript.
 The size of the vocabulary is taken on the first VOCABULARY words, so that a half and a whole text compare.
 The text of a machine has its free variants merged after the layers, as the corpora are read. The count of
 measures inside the range has no ceiling at the number of measures: held_out says how many a piece of the
-manuscript has inside a range made by the same rule from another piece (quarters of B are measured for that).
+manuscript has inside a range made by the same rule from another piece: alternate pages of B (a like sample of
+the same text), the halves of B that follow one another (another part: another hand and section), language A.
 
 Modes:
 tables    Measure the corpora and write metrics/tables/<corpus>.tsv.
@@ -65,8 +66,12 @@ STACKS = {
     "careful": ("noise", "letters", "careful"),
     "loose": ("noise", "letters", "loose"),
 }
-SAMPLES = ("A", "A1", "A2", "B", "B1", "B2", "B11", "B12", "B21", "B22", "hand 1", "hand 2", "hand 3")
+SAMPLES = ("A", "A1", "A2", "B", "B1", "B2", "B11", "B12", "B21", "B22", "even", "odd", "q0", "q1", "q2", "q3", "hand 1", "hand 2", "hand 3")
+STRIDES = {"even": (2, 0), "odd": (2, 1), "q0": (4, 0), "q1": (4, 1), "q2": (4, 2), "q3": (4, 3)}
 HELD_OUT = {
+    "odd pages of B against the range of the even pages": ("odd", ("even", "q0", "q2")),
+    "even pages of B against the range of the odd pages": ("even", ("odd", "q1", "q3")),
+    "odd pages of B against the range of B": ("odd", ("B", "B1", "B2")),
     "B2 against the range of B1": ("B2", ("B1", "B11", "B12")),
     "B1 against the range of B2": ("B1", ("B2", "B21", "B22")),
     "A against the range of B": ("A", ("B", "B1", "B2")),
@@ -133,11 +138,24 @@ def sample_text(stack: str, sample: str) -> Text:
     if sample.startswith("hand"):
         return corpus.paragraphs(layers, hands=sample[-1])
 
+    if sample in STRIDES:
+        step, rest = STRIDES[sample]
+        return corpus.paragraphs(layers, language="B", pages=frozenset(page for k, page in enumerate(pages_of_b()) if k % step == rest))
+
     text = corpus.paragraphs(layers, language=sample[0])
     for half in sample[1:]:
         middle = len(text) // 2
         text = text[:middle] if half == "1" else text[middle:]
     return text
+
+
+@functools.lru_cache
+def pages_of_b() -> tuple[str, ...]:
+    seen: dict[str, None] = {}
+    for token in corpus.tokens():
+        if token.kind == "P" and token.language == "B":
+            seen.setdefault(token.page)
+    return tuple(seen)
 
 
 @functools.lru_cache
@@ -347,7 +365,7 @@ def markdown() -> None:
     out += ["U každého korpusu: kolik měr má stroj v rozsahu jazyka B (medián přes jeho texty) a které jsou mimo. Text stroje prošel stejnými vrstvami jako korpus.", ""]
     for stack in STACKS:
         lines = [line.split("\t") for line in (STORE / f"machines_{stack}.tsv").read_text().splitlines()]
-        out += [f"## {CZECH_STACKS[stack]}", "", "Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack).items()) + ". Tolik má v téhle škále „sedící“ text.", "", "| stroj | textů | v rozsahu | mimo rozsah |", "|---|---|---|---|"]
+        out += [f"## {CZECH_STACKS[stack]}", "", "Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack).items()) + ". První tři čísla jsou stejnorodý vzorek téhož textu (stránky střídavě), další dvě jiná část rukopisu (půlky jdou za sebou a liší se rukou a oddílem), poslední dvě jiný jazyk a jiná ruka.", "", "| stroj | textů | v rozsahu | mimo rozsah |", "|---|---|---|---|"]
         for cells in lines[1:]:
             outside = ", ".join(MEASURES[name][1] if name in MEASURES else name for name in cells[4].split("; ") if name)
             out.append(f"| {cells[0]} | {cells[1]} | {cells[2]} z {cells[3]} | {outside} |")
@@ -426,6 +444,9 @@ def told(value: float, kind: str, floor: bool = False) -> str:
 
 
 CZECH_HELD = {
+    "odd pages of B against the range of the even pages": "liché stránky B proti rozsahu ze sudých",
+    "even pages of B against the range of the odd pages": "sudé stránky B proti rozsahu z lichých",
+    "odd pages of B against the range of B": "liché stránky B proti rozsahu B z tabulky",
     "B2 against the range of B1": "druhá půlka B proti rozsahu z první",
     "B1 against the range of B2": "první půlka B proti rozsahu z druhé",
     "A against the range of B": "jazyk A proti rozsahu B",

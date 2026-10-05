@@ -6,7 +6,7 @@ U každého korpusu: kolik měr má stroj v rozsahu jazyka B (medián přes jeho
 
 ## Jak je psán
 
-Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B proti rozsahu z první 23; první půlka B proti rozsahu z druhé 26; jazyk A proti rozsahu B 24; ruka 1 proti rozsahu B 24. Tolik má v téhle škále „sedící“ text.
+Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): liché stránky B proti rozsahu ze sudých 35; sudé stránky B proti rozsahu z lichých 35; liché stránky B proti rozsahu B z tabulky 36; druhá půlka B proti rozsahu z první 23; první půlka B proti rozsahu z druhé 26; jazyk A proti rozsahu B 24; ruka 1 proti rozsahu B 24. První tři čísla jsou stejnorodý vzorek téhož textu (stránky střídavě), další dvě jiná část rukopisu (půlky jdou za sebou a liší se rukou a oddílem), poslední dvě jiný jazyk a jiná ruka.
 
 | stroj | textů | v rozsahu | mimo rozsah |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B p
 
 ## Očištěný
 
-Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B proti rozsahu z první 25; první půlka B proti rozsahu z druhé 28; jazyk A proti rozsahu B 23; ruka 1 proti rozsahu B 23. Tolik má v téhle škále „sedící“ text.
+Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): liché stránky B proti rozsahu ze sudých 34; sudé stránky B proti rozsahu z lichých 32; liché stránky B proti rozsahu B z tabulky 36; druhá půlka B proti rozsahu z první 25; první půlka B proti rozsahu z druhé 28; jazyk A proti rozsahu B 23; ruka 1 proti rozsahu B 23. První tři čísla jsou stejnorodý vzorek téhož textu (stránky střídavě), další dvě jiná část rukopisu (půlky jdou za sebou a liší se rukou a oddílem), poslední dvě jiný jazyk a jiná ruka.
 
 | stroj | textů | v rozsahu | mimo rozsah |
 |---|---|---|---|
@@ -166,7 +166,7 @@ Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B p
 
 ## Opatrně rozdělený
 
-Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B proti rozsahu z první 26; první půlka B proti rozsahu z druhé 21; jazyk A proti rozsahu B 18; ruka 1 proti rozsahu B 19. Tolik má v téhle škále „sedící“ text.
+Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): liché stránky B proti rozsahu ze sudých 34; sudé stránky B proti rozsahu z lichých 33; liché stránky B proti rozsahu B z tabulky 36; druhá půlka B proti rozsahu z první 26; první půlka B proti rozsahu z druhé 21; jazyk A proti rozsahu B 18; ruka 1 proti rozsahu B 19. První tři čísla jsou stejnorodý vzorek téhož textu (stránky střídavě), další dvě jiná část rukopisu (půlky jdou za sebou a liší se rukou a oddílem), poslední dvě jiný jazyk a jiná ruka.
 
 | stroj | textů | v rozsahu | mimo rozsah |
 |---|---|---|---|
@@ -246,7 +246,7 @@ Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B p
 
 ## Volně rozdělený
 
-Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): druhá půlka B proti rozsahu z první 25; první půlka B proti rozsahu z druhé 21; jazyk A proti rozsahu B 17; ruka 1 proti rozsahu B 16. Tolik má v téhle škále „sedící“ text.
+Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): liché stránky B proti rozsahu ze sudých 30; sudé stránky B proti rozsahu z lichých 34; liché stránky B proti rozsahu B z tabulky 36; druhá půlka B proti rozsahu z první 25; první půlka B proti rozsahu z druhé 21; jazyk A proti rozsahu B 17; ruka 1 proti rozsahu B 16. První tři čísla jsou stejnorodý vzorek téhož textu (stránky střídavě), další dvě jiná část rukopisu (půlky jdou za sebou a liší se rukou a oddílem), poslední dvě jiný jazyk a jiná ruka.
 
 | stroj | textů | v rozsahu | mimo rozsah |
 |---|---|---|---|
