@@ -1,0 +1,9 @@
+labels                           1038 words   one glyph off   7.9%   two glyphs off  19.1%   o 22, d 19, ch 7, r 6, l 6, s 5
+labels rare in the text           473 words   one glyph off   9.7%   two glyphs off  23.0%   o 11, d 9, s 5, r 4, ch 3, y 3
+first word of a line             3772 words   one glyph off  33.1%   two glyphs off  10.6%   p 246, y 245, d 213, k 204, s 156, o 94
+second word of a line            3743 words   one glyph off   7.0%   two glyphs off  10.7%   k 55, ch 40, l 33, o 32, d 17, cph 13
+inside the line                 21352 words   one glyph off   7.3%   two glyphs off  10.9%   l 250, ch 208, k 204, o 158, p 135, d 132
+inside, lengths of the labels    1038 words   one glyph off   6.7%   two glyphs off  10.8%   ch 17, l 11, o 9, k 7, p 7, d 5
+inside, written once             1698 words   one glyph off  15.5%   two glyphs off  24.4%   d 36, ch 30, p 26, y 24, k 23, l 22
+
+the same remainder under different first glyphs on one page: 0 of 82 pairs of page and remainder

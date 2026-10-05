@@ -2764,6 +2764,30 @@ Test nevidí: klíč nad celým slovem (všechny zkoušky kromě první potřebu
 
 **Soubory:** `scripts/label_key.py`, `data/label_key_run.txt`, `docs/pozorovani/popisky_klic.md`, FAKTA I29
 
+### Jsou popisky běžná slova s jedním nebo dvěma znaky navíc vpředu?
+Sázka RemoteFox: popisky jsou normální slova, jen mají před sebou pár znaků navíc, a ten první znak je nastavení nebo klíč. U prvního slova řádku to tak je (A21). Stejné pravidlo: znak se sejme, když zbytek stojí uvnitř řádků aspoň pětkrát a aspoň desetkrát častěji než celé slovo. Zvlášť jeden znak a dva znaky. Proti prvnímu slovu řádku (kde jev známe), slovům uvnitř řádku, slovům stejné délky a slovům uvnitř řádku psaným jednou (popisky jsou vzácná slova, takže poctivé srovnání jsou vzácná slova).
+
+**Výsledek:** **ne. Popisky znak navíc vpředu nemají víc než jakákoli jiná slova.**
+
+| | slov | po sejmutí jednoho znaku zbyde běžné slovo | po sejmutí dvou |
+|---|---|---|---|
+| popisky | 1 038 | 7,9 % | 19,1 % |
+| popisky, které v textu skoro nejsou | 473 | 9,7 % | 23,0 % |
+| první slovo řádku | 3 772 | 33,1 % | 10,6 % |
+| slova uvnitř řádku | 21 352 | 7,3 % | 10,9 % |
+| uvnitř řádku, stejně dlouhá jako popisky | 1 038 | 6,7 % | 10,8 % |
+| uvnitř řádku, psaná jednou | 1 698 | 15,5 % | 24,4 % |
+
+- **Jeden znak:** popisky 7,9 %, slova uvnitř řádku 7,3 %. První slovo řádku má 33,1 %; tam jev je, u popisků ne.
+- **Dva znaky:** popisky 19,1 % proti 10,9 % uvnitř řádku, ale slova psaná jednou mají 24,4 %. Je to vlastnost vzácných slov (dá se z nich častěji ukrojit běžné slovo), ne popisků.
+- **Stejný zbytek pod různým prvním znakem na jedné stránce:** 0 z 82 dvojic stránka a zbytek. Kdyby první znak byl nastavení, čekala bych, že se tentýž zbytek na stránce vrátí s jiným znakem.
+- Sedí to s dřívějším: předponu `o-` dostává v popiscích stejná třída jader jako v textu, takže to není značka jména ([zápis](#jaky-tvar-ma-slovo-o-samote-popisky)); a záměna začátku mezi stránkami nevysvětlí nic navíc (I29).
+
+Pravidlo vidí jen znak před slovem, které je v textu běžné. Kdyby za znakem stálo slovo, které jinde není, test to nepozná.
+
+**Soubory:** `scripts/label_first_glyph.py`, `data/label_first_glyph_run.txt`, FAKTA I34
+
+
 ### Co vidí v lázních člověk z roku 1450? (šest čtenářů naslepo)
 Námět RemoteFox: subagent bez informací z projektu, s rámcem „žiješ v roce 1450 s tehdejším poznáním světa“. Šest čtenářů s různým řemeslem a krajem (lazebník, lékař, apatykář, hvězdář, alchymista, porodní bába) dostalo dvacet listů lázní zamíchaných, pod náhodnými jmény a se zakrytým číslem listu. Měli popsat, co je nakresleno a dá se spočítat, říct, co je to za knihu, seřadit listy a napsat tři věci, které by musely platit o písmu. Malý pokus na zkoušku formy.
 

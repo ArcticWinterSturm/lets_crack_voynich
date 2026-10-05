@@ -3541,3 +3541,9 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - měr z 36: tagalog 12 / 8, sardština 11 / 9, maltština 10 / 6, velština 10 / 7, amharština 8 / 11, ge'ez 5 / 7. Návaznost slov 0,139–0,445.
 - směr obecným testem u rukopisu nerozhodnut (+6,3 / +2,8 %).
 - → šev rukopisu je mělký a rozprostřený; v jazycích hluboký a nesený pár slovy nebo písmem.
+
+### Jsou popisky běžná slova se znakem navíc vpředu? (`scripts/label_first_glyph.py`, `data/label_first_glyph_run.txt`; FAKTA I34)
+
+- pravidlo A21 (zbytek uvnitř řádků ≥ 5× a ≥ 10× celé slovo), jeden znak / dva znaky: popisky 7,9 / 19,1 % (1 038); popisky vzácné v textu 9,7 / 23,0 (473); první slovo řádku 33,1 / 10,6; druhé 7,0 / 10,7; uvnitř 7,3 / 10,9; uvnitř stejné délky 6,7 / 10,8; uvnitř psaná jednou 15,5 / 24,4.
+- sejmuté znaky u popisků: o 22, d 19, ch 7, r 6, l 6, s 5. Stejný zbytek pod různým znakem na stránce 0 z 82.
+- → ne.
