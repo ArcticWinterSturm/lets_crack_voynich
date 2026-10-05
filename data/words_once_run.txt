@@ -1,0 +1,231 @@
+COUNTS: text of paragraphs of the whole manuscript, free variants merged
+  corpus        words different  once  share   cut to the end:  words different  once  share
+  as written    34863      5458  3590  65.8%                    45292      1699   627  36.9%
+  clean         34390      4953  3262  65.9%                    43806      1624   619  38.1%
+  careful       40656      3109  2002  64.4%                    44296      1616   626  38.7%
+  loose         42401      2277  1215  53.4%                    43806      1668   628  37.6%
+  the loose cut done here on merged words differs from the column of the table in 0 of 34390 words
+  spaces inside lines: certain 27139, uncertain 2407, a drawing 715; every layer reads the uncertain space as a space
+  what if the uncertain space is no space (clean):  31983      5845  4061  69.5%                    43187      1660   637  38.4%
+
+KINDS: the 1215 words written once in the loose corpus
+  chain of 3 words               570 (46.9%)  length 7.08: 3:2 4:15 5:58 6:131 7:153 8:125 9:54 10:19 11:10 12:3
+      pachys chokokody oaorar podairol chechdain kedaleey dykeedain choolkeey choek arodaim chopalchedy cheoseesey chokals olchdar rolchedy rolchey ololchey rcheedar olardy qolchedar lkalol chosals daldaldy chekydy odarin okeeylchedy keedaram dlls lkldain kararo kolchoror qokeeylkain oparamoky lkechey chedaikain soarar lodas araral olchedain oranol
+  one word of the pattern        444 (36.5%)  length 5.00: 2:7 3:39 4:113 5:130 6:104 7:45 8:4 9:2
+      okchoy ychkain dkchy ypcheey dkchan qokay eeeoly ykchar okeeesy dodl ochckho chkchory dr ykcheody dchair ypal pchdly qey qokary oiny qockhes qopary ypcho pcheoly ycheary qokchas qokches ykeeeo chkeeody eeal cheodl ykeeos opoir okr kear qoeeear okeeosy keeoy oeain oeeody
+  leftover of the loose cut      174 (14.3%)  length 4.06: 2:14 3:37 4:67 5:40 6:13 7:3
+      ckhi oeom kcheal chds scheor ochky schsy dkchr qopchee oiry ochsy ckhee ood ycph qockhod oksy ykai deam oeea chche eeed dcheed ses dched ypchd kesy cpheeed yr ykaidy qocphee okeesy diy opcheal chei chpai sd opai kir dked scheod
+  chain of 4 words                27 ( 2.2%)  length 8.67: 7:6 8:7 9:7 10:4 11:3
+      ydaraichy oesearies olalade poleedaran rorarol korolchsdy oloqorain poalchsal qokechoep pcheoepoain rorarydain orolodain oraroekeol lchodykeodal soepchocphy larorol rairapy raralchl chdykairylam lcheoekam ararykeop polorarom oarorold qepoepy airorlchy chkaidararal pchallarar
+  the chains: 597 words, 1818 pieces, 292 different; made only of words standing 10 times and more: 480 (80%)
+    the twelve commonest pieces make 43% of the pieces: l 132, ol 123, al 64, or 63, ar 59, r 56, che 55, ch 54, dal 50, dy 43, o 43, dar 41
+    the same pieces as words of the loose corpus: l 3.0%, ol 4.0%, al 1.4%, or 1.8%, ar 1.6%, r 1.0%, che 2.2%, ch 1.9%, dal 1.1%, dy 1.2%, o 1.1%, dar 1.2%; together 21% of the words
+    all words of the loose corpus: length 3.48; a piece of a chain: 2.35
+
+CHAINS OF COMMON WORDS (loose corpus): 394 words stand 10 times and more and make 91% of the 42401 words; 2277 different, 1215 once
+  the fewest common words a word is a chain of (the word itself does not count)
+                                        words    two  three   four   more   none  two or three
+    the words once                       1215    329    613    141     27    105           78%
+      outside the pattern                 597      0    469     94     20     14           79%
+      one word of the pattern             618    329    144     47      7     91           77%
+      their glyphs in another order      1215     95    211    249    289    371           25%
+    words written 2 to 4 times            482    339     96     13      1     33           90%
+      outside the pattern                  35      0     35      0      0      0          100%
+      one word of the pattern             447    339     61     13      1     33           89%
+    words written 10 times and more       394    360      9      1      0     24           94%
+    the 105 words once that are no chain: ckhi cphealy chokoiche cpham cphod pois cheoi oesearies ochon cphos cphchar ykchon cphdy qd qchod ycph cphom qkchol qocphody chcpheor im oallchdm qckhsy qkor qckhdy ym qsolkeedy sois qckhear solchiyd cpheeed cpheal qkcheey qkory qkeeody qkar diy qois qcphey qchor
+  length in glyphs, share of the group:      1     2     3     4     5     6     7     8     9    10    11    12   mean
+    words once                            0.0%  1.7%  6.4% 16.0% 18.8% 20.4% 17.0% 11.2%  5.2%  1.9%  1.1%  0.2%   5.92
+    all words                             9.8% 18.9% 23.2% 24.1% 13.5%  7.6%  2.3%  0.4%  0.1%  0.1%  0.0%  0.0%   3.48
+    different words                       0.7%  4.6% 12.0% 21.7% 22.0% 17.3% 10.9%  6.5%  2.8%  1.0%  0.6%  0.1%   5.17
+  last glyph, words once / all words: s 9.5% / 2.8%, d 6.0% / 2.5%, m 5.7% / 2.2%, l 11.6% / 20.1%, r 14.6% / 14.2%, n 9.7% / 13.6%, y 33.9% / 33.3%
+
+A. A MISSING SPACE
+  the manuscript
+    seam inside a glued word written once, scored by the seams between written words of the even pages (15272 seams); bits, 0 = no tie
+                          words  inside  ordinary word  control 1  control 2  another order
+      three and more        597  +0.246         +0.271     +0.179     -0.220         -0.068
+        after -l: inside (  433) k 22% ch 22% o 20% a 10% d 10%   across a space ( 2552) ch 34% o 19% d 13% k 9% q 9%   distance 0.29, control 1 0.08
+        after -r: inside (  223) a 40% o 38% ch 12% d 4% k 1%   across a space ( 2395) ch 34% o 25% a 17% q 6% y 5%   distance 0.38, control 1 0.09
+        after -y: inside (   77) d 32% k 23% r 12% l 9% q 5%   across a space ( 6270) q 27% ch 19% o 19% d 10% k 7%   distance 0.57, control 1 0.16
+      two                  2099  +0.194         +0.282     +0.174     -0.220         -0.009
+        after -l: inside (  604) k 24% ch 22% o 15% d 15% a 7%   across a space ( 2552) ch 34% o 19% d 13% k 9% q 9%   distance 0.31, control 1 0.07
+        after -r: inside (  261) o 30% a 26% ch 24% d 7% k 3%   across a space ( 2395) ch 34% o 25% a 17% q 6% y 5%   distance 0.24, control 1 0.08
+        after -y: inside (  200) k 34% d 23% ch 10% o 8% p 5%   across a space ( 6270) q 27% ch 19% o 19% d 10% k 7%   distance 0.50, control 1 0.14
+      ordinary word: what the seam would score if the next piece were an ordinary follower of the same last glyph; control 1: written neighbours of the odd pages glued and cut by the same function;
+      control 2: random words glued; distance: half the sum of the differences of the shares (0 the same mix, 1 nothing shared), control 1 drawn as many times as the group has seams
+    do the pieces stand on their own, as written words 10 times and more, and is the pair of neighbouring pieces also written apart?
+                          all pieces alone  pairs  apart  reversed  ordinary follower  its reverse  random word
+      three and more                   49%    718  57.8%     49.6%              58.6%        48.2%        41.9%
+      two                              42%    888  34.8%     28.5%              50.4%        41.8%        35.7%
+      pairs: both pieces stand on their own; ordinary follower: a word standing on its own that follows the same front piece across a space, the pair counted without that place
+  planted: the same pieces, a space dropped by the piece in front of it only
+    seam inside a glued word written once, scored by the seams between written words of the even pages (15264 seams); bits, 0 = no tie
+                          words  inside  ordinary word  control 1  control 2  another order
+      three and more        676  +0.304         +0.371     +0.226     -0.265         -0.116
+        after -l: inside (  534) ch 34% k 18% o 16% l 11% d 5%   across a space ( 2594) ch 30% o 17% d 15% k 14% q 7%   distance 0.16, control 1 0.06
+        after -r: inside (  219) ch 32% o 31% a 21% l 5% q 3%   across a space ( 2354) ch 31% o 26% a 21% q 5% d 4%   distance 0.12, control 1 0.08
+        after -y: inside (  203) o 23% q 21% ch 19% l 10% d 7%   across a space ( 6036) q 27% ch 19% o 18% d 11% k 7%   distance 0.12, control 1 0.14
+      two                  2774  +0.153         +0.347     +0.229     -0.273         -0.075
+        after -l: inside (  809) ch 26% o 21% k 14% d 11% q 7%   across a space ( 2594) ch 30% o 17% d 15% k 14% q 7%   distance 0.12, control 1 0.05
+        after -r: inside (  438) ch 30% o 27% a 13% q 6% d 6%   across a space ( 2354) ch 31% o 26% a 21% q 5% d 4%   distance 0.10, control 1 0.06
+        after -y: inside (  549) o 23% q 22% ch 17% d 12% k 10%   across a space ( 6036) q 27% ch 19% o 18% d 11% k 7%   distance 0.12, control 1 0.11
+      ordinary word: what the seam would score if the next piece were an ordinary follower of the same last glyph; control 1: written neighbours of the odd pages glued and cut by the same function;
+      control 2: random words glued; distance: half the sum of the differences of the shares (0 the same mix, 1 nothing shared), control 1 drawn as many times as the group has seams
+    do the pieces stand on their own, as written words 10 times and more, and is the pair of neighbouring pieces also written apart?
+                          all pieces alone  pairs  apart  reversed  ordinary follower  its reverse  random word
+      three and more                   58%   1016  57.9%     40.9%              67.2%        49.1%        39.1%
+      two                              50%   1393  33.9%     30.9%              51.5%        41.9%        34.3%
+      pairs: both pieces stand on their own; ordinary follower: a word standing on its own that follows the same front piece across a space, the pair counted without that place
+  labels glued of three and more (113), by the seams of the text: +0.373; if the next piece were an ordinary word +0.274
+  how many written words are glued of 1, 2, 3, 4 and more words of the pattern (clean corpus)
+    the manuscript                                    25690   8011    662     27
+    every space dropped with one share                26932   5849   1255    330
+    the share of the piece in front of the space      26464   6447   1103    267
+    and whether that piece is itself glued            25806   7643    776     93
+    share of spaces dropped 23.7%; by the piece in front: ol 59%, dain 1%, l 88%, chedy 1%, che 97%, ain 2%, chey 3%, or 26%, chol 18%, ch 95%, qokain 0%, ar 23%, okain 0%, cho 56%
+    after a piece that stands free 27.3%, after a piece that is itself glued 9.1%
+
+B. NAMES KEPT WHOLE
+  the premise: is the length of words narrow, and does a long word come with a short neighbour?
+                                                 length  spread  spread/length  neighbours
+    manuscript, clean                              4.29    1.56           0.36      +0.199   (words inside lines; shuffled inside the line +0.109, +15.2 deviations)
+    manuscript, loose                              3.47    1.54           0.44      +0.094   (words inside lines; shuffled inside the line +0.036, +11.6 deviations)
+    manuscript, cut to the end                     3.38    1.49           0.44      +0.116   (words inside lines; shuffled inside the line +0.038, +17.7 deviations)
+    518 texts of data/period in Latin letters    4.40 (3.74 to 5.87)   2.33 (1.91 to 2.91)   0.52 (0.43 to 0.61)   -0.11 (-0.24 to -0.00)
+    the same texts, a space every 4.7 letters    4.94 (4.90 to 4.99)   0.86 (0.81 to 0.95)   0.17 (0.16 to 0.19)   -0.01 (-0.04 to 0.02)
+    columns of the texts: length, spread, spread/length, tie of the lengths of neighbours; median (5 % to 95 % of the texts)
+    space every 4.7 letters: at the allowed place nearest to 4.67 letters from the last space; allowed is the end of a word and the place between a vowel and a consonant
+  payback: the word after and before a word once of 7 glyphs and more inside a line (clean corpus, lines of 6 words and more, first and last word left out)
+    the manuscript                                             after 4.63 (shuffled 4.50, +2.3)   before 4.60 (shuffled 4.51, +1.9)   556 places
+    planted: after 30% of them the shortest word of the line   after 4.05 (shuffled 4.50, -7.3)   before 4.64 (shuffled 4.49, +2.4)   556 places
+    hand 1: the other words inside the 73 lines with a word glued of three and more are 3.81 glyphs long, the words inside the other 724 lines 3.73
+    hand 2: the other words inside the 121 lines with a word glued of three and more are 4.18 glyphs long, the words inside the other 795 lines 4.24
+    hand 3: the other words inside the 142 lines with a word glued of three and more are 4.39 glyphs long, the words inside the other 658 lines 4.43
+  where they stand: of the written words of a place, how many hold a word once (counted over all loci of the manuscript, loose corpus)
+                                        words   chain  one word of the pattern  length
+    text, inside a piece of writing     24913    1.1%                     1.3%    4.30
+    text, first word of a line           3360    1.4%                     1.8%    4.33
+    text, first word of a paragraph       740   10.0%                     3.4%    5.08
+    text, first word behind a drawing     731    0.8%                     2.6%    4.13
+    text, last word of a line            4100    4.1%                     2.4%    4.21
+    text, last word before a drawing      715    2.8%                     2.8%    3.71
+    text, at an uncertain space          4582    0.9%                     1.0%    3.12
+    labels                               1119    9.3%                     3.3%    4.89
+    circles                              2280    3.3%                     2.6%    4.33
+    rays                                  341    5.6%                     4.7%    4.71
+    text, hand 1                        10246    1.4%                     2.5%    3.92
+    text, hand 2                        10711    1.5%                     0.9%    4.33
+    text, hand 3                        11591    2.2%                     1.3%    4.57
+    text, section A                       275    2.9%                     3.3%    4.38
+    text, section B                      6204    1.3%                     0.7%    4.42
+    text, section C                       678    2.1%                     0.9%    4.30
+    text, section H                     11236    1.2%                     2.2%    3.95
+    text, section P                      2256    1.9%                     2.3%    4.24
+    text, section S                     11475    2.3%                     1.3%    4.58
+    text, section T                      2266    2.1%                     1.5%    4.26
+    the chains of the shortest pieces (ar ar al, l ol or): where they stand
+                                                                                words  last of a line  before a drawing  first of a line  length
+      written words glued of three and more, every piece of 2 glyphs at most      133           39.8%              2.3%             6.0%    5.23
+        of them written once                                                       95           44.2%              1.1%             7.4%    5.26
+      the other written words glued of three and more                             556           24.6%              3.4%            21.8%    7.40
+      all written words of the text                                             34390           11.9%              2.1%            11.9%    4.29
+      written words of the same lengths as the first group stand last of a line in 11.0%; all written words in 11.9%
+    a piece of writing: a line, or the part of a line on one side of a drawing
+    by length of the written word, words holding a word once (chain or not): labels against words inside pieces of writing of the text
+      1: 0% / 0%   2: 2% / 0%   3: 2% / 1%   4: 3% / 1%   5: 6% / 2%   6: 16% / 4%   7: 28% / 8%   8: 56% / 21%
+  a near copy (the same run of pieces, at most one different, glued or apart) on the same page, against the chance from the other pages of the hand
+                                                  runs  own page  by chance  times
+    chains of 3 written once                       570     33.2%      25.2%   1.31
+    ordinary runs of 3 written words              2410     25.3%      18.4%   1.38
+    planted: 10% of the chains written again       570     39.8%      25.3%   1.57
+  a piece written twice in a row inside a chain (dal dal ol)
+    of the 1221 seams inside chains: 2.5%; the same pieces in another order 1.9%; the same front piece before a written space is followed by itself in 0.9%
+  two glyphs written twice in a row (xyxy): 45 of the 1215 words once; words of the same lengths written more than once would give 12.6; 52 of all 2277 different words
+    in the chains 45; the same pieces in another order 26.1 (+8.5 deviations)
+
+C. ERRORS: a text of the 574 words standing 5 times and more after the cut to the end (1764 rarer words replaced by them), glued with the shares of the manuscript, with planted errors
+                                       rate |        clean |        loose length | cut to the end: different  once  twice   3-4  length of once  near  outside loose
+  the manuscript                            |  4953   3262 |  2277   1215   5.92 |                      1624   619    229   202            4.73   89%            597
+  finite stock, glued, no errors       0.0% |  4585   3229 |  1521    847   8.06 |                       670    83     10     6            4.48   98%            711
+  errors: shapes (a/o, o/y, r/s, r/n, l/r, s/d, m/r, m/l, k/p, ch/ee, e more or less)
+                                       2.0% |  4739   3326 |  1588    897   7.94 |                       762   149     23    20            4.60   98%            708
+                                       5.0% |  4906   3462 |  1694    963   7.74 |                       855   210     35    40            4.57   98%            722
+                                      10.0% |  5151   3631 |  1841   1064   7.57 |                       957   256     68    52            4.60   98%            767
+                                      20.0% |  5521   3881 |  2019   1147   7.43 |                      1116   309    112    75            4.72   98%            792
+                                      40.0% |  5980   4136 |  2252   1242   7.48 |                      1262   325    139   144            4.64   97%            890
+  errors: strokes (any glyph doubled or left out)
+                                       2.0% |  4840   3421 |  1631    945   7.83 |                       763   148     21    18            4.34   99%            756
+                                       5.0% |  5063   3564 |  1737   1005   7.70 |                       823   169     41    34            4.16   99%            795
+                                      10.0% |  5370   3736 |  1915   1131   7.57 |                       913   206     66    38            4.36  100%            882
+                                      20.0% |  5837   4053 |  2203   1328   7.46 |                      1028   267     56    79            4.24   99%           1045
+                                      40.0% |  6549   4519 |  2679   1671   7.35 |                      1183   294    112   120            4.51   97%           1334
+  errors: any glyph changed, added or left out
+                                       2.0% |  4909   3512 |  1680    971   7.61 |                       833   197     40    25            4.00   99%            734
+                                       5.0% |  5282   3817 |  1886   1115   7.35 |                       980   285     58    47            4.09   99%            804
+                                      10.0% |  5942   4357 |  2193   1311   7.05 |                      1213   404    111    85            4.26   99%            896
+                                      20.0% |  7016   5150 |  2616   1591   6.98 |                      1455   508    156   125            4.39   99%           1076
+                                      40.0% |  8599   6211 |  3405   2179   6.76 |                      1838   672    206   202            4.49   99%           1490
+  rate: the share of written words with one error
+  clean, loose: different words and words once; length: of the words once of the loose corpus
+  near: of the words once after the cut to the end, how many are one glyph (changed, added, left out) from a word of the stock; outside loose: words once of the loose corpus outside the pattern
+
+D. EDGES OF WRITING: the 618 words once of the loose corpus that are one word of the pattern (chains left out)
+  known = written 2 times and more in the loose corpus
+  ends in m, last word of a piece of writing: 20; with r or l known 14 (70%); with n or s (control) 7
+  ends in m, elsewhere (control): 13; with r or l known 11 (85%)
+  the loose corpus with the layer ends (m read as r or l where the family decides):  42401      2274  1213  53.3%
+  first word of a line           61 words once; begin with one of ydskp: 36 (59%); the rest known: 26 (72% of them)  ychkain dchoy ychair yees ykcholy kcheain schesy yckho
+  first word of a paragraph      20 words once; begin with one of ydskp: 14 (70%); the rest known: 10 (71% of them)  kchsy pchr pais kchoin pchesy kchea poi kay
+  first word behind a drawing    19 words once; begin with one of ydskp: 13 (68%); the rest known: 9 (69% of them)  dkcheey schody ykchain dkol schor dchd dchar yckhol
+  not first (control)           421 words once; begin with one of ydskp: 131 (31%); the rest known: 93 (71% of them)  seees kchom ykoy pchoy dkchy deees deol kcheal
+  the last glyph of the words once that are one word of the pattern: taken off, or read as another closing glyph, is the word known?
+            words  of once  of all words  taken off  another    ends a piece   the three best others
+    -s         77    12.5%          2.8%        52%      83%             16%   y 42% r 35% l 32%
+    -d         51     8.3%          2.5%        55%      75%             27%   y 43% l 37% r 29%
+    -m         33     5.3%          2.2%        33%      82%             67%   r 64% l 52% n 21%
+    -l         70    11.3%         20.1%        36%      47%              6%   y 27% r 19% s 14%
+    -r         85    13.8%         14.2%        25%      42%             19%   l 19% y 16% d 14%
+    -n         40     6.5%         13.6%        15%      28%             15%   l 20% r 20% m 12%
+    -y        196    31.7%         33.3%        44%      10%             31%   l 9% r 8% d 7%
+  is the s the first glyph of the next word? 65 words once in -s before another word: the rest and s + the next word both known 14; with the word before instead of the next (control) 10
+
+E. RARE SETTINGS: the text cut to the end, 43806 words, 1624 different, 619 once; a word = front piece + count of e + back piece
+  different front pieces 69, counts of e 4, back pieces 74; front pieces standing once 8, back pieces standing once 9
+  words once whose front piece and back piece both stand 5 times and more: 89%
+  words once whose front piece and back piece both stand 10 times and more: 84%
+  words once whose front piece and back piece both stand 50 times and more: 55%
+  places of the pattern filled: words once 4.27, all words 3.15, different words written more than once 3.85
+  the back pieces of the words once, with their share among all words: -y 37 (17.4%), -s 30 (1.0%), -ar 26 (6.2%), -al 26 (5.6%), -ody 25 (1.9%), -sy 24 (0.1%), -dy 23 (11.1%), -or 22 (3.5%), -o 22 (3.6%), -os 22 (0.6%), -ain 20 (12.3%), -ol 19 (6.5%), -d 19 (1.2%), -od 18 (0.5%), -r 18 (3.2%), -0 17 (10.0%)
+  the front pieces of the words once, with their share among all words: ch- 31 (22.7%), ok- 27 (8.9%), d- 25 (10.9%), 0- 25 (11.9%), o- 24 (9.1%), k- 23 (7.1%), yk- 19 (1.9%), s- 18 (2.7%), qok- 18 (8.3%), dch- 17 (0.5%), qopch- 16 (0.3%), kch- 15 (1.6%), opch- 15 (0.6%), ckh- 14 (2.2%), qockh- 14 (0.2%), cph- 13 (0.4%)
+  a text of as many words that draws the pieces at random with the shares of the manuscript (20 runs): different words, once, share, of the words once one glyph from a word standing 5 times and more
+    the manuscript                                    1624    619  38.1%    89%
+    front, count of e and back each on its own        2416    894  37.0%    72%
+    front on its own, count of e with its back        1997    726  36.3%    86%
+  texts without names and without errors, glued with the shares of the manuscript and read as the manuscript is
+                                       rate |        clean |        loose length | cut to the end: different  once  twice   3-4  length of once  near  outside loose
+  the manuscript                            |  4953   3262 |  2277   1215   5.92 |                      1624   619    229   202            4.73   89%            597
+  its words, its order, glued anew          |  5556   3972 |  2434   1376   7.00 |                      1651   633    221   227            4.73   89%            738
+  its words, its order, glued anew          |  5645   4067 |  2428   1372   6.81 |                      1657   642    222   212            4.75   89%            706
+  its words in a random order               |  6485   4891 |  2529   1428   7.08 |                      1738   670    236   229            4.76   89%            728
+  its words in a random order               |  6476   4857 |  2516   1424   7.01 |                      1731   663    239   222            4.79   88%            726
+  only the 574 words standing 5+            |  4576   3200 |  1539    865   7.86 |                       695   104     14    14            4.56   98%            695
+  only the 574 words standing 5+            |  4507   3143 |  1516    835   7.94 |                       664    80      8     6            4.42  100%            684
+  the same, drawn at random                 |  5507   4044 |  1748   1022   8.00 |                       840   192     36    60            4.43   98%            775
+  the same, drawn at random                 |  5533   4071 |  1750   1040   7.87 |                       825   182     37    63            4.41   97%            764
+  words of three pieces drawn at random        |  8182   6503 |  2824   1420   7.06 |                      2147   776    289   273            4.81   84%            635
+  words of three pieces drawn at random        |  8212   6512 |  2841   1489   7.04 |                      2121   791    258   264            4.82   85%            654
+
+BOTTOM LINE: the first 20000 words of the text of paragraphs of language B; different words, written once, share of the different, share of the words
+  cut into words standing alone: a word outside the pattern is cut only when it is a chain of written words standing 10 times and more (408 words); otherwise it stays whole
+  corpus                   as it is                cut into words standing alone              cut to the end         
+  as written       3290   2132   64.8%  10.66%       1765   1027   58.2%   5.13%       1038    424   40.8%   2.12%
+  clean            3058   1986   64.9%   9.93%       1574    897   57.0%   4.49%        989    409   41.4%   2.04%
+  careful          1708   1071   62.7%   5.36%       1361    764   56.1%   3.82%        970    400   41.2%   2.00%
+  loose            1317    696   52.8%   3.48%       1156    524   45.3%   2.62%       1021    427   41.8%   2.14%
+  hand 1, clean, first 10000 words:     2087   1377   66.0%  13.77%       1198    663   55.3%   6.63%        907    408   45.0%   4.08%
+  hand 2, clean, first 10000 words:     1627   1035   63.6%  10.35%        857    442   51.6%   4.42%        631    289   45.8%   2.89%
+  hand 3, clean, first 10000 words:     2214   1462   66.0%  14.62%       1205    687   57.0%   6.87%        796    344   43.2%   3.44%
+  language B, clean, cut into words standing alone, the whole text: 1121 words once, of them outside the pattern and not a chain of such words 711: chypchey ykecheol olchep polor chekedar oloeedy choekeey chpadar kolpy qepchedy okaio polkechol checkhedchy soeeedy pcheypchdar pchcphy chykaidy eeokal qokeche qoparain adam polkeeey olpcheey paradam lkeechedy okaikam opolkain qopchcphy chockhed qoeechy okeearam okeechey pollain pchorain pcheoor pchockheody lkeeedam cphochy qopchdar keedor
+
+1215 words written to words_once.tsv: chain 597, rare setting, known pieces 357, leftover of the loose cut 159, start of writing: a glyph before a known word 47, rare setting, a rare piece 41, end of writing: m, the form in r or l is known 14

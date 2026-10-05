@@ -3412,3 +3412,16 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - proti zamíchání uvnitř kusu řádku (200×): +6,5; +3,0; +5,5; +2,7.
 - psané jednou: 22,2 / 18,7 / 10,5 %. Končí na `m`: před kresbou 2,9 %, konec řádku 15,6 %; na `ly`, `ry` 5,2 a 6,8 %.
 - → začátek patří každému začátku psaní; do TODO: příznak přerušeného řádku v korpusu a vzorky souvislého textu.
+
+### Co jsou slova psaná jednou? (`scripts/words_once.py`, `data/words_once_run.txt`, `data/words_once.tsv`; `docs/pozorovani/slova_jednou.md`, `images/jednou/`; FAKTA A36 až A44; dva subagenti, první zastaven omylem, druhý převzal skript)
+
+- rychlý počet hlavní relace reprodukován (394 běžných slov, 91 % textu; 329 / 613 / 141 / 27 / 105), ale nerozlišuje: ze dvou nebo tří běžných slov jde složit 78 % slov jednou, 77 % slov vzorce, 90 % slov psaných 2 až 4krát, 94 % běžných slov; zamíchané znaky 25 %. Vrchol délky 6 znaků (20,4 %), ne 7; průměr 5,92 proti 3,48.
+- řez do konce (slova mimo `slot_rings.PATTERN` na slova vzorce): text odstavců 627 / 619 / 626 / 628 slov jednou místo 3 590 / 3 262 / 2 002 / 1 215; 37 až 39 % různých. B 20 000: 1 038 / 989 / 970 / 1 021 různých, 424 / 409 / 400 / 427 jednou. Opatrnější mez: 1 027 / 897 / 764 / 524 (58 / 57 / 56 / 45 %); rozdíl dělá 711 slov typu `chekedar`, `polor`, `chypchey`. Po rukou na 10 000 do konce: 408 / 289 / 344, 45 / 46 / 43 %.
+- zásoby: 574 kusů v pořadí rukopisu se slepováním 3 229 z 4 585 = 70 % (očištěný, rukopis 66 %), 847 z 1 521 = 56 % (volný, 53 %), 83 z 670 = 12 % (do konce); losovaná 22 až 23 %; přední × zadní díl 36 až 37 % (rukopis 38,1 %).
+- A: dvojice kusů i s mezerou 57,8 % (obyčejný následník 58,6 %, náhodné slovo 41,9 %); šev uvnitř proti šev přes mezeru 0,29 / 0,38 / 0,57 (kontrola 0,08 / 0,09 / 0,16); 662 slov ze tří kusů proti 1 103 při nezávislém vynechání.
+- B: rozptyl délky ku délce 0,36; texty 0,52; dělené po 4,7 znaku 0,17. Za dlouhým slovem 4,63 proti 4,50 (zasazeno 4,05). Návrat 1,31 proti 1,38 (zasazeno 1,57). Místo: začátek odstavce 10,0 %, popisky 9,3 %, uvnitř 1,1 %.
+- C: záměny tvarů nejvýš 325 z 619 při 40 % chybných slov; 2 až 5 % chyb přidá 65 až 200 slov.
+- D: znak navíc asi 30 slov ze 618; `-s` 12,5 % a `-d` 8,3 % slov jednou vzorce (všechna slova 2,8 a 2,5 %), s jiným koncem známé v 83 a 75 %.
+- krátké kusy: 133 slitých slov ze tří a víc kusů do dvou znaků, poslední v řádku 39,8 %.
+- skeny naslepo 30 + 30: slova jednou 23 / 6 / 1 (bez mezery / úzká / zřetelná), dvojice 1 / 4 / 24 a 1 neurčeno.
+- → podíl slov jednou dělá hlavně psaní mezer; důvod proti konečné zásobě neplatí, dokud stroje neprojdou stejným slepováním a řezem. Horní mez (jeden vzorec). Recenze neproběhla.

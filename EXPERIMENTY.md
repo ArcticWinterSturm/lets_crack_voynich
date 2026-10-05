@@ -1983,6 +1983,34 @@ Kontrola se zasazenými překlepy je hrubá: stejná míra všude, žádný mode
 
 **Soubory:** `scripts/rare_words.py`, `data/rare_words_run.txt`, FAKTA A20
 
+### Co jsou slova psaná jednou? (čtyři výklady proti sobě)
+Otázka RemoteFox: kolik slov psaných jednou tam opravdu je a nejsou slitá nebo překlepy? Na podílu slov psaných jednou stojí hlavní důvod, proč projekt vyřazuje stroje s konečnou zásobou slov (kotouče, seznamy). Zkoušely se proti sobě čtyři výklady, každý s kontrolou nebo zasazeným textem: chybí mezera; jméno, které písař nechtěl rozdělit (RemoteFox: mezery jsou dělení textu na zhruba stejně dlouhé kusy); písařská chyba; výtvor okraje psaní. K tomu prohlídka 30 dlouhých slov psaných jednou a 30 dvojic běžných sousedů na skenech, naslepo.
+
+**Výsledek:** **podíl slov psaných jednou dělá hlavně psaní mezer, ne slovník.**
+
+| jazyk B, prvních 20 000 slov, slova mimo vzorec rozdělená na slova vzorce až do konce | různých | jednou | z různých | ze všech slov |
+|---|---|---|---|---|
+| jak je psán | 1 038 | 424 | 40,8 % | 2,12 % |
+| očištěný | 989 | 409 | 41,4 % | 2,04 % |
+| opatrný řez | 970 | 400 | 41,2 % | 2,00 % |
+| volný řez | 1 021 | 427 | 41,8 % | 2,14 % |
+
+Bez dělení do konce je to 53 až 65 % a podoby se liší; po něm splynou. V celém textu odstavců zbude 619 až 628 slov psaných jednou místo 1 215 až 3 590.
+
+- **Konečná zásoba to umí.** 574 kusů (po řezu psaných aspoň pětkrát), v pořadí rukopisu a slepených podle podílů rukopisu: 70 % slov jednou v očištěném korpusu (rukopis 66 %), 56 % ve volném (53 %), 12 % po řezu do konce. Táž zásoba losovaná 22 až 23 %; přední díl × zadní díl losované nezávisle 36 až 37 % (rukopis po řezu do konce 38 %). Zásoba obsahuje i díly slov (`l`, `che`, `o`); je to seznam plus pravidlo mezer.
+- **Chybí mezera: napůl.** Pro: 80 % řetízků je jen z kusů psaných aspoň desetkrát, sousední kusy stojí i s mezerou stejně často jako obyčejní sousedé (57,8 proti 58,6 %), dlouhých slitých slov není nadbytek (662 ze tří kusů, nezávislé vynechání mezery by dalo 1 103). Proti: kusy uvnitř slitého slova na sebe navazují jinak než slova přes mezeru (po `l` uvnitř `k` 22 %, přes mezeru 9 %; vzdálenost rozložení 0,29 až 0,57, kontrola 0,08 až 0,16) a slévají se nejkratší kusy.
+- **Jméno, které písař nedělil: tři předpovědi ze čtyř ne.** Délka slov je užší než u jazyků (rozptyl ku délce 0,36 proti 0,52), ale dvakrát širší než dělení po 4,7 znaku (0,17). Slova kolem dlouhého slova jednou nejsou kratší (4,63 proti 4,50 znaku; zasazené vyrovnání by dalo 4,05). Řetízek se na stránce nevrací častěji než obyčejná trojice slov (1,31 proti 1,38). **Vyšlo místo:** řetízek psaný jednou je 10,0 % prvních slov odstavce a 9,3 % popisků, uvnitř kusu psaní 1,1 %, a délkou slova to není.
+- **Chyby: nestačí.** Věrohodné záměny tvarů dají nejvýš 325 slov jednou z 619, i když je chybných 40 % slov. Podíl chyb 2 až 5 % přidá 65 až 200 slov a vyloučit nejde.
+- **Okraje psaní: málo slov.** Znak navíc vysvětlí asi 30 slov ze 618; za kresbou je přebytek stejný jako na začátku řádku (sedí s A35). `m` na konci: záměnu nic nepodporuje.
+- **Nové:** slitá slova ze tří a víc kusů o nejvýš dvou znacích (`araral`, `lolor`, `daldalol`; 133 slov) stojí ve 39,8 % poslední v řádku; stejně dlouhá slova v 11,0 %.
+- **Skeny, naslepo:** slova psaná jednou 23 bez mezery, 6 úzká mezera, 1 zřetelná; dvojice sousedů 1 bez mezery, 4 úzká, 24 zřetelná, 1 neurčeno. Přepis čte stránku věrně.
+- **Rychlý počet z hlavní relace nic nerozlišuje.** Že 1 110 z 1 215 slov jde složit z běžných slov, platí i pro 94 % běžných slov samých; je to vlastnost stavebnice, ne důkaz slití.
+
+Meze: všechno „do konce“ stojí na jednom vzorci slova, který bere slova na `l-` a tvary jako `cheky` za slitá; je to horní mez toho, co slévání vysvětlí. Opatrnější dělení (jen slova složená celá z kusů psaných samostatně aspoň desetkrát) nechá 45 až 58 %. Stroje projektu touhle cestou neprošly. Zasazené texty mají po jednom až dvou bězích. Nezávislá recenze neproběhla.
+
+**Soubory:** `scripts/words_once.py`, `data/words_once_run.txt`, výpis všech 1 215 slov `data/words_once.tsv`, [dokument s výřezy](docs/pozorovani/slova_jednou.md), FAKTA A36 až A44
+
+
 ### Normalizovaný korpus: co udělají vrstvy se slovníkem?
 Všechna slova rukopisu se uložila do jedné tabulky s polohou a s vrstvami úprav: šum přepisu, znak navíc před prvním slovem řádku a odstavce, opatrný a volný řez slitých slov, sloučení volných variant. Znak se sejme, když začíná první slovo řádku (odstavce) aspoň 1,5krát častěji než slovo uvnitř a zbytek slova stojí uvnitř řádků aspoň pětkrát a desetkrát častěji než celé slovo. Kontrola: totéž pravidlo na druhém slově řádku. Slovník se měřil po každé vrstvě.
 
