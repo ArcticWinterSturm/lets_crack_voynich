@@ -2019,6 +2019,8 @@ Počet měr je hrubé číslo: míry nejsou nezávislé (šev se měří čtyřm
 ### Krajní podoby textu, souvislý text a jazyky stejnou cestou měření
 Námět RemoteFox po zjištění, že mezery jsou nejméně spolehlivá věc v přepisu: přidat krajní podoby textu (rozdělený co nejvíc; mezery vyhozené a nalezené znovu), měřit souvislý text zvlášť, pustit jazyky stejnou cestou jako rukopis (i slepené podle jeho zvyku a zase rozdělené) a udělat srovnání jako funkci dvou zdrojů textu. Podmínka ze čtvrté recenze: podoba textu se do měření dostane, jen když v ní rukopis vyjde jinak než text beze slov (znaky zamíchané uvnitř slov, znaky rozdané přes text, řetěz znaků řádu 1 a 2).
 
+> !! **Po páté recenzi** ([recenze](docs/pozorovani/recenze_2026-10-05_e.md)). Hlavní odpověď stojí a je pevnější: slévání nedělá z jazyka rukopis ani tehdy, když se vždy slijí právě pomocná slova (návaznost zůstane 15 až 50krát nad rukopisem) nebo přímo dvojice s největší návazností (2,5krát nad ním). Slabší, než tu stojí: čísla „klesne na 71 %“ a „řez vrátí 94 %“ dělá hlavně losování při slévání; šest jazyků se švem ho nemá téhož druhu jako rukopis (u čtyř ho nese celé předchozí slovo, ne jeho poslední znak, u dvou slabičné písmo); pásma pravítka pro A a B se překrývají; řetěz znaků řádu 2 není „text beze slov“ (84 % jeho slov jsou skutečná slova B); rozdíl A a B při stejném rozvržení drží pro šev a délku slova, pro další dvě míry ne.
+
 **Výsledek:** **rozdělení „do konce“ ani nalezené mezery korpusem nejsou; slepení nedělá z jazyka rukopis; kotouče a seznamy blíž nejsou; jazyky A a B jsou si tak blízko jako dvě díla v téže řeči.**
 
 - **Rozdělení do konce neprošlo.** Po něm má rukopis 44,8 % různých slov psaných jednou a čtyři texty beze slov 42,5 až 45,5 %; v rozsahu rukopisu jim leží všechny míry slovníku. Zůstává jako vrstva a studie, stroje se proti němu neměřily.
@@ -2491,6 +2493,8 @@ Test z páté recenze přes všechny jazykové skupiny: text zapsaný zkratkou, 
 
 ### Drží „tvarosloví ano, skladba ne“ i po rozdělení slitých slov?
 Otázka RemoteFox: děláme srovnání s jazyky a gramatiku i na takhle normalizovaném textu? Pokusy o gramatiku běžely na slovech, jak jsou psaná. Všechny staré testy se zopakovaly na opatrně a volně rozděleném textu, vždy s psaným textem vedle. Kontrola se známou odpovědí: osm textů jazyků, kterým se krátká slova slila podle zvyku rukopisu a zase rozdělila se stejnou chybovostí, jakou má opatrný řez (85 % hranic správně).
+
+> !! **Po páté recenzi** ([recenze](docs/pozorovani/recenze_2026-10-05_e.md)). Verdikt „tvarosloví ano, skladba ne“ stojí. Dvě věci níž ne tak, jak jsou napsané: (1) číslo „93 proti 380 až 703“ platí jen mezi častými slovy; přes všechna slova má rukopis 75 a jazyky 93 až 333, a hebrejština s arabštinou rozříznuté obdobným pravidlem vyjdou pod rukopisem. (2) Test mince není doklad, že slitá slova jsou slitá: psaná slova zamíchaná uvnitř stránky dají skoro totéž.
 
 **Výsledek:** **verdikt se nemění. Slévání pořadí řeči neschová: jazyky si ho po stejném zacházení udrží, rukopis ho nemá.**
 

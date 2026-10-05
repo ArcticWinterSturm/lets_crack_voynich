@@ -3516,3 +3516,17 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - vypuštěno: čísla po rukou u začátku za kresbou a podíl znaku navíc 18,4 / 10,4 / 1,0 % (stojí ve FAKTA A35 a v `EXPERIMENTY.md`), zodpovězené kroky.
 - rozpory ve starém spisu a co zvoleno: číslice na f49v „jinou rukou“ proti „otevřené“ → otevřené; síla testu kola po řádku → podle třetí recenze; „vpichy“ na f57v čteno jako dvě různé věci (neověřeno na skenu); znak navíc 24,1 % (A21) proti 18,4 % (A35) zůstává nevysvětlený rozdíl dvou měření stejným pravidlem.
 - 0 odkazů na chybějící nadpis (ověřeno zvlášť v hlavní relaci).
+
+### Pátá nezávislá recenze: přepočet a gramatika po řezu (`docs/pozorovani/recenze_2026-10-05_e.md`; subagent, šest krátkých běhů)
+
+- slévání, šest textů (latina, italština, raná nová horní němčina, stará čeština, střední angličtina, kastilština), návaznost slov v bitech, přirozený / pravidlo systému / pomocná slova vždy slitá (16–18 % mezer) / totéž 30 % / dvojice s největší návazností (22 %): latina 0,437 / 0,318 / 0,370 / 0,285 / 0,098; italština 0,170 / 0,098 / 0,148 / 0,083 / 0,021; němčina 0,107 / 0,081 / 0,106 / 0,070 / 0,018; čeština 0,228 / 0,161 / 0,226 / 0,186 / 0,056; angličtina 0,238 / 0,164 / 0,224 / 0,169 / 0,095; kastilština 0,302 / 0,230 / 0,274 / 0,207 / 0,068. Horní mez B 0,007. Zamíchaná slova slitá stejně 0,000. Hebrejština, arabština, syrština (klitika slitá pravopisem) 0,274 / 0,163 / 0,575.
+- „71 %“ dělá los: pevné slévání nechá 85–100 % návaznosti, los 57–76 %. Řez u vždy slitých slov vrátí 0,1–1,1 % hranic.
+- P48 na zamíchaném rukopisu (tři semínka): rozptyl 2,24–2,63, jednou cestou 28–31 %, s podílem podle dalšího znaku 1,26–1,32; skutečný B 2,05 / 25 % / 1,08. Z asi 1 370 míst „zvlášť“ jich po zamíchání zůstane asi 1 090.
+- P46 přes všechna slova: B 75 (opatrně), 92 (volně); jazyky slité a rozříznuté 93–333; obdobným pravidlem hebrejština 41, arabština 72.
+- návaznost po řezu u znaků zamíchaných ve slovech: opatrný 0,022–0,027 (B 0,031, rozsah 0,006–0,044), volný 0,083–0,091 (B 0,045); samostatná slova B 0,022 proti nejvýš 0,008.
+- C14: amharština a ge'ez po rozepsání slabik 0,255 a 0,258 → 0,022 a 0,045; maltština, sardština, tagalog, velština: poměr poslední znak / celé slovo 0,43–0,62 (rukopis 1,38).
+- C15 na 19 dalších dvojicích: týž jazyk 14–31, příbuzné 13–25, vzdálené 8–20; hebrejština–arabština 23 a 25; ruka 1 proti ruce 2 18 a 21.
+- A48 na bylinných stránkách (po 3 406 slovech): šev 0,147 / 0,217; délka 3,76 / 4,21; `qok` po `-y` 29 / 35 %; koncovka → další jádro 0,028 / 0,013.
+- řetěz řádu 2: 84 % slov jsou skutečná slova B; měr v rozsahu 17–23 přes šest semínek. Rozlišující míry 12 / 13 / 15 / 17 / 14 mediánem, 9 / 10 / 12 / 14 / 12 přísně.
+- ověřeno: 10 náhodných uložených běhů, 1 900 čísel shodně; 8 z 822 je zaokrouhlení tabulky na čtyři místa.
+- neprověřeno: `found_spaces.py`, vyloučení, I31, vnitřky `cut_*`.
