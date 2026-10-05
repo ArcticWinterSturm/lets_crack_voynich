@@ -226,7 +226,7 @@ Zapsané v hlavičce skriptu. První zkouška (dva texty, jen šev, slovník a n
 
 Tři věci, které nejlepšímu stroji prvního kola (P4) chybějí, zkoušené jako vedlejší účinek postupu, ne jako pravidlo navíc. Všechny varianty stojí na P4 (kruh začátků podle posledního znaku, pásek, zvyk slévat). Výpis `data/machines_selfsync_run2.txt` (dvě volání skriptu za sebou: P4 až P11 a P12 až P14), stejných deset textů.
 
-**Měřeno proti novým tabulkám.** Během druhého kola se po druhé recenzi změnil `scripts/metrics.py`: slovník se počítá na 9 000 slovech místo 10 000 (posunuly se rozsahy dvou měr slovníku, ostatních 34 je stejných). P4 má proti novým tabulkám stejných 19 / 16 / 21 / 23 měr jako v prvním kole. Strop škály není 36: kus rukopisu proti rozsahu z jiného kusu má 21 až 28 měr. Srovnávací řádky ostatních strojů se v té době přeměřovaly, takže ve výpisu jsou ze staršího běhu (`machines_unmerged_*`).
+**Měřeno proti novým tabulkám.** Během druhého kola se po druhé recenzi změnil `scripts/metrics.py`: slovník se počítá na 9 000 slovech místo 10 000 (posunuly se rozsahy dvou měr slovníku, ostatních 34 je stejných). P4 má proti novým tabulkám stejných 19 / 16 / 21 / 23 měr jako v prvním kole. Jak tu škálu číst: vzorek téhož textu (každá druhá stránka jazyka B) má 36 měr z 36, jiná část rukopisu (jiná ruka a oddíl) 21 až 28. Srovnávací řádky ostatních strojů se v té době přeměřovaly, takže ve výpisu jsou ze staršího běhu (`machines_unmerged_*`).
 
 | stroj | co má navíc proti P4 | co si bere z rukopisu navíc |
 |---|---|---|
