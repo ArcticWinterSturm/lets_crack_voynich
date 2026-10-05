@@ -21,7 +21,7 @@ Prvních 21 měr je síto faktů (`scripts/facts.py`), zbylých 17 pochází ze 
 
 | míra | co říká | jak se počítá |
 |---|---|---|
-| různých slov v prvních 10 000 | velikost slovníku | pevná délka, aby šla srovnat půlka s celkem |
+| různých slov v prvních 9 000 | velikost slovníku | pevná délka, aby šla srovnat půlka s celkem |
 | z nich jednou | kolik různých slov se vyskytne jen jednou | podíl z různých slov |
 | jednou ze všech slov | jak často čtenář takové slovo potká | podíl ze všech slov textu |
 | podíl slov psaných jednou | totéž ze síta | na prvních 9 000 slovech |

@@ -1,6 +1,6 @@
 # Stroj, který se srovnává sám: řádek tabulky podle posledního znaku na stránce
 
-> !! **Šev z postupu padá sám, zbytek jen zčásti, a pořadí řeči postup neschová.** Šifra, u které se řádek tabulky pro další slovo bere z posledního znaku právě napsaného slova a řádek písma začíná z klidu, dá šev uvnitř řádku (0,34 až 0,36 bitu; rukopis 0,24) a po rozdělení slitých slov ho má v rozsahu rukopisu v 9 textech z 10. Písař při tom nic nehlídá a čtenář čte slovo po slovu. Nejlepší varianta (P4) má v rozsahu rukopisu 19 / 16 / 21 / 23 měr z 36 ve čtyřech korpusech; řetěz s dorazem O2 má 10 / 10 / 9 / 10, list S1 18 / 18 / 17 / 15, návod pro písaře 25 / 25 / 29 / 30. Samo nepadá: podíl slov psaných jednou (41 až 52 % proti 65 %), obliba koncovek po arších, slovo vracející se ob jedno, a hlavně pořadí řeči, které je v zápisu vidět (návaznost slov 1,2 bitu proti 0,005). Pořadí schová až zápis řádku na přeskáčku podle pásku (0,04 bitu, pořád nad rozsahem).
+> !! **Šev z postupu padá sám, zbytek jen zčásti, a pořadí řeči postup neschová.** Šifra, u které se řádek tabulky pro další slovo bere z posledního znaku právě napsaného slova a řádek písma začíná z klidu, dá šev uvnitř řádku (0,34 až 0,36 bitu; rukopis 0,24) a po rozdělení slitých slov ho má v rozsahu rukopisu v 9 textech z 10. Písař při tom nic nehlídá a čtenář čte slovo po slovu. Nejlepší varianta (P4) má v rozsahu rukopisu 19 / 16 / 21 / 23 měr z 36 ve čtyřech korpusech; řetěz s dorazem O2 má 10 / 11 / 7 / 9, list S1 15 / 15 / 15 / 14, návod pro písaře 25 / 25 / 29 / 30 (tyhle tři z druhého běhu měření strojů, 5. 10.). Samo nepadá: podíl slov psaných jednou (41 až 52 % proti 65 %), obliba koncovek po arších, slovo vracející se ob jedno, a hlavně pořadí řeči, které je v zápisu vidět (návaznost slov 1,2 bitu proti 0,005). Pořadí schová až zápis řádku na přeskáčku podle pásku (0,04 bitu, pořád nad rozsahem).
 
 *Pozorování, 5. 10. 2026. Zadání RemoteFox: postavit a změřit postup psaní, u kterého pravidelnosti rukopisu vzniknou samy, bez toho, aby je písař hlídal ([požadavky z praxe](../../SIFRA.md#provedeni)). Skript `scripts/machines_selfsync.py`, výpis `data/machines_selfsync_run.txt`. Měřeno [systémem měření](../../SYSTEM.md) (36 měr, čtyři korpusy, rozsahy z půlek jazyka B), srovnání s [výsledky ostatních strojů](../system/vysledky_stroju.md).*
 
@@ -17,7 +17,7 @@
 
 ## Proč padají O2 a O10
 
-[Řetěz s dorazem](../hypotezy_agenti/mechanismus.md) je tomuhle nápadu nejblíž: stav se čte z právě napsaného slova a na začátku řádku se vrací do klidu. V novém měření má O2 10 / 10 / 9 / 10 měr a O10 7 / 8 / 10 / 9. Srovnala jsem je se stroji stejné rodiny, které mají tytéž kruhy a řetěz nemají (O1, O3, O6, O9); čísla jsou z uložených tabulek, podoba „jak je psán“.
+[Řetěz s dorazem](../hypotezy_agenti/mechanismus.md) je tomuhle nápadu nejblíž: stav se čte z právě napsaného slova a na začátku řádku se vrací do klidu. V druhém běhu měření strojů (5. 10.) má O2 10 / 11 / 7 / 9 měr a O10 10 / 10 / 8 / 11. Srovnala jsem je se stroji stejné rodiny, které mají tytéž kruhy a řetěz nemají (O1, O3, O6, O9); čísla jsou z uložených tabulek, podoba „jak je psán“.
 
 | míra | rukopis B | O2 | O10 | bez řetězu (O1, O3, O6, O9) | odkud to je |
 |---|---|---|---|---|---|
@@ -109,7 +109,7 @@ Tatáž slabika `a` se po `y` píše `qokedy` nebo `okedy`, po `n` `okedy` nebo 
 
 ## Výsledky
 
-Počet měr v rozsahu jazyka B z 36, podle mediánů přes deset textů. V závorce nejnižší a nejvyšší počet u jednotlivého textu.
+Počet měr v rozsahu jazyka B z 36, podle mediánů přes deset textů. V závorce nejnižší a nejvyšší počet u jednotlivého textu. Řádky O2, O10, S1, Naibbe, návod pro písaře a zamíchaná písmena jsou z druhého běhu měření strojů (5. 10.).
 
 | stroj | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
 |---|---|---|---|---|
@@ -124,12 +124,12 @@ Počet měr v rozsahu jazyka B z 36, podle mediánů přes deset textů. V závo
 | P3 pásek | 17 (11 až 19) | 15 (12 až 17) | 20 (16 až 20) | 23 (15 až 23) |
 | **P4 pásek a zvyk slévat** | **19** (13 až 21) | **16** (12 až 21) | **21** (15 až 21) | **23** (17 až 24) |
 | P1s kontrola, zamíchaný vstup | 17 (13 až 19) | 17 (13 až 21) | 20 (17 až 22) | 22 (18 až 24) |
-| O2 řetěz s dorazem | 10 | 10 | 9 | 10 |
-| O10 řetěz a zvyky okrajů | 7 | 8 | 10 | 9 |
-| S1 list se seznamem slov | 18 | 18 | 17 | 15 |
+| O2 řetěz s dorazem | 10 | 11 | 7 | 9 |
+| O10 řetěz a zvyky okrajů | 10 | 10 | 8 | 11 |
+| S1 list se seznamem slov | 15 | 15 | 15 | 14 |
 | Naibbe | 19 | 18 | 16 | 17 |
 | návod pro písaře | 25 | 25 | 29 | 30 |
-| kontrola: zamíchaná písmena | 11 | 12 | 18 | 17 |
+| kontrola: zamíchaná písmena | 9 | 11 | 16 | 17 |
 
 Míry, o které šlo, v podobě „jak je psán“ (mediány; tučně v rozsahu B):
 
@@ -330,7 +330,7 @@ Neřešeno. U P4 až P6 zbývá návaznost slov 0,033 až 0,038 bitu proti 0,005
 
 ## Čím si nejsem jistá
 
-- **Kolik z výsledku je zásoba tvarů.** Stroje píšou tvary rukopisu v jeho četnostech. N0 bez postupu má 12 až 16 měr a zamíchaná písmena 11 až 18. Rozdíl P4 proti N0 je 7 / 2 / 7 / 7 měr.
+- **Kolik z výsledku je zásoba tvarů.** Stroje píšou tvary rukopisu v jeho četnostech. N0 bez postupu má 12 až 16 měr a zamíchaná písmena 9 až 17 (druhý běh měření strojů, 5. 10.). Rozdíl P4 proti N0 je 7 / 2 / 7 / 7 měr.
 - **Velikost švu není nález.** Záleží na pořadí řádků a na tom, kolik vstupu začátek nese: když nenese nic (W2, každá jednotka začíná slovo), je šev 0,72. Dá se tedy naladit kamkoli mezi 0,3 a 0,7 a nejspíš i níž. Nález je jen to, že vzniká, kde se láme a co ho nese.
 - **Rozsah z půlek je úzký** a počet měr skáče: u jednoho textu 11, u jiného 19. Deset textů, jedno semeno.
 - **Míry švu proti psanému rukopisu nesedí u žádné varianty** (0 textů z 10), sedí až proti rozdělenému. V rozdělených korpusech řez sám šev přidává: stroj bez stavu má po řezu 0,11 až 0,18.

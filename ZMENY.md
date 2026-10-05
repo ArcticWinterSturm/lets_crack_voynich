@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 ráno: běží jedna věc. Subagent přepisuje v přehledových dokumentech počty měr u strojů ze starého běhu na nové. Měření samo je hotové.
+Stav k 5. 10. 2026 ráno: nic neběží. Noční práce je zapsaná níž; co z ní plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
 
 Hotové věci jsou hned níž.
 
