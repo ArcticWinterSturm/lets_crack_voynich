@@ -4,9 +4,11 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Jedna věc, dělá ji subagent (od 5. 10. večer):
+Tři věci, každou dělá subagent (od 5. 10. večer):
 
 - **Co jsou slova psaná jednou** (otázka RemoteFox). Po volném rozdělení slitých slov jich v textu odstavců zbývá 1 215 a rychlé počítání říká, že 1 110 z nich jde složit ze dvou až čtyř běžných slov. Zkouší se čtyři výklady proti sobě: chybějící mezera; jméno, které písař nechtěl rozdělit (námět RemoteFox: mezery jsou dělení textu na zhruba stejně dlouhé kusy a u jména se nedělilo); písařská chyba; výtvor okraje řádku. K tomu prohlídka asi třiceti takových slov na skenech a výpis všech do tabulky.
+- **Průchod přehledových dokumentů** proti výsledkům z 5. 10.: karta (zkrátit zpět na jednu stránku), Rukopis, Co je divné, Vlastnosti, Hypotézy, Šifra, Písaři, Značky, Jak měříme a shrnutí v `mechanismus.md`. Opravuje se, co dnešní výsledky a třetí recenze změnily, a sjednocuje se počet strojů.
+- **Náměty na články** (`docs/clanky/NAMETY.md`): doplnit, co přibylo od 3. 10., a u starších námětů označit, co pozdější výsledky oslabily nebo stáhly.
 
 Hotové věci jsou hned níž.
 
