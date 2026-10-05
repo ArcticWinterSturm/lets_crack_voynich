@@ -770,6 +770,29 @@ Po rozdělení slitých slov dával test mřížky u rukou 2 a 3 signál vázan�
 
 **Soubory:** `scripts/line_unit.py grille`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`, FAKTA E23
 
+### Začíná písař za kresbou znovu jako na začátku řádku?
+Otázka RemoteFox při úvaze o fragmentovaných stránkách: nedělá se u kreseb něco jiného než v souvislém textu, třeba nový začátek po každém přerušení? Třetina řádků na stránkách bylin je přerušená kresbou: text skončí, v cestě stojí rostlina a text pokračuje za ní. První slovo řádku je zvláštní (začíná na `d`, `y`, `s` dvakrát častěji než slovo uvnitř). Patří to levému okraji, nebo každému začátku psaní? Každé slovo textu odstavců, jak je psán, dostalo jedno z pěti míst; první řádky odstavců zvlášť.
+
+**Výsledek:** **první slovo za kresbou se chová jako první slovo řádku. Zvláštnost začátku nepatří okraji stránky, patří každému místu, kde se začíná psát.**
+
+| místo | slov | začíná na `d`, `y`, `s` | psané jednou | končí na `m` | končí na `ly`, `ry` |
+|---|---|---|---|---|---|
+| první v řádku | 3 728 | 47,4 % | 22,2 % | 0,4 % | 0,5 % |
+| první za kresbou | 744 | 50,3 % | 18,7 % | 1,9 % | 1,3 % |
+| uvnitř (jen přerušené řádky) | 2 699 | 26,8 % | 10,5 % | 1,4 % | 0,7 % |
+| uvnitř (všechny řádky) | 25 129 | 22,4 % | 11,1 % | 0,9 % | 0,9 % |
+| poslední před kresbou | 656 | 37,2 % | 18,1 % | 2,9 % | 5,2 % |
+| poslední v řádku | 3 855 | 28,1 % | 24,2 % | 15,6 % | 6,8 % |
+
+- **Po rukou stejně:** první za kresbou začíná na `d`, `y`, `s` v 51,9 / 45,3 / 47,8 % u rukou 1 / 2 / 3, první v řádku ve 46,5 / 45,2 / 49,0 %, uvnitř týchž řádků ve 28,9 / 22,4 / 20,2 %. Ruka 3 má jen 23 takových slov.
+- **Proti slovům zamíchaným uvnitř kusu řádku:** +6,5 odchylky (ruka 1 +3,0, ruka 2 +5,5, ruka 3 +2,7).
+- **Konec před kresbou** je konec jen napůl: slova na `-ly`, `-ry` tam stojí skoro jako na konci řádku (5,2 proti 6,8 %), slova na `-m` ne (2,9 proti 15,6 %). To sedí s A32: `m` patří pravému okraji, `ly` a `ry` každému konci psaní.
+
+Co z toho plyne: jednotkou není řádek stránky, ale souvislý kus psaní. Stránky s kresbami v textu mají na slovo víc začátků a konců než souvislý text, takže se míry citlivé na okraje řádku mezi oddíly liší už jen kvůli tomu. Počítáno na textu, jak je psán, podle prvního znaku slova; znak navíc se tu od běžného slova na `d`, `y`, `s` neodděluje.
+
+**Soubory:** `scripts/drawing_restart.py`, `data/drawing_restart_run.txt`, FAKTA A35
+
+
 ### Přidává se na konci řádku znak, nebo tam stojí jiná slova?
 Test, který podle recenze chyběl u konce řádku. Když se znak přidává nebo zaměňuje, musí na konci řádku obyčejného tvaru ubýt o tolik, o kolik pozměněného přibude. Rodina je kmen se svými tvary: pro `y` slovo na `-l` nebo `-r` a totéž s `y`; pro `m` tvary na `-r`, `-l` a `-m`. Jen rodiny, jejichž obyčejné tvary stojí uvnitř řádků aspoň pětkrát. Měří se, kolik slov rodiny stojí na daném místě řádku na tisíc slov a kolik z nich je pozměněný tvar; proti slovům zamíchaným uvnitř řádku. Očištěný korpus, řádky aspoň šesti slov bez prvních řádků odstavců.
 

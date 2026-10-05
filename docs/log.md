@@ -3401,3 +3401,14 @@ Námět RemoteFox: subagent bez informací, jen obrázky, a otázka „žiješ v
 - zbytky: 22 z 219 políček ≥ 3 odchylky nad zasazenou oblibou, 20 u ruky 2 (`ain`/`am` +6); `am` jinde než na konci řádku stojí na `dam` 9, `okam` 9, `chdam` 4, ne na `qokam` (2). Arch H2 ruky 3: `am` poslední 17 z 34.
 - délka řádku: ruka 3 12,54 proti 12,44 slova na řádek; shoda podílu `am` s podílem posledních slov +0,39 / −0,31 / −0,53; ruka 3 bez posledních slov `al` ↔ `ar` zůstává (+5,3 / +7,1); ruka 2 bez posledních slov mizí, ale na `am` končí 6,0 % řádků v lázních (48 / 796) a 21,7 % jinde (86 / 396).
 - → obliba slov; podezření z délky řádku vyvráceno; recenze neproběhla.
+
+### Začíná písař za kresbou znovu jako na začátku řádku? (`scripts/drawing_restart.py`, `data/drawing_restart_run.txt`; FAKTA A35)
+
+Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 957 řádků, 616 přerušených kresbou (`<->`).
+
+- co do měření vstupuje: slov odstavců 35 075, popisky 1 199, kruhové 2 398, paprskové 354 (ty v měření nejsou). Po oddílech stránek / slov na stránku / přerušených řádků: recepty 25 / 465 / 0 %, text 6 / 379 / 0 %, lázně 19 / 323 / 8 %, farmacie 16 / 144 / 10 %, byliny 128 / 85 / 34 %.
+- začíná na `d` `y` `s`: první v řádku 47,4 %, první za kresbou 50,3 % (744), uvnitř přerušených řádků 26,8 %, uvnitř všech 22,4 %, poslední před kresbou 37,2 %, poslední v řádku 28,1 %.
+- po rukou, za kresbou / první v řádku / uvnitř týchž řádků: 51,9 / 46,5 / 28,9 (ruka 1, 520 slov); 45,3 / 45,2 / 22,4 (ruka 2, 161); 47,8 / 49,0 / 20,2 (ruka 3, 23).
+- proti zamíchání uvnitř kusu řádku (200×): +6,5; +3,0; +5,5; +2,7.
+- psané jednou: 22,2 / 18,7 / 10,5 %. Končí na `m`: před kresbou 2,9 %, konec řádku 15,6 %; na `ly`, `ry` 5,2 a 6,8 %.
+- → začátek patří každému začátku psaní; do TODO: příznak přerušeného řádku v korpusu a vzorky souvislého textu.
