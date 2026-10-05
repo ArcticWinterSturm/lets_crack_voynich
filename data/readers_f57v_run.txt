@@ -1,0 +1,20 @@
+a: turned 0 degrees; 4 figures, 8 labels (4 radial)
+b: turned 90 degrees; 4 figures, 8 labels (4 radial)
+c: turned 180 degrees; 4 figures, 8 labels (4 radial)
+d: turned 270 degrees; 4 figures, 8 labels (4 radial)
+e: turned 90 degrees; 4 figures, 8 labels (5 radial)
+
+from which side is the figure seen, by its place on the page
+  top    back 4, cannot tell 1   | a: cannot tell (nejisté); b: back (nejisté); c: back (dost jisté); d: back (dost jisté); e: back (dost jisté)
+  right  front 2, profile clockwise 2, cannot tell 1   | a: front (nejisté); b: profile clockwise (nejisté); c: front (nejisté); d: profile clockwise (jisté); e: cannot tell (nejisté)
+  bottom back 4, profile clockwise 1   | a: profile clockwise (dost jisté); b: back (dost jisté); c: back (dost jisté); d: back (dost jisté); e: back (dost jisté)
+  left   front 5   | a: front (dost jisté); b: front (jisté); c: front (dost jisté); d: front (dost jisté); e: front (jisté)
+
+who points at whom (from -> to), readers who called it certain or fairly certain / uncertain
+  bottom -> right  3 / 2
+  right  -> bottom 2 / 2
+  top    -> left   3 / 1
+  left   -> bottom 0 / 3
+  bottom -> left   0 / 2
+
+pairs of figures joined by a hand in either direction: bottom and right 9, bottom and left 5, left and top 4

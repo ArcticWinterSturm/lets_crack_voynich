@@ -1,0 +1,36 @@
+# Zadání
+
+Dostaneš jeden obrázek: kruhový výřez středu jedné stránky starého rukopisu (cesta je ve tvém zadání). Okolí je zakryté. Písmo nepřečteš a nemusíš. Nečti žádné jiné soubory, nic nehledej na síti, nespouštěj nic kromě zápisu výsledku. Neříkej, co to znamená: jen popiš, co je nakresleno.
+
+Polohy udávej jako na ciferníku hodin: 12 je nahoře na obrázku, 3 vpravo, 6 dole, 9 vlevo. Obrázek může být vůči původní stránce pootočený, toho si nevšímej a piš, jak to vidíš.
+
+## Co popsat
+
+1. **Střed:** co je úplně uprostřed.
+2. **Postavy:** kolik jich je. Pro každou:
+   - na kolika hodinách je její hlava;
+   - z které strany je postava vidět: zezadu / zepředu / z profilu (a kam se dívá: ve směru hodinových ručiček, proti směru, ke středu, od středu) / nejde poznat;
+   - co má na hlavě a jaké vlasy;
+   - **každá paže zvlášť:** odkud vychází, kam vede a kde končí ruka (na kolika hodinách a jak daleko od středu: u středu / v půli / u okraje), a u čeho ruka končí: u jiné postavy (které), u nápisu (kterého), u středu, u okraje kruhu, drží něco;
+   - jak moc si jsi jistý (jisté / dost jisté / nejisté) u pohledu i u každé ruky.
+3. **Nápisy uvnitř kruhu:** kolik jich je, na kolika hodinách který leží, jestli leží po obvodu, nebo míří od středu ven jako paprsek, a u které postavy nebo mezi kterými postavami je.
+4. **Kdo na koho ukazuje:** pokud některá ruka míří k jiné postavě, zapiš dvojici „postava na X hodinách → postava na Y hodinách“. Pokud to nejde říct, napiš to.
+
+## Výsledek
+
+Zapiš jeden soubor JSON (cesta je ve tvém zadání):
+
+```json
+{
+  "stred": "jedna věta",
+  "postavy": [
+    {"hlava_hodiny": 12, "pohled": "zezadu | zepředu | profil po směru | profil proti směru | profil ke středu | profil od středu | nejde poznat", "jistota_pohledu": "jisté | dost jisté | nejisté", "hlava_a_vlasy": "jedna věta",
+     "paze": [{"kde_konci_hodiny": 10, "jak_daleko": "u středu | v půli | u okraje", "u_ceho": "jedna věta", "miri_k_postave_na_hodinach": null, "jistota": "jisté | dost jisté | nejisté"}]}
+  ],
+  "napisy": [{"hodiny": 2, "smer": "po obvodu | paprsek", "u_ceho": "jedna věta"}],
+  "kdo_na_koho": [{"od_hodin": 9, "k_hodinam": 6, "jistota": "jisté | dost jisté | nejisté"}],
+  "poznamky": "co nešlo poznat a proč"
+}
+```
+
+Na konci napiš tři věty: kolik postav vidíš, z které strany je která, a kdo na koho ukazuje.

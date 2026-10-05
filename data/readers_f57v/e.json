@@ -1,0 +1,97 @@
+{
+  "stred": "Uprostřed je obrysová růžice s osmi oblými laloky (jako květ nebo obláček) a v jejím středu malý kroužek s tečkou.",
+  "postavy": [
+    {
+      "hlava_hodiny": 12,
+      "pohled": "nejde poznat",
+      "jistota_pohledu": "nejisté",
+      "hlava_a_vlasy": "Hlava je obrácená temenem ke středu, světlé (žlutavé) vlasy tvoří oblouk na straně ke středu a vlevo, bez zřetelné pokrývky; na straně k okraji jsou jen dvě drobné čárky, které mohou být rysy obličeje.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 1,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od horního okraje vpravo od hlavy, láme se v lokti u okraje a vede dolů ke středu; končí zavřenou rukou (pěstí) těsně nad krátkým nápisem u růžice na 2 hodinách a hned vedle konce natažené ruky postavy na 3 hodinách.",
+          "miri_k_postave_na_hodinach": 3,
+          "jistota": "dost jisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 3,
+      "pohled": "zezadu",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Hlava temenem ke středu, na ní žebrovaná pokrývka nebo účes ve tvaru vějíře či mušle, zpod něj splývají světlé vlasy směrem k okraji; obličej není vidět.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 2,
+          "jak_daleko": "v půli",
+          "u_ceho": "Dlouhá paže vychází od pravého okraje nad hlavou a vede skoro vodorovně doleva; končí prsty hned vedle pěsti postavy na 12 hodinách, pod obvodovým nápisem na 1 až 2 hodinách.",
+          "miri_k_postave_na_hodinach": 12,
+          "jistota": "dost jisté"
+        },
+        {
+          "kde_konci_hodiny": 4,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Paže vychází od ramene pod hlavou u pravého okraje a vede dolů; končí rukou s roztaženými prsty u vnějšího konce šikmého nápisu na 4 až 5 hodinách.",
+          "miri_k_postave_na_hodinach": 6,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 6,
+      "pohled": "zepředu",
+      "jistota_pohledu": "jisté",
+      "hlava_a_vlasy": "Obličej je vidět zpředu (oči, nos, ústa), mírně natočený doprava; dlouhé světlé vlasy rozdělené pěšinkou splývají po obou stranách, na temeni malá tmavá čárka (snad čelenka nebo ozdoba).",
+      "paze": [
+        {
+          "kde_konci_hodiny": 5,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Paže vychází od ramene vpravo od hlavy a zvedá se šikmo nahoru; ruka s nataženými prsty končí u vnějšího konce nápisu-paprsku na 5 hodinách.",
+          "miri_k_postave_na_hodinach": 3,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 9,
+      "pohled": "zezadu",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Velká hlava s krátkými světlými vlasy rozježenými do všech stran jako ostny, na straně k okraji vlevo nahoře je obloukový útvar jako čelenka nebo věnec; obličej není vidět.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 7,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od ramene pod hlavou a vede šikmo doprava dolů; ruka končí u začátku vodorovného nápisu na 6 až 7 hodinách a u vnějšího konce nápisu-paprsku na 8 hodinách, nad hlavou postavy na 6 hodinách.",
+          "miri_k_postave_na_hodinach": 6,
+          "jistota": "nejisté"
+        },
+        {
+          "kde_konci_hodiny": 10,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Nad hlavou u levého okraje jsou čáry, které mohou být druhá paže zvednutá nahoru k obvodovému nápisu na 10 až 11 hodinách; ruka je za okrajem výřezu nebo není čitelná.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "nejisté"
+        }
+      ]
+    }
+  ],
+  "napisy": [
+    {"hodiny": 11, "smer": "po obvodu", "u_ceho": "U okraje vlevo nahoře, mezi postavami na 9 a na 12 hodinách, nad možnou zvednutou paží postavy na 9."},
+    {"hodiny": 1, "smer": "po obvodu", "u_ceho": "U okraje vpravo nahoře (1 až 2 hodiny), mezi postavami na 12 a na 3 hodinách, nad nataženou paží postavy na 3."},
+    {"hodiny": 11, "smer": "paprsek", "u_ceho": "Od růžice šikmo nahoru doleva, mezi postavami na 9 a na 12 hodinách; vnější konec míří k hlavě postavy na 12."},
+    {"hodiny": 2, "smer": "paprsek", "u_ceho": "Krátký nápis těsně u růžice vpravo nahoře, pod pěstí postavy na 12 a pod rukou postavy na 3 hodinách."},
+    {"hodiny": 5, "smer": "paprsek", "u_ceho": "Od růžice šikmo dolů doprava, mezi postavami na 3 a na 6 hodinách; vnější konec je u zvednuté ruky postavy na 6."},
+    {"hodiny": 4, "smer": "paprsek", "u_ceho": "Šikmý nápis dál od středu vpravo dole (4 až 5 hodin), pod hlavou postavy na 3 hodinách, jeho konec je u její dolní ruky."},
+    {"hodiny": 8, "smer": "paprsek", "u_ceho": "Od růžice šikmo dolů doleva, vnější konec u ruky postavy na 9 hodinách."},
+    {"hodiny": 6, "smer": "po obvodu", "u_ceho": "Vodorovný nápis na 6 až 7 hodinách v půli mezi středem a okrajem, těsně nad hlavou postavy na 6; začíná u ruky postavy na 9 hodinách."}
+  ],
+  "kdo_na_koho": [
+    {"od_hodin": 3, "k_hodinam": 12, "jistota": "dost jisté"},
+    {"od_hodin": 12, "k_hodinam": 3, "jistota": "dost jisté"},
+    {"od_hodin": 9, "k_hodinam": 6, "jistota": "nejisté"},
+    {"od_hodin": 6, "k_hodinam": 3, "jistota": "nejisté"},
+    {"od_hodin": 3, "k_hodinam": 6, "jistota": "nejisté"}
+  ],
+  "poznamky": "Všechny čtyři postavy mají hlavu ke středu a tělo mimo výřez, takže u každé je vidět jen hlava a jedna až dvě paže; druhé paže postav na 12 a na 6 hodinách vidět nejsou. U postavy na 12 nejde rozhodnout pohled: je vidět hlavně oblouk vlasů a dvě drobné čárky, tělo je uříznuté okrajem. Pohled zezadu u postav na 3 a na 9 odvozuji jen z toho, že je vidět masa vlasů a žádný obličej. Jediný zřetelný kontakt rukou je na 1 až 2 hodinách (ruce postav 12 a 3 se téměř dotýkají); ostatní ruce končí u konců nápisů a jejich míření k sousední postavě je jen odhad podle směru. Druhá paže postavy na 9 (k 10 hodinám) je sporná, mohou to být i obrysy ramene nebo těla. Hranice mezi nápisem 'po obvodu' a 'paprsek' je u nápisů na 4 a na 6 hodinách neostrá: leží šikmo, respektive vodorovně, v půli poloměru."
+}

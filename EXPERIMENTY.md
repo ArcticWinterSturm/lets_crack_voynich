@@ -641,6 +641,31 @@ Meze: zkoušeno 240 výkladů z 66 milionů; síto je osm hrubých čísel na 2 
 **Soubory:** `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, [dokument](docs/pozorovani/f57v_kola.md), FAKTA I32
 
 
+### Střed f57v očima pěti čtenářů naslepo: z které strany je která postava a kdo na koho ukazuje
+Hlavní relace přečetla střed f57v jako jednu postavu otočenou čtyřikrát o čtvrt kruhu (zezadu, z profilu, zepředu, z profilu) s rukama, které ukazují z postavy na postavu dokola, a rodina kol dostala to pořadí čtvrtin jako kandidáta. Jeden pohled na jeden výřez. Pět subagentů dostalo jen kruhový výřez středu bez prstenců, každý jinak otočený, a jen úkol popsat. Odpovědi jsou otočené zpět do polohy na stránce.
+
+![Střed f57v bez prstenců, jak ho dostali čtenáři](images/znacky/f57v_stred_bez_prstencu.jpg)
+
+**Výsledek:** **„jedna postava otočená čtyřikrát“ se nepotvrdila, ani ukazování dokola.**
+
+| postava na stránce | pět čtenářů | hlavní relace |
+|---|---|---|
+| nahoře | zezadu 4, nejde poznat 1 | zezadu |
+| vlevo | zepředu 5 | z profilu, tvář doprava |
+| dole | zezadu 4, z profilu 1 | z profilu, tvář doleva |
+| vpravo | zepředu 2, z profilu 2, nejde poznat 1 | zepředu |
+
+- **Shoda je na třech postavách:** nahoře zezadu, vlevo zepředu, dole zezadu. Pravá je sporná. Dvě postavy proti sobě jsou zezadu; čtyři různé pohledy to nejsou.
+- **Spodní postavu vidí z profilu jen čtenář s neotočeným obrázkem,** tedy ve stejné poloze, v jaké ji viděla hlavní relace. Čtyři s otočeným obrázkem ji vidí zezadu. Výklad postavy se mění s tím, jak je obrázek natočený.
+- **Ruce:** spodní a pravá postava mají ruce skoro u sebe (zmiňuje všech pět, z toho pět zmínek jako jisté nebo dost jisté); horní sahá k levé (čtyři, tři jisté). Spojení levé se spodní je u všech jen nejisté. Kruh „každá ukazuje na další“ z toho nevychází, spíš dvě dvojice.
+- **Ruce většinou končí u konců nápisů,** ne u postav; několik čtenářů to výslovně píše. Jestli ukazují na postavu, nebo na nápis, nejde říct.
+- **Na čem se shodnou všichni:** osmilaločná růžice s kroužkem a tečkou, čtyři postavy hlavami ke středu (těla za kružnicí nejsou), osm nápisů, z toho čtyři jako paprsky.
+
+Pět běhů téhož modelu; těla postav nejsou nakreslená, takže přiřazení paží je odhad i u čtenářů.
+
+**Soubory:** `scripts/readers_f57v.py`, `data/readers_f57v_run.txt`, čtení a zadání v `data/readers_f57v/`, FAKTA I33
+
+
 ### Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?
 Pořadí znaků sloupců na f49v a f66r proti pořadí sedmnácti znaků kruhu na f57v, nejdřív z přepisu a pak s tvary ověřenými na skenech; proti zamíchání a proti všem pořadím šestice.
 

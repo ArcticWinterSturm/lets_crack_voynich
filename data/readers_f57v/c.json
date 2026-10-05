@@ -1,0 +1,94 @@
+{
+  "stred": "Uprostřed je osmilaločná rozeta (obrys jako květ nebo obláček) a v jejím středu malý kroužek s tečkou.",
+  "postavy": [
+    {
+      "hlava_hodiny": 12,
+      "pohled": "zezadu",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Hlava míří temenem ke středu, je vidět jen hustě šrafovaná žlutavá kštice bez obličeje, vpravo na ní malý výstupek (ucho nebo uzel); pokrývka hlavy není vidět.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 10,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od okraje nahoře vlevo od hlavy (asi 11 h), vede dolů ke středu a končí otevřenou dlaní s prsty těsně nad zaťatou rukou postavy z 9 h a vedle paprskového nápisu na 11 h.",
+          "miri_k_postave_na_hodinach": 9,
+          "jistota": "dost jisté"
+        },
+        {
+          "kde_konci_hodiny": 1,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Vpravo nahoře u okraje je obrys paže s čárkami prstů, končí u vnějšího konce obvodového nápisu na 1-2 h; příslušnost k této postavě je odhad, tělo je za okrajem.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 3,
+      "pohled": "zepředu",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Je vidět obličej (oči, nos, ústa), temeno míří ke středu; dlouhé rozpuštěné žlutě kolorované vlasy lemují hlavu ze strany středu a splývají dolů k 4 h, bez pokrývky hlavy.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 2,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od okraje vpravo nad hlavou, vede šikmo nahoru doleva a ruka končí na vnějším konci paprskového nápisu na 1-2 h.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "dost jisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 6,
+      "pohled": "zezadu",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Hlava míří temenem ke středu, je vidět jen rozcuchaná, krátkými čárkami ježatá žlutavá kštice bez obličeje; pokrývka hlavy není vidět.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 5,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od ramene vpravo od hlavy, v lokti se láme nahoru a končí zdviženou otevřenou dlaní s prsty u vnějších konců nápisů na 4 h a 5 h.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "jisté"
+        },
+        {
+          "kde_konci_hodiny": 7,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Vlevo dole vede od hlavy k okraji obrys, nejspíš druhá paže; ruka je za okrajem výřezu, nejblíž je obvodový nápis na 7-8 h.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 9,
+      "pohled": "zepředu",
+      "jistota_pohledu": "nejisté",
+      "hlava_a_vlasy": "Je vidět obličej (dvě oči, náznak nosu), temeno míří ke středu; vlasy žlutě kolorované lemují hlavu ze strany středu a zespodu, bez pokrývky hlavy.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 10,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od okraje vlevo nad hlavou, vede vodorovně doprava ke středu a končí zaťatou rukou (pěst, možná něco malého svírá) u paprskového nápisu na 11 h, těsně pod dlaní postavy z 12 h.",
+          "miri_k_postave_na_hodinach": 12,
+          "jistota": "dost jisté"
+        }
+      ]
+    }
+  ],
+  "napisy": [
+    {"hodiny": 11, "smer": "paprsek", "u_ceho": "Krátký nápis od rozety ven, mezi postavami na 9 h a 12 h, u jejich dvou rukou."},
+    {"hodiny": 1, "smer": "paprsek", "u_ceho": "Delší nápis od rozety šikmo ven k 1-2 h, mezi postavami na 12 h a 3 h; na jeho vnějším konci je ruka postavy z 3 h."},
+    {"hodiny": 4, "smer": "po obvodu", "u_ceho": "Nápis v půli poloměru, běží napříč před hlavou a vlasy postavy na 3 h (zhruba od 3 h do 5 h), dolním koncem u zdvižené ruky postavy z 6 h."},
+    {"hodiny": 5, "smer": "paprsek", "u_ceho": "Krátký nápis od rozety ven, mezi postavami na 3 h a 6 h, vnějším koncem u zdvižené ruky postavy z 6 h."},
+    {"hodiny": 8, "smer": "paprsek", "u_ceho": "Nápis od rozety šikmo ven dolů doleva, mezi postavami na 6 h a 9 h, žádná ruka u něj není."},
+    {"hodiny": 10, "smer": "po obvodu", "u_ceho": "Nápis u okraje vlevo nahoře (10-11 h), nad paží postavy z 9 h, mezi postavami na 9 h a 12 h."},
+    {"hodiny": 1, "smer": "po obvodu", "u_ceho": "Nápis u okraje vpravo nahoře (1-2 h), mezi postavami na 12 h a 3 h, vnějším koncem u čárek prstů u okraje."},
+    {"hodiny": 8, "smer": "po obvodu", "u_ceho": "Nápis u okraje vlevo dole (7-8 h), mezi postavami na 6 h a 9 h, pod hlavou postavy z 9 h."}
+  ],
+  "kdo_na_koho": [
+    {"od_hodin": 12, "k_hodinam": 9, "jistota": "nejisté"},
+    {"od_hodin": 9, "k_hodinam": 12, "jistota": "nejisté"}
+  ],
+  "poznamky": "Těla všech čtyř postav leží za okrajem výřezu, takže je vidět jen hlava a zpravidla jedna paže; druhé paže buď chybí, nebo jsou jen útržky obrysu u okraje (12 h vpravo, 6 h vlevo) a jejich příslušnost je odhad. U postav na 12 h a 6 h soudím na pohled zezadu jen z toho, že není vidět obličej, jen vlasy; může jít i o hlavu skloněnou a viděnou shora. U postavy na 9 h je obličej bledý a hranatý obrys vlevo od něj (brada, nebo rameno) nejde rozlišit, proto nejistý pohled. Žádná ruka se jiné postavy přímo nedotýká: ruce končí u konců nápisů; jediná dvojice rukou blízko sebe je 12 h a 9 h u nápisu na 11 h, a jestli jde o ukazování na sebe, nebo na nápis, nejde říct. Počet nápisů 8 je podle oddělených shluků znaků; nápis na 4 h je jeden shluk, směrem spíš tečný než paprskový."
+}

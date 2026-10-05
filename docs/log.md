@@ -3488,3 +3488,11 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - f49v: 113 z 1 970 pod 5 % (98,5); „další čtvrtina“ 23 a 23 (10–12); zasazený vliv na polovinu slov 60 z 60.
 - plné hledání: 136 ms na běh, 26 běhů na výklad, asi hodina na tisíc; nepuštěno.
 - → přímé čtení prstenců proti sobě na list nemá dost různého obsahu.
+
+### Střed f57v očima pěti čtenářů naslepo (`scripts/readers_f57v.py`, `data/readers_f57v_run.txt`, `data/readers_f57v/`; FAKTA I33; pět subagentů)
+
+- výřez středu do poloměru 500 bodů, okolí zakryté; otočení 0 / 90 / 180 / 270 / 90 stupňů; jen popis.
+- pohledy po poloze na stránce: nahoře zezadu 4, nejde 1; vpravo zepředu 2, profil po směru 2, nejde 1; dole zezadu 4, profil po směru 1 (čtenář s neotočeným obrázkem); vlevo zepředu 5.
+- ruce (jisté nebo dost jisté / nejisté): dole → vpravo 3 / 2, vpravo → dole 2 / 2, nahoře → vlevo 3 / 1, vlevo → dole 0 / 3, dole → vlevo 0 / 2.
+- všichni: růžice s 8 laloky, kroužek s tečkou, 4 postavy hlavami ke středu, 8 nápisů (4 paprsky; jeden čtenář 5).
+- → čtení hlavní relace (zezadu, profil, zepředu, profil; ukazování dokola) se nepotvrdilo; pořadí čtvrtin 0321 v rodině kol nemá oporu.

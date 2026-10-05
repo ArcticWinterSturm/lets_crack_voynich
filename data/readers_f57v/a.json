@@ -1,0 +1,110 @@
+{
+  "stred": "Uprostřed je obrysová rozeta podobná květu nebo obláčku s asi osmi zaoblenými laloky a uvnitř ní malý kroužek s tečkou.",
+  "postavy": [
+    {
+      "hlava_hodiny": 12,
+      "pohled": "nejde poznat",
+      "jistota_pohledu": "nejisté",
+      "hlava_a_vlasy": "Je vidět jen temeno s hustými rozcuchanými světlými vlasy (krátké čárky do všech stran), obličej vidět není, hlava je asi skloněná ke středu nebo je postava zezadu; nahoře možná úzká čelenka či okraj pokrývky.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 10,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vychází od ramene vlevo od hlavy (asi 11 hodin u okraje), láme se v lokti a ruka s prsty končí mezi 10 a 11 hodinami u horního konce nápisu před hlavou postavy na 9 hodinách a hned vedle krátkého nápisu na 11 hodinách.",
+          "miri_k_postave_na_hodinach": 9,
+          "jistota": "dost jisté"
+        },
+        {
+          "kde_konci_hodiny": 1,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Vpravo od hlavy vede u okraje obrys paže a končí rukou u horního konce obvodového nápisu na 2 hodinách; může to být i jiná část těla nebo ruka postavy mimo výřez.",
+          "miri_k_postave_na_hodinach": 3,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 9,
+      "pohled": "zepředu",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Obličej je vidět (oči, nos, ústa), natočený z tříčtvrtě a lehce skloněný směrem k 6-7 hodinám; dlouhé světlé vlasy tvoří oblouk kolem hlavy na straně ke středu, s tmavší linkou jako čelenka nebo okraj závoje.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 8,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Paže vychází zleva zpod hlavy (asi 8-9 hodin u okraje) a ruka s roztaženými prsty končí u vnějšího začátku dlouhého paprskového nápisu na 7-8 hodinách.",
+          "miri_k_postave_na_hodinach": 6,
+          "jistota": "nejisté"
+        },
+        {
+          "kde_konci_hodiny": 10,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Nad hlavou vede od okraje jen jedna čára, která může být druhou paží nebo ramenem; ruka není vidět, je mimo výřez.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 3,
+      "pohled": "zepředu",
+      "jistota_pohledu": "nejisté",
+      "hlava_a_vlasy": "Slabě kreslený obličej (oči, ústa) natočený dolů směrem k 4-5 hodinám, krátké světlé vlasy nebo čepec na temeni směrem k 2 hodinám; kresba je bledá.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 4,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vede od okraje na 4 hodinách dovnitř a končí zaoblenou rukou (pěst nebo dlaň, možná něco malého drží) těsně u vnějšího konce paprskového nápisu na 5 hodinách a nad zdviženou rukou postavy na 6 hodinách.",
+          "miri_k_postave_na_hodinach": 6,
+          "jistota": "nejisté"
+        },
+        {
+          "kde_konci_hodiny": 3,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Pod bradou je ohnutý obrys (loket nebo rameno) u okraje, ruka není vidět.",
+          "miri_k_postave_na_hodinach": null,
+          "jistota": "nejisté"
+        }
+      ]
+    },
+    {
+      "hlava_hodiny": 6,
+      "pohled": "profil po směru",
+      "jistota_pohledu": "dost jisté",
+      "hlava_a_vlasy": "Hlava z profilu, obličej (nos, brada) míří doleva k 7-8 hodinám; dlouhé rovné světlé vlasy splývají dozadu a dolů, bez zřetelné pokrývky.",
+      "paze": [
+        {
+          "kde_konci_hodiny": 5,
+          "jak_daleko": "v půli",
+          "u_ceho": "Paže vede od okraje na 5 hodinách šikmo vzhůru a zdvižená ruka s prsty končí těsně pod rukou postavy na 3 hodinách, vedle paprskového nápisu na 5 hodinách.",
+          "miri_k_postave_na_hodinach": 3,
+          "jistota": "dost jisté"
+        },
+        {
+          "kde_konci_hodiny": 7,
+          "jak_daleko": "u okraje",
+          "u_ceho": "Vlevo dole u okraje je slabý obrys, snad ruka s prsty, pod obvodovým nápisem na 7 hodinách; není jisté, zda patří této postavě.",
+          "miri_k_postave_na_hodinach": 9,
+          "jistota": "nejisté"
+        }
+      ]
+    }
+  ],
+  "napisy": [
+    {"hodiny": 11, "smer": "paprsek", "u_ceho": "Krátké slovo mezi středovou rozetou a rukou postavy z 12 hodin, která končí na 10-11 hodinách."},
+    {"hodiny": 9, "smer": "po obvodu", "u_ceho": "Delší slovo napříč před obličejem a vlasy postavy na 9 hodinách, mezi ní a středem; horním koncem sahá k ruce postavy z 12 hodin."},
+    {"hodiny": 2, "smer": "paprsek", "u_ceho": "Slovo vycházející od rozety směrem ven, mezi postavami na 12 a 3 hodinách."},
+    {"hodiny": 2, "smer": "po obvodu", "u_ceho": "Slovo u okraje mezi postavami na 12 a 3 hodinách, horním koncem u ruky či obrysu na 1 hodině."},
+    {"hodiny": 5, "smer": "paprsek", "u_ceho": "Krátké slovo od rozety ven, končí u ruky postavy ze 3 hodin a u zdvižené ruky postavy ze 6 hodin."},
+    {"hodiny": 8, "smer": "paprsek", "u_ceho": "Dlouhý nápis (snad dvě slova) od rozety ven až k ruce postavy z 9 hodin, mezi postavami na 9 a 6 hodinách."},
+    {"hodiny": 7, "smer": "po obvodu", "u_ceho": "Slovo u okraje mezi postavami na 9 a 6 hodinách, vlevo od hlavy postavy na 6 hodinách."},
+    {"hodiny": 4, "smer": "po obvodu", "u_ceho": "Slovo u okraje mezi postavami na 3 a 6 hodinách, pod paží postavy ze 3 hodin."}
+  ],
+  "kdo_na_koho": [
+    {"od_hodin": 12, "k_hodinam": 9, "jistota": "dost jisté"},
+    {"od_hodin": 6, "k_hodinam": 3, "jistota": "dost jisté"},
+    {"od_hodin": 9, "k_hodinam": 6, "jistota": "nejisté"},
+    {"od_hodin": 3, "k_hodinam": 6, "jistota": "nejisté"}
+  ],
+  "poznamky": "Těla všech čtyř postav jsou mimo výřez, vidět jsou jen hlavy a části paží, takže přiřazení paží k postavám je odvozené z blízkosti a směru čar. U postavy na 12 hodinách není vidět obličej, jen chomáč vlasů, proto nejde rozhodnout mezi pohledem zezadu a skloněnou hlavou. Postava na 3 hodinách je kreslena velmi bledě; její ruka na 4 hodinách je zaoblený tvar bez zřetelných prstů (pěst, dlaň, nebo něco drží). Ruce postav ze 3 a ze 6 hodin se na 4-5 hodinách téměř dotýkají, takže může jít o vzájemné gesto, ne o ukazování. Ruce většinou končí u konců nápisů, takže mohou mířit spíš na nápis než na sousední postavu. Druhé paže postav na 9 a 3 hodinách končí mimo výřez. Obrys na 1 hodině a slabý obrys na 7 hodinách u okraje nejdou spolehlivě určit."
+}
