@@ -1,6 +1,6 @@
 # Řádek jako jednotka
 
-> !! **Část o konci řádku je od 5. 10. večer překonaná** ([Konec řádku: `m`, `ly`, `ry`](konec_radku_m.md)). Kontroly, které tu jsou popsané, byly podle recenze špatně a jsou opravené: „opravitelných“ posledních slov je 17,7 % a předposledních 4,7 % (tady 15,7 a 3,5). Že se na konci řádku znak přidává nebo zaměňuje, z počtů rozhodnout nejde.
+> !! **Část o konci řádku je od 5. 10. odpoledne překonaná** ([Konec řádku: `m`, `ly`, `ry`](konec_radku_m.md)). Kontroly, které tu jsou popsané, byly podle recenze špatně a jsou opravené: „opravitelných“ posledních slov je 17,7 % a předposledních 4,7 % (tady 15,7 a 3,5). Že se na konci řádku znak přidává nebo zaměňuje, z počtů rozhodnout nejde.
 
 Tři otázky, které zbyly po 4. 10. 2026: co říká místo slova v řádku o slově samém, jestli se na konci řádku se slovem něco dělá (jako se na začátku přidává znak navíc), a jestli signál v testu mřížky na rozděleném textu je něco víc než místo slova v řádku. Měřeno 4. a 5. 10. 2026, skript `scripts/line_unit.py`, výpis `data/line_unit_run.txt`. Čtyři korpusy podle [stránky o korpusech](../system/korpusy.md) (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), text odstavců, ruce 1, 2 a 3.
 
