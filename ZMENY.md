@@ -4,7 +4,13 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 večer (19:25): nic neběží. Co z dnešní práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
+Pět věcí (od 5. 10. večera):
+
+- **Test periody po arších na rukopisu** (subagent). Jediná vlastnost, kterou nemá žádný jazyk, je chybějící návaznost slov, a jediný známý způsob, jak ji v textu schovat, je přeskládání slov mřížkou měněnou po arších. Třetí recenze ukázala, že starý test ji vidět nemohl a že na rukopisu správně nikdy neběžel. Nejdřív kontrola síly na textech se známou odpovědí, v podmínkách rukopisu (8 až 28 archů na ruku, slitá slova).
+- **Šest jazyků se švem jako rukopis** (subagent; námět RemoteFox). Amharština, ge'ez, maltština, sardština, tagalog, velština: čím u nich šev vzniká, jestli je to týž jev jako v rukopisu, a jestli u amharštiny nejde jen o slabičné písmo.
+- **Pátá nezávislá recenze** (subagent): přepočet s jazyky a novými podobami textu a gramatika po řezu. Nejvíc tvrzení, že slévání nedělá z jazyka rukopis.
+- **Pět čtenářů naslepo nad středem f57v** (subagenti). Jen výřez středu, každému jinak otočený, jen popis: z které strany je která postava a kam míří která ruka. Na tom stojí domněnka, že střed listu je návod k použití kola.
+- **Přeřazení strojů podle měr, které něco rozliší** (hlavní relace). Místo „N z 36“ jen míry, které odliší rukopis od slov losovaných znak po znaku.
 
 Hotové věci jsou hned níž.
 
