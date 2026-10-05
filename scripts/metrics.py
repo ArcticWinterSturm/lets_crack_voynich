@@ -14,6 +14,9 @@ through the same layers as the corpus of the table: the letters by the rule lear
 the pieces of the manuscript.
 
 The size of the vocabulary is taken on the first VOCABULARY words, so that a half and a whole text compare.
+The text of a machine has its free variants merged after the layers, as the corpora are read. The count of
+measures inside the range has no ceiling at the number of measures: held_out says how many a piece of the
+manuscript has inside a range made by the same rule from another piece (quarters of B are measured for that).
 
 Modes:
 tables    Measure the corpora and write metrics/tables/<corpus>.tsv.
@@ -62,10 +65,16 @@ STACKS = {
     "careful": ("noise", "letters", "careful"),
     "loose": ("noise", "letters", "loose"),
 }
-SAMPLES = ("A", "A1", "A2", "B", "B1", "B2", "hand 1", "hand 2", "hand 3")
+SAMPLES = ("A", "A1", "A2", "B", "B1", "B2", "B11", "B12", "B21", "B22", "hand 1", "hand 2", "hand 3")
+HELD_OUT = {
+    "B2 against the range of B1": ("B2", ("B1", "B11", "B12")),
+    "B1 against the range of B2": ("B1", ("B2", "B21", "B22")),
+    "A against the range of B": ("A", ("B", "B1", "B2")),
+    "hand 1 against the range of B": ("hand 1", ("B", "B1", "B2")),
+}
 LANGUAGES = ("B", "A")
 PAD = 0.05
-VOCABULARY = 10000
+VOCABULARY = 9000
 SHEET = 300
 DOCUMENT = 90
 LONG_LINE = 5
@@ -125,8 +134,10 @@ def sample_text(stack: str, sample: str) -> Text:
         return corpus.paragraphs(layers, hands=sample[-1])
 
     text = corpus.paragraphs(layers, language=sample[0])
-    half = len(text) // 2
-    return {"": text, "1": text[:half], "2": text[half:]}[sample[1:]]
+    for half in sample[1:]:
+        middle = len(text) // 2
+        text = text[:middle] if half == "1" else text[middle:]
+    return text
 
 
 @functools.lru_cache
@@ -221,7 +232,7 @@ def machine_row(job: tuple[str, str]) -> dict | None:
     text = next(m for m in unglued_machines.MACHINES if m.code == code).write(name)
     if text is None:
         return None
-    return {"machine": code, "name": name, **{stack: measured(in_stack(text, stack), known_words(stack)) for stack in STACKS}}
+    return {"machine": code, "name": name, **{stack: measured(merged(in_stack(text, stack)), known_words(stack)) for stack in STACKS}}
 
 
 def in_stack(text: Text, stack: str) -> Text:
@@ -240,6 +251,31 @@ def in_stack(text: Text, stack: str) -> Text:
     cutter = Cutter([line for paragraph in text for line in paragraph], pieces=manuscript_cutter().pieces)
     rule = cutter.loose if form == "loose" else cutter.careful
     return [[[part for w in line for part in rule(w)] for line in paragraph] for paragraph in text]
+
+
+def merged(text: Text) -> Text:
+    """
+    The free variants merged, as the corpora are read; after the layers, which work on the text as written.
+    """
+    return [[[corpus.glyphs_of("".join(w), True) for w in line] for line in paragraph] for paragraph in text]
+
+
+def middle(values: list[float]) -> float:
+    kept = [value for value in values if not math.isnan(value)]
+    return statistics.median(kept) if kept else math.nan
+
+
+def held_out(stack: str) -> dict[str, int]:
+    """
+    How many measures a piece of the manuscript has inside a range made from another piece by the same rule.
+    """
+    table = stored_table(stack)
+    names = [name for name in table if name not in UNRANGED]
+    out = {}
+    for label, (sample, pieces) in HELD_OUT.items():
+        bounds = {name: range_of([table[name][piece] for piece in pieces]) for name in names}
+        out[label] = sum(1 for name in names if bounds[name][0] <= table[name][sample] <= bounds[name][1])
+    return out
 
 
 def stored_runs() -> list[dict]:
@@ -265,7 +301,7 @@ def summary() -> None:
         placed = []
         for code in codes:
             rows = [row[stack] for row in runs if row["machine"] == code]
-            medians = {name: statistics.median(row[name] for row in rows) for name in bounds}
+            medians = {name: middle([row[name] for row in rows]) for name in bounds}
             held = inside(medians, bounds)
             placed.append((len(held), code, len(rows), [name for name in bounds if name not in held], medians))
         placed.sort(key=lambda item: -item[0])
@@ -273,6 +309,7 @@ def summary() -> None:
         lines = ["\t".join(head)] + ["\t".join([code, str(texts), str(held), str(len(bounds)), "; ".join(out), *(shown(medians[name]) for name in bounds)]) for held, code, texts, out, medians in placed]
         (STORE / f"machines_{stack}.tsv").write_text("\n".join(lines) + "\n")
         print(f"\n{stack}: machines by the number of the {len(bounds)} measures inside the range of B (medians over their texts)")
+        print("  pieces of the manuscript against a range made from another piece: " + "; ".join(f"{label} {n}" for label, n in held_out(stack).items()))
         for held, code, texts, out, _ in placed[:SHOWN]:
             print(f"  {code:<14} {held:>2}  ({texts} texts)  outside: {', '.join(out)}")
 
@@ -310,7 +347,7 @@ def markdown() -> None:
     out += ["U každého korpusu: kolik měr má stroj v rozsahu jazyka B (medián přes jeho texty) a které jsou mimo. Text stroje prošel stejnými vrstvami jako korpus.", ""]
     for stack in STACKS:
         lines = [line.split("\t") for line in (STORE / f"machines_{stack}.tsv").read_text().splitlines()]
-        out += [f"## {CZECH_STACKS[stack]}", "", "| stroj | textů | v rozsahu | mimo rozsah |", "|---|---|---|---|"]
+        out += [f"## {CZECH_STACKS[stack]}", "", "Kus rukopisu proti rozsahu z jiného kusu (kolik měr projde): " + "; ".join(f"{CZECH_HELD[label]} {n}" for label, n in held_out(stack).items()) + ". Tolik má v téhle škále „sedící“ text.", "", "| stroj | textů | v rozsahu | mimo rozsah |", "|---|---|---|---|"]
         for cells in lines[1:]:
             outside = ", ".join(MEASURES[name][1] if name in MEASURES else name for name in cells[4].split("; ") if name)
             out.append(f"| {cells[0]} | {cells[1]} | {cells[2]} z {cells[3]} | {outside} |")
@@ -336,7 +373,7 @@ def how_to_read(table: dict[str, dict[str, float]]) -> list[str]:
         "",
         f"Příklad, šev v podobě „jak je psán“: poslední znak slova říká o prvním znaku dalšího slova {told(seam['A'], 'bits')} v jazyce A a {told(seam['B'], 'bits')} v jazyce B. Půlky B mají {told(seam['B1'], 'bits')} a {told(seam['B2'], 'bits')}, takže stroj sedí, když má {told(seam['B low'], 'bits')} až {told(seam['B high'], 'bits')}. Stroj bez švu (0 bitů) na té míře padá.",
         "",
-        f"Druhý příklad, slova psaná jednou: v prvních 10 000 slovech B se {told(once['B'], 'share')} různých slov vyskytne jen jednou; stroj musí mít {told(once['B low'], 'share')} až {told(once['B high'], 'share')}.",
+        f"Druhý příklad, slova psaná jednou: v prvních 9 000 slovech B se {told(once['B'], 'share')} různých slov vyskytne jen jednou; stroj musí mít {told(once['B low'], 'share')} až {told(once['B high'], 'share')}.",
         "",
     ]
 
@@ -388,6 +425,12 @@ def told(value: float, kind: str, floor: bool = False) -> str:
     return shown_.replace(".", ",").replace("-", "−")
 
 
+CZECH_HELD = {
+    "B2 against the range of B1": "druhá půlka B proti rozsahu z první",
+    "B1 against the range of B2": "první půlka B proti rozsahu z druhé",
+    "A against the range of B": "jazyk A proti rozsahu B",
+    "hand 1 against the range of B": "ruka 1 proti rozsahu B",
+}
 CZECH_STACKS = {
     "written": "Jak je psán",
     "clean": "Očištěný",
@@ -407,7 +450,7 @@ MEASURES = {
     "four commonest cores": ("share", "čtyři nejčastější jádra", "kolik slov má jedno ze čtyř nejčastějších jader", GROUPS[0]),
     "front ~ back piece (bits)": ("bits", "vazba předního a zadního kusu", "co přední kus slova říká o zadním", GROUPS[0]),
     "words": ("count", "slov ve vzorku", "kolik slov se měřilo", GROUPS[1]),
-    f"different words in {VOCABULARY}": ("count", "různých slov", "kolik různých slov je v prvních 10 000 slovech", GROUPS[1]),
+    f"different words in {VOCABULARY}": ("count", "různých slov", "kolik různých slov je v prvních 9 000 slovech", GROUPS[1]),
     "of them once": ("share", "z nich jednou", "kolik z těch různých slov se vyskytne jen jednou", GROUPS[1]),
     "words written once": ("share", "jednou ze všech slov", "jak často čtenář narazí na slovo, které se už neopakuje", GROUPS[1]),
     "hapax share": ("share", "jednou z různých slov (síto)", "totéž jako „z nich jednou“, na prvních 9 000 slovech", GROUPS[1]),

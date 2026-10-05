@@ -3271,3 +3271,16 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - klíč po arších po řezu proti 200 náhodným půlkám z celých stránek: volný řez ruka 2 drží (0 z 200), ruka 3 2 % (asi +3,4 místo +7,9), stránky bez kreseb ruka 3 1 % (asi +3,8 místo +10,7 a +4,9 místo +8,5).
 - obstálo: zarovnání v zodiaku a jeho nula; opačná kontrola; vnitřek řádku prázdný; sejmuté `y` stojí ve všech 198 případech za `l` (113) nebo `r` (85); přebytek slov psaných jednou; čtení mřížky −1,2 až +1,0; že se rozdělený text opravdu četl.
 - → žádný ze tří hlavních závěrů nepadá; opraveny dvě věty (sdílení popisků, co měří pravidlo konce řádku) a čtyři zeslabeny.
+
+### Nezávislá recenze systému měření a výsledků ze 4. 10. (`docs/pozorovani/recenze_2026-10-05_b.md`; recenzoval subagent)
+- projde rukopis vlastními rozsahy: B a půlky 36 z 36 z definice; jazyk A proti rozsahu B 24 / 23 / 18 / 17 (psaný / očištěný / opatrně / volně), ruka 1 24 / 23 / 19 / 17; mimo vzorek B1 → B2 23 / 25 / 27 / 25, B2 → B1 26 / 28 / 21 / 21, ruka 2 ↔ ruka 3 26 až 29.
+- po opravě a přidání čtvrtin B (`metrics.held_out`): B2 proti rozsahu z B1 23 / 25 / 26 / 25; B1 proti rozsahu z B2 26 / 28 / 21 / 21; A proti B 24 / 23 / 18 / 17; ruka 1 proti B 24 / 23 / 19 / 16.
+- chyba: text stroje se neslučoval (`t`, `sh`, `ii`, `cth`), korpus ano; po sloučení na 13 textech sedmi strojů S1 17 → 14, 18 → 14, 17 → 12; S4 19 → 15; kontrola 11 → 9; Naibbe s opisem 19 → 19; „slov známých z B“ u S1 0,82 místo 0,48.
+- `summary`: medián dostával NaN u osmi strojů (míra „jednou: začátek řádku“); „různých slov v 10 000“ nemělo pevnou délku (B2 má 9 504 slov).
+- A20: rozptyl po stránkách uvnitř jedné ruky 2,0 až 3,1 (texty medián 3,5), ne 4,6; v textu ze zasazených překlepů spadne do třídy „dvě slova vzorce“ 68 % (rukopis 45 %).
+- A25: `q`/`o` na začátku řádku 30 % proti 39 % uvnitř; `d`/`y`/`s` 45 % proti 12 %.
+- C10: proud slabik s 3 až 10 % náhodně slitých sousedů: 48 až 64 % jednotek jednou, růst 1,41 až 1,60krát; opakované dvojice 1,7 až 2,1 proti 1,13.
+- A21: u `t` a `p` pravidlo zasáhne uvnitř řádku v 53 a 77 %, na začátku v 72 a 84 %; u odstavce 53 % proti 40 %.
+- A23: náhodný znak dá 0,03 až 0,08 bitu vazby na začátek slova, rukopis 0,447 (obstálo).
+- opraveno v kódu: sloučení variant u strojů po vrstvách, medián bez NaN, slovník na prvních 9 000 slovech, čtvrtiny B v tabulkách; stroje se měří znovu.
+- → počet měr v rozsahu se má číst proti stropu 21 až 28, ne 36; návod pro písaře je počtem k nerozeznání od druhé půlky rukopisu.

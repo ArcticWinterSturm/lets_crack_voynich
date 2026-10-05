@@ -1932,7 +1932,9 @@ Pravidlo sejme jen znak před běžným slovem. Řez používá kusy naučené n
 ### Sedí některý stroj na některou ze čtyř podob rukopisu? (systém měření)
 Všech 68 strojů a šifer a pět kontrol prošlo [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu, ne zvolené ručně. Bere se medián stroje přes jeho texty.
 
-**Výsledek:** **nesedí nic. Šifry nad skutečným textem mají nejvýš 20 měr z 36 v rozsahu, medián 9 až 10. Daleko nejblíž je návod pro písaře, postup bez obsahu.**
+> !! **Oprava z 5. 10. (nezávislá [recenze](docs/pozorovani/recenze_2026-10-05_b.md)): počty měr níž se nedají číst tak, jak jsou tu čtené.** (1) Škála nemá strop 36. Když se rozsah vezme stejným pravidlem z jedné půlky rukopisu a zkouší se druhá, projde 21 až 28 měr; jazyk A proti rozsahu B má 17 až 24. Návod pro písaře (25 až 30) je tedy počtem k nerozeznání od jiného kusu rukopisu a nejlepší šifry (17 až 20) jsou stejně blízko jako jazyk A. Počet měr šifru od jazyka A nerozliší; rozlišuje jen to, které míry padají (šev, slova psaná jednou, obliba koncovek). (2) V měření byla chyba: rukopis se četl se sloučenými variantami znaků, text stroje ne. U většiny strojů to výsledek nadsazuje o jednu až čtyři míry (S1 17 → 14, kontrola se zamíchanými písmeny 11 → 9). Stroje se s opraveným kódem měří znovu; čísla v tabulce jsou ze starého běhu (`data/metrics/machines_unmerged*.tsv`).
+
+**Výsledek (původní znění):** **nesedí nic. Šifry nad skutečným textem mají nejvýš 20 měr z 36 v rozsahu, medián 9 až 10. Daleko nejblíž je návod pro písaře, postup bez obsahu.**
 
 | stroj | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
 |---|---|---|---|---|

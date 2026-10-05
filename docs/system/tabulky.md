@@ -16,7 +16,7 @@ Stránka má dvě osy. **Korpus** říká, jak je text upravený (jak je psán, 
 
 Příklad, šev v podobě „jak je psán“: poslední znak slova říká o prvním znaku dalšího slova 0,137 bitu v jazyce A a 0,244 bitu v jazyce B. Půlky B mají 0,239 bitu a 0,258 bitu, takže stroj sedí, když má 0,221 bitu až 0,277 bitu. Stroj bez švu (0 bitů) na té míře padá.
 
-Druhý příklad, slova psaná jednou: v prvních 10 000 slovech B se 65 % různých slov vyskytne jen jednou; stroj musí mít 62 % až 70 %.
+Druhý příklad, slova psaná jednou: v prvních 9 000 slovech B se 66 % různých slov vyskytne jen jednou; stroj musí mít 63 % až 70 %.
 
 ## Čtyři korpusy vedle sebe
 
@@ -41,8 +41,8 @@ Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět,
 | míra | co říká | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
 |---|---|---|---|---|---|
 | slov ve vzorku | kolik slov se měřilo | 23 084 | 22 873 | 27 485 | 28 621 |
-| různých slov | kolik různých slov je v prvních 10 000 slovech | 1 807 | 1 674 | 995 | 834 |
-| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 65 % | 65 % | 62 % | 55 % |
+| různých slov | kolik různých slov je v prvních 9 000 slovech | 1 732 | 1 595 | 941 | 794 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 66 % | 65 % | 61 % | 54 % |
 | jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 11 % | 9,8 % | 4,9 % | 3,2 % |
 | jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 66 % | 65 % | 61 % | 54 % |
 | různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 19 % | 18 % | 10 % | 8,8 % |
@@ -108,8 +108,8 @@ Co tahle podoba je: [korpusy](korpusy.md#jak-je-psan). Slov v odstavcích: jazyk
 | míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
 |---|---|---|---|---|---|---|
 | slov ve vzorku | kolik slov se měřilo | 11 231 | 23 084 | 13 580 / 9 504 | 10 481 / 10 806 / 11 703 | bez rozsahu |
-| různých slov | kolik různých slov je v prvních 10 000 slovech | 2 378 | 1 807 | 1 807 / 2 270 | 2 306 / 1 771 / 2 365 | 1 344 až 2 733 |
-| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 68 % | 65 % | 65 / 67 % | 67 / 65 / 66 % | 62 až 70 % |
+| různých slov | kolik různých slov je v prvních 9 000 slovech | 2 171 | 1 732 | 1 732 / 2 207 | 2 112 / 1 603 / 2 179 | 1 257 až 2 682 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 68 % | 66 % | 66 / 66 % | 67 / 65 / 66 % | 63 až 70 % |
 | jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 15 % | 11 % | 11 / 16 % | 15 / 11 / 15 % | 5,2 až 21 % |
 | jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 68 % | 66 % | 66 / 66 % | 67 / 65 / 66 % | 63 až 70 % |
 | různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 24 % | 19 % | 19 / 25 % | 23 / 18 / 24 % | 14 až 30 % |
@@ -175,8 +175,8 @@ Co tahle podoba je: [korpusy](korpusy.md#ocisteny). Slov v odstavcích: jazyk A 
 | míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
 |---|---|---|---|---|---|---|
 | slov ve vzorku | kolik slov se měřilo | 10 985 | 22 873 | 13 457 / 9 416 | 10 246 / 10 711 / 11 591 | bez rozsahu |
-| různých slov | kolik různých slov je v prvních 10 000 slovech | 2 167 | 1 674 | 1 674 / 2 098 | 2 087 / 1 627 / 2 214 | 1 250 až 2 522 |
-| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 67 % | 65 % | 65 / 67 % | 66 / 64 / 66 % | 62 až 70 % |
+| různých slov | kolik různých slov je v prvních 9 000 slovech | 1 974 | 1 595 | 1 595 / 2 051 | 1 929 / 1 467 / 2 027 | 1 139 až 2 507 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 68 % | 65 % | 65 / 66 % | 67 / 64 / 66 % | 62 až 70 % |
 | jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 14 % | 9,8 % | 10 / 15 % | 14 / 10 / 14 % | 4,8 až 20 % |
 | jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 68 % | 65 % | 65 / 66 % | 67 / 64 / 66 % | 62 až 70 % |
 | různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 22 % | 18 % | 18 / 23 % | 21 / 16 / 23 % | 13 až 28 % |
@@ -242,8 +242,8 @@ Co tahle podoba je: [korpusy](korpusy.md#opatrne-rozdeleny). Slov v odstavcích:
 | míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
 |---|---|---|---|---|---|---|
 | slov ve vzorku | kolik slov se měřilo | 12 553 | 27 485 | 15 953 / 11 532 | 11 630 / 12 693 / 14 160 | bez rozsahu |
-| různých slov | kolik různých slov je v prvních 10 000 slovech | 1 309 | 995 | 995 / 1 286 | 1 304 / 902 / 1 240 | 704 až 1 577 |
-| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 60 % | 62 % | 62 / 62 % | 60 / 60 / 63 % | 59 až 65 % |
+| různých slov | kolik různých slov je v prvních 9 000 slovech | 1 204 | 941 | 941 / 1 186 | 1 202 / 855 / 1 173 | 696 až 1 431 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 60 % | 61 % | 61 / 62 % | 59 / 61 / 63 % | 58 až 65 % |
 | jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 7,5 % | 4,9 % | 5,2 / 7,4 % | 7,5 / 5,1 / 6,9 % | 2,5 až 9,8 % |
 | jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 60 % | 61 % | 61 / 62 % | 59 / 61 / 63 % | 58 až 65 % |
 | různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 13 % | 10 % | 10 / 13 % | 13 / 9,5 / 13 % | 7,7 až 16 % |
@@ -309,8 +309,8 @@ Co tahle podoba je: [korpusy](korpusy.md#volne-rozdeleny). Slov v odstavcích: j
 | míra | co říká | A | B | půlky B | ruce 1 / 2 / 3 | stroj musí být mezi |
 |---|---|---|---|---|---|---|
 | slov ve vzorku | kolik slov se měřilo | 13 104 | 28 621 | 16 597 / 12 024 | 12 153 / 13 126 / 14 774 | bez rozsahu |
-| různých slov | kolik různých slov je v prvních 10 000 slovech | 1 062 | 834 | 834 / 1 023 | 1 065 / 772 / 1 008 | 645 až 1 212 |
-| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 49 % | 55 % | 55 / 53 % | 51 / 54 / 54 % | 50 až 57 % |
+| různých slov | kolik různých slov je v prvních 9 000 slovech | 989 | 794 | 794 / 958 | 981 / 734 / 962 | 630 až 1 122 |
+| z nich jednou | kolik z těch různých slov se vyskytne jen jednou | 50 % | 54 % | 54 / 54 % | 49 / 54 / 55 % | 51 až 57 % |
 | jednou ze všech slov | jak často čtenář narazí na slovo, které se už neopakuje | 4,9 % | 3,2 % | 3,6 / 5,0 % | 4,9 / 3,8 / 4,6 % | 1,3 až 6,9 % |
 | jednou z různých slov (síto) | totéž jako „z nich jednou“, na prvních 9 000 slovech | 50 % | 54 % | 54 / 54 % | 49 / 54 / 55 % | 51 až 57 % |
 | různých slov na slovo textu | bohatost slovníku na prvních 9 000 slovech | 11 % | 8,8 % | 8,8 / 11 % | 11 / 8,2 / 11 % | 7,0 až 12 % |

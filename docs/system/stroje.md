@@ -16,6 +16,7 @@ Proti tabulce „opatrně rozdělený“ nejde postavit nerozdělený výstup st
 | vrstva | u rukopisu | u stroje |
 |---|---|---|
 | šum | vynechají se slova se vzácným nebo nečitelným znakem | nic; stroj šum nepíše |
+| volné varianty | sloučí se při čtení | sloučí se po ostatních vrstvách (do 5. 10. se u stroje neslučovaly; opraveno) |
 | znak navíc | pravidlo naučené na rukopisu | totéž pravidlo, naučené na textu stroje |
 | řez slitých slov | kusy naučené na rukopisu | kusy rukopisu, samostatná slova z textu stroje |
 
@@ -27,6 +28,7 @@ Tabulka má u každé míry rozsah pro jazyk B a pro jazyk A.
 
 - **Odkud je rozsah:** od nejnižší po nejvyšší hodnotu jazyka a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty. Říká, jak moc se liší dva kusy téhož rukopisu.
 - **Co se počítá:** kolik z 36 měr má stroj v rozsahu B a které jsou mimo. Dvě míry rozsah nemají: počet slov a podíl slov známých z B.
+- **Co je v téhle škále „sedí“:** ne 36 z 36. Kus rukopisu proti rozsahu z jiného kusu má 21 až 28 měr (druhá půlka B proti rozsahu z první a naopak), jazyk A proti rozsahu B 17 až 24. Stránka s výsledky to u každého korpusu uvádí nahoře. Stroj s 25 měrami je tedy počtem stejně blízko jako druhá půlka rukopisu ([recenze](../pozorovani/recenze_2026-10-05_b.md)).
 - **Pořadí strojů:** podle počtu měr v rozsahu. Výsledky jsou ve [výsledcích strojů](vysledky_stroju.md) (822 běhů, 68 strojů a pět kontrol).
 
 ## Co o tom vědět
