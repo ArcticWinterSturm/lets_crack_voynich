@@ -3298,3 +3298,11 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - čtení zpět 96,6 až 98,9 % písmen; poškozený znak 1,23 až 1,31 jednotky.
 - předpovědi: šest nevyšlo (mj. zisk slov jednou u listu na arch 4,4 bodu místo 8 až 12; P6 nedá slova jednou na začátku řádku).
 - → obliba archu z listu na arch padá sama a přesně, ale za cenu četností slov; slova psaná jednou a okraje řádku z postupu nepadají.
+
+### Přidává se na konci řádku znak, nebo tam stojí jiná slova? (`scripts/line_end_shift.py`, `data/line_end_shift_run.txt`; FAKTA A30; test, který chyběl podle recenze)
+- očištěný korpus, 2 513 řádků aspoň šesti slov bez prvních řádků odstavců, 23 504 slov; nula = slova zamíchaná uvnitř řádku, 100×.
+- `m` za `r` nebo `l`, 88 rodin, na 1000 slov, poslední / předposlední / uvnitř: rodina 270,2 (+0,1) / 278,6 / 274,9; tvar na `-m` 114,2 (+38,3) / 15,1 / 5,6; tvary na `-r`, `-l` 156,0 (−11,0) / 263,4 / 269,3; podíl `-m` v rodině 0,423 / 0,054 / 0,020.
+- `y` za `l` nebo `r`, 139 rodin: rodina 205,7 (−7,7) / 280,1 / 281,6; s `y` 55,3 (+25,1) / 9,2 / 5,8; bez 150,4 (−13,0) / 271,0 / 275,8.
+- obě změny, 227 rodin: rodina 328,3 (+4,8) / 297,7 / 291,7; pozměněné 169,5 / 24,3 / 11,4; obyčejné 158,8 / 273,4 / 280,3.
+- po rukách, rodina `m` poslední / uvnitř: ruka 1 232 / 320 (−4,4), ruka 2 252 / 249 (+0,6), ruka 3 229 / 222 (+0,5).
+- → `m` na konci řádku je záměna (přibude, kolik ubude); slova na `-ly`, `-ry` stojí na konci řádku z větší části navíc.

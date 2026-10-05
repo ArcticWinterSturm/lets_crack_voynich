@@ -770,6 +770,26 @@ Po rozdělení slitých slov dával test mřížky u rukou 2 a 3 signál vázan�
 
 **Soubory:** `scripts/line_unit.py grille`, `data/line_unit_run.txt`, `docs/pozorovani/radek_jednotka.md`, FAKTA E23
 
+### Přidává se na konci řádku znak, nebo tam stojí jiná slova?
+Test, který podle recenze chyběl u konce řádku. Když se znak přidává nebo zaměňuje, musí na konci řádku obyčejného tvaru ubýt o tolik, o kolik pozměněného přibude. Rodina je kmen se svými tvary: pro `y` slovo na `-l` nebo `-r` a totéž s `y`; pro `m` tvary na `-r`, `-l` a `-m`. Jen rodiny, jejichž obyčejné tvary stojí uvnitř řádků aspoň pětkrát. Měří se, kolik slov rodiny stojí na daném místě řádku na tisíc slov a kolik z nich je pozměněný tvar; proti slovům zamíchaným uvnitř řádku. Očištěný korpus, řádky aspoň šesti slov bez prvních řádků odstavců.
+
+**Výsledek:** **`m` na konci řádku stojí místo `r` nebo `l`: to platí. Přidané `y` se nepotvrdilo.**
+
+| na tisíc slov, všechny ruce | poslední slovo | předposlední | uvnitř řádku |
+|---|---|---|---|
+| rodina `-r`, `-l`, `-m` celkem | 270 | 279 | 275 |
+| z toho tvar na `-m` | 114 | 15 | 6 |
+| z toho tvary na `-r`, `-l` | 156 | 263 | 269 |
+| rodina `X`, `Xy` celkem | 206 | 280 | 282 |
+| z toho tvar s `y` | 55 | 9 | 6 |
+
+- **`m`:** váha rodiny je na konci řádku stejná jako jinde (270 proti 275, odchylka +0,1 od zamíchaného), jen se v ní tvar na `-m` zvedne z 6 na 114 a tvary na `-r` a `-l` klesnou o 113. Přibude přesně tolik, kolik ubude. U rukou 2 a 3 to sedí stejně (252 proti 249 a 229 proti 222); u ruky 1 rodiny na konci řádku ubývá (232 proti 320).
+- **`y`:** tvarů s `y` je na konci řádku devětkrát víc (55 proti 6), ale úbytek obyčejných tvarů už celý vysvětlí `m`. Když se obě změny vezmou dohromady, přibude pozměněných tvarů 158 a obyčejných ubude 121; rodina je na konci řádku těžší (328 proti 292, +4,8 odchylky). Slova na `-ly` a `-ry` tam tedy z větší části stojí navíc, ne místo slov na `-l` a `-r`.
+
+Co `m` nahrazuje (`r`, nebo `l`), z toho nevyplývá. Rodiny jsou vybrané podle slov uvnitř řádků, takže vzácné kmeny v testu nejsou.
+
+**Soubory:** `scripts/line_end_shift.py`, `data/line_end_shift_run.txt`, FAKTA A30
+
 ## 6. Pořadí slov
 
 ### Otisk jazyka přes graf „co za čím následuje“
