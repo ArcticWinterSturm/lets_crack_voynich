@@ -3547,3 +3547,19 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - pravidlo A21 (zbytek uvnitř řádků ≥ 5× a ≥ 10× celé slovo), jeden znak / dva znaky: popisky 7,9 / 19,1 % (1 038); popisky vzácné v textu 9,7 / 23,0 (473); první slovo řádku 33,1 / 10,6; druhé 7,0 / 10,7; uvnitř 7,3 / 10,9; uvnitř stejné délky 6,7 / 10,8; uvnitř psaná jednou 15,5 / 24,4.
 - sejmuté znaky u popisků: o 22, d 19, ch 7, r 6, l 6, s 5. Stejný zbytek pod různým znakem na stránce 0 z 82.
 - → ne.
+
+## 6. 10. 2026
+
+### Test periody skládaný od začátku archu (`scripts/sheet_period.py`; `data/sheet_period_power_run.txt`, `sheet_period_run.txt`, `sheet_period_look_run.txt`, `data/sheet_period/`; `docs/pozorovani/perioda_po_arsich.md`; FAKTA E24, E25; subagent, dva procesy, asi tři hodiny)
+
+- míra z `grille_test.py`, N 4..40, posuny 1..24; statistiky: společné N pro ruku, po arších, sdílená velikost; nula drží místo v řádku.
+- síla, rozložení rukou (27 archů, medián 344 slov / 11, 1 048 / 8, 1 576), 6 textů, 20 zamíchání, „nalezeno“ ze 6: slova jazyka přesně 1 / 4 / 6 (trefa velikosti 13 / 27 / 31 %; ruka 3 z +6,8, 4,4..21,0); ztráta 1 / 2 / 3 slov: 1, 2, 1 / 2, 3, 3 / 5, 6, 3; bez mřížky 1 / 2 / 3; S1 přesně 2 / 2 / 3 (trefa 4 / 5 / 8 %); S1 bez mřížky 2 / 4 / 3; S1 slepeno psaný / opatrný / volný 0, 0, 0 / 2, 2, 1 / 1, 2, 1; zamíchaná slova 0 ze 4.
+- rukopis, 36 testů (arch, dopředu): společné N +0,1 (−1,8..+4,1), po arších +0,5 (−1,5..+3,4), sdílená 0,0 (−1,5..+3,6); p ≤ 0,05: 2 / 3 / 1; jen 9/16/25/36 max +2,8 / +1,2 / +1,7.
+- jiné jednotky (max společné N / po arších): arch pozpátku 2,9 / 3,8; strana archu 4,6 / 4,1; stránka 3,7 / 2,9; odstavec 9,0 / 5,2 (po opravě nuly 2,3 a 0,7); blok od začátku řádku 2,7 / 2,8, od konce 4,6 / 3,9. Proti volnější nule bloky od konce řádku 17 z 36 pod 5 %.
+- úhrnem proti nule místa pod 5 %: společné N 66 z 1 152, po arších 34 ze 432, sdílená 18 ze 432.
+- číslo třetí recenze (10,5 až 33 při 16 arších na velikost) nezopakováno přesně: 2,1 až 17,0.
+- → nerozhodnuto; slabě vyloučena jen mřížka nad slovy 1:1 s přesným počtem u ruky 3.
+
+### Popisky jako slova se znakem navíc: oprava zkoušky (5. 10. před půlnocí)
+
+- „0 z 82 na jedné stránce“ nemělo sílu: žádný zbytek se na své stránce neopakuje. Přes celý rukopis 9 z 65 zbytků pod víc prvními znaky, bez srovnání.

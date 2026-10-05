@@ -1782,6 +1782,32 @@ Otázka RemoteFox. Kolo krokované po slově, po řádku nebo po archu nechá pe
 
 **Soubory:** `scripts/wheel_periods.py`, `data/wheel_periods_run.txt`, `docs/pozorovani/periody_kol.md`
 
+### Je v rukopisu mřížka, jejíž velikost se mění po arších? (test periody skládaný od začátku archu)
+Jediná vlastnost rukopisu, kterou nemá žádný jazyk, je chybějící návaznost slov, a jediný známý způsob, jak ji ve skutečném textu schovat, je přeskládání slov mřížkou měněnou po arších (stroj S1). Třetí recenze ukázala, že starý test periody ji vidět nemohl, protože skládal přes celý text jednou velikostí. Tady se skládá od začátku každého archu (a taky stránky, strany archu, odstavce, bloku od začátku a od konce řádku), všechny velikosti 4 až 40, v pěti podobách textu a jedné nové („jen jisté mezery“). Nula drží každé slovo na jeho místě v řádku. Nejdřív síla: mřížka 9 / 16 / 25 / 36 měněná po arších zasazená do textu rozloženého přesně jako rukopis každé ruky.
+
+**Výsledek:** **nerozhodnuto, a tímhle testem rozhodnout nejde. Na rukopisu nic není, ale test v podmínkách rukopisu nevidí ani mřížku, kterou tam sama zasadím.**
+
+| zasazená mřížka po arších, nalezena v kolika textech ze 6 | ruka 1 (27 archů) | ruka 2 (11) | ruka 3 (8) |
+|---|---|---|---|
+| nad textem slovo za slovo, počet slov přesný | 1 | 4 | 6 |
+| totéž, jedno až tři slova na arch ztracená nebo přidaná | 1 až 2 | 2 až 3 | 3 až 6 |
+| tentýž text bez mřížky | 1 | 2 | 3 |
+| nad listem se seznamem slov (S1), přesně | 2 | 2 | 3 |
+| S1 bez mřížky | 2 | 4 | 3 |
+| zamíchaná slova (nesmí nic) | 0 ze 4 | 0 ze 4 | 0 ze 4 |
+
+- **Test po arších reaguje na jakékoli pořadí slov, ne na mřížku.** U listu se seznamem vyjde text s mřížkou kladně stejně často jako tentýž text bez ní. Mřížku od pořadí odliší až to, že arch ukáže svou velikost, a to se u S1 stane ve 4 až 8 % (náhoda 2,7 %).
+- **Rukopis:** 36 hlavních testů (tři ruce, šest podob, dva pohledy), mediány +0,1 / +0,5 / 0,0 odchylky; pod pěti procenty 2, 3 a 1 (náhoda 1,2). Žádná velikost nevyniká. Nejvyšší hodnoty po přísnější nule nedrží nad 4.
+- **Úzká výjimka, slabá:** u ruky 3 je mřížka po arších nad textem slovo za slovo s přesným počtem slov slabě vyloučena: zasazená dá 4,4 až 21,0 odchylky u všech šesti textů, rukopis nejvýš 2,0. Jedno ztracené slovo na arch už dá překryv.
+- **Slitá slova test zabíjejí:** při slévání jako v rukopisu je počítání slov mimo na 41 místech z 300, po opatrném řezu na 9,5.
+- **Co vypadalo jako signál:** od začátku odstavce 9,0 odchylky u ruky 3. Byl to první řádek odstavce (`p`/`f`); po opravě nuly 2,3 a 0,7. Bloky od konce řádku vycházejí proti volnější nule často (17 z 36); je to místo v řádku.
+- **Zbytek, který vysvětlený není:** testy po arších jsou proti nule držící místo kladné asi dvakrát častěji než náhoda (34 ze 432), bez oblíbené velikosti.
+
+Meze: šest textů a 20 zamíchání u síly, 30 u rukopisu; řez na zasazeném textu je napodobený změřenou chybovostí; číslo třetí recenze se nepodařilo přesně zopakovat (2,1 až 17,0 místo 10,5 až 33, příčina nedohledána); mřížku položenou přes několik řádků ve dvou rozměrech test nehledá. Co by rozhodlo: vědět odjinud, které archy mají stejnou velikost; několik tisíc slov na velikost; počet slov s chybou nejvýš jedno na tři sta.
+
+**Soubory:** `scripts/sheet_period.py`, `data/sheet_period_power_run.txt`, `data/sheet_period_run.txt`, `data/sheet_period_look_run.txt`, [dokument](docs/pozorovani/perioda_po_arsich.md), FAKTA E24, E25
+
+
 ### Syntéza strojů (S1 až S3)
 Z toho, co v jednotlivých strojích fungovalo: list s tabulkou přední kus × (počet `e`, zadní kus) s proškrtnutými políčky, častá slova na políčkách, ostatní zkratkou jedním políčkem, a pravidla opisu (šev, předpona řádku, `p`/`t` odstavce, zlom za slovem bez `e`, `-m`). Tři způsoby, jak schovat pořadí: mřížka měněná po arších (S1), dvojníky častých slov (S2), řetěz s dorazem (S3). 50 textů; předpovědi zapsané před měřením. K tomu devět dotestovaných dluhů a nová míra vazby předního a zadního kusu.
 

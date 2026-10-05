@@ -4,13 +4,13 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Jedna věc, dělá ji subagent (od 5. 10. večera):
-
-- **Test periody po arších na rukopisu** (subagent). Jediná vlastnost, kterou nemá žádný jazyk, je chybějící návaznost slov, a jediný známý způsob, jak ji v textu schovat, je přeskládání slov mřížkou měněnou po arších. Třetí recenze ukázala, že starý test ji vidět nemohl a že na rukopisu správně nikdy neběžel. Nejdřív kontrola síly na textech se známou odpovědí, v podmínkách rukopisu (8 až 28 archů na ruku, slitá slova).
-
-Čeká: přehledové dokumenty (karta, Vlastnosti, Hypotézy, Šifra, Co je divné, Písaři, náměty) ještě nenesou opravy z páté recenze. Opraví se jedním průchodem, až doběhnou obě věci výš, protože se týkají týchž míst. Do té doby platí tabulka faktů a zápisy pokusů; v přehledech stojí silněji hlavně test mince, „čtvrtina nejslabšího jazyka“, šest jazyků se švem a pravítko pro A a B.
+Jedna věc, dělá ji subagent (od 6. 10. po půlnoci): **jeden průchod přehledových dokumentů** (karta, Vlastnosti, Hypotézy, Šifra, Co je divné, Písaři, náměty). Zapracuje pátou recenzi, šest jazyků se švem, test periody po arších a popisky. Do té doby platí tabulka faktů a zápisy pokusů; v přehledech stojí silněji hlavně test mince, „čtvrtina nejslabšího jazyka“, šest jazyků se švem a pravítko pro A a B.
 
 Hotové věci jsou hned níž.
+
+## 6. 10. 2026
+
+- **Mřížka měněná po arších: test periody to nerozhodne.** ([dokument](docs/pozorovani/perioda_po_arsich.md), E24, E25.) Byl to pokus, od kterého jsme čekaly nejvíc: jediný známý způsob, jak ve skutečném textu schovat pořadí řeči, je přeskládat slova mřížkou, jejíž velikost se mění arch od archu, a třetí recenze ukázala, že to jde měřit. Na rukopisu test nenašel nic. Jenže v rozložení rukopisu nenajde ani mřížku, kterou tam sama zasadím: reaguje na jakékoli pořadí slov a mřížku pozná, jen když ví, který arch má kterou velikost. Ruce mají na to málo archů (8 až 27) a slitá slova rozhodí počítání na 41 místech ze tří set. Slabě vyloučená je jediná úzká podoba: u ruky 3 mřížka nad textem psaným slovo za slovo s přesným počtem slov. Co vypadalo jako signál od začátku odstavce, byl první řádek odstavce. Rozhodlo by: vědět odjinud, které archy patří k sobě.
 
 ## 5. 10. 2026
 

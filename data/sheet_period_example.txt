@@ -1,0 +1,21 @@
+the phrase: aqua vitae bis in die recipe radicem et folia salviae
+windows cut at (row, column): [(0, 1), (1, 1), (2, 0)]; the place in the square of the 1st, 2nd... written word: [1, 4, 6, 0, 5, 2, 7, 3, 8]
+  after position 1: .        aqua     .        / .        vitae    .        / bis      .        .       
+  after position 2: in       aqua     .        / .        vitae    die      / bis      .        .       
+  after position 3: in       aqua     recipe   / .        vitae    die      / bis      radicem  .       
+  after position 4: in       aqua     recipe   / et       vitae    die      / bis      radicem  folia   
+copied out along the rows: in aqua recipe et vitae die bis radicem folia
+
+line f34v.6 in every form (| = a cell; ? = a word that keeps its place but does not score):
+  written     pchedar | chear | qokchdy | qokees | cheol | ypchdain | chedy | lr | ar | chedain
+  sure spaces pchedar | chear | qokchdy | qokees | cheol | ypchdain | chedy | lrar | chedain
+  clean       chedar | chear | qokchdy | qokees | cheol | ypchdain | chedy | lr | ar | chedain
+  careful     ched | ar | chear | qokchdy | qokees | cheol | y | pchdain | chedy | l | r | ar | ched | ain
+  loose       che | dar | chear | qokchdy | qokees | cheol | ypch | dain | chedy | l | r | ar | che | dain
+  standing    chedar | chear | qokchdy | qokees | cheol | ypchdain | chedy | lr | ar | chedain
+
+hand 1: words by form: written 10584, sure spaces 9837, clean 10584, careful 11968, loose 12491, standing 11835
+
+hand 2: words by form: written 10847, sure spaces 10109, clean 10847, careful 12829, loose 13262, standing 11985
+
+hand 3: words by form: written 11765, sure spaces 10895, clean 11765, careful 14334, loose 14948, standing 13410
