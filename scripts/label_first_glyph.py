@@ -65,7 +65,15 @@ def main() -> None:
         if rest:
             remainders.setdefault((page, rest), set()).add(word[0])
     several = [key for key, firsts in remainders.items() if len(firsts) > 1]
+    repeated = Counter((page, remainder(word, 1, inside)) for page, word in labels if remainder(word, 1, inside))
     print(f"\nthe same remainder under different first glyphs on one page: {len(several)} of {len(remainders)} pairs of page and remainder")
+    print(f"  pairs where the remainder stands on its page more than once at all: {sum(1 for n in repeated.values() if n > 1)} (so the check above has no power)")
+    over_all: dict[Word, set[str]] = {}
+    for _, word in labels:
+        rest = remainder(word, 1, inside)
+        if rest:
+            over_all.setdefault(rest, set()).add(word[0])
+    print(f"  over the whole manuscript: {sum(1 for firsts in over_all.values() if len(firsts) > 1)} of {len(over_all)} remainders stand under several first glyphs (no comparison with text words made)")
 
 
 def remainder(word: Word, cut: int, inside: Counter) -> Word | None:

@@ -2780,7 +2780,7 @@ Sázka RemoteFox: popisky jsou normální slova, jen mají před sebou pár znak
 
 - **Jeden znak:** popisky 7,9 %, slova uvnitř řádku 7,3 %. První slovo řádku má 33,1 %; tam jev je, u popisků ne.
 - **Dva znaky:** popisky 19,1 % proti 10,9 % uvnitř řádku, ale slova psaná jednou mají 24,4 %. Je to vlastnost vzácných slov (dá se z nich častěji ukrojit běžné slovo), ne popisků.
-- **Stejný zbytek pod různým prvním znakem na jedné stránce:** 0 z 82 dvojic stránka a zbytek. Kdyby první znak byl nastavení, čekala bych, že se tentýž zbytek na stránce vrátí s jiným znakem.
+- **Stejný zbytek pod různým prvním znakem na jedné stránce: zkouška bez síly** (námitka RemoteFox). „0 z 82“ neříká nic: 82 popisků se znakem před běžným slovem leží na 30 stránkách a žádný zbytek se na své stránce neopakuje ani jednou, takže kladně to vyjít nemohlo. Přes celý rukopis stojí 9 z 65 různých zbytků pod víc prvními znaky (`dain` pod `o` a `ch`, `chol` pod `o` a `d`, `chey` pod `o` a `k`); srovnání se slovy z textu k tomu chybí.
 - Sedí to s dřívějším: předponu `o-` dostává v popiscích stejná třída jader jako v textu, takže to není značka jména ([zápis](#jaky-tvar-ma-slovo-o-samote-popisky)); a záměna začátku mezi stránkami nevysvětlí nic navíc (I29).
 
 Pravidlo vidí jen znak před slovem, které je v textu běžné. Kdyby za znakem stálo slovo, které jinde není, test to nepozná.

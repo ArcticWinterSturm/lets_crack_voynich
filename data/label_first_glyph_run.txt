@@ -7,3 +7,5 @@ inside, lengths of the labels    1038 words   one glyph off   6.7%   two glyphs 
 inside, written once             1698 words   one glyph off  15.5%   two glyphs off  24.4%   d 36, ch 30, p 26, y 24, k 23, l 22
 
 the same remainder under different first glyphs on one page: 0 of 82 pairs of page and remainder
+  pairs where the remainder stands on its page more than once at all: 0 (so the check above has no power)
+  over the whole manuscript: 9 of 65 remainders stand under several first glyphs (no comparison with text words made)
