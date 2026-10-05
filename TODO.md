@@ -100,6 +100,7 @@ Pravidlo: pozorování, ne závěry; čtenář nesmí znát hypotézy projektu a
 - **Vzhled v prohlížeči** nikdo nezkontroloval (tmavý režim, mobil, zvětšování obrázků).
 - **Kliknutí na obrázek** vede na originál v `data/`, který se s HTML částí nešíří.
 - **Galerie: doplnit původ obrázků, kde není zapsán.** Stránka obrázku říká „původ není v projektu zapsán“ u složek `images/znacky`, `images/sanskrt`, `images/paralely`, `images/opravy`, `images/cisla` (20 z 22), `images/ocima`, části `images/glyphs` a čtyř obrázků v `images/`. Doplnit do tabulky `IMAGE_ORIGINS` v `scripts/build_site.py` z dokumentů, které je používají. Pět obrázků ze skládačky listů 85 a 86 nemá přiřazený sken: určit očima, který ze čtyř skenů nese který panel.
+- **Přepis nad skenem: zbylé listy.** Řádky písma má 68 listů z 220 (`scripts/line_boxes.py`). Neprošlo 99, většinou o jeden až čtyři nalezené pásy navíc (kresby, hvězdy, titulky); nezkoušeno 53 (skládačky s více listy na snímku, sloupce, kruhový text). Další krok: krátké titulky a vycentrované řádky (f1r), text ve sloupcích, a rozdělit snímky skládaček na listy. Vedlejší otázka pro výzkum: u devíti listů našla detekce o řádek míň než přepis (seznam v `docs/log.md`); podívat se očima, jestli přepis nedělí řádek jinak než sken. A ověřit vrstvu v prohlížeči na telefonu.
 
 ## 9. Údržba
 

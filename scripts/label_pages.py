@@ -217,10 +217,10 @@ def scans(page: str) -> list[str]:
     return [name for name in SCANS.get(page, [page]) if Path(f"scans/{name}.jpg").exists()]
 
 
-def read() -> dict[str, Page]:
+def read(source: Path = Path("ZL3b-n.txt")) -> dict[str, Page]:
     pages = {}
     page = None
-    for raw in Path("ZL3b-n.txt").read_text(encoding="latin-1").splitlines():
+    for raw in source.read_text(encoding="latin-1").splitlines():
         header = PAGE_HEADER.match(raw)
         if header:
             variables = dict(PAGE_VAR.findall(header.group(2)))

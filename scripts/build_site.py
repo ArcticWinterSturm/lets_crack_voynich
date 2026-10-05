@@ -29,6 +29,7 @@ from PIL import Image
 from markdown_it import MarkdownIt
 from markdown_it.token import Token
 from label_pages import SCANS
+from label_pages import read as read_loci
 
 log = logging.getLogger("build_site")
 
@@ -160,7 +161,15 @@ FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
 SCAN_DIRECTORY = "data/scans"
 TRANSLITERATION = "data/ZL3b-n.txt"
 TRANSLITERATION_GUIDE = "RUKOPIS.md"
-TRANSLITERATION_LOCUS = re.compile(r"<(f\w+)\.\d+,")
+TRANSLITERATION_LOCUS = re.compile(r"<((f\w+)\.\d+),[^>]*>\s*(.*)")
+LINE_BOXES = "data/line_boxes"
+LABEL_BOXES = "data/labels"
+LINES_NOT_FOUND = "U tohoto listu se řádky nepodařilo spolehlivě najít ({why}), proto je jejich přepis jen pod obrázkem."
+LINES_NOT_SOUGHT = {
+    "several pages on one scan": "Na snímku je několik stránek vedle sebe; na takových se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
+    "circular or radial text": "Text je tu psaný do kruhů a paprsků; na takových stránkách se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
+    "text in several columns": "Text tu stojí ve více sloupcích; na takových stránkách se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
+}
 FILE_FOLIO = re.compile(r"(f\d{1,3}[rv])(\d*)|fRos")
 # Pictures put together from several scans whose file name does not say so; the pages come from the captions
 # of the pictures in docs/pozorovani/cisla.md.
@@ -300,6 +309,10 @@ class Site:
         self.scans_behind: dict[str, list[str]] = {}
         self.derived_images: dict[str, list[str]] = {}
         self.transliteration: dict[str, list[str]] = {}
+        self.locus_texts: dict[str, str] = {}
+        self.located_loci: dict[str, list[LocatedLocus]] = {}
+        self.line_searches: dict[str, list[dict]] = {}
+        self.scan_sizes: dict[str, tuple[int, int]] = {}
         self.pages_on_scan: dict[str, list[str]] = {}
         self.unassigned_images: list[str] = []
         self.image_uses: dict[str, list[ImageUse]] = {}
@@ -361,6 +374,7 @@ class Site:
 
         self.relate_images_to_scans()
         self.relate_pages_to_scans()
+        self.locate_loci_on_scans()
 
     def image_dirs(self) -> list[str]:
         return sorted({parent_of(path) for path in self.images}, key=natural_key)
@@ -370,10 +384,37 @@ class Site:
 
     def relate_pages_to_scans(self) -> None:
         self.transliteration = read_transliteration()
-        for page in self.transliteration:
+        for page, lines in self.transliteration.items():
             scan = self.scan_of(page)
             if scan is not None:
                 self.pages_on_scan.setdefault(scan, []).append(page)
+            for line in lines:
+                locus = TRANSLITERATION_LOCUS.match(line)
+                self.locus_texts[locus.group(1)] = locus.group(3)
+
+    def locate_loci_on_scans(self) -> None:
+        """
+        Where the text stands on the scans: the lines found and checked by scripts/line_boxes.py (only pages
+        that passed its checks carry lines) and the labels located by eye for scripts/label_images.py, whose
+        number n is the n-th label of the page that has words, as on the label pages.
+        """
+        for file in sorted((ROOT / LINE_BOXES).glob("*.json")):
+            found = json.loads(file.read_text(encoding="utf-8"))
+            scan = f"{SCAN_DIRECTORY}/{found['scan']}"
+            self.scan_sizes[scan] = (found["width"], found["height"])
+            self.line_searches[scan] = found["pages"]
+            for page in found["pages"]:
+                for line in page.get("lines", []):
+                    self.located_loci.setdefault(scan, []).append(LocatedLocus(line["locus"], line["polygons"]))
+
+        pages = read_loci(ROOT / TRANSLITERATION)
+        for file in sorted((ROOT / LABEL_BOXES).glob("*.json")):
+            located = json.loads(file.read_text(encoding="utf-8"))
+            labels = [line.locus for line in pages[file.stem].lines if line.kind.startswith("L") and line.words]
+            for label in located["labels"]:
+                scan = f"{SCAN_DIRECTORY}/{label.get('scan', located['scan'])}"
+                corners = [[[x0, y0], [x1, y0], [x1, y1], [x0, y1]] for x0, y0, x1, y1 in label["boxes"]]
+                self.located_loci.setdefault(scan, []).append(LocatedLocus(labels[label["n"] - 1], corners, is_label=True))
 
     def relate_images_to_scans(self) -> None:
         for path in self.images:
@@ -1092,7 +1133,7 @@ class Site:
             f' · <a href="{relative_href(out, path)}">původní soubor</a></p>'
             f'<div class="about">{self.render_descriptions(out, path)}{self.render_origin_section(out, path)}</div>'
             f'<p class="steps">{steps}</p>'
-            f'<p class="shown"><img src="{relative_href(out, self.preview_of(path))}" alt="{name}"></p>'
+            + self.render_shown_image(out, path, name)
             + self.render_transliteration(out, path)
             +            '<div class="about">'
             + self.render_backlinks(out, "Použit v", self.image_uses.get(path, []), "Žádný dokument obrázek nepoužívá.")
@@ -1102,16 +1143,78 @@ class Site:
         )
         self.write_page(out, path, body, wide=True)
 
+    def render_shown_image(self, page_out: str, path: str, name: str) -> str:
+        """
+        The picture itself. A scan with located text carries a layer of the same size in pixels of the scan:
+        one shape for every line and label, unseen until the reader points at it; the script of the site
+        then shows the transliteration of that locus beside it and marks it in the transliteration below.
+        """
+        image = f'<img src="{relative_href(page_out, self.preview_of(path))}" alt="{name}">'
+        located = self.located_loci.get(path, [])
+        notes = "".join(f'<p class="note">{note}</p>' for note in self.describe_text_layer(path))
+        if not located:
+            return f'{notes}<p class="shown">{image}</p>'
+
+        width, height = self.scan_size(path)
+        shapes = "".join(render_located_locus(locus, self.locus_texts[locus.name]) for locus in located)
+        return (
+            f'{notes}<div class="located"><input type="checkbox" id="ui-all-loci">'
+            f'<label for="ui-all-loci">ukázat všechny {name_located(located, "řádky", "popisky")}</label>'
+            f'<div class="scan" style="aspect-ratio: {width} / {height}; max-width: min(100%, calc(88vh * {width / height:.4f}))">'
+            f'{image}<svg viewBox="0 0 {width} {height}" preserveAspectRatio="none">{shapes}</svg>'
+            '<div class="tip" hidden></div></div></div>'
+        )
+
+    def describe_text_layer(self, scan: str) -> list[str]:
+        """
+        What the reader can do on the picture of a scan, and why lines of text are not marked where they
+        are not; nothing for pictures that show no page of the transliteration.
+        """
+        if scan not in self.pages_on_scan:
+            return []
+
+        located = self.located_loci.get(scan, [])
+        notes = []
+        if located:
+            what = name_located(located, "řádek písma", "popisek", joined="nebo")
+            notes.append(
+                f"Po najetí myší na {what} v obrázku (na dotykové obrazovce po klepnutí) se u něj ukáže jeho přepis"
+                " a tentýž řádek se zvýrazní v oddílu Přepis pod obrázkem; najetí na řádek přepisu naopak orámuje jeho místo v obrázku."
+            )
+        if any(not locus.is_label for locus in located):
+            notes[0] += " Rámeček ukazuje řádek jako celek, ne hranice slov, a jeho konce jsou jen přibližné."
+
+        reasons = []
+        for search in self.line_searches.get(scan, []):
+            if search["status"] == "failed" and search["reason"].startswith("count"):
+                reasons.append(LINES_NOT_FOUND.format(why=f"v obrázku jich vyšlo {search['found']}, přepis jich má {search['loci']}"))
+            elif search["status"] == "failed":
+                reasons.append(LINES_NOT_FOUND.format(why="počet sedí, ale délky nebo rozestupy řádků neodpovídají přepisu"))
+            elif search["reason"] in LINES_NOT_SOUGHT:
+                reasons.append(LINES_NOT_SOUGHT[search["reason"]])
+
+        return notes + list(dict.fromkeys(reasons))
+
+    def scan_size(self, scan: str) -> tuple[int, int]:
+        if scan not in self.scan_sizes:
+            with Image.open(ROOT / scan) as image:
+                self.scan_sizes[scan] = image.size
+
+        return self.scan_sizes[scan]
+
     def render_transliteration(self, page_out: str, scan: str) -> str:
         """
-        The transliteration of the pages a scan shows, line by line as the file has it.
+        The transliteration of the pages a scan shows, line by line as the file has it; every locus is an
+        element of its own, named by the locus, so that it can be linked and marked from the picture.
         """
         pages = self.pages_on_scan.get(scan, [])
         if not pages:
             return ""
 
+        located = {locus.name for locus in self.located_loci.get(scan, [])}
         blocks = "".join(
-            f'<h3 id="{html.escape(page)}">{html.escape(page)}</h3><pre>{html.escape(chr(10).join(self.transliteration[page]))}</pre>'
+            f'<h3 id="{html.escape(page)}">{html.escape(page)}</h3>'
+            f'<div class="loci">{"".join(render_locus_line(line, located) for line in self.transliteration[page])}</div>'
             for page in pages
         )
         source = f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION])}">{html.escape(TRANSLITERATION)}</a>'
@@ -1450,8 +1553,27 @@ def read_transliteration() -> dict[str, list[str]]:
     for line in (ROOT / TRANSLITERATION).read_text(encoding="utf-8").splitlines():
         locus = TRANSLITERATION_LOCUS.match(line)
         if locus:
-            pages.setdefault(locus.group(1), []).append(line)
+            pages.setdefault(locus.group(2), []).append(line)
     return pages
+
+
+def render_locus_line(line: str, located: set[str]) -> str:
+    name = html.escape(TRANSLITERATION_LOCUS.match(line).group(1))
+    placed = " placed" if name in located else ""
+    return f'<div class="locus{placed}" id="{name}" data-locus="{name}">{html.escape(line)}</div>'
+
+
+def render_located_locus(locus: LocatedLocus, text: str) -> str:
+    polygons = "".join(
+        f'<polygon points="{" ".join(f"{x},{y}" for x, y in polygon)}"/>' for polygon in locus.polygons
+    )
+    kind = "locus label" if locus.is_label else "locus"
+    return f'<g class="{kind}" data-locus="{html.escape(locus.name)}" data-text="{html.escape(text)}">{polygons}</g>'
+
+
+def name_located(located: list[LocatedLocus], line: str, label: str, joined: str = "a") -> str:
+    kinds = [word for word, is_label in ((line, False), (label, True)) if any(locus.is_label == is_label for locus in located)]
+    return f" {joined} ".join(kinds)
 
 
 def describe_image(path: str) -> str:
@@ -1751,6 +1873,13 @@ class ImageUse:
 
 
 @dataclass
+class LocatedLocus:
+    name: str
+    polygons: list[list[list[int]]]
+    is_label: bool = False
+
+
+@dataclass
 class Document:
     source: str
     out: str
@@ -1844,6 +1973,27 @@ article img { display: block; max-width: 100%; height: auto; margin: 1rem auto;
 .caption { display: block; margin: -.5rem 0 1rem; text-align: center; color: var(--muted);
   font: .8rem/1.45 system-ui, "DejaVu Sans", sans-serif; }
 .shown img { max-height: 88vh; width: auto; }
+.note { max-width: 50rem; margin: .5rem 0; font: .9rem/1.5 system-ui, "DejaVu Sans", sans-serif; }
+.located { margin: .8rem 0 1rem; font: .85rem system-ui, "DejaVu Sans", sans-serif; }
+.located > input { margin: 0 .4rem 0 0; }
+.scan { position: relative; margin: .6rem auto 0; outline: 1px solid var(--line); }
+.scan img { width: 100%; height: 100%; max-height: none; margin: 0; border: 0; border-radius: 0; }
+.scan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scan .locus polygon { fill: transparent; stroke: none; stroke-width: 2px; stroke-linejoin: round;
+  vector-effect: non-scaling-stroke; pointer-events: all; cursor: pointer; }
+.located > input:checked ~ .scan .locus polygon { stroke: #1565c0; stroke-width: 1px; }
+.located > input:checked ~ .scan .locus.label polygon { stroke: #2e7d32; }
+.scan .locus:hover polygon, .scan .locus.on polygon { fill: rgba(255,208,60,.2); stroke: #c62828; stroke-width: 2px; }
+.tip { position: absolute; z-index: 2; max-width: min(100%, 46rem); padding: .35rem .6rem; pointer-events: none;
+  background: var(--bg); color: var(--text); border: 1px solid var(--accent); border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.35); white-space: pre-wrap; overflow-wrap: anywhere;
+  font: .8rem/1.4 "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+.tip b { margin-right: 1em; color: var(--accent); }
+.loci { background: var(--code); padding: .9rem 1rem; border-radius: 6px; overflow-x: auto;
+  font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: .86em; line-height: 1.45; }
+.loci .locus { white-space: pre; width: max-content; min-width: 100%; }
+.loci .locus.placed { cursor: pointer; }
+.loci .locus:hover, .loci .locus.on, .loci .locus:target { background: var(--mark); }
 .steps { display: flex; justify-content: space-between; gap: 1rem; font: .85rem system-ui, sans-serif; }
 .steps a[rel=next] { margin-left: auto; }
 .about { max-width: 50rem; font: .9rem/1.5 system-ui, "DejaVu Sans", sans-serif; }
@@ -2038,6 +2188,62 @@ SCRIPT = """
     content.hidden = false;
     side.classList.remove("open");
   });
+
+  const scan = document.querySelector(".scan");
+  if (scan) {
+    const tip = scan.querySelector(".tip");
+    let pinned = null;
+
+    function unmark() {
+      for (const marked of document.querySelectorAll(".locus.on")) marked.classList.remove("on");
+      tip.hidden = true;
+    }
+
+    function mark(name) {
+      unmark();
+      const line = document.getElementById(name);
+      if (line) line.classList.add("on");
+      const shape = scan.querySelector('.locus[data-locus="' + name + '"]');
+      if (!shape) return null;
+      shape.classList.add("on");
+      tip.innerHTML = "<b>" + esc(name) + "</b>" + esc(shape.dataset.text);
+      tip.hidden = false;
+      const frame = scan.getBoundingClientRect();
+      const at = shape.getBoundingClientRect();
+      const under = at.bottom - frame.top + 6;
+      const over = at.top - frame.top - tip.offsetHeight - 6;
+      tip.style.top = (under + tip.offsetHeight <= frame.height || over < 0 ? under : over) + "px";
+      tip.style.left = Math.max(0, Math.min(at.left - frame.left, frame.width - tip.offsetWidth)) + "px";
+      return shape;
+    }
+
+    const named = (event) => {
+      const hit = event.target.closest(".locus");
+      return hit ? hit.dataset.locus : null;
+    };
+    for (const area of [scan, ...document.querySelectorAll(".loci")]) {
+      area.addEventListener("mouseover", (event) => {
+        const name = named(event);
+        if (name && !pinned) mark(name);
+      });
+      area.addEventListener("mouseout", (event) => {
+        if (named(event) && !pinned) unmark();
+      });
+      area.addEventListener("click", (event) => {
+        const name = named(event);
+        if (!name) return;
+        event.stopPropagation();
+        pinned = pinned === name ? null : name;
+        const shape = mark(name);
+        if (shape && area !== scan) shape.scrollIntoView({ block: "center", behavior: "smooth" });
+      });
+    }
+    document.addEventListener("click", (event) => {
+      if (event.target.closest(".located > input, .located > label")) return;
+      pinned = null;
+      unmark();
+    });
+  }
 
   const filter = document.getElementById("ui-filter");
   if (filter) {

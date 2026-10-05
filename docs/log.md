@@ -3340,3 +3340,17 @@ Není to měření, je to úprava stavby webu. Důvod: čtenář narazí na obr�
 - → hotovo; zbývá doplnit původ osmi složek a skeny skládačky 85/86.
 - dodatek téhož dne: stránka skenu má pod obrázkem přepis svých listů (`data/ZL3b-n.txt`, řádky s označením). 227 listů přepisu, 220 má sken, 197 skenů z 215 má text; bez skenu f69v, f85r1, f85r2, f86v3 až f86v6.
 - polohy textu na skenech uložené nejsou: `data/scans/lines.pkl` má 3 782 narovnaných řádků ze 76 listů bez souřadnic na skenu; polohy mají jen popisky (`data/labels/*.json`).
+
+### Polohy řádků písma na skenech a vrstva s přepisem (`scripts/line_boxes.py`, `data/line_boxes/`, `data/line_boxes_run.txt`, `data/line_boxes_control_run.txt`; `scripts/build_site.py`; napsal subagent, ověřeno v hlavní relaci)
+
+Není to měření rukopisu, je to pomůcka pro čtení skenů: po najetí na řádek nebo popisek se ukáže přepis.
+
+- popisky: polohy z `data/labels/*.json` (48 listů, 878 popisků); číslo popisku je n-tý lokus druhu `L` s aspoň jedním čitelným slovem. Proti `docs/popisky/<list>.md` strojově ověřeno na f78r, f99v, f72r2, f89r1 a fRos, 0 neshod.
+- řádky: detekce pásů inkoustu na skenu zmenšeném na 1500 px, míry ve výškách řádku; počet řádků z přepisu do detekce nevstupuje. Párování shora dolů s lokusy `P`.
+- kontroly, jedno pravidlo pro všechny skeny: (1) počet pásů = počet lokusů `P` listu; (2) délky pásů sedí na počty znaků (žádný řádek mimo o víc než 0,3 nejdelšího, r ≥ 0,6); (3) mezi sousedními řádky odstavce není místo na další řádek.
+- výtěžek z 220 listů: 68 prošlo (1 550 lokusů), 99 ne (88 počtem, 11 délkou), 53 nezkoušeno (26 víc listů na snímku, 19 bez odstavcového textu, 6 sloupce, 2 kruhový text). Ruka 1 35/98, ruka 2 14/35, ruka 3 13/26, ruka 5 5/7.
+- zasazená chyba (řádek ubraný a jiný dvakrát, počet sedí): chyceno 1 234 z 1 360 (91 %); u jediného posunutého řádku 85 %.
+- očima: subagent 9 prošlých listů (f76r, f108r, f105r, f78v, f3r, f35v, f33r, f66r, f80r), hlavní relace f79r a f20v. Párování sedí u všech; vady jen na koncích pásů (chybí první nebo poslední slovo, pás zasahuje do kresby). f78r neprošel délkou, ačkoli řádky sedí (planý poplach).
+- neověřeno: chování vrstvy v prohlížeči (poloha rámečku, dotyk, úzká obrazovka); čteno jen z HTML.
+- vedlejší: kde detekce našla míň řádků než přepis (f103r 53/54, f112v 46/47, f116r 49/50, f25r 6/7, f27r 12/13, f28v 8/9, f37v 22/23, f42r 22/23, f9v 11/12; f32r 17/19, f58v 37/39, f8r 19/21, f75r 50/53), nikdo ručně neprohlédl. Přebytky jsou chyby detekce (kresby, hvězdy), ne údaj o rukopisu.
+- → hotovo pro 68 listů; zbytek v `TODO.md`.

@@ -1,0 +1,823 @@
+"""
+Where on the scan does every line of the transliteration stand? (RemoteFox, 5 Oct 2026)
+
+For the gallery page of a scan: the reader points at a line of the manuscript and sees its transliteration.
+The positions of the lines are found on the scan WITHOUT the transliteration (no line count goes in), and only
+then compared with it, so that the comparison is a check and not a fit.
+
+detection  The scan is brought to WORK_WIDTH pixels; all sizes below are in line heights (the pitch, found
+           as the shift at which the rows of ink repeat). Ink is what is darker than the vellum around it.
+           Dropped: everything outside the leaf, pieces too big or too thin to be a glyph, what the outline
+           of a drawing encloses, painted places, and the labels whose boxes data/labels/<page>.json knows.
+           The page is cut into upright stripes STRIPE wide; in every stripe the rows with most ink are the
+           lines. Peaks of neighbouring stripes at the same height are chained into pieces of lines and cut
+           where no ink stands for WIDE_GAP. Then, one rule for all scans:
+           - a glyph or a word in the left margin, CUT_GAP apart from the text, is taken off its line;
+           - a piece narrower than SHORTEST is not a line; nor is a row made of the tops of tall glyphs, a
+             piece with less than THIN of the ink of the long lines, a piece closer than SAME_LINE to a
+             stronger one or squeezed between two lines NO_ROOM apart, a short piece that begins left of
+             where the long lines begin or right of where they end;
+           - pieces at the same height on both sides of a drawing are one line (the transliteration writes
+             such a line as one locus with <->);
+           - a line shorter than LONG counts only as the end of a paragraph, under a long line and beginning
+             where it begins; other short things are folio numbers, labels, stars, flourishes, quire marks.
+             A page with a short title or a short centred line therefore fails the count and gets no lines.
+pairing    The lines from top to bottom against the loci of paragraph text (P) of the page in their order.
+check 1    The number of lines found equals the number of the loci.
+check 2    The length of every line on the scan agrees with the number of glyphs of its locus: with one width
+           of a glyph for the page (the median), no line may differ by more than OFF of the longest line,
+           and the inked lengths and the glyph counts must correlate (r at least RELATED). This is
+           independent of the count: the lengths of the loci never enter the detection, and a pairing that
+           is one line off shows wherever a short line (the end of a paragraph) stands among long ones.
+check 3    Between two neighbouring lines of one paragraph there is no room for another line (more than GAP).
+           A line that was not found leaves such a room, and the transliteration says where a new paragraph
+           opens, so a room is allowed only there.
+
+Left out without trying: scans with several pages (foldouts), pages with circular or radial text, pages whose
+text stands in several columns (loci P1), pages without paragraph text. Where a check fails the page gets its
+status and the reason and NO line; nothing is tuned page by page.
+
+--control plants the error the checks are for into the pages that passed: one line is taken away and another
+is counted twice, so that the count still fits and the lines between the two are paired one off. It prints
+how many of the planted errors the checks 2 and 3 catch, by the number of lines paired wrongly. What they
+cannot catch: neighbouring lines of the same length and regular spacing that change places.
+
+Writes line_boxes/<scan>.json: {"scan", "width", "height", "pages": [{"page", "status": "ok" | "failed" |
+"left out", "reason", "found", "loci", "pitch", "lines": [{"locus": "f76r.5", "polygons": [[[x, y], ...]]}]}]},
+polygons in pixels of the scan; "lines" only when the status is ok. A scan that already has its file is
+skipped unless --again is given, so an interrupted run goes on where it stopped.
+
+Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/line_boxes.py > line_boxes_run.txt
+               ... line_boxes.py --pictures DIR f76r f2r     (draws the found lines for the eye, writes no data)
+               ... line_boxes.py --control > line_boxes_control_run.txt
+"""
+
+from __future__ import annotations
+
+import cv2
+import json
+import random
+import argparse
+import numpy as np
+from pathlib import Path
+from corpus import tokens
+from build_site import Site
+from label_pages import read
+from dataclasses import field
+from dataclasses import dataclass
+from scipy.signal import find_peaks
+from build_site import SCAN_DIRECTORY
+from scipy.ndimage import gaussian_filter1d
+from concurrent.futures import ProcessPoolExecutor
+
+OUTPUT = Path("line_boxes")
+LABELS = Path("labels")
+WORKERS = 3
+WORK_WIDTH = 1500
+INK = 0.72
+PAGE_BRIGHTNESS = 70
+PITCH_GUESS = 30
+PAINT_GREEN = 2
+PAINT_RED = 70
+PITCH_RANGE = (18, 60)
+GLYPH_WIDEST = 4.0
+GLYPH_TALLEST = 1.5
+STROKE = 6
+STRIPE = 3.0
+PEAK_APART = 0.6
+PEAK_FLOOR = 0.12
+SAME_HEIGHT = 0.4
+JOINED_HEIGHT = 0.45
+HALF_BAND = 0.5
+INK_BAND = 0.38
+SHORTEST = 1.5
+CUT_GAP = 0.6
+WIDE_GAP = 2.0
+ALONE = 2.2
+INDENT = 3.0
+UNDER = (0.6, 1.6)
+HANGING = 0.65
+THIN = 0.45
+SAME_LINE = 0.65
+NO_ROOM = 1.6
+LONG = 6.0
+SPARSE = 0.4
+OFF = 0.3
+RELATED = 0.6
+GAP = 1.7
+PLANTED = 20
+PICTURE = 1500
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("scans", nargs="*", help="names of scans or pages (f76r); all scans when none")
+    parser.add_argument("--again", action="store_true", help="find the lines again on scans that have a file")
+    parser.add_argument("--pictures", type=Path, help="draw the found lines into this folder and write no data")
+    parser.add_argument("--control", action="store_true", help="plant shifted pairings and count the caught ones")
+    arguments = parser.parse_args()
+
+    pages = pages_by_scan()
+    wanted = [name for name in sorted(pages) if not arguments.scans or name in arguments.scans]
+    if arguments.control:
+        run_control(wanted, pages)
+        return
+
+    if arguments.pictures:
+        arguments.pictures.mkdir(parents=True, exist_ok=True)
+        for name in wanted:
+            draw_found_lines(name, pages[name], arguments.pictures)
+        return
+
+    OUTPUT.mkdir(exist_ok=True)
+    waiting = [name for name in wanted if arguments.again or not (OUTPUT / f"{name}.json").exists()]
+    print(f"{len(wanted)} scans with pages of the transliteration, {len(wanted) - len(waiting)} done before", flush=True)
+    with ProcessPoolExecutor(max_workers=WORKERS) as pool:
+        for done, line in enumerate(pool.map(write_scan, waiting, [pages[name] for name in waiting]), 1):
+            print(f"[{done}/{len(waiting)}] {line}", flush=True)
+
+    report_yield(wanted)
+
+
+def pages_by_scan() -> dict[str, list[TextPage]]:
+    """
+    The pages of the transliteration by the scan that shows them, as the site assigns them (Site.scan_of).
+    The size of a locus is the number of its characters in the corpus table and one for every space.
+    """
+    sizes: dict[tuple[str, str], Locus] = {}
+    for token in tokens():
+        if token.kind != "P":
+            continue
+
+        locus = sizes.setdefault((token.page, token.locus), Locus(f"{token.page}.{token.locus}", bool(token.opens) or token.mark in "@*"))
+        locus.glyphs += len(token.written) + 1
+
+    site = Site()
+    found: dict[str, list[TextPage]] = {}
+    for page in read().values():
+        scan = site.scan_of(page.name)
+        if scan is None:
+            continue
+
+        kinds = {line.kind for line in page.lines}
+        loci = [sizes[tuple(line.locus.split("."))] for line in page.lines if line.kind.startswith("P")]
+        found.setdefault(Path(scan).stem, []).append(TextPage(page.name, page.hand, page.section, kinds, loci))
+    return found
+
+
+def write_scan(name: str, pages: list[TextPage]) -> str:
+    image = cv2.imread(f"../{SCAN_DIRECTORY}/{name}.jpg")
+    height, width = image.shape[:2]
+    stored = []
+    for page in pages:
+        result = examine(image, page, pages)
+        entry = {"page": page.name, "hand": page.hand, "status": result.status, "reason": result.reason, "found": len(result.lines), "loci": len(page.loci), "pitch": round(result.pitch / result.scale, 1) if result.scale else 0}
+        if result.status == "ok":
+            entry["lines"] = [{"locus": locus.name, "polygons": [polygon_of(piece, result) for piece in line.pieces]} for locus, line in zip(page.loci, result.lines)]
+        stored.append(entry)
+
+    (OUTPUT / f"{name}.json").write_text(json.dumps({"scan": f"{name}.jpg", "width": width, "height": height, "pages": stored}, separators=(",", ":")) + "\n")
+    return name + "  " + "; ".join(f"{entry['page']} {entry['status']} {entry['reason']}".strip() for entry in stored)
+
+
+def examine(image: np.ndarray, page: TextPage, on_scan: list[TextPage]) -> Examined:
+    """
+    Find the lines of a page and check them against its loci; nothing is looked for on pages left out.
+    """
+    reason = reason_to_leave_out(page, on_scan)
+    if reason:
+        return Examined("left out", reason)
+
+    lines, pitch, scale = find_lines(image, label_boxes(page.name))
+    reason = failed_check(lines, page.loci, pitch)
+    return Examined("failed" if reason else "ok", reason, lines, pitch, scale)
+
+
+def reason_to_leave_out(page: TextPage, on_scan: list[TextPage]) -> str:
+    if not page.loci:
+        return "no paragraph text"
+    if len(on_scan) > 1:
+        return "several pages on one scan"
+    if any(kind[0] in "CR" for kind in page.kinds):
+        return "circular or radial text"
+    if "P1" in page.kinds:
+        return "text in several columns"
+    return ""
+
+
+def label_boxes(page: str) -> list[list[int]]:
+    """
+    The boxes of the labels of a page that lie on its own scan, in pixels of the scan.
+    """
+    located = LABELS / f"{page}.json"
+    if not located.exists():
+        return []
+
+    return [box for label in json.loads(located.read_text())["labels"] if "scan" not in label for box in label["boxes"]]
+
+
+def find_lines(image: np.ndarray, labels: list[list[int]]) -> tuple[list[ScanLine], float, float]:
+    """
+    Returns:
+        The lines of text from top to bottom, the distance of two lines and the scale of the working picture
+        against the scan; lines and pitch are in pixels of the working picture.
+    """
+    scale = WORK_WIDTH / image.shape[1]
+    small = cv2.resize(image, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
+    ink = ink_of_glyphs(small, PITCH_GUESS)
+    for x0, y0, x1, y1 in labels:
+        ink[round(y0 * scale) : round(y1 * scale) + 1, round(x0 * scale) : round(x1 * scale) + 1] = 0
+
+    pitch = pitch_of(ink)
+    if pitch is None:
+        return [], 0.0, scale
+
+    ink = ink_of_glyphs(small, pitch) & (ink > 0)
+    pieces = [part for chain in chain_peaks(ink, pitch) for part in cut_where_ink_stops(chain, ink, pitch)]
+    pieces = [piece for piece in without_margin(pieces, pitch) if piece.inked >= SHORTEST * pitch]
+    pieces = without_rows_of_tops(pieces, ink, pitch)
+    pieces = inside_text_block(without_doubles(dense_as_text(pieces, pitch), pitch), pitch)
+    slope = slope_of(pieces)
+    centre = ink.shape[1] / 2
+    lines = one_line_per_height(join_across_drawings(pieces, pitch, slope), pitch, centre, slope)
+    return without_marks_around(lines, pitch, centre, slope), pitch, scale
+
+
+def ink_of_glyphs(picture: np.ndarray, pitch: float) -> np.ndarray:
+    """
+    Ink on the page in pieces no bigger than a glyph. Brown ink is darkest in the green channel; the vellum
+    is uneven, so the channel is divided by its own smoothed surroundings.
+    """
+    green = picture[:, :, 1].astype(np.float32)
+    closed = cv2.morphologyEx(green, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+    background = cv2.GaussianBlur(closed, (0, 0), 9)
+    dark = ((green / np.maximum(background, 1)) < INK).astype(np.uint8)
+    dark &= page_of(picture)
+
+    _, labels, stats, _ = cv2.connectedComponentsWithStats(dark, connectivity=8)
+    wide, tall = stats[:, cv2.CC_STAT_WIDTH], stats[:, cv2.CC_STAT_HEIGHT]
+    kept = (stats[:, cv2.CC_STAT_AREA] >= 4) & (wide <= GLYPH_WIDEST * pitch) & (tall <= GLYPH_TALLEST * pitch)
+    kept &= (wide <= STROKE * np.maximum(tall, 3)) & (tall <= STROKE * np.maximum(wide, 3))
+    kept[0] = False
+    glyphs = kept[labels].astype(np.uint8)
+    return glyphs & ~inside_of_drawings(dark & ~glyphs) & ~paint_of(picture, pitch) & 1
+
+
+def inside_of_drawings(big: np.ndarray) -> np.ndarray:
+    """
+    What the outlines of drawings enclose: hatching and dots there are not text.
+    """
+    outlines, _ = cv2.findContours(big, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    filled = np.zeros_like(big)
+    cv2.drawContours(filled, outlines, -1, 1, cv2.FILLED)
+    return filled
+
+
+def paint_of(picture: np.ndarray, pitch: float) -> np.ndarray:
+    """
+    Painted places with a little room around them. Ink and vellum are both brown (red a little above green);
+    green and blue paint has green above red, red paint has red far above green.
+    """
+    blue, green, red = (picture[:, :, k].astype(np.int16) for k in range(3))
+    coloured = (((red - green) < PAINT_GREEN) | ((red - green) > PAINT_RED)).astype(np.uint8)
+    size = max(3, round(0.25 * pitch))
+    coloured = cv2.morphologyEx(coloured, cv2.MORPH_OPEN, np.ones((size, size), np.uint8))
+    return cv2.dilate(coloured, np.ones((size, size), np.uint8))
+
+
+def page_of(picture: np.ndarray) -> np.ndarray:
+    """
+    The leaf itself without the dark surroundings of the photograph and without its ragged edge.
+    """
+    bright = (cv2.cvtColor(picture, cv2.COLOR_BGR2GRAY) > PAGE_BRIGHTNESS).astype(np.uint8)
+    bright = cv2.morphologyEx(bright, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8))
+    _, labels, stats, _ = cv2.connectedComponentsWithStats(bright)
+    leaf = (labels == 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))).astype(np.uint8)
+    return cv2.erode(leaf, np.ones((2 * PITCH_GUESS, 2 * PITCH_GUESS), np.uint8))
+
+
+def pitch_of(ink: np.ndarray) -> float | None:
+    """
+    The distance of two lines: the shift at which the rows of ink of a stripe repeat best, the median over
+    the stripes that carry text.
+    """
+    found = []
+    for start in stripe_starts(ink.shape[1], STRIPE * PITCH_GUESS):
+        profile = gaussian_filter1d(ink[:, start : start + round(STRIPE * PITCH_GUESS)].sum(1).astype(float), 2)
+        if profile.sum() < 40 * PITCH_GUESS:
+            continue
+
+        profile -= profile.mean()
+        repeats = np.correlate(profile, profile, "full")[len(profile) - 1 :]
+        shifts = np.arange(*PITCH_RANGE)
+        best = int(shifts[np.argmax(repeats[shifts])])
+        if repeats[best] > 0.2 * repeats[0]:
+            found.append(best)
+
+    return float(np.median(found)) if len(found) >= 3 else None
+
+
+def stripe_starts(width: int, stripe: float) -> list[int]:
+    return list(range(0, max(width - round(stripe), 1), round(stripe / 2)))
+
+
+def chain_peaks(ink: np.ndarray, pitch: float) -> list[Piece]:
+    """
+    The rows with most ink of every stripe, chained through neighbouring stripes while the height stays;
+    where the ink of the chains stands is measured afterwards.
+    """
+    width = round(STRIPE * pitch)
+    starts = stripe_starts(ink.shape[1], width)
+    profiles = [gaussian_filter1d(ink[:, start : start + width].sum(1).astype(float), 0.12 * pitch) for start in starts]
+    tops = np.concatenate([profile[find_peaks(profile, distance=PEAK_APART * pitch)[0]] for profile in profiles])
+    tops = tops[tops > 0]
+    if len(tops) == 0:
+        return []
+
+    floor = PEAK_FLOOR * np.percentile(tops, 90)
+    open_pieces: list[Piece] = []
+    pieces: list[Piece] = []
+    for start, profile in zip(starts, profiles):
+        peaks = find_peaks(profile, distance=PEAK_APART * pitch, height=floor, prominence=0.5 * floor)[0]
+        centre = start + width / 2
+        nearest = sorted((abs(peak - piece.ys[-1]), k, int(peak)) for k, piece in enumerate(open_pieces) for peak in peaks)
+        going_on: dict[int, Piece] = {}
+        taken = set()
+        for apart, k, peak in nearest:
+            if apart > SAME_HEIGHT * pitch or k in going_on or peak in taken:
+                continue
+
+            taken.add(peak)
+            open_pieces[k].xs.append(centre)
+            open_pieces[k].ys.append(float(peak))
+            going_on[k] = open_pieces[k]
+
+        waiting = [piece for k, piece in enumerate(open_pieces) if k not in going_on and centre - piece.xs[-1] <= width / 2]
+        fresh = [Piece([centre], [float(peak)], []) for peak in peaks if int(peak) not in taken]
+        pieces += fresh
+        open_pieces = [*going_on.values(), *waiting, *fresh]
+    return pieces
+
+
+def cut_where_ink_stops(piece: Piece, ink: np.ndarray, pitch: float) -> list[Piece]:
+    """
+    Where along a chain ink really stands. Gaps between glyphs and words are closed; where nothing stands for
+    more than WIDE_GAP the chain is cut, so that a line does not reach over an empty margin to the edge of
+    the leaf. Every part knows its first and last inked column, how many columns are inked and how much ink.
+    """
+    half = STRIPE * pitch / 2
+    columns = np.arange(max(0, round(piece.xs[0] - half)), min(ink.shape[1], round(piece.xs[-1] + half)))
+    centres = np.interp(columns, piece.xs, piece.ys)
+    offsets = np.arange(-round(INK_BAND * pitch), round(INK_BAND * pitch) + 1)
+    rows = np.clip(np.rint(centres[None, :] + offsets[:, None]).astype(int), 0, ink.shape[0] - 1)
+    band = ink[rows, columns[None, :]]
+    inked = cv2.morphologyEx(band.any(0).astype(np.uint8)[None, :], cv2.MORPH_CLOSE, np.ones((1, max(3, round(0.6 * pitch))), np.uint8))[0]
+    joined = cv2.morphologyEx(inked[None, :], cv2.MORPH_CLOSE, np.ones((1, round(WIDE_GAP * pitch)), np.uint8))[0]
+    edges = np.flatnonzero(np.diff(np.concatenate([[0], joined, [0]])))
+    parts = []
+    for first, after in zip(edges[0::2], edges[1::2]):
+        left, right = float(columns[first]), float(columns[after - 1])
+        xs = [left] + [x for x in piece.xs if left < x < right] + [right]
+        ys = [float(y) for y in np.interp(xs, piece.xs, piece.ys)]
+        ends = np.flatnonzero(np.diff(np.concatenate([[0], inked[first:after], [0]]))) + first
+        runs = [InkRun(int(columns[start]), int(columns[stop - 1]), int(band[:, start:stop].sum())) for start, stop in zip(ends[0::2], ends[1::2])]
+        if runs:
+            parts.append(Piece(xs, ys, runs))
+    return parts
+
+
+def without_margin(pieces: list[Piece], pitch: float) -> list[Piece]:
+    """
+    A glyph or a word in the left margin stands at the height of a line and gets chained to it. Where the
+    text begins is told by the long pieces that begin a line (three quarters of them begin there or further
+    left); what a piece carries wholly left of that, apart from the rest by CUT_GAP or more, is taken off.
+    """
+    beginnings = [piece.left for piece in pieces if piece.inked >= LONG * pitch and not any(stands_before(other, piece, pitch) for other in pieces)]
+    if not beginnings:
+        return pieces
+
+    edge = np.percentile(beginnings, 75)
+    for piece in pieces:
+        while len(piece.runs) > 1 and piece.runs[0].right < edge and piece.runs[1].left - piece.runs[0].right >= CUT_GAP * pitch:
+            piece.runs.pop(0)
+            piece.ys = [float(y) for y in np.interp([piece.left] + [x for x in piece.xs if x > piece.left], piece.xs, piece.ys)]
+            piece.xs = [float(piece.left)] + [x for x in piece.xs if x > piece.left]
+    return pieces
+
+
+def stands_before(other: Piece, piece: Piece, pitch: float) -> bool:
+    return other.right < piece.left + pitch and other is not piece and abs(other.ys[-1] - piece.ys[0]) < SAME_LINE * pitch
+
+
+def without_rows_of_tops(pieces: list[Piece], ink: np.ndarray, pitch: float) -> list[Piece]:
+    """
+    The tops of the tall glyphs of a line make a row of their own above it. The ink of such a row belongs to
+    glyphs that stand on the line below: a piece is dropped when most of its ink is of glyphs whose foot is
+    more than HANGING under its middle.
+    """
+    _, labels, stats, _ = cv2.connectedComponentsWithStats(ink, connectivity=8)
+    feet = stats[:, cv2.CC_STAT_TOP] + stats[:, cv2.CC_STAT_HEIGHT]
+    kept = []
+    for piece in pieces:
+        columns = np.arange(piece.left, piece.right + 1)
+        centres = np.interp(columns, piece.xs, piece.ys)
+        offsets = np.arange(-round(INK_BAND * pitch), round(INK_BAND * pitch) + 1)
+        rows = np.clip(np.rint(centres[None, :] + offsets[:, None]).astype(int), 0, ink.shape[0] - 1)
+        glyphs = labels[rows, columns[None, :]]
+        hanging = (glyphs > 0) & (feet[glyphs] > centres[None, :] + HANGING * pitch)
+        if hanging.sum() < 0.5 * (glyphs > 0).sum():
+            kept.append(piece)
+    return kept
+
+
+def dense_as_text(pieces: list[Piece], pitch: float) -> list[Piece]:
+    """
+    A piece of a line carries about as much ink for its length as the long lines of the page do; the row of
+    the tops of tall glyphs, the edge of the leaf and loose strokes of a drawing carry much less.
+    """
+    long_ones = [piece.density for piece in pieces if piece.inked >= LONG * pitch]
+    if not long_ones:
+        return []
+
+    return [piece for piece in pieces if piece.density >= THIN * float(np.median(long_ones))]
+
+
+def without_doubles(pieces: list[Piece], pitch: float) -> list[Piece]:
+    """
+    Pieces are taken from the one with most ink down. A piece under or over one already taken, closer than
+    SAME_LINE, is the same line seen twice (or the row of the tops of its tall glyphs). A piece between two
+    taken ones that are less than NO_ROOM apart has no room to be a line (a star in the margin between two
+    lines, a stroke between them).
+    """
+    kept: list[Piece] = []
+    for piece in sorted(pieces, key=lambda piece: -piece.mass):
+        if any(shared_columns(other, piece) >= 0.5 * (piece.right - piece.left) and abs(height_between(other, piece)) < SAME_LINE * pitch for other in kept):
+            continue
+
+        apart = [height_between(other, piece) for other in kept if shared_columns(other, piece) > -WIDE_GAP * pitch]
+        above = [-d for d in apart if d <= -SAME_LINE * pitch]
+        below = [d for d in apart if d >= SAME_LINE * pitch]
+        if above and below and min(above) + min(below) < NO_ROOM * pitch:
+            continue
+
+        kept.append(piece)
+    return sorted(kept, key=lambda piece: piece.left)
+
+
+def shared_columns(other: Piece, piece: Piece) -> float:
+    """
+    How many columns two pieces share; negative is the gap between them.
+    """
+    return min(other.right, piece.right) - max(other.left, piece.left)
+
+
+def height_between(other: Piece, piece: Piece) -> float:
+    """
+    How far the other piece stands below the piece (negative: above), at the middle of what they share or at
+    the end of the other that is nearest to the piece.
+    """
+    middle = (max(other.left, piece.left) + min(other.right, piece.right)) / 2
+    return float(np.interp(middle, other.xs, other.ys) - np.interp(middle, piece.xs, piece.ys))
+
+
+def inside_text_block(pieces: list[Piece], pitch: float) -> list[Piece]:
+    """
+    Text stands where the long lines stand. A short piece that begins left of where they begin is a glyph
+    or a word in the margin or a star, not the beginning of a line; a short piece right of where they end
+    is a label or the edge of the next leaf.
+    """
+    long_ones = [piece for piece in pieces if piece.inked >= LONG * pitch]
+    if not long_ones:
+        return []
+
+    left = np.median([piece.left for piece in long_ones]) - pitch
+    right = np.percentile([piece.right for piece in long_ones], 90) + pitch
+    return [piece for piece in pieces if piece.inked >= LONG * pitch or (piece.left >= left and piece.left <= right)]
+
+
+def slope_of(pieces: list[Piece]) -> float:
+    """
+    How much the lines of the page fall to the right, the median of the long pieces.
+    """
+    slopes = [np.polyfit(piece.xs, piece.ys, 1)[0] for piece in pieces if len(piece.xs) >= 6]
+    return float(np.median(slopes)) if slopes else 0.0
+
+
+def join_across_drawings(pieces: list[Piece], pitch: float, slope: float) -> list[ScanLine]:
+    """
+    Pieces that follow each other at the same height are one line broken by a drawing; the closest in height
+    are joined first, and a piece has one neighbour to the left and one to the right at most. A piece right
+    beside another may stand higher or lower (the last word of a line squeezed up by the next line), up to
+    the distance at which it would be a line of its own.
+    """
+    pairs = []
+    for a, first in enumerate(pieces):
+        for b, second in enumerate(pieces):
+            if a == b or second.left <= first.right - pitch:
+                continue
+
+            end_x, end_y = np.mean(first.xs[-3:]), np.median(first.ys[-3:])
+            start_x, start_y = np.mean(second.xs[:3]), np.median(second.ys[:3])
+            apart = abs(start_y - (end_y + slope * (start_x - end_x)))
+            near = second.left - first.right <= WIDE_GAP * pitch
+            if apart <= (SAME_LINE if near else JOINED_HEIGHT) * pitch:
+                pairs.append((apart, second.left - first.right, a, b))
+
+    follows: dict[int, int] = {}
+    led: set[int] = set()
+    for _, _, a, b in sorted(pairs):
+        if a not in follows and b not in led:
+            follows[a] = b
+            led.add(b)
+
+    lines = []
+    for a in range(len(pieces)):
+        if a in led:
+            continue
+
+        chain = [pieces[a]]
+        while a in follows:
+            a = follows[a]
+            chain.append(pieces[a])
+        lines.append(ScanLine(chain))
+    return lines
+
+
+def one_line_per_height(lines: list[ScanLine], pitch: float, centre: float, slope: float) -> list[ScanLine]:
+    """
+    The lines from top to bottom. Two that are closer than SAME_LINE where they share columns (or where their
+    ends meet) cannot be two lines of text: the one with less ink is the same line found twice, the row of
+    the tops of its tall glyphs or a stroke between the lines, and is dropped where it lies over the other
+    and joined to it where it goes on beyond it.
+    """
+    kept: list[ScanLine] = []
+    for line in sorted(lines, key=lambda line: -line.inked):
+        same = [other for other in kept if lines_apart(other, line, pitch) < SAME_LINE * pitch]
+        if not same:
+            kept.append(line)
+            continue
+
+        beyond = [piece for piece in line.pieces if all(shared_columns(other, piece) < 0.5 * (piece.right - piece.left) for other in same[0].pieces)]
+        same[0].pieces = sorted(same[0].pieces + beyond, key=lambda piece: piece.left)
+    return sorted(kept, key=lambda line: line.height_at(centre, slope))
+
+
+def lines_apart(first: ScanLine, second: ScanLine, pitch: float) -> float:
+    """
+    The distance in height of two lines where they share columns or, when they share none, where their
+    nearest ends meet; lines whose ends are further than WIDE_GAP line heights from each other are apart.
+    """
+    left = max(first.pieces[0].left, second.pieces[0].left)
+    right = min(first.pieces[-1].right, second.pieces[-1].right)
+    if right - left < -WIDE_GAP * pitch:
+        return np.inf
+
+    middle = (left + right) / 2
+    return abs(first.height_at(middle, 0.0) - second.height_at(middle, 0.0))
+
+
+def without_marks_around(lines: list[ScanLine], pitch: float, centre: float, slope: float) -> list[ScanLine]:
+    """
+    What is not paragraph text among the lines found. A long line with no other long line within ALONE line
+    heights is the edge of the leaf or a row of strokes of a drawing. A short line is text only as the end of
+    a paragraph: one line height under a long line and beginning where that line begins. Everything else
+    that is short is a folio number, a label, a star, the flourish of a tall glyph, a quire mark.
+    """
+    long_ones = [line for line in lines if line.is_long(pitch)]
+    heights = [line.height_at(centre, slope) for line in long_ones]
+    text = [line for line, height in zip(long_ones, heights) if any(other != height and abs(other - height) <= ALONE * pitch for other in heights)]
+    return [line for line in lines if any(line is other for other in text) or (not line.is_long(pitch) and any(ends_paragraph_under(line, other, pitch) for other in text))]
+
+
+def ends_paragraph_under(short: ScanLine, long_one: ScanLine, pitch: float) -> bool:
+    first, above = short.pieces[0], long_one.pieces[0]
+    if abs(first.left - above.left) > INDENT * pitch or short.pieces[-1].right > long_one.pieces[-1].right + pitch:
+        return False
+
+    middle = (first.left + short.pieces[-1].right) / 2
+    return UNDER[0] * pitch <= short.height_at(middle, 0.0) - long_one.height_at(middle, 0.0) <= UNDER[1] * pitch
+
+
+def failed_check(lines: list[ScanLine], loci: list[Locus], pitch: float) -> str:
+    """
+    Returns:
+        Why the lines found cannot be trusted to be the loci of the page, empty when all checks pass.
+    """
+    if len(lines) != len(loci):
+        return f"count: {len(lines)} lines found, {len(loci)} in the transliteration"
+
+    return length_disagrees(lines, loci) or room_inside_paragraph(lines, loci, pitch)
+
+
+def length_disagrees(lines: list[ScanLine], loci: list[Locus]) -> str:
+    inked = np.array([line.inked for line in lines], dtype=float)
+    glyphs = np.array([locus.glyphs for locus in loci], dtype=float)
+    expected = glyphs * np.median(inked / glyphs)
+    off = np.abs(inked - expected) / max(inked.max(), expected.max())
+    worst = int(np.argmax(off))
+    if off[worst] > OFF:
+        return f"length: {loci[worst].name} is {off[worst]:.2f} of the longest line off"
+
+    related = np.corrcoef(inked, glyphs)[0, 1] if len(lines) > 2 else 0.0
+    if not related >= RELATED:
+        return f"length: lengths and glyph counts correlate {related:.2f}"
+    return ""
+
+
+def room_inside_paragraph(lines: list[ScanLine], loci: list[Locus], pitch: float) -> str:
+    centre = np.mean([piece.xs[0] for line in lines for piece in line.pieces])
+    for upper, lower, locus in zip(lines, lines[1:], loci[1:]):
+        x = shared_place(upper, lower, centre)
+        room = lower.height_at(x, 0.0) - upper.height_at(x, 0.0)
+        if room > GAP * pitch and not locus.opens:
+            return f"room: {room / pitch:.1f} line heights above {locus.name} inside a paragraph"
+    return ""
+
+
+def shared_place(upper: ScanLine, lower: ScanLine, fallback: float) -> float:
+    left = max(upper.pieces[0].xs[0], lower.pieces[0].xs[0])
+    right = min(upper.pieces[-1].xs[-1], lower.pieces[-1].xs[-1])
+    return (left + right) / 2 if left <= right else fallback
+
+
+def polygon_of(piece: Piece, result: Examined) -> list[list[int]]:
+    """
+    The band of a piece of a line in pixels of the scan: half a line height above and below its middle.
+    """
+    xs = [float(piece.left)] + [x for x in piece.xs if piece.left < x < piece.right] + [float(piece.right)]
+    ys = np.interp(xs, piece.xs, piece.ys)
+    half = HALF_BAND * result.pitch
+    upper = [[round(x / result.scale), round((y - half) / result.scale)] for x, y in zip(xs, ys)]
+    lower = [[round(x / result.scale), round((y + half) / result.scale)] for x, y in zip(xs, ys)]
+    return upper + lower[::-1]
+
+
+def report_yield(names: list[str]) -> None:
+    stored = [page for name in names for page in json.loads((OUTPUT / f"{name}.json").read_text())["pages"]]
+    print(f"\n{len(stored)} pages on {len(names)} scans")
+    for status in ("ok", "failed", "left out"):
+        group = [page for page in stored if page["status"] == status]
+        print(f"\n{status}: {len(group)} pages, {sum(page['loci'] for page in group)} loci of paragraph text")
+        reasons: dict[str, list[dict]] = {}
+        for page in group:
+            reasons.setdefault(page["reason"].split(":")[0], []).append(page)
+        for reason, pages in sorted(reasons.items(), key=lambda item: -len(item[1])):
+            if reason:
+                print(f"  {reason}: {len(pages)}  " + " ".join(page["page"] for page in pages))
+
+    for hand in sorted({page["hand"] for page in stored}):
+        tried = [page for page in stored if page["hand"] == hand and page["status"] != "left out"]
+        if tried:
+            print(f"hand {hand}: ok {sum(page['status'] == 'ok' for page in tried)} of {len(tried)} tried")
+
+    print("\npages where the scan and the transliteration disagree in the number of lines (found - loci):")
+    for page in stored:
+        if page["status"] == "failed" and page["reason"].startswith("count"):
+            print(f"  {page['page']:<8} hand {page['hand']}  found {page['found']:>3}  loci {page['loci']:>3}  {page['found'] - page['loci']:>+3}")
+
+
+def run_control(names: list[str], pages: dict[str, list[TextPage]]) -> None:
+    """
+    On the pages that pass, pair the lines one off between two places, the way one line not found and one
+    found twice would, and count how often the checks of length and of room see it; by how many lines are
+    paired wrongly, because two neighbours of the same length cannot be told apart by length.
+    """
+    rng = random.Random(5)
+    spans = {"1 line": (1, 1), "2 or 3 lines": (2, 3), "4 lines and more": (4, 10**6)}
+    planted = {span: 0 for span in spans}
+    caught = {span: 0 for span in spans}
+    for name in names:
+        page = pages[name][0]
+        if reason_to_leave_out(page, pages[name]):
+            continue
+
+        lines, pitch, _ = find_lines(cv2.imread(f"../{SCAN_DIRECTORY}/{name}.jpg"), label_boxes(page.name))
+        if failed_check(lines, page.loci, pitch) or len(lines) < 4:
+            continue
+
+        seen = 0
+        for _ in range(PLANTED):
+            lost, doubled = rng.sample(range(len(lines)), 2)
+            shifted = [line for k, line in enumerate(lines) if k != lost]
+            shifted.insert(doubled, lines[doubled])
+            span = next(label for label, (least, most) in spans.items() if least <= abs(doubled - lost) <= most)
+            is_seen = bool(length_disagrees(shifted, page.loci) or room_inside_paragraph(shifted, page.loci, pitch))
+            planted[span] += 1
+            caught[span] += is_seen
+            seen += is_seen
+        print(f"{page.name:<8} lines {len(lines):>3}  planted {PLANTED}  caught {seen}", flush=True)
+
+    print("\npairings one line off between two random places, by the number of lines paired wrongly")
+    for span in spans:
+        print(f"  {span:<17} planted {planted[span]:>5}  caught {caught[span]:>5}  ({caught[span] / max(planted[span], 1):.0%})")
+    print(f"  {'all':<17} planted {sum(planted.values()):>5}  caught {sum(caught.values()):>5}  ({sum(caught.values()) / max(sum(planted.values()), 1):.0%})")
+
+
+def draw_found_lines(name: str, pages: list[TextPage], folder: Path) -> None:
+    image = cv2.imread(f"../{SCAN_DIRECTORY}/{name}.jpg")
+    page = pages[0]
+    result = examine(image, page, pages)
+    colours = [(0, 0, 220), (200, 90, 0), (0, 140, 0), (170, 0, 170)]
+    for k, line in enumerate(result.lines):
+        for piece in line.pieces:
+            points = np.array(polygon_of(piece, result), dtype=np.int32)
+            cv2.polylines(image, [points], True, colours[k % len(colours)], 4)
+        name_of_locus = page.loci[k].name.split(".")[1] if result.status == "ok" else f"?{k + 1}"
+        x, y = polygon_of(line.pieces[0], result)[0]
+        cv2.putText(image, name_of_locus, (max(x - 110, 5), y + round(0.8 * result.pitch / result.scale)), cv2.FONT_HERSHEY_SIMPLEX, 1.3, colours[k % len(colours)], 4)
+
+    cv2.putText(image, f"{page.name}: {result.status} {result.reason}", (30, 60), cv2.FONT_HERSHEY_SIMPLEX, 1.4, (0, 0, 255), 4)
+    shrink = PICTURE / max(image.shape[:2])
+    cv2.imwrite(str(folder / f"{name}.jpg"), cv2.resize(image, None, fx=shrink, fy=shrink, interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 82])
+    print(f"{name}: {page.name} {result.status} {result.reason}; found {len(result.lines)}, loci {len(page.loci)}", flush=True)
+
+
+@dataclass
+class Locus:
+    name: str
+    opens: bool
+    glyphs: int = 0
+
+
+@dataclass
+class TextPage:
+    name: str
+    hand: str
+    section: str
+    kinds: set[str]
+    loci: list[Locus]
+
+
+@dataclass
+class InkRun:
+    left: int
+    right: int
+    mass: int
+
+
+@dataclass
+class Piece:
+    xs: list[float]
+    ys: list[float]
+    runs: list[InkRun]
+
+    @property
+    def left(self) -> int:
+        return self.runs[0].left
+
+    @property
+    def right(self) -> int:
+        return self.runs[-1].right
+
+    @property
+    def inked(self) -> int:
+        return sum(run.right - run.left + 1 for run in self.runs)
+
+    @property
+    def mass(self) -> int:
+        return sum(run.mass for run in self.runs)
+
+    @property
+    def density(self) -> float:
+        return self.mass / (self.right - self.left + 1)
+
+
+@dataclass
+class ScanLine:
+    pieces: list[Piece]
+
+    @property
+    def inked(self) -> int:
+        return sum(piece.inked for piece in self.pieces)
+
+    def is_long(self, pitch: float) -> bool:
+        """
+        Long enough to be a line of text by itself, and not just two small things far apart joined into one.
+        """
+        reach = self.pieces[-1].right - self.pieces[0].left + 1
+        return self.inked >= LONG * pitch and self.inked >= SPARSE * reach
+
+    def height_at(self, x: float, slope: float) -> float:
+        """
+        The height of the line at a column; outside the line it goes on with the slope of the page.
+        """
+        xs = [x for piece in self.pieces for x in piece.xs]
+        ys = [y for piece in self.pieces for y in piece.ys]
+        if x < xs[0]:
+            return ys[0] + slope * (x - xs[0])
+        if x > xs[-1]:
+            return ys[-1] + slope * (x - xs[-1])
+        return float(np.interp(x, xs, ys))
+
+
+@dataclass
+class Examined:
+    status: str
+    reason: str
+    lines: list[ScanLine] = field(default_factory=list)
+    pitch: float = 0.0
+    scale: float = 0.0
+
+
+if __name__ == "__main__":
+    main()
