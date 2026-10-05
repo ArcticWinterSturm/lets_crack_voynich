@@ -12,6 +12,7 @@ import csv
 import sys
 import html
 import json
+import fnmatch
 import logging
 import argparse
 import posixpath
@@ -157,6 +158,65 @@ CODED_SOURCES = (
 CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,2})(?![\w-])")
 FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
 SCAN_DIRECTORY = "data/scans"
+FILE_FOLIO = re.compile(r"(f\d{1,3}[rv])(\d*)|fRos")
+# Pictures put together from several scans whose file name does not say so; the pages come from the captions
+# of the pictures in docs/pozorovani/cisla.md.
+DERIVED_FROM = {
+    "images/cisla/sloupec_kruh_srovnani.jpg": ["f49v", "f57v"],
+    "images/cisla/sloupec_kruh_e_obloucek.jpg": ["f49v", "f57v", "f66r"],
+}
+OPEN_GROUP_SIZE = 24
+EXPERIMENTS_SOURCE = "EXPERIMENTY.md"
+MAX_ANALYSES = 3
+CAPTION_SLOT = re.compile("\x02(\\d+)\x03")
+# Who writes which pictures: the pattern of the path (`*` runs across folders too, the first pattern that fits
+# counts), what the picture is when no script of ours drew it, and the scripts. Only patterns whose writing
+# code was found in the script are here; a picture that fits none has no origin written down in the project.
+IMAGE_ORIGINS = [
+    ("data/scans/hires/*", "sken stažený ve větším rozlišení", ["scripts/plants/hires.py"]),
+    ("data/scans/gothic/*", "stažený sken jiného rukopisu (Lipsko, UB, Ms 758)", ["scripts/glyphs/gothic.py"]),
+    (
+        "data/scans/*",
+        "stažený sken rukopisu",
+        [
+            "scripts/glyphs/fetch_all.py",
+            "scripts/glyphs/fetch_scans.py",
+            "scripts/glyphs/fetch_more.py",
+            "scripts/plants/fetch.py",
+        ],
+    ),
+    ("data/plants/herbal/*", "", ["scripts/plants/crops.py"]),
+    ("data/plants/pharma/*", "", ["scripts/plants/crops.py"]),
+    ("data/plants/overlay_*", "", ["scripts/plants/crops.py"]),
+    ("data/plants/montage_*", "", ["scripts/plants/report.py"]),
+    ("data/plants/rating/sheet_*", "", ["scripts/plants/rating_sheets.py"]),
+    ("docs/system/system.svg", "", ["scripts/system_diagram.py"]),
+    ("images/popisky/*", "", ["scripts/label_images.py"]),
+    ("images/popisky_opakovane/*", "", ["scripts/label_crops.py"]),
+    ("images/cisla/f57v_pasy.jpg", "", ["scripts/ring_strips.py"]),
+    ("images/cisla/f57v_prepis.svg", "", ["scripts/f57v_drawing.py"]),
+    ("images/mechanismus/m7b_hranol.svg", "", ["scripts/machine_prism.py"]),
+    ("images/mechanismus/m[1-7]_*", "", ["scripts/mechanism_figures.py"]),
+    ("images/mechanismus/m[89]_*", "", ["scripts/mark_figures.py"]),
+    ("images/mechanismus/m1[01]_*", "", ["scripts/mark_figures.py"]),
+    ("images/stroje/dily_ukazka.svg", "", ["scripts/figure_parts.py"]),
+    ("images/stroje/f57v_0*", "", ["scripts/f57v_device.py"]),
+    ("images/stroje/mrizka_*", "", ["scripts/grille_figures.py"]),
+    ("images/stroje/okraje_*", "", ["scripts/machines_edges.py"]),
+    ("images/stroje/periody_*", "", ["scripts/wheel_periods.py"]),
+    ("images/stroje/popisky_*", "", ["scripts/machines_labels.py"]),
+    ("images/stroje/slova_*", "", ["scripts/machines_words.py"]),
+    ("images/stroje/synteza_*", "", ["scripts/synthesis_figures.py"]),
+    ("images/glyphs/audit_clean_s*", "", ["scripts/glyphs/audit.py"]),
+    ("images/glyphs/audit_strict_s*", "", ["scripts/glyphs/audit.py"]),
+    ("images/glyphs/audit_loose_s*", "", ["scripts/glyphs/audit.py"]),
+    ("images/glyphs/cluster_k*", "", ["scripts/glyphs/analysis.py"]),
+    ("images/glyphs/eva_*", "", ["scripts/glyphs/montage.py"]),
+    ("images/glyphs/hands_*", "", ["scripts/glyphs/hand.py"]),
+    ("images/glyphs/probe_*", "", ["scripts/glyphs/hidden_probe.py"]),
+    ("images/glyphs/split_*", "", ["scripts/glyphs/hidden_run.py"]),
+    ("images/glyphs/segview_m1.png", "", ["scripts/glyphs/segview.py"]),
+]
 FACT_ROW = re.compile(r"^\| ([A-P]\d{1,2})\b[^|]*\|([^|]*)\|")
 MACHINE_CODE = re.compile(r"\b(M\d{1,2}b?|[FOPWGST]\d{1,2})\b")
 MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) až \1(\d{1,2})\b")
@@ -165,6 +225,7 @@ FACTS_BEFORE = re.compile(r"FAKTA\s*$")
 OWN_NUMBER_BEFORE = re.compile(r"(oddíl|oddílu|oddíly|Hypotéza|hypotéza|hypotézy)\s*„?$")
 MACHINE_TALK = re.compile(r"stroj|Stroj|pomůck|\b(M\d|O\d|W\d|S[123])\b")
 URL_SCHEME = re.compile(r"^[a-zA-Z][a-zA-Z0-9+.-]*:")
+SIDE_NAVIGATION = re.compile(r"<nav>.*?</nav>", re.DOTALL)
 MODULE_DOCSTRING = re.compile(
     r"\A(?:\s*#[^\n]*\n)*\s*[rR]?(\"\"\"|''')(.*?)\1", re.DOTALL
 )
@@ -202,6 +263,11 @@ def main() -> None:
     )
     log.info("náhledů nově vytvořeno: %d", site.thumbnails_created)
     log.info(
+        "obrázků přiřazených ke skenu: %d, s listem v názvu bez přiřazení: %d",
+        len(site.scans_behind),
+        len(site.unassigned_images),
+    )
+    log.info(
         "odkazů v md na neexistující cíl (vypsány jako text): %d",
         len(site.missing_references),
     )
@@ -228,6 +294,16 @@ class Site:
         self.missing_references: list[tuple[str, str]] = []
         self.linked_codes = 0
         self.linked_folios = 0
+        self.scans_behind: dict[str, list[str]] = {}
+        self.derived_images: dict[str, list[str]] = {}
+        self.unassigned_images: list[str] = []
+        self.image_uses: dict[str, list[ImageUse]] = {}
+        self.scan_mentions: dict[str, list[ImageUse]] = {}
+        self.captioned_images: list[tuple[Document, str, str]] = []
+        self.experiments: list[tuple[Heading, str]] = []
+        self.analyses: dict[str, list[Heading]] = {}
+        self.home_pages: dict[str, Document] = {}
+        self.shared_navigations: dict[str, str] = {}
         self.search_pages: list[dict[str, str]] = []
         self.search_sections: list[dict[str, str | int]] = []
         self.written: set[str] = set()
@@ -256,6 +332,7 @@ class Site:
 
             if suffix in IMAGE_SUFFIXES:
                 self.images.append(path)
+                self.targets[path] = image_out_path(path)
                 continue
 
             self.listed_files.append(path)
@@ -277,16 +354,83 @@ class Site:
                 dir_anchor(directory),
             )
 
+        self.relate_images_to_scans()
+
     def image_dirs(self) -> list[str]:
         return sorted({parent_of(path) for path in self.images}, key=natural_key)
 
     def file_dirs(self) -> list[str]:
         return sorted({parent_of(path) for path in self.listed_files}, key=natural_key)
 
+    def relate_images_to_scans(self) -> None:
+        for path in self.images:
+            scans = self.find_scans_behind(path)
+            if not scans:
+                continue
+
+            self.scans_behind[path] = scans
+            for scan in scans:
+                self.derived_images.setdefault(scan, []).append(path)
+
+    def find_scans_behind(self, path: str) -> list[str]:
+        """
+        The scans a picture was cut from or drawn after, told by the pages in its file name
+        (f57v_rada.jpg, f102v2.31.jpg, f49v_e_proti_f57v.jpg) or by `DERIVED_FROM`.
+
+        Copies of scans in the folders under the scans belong to the scan of the same name and to nothing
+        else, because those folders also hold other manuscripts. A page followed by more digits (f76r17) is
+        a page and a line; it is taken only when reading the first digit as a part of a foldout gives the
+        same scan.
+        """
+        if parent_of(path) == SCAN_DIRECTORY:
+            return []
+
+        if path.startswith(SCAN_DIRECTORY + "/"):
+            same_name = f"{SCAN_DIRECTORY}/{posixpath.basename(path)}"
+            return [same_name] if same_name in self.targets else []
+
+        stem = posixpath.splitext(posixpath.basename(path))[0]
+        scans: list[str] = []
+        for token in DERIVED_FROM.get(path) or re.split(r"[_.]", stem):
+            page = FILE_FOLIO.fullmatch(token)
+            if page is None:
+                continue
+
+            leaf, digits = page.group(1), page.group(2)
+            readings = {self.scan_of(token)}
+            if digits and len(digits) > 1:
+                readings = {self.scan_of(leaf + digits[0]), self.scan_of(leaf)}
+
+            scan = readings.pop()
+            if readings or scan is None:
+                self.unassigned_images.append(path)
+            elif scan not in scans:
+                scans.append(scan)
+
+        return scans
+
+    def scan_of(self, folio: str) -> str | None:
+        """
+        The scan that shows a page of the manuscript; parts of foldouts are on the scan of the whole leaf.
+        """
+        for name in [*SCANS.get(folio, []), folio, folio.rstrip("0123456789")]:
+            path = f"{SCAN_DIRECTORY}/{name}.jpg"
+            if (ROOT / path).is_file():
+                return path
+
+        return None
+
     def render_documents(self) -> None:
         self.index_codes()
         for document in self.documents:
             self.render_document(document)
+
+        self.index_experiments()
+        self.find_home_pages()
+        for document in self.documents:
+            document.body = CAPTION_SLOT.sub(
+                lambda slot: self.render_caption(*self.captioned_images[int(slot.group(1))]), document.body
+            )
 
     def index_codes(self) -> None:
         """
@@ -348,17 +492,6 @@ class Site:
 
         return fact or machine
 
-    def scan_of(self, folio: str) -> str | None:
-        """
-        The scan that shows a page of the manuscript; parts of foldouts are on the scan of the whole leaf.
-        """
-        for name in [*SCANS.get(folio, []), folio, folio.rstrip("0123456789")]:
-            path = f"{SCAN_DIRECTORY}/{name}.jpg"
-            if (ROOT / path).is_file():
-                return path
-
-        return None
-
     def link_codes(self, document: Document, inline: Token) -> None:
         context = plain_text(inline)
         children, inside_link = [], False
@@ -382,7 +515,8 @@ class Site:
                     if scan is None:
                         continue
 
-                    link = f'<a class="folio" href="{relative_href(document.out, scan)}" target="_blank" title="sken {posixpath.basename(scan)}">{name}</a>'
+                    link = f'<a class="folio" href="{relative_href(document.out, self.targets[scan])}" target="_blank" title="sken {posixpath.basename(scan)}">{name}</a>'
+                    self.note_image(self.scan_mentions, scan, document)
                     self.linked_folios += 1
                 else:
                     target = self.code_target(document, name, child.content[: found.start()], context)
@@ -416,6 +550,7 @@ class Site:
         sections = [preamble]
         heading_inline: Token | None = None
         first_cells: set[int] = set()
+        inside_table = False
 
         for position, token in enumerate(tokens):
             if token.type == "heading_open":
@@ -439,10 +574,13 @@ class Site:
                     token.attrSet("id", row.group(1))
                     first_cells.add(id(cell))
 
+            elif token.type in ("table_open", "table_close"):
+                inside_table = token.type == "table_open"
+
             elif token.type == "inline":
                 if token is not heading_inline:
                     sections[-1].texts.append(plain_text(token))
-                self.rewrite_references(document, token)
+                self.rewrite_references(document, token, captioned=not inside_table)
                 if token is not heading_inline and id(token) not in first_cells:
                     self.link_codes(document, token)
 
@@ -457,66 +595,128 @@ class Site:
             MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
         ).replace("<blockquote>\n<p>!! ", '<blockquote class="alert">\n<p>')
 
-    def rewrite_references(self, document: Document, inline: Token) -> None:
-        inside_link = False
-        for child in inline.children or []:
+    def note_image(
+        self,
+        uses: dict[str, list[ImageUse]],
+        image: str,
+        document: Document,
+        caption: str = "",
+        embedded: bool = False,
+    ) -> None:
+        section = document.headings[-1] if document.headings else Heading(level=1, text="", anchor="")
+        uses.setdefault(image, []).append(
+            ImageUse(
+                document=document,
+                anchor=section.anchor,
+                heading=section.text,
+                caption=caption,
+                embedded=embedded,
+            )
+        )
+
+    def rewrite_references(self, document: Document, inline: Token, captioned: bool) -> None:
+        children, inside_link = [], False
+        for position, child in enumerate(inline.children or []):
             if child.type == "link_open":
                 inside_link = True
-                self.rewrite_link(document, child)
+                image = self.rewrite_link(document, child)
+                if image is not None:
+                    self.note_image(self.image_uses, image, document, link_text(inline.children, position))
             elif child.type == "link_close":
                 inside_link = False
             elif child.type == "image":
-                self.rewrite_image(document, child)
+                caption = plain_text(child)
+                image = self.rewrite_image(document, child, caption)
+                if image is not None and not inside_link:
+                    children.extend(self.frame_image(document, child, image, caption, captioned))
+                    continue
             elif child.type == "code_inline" and not inside_link:
                 self.link_code_path(document, child)
 
-    def rewrite_link(self, document: Document, link: Token) -> None:
+            children.append(child)
+        inline.children = children
+
+    def frame_image(
+        self, document: Document, shown: Token, image: str, caption: str, captioned: bool
+    ) -> list[Token]:
+        """
+        A picture in the text leads to its page in the gallery and has a line under it that says what it is
+        and where it comes from. The line is filled in after all documents are read, because it names the
+        analysis and the overview of the folder. A diagram with links of its own is not wrapped in a link.
+        """
+        framed = [shown]
+        if shown.type == "image":
+            href = relative_href(document.out, self.targets[image])
+            framed = [html_token(f'<a href="{href}">'), shown, html_token("</a>")]
+
+        if captioned:
+            framed.append(html_token(f"\x02{len(self.captioned_images)}\x03"))
+            self.captioned_images.append((document, image, caption))
+
+        return framed
+
+    def rewrite_link(self, document: Document, link: Token) -> str | None:
+        """
+        Point a link of the text at the generated page.
+
+        Returns:
+            Project path of the picture when the link leads to one.
+        """
         reference = str(link.attrGet("href") or "")
         if URL_SCHEME.match(reference) or reference.startswith("#"):
-            return
+            return None
 
         path, _, fragment = reference.partition("#")
-        target = self.resolve_reference(document, unquote(path))
-        if target is None:
+        found = self.find_referenced_path(document, unquote(path))
+        if found is None:
             self.missing_references.append((document.source, reference))
             link.attrs.pop("href")
             link.attrSet("class", "missing")
             link.attrSet("title", "Cíl odkazu v projektu neexistuje")
-            return
+            return None
 
-        target_out, target_fragment = target
+        target_out, target_fragment = self.target_of(found)
         link.attrSet(
             "href", relative_href(document.out, target_out, fragment or target_fragment)
         )
+        return found if is_image(found) else None
 
-    def rewrite_image(self, document: Document, image: Token) -> None:
+    def rewrite_image(self, document: Document, image: Token, caption: str) -> str | None:
+        """
+        Point an embedded picture at its file or preview and note that the document uses it.
+
+        Returns:
+            Project path of the picture; None for a picture from elsewhere and a missing one.
+        """
         reference = str(image.attrGet("src") or "")
         if URL_SCHEME.match(reference):
-            return
+            return None
 
-        target = self.resolve_reference(document, unquote(reference))
-        if target is None:
+        source = self.find_referenced_path(document, unquote(reference))
+        if source is None or not is_image(source):
             self.missing_references.append((document.source, reference))
             image.type = "text"
             image.content = f"[obrázek chybí: {reference}]"
-            return
+            return None
 
-        source = target[0]
+        self.note_image(self.image_uses, source, document, caption, embedded=True)
         if suffix_of(source) == ".svg" and "<a " in (ROOT / source).read_text(encoding="utf-8"):
             image.type = "html_inline"
             image.content = self.inline_diagram(document, source)
-            return
+            return source
 
-        if (
-            suffix_of(source) != ".svg"
-            and (ROOT / source).is_file()
-            and (ROOT / source).stat().st_size > ARTICLE_IMAGE_BYTES
-        ):
-            preview, _, _ = self.make_thumbnail(source, ARTICLE_IMAGE_SIZE, "p")
-            image.attrSet("data-full", relative_href(document.out, source))
-            source = preview
-        image.attrSet("src", relative_href(document.out, source))
+        image.attrSet("src", relative_href(document.out, self.preview_of(source)))
         image.attrSet("loading", "lazy")
+        return source
+
+    def preview_of(self, path: str) -> str:
+        """
+        What a page shows in place of a picture: a smaller copy of a heavy one, otherwise the picture itself.
+        """
+        if suffix_of(path) == ".svg" or (ROOT / path).stat().st_size <= ARTICLE_IMAGE_BYTES:
+            return path
+
+        return self.make_thumbnail(path, ARTICLE_IMAGE_SIZE, "p")[0]
 
     def inline_diagram(self, document: Document, source: str) -> str:
         """
@@ -526,10 +726,15 @@ class Site:
 
         def rewritten(found: re.Match) -> str:
             path, _, fragment = found.group(1).partition("#")
-            target = self.resolve_reference(document, unquote(path))
-            if target is None:
+            linked = self.find_referenced_path(document, unquote(path))
+            if linked is None:
                 self.missing_references.append((source, found.group(1)))
                 return 'class="missing"'
+
+            if is_image(linked):
+                self.note_image(self.image_uses, linked, document)
+
+            target = self.target_of(linked)
             return f'href="{relative_href(document.out, target[0], fragment or target[1])}"'
 
         return re.sub(r'href="(?!#)([^"]+)"', rewritten, (ROOT / source).read_text(encoding="utf-8"))
@@ -539,27 +744,25 @@ class Site:
         if not PATH_LIKE.match(content) or not ("." in content or "/" in content):
             return
 
-        target = self.resolve_reference(document, content)
-        if target is None:
+        found = self.find_referenced_path(document, content)
+        if found is None:
             return
 
-        href = relative_href(document.out, target[0], target[1])
+        if is_image(found):
+            self.note_image(self.image_uses, found, document)
+
+        href = relative_href(document.out, *self.target_of(found))
         code.type = "html_inline"
         code.content = (
             f'<a class="path" href="{href}"><code>{html.escape(content)}</code></a>'
         )
 
-    def resolve_reference(
-        self, document: Document, reference: str
-    ) -> tuple[str, str] | None:
+    def find_referenced_path(self, document: Document, reference: str) -> str | None:
         """
-        Find the generated page (or original file) a path written in a document points to.
+        Find the file or folder of the project a path written in a document points to.
 
         Tries the path from the project root, then relative to the document, then
         as a unique path suffix (documents usually name scripts by bare filename).
-
-        Returns:
-            Output path from the project root and a fragment, or None when nothing fits.
         """
         cleaned = reference.rstrip("/")
         if not cleaned:
@@ -570,10 +773,8 @@ class Site:
             posixpath.normpath(posixpath.join(parent_of(document.source), cleaned)),
         ]
         for candidate in candidates:
-            if candidate in self.targets:
-                return self.targets[candidate], ""
-            if candidate in self.dir_targets:
-                return self.dir_targets[candidate]
+            if candidate in self.targets or candidate in self.dir_targets:
+                return candidate
 
         same_name = self.paths_by_name.get(posixpath.basename(cleaned), [])
         matching = [
@@ -582,9 +783,133 @@ class Site:
             if path == cleaned or path.endswith("/" + cleaned)
         ]
         if len(matching) == 1:
-            return self.targets[matching[0]], ""
+            return matching[0]
 
         return None
+
+    def target_of(self, path: str) -> tuple[str, str]:
+        """
+        Returns:
+            Output path from the project root of the page generated for a file or folder, and a fragment.
+        """
+        if path in self.targets:
+            return self.targets[path], ""
+
+        return self.dir_targets[path]
+
+    def index_experiments(self) -> None:
+        for document in self.documents:
+            if document.source != EXPERIMENTS_SOURCE:
+                continue
+
+            for heading, section in zip(document.headings, document.sections[1:]):
+                if heading.level == 3:
+                    self.experiments.append((heading, " ".join(section.texts)))
+
+    def find_home_pages(self) -> None:
+        """
+        A document that shows most pictures of a folder in its text is the overview of that folder. Where
+        a folder has a document for every page of the manuscript (the labels), the same holds for the
+        pictures of the folder cut from one scan.
+        """
+        shown: dict[tuple[str, str], set[str]] = {}
+        by_source = {document.source: document for document in self.documents}
+        for image, uses in self.image_uses.items():
+            for use in uses:
+                if use.embedded:
+                    for group in self.groups_of(image):
+                        shown.setdefault((group, use.document.source), set()).add(image)
+
+        sizes: dict[str, int] = {}
+        for image in self.images:
+            for group in self.groups_of(image):
+                sizes[group] = sizes.get(group, 0) + 1
+
+        most: dict[str, int] = {}
+        for (group, source), images in shown.items():
+            if sizes[group] > 1 and 2 * len(images) > max(sizes[group], 2 * most.get(group, 0)):
+                most[group] = len(images)
+                self.home_pages[group] = by_source[source]
+
+    def groups_of(self, image: str) -> list[str]:
+        """
+        Returns:
+            The folder of the picture and, for a picture made from scans, the folder with those scans.
+        """
+        folder = parent_of(image)
+        scans = self.scans_behind.get(image)
+        return [folder, f"{folder} {' '.join(scans)}"] if scans else [folder]
+
+    def find_home_page(self, image: str) -> tuple[str, Document] | None:
+        labels = ["přehled složky", "stránka o listu"]
+        for label, group in zip(labels, self.groups_of(image)):
+            if group in self.home_pages:
+                return label, self.home_pages[group]
+
+        return None
+
+    def render_caption(self, document: Document, image: str, caption: str) -> str:
+        parts = [html.escape(caption)] if caption else []
+        parts.append(f'<a href="{relative_href(document.out, self.targets[image])}">obrázek v galerii</a>')
+        parts += self.render_origin(document.out, image)
+        for scan in self.scans_behind.get(image, []):
+            name = posixpath.basename(scan).removesuffix(".jpg")
+            parts.append(f'sken <a href="{relative_href(document.out, self.targets[scan])}">{name}</a>')
+
+        return f'<span class="caption">{" · ".join(parts)}</span>'
+
+    def render_origin(self, page_out: str, image: str) -> list[str]:
+        """
+        What is known about where a picture comes from, each as a short phrase with links: the scripts that
+        write it, the experiments it belongs to and the overview of its folder. Empty when nothing is known.
+        """
+        note, scripts = origin_of(image)
+        parts = []
+        if scripts:
+            links = ", ".join(
+                f'<a href="{relative_href(page_out, self.targets[script])}"><code>{posixpath.basename(script)}</code></a>'
+                for script in scripts
+            )
+            verb = "skriptem" if len(scripts) == 1 else "skripty"
+            parts.append(f"{note}, {verb} {links}" if note else f"vznikl {verb} {links}")
+        elif note:
+            parts.append(note)
+
+        analyses = self.find_analyses(image)
+        if analyses:
+            links = ", ".join(
+                f'<a href="{relative_href(page_out, self.targets[EXPERIMENTS_SOURCE], heading.anchor)}">'
+                f"{html.escape(heading.text)}</a>"
+                for heading in analyses
+            )
+            parts.append(f"analýza: {links}")
+
+        home = self.find_home_page(image)
+        if home is not None and home[1].out != page_out:
+            parts.append(
+                f'{home[0]}: <a href="{relative_href(page_out, home[1].out)}">{html.escape(home[1].title)}</a>'
+            )
+
+        return parts
+
+    def find_analyses(self, image: str) -> list[Heading]:
+        """
+        The entries of the list of experiments a picture belongs to: those that show or link the picture,
+        otherwise those that name a script writing it or its folder. More than a few is no answer.
+        """
+        shown_in = {
+            use.anchor for use in self.image_uses.get(image, []) if use.document.source == EXPERIMENTS_SOURCE
+        }
+        entries = [heading for heading, _ in self.experiments if heading.anchor in shown_in]
+        if not entries:
+            names = [*origin_of(image)[1], parent_of(image)]
+            key = " ".join(names)
+            if key not in self.analyses:
+                named = re.compile("|".join(rf"(?<![\w/]){re.escape(name)}/?(?![\w/])" for name in names))
+                self.analyses[key] = [heading for heading, text in self.experiments if named.search(text)]
+            entries = self.analyses[key]
+
+        return entries if len(entries) <= MAX_ANALYSES else []
 
     def write_document_pages(self) -> None:
         for document in self.documents:
@@ -701,13 +1026,15 @@ class Site:
                 key=natural_key,
             )
             out = gallery_out_path(directory)
+            self.write_image_pages(paths)
             figures = "".join(self.render_thumbnail(out, path) for path in paths)
             total = sum((ROOT / path).stat().st_size for path in paths)
             summary = f"{len(paths)} obrázků · {format_size(total)}"
             body = (
                 f'<p class="crumbs"><a href="{relative_href(out, index_out)}">Galerie</a></p>'
                 f"<h1>{html.escape(directory)}/</h1>"
-                f'<p class="meta">{summary} · kliknutím zvětšit, šipkami listovat, Esc zavřít</p>'
+                f'<p class="meta">{summary}</p>'
+                f"{self.render_folder_origin(out, paths)}"
                 f'<div class="gallery">{figures}</div>'
             )
             self.write_page(out, f"Galerie: {directory}", body, wide=True)
@@ -724,6 +1051,137 @@ class Site:
         intro = f'<h1>Galerie</h1><p class="meta">{len(self.images)} obrázků, seskupeno po složkách.</p>'
         self.write_page(index_out, "Galerie", intro + "".join(groups), wide=True)
 
+    def write_image_pages(self, paths: list[str]) -> None:
+        for position, path in enumerate(paths):
+            previous = paths[position - 1] if position else None
+            following = paths[position + 1] if position + 1 < len(paths) else None
+            self.write_image_page(path, previous, following)
+
+    def write_image_page(self, path: str, previous: str | None, following: str | None) -> None:
+        """
+        The page of one picture: what it is, where it comes from, the picture, who uses it. The only page
+        that links to the file of the picture.
+        """
+        out = self.targets[path]
+        directory = parent_of(path)
+        name = html.escape(posixpath.basename(path))
+        steps = ""
+        if previous is not None:
+            steps += f'<a rel="prev" href="{relative_href(out, self.targets[previous])}">‹ {html.escape(posixpath.basename(previous))}</a>'
+        if following is not None:
+            steps += f'<a rel="next" href="{relative_href(out, self.targets[following])}">{html.escape(posixpath.basename(following))} ›</a>'
+
+        body = (
+            f'<p class="crumbs"><a href="{relative_href(out, SITE_DIR + "/g/index.html")}">Galerie</a>'
+            f' / <a href="{relative_href(out, gallery_out_path(directory))}">{html.escape(directory)}/</a></p>'
+            f"<h1>{name}</h1>"
+            f'<p class="meta">{html.escape(path)} · {describe_image(path)}'
+            f' · <a href="{relative_href(out, path)}">původní soubor</a></p>'
+            f'<div class="about">{self.render_descriptions(out, path)}{self.render_origin_section(out, path)}</div>'
+            f'<p class="steps">{steps}</p>'
+            f'<p class="shown"><img src="{relative_href(out, self.preview_of(path))}" alt="{name}"></p>'
+            '<div class="about">'
+            + self.render_backlinks(out, "Použit v", self.image_uses.get(path, []), "Žádný dokument obrázek nepoužívá.")
+            + self.render_backlinks(out, "Zmíněn v", self.scan_mentions.get(path, []), "")
+            + "</div>"
+            + self.render_derived_images(out, path)
+        )
+        self.write_page(out, path, body, wide=True)
+
+    def render_descriptions(self, page_out: str, image: str) -> str:
+        """
+        What the documents say the picture is: the caption of every place that shows it and the text of every
+        link to it, each wording once for a document.
+        """
+        rows, seen = [], set()
+        for use in self.image_uses.get(image, []):
+            wording = (use.document.source, use.caption)
+            is_path = PATH_LIKE.match(use.caption) and ("." in use.caption or "/" in use.caption)
+            if not use.caption or is_path or wording in seen:
+                continue
+
+            seen.add(wording)
+            rows.append(f"<li>{html.escape(use.caption)} <small>({render_use_link(page_out, use)})</small></li>")
+
+        if not rows:
+            return "<h2>Co to je</h2><p>Žádný dokument obrázek nepopisuje.</p>"
+
+        return f'<h2>Co to je</h2><ul>{"".join(rows)}</ul>'
+
+    def render_origin_section(self, page_out: str, image: str) -> str:
+        parts = self.render_origin(page_out, image)
+        if origin_of(image) == ("", []):
+            parts.insert(0, "původ není v projektu zapsán")
+
+        scans = self.scans_behind.get(image, [])
+        if scans:
+            links = ", ".join(
+                f'<a href="{relative_href(page_out, self.targets[scan])}">{html.escape(posixpath.basename(scan))}</a>'
+                for scan in scans
+            )
+            parts.append(f"{describe_relation_to_scans(image, len(scans))}: {links}")
+
+        rows = "".join(f"<li>{part[0].upper()}{part[1:]}</li>" for part in parts)
+        return f"<h2>Čím vznikl</h2><ul>{rows}</ul>"
+
+    def render_backlinks(self, page_out: str, title: str, uses: list[ImageUse], when_none: str) -> str:
+        if not uses:
+            return f"<h2>{title}</h2><p>{when_none}</p>" if when_none else ""
+
+        first: dict[str, ImageUse] = {}
+        counts: dict[str, int] = {}
+        for use in uses:
+            first.setdefault(use.document.source, use)
+            counts[use.document.source] = counts.get(use.document.source, 0) + 1
+
+        rows = "".join(
+            f"<li>{render_use_link(page_out, use)} <small>{html.escape(source)}"
+            f'{f" · {counts[source]}×" if counts[source] > 1 else ""}</small></li>'
+            for source, use in first.items()
+        )
+        return f"<h2>{title}</h2><ul>{rows}</ul>"
+
+    def render_derived_images(self, page_out: str, scan: str) -> str:
+        by_dir: dict[str, list[str]] = {}
+        for path in self.derived_images.get(scan, []):
+            by_dir.setdefault(parent_of(path), []).append(path)
+
+        if not by_dir:
+            return ""
+
+        groups = "".join(
+            f'<details class="dir"{" open" if len(paths) <= OPEN_GROUP_SIZE else ""}>'
+            f"<summary><strong>{html.escape(directory)}/</strong> <span>{count_images(len(paths))}</span></summary>"
+            f'<div class="gallery">{"".join(self.render_thumbnail(page_out, path) for path in paths)}</div></details>'
+            for directory, paths in by_dir.items()
+        )
+        return f"<h2>Odvozené obrázky</h2>{groups}"
+
+    def render_folder_origin(self, page_out: str, paths: list[str]) -> str:
+        scripts: list[str] = []
+        unknown = 0
+        for path in paths:
+            written_by = origin_of(path)[1]
+            unknown += not written_by
+            scripts += [script for script in written_by if script not in scripts]
+
+        home = self.home_pages.get(parent_of(paths[0]))
+        overview = (
+            f' Přehled složky: <a href="{relative_href(page_out, home.out)}">{html.escape(home.title)}</a>.'
+            if home is not None
+            else ""
+        )
+        if not scripts:
+            return f'<p class="meta">Původ obrázků této složky není v projektu zapsán.{overview}</p>'
+
+        links = ", ".join(
+            f'<a href="{relative_href(page_out, self.targets[script])}"><code>{posixpath.basename(script)}</code></a>'
+            for script in scripts
+        )
+        writers = f"Obrázky zapisuje skript {links}" if len(scripts) == 1 else f"Obrázky zapisují skripty {links}"
+        rest = f"; u {unknown} z {len(paths)} obrázků není původ v projektu zapsán" if unknown else ""
+        return f'<p class="meta">{writers}{rest}.{overview}</p>'
+
     def render_thumbnail(
         self, page_out: str, path: str, with_caption: bool = True
     ) -> str:
@@ -731,7 +1189,7 @@ class Site:
         name = html.escape(posixpath.basename(path))
         caption = f"<span>{name}</span>" if with_caption else ""
         return (
-            f'<a class="thumb" href="{relative_href(page_out, path)}" data-caption="{html.escape(path)}">'
+            f'<a class="thumb" href="{relative_href(page_out, self.targets[path])}" title="{html.escape(path)}">'
             f'<img loading="lazy" src="{relative_href(page_out, thumbnail)}" width="{width}" height="{height}" '
             f'alt="{name}">{caption}</a>'
         )
@@ -817,6 +1275,24 @@ class Site:
         self.write_text(out, page)
 
     def render_navigation(self, page_out: str) -> str:
+        """
+        Pages that are not in the navigation themselves (files, pictures) get the same navigation as their
+        neighbours in the folder, so it is rendered once for the folder.
+        """
+        listed = {document.out for document in self.documents} | {
+            f"{SITE_DIR}/g/index.html",
+            f"{SITE_DIR}/soubory.html",
+        }
+        if page_out in listed:
+            return self.render_navigation_from(page_out)
+
+        folder = posixpath.dirname(page_out)
+        if folder not in self.shared_navigations:
+            self.shared_navigations[folder] = self.render_navigation_from(page_out)
+
+        return self.shared_navigations[folder]
+
+    def render_navigation_from(self, page_out: str) -> str:
         sections: dict[str, list[Document]] = {}
         for document in self.documents:
             sections.setdefault(section_title(document.source), []).append(document)
@@ -896,6 +1372,59 @@ def gallery_out_path(directory: str) -> str:
     return f"{SITE_DIR}/g/{slugify(directory)}.html"
 
 
+def image_out_path(path: str) -> str:
+    return f"{SITE_DIR}/g/i/{path}.html"
+
+
+def is_image(path: str) -> bool:
+    return suffix_of(path) in IMAGE_SUFFIXES
+
+
+def origin_of(image: str) -> tuple[str, list[str]]:
+    """
+    Returns:
+        What the picture is when no script of ours drew it, and the scripts that write it; both empty when
+        the project does not say.
+    """
+    for pattern, note, scripts in IMAGE_ORIGINS:
+        if fnmatch.fnmatchcase(image, pattern):
+            return note, scripts
+
+    return "", []
+
+
+def describe_relation_to_scans(image: str, scan_count: int) -> str:
+    scans = "skenu" if scan_count == 1 else "skenů"
+    if image.startswith(SCAN_DIRECTORY + "/"):
+        return f"jiná kopie {scans}"
+    if suffix_of(image) == ".svg":
+        return f"nákres ke {scans}" if scan_count == 1 else f"nákres ke {scans}m"
+
+    return f"výřez nebo úprava {scans}"
+
+
+def count_images(count: int) -> str:
+    noun = "obrázek" if count == 1 else "obrázky" if count in (2, 3, 4) else "obrázků"
+    return f"{count} {noun}"
+
+
+def describe_image(path: str) -> str:
+    size = format_size((ROOT / path).stat().st_size)
+    if suffix_of(path) == ".svg":
+        return size
+
+    with Image.open(ROOT / path) as image:
+        return f"{size} · {image.width} × {image.height} px"
+
+
+def render_use_link(page_out: str, use: ImageUse) -> str:
+    section = f" → {use.heading}" if use.heading and use.heading != use.document.title else ""
+    return (
+        f'<a href="{relative_href(page_out, use.document.out, use.anchor)}">'
+        f"{html.escape(use.document.title + section)}</a>"
+    )
+
+
 def dir_anchor(directory: str) -> str:
     return "d-" + slugify(directory)
 
@@ -937,6 +1466,23 @@ def plain_text(inline: Token) -> str:
             pieces.append(" ")
 
     return "".join(pieces)
+
+
+def link_text(children: list[Token], link_position: int) -> str:
+    pieces = []
+    for child in children[link_position + 1 :]:
+        if child.type == "link_close":
+            break
+        if child.type in ("text", "code_inline"):
+            pieces.append(child.content)
+
+    return "".join(pieces)
+
+
+def html_token(content: str) -> Token:
+    token = Token("html_inline", "", 0)
+    token.content = content
+    return token
 
 
 def append_permalink(heading_inline: Token, anchor: str) -> None:
@@ -1067,31 +1613,47 @@ def find_broken_references(written: set[str]) -> list[tuple[str, str]]:
     """
     Check every href and src in the generated HTML against the filesystem.
 
+    The navigation at the side is the same text on most pages of a folder and is read once for each text.
+
     Returns:
         Pairs of (page, reference) whose target file or anchor does not exist.
     """
     pages: dict[str, ReferenceCollector] = {}
+    navigations: dict[str, list[str]] = {}
     for out in sorted(written):
-        if out.endswith(".html"):
-            collector = ReferenceCollector()
-            collector.feed((ROOT / out).read_text(encoding="utf-8"))
-            pages[out] = collector
+        if not out.endswith(".html"):
+            continue
+
+        text = (ROOT / out).read_text(encoding="utf-8")
+        navigation = SIDE_NAVIGATION.search(text)
+        if navigation.group() not in navigations:
+            side = ReferenceCollector()
+            side.feed(navigation.group())
+            navigations[navigation.group()] = side.references
+
+        collector = ReferenceCollector()
+        collector.feed(text[: navigation.start()] + text[navigation.end() :])
+        collector.references += navigations[navigation.group()]
+        pages[out] = collector
 
     broken = []
+    targets: dict[tuple[str, str], str] = {}
+    existing: dict[str, bool] = {}
     for out, collector in pages.items():
+        folder = posixpath.dirname(out)
         for reference in collector.references:
             if URL_SCHEME.match(reference):
                 continue
 
             path, _, fragment = reference.partition("#")
-            target = (
-                posixpath.normpath(
-                    posixpath.join(posixpath.dirname(out), unquote(path))
-                )
-                if path
-                else out
-            )
-            if target.startswith("..") or not (ROOT / target).exists():
+            if (folder, path) not in targets:
+                targets[folder, path] = posixpath.normpath(posixpath.join(folder, unquote(path)))
+
+            target = targets[folder, path] if path else out
+            if target not in existing:
+                existing[target] = not target.startswith("..") and (ROOT / target).exists()
+
+            if not existing[target]:
                 broken.append((out, reference))
             elif (
                 fragment
@@ -1131,6 +1693,15 @@ class SearchSection:
     heading: str
     anchor: str
     texts: list[str] = field(default_factory=list)
+
+
+@dataclass
+class ImageUse:
+    document: Document
+    anchor: str
+    heading: str
+    caption: str = ""
+    embedded: bool = False
 
 
 @dataclass
@@ -1222,8 +1793,17 @@ main { flex: 1 1 auto; min-width: 0; padding: 1.5rem 2rem 5rem; }
 .content.wide { grid-template-columns: minmax(0, 1fr); }
 .content.wide > article { grid-column: 1; }
 article { min-width: 0; overflow-wrap: break-word; }
-article img { display: block; max-width: 100%; height: auto; margin: 1rem auto; cursor: zoom-in;
+article img { display: block; max-width: 100%; height: auto; margin: 1rem auto;
   border: 1px solid var(--line); border-radius: 4px; }
+.caption { display: block; margin: -.5rem 0 1rem; text-align: center; color: var(--muted);
+  font: .8rem/1.45 system-ui, "DejaVu Sans", sans-serif; }
+.shown img { max-height: 88vh; width: auto; }
+.steps { display: flex; justify-content: space-between; gap: 1rem; font: .85rem system-ui, sans-serif; }
+.steps a[rel=next] { margin-left: auto; }
+.about { max-width: 50rem; font: .9rem/1.5 system-ui, "DejaVu Sans", sans-serif; }
+.about h2 { font-size: 1.05rem; margin: 1.2em 0 .3em; border: 0; }
+.about ul, .about p { margin: .2em 0; }
+.about small { color: var(--muted); }
 h1, h2, h3, h4 { line-height: 1.25; margin: 2em 0 .6em; }
 h1 { font-size: 1.9rem; margin-top: .3em; }
 article h1:not(:first-of-type) { margin-top: 2.5em; padding-top: .8em; border-top: 2px solid var(--line); }
@@ -1275,17 +1855,6 @@ details.dir summary span { color: var(--muted); font-size: .85rem; }
 .hit small { display: block; color: var(--muted); font-family: system-ui, sans-serif; }
 .hit p { margin: .3rem 0 0; font-size: .92rem; }
 mark { background: var(--mark); color: inherit; border-radius: 2px; }
-#ui-lightbox { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.93); color: #eee;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  font: .85rem system-ui, sans-serif; }
-#ui-lightbox img { max-width: 96vw; max-height: calc(100vh - 4.5rem); object-fit: contain; }
-#ui-lightbox p { margin: .6rem 1rem 0; text-align: center; }
-#ui-lightbox a { color: #f0c090; }
-#ui-lightbox button { position: absolute; background: rgba(255,255,255,.12); color: #fff; border: 0;
-  font-size: 1.8rem; width: 3rem; height: 3rem; border-radius: 50%; cursor: pointer; }
-#ui-lightbox .close { top: 1rem; right: 1rem; }
-#ui-lightbox .prev { left: 1rem; top: 50%; }
-#ui-lightbox .next { right: 1rem; top: 50%; }
 @media (max-width: 1150px) {
   .content { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .content > article, .content > .toc { grid-column: 1; }
@@ -1326,9 +1895,11 @@ SCRIPT = """
   const query = document.getElementById("ui-q");
 
   document.getElementById("ui-menu").addEventListener("click", () => side.classList.toggle("open"));
-  document.querySelectorAll("article img").forEach((image) => {
-    if (image.closest("a.thumb")) return;
-    image.addEventListener("click", () => window.open(image.dataset.full || image.src, "_blank"));
+  document.addEventListener("keydown", (event) => {
+    if (event.target.tagName === "INPUT" || event.ctrlKey || event.altKey || event.metaKey) return;
+    const step = { ArrowLeft: "prev", ArrowRight: "next" }[event.key];
+    const link = step && document.querySelector('a[rel="' + step + '"]');
+    if (link) window.location.href = link.href;
   });
   const toc = document.querySelector("details.toc");
   if (toc && window.matchMedia("(max-width: 1150px)").matches) toc.removeAttribute("open");
@@ -1435,42 +2006,6 @@ SCRIPT = """
         group.hidden = visible === 0;
         group.open = wanted !== "" && visible > 0;
       }
-    });
-  }
-
-  const thumbs = Array.from(document.querySelectorAll("a.thumb"));
-  if (thumbs.length) {
-    const box = document.createElement("div");
-    box.id = "ui-lightbox";
-    box.hidden = true;
-    box.innerHTML = '<button class="close" type="button" title="Zavřít (Esc)">×</button>' +
-      '<button class="prev" type="button" title="Předchozí (←)">‹</button>' +
-      '<button class="next" type="button" title="Další (→)">›</button><img alt=""><p></p>';
-    document.body.appendChild(box);
-    const image = box.querySelector("img");
-    const caption = box.querySelector("p");
-    let shown = 0;
-
-    const show = (i) => {
-      shown = (i + thumbs.length) % thumbs.length;
-      const link = thumbs[shown];
-      image.src = link.href;
-      caption.innerHTML = esc(link.dataset.caption) + " · " + (shown + 1) + " / " + thumbs.length +
-        ' · <a href="' + link.getAttribute("href") + '" target="_blank">otevřít originál</a>';
-      box.hidden = false;
-    };
-    const close = () => { box.hidden = true; image.removeAttribute("src"); };
-
-    thumbs.forEach((link, i) => link.addEventListener("click", (event) => { event.preventDefault(); show(i); }));
-    box.querySelector(".close").addEventListener("click", close);
-    box.querySelector(".prev").addEventListener("click", () => show(shown - 1));
-    box.querySelector(".next").addEventListener("click", () => show(shown + 1));
-    box.addEventListener("click", (event) => { if (event.target === box) close(); });
-    document.addEventListener("keydown", (event) => {
-      if (box.hidden) return;
-      if (event.key === "Escape") close();
-      if (event.key === "ArrowLeft") show(shown - 1);
-      if (event.key === "ArrowRight") show(shown + 1);
     });
   }
 })();

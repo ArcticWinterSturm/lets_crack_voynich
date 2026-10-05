@@ -3325,3 +3325,17 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - pro srovnání: B2 proti rozsahu z B1 23 / 25 / 26 / 25; B1 proti B2 26 / 28 / 21 / 21; A proti B 24 / 23 / 18 / 17; ruka 1 proti B 24 / 23 / 19 / 16.
 - do tabulek přibyly vzorky sudé, liché a čtvrtiny po stránkách; stroje se znovu neměřily (rozsahy pro ně se nezměnily).
 - → strop 36 platí pro vzorek téhož textu; 21 až 28 je vzdálenost dvou částí rukopisu (jiná ruka a oddíl), ne šum škály.
+
+### Galerie: stránka pro každý obrázek, zpětné odkazy a původ (`scripts/build_site.py`, `scripts/label_pages.py`; napsal subagent, ověřeno v hlavní relaci)
+
+Není to měření, je to úprava stavby webu. Důvod: čtenář narazí na obrázek a neví, co to je a kde se vzal.
+
+- každý z 2 262 obrázků má stránku `site/g/i/<cesta>.html`; odkazy z textu, cesty v backtickách, automatické odkazy z názvů listů, náhledy v galerii i vložené obrázky vedou na ni. Odkaz na soubor obrázku je jen na ní („původní soubor“): 0 jinde, 2 262 tam.
+- stránka obrázku: „Co to je“ (popisky z dokumentů), „Čím vznikl“ (skript podle tabulky `IMAGE_ORIGINS`, zápis v `EXPERIMENTY.md`, přehledová stránka složky), vazba na sken, „Použit v“ a „Zmíněn v“.
+- vazba na sken podle listu v názvu souboru: 1 632 obrázků, po doplnění šesti listů ze skládaček do `SCANS` (f102v2 ověřen očima proti `c_102v_part_2`; f90v1, f90v2, f94v, f95r1, f95r2 podle jména jediného skenu) 1 658. Bez skenu 5: f85r1 (2), f85r2, f86v3, f86v4; skládačka 85/86 má čtyři skeny a který panel je který, nebylo ověřeno.
+- `data/scans/gothic` je jiný rukopis (Lipsko, UB Ms 758), nepřiřazuje se. `data/scans/hires` má stejná jména jako skeny a je označen „jiná kopie skenu“.
+- pod každým vloženým obrázkem v dokumentu je řádek popisku (1 446 míst).
+- původ není zapsán u: `images/znacky` 42, `images/sanskrt` 38, `images/paralely` 28, `images/opravy` 27, `images/cisla` 20 z 22, `images/ocima` 12, `images/glyphs` 11 ze 120, `images/` 4.
+- stavba 17,3 s před, 18,0 s po (3 021 stránek místo 759); kontrola rozbitých odkazů dostala mezipaměť, ověřena třemi nastrčenými rozbitými odkazy (našla všechny tři).
+- → hotovo; zbývá doplnit původ osmi složek a skeny skládačky 85/86.
+

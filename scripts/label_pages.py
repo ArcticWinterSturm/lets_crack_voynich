@@ -47,6 +47,9 @@ SCANS = {
     "f100v": ["c_100v_and_101r"], "f101r": ["c_100v_and_101r"],
     "f101v": ["c_101v_part", "c_101v_part_and_102r"],
     "f102r1": ["c_101v_part_and_102r"], "f102r2": ["c_101v_part_and_102r"], "f102v1": ["c_102v_part"],
+    "f102v2": ["c_102v_part_2"],
+    "f90v1": ["c_90v_part"], "f90v2": ["c_90v_part"],
+    "f94v": ["c_94v_and_95r"], "f95r1": ["c_94v_and_95r"], "f95r2": ["c_94v_and_95r"],
 }
 SHOWN = 8
 MINIMUM = 3

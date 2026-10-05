@@ -99,6 +99,7 @@ Pravidlo: pozorování, ne závěry; čtenář nesmí znát hypotézy projektu a
 
 - **Vzhled v prohlížeči** nikdo nezkontroloval (tmavý režim, mobil, zvětšování obrázků).
 - **Kliknutí na obrázek** vede na originál v `data/`, který se s HTML částí nešíří.
+- **Galerie: doplnit původ obrázků, kde není zapsán.** Stránka obrázku říká „původ není v projektu zapsán“ u složek `images/znacky`, `images/sanskrt`, `images/paralely`, `images/opravy`, `images/cisla` (20 z 22), `images/ocima`, části `images/glyphs` a čtyř obrázků v `images/`. Doplnit do tabulky `IMAGE_ORIGINS` v `scripts/build_site.py` z dokumentů, které je používají. Pět obrázků ze skládačky listů 85 a 86 nemá přiřazený sken: určit očima, který ze čtyř skenů nese který panel.
 
 ## 9. Údržba
 
