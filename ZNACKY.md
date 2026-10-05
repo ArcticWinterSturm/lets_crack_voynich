@@ -26,7 +26,11 @@ V druhém prstenci zvenku stojí sedmnáct jednotlivých znaků, čtyřikrát do
 o l d r v x k m p @169 t r @170 @171 y c @172
 ```
 
-`p` se v jedné čtvrtině píše jako `f`. Čísla za zavináčem jsou vzácné znaky, které přepis neumí zapsat písmenem.
+Čtyři průchody nejsou úplně stejné. Devátá značka je podle přepisu v prvních dvou čtvrtinách `f` a ve druhých dvou `p`, takže kolo je tím rozdělené na dvě půlky; šestnáctá je v první čtvrtině jiný tvar než `c` v ostatních a třetí je v první čtvrtině nejistá (`d` nebo `j`). Na skenu to zatím ověřené není. Čísla za zavináčem jsou vzácné znaky, které přepis neumí zapsat písmenem.
+
+Uprostřed kruhu je růžice, z ní vybíhají čtyři slova do kříže a mezi nimi stojí čtyři postavy, každá nakreslená z jiné strany (zezadu, z profilu, zepředu, z druhého profilu). Podrobně v [deníku](#denik), zápis z 5. 10. k večeru.
+
+![Střed f57v: růžice, čtyři slova do kříže a čtyři postavy](images/znacky/f57v_stred.jpg)
 
 ![f57v, kruhy; druhý prstenec zvenku je řada jednotlivých znaků](images/cisla/f57v_kruhy.jpg)
 
@@ -135,6 +139,7 @@ V tomhle pořadí:
 5. **f57v, první a třetí prstenec.** Skupiny jednotlivých znaků se slovem za nimi (`docs/pozorovani/f57v_kotouc.md`, oddíl 8): je slovo za skupinou běžné slovo s těmi znaky přidanými navíc?
 6. **Co zbývá z dřívějška.** Kdo a kdy psal číslice 1 až 5 na f49v. Proč sloupec bere z kruhu právě místa 1, 4, 9, 12 a 15. Kde řada na f57v začíná vůči čtyřem postavám.
 7. **f49v a kresba (z 5. 10.).** Čím začínají slova za kresbou na f49v: na `d`, `y`, `s` stejně málo jako začátky řádků té stránky, nebo obvykle často? K tomu totéž na několika sousedních stránkách téže ruky pro srovnání. A na skenu: jdou řádky vlevo a vpravo od kresby v jedné lince, nebo má text vpravo vlastní řádky? Bez toho se nedá říct, jestli je slovo za kresbou pokračování řádku, nebo začátek řádku v pravém sloupci. Viz [Co mění 5. říjen](#co-meni-5-rijen).
+8. **Střed f57v a půlky kola (z 5. 10., domněnka RemoteFox, že střed je návod k použití kola).** (a) Na skenu ověřit, že devátá značka řady je ve dvou čtvrtinách `f` a ve dvou `p`, a co je šestnáctá značka v první čtvrtině; kde vůči postavám půlky začínají. (b) Pro každou ze čtyř postav zapsat, z které strany je vidět, kam míří která ruka a u kterého nápisu stojí; nechat to nezávisle popsat několik čtenářů jen nad výřezem středu, bez prstenců a bez výkladu. (c) Jestli postavy ukazují jedna na druhou dokola, zapsat to jako pořadí čtvrtin a dát ho jako pevnou podmínku do hledání kol (`TODO.md`, bod 9). (d) Položky „dvě nebo tři značky a slovo“ z prvního a třetího prstence použít jako zkoušku každého kola ještě před měřením: dá kolo na těch souřadnicích takové slovo?
 
 ## Deník
 
