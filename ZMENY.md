@@ -4,11 +4,12 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Tři věci, každou dělá subagent (od 5. 10. večera):
+Čtyři věci, každou dělá subagent (od 5. 10. večera):
 
 - **Test periody po arších na rukopisu** (subagent). Jediná vlastnost, kterou nemá žádný jazyk, je chybějící návaznost slov, a jediný známý způsob, jak ji v textu schovat, je přeskládání slov mřížkou měněnou po arších. Třetí recenze ukázala, že starý test ji vidět nemohl a že na rukopisu správně nikdy neběžel. Nejdřív kontrola síly na textech se známou odpovědí, v podmínkách rukopisu (8 až 28 archů na ruku, slitá slova).
 - **Šest jazyků se švem jako rukopis** (subagent; námět RemoteFox). Amharština, ge'ez, maltština, sardština, tagalog, velština: čím u nich šev vzniká, jestli je to týž jev jako v rukopisu, a jestli u amharštiny nejde jen o slabičné písmo.
 - **Pátá nezávislá recenze** (subagent): přepočet s jazyky a novými podobami textu a gramatika po řezu. Nejvíc tvrzení, že slévání nedělá z jazyka rukopis.
+- **Přepsání spisu Řada značek** (přání RemoteFox: je to mess). Spis rostl po dnech a opravách; přepisuje se podle témat: co na listech je, co je změřeno, co se nepotvrdilo, co je otevřené, pokusy po skupinách a krátký deník. Nic se nemá ztratit a kotvy, na které vedou odkazy, zůstanou.
 
 Hotové věci jsou hned níž.
 
