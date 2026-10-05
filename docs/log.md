@@ -3306,3 +3306,14 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - obě změny, 227 rodin: rodina 328,3 (+4,8) / 297,7 / 291,7; pozměněné 169,5 / 24,3 / 11,4; obyčejné 158,8 / 273,4 / 280,3.
 - po rukách, rodina `m` poslední / uvnitř: ruka 1 232 / 320 (−4,4), ruka 2 252 / 249 (+0,6), ruka 3 229 / 222 (+0,5).
 - → `m` na konci řádku je záměna (přibude, kolik ubude); slova na `-ly`, `-ry` stojí na konci řádku z větší části navíc.
+
+### Stroje proti čtyřem tabulkám, druhý běh po opravě (`scripts/metrics.py`, `data/metrics/machines.jsonl`, `data/metrics/summary_run.txt`; první běh v `data/metrics/machines_unmerged*`)
+- 822 běhů, 68 strojů a 5 kontrol; text stroje se po vrstvách slučuje ve volných variantách jako korpus; slovník na prvních 9 000 slovech; běh přerušen jednou dvouhodinovým limitem a navázán.
+- kus rukopisu proti rozsahu z jiného kusu (psaný / očištěný / opatrně / volně): B2 proti B1 23 / 25 / 26 / 25; B1 proti B2 26 / 28 / 21 / 21; A proti B 24 / 23 / 18 / 17; ruka 1 proti B 24 / 23 / 19 / 16.
+- návod pro písaře 25 / 25 / 29 / 30 (dřív stejně); Naibbe 19 / 18 / 16 / 17 (stejně); Naibbe s opisem 20 / 18 / 17 / 16 (stejně).
+- S1 15 / 15 / 15 / 14 (dřív 18 / 18 / 17 / 15); S5a 17 / 19 / 14 / 15 (18 / 19 / 13 / 15); S7 16 / 15 / 12 / 13 (20 / 20 / 15 / 15); S4 14 / 16 / 13 / 13; S8 16 / 16 / 13 / 15.
+- M7 A 10 / 9 / 8 / 6, M7 B 10 / 10 / 8 / 8; M6 A 12 / 10 / 10 / 15, M6 B 15 / 16 / 9 / 12, M6 C 14 / 15 / 11 / 13; O2 10 / 11 / 7 / 9, O10 10 / 10 / 8 / 11; G1 9 / 8 / 12 / 11.
+- zamíchaná písmena 9 / 11 / 16 / 17 (dřív 11 / 12 / 18 / 17); S1 se zamíchaným vstupem 13 / 17 / 15 / 13.
+- všech 68 strojů, nejméně / medián / nejvíc: 3 / 10 / 20, 3 / 10 / 19, 3 / 10 / 17, 3 / 11 / 17.
+- padá nejčastěji (jak je psán, z 68): slova jednou 67, `qok` po `-y` 67, `ok` po `-n` 67, `ch` s předponou 67, jednou na začátku řádku 67, koncovka → další jádro 65, vazba přes mezeru 63.
+- → typický stroj má polovinu měr proti kusu rukopisu; nejlepší šifry jsou o 3 až 9 měr níž; návod pro písaře se počtem od kusu rukopisu nepozná.

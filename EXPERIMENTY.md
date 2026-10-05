@@ -1950,37 +1950,42 @@ Pravidlo sejme jen znak před běžným slovem. Řez používá kusy naučené n
 **Soubory:** `scripts/corpus.py`, `data/corpus/tokens.tsv`, `data/corpus/build_run.txt`, `data/corpus/table_run.txt`, `docs/pozorovani/normalizovany_korpus.md`, FAKTA A21, A22
 
 ### Sedí některý stroj na některou ze čtyř podob rukopisu? (systém měření)
-Všech 68 strojů a šifer a pět kontrol prošlo [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu, ne zvolené ručně. Bere se medián stroje přes jeho texty.
+Všech 68 strojů a šifer a pět kontrol prošlo [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov, sloučení variant), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu. Bere se medián stroje přes jeho texty.
 
-> !! **Oprava z 5. 10. (nezávislá [recenze](docs/pozorovani/recenze_2026-10-05_b.md)): počty měr níž se nedají číst tak, jak jsou tu čtené.** (1) Škála nemá strop 36. Když se rozsah vezme stejným pravidlem z jedné půlky rukopisu a zkouší se druhá, projde 21 až 28 měr; jazyk A proti rozsahu B má 17 až 24. Návod pro písaře (25 až 30) je tedy počtem k nerozeznání od jiného kusu rukopisu a nejlepší šifry (17 až 20) jsou stejně blízko jako jazyk A. Počet měr šifru od jazyka A nerozliší; rozlišuje jen to, které míry padají (šev, slova psaná jednou, obliba koncovek). (2) V měření byla chyba: rukopis se četl se sloučenými variantami znaků, text stroje ne. U většiny strojů to výsledek nadsazuje o jednu až čtyři míry (S1 17 → 14, kontrola se zamíchanými písmeny 11 → 9). Stroje se s opraveným kódem měří znovu; čísla v tabulce jsou ze starého běhu (`data/metrics/machines_unmerged*.tsv`).
+Tohle je druhý běh, z 5. 10. První běh ze 4. 10. měl chybu (text stroje se na rozdíl od rukopisu neslučoval ve volných variantách znaků) a jeho výsledek se četl proti stropu 36, který škála nemá; obojí našla nezávislá [recenze](docs/pozorovani/recenze_2026-10-05_b.md). Starý běh je odložený v `data/metrics/machines_unmerged*`.
 
-**Výsledek (původní znění):** **nesedí nic. Šifry nad skutečným textem mají nejvýš 20 měr z 36 v rozsahu, medián 9 až 10. Daleko nejblíž je návod pro písaře, postup bez obsahu.**
+**Výsledek:** **typický stroj je od rukopisu daleko; nejlepší šifry jsou o 3 až 9 měr pod tím, co má jiný kus rukopisu; návod pro písaře se počtem měr od kusu rukopisu nepozná.**
 
-| stroj | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
+| kdo | jak je psán | očištěný | opatrně rozdělený | volně rozdělený |
 |---|---|---|---|---|
+| druhá půlka B proti rozsahu z první | 23 | 25 | 26 | 25 |
+| první půlka B proti rozsahu z druhé | 26 | 28 | 21 | 21 |
+| jazyk A proti rozsahu B | 24 | 23 | 18 | 17 |
 | návod pro písaře (3 běhy) | 25 | 25 | 29 | 30 |
-| Naibbe | 19 | 18 | 16 | 17 |
 | Naibbe s opisem | 20 | 18 | 17 | 16 |
-| list se seznamem slov S1 | 18 | 18 | 17 | 15 |
-| velký list s přívěskem S5a | 18 | 19 | 13 | 15 |
-| kotouče a mřížka S7 | 20 | 20 | 15 | 15 |
-| kotouče po sedmnácti M7 A / B | 9 / 10 | 9 / 9 | 10 / 8 | 7 / 9 |
-| řetěz s dorazem O2 / O10 | 10 / 7 | 10 / 8 | 9 / 10 | 10 / 9 |
-| mřížka nad slabikami G1 | 7 | 6 | 10 | 9 |
-| kontrola: zamíchaná písmena | 11 | 12 | 18 | 17 |
+| Naibbe | 19 | 18 | 16 | 17 |
+| velký list s přívěskem S5a | 17 | 19 | 14 | 15 |
+| list se seznamem slov S1 | 15 | 15 | 15 | 14 |
+| kotouče a mřížka S7 | 16 | 15 | 12 | 13 |
+| šifry v pořadí řeči M6 A / B / C | 12 / 15 / 14 | 10 / 16 / 15 | 10 / 9 / 11 | 15 / 12 / 13 |
+| kotouče po sedmnácti M7 A / B | 10 / 10 | 9 / 10 | 8 / 8 | 6 / 8 |
+| řetěz s dorazem O2 / O10 | 10 / 10 | 11 / 10 | 7 / 8 | 9 / 11 |
+| mřížka nad slabikami G1 | 9 | 8 | 12 | 11 |
+| kontrola: zamíchaná písmena | 9 | 11 | 16 | 17 |
+| všech 68 strojů: nejméně / medián / nejvíc | 3 / 10 / 20 | 3 / 10 / 19 | 3 / 10 / 17 | 3 / 11 / 17 |
 
-(Výběr; všechny stroje jsou v `docs/system/vysledky_stroju.md`.)
+- **Jak tu škálu číst:** rukopis sám nemá 36 z 36. Když se rozsah vezme stejným pravidlem z jedné půlky B a zkouší se druhá, projde 21 až 28 měr. Jazyk A proti rozsahu B má 17 až 24.
+- **Typický stroj:** medián 10 až 11 měr, tedy polovina toho, co má jiný kus rukopisu.
+- **Nejlepší šifry nad skutečným textem** (Naibbe, S5a): 16 až 20. To je o 3 až 9 měr pod půlkou B a na úrovni jazyka A proti B.
+- **Návod pro písaře:** 25 až 30, tedy stejně jako půlka rukopisu proti druhé půlce. Počtem měr se od rukopisu nepozná. Je to ale model naučený na rukopisu a běžel třikrát.
+- **Na čem padají skoro všechny stroje** (z 68, jak je psán): slova psaná jednou 67, `qok` po `-y` 67, `ok` po `-n` 67, `ch` s předponou 67, vzácná slova na začátku řádku 67, koncovka → další jádro 65, vazba přes mezeru 63. Tedy šev ve všech podobách a slova psaná jednou.
+- **Návod pro písaře má mimo rozsah** (opatrně rozdělený text): obě míry slov psaných jednou, délku častých slov, návaznost jader, vzácná slova na začátku řádku a obě míry tématu.
+- **Zamíchaná písmena** mají proti rozdělenému textu 16 až 17, stejně jako nejlepší šifry.
+- **Kotouče po sedmnácti a šifry v pořadí řeči** zůstávají daleko (6 až 10 a 9 až 16).
 
-- **Všech 68 strojů, opatrně rozdělený text:** nejméně 3, medián 10, nejvíc 17 měr z 36. Proti textu, jak je psán: 3, 9 a 20.
-- **Na čem padají skoro všechny** (z 68 strojů, text jak je psán): slova psaná jednou 66, `ch` s předponou 66, vzácná slova na začátku řádku 66, koncovka → další jádro 65, vazba přes mezeru 64, obliba koncovek 64, poslední znak proti slovu 63, šev uvnitř řádku 62. Tedy šev ve všech podobách, slova psaná jednou a obliba koncovek.
-- **Na čem skoro žádný:** pevnost pozic znaků 7, šev přes konec řádku 17, vlastní opakovaná slova 18, shoda koncovek sousedů 25, čtyři nejčastější jádra 30.
-- **Návod pro písaře** má mimo rozsah proti opatrně rozdělenému textu sedm měr: obě míry slov psaných jednou, délku častých slov, návaznost jader, vzácná slova na začátku řádku a obě míry tématu (drží se vlastních slov víc než rukopis).
-- **Zamíchaná písmena** jsou proti rozdělenému textu druhá až třetí, před všemi šiframi nad skutečným textem. Řez rukopisu ho šifrám vzdálil a kontrole přiblížil.
-- **Dvě vyloučení, která po řezu čekala na tohle měření, drží:** kotouče po sedmnácti (M7) mají 7 až 10 měr z 36, šifry v pořadí řeči nad částmi slova (M6) 10 až 15.
+Počet měr je hrubé číslo: míry nejsou nezávislé (šev se měří čtyřmi způsoby), rozsahy stojí na jediném rozdílu dvou půlek a rozptyl mezi texty jednoho stroje bývá větší než rozdíly mezi stroji. Víc než počet říká seznam měr, které padají. Stroj se řeže kusy naučenými na rukopisu.
 
-Počet měr v rozsahu je hrubé číslo: míry nejsou nezávislé (šev se měří čtyřmi způsoby) a rozsahy z půlek jsou u některých měr úzké. Návod běžel jen na třech semínkách a jeho tabulky tvarů slov jsou odečtené z rukopisu, takže část náskoku má z toho, jak je postavený, ne z toho, že by postup uhodl. Stroj se řeže kusy naučenými na rukopisu.
-
-**Soubory:** `scripts/metrics.py`, `data/metrics/machines.jsonl`, `data/metrics/machines_*.tsv`, `data/metrics/summary_run.txt`, `docs/system/vysledky_stroju.md`
+**Soubory:** `scripts/metrics.py`, `data/metrics/machines.jsonl`, `data/metrics/machines_*.tsv`, `data/metrics/summary_run.txt`, `docs/system/vysledky_stroju.md`; první běh `data/metrics/machines_unmerged*`
 
 ### Drží čtyři vyloučení šifer i po rozdělení slitých slov?
 Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
