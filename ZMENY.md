@@ -4,12 +4,13 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Jedna věc, dělá ji subagent (od 6. 10. po půlnoci): **jeden průchod přehledových dokumentů** (karta, Vlastnosti, Hypotézy, Šifra, Co je divné, Písaři, náměty). Zapracuje pátou recenzi, šest jazyků se švem, test periody po arších a popisky. Do té doby platí tabulka faktů a zápisy pokusů; v přehledech stojí silněji hlavně test mince, „čtvrtina nejslabšího jazyka“, šest jazyků se švem a pravítko pro A a B.
+Stav k 6. 10. 2026, 0:50: nic neběží. Co z práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
 
 Hotové věci jsou hned níž.
 
 ## 6. 10. 2026
 
+- **Přehledové dokumenty jsou srovnané s výsledky z noci: pátá recenze, šest jazyků se švem, test periody po arších, popisky a přeřazení strojů.** Karta, Rukopis, Co je divné, Vlastnosti, Hypotézy, Šifra, Písaři, náměty na články a tři dokumenty rozborů. Nahoře v kartě teď stojí, kam to celé došlo: z vlastností rukopisu nemá jedna obdobu v žádném jazyce ani po stejném poškození (slova na sebe nenavazují) a druhá ji nemá ve své přesné podobě (šev mělký, rozprostřený přes slovník a přerušený na konci řádku); skoro všechno ostatní má pár jazyků, vyrobí to psaní mezer, nebo to má i text bez pořadí slov. Zbytek, který do toho nespadá, je obliba koncovek po arších. Pryč jsou čísla „klesne na 71 %“ a „řez vrátí 94 %“, test mince jako doklad slití, „čtvrtina nejslabšího jazyka“ a věta, že Naibbe a list S5a jsou nejbližší šifry. Čtyři výsledky v přehledech jsou označené jako bez nezávislé recenze: šest jazyků, test periody, přeřazení strojů a popisky. Náměty na články mají dva nové (šev v jazycích; test, který nevidí, pro co byl postaven) a jeden ztracený (pravítko pro A a B jako samostatné tvrzení). Karta zůstává dlouhá, 2 970 slov.
 - **Mřížka měněná po arších: test periody to nerozhodne.** ([dokument](docs/pozorovani/perioda_po_arsich.md), E24, E25.) Byl to pokus, od kterého jsme čekaly nejvíc: jediný známý způsob, jak ve skutečném textu schovat pořadí řeči, je přeskládat slova mřížkou, jejíž velikost se mění arch od archu, a třetí recenze ukázala, že to jde měřit. Na rukopisu test nenašel nic. Jenže v rozložení rukopisu nenajde ani mřížku, kterou tam sama zasadím: reaguje na jakékoli pořadí slov a mřížku pozná, jen když ví, který arch má kterou velikost. Ruce mají na to málo archů (8 až 27) a slitá slova rozhodí počítání na 41 místech ze tří set. Slabě vyloučená je jediná úzká podoba: u ruky 3 mřížka nad textem psaným slovo za slovo s přesným počtem slov. Co vypadalo jako signál od začátku odstavce, byl první řádek odstavce. Rozhodlo by: vědět odjinud, které archy patří k sobě.
 
 ## 5. 10. 2026

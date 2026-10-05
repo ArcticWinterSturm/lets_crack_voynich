@@ -3563,3 +3563,10 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 ### Popisky jako slova se znakem navíc: oprava zkoušky (5. 10. před půlnocí)
 
 - „0 z 82 na jedné stránce“ nemělo sílu: žádný zbytek se na své stránce neopakuje. Přes celý rukopis 9 z 65 zbytků pod víc prvními znaky, bez srovnání.
+
+### Jeden průchod přehledových dokumentů (subagent; 6. 10. po půlnoci)
+
+- zapracováno: pátá recenze, C16 až C18, E24 a E25, I34, přeřazení strojů; 396 odkazů s kotvou v upravených souborech ověřeno, 0 chybných.
+- `KARTA.md` 2 997 → 2 970 slov; nový úvodní odstavec pod „Pět vět“.
+- FAKTA: D6 z ✔ na ⚠ (obecný test směr švu nerozhodne), poznámka u A47.
+- zůstává: nadpis „Čtyři podoby téhož textu“ v `RUKOPIS.md` (podob je pět; přejmenování by změnilo kotvu), tělo rozboru v `krajni_korpusy.md` a jeden bod v `po_rezu.md` v původním znění pod výstrahou.

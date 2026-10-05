@@ -317,3 +317,4 @@ Všechno výš počítá se slovy, jak jsou psaná. Na opatrně a volně rozděl
 - Třída P (kousky) je po řezu čtvrtina slov (26,5 % místo 11,4 %) a tvoří vlastní třídy podle okolí. Pomocná slova jazyka to nejsou: o dalším slově říkají polovinu toho co krátká slova nejslabšího jazyka a řetězí se.
 - Začátek slova slovo do třídy neřadí, stejně jako koncovka.
 - Pořadí tříd stoupne jen uvnitř psaných slov (kus → zbytek); mezi psanými slovy zůstává, co bylo.
+- [Pátá recenze](../pozorovani/recenze_2026-10-05_e.md) dvě věci z toho dokumentu oslabila. Pořadí tříd nad šev je po řezu slabší než u šesti jazyků z osmi, ne „čtvrtina nejslabšího“: přes všechna slova má rukopis 75 tisícin bitu a jazyky po stejném poškození 93 až 333 (P46). A test mince nedokládá, že slitá slova jsou dvě slova bez mezery: rukopis se zamíchanými slovy a zachovaným švem vyjde skoro stejně (P48). Verdikt se tím nemění.

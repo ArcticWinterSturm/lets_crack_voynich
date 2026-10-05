@@ -8,9 +8,10 @@ Pozor na slovo „nové“. Znamená „při rešerši jsme to nenašli“, ne �
 
 - **Náměty 1 až 9** mají stejné nadpisy a pořadí jako dřív: podle toho, jak silný a hotový námět je. Kde pozdější výsledek námět doplnil nebo oslabil, stojí u něj odstavec „Stav k 5. 10. 2026“. Žádný z devíti nepadl celý. Oslabené jsou 2, 3, 4, 5 a 7; námět 1 drží s jedním dluhem v měření; z námětů 8 a 9 se část přesunula do nových námětů 12 a 10 a samy jsou teď spíš oddíly než články; námět 6 drží.
 - **Náměty 10 až 15** jsou nové, z posledních tří dnů. Žádný neprošel rešerší a jen část prošla recenzí, takže jsou všechny slabší než první čtyři. Pořadí je zhruba podle toho, jak pevně stojí.
-- **Náměty 16 až 18** jsou z přepočtu z večera 5. 10. ([krajní korpusy](../pozorovani/krajni_korpusy.md)): jazyky vedené stejným poškozením jako rukopis, kontrola, kterou musí projít podoba textu, a pravítko pro podoby A a B. Recenzí neprošel žádný. Týž přepočet změnil náměty 2, 3, 7, 10 a 13; u každého je odstavec „Po přepočtu z 5. 10.“.
+- **Náměty 16 až 18** jsou z přepočtu z večera 5. 10. ([krajní korpusy](../pozorovani/krajni_korpusy.md)): jazyky vedené stejným poškozením jako rukopis, kontrola, kterou musí projít podoba textu, a pravítko pro podoby A a B. Od té doby je prošla [pátá recenze](../pozorovani/recenze_2026-10-05_e.md): námět 16 drží a je pevnější, 17 a 18 jsou slabší. Týž přepočet změnil náměty 2, 3, 7, 10 a 13; u každého je odstavec „Po přepočtu z 5. 10.“.
 - **Čtyři další kandidáti na námět jsou posouzení.** Námitka z praxe ručního šifrování je východiskem námětu 15. Nástroje (přepis nad skenem, galerie), šest čtenářů z roku 1450 a konec řádku samostatný článek nenesou a jsou s důvodem v oddílu [Co na článek není](#co-na-clanek-neni).
 - **Co se 5. 10. stáhlo nebo zeslabilo,** je sepsané zvlášť v oddílu [pod náměty](#co-se-5-10-2026-stahlo-nebo-zeslabilo), aby se o to žádný článek neopřel.
+- **Průchod z 6. 10.** zapracoval [pátou recenzi](../pozorovani/recenze_2026-10-05_e.md) a čtyři výsledky, které recenzí neprošly: [šest jazyků se švem](../pozorovani/sev_v_jazycich.md), [test periody po arších](../pozorovani/perioda_po_arsich.md), pořadí strojů podle rozlišujících měr a popisky. Změnily se náměty 1, 2, 3, 6, 7, 10, 11, 12, 13, 14, 16, 17 a 18 (u každého je to označené datem 6. 10. nebo pátou recenzí) a přibyly náměty 19 a 20. Článek teď nese šev v jazycích (19) a test, který nevidí to, kvůli čemu vznikl (20). Námět 16 je v hlavní větě pevnější. Námět 18 jako samostatné tvrzení padl a námět 17 se musí přejmenovat: jeho kontrola není text beze slov.
 
 ## 1. Mění konec slova začátek toho dalšího, nebo si jen vybírá slovo?
 
@@ -28,6 +29,12 @@ Pozor na slovo „nové“. Znamená „při rešerši jsme to nenašli“, ne �
 - **Konec před kresbou je konec jen napůl.** Slova na `-ly`, `-ry` tam stojí skoro jako na konci řádku, slova na `-m` ne (A32, A35; námět 11). „Slovo, za kterým nic nenásleduje“ tedy nejsou jedna věc.
 
 K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby strojů: šev vznikne sám jen u postupu, kde se podle předchozího konce mění samotný začátek slova; kotouč, který otáčí celá slova, ho nedá (0,012 bitu; [stroj se samosrovnáním](../pozorovani/stroj_samosrovnani.md), námět 15). Je to vlastnost modelu, ne měření rukopisu.
+
+**Stav k 6. 10. 2026.** Rozbor šesti jazyků, které mají šev stejně velký ([dokument](../pozorovani/sev_v_jazycich.md), C16; bez recenze), se námětu týká třikrát:
+
+- **Směr obecný test nerozhodne.** Tabulka uvnitř téhož jádra (D6) stojí na dělení slova na začátek a zbytek, které jde použít jen na rukopis. Test, který jde použít i na jazyky, dá v podobě B pro začátek dalšího slova +6,3 % a pro konec předchozího +2,8 %, s jiným čtením tvaru obráceně (+2,5 a +6,4 %); jazyky s hláskovým pravidlem mají 15 až 30 %. Odpověď „mění, nevybírá“ tedy platí uvnitř našeho dělení slova, ne obecně.
+- **Šev je mělký.** „Sahá za první znak“ (D18) platí, ale za prvním znakem nese 0,027 bitu, 11 % toho, co první znak; v šesti jazycích 0,11 až 0,32 bitu (52 až 144 %).
+- **Srovnání s jazyky, které tu chybělo, je zčásti hotové:** velština (mutace je v textu vidět, ale šev z 87 % nese pár krátkých slůvek a spouští ho slovo, ne znak), maltština, sardština, tagalog, amharština a ge'ez. Tabulka uvnitř téhož jádra na nich spočítaná není, protože naše dělení slova na ně použít nejde. Je z toho samostatný námět 19.
 
 **Co chybí.** Přepočet jen na jistých mezerách a bez prvních slov řádků (rešerše to žádá výslovně), a nově i na textu s rozdělenými slitými slovy. Projít blog Emmy May Smith. Stejná tabulka na jazycích s mutacemi a se sandhi (velština, bretonština, sanskrt) jako srovnání; zatím máme jen řečtinu. Míra „koncovka → další jádro“ měla nulu, která nedrží okraje řádku, a čísla rukopisu jsou podhodnocená (B 0,082, správně asi 0,112); přepočet je dluh z [třetí recenze](../pozorovani/recenze_2026-10-06.md#4-mira-koncovka-dalsi-jadro-ma-nulu-ktera-nedrzi-okraje-radku).
 
@@ -47,9 +54,11 @@ K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby str
 
 **Po přepočtu z 5. 10.** Námět je užší a v jádru pevnější. 83 textů (největší z každé jazykové skupiny, 20 000 slov) prošlo stejnou cestou měření jako rukopis ([krajní korpusy](../pozorovani/krajni_korpusy.md#ktera-tvrzeni-tohle-zadny-jazyk-nema-obstala), C14):
 
-- **„Žádný jazyk“ platí jen pro návaznost slov.** V rozsahu podoby B ji nemá žádný z 83 textů. Šev v rozsahu má šest (amharština, ge'ez, maltština, sardština, tagalog, velština), úzké rozpětí délky slov šest (amharština obojí) a podíl slov psaných jednou 27. Nadpis námětu („co žádný jazyk nemá najednou“) tedy sedí; věty typu „tak silný šev žádný jazyk nemá“ do článku nesmí.
+- **„Žádný jazyk“ platí jen pro návaznost slov.** V rozsahu podoby B ji nemá žádný z 83 textů. Šev v rozsahu má šest (amharština, ge'ez, maltština, sardština, tagalog, velština), úzké rozpětí délky slov šest (amharština obojí) a podíl slov psaných jednou 27. Nadpis námětu („co žádný jazyk nemá najednou“) tedy sedí; věty typu „tak silný šev žádný jazyk nemá“ do článku v téhle podobě nesmí; přesnější podoba je v odstavci „Stav k 6. 10.“ níž.
 - **Jazyk je rukopisu dál než obvyklý stroj:** 7 měr z 36 v rozsahu (medián; nejvíc 13), obvyklý stroj 10. Jazyk se zamíchanými slovy má 9, o dvě víc než jazyk sám.
-- **Meze:** jeden text na skupinu (zbylých asi 590 se nestihlo), 11 z 36 měr je šitých na znaky rukopisu a na latince říká málo, recenze neproběhla.
+- **Meze:** jeden text na skupinu (zbylých asi 590 se nestihlo), 11 z 36 měr je šitých na znaky rukopisu a na latince říká málo. [Pátá recenze](../pozorovani/recenze_2026-10-05_e.md) přepočet prošla; uložená čísla šesti textů jí vyšla do čtvrté číslice stejně.
+
+**Stav k 6. 10. 2026.** „Šev v rozsahu má šest textů“ platí jen jako počet. [Rozbor těch šesti](../pozorovani/sev_v_jazycich.md) (C16 až C18; bez recenze): amharštině a ge'ezu dělá šev i úzké rozpětí délky slov slabičné písmo (po přepisu do hlásek zbude 0,02 až 0,06 bitu), u velštiny, maltštiny, sardštiny a tagalogu ho nese pár krátkých slov a jde za ním celé další slovo. Šev velikosti rukopisu nesený posledním znakem nemá žádný z 83 textů. Článek tedy může říct víc než „každou vlastnost někdo má, kombinaci nikdo“: návaznost slov nemá obdobu vůbec a šev ji nemá ve své přesné podobě (mělký, rozložený přes slovník, přetržený na konci řádku). Šestice přitom není rukopisu blíž než jazyky bez švu (5 až 12 měr z 36, nejbližší text bez švu 13). Podrobně námět 19.
 
 **Co chybí.** Korpus má nerovné žánry a edice (verš proti próze, moderní přepisy). Tři vlastnosti [síta](../../EXPERIMENTY.md#sito-faktu) se dají měřit jen na Voynichových znacích. Síto bylo laděné tak, aby jím italština neprošla; chce to říct otevřeně a ukázat i jednotlivé míry, ne jen skóre. Rozsahy síta jsou z textu, jak je psán: po opatrném rozdělení slitých slov splní půlky podoby B jen 18 a 19 z 21 a posunou se míry slovníku a návaznosti slov (A19; [tabulky měr pro pět podob textu](../system/tabulky.md)). Srovnávací texty prošly sítem jen proti podobě, jak je psána; systémem měření jich prošlo 83 z asi 670 ([výsledky jazyků](../system/vysledky_jazyku.md)).
 
@@ -75,11 +84,11 @@ K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby str
 - **„Zbytek slova nepřidá nic“ je příliš silné.** Šev sahá na vysoký znak dalšího slova (D18) a míra „koncovka → další jádro“ je po opravě nuly vyšší, než jsme psali (B asi 0,112 místo 0,082; [třetí recenze](../pozorovani/recenze_2026-10-06.md#4-mira-koncovka-dalsi-jadro-ma-nulu-ktera-nedrzi-okraje-radku), přepočet je dluh).
 - **Že rozdělený rukopis má pořadí slabší než slabiky i slova,** platí jen pro opakované dvojice sousedů (C10 ⚠).
 
-**Po přepočtu z 5. 10.** K seznamu „čím se to nedá vysvětlit“ přibyla položka, která dřív chyběla nejvíc: písařovo slévání slov. Jazyky slepené zvykem rukopisu si návaznost udrží (71 % původní) a řez jim ji vrátí (94 %); po stejném poškození má jazyk 0,288 bitu a rozdělený rukopis 0,031 ([krajní korpusy](../pozorovani/krajni_korpusy.md#jazyky-stejnou-cestou), C12, C13; na třídách slov P46). Je to samostatný námět 16. Dvě opravy, které článek musí převzít: nejnižší návaznost mezi jazyky je v tom měření 0,012 (sanskrtský text ve verších), ne 0,020, a obě čísla jsou z různých výběrů a délek vzorku, takže žádné není pevné dno; a podíl slov psaných jednou není doklad „slovníku jako u jazyka“, v psaném textu ho mají i slova losovaná znak po znaku (A46, námět 17).
+**Po přepočtu z 5. 10. a po páté recenzi.** K seznamu „čím se to nedá vysvětlit“ přibyla položka, která dřív chyběla nejvíc: písařovo slévání slov. Žádný z 83 jazyků slepených zvykem rukopisu se do rozsahu návaznosti rukopisu nedostal, a [pátá recenze](../pozorovani/recenze_2026-10-05_e.md) to zpevnila pravidlem, které domněnka čeká: když se vždy slijí nejčastější pomocná slova, zůstane 0,11 až 0,37 bitu; když přesně dvojice s největší vazbou, nejníž 0,018, dvaapůlkrát nad rukopisem ([krajní korpusy](../pozorovani/krajni_korpusy.md#jazyky-stejnou-cestou), C12, C13). Je to samostatný námět 16. Tři opravy, které článek musí převzít. Nejnižší návaznost mezi jazyky je v tom měření 0,012 (sanskrtský text ve verších), ne 0,020, a obě čísla jsou z různých výběrů a délek vzorku, takže žádné není pevné dno. Podíl slov psaných jednou není doklad „slovníku jako u jazyka“, v psaném textu ho mají i slova losovaná znak po znaku (A46, námět 17). A výhrada ze 4. 10. se obrátila: číslo 0,033 po opatrném řezu z části vyrábí řez sám (text se znaky zamíchanými uvnitř slov má 0,022 až 0,027), takže se jako vlastnost rukopisu citovat nedá; nad kontrolami leží rukopis jen v podobě „na samostatná slova“ (0,022 proti nejvýš 0,008). Námět tím neslábne, spíš naopak: mezi celými psanými slovy vazba není v žádné podobě textu.
 
 **Co by bylo nové.** Vylučovací část: kontroly na seznamech, na nestálém pravopisu, na víc zápisech slova a na rodině písem. A test, že celou vazbu sousedů unese poslední znak a první znak (s výhradou výš).
 
-**Co chybí.** Síto písem s více tvary neprošlo recenzí a volí tvary jen kostkou. Kalibrace na textech psaných lidmi jako nesmysl je na krátkých vzorcích. Vylučovací pokusy se skutečnými texty (seznamy, víc zápisů, vzácná slova, kostry) běžely jen proti textu, jak je psán; proti rozdělenému rukopisu, kde je laťka 0,033 a ne 0,005, se neopakovaly (kromě slepení a řezu jazyků, námět 16).
+**Co chybí.** Síto písem s více tvary neprošlo recenzí a volí tvary jen kostkou. Kalibrace na textech psaných lidmi jako nesmysl je na krátkých vzorcích. Vylučovací pokusy se skutečnými texty (seznamy, víc zápisů, vzácná slova, kostry) běžely jen proti textu, jak je psán; proti rozdělenému rukopisu se neopakovaly (kromě slepení a řezu jazyků, námět 16).
 
 ## 4. Zkratka „začátek slova + třída konce“ jako test, ne jako domněnka
 
@@ -143,7 +152,7 @@ Konec řádku sám článek nenese: jádro (`-m` na konci řádku) je publikovan
 - **Obliba archu drží i po rozdělení slitých slov** (A19).
 - **Podezření na klíč je vyřešené pro klíč nad celou stranou obliby nebo celým archem; malý klíč test nevidí.** Po řezu si dvě až pět podobných koncovek (`al`, `am`, `ar`…) vymění strany obliby. Vypadalo to jako možný malý klíč; nový test říká, že je to obliba slov: koncovka drží svou společnost stejně jako text se zasazenou oblibou ([dokument](../pozorovani/koncovky_strany_obliby.md), H17). Jak pevně to stojí, se liší po rukou: u ruky 3 sedí rukopis na zasazenou oblibu přesně; u ruky 2 je výměna rozdíl mezi lázněmi a herbářem, což je odhad; u ruky 1 je slov málo a výsledek je jen slabý. Věta „klíč zasazený na jediné stránce z dvanácti by byl vidět“ byla špatně: síla se měřila proti nule z textu bez klíče, kdežto rukopis se měří proti nule ze sebe sama. Měřeno stejně jako rukopis je klíč vidět od třetiny stránek jedné strany (ruka 3) a od poloviny (ruka 2); klíč na celé straně nebo celém archu vidět je ([čtvrtá recenze](../pozorovani/recenze_2026-10-06_b.md)). U dvojic s `am` nemůže být prohozeno víc než 6 % textu. Test nevidí ani klíč, po kterém se šev teprve píše, klíč, který by měnil i místo slova v řádku, a dvojici `aiin`/`ain`.
 
-Jedna nová výhrada: stránky bylin mají třetinu řádků přerušenou kresbou a tím na slovo víc začátků a konců psaní než souvislý text (A35, námět 11). Míry citlivé na okraje se proto mezi oddíly liší už jen kvůli tomu, a článek o archu by měl ukázat, že jeho výsledek tímhle není.
+Jedna nová výhrada: stránky bylin mají třetinu řádků přerušenou kresbou a tím na slovo víc začátků a konců psaní než souvislý text (A35, námět 11). Míry citlivé na okraje se proto mezi oddíly liší už jen kvůli tomu, a článek o archu by měl ukázat, že jeho výsledek tímhle není. Od 5. 10. je k tomu jedno měření: šev a délka slova se mezi podobami A a B liší i na herbáři obou, tedy při stejném rozvržení, kdežto `qok` po `-y` a koncovka → další jádro jdou za oddílem (A48 po páté recenzi). Obliba koncovek po arších takhle přeměřená není. Test periody skládaný od začátku archu (E24) k archu jako jednotce nic nepřidal: na rukopisu nic, ale bez síly (námět 20).
 
 **Co chybí.** Přepočítat druhou složku jejich způsobem a vysvětlit rozdíl. Sehnat Timmovu recenzi jejich článku. V `scripts/ending_swap.py` měřit sílu testu stejně jako rukopis (nula z téhož textu) a přidat zkoušku po stránkách; recenze přepočítala jen část skriptu (tři dvojice, ruka 3 bez kreseb a ruka 2, opatrný řez).
 
@@ -159,8 +168,8 @@ Jedna nová výhrada: stránky bylin mají třetinu řádků přerušenou kresbo
 
 - **`-am` na konci řádku jde i za oddílem.** U ruky 2 končí na `am` 6,0 % řádků v lázních a 21,7 % v herbáři a na rozkládacích listech (A34). To je rozpětí stejného řádu jako mezi rukama v H11 (6 až 21 %), i když ty dvě míry nejsou počítané stejně.
 - **Ruka a oddíl se v měření pletou.** První půlka podoby B je hlavně ruka 2, druhá hlavně ruka 3; jedna proti rozsahu druhé má jen 21 až 28 měr z 36 (námět 13). Kolik z toho je ruka a kolik oddíl, rozdělené není.
-- **Kresba rozdíl mezi A a B nedělá.** Po přepočtu z 5. 10.: napsaly jsme, že část rozdílu může být jen to, že stránky bylin mají na slovo víc začátků a konců psaní. Na vzorcích stejné délky (3 358 slov) se řádky A s kresbou a bez kresby liší víc než A bez kresby od souvislého B jen v 5 mírách z 38; šev (0,149 proti 0,246 bitu), délka slova (3,76 proti 4,42) a `qok` po `-y` (29 proti 70 %) se liší i na souvislém textu (A48). Měřily se podoby, ne ruce; vzorky jsou krátké.
-- **A a B mají pravítko.** 24 a 25 měr z 36, tolik co dvě díla v téže řeči (C15; námět 18).
+- **Šev a délku slova kresba nedělá; dvě další míry jdou za oddílem.** Napsaly jsme, že část rozdílu může být jen to, že stránky bylin mají na slovo víc začátků a konců psaní. Na herbáři obou podob (po 3 406 slovech) se šev (0,147 proti 0,217 bitu) a délka slova (3,76 proti 4,21) liší dál. `qok` po `-y` (29 proti 35 %; 70 % mají lázně a recepty) a koncovka → další jádro jsou rozdíl oddílů, ne podob (A48 po [páté recenzi](../pozorovani/recenze_2026-10-05_e.md)). To sedí k prvním dvěma bodům výš: oddíl je vedle ruky druhá věc, která rozhoduje. Měřily se podoby, ne ruce; herbář B je malý vzorek.
+- **A a B mají pravítko, ale hrubé.** 24 a 25 měr z 36, uprostřed pásma dvou děl v téže řeči (14 až 31); stejně vyjde hebrejština proti arabštině (23 a 25). Ruce 1 a 2 proti sobě mají 18 a 21, ruce 2 a 3 proti sobě 27 a 28: číslo „A proti B“ zvedá ruka 3, což k nadpisu námětu sedí (C15; námět 18).
 
 Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku vyhýbají u všech (A33) a začátek za kresbou je vidět u všech tří: u ruky 1 stejně silně jako začátek řádku, u rukou 2 a 3 o něco slaběji (A35; ruka 3 tam má jen 23 slov).
 
@@ -210,7 +219,8 @@ Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku 
 - **Slova psaná jednou, rozpracováno.** Tvrzení ze 4. 10., že to nejsou překlepy a že jsou to hlavně slitá slova, druhá recenze zeslabila: kontrola překlepů byla z konstrukce jednoznaková a rovnoměrná ([zápis](../../EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky), A20 ⚠). Jisté je, že se ta slova hromadí na okrajích řádku a po sobě. Rozbor z 5. 10. odpoledne (otázka RemoteFox; [dokument](../pozorovani/slova_jednou.md), A36 až A44) je hotový, ale jeho hlavní věta („podíl slov psaných jednou dělá hlavně psaní mezer“) [čtvrtou recenzí](../pozorovani/recenze_2026-10-06_b.md) neprošla. Co stojí: v psaném textu nesedí 83 % slov psaných jednou do vzorce jednoho slova (2 696 z 3 262); konečná sada 574 dílů se slepováním dá v psaném textu 70 až 80 % slov jednou (rukopis 66 %), takže ten podíl nevylučuje stroj, který psaná slova skládá z dílů; seznam celých psaných slov dá 0 % a proti němu důvod platí dál; na skenech je 23 ze 30 dlouhých slov psaných jednou napsáno bez mezery (z dvojic běžných sousedů 1 ze 30), přepis tedy čte stránku věrně. Co nestojí: rozdělení až do konce není podoba textu, proti které se dá měřit. Podíl po něm (44,8 %) dá i text se zamíchanými znaky (43,6 %), a obdobný řez srazí podíl i v textech jazyků (z 56,8 na 41,0 %; A45). Kolik z podílu dělá psaní mezer, tedy rozhodnuté není. Že „slovo jde složit z běžných slov“, samo nic neříká: platí to i pro 94 % běžných slov. Čtyři výklady dopadly takhle: chybějící mezera napůl (kusy uvnitř na sebe navazují jinak než slova přes mezeru), jméno, které písař nedělil, ve třech předpovědích ze čtyř ne, z toho ve dvou jen slabě (čtvrtá, místo na začátku odstavce a v popiscích, vyšla silně), věrohodné písařské chyby nevyrobí víc než polovinu těch slov jednou, která sedí do vzorce, okraj psaní nese málo slov. Co chybí: kontrola řezu na textu, kde žádné slovo jednou z mezer nevzniklo, přes všechny srovnávací texty (recenze ji udělala na 14 z nich a s hrubým vzorcem slabiky); u každého stroje říct, jestli slova skládá z dílů, nebo bere celá; uložit všech 60 výřezů ze skenů s verdikty (uloženo je 9); zasazené texty mají po jednom až dvou bězích.
 - **Desetina slov mimo vzorec** (`odaiin`, `choky`, `cheky`): kontroly řezu o ní neříkají nic (A18).
 - **Řez je sám hypotéza.** Kusy jsou naučené na rukopisu, řez vzadu (`ched` + `ar`) je nejistější než vpředu, a každé číslo platí „pro tenhle řez“. Text, na kterém se řez kontroloval, je lehčí než rukopis (7 % slov mimo vzorec proti 25 až 31 %; A18). Krajní podoby jsou od 5. 10. změřené a žádná z nich řez nepotvrdila ani nevyvrátila: rozdělení do konce a mezery nalezené znovu do měření neprošly (námět 17).
-- **Po přepočtu z 5. 10.** ([krajní korpusy](../pozorovani/krajni_korpusy.md)) Stroje jsou změřené v podobách, které kontrolu mají: kotouče M7 mají 11 % slov jednou, list S1 27 až 39 %, rukopis 54 až 66 %; v rozsahu je 1 / 2 / 1 / 0 / 4 strojů ze 73. Když se text stroje slepí zvykem rukopisu, překročí rukopis všech 73, i kontrola ze zamíchaných písmen (z 3,0 na 76,6 %). Článek tedy může říct jen užší větu: podíl nevylučuje stroj, který slova skládá z dílů, a jakmile se slévání připustí, neříká nic; proti seznamům celých slov platí. K nadpisu námětu přibyly dvě věci. Písařovy mezery nejsou sekání na stejně dlouhé kusy (model bez znalosti písma najde 85 % mezer a 68 % jeho hranic jsou mezery; sekaný jazyk 55 a 30 %), ale stejně dobře se najdou mezery ve slovech losovaných znak po znaku (96 až 98 % a 58 až 64 %): ukazuje to tuhý tvar slova, ne slova jazyka (A47). A slévání samo jazyk rukopisu nepřiblíží (námět 16).
+- **Po přepočtu z 5. 10.** ([krajní korpusy](../pozorovani/krajni_korpusy.md)) Stroje jsou změřené v podobách, které kontrolu mají: kotouče M7 mají 11 % slov jednou, list S1 27 až 39 %, rukopis 54 až 66 %; v rozsahu je 1 / 2 / 1 / 0 / 4 strojů ze 73. Když se text stroje slepí zvykem rukopisu, překročí rukopis všech 73, i kontrola ze zamíchaných písmen (z 3,0 na 76,6 %). Článek tedy může říct jen užší větu: podíl nevylučuje stroj, který slova skládá z dílů, a jakmile se slévání připustí, neříká nic; proti seznamům celých slov platí. K nadpisu námětu přibyly dvě věci. Písařovy mezery nejsou sekání na stejně dlouhé kusy (model bez znalosti písma najde 85 % mezer a 68 % jeho hranic jsou mezery; sekaný jazyk 55 a 30 %), ale stejně dobře se najdou mezery ve slovech losovaných znak po znaku (96 až 98 % a 58 až 64 %): jazyk to tedy nedokládá (A47). Jestli na to stačí tuhý tvar slova, nebo slovník rukopisu bez pořadí, rozhodnuté není: 84 % slov toho řetězu jsou skutečná slova rukopisu (pátá recenze, odvozeno čtením). A slévání samo jazyk rukopisu nepřiblíží (námět 16).
+- **Stav k 6. 10.: test mince nedokládá, že slitá slova jsou slitá.** Druhý bod nahoře („je to zvyk, ne chyba“) stojí na tom, který kus se lepí jak často, a na nejistých mezerách přepisu (A17). Test, který k tomu měl přidat kontrolu (táž dvojice kus + slovo stojí jednou slitě a jindy zvlášť skoro jako při hodu mincí; P48), ji nepřidal: rukopis se zamíchanými slovy a zachovaným švem dá skoro totéž (28 až 31 % dvojic jednou cestou proti 25 %; rozptyl 2,2 až 2,6 proti 2,05). Test odliší rukopis od dlouhých slov jazyka (75 až 97 %), ne dvě slova bez mezery od jednoho slova s volně se pojícím začátkem ([pátá recenze](../pozorovani/recenze_2026-10-05_e.md)). Článek to musí říct jako otevřené. A návaznost 0,033 po řezu se mezi tím, „co bylo věcí mezer“, citovat nedá: z části ji vyrábí řez sám (C13).
 - **Rešerše** a blogy Emmy May Smith a Marca Ponziho.
 
 ## 11. Začíná se znovu za každou kresbou: jednotkou je kus psaní
@@ -221,7 +231,7 @@ Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku 
 - **Konec je konec jen napůl.** Slova na `-ly`, `-ry` stojí před kresbou skoro jako na konci řádku (5,2 proti 6,8 %), slova na `-m` ne (2,9 proti 15,6 %). Sedí to s tím, že `-ly`, `-ry` stojí i na konci odstavce, kdežto `-m` hlavně u pravého okraje (A32).
 - **Slova psaná jednou** jsou za kresbou častější než uvnitř (18,7 proti 10,5 %), stejně jako na začátku řádku (18,7 %).
 
-Zvláštnost začátku tedy není věc levého okraje stránky. Jestli patří každému místu, kde se začíná psát, nebo levému okraji sloupce textu vpravo od kresby, měření neříká: 718 ze 751 slov za kresbou stojí v řádku, jehož soused nad ním nebo pod ním je přerušený také, takže text vpravo od kresby má skoro vždy vlastní levý okraj přes několik řádků. Otázku položil RemoteFox: nekazí stránky s kresbami statistiku?
+Zvláštnost začátku tedy není věc levého okraje stránky. Každému místu, kde se začíná psát, ale nepatří (6. 10.): popisky stojí samy a chovají se jako slova uvnitř řádku. Po sejmutí jednoho znaku zbyde běžné slovo u 7,9 % popisků, u 7,3 % slov uvnitř řádku a u 33,1 % prvních slov řádku (I34, bez recenze). Jde tedy o začátek delšího kusu textu. Jestli za kresbou patří začátku psaní, nebo levému okraji sloupce textu vpravo od kresby, měření neříká: 718 ze 751 slov za kresbou stojí v řádku, jehož soused nad ním nebo pod ním je přerušený také, takže text vpravo od kresby má skoro vždy vlastní levý okraj přes několik řádků. Otázku položil RemoteFox: nekazí stránky s kresbami statistiku?
 
 **Co je známé.** Že řádek je jednotka (Currier, Vogt 2012) a že vazba přes konec řádku mizí (Rozanova a Temerev 2026). `-m` na konci řádku a `s-` na začátku (Bowern a Lindemann 2021). Jestli někdo měřil začátek za kresbou, nevíme.
 
@@ -246,6 +256,7 @@ K článku patří jako oddíly začátek a konec řádku z námětu 5.
 - **I na jedné stránce.** `oky` na f99r a `okeody` na f102v1 stojí u dvou různých kořenů, `daldy` a `dal` na f75v u dvou různých žen.
 - **Pravidlo mezi stránkami se nenašlo.** Kdyby zodiak nesl na každé stránce tentýž seznam věcí pod klíčem, který mění koncovku, test by to viděl s odchylkou +49 až +61; rukopis má +0,9. Jedna záměna začátku, koncovky nebo vysokého znaku mezi stránkami nevysvětlí nic ([dokument](../pozorovani/popisky_klic.md), [zápis](../../EXPERIMENTY.md#jsou-popisky-jmena-veci-zapsana-klicem-podle-stranky), I29 ⚠).
 - **Popisek se opakuje hlavně uvnitř své stránky** (35krát proti 18 při rozdání). Sdílené popisky jsou běžná slova textu (typicky 14 výskytů), popisky z jediné stránky v textu většinou nejsou; mezi třemi čteními to nerozhoduje, protože slovo, které je popiskem na víc stránkách, je časté už z výběru.
+- **První znak popisku není znak navíc před běžným slovem** (6. 10., sázka RemoteFox; I34, bez recenze). Po sejmutí jednoho znaku zbyde běžné slovo u 7,9 % popisků, u 7,3 % slov uvnitř řádku a u 33,1 % prvních slov řádku; po sejmutí dvou u 19,1 % popisků a u 24,4 % slov psaných jednou. Čtení „klíč je první znak a zbytek je běžné slovo“ tím neprošlo. Jestli je první znak klíčem ke zbytku slova, které běžné není, zkoušeno není, a zkouška „stejný zbytek pod různým znakem na jedné stránce“ (0 z 82) neměla sílu.
 
 Tři čtení (obecná slova, klíč podle stránky, žádný obsah) jsou rozepsaná ve [Vlastnostech šifry](../../SIFRA.md#popisky). Podezření na klíč podle stránky je námět RemoteFox.
 
@@ -289,7 +300,9 @@ K tomu chyba v měření, kterou našla táž recenze: rukopis se četl se slou�
 - **Vnitřky strojů O, P a W** recenzí neprošly.
 - **Srovnávací texty** touhle cestou do večera 5. 10. neprošly; od přepočtu jich prošlo 83 z asi 670 (jeden na skupinu) a šest dvojic dalo pravítko (námět 18).
 
-**Po přepočtu z 5. 10.** Ani třetí čtení nebylo úplné: chyběla čtvrtá reference, text beze slov. Slova losovaná znak po znaku podle dvou předchozích znaků rukopisu mají v rozsahu 19 až 23 měr z 36, tolik co jiná část rukopisu a víc než každý stroj kromě návodu pro písaře. Rukopis od čtyř takových textů odliší 11 / 11 / 14 / 16 / 14 měr podle podoby textu (A46). Škála sama tedy nepozná text bez obsahu a bez pořadí; větu „návod je tak blízko jako jiná část rukopisu“ je potřeba číst s tím. Úplná škála je teď: vzorek téhož textu 36 (v nové podobě 34), jiná část rukopisu 21 až 28, jazyk A 17 až 24, slova z řetězu znaků 19 až 23, skutečný jazyk 7. Podob textu je pět. Podrobně námět 17.
+**Po přepočtu z 5. 10. a po páté recenzi.** Ani třetí čtení nebylo úplné: chyběla čtvrtá reference, text bez pořadí. Slova losovaná znak po znaku podle dvou předchozích znaků rukopisu mají v rozsahu 17 až 23 měr z 36, tolik co jiná část rukopisu a víc než každý stroj kromě návodu pro písaře. Psaly jsme o nich jako o textu beze slov; není: 84 % jeho slov jsou skutečná slova rukopisu (A46). Rukopis od čtyř takových kontrol odliší 12 / 13 / 15 / 17 / 14 měr podle podoby textu, přísně počítáno 9 / 10 / 12 / 14 / 12. Škála sama tedy nepozná text bez obsahu a bez pořadí; větu „návod je tak blízko jako jiná část rukopisu“ je potřeba číst s tím. Úplná škála je teď: vzorek téhož textu 36 (v nové podobě 34), jiná část rukopisu 21 až 28, jazyk A 17 až 24, slova z řetězu znaků 17 až 23, skutečný jazyk 7. Podob textu je pět. Podrobně námět 17.
+
+**Stav k 6. 10. 2026: čtvrté čtení.** [Stroje seřazené jen podle měr, které rukopis od těch kontrol odliší](../../EXPERIMENTY.md#ktere-stroje-jsou-rukopisu-blizko-kdyz-se-pocitaji-jen-miry-ktere-ho-odlisi-od-nesmyslu): návod pro písaře 69 %, šifra M6 C 29 %, kontrola ze zamíchaných písmen 28 %, Naibbe 12 až 19 %, S5a 14 %, M7 A 11 %, S1 8 %; jazyky z devíti měr žádnou. Věta „nejlepší šifry nad skutečným textem mají 16 až 20, tolik co jazyk A“ tedy o blízkosti neříká nic: tytéž šifry jsou na rozlišujících mírách pod nesmyslem ze zamíchaných písmen. Článek o počtu měr má tím čtvrtý díl a jasnější pointu: počet se nedá číst bez referencí, a nejdůležitější reference je text, který nemá to, co se hledá. Meze: dvě semínka na kontrolu, kontrola není čistý text beze slov, rozlišující míry jsou z velké části vázané na znaky rukopisu; recenze neproběhla.
 
 ## 14. Co chytily recenze čerstvýma očima
 
@@ -300,7 +313,7 @@ K tomu chyba v měření, kterou našla táž recenze: rukopis se četl se slou�
 - **Vlastnost nuly vydávaná za vlastnost rukopisu.** „Popisky se sdílejí míň než náhodou“ (377 proti 433) dělala nula; skutečný fakt je opačného druhu ([první recenze](../pozorovani/recenze_2026-10-05_a.md)).
 - **Pravidlo měřené na tom, podle čeho se vybíralo.** „15,7 % zásahů na konci řádku proti 3,5 % planých“ měřilo jen to, že konce `m`, `ly`, `ry` jsou na konci řádku častější; slovo s takovým koncem je „opravitelné“ skoro stejně často kdekoli (u `m` 48 % na posledním místě, 56 % na předposledním, 42 % uvnitř).
 - **Stroj, kterému se připsalo, co nemá.** „S1 splní šev“: má 0,105 bitu proti 0,24 až 0,26, a to s tabulkou švu opsanou z rukopisu ([třetí recenze](../pozorovani/recenze_2026-10-06.md)).
-- **Test slepý tím, jak se pouštěl.** Psali jsme, že test periody mřížku měněnou po arších „nevidí“. Vidět ji nemohl: skládal přes celý text jednou velikostí a velikosti 9 a 25 nezkoušel. Skládaný od začátku archu ji u stroje S1 vidí (10,5 až 33; zamíchaný text nejvýš 2,6). Na rukopisu takhle neběžel.
+- **Test slepý tím, jak se pouštěl.** Psali jsme, že test periody mřížku měněnou po arších „nevidí“. Vidět ji nemohl: skládal přes celý text jednou velikostí a velikosti 9 a 25 nezkoušel. Skládaný od začátku archu ji u stroje S1 vidí (10,5 až 33; zamíchaný text nejvýš 2,6). Na rukopisu takhle běžel až 5. 10. a nic nenašel; v rozložení rukopisu ale nevidí ani zasazenou mřížku (námět 20).
 - **Kruh.** Všechno, v čem S1 sedí kromě pořadí, je do něj vloženo tabulkami z rukopisu; týž stroj nad zamíchanými slovy vstupu má stejně měr v rozsahu.
 - **Nula, která nedrží, co je známé.** Míra „koncovka → další jádro“ se měřila proti zamíchání, které nedrží okraje řádku; rukopis byl podhodnocen asi o 0,03 bitu.
 - **Slabá kontrola.** „Slova psaná jednou nejsou překlepy“ stálo na zasazených překlepech, které byly z konstrukce jednoznakové a rovnoměrné (A20 ⚠).
@@ -315,6 +328,19 @@ Co chytila čtvrtá recenze. Jevy nechala stát všechny čtyři; padla čísla 
 - **Zásoba, která nejsou slova.** „Konečná zásoba 574 kusů dá tolik slov jednou co rukopis, takže důvod proti seznamům padá“: kusy jsou díly slov (`che` stojí slepené v 97 % výskytů), seznam celých psaných slov dá 0 % (A37).
 - **Závěr širší než měření.** „Není to značka psaná do sloupce“: text vpravo od kresby má vlastní levý okraj přes několik řádků v 718 ze 751 případů (námět 11).
 
+Co chytila [pátá recenze](../pozorovani/recenze_2026-10-05_e.md) nad přepočtem z večera 5. 10. a nad gramatikou po řezu (13 nálezů). Hlavní závěr, že slévání nedělá z jazyka rukopis, nechala stát a zpevnila vlastním pokusem; padly věty kolem:
+
+- **Test bez nuly pro to, co dá náhoda.** Test mince měl doložit, že slitá slova jsou dvě slova bez mezery. Dvojice „psané zvlášť“ ale z větší části vznikají náhodným setkáním dvou častých slov: rukopis se zamíchanými slovy a zachovaným švem dá 28 až 31 % dvojic jednou cestou, skutečný text 25 % (P48).
+- **Hlavní číslo vybrané ze dvou sloupců téhož výpisu.** „Pořadí tříd je čtvrtina nejslabšího jazyka“ (93 proti 380) platí jen mezi častými slovy, kde rukopis měří přes polovinu textu a jazyk 2 až 25 %. Sloupec vedle, přes všechna slova, dává 75 proti 93 až 333 a dva jazyky pod rukopisem (P46).
+- **Kontrola, která v datech byla a nikdo ji nečetl.** Návaznost 0,031 bitu po opatrném řezu jsme četly jako vazbu kusu na slovo. Text se znaky zamíchanými uvnitř slov má po tomtéž řezu 0,022 až 0,027; to číslo leželo v uložených výsledcích (C13).
+- **Stejné číslo, jiná věc.** „Šev v rozsahu rukopisu má šest jazyků“ sedělo, ale u dvou ho dělá slabičné písmo a u čtyř ho nese slovo, ne znak. Oprava z 5. 10. („šev není bez obdoby“) šla dál, než čísla dovolují (C14; námět 19).
+- **Pravítko ze šesti dvojic.** S devatenácti dalšími se pásma překryla: hebrejština proti arabštině vyjde jako A proti B (C15; námět 18).
+- **Vzorek, který srovnával tři věci najednou.** „A proti B při stejném rozvržení“ bralo B z lázní a receptů a A z herbáře; dvě ze tří uváděných měr jsou rozdíl oddílů (A48).
+- **Kontrola, která nebyla tím, čím se jmenovala.** „Text beze slov“ z řetězu znaků píše z 84 % skutečná slova rukopisu (A46; námět 17).
+- **Číslo, které nese víc, než znamená.** „Návaznost klesne jen na 71 % a řez ji vrátí na 94 %“: první dělá hlavně losování při slévání, druhé platí jen pro slévání losem. Z přehledů jsou obě pryč (C12, C13).
+
+Dvě věci recenze potvrdila bez nálezu: deset náhodně vybraných uložených běhů strojů vyšlo do čísla stejně, a osm běhů, kde se nová funkce lišila od starého počtu, je zaokrouhlení tabulky. A jednu slabou kontrolu nechytila recenze, ale RemoteFox: zkouška „stejný zbytek pod různým znakem na jedné stránce, 0 z 82“ u popisků kladně vyjít nemohla, protože žádný zbytek se na své stránce neopakuje (I34).
+
 Dvě věci k tomu: jeden nález šel opačným směrem (zarovnání v zodiaku má větší sílu, než dokument psal). A ne všechno chytila recenze. Že `m` na konci řádku stojí místo `r` nebo `l`, jsme napsali 5. 10. jako výsledek testu, který po první recenzi chyběl, a stáhli do dne, když test po jednotlivých kmenech ukázal, že rovnost vah je součet dvou opačných posunů ([dokument](../pozorovani/konec_radku_m.md), A30 ⚠).
 
 Dřívější recenze dopadly stejně: [tři recenze noční práce](../../EXPERIMENTY.md#tri-recenze-nocni-prace), [pátá recenze](../../EXPERIMENTY.md#pata-recenze-hesla-ve-zkratce-strom-zodiak-nazvy).
@@ -328,7 +354,7 @@ Dřívější recenze dopadly stejně: [tři recenze noční práce](../../EXPER
 - **Recenzent je týž model jako autor.** U šesti čtenářů z roku 1450 to píšeme výslovně (I30); u recenzí neumíme říct, co všichni přehlédnou stejně.
 - **Ani recenze nedala poslední slovo.** Její „strop kolem 26 pro jiný kus téhož rukopisu“ jsme přečetli jako šum vzorku; že jde o dvě různé části rukopisu, ukázalo až dělení po stránkách střídavě (námět 13). Kolik nálezů bylo planých, spočítané není.
 - **Recenze celé běhy neopakovaly.** Podezření ověřovaly malými výpočty do pár minut a každá má oddíl „Co jsem neprověřila“.
-- **Bez recenze zůstává:** vnitřky strojů O, P a W a dlužné testy T1 až T7 a obě kola stroje se samosrovnáním. Čtvrtá recenze prošla koncovky měnící strany obliby, začátek za kresbou (A35) a konec řádku po kmenech; výpočtem neprověřila slova na `-ly` a `-ry`, ruku 1 na konci řádku, opravené pravidlo konce řádku, zkoušku po arších u koncovek a oddíly o švu, místech a okrajích u slov psaných jednou.
+- **Bez recenze zůstává:** vnitřky strojů O, P a W a dlužné testy T1 až T7, obě kola stroje se samosrovnáním, a čtyři výsledky z 5. a 6. 10.: šest jazyků se švem, test periody po arších, pořadí strojů podle rozlišujících měr a popisky. Pátá recenze neprověřila model mezer, vyloučení šifer v nové podobě ani úzkou délku slova u šesti jazyků. Čtvrtá recenze prošla koncovky měnící strany obliby, začátek za kresbou (A35) a konec řádku po kmenech; výpočtem neprověřila slova na `-ly` a `-ry`, ruku 1 na konci řádku, opravené pravidlo konce řádku, zkoušku po arších u koncovek a oddíly o švu, místech a okrajích u slov psaných jednou.
 - **Není to pokus, je to záznam.** Žádná zasazená chyba, na které by se změřilo, kolik jich recenze najde.
 
 S námětem 13 se překrývá; dá se napsat jako jeden metodický článek o dvou oddílech.
@@ -375,23 +401,27 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 **Co jsme viděli.** Domněnka RemoteFox: mezery jsou nejméně spolehlivá věc v přepisu, písař krátká slova slévá s dalším, a srovnání s jazyky proto může kazit jen tohle. Kdyby to tak bylo, jazyk, kterému se slova slijí stejným zvykem, začne vypadat jako rukopis. Zkoušeno dvakrát, pokaždé s kontrolou, a nepotvrdilo se.
 
 - **V systému měření** ([krajní korpusy](../pozorovani/krajni_korpusy.md#jazyky-stejnou-cestou), C12, C13): 83 textů, největší z každé jazykové skupiny, prvních 20 000 slov, ve třech podobách. Jak jsou psané, mají v rozsahu podoby B 7 měr z 36 (medián); slepené (vynecháno 16 % mezer, rukopis 17 %) 4; slepené a zase rozdělené 2 (70 textů latinkou). Jiná část rukopisu má 21 až 28.
-- **Návaznost slov** slepením klesne z 0,302 na 0,206 bitu (71 %) a řez ji vrátí na 0,288 (94 %), i když vrátí jen 58 % vynechaných mezer. Rukopis má 0,005 a po opatrném řezu 0,031. Do rozsahu rukopisu se nedostal žádný z 83 slepených textů; po řezu jeden ze 70, sanskrtský text ve verších, který má málo už neslepený (0,012).
+- **Návaznost slov** jazyku zůstane. Do rozsahu rukopisu (nejvýš 0,007 bitu) se nedostal žádný z 83 slepených textů. Nejblíž je sanskrtský text ve verších, který má málo už neslepený (0,012, slepený 0,008, jedno semínko); druhý nejnižší slepený má 0,031.
+- **Pravidlo, které domněnka čeká** ([pátá recenze](../pozorovani/recenze_2026-10-05_e.md), šest textů v latince): když se nejčastější pomocná slova slijí s dalším slovem vždy (16 až 18 % mezer), zůstane návaznost na 0,106 až 0,370 bitu, tedy 85 až 100 % původní. Když se slijí přesně ty dvojice, které nesou nejvíc vazby (přes tisíc různých dvojic, 22 % mezer), vyjde nejníž 0,018 a 0,021, dvaapůlkrát až třikrát nad horní mezí rukopisu; latina jde z 0,437 přes 0,370 na 0,098.
+- **Přirozený pokus:** hebrejština, arabština a syrština lepí předložky, spojku a člen k dalšímu slovu pravopisem a mají 0,274, 0,163 a 0,575 bitu.
 - **Slepení jazyk od rukopisu vzdaluje:** slovník naroste (2 303 → 3 304 různých slov v 9 000), rozptyl délky slova taky (2,47 → 2,72; rukopis 1,58), šev se nezmění (0,077 → 0,067; rukopis 0,245).
-- **První kontrola:** tentýž jazyk se zamíchanými slovy má po slepení a řezu návaznost 0,002 bitu. Řez tedy v textu bez pořadí návaznost nevyrábí.
+- **První kontrola:** tentýž jazyk se zamíchanými slovy má po slepení 0,000 bitu, u všech šesti textů i u pravidel recenze. Slepení návaznost nevyrábí. O řezu rukopisu to neplatí: ten ji z části vyrábí sám (text se znaky zamíchanými uvnitř slov má po opatrném řezu 0,022 až 0,027 bitu; C13).
 - **Druhá kontrola:** jiné pravidlo slepování (podle pořadí častých krátkých slov) dá stejné mediány. A slepený a rozdělený jazyk má v rozsahu neslepeného sebe 22 až 31 měr z 36, takže ta cesta pokazí pět až čtrnáct měr i tam, kde odpověď známe.
-- **Na třídách slov** ([gramatika po řezu](../gramatika/po_rezu.md), P46): pořadí tříd nad šev je v podobě B po opatrném řezu 93 tisícin bitu; osm jazyků slitých a rozříznutých se stejnou chybovostí má 380 až 703.
+- **Na třídách slov** ([gramatika po řezu](../gramatika/po_rezu.md), P46) platí slabší věta, než jsme psaly: pořadí tříd nad šev je po řezu slabší než u šesti jazyků z osmi. Mezi častými slovy má rukopis 93 tisícin bitu proti 380 až 703, přes všechna slova 75 proti 93 až 333; hebrejština a arabština rozříznuté pravidlem mají přes všechna slova 41 a 72, míň než rukopis.
+
+**Stav k 6. 10. 2026.** Po páté recenzi je hlavní věta námětu pevnější a článek nese líp než dřív. Z textu vypadla dvě čísla („klesne na 71 %“, „řez vrátí 94 %“; proč, je v seznamu staženého pod náměty) a věta o třídách slov je slabší.
 
 **Co je známé.** Že se mezery dají předpovědět z okolních znaků a že nejistá mezera se chová napůl jako vnitřek slova (Rozanova a Temerev 2026). Jestli někdo vedl srovnávací texty stejným poškozením, jako má rukopis, jsme nehledali.
 
-**Co by bylo nové.** Možná postup: nesrovnávat rukopis s čistým jazykem, ale s jazykem, kterému se udělalo totéž, co se rukopisu podezírá, že se mu stalo, a s jazykem bez pořadí vedeným toutéž cestou. A výsledek, který z toho plyne: nulová návaznost slov není dílo písařova slévání ani našeho řezu. Novost neověřena.
+**Co by bylo nové.** Možná postup: nesrovnávat rukopis s čistým jazykem, ale s jazykem, kterému se udělalo totéž, co se rukopisu podezírá, že se mu stalo, a s jazykem bez pořadí vedeným toutéž cestou. A výsledek, který z toho plyne: nulová návaznost mezi psanými slovy není dílo písařova slévání. Novost neověřena.
 
 **Co chybí.**
 
-- **Recenze.** Přepočet nezávislou recenzí neprošel.
+- **Recenze proběhla** ([pátá](../pozorovani/recenze_2026-10-05_e.md)) a závěr nechala stát se šesti mezemi. Hlavní z nich: pravidla zkoušela jen na šesti textech v latince; jeden text (sanskrtský verš) je na hraně o tisícinu bitu při jednom semínku; a celý pokus předpokládá, že jednotka rukopisu je slovo jazyka.
 - **Jeden text na skupinu.** Změřeno 83 textů z asi 670; nulové podoby má 147 ze 166 textů.
-- **Slévání jazyka je náhražka.** Rukopis slévá podle toho, který kus to je; jazyk takové kusy nemá a slévá se podle délky slova.
+- **Slévání jazyka je náhražka.** Rukopis slévá podle toho, který kus to je; jazyk takové kusy nemá a slévá se podle délky slova. Recenze to zčásti zavřela pravidlem „pomocné slovo vždy“; na jiných písmech než latince a na víc než šesti textech to zkoušeno není.
 - **Řez jazyka je jiný než řez rukopisu:** podle slabiky místo vzorce slova, vrátí 58 % hranic proti 85 až 90 %. Pokus je tím přísnější k jazyku, což závěru o návaznosti pomáhá.
-- **Zbytek po řezu není vysvětlený.** 0,031 bitu rukopisu po řezu je víc než 0,002 v jazyce bez pořadí; jestli je to vazba krátkého kusu na slovo za ním, nebo něco, co vyrábí vzorec slova, pokus neřekne.
+- **Zbytek po řezu je z části dílo řezu.** 0,031 bitu rukopisu po opatrném řezu dá skoro celé i text se znaky zamíchanými uvnitř slov (0,022 až 0,027). Vazba krátkého kusu na slovo za ním je doložená jen v podobě „na samostatná slova“ (0,022 proti nejvýš 0,008).
 - **Jiná poškození** (písmo bez samohlásek slepené, slévání podle hlásky) se nezkoušela.
 
 ## 17. Podoba textu si místo musí zasloužit: kontrola textem beze slov a co udělala naší škále
@@ -401,9 +431,16 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 - **Rozdělení do konce neprošlo.** Rukopis má po něm 44,8 % různých slov psaných jednou, čtyři texty beze slov 42,5 až 45,5 %; stejně vyjdou ostatní míry slovníku. Podoba, která měla být horní mezí toho, co schovají mezery, drtí cokoli na tytéž kusy.
 - **Mezery nalezené znovu neprošly jinou kontrolou.** Model hledání hranic vrátí na 76 jazycích 83 % mezer, ale jen 48 % nalezených hranic je správně. Předpověď před během (správně 80 až 95 % nalezených hranic) nevyšla (A47).
 - **Prošla podoba „na samostatná slova“,** u slov jednou těsně: rukopis 54 %, texty beze slov 63 až 81 %.
-- **Co to udělalo škále „N měr z 36“.** Rukopis od všech čtyř textů beze slov odliší jen 11 / 11 / 14 / 16 / 14 měr (psaný / očištěný / opatrný / volný řez / na samostatná slova). Ve všech podobách jsou to tři míry švu uvnitř řádku, `qok` po `-y`, `ok` po `-n`, obliba koncovek a arch → zadní kus. Slova losovaná podle dvou předchozích znaků mají v rozsahu rukopisu 19 až 23 měr z 36: tolik co jiná část rukopisu (21 až 28) a víc než každý stroj kromě návodu pro písaře.
-- **Podíl slov psaných jednou** v textu, jak je psán, rukopis od takového textu nepozná (69,2 % proti 65,3 %); pozná ho až po řezu. Věta „bohatý slovník jako u jazyka“ na něm stát nemůže.
+- **Co to udělalo škále „N měr z 36“.** Rukopis od všech čtyř kontrol odliší jen 11 / 11 / 14 / 16 / 14 měr (psaný / očištěný / opatrný / volný řez / na samostatná slova; se dvěma semínky, s víc semínky viz stav níž). Ve všech podobách jsou to tři míry švu uvnitř řádku, `qok` po `-y`, `ok` po `-n`, obliba koncovek a arch → zadní kus. Slova losovaná podle dvou předchozích znaků mají v rozsahu rukopisu 17 až 23 měr z 36: tolik co jiná část rukopisu (21 až 28) a víc než každý stroj kromě návodu pro písaře.
+- **Podíl slov psaných jednou** v textu, jak je psán, rukopis od takového textu nepozná (69,2 % proti 65,3 %); spolehlivě ho pozná jen podoba „na samostatná slova“. Věta „bohatý slovník jako u jazyka“ na něm stát nemůže.
 - **Totéž u strojů:** slepen zvykem rukopisu má slov jednou víc než rukopis každý ze 73 strojů, i kontrola ze zamíchaných písmen, která píše 297 různých slov.
+
+**Stav k 6. 10. 2026.** Pátá recenze nechala počty stát a opravila dvě věty; a přepočet strojů, který tu chyběl, je udělaný.
+
+- **Kontrola není „text beze slov“.** Řetěz podle dvou předchozích znaků píše z 84 % skutečná slova rukopisu, se stejnou desítkou nejčastějších; je to rukopis se zamíchaným pořadím slov a šestinou nových slov. Nadpis námětu má proto znít „kontrola textem bez pořadí“. Čistá kontrola (řetěz, ze kterého se skutečná slova rukopisu vyhodí) chybí.
+- **Počty s víc semínky:** rukopis od čtyř kontrol odliší 12 / 13 / 15 / 17 / 14 měr (medián), přísně počítáno 9 / 10 / 12 / 14 / 12; řetěz má v rozsahu 17 až 23 měr, ne 19 až 23.
+- **Podíl slov psaných jednou** spolehlivě odliší jen podoba „na samostatná slova“ (o 2 až 5 procentních bodů). Po opatrném a volném řezu leží řetěz na hraně rozsahu: v rozsahu rukopisu je u 2 a u 3 semínek ze 6.
+- **Stroje jen podle měr, které kontrolou prošly, jsou přepočítané** ([zápis](../../EXPERIMENTY.md#ktere-stroje-jsou-rukopisu-blizko-kdyz-se-pocitaji-jen-miry-ktere-ho-odlisi-od-nesmyslu)): návod pro písaře 69 %, žádný jiný stroj přes třetinu, Naibbe, S5a a S1 pod kontrolou ze zamíchaných písmen (námět 13). Bez recenze.
 
 **Co je známé.** Kontroly na pseudotextu a generátorech (Rozanova a Temerev 2026; `docs/reserse/anchors.md`). Jestli někdo touhle kontrolou prověřoval vlastní sadu měr, jsme nehledali.
 
@@ -411,10 +448,10 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 
 **Co chybí.**
 
-- **Recenze** přepočtu.
+- **Recenze** přepočtu proběhla ([pátá](../pozorovani/recenze_2026-10-05_e.md)); pořadí strojů podle rozlišujících měr recenzí neprošlo.
 - **Dvě semínka na kontrolu;** míra na hraně rozsahu se při jiném semínku může převrátit.
 - **Práh jsme změnily po měření.** Podmínku stanovenou předem („podoba si udrží dvě třetiny měr platných v očištěném textu“) splnilo i rozdělení do konce (9 z 11); vyřadily jsme ho, protože ztrácí právě míry slovníku, kvůli kterým vzniklo. To musí článek říct.
-- **Stroje se dál počítají ze všech 36 měr.** Přepočet jen na mírách, které kontrolou prošly, udělaný není.
+- **Přepočet strojů jen na mírách, které kontrolou prošly, je udělaný** (odstavec výš), se dvěma semínky na kontrolu a bez recenze.
 - **Jeden model hledání mezer** v jednom nastavení; jiný by na jazycích mohl vyjít líp.
 
 ## 18. Pravítko pro „jazyky“ A a B: tak daleko jako dvě díla v téže řeči
@@ -423,20 +460,73 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 
 - **A a B:** podoba A má v rozsahu B 24 měr z 36, B v rozsahu A 25.
 - **Pravítko ze šesti dvojic:** dvě latinská díla 25 a 23, dvě italská 18 a 20; příbuzné jazyky 13 a 14 (italština a kastilština) a 21 a 20 (raná nová a střední horní němčina); nepříbuzné 11 a 10 (latina a hebrejština) a 12 a 8 (stará čeština a arabština).
-- **Rozvržení stránky rozdíl nedělá.** Podoba A je hlavně na stránkách bylin s řádky přerušenými kresbou. Na vzorcích stejné délky se řádky A s kresbou a bez kresby liší víc než A bez kresby od souvislého B jen v 5 mírách z 38; šev, délka slova a `qok` po `-y` se liší i na souvislém textu (A48).
+- **Šev a délku slova rozvržení stránky nedělá.** Podoba A je hlavně na stránkách bylin s řádky přerušenými kresbou. Na vzorcích stejné délky se řádky A s kresbou a bez kresby liší víc než A bez kresby od souvislého B jen v 5 mírách z 38; šev a délka slova se liší i mezi herbářem A a herbářem B. `qok` po `-y`, které tu stálo jako třetí rozdíl, je rozdíl oddílů (A48 po páté recenzi).
 - **Sousedé mimo rukopis:** podobě B je nejblíž návod pro písaře (26 a 20), žádný jazyk není blíž než 13.
+
+**Stav k 6. 10. 2026: jako samostatné tvrzení námět padl.** [Pátá recenze](../pozorovani/recenze_2026-10-05_e.md) přidala devatenáct dvojic a pásma se překryla: dvě díla v téže řeči 14 až 31 (dvanáct dvojic), příbuzné řeči 13 až 25, vzdálené a nepříbuzné 8 až 20. Hebrejština proti arabštině má 23 a 25, stejně jako A proti B. Stojí slabší věta: A a B jsou si aspoň tak blízko jako běžná dvojice děl v jedné řeči. Nestojí „ne jako dva jazyky“: pravítko měří spíš druh zápisu a žánr než řeč a směr není souměrný až o 15 měr (dvě kastilská díla 29 a 14). Uvnitř rukopisu mají ruce 1 a 2 proti sobě 18 a 21; číslo „A proti B“ zvedá ruka 3. A ze tří rozdílů „při stejném rozvržení“ drží dva: šev a délka slova se liší i mezi herbářem A a herbářem B (0,147 proti 0,217 bitu, 3,76 proti 4,21), `qok` po `-y` je rozdíl oddílů (A48). Z námětu zbývá oddíl k námětu 7 a příklad do námětu 14: pravítko ze šesti dvojic vypadalo ostře, s pětadvaceti se rozmazalo.
 
 **Co je známé.** Dvě podoby textu (Currier 1976), pět písařů (Davis 2020), sledování přechodu mezi A a B (Zandbergen). Jak daleko jsou A a B na škále kalibrované skutečnými texty, jsme v rešerši nehledali.
 
-**Co by bylo nové.** Možná kalibrace: A a B se liší jako dva texty v jedné řeči od dvou autorů o dvou věcech, ne jako dva jazyky a ne jako souvislý a rozsekaný text. Sám o sobě je to oddíl k námětu 7, ne článek.
+**Co by bylo nové.** Po páté recenzi nic samostatného. Kalibrace, kterou jsme tu čekaly („A a B se liší jako dva texty v jedné řeči, ne jako dva jazyky“), z pravítka neplyne; zbývá oddíl k námětu 7.
 
 **Co chybí.**
 
-- **Šest dvojic je málo;** pásmo „dvě díla v téže řeči“ (18 až 25) se překrývá s pásmem příbuzných jazyků (13 až 21).
+- **Pásma se překrývají** už u šesti dvojic (dvě díla v téže řeči 18 až 25, příbuzné jazyky 13 až 21) a s pětadvaceti ještě víc (14 až 31 a 13 až 25). Spodní pásmo navíc měří z velké části rozdíl písma, ne řeči.
 - **11 z 36 měr je šitých na znaky rukopisu** a na latince říká málo.
 - **„Stejná řeč“ tu neznamená jazyk.** Totéž by dal jeden postup psaný dvěma lidmi o dvou věcech.
 - **Vzorky pro rozvržení jsou krátké** (3 358 slov) a část řádku po jedné straně kresby se jako samostatný řádek neměřila.
-- **Recenze** přepočtu a rešerše.
+- **Rešerše.**
+
+## 19. Šev stejně velký jako v rukopisu má šest jazyků, a v žádném to není tatáž věc
+
+**Co jsme viděli.** V měření jednou cestou má šev v rozsahu podoby B šest textů z 83: amharština, ge'ez, maltština, sardština, tagalog, velština. Námět RemoteFox byl podívat se na ně zblízka ([dokument](../pozorovani/sev_v_jazycich.md), [zápis](../../EXPERIMENTY.md#sest-jazyku-se-svem-jako-rukopis-je-to-tyz-jev), C16 až C18). Rukopis i jazyky se měřily stejnými funkcemi; kontrola jsou zamíchaná slova (šev nejvýš 0,006 bitu).
+
+- **Slabičné písmo.** Amharština a ge'ez se píšou znaky, které nesou souhlásku se samohláskou. Po přepisu do hlásek z 0,255 a 0,258 bitu zbude 0,02 až 0,06 a zmizí i úzké rozpětí délky slov (u amharštiny 1,51 → 2,52 až 3,03).
+- **Pár krátkých slov.** U velštiny nese 87 % švu člen a slova, po kterých se mění první hláska; u maltštiny 60 % člen psaný se spojovníkem; u sardštiny ustálené obraty a tvary podle začátku dalšího slova; u tagalogu dvojice `ng mga`, `ang mga` a zkrácené tvary. Bez padesáti nejčastějších slov zbude ve velštině, sardštině a tagalogu 33 až 49 % švu, v rukopisu 69 %.
+- **Hloubka je nejostřejší rozdíl.** V jazycích jde za předchozím slovem celé další slovo: druhý znak nese 52 až 144 % toho, co první. V rukopisu 11 % (0,027 bitu proti 0,11 až 0,32). Šev rukopisu sedí na jednom znaku z každé strany.
+- **Konec řádku.** V rukopisu je šev přes konec řádku nulový u všech rukou. Velšské texty a sardský zákoník, které mají v souboru řádky předlohy, ho přes konec řádku drží z poloviny (0,138 až 0,182 bitu) a trhají se na konci věty.
+- **Obrácený pokus.** 70 textů v latince přepsaných tak, že slabika je jeden znak: šev naroste z 0,074 na 0,567 bitu (mediány), u 66 textů přes rozsah rukopisu, a šev i rozpětí délky zároveň v rozsahu nemá žádný. Slabičný zápis šev vyrobí skoro vždy, ale přestřelí ho a chce stovky znaků (3,7 až 3,9 bitu na znak; rukopis má 25 znaků a 1,89 bitu).
+- **Směr.** Obecný test, který jde použít na rukopis i na jazyky, směr v rukopisu nerozhodne (+6,3 % a +2,8 %; s jiným čtením tvaru obráceně); jazyky s hláskovým pravidlem mají 15 až 30 % (D6).
+- **Šestice není rukopisu blíž než jazyky bez švu** (5 až 12 měr z 36, nejbližší text bez švu 13) a návaznost slov mají všechny 19krát až 61krát nad horní mezí rukopisu.
+
+**Co je známé.** Co je známé o švu rukopisu, je u námětu 1 (Currier, Smith a Ponzi 2019, Rozanova a Temerev 2026, Parisel 2026). Jestli někdo srovnával šev rukopisu s konkrétními jazyky tvarem, a ne velikostí, jsme nehledali.
+
+**Co by bylo nové.** Možná čtyři míry tvaru švu (hloubka, rozložení přes slovník, zlom na řádku a na větě, směr) změřené stejně na rukopisu a na jazycích, a výsledek: velikost švu obdobu má, jeho tvar ne. K tomu vedlejší výsledek k otázce „není znak slabika?“. Článek nese líp než námět 2, protože říká přesně, v čem druhá těžká vlastnost rukopisu obdobu nemá. Novost neověřena.
+
+**Co chybí.**
+
+- **Recenze.** Rozbor nezávislou recenzí neprošel. Pátá recenze došla dvěma mírami ke stejnému rozdělení (u dvou písmo, u čtyř slovo místo znaku), víc neprověřila.
+- **Jeden text na jazyk,** u sardštiny a tagalogu bez druhého díla; tři ze šesti jsou bible a jeden zákoník plný formulí. Druhá díla týchž jazyků vyjdou mimo rozsah rukopisu na obě strany (0,192 až 0,332): „v rozsahu rukopisu“ je věc jednoho textu.
+- **Výběr slov je zčásti ze znalosti jazyka** (velšská a maltská), zčásti až po pohledu na data (sardská, tagalská).
+- **Poměr hloubky rukopisu straní:** druhý znak jeho slova je sám velmi předvídatelný. Rozdíl v bitech stojí i tak.
+- **Čtení slov:** člen oddělený spojovníkem nebo apostrofem se počítá jako slovo; u maltštiny to šev vyrábí (mimo spojovníky má 0,108 bitu).
+- **Úvaha bez měření:** že šev rukopisu vzniká jako u slabičného písma, tedy tím, že krajní kus slova (`qo`, `-dy`) nese hodně o slovu.
+- **Rešerše.**
+
+## 20. Test, který nevidí to, kvůli čemu vznikl: mřížka zasazená do rozložení rukopisu
+
+**Co jsme viděli.** Jediný známý způsob, jak ve skutečném textu schovat pořadí řeči, je přeskládat slova otočnou mřížkou, jejíž velikost se mění arch od archu (stroj S1). Třetí recenze ukázala, že starý test periody ji vidět nemohl a že skládaný od začátku archu ji vidí. Test jsme postavily znovu a dřív než na rukopis jsme ho pustily na text se zasazenou mřížkou, rozložený do skutečných archů, stránek a řádků každé ruky ([dokument](../pozorovani/perioda_po_arsich.md), [zápis](../../EXPERIMENTY.md#je-v-rukopisu-mrizka-jejiz-velikost-se-meni-po-arsich-test-periody-skladany-od-zacatku-archu), E24, E25).
+
+- **Na rukopisu nic.** 36 hlavních testů (tři ruce, šest podob textu, dva pohledy na slovo): mediány +0,1, +0,5 a 0,0 odchylky, velikosti 9, 16, 25 a 36 nejvýš +2,8.
+- **V rozložení rukopisu test nevidí ani mřížku, kterou tam zasadíme.** Nad textem psaným slovo za slovo ji najde u 1, 4 a 6 textů ze 6 (ruce 1, 2, 3). Nad listem se seznamem slov, kvůli kterému vznikl, u 2 až 3 ze 6, stejně často jako tentýž text bez mřížky (2 až 4 ze 6). Arch trefí svou velikost u 4 až 8 % archů; náhoda je 2,7 %.
+- **Proč to recenze viděla a my ne.** Recenze věděla, který arch má kterou velikost, a sečetla archy stejné velikosti (4 800 slov na velikost). V rukopisu to nikdo neví a ruce mají 8 až 27 archů. Když velikosti známe, je zasazená mřížka vidět i u nás (mediánem +6 až +9 u slov jazyka, +2 až +3 u seznamu S1).
+- **Slitá slova test zabíjejí.** Při slévání jako v rukopisu je počítání slov mimo na 41 místech ze 300, po opatrném řezu na 9,5; tři chyby na arch test nepřežije.
+- **Co vypadalo jako signál, byla známá past.** Od začátku odstavce 9,0 odchylky u ruky 3. Byl to první řádek odstavce (`p` a `f` místo `k` a `t`); po opravě nuly 2,3 a 0,7.
+- **Jedna úzká věc vyloučit jde, slabě:** u ruky 3 mřížka nad textem slovo za slovo s přesným počtem slov (zasazená 4,4 až 21,0 odchylky u šesti textů ze šesti, rukopis nejvýš 2,0).
+- **Předpověď byla zapsaná před měřením** a v bodě o síle nevyšla: čekaly jsme, že čistou mřížku test uvidí u všech rukou.
+
+**Co je známé.** Mřížka jako výklad rukopisu a testy publikovaných generátorů jsou v literatuře ([Hypotézy](../../HYPOTEZY.md#opisovani-s-obmenou-mrizky-hotove-generatory); `docs/reserse/anchors.md`). Jestli někdo měřil sílu testu periody v rozložení skutečného rukopisu, jsme nehledali.
+
+**Co by bylo nové.** O rukopisu nic: mřížka po arších zůstává otevřená. Je to poučení o metodě se jmenovaným příkladem. Kontrola „zasadím signál a test ho najde“ nestačí, když se signál zasadí do pohodlného textu (stejné archy po 300 slovech, známá velikost). Sílu má smysl měřit až v rozložení zkoumaného textu, s jeho počtem archů, délkami řádků a chybami v počítání slov, a vedle textu se signálem mít tentýž text bez něj. Hodí se jako oddíl metodického článku k námětům 13, 14 a 17.
+
+**Co chybí.**
+
+- **Recenze.** Test nezávislou recenzí neprošel.
+- **Číslo třetí recenze se nepodařilo přesně zopakovat** (2,1 až 17,0 místo 10,5 až 33 na stejných arších; příčina nedohledána).
+- **Řez na zasazeném textu je napodobený** změřenou chybovostí, ne puštěný.
+- **Šest textů, 20 zamíchání** u síly a 30 u rukopisu; nejvyšší hodnoty jsou vybrané z několika tisíc testů.
+- **Zbytek bez výkladu:** testy po arších jsou proti nule držící místo v řádku kladné asi dvakrát častěji, než dá náhoda (34 ze 432), bez oblíbené velikosti.
+- **Co test nehledal:** mřížku položenou na stránku přes několik řádků pod sebou.
 
 ## Co se 5. 10. 2026 stáhlo nebo zeslabilo
 
@@ -445,7 +535,7 @@ Tvrzení, která byla v přehledech projektu a o která by se některý z námě
 - **„`m` na konci řádku stojí místo `r` nebo `l`.“** Staženo do dne. Z počtů to neplyne a vyloučené to není (A30 ⚠; námět 5).
 - **„Na konci řádku se znak přidává nebo zaměňuje.“** Test to neprokázal; jisté je jen, že tam stojí třikrát až čtyřikrát víc slov s konci `am`, `m`, `ry`, `ly` (A28 ⚠).
 - **„Stroj S1 splní šev“ a S1 jako nejbližší celek.** Šev nesplní; v čem sedí, má z tabulek rukopisu (námět 4, 14).
-- **„Test periody mřížku měněnou po arších nevidí.“** Vidět ji nemohl, jak byl puštěn; mřížka pevné velikosti je vyloučená jen slabě a na rukopisu test skládaný od začátku archu neběžel (námět 14).
+- **„Test periody mřížku měněnou po arších nevidí.“** Vidět ji nemohl, jak byl puštěn; mřížka pevné velikosti je vyloučená jen slabě. Test skládaný od začátku archu běžel 5. 10.: na rukopisu nic, ale v rozložení rukopisu nevidí ani zasazenou mřížku, takže mřížka po arších zůstává otevřená (E24; námět 14, 20).
 - **„Slova psaná jednou nejsou překlepy, jsou to hlavně slitá slova.“** Stálo na slabé kontrole. Přeměření z 5. 10. odpoledne to nerozhodlo, i když jsme to tak napsaly: viz další čtyři body (A36 až A44; námět 10).
 - **„Podíl slov psaných jednou dělá hlavně psaní mezer, ne slovník.“** Staženo po čtvrté recenzi. Je to předpoklad řezu, ne jeho výsledek. Platí užší věta: 83 % slov psaných jednou nesedí do vzorce jednoho slova; jestli jsou slitá, nebo dlouhá, rozhodnuté není (53 až 63 % podle řezu, který má kontrolu).
 - **„Po rozdělení do konce zbude 41 až 42 % slov psaných jednou, ve všech čtyřech podobách textu stejně“ jako vlastnost rukopisu a cíl pro stroje.** Staženo. Totéž dá text se zamíchanými znaky a shoda podob textu plyne z konstrukce (A36 ⚠). Po přepočtu: rozdělení do konce není podoba textu pro měření vůbec (A45; námět 17).
@@ -460,12 +550,21 @@ Tvrzení, která byla v přehledech projektu a o která by se některý z námě
 - **„Popisky se mezi stránkami sdílejí míň než náhodou.“** Vlastnost nuly (I29 ⚠; námět 12).
 - **„Popisky nosí oblibu stránky třikrát slaběji než text.“** Z poloviny to dělá druh slova; proti slovům stejného druhu z textu rozdíl prokázaný není (I29 ⚠; námět 12).
 - **„Jen u ruky 2 záleží na tom, jestli má začátek první slovo řádku.“** Proti zvyku ruky se druhé slovo řádku posouvá u všech tří rukou stejně (A27; [první recenze](../pozorovani/recenze_2026-10-05_a.md)).
-- **„Tak silný šev nemá žádný jazyk“ a „tak úzkou délku slova nemá žádný jazyk“.** Neplatí: v rozsahu podoby B má šev 6 textů z 83 a rozptyl délky slova taky 6. „Žádný jazyk“ platí pro návaznost slov (C14; námět 2).
+- **„Tak silný šev nemá žádný jazyk“ a „tak úzkou délku slova nemá žádný jazyk“.** Neplatí: v rozsahu podoby B má šev 6 textů z 83 a rozptyl délky slova taky 6. „Žádný jazyk“ platí pro návaznost slov (C14; námět 2). Upřesnění z 6. 10.: jako číslo šev obdobu má, jako věc ne. Šev velikosti rukopisu nesený posledním znakem, mělký a rozložený přes slovník, nemá žádný z 83 textů (C16; námět 19).
 - **„Texty mají návaznost slov nejméně 0,020.“** V měření jednou cestou má nejnižší text 0,012 (sanskrtský verš); jiný výběr textů a jiná délka vzorku než u 503 textů, takže pevné dno není ani jedno (C14; námět 3).
-- **„Část rozdílu mezi A a B může dělat rozvržení stránky.“** Změřeno a nevyšlo: 5 měr z 38, hlavní rozdíly zůstávají i na souvislém textu (A48; námět 7, 18).
+- **„Část rozdílu mezi A a B může dělat rozvržení stránky.“** Změřeno, a pro šev a délku slova nevyšlo: liší se i mezi herbářem A a herbářem B. `qok` po `-y` a koncovka → další jádro, které jsme uváděly jako rozdíl A proti B, jsou rozdíl oddílů (A48 po páté recenzi; námět 7, 18).
 - **„Bohatý slovník jako u jazyka“ opřené o podíl slov psaných jednou.** V psaném textu má ten podíl v rozsahu rukopisu i text losovaný znak po znaku (69,2 % proti 65,3 %; A46; námět 17).
-- **Počet měr v rozsahu jako míra blízkosti.** Text beze slov z řetězu znaků rukopisu má 19 až 23 z 36; počet říká hlavně, jestli sedí tvar slova (A46; námět 13, 17).
+- **Počet měr v rozsahu jako míra blízkosti.** Text bez pořadí slov z řetězu znaků rukopisu má 17 až 23 z 36; počet říká hlavně, jestli sedí tvar slova (A46; námět 13, 17).
 - **„Nesedí nic“ čtené proti stropu 36.** Platí, že žádný stroj rukopis nevyrobí; počet měr ale šifru od rukopisu nerozliší, rozlišuje jen to, které míry padají (námět 13).
+- **„Návaznost slov slepením klesne jen na 71 % a řez ji vrátí na 94 %.“** Z přehledů vypuštěno 6. 10.: první číslo dělá hlavně losování při slévání a kratší text, druhé platí jen pro slévání losem (slovo slité vždy opatrný řez nevidí a vrátí 0,1 až 1,1 % hranic). Závěr, že slévání návaznost neschová, stojí a je pevnější (C12, C13; námět 16).
+- **„Slévání je zvyk v psaní mezer, změřeno s kontrolou, která by dlouhá slova poznala“ (test mince).** Jako doklad „slité, ne dlouhé“ nestojí: rukopis se zamíchanými slovy a zachovaným švem dá skoro totéž (P48 ▽; námět 10).
+- **„Pořadí tříd nad šev je čtvrtina nejslabšího jazyka.“** Platí jen mezi častými slovy; přes všechna slova 75 proti 93 až 333 a dva jazyky vyjdou pod rukopisem. Stojí „slabší než u šesti jazyků z osmi“ (P46 ⚠; námět 16).
+- **„Po rozdělení slitých slov je vidět vazba krátkého kusu na slovo za ním (0,031 až 0,033 bitu).“** Skoro totéž dá text se znaky zamíchanými uvnitř slov (0,022 až 0,027); doložená je jen v podobě „na samostatná slova“ (C13 ⚠; námět 3, 10).
+- **„A a B jsou si tak blízko jako dvě díla v téže řeči, ne jako dva jazyky.“** Pásma pravítka se překrývají a hebrejština proti arabštině vyjde stejně; stojí „aspoň tak blízko jako běžná dvojice děl v jedné řeči“ (C15 ▽; námět 18).
+- **„Text beze slov“ jako jméno kontroly z řetězu znaků.** 84 % jeho slov jsou skutečná slova rukopisu; je to text bez pořadí (A46; námět 17).
+- **„Nejlepší šifry nad skutečným textem (Naibbe, S5a) jsou rukopisu nejblíž.“** Na mírách, které rukopis odliší od textu bez pořadí, jsou pod kontrolou ze zamíchaných písmen (12 až 19 % a 14 % proti 28 %; bez recenze; námět 13).
+- **„Mění se začátek dalšího slova“ jako obecný výsledek.** Stojí na dělení slova, které jde použít jen na rukopis; obecný test směr nerozhodne (D6; námět 1, 19).
+- **„Znak navíc patří každému začátku psaní.“** Popisky stojí samy a nemají ho častěji než slova uvnitř řádku; patří začátku delšího kusu textu (I34; námět 11).
 
 ## Co na článek není
 
@@ -485,6 +584,7 @@ Věci z téhle práce, které by se hodily do metodického odstavce kteréhokoli
 
 - **Zasazený signál před každým „vyloučeno“.** Než řekneme vyloučeno, zasadíme hledaný signál do dat a ověříme, že ho test najde, v realistické síle a s chybami. [Tři nezávislé recenze](../../EXPERIMENTY.md#tri-recenze-nocni-prace) našly v jedné noci přehnaná tvrzení právě tam, kde kontrola byla čistší než zkoumaná věc. Od 5. 10. je z recenzí samostatný námět 14.
 - **Počet splněných měr vždy se třemi referencemi** (stejnorodý vzorek, jiná část rukopisu, jazyk A); námět 13.
+- **Sílu testu měřit v rozložení zkoumaného textu,** ne v pohodlném: zasazená mřížka byla vidět na stejných arších se známou velikostí a v arších rukopisu ne. A vedle textu se signálem mít vždy tentýž text bez něj (námět 20).
 - **Pravidlo, které něco „najde“ na jednom místě, zkusit i jinde.** Pravidlo pro konec řádku zasahovalo na slovo s daným koncem skoro stejně často kdekoli. Test úbytku, který to měl rozhodnout, dal nejdřív odpověď „záměna“; rozepsaný po jednotlivých kmenech ji nepotvrdil a tvrzení se stáhlo (námět 5).
 - **[Slepé čtení](../../EXPERIMENTY.md#14-cteni-ocima-a-pokusy-s-agenty) jazykovým modelem jako test čitelnosti:** čtenář dostane skutečný text s chybami, kontrolu a zkoumaný text a neví, který je který.
 - **Čtenáři s rolí a bez znalosti projektu dají popis, ne hypotézy.** [Šest čtenářů z roku 1450](../../EXPERIMENTY.md#co-vidi-v-laznich-clovek-z-roku-1450-sest-ctenaru-naslepo) (lazebník, lékař, apatykář, hvězdář, alchymista, porodní bába) dostalo dvacet zamíchaných listů lázní. Počet postav udali stejně nebo s rozdílem jedné na 16 listech z 20 a barvu vody stejně na 18 z 20, takže popis kreseb jde zopakovat (že je správně, to neříká: proti skenu se počty nekontrolovaly). Hypotézy ne: všichni došli ke stejným dvěma čtením a stejným námitkám, což nejspíš říká víc o modelu než o rukopisu (totéž stojí v literatuře a model ji zná); šest čtenářů je šest běhů téhož modelu; a z předpovědí o písmu žádná nedala nic nového. Pořadí listů pokus nezměřil, protože čtenáři ho složili z okrajů snímků, ne z děje. Rámec roku 1450 pomohl jen v tom, že čtenáři mluvili o řemesle a o tom, co jim v kresbách chybí, místo novodobých teorií. Pro další kolo: oříznout snímky na samotnou stranu a chtít jen popis a předpovědi.
