@@ -1,0 +1,172 @@
+CONTROL: 76 texts, one of each group of data/period with 10000 words; spaces thrown away and found again
+  model: unigram of words, ALPHA 20, STOP 0.5, words of at most 12 glyphs, 30 sweeps; groups without a text of 10000 words (3): cuman_codex_cumanicus_texts lombardapoc_pietro_da_barsegape_sermone piedmontese_sermoni_subalpini_sec12
+
+  all texts (76)
+                                  precision                   recall           at random  found per space  words whole  length
+    natural            76 texts     0.476 (0.32 to 0.61)      0.833 (0.71 to 0.92)         0.20             1.73         0.37    4.52
+    shuffled           76 texts     0.512 (0.35 to 0.66)      0.951 (0.91 to 0.98)         0.20             1.87         0.50    4.52
+    letters shuffled   76 texts     0.246 (0.11 to 0.34)      0.830 (0.76 to 0.91)         0.20             3.35         0.24    4.52
+    chopped            63 texts     0.301 (0.25 to 0.37)      0.551 (0.45 to 0.66)         0.18             1.85         0.07    4.94
+
+  texts in Latin letters (63)
+                                  precision                   recall           at random  found per space  words whole  length
+    natural            63 texts     0.493 (0.32 to 0.61)      0.831 (0.71 to 0.90)         0.20             1.69         0.38    4.53
+    shuffled           63 texts     0.525 (0.35 to 0.66)      0.952 (0.91 to 0.97)         0.20             1.80         0.51    4.53
+    letters shuffled   63 texts     0.247 (0.11 to 0.33)      0.827 (0.76 to 0.86)         0.20             3.27         0.25    4.53
+    chopped            63 texts     0.301 (0.25 to 0.37)      0.551 (0.45 to 0.66)         0.18             1.85         0.07    4.94
+
+  other scripts (13)
+                                  precision                   recall           at random  found per space  words whole  length
+    natural            13 texts     0.407 (0.35 to 0.52)      0.833 (0.74 to 0.93)         0.21             2.01         0.29    4.43
+    shuffled           13 texts     0.447 (0.37 to 0.53)      0.944 (0.92 to 0.99)         0.21             2.15         0.41    4.43
+    letters shuffled   13 texts     0.241 (0.17 to 0.34)      0.888 (0.84 to 0.96)         0.21             3.75         0.16    4.43
+    precision and recall: median (5 % to 95 % of the texts)
+
+  threshold for a corpus: median precision and median recall on languages at least 0.85: not reached
+
+  every text: natural | words shuffled | letters shuffled inside words | chopped (precision recall)
+    chinese_shiji                                   0.74 0.93 | 0.75 0.99 | 0.35 0.84 | 0.36 0.59
+    ocs_codex_suprasliensis                         0.43 0.93 | 0.45 0.98 | 0.21 0.91 |     -    
+    mhg_herbort_von_fritzlar_liet_von               0.56 0.92 | 0.57 0.95 | 0.31 0.86 | 0.28 0.61
+    oldnorse_brennu_njals_saga                      0.55 0.92 | 0.56 0.97 | 0.26 0.85 | 0.30 0.53
+    croatian_zoranic_planine                        0.46 0.90 | 0.47 0.93 | 0.25 0.81 | 0.30 0.70
+    greek_anna_comnena_alexiad                      0.42 0.90 | 0.43 0.97 | 0.20 0.85 |     -    
+    italian_boccaccio_comento_inferno               0.47 0.89 | 0.49 0.95 | 0.24 0.79 | 0.32 0.66
+    enhg_rationale_divinorum_officiorum             0.49 0.89 | 0.51 0.96 | 0.24 0.86 | 0.26 0.52
+    mnd_historia_seven_wise_masters                 0.57 0.89 | 0.59 0.97 | 0.29 0.83 | 0.28 0.55
+    amharic_bible_nt                                0.38 0.89 | 0.41 0.99 | 0.26 0.96 |     -    
+    me_malory_morte_darthur                         0.61 0.89 | 0.62 0.97 | 0.31 0.86 | 0.32 0.58
+    ligurianapoc_anonimo_genovese_rime_lagomaggior  0.51 0.88 | 0.54 0.94 | 0.30 0.81 | 0.31 0.72
+    mdu_bartholomaeus_proprieteyten_der_dinghen_14  0.53 0.88 | 0.54 0.97 | 0.23 0.83 | 0.25 0.43
+    lithuanian_bible_nt_modern                      0.42 0.88 | 0.45 0.97 | 0.18 0.85 | 0.28 0.52
+    geez_bible_psalms                               0.36 0.87 | 0.38 0.98 | 0.25 0.96 |     -    
+    latin_herbarium_egerton747                      0.44 0.87 | 0.45 0.95 | 0.19 0.85 | 0.25 0.46
+    armenian_narekatsi_matean_voghbergutean         0.35 0.87 | 0.37 0.96 | 0.17 0.92 |     -    
+    quechua_bible_nt_quichua                        0.44 0.86 | 0.49 0.97 | 0.15 0.76 | 0.39 0.55
+    oldenglish_gospels_aelfric                      0.52 0.86 | 0.55 0.97 | 0.28 0.85 | 0.27 0.54
+    sicilian_simone_da_lentini_conquesta_di_sicili  0.50 0.86 | 0.52 0.97 | 0.25 0.83 | 0.31 0.61
+    estonian_bible_nt                               0.47 0.86 | 0.50 0.96 | 0.22 0.83 | 0.31 0.57
+    navarro_aragonese_cronica_eugui                 0.54 0.85 | 0.57 0.96 | 0.27 0.85 | 0.30 0.57
+    hungarian_muncheni_kodex                        0.43 0.85 | 0.45 0.94 | 0.21 0.82 | 0.25 0.50
+    portuguese_lopes_cronica_joao_i_parte2          0.50 0.85 | 0.52 0.93 | 0.25 0.83 | 0.30 0.60
+    romansh_chiampel_psalter_1562                   0.47 0.85 | 0.49 0.93 | 0.24 0.88 | 0.28 0.63
+    finnish_bible_nt_1938                           0.42 0.85 | 0.44 0.95 | 0.17 0.84 | 0.32 0.55
+    gothic_wulfila_bible                            0.47 0.85 | 0.50 0.94 | 0.22 0.80 | 0.25 0.45
+    friulian_joppi_testi_inediti_sec14_16           0.48 0.85 | 0.50 0.93 | 0.29 0.83 | 0.29 0.66
+    pali_visuddhimagga                              0.30 0.84 | 0.31 0.93 | 0.10 0.82 | 0.36 0.55
+    lombard_grumello_cronaca_pavese_1467_1529       0.48 0.84 | 0.49 0.95 | 0.22 0.83 | 0.31 0.56
+    castilian_general_estoria_1                     0.53 0.84 | 0.58 0.96 | 0.27 0.83 | 0.29 0.53
+    francoitalian_prise_de_pampelune                0.54 0.84 | 0.57 0.94 | 0.30 0.80 | 0.28 0.59
+    cornish_pascon_agan_arluth                      0.52 0.84 | 0.55 0.95 | 0.30 0.83 | 0.26 0.57
+    judeocastilian_biblia_hebrea_romanceada_isaias  0.47 0.84 | 0.50 0.94 | 0.24 0.84 | 0.30 0.58
+    georgian_rustaveli_vepkhistqaosani              0.36 0.84 | 0.37 0.93 | 0.17 0.87 |     -    
+    basque_leizarraga_testamentu_berria             0.44 0.84 | 0.47 0.95 | 0.17 0.83 | 0.27 0.46
+    polish_biblia_krolowej_zofii                    0.43 0.83 | 0.45 0.93 | 0.23 0.84 | 0.31 0.69
+    persian_tusi_ajaib_nama                         0.52 0.83 | 0.53 0.94 | 0.34 0.89 |     -    
+    hebrew_ramban_torah                             0.41 0.83 | 0.44 0.94 | 0.25 0.91 |     -    
+    telugu_bible_nt_romanized                       0.32 0.83 | 0.35 0.94 | 0.11 0.81 | 0.37 0.51
+    catalan_tirant_lo_blanch                        0.52 0.83 | 0.54 0.95 | 0.27 0.84 | 0.28 0.57
+    korean_bible_nt_romanized                       0.37 0.83 | 0.42 0.98 | 0.14 0.77 | 0.36 0.54
+    hausa_bible_nt                                  0.60 0.83 | 0.62 0.96 | 0.33 0.81 | 0.32 0.62
+    nahuatl_bible_nt_modern                         0.46 0.83 | 0.50 0.95 | 0.18 0.82 | 0.32 0.44
+    romani_bible_nt_kalderash                       0.56 0.82 | 0.60 0.96 | 0.27 0.80 | 0.31 0.54
+    swahili_bible_nt                                0.41 0.82 | 0.45 0.96 | 0.20 0.79 | 0.35 0.64
+    frm_menagier_de_paris                           0.53 0.82 | 0.56 0.94 | 0.27 0.83 | 0.29 0.55
+    italianmed_crescenzi_libro_sesto_orti_erbe_vol  0.48 0.82 | 0.51 0.95 | 0.24 0.81 | 0.31 0.61
+    oldczech_bible_kladrubska_pentateuch            0.50 0.81 | 0.54 0.95 | 0.26 0.83 | 0.30 0.63
+    manchu_acts_sun_dzi_analects                    0.50 0.81 | 0.54 0.97 | 0.24 0.80 | 0.34 0.57
+    occitan_matfre_ermengau_breviari_damor          0.51 0.81 | 0.55 0.92 | 0.28 0.83 | 0.27 0.58
+    sanskrit_vagbhata_astangahrdaya                 0.21 0.80 | 0.24 0.91 | 0.09 0.81 | 0.37 0.63
+    mongolian_secret_history_street                 0.47 0.80 | 0.51 0.95 | 0.21 0.70 | 0.32 0.55
+    kannada_bible_nt_romanized                      0.36 0.80 | 0.39 0.95 | 0.11 0.81 | 0.35 0.45
+    leonese_fuero_juzgo_fueros                      0.55 0.79 | 0.59 0.96 | 0.28 0.83 | 0.29 0.49
+    northitalian_bolognese_mattiolo_cronaca         0.47 0.79 | 0.51 0.97 | 0.24 0.82 | 0.32 0.61
+    arabic_ibn_sina_qanun                           0.40 0.79 | 0.47 0.93 | 0.24 0.86 |     -    
+    maltese_leipzig_news_2020                       0.39 0.78 | 0.43 0.91 | 0.22 0.85 | 0.26 0.56
+    manx_bible_esther_nt_1775                       0.57 0.78 | 0.62 0.96 | 0.29 0.84 | 0.27 0.49
+    irish_tain_bo_cualnge_ll                        0.45 0.78 | 0.47 0.90 | 0.25 0.79 | 0.25 0.52
+    syriac_peshitta_new_testament                   0.42 0.78 | 0.46 0.93 | 0.24 0.91 |     -    
+    coptic_bohairic_new_testament                   0.40 0.78 | 0.45 0.95 | 0.20 0.88 |     -    
+    greekvern_machairas_kronaka                     0.44 0.78 | 0.49 0.94 | 0.26 0.84 |     -    
+    breton_sarmoniou_quere                          0.50 0.77 | 0.53 0.92 | 0.29 0.80 | 0.25 0.54
+    berber_kabyle_new_testament                     0.47 0.77 | 0.51 0.92 | 0.26 0.84 | 0.26 0.53
+    malay_hikayat_raja_raja_pasai                   0.58 0.76 | 0.66 0.98 | 0.28 0.82 | 0.28 0.42
+    aljamiado_alcoran_toledo_1606_latin             0.53 0.76 | 0.58 0.95 | 0.29 0.83 | 0.27 0.49
+    aragonese_heredia_grant_cronica_espanya         0.48 0.76 | 0.55 0.96 | 0.24 0.83 | 0.29 0.48
+    maori_bible_nt                                  0.67 0.75 | 0.70 0.95 | 0.37 0.76 | 0.37 0.66
+    gaelic_bible_mark_part                          0.55 0.75 | 0.59 0.93 | 0.30 0.81 | 0.25 0.45
+    judeoarabic_maimonides_guide                    0.41 0.74 | 0.47 0.92 | 0.29 0.86 |     -    
+    sardinian_carta_de_logu_1392                    0.53 0.73 | 0.59 0.96 | 0.24 0.82 | 0.30 0.47
+    tagalog_bible_nt_1905                           0.49 0.71 | 0.57 0.96 | 0.26 0.78 | 0.30 0.50
+    albanian_buzuku_meshari                         0.51 0.71 | 0.58 0.95 | 0.27 0.85 | 0.27 0.46
+    hawaiian_baibala_nt_1868                        0.66 0.70 | 0.72 0.94 | 0.40 0.76 | 0.33 0.61
+    tamil_nalayira_divya_prabandham                 0.15 0.70 | 0.18 0.87 | 0.06 0.63 | 0.41 0.60
+
+MANUSCRIPT: text of paragraphs, clean, free variants merged
+
+  language B
+    whole                     precision 0.678  recall 0.845  F 0.753  at random 0.205  found per space 1.25  words whole 0.533  length 4.46
+    first 10000 words         precision 0.683  recall 0.879  F 0.769  at random 0.209  found per space 1.29  words whole 0.555  length 4.35
+    against loose             precision 0.788  recall 0.766  F 0.776  at random 0.263  found per space 0.97  words whole 0.514  length 3.57
+    loose as the text         precision 0.771  recall 0.818  F 0.794  at random 0.266  found per space 1.06  words whole 0.564  length 3.50
+    against standing          precision 0.761  recall 0.833  F 0.795  at random 0.233  found per space 1.09  words whole 0.596  length 3.97
+    standing as the text      precision 0.753  recall 0.869  F 0.807  at random 0.236  found per space 1.15  words whole 0.616  length 3.91
+    against pieces            precision 0.822  recall 0.770  F 0.795  at random 0.273  found per space 0.94  words whole 0.533  length 3.44
+    pieces as the text        precision 0.802  recall 0.817  F 0.809  at random 0.275  found per space 1.02  words whole 0.569  length 3.40
+    shuffled                  precision 0.663  recall 0.984  F 0.793  at random 0.203  found per space 1.48  words whole 0.611  length 4.47
+    glyphs shuffled inside wordsprecision 0.339  recall 0.790  F 0.475  at random 0.209  found per space 2.33  words whole 0.213  length 4.35
+    chain of order 1          precision 0.583  recall 0.962  F 0.726  at random 0.203  found per space 1.65  words whole 0.557  length 4.48
+    chain of order 2          precision 0.640  recall 0.979  F 0.774  at random 0.203  found per space 1.53  words whole 0.599  length 4.48
+    vocabulary as spaced     22873 words of 4.46 glyphs; in the first 20000: 3058 different, 1986 once (64.9%)
+    vocabulary as found      27897 words of 3.66 glyphs; in the first 20000: 504 different, 16 once (3.2%)
+
+  language A
+    whole                     precision 0.607  recall 0.864  F 0.713  at random 0.225  found per space 1.42  words whole 0.468  length 3.95
+    first 10000 words         precision 0.612  recall 0.868  F 0.718  at random 0.225  found per space 1.42  words whole 0.481  length 3.93
+    against loose             precision 0.696  recall 0.810  F 0.749  at random 0.276  found per space 1.16  words whole 0.510  length 3.31
+    loose as the text         precision 0.693  recall 0.812  F 0.748  at random 0.279  found per space 1.17  words whole 0.509  length 3.25
+    against standing          precision 0.688  recall 0.852  F 0.761  at random 0.259  found per space 1.24  words whole 0.544  length 3.50
+    standing as the text      precision 0.702  recall 0.873  F 0.778  at random 0.263  found per space 1.24  words whole 0.576  length 3.44
+    against pieces            precision 0.728  recall 0.821  F 0.772  at random 0.285  found per space 1.13  words whole 0.539  length 3.22
+    pieces as the text        precision 0.723  recall 0.822  F 0.769  at random 0.288  found per space 1.14  words whole 0.540  length 3.17
+    vocabulary as spaced     10985 words of 3.95 glyphs; in the first 20000: 2299 different, 1535 once (66.8%)
+    vocabulary as found      14988 words of 2.90 glyphs; in the first 20000: 305 different, 4 once (1.3%)
+
+  language B, the whole text: written words that the found boundaries cut
+    all                                 7213 of  22873   31.5%
+    length 5                            2006 of   5045   39.8%
+    written 10 times and more           2234 of  17475   12.8%
+    outside the pattern                 4240 of   6244   67.9%
+    first of the line                    873 of   2478   35.2%
+    written 2 to 9 times                2765 of   3150   87.8%
+    inside the line                     5215 of  17932   29.1%
+    length 3                             672 of   3821   17.6%
+    word of the pattern                 2973 of  16629   17.9%
+    written once                        2214 of   2248   98.5%
+    first behind a drawing                77 of    218   35.3%
+    length 6                            1651 of   3929   42.0%
+    length 4                            1248 of   5616   22.2%
+    last of the line                    1125 of   2463   45.7%
+    length 7                             946 of   1501   63.0%
+    written once, 7 glyphs and more      823 of    824   99.9%
+    length 2                             155 of   1813    8.5%
+    length 1                               0 of    604    0.0%
+    length 8                             381 of    387   98.4%
+    length 9+                            154 of    157   98.1%
+    found boundaries inside written words 8180, of them where the cut to the end cuts 3657 (44.7%)
+    commonest: qok ol 67, ch or 52, y keey 50, ol y 47, che dal 44, che ar 44, l ol 35, che o 33, y kar 32, qok chey 32, ch kain 31, ch odain 31, che ol 29, l kedy 28, oke ody 27, qop chedy 26, ch l 26, qok or 26, ch dain 25, ch okain 23, l keey 22, ol dy 20, qok am 20, qoke ol 20, qok chedy 20, ch ol 19, o keeey 19, chee s 19, l or 19, yk chedy 18, ch ckhdy 18, qo ain 17, qop chdy 17, ol kar 17, o ain 16, che y 16, al y 16, che oky 15, che ckhey 15, che s 15
+
+  language B, the whole text: spaces that are found
+    all                                      17239 of  20395   84.5%
+    after the first word                      2028 of   2463   82.3%
+    certain space                            16042 of  18576   86.4%
+    other words                               3717 of   4502   82.6%
+    both words longer                        14356 of  16438   87.3%
+    inside the line                          13095 of  15484   84.6%
+    drawing                                    203 of    215   94.4%
+    one of the words written once             2881 of   3386   85.1%
+    both words written 10 times and more     10641 of  12507   85.1%
+    before the last word                      2116 of   2448   86.4%
+    a word of one or two glyphs beside        2883 of   3957   72.9%
+    uncertain space                            994 of   1604   62.0%
+    commonest pairs glued by the method: or+ain 70, chedy+qokedy 47, chey+qokain 43, ol+chedy 43, s+ain 40, ar+ain 37, qokain+chedy 35, qokal+chedy 32, r+ain 31, qokedy+qokedy 19, chedy+qokar 17, okain+chckhy 16, ol+kain 16, ar+al 14, l+chedy 14, ol+chey 14, ol+ain 14, okar+ar 13, dain+chckhy 13, okain+okar 13, o+l 13, chey+okain 12, chedy+qokain 12, ain+okain 11, chey+qokeey 11, qokain+cheol 11, chey+qol 10, ches+ain 9, qokol+chedy 9, dal+chedy 9, ol+keedy 9, or+air 8, ol+cheol 8, l+keedy 8, char+ain 7, s+ar 7, r+ol 7, checkhy+qokal 7, qol+chedy 7, chedy+qol 7

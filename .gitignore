@@ -5,3 +5,5 @@ __pycache__/
 site/
 *.sync-conflict-*
 .syncthing.*
+data/metrics/texts/
+data/cut_cache/

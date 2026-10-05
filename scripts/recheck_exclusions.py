@@ -35,7 +35,15 @@ form; a cut form with the count of the written text is an error.
 
 Nothing is merged here beyond what each old script merges itself.
 
-Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/recheck_exclusions.py [order] [padding] [keywords] [keys]
+One more form since 5 Oct 2026 (docs/pozorovani/krajni_korpusy.md): "standing", the written text with every
+word cut into standing words (the column standing of corpus/tokens.tsv; scripts/corpus.py). The cut to the
+end is not measured: it does not tell the manuscript from its shuffled glyphs. The transliteration of the form
+is written here once, to unglued/<form>.txt, where the old readers find it. --forms says which forms the old scripts are run on, so that the outputs of
+the forms measured before are not made again; line_order.txt and certain_glyphs.txt hold all forms and are
+written whole. The keyword cipher keeps its rows: a text is written again only when its row lacks a form, and
+then the numbers it had must come out again.
+
+Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/recheck_exclusions.py [order] [padding] [keywords] [keys] [--forms standing]
 Writes data/recheck/<script>_<form>.txt, line_order.txt, certain_glyphs.txt, keyword_cores.txt and .jsonl.
 """
 
@@ -45,7 +53,9 @@ import re
 import sys
 import json
 import math
+import corpus
 import random
+import metrics
 import padding
 import unglued
 import argparse
@@ -72,7 +82,8 @@ OUT = Path("recheck")
 SOURCE = Path("ZL3b-n.txt")
 WRITTEN = "written"
 CUTS = ("careful", "loose")
-FORMS = (WRITTEN, *CUTS)
+ENDS = ("standing",)
+FORMS = (WRITTEN, *CUTS, *ENDS)
 REST = "rest"
 WORKERS = 2
 HANDS = ("1", "2", "3")
@@ -96,15 +107,52 @@ def main() -> None:
     parts = {"order": order, "padding": padded, "keywords": keywords, "keys": keys}
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[1])
     parser.add_argument("parts", nargs="*", help=f"which classes to measure, of {' '.join(parts)} (default all)")
-    wanted = parser.parse_args().parts or list(parts)
+    parser.add_argument("--forms", nargs="+", default=list(FORMS), choices=FORMS, help="the forms the old scripts are run on (default all)")
+    asked = parser.parse_args()
     OUT.mkdir(exist_ok=True)
-    for name in wanted:
-        parts[name]()
+    write_forms()
+    for name in asked.parts or list(parts):
+        parts[name](tuple(asked.forms))
 
 
-def order() -> None:
+def write_forms() -> None:
+    """
+    The transliteration with every word cut as the columns standing and pieces of the corpus cut it, written
+    where unglued.read_as_manuscript looks for a form; an unreadable word stays as it is.
+    """
+    for form in ENDS:
+        path = unglued.path_of(form)
+        if path.exists():
+            continue
+
+        rows = iter(corpus.tokens())
+        out = []
+        for locus in unglued.read_source():
+            if not isinstance(locus, unglued.Locus):
+                out.append(locus)
+                continue
+
+            body, expected = [], []
+            for word, space in zip(locus.words, locus.spaces + [""]):
+                token = next(rows)
+                if token.written != word:
+                    raise ValueError(f"{locus.tag}: the corpus has {token.written} where the transliteration has {word}")
+
+                parts = getattr(token, form).split()
+                expected += parts
+                body.append(".".join(parts) + space)
+            text = "".join(body)
+            if unglued.tokenize(text) != expected:
+                raise ValueError(f"{locus.tag}: the stored words do not read back")
+
+            out.append(locus.tag + locus.marks + text + locus.close)
+        path.write_text("\n".join(out) + "\n", encoding="latin-1")
+        print(f"{path} written", file=sys.stderr, flush=True)
+
+
+def order(forms: tuple[str, ...]) -> None:
     grid_order.Pool = PeriodTextsScannedOnce
-    for form in FORMS:
+    for form in forms:
         run_old_script(transposition, form)
         run_old_script(grid_order, form)
 
@@ -112,8 +160,8 @@ def order() -> None:
         line_order()
 
 
-def padded() -> None:
-    for form in FORMS:
+def padded(forms: tuple[str, ...]) -> None:
+    for form in forms:
         run_old_script(slot_info, form)
         run_old_script(padding, form)
 
@@ -121,8 +169,8 @@ def padded() -> None:
         certain_glyphs()
 
 
-def keys() -> None:
-    for form in (*FORMS, REST):
+def keys(forms: tuple[str, ...]) -> None:
+    for form in (*forms, REST) if WRITTEN in forms else forms:
         run_old_script(group_keys, form)
         run_old_script(group_keys, form, arguments=("ST",))
 
@@ -150,7 +198,7 @@ def words_read(form: str, written: dict[str, int]) -> str:
     words as the written text was not read.
     """
     seen = words_seen()
-    if form in CUTS and seen == written:
+    if form != WRITTEN and seen == written:
         raise ValueError(f"form {form} reads the same counts of words as the text as written: {seen}")
 
     told = ", ".join(f"{key} {value} (written {written[key]})" for key, value in seen.items())
@@ -251,17 +299,31 @@ def told_certain(label: str, words: list[list[str]]) -> None:
     print(f"  {label:<40}{sum(certain.values()) / glyphs:>7.1%}   {mean:.2f} bits   {len(words)} words   {shown}", flush=True)
 
 
-def keywords() -> None:
+def keywords(forms: tuple[str, ...]) -> None:
     groups = {}
     for path in sorted(Path("period").glob("*.txt")):
         if path.stat().st_size > 400_000:
             groups.setdefault(path.stem.split("_")[0], path.stem)
+    store = OUT / "keyword_cores.jsonl"
+    kept = {(row["name"], row["mend"], row["order"], row["tables"]): row for row in map(json.loads, store.read_text().splitlines())} if store.exists() else {}
     jobs = [(name, mend, order, tables) for name in sorted(groups.values()) for mend in core_gain.MENDS for order in core_gain.ORDERS for tables in FORMS]
-    print(f"{OUT / 'keyword_cores.txt'} ... {len(jobs)} texts to write", file=sys.stderr, flush=True)
+    jobs = [job for job in jobs if job not in kept or (job[3] == WRITTEN and any(form not in kept[job] for form in (*CUTS, *ENDS)))]
+    print(f"{OUT / 'keyword_cores.txt'} ... {len(jobs)} texts to write, {len(kept)} rows kept", file=sys.stderr, flush=True)
     with Pool(WORKERS) as pool:
-        rows = [row for row in pool.imap_unordered(keyword_row, jobs) if row]
+        for done, row in enumerate(pool.imap_unordered(keyword_row, jobs), 1):
+            if done % 50 == 0:
+                print(f"  {done} of {len(jobs)}", file=sys.stderr, flush=True)
+            if not row:
+                continue
 
-    (OUT / "keyword_cores.jsonl").write_text("".join(json.dumps(row) + "\n" for row in sorted(rows, key=lambda r: (r["name"], r["mend"], r["order"], r["tables"]))))
+            key = (row["name"], row["mend"], row["order"], row["tables"])
+            moved = [name for name, value in kept.get(key, {}).items() if row[name] != value]
+            if moved:
+                raise ValueError(f"{key}: written again, the stored numbers do not come out: {moved}")
+            kept[key] = row
+
+    rows = list(kept.values())
+    store.write_text("".join(json.dumps(row) + "\n" for row in sorted(rows, key=lambda r: (r["name"], r["mend"], r["order"], r["tables"]))))
     with (OUT / "keyword_cores.txt").open("w") as out, contextlib.redirect_stdout(out):
         told_keywords(rows)
 
@@ -286,6 +348,11 @@ def keyword_row(job: tuple[str, str, str, str]) -> dict | None:
         cut, share = unglued_machines.cut_like_the_manuscript(text, form)
         row[form] = core_gain.gain(core_gain.cores(cut))
         row[f"{form} cut"] = share
+
+    for form in ENDS:
+        cut = metrics.cut_text(text, form)
+        row[form] = core_gain.gain(core_gain.cores(cut))
+        row[f"{form} cut"] = 1 - sum(len(line) for p in text for line in p) / sum(len(line) for p in cut for line in p)
 
     row[REST] = core_gain.gain(core_gain.cores(pieces_left_out(text)))
     return row
@@ -312,6 +379,8 @@ def told_keywords(rows: list[dict]) -> None:
         ("cipher cut carefully, pieces left out", WRITTEN, REST, REST),
         ("cipher written with the tables of the careful cut", "careful", AS_MADE, "careful"),
         ("cipher written with the tables of the loose cut", "loose", AS_MADE, "loose"),
+        ("cipher cut into standing words", WRITTEN, "standing", "standing"),
+        ("cipher written with the tables of the text cut into standing words", "standing", AS_MADE, "standing"),
     )
     for mend in core_gain.MENDS:
         print(f"\n  {mend}")

@@ -1,0 +1,660 @@
+{
+ "B": {
+  "whole": {
+   "precision": 0.6781934773201149,
+   "recall": 0.8452561902427066,
+   "at random": 0.20483900126549223,
+   "found per space": 1.246334886001471,
+   "words whole": 0.5328116119442137,
+   "length": 4.46132995234556
+  },
+  "first 10000 words": {
+   "precision": 0.683475357989985,
+   "recall": 0.8786988931556359,
+   "at random": 0.20916113486570126,
+   "found per space": 1.2856336119268128,
+   "words whole": 0.5546445355464453,
+   "length": 4.347365263473653
+  },
+  "against loose": {
+   "precision": 0.7875211455997482,
+   "recall": 0.765711662777799,
+   "at random": 0.26256955185505093,
+   "found per space": 0.9723061622614084,
+   "words whole": 0.5140631005205968,
+   "length": 3.5653541106180775
+  },
+  "loose as the text": {
+   "precision": 0.7714878175220321,
+   "recall": 0.8182318011875962,
+   "at random": 0.26642057772309136,
+   "found per space": 1.0605893996041347,
+   "words whole": 0.5640923169147767,
+   "length": 3.5017484264162255
+  },
+  "against standing": {
+   "precision": 0.7608088437782761,
+   "recall": 0.8329672222940087,
+   "at random": 0.23318200992306612,
+   "found per space": 1.0948442951285695,
+   "words whole": 0.5959914380229616,
+   "length": 3.971356294999027
+  },
+  "standing as the text": {
+   "precision": 0.753476245654693,
+   "recall": 0.8693181818181818,
+   "at random": 0.23573904821935077,
+   "found per space": 1.1537433155080214,
+   "words whole": 0.6157152854143757,
+   "length": 3.9091272618214536
+  },
+  "against pieces": {
+   "precision": 0.8220622369093985,
+   "recall": 0.7696217450554307,
+   "at random": 0.27269348974549545,
+   "found per space": 0.9362086111008803,
+   "words whole": 0.5332275810860981,
+   "length": 3.4440581862364574
+  },
+  "pieces as the text": {
+   "precision": 0.8021327014218009,
+   "recall": 0.8167361263434963,
+   "at random": 0.27515239302311545,
+   "found per space": 1.0182057468743146,
+   "words whole": 0.5686019786149695,
+   "length": 3.40031977615669
+  },
+  "shuffled": {
+   "precision": 0.66336784409257,
+   "recall": 0.984187937655297,
+   "at random": 0.2033532384014699,
+   "found per space": 1.4836232211429863,
+   "words whole": 0.6111388861113889,
+   "length": 4.468253174682531
+  },
+  "glyphs shuffled inside words": {
+   "precision": 0.33928138486156234,
+   "recall": 0.7902642873277614,
+   "at random": 0.20916113486570126,
+   "found per space": 2.329229726677208,
+   "words whole": 0.21257874212578742,
+   "length": 4.347365263473653
+  },
+  "chain of order 1": {
+   "precision": 0.5834702821144891,
+   "recall": 0.9623898802800994,
+   "at random": 0.20289655804573994,
+   "found per space": 1.649423989157443,
+   "words whole": 0.5573442655734426,
+   "length": 4.478052194780522
+  },
+  "chain of order 2": {
+   "precision": 0.6397845495462259,
+   "recall": 0.979331375649424,
+   "at random": 0.2029616724738676,
+   "found per space": 1.5307205782697086,
+   "words whole": 0.5986401359864013,
+   "length": 4.4766523347665235
+  },
+  "vocabulary": {
+   "as spaced": [
+    22873,
+    3058,
+    1986,
+    0.6494440810987574,
+    4.46132995234556
+   ],
+   "as found": [
+    27897,
+    504,
+    16,
+    0.031746031746031744,
+    3.657884360325483
+   ]
+  }
+ },
+ "disagreements": {
+  "written words cut": {
+   "all": [
+    7213,
+    22873
+   ],
+   "length 5": [
+    2006,
+    5045
+   ],
+   "written 10 times and more": [
+    2234,
+    17475
+   ],
+   "outside the pattern": [
+    4240,
+    6244
+   ],
+   "first of the line": [
+    873,
+    2478
+   ],
+   "written 2 to 9 times": [
+    2765,
+    3150
+   ],
+   "inside the line": [
+    5215,
+    17932
+   ],
+   "length 3": [
+    672,
+    3821
+   ],
+   "word of the pattern": [
+    2973,
+    16629
+   ],
+   "written once": [
+    2214,
+    2248
+   ],
+   "first behind a drawing": [
+    77,
+    218
+   ],
+   "length 6": [
+    1651,
+    3929
+   ],
+   "length 4": [
+    1248,
+    5616
+   ],
+   "last of the line": [
+    1125,
+    2463
+   ],
+   "length 7": [
+    946,
+    1501
+   ],
+   "written once, 7 glyphs and more": [
+    823,
+    824
+   ],
+   "length 2": [
+    155,
+    1813
+   ],
+   "length 1": [
+    0,
+    604
+   ],
+   "length 8": [
+    381,
+    387
+   ],
+   "length 9+": [
+    154,
+    157
+   ]
+  },
+  "spaces found": {
+   "all": [
+    17239,
+    20395
+   ],
+   "after the first word": [
+    2028,
+    2463
+   ],
+   "certain space": [
+    16042,
+    18576
+   ],
+   "other words": [
+    3717,
+    4502
+   ],
+   "both words longer": [
+    14356,
+    16438
+   ],
+   "inside the line": [
+    13095,
+    15484
+   ],
+   "drawing": [
+    203,
+    215
+   ],
+   "one of the words written once": [
+    2881,
+    3386
+   ],
+   "both words written 10 times and more": [
+    10641,
+    12507
+   ],
+   "before the last word": [
+    2116,
+    2448
+   ],
+   "a word of one or two glyphs beside": [
+    2883,
+    3957
+   ],
+   "uncertain space": [
+    994,
+    1604
+   ]
+  },
+  "inside": {
+   "found boundaries inside written words": 8180,
+   "of them where the cut to the end cuts": 3657
+  },
+  "commonest cuts": [
+   [
+    "qok ol",
+    67
+   ],
+   [
+    "ch or",
+    52
+   ],
+   [
+    "y keey",
+    50
+   ],
+   [
+    "ol y",
+    47
+   ],
+   [
+    "che dal",
+    44
+   ],
+   [
+    "che ar",
+    44
+   ],
+   [
+    "l ol",
+    35
+   ],
+   [
+    "che o",
+    33
+   ],
+   [
+    "y kar",
+    32
+   ],
+   [
+    "qok chey",
+    32
+   ],
+   [
+    "ch kain",
+    31
+   ],
+   [
+    "ch odain",
+    31
+   ],
+   [
+    "che ol",
+    29
+   ],
+   [
+    "l kedy",
+    28
+   ],
+   [
+    "oke ody",
+    27
+   ],
+   [
+    "qop chedy",
+    26
+   ],
+   [
+    "ch l",
+    26
+   ],
+   [
+    "qok or",
+    26
+   ],
+   [
+    "ch dain",
+    25
+   ],
+   [
+    "ch okain",
+    23
+   ],
+   [
+    "l keey",
+    22
+   ],
+   [
+    "ol dy",
+    20
+   ],
+   [
+    "qok am",
+    20
+   ],
+   [
+    "qoke ol",
+    20
+   ],
+   [
+    "qok chedy",
+    20
+   ],
+   [
+    "ch ol",
+    19
+   ],
+   [
+    "o keeey",
+    19
+   ],
+   [
+    "chee s",
+    19
+   ],
+   [
+    "l or",
+    19
+   ],
+   [
+    "yk chedy",
+    18
+   ],
+   [
+    "ch ckhdy",
+    18
+   ],
+   [
+    "qo ain",
+    17
+   ],
+   [
+    "qop chdy",
+    17
+   ],
+   [
+    "ol kar",
+    17
+   ],
+   [
+    "o ain",
+    16
+   ],
+   [
+    "che y",
+    16
+   ],
+   [
+    "al y",
+    16
+   ],
+   [
+    "che oky",
+    15
+   ],
+   [
+    "che ckhey",
+    15
+   ],
+   [
+    "che s",
+    15
+   ]
+  ],
+  "commonest glued": [
+   [
+    "or+ain",
+    70
+   ],
+   [
+    "chedy+qokedy",
+    47
+   ],
+   [
+    "chey+qokain",
+    43
+   ],
+   [
+    "ol+chedy",
+    43
+   ],
+   [
+    "s+ain",
+    40
+   ],
+   [
+    "ar+ain",
+    37
+   ],
+   [
+    "qokain+chedy",
+    35
+   ],
+   [
+    "qokal+chedy",
+    32
+   ],
+   [
+    "r+ain",
+    31
+   ],
+   [
+    "qokedy+qokedy",
+    19
+   ],
+   [
+    "chedy+qokar",
+    17
+   ],
+   [
+    "okain+chckhy",
+    16
+   ],
+   [
+    "ol+kain",
+    16
+   ],
+   [
+    "ar+al",
+    14
+   ],
+   [
+    "l+chedy",
+    14
+   ],
+   [
+    "ol+chey",
+    14
+   ],
+   [
+    "ol+ain",
+    14
+   ],
+   [
+    "okar+ar",
+    13
+   ],
+   [
+    "dain+chckhy",
+    13
+   ],
+   [
+    "okain+okar",
+    13
+   ],
+   [
+    "o+l",
+    13
+   ],
+   [
+    "chey+okain",
+    12
+   ],
+   [
+    "chedy+qokain",
+    12
+   ],
+   [
+    "ain+okain",
+    11
+   ],
+   [
+    "chey+qokeey",
+    11
+   ],
+   [
+    "qokain+cheol",
+    11
+   ],
+   [
+    "chey+qol",
+    10
+   ],
+   [
+    "ches+ain",
+    9
+   ],
+   [
+    "qokol+chedy",
+    9
+   ],
+   [
+    "dal+chedy",
+    9
+   ],
+   [
+    "ol+keedy",
+    9
+   ],
+   [
+    "or+air",
+    8
+   ],
+   [
+    "ol+cheol",
+    8
+   ],
+   [
+    "l+keedy",
+    8
+   ],
+   [
+    "char+ain",
+    7
+   ],
+   [
+    "s+ar",
+    7
+   ],
+   [
+    "r+ol",
+    7
+   ],
+   [
+    "checkhy+qokal",
+    7
+   ],
+   [
+    "qol+chedy",
+    7
+   ],
+   [
+    "chedy+qol",
+    7
+   ]
+  ]
+ },
+ "A": {
+  "whole": {
+   "precision": 0.6068344252531268,
+   "recall": 0.8644607063315304,
+   "at random": 0.22520241706274333,
+   "found per space": 1.4245413087283911,
+   "words whole": 0.4681838871187984,
+   "length": 3.9531178880291304
+  },
+  "first 10000 words": {
+   "precision": 0.6118959107806692,
+   "recall": 0.8681434599156118,
+   "at random": 0.22532681896210222,
+   "found per space": 1.4187763713080168,
+   "words whole": 0.4808,
+   "length": 3.9333
+  },
+  "against loose": {
+   "precision": 0.6963222156045265,
+   "recall": 0.8099237963283685,
+   "at random": 0.2758126537533736,
+   "found per space": 1.1631451333564253,
+   "words whole": 0.5101495726495726,
+   "length": 3.3138736263736264
+  },
+  "loose as the text": {
+   "precision": 0.6931729264475743,
+   "recall": 0.8117983963344788,
+   "at random": 0.2790920716112532,
+   "found per space": 1.1711340206185568,
+   "words whole": 0.5091,
+   "length": 3.255
+  },
+  "against standing": {
+   "precision": 0.6878350208457416,
+   "recall": 0.8521490499907766,
+   "at random": 0.2589505361962311,
+   "found per space": 1.2388858144253827,
+   "words whole": 0.5444426520406517,
+   "length": 3.5025810614615263
+  },
+  "standing as the text": {
+   "precision": 0.7015532544378699,
+   "recall": 0.8726854514088557,
+   "at random": 0.26277614917344133,
+   "found per space": 1.2439332949971247,
+   "words whole": 0.5755,
+   "length": 3.4394
+  },
+  "against pieces": {
+   "precision": 0.7284097677188803,
+   "recall": 0.8212187342622125,
+   "at random": 0.28455420478158067,
+   "found per space": 1.1274131274131274,
+   "words whole": 0.5388270230141055,
+   "length": 3.2238307349665924
+  },
+  "pieces as the text": {
+   "precision": 0.7230985632472622,
+   "recall": 0.8217629595798127,
+   "at random": 0.28789323164918973,
+   "found per space": 1.13644667732359,
+   "words whole": 0.5401839264294283,
+   "length": 3.165433826469412
+  },
+  "vocabulary": {
+   "as spaced": [
+    10985,
+    2299,
+    1535,
+    0.6676816006959547,
+    3.9531178880291304
+   ],
+   "as found": [
+    14988,
+    305,
+    4,
+    0.013114754098360656,
+    2.897317854283427
+   ]
+  }
+ }
+}

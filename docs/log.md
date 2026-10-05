@@ -3460,3 +3460,18 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - značky u slov: 75 % z řady, z nich 83 % z míst 1–7; `@169`–`@171` u slov nikdy. 4. prstenec: krok 4× z 22 (3,67); podposloupnost se 3. prstencem 7 z 11 (5,45).
 - týž den z hlavní relace do `ZNACKY.md` (pozorování, neměřeno): střed f57v, průchody řady f f p p, cyklus sloupce f49v přes hranice odstavců (řádky 1–13, 14–17, 18–26).
 - → souřadnice ne; „značky = stav po slově před“ jako slabá stopa předáno do stavby kol.
+
+### Krajní podoby textu, jazyky stejnou cestou, srovnání dvou zdrojů (`scripts/corpus.py`, `metrics.py`, `extreme_corpora.py`, `found_spaces.py`, `recheck_exclusions.py`, `system_diagram.py`; `data/extreme/`, `data/found_spaces/`, `data/metrics/`; `docs/pozorovani/krajni_korpusy.md`, `SYSTEM.md`, `docs/system/`; FAKTA A45 až A48, C12 až C15; subagent, asi 4 hodiny)
+
+- korpus: nové sloupce `broken`, `part`, `part_place`, `part_length`, `pieces`, `standing`, `pieces_stem`, `standing_stem`; starých 26 sloupců bajt po bajtu stejných. `<->` 746, `<~>` 6; 616 z 4 130 řádků odstavců přerušených. Za kresbou 41,6 %, začátek řádku 48,3 %, uvnitř 15,6 %. Slitá dvojice vrácena správně: `pieces` 93,7 %, `standing` 74,0 %. Testů 21.
+- kontrola podob (čtyři texty beze slov, dvě semínka): podíl slov jednou v `pieces` 44,8 % rukopis, 43,6 / 45,5 / 44,8 / 42,5 % kontroly. Měr oddělujících B od všech kontrol 11 / 11 / 14 / 16 / 14 / 10. Řetěz řádu 2: 19 až 23 z 36.
+- reference po podobách (psaný / očištěný / opatrný / volný / samostatná / do konce): liché proti tabulce B 36 / 36 / 36 / 36 / 34 / 35; půlky B 23, 26 / 25, 28 / 26, 21 / 25, 21 / 21, 23 / 26, 22; A proti B 24 / 23 / 18 / 17 / 20 / 19.
+- nalezené mezery (model slov po Goldwaterové, α 20): jazyky 0,48 / 0,83; B 0,68 / 0,85; A 0,61 / 0,86; sekaný jazyk 0,30 / 0,55; řetěz řádu 2 0,64 / 0,98. Předpověď před během (přesnost 0,8–0,95) byla špatně.
+- stroje, 822 běhů proti `standing`, 89 min: návod 24, Naibbe 18, S5a 20, S1 16, P4 18, M7 A 8, typický 11. Slova jednou: B 65,8 / 65,3 / 61,3 / 54,0 / 53,6; v rozsahu 1 / 2 / 1 / 0 / 4 ze 73. Slepené zvykem rukopisu: všech 73 nad rukopisem (zamíchaná písmena 3,0 → 76,6; M7 A 10,6 → 69,5; S1 38,7 → 68,0).
+- ověření uložených běhů: první text každého ze 73 strojů vyšel přesně; `similar` shodně v 814 z 822.
+- jazyky, 83 textů: 7 / 4 / 2 měr; návaznost 0,302 / 0,206 / 0,288; různá slova v 9 000 2 303 / 3 304 / 2 336; jednou 63,0 / 71,6 / 67,1 %; délka 4,54 / 5,34 / 4,59; šev 0,077 / 0,067 / 0,079 (B 0,245). V rozsahu B: šev 6 z 83, rozpětí délky 6, návaznost 0. Nejnižší návaznost 0,012.
+- srovnání oběma směry: A–B 24 / 25; latina 25 / 23; italština 18 / 20; příbuzné 13 / 14 a 21 / 20; nepříbuzné 11 / 10 a 12 / 8; návod 26 / 20.
+- rozvržení: A s kresbou proti A bez kresby víc než A bez kresby proti souvislému B jen v 5 mírách z 38.
+- vyloučení na `standing`: pořadí 275 / pod 30 tisícin bitu; výplň 9,6 %; klíče z nad +400, rukopis 0 až 2 koncovky. Hesla nepřepočítána.
+- neuděláno: jazyky jen jeden text na skupinu (asi 590 neměřeno), jazyky na společné půdě (nalezené mezery neprošly), hesla.
+- → opravit v přehledech: šev „nemá žádný jazyk“, „nejméně 0,020“, „bohatý slovník jako jazyk“ opřené o podíl slov jednou; domněnka o rozsekaném textu u A a B neplatí.

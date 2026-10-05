@@ -1,6 +1,6 @@
 # Míry: co se na každém textu počítá
 
-Druhý box [systému měření](../../SYSTEM.md). Jedna funkce (`measured` ve `scripts/metrics.py`) vezme text jako odstavce řádků slov a vrátí 38 čísel. Stejná funkce měří rukopis i výstup stroje. Hodnoty pro rukopis jsou v [tabulkách](tabulky.md).
+Třetí box [systému měření](../../SYSTEM.md). Jedna funkce (`measured` ve `scripts/metrics.py`) vezme text jako odstavce řádků slov a vrátí 38 čísel. Stejná funkce měří rukopis i výstup stroje. Hodnoty pro rukopis jsou v [tabulkách](tabulky.md).
 
 Prvních 21 měr je síto faktů (`scripts/facts.py`), zbylých 17 pochází ze souhrnu strojů (`scripts/unglued_machines.py`). Kde míra odečítá náhodu, je řečeno jak.
 
@@ -66,6 +66,27 @@ Konec slova a začátek dalšího na sobě v rukopisu závisí silněji než v j
 | vlastní opakovaná slova | má úsek 90 slov slova, která se opakují jen v něm? | podíl úseků; měří téma |
 | slova vázaná na odstavec | drží se slova svého úseku víc než při rozdání náhodou? | poměr; 1 znamená žádné téma |
 | jednou: začátek řádku proti vnitřku | stojí slova psaná jednou častěji na začátku řádku? | poměr podílů u řádků s pěti a více slovy |
+
+## Které míry platí ve které podobě
+
+Od 5. 10. 2026 musí každá míra v každé podobě textu projít kontrolou: pozná rukopis od vlastních znaků, ze kterých někdo odstranil slova? Čtyři takové texty z jazyka B (řádky a počty slov zůstávají): znaky zamíchané uvnitř každého slova; znaky rozdané přes celý text; slova losovaná znak po znaku podle jednoho a podle dvou předchozích znaků. Každý prošel vrstvami podoby jako stroj. Míra v podobě **platí**, když žádný z těch čtyř textů neleží v rozsahu B (`scripts/extreme_corpora.py earn`, výpis `data/extreme/corpora_run.txt`).
+
+| podoba | měr z 36, které poznají rukopis od všech čtyř kontrol | jen od znaků zamíchaných ve slovech | jen od slov losovaných podle dvou znaků |
+|---|---|---|---|
+| jak je psán | 11 | 24 | 17 |
+| očištěný | 11 | 25 | 14 |
+| opatrně rozdělený | 14 | 29 | 17 |
+| volně rozdělený | 16 | 32 | 17 |
+| na samostatná slova | 14 | 27 | 15 |
+| do konce (jen studie) | 10 | 22 | 13 |
+
+- **Ve všech podobách platí:** šev (všechny tři míry švu uvnitř řádku), `qok` po `-y`, `ok` po `-n`, obliba koncovek a arch → zadní kus. To jsou vlastnosti textu, které neudělá ani tvar slova, ani mezery.
+- **Podíl slov psaných jednou** v textu, jak je psán, a v očištěném nepozná rukopis od slov losovaných podle dvou předchozích znaků (69 % proti 65 %). Po opatrném a volném řezu a po řezu na samostatná slova ho pozná. Po řezu do konce ho nepozná od žádné kontroly; proto ta podoba není korpusem měření.
+- **Nikde neplatí** (text beze slov je vždy v rozsahu): bity na znak a pevnost pozic (losovaná slova je mají stejné), šev přes konec řádku (rukopis ho nemá, kontroly taky ne), vlastní opakovaná slova, slova vázaná na úsek, délka slova. To nejsou špatné míry; jen říkají „stroj tohle nesmí pokazit“, ne „tohle má jen rukopis“.
+- **Návaznost slov** platí až po řezu: v psaném textu je u rukopisu skoro nula a u textů beze slov taky.
+- Po řezu do konce vyrábí šev zčásti řez sám: text se zamíchanými znaky má po něm 0,21 bitu švu (rukopis 0,41), protože sousední kusy jednoho slova k sobě pasují pravidlem řezu.
+
+Počet „stroj má N měr v rozsahu“ se dál počítá ze všech 36. Kontrola říká, o které z nich se má opřít tvrzení, že stroj něco umí.
 
 ## Co o mírách vědět
 

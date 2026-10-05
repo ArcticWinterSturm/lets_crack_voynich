@@ -5,6 +5,8 @@ glyphs that carry under 0.5 bits given the glyph before (the space is a context 
   Voynich B, careful, plain EVA letters      8.7%   1.94 bits   27682 words   c>h 86%, q>o 98%
   Voynich B, loose                           9.6%   2.08 bits   28871 words   q>o 98%, ii>n 95%, sh>e 71%, i>n 73%, iii>n 91%
   Voynich B, loose, plain EVA letters        8.7%   1.96 bits   28871 words   c>h 86%, q>o 98%
+  Voynich B, standing                        9.6%   2.09 bits   26005 words   q>o 98%, ii>n 95%, sh>e 71%, i>n 73%, iii>n 91%
+  Voynich B, standing, plain EVA letters     8.7%   1.97 bits   26005 words   c>h 86%, q>o 98%
   Latin                                      1.8%   3.29 bits   20570 words   q>u 100%
   German                                     3.1%   3.15 bits   10524 words   c>h 85%
   Old Czech                                  0.0%   3.50 bits   23000 words   

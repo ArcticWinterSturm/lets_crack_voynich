@@ -24,3 +24,11 @@ ends: a last word in m is marked when its forms in r and l stand before the last
     cham m>rl (66 36), cham m>rl (66 36), cthom m>lr (38 32), shom m>lr (172 104), otchom m>lr (28 13), cthom m>lr (38 32), m m>lr (144 112), qokam m>lr (156 134), dam m>rl (207 135), shom m>lr (172 104), okchom m>rl (14 9), okam m>rl (109 99)
 39026 words written to corpus/tokens.tsv; unreadable 308, rare glyph 588
 cut carefully 6929, loosely 9297
+cut to the end 10668 (in two 9379, in three 1096, in more 193), into words standing 10 times and more (408 words) 4522
+lines of the text of paragraphs 4130, broken by a drawing 616; pieces of writing 4882
+
+pieces, standing: neighbours of the pattern glued and cut again (known answer)
+  glued     chains   still one word of the pattern   to the end: right  other cut   standing: right  other cut  left whole
+  2           9393                            4.7%               93.7%       1.6%             74.0%       9.3%       12.0%
+  3           4598                            0.2%               88.4%      11.4%             64.5%      23.7%       11.6%
+  words outside the pattern in the text of paragraphs: 8700 of 34390 (25.3%); the layer pieces cuts all of them, the layer standing 3713

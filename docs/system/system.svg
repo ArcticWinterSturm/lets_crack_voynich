@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 428" role="img" aria-label="Schéma měření" style="max-width:100%;height:auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 584" role="img" aria-label="Schéma měření" style="max-width:100%;height:auto">
 <style>
 .box { fill: var(--panel, #f2efe7); stroke: var(--line, #ddd7c9); stroke-width: 1.5; }
 a:hover .box { stroke: var(--accent, #8a4b12); }
@@ -8,35 +8,31 @@ text { fill: var(--text, #22201c); font: 14px system-ui, sans-serif; }
 .note { fill: var(--muted, #6d675c); font-size: 13px; }
 .arrow { stroke: var(--muted, #6d675c); stroke-width: 1.5; fill: none; marker-end: url(#head); }
 .back { stroke-dasharray: 5 4; }
+.refused { stroke-dasharray: 5 4; fill: none; }
 #head path { fill: var(--muted, #6d675c); }
 </style>
 <defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
-<text class="title" x="110.0" y="34" text-anchor="middle">1. Korpusy</text>
-<text class="title" x="364.0" y="34" text-anchor="middle">2. Měření</text>
-<text class="title" x="633.0" y="34" text-anchor="middle">3. Tabulky</text>
-<text class="title" x="902.0" y="34" text-anchor="middle">4. Stroje</text>
-<a href="docs/system/korpusy.md#jak-je-psan"><rect class="box" x="12" y="64" width="196" height="56" rx="8"/><text class="link" x="110.0" y="97.0" text-anchor="middle">jak je psán</text></a>
-<a href="docs/system/tabulky.md#jak-je-psan"><rect class="box" x="520" y="64" width="226" height="56" rx="8"/><text class="link" x="633.0" y="97.0" text-anchor="middle">tabulka: jak je psán</text></a>
-<path class="arrow" d="M214 92.0 L266 92.0"/>
-<path class="arrow" d="M462 92.0 L514 92.0"/>
-<path class="arrow" d="M802 92.0 L752 92.0"/>
-<a href="docs/system/korpusy.md#ocisteny"><rect class="box" x="12" y="142" width="196" height="56" rx="8"/><text class="link" x="110.0" y="175.0" text-anchor="middle">očištěný</text></a>
-<a href="docs/system/tabulky.md#ocisteny"><rect class="box" x="520" y="142" width="226" height="56" rx="8"/><text class="link" x="633.0" y="175.0" text-anchor="middle">tabulka: očištěný</text></a>
-<path class="arrow" d="M214 170.0 L266 170.0"/>
-<path class="arrow" d="M462 170.0 L514 170.0"/>
-<path class="arrow" d="M802 170.0 L752 170.0"/>
-<a href="docs/system/korpusy.md#opatrne-rozdeleny"><rect class="box" x="12" y="220" width="196" height="56" rx="8"/><text class="link" x="110.0" y="253.0" text-anchor="middle">opatrně rozdělený</text></a>
-<a href="docs/system/tabulky.md#opatrne-rozdeleny"><rect class="box" x="520" y="220" width="226" height="56" rx="8"/><text class="link" x="633.0" y="253.0" text-anchor="middle">tabulka: opatrně rozdělený</text></a>
-<path class="arrow" d="M214 248.0 L266 248.0"/>
-<path class="arrow" d="M462 248.0 L514 248.0"/>
-<path class="arrow" d="M802 248.0 L752 248.0"/>
-<a href="docs/system/korpusy.md#volne-rozdeleny"><rect class="box" x="12" y="298" width="196" height="56" rx="8"/><text class="link" x="110.0" y="331.0" text-anchor="middle">volně rozdělený</text></a>
-<a href="docs/system/tabulky.md#volne-rozdeleny"><rect class="box" x="520" y="298" width="226" height="56" rx="8"/><text class="link" x="633.0" y="331.0" text-anchor="middle">tabulka: volně rozdělený</text></a>
-<path class="arrow" d="M214 326.0 L266 326.0"/>
-<path class="arrow" d="M462 326.0 L514 326.0"/>
-<path class="arrow" d="M802 326.0 L752 326.0"/>
-<a href="docs/system/miry.md"><rect class="box" x="272" y="64" width="184" height="290" rx="8"/></a><a href="docs/system/miry.md"><text class="title link" x="364.0" y="93.16666666666667" text-anchor="middle">jedna sada 38 měr</text></a><a href="docs/system/miry.md#znaky-a-slovo"><text class="link" x="364.0" y="141.5" text-anchor="middle">znaky a slovo</text></a><a href="docs/system/miry.md#slovnik"><text class="link" x="364.0" y="189.83333333333334" text-anchor="middle">slovník</text></a><a href="docs/system/miry.md#sev-mezi-slovy"><text class="link" x="364.0" y="238.16666666666669" text-anchor="middle">šev mezi slovy</text></a><a href="docs/system/miry.md#poradi-slov"><text class="link" x="364.0" y="286.5" text-anchor="middle">pořadí slov</text></a><a href="docs/system/miry.md#stranka-a-arch"><text class="link" x="364.0" y="334.83333333333337" text-anchor="middle">stránka a arch</text></a>
-<a href="docs/system/stroje.md"><rect class="box" x="808" y="64" width="188" height="290" rx="8"/></a><a href="docs/system/stroje.md"><text class="title link" x="902.0" y="105.25" text-anchor="middle">stroj napíše text</text></a><a href="docs/system/stroje.md#stejna-uprava-jako-korpus"><text class="link" x="902.0" y="177.75" text-anchor="middle">projde stejnou úpravou</text></a><a href="docs/system/stroje.md"><text class="link" x="902.0" y="250.25" text-anchor="middle">změří se stejnou sadou</text></a><a href="docs/system/stroje.md#kdy-stroj-sedi"><text class="link" x="902.0" y="322.75" text-anchor="middle">sedí, když je v rozsahu</text></a>
-<path class="arrow back" d="M902.0 354 V388 H110.0 V356"/>
-<a href="docs/system/stroje.md#stejna-uprava-jako-korpus"><text class="note link" x="506.0" y="408" text-anchor="middle">text stroje projde stejnými vrstvami jako korpus, proti jehož tabulce se měří</text></a>
+<text class="title" x="119.0" y="34" text-anchor="middle">1. Zdroje textu</text>
+<text class="title" x="383.0" y="34" text-anchor="middle">2. Podoby textu</text>
+<text class="title" x="632.0" y="34" text-anchor="middle">3. Míry</text>
+<text class="title" x="878.0" y="34" text-anchor="middle">4. Srovnání</text>
+<a href="docs/system/tabulky.md#jak-tabulky-cist"><rect class="box" x="12" y="64" width="214" height="50" rx="8"/><text class="link" x="119.0" y="94.0" text-anchor="middle">kusy rukopisu: A, B, ruce</text></a>
+<a href="docs/system/korpusy.md#radky-prerusene-kresbou"><rect class="box" x="12" y="130" width="214" height="50" rx="8"/><text class="link" x="119.0" y="160.0" text-anchor="middle">souvislý a přerušený text</text></a>
+<a href="docs/system/stroje.md"><rect class="box" x="12" y="196" width="214" height="50" rx="8"/><text class="link" x="119.0" y="226.0" text-anchor="middle">stroje a šifry</text></a>
+<a href="docs/system/jazyky.md"><rect class="box" x="12" y="262" width="214" height="50" rx="8"/><text class="link" x="119.0" y="292.0" text-anchor="middle">texty jazyků</text></a>
+<a href="docs/system/jazyky.md#jazyk-poskozeny-stejne-jako-rukopis"><rect class="box" x="12" y="328" width="214" height="50" rx="8"/><text class="link" x="119.0" y="358.0" text-anchor="middle">jazyky slepené a rozdělené</text></a>
+<a href="docs/system/korpusy.md#jak-je-psan"><rect class="box" x="270" y="64" width="226" height="50" rx="8"/><text class="link" x="383.0" y="94.0" text-anchor="middle">jak je psán</text></a>
+<a href="docs/system/korpusy.md#ocisteny"><rect class="box" x="270" y="130" width="226" height="50" rx="8"/><text class="link" x="383.0" y="160.0" text-anchor="middle">očištěný</text></a>
+<a href="docs/system/korpusy.md#opatrne-rozdeleny"><rect class="box" x="270" y="196" width="226" height="50" rx="8"/><text class="link" x="383.0" y="226.0" text-anchor="middle">opatrně rozdělený</text></a>
+<a href="docs/system/korpusy.md#volne-rozdeleny"><rect class="box" x="270" y="262" width="226" height="50" rx="8"/><text class="link" x="383.0" y="292.0" text-anchor="middle">volně rozdělený</text></a>
+<a href="docs/system/korpusy.md#rozdeleny-na-samostatna-slova"><rect class="box" x="270" y="328" width="226" height="50" rx="8"/><text class="link" x="383.0" y="358.0" text-anchor="middle">na samostatná slova</text></a>
+<a href="docs/system/korpusy.md#rozdeleny-do-konce-jen-studie"><rect class="box refused" x="270" y="394" width="226" height="50" rx="8"/><text class="link" x="383.0" y="424.0" text-anchor="middle">rozdělený do konce: neprošel</text></a>
+<a href="docs/system/korpusy.md#co-se-korpusem-nestalo"><rect class="box refused" x="270" y="460" width="226" height="50" rx="8"/><text class="link" x="383.0" y="490.0" text-anchor="middle">nalezené mezery: neprošly</text></a>
+<a href="docs/system/miry.md"><rect class="box" x="540" y="64" width="184" height="446" rx="8"/></a><a href="docs/system/miry.md"><text class="title link" x="632.0" y="100.85714285714286" text-anchor="middle">jedna sada 38 měr</text></a><a href="docs/system/miry.md#znaky-a-slovo"><text class="link" x="632.0" y="164.57142857142856" text-anchor="middle">znaky a slovo</text></a><a href="docs/system/miry.md#slovnik"><text class="link" x="632.0" y="228.28571428571428" text-anchor="middle">slovník</text></a><a href="docs/system/miry.md#sev-mezi-slovy"><text class="link" x="632.0" y="292.0" text-anchor="middle">šev mezi slovy</text></a><a href="docs/system/miry.md#poradi-slov"><text class="link" x="632.0" y="355.7142857142857" text-anchor="middle">pořadí slov</text></a><a href="docs/system/miry.md#stranka-a-arch"><text class="link" x="632.0" y="419.42857142857144" text-anchor="middle">stránka a arch</text></a><a href="docs/system/miry.md#ktere-miry-plati-ve-ktere-podobe"><text class="link" x="632.0" y="483.14285714285717" text-anchor="middle">které míry kde platí</text></a>
+<a href="docs/system/srovnani.md"><rect class="box" x="768" y="64" width="220" height="446" rx="8"/></a><a href="docs/system/srovnani.md"><text class="title link" x="878.0" y="96.875" text-anchor="middle">srovnání dvou zdrojů</text></a><a href="docs/system/srovnani.md#jak-se-dela-rozsah"><text class="link" x="878.0" y="152.625" text-anchor="middle">rozsah z celku a půlek</text></a><a href="docs/system/srovnani.md#proc-obema-smery"><text class="link" x="878.0" y="208.375" text-anchor="middle">oběma směry</text></a><a href="docs/system/srovnani.md#tri-reference-skaly"><text class="link" x="878.0" y="264.125" text-anchor="middle">tři reference škály</text></a><a href="docs/system/srovnani.md#pravitko-mezi-jazyky"><text class="link" x="878.0" y="319.875" text-anchor="middle">pravítko mezi jazyky</text></a><a href="docs/system/tabulky.md"><text class="link" x="878.0" y="375.625" text-anchor="middle">tabulky rukopisu</text></a><a href="docs/system/vysledky_stroju.md"><text class="link" x="878.0" y="431.375" text-anchor="middle">výsledky strojů</text></a><a href="docs/system/vysledky_jazyku.md"><text class="link" x="878.0" y="487.125" text-anchor="middle">výsledky jazyků</text></a>
+<path class="arrow" d="M232 287.0 L264 287.0"/>
+<path class="arrow" d="M502 287.0 L534 287.0"/>
+<path class="arrow" d="M730 287.0 L762 287.0"/>
+<path class="arrow back" d="M878.0 510 V544 H119.0 V512"/>
+<a href="docs/system/srovnani.md"><text class="note link" x="498.5" y="564" text-anchor="middle">srovnávají se vždy dva zdroje v téže podobě: jeden dává rozsah, druhý se do něj má vejít</text></a>
 </svg>

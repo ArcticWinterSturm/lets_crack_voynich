@@ -1,6 +1,6 @@
-# Korpusy: čtyři podoby téhož textu
+# Korpusy: pět podob téhož textu a jedna studie
 
-První box [systému měření](../../SYSTEM.md). Přepis rukopisu (`data/ZL3b-n.txt`) se nikdy nepřepisuje. Všech 39 026 slov je v jedné tabulce `data/corpus/tokens.tsv`, každé na svém řádku s polohou a s tím, co z něj udělá která úprava. Korpus je pak jen seznam vrstev, které se zapnou. Sloupce tabulky a čtení z Pythonu popisuje [normalizovaný korpus](../pozorovani/normalizovany_korpus.md).
+Druhý box [systému měření](../../SYSTEM.md). Přepis rukopisu (`data/ZL3b-n.txt`) se nikdy nepřepisuje. Všech 39 026 slov je v jedné tabulce `data/corpus/tokens.tsv`, každé na svém řádku s polohou a s tím, co z něj udělá která úprava. Korpus je pak jen seznam vrstev, které se zapnou. Sloupce tabulky a čtení z Pythonu popisuje [normalizovaný korpus](../pozorovani/normalizovany_korpus.md).
 
 ## Krátce
 
@@ -10,10 +10,14 @@ První box [systému měření](../../SYSTEM.md). Přepis rukopisu (`data/ZL3b-n
 | očištěný | šum, znaky navíc | pryč jsou slova se vzácným znakem a znak před prvním slovem řádku a odstavce | 22 873 |
 | opatrně rozdělený | k tomu opatrný řez | slitá slova rozdělená tam, kde rukopis sám píše kus i zvlášť | víc o šestinu |
 | volně rozdělený | k tomu volný řez | rozdělené každé slovo, které jde složit ze dvou slov vzorce | víc o čtvrtinu |
+| rozdělený na samostatná slova | místo toho řez na slova, která stojí i sama | slovo mimo vzorec rozdělené, jen když je celé řetízkem slov psaných samostatně aspoň desetkrát | 25 695 |
+| rozdělený do konce (jen studie) | místo toho řez až do konce | každé slovo mimo vzorec rozdělené na slova vzorce | 29 629 |
 
-Ve všech čtyřech se navíc slučují volné varianty znaků (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`), jak to dělaly staré skripty.
+Prvních pět je v systému měření a zkoušejí se proti nim stroje. Šestý má tabulku, ale stroje se proti němu nezkoušejí: [neobstál v kontrole](#rozdeleny-do-konce-jen-studie).
 
-## Tytéž řádky ve čtyřech podobách
+Ve všech se navíc slučují volné varianty znaků (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`), jak to dělaly staré skripty.
+
+## Tytéž řádky ve všech podobách
 
 Řádek f34v.6, ruka 2:
 
@@ -23,6 +27,8 @@ Ve všech čtyřech se navíc slučují volné varianty znaků (`t`→`k`, `f`�
 | očištěný | `chedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain` |
 | opatrně rozdělený | `ched ar shear qokchdy qokees cheol y pchdaiin chedy l r ar ched ain` |
 | volně rozdělený | `che dar shear qokchdy qokees cheol ypch daiin chedy l r ar che dain` |
+| na samostatná slova | `chedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain` |
+| do konce | `che dar shear qokchdy qokees cheol ypch daiin chedy l r ar che dain` |
 
 Řádek f50r.4, ruka 2:
 
@@ -32,6 +38,8 @@ Ve všech čtyřech se navíc slučují volné varianty znaků (`t`→`k`, `f`�
 | očištěný | `chdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols` |
 | opatrně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` |
 | volně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` |
+| na samostatná slova | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ols` |
+| do konce | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` |
 
 Řádek f58v.20, ruka 3:
 
@@ -41,8 +49,10 @@ Ve všech čtyřech se navíc slučují volné varianty znaků (`t`→`k`, `f`�
 | očištěný | `olain ar ykeain qokeey otal chol okal ar chkalarol` |
 | opatrně rozdělený | `ol ain ar ykeain qokeey otal chol okal ar chkal ar ol` |
 | volně rozdělený | `ol ain ar ykeain qokeey otal chol okal ar chkalarol` |
+| na samostatná slova | `olain ar ykeain qokeey otal chol okal ar chkal ar ol` |
+| do konce | `ol ain ar ykeain qokeey otal chol okal ar chkal ar ol` |
 
-Na příkladech je vidět každá vrstva: `p` a `t` před prvním slovem zmizí, `chhty` vypadne jako šum, `alol` se rozdělí na `al ol`. A taky to, kde se podoby rozcházejí: opatrný řez dělí `chedar` na `ched ar`, volný na `che dar`.
+Na příkladech je vidět každá vrstva: `p` a `t` před prvním slovem zmizí, `chhty` vypadne jako šum, `alol` se rozdělí na `al ol`. A taky to, kde se podoby rozcházejí: opatrný řez dělí `chedar` na `ched ar`, volný na `che dar`, řez na samostatná slova ho nechá celé (`che` samo skoro nestojí) a `chkalarol`, které volný řez nechal, rozdělí na tři.
 
 ## Jak je psán
 
@@ -78,6 +88,40 @@ Místo opatrného řezu volný: rozdělí se každé slovo mimo vzorec, které j
 - **Kontrola:** 82 až 95 % hranic správně, ale 8,9 % slov řízne vedle. Na příkladech výš je to vidět (`she oky`, `che dar`).
 - **K čemu je:** horní mez. Co drží i po volném řezu, není věc mezer.
 
+## Rozdělený na samostatná slova
+
+Opatrná mez toho, co může schovávat psaní mezer. Slovo, které nesedí do [vzorce slova](../../VLASTNOSTI.md), se rozdělí jen tehdy, když je celé řetízkem slov, která rukopis píše samostatně aspoň desetkrát (takových slov je 408); bere se nejméně kusů a při shodě ty častější. Jinak zůstane celé. Na rozdíl od opatrného a volného řezu se nezastaví u dvou kusů.
+
+- **Kolik:** 4 522 slov z 39 026; v textu odstavců 3 713 z 8 700 slov mimo vzorec.
+- **Kontrola:** sousední slova vzorce slepená po dvou a po třech a rozdělená znovu. Po dvou vrátí správně 74,0 %, jinak rozdělí 9,3 %, celé nechá 12,0 % (4,7 % slepenců je samo slovem vzorce a nepozná se). Po třech 64,5 / 23,7 / 11,6 %.
+- **U stroje:** slova, která stojí samostatně, se berou z textu stroje (aspoň desetkrát). Stroj, který kusy samostatně nepíše, se nerozdělí.
+- **Obstál v kontrole se zamíchanými znaky, u slov jednou těsně:** rukopis má 54 % různých slov psaných jednou, čtyři texty beze slov 63 až 81 % ([krajní korpusy](../pozorovani/krajni_korpusy.md)). Rukopis vedený cestou stroje má 60 %, protože slova stojící samostatně se pak berou jen z jeho 23 000 slov; stroj je tím v téhle míře o pár bodů zvýhodněný.
+
+## Rozdělený do konce (jen studie)
+
+Horní mez: každé slovo mimo vzorec se rozdělí na slova vzorce, na nejméně kusů, při shodě na ty častější (pravidlo ze `scripts/words_once.py`, test hlídá, že dává do slova totéž).
+
+- **Kolik:** 10 668 slov; v textu odstavců všech 8 700 slov mimo vzorec.
+- **Kontrola řezu:** slepená sousední slova vzorce vrátí po dvou správně v 93,7 %, po třech v 88,4 %.
+- **Proč není korpusem měření:** po tomhle řezu vyjdou míry slovníku stejně pro rukopis a pro text, který má znaky uvnitř každého slova zamíchané, i pro slova losovaná znak po znaku. Podíl slov psaných jednou je 44,8 % u rukopisu a 42,5 až 45,5 % u čtyř textů bez slov. Řez drtí cokoli na týchž tisíc kusů. Našla to [recenze z 6. 10.](../pozorovani/recenze_2026-10-06_b.md) a kontrola `scripts/extreme_corpora.py earn` to potvrdila všemi 36 měrami ([krajní korpusy](../pozorovani/krajni_korpusy.md)).
+- **K čemu je:** vrstva `pieces` v tabulce zůstává a má [tabulku měr](tabulky.md); slouží jako mez pro míry, které nejsou o slovníku.
+
+## Řádky přerušené kresbou
+
+Každý řádek tabulky `data/corpus/tokens.tsv` má od 5. 10. čtyři další sloupce: `broken` (řádek přerušuje kresba), `part` (kolikátý kus psaní v řádku), `part_place` a `part_length` (místo slova v kusu a délka kusu). Kus psaní je řádek nebo část řádku po jedné straně kresby; za kresbou písař začíná znovu jako na začátku řádku.
+
+- **Co se bere za přerušení:** značky `<->` (746 v textu odstavců) i `<~>` (6). Co je za značkou (kresba, díra, širší mezera), z přepisu poznat nejde.
+- **Kolik:** z 4 130 řádků textu odstavců je přerušených 616, kusů psaní je 4 882. Byliny 33 % řádků (jazyk A) a 31 % (B), lázně 7 %, farmacie 10 %, recepty a stránky jen s textem 0 %.
+- **Slovo rozdělené značkou:** na f34r.9 stojí `qod<->ar<->ch…`; čtenář z toho dělá tři slova ve třech kusech, jako starý čtenář přepisu. Kusů o jediném slově je 193 z 1 368 kusů přerušených řádků.
+- **Kontrola sloupců:** první slovo za kresbou začíná na `d`, `y`, `s` (po glyfech, `sh` není `s`) ve 41,6 %, první slovo řádku mimo začátek odstavce ve 48,3 %, slovo uvnitř týchž řádků v 15,6 %; recenze z 6. 10. má jinou cestou 41,5 / 48,5 / 15,7 %.
+- **Vzorky:** [tabulky](tabulky.md) mají tři vzorky navíc: B souvislý (řádky bez přerušení v receptech, na stránkách s textem a v lázních; 18 490 slov očištěného textu), A nepřerušené (7 627) a A přerušené (3 358).
+
+## Co se korpusem nestalo
+
+**Mezery nalezené znovu.** Námět: mezery z řádku vyhodit a hranice slov najít ze samotného textu, aby srovnání nezáviselo na písařových mezerách ani na vzorci slova. Zkoušel se jeden předem zvolený model (slova losovaná nezávisle, nové slovo hláskované znak po znaku; `scripts/found_spaces.py`). Podmínka pro korpus byla stanovená předem: na textech jazyků musí vrátit aspoň 85 % hranic a aspoň 85 % nalezených hranic musí být správně, jako opatrný řez. Na 76 textech (jeden z každé skupiny) vrátil 83 % hranic, ale správně bylo jen 48 % nalezených: řeže slova na kusy. Korpusem se proto nestal a zůstal jako studie ([krajní korpusy](../pozorovani/krajni_korpusy.md)).
+
+**Řádek jako proud znaků bez mezer** nemůže nést míry slov; je jen vstupem té studie.
+
 ## Co vrstvy udělají se slovníkem
 
 Prvních 20 000 slov odstavců B:
@@ -88,6 +132,8 @@ Prvních 20 000 slov odstavců B:
 | očištěný | 3 058 | 65 % | 9,9 % |
 | opatrně rozdělený | 1 708 | 63 % | 5,4 % |
 | volně rozdělený | 1 317 | 53 % | 3,5 % |
+| na samostatná slova | 1 574 | 57 % | 4,5 % |
+| do konce (jen studie) | 989 | 41 % | 2,0 % |
 
 ## Co ještě není vrstva
 

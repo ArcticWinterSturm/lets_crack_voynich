@@ -2089,6 +2089,27 @@ Počet měr je hrubé číslo: míry nejsou nezávislé (šev se měří čtyřm
 
 **Soubory:** `scripts/metrics.py`, `data/metrics/machines.jsonl`, `data/metrics/machines_*.tsv`, `data/metrics/summary_run.txt`, `docs/system/vysledky_stroju.md`; první běh `data/metrics/machines_unmerged*`
 
+### Krajní podoby textu, souvislý text a jazyky stejnou cestou měření
+Námět RemoteFox po zjištění, že mezery jsou nejméně spolehlivá věc v přepisu: přidat krajní podoby textu (rozdělený co nejvíc; mezery vyhozené a nalezené znovu), měřit souvislý text zvlášť, pustit jazyky stejnou cestou jako rukopis (i slepené podle jeho zvyku a zase rozdělené) a udělat srovnání jako funkci dvou zdrojů textu. Podmínka ze čtvrté recenze: podoba textu se do měření dostane, jen když v ní rukopis vyjde jinak než text beze slov (znaky zamíchané uvnitř slov, znaky rozdané přes text, řetěz znaků řádu 1 a 2).
+
+**Výsledek:** **rozdělení „do konce“ ani nalezené mezery korpusem nejsou; slepení nedělá z jazyka rukopis; kotouče a seznamy blíž nejsou; jazyky A a B jsou si tak blízko jako dvě díla v téže řeči.**
+
+- **Rozdělení do konce neprošlo.** Po něm má rukopis 44,8 % různých slov psaných jednou a čtyři texty beze slov 42,5 až 45,5 %; v rozsahu rukopisu jim leží všechny míry slovníku. Zůstává jako vrstva a studie, stroje se proti němu neměřily.
+- **Nová podoba „na samostatná slova“ prošla:** dělí jen slovo, které je celé řetízkem slov psaných samostatně aspoň desetkrát (408 takových slov). Slitou dvojici vrátí správně v 74 %.
+- **Nalezené mezery neprošly.** Model na 76 jazycích vrátí 83 % hranic, ale jen 48 % nalezených je správně. Jako studie: písařovy mezery nejsou sekání na stejné kusy (rukopis 68 a 85 %, sekaný jazyk 30 a 55 %), ale mezery ve slovech losovaných znak po znaku se najdou stejně dobře (64 a 98 %). Ukazuje to tuhý tvar slova, ne slova jazyka.
+- **Které míry kde něco znamenají:** rukopis od všech čtyř textů beze slov odliší 11 / 11 / 14 / 16 / 14 měr z 36 (psaný / očištěný / opatrný / volný / na samostatná slova). Všude: šev uvnitř řádku, `qok` po `-y`, `ok` po `-n`, obliba koncovek, arch → zadní kus. Slova losovaná z řetězu znaků řádu 2 mají v rozsahu rukopisu 19 až 23 měr z 36, tedy tolik co jiná část rukopisu.
+- **Souvislý a přerušený text:** při stejné délce se řádky A s kresbou a bez ní liší v 5 mírách z 38; rozdíly A proti B zůstávají i na souvislém textu (šev 0,149 proti 0,246, délka slova 3,76 proti 4,42).
+- **Stroje:** všech 822 běhů proti nové podobě (staré podoby se nepočítaly znovu; první text každého ze 73 strojů vyšel přesně jako uložený). Podíl slov psaných jednou v rozsahu rukopisu: 1 / 2 / 1 / 0 / 4 stroje ze 73. Kotouče M7 mají 11 %, list S1 27 až 39 %, rukopis 54 až 66 %. Když se text stroje slepí zvykem rukopisu, překročí podíl rukopisu všech 73 strojů včetně kontroly se zamíchanými písmeny (3 % → 77 %): se slepováním ta míra nerozliší nic.
+- **Jazyky** (83 textů, jeden na skupinu): v rozsahu rukopisu 7 měr z 36 jak jsou psané, 4 slepené, 2 slepené a zase rozdělené. Návaznost slov 0,302 → 0,206 → 0,288 bitu; rukopis 0,005 a po opatrném řezu 0,031. Žádný z 83 slepených textů se nedostal do rozsahu rukopisu. Řez jazyku návaznost vrátí (94 %), i když vrátí jen 58 % mezer.
+- **Co o jazycích neplatí, jak jsme psaly:** šev v rozsahu rukopisu má 6 textů z 83 (amharština, ge'ez, maltština, sardština, tagalog, velština); úzké rozpětí délky slov 6 z 83; nejnižší návaznost slov má sanskrtský verš, 0,012, ne 0,020.
+- **Srovnání dvou zdrojů oběma směry:** A proti B 24 a 25 měr z 36. Pravítko ze šesti dvojic: dvě latinská díla 25 a 23, dvě italská 18 a 20, příbuzné jazyky 13 až 21, nepříbuzné 8 až 12. Nejbližší soused jazyka B mimo rukopis je návod pro písaře (26 a 20); žádný jazyk není blíž než 13.
+- **Vyloučení** (pořadí, výplň, klíče) na nové podobě drží; hesla se nepřepočítala.
+
+Meze: jazyky po jednom textu na skupinu (asi 590 textů neměřeno, běh jde obnovit); kontrola podob má dvě semínka; jeden model hledání mezer v jednom nastavení; pravítko má šest dvojic a část měr je vázaná na znaky rukopisu; slepování jazyka podle délky slova je náhražka za zvyk rukopisu; 8 z 822 uložených běhů vyjde novou funkcí jinak a příčina není dohledaná. Recenze neproběhla.
+
+**Soubory:** `scripts/corpus.py` (sloupce pro kusy psaní, vrstvy `pieces` a `standing`), `scripts/metrics.py` (podoby, vzorky, `similar`, režimy `verify`, `languages`, `compare`), `scripts/extreme_corpora.py`, `scripts/found_spaces.py`, `scripts/recheck_exclusions.py`; výstupy `data/extreme/`, `data/found_spaces/`, `data/metrics/`; [dokument](docs/pozorovani/krajni_korpusy.md); [Jak měříme](SYSTEM.md); FAKTA A45 až A48, C12 až C15
+
+
 ### Drží čtyři vyloučení šifer i po rozdělení slitých slov?
 Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
 

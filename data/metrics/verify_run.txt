@@ -1,0 +1,77 @@
+73 stored runs written and measured again
+  table bare    albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  table         albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  M11           albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  M10           albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  M9            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  M8            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  M7b b         albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  M7b a         albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P10           albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P9            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P8            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P7            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P6            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P5            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P3            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P2            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  P1            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  W7            latin_herbarium_egerton747                written, clean, careful, loose: every number as stored
+  W5            latin_herbarium_egerton747                written, clean, careful, loose: every number as stored
+  W6            latin_herbarium_egerton747                written, clean, careful, loose: every number as stored
+  W4            latin_herbarium_egerton747                written, clean, careful, loose: every number as stored
+  W3            latin_herbarium_egerton747                written, clean, careful, loose: every number as stored
+  W2            italian_boccaccio_comento_inferno         written, clean, careful, loose: every number as stored
+  W1            latin_herbarium_egerton747                written, clean, careful, loose: every number as stored
+  O9            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O8            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O7            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O6            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O5            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O4            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O3            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  O1            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  G4            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  G3            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  S3            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  S2            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  S7            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+  S6            albanian_buzuku_meshari                   written, clean, careful, loose: every number as stored
+38 verified before; 35 to verify: ['first syllables', 'key from input', 'Naibbe copied', 'step in line', 'consonants', 'pairs both', 'S5a mixed', 'indicator', 'S1 mixed', 'S8 mixed', 'shuffled', 'key 3/4', 'triples', 'key 1/2', 'key 1/4', 'fillers', 'Naibbe', 'recipe', 'leaps', 'M7 B', 'M6 C', 'M7 A', 'M6 B', 'M6 A', 'S5a', 'S5b', 'O10', 'S8', 'G2', 'W8', 'G1', 'S4', 'S1', 'O2', 'M1']
+35 stored runs written and measured again
+  S5b           albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  key from inputalbanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  indicator     albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  leaps         albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  key 1/4       albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  first syllablesalbanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  key 1/2       albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  step in line  albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  M6 A          albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  fillers       albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  triples       albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  M6 C          albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  M7 A          albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  M6 B          albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  consonants    albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  key 3/4       albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  M1            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  pairs both    albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S8 mixed      albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S5a mixed     albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  shuffled      albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S1 mixed      albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  recipe        101                                       written, clean, careful, loose, standing: every number as stored
+  Naibbe copied albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  G2            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  Naibbe        author's ciphertext of Pliny              written, clean, careful, loose, standing: every number as stored
+  G1            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  M7 B          albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  O2            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  O10           albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  W8            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S8            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S4            albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S5a           albanian_buzuku_meshari                   written, clean, careful, loose, standing: every number as stored
+  S1            berber_kabyle_new_testament               written, clean, careful, loose, standing: every number as stored
+0 of 35 runs differ from the stored numbers

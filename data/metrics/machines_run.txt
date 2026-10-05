@@ -822,3 +822,827 @@
   table bare    quechua_bible_nt_quichua                  written 8  clean 6  careful 8  loose 6
   table bare    tagalog_bible_nt_1905                     written 6  clean 6  careful 5  loose 6
   table bare    vietnamese_bible_nt_1934                  written 9  clean 9  careful 9  loose 7
+822 runs to do (822 measurements), 822 runs stored, 2 workers
+     1/822    0.2 min  S1            albanian_buzuku_meshari                   standing 17
+     2/822    0.2 min  S1            aragonese_cuento_tristan_leonis           standing 18
+     3/822    0.4 min  S1            berber_kabyle_new_testament               standing 14
+     4/822    0.4 min  S1            castilian_castigos_documentos_sancho_iv   standing 18
+     5/822    0.6 min  S1            estonian_bible_nt                         standing 15
+     6/822    0.7 min  S1            frm_cent_nouvelles_nouvelles_1            standing 16
+     7/822    0.8 min  S1            hawaiian_baibala_nt_1868                  standing 13
+     8/822    0.8 min  S1            italian_boccaccio_comento_inferno         standing 16
+     9/822    1.0 min  S1            kannada_bible_nt_romanized                standing 17
+    10/822    1.0 min  S1            latin_herbarium_egerton747                standing 13
+    11/822    1.2 min  S1            lithuanian_bible_nt_modern                standing 12
+    12/822    1.2 min  S1            maltese_leipzig_news_2020                 standing 14
+    13/822    1.4 min  S1            maori_bible_nt                            standing 10
+    14/822    1.4 min  S1            me_alphabet_of_tales                      standing 17
+    15/822    1.5 min  S1            nahuatl_bible_nt_modern                   standing 18
+    16/822    1.6 min  S1            occitan_legenda_aurea_tausend             standing 18
+    17/822    1.7 min  S1            pali_milindapanha                         standing 17
+    18/822    1.8 min  S1            portuguese_duarte_leal_conselheiro_ensin  standing 21
+    19/822    1.9 min  S1            romani_bible_nt_kalderash                 standing 17
+    20/822    2.0 min  S1            sanskrit_pancatantra                      standing 15
+    21/822    2.1 min  S1            tagalog_bible_nt_1905                     standing 15
+    22/822    2.2 min  S1            telugu_bible_nt_romanized                 standing 14
+    23/822    2.3 min  S1            venetian_tristano_veneto                  standing 19
+    24/822    2.4 min  S1            welsh_mabinogion_red_book                 standing 13
+    25/822    2.4 min  S1            yoruba_bible_nt                           standing 17
+    26/822    2.5 min  S4            albanian_buzuku_meshari                   standing 17
+    27/822    2.6 min  S4            aragonese_cuento_tristan_leonis           standing 19
+    28/822    2.7 min  S4            berber_kabyle_new_testament               standing 16
+    29/822    2.8 min  S4            castilian_castigos_documentos_sancho_iv   standing 16
+    30/822    2.9 min  S4            estonian_bible_nt                         standing 18
+    31/822    3.0 min  S4            frm_cent_nouvelles_nouvelles_1            standing 17
+    32/822    3.1 min  S4            hawaiian_baibala_nt_1868                  standing 13
+    33/822    3.2 min  S4            italian_boccaccio_comento_inferno         standing 15
+    34/822    3.3 min  S4            kannada_bible_nt_romanized                standing 16
+    35/822    3.4 min  S4            latin_herbarium_egerton747                standing 15
+    36/822    3.5 min  S4            lithuanian_bible_nt_modern                standing 15
+    37/822    3.6 min  S4            maltese_leipzig_news_2020                 standing 13
+    38/822    3.7 min  S4            maori_bible_nt                            standing 15
+    39/822    3.8 min  S4            me_alphabet_of_tales                      standing 19
+    40/822    3.9 min  S4            nahuatl_bible_nt_modern                   standing 17
+    41/822    4.0 min  S4            occitan_legenda_aurea_tausend             standing 17
+    42/822    4.1 min  S4            pali_milindapanha                         standing 17
+    43/822    4.2 min  S4            portuguese_duarte_leal_conselheiro_ensin  standing 16
+    44/822    4.3 min  S4            romani_bible_nt_kalderash                 standing 17
+    45/822    4.4 min  S4            sanskrit_pancatantra                      standing 15
+    46/822    4.5 min  S4            tagalog_bible_nt_1905                     standing 14
+    47/822    4.7 min  S4            telugu_bible_nt_romanized                 standing 14
+    48/822    4.7 min  S4            venetian_tristano_veneto                  standing 19
+    49/822    4.8 min  S4            welsh_mabinogion_red_book                 standing 14
+    50/822    4.8 min  S4            yoruba_bible_nt                           standing 18
+    51/822    5.1 min  S5a           aragonese_cuento_tristan_leonis           standing 18
+    52/822    5.1 min  S5a           albanian_buzuku_meshari                   standing 18
+    53/822    5.3 min  S5a           berber_kabyle_new_testament               standing 18
+    54/822    5.3 min  S5a           castilian_castigos_documentos_sancho_iv   standing 18
+    55/822    5.5 min  S5a           estonian_bible_nt                         standing 18
+    56/822    5.5 min  S5a           frm_cent_nouvelles_nouvelles_1            standing 20
+    57/822    5.7 min  S5a           hawaiian_baibala_nt_1868                  standing 13
+    58/822    5.7 min  S5a           italian_boccaccio_comento_inferno         standing 20
+    59/822    5.9 min  S5a           kannada_bible_nt_romanized                standing 13
+    60/822    5.9 min  S5a           latin_herbarium_egerton747                standing 14
+    61/822    6.1 min  S5a           lithuanian_bible_nt_modern                standing 15
+    62/822    6.1 min  S5a           maltese_leipzig_news_2020                 standing 15
+    63/822    6.3 min  S5a           maori_bible_nt                            standing 17
+    64/822    6.3 min  S5a           me_alphabet_of_tales                      standing 18
+    65/822    6.4 min  S5a           nahuatl_bible_nt_modern                   standing 18
+    66/822    6.5 min  S5a           occitan_legenda_aurea_tausend             standing 17
+    67/822    6.6 min  S5a           pali_milindapanha                         standing 17
+    68/822    6.7 min  S5a           portuguese_duarte_leal_conselheiro_ensin  standing 19
+    69/822    6.8 min  S5a           romani_bible_nt_kalderash                 standing 17
+    70/822    7.0 min  S5a           sanskrit_pancatantra                      standing 13
+    71/822    7.0 min  S5a           tagalog_bible_nt_1905                     standing 15
+    72/822    7.2 min  S5a           telugu_bible_nt_romanized                 standing 15
+    73/822    7.2 min  S5a           venetian_tristano_veneto                  standing 18
+    74/822    7.4 min  S5a           welsh_mabinogion_red_book                 standing 18
+    75/822    7.4 min  S5a           yoruba_bible_nt                           standing 18
+    76/822    7.6 min  S8            albanian_buzuku_meshari                   standing 18
+    77/822    7.6 min  S8            aragonese_cuento_tristan_leonis           standing 18
+    78/822    7.8 min  S8            berber_kabyle_new_testament               standing 18
+    79/822    7.8 min  S8            castilian_castigos_documentos_sancho_iv   standing 20
+    80/822    8.0 min  S8            estonian_bible_nt                         standing 18
+    81/822    8.0 min  S8            frm_cent_nouvelles_nouvelles_1            standing 23
+    82/822    8.2 min  S8            hawaiian_baibala_nt_1868                  standing 14
+    83/822    8.2 min  S8            italian_boccaccio_comento_inferno         standing 16
+    84/822    8.4 min  S8            kannada_bible_nt_romanized                standing 16
+    85/822    8.4 min  S8            latin_herbarium_egerton747                standing 18
+    86/822    8.6 min  S8            lithuanian_bible_nt_modern                standing 17
+    87/822    8.7 min  S8            maltese_leipzig_news_2020                 standing 16
+    88/822    8.8 min  S8            maori_bible_nt                            standing 14
+    89/822    8.9 min  S8            me_alphabet_of_tales                      standing 21
+    90/822    9.0 min  S8            nahuatl_bible_nt_modern                   standing 18
+    91/822    9.0 min  S8            occitan_legenda_aurea_tausend             standing 17
+    92/822    9.2 min  S8            pali_milindapanha                         standing 22
+    93/822    9.3 min  S8            portuguese_duarte_leal_conselheiro_ensin  standing 18
+    94/822    9.4 min  S8            romani_bible_nt_kalderash                 standing 18
+    95/822    9.5 min  S8            sanskrit_pancatantra                      standing 14
+    96/822    9.6 min  S8            tagalog_bible_nt_1905                     standing 19
+    97/822    9.8 min  S8            telugu_bible_nt_romanized                 standing 18
+    98/822    9.8 min  S8            venetian_tristano_veneto                  standing 19
+    99/822   10.0 min  S8            welsh_mabinogion_red_book                 standing 18
+   100/822   10.0 min  S8            yoruba_bible_nt                           standing 18
+   101/822   10.2 min  W8            albanian_buzuku_meshari                   standing 4
+   102/822   10.2 min  W8            berber_kabyle_new_testament               standing 5
+   103/822   10.4 min  W8            hawaiian_baibala_nt_1868                  standing 12
+   104/822   10.4 min  W8            estonian_bible_nt                         standing 4
+   105/822   10.6 min  W8            kannada_bible_nt_romanized                standing 4
+   106/822   10.6 min  W8            lithuanian_bible_nt_modern                standing 5
+   107/822   10.8 min  W8            maori_bible_nt                            standing 13
+   108/822   10.8 min  W8            nahuatl_bible_nt_modern                   standing 7
+   109/822   11.0 min  W8            pali_milindapanha                         standing 4
+   110/822   11.0 min  W8            romani_bible_nt_kalderash                 standing 5
+   111/822   11.2 min  W8            tagalog_bible_nt_1905                     standing 6
+   112/822   11.2 min  W8            venetian_tristano_veneto                  standing 5
+   113/822   11.4 min  W8            yoruba_bible_nt                           standing 12
+   114/822   11.4 min  O10           albanian_buzuku_meshari                   standing 12
+   115/822   11.5 min  O10           basque_axular_gero                        standing 12
+   116/822   11.6 min  O10           castilian_castigos_documentos_sancho_iv   standing 8
+   117/822   11.7 min  O10           finnish_bible_nt_1938                     standing 9
+   118/822   11.7 min  O10           hawaiian_baibala_nt_1868                  standing 12
+   119/822   11.9 min  O10           kannada_bible_nt_romanized                standing 9
+   120/822   11.9 min  O10           leonese_fuero_juzgo_fueros                standing 14
+   121/822   12.1 min  O10           mdu_ars_moriendi_1488                     standing 9
+   122/822   12.1 min  O10           maltese_leipzig_news_2020                 standing 11
+   123/822   12.3 min  O2            albanian_buzuku_meshari                   standing 9
+   124/822   12.3 min  O2            basque_axular_gero                        standing 10
+   125/822   12.4 min  O2            castilian_castigos_documentos_sancho_iv   standing 10
+   126/822   12.5 min  O2            finnish_bible_nt_1938                     standing 9
+   127/822   12.6 min  O2            hawaiian_baibala_nt_1868                  standing 10
+   128/822   12.6 min  O2            kannada_bible_nt_romanized                standing 10
+   129/822   12.8 min  O2            leonese_fuero_juzgo_fueros                standing 11
+   130/822   12.8 min  O2            maltese_leipzig_news_2020                 standing 11
+   131/822   13.0 min  O2            mdu_ars_moriendi_1488                     standing 7
+   132/822   13.0 min  M7 B          albanian_buzuku_meshari                   standing 9
+   133/822   13.1 min  M7 B          aragonese_cuento_tristan_leonis           standing 8
+   134/822   13.2 min  M7 B          berber_kabyle_new_testament               standing 8
+   135/822   13.3 min  M7 B          castilian_castigos_documentos_sancho_iv   standing 9
+   136/822   13.4 min  M7 B          estonian_bible_nt                         standing 8
+   137/822   13.5 min  M7 B          frm_cent_nouvelles_nouvelles_1            standing 8
+   138/822   13.5 min  M7 B          hawaiian_baibala_nt_1868                  standing 9
+   139/822   13.7 min  M7 B          italian_boccaccio_comento_inferno         standing 8
+   140/822   13.7 min  M7 B          kannada_bible_nt_romanized                standing 9
+   141/822   13.8 min  M7 B          latin_herbarium_egerton747                standing 8
+   142/822   13.9 min  M7 B          lithuanian_bible_nt_modern                standing 8
+   143/822   14.0 min  M7 B          maltese_leipzig_news_2020                 standing 7
+   144/822   14.1 min  M7 B          maori_bible_nt                            standing 12
+   145/822   14.2 min  M7 B          me_alphabet_of_tales                      standing 7
+   146/822   14.2 min  M7 B          nahuatl_bible_nt_modern                   standing 10
+   147/822   14.4 min  M7 B          occitan_legenda_aurea_tausend             standing 8
+   148/822   14.4 min  M7 B          pali_milindapanha                         standing 9
+   149/822   14.6 min  M7 B          portuguese_duarte_leal_conselheiro_ensin  standing 8
+   150/822   14.6 min  M7 B          romani_bible_nt_kalderash                 standing 10
+   151/822   14.7 min  M7 B          sanskrit_pancatantra                      standing 9
+   152/822   14.8 min  M7 B          tagalog_bible_nt_1905                     standing 9
+   153/822   14.9 min  M7 B          telugu_bible_nt_romanized                 standing 9
+   154/822   14.9 min  M7 B          venetian_tristano_veneto                  standing 9
+   155/822   15.1 min  M7 B          welsh_mabinogion_red_book                 standing 11
+   156/822   15.1 min  M7 B          yoruba_bible_nt                           standing 9
+   157/822   15.3 min  G1            albanian_buzuku_meshari                   standing 9
+   158/822   15.3 min  G1            berber_kabyle_new_testament               standing 11
+   159/822   15.5 min  G1            estonian_bible_nt                         standing 10
+   160/822   15.5 min  G1            hawaiian_baibala_nt_1868                  standing 7
+   161/822   15.7 min  G1            kannada_bible_nt_romanized                standing 10
+   162/822   15.8 min  G1            lithuanian_bible_nt_modern                standing 12
+   163/822   15.9 min  G1            maori_bible_nt                            standing 6
+   164/822   16.0 min  G1            nahuatl_bible_nt_modern                   standing 9
+   165/822   16.1 min  G1            pali_milindapanha                         standing 8
+   166/822   16.2 min  G1            romani_bible_nt_kalderash                 standing 9
+   167/822   16.4 min  G1            tagalog_bible_nt_1905                     standing 7
+   168/822   16.4 min  G1            venetian_tristano_veneto                  standing 8
+   169/822   16.6 min  G1            yoruba_bible_nt                           standing 8
+   170/822   16.6 min  G2            albanian_buzuku_meshari                   standing 10
+   171/822   16.8 min  G2            berber_kabyle_new_testament               standing 10
+   172/822   16.8 min  G2            estonian_bible_nt                         standing 11
+   173/822   16.9 min  G2            hawaiian_baibala_nt_1868                  standing 4
+   174/822   17.0 min  G2            kannada_bible_nt_romanized                standing 9
+   175/822   17.1 min  G2            lithuanian_bible_nt_modern                standing 10
+   176/822   17.1 min  G2            maori_bible_nt                            standing 9
+   177/822   17.3 min  G2            pali_milindapanha                         standing 10
+   178/822   17.3 min  G2            nahuatl_bible_nt_modern                   standing 11
+   179/822   17.5 min  G2            romani_bible_nt_kalderash                 standing 10
+   180/822   17.5 min  G2            tagalog_bible_nt_1905                     standing 9
+   181/822   17.7 min  G2            venetian_tristano_veneto                  standing 11
+   182/822   17.7 min  G2            yoruba_bible_nt                           standing 11
+   183/822   17.9 min  Naibbe        author's ciphertext of Pliny              standing 17
+   184/822   17.9 min  Naibbe        albanian_buzuku_meshari                   standing 19
+   185/822   18.1 min  Naibbe        breton_sarmoniou_quere                    standing 18
+   186/822   18.1 min  Naibbe        frm_cent_nouvelles_nouvelles_1            standing 18
+   187/822   18.3 min  Naibbe        judeocastilian_biblia_hebrea_romanceada_  standing 17
+   188/822   18.3 min  Naibbe        lithuanian_bible_nt_modern                standing 17
+   189/822   18.5 min  Naibbe        mdu_ars_moriendi_1488                     standing 17
+   190/822   18.5 min  Naibbe        occitan_legenda_aurea_tausend             standing 17
+   191/822   18.7 min  Naibbe        quechua_bible_nt_quichua                  standing 13
+   192/822   18.8 min  Naibbe        tagalog_bible_nt_1905                     standing 13
+   193/822   19.0 min  Naibbe        vietnamese_bible_nt_1934                  standing 16
+   194/822   19.0 min  Naibbe copied albanian_buzuku_meshari                   standing 20
+   195/822   19.2 min  Naibbe copied breton_sarmoniou_quere                    standing 15
+   196/822   19.2 min  Naibbe copied frm_cent_nouvelles_nouvelles_1            standing 17
+   197/822   19.4 min  Naibbe copied judeocastilian_biblia_hebrea_romanceada_  standing 16
+   198/822   19.4 min  Naibbe copied lithuanian_bible_nt_modern                standing 16
+   199/822   19.6 min  Naibbe copied mdu_ars_moriendi_1488                     standing 18
+   200/822   19.7 min  Naibbe copied occitan_legenda_aurea_tausend             standing 16
+   201/822   19.9 min  Naibbe copied quechua_bible_nt_quichua                  standing 12
+   202/822   19.9 min  Naibbe copied tagalog_bible_nt_1905                     standing 15
+   203/822   20.1 min  Naibbe copied vietnamese_bible_nt_1934                  standing 16
+   204/822   20.1 min  recipe        101                                       standing 24
+   205/822   20.3 min  recipe        7                                         standing 25
+   206/822   20.4 min  recipe        8                                         standing 23
+   207/822   20.5 min  shuffled      albanian_buzuku_meshari                   standing 12
+   208/822   20.5 min  shuffled      aragonese_cuento_tristan_leonis           standing 13
+   209/822   20.6 min  shuffled      berber_kabyle_new_testament               standing 13
+   210/822   20.7 min  shuffled      castilian_castigos_documentos_sancho_iv   standing 15
+   211/822   20.8 min  shuffled      estonian_bible_nt                         standing 13
+   212/822   20.8 min  shuffled      frm_cent_nouvelles_nouvelles_1            standing 15
+   213/822   21.0 min  shuffled      hawaiian_baibala_nt_1868                  standing 11
+   214/822   21.0 min  shuffled      italian_boccaccio_comento_inferno         standing 13
+   215/822   21.1 min  shuffled      kannada_bible_nt_romanized                standing 17
+   216/822   21.1 min  shuffled      latin_herbarium_egerton747                standing 15
+   217/822   21.3 min  shuffled      lithuanian_bible_nt_modern                standing 16
+   218/822   21.3 min  shuffled      maltese_leipzig_news_2020                 standing 16
+   219/822   21.4 min  shuffled      maori_bible_nt                            standing 12
+   220/822   21.5 min  shuffled      me_alphabet_of_tales                      standing 15
+   221/822   21.6 min  shuffled      nahuatl_bible_nt_modern                   standing 14
+   222/822   21.6 min  shuffled      occitan_legenda_aurea_tausend             standing 13
+   223/822   21.7 min  shuffled      pali_milindapanha                         standing 16
+   224/822   21.8 min  shuffled      portuguese_duarte_leal_conselheiro_ensin  standing 13
+   225/822   21.9 min  shuffled      romani_bible_nt_kalderash                 standing 13
+   226/822   21.9 min  shuffled      sanskrit_pancatantra                      standing 15
+   227/822   22.1 min  shuffled      tagalog_bible_nt_1905                     standing 11
+   228/822   22.1 min  shuffled      telugu_bible_nt_romanized                 standing 15
+   229/822   22.2 min  shuffled      venetian_tristano_veneto                  standing 14
+   230/822   22.3 min  shuffled      welsh_mabinogion_red_book                 standing 15
+   231/822   22.4 min  shuffled      yoruba_bible_nt                           standing 13
+   232/822   22.5 min  S1 mixed      albanian_buzuku_meshari                   standing 16
+   233/822   22.6 min  S1 mixed      aragonese_cuento_tristan_leonis           standing 17
+   234/822   22.6 min  S1 mixed      berber_kabyle_new_testament               standing 15
+   235/822   22.8 min  S1 mixed      castilian_castigos_documentos_sancho_iv   standing 17
+   236/822   22.8 min  S1 mixed      estonian_bible_nt                         standing 18
+   237/822   22.9 min  S1 mixed      frm_cent_nouvelles_nouvelles_1            standing 16
+   238/822   23.0 min  S1 mixed      hawaiian_baibala_nt_1868                  standing 10
+   239/822   23.1 min  S1 mixed      italian_boccaccio_comento_inferno         standing 17
+   240/822   23.2 min  S1 mixed      kannada_bible_nt_romanized                standing 16
+   241/822   23.3 min  S1 mixed      latin_herbarium_egerton747                standing 12
+   242/822   23.4 min  S1 mixed      lithuanian_bible_nt_modern                standing 12
+   243/822   23.5 min  S1 mixed      maltese_leipzig_news_2020                 standing 14
+   244/822   23.5 min  S1 mixed      maori_bible_nt                            standing 12
+   245/822   23.7 min  S1 mixed      me_alphabet_of_tales                      standing 18
+   246/822   23.7 min  S1 mixed      nahuatl_bible_nt_modern                   standing 14
+   247/822   23.9 min  S1 mixed      occitan_legenda_aurea_tausend             standing 18
+   248/822   23.9 min  S1 mixed      pali_milindapanha                         standing 17
+   249/822   24.1 min  S1 mixed      portuguese_duarte_leal_conselheiro_ensin  standing 20
+   250/822   24.1 min  S1 mixed      romani_bible_nt_kalderash                 standing 15
+   251/822   24.3 min  S1 mixed      sanskrit_pancatantra                      standing 14
+   252/822   24.3 min  S1 mixed      tagalog_bible_nt_1905                     standing 14
+   253/822   24.5 min  S1 mixed      venetian_tristano_veneto                  standing 18
+   254/822   24.5 min  S1 mixed      telugu_bible_nt_romanized                 standing 13
+   255/822   24.6 min  S1 mixed      welsh_mabinogion_red_book                 standing 15
+   256/822   24.6 min  S1 mixed      yoruba_bible_nt                           standing 17
+   257/822   24.8 min  S5a mixed     albanian_buzuku_meshari                   standing 16
+   258/822   24.8 min  S5a mixed     aragonese_cuento_tristan_leonis           standing 18
+   259/822   25.0 min  S5a mixed     berber_kabyle_new_testament               standing 16
+   260/822   25.1 min  S5a mixed     castilian_castigos_documentos_sancho_iv   standing 16
+   261/822   25.2 min  S5a mixed     estonian_bible_nt                         standing 13
+   262/822   25.3 min  S5a mixed     frm_cent_nouvelles_nouvelles_1            standing 19
+   263/822   25.4 min  S5a mixed     hawaiian_baibala_nt_1868                  standing 13
+   264/822   25.5 min  S5a mixed     italian_boccaccio_comento_inferno         standing 17
+   265/822   25.6 min  S5a mixed     kannada_bible_nt_romanized                standing 14
+   266/822   25.7 min  S5a mixed     latin_herbarium_egerton747                standing 18
+   267/822   25.8 min  S5a mixed     lithuanian_bible_nt_modern                standing 16
+   268/822   25.9 min  S5a mixed     maltese_leipzig_news_2020                 standing 15
+   269/822   26.0 min  S5a mixed     maori_bible_nt                            standing 15
+   270/822   26.1 min  S5a mixed     me_alphabet_of_tales                      standing 18
+   271/822   26.2 min  S5a mixed     nahuatl_bible_nt_modern                   standing 17
+   272/822   26.3 min  S5a mixed     occitan_legenda_aurea_tausend             standing 19
+   273/822   26.4 min  S5a mixed     pali_milindapanha                         standing 13
+   274/822   26.5 min  S5a mixed     portuguese_duarte_leal_conselheiro_ensin  standing 14
+   275/822   26.7 min  S5a mixed     romani_bible_nt_kalderash                 standing 16
+   276/822   26.8 min  S5a mixed     sanskrit_pancatantra                      standing 12
+   277/822   26.9 min  S5a mixed     tagalog_bible_nt_1905                     standing 17
+   278/822   27.0 min  S5a mixed     telugu_bible_nt_romanized                 standing 13
+   279/822   27.1 min  S5a mixed     venetian_tristano_veneto                  standing 17
+   280/822   27.2 min  S5a mixed     welsh_mabinogion_red_book                 standing 17
+   281/822   27.2 min  S5a mixed     yoruba_bible_nt                           standing 17
+   282/822   27.4 min  S8 mixed      albanian_buzuku_meshari                   standing 21
+   283/822   27.4 min  S8 mixed      aragonese_cuento_tristan_leonis           standing 18
+   284/822   27.6 min  S8 mixed      berber_kabyle_new_testament               standing 21
+   285/822   27.6 min  S8 mixed      castilian_castigos_documentos_sancho_iv   standing 17
+   286/822   27.8 min  S8 mixed      estonian_bible_nt                         standing 17
+   287/822   27.8 min  S8 mixed      frm_cent_nouvelles_nouvelles_1            standing 23
+   288/822   28.0 min  S8 mixed      hawaiian_baibala_nt_1868                  standing 12
+   289/822   28.1 min  S8 mixed      italian_boccaccio_comento_inferno         standing 16
+   290/822   28.2 min  S8 mixed      kannada_bible_nt_romanized                standing 17
+   291/822   28.3 min  S8 mixed      latin_herbarium_egerton747                standing 19
+   292/822   28.5 min  S8 mixed      lithuanian_bible_nt_modern                standing 18
+   293/822   28.5 min  S8 mixed      maltese_leipzig_news_2020                 standing 17
+   294/822   28.6 min  S8 mixed      maori_bible_nt                            standing 14
+   295/822   28.7 min  S8 mixed      me_alphabet_of_tales                      standing 22
+   296/822   28.8 min  S8 mixed      nahuatl_bible_nt_modern                   standing 19
+   297/822   28.9 min  S8 mixed      occitan_legenda_aurea_tausend             standing 20
+   298/822   29.1 min  S8 mixed      pali_milindapanha                         standing 18
+   299/822   29.2 min  S8 mixed      portuguese_duarte_leal_conselheiro_ensin  standing 21
+   300/822   29.3 min  S8 mixed      romani_bible_nt_kalderash                 standing 18
+   301/822   29.4 min  S8 mixed      sanskrit_pancatantra                      standing 16
+   302/822   29.5 min  S8 mixed      tagalog_bible_nt_1905                     standing 21
+   303/822   29.7 min  S8 mixed      telugu_bible_nt_romanized                 standing 19
+   304/822   29.7 min  S8 mixed      venetian_tristano_veneto                  standing 20
+   305/822   29.9 min  S8 mixed      yoruba_bible_nt                           standing 17
+   306/822   29.9 min  S8 mixed      welsh_mabinogion_red_book                 standing 17
+   307/822   30.1 min  pairs both    albanian_buzuku_meshari                   standing 10
+   308/822   30.2 min  pairs both    breton_sarmoniou_quere                    standing 11
+   309/822   30.4 min  pairs both    frm_cent_nouvelles_nouvelles_1            standing 11
+   310/822   30.4 min  pairs both    judeocastilian_biblia_hebrea_romanceada_  standing 10
+   311/822   30.6 min  pairs both    lithuanian_bible_nt_modern                standing 10
+   312/822   30.7 min  pairs both    mdu_ars_moriendi_1488                     standing 10
+   313/822   30.9 min  pairs both    occitan_legenda_aurea_tausend             standing 12
+   314/822   30.9 min  pairs both    quechua_bible_nt_quichua                  standing 9
+   315/822   31.1 min  pairs both    tagalog_bible_nt_1905                     standing 9
+   316/822   31.1 min  pairs both    vietnamese_bible_nt_1934                  standing 12
+   317/822   31.2 min  M1            albanian_buzuku_meshari                   standing 12
+   318/822   31.3 min  M1            breton_sarmoniou_quere                    standing 13
+   319/822   31.4 min  M1            frm_cent_nouvelles_nouvelles_1            standing 13
+   320/822   31.4 min  M1            judeocastilian_biblia_hebrea_romanceada_  standing 12
+   321/822   31.5 min  M1            lithuanian_bible_nt_modern                standing 12
+   322/822   31.6 min  M1            mdu_ars_moriendi_1488                     standing 10
+   323/822   31.7 min  M1            occitan_legenda_aurea_tausend             standing 10
+   324/822   31.7 min  M1            quechua_bible_nt_quichua                  standing 11
+   325/822   31.9 min  M1            tagalog_bible_nt_1905                     standing 11
+   326/822   31.9 min  M1            vietnamese_bible_nt_1934                  standing 13
+   327/822   32.0 min  consonants    albanian_buzuku_meshari                   standing 9
+   328/822   32.0 min  consonants    breton_sarmoniou_quere                    standing 13
+   329/822   32.2 min  consonants    frm_cent_nouvelles_nouvelles_1            standing 9
+   330/822   32.2 min  consonants    judeocastilian_biblia_hebrea_romanceada_  standing 14
+   331/822   32.3 min  consonants    lithuanian_bible_nt_modern                standing 14
+   332/822   32.3 min  consonants    mdu_ars_moriendi_1488                     standing 12
+   333/822   32.5 min  consonants    occitan_legenda_aurea_tausend             standing 11
+   334/822   32.5 min  consonants    quechua_bible_nt_quichua                  standing 7
+   335/822   32.6 min  consonants    tagalog_bible_nt_1905                     standing 11
+   336/822   32.6 min  consonants    vietnamese_bible_nt_1934                  standing 11
+   337/822   32.9 min  key 3/4       albanian_buzuku_meshari                   standing 11
+   338/822   32.9 min  key 3/4       breton_sarmoniou_quere                    standing 14
+   339/822   33.2 min  key 3/4       frm_cent_nouvelles_nouvelles_1            standing 12
+   340/822   33.2 min  key 3/4       judeocastilian_biblia_hebrea_romanceada_  standing 11
+   341/822   33.5 min  key 3/4       lithuanian_bible_nt_modern                standing 12
+   342/822   33.5 min  key 3/4       mdu_ars_moriendi_1488                     standing 13
+   343/822   33.8 min  key 3/4       occitan_legenda_aurea_tausend             standing 12
+   344/822   33.8 min  key 3/4       quechua_bible_nt_quichua                  standing 13
+   345/822   34.0 min  key 3/4       tagalog_bible_nt_1905                     standing 13
+   346/822   34.1 min  key 3/4       vietnamese_bible_nt_1934                  standing 17
+   347/822   34.2 min  M6 B          albanian_buzuku_meshari                   standing 12
+   348/822   34.3 min  M6 B          breton_sarmoniou_quere                    standing 12
+   349/822   34.5 min  M6 B          frm_cent_nouvelles_nouvelles_1            standing 10
+   350/822   34.6 min  M6 B          judeocastilian_biblia_hebrea_romanceada_  standing 13
+   351/822   34.8 min  M6 B          lithuanian_bible_nt_modern                standing 13
+   352/822   34.8 min  M6 B          mdu_ars_moriendi_1488                     standing 13
+   353/822   35.0 min  M6 B          occitan_legenda_aurea_tausend             standing 12
+   354/822   35.1 min  M6 B          quechua_bible_nt_quichua                  standing 13
+   355/822   35.3 min  M6 B          tagalog_bible_nt_1905                     standing 14
+   356/822   35.4 min  M6 B          vietnamese_bible_nt_1934                  standing 14
+   357/822   35.6 min  M7 A          albanian_buzuku_meshari                   standing 8
+   358/822   35.7 min  M7 A          breton_sarmoniou_quere                    standing 10
+   359/822   35.8 min  M7 A          frm_cent_nouvelles_nouvelles_1            standing 9
+   360/822   35.9 min  M7 A          judeocastilian_biblia_hebrea_romanceada_  standing 11
+   361/822   36.0 min  M7 A          lithuanian_bible_nt_modern                standing 9
+   362/822   36.1 min  M7 A          mdu_ars_moriendi_1488                     standing 8
+   363/822   36.2 min  M7 A          occitan_legenda_aurea_tausend             standing 8
+   364/822   36.2 min  M7 A          quechua_bible_nt_quichua                  standing 7
+   365/822   36.4 min  M7 A          tagalog_bible_nt_1905                     standing 8
+   366/822   36.4 min  M7 A          vietnamese_bible_nt_1934                  standing 8
+   367/822   36.6 min  triples       albanian_buzuku_meshari                   standing 9
+   368/822   36.6 min  triples       breton_sarmoniou_quere                    standing 13
+   369/822   36.8 min  triples       frm_cent_nouvelles_nouvelles_1            standing 14
+   370/822   36.8 min  triples       judeocastilian_biblia_hebrea_romanceada_  standing 11
+   371/822   37.0 min  triples       lithuanian_bible_nt_modern                standing 12
+   372/822   37.0 min  triples       mdu_ars_moriendi_1488                     standing 9
+   373/822   37.1 min  triples       occitan_legenda_aurea_tausend             standing 14
+   374/822   37.2 min  triples       quechua_bible_nt_quichua                  standing 9
+   375/822   37.4 min  triples       tagalog_bible_nt_1905                     standing 7
+   376/822   37.5 min  triples       vietnamese_bible_nt_1934                  standing 11
+   377/822   37.8 min  M6 C          albanian_buzuku_meshari                   standing 10
+   378/822   37.8 min  M6 C          breton_sarmoniou_quere                    standing 12
+   379/822   38.1 min  M6 C          frm_cent_nouvelles_nouvelles_1            standing 12
+   380/822   38.1 min  M6 C          judeocastilian_biblia_hebrea_romanceada_  standing 12
+   381/822   38.4 min  M6 C          lithuanian_bible_nt_modern                standing 10
+   382/822   38.4 min  M6 C          mdu_ars_moriendi_1488                     standing 11
+   383/822   38.7 min  M6 C          occitan_legenda_aurea_tausend             standing 12
+   384/822   38.7 min  M6 C          quechua_bible_nt_quichua                  standing 14
+   385/822   38.9 min  M6 C          tagalog_bible_nt_1905                     standing 13
+   386/822   39.0 min  M6 C          vietnamese_bible_nt_1934                  standing 13
+   387/822   39.1 min  fillers       albanian_buzuku_meshari                   standing 12
+   388/822   39.2 min  fillers       breton_sarmoniou_quere                    standing 9
+   389/822   39.3 min  fillers       frm_cent_nouvelles_nouvelles_1            standing 11
+   390/822   39.4 min  fillers       judeocastilian_biblia_hebrea_romanceada_  standing 10
+   391/822   39.6 min  fillers       lithuanian_bible_nt_modern                standing 8
+   392/822   39.7 min  fillers       mdu_ars_moriendi_1488                     standing 11
+   393/822   39.8 min  fillers       occitan_legenda_aurea_tausend             standing 9
+   394/822   39.9 min  fillers       quechua_bible_nt_quichua                  standing 11
+   395/822   40.0 min  fillers       tagalog_bible_nt_1905                     standing 12
+   396/822   40.1 min  fillers       vietnamese_bible_nt_1934                  standing 11
+   397/822   40.3 min  M6 A          albanian_buzuku_meshari                   standing 11
+   398/822   40.5 min  M6 A          breton_sarmoniou_quere                    standing 13
+   399/822   40.6 min  M6 A          frm_cent_nouvelles_nouvelles_1            standing 12
+   400/822   40.7 min  M6 A          judeocastilian_biblia_hebrea_romanceada_  standing 13
+   401/822   40.9 min  M6 A          lithuanian_bible_nt_modern                standing 11
+   402/822   41.0 min  M6 A          mdu_ars_moriendi_1488                     standing 13
+   403/822   41.1 min  M6 A          occitan_legenda_aurea_tausend             standing 12
+   404/822   41.2 min  M6 A          quechua_bible_nt_quichua                  standing 10
+   405/822   41.4 min  M6 A          tagalog_bible_nt_1905                     standing 12
+   406/822   41.5 min  M6 A          vietnamese_bible_nt_1934                  standing 10
+   407/822   41.6 min  step in line  albanian_buzuku_meshari                   standing 12
+   408/822   41.7 min  step in line  breton_sarmoniou_quere                    standing 10
+   409/822   41.9 min  step in line  frm_cent_nouvelles_nouvelles_1            standing 12
+   410/822   42.0 min  step in line  judeocastilian_biblia_hebrea_romanceada_  standing 10
+   411/822   42.2 min  step in line  lithuanian_bible_nt_modern                standing 10
+   412/822   42.2 min  step in line  mdu_ars_moriendi_1488                     standing 12
+   413/822   42.5 min  step in line  occitan_legenda_aurea_tausend             standing 12
+   414/822   42.5 min  step in line  quechua_bible_nt_quichua                  standing 10
+   415/822   42.7 min  step in line  tagalog_bible_nt_1905                     standing 13
+   416/822   42.8 min  step in line  vietnamese_bible_nt_1934                  standing 8
+   417/822   43.0 min  key 1/2       albanian_buzuku_meshari                   standing 11
+   418/822   43.1 min  key 1/2       breton_sarmoniou_quere                    standing 14
+   419/822   43.3 min  key 1/2       frm_cent_nouvelles_nouvelles_1            standing 13
+   420/822   43.4 min  key 1/2       judeocastilian_biblia_hebrea_romanceada_  standing 12
+   421/822   43.6 min  key 1/2       lithuanian_bible_nt_modern                standing 9
+   422/822   43.6 min  key 1/2       mdu_ars_moriendi_1488                     standing 11
+   423/822   43.9 min  key 1/2       occitan_legenda_aurea_tausend             standing 10
+   424/822   43.9 min  key 1/2       quechua_bible_nt_quichua                  standing 12
+   425/822   44.2 min  key 1/2       tagalog_bible_nt_1905                     standing 12
+   426/822   44.2 min  key 1/2       vietnamese_bible_nt_1934                  standing 13
+   427/822   44.4 min  first syllablesalbanian_buzuku_meshari                   standing 10
+   428/822   44.5 min  first syllablesbreton_sarmoniou_quere                    standing 9
+   429/822   44.6 min  first syllablesfrm_cent_nouvelles_nouvelles_1            standing 12
+   430/822   44.7 min  first syllablesjudeocastilian_biblia_hebrea_romanceada_  standing 11
+   431/822   44.9 min  first syllableslithuanian_bible_nt_modern                standing 12
+   432/822   44.9 min  first syllablesmdu_ars_moriendi_1488                     standing 12
+   433/822   45.1 min  first syllablesoccitan_legenda_aurea_tausend             standing 11
+   434/822   45.2 min  first syllablesquechua_bible_nt_quichua                  standing 10
+   435/822   45.3 min  first syllablestagalog_bible_nt_1905                     standing 9
+   436/822   45.4 min  first syllablesvietnamese_bible_nt_1934                  standing 11
+   437/822   45.6 min  key 1/4       albanian_buzuku_meshari                   standing 10
+   438/822   45.7 min  key 1/4       breton_sarmoniou_quere                    standing 12
+   439/822   45.9 min  key 1/4       frm_cent_nouvelles_nouvelles_1            standing 13
+   440/822   46.0 min  key 1/4       judeocastilian_biblia_hebrea_romanceada_  standing 11
+   441/822   46.1 min  key 1/4       lithuanian_bible_nt_modern                standing 9
+   442/822   46.3 min  key 1/4       mdu_ars_moriendi_1488                     standing 11
+   443/822   46.5 min  key 1/4       occitan_legenda_aurea_tausend             standing 12
+   444/822   46.6 min  key 1/4       quechua_bible_nt_quichua                  standing 13
+   445/822   46.7 min  key 1/4       tagalog_bible_nt_1905                     standing 12
+   446/822   46.8 min  key 1/4       vietnamese_bible_nt_1934                  standing 9
+   447/822   47.0 min  leaps         albanian_buzuku_meshari                   standing 10
+   448/822   47.1 min  leaps         breton_sarmoniou_quere                    standing 10
+   449/822   47.3 min  leaps         frm_cent_nouvelles_nouvelles_1            standing 11
+   450/822   47.4 min  leaps         judeocastilian_biblia_hebrea_romanceada_  standing 11
+   451/822   47.5 min  leaps         lithuanian_bible_nt_modern                standing 8
+   452/822   47.6 min  leaps         mdu_ars_moriendi_1488                     standing 10
+   453/822   47.8 min  leaps         occitan_legenda_aurea_tausend             standing 12
+   454/822   47.9 min  leaps         quechua_bible_nt_quichua                  standing 10
+   455/822   48.0 min  leaps         tagalog_bible_nt_1905                     standing 12
+   456/822   48.2 min  leaps         vietnamese_bible_nt_1934                  standing 8
+   457/822   48.2 min  indicator     albanian_buzuku_meshari                   standing 9
+   458/822   48.3 min  indicator     breton_sarmoniou_quere                    standing 10
+   459/822   48.3 min  indicator     frm_cent_nouvelles_nouvelles_1            standing 9
+   460/822   48.5 min  indicator     judeocastilian_biblia_hebrea_romanceada_  standing 7
+   461/822   48.5 min  indicator     lithuanian_bible_nt_modern                standing 10
+   462/822   48.6 min  indicator     mdu_ars_moriendi_1488                     standing 8
+   463/822   48.6 min  indicator     occitan_legenda_aurea_tausend             standing 9
+   464/822   48.8 min  indicator     quechua_bible_nt_quichua                  standing 13
+   465/822   48.8 min  indicator     tagalog_bible_nt_1905                     standing 11
+   466/822   49.0 min  indicator     vietnamese_bible_nt_1934                  standing 9
+   467/822   49.1 min  key from inputalbanian_buzuku_meshari                   standing 7
+   468/822   49.2 min  key from inputbreton_sarmoniou_quere                    standing 11
+   469/822   49.3 min  key from inputfrm_cent_nouvelles_nouvelles_1            standing 8
+   470/822   49.5 min  key from inputjudeocastilian_biblia_hebrea_romanceada_  standing 10
+   471/822   49.6 min  key from inputlithuanian_bible_nt_modern                standing 6
+   472/822   49.7 min  key from inputmdu_ars_moriendi_1488                     standing 8
+   473/822   49.8 min  key from inputoccitan_legenda_aurea_tausend             standing 10
+   474/822   50.0 min  key from inputquechua_bible_nt_quichua                  standing 9
+   475/822   50.1 min  key from inputtagalog_bible_nt_1905                     standing 9
+   476/822   50.3 min  key from inputvietnamese_bible_nt_1934                  standing 10
+   477/822   50.3 min  S5b           albanian_buzuku_meshari                   standing 20
+   478/822   50.5 min  S5b           breton_sarmoniou_quere                    standing 15
+   479/822   50.5 min  S5b           frm_cent_nouvelles_nouvelles_1            standing 20
+   480/822   50.7 min  S5b           judeocastilian_biblia_hebrea_romanceada_  standing 18
+   481/822   50.7 min  S5b           lithuanian_bible_nt_modern                standing 15
+   482/822   50.9 min  S5b           mdu_ars_moriendi_1488                     standing 16
+   483/822   50.9 min  S5b           occitan_legenda_aurea_tausend             standing 19
+   484/822   51.1 min  S5b           quechua_bible_nt_quichua                  standing 16
+   485/822   51.1 min  S5b           tagalog_bible_nt_1905                     standing 20
+   486/822   51.3 min  S6            albanian_buzuku_meshari                   standing 13
+   487/822   51.4 min  S5b           vietnamese_bible_nt_1934                  standing 18
+   488/822   51.5 min  S6            breton_sarmoniou_quere                    standing 12
+   489/822   51.6 min  S6            frm_cent_nouvelles_nouvelles_1            standing 12
+   490/822   51.7 min  S6            judeocastilian_biblia_hebrea_romanceada_  standing 12
+   491/822   51.8 min  S6            lithuanian_bible_nt_modern                standing 12
+   492/822   51.9 min  S6            mdu_ars_moriendi_1488                     standing 13
+   493/822   52.0 min  S6            occitan_legenda_aurea_tausend             standing 12
+   494/822   52.1 min  S6            quechua_bible_nt_quichua                  standing 12
+   495/822   52.2 min  S6            tagalog_bible_nt_1905                     standing 13
+   496/822   52.3 min  S6            vietnamese_bible_nt_1934                  standing 11
+   497/822   52.4 min  S7            albanian_buzuku_meshari                   standing 17
+   498/822   52.6 min  S7            frm_cent_nouvelles_nouvelles_1            standing 16
+   499/822   52.6 min  S7            breton_sarmoniou_quere                    standing 16
+   500/822   52.7 min  S7            lithuanian_bible_nt_modern                standing 13
+   501/822   52.7 min  S7            judeocastilian_biblia_hebrea_romanceada_  standing 16
+   502/822   52.9 min  S7            occitan_legenda_aurea_tausend             standing 15
+   503/822   52.9 min  S7            mdu_ars_moriendi_1488                     standing 15
+   504/822   53.1 min  S7            tagalog_bible_nt_1905                     standing 13
+   505/822   53.1 min  S7            quechua_bible_nt_quichua                  standing 21
+   506/822   53.3 min  S7            vietnamese_bible_nt_1934                  standing 15
+   507/822   53.3 min  S2            albanian_buzuku_meshari                   standing 17
+   508/822   53.5 min  S2            breton_sarmoniou_quere                    standing 11
+   509/822   53.5 min  S2            frm_cent_nouvelles_nouvelles_1            standing 17
+   510/822   53.7 min  S2            judeocastilian_biblia_hebrea_romanceada_  standing 12
+   511/822   53.7 min  S2            lithuanian_bible_nt_modern                standing 10
+   512/822   53.9 min  S2            mdu_ars_moriendi_1488                     standing 16
+   513/822   53.9 min  S2            occitan_legenda_aurea_tausend             standing 16
+   514/822   54.1 min  S2            tagalog_bible_nt_1905                     standing 14
+   515/822   54.1 min  S2            quechua_bible_nt_quichua                  standing 11
+   516/822   54.2 min  S2            vietnamese_bible_nt_1934                  standing 16
+   517/822   54.3 min  S3            albanian_buzuku_meshari                   standing 9
+   518/822   54.5 min  S3            breton_sarmoniou_quere                    standing 10
+   519/822   54.5 min  S3            frm_cent_nouvelles_nouvelles_1            standing 10
+   520/822   54.7 min  S3            judeocastilian_biblia_hebrea_romanceada_  standing 12
+   521/822   54.7 min  S3            lithuanian_bible_nt_modern                standing 10
+   522/822   54.9 min  S3            mdu_ars_moriendi_1488                     standing 12
+   523/822   54.9 min  S3            occitan_legenda_aurea_tausend             standing 14
+   524/822   55.1 min  S3            tagalog_bible_nt_1905                     standing 8
+   525/822   55.1 min  S3            quechua_bible_nt_quichua                  standing 11
+   526/822   55.3 min  S3            vietnamese_bible_nt_1934                  standing 12
+   527/822   55.3 min  G3            albanian_buzuku_meshari                   standing 7
+   528/822   55.5 min  G3            estonian_bible_nt                         standing 10
+   529/822   55.5 min  G3            berber_kabyle_new_testament               standing 10
+   530/822   55.7 min  G3            hawaiian_baibala_nt_1868                  standing 6
+   531/822   55.7 min  G3            kannada_bible_nt_romanized                standing 9
+   532/822   55.9 min  G3            maori_bible_nt                            standing 6
+   533/822   55.9 min  G3            lithuanian_bible_nt_modern                standing 10
+   534/822   56.1 min  G3            nahuatl_bible_nt_modern                   standing 9
+   535/822   56.1 min  G3            pali_milindapanha                         standing 10
+   536/822   56.3 min  G3            tagalog_bible_nt_1905                     standing 6
+   537/822   56.4 min  G3            romani_bible_nt_kalderash                 standing 9
+   538/822   56.6 min  G3            venetian_tristano_veneto                  standing 8
+   539/822   56.6 min  G3            yoruba_bible_nt                           standing 8
+   540/822   56.8 min  G4            albanian_buzuku_meshari                   standing 10
+   541/822   56.8 min  G4            berber_kabyle_new_testament               standing 10
+   542/822   57.0 min  G4            hawaiian_baibala_nt_1868                  standing 6
+   543/822   57.0 min  G4            estonian_bible_nt                         standing 10
+   544/822   57.2 min  G4            kannada_bible_nt_romanized                standing 9
+   545/822   57.3 min  G4            lithuanian_bible_nt_modern                standing 11
+   546/822   57.4 min  G4            maori_bible_nt                            standing 8
+   547/822   57.5 min  G4            nahuatl_bible_nt_modern                   standing 8
+   548/822   57.7 min  G4            pali_milindapanha                         standing 9
+   549/822   57.7 min  G4            romani_bible_nt_kalderash                 standing 9
+   550/822   57.9 min  G4            tagalog_bible_nt_1905                     standing 7
+   551/822   58.0 min  G4            venetian_tristano_veneto                  standing 9
+   552/822   58.1 min  O1            albanian_buzuku_meshari                   standing 10
+   553/822   58.1 min  G4            yoruba_bible_nt                           standing 9
+   554/822   58.3 min  O1            basque_axular_gero                        standing 10
+   555/822   58.3 min  O1            castilian_castigos_documentos_sancho_iv   standing 11
+   556/822   58.5 min  O1            finnish_bible_nt_1938                     standing 13
+   557/822   58.5 min  O1            hawaiian_baibala_nt_1868                  standing 12
+   558/822   58.7 min  O1            kannada_bible_nt_romanized                standing 8
+   559/822   58.7 min  O1            leonese_fuero_juzgo_fueros                standing 10
+   560/822   58.9 min  O1            mdu_ars_moriendi_1488                     standing 12
+   561/822   58.9 min  O1            maltese_leipzig_news_2020                 standing 11
+   562/822   59.1 min  O3            albanian_buzuku_meshari                   standing 11
+   563/822   59.1 min  O3            basque_axular_gero                        standing 12
+   564/822   59.3 min  O3            castilian_castigos_documentos_sancho_iv   standing 12
+   565/822   59.3 min  O3            finnish_bible_nt_1938                     standing 13
+   566/822   59.5 min  O3            hawaiian_baibala_nt_1868                  standing 11
+   567/822   59.5 min  O3            kannada_bible_nt_romanized                standing 10
+   568/822   59.6 min  O3            leonese_fuero_juzgo_fueros                standing 11
+   569/822   59.7 min  O3            maltese_leipzig_news_2020                 standing 12
+   570/822   59.8 min  O3            mdu_ars_moriendi_1488                     standing 14
+   571/822   59.9 min  O4            albanian_buzuku_meshari                   standing 6
+   572/822   60.0 min  O4            basque_axular_gero                        standing 6
+   573/822   60.1 min  O4            castilian_castigos_documentos_sancho_iv   standing 10
+   574/822   60.2 min  O4            finnish_bible_nt_1938                     standing 8
+   575/822   60.2 min  O4            hawaiian_baibala_nt_1868                  standing 6
+   576/822   60.4 min  O4            kannada_bible_nt_romanized                standing 6
+   577/822   60.4 min  O4            leonese_fuero_juzgo_fueros                standing 8
+   578/822   60.6 min  O4            maltese_leipzig_news_2020                 standing 13
+   579/822   60.6 min  O4            mdu_ars_moriendi_1488                     standing 5
+   580/822   60.8 min  O5            albanian_buzuku_meshari                   standing 8
+   581/822   60.8 min  O5            basque_axular_gero                        standing 6
+   582/822   61.0 min  O5            castilian_castigos_documentos_sancho_iv   standing 10
+   583/822   61.0 min  O5            finnish_bible_nt_1938                     standing 13
+   584/822   61.2 min  O5            hawaiian_baibala_nt_1868                  standing 8
+   585/822   61.2 min  O5            kannada_bible_nt_romanized                standing 7
+   586/822   61.3 min  O5            leonese_fuero_juzgo_fueros                standing 9
+   587/822   61.4 min  O5            maltese_leipzig_news_2020                 standing 10
+   588/822   61.5 min  O5            mdu_ars_moriendi_1488                     standing 9
+   589/822   61.6 min  O6            albanian_buzuku_meshari                   standing 11
+   590/822   61.7 min  O6            basque_axular_gero                        standing 13
+   591/822   61.8 min  O6            castilian_castigos_documentos_sancho_iv   standing 11
+   592/822   61.9 min  O6            finnish_bible_nt_1938                     standing 15
+   593/822   62.0 min  O6            hawaiian_baibala_nt_1868                  standing 9
+   594/822   62.1 min  O6            kannada_bible_nt_romanized                standing 10
+   595/822   62.2 min  O6            leonese_fuero_juzgo_fueros                standing 13
+   596/822   62.4 min  O6            maltese_leipzig_news_2020                 standing 13
+   597/822   62.5 min  O6            mdu_ars_moriendi_1488                     standing 13
+   598/822   62.7 min  O7            albanian_buzuku_meshari                   standing 8
+   599/822   62.8 min  O7            basque_axular_gero                        standing 9
+   600/822   63.0 min  O7            castilian_castigos_documentos_sancho_iv   standing 12
+   601/822   63.1 min  O7            finnish_bible_nt_1938                     standing 11
+   602/822   63.2 min  O7            hawaiian_baibala_nt_1868                  standing 11
+   603/822   63.3 min  O7            kannada_bible_nt_romanized                standing 8
+   604/822   63.4 min  O7            leonese_fuero_juzgo_fueros                standing 11
+   605/822   63.6 min  O7            maltese_leipzig_news_2020                 standing 9
+   606/822   63.6 min  O7            mdu_ars_moriendi_1488                     standing 7
+   607/822   63.8 min  O8            albanian_buzuku_meshari                   standing 9
+   608/822   63.8 min  O8            basque_axular_gero                        standing 9
+   609/822   63.9 min  O8            castilian_castigos_documentos_sancho_iv   standing 10
+   610/822   64.0 min  O8            finnish_bible_nt_1938                     standing 14
+   611/822   64.1 min  O8            hawaiian_baibala_nt_1868                  standing 11
+   612/822   64.2 min  O8            kannada_bible_nt_romanized                standing 8
+   613/822   64.3 min  O8            leonese_fuero_juzgo_fueros                standing 10
+   614/822   64.5 min  O8            maltese_leipzig_news_2020                 standing 10
+   615/822   64.5 min  O8            mdu_ars_moriendi_1488                     standing 9
+   616/822   64.6 min  O9            albanian_buzuku_meshari                   standing 11
+   617/822   64.7 min  O9            basque_axular_gero                        standing 9
+   618/822   64.8 min  O9            castilian_castigos_documentos_sancho_iv   standing 13
+   619/822   64.9 min  O9            finnish_bible_nt_1938                     standing 13
+   620/822   65.0 min  O9            hawaiian_baibala_nt_1868                  standing 7
+   621/822   65.1 min  O9            kannada_bible_nt_romanized                standing 9
+   622/822   65.2 min  O9            leonese_fuero_juzgo_fueros                standing 12
+   623/822   65.4 min  O9            maltese_leipzig_news_2020                 standing 11
+   624/822   65.4 min  O9            mdu_ars_moriendi_1488                     standing 14
+   625/822   65.7 min  W1            latin_herbarium_egerton747                standing 6
+   626/822   65.8 min  W1            italian_boccaccio_comento_inferno         standing 16
+   627/822   66.1 min  W1            oldczech_bible_kladrubska_pentateuch      standing 14
+   628/822   66.1 min  W1            mhg_herbort_von_fritzlar_liet_von         standing 11
+   629/822   66.6 min  W2            italian_boccaccio_comento_inferno         standing 12
+   630/822   66.6 min  W2            latin_herbarium_egerton747                standing 7
+   631/822   66.9 min  W2            mhg_herbort_von_fritzlar_liet_von         standing 16
+   632/822   67.0 min  W2            oldczech_bible_kladrubska_pentateuch      standing 13
+   633/822   67.3 min  W3            latin_herbarium_egerton747                standing 4
+   634/822   67.4 min  W3            italian_boccaccio_comento_inferno         standing 15
+   635/822   67.7 min  W3            oldczech_bible_kladrubska_pentateuch      standing 17
+   636/822   67.7 min  W3            mhg_herbort_von_fritzlar_liet_von         standing 14
+   637/822   68.0 min  W4            latin_herbarium_egerton747                standing 4
+   638/822   68.1 min  W4            italian_boccaccio_comento_inferno         standing 13
+   639/822   68.3 min  W4            oldczech_bible_kladrubska_pentateuch      standing 13
+   640/822   68.4 min  W4            mhg_herbort_von_fritzlar_liet_von         standing 11
+   641/822   68.6 min  W5            latin_herbarium_egerton747                standing 4
+   642/822   68.7 min  W5            italian_boccaccio_comento_inferno         standing 3
+   643/822   68.9 min  W5            oldczech_bible_kladrubska_pentateuch      standing 3
+   644/822   69.0 min  W5            mhg_herbort_von_fritzlar_liet_von         standing 6
+   645/822   69.3 min  W6            latin_herbarium_egerton747                standing 7
+   646/822   69.4 min  W6            italian_boccaccio_comento_inferno         standing 16
+   647/822   69.7 min  W6            oldczech_bible_kladrubska_pentateuch      standing 13
+   648/822   69.8 min  W6            mhg_herbort_von_fritzlar_liet_von         standing 11
+   649/822   70.0 min  W7            latin_herbarium_egerton747                standing 3
+   650/822   70.0 min  W7            italian_boccaccio_comento_inferno         standing 4
+   651/822   70.2 min  W7            oldczech_bible_kladrubska_pentateuch      standing 3
+   652/822   70.3 min  W7            mhg_herbort_von_fritzlar_liet_von         standing 5
+   653/822   70.4 min  P1            albanian_buzuku_meshari                   standing 7
+   654/822   70.6 min  P1            breton_sarmoniou_quere                    standing 11
+   655/822   70.7 min  P1            frm_cent_nouvelles_nouvelles_1            standing 8
+   656/822   70.8 min  P1            judeocastilian_biblia_hebrea_romanceada_  standing 10
+   657/822   70.9 min  P1            lithuanian_bible_nt_modern                standing 10
+   658/822   71.0 min  P1            mdu_ars_moriendi_1488                     standing 9
+   659/822   71.1 min  P1            occitan_legenda_aurea_tausend             standing 10
+   660/822   71.2 min  P1            quechua_bible_nt_quichua                  standing 7
+   661/822   71.3 min  P1            tagalog_bible_nt_1905                     standing 8
+   662/822   71.4 min  P1            vietnamese_bible_nt_1934                  standing 9
+   663/822   71.5 min  P2            albanian_buzuku_meshari                   standing 15
+   664/822   71.7 min  P2            breton_sarmoniou_quere                    standing 17
+   665/822   71.7 min  P2            frm_cent_nouvelles_nouvelles_1            standing 17
+   666/822   71.9 min  P2            judeocastilian_biblia_hebrea_romanceada_  standing 17
+   667/822   72.0 min  P2            lithuanian_bible_nt_modern                standing 15
+   668/822   72.1 min  P2            mdu_ars_moriendi_1488                     standing 16
+   669/822   72.2 min  P2            occitan_legenda_aurea_tausend             standing 17
+   670/822   72.3 min  P2            quechua_bible_nt_quichua                  standing 12
+   671/822   72.4 min  P2            tagalog_bible_nt_1905                     standing 13
+   672/822   72.6 min  P2            vietnamese_bible_nt_1934                  standing 17
+   673/822   72.6 min  P3            albanian_buzuku_meshari                   standing 10
+   674/822   72.8 min  P3            breton_sarmoniou_quere                    standing 11
+   675/822   72.8 min  P3            frm_cent_nouvelles_nouvelles_1            standing 11
+   676/822   73.1 min  P3            judeocastilian_biblia_hebrea_romanceada_  standing 10
+   677/822   73.1 min  P3            lithuanian_bible_nt_modern                standing 9
+   678/822   73.3 min  P3            mdu_ars_moriendi_1488                     standing 11
+   679/822   73.3 min  P3            occitan_legenda_aurea_tausend             standing 12
+   680/822   73.5 min  P3            quechua_bible_nt_quichua                  standing 7
+   681/822   73.5 min  P3            tagalog_bible_nt_1905                     standing 11
+   682/822   73.7 min  P5            albanian_buzuku_meshari                   standing 8
+   683/822   73.7 min  P3            vietnamese_bible_nt_1934                  standing 11
+   684/822   73.9 min  P5            breton_sarmoniou_quere                    standing 9
+   685/822   73.9 min  P5            frm_cent_nouvelles_nouvelles_1            standing 8
+   686/822   74.1 min  P5            judeocastilian_biblia_hebrea_romanceada_  standing 8
+   687/822   74.2 min  P5            lithuanian_bible_nt_modern                standing 8
+   688/822   74.4 min  P5            mdu_ars_moriendi_1488                     standing 8
+   689/822   74.4 min  P5            occitan_legenda_aurea_tausend             standing 7
+   690/822   74.6 min  P5            quechua_bible_nt_quichua                  standing 5
+   691/822   74.6 min  P5            tagalog_bible_nt_1905                     standing 7
+   692/822   74.8 min  P6            albanian_buzuku_meshari                   standing 5
+   693/822   74.8 min  P5            vietnamese_bible_nt_1934                  standing 7
+   694/822   75.0 min  P6            breton_sarmoniou_quere                    standing 9
+   695/822   75.0 min  P6            frm_cent_nouvelles_nouvelles_1            standing 10
+   696/822   75.2 min  P6            judeocastilian_biblia_hebrea_romanceada_  standing 6
+   697/822   75.2 min  P6            lithuanian_bible_nt_modern                standing 9
+   698/822   75.4 min  P6            mdu_ars_moriendi_1488                     standing 8
+   699/822   75.4 min  P6            occitan_legenda_aurea_tausend             standing 9
+   700/822   75.6 min  P6            quechua_bible_nt_quichua                  standing 6
+   701/822   75.6 min  P6            tagalog_bible_nt_1905                     standing 5
+   702/822   75.8 min  P6            vietnamese_bible_nt_1934                  standing 10
+   703/822   75.8 min  P7            albanian_buzuku_meshari                   standing 9
+   704/822   76.1 min  P7            breton_sarmoniou_quere                    standing 12
+   705/822   76.1 min  P7            frm_cent_nouvelles_nouvelles_1            standing 11
+   706/822   76.3 min  P7            judeocastilian_biblia_hebrea_romanceada_  standing 12
+   707/822   76.3 min  P7            lithuanian_bible_nt_modern                standing 11
+   708/822   76.5 min  P7            mdu_ars_moriendi_1488                     standing 11
+   709/822   76.5 min  P7            occitan_legenda_aurea_tausend             standing 13
+   710/822   76.7 min  P7            quechua_bible_nt_quichua                  standing 6
+   711/822   76.7 min  P7            tagalog_bible_nt_1905                     standing 10
+   712/822   76.9 min  P8            albanian_buzuku_meshari                   standing 11
+   713/822   77.0 min  P7            vietnamese_bible_nt_1934                  standing 11
+   714/822   77.1 min  P8            breton_sarmoniou_quere                    standing 9
+   715/822   77.2 min  P8            frm_cent_nouvelles_nouvelles_1            standing 8
+   716/822   77.4 min  P8            judeocastilian_biblia_hebrea_romanceada_  standing 8
+   717/822   77.4 min  P8            lithuanian_bible_nt_modern                standing 11
+   718/822   77.6 min  P8            mdu_ars_moriendi_1488                     standing 13
+   719/822   77.7 min  P8            occitan_legenda_aurea_tausend             standing 10
+   720/822   77.8 min  P8            quechua_bible_nt_quichua                  standing 8
+   721/822   77.9 min  P8            tagalog_bible_nt_1905                     standing 7
+   722/822   78.0 min  P9            albanian_buzuku_meshari                   standing 11
+   723/822   78.1 min  P8            vietnamese_bible_nt_1934                  standing 10
+   724/822   78.3 min  P9            breton_sarmoniou_quere                    standing 11
+   725/822   78.3 min  P9            frm_cent_nouvelles_nouvelles_1            standing 11
+   726/822   78.5 min  P9            judeocastilian_biblia_hebrea_romanceada_  standing 12
+   727/822   78.5 min  P9            lithuanian_bible_nt_modern                standing 7
+   728/822   78.7 min  P9            mdu_ars_moriendi_1488                     standing 13
+   729/822   78.7 min  P9            occitan_legenda_aurea_tausend             standing 13
+   730/822   78.9 min  P9            quechua_bible_nt_quichua                  standing 7
+   731/822   78.9 min  P9            tagalog_bible_nt_1905                     standing 15
+   732/822   79.1 min  P10           albanian_buzuku_meshari                   standing 7
+   733/822   79.1 min  P9            vietnamese_bible_nt_1934                  standing 12
+   734/822   79.3 min  P10           breton_sarmoniou_quere                    standing 10
+   735/822   79.4 min  P10           frm_cent_nouvelles_nouvelles_1            standing 9
+   736/822   79.6 min  P10           lithuanian_bible_nt_modern                standing 9
+   737/822   79.6 min  P10           judeocastilian_biblia_hebrea_romanceada_  standing 8
+   738/822   79.8 min  P10           mdu_ars_moriendi_1488                     standing 7
+   739/822   79.8 min  P10           occitan_legenda_aurea_tausend             standing 9
+   740/822   80.0 min  P10           quechua_bible_nt_quichua                  standing 4
+   741/822   80.0 min  P10           tagalog_bible_nt_1905                     standing 4
+   742/822   80.2 min  M7b a         albanian_buzuku_meshari                   standing 7
+   743/822   80.3 min  P10           vietnamese_bible_nt_1934                  standing 12
+   744/822   80.4 min  M7b a         breton_sarmoniou_quere                    standing 10
+   745/822   80.5 min  M7b a         frm_cent_nouvelles_nouvelles_1            standing 9
+   746/822   80.6 min  M7b a         judeocastilian_biblia_hebrea_romanceada_  standing 8
+   747/822   80.7 min  M7b a         lithuanian_bible_nt_modern                standing 9
+   748/822   80.8 min  M7b a         mdu_ars_moriendi_1488                     standing 11
+   749/822   80.9 min  M7b a         occitan_legenda_aurea_tausend             standing 10
+   750/822   81.0 min  M7b a         quechua_bible_nt_quichua                  standing 3
+   751/822   81.1 min  M7b a         tagalog_bible_nt_1905                     standing 6
+   752/822   81.2 min  M7b a         vietnamese_bible_nt_1934                  standing 7
+   753/822   81.2 min  M7b b         albanian_buzuku_meshari                   standing 8
+   754/822   81.4 min  M7b b         breton_sarmoniou_quere                    standing 8
+   755/822   81.4 min  M7b b         frm_cent_nouvelles_nouvelles_1            standing 8
+   756/822   81.6 min  M7b b         judeocastilian_biblia_hebrea_romanceada_  standing 9
+   757/822   81.7 min  M7b b         lithuanian_bible_nt_modern                standing 7
+   758/822   81.8 min  M7b b         mdu_ars_moriendi_1488                     standing 7
+   759/822   81.9 min  M7b b         occitan_legenda_aurea_tausend             standing 8
+   760/822   82.0 min  M7b b         quechua_bible_nt_quichua                  standing 7
+   761/822   82.0 min  M7b b         tagalog_bible_nt_1905                     standing 5
+   762/822   82.2 min  M7b b         vietnamese_bible_nt_1934                  standing 10
+   763/822   82.2 min  M8            albanian_buzuku_meshari                   standing 8
+   764/822   82.5 min  M8            frm_cent_nouvelles_nouvelles_1            standing 9
+   765/822   82.5 min  M8            breton_sarmoniou_quere                    standing 8
+   766/822   82.7 min  M8            judeocastilian_biblia_hebrea_romanceada_  standing 8
+   767/822   82.7 min  M8            lithuanian_bible_nt_modern                standing 9
+   768/822   82.9 min  M8            mdu_ars_moriendi_1488                     standing 9
+   769/822   83.0 min  M8            occitan_legenda_aurea_tausend             standing 8
+   770/822   83.2 min  M8            quechua_bible_nt_quichua                  standing 8
+   771/822   83.2 min  M8            tagalog_bible_nt_1905                     standing 11
+   772/822   83.4 min  M9            albanian_buzuku_meshari                   standing 9
+   773/822   83.4 min  M8            vietnamese_bible_nt_1934                  standing 7
+   774/822   83.6 min  M9            frm_cent_nouvelles_nouvelles_1            standing 8
+   775/822   83.6 min  M9            breton_sarmoniou_quere                    standing 11
+   776/822   83.8 min  M9            lithuanian_bible_nt_modern                standing 10
+   777/822   83.8 min  M9            judeocastilian_biblia_hebrea_romanceada_  standing 9
+   778/822   84.0 min  M9            mdu_ars_moriendi_1488                     standing 8
+   779/822   84.1 min  M9            occitan_legenda_aurea_tausend             standing 9
+   780/822   84.3 min  M9            quechua_bible_nt_quichua                  standing 9
+   781/822   84.3 min  M9            tagalog_bible_nt_1905                     standing 8
+   782/822   84.5 min  M9            vietnamese_bible_nt_1934                  standing 6
+   783/822   84.5 min  M10           albanian_buzuku_meshari                   standing 9
+   784/822   84.7 min  M10           frm_cent_nouvelles_nouvelles_1            standing 7
+   785/822   84.7 min  M10           breton_sarmoniou_quere                    standing 7
+   786/822   84.9 min  M10           lithuanian_bible_nt_modern                standing 7
+   787/822   84.9 min  M10           judeocastilian_biblia_hebrea_romanceada_  standing 7
+   788/822   85.2 min  M10           mdu_ars_moriendi_1488                     standing 8
+   789/822   85.2 min  M10           occitan_legenda_aurea_tausend             standing 7
+   790/822   85.4 min  M10           tagalog_bible_nt_1905                     standing 9
+   791/822   85.4 min  M10           quechua_bible_nt_quichua                  standing 8
+   792/822   85.6 min  M11           albanian_buzuku_meshari                   standing 7
+   793/822   85.7 min  M10           vietnamese_bible_nt_1934                  standing 8
+   794/822   85.9 min  M11           breton_sarmoniou_quere                    standing 6
+   795/822   85.9 min  M11           frm_cent_nouvelles_nouvelles_1            standing 6
+   796/822   86.1 min  M11           judeocastilian_biblia_hebrea_romanceada_  standing 9
+   797/822   86.1 min  M11           lithuanian_bible_nt_modern                standing 9
+   798/822   86.3 min  M11           mdu_ars_moriendi_1488                     standing 10
+   799/822   86.3 min  M11           occitan_legenda_aurea_tausend             standing 6
+   800/822   86.5 min  M11           quechua_bible_nt_quichua                  standing 12
+   801/822   86.5 min  M11           tagalog_bible_nt_1905                     standing 8
+   802/822   86.7 min  table         albanian_buzuku_meshari                   standing 12
+   803/822   86.7 min  M11           vietnamese_bible_nt_1934                  standing 8
+   804/822   87.0 min  table         breton_sarmoniou_quere                    standing 10
+   805/822   87.0 min  table         frm_cent_nouvelles_nouvelles_1            standing 9
+   806/822   87.2 min  table         judeocastilian_biblia_hebrea_romanceada_  standing 10
+   807/822   87.2 min  table         lithuanian_bible_nt_modern                standing 11
+   808/822   87.4 min  table         mdu_ars_moriendi_1488                     standing 14
+   809/822   87.4 min  table         occitan_legenda_aurea_tausend             standing 9
+   810/822   87.6 min  table         quechua_bible_nt_quichua                  standing 10
+   811/822   87.6 min  table         tagalog_bible_nt_1905                     standing 12
+   812/822   87.8 min  table         vietnamese_bible_nt_1934                  standing 10
+   813/822   87.8 min  table bare    albanian_buzuku_meshari                   standing 9
+   814/822   88.0 min  table bare    breton_sarmoniou_quere                    standing 10
+   815/822   88.0 min  table bare    frm_cent_nouvelles_nouvelles_1            standing 8
+   816/822   88.2 min  table bare    judeocastilian_biblia_hebrea_romanceada_  standing 8
+   817/822   88.3 min  table bare    lithuanian_bible_nt_modern                standing 7
+   818/822   88.4 min  table bare    mdu_ars_moriendi_1488                     standing 9
+   819/822   88.5 min  table bare    occitan_legenda_aurea_tausend             standing 9
+   820/822   88.6 min  table bare    quechua_bible_nt_quichua                  standing 9
+   821/822   88.6 min  table bare    tagalog_bible_nt_1905                     standing 6
+   822/822   88.8 min  table bare    vietnamese_bible_nt_1934                  standing 7
+1644 appended rows written as 822 runs

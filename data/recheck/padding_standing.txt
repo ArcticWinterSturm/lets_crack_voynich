@@ -1,0 +1,62 @@
+form standing; words read: hand 1 11794 (written 10481), hand 2 11996 (written 10806), hand 3 13396 (written 11703), paragraphs A 12815 (written 11337), paragraphs B 26109 (written 23188)
+
+can the element be predicted? held-out accuracy (always-majority baseline) / information explained
+
+  Czech: prefix ne-  (in 3% of words; baseline 96.7%)
+    previous word end         96.7%     1%
+    next word start           96.7%     0%
+    rest of the word          97.1%    42%
+    rest + both neighbours    96.7%    12%
+
+  Czech: ending -a  (in 13% of words; baseline 87.0%)
+    previous word end         87.0%     1%
+    next word start           87.0%     0%
+    rest of the word          94.0%    60%
+    rest + both neighbours    89.4%    17%
+
+  Czech la/ma: prefix la-  (in 12% of words; baseline 87.8%)
+    previous word end         87.8%     1%
+    next word start           87.8%     0%
+    rest of the word          98.1%    73%
+    rest + both neighbours    92.8%    20%
+
+  Voynich B: prefix qo-  (in 16% of words; baseline 84.3%)
+    previous word end         84.3%    12%
+    next word start           84.3%     1%
+    rest of the word          91.0%    53%
+    rest + both neighbours    91.7%    39%
+
+  Voynich B: ending -ey  (in 10% of words; baseline 89.5%)
+    previous word end         89.5%     1%
+    next word start           89.5%     7%
+    rest of the word          97.6%    79%
+    rest + both neighbours    95.4%    52%
+
+  Voynich B: ending -dy  (in 21% of words; baseline 79.5%)
+    previous word end         79.5%     1%
+    next word start           79.5%     8%
+    rest of the word          95.7%    75%
+    rest + both neighbours    92.1%    54%
+
+  Voynich B: ending -ain  (in 12% of words; baseline 87.7%)
+    previous word end         87.7%     1%
+    next word start           87.7%     7%
+    rest of the word          95.7%    66%
+    rest + both neighbours    94.9%    44%
+
+== Voynich B with qo- and -ey stripped (la/ma-style decoding)
+  glyphs removed: 13%
+  information per glyph: 1.92 -> 2.02 bit
+  distinct words: 2240 -> 2044
+   ykchey ykeey chdal or cheey dain cheokai?
+   ykch yke chdal or che dain cheokai?
+
+   soin kar kedy pchey k ch dol k dy
+   soin kar kedy pch k ch dol k dy
+
+   ypchedy okair opcheedy qokair dar kal okar ol qokal kor orolpchey opory
+   ypchedy okair opcheedy kair dar kal okar ol kal kor orolpch opory
+
+   ol eees ain ol oain okeos qoky chey
+   ol eees ain ol oain okeos ky ch
+

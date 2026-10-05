@@ -25,8 +25,21 @@ ends      The m that ends the last word of a line, read as r or l. A word is mar
           has its own columns (end, restored and the two cuts of the restored word) and the columns of the
           other layers do not know about it. The same rule on the word before the last shows how often it
           fires where the habit is not.
+pieces    Every word that is not one word of the pattern (scripts/slot_rings.py) cut into words of the pattern
+standing  to the end: the fewest pieces, ties by the commonest pieces (the rule of scripts/words_once.py,
+          PatternCut; the careful and the loose cut stop at two). The pattern is read on the word with the free
+          variants merged and the cut is stored on the word as written. It is an upper bound of what gluing
+          explains: it stands on one pattern and takes words in l- and forms like cheky for glued words
+          (docs/pozorovani/slova_jednou.md). The layer "standing" is the cautious end: a word outside the
+          pattern is cut only when it is wholly a chain of written words that stand COMMON times and more in
+          the text of paragraphs, and stays whole otherwise. The truth lies between the two. Control printed by
+          build: words of the pattern that stand next to each other, glued by two and by three and cut again.
 merged    The free variants merged as lines.voynich_paragraphs does (t->k, f->p, sh->ch, ii/iii->i...). Not
           stored, applied on reading.
+
+Every row also says whether its line is broken by a drawing (broken: <-> between two words of the locus) and
+where the word stands in its piece of writing, which is the line or the part of a line on one side of a drawing
+(part, part_place, part_length; docs/FAKTA.md A35: the scribe starts again behind a drawing).
 
 Modes:
 build   Write the table and print the rules: the glyphs of the line and of the paragraph, how often the rule
@@ -35,7 +48,8 @@ table   Vocabulary and the words written once after every layer, on the whole te
         and on the first SIZE paragraph words of language B (the sample the machines are measured against).
 
 Reading: tokens() gives the rows, words_of(token, layers) the words of one row, lines(layers, ...) the text by
-lines and paragraphs(layers, ...) by paragraphs, cut the way lines.voynich_paragraphs cuts them. letters_off(text)
+lines and paragraphs(layers, ...) by paragraphs, cut the way lines.voynich_paragraphs cuts them;
+paragraph_tokens(...) gives the same paragraphs as rows and in_layers(rows, layers) their words. letters_off(text)
 is the rule of the letters for a text that is not in the table (a machine).
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build > corpus/build_run.txt
@@ -45,12 +59,14 @@ from __future__ import annotations
 
 import re
 import sys
+import math
 import functools
 from pathlib import Path
 from lines import GLYPHS
 from slot_rings import cut
 from q_marker import LOCUS
 from variants import merge
+from unglued import fits
 from unglued import cut_by
 from q_marker import tokenize
 from q_marker import PAGE_VAR
@@ -67,12 +83,15 @@ from unglued import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")
-LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "ends", "merged")
+LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "pieces", "standing", "ends", "merged")
+CUTS = ("careful", "loose", "pieces", "standing")
 RARE = set("gxvbjzuch")
 ENRICHED = 1.5
 GLYPH_FLOOR = 20
 REST_FLOOR = 5
 RATIO = 10
+COMMON = 10
+GLUED = (2, 3)
 END = "m"
 STANDS_FOR = ("r", "l")
 SIZE = 20000
@@ -85,6 +104,8 @@ STACKS = (
     ("and without the letters", ("noise", "letters")),
     ("and cut carefully", ("noise", "letters", "careful")),
     ("and cut loosely", ("noise", "letters", "loose")),
+    ("and cut into standing words", ("noise", "letters", "standing")),
+    ("and cut to the end", ("noise", "letters", "pieces")),
     ("cut carefully only", ("careful",)),
     ("cut loosely only", ("loose",)),
 )
@@ -112,12 +133,23 @@ def build() -> None:
         row.careful_stem, row.loose_stem = cuts(cutter, row.stem, row.noise)
         row.careful_restored, row.loose_restored = cuts(cutter, row.restored, row.noise) if decided(row) else (row.careful, row.loose)
 
+    text = [row for row in rows if row.kind == "P" and row.noise == "-"]
+    pattern = PatternCut(Counter(glyphs_of(part, True) for row in text for part in row.loose_stem.split()))
+    alone = standing_alone([glyphs_of(row.stem, True) for row in text])
+    for row in rows:
+        row.pieces, row.standing = cuts_to_the_end(pattern, alone, row.written, row.noise)
+        row.pieces_stem, row.standing_stem = cuts_to_the_end(pattern, alone, row.stem, row.noise)
+
     TABLE.parent.mkdir(exist_ok=True)
     names = [f.name for f in fields(Token)]
     TABLE.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
     seen = Counter(row.noise for row in rows)
     print(f"{len(rows)} words written to {TABLE}; unreadable {seen['unreadable']}, rare glyph {seen['rare']}")
     print(f"cut carefully {sum(' ' in row.careful for row in rows)}, loosely {sum(' ' in row.loose for row in rows)}")
+    print(f"cut to the end {sum(' ' in row.pieces_stem for row in rows)} (in two {sum(row.pieces_stem.count(' ') == 1 for row in rows)}, in three {sum(row.pieces_stem.count(' ') == 2 for row in rows)}, in more {sum(row.pieces_stem.count(' ') > 2 for row in rows)}), into words standing {COMMON} times and more ({len(alone)} words) {sum(' ' in row.standing_stem for row in rows)}")
+    lines_of_text = {(row.page, row.locus): row.broken for row in rows if row.kind == "P"}
+    print(f"lines of the text of paragraphs {len(lines_of_text)}, broken by a drawing {sum(lines_of_text.values())}; pieces of writing {len({(row.page, row.locus, row.part) for row in rows if row.kind == 'P'})}")
+    check_pieces(pattern, alone, text)
 
 
 def read_source() -> list[Token]:
@@ -141,8 +173,11 @@ def locus_tokens(locus: re.Match, name: str, page: dict[str, str]) -> list[Token
         raise ValueError(f"{name}.{locus.group(2)}: the words do not read as q_marker.tokenize reads them")
 
     opens, closes = int("<%>" in text), int("<$>" in text)
+    broken = int(BREAK in spaces[1:-1])
+    parts = [sum(space == BREAK for space in spaces[1 : k + 1]) + 1 for k in range(len(words))]
+    sizes = Counter(parts)
     return [
-        Token(name, locus.group(2), locus.group(4), locus.group(3), page.get("L", "-"), page.get("H", "-"), page.get("I", "-"), page.get("Q", "-"), k + 1, len(words), opens, closes, spaces[k], spaces[k + 1], word, noise_of(word))
+        Token(name, locus.group(2), locus.group(4), locus.group(3), page.get("L", "-"), page.get("H", "-"), page.get("I", "-"), page.get("Q", "-"), k + 1, len(words), opens, closes, spaces[k], spaces[k + 1], word, noise_of(word), broken=broken, part=parts[k], part_place=parts[: k + 1].count(parts[k]), part_length=sizes[parts[k]])
         for k, word in enumerate(words)
     ]
 
@@ -290,6 +325,58 @@ def cuts(cutter, word: str, noise: str) -> tuple[str, str]:
     return tuple(" ".join("".join(part) for part in cut_by(cutter, form, glyphs)) for form in ("careful", "loose"))
 
 
+def cuts_to_the_end(pattern: PatternCut, alone: frozenset[Word], word: str, noise: str) -> tuple[str, str]:
+    """
+    The word cut to the end and cut into standing words, both spelled as written: the cut is found on the word
+    with the free variants merged, which has a glyph for every glyph of the written word.
+    """
+    if noise == "unreadable":
+        return word, word
+
+    glyphs, merged = tuple(GLYPHS.findall(word)), glyphs_of(word, True)
+    if len(glyphs) != len(merged):
+        raise ValueError(f"{word}: merging the free variants changes the number of glyphs")
+    return tuple(" ".join(spelled_as(glyphs, parts)) for parts in (pattern.to_the_end(merged), pattern.into_words(merged, alone)))
+
+
+def spelled_as(glyphs: Word, parts: tuple[Word, ...]) -> list[str]:
+    out, at = [], 0
+    for part in parts:
+        out.append("".join(glyphs[at : at + len(part)]))
+        at += len(part)
+    return out
+
+
+def standing_alone(words: list[Word]) -> frozenset[Word]:
+    return frozenset(word for word, n in Counter(words).items() if n >= COMMON)
+
+
+def check_pieces(pattern: PatternCut, alone: frozenset[Word], text: list[Token]) -> None:
+    """
+    The known answer: written words of the pattern that stand next to each other in a line, glued by two and by
+    three and cut again. A cut is right when it gives back the words that were glued.
+    """
+    lines: dict[tuple[str, str], list[Word]] = {}
+    for row in text:
+        lines.setdefault((row.page, row.locus), []).append(glyphs_of(row.stem, True))
+
+    print("\npieces, standing: neighbours of the pattern glued and cut again (known answer)")
+    print(f"  {'glued':<8}{'chains':>8}{'still one word of the pattern':>32}{'to the end: right':>20}{'other cut':>11}{'standing: right':>18}{'other cut':>11}{'left whole':>12}")
+    for size in GLUED:
+        chains = [tuple(line[at : at + size]) for line in lines.values() for at in range(0, len(line) - size + 1, size) if all(fits(w) for w in line[at : at + size])]
+        glued = [sum(chain, ()) for chain in chains]
+        hidden = sum(fits(word) for word in glued)
+        ended = [pattern.to_the_end(word) for word in glued]
+        stood = [pattern.into_words(word, alone) for word in glued]
+        right_end = sum(cut == chain for cut, chain in zip(ended, chains))
+        right_stood = sum(cut == chain for cut, chain in zip(stood, chains))
+        whole = sum(len(cut) == 1 for cut in stood) - hidden
+        n = len(chains)
+        print(f"  {size:<8}{n:>8}{hidden / n:>32.1%}{right_end / n:>20.1%}{(n - hidden - right_end) / n:>11.1%}{right_stood / n:>18.1%}{(n - hidden - whole - right_stood) / n:>11.1%}{whole / n:>12.1%}")
+    outside = [glyphs_of(row.stem, True) for row in text if not fits(glyphs_of(row.stem, True))]
+    print(f"  words outside the pattern in the text of paragraphs: {len(outside)} of {len(text)} ({len(outside) / len(text):.1%}); the layer pieces cuts all of them, the layer standing {sum(len(pattern.into_words(w, alone)) > 1 for w in outside)}")
+
+
 def table() -> None:
     rows = tokens()
     samples = {
@@ -333,12 +420,11 @@ def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
         return []
 
     kept = "restored" if "ends" in layers and decided(token) else "stem" if "letters" in layers else ""
-    if "loose" in layers:
-        text = getattr(token, f"loose_{kept}" if kept else "loose")
-    elif "careful" in layers:
-        text = getattr(token, f"careful_{kept}" if kept else "careful")
-    else:
-        text = getattr(token, kept or "written")
+    form = [layer for layer in CUTS if layer in layers]
+    if len(form) > 1 or (form and form[0] in ("pieces", "standing") and "ends" in layers):
+        raise ValueError(f"layers {layers} do not go together")
+
+    text = getattr(token, f"{form[0]}_{kept}" if kept else form[0]) if form else getattr(token, kept or "written")
     return [glyphs_of(part, "merged" in layers) for part in text.split()]
 
 
@@ -359,14 +445,32 @@ def lines(layers: tuple[str, ...] = (), kind: str = "P", hands: str | None = Non
     return [line for line in out.values() if line]
 
 
-def paragraphs(layers: tuple[str, ...] = (), language: str | None = None, hands: str | None = None, pages: frozenset[str] | None = None) -> list[list[list[Word]]]:
+def paragraphs(layers: tuple[str, ...] = (), language: str | None = None, hands: str | None = None, pages: frozenset[str] | None = None, broken: bool | None = None, pictures: str | None = None) -> list[list[list[Word]]]:
     """
     The text of paragraphs as paragraphs of lines of words, cut the way lines.voynich_paragraphs cuts it.
+    broken keeps only the lines broken by a drawing (True) or only the others (False), pictures only the pages
+    of the given kinds ($I of the page); a paragraph keeps the lines that are left.
     """
-    out: list[list[list[Word]]] = []
+    found = paragraph_tokens(language, hands, pages, broken, pictures)
+    return in_layers(found, layers)
+
+
+def in_layers(found: list[list[list[Token]]], layers: tuple[str, ...]) -> list[list[list[Word]]]:
+    out = [[[word for token in line for word in words_of(token, layers)] for line in paragraph] for paragraph in found]
+    return [kept for kept in ([line for line in paragraph if line] for paragraph in out) if kept]
+
+
+def paragraph_tokens(language: str | None = None, hands: str | None = None, pages: frozenset[str] | None = None, broken: bool | None = None, pictures: str | None = None) -> list[list[list[Token]]]:
+    """
+    The rows of the text of paragraphs as paragraphs of lines, before any layer.
+    """
+    out: list[list[list[Token]]] = []
     here, open_paragraph, closing = None, False, False
     for token in tokens():
         if token.kind != "P" or (language and token.language != language) or (hands and token.hand not in hands) or (pages is not None and token.page not in pages):
+            continue
+
+        if (broken is not None and bool(token.broken) != broken) or (pictures and token.picture not in pictures):
             continue
 
         if (token.page, token.locus) != here:
@@ -377,8 +481,8 @@ def paragraphs(layers: tuple[str, ...] = (), language: str | None = None, hands:
                 open_paragraph = True
             out[-1].append([])
             here, closing = (token.page, token.locus), bool(token.closes)
-        out[-1][-1].extend(words_of(token, layers))
-    return [kept for kept in ([line for line in paragraph if line] for paragraph in out) if kept]
+        out[-1][-1].append(token)
+    return out
 
 
 @dataclass
@@ -409,10 +513,63 @@ class Token:
     restored: str = ""
     careful_restored: str = ""
     loose_restored: str = ""
+    broken: int = 0
+    part: int = 1
+    part_place: int = 0
+    part_length: int = 0
+    pieces: str = ""
+    standing: str = ""
+    pieces_stem: str = ""
+    standing_stem: str = ""
 
     def __post_init__(self) -> None:
         self.stem = self.stem or self.written
         self.restored = self.restored or self.written
+
+
+class PatternCut:
+    """
+    The cut of a word into words of the pattern to the end, and into words of a given set; the rule of
+    scripts/words_once.py (tests/test_corpus.py holds the two together). Another test of what one word is
+    (belongs) makes the same cut for another script.
+    """
+
+    def __init__(self, counts: Counter, belongs=fits) -> None:
+        self.counts = counts
+        self.fits = belongs
+        self.cache: dict[Word, tuple[Word, ...]] = {}
+
+    def to_the_end(self, word: Word) -> tuple[Word, ...]:
+        """
+        A glyph that the pattern does not know (the rare glyphs of the corpus as written) stays a piece of its own.
+        """
+        if word in self.cache:
+            return self.cache[word]
+
+        if self.fits(word) or len(word) == 1:
+            self.cache[word] = (word,)
+        else:
+            places = [k for k in range(1, len(word)) if self.fits(word[:k])] or [1]
+            self.cache[word] = min((self.to_the_end(word[:k]) + self.to_the_end(word[k:]) for k in places), key=self.cost)
+        return self.cache[word]
+
+    def into_words(self, word: Word, alone: frozenset[Word]) -> tuple[Word, ...]:
+        """
+        The fewest words of the set that the word is a chain of; a word of the pattern, and a word that is no
+        such chain, stays whole.
+        """
+        if self.fits(word):
+            return (word,)
+
+        best: dict[int, tuple[Word, ...]] = {0: ()}
+        for end in range(1, len(word) + 1):
+            found = [best[start] + (word[start:end],) for start in best if start < end and word[start:end] in alone]
+            if found:
+                best[end] = min(found, key=self.cost)
+        return best.get(len(word)) or (word,)
+
+    def cost(self, parts: tuple[Word, ...]) -> tuple[int, float]:
+        return len(parts), -sum(math.log(self.counts[p] + 0.5) for p in parts)
 
 
 VARIANTS = dict(FREE_VARIANTS, sh="ch")
