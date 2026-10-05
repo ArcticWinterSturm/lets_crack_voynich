@@ -3436,3 +3436,15 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - konec řádku: zasazená záměna = zamíchání z konstrukce; rodiny bez `m` 7,3 až 8,9 na kmen proti 10,3 u `r`/`l`/`m`.
 - neprověřeno: `line_end_y.py`, `line_end_hand1.py`, oddíly A, B, D ve `words_once.py`, test po arších v `ending_swap.py`, co `<->` značí na skenech.
 - → opraveno FAKTA A30, A35, A36, A37, A42, A44, H17, zápisy v EXPERIMENTY, ZMENY, TODO; přehledové dokumenty opravuje subagent; krajní korpusy dostaly podmínku kontroly se zamíchanými znaky.
+
+### Gramatika po rozdělení slitých slov (`scripts/cut_texts.py`, `cut_grammar_tests.py`, `cut_classes.py`, `cut_endings.py`, `cut_parallels.py`; `data/cut_*_run.txt`; `docs/gramatika/po_rezu.md`; FAKTA P44 až P49; subagent, jeden proces)
+
+- reprodukce: psaný text přes nový obal shodný se starými výpisy `grammar_tests.py` a `grammar_tests2.py` (5 352 lokusů, 0 rozdílů); `class_search` 0,046.
+- třída P v B 11,4 → 26,5 → 25,2 %; mimo pět tříd 17,6 → 5,3 → 5,0 %.
+- pořadí tříd nad šev, tisíciny bitu: B 58 → 93 → 112, A 39 → 52 → 55; osm jazyků psané 334–759, slité 179–759, slité a rozříznuté (85 % správně, 1,8 % vedle) 380–703; pořadí celých psaných slov 58 → 49 → 50 (jazyky 277–648); dvojice přes psanou mezeru 40 → 46 → 43. T4b +54 → +116 → +129, po zpřeházení psaných slov s ponechaným řezem 89 a 102.
+- kusy: o třídě dalšího slova nad šev +0,093 (před řezem +0,085); jazyky +0,16 až +0,53, poškozené +0,17 až +0,47, jen rozříznuté +0,17 až +0,40; třída D −0,024. Shoda tříd podle okolí s třídami tvaru 0,54 → 0,73, text jen se švem 0,50 → 0,67.
+- koncovka B vlevo 1,07 (zamíchané 1,00); začátek vpravo 1,01 / 1,02 / 1,00 (jazyky 1,24–1,94); A vlevo 1,13 → 1,20 → 1,22.
+- test mince: 268 dvojic, 3 605 míst; rozptyl 2,05 (volně 2,35; A 0,90 a 1,98), s podílem podle prvního znaku 1,08; jednou cestou 25 % (mince 20 %); jazyky slité mincí 0,81–2,90, zvykem 1,71–5,62, jen rozříznuté 5,63–32,5 a 75–97 % jednou cestou.
+- paralely ≥ 24: 73/23, 52/27, 60/19; `XY` ↔ `X Y` 1 z 332 (náhodně 0,5 ± 0,7), síla nulová (0 ze 131 zasazených).
+- nálezy: `grammar_tests.py` `spread` nevypíše třídu bez jádra; FAKTA P12 „asi 35 tisícin“ proti 54 ze skriptu; `class_seam.py` na rozděleném textu řez vrací.
+- → verdikt drží; slévání pořadí neschová.

@@ -1,0 +1,313 @@
+order: information between the classes of two neighbours in the test half, thousandths of a bit; nulls as mean ± sd
+  text                                words   cut types   real      line      seam  units line  units seam  above seam  written words  across: real      seam       above  inside: pairs  real      seam       above   searched classes only:  pairs  real     line     seam  units seam  above seam  written words
+  ms B written                        23084    0%   159    751   602 ± 8   706 ± 7           -           - +45 (+7 sd)              -           751   706 ± 7 +45 (+7 sd)              -     -         -           -                            4769   327   88 ± 6  252 ± 9           - +75 (+8 sd)              -
+  ms B clean                          22873    0%   156    717   555 ± 7   677 ± 5           -           - +40 (+8 sd)              -           717   677 ± 5 +40 (+8 sd)              -     -         -           -                            4929   311   88 ± 3  253 ± 8           - +58 (+7 sd)              -
+  ms B careful                        27485   20%   155    686   352 ± 7   611 ± 5     497 ± 6     641 ± 6+75 (+16 sd)    +44 (+7 sd)           587   541 ± 6 +46 (+8 sd)           2307   910   913 ± 9  -4 (-0 sd)                            8650   456   53 ± 3  363 ± 5     407 ± 7+93 (+20 sd)    +49 (+7 sd)
+  ms B loose                          28621   25%   162    752   359 ± 6   660 ± 6     576 ± 6     709 ± 7+92 (+15 sd)    +43 (+6 sd)           556   513 ± 7 +43 (+6 sd)           2864  1224 1071 ± 10+153 (+15 sd)                            9508   515   54 ± 4  404 ± 5     465 ± 7+112 (+22 sd)    +50 (+7 sd)
+  ms A written                        11231    0%    81   1133 1092 ± 10  1090 ± 9           -           - +42 (+5 sd)              -          1133  1090 ± 9 +42 (+5 sd)              -     -         -           -                            1395   418 242 ± 10 331 ± 16           - +87 (+5 sd)              -
+  ms A clean                          10985    0%    81   1011  977 ± 13   993 ± 9           -           - +18 (+2 sd)              -          1011   993 ± 9 +18 (+2 sd)              -     -         -           -                            1543   322 223 ± 11 283 ± 16           - +39 (+2 sd)              -
+  ms A careful                        12553   14%    94    867   733 ± 9   824 ± 9     787 ± 8     831 ± 8 +43 (+5 sd)    +35 (+4 sd)           879  841 ± 11 +38 (+4 sd)            773  1685 1730 ± 37 -44 (-1 sd)                            2703   338 126 ± 11 286 ± 11     301 ± 8 +52 (+5 sd)    +37 (+5 sd)
+  ms A loose                          13104   19%   102    931  755 ± 10   888 ± 8     888 ± 9     916 ± 9 +43 (+5 sd)    +15 (+2 sd)           832   810 ± 8 +23 (+3 sd)           1057  2069 1936 ± 21+133 (+6 sd)                            2989   373 127 ± 10  318 ± 8    363 ± 13 +55 (+7 sd)    +10 (+1 sd)
+  latin platearius W                  24000    0%   127   1799  1404 ± 6  1628 ± 5           -           -+171 (+37 sd)              -          1799  1628 ± 5+171 (+37 sd)              -     -         -           -                            1773  1058 229 ± 17 561 ± 17           -+497 (+29 sd)              -
+  latin platearius G                  20407    0%   102   2028  1795 ± 9  1936 ± 4           -           -+92 (+24 sd)              -          2028  1936 ± 4+92 (+24 sd)              -     -         -           -                             635  1133 617 ± 35 706 ± 30           -+427 (+14 sd)              -
+  latin platearius GC                 23472   15%   123   1845  1448 ± 7  1667 ± 6    1552 ± 7    1670 ± 7+179 (+29 sd)  +176 (+25 sd)          1950  1793 ± 6+156 (+26 sd)           1538  1336 1245 ± 15 +90 (+6 sd)                            1784  1141 232 ± 12 594 ± 21    760 ± 23+547 (+26 sd)  +381 (+17 sd)
+  latin platearius GO                 23789   17%   114   1892  1541 ± 7  1734 ± 5    1622 ± 9    1736 ± 9+158 (+33 sd)  +156 (+17 sd)          1995  1857 ± 5+138 (+25 sd)           1721  1858 1788 ± 16 +70 (+4 sd)                            1560  1073 236 ± 19 529 ± 26    696 ± 19+544 (+21 sd)  +377 (+19 sd)
+  latin platearius WL                 25003    4%   129   1776  1316 ± 6  1584 ± 6    1436 ± 7    1631 ± 6+192 (+33 sd)  +145 (+25 sd)          1709  1555 ± 6+154 (+24 sd)            506  2547 2525 ± 24 +22 (+1 sd)                            2278  1258 207 ± 14 666 ± 12    874 ± 22+592 (+49 sd)  +383 (+17 sd)
+  italianmed crescenzi W              24000    0%   142   1432   791 ± 6  1060 ± 8           -           -+372 (+46 sd)              -          1432  1060 ± 8+372 (+46 sd)              -     -         -           -                            3209  1149  121 ± 6  390 ± 8           -+759 (+90 sd)              -
+  italianmed crescenzi G              20336    0%   127   1556 1095 ± 10  1300 ± 8           -           -+256 (+33 sd)              -          1556  1300 ± 8+256 (+33 sd)              -     -         -           -                            1464  1209 246 ± 16 474 ± 21           -+735 (+35 sd)              -
+  italianmed crescenzi GC             23753   17%   141   1442   831 ± 9  1093 ± 6     922 ± 7    1095 ± 8+349 (+55 sd)  +348 (+44 sd)          1495  1172 ± 6+322 (+54 sd)           1689  1292 1155 ± 16+137 (+9 sd)                            3289  1101  129 ± 9 400 ± 14    472 ± 12+701 (+49 sd)  +630 (+53 sd)
+  italianmed crescenzi GO             23711   17%   144   1482   890 ± 8 1149 ± 10     961 ± 7   1144 ± 10+333 (+34 sd)  +339 (+33 sd)          1529 1213 ± 10+317 (+31 sd)           1652  1521 1406 ± 22+115 (+5 sd)                            2965  1081  117 ± 8 378 ± 12    433 ± 21+703 (+61 sd)  +648 (+31 sd)
+  italianmed crescenzi WL             30116   25%   137   1400   567 ± 7  1122 ± 4    1057 ± 7    1230 ± 8+279 (+68 sd)  +171 (+22 sd)          1123   931 ± 4+192 (+45 sd)           3024  2077  1912 ± 9+164 (+18 sd)                            6315  1349   75 ± 4  833 ± 9   1060 ± 10+516 (+58 sd)  +289 (+28 sd)
+  me lanfrank W                       24000    0%   166   1698  1026 ± 9  1431 ± 6           -           -+267 (+47 sd)              -          1698  1431 ± 6+267 (+47 sd)              -     -         -           -                            4590  1174   89 ± 6 674 ± 10           -+499 (+51 sd)              -
+  me lanfrank G                       20325    0%   135   2031  1545 ± 9  1810 ± 8           -           -+221 (+27 sd)              -          2031  1810 ± 8+221 (+27 sd)              -     -         -           -                            2195  1229 158 ± 13 604 ± 19           -+625 (+33 sd)              -
+  me lanfrank GC                      23501   16%   158   1805  1109 ± 8  1525 ± 5   1206 ± 11    1480 ± 7+281 (+55 sd)  +325 (+44 sd)          1857  1606 ± 6+251 (+40 sd)           1533  1606 1482 ± 24+124 (+5 sd)                            4437  1278   97 ± 8 723 ± 14    689 ± 13+555 (+41 sd)  +589 (+44 sd)
+  me lanfrank GO                      23738   17%   168   1806  1164 ± 8  1551 ± 6    1255 ± 6   1514 ± 11+255 (+40 sd)  +293 (+27 sd)          1835  1602 ± 6+233 (+39 sd)           1646  1943 1846 ± 27 +96 (+4 sd)                            4333  1192   90 ± 4 671 ± 10    641 ± 17+521 (+50 sd)  +550 (+32 sd)
+  me lanfrank WL                      25512    6%   164   1676   925 ± 8  1427 ± 8    1127 ± 7    1463 ± 4+250 (+33 sd)  +213 (+48 sd)          1549  1323 ± 8+226 (+29 sd)            770  1733 1645 ± 23 +88 (+4 sd)                            5458  1262   86 ± 6 817 ± 11    894 ± 12+445 (+41 sd)  +368 (+31 sd)
+  enhg hortus W                       24000    0%   158   1842  1240 ± 9  1535 ± 8           -           -+307 (+40 sd)              -          1842  1535 ± 8+307 (+40 sd)              -     -         -           -                            3985  1178  156 ± 7 553 ± 12           -+625 (+53 sd)              -
+  enhg hortus G                       20286    0%   150   2125 1689 ± 10  1865 ± 9           -           -+259 (+30 sd)              -          2125  1865 ± 9+259 (+30 sd)              -     -         -           -                            2041  1267 274 ± 14 508 ± 22           -+759 (+34 sd)              -
+  enhg hortus GC                      23530   16%   161   1888  1268 ± 8  1563 ± 6    1364 ± 9    1544 ± 7+326 (+51 sd)  +345 (+50 sd)          1981  1672 ± 7+310 (+44 sd)           1646  1470 1393 ± 18 +76 (+4 sd)                            4008  1255  150 ± 8 581 ± 16    591 ± 12+674 (+42 sd)  +665 (+56 sd)
+  enhg hortus GO                      23743   17%   159   1960 1386 ± 10 1663 ± 10   1491 ± 10    1655 ± 8+297 (+30 sd)  +304 (+38 sd)          1996 1716 ± 11+280 (+26 sd)           1757  2133 2058 ± 19 +75 (+4 sd)                            3753  1179  162 ± 8 546 ± 14    569 ± 16+633 (+47 sd)  +610 (+37 sd)
+  enhg hortus WL                      24369    2%   154   1814  1199 ± 8  1508 ± 9    1210 ± 7    1510 ± 8+306 (+35 sd)  +304 (+39 sd)          1823  1519 ± 9+304 (+35 sd)            182  2249 2282 ± 39 -33 (-1 sd)                            4175  1148  166 ± 8 562 ± 14    569 ± 12+585 (+41 sd)  +579 (+50 sd)
+  oldczech bible W                    24000    0%   136   2121 1616 ± 11  1972 ± 9           -           -+149 (+17 sd)              -          2121  1972 ± 9+149 (+17 sd)              -     -         -           -                            2751  1148  132 ± 8 766 ± 18           -+383 (+21 sd)              -
+  oldczech bible G                    20368    0%   120   2657  2249 ± 8  2553 ± 5           -           -+103 (+22 sd)              -          2657  2553 ± 5+103 (+22 sd)              -     -         -           -                            1238  1236 273 ± 20 801 ± 21           -+435 (+21 sd)              -
+  oldczech bible GC                   23151   14%   132   2272  1776 ± 7  2140 ± 5   1867 ± 10    2134 ± 6+131 (+25 sd)  +138 (+22 sd)          2423  2289 ± 6+134 (+23 sd)           1402  1596 1738 ± 17-142 (-8 sd)                            2397  1076 145 ± 10 670 ± 13    711 ± 15+405 (+31 sd)  +364 (+25 sd)
+  oldczech bible GO                   23721   16%   139   2222  1759 ± 8  2083 ± 7    1805 ± 9   2075 ± 10+139 (+19 sd)  +147 (+15 sd)          2394  2245 ± 7+149 (+22 sd)           1673  1795 1900 ± 19-105 (-5 sd)                            2600  1096  134 ± 6 711 ± 16    742 ± 18+385 (+25 sd)  +354 (+19 sd)
+  oldczech bible WL                   26336   10%   136   1976  1368 ± 9  1823 ± 9    1576 ± 7    1874 ± 6+153 (+17 sd)  +102 (+16 sd)          1914  1803 ± 8+111 (+14 sd)           1133  2561 2525 ± 24 +35 (+1 sd)                            4110  1234  108 ± 5 911 ± 12   1036 ± 15+324 (+27 sd)  +198 (+13 sd)
+  hungarian muncheni W                24000    0%   111   1869 1513 ± 10  1728 ± 7           -           -+140 (+21 sd)              -          1869  1728 ± 7+140 (+21 sd)              -     -         -           -                            1958   734 157 ± 11 400 ± 15           -+334 (+23 sd)              -
+  hungarian muncheni G                20345    0%   101   2202  1936 ± 7  2087 ± 7           -           -+115 (+15 sd)              -          2202  2087 ± 7+115 (+15 sd)              -     -         -           -                             900   919 327 ± 20 485 ± 23           -+435 (+19 sd)              -
+  hungarian muncheni GC               23398   15%   107   1982  1573 ± 9  1814 ± 7    1664 ± 8    1804 ± 7+167 (+23 sd)  +178 (+25 sd)          2104  1945 ± 8+159 (+20 sd)           1504  1617 1576 ± 14 +42 (+3 sd)                            2006   842 163 ± 10 445 ± 18    529 ± 13+397 (+22 sd)  +313 (+25 sd)
+  hungarian muncheni GO               23760   17%   109   1982 1629 ± 12  1846 ± 6    1686 ± 8    1810 ± 8+136 (+21 sd)  +172 (+22 sd)          2111  1972 ± 8+139 (+18 sd)           1679  1758 1830 ± 17 -72 (-4 sd)                            1811   786 172 ± 12 406 ± 14    443 ± 18+380 (+27 sd)  +343 (+19 sd)
+  hungarian muncheni WL               25477    6%   116   1771  1366 ± 7  1623 ± 4    1459 ± 9    1642 ± 6+148 (+34 sd)  +128 (+21 sd)          1759  1631 ± 5+129 (+24 sd)            752  2526 2445 ± 28 +81 (+3 sd)                            2725   848  128 ± 7 517 ± 10    583 ± 14+331 (+35 sd)  +266 (+19 sd)
+  hebrew rashi W                      24000    0%   134   2411  2129 ± 9  2290 ± 6           -           -+121 (+20 sd)              -          2411  2290 ± 6+121 (+20 sd)              -     -         -           -                            1285  1078 294 ± 16 623 ± 18           -+455 (+25 sd)              -
+  hebrew rashi G                      20318    0%    82   2835  2725 ± 7  2807 ± 5           -           - +29 (+5 sd)              -          2835  2807 ± 5 +29 (+5 sd)              -     -         -           -                             158  17551462 ± 1091575 ± 69           -+179 (+3 sd)              -
+  hebrew rashi GC                     20702    2%    92   2754  2608 ± 9  2713 ± 4   2624 ± 10    2713 ± 5+41 (+10 sd)    +42 (+9 sd)          2776  2737 ± 5 +39 (+9 sd)            195  1951 2472 ± 48-521 (-11 sd)                             220  16051115 ± 611279 ± 69   1368 ± 65+325 (+5 sd)   +237 (+4 sd)
+  hebrew rashi GO                     23728   17%   136   2435  2189 ± 7  2311 ± 7    2243 ± 8    2322 ± 9+124 (+19 sd)  +113 (+13 sd)          2631  2505 ± 7+126 (+17 sd)           1664  2300 2758 ± 26-458 (-17 sd)                            1172  1038 315 ± 16 563 ± 25    761 ± 29+475 (+19 sd)   +277 (+9 sd)
+  hebrew rashi WL                     34960   46%   167   1610  1104 ± 7  1460 ± 6    1509 ± 6    1566 ± 8+150 (+25 sd)    +44 (+6 sd)          1589  1512 ± 5+77 (+15 sd)           5533  1459  1371 ± 8+88 (+11 sd)                            6700   856   59 ± 4  601 ± 6    821 ± 10+254 (+45 sd)    +35 (+4 sd)
+  arabic razi W                       24000    0%   130   2419 2042 ± 10  2284 ± 5           -           -+135 (+26 sd)              -          2419  2284 ± 5+135 (+26 sd)              -     -         -           -                            1189  1267 329 ± 21 772 ± 25           -+495 (+20 sd)              -
+  arabic razi G                       20346    0%    87   2936 2738 ± 11  2887 ± 4           -           -+49 (+13 sd)              -          2936  2887 ± 4+49 (+13 sd)              -     -         -           -                             213  17331175 ± 541326 ± 46           -+406 (+9 sd)              -
+  arabic razi GC                      21636    6%   100   2769  2494 ± 9  2696 ± 6   2546 ± 10    2701 ± 6+72 (+12 sd)   +68 (+12 sd)          2825  2761 ± 6+64 (+10 sd)            642  1224 1470 ± 20-245 (-12 sd)                             611  1466 635 ± 351107 ± 31   1154 ± 36+360 (+12 sd)   +312 (+9 sd)
+  arabic razi GO                      23707   17%   123   2513  2192 ± 9  2421 ± 6   2267 ± 10    2421 ± 8+93 (+17 sd)   +93 (+12 sd)          2622  2537 ± 5+85 (+18 sd)           1706  2384 2572 ± 12-188 (-16 sd)                             993  1234 348 ± 21 771 ± 28    876 ± 28+463 (+16 sd)  +358 (+13 sd)
+  arabic razi WL                      24337    1%   131   2366  1996 ± 8  2245 ± 5    2019 ± 9    2252 ± 6+121 (+23 sd)  +114 (+20 sd)          2376  2261 ± 5+114 (+23 sd)            162  1799 2175 ± 42-375 (-9 sd)                            1379  1050 288 ± 21 680 ± 20    708 ± 21+369 (+19 sd)  +342 (+17 sd)
+
+pieces: the short words (manuscript: shape class P and D; language: at most three letters) and as many of the commonest other words
+  side by side = how often the next word is of the same set, against the shuffled line; next / before = what the word says about the class of the next word / of the word before, bits a pair: real, above the shuffled line, above the kept seam (sd of the null)
+  text                                 set types  share  side by side  next: real  above line      above seam  before: real      above seam  in own classes line shuffled
+  ms B written                           P    13  10.5%          1.43       0.836 +0.172 (+7)     +0.085 (+5)         0.964     +0.071 (+3)         93% (4)           71%
+  ms B written                           D    11   5.3%          0.89       0.755 +0.014 (+0)     -0.032 (-1)         0.677     -0.041 (-1)         61% (1)           52%
+  ms B written                       other    13  21.4%          1.13       0.535+0.129 (+10)     +0.027 (+2)         0.563     +0.060 (+4)         76% (5)           66%
+  ms B clean                             P    13  11.1%          1.42       0.798 +0.191 (+6)     +0.079 (+3)         0.939     +0.057 (+3)         77% (4)           41%
+  ms B clean                             D     9   5.1%          0.94       0.671 +0.030 (+1)     -0.029 (-1)         0.664     +0.020 (+1)         68% (1)           29%
+  ms B clean                         other    13  22.5%          1.10       0.529+0.152 (+10)     +0.023 (+1)         0.548     +0.059 (+5)         73% (4)           70%
+  ms B careful                           P    14  25.7%          1.06       0.591+0.335 (+40)    +0.093 (+12)         0.678     +0.049 (+4)         94% (5)           80%
+  ms B careful                           D    10   6.1%          0.91       0.572 +0.143 (+6)     -0.024 (-1)         0.539     +0.038 (+1)         51% (1)           21%
+  ms B careful                       other    14  22.5%          1.07       0.598+0.306 (+22)     +0.066 (+5)         0.561     +0.060 (+6)         55% (2)           73%
+  ms B loose                             P    19  24.4%          1.08       0.750+0.424 (+35)    +0.106 (+10)         0.716     +0.062 (+7)         94% (7)           75%
+  ms B loose                             D    11   7.8%          0.68       0.491 +0.101 (+4)     -0.001 (-0)         0.535     +0.037 (+2)         78% (1)           36%
+  ms B loose                         other    19  28.2%          1.05       0.707+0.396 (+49)     +0.048 (+3)         0.634     +0.094 (+7)         75% (6)           64%
+  ms A written                           P    14   8.0%          1.68       1.367 +0.011 (+0)     -0.020 (-0)         1.493     +0.014 (+0)         57% (3)           44%
+  ms A written                           D    13  10.7%          1.03       0.958 +0.065 (+2)     -0.005 (-0)         0.745     -0.025 (-1)         89% (3)           56%
+  ms A written                       other    14  16.9%          1.09       0.931 +0.015 (+0)     +0.038 (+1)         0.944     +0.058 (+3)         77% (6)           64%
+  ms A clean                             P    16   8.9%          1.47       1.209 -0.017 (-0)     -0.120 (-4)         1.435     +0.022 (+1)         67% (3)           55%
+  ms A clean                             D    13  10.9%          1.04       0.844 +0.016 (+0)     -0.026 (-1)         0.688     -0.028 (-1)         56% (1)           67%
+  ms A clean                         other    16  20.3%          1.05       0.855 +0.010 (+0)     +0.006 (+0)         0.913     +0.039 (+2)         63% (6)           71%
+  ms A careful                           P    15  15.7%          1.36       0.880 +0.135 (+6)     +0.003 (+0)         1.082     +0.037 (+2)         84% (5)           70%
+  ms A careful                           D    13  13.1%          1.04       0.737 +0.113 (+4)     +0.039 (+2)         0.567     +0.014 (+1)         71% (2)           60%
+  ms A careful                       other    15  22.3%          1.01       0.744 +0.131 (+5)     +0.027 (+1)         0.749     +0.092 (+5)         78% (6)           73%
+  ms A loose                             P    20  18.1%          1.09       1.268+0.454 (+14)     +0.114 (+6)         1.039     -0.002 (-0)         61% (4)           73%
+  ms A loose                             D    13  13.4%          0.97       0.648 +0.060 (+2)     +0.013 (+1)         0.575     +0.027 (+1)         98% (4)           59%
+  ms A loose                         other    20  24.0%          0.97       0.824 +0.117 (+4)     +0.013 (+0)         0.940     +0.089 (+7)         75% (7)           65%
+  latin platearius W                 short    28  24.9%          0.61       1.589+0.668 (+43)    +0.291 (+28)         1.250    +0.134 (+11)         92% (11)           84%
+  latin platearius W                 other    28   9.3%          1.23       2.371+0.488 (+12)    +0.379 (+13)         2.423    +0.337 (+10)         65% (5)           64%
+  latin platearius G                 short    24   9.6%          0.86       2.390+0.405 (+10)     +0.240 (+7)         2.084     +0.102 (+6)         79% (9)           72%
+  latin platearius G                 other    24   8.4%          1.29       2.523+0.364 (+12)    +0.270 (+11)         2.473     +0.215 (+7)         73% (7)           61%
+  latin platearius GC                short    27  23.4%          0.75       1.591+0.648 (+34)    +0.284 (+23)         1.325    +0.161 (+12)         88% (10)           80%
+  latin platearius GC                other    27   9.2%          1.30       2.477+0.588 (+20)    +0.365 (+11)         2.444     +0.330 (+8)         44% (4)           49%
+  latin platearius GO                short    29  22.8%          0.65       1.577+0.535 (+20)    +0.259 (+30)         1.380    +0.154 (+10)         85% (9)           82%
+  latin platearius GO                other    29   9.1%          1.39       2.512+0.508 (+18)    +0.331 (+10)         2.484    +0.294 (+10)         39% (3)           54%
+  latin platearius WL                short    33  30.4%          0.87       1.769+0.869 (+62)    +0.385 (+30)         1.469    +0.225 (+24)         89% (12)           88%
+  latin platearius WL                other    33   8.7%          1.29       2.430+0.440 (+11)    +0.298 (+10)         2.692     +0.390 (+9)         43% (3)           25%
+  italianmed crescenzi W             short    52  40.8%          0.64       1.822+1.059 (+82)    +0.528 (+49)         1.222    +0.263 (+34)         85% (12)           88%
+  italianmed crescenzi W             other    52  13.9%          1.04       2.283+0.586 (+24)    +0.578 (+19)         2.715    +0.747 (+21)         26% (3)           22%
+  italianmed crescenzi G             short    51  26.9%          0.61       2.177+0.871 (+42)    +0.400 (+26)         1.536     +0.111 (+5)         89% (13)           82%
+  italianmed crescenzi G             other    51  13.7%          1.13       2.511+0.438 (+13)    +0.419 (+14)         2.933    +0.574 (+16)         62% (6)           50%
+  italianmed crescenzi GC            short    50  40.4%          0.69       1.797+1.027 (+96)    +0.489 (+34)         1.271    +0.285 (+29)         92% (12)           92%
+  italianmed crescenzi GC            other    50  13.6%          0.89       2.321+0.618 (+19)    +0.567 (+24)         2.744    +0.730 (+19)         36% (4)           29%
+  italianmed crescenzi GO            short    52  39.0%          0.63       1.781+0.952 (+62)    +0.456 (+30)         1.275    +0.257 (+19)         94% (14)           89%
+  italianmed crescenzi GO            other    52  13.5%          0.97       2.397+0.621 (+17)    +0.553 (+19)         2.802    +0.728 (+27)         33% (3)           40%
+  italianmed crescenzi WL            short    50  55.5%          0.96       1.732+1.306 (+183)    +0.402 (+80)         1.356    +0.277 (+50)         96% (15)           92%
+  italianmed crescenzi WL            other    50  10.2%          1.02       2.068+0.536 (+13)    +0.409 (+12)         2.723    +0.690 (+24)         48% (3)           36%
+  me lanfrank W                      short    58  46.6%          0.83       1.917+1.079 (+79)    +0.358 (+38)         1.499    +0.182 (+18)         94% (13)           89%
+  me lanfrank W                      other    58  14.9%          0.81       2.163 +0.446 (+9)     +0.244 (+7)         2.566    +0.468 (+11)         68% (6)           31%
+  me lanfrank G                      short    50  32.1%          0.89       2.228+0.935 (+40)    +0.362 (+19)         1.838    +0.189 (+10)         95% (14)           94%
+  me lanfrank G                      other    50  13.8%          1.07       2.623+0.431 (+10)    +0.327 (+14)         2.913    +0.479 (+16)         51% (5)           34%
+  me lanfrank GC                     short    52  44.9%          0.85       1.936+1.107 (+76)    +0.406 (+43)         1.511    +0.209 (+20)         93% (13)           81%
+  me lanfrank GC                     other    52  14.0%          0.88       2.170+0.414 (+10)     +0.206 (+6)         2.559    +0.425 (+13)         38% (2)           23%
+  me lanfrank GO                     short    61  44.5%          0.85       1.962+1.041 (+62)    +0.363 (+32)         1.585    +0.205 (+22)         92% (13)           88%
+  me lanfrank GO                     other    61  14.7%          0.91       2.247+0.387 (+12)     +0.228 (+8)         2.589    +0.430 (+17)         69% (6)           43%
+  me lanfrank WL                     short    60  51.0%          0.90       1.981+1.235 (+117)    +0.362 (+49)         1.653    +0.219 (+25)         95% (15)           87%
+  me lanfrank WL                     other    60  14.3%          0.82       2.077+0.414 (+16)     +0.243 (+8)         2.506    +0.458 (+14)         45% (3)           33%
+  enhg hortus W                      short    51  40.7%          0.82       1.912+0.916 (+95)    +0.412 (+32)         1.701    +0.299 (+25)         90% (13)           81%
+  enhg hortus W                      other    51  16.1%          0.93       2.580+0.786 (+32)    +0.479 (+17)         2.657    +0.570 (+22)         49% (4)           40%
+  enhg hortus G                      short    46  23.8%          0.87       2.247+0.699 (+27)    +0.404 (+20)         2.049    +0.302 (+18)         68% (7)           62%
+  enhg hortus G                      other    46  16.3%          1.14       2.964+0.816 (+24)    +0.519 (+17)         2.864    +0.467 (+16)         43% (5)           51%
+  enhg hortus GC                     short    44  39.0%          0.83       1.867+0.917 (+49)    +0.459 (+31)         1.668    +0.319 (+33)         92% (12)           95%
+  enhg hortus GC                     other    44  15.1%          0.93       2.494+0.760 (+18)    +0.511 (+18)         2.699    +0.651 (+21)         56% (5)           46%
+  enhg hortus GO                     short    53  37.9%          0.82       1.992+0.890 (+58)    +0.443 (+27)         1.726    +0.294 (+24)         89% (12)           90%
+  enhg hortus GO                     other    53  16.0%          0.93       2.638+0.718 (+19)    +0.495 (+17)         2.813    +0.620 (+20)         80% (8)           32%
+  enhg hortus WL                     short    51  42.5%          0.85       1.819+0.858 (+59)    +0.357 (+30)         1.653    +0.275 (+27)         89% (12)           89%
+  enhg hortus WL                     other    51  15.8%          0.88       2.544+0.790 (+25)    +0.478 (+16)         2.685    +0.618 (+25)         50% (5)           34%
+  oldczech bible W                   short    60  32.8%          0.88       2.057+0.780 (+48)    +0.176 (+14)         1.876    +0.184 (+14)         85% (11)           91%
+  oldczech bible W                   other    60  18.9%          1.26       2.404+0.553 (+18)    +0.242 (+12)         2.716    +0.328 (+17)         73% (7)           67%
+  oldczech bible G                   short    52  18.1%          0.81       2.865+0.734 (+29)    +0.190 (+14)         2.557     +0.174 (+9)         81% (9)           60%
+  oldczech bible G                   other    52  18.3%          1.17       2.527 +0.394 (+9)    +0.210 (+11)         2.842    +0.240 (+12)         81% (10)           74%
+  oldczech bible GC                  short    52  30.2%          0.88       2.158+0.811 (+33)    +0.217 (+18)         1.942    +0.208 (+20)         77% (9)           87%
+  oldczech bible GC                  other    52  17.8%          1.16       2.352+0.480 (+20)    +0.219 (+11)         2.717    +0.324 (+17)         59% (6)           48%
+  oldczech bible GO                  short    60  30.8%          0.85       2.109+0.745 (+44)    +0.199 (+11)         1.965    +0.201 (+19)         89% (12)           84%
+  oldczech bible GO                  other    60  18.3%          1.23       2.444+0.510 (+16)    +0.256 (+15)         2.738    +0.312 (+17)         72% (7)           64%
+  oldczech bible WL                  short    64  43.5%          1.03       2.055+1.010 (+72)    +0.244 (+23)         1.808    +0.160 (+20)         91% (15)           94%
+  oldczech bible WL                  other    64  15.8%          1.32       2.356+0.553 (+14)    +0.217 (+11)         2.698    +0.305 (+12)         54% (4)           55%
+  hungarian muncheni W               short    47  33.1%          0.69       1.665+0.599 (+39)    +0.218 (+14)         1.333    +0.100 (+10)         91% (12)           87%
+  hungarian muncheni W               other    47  13.0%          1.11       2.440+0.450 (+14)    +0.319 (+10)         2.604    +0.356 (+13)         67% (6)           55%
+  hungarian muncheni G               short    39  18.3%          0.83       2.289+0.551 (+24)    +0.239 (+10)         1.934     +0.092 (+5)         85% (11)           76%
+  hungarian muncheni G               other    39  12.6%          1.29       2.559 +0.318 (+9)     +0.252 (+7)         2.687    +0.344 (+10)         60% (5)           50%
+  hungarian muncheni GC              short    42  31.4%          0.71       1.851+0.762 (+61)    +0.307 (+15)         1.411     +0.122 (+9)         91% (13)           88%
+  hungarian muncheni GC              other    42  13.0%          1.11       2.370+0.382 (+12)    +0.258 (+11)         2.773    +0.523 (+18)         63% (6)           76%
+  hungarian muncheni GO              short    46  30.9%          0.68       1.741+0.612 (+46)    +0.241 (+18)         1.418    +0.123 (+12)         92% (13)           91%
+  hungarian muncheni GO              other    46  12.6%          1.30       2.482 +0.367 (+9)     +0.295 (+8)         2.770    +0.421 (+15)         66% (6)           69%
+  hungarian muncheni WL              short    50  38.9%          0.77       1.723+0.747 (+68)    +0.250 (+25)         1.414    +0.124 (+14)         89% (14)           88%
+  hungarian muncheni WL              other    50  12.2%          0.98       2.339+0.379 (+10)     +0.257 (+7)         2.880    +0.518 (+16)         39% (2)           51%
+  hebrew rashi W                     short    91  28.0%          0.97       2.928+0.520 (+23)    +0.262 (+14)         2.874    +0.247 (+16)         92% (16)           97%
+  hebrew rashi W                     other    91  11.5%          0.92       3.661 +0.356 (+9)     +0.183 (+7)         3.606     +0.163 (+6)         57% (4)           13%
+  hebrew rashi G                     short    49   8.7%          1.04       3.502 +0.161 (+4)     +0.076 (+3)         3.541     +0.027 (+1)         79% (10)           72%
+  hebrew rashi G                     other    49   8.1%          0.78       3.578 +0.221 (+4)     +0.100 (+4)         3.508     +0.090 (+2)         61% (7)           63%
+  hebrew rashi GC                    short    54  11.2%          1.17       3.336+0.289 (+10)     +0.096 (+3)         3.288     +0.064 (+2)         80% (11)           80%
+  hebrew rashi GC                    other    54   8.5%          0.88       3.638 +0.245 (+6)     +0.154 (+4)         3.537     +0.095 (+2)         59% (6)           49%
+  hebrew rashi GO                    short    93  26.2%          1.02       2.977+0.450 (+22)    +0.255 (+15)         2.981    +0.257 (+18)         95% (18)          100%
+  hebrew rashi GO                    other    93  11.4%          0.92       3.751 +0.331 (+8)     +0.188 (+6)         3.705     +0.137 (+5)         20% (1)            0%
+  hebrew rashi WL                    short    90  57.1%          0.94       1.602+0.775 (+115)    +0.188 (+34)         1.498    +0.178 (+38)         97% (19)          100%
+  hebrew rashi WL                    other    90   8.7%          0.72       2.601 +0.095 (+2)     +0.064 (+2)         2.990     +0.203 (+7)          0% (0)            0%
+  arabic razi W                      short    58  23.3%          0.70       2.416+0.608 (+21)    +0.161 (+10)         2.183    +0.187 (+11)         87% (13)           89%
+  arabic razi W                      other    58  11.8%          0.91       3.135+0.435 (+11)     +0.247 (+8)         3.184    +0.251 (+10)         62% (5)           47%
+  arabic razi G                      short    26   6.0%          1.02       3.193 +0.249 (+4)     +0.122 (+3)         3.018     -0.007 (-0)         60% (4)           66%
+  arabic razi G                      other    26   7.6%          0.73       3.122 +0.446 (+9)     +0.156 (+4)         2.937     +0.167 (+4)         68% (8)           36%
+  arabic razi GC                     short    29  12.3%          0.82       2.332+0.410 (+10)     +0.118 (+6)         2.136     +0.078 (+3)         79% (9)           73%
+  arabic razi GC                     other    29   8.4%          0.80       3.055+0.519 (+12)     +0.136 (+4)         2.953     +0.173 (+6)         48% (5)           51%
+  arabic razi GO                     short    54  20.6%          0.71       2.490+0.535 (+20)    +0.176 (+10)         2.307    +0.167 (+10)         84% (12)           76%
+  arabic razi GO                     other    54  11.1%          0.81       3.211+0.478 (+10)     +0.164 (+4)         3.200     +0.243 (+7)         42% (4)           52%
+  arabic razi WL                     short    58  25.1%          0.80       2.334+0.626 (+30)    +0.170 (+15)         2.086    +0.176 (+12)         84% (11)           87%
+  arabic razi WL                     other    58  11.4%          0.83       3.037 +0.343 (+7)     +0.207 (+7)         3.164     +0.219 (+7)         57% (5)           50%
+
+shape: how much the found classes follow the classes by shape (normalized mutual information; 0 nothing, 1 the same split)
+  ms B written        real 0.54   search on the line-shuffled text 0.41 0.43   on the text with the seam kept 0.51 0.50
+  ms B clean          real 0.52   search on the line-shuffled text 0.41 0.35   on the text with the seam kept 0.47 0.46
+  ms B careful        real 0.73   search on the line-shuffled text 0.39 0.43   on the text with the seam kept 0.67 0.66
+  ms B loose          real 0.70   search on the line-shuffled text 0.38 0.45   on the text with the seam kept 0.65 0.67
+  ms A written        real 0.69   search on the line-shuffled text 0.51 0.47   on the text with the seam kept 0.59 0.56
+  ms A clean          real 0.58   search on the line-shuffled text 0.55 0.55   on the text with the seam kept 0.59 0.63
+  ms A careful        real 0.57   search on the line-shuffled text 0.49 0.50   on the text with the seam kept 0.56 0.60
+  ms A loose          real 0.57   search on the line-shuffled text 0.43 0.48   on the text with the seam kept 0.62 0.59
+
+  do two searches put the same words together? adjusted Rand index over the word types both searched (0 chance, 1 the same split)
+    B written  two seeds on the same form: 0.26 (159 types)
+    B clean    two seeds on the same form: 0.22 (156 types)
+    B careful  two seeds on the same form: 0.45 (155 types)
+    B loose    two seeds on the same form: 0.44 (162 types)
+    B written against clean: 0.26 (153 types)
+    B clean against careful: 0.25 (124 types)
+    B clean against loose: 0.25 (118 types)
+    B careful against loose: 0.37 (140 types)
+    A written  two seeds on the same form: 0.24 (81 types)
+    A clean    two seeds on the same form: 0.15 (81 types)
+    A careful  two seeds on the same form: 0.18 (94 types)
+    A loose    two seeds on the same form: 0.31 (102 types)
+    A written against clean: 0.24 (79 types)
+    A clean against careful: 0.15 (78 types)
+    A clean against loose: 0.10 (75 types)
+    A careful against loose: 0.11 (86 types)
+
+the classes found in ms B written: share of the words of the training half, shares by shape (K C X D P other), commonest words
+    6.1%    0%  85%   8%   0%   0%   7%   chedy 457 cheol 80 cheedy 75 checkhy 57 olchedy 31 olkeey 16
+    5.8%   23%   5%   0%  57%   0%  16%   dain 214 dar 94 sain 73 kain 71 lkain 49 kar 46 rain 40 chedain 33 kal 23 olor 16
+    5.3%   92%   4%   0%   0%   0%   4%   qokeedy 191 qokedy 187 qokeey 142 qokey 52 dchedy 26 lkeedy 26
+    4.4%   95%   0%   0%   3%   2%   0%   qokain 334 qokar 105 qokol 38 sal 15 qokair 13 qoeedy 12
+    4.2%   72%  13%   0%   0%   2%  13%   okain 240 okar 110 olkain 26 orain 23 chkain 19 chekain 15 chodain 15 qodain 14 chokain 13 ody 12
+    3.9%    0%   4%   0%   5%  83%   8%   or 143 ar 137 s 60 r 41 sar 24 lor 21 ches 17 lkar 14
+    3.6%    0%   5%   0%   6%  89%   0%   ol 222 l 78 y 76 sol 26 chal 20
+    3.2%   93%   7%   0%   0%   0%   0%   okedy 129 okal 96 oky 49 okam 33 chor 28 ykedy 26 okeol 17
+    3.2%   42%   0%   0%  26%  19%  12%   qokal 109 qol 72 dal 63 dol 21 kchdy 20 lol 19 kol 16 dor 15 qokam 15 lain 14
+    3.1%   80%   0%   0%   0%   0%  20%   okeedy 110 okeey 101 lchey 34 opchedy 26 olkeedy 25 ykeedy 20 qokchey 18 opchdy 17 lkedy 13
+    3.0%    4%  91%   0%   0%   0%   6%   chey 242 chy 31 cheeky 23 oly 20 cheal 20 okeeey 13
+    2.7%    0%   5%   0%   0%  84%  11%   ain 262 air 35 cheos 14
+    2.5%   51%   5%   0%   0%   0%  44%   qoky 93 lchedy 84 qopchedy 29 pchedy 27 lkeey 22 chky 16 lchdy 12 lky 12
+    2.5%   66%  13%   0%  22%   0%   0%   dy 63 okey 38 chody 36 qokchdy 34 qokchedy 30 qokchy 20 ykeey 19 okchey 18 qokeeey 15 qokeody 14
+    2.4%   31%  18%  46%   0%   0%   5%   chckhy 131 cheky 51 okchedy 33 okchdy 24 kchey 20 olchey 15 okaly 12
+    2.4%   51%  49%   0%   0%   0%   0%   cheey 123 keedy 43 kchedy 38 kedy 38 keey 23 ychey 13
+    2.3%    9%  74%   4%   8%   0%   5%   chdy 97 chol 89 dam 21 olkedy 13 chedar 13 chckhdy 12 okchy 12 opchey 12
+    2.3%   30%  55%  10%   0%   0%   5%   cheody 47 ykain 40 chckhey 27 cheor 26 chear 25 okair 19 okeody 19 chdain 18 chain 16 choky 14
+    2.1%   26%  35%   0%   6%   6%  28%   char 32 olain 24 dair 24 odain 22 okol 22 chedal 19 ched 18 chdal 16 okor 14 ykar 14
+    2.0%    0%  36%   0%   0%  64%   0%   al 92 o 41 cheo 31 am 20 chees 15 cheeo 14 cho 13 chl 12
+
+the classes found in ms B careful: share of the words of the training half, shares by shape (K C X D P other), commonest words
+    9.5%    1%  99%   0%   0%   0%   0%   chedy 688 chey 363 cheey 159 cheedy 100 okchy 12
+    5.9%   89%   0%   0%   9%   1%   0%   qokain 335 qokal 124 qokar 108 qoky 95 sain 75 qokol 42 qokam 16 qokair 14 qoeedy 12
+    5.7%    0%   0%   0%   0%  93%   7%   ar 327 al 302 am 79 air 58 ody 30
+    5.7%    0%   0%   0%   2%  98%   0%   l 654 qol 120 sol 19
+    5.4%    0%   4%   0%   0%  96%   0%   ol 721 che 33
+    5.4%   74%  22%   0%   0%   0%   4%   okain 242 okar 126 okal 115 char 43 chor 39 okam 33 odain 29 chear 28 cheos 20 okair 20
+    4.6%   98%   0%   0%   0%   0%   2%   qokeedy 191 qokedy 187 qokeey 143 qokey 52 okey 40 qokeeey 15 qo 14
+    4.5%    0%   3%   0%   0%  97%   0%   or 316 r 185 s 102 ches 21
+    4.2%    0%   0%   0%   0%  97%   3%   ain 565 oin 20
+    4.1%  100%   0%   0%   0%   0%   0%   okedy 132 okeedy 111 okeey 105 qokchdy 34 qopchedy 30 qokchedy 30 opchedy 26 qokchy 20 ykeey 20 qokchey 18
+    3.6%    0%  53%  10%  32%   0%   5%   dy 162 chdy 140 chy 82 checkhy 37 oly 24 cheal 24 cheeky 23 chckhdy 13
+    3.5%    2%   0%   0%  91%   0%   7%   dain 254 dar 135 dair 32 dam 26 sal 21 keody 12
+    3.4%   91%   0%   9%   0%   0%   0%   keedy 107 kedy 80 keey 72 ckhy 40 ky 39 kchedy 29 pchedy 28 kchey 27 key 17 keol 15
+    3.2%   13%  70%   0%   7%   0%  10%   ched 130 chd 54 chek 37 sar 32 chok 32 od 28 chod 25 qoked 21 qokeed 20 cheed 17
+    3.0%   37%  21%  42%   0%   0%   0%   chckhy 135 oky 59 cheody 58 okchedy 33 chckhey 27 ykedy 26 okchdy 24 chky 18 choky 14 okaly 13
+    2.9%   14%  86%   0%   0%   0%   0%   chol 117 cheol 113 cheky 57 cheor 34 chal 30 ykeedy 20 okeody 19 okeol 17
+    2.8%   92%   5%   0%   0%   3%   0%   kain 176 kar 80 kal 46 kair 21 chees 18 kol 18 kam 17 oain 12
+    2.6%   31%  11%   0%  46%  11%   0%   dal 104 dol 33 okol 31 chdain 27 d 25 kchdy 22 ykar 18 dor 17 pol 15 kor 14
+    2.3%   12%  61%   0%   0%  27%   0%   cheo 94 o 86 cho 57 cheeo 23 chl 21 okeeey 14 opchey 12 qokeeo 12
+    1.5%   28%  18%   6%   0%  48%   0%   y 100 ykain 40 chody 38 okchey 18 chckhedy 12
+
+spacing: a short word written apart against the same word cut off by the cut; what the mark says about the class of the next word, thousandths of a bit: real (marks permuted, mean ± sd)
+  text                                apart  cut off           given the piece    and the first glyph of the next word
+  ms B careful                         3355     2808      153 (84 ± 3; +20 sd)                    110 (78 ± 3; +10 sd)
+  ms B loose                           3418     3211      179 (80 ± 3; +32 sd)                    103 (67 ± 3; +12 sd)
+  ms A careful                         1737      494      237 (196 ± 8; +5 sd)                    192 (167 ± 7; +3 sd)
+  ms A loose                           1751     1057     257 (178 ± 6; +13 sd)                    148 (128 ± 6; +4 sd)
+  latin platearius GC                  1778     2796     209 (158 ± 5; +10 sd)                    153 (126 ± 4; +6 sd)
+  latin platearius GO                  1770     3128      229 (189 ± 6; +7 sd)                    176 (150 ± 4; +6 sd)
+  latin platearius GH                  2351     2607     371 (223 ± 6; +26 sd)                    178 (158 ± 5; +4 sd)
+  latin platearius WL                  5413      971      317 (87 ± 4; +65 sd)                    116 (22 ± 2; +52 sd)
+  italianmed crescenzi GC              4676     3360     185 (116 ± 3; +22 sd)                    133 (95 ± 3; +11 sd)
+  italianmed crescenzi GO              4676     3243      171 (142 ± 4; +8 sd)                    128 (111 ± 4; +5 sd)
+  italianmed crescenzi GH              4585     3203     278 (148 ± 4; +33 sd)                    124 (108 ± 3; +5 sd)
+  italianmed crescenzi WL              5015     6053     283 (44 ± 2; +131 sd)                    151 (24 ± 1; +96 sd)
+  me lanfrank GC                       5921     3131     173 (121 ± 3; +15 sd)                   146 (104 ± 3; +14 sd)
+  me lanfrank GO                       5862     3188     187 (138 ± 4; +14 sd)                   150 (114 ± 3; +11 sd)
+  me lanfrank GH                       5655     3156     272 (152 ± 4; +31 sd)                   142 (103 ± 3; +13 sd)
+  me lanfrank WL                       9284     1506      234 (53 ± 2; +80 sd)                     98 (15 ± 1; +77 sd)
+  enhg hortus GC                       4403     2453      186 (158 ± 4; +6 sd)                    152 (125 ± 4; +7 sd)
+  enhg hortus GO                       4372     3097      189 (171 ± 4; +5 sd)                    166 (141 ± 4; +6 sd)
+  enhg hortus GH                       4048     3363     284 (193 ± 4; +23 sd)                    162 (138 ± 3; +7 sd)
+  enhg hortus WL                       8779      361       93 (44 ± 2; +21 sd)                     42 (17 ± 1; +19 sd)
+  oldczech bible GC                    3195     2777     287 (177 ± 5; +24 sd)                   193 (136 ± 4; +15 sd)
+  oldczech bible GO                    3278     3207     308 (217 ± 5; +20 sd)                   193 (153 ± 4; +10 sd)
+  oldczech bible GH                    3757     2762     411 (247 ± 5; +33 sd)                   211 (162 ± 4; +12 sd)
+  oldczech bible WL                    6663     2330     350 (116 ± 3; +69 sd)                    140 (46 ± 2; +44 sd)
+  hungarian muncheni GC                3402     2991     305 (200 ± 5; +22 sd)                   212 (155 ± 4; +14 sd)
+  hungarian muncheni GO                3391     3119     285 (213 ± 5; +16 sd)                   205 (165 ± 4; +10 sd)
+  hungarian muncheni GH                3697     2866     390 (226 ± 5; +32 sd)                   202 (153 ± 4; +12 sd)
+  hungarian muncheni WL                7194     1448     309 (131 ± 3; +55 sd)                    133 (51 ± 2; +37 sd)
+  hebrew rashi GC                      1737      482      197 (166 ± 6; +5 sd)                    132 (114 ± 5; +4 sd)
+  hebrew rashi GO                      1915     3237      374 (335 ± 5; +7 sd)                    249 (222 ± 4; +6 sd)
+  hebrew rashi GH                      2712     2679     523 (451 ± 6; +12 sd)                    287 (277 ± 4; +2 sd)
+  hebrew rashi WL                      3124    10930      233 (71 ± 2; +73 sd)                    161 (54 ± 2; +64 sd)
+  arabic razi GC                       1098     1843      230 (195 ± 7; +5 sd)                    149 (124 ± 6; +4 sd)
+  arabic razi GO                       1294     3080      312 (270 ± 6; +7 sd)                    196 (166 ± 5; +7 sd)
+  arabic razi GH                       1626     2837     448 (334 ± 6; +18 sd)                    225 (208 ± 5; +4 sd)
+  arabic razi WL                       4999      336      187 (70 ± 3; +38 sd)                     60 (20 ± 1; +28 sd)
+
+  ms B careful: the next word by shape class (K C X D P other) after a piece written apart / cut off, in %
+    ol    apart   442:  25  38   2   5  25   4    cut off   772:  48  25   0   4  19   3
+    l     apart   134:  39  33   1   1  22   4    cut off  1067:  40  36   1   3  16   4
+    r     apart    78:   6  17   3   0  71   4    cut off   272:   3  20   0   0  62  14
+    or    apart   276:   9  29   3   1  48   9    cut off   116:   2   9   3   2  72  13
+    ar    apart   267:  21  16   2   1  50  11    cut off    80:   0   6   0   0  79  15
+    al    apart   163:  34  22   3   6  26   8    cut off   130:  28  20   0   8  32  13
+    ain   apart   487:  34  31   6   2  22   6    cut off     7:   0  14   0  29  57   0
+    y     apart   143:  29  45   0   8  15   3    cut off    49:  55  22   0  12   0  10
+    s     apart    93:   4  11   0   1  73  11    cut off    39:  26  13   0   3  18  41
+
+  ms B loose: the next word by shape class (K C X D P other) after a piece written apart / cut off, in %
+    ol    apart   442:  25  38   1   5  26   4    cut off   767:  49  24   0   4  19   3
+    l     apart   134:  39  32   1   1  23   4    cut off  1032:  43  35   0   3  16   3
+    r     apart    78:   6  17   3   0  71   4    cut off   244:   3  20   0   0  67  10
+    or    apart   276:   9  30   2   1  47  10    cut off   110:   2   8   2   2  76  10
+    ar    apart   267:  21  15   2   1  55   7    cut off    77:   0   6   0   0  81  13
+    al    apart   163:  34  21   3   6  29   6    cut off   124:  30  20   0   8  34   8
+    ain   apart   487:  34  30   5   2  25   3    cut off     8:  12  12   0  25  38  12
+    y     apart   143:  30  44   0   8  16   2    cut off    12:  33   8   0  50   0   8
+    s     apart    93:   4  11   0   1  75   9    cut off    12:  67   0   0   8   8  17
+
+  ms A careful: the next word by shape class (K C X D P other) after a piece written apart / cut off, in %
+    ol    apart   123:  16  45   4  14  15   7    cut off   142:  13  25   2  20  27  13
+    l     apart    27:  15  41  11  11  22   0    cut off    48:  15  33   0  10  29  12
+    r     apart    51:   6  65   0   6  18   6    cut off    27:   4  26   0   0  63   7
+    or    apart   114:   9  47   6   1  31   6    cut off    37:   3  27   0   3  59   8
+    ar    apart    47:  23  28   4   2  26  17    cut off    14:   7  14   0   0  64  14
+    al    apart    21:  10  29   5  38  19   0    cut off    29:   3  10   3  31  45   7
+    ain   apart    86:  21  35   7   9  24   3    cut off     0:   0   0   0   0   0   0
+    y     apart    77:  60  23   3   6   5   3    cut off    48:  31  17   4  38   4   6
+    s     apart   170:   8  35   2   3  41  12    cut off    20:  40  15  10   0  15  20
+
+  ms A loose: the next word by shape class (K C X D P other) after a piece written apart / cut off, in %
+    ol    apart   123:  16  41   3  14  20   6    cut off   138:  14  25   3  21  28   9
+    l     apart    27:  15  37  11  11  26   0    cut off    47:  15  34   0  11  28  13
+    r     apart    51:   6  63   0   6  22   4    cut off    25:   0  24   4   0  68   4
+    or    apart   114:   9  47   4   1  32   6    cut off    34:   3  24   0   3  62   9
+    ar    apart    47:  23  26   2   2  30  17    cut off    12:   8  17   0   0  67   8
+    al    apart    21:  10  29   5  38  19   0    cut off    29:   7  10   3  31  45   3
+    ain   apart    86:  21  33   6   9  29   2    cut off     0:   0   0   0   0   0   0
+    y     apart    77:  58  23   1   6   8   3    cut off    27:   4  11   0  70   4  11
+    s     apart   170:   8  33   2   3  44  11    cut off    19:  42  16  11   0  11  21

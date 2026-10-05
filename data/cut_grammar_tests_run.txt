@@ -1,0 +1,841 @@
+the form written against label_pages.read: 5352 loci with words, 0 read differently
+the form written against lines.voynich_paragraphs, language B: 2478 lines, 0 read differently
+the form written against lines.voynich_paragraphs, language A: 1557 lines, 0 read differently
+
+=== written ===
+  T2, hand 1, inner positions: 7445 words in 1346 lines
+
+   around daiin (322 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                         21 /   5   share before 0.81   (11.2 / 11.4)
+     chor                          8 /   4   share before 0.67   (6.5 / 6.4)
+     other -ol                    60 /  34   share before 0.64   (38.7 / 38.5)
+     other -or                    20 /  18   share before 0.53   (22.5 / 23.0)
+     ends -l                      90 /  47   share before 0.66   (56.3 / 56.2)
+     ends -r                      37 /  31   share before 0.54   (41.3 / 41.2)
+     ends -y                     114 /  84   share before 0.58   (89.2 / 88.9)
+     ends -n                      31 /  31   share before 0.50   (42.7 / 43.1)
+     starts ch                    73 /  43   share before 0.63   (60.8 / 59.7)
+     starts ch, not chol/chor     44 /  34   share before 0.56   (43.1 / 41.9)
+     any                         288 / 232   share before 0.55   (262.8 / 263.5)
+
+   around chol (249 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chor                          7 /   4   share before 0.64   (5.9 / 5.8)
+     other -ol                    39 /  41   share before 0.49   (41.4 / 41.4)
+     other -or                    15 /  14   share before 0.52   (15.2 / 15.0)
+     ends -l                      65 /  67   share before 0.49   (61.4 / 61.8)
+     ends -r                      29 /  22   share before 0.57   (28.6 / 28.1)
+     ends -y                      49 /  59   share before 0.45   (53.6 / 54.3)
+     ends -n                      22 /  47   share before 0.32   (33.5 / 33.1)
+     starts ch                    56 /  66   share before 0.46   (56.3 / 56.5)
+     starts ch, not chol/chor     28 /  41   share before 0.41   (36.3 / 36.5)
+     any                         186 / 213   share before 0.47   (202.3 / 202.2)
+
+   around chor (156 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          4 /   7   share before 0.36   (5.8 / 5.9)
+     other -ol                    18 /  16   share before 0.53   (15.5 / 15.2)
+     other -or                    11 /  12   share before 0.48   (11.1 / 11.4)
+     ends -l                      25 /  28   share before 0.47   (25.4 / 25.0)
+     ends -r                      22 /  22   share before 0.50   (21.1 / 21.2)
+     ends -y                      26 /  46   share before 0.36   (39.8 / 40.3)
+     ends -n                      13 /  15   share before 0.46   (19.7 / 19.8)
+     starts ch                    31 /  46   share before 0.40   (37.6 / 37.6)
+     starts ch, not chol/chor     22 /  34   share before 0.39   (27.6 / 27.7)
+     any                         102 / 132   share before 0.44   (126.1 / 126.0)
+
+   around dain (64 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          2 /   1   share before 0.67   (1.6 / 1.7)
+     chor                          0 /   1   share before 0.00   (1.3 / 1.4)
+     other -ol                     7 /   5   share before 0.58   (6.0 / 5.7)
+     other -or                     2 /   4   share before 0.33   (3.8 / 3.8)
+     ends -l                       9 /  10   share before 0.47   (8.7 / 8.6)
+     ends -r                       4 /   7   share before 0.36   (7.6 / 7.5)
+     ends -y                      24 /  12   share before 0.67   (18.3 / 18.0)
+     ends -n                      13 /   5   share before 0.72   (9.6 / 9.7)
+     starts ch                    13 /   8   share before 0.62   (10.7 / 10.9)
+     starts ch, not chol/chor     11 /   6   share before 0.65   (7.8 / 7.8)
+     any                          58 /  43   share before 0.57   (53.2 / 53.2)
+
+   around shol (98 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          7 /   1   share before 0.88   (3.8 / 4.1)
+     chor                          0 /   0   share before nan   (1.4 / 1.5)
+     other -ol                    12 /  20   share before 0.38   (14.9 / 15.2)
+     other -or                     4 /   7   share before 0.36   (4.9 / 4.4)
+     ends -l                      21 /  22   share before 0.49   (20.3 / 20.9)
+     ends -r                       7 /  11   share before 0.39   (9.9 / 9.9)
+     ends -y                      20 /  29   share before 0.41   (23.6 / 23.7)
+     ends -n                      16 /  13   share before 0.55   (13.6 / 13.7)
+     starts ch                    15 /  10   share before 0.60   (17.1 / 17.0)
+     starts ch, not chol/chor      8 /   9   share before 0.47   (11.8 / 11.4)
+     any                          73 /  86   share before 0.46   (79.1 / 79.2)
+
+  T2b, hand 1, inner positions, pairs kept in their fifth of the line: real / mean of 200 shuffles
+       chol daiin     21   9.9
+      daiin chol       5   7.5
+         -l daiin     90   58.4
+      daiin -l        47   49.5
+       chol -n        47   31.4
+         -n chol      22   25.8
+
+  T1, bath section: shares in % (one-word labels / last word of a line / inner word); counts 99 / 716 / 4754
+     beginning o          62.6   28.5   21.8
+     beginning d          19.2   12.2    6.7
+     beginning -           6.1   38.8   42.2
+     beginning s           6.1    3.6    2.0
+     beginning qo          3.0   15.5   25.5
+     beginning y           3.0    1.0    1.1
+     beginning q           0.0    0.4    0.7
+     core      t          10.1    4.9    9.1
+     core      k           9.1   11.2   21.9
+     core      lk          4.0    2.7    2.9
+     core      l           3.0   11.7    1.1
+     core      -           2.0   18.6   17.0
+     core      lch         2.0    4.5    2.4
+     core      sh          1.0    2.1    8.3
+     core      ch          1.0    3.8    7.6
+     core      r           1.0    5.2    0.8
+     core      lsh         1.0    0.8    1.4
+     core      chckh       0.0    0.4    1.1
+     core      she         0.0    0.1    0.9
+     ending    y          27.3   25.8   10.9
+     ending    al         14.1    7.3    6.2
+     ending    edy        11.1   10.8   20.2
+     ending    ol         10.1    4.9    5.1
+     ending    -           6.1    6.8    3.8
+     ending    ar          4.0    3.4    5.3
+     ending    aiin        3.0    3.9    5.9
+     ending    eedy        2.0    2.9    7.7
+     ending    ain         1.0    3.1    7.3
+     ending    l           1.0    5.9    6.7
+     ending    eey         1.0    0.7    5.1
+     ending    ey          0.0    4.2    7.8
+     has a gallows (k t p f)        66.7   32.8   52.7
+     starts ch or sh                 1.0   11.3   27.1
+     starts d                       19.2   12.4    6.7
+
+  T7, hands 2 and 3, 75 pages: word types with 5-60 occurrences; pages found / pages expected at random (median, 25 %, 75 %), share of types that also stand as a label, median count
+     core with a gallows             299 types   0.93 (0.83, 1.03)   labels 17%   count 9
+     the rest                        167 types   0.93 (0.85, 1.03)   labels 18%   count 9
+     begins ch or sh, no gallows      79 types   0.90 (0.82, 1.03)   labels 10%   count 14
+  T4: cosine of contexts, same ending / nothing shared; real, then mean and sd of 30 page shuffles
+                                                   left                 right        left, same start       right, same start   types
+     Voynich B                       1.10 (1.03 ± 0.02)    1.47 (1.04 ± 0.02)      0.98 (0.96 ± 0.05)      1.18 (1.01 ± 0.08)   396
+       shuffled B + plant 0.1                      1.03                  1.01                    0.93                    0.97   396
+       shuffled B + plant 0.3                      1.16                  1.00                    1.06                    1.02   396
+     Voynich A                       1.13 (1.06 ± 0.03)    1.29 (1.08 ± 0.03)      0.91 (0.90 ± 0.11)      0.83 (0.93 ± 0.14)   224
+       shuffled A + plant 0.1                      1.09                  1.02                    1.10                    0.84   224
+       shuffled A + plant 0.3                      1.18                  1.09                    1.02                    0.94   224
+     enhg_buch_von_troja             1.47 (1.02 ± 0.05)    1.11 (1.04 ± 0.04)      1.06 (0.72 ± 0.23)      0.78 (1.26 ± 0.45)   424
+     oldczech_bechynka_sbornik_t     1.70 (1.05 ± 0.06)    1.15 (1.01 ± 0.04)      2.57 (1.61 ± 0.35)      0.43 (1.13 ± 0.56)   411
+     castilian_barlaam_josafat       2.76 (1.05 ± 0.05)    1.36 (1.01 ± 0.04)      2.26 (0.91 ± 0.30)      2.02 (0.93 ± 0.19)   431
+     mhg_herbort_von_fritzlar_li     1.35 (1.04 ± 0.03)    1.08 (1.00 ± 0.02)      1.64 (0.91 ± 0.35)      1.25 (0.96 ± 0.21)   457
+     me_alphabet_of_tales            1.54 (0.99 ± 0.03)    1.20 (1.00 ± 0.04)      3.62 (0.88 ± 0.23)      3.65 (1.16 ± 0.44)   392
+     latin_aegidius_corboliensis     1.32 (0.93 ± 0.06)    1.58 (1.06 ± 0.04)      0.59 (0.94 ± 0.33)      1.71 (1.15 ± 0.47)   439
+     occitan_flamenca                1.75 (1.04 ± 0.08)    1.17 (0.97 ± 0.10)      3.50 (1.16 ± 0.67)      1.40 (1.08 ± 0.62)   414
+     arabic_abu_bakr_baytar_kami     1.71 (1.07 ± 0.14)    2.38 (1.08 ± 0.08)      2.23 (1.03 ± 0.09)      1.45 (0.90 ± 0.31)   452
+     italian_anonimo_romano_cron     1.57 (0.96 ± 0.04)    1.22 (0.99 ± 0.02)      1.62 (0.86 ± 0.30)      0.98 (1.07 ± 0.21)   460
+     italianmed_crescenzi_libro_     1.95 (1.03 ± 0.02)    1.26 (1.00 ± 0.02)      1.92 (1.04 ± 0.40)      1.52 (1.17 ± 0.38)   454
+     hebrew_albo_ikkarim             2.09 (1.01 ± 0.04)    2.19 (1.05 ± 0.04)      1.27 (0.63 ± 0.27)      1.89 (0.94 ± 0.32)   554
+     aragonese_cuento_tristan_le     2.01 (1.04 ± 0.02)    1.26 (1.03 ± 0.04)      1.74 (1.00 ± 0.23)      1.46 (0.90 ± 0.22)   452
+     portuguese_duarte_leal_cons     2.33 (1.01 ± 0.03)    1.35 (1.00 ± 0.03)      2.76 (0.90 ± 0.26)      1.55 (0.98 ± 0.22)   420
+     mdu_ars_moriendi_1488           1.35 (0.96 ± 0.02)    1.39 (0.98 ± 0.01)      1.44 (0.88 ± 0.09)      1.29 (1.06 ± 0.14)   457
+
+  T4b: what the ending says about a neighbour, in thousandths of a bit: real (permuted mean ± sd)
+                                      prev ending   prev ending | start    prev ending | stem      two places apart     prev core | start   next start (seam)
+     Voynich B                        64 (20 ± 1)         278 (224 ± 3)         327 (278 ± 3)         275 (258 ± 3)         195 (176 ± 3)        266 (24 ± 1)
+       shuffled B                     18 (20 ± 1)         232 (234 ± 3)         286 (288 ± 3)         262 (258 ± 4)         178 (178 ± 2)         24 (24 ± 2)
+       shuffled B + plant 0.1         19 (21 ± 1)         233 (237 ± 3)         290 (290 ± 3)         265 (262 ± 4)         197 (182 ± 3)         26 (24 ± 1)
+       shuffled B + plant 0.3         24 (20 ± 1)         247 (242 ± 3)         289 (291 ± 3)         271 (271 ± 4)         251 (187 ± 3)         24 (24 ± 1)
+     Voynich A                        65 (37 ± 2)         348 (324 ± 5)         377 (356 ± 4)         400 (379 ± 6)         321 (302 ± 4)        159 (44 ± 3)
+       shuffled A                     33 (37 ± 3)         330 (332 ± 6)         352 (358 ± 5)         379 (382 ± 5)         317 (309 ± 5)         43 (45 ± 3)
+       shuffled A + plant 0.1         34 (37 ± 3)         333 (334 ± 5)         358 (364 ± 4)         383 (383 ± 6)         330 (311 ± 5)         45 (44 ± 2)
+       shuffled A + plant 0.3         35 (37 ± 3)         342 (340 ± 4)         370 (367 ± 4)         383 (382 ± 5)         369 (313 ± 5)         46 (44 ± 3)
+     enhg_buch_von_troja              98 (14 ± 1)         211 (110 ± 1)          148 (68 ± 2)         149 (120 ± 2)         168 (101 ± 3)        130 (20 ± 1)
+     oldczech_bechynka_sbornik_t      77 (14 ± 1)         200 (138 ± 3)          136 (69 ± 1)         160 (151 ± 3)         158 (133 ± 2)         68 (21 ± 1)
+     castilian_barlaam_josafat       217 (15 ± 1)         420 (191 ± 3)          262 (85 ± 1)         267 (203 ± 1)         310 (165 ± 2)        163 (19 ± 1)
+     mhg_herbort_von_fritzlar_li      73 (13 ± 1)         224 (145 ± 3)         183 (109 ± 2)         176 (154 ± 1)         183 (121 ± 3)         94 (20 ± 2)
+     me_alphabet_of_tales            194 (14 ± 1)          193 (83 ± 1)          205 (69 ± 1)          127 (90 ± 1)          142 (73 ± 2)        239 (20 ± 1)
+     latin_aegidius_corboliensis      69 (14 ± 1)         352 (272 ± 3)          131 (75 ± 1)         316 (294 ± 3)         290 (247 ± 3)         83 (20 ± 1)
+     occitan_flamenca                 67 (13 ± 1)         191 (139 ± 3)         199 (124 ± 2)         163 (155 ± 2)         173 (129 ± 2)        106 (20 ± 1)
+     arabic_abu_bakr_baytar_kami     140 (16 ± 1)          187 (92 ± 1)          141 (76 ± 1)          152 (97 ± 1)          167 (89 ± 1)        205 (22 ± 1)
+     italian_anonimo_romano_cron     139 (14 ± 1)         370 (198 ± 2)         235 (101 ± 2)         242 (211 ± 3)         233 (160 ± 3)        117 (20 ± 0)
+     italianmed_crescenzi_libro_     168 (14 ± 1)         334 (167 ± 2)          205 (73 ± 1)         229 (175 ± 0)         226 (136 ± 2)        192 (21 ± 1)
+     hebrew_albo_ikkarim             105 (15 ± 1)          190 (96 ± 2)          179 (82 ± 1)         147 (111 ± 2)          151 (93 ± 2)        111 (21 ± 1)
+     aragonese_cuento_tristan_le     168 (13 ± 1)         341 (152 ± 4)          213 (79 ± 2)         217 (161 ± 1)         255 (127 ± 2)        206 (19 ± 1)
+     portuguese_duarte_leal_cons     153 (13 ± 0)         359 (194 ± 1)          224 (84 ± 2)         242 (204 ± 3)         233 (156 ± 2)        104 (20 ± 1)
+     mdu_ars_moriendi_1488            93 (14 ± 0)         255 (134 ± 2)          154 (74 ± 2)         188 (144 ± 2)         221 (124 ± 1)        125 (21 ± 1)
+
+  T5: d-words per 100 words of paragraph text, 182 pages in fifths by the cho/che switch (share of che, counted without d-words)
+     fifth           switch  pages A/B   words    free   X-od…   X-ed…  free+att  free 1st  other X-d…
+     1            0.00-0.22       36/0    2942   11.15    3.30    0.07     14.51      1.22        2.75
+     2            0.22-0.41       35/0    3457    7.43    5.96    0.14     13.54      0.84        2.43
+     3            0.42-0.66      24/12    6504    5.09    5.54    5.50     16.13      0.86        3.98
+     4            0.67-0.82       8/28    8899    3.47    4.64   15.54     23.65      0.61        5.49
+     5            0.83-1.00       0/37   11732    3.71    1.28   22.78     27.76      0.87        3.91
+     lang A            0.29      103/0   10656    8.25    5.36    0.26     13.87      1.00        2.52
+     lang B            0.81       0/77   22651    3.38    2.86   19.39     25.62      0.73        4.83
+     hand 1            0.28      101/0    9906    8.59    5.56    0.21     14.37      1.05        2.41
+     hand 2            0.89       0/44   10665    4.88    1.59   21.73     28.20      0.64        5.54
+     hand 3            0.77       2/25   11403    1.85    3.41   16.10     21.36      0.78        3.94
+     hand 4            0.46        0/0     227    6.61    3.52    0.44     10.57      2.20        3.96
+     hand 5            0.80        0/7     873    5.84    9.51   17.98     33.33      0.69        7.56
+     free + attached, last fifth / first fifth: 1.91; if every page had the same total (500 simulations): 0.92-1.09
+     correlation with the switch across pages (ranks): free                          -0.50
+     correlation with the switch across pages (ranks): attached                      +0.76
+     correlation with the switch across pages (ranks): free + attached               +0.56
+     correlation with the switch across pages (ranks): free + attached + free first  +0.54
+     free against attached across pages inside a fifth (mean rank correlation): -0.05; pages permuted: +0.00 ± 0.07; a spilling layer needs a clearly negative number
+     word before a free d-word ends in o or e: 0.050 of 1671; page shuffle 0.047 ± 0.005
+     language A: words ending in o or e are followed by a free d-word in 0.076 (581 places), other words in 0.097
+     language B: words ending in o or e are followed by a free d-word in 0.074 (528 places), other words in 0.037
+
+  T6: (paragraph, word) pairs where the word stands on two or more lines of the paragraph and in no neighbouring paragraph of the page; in brackets paragraphs with such a word; controls: mean ± sd of 60 runs
+     recipes, base forms                 391 (158 of 292 paragraphs, 1164 lines)
+        words shuffled                   384.3 ± 19.2   z +0.3   higher in 25 of 60
+        lines shuffled                   380.1 ± 17.2   z +0.6   higher in 16 of 60
+        borders rotated                  397.4 ± 14.8   z -0.4   higher in 42 of 60
+        order shuffled                   410.2 ± 15.3   z -1.3   higher in 55 of 60
+       lines shuffled + plant in 10%     410 (169 of 292 paragraphs, 1164 lines)
+        words shuffled                   390.7 ± 17.5   z +1.1   higher in 9 of 60
+        lines shuffled                   382.4 ± 16.5   z +1.7   higher in 2 of 60
+        borders rotated                  401.4 ± 13.5   z +0.6   higher in 17 of 60
+        order shuffled                   405.0 ± 15.3   z +0.3   higher in 22 of 60
+       lines shuffled + plant in 25%     444 (190 of 292 paragraphs, 1164 lines)
+        words shuffled                   391.0 ± 17.7   z +3.0   higher in 0 of 60
+        lines shuffled                   383.4 ± 16.5   z +3.7   higher in 0 of 60
+        borders rotated                  422.3 ± 13.5   z +1.6   higher in 2 of 60
+        order shuffled                   438.4 ± 15.4   z +0.4   higher in 20 of 60
+       lines shuffled + plant in 50%     503 (212 of 292 paragraphs, 1164 lines)
+        words shuffled                   396.4 ± 18.5   z +5.8   higher in 0 of 60
+        lines shuffled                   387.4 ± 16.2   z +7.2   higher in 0 of 60
+        borders rotated                  453.8 ± 14.0   z +3.5   higher in 0 of 60
+        order shuffled                   498.7 ± 15.3   z +0.3   higher in 21 of 60
+     recipes, raw words                  401 (158 of 292 paragraphs, 1164 lines)
+        words shuffled                   364.2 ± 15.2   z +2.4   higher in 0 of 60
+        lines shuffled                   359.3 ± 16.9   z +2.5   higher in 0 of 60
+        borders rotated                  383.0 ± 15.3   z +1.2   higher in 8 of 60
+        order shuffled                   441.4 ± 18.2   z -2.2   higher in 59 of 60
+     latin_herbarium_egerton747         1318 (271 of 319 paragraphs, 2880 lines)
+        words shuffled                   854.0 ± 26.9   z +17.3   higher in 0 of 60
+        lines shuffled                   836.6 ± 29.7   z +16.2   higher in 0 of 60
+        borders rotated                 1172.5 ± 31.9   z +4.6   higher in 0 of 60
+        order shuffled                  1444.1 ± 26.7   z -4.7   higher in 60 of 60
+     latin_platearius_practica           959 (296 of 400 paragraphs, 2185 lines)
+        words shuffled                   566.4 ± 19.1   z +20.5   higher in 0 of 60
+        lines shuffled                   551.9 ± 23.7   z +17.2   higher in 0 of 60
+        borders rotated                  827.8 ± 27.5   z +4.8   higher in 0 of 60
+        order shuffled                  1092.1 ± 16.5   z -8.1   higher in 60 of 60
+  class_search:                       train MI  held-out gain   (bits/word; K=20, word types seen 3 times and more)
+  Voynich B                              0.769          0.046
+  Voynich B interior                     0.833          0.047
+  Voynich A                              1.104         -0.009
+  Voynich A interior                     1.302         -0.010
+  hidden_class: dependence two words apart under the best split into 12 classes, held out, above the shuffled line (mbit): total = same class + different classes
+  Voynich hand 1                                      -4.0 =     5.7 +    -9.7
+  Voynich hand 2                                       5.6 =    22.7 +   -17.2
+  Voynich hand 3                                      -0.4 =    -2.1 +     1.7
+  stable_classes: blocks of 150 words; quiet = eigenvalue inside the band of the shuffled stream
+                                               blocks  quiet  of   swing of the 5 quietest and 3 loudest directions (x shuffled)
+  Voynich B endings                               153      6  15   1.46 1.45 1.69 1.73 1.93  …  4.4 5.5 7.8
+  Voynich B prefixes                              153      1   6   1.47 2.32 2.93 4.23 4.19  …  4.2 4.2 6.3
+  Voynich A endings                                74      8  14   1.94 1.75 1.66 1.68 1.89  …  3.1 6.2 7.3
+  Voynich A prefixes                               74      2   6   1.90 2.45 2.11 2.27 3.72  …  2.3 3.7 5.1
+
+=== clean ===
+  T2, hand 1, inner positions: 7209 words in 1334 lines
+
+   around daiin (313 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                         22 /   5   share before 0.81   (11.2 / 11.5)
+     chor                          8 /   4   share before 0.67   (6.4 / 6.5)
+     other -ol                    57 /  34   share before 0.63   (37.9 / 37.6)
+     other -or                    19 /  18   share before 0.51   (22.4 / 21.8)
+     ends -l                      86 /  47   share before 0.65   (54.8 / 54.6)
+     ends -r                      36 /  29   share before 0.55   (39.6 / 39.6)
+     ends -y                     111 /  84   share before 0.57   (87.2 / 86.1)
+     ends -n                      32 /  31   share before 0.51   (40.5 / 40.8)
+     starts ch                    73 /  44   share before 0.62   (59.0 / 59.0)
+     starts ch, not chol/chor     43 /  35   share before 0.55   (41.4 / 41.1)
+     any                         280 / 229   share before 0.55   (254.6 / 253.6)
+
+   around chol (247 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chor                          7 /   4   share before 0.64   (6.2 / 6.1)
+     other -ol                    39 /  40   share before 0.49   (41.1 / 41.3)
+     other -or                    15 /  14   share before 0.52   (15.5 / 15.3)
+     ends -l                      65 /  66   share before 0.50   (61.8 / 61.9)
+     ends -r                      29 /  22   share before 0.57   (28.9 / 28.2)
+     ends -y                      47 /  55   share before 0.46   (51.6 / 52.1)
+     ends -n                      22 /  47   share before 0.32   (32.9 / 32.1)
+     starts ch                    55 /  66   share before 0.45   (56.8 / 56.7)
+     starts ch, not chol/chor     27 /  41   share before 0.40   (35.8 / 35.8)
+     any                         185 / 208   share before 0.47   (199.2 / 198.5)
+
+   around chor (153 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          4 /   7   share before 0.36   (6.1 / 6.2)
+     other -ol                    17 /  16   share before 0.52   (14.7 / 14.9)
+     other -or                    11 /  12   share before 0.48   (11.4 / 11.3)
+     ends -l                      24 /  28   share before 0.46   (25.1 / 25.1)
+     ends -r                      22 /  22   share before 0.50   (21.4 / 21.3)
+     ends -y                      25 /  46   share before 0.35   (38.7 / 38.0)
+     ends -n                      14 /  14   share before 0.50   (19.2 / 19.7)
+     starts ch                    30 /  45   share before 0.40   (37.8 / 37.5)
+     starts ch, not chol/chor     21 /  33   share before 0.39   (27.6 / 27.2)
+     any                         101 / 129   share before 0.44   (123.2 / 123.0)
+
+   around dain (62 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          2 /   1   share before 0.67   (1.7 / 1.7)
+     chor                          0 /   1   share before 0.00   (1.3 / 1.3)
+     other -ol                     6 /   4   share before 0.60   (5.7 / 5.7)
+     other -or                     2 /   4   share before 0.33   (4.2 / 3.6)
+     ends -l                       8 /   9   share before 0.47   (8.7 / 8.5)
+     ends -r                       4 /   7   share before 0.36   (7.8 / 7.1)
+     ends -y                      23 /  13   share before 0.64   (16.9 / 17.3)
+     ends -n                      12 /   5   share before 0.71   (8.9 / 8.9)
+     starts ch                    14 /   8   share before 0.64   (10.6 / 10.6)
+     starts ch, not chol/chor     12 /   6   share before 0.67   (7.7 / 7.6)
+     any                          56 /  42   share before 0.57   (51.3 / 50.8)
+
+   around shol (97 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          7 /   1   share before 0.88   (4.6 / 4.5)
+     chor                          0 /   0   share before nan   (1.4 / 1.6)
+     other -ol                    11 /  19   share before 0.37   (14.3 / 14.6)
+     other -or                     4 /   7   share before 0.36   (5.0 / 4.8)
+     ends -l                      20 /  21   share before 0.49   (20.4 / 20.7)
+     ends -r                       7 /  11   share before 0.39   (10.0 / 9.8)
+     ends -y                      19 /  29   share before 0.40   (22.9 / 22.9)
+     ends -n                      15 /  12   share before 0.56   (13.5 / 13.3)
+     starts ch                    15 /  10   share before 0.60   (17.7 / 17.6)
+     starts ch, not chol/chor      8 /   9   share before 0.47   (11.7 / 11.5)
+     any                          70 /  84   share before 0.45   (77.7 / 77.6)
+
+  T2b, hand 1, inner positions, pairs kept in their fifth of the line: real / mean of 200 shuffles
+       chol daiin     22   9.9
+      daiin chol       5   7.6
+         -l daiin     86   56.5
+      daiin -l        47   48.7
+       chol -n        47   31.8
+         -n chol      22   26.8
+
+  T1, bath section: shares in % (one-word labels / last word of a line / inner word); counts 100 / 715 / 4717
+     beginning o          62.0   28.5   21.8
+     beginning d          20.0   12.2    6.7
+     beginning -           6.0   38.5   42.1
+     beginning s           6.0    3.6    2.0
+     beginning qo          3.0   15.8   25.6
+     beginning y           3.0    1.0    1.1
+     beginning q           0.0    0.4    0.7
+     core      t          10.0    5.0    9.1
+     core      k           9.0   11.5   22.1
+     core      lk          4.0    2.7    2.9
+     core      -           3.0   18.7   17.1
+     core      l           3.0   11.7    1.1
+     core      lch         2.0    4.5    2.4
+     core      sh          1.0    2.1    8.4
+     core      ch          1.0    3.8    7.7
+     core      r           1.0    5.2    0.8
+     core      lsh         1.0    0.8    1.4
+     core      chckh       0.0    0.4    1.1
+     core      she         0.0    0.1    0.9
+     ending    y          27.0   25.7   10.6
+     ending    al         14.0    7.3    6.2
+     ending    edy        11.0   10.9   20.3
+     ending    ol         10.0    4.9    5.2
+     ending    -           6.0    6.3    3.7
+     ending    ar          5.0    3.5    5.3
+     ending    aiin        3.0    3.9    6.0
+     ending    eedy        2.0    3.1    7.8
+     ending    ain         1.0    3.1    7.4
+     ending    l           1.0    5.9    6.7
+     ending    eey         1.0    0.7    5.2
+     ending    ey          0.0    4.2    7.7
+     has a gallows (k t p f)        66.0   33.3   52.5
+     starts ch or sh                 1.0   11.5   27.0
+     starts d                       20.0   12.4    6.7
+
+  T7, hands 2 and 3, 75 pages: word types with 5-60 occurrences; pages found / pages expected at random (median, 25 %, 75 %), share of types that also stand as a label, median count
+     core with a gallows             285 types   0.93 (0.83, 1.03)   labels 17%   count 9
+     the rest                        145 types   0.90 (0.83, 1.03)   labels 19%   count 10
+     begins ch or sh, no gallows      82 types   0.90 (0.80, 0.99)   labels 9%   count 13
+  T4: cosine of contexts, same ending / nothing shared; real, then mean and sd of 30 page shuffles
+                                                   left                 right        left, same start       right, same start   types
+     Voynich B                       1.09 (1.02 ± 0.02)    1.42 (1.02 ± 0.02)      0.98 (0.93 ± 0.07)      1.13 (0.95 ± 0.08)   396
+       shuffled B + plant 0.1                      1.05                  1.04                    0.93                    1.07   396
+       shuffled B + plant 0.3                      1.20                  1.00                    1.19                    0.92   396
+     Voynich A                       1.16 (1.07 ± 0.04)    1.26 (1.08 ± 0.04)      0.93 (0.91 ± 0.10)      0.88 (0.96 ± 0.09)   220
+       shuffled A + plant 0.1                      1.07                  1.11                    1.03                    0.97   220
+       shuffled A + plant 0.3                      1.14                  1.07                    1.04                    1.04   220
+
+  T4b: what the ending says about a neighbour, in thousandths of a bit: real (permuted mean ± sd)
+                                      prev ending   prev ending | start    prev ending | stem      two places apart     prev core | start   next start (seam)
+     Voynich B                        65 (21 ± 1)         287 (231 ± 3)         333 (285 ± 4)         286 (270 ± 4)         199 (181 ± 3)        264 (25 ± 1)
+       shuffled B                     21 (21 ± 1)         245 (241 ± 3)         297 (295 ± 2)         269 (267 ± 3)         184 (184 ± 3)         27 (25 ± 1)
+       shuffled B + plant 0.1         22 (21 ± 1)         251 (243 ± 3)         297 (294 ± 3)         269 (271 ± 4)         202 (186 ± 3)         27 (24 ± 1)
+       shuffled B + plant 0.3         28 (21 ± 1)         247 (246 ± 3)         300 (296 ± 3)         268 (268 ± 3)         248 (185 ± 3)         26 (24 ± 1)
+     Voynich A                        67 (38 ± 2)         363 (337 ± 4)         389 (366 ± 4)         415 (392 ± 6)         326 (311 ± 5)        163 (46 ± 3)
+       shuffled A                     37 (38 ± 3)         349 (347 ± 6)         379 (378 ± 5)         386 (391 ± 5)         312 (315 ± 5)         45 (46 ± 3)
+       shuffled A + plant 0.1         36 (38 ± 3)         346 (348 ± 5)         369 (374 ± 4)         382 (393 ± 5)         321 (313 ± 5)         46 (45 ± 2)
+       shuffled A + plant 0.3         40 (36 ± 2)         347 (348 ± 5)         369 (368 ± 4)         396 (401 ± 5)         380 (322 ± 5)         44 (45 ± 3)
+
+  T5: d-words per 100 words of paragraph text, 180 pages in fifths by the cho/che switch (share of che, counted without d-words)
+     fifth           switch  pages A/B   words    free   X-od…   X-ed…  free+att  free 1st  other X-d…
+     1            0.00-0.24       36/0    2938   11.47    3.10    0.10     14.67      1.29        2.65
+     2            0.24-0.42       35/0    3445    7.37    6.10    0.09     13.56      1.16        2.26
+     3            0.42-0.67      21/14    6299    5.45    5.24    5.87     16.56      0.92        4.49
+     4            0.68-0.83       9/27    8711    3.32    4.74   15.72     23.77      0.65        5.26
+     5            0.83-1.00       0/36   11571    3.72    1.26   23.02     28.01      0.92        3.79
+     lang A            0.29      101/0   10306    8.47    5.30    0.25     14.02      1.14        2.45
+     lang B            0.81       0/77   22441    3.41    2.84   19.53     25.78      0.78        4.79
+     hand 1            0.28       99/0    9567    8.83    5.52    0.20     14.55      1.20        2.33
+     hand 2            0.89       0/44   10571    4.92    1.57   21.88     28.37      0.69        5.50
+     hand 3            0.77       2/25   11292    1.87    3.38   16.22     21.48      0.82        3.91
+     hand 4            0.47        0/0     217    6.91    3.23    0.46     10.60      2.30        3.69
+     hand 5            0.80        0/7     859    5.94    9.55   18.28     33.76      0.93        7.45
+     free + attached, last fifth / first fifth: 1.91; if every page had the same total (500 simulations): 0.92-1.07
+     correlation with the switch across pages (ranks): free                          -0.52
+     correlation with the switch across pages (ranks): attached                      +0.77
+     correlation with the switch across pages (ranks): free + attached               +0.56
+     correlation with the switch across pages (ranks): free + attached + free first  +0.54
+     free against attached across pages inside a fifth (mean rank correlation): -0.03; pages permuted: +0.00 ± 0.07; a spilling layer needs a clearly negative number
+     word before a free d-word ends in o or e: 0.049 of 1665; page shuffle 0.047 ± 0.006
+     language A: words ending in o or e are followed by a free d-word in 0.077 (547 places), other words in 0.100
+     language B: words ending in o or e are followed by a free d-word in 0.074 (526 places), other words in 0.037
+
+  T6: (paragraph, word) pairs where the word stands on two or more lines of the paragraph and in no neighbouring paragraph of the page; in brackets paragraphs with such a word; controls: mean ± sd of 60 runs
+     recipes, base forms                 400 (165 of 292 paragraphs, 1164 lines)
+        words shuffled                   392.1 ± 17.2   z +0.5   higher in 18 of 60
+        lines shuffled                   385.5 ± 17.6   z +0.8   higher in 10 of 60
+        borders rotated                  404.3 ± 14.7   z -0.3   higher in 38 of 60
+        order shuffled                   416.8 ± 16.5   z -1.0   higher in 52 of 60
+       lines shuffled + plant in 10%     418 (172 of 292 paragraphs, 1164 lines)
+        words shuffled                   392.1 ± 17.7   z +1.5   higher in 4 of 60
+        lines shuffled                   386.7 ± 16.5   z +1.9   higher in 4 of 60
+        borders rotated                  403.5 ± 13.3   z +1.1   higher in 9 of 60
+        order shuffled                   414.9 ± 16.4   z +0.2   higher in 23 of 60
+       lines shuffled + plant in 25%     451 (189 of 292 paragraphs, 1164 lines)
+        words shuffled                   394.4 ± 17.3   z +3.3   higher in 1 of 60
+        lines shuffled                   389.3 ± 16.0   z +3.8   higher in 0 of 60
+        borders rotated                  423.8 ± 13.6   z +2.0   higher in 1 of 60
+        order shuffled                   446.3 ± 16.3   z +0.3   higher in 21 of 60
+       lines shuffled + plant in 50%     517 (218 of 292 paragraphs, 1164 lines)
+        words shuffled                   399.1 ± 18.0   z +6.6   higher in 0 of 60
+        lines shuffled                   393.3 ± 16.7   z +7.4   higher in 0 of 60
+        borders rotated                  457.1 ± 14.8   z +4.0   higher in 0 of 60
+        order shuffled                   517.0 ± 16.6   z +0.0   higher in 30 of 60
+     recipes, raw words                  409 (163 of 292 paragraphs, 1164 lines)
+        words shuffled                   378.8 ± 16.7   z +1.8   higher in 0 of 60
+        lines shuffled                   373.2 ± 17.6   z +2.0   higher in 1 of 60
+        borders rotated                  397.5 ± 15.6   z +0.7   higher in 18 of 60
+        order shuffled                   454.6 ± 18.9   z -2.4   higher in 60 of 60
+  class_search:                       train MI  held-out gain   (bits/word; K=20, word types seen 3 times and more)
+  Voynich B                              0.731          0.045
+  Voynich B interior                     0.820          0.030
+  Voynich A                              1.048         -0.013
+  Voynich A interior                     1.189         -0.027
+  hidden_class: dependence two words apart under the best split into 12 classes, held out, above the shuffled line (mbit): total = same class + different classes
+  Voynich hand 1                                       0.0 =    -5.6 +     5.6
+  Voynich hand 2                                       4.0 =    18.9 +   -14.9
+  Voynich hand 3                                       1.2 =    10.5 +    -9.2
+  stable_classes: blocks of 150 words; quiet = eigenvalue inside the band of the shuffled stream
+                                               blocks  quiet  of   swing of the 5 quietest and 3 loudest directions (x shuffled)
+  Voynich B endings                               152      8  15   1.23 1.50 1.57 1.82 1.89  …  4.4 5.0 7.7
+  Voynich B prefixes                              152      1   6   1.44 2.33 2.97 4.24 4.25  …  4.2 4.2 6.7
+  Voynich A endings                                73      8  14   1.59 1.54 1.79 2.00 1.84  …  2.9 6.1 7.6
+  Voynich A prefixes                               73      2   6   1.11 2.35 2.39 2.83 3.87  …  2.8 3.9 4.5
+
+=== careful ===
+  T2, hand 1, inner positions: 8621 words in 1380 lines
+
+   around daiin (366 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                         25 /   7   share before 0.78   (12.1 / 11.9)
+     chor                          9 /   5   share before 0.64   (7.5 / 7.0)
+     other -ol                    65 /  47   share before 0.58   (47.8 / 46.7)
+     other -or                    18 /  20   share before 0.47   (23.0 / 22.6)
+     ends -l                      99 /  65   share before 0.60   (69.4 / 68.0)
+     ends -r                      38 /  34   share before 0.53   (45.4 / 45.0)
+     ends -y                     119 /  95   share before 0.56   (94.9 / 95.6)
+     ends -n                      35 /  35   share before 0.50   (42.5 / 42.5)
+     starts ch                    79 /  59   share before 0.57   (65.7 / 65.7)
+     starts ch, not chol/chor     45 /  47   share before 0.49   (46.2 / 46.8)
+     any                         327 / 293   share before 0.53   (302.3 / 302.1)
+
+   around chol (297 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chor                          9 /   5   share before 0.64   (8.1 / 8.2)
+     other -ol                    43 /  44   share before 0.49   (48.2 / 49.2)
+     other -or                    18 /  15   share before 0.55   (18.4 / 18.9)
+     ends -l                      78 /  74   share before 0.51   (74.9 / 75.3)
+     ends -r                      36 /  25   share before 0.59   (36.3 / 36.4)
+     ends -y                      64 /  64   share before 0.50   (61.7 / 61.9)
+     ends -n                      24 /  48   share before 0.33   (33.7 / 33.5)
+     starts ch                    65 /  72   share before 0.47   (69.2 / 68.2)
+     starts ch, not chol/chor     30 /  41   share before 0.42   (43.3 / 42.2)
+     any                         230 / 251   share before 0.48   (245.2 / 245.6)
+
+   around chor (186 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          5 /   9   share before 0.36   (8.2 / 8.1)
+     other -ol                    22 /  21   share before 0.51   (20.1 / 19.9)
+     other -or                    14 /  15   share before 0.48   (14.2 / 14.5)
+     ends -l                      31 /  36   share before 0.46   (34.7 / 34.2)
+     ends -r                      27 /  26   share before 0.51   (26.7 / 26.9)
+     ends -y                      29 /  49   share before 0.37   (43.1 / 42.5)
+     ends -n                      20 /  17   share before 0.54   (21.9 / 22.3)
+     starts ch                    33 /  52   share before 0.39   (44.6 / 44.4)
+     starts ch, not chol/chor     22 /  37   share before 0.37   (31.3 / 31.2)
+     any                         127 / 159   share before 0.44   (153.8 / 153.8)
+
+   around dain (79 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          2 /   1   share before 0.67   (1.9 / 2.0)
+     chor                          0 /   1   share before 0.00   (1.6 / 1.4)
+     other -ol                     8 /   6   share before 0.57   (7.4 / 7.6)
+     other -or                     2 /   4   share before 0.33   (3.6 / 3.4)
+     ends -l                      11 /  12   share before 0.48   (12.6 / 12.8)
+     ends -r                       4 /   9   share before 0.31   (8.0 / 7.6)
+     ends -y                      25 /  17   share before 0.60   (21.1 / 20.9)
+     ends -n                      13 /   8   share before 0.62   (10.3 / 10.1)
+     starts ch                    16 /   8   share before 0.67   (13.4 / 13.5)
+     starts ch, not chol/chor     14 /   6   share before 0.70   (9.9 / 10.2)
+     any                          72 /  58   share before 0.55   (66.9 / 66.7)
+
+   around shol (117 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          7 /   3   share before 0.70   (6.2 / 6.2)
+     chor                          3 /   0   share before 1.00   (2.9 / 2.9)
+     other -ol                    13 /  27   share before 0.33   (18.5 / 18.0)
+     other -or                     7 /   7   share before 0.50   (6.6 / 6.5)
+     ends -l                      23 /  32   share before 0.42   (27.9 / 27.4)
+     ends -r                      16 /  13   share before 0.55   (14.4 / 14.4)
+     ends -y                      23 /  29   share before 0.44   (23.6 / 24.5)
+     ends -n                      16 /  13   share before 0.55   (14.1 / 14.4)
+     starts ch                    20 /  12   share before 0.62   (21.0 / 21.0)
+     starts ch, not chol/chor     10 /   9   share before 0.53   (11.9 / 11.9)
+     any                          89 / 102   share before 0.47   (97.1 / 97.5)
+
+  T2b, hand 1, inner positions, pairs kept in their fifth of the line: real / mean of 200 shuffles
+       chol daiin     25   11.1
+      daiin chol       7   9.7
+         -l daiin     99   69.9
+      daiin -l        65   67.0
+       chol -n        48   34.3
+         -n chol      24   29.6
+
+  T1, bath section: shares in % (one-word labels / last word of a line / inner word); counts 54 / 722 / 5925
+     beginning o          68.5   26.9   20.6
+     beginning d          18.5   15.0    6.2
+     beginning qo          5.6   14.5   20.6
+     beginning y           5.6    1.0    0.8
+     beginning s           1.9    2.9    1.6
+     beginning -           0.0   39.3   49.7
+     beginning q           0.0    0.4    0.6
+     core      t          18.5    5.3    8.2
+     core      k          16.7   15.0   21.1
+     core      -           5.6   36.3   31.5
+     core      kch         3.7    0.4    0.7
+     core      ch          1.9    9.7    9.5
+     core      sh          1.9    3.3    8.7
+     core      l           1.9    6.0    0.3
+     core      che         0.0    0.4    1.2
+     core      she         0.0    0.3    1.1
+     core      chckh       0.0    0.4    0.9
+     core      pch         0.0    0.8    0.7
+     core      s           0.0    1.5    0.6
+     ending    y          24.1   30.2    9.5
+     ending    edy        18.5   10.9   16.8
+     ending    al         11.1    7.5    6.2
+     ending    -           7.4    6.2    5.2
+     ending    ar          5.6    3.5    4.8
+     ending    ol          5.6    1.2    4.7
+     ending    eedy        1.9    3.0    6.3
+     ending    ain         1.9    3.0    6.1
+     ending    aiin        1.9    4.0    4.8
+     ending    r           1.9    4.4    4.7
+     ending    l           0.0    9.6   16.4
+     ending    ey          0.0    4.3    6.4
+     has a gallows (k t p f)        79.6   30.2   43.0
+     starts ch or sh                 0.0   17.5   27.8
+     starts d                       18.5   15.4    6.3
+
+  T7, hands 2 and 3, 76 pages: word types with 5-60 occurrences; pages found / pages expected at random (median, 25 %, 75 %), share of types that also stand as a label, median count
+     core with a gallows             281 types   0.94 (0.83, 1.04)   labels 16%   count 10
+     the rest                         72 types   0.93 (0.86, 1.04)   labels 15%   count 10
+     begins ch or sh, no gallows      62 types   0.90 (0.79, 0.97)   labels 10%   count 17
+  T4: cosine of contexts, same ending / nothing shared; real, then mean and sd of 30 page shuffles
+                                                   left                 right        left, same start       right, same start   types
+     Voynich B                       1.07 (1.00 ± 0.02)    1.39 (0.98 ± 0.02)      0.88 (0.93 ± 0.06)      1.26 (0.94 ± 0.06)   365
+       shuffled B + plant 0.1                      1.01                  0.97                    0.97                    0.96   365
+       shuffled B + plant 0.3                      1.12                  0.97                    1.08                    0.89   365
+     Voynich A                       1.20 (1.08 ± 0.03)    1.32 (1.07 ± 0.03)      0.92 (0.94 ± 0.07)      0.88 (0.95 ± 0.09)   231
+       shuffled A + plant 0.1                      1.15                  1.13                    1.15                    1.12   231
+       shuffled A + plant 0.3                      1.19                  1.09                    0.92                    0.98   231
+
+  T4b: what the ending says about a neighbour, in thousandths of a bit: real (permuted mean ± sd)
+                                      prev ending   prev ending | start    prev ending | stem      two places apart     prev core | start   next start (seam)
+     Voynich B                        82 (17 ± 1)         287 (171 ± 3)         296 (189 ± 3)         210 (190 ± 2)         156 (117 ± 2)        317 (19 ± 1)
+       shuffled B                     17 (18 ± 1)         170 (174 ± 3)         188 (190 ± 2)         189 (187 ± 3)         121 (121 ± 2)         20 (20 ± 1)
+       shuffled B + plant 0.1         19 (17 ± 1)         172 (174 ± 3)         192 (193 ± 3)         187 (188 ± 3)         130 (121 ± 2)         21 (20 ± 1)
+       shuffled B + plant 0.3         25 (18 ± 1)         184 (176 ± 3)         201 (195 ± 3)         185 (192 ± 3)         172 (123 ± 3)         21 (20 ± 1)
+     Voynich A                        75 (36 ± 2)         313 (270 ± 4)         334 (295 ± 4)         320 (300 ± 4)         253 (228 ± 4)        183 (39 ± 2)
+       shuffled A                     32 (35 ± 2)         275 (272 ± 4)         300 (299 ± 3)         295 (297 ± 5)         238 (233 ± 4)         45 (39 ± 2)
+       shuffled A + plant 0.1         33 (36 ± 2)         277 (273 ± 4)         302 (300 ± 3)         302 (301 ± 5)         249 (233 ± 3)         44 (39 ± 2)
+       shuffled A + plant 0.3         43 (36 ± 2)         282 (271 ± 3)         306 (301 ± 3)         303 (303 ± 5)         288 (237 ± 3)         44 (39 ± 2)
+
+  T5: d-words per 100 words of paragraph text, 188 pages in fifths by the cho/che switch (share of che, counted without d-words)
+     fifth           switch  pages A/B   words    free   X-od…   X-ed…  free+att  free 1st  other X-d…
+     1            0.00-0.20       37/0    3201   13.65    1.44    0.03     15.12      1.12        0.75
+     2            0.20-0.40       38/0    4145    9.92    3.06    0.10     13.08      1.01        0.55
+     3            0.41-0.67      23/11    7096    7.53    3.11    3.92     14.56      0.93        2.17
+     4            0.67-0.83       8/30   10958    4.72    3.17   10.74     18.63      0.65        3.32
+     5            0.83-1.00       1/37   14206    4.45    0.72   18.68     23.85      0.80        2.25
+     lang A            0.27      107/0   12176   10.63    3.02    0.20     13.85      1.06        0.62
+     lang B            0.82       0/78   27109    4.44    1.73   15.08     21.25      0.71        2.97
+     hand 1            0.26      105/0   11253   10.91    3.16    0.16     14.24      1.10        0.60
+     hand 2            0.88       0/44   12529    6.03    1.04   17.81     24.89      0.68        3.33
+     hand 3            0.77       2/26   13948    2.95    1.89   11.71     16.56      0.72        2.39
+     hand 4            0.57        0/0     321   10.28    2.18    0.62     13.08      1.87        1.25
+     hand 5            0.82        0/7     989    8.29    7.08   15.27     30.64      0.81        4.85
+     free + attached, last fifth / first fifth: 1.58; if every page had the same total (500 simulations): 0.93-1.09
+     correlation with the switch across pages (ranks): free                          -0.53
+     correlation with the switch across pages (ranks): attached                      +0.79
+     correlation with the switch across pages (ranks): free + attached               +0.44
+     correlation with the switch across pages (ranks): free + attached + free first  +0.42
+     free against attached across pages inside a fifth (mean rank correlation): +0.02; pages permuted: -0.00 ± 0.08; a spilling layer needs a clearly negative number
+     word before a free d-word ends in o or e: 0.112 of 2544; page shuffle 0.059 ± 0.004
+     language A: words ending in o or e are followed by a free d-word in 0.165 (890 places), other words in 0.117
+     language B: words ending in o or e are followed by a free d-word in 0.159 (862 places), other words in 0.045
+
+  T6: (paragraph, word) pairs where the word stands on two or more lines of the paragraph and in no neighbouring paragraph of the page; in brackets paragraphs with such a word; controls: mean ± sd of 60 runs
+     recipes, base forms                 449 (177 of 292 paragraphs, 1164 lines)
+        words shuffled                   439.8 ± 18.2   z +0.5   higher in 19 of 60
+        lines shuffled                   436.6 ± 18.5   z +0.7   higher in 18 of 60
+        borders rotated                  441.3 ± 15.7   z +0.5   higher in 20 of 60
+        order shuffled                   452.7 ± 20.1   z -0.2   higher in 33 of 60
+       lines shuffled + plant in 10%     504 (191 of 292 paragraphs, 1164 lines)
+        words shuffled                   444.8 ± 19.2   z +3.1   higher in 0 of 60
+        lines shuffled                   437.0 ± 16.6   z +4.0   higher in 0 of 60
+        borders rotated                  464.0 ± 14.5   z +2.8   higher in 0 of 60
+        order shuffled                   466.3 ± 20.1   z +1.9   higher in 3 of 60
+       lines shuffled + plant in 25%     540 (204 of 292 paragraphs, 1164 lines)
+        words shuffled                   446.3 ± 19.5   z +4.8   higher in 0 of 60
+        lines shuffled                   439.9 ± 16.9   z +5.9   higher in 0 of 60
+        borders rotated                  482.2 ± 15.2   z +3.8   higher in 0 of 60
+        order shuffled                   499.4 ± 19.9   z +2.0   higher in 0 of 60
+       lines shuffled + plant in 50%     602 (237 of 292 paragraphs, 1164 lines)
+        words shuffled                   450.9 ± 19.8   z +7.6   higher in 0 of 60
+        lines shuffled                   443.7 ± 16.6   z +9.5   higher in 0 of 60
+        borders rotated                  520.8 ± 14.7   z +5.5   higher in 0 of 60
+        order shuffled                   559.8 ± 19.5   z +2.2   higher in 0 of 60
+     recipes, raw words                  566 (191 of 292 paragraphs, 1164 lines)
+        words shuffled                   511.1 ± 20.0   z +2.7   higher in 0 of 60
+        lines shuffled                   494.3 ± 19.6   z +3.7   higher in 0 of 60
+        borders rotated                  523.6 ± 17.3   z +2.4   higher in 0 of 60
+        order shuffled                   580.5 ± 21.4   z -0.7   higher in 47 of 60
+  class_search:                       train MI  held-out gain   (bits/word; K=20, word types seen 3 times and more)
+  Voynich B                              0.678          0.193
+  Voynich B interior                     0.739          0.186
+  Voynich A                              0.776          0.011
+  Voynich A interior                     0.945          0.004
+  hidden_class: dependence two words apart under the best split into 12 classes, held out, above the shuffled line (mbit): total = same class + different classes
+  Voynich hand 1                                       2.4 =    13.4 +   -10.9
+  Voynich hand 2                                      13.5 =    25.6 +   -12.1
+  Voynich hand 3                                       7.4 =    21.6 +   -14.2
+  stable_classes: blocks of 150 words; quiet = eigenvalue inside the band of the shuffled stream
+                                               blocks  quiet  of   swing of the 5 quietest and 3 loudest directions (x shuffled)
+  Voynich B endings                               160      8  15   1.18 1.52 1.60 1.76 1.76  …  4.4 5.1 8.1
+  Voynich B prefixes                              160      1   6   1.33 2.09 3.08 3.82 3.67  …  3.8 3.7 6.0
+  Voynich A endings                                83      7  14   1.61 1.72 2.03 1.94 1.89  …  3.1 6.7 8.7
+  Voynich A prefixes                               83      2   6   1.44 2.33 2.45 2.30 3.96  …  2.3 4.0 4.3
+
+=== loose ===
+  T2, hand 1, inner positions: 9154 words in 1399 lines
+
+   around daiin (452 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                         24 /  10   share before 0.71   (13.4 / 13.7)
+     chor                          8 /   5   share before 0.62   (7.9 / 7.5)
+     other -ol                    66 /  49   share before 0.57   (53.3 / 53.8)
+     other -or                    20 /  20   share before 0.50   (27.7 / 27.5)
+     ends -l                      99 /  75   share before 0.57   (78.8 / 80.1)
+     ends -r                      38 /  36   share before 0.51   (52.7 / 52.1)
+     ends -y                     125 / 111   share before 0.53   (109.6 / 107.6)
+     ends -n                      35 /  38   share before 0.48   (48.0 / 47.6)
+     starts ch                    92 /  74   share before 0.55   (77.0 / 76.8)
+     starts ch, not chol/chor     60 /  59   share before 0.50   (55.7 / 55.5)
+     any                         392 / 367   share before 0.52   (377.6 / 376.3)
+
+   around chol (291 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chor                          8 /   4   share before 0.67   (6.7 / 6.7)
+     other -ol                    44 /  44   share before 0.50   (45.7 / 47.2)
+     other -or                    18 /  15   share before 0.55   (18.4 / 18.0)
+     ends -l                      78 /  73   share before 0.52   (69.4 / 70.7)
+     ends -r                      35 /  25   share before 0.58   (34.2 / 33.3)
+     ends -y                      68 /  54   share before 0.56   (58.0 / 57.8)
+     ends -n                      24 /  46   share before 0.34   (31.6 / 31.9)
+     starts ch                    52 /  70   share before 0.43   (60.2 / 60.8)
+     starts ch, not chol/chor     19 /  41   share before 0.32   (38.2 / 38.9)
+     any                         232 / 249   share before 0.48   (241.8 / 242.8)
+
+   around chor (180 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          4 /   8   share before 0.33   (6.7 / 6.7)
+     other -ol                    23 /  21   share before 0.52   (20.2 / 19.6)
+     other -or                    14 /  15   share before 0.48   (13.7 / 14.2)
+     ends -l                      30 /  34   share before 0.47   (31.9 / 31.3)
+     ends -r                      26 /  25   share before 0.51   (25.0 / 25.7)
+     ends -y                      29 /  40   share before 0.42   (39.8 / 39.6)
+     ends -n                      20 /  16   share before 0.56   (20.6 / 20.6)
+     starts ch                    24 /  52   share before 0.32   (38.0 / 37.1)
+     starts ch, not chol/chor     15 /  39   share before 0.28   (27.1 / 26.2)
+     any                         125 / 155   share before 0.45   (149.8 / 150.2)
+
+   around dain (84 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          2 /   1   share before 0.67   (1.9 / 1.8)
+     chor                          0 /   2   share before 0.00   (1.3 / 1.3)
+     other -ol                     8 /   7   share before 0.53   (7.6 / 7.7)
+     other -or                     2 /   4   share before 0.33   (4.6 / 4.2)
+     ends -l                      11 /  12   share before 0.48   (12.6 / 12.3)
+     ends -r                       4 /   9   share before 0.31   (9.0 / 8.5)
+     ends -y                      24 /  17   share before 0.59   (20.8 / 20.9)
+     ends -n                      14 /   8   share before 0.64   (11.4 / 11.6)
+     starts ch                    16 /  14   share before 0.53   (13.9 / 14.2)
+     starts ch, not chol/chor     14 /  11   share before 0.56   (10.7 / 11.0)
+     any                          75 /  64   share before 0.54   (71.9 / 71.2)
+
+   around shol (118 inner occurrences): X before it / X after it, in brackets the mean of 200 shuffles of the inner words
+     chol                          7 /   2   share before 0.78   (5.6 / 5.5)
+     chor                          2 /   0   share before 1.00   (2.6 / 2.8)
+     other -ol                    13 /  27   share before 0.33   (18.8 / 18.5)
+     other -or                     8 /   7   share before 0.53   (6.7 / 6.9)
+     ends -l                      23 /  31   share before 0.43   (27.4 / 27.3)
+     ends -r                      16 /  13   share before 0.55   (14.6 / 14.9)
+     ends -y                      26 /  27   share before 0.49   (24.1 / 24.5)
+     ends -n                      16 /  12   share before 0.57   (13.9 / 13.6)
+     starts ch                    13 /  11   share before 0.54   (18.0 / 18.0)
+     starts ch, not chol/chor      4 /   9   share before 0.31   (9.8 / 9.7)
+     any                          92 / 105   share before 0.47   (99.0 / 99.1)
+
+  T2b, hand 1, inner positions, pairs kept in their fifth of the line: real / mean of 200 shuffles
+       chol daiin     24   12.4
+      daiin chol      10   11.1
+         -l daiin     99   80.3
+      daiin -l        75   79.8
+       chol -n        46   31.2
+         -n chol      24   28.2
+
+  T1, bath section: shares in % (one-word labels / last word of a line / inner word); counts 53 / 723 / 6135
+     beginning o          66.0   26.4   20.0
+     beginning d          17.0   14.8    6.8
+     beginning qo          5.7   13.8   20.0
+     beginning s           5.7    3.0    1.8
+     beginning y           5.7    1.9    1.2
+     beginning -           0.0   39.7   49.6
+     beginning q           0.0    0.3    0.6
+     core      t          18.9    5.5    8.5
+     core      k          17.0   15.8   22.0
+     core      -           5.7   35.8   30.1
+     core      kch         3.8    0.4    0.7
+     core      ch          1.9    9.7    9.5
+     core      sh          1.9    3.5    8.5
+     core      l           1.9    6.2    0.1
+     core      she         0.0    0.3    2.5
+     core      che         0.0    0.4    2.4
+     core      ckh         0.0    0.3    1.1
+     core      chckh       0.0    0.4    0.9
+     core      pch         0.0    0.8    0.8
+     ending    y          24.5   30.0    8.9
+     ending    edy        17.0   10.9   16.2
+     ending    al         15.1    7.5    6.0
+     ending    ar          7.5    3.5    4.6
+     ending    -           3.8    6.4    8.7
+     ending    r           3.8    4.3    4.4
+     ending    ol          3.8    1.5    4.5
+     ending    l           1.9    9.3   15.7
+     ending    eedy        1.9    3.0    6.1
+     ending    ain         1.9    3.0    5.9
+     ending    aiin        1.9    4.0    4.7
+     ending    ey          0.0    4.3    6.2
+     has a gallows (k t p f)        66.0   30.2   41.8
+     starts ch or sh                 0.0   16.6   26.9
+     starts d                       17.0   15.2    7.1
+
+  T7, hands 2 and 3, 77 pages: word types with 5-60 occurrences; pages found / pages expected at random (median, 25 %, 75 %), share of types that also stand as a label, median count
+     core with a gallows             289 types   0.93 (0.84, 1.03)   labels 17%   count 10
+     the rest                         88 types   0.95 (0.87, 1.03)   labels 16%   count 9
+     begins ch or sh, no gallows      56 types   0.90 (0.83, 0.97)   labels 7%   count 16
+  T4: cosine of contexts, same ending / nothing shared; real, then mean and sd of 30 page shuffles
+                                                   left                 right        left, same start       right, same start   types
+     Voynich B                       1.10 (1.01 ± 0.02)    1.40 (1.00 ± 0.02)      0.84 (0.88 ± 0.07)      1.20 (0.94 ± 0.08)   382
+       shuffled B + plant 0.1                      1.05                  1.00                    0.98                    0.92   382
+       shuffled B + plant 0.3                      1.09                  1.02                    0.96                    0.99   382
+     Voynich A                       1.22 (1.08 ± 0.02)    1.33 (1.08 ± 0.03)      0.96 (0.95 ± 0.13)      0.88 (0.98 ± 0.11)   253
+       shuffled A + plant 0.1                      1.09                  1.08                    0.87                    0.83   253
+       shuffled A + plant 0.3                      1.20                  1.10                    0.97                    0.88   253
+
+  T4b: what the ending says about a neighbour, in thousandths of a bit: real (permuted mean ± sd)
+                                      prev ending   prev ending | start    prev ending | stem      two places apart     prev core | start   next start (seam)
+     Voynich B                        87 (17 ± 1)         290 (161 ± 2)         312 (190 ± 2)         204 (180 ± 3)         170 (116 ± 2)        323 (18 ± 1)
+       shuffled B                     15 (17 ± 1)         166 (166 ± 3)         195 (196 ± 2)         174 (177 ± 3)         120 (118 ± 2)         17 (18 ± 1)
+       shuffled B + plant 0.1         18 (17 ± 1)         168 (167 ± 3)         197 (197 ± 2)         177 (178 ± 3)         133 (117 ± 2)         19 (18 ± 1)
+       shuffled B + plant 0.3         25 (17 ± 1)         177 (169 ± 2)         208 (199 ± 3)         176 (178 ± 3)         162 (118 ± 2)         19 (18 ± 1)
+     Voynich A                        66 (33 ± 2)         298 (251 ± 4)         342 (299 ± 4)         298 (289 ± 4)         253 (224 ± 4)        181 (37 ± 2)
+       shuffled A                     26 (33 ± 2)         250 (256 ± 4)         304 (303 ± 4)         277 (287 ± 5)         234 (228 ± 3)         40 (37 ± 2)
+       shuffled A + plant 0.1         30 (33 ± 3)         257 (259 ± 3)         316 (310 ± 4)         280 (291 ± 4)         252 (231 ± 3)         35 (36 ± 2)
+       shuffled A + plant 0.3         39 (32 ± 2)         266 (261 ± 4)         320 (309 ± 4)         281 (285 ± 5)         283 (229 ± 3)         40 (37 ± 2)
+
+  T5: d-words per 100 words of paragraph text, 189 pages in fifths by the cho/che switch (share of che, counted without d-words)
+     fifth           switch  pages A/B   words    free   X-od…   X-ed…  free+att  free 1st  other X-d…
+     1            0.00-0.24       37/0    3304   13.74    1.18    0.06     14.98      1.03        0.64
+     2            0.24-0.46       38/0    4261   10.65    3.03    0.02     13.71      0.99        0.56
+     3            0.46-0.71       27/8    6685    8.92    3.22    2.39     14.53      0.99        1.47
+     4            0.71-0.88       4/34   13057    6.62    2.20   11.00     19.81      0.58        2.88
+     5            0.88-1.00       2/36   14049    5.48    1.16   17.23     23.87      0.75        1.99
+     lang A            0.31      108/0   12780   10.99    2.79    0.16     13.94      1.01        0.56
+     lang B            0.86       0/78   28229    6.01    1.66   14.16     21.83      0.67        2.56
+     hand 1            0.31      106/0   11829   11.26    2.92    0.13     14.30      1.06        0.55
+     hand 2            0.89       0/44   12957    7.00    1.03   17.06     25.08      0.63        3.03
+     hand 3            0.81       2/26   14546    5.05    1.78   10.81     17.63      0.67        1.95
+     hand 4            0.67        0/0     347   10.95    2.31    0.58     13.83      1.73        0.86
+     hand 5            0.88        0/7    1093    8.42    6.31   13.36     28.09      0.73        3.84
+     free + attached, last fifth / first fifth: 1.59; if every page had the same total (500 simulations): 0.93-1.08
+     correlation with the switch across pages (ranks): free                          -0.51
+     correlation with the switch across pages (ranks): attached                      +0.81
+     correlation with the switch across pages (ranks): free + attached               +0.45
+     correlation with the switch across pages (ranks): free + attached + free first  +0.44
+     free against attached across pages inside a fifth (mean rank correlation): +0.01; pages permuted: -0.00 ± 0.08; a spilling layer needs a clearly negative number
+     word before a free d-word ends in o or e: 0.249 of 3160; page shuffle 0.093 ± 0.004
+     language A: words ending in o or e are followed by a free d-word in 0.234 (1136 places), other words in 0.112
+     language B: words ending in o or e are followed by a free d-word in 0.250 (2026 places), other words in 0.050
+
+  T6: (paragraph, word) pairs where the word stands on two or more lines of the paragraph and in no neighbouring paragraph of the page; in brackets paragraphs with such a word; controls: mean ± sd of 60 runs
+     recipes, base forms                 461 (172 of 292 paragraphs, 1164 lines)
+        words shuffled                   473.4 ± 19.1   z -0.7   higher in 44 of 60
+        lines shuffled                   470.2 ± 18.3   z -0.5   higher in 42 of 60
+        borders rotated                  464.1 ± 20.0   z -0.2   higher in 29 of 60
+        order shuffled                   479.2 ± 22.9   z -0.8   higher in 48 of 60
+       lines shuffled + plant in 10%     516 (193 of 292 paragraphs, 1164 lines)
+        words shuffled                   478.3 ± 16.1   z +2.3   higher in 1 of 60
+        lines shuffled                   473.9 ± 18.0   z +2.3   higher in 0 of 60
+        borders rotated                  509.0 ± 16.3   z +0.4   higher in 20 of 60
+        order shuffled                   490.2 ± 21.5   z +1.2   higher in 7 of 60
+       lines shuffled + plant in 25%     547 (210 of 292 paragraphs, 1164 lines)
+        words shuffled                   480.9 ± 17.0   z +3.9   higher in 0 of 60
+        lines shuffled                   476.5 ± 17.7   z +4.0   higher in 0 of 60
+        borders rotated                  527.5 ± 16.6   z +1.2   higher in 11 of 60
+        order shuffled                   521.5 ± 21.8   z +1.2   higher in 7 of 60
+       lines shuffled + plant in 50%     603 (227 of 292 paragraphs, 1164 lines)
+        words shuffled                   484.6 ± 15.6   z +7.6   higher in 0 of 60
+        lines shuffled                   481.3 ± 17.5   z +7.0   higher in 0 of 60
+        borders rotated                  554.4 ± 17.8   z +2.7   higher in 0 of 60
+        order shuffled                   582.2 ± 21.5   z +1.0   higher in 10 of 60
+     recipes, raw words                  597 (194 of 292 paragraphs, 1164 lines)
+        words shuffled                   556.9 ± 22.1   z +1.8   higher in 4 of 60
+        lines shuffled                   550.9 ± 18.7   z +2.5   higher in 0 of 60
+        borders rotated                  563.5 ± 18.6   z +1.8   higher in 3 of 60
+        order shuffled                   626.4 ± 22.0   z -1.3   higher in 54 of 60
+  class_search:                       train MI  held-out gain   (bits/word; K=20, word types seen 3 times and more)
+  Voynich B                              0.727          0.249
+  Voynich B interior                     0.759          0.241
+  Voynich A                              0.822          0.043
+  Voynich A interior                     0.923          0.027
+  hidden_class: dependence two words apart under the best split into 12 classes, held out, above the shuffled line (mbit): total = same class + different classes
+  Voynich hand 1                                       2.8 =     2.5 +     0.3
+  Voynich hand 2                                       6.6 =    26.1 +   -19.5
+  Voynich hand 3                                       6.0 =    20.6 +   -14.6
+  stable_classes: blocks of 150 words; quiet = eigenvalue inside the band of the shuffled stream
+                                               blocks  quiet  of   swing of the 5 quietest and 3 loudest directions (x shuffled)
+  Voynich B endings                               160      7  15   1.43 1.62 1.49 1.85 1.87  …  4.5 5.3 8.3
+  Voynich B prefixes                              160      2   6   1.59 2.08 2.62 3.22 3.55  …  3.2 3.5 5.9
+  Voynich A endings                                87      7  14   1.48 1.80 1.71 1.70 1.74  …  3.2 6.4 7.9
+  Voynich A prefixes                               87      2   6   1.70 2.45 2.29 2.50 3.25  …  2.5 3.2 3.3

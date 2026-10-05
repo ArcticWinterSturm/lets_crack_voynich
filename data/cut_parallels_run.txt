@@ -1,0 +1,63 @@
+passages at or above a weight: text / the same text with the words shuffled inside every page
+  form        words          18          20          22          24          26          28          30
+  written     34863   332 / 253   213 / 133   127 /  59    73 /  23    33 /   7    14 /   1    10 /   1
+  clean       34390   313 / 248   192 / 139   110 /  66    67 /  32    35 /  16    16 /  10     8 /   4
+  careful     40656   329 / 213   206 / 119   107 /  57    52 /  27    27 /  11    14 /   3     8 /   1
+  loose       42401   310 / 189   190 /  97   102 /  45    60 /  19    31 /  10    13 /   3     4 /   1
+
+the matched words of the passages at or above 24: pairs, the same to the letter, the longest run of the same words (text; shuffled pages)
+  written     319 pairs,  53% the same, longest run 3;     102 pairs,  50% the same, longest run 2
+  clean       298 pairs,  54% the same, longest run 3;     139 pairs,  55% the same, longest run 2
+  careful     242 pairs,  63% the same, longest run 4;     117 pairs,  59% the same, longest run 3
+  loose       265 pairs,  65% the same, longest run 4;      83 pairs,  64% the same, longest run 3
+
+glued here, apart there (text as written): cases where one member has XY and the other X Y
+  weight at least   passages  anywhere    paired at random  in place  a passage   shuffled pages:  passages  anywhere  in place  a passage
+  18                     332         1          0.5 ± 0.7          0      0.000                         253         0         0      0.000
+  22                     127         0          0.1 ± 0.4          0      0.000                          59         0         0      0.000
+  26                      33         0          0.0 ± 0.2          0      0.000                           7         0         0      0.000
+  30                      10         0          0.0 ± 0.0          0      0.000                           1         0         0      0.000
+
+  pairs of a piece and a word that come back in the aligned words: glued at both places / apart at both / mixed (expected mixed if every place were glued by the toss of one coin)
+  18                  131 /  39 /  0   (60.1; share glued 77%)      shuffled pages: 98 / 23 / 0
+  22                   61 /  23 /  0   (33.4; share glued 73%)      shuffled pages: 24 / 13 / 0
+  26                   22 /  11 /  0   (14.7; share glued 67%)      shuffled pages: 3 / 2 / 0
+  30                   10 /   2 /  0   (3.3; share glued 83%)      shuffled pages: 1 / 0 / 0
+
+  planted: 131 glued words cut in the second member of 129 passages; the search on that text finds 250 passages at or above 18 and the count gives back 0 cases in place (0% of the planted), 1 anywhere
+
+  the cases in place, heaviest passages first (1 in all; weight, the glued word and its locus, the two words and their locus)
+     15.2  ykaiin        f58v.11    y kaiin         f23r.3       y kaiin daiin g qokoldy okaiir  |  y ykaiin dory okaiir
+
+is gluing the toss of a coin? pair types (piece, word) seen 5 times and more, glued or apart
+  text                               types  places  glued  spread          coin  one way          coin  spread by the next glyph          coin
+  manuscript B careful                 268    3605    62%    2.05   1.02 ± 0.11      25%   0.20 ± 0.02                      1.08   1.00 ± 0.10
+  manuscript B loose                   294    3999    69%    2.35   0.99 ± 0.12      30%   0.24 ± 0.02                      1.07   1.00 ± 0.12
+  manuscript A careful                  78     673    41%    0.90   1.00 ± 0.24      30%   0.31 ± 0.05                      0.33   0.99 ± 0.22
+  manuscript A loose                    91     855    53%    1.98   1.00 ± 0.26      38%   0.33 ± 0.06                      0.35   1.02 ± 0.30
+  latin platearius GO                  145    1441    76%    1.67   1.01 ± 0.15      32%   0.31 ± 0.03                      0.97   0.98 ± 0.15
+  latin platearius GH                  150    1456    62%    3.25   1.02 ± 0.12      21%   0.14 ± 0.02                      0.64   1.00 ± 0.15
+  latin platearius WL                  180    2249    40%   12.86   1.00 ± 0.11      97%   0.21 ± 0.03                     16.46   1.01 ± 0.35
+  italianmed crescenzi GO              278    3037    52%    1.53   1.01 ± 0.09      24%   0.21 ± 0.02                      0.70   0.99 ± 0.10
+  italianmed crescenzi GH              271    3009    51%    3.91   1.00 ± 0.08      28%   0.13 ± 0.02                      0.69   1.01 ± 0.11
+  italianmed crescenzi WL              206    6904    83%   32.48   0.99 ± 0.13      93%   0.31 ± 0.03                     21.40   1.01 ± 0.24
+  me lanfrank GO                       271    3509    46%    2.90   1.01 ± 0.10      21%   0.16 ± 0.02                      1.39   0.99 ± 0.10
+  me lanfrank GH                       275    3631    47%    5.62   0.99 ± 0.11      33%   0.16 ± 0.02                      1.45   1.00 ± 0.10
+  me lanfrank WL                       243    4119    34%   18.16   1.01 ± 0.11      97%   0.29 ± 0.03                     34.46   1.02 ± 0.26
+  enhg hortus GO                       224    2714    58%    1.98   1.01 ± 0.12      26%   0.22 ± 0.02                      0.89   1.00 ± 0.11
+  enhg hortus GH                       238    2759    62%    3.06   1.01 ± 0.11      29%   0.17 ± 0.02                      0.67   1.02 ± 0.10
+  enhg hortus WL                       221    2867     9%    5.63   0.99 ± 0.28      89%   0.60 ± 0.03                      5.99   1.01 ± 0.35
+  oldczech bible GO                    140    1492    66%    2.28   1.00 ± 0.13      31%   0.25 ± 0.03                      1.03   1.00 ± 0.15
+  oldczech bible GH                    144    1652    54%    4.36   1.00 ± 0.12      21%   0.09 ± 0.02                      1.75   0.99 ± 0.14
+  oldczech bible WL                    189    3148    64%   14.44   1.00 ± 0.11      95%   0.17 ± 0.02                     12.42   1.04 ± 0.22
+  hungarian muncheni GO                139    1389    65%    2.73   1.01 ± 0.13      17%   0.10 ± 0.03                      1.33   1.00 ± 0.13
+  hungarian muncheni GH                146    1464    54%    4.08   1.01 ± 0.12      25%   0.05 ± 0.02                      2.04   0.99 ± 0.14
+  hungarian muncheni WL                180    2209    48%    9.32   0.99 ± 0.12      75%   0.24 ± 0.03                      4.47   0.99 ± 0.18
+  hebrew rashi GO                       62     477    81%    0.81   1.00 ± 0.26      49%   0.50 ± 0.06                      0.11   0.97 ± 0.25
+  hebrew rashi GH                       61     485    60%    2.14   1.00 ± 0.18      33%   0.16 ± 0.05                      0.12   1.01 ± 0.24
+  hebrew rashi WL                      471    7944    95%    9.10   0.99 ± 0.15      91%   0.68 ± 0.02                      4.45   1.00 ± 0.19
+  arabic razi GO                        95     771    83%    1.25   0.99 ± 0.18      47%   0.44 ± 0.05                      0.86   0.99 ± 0.18
+  arabic razi GH                        86     759    79%    1.71   0.99 ± 0.18      31%   0.35 ± 0.05                      0.33   0.99 ± 0.17
+  arabic razi WL                        99    1023    27%   10.09   1.00 ± 0.16      93%   0.25 ± 0.04                     13.78   1.00 ± 0.40
+
+  manuscript B careful: the commonest pair types, glued / apart: l+chedy 115/11, r+aiin 59/18, or+aiin 25/49, ol+chedy 45/25, ol+keedy 47/8, ol+aiin 41/12, ol+shedy 24/29, l+kaiin 48/4, l+chey 47/2, l+shedy 41/5, l+keedy 37/8, l+keey 38/7, ol+keey 40/4, ol+kain 37/5, ched+aiin 40/0, ol+kaiin 29/10, l+ol 35/2, ar+aiin 9/27, l+kain 34/2, l+or 34/1, ol+or 27/8, ol+kedy 29/6, s+aiin 0/35, ol+chey 26/8, l+kar 31/1, r+ain 21/11, l+kedy 27/3, che+cthy 29/0, qod+aiin 29/0, or+ain 15/12

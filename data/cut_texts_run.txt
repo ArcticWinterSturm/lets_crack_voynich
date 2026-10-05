@@ -1,0 +1,143 @@
+the manuscript, text of paragraphs, free variants merged
+  form       language   words  different  cut words   share of the words by shape class:      K      C      X      D      P  other
+  written           B   23084       3729          0                                       39.0%  22.3%   4.2%   5.5%  11.4%  17.6%
+  clean             B   22873       3434          0                                       37.8%  23.2%   4.0%   5.4%  12.0%  17.6%
+  careful           B   27485       2146       4478                                       35.5%  23.0%   3.3%   6.4%  26.5%   5.3%
+  loose             B   28621       1663       5748                                       36.6%  21.8%   3.2%   8.1%  25.2%   5.0%
+  written           A   11231       2578          0                                       29.8%  29.6%   9.0%  10.8%   9.0%  11.8%
+  clean             A   10985       2299          0                                       28.8%  30.6%   8.9%  11.0%   9.6%  11.1%
+  careful           A   12553       1531       1494                                       26.4%  29.4%   7.8%  13.2%  16.6%   6.6%
+  loose             A   13104       1260       2119                                       28.4%  25.4%   7.4%  13.6%  19.1%   6.2%
+
+the commonest words of every shape class, language B: form, class, share of the words, words
+  written   K       39.0%  qokain 644, okain 502, qokeedy 383, qokedy 362, qokeey 294, okedy 249, okar 224, qokal 223, okeey 217, qokar 203, okal 198, okeedy 192, qoky 169, kain 142
+  written   C       22.3%  chedy 913, chey 448, cheey 232, chdy 168, cheol 162, chol 156, cheedy 135, cheky 92, cheody 81, chedain 72, chody 70, chy 65, cheo 64, char 62
+  written   X        4.2%  chckhy 259, checkhy 126, chckhey 45, chckhedy 24, chckhdy 22, checkhey 16, ckhedy 15, ckhy 14, chockhy 14, ckhey 13, chckhhy 12, ckhdy 11, ockhy 11, cheockhy 11
+  written   D        5.5%  dain 425, dar 184, sain 142, dal 128, dy 113, sar 51, sol 45, dol 43, dam 37, sor 28, sal 27, dor 21, dl 14, sy 8
+  written   P       11.4%  ain 502, ol 423, ar 265, or 259, al 185, y 164, l 136, qol 136, s 102, r 83, o 78, am 54, ody 28, qoeedy 19
+  written   other   17.6%  lchedy 155, lkain 87, rain 81, air 71, olkain 65, lchey 63, olchedy 57, dair 52, oly 46, odain 45, olain 45, olkeedy 45, lkeedy 43, lkeey 40
+  careful   K       35.5%  qokain 646, okain 508, qokeedy 383, qokedy 362, kain 355, qokeey 295, okedy 256, okar 253, qokal 245, okal 241, okeey 226, qokar 209, okeedy 198, keedy 193
+  careful   C       23.0%  chedy 1344, chey 676, cheey 310, ched 273, chdy 260, cheol 232, chol 224, cheo 186, cheedy 180, chy 163, cho 115, cheky 102, chd 101, cheody 99
+  careful   X        3.3%  chckhy 268, checkhy 87, ckhy 77, chckhey 45, chckhedy 25, chckhdy 23, checkhey 18, ckhedy 17, ckhey 16, ockhy 13, ckhdy 12, qockhey 11, checkhedy 9, cphedy 9
+  careful   D        6.4%  dain 509, dy 302, dar 257, dal 210, sain 147, dol 68, sar 65, dam 50, sal 34, sol 32, dor 25, dl 21, sor 15, sy 8
+  careful   P       26.5%  ol 1416, l 1236, ain 1088, ar 658, or 594, al 562, r 390, qol 221, y 215, s 207, am 179, o 170, ody 70, d 49
+  careful   other    5.3%  air 115, dair 73, odain 58, oin 57, oly 56, qod 52, od 42, qo 31, sair 25, om 24, aly 23, daly 18, ary 17, ory 16
+  loose     K       36.6%  qokain 652, okain 546, qokeedy 383, kain 378, qokedy 363, qokeey 296, okar 275, okedy 270, ky 257, okal 257, qokal 249, okeey 240, qokar 209, okeedy 204
+  loose     C       21.8%  chedy 1362, che 789, chey 664, cheey 315, chdy 261, cheol 237, chol 231, chy 182, cheedy 179, cheo 121, chee 114, cheody 101, cho 100, chor 84
+  loose     X        3.2%  chckhy 270, ckhy 150, chckhey 45, ockhy 39, ckhey 35, chckhedy 25, chckhdy 24, ckhedy 23, ckhdy 17, ockhey 12, ockhedy 11, qockhey 11, cphy 10, cphedy 9
+  loose     D        8.1%  dain 792, dar 365, dal 296, dy 255, sain 160, dol 83, dam 79, sar 63, dor 47, sal 46, sol 41, dl 27, deey 15, sor 14
+  loose     P       25.2%  ol 1382, l 1180, ain 879, or 549, ar 538, al 464, ch 353, r 349, o 256, qol 228, y 177, s 161, am 158, ody 66
+  loose     other    5.0%  air 126, dair 104, qo 97, oin 59, oly 56, om 33, qe 30, sair 26, daly 26, aly 25, os 22, ary 19, ory 15, soin 15
+
+lines before and after the cut (as transcribed, nothing merged)
+  f34v.6
+    written   pchedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain
+    clean     chedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain
+    careful   ched ar shear qokchdy qokees cheol y pchdaiin chedy l r ar ched ain
+    loose     che dar shear qokchdy qokees cheol ypch daiin chedy l r ar che dain
+  f50r.4
+    written   tchdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols
+    clean     chdy qokas chedy qokchdy qokaiin or ar alol keodaiin ols
+    careful   chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s
+    loose     chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s
+  f58v.20
+    written   tolain ar ykeain qokeey otal chol okal ar chhty chkalarol
+    clean     olain ar ykeain qokeey otal chol okal ar chkalarol
+    careful   ol ain ar ykeain qokeey otal chol okal ar chkal ar ol
+    loose     ol ain ar ykeain qokeey otal chol okal ar chkalarol
+  f3r.3
+    written   ochor qocheor chol daiin cthy
+    clean     ochor qocheor chol daiin cthy
+    careful   ochor qocheor chol daiin cthy
+    loose     ochor qocheor chol daiin cthy
+  f15v.11
+    written   sol oiin cheor chol daiin cthy
+    clean     ol oiin cheor chol daiin cthy
+    careful   ol oiin cheor chol daiin cthy
+    loose     ol oiin cheor chol daiin cthy
+  f75r.13
+    written   pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy
+    clean     chedy keedy qokedy qokedy qokedy qokedy qokain olshedy
+    careful   chedy keedy qokedy qokedy qokedy qokedy qokain ol shedy
+    loose     chedy keedy qokedy qokedy qokedy qokedy qokain ol shedy
+  f80r.13
+    written   tchedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam
+    clean     chedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam
+    careful   chedy qotair cheol qokal qokal cheety qokaiin qokar qokain chedy qokam
+    loose     chedy qotair cheol qokal qokal chee ty qokaiin qokar qokain chedy qokam
+  f84v.8
+    written   qokedy okedy qokeedy okeedy shedy qoky
+    clean     qokedy okedy qokeedy okeedy shedy qoky
+    careful   qokedy okedy qokeedy okeedy shedy qoky
+    loose     qokedy okedy qokeedy okeedy shedy qoky
+  f106r.30
+    written   ycheeo lkaiin cho ror sheo l kain shor sar aiiry sheo al kairam
+    clean     cheeo lkaiin cho ror sheo l kain shor sar aiiry sheo al kairam
+    careful   cheeo l kaiin cho r or sheo l kain shor sar aiiry sheo al kair am
+    loose     cheeo l kaiin cho r or sheo l kain shor sar aiiry sheo al kair am
+  f107r.9
+    written   okaiin sheey tcheol kain okeey chedy okeedy chdykchedy chey kain an
+    clean     okaiin sheey tcheol kain okeey chedy okeedy chdykchedy chey kain an
+    careful   okaiin sheey tcheol kain okeey chedy okeedy chdy kchedy chey kain an
+    loose     okaiin sheey tcheol kain okeey chedy okeedy chd ykchedy chey kain an
+  f111v.39
+    written   dsheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy
+    clean     sheey qokal chedy chcthy qokain chedy lkeey shey qokain chedy lchdy
+    careful   sheey qokal chedy chcthy qokain chedy l keey shey qokain chedy l chdy
+    loose     sheey qokal chedy chcthy qokain chedy l keey shey qokain chedy l chdy
+  f113r.38
+    written   daiin sheor qoteey daiin okchedy sheos aiin
+    clean     daiin sheor qoteey daiin okchedy sheos aiin
+    careful   daiin sheor qoteey daiin okchedy sheos aiin
+    loose     daiin sheor qoteey daiin okchedy sheos aiin
+
+languages: short words (at most 3 letters, at least 0.1% of the words) glued to the next word with the shares of the front pieces of the manuscript, scaled to 18% glued written words
+  shares of the manuscript by rank (hands 2 and 3, careful cut): 88% 64% 77% 80% 30% 35% 26% 23% 0% 45% 0% 26% 27% 2% 7% 25% 97% 3% 10% 37% 16% 18% 59% 2%
+
+  latin_platearius_practica: 24000 words, 5259 different; 28 short words glued: et 90%, in 90%, ex 90%, vel 90%, hec 90%, die 90%, de 75%, sic 62%, est 58%, cum 49%, a 45%, ut 43%
+    glued: 20374 written words, 6652 different, 17.8% of them glued; pieces taken by the careful rule: 18
+    careful  of 3626 glued words: right 77.7%, wrong place 0.0%, missed 22.3%; whole words cut beside 305 of 16748 (1.8%); 23498 words after, 5345 different
+    loose    of 3626 glued words: right 80.1%, wrong place 0.0%, missed 19.9%; whole words cut beside 796 of 16748 (4.8%); 24074 words after, 5276 different
+    not glued, cut loosely: 4.2% of the words cut in two (every cut is a cut beside): et+iam 179, a+qua 139, de+tur 102, de+inde 49, a+lia 32, a+ut 32, si+ne 31, a+eris 24, sic+citate 22, i+i 20
+
+  italianmed_crescenzi_libro_sesto_orti_erbe_vol: 24000 words, 3972 different; 52 short words glued: sua 85%, poi 85%, gli 83%, due 80%, e 78%, di 70%, la 68%, tre 68%, dia 63%, si 57%, ed 52%, dee 42%
+    glued: 20337 written words, 5139 different, 18.0% of them glued; pieces taken by the careful rule: 28
+    careful  of 3663 glued words: right 80.4%, wrong place 0.4%, missed 19.3%; whole words cut beside 346 of 16674 (2.1%); 23640 words after, 3990 different
+    loose    of 3663 glued words: right 81.6%, wrong place 1.0%, missed 17.3%; whole words cut beside 4008 of 16674 (24.0%); 27373 words after, 3873 different
+    not glued, cut loosely: 25.5% of the words cut in two (every cut is a cut beside): s+i 860, l+a 584, d+i 488, i+l 414, i+n 319, l+e 261, d+ella 199, s+e 188, s+ua 150, a+l 127
+
+  me_lanfrank_science_of_cirurgie: 24000 words, 2913 different; 58 short words glued: i 84%, no 84%, her 82%, hem 79%, þe 76%, is 69%, þat 66%, fro 66%, mai 62%, of 56%, cap 51%, bi 51%
+    glued: 20356 written words, 4183 different, 17.9% of them glued; pieces taken by the careful rule: 43
+    careful  of 3644 glued words: right 86.3%, wrong place 0.1%, missed 13.7%; whole words cut beside 180 of 16712 (1.1%); 23682 words after, 2971 different
+    loose    of 3644 glued words: right 86.5%, wrong place 0.4%, missed 13.1%; whole words cut beside 889 of 16712 (5.3%); 24411 words after, 2944 different
+    not glued, cut loosely: 6.3% of the words cut in two (every cut is a cut beside): i+s 649, a+s 198, þe+se 62, al+so 46, to+fore 41, i+j 34, in+to 34, a+wey 31, i+ij 30, no+on 29
+
+  enhg_hortus_sanitatis_johann_wonnecke_von_cube: 24000 words, 3352 different; 51 short words glued: vnd 90%, in 90%, gut 90%, uel 90%, ſie 90%, mag 90%, der 87%, eſt 87%, ſyn 81%, die 73%, als 67%, dan 54%
+    glued: 20338 written words, 4629 different, 18.0% of them glued; pieces taken by the careful rule: 37
+    careful  of 3662 glued words: right 63.8%, wrong place 0.0%, missed 36.2%; whole words cut beside 122 of 16676 (0.7%); 22797 words after, 3622 different
+    loose    of 3662 glued words: right 84.6%, wrong place 0.2%, missed 15.2%; whole words cut beside 265 of 16676 (1.6%); 23708 words after, 3406 different
+    not glued, cut loosely: 1.5% of the words cut in two (every cut is a cut beside): do+mit 59, do+von 43, an+der 43, vn+der 24, er+den 12, ir+er 12, do+ſelbeſt 8, vn+den 8, er+kalten 8, die+ſelbigen 8
+
+  oldczech_bible_kladrubska_pentateuch: 24000 words, 4524 different; 60 short words glued: a 90%, i 90%, se 90%, ale 90%, ja 90%, ziv 90%, jsu 90%, rka 90%, jsi 90%, dal 89%, gn 81%, pan 74%
+    glued: 20236 written words, 5978 different, 18.6% of them glued; pieces taken by the careful rule: 26
+    careful  of 3764 glued words: right 54.7%, wrong place 0.1%, missed 45.2%; whole words cut beside 449 of 16472 (2.7%); 22746 words after, 4935 different
+    loose    of 3764 glued words: right 74.5%, wrong place 0.2%, missed 25.3%; whole words cut beside 1948 of 16472 (11.8%); 24995 words after, 4517 different
+    not glued, cut loosely: 9.7% of the words cut in two (every cut is a cut beside): s+u 229, je+ho 216, ze+mi 123, je+mu 106, a+by 105, ze+me 82, z+a 65, me+ho 53, u+cinil 47, je+sto 45
+
+  hungarian_muncheni_kodex: 24000 words, 6117 different; 47 short words glued: eg 90%, ſe 90%, mu 90%, ag 87%, es 84%, ke 76%, o 73%, ig 68%, a 61%, aʒt 56%, cac 45%, te 43%
+    glued: 20370 written words, 7357 different, 17.8% of them glued; pieces taken by the careful rule: 29
+    careful  of 3630 glued words: right 67.2%, wrong place 0.1%, missed 32.7%; whole words cut beside 590 of 16740 (3.5%); 23403 words after, 6028 different
+    loose    of 3630 glued words: right 67.5%, wrong place 0.2%, missed 32.4%; whole words cut beside 1076 of 16740 (6.4%); 23901 words after, 5997 different
+    not glued, cut loosely: 6.2% of the words cut in two (every cut is a cut beside): ne+ki 145, ne+kic 83, tu+nectec 69, te+neked 54, mi+koꝛ 51, o+ket 40, fel+elue 38, tu+nektec 37, eg+be 31, o+nekic 30
+
+  hebrew_rashi_torah: 24000 words, 7340 different; 64 short words glued: על 90%, את 90%, לא 90%, של 90%, לו 90%, ה 90%, הוא 90%, שם 90%, כל 90%, היה 90%, אמר 90%, רבה 90%
+    glued: 20330 written words, 9276 different, 18.1% of them glued; pieces taken by the careful rule: 11
+    careful  of 3670 glued words: right 7.5%, wrong place 0.1%, missed 92.4%; whole words cut beside 119 of 16660 (0.7%); 20728 words after, 9018 different
+    loose    of 3670 glued words: right 30.4%, wrong place 6.0%, missed 63.5%; whole words cut beside 2994 of 16660 (18.0%); 24662 words after, 7688 different
+    not glued, cut loosely: 45.7% of the words cut in two (every cut is a cut beside): א+ת 260, ל+א 226, ל+ו 207, ה+וא 160, ל+שון 157, ב+ראשית 156, כ+ל 144, א+לא 130, ר+בה 124, ו+לא 117
+
+  arabic_razi_mansuri: 24000 words, 6782 different; 58 short words glued: في 90%, من 90%, الى 90%, على 90%, ان 90%, ما 90%, منه 90%, كان 90%, اذا 90%, وهو 90%, او 90%, حتى 90%
+    glued: 20306 written words, 8445 different, 18.2% of them glued; pieces taken by the careful rule: 17
+    careful  of 3694 glued words: right 44.1%, wrong place 0.1%, missed 55.8%; whole words cut beside 119 of 16612 (0.7%); 22058 words after, 7589 different
+    loose    of 3694 glued words: right 54.9%, wrong place 0.1%, missed 45.0%; whole words cut beside 283 of 16612 (1.7%); 22619 words after, 7333 different
+    not glued, cut loosely: 1.4% of the words cut in two (every cut is a cut beside): في+ما 80, في+من 35, الا+غذاء 27, الا+معاء 17, الا+على 17, من+هما 14, بين+هما 12, مع+تدل 12, في+كون 11, الا+بيض 8

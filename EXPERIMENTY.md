@@ -2504,6 +2504,31 @@ Test z páté recenze přes všechny jazykové skupiny: text zapsaný zkratkou, 
 
 **Soubory:** `scripts/core_gain.py`, FAKTA oddíl L
 
+### Drží „tvarosloví ano, skladba ne“ i po rozdělení slitých slov?
+Otázka RemoteFox: děláme srovnání s jazyky a gramatiku i na takhle normalizovaném textu? Pokusy o gramatiku běžely na slovech, jak jsou psaná. Všechny staré testy se zopakovaly na opatrně a volně rozděleném textu, vždy s psaným textem vedle. Kontrola se známou odpovědí: osm textů jazyků, kterým se krátká slova slila podle zvyku rukopisu a zase rozdělila se stejnou chybovostí, jakou má opatrný řez (85 % hranic správně).
+
+**Výsledek:** **verdikt se nemění. Slévání pořadí řeči neschová: jazyky si ho po stejném zacházení udrží, rukopis ho nemá.**
+
+| tisíciny bitu, pořadí tříd nad šev | jak je psán | po opatrném řezu | po volném řezu |
+|---|---|---|---|
+| rukopis, jazyk B | 58 | 93 | 112 |
+| rukopis, jen mezi celými psanými slovy | 58 | 49 | 50 |
+| osm jazyků, jak jsou psány | 334 až 759 | | |
+| osm jazyků, slité | 179 až 759 | | |
+| osm jazyků, slité a zase rozdělené | | 380 až 703 | |
+
+- **Pořadí:** co po řezu přibude, je celé uvnitř psaných slov (vazba kusu na slovo, od kterého byl odříznut). Mezi psanými slovy zůstává, co bylo.
+- **Staré testy P9 až P14** platí i po řezu, některé slaběji.
+- **Koncovka ani začátek** slovo do třídy neřadí (začátek vpravo 1,01 / 1,02 / 1,00; jazyky 1,24 až 1,94).
+- **Kusy:** po řezu jsou čtvrtina slov (26,5 % místo 11,4 %) a tvoří vlastní třídy. O dalším slově ale říkají polovinu toho co krátká slova nejslabšího jazyka (+0,093 proti +0,17 až +0,47 bitu) a řetězí se za sebou. Míra nerozliší pomocné slovo od kusu slova, který osamostatnil řez.
+- **Slévání je zvyk v psaní mezer, ne dlouhá slova** (test mince): táž dvojice kus + slovo se píše jednou dohromady a jindy zvlášť (`ol` + `shedy` 24 a 29, `or` + `aiin` 25 a 49). Jen jednou cestou se píše 25 % dvojic; u jazyků jen rozříznutých naším pravidlem 75 až 97 %. Jak často se slévá, řídí hlavně první znak druhého slova.
+- **Paralelní místa:** po řezu jich nepřibude. Případ „tady slité, tam zvlášť“ je v nich jediný, ale test na to nemá sílu.
+
+Meze: analogický řez u jazyků vrací jen 44 až 86 % hranic (hebrejština 8 %), proto vedle něj stojí podoba se zadanou chybovostí; slévají se jen přední kusy, rukopis lepí i zadní; třídy podle okolí jsou z velké části třídy švu. V původním `grammar_tests.py` je drobná chyba ve výpisu třídy bez jádra (verdikt nemění) a FAKTA P12 uvádí „asi 35 tisícin“, kde skript dává 54.
+
+**Soubory:** `scripts/cut_texts.py`, `cut_grammar_tests.py`, `cut_classes.py`, `cut_endings.py`, `cut_parallels.py` a jejich výpisy `data/cut_*_run.txt`; [dokument](docs/gramatika/po_rezu.md); FAKTA P44 až P49
+
+
 ## 15. Obrázky, rostliny, popisky
 
 ### Prohlídka kreseb lázní

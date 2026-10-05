@@ -307,3 +307,13 @@ Tři z navržených testů jsou spočítané (`scripts/grammar_tests.py`; čísl
 - **T6, slovo jednoho hesla v receptech** (řádek P14). Nepotvrdilo se: slov vázaných na odstavec je stejně jako v zamíchaném textu. Latinský herbář a lékařský spis je mají výrazně. Test by viděl, kdyby vlastní slovo měla čtvrtina odstavců a víc.
 
 Verdikt se nemění. Stopa slovního druhu v jádrech popisků se po kontrole délky slova rozplynula; koncovka slovo do třídy neřadí; odstavec receptů se nechová jako heslo o jedné věci.
+
+### Po rozdělení slitých slov (5. 10. 2026)
+
+Všechno výš počítá se slovy, jak jsou psaná. Na opatrně a volně rozděleném textu ([po řezu](po_rezu.md); FAKTA P44 až P49) se verdikt nemění: tvarosloví ano, skladba ne.
+
+- Testy P9 až P14 platí i po řezu, některé o něco slaběji.
+- Řádek z oddílu 1.1 „`l-`, `r-` … nerozhodnuto“ je rozhodnut: je to odříznutý kus. Slov mimo pět tříd je po řezu 5 % místo 18 %.
+- Třída P (kousky) je po řezu čtvrtina slov (26,5 % místo 11,4 %) a tvoří vlastní třídy podle okolí. Pomocná slova jazyka to nejsou: o dalším slově říkají polovinu toho co krátká slova nejslabšího jazyka a řetězí se.
+- Začátek slova slovo do třídy neřadí, stejně jako koncovka.
+- Pořadí tříd stoupne jen uvnitř psaných slov (kus → zbytek); mezi psanými slovy zůstává, co bylo.
