@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 večer (19:30): nic neběží. Co z dnešní práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
+Stav k 5. 10. 2026 večer (19:25): nic neběží. Co z dnešní práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
 
 Hotové věci jsou hned níž.
 
