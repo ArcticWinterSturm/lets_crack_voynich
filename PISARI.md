@@ -1,6 +1,6 @@
 # Písaři
 
-Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (2020) a přepis ZL3b má u každé stránky číslo ruky. Tahle stránka říká, kdo co napsal, co mají ruce společné, čím se liší a co jsme na nich měřili. Čísla jsou ve `docs/FAKTA.md` (řádky H11, H12, B3, B4, D8, F18, A18 až A20) a v `docs/log.md`; všechny míry po rukách ve čtyřech podobách textu jsou v `docs/system/tabulky.md`.
+Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (2020) a přepis ZL3b má u každé stránky číslo ruky. Tahle stránka říká, kdo co napsal, co mají ruce společné, čím se liší a co jsme na nich měřili. Čísla jsou ve `docs/FAKTA.md` (řádky H11, H12, B3, B4, D8, F18, A18 až A20, A33 až A35) a v `docs/log.md`; všechny míry po rukách ve čtyřech podobách textu jsou v `docs/system/tabulky.md`.
 
 ## Kdo co napsal
 
@@ -24,8 +24,8 @@ Základ písma. U každé ruky zvlášť platí:
 
 - `q` stojí na začátku slova (98–100 %), `n` na konci (97,5–100 %),
 - dva vysoké znaky v jednom slově skoro nejsou (0,7–2,5 % slov),
-- [první slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) `y`, `s` nebo `d` (36–52 % řádků; uvnitř řádku 6–22 %); v celém rukopisu jde znak sejmout tak, že zbyde běžné slovo, u 24,1 % prvních slov řádku a u 45,5 % prvních slov odstavce (FAKTA A21; po rukách neměřeno),
-- na konci řádku stojí `-am`,
+- [první slovo řádku má písmeno navíc](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) `y`, `s` nebo `d` (36–52 % řádků; uvnitř řádku 6–22 %); v celém rukopisu jde znak sejmout tak, že zbyde běžné slovo, u 24,1 % prvních slov řádku a u 45,5 % prvních slov odstavce (FAKTA A21; po rukách neměřeno). Stejně jako první slovo řádku začíná i první slovo za kresbou, která řádek přeruší: na `d`, `y`, `s` v 51,9 / 45,3 / 47,8 % u rukou 1 / 2 / 3, slovo uvnitř týchž řádků ve 28,9 / 22,4 / 20,2 % (ruka 3 má jen 23 takových slov; A35),
+- na konci řádku stojí slova na `-am`, a slova na `-ol` a `-or` se konci řádku vyhýbají: je jich tam 0,33 / 0,74 / 0,43krát tolik co uvnitř řádku, kdežto slov na `-al`, `-ar`, `-am` 3,10 / 1,30 / 1,50krát tolik (A33). Jestli se na konci řádku znak mění, nebo tam stojí jiná slova, z počtů poznat nejde ([konec řádku](docs/pozorovani/konec_radku_m.md)),
 - [slovo má stejné přihrádky začátek, jádro, koncovka](EXPERIMENTY.md#ma-slovo-stavbu-predpona-jadro-koncovka).
 
 A taky hlavní vlastnosti textu: u všech tří velkých rukou [předchozí slovo nenapovídá další](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (zisk 0,002–0,003 bitu), [častá slova se shlukují](EXPERIMENTY.md#shlukuji-se-casta-slova) (1,40–1,70), dvě třetiny různých slov jsou psané jen jednou (67 / 65 / 66 %; po rozdělení slitých slov 60 / 60 / 63 %).
@@ -51,6 +51,10 @@ Ruce se dělí na dvě skupiny. **Ruce 2 a 3** mají silný šev, málo koncovek
 
 Ruka 3 píše obě podoby textu, A i B, a v obou má svůj šev a své `-am`. [Styl tedy jde za rukou, ne za „jazykem“ A nebo B.](docs/clanky/NAMETY.md#7-styl-jde-za-rukou-ne-za-jazykem)
 
+**Část rozdílu mezi rukama může dělat rozvržení stránky.** Ruka 1 píše hlavně stránky bylin, kde kresba přeruší 34 % řádků a na stránku vyjde 85 slov; farmacie má 10 % a 144, lázně 8 % a 323, recepty ruky 3 0 % a 465 (`docs/log.md`, záznam z 5. 10.). Za kresbou se začíná znovu jako na začátku řádku ([zápis](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), A35), takže text ruky 1 má na slovo víc začátků a konců psaní než text rukou 2 a 3. Míry citlivé na okraje řádku se proto mezi rukama liší už kvůli tomu. Kolik to dělá, změřeno není; do měření přibudou vzorky souvislého a přerušeného textu zvlášť.
+
+**Konec řádku u ruky 1.** Rodiny tvarů na `-r`, `-l`, `-m` u ní na konci řádku ubývá (232 proti 320 na tisíc slov), u rukou 2 a 3 ne. Dělá to složení: 83 % té rodiny jsou u ruky 1 slova na `-ol` a `-or`, která se konci řádku vyhýbají u všech rukou. Druh stránky, kresba ani délka řádku to nedělají (A33).
+
 ## Co z toho plyne
 
 **Písaři text sami tvořili, nebo měl každý vlastní předlohu.** Kdyby všichni opisovali jednu předlohu, šel by styl (síla švu, zkratka na konci řádku, obliba `aiin`) za předlohou. Jde za rukou.
@@ -74,8 +78,9 @@ Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, n
 - **Návaznost slov, koncovky a opakované řady po rukách** (`scripts/word_distance.py`, `scripts/ending_channel.py`, `scripts/repeats.py`, `scripts/order_beyond_seam.py`).
 - **Čtení očima po rukách:** [tři čtenáři dostali každý jednu ruku a zkusili sepsat gramatiku](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku): `docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`. Všichni tři došli k témuž: tvarosloví ano, skladba ne.
 - **[Slitá slova](EXPERIMENTY.md#ktere-vlastnosti-textu-byly-vec-slitych-slov) a [slova psaná jednou](EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky) po rukách** (`scripts/unglued.py`, `scripts/rare_words.py`, `scripts/metrics.py`): kolik která ruka slévá a co se u ní po rozdělení změní; `docs/pozorovani/odlity_korpus.md`, `docs/system/tabulky.md`.
+- **Konec řádku a začátek za kresbou po rukách** (`scripts/line_end_hand1.py`, `scripts/drawing_restart.py`, `scripts/ending_swap.py`): [konec řádku](docs/pozorovani/konec_radku_m.md), [koncovky a strany obliby](docs/pozorovani/koncovky_strany_obliby.md), FAKTA A33 až A35.
 - **[Písařské opravy v přepisu](EXPERIMENTY.md#pisarske-opravy-v-prepisu)** (log, „Písařské opravy v přepisu“): dvacet míst; bez srovnání s jinými rukopisy to nic nerozhoduje.
 
 Ruka 4 zvlášť: její čísla v tabulce jsou z odstavců (540 slov). Většinu textu ale píše do prstenců zodiaku, a ty se chovají jinak. Písmo a stavba slova jsou stejné, jenže [prstenec není řádek](EXPERIMENTY.md#ruka-4-je-prstenec-radek): na začátku nemá značku `y`/`s`/`d`, tři čtvrtiny prstenců začínají slovem na `o-` jako popisky, `qo-` skoro chybí a šev je slabý jako u ruky 1. Slovníkem leží mezi podobou A a B (`scripts/todo_debts.py`, FAKTA H13).
 
-Opravy na skenech jsou prohlédnuté v `docs/pozorovani/opravy.md`: je jich velmi málo a žádná nemění běžné slovo na jiné běžné. Otevřené je, jestli herbář ruky 2 nepsal někdo jiný než její lázně (počet čárek v `ain`/`aiin` a několik dalších zvyků se tam liší; FAKTA P29).
+Opravy na skenech jsou prohlédnuté v `docs/pozorovani/opravy.md`: je jich velmi málo a žádná nemění běžné slovo na jiné běžné. Otevřené je, jestli herbář ruky 2 nepsal někdo jiný než její lázně (počet čárek v `ain`/`aiin` a několik dalších zvyků se tam liší; FAKTA P29). Z 5. 10. k tomu přibyly dvě věci, které ty dvě části ruky 2 taky dělí: v lázních je `am` poslední slovo řádku 48krát z 50 a na `am` končí 6,0 % řádků, v herbáři a na rozkládacích listech 86krát ze 125 a 21,7 % (A34); a [výměna podobných koncovek mezi stranami obliby](docs/pozorovani/koncovky_strany_obliby.md) je u ruky 2 jen mezi lázněmi a herbářem, uvnitř oddílu zmizí.

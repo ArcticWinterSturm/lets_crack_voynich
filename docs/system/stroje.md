@@ -29,7 +29,7 @@ Tabulka má u každé míry rozsah pro jazyk B a pro jazyk A.
 - **Odkud je rozsah:** od nejnižší po nejvyšší hodnotu jazyka a jeho dvou půlek, na obě strany rozšířeno o jejich rozpětí, nejméně o 5 % hodnoty. Říká, jak moc se liší dva kusy téhož rukopisu.
 - **Co se počítá:** kolik z 36 měr má stroj v rozsahu B a které jsou mimo. Dvě míry rozsah nemají: počet slov a podíl slov známých z B.
 - **Co je v téhle škále „sedí“:** tři reference, stránka s výsledky je u každého korpusu uvádí nahoře. (1) Stejnorodý vzorek téhož textu, každá druhá stránka B: 36 z 36 proti rozsahům z tabulky, 30 až 35 proti rozsahu jen z ostatních stránek. (2) Jiná část rukopisu, půlka B proti rozsahu z druhé půlky: 21 až 28; půlky jdou za sebou a liší se rukou a oddílem. (3) Jazyk A proti rozsahu B: 17 až 24. Stroj s 25 měrami je tedy tak blízko jako jiná část rukopisu, ne jako vzorek téhož textu ([recenze](../pozorovani/recenze_2026-10-05_b.md) měřila referenci 2).
-- **Pořadí strojů:** podle počtu měr v rozsahu. Výsledky jsou ve [výsledcích strojů](vysledky_stroju.md) (822 běhů, 68 strojů a pět kontrol).
+- **Pořadí strojů:** podle počtu měr v rozsahu. Výsledky jsou ve [výsledcích strojů](vysledky_stroju.md) (822 běhů: 66 strojů, dvě podoby šifry Naibbe, návod pro písaře a čtyři kontroly; přehled strojů v `docs/hypotezy_agenti/mechanismus.md` má 74 řádků, sedm z nich se takhle neměřilo a jeden je tam dvakrát).
 
 ## Co o tom vědět
 

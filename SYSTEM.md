@@ -10,10 +10,10 @@ Dřív měl každý pokus vlastní čtení přepisu a vlastní čísla. Když se
 
 ## Čtyři boxy
 
-1. **[Korpusy](docs/system/korpusy.md).** Přepis se nemění. Všechna slova jsou v jedné tabulce (`data/corpus/tokens.tsv`) s polohou a s vrstvami úprav; korpus je seznam vrstev, které se zapnou. Teď jsou čtyři: jak je psán, očištěný, opatrně rozdělený, volně rozdělený.
+1. **[Korpusy](docs/system/korpusy.md).** Přepis se nemění. Všechna slova jsou v jedné tabulce (`data/corpus/tokens.tsv`) s polohou a s vrstvami úprav; korpus je seznam vrstev, které se zapnou. Teď jsou čtyři: jak je psán, očištěný, opatrně rozdělený, volně rozdělený. Jak řádky korpusu sedí na písmo, jde zkontrolovat očima v galerii: pod každým skenem je přepis listu a na 68 listech se ukáže po najetí myší na řádek písma (příklad [f76r](data/scans/f76r.jpg); [jak si rukopis prohlédnout](RUKOPIS.md#jak-si-rukopis-prohlednout)).
 2. **[Měření](docs/system/miry.md).** Jedna funkce vezme text (odstavce, řádky, slova) a vrátí 38 čísel: 21 faktů síta a 17 měr ze souhrnu strojů. Je jí jedno, jestli text napsal písař, nebo stroj.
 3. **[Tabulky](docs/system/tabulky.md).** Pro každý korpus jedna: každá míra na jazyce A a B, na jejich půlkách a na rukách 1 až 3. K tomu rozsah, do kterého se musí stroj vejít. Rozsah se bere z toho, jak se liší dvě půlky téhož textu, ne od oka.
-4. **[Stroje](docs/system/stroje.md).** Stroj napíše text, text projde stejnými vrstvami jako korpus, změří se stejnou sadou a porovná s tabulkou toho korpusu.
+4. **[Stroje](docs/system/stroje.md).** Stroj napíše text, text projde stejnými vrstvami jako korpus, změří se stejnou sadou a porovná s tabulkou toho korpusu. Prošlo tudy 66 strojů z [přehledu strojů](docs/hypotezy_agenti/mechanismus.md), dvě podoby šifry Naibbe, návod pro písaře a čtyři kontroly (822 běhů); přehled má strojů 74, z toho P4 je totéž co M7 A a sedm se touhle cestou neměřilo.
 
 ## Jak se to pouští
 
@@ -46,4 +46,6 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts uv run --
 
 - **Tabulka „co text žádá po zařízení“** z `docs/hypotezy_agenti/mechanismus.md` (kotouče, políčka tabulky, skutečné archy). Čte skutečné archy a složky, které stroj nemá; do sady měr se dostala jen její část (šev, vazba kusů, arch po blocích 300 slov).
 - **Jednorázové pokusy** v `EXPERIMENTY.md` zůstávají, jak byly, se svým čtením a svým výpisem. Jsou to záznamy; přepisovat je by mohlo tiše posunout stará čísla.
-- **Čtyři odvážnější vrstvy** (konec řádku, počet čárek, pravopis ruky, začátek slova podle předchozího konce) jsou popsané v [korpusech](docs/system/korpusy.md#co-jeste-neni-vrstva).
+- **Čtyři odvážnější vrstvy** (konec řádku, počet čárek, pravopis ruky, začátek slova podle předchozího konce) jsou popsané v [korpusech](docs/system/korpusy.md#co-jeste-neni-vrstva). Pro konec řádku má korpus od 5. 10. jen pomocnou vrstvu `ends`: poslední slovo na `-m` označí a nemění, protože z počtů nejde poznat, jestli tam `m` stojí místo `r` nebo `l` (`docs/FAKTA.md` A30, A31). Do čtyř korpusů měření nepatří.
+- **Vzorky souvislého a přerušeného textu zvlášť.** Za kresbou uprostřed řádku se začíná znovu jako na začátku řádku (A35). Stránky bylin mají kresbou přerušených 34 % řádků a 85 slov na stránku, recepty 0 % a 465, takže míry citlivé na okraje řádku se mezi oddíly liší už kvůli rozvržení stránky. Tabulky to zatím nerozlišují.
+- **Oprava jedné míry.** „Koncovka → další jádro“ se měří proti zamíchání, které nedrží první a poslední slovo řádku; čísla rukopisu jsou tím podhodnocená asi o 0,03 bitu a rozsah B je u té míry úzký (0,070 až 0,087). Našla to [třetí recenze](docs/pozorovani/recenze_2026-10-06.md); přepočet je v `TODO.md`.

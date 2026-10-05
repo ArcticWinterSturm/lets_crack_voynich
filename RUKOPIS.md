@@ -4,7 +4,7 @@ Pro čtenáře, kteří Voynichův rukopis neznají: co to je, odkud se vzal, ja
 
 ## Co to je
 
-Kniha psaná neznámým písmem, kterou nikdo nepřečetl. Leží v knihovně vzácných tisků a rukopisů Yaleovy univerzity (Beinecke Library) pod signaturou MS 408 a celá je naskenovaná a volně k prohlížení.
+Kniha psaná neznámým písmem, kterou nikdo nepřečetl. Leží v knihovně vzácných tisků a rukopisů Yaleovy univerzity (Beinecke Library) pod signaturou MS 408 a celá je naskenovaná a volně k prohlížení. Skeny máme i tady, s přepisem listu pod obrázkem: [jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout).
 
 - **Materiál:** pergamen, asi 23 × 16 cm, zhruba 240 stran. Část listů chybí (číslování jde do 116, dochovaných listů je kolem stovky) a několik listů je rozkládacích.
 - **Stáří:** radiokarbonové datování pergamenu (2009) dalo roky 1404–1438. Písmo a číslování složek odpovídají 15. století.
@@ -95,6 +95,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 - `P` znamená řádek odstavce; popisky u obrázků mají `L`, texty v kruzích `C`.
 - Tečka je mezera, kterou přepisovatel považuje za jistou, čárka mezera nejistá. My bereme obojí jako hranici slova a u hlavních výsledků kontrolujeme, že platí i jen s jistými mezerami.
 - U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
+- Jak řádky přepisu sedí na písmo, jde vidět na stránce skenu v galerii: přepis listu je pod obrázkem a na 68 listech se ukáže po najetí myší na řádek ([jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout)).
 
 **Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
 
@@ -109,7 +110,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 | opatrně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` | slitá slova rozdělená tam, kde rukopis sám píše kus i zvlášť (17,9 % slov) |
 | volně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` | rozdělené každé slovo, které jde složit ze dvou slov běžné stavby (24 % slov); horní mez, řeže i vedle |
 
-Znak navíc je skutečný: pravidlo, které ho sejme, jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y`, `d`, `t`, `s`, `p`) a u 45,5 % prvních slov odstavce (`p`, `t`, `k`, `f`); u druhých slov řádku, kde být nemá, u 2,1 %. Podrobně v `docs/system/korpusy.md` a `docs/pozorovani/normalizovany_korpus.md`; co rozdělení dělá s vlastnostmi textu, je ve `VLASTNOSTI.md`.
+Znak navíc je skutečný: pravidlo, které ho sejme, jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y`, `d`, `t`, `s`, `p`) a u 45,5 % prvních slov odstavce (`p`, `t`, `k`, `f`); u druhých slov řádku, kde být nemá, u 2,1 %. Spolehlivé je pravidlo u `y`, `d` a `s`; u `t` a `p` začátek řádku od vnitřku skoro nerozliší (`docs/FAKTA.md`, řádek A21). A nepatří jen levému okraji stránky: [první slovo za kresbou, která řádek přerušuje](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), začíná na `d`, `y`, `s` stejně často jako první slovo řádku (50 % a 47 %; slovo uvnitř týchž řádků 27 %; řádek A35). Tam se počítalo podle prvního znaku slova; znak navíc se od běžného slova na `d`, `y`, `s` neodděloval. Podrobně v `docs/system/korpusy.md` a `docs/pozorovani/normalizovany_korpus.md`; co rozdělení dělá s vlastnostmi textu, je ve `VLASTNOSTI.md`.
 
 ## Dvě podoby textu: A a B
 
@@ -161,10 +162,19 @@ Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji m
 - **[Přechod je plynulý, se dvěma hrby.](EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che)** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
 - **[Jde to za archem a za rukou, ne za obrázkem.](EXPERIMENTY.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou)** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
 - **Styl ruky je silnější než podoba.** Ruka 3 má svůj šev a své zvyky na konci řádku v A i v B.
+- **Část rozdílu může dělat rozvržení stránky.** Za každou kresbou, která řádek přeruší, se začíná znovu jako na začátku řádku (řádek A35 ve `docs/FAKTA.md`), a začátky a konce psaní mají svá slova. Stránky bylin mají kresbou přerušených 34 % řádků a 85 slov na stránku, farmacie 10 % a 144, lázně 8 % a 323, recepty 0 % a 465 (`docs/log.md`, záznam z 5. 10.). Podoba A, která je hlavně na stránkách bylin, má tedy na slovo víc začátků a konců psaní než podoba B. Kolik z rozdílu mezi A a B tohle vysvětlí, změřeno není; do měření proto přibudou vzorky souvislého a přerušeného textu zvlášť.
 
 To sedí na zvyk, který se měnil: buď časem (jedna dílna, která psala nejdřív po svém a pak jinak), nebo mezi lidmi (každý písař měl svou oblibu). Na dva obsahy (jiné téma = jiná slova) to sedí hůř, protože stejné téma podle kreseb, herbář, existuje v obou podobách. Podrobně v `PISARI.md` a ve `docs/FAKTA.md`, řádky H1, H2 a H7; v literatuře to od roku 1998 sleduje René Zandbergen.
 
-Skeny všech stránek, které v projektu jsou, najdeš v galerii prezentace (`data/scans/`).
+## Jak si rukopis prohlédnout
+
+Všechny skeny, které v projektu jsou, má [galerie skenů](data/scans/). Každý sken má vlastní stránku; odkaz na sken odkudkoli z těchhle dokumentů vede na ni, ne na soubor obrázku. Příklad: [f76r](data/scans/f76r.jpg), [f79r](data/scans/f79r.jpg).
+
+- **Přepis pod obrázkem.** Pod skenem je oddíl „Přepis“: řádky písma tak, jak je má přepis ZL3b, s označením řádku. Text má 197 skenů z 215; zbytek jsou desky a strany bez textu. U rozkládacích listů je pod jedním skenem víc listů za sebou. Bez skenu zůstává sedm listů přepisu (f69v a skládačka 85/86).
+- **Přepis přímo nad písmem.** Na 68 listech (1 550 řádků) se po najetí myší nebo klepnutí na řádek písma ukáže jeho přepis a tentýž řádek se zvýrazní v oddílu „Přepis“; funguje to i obráceně. Popisky u kreseb to mají na 48 listech (878 popisků).
+- **Kde to nejde.** U ostatních listů se řádky na skenu spolehlivě najít nepodařilo nebo se nehledaly (víc listů na jednom snímku, text v kruhu, sloupce, listy bez odstavců); stránka to u nich říká a přepis je jen pod obrázkem.
+- **Na co si dát pozor.** Pásy řádků jsou na koncích přibližné: může chybět první nebo poslední slovo a pás může zasáhnout do kresby. Polohy jednotlivých slov vyznačené nejsou. Očima je prohlédnuto 11 z 68 listů, bez nálezu; kontrola se zasazenou chybou chytí 91 % řádků spárovaných o jeden vedle, asi desetinu takových chyb tedy nevidí.
+- **Odkud obrázek je.** Stránka každého obrázku říká nahoře, co to je a čím vznikl, a pod tím, ve kterých dokumentech je použit a zmíněn. Výřez odkazuje na svůj sken a sken má seznam obrázků, které z něj vznikly.
 
 ## Co si přečíst dál
 

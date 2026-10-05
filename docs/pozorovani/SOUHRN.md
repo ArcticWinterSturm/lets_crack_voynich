@@ -4,6 +4,14 @@
 
 Známá vada: v dílu 6 (f106r–f113v) chyběly ve čtecím souboru prázdné řádky mezi odstavci; čtenář hranice odhadoval.
 
+**Co k tomu později řekla měření (stav 5. 10. 2026).** Tři pozorování z tabulky níž jsou od té doby změřená přesněji; zápisy čtenářů se nemění.
+
+- **Písmeno navíc před prvním slovem řádku:** pravidlo ho najde u 24,1 % prvních slov řádku a spolehlivě jen u `y`, `d`, `s`, ne u `t` a `p` (`docs/FAKTA.md` A21). Stejně jako první slovo řádku začíná i první slovo za kresbou, která řádek přeruší ([zápis](../../EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), A35).
+- **`-m` na konci řádku:** slova na `-am` stojí skoro jen tam (135 na tisíc posledních slov, 5 uvnitř řádku) a slova na `-ol` a `-or` se konci řádku vyhýbají. Jestli se tam znak mění, nebo tam stojí jiná slova, z počtů poznat nejde ([konec řádku](konec_radku_m.md), A30 až A33).
+- **Plovoucí `l`, `r`, `s`:** je to zvyk v psaní mezer, krátký kus se píše dohromady s dalším slovem podle toho, který to je ([rozdělená slitá slova](odlity_korpus.md), A17).
+
+Nové čtení očima, tentokrát jen z obrázků lázní a bez přepisu, je v [lázních očima šesti čtenářů z roku 1450](lazne_ctenari_1450.md): popis kreseb jde zopakovat, nová hypotéza o textu z něj není (I30).
+
 ## Vidělo víc čtenářů nezávisle
 
 | pozorování | kdo (díl) | příklady | kde se rozbíjí |

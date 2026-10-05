@@ -13,7 +13,8 @@ Pracovní spis k jedné věci: třem místům rukopisu, kde si písař nejspíš
 - **Co se nepotvrdilo.** Sloupec na f49v nejde v pořadí kruhu. Značka před řádkem o obsahu řádku nic měřitelného neříká. f57v není tabulka, kde se proti značce čte slovo ze sousedního prstence.
 - **Co je nové (4. 10.).** Umíme oddělit znak přidaný navíc před první slovo řádku od obyčejného začátku slova. Staré testy to neuměly a hledaly řadu v proudu, kde tři čtvrtiny položek byly šum.
 - **Test na oddělených znacích (4. 10. večer): řada to není.** Znaky navíc před řádky nejdou pod sebou v žádném pevném pořadí, ani v pořadí kruhu, a ani se nevyhýbají znaku o řádek výš. Zčásti jdou za prvním znakem slova, před kterým stojí (0,45 bitu z 2,16), zbytek neurčuje nic, co jsme měřili (A23).
-- **Co dál.** Zjistit, jestli je znak navíc šev prvního slova řádku. Viz [Co dál](#co-dal).
+- **Co je nové (5. 10.): za kresbou se začíná znovu.** První slovo za kresbou, která řádek přeruší, začíná na `d`, `y`, `s` stejně často jako první slovo řádku (50 % a 47 %; slovo uvnitř týchž řádků 27 %; A35). Zvláštnost začátku tedy nepatří levému okraji stránky, ale každému místu, kde se začíná psát. Čtení „sloupec na f49v je značka řádku napsaná zvlášť“ tím dál zesláblo; viz [Co mění 5. říjen](#co-meni-5-rijen).
+- **Co dál.** Oddělit skutečné znaky navíc od obyčejných slov na `to-`, `so-`, `ta-` a projít f49v zblízka, i slova za kresbou. Viz [Co dál](#co-dal).
 
 ## Tři místa
 
@@ -58,7 +59,7 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 2. **Pořadí je pevné a opakuje se.** Čtyřikrát na f57v, třikrát na f49v. Náhodná písmena si nikdo čtyřikrát stejně neopíše.
 3. **Vzácné znaky jsou společné.** `@169` a `@172` stojí v kruhu i ve sloupci na f66r, a na f66r jdou `c` a `@172` za sebou stejně jako 16. a 17. místo kruhu.
 4. **Někdo to očísloval.** Arabské 1 až 5 u sloupce na f49v znamenají, že někdo, písař nebo pozdější čtenář, v těch znacích viděl řadu s pořadím.
-5. **Řádky na f49v skoro nezačínají znaky, které jinde řádky začínají.** Na `y`, `d` nebo `s` jich tam začíná 12 %; medián stránek téže ruky je 38 % a stejně málo nebo míň má jen 5 stránek z 88. Vypadá to, že na f49v je značka řádku napsaná zvlášť na okraji místo přilepená k prvnímu slovu.
+5. **Řádky na f49v skoro nezačínají znaky, které jinde řádky začínají.** Na `y`, `d` nebo `s` jich tam začíná 12 %; medián stránek téže ruky je 38 % a stejně málo nebo míň má jen 5 stránek z 88. Vypadá to, že na f49v je značka řádku napsaná zvlášť na okraji místo přilepená k prvnímu slovu. Od 5. 10. má tohle čtení slabší oporu: viz [Co mění 5. říjen](#co-meni-5-rijen).
 6. **První znak řádku se pod sebou střídá, a se směrem.** Stejný znak pod sebou stojí 267krát místo čekaných 492. `q` nad `ch` 37krát, obráceně 12krát; `y` nad `d` 58krát, obráceně 33krát. Vypadalo to jako značka, která se s každým řádkem posouvá. Test z 4. 10. ale ukázal, že u oddělených znaků navíc tohle střídání není (stejný znak pod sebou 29 %, tolik co náhodou); patří tedy začátkům slov, ne značce.
 7. **Znak navíc před prvním slovem řádku je skutečný a dá se oddělit.** U 24,1 % prvních slov řádku stojí před běžným slovem jeden znak navíc (`y`, `d`, `t`, `s`, `p`); stejné pravidlo na druhém slově řádku zasáhne jen u 2,1 % (FAKTA A21).
 8. **Sedmnáct.** Kruh má sedmnáct značek a slovo rukopisu se skládá z kusů, kterých je nad 1 % výskytů také sedmnáct vpředu a sedmnáct vzadu. To druhé číslo ale závisí na našem prahu, takže je to shoda k zapamatování, ne doklad.
@@ -97,6 +98,28 @@ Od 4. 10. je znak navíc oddělený v [normalizovaném korpusu](docs/pozorovani/
 
 Druhá věc: bod 5 výš. Na f49v řádky skoro nezačínají znaky, které se jinde přidávají, a místo toho stojí značka na okraji. Sloupec na f49v by pak byl totéž co znak navíc, jen napsaný zvlášť. To je domněnka, změřená není, a výsledek výš jí ubírá: sloupec na f49v pevné pořadí má, znaky navíc jinde ho nemají.
 
+## Co mění 5. říjen
+
+**Za kresbou se začíná znovu** ([zápis](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), FAKTA A35). Na stránkách bylin kresba přeruší třetinu řádků: text skončí, v cestě stojí rostlina a text pokračuje za ní.
+
+| místo slova | začíná na `d`, `y`, `s` |
+|---|---|
+| první v řádku | 47,4 % |
+| první za kresbou uprostřed řádku (744 slov) | 50,3 % |
+| uvnitř týchž přerušených řádků | 26,8 % |
+| uvnitř všech řádků | 22,4 % |
+
+Platí to u všech tří rukou (ruka 3 má jen 23 takových slov). Počítalo se na textu, jak je psán, podle prvního znaku slova; znak navíc se tu od běžného slova na `d`, `y`, `s` neodděloval.
+
+Co z toho plyne pro tenhle spis:
+
+- **Znak na začátku řádku není ozdoba levého okraje ani značka psaná do sloupce na okraji.** Stejně začínají i kusy řádku za kresbou, které u okraje nestojí. Patří každému začátku souvislého kusu psaní.
+- **Sloupec na f49v tím ztrácí obecný protějšek.** Domněnka z bodu 5 výš říkala: znak navíc je značka řádku a na f49v je jen napsaná zvlášť. Značka řádku by ale stála jednou na řádek, ne znovu za každou kresbou. Po testu řady (A23: znaky navíc pevné pořadí nemají, sloupec ano) je to druhá věc, která sloupec od znaků navíc odděluje.
+- **Co sloupec může být.** Zůstávají dvě čtení a měření mezi nimi nerozhodlo. Buď je to vlastní věc té stránky: řada šesti značek zapsaná třikrát pod sebou, kterou někdo očísloval, bez vztahu k tomu, jak řádky jinde začínají. Nebo značka opravdu stojí místo znaku na začátku řádku, ale jen na téhle stránce; pro to mluví jediné pozorování, že řádky na f49v začínají na `y`, `d`, `s` jen ve 12 % (bod 5).
+- **Jak mezi nimi rozhodnout.** Na f49v kresba přerušuje část řádků. Kdyby sloupec nahrazoval znak na začátku řádku, týkalo by se to jen začátků u okraje a slova za kresbou by začínala na `d`, `y`, `s` obvykle často. Kdyby jich bylo málo i tam, je nízký podíl vlastnost slov té stránky, ne sloupce. Je to krok 7 v [Co dál](#co-dal); stránka je jedna, takže to bude čtení, ne statistika.
+
+**Meze testu kola po řádku** ([třetí recenze](docs/pozorovani/recenze_2026-10-06.md), nález 6). Hledání periody by kolo krokované po řádku našlo, jen kdyby řídilo každý řádek; při polovině řádků ho najde v 0 až 17 % případů. A dívá se jen na první slovo řádku, tedy na slovo, které má v rukopisu často znak navíc. Značku, která by se posouvala jen u části řádků, tedy nevylučuje.
+
 ## Co dál
 
 V tomhle pořadí:
@@ -108,9 +131,11 @@ V tomhle pořadí:
 4. **f49v zblízka.** Značka na okraji proti prvnímu slovu svého řádku: má první slovo znak navíc, nebo je bez něj? Dvacet šest řádků se dá projít ručně.
 5. **f57v, první a třetí prstenec.** Skupiny jednotlivých znaků se slovem za nimi (`docs/pozorovani/f57v_kotouc.md`, oddíl 8): je slovo za skupinou běžné slovo s těmi znaky přidanými navíc?
 6. **Co zbývá z dřívějška.** Kdo a kdy psal číslice 1 až 5 na f49v. Proč sloupec bere z kruhu právě místa 1, 4, 9, 12 a 15. Kde řada na f57v začíná vůči čtyřem postavám.
+7. **f49v a kresba (z 5. 10.).** Čím začínají slova za kresbou na f49v: na `d`, `y`, `s` stejně málo jako začátky řádků té stránky, nebo obvykle často? K tomu totéž na několika sousedních stránkách téže ruky pro srovnání. Viz [Co mění 5. říjen](#co-meni-5-rijen).
 
 ## Deník
 
+- **5. 10. 2026.** Dvě opravy a jedna nová věc. Oprava zápisu z noci 4. 10. níž: podle [druhé recenze](docs/pozorovani/recenze_2026-10-05_b.md) není „řádek začíná slovem se začátkem“ nový jev u většiny řádků; `q` a `o` je na začátku řádku míň než uvnitř a celý přebytek dělají `d`, `y`, `s`, tedy tatáž čtvrtina řádků se znakem navíc spočítaná jinak (A25). Pravidlo pro znak navíc je spolehlivé jen u `y`, `d`, `s`, ne u `t` a `p` (A21). Nové: první slovo za kresbou uprostřed řádku se chová jako první slovo řádku (A35), takže začátek nepatří okraji stránky a sloupec na f49v nejde číst jako obecnou značku řádku psanou zvlášť. Přidán oddíl [Co mění 5. říjen](#co-meni-5-rijen) a krok 7.
 - **4. 10. 2026, pozdě v noci, podruhé.** Námitka RemoteFox: ozdoba se nedělá nahodile u čtvrtiny řádků. Počítáno obráceně ([zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), A25): první slovo řádku má začátek nebo vysoký znak v 84 % případů (uvnitř řádku 60 %), u všech rukou stejně. Znak navíc je jen viditelná část pravidla „řádek začíná slovem se začátkem“.
 - **4. 10. 2026, pozdě v noci.** Druhý tip RemoteFox: dva klíče, znak řádku a stránka. Změřeno uvnitř stránky a archu ([zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), A24): řádky se stejným znakem si podobnější nejsou. Klíč znak × stránka, který by měnil četnosti u pětiny slov, by test viděl. Malý signál u prvního znaku všech řádků dělají první řádky odstavců.
 - **4. 10. 2026, v noci.** Tip RemoteFox: písař si na začátku řádku vymyslí náhodný znak a od něj šifruje dál. První půlka drží (znak nic nepředpoví, 1,5 bitu volných). Druhá ne: slovo za znakem na něj nenavazuje jako na konec slova (po `-y` začíná další slovo na `q` ve 28 %, po znaku navíc `y` nikdy). Nové pozorování: řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe.

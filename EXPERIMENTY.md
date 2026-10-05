@@ -1999,7 +1999,7 @@ Pravidlo sejme jen znak před běžným slovem. Řez používá kusy naučené n
 **Soubory:** `scripts/corpus.py`, `data/corpus/tokens.tsv`, `data/corpus/build_run.txt`, `data/corpus/table_run.txt`, `docs/pozorovani/normalizovany_korpus.md`, FAKTA A21, A22
 
 ### Sedí některý stroj na některou ze čtyř podob rukopisu? (systém měření)
-Všech 68 strojů a šifer a pět kontrol prošlo [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov, sloučení variant), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu. Bere se medián stroje přes jeho texty.
+Všech 68 strojů a šifer (66 strojů a dvě podoby šifry Naibbe), návod pro písaře a čtyři kontroly prošly [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov, sloučení variant), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu. Bere se medián stroje přes jeho texty.
 
 Tohle je druhý běh, z 5. 10. První běh ze 4. 10. měl chybu (text stroje se na rozdíl od rukopisu neslučoval ve volných variantách znaků) a jeho výsledek se četl proti stropu 36, který škála nemá; obojí našla nezávislá [recenze](docs/pozorovani/recenze_2026-10-05_b.md). Starý běh je odložený v `data/metrics/machines_unmerged*`.
 
