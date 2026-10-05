@@ -9,6 +9,8 @@ Dvě věci, každou dělá subagent (od 5. 10. večera):
 - **Test periody po arších na rukopisu** (subagent). Jediná vlastnost, kterou nemá žádný jazyk, je chybějící návaznost slov, a jediný známý způsob, jak ji v textu schovat, je přeskládání slov mřížkou měněnou po arších. Třetí recenze ukázala, že starý test ji vidět nemohl a že na rukopisu správně nikdy neběžel. Nejdřív kontrola síly na textech se známou odpovědí, v podmínkách rukopisu (8 až 28 archů na ruku, slitá slova).
 - **Šest jazyků se švem jako rukopis** (subagent; námět RemoteFox). Amharština, ge'ez, maltština, sardština, tagalog, velština: čím u nich šev vzniká, jestli je to týž jev jako v rukopisu, a jestli u amharštiny nejde jen o slabičné písmo.
 
+Čeká: přehledové dokumenty (karta, Vlastnosti, Hypotézy, Šifra, Co je divné, Písaři, náměty) ještě nenesou opravy z páté recenze. Opraví se jedním průchodem, až doběhnou obě věci výš, protože se týkají týchž míst. Do té doby platí tabulka faktů a zápisy pokusů; v přehledech stojí silněji hlavně test mince, „čtvrtina nejslabšího jazyka“, šest jazyků se švem a pravítko pro A a B.
+
 Hotové věci jsou hned níž.
 
 ## 5. 10. 2026
