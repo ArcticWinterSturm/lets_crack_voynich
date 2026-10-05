@@ -3366,3 +3366,14 @@ Námět RemoteFox: subagent bez informací, jen obrázky, a otázka „žiješ v
 - předpověď „slovo podle barvy vody“ (čtyři čtenáři, stejné listy): `chckhy` 19,7 proti 6,5 na tisíc, `dy` 13,2 proti 4,3, `okar` 11,3 proti 2,9; náhodné rozdělení 7 ku 4 dá aspoň tři slova v 7,5 % z 2000; zelené listy na arších M.1 a M.4, modré M.2, M.2, M.3, M.1.
 - předpověď „nápisy f75v jsou různé“: neplatí, 6 z 36 slov dvakrát. „Vrátí se na f84r“: `okedy`, `okoly`.
 - → jako zdroj hypotéz slabé, jako zdroj spočitatelného popisu kreseb použitelné.
+
+### Třetí nezávislá recenze: dávky z 3. 10. (`docs/pozorovani/recenze_2026-10-06.md`; subagent, jeden proces, malé přepočty ve scratchpadu)
+
+- stojí: žádný stroj rukopis nevyrobí; S1 schová pořadí řeči mřížkou (bez ní návaznost 0,13 až 0,14).
+- S1 a šev: 0,105 bitu (0,084 až 0,125 přes 50 textů), ruce 2 a 3 0,26 a 0,24; v jednotném měření 0,094 proti rozsahu B 0,221 až 0,277, mimo ve všech čtyřech korpusech. → věta „S1 splní šev“ byla špatně.
+- kruh u S1 (dva texty, jeden tah): čtyři jádra 43 / 53 %, se zamíchaným pořadím políček 30 / 32 %, s náhodně otevřenými 20 / 21 %; šev 0,09, bez ohledu na předchozí slovo 0,001; různých slov 2 108, bez začátku 1 046 (rukopis 3 290 a 2 363). S1 nad zamíchanými slovy vstupu 13 / 17 / 15 / 13 měr, S1 sám 15 / 15 / 15 / 14.
+- test periody: `period_run` skládá přes celý text jednou velikostí, zkouší jen N = 8, 12, 16…; archy S1 mají 300 slov. Skládáno od začátku archu: 10,5 až 33 při 16 arších na velikost (práh 12 projde 8 z 12 hodnot), zamíchané nejvýš 2,6; jedno ztracené slovo na arch 5,6 až 18,3; tři 2,2 až 10,9; 4 archy na velikost −3,6 až 13,2. Na rukopisu neběželo.
+- míra „koncovka → další jádro“: nula míchá slova bloku přes všechna místa; s nulou držící první, vnitřní a poslední slovo A 0,030 → 0,054, B 0,082 → 0,112 (pět zamíchání).
+- „splní čtyři míry na 50 textech“: medián; po textech 14 z 50, čtyři jádra 41,1 % proti hraně 40 %.
+- neprověřeno: vnitřky strojů O, P, W (asi 4 100 řádků), `owed_tests.py` a T1 až T7, měření pořadí po arších.
+- → opraveno 14 vět v `KARTA.md`, `SIFRA.md`, `HYPOTEZY.md`, `mechanismus.md`; do TODO: přepočítat míru s novou nulou, pustit test periody po arších na rukopisu.
