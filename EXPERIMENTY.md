@@ -622,6 +622,25 @@ Co by pomohlo: na skenu rozhodnout, jestli `defo [f][o]` (mezera 0,3°) není sl
 **Soubory:** `scripts/f57v_items.py`, `data/f57v_items_run.txt`, [dokument](docs/pozorovani/f57v_polozky_cteni.md), FAKTA I31
 
 
+### Kolo postavené přesně podle f57v a rodina strojů nad ním (zkušební běh)
+Námět RemoteFox: kolo na f57v je klíč, střed listu říká „udělej kolo a k tomu ještě jednu permutaci“; postavit přesnou kopii prstenců a nechat projít různé výklady. Kolo je postavené z tabulek změřených na skenu (čtyři prstence, čtyři čtvrtiny, půlky podle `f` a `p`, střed). Nad ním rodina 66 milionů výkladů: co poloha vybírá, čím se krokuje, kdy se vrací do klidu, pořadí čtvrtin podle postav (všech 24), co se stane, „když vyjde tahle čtvrtina“, přepínač půlek a rozvrh po řádcích podle sloupce z f49v. Dvě podmínky před měřením: stroj musí jít přečíst zpět a psát z materiálu listu. Kontrola: totéž na dvanácti kontrolních kolech (obsah přeházený mezi prstenci; nahrazený jinými slovy a znaky rukopisu; řada nahrazená běžnými znaky). Zkušební běh: 240 výkladů, 3 texty, 13 kol, 9 912 běhů.
+
+![Kolo postavené podle f57v: co je na kterém úhlu a co se otáčí](images/znacky/f57v_kolo.svg)
+
+**Výsledek:** **skoro žádný výklad nejde přečíst zpět a skutečné kolo nedopadá líp než kontrolní.** Na listu je na to málo místa.
+
+- **Místo na listu:** pod sedmnácti značkami jedné čtvrtiny stojí v prvním prstenci jen 10 až 13 různých věcí, ve třetím 7 až 9, ve čtvrtém 6 až 11. Sedmnáct poloh tedy nevede k sedmnácti různým výsledkům a čtenář je od sebe nerozezná.
+- **Čtení zpět:** z 240 výkladů přečte aspoň 80 % jeden, a ten čte jen řadu značek samu, takže na obsahu ostatních prstenců nezávisí. Medián je 5 %. Kontrolní kola stejně (jeden až dva výklady).
+- **Síto** (vzdálenost od jazyka B na sudých stránkách, výklady vybrané na lichých; dvě půlky B jsou od sebe 0,45, jazyk A od B 3,46): nejlepší výklad na skutečném kole 2,64, na kontrolních 2,44 až 4,02. Nejblíž ze všech je kolo s nahrazeným obsahem. Nejlepší výklad skutečného kola jde přečíst z 15 %, šifra to tedy není.
+- **Pořadí čtvrtin podle rukou postav** (1 → 4 → 3 → 2): mezi všemi 24 pořadími vychází na místech 1, 13, 22, 5, 23, 12, 7, 6. Náhoda.
+- **Položky „značky a slovo“ jako vypracované příklady:** značky jako souřadnice najdou nejvýš 3 slova z 20, tři kontrolní kola z dvanácti stejně nebo víc. Značky jako záznam stavu po slově před nimi: 2,02 z 20, kontroly 0,57 až 2,44. Nepodpořeno ani jedno.
+- **Sloupec z f49v jako rozvrh po řádcích:** 113 výkladů z 1 970 pod pěti procenty, čekalo by se 98,5. Čtení „`e` a oblouček znamenají další čtvrtinu“ má dvakrát víc zásahů, než by mělo (23 a 23 proti 10 až 12), ale výklady na sobě závisejí; je to místo, kam se podívat, ne nález. Zasazený vliv na polovinu slov řádku test najde vždy.
+
+Meze: zkoušeno 240 výkladů z 66 milionů; síto je osm hrubých čísel na 2 000 slovech; texty na vstupu nemají kresby, takže „začni znovu po přerušení“ je jen začátek řádku; zkouška na položkách nemá zasazenou kontrolu. Jedenáct míst je odhad čtenářky (pohledy postav, směr otáčení, osa zrcadlení, které písmeno patří na které místo řady…); seznam je v dokumentu. Plné hledání je připravené jedním příkazem (asi hodina na tisíc výkladů), ale v téhle podobě nemá smysl: devět výkladů z deseti nejde přečíst a ty čitelné na obsahu prstenců nezávisejí.
+
+**Soubory:** `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, [dokument](docs/pozorovani/f57v_kola.md), FAKTA I32
+
+
 ### Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?
 Pořadí znaků sloupců na f49v a f66r proti pořadí sedmnácti znaků kruhu na f57v, nejdřív z přepisu a pak s tvary ověřenými na skenech; proti zamíchání a proti všem pořadím šestice.
 

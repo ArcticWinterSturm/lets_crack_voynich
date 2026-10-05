@@ -1,0 +1,169 @@
+the wheel of f57v: ring 1 54 items, ring 2 68 items, ring 3 31 items, ring 4 35 items
+  quarter 1: from  308.6,  97.7 wide, half A, figure drawn back          row: o l d r v x k m f @169;v t r @170; @171; y I @172;
+  quarter 2: from   46.2,  88.9 wide, half A, figure drawn front         row: o l d r v x k m f @169;v t r @170; @171; y c @172;
+  quarter 3: from  135.2,  84.7 wide, half B, figure drawn facing left   row: o l d r v x k m p @169;v t r @170; @171; y c @172;
+  quarter 4: from  219.8,  88.7 wide, half B, figure drawn facing right  row: o l d r v x k m p @169;v t r @170; @171; y c @172;
+  places where the four passes differ: place 9: f / f / p / p; place 16: I / c / c / c
+  tolerance of 'against' (half the median gap of the ring read): ring 1 0.95, ring 3 1.48, ring 4 1.55
+  centre: along the circle otodaram oparairdly olkeedal otardaly; as a cross ara?arar / okeely / ocfhor okear / arkaldy
+  axis of the two hands that reach the inner circle: 37.0 and 217.0 degrees
+  order of the quarters read from the hands (guess): 1 -> 4 -> 3 -> 2
+  groups 'marks + word' found by the rule on rings 1 and 3: 20; of the 20 measured in f57v_polozky.tsv the rule finds 19
+    1: v + sal; 1: y + soeos; 1: o d + soefchees; 1: l g + sos; 1: f o + rkedam; 1: sh + ofol; 1: s y + daiir; 1: a r + opaiin; 1: v r + okeey; 1: d o l + shkeal; 1: o k + sher; 1: s + aiin; 3: o d + okeeod; 3: l o + lkeeol; 3: s y + chedaiin; 3: k + eeety; 3: x + deeodal; 3: ch + kedar; 3: @172; + daiin; 3: v + daiin
+  example: against the mark @169;v (place 10 of quarter 1) stand ring 1: -, ring 3: o, ring 4: d
+  the same with ring 1 turned by a quarter (97.8 degrees): shkeal
+
+THE FAMILY: 66306240 codes (3 units x 22 selections x 2 pointers x 24 orders x 7 programmes x 5 half switches x (58 states without the schedule + 9 schedules x 60 states))
+  selections: M W1 W3 W4 J1 J3 J4 X1 X3 X4 P134 P143 P314 P341 P413 P431 T134 T143 T314 T341 T413 T431
+  the order read from the hands on 5 Oct 2026 (guess): 0321
+
+ROOM ON THE PAGE: different items under the 17 marks of each quarter (17 would be needed to tell 17 units apart)
+                                      quarter 1  quarter 2  quarter 3  quarter 4  all 68 marks
+  ring 1: whole item                         13         10         11         11            42
+  ring 3: whole item                          9          9          7          8            29
+  ring 4: whole item                         11          9          6          6            23
+  beginning 1 + core 3 + ending 4            16         13         12         11            50
+  the row itself                             16         16         16         16            18
+
+REFERENCE: language B, text of paragraphs, by the code of the sieve in windows of 2000 words (mean and spread of the windows)
+             windows            seam          cores4            gain          length          spread           kinds            once            rare
+  all B           11    0.253 ±0.020    0.547 ±0.070    0.080 ±0.034    4.501 ±0.158    1.565 ±0.051  679.213 ±111.833    0.680 ±0.028    0.010 ±0.003
+  odd              5    0.255 ±0.017    0.545 ±0.072    0.079 ±0.033    4.512 ±0.155    1.571 ±0.060  705.071 ±111.461    0.688 ±0.022    0.011 ±0.005
+  even             5    0.252 ±0.012    0.559 ±0.038    0.074 ±0.025    4.455 ±0.126    1.544 ±0.021  658.310 ±77.800    0.680 ±0.020    0.009 ±0.002
+  the odd half against the even half: distance 0.45, 8 of 8 measures near; language A against the even half of B: distance 3.46, 6 near
+  the gluing habit (odd pages of B): share of short pieces written together with the next word, by its first glyph
+    y 0.94  d 0.93  k 0.87  t 0.85  any 0.80  a 0.79  o 0.79  l 0.79  ch 0.70  r 0.70  s 0.69  sh 0.62  q 0.00
+
+WORKED EXAMPLES: the groups 'marks + word' of rings 1 and 3 read as coordinates by 2735 members (selections W, P, X, T; one stated position for all groups, the best of four)
+  a hit = the word itself; parts = its beginning, core and ending found (of those that are not empty)
+  wheel        groups with places  members with a hit most hits mean parts most parts
+  page             20          13                 496         3       2.35          9
+  shuffled0        20          15                 559         3       2.31          8
+  replaced0        20          12                 494         2       1.61          8
+  common0          20          13                 673         3       1.95          9
+  shuffled1        22          15                 125         2       2.42          7
+  replaced1        20          10                 288         2       1.96          8
+  common1          20          13                 491         3       2.10          8
+  shuffled2        20          15                 435         3       1.76          8
+  replaced2        20          14                 461         2       1.94          8
+  common2          20          13                 533         4       2.05          8
+  shuffled3        23          16                 374         1       2.11          9
+  replaced3        20           9                 180         1       1.37          6
+  common3          20          13                 475         3       1.93         10
+  control wheels with as many members with a hit as the page or more: 3 of 12; with as high mean parts or higher: 1 of 12
+  the page's best member of 2735 tried: l-X3-m-n-b-l-1230-n-r-0, 3 words and 7 parts
+  the marks as a record of the state after the word before them (1491 readings of where the wheel then points; step g)
+  wheel        groups  last glyph = last mark = any mark  pointed mark = last mark: mean  most  = any mark: mean  most
+  page             20                       3          4                            0.51     3              2.02     6
+  shuffled0        20                       3          3                            1.04     3              1.83     5
+  replaced0        20                       1          3                            1.21     3              1.85     5
+  common0          20                       3          4                            1.06     4              1.42     4
+  shuffled1        22                       1          4                            1.26     3              2.44     6
+  replaced1        20                       2          3                            0.89     5              1.25     5
+  common1          20                       3          4                            0.48     3              1.17     6
+  shuffled2        20                       1          2                            0.74     2              1.31     5
+  replaced2        20                       3          4                            1.87     7              2.02     7
+  common2          20                       3          4                            0.89     4              1.47     4
+  shuffled3        23                       1          1                            0.39     2              2.08     6
+  replaced3        20                       3          6                            0.57     3              0.57     3
+  common3          20                       3          4                            0.94     4              1.12     4
+  control wheels where the pointed mark is one of the marks as often as on the page or more often: 3 of 12
+  the order read from the hands against the other orders, on the page: mean parts 2.38 (1264 members) against 2.33 (1471)
+
+F49V: the column as a schedule of settings, 26 lines: f o r y e @140; k s p o @192; y e @140; @164; p o @192; y e @140; d y e k y
+  places on the wheel: f 9, p 9, o 1, r 4, @192; 12, y 15, k 7, d 3; e and @140; (the little arc) by the reading; s and @164; set nothing (line left out)
+  the cycle p o r y e arc restarts by lines, not by paragraphs; interruptions k, d, y are places too and are used as such
+  members tried 1970 (selections W and P, schedule on); the setting changes what can be written in 1970 of them
+  score = parts of the words of a line (beginning, core, ending; whole word three more) that the member can write in the setting of the line's sign; p = share of 500 shuffles of the signs among the lines with the same score or more
+  schedule (e and arc / form)    members p <= 0.05 expected  lowest p  median p
+  ka                                 240         3     12.0     0.028      0.57
+  kb                                 208         9     10.4     0.012      0.56
+  kc                                 234        14     11.7     0.002      0.65
+  ra                                 210        10     10.5     0.002      0.59
+  rb                                 197         6      9.9     0.006      0.60
+  rc                                 223        10     11.2     0.002      0.64
+  qa                                 191        23      9.6     0.006      0.53
+  qb                                 233        23     11.7     0.002      0.57
+  qc                                 234        15     11.7     0.002      0.60
+  all                               1970       113     98.5     0.002      0.59
+  the best of 1970: l-W1-x-n-q-l-2301-v-r-qc, p 0.002; by chance the lowest of 1970 would be about 0.0005 or the floor of the shuffles 0.0020
+  planted control (half of the words of every line replaced by pieces of its setting, 60 members): p <= 0.05 in 60, median p 0.002
+
+SEARCH: 240 members, 13 wheels, 3 texts; 0 runs made now in 0 s
+
+RESULTS from f57v_wheels.tsv: 9912 runs, 3 texts, 13 wheels; 240 members measured on every wheel and text (medians over the texts below)
+
+  CONDITION (a), READING BACK: members that read back at least the given share of the units they wrote
+  wheel         read >= 0.3  read >= 0.5  read >= 0.8 read >= 0.95  median read  best read  median back  best back  cost: median  made: lowest
+  page                   32            5            1            0         0.05       0.85         0.02       0.80          0.13          1.00
+  common0                33            5            1            1         0.05       1.00         0.02       0.94          0.12          1.00
+  common1                31            5            1            1         0.05       1.00         0.02       0.94          0.12          1.00
+  common2                32            5            1            1         0.05       1.00         0.02       0.94          0.11          1.00
+  common3                32            5            1            1         0.05       1.00         0.02       0.94          0.13          1.00
+  replaced0              29            5            1            0         0.05       0.85         0.02       0.80          0.12          1.00
+  replaced1              32            5            1            0         0.05       0.85         0.02       0.80          0.13          1.00
+  replaced2              25            7            2            0         0.04       0.89         0.02       0.84          0.12          1.00
+  replaced3              34           11            1            0         0.05       0.85         0.02       0.80          0.11          1.00
+  shuffled0              26            3            1            0         0.04       0.85         0.02       0.80          0.12          1.00
+  shuffled1              28            4            1            0         0.04       0.85         0.03       0.80          0.13          1.00
+  shuffled2              22            3            1            0         0.05       0.85         0.02       0.80          0.13          1.00
+  shuffled3              24            6            1            0         0.04       0.85         0.02       0.80          0.12          1.00
+
+  THE SIEVE, PAGE AGAINST CONTROL WHEELS: members with read >= 0.8; lower distance = nearer to the manuscript
+    the page has 1 such member: nothing to compare (l-M-m-l-q-p-0321-v-b-0, distance 4.69)
+
+  THE SIEVE, PAGE AGAINST CONTROL WHEELS: members with read >= 0.3; lower distance = nearer to the manuscript
+    wheels               members                    best         mean of the five best                  median
+    page                      32                    3.64                          4.14                    4.98
+    shuffled         26 28 22 24     3.76 3.87 3.92 4.44           4.14 4.36 4.40 4.41     4.83 4.89 5.33 5.37
+    replaced         29 32 25 34     2.29 3.30 3.78 4.12           3.85 3.88 4.12 4.51     5.43 5.50 5.51 5.58
+    common           33 31 32 32     3.64 3.64 3.80 4.32           4.04 4.08 4.08 4.08     5.03 5.04 5.24 5.40
+    control wheels as near as the page or nearer, of 12: by the best member 4, by the five best 8, by the median 2
+
+  THE SIEVE, PAGE AGAINST CONTROL WHEELS: ALL members, the reading condition dropped (such a device need not be a cipher); lower distance = nearer to the manuscript
+    wheels               members                    best         mean of the five best                  median
+    page                     240                    2.64                          3.27                    4.83
+    shuffled     240 240 240 240     2.53 2.64 3.45 4.02           3.51 3.60 3.63 3.85     4.69 4.77 4.80 4.81
+    replaced     240 240 240 240     2.44 2.68 3.17 3.40           2.61 3.11 3.15 3.36     4.80 4.84 4.87 4.99
+    common       240 240 240 240     3.04 3.04 3.04 3.04           3.32 3.49 3.53 3.54     4.83 4.83 4.83 4.83
+    control wheels as near as the page or nearer, of 12: by the best member 2, by the five best 3, by the median 8
+
+  the page's best members of 240 tried, among the 32 with read >= 0.3 (medians over the texts; dist and hits on the even half)
+  code                            read  back  cost    seam  cores4    gain  length  spread   kinds    once    rare   dist hits
+  w-P134-x-n-q-l-3012-n-r-0       0.30  0.11  0.34   0.025   0.623   0.116   5.171   1.472 216.000   0.560   0.007   3.64    4
+  s-P314-x-g-t-n-3012-w-0-0       0.36  0.17  0.60   0.133   0.361   0.162   4.189   1.829 474.000   0.686   0.049   4.55    3
+  w-P413-m-n-q-l-2103-o-x-0       0.38  0.14  0.45   0.041   0.416   0.098   4.564   1.508 253.000   0.577   0.048   4.29    3
+  w-P341-m-l-q-n-1203-n-r-0       0.40  0.14  0.51   0.021   0.466   0.039   4.360   1.770 425.000   0.708   0.208   3.84    5
+  w-P314-m-g-q-l-0321-b-x-0       0.45  0.15  0.78   0.202   0.249   0.143   4.699   2.120 457.000   0.665   0.169   4.40    4
+  w-P431-x-l-q-n-0321-n-0-0       0.39  0.12  0.45   0.012   0.392   0.064   4.588   1.746 355.005   0.668   0.136   4.18    4
+
+  the page's best members of 240 tried, among the 240 with read >= 0.0 (medians over the texts; dist and hits on the even half)
+  code                            read  back  cost    seam  cores4    gain  length  spread   kinds    once    rare   dist hits
+  w-T431-m-g-t-g-0321-c-b-0       0.15  0.04  0.70   0.243   0.437   0.039   4.738   1.614 649.269   0.580   0.144   2.64    6
+  l-T431-x-p-t-l-0132-r-b-0       0.14  0.13  0.72   0.006   0.570   0.078   4.630   1.530 310.000   0.604   0.000   3.04    5
+  l-T413-x-n-q-l-0231-n-0-0       0.13  0.13  0.56   0.025   0.579   0.064   4.205   1.706 305.000   0.623   0.000   3.23    5
+  l-T431-x-n-q-l-0321-w-0-rb      0.16  0.15  0.76   0.079   0.532   0.062   4.536   1.926 378.000   0.598   0.000   3.55    4
+  s-T413-x-w-t-l-2301-o-o-0       0.05  0.02  0.33   0.015   0.409   0.020   4.228   1.831 647.000   0.705   0.030   3.88    4
+  w-J4-m-n-q-l-0321-r-x-kc        0.15  0.04  0.24   0.191   0.414   0.008   4.326   1.923 298.747   0.632   0.035   4.09    3
+
+  the page by parameter: members / median read / best read / median distance (even half)
+    unit      l: 68/0.12/0.85/5.0  s: 87/0.03/0.44/4.8  w: 85/0.03/0.45/4.7
+    select    J: 26/0.09/0.43/5.5  M: 12/0.19/0.85/6.1  P: 73/0.07/0.67/4.9  T: 53/0.12/0.20/4.3  W: 36/0.05/0.37/4.8  X: 40/0.01/0.11/4.7
+    pointer   m: 107/0.04/0.85/4.8  x: 133/0.05/0.50/4.9
+    step      g: 43/0.13/0.56/4.8  l: 33/0.14/0.85/4.8  n: 45/0.13/0.67/4.9  p: 40/0.05/0.38/4.7  u: 46/0.03/0.39/5.1  w: 33/0.01/0.32/4.7
+    move      b: 63/0.02/0.70/4.8  q: 112/0.10/0.85/4.8  t: 65/0.03/0.56/4.8
+    rest      g: 52/0.04/0.56/5.0  l: 88/0.09/0.67/4.8  n: 55/0.03/0.70/4.7  p: 45/0.05/0.85/4.8
+    order     hands: 128/0.05/0.85/4.8  other: 112/0.05/0.47/4.8
+    programme b: 31/0.03/0.67/4.9  c: 32/0.04/0.44/4.9  n: 36/0.05/0.50/4.9  o: 33/0.02/0.38/4.8  r: 44/0.05/0.40/4.8  v: 30/0.12/0.85/4.9  w: 34/0.04/0.44/4.8
+    half      0: 52/0.06/0.45/4.8  b: 53/0.07/0.85/4.7  o: 36/0.02/0.70/4.9  r: 53/0.03/0.67/4.8  x: 46/0.07/0.56/5.0
+    schedule  0: 151/0.09/0.85/4.8  on: 89/0.01/0.56/4.9
+
+  the order of the quarters: 8 members measured in all 24 orders on the page; rank of the order read from the hands (0321) by distance (1 = nearest of 24) and by reading back
+    w-T431-x-p-q-l-*-w-b-0           rank  1 of 24 (22 different results); read 0.12 (orders 0.11 to 0.13); nearest order 0321 3.96, hands 3.96
+    s-P413-x-g-b-n-*-v-b-0           rank 13 of 24 (24 different results); read 0.26 (orders 0.15 to 0.30); nearest order 3201 4.93, hands 5.49
+    l-P314-m-p-b-p-*-w-b-0           rank 22 of 24 (23 different results); read 0.16 (orders 0.13 to 0.19); nearest order 2310 4.59, hands 5.57
+    l-X4-x-u-b-g-*-w-r-0             rank  5 of 24 (24 different results); read 0.01 (orders 0.01 to 0.01); nearest order 2130 4.30, hands 4.38
+    s-J1-x-p-b-p-*-w-r-0             rank 23 of 24 (23 different results); read 0.02 (orders 0.01 to 0.02); nearest order 2013 5.68, hands 5.98
+    s-P413-x-p-b-n-*-v-r-0           rank 12 of 24 (21 different results); read 0.01 (orders 0.01 to 0.03); nearest order 3201 4.47, hands 4.57
+    s-T134-m-u-q-g-*-c-o-0           rank  7 of 24 (12 different results); read 0.08 (orders 0.06 to 0.10); nearest order 1230 3.90, hands 4.03
+    l-P134-x-p-q-g-*-w-0-0           rank  6 of 24 (22 different results); read 0.29 (orders 0.26 to 0.43); nearest order 0213 6.46, hands 6.63

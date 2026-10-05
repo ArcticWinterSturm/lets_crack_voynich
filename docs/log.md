@@ -3475,3 +3475,16 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - vyloučení na `standing`: pořadí 275 / pod 30 tisícin bitu; výplň 9,6 %; klíče z nad +400, rukopis 0 až 2 koncovky. Hesla nepřepočítána.
 - neuděláno: jazyky jen jeden text na skupinu (asi 590 neměřeno), jazyky na společné půdě (nalezené mezery neprošly), hesla.
 - → opravit v přehledech: šev „nemá žádný jazyk“, „nejméně 0,020“, „bohatý slovník jako jazyk“ opřené o podíl slov jednou; domněnka o rozsekaném textu u A a B neplatí.
+
+### Kolo podle f57v a rodina výkladů, zkušební běh (`scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`; `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`; `images/znacky/f57v_kolo.svg`; `docs/pozorovani/f57v_kola.md`; FAKTA I32; subagent, jeden proces)
+
+- kolo: prstence 54 / 68 / 31 / 35 položek; čtvrtiny 97,7° / 88,9° / 84,7° / 88,7°; místo 9 `f f p p`, místo 16 `I c c c`; tolerance čtení 0,95° / 1,48° / 1,55°. Pravidlo skupin najde 19 z 20 změřených položek.
+- rodina: 66 306 240 výkladů (jednotka, 22 způsobů výběru, ukazatel, krok, pohyb, klid, 24 pořadí čtvrtin, 7 programů čtvrtiny, 5 přepínačů půlky, 10 rozvrhů f49v); vzorkovaná, ne vyčíslená.
+- místo na listu: různých věcí pod 17 značkami čtvrtiny: 10–13 / 7–9 / 6–11; tři části dohromady 11–16; řada sama 16.
+- čtení zpět, 240 výkladů (≥ 0,3 / ≥ 0,5 / ≥ 0,8 / ≥ 0,95): list 32 / 5 / 1 / 0; přeházená 22–28 / 3–6 / 1 / 0; nahrazená 25–34 / 5–11 / 1–2 / 0; běžná řada 31–33 / 5 / 1 / 1. Medián 0,05.
+- síto, vzdálenost od B: výklady s čtením ≥ 0,3: list 3,64 / 4,14 / 4,98 (nejlepší / pět / medián), kontroly 2,29–4,44; bez podmínky čtení list 2,64, kontroly 2,44–4,02.
+- pořadí 0321 mezi 24: 1, 13, 22, 5, 23, 12, 7, 6.
+- položky: souřadnice 496 výkladů najde aspoň slovo, nejvýš 3 z 20 (kontroly 125–673); zásahy částí 2,35 (1 kontrola z 12 víc); stav po slově 2,02 z 20 (0,57–2,44).
+- f49v: 113 z 1 970 pod 5 % (98,5); „další čtvrtina“ 23 a 23 (10–12); zasazený vliv na polovinu slov 60 z 60.
+- plné hledání: 136 ms na běh, 26 běhů na výklad, asi hodina na tisíc; nepuštěno.
+- → přímé čtení prstenců proti sobě na list nemá dost různého obsahu.
