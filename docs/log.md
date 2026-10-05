@@ -3391,3 +3391,13 @@ Námět RemoteFox: subagent bez informací, jen obrázky, a otázka „žiješ v
 - ruka 1: `o`-kmeny konec / vnitřek 0,33 (83 % rodiny), `a`-kmeny 3,10; ruce 2 a 3 0,74 a 1,30, 0,43 a 1,50. Přepočet se složením jiné ruky: 0,82 a 0,58 (skutečnost 0,73).
 - `line_unit.py end` po opravě: vše 17,7 / 4,7 % (dřív 15,7 / 3,5), záměna 10,8 / 2,5, A29 po pravidle 16,3 %.
 - → záměna ani jiná slova z počtů nerozhodnuto; opraveny KARTA, VLASTNOSTI, FAKTA, EXPERIMENTY, TODO.
+
+### Koncovky měnící strany obliby po řezu: obliba, nebo malý klíč? (`scripts/ending_swap.py`, `data/ending_swap_run.txt`; `docs/pozorovani/koncovky_strany_obliby.md`; FAKTA H17, A34; subagent)
+
+- proč až po řezu: ruka 3, podíl koncovky stojící sama, psaný → opatrný: `al` 17 → 39 %, `am` 12 → 41 %, `ar` 16 → 37 %, `aiin` 16 → 34 %; shoda profilů `al`~`am` 0,962 (se sebou 0,972) → 0,993 (0,994).
+- starý zisk, ruka 3 bez kreseb, opatrný: rukopis 0,062; zasazená obliba kusů (40 rozdání) 0,055 ± 0,018, nejvíc 0,104, `al` ↔ `am` „přesunuto“ ve 34 ze 40; zasazený klíč bez obliby 0,005 ± 0,008; stará nula (rozdané řádky) 0,005 ± 0,005 (+11,2), rozdané celé stránky 0,016 ± 0,022 (+2,1).
+- společnost (místo v řádku, znak před, znak za), ruka 3 bez kreseb, opatrný, rukopis / zasazená obliba / odchylka / plný klíč: `al`/`am` −1,99 / −2,00 ± 0,06 / +0,2 / +72; `ar`/`am` −2,68 / −2,70 ± 0,06 / +0,4 / +94; `al`/`ar` −0,52 / −0,53 ± 0,02 / +0,7 / +67; `ol`/`or` −0,63 / −0,69 ± 0,04 / +1,3 / +33; `aiin`/`al` −0,46 / −0,49 ± 0,01 / +2,9 / +77; `aiin`/`ain` −0,09 / −0,10 ± 0,01 / +0,5 / +16.
+- síla: ruka 3 od jedné stránky z dvanácti; ruka 2 od 10 až 20 % stránek; ruka 1 od 10 až 50 % podle dvojice.
+- zbytky: 22 z 219 políček ≥ 3 odchylky nad zasazenou oblibou, 20 u ruky 2 (`ain`/`am` +6); `am` jinde než na konci řádku stojí na `dam` 9, `okam` 9, `chdam` 4, ne na `qokam` (2). Arch H2 ruky 3: `am` poslední 17 z 34.
+- délka řádku: ruka 3 12,54 proti 12,44 slova na řádek; shoda podílu `am` s podílem posledních slov +0,39 / −0,31 / −0,53; ruka 3 bez posledních slov `al` ↔ `ar` zůstává (+5,3 / +7,1); ruka 2 bez posledních slov mizí, ale na `am` končí 6,0 % řádků v lázních (48 / 796) a 21,7 % jinde (86 / 396).
+- → obliba slov; podezření z délky řádku vyvráceno; recenze neproběhla.

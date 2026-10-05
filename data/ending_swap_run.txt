@@ -1,0 +1,1385 @@
+
+
+PIECES
+what the endings are: per 1000 words; bare = the whole word; begun = a beginning and the ending (dal); last = last word of the line; drawing = before a break by a drawing
+
+  written, hand 1: 1435 lines, 10404 words, 7.25 words a line
+    al     300   28.8   bare   6%   begun  28%   in a longer word  66%   last  23%   drawing   9%
+    am     158   15.2   bare   8%   begun  27%   in a longer word  65%   last  57%   drawing   5%
+    ar     418   40.2   bare   6%   begun  27%   in a longer word  67%   last  17%   drawing   5%
+    ol    1425  137.0   bare   0%   begun   6%   in a longer word  94%   last   4%   drawing   2%
+    or     984   94.6   bare   0%   begun   8%   in a longer word  92%   last   4%   drawing   1%
+    aiin  1206  115.9   bare   6%   begun  45%   in a longer word  49%   last  19%   drawing   4%
+    ain    220   21.1   bare   4%   begun  49%   in a longer word  47%   last  22%   drawing   6%
+    l      168   16.1   bare  17%   begun  67%   in a longer word  17%   last   5%   drawing   6%
+    r      274   26.3   bare  19%   begun  38%   in a longer word  43%   last   7%   drawing   2%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.971 / 0.981   ar-am 0.976 / 0.964   al-ar 0.981 / 0.948   ol-or 0.992 / 0.977   aiin-al 0.987 / 0.964   aiin-am 0.981 / 0.968   aiin-ain 0.993 / 0.987   ain-am 0.978 / 0.950
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      A1  f1r f1v f8r f8v                                555   al  19 /   1 /   6   am   7 /   1 /   6
+      A2  f2r f2v f7r f7v                                304   al   4 /   1 /   1   am   0 /   0 /   0
+      A3  f3r f3v f6r f6v                                399   al   9 /   1 /   0   am  27 /   1 /   9
+      A4  f4r f4v f5r f5v                                246   al   2 /   0 /   0   am   1 /   0 /   1
+      B1  f16r f16v f9r f9v                              324   al   8 /   0 /   2   am   1 /   0 /   1
+      B2  f10r f10v f15r f15v                            310   al   2 /   0 /   1   am   1 /   1 /   1
+      B3  f11r f11v f14r f14v                            256   al   1 /   0 /   0   am   2 /   0 /   1
+      B4  f13r f13v                                      143   al   8 /   0 /   1   am   0 /   0 /   0
+      C1  f17r f17v f24r f24v                            400   al  18 /   0 /   6   am  11 /   1 /   1
+      C2  f18r f18v f23r f23v                            352   al  22 /   1 /   4   am   6 /   0 /   3
+      C3  f19r f19v f22r f22v                            337   al   3 /   0 /   2   am   4 /   0 /   4
+      C4  f20r f20v f21r f21v                            334   al   4 /   0 /   2   am   0 /   0 /   0
+      D1  f25r f25v f32r f32v                            261   al   4 /   0 /   1   am   2 /   0 /   1
+      D3  f27r f27v f30r f30v                            312   al   5 /   0 /   2   am   2 /   0 /   2
+      D4  f28r f28v f29r f29v                            293   al   0 /   0 /   0   am   2 /   1 /   2
+      E3  f35r f35v f38r f38v                            292   al   3 /   0 /   0   am   0 /   0 /   0
+      E4  f36r f36v f37r f37v                            299   al   5 /   0 /   0   am   0 /   0 /   0
+      F2  f42r f42v f47r f47v                            402   al   9 /   0 /   6   am   6 /   1 /   5
+      F4  f44r f44v f45r f45v                            344   al  12 /   0 /   4   am   4 /   0 /   4
+      G1  f49r f49v f56r f56v                            446   al   5 /   0 /   3   am   1 /   0 /   1
+      G3  f51r f51v f54r f54v                            373   al  34 /   3 /   7   am  19 /   2 /  12
+      G4  f52r f52v f53r f53v                            279   al   8 /   0 /   3   am  12 /   1 /   6
+      O1  f87r f87v f90r1 f90r2 f90v1 f90v2              468   al  21 /   4 /   0   am   6 /   1 /   5
+      O2  f88r f88v f89r1 f89r2 f89v1 f89v2              908   al  49 /   2 /  10   am  23 /   1 /  11
+      Q1  f93r f93v f96r f96v                            373   al  14 /   1 /   1   am   8 /   0 /   3
+      S1  f102r1 f102r2 f102v1 f102v2 f99r f99v          821   al  19 /   3 /   4   am   8 /   0 /   7
+      S2  f100r f100v f101r f101v                        573   al  12 /   2 /   2   am   5 /   1 /   4
+
+  written, hand 2: 1204 lines, 10772 words, 8.95 words a line
+    al     584   54.2   bare   7%   begun  19%   in a longer word  74%   last  12%   drawing   2%
+    am     179   16.6   bare  11%   begun  13%   in a longer word  76%   last  77%   drawing   3%
+    ar     832   77.2   bare  13%   begun  20%   in a longer word  67%   last   6%   drawing   1%
+    ol     535   49.7   bare   0%   begun  13%   in a longer word  87%   last   7%   drawing   1%
+    or     282   26.2   bare   0%   begun  12%   in a longer word  88%   last  12%   drawing   1%
+    aiin   909   84.4   bare  17%   begun  24%   in a longer word  60%   last   8%   drawing   1%
+    ain    587   54.5   bare   6%   begun  16%   in a longer word  78%   last   8%   drawing   1%
+    l      479   44.5   bare   6%   begun  85%   in a longer word   8%   last  11%   drawing   2%
+    r      340   31.6   bare  12%   begun  52%   in a longer word  36%   last   5%   drawing   1%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.976 / 0.959   ar-am 0.977 / 0.973   al-ar 0.994 / 0.966   ol-or 0.944 / 0.929   aiin-al 0.994 / 0.928   aiin-am 0.977 / 0.960   aiin-ain 0.996 / 0.879   ain-am 0.977 / 0.931
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      D2  f26r f26v f31r f31v                            388   al  10 /   2 /   2   am   5 /   0 /   3
+      E1  f33r f33v f40r f40v                            395   al  17 /   2 /   3   am  17 /   2 /   9
+      E2  f34r f34v f39r f39v                            569   al  23 /   2 /   1   am  21 /   1 /  12
+      F3  f43r f43v f46r f46v                            574   al  13 /   0 /   0   am  21 /   0 /  13
+      G2  f50r f50v f55r f55v                            419   al  20 /   3 /   2   am  11 /   1 /  10
+      M1  f75r f75v f84r f84v                           1414   al  59 /   3 /   5   am  16 /   2 /  15
+      M2  f76r f76v f83r f83v                           1550   al 114 /  10 /  19   am   6 /   0 /   6
+      M3  f77r f77v f82r f82v                           1223   al 105 /   3 /  14   am   7 /   0 /   7
+      M4  f78r f78v f81r f81v                           1042   al  53 /   3 /   7   am   6 /   1 /   6
+      M5  f79r f79v f80r f80v                           1544   al  85 /   3 /  14   am  13 /   0 /  13
+      N1  f85r1 f85r2 f86v3 f86v4 f86v5 f86v6           1654   al  85 /  11 /   1   am  56 /  13 /  44
+
+  written, hand 3: 1182 lines, 11696 words, 9.90 words a line
+    al     811   69.3   bare  17%   begun   6%   in a longer word  77%   last  11%   drawing   0%
+    am     292   25.0   bare  12%   begun   6%   in a longer word  82%   last  79%   drawing   0%
+    ar    1005   85.9   bare  16%   begun   8%   in a longer word  76%   last   5%   drawing   0%
+    ol     511   43.7   bare   0%   begun   3%   in a longer word  97%   last   5%   drawing   0%
+    or     315   26.9   bare   0%   begun   3%   in a longer word  97%   last   7%   drawing   0%
+    aiin  1367  116.9   bare  16%   begun  14%   in a longer word  70%   last   5%   drawing   0%
+    ain    765   65.4   bare   7%   begun  11%   in a longer word  81%   last   8%   drawing   1%
+    l      340   29.1   bare  30%   begun  46%   in a longer word  24%   last   6%   drawing   0%
+    r      438   37.4   bare   9%   begun  21%   in a longer word  70%   last   5%   drawing   0%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.972 / 0.962   ar-am 0.972 / 0.962   al-ar 0.991 / 0.991   ol-or 0.954 / 0.883   aiin-al 0.992 / 0.978   aiin-am 0.974 / 0.958   aiin-ain 0.994 / 0.948   ain-am 0.973 / 0.922
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      H2  f58r f58v f65v                                 795   al 116 /   8 /  11   am  34 /   3 /  17
+      Q2  f94r f94v f95r1 f95r2 f95v1 f95v2              532   al  27 /   1 /   4   am  12 /   4 /  12
+      T1  f103r f103v f116r                             1521   al  86 /   9 /   4   am  28 /   2 /  22
+      T2  f104r f104v f115v                             1328   al  48 /   9 /   8   am  36 /   2 /  35
+      T3  f105r f105v f114r f114v                       1602   al  85 /  22 /  10   am  31 /   4 /  26
+      T4  f106r f106v f113r f113v                       1898   al 117 /  32 /  15   am  43 /   2 /  34
+      T5  f107r f107v f112r f112v                       1762   al 152 /  26 /  19   am  46 /   9 /  38
+      T6  f108r f108v f111r f111v                       2258   al 180 /  34 /  18   am  62 /   9 /  47
+
+  clean, hand 1: 1428 lines, 10159 words, 7.11 words a line
+    al     298   29.3   bare   6%   begun  28%   in a longer word  65%   last  24%   drawing   9%
+    am     157   15.5   bare   8%   begun  27%   in a longer word  65%   last  57%   drawing   5%
+    ar     415   40.9   bare   7%   begun  28%   in a longer word  65%   last  18%   drawing   4%
+    ol    1398  137.6   bare   0%   begun   5%   in a longer word  95%   last   5%   drawing   2%
+    or     963   94.8   bare   0%   begun   7%   in a longer word  93%   last   4%   drawing   1%
+    aiin  1200  118.1   bare   6%   begun  46%   in a longer word  48%   last  20%   drawing   4%
+    ain    217   21.4   bare   4%   begun  49%   in a longer word  47%   last  24%   drawing   6%
+    l      187   18.4   bare  15%   begun  71%   in a longer word  14%   last   5%   drawing   5%
+    r      288   28.3   bare  18%   begun  41%   in a longer word  41%   last   7%   drawing   2%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.970 / 0.977   ar-am 0.972 / 0.962   al-ar 0.982 / 0.942   ol-or 0.992 / 0.979   aiin-al 0.989 / 0.965   aiin-am 0.978 / 0.967   aiin-ain 0.993 / 0.988   ain-am 0.973 / 0.949
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      A1  f1r f1v f8r f8v                                540   al  19 /   1 /   6   am   7 /   1 /   6
+      A2  f2r f2v f7r f7v                                298   al   4 /   1 /   1   am   0 /   0 /   0
+      A3  f3r f3v f6r f6v                                386   al   9 /   1 /   0   am  27 /   1 /   9
+      A4  f4r f4v f5r f5v                                237   al   2 /   0 /   0   am   1 /   0 /   1
+      B1  f16r f16v f9r f9v                              318   al   8 /   0 /   2   am   1 /   0 /   1
+      B2  f10r f10v f15r f15v                            306   al   2 /   0 /   1   am   1 /   1 /   1
+      B3  f11r f11v f14r f14v                            247   al   1 /   0 /   0   am   2 /   0 /   1
+      B4  f13r f13v                                      140   al   8 /   0 /   1   am   0 /   0 /   0
+      C1  f17r f17v f24r f24v                            389   al  17 /   0 /   6   am  11 /   1 /   1
+      C2  f18r f18v f23r f23v                            336   al  22 /   1 /   5   am   6 /   0 /   3
+      C3  f19r f19v f22r f22v                            334   al   3 /   0 /   2   am   4 /   0 /   4
+      C4  f20r f20v f21r f21v                            330   al   4 /   0 /   2   am   0 /   0 /   0
+      D1  f25r f25v f32r f32v                            258   al   4 /   0 /   1   am   2 /   0 /   1
+      D3  f27r f27v f30r f30v                            304   al   5 /   0 /   3   am   2 /   0 /   2
+      D4  f28r f28v f29r f29v                            285   al   0 /   0 /   0   am   2 /   1 /   2
+      E3  f35r f35v f38r f38v                            288   al   3 /   0 /   0   am   0 /   0 /   0
+      E4  f36r f36v f37r f37v                            292   al   5 /   0 /   0   am   0 /   0 /   0
+      F2  f42r f42v f47r f47v                            389   al   9 /   0 /   6   am   6 /   1 /   5
+      F4  f44r f44v f45r f45v                            339   al  12 /   0 /   4   am   4 /   0 /   4
+      G1  f49r f49v f56r f56v                            439   al   5 /   0 /   3   am   1 /   0 /   1
+      G3  f51r f51v f54r f54v                            366   al  34 /   3 /   7   am  19 /   2 /  12
+      G4  f52r f52v f53r f53v                            273   al   8 /   0 /   3   am  12 /   1 /   6
+      O1  f87r f87v f90r1 f90r2 f90v1 f90v2              454   al  21 /   4 /   1   am   6 /   1 /   5
+      O2  f88r f88v f89r1 f89r2 f89v1 f89v2              888   al  49 /   2 /  11   am  22 /   1 /  10
+      Q1  f93r f93v f96r f96v                            359   al  13 /   1 /   1   am   8 /   0 /   3
+      S1  f102r1 f102r2 f102v1 f102v2 f99r f99v          805   al  19 /   3 /   4   am   8 /   0 /   7
+      S2  f100r f100v f101r f101v                        559   al  12 /   2 /   2   am   5 /   1 /   4
+
+  clean, hand 2: 1204 lines, 10677 words, 8.87 words a line
+    al     583   54.6   bare   7%   begun  19%   in a longer word  74%   last  12%   drawing   2%
+    am     179   16.8   bare  11%   begun  13%   in a longer word  76%   last  77%   drawing   3%
+    ar     831   77.8   bare  15%   begun  20%   in a longer word  65%   last   6%   drawing   1%
+    ol     493   46.2   bare   0%   begun  10%   in a longer word  90%   last   8%   drawing   1%
+    or     258   24.2   bare   0%   begun   7%   in a longer word  93%   last  14%   drawing   1%
+    aiin   907   84.9   bare  18%   begun  24%   in a longer word  59%   last   9%   drawing   1%
+    ain    587   55.0   bare   7%   begun  16%   in a longer word  78%   last   8%   drawing   1%
+    l      520   48.7   bare   6%   begun  86%   in a longer word   8%   last  10%   drawing   2%
+    r      361   33.8   bare  11%   begun  55%   in a longer word  34%   last   5%   drawing   1%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.976 / 0.959   ar-am 0.977 / 0.971   al-ar 0.994 / 0.957   ol-or 0.938 / 0.912   aiin-al 0.994 / 0.921   aiin-am 0.977 / 0.957   aiin-ain 0.996 / 0.871   ain-am 0.978 / 0.932
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      D2  f26r f26v f31r f31v                            384   al  10 /   2 /   2   am   5 /   0 /   3
+      E1  f33r f33v f40r f40v                            388   al  17 /   2 /   3   am  17 /   2 /   9
+      E2  f34r f34v f39r f39v                            557   al  23 /   2 /   1   am  21 /   1 /  12
+      F3  f43r f43v f46r f46v                            560   al  13 /   0 /   0   am  21 /   0 /  13
+      G2  f50r f50v f55r f55v                            412   al  20 /   3 /   2   am  11 /   1 /  10
+      M1  f75r f75v f84r f84v                           1408   al  59 /   3 /   5   am  16 /   2 /  15
+      M2  f76r f76v f83r f83v                           1542   al 113 /  10 /  19   am   6 /   0 /   6
+      M3  f77r f77v f82r f82v                           1214   al 105 /   3 /  14   am   7 /   0 /   7
+      M4  f78r f78v f81r f81v                           1041   al  53 /   3 /   7   am   6 /   1 /   6
+      M5  f79r f79v f80r f80v                           1532   al  85 /   3 /  14   am  13 /   0 /  13
+      N1  f85r1 f85r2 f86v3 f86v4 f86v5 f86v6           1639   al  85 /  11 /   1   am  56 /  13 /  44
+
+  clean, hand 3: 1182 lines, 11584 words, 9.80 words a line
+    al     810   69.9   bare  18%   begun   6%   in a longer word  76%   last  11%   drawing   0%
+    am     291   25.1   bare  12%   begun   6%   in a longer word  82%   last  79%   drawing   0%
+    ar    1000   86.3   bare  17%   begun   8%   in a longer word  75%   last   6%   drawing   0%
+    ol     496   42.8   bare   0%   begun   2%   in a longer word  98%   last   5%   drawing   0%
+    or     306   26.4   bare   0%   begun   2%   in a longer word  98%   last   7%   drawing   0%
+    aiin  1364  117.7   bare  17%   begun  14%   in a longer word  69%   last   5%   drawing   0%
+    ain    764   66.0   bare   8%   begun  11%   in a longer word  81%   last   8%   drawing   1%
+    l      355   30.6   bare  29%   begun  48%   in a longer word  23%   last   6%   drawing   0%
+    r      444   38.3   bare   9%   begun  22%   in a longer word  69%   last   5%   drawing   0%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.972 / 0.963   ar-am 0.973 / 0.963   al-ar 0.991 / 0.990   ol-or 0.958 / 0.887   aiin-al 0.992 / 0.977   aiin-am 0.974 / 0.959   aiin-ain 0.993 / 0.942   ain-am 0.974 / 0.922
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      H2  f58r f58v f65v                                 783   al 116 /   8 /  12   am  34 /   3 /  17
+      Q2  f94r f94v f95r1 f95r2 f95v1 f95v2              530   al  27 /   1 /   4   am  12 /   4 /  12
+      T1  f103r f103v f116r                             1508   al  86 /   9 /   4   am  28 /   2 /  22
+      T2  f104r f104v f115v                             1314   al  48 /   9 /   8   am  36 /   2 /  35
+      T3  f105r f105v f114r f114v                       1585   al  85 /  22 /  10   am  30 /   4 /  25
+      T4  f106r f106v f113r f113v                       1882   al 116 /  32 /  15   am  43 /   2 /  34
+      T5  f107r f107v f112r f112v                       1745   al 152 /  27 /  19   am  46 /  10 /  38
+      T6  f108r f108v f111r f111v                       2237   al 180 /  34 /  19   am  62 /   9 /  47
+
+  careful, hand 1: 1442 lines, 11567 words, 8.02 words a line
+    al     364   31.5   bare  19%   begun  40%   in a longer word  41%   last  20%   drawing   7%
+    am     158   13.7   bare  18%   begun  41%   in a longer word  41%   last  56%   drawing   5%
+    ar     451   39.0   bare  20%   begun  35%   in a longer word  45%   last  16%   drawing   4%
+    ol    1512  130.7   bare   0%   begun   6%   in a longer word  94%   last   4%   drawing   2%
+    or     984   85.1   bare   0%   begun   9%   in a longer word  91%   last   4%   drawing   1%
+    aiin  1213  104.9   bare  17%   begun  51%   in a longer word  31%   last  20%   drawing   4%
+    ain    221   19.1   bare  13%   begun  59%   in a longer word  28%   last  23%   drawing   6%
+    l      431   37.3   bare  22%   begun  74%   in a longer word   5%   last   5%   drawing   3%
+    r      412   35.6   bare  22%   begun  48%   in a longer word  30%   last   6%   drawing   2%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.990 / 0.994   ar-am 0.990 / 0.984   al-ar 0.994 / 0.980   ol-or 0.993 / 0.977   aiin-al 0.997 / 0.991   aiin-am 0.993 / 0.989   aiin-ain 0.997 / 0.994   ain-am 0.991 / 0.980
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      A1  f1r f1v f8r f8v                                610   al  19 /   3 /   6   am   7 /   1 /   6
+      A2  f2r f2v f7r f7v                                343   al   7 /   1 /   1   am   0 /   0 /   0
+      A3  f3r f3v f6r f6v                                424   al  11 /   1 /   0   am  28 /   4 /   9
+      A4  f4r f4v f5r f5v                                277   al   3 /   2 /   0   am   1 /   1 /   1
+      B1  f16r f16v f9r f9v                              359   al   9 /   2 /   2   am   1 /   1 /   1
+      B2  f10r f10v f15r f15v                            331   al   2 /   0 /   1   am   1 /   1 /   1
+      B3  f11r f11v f14r f14v                            284   al   2 /   1 /   0   am   2 /   0 /   1
+      B4  f13r f13v                                      160   al  10 /   1 /   1   am   0 /   0 /   0
+      C1  f17r f17v f24r f24v                            435   al  19 /   2 /   6   am  11 /   3 /   1
+      C2  f18r f18v f23r f23v                            380   al  26 /   2 /   5   am   6 /   0 /   3
+      C3  f19r f19v f22r f22v                            370   al   4 /   0 /   2   am   4 /   0 /   4
+      C4  f20r f20v f21r f21v                            366   al   4 /   1 /   2   am   0 /   0 /   0
+      D1  f25r f25v f32r f32v                            289   al   5 /   1 /   1   am   2 /   0 /   1
+      D3  f27r f27v f30r f30v                            344   al   6 /   0 /   3   am   2 /   0 /   2
+      D4  f28r f28v f29r f29v                            316   al   0 /   0 /   0   am   2 /   1 /   2
+      E3  f35r f35v f38r f38v                            321   al   5 /   1 /   0   am   0 /   0 /   0
+      E4  f36r f36v f37r f37v                            319   al   5 /   1 /   0   am   0 /   0 /   0
+      F2  f42r f42v f47r f47v                            439   al  11 /   2 /   6   am   6 /   1 /   5
+      F4  f44r f44v f45r f45v                            375   al  17 /   2 /   4   am   4 /   0 /   4
+      G1  f49r f49v f56r f56v                            514   al   6 /   0 /   3   am   1 /   0 /   1
+      G3  f51r f51v f54r f54v                            420   al  38 /   9 /   7   am  19 /   2 /  12
+      G4  f52r f52v f53r f53v                            317   al  10 /   3 /   3   am  12 /   3 /   6
+      O1  f87r f87v f90r1 f90r2 f90v1 f90v2              532   al  27 /  10 /   1   am   6 /   1 /   5
+      O2  f88r f88v f89r1 f89r2 f89v1 f89v2             1026   al  66 /  10 /  11   am  22 /   4 /  10
+      Q1  f93r f93v f96r f96v                            447   al  15 /   4 /   1   am   8 /   1 /   3
+      S1  f102r1 f102r2 f102v1 f102v2 f99r f99v          920   al  22 /   5 /   4   am   8 /   3 /   7
+      S2  f100r f100v f101r f101v                        649   al  15 /   4 /   2   am   5 /   2 /   4
+
+  careful, hand 2: 1209 lines, 12664 words, 10.47 words a line
+    al     732   57.8   bare  23%   begun  21%   in a longer word  56%   last   9%   drawing   1%
+    am     183   14.5   bare  33%   begun  18%   in a longer word  49%   last  75%   drawing   3%
+    ar     907   71.6   bare  27%   begun  23%   in a longer word  50%   last   6%   drawing   1%
+    ol     511   40.4   bare   0%   begun  15%   in a longer word  85%   last   2%   drawing   1%
+    or     195   15.4   bare   0%   begun  12%   in a longer word  88%   last   5%   drawing   1%
+    aiin   909   71.8   bare  30%   begun  25%   in a longer word  45%   last   9%   drawing   1%
+    ain    591   46.7   bare  14%   begun  17%   in a longer word  69%   last   8%   drawing   1%
+    l     1585  125.2   bare  28%   begun  70%   in a longer word   2%   last   5%   drawing   1%
+    r      633   50.0   bare  26%   begun  55%   in a longer word  20%   last   7%   drawing   1%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.993 / 0.980   ar-am 0.993 / 0.995   al-ar 0.997 / 0.987   ol-or 0.961 / 0.966   aiin-al 0.997 / 0.978   aiin-am 0.994 / 0.994   aiin-ain 0.997 / 0.862   ain-am 0.993 / 0.864
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      D2  f26r f26v f31r f31v                            436   al  16 /   7 /   2   am   5 /   3 /   3
+      E1  f33r f33v f40r f40v                            444   al  21 /   6 /   3   am  17 /   4 /   9
+      E2  f34r f34v f39r f39v                            659   al  31 /  10 /   1   am  21 /   6 /  12
+      F3  f43r f43v f46r f46v                            650   al  29 /  11 /   0   am  22 /   6 /  13
+      G2  f50r f50v f55r f55v                            467   al  29 /   8 /   2   am  11 /   5 /  10
+      M1  f75r f75v f84r f84v                           1644   al  66 /   8 /   5   am  17 /   8 /  15
+      M2  f76r f76v f83r f83v                           1873   al 146 /  42 /  19   am   6 /   3 /   6
+      M3  f77r f77v f82r f82v                           1485   al 122 /  15 /  14   am   7 /   1 /   7
+      M4  f78r f78v f81r f81v                           1200   al  64 /  12 /   7   am   6 /   3 /   6
+      M5  f79r f79v f80r f80v                           1866   al 104 /  15 /  14   am  13 /   3 /  13
+      N1  f85r1 f85r2 f86v3 f86v4 f86v5 f86v6           1940   al 104 /  34 /   1   am  58 /  19 /  44
+
+  careful, hand 3: 1184 lines, 14157 words, 11.96 words a line
+    al    1065   75.2   bare  39%   begun  10%   in a longer word  51%   last   9%   drawing   0%
+    am     299   21.1   bare  41%   begun   7%   in a longer word  53%   last  77%   drawing   0%
+    ar    1146   80.9   bare  37%   begun  11%   in a longer word  52%   last   5%   drawing   0%
+    ol     530   37.4   bare   0%   begun   3%   in a longer word  97%   last   2%   drawing   0%
+    or     242   17.1   bare   0%   begun   5%   in a longer word  95%   last   3%   drawing   0%
+    aiin  1377   97.3   bare  34%   begun  17%   in a longer word  49%   last   5%   drawing   0%
+    ain    769   54.3   bare  26%   begun  14%   in a longer word  61%   last   8%   drawing   1%
+    l     1369   96.7   bare  54%   begun  40%   in a longer word   6%   last   3%   drawing   0%
+    r      786   55.5   bare  26%   begun  32%   in a longer word  41%   last   5%   drawing   0%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.994 / 0.993   ar-am 0.995 / 0.993   al-ar 0.998 / 0.998   ol-or 0.967 / 0.944   aiin-al 0.997 / 0.989   aiin-am 0.995 / 0.985   aiin-ain 0.997 / 0.968   ain-am 0.994 / 0.922
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      H2  f58r f58v f65v                                 969   al 193 /  46 /  12   am  34 /  12 /  17
+      Q2  f94r f94v f95r1 f95r2 f95v1 f95v2              629   al  40 /   9 /   4   am  13 /   6 /  12
+      T1  f103r f103v f116r                             1806   al 109 /  23 /   4   am  28 /   9 /  22
+      T2  f104r f104v f115v                             1663   al  62 /  32 /   8   am  37 /  12 /  35
+      T3  f105r f105v f114r f114v                       1891   al 106 /  59 /  10   am  30 /   9 /  25
+      T4  f106r f106v f113r f113v                       2375   al 143 /  73 /  15   am  44 /  18 /  34
+      T5  f107r f107v f112r f112v                       2111   al 190 /  82 /  19   am  48 /  27 /  38
+      T6  f108r f108v f111r f111v                       2713   al 222 /  89 /  19   am  65 /  29 /  47
+
+  loose, hand 1: 1449 lines, 12102 words, 8.35 words a line
+    al     360   29.7   bare  18%   begun  42%   in a longer word  40%   last  20%   drawing   8%
+    am     160   13.2   bare  16%   begun  43%   in a longer word  41%   last  56%   drawing   5%
+    ar     453   37.4   bare  14%   begun  40%   in a longer word  46%   last  16%   drawing   4%
+    ol    1560  128.9   bare   0%   begun   7%   in a longer word  93%   last   4%   drawing   2%
+    or    1014   83.8   bare   0%   begun  10%   in a longer word  90%   last   4%   drawing   1%
+    aiin  1213  100.2   bare  11%   begun  62%   in a longer word  28%   last  20%   drawing   4%
+    ain    220   18.2   bare  10%   begun  64%   in a longer word  27%   last  23%   drawing   6%
+    l      395   32.6   bare  21%   begun  73%   in a longer word   6%   last   5%   drawing   3%
+    r      386   31.9   bare  21%   begun  46%   in a longer word  33%   last   6%   drawing   2%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.987 / 0.992   ar-am 0.986 / 0.979   al-ar 0.994 / 0.979   ol-or 0.994 / 0.978   aiin-al 0.997 / 0.992   aiin-am 0.989 / 0.986   aiin-ain 0.997 / 0.995   ain-am 0.987 / 0.976
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      A1  f1r f1v f8r f8v                                655   al  20 /   2 /   6   am   7 /   1 /   6
+      A2  f2r f2v f7r f7v                                358   al   7 /   1 /   1   am   0 /   0 /   0
+      A3  f3r f3v f6r f6v                                448   al  11 /   2 /   0   am  28 /   2 /   9
+      A4  f4r f4v f5r f5v                                279   al   2 /   0 /   0   am   1 /   1 /   1
+      B1  f16r f16v f9r f9v                              373   al  10 /   0 /   2   am   1 /   1 /   1
+      B2  f10r f10v f15r f15v                            339   al   2 /   0 /   1   am   1 /   1 /   1
+      B3  f11r f11v f14r f14v                            293   al   2 /   0 /   0   am   2 /   0 /   1
+      B4  f13r f13v                                      162   al  10 /   0 /   1   am   0 /   0 /   0
+      C1  f17r f17v f24r f24v                            463   al  19 /   0 /   6   am  12 /   3 /   1
+      C2  f18r f18v f23r f23v                            380   al  26 /   3 /   5   am   6 /   0 /   3
+      C3  f19r f19v f22r f22v                            383   al   3 /   0 /   2   am   4 /   0 /   4
+      C4  f20r f20v f21r f21v                            389   al   4 /   2 /   2   am   0 /   0 /   0
+      D1  f25r f25v f32r f32v                            301   al   5 /   1 /   1   am   2 /   0 /   1
+      D3  f27r f27v f30r f30v                            363   al   6 /   0 /   3   am   2 /   0 /   2
+      D4  f28r f28v f29r f29v                            333   al   0 /   0 /   0   am   2 /   1 /   2
+      E3  f35r f35v f38r f38v                            331   al   5 /   1 /   0   am   0 /   0 /   0
+      E4  f36r f36v f37r f37v                            332   al   5 /   1 /   0   am   0 /   0 /   0
+      F2  f42r f42v f47r f47v                            473   al  11 /   1 /   6   am   6 /   1 /   5
+      F4  f44r f44v f45r f45v                            388   al  16 /   0 /   4   am   4 /   0 /   4
+      G1  f49r f49v f56r f56v                            553   al   6 /   1 /   3   am   1 /   0 /   1
+      G3  f51r f51v f54r f54v                            442   al  38 /  10 /   7   am  19 /   2 /  12
+      G4  f52r f52v f53r f53v                            334   al  10 /   1 /   3   am  12 /   2 /   6
+      O1  f87r f87v f90r1 f90r2 f90v1 f90v2              567   al  26 /  12 /   1   am   6 /   3 /   5
+      O2  f88r f88v f89r1 f89r2 f89v1 f89v2             1065   al  65 /  10 /  11   am  22 /   2 /  10
+      Q1  f93r f93v f96r f96v                            467   al  15 /   6 /   1   am   9 /   1 /   3
+      S1  f102r1 f102r2 f102v1 f102v2 f99r f99v          961   al  22 /   6 /   4   am   8 /   2 /   7
+      S2  f100r f100v f101r f101v                        670   al  14 /   4 /   2   am   5 /   2 /   4
+
+  loose, hand 2: 1210 lines, 13100 words, 10.83 words a line
+    al     731   55.8   bare  17%   begun  27%   in a longer word  56%   last   9%   drawing   1%
+    am     182   13.9   bare  26%   begun  24%   in a longer word  50%   last  76%   drawing   3%
+    ar     907   69.2   bare  23%   begun  28%   in a longer word  49%   last   6%   drawing   1%
+    ol     536   40.9   bare   0%   begun  17%   in a longer word  83%   last   3%   drawing   1%
+    or     196   15.0   bare   0%   begun  15%   in a longer word  85%   last   6%   drawing   1%
+    aiin   909   69.4   bare  25%   begun  32%   in a longer word  43%   last   9%   drawing   1%
+    ain    591   45.1   bare  12%   begun  20%   in a longer word  69%   last   8%   drawing   1%
+    l     1559  119.0   bare  27%   begun  70%   in a longer word   3%   last   5%   drawing   1%
+    r      612   46.7   bare  24%   begun  55%   in a longer word  21%   last   7%   drawing   1%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.993 / 0.986   ar-am 0.993 / 0.996   al-ar 0.996 / 0.984   ol-or 0.965 / 0.966   aiin-al 0.997 / 0.974   aiin-am 0.994 / 0.993   aiin-ain 0.998 / 0.863   ain-am 0.994 / 0.896
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      D2  f26r f26v f31r f31v                            474   al  16 /   5 /   2   am   5 /   1 /   3
+      E1  f33r f33v f40r f40v                            458   al  21 /   2 /   3   am  17 /   4 /   9
+      E2  f34r f34v f39r f39v                            696   al  30 /   6 /   1   am  21 /   3 /  12
+      F3  f43r f43v f46r f46v                            690   al  27 /   6 /   0   am  22 /   2 /  13
+      G2  f50r f50v f55r f55v                            493   al  29 /   8 /   2   am  11 /   3 /  10
+      M1  f75r f75v f84r f84v                           1690   al  69 /   8 /   5   am  16 /   7 /  15
+      M2  f76r f76v f83r f83v                           1916   al 143 /  27 /  19   am   6 /   1 /   6
+      M3  f77r f77v f82r f82v                           1522   al 122 /  11 /  14   am   7 /   1 /   7
+      M4  f78r f78v f81r f81v                           1241   al  65 /   9 /   7   am   6 /   3 /   6
+      M5  f79r f79v f80r f80v                           1910   al 106 /  15 /  14   am  13 /   3 /  13
+      N1  f85r1 f85r2 f86v3 f86v4 f86v5 f86v6           2010   al 103 /  24 /   1   am  58 /  20 /  44
+
+  loose, hand 3: 1184 lines, 14771 words, 12.48 words a line
+    al    1063   72.0   bare  34%   begun  15%   in a longer word  51%   last   9%   drawing   0%
+    am     300   20.3   bare  37%   begun  13%   in a longer word  50%   last  77%   drawing   0%
+    ar    1124   76.1   bare  31%   begun  17%   in a longer word  52%   last   5%   drawing   0%
+    ol     579   39.2   bare   0%   begun   6%   in a longer word  94%   last   3%   drawing   0%
+    or     263   17.8   bare   0%   begun  11%   in a longer word  89%   last   5%   drawing   0%
+    aiin  1377   93.2   bare  28%   begun  27%   in a longer word  45%   last   5%   drawing   0%
+    ain    768   52.0   bare  17%   begun  23%   in a longer word  60%   last   8%   drawing   1%
+    l     1339   90.7   bare  53%   begun  40%   in a longer word   7%   last   2%   drawing   0%
+    r      746   50.5   bare  25%   begun  30%   in a longer word  45%   last   4%   drawing   0%
+    profiles over cores, two random halves of the lines: cosine of the two endings with themselves / with each other
+      al-am 0.994 / 0.993   ar-am 0.994 / 0.992   al-ar 0.998 / 0.998   ol-or 0.969 / 0.932   aiin-al 0.998 / 0.993   aiin-am 0.994 / 0.991   aiin-ain 0.998 / 0.954   ain-am 0.993 / 0.921
+    by sheet: pages, words, and for al and am all / bare / last in the line
+      H2  f58r f58v f65v                                1005   al 190 /  41 /  12   am  34 /  11 /  17
+      Q2  f94r f94v f95r1 f95r2 f95v1 f95v2              673   al  42 /  11 /   4   am  13 /   5 /  12
+      T1  f103r f103v f116r                             1857   al 108 /  16 /   4   am  28 /   8 /  22
+      T2  f104r f104v f115v                             1733   al  61 /  24 /   8   am  37 /   8 /  35
+      T3  f105r f105v f114r f114v                       2037   al 106 /  47 /  10   am  30 /  10 /  25
+      T4  f106r f106v f113r f113v                       2444   al 140 /  61 /  15   am  44 /  14 /  34
+      T5  f107r f107v f112r f112v                       2192   al 198 /  79 /  19   am  49 /  26 /  38
+      T6  f108r f108v f111r f111v                       2830   al 218 /  78 /  19   am  65 /  29 /  47
+
+
+OLD
+the matching of group_keys.py between the pages on the two sides of the fashion (endings by their profile over cores)
+  null lines = lines of both sides dealt anew; null pages = whole pages dealt to the sides; 40 deals each
+
+  written, hand 1: side 0 34 pages, 4100 words, 8.10 a line, sheets A1 A3 C1 C2 D3 G1 G3 O1 O2 Q1 S1 S2; side 1 33 pages, 3356 words, 6.79 a line, sheets A1 A2 A3 A4 B1 B2 C2 C3 C4 D1 D3 D4 E3 E4 F2 F4 G1
+    all words              moved 0, gain 0.000; null lines 0.026 ± 0.041, z -0.6
+                           null pages 0.022 ± 0.023, z -1.0
+                           planted fashion of pieces (al am; nothing renamed; 87% of their words dealt to another page): gain 0.003 ± 0.009, highest 0.039; the manuscript z -0.3; moved: none 31x, l n 2x, dy n 2x, aiin ain 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.015 ± 0.020; moved: none 12x, al am 8x, al am ar 4x, aiin al 2x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  written, hand 1, herbal: side 0 26 pages, 2652 words, 6.42 a line, sheets A1 A3 C1 C2 D3 F2 G1 G3 O1 Q1; side 1 25 pages, 2376 words, 6.81 a line, sheets A1 A2 A3 A4 B1 B2 C3 C4 D1 D3 D4 E3 E4 F2 F4 G1
+    all words              moved 0, gain 0.000; null lines 0.023 ± 0.036, z -0.6
+                           null pages 0.024 ± 0.031, z -0.8
+                           planted fashion of pieces (al am; nothing renamed; 86% of their words dealt to another page): gain 0.011 ± 0.044, highest 0.271; the manuscript z -0.3; moved: none 26x, ol or 6x, ain ar 3x, aiin ain ar ol or 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.008 ± 0.020; moved: none 28x, ol or 5x, al ar 3x, ain ar 1x
+    without the last word  moved 0, gain 0.000; null lines 0.002 ± 0.007, z -0.3
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  written, hand 1, pharma: side 0 8 pages, 1256 words, 11.02 a line, sheets O2 S1 S2; side 1 7 pages, 968 words, 9.78 a line, sheets O2 S1 S2
+    all words              moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+                           null pages 0.000 ± 0.002, z +0.0
+                           planted fashion of pieces (al am; nothing renamed; 72% of their words dealt to another page): gain 0.000 ± 0.000, highest 0.000; the manuscript z +0.0; moved: none 40x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.000 ± 0.000; moved: none 38x, ol or 2x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  written, hand 2: side 0 22 pages, 6959 words, 8.74 a line, sheets D2 M1 M2 M3 M4 M5; side 1 22 pages, 3691 words, 9.32 a line, sheets D2 E1 E2 F3 G2 N1
+    all words              moved 0, gain 0.000; null lines 0.008 ± 0.026, z -0.3
+                           null pages 0.007 ± 0.014, z -0.5
+                           planted fashion of pieces (al am; nothing renamed; 91% of their words dealt to another page): gain 0.005 ± 0.012, highest 0.049; the manuscript z -0.5; moved: none 27x, ol or 3x, al am ar 3x, am ar 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.045 ± 0.024; moved: al am 19x, al am ar 8x, ain al am ar 3x, aiin al am 2x
+    without the last word  moved 0, gain 0.000; null lines 0.001 ± 0.005, z -0.2
+    last words only        moved 2, gain 0.001; null lines 0.000 ± 0.002, z +0.3; moved: am -> y (0.77; itself 0.89); y -> am (0.76; itself 0.65)
+
+  written, hand 2, baths: side 0 10 pages, 3320 words, 8.76 a line, sheets M1 M3 M4 M5; side 1 9 pages, 2893 words, 8.36 a line, sheets M1 M2 M3 M4
+    all words              moved 4, gain 0.026; null lines 0.004 ± 0.009, z +2.5; moved: aiin -> ar (0.92; itself 0.97); ar -> aiin (0.93; itself 0.87); ol -> or (0.97; itself 0.96); or -> ol (0.75; itself 0.74)
+                           null pages 0.004 ± 0.010, z +2.3
+                             aiin side 0: bare 4.5, in a word 42.2 per 1000, last in the line 6%   side 1: bare 6.9, in a word 66.4 per 1000, last in the line 9%
+                             ar   side 0: bare 2.1, in a word 53.0 per 1000, last in the line 8%   side 1: bare 3.1, in a word 39.4 per 1000, last in the line 8%
+                             ol   side 0: bare 0.0, in a word 62.7 per 1000, last in the line 9%   side 1: bare 0.0, in a word 57.7 per 1000, last in the line 10%
+                             or   side 0: bare 0.0, in a word 24.1 per 1000, last in the line 19%   side 1: bare 0.0, in a word 25.9 per 1000, last in the line 16%
+                           planted fashion of pieces (aiin ar ol or; nothing renamed; 75% of their words dealt to another page): gain 0.013 ± 0.029, highest 0.140; the manuscript z +0.4; moved: none 18x, l r 7x, aiin ar 6x, aiin ar l ol or r 3x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.002 ± 0.005; moved: none 23x, aiin ar 9x, l r 7x, aiin ar l r 1x
+    without the last word  moved 4, gain 0.005; null lines 0.003 ± 0.010, z +0.3; moved: aiin -> ar (0.94; itself 0.98); ar -> aiin (0.94; itself 0.91); ol -> or (0.97; itself 0.96); or -> ol (0.70; itself 0.70)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  written, hand 2, herbal: side 0 10 pages, 1160 words, 9.06 a line, sheets E1 E2 G2; side 1 9 pages, 1111 words, 9.58 a line, sheets D2 E2 F3
+    all words              moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+                           null pages 0.000 ± 0.002, z +0.0
+                           planted fashion of pieces (al am; nothing renamed; 78% of their words dealt to another page): gain 0.000 ± 0.000, highest 0.000; the manuscript z +0.0; moved: none 40x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.000 ± 0.000; moved: none 40x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  written, hand 3: side 0 14 pages, 6797 words, 10.07 a line, sheets T1 T2 T3 T5 T6; side 1 13 pages, 4636 words, 9.74 a line, sheets H2 Q2 T2 T3 T4
+    all words              moved 0, gain 0.000; null lines 0.004 ± 0.008, z -0.5
+                           null pages 0.011 ± 0.014, z -0.8
+                           planted fashion of pieces (al am; nothing renamed; 89% of their words dealt to another page): gain 0.003 ± 0.005, highest 0.020; the manuscript z -0.6; moved: al ar 20x, none 19x, al am 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.029 ± 0.012; moved: al am ar 20x, al am 13x, al ar 3x, am ar 2x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z -0.2
+    last words only        moved 0, gain 0.000; null lines 0.005 ± 0.013, z -0.4
+
+  written, hand 3, no drawings: side 0 12 pages, 5837 words, 10.01 a line, sheets H2 T1 T2 T5 T6; side 1 12 pages, 5282 words, 9.93 a line, sheets H2 T2 T3 T4 T5
+    all words              moved 2, gain 0.006; null lines 0.002 ± 0.005, z +0.8; moved: aiin -> al (0.98; itself 0.97); al -> aiin (0.97; itself 0.98)
+                           null pages 0.010 ± 0.015, z -0.3
+                             aiin side 0: bare 14.7, in a word 69.0 per 1000, last in the line 6%   side 1: bare 23.9, in a word 127.2 per 1000, last in the line 4%
+                             al   side 0: bare 12.3, in a word 62.5 per 1000, last in the line 9%   side 1: bare 12.9, in a word 52.6 per 1000, last in the line 14%
+                           planted fashion of pieces (aiin al; nothing renamed; 86% of their words dealt to another page): gain 0.003 ± 0.007, highest 0.029; the manuscript z +0.4; moved: none 23x, al ar 13x, al am ar 4x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.026 ± 0.012; moved: al am 29x, al am ar 7x, al ar 2x, am ar 1x
+    without the last word  moved 3, gain 0.009; null lines 0.002 ± 0.005, z +1.5; moved: aiin -> ar (0.98; itself 0.96); al -> aiin (0.97; itself 0.97); ar -> al (0.99; itself 0.99)
+    last words only        moved 0, gain 0.000; null lines 0.010 ± 0.030, z -0.3
+
+  clean, hand 1: side 0 33 pages, 3934 words, 7.96 a line, sheets A1 A3 C1 C2 G1 G3 O1 O2 Q1 S1 S2; side 1 33 pages, 3263 words, 6.65 a line, sheets A1 A2 A3 A4 B1 B2 C2 C3 C4 D1 D3 D4 E3 E4 F2 F4 G1
+    all words              moved 0, gain 0.000; null lines 0.021 ± 0.027, z -0.8
+                           null pages 0.033 ± 0.030, z -1.1
+                           planted fashion of pieces (al am; nothing renamed; 88% of their words dealt to another page): gain 0.000 ± 0.002, highest 0.009; the manuscript z -0.2; moved: none 36x, aiin ain 2x, aiin ain l n 1x, l n 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.017 ± 0.021; moved: none 8x, al am 6x, l n 3x, ain al am ar 2x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  clean, hand 1, herbal: side 0 25 pages, 2457 words, 6.19 a line, sheets A1 A3 C1 C2 D3 F2 F4 G1 G3 O1 Q1; side 1 25 pages, 2364 words, 6.75 a line, sheets A1 A2 A4 B1 B2 C2 C3 C4 D1 D3 D4 E3 E4 F2 F4 G1
+    all words              moved 0, gain 0.000; null lines 0.018 ± 0.032, z -0.6
+                           null pages 0.014 ± 0.023, z -0.6
+                           planted fashion of pieces (al am; nothing renamed; 86% of their words dealt to another page): gain 0.016 ± 0.046, highest 0.227; the manuscript z -0.4; moved: none 18x, ol or 7x, ain ar 3x, aiin ain ol or 3x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.010 ± 0.028; moved: none 25x, ol or 4x, ain ar 2x, aiin am 1x
+    without the last word  moved 0, gain 0.000; null lines 0.002 ± 0.007, z -0.2
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  clean, hand 1, pharma: side 0 8 pages, 1232 words, 10.81 a line, sheets O2 S1 S2; side 1 7 pages, 944 words, 9.54 a line, sheets O2 S1 S2
+    all words              moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+                           null pages 0.000 ± 0.002, z +0.0
+                           planted fashion of pieces (al am; nothing renamed; 71% of their words dealt to another page): gain 0.000 ± 0.000, highest 0.000; the manuscript z +0.0; moved: none 40x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.000 ± 0.001; moved: none 38x, ol or 2x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z -0.1
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  clean, hand 2: side 0 22 pages, 6922 words, 8.70 a line, sheets D2 M1 M2 M3 M4 M5; side 1 22 pages, 3635 words, 9.18 a line, sheets D2 E1 E2 F3 G2 N1
+    all words              moved 2, gain 0.002; null lines 0.006 ± 0.022, z -0.2; moved: ain -> al (0.97; itself 0.97); al -> ain (0.99; itself 0.99)
+                           null pages 0.006 ± 0.016, z -0.3
+                             ain  side 0: bare 3.6, in a word 65.7 per 1000, last in the line 5%   side 1: bare 3.9, in a word 25.0 per 1000, last in the line 21%
+                             al   side 0: bare 3.2, in a word 57.4 per 1000, last in the line 15%   side 1: bare 5.0, in a word 37.7 per 1000, last in the line 4%
+                           planted fashion of pieces (ain al; nothing renamed; 89% of their words dealt to another page): gain 0.009 ± 0.017, highest 0.070; the manuscript z -0.4; moved: none 26x, aiin am ar 4x, am ar ol or 3x, al am ar 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.043 ± 0.016; moved: al am 31x, al am ar 3x, aiin al am ar 2x, aiin al am ar ol or 1x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z -0.1
+    last words only        moved 2, gain 0.004; null lines 0.000 ± 0.002, z +2.2; moved: am -> y (0.77; itself 0.89); y -> am (0.77; itself 0.65)
+
+  clean, hand 2, baths: side 0 10 pages, 3276 words, 8.67 a line, sheets M1 M2 M3 M4 M5; side 1 9 pages, 2901 words, 8.36 a line, sheets M1 M2 M3 M4
+    all words              moved 2, gain 0.065; null lines 0.002 ± 0.005, z +13.2; moved: ol -> or (0.98; itself 0.94); or -> ol (0.67; itself 0.65)
+                           null pages 0.004 ± 0.009, z +6.9
+                             ol   side 0: bare 0.0, in a word 59.2 per 1000, last in the line 9%   side 1: bare 0.0, in a word 50.3 per 1000, last in the line 12%
+                             or   side 0: bare 0.0, in a word 21.7 per 1000, last in the line 21%   side 1: bare 0.0, in a word 23.4 per 1000, last in the line 18%
+                           planted fashion of pieces (ol or; nothing renamed; 90% of their words dealt to another page): gain 0.001 ± 0.003, highest 0.019; the manuscript z +18.3; moved: none 31x, aiin ar 5x, aiin ar l r 2x, l r 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.004 ± 0.010; moved: none 26x, aiin ar 10x, l r 3x, aiin ar l r 1x
+    without the last word  moved 0, gain 0.000; null lines 0.001 ± 0.006, z -0.3
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  clean, hand 2, herbal: side 0 10 pages, 1139 words, 8.90 a line, sheets E1 E2 G2; side 1 9 pages, 1089 words, 9.39 a line, sheets D2 E2 F3
+    all words              moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+                           null pages 0.000 ± 0.002, z +0.0
+                           planted fashion of pieces (al am; nothing renamed; 78% of their words dealt to another page): gain 0.000 ± 0.000, highest 0.000; the manuscript z +0.0; moved: none 40x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.000 ± 0.000; moved: none 40x
+    without the last word  moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  clean, hand 3: side 0 14 pages, 6351 words, 9.97 a line, sheets Q2 T1 T2 T3 T5 T6; side 1 13 pages, 4972 words, 9.67 a line, sheets H2 Q2 T2 T3 T4 T5
+    all words              moved 0, gain 0.000; null lines 0.009 ± 0.017, z -0.5
+                           null pages 0.009 ± 0.011, z -0.8
+                           planted fashion of pieces (al am; nothing renamed; 90% of their words dealt to another page): gain 0.006 ± 0.010, highest 0.038; the manuscript z -0.6; moved: none 16x, al ar 14x, al am ar 4x, am ar 4x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.026 ± 0.010; moved: al am 20x, al am ar 17x, aiin al am ar 2x, al ar 1x
+    without the last word  moved 0, gain 0.000; null lines 0.001 ± 0.002, z -0.3
+    last words only        moved 0, gain 0.000; null lines 0.003 ± 0.012, z -0.3
+
+  clean, hand 3, no drawings: side 0 12 pages, 5781 words, 9.92 a line, sheets H2 T1 T2 T5 T6; side 1 12 pages, 5229 words, 9.83 a line, sheets H2 T2 T3 T4 T5
+    all words              moved 2, gain 0.013; null lines 0.002 ± 0.004, z +2.6; moved: aiin -> al (0.97; itself 0.96); al -> aiin (0.97; itself 0.98)
+                           null pages 0.009 ± 0.014, z +0.3
+                             aiin side 0: bare 16.3, in a word 68.0 per 1000, last in the line 6%   side 1: bare 24.5, in a word 127.9 per 1000, last in the line 5%
+                             al   side 0: bare 12.5, in a word 63.1 per 1000, last in the line 9%   side 1: bare 13.2, in a word 52.8 per 1000, last in the line 14%
+                           planted fashion of pieces (aiin al; nothing renamed; 85% of their words dealt to another page): gain 0.005 ± 0.008, highest 0.036; the manuscript z +1.1; moved: none 20x, al ar 15x, al am ar 2x, aiin ain am 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.027 ± 0.013; moved: al am 27x, al am ar 7x, am ar 3x, none 2x
+    without the last word  moved 2, gain 0.017; null lines 0.001 ± 0.003, z +5.0; moved: aiin -> al (0.97; itself 0.95); al -> aiin (0.97; itself 0.97)
+    last words only        moved 0, gain 0.000; null lines 0.009 ± 0.029, z -0.3
+
+  careful, hand 1: side 0 40 pages, 5286 words, 8.94 a line, sheets A1 A3 C1 C2 C4 D3 G1 G3 G4 O1 O2 Q1 S1 S2; side 1 40 pages, 4125 words, 7.39 a line, sheets A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D3 D4 E3 E4 F2 F4 G1
+    all words              moved 0, gain 0.000; null lines 0.008 ± 0.011, z -0.7
+                           null pages 0.008 ± 0.009, z -0.9
+                           planted fashion of pieces (al am; nothing renamed; 85% of their words dealt to another page): gain 0.009 ± 0.053, highest 0.334; the manuscript z -0.2; moved: none 36x, aiin ain al ar 1x, dy n 1x, aiin al 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.003 ± 0.007; moved: none 23x, al am 9x, aiin al 2x, aiin ain am ar 1x
+    without the last word  moved 2, gain 0.006; null lines 0.000 ± 0.002, z +2.8; moved: aiin -> al (0.94; itself 0.96); al -> aiin (0.99; itself 0.96)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  careful, hand 1, herbal: side 0 32 pages, 3149 words, 7.44 a line, sheets A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D3 D4 E3 E4 F2 F4 G1; side 1 31 pages, 3439 words, 7.19 a line, sheets A1 A3 C1 C2 C4 D1 D3 D4 F2 G1 G3 G4 O1 Q1
+    all words              moved 0, gain 0.000; null lines 0.015 ± 0.016, z -0.9
+                           null pages 0.014 ± 0.014, z -1.0
+                           planted fashion of pieces (al am; nothing renamed; 82% of their words dealt to another page): gain 0.002 ± 0.008, highest 0.042; the manuscript z -0.3; moved: none 32x, aiin ain al ar 3x, ain ar 3x, ain al ar 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.007 ± 0.021; moved: none 23x, ain ar 5x, al am 3x, aiin ain am 1x
+    without the last word  moved 2, gain 0.005; null lines 0.002 ± 0.006, z +0.5; moved: aiin -> al (0.99; itself 0.98); al -> aiin (0.96; itself 0.97)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  careful, hand 1, pharma: side 0 8 pages, 1333 words, 11.69 a line, sheets O2 S1 S2; side 1 8 pages, 1262 words, 11.58 a line, sheets O2 S1 S2
+    all words              moved 0, gain 0.000; null lines 0.005 ± 0.009, z -0.6
+                           null pages 0.006 ± 0.011, z -0.5
+                           planted fashion of pieces (al am; nothing renamed; 68% of their words dealt to another page): gain 0.003 ± 0.008, highest 0.034; the manuscript z -0.4; moved: none 29x, al ar 11x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.000 ± 0.000; moved: none 40x
+    without the last word  moved 0, gain 0.000; null lines 0.001 ± 0.003, z -0.2
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  careful, hand 2: side 0 23 pages, 8416 words, 10.28 a line, sheets D2 F3 M1 M2 M3 M4 M5 N1; side 1 22 pages, 4195 words, 10.90 a line, sheets D2 E1 E2 F3 G2 N1
+    all words              moved 5, gain 0.053; null lines 0.015 ± 0.022, z +1.8; moved: aiin -> al (1.00; itself 0.99); al -> am (0.99; itself 0.98); am -> aiin (0.98; itself 0.95); ol -> or (0.77; itself 0.82); or -> ol (0.79; itself 0.74)
+                           null pages 0.019 ± 0.018, z +1.9
+                             aiin side 0: bare 12.2, in a word 38.5 per 1000, last in the line 8%   side 1: bare 39.6, in a word 74.1 per 1000, last in the line 10%
+                             al   side 0: bare 11.4, in a word 49.5 per 1000, last in the line 12%   side 1: bare 16.9, in a word 34.8 per 1000, last in the line 3%
+                             am   side 0: bare 2.6, in a word 4.2 per 1000, last in the line 89%   side 1: bare 9.1, in a word 20.7 per 1000, last in the line 69%
+                             ol   side 0: bare 0.0, in a word 43.6 per 1000, last in the line 2%   side 1: bare 0.0, in a word 33.1 per 1000, last in the line 1%
+                             or   side 0: bare 0.0, in a word 12.8 per 1000, last in the line 5%   side 1: bare 0.0, in a word 20.5 per 1000, last in the line 5%
+                           planted fashion of pieces (aiin al am ol or; nothing renamed; 61% of their words dealt to another page): gain 0.068 ± 0.025, highest 0.111; the manuscript z -0.6; moved: aiin al am ol or 26x, aiin al am ar ol or 6x, aiin am ol or 3x, aiin al am 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.040 ± 0.014; moved: al am ar 9x, aiin al am ar 7x, al am 7x, al am ol or 6x
+    without the last word  moved 2, gain 0.009; null lines 0.010 ± 0.022, z -0.1; moved: ol -> or (0.76; itself 0.82); or -> ol (0.80; itself 0.73)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  careful, hand 2, baths: side 0 10 pages, 3972 words, 10.43 a line, sheets M1 M3 M4 M5; side 1 9 pages, 3418 words, 9.82 a line, sheets M1 M2 M3 M4
+    all words              moved 2, gain 0.047; null lines 0.033 ± 0.035, z +0.4; moved: ol -> or (0.99; itself 0.96); or -> ol (0.92; itself 0.90)
+                           null pages 0.027 ± 0.033, z +0.6
+                             ol   side 0: bare 0.0, in a word 46.8 per 1000, last in the line 2%   side 1: bare 0.0, in a word 46.2 per 1000, last in the line 3%
+                             or   side 0: bare 0.0, in a word 10.3 per 1000, last in the line 7%   side 1: bare 0.0, in a word 14.9 per 1000, last in the line 4%
+                           planted fashion of pieces (ol or; nothing renamed; 91% of their words dealt to another page): gain 0.035 ± 0.026, highest 0.098; the manuscript z +0.4; moved: ol or 29x, aiin ar ol or 7x, aiin al 1x, aiin al ar ol or 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.038 ± 0.039; moved: ol or 22x, none 9x, aiin ar ol or 5x, aiin ar 4x
+    without the last word  moved 0, gain 0.000; null lines 0.021 ± 0.032, z -0.7
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  careful, hand 2, herbal: side 0 10 pages, 1216 words, 10.22 a line, sheets E1 E2 G2; side 1 10 pages, 1440 words, 10.83 a line, sheets D2 E2 F3
+    all words              moved 0, gain 0.000; null lines 0.005 ± 0.012, z -0.4
+                           null pages 0.005 ± 0.014, z -0.3
+                           planted fashion of pieces (al am; nothing renamed; 65% of their words dealt to another page): gain 0.001 ± 0.004, highest 0.023; the manuscript z -0.2; moved: none 38x, al ar 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.001 ± 0.004; moved: none 29x, al ar 10x, am ar 1x
+    without the last word  moved 0, gain 0.000; null lines 0.005 ± 0.010, z -0.5
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  careful, hand 3: side 0 15 pages, 7749 words, 11.92 a line, sheets H2 Q2 T1 T5 T6; side 1 14 pages, 6284 words, 12.06 a line, sheets Q2 T2 T3 T4
+    all words              moved 3, gain 0.028; null lines 0.006 ± 0.010, z +2.3; moved: al -> ar (1.00; itself 0.97); am -> al (0.99; itself 0.99); ar -> am (0.99; itself 1.00)
+                           null pages 0.011 ± 0.012, z +1.4
+                             al   side 0: bare 31.2, in a word 62.5 per 1000, last in the line 8%   side 1: bare 26.9, in a word 25.6 per 1000, last in the line 11%
+                             am   side 0: bare 10.2, in a word 13.3 per 1000, last in the line 71%   side 1: bare 6.8, in a word 11.8 per 1000, last in the line 85%
+                             ar   side 0: bare 29.2, in a word 51.1 per 1000, last in the line 5%   side 1: bare 30.9, in a word 51.1 per 1000, last in the line 5%
+                           planted fashion of pieces (al am ar; nothing renamed; 70% of their words dealt to another page): gain 0.030 ± 0.013, highest 0.066; the manuscript z -0.1; moved: al am ar 19x, al am 18x, aiin al am 2x, al am ar edy ey 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.004 ± 0.004; moved: al am ar 15x, none 8x, al am 7x, am ar 5x
+    without the last word  moved 2, gain 0.013; null lines 0.004 ± 0.007, z +1.3; moved: al -> ar (0.99; itself 0.97); ar -> al (0.99; itself 1.00)
+    last words only        moved 0, gain 0.000; null lines 0.005 ± 0.012, z -0.4
+
+  careful, hand 3, no drawings: side 0 12 pages, 7059 words, 12.13 a line, sheets H2 T1 T5 T6; side 1 12 pages, 6423 words, 12.01 a line, sheets T2 T3 T4 T5
+    all words              moved 2, gain 0.062; null lines 0.005 ± 0.005, z +11.2; moved: al -> am (0.99; itself 0.95); am -> al (0.99; itself 0.97)
+                           null pages 0.016 ± 0.022, z +2.1
+                             al   side 0: bare 30.7, in a word 64.6 per 1000, last in the line 8%   side 1: bare 29.1, in a word 25.5 per 1000, last in the line 10%
+                             am   side 0: bare 10.1, in a word 12.5 per 1000, last in the line 71%   side 1: bare 7.0, in a word 12.8 per 1000, last in the line 83%
+                           planted fashion of pieces (al am; nothing renamed; 84% of their words dealt to another page): gain 0.055 ± 0.018, highest 0.104; the manuscript z +0.4; moved: al am 34x, al am ar 4x, aiin al am 1x, al am ol or 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.005 ± 0.008; moved: al am ar 17x, al am 6x, am ar 5x, none 4x
+    without the last word  moved 2, gain 0.019; null lines 0.003 ± 0.003, z +5.3; moved: al -> ar (0.98; itself 0.95); ar -> al (0.98; itself 1.00)
+    last words only        moved 0, gain 0.000; null lines 0.001 ± 0.005, z -0.3
+
+  loose, hand 1: side 0 45 pages, 6302 words, 9.08 a line, sheets A1 A2 A3 C1 C4 D3 F2 G1 G3 G4 O1 O2 Q1 S1 S2; side 1 44 pages, 4287 words, 7.56 a line, sheets A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D3 D4 E3 E4 F2 F4 G1 G4
+    all words              moved 2, gain 0.008; null lines 0.009 ± 0.009, z -0.2; moved: al -> am (0.99; itself 0.98); am -> al (0.99; itself 0.99)
+                           null pages 0.007 ± 0.006, z +0.1
+                             al   side 0: bare 7.9, in a word 28.2 per 1000, last in the line 20%   side 1: bare 1.2, in a word 22.6 per 1000, last in the line 23%
+                             am   side 0: bare 2.9, in a word 14.6 per 1000, last in the line 53%   side 1: bare 1.4, in a word 8.9 per 1000, last in the line 61%
+                           planted fashion of pieces (al am; nothing renamed; 87% of their words dealt to another page): gain 0.010 ± 0.011, highest 0.046; the manuscript z -0.2; moved: al am 33x, none 3x, aiin al am 3x, aiin ain al am 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.001 ± 0.002; moved: none 27x, al am 6x, aiin al 2x, aiin ain al 1x
+    without the last word  moved 2, gain 0.020; null lines 0.000 ± 0.002, z +9.8; moved: aiin -> al (0.96; itself 0.97); al -> aiin (0.99; itself 0.97)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  loose, hand 1, herbal: side 0 36 pages, 4164 words, 7.37 a line, sheets A1 A2 A3 A4 C1 C4 D1 D3 F2 G1 G3 G4 O1 Q1; side 1 36 pages, 3484 words, 7.78 a line, sheets A1 A2 B1 B2 B3 B4 C2 C3 C4 D3 D4 E3 E4 F2 F4 G4
+    all words              moved 0, gain 0.000; null lines 0.013 ± 0.018, z -0.7
+                           null pages 0.012 ± 0.012, z -1.0
+                           planted fashion of pieces (al am; nothing renamed; 85% of their words dealt to another page): gain 0.004 ± 0.006, highest 0.033; the manuscript z -0.6; moved: none 22x, aiin al 6x, ol or 5x, ain ar 4x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.004 ± 0.008; moved: none 19x, al am 4x, aiin al am 3x, aiin ain ar 2x
+    without the last word  moved 2, gain 0.013; null lines 0.004 ± 0.007, z +1.3; moved: aiin -> al (0.97; itself 0.98); al -> aiin (0.99; itself 0.98)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  loose, hand 1, pharma: side 0 8 pages, 1375 words, 12.17 a line, sheets O2 S1 S2; side 1 8 pages, 1321 words, 12.01 a line, sheets O2 S1 S2
+    all words              moved 0, gain 0.000; null lines 0.009 ± 0.020, z -0.4
+                           null pages 0.004 ± 0.009, z -0.4
+                           planted fashion of pieces (al am; nothing renamed; 69% of their words dealt to another page): gain 0.005 ± 0.012, highest 0.045; the manuscript z -0.4; moved: none 26x, al ar 14x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.000 ± 0.000; moved: none 40x
+    without the last word  moved 0, gain 0.000; null lines 0.002 ± 0.011, z -0.2
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  loose, hand 2: side 0 23 pages, 9141 words, 10.70 a line, sheets F3 M1 M2 M3 M4 M5 N1; side 1 22 pages, 3904 words, 11.12 a line, sheets D2 E1 E2 F3 G2 N1
+    all words              moved 6, gain 0.105; null lines 0.023 ± 0.023, z +3.6; moved: aiin -> al (1.00; itself 0.96); ain -> am (0.93; itself 0.92); al -> ain (0.99; itself 0.99); am -> aiin (0.99; itself 0.95); ol -> or (0.82; itself 0.87); or -> ol (0.89; itself 0.84)
+                           null pages 0.021 ± 0.022, z +3.8
+                             aiin side 0: bare 10.8, in a word 43.3 per 1000, last in the line 8%   side 1: bare 33.0, in a word 71.7 per 1000, last in the line 10%
+                             ain  side 0: bare 5.7, in a word 49.3 per 1000, last in the line 6%   side 1: bare 4.4, in a word 17.9 per 1000, last in the line 20%
+                             al   side 0: bare 8.4, in a word 51.7 per 1000, last in the line 11%   side 1: bare 11.0, in a word 34.8 per 1000, last in the line 4%
+                             am   side 0: bare 2.3, in a word 5.1 per 1000, last in the line 87%   side 1: bare 6.7, in a word 22.3 per 1000, last in the line 69%
+                             ol   side 0: bare 0.0, in a word 44.5 per 1000, last in the line 3%   side 1: bare 0.0, in a word 31.8 per 1000, last in the line 2%
+                             or   side 0: bare 0.0, in a word 13.5 per 1000, last in the line 6%   side 1: bare 0.0, in a word 18.4 per 1000, last in the line 6%
+                           planted fashion of pieces (aiin ain al am ol or; nothing renamed; 52% of their words dealt to another page): gain 0.045 ± 0.019, highest 0.105; the manuscript z +3.2; moved: aiin al am ol or 22x, aiin am ol or 11x, aiin al am ar ol or 4x, aiin am 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.032 ± 0.031; moved: al am ar 8x, al am 6x, al am ar ol or 5x, am ar 4x
+    without the last word  moved 2, gain 0.010; null lines 0.012 ± 0.018, z -0.1; moved: ol -> or (0.81; itself 0.87); or -> ol (0.90; itself 0.83)
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  loose, hand 2, baths: side 0 10 pages, 4084 words, 10.72 a line, sheets M1 M3 M4 M5; side 1 9 pages, 3515 words, 10.10 a line, sheets M1 M2 M3 M4
+    all words              moved 0, gain 0.000; null lines 0.033 ± 0.037, z -0.9
+                           null pages 0.031 ± 0.037, z -0.8
+                           planted fashion of pieces (al am; nothing renamed; 88% of their words dealt to another page): gain 0.032 ± 0.041, highest 0.210; the manuscript z -0.8; moved: ol or 22x, none 10x, aiin ar ol or 6x, aiin ar 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.028 ± 0.033; moved: ol or 18x, none 14x, aiin ar ol or 7x, aiin ar 1x
+    without the last word  moved 0, gain 0.000; null lines 0.015 ± 0.019, z -0.8
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  loose, hand 2, herbal: side 0 10 pages, 1538 words, 11.48 a line, sheets D2 E2 F3; side 1 10 pages, 1273 words, 10.70 a line, sheets E1 E2 G2
+    all words              moved 0, gain 0.000; null lines 0.002 ± 0.008, z -0.2
+                           null pages 0.002 ± 0.008, z -0.2
+                           planted fashion of pieces (al am; nothing renamed; 73% of their words dealt to another page): gain 0.003 ± 0.008, highest 0.040; the manuscript z -0.3; moved: none 32x, al ar 4x, edy ey 3x, aiin ar 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.002 ± 0.007; moved: none 32x, am ar 6x, al ar 2x
+    without the last word  moved 0, gain 0.000; null lines 0.003 ± 0.007, z -0.4
+    last words only        moved 0, gain 0.000; null lines 0.000 ± 0.002, z +0.0
+
+  loose, hand 3: side 0 15 pages, 8114 words, 12.54 a line, sheets H2 Q2 T1 T4 T5 T6; side 1 15 pages, 6603 words, 12.44 a line, sheets Q2 T2 T3 T4 T5
+    all words              moved 3, gain 0.046; null lines 0.006 ± 0.008, z +4.9; moved: al -> ar (0.99; itself 0.95); am -> al (0.99; itself 0.99); ar -> am (1.00; itself 1.00)
+                           null pages 0.010 ± 0.010, z +3.8
+                             al   side 0: bare 26.4, in a word 63.0 per 1000, last in the line 8%   side 1: bare 21.7, in a word 29.2 per 1000, last in the line 10%
+                             am   side 0: bare 9.0, in a word 12.8 per 1000, last in the line 72%   side 1: bare 5.8, in a word 12.9 per 1000, last in the line 84%
+                             ar   side 0: bare 26.6, in a word 52.9 per 1000, last in the line 5%   side 1: bare 19.7, in a word 52.7 per 1000, last in the line 5%
+                           planted fashion of pieces (al am ar; nothing renamed; 70% of their words dealt to another page): gain 0.035 ± 0.017, highest 0.104; the manuscript z +0.6; moved: al am ar 26x, aiin al am ar 8x, al am 3x, aiin al am ar ol or 1x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.004 ± 0.003; moved: al am ar 15x, al am 11x, none 5x, al ar 3x
+    without the last word  moved 2, gain 0.022; null lines 0.002 ± 0.002, z +9.4; moved: al -> ar (0.99; itself 0.95); ar -> al (0.98; itself 1.00)
+    last words only        moved 0, gain 0.000; null lines 0.003 ± 0.010, z -0.3
+
+  loose, hand 3, no drawings: side 0 12 pages, 7306 words, 12.55 a line, sheets H2 T1 T5 T6; side 1 12 pages, 6738 words, 12.59 a line, sheets T2 T3 T4 T5
+    all words              moved 2, gain 0.065; null lines 0.004 ± 0.005, z +11.7; moved: al -> am (0.99; itself 0.95); am -> al (0.99; itself 0.97)
+                           null pages 0.014 ± 0.017, z +3.1
+                             al   side 0: bare 26.6, in a word 65.3 per 1000, last in the line 8%   side 1: bare 22.6, in a word 29.1 per 1000, last in the line 10%
+                             am   side 0: bare 9.2, in a word 12.6 per 1000, last in the line 71%   side 1: bare 5.8, in a word 13.2 per 1000, last in the line 82%
+                           planted fashion of pieces (al am; nothing renamed; 85% of their words dealt to another page): gain 0.043 ± 0.019, highest 0.085; the manuscript z +1.2; moved: al am 29x, al am ar 5x, aiin al am ar 3x, al am edy ey 2x
+                           planted small key (al and am swapped on side 1, no fashion): gain 0.004 ± 0.004; moved: al am ar 16x, al am 8x, am ar 7x, al ar 4x
+    without the last word  moved 2, gain 0.022; null lines 0.002 ± 0.003, z +7.1; moved: al -> ar (0.99; itself 0.95); ar -> al (0.98; itself 1.00)
+    last words only        moved 0, gain 0.000; null lines 0.001 ± 0.004, z -0.3
+
+
+COMPANY
+whose company an ending keeps in the other set: bits a word, below zero its own, above zero the other ending's
+  planted fashion 200 deals; planted key 40 deals for every share of pages; seen = z at least 3 in 90% of the deals
+
+  written, hand 1
+    al/am     300/158  sides: place -0.32 before -0.11 after -0.21 stem +0.01 | outside -0.64; planted fashion (88% of the words on another page) -0.72 ± 0.12, z +0.6, as if swapped +5.5% ± 8.4% | key: 5% z+1 10% z+2 20% z+3 30% z+4 50% z+6 100% z+12; seen from 50% | bound 19.7%
+                     sheets: 10 tested, highest z +2.5 (C1), z of 3 and more: none; above zero: C1 (+0.28); one sheet swapped: z lowest +2.8, median +5.0
+    ar/am     418/158  sides: place -0.63 before -0.15 after -0.20 stem +0.01 | outside -0.98; planted fashion (92% of the words on another page) -0.80 ± 0.11, z -1.7, as if swapped -11.0% ± 6.7% | key: 5% z+1 10% z+2 20% z+4 30% z+5 50% z+7 100% z+15; seen from 30% | bound 14.4%
+                     sheets: 13 tested, highest z +1.2 (Q1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.6, median +6.1
+    al/ar     300/418  sides: place -0.09 before -0.04 after -0.22 stem -0.08 | outside -0.35; planted fashion (92% of the words on another page) -0.27 ± 0.06, z -1.5, as if swapped -15.4% ± 10.5% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+5 100% z+9; seen from 50% | bound 38.2%
+                     sheets: 13 tested, highest z +2.4 (O1), z of 3 and more: none; above zero: O1 (+0.20), S2 (+0.13); one sheet swapped: z lowest +1.9, median +2.9
+    ol/or    1425/984  sides: place -0.07 before -0.05 after -0.10 stem -0.07 | outside -0.22; planted fashion (98% of the words on another page) -0.21 ± 0.03, z -0.6, as if swapped -3.9% ± 6.5% | key: 5% z+1 10% z+2 20% z+3 30% z+5 50% z+7 100% z+15; seen from 30% | bound 50.0%
+                     sheets: 27 tested, highest z +2.1 (D4), z of 3 and more: none; above zero: B3 (+0.01); one sheet swapped: z lowest +2.4, median +4.6
+    aiin/al    1206/300  sides: place -0.15 before +0.01 after -0.19 stem -0.05 | outside -0.34; planted fashion (93% of the words on another page) -0.37 ± 0.05, z +0.6, as if swapped +4.3% ± 6.8% | key: 5% z+2 10% z+3 20% z+4 30% z+6 50% z+7 100% z+15; seen from 20% | bound 16.3%
+                     sheets: 26 tested, highest z +2.2 (B3), z of 3 and more: none; above zero: B3 (+0.10); one sheet swapped: z lowest +3.4, median +4.7
+    aiin/am    1206/158  sides: place -0.64 before -0.20 after -0.24 stem +0.13 | outside -1.08; planted fashion (94% of the words on another page) -1.17 ± 0.11, z +0.9, as if swapped +4.0% ± 4.7% | key: 5% z+4 10% z+5 20% z+7 30% z+8 50% z+10 100% z+21; seen from 10% | bound 5.4%
+                     sheets: 26 tested, highest z +3.5 (C1), z of 3 and more: C1 (-0.20, z +3.5); above zero: none; one sheet swapped: z lowest +6.2, median +9.2
+    aiin/ain   1206/220  sides: place -0.02 before -0.07 after -0.15 stem +0.06 | outside -0.24; planted fashion (94% of the words on another page) -0.31 ± 0.05, z +1.5, as if swapped +11.5% ± 7.5% | key: 5% z+1 10% z+2 20% z+3 30% z+5 50% z+7 100% z+13; seen from 30% | bound 12.5%
+                     sheets: 26 tested, highest z +3.2 (E3), z of 3 and more: E3 (+0.12, z +3.2); above zero: B3 (+0.07), D3 (+0.03), E3 (+0.12); one sheet swapped: z lowest +2.5, median +4.3
+    ain/am     220/158  sides: place -0.37 before -0.00 after +0.01 stem +0.00 | outside -0.36; planted fashion (90% of the words on another page) -0.60 ± 0.10, z +2.4, as if swapped +19.9% ± 8.4% | key: 5% z+1 10% z+1 20% z+3 30% z+4 50% z+5 100% z+12; seen from 50% | bound 26.6%
+                     sheets: 4 tested, highest z -0.1 (O2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.2, median +6.7
+
+  written, hand 1, herbal
+    al/am     214/121  too few on one of the sides
+    ar/am     315/121  too few on one of the sides
+    al/ar     214/315  sides: place +0.01 before -0.06 after -0.28 stem -0.02 | outside -0.33; planted fashion (90% of the words on another page) -0.28 ± 0.10, z -0.6, as if swapped -9.9% ± 17.2% | key: 5% z+0 10% z+0 20% z+1 30% z+2 50% z+3 100% z+6; seen from 100% | bound 36.4%
+                     sheets: 10 tested, highest z +2.9 (O1), z of 3 and more: none; above zero: O1 (+0.25); one sheet swapped: z lowest +1.8, median +3.2
+    ol/or     999/782  sides: place -0.06 before -0.04 after -0.09 stem -0.08 | outside -0.19; planted fashion (98% of the words on another page) -0.21 ± 0.04, z +0.6, as if swapped +5.2% ± 9.0% | key: 5% z+0 10% z+1 20% z+2 30% z+3 50% z+5 100% z+11; seen from 50% | bound 50.0%
+                     sheets: 24 tested, highest z +1.6 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.2, median +4.2
+    aiin/al     942/214  sides: place -0.14 before -0.01 after -0.26 stem -0.24 | outside -0.40; planted fashion (93% of the words on another page) -0.44 ± 0.07, z +0.6, as if swapped +4.3% ± 7.5% | key: 5% z+2 10% z+2 20% z+4 30% z+5 50% z+6 100% z+13; seen from 30% | bound 14.9%
+                     sheets: 23 tested, highest z +2.0 (B3), z of 3 and more: none; above zero: B3 (+0.08); one sheet swapped: z lowest +3.3, median +4.5
+    aiin/am     942/121  too few on one of the sides
+    aiin/ain    942/165  sides: place +0.00 before -0.22 after -0.18 stem -0.10 | outside -0.40; planted fashion (96% of the words on another page) -0.40 ± 0.06, z -0.0, as if swapped -0.1% ± 7.8% | key: 5% z+1 10% z+2 20% z+3 30% z+4 50% z+6 100% z+13; seen from 30% | bound 11.9%
+                     sheets: 23 tested, highest z +2.4 (E3), z of 3 and more: none; above zero: E3 (+0.04); one sheet swapped: z lowest +2.5, median +4.1
+    ain/am     165/121  too few on one of the sides
+
+  written, hand 1, pharma
+    al/am      80/36   too few on one of the sides
+    ar/am      83/36   too few on one of the sides
+    al/ar      80/83   sides: place -0.03 before +0.02 after -0.14 stem -0.05 | outside -0.16; planted fashion (73% of the words on another page) -0.23 ± 0.12, z +0.6, as if swapped +15.9% ± 25.9% | key: 5% z+0 10% z+0 20% z+0 30% z+1 50% z+2 100% z+4; seen from 100% | bound 48.5%
+                     sheets: 3 tested, highest z +1.9 (O2), z of 3 and more: none; above zero: O2 (+0.00), S2 (+0.15); one sheet swapped: z lowest +1.8, median +3.2
+    ol/or     409/197  sides: place -0.04 before -0.02 after -0.13 stem -0.18 | outside -0.19; planted fashion (88% of the words on another page) -0.20 ± 0.04, z +0.0, as if swapped +0.4% ± 9.3% | key: 5% z+2 10% z+2 20% z+2 30% z+4 50% z+6 100% z+11; seen from 50% | bound 32.0%
+                     sheets: 3 tested, highest z +1.6 (S1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.3, median +7.7
+    aiin/al     239/80   sides: place -0.16 before -0.12 after -0.25 stem -0.28 | outside -0.53; planted fashion (73% of the words on another page) -0.41 ± 0.07, z -1.7, as if swapped -14.3% ± 8.3% | key: 5% z+2 10% z+2 20% z+2 30% z+4 50% z+7 100% z+12; seen from 50% | bound 21.4%
+                     sheets: 3 tested, highest z +1.0 (O2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.9, median +7.5
+    aiin/am     239/36   too few on one of the sides
+    aiin/ain    239/41   too few on one of the sides
+    ain/am      41/36   too few on one of the sides
+
+  written, hand 2
+    al/am     584/179  sides: place -1.62 before -0.13 after -0.04 stem -0.32 | outside -1.79; planted fashion (91% of the words on another page) -1.80 ± 0.07, z +0.1, as if swapped +0.3% ± 2.0% | key: 5% z+3 10% z+4 20% z+10 30% z+17 50% z+27 100% z+51; seen from 20% | bound 6.7%
+                     sheets: 10 tested, highest z +1.8 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.3, median +19.3
+    ar/am     832/179  sides: place -2.49 before -0.08 after -0.51 stem -0.22 | outside -3.08; planted fashion (89% of the words on another page) -2.52 ± 0.19, z -3.0, as if swapped -11.3% ± 3.8% | key: 5% z+2 10% z+4 20% z+6 30% z+9 50% z+14 100% z+26; seen from 20% | bound 4.7%
+                     sheets: 11 tested, highest z +2.3 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +16.1, median +23.9
+    al/ar     584/832  sides: place -0.01 before -0.04 after -0.35 stem -0.06 | outside -0.40; planted fashion (88% of the words on another page) -0.48 ± 0.02, z +3.5, as if swapped +8.5% ± 2.4% | key: 5% z+2 10% z+5 20% z+8 30% z+13 50% z+21 100% z+41; seen from 20% | bound 39.6%
+                     sheets: 11 tested, highest z +3.0 (D2), z of 3 and more: D2 (-0.00, z +3.0); above zero: none; one sheet swapped: z lowest +6.0, median +10.9
+    ol/or     535/282  sides: place +0.02 before +0.06 after -0.47 stem -0.11 | outside -0.39; planted fashion (94% of the words on another page) -0.45 ± 0.05, z +1.3, as if swapped +7.1% ± 5.4% | key: 5% z+1 10% z+2 20% z+4 30% z+6 50% z+10 100% z+19; seen from 30% | bound 32.3%
+                     sheets: 10 tested, highest z +1.4 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.4, median +8.4
+    aiin/al     909/584  sides: place -0.02 before -0.06 after -0.21 stem -0.12 | outside -0.28; planted fashion (88% of the words on another page) -0.36 ± 0.02, z +3.4, as if swapped +10.0% ± 2.9% | key: 5% z+2 10% z+4 20% z+7 30% z+13 50% z+16 100% z+34; seen from 30% | bound 37.3%
+                     sheets: 11 tested, highest z +2.1 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.6, median +6.8
+    aiin/am     909/179  sides: place -2.32 before -0.08 after -0.47 stem -0.24 | outside -2.88; planted fashion (90% of the words on another page) -2.48 ± 0.17, z -2.4, as if swapped -8.1% ± 3.5% | key: 5% z+3 10% z+4 20% z+6 30% z+11 50% z+14 100% z+29; seen from 20% | bound 4.3%
+                     sheets: 11 tested, highest z +3.3 (M1), z of 3 and more: M1 (-1.44, z +3.3); above zero: none; one sheet swapped: z lowest +15.5, median +20.2
+    aiin/ain    909/587  sides: place +0.02 before -0.02 after -0.00 stem -0.12 | outside -0.01; planted fashion (89% of the words on another page) -0.07 ± 0.02, z +3.5, as if swapped +43.8% ± 12.4% | key: 5% z+0 10% z+1 20% z+2 30% z+3 50% z+4 100% z+8; seen from 100% | bound 50.0%
+                     sheets: 11 tested, highest z +4.0 (M3), z of 3 and more: M3 (+0.19, z +4.0); above zero: M1 (+0.00), M3 (+0.19); one sheet swapped: z lowest -1.5, median +4.1
+    ain/am     587/179  sides: place -1.58 before -0.04 after -0.02 stem -0.28 | outside -1.64; planted fashion (90% of the words on another page) -2.10 ± 0.07, z +6.9, as if swapped +10.9% ± 1.6% | key: 5% z+3 10% z+8 20% z+12 30% z+23 50% z+33 100% z+63; seen from 10% | bound 6.6%
+                     sheets: 10 tested, highest z +2.5 (N1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +9.9, median +20.6
+
+  written, hand 2, baths
+    al/am     381/46   sides: place -3.07 before -0.24 after -0.86 stem -0.63 | outside -4.17; planted fashion (90% of the words on another page) -4.15 ± 0.05, z -0.4, as if swapped -0.2% ± 0.6% | key: 5% z+42 10% z+46 20% z+57 30% z+71 50% z+83 100% z+176; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +0.7 (M5), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +15.8, median +16.5
+    ar/am     306/46   sides: place -3.69 before -0.07 after -1.17 stem -0.51 | outside -4.94; planted fashion (90% of the words on another page) -4.75 ± 0.14, z -1.3, as if swapped -2.0% ± 1.5% | key: 5% z+17 10% z+18 20% z+23 30% z+27 50% z+32 100% z+66; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +2.1 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +15.1, median +22.8
+    al/ar     381/306  sides: place -0.02 before -0.04 after -0.41 stem +0.02 | outside -0.47; planted fashion (88% of the words on another page) -0.47 ± 0.03, z -0.1, as if swapped -0.5% ± 3.3% | key: 5% z+3 10% z+4 20% z+7 30% z+11 50% z+14 100% z+30; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +1.3 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +9.6, median +11.0
+    ol/or     375/155  sides: place -0.03 before +0.03 after -0.40 stem -0.18 | outside -0.40; planted fashion (89% of the words on another page) -0.45 ± 0.03, z +1.6, as if swapped +6.0% ± 3.8% | key: 5% z+4 10% z+4 20% z+7 30% z+9 50% z+11 100% z+26; seen from 20% | bound 25.9%
+                     sheets: 5 tested, highest z +0.7 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.7, median +8.3
+    aiin/al     367/381  sides: place -0.06 before -0.04 after -0.23 stem -0.15 | outside -0.33; planted fashion (86% of the words on another page) -0.32 ± 0.02, z -0.4, as if swapped -1.7% ± 3.9% | key: 5% z+3 10% z+3 20% z+6 30% z+9 50% z+12 100% z+26; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +1.3 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.8, median +11.6
+    aiin/am     367/46   sides: place -3.51 before -0.16 after -1.41 stem -0.85 | outside -5.08; planted fashion (87% of the words on another page) -5.12 ± 0.10, z +0.4, as if swapped +0.4% ± 0.9% | key: 5% z+25 10% z+25 20% z+34 30% z+42 50% z+50 100% z+106; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +2.6 (M4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +18.2, median +21.9
+    aiin/ain    367/425  sides: place -0.01 before -0.03 after +0.04 stem -0.26 | outside +0.01; planted fashion (86% of the words on another page) +0.01 ± 0.02, z -0.2, as if swapped +24.6% ± 113.0% | key: 5% z-0 10% z-0 20% z-0 30% z-0 50% z-0 100% z-1; seen from never | bound 45.8%
+                     sheets: 5 tested, highest z +2.8 (M4), z of 3 and more: none; above zero: M1 (+0.07), M3 (+0.07), M4 (+0.08), M5 (+0.01); one sheet swapped: z lowest -3.2, median +0.0
+    ain/am     425/46   sides: place -4.04 before -0.15 after -1.39 stem -1.30 | outside -5.58; planted fashion (88% of the words on another page) -5.39 ± 0.27, z -0.7, as if swapped -1.8% ± 2.5% | key: 5% z+12 10% z+11 20% z+15 30% z+17 50% z+19 100% z+40; seen from 5% | bound 0.2%
+                     sheets: 5 tested, highest z +3.3 (M4), z of 3 and more: M4 (-4.23, z +3.3); above zero: none; one sheet swapped: z lowest +16.0, median +17.1
+
+  written, hand 2, herbal
+    al/am      83/75   sides: place -1.03 before -0.06 after -0.02 stem +0.03 | outside -1.12; planted fashion (77% of the words on another page) -1.22 ± 0.13, z +0.7, as if swapped +4.0% ± 5.3% | key: 5% z+2 10% z+2 20% z+5 30% z+6 50% z+9 100% z+19; seen from 30% | bound 31.2%
+                     sheets: 4 tested, highest z -0.0 (G2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.5, median +14.2
+    ar/am     262/75   sides: place -1.31 before -0.10 after -0.46 stem -0.39 | outside -1.87; planted fashion (79% of the words on another page) -2.08 ± 0.09, z +2.3, as if swapped +5.1% ± 2.3% | key: 5% z+7 10% z+7 20% z+12 30% z+18 50% z+21 100% z+44; seen from 5% | bound 9.8%
+                     sheets: 5 tested, highest z +2.3 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +10.7, median +21.1
+    al/ar      83/262  sides: place -0.15 before -0.15 after -0.21 stem -0.16 | outside -0.52; planted fashion (74% of the words on another page) -0.65 ± 0.12, z +1.1, as if swapped +10.3% ± 9.3% | key: 5% z+2 10% z+2 20% z+3 30% z+4 50% z+5 100% z+11; seen from 50% | bound 22.4%
+                     sheets: 5 tested, highest z +2.2 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.1, median +7.8
+    ol/or      76/56   sides: place -0.01 before -0.23 after -0.40 stem -0.26 | outside -0.64; planted fashion (84% of the words on another page) -0.46 ± 0.12, z -1.6, as if swapped -19.7% ± 12.6% | key: 5% z+1 10% z+1 20% z+1 30% z+2 50% z+3 100% z+8; seen from 100% | bound 41.8%
+                     sheets: 4 tested, highest z +0.4 (G2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.5, median +4.9
+    aiin/al     265/83   sides: place -0.22 before -0.21 after +0.05 stem -0.20 | outside -0.38; planted fashion (74% of the words on another page) -0.66 ± 0.09, z +3.1, as if swapped +20.9% ± 6.7% | key: 5% z+3 10% z+3 20% z+4 30% z+6 50% z+7 100% z+15; seen from 30% | bound 22.2%
+                     sheets: 5 tested, highest z +2.3 (F3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +10.4, median +10.4
+    aiin/am     265/75   sides: place -1.04 before -0.03 after -0.12 stem -0.54 | outside -1.19; planted fashion (79% of the words on another page) -1.57 ± 0.09, z +4.1, as if swapped +12.1% ± 3.0% | key: 5% z+5 10% z+5 20% z+9 30% z+12 50% z+15 100% z+34; seen from 20% | bound 9.7%
+                     sheets: 5 tested, highest z +2.8 (E2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +13.0, median +18.3
+    aiin/ain    265/63   too few on one of the sides
+    ain/am      63/75   too few on one of the sides
+
+  written, hand 3
+    al/am     811/292  sides: place -1.51 before -0.06 after -0.23 stem -0.16 | outside -1.80; planted fashion (89% of the words on another page) -1.87 ± 0.04, z +1.7, as if swapped +2.0% ± 1.2% | key: 5% z+9 10% z+9 20% z+23 30% z+29 50% z+40 100% z+84; seen from 20% | bound 7.1%
+                     sheets: 8 tested, highest z +3.3 (H2), z of 3 and more: H2 (-1.46, z +3.3); above zero: none; one sheet swapped: z lowest +11.2, median +30.6
+    ar/am    1005/292  sides: place -1.96 before -0.04 after -0.70 stem -0.18 | outside -2.71; planted fashion (89% of the words on another page) -2.73 ± 0.04, z +0.6, as if swapped +0.4% ± 0.8% | key: 5% z+17 10% z+18 20% z+39 30% z+46 50% z+61 100% z+126; seen from 5% | bound 5.8%
+                     sheets: 8 tested, highest z +2.5 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +18.7, median +36.5
+    al/ar     811/1005 sides: place -0.06 before +0.00 after -0.50 stem -0.04 | outside -0.55; planted fashion (87% of the words on another page) -0.54 ± 0.02, z -0.7, as if swapped -1.0% ± 1.5% | key: 5% z+6 10% z+6 20% z+15 30% z+22 50% z+31 100% z+67; seen from 20% | bound 43.5%
+                     sheets: 8 tested, highest z +1.8 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.0, median +15.8
+    ol/or     511/315  sides: place -0.01 before -0.02 after -0.52 stem -0.13 | outside -0.56; planted fashion (93% of the words on another page) -0.57 ± 0.03, z +0.4, as if swapped +1.1% ± 2.7% | key: 5% z+4 10% z+4 20% z+9 30% z+12 50% z+17 100% z+37; seen from 20% | bound 37.1%
+                     sheets: 8 tested, highest z +1.5 (T4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.1, median +9.9
+    aiin/al    1367/811  sides: place -0.07 before -0.08 after -0.29 stem -0.26 | outside -0.44; planted fashion (87% of the words on another page) -0.47 ± 0.01, z +2.8, as if swapped +3.6% ± 1.3% | key: 5% z+6 10% z+7 20% z+19 30% z+27 50% z+36 100% z+79; seen from 20% | bound 35.4%
+                     sheets: 8 tested, highest z +2.3 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.9, median +21.1
+    aiin/am    1367/292  sides: place -1.97 before -0.13 after -0.19 stem -0.34 | outside -2.29; planted fashion (91% of the words on another page) -2.33 ± 0.04, z +1.0, as if swapped +0.9% ± 0.9% | key: 5% z+15 10% z+16 20% z+33 30% z+39 50% z+52 100% z+109; seen from 5% | bound 4.3%
+                     sheets: 8 tested, highest z +1.7 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +28.3, median +53.7
+    aiin/ain   1367/765  sides: place -0.01 before -0.04 after -0.04 stem -0.09 | outside -0.08; planted fashion (89% of the words on another page) -0.11 ± 0.01, z +2.5, as if swapped +13.9% ± 5.5% | key: 5% z+3 10% z+2 20% z+5 30% z+7 50% z+8 100% z+18; seen from 30% | bound 34.5%
+                     sheets: 8 tested, highest z +1.8 (T2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.7, median +6.5
+    ain/am     765/292  sides: place -1.60 before -0.14 after -0.20 stem -0.30 | outside -1.94; planted fashion (88% of the words on another page) -2.08 ± 0.08, z +1.7, as if swapped +3.4% ± 2.0% | key: 5% z+6 10% z+5 20% z+13 30% z+17 50% z+23 100% z+50; seen from 20% | bound 7.6%
+                     sheets: 8 tested, highest z +1.8 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.9, median +35.4
+
+  written, hand 3, no drawings
+    al/am     783/280  sides: place -1.55 before -0.05 after -0.23 stem -0.19 | outside -1.83; planted fashion (89% of the words on another page) -1.85 ± 0.03, z +0.6, as if swapped +0.5% ± 0.8% | key: 5% z+17 10% z+16 20% z+28 30% z+46 50% z+61 100% z+122; seen from 5% | bound 7.4%
+                     sheets: 7 tested, highest z +3.4 (H2), z of 3 and more: H2 (-1.40, z +3.4); above zero: none; one sheet swapped: z lowest +21.7, median +29.9
+    ar/am     946/280  sides: place -1.99 before -0.03 after -0.69 stem -0.18 | outside -2.72; planted fashion (88% of the words on another page) -2.74 ± 0.03, z +0.9, as if swapped +0.5% ± 0.5% | key: 5% z+26 10% z+29 20% z+44 30% z+70 50% z+91 100% z+183; seen from 5% | bound 6.1%
+                     sheets: 7 tested, highest z +2.7 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +29.8, median +32.9
+    al/ar     783/946  sides: place -0.06 before +0.01 after -0.49 stem -0.03 | outside -0.55; planted fashion (86% of the words on another page) -0.55 ± 0.01, z -0.1, as if swapped -0.1% ± 1.1% | key: 5% z+9 10% z+8 20% z+16 30% z+31 50% z+43 100% z+89; seen from 5% | bound 44.3%
+                     sheets: 7 tested, highest z +1.9 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +12.6, median +15.2
+    ol/or     494/296  sides: place -0.00 before -0.01 after -0.54 stem -0.16 | outside -0.55; planted fashion (92% of the words on another page) -0.61 ± 0.03, z +1.6, as if swapped +4.2% ± 2.6% | key: 5% z+4 10% z+4 20% z+7 30% z+13 50% z+19 100% z+38; seen from 20% | bound 36.3%
+                     sheets: 7 tested, highest z +1.4 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.5, median +10.1
+    aiin/al    1287/783  sides: place -0.05 before -0.07 after -0.31 stem -0.25 | outside -0.43; planted fashion (86% of the words on another page) -0.46 ± 0.01, z +2.5, as if swapped +3.5% ± 1.4% | key: 5% z+7 10% z+7 20% z+13 30% z+25 50% z+35 100% z+72; seen from 5% | bound 36.0%
+                     sheets: 7 tested, highest z +2.1 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.1, median +21.2
+    aiin/am    1287/280  sides: place -1.96 before -0.08 after -0.19 stem -0.33 | outside -2.22; planted fashion (90% of the words on another page) -2.28 ± 0.03, z +1.8, as if swapped +1.3% ± 0.7% | key: 5% z+21 10% z+20 20% z+34 30% z+54 50% z+71 100% z+143; seen from 5% | bound 4.6%
+                     sheets: 7 tested, highest z +1.5 (T2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +26.3, median +54.5
+    aiin/ain   1287/725  sides: place +0.00 before -0.03 after -0.04 stem -0.09 | outside -0.08; planted fashion (88% of the words on another page) -0.10 ± 0.01, z +2.4, as if swapped +12.8% ± 5.3% | key: 5% z+3 10% z+2 20% z+4 30% z+6 50% z+9 100% z+19; seen from 30% | bound 34.7%
+                     sheets: 7 tested, highest z +1.3 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.9, median +5.9
+    ain/am     725/280  sides: place -1.74 before -0.14 after -0.16 stem -0.31 | outside -2.04; planted fashion (87% of the words on another page) -2.13 ± 0.07, z +1.3, as if swapped +2.2% ± 1.7% | key: 5% z+6 10% z+7 20% z+13 30% z+20 50% z+29 100% z+58; seen from 20% | bound 8.0%
+                     sheets: 7 tested, highest z +2.1 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +17.6, median +32.5
+
+  clean, hand 1
+    al/am     298/157  sides: place -0.22 before -0.14 after -0.13 stem -0.02 | outside -0.49; planted fashion (88% of the words on another page) -0.55 ± 0.11, z +0.6, as if swapped +6.0% ± 10.0% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+5 100% z+10; seen from 50% | bound 19.8%
+                     sheets: 10 tested, highest z +2.8 (C1), z of 3 and more: none; above zero: C1 (+0.33); one sheet swapped: z lowest +2.5, median +4.5
+    ar/am     415/157  sides: place -0.58 before -0.12 after -0.20 stem +0.04 | outside -0.90; planted fashion (92% of the words on another page) -0.72 ± 0.09, z -1.9, as if swapped -11.9% ± 6.4% | key: 5% z+2 10% z+2 20% z+4 30% z+5 50% z+8 100% z+16; seen from 30% | bound 14.5%
+                     sheets: 13 tested, highest z +1.6 (Q1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.7, median +5.6
+    al/ar     298/415  sides: place -0.12 before -0.03 after -0.22 stem -0.10 | outside -0.37; planted fashion (92% of the words on another page) -0.27 ± 0.06, z -1.7, as if swapped -18.2% ± 10.9% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+4 100% z+9; seen from 100% | bound 37.8%
+                     sheets: 13 tested, highest z +3.1 (O1), z of 3 and more: O1 (+0.24, z +3.1); above zero: O1 (+0.24), S2 (+0.13); one sheet swapped: z lowest +1.8, median +3.0
+    ol/or    1398/963  sides: place -0.07 before -0.05 after -0.09 stem -0.05 | outside -0.21; planted fashion (98% of the words on another page) -0.19 ± 0.03, z -0.7, as if swapped -4.9% ± 7.4% | key: 5% z+1 10% z+1 20% z+3 30% z+4 50% z+6 100% z+14; seen from 50% | bound 50.0%
+                     sheets: 27 tested, highest z +2.3 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.3, median +4.5
+    aiin/al    1200/298  sides: place -0.18 before +0.01 after -0.24 stem -0.11 | outside -0.40; planted fashion (93% of the words on another page) -0.38 ± 0.05, z -0.4, as if swapped -2.9% ± 7.1% | key: 5% z+2 10% z+3 20% z+4 30% z+5 50% z+7 100% z+14; seen from 30% | bound 16.0%
+                     sheets: 26 tested, highest z +2.4 (E3), z of 3 and more: none; above zero: B3 (+0.10); one sheet swapped: z lowest +3.5, median +4.5
+    aiin/am    1200/157  sides: place -0.57 before -0.17 after -0.20 stem +0.04 | outside -0.93; planted fashion (94% of the words on another page) -1.06 ± 0.10, z +1.3, as if swapped +6.0% ± 4.7% | key: 5% z+4 10% z+5 20% z+7 30% z+8 50% z+11 100% z+21; seen from 10% | bound 5.4%
+                     sheets: 26 tested, highest z +2.2 (C1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.8, median +8.5
+    aiin/ain   1200/217  sides: place -0.03 before -0.07 after -0.19 stem +0.02 | outside -0.30; planted fashion (94% of the words on another page) -0.29 ± 0.05, z -0.2, as if swapped -1.5% ± 7.8% | key: 5% z+1 10% z+2 20% z+4 30% z+4 50% z+6 100% z+13; seen from 30% | bound 12.2%
+                     sheets: 26 tested, highest z +3.4 (E3), z of 3 and more: E3 (+0.15, z +3.4); above zero: B3 (+0.09), D3 (+0.01), E3 (+0.15); one sheet swapped: z lowest +2.4, median +4.1
+    ain/am     217/157  sides: place -0.32 before -0.00 after +0.08 stem +0.03 | outside -0.24; planted fashion (89% of the words on another page) -0.53 ± 0.10, z +2.9, as if swapped +27.3% ± 9.4% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+5 100% z+11; seen from 100% | bound 27.0%
+                     sheets: 4 tested, highest z +0.7 (O2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.3, median +7.1
+
+  clean, hand 1, herbal
+    al/am     212/121  too few on one of the sides
+    ar/am     312/121  too few on one of the sides
+    al/ar     212/312  sides: place -0.07 before -0.07 after -0.34 stem -0.10 | outside -0.48; planted fashion (90% of the words on another page) -0.32 ± 0.09, z -1.9, as if swapped -26.1% ± 13.9% | key: 5% z+1 10% z+1 20% z+1 30% z+3 50% z+3 100% z+7; seen from 100% | bound 36.0%
+                     sheets: 10 tested, highest z +3.0 (O1), z of 3 and more: none; above zero: O1 (+0.30); one sheet swapped: z lowest +1.7, median +2.9
+    ol/or     980/765  sides: place -0.05 before -0.04 after -0.07 stem -0.03 | outside -0.16; planted fashion (98% of the words on another page) -0.20 ± 0.04, z +1.2, as if swapped +11.0% ± 8.9% | key: 5% z+0 10% z+1 20% z+2 30% z+4 50% z+5 100% z+11; seen from 50% | bound 50.0%
+                     sheets: 24 tested, highest z +2.2 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.3, median +4.0
+    aiin/al     936/212  sides: place -0.12 before +0.01 after -0.31 stem -0.26 | outside -0.42; planted fashion (94% of the words on another page) -0.46 ± 0.07, z +0.5, as if swapped +3.6% ± 7.5% | key: 5% z+1 10% z+2 20% z+4 30% z+5 50% z+7 100% z+13; seen from 30% | bound 14.6%
+                     sheets: 23 tested, highest z +1.9 (B3), z of 3 and more: none; above zero: B3 (+0.08); one sheet swapped: z lowest +3.1, median +4.5
+    aiin/am     936/121  too few on one of the sides
+    aiin/ain    936/162  sides: place -0.01 before -0.15 after -0.16 stem -0.08 | outside -0.33; planted fashion (95% of the words on another page) -0.41 ± 0.07, z +1.1, as if swapped +9.8% ± 9.0% | key: 5% z+1 10% z+1 20% z+2 30% z+4 50% z+5 100% z+11; seen from 50% | bound 11.5%
+                     sheets: 23 tested, highest z +2.1 (E3), z of 3 and more: none; above zero: B3 (+0.03), E3 (+0.05); one sheet swapped: z lowest +2.5, median +4.0
+    ain/am     162/121  too few on one of the sides
+
+  clean, hand 1, pharma
+    al/am      80/35   too few on one of the sides
+    ar/am      83/35   too few on one of the sides
+    al/ar      80/83   sides: place -0.05 before -0.01 after -0.09 stem -0.04 | outside -0.15; planted fashion (73% of the words on another page) -0.21 ± 0.12, z +0.5, as if swapped +14.6% ± 29.1% | key: 5% z+0 10% z+0 20% z+0 30% z+1 50% z+2 100% z+4; seen from never | bound 48.5%
+                     sheets: 3 tested, highest z +2.2 (S2), z of 3 and more: none; above zero: S2 (+0.23); one sheet swapped: z lowest +1.6, median +2.9
+    ol/or     401/193  sides: place -0.05 before -0.01 after -0.12 stem -0.19 | outside -0.18; planted fashion (88% of the words on another page) -0.19 ± 0.04, z +0.2, as if swapped +1.6% ± 9.7% | key: 5% z+2 10% z+2 20% z+2 30% z+3 50% z+6 100% z+10; seen from 50% | bound 50.0%
+                     sheets: 3 tested, highest z +1.5 (S2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.1, median +7.8
+    aiin/al     239/80   sides: place -0.17 before -0.12 after -0.25 stem -0.34 | outside -0.54; planted fashion (71% of the words on another page) -0.44 ± 0.07, z -1.4, as if swapped -10.4% ± 7.6% | key: 5% z+3 10% z+3 20% z+2 30% z+5 50% z+7 100% z+13; seen from 50% | bound 21.2%
+                     sheets: 3 tested, highest z +0.9 (O2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.4, median +6.7
+    aiin/am     239/35   too few on one of the sides
+    aiin/ain    239/41   too few on one of the sides
+    ain/am      41/35   too few on one of the sides
+
+  clean, hand 2
+    al/am     583/179  sides: place -1.62 before -0.13 after -0.03 stem -0.33 | outside -1.77; planted fashion (91% of the words on another page) -1.80 ± 0.07, z +0.4, as if swapped +0.7% ± 1.9% | key: 5% z+3 10% z+5 20% z+10 30% z+17 50% z+27 100% z+52; seen from 20% | bound 6.7%
+                     sheets: 10 tested, highest z +1.9 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.2, median +19.2
+    ar/am     831/179  sides: place -2.47 before -0.07 after -0.45 stem -0.23 | outside -2.98; planted fashion (88% of the words on another page) -2.53 ± 0.19, z -2.4, as if swapped -8.9% ± 3.7% | key: 5% z+2 10% z+4 20% z+7 30% z+10 50% z+13 100% z+27; seen from 20% | bound 4.7%
+                     sheets: 11 tested, highest z +2.3 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +16.3, median +24.1
+    al/ar     583/831  sides: place -0.01 before -0.03 after -0.34 stem -0.07 | outside -0.38; planted fashion (88% of the words on another page) -0.47 ± 0.02, z +3.5, as if swapped +9.3% ± 2.6% | key: 5% z+2 10% z+4 20% z+8 30% z+13 50% z+20 100% z+38; seen from 20% | bound 39.6%
+                     sheets: 11 tested, highest z +2.8 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.8, median +10.3
+    ol/or     493/258  sides: place +0.01 before +0.07 after -0.41 stem -0.13 | outside -0.33; planted fashion (94% of the words on another page) -0.40 ± 0.05, z +1.4, as if swapped +8.7% ± 6.0% | key: 5% z+1 10% z+2 20% z+4 30% z+6 50% z+8 100% z+16; seen from 30% | bound 31.9%
+                     sheets: 10 tested, highest z +1.6 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.1, median +7.1
+    aiin/al     907/583  sides: place -0.01 before -0.06 after -0.21 stem -0.14 | outside -0.28; planted fashion (88% of the words on another page) -0.35 ± 0.02, z +3.8, as if swapped +10.4% ± 2.8% | key: 5% z+1 10% z+4 20% z+8 30% z+12 50% z+16 100% z+36; seen from 30% | bound 37.3%
+                     sheets: 11 tested, highest z +1.8 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.8, median +6.5
+    aiin/am     907/179  sides: place -2.27 before -0.03 after -0.45 stem -0.27 | outside -2.75; planted fashion (89% of the words on another page) -2.41 ± 0.17, z -2.0, as if swapped -6.9% ± 3.5% | key: 5% z+2 10% z+4 20% z+7 30% z+10 50% z+14 100% z+28; seen from 20% | bound 4.4%
+                     sheets: 11 tested, highest z +3.7 (M1), z of 3 and more: M1 (-1.40, z +3.7); above zero: none; one sheet swapped: z lowest +14.3, median +21.5
+    aiin/ain    907/587  sides: place +0.01 before -0.03 after -0.01 stem -0.12 | outside -0.02; planted fashion (89% of the words on another page) -0.07 ± 0.02, z +3.0, as if swapped +34.7% ± 11.4% | key: 5% z+0 10% z+1 20% z+2 30% z+3 50% z+5 100% z+9; seen from 100% | bound 50.0%
+                     sheets: 11 tested, highest z +3.2 (M3), z of 3 and more: M3 (+0.18, z +3.2); above zero: F3 (+0.02), M3 (+0.18); one sheet swapped: z lowest -1.1, median +3.8
+    ain/am     587/179  sides: place -1.58 before -0.04 after -0.03 stem -0.27 | outside -1.65; planted fashion (90% of the words on another page) -2.10 ± 0.07, z +6.1, as if swapped +10.7% ± 1.8% | key: 5% z+3 10% z+6 20% z+12 30% z+18 50% z+29 100% z+57; seen from 20% | bound 6.6%
+                     sheets: 10 tested, highest z +2.7 (N1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.1, median +20.3
+
+  clean, hand 2, baths
+    al/am     380/46   sides: place -3.11 before -0.30 after -0.76 stem -0.69 | outside -4.18; planted fashion (90% of the words on another page) -4.08 ± 0.08, z -1.2, as if swapped -1.2% ± 1.0% | key: 5% z+24 10% z+27 20% z+32 30% z+40 50% z+47 100% z+99; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +0.8 (M5), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +15.7, median +16.5
+    ar/am     306/46   sides: place -3.69 before -0.13 after -1.08 stem -0.56 | outside -4.90; planted fashion (90% of the words on another page) -4.67 ± 0.18, z -1.3, as if swapped -2.5% ± 1.9% | key: 5% z+14 10% z+14 20% z+18 30% z+21 50% z+25 100% z+53; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +2.1 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +15.0, median +22.0
+    al/ar     380/306  sides: place -0.02 before -0.05 after -0.38 stem -0.05 | outside -0.45; planted fashion (87% of the words on another page) -0.44 ± 0.03, z -0.2, as if swapped -0.7% ± 3.8% | key: 5% z+3 10% z+4 20% z+6 30% z+9 50% z+11 100% z+26; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +1.3 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +10.1, median +12.0
+    ol/or     340/139  sides: place -0.04 before +0.03 after -0.26 stem -0.16 | outside -0.27; planted fashion (90% of the words on another page) -0.39 ± 0.04, z +3.0, as if swapped +14.9% ± 4.9% | key: 5% z+3 10% z+3 20% z+5 30% z+7 50% z+9 100% z+20; seen from 20% | bound 25.3%
+                     sheets: 5 tested, highest z +1.3 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.2, median +7.6
+    aiin/al     367/380  sides: place -0.06 before -0.03 after -0.18 stem -0.13 | outside -0.28; planted fashion (86% of the words on another page) -0.31 ± 0.02, z +1.2, as if swapped +4.7% ± 3.8% | key: 5% z+3 10% z+3 20% z+5 30% z+9 50% z+12 100% z+26; seen from 30% | bound 50.0%
+                     sheets: 5 tested, highest z +1.1 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.2, median +11.5
+    aiin/am     367/46   sides: place -3.49 before -0.14 after -1.39 stem -0.84 | outside -5.02; planted fashion (87% of the words on another page) -5.09 ± 0.14, z +0.5, as if swapped +0.7% ± 1.4% | key: 5% z+16 10% z+16 20% z+23 30% z+28 50% z+33 100% z+71; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +3.0 (M4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +17.0, median +21.3
+    aiin/ain    367/425  sides: place -0.01 before -0.01 after +0.05 stem -0.26 | outside +0.03; planted fashion (85% of the words on another page) +0.02 ± 0.02, z +0.5, as if swapped -35.1% ± 64.9% | key: 5% z+0 10% z+0 20% z-0 30% z-1 50% z-1 100% z-2; seen from never | bound 45.8%
+                     sheets: 5 tested, highest z +3.0 (M4), z of 3 and more: none; above zero: M1 (+0.07), M2 (+0.00), M3 (+0.07), M4 (+0.08), M5 (+0.01); one sheet swapped: z lowest -3.0, median +0.1
+    ain/am     425/46   sides: place -4.06 before -0.21 after -1.36 stem -1.27 | outside -5.64; planted fashion (88% of the words on another page) -5.48 ± 0.23, z -0.7, as if swapped -1.4% ± 2.1% | key: 5% z+14 10% z+14 20% z+18 30% z+20 50% z+22 100% z+47; seen from 5% | bound 0.2%
+                     sheets: 5 tested, highest z +3.2 (M4), z of 3 and more: M4 (-4.23, z +3.2); above zero: none; one sheet swapped: z lowest +15.7, median +17.6
+
+  clean, hand 2, herbal
+    al/am      83/75   sides: place -1.03 before -0.06 after -0.05 stem +0.03 | outside -1.15; planted fashion (77% of the words on another page) -1.24 ± 0.13, z +0.7, as if swapped +3.8% ± 5.4% | key: 5% z+2 10% z+2 20% z+5 30% z+6 50% z+9 100% z+19; seen from 30% | bound 31.2%
+                     sheets: 4 tested, highest z +0.1 (G2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.7, median +14.7
+    ar/am     261/75   sides: place -1.31 before -0.10 after -0.50 stem -0.46 | outside -1.91; planted fashion (78% of the words on another page) -2.13 ± 0.12, z +1.9, as if swapped +5.1% ± 2.7% | key: 5% z+7 10% z+6 20% z+10 30% z+14 50% z+17 100% z+37; seen from 5% | bound 9.9%
+                     sheets: 5 tested, highest z +2.4 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.5, median +22.9
+    al/ar      83/261  sides: place -0.15 before -0.16 after -0.24 stem -0.14 | outside -0.55; planted fashion (74% of the words on another page) -0.68 ± 0.13, z +1.0, as if swapped +9.6% ± 9.2% | key: 5% z+2 10% z+2 20% z+3 30% z+4 50% z+5 100% z+11; seen from 50% | bound 22.5%
+                     sheets: 5 tested, highest z +2.3 (G2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.8, median +10.0
+    ol/or      73/50   sides: place -0.04 before -0.24 after -0.33 stem -0.24 | outside -0.62; planted fashion (84% of the words on another page) -0.40 ± 0.13, z -1.6, as if swapped -26.3% ± 16.4% | key: 5% z+1 10% z+1 20% z+2 30% z+2 50% z+3 100% z+6; seen from 100% | bound 39.5%
+                     sheets: 4 tested, highest z +0.3 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.8, median +3.9
+    aiin/al     263/83   sides: place -0.24 before -0.26 after +0.05 stem -0.21 | outside -0.44; planted fashion (73% of the words on another page) -0.65 ± 0.07, z +2.7, as if swapped +15.8% ± 5.8% | key: 5% z+3 10% z+3 20% z+5 30% z+7 50% z+8 100% z+17; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +2.5 (F3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +9.5, median +10.1
+    aiin/am     263/75   sides: place -0.99 before -0.09 after -0.16 stem -0.57 | outside -1.23; planted fashion (78% of the words on another page) -1.51 ± 0.09, z +3.0, as if swapped +9.0% ± 3.0% | key: 5% z+5 10% z+5 20% z+9 30% z+12 50% z+15 100% z+33; seen from 20% | bound 9.8%
+                     sheets: 5 tested, highest z +2.6 (E2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +13.4, median +18.1
+    aiin/ain    263/63   too few on one of the sides
+    ain/am      63/75   too few on one of the sides
+
+  clean, hand 3
+    al/am     810/291  sides: place -1.51 before -0.04 after -0.25 stem -0.18 | outside -1.80; planted fashion (89% of the words on another page) -1.85 ± 0.03, z +1.5, as if swapped +1.4% ± 0.9% | key: 5% z+12 10% z+12 20% z+28 30% z+36 50% z+51 100% z+107; seen from 10% | bound 7.1%
+                     sheets: 8 tested, highest z +3.1 (H2), z of 3 and more: H2 (-1.44, z +3.1); above zero: none; one sheet swapped: z lowest +12.2, median +29.8
+    ar/am    1000/291  sides: place -1.92 before -0.05 after -0.65 stem -0.19 | outside -2.61; planted fashion (89% of the words on another page) -2.63 ± 0.04, z +0.4, as if swapped +0.3% ± 0.8% | key: 5% z+17 10% z+17 20% z+39 30% z+45 50% z+62 100% z+132; seen from 5% | bound 5.8%
+                     sheets: 8 tested, highest z +2.5 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +17.3, median +30.7
+    al/ar     810/1000 sides: place -0.06 before -0.00 after -0.47 stem -0.06 | outside -0.53; planted fashion (87% of the words on another page) -0.50 ± 0.02, z -1.5, as if swapped -2.3% ± 1.5% | key: 5% z+7 10% z+7 20% z+17 30% z+23 50% z+31 100% z+67; seen from 20% | bound 43.6%
+                     sheets: 8 tested, highest z +1.4 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.4, median +15.7
+    ol/or     496/306  sides: place -0.02 before -0.02 after -0.52 stem -0.16 | outside -0.56; planted fashion (93% of the words on another page) -0.55 ± 0.03, z -0.4, as if swapped -1.0% ± 2.8% | key: 5% z+3 10% z+4 20% z+9 30% z+11 50% z+17 100% z+36; seen from 20% | bound 37.0%
+                     sheets: 8 tested, highest z +1.4 (T4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.5, median +9.9
+    aiin/al    1364/810  sides: place -0.07 before -0.08 after -0.31 stem -0.28 | outside -0.45; planted fashion (86% of the words on another page) -0.47 ± 0.01, z +1.3, as if swapped +2.0% ± 1.5% | key: 5% z+5 10% z+5 20% z+15 30% z+20 50% z+29 100% z+65; seen from 20% | bound 35.4%
+                     sheets: 8 tested, highest z +1.9 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.0, median +21.5
+    aiin/am    1364/291  sides: place -1.95 before -0.12 after -0.17 stem -0.35 | outside -2.23; planted fashion (90% of the words on another page) -2.29 ± 0.05, z +1.1, as if swapped +1.3% ± 1.1% | key: 5% z+14 10% z+14 20% z+27 30% z+33 50% z+44 100% z+91; seen from 5% | bound 4.3%
+                     sheets: 8 tested, highest z +1.8 (T2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +26.6, median +58.6
+    aiin/ain   1364/764  sides: place -0.01 before -0.04 after -0.03 stem -0.09 | outside -0.08; planted fashion (89% of the words on another page) -0.11 ± 0.01, z +2.6, as if swapped +15.4% ± 6.0% | key: 5% z+2 10% z+2 20% z+5 30% z+5 50% z+8 100% z+17; seen from 30% | bound 34.5%
+                     sheets: 8 tested, highest z +1.7 (T2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.0, median +5.9
+    ain/am     764/291  sides: place -1.62 before -0.14 after -0.18 stem -0.35 | outside -1.94; planted fashion (88% of the words on another page) -2.06 ± 0.07, z +1.6, as if swapped +2.8% ± 1.8% | key: 5% z+6 10% z+6 20% z+15 30% z+19 50% z+26 100% z+56; seen from 20% | bound 7.6%
+                     sheets: 8 tested, highest z +1.8 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.7, median +33.1
+
+  clean, hand 3, no drawings
+    al/am     782/279  sides: place -1.53 before -0.05 after -0.22 stem -0.20 | outside -1.79; planted fashion (89% of the words on another page) -1.82 ± 0.03, z +0.8, as if swapped +0.7% ± 0.8% | key: 5% z+17 10% z+16 20% z+27 30% z+46 50% z+62 100% z+122; seen from 5% | bound 7.4%
+                     sheets: 7 tested, highest z +3.6 (H2), z of 3 and more: H2 (-1.38, z +3.6); above zero: none; one sheet swapped: z lowest +18.6, median +29.0
+    ar/am     941/279  sides: place -1.92 before -0.03 after -0.63 stem -0.19 | outside -2.58; planted fashion (88% of the words on another page) -2.62 ± 0.03, z +1.2, as if swapped +0.6% ± 0.6% | key: 5% z+28 10% z+27 20% z+42 30% z+67 50% z+89 100% z+178; seen from 5% | bound 6.2%
+                     sheets: 7 tested, highest z +2.2 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +27.6, median +31.4
+    al/ar     782/941  sides: place -0.05 before +0.01 after -0.46 stem -0.03 | outside -0.51; planted fashion (86% of the words on another page) -0.51 ± 0.01, z +0.1, as if swapped +0.1% ± 1.1% | key: 5% z+9 10% z+9 20% z+16 30% z+29 50% z+44 100% z+87; seen from 5% | bound 44.4%
+                     sheets: 7 tested, highest z +1.4 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.9, median +15.3
+    ol/or     480/287  sides: place -0.01 before -0.01 after -0.52 stem -0.15 | outside -0.53; planted fashion (92% of the words on another page) -0.58 ± 0.03, z +1.5, as if swapped +4.0% ± 2.7% | key: 5% z+4 10% z+4 20% z+7 30% z+14 50% z+19 100% z+38; seen from 20% | bound 36.2%
+                     sheets: 7 tested, highest z +1.4 (T4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.5, median +10.8
+    aiin/al    1284/782  sides: place -0.05 before -0.07 after -0.31 stem -0.25 | outside -0.43; planted fashion (86% of the words on another page) -0.46 ± 0.01, z +2.3, as if swapped +3.0% ± 1.3% | key: 5% z+7 10% z+8 20% z+15 30% z+27 50% z+39 100% z+79; seen from 5% | bound 36.0%
+                     sheets: 7 tested, highest z +2.0 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.9, median +19.2
+    aiin/am    1284/279  sides: place -1.92 before -0.07 after -0.17 stem -0.35 | outside -2.15; planted fashion (90% of the words on another page) -2.22 ± 0.03, z +1.9, as if swapped +1.4% ± 0.8% | key: 5% z+19 10% z+20 20% z+32 30% z+50 50% z+66 100% z+133; seen from 5% | bound 4.6%
+                     sheets: 7 tested, highest z +1.6 (T2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +28.4, median +52.3
+    aiin/ain   1284/724  sides: place -0.00 before -0.03 after -0.04 stem -0.09 | outside -0.07; planted fashion (87% of the words on another page) -0.10 ± 0.01, z +2.3, as if swapped +12.8% ± 5.5% | key: 5% z+2 10% z+2 20% z+3 30% z+6 50% z+9 100% z+18; seen from 30% | bound 34.7%
+                     sheets: 7 tested, highest z +1.2 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.3, median +5.7
+    ain/am     724/279  sides: place -1.69 before -0.13 after -0.15 stem -0.33 | outside -1.96; planted fashion (87% of the words on another page) -2.08 ± 0.06, z +1.9, as if swapped +2.8% ± 1.5% | key: 5% z+8 10% z+8 20% z+14 30% z+24 50% z+33 100% z+66; seen from 5% | bound 8.0%
+                     sheets: 7 tested, highest z +1.9 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +15.6, median +33.9
+
+  careful, hand 1
+    al/am     364/158  sides: place -0.44 before -0.09 after -0.33 stem -0.01 | outside -0.87; planted fashion (85% of the words on another page) -0.72 ± 0.10, z -1.4, as if swapped -10.0% ± 7.0% | key: 5% z+1 10% z+2 20% z+3 30% z+5 50% z+7 100% z+14; seen from 30% | bound 16.6%
+                     sheets: 12 tested, highest z +2.5 (C1), z of 3 and more: none; above zero: C1 (+0.19); one sheet swapped: z lowest +3.1, median +4.9
+    ar/am     451/158  sides: place -0.66 before -0.11 after -0.26 stem -0.03 | outside -1.03; planted fashion (91% of the words on another page) -0.96 ± 0.12, z -0.6, as if swapped -3.5% ± 6.1% | key: 5% z+2 10% z+3 20% z+5 30% z+6 50% z+8 100% z+16; seen from 20% | bound 13.6%
+                     sheets: 13 tested, highest z +1.5 (Q1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.9, median +6.8
+    al/ar     364/451  sides: place -0.08 before -0.02 after -0.34 stem -0.10 | outside -0.45; planted fashion (87% of the words on another page) -0.41 ± 0.06, z -0.7, as if swapped -4.9% ± 6.8% | key: 5% z+1 10% z+1 20% z+3 30% z+5 50% z+7 100% z+15; seen from 50% | bound 42.3%
+                     sheets: 13 tested, highest z +1.7 (S2), z of 3 and more: none; above zero: S2 (+0.08); one sheet swapped: z lowest +1.7, median +4.6
+    ol/or    1512/984  sides: place -0.08 before -0.06 after -0.16 stem -0.04 | outside -0.30; planted fashion (98% of the words on another page) -0.27 ± 0.02, z -1.1, as if swapped -4.3% ± 4.0% | key: 5% z+1 10% z+2 20% z+5 30% z+8 50% z+12 100% z+25; seen from 20% | bound 38.9%
+                     sheets: 27 tested, highest z +2.4 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.2, median +5.4
+    aiin/al    1213/364  sides: place -0.10 before +0.01 after -0.23 stem -0.09 | outside -0.32; planted fashion (91% of the words on another page) -0.42 ± 0.04, z +2.2, as if swapped +11.4% ± 5.1% | key: 5% z+2 10% z+3 20% z+5 30% z+7 50% z+10 100% z+20; seen from 20% | bound 19.6%
+                     sheets: 27 tested, highest z +2.1 (F2), z of 3 and more: none; above zero: B3 (+0.01); one sheet swapped: z lowest +2.9, median +5.4
+    aiin/am    1213/158  sides: place -0.59 before -0.12 after -0.30 stem +0.03 | outside -1.00; planted fashion (93% of the words on another page) -1.03 ± 0.08, z +0.4, as if swapped +1.6% ± 4.1% | key: 5% z+4 10% z+6 20% z+8 30% z+9 50% z+12 100% z+24; seen from 10% | bound 5.4%
+                     sheets: 26 tested, highest z +1.5 (C2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.9, median +8.8
+    aiin/ain   1213/221  sides: place -0.04 before -0.08 after -0.09 stem +0.01 | outside -0.21; planted fashion (92% of the words on another page) -0.25 ± 0.04, z +0.9, as if swapped +6.9% ± 8.0% | key: 5% z+1 10% z+2 20% z+3 30% z+4 50% z+6 100% z+13; seen from 30% | bound 12.4%
+                     sheets: 26 tested, highest z +3.0 (E3), z of 3 and more: none; above zero: B3 (+0.03), E3 (+0.08); one sheet swapped: z lowest +2.6, median +3.8
+    ain/am     221/158  sides: place -0.39 before +0.01 after -0.06 stem -0.06 | outside -0.44; planted fashion (89% of the words on another page) -0.55 ± 0.08, z +1.5, as if swapped +10.6% ± 6.9% | key: 5% z+1 10% z+1 20% z+3 30% z+5 50% z+7 100% z+14; seen from 50% | bound 26.8%
+                     sheets: 4 tested, highest z +0.8 (A3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.2, median +5.8
+
+  careful, hand 1, herbal
+    al/am     255/122  sides: place -0.35 before -0.03 after -0.33 stem +0.11 | outside -0.71; planted fashion (83% of the words on another page) -0.56 ± 0.11, z -1.3, as if swapped -13.4% ± 10.1% | key: 5% z+1 10% z+1 20% z+3 30% z+3 50% z+5 100% z+10; seen from 50% | bound 18.7%
+                     sheets: 8 tested, highest z +2.3 (C1), z of 3 and more: none; above zero: C1 (+0.11); one sheet swapped: z lowest +2.2, median +4.8
+    ar/am     335/122  sides: place -0.48 before -0.13 after -0.35 stem +0.13 | outside -0.96; planted fashion (89% of the words on another page) -0.76 ± 0.14, z -1.4, as if swapped -13.0% ± 8.9% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+6 100% z+11; seen from 50% | bound 14.5%
+                     sheets: 9 tested, highest z +1.1 (C2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.5, median +6.7
+    al/ar     255/335  sides: place -0.05 before -0.01 after -0.35 stem -0.06 | outside -0.41; planted fashion (87% of the words on another page) -0.39 ± 0.07, z -0.3, as if swapped -2.3% ± 8.3% | key: 5% z+1 10% z+1 20% z+2 30% z+4 50% z+6 100% z+12; seen from 50% | bound 40.3%
+                     sheets: 10 tested, highest z +1.5 (O1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.2, median +3.8
+    ol/or    1053/781  sides: place -0.07 before -0.05 after -0.13 stem -0.02 | outside -0.26; planted fashion (98% of the words on another page) -0.27 ± 0.03, z +0.4, as if swapped +2.3% ± 5.5% | key: 5% z+1 10% z+2 20% z+4 30% z+6 50% z+9 100% z+18; seen from 30% | bound 50.0%
+                     sheets: 24 tested, highest z +2.2 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.0, median +5.2
+    aiin/al     948/255  sides: place -0.10 before -0.06 after -0.28 stem -0.21 | outside -0.44; planted fashion (91% of the words on another page) -0.50 ± 0.05, z +1.0, as if swapped +5.7% ± 5.5% | key: 5% z+2 10% z+3 20% z+5 30% z+6 50% z+9 100% z+18; seen from 20% | bound 50.0%
+                     sheets: 23 tested, highest z +1.9 (B3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.7, median +5.4
+    aiin/am     948/122  sides: place -0.41 before -0.23 after -0.51 stem -0.11 | outside -1.16; planted fashion (94% of the words on another page) -1.00 ± 0.08, z -2.0, as if swapped -7.9% ± 3.9% | key: 5% z+3 10% z+4 20% z+7 30% z+9 50% z+13 100% z+25; seen from 20% | bound 5.5%
+                     sheets: 23 tested, highest z +1.6 (C2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.6, median +8.0
+    aiin/ain    948/165  sides: place -0.01 before -0.12 after -0.19 stem -0.16 | outside -0.33; planted fashion (94% of the words on another page) -0.32 ± 0.05, z -0.1, as if swapped -0.5% ± 8.3% | key: 5% z+2 10% z+2 20% z+3 30% z+4 50% z+6 100% z+12; seen from 30% | bound 11.6%
+                     sheets: 23 tested, highest z +1.9 (E3), z of 3 and more: none; above zero: E3 (+0.02); one sheet swapped: z lowest +3.1, median +4.0
+    ain/am     165/122  sides: place -0.29 before -0.10 after +0.01 stem -0.04 | outside -0.38; planted fashion (89% of the words on another page) -0.45 ± 0.12, z +0.6, as if swapped +8.0% ± 13.4% | key: 5% z+1 10% z+1 20% z+2 30% z+2 50% z+4 100% z+7; seen from 100% | bound 28.4%
+                     sheets: 2 tested, highest z +0.9 (A3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.6, median +4.3
+
+  careful, hand 1, pharma
+    al/am     103/35   too few on one of the sides
+    ar/am      95/35   too few on one of the sides
+    al/ar     103/95   sides: place -0.13 before -0.07 after -0.35 stem +0.04 | outside -0.56; planted fashion (61% of the words on another page) -0.51 ± 0.10, z -0.5, as if swapped -5.1% ± 9.7% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+5 100% z+10; seen from 100% | bound 50.0%
+                     sheets: 3 tested, highest z +0.7 (S2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.1, median +5.2
+    ol/or     438/198  sides: place -0.02 before -0.09 after -0.23 stem -0.17 | outside -0.34; planted fashion (87% of the words on another page) -0.29 ± 0.04, z -1.2, as if swapped -8.5% ± 6.9% | key: 5% z+2 10% z+2 20% z+4 30% z+4 50% z+7 100% z+14; seen from 50% | bound 50.0%
+                     sheets: 3 tested, highest z +2.1 (S1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.6, median +10.2
+    aiin/al     240/103  sides: place -0.15 before -0.12 after -0.37 stem -0.20 | outside -0.64; planted fashion (62% of the words on another page) -0.54 ± 0.05, z -1.8, as if swapped -9.0% ± 4.9% | key: 5% z+3 10% z+3 20% z+5 30% z+6 50% z+10 100% z+20; seen from 30% | bound 26.9%
+                     sheets: 3 tested, highest z +2.1 (O2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.8, median +10.8
+    aiin/am     240/35   too few on one of the sides
+    aiin/ain    240/42   too few on one of the sides
+    ain/am      42/35   too few on one of the sides
+
+  careful, hand 2
+    al/am     732/183  sides: place -1.62 before -0.09 after -0.05 stem -0.14 | outside -1.76; planted fashion (88% of the words on another page) -1.88 ± 0.05, z +2.5, as if swapped +3.1% ± 1.3% | key: 5% z+5 10% z+10 20% z+18 30% z+28 50% z+41 100% z+80; seen from 10% | bound 5.9%
+                     sheets: 11 tested, highest z +1.8 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +10.1, median +20.5
+    ar/am     907/183  sides: place -2.10 before -0.10 after -0.35 stem -0.11 | outside -2.55; planted fashion (87% of the words on another page) -2.47 ± 0.17, z -0.5, as if swapped -1.8% ± 3.4% | key: 5% z+2 10% z+4 20% z+7 30% z+10 50% z+14 100% z+29; seen from 20% | bound 4.8%
+                     sheets: 11 tested, highest z +2.4 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +17.1, median +23.5
+    al/ar     732/907  sides: place +0.00 before +0.00 after -0.34 stem -0.02 | outside -0.34; planted fashion (84% of the words on another page) -0.41 ± 0.02, z +3.9, as if swapped +9.1% ± 2.4% | key: 5% z+2 10% z+5 20% z+8 30% z+15 50% z+21 100% z+43; seen from 20% | bound 43.7%
+                     sheets: 11 tested, highest z +1.5 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.7, median +9.0
+    ol/or     511/195  sides: place -0.01 before +0.05 after -0.60 stem -0.14 | outside -0.56; planted fashion (95% of the words on another page) -0.62 ± 0.06, z +1.0, as if swapped +4.5% ± 4.6% | key: 5% z+1 10% z+3 20% z+4 30% z+8 50% z+11 100% z+22; seen from 30% | bound 26.8%
+                     sheets: 9 tested, highest z +1.3 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.1, median +9.5
+    aiin/al     909/732  sides: place -0.03 before -0.04 after -0.24 stem -0.10 | outside -0.30; planted fashion (86% of the words on another page) -0.35 ± 0.02, z +2.6, as if swapped +6.7% ± 2.6% | key: 5% z+2 10% z+4 20% z+7 30% z+12 50% z+20 100% z+38; seen from 30% | bound 43.7%
+                     sheets: 11 tested, highest z +1.5 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.1, median +7.4
+    aiin/am     909/183  sides: place -1.96 before -0.07 after -0.28 stem -0.12 | outside -2.30; planted fashion (87% of the words on another page) -2.23 ± 0.11, z -0.7, as if swapped -1.6% ± 2.4% | key: 5% z+4 10% z+6 20% z+10 30% z+15 50% z+21 100% z+42; seen from 20% | bound 4.8%
+                     sheets: 11 tested, highest z +3.3 (M1), z of 3 and more: M1 (-1.46, z +3.3); above zero: none; one sheet swapped: z lowest +14.1, median +21.1
+    aiin/ain    909/591  sides: place +0.01 before -0.05 after +0.00 stem -0.19 | outside -0.04; planted fashion (87% of the words on another page) -0.09 ± 0.02, z +2.7, as if swapped +26.4% ± 9.6% | key: 5% z+1 10% z+1 20% z+2 30% z+3 50% z+5 100% z+10; seen from 100% | bound 50.0%
+                     sheets: 11 tested, highest z +3.2 (M3), z of 3 and more: M3 (+0.07, z +3.2); above zero: F3 (+0.01), M3 (+0.07); one sheet swapped: z lowest +0.9, median +4.3
+    ain/am     591/183  sides: place -1.60 before -0.03 after +0.01 stem -0.34 | outside -1.62; planted fashion (87% of the words on another page) -2.01 ± 0.07, z +6.0, as if swapped +9.8% ± 1.6% | key: 5% z+3 10% z+7 20% z+13 30% z+23 50% z+31 100% z+62; seen from 20% | bound 7.2%
+                     sheets: 10 tested, highest z +2.4 (N1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.5, median +21.5
+
+  careful, hand 2, baths
+    al/am     452/47   sides: place -3.03 before -0.49 after -0.87 stem -0.60 | outside -4.39; planted fashion (88% of the words on another page) -4.20 ± 0.18, z -1.0, as if swapped -2.2% ± 2.2% | key: 5% z+12 10% z+11 20% z+16 30% z+18 50% z+21 100% z+46; seen from 5% | bound 0.4%
+                     sheets: 5 tested, highest z +1.3 (M4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +16.9, median +21.6
+    ar/am     337/47   sides: place -3.57 before -0.29 after -1.18 stem -0.49 | outside -5.05; planted fashion (86% of the words on another page) -4.57 ± 0.34, z -1.4, as if swapped -5.2% ± 3.7% | key: 5% z+7 10% z+7 20% z+9 30% z+11 50% z+13 100% z+27; seen from 5% | bound 0.6%
+                     sheets: 5 tested, highest z +1.6 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.9, median +23.4
+    al/ar     452/337  sides: place -0.01 before -0.05 after -0.36 stem -0.05 | outside -0.42; planted fashion (82% of the words on another page) -0.42 ± 0.03, z +0.2, as if swapped +0.6% ± 3.0% | key: 5% z+4 10% z+4 20% z+7 30% z+12 50% z+16 100% z+33; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +0.9 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +10.5, median +11.3
+    ol/or     344/92   sides: place -0.01 before -0.00 after -0.48 stem -0.18 | outside -0.50; planted fashion (91% of the words on another page) -0.56 ± 0.04, z +1.5, as if swapped +5.6% ± 3.8% | key: 5% z+4 10% z+5 20% z+7 30% z+10 50% z+12 100% z+26; seen from 20% | bound 20.2%
+                     sheets: 5 tested, highest z +0.9 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.0, median +8.3
+    aiin/al     367/452  sides: place -0.04 before -0.02 after -0.22 stem -0.12 | outside -0.28; planted fashion (83% of the words on another page) -0.28 ± 0.02, z +0.2, as if swapped +0.6% ± 4.0% | key: 5% z+3 10% z+3 20% z+6 30% z+9 50% z+11 100% z+25; seen from 30% | bound 50.0%
+                     sheets: 5 tested, highest z +1.0 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.2, median +9.6
+    aiin/am     367/47   sides: place -3.25 before -0.33 after -1.32 stem -0.76 | outside -4.91; planted fashion (87% of the words on another page) -4.74 ± 0.12, z -1.3, as if swapped -1.8% ± 1.3% | key: 5% z+18 10% z+18 20% z+25 30% z+31 50% z+36 100% z+76; seen from 5% | bound 0.5%
+                     sheets: 5 tested, highest z +2.7 (M4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +17.7, median +21.7
+    aiin/ain    367/429  sides: place -0.01 before -0.05 after +0.04 stem -0.26 | outside -0.02; planted fashion (83% of the words on another page) -0.00 ± 0.03, z -0.6, as if swapped -217.1% ± 360.7% | key: 5% z+0 10% z+0 20% z+0 30% z-0 50% z-0 100% z+0; seen from never | bound 45.5%
+                     sheets: 5 tested, highest z +3.9 (M4), z of 3 and more: M4 (+0.12, z +3.9); above zero: M1 (+0.04), M4 (+0.12); one sheet swapped: z lowest +0.4, median +2.0
+    ain/am     429/47   sides: place -3.91 before -0.42 after -1.36 stem -1.47 | outside -5.69; planted fashion (88% of the words on another page) -5.03 ± 0.42, z -1.6, as if swapped -6.5% ± 4.2% | key: 5% z+6 10% z+6 20% z+9 30% z+10 50% z+11 100% z+24; seen from 5% | bound 0.5%
+                     sheets: 5 tested, highest z +3.0 (M4), z of 3 and more: M4 (-3.86, z +3.0); above zero: none; one sheet swapped: z lowest +19.8, median +21.1
+
+  careful, hand 2, herbal
+    al/am     126/76   sides: place -1.29 before -0.00 after -0.04 stem -0.06 | outside -1.33; planted fashion (65% of the words on another page) -1.41 ± 0.07, z +1.2, as if swapped +3.0% ± 2.6% | key: 5% z+5 10% z+4 20% z+9 30% z+12 50% z+20 100% z+39; seen from 20% | bound 20.3%
+                     sheets: 5 tested, highest z +0.9 (F3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.6, median +12.7
+    ar/am     286/76   sides: place -1.41 before -0.14 after -0.38 stem +0.05 | outside -1.93; planted fashion (74% of the words on another page) -1.97 ± 0.05, z +0.7, as if swapped +1.0% ± 1.4% | key: 5% z+11 10% z+11 20% z+19 30% z+26 50% z+38 100% z+74; seen from 5% | bound 9.4%
+                     sheets: 5 tested, highest z +2.2 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +12.1, median +20.1
+    al/ar     126/286  sides: place -0.06 before -0.04 after -0.32 stem -0.02 | outside -0.43; planted fashion (62% of the words on another page) -0.47 ± 0.03, z +1.3, as if swapped +4.7% ± 3.5% | key: 5% z+4 10% z+3 20% z+7 30% z+10 50% z+15 100% z+29; seen from 20% | bound 29.5%
+                     sheets: 5 tested, highest z +1.2 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.8, median +7.8
+    ol/or      85/41   too few on one of the sides
+    aiin/al     263/126  sides: place -0.13 before -0.09 after -0.09 stem -0.09 | outside -0.31; planted fashion (67% of the words on another page) -0.54 ± 0.05, z +4.7, as if swapped +21.8% ± 4.6% | key: 5% z+2 10% z+3 20% z+5 30% z+7 50% z+10 100% z+22; seen from 30% | bound 50.0%
+                     sheets: 5 tested, highest z +1.3 (F3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.6, median +11.5
+    aiin/am     263/76   sides: place -1.05 before -0.03 after -0.15 stem -0.11 | outside -1.23; planted fashion (73% of the words on another page) -1.58 ± 0.06, z +5.7, as if swapped +11.1% ± 1.9% | key: 5% z+8 10% z+7 20% z+12 30% z+17 50% z+26 100% z+52; seen from 5% | bound 10.1%
+                     sheets: 5 tested, highest z +2.1 (E2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.9, median +21.6
+    aiin/ain    263/63   too few on one of the sides
+    ain/am      63/76   too few on one of the sides
+
+  careful, hand 3
+    al/am    1065/299  sides: place -1.82 before -0.02 after -0.27 stem -0.05 | outside -2.11; planted fashion (85% of the words on another page) -2.06 ± 0.08, z -0.6, as if swapped -1.2% ± 1.8% | key: 5% z+7 10% z+7 20% z+16 30% z+19 50% z+28 100% z+55; seen from 20% | bound 6.2%
+                     sheets: 8 tested, highest z +5.5 (H2), z of 3 and more: H2 (-1.47, z +5.5); above zero: none; one sheet swapped: z lowest +15.2, median +34.0
+    ar/am    1146/299  sides: place -2.06 before -0.08 after -0.62 stem -0.13 | outside -2.77; planted fashion (88% of the words on another page) -2.71 ± 0.07, z -0.8, as if swapped -1.0% ± 1.2% | key: 5% z+12 10% z+13 20% z+25 30% z+28 50% z+41 100% z+82; seen from 5% | bound 5.7%
+                     sheets: 8 tested, highest z +2.7 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +22.0, median +37.3
+    al/ar    1065/1146 sides: place -0.06 before -0.01 after -0.45 stem -0.03 | outside -0.53; planted fashion (83% of the words on another page) -0.52 ± 0.02, z -0.5, as if swapped -0.9% ± 1.8% | key: 5% z+4 10% z+4 20% z+12 30% z+16 50% z+29 100% z+57; seen from 20% | bound 47.8%
+                     sheets: 8 tested, highest z +2.4 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.7, median +17.5
+    ol/or     530/242  sides: place -0.02 before +0.02 after -0.60 stem -0.12 | outside -0.59; planted fashion (93% of the words on another page) -0.64 ± 0.03, z +1.7, as if swapped +3.7% ± 2.2% | key: 5% z+4 10% z+4 20% z+11 30% z+14 50% z+22 100% z+45; seen from 20% | bound 30.8%
+                     sheets: 8 tested, highest z +1.4 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.9, median +10.2
+    aiin/al    1377/1065 sides: place -0.06 before -0.03 after -0.35 stem -0.21 | outside -0.45; planted fashion (84% of the words on another page) -0.50 ± 0.01, z +3.7, as if swapped +5.4% ± 1.5% | key: 5% z+6 10% z+6 20% z+16 30% z+20 50% z+34 100% z+69; seen from 20% | bound 42.7%
+                     sheets: 8 tested, highest z +4.7 (H2), z of 3 and more: H2 (-0.05, z +4.7); above zero: none; one sheet swapped: z lowest +10.1, median +18.6
+    aiin/am    1377/299  sides: place -1.93 before -0.13 after -0.15 stem -0.27 | outside -2.20; planted fashion (89% of the words on another page) -2.21 ± 0.04, z +0.3, as if swapped +0.2% ± 0.8% | key: 5% z+17 10% z+17 20% z+35 30% z+42 50% z+60 100% z+123; seen from 5% | bound 4.8%
+                     sheets: 8 tested, highest z +1.3 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +26.6, median +57.7
+    aiin/ain   1377/769  sides: place -0.01 before -0.03 after -0.06 stem -0.05 | outside -0.10; planted fashion (86% of the words on another page) -0.10 ± 0.01, z -0.0, as if swapped -0.1% ± 6.4% | key: 5% z+2 10% z+1 20% z+4 30% z+5 50% z+8 100% z+16; seen from 30% | bound 34.4%
+                     sheets: 8 tested, highest z +3.3 (T1), z of 3 and more: T1 (-0.00, z +3.3); above zero: none; one sheet swapped: z lowest +3.4, median +6.9
+    ain/am     769/299  sides: place -1.84 before -0.11 after -0.14 stem -0.27 | outside -2.10; planted fashion (86% of the words on another page) -2.04 ± 0.10, z -0.6, as if swapped -1.4% ± 2.4% | key: 5% z+4 10% z+5 20% z+11 30% z+13 50% z+21 100% z+42; seen from 20% | bound 8.4%
+                     sheets: 8 tested, highest z +2.0 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.3, median +29.3
+
+  careful, hand 3, no drawings
+    al/am    1024/286  sides: place -1.71 before +0.00 after -0.27 stem -0.03 | outside -1.99; planted fashion (84% of the words on another page) -2.00 ± 0.06, z +0.2, as if swapped +0.3% ± 1.4% | key: 5% z+11 10% z+10 20% z+18 30% z+27 50% z+36 100% z+72; seen from 5% | bound 6.3%
+                     sheets: 7 tested, highest z +4.7 (H2), z of 3 and more: H2 (-1.42, z +4.7); above zero: none; one sheet swapped: z lowest +21.6, median +32.9
+    ar/am    1077/286  sides: place -1.95 before -0.08 after -0.65 stem -0.13 | outside -2.68; planted fashion (87% of the words on another page) -2.70 ± 0.06, z +0.4, as if swapped +0.4% ± 1.1% | key: 5% z+15 10% z+14 20% z+23 30% z+37 50% z+47 100% z+94; seen from 5% | bound 6.0%
+                     sheets: 7 tested, highest z +3.3 (H2), z of 3 and more: H2 (-2.22, z +3.3); above zero: none; one sheet swapped: z lowest +30.9, median +36.7
+    al/ar    1024/1077 sides: place -0.07 before -0.01 after -0.44 stem -0.03 | outside -0.52; planted fashion (82% of the words on another page) -0.53 ± 0.02, z +0.7, as if swapped +1.0% ± 1.5% | key: 5% z+7 10% z+7 20% z+12 30% z+24 50% z+33 100% z+67; seen from 5% | bound 48.5%
+                     sheets: 7 tested, highest z +2.5 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +13.4, median +19.4
+    ol/or     509/227  sides: place -0.01 before +0.01 after -0.63 stem -0.10 | outside -0.63; planted fashion (93% of the words on another page) -0.69 ± 0.04, z +1.3, as if swapped +3.9% ± 3.0% | key: 5% z+4 10% z+4 20% z+7 30% z+12 50% z+17 100% z+33; seen from 20% | bound 30.2%
+                     sheets: 7 tested, highest z +1.3 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +9.3, median +11.2
+    aiin/al    1297/1024 sides: place -0.07 before -0.03 after -0.36 stem -0.20 | outside -0.46; planted fashion (83% of the words on another page) -0.49 ± 0.01, z +2.9, as if swapped +3.8% ± 1.3% | key: 5% z+7 10% z+7 20% z+14 30% z+26 50% z+38 100% z+77; seen from 5% | bound 43.2%
+                     sheets: 7 tested, highest z +4.9 (H2), z of 3 and more: H2 (-0.04, z +4.9); above zero: none; one sheet swapped: z lowest +10.8, median +21.0
+    aiin/am    1297/286  sides: place -1.84 before -0.14 after -0.13 stem -0.30 | outside -2.11; planted fashion (89% of the words on another page) -2.16 ± 0.03, z +1.5, as if swapped +1.2% ± 0.8% | key: 5% z+19 10% z+19 20% z+29 30% z+46 50% z+63 100% z+125; seen from 5% | bound 5.0%
+                     sheets: 7 tested, highest z +1.3 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +24.4, median +58.1
+    aiin/ain   1297/729  sides: place -0.01 before -0.04 after -0.04 stem -0.04 | outside -0.09; planted fashion (85% of the words on another page) -0.10 ± 0.01, z +0.5, as if swapped +3.3% ± 6.1% | key: 5% z+2 10% z+2 20% z+3 30% z+6 50% z+8 100% z+16; seen from 30% | bound 34.6%
+                     sheets: 7 tested, highest z +2.7 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.4, median +6.9
+    ain/am     729/286  sides: place -1.77 before -0.12 after -0.15 stem -0.28 | outside -2.03; planted fashion (85% of the words on another page) -2.00 ± 0.07, z -0.4, as if swapped -0.7% ± 1.7% | key: 5% z+7 10% z+7 20% z+13 30% z+23 50% z+31 100% z+60; seen from 20% | bound 8.8%
+                     sheets: 7 tested, highest z +2.0 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.3, median +33.1
+
+  loose, hand 1
+    al/am     360/160  sides: place -0.43 before -0.04 after -0.34 stem +0.05 | outside -0.81; planted fashion (87% of the words on another page) -0.66 ± 0.09, z -1.6, as if swapped -11.6% ± 7.2% | key: 5% z+1 10% z+2 20% z+3 30% z+5 50% z+7 100% z+14; seen from 50% | bound 17.2%
+                     sheets: 11 tested, highest z +2.3 (C1), z of 3 and more: none; above zero: C1 (+0.22); one sheet swapped: z lowest +2.7, median +4.6
+    ar/am     453/160  sides: place -0.67 before -0.09 after -0.30 stem -0.03 | outside -1.05; planted fashion (91% of the words on another page) -0.82 ± 0.09, z -2.6, as if swapped -13.7% ± 5.2% | key: 5% z+2 10% z+2 20% z+5 30% z+7 50% z+9 100% z+19; seen from 20% | bound 13.9%
+                     sheets: 13 tested, highest z +1.5 (Q1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.8, median +6.3
+    al/ar     360/453  sides: place -0.08 before -0.03 after -0.36 stem -0.08 | outside -0.47; planted fashion (89% of the words on another page) -0.38 ± 0.05, z -1.7, as if swapped -11.6% ± 6.9% | key: 5% z+1 10% z+1 20% z+3 30% z+4 50% z+7 100% z+15; seen from 50% | bound 41.8%
+                     sheets: 13 tested, highest z +2.7 (S2), z of 3 and more: none; above zero: S2 (+0.20); one sheet swapped: z lowest +2.7, median +4.1
+    ol/or    1560/1014 sides: place -0.06 before -0.05 after -0.15 stem -0.05 | outside -0.27; planted fashion (98% of the words on another page) -0.25 ± 0.02, z -1.0, as if swapped -3.6% ± 3.5% | key: 5% z+1 10% z+2 20% z+6 30% z+8 50% z+15 100% z+29; seen from 20% | bound 50.0%
+                     sheets: 27 tested, highest z +1.9 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.1, median +5.2
+    aiin/al    1213/360  sides: place -0.08 before -0.06 after -0.29 stem -0.11 | outside -0.42; planted fashion (91% of the words on another page) -0.44 ± 0.04, z +0.6, as if swapped +2.6% ± 4.6% | key: 5% z+2 10% z+3 20% z+6 30% z+8 50% z+11 100% z+22; seen from 20% | bound 19.4%
+                     sheets: 27 tested, highest z +2.3 (B3), z of 3 and more: none; above zero: B3 (+0.04), B4 (+0.07); one sheet swapped: z lowest +2.8, median +5.6
+    aiin/am    1213/160  sides: place -0.56 before -0.09 after -0.41 stem -0.07 | outside -1.06; planted fashion (92% of the words on another page) -1.03 ± 0.08, z -0.4, as if swapped -1.5% ± 3.7% | key: 5% z+4 10% z+6 20% z+9 30% z+10 50% z+13 100% z+27; seen from 5% | bound 5.6%
+                     sheets: 26 tested, highest z +1.6 (E3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.1, median +9.2
+    aiin/ain   1213/220  sides: place -0.02 before -0.04 after -0.09 stem -0.06 | outside -0.15; planted fashion (93% of the words on another page) -0.28 ± 0.03, z +4.0, as if swapped +23.0% ± 5.8% | key: 5% z+2 10% z+3 20% z+5 30% z+6 50% z+8 100% z+17; seen from 20% | bound 12.3%
+                     sheets: 26 tested, highest z +3.1 (E3), z of 3 and more: E3 (+0.17, z +3.1); above zero: B1 (+0.02), B3 (+0.05), E3 (+0.17); one sheet swapped: z lowest +2.4, median +3.8
+    ain/am     220/160  sides: place -0.45 before -0.04 after -0.09 stem -0.10 | outside -0.58; planted fashion (89% of the words on another page) -0.51 ± 0.08, z -0.8, as if swapped -6.2% ± 7.7% | key: 5% z+1 10% z+1 20% z+3 30% z+4 50% z+7 100% z+13; seen from 50% | bound 27.6%
+                     sheets: 4 tested, highest z +1.0 (A3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.4, median +5.5
+
+  loose, hand 1, herbal
+    al/am     253/124  sides: place -0.40 before -0.00 after -0.32 stem +0.09 | outside -0.73; planted fashion (85% of the words on another page) -0.63 ± 0.10, z -0.9, as if swapped -7.3% ± 7.7% | key: 5% z+2 10% z+2 20% z+3 30% z+4 50% z+6 100% z+13; seen from 50% | bound 19.4%
+                     sheets: 8 tested, highest z +2.4 (C1), z of 3 and more: none; above zero: C1 (+0.15); one sheet swapped: z lowest +3.4, median +4.4
+    ar/am     337/124  sides: place -0.65 before -0.09 after -0.15 stem -0.02 | outside -0.88; planted fashion (90% of the words on another page) -0.67 ± 0.11, z -1.9, as if swapped -16.2% ± 8.6% | key: 5% z+1 10% z+2 20% z+3 30% z+4 50% z+6 100% z+12; seen from 50% | bound 14.9%
+                     sheets: 9 tested, highest z +1.1 (Q1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.1, median +5.5
+    al/ar     253/337  sides: place -0.06 before -0.03 after -0.37 stem -0.11 | outside -0.46; planted fashion (88% of the words on another page) -0.32 ± 0.05, z -2.5, as if swapped -21.1% ± 8.3% | key: 5% z+1 10% z+2 20% z+2 30% z+4 50% z+5 100% z+12; seen from 50% | bound 39.8%
+                     sheets: 10 tested, highest z +1.9 (O1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.9, median +4.6
+    ol/or    1090/804  sides: place -0.04 before -0.05 after -0.15 stem +0.01 | outside -0.24; planted fashion (98% of the words on another page) -0.24 ± 0.02, z +0.0, as if swapped +0.0% ± 4.6% | key: 5% z+1 10% z+2 20% z+4 30% z+7 50% z+11 100% z+22; seen from 30% | bound 50.0%
+                     sheets: 24 tested, highest z +2.1 (D4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.6, median +4.9
+    aiin/al     947/253  sides: place -0.08 before -0.12 after -0.37 stem -0.21 | outside -0.58; planted fashion (91% of the words on another page) -0.50 ± 0.04, z -1.9, as if swapped -7.7% ± 4.1% | key: 5% z+2 10% z+4 20% z+6 30% z+8 50% z+12 100% z+24; seen from 20% | bound 50.0%
+                     sheets: 23 tested, highest z +2.0 (B3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.8, median +5.4
+    aiin/am     947/124  sides: place -0.50 before -0.19 after -0.39 stem -0.23 | outside -1.08; planted fashion (94% of the words on another page) -1.06 ± 0.09, z -0.3, as if swapped -1.2% ± 4.1% | key: 5% z+5 10% z+6 20% z+8 30% z+10 50% z+12 100% z+24; seen from 5% | bound 5.7%
+                     sheets: 23 tested, highest z +1.7 (C2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.7, median +8.1
+    aiin/ain    947/165  sides: place -0.05 before -0.10 after -0.20 stem -0.20 | outside -0.35; planted fashion (95% of the words on another page) -0.33 ± 0.05, z -0.3, as if swapped -2.5% ± 8.1% | key: 5% z+1 10% z+2 20% z+3 30% z+4 50% z+6 100% z+13; seen from 50% | bound 11.6%
+                     sheets: 23 tested, highest z +2.2 (E3), z of 3 and more: none; above zero: B1 (+0.02), B3 (+0.04), E3 (+0.09); one sheet swapped: z lowest +2.1, median +3.6
+    ain/am     165/124  sides: place -0.23 before -0.12 after -0.01 stem -0.21 | outside -0.37; planted fashion (89% of the words on another page) -0.44 ± 0.09, z +0.7, as if swapped +7.5% ± 10.7% | key: 5% z+0 10% z+1 20% z+2 30% z+3 50% z+4 100% z+9; seen from 100% | bound 29.4%
+                     sheets: 2 tested, highest z +1.5 (A3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +2.9, median +3.9
+
+  loose, hand 1, pharma
+    al/am     101/35   too few on one of the sides
+    ar/am      95/35   too few on one of the sides
+    al/ar     101/95   sides: place -0.12 before -0.20 after -0.40 stem -0.02 | outside -0.71; planted fashion (63% of the words on another page) -0.67 ± 0.10, z -0.5, as if swapped -3.6% ± 7.7% | key: 5% z+2 10% z+2 20% z+3 30% z+3 50% z+6 100% z+13; seen from 100% | bound 50.0%
+                     sheets: 3 tested, highest z +2.0 (S2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.8, median +7.2
+    ol/or     450/205  sides: place -0.02 before -0.07 after -0.24 stem -0.18 | outside -0.33; planted fashion (87% of the words on another page) -0.29 ± 0.04, z -1.1, as if swapped -7.4% ± 6.6% | key: 5% z+2 10% z+2 20% z+4 30% z+4 50% z+8 100% z+15; seen from 50% | bound 50.0%
+                     sheets: 3 tested, highest z +1.4 (S1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +7.8, median +10.1
+    aiin/al     241/101  sides: place -0.13 before -0.23 after -0.35 stem -0.26 | outside -0.71; planted fashion (64% of the words on another page) -0.64 ± 0.06, z -1.1, as if swapped -5.2% ± 4.8% | key: 5% z+4 10% z+4 20% z+6 30% z+5 50% z+11 100% z+21; seen from 20% | bound 26.3%
+                     sheets: 3 tested, highest z +3.2 (O2), z of 3 and more: O2 (-0.34, z +3.2); above zero: none; one sheet swapped: z lowest +14.2, median +14.3
+    aiin/am     241/35   too few on one of the sides
+    aiin/ain    241/41   too few on one of the sides
+    ain/am      41/35   too few on one of the sides
+
+  loose, hand 2
+    al/am     731/182  sides: place -1.53 before -0.15 after -0.10 stem -0.16 | outside -1.78; planted fashion (89% of the words on another page) -1.94 ± 0.05, z +3.3, as if swapped +4.2% ± 1.3% | key: 5% z+5 10% z+10 20% z+18 30% z+29 50% z+40 100% z+80; seen from 10% | bound 5.7%
+                     sheets: 11 tested, highest z +2.2 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +9.8, median +19.6
+    ar/am     907/182  sides: place -1.92 before -0.06 after -0.33 stem -0.06 | outside -2.31; planted fashion (87% of the words on another page) -2.34 ± 0.09, z +0.4, as if swapped +0.7% ± 1.9% | key: 5% z+4 10% z+7 20% z+13 30% z+19 50% z+26 100% z+53; seen from 10% | bound 4.7%
+                     sheets: 11 tested, highest z +2.3 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.9, median +24.1
+    al/ar     731/907  sides: place +0.00 before -0.03 after -0.39 stem -0.04 | outside -0.42; planted fashion (86% of the words on another page) -0.46 ± 0.02, z +2.3, as if swapped +4.7% ± 2.0% | key: 5% z+4 10% z+5 20% z+10 30% z+18 50% z+24 100% z+49; seen from 20% | bound 43.7%
+                     sheets: 11 tested, highest z +1.9 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.4, median +11.0
+    ol/or     536/196  sides: place -0.01 before +0.04 after -0.64 stem -0.12 | outside -0.60; planted fashion (95% of the words on another page) -0.65 ± 0.07, z +0.7, as if swapped +3.6% ± 5.5% | key: 5% z+1 10% z+2 20% z+4 30% z+7 50% z+9 100% z+18; seen from 30% | bound 25.8%
+                     sheets: 9 tested, highest z +1.4 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.7, median +9.3
+    aiin/al     909/731  sides: place -0.02 before -0.09 after -0.28 stem -0.12 | outside -0.39; planted fashion (86% of the words on another page) -0.40 ± 0.02, z +0.5, as if swapped +1.4% ± 3.1% | key: 5% z+2 10% z+3 20% z+5 30% z+11 50% z+16 100% z+33; seen from 30% | bound 43.6%
+                     sheets: 11 tested, highest z +2.0 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.3, median +7.6
+    aiin/am     909/182  sides: place -1.73 before -0.07 after -0.23 stem -0.12 | outside -2.04; planted fashion (88% of the words on another page) -2.15 ± 0.07, z +1.8, as if swapped +2.7% ± 1.5% | key: 5% z+5 10% z+11 20% z+15 30% z+24 50% z+32 100% z+66; seen from 10% | bound 4.6%
+                     sheets: 11 tested, highest z +3.2 (M1), z of 3 and more: M1 (-1.45, z +3.2); above zero: none; one sheet swapped: z lowest +13.6, median +21.2
+    aiin/ain    909/591  sides: place +0.02 before -0.07 after -0.01 stem -0.16 | outside -0.07; planted fashion (88% of the words on another page) -0.11 ± 0.02, z +2.3, as if swapped +20.4% ± 8.9% | key: 5% z+1 10% z+2 20% z+2 30% z+4 50% z+6 100% z+11; seen from 50% | bound 50.0%
+                     sheets: 11 tested, highest z +3.4 (M3), z of 3 and more: M3 (+0.12, z +3.4); above zero: F3 (+0.02), M3 (+0.12); one sheet swapped: z lowest +2.0, median +4.5
+    ain/am     591/182  sides: place -1.46 before +0.05 after -0.04 stem -0.04 | outside -1.44; planted fashion (88% of the words on another page) -1.96 ± 0.09, z +5.9, as if swapped +13.3% ± 2.3% | key: 5% z+2 10% z+4 20% z+8 30% z+15 50% z+23 100% z+44; seen from 20% | bound 7.0%
+                     sheets: 10 tested, highest z +3.4 (N1), z of 3 and more: N1 (-1.78, z +3.4); above zero: none; one sheet swapped: z lowest +9.0, median +20.4
+
+  loose, hand 2, baths
+    al/am     458/46   sides: place -3.29 before -0.45 after -0.95 stem -0.69 | outside -4.69; planted fashion (88% of the words on another page) -4.69 ± 0.05, z +0.1, as if swapped +0.0% ± 0.6% | key: 5% z+44 10% z+44 20% z+60 30% z+77 50% z+83 100% z+180; seen from 5% | bound 0.2%
+                     sheets: 5 tested, highest z +1.1 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +17.3, median +18.3
+    ar/am     334/46   sides: place -3.80 before -0.22 after -1.20 stem -0.45 | outside -5.23; planted fashion (86% of the words on another page) -5.17 ± 0.06, z -1.0, as if swapped -0.6% ± 0.5% | key: 5% z+50 10% z+53 20% z+67 30% z+78 50% z+87 100% z+184; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +1.7 (M3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +26.4, median +31.5
+    al/ar     458/334  sides: place -0.01 before -0.03 after -0.38 stem -0.05 | outside -0.42; planted fashion (85% of the words on another page) -0.46 ± 0.03, z +1.3, as if swapped +3.8% ± 2.9% | key: 5% z+4 10% z+4 20% z+9 30% z+12 50% z+16 100% z+35; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +1.2 (M5), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +10.3, median +12.4
+    ol/or     354/90   sides: place -0.03 before +0.02 after -0.50 stem -0.22 | outside -0.51; planted fashion (91% of the words on another page) -0.57 ± 0.04, z +1.4, as if swapped +5.3% ± 3.7% | key: 5% z+4 10% z+5 20% z+7 30% z+10 50% z+13 100% z+27; seen from 20% | bound 19.2%
+                     sheets: 5 tested, highest z +1.1 (M1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.4, median +8.1
+    aiin/al     367/458  sides: place -0.04 before -0.02 after -0.23 stem -0.09 | outside -0.28; planted fashion (85% of the words on another page) -0.28 ± 0.02, z -0.3, as if swapped -1.2% ± 3.9% | key: 5% z+3 10% z+3 20% z+6 30% z+9 50% z+11 100% z+25; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +1.0 (M2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.2, median +10.8
+    aiin/am     367/46   sides: place -3.53 before -0.23 after -1.33 stem -0.67 | outside -5.09; planted fashion (87% of the words on another page) -5.10 ± 0.04, z +0.4, as if swapped +0.2% ± 0.4% | key: 5% z+59 10% z+61 20% z+79 30% z+95 50% z+111 100% z+237; seen from 5% | bound 0.3%
+                     sheets: 5 tested, highest z +2.1 (M4), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +16.4, median +19.3
+    aiin/ain    367/429  sides: place -0.01 before -0.06 after +0.04 stem -0.22 | outside -0.03; planted fashion (84% of the words on another page) -0.02 ± 0.02, z -0.5, as if swapped -37.5% ± 79.9% | key: 5% z+0 10% z+0 20% z+1 30% z+1 50% z+0 100% z+1; seen from never | bound 45.5%
+                     sheets: 5 tested, highest z +2.5 (M4), z of 3 and more: none; above zero: M1 (+0.04), M4 (+0.08); one sheet swapped: z lowest +0.8, median +1.4
+    ain/am     429/46   sides: place -4.08 before -0.39 after -1.45 stem -1.25 | outside -5.92; planted fashion (88% of the words on another page) -5.70 ± 0.26, z -0.9, as if swapped -2.0% ± 2.3% | key: 5% z+13 10% z+13 20% z+16 30% z+19 50% z+21 100% z+43; seen from 5% | bound 0.2%
+                     sheets: 5 tested, highest z +3.1 (M4), z of 3 and more: M4 (-4.45, z +3.1); above zero: none; one sheet swapped: z lowest +15.8, median +19.0
+
+  loose, hand 2, herbal
+    al/am     123/76   sides: place -1.28 before -0.01 after -0.07 stem -0.03 | outside -1.36; planted fashion (72% of the words on another page) -1.39 ± 0.09, z +0.4, as if swapped +1.2% ± 3.3% | key: 5% z+3 10% z+4 20% z+7 30% z+9 50% z+16 100% z+31; seen from 20% | bound 20.8%
+                     sheets: 5 tested, highest z +0.4 (G2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.5, median +14.5
+    ar/am     289/76   sides: place -1.34 before -0.15 after -0.38 stem -0.10 | outside -1.87; planted fashion (76% of the words on another page) -1.97 ± 0.06, z +1.7, as if swapped +2.6% ± 1.5% | key: 5% z+12 10% z+11 20% z+18 30% z+23 50% z+32 100% z+65; seen from 5% | bound 9.3%
+                     sheets: 5 tested, highest z +2.1 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +11.8, median +23.1
+    al/ar     123/289  sides: place -0.01 before -0.06 after -0.39 stem -0.05 | outside -0.47; planted fashion (69% of the words on another page) -0.48 ± 0.04, z +0.4, as if swapped +1.7% ± 4.3% | key: 5% z+3 10% z+3 20% z+6 30% z+8 50% z+11 100% z+23; seen from 30% | bound 28.7%
+                     sheets: 5 tested, highest z +1.2 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +6.0, median +9.1
+    ol/or      89/44   sides: place -0.01 before +0.03 after -0.53 stem +0.23 | outside -0.52; planted fashion (84% of the words on another page) -0.50 ± 0.13, z -0.2, as if swapped -2.2% ± 13.5% | key: 5% z+1 10% z+1 20% z+2 30% z+2 50% z+3 100% z+7; seen from 100% | bound 31.9%
+                     sheets: 3 tested, highest z +0.6 (D2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.8, median +5.3
+    aiin/al     263/123  sides: place -0.08 before -0.02 after -0.19 stem -0.17 | outside -0.29; planted fashion (69% of the words on another page) -0.55 ± 0.05, z +5.3, as if swapped +23.5% ± 4.5% | key: 5% z+2 10% z+2 20% z+5 30% z+7 50% z+11 100% z+23; seen from 20% | bound 50.0%
+                     sheets: 5 tested, highest z +3.0 (E2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.4, median +12.2
+    aiin/am     263/76   sides: place -0.97 before +0.00 after -0.15 stem -0.21 | outside -1.12; planted fashion (74% of the words on another page) -1.50 ± 0.07, z +5.6, as if swapped +12.7% ± 2.3% | key: 5% z+6 10% z+6 20% z+11 30% z+15 50% z+22 100% z+44; seen from 5% | bound 10.1%
+                     sheets: 5 tested, highest z +3.2 (E2), z of 3 and more: E2 (-0.96, z +3.2); above zero: none; one sheet swapped: z lowest +11.1, median +16.2
+    aiin/ain    263/63   too few on one of the sides
+    ain/am      63/76   too few on one of the sides
+
+  loose, hand 3
+    al/am    1063/300  sides: place -1.76 before -0.01 after -0.35 stem -0.02 | outside -2.11; planted fashion (86% of the words on another page) -2.08 ± 0.07, z -0.6, as if swapped -0.9% ± 1.6% | key: 5% z+8 10% z+13 20% z+17 30% z+19 50% z+34 100% z+64; seen from 10% | bound 6.3%
+                     sheets: 8 tested, highest z +4.8 (H2), z of 3 and more: H2 (-1.46, z +4.8); above zero: none; one sheet swapped: z lowest +14.9, median +32.6
+    ar/am    1124/300  sides: place -2.00 before -0.05 after -0.53 stem -0.10 | outside -2.58; planted fashion (88% of the words on another page) -2.49 ± 0.06, z -1.6, as if swapped -1.8% ± 1.2% | key: 5% z+12 10% z+18 20% z+24 30% z+28 50% z+45 100% z+86; seen from 5% | bound 5.9%
+                     sheets: 8 tested, highest z +3.8 (H2), z of 3 and more: H2 (-2.04, z +3.8); above zero: none; one sheet swapped: z lowest +20.1, median +42.2
+    al/ar    1063/1124 sides: place -0.06 before -0.01 after -0.47 stem -0.01 | outside -0.54; planted fashion (84% of the words on another page) -0.53 ± 0.02, z -0.3, as if swapped -0.6% ± 1.8% | key: 5% z+4 10% z+9 20% z+13 30% z+15 50% z+30 100% z+55; seen from 10% | bound 48.3%
+                     sheets: 8 tested, highest z +2.2 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +8.7, median +18.6
+    ol/or     579/263  sides: place +0.00 before -0.05 after -0.57 stem -0.07 | outside -0.61; planted fashion (94% of the words on another page) -0.66 ± 0.03, z +1.6, as if swapped +3.8% ± 2.4% | key: 5% z+4 10% z+7 20% z+10 30% z+13 50% z+22 100% z+41; seen from 20% | bound 30.4%
+                     sheets: 8 tested, highest z +1.7 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +5.3, median +11.0
+    aiin/al    1377/1063 sides: place -0.07 before -0.10 after -0.38 stem -0.19 | outside -0.55; planted fashion (84% of the words on another page) -0.60 ± 0.02, z +2.9, as if swapped +4.1% ± 1.4% | key: 5% z+5 10% z+12 20% z+17 30% z+20 50% z+38 100% z+70; seen from 10% | bound 42.6%
+                     sheets: 8 tested, highest z +4.6 (H2), z of 3 and more: H2 (-0.17, z +4.6); above zero: none; one sheet swapped: z lowest +10.7, median +24.2
+    aiin/am    1377/300  sides: place -1.91 before -0.17 after -0.16 stem -0.28 | outside -2.24; planted fashion (90% of the words on another page) -2.27 ± 0.04, z +0.7, as if swapped +0.6% ± 0.8% | key: 5% z+17 10% z+28 20% z+33 30% z+41 50% z+64 100% z+123; seen from 5% | bound 4.9%
+                     sheets: 8 tested, highest z +1.1 (T6), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +24.9, median +55.9
+    aiin/ain   1377/768  sides: place -0.02 before -0.04 after -0.05 stem -0.08 | outside -0.12; planted fashion (87% of the words on another page) -0.11 ± 0.01, z -0.4, as if swapped -2.3% ± 5.5% | key: 5% z+1 10% z+3 20% z+4 30% z+5 50% z+9 100% z+18; seen from 50% | bound 34.4%
+                     sheets: 8 tested, highest z +2.0 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +4.1, median +5.7
+    ain/am     768/300  sides: place -1.78 before -0.12 after -0.16 stem -0.32 | outside -2.05; planted fashion (86% of the words on another page) -2.02 ± 0.08, z -0.5, as if swapped -0.9% ± 1.9% | key: 5% z+6 10% z+9 20% z+13 30% z+16 50% z+27 100% z+53; seen from 10% | bound 8.6%
+                     sheets: 8 tested, highest z +2.1 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +14.7, median +32.2
+
+  loose, hand 3, no drawings
+    al/am    1019/287  sides: place -1.69 before -0.01 after -0.32 stem -0.02 | outside -2.02; planted fashion (85% of the words on another page) -2.04 ± 0.06, z +0.4, as if swapped +0.5% ± 1.4% | key: 5% z+11 10% z+11 20% z+18 30% z+28 50% z+36 100% z+73; seen from 5% | bound 6.4%
+                     sheets: 7 tested, highest z +4.5 (H2), z of 3 and more: H2 (-1.42, z +4.5); above zero: none; one sheet swapped: z lowest +22.1, median +30.9
+    ar/am    1057/287  sides: place -1.92 before -0.05 after -0.50 stem -0.10 | outside -2.47; planted fashion (87% of the words on another page) -2.47 ± 0.05, z +0.1, as if swapped +0.1% ± 1.1% | key: 5% z+13 10% z+14 20% z+23 30% z+36 50% z+47 100% z+94; seen from 5% | bound 6.2%
+                     sheets: 7 tested, highest z +3.6 (H2), z of 3 and more: H2 (-2.01, z +3.6); above zero: none; one sheet swapped: z lowest +36.1, median +40.2
+    al/ar    1019/1057 sides: place -0.07 before -0.01 after -0.47 stem -0.01 | outside -0.54; planted fashion (83% of the words on another page) -0.54 ± 0.02, z +0.0, as if swapped +0.0% ± 1.4% | key: 5% z+7 10% z+6 20% z+13 30% z+25 50% z+36 100% z+72; seen from 5% | bound 48.9%
+                     sheets: 7 tested, highest z +2.1 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +12.9, median +17.8
+    ol/or     556/245  sides: place -0.01 before -0.05 after -0.59 stem -0.06 | outside -0.65; planted fashion (93% of the words on another page) -0.68 ± 0.04, z +0.8, as if swapped +2.3% ± 3.0% | key: 5% z+4 10% z+4 20% z+7 30% z+12 50% z+17 100% z+33; seen from 20% | bound 29.7%
+                     sheets: 7 tested, highest z +1.6 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +9.6, median +11.1
+    aiin/al    1297/1019 sides: place -0.07 before -0.10 after -0.39 stem -0.18 | outside -0.56; planted fashion (83% of the words on another page) -0.58 ± 0.01, z +1.9, as if swapped +2.0% ± 1.1% | key: 5% z+9 10% z+9 20% z+17 30% z+33 50% z+46 100% z+92; seen from 5% | bound 43.1%
+                     sheets: 7 tested, highest z +4.6 (H2), z of 3 and more: H2 (-0.15, z +4.6); above zero: none; one sheet swapped: z lowest +11.9, median +24.0
+    aiin/am    1297/287  sides: place -1.82 before -0.17 after -0.14 stem -0.28 | outside -2.13; planted fashion (89% of the words on another page) -2.20 ± 0.03, z +2.1, as if swapped +1.5% ± 0.7% | key: 5% z+21 10% z+22 20% z+34 30% z+54 50% z+71 100% z+142; seen from 5% | bound 5.1%
+                     sheets: 7 tested, highest z +1.1 (T3), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +25.4, median +56.6
+    aiin/ain   1297/728  sides: place -0.01 before -0.06 after -0.04 stem -0.07 | outside -0.11; planted fashion (86% of the words on another page) -0.11 ± 0.01, z -0.0, as if swapped -0.0% ± 5.3% | key: 5% z+2 10% z+2 20% z+4 30% z+8 50% z+10 100% z+19; seen from 30% | bound 34.6%
+                     sheets: 7 tested, highest z +1.4 (T1), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +3.9, median +4.9
+    ain/am     728/287  sides: place -1.74 before -0.12 after -0.12 stem -0.33 | outside -1.98; planted fashion (85% of the words on another page) -1.98 ± 0.06, z -0.0, as if swapped -0.1% ± 1.5% | key: 5% z+8 10% z+8 20% z+14 30% z+24 50% z+33 100% z+66; seen from 5% | bound 8.9%
+                     sheets: 7 tested, highest z +2.1 (H2), z of 3 and more: none; above zero: none; one sheet swapped: z lowest +13.8, median +33.9
+
+
+LINEEND
+does am follow the line ends? units with at least 15 words in al, ar, am
+  r = correlation over the units weighted by the words of the family; dispersion 1 = drawing lots
+
+  written, hand 1
+    am among the family by place: last 90/228 = 39.5% (family 159 per 1000)   before a drawing 8/54 = 14.8% (family 104 per 1000)   inside 60/594 = 10.1% (family 70 per 1000)
+    sheets  16: share of am 0.190, lowest 0.000, highest 0.422; share of last words 0.068 to 0.174 | r with the share of last words +0.35, with what the place gives -0.08 | dispersion: all sheets alike 3.22, by place 3.53; inside the lines only 3.87, last words only 1.29
+    pages   19: share of am 0.204, lowest 0.000, highest 0.389; share of last words 0.073 to 0.211 | r with the share of last words +0.23, with what the place gives +0.01 | dispersion: all sheets alike 1.58, by place 1.68; inside the lines only 1.67, last words only 1.00
+    sheets  27: share of al+ar+am 0.267, lowest 0.085, highest 0.486; share of last words 0.068 to 0.182 | r with the share of last words +0.04, with what the place gives +0.55 | dispersion: all sheets alike 8.79, by place 7.78; inside the lines only 8.32, last words only 1.83
+    pages   99: share of al+ar+am 0.271, lowest 0.000, highest 0.647; share of last words 0.044 to 0.244 | r with the share of last words +0.02, with what the place gives +0.31 | dispersion: all sheets alike 3.75, by place 3.49; inside the lines only 3.75, last words only 1.17
+    fashion sides   side 0: 8.10 words a line; per 1000 words, inside / last: al 34.1 / 7.6, ar 34.6 / 6.6, am 11.7 / 11.5
+                    side 1: 6.79 words a line; per 1000 words, inside / last: al 15.8 / 7.7, ar 39.3 / 7.4, am 3.3 / 6.3
+                    side 0: 47 of 506 lines end in am; am not last: 48 (dam 12, cham 5, okam 3, okcham 2, ykam 2, odam 2, qokcham 1, cheoldam 1); ain not last: 47 (dain 14, ain 5, sain 2, chain 2, oain 2, chodain 2, odain 2, qoain 1)
+                    side 1: 21 of 494 lines end in am; am not last: 11 (dam 3, okcham 1, ckham 1, chodam 1, okam 1, qokam 1, ckhodam 1, daiioam 1); ain not last: 77 (dain 39, chain 5, ydain 2, chodain 2, okain 2, ain 2, ychain 2, cheain 2)
+                    sheet A3: 9 lines end in am; am not last: 18 (dam 2, cham 2, okcham 2, qokcham 1, cheoldam 1, schodam 1, cheeykam 1, cpham 1)
+                    sheet C1: 1 lines end in am; am not last: 10 (cham 2, okam 2, daram 1, qodam 1, ckham 1, am 1, dam 1, cheeodam 1)
+                    sheet O2: 11 lines end in am; am not last: 12 (dam 5, okam 1, ydam 1, okcham 1, koldam 1, qodam 1, ykam 1, daram 1)
+
+  written, hand 2
+    am among the family by place: last 138/258 = 53.5% (family 214 per 1000)   before a drawing 5/21 = 23.8% (family 127 per 1000)   inside 36/1316 = 2.7% (family 140 per 1000)
+    sheets  11: share of am 0.112, lowest 0.031, highest 0.266; share of last words 0.098 to 0.126 | r with the share of last words -0.50, with what the place gives -0.10 | dispersion: all sheets alike 6.24, by place 6.46; inside the lines only 6.73, last words only 5.82
+    pages   40: share of am 0.112, lowest 0.020, highest 0.353; share of last words 0.084 to 0.198 | r with the share of last words -0.15, with what the place gives +0.34 | dispersion: all sheets alike 2.50, by place 2.15; inside the lines only 2.48, last words only 2.10
+    sheets  11: share of al+ar+am 0.661, lowest 0.524, highest 0.836; share of last words 0.098 to 0.126 | r with the share of last words -0.30, with what the place gives -0.63 | dispersion: all sheets alike 9.88, by place 10.19; inside the lines only 7.74, last words only 4.51
+    pages   44: share of al+ar+am 0.660, lowest 0.452, highest 0.958; share of last words 0.084 to 0.198 | r with the share of last words -0.30, with what the place gives -0.23 | dispersion: all sheets alike 3.46, by place 3.56; inside the lines only 2.98, last words only 1.54
+    fashion sides   side 0: 8.74 words a line; per 1000 words, inside / last: al 51.6 / 8.8, ar 46.3 / 4.2, am 0.3 / 6.9
+                    side 1: 9.32 words a line; per 1000 words, inside / last: al 40.4 / 1.6, ar 119.5 / 6.2, am 10.6 / 23.3
+                    side 0: 48 of 796 lines end in am; am not last: 2 (odam 1, okam 1); ain not last: 456 (qokain 181, okain 64, dain 48, sain 26, olkain 26, ain 23, kain 17, lkain 7)
+                    side 1: 86 of 396 lines end in am; am not last: 39 (dam 9, okam 9, chdam 4, am 4, qokam 2, olkeedam 1, ykam 1, kam 1); ain not last: 83 (okain 12, qokain 10, ykain 10, ain 9, dain 6, kain 5, orain 2, chdain 2)
+                    sheet N1: 44 lines end in am; am not last: 12 (okam 5, dam 2, soldam 1, am 1, okykam 1, chdam 1, qokam 1)
+
+  written, hand 3
+    am among the family by place: last 231/373 = 61.9% (family 316 per 1000)   before a drawing 0/4 = 0.0% (family 174 per 1000)   inside 61/1731 = 3.5% (family 165 per 1000)
+    sheets   8: share of am 0.139, lowest 0.120, highest 0.178; share of last words 0.092 to 0.115 | r with the share of last words -0.27, with what the place gives +0.74 | dispersion: all sheets alike 0.67, by place 0.36; inside the lines only 2.78, last words only 1.15
+    pages   28: share of am 0.139, lowest 0.078, highest 0.220; share of last words 0.087 to 0.124 | r with the share of last words +0.11, with what the place gives +0.61 | dispersion: all sheets alike 0.91, by place 0.56; inside the lines only 1.52, last words only 1.14
+    sheets   8: share of al+ar+am 0.718, lowest 0.633, highest 0.799; share of last words 0.092 to 0.115 | r with the share of last words -0.35, with what the place gives -0.33 | dispersion: all sheets alike 5.61, by place 5.88; inside the lines only 5.42, last words only 2.53
+    pages   29: share of al+ar+am 0.719, lowest 0.500, highest 0.920; share of last words 0.087 to 0.124 | r with the share of last words -0.24, with what the place gives -0.14 | dispersion: all sheets alike 3.36, by place 3.45; inside the lines only 3.41, last words only 1.24
+    fashion sides   side 0: 10.07 words a line; per 1000 words, inside / last: al 60.3 / 7.5, ar 70.6 / 3.4, am 4.6 / 20.0
+                    side 1: 9.74 words a line; per 1000 words, inside / last: al 64.3 / 8.0, ar 96.6 / 6.0, am 6.5 / 19.0
+                    side 0: 136 of 675 lines end in am; am not last: 31 (okam 6, am 5, aram 2, chedam 2, pcheam 1, alam 1, chlam 1, lkeam 1); ain not last: 524 (qokain 99, okain 79, ain 45, dain 38, lkain 22, sain 20, kain 19, chedain 16)
+                    side 1: 88 of 476 lines end in am; am not last: 30 (okam 4, ykam 3, am 3, olkam 3, chokam 2, qokam 2, dalaldam 1, oleeam 1); ain not last: 163 (okain 40, qokain 27, ain 10, kain 7, dain 7, chedain 7, qodain 4, chokain 4)
+                    sheet H2: 17 lines end in am; am not last: 17 (ykam 3, am 2, okam 2, dalaldam 1, oleeam 1, cheam 1, qokalam 1, charam 1)
+                    sheet T6: 47 lines end in am; am not last: 15 (am 2, chedam 2, chlam 1, lkeam 1, okedam 1, charam 1, okam 1, okaram 1)
+
+  clean, hand 1
+    am among the family by place: last 89/235 = 37.9% (family 165 per 1000)   before a drawing 8/53 = 15.1% (family 108 per 1000)   inside 60/582 = 10.3% (family 71 per 1000)
+    sheets  16: share of am 0.189, lowest 0.000, highest 0.422; share of last words 0.070 to 0.178 | r with the share of last words +0.36, with what the place gives -0.16 | dispersion: all sheets alike 3.18, by place 3.58; inside the lines only 3.80, last words only 1.32
+    pages   19: share of am 0.203, lowest 0.000, highest 0.389; share of last words 0.073 to 0.211 | r with the share of last words +0.22, with what the place gives +0.01 | dispersion: all sheets alike 1.60, by place 1.69; inside the lines only 1.68, last words only 1.02
+    sheets  27: share of al+ar+am 0.269, lowest 0.085, highest 0.511; share of last words 0.070 to 0.185 | r with the share of last words +0.06, with what the place gives +0.57 | dispersion: all sheets alike 8.93, by place 7.82; inside the lines only 8.52, last words only 1.68
+    pages   99: share of al+ar+am 0.274, lowest 0.000, highest 0.667; share of last words 0.045 to 0.244 | r with the share of last words +0.04, with what the place gives +0.32 | dispersion: all sheets alike 3.78, by place 3.50; inside the lines only 3.77, last words only 1.18
+    fashion sides   side 0: 7.96 words a line; per 1000 words, inside / last: al 34.3 / 8.6, ar 36.9 / 7.6, am 10.9 / 11.7
+                    side 1: 6.65 words a line; per 1000 words, inside / last: al 15.3 / 7.7, ar 38.3 / 7.4, am 4.9 / 6.4
+                    side 0: 46 of 494 lines end in am; am not last: 43 (dam 12, cham 6, okam 3, ykam 2, odam 2, qokcham 1, cheoldam 1, schodam 1); ain not last: 45 (dain 15, ain 4, chokain 2, oain 2, chodain 2, odain 2, cheain 1, qoain 1)
+                    side 1: 21 of 491 lines end in am; am not last: 16 (dam 3, okcham 2, cheeykam 1, cpham 1, kcham 1, cheam 1, ckham 1, chodam 1); ain not last: 73 (dain 36, chain 8, chodain 3, okain 2, ain 2, ydain 1, ykain 1, oldain 1)
+                    sheet A3: 9 lines end in am; am not last: 18 (dam 2, cham 2, okcham 2, qokcham 1, cheoldam 1, schodam 1, cheeykam 1, cpham 1)
+                    sheet C1: 1 lines end in am; am not last: 10 (cham 2, okam 2, daram 1, qodam 1, ckham 1, am 1, dam 1, cheeodam 1)
+                    sheet O2: 10 lines end in am; am not last: 12 (dam 5, okam 1, ydam 1, okcham 1, koldam 1, qodam 1, ykam 1, daram 1)
+
+  clean, hand 2
+    am among the family by place: last 138/260 = 53.1% (family 216 per 1000)   before a drawing 5/21 = 23.8% (family 129 per 1000)   inside 36/1312 = 2.7% (family 141 per 1000)
+    sheets  11: share of am 0.112, lowest 0.031, highest 0.266; share of last words 0.101 to 0.126 | r with the share of last words -0.44, with what the place gives -0.10 | dispersion: all sheets alike 6.22, by place 6.45; inside the lines only 6.70, last words only 5.66
+    pages   40: share of am 0.112, lowest 0.020, highest 0.353; share of last words 0.084 to 0.204 | r with the share of last words -0.13, with what the place gives +0.34 | dispersion: all sheets alike 2.49, by place 2.15; inside the lines only 2.47, last words only 2.05
+    sheets  11: share of al+ar+am 0.680, lowest 0.557, highest 0.844; share of last words 0.101 to 0.126 | r with the share of last words -0.27, with what the place gives -0.67 | dispersion: all sheets alike 8.52, by place 8.79; inside the lines only 6.54, last words only 4.26
+    pages   43: share of al+ar+am 0.678, lowest 0.467, highest 0.958; share of last words 0.084 to 0.204 | r with the share of last words -0.26, with what the place gives -0.25 | dispersion: all sheets alike 3.19, by place 3.29; inside the lines only 2.70, last words only 1.52
+    fashion sides   side 0: 8.70 words a line; per 1000 words, inside / last: al 51.7 / 8.8, ar 46.4 / 4.3, am 0.3 / 6.9
+                    side 1: 9.18 words a line; per 1000 words, inside / last: al 41.0 / 1.7, ar 120.8 / 6.6, am 10.7 / 23.7
+                    side 0: 48 of 796 lines end in am; am not last: 2 (odam 1, okam 1); ain not last: 456 (qokain 181, okain 65, dain 48, olkain 28, sain 26, ain 24, kain 16, lkain 7)
+                    side 1: 86 of 396 lines end in am; am not last: 39 (dam 9, okam 9, chdam 4, am 4, qokam 2, olkeedam 1, ykam 1, kam 1); ain not last: 83 (okain 12, qokain 10, ykain 10, ain 9, dain 7, kain 5, orain 2, chdain 2)
+                    sheet N1: 44 lines end in am; am not last: 12 (okam 5, dam 2, soldam 1, am 1, okykam 1, chdam 1, qokam 1)
+
+  clean, hand 3
+    am among the family by place: last 230/380 = 60.5% (family 321 per 1000)   before a drawing 0/4 = 0.0% (family 182 per 1000)   inside 61/1717 = 3.6% (family 165 per 1000)
+    sheets   8: share of am 0.139, lowest 0.121, highest 0.178; share of last words 0.093 to 0.115 | r with the share of last words -0.26, with what the place gives +0.70 | dispersion: all sheets alike 0.65, by place 0.39; inside the lines only 2.79, last words only 1.48
+    pages   28: share of am 0.139, lowest 0.078, highest 0.220; share of last words 0.088 to 0.125 | r with the share of last words +0.11, with what the place gives +0.60 | dispersion: all sheets alike 0.89, by place 0.56; inside the lines only 1.52, last words only 1.15
+    sheets   8: share of al+ar+am 0.724, lowest 0.639, highest 0.800; share of last words 0.093 to 0.115 | r with the share of last words -0.30, with what the place gives -0.31 | dispersion: all sheets alike 5.38, by place 5.62; inside the lines only 5.09, last words only 2.62
+    pages   29: share of al+ar+am 0.724, lowest 0.500, highest 0.920; share of last words 0.088 to 0.125 | r with the share of last words -0.20, with what the place gives -0.10 | dispersion: all sheets alike 3.41, by place 3.48; inside the lines only 3.43, last words only 1.23
+    fashion sides   side 0: 9.97 words a line; per 1000 words, inside / last: al 57.8 / 6.8, ar 70.7 / 3.8, am 4.7 / 20.5
+                    side 1: 9.67 words a line; per 1000 words, inside / last: al 68.0 / 9.5, ar 94.1 / 6.6, am 6.2 / 18.7
+                    side 0: 130 of 637 lines end in am; am not last: 30 (okam 6, am 6, cheam 2, aram 2, chedam 2, chlam 1, lkeam 1, okedam 1); ain not last: 496 (qokain 94, okain 77, ain 44, dain 38, sain 20, lkain 20, chedain 16, kain 15)
+                    side 1: 93 of 514 lines end in am; am not last: 31 (okam 4, ykam 3, am 3, olkam 3, chokam 2, qokam 2, dalaldam 1, oleeam 1); ain not last: 187 (okain 43, qokain 31, ain 12, kain 10, chedain 9, dain 7, ykain 5, qodain 4)
+                    sheet H2: 17 lines end in am; am not last: 17 (ykam 3, am 2, okam 2, dalaldam 1, oleeam 1, cheam 1, qokalam 1, charam 1)
+                    sheet T6: 47 lines end in am; am not last: 15 (am 2, chedam 2, chlam 1, lkeam 1, okedam 1, charam 1, okam 1, okaram 1)
+
+  careful, hand 1
+    am among the family by place: last 89/235 = 37.9% (family 163 per 1000)   before a drawing 8/53 = 15.1% (family 108 per 1000)   inside 61/685 = 8.9% (family 71 per 1000)
+    sheets  20: share of am 0.168, lowest 0.000, highest 0.412; share of last words 0.060 to 0.166 | r with the share of last words +0.32, with what the place gives -0.08 | dispersion: all sheets alike 3.19, by place 3.54; inside the lines only 3.76, last words only 1.36
+    pages   26: share of am 0.196, lowest 0.000, highest 0.647; share of last words 0.040 to 0.179 | r with the share of last words +0.37, with what the place gives +0.23 | dispersion: all sheets alike 2.46, by place 2.31; inside the lines only 2.35, last words only 1.19
+    sheets  27: share of al+ar+am 0.280, lowest 0.087, highest 0.503; share of last words 0.060 to 0.166 | r with the share of last words +0.02, with what the place gives +0.58 | dispersion: all sheets alike 9.25, by place 8.14; inside the lines only 8.84, last words only 1.41
+    pages   98: share of al+ar+am 0.284, lowest 0.000, highest 0.651; share of last words 0.040 to 0.220 | r with the share of last words +0.04, with what the place gives +0.35 | dispersion: all sheets alike 4.21, by place 3.86; inside the lines only 4.24, last words only 1.05
+    fashion sides   side 0: 8.94 words a line; per 1000 words, inside / last: al 34.2 / 7.6, ar 35.9 / 6.4, am 9.5 / 9.8
+                    side 1: 7.39 words a line; per 1000 words, inside / last: al 17.7 / 5.8, ar 33.2 / 6.5, am 3.2 / 6.1
+                    side 0: 52 of 591 lines end in am; am not last: 50 (dam 23, cham 6, am 5, okam 3, okcham 2, ykam 2, qokcham 1, cheeykam 1); ain not last: 63 (dain 35, ain 11, sain 3, chain 2, oain 2, odain 2, ykain 1, okain 1)
+                    side 1: 25 of 558 lines end in am; am not last: 13 (am 4, dam 3, okcham 1, ckham 1, okam 1, qokam 1, daiioam 1, cham 1); ain not last: 67 (dain 37, chain 7, ain 6, cheain 2, pchoain 1, okain 1, osain 1, ypodain 1)
+                    sheet A3: 9 lines end in am; am not last: 19 (dam 5, cham 2, okcham 2, am 2, qokcham 1, cheeykam 1, cpham 1, kcham 1)
+                    sheet C1: 1 lines end in am; am not last: 10 (am 3, cham 2, dam 2, okam 2, ckham 1)
+                    sheet O2: 10 lines end in am; am not last: 12 (dam 7, am 2, okam 1, okcham 1, ykam 1)
+
+  careful, hand 2
+    am among the family by place: last 138/260 = 53.1% (family 215 per 1000)   before a drawing 5/21 = 23.8% (family 129 per 1000)   inside 40/1541 = 2.6% (family 136 per 1000)
+    sheets  11: share of am 0.100, lowest 0.026, highest 0.208; share of last words 0.085 to 0.109 | r with the share of last words -0.18, with what the place gives -0.24 | dispersion: all sheets alike 6.11, by place 6.54; inside the lines only 6.26, last words only 5.66
+    pages   42: share of am 0.101, lowest 0.017, highest 0.316; share of last words 0.069 to 0.168 | r with the share of last words +0.01, with what the place gives +0.33 | dispersion: all sheets alike 2.35, by place 2.07; inside the lines only 2.38, last words only 1.95
+    sheets  11: share of al+ar+am 0.721, lowest 0.630, highest 0.850; share of last words 0.085 to 0.109 | r with the share of last words -0.02, with what the place gives +0.15 | dispersion: all sheets alike 5.97, by place 5.89; inside the lines only 5.61, last words only 1.21
+    pages   44: share of al+ar+am 0.719, lowest 0.468, highest 0.929; share of last words 0.069 to 0.168 | r with the share of last words -0.25, with what the place gives +0.03 | dispersion: all sheets alike 2.68, by place 2.69; inside the lines only 2.61, last words only 0.93
+    fashion sides   side 0: 10.28 words a line; per 1000 words, inside / last: al 53.7 / 7.2, ar 44.0 / 3.4, am 0.7 / 6.1
+                    side 1: 10.90 words a line; per 1000 words, inside / last: al 50.1 / 1.7, ar 113.7 / 6.0, am 9.3 / 20.5
+                    side 0: 51 of 819 lines end in am; am not last: 6 (am 2, cham 1, dam 1, lkam 1, okam 1); ain not last: 464 (qokain 183, kain 66, okain 65, dain 51, ain 48, sain 28, ykain 5, chkain 4)
+                    side 1: 86 of 385 lines end in am; am not last: 39 (am 12, dam 10, okam 9, kam 2, qokam 2, ykam 1, qoykam 1, cheekam 1); ain not last: 80 (ain 20, okain 13, dain 10, qokain 10, ykain 10, kain 7, chdain 2, chkain 1)
+                    sheet N1: 44 lines end in am; am not last: 14 (okam 5, dam 3, am 3, ram 1, kam 1, qokam 1)
+
+  careful, hand 3
+    am among the family by place: last 230/380 = 60.5% (family 321 per 1000)   before a drawing 0/4 = 0.0% (family 182 per 1000)   inside 69/2126 = 3.2% (family 164 per 1000)
+    sheets   8: share of am 0.119, lowest 0.099, highest 0.164; share of last words 0.077 to 0.097 | r with the share of last words -0.45, with what the place gives +0.82 | dispersion: all sheets alike 1.23, by place 0.37; inside the lines only 1.77, last words only 1.48
+    pages   29: share of am 0.119, lowest 0.000, highest 0.203; share of last words 0.072 to 0.111 | r with the share of last words +0.03, with what the place gives +0.70 | dispersion: all sheets alike 1.16, by place 0.60; inside the lines only 1.25, last words only 1.16
+    sheets   8: share of al+ar+am 0.765, lowest 0.681, highest 0.830; share of last words 0.077 to 0.097 | r with the share of last words -0.02, with what the place gives -0.17 | dispersion: all sheets alike 5.95, by place 6.20; inside the lines only 5.97, last words only 1.90
+    pages   30: share of al+ar+am 0.765, lowest 0.551, highest 0.941; share of last words 0.072 to 0.111 | r with the share of last words -0.02, with what the place gives -0.09 | dispersion: all sheets alike 3.58, by place 3.66; inside the lines only 3.62, last words only 0.83
+    fashion sides   side 0: 11.92 words a line; per 1000 words, inside / last: al 86.6 / 7.1, ar 75.9 / 4.4, am 6.7 / 16.8
+                    side 1: 12.06 words a line; per 1000 words, inside / last: al 46.8 / 5.7, ar 78.1 / 3.8, am 2.7 / 15.9
+                    side 0: 130 of 650 lines end in am; am not last: 52 (am 22, okam 7, cheam 4, kam 4, ykam 3, dam 2, oleeam 1, cham 1); ain not last: 493 (ain 118, qokain 90, okain 85, kain 52, dain 46, sain 20, chain 10, oain 8)
+                    side 1: 100 of 521 lines end in am; am not last: 17 (am 6, qokam 3, okam 3, kam 2, dam 1, okchedam 1, ksam 1); ain not last: 202 (ain 58, okain 40, qokain 35, kain 20, dain 15, chdain 4, ykain 4, sain 3)
+                    sheet H2: 17 lines end in am; am not last: 17 (am 5, ykam 3, dam 2, kam 2, okam 2, oleeam 1, cheam 1, cham 1)
+                    sheet T4: 34 lines end in am; am not last: 10 (am 4, qokam 2, okam 2, kam 2)
+                    sheet T5: 38 lines end in am; am not last: 10 (am 5, opam 1, qokam 1, qokeosam 1, okam 1, kam 1)
+                    sheet T6: 47 lines end in am; am not last: 18 (am 11, keam 1, okam 1, kedam 1, lcheoekam 1, cheam 1, okeam 1, chepcham 1)
+
+  loose, hand 1
+    am among the family by place: last 89/235 = 37.9% (family 162 per 1000)   before a drawing 8/53 = 15.1% (family 108 per 1000)   inside 63/685 = 9.2% (family 67 per 1000)
+    sheets  19: share of am 0.173, lowest 0.000, highest 0.412; share of last words 0.058 to 0.154 | r with the share of last words +0.39, with what the place gives -0.11 | dispersion: all sheets alike 3.14, by place 3.53; inside the lines only 3.89, last words only 1.32
+    pages   25: share of am 0.199, lowest 0.000, highest 0.647; share of last words 0.039 to 0.175 | r with the share of last words +0.35, with what the place gives +0.22 | dispersion: all sheets alike 2.54, by place 2.38; inside the lines only 2.48, last words only 1.21
+    sheets  27: share of al+ar+am 0.274, lowest 0.087, highest 0.507; share of last words 0.058 to 0.160 | r with the share of last words +0.03, with what the place gives +0.56 | dispersion: all sheets alike 9.65, by place 8.51; inside the lines only 9.23, last words only 1.58
+    pages   98: share of al+ar+am 0.278, lowest 0.000, highest 0.667; share of last words 0.039 to 0.211 | r with the share of last words +0.03, with what the place gives +0.36 | dispersion: all sheets alike 4.29, by place 3.93; inside the lines only 4.31, last words only 1.10
+    fashion sides   side 0: 9.08 words a line; per 1000 words, inside / last: al 28.9 / 7.3, ar 33.8 / 5.9, am 8.3 / 9.2
+                    side 1: 7.56 words a line; per 1000 words, inside / last: al 18.4 / 5.4, ar 31.3 / 6.1, am 4.0 / 6.3
+                    side 0: 58 of 694 lines end in am; am not last: 52 (dam 23, cham 7, am 5, ykam 3, okam 3, okcham 2, qokcham 1, cpham 1); ain not last: 73 (dain 41, ain 11, chain 5, sain 3, okain 2, oain 2, ykain 1, kain 1)
+                    side 1: 27 of 567 lines end in am; am not last: 17 (dam 8, okam 2, qokam 2, okcham 1, ckham 1, am 1, oam 1, kcham 1); ain not last: 68 (dain 43, chain 5, okain 5, ain 2, oain 2, sain 2, cheain 1, ockhain 1)
+                    sheet A3: 9 lines end in am; am not last: 19 (dam 6, cham 2, okcham 2, qokcham 1, am 1, ykam 1, cpham 1, kcham 1)
+                    sheet C1: 1 lines end in am; am not last: 11 (am 3, dam 2, cham 2, okam 2, ckham 1, sam 1)
+                    sheet O2: 10 lines end in am; am not last: 12 (dam 8, okam 1, okcham 1, ykam 1, am 1)
+
+  loose, hand 2
+    am among the family by place: last 138/260 = 53.1% (family 215 per 1000)   before a drawing 5/21 = 23.8% (family 129 per 1000)   inside 39/1539 = 2.5% (family 131 per 1000)
+    sheets  11: share of am 0.100, lowest 0.027, highest 0.214; share of last words 0.080 to 0.106 | r with the share of last words -0.31, with what the place gives -0.19 | dispersion: all sheets alike 6.27, by place 6.62; inside the lines only 6.66, last words only 5.66
+    pages   42: share of am 0.101, lowest 0.017, highest 0.316; share of last words 0.069 to 0.159 | r with the share of last words -0.03, with what the place gives +0.34 | dispersion: all sheets alike 2.40, by place 2.09; inside the lines only 2.47, last words only 1.95
+    sheets  11: share of al+ar+am 0.713, lowest 0.633, highest 0.861; share of last words 0.080 to 0.106 | r with the share of last words -0.08, with what the place gives -0.04 | dispersion: all sheets alike 5.75, by place 5.77; inside the lines only 5.29, last words only 1.51
+    pages   44: share of al+ar+am 0.711, lowest 0.460, highest 0.929; share of last words 0.069 to 0.159 | r with the share of last words -0.26, with what the place gives -0.02 | dispersion: all sheets alike 2.72, by place 2.77; inside the lines only 2.60, last words only 1.00
+    fashion sides   side 0: 10.70 words a line; per 1000 words, inside / last: al 53.6 / 6.6, ar 49.7 / 3.7, am 1.0 / 6.5
+                    side 1: 11.12 words a line; per 1000 words, inside / last: al 43.8 / 2.0, ar 100.7 / 5.1, am 9.0 / 20.0
+                    side 0: 59 of 854 lines end in am; am not last: 9 (dam 3, okam 2, am 2, cham 1, ykam 1); ain not last: 474 (qokain 190, okain 69, kain 66, dain 57, ain 42, sain 29, ykain 9, chkain 4)
+                    side 1: 78 of 351 lines end in am; am not last: 35 (dam 13, okam 8, am 6, kam 3, ykam 2, qokam 2, olkeedam 1); ain not last: 70 (dain 17, ain 13, okain 12, ykain 11, kain 6, qokain 5, chkain 1, dykeedain 1)
+                    sheet N1: 44 lines end in am; am not last: 14 (okam 5, dam 4, am 3, ykam 1, qokam 1)
+
+  loose, hand 3
+    am among the family by place: last 230/380 = 60.5% (family 321 per 1000)   before a drawing 0/4 = 0.0% (family 182 per 1000)   inside 70/2103 = 3.3% (family 155 per 1000)
+    sheets   8: share of am 0.121, lowest 0.100, highest 0.166; share of last words 0.073 to 0.091 | r with the share of last words -0.53, with what the place gives +0.82 | dispersion: all sheets alike 1.20, by place 0.37; inside the lines only 1.76, last words only 1.48
+    pages   29: share of am 0.121, lowest 0.000, highest 0.211; share of last words 0.068 to 0.104 | r with the share of last words -0.03, with what the place gives +0.69 | dispersion: all sheets alike 1.18, by place 0.63; inside the lines only 1.33, last words only 1.16
+    sheets   8: share of al+ar+am 0.747, lowest 0.656, highest 0.818; share of last words 0.073 to 0.091 | r with the share of last words -0.01, with what the place gives -0.29 | dispersion: all sheets alike 6.62, by place 6.96; inside the lines only 6.56, last words only 2.67
+    pages   30: share of al+ar+am 0.747, lowest 0.522, highest 0.938; share of last words 0.068 to 0.104 | r with the share of last words +0.04, with what the place gives -0.17 | dispersion: all sheets alike 3.74, by place 3.86; inside the lines only 3.76, last words only 1.13
+    fashion sides   side 0: 12.54 words a line; per 1000 words, inside / last: al 82.3 / 7.0, ar 75.3 / 4.2, am 6.2 / 15.7
+                    side 1: 12.44 words a line; per 1000 words, inside / last: al 45.7 / 5.1, ar 68.6 / 3.8, am 3.0 / 15.6
+                    side 0: 127 of 647 lines end in am; am not last: 50 (am 18, okam 8, cheam 4, dam 4, kam 4, ykam 3, dalaldam 1, eeam 1); ain not last: 490 (okain 97, qokain 95, ain 88, dain 69, kain 60, sain 18, chain 10, chkain 8)
+                    side 1: 103 of 531 lines end in am; am not last: 20 (am 6, okam 4, dam 3, qokam 3, kam 2, pam 1, sam 1); ain not last: 213 (dain 53, okain 46, qokain 31, ain 30, kain 26, sain 7, ykain 4, chain 4)
+                    sheet H2: 17 lines end in am; am not last: 17 (am 4, ykam 3, okam 3, kam 2, dalaldam 1, eeam 1, cheam 1, dam 1)
+                    sheet T4: 34 lines end in am; am not last: 10 (okam 3, qokam 2, am 2, kam 2, dam 1)
+                    sheet T5: 38 lines end in am; am not last: 11 (am 6, opam 1, qokam 1, okam 1, pam 1, kam 1)
+                    sheet T6: 47 lines end in am; am not last: 18 (am 9, dam 3, keam 1, okam 1, lcheoekam 1, cheam 1, okeam 1, pcham 1)
+
+  families of line_end_shift.py by the last glyph of the stem, per 1000 words: last word of the line / inside
+    hands 123
+      stems all    88 families   in m 114 / 6   in r or l 156 / 269   family 270 / 275
+      stems in a   34 families   in m 91 / 4   in r or l 89 / 104   family 179 / 108
+      stems in o   42 families   in m 19 / 2   in r or l 59 / 151   family 78 / 152
+      stems other  12 families   in m 4 / 0   in r or l 8 / 14   family 12 / 15
+    hands 1
+      stems all    44 families   in m 83 / 10   in r or l 149 / 310   family 232 / 320
+      stems in a   11 families   in m 49 / 5   in r or l 88 / 39   family 137 / 44
+      stems in o   30 families   in m 31 / 5   in r or l 56 / 262   family 88 / 267
+      stems other   3 families   in m 3 / 1   in r or l 5 / 8   family 8 / 9
+    hands 2
+      stems all    38 families   in m 95 / 3   in r or l 157 / 246   family 252 / 249
+      stems in a   15 families   in m 83 / 3   in r or l 71 / 116   family 154 / 119
+      stems in o   15 families   in m 10 / 0   in r or l 80 / 121   family 90 / 121
+      stems other   8 families   in m 2 / 1   in r or l 7 / 9   family 9 / 9
+    hands 3
+      stems all    43 families   in m 122 / 3   in r or l 106 / 218   family 229 / 222
+      stems in a   21 families   in m 106 / 2   in r or l 82 / 123   family 189 / 126
+      stems in o   13 families   in m 11 / 1   in r or l 21 / 74   family 32 / 75
+      stems other   9 families   in m 5 / 0   in r or l 2 / 21   family 8 / 21

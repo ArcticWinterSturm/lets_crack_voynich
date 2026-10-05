@@ -2039,6 +2039,24 @@ Původní měření E7 a podíl skoro jistých znaků neměly skript a změřily
 
 **Soubory:** `scripts/recheck_exclusions.py`, `data/recheck/`, `docs/pozorovani/vylouceni_po_rezu.md`, FAKTA E7, E8, E15, A10, H17
 
+### Koncovky, které si po řezu mění strany obliby: obliba, nebo malý klíč?
+Dotažení jediné nové věci z přeměřených vyloučení. Po rozdělení slitých slov si mezi dvěma stranami obliby archu vymění místa dvě až pět podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`). Klíč předpovídá, že přejmenovaná koncovka převezme společnost té druhé; obliba, že si každá drží svou a mění se jen počty. Měří se, jak dobře koncovka sedí do společnosti své a cizí (místo v řádku, poslední znak slova před ní, první znak slova za ní). Dvě kontroly: text se zasazenou oblibou bez přejmenování a text se zasazeným klíčem na 5 až 100 % stránek jedné strany.
+
+**Výsledek:** **obliba slov, ne malý klíč; a ne vedlejší účinek délky řádku.**
+
+- **Proč se výměna objeví až po řezu:** řez udělá z koncovek celá slova (u ruky 3 stojí `al` samo v 17 % případů před řezem a ve 39 % po něm) a profily koncovek přes jádra splynou (shoda `al` s `am` 0,962 → 0,993). Staré párování pak rozhoduje na třetím desetinném místě.
+- **Starý zisk párování** (ruka 3, stránky bez kreseb, opatrný řez): rukopis 0,062; zasazená obliba kusů bez přejmenování 0,055 ± 0,018; zasazený klíč `al` ↔ `am` bez obliby 0,005 ± 0,008. Stará míra tedy reaguje na oblibu a malý klíč nevidí.
+- **Společnost, `al`/`am` u ruky 3:** rukopis −1,99 bitu na slovo, zasazená obliba −2,00 ± 0,06 (+0,2 odchylky); zasazený klíč na celé straně +72 odchylek, vidět je od jedné stránky z dvanácti. Stejně `ar`/`am`, `al`/`ar`, `ol`/`or`. Platí v psaném textu i po obou řezech.
+- **Ruka 2:** výměna je jen mezi lázněmi a herbářem; uvnitř oddílu zmizí. **Ruka 1:** nad náhodou nic, test má malou sílu.
+- **Nerozhodnuto:** `aiin`/`ain` (skoro stejná společnost, test nemá sílu) a arch H2 ruky 3 (34 slov).
+- **Délka řádku to nedělá** (podezření z hlavní relace, vyvráceno): strany se délkou řádku neliší (12,54 proti 12,44 slova), podíl `am` po arších nejde za podílem posledních slov (+0,39 / −0,31 / −0,53) a u ruky 3 výměna zůstane i bez posledních slov řádku. U ruky 2 výměna koncovek na `a` bez posledních slov zmizí, ale rozdíl je v tom, čím řádek končí (na `am` končí 6,0 % řádků v lázních a 21,7 % jinde), ne kolik konců je.
+- **Kolik textu by mohlo mít `al`/`am` prohozené, aniž to uvidíme:** nejvýš 6,2 % u ruky 3, 5,9 % u ruky 2, 16,6 % u ruky 1.
+
+Nezávislá recenze téhle práce neproběhla.
+
+**Soubory:** `scripts/ending_swap.py`, `data/ending_swap_run.txt`, [dokument](docs/pozorovani/koncovky_strany_obliby.md), FAKTA H17, A34
+
+
 ### Padají pravidelnosti rukopisu samy z šifry, která se srovnává podle posledního znaku?
 Otázka RemoteFox a požadavek z [Provedení](SIFRA.md#provedeni): pravidla nikdo nehlídal, musí z postupu padat sama. Zkoušená šifra: řádek tabulky pro další slovo určuje poslední znak právě napsaného slova, který je vidět na stránce, a každý řádek písma začíná z klidové polohy. Jedenáct strojů nad deseti texty z různých jazyků, 20 000 slov, měřeno [jednou cestou měření](SYSTEM.md) (36 měr, čtyři korpusy). Stroje si z rukopisu berou zásobu tvarů podle četnosti, začátky možné před daným tělem slova a časté poslední znaky; žádnou tabulku „co po čem“. Kontroly: zásoba tvarů bez stavu, postup bez návratu do klidu, zamíchaný vstup.
 
