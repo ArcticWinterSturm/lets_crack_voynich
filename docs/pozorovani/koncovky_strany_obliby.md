@@ -2,16 +2,18 @@
 
 *Pozorování, 5. 10. 2026. Když se přeměřovala čtyři vyloučení šifer na textu s rozdělenými slitými slovy ([zápis](vylouceni_po_rezu.md)), objevila se jedna nová věc: několik podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`) si mezi dvěma polovinami stránek „vymění místa“. Tady je rozhodnuto, co to je. Skript `scripts/ending_swap.py`, výpis `data/ending_swap_run.txt`.*
 
+> !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md), nález 4).** Závěr „obliba, ne klíč“ stojí pro klíč nad celou stranou obliby nebo celým archem. Věta „klíč na jedné stránce z dvanácti by byl vidět“ a celý sloupec „klíč vidět od“ jsou špatně. Síla se měřila tak, že se klíč zasadil do rozdaného textu a srovnal s rozdáními bez klíče. Rukopis se ale měří proti nule udělané z něho samého, a ta by prohozená slova rozdala na obě strany také. Když se zasazený text měří stejně jako rukopis, dá klíč `al` ↔ `am` na jedné stránce z dvanácti u ruky 3 +0,3 odchylky místo +8,6, na čtyřech +6,2 místo +27,0 a na celé straně +31,8 místo +69,0. Vidět je tedy až od třetiny stránek jedné strany u ruky 3 a od poloviny u ruky 2 (11 stránek z 22: +8,4, nejméně +2,0). Stejnou vadu má sloupec „jako kdyby bylo prohozeno“. Co na nule nezávisí a platí dál: mez z místa v řádku (u dvojic s `am` nejvýš 6,2 % prohozeného textu ruky 3) a zkouška po arších. Nově k mezím: klíč, po kterém se šev teprve píše, test nevidí.
+
 ## Krátce
 
-**Je to obliba slov, ne malý klíč, a konec řádku za tím není.**
+**Je to obliba slov, ne klíč nad celou stranou obliby nebo celým archem, a konec řádku za tím není. Klíč na malé části stránek test nevidí.**
 
 | otázka | odpověď | číslo a jeho kontrola |
 |---|---|---|
-| je to malý klíč (na části archů se dvě koncovky přejmenují)? | **ne** u všech dvojic s `am` a u `al`/`ar`, `ol`/`or` | ruka 3, stránky bez kreseb, `al`/`am`: koncovka drží svou společnost na −1,99 bitu na slovo; text se zasazenou oblibou a bez přejmenování dá −2,00 ± 0,06; text, kde je `al` ↔ `am` prohozené na jedné straně, by ležel o 72 odchylek výš |
+| je to malý klíč (na části archů se dvě koncovky přejmenují)? | **ne** u všech dvojic s `am` a u `al`/`ar`, `ol`/`or` | ruka 3, stránky bez kreseb, `al`/`am`: koncovka drží svou společnost na −1,99 bitu na slovo; text se zasazenou oblibou a bez přejmenování dá −2,00 ± 0,06; text, kde je `al` ↔ `am` prohozené na celé jedné straně, by ležel o 72 odchylek výš (proti nule z téhož textu, jak se měří rukopis, o 32) |
 | je to obliba (mění se jen, jak často se co píše)? | **ano** u ruky 3; u ruky 2 je to rozdíl mezi lázněmi a herbářem | text, kde se nic nepřejmenuje a stránky si jen drží své počty holých kusů a delších slov, dá ve starém testu „výměnu“ `al` ↔ `am` ve 34 pokusech ze 40 a zisk 0,055 ± 0,018; rukopis má 0,062 |
 | je to vedlejší účinek konce řádku (slova na `-am` stojí hlavně tam)? | **ne** jako délka řádku; u ruky 2 ale výměna na posledních slovech řádku stojí | u ruky 3 mají obě strany stejně dlouhé řádky (12,54 a 12,44 slova po volném řezu) a stejně `am` na konci řádku (15,7 a 15,6 na tisíc slov); bez posledních slov výměna u ruky 3 zůstane |
-| odkud je vidět zasazený klíč? | ruka 3: od **jedné stránky z dvanácti**; ruka 2: od desetiny až pětiny stránek jedné strany; ruka 1: u `al`/`am` až od třetiny až poloviny | zasazený klíč na vršku zasazené obliby, 40 pokusů na každou sílu |
+| odkud je vidět zasazený klíč? | ruka 3: od **třetiny stránek jedné strany**; ruka 2: od poloviny; u ruky 1 síla po opravě přepočítaná není (starým způsobem u `al`/`am` „od třetiny až poloviny“). Dřív tu stálo „ruka 3 od jedné stránky z dvanácti, ruka 2 od desetiny až pětiny“; to bylo špatně | síla měřená stejně jako rukopis: zasazený text proti nule z téhož textu, 60 rozdání a 8 zasazení na každou sílu (přepočet recenze, opatrný řez) |
 | kde test nerozhodne | `ain`/`aiin` (obě koncovky mají skoro stejnou společnost), ruka 1 (málo slov), arch H2 ruky 3 (34 slov) | viz oddíl „Co data neřeknou“ |
 
 ## Co je obliba archu a co znamená „vyměnit si strany“
@@ -109,6 +111,8 @@ Rukopis leží +0,4 odchylky (opatrně) a +1,2 (volně) od zasazené obliby. Sta
 | `aiin` / `al` | −0,46 | −0,49 ± 0,01 | +2,9 | 3,8 % ± 1,3 % | +77 | jedné stránky |
 | `aiin` / `ain` | −0,09 | −0,10 ± 0,01 | +0,5 | 3,3 % ± 6,1 % | +16 | třetiny stránek |
 
+> !! Poslední tři sloupce tabulky neplatí tak, jak jsou nadepsané. „Klíč na celé straně“ a „klíč vidět od“ jsou měřené proti rozdáním bez klíče; rukopis se měří proti nule ze sebe sama. Stejně jako rukopis měřeno (přepočet recenze, ruka 3, stránky bez kreseb, `al` / `am`): klíč na 1 stránce z 12 dá +0,3 odchylky (−0,4 až +1,2), na 2 stránkách +0,9 (−1,3 až +2,7), na 4 stránkách +6,2 (+3,5 až +8,7), na 6 stránkách +9,9, na všech 12 +31,8. U `al` / `ar` jedna stránka +1,3 a čtyři +5,4; u `ol` / `or` jedna stránka −0,8 a šest +3,1 (nejméně +0,1). Důvod: klíč na jedné stránce posune hodnotu z −2,00 na −1,50, ale nula udělaná z takového textu leží na −1,51. Sloupec „jako kdyby bylo prohozeno“ měří vzdálenost od nuly, která prohození obsahuje, a má tutéž vadu. První tři sloupce (hodnota rukopisu, zasazená obliba, rozdíl) recenze přepočítala a sedí.
+
 Volný řez dává totéž (`al` / `am`: −2,02 proti −2,04 ± 0,06, +0,4 odchylky; klíč +73). Na psaném textu taky (−1,83 proti −1,85 ± 0,03): koncovky svou společnost držely před řezem i po něm, řez na tom nic nezměnil.
 
 **Z čeho ta jistota je.** U dvojic s `am` skoro celá z místa v řádku (−1,71 z −1,99 bitu): `am` je poslední slovo řádku v 71 % na jedné straně a v 83 % na druhé, `al` v 8 % a v 10 %. U `al` / `ar` a `ol` / `or` z prvního znaku dalšího slova (−0,44 a −0,63 bitu): po `-l` a po `-r` začíná další slovo jinak, a to drží na obou stranách.
@@ -117,9 +121,9 @@ Volný řez dává totéž (`al` / `am`: −2,02 proti −2,04 ± 0,06, +0,4 odc
 
 **Mez bez ohledu na jednotku klíče.** `am` je u ruky 3 poslední slovo řádku v 77 %, `al` v 9 %. I kdyby pravé `am` stálo na konci řádku vždy a pravé `al` nikdy, mohlo by být prohozeno nejvýš 6,2 % textu ruky 3 (ruka 2: 5,9 %, ruka 1: 16,6 %; opatrný řez). To platí pro klíč po arších, stránkách, řádcích i slovech.
 
-**Ruka 2** (opatrný řez, všechny oddíly): `al` / `am` −1,76 proti −1,88 ± 0,05 (+2,5; jako 3,1 % ± 1,3 %; klíč na celé straně +80, vidět od desetiny stránek); `ar` / `am` −2,55 proti −2,47 ± 0,17 (−0,5); `al` / `ar` −0,34 proti −0,41 ± 0,02 (+3,9; jako 9,1 % ± 2,4 %; klíč +43); `ol` / `or` −0,56 proti −0,62 ± 0,06 (+1,0). Všechno hluboko pod nulou, ale ne vždy přesně na zasazené oblibě; viz další oddíl.
+**Ruka 2** (opatrný řez, všechny oddíly): `al` / `am` −1,76 proti −1,88 ± 0,05 (+2,5; jako 3,1 % ± 1,3 %; klíč na celé straně +80, vidět od desetiny stránek; měřeno stejně jako rukopis dá klíč na 2 stránkách z 22 +0,7, na 7 stránkách +2,4 a na 11 stránkách +8,4, nejméně +2,0, takže vidět je až od poloviny); `ar` / `am` −2,55 proti −2,47 ± 0,17 (−0,5); `al` / `ar` −0,34 proti −0,41 ± 0,02 (+3,9; jako 9,1 % ± 2,4 %; klíč +43); `ol` / `or` −0,56 proti −0,62 ± 0,06 (+1,0). Všechno hluboko pod nulou, ale ne vždy přesně na zasazené oblibě; viz další oddíl.
 
-**Ruka 1** (opatrný řez): `al` / `am` −0,87 proti −0,72 ± 0,10 (−1,4), `ol` / `or` −0,30 proti −0,27 ± 0,02 (−1,1). Test tu má málo síly: klíč na celé straně dá jen +13 až +25 odchylek a vidět je podle dvojice od desetiny až poloviny stránek (u `al` / `am` od třetiny); jeden prohozený arch by u `al` / `am` vyšel nejmíň +3,1, prostřední +4,9.
+**Ruka 1** (opatrný řez): `al` / `am` −0,87 proti −0,72 ± 0,10 (−1,4), `ol` / `or` −0,30 proti −0,27 ± 0,02 (−1,1). Test tu má málo síly: klíč na celé straně dá jen +13 až +25 odchylek a vidět je podle dvojice od desetiny až poloviny stránek (u `al` / `am` od třetiny; síla měřená starým způsobem, viz upozornění nahoře; stejně jako rukopis ji u ruky 1 nikdo nepřeměřil); jeden prohozený arch by u `al` / `am` vyšel nejmíň +3,1, prostřední +4,9.
 
 ## Co se od zasazené obliby odchyluje
 
@@ -162,8 +166,9 @@ Na konci řádku přibývá slov na `-am` a ubývá slov na `-ol` a `-or`; slov 
 
 ## Co data neřeknou
 
-- **Dvojice se stejnou společností.** Kde se dvě koncovky chovají skoro stejně (`aiin` / `ain`: −0,04 až −0,10 bitu), nejde přejmenování od obliby poznat ničím, co se tu měří. U `aiin` / `ain` je test vidět až od třetiny stránek, u ruky 2 vůbec.
-- **Klíč na malé části textu.** U ruky 3 pod jednou stránkou z dvanácti na straně, u ruky 2 pod desetinou stránek jedné strany, u ruky 1 pod třetinou. Mez z místa v řádku (nejvýš 6 % textu u `al` / `am`) platí jen pro dvojice s `am`.
+- **Dvojice se stejnou společností.** Kde se dvě koncovky chovají skoro stejně (`aiin` / `ain`: −0,04 až −0,10 bitu), nejde přejmenování od obliby poznat ničím, co se tu měří. U `aiin` / `ain` je klíč vidět až od třetiny stránek, u ruky 2 vůbec (síla měřená starým způsobem; viz upozornění nahoře).
+- **Klíč na malé části textu.** U ruky 3 pod třetinou stránek jedné strany, u ruky 2 pod polovinou; klíč na jedné až dvou stránkách ruky 3 test stranami nevidí vůbec. U ruky 1 síla po opravě přepočítaná není. Mez z místa v řádku (nejvýš 6 % textu u `al` / `am`) platí jen pro dvojice s `am`. Chybí zkouška po stránkách (každá stránka proti ostatním), která by na malý klíč sílu měla.
+- **Klíč, po kterém se šev teprve píše.** Zasazený klíč přehodí jméno koncovky a slovo nechá, kde stálo, se stejnými sousedy. U dvojic bez `am` (`al` / `ar`, `ol` / `or`) dělá celou sílu testu první znak dalšího slova. Šev ale čteme jako zvyk psaní: další slovo se řídí tím, co je napsáno. Kdyby písař na některých stránkách psal `ar` místo `al`, další slovo by šlo za napsaným `r` a test by neviděl nic. Vyloučen je tedy klíč, který přejmenovává hotový text, ne klíč, po kterém se šev teprve píše.
 - **Klíč, který mění i místo v řádku.** Test stojí na tom, že přejmenovaná koncovka zůstane tam, kde v řádku byla. Jestli je `am` na konci řádku jiné slovo, nebo jinak napsané `al` či `ar`, tenhle test neřeší a nepotřebuje to vědět: vazbu `am` na konec řádku bere jen jako společnost koncovky, podle které se pozná, že se mezi archy nic neprohodilo.
 - **Zasazená obliba drží jen počty čtyř druhů slov na stránce** (holé a delší X a Y). Rozdíl mezi stranami v tom, jak pevně se jedna koncovka drží svého místa (ruka 2, `am` uvnitř řádku), ji posune stejným směrem jako slabý klíč. Rozlišit to šlo jen pohledem na kmeny, ne mírou.
 - **U ruky 2 po volném řezu** zasazená obliba kusů starý zisk celý nevyrobí (0,045 ± 0,019 proti 0,105). Že zbytek je rozdíl mezi lázněmi a herbářem, je odhad.

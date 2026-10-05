@@ -2,16 +2,18 @@
 
 *5. 10. 2026. Otázka RemoteFox: slova, která rukopis napíše jen jednou, jsou hlavní důvod, proč projekt odmítá stroje s konečnou zásobou slov. Jsou ta slova tím, čím vypadají? Skript `scripts/words_once.py`, výpis `data/words_once_run.txt`, seznam všech 1 215 slov s místem a rozkladem `data/words_once.tsv`, výřezy ze skenů `images/jednou/`.*
 
+> !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md)).** Hlavní věta tohoto dokumentu, „většina slov psaných jednou vzniká psaním mezer, ne slovníkem“, neplatí tak, jak byla napsána, a číslo „41 až 42 % po rozdělení do konce“ není vlastnost rukopisu ani cíl pro stroj. (1) Stejné číslo dá text, ve kterém jsou znaky každého slova zamíchané (38,0 a 41,3 %), i samotná slova vzorce bez jakéhokoli dělení (42,8 %). (2) Že čtyři korpusy vyjdou stejně, plyne z konstrukce řezu. (3) Řez bere každé slovo mimo vzorec za slité, takže úbytek je jeho předpoklad, ne výsledek: obdobný řez srazí podíl i v textech jazyků, kde žádné slovo jednou z mezer nevzniklo (z 52 až 64 % na 37 až 49 %). (4) Zásoba 574 kusů nejsou slova seznamu, ale díly slov; seznam celých psaných slov dá 0 % slov jednou, takže důvod proti strojům s celými slovy nepadá. Co stojí: 83 % slov psaných jednou nesedí do vzorce jednoho slova (2 696 z 3 262); konečná sada dílů se slepováním dá v psaném textu 70 až 80 % slov jednou (rukopis 66 %), takže ten podíl nevylučuje stroj, který psaná slova skládá z dílů. Kolik z podílu dělá psaní mezer, rozhodnuté není: 41 až 63 % podle řezu. Body „Krátce“ jsou opravené; u každého oddílu níž stojí, jestli jeho závěr po recenzi platí.
+
 ## Krátce
 
-- **Většina slov psaných jednou vzniká psaním mezer, ne slovníkem.** Když se každé slovo, které nesedí do [vzorce slova](../../VLASTNOSTI.md), rozdělí na slova vzorce až do konce, zbude v celém textu odstavců 619 až 628 slov psaných jednou místo 1 215 až 3 590, a to ve všech čtyřech korpusech stejně. Podíl z různých slov klesne z 53 až 66 % na 37 až 39 %.
-- **Číslo pro stroj:** na 20 000 slov podoby B zbývá **400 až 427 slov psaných jednou, to je 41 až 42 % z asi tisíce různých slov a 2,0 až 2,1 % všech slov**, ve všech čtyřech korpusech. Platí jen pro text rozdělený stejnou funkcí; stroj se musí rozdělit stejně, než se s tím číslem srovná.
-- **Konečná zásoba slov s rukopisným zvykem ve psaní mezer dá podíl slov jednou sama.** Text z 574 kusů, slepovaných tak často jako v rukopisu, má v očištěném korpusu 70 % různých slov psaných jednou (rukopis 66 %), ve volně rozděleném 56 % (rukopis 53 %). Podíl slov jednou v textu, jak je psán, tedy konečnou zásobu nevylučuje. Vylučuje ji až počet po rozdělení do konce: 83 slov jednou proti 619.
+- **Kolik slov psaných jednou vzniká psaním mezer, není rozhodnuté.** Když se každé slovo, které nesedí do [vzorce slova](../../VLASTNOSTI.md), rozdělí na slova vzorce až do konce, zbude v celém textu odstavců 619 až 628 slov psaných jednou místo 1 215 až 3 590 a podíl z různých slov klesne z 53 až 66 % na 37 až 39 %. Ten úbytek ale řez dělá z definice: každé slovo mimo vzorec bere za slité. Stejný podíl po řezu dá text se zamíchanými znaky, a že vyjde ve všech čtyřech korpusech stejně, plyne z konstrukce. Jisté je, že 83 % slov psaných jednou do vzorce jednoho slova nesedí (2 696 z 3 262); jestli jsou slitá, nebo dlouhá slova, která vzorec nezná, z řezu neplyne. Řez, který má vlastní kontrolu (opatrný), nechá podíl na 63 %.
+- **Číslo pro stroj to není.** Na prvních 20 000 kusů podoby B (15 629 psaných slov) zbývá 400 až 427 slov psaných jednou, to je 41 až 42 % z asi tisíce různých kusů a 2,0 až 2,1 % všech kusů, ve všech čtyřech korpusech. Totéž dá rukopis se znaky zamíchanými uvnitř slov (372 a 414 slov jednou, 38,0 a 41,3 %). Stroj, který by psal náhodné řetězce znaků, by to číslo po řezu splnil. Stroje se proto srovnávají na psaném textu.
+- **Konečná sada dílů slov se slepováním dá podíl slov jednou sama; seznam celých slov ne.** Text z 574 kusů, slepovaných tak často jako v rukopisu, má v očištěném korpusu 70 % různých slov psaných jednou (rukopis 66 %), ve volně rozděleném 56 % (rukopis 53 %); v jiných podobách modelu 71 až 80 % a 57 až 71 %. Kusy ale nejsou slova seznamu: `che` stojí slepené v 97 % výskytů, `ch` v 96 %, `l` v 89 %, a 29 kusů jako psané slovo nestojí nikdy. Podíl slov jednou v textu, jak je psán, tedy nevylučuje stroj, který psaná slova skládá z dílů. Zásoba 716 celých psaných slov bez slepování dá 0 % a proti takovému stroji důvod platí dál. Věta „vylučuje ji až počet po rozdělení do konce: 83 slov jednou proti 619“, která tu stála, je z konstrukce: zásoba je vymezená jako kusy, které stojí aspoň pětkrát.
 - **Hypotéza A (chybí mezera a nic víc) platí napůl.** Na skenech tam mezera opravdu není (23 z 30 dlouhých slov bez mezery, 6 s úzkou). Kusy uvnitř jsou běžná slova a stojí v rukopisu i vedle sebe s mezerou. Ale není to náhodně vynechaná mezera: uvnitř slitého slova navazují kusy jinak než slova přes mezeru a řetízky jsou z nejkratších kusů.
 - **Hypotéza B (jména, která písař nechtěl dělit) neprošla ve třech ze čtyř předpovědí.** Kolem dlouhého slova nejsou kratší slova (jsou o trochu delší), stejný řetízek se na stránce nevrací častěji než obyčejná trojice slov, a dlouhých slitých slov je míň, než by dala náhoda, ne víc. Vyšla jedna: v popiscích a na začátku odstavce jsou tato slova devětkrát častější než uvnitř řádku.
-- **Hypotéza C (chyby písaře) nestačí.** Věrohodné záměny tvarů dají nejvýš 325 slov jednou z 619, i kdyby bylo chybných 40 % slov. Libovolná změna znaku by musela být v každém třetím slově.
+- **Hypotéza C (chyby písaře): věrohodné chyby nevyrobí slova jednou, která sedí do vzorce.** Věrohodné záměny tvarů dají nejvýš 325 takových slov z 619, i kdyby bylo chybných 40 % slov. Širší věta „chyby nestačí“ z testu neplyne: slovo, které chyba vyhodí ze vzorce, řez rozdělí na běžné kusy a z počtu zmizí.
 - **Hypotéza D (okraje psaní) vysvětlí málo slov, ale ukazuje místo.** Znak navíc na začátku řádku vysvětlí asi 30 slov ze 618. Řetízky z nejkratších kusů (`araral`, `lolor`, `daldalol`) ale stojí ve 40 % jako poslední slovo řádku, kde by jich mělo být 11 %.
-- **Co zbude po rozdělení, vypadá jako vzácné sestavy běžných dílů.** 89 % zbylých slov jednou má přední i zadní díl, který se v textu píše pětkrát a víc. Text, který díly losuje nezávisle, dá slov jednou 36 až 37 % z různých slov, rukopis 38 %.
+- **Co zbude po rozdělení, vypadá jako vzácné sestavy běžných dílů.** 89 % zbylých slov jednou má přední i zadní díl, který se v textu píše pětkrát a víc. Text, který díly losuje nezávisle, dá slov jednou 36 až 37 % z různých slov, rukopis 38 %. Ta shoda váhu nemá: stejný podíl po řezu dá i text se zamíchanými znaky.
 
 ## Proč na tom záleží
 
@@ -36,6 +38,8 @@ Délka podle toho: slova jednou mají nejčastěji 6 znaků (průměr 5,92), vš
 
 ### Rychlý počet „řetízek běžných slov“ nic neříká
 
+*Po recenzi: platí, jak je psáno. Poslední věta oddílu zavádí řez „do konce“; jeho meze jsou v upozornění nahoře.*
+
 Rychlé měření před touto prací říkalo, že 1 110 z 1 215 slov jednou jde zapsat jako řetízek slov, která se píšou desetkrát a víc. Čísla jsem zopakovala a sedí (329 jako dvě, 613 jako tři, 141 jako čtyři, 27 jako víc, 105 nejde). Kontrola ale ukázala, že to není vlastnost slov psaných jednou:
 
 | skupina | slov | jdou složit ze dvou nebo tří běžných slov |
@@ -49,6 +53,8 @@ Rychlé měření před touto prací říkalo, že 1 110 z 1 215 slov jednou jde
 Z běžných slov jde složit skoro každé slovo rukopisu, i ta nejčastější. Říká to, že slova jsou stavebnice z mála dílů, ne že slova jednou jsou slepená. Proto dál počítám jinak: slovo, které **nesedí do vzorce**, dělím na slova vzorce až do konce.
 
 ## Hypotéza A: chybí mezera a nic víc
+
+*Po recenzi: závěr „platí napůl“ stojí, jak je psán. Recenze oddíl nepřepočítávala. Upozorňuje, že zasazený text je celý ze slov vzorce, takže na něm řez jen vrátí, co se slepilo; jestli to mění čísla o švu, zkoušené není.*
 
 Předpověď: kusy uvnitř slitého slova se k sobě mají jako sousední slova v textu.
 
@@ -69,6 +75,8 @@ Předpověď: kusy uvnitř slitého slova se k sobě mají jako sousední slova 
 **Mez.** Kusy určuje moje funkce, ne rukopis. Slova na `l-` (`lkaiin`, `lchedy`) vzorec nezná a dělí je na `l` a zbytek; `l` je proto nejčastější „kus“ (132krát). Řetízek `qokeey l kain` je možná jen `qokeey lkain`.
 
 ## Hypotéza B: jména, která písař nechtěl dělit
+
+*Po recenzi: předpověď 2 stojí. U předpovědí 1 a 3 je „neplatí“ podle pravidel projektu jen „slabé“: zasazené vyrovnání zkoušelo nejsilnější možnou podobu (nejkratší slovo řádku za 30 % dlouhých slov) a slabší ne, a tři čísla u předpovědi 3 (1,31, 1,38 a 1,57krát) jsou z jednoho běhu bez rozptylu, takže z výpisu nejde poznat, jestli se 1,31 liší od 1,57.*
 
 Čtyři předpovědi a předpoklad.
 
@@ -100,6 +108,8 @@ Kus psaní je řádek nebo část řádku po jedné straně kresby (A35). Délko
 
 ## Hypotéza C: chyby písaře nebo přepisu
 
+*Po recenzi: závěr je užší, než je níž napsán. Počítá se po řezu do konce, a ten chybná slova spolkne: slovo, které chyba vyhodí ze vzorce, se rozdělí na běžné kusy. V očištěném textu přidají záměny tvarů u 40 % slov 907 slov jednou (3 229 → 4 136) a po řezu z nich zbude 242 (83 → 325). Test tedy říká „věrohodné chyby nevyrobí 619 slov jednou, která sedí do vzorce“, ne „chyby nestačí“. V psaném textu dá zásoba bez chyb už sama tolik slov jednou co rukopis (3 229 proti 3 262), takže tam se chyby od slepování oddělit nedají.*
+
 Vzala jsem 574 slov, která se po rozdělení do konce píšou pětkrát a víc, všechna vzácnější slova jimi nahradila, slepila mezery tak často jako rukopis a do daného podílu slov zasadila jednu chybu. Text prošel stejným řezem. Tři tabulky chyb: záměny tvarů (`a`/`o`, `o`/`y`, `r`/`s`, `r`/`n`, `l`/`r`, `s`/`d`, `m`/`r`, `m`/`l`, `k`/`p`, `ch`/`ee`, o jedno `e` víc nebo míň), tahy (znak zdvojený nebo vynechaný), libovolný znak změněný, přidaný nebo vynechaný.
 
 | text | chybných slov | slov jednou po rozdělení | psaných dvakrát | slov jednou do jednoho znaku od slova zásoby |
@@ -117,6 +127,8 @@ Vzala jsem 574 slov, která se po rozdělení do konce píšou pětkrát a víc,
 **Mez.** Jednotlivé slovo jednou chybou být může a test to nepozná. Podíl chyb kolem 2 až 5 % přidá podle tabulky chyb 65 až 200 slov jednou a nic v datech ho nevylučuje.
 
 ## Hypotéza D: okraje psaní
+
+*Po recenzi: stojí, jak je psáno, jako čtení; recenze oddíl výpočtem neprověřila.*
 
 **Znak navíc na začátku.** Vrstva `letters` už snímá znak před prvním slovem řádku a odstavce, když je zbytek běžné slovo. Co zbylo: ze slov jednou, která jsou jedním slovem vzorce, začíná na `y`, `d`, `s`, `k`, `p` na začátku řádku 59 % (36 z 61), na začátku odstavce 70 % (14 z 20), za kresbou 68 % (13 z 19), jinde 31 % (131 z 421). Po sejmutí znaku je zbytek známé slovo v 69 až 72 % případů všude stejně, i uvnitř řádku. Sejmutí tedy samo nic nedokazuje; okraji patří jen přebytek, asi 30 slov ze 618. Za kresbou je přebytek stejný jako na začátku řádku, což sedí s A35, a vrstva tam nesnímá.
 
@@ -138,6 +150,8 @@ Stejně dlouhá slova stojí poslední v 11,0 %. Skoro polovina dlouhých slitý
 
 ## Hypotéza E: vzácné sestavy běžných dílů
 
+*Po recenzi: závěr „platí“ nestojí. Že rukopis má po řezu stejný podíl slov jednou jako los dílů (38 % proti 36 až 37 %), nic neříká: po témže řezu se od rukopisu neliší ani rukopis se znaky zamíchanými uvnitř slov (na prvních 20 000 kusech podoby B 41,3 a 38,0 % proti 41,0 %) a text ze znaků losovaných podle předchozího znaku (41,7 a 42,2 %). Popisná čísla níž (díly, obsazená místa) platí.*
+
 Slovo vzorce se dá číst jako přední díl + počet `e` + zadní díl. Po rozdělení do konce má text 43 806 slov, 1 624 různých, 619 jednou; předních dílů je 69, zadních 74.
 
 - 89 % slov jednou má přední i zadní díl, který se píše pětkrát a víc; 84 % desetkrát a víc.
@@ -147,6 +161,8 @@ Slovo vzorce se dá číst jako přední díl + počet `e` + zadní díl. Po roz
 **Závěr: platí.** Slova jednou po rozdělení jsou to, co vyjde, když se běžné díly skládají volně: delší a vzácnější sestavy. Rukopis je skládá o něco míň volně než los (má míň různých slov), podíl slov jednou má stejný.
 
 ## Co je vidět na skenech
+
+*Po recenzi: počty stojí, ale ukazují jen to, že přepis čte mezery věrně. Neříkají, že je slovo slité: dlouhé slovo jazyka je bez mezery také. Souzení bylo slepé jen napůl (výřez nese číslo místo jména, ale písmo je na něm čitelné a soudila táž čtenářka, která výřezy dělala), a zkontrolovat ho nejde: z 60 výřezů je uloženo 9 a tabulka verdiktů po kusech není.*
 
 Pro 68 stránek jsou známé polohy řádků na skenu. Vybrala jsem náhodně 30 dlouhých slov psaných jednou (7 znaků a víc) a 30 dvojic běžných sousedních slov stejné celkové délky, vyřízla řádek kolem nich, označila odhadem místo a soudila je pod čísly, bez toho, abych věděla, co je co.
 
@@ -189,7 +205,9 @@ Třicet slov je málo na podíly; stačí na to, že slitá slova nejsou výmysl
 
 ## Co zbude: číslo pro stroj
 
-Prvních 20 000 slov odstavců podoby B. V každém sloupci: různých slov, psaných jednou, podíl z různých, podíl ze všech slov.
+> !! **Po recenzi tenhle oddíl jako cíl pro stroj neplatí.** Sloupec „rozděleno do konce“ nerozliší rukopis od textu, ve kterém jsou znaky každého slova zamíchané: rukopis 990 různých kusů a 41,0 % jednou, zamíchané znaky 1 003 a 41,3 % (druhý běh 979 a 38,0 %). Že „vyjde skoro totéž ze všech čtyř korpusů“, je z konstrukce: opatrný i volný řez jsou části řezu do konce a očištěný i volně rozdělený text mají po něm do slova stejný počet kusů (43 806). Řez do konce rozliší jen text, jehož slova jsou všechna z malé zásoby slov vzorce (12 až 23 % níž), od všeho ostatního (kolem 40 %). Tabulky nechávám, jak byly; platí z nich prostřední sloupec („rozděleno jen na slova, která stojí i sama“, 45 až 58 %), kde korpusy nesplynou, a sloupec „jak je“.
+
+Prvních 20 000 slov odstavců podoby B (sloupec „rozděleno do konce“ bere prvních 20 000 kusů, to je prvních 15 629 psaných slov). V každém sloupci: různých slov, psaných jednou, podíl z různých, podíl ze všech slov.
 
 | korpus | jak je | rozděleno jen na slova, která stojí i sama | rozděleno do konce |
 |---|---|---|---|
@@ -203,7 +221,7 @@ Prvních 20 000 slov odstavců podoby B. V každém sloupci: různých slov, psa
 - Rozdíl mezi oběma sloupci dělají slova jako `chekedar`, `polor`, `chypchey`, `olchep` (v podobě B jich je 711). Do vzorce nesedí a jejich kusy (`che`, `p`, `chy`) samy jako slova skoro nestojí. Jsou to slitá slova, nebo slova, která vzorec nezná? Z textu to rozhodnout neumím.
 - Znak navíc na začátku psaní by z čísla ubral asi dvacetinu. Neodečítám ho, protože pravidlo zasahuje stejně často i uvnitř řádku.
 
-Stroj má tedy po rozdělení do konce dát **asi 410 slov jednou na 20 000, 41 % z různých**. Co dají zásoby prošlé stejnou cestou (celý text, 43 806 slov, rukopis 619 z 1 624, 38 %):
+5. 10. tu stálo, že stroj má po rozdělení do konce dát asi 410 slov jednou na 20 000, 41 % z různých. To neplatí: stejné číslo dá text se zamíchanými znaky. Co dají zásoby prošlé stejnou cestou (celý text, 43 806 kusů, rukopis 619 z 1 624, 38 %):
 
 | text | různých | jednou | podíl |
 |---|---|---|---|
@@ -211,7 +229,7 @@ Stroj má tedy po rozdělení do konce dát **asi 410 slov jednou na 20 000, 41 
 | táž zásoba losovaná | 825 až 840 | 182 až 192 | 22 až 23 % |
 | tři díly losované nezávisle, slepené | 2 121 až 2 147 | 776 až 791 | 36 až 37 % |
 
-Konečná zásoba celých slov tedy neprojde ani tady, ale mezera je menší, než říkalo původní srovnání (2 až 52 % proti 53 až 65 %), a platí na jiném textu. Stroj, který slovo skládá ze dvou nebo tří nezávislých dílů, podíl dá.
+Co z téhle tabulky plyne po recenzi. První dva řádky jsou z konstrukce: zásoba je vymezená jako kusy, které stojí aspoň pětkrát, a vzácnější se jimi nahradí, takže málo slov jednou po řezu je definice, ne měření. Třetí řádek (36 až 37 %) se od rukopisu neliší, ale neliší se od něj ani text se zamíchanými znaky. O strojích proto rozhoduje srovnání na psaném textu, a tam vychází tohle: konečná sada dílů se slepováním dá 70 až 80 % slov jednou (rukopis 66 %), seznam 716 celých psaných slov bez slepování 0 %. Stroj, který psané slovo skládá z dílů, tedy podíl slov jednou dá; stroj s celými slovy na políčkách ne, a původní srovnání (stroje 2 až 52 % proti 53 až 65 %) proti němu platí dál.
 
 ## Co data neřeknou
 
@@ -220,7 +238,8 @@ Konečná zásoba celých slov tedy neprojde ani tady, ale mezera je menší, ne
 - **Jestli jsou slova v popiscích a na začátku odstavce jména.** Jsou jedinečnější, víc data neřeknou.
 - **Kolik je chyb.** Pár procent chyb se schová.
 - **Proč řetízky stojí na konci řádku.** Stlačení u okraje, výplň řádku, nebo jiný text na konci: nerozlišeno.
-- Stroje projektu jsem stejnou cestou nepustila. Tabulka výš má jen tři jednoduché zásoby z tohoto skriptu.
+- **Jestli jsou slova mimo vzorec slitá, nebo dlouhá.** Řez do konce to předpokládá a neověřuje; funkce nemá výstup „tohle je jedno slovo, které vzorec nezná“. Chybí kontrola na textu, kde žádné slovo jednou z mezer nevzniklo; recenze ji udělala na 14 textech jazyků s hrubým vzorcem slabiky a podíl klesl i tam.
+- Stroje projektu jsem stejnou cestou nepustila a po recenzi to nemá smysl, dokud řez do konce nedá pro text se zamíchanými znaky jiné číslo než pro rukopis. Tabulka výš má jen tři jednoduché zásoby z tohoto skriptu.
 
 ## Co se zachovalo z rozpracovaného skriptu
 

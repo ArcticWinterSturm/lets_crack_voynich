@@ -4,7 +4,7 @@ Co jsme pozorovali a v literatuře jsme to nenašli, takže by to možná stálo
 
 Pozor na slovo „nové“. Znamená „při rešerši jsme to nenašli“, ne „nikdo to neudělal“. Rešerše (`docs/reserse/literatura_2026-10-01.md`, `docs/reserse/anchors.md`, `docs/reserse/word_order_literature.md`) prošla články a veřejnou část fóra voynich.ninja; blogy Emmy May Smith a Marca Ponziho a část fóra za přihlášením neprošla. Jádro většiny našich nálezů publikované je; naše bývá kalibrace na stovkách textů a jeden test navíc.
 
-**Stav k 5. 10. 2026.** Stránka je srovnaná s výsledky z 3. až 5. 10. 2026 (`ZMENY.md`) a se třemi nezávislými recenzemi z 5. 10. ([první](../pozorovani/recenze_2026-10-05_a.md), [druhá](../pozorovani/recenze_2026-10-05_b.md), [třetí](../pozorovani/recenze_2026-10-06.md)). Co se na stránce změnilo:
+**Stav k 5. 10. 2026.** Stránka je srovnaná s výsledky z 3. až 5. 10. 2026 (`ZMENY.md`) a se čtyřmi nezávislými recenzemi z 5. 10. ([první](../pozorovani/recenze_2026-10-05_a.md), [druhá](../pozorovani/recenze_2026-10-05_b.md), [třetí](../pozorovani/recenze_2026-10-06.md), [čtvrtá](../pozorovani/recenze_2026-10-06_b.md)). Co se na stránce změnilo:
 
 - **Náměty 1 až 9** mají stejné nadpisy a pořadí jako dřív: podle toho, jak silný a hotový námět je. Kde pozdější výsledek námět doplnil nebo oslabil, stojí u něj odstavec „Stav k 5. 10. 2026“. Žádný z devíti nepadl celý. Oslabené jsou 2, 3, 4, 5 a 7; námět 1 drží s jedním dluhem v měření; z námětů 8 a 9 se část přesunula do nových námětů 12 a 10 a samy jsou teď spíš oddíly než články; námět 6 drží.
 - **Náměty 10 až 15** jsou nové, z posledních tří dnů. Žádný neprošel rešerší a jen část prošla recenzí, takže jsou všechny slabší než první čtyři. Pořadí je zhruba podle toho, jak pevně stojí.
@@ -96,7 +96,7 @@ K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby str
 
 **Co by bylo nové.** Možná výběr přidaného písmena podle následujícího znaku a svislé vyhýbání. Novost těchhle dvou věcí jsme v rešerši neověřovali.
 
-**Stav k 5. 10. 2026.** Začátek řádku je od 4. 10. změřený mnohem podrobněji a konec řádku má za sebou jedno stažené tvrzení. Hlavní posun je v námětu 11: totéž co na začátku řádku se děje za kresbou uprostřed řádku, takže nadpis „řádek řídí“ je nepřesný.
+**Stav k 5. 10. 2026.** Začátek řádku je od 4. 10. změřený mnohem podrobněji a konec řádku má za sebou jedno stažené tvrzení. Hlavní posun je v námětu 11: skoro totéž co na začátku řádku se děje za kresbou uprostřed řádku, takže nadpis „řádek řídí“ je nepřesný.
 
 Začátek řádku, co platí:
 
@@ -113,7 +113,7 @@ Začátek řádku, co je slabší:
 Konec řádku:
 
 - **Jisté:** slova na `-am` stojí skoro jen na konci řádku (135 proti 5 na tisíc slov); slova na `-ol` a `-or` se konci řádku vyhýbají u všech rukou; slova na `-ly`, `-ry` stojí všude, kde psaní končí ([dokument](../pozorovani/konec_radku_m.md); A30, A32, A33).
-- **Staženo:** že `m` na konci řádku stojí místo `r` nebo `l`. Rovnost vah, na které to stálo, je součet dvou opačných posunů; po jednotlivých kmenech se rukopis záměně nepodobá. Vyloučené to není, jen to z počtů neplyne (A30 ⚠, [zápis](../../EXPERIMENTY.md#stoji-m-na-konci-radku-opravdu-misto-r-nebo-l-po-kmenech)).
+- **Staženo:** že `m` na konci řádku stojí místo `r` nebo `l`. Rovnost vah, na které to stálo, je součet dvou opačných posunů. Že se rukopis po jednotlivých kmenech záměně nepodobá, jako doklad proti záměně neslouží: stejně nerovné jsou na konci řádku i rodiny, které s `m` nesouvisejí (7,3 až 8,9 na kmen proti 10,3), a kontrola se zasazenou záměnou z konstrukce nic nezkoušela ([čtvrtá recenze](../pozorovani/recenze_2026-10-06_b.md)). Vyloučené to není, jen to z počtů neplyne (A30 ⚠, [zápis](../../EXPERIMENTY.md#stoji-m-na-konci-radku-opravdu-misto-r-nebo-l-po-kmenech)).
 - **Neprokázáno:** že se na konci řádku znak přidává nebo zaměňuje vůbec (A28 ⚠).
 
 Konec řádku sám článek nenese: jádro (`-m` na konci řádku) je publikované a naše je hlavně záporný výsledek. Hodí se jako oddíl k námětu 11.
@@ -132,11 +132,11 @@ Konec řádku sám článek nenese: jádro (`-m` na konci řádku) je publikovan
 
 - **Obliba archu je četnost, ne klíč.** Mezi stránkami z obou konců osy obliby se nepřejmenuje žádná koncovka ani jádro; zasazené pootočení koncovek test najde ([zápis](../../EXPERIMENTY.md#jsou-za-skupinami-textu-klice-nebo-pootocene-rotory-pocasi-jako-klic), H17).
 - **Obliba archu drží i po rozdělení slitých slov** (A19).
-- **Podezření na malý klíč je vyřešené, bez recenze.** Po řezu si dvě až pět podobných koncovek (`al`, `am`, `ar`…) vymění strany obliby. Vypadalo to jako možný malý klíč; nový test říká, že je to obliba slov: koncovka drží svou společnost stejně jako text se zasazenou oblibou ([dokument](../pozorovani/koncovky_strany_obliby.md), H17). Jak pevně to stojí, se liší po rukou: u ruky 3 sedí rukopis na zasazenou oblibu přesně a klíč zasazený na jediné stránce z dvanácti by byl vidět; u ruky 2 je výměna rozdíl mezi lázněmi a herbářem, což je odhad; u ruky 1 je slov málo a výsledek je jen slabý. Test nevidí klíč na menší části textu (ruka 3 pod stránku z dvanácti, ruka 2 pod desetinu stránek, ruka 1 pod třetinu), klíč, který by měnil i místo slova v řádku, a dvojici `aiin`/`ain`.
+- **Podezření na klíč je vyřešené pro klíč nad celou stranou obliby nebo celým archem; malý klíč test nevidí.** Po řezu si dvě až pět podobných koncovek (`al`, `am`, `ar`…) vymění strany obliby. Vypadalo to jako možný malý klíč; nový test říká, že je to obliba slov: koncovka drží svou společnost stejně jako text se zasazenou oblibou ([dokument](../pozorovani/koncovky_strany_obliby.md), H17). Jak pevně to stojí, se liší po rukou: u ruky 3 sedí rukopis na zasazenou oblibu přesně; u ruky 2 je výměna rozdíl mezi lázněmi a herbářem, což je odhad; u ruky 1 je slov málo a výsledek je jen slabý. Věta „klíč zasazený na jediné stránce z dvanácti by byl vidět“ byla špatně: síla se měřila proti nule z textu bez klíče, kdežto rukopis se měří proti nule ze sebe sama. Měřeno stejně jako rukopis je klíč vidět od třetiny stránek jedné strany (ruka 3) a od poloviny (ruka 2); klíč na celé straně nebo celém archu vidět je ([čtvrtá recenze](../pozorovani/recenze_2026-10-06_b.md)). U dvojic s `am` nemůže být prohozeno víc než 6 % textu. Test nevidí ani klíč, po kterém se šev teprve píše, klíč, který by měnil i místo slova v řádku, a dvojici `aiin`/`ain`.
 
 Jedna nová výhrada: stránky bylin mají třetinu řádků přerušenou kresbou a tím na slovo víc začátků a konců psaní než souvislý text (A35, námět 11). Míry citlivé na okraje se proto mezi oddíly liší už jen kvůli tomu, a článek o archu by měl ukázat, že jeho výsledek tímhle není.
 
-**Co chybí.** Přepočítat druhou složku jejich způsobem a vysvětlit rozdíl. Sehnat Timmovu recenzi jejich článku. Nezávislá recenze `scripts/ending_swap.py`.
+**Co chybí.** Přepočítat druhou složku jejich způsobem a vysvětlit rozdíl. Sehnat Timmovu recenzi jejich článku. V `scripts/ending_swap.py` měřit sílu testu stejně jako rukopis (nula z téhož textu) a přidat zkoušku po stránkách; recenze přepočítala jen část skriptu (tři dvojice, ruka 3 bez kreseb a ruka 2, opatrný řez).
 
 ## 7. Styl jde za rukou, ne za „jazykem“
 
@@ -152,7 +152,7 @@ Jedna nová výhrada: stránky bylin mají třetinu řádků přerušenou kresbo
 - **Ruka a oddíl se v měření pletou.** První půlka podoby B je hlavně ruka 2, druhá hlavně ruka 3; jedna proti rozsahu druhé má jen 21 až 28 měr z 36 (námět 13). Kolik z toho je ruka a kolik oddíl, rozdělené není.
 - **Část rozdílu mezi A a B může být kresba.** Stránky bylin mají na slovo víc začátků a konců psaní než recepty (A35). Vzorky souvislého a přerušeného textu zvlášť se teprve mají měřit.
 
-Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku vyhýbají u všech (A33) a začátek za kresbou se chová u všech tří stejně (A35; ruka 3 tam má jen 23 slov).
+Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku vyhýbají u všech (A33) a začátek za kresbou je vidět u všech tří: u ruky 1 stejně silně jako začátek řádku, u rukou 2 a 3 o něco slaběji (A35; ruka 3 tam má jen 23 slov).
 
 **Co chybí.** Rešerše. Ruce 4 a 5 mají málo textu. Oddělit ruku od oddílu a od podílu přerušených řádků.
 
@@ -197,7 +197,7 @@ Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku 
 
 **Co chybí.**
 
-- **Slova psaná jednou, rozpracováno.** Tvrzení ze 4. 10., že to nejsou překlepy a že jsou to hlavně slitá slova, druhá recenze zeslabila: kontrola překlepů byla z konstrukce jednoznaková a rovnoměrná ([zápis](../../EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky), A20 ⚠). Jisté je, že se ta slova hromadí na okrajích řádku a po sobě. Rozbor z 5. 10. odpoledne (otázka RemoteFox; [dokument](../pozorovani/slova_jednou.md), A36 až A44) je hotový a je to jádro tohohle námětu: podíl slov psaných jednou dělá hlavně psaní mezer. Po rozdělení až do konce zbude v jazyce B 41 až 42 % různých slov psaných jednou místo 53 až 65 %, ve všech čtyřech podobách textu stejně; konečná zásoba 574 kusů se slepováním dá tolik co rukopis (70 a 56 % proti 66 a 53 %); na skenech je naslepo 23 ze 30 dlouhých slov psaných jednou napsáno bez mezery (z dvojic běžných sousedů 1 ze 30). Že „slovo jde složit z běžných slov“, samo nic neříká: platí to i pro 94 % běžných slov. Čtyři výklady dopadly takhle: chybějící mezera napůl (kusy uvnitř na sebe navazují jinak než slova přes mezeru), jméno, které písař nedělil, ve třech předpovědích ze čtyř ne (čtvrtá, místo na začátku odstavce a v popiscích, vyšla silně), písařská chyba stačí nejvýš na polovinu, okraj psaní nese málo slov. Co chybí: pustit stejnou cestou stroje; všechno stojí na jednom vzorci slova; zasazené texty mají po jednom až dvou bězích; nezávislá recenze.
+- **Slova psaná jednou, rozpracováno.** Tvrzení ze 4. 10., že to nejsou překlepy a že jsou to hlavně slitá slova, druhá recenze zeslabila: kontrola překlepů byla z konstrukce jednoznaková a rovnoměrná ([zápis](../../EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky), A20 ⚠). Jisté je, že se ta slova hromadí na okrajích řádku a po sobě. Rozbor z 5. 10. odpoledne (otázka RemoteFox; [dokument](../pozorovani/slova_jednou.md), A36 až A44) je hotový, ale jeho hlavní věta („podíl slov psaných jednou dělá hlavně psaní mezer“) [čtvrtou recenzí](../pozorovani/recenze_2026-10-06_b.md) neprošla. Co stojí: v psaném textu nesedí 83 % slov psaných jednou do vzorce jednoho slova (2 696 z 3 262); konečná sada 574 dílů se slepováním dá v psaném textu 70 až 80 % slov jednou (rukopis 66 %), takže ten podíl nevylučuje stroj, který psaná slova skládá z dílů; seznam celých psaných slov dá 0 % a proti němu důvod platí dál; na skenech je 23 ze 30 dlouhých slov psaných jednou napsáno bez mezery (z dvojic běžných sousedů 1 ze 30), přepis tedy čte stránku věrně. Co nestojí: číslo 41 až 42 % po rozdělení až do konce není vlastnost rukopisu, dá ho i text se zamíchanými znaky (38 až 45 %), a že vyjde ve všech čtyřech podobách textu stejně, plyne z konstrukce řezu; obdobný řez srazí podíl i v textech jazyků (z 52 až 64 % na 37 až 49 %). Kolik z podílu dělá psaní mezer, tedy rozhodnuté není (41 až 63 % podle řezu). Že „slovo jde složit z běžných slov“, samo nic neříká: platí to i pro 94 % běžných slov. Čtyři výklady dopadly takhle: chybějící mezera napůl (kusy uvnitř na sebe navazují jinak než slova přes mezeru), jméno, které písař nedělil, ve třech předpovědích ze čtyř ne, z toho ve dvou jen slabě (čtvrtá, místo na začátku odstavce a v popiscích, vyšla silně), věrohodné písařské chyby nevyrobí víc než polovinu těch slov jednou, která sedí do vzorce, okraj psaní nese málo slov. Co chybí: kontrola řezu na textu, kde žádné slovo jednou z mezer nevzniklo, přes všechny srovnávací texty (recenze ji udělala na 14 z nich a s hrubým vzorcem slabiky); u každého stroje říct, jestli slova skládá z dílů, nebo bere celá; uložit všech 60 výřezů ze skenů s verdikty (uloženo je 9); zasazené texty mají po jednom až dvou bězích.
 - **Desetina slov mimo vzorec** (`odaiin`, `choky`, `cheky`): kontroly řezu o ní neříkají nic (A18).
 - **Řez je sám hypotéza.** Kusy jsou naučené na rukopisu, řez vzadu (`ched` + `ar`) je nejistější než vpředu, a každé číslo platí „pro tenhle řez“. Text, na kterém se řez kontroloval, je lehčí než rukopis (7 % slov mimo vzorec proti 25 až 31 %; A18). Chybí krajní podoby: všechno rozdělené, žádné mezery, mezery nalezené znovu ([TODO](../../TODO.md#ted), bod 8).
 - **Rešerše** a blogy Emmy May Smith a Marca Ponziho.
@@ -206,11 +206,11 @@ Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku 
 
 **Co jsme viděli.** Třetina řádků na stránkách bylin je přerušená kresbou: text skončí, v cestě stojí rostlina a text pokračuje za ní. [První slovo za kresbou se chová jako první slovo řádku](../../EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku) (A35):
 
-- **Začátek.** Na `d`, `y`, `s` začíná 47,4 % prvních slov řádku, 50,3 % prvních slov za kresbou (744 slov) a 26,8 % slov uvnitř týchž řádků. U všech tří rukou stejně; proti slovům zamíchaným uvnitř kusu řádku +6,5 odchylky.
+- **Začátek.** Na `d`, `y`, `s` začíná 47,9 % prvních slov řádku, 41,7 % prvních slov za kresbou (750 slov) a 15,9 % slov uvnitř týchž řádků; proti slovům zamíchaným uvnitř kusu řádku +5,5 odchylky. Po rukou, začátek řádku / za kresbou / uvnitř: 42,1 / 42,9 / 17,4 % (ruka 1), 46,0 / 37,1 / 12,4 % (ruka 2), 56,7 / 39,1 / 8,5 % (ruka 3, 23 slov): u ruky 1 stejně často jako na začátku řádku, u rukou 2 a 3 o něco míň. Podle pravidla znaku navíc je to 10,4 % za kresbou proti 18,4 % na začátku řádku a 1,0 % na druhém slově řádku. Je to jen první slovo za kresbou (druhé 16,4 %, uvnitř 15,7 %), nedělají to krátké kusy u okraje ani běžná slova na `d`; nejčistší je `y` (14,8 proti 3,4 %). První čísla (47,4 / 50,3 / 26,8 %) byla špatně: skript počítal `sh` jako `s` ([čtvrtá recenze](../pozorovani/recenze_2026-10-06_b.md)).
 - **Konec je konec jen napůl.** Slova na `-ly`, `-ry` stojí před kresbou skoro jako na konci řádku (5,2 proti 6,8 %), slova na `-m` ne (2,9 proti 15,6 %). Sedí to s tím, že `-ly`, `-ry` stojí i na konci odstavce, kdežto `-m` hlavně u pravého okraje (A32).
-- **Slova psaná jednou** jsou za kresbou častější než uvnitř (18,7 proti 10,5 %), skoro jako na začátku řádku (22,2 %).
+- **Slova psaná jednou** jsou za kresbou častější než uvnitř (18,7 proti 10,5 %), stejně jako na začátku řádku (18,7 %).
 
-Zvláštnost začátku tedy nepatří levému okraji stránky, ale každému místu, kde se začíná psát. Otázku položil RemoteFox: nekazí stránky s kresbami statistiku?
+Zvláštnost začátku tedy není věc levého okraje stránky. Jestli patří každému místu, kde se začíná psát, nebo levému okraji sloupce textu vpravo od kresby, měření neříká: 718 ze 751 slov za kresbou stojí v řádku, jehož soused nad ním nebo pod ním je přerušený také, takže text vpravo od kresby má skoro vždy vlastní levý okraj přes několik řádků. Otázku položil RemoteFox: nekazí stránky s kresbami statistiku?
 
 **Co je známé.** Že řádek je jednotka (Currier, Vogt 2012) a že vazba přes konec řádku mizí (Rozanova a Temerev 2026). `-m` na konci řádku a `s-` na začátku (Bowern a Lindemann 2021). Jestli někdo měřil začátek za kresbou, nevíme.
 
@@ -218,9 +218,9 @@ Zvláštnost začátku tedy nepatří levému okraji stránky, ale každému mí
 
 **Co chybí.**
 
-- **Recenze.** Výsledek je z 5. 10. a nezávislou recenzí neprošel.
-- **Čistší měření.** Počítalo se na textu, jak je psán, podle prvního znaku slova; znak navíc se tu od běžného slova na `d`, `y`, `s` neodděluje. Zopakovat na očištěném korpusu ([TODO](../../TODO.md#ted), bod 2).
-- **Ruka 3** má jen 23 slov za kresbou.
+- **Skeny.** Psalo se přes kresbu řádek po řádku, nebo nejdřív levý sloupec a pak pravý? Jdou řádky vlevo a vpravo od rostliny v jedné lince? Bez toho nadpis „jednotkou je kus psaní“ nestojí a sloupec značek podél kresby vyloučený není. Na skenech se nekontrolovalo ani to, jestli je za každým přerušením v přepisu kresba (a ne díra, šev nebo širší mezera) a jestli přerušení někdy dělí jedno slovo vedví.
+- **Recenze** výsledek prošla ([čtvrtá](../pozorovani/recenze_2026-10-06_b.md)): jev stojí, čísla a dvě věty se opravily. Začátek řádku a první řádky odstavců teď skript odděluje podle korpusu.
+- **Ruka 3** má jen 23 slov za kresbou, všechna ze čtyř stránek bylin; o receptech, kde žádné přerušení není, to neříká nic.
 - **Jiná přerušení:** díra v pergamenu, konec prstence.
 - **Vzorky souvislého a přerušeného textu zvlášť** v systému měření; bez nich se nedá říct, kolik z rozdílu A a B kresby dělají.
 - **Rešerše.**
@@ -280,7 +280,7 @@ K tomu chyba v měření, kterou našla táž recenze: rukopis se četl se slou�
 
 ## 14. Co chytily recenze čerstvýma očima
 
-**Co jsme viděli.** Po každé dávce samostatné práce dostal jiný agent kód a výpisy bez výkladu a zadání „čerstvé oči, nevěř závěrům, hledej chyby v kódu, slabé kontroly a tvrzení silnější než čísla“. Tři recenze z 5. 10. daly 18, 22 a 11 nálezů. V první a třetí hlavní závěry stály a padaly věty kolem nich; druhá změnila i to, jak se čte hlavní výsledek o strojích. Konkrétně:
+**Co jsme viděli.** Po každé dávce samostatné práce dostal jiný agent kód a výpisy bez výkladu a zadání „čerstvé oči, nevěř závěrům, hledej chyby v kódu, slabé kontroly a tvrzení silnější než čísla“. Tři recenze z 5. 10. daly 18, 22 a 11 nálezů. V první a třetí hlavní závěry stály a padaly věty kolem nich; druhá změnila i to, jak se čte hlavní výsledek o strojích. [Čtvrtá](../pozorovani/recenze_2026-10-06_b.md), nad čtyřmi výsledky z večera 5. 10., dala 11 nálezů; je o ní odstavec pod seznamem. Konkrétně:
 
 - **Stroj a rukopis neprošly stejnou úpravou.** Text stroje se neslučoval ve volných variantách znaků, rukopis ano ([druhá recenze](../pozorovani/recenze_2026-10-05_b.md)).
 - **Škála bez reference** (námět 13).
@@ -291,6 +291,16 @@ K tomu chyba v měření, kterou našla táž recenze: rukopis se četl se slou�
 - **Kruh.** Všechno, v čem S1 sedí kromě pořadí, je do něj vloženo tabulkami z rukopisu; týž stroj nad zamíchanými slovy vstupu má stejně měr v rozsahu.
 - **Nula, která nedrží, co je známé.** Míra „koncovka → další jádro“ se měřila proti zamíchání, které nedrží okraje řádku; rukopis byl podhodnocen asi o 0,03 bitu.
 - **Slabá kontrola.** „Slova psaná jednou nejsou překlepy“ stálo na zasazených překlepech, které byly z konstrukce jednoznakové a rovnoměrné (A20 ⚠).
+
+Co chytila čtvrtá recenze. Jevy nechala stát všechny čtyři; padla čísla a věty. První dvě chyby jsme udělali sami v hlavní práci, ne agenti, kterým se práce zadávala:
+
+- **Skript počítal `sh` jako `s`.** Míra začátku za kresbou se ptala na první písmeno přepisu, ne na první znak písma, takže slova jako `shol` a `shedy` padla mezi slova „na `s`“. Vyšlo 50 / 47 / 27 % (za kresbou / začátek řádku / uvnitř); správně je 42 / 48 / 16 % (A35).
+- **Hlavní číslo, které dá i šum.** „41 až 42 % slov psaných jednou po rozdělení do konce“ stálo v přehledech jako vlastnost rukopisu a cíl pro stroje. Stejné číslo dá text, ve kterém jsou znaky každého slova zamíchané (38,0 a 41,3 %), a shoda čtyř podob textu plyne z konstrukce řezu (A36).
+- **Předpoklad řezu vydávaný za jeho výsledek.** „Podíl slov psaných jednou dělá hlavně psaní mezer“: řez bere každé slovo mimo vzorec za slité, takže úbytek je jeho definice. Obdobný řez srazí podíl i v textech jazyků (z 52 až 64 % na 37 až 49 %).
+- **Síla testu měřená proti jiné nule než rukopis.** „Klíč na jedné stránce z dvanácti by byl vidět“ (+8,6 odchylky): proti nule z téhož textu je to +0,3. Vidět je až od třetiny stránek jedné strany u ruky 3 a od poloviny u ruky 2 (H17).
+- **Kontrola, která z konstrukce nic nezkouší.** „Zasazená záměna“ u konce řádku: míra sčítá tvary na `-r`, `-l` a `-m`, takže ji záměna nemůže pohnout (47 ± 11 je tentýž zamíchaný text jako 48 ± 12). A chyběla základní hladina: rodiny, které s `m` nesouvisejí, jsou na konci řádku stejně nerovné (A30).
+- **Zásoba, která nejsou slova.** „Konečná zásoba 574 kusů dá tolik slov jednou co rukopis, takže důvod proti seznamům padá“: kusy jsou díly slov (`che` stojí slepené v 97 % výskytů), seznam celých psaných slov dá 0 % (A37).
+- **Závěr širší než měření.** „Není to značka psaná do sloupce“: text vpravo od kresby má vlastní levý okraj přes několik řádků v 718 ze 751 případů (námět 11).
 
 Dvě věci k tomu: jeden nález šel opačným směrem (zarovnání v zodiaku má větší sílu, než dokument psal). A ne všechno chytila recenze. Že `m` na konci řádku stojí místo `r` nebo `l`, jsme napsali 5. 10. jako výsledek testu, který po první recenzi chyběl, a stáhli do dne, když test po jednotlivých kmenech ukázal, že rovnost vah je součet dvou opačných posunů ([dokument](../pozorovani/konec_radku_m.md), A30 ⚠).
 
@@ -305,7 +315,7 @@ Dřívější recenze dopadly stejně: [tři recenze noční práce](../../EXPER
 - **Recenzent je týž model jako autor.** U šesti čtenářů z roku 1450 to píšeme výslovně (I30); u recenzí neumíme říct, co všichni přehlédnou stejně.
 - **Ani recenze nedala poslední slovo.** Její „strop kolem 26 pro jiný kus téhož rukopisu“ jsme přečetli jako šum vzorku; že jde o dvě různé části rukopisu, ukázalo až dělení po stránkách střídavě (námět 13). Kolik nálezů bylo planých, spočítané není.
 - **Recenze celé běhy neopakovaly.** Podezření ověřovaly malými výpočty do pár minut a každá má oddíl „Co jsem neprověřila“.
-- **Bez recenze zůstává:** vnitřky strojů O, P a W a dlužné testy T1 až T7, obě kola stroje se samosrovnáním, koncovky měnící strany obliby, začátek za kresbou (A35) a opravy konce řádku.
+- **Bez recenze zůstává:** vnitřky strojů O, P a W a dlužné testy T1 až T7 a obě kola stroje se samosrovnáním. Čtvrtá recenze prošla koncovky měnící strany obliby, začátek za kresbou (A35) a konec řádku po kmenech; výpočtem neprověřila slova na `-ly` a `-ry`, ruku 1 na konci řádku, opravené pravidlo konce řádku, zkoušku po arších u koncovek a oddíly o švu, místech a okrajích u slov psaných jednou.
 - **Není to pokus, je to záznam.** Žádná zasazená chyba, na které by se změřilo, kolik jich recenze najde.
 
 S námětem 13 se překrývá; dá se napsat jako jeden metodický článek o dvou oddílech.
@@ -355,8 +365,15 @@ Tvrzení, která byla v přehledech projektu a o která by se některý z námě
 - **„Na konci řádku se znak přidává nebo zaměňuje.“** Test to neprokázal; jisté je jen, že tam stojí třikrát až čtyřikrát víc slov s konci `am`, `m`, `ry`, `ly` (A28 ⚠).
 - **„Stroj S1 splní šev“ a S1 jako nejbližší celek.** Šev nesplní; v čem sedí, má z tabulek rukopisu (námět 4, 14).
 - **„Test periody mřížku měněnou po arších nevidí.“** Vidět ji nemohl, jak byl puštěn; mřížka pevné velikosti je vyloučená jen slabě a na rukopisu test skládaný od začátku archu neběžel (námět 14).
-- **„Slova psaná jednou nejsou překlepy, jsou to hlavně slitá slova.“** Stálo na slabé kontrole; přeměřeno 5. 10. odpoledne: podíl slov psaných jednou dělá hlavně psaní mezer, chyby stačí nejvýš na polovinu (A36 až A44; námět 10).
-- **Koncovky měnící po řezu strany obliby jako možný malý klíč.** Je to obliba slov, ne klíč; bez recenze (H17; námět 6).
+- **„Slova psaná jednou nejsou překlepy, jsou to hlavně slitá slova.“** Stálo na slabé kontrole. Přeměření z 5. 10. odpoledne to nerozhodlo, i když jsme to tak napsaly: viz další čtyři body (A36 až A44; námět 10).
+- **„Podíl slov psaných jednou dělá hlavně psaní mezer, ne slovník.“** Staženo po čtvrté recenzi. Je to předpoklad řezu, ne jeho výsledek. Platí užší věta: 83 % slov psaných jednou nesedí do vzorce jednoho slova; jestli jsou slitá, nebo dlouhá, rozhodnuté není (41 až 63 % podle řezu).
+- **„Po rozdělení do konce zbude 41 až 42 % slov psaných jednou, ve všech čtyřech podobách textu stejně“ jako vlastnost rukopisu a cíl pro stroje.** Staženo. Totéž dá text se zamíchanými znaky a shoda podob textu plyne z konstrukce (A36 ⚠).
+- **„Hlavní důvod proti kotoučům a seznamům padá.“** Staženo. Podíl slov psaných jednou nevylučuje stroj, který psaná slova skládá z konečné sady dílů (70 až 80 % proti 66 %); stroj s celými psanými slovy na políčkách dá 0 % a důvod proti němu platí dál (A37 ⚠).
+- **„Písařské chyby stačí nejvýš na polovinu.“** Zúženo: věrohodné chyby nevyrobí víc než polovinu těch slov jednou, která sedí do vzorce; ostatní chybná slova řez rozdělí a test o nich nic neříká (A42).
+- **Koncovky měnící po řezu strany obliby jako možný malý klíč.** Je to obliba slov, ne klíč nad celou stranou obliby nebo celým archem (H17; námět 6). **„Klíč na jedné stránce z dvanácti by byl vidět“** je staženo: vidět je od třetiny stránek jedné strany u ruky 3 a od poloviny u ruky 2, a klíč, po kterém se šev teprve píše, test nevidí.
+- **„Za kresbou se začíná stejně často jako na začátku řádku (50 a 47 %, uvnitř 27 %), u všech tří rukou stejně.“** Čísla byla špatně (skript počítal `sh` jako `s`); správně 42 a 48 %, uvnitř týchž řádků 16 %, u ruky 1 stejně, u rukou 2 a 3 o něco míň. Jev stojí (A35 ⚠; námět 11).
+- **„Znak na začátku řádku není značka psaná do sloupce na okraji.“** Z měření neplyne; plyne jen, že to není věc levého okraje stránky. Sloupec značek podél kresby vyloučený není (námět 11).
+- **„Po jednotlivých kmenech se rukopis záměně nepodobá“ a „ruce 2 a 3 vypadají jako text, kde na konci řádku stojí jiná slova“.** Oporu nemá: kontrola se zasazenou záměnou nic nezkoušela a rodiny, které s `m` nesouvisejí, jsou na konci řádku stejně nerovné (7,3 až 8,9 na kmen proti 10,3). Hlavní závěr („ze součtu vah záměna neplyne a vyloučená není“) stojí (A30 ⚠; námět 5).
 - **„Řádek začíná slovem se začátkem u většiny řádků.“** Je to tatáž čtvrtina řádků se znakem navíc (A25 ⚠; námět 5).
 - **„Rozdělený rukopis má pořadí slabší než slabiky i slova.“** Platí jen pro opakované dvojice (C10 ⚠; námět 2, 3).
 - **„Popisky se mezi stránkami sdílejí míň než náhodou.“** Vlastnost nuly (I29 ⚠; námět 12).

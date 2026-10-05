@@ -2,6 +2,8 @@
 
 *5. 10. 2026. Čtyři věci, které zbyly po testu úbytku (FAKTA A30): vrstva korpusu pro `m` na konci řádku, co jsou slova na `-ly` a `-ry`, proč u ruky 1 rodiny tvarů na konci řádku ubývá, a oprava pravidla konce řádku podle [recenze](recenze_2026-10-05_a.md). Skripty `scripts/line_end_m.py`, `scripts/line_end_y.py`, `scripts/line_end_hand1.py`, `scripts/line_unit.py end`, vrstva v `scripts/corpus.py`.*
 
+> !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md), nález 6).** Hlavní závěr stojí: záměna `m` za `r` nebo `l` z vah neplyne a vyloučená není. Dvě věci v oddílu 1 neplatí. Kontrola „zasazená záměna“ nic nezkouší: míra sčítá u každého kmene tvary na `-r`, `-l` a `-m` dohromady, takže záměna ten součet nezmění a číslo 47 ± 11 je tentýž zamíchaný text jako 48 ± 12. A věta „ruce 2 a 3 vypadají jako text, kde na konci řádku stojí jiná slova“ oporu nemá: stejně nerovné jsou na konci řádku i rodiny, které s `m` nesouvisejí (7,3 až 8,9 na kmen proti 10,3 u rodiny `-r`, `-l`, `-m`). U rukou 2 a 3 čísla záměně neodporují o nic víc než čemukoli jinému. Oprava je v oddílu 1 pod tabulkou; kontrola se zasazeným `y` v oddílu 4 má podle výpisu stejnou stavbu a nejspíš stejnou vadu, ověřené to není.
+
 ## Krátce
 
 - **Že `m` na konci řádku stojí místo `r` nebo `l`, z vah nevyplývá.** Součet tvarů na `-r`, `-l`, `-m` je na konci řádku stejný jako uvnitř jen v celku a jen u běžných kmenů. Kmen po kmeni to neplatí: slov na `-ol` a `-or` je na konci řádku polovina až třetina, slov na `-al`, `-ar`, `-am` dvakrát tolik. Rovnost v A30 je souhra úbytku jedněch a přebytku druhých.
@@ -76,9 +78,22 @@ Jedním číslem: součet čtverců odchylek rodin od jejich váhy před koncem 
 | zamíchaný text se zasazenou záměnou (`r`, `l` → `m` u 37 až 54 % posledních slov) | 47 ± 11 | 23 ± 7 | 19 ± 7 | 15 ± 6 |
 | zamíchaný text se zasazenými jinými slovy (12 až 24 % posledních slov nahrazeno skutečným posledním slovem na `-m`) | 157 ± 33 | 48 ± 16 | 62 ± 24 | 43 ± 15 |
 
-- **Zasazená záměna** nechá číslo tam, kde je u zamíchaného textu. Tak má vypadat text, kde se mění jen znak.
-- **Rukopis** je od zasazené záměny 32,8 odchylky (ruka 1: 34,3, ruka 2: 3,7, ruka 3: 9,3).
-- **Od zasazených jiných slov** je rukopis u ruky 2 o −0,7 odchylky a u ruky 3 o +2,0. Ruce 2 a 3 tedy vypadají jako text, kde na konci řádku stojí jiná slova. Ruka 1 nesedí ani na jedno (14,1), protože u ní navíc mizí slova na `-ol` a `-or` (oddíl 5).
+- **Zasazená záměna** nechá číslo tam, kde je u zamíchaného textu. Není to ale výsledek, je to z konstrukce: míra sčítá u každého kmene tvary na `-r`, `-l` a `-m` dohromady a záměna `r` nebo `l` za `m` ten součet nezmění. Řádek „zasazená záměna“ je tentýž zamíchaný text spočítaný podruhé a jako kontrola nic neříká.
+- **Rukopis** je od zasazené záměny, tedy od zamíchaného textu, 32,8 odchylky (ruka 1: 34,3, ruka 2: 3,7, ruka 3: 9,3). Rodiny tedy váhu po kmenech nedrží. To ale není zvláštnost rodin s `m`; viz základní hladina níž.
+- **Od zasazených jiných slov** je rukopis u ruky 2 o −0,7 odchylky a u ruky 3 o +2,0. 5. 10. jsem z toho napsala, že ruce 2 a 3 vypadají jako text, kde na konci řádku stojí jiná slova. To neplatí: obě kontroly se sázejí do zamíchaného textu, který na konci řádku žádný jiný zvyk nemá, kdežto rukopis jich má hodně. U rukou 2 a 3 je nerovnost po kmenech (45 a 73) v mezích toho, co mají na konci řádku i rodiny bez `m`; mezi záměnou a jinými slovy tu čísla nerozhodují. Ruka 1 nesedí ani na jedno (od zasazených jiných slov 14,1 odchylky) a jako jediná má rodiny s `m` nad základní hladinou; mizí u ní navíc slova na `-ol` a `-or` (oddíl 5).
+
+**Základní hladina (přepočet recenze).** Stejná míra, stejné řádky, jiné rodiny; v závorce nerovnost na jeden kmen.
+
+| rodina | všechny ruce | ruka 1 | ruka 2 | ruka 3 |
+|---|---|---|---|---|
+| `-r`, `-l`, `-m` (jako výš) | 401 přes 39 kmenů (10,3) | 278 přes 20 (13,9) | 45 přes 15 (3,0) | 73 přes 15 (4,9) |
+| slova na `-y`, kmen bez `y` | 491 přes 55 (8,9) | 179 přes 20 (8,9) | 186 přes 27 (6,9) | 59 přes 17 (3,5) |
+| slova na `-y`, `-n`, `-s`, `-d` | 604 přes 76 (8,0) | 238 přes 27 (8,8) | 216 přes 35 (6,2) | 124 přes 29 (4,3) |
+| celá slova, která nekončí na `r`, `l`, `m` | 622 přes 85 (7,3) | 237 přes 30 (7,9) | 210 přes 37 (5,7) | 111 přes 29 (3,8) |
+
+- **Na konci řádku se váhy rodin hýbou u všech druhů slov zhruba stejně,** sedmkrát až desetkrát víc než v zamíchaném textu. Nerovnost 401 je obecná vlastnost konce řádku, ne zvláštnost rodin s `m`.
+- **U ruky 2 drží rodiny `-r`, `-l`, `-m` váhu líp než rodiny, které s `m` nemají nic společného** (3,0 proti 5,7 až 6,9 na kmen), u ruky 3 stejně (4,9 proti 3,5 až 4,3). Text se skutečnou záměnou a s běžnými zvyky konce řádku by u těchto rukou vyšel stejně.
+- **Jen u ruky 1 jsou rodiny s `m` nad ostatními** (13,9 proti 7,9 až 8,9), a to kvůli čtyřem kmenům na `a` (174 ze 278).
 
 ### Co z toho plyne
 
@@ -243,7 +258,7 @@ Stejný test jako u `m`, rodiny jsou slovo na `-l` nebo `-r` a totéž s `y`.
 | zamíchaný text se zasazeným `y` (14 až 30 % posledních slov na `-l`, `-r`) | 50 ± 10 | 22 ± 7 | 18 ± 8 | 18 ± 6 |
 | zamíchaný text se zasazenými jinými slovy | 83 ± 18 | 25 ± 7 | 52 ± 17 | 26 ± 10 |
 
-Vychází to stejně jako u `m`: rukopis je daleko od zasazeného přidání `y` (17,3 odchylky; ruka 2: 5,8, ruka 3: 2,8) a u rukou 2 a 3 blízko zasazeným jiným slovům (0,6 a 0,9). U ruky 2 přitom v celku přibude tvarů s `y` přesně tolik, kolik obyčejných ubude (282 proti 279). A30 tedy mezi `m` a `y` rozlišil jen podle toho, kterému z nich připsal týž úbytek slov na `-l` a `-r`; ten úbytek je jeden a patří hlavně slovům na `-ol` a `-or`.
+Vychází to stejně jako u `m`: rukopis je daleko od zasazeného přidání `y` (17,3 odchylky; ruka 2: 5,8, ruka 3: 2,8) a u rukou 2 a 3 blízko zasazeným jiným slovům (0,6 a 0,9). Platí pro to stejná výhrada jako u `m` (upozornění nahoře a oddíl 1): kontrola má stejnou stavbu, rodina sčítá tvar s `y` i bez něj, takže zasazené `y` číslem nejspíš nehýbe z konstrukce, a obě kontroly se sázejí do textu bez jiných zvyků konce řádku. Recenze to u `y` neověřovala. Z blízkosti „jiným slovům“ tedy u rukou 2 a 3 neplyne nic. U ruky 2 přitom v celku přibude tvarů s `y` přesně tolik, kolik obyčejných ubude (282 proti 279). A30 tedy mezi `m` a `y` rozlišil jen podle toho, kterému z nich připsal týž úbytek slov na `-l` a `-r`; ten úbytek je jeden a patří hlavně slovům na `-ol` a `-or`.
 
 ### Co to tedy je
 
