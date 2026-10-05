@@ -1,0 +1,535 @@
+SEAM IN LANGUAGES: the six languages with a seam in the range of B against the manuscript
+
+TEXTS: range of B as written: seam 0.221..0.277, spread of word length 1.447..1.709, word length 4.166..4.869
+  seam = metrics.seam_bits on the words in lines as long as those of B; shuffled = the same with the words of the text shuffled; boundaries by kind, read from the file
+  of first = the seam as a share of the entropy of the first glyph of a word (a script with more signs has more bits to tell)
+  text                                            words  types glyphs    seam  stored shuffled  of first  length  spread   boundaries
+  amharic_bible_nt                                20000   6768    207   0.255   0.255    0.006      4.8%    3.90    1.51   space 15930, stop 2993, mark 1067, line 9
+  geez_bible_psalms                               19882   7528    185   0.258   0.258   -0.003      5.2%    4.13    1.35   space 14912, stop 4968, line 1
+  geez_bible_genesis                              18747   6154    187   0.315     nan    0.004      6.5%    3.80    1.20   space 17243, stop 1503
+  geez_bible_exodus                               14905   5701    189   0.332     nan   -0.001      6.8%    3.93    1.29   space 13610, stop 1293, mark 1
+  maltese_leipzig_news_2020                       20000   4814     27   0.229   0.229    0.001      5.3%    4.83    2.71   space 14856, clitic 3296, stop 957, mark 886, line 4
+  maltese_leipzig_wikipedia_2021                  20000   5968     28   0.209     nan   -0.000      4.8%    4.88    2.79   space 13851, clitic 3427, mark 1705, stop 986, line 30
+  sardinian_carta_de_logu_1392                    20000   2832     26   0.245   0.245   -0.000      6.3%    4.69    2.63   space 15200, mark 3359, line 668, stop 582, clitic 190
+  tagalog_bible_nt_1905                           20000   2436     25   0.232   0.232    0.001      6.5%    4.64    2.89   space 16202, mark 1684, stop 1274, clitic 839
+  welsh_mabinogion_red_book                       20000   2959     24   0.267   0.267    0.001      6.8%    3.58    2.37   space 16164, stop 2295, line 1540
+  welsh_mabinogion_edwards_modern_spelling        20000   3127     23   0.192     nan    0.001      4.8%    3.77    2.47   space 14571, mark 2092, stop 1363, line 1252, clitic 721
+  welsh_brut_y_tywysogion_red_book                20000   3111     25   0.274     nan    0.001      7.0%    4.02    2.76   space 16430, stop 1849, line 1720
+  manuscript B                                    23084   3729     25   0.244                       8.0%    4.50    1.58   space 20606, line 1990, paragraph 487
+  manuscript A                                    11231   2578     25   0.137                       4.4%    4.01    1.52   space 9674, line 1323, paragraph 233
+  manuscript hand 1                               10481   2383     25   0.139                       4.5%    3.98    1.51   space 9004, line 1250, paragraph 226
+  manuscript hand 2                               10806   1896     24   0.259                       8.5%    4.36    1.53   space 9578, line 1059, paragraph 168
+  manuscript hand 3                               11703   2645     24   0.239                       7.9%    4.60    1.60   space 10517, line 892, paragraph 293
+
+
+MEASURES (question 1): the 36 measures, the six as they are against the manuscript as written
+  flags after a value: b = the text inside the range of B, B = language B inside the range of the text (the text and its halves), a and A the same for language A; † = a measure made for the glyphs of the manuscript
+  measure                                   B          range of B        A           amharic              geez           maltese         sardinian           tagalog             welsh
+  bits per glyph                        1.887        1.793..2.056    2.158        3.931 ....        3.899 ....        3.522 ....        3.085 ....        2.802 ....        3.214 ....
+  positional rigidity                  0.8035        0.76..0.8437   0.7728       0.6437 ....       0.6812 ....       0.6208 ....       0.6275 ....       0.6229 ....       0.6016 ....
+  word length spread                    1.539        1.457..1.703    1.479        1.511 bBaA        1.369 ..a.        2.694 ....        2.602 ....        2.891 ....        2.338 ....
+  hapax share                          0.6582      0.6253..0.6953   0.6831       0.7199 ..a.       0.7292 ....       0.6551 bBaA       0.5712 ....       0.5532 ....       0.5737 ....
+  type/token (9000 words)              0.1924       0.1396..0.298   0.2412       0.4462 ....       0.4686 ....       0.3192 ..a.       0.1723 bB..       0.1691 b...       0.1937 bBa.
+  word boundary coupling               0.2389      0.2139..0.2889   0.1392       0.7225 ....       0.7519 ....       0.2787 b...       0.2781 b...       0.2739 b...       0.3353 ....
+  ending agreement (neighbours) †        1.04        0.983..1.102    1.138       0.9343 .B.A        1.132 .BaA       0.9475 ....        1.509 ....        1.017 bBa.       0.9771 .B..
+  coupling inside line (mbit)           246.6        227.4..275.4    138.1        255.1 bB.A        263.1 bB..        229.2 bB..        244.8 bB..        233.5 bB..        266.3 bB..
+  coupling across line (mbit)           4.892        -3.976..18.1    2.214        126.6 .B.A        109.5 ....        194.2 ....        212.4 ....        195.1 ....        235.2 ....
+  last glyph / word as predictor        1.378        0.964..1.828    1.284        1.268 bBaA        1.495 bBaA       0.6127 ....       0.5854 ....       0.5304 ....       0.4297 ....
+  Zipf top-20 length ratio             0.9451      0.8457..0.9948   0.6988       0.6673 ..aA       0.8483 b...       0.5489 ....       0.5761 ...A        0.829 ..a.       0.7536 ..aA
+  word entropy (bits)                   8.913        8.173..9.511    9.108        11.23 ....        11.35 ....        9.947 ...A        8.639 bBa.        7.944 ..a.        8.401 b.a.
+  top-10 word coverage                 0.2341      0.1661..0.2681   0.2027      0.09217 ....       0.1261 ..a.       0.2086 b.aA       0.2717 ..a.       0.3837 ....       0.3523 ....
+  k-stems: qok after -y †              0.5886      0.5355..0.6342   0.3313            0 ....            0 ....            0 ....            0 ....            0 ....            0 ....
+  k-stems: ok after -n †               0.7428      0.6359..0.8615   0.5736            0 ....            0 ....            0 ....            0 ....            0 ....            0 ....
+  ch-stems with a prefix †            0.01011   0.008542..0.01187  0.01533            1 ....            1 ....            1 ....            1 ....            1 ....            1 ....
+  repeated bigrams vs shuffled          1.242         1.023..1.68    1.311        10.07 ....        4.841 ....        2.234 ....        1.953 ....        1.524 b.a.        1.572 b...
+  word-bigram gain (bits)            0.004545 -0.000967..0.007301 0.002603       0.2988 .B.A       0.1393 .B.A       0.1874 ....       0.4447 ....       0.4323 ....       0.1947 ....
+  ABA vs last-glyph chain               2.467        1.677..2.862    1.862        2.337 bB.A       0.9574 ..a.       0.7914 ....       0.8486 ....       0.5051 ....        0.966 ..a.
+  frequent words in bursts              1.543        1.074..1.887    1.425        1.197 b...        1.711 bB.A        1.144 b..A        1.239 b...        1.193 b..A        1.191 b...
+  ending climate (mbit) †               168.7         76.1..223.7      162            0 ....            0 ....        9.849 ....        10.12 ....        9.192 ....        15.37 ....
+  core gain (bits) †                 0.002652   8.8e-05..0.0039340.0004868       0.7515 .B.A       0.4524 ....       0.3945 ....       0.8057 ....       0.7927 ....       0.3973 ....
+  ending -> next core (bits) †        0.08158    0.07022..0.08726  0.02993            0 ....            0 ....       0.2573 ....      0.09959 .B..       0.1198 .B..       0.2676 ....
+  four commonest cores †                0.535      0.3831..0.6699   0.4535       0.0533 ....      0.07791 ....       0.1459 ....       0.2175 ....        0.261 ....       0.3358 ..a.
+  different words in 9000                1732          1257..2682     2171         4016 ....         4217 ....         2873 ..a.         1551 b.a.         1522 bBa.         1743 bBa.
+  of them once                         0.6582      0.6253..0.6953   0.6831       0.7199 ..a.       0.7292 ....       0.6551 bBaA       0.5712 ....       0.5532 ....       0.5737 ....
+  words written once                   0.1054      0.0519..0.2124   0.1548       0.2082 bBaA       0.2577 ....       0.1492 bBaA       0.0844 bB..      0.06505 bB..       0.0813 bB..
+  once: line start / inside             2.427        2.095..2.599    1.832       0.9574 ....        1.024 ....        1.065 ....       0.9542 ....        1.048 ....       0.9462 ....
+  word length                           4.497        4.167..4.869    4.007        3.896 ..aA        4.126 ..aA        4.828 b...        4.687 bB..        4.644 bB..        3.583 ..a.
+  word length spread (all words)        1.575         1.446..1.71    1.517        1.506 bBaA        1.353 ..a.        2.706 ....         2.63 ....        2.887 ....        2.365 ....
+  outside the pattern †                0.2813       0.2096..0.362   0.2297            1 ....            1 ....       0.8196 ....       0.7106 ....       0.8366 ....       0.6384 ....
+  seam (bits)                          0.2445      0.2205..0.2769   0.1372        0.255 bB.A       0.2584 bB..       0.2293 bB..       0.2447 bB..       0.2319 bB..       0.2666 bB..
+  front ~ back piece (bits) †          0.3255       0.1571..0.482   0.3447            0 ....            0 ....       0.2527 b...       0.3174 bBa.       0.2581 b...       0.2304 b...
+  own repeated words                  0.01562    -0.0259..0.09866  0.04839       0.6982 ...A       0.4045 .B.A       0.2928 .B.A       0.3964 .B.A       0.4775 ....       0.2117 .B.A
+  words bound to a paragraph              1.1         1.03..1.179    1.167        1.783 ....        1.645 ....        1.474 ...A        1.436 ....        1.687 .B.A        1.561 ....
+  sheet -> back piece (bits) †         0.1234     0.03936..0.1654   0.1256            0 ....            0 ....      0.02265 ..a.      0.04913 b.a.      0.03966 b.a.         0.04 b.a.
+
+  counts of measures inside, of 36 (in brackets without the 11 measures made for the glyphs, of 25)
+  scale, pieces of the manuscript against a range made from another piece: odd pages of B against the range of the even pages 35; even pages of B against the range of the odd pages 35; odd pages of B against the range of B 36; B2 against the range of B1 23; B1 against the range of B2 26; A against the range of B 24; hand 1 against the range of B 24
+  text                                        form      in B   B in it      in A   A in it  both ways with B
+  amharic_bible_nt                         natural     8 (8)    11 (9)     8 (8)   14 (12)                19
+  amharic_bible_nt                           glued     5 (5)     9 (7)     3 (3)     7 (6)                14
+  geez_bible_psalms                        natural     5 (5)     7 (6)     7 (6)     6 (5)                12
+  geez_bible_psalms                          glued     4 (4)     6 (5)     3 (2)     3 (2)                10
+  maltese_leipzig_news_2020                natural    10 (9)     6 (6)     7 (6)     8 (8)                16
+  maltese_leipzig_news_2020                  glued     3 (2)     5 (3)     2 (1)     3 (2)                 8
+  maltese_leipzig_news_2020                    cut     2 (1)     5 (3)     4 (3)     2 (1)                 7
+  sardinian_carta_de_logu_1392             natural    11 (9)     9 (7)     5 (3)     2 (2)                20
+  sardinian_carta_de_logu_1392               glued    11 (8)     6 (5)     8 (7)     7 (6)                17
+  sardinian_carta_de_logu_1392                 cut     5 (5)     6 (5)     5 (4)     5 (4)                11
+  tagalog_bible_nt_1905                    natural    12 (9)     8 (6)     6 (4)     2 (2)                20
+  tagalog_bible_nt_1905                      glued   11 (10)     8 (7)     9 (8)     8 (7)                19
+  tagalog_bible_nt_1905                        cut     5 (5)     4 (3)     9 (8)     7 (6)                 9
+  welsh_mabinogion_red_book                natural    10 (8)     7 (6)     8 (6)     2 (2)                17
+  welsh_mabinogion_red_book                  glued     5 (4)     6 (6)     7 (6)     8 (8)                11
+  welsh_mabinogion_red_book                    cut     4 (3)     5 (4)     4 (3)     4 (4)                 9
+
+  the other works of the six languages, as they are
+  geez_bible_genesis                       natural     5 (5)     6 (6)     6 (6)     5 (5)                11
+  geez_bible_exodus                        natural     4 (4)     9 (8)     8 (7)     9 (8)                13
+  maltese_leipzig_wikipedia_2021           natural     6 (4)     4 (2)     7 (5)     6 (4)                10
+  welsh_mabinogion_edwards_modern_s        natural     8 (6)     6 (5)     7 (6)     5 (4)                14
+  welsh_brut_y_tywysogion_red_book         natural    10 (8)     7 (6)     9 (7)     4 (4)                17
+
+  all 83 stored texts by the measures inside the range of B (as they are): enhg_rationale_divinorum_off 13; tagalog_bible_nt_1905 12 (seam); francoitalian_prise_de_pampe 11; judeocastilian_biblia_hebrea 11; ligurianapoc_anonimo_genoves 11; mdu_bartholomaeus_proprietey 11; occitan_matfre_ermengau_brev 11; oldenglish_gospels_aelfric 11; sardinian_carta_de_logu_1392 11 (seam); sicilian_simone_da_lentini_c 11
+  the six among them: tagalog_bible_nt_1905 12 (place 2); sardinian_carta_de_logu_1392 11 (place 9); maltese_leipzig_news_2020 10 (place 13); welsh_mabinogion_red_book 10 (place 16); amharic_bible_nt 8 (place 32); geez_bible_psalms 5 (place 61)
+  texts without a seam in the range: 77, measures inside: median 7, highest 13; the six: 5, 8, 10, 10, 11, 12
+  the nearest without a seam, both directions:
+    enhg_rationale_divinorum_officiorum           in B 13 (10), B in it 8 (6), both ways 21; seam 0.061
+    francoitalian_prise_de_pampelune              in B 11 (8), B in it 8 (6), both ways 19; seam 0.072
+    judeocastilian_biblia_hebrea_romanceada_isai  in B 11 (9), B in it 9 (9), both ways 20; seam 0.068
+  the nearest of the six, both ways with B: sardinian 20; the nearest without a seam 21
+
+  inside the range of B in all six: coupling inside line (mbit), frequent words in bursts, seam (bits)
+  inside the range of B in none of the six: bits per glyph, positional rigidity, coupling across line (mbit), k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, once: line start / inside, outside the pattern, own repeated words, words bound to a paragraph
+  amharic: inside the range of B: word length spread, coupling inside line (mbit), last glyph / word as predictor, ABA vs last-glyph chain, frequent words in bursts, words written once, word length spread (all words), seam (bits)
+  geez: inside the range of B: coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, frequent words in bursts, seam (bits)
+  maltese: inside the range of B: hapax share, word boundary coupling, coupling inside line (mbit), top-10 word coverage, frequent words in bursts, of them once, words written once, word length, seam (bits), front ~ back piece (bits)
+  sardinian: inside the range of B: type/token (9000 words), word boundary coupling, coupling inside line (mbit), word entropy (bits), frequent words in bursts, different words in 9000, words written once, word length, seam (bits), front ~ back piece (bits), sheet -> back piece (bits)
+  tagalog: inside the range of B: type/token (9000 words), word boundary coupling, ending agreement (neighbours), coupling inside line (mbit), repeated bigrams vs shuffled, frequent words in bursts, different words in 9000, words written once, word length, seam (bits), front ~ back piece (bits), sheet -> back piece (bits)
+  welsh: inside the range of B: type/token (9000 words), coupling inside line (mbit), word entropy (bits), repeated bigrams vs shuffled, frequent words in bursts, different words in 9000, words written once, seam (bits), front ~ back piece (bits), sheet -> back piece (bits)
+
+
+CARRIERS (question 2): which pairs last glyph -> first glyph carry the seam
+  share = the part of the raw information of the text that the pair holds (the raw information of a script with many signs is half chance: the column 'raw' against 'seam'); n = how many times, exp. = how many by chance; types = different pairs of words
+
+  manuscript B: 20606 boundaries inside lines, raw 0.255 bits, seam 0.245
+    the 8 pairs with the most information hold 135% of the raw information; the pairs with the same glyph on both sides 2.3% of boundaries (by chance 3.3%)
+    -y q-   45%  n 2999  exp.  1746  types 1760  the commonest pair of words   2%:  chedy qokain 73, chey qokain 42, chedy qokedy 41, chedy qokeedy 35
+    -r a-   25%  n  738  exp.   214  types  405  the commonest pair of words   9%:  or ain 64, ar ain 36, r ain 31, okar ar 15
+    -n ch-   19%  n 1483  exp.   920  types  847  the commonest pair of words   3%:  qokain chedy 48, qokain chckhy 36, okain chedy 29, dain chey 28
+    -n o-   11%  n 1214  exp.   864  types  738  the commonest pair of words   2%:  okain okain 27, qokain okain 26, ain okain 25, qokain ol 23
+    -s a-   10%  n  208  exp.    34  types  121  the commonest pair of words  20%:  s ain 41, s ar 9, ches ain 9, chos ain 4
+    -l k-    9%  n  373  exp.   149  types  261  the commonest pair of words   4%:  ol kain 15, l keedy 8, ol keedy 7, ol kedy 7
+    -l ch-    8%  n 1001  exp.   755  types  598  the commonest pair of words   5%:  ol chedy 46, qokal chedy 36, qol chedy 25, ol cheey 20
+    -y l-    7%  n  784  exp.   572  types  630  the commonest pair of words   1%:  chedy lchedy 9, okeey l 8, qokeedy lchedy 6, chey lchedy 6
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.246); the 10 commonest: chedy qokain ain okain chey dain ol qokeedy qokedy qokeey
+      the 10 commonest words                                                                     boundaries left  61%  seam among them  0.207  among the taken out  0.328  carried  49%
+      the 50 commonest words                                                                     boundaries left  27%  seam among them  0.169  among the taken out  0.281  carried  81%
+      the 200 commonest words                                                                    boundaries left   9%  seam among them  0.160  among the taken out  0.257  carried  94%
+
+  manuscript A: 9674 boundaries inside lines, raw 0.158 bits, seam 0.138
+    the 8 pairs with the most information hold 117% of the raw information; the pairs with the same glyph on both sides 2.1% of boundaries (by chance 3.5%)
+    -y k-   23%  n  372  exp.   194  types  307  the commonest pair of words   2%:  y kain 7, chy kchy 7, chey keey 5, kchy kchy 4
+    -y q-   19%  n  446  exp.   284  types  408  the commonest pair of words   2%:  qokchy qokchy 7, cheey qokeol 4, cheey qokey 3, okeey qokeey 3
+    -r ch-   18%  n  694  exp.   531  types  535  the commonest pair of words   2%:  chor chol 13, chor chor 12, chor chy 6, cheor chey 6
+    -l d-   13%  n  406  exp.   286  types  264  the commonest pair of words  12%:  chol dain 49, qokol dain 11, okol dain 9, ckhol dain 8
+    -o r-   13%  n   57  exp.     5  types   46  the commonest pair of words   7%:  cho r 4, cheo r 3, o r 3, do r 2
+    -o k-   11%  n  111  exp.    38  types   92  the commonest pair of words   4%:  o kchy 4, o kcho 3, cho kchy 3, cho kchol 3
+    -o l-   10%  n   46  exp.     5  types   36  the commonest pair of words  17%:  o l 8, cho l 3, ckho l 2, dcho lkody 1
+    -s a-   10%  n   66  exp.    14  types   29  the commonest pair of words  36%:  s ain 24, s ar 6, s al 5, s am 2
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.138); the 10 commonest: dain chol chor s chy cho chey dy ckhy ol
+      the 10 commonest words                                                                     boundaries left  63%  seam among them  0.149  among the taken out  0.138  carried  32%
+      the 50 commonest words                                                                     boundaries left  31%  seam among them  0.110  among the taken out  0.155  carried  75%
+      the 200 commonest words                                                                    boundaries left  12%  seam among them  0.086  among the taken out  0.143  carried  93%
+
+  amharic_bible_nt: 19999 boundaries, raw 0.563 bits, seam 0.257
+    the 8 pairs with the most information hold 13% of the raw information; the pairs with the same glyph on both sides 0.6% of boundaries (by chance 0.8%)
+    -ቀ መ-    4%  n  121  exp.     7  types   18  the commonest pair of words  26%:  ደቀ መዛሙርቱም 32, ደቀ መዛሙርቱ 25, ለደቀ መዛሙርቱ 12, ደቀ መዛሙርቱን 11
+    -ታ ሆ-    2%  n   36  exp.     1  types    3  the commonest pair of words  94%:  ጌታ ሆይ 34, የተፈታ ሆኖ 1, ውካታ ሆነ 1
+    -ር ግ-    1%  n   68  exp.    12  types    3  the commonest pair of words  96%:  ነገር ግን 65, ለቄሣር ግብር 2, እግዚአብሔር ግን 1
+    -ሱ ግ-    1%  n   44  exp.     4  types    3  the commonest pair of words  75%:  እርሱ ግን 33, እነርሱ ግን 10, ለእነርሱ ግን 1
+    -ን ጊ-    1%  n   79  exp.    22  types    6  the commonest pair of words  65%:  በዚያን ጊዜ 51, ያን ጊዜ 12, በዚያን ጊዜም 12, ያን ጊዜም 2
+    -ለ ም-    1%  n   42  exp.     4  types    6  the commonest pair of words  79%:  ስለ ምን 33, ስለ ምንድር 4, ያለ ምሳሌ 2, አለ ምን 1
+    -ት እ-    1%  n  223  exp.   158  types  137  the commonest pair of words  18%:  እውነት እላችኋለሁ 40, አሉት እርሱም 17, አሉት እርሱ 8, እውነት እልሃለሁ 3
+    -ተ ሰ-    1%  n   38  exp.     5  types   11  the commonest pair of words  55%:  መንግሥተ ሰማያት 21, በመንግሥተ ሰማያት 6, አንተ ሰይጣን 3, ቤተ ሰዎቹ 1
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.257); the 10 commonest: ወደ ግን ሁሉ ጊዜ አላቸው ነው ስለ እርሱ ኢየሱስም እንደ
+      the 10 commonest words                                                                     boundaries left  82%  seam among them  0.233  among the taken out  0.529  carried  25%
+      the 50 commonest words                                                                     boundaries left  60%  seam among them  0.172  among the taken out  0.484  carried  60%
+      the 200 commonest words                                                                    boundaries left  39%  seam among them  0.145  among the taken out  0.375  carried  78%
+
+  geez_bible_psalms: 19881 boundaries, raw 0.573 bits, seam 0.261
+    the 8 pairs with the most information hold 16% of the raw information; the pairs with the same glyph on both sides 1.3% of boundaries (by chance 1.3%)
+    -የ ወ-    3%  n  399  exp.   212  types  362  the commonest pair of words   1%:  ሰማየ ወምድረ 5, አምላኪየ ወመድኀኒየ 4, ኀይልየ ወጸወንየ 3, ላዕሌየ ወተሣሀለኒ 3
+    -ለ ይ-    3%  n  138  exp.    25  types   82  the commonest pair of words   7%:  እለ ይነብሩ 9, እለ ይፈርህዎ 7, ለእለ ይፈርህዎ 7, እለ ይፈቅዱ 7
+    -ሙ ለ-    3%  n  231  exp.    86  types  218  the commonest pair of words   1%:  ወይኴንኖሙ ለአሕዛብ 3, ወንግርዎሙ ለአሕዛብ 3, ገዐሮሙ ለሙቁሓን 3, ይኴንኖሙ ለአሕዛብ 2
+    -ዎ ለ-    2%  n   89  exp.    14  types   59  the commonest pair of words  16%:  ሰብሕዎ ለእግዚአብሔር 14, ባርክዎ ለእግዚአብሔር 8, ጸዋዕክዎ ለእግዚአብሔር 4, ትፈርህዎ ለእግዚአብሔር 4
+    -ዋ ለ-    1%  n   49  exp.     5  types   42  the commonest pair of words  10%:  ይወርስዋ ለምድር 5, ሜጥዋ ለዐመፃ 2, የኀሥዋ ለነፍስየ 2, ኀሠሥዋ ለነፍስየ 2
+    -መ ኢ-    1%  n   65  exp.    13  types   60  the commonest pair of words   5%:  ከመ ኢታንቀልቅል 3, እስመ ኢዐቀቡ 2, ከመ ኢይበሉነ 2, እስመ ኢይገድፎሙ 2
+    -ከ እ-    1%  n  272  exp.   192  types  205  the commonest pair of words   4%:  ለከ እግዚኦ 12, ኀቤከ እግዚኦ 8, ገጸከ እምኔየ 5, አምላከ እስራኤል 5
+    -ኒ እ-    1%  n  197  exp.   124  types  157  the commonest pair of words   5%:  ስምዐኒ እግዚኦ 9, ተሣሀለኒ እግዚኦ 6, አድኅነኒ እግዚኦ 6, ሰምዐኒ እግዚአብሔር 5
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.262); the 10 commonest: እግዚአብሔር እስመ ከመ እግዚኦ ውስተ ለእግዚአብሔር እለ ለዓለም ውእቱ ምድር
+      the 10 commonest words                                                                     boundaries left  75%  seam among them  0.252  among the taken out  0.547  carried  28%
+      the 50 commonest words                                                                     boundaries left  59%  seam among them  0.213  among the taken out  0.463  carried  52%
+      the 200 commonest words                                                                    boundaries left  42%  seam among them  0.182  among the taken out  0.389  carried  71%
+
+  geez_bible_genesis: 18746 boundaries, raw 0.671 bits, seam 0.315
+    the 8 pairs with the most information hold 11% of the raw information; the pairs with the same glyph on both sides 1.3% of boundaries (by chance 1.2%)
+    -ረ ግ-    2%  n   48  exp.     3  types    8  the commonest pair of words  38%:  ብሔረ ግብጽ 18, ምድረ ግብጽ 15, በብሔረ ግብጽ 5, ዘብሔረ ግብጽ 3
+    -ዶ ለ-    1%  n   51  exp.     4  types   46  the commonest pair of words   4%:  ወለዶ ለመላልኤል 2, ወለዶ ለማቱሰላ 2, ወለዶ ለለሜክ 2, ወለዶ ለሳላ 2
+    -መ ኢ-    1%  n   59  exp.     7  types   48  the commonest pair of words   7%:  ከመ ኢንሙት 4, ለእመ ኢያምጻእክምዎ 3, ለእመ ኢያግባእክዎ 3, ከመ ኢይንሣእ 2
+    -ዎ ለ-    1%  n   74  exp.    14  types   72  the commonest pair of words   3%:  ኢያምጻእክምዎ ለእኁክሙ 2, ወይቤልዎ ለፈርዖን 2, ወፈነዎ ለቋዕ 1, ገበርክዎ ለሰብእ 1
+    -ን ወ-    1%  n  259  exp.   165  types  245  the commonest pair of words   2%:  ለፈርዖን ወይቤሎ 4, ስምዖን ወሌዊ 3, ቀጢናን ወዕቡራን 3, ለቃይናን ወዓመተ 2
+    -ሁ ወ-    1%  n  224  exp.   135  types  209  the commonest pair of words   1%:  መራዕይሁ ወፋኮል 3, ለአቡሁ ወይቤሎ 3, አቡሁ ወይቤሎ 3, ምስሌሁ ወአመ 2
+    -የ ወ-    1%  n  257  exp.   172  types  232  the commonest pair of words   3%:  ማእከሌየ ወማእከሌከ 8, በህየ ወይቤሎ 5, ሠናየ ወእኩየ 4, ማእከሌየ ወማእከሌክሙ 4
+    -ም ወ-    1%  n  201  exp.   121  types  167  the commonest pair of words   2%:  ሴም ወካም 4, ወካም ወያፌት 4, ለአብራም ወይቤሎ 4, ሶዶም ወጎሞር 4
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.316); the 10 commonest: ውስተ እግዚአብሔር ከመ ወይቤሎ እስመ ውእቱ እንተ ምድር ኀበ ያዕቆብ
+      the 10 commonest words                                                                     boundaries left  81%  seam among them  0.317  among the taken out  0.466  carried  19%
+      the 50 commonest words                                                                     boundaries left  60%  seam among them  0.299  among the taken out  0.394  carried  43%
+      the 200 commonest words                                                                    boundaries left  36%  seam among them  0.258  among the taken out  0.390  carried  71%
+
+  geez_bible_exodus: 14904 boundaries, raw 0.731 bits, seam 0.336
+    the 8 pairs with the most information hold 14% of the raw information; the pairs with the same glyph on both sides 1.4% of boundaries (by chance 1.3%)
+    -ረ ግ-    3%  n   87  exp.     7  types   10  the commonest pair of words  32%:  እምድረ ግብጽ 28, ምድረ ግብጽ 25, በምድረ ግብጽ 12, ብሔረ ግብጽ 11
+    -ቀ እ-    2%  n  104  exp.    20  types   15  the commonest pair of words  49%:  ለደቂቀ እስራኤል 51, ደቂቀ እስራኤል 34, ወመንፈቀ እመት 5, ደቂቀ እስራኤልሰ 2
+    -መ ይ-    2%  n   92  exp.    20  types   68  the commonest pair of words   7%:  ከመ ይፀመዱኒ 6, ከመ ይሡዑ 5, በከመ ይቤ 4, ከመ ይግበሩ 3
+    -ን ወ-    2%  n  252  exp.   149  types  210  the commonest pair of words   2%:  አሮን ወደቂቁ 6, ለፈርዖን ወአበየ 5, ወለአሮን ወይቤሎሙ 5, ዘየማን ወውስተ 4
+    -ሙ ለ-    2%  n  141  exp.    59  types  121  the commonest pair of words   3%:  ማኅበሮሙ ለደቂቀ 4, በሎሙ ለደቂቀ 3, አስማቲሆሙ ለደቂቀ 2, ገዓሮሙ ለደቂቀ 2
+    -መ አ-    1%  n   98  exp.    35  types   55  the commonest pair of words  19%:  በከመ አዘዞ 19, ከመ አነ 11, በከመ አዘዞሙ 6, ወእመ አበይከ 4
+    -ት ወ-    1%  n  229  exp.   151  types  207  the commonest pair of words   3%:  ወሜላት ወነት 7, እመት ወመንፈቀ 3, ያክንት ወሜላት 3, ዘብርት ወአግብር 3
+    -ተ ም-    1%  n   67  exp.    19  types   35  the commonest pair of words  27%:  ውስተ ምድር 18, ውስተ ምድረ 6, አራዊተ ምድር 4, ውስተ ምሥዋዕ 4
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.338); the 10 commonest: እግዚአብሔር ውስተ ከመ ሙሴ እስራኤል ግብጽ ለሙሴ ወይቤሎ ኵሉ እስመ
+      the 10 commonest words                                                                     boundaries left  80%  seam among them  0.278  among the taken out  0.754  carried  35%
+      the 50 commonest words                                                                     boundaries left  59%  seam among them  0.226  among the taken out  0.593  carried  60%
+      the 200 commonest words                                                                    boundaries left  39%  seam among them  0.196  among the taken out  0.497  carried  77%
+
+  maltese_leipzig_news_2020: 19999 boundaries, raw 0.252 bits, seam 0.228
+    the 8 pairs with the most information hold 61% of the raw information; the pairs with the same glyph on both sides 8.3% of boundaries (by chance 5.7%)
+    -l p-   12%  n  377  exp.   122  types  215  the commonest pair of words   5%:  tal partit 17, l partit 11, mill pulizija 7, tal pandemija 7
+    -t t-   11%  n  394  exp.   144  types  295  the commonest pair of words   3%:  it total 11, magistrat tal 7, it tnejn 6, fit tieni 6
+    -s s-   10%  n  184  exp.    30  types  128  the commonest pair of words   7%:  tas saħħa 13, is sena 9, is sitwazzjoni 5, għas saħħa 4
+    -r r-    7%  n  121  exp.    17  types  104  the commonest pair of words   3%:  ir rebħa 4, għar rebħ 3, ir rapport 2, ir rizorsi 2
+    -n i-    6%  n  250  exp.   111  types  127  the commonest pair of words  13%:  dan il 32, din il 19, dawn il 15, din is 13
+    -d d-    6%  n  136  exp.    33  types  105  the commonest pair of words   4%:  fid dar 5, id dinja 5, mid dar 4, id dar 4
+    -l k-    5%  n  308  exp.   171  types  211  the commonest pair of words   3%:  il kazi 8, bil kaz 7, il kaz 6, il kuntratt 4
+    -d j-    5%  n  136  exp.    36  types  112  the commonest pair of words   5%:  qed jigi 7, qed jagħti 4, qed jgħid 2, qed jieħdu 2
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.226); the 10 commonest: li l u ta il tal b ma qed minn
+      the 10 commonest words                                                                     boundaries left  60%  seam among them  0.224  among the taken out  0.422  carried  41%
+      the 50 commonest words                                                                     boundaries left  37%  seam among them  0.227  among the taken out  0.322  carried  63%
+      the 200 commonest words                                                                    boundaries left  18%  seam among them  0.172  among the taken out  0.274  carried  86%
+      the article alone: l, il and its assimilated forms (chosen from knowledge of Maltese)      boundaries left  87%  seam among them  0.165  among the taken out  1.084  carried  37%
+    boundaries with a hyphen or an apostrophe: 3296 (16%); seam there 1.349, among the other boundaries 0.108 (carried 60%); the same glyph on both sides 24.8%, at the other boundaries 5.0%
+      words before: l 683, tal 384, il 366, b 227, f 168, fil 141, mill 117, fl 100, għall 77, it 61, bil 54, is 49; words after: hekk 65, aħħar 44, ewwel 43, gvern 39, partit 35, pulizija 25, mod 24, istess 23
+      the same glyph on both sides, examples: tas-saħħa 13, bħal-lum 12, it-total 11, is-sena 9, iz-zmien 8, it-tnejn 6, fit-tieni 6, in-numru 6
+
+  maltese_leipzig_wikipedia_2021: 19999 boundaries, raw 0.233 bits, seam 0.207
+    the 8 pairs with the most information hold 69% of the raw information; the pairs with the same glyph on both sides 8.2% of boundaries (by chance 5.6%)
+    -t t-   13%  n  429  exp.   167  types  333  the commonest pair of words   2%:  fit tieni 10, mat tim 9, fit ta 9, t tieni 6
+    -s s-   11%  n  187  exp.    28  types  145  the commonest pair of words   4%:  bis saħħa 7, is sistema 4, is sena 4, fis snin 4
+    -z z-    8%  n   68  exp.     1  types   33  the commonest pair of words  40%:  iz zmien 27, fiz zewg 3, iz zona 3, z zona 2
+    -d d-    8%  n  132  exp.    18  types  105  the commonest pair of words   9%:  fid dinja 12, tad dinja 8, tad deheb 3, d dinja 2
+    -r r-    8%  n  130  exp.    17  types  109  the commonest pair of words   3%:  tar regjun 4, ir re 4, r re 3, ir raba 3
+    -l p-    7%  n  281  exp.   120  types  225  the commonest pair of words   2%:  il post 5, tal partit 5, il partit 4, il pajjiz 4
+    -l k-    7%  n  380  exp.   209  types  289  the commonest pair of words   2%:  l karriera 7, il klabb 6, il knisja 5, tal klabb 5
+    -l i-    6%  n  428  exp.   265  types  276  the commonest pair of words   3%:  l istess 12, l iktar 10, l ilma 7, fl istess 7
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.208); the 10 commonest: l u ta tal li il minn fl b f
+      the 10 commonest words                                                                     boundaries left  60%  seam among them  0.208  among the taken out  0.384  carried  40%
+      the 50 commonest words                                                                     boundaries left  37%  seam among them  0.221  among the taken out  0.280  carried  61%
+      the 200 commonest words                                                                    boundaries left  20%  seam among them  0.108  among the taken out  0.268  carried  90%
+      the article alone: l, il and its assimilated forms (chosen from knowledge of Maltese)      boundaries left  85%  seam among them  0.134  among the taken out  0.988  carried  45%
+    boundaries with a hyphen or an apostrophe: 3427 (17%); seam there 1.398, among the other boundaries 0.074 (carried 70%); the same glyph on both sides 26.9%, at the other boundaries 4.4%
+      words before: l 665, tal 445, il 383, b 182, f 158, fil 140, fl 119, mill 116, għall 90, it 62, bil 57, t 53; words after: ewwel 61, hekk 40, belt 32, zmien 30, mod 29, istess 28, tim 25, dinja 25
+      the same glyph on both sides, examples: iz-zmien 27, fid-dinja 12, fit-tieni 10, mat-tim 9, tad-dinja 8, bis-saħħa 7, tal-ligi 5, ix-xemx 5
+
+  sardinian_carta_de_logu_1392: 19999 boundaries, raw 0.258 bits, seam 0.243
+    the 8 pairs with the most information hold 78% of the raw information; the pairs with the same glyph on both sides 3.4% of boundaries (by chance 6.6%)
+    -t a-   21%  n  631  exp.   188  types  136  the commonest pair of words  52%:  hat a 326, hant a 136, paghit assa 9, paghit assu 8
+    -d i-   12%  n  221  exp.    32  types   69  the commonest pair of words  11%:  ed issu 25, ed issos 24, ed in 24, ed icussu 19
+    -h i-   11%  n  146  exp.     9  types   21  the commonest pair of words  18%:  ch illi 27, ch in 22, ch illu 20, ch indi 19
+    -i h-   10%  n  417  exp.   178  types   56  the commonest pair of words  46%:  chi hat 192, chi hant 88, illi hat 22, chi havirit 18
+    -i s-    8%  n  689  exp.   466  types  315  the commonest pair of words  14%:  chi si 96, chi s 41, chi sos 32, chi siat 18
+    -s c-    6%  n  591  exp.   421  types  269  the commonest pair of words  18%:  ordinamus chi 109, soddos centu 19, liras chimbanta 17, liras centu 14
+    -i n-    5%  n  273  exp.   138  types  101  the commonest pair of words  19%:  chi non 53, si non 51, corti nostra 23, mandari nunza 8
+    -u d-    5%  n  432  exp.   288  types  224  the commonest pair of words  10%:  su dittu 44, su dannu 23, naradu de 16, nostru de 16
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.243); the 10 commonest: chi e de a in ed hat si pro sa
+      the 10 commonest words                                                                     boundaries left  52%  seam among them  0.184  among the taken out  0.527  carried  60%
+      the 50 commonest words                                                                     boundaries left  21%  seam among them  0.097  among the taken out  0.323  carried  92%
+      the 200 commonest words                                                                    boundaries left   7%  seam among them  0.089  among the taken out  0.270  carried  98%
+      e / ed / et and chi / ch (chosen after seeing the pairs)                                   boundaries left  77%  seam among them  0.175  among the taken out  0.944  carried  44%
+      the formula hat a, hant a (chosen after seeing the pairs)                                  boundaries left  90%  seam among them  0.211  among the taken out  0.784  carried  22%
+    boundaries with a hyphen or an apostrophe: 190, too few
+
+  tagalog_bible_nt_1905: 19999 boundaries, raw 0.249 bits, seam 0.234
+    the 8 pairs with the most information hold 82% of the raw information; the pairs with the same glyph on both sides 8.6% of boundaries (by chance 8.4%)
+    -g m-   23%  n  988  exp.   446  types  297  the commonest pair of words  20%:  ng mga 201, ang mga 192, kaniyang mga 56, kanilang mga 37
+    -i j-   10%  n  143  exp.    12  types   27  the commonest pair of words  40%:  ni jesus 57, si jesus 35, si juan 14, ni juan 7
+    -a t-   10%  n  478  exp.   227  types   64  the commonest pair of words  31%:  sapagka t 146, datapuwa t 141, mga tao 40, bawa t 25
+    -o a-   10%  n  543  exp.   294  types  165  the commonest pair of words   6%:  ninyo ang 32, mo ang 31, narito ang 23, ano ang 22
+    -t s-    8%  n  516  exp.   306  types  106  the commonest pair of words  16%:  at sinabi 82, at sa 68, at siya 43, at sila 33
+    -n n-    7%  n  487  exp.   287  types  316  the commonest pair of words   7%:  kaharian ng 36, pamamagitan ng 18, din naman 12, rin naman 6
+    -n a-    7%  n  503  exp.   315  types  293  the commonest pair of words   3%:  yaon at 16, yaon ay 11, akin at 11, akin ay 11
+    -a y-    6%  n  296  exp.   142  types   32  the commonest pair of words  34%:  siya y 102, sila y 70, kaniya y 23, pagdaka y 15
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.233); the 10 commonest: sa at ang ng mga na ay y t siya
+      the 10 commonest words                                                                     boundaries left  29%  seam among them  0.213  among the taken out  0.364  carried  73%
+      the 50 commonest words                                                                     boundaries left  10%  seam among them  0.114  among the taken out  0.276  carried  95%
+      the 200 commonest words                                                                    boundaries left   3%  seam among them  0.066  among the taken out  0.240  carried  99%
+      the linker na and the marker ng (chosen from knowledge of Tagalog)                         boundaries left  83%  seam among them  0.233  among the taken out  0.539  carried  17%
+      the short forms t and y of at and ay (chosen after seeing the pairs)                       boundaries left  74%  seam among them  0.214  among the taken out  0.798  carried  32%
+    boundaries with a hyphen or an apostrophe: 839 (4%); seam there 0.424, among the other boundaries 0.205 (carried 16%); the same glyph on both sides 0.1%, at the other boundaries 9.0%
+      words before: sapagka 146, datapuwa 141, siya 102, sila 70, magkagayo 42, kayo 36, bawa 25, kaniya 23, kaya 21, ito 18, pagdaka 15, nguni 13; words after: y 436, t 365, saling 7, lehem 5, bihag 3, tao 3, aari 3, kasalan 2
+      the same glyph on both sides, examples: inaaring-ganap 1
+    the next word is na, by the end of the word before (words of three letters and more): after a vowel 228 of 5615 (4.1%); after -ng 22 of 3396 (0.6%); after -n 70 of 1727 (4.1%); after another consonant 346 of 2948 (11.7%)
+    words of four letters and more that end in -ng: 20.6%; in a vowel 38.7%
+
+  welsh_mabinogion_red_book: 19999 boundaries, raw 0.283 bits, seam 0.267
+    the 8 pairs with the most information hold 50% of the raw information; the pairs with the same glyph on both sides 2.5% of boundaries (by chance 7.1%)
+    -c y-    8%  n  462  exp.   234  types  117  the commonest pair of words  14%:  ac yn 63, ac y 59, ac yna 50, oruc y 42
+    -a r-    8%  n  263  exp.    84  types   26  the commonest pair of words  82%:  a r 215, a rodes 10, a rodi 5, a rodaf 4
+    -t a-    7%  n  578  exp.   353  types  315  the commonest pair of words   4%:  dyuot a 22, mynet a 17, ygyt a 13, gyt ac 13
+    -y g-    7%  n  377  exp.   187  types  149  the commonest pair of words  19%:  y gwr 72, y gaer 21, y gwelei 14, y gawat 11
+    -a c-    6%  n  179  exp.    46  types   85  the commonest pair of words  11%:  a chymryt 20, a cherdet 12, a chledyf 8, a chymer 7
+    -y m-    5%  n  225  exp.    96  types   60  the commonest pair of words  17%:  y marchawc 39, y m 24, y mywn 21, y march 18
+    -a w-    5%  n  203  exp.    79  types   57  the commonest pair of words  16%:  a wnaeth 33, a welei 32, a wnaethant 13, a wyr 13
+    -a o-    5%  n  278  exp.   147  types   28  the commonest pair of words  63%:  a oruc 174, a orugant 36, a oed 29, a orugum 5
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.265); the 10 commonest: a y ac yn r o ar ef e oed
+      the 10 commonest words                                                                     boundaries left  37%  seam among them  0.128  among the taken out  0.587  carried  82%
+      the 50 commonest words                                                                     boundaries left  19%  seam among them  0.100  among the taken out  0.405  carried  93%
+      the 200 commonest words                                                                    boundaries left   7%  seam among them  0.061  among the taken out  0.312  carried  98%
+      words that mutate the next word, and the article (chosen from knowledge of Welsh)          boundaries left  32%  seam among them  0.106  among the taken out  0.542  carried  87%
+
+  welsh_mabinogion_edwards_modern_spelling: 19999 boundaries, raw 0.210 bits, seam 0.197
+    the 8 pairs with the most information hold 55% of the raw information; the pairs with the same glyph on both sides 4.2% of boundaries (by chance 6.4%)
+    -a r-   13%  n  292  exp.    83  types   52  the commonest pair of words  60%:  a r 174, tua r 16, a rhianon 15, a roddaf 10
+    -a w-    9%  n  261  exp.    94  types   64  the commonest pair of words  29%:  a wnaeth 76, a wnaethant 38, a wnaf 16, ha wyr 9
+    -d y-    7%  n  466  exp.   303  types  285  the commonest pair of words   8%:  oedd yn 38, oedd y 19, hyd y 17, fod yn 15
+    -e e-    6%  n  149  exp.    43  types   13  the commonest pair of words  64%:  ebe ef 96, ie ebe 35, nage ebe 5, ebe ei 4
+    -y c-    5%  n  160  exp.    63  types   94  the commonest pair of words   9%:  y cedyrn 14, y cwn 12, y cyngor 6, y cawg 5
+    -y m-    5%  n  156  exp.    60  types   53  the commonest pair of words  23%:  y mab 36, y mae 22, y march 10, y meirch 9
+    -y g-    5%  n  211  exp.   106  types  109  the commonest pair of words  11%:  y gwyr 24, y god 14, y gwr 11, y gyfeddach 5
+    -l y-    5%  n  182  exp.    84  types   62  the commonest pair of words  34%:  fel y 62, fel yr 33, ol y 6, pwyll y 5
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.197); the 10 commonest: a y i yn ac r ebe yr ei ef
+      the 10 commonest words                                                                     boundaries left  44%  seam among them  0.073  among the taken out  0.572  carried  84%
+      the 50 commonest words                                                                     boundaries left  22%  seam among them  0.084  among the taken out  0.322  carried  91%
+      the 200 commonest words                                                                    boundaries left   8%  seam among them  0.067  among the taken out  0.240  carried  97%
+      words that mutate the next word, and the article (chosen from knowledge of Welsh)          boundaries left  38%  seam among them  0.108  among the taken out  0.416  carried  79%
+    boundaries with a hyphen or an apostrophe: 721 (4%); seam there 0.501, among the other boundaries 0.180 (carried 11%); the same glyph on both sides 0.6%, at the other boundaries 4.3%
+      words before: a 337, i 149, o 87, tua 24, na 11, ebe 11, gwyr 7, gyda 7, seith 5, mae 4, sy 4, eur 4; words after: r 412, i 131, u 38, w 36, th 25, m 18, n 17, da 13
+      the same glyph on both sides, examples: brif-ffordd 1, cyfyng-gyngor 1, cyd-drefwyr 1, gyd-deithwyr 1
+
+  welsh_brut_y_tywysogion_red_book: 19999 boundaries, raw 0.286 bits, seam 0.269
+    the 8 pairs with the most information hold 59% of the raw information; the pairs with the same glyph on both sides 3.4% of boundaries (by chance 6.7%)
+    -c y-   14%  n  654  exp.   283  types  103  the commonest pair of words  31%:  ac y 205, ac yna 165, ac yn 78, ac ynteu 23
+    -y b-   10%  n  326  exp.    98  types   45  the commonest pair of words  43%:  y bu 139, y brenhin 83, y brytanyeit 42, y bodes 5
+    -y g-    7%  n  406  exp.   197  types  165  the commonest pair of words  21%:  y gan 85, y gwr 27, y gwyr 13, y goruu 11
+    -t a-    7%  n  582  exp.   353  types  304  the commonest pair of words   5%:  gyt ac 30, nyt amgen 19, ygyt ac 14, wlat a 14
+    -y d-    6%  n  326  exp.   154  types  141  the commonest pair of words   8%:  y deuth 27, y diffeithawd 17, y diffeithwyt 15, y dat 14
+    -a e-    5%  n  231  exp.   101  types   20  the commonest pair of words  81%:  a e 188, a elwit 11, a elwir 10, a edewis 4
+    -y v-    5%  n  201  exp.    82  types   49  the commonest pair of words  42%:  y vlwydyn 84, y vrawt 31, y vrwydyr 12, y vab 12
+    -a r-    4%  n  196  exp.    80  types   34  the commonest pair of words  65%:  a r 127, a ryderch 7, a rys 6, a rodi 6
+    without the boundaries that touch some words (the seam among the rest; carried = 1 - share of boundaries left x their seam / the seam of all, 0.269); the 10 commonest: y a ac yn o uab r e yna hynny
+      the 10 commonest words                                                                     boundaries left  36%  seam among them  0.164  among the taken out  0.611  carried  78%
+      the 50 commonest words                                                                     boundaries left  19%  seam among them  0.089  among the taken out  0.420  carried  94%
+      the 200 commonest words                                                                    boundaries left   8%  seam among them  0.098  among the taken out  0.319  carried  97%
+      words that mutate the next word, and the article (chosen from knowledge of Welsh)          boundaries left  34%  seam among them  0.200  among the taken out  0.532  carried  74%
+
+
+SHAPE (question 3)
+
+  DIRECTION: inside one type of word, the share of the errors of 'always the commonest variant' that the neighbour takes away (boundary_direction.within_type_gain; learned on even blocks of 280 words, scored on odd)
+  start <- end before: the variant is the first glyph of the word (the rest is the type), the clue the last glyph of the word before. end <- start after: the variant is the last glyph, the clue the first glyph of the next word.
+  dropped: the variant is a glyph that is there or is not (y / yr, at / t, e / ed, okedy / qokedy): a word is a variant of the word without its first (last) glyph when both stand in the text. In brackets the number of tested words; shuffled = the same on the words shuffled.
+  start <- word before: the first glyph again, the clue is the whole word before when it is one of the 50 commonest (a mutation is set off by a word, a rule of sounds by a glyph).
+  text                                         start <- end before shuffled      end <- start after shuffled    dropped at the start shuffled      dropped at the end shuffled    start <- word before shuffled
+  manuscript B                                        -0.4% (8929)    -2.1%            +2.8% (7673)    -3.2%           +2.5% (10133)    -1.8%            +6.4% (7724)    -3.0%            -0.1% (8929)    -1.3%
+  manuscript A                                        -1.6% (3912)    -3.9%            -0.2% (3548)    -1.2%            +0.1% (4776)    -5.0%            +1.6% (3787)    -0.4%            -1.6% (3912)    -2.0%
+  manuscript hand 1                                   -0.8% (3648)    -1.5%            -0.1% (3282)    -1.4%            +0.9% (4391)    -1.6%            +1.2% (3467)    -0.8%            -1.1% (3648)    -0.8%
+  manuscript hand 2                                   +1.2% (3869)    -1.8%            -0.8% (2917)    -5.6%            +3.5% (4574)    -1.1%            +4.3% (3203)    -5.4%            -1.5% (3869)    -2.1%
+  manuscript hand 3                                   +1.9% (4241)    -2.1%            +1.7% (3777)    -0.6%            +5.6% (4828)    -2.4%            +8.0% (3055)    -2.2%            -0.6% (4241)    -1.8%
+  amharic_bible_nt                                    -0.2% (2090)    -0.5%            +2.1% (2832)    -0.4%            +0.5% (3510)    -0.4%            +1.1% (5145)    +0.7%            +0.0% (2090)    -0.1%
+  geez_bible_psalms                                   +0.6% (2795)    -0.1%            +0.9% (3937)    +0.0%            +2.0% (5796)    -0.4%            +1.8% (2684)    +0.1%            +0.4% (2795)    -0.7%
+  geez_bible_genesis                                  +1.8% (2449)    -0.4%            +3.0% (4072)    -0.9%            +1.5% (5878)    -0.3%            +3.1% (3196)    -1.1%            -1.1% (2449)    -0.1%
+  geez_bible_exodus                                   +1.3% (1831)    +0.0%            +2.0% (2883)    -0.2%            +4.3% (4305)    -0.3%            +0.6% (1784)    +0.0%            +0.9% (1831)    +0.3%
+  maltese_leipzig_news_2020                           +1.1% (2496)    -4.8%           +20.6% (1832)    +0.3%           +14.7% (2539)    -3.2%           +29.9% (4389)    -5.7%            +0.4% (2496)    -1.1%
+  maltese_leipzig_wikipedia_2021                      +0.0% (2474)    -2.0%           +20.5% (2019)    -0.8%            +7.4% (3681)    -1.5%           +28.8% (4499)    -3.8%            -1.0% (2474)    -2.3%
+  sardinian_carta_de_logu_1392                        +5.7% (2746)    -1.7%            +6.2% (3204)    -6.3%           +12.2% (4071)    -3.7%           +25.8% (6551)    -2.7%            +9.5% (2746)    -2.4%
+  tagalog_bible_nt_1905                               +9.8% (1982)    -1.7%            +17.6% (896)    -5.6%           +24.7% (4273)    -3.8%           +14.8% (1412)    -2.2%            +9.7% (1982)    -3.4%
+  welsh_mabinogion_red_book                           +3.6% (2558)    -0.5%            +7.8% (1741)    -1.8%           +17.0% (6105)    -1.9%           +25.1% (5562)    -0.3%            +4.7% (2558)    +0.6%
+  welsh_mabinogion_edwards_modern_spelli              +6.9% (2375)    -0.3%            +5.1% (1849)    -2.3%           +14.7% (5846)    -0.2%           +23.1% (5046)    -1.7%            +7.7% (2375)    -1.1%
+  welsh_brut_y_tywysogion_red_book                    +6.0% (2676)    -2.4%            +6.7% (1516)    -2.1%           +14.3% (5705)    -3.3%           +30.2% (5071)    -0.3%            +8.8% (2676)    -0.8%
+  manuscript B, the start as the project splits it (qo, o, y, d, s before the rest): start <- end before +6.3% (9180)
+  manuscript A, the start as the project splits it (qo, o, y, d, s before the rest): start <- end before -1.0% (3946)
+
+  what alternates: the types with the most variants told by the neighbour (variant: how many times, and the commonest neighbouring words)
+    manuscript B, start, substituted: dain 425 (after chedy 14, ol 13); sain 142 (after qokal 6, am 6); kain 142 (after ol 15, chey 10) | chol 156 (after qokain 6, ain 5); qol 136 (after chedy 21, chey 9); sol 45 (after chedy 3, ain 2) | dar 184 (after qokal 10, chedy 6); kar 86 (after chey 7, y 4); char 62 (after ain 3, okain 3)
+    manuscript B, start, dropped: ol 423 (after qokain 23, okain 16); al 185 (after ar 14, ain 10); l 136 (after o 13, okeey 8) | chedy 913 (after qokain 48, ol 46); lchedy 155 (after chedy 9, qokeedy 6); kchedy 70 (after chedy 5, qoky 3) | ar 265 (after okar 15, okain 12); or 259 (after qokain 8, ar 7); r 83 (after lo 3, chey 3)
+    manuscript B, end, dropped: ol 423 (before chedy 46, cheey 20); or 259 (before ain 64, chedy 13); o 78 (before l 13, kain 3) | ar 265 (before ain 36, al 14); al 185 (before ar 8, chedy 7); am 54 (before sain 6, ykain 3) | chey 448 (before qokain 43, okain 13); cheo 64 (before al 3, ain 3); ched 35 (before al 4, qokeedy 4)
+    amharic_bible_nt, start, substituted: አለው 110 (after እንዲህ 7, ነው 5); ብለው 34 (after ነው 5, ስደደን 2); ያለው 25 (after ጆሮ 6, በሰማያት 5) | አሉት 62 (after ነው 8, ያደርጋሉ 2); በሉት 6 (after መጥተው 2, ይላል 2); ላሉት 4 (after በቤት 1, በዚያ 1) | ቢሆን 19 (after አልጫ 2, ተደርጎ 2); ሊሆን 12 (after ለእኔ 3, ፊተኛ 3); ይሆን 3 (after ማን 2, እናገኝ 1)
+    amharic_bible_nt, start, dropped: እርሱ 125 (after ወደ 60, አሉት 8); ከእርሱ 28 (after ወንዝ 2, ሁሉ 1); በእርሱ 15 (after ኃይል 2, በእርሱና 2) | ሰው 78 (after አንድ 11, እንግዲህ 3); የሰው 39 (after እላችኋለሁና 2, እንዲሁ 2); በሰው 10 (after ተጥሎ 1, እንዲሁ 1) | እናንተ 60 (after እርሱም 3, ወደ 3); ከእናንተ 24 (after ሁልጊዜ 5, እላችኋለሁ 3); ለእናንተ 5 (after ዘንድ 2, አላቸው 2)
+    amharic_bible_nt, end, dropped: በዚያን 69 (before ጊዜ 51, ጊዜም 12); በዚያ 37 (before ልቅሶና 6, ነበሩ 2); በዚያም 18 (before ከቆሙት 3, በዓል 2) | አለው 110 (before ኢየሱስም 20, እርሱም 12); አለ 99 (before በዚያን 4, መንግሥተ 4); አለቃ 7 (before አጋንንትን 2, ወደ 1) | ያለ 22 (before ዝሙት 2, ምሳሌ 2); ያን 19 (before ጊዜ 12, ጊዜም 2); ያ 11 (before ነው 2, ባሪያ 2)
+    geez_bible_psalms, start, substituted: ለእግዚአብሔር 202 (after ሰብሕዎ 14, ባርክዎ 8); በእግዚአብሔር 41 (after ተወከሉ 4, እመኒ 3); ወእግዚአብሔር 11 (after ይሥሕቆሙ 1, ኅቡረ 1) | አንተ 95 (after እስመ 16, አምላኪየ 7); እንተ 46 (after መሥገርት 4, እስመ 3); ምንተ 8 (after ኢይፈርህ 2, ወጻድቅሰ 1) | እስመ 401 (after እግዚኦ 20, ለእግዚአብሔር 13); ለስመ 8 (after ወእዜምር 2, እሴብሕ 1); በስመ 6 (after ወነዐቢ 1, ነዐቢ 1)
+    geez_bible_psalms, start, dropped: እግዚአብሔር 444 (after ኀበ 23, ቃለ 11); ለእግዚአብሔር 202 (after ሰብሕዎ 14, ባርክዎ 8); በእግዚአብሔር 41 (after ተወከሉ 4, እመኒ 3) | ምድር 112 (after ውስተ 17, አጽናፈ 9); ለምድር 27 (after ይወርስዋ 5, አድለቅለቃ 2); እምድር 13 (after ለእግዚአብሔር 2, አሕዛብ 1) | ከመ 365 (after ወኮንኩ 7, እግዚኦ 6); በከመ 40 (after እግዚኦ 5, እግዚአብሔር 3); ወከመ 39 (after ዘኢይሰምዕ 2, አሕዛብ 2)
+    geez_bible_psalms, end, dropped: ግብረ 16 (before እግዚአብሔር 5, እደዊሁ 2); ግብጽ 8 (before ወበሐቀለ 1, ወቀዳሜ 1); ግብ 5 (before ዘገብረ 1, ወይጸንሕ 1) | ኵሎ 79 (before አሚረ 23, ስብሓቲከ 2); ኵሎሙ 61 (before እለ 27, ገበርተ 7); ኵሎን 1 (before መዋዕሊነ 1) | ለከ 72 (before እግዚኦ 12, በውስተ 5); ለነ 10 (before አሕዛብ 1, ብፁዕ 1); ለ 7 (before እግዚአብሔር 7)
+    maltese_leipzig_news_2020, start, substituted: tal 395 (after kap 9, magistrat 7); qal 105 (after grech 17, delia 15); mal 50 (after kuntatt 4, rabta 4) | fil 146 (after li 5, u 4); lil 67 (after għelbu 4, ra 3); bil 54 (after għaddejjin 2, ikkunsidrata 1) | hekk 106 (after b 65, minn 22); jekk 29 (after li 6, u 2)
+    maltese_leipzig_news_2020, start, dropped: l 705 (after li 110, u 78); il 400 (after dan 32, fuq 29); fl 130 (after lum 10, li 4) | it 64 (after hekk 9, bejn 4); t 44 (after li 9, u 5); bt 5 (after nexia 3, gejjin 1) | ta 456 (after numru 22, total 15); ma 189 (after li 24, u 9); sa 10 (after jsir 2, amlcft 1)
+    maltese_leipzig_news_2020, end, dropped: li 948 (before l 110, kien 34); l 705 (before ewwel 26, gvern 15); la 2 (before kien 2) | tal 396 (before partit 17, covid 11); tas 43 (before saħħa 13, sodda 3); tat 35 (before tim 5, traffiku 3) | fil 146 (before pajjiz 6, qorti 5); fit 32 (before tieni 6, triq 4); fis 30 (before snin 3, sistema 2)
+    sardinian_carta_de_logu_1392, start, substituted: sos 201 (after chi 32, cun 14); nos 23 (after per 6, a 5); cos 4 (after furat 1, fura 1) | assa 100 (after paghit 9, pagari 8); issa 28 (after ed 14, pagat 6) | assu 64 (after paghit 8, ed 5); issu 37 (after ed 25, pagat 3); fssu 2 (after ed 2)
+    sardinian_carta_de_logu_1392, start, dropped: a 760 (after hat 326, hant 136); sa 312 (after in 54, pro 43); ma 13 (after pensadamenti 1, defesu 1) | e 807 (after deghi 14, centu 8); de 769 (after e 43, corona 35); se 13 (after morgiat 1, contradas 1) | si 349 (after e 127, chi 96); i 8 (after morti 1, domos 1); di 7 (after morgiat 1, de 1)
+    sardinian_carta_de_logu_1392, end, dropped: e 807 (before si 127, de 43); ed 365 (before ordinamus 71, issu 25); et 12 (before ordinamus 3, consentientes 1) | si 349 (before non 51, alcuna 31); sa 312 (before ditta 27, villa 26); su 294 (before dittu 44, dannu 23) | a 760 (before esser 136, haviri 99); ad 69 (before alcuna 7, icussa 7); al 4 (before num 1, una 1)
+    tagalog_bible_nt_1905, start, substituted: mga 764 (after ng 201, ang 192); nga 65 (after kaya 6, na 4) | siya 227 (after at 43, na 16); niya 152 (after sinabi 41, nakita 6) | nang 135 (after at 42, t 14); kang 10 (after huwag 10); pang 7 (after lalo 2, dalawa 1)
+    tagalog_bible_nt_1905, start, dropped: at 1254 (after siya 25, jesus 22); t 365 (after sapagka 146, datapuwa 141) | ay 511 (after tao 20, ito 15); y 436 (after siya 102, sila 70) | ang 1133 (after at 146, t 46); ng 871 (after lahat 43, kaharian 36)
+    tagalog_bible_nt_1905, end, dropped: ng 871 (before mga 201, isang 35); nga 65 (before ang 8, ng 5) | kayo 109 (before y 36, sa 18); kaya 39 (before t 20, nga 6) | may 55 (before mga 10, isang 8); man 25 (before ay 4, ang 3); ma 4 (before y 4)
+    welsh_mabinogion_red_book, start, substituted: nyt 58 (after ac 29, prenn 2); hyt 58 (after ar 13, ac 2); wyt 23 (after yd 9, pwy 4) | kei 29 (after heby 10, oruc 8); gei 26 (after y 4, ar 4); bei 24 (after na 7, ony 2) | gan 54 (after oed 10, y 3); pan 21 (after le 3, hyt 2); tan 11 (after y 6, chynneu 2)
+    welsh_mabinogion_red_book, start, dropped: r 450 (after a 215, y 137); ar 258 (after ac 44, eisted 9); yr 168 (after yn 13, heb 12) | i 112 (after gennyf 15, yrof 11); mi 79 (after a 28, y 7); ti 56 (after gennyt 6, wyt 4) | y 1827 (after yn 105, ar 83); ny 97 (after ac 34, hynny 4); dy 70 (after ar 4, am 3)
+    welsh_mabinogion_red_book, end, dropped: a 2176 (before r 215, oruc 174); ac 764 (before yn 63, y 59); ar 258 (before y 83, hynny 45) | y 1828 (before r 137, gwr 72); yn 550 (before y 105, dyuot 31); yr 168 (before iarlles 18, vn 7) | ef 224 (before a 95, y 21); e 204 (before hun 10, arueu 5); eu 62 (before meirch 4, harueu 4)
+
+  DEPTH: bits above the same statistic on the words shuffled inside blocks. first = last glyph ~ first glyph of the next word; second = last glyph ~ second glyph of the next word, given its first;
+  before the last = the glyph before the last ~ first glyph of the next word, given the last. A word of one glyph has an empty second glyph. In a language the whole word follows from the word before, so depth alone does not tell a seam from a tie of words.
+  text                                        first   second  before the last  second / first
+  manuscript B                                0.245    0.027            0.027             11%
+  manuscript A                                0.137    0.024            0.032             17%
+  manuscript hand 1                           0.137    0.021            0.033             15%
+  manuscript hand 2                           0.257    0.025            0.021             10%
+  manuscript hand 3                           0.239    0.021            0.028              9%
+  amharic_bible_nt                            0.257    0.237            0.249             92%
+  geez_bible_psalms                           0.260    0.187            0.191             72%
+  geez_bible_genesis                          0.312    0.186            0.143             60%
+  geez_bible_exodus                           0.337    0.193            0.186             57%
+  maltese_leipzig_news_2020                   0.228    0.161            0.227             71%
+  maltese_leipzig_wikipedia_2021              0.208    0.108            0.180             52%
+  sardinian_carta_de_logu_1392                0.244    0.189            0.229             78%
+  tagalog_bible_nt_1905                       0.233    0.160            0.200             69%
+  welsh_mabinogion_red_book                   0.266    0.272            0.187            102%
+  welsh_mabinogion_edwards_modern_spelli      0.197    0.284            0.228            144%
+  welsh_brut_y_tywysogion_red_book            0.269    0.323            0.252            120%
+
+  BREAKS: the seam by the kind of boundary (bits above shuffled; in brackets the number of boundaries; - under 300)
+  text                                                 space            clitic              mark              stop              line         paragraph
+  manuscript B                                 0.244 (20606)                 -                 -                 -     -0.002 (1990)       0.011 (487)
+  manuscript A                                  0.136 (9674)                 -                 -                 -      0.002 (1323)                 -
+  manuscript hand 1                             0.137 (9004)                 -                 -                 -     -0.004 (1250)                 -
+  manuscript hand 2                             0.258 (9578)                 -                 -                 -      0.001 (1059)                 -
+  manuscript hand 3                            0.239 (10517)                 -                 -                 -       0.003 (892)                 -
+  amharic_bible_nt                             0.313 (15930)                 -      0.148 (1067)      0.129 (2993)                 -                 -
+  geez_bible_psalms                            0.334 (14912)                 -                 -      0.019 (4968)                 -                 -
+  geez_bible_genesis                           0.326 (17243)                 -                 -      0.018 (1503)                 -                 -
+  geez_bible_exodus                            0.359 (13610)                 -                 -      0.006 (1293)                 -                 -
+  maltese_leipzig_news_2020                    0.127 (14856)      1.351 (3296)       0.065 (886)       0.020 (957)                 -                 -
+  maltese_leipzig_wikipedia_2021               0.095 (13851)      1.389 (3427)      0.076 (1705)       0.060 (986)                 -                 -
+  sardinian_carta_de_logu_1392                 0.292 (15200)                 -      0.079 (3359)       0.119 (582)       0.138 (668)                 -
+  tagalog_bible_nt_1905                        0.233 (16202)       0.417 (839)      0.039 (1684)      0.008 (1274)                 -                 -
+  welsh_mabinogion_red_book                    0.297 (16164)                 -                 -      0.003 (2295)      0.148 (1540)                 -
+  welsh_mabinogion_edwards_modern_spelli       0.229 (14571)       0.498 (721)      0.090 (2092)     -0.008 (1363)      0.158 (1252)                 -
+  welsh_brut_y_tywysogion_red_book             0.290 (16430)                 -                 -      0.032 (1849)      0.182 (1720)                 -
+
+  CONCENTRATION: the seam among the boundaries that touch none of the N commonest words (in brackets: that seam as a share of the seam of all boundaries; the share of boundaries left),
+  and the share of the seam carried by the N commonest (1 - share of boundaries left x their seam / the seam of all); the 10 commonest touch 1 - left of the boundaries
+  text                                         all              without 10              without 50             without 200  carried by 10   by 50  by 200
+  manuscript B                               0.245        0.207 (84%; 61%)        0.170 (69%; 27%)         0.155 (63%; 9%)            48%     81%     94%
+  manuscript A                               0.136       0.152 (111%; 63%)        0.112 (82%; 31%)        0.082 (61%; 12%)            30%     75%     93%
+  manuscript hand 1                          0.138       0.151 (109%; 61%)        0.111 (80%; 29%)        0.090 (65%; 11%)            33%     76%     93%
+  manuscript hand 2                          0.258        0.198 (77%; 56%)        0.170 (66%; 21%)         0.137 (53%; 6%)            57%     86%     97%
+  manuscript hand 3                          0.239        0.198 (83%; 63%)        0.165 (69%; 31%)        0.164 (69%; 11%)            47%     79%     92%
+  amharic_bible_nt                           0.261        0.231 (89%; 82%)        0.174 (67%; 60%)        0.142 (55%; 39%)            27%     60%     79%
+  geez_bible_psalms                          0.264        0.259 (98%; 75%)        0.215 (81%; 59%)        0.186 (70%; 42%)            26%     52%     71%
+  geez_bible_genesis                         0.313       0.317 (101%; 81%)        0.299 (96%; 60%)        0.257 (82%; 36%)            18%     43%     71%
+  geez_bible_exodus                          0.340        0.279 (82%; 80%)        0.221 (65%; 59%)        0.192 (56%; 39%)            35%     61%     78%
+  maltese_leipzig_news_2020                  0.227        0.223 (98%; 60%)       0.229 (101%; 37%)        0.170 (75%; 18%)            41%     63%     86%
+  maltese_leipzig_wikipedia_2021             0.208       0.207 (100%; 60%)       0.220 (106%; 37%)        0.107 (52%; 20%)            41%     61%     90%
+  sardinian_carta_de_logu_1392               0.244        0.184 (75%; 52%)        0.100 (41%; 21%)         0.083 (34%; 7%)            61%     92%     98%
+  tagalog_bible_nt_1905                      0.233        0.212 (91%; 29%)        0.115 (49%; 10%)         0.077 (33%; 3%)            73%     95%     99%
+  welsh_mabinogion_red_book                  0.267        0.128 (48%; 37%)        0.104 (39%; 19%)         0.063 (24%; 7%)            82%     93%     98%
+  welsh_mabinogion_edwards_modern_spelli     0.197        0.072 (36%; 44%)        0.089 (45%; 22%)         0.072 (36%; 8%)            84%     90%     97%
+  welsh_brut_y_tywysogion_red_book           0.270        0.163 (60%; 36%)        0.090 (33%; 19%)         0.092 (34%; 8%)            78%     94%     97%
+
+
+SCRIPT (question 4): Amharic and Ge'ez in signs and in letters
+  a sign is read by its Unicode name, ETHIOPIC SYLLABLE <consonant><vowel>: the consonant is one letter (a W after another consonant is a second letter, the glottal and the pharyngeal sign are consonants),
+  the vowel one letter by its order: A = 1st, U = 2nd, I = 3rd, AA = 4th, EE = 5th, E = 6th, O = 7th, OA. The 6th order is the consonant alone or with a short vowel; both readings are measured: 'bare' writes the consonant alone, 'with e' writes the short vowel every time.
+  signs in the 4 texts: 240 different; consonants read from the names (38): glottal:28065 m:23967 l:22294 w:22205 n:20721 b:20123 t:19540 r:15977 y:15673 s:14177 k:11032 d:10424 g:8751 z:8566 h:6622 q:6189 pharyngeal:6039 hh:5854 f:4460 x:3212 ts:3091 th:2871 sz:2699 c:2257 kw:1461 tz:1031 j:544 ny:423 sh:285 gw:270 xw:264 ch:255 qw:224 ph:98 kx:46 zh:18 p:13 bw:1
+  vowel orders (share of signs): E 39.0%, A 34.2%, AA 8.8%, U 6.5%, I 4.2%, O 4.1%, EE 3.2%; signs that are not syllables 0.00% ()
+  example (Amharic): ቦኤዝን = b-o-glottal-ee-z-n / b-o-glottal-ee-z-e-n-e; ወለደ = w-a-l-a-d-a / w-a-l-a-d-a; ቦኤዝም = b-o-glottal-ee-z-m / b-o-glottal-ee-z-e-m-e; ከሩት = k-a-r-u-t / k-a-r-u-t-e; ኢዮቤድን = glottal-i-y-o-b-ee-d-n / glottal-i-y-o-b-ee-d-e-n-e; ወለደ = w-a-l-a-d-a / w-a-l-a-d-a; ኢዮቤድም = glottal-i-y-o-b-ee-d-m / glottal-i-y-o-b-ee-d-e-m-e; እሴይን = glottal-s-ee-y-n / glottal-e-s-ee-y-e-n-e
+
+  range of B: seam 0.221..0.277, word length 4.166..4.869, spread 1.447..1.709, bits per glyph 1.792..2.056; B itself: 0.244, 4.50, 1.57, 1.89, 25 glyphs
+  text                                      form  glyphs    seam  shuffled  length  spread    in the range: seam, length, spread
+  amharic_bible_nt                         signs     207   0.255     0.006    3.90    1.51                          yes, no, yes
+  amharic_bible_nt                          bare      39   0.054     0.003    6.21    2.52                            no, no, no
+  amharic_bible_nt                        with e      40   0.022    -0.000    7.81    3.03                            no, no, no
+  geez_bible_psalms                        signs     185   0.258    -0.003    4.13    1.35                           yes, no, no
+  geez_bible_psalms                         bare      31   0.058     0.000    6.68    2.28                            no, no, no
+  geez_bible_psalms                       with e      32   0.045    -0.000    8.29    2.70                            no, no, no
+  geez_bible_genesis                       signs     187   0.315     0.004    3.80    1.20                            no, no, no
+  geez_bible_genesis                        bare      32   0.083     0.001    6.25    2.08                            no, no, no
+  geez_bible_genesis                      with e      33   0.066     0.002    7.62    2.40                            no, no, no
+  geez_bible_exodus                        signs     189   0.332    -0.001    3.93    1.29                            no, no, no
+  geez_bible_exodus                         bare      32   0.095    -0.000    6.35    2.17                            no, no, no
+  geez_bible_exodus                       with e      33   0.068     0.000    7.90    2.57                            no, no, no
+
+  the two largest texts measured whole in letters (the 36 measures against the range of B as written)
+    amharic_bible_nt: signs 8; bare 3 (bits per glyph 3.40, word-bigram gain 0.639, last glyph / word as predictor 0.44); with e 6 (bits per glyph 2.92, word-bigram gain 0.819, last glyph / word as predictor 0.18); signs: bits per glyph 3.93, word-bigram gain 0.299, last glyph / word as predictor 1.27
+    geez_bible_psalms: signs 5; bare 2 (bits per glyph 3.38, word-bigram gain 0.413, last glyph / word as predictor 0.46); with e 3 (bits per glyph 2.96, word-bigram gain 0.453, last glyph / word as predictor 0.36); signs: bits per glyph 3.90, word-bigram gain 0.139, last glyph / word as predictor 1.49
+
+  where the seam of the signs sits: the two halves of the last sign against the two halves of the first sign of the next word (bits above shuffled)
+  text                                sign ~ sign  cons. ~ cons.  vowel ~ cons.  cons. ~ vowel  vowel ~ vowel  vowel ~ sign  sign ~ cons.
+  amharic_bible_nt                          0.259          0.055          0.022          0.021          0.006         0.055         0.129
+  geez_bible_psalms                         0.262          0.059          0.045          0.011          0.012         0.070         0.172
+  geez_bible_genesis                        0.311          0.073          0.067          0.019          0.016         0.102         0.207
+  geez_bible_exodus                         0.338          0.087          0.070          0.018          0.023         0.104         0.242
+
+  THE REVERSE: 70 texts in Latin letters (the largest of every group) written in syllable signs (syllable_id.syllabify at the vowels aeiouy; a sign = a distinct syllable)
+  controls: the syllables shuffled inside every word (the length of the word stays); the words shuffled
+  text                                         letters: seam  length  spread |  signs    seam  length  spread |  syllables shuffled  words shuffled
+  castilian_general_estoria_1                          0.069    4.51    2.17 |   1164   0.533    1.77    0.82 |               0.331          -0.009
+  enhg_rationale_divinorum_officiorum                  0.061    4.82    2.54 |   2695   0.380    1.56    0.80 |               0.290          -0.008
+  finnish_bible_nt_1938                                0.023    6.24    3.01 |   1510   0.527    2.27    1.03 |               0.315          -0.013
+  hawaiian_baibala_nt_1868                             0.089    3.05    1.93 |    345   0.772    1.52    0.80 |               0.605          -0.015
+  hungarian_muncheni_kodex                             0.061    5.07    3.08 |   1918   0.440    2.03    1.11 |               0.196          -0.008
+  italian_boccaccio_comento_inferno                    0.055    4.78    2.74 |   1045   0.419    2.06    1.10 |               0.243          -0.010
+  latin_herbarium_egerton747                           0.049    5.68    2.78 |   1244   0.493    2.28    1.12 |               0.259           0.007
+  maltese_leipzig_news_2020                            0.229    4.83    2.71 |   2749   0.580    1.83    1.01 |               0.342          -0.018
+  me_malory_morte_darthur                              0.078    4.05    1.86 |   1582   0.666    1.42    0.62 |               0.529          -0.004
+  oldczech_bible_kladrubska_pentateuch                 0.132    4.20    2.33 |   1549   0.617    1.76    0.89 |               0.421           0.001
+  sardinian_carta_de_logu_1392                         0.245    4.69    2.63 |   1060   1.142    1.93    1.02 |               0.805          -0.004
+  tagalog_bible_nt_1905                                0.232    4.64    2.89 |    795   0.938    1.91    1.16 |               0.585          -0.002
+  turkish_dede_korkut_dresden                          0.070    5.45    2.06 |   2260   0.658    2.05    0.82 |               0.338          -0.008
+  vietnamese_bible_nt_1934                             0.069    4.56    1.48 |   1300   1.214    1.15    0.47 |               1.147          -0.008
+  welsh_mabinogion_red_book                            0.267    3.58    2.37 |   2078   0.583    1.41    0.63 |               0.386          -0.019
+  median of 70 texts                                   0.074    4.55    2.49 |   1502   0.567    1.78    0.88 |               0.371          -0.002
+  seam in the range of B (0.221..0.277): in letters 4 of 70, in syllable signs 2, above the range in signs 66; with the syllables shuffled inside words 3 in the range and 51 above
+  spread of word length in the range of B (1.447..1.709): in letters 1 of 70, in syllable signs 2, under the range in signs 65
+  word length in the range of B (4.166..4.869): in letters 28 of 70, in syllable signs 1, under the range in signs 69
+  different syllable signs in a text: from 301 to 5157; the seam in signs is higher than in letters in 68 of 70 texts, the lowest in signs 0.166
+  the seam in signs over the seam in letters: median 7.73 times; the seam with the syllables shuffled inside words over the seam in signs: median 66%
+  seam and spread both in the range of B in syllable signs: 0 of 70: -
+  two texts in syllable signs measured whole (the 36 measures against the range of B as written):
+    latin_herbarium_egerton747: 7 inside; seam 0.493, bits per glyph 3.70, word length 2.28, spread 1.12, word-bigram gain 0.437; inside: positional rigidity, last glyph / word as predictor, top-10 word coverage, frequent words in bursts, words written once, front ~ back piece (bits), sheet -> back piece (bits)
+    italian_boccaccio_comento_inferno: 9 inside; seam 0.419, bits per glyph 3.74, word length 2.06, spread 1.10, word-bigram gain 0.170; inside: hapax share, type/token (9000 words), last glyph / word as predictor, top-10 word coverage, frequent words in bursts, different words in 9000, of them once, words written once, front ~ back piece (bits)
+
+
+DIFFERENT (question 5): the tie between neighbouring words (word-bigram gain, bits) as written, glued by the habit of the manuscript, glued and cut again
+  manuscript B as written 0.0045 (range -0.0010..0.0073), A 0.0026; B carefully cut 0.0309 (range 0.0056..0.0436)
+  text                                natural    glued      cut  glued/natural  cut/natural  natural / top of B  cut / top of careful B  by rank: glued     cut
+  amharic_bible_nt                      0.299    0.206        -            69%            -                 41x                       -           0.202       -
+  geez_bible_psalms                     0.139    0.089        -            64%            -                 19x                       -           0.111       -
+  maltese_leipzig_news_2020             0.187    0.146    0.184            78%          98%                 26x                      4x           0.155   0.186
+  sardinian_carta_de_logu_1392          0.445    0.354    0.401            80%          90%                 61x                      9x           0.381   0.372
+  tagalog_bible_nt_1905                 0.432    0.315    0.389            73%          90%                 59x                      9x           0.344   0.374
+  welsh_mabinogion_red_book             0.195    0.141    0.165            73%          85%                 27x                      4x           0.157   0.177
+  all 83 largest texts: natural median 0.302, lowest 0.012; glued/natural median 71%, from 41% to 104%; cut/natural (70 in Latin letters) median 94%, from 62% to 124%
+  place of the six by glued/natural among the 83 (1 = loses the most): amharic 34, geez 22, maltese 71, sardinian 74, tagalog 48, welsh 46
+
+  measures that put the six outside the range of B (as they are, against the table as written), with the value of B and of each of the six; † = made for the glyphs of the manuscript
+  measure                                   B          range of B    amharic       geez    maltese  sardinian    tagalog      welsh
+  bits per glyph                        1.887        1.792..2.056      3.931      3.899      3.522      3.085      2.802      3.214
+  positional rigidity                  0.8035      0.7601..0.8437     0.6437     0.6812     0.6208     0.6275     0.6229     0.6016
+  coupling across line (mbit)           4.892       -3.975..18.09      126.6      109.5      194.2      212.4      195.1      235.2
+  k-stems: qok after -y †              0.5886      0.5355..0.6342          0          0          0          0          0          0
+  k-stems: ok after -n †               0.7428       0.636..0.8614          0          0          0          0          0          0
+  ch-stems with a prefix †            0.01011    0.00854..0.01187          1          1          1          1          1          1
+  word-bigram gain (bits)            0.004545-0.0009669..0.007302     0.2988     0.1393     0.1874     0.4447     0.4323     0.1947
+  ending climate (mbit) †               168.7        76.02..223.8          0          0      9.849      10.12      9.192      15.37
+  core gain (bits) †                 0.002652 8.884e-05..0.003933     0.7515     0.4524     0.3945     0.8057     0.7927     0.3973
+  ending -> next core (bits) †        0.08158    0.07022..0.08727          0          0     0.2573    0.09959     0.1198     0.2676
+  four commonest cores †                0.535      0.3832..0.6699     0.0533    0.07791     0.1459     0.2175      0.261     0.3358
+  once: line start / inside             2.427        2.095..2.598     0.9574      1.024      1.065     0.9542      1.048     0.9462
+  outside the pattern †                0.2813      0.2095..0.3621          1          1     0.8196     0.7106     0.8366     0.6384
+  own repeated words                  0.01562   -0.02589..0.09866     0.6982     0.4045     0.2928     0.3964     0.4775     0.2117
+  words bound to a paragraph              1.1         1.03..1.179      1.783      1.645      1.474      1.436      1.687      1.561
+  15 measures of 36 keep all six out; without the measures made for the glyphs 7 of 25

@@ -2068,6 +2068,33 @@ Meze: dvě semínka na kontrolu, míra na hraně může přeskočit; šifra se s
 **Soubory:** `scripts/machines_rerank.py`, `data/machines_rerank_run.txt` (všech 73 strojů)
 
 
+### Šest jazyků se švem jako rukopis: je to týž jev?
+Námět RemoteFox. V jednotném měření má šev v rozsahu jazyka B šest textů z 83: amharština, ge'ez, maltština, sardština, tagalog, velština (C14). Rozbor zblízka: čím u nich šev vzniká a jestli má stejný tvar jako v rukopisu. Rukopis i jazyky stejnými funkcemi; kontroly: zamíchaná slova (šev nejvýš 0,006), druhá díla téhož jazyka, a u slabičného písma přepis do hlásek a obrácený pokus.
+
+**Výsledek:** **číslo je stejné, věc ne. Žádný ze šesti se s rukopisem neshodne ve všech čtyřech vlastnostech švu, v hloubce žádný.**
+
+| | co šev dělá | druhý znak proti prvnímu | bez 50 nejčastějších slov zbude | poslední znak proti celému slovu |
+|---|---|---|---|---|
+| rukopis B | rozprostřený přes slovník | 11 % | 69 % | 1,38 |
+| velština | pár krátkých slůvek (členy, spojky, slova měnící první hlásku): 87 % švu | 102–144 % | 33–45 % | 0,43 |
+| maltština | člen se spojovníkem: 60 % švu; z větší části dílo toho, jak čteme slova | 52–71 % | 101 % | 0,61 |
+| sardština | ustálené obraty a tvary podle začátku dalšího slova | 78 % | 41 % | 0,59 |
+| tagalog | `ng mga`, `ang mga` a zkrácené tvary; spojka `na` ho nedělá | 69 % | 49 % | 0,53 |
+| amharština, ge'ez | slabičné písmo: po přepisu do hlásek 0,255 → 0,022 až 0,054 | 57–92 % | 65–96 % | 1,27 a 1,50 |
+
+- **Hloubka je nejostřejší rozdíl.** V jazycích jde za předchozím slovem celé další slovo; druhý znak říká skoro tolik co první. V rukopisu nese šev první znak a druhý jen 11 % (0,027 bitu proti 0,11 až 0,32). Šev rukopisu je mělký: jeden znak z každé strany.
+- **V rukopisu je šev rozprostřený,** v jazycích ho nese pár slov. Bez padesáti nejčastějších slov zbude v rukopisu 69 %, ve velštině, sardštině a tagalogu třetina až polovina.
+- **Slabičné písmo:** šev i úzké rozpětí délky slov amharštiny a ge'ezu po přepisu do hlásek zmizí (rozpětí 1,51 → 2,52 až 3,03). Obráceně: 70 textů latinkou přepsaných tak, že slabika je jeden znak, dostane šev 0,567 (medián; z 0,074), tedy nad rozsah rukopisu u 66 ze 70, a rozpětí délky pod něj u 65. Obojí v rozsahu zároveň nemá žádný. Rukopis s 25 znaky a 1,89 bitu na znak slabičnému písmu neodpovídá (to má stovky znaků a 3,7 až 3,9 bitu).
+- **„V rozsahu rukopisu“ je vratké:** druhá díla týchž jazyků vyjdou mimo na obě strany (0,192 až 0,332).
+- **Šestice není rukopisu blíž než jazyky bez švu:** 5 až 12 měr z 36, nejbližší text bez švu má 13.
+- **Návaznost slov** mají všech šest 19 až 61krát nad horní mezí rukopisu a žádný ji slepením neztrácí snáz než ostatní jazyky.
+- **Směr:** obecný test, který jde použít i na jazyky, rukopis nerozhodne (začátek dalšího slova +6,3 %, konec předchozího +2,8 %; se znakem navíc obráceně). Dřívější „mění se začátek“ stojí na dělení slova, které na jazyky použít nejde.
+
+Meze: jeden text na jazyk (plus pět druhých děl); tři ze šesti jsou bible; výběr velšských a maltských slov je ze znalosti jazyka, sardské a tagalské sady až po pohledu na dvojice; úvaha, že v rukopisu nese šev vícznakový kus na kraji slova, není změřená. Recenze neproběhla.
+
+**Soubory:** `scripts/seam_languages.py`, `data/seam_languages_run.txt`, [dokument](docs/pozorovani/sev_v_jazycich.md), FAKTA C16 až C18
+
+
 ### Drží čtyři vyloučení šifer i po rozdělení slitých slov?
 Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
 

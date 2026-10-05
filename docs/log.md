@@ -3530,3 +3530,14 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - řetěz řádu 2: 84 % slov jsou skutečná slova B; měr v rozsahu 17–23 přes šest semínek. Rozlišující míry 12 / 13 / 15 / 17 / 14 mediánem, 9 / 10 / 12 / 14 / 12 přísně.
 - ověřeno: 10 náhodných uložených běhů, 1 900 čísel shodně; 8 z 822 je zaokrouhlení tabulky na čtyři místa.
 - neprověřeno: `found_spaces.py`, vyloučení, I31, vnitřky `cut_*`.
+
+### Šest jazyků se švem jako rukopis (`scripts/seam_languages.py`, `data/seam_languages_run.txt`, `data/seam_languages/`; `docs/pozorovani/sev_v_jazycich.md`; FAKTA C16 až C18, D6, D18; subagent)
+
+- měřené texty a šev: amharic_bible_nt 0,255; geez_bible_psalms 0,258; maltese_leipzig_news_2020 0,229; sardinian_carta_de_logu_1392 0,245; tagalog_bible_nt_1905 0,232; welsh_mabinogion_red_book 0,267. Druhá díla: ge'ez 0,315 a 0,332, velština 0,192 a 0,274, maltština 0,209. Zamíchaná slova nejvýš 0,006.
+- hloubka (druhý znak / první): B 11 %, velština 102–144, maltština 52–71, sardština 78, tagalog 69, amharština 92, ge'ez 57–72. Bez 50 nejčastějších slov: B 69 %, velština 33–45, sardština 41, tagalog 49, amharština 67, ge'ez 65–96, maltština 101.
+- velština: spouštěče mutace a člen 68 % hranic, 87 % švu; maltština: spojovník 16 % hranic, šev 1,349 proti 0,108, 60 % švu; tagalog bez `na`, `ng`, `nang` 0,233 (beze změny), `-g m-` 23 %.
+- přepis etiopského písma (38 souhlásek, 7 řádů; šestý řád dvojím čtením): amharština 0,255 → 0,054 / 0,022, rozpětí 1,51 → 2,52 / 3,03, délka 3,90 → 6,21 / 7,81; ge'ez 0,258 → 0,058 / 0,045.
+- obrácený pokus, 70 textů se slabikou jako znakem: šev 0,074 → 0,567; nad rozsahem B 66, v něm 2; rozpětí pod rozsahem 65; slabiky zamíchané ve slovech nechají 66 %.
+- měr z 36: tagalog 12 / 8, sardština 11 / 9, maltština 10 / 6, velština 10 / 7, amharština 8 / 11, ge'ez 5 / 7. Návaznost slov 0,139–0,445.
+- směr obecným testem u rukopisu nerozhodnut (+6,3 / +2,8 %).
+- → šev rukopisu je mělký a rozprostřený; v jazycích hluboký a nesený pár slovy nebo písmem.
