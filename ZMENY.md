@@ -4,7 +4,11 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026: nic neběží. Co z poslední práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
+Tři věci z oddílu „Teď“ v `TODO.md`, každou dělá subagent (od 5. 10. večer):
+
+- **Konec řádku:** `m` na konci řádku jako vrstva korpusu (a jestli jde uhodnout, zda stojí místo `r`, nebo `l`); co jsou slova na `-ly` a `-ry`, která tam stojí navíc; proč se ruka 1 chová jinak; oprava kontrol v `scripts/line_unit.py`.
+- **Koncovky, které si mění strany obliby archu:** je to obliba, malý klíč, nebo jen vedlejší účinek toho, že na konci řádku stojí `m` místo `l`? Kontrola se zasazeným klíčem i zasazenou oblibou.
+- **Nezávislá recenze dávek z 3. 10.** (stroje O, P, W, G, S, periody kol, syntéza): chyby v kódu, slabé kontroly, příliš silná tvrzení; co je do stroje S1 vloženo tabulkami z rukopisu; jestli test periody mřížku měněnou po arších opravdu nevidí.
 
 Hotové věci jsou hned níž.
 

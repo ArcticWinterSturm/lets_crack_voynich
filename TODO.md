@@ -90,6 +90,7 @@ Text jsme [četli očima](docs/pozorovani/SOUHRN.md), obrázky zatím jen u [lá
 - **Je herbář ruky 2 psaný jinou rukou než její lázně?** V několika rysech se podobá [ruce 5](PISARI.md#cim-se-lisi); rozhodlo by písmo na skenech.
 
 Pravidlo: pozorování, ne závěry; čtenář nesmí znát hypotézy projektu ani to, co řekli ostatní.
+- **Vyprávěcí hypotézy z obrázků (námět RemoteFox, 5. 10.).** Dát mnoha subagentům jen stránku s kresbami (případně pár dalších) a žádné informace z projektu, nechat každého napsat, co na obrázcích je a co se tam děje, třeba padesát čtení, a na konci hledat, v čem se shodnou. Podmínky, aby to mělo cenu: (1) agenti rukopis poznají a budou opakovat, co se o něm píše, takže shoda sama nic nedokazuje; zadat proto různé role (lazebník, lékárník, hvězdář, alchymista, padělatel) a chtít nejdřív popis toho, co je nakresleno a dá se spočítat, teprve potom výklad; text na výřezech zakrýt. (2) Každé čtení musí končit předpovědí, kterou jde změřit na textu: které stránky patří k sobě, v jakém pořadí jdou, kde se má vracet stejné slovo, která věc na kresbě by měla mít stejný popisek. (3) Vyhodnotit proti tomu, co už víme: pořadí archů, podobnost textu stránek, popisky (I28). Hodnotu má hlavně tam, kde jsme se dívaly nejmíň: lázně jako sled dějů, růžice (fRos), kosmologické kruhy, nádoby ve farmacii.
 
 ## 7. Čísla
 
