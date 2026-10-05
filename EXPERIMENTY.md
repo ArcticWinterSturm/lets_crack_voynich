@@ -2013,6 +2013,32 @@ Meze: velikost švu jde naladit a není to nález; počet měr dělá z velké �
 
 **Soubory:** `scripts/machines_selfsync.py`, `data/machines_selfsync_run.txt`, `docs/pozorovani/stroj_samosrovnani.md`
 
+### Dá stroj se samosrovnáním začátek řádku, oblibu archu a slova psaná jednou jako vedlejší účinek? (druhé kolo)
+Deset variant nejlepšího stroje prvního kola (P4), stejných deset textů, měřeno proti tabulkám z 5. 10. Začátek řádku: klidová poloha jako běžný řádek tabulky (P5), nebo řádek, který nabízí začátek každému tělu slova (P6). Arch a slova jednou: tři zápisy téže jednotky, mezi nimiž vybírá list seznamu na arch (P7, P12), oblíbený zápis, který se pomalu mění (P8), nebo občasný jiný zápis (P10, P13). Předpovědi zapsané před měřením; šest nevyšlo.
+
+**Výsledek:** **obliba archu z postupu padá, ale nejde dohromady s četnostmi slov. Okraje řádku a slova psaná jednou nepadají.**
+
+| stroj | měr z 36 (psaný / očištěný / opatrně / volně) | první slovo řádku se začátkem (uvnitř) | obliba koncovek (mbit) | z různých slov jednou | čtyři jádra | slova vázaná na úsek |
+|---|---|---|---|---|---|---|
+| rukopis B | kus mimo vzorek 21 až 28 | 88 % (59 %) | 169 | 65,8 % | 54 % | 1,10 |
+| P4, základ | 19 / 16 / 21 / 23 | 54 % (63 %) | 36 | 52,5 % | 40 % | 1,25 |
+| P5, klid jako běžný řádek tabulky | 19 / 15 / 21 / 23 | 70 % (62 %) | 36 | 52,1 % | 40 % | 1,25 |
+| P6, klid nabízí začátek každému tělu | 19 / 15 / 21 / 23 | 100 % (62 %) | 35 | 52,7 % | 40 % | 1,24 |
+| P7, tři zápisy, list na arch | 10 / 9 / 16 / 16 | 55 % (61 %) | 176 | 56,9 % | 25 % | 1,38 |
+| P8, oblíbený zápis se pomalu mění | 13 / 12 / 17 / 15 | 56 % (61 %) | 78 | 50,3 % | 25 % | 1,20 |
+| P10, občas jiný zápis | 12 / 10 / 18 / 17 | 54 % (61 %) | 30 | 54,5 % | 26 % | 1,25 |
+
+- **Obliba archu:** list seznamu na arch ji dá přesně (176 milibitů proti 169, v rozsahu ve všech deseti textech a čtyřech korpusech) a s ní i to, že se slovo vrací ob jedno (2,53 proti 2,47), což v prvním kole neměla žádná varianta.
+- **Cena:** každá varianta s víc zápisy ztratí časté tvary. Čtyři nejčastější jádra spadnou ze 40 na 25 až 30 % (rukopis 54 %), deset nejčastějších slov z 15 na 8 až 10 %, počet měr z 19 na 10 až 14. Platí to pro obě zkoušené stavby zápisů. Zásoba tvarů má jednu „hlavu“; kdo ji rozdá na tři, přijde o ni.
+- **Slova psaná jednou:** víc zápisů podíl skoro nezvedne (nejvýš 56,9 % proti 65,8 %). Stejně často užívané zápisy vyrábějí nová běžná slova, ne vzácná. S listem na arch přitom vzroste téma (slova vázaná na úsek 1,25 → 1,38).
+- **Začátek řádku:** klid jako běžný řádek tabulky dá směr, ne velikost (70 % proti 62 % uvnitř; rukopis 88 % proti 59 %). Sto procent dá jen řádek tabulky postavený právě tak, a to už není vedlejší účinek.
+- **Co na okrajích řádku nepadá:** druhé slovo řádku má začátků stejně jako slovo uvnitř (rukopis míň), slovo psané jednou nestojí častěji na začátku řádku (poměr 0,8 až 1,2 proti 2,4) a na konci řádku stroj nedělá nic (`m` na konci posledního slova ve 2,5 % proti 18,6 % v rukopisu).
+- **Pořadí řeči** se v tomhle kole neřešilo; zbývá 0,033 až 0,038 bitu proti 0,005.
+
+Počet zápisů, délka archu a četnost změn jsou zvolené jednou; dva zápisy nebo list lišící se jen u části jednotek by stály míň a daly oblibu slabší, rovnováha se nehledala. Deset textů, jedno semeno. Nezávislou recenzí neprošlo.
+
+**Soubory:** `scripts/machines_selfsync.py`, `data/machines_selfsync_run2.txt`, `docs/pozorovani/stroj_samosrovnani.md`
+
 ## 12. Lamače a přímé útoky
 
 ### Grafové párování jader se slovy jazyka

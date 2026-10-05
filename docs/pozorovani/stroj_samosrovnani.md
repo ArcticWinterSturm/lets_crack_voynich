@@ -4,6 +4,8 @@
 
 *Pozorování, 5. 10. 2026. Zadání RemoteFox: postavit a změřit postup psaní, u kterého pravidelnosti rukopisu vzniknou samy, bez toho, aby je písař hlídal ([požadavky z praxe](../../SIFRA.md#provedeni)). Skript `scripts/machines_selfsync.py`, výpis `data/machines_selfsync_run.txt`. Měřeno [systémem měření](../../SYSTEM.md) (36 měr, čtyři korpusy, rozsahy z půlek jazyka B), srovnání s [výsledky ostatních strojů](../system/vysledky_stroju.md).*
 
+**Druhé kolo (5. 10. v noci)** zkoušelo dostat z postupu začátek řádku, oblibu koncovek po arších a slova psaná jednou; je [na konci](#druhe-kolo). Krátce: začátek řádku jde jen zčásti (70 % proti 88 %), oblibu koncovek dá list seznamu na arch přesně (176 mbit proti 169), ale za cenu hlavy slovníku, a slova jednou nezvedne nic nad 57 %.
+
 ## Krátce
 
 - **Nápad:** řádek tabulky pro další slovo určuje poslední znak slova, které už na stránce stojí. Žádný skrytý stav. Na začátku řádku písma se začíná z pevné polohy.
@@ -220,6 +222,112 @@ Zapsané v hlavičce skriptu. První zkouška (dva texty, jen šev, slovník a n
 | obliba archu, shluky a slovo ob jedno nevyjdou | obliba a slovo ob jedno ne; shluky proti psanému textu vyšly z textu samy |
 | čtení zpět 100 % bez slévání, 97 až 99 % s ním, chyba 1,0 až 1,3 jednotky | ano; P4 96,6 % |
 
+## Druhé kolo
+
+Tři věci, které nejlepšímu stroji prvního kola (P4) chybějí, zkoušené jako vedlejší účinek postupu, ne jako pravidlo navíc. Všechny varianty stojí na P4 (kruh začátků podle posledního znaku, pásek, zvyk slévat). Výpis `data/machines_selfsync_run2.txt` (dvě volání skriptu za sebou: P4 až P11 a P12 až P14), stejných deset textů.
+
+**Měřeno proti novým tabulkám.** Během druhého kola se po druhé recenzi změnil `scripts/metrics.py`: slovník se počítá na 9 000 slovech místo 10 000 (posunuly se rozsahy dvou měr slovníku, ostatních 34 je stejných). P4 má proti novým tabulkám stejných 19 / 16 / 21 / 23 měr jako v prvním kole. Strop škály není 36: kus rukopisu proti rozsahu z jiného kusu má 21 až 28 měr. Srovnávací řádky ostatních strojů se v té době přeměřovaly, takže ve výpisu jsou ze staršího běhu (`machines_unmerged_*`).
+
+| stroj | co má navíc proti P4 | co si bere z rukopisu navíc |
+|---|---|---|
+| P5 | řádek písma začíná v tom řádku tabulky, po kterém je začátků nejvíc (žádný vlastní řádek pro klid) | nic |
+| P6 | klid je vlastní řádek, ve kterém kruh nemá prázdné místo, takže každé tělo dostane začátek | vzácnější začátky před tělem (nad 1 %): před `ch` to jsou `d`, `y`; před `k` `qo`, `o`, `y`; před `a` `d`, `s`, `o` |
+| P7 | každá jednotka má tři zápisy (stejné jádro, koncovka o 0, 1, 2 místa dál v pořadí četnosti); písař má na arch (30 řádků) jeden list seznamu s jedním z nich | pořadí šestnácti koncovek podle četnosti |
+| P8 | tytéž zápisy; písař drží u každé jednotky oblíbený a mění ho jednou za 50 použití | totéž |
+| P9 | P6 a P7 | obojí |
+| P10 | tytéž zápisy; písař píše první a v jednom použití z dvaceti sáhne po jiném | jako P7 |
+| P11 | P6 a P10 | obojí |
+| P12 | tři zápisy jen u nejčastějších jednotek (kolik těl v zásobě zbývá), zápis je celé tělo ze zásoby (dobové homofony); list na arch | nic |
+| P13 | zápisy jako P12; první a občas jiný | nic |
+| P14 | P6 a P12 | jako P6 |
+
+Čtení zpět zůstává: čtenář zná všechny zápisy téže jednotky.
+
+### Výsledky druhého kola
+
+Mediány přes deset textů; míry z podoby „jak je psán“, počet měr ve čtyřech korpusech.
+
+| stroj | měr z 36 | první slovo se začátkem / druhé / uvnitř | jednou: začátek řádku | obliba koncovek (mbit) | arch → zadní kus | shluky častých slov | z různých slov jednou | různých slov v 9 000 | čtyři jádra | vlastní opakovaná slova | slova vázaná na úsek | písmen zpět |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| rukopis B | | 88 / 48 / 59 % | 2,43 | 169 | 0,123 | 1,54 | 65,8 % | 1 732 | 54 % | 0,016 | 1,10 | |
+| rozsah | | | 2,10 až 2,60 | 76 až 224 | 0,039 až 0,165 | 1,07 až 1,89 | 62,5 až 69,5 % | 1 257 až 2 682 | 38 až 67 % | do 0,099 | 1,03 až 1,18 | |
+| P4 | 19 / 16 / 21 / 23 | 54 / 62 / 63 % | 1,23 | 36 | 0,031 | 1,13 | 52,5 % | 1 833 | 40 % | 0,097 | 1,25 | 96,6 % |
+| P5 | 19 / 15 / 21 / 23 | 70 / 63 / 62 % | 0,82 | 36 | 0,031 | 1,12 | 52,1 % | 1 758 | 40 % | 0,090 | 1,25 | 96,8 % |
+| P6 | 19 / 15 / 21 / 23 | 100 / 63 / 62 % | 1,22 | 35 | 0,030 | 1,16 | 52,7 % | 1 858 | 40 % | 0,088 | 1,24 | 97,0 % |
+| P7 | 10 / 9 / 16 / 16 | 55 / 61 / 61 % | 1,32 | **176** | 0,168 | 2,54 | 56,9 % | 2 927 | 25 % | 0,259 | 1,38 | 97,5 % |
+| P8 | 13 / 12 / 17 / 15 | 56 / 61 / 61 % | 1,29 | **78** | **0,062** | **1,32** | 50,3 % | 2 032 | 25 % | 0,113 | 1,20 | 97,1 % |
+| P9 | 10 / 10 / 15 / 15 | 100 / 61 / 61 % | 1,29 | **178** | 0,176 | 2,49 | 57,4 % | 2 987 | 25 % | 0,246 | 1,37 | 97,9 % |
+| P10 | 12 / 10 / 18 / 17 | 54 / 61 / 61 % | 1,14 | 30 | 0,030 | 1,15 | 54,5 % | 2 018 | 26 % | 0,106 | 1,25 | 98,0 % |
+| P11 | 13 / 10 / 15 / 17 | 100 / 60 / 61 % | 1,32 | 27 | 0,029 | 1,15 | 54,9 % | 2 091 | 26 % | 0,088 | 1,25 | 98,1 % |
+| P12 | 12 / 9 / 16 / 12 | 54 / 63 / 62 % | 1,36 | 69 | **0,067** | 2,33 | 53,5 % | 2 592 | 26 % | 0,131 | 1,28 | 98,0 % |
+| P13 | 14 / 12 / 16 / 18 | 54 / 60 / 60 % | 1,24 | 30 | 0,031 | 1,16 | 53,4 % | 1 931 | 30 % | 0,088 | 1,20 | 98,9 % |
+| P14 | 12 / 9 / 16 / 13 | 100 / 61 / 62 % | 1,34 | 72 | **0,062** | 2,44 | 52,8 % | 2 650 | 26 % | 0,158 | 1,30 | 98,5 % |
+
+Tučně jsou hodnoty tří měr archu, které jsou v rozsahu rukopisu. Jeden poškozený znak stojí 1,23 až 1,31 jednotky jako u P4.
+
+Okraje řádku, stejnou funkcí na rukopisu i na strojích (řádky aspoň pěti slov):
+
+| | první slovo psané jednou | poslední jednou | uvnitř jednou | poslední končí na `m` | uvnitř na `m` | poslední končí na `y` | uvnitř na `y` |
+|---|---|---|---|---|---|---|---|
+| rukopis B | 19,3 % | 20,3 % | 8,1 % | 18,6 % | 0,6 % | 42 % | 46 % |
+| P4 | 8,6 % | 7,1 % | 6,9 % | 2,5 % | 2,9 % | 44,5 % | 45,6 % |
+| P5 | 5,6 % | 7,1 % | 7,0 % | 2,6 % | 2,9 % | 45,0 % | 45,5 % |
+| P6 | 8,4 % | 7,2 % | 7,1 % | 2,7 % | 2,9 % | 44,8 % | 45,8 % |
+| P7 | 15,1 % | 12,5 % | 11,6 % | 3,8 % | 3,7 % | 43,4 % | 43,9 % |
+
+### 1. Začátek a konec řádku
+
+- **Klid jako běžný řádek tabulky (P5) dá směr, ne velikost.** První slovo má začátek nebo vysoký znak v 70 % případů proti 62 % uvnitř; rukopis 88 % proti 59 %. Víc z toho nejde: čtvrtina slov má tělo na `ch`, před kterým v běžném kruhu žádný začátek není.
+- **Klid, který nabízí začátek každému tělu (P6), dá 100 %,** tedy víc než rukopis. To už není vedlejší účinek: je to řádek tabulky postavený tak, aby začátek dal, a bere si z rukopisu vzácné začátky navíc. Písař při něm nic nehlídá, ale tabulku někdo takhle napsat musel.
+- **Druhé slovo řádku nepadá.** U všech variant má začátek stejně často jako slovo uvnitř (61 až 63 %); v rukopisu 48 % proti 59 % (A27). Druhé slovo se píše v řádku tabulky podle konce prvního slova a konec prvního slova se od jiných neliší.
+- **Slovo psané jednou na začátku řádku nepadá.** Poměr proti vnitřku 0,82 (P5) a 1,22 (P6) proti 2,43. První slovo je psané jednou v 5,6 až 8,6 % případů, uvnitř v 7 %; rukopis 19 % proti 8 %. Tvary z klidového řádku se z velké části shodují s tvary z jiných řádků, takže vzácné nejsou.
+- **Konec řádku: stroj tam nedělá nic a je to vidět.** Poslední slovo končí na `m` ve 2,5 % případů jako uvnitř (rukopis 18,6 % proti 0,6 %) a je psané jednou stejně často jako slovo uvnitř (rukopis 20 % proti 8 %, A29). Z tohohle postupu konec řádku nepadá; v rukopisu se na konci řádku se slovem něco dělá (A28).
+- **Počet měr se nehnul** (19 / 15 / 21 / 23): sada měr začátek řádku skoro nevidí.
+
+### 2. Obliba koncovek po arších
+
+- **List seznamu na arch (P7) ji dá přesně.** Obliba koncovek 176 mbit (rukopis 169), v rozsahu ve všech deseti textech a ve všech čtyřech korpusech. Arch → zadní kus 0,168 (rukopis 0,123; těsně nad rozsahem jak je psán, v rozsahu po řezu ve všech textech). K tomu vyšlo, co jsem nečekala: **slovo vracející se ob jedno** 2,53 (rukopis 2,47, v 8 textech z 10), které žádná varianta prvního kola neměla.
+- **Oblíbený zápis, který se pomalu mění (P8), ji dá slabší:** 78 mbit (dolní okraj rozsahu, v 5 textech z 10), arch → zadní kus 0,062 a shluky 1,32 v rozsahu ve všech textech.
+- **Občasný jiný zápis (P10) nedá nic** (30 mbit).
+- **Cena je hlava slovníku, u všech variant s víc zápisy.** Čtyři nejčastější jádra spadnou ze 40 na 25 až 30 % (rukopis 54 %), deset nejčastějších slov z 15 na 8 až 10 % (rukopis 23 %), slova mimo vzorec vzrostou z 37 na 47 až 56 %, bity na znak z 2,00 na 2,13 až 2,35. U listu na arch navíc: různých slov 2 927 (nad rozsahem), shluky 2,54 (moc), opakované dvojice 3,9krát (rukopis 1,24krát), protože uvnitř archu se drží stejná slova. Počet měr proto klesne z 19 na 10 až 14.
+- **Ta cena není vada jedné konstrukce.** Zkusila jsem dvě: tři koncovky k jednomu jádru (P7 až P11), kde se běžná jádra `k` a `ch` spotřebují po pěti jednotkách místo šestnácti, a celá těla ze zásoby jen pro nejčastější jednotky (P12 až P14), kde zbylé jednotky dostanou těla z konce seznamu. Obojí skončí na 25 až 30 %. Zásoba tvarů rukopisu má hlavu jen jednu; kdo ji rozdá třikrát, o ni přijde.
+
+### 3. Slova psaná jednou a téma
+
+- **Víc zápisů podíl skoro nezvedne.** Z 52,5 % (P4) na 56,9 % s listem na arch (P7), 54,5 % s občasným jiným zápisem (P10), 53,5 % s celými těly (P12); oblíbený zápis ho sníží na 50,3 % (P8). Rukopis 65,8 %, rozsah od 62,5 %; v rozsahu není žádný text žádné varianty jak je psán.
+- **Proč:** zápisy užívané stejně často vyrábějí nová běžná slova, ne vzácná. A občasný jiný zápis se u časté jednotky opakuje, takže taky není psaný jednou.
+- **Téma s listem na arch vzroste, jak hrozilo.** Vlastní opakovaná slova 0,097 → 0,259 (rozsah do 0,099), slova vázaná na úsek 1,25 → 1,38 (rozsah do 1,18). To je stejná potíž jako u glosáře S8: slovo, které žije jen na svém archu, vypadá jako téma. U oblíbeného zápisu (P8) a občasného jiného (P10) téma nevzroste (0,11 a 1,20 až 1,25).
+
+### Pořadí řeči
+
+Neřešeno. U P4 až P6 zbývá návaznost slov 0,033 až 0,038 bitu proti 0,005 (horní okraj rozsahu 0,007), tedy pětkrát víc; s listem na arch 0,06.
+
+### Co z druhého kola padlo samo a co ne
+
+- **Samo, a dobře:** obliba koncovek, arch → zadní kus a slovo ob jedno z listu seznamu na arch. Písař nic nehlídá, jen má před sebou jiný list.
+- **Samo, ale jen směr:** první slovo řádku má začátek častěji než vnitřek, když klid není vlastní řádek (70 % proti 62 %).
+- **Nepadá:** druhé slovo řádku, slovo psané jednou na okrajích řádku, `m` a `y` na konci řádku, podíl slov psaných jednou.
+- **Nejde dohromady:** obliba archu z víc zápisů a hlava slovníku. Nejlepší stroj podle počtu měr proto zůstává P4 (nebo P6 se začátkem na každém prvním slově), ne žádná varianta s oblibou archu.
+
+### Předpovědi druhého kola
+
+| předpověď | vyšlo |
+|---|---|
+| P5: první slovo se začátkem v 65 až 75 %, druhé jako uvnitř | ano: 70 %; 63 % proti 62 % |
+| P6: první slovo v 95 až 100 %, druhé jako uvnitř | ano: 100 %; 63 % proti 62 % |
+| P6: slovo jednou na začátku řádku 2 až 4krát častěji | **ne:** 1,22krát |
+| P6: o jednu až dvě míry víc než P4 jak je psán | **ne:** stejně (19) |
+| P7: obliba koncovek nad rozsahem (přes 250 mbit) | **ne:** 176, v rozsahu |
+| P7: o 8 až 12 bodů víc slov jednou | **ne:** o 4,4 bodu |
+| P7: téma vzroste mimo rozsah, deset nejčastějších slov klesne | ano: 0,259 a 1,38; 8,1 % |
+| P8: obliba 40 až 90 mbit, téma vzroste míň než u P7 | ano: 78; 1,20 |
+| P8: stejný zisk slov jednou jako P7 | **ne:** pokles o 2 body |
+| poslední slovo řádku se neliší od vnitřku | ano |
+| P10 (po zkoušce na dvou textech): 58 až 66 % slov jednou, o 20 až 35 % víc různých slov | **ne:** 54,5 %; o 10 % |
+| P12 až P14: čtyři jádra jako P4 | **ne:** 26 až 30 % |
+| P12: obliba 60 až 150 mbit, 2 300 až 2 900 různých slov, 50 až 56 % jednou | ano: 69; 2 592; 53,5 % |
+| P13: do dvou měr od P4 | **ne:** 14 proti 19 |
+
 ## Čím si nejsem jistá
 
 - **Kolik z výsledku je zásoba tvarů.** Stroje píšou tvary rukopisu v jeho četnostech. N0 bez postupu má 12 až 16 měr a zamíchaná písmena 11 až 18. Rozdíl P4 proti N0 je 7 / 2 / 7 / 7 měr.
@@ -229,6 +337,9 @@ Zapsané v hlavičce skriptu. První zkouška (dva texty, jen šev, slovník a n
 - **Pásek.** Čtení na přeskáčku díky viditelnému řádku tabulky jsem neověřila na lidech. Krok čtyři jsem zvolila jednou; jiné kroky jsem nezkoušela. Přeskládání slov má v `SIFRA.md` vlastní vyloučení (E7, E8, E15), proti kterým jsem pásek neměřila.
 - **Zvyk slévat** (slovo do dvou znaků, v polovině případů) je vymyšlený, ne změřený. Řez používá kusy rukopisu.
 - **Značka „začíná slovo“ v začátku slova** je moje volba, jak dát začátku nést vstup. Jiná volba dá jiný šev i jiné čtení hranic.
+- **Druhé kolo: tři zápisy a koncovka „o místo dál“ jsou jedna volba.** Dva zápisy místo tří, nebo list, který se liší jen u části jednotek, by hlavu slovníku stály míň a oblibu archu daly slabší; kde je rovnováha, jsem nehledala. Arch má u stroje 30 řádků, míra měří bloky po 100 a 300 slovech; s jinou délkou archu vyjdou jiná čísla.
+- **Druhé kolo: srovnávací řádky jiných strojů jsou ze staršího běhu** (texty strojů nesloučené, slovník na 10 000 slovech). Po doběhnutí přeměření je skript vezme z nových tabulek sám.
+- **Výpis druhého kola je ze dvou volání skriptu** a první pokus o něj spadl v souhrnu, protože se pod ním změnily tabulky; hodnoty v dokumentu jsou z opakovaného běhu proti novým tabulkám.
 - **Nezávislá recenze neproběhla.** Podle pravidel projektu má souhrn po delší samostatné práci jít před čtením do recenze se zadáním „hledej, co je špatně“.
 
 ## Co dál
@@ -237,11 +348,13 @@ Zapsané v hlavičce skriptu. První zkouška (dva texty, jen šev, slovník a n
 - **Poloha klidu a pořadí řádků.** Projít všech šest poloh klidu a podívat se, jestli některá dá první slovo řádku se začátkem v 84 % a druhé ve 39 % zároveň. Pokud ne, okraj řádku z tohohle postupu nepadá.
 - **Kolik vstupu nese začátek.** Rukopis má šev 0,24 a začátek jde hlavně s jádrem (D19). Stroj, kde začátek nese víc než jeden bit vstupu, by měl mít šev slabší; dá se spočítat, kolik bitů by to muselo být.
 - **Slova jednou.** Žádná varianta nad slabikami nepřesáhla 52 %. Zkusit jednotku mezi slabikou a slovem (nomenklátor 500 až 1 000 slov) spolu s páskem.
-- **Obliba archu.** Nepadá z ničeho, co jsem zkoušela, a klíč to podle H17 není. Zbývá zásoba tvarů, která se mění po arších (jiný seznam u jiného písaře nebo jiného archu).
+- **Obliba archu.** Druhé kolo: list seznamu na arch ji dá (176 mbit), ale rozdá hlavu slovníku. Zkusit list, který se od sousedního liší jen u části jednotek nebo jen u vzácnějších, a dva zápisy místo tří; a změřit proti H17, jestli takový list nevypadá jako klíč.
+- **Konec řádku a druhé slovo.** Z postupu nepadají. Konec řádku má v rukopisu vlastní zásah (A28); jako zvyk ruky by šel přidat, ale to už je pravidlo navíc.
 - **Recenze** tohohle dokumentu a skriptu.
 
 ## Soubory
 
 - `scripts/machines_selfsync.py`: stroje, čtení zpět, měření přes `scripts/metrics.py`
-- `data/machines_selfsync_run.txt`: celý výpis (110 běhů, hodnoty všech 36 měr, matice po textech)
+- `data/machines_selfsync_run.txt`: celý výpis prvního kola (110 běhů, hodnoty všech 36 měr, matice po textech)
+- `data/machines_selfsync_run2.txt`: výpis druhého kola (80 a 30 běhů, proti tabulkám z 5. 10.)
 - srovnávací řádky: `data/metrics/machines_*.tsv`

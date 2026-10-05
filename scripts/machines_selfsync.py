@@ -71,7 +71,67 @@ Predictions for the full run, written after those trials and before it:
 - Reading back: 100 % of letters without the gluing habit, 97 to 99 % with it, W2 under 95 % (words outside
   the book); one damaged glyph costs 1.0 to 1.3 units.
 
+Second round (5 Oct 2026, after the first was written up). Three things the best machine (P4) lacks, tried as
+by-products of the procedure and not as rules the scribe would watch; all on top of P4:
+  P5   the rest of the line start is no row of its own: the line starts in the row of the last glyph after
+       which the table has a beginning most often
+  P6   the rest is a row of its own in which every ring is the ring without the empty place, so every body is
+       offered a beginning (those seen before such a body in at least FRONT_FLOOR of the words)
+  P7   every unit has OPTIONS spellings (the same core with the ending 0, 1, 2 places further in the list of
+       endings by frequency); the scribe has one leaf of the list for a sheet (SHEET_LINES lines) with one of the
+       spellings of every unit on it
+  P8   the same spellings; the scribe keeps a favourite one for every unit and changes it once in 1 / DRIFT uses
+  P9   P6 and P7
+  P10  the same spellings; the scribe writes the first one and takes another in one use of 1 / SLIP (added
+       after the trial below)
+  P11  P6 and P10
+They take two more things from the manuscript: the rarer beginnings before a body (P6, P9, P10) and the list of
+the endings by frequency (P7 to P10). The reader knows all spellings of a unit, so nothing is lost in reading.
+Also measured, with nothing added to the machines: what the last word of a line ends in and how often the first
+and the last word of a line are words written once.
+
+Predictions for the second round, written before any of its machines was run:
+- P5: the first word has a beginning or a tall glyph in 65 to 75 % (bodies on ch get none), the second word as
+  inside; words once at the line start as often as inside (the row is not its own any more).
+- P6: the first word marked in 95 to 100 % (too many; the manuscript 88 %), the second word as inside, so
+  A27 does not fall out; once at the line start 2 to 4 times as often as inside; one or two measures more
+  than P4 as written, none more in the clean corpus, where the letter is taken off.
+- P7: ending climate above the range (over 250 mbit) and sheet -> back piece inside or above it; 8 to 12
+  points more of the different words once (about 60 %); words bound to a paragraph and own repeated words go
+  up and out of the range (the trouble of the glossary S8); top-10 coverage falls further.
+- P8: ending climate 40 to 90 mbit, the same gain in words once, words bound to a paragraph up less than P7.
+- The last word of a line ends in y or m as often as a word inside and is not once more often: the machines
+  do nothing there.
+- Reading back as P4 (96 to 97 % of letters). Word-bigram gain stays 0.03 to 0.05.
+Trial on two texts (the edge of the line, ending climate, vocabulary): P7 gave an ending climate of 168 and 171
+mbit, not above the range, and 2 990 to 3 210 different words with hardly more of them once; P8 fewer once than
+P4. Spellings used equally often make new common words, not rare ones. P10 was added for that, predicted before
+it was run: 58 to 66 % of the different words once, 20 to 35 % more different words than P4, top-10 coverage
+and ending climate as P4, words bound to a paragraph as P4.
+
+The spellings of P7 to P11 turned out to spoil the stock: three endings for one core use up the common cores
+(k, ch) after five units instead of sixteen, and the four commonest cores fall from 40 to 25 %. Three machines
+with spellings that leave the stock alone were added and measured in a second call, appended to the output:
+  P12  as P7, but only the commonest units have OPTIONS spellings (as many units as the stock has bodies to
+       spare, the homophones of the ciphers of the time) and a spelling is a whole body of the stock
+  P13  as P10 with the spellings of P12
+  P14  P6 and P12
+Predicted before they were run or tried: four cores as P4 (38 to 42 %); P12 ending climate 60 to 150 mbit,
+2 300 to 2 900 different words, 50 to 56 % of them once, top-10 coverage under 0.11, words bound to a paragraph
+above 1.3, 13 to 17 measures as written; P13 as P4 within one or two measures, one to three points more words
+once.
+
+The second round is measured after scripts/metrics.py was changed (5 Oct, second review): the vocabulary is
+counted on 9 000 words instead of 10 000 (the ranges of the two measures of the vocabulary moved, the other 34
+are the same), the text of a machine has its free variants merged after the layers (these machines write merged
+glyphs anyway), and a piece of the manuscript against a range made from another piece is printed as the ceiling
+of the scale. The rows of the machines measured before are read from metrics/machines_<corpus>.tsv, or, while
+those are being measured again, from the earlier run kept as metrics/machines_unmerged_<corpus>.tsv (texts not
+merged, vocabulary on 10 000 words); the output says which.
+
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/machines_selfsync.py > machines_selfsync_run.txt
+Second round:   PYTHONPATH=../scripts uv run --project .. python ../scripts/machines_selfsync.py P4 P5 P6 P7 P8 P9 P10 P11 > machines_selfsync_run2.txt
+                PYTHONPATH=../scripts uv run --project .. python ../scripts/machines_selfsync.py P12 P13 P14 >> machines_selfsync_run2.txt
 """
 
 from __future__ import annotations
@@ -83,6 +143,7 @@ import metrics
 import functools
 import statistics
 import machines_synthesis as ms
+from pathlib import Path
 from word_parts import split
 from lm_gain import read_text
 from collections import Counter
@@ -97,6 +158,11 @@ OUTPUT = 20000
 TAKEN = 40000
 VOWELS = "aeiouy"
 RING_FLOOR = 0.05
+FRONT_FLOOR = 0.01
+OPTIONS = 3
+SHEET_LINES = 30
+DRIFT = 0.02
+SLIP = 0.05
 ROW_FLOOR = 0.10
 GLUED_LENGTH = 2
 ERRORS = 50
@@ -104,8 +170,11 @@ LEAP = 4
 TALL = ("k", "p", "ckh", "cph")
 LONG_LINE = 5
 EVERY_WORD = 10**9
+SECOND_ROUND = ("P5", "P6", "P7", "P8", "P9", "P10", "P11", "P12", "P13", "P14")
 COMPARED = ("O2", "O10", "S1", "Naibbe", "recipe", "shuffled")
 MAIN = "written"
+KINDS = f"different words in {metrics.VOCABULARY}"
+KINDS_BEFORE = "different words in 10000"
 SHOWN = (
     "seam (bits)",
     "word boundary coupling",
@@ -114,12 +183,15 @@ SHOWN = (
     "coupling across line (mbit)",
     "of them once",
     "words written once",
-    "different words in 10000",
+    KINDS,
     "four commonest cores",
     "word-bigram gain (bits)",
     "once: line start / inside",
     "own repeated words",
     "words bound to a paragraph",
+    "ending climate (mbit)",
+    "sheet -> back piece (bits)",
+    "frequent words in bursts",
 )
 
 Word = tuple[str, ...]
@@ -130,8 +202,13 @@ Mark = tuple[Unit, bool]
 
 def main() -> None:
     codes = sys.argv[1:]
-    machines = [m for m in MACHINES if not codes or m.code in codes]
+    machines = [m for m in MACHINES if m.code in codes or not codes and m.code not in SECOND_ROUND]
     names = texts()
+    for stack in metrics.STACKS:
+        table_of(stack)
+        metrics.ranges(stack)
+        stored_medians(stack)
+
     describe_stock()
     print_stored_failures()
     jobs = [(m.code, name) for name in names for m in machines]
@@ -165,7 +242,7 @@ def print_stored_failures() -> None:
     """
     chain, plain = ("O2", "O10"), ("O1", "O3", "O6", "O9")
     stored, bounds = stored_medians(MAIN), metrics.ranges(MAIN)
-    table = metrics.stored_table(MAIN)
+    table = table_of(MAIN)
     print(f"\nO2 and O10 against the machines of the same rings without the chain ({MAIN}; ! = outside the range of B)")
     print(f"  {'measure':<34}{'B':>9}" + "".join(f"{code:>10}" for code in chain + plain))
     for name in bounds:
@@ -179,7 +256,7 @@ def run(job: tuple[str, str]) -> dict:
     code, name = job
     machine = next(m for m in MACHINES if m.code == code)
     written = write(machine, name)
-    values = {stack: metrics.measured(metrics.in_stack(written.text, stack), metrics.known_words(stack)) for stack in metrics.STACKS}
+    values = {stack: metrics.measured(metrics.merged(metrics.in_stack(written.text, stack)), metrics.known_words(stack)) for stack in metrics.STACKS}
     return {"machine": code, "name": name, "values": values, **read_back(machine, written, random.Random(name)), **line_edge(written.text)}
 
 
@@ -193,7 +270,8 @@ def write(machine: Machine, name: str) -> Written:
     if machine.shuffled:
         rng.shuffle(marks)
 
-    table = Table(machine, [unit for unit, _ in Counter(unit for unit, _ in marks).most_common()])
+    table = Table(machine, Counter(unit for unit, _ in marks).most_common())
+    habit = Habit(machine, rng)
     text, source, at, total, row = [], [], 0, 0, table.start
     while total < OUTPUT and at + 12 < len(marks):
         text.append([])
@@ -202,21 +280,22 @@ def write(machine: Machine, name: str) -> Written:
             if machine.rest:
                 row = table.start
 
-            line, row = written_line(machine, table, marks[at : at + size], row, rng)
+            habit.next_line()
+            line, row = written_line(machine, table, habit, marks[at : at + size], row, rng)
             source.append(marks[at : at + size])
             text[-1].append(line)
             at, total = at + size, total + len(line)
     return Written(text, source, table)
 
 
-def written_line(machine: Machine, table: Table, marks: list[Mark], row: int, rng: random.Random) -> tuple[list[Word], int]:
+def written_line(machine: Machine, table: Table, habit: Habit, marks: list[Mark], row: int, rng: random.Random) -> tuple[list[Word], int]:
     line, short = [], False
     known = [mark for mark in marks if table.word(row, *mark) is not None]
     if machine.leaps:
         known = [known[at] for at in leaps(len(known))]
 
     for unit, opens in known:
-        word = table.word(row, unit, opens)
+        word = table.word(row, unit, opens, habit.option(unit))
         if short and rng.random() < machine.glue:
             line[-1] = line[-1] + word
         else:
@@ -330,11 +409,15 @@ def with_damage(lines: list[list[Word]], table: Table, rng: random.Random) -> tu
 
 def line_edge(text: Text) -> dict[str, float]:
     """
-    The share of words that open with a beginning or a tall glyph, by the place in the line.
+    What the edges of the line do against its inside: the share of words that open with a beginning or a tall
+    glyph, that end in y or in m, and that are written once in the text.
     """
     lines = [line for paragraph in text for line in paragraph if len(line) >= LONG_LINE]
-    places = {"first word marked": [line[0] for line in lines], "second word marked": [line[1] for line in lines], "inside marked": [w for line in lines for w in line[2:-1]]}
-    return {name: sum(bool(split(w)[0]) or w[0] in TALL for w in words) / len(words) for name, words in places.items()}
+    counts = Counter(w for paragraph in text for line in paragraph for w in line)
+    places = {"first": [line[0] for line in lines], "second": [line[1] for line in lines], "inside": [w for line in lines for w in line[2:-1]], "last": [line[-1] for line in lines]}
+    kinds = {"marked": lambda w: bool(split(w)[0]) or w[0] in TALL, "ends in y": lambda w: w[-1] == "y", "ends in m": lambda w: w[-1] == "m", "once": lambda w: counts[w] == 1}
+    wanted = (("first", "marked"), ("second", "marked"), ("inside", "marked"), ("last", "ends in y"), ("inside", "ends in y"), ("last", "ends in m"), ("inside", "ends in m"), ("first", "once"), ("last", "once"), ("inside", "once"))
+    return {f"{place} {kind}": sum(map(kinds[kind], places[place])) / len(places[place]) for place, kind in wanted}
 
 
 def marks_of(name: str, unit: str, listed: int) -> list[Mark]:
@@ -362,7 +445,7 @@ def print_run(row: dict) -> None:
     values = row["values"][MAIN]
     print(
         f"  {row['machine']:<5}{row['name'][:30]:<32}{counts}  seam {values['seam (bits)']:.3f}  across {values['coupling across line (mbit)']:6.1f}  "
-        f"once {values['of them once']:.2f}  kinds {values['different words in 10000']:.0f}  back {row['letters back']:.3f}",
+        f"once {values['of them once']:.2f}  kinds {values[KINDS]:.0f}  back {row['letters back']:.3f}",
         flush=True,
     )
 
@@ -370,6 +453,9 @@ def print_run(row: dict) -> None:
 def summary(rows: list[dict], machines: list[Machine]) -> None:
     by_code = {m.code: [row for row in rows if row["machine"] == m.code] for m in machines}
     print("\nmeasures inside the range of B, of 36: by the medians over the texts (and the median of the counts of single texts, lowest to highest)")
+    print(f"  the rows of the machines measured before are read from {', '.join(stored_path(stack).name for stack in metrics.STACKS)}")
+    for stack in metrics.STACKS:
+        print(f"  {stack}: pieces of the manuscript against a range made from another piece: " + "; ".join(f"{label} {n}" for label, n in metrics.held_out(stack).items()))
     print(f"  {'machine':<10}" + "".join(f"{stack:>24}" for stack in metrics.STACKS))
     for code, mine in by_code.items():
         cells = []
@@ -402,16 +488,16 @@ def summary(rows: list[dict], machines: list[Machine]) -> None:
     for code, mine in by_code.items():
         print(f"  {code:<10}" + "".join(f"{statistics.median(row[key] for row in mine):>30.3f}" for key in keys))
 
-    print("\nthe edge of the line: words with a beginning or a tall glyph in front (medians over the texts)")
+    print("\nthe edges of the line: words with a beginning or a tall glyph in front (marked), ending in y or m, written once (medians over the texts)")
     manuscript = line_edge(corpus.paragraphs(metrics.STACKS[MAIN] + ("merged",), language="B"))
-    print(f"  {'':<14}" + "".join(f"{key:>22}" for key in manuscript))
-    print(f"  {'manuscript B':<14}" + "".join(f"{value:>22.3f}" for value in manuscript.values()))
+    print(f"  {'':<14}" + "".join(f"{key:>18}" for key in manuscript))
+    print(f"  {'manuscript B':<14}" + "".join(f"{value:>18.3f}" for value in manuscript.values()))
     for code, mine in by_code.items():
-        print(f"  {code:<14}" + "".join(f"{statistics.median(row[key] for row in mine):>22.3f}" for key in manuscript))
+        print(f"  {code:<14}" + "".join(f"{statistics.median(row[key] for row in mine):>18.3f}" for key in manuscript))
 
 
 def print_values(by_code: dict[str, list[dict]], stack: str, names: tuple[str, ...]) -> None:
-    bounds, table, stored = metrics.ranges(stack), metrics.stored_table(stack), stored_medians(stack)
+    bounds, table, stored = metrics.ranges(stack), table_of(stack), stored_medians(stack)
     print(f"\n{stack}: medians over the texts (! = outside the range of B)")
     print(f"  {'measure':<34}{'B':>9}{'low':>9}{'high':>9}" + "".join(f"{code:>10}" for code in (*by_code, *COMPARED)))
     for name in names:
@@ -436,82 +522,187 @@ def within(value: float, bounds: tuple[float, float]) -> bool:
 @functools.lru_cache
 def stored_medians(stack: str) -> dict[str, dict[str, float]]:
     """
-    The medians of the machines measured before, as metrics.py summary stored them.
+    The medians of the machines measured before, as metrics.py summary stored them; the vocabulary of the
+    earlier run, counted on more words, is kept under the name of today's measure.
     """
-    lines = [line.split("\t") for line in (metrics.STORE / f"machines_{stack}.tsv").read_text().splitlines()]
-    return {cells[0]: {name: float(cell) for name, cell in zip(lines[0][5:], cells[5:])} for cells in lines[1:]}
+    lines = [line.split("\t") for line in stored_path(stack).read_text().splitlines()]
+    names = [KINDS if name == KINDS_BEFORE else name for name in lines[0][5:]]
+    return {cells[0]: {name: float(cell) for name, cell in zip(names, cells[5:])} for cells in lines[1:]}
+
+
+def stored_path(stack: str) -> Path:
+    path = metrics.STORE / f"machines_{stack}.tsv"
+    return path if path.exists() else metrics.STORE / f"machines_unmerged_{stack}.tsv"
+
+
+@functools.lru_cache
+def table_of(stack: str) -> dict[str, dict[str, float]]:
+    """
+    The table of a corpus, read once at the start: the tables may be made again while the machines are written.
+    """
+    return metrics.stored_table(stack)
 
 
 @functools.lru_cache
 def stock() -> Stock:
     """
     What the machines take from the manuscript: words and bodies by frequency, the beginnings seen before a body
-    by its first glyph, and the last glyphs that get a row.
+    by its first glyph (the common ones with the empty one as rings, all but the empty one as fronts), the
+    endings by frequency, and the last glyphs that get a row.
     """
     words = [w for paragraph in corpus.paragraphs(metrics.STACKS[MAIN] + ("merged",), language="B") for line in paragraph for w in line]
-    bodies, before = Counter(), defaultdict(Counter)
+    bodies, before, endings = Counter(), defaultdict(Counter), Counter()
     for word in words:
         beginning, core, ending = split(word)
         bodies[core + ending] += 1
         before[(core + ending)[0]][beginning] += 1
+        endings[ending] += 1
 
-    rings = {}
+    rings, fronts = {}, {}
     for glyph, seen in sorted(before.items(), key=lambda item: -sum(item[1].values())):
         rings[glyph] = [beginning for beginning, n in seen.most_common() if n >= RING_FLOOR * sum(seen.values())]
+        fronts[glyph] = [beginning for beginning, n in seen.most_common() if beginning and n >= FRONT_FLOOR * sum(seen.values())]
     lasts = Counter(word[-1] for word in words)
     rows = [glyph for glyph, n in lasts.most_common() if n >= ROW_FLOOR * len(words)]
-    return Stock([w for w, _ in Counter(words).most_common()], [b for b, _ in bodies.most_common()], rings, rows)
+    return Stock([w for w, _ in Counter(words).most_common()], [b for b, _ in bodies.most_common()], rings, rows, fronts, [e for e, _ in endings.most_common()])
 
 
 class Table:
     """
     The aid of one machine for one text: in every row (the last glyph seen, or the line start) the word of every
-    unit, and the same read the other way.
+    unit in every spelling, and the same read the other way.
     """
 
-    def __init__(self, machine: Machine, units: list[Unit]) -> None:
+    def __init__(self, machine: Machine, counted: list[tuple[Unit, int]]) -> None:
         found = stock()
+        units = [unit for unit, _ in counted]
         self.rows = found.rows
         self.start = len(self.rows) + 1
         self.units: list[Unit] = []
-        self.cells: list[dict[tuple[Unit, bool], Word]] = [{} for _ in range(self.start + 1)]
+        self.cells: list[dict[tuple[Unit, bool, int], Word]] = [{} for _ in range(self.start + 1)]
         self.readings: list[dict[Word, Mark]] = [{} for _ in range(self.start + 1)]
         if machine.form == "ring":
-            self.fill_rings(units, found)
+            self.fill_rings(units, found, machine)
         else:
             self.fill_disc(units[: len(found.words)], found.words, turned=machine.form == "disc")
+
+        if machine.start == "common":
+            self.start = max(range(len(self.rows) + 1), key=lambda row: self.with_beginning(row, dict(counted)))
 
     def fill_disc(self, units: list[Unit], words: list[Word], turned: bool) -> None:
         self.units = units
         for row in range(self.start + 1):
             for rank, unit in enumerate(units):
                 word = words[(rank + row * turned) % len(units)]
-                self.cells[row][unit, True] = self.cells[row][unit, False] = word
+                self.cells[row][unit, True, 0] = self.cells[row][unit, False, 0] = word
                 self.readings[row][word] = (unit, None)
 
-    def fill_rings(self, units: list[Unit], found: Stock) -> None:
+    def fill_rings(self, units: list[Unit], found: Stock, machine: Machine) -> None:
         bodies = iter(found.bodies)
-        for unit in units:
+        spare = max(len(found.bodies) - len(units), 0) // max(machine.options - 1, 1)
+        for rank, unit in enumerate(units):
+            wanted = machine.options if not machine.whole or rank < spare else 1
+            kept = 0
             for body in bodies:
-                ring = found.rings[body[0]]
-                made = {(row, opens): ring[(row + opens) % len(ring)] + body for row in range(self.start + 1) for opens in (False, True)}
-                if any(self.readings[row].get(word, (unit,))[0] != unit for (row, _), word in made.items()):
+                made = self.cells_of(unit, spellings(body, found, 1 if machine.whole else machine.options), kept, found, machine)
+                if made is None:
                     continue
 
-                for (row, opens), word in made.items():
-                    self.cells[row][unit, opens] = word
-                    self.readings[row][word] = (unit, opens if len(ring) > 1 else None)
-                self.units.append(unit)
-                break
+                for (row, opens, option), (word, told) in made.items():
+                    self.cells[row][unit, opens, option] = word
+                    self.readings[row][word] = (unit, opens if told else None)
+                kept = max(option for _, _, option in made) + 1
+                if kept >= wanted:
+                    break
 
-    def word(self, row: int, unit: Unit, opens: bool) -> Word | None:
-        return self.cells[row].get((unit, opens))
+            if not kept:
+                continue
+
+            self.units.append(unit)
+            for row in range(self.start + 1):
+                for opens in (False, True):
+                    for option in range(kept, machine.options):
+                        self.cells[row][unit, opens, option] = self.cells[row][unit, opens, option % kept]
+
+    def cells_of(self, unit: Unit, spelled_bodies: list[Word], first: int, found: Stock, machine: Machine) -> dict | None:
+        """
+        The word of the unit in every row for each of the bodies, with whether the beginning tells if the unit
+        opens a word; None when a word is empty or already stands for another unit in its row.
+        """
+        made = {}
+        for option, spelled in enumerate(spelled_bodies, first):
+            for row in range(self.start + 1):
+                ring, turned = found.rings.get(spelled[:1] and spelled[0], [()]), row
+                if row == self.start and machine.start == "filled" and found.fronts.get(spelled[:1] and spelled[0]):
+                    ring, turned = found.fronts[spelled[0]], 0
+
+                for opens in (False, True):
+                    made[row, opens, option] = (ring[(turned + opens) % len(ring)] + spelled, len(ring) > 1)
+        if any(not word or self.readings[row].get(word, (unit,))[0] != unit for (row, _, _), (word, _) in made.items()):
+            return None
+
+        return made
+
+    def with_beginning(self, row: int, counts: dict[Unit, int]) -> float:
+        """
+        The share of the text that would be written with a beginning in the row, both marks taken as equal.
+        """
+        return sum(counts[unit] for (unit, _, _), word in self.cells[row].items() if split(word)[0])
+
+    def word(self, row: int, unit: Unit, opens: bool, option: int = 0) -> Word | None:
+        return self.cells[row].get((unit, opens, option))
 
     def reading(self, row: int, word: Word) -> Mark | None:
         return self.readings[row].get(word)
 
     def row_after(self, word: Word) -> int:
         return self.rows.index(word[-1]) if word[-1] in self.rows else len(self.rows)
+
+
+def spellings(body: Word, found: Stock, options: int) -> list[Word]:
+    """
+    The spellings of one unit: its body, and the same core with the endings next in the list by frequency.
+    """
+    if options == 1:
+        return [body]
+
+    ending = max((e for e in found.endings if e and body[-len(e) :] == e), key=len, default=())
+    core = body[: len(body) - len(ending)]
+    at = found.endings.index(ending)
+    return [core + found.endings[(at + k) % len(found.endings)] for k in range(options)]
+
+
+class Habit:
+    """
+    Which spelling of a unit the scribe takes: the one on the leaf of the list he has for the sheet, his
+    favourite one, which he changes now and then, or the first one with another now and then.
+    """
+
+    def __init__(self, machine: Machine, rng: random.Random) -> None:
+        self.machine = machine
+        self.rng = rng
+        self.lines = 0
+        self.leaf = 0
+        self.favourite: dict[Unit, int] = {}
+
+    def next_line(self) -> None:
+        if self.machine.habit == "sheet" and self.lines % SHEET_LINES == 0:
+            self.leaf = self.rng.randrange(self.machine.options)
+        self.lines += 1
+
+    def option(self, unit: Unit) -> int:
+        if self.machine.habit == "sheet":
+            return self.leaf
+
+        if self.machine.habit == "slip":
+            return self.rng.randrange(1, self.machine.options) if self.rng.random() < SLIP else 0
+
+        if self.machine.habit != "favourite":
+            return 0
+
+        if unit not in self.favourite or self.rng.random() < DRIFT:
+            self.favourite[unit] = self.rng.randrange(self.machine.options)
+        return self.favourite[unit]
 
 
 @dataclass(frozen=True)
@@ -525,6 +716,10 @@ class Machine:
     listed: int = 0
     leaps: bool = False
     shuffled: bool = False
+    start: str = "own"
+    options: int = 1
+    habit: str = ""
+    whole: bool = False
 
 
 @dataclass
@@ -540,6 +735,8 @@ class Stock:
     bodies: list[Word]
     rings: dict[str, list[Word]]
     rows: list[str]
+    fronts: dict[str, list[Word]]
+    endings: list[Word]
 
 
 MACHINES = (
@@ -554,6 +751,16 @@ MACHINES = (
     Machine("P3", "P1 with the line written by leaps", "syllable", "ring", leaps=True),
     Machine("P4", "P3 and short words glued", "syllable", "ring", glue=0.5, leaps=True),
     Machine("P1s", "control: P1 over shuffled units", "syllable", "ring", shuffled=True),
+    Machine("P5", "P4, the line starts in the row with most beginnings", "syllable", "ring", glue=0.5, leaps=True, start="common"),
+    Machine("P6", "P4, the rest offers a beginning to every body", "syllable", "ring", glue=0.5, leaps=True, start="filled"),
+    Machine("P7", "P4, three spellings, a leaf of the list for a sheet", "syllable", "ring", glue=0.5, leaps=True, options=OPTIONS, habit="sheet"),
+    Machine("P8", "P4, three spellings, a favourite kept for a while", "syllable", "ring", glue=0.5, leaps=True, options=OPTIONS, habit="favourite"),
+    Machine("P9", "P6 and P7", "syllable", "ring", glue=0.5, leaps=True, start="filled", options=OPTIONS, habit="sheet"),
+    Machine("P10", "P4, three spellings, the first one and another now and then", "syllable", "ring", glue=0.5, leaps=True, options=OPTIONS, habit="slip"),
+    Machine("P12", "P4, whole bodies as spellings of the commonest units, a leaf for a sheet", "syllable", "ring", glue=0.5, leaps=True, options=OPTIONS, habit="sheet", whole=True),
+    Machine("P13", "P4, the same spellings, the first one and another now and then", "syllable", "ring", glue=0.5, leaps=True, options=OPTIONS, habit="slip", whole=True),
+    Machine("P14", "P6 and P12", "syllable", "ring", glue=0.5, leaps=True, start="filled", options=OPTIONS, habit="sheet", whole=True),
+    Machine("P11", "P6 and P10", "syllable", "ring", glue=0.5, leaps=True, start="filled", options=OPTIONS, habit="slip"),
 )
 
 

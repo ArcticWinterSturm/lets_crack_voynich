@@ -1,0 +1,595 @@
+stock taken from B as written, free variants merged
+  words 3729, bodies 2667; rows by the last glyph: y, n, l, r, any other, line start
+  rings of beginnings by the first glyph of the body: k: qo o - y; ch: -; a: - d s; l: - o qo; p: - o qo y; r: - o; o: s d - q; y: - d; e: qo o - q d; d: o qo y; ckh: - qo o q; s: - o
+
+O2 and O10 against the machines of the same rings without the chain (written; ! = outside the range of B)
+  measure                                   B        O2       O10        O1        O3        O6        O9
+  bits per glyph                        1.887     2.27!    2.307!    2.212!    2.151!    2.102!    2.106!
+  positional rigidity                  0.8035    0.7869    0.7748    0.8063    0.8188     0.821     0.838
+  word length spread                    1.539    1.297!    1.301!    1.361!    1.365!    1.275!    1.318!
+  hapax share                          0.6582   0.1637!   0.2838!   0.3476!   0.1639!   0.1853!   0.1817!
+  type/token (9000 words)              0.1924  0.09978!   0.1249!   0.1221!  0.07956!  0.07433!  0.07556!
+  word boundary coupling               0.2389    0.115!   0.1251!  0.01819!  0.01792!   0.1059!   0.0252!
+  ending agreement (neighbours)          1.04    0.9905     0.992    1.136!     1.098     1.019     1.011
+  coupling inside line (mbit)           246.6    106.9!    111.7!    4.903!    4.887!    5.258!    6.265!
+  coupling across line (mbit)           4.892    -0.823    -2.996   -0.2129     6.894   -0.2171   -0.5355
+  last glyph / word as predictor        1.378    2.398!    2.488!   0.1022!  0.07973!   0.1227!   0.1053!
+  Zipf top-20 length ratio             0.9451   0.6885!    0.744!    0.8662   0.8215!     0.861   0.8164!
+  word entropy (bits)                   8.913     9.071     9.275     8.917     8.547    8.137!     8.276
+  top-10 word coverage                 0.2341    0.057!  0.05317!  0.08375!  0.08767!    0.1865    0.1735
+  k-stems: qok after -y                0.5886    0.5678   0.5257!    0.5551   0.5173!    0.5622    0.5499
+  k-stems: ok after -n                 0.7428   0.3375!   0.3659!   0.2712!   0.2774!    0.289!    0.292!
+  ch-stems with a prefix              0.01011        0!        0!  0.02453!        0!        0!        0!
+  repeated bigrams vs shuffled          1.242       1.5    1.689!    2.245!    2.114!     1.665    1.685!
+  word-bigram gain (bits)            0.004545  0.007122 0.009828!   0.1957!   0.2139!   0.1841!   0.2237!
+  ABA vs last-glyph chain               2.467   0.9252!    1.247!     2.357     2.703    1.392!    1.373!
+  frequent words in bursts              1.543    1.071!   0.9953!     1.375     1.326     1.134     1.784
+  ending climate (mbit)                 168.7    2.825!    5.311!    43.07!     89.85     180.3    228.4!
+  core gain (bits)                   0.002652  0.002093  0.002816  0.03587!  0.02552!  0.02403!  0.03144!
+  ending -> next core (bits)          0.08158  0.06505!  0.04022!  0.01047!  0.02737!  0.01576!  0.02231!
+  four commonest cores                  0.535    0.4616     0.452    0.4471    0.4643    0.5682    0.5214
+  different words in 9000                1732      911!     1153!     1142!      728!      680!      692!
+  of them once                         0.6582   0.1427!   0.2645!   0.3433!   0.1415!   0.1809!   0.1615!
+  words written once                   0.1054 0.003198!  0.01612!  0.02314! 0.003098! 0.003549! 0.003149!
+  once: line start / inside             2.427   0.4569!    71.19!    67.19!    0.808!        0!    0.793!
+  word length                           4.497    3.494!     3.54!    3.592!     3.51!    3.425!    3.461!
+  word length spread (all words)        1.575    1.301!    1.305!     1.36!    1.367!    1.289!    1.314!
+  outside the pattern                  0.2813        0!  0.01215!  0.02928!        0!        0!        0!
+  seam (bits)                          0.2445   0.1061!    0.111!  0.00516! 0.004991! 0.005033! 0.004905!
+  front ~ back piece (bits)            0.3255   0.0245!   0.0226!  0.03283!   0.0352!    0.3099   0.1503!
+  own repeated words                  0.01562         0         0  0.004505         0  0.004484         0
+  words bound to a paragraph              1.1    1.003!    1.008!    1.024!   0.9499!     1.034      1.05
+  sheet -> back piece (bits)           0.1234 0.004191! 0.004246!   0.04016   0.08447   0.2106!   0.2302!
+  O2: inside written 10 / clean 10 / careful 9 / loose 10
+  O10: inside written 7 / clean 8 / careful 10 / loose 9
+
+80 runs: 8 machines on 10 texts
+  P4   albanian_buzuku_meshari         written 20  clean 18  careful 20  loose 23  seam 0.336  across    8.2  once 0.55  kinds 1590  back 0.953
+  P5   albanian_buzuku_meshari         written 19  clean 17  careful 20  loose 23  seam 0.343  across    5.6  once 0.53  kinds 1516  back 0.962
+  P6   albanian_buzuku_meshari         written 19  clean 17  careful 20  loose 23  seam 0.342  across    5.8  once 0.54  kinds 1637  back 0.962
+  P7   albanian_buzuku_meshari         written 12  clean 10  careful 14  loose 17  seam 0.310  across   -5.4  once 0.59  kinds 2610  back 0.964
+  P8   albanian_buzuku_meshari         written 16  clean 13  careful 18  loose 17  seam 0.301  across   12.1  once 0.53  kinds 1877  back 0.953
+  P9   albanian_buzuku_meshari         written 13  clean 10  careful 15  loose 15  seam 0.290  across    5.4  once 0.58  kinds 2631  back 0.964
+  P10  albanian_buzuku_meshari         written 19  clean 11  careful 19  loose 20  seam 0.340  across    9.1  once 0.55  kinds 1708  back 0.972
+  P11  albanian_buzuku_meshari         written 13  clean 10  careful 18  loose 21  seam 0.342  across    2.2  once 0.57  kinds 1773  back 0.975
+  P4   breton_sarmoniou_quere          written 14  clean 13  careful 17  loose 17  seam 0.345  across    5.5  once 0.56  kinds 2314  back 0.974
+  P5   breton_sarmoniou_quere          written 13  clean 11  careful 18  loose 17  seam 0.341  across   -5.4  once 0.55  kinds 2228  back 0.979
+  P6   breton_sarmoniou_quere          written 14  clean 12  careful 18  loose 18  seam 0.349  across   -2.8  once 0.56  kinds 2358  back 0.982
+  P7   breton_sarmoniou_quere          written 10  clean  8  careful 18  loose 17  seam 0.326  across   -2.7  once 0.61  kinds 3349  back 0.965
+  P8   breton_sarmoniou_quere          written 11  clean  8  careful  7  loose 11  seam 0.341  across    9.3  once 0.52  kinds 2396  back 0.962
+  P9   breton_sarmoniou_quere          written  9  clean  8  careful 15  loose 16  seam 0.343  across   -1.6  once 0.62  kinds 3545  back 0.966
+  P10  breton_sarmoniou_quere          written 11  clean 10  careful 15  loose 17  seam 0.373  across    6.5  once 0.56  kinds 2346  back 0.972
+  P11  breton_sarmoniou_quere          written 11  clean 10  careful 14  loose 17  seam 0.361  across    5.2  once 0.56  kinds 2451  back 0.973
+  P4   frm_cent_nouvelles_nouvelles_1  written 15  clean 16  careful 19  loose 20  seam 0.336  across    6.9  once 0.53  kinds 1978  back 0.970
+  P5   frm_cent_nouvelles_nouvelles_1  written 17  clean 15  careful 20  loose 21  seam 0.342  across    3.9  once 0.53  kinds 1919  back 0.968
+  P6   frm_cent_nouvelles_nouvelles_1  written 18  clean 16  careful 19  loose 20  seam 0.343  across   -0.1  once 0.56  kinds 2098  back 0.972
+  P7   frm_cent_nouvelles_nouvelles_1  written 10  clean  9  careful 16  loose 18  seam 0.310  across   -2.3  once 0.60  kinds 3156  back 0.981
+  P8   frm_cent_nouvelles_nouvelles_1  written 13  clean 13  careful 17  loose 13  seam 0.337  across   -1.8  once 0.51  kinds 2153  back 0.980
+  P9   frm_cent_nouvelles_nouvelles_1  written 11  clean  8  careful 16  loose 18  seam 0.320  across   -3.0  once 0.61  kinds 3203  back 0.984
+  P10  frm_cent_nouvelles_nouvelles_1  written 12  clean 11  careful 16  loose 18  seam 0.345  across   -3.3  once 0.57  kinds 2154  back 0.983
+  P11  frm_cent_nouvelles_nouvelles_1  written 13  clean 13  careful 17  loose 16  seam 0.338  across   -0.8  once 0.57  kinds 2204  back 0.989
+  P4   judeocastilian_biblia_hebrea_r  written 20  clean 19  careful 21  loose 23  seam 0.304  across    2.1  once 0.55  kinds 1707  back 0.963
+  P5   judeocastilian_biblia_hebrea_r  written 20  clean 18  careful 21  loose 23  seam 0.309  across   -6.7  once 0.54  kinds 1637  back 0.965
+  P6   judeocastilian_biblia_hebrea_r  written 20  clean 19  careful 22  loose 24  seam 0.311  across    1.9  once 0.55  kinds 1781  back 0.959
+  P7   judeocastilian_biblia_hebrea_r  written 15  clean 12  careful 16  loose 14  seam 0.286  across    4.2  once 0.56  kinds 2640  back 0.973
+  P8   judeocastilian_biblia_hebrea_r  written 15  clean 15  careful 16  loose 14  seam 0.291  across    9.6  once 0.52  kinds 1917  back 0.969
+  P10  judeocastilian_biblia_hebrea_r  written 15  clean 15  careful 18  loose 18  seam 0.328  across   -7.3  once 0.57  kinds 1856  back 0.978
+  P9   judeocastilian_biblia_hebrea_r  written 14  clean 11  careful 17  loose 15  seam 0.286  across    1.9  once 0.58  kinds 2675  back 0.974
+  P11  judeocastilian_biblia_hebrea_r  written 16  clean 13  careful 16  loose 18  seam 0.322  across   -0.7  once 0.55  kinds 1879  back 0.980
+  P4   lithuanian_bible_nt_modern      written 13  clean 13  careful 16  loose 17  seam 0.278  across    4.8  once 0.52  kinds 2114  back 0.972
+  P5   lithuanian_bible_nt_modern      written 14  clean 14  careful 16  loose 19  seam 0.283  across   -7.0  once 0.52  kinds 2074  back 0.975
+  P6   lithuanian_bible_nt_modern      written 14  clean 13  careful 16  loose 18  seam 0.281  across    5.0  once 0.52  kinds 2203  back 0.977
+  P8   lithuanian_bible_nt_modern      written 12  clean 11  careful  9  loose 11  seam 0.277  across    6.2  once 0.45  kinds 2166  back 0.989
+  P7   lithuanian_bible_nt_modern      written  8  clean  8  careful 11  loose 12  seam 0.284  across    2.5  once 0.57  kinds 3440  back 0.986
+  P10  lithuanian_bible_nt_modern      written 11  clean 10  careful 14  loose 19  seam 0.301  across   -0.1  once 0.52  kinds 2264  back 0.993
+  P9   lithuanian_bible_nt_modern      written  8  clean  7  careful 13  loose 16  seam 0.282  across   -1.8  once 0.57  kinds 3488  back 0.987
+  P11  lithuanian_bible_nt_modern      written 13  clean 10  careful 13  loose 18  seam 0.293  across   -1.5  once 0.54  kinds 2344  back 0.992
+  P4   mdu_ars_moriendi_1488           written 18  clean 16  careful 20  loose 20  seam 0.289  across    3.1  once 0.56  kinds 1892  back 0.963
+  P5   mdu_ars_moriendi_1488           written 18  clean 16  careful 20  loose 21  seam 0.288  across   16.4  once 0.53  kinds 1793  back 0.968
+  P6   mdu_ars_moriendi_1488           written 17  clean 17  careful 21  loose 20  seam 0.289  across    2.1  once 0.54  kinds 1887  back 0.968
+  P8   mdu_ars_moriendi_1488           written 14  clean 11  careful 18  loose 14  seam 0.286  across    2.7  once 0.51  kinds 1984  back 0.985
+  P7   mdu_ars_moriendi_1488           written 10  clean  8  careful 16  loose 16  seam 0.296  across   -2.9  once 0.57  kinds 2837  back 0.981
+  P10  mdu_ars_moriendi_1488           written 13  clean 10  careful 15  loose 20  seam 0.324  across    3.0  once 0.56  kinds 2054  back 0.985
+  P9   mdu_ars_moriendi_1488           written  9  clean  8  careful 16  loose 17  seam 0.285  across    9.0  once 0.58  kinds 2967  back 0.980
+  P11  mdu_ars_moriendi_1488           written 12  clean 12  careful 14  loose 16  seam 0.322  across    9.1  once 0.55  kinds 2084  back 0.981
+  P4   occitan_legenda_aurea_tausend   written 18  clean 16  careful 21  loose 22  seam 0.335  across   -1.5  once 0.51  kinds 1774  back 0.974
+  P5   occitan_legenda_aurea_tausend   written 18  clean 16  careful 21  loose 22  seam 0.330  across    7.4  once 0.51  kinds 1724  back 0.978
+  P6   occitan_legenda_aurea_tausend   written 20  clean 17  careful 21  loose 22  seam 0.331  across    6.8  once 0.50  kinds 1829  back 0.976
+  P8   occitan_legenda_aurea_tausend   written 15  clean 13  careful 14  loose 15  seam 0.316  across   -6.3  once 0.48  kinds 2080  back 0.974
+  P7   occitan_legenda_aurea_tausend   written  8  clean  9  careful 16  loose 14  seam 0.307  across   -6.4  once 0.57  kinds 3017  back 0.977
+  P10  occitan_legenda_aurea_tausend   written 13  clean 12  careful 19  loose 18  seam 0.345  across   -7.6  once 0.54  kinds 1982  back 0.982
+  P9   occitan_legenda_aurea_tausend   written  9  clean 10  careful 15  loose 15  seam 0.300  across   -6.0  once 0.57  kinds 3007  back 0.982
+  P4   quechua_bible_nt_quichua        written 21  clean 21  careful 21  loose 24  seam 0.338  across    4.5  once 0.52  kinds 1404  back 0.950
+  P11  occitan_legenda_aurea_tausend   written 14  clean 11  careful 16  loose 18  seam 0.346  across    3.7  once 0.55  kinds 2098  back 0.982
+  P5   quechua_bible_nt_quichua        written 20  clean 20  careful 21  loose 24  seam 0.338  across    1.5  once 0.49  kinds 1323  back 0.956
+  P6   quechua_bible_nt_quichua        written 19  clean 21  careful 23  loose 24  seam 0.331  across   -4.8  once 0.51  kinds 1415  back 0.953
+  P7   quechua_bible_nt_quichua        written 14  clean 13  careful 20  loose 18  seam 0.290  across    6.8  once 0.53  kinds 2190  back 0.974
+  P8   quechua_bible_nt_quichua        written 16  clean 15  careful 20  loose 15  seam 0.293  across   -1.0  once 0.48  kinds 1635  back 0.957
+  P10  quechua_bible_nt_quichua        written 17  clean 16  careful 20  loose 22  seam 0.351  across    3.1  once 0.50  kinds 1504  back 0.977
+  P9   quechua_bible_nt_quichua        written 14  clean 14  careful 21  loose 18  seam 0.299  across    7.1  once 0.53  kinds 2333  back 0.974
+  P4   tagalog_bible_nt_1905           written 17  clean 16  careful 19  loose 21  seam 0.348  across   11.2  once 0.50  kinds 1285  back 0.962
+  P11  quechua_bible_nt_quichua        written 14  clean 14  careful 19  loose 20  seam 0.351  across   -5.1  once 0.50  kinds 1559  back 0.977
+  P5   tagalog_bible_nt_1905           written 16  clean 16  careful 19  loose 20  seam 0.348  across    5.4  once 0.51  kinds 1275  back 0.955
+  P6   tagalog_bible_nt_1905           written 15  clean 15  careful 19  loose 21  seam 0.344  across   11.2  once 0.50  kinds 1319  back 0.960
+  P7   tagalog_bible_nt_1905           written 13  clean 13  careful 18  loose 19  seam 0.278  across   -8.5  once 0.54  kinds 2115  back 0.972
+  P8   tagalog_bible_nt_1905           written 16  clean 15  careful 19  loose 17  seam 0.279  across   15.3  once 0.50  kinds 1484  back 0.966
+  P10  tagalog_bible_nt_1905           written 15  clean 13  careful 20  loose 20  seam 0.335  across   -1.8  once 0.51  kinds 1434  back 0.974
+  P9   tagalog_bible_nt_1905           written 13  clean 12  careful 20  loose 18  seam 0.303  across    1.7  once 0.52  kinds 2068  back 0.977
+  P11  tagalog_bible_nt_1905           written 13  clean 13  careful 20  loose 20  seam 0.337  across    3.0  once 0.51  kinds 1455  back 0.981
+  P4   vietnamese_bible_nt_1934        written 15  clean 12  careful 15  loose 17  seam 0.492  across    9.5  once 0.50  kinds 1955  back 0.976
+  P5   vietnamese_bible_nt_1934        written 16  clean 13  careful 16  loose 19  seam 0.497  across   -2.7  once 0.48  kinds 1827  back 0.982
+  P6   vietnamese_bible_nt_1934        written 13  clean 12  careful 16  loose 17  seam 0.489  across    7.0  once 0.49  kinds 1962  back 0.983
+  P7   vietnamese_bible_nt_1934        written  8  clean  7  careful 13  loose 12  seam 0.452  across   15.2  once 0.56  kinds 3097  back 0.987
+  P8   vietnamese_bible_nt_1934        written 13  clean 10  careful 14  loose 10  seam 0.472  across   10.5  once 0.48  kinds 2117  back 0.984
+  P10  vietnamese_bible_nt_1934        written 11  clean 10  careful 13  loose 13  seam 0.495  across    4.5  once 0.53  kinds 2124  back 0.989
+  P9   vietnamese_bible_nt_1934        written  9  clean  9  careful 15  loose 11  seam 0.450  across    2.9  once 0.54  kinds 3070  back 0.990
+  P11  vietnamese_bible_nt_1934        written 11  clean 10  careful 14  loose 14  seam 0.499  across    1.1  once 0.53  kinds 2189  back 0.987
+
+measures inside the range of B, of 36: by the medians over the texts (and the median of the counts of single texts, lowest to highest)
+  the rows of the machines measured before are read from machines_unmerged_written.tsv, machines_unmerged_clean.tsv, machines_unmerged_careful.tsv, machines_unmerged_loose.tsv
+  written: pieces of the manuscript against a range made from another piece: B2 against the range of B1 23; B1 against the range of B2 26; A against the range of B 24; hand 1 against the range of B 24
+  clean: pieces of the manuscript against a range made from another piece: B2 against the range of B1 25; B1 against the range of B2 28; A against the range of B 23; hand 1 against the range of B 23
+  careful: pieces of the manuscript against a range made from another piece: B2 against the range of B1 26; B1 against the range of B2 21; A against the range of B 18; hand 1 against the range of B 19
+  loose: pieces of the manuscript against a range made from another piece: B2 against the range of B1 25; B1 against the range of B2 21; A against the range of B 17; hand 1 against the range of B 16
+  machine                    written                   clean                 careful                   loose
+  P4                19 (17.5, 13-21)          16 (16, 12-21)        21 (19.5, 15-21)        23 (20.5, 17-24)
+  P5                19 (17.5, 13-20)          15 (16, 11-20)          21 (20, 16-21)          23 (21, 17-24)
+  P6                19 (17.5, 13-20)        15 (16.5, 12-21)        21 (19.5, 16-23)        23 (20.5, 17-24)
+  P7                   10 (10, 8-15)             9 (9, 7-13)          16 (16, 11-20)        16 (16.5, 12-19)
+  P8                13 (14.5, 11-16)           12 (13, 8-15)         17 (16.5, 7-20)          15 (14, 10-17)
+  P9                   10 (10, 8-14)          10 (9.5, 7-14)        15 (15.5, 13-21)          15 (16, 11-18)
+  P10                 12 (13, 11-19)          10 (11, 10-16)          18 (17, 13-20)        17 (18.5, 13-22)
+  P11                 13 (13, 11-16)        10 (11.5, 10-14)          15 (16, 13-20)          17 (18, 14-21)
+  O2                              10                      10                       9                      10
+  O10                              7                       8                      10                       9
+  S1                              18                      18                      17                      15
+  Naibbe                          19                      18                      15                      17
+  recipe                          25                      25                      29                      30
+  shuffled                        11                      12                      18                      17
+
+written: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high        P4        P5        P6        P7        P8        P9       P10       P11        O2       O10        S1    Naibbe    recipe  shuffled
+  bits per glyph                        1.887    1.792    2.056         2     1.979     2.007    2.336!    2.336!    2.353!    2.126!    2.123!     2.27!    2.307!    2.232!     2.051     1.846     2.013
+  positional rigidity                  0.8035   0.7601   0.8437    0.7921     0.796    0.7849    0.7714    0.7745    0.7685    0.7809    0.7772    0.7869    0.7748    0.7726    0.7689    0.8179    0.8067
+  word length spread                    1.539    1.457    1.703     1.493     1.493     1.487     1.651     1.628     1.646     1.492     1.485    1.297!    1.301!    1.448!    1.451!     1.458    1.353!
+  hapax share                          0.6582   0.6253   0.6953   0.5251!   0.5214!    0.527!   0.5685!   0.5032!   0.5743!   0.5446!   0.5485!   0.1637!   0.2838!   0.3944!   0.5336!   0.5362!  0.02505!
+  type/token (9000 words)              0.1924   0.1397    0.298    0.2037    0.1954    0.2064   0.3252!    0.2258   0.3319!    0.2242    0.2323  0.09978!   0.1249!    0.1676    0.2469    0.1596  0.05311!
+  word boundary coupling               0.2389   0.2138    0.289    0.2467    0.2822    0.2668    0.2397    0.2439    0.2467    0.2667    0.2687    0.115!   0.1251!   0.1111!  0.01622!   0.2085!   0.3016!
+  ending agreement (neighbours)          1.04   0.9826    1.102     1.006    0.9984    0.9995     1.002     1.002     1.003    0.9841    0.9981    0.9905     0.992     1.011     1.013     1.035     1.025
+  coupling inside line (mbit)           246.6    227.4    275.4    336.5!    339.3!    336.3!    302.3!    296.6!    300.7!    342.6!    339.5!    106.9!    111.7!    105.5!    4.928!    220.6!    377.8!
+  coupling across line (mbit)           4.892   -3.975    18.09     5.148     2.704     3.553    -2.522     7.758     1.768     1.478     1.668    -0.823    -2.996     2.759     2.222    0.4886      1.48
+  last glyph / word as predictor        1.378    0.963    1.829    2.791!    2.677!     2.75!    4.769!    3.972!    5.279!    2.701!    2.807!    2.398!    2.488!    3.068!   0.2038!    2.091!    3.362!
+  Zipf top-20 length ratio             0.9451   0.8457   0.9948    0.8696    0.8786    0.8807   0.7348!   0.8049!   0.7628!   0.8402!   0.8367!   0.6885!    0.744!    0.8728    0.9013    0.9825   0.6349!
+  word entropy (bits)                   8.913    8.172    9.512      9.46     9.367     9.506    10.79!    10.13!    10.87!    9.629!    9.709!     9.071     9.275     9.269     9.357      8.75      8.45
+  top-10 word coverage                 0.2341   0.1662    0.268   0.1491!   0.1595!   0.1541!  0.08142!   0.0995!  0.07575!   0.1461!   0.1468!    0.057!  0.05317!   0.1487!    0.2132    0.2004   0.0965!
+  k-stems: qok after -y                0.5886   0.5355   0.6342   0.3353!   0.3347!   0.3308!   0.3953!   0.3864!   0.3839!   0.3858!   0.3857!    0.5678   0.5257!     0.543   0.4639!     0.591        1!
+  k-stems: ok after -n                 0.7428    0.636   0.8614   0.3254!    0.338!   0.3245!   0.3856!   0.3505!   0.3662!    0.371!   0.3643!   0.3375!   0.3659!     0.707   0.3896!    0.7289        1!
+  ch-stems with a prefix              0.01011  0.00854  0.011870.0006576!0.0007123!0.0006347!0.0002618!        0!0.0003854!0.0009436!0.0005838!        0!        0!   0.01157  0.02972!   0.01005        0!
+  repeated bigrams vs shuffled          1.242    1.023     1.68     1.462     1.443     1.474    3.886!     1.93!    4.137!     1.486     1.484       1.5    1.689!     1.125     1.165     1.175     1.191
+  word-bigram gain (bits)            0.004545-0.0009669 0.007302  0.03627!  0.03802!  0.03261!   0.0605!  0.03086!  0.05877!  0.02383!  0.02578!  0.007122 0.009828! 0.0004395  0.005199  0.001541  0.004738
+  ABA vs last-glyph chain               2.467    1.678    2.861   0.8303!   0.7664!   0.9479!     2.528    1.549!     2.434   0.8565!   0.8457!   0.9252!    1.247!    1.224!   0.8789!    2.888!    1.553!
+  frequent words in bursts              1.543    1.074    1.887     1.133     1.116     1.156    2.543!     1.317    2.491!      1.15     1.146    1.071!   0.9953!     1.164   0.9281!     1.289     1.486
+  ending climate (mbit)                 168.7    76.02    223.8    35.55!    35.78!    34.67!     175.5     78.11     177.6     29.7!    27.36!    2.825!    5.311!    41.85!    -1.33!     160.2    304.7!
+  core gain (bits)                   0.0026528.884e-05 0.003933  0.001313  0.002227  0.002142  0.003923 0.006803! 0.005113!   0.0067! 0.006788!  0.002093  0.0028164.026e-05! 0.0003527  0.02499!        0!
+  ending -> next core (bits)          0.08158  0.07022  0.08727 0.009059!  0.01529!  0.01856! 0.002907!  0.01108!  0.01627!  0.01303!  0.01762!  0.06505!  0.04022! -0.02907!  0.02946!  0.06227!-0.0004678!
+  four commonest cores                  0.535   0.3832   0.6699    0.3975    0.4014    0.4011   0.2505!   0.2489!   0.2516!   0.2605!   0.2609!    0.4616     0.452    0.4374    0.4804    0.5169    0.5169
+  different words in 9000                1732     1257     2682      1833      1758      1858     2927!      2032     2987!      2018      2091      911!     1153!      1586      2340      1530      479!
+  of them once                         0.6582   0.6253   0.6953   0.5251!   0.5214!    0.527!   0.5685!   0.5032!   0.5743!   0.5446!   0.5485!   0.1427!   0.2645!   0.3845!   0.5198!   0.5294!  0.02083!
+  words written once                   0.1054  0.05183   0.2124   0.07064   0.06899    0.0722    0.1215   0.07813    0.1222   0.07902    0.0816 0.003198!  0.01612!  0.03555!   0.06855   0.05634   0.0002!
+  once: line start / inside             2.427    2.095    2.598    1.227!   0.8217!    1.224!    1.323!    1.292!    1.286!    1.135!    1.315!   0.4569!    71.19!    4.933!    0.971!     2.567       15!
+  word length                           4.497    4.166    4.869     4.691     4.737     4.769    4.976!    4.972!     5.05!    4.912!    5.008!    3.494!     3.54!    4.078!     4.659     4.537    3.625!
+  word length spread (all words)        1.575    1.447    1.709     1.496     1.501     1.497     1.654     1.645     1.656     1.486     1.484    1.301!    1.305!     1.447      1.46      1.47    1.365!
+  outside the pattern                  0.2813   0.2095   0.3621   0.3673!   0.3645!   0.3634!   0.5487!   0.5553!   0.5574!   0.4741!   0.4726!        0!  0.01215!   0.1221!    0.3014    0.2718   0.1479!
+  seam (bits)                          0.2445   0.2206   0.2769   0.3362!   0.3393!   0.3364!   0.3018!   0.2969!   0.2993!   0.3426!   0.3398!   0.1061!    0.111!   0.1053! 0.005065!   0.2201!   0.3773!
+  front ~ back piece (bits)            0.3255   0.1572   0.4819    0.2459    0.2749    0.2741    0.154!    0.2546    0.1587    0.3412    0.3591   0.0245!   0.0226!    0.4378    0.3382    0.2055    0.1668
+  own repeated words                  0.01562 -0.02589  0.09866   0.09685   0.08988   0.08784    0.259!   0.1126!   0.2455!   0.1059!   0.08784         0         0   0.02703  0.004505   0.3399!         0
+  words bound to a paragraph              1.1     1.03    1.179    1.246!    1.246!    1.238!     1.38!    1.197!    1.365!    1.249!    1.247!    1.003!    1.008!    1.268!   0.9756!    1.489!   0.9822!
+  sheet -> back piece (bits)           0.1234   0.0394   0.1653  0.03144!  0.03051!  0.03015!   0.1678!   0.06236   0.1758!  0.03013!  0.02948! 0.004191! 0.004246!   0.04473-0.0002141!    0.1079   0.2321!
+
+clean: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high        P4        P5        P6        P7        P8        P9       P10       P11        O2       O10        S1    Naibbe    recipe  shuffled
+  seam (bits)                          0.2424   0.2218   0.2705   0.3362!   0.3393!   0.3364!   0.3018!   0.2969!   0.2992!   0.3426!   0.3399!   0.1061!   0.1111!   0.1053! 0.005065!     0.22!   0.3768!
+  word boundary coupling               0.2193   0.1985    0.261    0.2495   0.2824!   0.2779!    0.2419     0.245    0.2588   0.2693!   0.2902!    0.115!   0.1157!   0.1074!  0.01622!    0.2018   0.3329!
+  coupling inside line (mbit)           243.6    226.9    269.2    336.5!    339.3!    336.3!    302.3!    296.6!    300.7!    342.6!    339.5!    106.9!    111.7!    105.5!    4.928!    220.6!    377.8!
+  last glyph / word as predictor        1.298   0.8886    1.765    2.738!    2.652!    2.615!    4.736!    3.907!    4.999!    2.662!    2.599!    2.398!    2.489!    2.946!   0.2038!    1.972!    3.077!
+  coupling across line (mbit)           6.233   -30.57    30.36     5.325     2.568     1.778    -2.474     5.043     2.557  -0.09971     1.615    -0.823   -0.8409     3.755     3.178    0.3956  -0.07639
+  of them once                         0.6533   0.6206   0.6977   0.5259!   0.5219!   0.5305!   0.5691!   0.5019!   0.5735!   0.5437!   0.5509!   0.1427!   0.1729!   0.3557!   0.5198!   0.5179!  0.05603!
+  words written once                  0.09828  0.04788   0.1991   0.07009   0.06896   0.07045    0.1207   0.07768    0.1192   0.07854    0.0792 0.003198! 0.005648!   0.0284!   0.06855   0.05284  0.00055!
+  different words in 9000                1595     1139     2507      1812      1758      1770     2907!      2021     2867!      2005      2000      911!      969!      1458      2340      1413      469!
+  four commonest cores                 0.5439   0.3883   0.6823    0.3995    0.4018    0.4012   0.2523!   0.2504!   0.2516!   0.2619!    0.261!    0.4616    0.4607    0.4458    0.4804    0.5245    0.5261
+  word-bigram gain (bits)            0.003825-0.0008483 0.006161  0.03594!  0.03801!  0.03346!  0.05798!  0.03067!  0.06223!  0.02441!  0.02827! 0.007122! 0.008795! 0.0003784  0.005199  0.001692  0.005402
+  once: line start / inside             2.108    1.623    2.351    1.137!   0.8111!    0.961!    1.262!    1.219!    1.041!    1.037!    1.003!   0.4569!    13.89!     2.053    0.971!    1.275!        3!
+  own repeated words                  0.01575-0.008772  0.06479  0.09685!  0.08988!  0.08784!    0.259!   0.1149!   0.2455!   0.1059!  0.08784!         0         0   0.02703  0.004505   0.3478!         0
+  words bound to a paragraph            1.045   0.9925    1.122    1.244!    1.249!    1.238!    1.376!    1.194!    1.362!    1.244!    1.248!     1.003     1.004    1.282!   0.9756!    1.505!   0.9821!
+  ending climate (mbit)                 167.8    83.78    219.1    35.61!    35.78!     34.5!     175.7    77.09!     176.8     30.8!     27.8!    2.825!    5.518!     40.5!   -1.899!     159.5    302.4!
+  sheet -> back piece (bits)           0.1298  0.04621   0.1716  0.03139!  0.03051!  0.03015!    0.1678   0.06232   0.1762!  0.03009!  0.02948! 0.004191!  0.00437!  0.04469!-0.0002141!    0.1075   0.2314!
+  frequent words in bursts              1.496    1.232    1.807    1.123!    1.117!    1.165!    2.542!     1.319    2.574!    1.144!    1.166!    1.071!    1.032!     1.15!   0.9281!      1.27     1.536
+
+careful: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high        P4        P5        P6        P7        P8        P9       P10       P11        O2       O10        S1    Naibbe    recipe  shuffled
+  seam (bits)                          0.3516   0.2928   0.4249     0.371    0.3693    0.3686    0.3357    0.3226    0.3397    0.3037    0.3016   0.1061!   0.1111!   0.1499!   0.1213!    0.3414    0.4137
+  word boundary coupling                0.291   0.2189   0.4352    0.3021    0.3378    0.3392    0.2984    0.2844    0.3237    0.2614    0.2844    0.115!   0.1157!   0.1446!   0.1203!    0.3081    0.3651
+  coupling inside line (mbit)           352.7    293.6      426     370.9     369.1     368.2     336.1     322.5     340.4     303.8     301.9    106.9!    111.7!    149.7!    121.5!     342.1     414.5
+  last glyph / word as predictor        1.167   0.8656    1.405     1.376     1.355     1.361    1.662!     1.342    1.621!      1.29     1.272    2.398!    2.489!     1.268    0.9353     1.325    2.376!
+  coupling across line (mbit)           7.903   -23.98    28.39     5.015     3.262     1.464    -1.165     4.179     1.815     1.562     2.046    -0.823   -0.8409     3.236     4.448    0.1711    0.5015
+  of them once                         0.6132   0.5825   0.6495   0.4891!   0.4735!   0.4975!   0.5394!   0.4635!   0.5492!   0.5067!   0.5202!   0.1427!   0.1729!   0.3187!   0.4849!   0.5159!  0.06516!
+  words written once                  0.04937  0.02486  0.09839   0.03231   0.03167   0.03249   0.06082   0.04115   0.06068   0.04072   0.04233 0.003198! 0.005648!  0.01831!   0.03771   0.030930.0004759!
+  different words in 9000                 941      696     1431     962.5       935     951.5     1569!      1260     1564!      1156      1178       911       969      1095     1467!       843      396!
+  four commonest cores                 0.7016   0.5862   0.8052     0.634    0.6358    0.6345   0.5301!   0.5058!   0.5304!   0.5294!    0.526!   0.4616!   0.4607!   0.4904!    0.6134    0.7141    0.7095
+  word-bigram gain (bits)             0.03091 0.005551  0.04359  0.08403!  0.08791!  0.08873!   0.1322!   0.1241!   0.1409!   0.1008!    0.111!  0.007122  0.008795    0.0108  0.05055!   0.02518   0.02045
+  once: line start / inside             2.568    1.963     2.87    1.375!    1.053!     1.32!    1.657!    1.635!    1.461!    1.319!    1.377!   0.4569!    13.89!     2.829    1.274!    1.949!    3.227!
+  own repeated words                 0.009836 -0.01158  0.05266   0.03855   0.04073   0.03819  0.09225!   0.05236  0.08679!   0.04002   0.04256         0         0  0.008197  0.003717   0.1942!         0
+  words bound to a paragraph            1.038   0.8985    1.107    1.172!    1.174!    1.123!    1.161!     1.16!    1.189!     1.16!    1.186!     1.003     1.004    1.235!     1.012    1.509!    0.9677
+  ending climate (mbit)                 160.7    81.39    200.4    28.69!    25.85!    27.08!     109.2    55.93!     107.5    20.79!    21.21!    2.825!    5.518!    38.27!  -0.9219!     142.6    220.9!
+  sheet -> back piece (bits)           0.1251  0.06161   0.1568  0.02523!  0.02225!  0.02317!    0.1049   0.0464!    0.1009  0.02589!  0.02478! 0.004191!  0.00437!  0.04112!0.0003232!     0.103    0.1275
+  frequent words in bursts              1.345     1.25    1.535    1.072!    1.086!    1.083!     1.76!    1.158!    1.748!    1.095!    1.074!    1.071!    1.032!    1.099!   0.9556!     1.413     1.347
+
+loose: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high        P4        P5        P6        P7        P8        P9       P10       P11        O2       O10        S1    Naibbe    recipe  shuffled
+  seam (bits)                          0.4083   0.3463   0.4999    0.4327    0.4376    0.4356    0.4657    0.4767    0.4636    0.4067    0.4058   0.1061!   0.1105!   0.1622!   0.1949!    0.4164    0.4198
+  word boundary coupling               0.3605   0.2962   0.4892      0.37    0.4087      0.41    0.4156    0.4355      0.43    0.3572    0.3818    0.115!   0.1155!   0.1556!    0.191!    0.3767    0.3695
+  coupling inside line (mbit)           409.9    350.3    499.7     432.4     437.8     435.4     466.8     476.5     464.4       407     405.6    106.9!    110.8!    162.1!    194.4!     417.1     421.2
+  last glyph / word as predictor        1.121   0.8693     1.38     1.321     1.316     1.307    1.548!    1.506!    1.514!     1.244     1.192    2.398!     2.52!     1.187    0.8732       1.2    2.379!
+  coupling across line (mbit)           7.454   -31.94    33.74     4.408    0.7638     2.556     -0.72     5.785     1.879    -0.384     1.935    -0.823   -0.6334     3.675     2.217   -0.4667   0.02062
+  of them once                         0.5403   0.5116   0.5673   0.4486!   0.4448!   0.4493!   0.5078!   0.4565!    0.506!   0.4581!   0.4782!   0.1427!   0.1667!   0.2655!   0.4255!   0.4443!  0.06533!
+  words written once                  0.03155  0.01262  0.06941   0.02452   0.02393   0.02534   0.04173   0.03087     0.042   0.02645   0.02676 0.003198! 0.004887!  0.01092!   0.02307   0.01895 0.000437!
+  different words in 9000                 794      630     1122     839.5       825       835     1276!      1058     1245!       918     937.5       911       963       989     1269!       700      396!
+  four commonest cores                 0.7276   0.6225   0.8222    0.6718    0.6721    0.6711    0.6236    0.6266    0.6268   0.6063!   0.6057!   0.4616!   0.4607!   0.5023!    0.6596    0.7609    0.7164
+  word-bigram gain (bits)             0.04491  0.02059  0.05706   0.1164!   0.1246!   0.1179!   0.1762!   0.2584!   0.1913!    0.184!   0.1985! 0.007122!  0.00884! 0.005448!  0.07101!   0.04642   0.02142
+  once: line start / inside             2.498    1.791    2.937    1.531!   0.9163!    1.149!     1.897     1.793    1.498!    1.424!    1.575!   0.4569!    10.08!     1.927    1.088!     1.934    3.227!
+  own repeated words                        0  -0.0163  0.03261     0.022   0.02048   0.01713  0.06497!  0.03899!  0.06083!   0.02026    0.0263         0         0  0.003731         0   0.1111!         0
+  words bound to a paragraph             1.04   0.9023    1.228     1.121     1.156     1.139     1.107     1.125      1.11     1.146     1.153     1.003     1.008     1.24!    0.9775     1.45!    0.9721
+  ending climate (mbit)                 159.4    64.11    217.2    25.64!    26.13!     25.4!      95.9     50.2!     99.01    23.34!    21.45!    2.825!     6.75!    38.28!   -1.968!     140.4    225.3!
+  sheet -> back piece (bits)           0.1308   0.0695   0.1614  0.02488!  0.02278!  0.02349!   0.09844  0.04441!   0.09538  0.02285!  0.02354! 0.004191! 0.004094!  0.04138!-0.0003444!    0.1051    0.1301
+  frequent words in bursts              1.332    1.226    1.538    1.075!    1.071!    1.068!     1.449    1.075!     1.448    1.088!    1.085!    1.071!    1.018!    1.154!   0.9478!     1.387     1.372
+
+in how many texts every measure is inside the range of B (written / clean / careful / loose)
+  measure                                      P4           P5           P6           P7           P8           P9          P10          P11
+  bits per glyph                          8/6/6/6      8/7/7/7      8/7/6/6      0/0/0/0      0/0/0/0      0/0/0/0      3/2/2/3      3/2/3/3
+  positional rigidity                 10/10/10/10  10/10/10/10  10/10/10/10    10/10/9/2    10/9/10/1   10/10/10/3   10/10/10/9  10/10/10/10
+  word length spread                    9/9/10/10    9/9/10/10    9/9/10/10      9/9/9/9      9/9/8/9      9/8/8/9    7/7/10/10    7/7/10/10
+  hapax share                             0/0/0/0      0/0/0/0      0/0/0/0      0/0/2/3      0/0/0/0      0/1/1/4      0/0/0/0      0/0/0/0
+  type/token (9000 words)               10/10/9/9    10/10/9/9    10/10/9/9      4/2/2/2    10/10/8/7      4/2/3/2  10/10/10/10  10/10/10/10
+  word boundary coupling                7/8/10/10      6/2/9/9      8/2/9/9     9/8/10/9    9/8/10/10     9/6/10/9    8/3/10/10    8/0/10/10
+  ending agreement (neighbours)         10/10/8/5    10/10/7/5    10/10/8/5    10/10/6/2    10/10/8/1    10/10/4/1      7/8/3/0     9/10/3/0
+  coupling inside line (mbit)             0/0/9/9      0/0/9/9      0/0/9/9     0/0/10/9      0/0/8/8     0/0/10/8     0/0/8/10     0/0/7/10
+  coupling across line (mbit)         10/10/10/10   7/10/10/10   9/10/10/10   7/10/10/10   9/10/10/10   9/10/10/10   8/10/10/10   9/10/10/10
+  last glyph / word as predictor          0/0/7/7     0/0/10/9      0/0/9/8      0/0/0/0      0/0/8/1      0/0/0/0    0/0/10/10    0/0/10/10
+  Zipf top-20 length ratio                8/8/1/2      7/6/2/2      8/8/3/3      0/0/0/0      1/0/0/0      1/1/0/0      4/4/1/5      3/4/1/3
+  word entropy (bits)                     5/4/8/9      8/5/8/9      5/5/8/9      0/0/0/0      2/1/0/2      0/0/0/0      4/4/5/8      4/4/4/8
+  top-10 word coverage                    3/3/3/7      4/4/3/7      3/5/3/7      0/0/0/0      0/0/0/0      0/0/0/0      3/3/5/9      3/3/5/8
+  k-stems: qok after -y                   1/2/1/1      2/2/2/2      2/2/1/2      1/2/1/1      1/1/1/1      1/1/1/1      2/2/1/2      2/2/1/2
+  k-stems: ok after -n                    0/0/0/0      0/0/0/0      0/1/1/1      0/0/1/0      0/0/0/0      0/0/1/0      1/1/1/1      0/0/1/0
+  ch-stems with a prefix                  0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/1      0/0/0/1      0/0/0/1      0/0/0/3      0/0/0/3
+  repeated bigrams vs shuffled           7/7/7/10     8/7/7/10     7/7/7/10      0/0/0/0      0/0/0/0      0/0/0/0      8/7/5/7      6/6/4/7
+  word-bigram gain (bits)                 0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/0
+  ABA vs last-glyph chain                 0/0/0/0      0/0/0/0      0/0/0/0      8/0/8/8      4/3/1/0     7/2/10/8      0/0/0/0      0/0/0/0
+  frequent words in bursts                7/2/0/0      8/1/0/0      7/3/0/0      0/0/0/6     10/6/3/0      0/0/0/6      9/1/0/0      6/1/0/0
+  ending climate (mbit)                   0/0/0/0      0/0/0/0      0/0/0/0  10/10/10/10      5/3/3/3  10/10/10/10      0/0/0/0      0/0/0/0
+  core gain (bits)                        8/8/9/8      8/9/9/7      7/7/9/7      4/3/9/0      2/2/9/0      3/3/9/0      3/2/8/1      3/3/7/0
+  ending -> next core (bits)              0/0/0/0      0/0/0/0      0/0/0/0      0/0/9/6      0/0/7/6     0/0/10/9      1/0/2/2      0/0/3/2
+  four commonest cores                   7/7/9/10     7/7/9/10     7/7/9/10      0/0/1/5      0/0/0/6      0/0/1/6      0/0/1/3      0/0/1/3
+  different words in 9000               10/10/9/9    10/10/9/9    10/10/9/9      4/2/2/2    10/10/8/7      4/2/3/2  10/10/10/10  10/10/10/10
+  of them once                            0/0/0/0      0/0/0/0      0/0/0/0      0/0/2/3      0/0/0/0      0/1/1/4      0/0/0/0      0/0/0/0
+  words written once                     9/9/8/10    8/10/8/10     8/9/8/10  10/10/10/10  10/10/10/10  10/10/10/10   9/10/10/10   9/10/10/10
+  once: line start / inside               0/0/0/0      0/0/0/0      0/0/0/0      0/0/0/7      0/0/0/5      0/0/0/1      0/0/0/0      0/0/0/0
+  word length                         10/10/10/10   10/9/10/10    8/8/10/10     4/3/10/8      3/3/7/8    2/2/10/10    4/3/10/10    2/2/10/10
+  word length spread (all words)      10/10/10/10    9/9/10/10  10/10/10/10    9/9/10/10      9/8/7/9    10/8/8/10    8/8/10/10    8/8/10/10
+  outside the pattern                     4/4/5/6      5/4/5/7      5/4/6/7      0/0/0/0      0/0/0/0      0/0/0/0      1/0/0/2      1/1/0/2
+  seam (bits)                             0/0/9/9      0/0/9/9      0/0/9/9     0/0/10/9      0/0/8/8     0/0/10/8     0/0/8/10     0/0/7/10
+  front ~ back piece (bits)           10/10/10/10  10/10/10/10  10/10/10/10      4/4/5/4   10/10/8/10      6/6/9/5    10/10/8/4      9/9/6/2
+  own repeated words                      5/2/8/8      6/3/7/9      6/3/9/8      0/0/1/1      4/1/5/3      0/0/1/2      4/2/7/7      6/2/5/6
+  words bound to a paragraph              2/1/3/9     0/1/3/10      1/1/3/9     0/0/1/10      3/1/2/9     0/0/3/10      2/0/4/9      0/1/3/9
+  sheet -> back piece (bits)              1/0/0/0      1/1/0/0      1/1/0/0    5/5/10/10     10/9/3/2    4/4/10/10      1/1/0/0      2/1/0/0
+
+outside the range of B by the medians
+  P4   written  hapax share, coupling inside line (mbit), last glyph / word as predictor, top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, seam (bits), words bound to a paragraph, sheet -> back piece (bits)
+  P4   clean    hapax share, coupling inside line (mbit), last glyph / word as predictor, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P4   careful  hapax share, Zipf top-20 length ratio, top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, words bound to a paragraph, sheet -> back piece (bits)
+  P4   loose    hapax share, Zipf top-20 length ratio, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, sheet -> back piece (bits)
+  P5   written  hapax share, coupling inside line (mbit), last glyph / word as predictor, top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, seam (bits), words bound to a paragraph, sheet -> back piece (bits)
+  P5   clean    hapax share, word boundary coupling, coupling inside line (mbit), last glyph / word as predictor, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P5   careful  hapax share, Zipf top-20 length ratio, top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, words bound to a paragraph, sheet -> back piece (bits)
+  P5   loose    hapax share, Zipf top-20 length ratio, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, sheet -> back piece (bits)
+  P6   written  hapax share, coupling inside line (mbit), last glyph / word as predictor, top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, seam (bits), words bound to a paragraph, sheet -> back piece (bits)
+  P6   clean    hapax share, word boundary coupling, coupling inside line (mbit), last glyph / word as predictor, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P6   careful  hapax share, Zipf top-20 length ratio, top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, words bound to a paragraph, sheet -> back piece (bits)
+  P6   loose    hapax share, Zipf top-20 length ratio, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), of them once, once: line start / inside, sheet -> back piece (bits)
+  P7   written  bits per glyph, hapax share, type/token (9000 words), coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, word length, outside the pattern, seam (bits), front ~ back piece (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P7   clean    bits per glyph, hapax share, type/token (9000 words), coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, word length, outside the pattern, seam (bits), front ~ back piece (bits), own repeated words, words bound to a paragraph
+  P7   careful  bits per glyph, hapax share, type/token (9000 words), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, four commonest cores, different words in 9000, of them once, once: line start / inside, outside the pattern, own repeated words, words bound to a paragraph
+  P7   loose    bits per glyph, positional rigidity, hapax share, type/token (9000 words), ending agreement (neighbours), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), core gain (bits), different words in 9000, of them once, outside the pattern, front ~ back piece (bits), own repeated words
+  P8   written  bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph
+  P8   clean    bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph
+  P8   careful  bits per glyph, hapax share, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), four commonest cores, of them once, once: line start / inside, outside the pattern, words bound to a paragraph, sheet -> back piece (bits)
+  P8   loose    bits per glyph, positional rigidity, hapax share, ending agreement (neighbours), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), of them once, outside the pattern, own repeated words, sheet -> back piece (bits)
+  P9   written  bits per glyph, hapax share, type/token (9000 words), coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P9   clean    bits per glyph, hapax share, type/token (9000 words), coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P9   careful  bits per glyph, hapax share, type/token (9000 words), ending agreement (neighbours), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, four commonest cores, different words in 9000, of them once, once: line start / inside, outside the pattern, own repeated words, words bound to a paragraph
+  P9   loose    bits per glyph, positional rigidity, hapax share, type/token (9000 words), ending agreement (neighbours), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), core gain (bits), different words in 9000, of them once, once: line start / inside, outside the pattern, front ~ back piece (bits), own repeated words
+  P10  written  bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P10  clean    bits per glyph, hapax share, word boundary coupling, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P10  careful  bits per glyph, hapax share, ending agreement (neighbours), Zipf top-20 length ratio, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, words bound to a paragraph, sheet -> back piece (bits)
+  P10  loose    bits per glyph, hapax share, ending agreement (neighbours), Zipf top-20 length ratio, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, front ~ back piece (bits), sheet -> back piece (bits)
+  P11  written  bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), words bound to a paragraph, sheet -> back piece (bits)
+  P11  clean    bits per glyph, hapax share, word boundary coupling, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P11  careful  bits per glyph, hapax share, ending agreement (neighbours), Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, words bound to a paragraph, sheet -> back piece (bits)
+  P11  loose    bits per glyph, hapax share, ending agreement (neighbours), Zipf top-20 length ratio, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, front ~ back piece (bits), sheet -> back piece (bits)
+
+reading back and the cost (medians over the texts; one glyph damaged in every 50th word)
+  machine                     letters back                    units back            word openings back  units lost per damaged glyph       units outside the table             glyphs per letter                    table size
+  P4                                 0.966                         0.964                         0.699                         1.268                         0.000                         1.719                      1779.500
+  P5                                 0.968                         0.967                         0.703                         1.261                         0.000                         1.734                      1779.500
+  P6                                 0.970                         0.968                         0.731                         1.278                         0.000                         1.751                      1779.500
+  P7                                 0.975                         0.974                         0.697                         1.308                         0.000                         1.816                      1733.500
+  P8                                 0.971                         0.970                         0.692                         1.296                         0.000                         1.814                      1733.500
+  P9                                 0.979                         0.978                         0.727                         1.251                         0.000                         1.860                      1733.500
+  P10                                0.980                         0.980                         0.698                         1.284                         0.000                         1.840                      1733.500
+  P11                                0.981                         0.980                         0.729                         1.231                         0.000                         1.873                      1733.500
+
+the edges of the line: words with a beginning or a tall glyph in front (marked), ending in y or m, written once (medians over the texts)
+                      first marked     second marked     inside marked    last ends in y  inside ends in y    last ends in m  inside ends in m        first once         last once       inside once
+  manuscript B               0.877             0.483             0.592             0.420             0.463             0.186             0.006             0.193             0.203             0.081
+  P4                         0.541             0.615             0.625             0.445             0.456             0.025             0.029             0.086             0.071             0.069
+  P5                         0.699             0.628             0.622             0.450             0.455             0.026             0.029             0.056             0.071             0.070
+  P6                         1.000             0.627             0.619             0.448             0.458             0.027             0.029             0.084             0.072             0.071
+  P7                         0.549             0.614             0.612             0.434             0.439             0.038             0.037             0.151             0.125             0.116
+  P8                         0.559             0.609             0.606             0.439             0.441             0.036             0.036             0.095             0.073             0.076
+  P9                         1.000             0.609             0.609             0.442             0.442             0.037             0.039             0.156             0.124             0.118
+  P10                        0.536             0.612             0.612             0.394             0.409             0.024             0.025             0.088             0.077             0.077
+  P11                        1.000             0.604             0.614             0.389             0.405             0.025             0.026             0.104             0.085             0.077
+stock taken from B as written, free variants merged
+  words 3729, bodies 2667; rows by the last glyph: y, n, l, r, any other, line start
+  rings of beginnings by the first glyph of the body: k: qo o - y; ch: -; a: - d s; l: - o qo; p: - o qo y; r: - o; o: s d - q; y: - d; e: qo o - q d; d: o qo y; ckh: - qo o q; s: - o
+
+O2 and O10 against the machines of the same rings without the chain (written; ! = outside the range of B)
+  measure                                   B        O2       O10        O1        O3        O6        O9
+  bits per glyph                        1.887     2.27!    2.307!    2.212!    2.151!    2.102!    2.106!
+  positional rigidity                  0.8035    0.7869    0.7748    0.8063    0.8188     0.821     0.838
+  word length spread                    1.539    1.297!    1.301!    1.361!    1.365!    1.275!    1.318!
+  hapax share                          0.6582   0.1637!   0.2838!   0.3476!   0.1639!   0.1853!   0.1817!
+  type/token (9000 words)              0.1924  0.09978!   0.1249!   0.1221!  0.07956!  0.07433!  0.07556!
+  word boundary coupling               0.2389    0.115!   0.1251!  0.01819!  0.01792!   0.1059!   0.0252!
+  ending agreement (neighbours)          1.04    0.9905     0.992    1.136!     1.098     1.019     1.011
+  coupling inside line (mbit)           246.6    106.9!    111.7!    4.903!    4.887!    5.258!    6.265!
+  coupling across line (mbit)           4.892    -0.823    -2.996   -0.2129     6.894   -0.2171   -0.5355
+  last glyph / word as predictor        1.378    2.398!    2.488!   0.1022!  0.07973!   0.1227!   0.1053!
+  Zipf top-20 length ratio             0.9451   0.6885!    0.744!    0.8662   0.8215!     0.861   0.8164!
+  word entropy (bits)                   8.913     9.071     9.275     8.917     8.547    8.137!     8.276
+  top-10 word coverage                 0.2341    0.057!  0.05317!  0.08375!  0.08767!    0.1865    0.1735
+  k-stems: qok after -y                0.5886    0.5678   0.5257!    0.5551   0.5173!    0.5622    0.5499
+  k-stems: ok after -n                 0.7428   0.3375!   0.3659!   0.2712!   0.2774!    0.289!    0.292!
+  ch-stems with a prefix              0.01011        0!        0!  0.02453!        0!        0!        0!
+  repeated bigrams vs shuffled          1.242       1.5    1.689!    2.245!    2.114!     1.665    1.685!
+  word-bigram gain (bits)            0.004545  0.007122 0.009828!   0.1957!   0.2139!   0.1841!   0.2237!
+  ABA vs last-glyph chain               2.467   0.9252!    1.247!     2.357     2.703    1.392!    1.373!
+  frequent words in bursts              1.543    1.071!   0.9953!     1.375     1.326     1.134     1.784
+  ending climate (mbit)                 168.7    2.825!    5.311!    43.07!     89.85     180.3    228.4!
+  core gain (bits)                   0.002652  0.002093  0.002816  0.03587!  0.02552!  0.02403!  0.03144!
+  ending -> next core (bits)          0.08158  0.06505!  0.04022!  0.01047!  0.02737!  0.01576!  0.02231!
+  four commonest cores                  0.535    0.4616     0.452    0.4471    0.4643    0.5682    0.5214
+  different words in 9000                1732      911!     1153!     1142!      728!      680!      692!
+  of them once                         0.6582   0.1427!   0.2645!   0.3433!   0.1415!   0.1809!   0.1615!
+  words written once                   0.1054 0.003198!  0.01612!  0.02314! 0.003098! 0.003549! 0.003149!
+  once: line start / inside             2.427   0.4569!    71.19!    67.19!    0.808!        0!    0.793!
+  word length                           4.497    3.494!     3.54!    3.592!     3.51!    3.425!    3.461!
+  word length spread (all words)        1.575    1.301!    1.305!     1.36!    1.367!    1.289!    1.314!
+  outside the pattern                  0.2813        0!  0.01215!  0.02928!        0!        0!        0!
+  seam (bits)                          0.2445   0.1061!    0.111!  0.00516! 0.004991! 0.005033! 0.004905!
+  front ~ back piece (bits)            0.3255   0.0245!   0.0226!  0.03283!   0.0352!    0.3099   0.1503!
+  own repeated words                  0.01562         0         0  0.004505         0  0.004484         0
+  words bound to a paragraph              1.1    1.003!    1.008!    1.024!   0.9499!     1.034      1.05
+  sheet -> back piece (bits)           0.1234 0.004191! 0.004246!   0.04016   0.08447   0.2106!   0.2302!
+  O2: inside written 10 / clean 10 / careful 9 / loose 10
+  O10: inside written 7 / clean 8 / careful 10 / loose 9
+
+30 runs: 3 machines on 10 texts
+  P12  albanian_buzuku_meshari         written 20  clean 17  careful 21  loose 23  seam 0.338  across    4.6  once 0.54  kinds 1592  back 0.953
+  P13  albanian_buzuku_meshari         written 20  clean 17  careful 20  loose 23  seam 0.336  across    1.6  once 0.54  kinds 1581  back 0.954
+  P14  albanian_buzuku_meshari         written 19  clean 17  careful 20  loose 23  seam 0.348  across    4.1  once 0.53  kinds 1608  back 0.961
+  P12  breton_sarmoniou_quere          written 13  clean 12  careful 18  loose 17  seam 0.342  across    4.2  once 0.57  kinds 2318  back 0.978
+  P13  breton_sarmoniou_quere          written 14  clean 12  careful 19  loose 17  seam 0.341  across    3.8  once 0.57  kinds 2317  back 0.978
+  P14  breton_sarmoniou_quere          written 15  clean 11  careful 17  loose 19  seam 0.346  across    5.9  once 0.55  kinds 2335  back 0.980
+  P13  frm_cent_nouvelles_nouvelles_1  written 13  clean 13  careful 16  loose 15  seam 0.293  across   -3.1  once 0.56  kinds 2137  back 0.992
+  P12  frm_cent_nouvelles_nouvelles_1  written 13  clean 13  careful 12  loose 12  seam 0.280  across    4.8  once 0.54  kinds 2792  back 0.983
+  P12  judeocastilian_biblia_hebrea_r  written 14  clean 11  careful 17  loose 15  seam 0.269  across   -6.0  once 0.56  kinds 2578  back 0.977
+  P14  frm_cent_nouvelles_nouvelles_1  written 13  clean 10  careful 12  loose 12  seam 0.271  across   -2.1  once 0.54  kinds 2964  back 0.988
+  P13  judeocastilian_biblia_hebrea_r  written 16  clean 14  careful 16  loose 19  seam 0.290  across    2.6  once 0.55  kinds 1798  back 0.986
+  P14  judeocastilian_biblia_hebrea_r  written 13  clean 10  careful 18  loose 15  seam 0.278  across   -0.2  once 0.56  kinds 2641  back 0.984
+  P12  lithuanian_bible_nt_modern      written 10  clean 10  careful 12  loose 12  seam 0.263  across    5.8  once 0.48  kinds 2927  back 0.991
+  P13  lithuanian_bible_nt_modern      written 13  clean 12  careful 12  loose 14  seam 0.269  across    6.3  once 0.51  kinds 2185  back 0.994
+  P12  mdu_ars_moriendi_1488           written 10  clean  9  careful 17  loose 14  seam 0.282  across    4.2  once 0.51  kinds 2607  back 0.986
+  P14  lithuanian_bible_nt_modern      written 10  clean  9  careful 13  loose 13  seam 0.277  across    3.1  once 0.49  kinds 3092  back 0.990
+  P13  mdu_ars_moriendi_1488           written 14  clean 12  careful 15  loose 16  seam 0.302  across    4.4  once 0.53  kinds 1936  back 0.993
+  P14  mdu_ars_moriendi_1488           written 13  clean 10  careful 18  loose 15  seam 0.285  across   -3.2  once 0.51  kinds 2660  back 0.987
+  P13  occitan_legenda_aurea_tausend   written 16  clean 13  careful 15  loose 16  seam 0.345  across   13.1  once 0.53  kinds 1926  back 0.995
+  P12  occitan_legenda_aurea_tausend   written 10  clean  8  careful 16  loose 14  seam 0.342  across    6.8  once 0.53  kinds 2813  back 0.983
+  P12  quechua_bible_nt_quichua        written 15  clean 14  careful 19  loose 19  seam 0.282  across    4.7  once 0.52  kinds 2191  back 0.968
+  P14  occitan_legenda_aurea_tausend   written 10  clean  9  careful 15  loose 12  seam 0.328  across    1.2  once 0.53  kinds 2851  back 0.988
+  P13  quechua_bible_nt_quichua        written 18  clean 14  careful 17  loose 17  seam 0.343  across    4.8  once 0.50  kinds 1458  back 0.982
+  P14  quechua_bible_nt_quichua        written 14  clean 13  careful 19  loose 20  seam 0.292  across    1.7  once 0.52  kinds 2249  back 0.974
+  P12  tagalog_bible_nt_1905           written 12  clean 13  careful 18  loose 19  seam 0.279  across    1.2  once 0.54  kinds 2041  back 0.974
+  P13  tagalog_bible_nt_1905           written 19  clean 16  careful 19  loose 17  seam 0.333  across   -2.0  once 0.53  kinds 1447  back 0.987
+  P14  tagalog_bible_nt_1905           written 13  clean 13  careful 19  loose 18  seam 0.277  across   -4.1  once 0.53  kinds 2091  back 0.975
+  P12  vietnamese_bible_nt_1934        written  8  clean  7  careful 13  loose 11  seam 0.428  across   -0.6  once 0.53  kinds 2928  back 0.990
+  P13  vietnamese_bible_nt_1934        written 11  clean 10  careful 11  loose 12  seam 0.473  across    4.1  once 0.52  kinds 2108  back 0.992
+  P14  vietnamese_bible_nt_1934        written  9  clean  9  careful 15  loose 10  seam 0.444  across   -0.8  once 0.53  kinds 2993  back 0.988
+
+measures inside the range of B, of 36: by the medians over the texts (and the median of the counts of single texts, lowest to highest)
+  the rows of the machines measured before are read from machines_unmerged_written.tsv, machines_unmerged_clean.tsv, machines_unmerged_careful.tsv, machines_unmerged_loose.tsv
+  written: pieces of the manuscript against a range made from another piece: B2 against the range of B1 23; B1 against the range of B2 26; A against the range of B 24; hand 1 against the range of B 24
+  clean: pieces of the manuscript against a range made from another piece: B2 against the range of B1 25; B1 against the range of B2 28; A against the range of B 23; hand 1 against the range of B 23
+  careful: pieces of the manuscript against a range made from another piece: B2 against the range of B1 26; B1 against the range of B2 21; A against the range of B 18; hand 1 against the range of B 19
+  loose: pieces of the manuscript against a range made from another piece: B2 against the range of B1 25; B1 against the range of B2 21; A against the range of B 17; hand 1 against the range of B 16
+  machine                    written                   clean                 careful                   loose
+  P12                12 (12.5, 8-20)          9 (11.5, 7-17)          16 (17, 12-21)        12 (14.5, 11-23)
+  P13                 14 (15, 11-20)          12 (13, 10-17)          16 (16, 11-20)        18 (16.5, 12-23)
+  P14                  12 (13, 9-19)            9 (10, 9-17)        16 (17.5, 12-20)          13 (15, 10-23)
+  O2                              10                      10                       9                      10
+  O10                              7                       8                      10                       9
+  S1                              18                      18                      17                      15
+  Naibbe                          19                      18                      15                      17
+  recipe                          25                      25                      29                      30
+  shuffled                        11                      12                      18                      17
+
+written: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high       P12       P13       P14        O2       O10        S1    Naibbe    recipe  shuffled
+  bits per glyph                        1.887    1.792    2.056    2.185!    2.134!    2.186!     2.27!    2.307!    2.232!     2.051     1.846     2.013
+  positional rigidity                  0.8035   0.7601   0.8437    0.7826    0.7967    0.7794    0.7869    0.7748    0.7726    0.7689    0.8179    0.8067
+  word length spread                    1.539    1.457    1.703     1.626     1.572     1.632    1.297!    1.301!    1.448!    1.451!     1.458    1.353!
+  hapax share                          0.6582   0.6253   0.6953   0.5352!   0.5336!   0.5283!   0.1637!   0.2838!   0.3944!   0.5336!   0.5362!  0.02505!
+  type/token (9000 words)              0.1924   0.1397    0.298    0.2881    0.2146    0.2945  0.09978!   0.1249!    0.1676    0.2469    0.1596  0.05311!
+  word boundary coupling               0.2389   0.2138    0.289    0.2219    0.2538    0.2393    0.115!   0.1251!   0.1111!  0.01622!   0.2085!   0.3016!
+  ending agreement (neighbours)          1.04   0.9826    1.102    0.9921    0.9988    0.9937    0.9905     0.992     1.011     1.013     1.035     1.025
+  coupling inside line (mbit)           246.6    227.4    275.4    282.9!    335.1!      289!    106.9!    111.7!    105.5!    4.928!    220.6!    377.8!
+  coupling across line (mbit)           4.892   -3.975    18.09     4.427     3.945    0.4772    -0.823    -2.996     2.759     2.222    0.4886      1.48
+  last glyph / word as predictor        1.378    0.963    1.829    4.184!    2.833!    4.164!    2.398!    2.488!    3.068!   0.2038!    2.091!    3.362!
+  Zipf top-20 length ratio             0.9451   0.8457   0.9948   0.8121!    0.8581   0.8132!   0.6885!    0.744!    0.8728    0.9013    0.9825   0.6349!
+  word entropy (bits)                   8.913    8.172    9.512    10.49!    9.545!    10.55!     9.071     9.275     9.269     9.357      8.75      8.45
+  top-10 word coverage                 0.2341   0.1662    0.268  0.07846!   0.1536!  0.08104!    0.057!  0.05317!   0.1487!    0.2132    0.2004   0.0965!
+  k-stems: qok after -y                0.5886   0.5355   0.6342   0.3926!   0.3735!     0.38!    0.5678   0.5257!     0.543   0.4639!     0.591        1!
+  k-stems: ok after -n                 0.7428    0.636   0.8614   0.4007!   0.3372!   0.3889!   0.3375!   0.3659!     0.707   0.3896!    0.7289        1!
+  ch-stems with a prefix              0.01011  0.00854  0.011870.0007088! 0.001291!0.0005998!        0!        0!   0.01157  0.02972!   0.01005        0!
+  repeated bigrams vs shuffled          1.242    1.023     1.68    3.429!     1.452    3.744!       1.5    1.689!     1.125     1.165     1.175     1.191
+  word-bigram gain (bits)            0.004545-0.0009669 0.007302  0.06278!   0.0282!  0.06208!  0.007122 0.009828! 0.0004395  0.005199  0.001541  0.004738
+  ABA vs last-glyph chain               2.467    1.678    2.861     2.341   0.9315!     1.896   0.9252!    1.247!    1.224!   0.8789!    2.888!    1.553!
+  frequent words in bursts              1.543    1.074    1.887    2.334!     1.164    2.439!    1.071!   0.9953!     1.164   0.9281!     1.289     1.486
+  ending climate (mbit)                 168.7    76.02    223.8    69.45!     29.7!    71.56!    2.825!    5.311!    41.85!    -1.33!     160.2    304.7!
+  core gain (bits)                   0.0026528.884e-05 0.003933 0.005975! 0.004411! 0.008078!  0.002093  0.0028164.026e-05! 0.0003527  0.02499!        0!
+  ending -> next core (bits)          0.08158  0.07022  0.08727 0.006469!  0.01726!  0.01405!  0.06505!  0.04022! -0.02907!  0.02946!  0.06227!-0.0004678!
+  four commonest cores                  0.535   0.3832   0.6699   0.2575!   0.3028!   0.2648!    0.4616     0.452    0.4374    0.4804    0.5169    0.5169
+  different words in 9000                1732     1257     2682      2592      1931      2650      911!     1153!      1586      2340      1530      479!
+  of them once                         0.6582   0.6253   0.6953   0.5352!   0.5336!   0.5283!   0.1427!   0.2645!   0.3845!   0.5198!   0.5294!  0.02083!
+  words written once                   0.1054  0.05183   0.2124   0.09225    0.0743   0.09561 0.003198!  0.01612!  0.03555!   0.06855   0.05634   0.0002!
+  once: line start / inside             2.427    2.095    2.598    1.361!    1.237!    1.344!   0.4569!    71.19!    4.933!    0.971!     2.567       15!
+  word length                           4.497    4.166    4.869    5.002!    5.047!    5.066!    3.494!     3.54!    4.078!     4.659     4.537    3.625!
+  word length spread (all words)        1.575    1.447    1.709     1.624     1.565     1.617    1.301!    1.305!     1.447      1.46      1.47    1.365!
+  outside the pattern                  0.2813   0.2095   0.3621   0.4942!   0.5002!   0.4902!        0!  0.01215!   0.1221!    0.3014    0.2718   0.1479!
+  seam (bits)                          0.2445   0.2206   0.2769   0.2821!   0.3344!   0.2886!   0.1061!    0.111!   0.1053! 0.005065!   0.2201!   0.3773!
+  front ~ back piece (bits)            0.3255   0.1572   0.4819     0.175    0.3293    0.1794   0.0245!   0.0226!    0.4378    0.3382    0.2055    0.1668
+  own repeated words                  0.01562 -0.02589  0.09866   0.1306!   0.08784   0.1577!         0         0   0.02703  0.004505   0.3399!         0
+  words bound to a paragraph              1.1     1.03    1.179    1.283!    1.197!    1.301!    1.003!    1.008!    1.268!   0.9756!    1.489!   0.9822!
+  sheet -> back piece (bits)           0.1234   0.0394   0.1653    0.0666  0.03129!   0.06229 0.004191! 0.004246!   0.04473-0.0002141!    0.1079   0.2321!
+
+clean: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high       P12       P13       P14        O2       O10        S1    Naibbe    recipe  shuffled
+  seam (bits)                          0.2424   0.2218   0.2705   0.2821!   0.3343!   0.2886!   0.1061!   0.1111!   0.1053! 0.005065!     0.22!   0.3768!
+  word boundary coupling               0.2193   0.1985    0.261    0.2251     0.254    0.2537    0.115!   0.1157!   0.1074!  0.01622!    0.2018   0.3329!
+  coupling inside line (mbit)           243.6    226.9    269.2    282.9!    335.1!      289!    106.9!    111.7!    105.5!    4.928!    220.6!    377.8!
+  last glyph / word as predictor        1.298   0.8886    1.765    4.163!    2.825!     3.86!    2.398!    2.489!    2.946!   0.2038!    1.972!    3.077!
+  coupling across line (mbit)           6.233   -30.57    30.36     2.472     3.197     1.751    -0.823   -0.8409     3.755     3.178    0.3956  -0.07639
+  of them once                         0.6533   0.6206   0.6977   0.5369!    0.532!   0.5281!   0.1427!   0.1729!   0.3557!   0.5198!   0.5179!  0.05603!
+  words written once                  0.09828  0.04788   0.1991    0.0919    0.0737   0.09138 0.003198! 0.005648!   0.0284!   0.06855   0.05284  0.00055!
+  different words in 9000                1595     1139     2507     2572!      1920     2524!      911!      969!      1458      2340      1413      469!
+  four commonest cores                 0.5439   0.3883   0.6823   0.2606!   0.3035!   0.2648!    0.4616    0.4607    0.4458    0.4804    0.5245    0.5261
+  word-bigram gain (bits)            0.003825-0.0008483 0.006161  0.06133!  0.02795!   0.0672! 0.007122! 0.008795! 0.0003784  0.005199  0.001692  0.005402
+  once: line start / inside             2.108    1.623    2.351     1.24!    1.176!    1.002!   0.4569!    13.89!     2.053    0.971!    1.275!        3!
+  own repeated words                  0.01575-0.008772  0.06479   0.1351!  0.08784!   0.1577!         0         0   0.02703  0.004505   0.3478!         0
+  words bound to a paragraph            1.045   0.9925    1.122     1.28!    1.199!    1.302!     1.003     1.004    1.282!   0.9756!    1.505!   0.9821!
+  ending climate (mbit)                 167.8    83.78    219.1     69.9!     29.7!    71.47!    2.825!    5.518!     40.5!   -1.899!     159.5    302.4!
+  sheet -> back piece (bits)           0.1298  0.04621   0.1716   0.06679  0.03129!   0.06232 0.004191!  0.00437!  0.04469!-0.0002141!    0.1075   0.2314!
+  frequent words in bursts              1.496    1.232    1.807    2.334!     1.16!    2.482!    1.071!    1.032!     1.15!   0.9281!      1.27     1.536
+
+careful: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high       P12       P13       P14        O2       O10        S1    Naibbe    recipe  shuffled
+  seam (bits)                          0.3516   0.2928   0.4249    0.3341    0.3598    0.3292   0.1061!   0.1111!   0.1499!   0.1213!    0.3414    0.4137
+  word boundary coupling                0.291   0.2189   0.4352    0.2879    0.3152    0.3247    0.115!   0.1157!   0.1446!   0.1203!    0.3081    0.3651
+  coupling inside line (mbit)           352.7    293.6      426     334.4     359.9     329.7    106.9!    111.7!    149.7!    121.5!     342.1     414.5
+  last glyph / word as predictor        1.167   0.8656    1.405     1.393      1.27     1.357    2.398!    2.489!     1.268    0.9353     1.325    2.376!
+  coupling across line (mbit)           7.903   -23.98    28.39     3.114     4.409     1.677    -0.823   -0.8409     3.236     4.448    0.1711    0.5015
+  of them once                         0.6132   0.5825   0.6495   0.5132!   0.4989!   0.5055!   0.1427!   0.1729!   0.3187!   0.4849!   0.5159!  0.06516!
+  words written once                  0.04937  0.02486  0.09839   0.04132   0.03858   0.04171 0.003198! 0.005648!  0.01831!   0.03771   0.030930.0004759!
+  different words in 9000                 941      696     1431      1310      1116      1326       911       969      1095     1467!       843      396!
+  four commonest cores                 0.7016   0.5862   0.8052   0.5523!   0.5428!   0.5529!   0.4616!   0.4607!   0.4904!    0.6134    0.7141    0.7095
+  word-bigram gain (bits)             0.03091 0.005551  0.04359   0.1205!   0.1602!    0.131!  0.007122  0.008795    0.0108  0.05055!   0.02518   0.02045
+  once: line start / inside             2.568    1.963     2.87    1.573!    1.418!    1.431!   0.4569!    13.89!     2.829    1.274!    1.949!    3.227!
+  own repeated words                 0.009836 -0.01158  0.05266   0.04721   0.04337  0.05336!         0         0  0.008197  0.003717   0.1942!         0
+  words bound to a paragraph            1.038   0.8985    1.107    1.164!     1.15!    1.175!     1.003     1.004    1.235!     1.012    1.509!    0.9677
+  ending climate (mbit)                 160.7    81.39    200.4    56.66!    24.29!    49.94!    2.825!    5.518!    38.27!  -0.9219!     142.6    220.9!
+  sheet -> back piece (bits)           0.1251  0.06161   0.1568  0.05308!  0.02701!  0.04976! 0.004191!  0.00437!  0.04112!0.0003232!     0.103    0.1275
+  frequent words in bursts              1.345     1.25    1.535      1.29    1.105!      1.31    1.071!    1.032!    1.099!   0.9556!     1.413     1.347
+
+loose: medians over the texts (! = outside the range of B)
+  measure                                   B      low     high       P12       P13       P14        O2       O10        S1    Naibbe    recipe  shuffled
+  seam (bits)                          0.4083   0.3463   0.4999    0.4211      0.45    0.4224   0.1061!   0.1105!   0.1622!   0.1949!    0.4164    0.4198
+  word boundary coupling               0.3605   0.2962   0.4892    0.3742    0.4105    0.4184    0.115!   0.1155!   0.1556!    0.191!    0.3767    0.3695
+  coupling inside line (mbit)           409.9    350.3    499.7     421.6     449.9     422.5    106.9!    110.8!    162.1!    194.4!     417.1     421.2
+  last glyph / word as predictor        1.121   0.8693     1.38    1.419!     1.242    1.416!    2.398!     2.52!     1.187    0.8732       1.2    2.379!
+  coupling across line (mbit)           7.454   -31.94    33.74     2.485     4.271     2.065    -0.823   -0.6334     3.675     2.217   -0.4667   0.02062
+  of them once                         0.5403   0.5116   0.5673   0.4632!   0.4454!   0.4602!   0.1427!   0.1667!   0.2655!   0.4255!   0.4443!  0.06533!
+  words written once                  0.03155  0.01262  0.06941    0.0301   0.02495   0.03005 0.003198! 0.004887!  0.01092!   0.02307   0.01895 0.000437!
+  different words in 9000                 794      630     1122     1124!     930.5     1123!       911       963       989     1269!       700      396!
+  four commonest cores                 0.7276   0.6225   0.8222   0.6006!    0.6235   0.6026!   0.4616!   0.4607!   0.5023!    0.6596    0.7609    0.7164
+  word-bigram gain (bits)             0.04491  0.02059  0.05706   0.1682!   0.2784!   0.1823! 0.007122!  0.00884! 0.005448!  0.07101!   0.04642   0.02142
+  once: line start / inside             2.498    1.791    2.937    1.737!    1.585!    1.452!   0.4569!    10.08!     1.927    1.088!     1.934    3.227!
+  own repeated words                        0  -0.0163  0.03261   0.03218   0.02495   0.02462         0         0  0.003731         0   0.1111!         0
+  words bound to a paragraph             1.04   0.9023    1.228     1.131     1.138     1.113     1.003     1.008     1.24!    0.9775     1.45!    0.9721
+  ending climate (mbit)                 159.4    64.11    217.2    53.21!    18.49!    47.94!    2.825!     6.75!    38.28!   -1.968!     140.4    225.3!
+  sheet -> back piece (bits)           0.1308   0.0695   0.1614  0.04862!  0.02306!  0.04684! 0.004191! 0.004094!  0.04138!-0.0003444!    0.1051    0.1301
+  frequent words in bursts              1.332    1.226    1.538     1.248    1.028!     1.229    1.071!    1.018!    1.154!   0.9478!     1.387     1.372
+
+in how many texts every measure is inside the range of B (written / clean / careful / loose)
+  measure                                     P12          P13          P14
+  bits per glyph                          1/1/1/1      3/1/1/1      1/1/1/1
+  positional rigidity                  10/10/10/4   10/10/10/7   10/10/10/4
+  word length spread                  10/10/10/10  10/10/10/10  10/10/10/10
+  hapax share                             0/0/0/0      0/0/0/0      0/0/0/0
+  type/token (9000 words)                 6/4/7/5  10/10/10/10      6/4/7/5
+  word boundary coupling                6/6/10/10     9/7/10/9    9/6/10/10
+  ending agreement (neighbours)           7/9/5/2      9/9/6/1      8/9/6/2
+  coupling inside line (mbit)            2/1/9/10      1/1/7/7     1/0/9/10
+  coupling across line (mbit)          9/10/10/10  10/10/10/10   9/10/10/10
+  last glyph / word as predictor          0/0/7/4     0/0/10/9      0/0/9/4
+  Zipf top-20 length ratio                2/2/0/1      7/6/2/6      2/1/0/1
+  word entropy (bits)                     1/1/1/2      4/4/4/6      1/1/2/2
+  top-10 word coverage                    1/1/1/1      4/4/1/3      1/1/1/2
+  k-stems: qok after -y                   0/0/0/0      0/0/0/0      0/0/0/0
+  k-stems: ok after -n                    1/1/1/1      1/1/1/1      1/1/1/1
+  ch-stems with a prefix                  0/0/0/4      0/0/0/0      0/0/0/6
+  repeated bigrams vs shuffled            1/1/2/2      8/7/2/5      1/1/1/2
+  word-bigram gain (bits)                 0/0/0/0      0/0/0/0      0/0/0/0
+  ABA vs last-glyph chain                 5/1/4/0      0/0/1/0      5/1/3/1
+  frequent words in bursts                2/0/4/6      8/0/0/0      2/0/4/4
+  ending climate (mbit)                   4/4/2/3      0/0/0/0      4/4/2/3
+  core gain (bits)                        4/3/6/2      3/2/3/1      3/3/6/1
+  ending -> next core (bits)              0/0/2/0      0/0/4/0      0/0/2/1
+  four commonest cores                    1/1/3/4      2/2/3/5      1/1/3/4
+  different words in 9000                 6/4/7/5  10/10/10/10      6/4/7/5
+  of them once                            0/0/0/0      0/0/0/0      0/0/0/0
+  words written once                  10/10/10/10  10/10/10/10  10/10/10/10
+  once: line start / inside               0/0/0/3      0/0/0/0      0/0/0/0
+  word length                           3/3/10/10     3/3/6/10    2/2/10/10
+  word length spread (all words)      10/10/10/10  10/10/10/10  10/10/10/10
+  outside the pattern                     1/1/1/1      1/1/1/1      1/1/1/1
+  seam (bits)                            2/2/9/10      1/1/8/7     2/0/9/10
+  front ~ back piece (bits)             7/7/10/10  10/10/10/10   9/10/10/10
+  own repeated words                      3/2/5/5      5/2/6/7      4/2/5/6
+  words bound to a paragraph              2/1/2/8     3/1/4/10      2/0/3/9
+  sheet -> back piece (bits)              8/8/4/2      2/1/0/0      8/8/4/2
+
+outside the range of B by the medians
+  P12  written  bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph
+  P12  clean    bits per glyph, hapax share, type/token (9000 words), coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph
+  P12  careful  bits per glyph, hapax share, ending agreement (neighbours), Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, words bound to a paragraph, sheet -> back piece (bits)
+  P12  loose    bits per glyph, positional rigidity, hapax share, type/token (9000 words), ending agreement (neighbours), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, outside the pattern, sheet -> back piece (bits)
+  P13  written  bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), words bound to a paragraph, sheet -> back piece (bits)
+  P13  clean    bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P13  careful  bits per glyph, hapax share, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, words bound to a paragraph, sheet -> back piece (bits)
+  P13  loose    bits per glyph, hapax share, ending agreement (neighbours), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), of them once, once: line start / inside, outside the pattern, sheet -> back piece (bits)
+  P14  written  bits per glyph, hapax share, coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph
+  P14  clean    bits per glyph, hapax share, type/token (9000 words), coupling inside line (mbit), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, frequent words in bursts, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, word length, outside the pattern, seam (bits), own repeated words, words bound to a paragraph
+  P14  careful  bits per glyph, hapax share, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, ch-stems with a prefix, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), ending -> next core (bits), four commonest cores, of them once, once: line start / inside, outside the pattern, own repeated words, words bound to a paragraph, sheet -> back piece (bits)
+  P14  loose    bits per glyph, positional rigidity, hapax share, type/token (9000 words), ending agreement (neighbours), last glyph / word as predictor, Zipf top-20 length ratio, word entropy (bits), top-10 word coverage, k-stems: qok after -y, k-stems: ok after -n, repeated bigrams vs shuffled, word-bigram gain (bits), ABA vs last-glyph chain, ending climate (mbit), core gain (bits), ending -> next core (bits), four commonest cores, different words in 9000, of them once, once: line start / inside, outside the pattern, sheet -> back piece (bits)
+
+reading back and the cost (medians over the texts; one glyph damaged in every 50th word)
+  machine                     letters back                    units back            word openings back  units lost per damaged glyph       units outside the table             glyphs per letter                    table size
+  P12                                0.980                         0.978                         0.700                         1.302                         0.000                         1.824                      1705.000
+  P13                                0.989                         0.989                         0.683                         1.300                         0.000                         1.857                      1705.000
+  P14                                0.985                         0.984                         0.732                         1.271                         0.000                         1.855                      1705.000
+
+the edges of the line: words with a beginning or a tall glyph in front (marked), ending in y or m, written once (medians over the texts)
+                      first marked     second marked     inside marked    last ends in y  inside ends in y    last ends in m  inside ends in m        first once         last once       inside once
+  manuscript B               0.877             0.483             0.592             0.420             0.463             0.186             0.006             0.193             0.203             0.081
+  P12                        0.543             0.625             0.620             0.439             0.437             0.039             0.037             0.116             0.094             0.088
+  P13                        0.540             0.599             0.596             0.445             0.453             0.027             0.030             0.091             0.076             0.071
+  P14                        1.000             0.610             0.618             0.436             0.440             0.039             0.036             0.127             0.091             0.092

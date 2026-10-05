@@ -3284,3 +3284,17 @@ RemoteFox šel spát s tím, že do rána je volná ruka. Čtyři úlohy běžel
 - A23: náhodný znak dá 0,03 až 0,08 bitu vazby na začátek slova, rukopis 0,447 (obstálo).
 - opraveno v kódu: sloučení variant u strojů po vrstvách, medián bez NaN, slovník na prvních 9 000 slovech, čtvrtiny B v tabulkách; stroje se měří znovu.
 - → počet měr v rozsahu se má číst proti stropu 21 až 28, ne 36; návod pro písaře je počtem k nerozeznání od druhé půlky rukopisu.
+
+### Stroj se samosrovnáním, druhé kolo (`scripts/machines_selfsync.py`, `data/machines_selfsync_run2.txt`, `docs/pozorovani/stroj_samosrovnani.md`; spočítal subagent)
+- první pokus o běh spadl, protože se pod ním změnil `scripts/metrics.py` (oprava po recenzi); puštěno znovu proti novým tabulkám. Výpis je ze dvou volání (P4 až P11, pak P12 až P14). Srovnávací řádky jiných strojů jsou ze starého běhu.
+- měr z 36 (psaný / očištěný / opatrně / volně): P4 19 / 16 / 21 / 23; P5 19 / 15 / 21 / 23; P6 19 / 15 / 21 / 23; P7 10 / 9 / 16 / 16; P8 13 / 12 / 17 / 15; P9 10 / 10 / 15 / 15; P10 12 / 10 / 18 / 17; P11 13 / 10 / 15 / 17; P12 12 / 9 / 16 / 12; P13 14 / 12 / 16 / 18; P14 12 / 9 / 16 / 13.
+- první / druhé slovo řádku / uvnitř se začátkem: rukopis 88 / 48 / 59 %; P4 54 / 62 / 63 %; P5 70 / 63 / 62 %; P6 100 / 63 / 62 %.
+- jednou: začátek řádku proti vnitřku: rukopis 2,43; P4 1,23; P5 0,82; P6 1,22.
+- obliba koncovek (mbit): rukopis 169 (76 až 224); P4 36; P7 176; P8 78; P10 30; P12 69. Arch → zadní kus: rukopis 0,123; P7 0,168; P8 0,062. Slovo ob jedno u P7 2,53 proti 2,47.
+- z různých slov jednou: rukopis 65,8 %; P4 52,5 %; P7 56,9 %; P8 50,3 %; P10 54,5 %; P12 53,5 %.
+- čtyři jádra: rukopis 54 %; P4 až P6 40 %; P7 až P11 25 až 26 %; P12 až P14 26 až 30 %. Různých slov v 9 000: rukopis 1 732; P4 1 833; P7 2 927.
+- téma: vlastní opakovaná slova P4 0,097, P7 0,259; vázaná na úsek 1,25 a 1,38; rukopis 0,016 a 1,10.
+- konec řádku u stroje: `m` na konci posledního slova 2,5 % (rukopis 18,6 % proti 0,6 % uvnitř); jednou 7,1 % proti 6,9 % (rukopis 20 % proti 8 %).
+- čtení zpět 96,6 až 98,9 % písmen; poškozený znak 1,23 až 1,31 jednotky.
+- předpovědi: šest nevyšlo (mj. zisk slov jednou u listu na arch 4,4 bodu místo 8 až 12; P6 nedá slova jednou na začátku řádku).
+- → obliba archu z listu na arch padá sama a přesně, ale za cenu četností slov; slova psaná jednou a okraje řádku z postupu nepadají.
