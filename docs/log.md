@@ -3496,3 +3496,11 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - ruce (jisté nebo dost jisté / nejisté): dole → vpravo 3 / 2, vpravo → dole 2 / 2, nahoře → vlevo 3 / 1, vlevo → dole 0 / 3, dole → vlevo 0 / 2.
 - všichni: růžice s 8 laloky, kroužek s tečkou, 4 postavy hlavami ke středu, 8 nápisů (4 paprsky; jeden čtenář 5).
 - → čtení hlavní relace (zezadu, profil, zepředu, profil; ukazování dokola) se nepotvrdilo; pořadí čtvrtin 0321 v rodině kol nemá oporu.
+
+### Stroje podle měr, které rukopis odliší od textu beze slov (`scripts/machines_rerank.py`, `data/machines_rerank_run.txt`)
+
+- rozlišující míry (žádná z osmi kontrol v rozsahu B): psaný 9, očištěný 10, opatrný 12, volný 14, samostatná slova 12. V psaném: vazba přes hranici slova, vazba uvnitř řádku, `qok` po `-y`, `ok` po `-n`, obliba koncovek, zisk jádra, koncovka → další jádro, jednou: začátek řádku / vnitřek, šev.
+- rukopis cestou stroje 9/9, 10/10, 12/12, 14/14, 9/12; kontroly 0 všude (z konstrukce); řetěz řádu 2 má všech měr 18,5 až 22.
+- návod 4/9, 6/10, 11/12, 13/14, 7/12 (69 %); M6 C 29 %; klíč 1/2 29 %; zamíchaná písmena 28 % (1, 2, 6, 6, 2); M1 26 %; Naibbe opsaná 19 %, Naibbe 12 %; S5a 14 %; M7 A 11 %; G1 10 %; S1 8 %; O2, O10, M7 B, W8 4 %; M8 1 %.
+- jazyky psané (83): 0/9, nejvýš 3.
+- → pořadí strojů podle „N z 36“ neplatí; do TODO: šifru se samosrovnáním přidat do téže tabulky, kontroly na víc semínkách.

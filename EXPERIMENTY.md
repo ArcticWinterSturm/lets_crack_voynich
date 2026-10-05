@@ -2154,6 +2154,35 @@ Meze: jazyky po jednom textu na skupinu (asi 590 textů neměřeno, běh jde obn
 **Soubory:** `scripts/corpus.py` (sloupce pro kusy psaní, vrstvy `pieces` a `standing`), `scripts/metrics.py` (podoby, vzorky, `similar`, režimy `verify`, `languages`, `compare`), `scripts/extreme_corpora.py`, `scripts/found_spaces.py`, `scripts/recheck_exclusions.py`; výstupy `data/extreme/`, `data/found_spaces/`, `data/metrics/`; [dokument](docs/pozorovani/krajni_korpusy.md); [Jak měříme](SYSTEM.md); FAKTA A45 až A48, C12 až C15
 
 
+### Které stroje jsou rukopisu blízko, když se počítají jen míry, které ho odliší od nesmyslu?
+Přepočet z 5. 10. ukázal, že slova losovaná znak po znaku z řetězu znaků rukopisu mají v rozsahu jazyka B 19 až 23 měr z 36 (A46): většina měr měří tvar slova, ne text. Stroje se proto seřadily znovu jen podle měr, u kterých do rozsahu B nespadne žádný ze čtyř textů beze slov (znaky zamíchané uvnitř slov, znaky rozdané přes text, řetěz znaků řádu 1 a 2; po dvou semínkách). Takových měr je 9 / 10 / 12 / 14 / 12 podle podoby textu. Míry se vybíraly na rukopisu a na kontrolách; na strojích se nevybíralo nic.
+
+**Výsledek:** **žádný stroj kromě návodu pro písaře nesplní víc než třetinu rozlišujících měr. Dosavadní pořadí strojů bylo z větší části pořadí v napodobení tvaru slova.**
+
+| stroj | podíl rozlišujících měr v rozsahu | psaný | očištěný | opatrný | volný | samostatná slova |
+|---|---|---|---|---|---|---|
+| rukopis vedený cestou stroje | | 9 z 9 | 10 z 10 | 12 z 12 | 14 z 14 | 9 z 12 |
+| návod pro písaře | 69 % | 4 z 9 | 6 z 10 | 11 z 12 | 13 z 14 | 7 z 12 |
+| M6 C (slabiky, běžící klíč) | 29 % | 3 | 3,5 | 3 | 4 | 3 |
+| kontrola: zamíchaná písmena | 28 % | 1 | 2 | 6 | 6 | 2 |
+| M1 (kotouč se třemi kruhy) | 26 % | 1 | 1 | 6 | 5,5 | 2,5 |
+| Naibbe opsaná / Naibbe | 19 % / 12 % | 0,5 / 1 | 2 / 0 | 2 / 1 | 3 / 3 | 4 / 2 |
+| S5a (list s velkým seznamem) | 14 % | 0 | 2 | 2 | 2 | 2 |
+| M7 A (dva kotouče po sedmnácti) | 11 % | 1 | 1 | 1,5 | 1 | 2 |
+| S1 (list a mřížka po arších) | 8 % | 0 | 1 | 2 | 1 | 1 |
+| řetězy O2, O10 | 4 % | 1 | 0 | 1 | 0 | 0 |
+| čtyři texty beze slov | 0 % | 0 | 0 | 0 | 0 | 0 |
+
+- **Šifry nad skutečným textem, které vedly (Naibbe, S5a, S1), jsou teď pod kontrolou se zamíchanými písmeny.** V počtu všech měr měly 14 až 20 z 36; z rozlišujících splní nula až čtyři.
+- **Jazyky** (83 textů, jak jsou psané): z devíti rozlišujících měr nula, nejvýš tři.
+- **Co stroje nesplní skoro nikdy:** `qok` po `-y`, `ok` po `-n`, koncovka → další jádro, slova psaná jednou na začátku řádku proti vnitřku, obliba koncovek. Návod pro písaře v psaném textu padá na švu a vazbě přes hranici slova, po řezu je splní.
+- **Proč vede návod:** je to model naučený na rukopisu, takže jemné vztahy mezi znaky má opsané. Rozlišující míry jsou z velké části právě takové vztahy vázané na znaky rukopisu; stroj, který je nemá v tabulkách, je splnit nemůže. Výsledek tedy neříká „návod je správně“, říká „žádný mechanismus zatím ty vztahy nevyrobil sám“.
+
+Meze: dvě semínka na kontrolu, míra na hraně může přeskočit; šifra se samosrovnáním v téhle tabulce není (měřila se zvlášť); rozlišující míry nejsou nezávislé (tři z nich měří šev).
+
+**Soubory:** `scripts/machines_rerank.py`, `data/machines_rerank_run.txt` (všech 73 strojů)
+
+
 ### Drží čtyři vyloučení šifer i po rozdělení slitých slov?
 Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
 
