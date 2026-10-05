@@ -523,7 +523,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všech čtrnáct zápisů o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Řada značek](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všech čtrnáct zápisů o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -639,7 +639,7 @@ Staré testy řady značek (T5, T6) braly první znak každého řádku, ale zna
 
 Znak navíc tedy není značka s vlastním pořadím, není to obdoba švu a není to ani tvar, který by slovo za ním jednoznačně určovalo. Má oblibu podle slova a jinak je volný. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
 
-**Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Řada značek](ZNACKY.md)
+**Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Kolo a značky](ZNACKY.md)
 
 ### Dva klíče naráz: znamená znak řádku něco uvnitř své stránky?
 Tip RemoteFox: klíče jsou dva, znak na začátku řádku a stránka. Stejný znak by pak na různých stránkách znamenal různé věci a počítání přes celý rukopis by to smazalo. Zkoušelo se to přímo: jsou si uvnitř jedné stránky (archu, ruky) dva řádky se stejným znakem podobnější než dva řádky s různým? Podobnost ve čtyřech pohledech: koncovky slov za prvním slovem, jejich jádra, slova sama, a jestli první slova začínají stejně. Nula: znaky zamíchané uvnitř stránky. Kontrola: zasazený klíč, kde znak × stránka nastaví koncovku u poloviny, pětiny nebo desetiny slov řádku. Dvě čtení klíče: znak přidaný navíc (717 řádků) a první znak každého řádku (3 578 řádků), to druhé i bez prvních řádků odstavců.
@@ -661,7 +661,7 @@ Tip RemoteFox: klíče jsou dva, znak na začátku řádku a stránka. Stejný z
 
 Test vidí jen klíč, který mění četnosti koncovek, jader nebo slov řádku. Klíč, který by měnil význam a četnosti nechal, nevidí; a u znaků navíc je na stránku průměrně šest řádků.
 
-**Soubory:** `scripts/marks_page.py`, `data/marks_page_run.txt`, FAKTA A24, [spis Řada značek](ZNACKY.md)
+**Soubory:** `scripts/marks_page.py`, `data/marks_page_run.txt`, FAKTA A24, [spis Kolo a značky](ZNACKY.md)
 
 ### Čím řádek začíná: slovem se začátkem, nebo holým?
 Znak navíc jde sejmout u čtvrtiny prvních slov řádku (A21), což vypadá jako ozdoba dávaná nahodile. Námitka RemoteFox: člověk nezdobí nahodile; dělá to u všech, u žádného, nebo u většiny. Spočítalo se to proto obráceně, na slovech, jak jsou psána: co stojí na místě, kde slovo může mít začátek (`q`, `o`, `d`, `y`, `s`). Každé slovo odstavců v řádcích o čtyřech a více slovech je buď se začátkem, nebo bez něj a začíná vysokým znakem, nebo holé (začíná na `ch`, `sh`, `a` nebo jinak).

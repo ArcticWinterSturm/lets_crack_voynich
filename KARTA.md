@@ -2,7 +2,7 @@
 
 Stav k 5. 10. 2026. Hobby výzkum RemoteFox a Claude: neluštíme, vyškrtáváme, co to být nemůže, a měříme, co text dělá. Každý test nejdřív musí ukázat správnou odpověď na textu, kde ji známe.
 
-Nejvyšší prioritu má teď [řada značek na f57v, f49v a f66r](ZNACKY.md): jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Má vlastní pracovní spis.
+Nejvyšší prioritu má teď [kolo na f57v a sloupce značek na f49v a f66r](ZNACKY.md): jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Má vlastní pracovní spis.
 
 ## Jak to číst
 

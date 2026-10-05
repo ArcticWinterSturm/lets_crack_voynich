@@ -14,7 +14,7 @@ What is read from where (nothing is typed in again):
              scripts/f57v_drawing.py (ALONG, RAYS, FIGURES), checked against the loci f57v.6 to 13 of ZL3b-n.txt
   typed here VIEWS (from which side each figure is drawn), HANDS (the two hands that reach the inner circle)
              and CANDIDATE (the order of the quarters read from who points at whom): one reader, unverified,
-             ZNACKY.md, diary of 5 Oct 2026. These are guesses and are named as such in the output.
+             ZNACKY.md, sections "Co na listech je" and "Co se nepotvrdilo a co jsme stáhly". These are guesses and are named as such in the output.
 
 The object. Ring 2 is the row: 68 marks, four passes of seventeen places; a quarter is a pass (its borders are
 where the passes begin, 97.8, 89.1, 84.5 and 88.6 degrees wide, not 90). The passes differ: the places where

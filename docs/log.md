@@ -3509,3 +3509,10 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 
 - 14 zápisů z `EXPERIMENTY.md` (oddíly 5, 11, 14, 15) do `ZNACKY.md`, oddíl Pokusy; v experimentech seznam s odkazy a výsledkem jednou větou. Kotvy stejné, odkazy přepsány v `KARTA.md`, `ZMENY.md`, `docs/pozorovani/rada_znacek.md`, `docs/gramatika/lazne_ruka2.md`; 0 odkazů na chybějící nadpis (ověřeno zvlášť, build kotvy uvnitř stránek nekontroluje).
 - `EXPERIMENTY.md` 39 395 slov, `ZNACKY.md` 7 728.
+
+### Úklid: `ZNACKY.md` přepsán podle témat (subagent)
+
+- nový nadpis „Kolo na f57v a sloupce značek“; oddíly Krátce, Co na listech je, Co je změřeno, Co se nepotvrdilo a co jsme stáhly, Co dál, Pokusy (tři skupiny, zápisy na úrovni `####`), Deník (15 krátkých řádků), Podklady. 7 827 → 10 423 slov; deník 1 697 → asi 590.
+- vypuštěno: čísla po rukou u začátku za kresbou a podíl znaku navíc 18,4 / 10,4 / 1,0 % (stojí ve FAKTA A35 a v `EXPERIMENTY.md`), zodpovězené kroky.
+- rozpory ve starém spisu a co zvoleno: číslice na f49v „jinou rukou“ proti „otevřené“ → otevřené; síla testu kola po řádku → podle třetí recenze; „vpichy“ na f57v čteno jako dvě různé věci (neověřeno na skenu); znak navíc 24,1 % (A21) proti 18,4 % (A35) zůstává nevysvětlený rozdíl dvou měření stejným pravidlem.
+- 0 odkazů na chybějící nadpis (ověřeno zvlášť v hlavní relaci).

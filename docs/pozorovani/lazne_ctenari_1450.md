@@ -44,7 +44,7 @@ Tahle shoda nejspíš říká víc o modelu než o rukopisu: totéž stojí v li
 | odstavce jsou předpisy, takže víc než polovina začíná stejným znakem | apatykář | **platí** a víme to dávno: první slovo odstavce začíná vysokým znakem v 85 % případů. Předpis to nedokazuje |
 | řádky se značkou na okraji f76r začínají stejným slovem častěji než ostatní | lazebník, hvězdář, lékař | neměřeno; značek je devět |
 
-Čtenáři si všimli sloupce osamělých znaků na okraji f76r a spočítali je (devět až jedenáct; přepis jich má devět). To je místo, které máme ve spisu [Řada značek](../../ZNACKY.md).
+Čtenáři si všimli sloupce osamělých znaků na okraji f76r a spočítali je (devět až jedenáct; přepis jich má devět). To je místo, které máme ve spisu [Kolo a značky](../../ZNACKY.md).
 
 ## Co si z toho vzít
 
