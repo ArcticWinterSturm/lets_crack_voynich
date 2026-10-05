@@ -1,44 +1,44 @@
 
 all hands: 3957 lines, 616 broken by a drawing
   place                               words  d y s first    q o first         once       ends m   ends ly ry
-  first of a line                      3728        47.4%        27.5%        22.2%         0.4%         0.5%
-  first behind a drawing                744        50.3%        27.7%        18.7%         1.9%         1.3%
-  inside                              25129        22.4%        38.3%        11.1%         0.9%         0.9%
-  last before a drawing                 656        37.2%        26.5%        18.1%         2.9%         5.2%
-  last of a line                       3855        28.1%        31.8%        24.2%        15.6%         6.8%
-  broken lines: first behind a drawing    744        50.3%        27.7%        18.7%         1.9%         1.3%
-  broken lines: inside                 2699        26.8%        29.6%        10.5%         1.4%         0.7%
-  first behind a drawing, against the pieces shuffled         +6.5         +2.7         -2.0         -6.1         -3.1
+  first of a line                      3250        47.9%        30.5%        18.7%         0.3%         0.3%
+  first behind a drawing                750        41.7%        27.7%        18.7%         1.9%         1.3%
+  inside                              25127        12.1%        38.3%        11.1%         0.9%         0.9%
+  last before a drawing                 658        32.4%        26.4%        18.1%         2.9%         5.2%
+  last of a line                       3855        24.0%        31.8%        24.2%        15.6%         6.8%
+  broken lines: first behind a drawing    750        41.7%        27.7%        18.7%         1.9%         1.3%
+  broken lines: inside                 2697        15.9%        29.7%        10.5%         1.4%         0.7%
+  first behind a drawing, against the pieces shuffled         +5.5         +2.8         -2.3         -5.8         -3.0
 
 hand 1: 1455 lines, 429 broken by a drawing
   place                               words  d y s first    q o first         once       ends m   ends ly ry
-  first of a line                      1324        46.5%        34.4%        21.0%         0.7%         0.5%
-  first behind a drawing                520        51.9%        22.7%        19.6%         2.5%         1.3%
-  inside                               6727        30.0%        26.4%        12.4%         1.6%         1.0%
-  last before a drawing                 448        43.5%        23.4%        18.8%         2.9%         3.6%
-  last of a line                       1358        43.0%        20.0%        24.2%        10.2%         4.3%
-  broken lines: first behind a drawing    520        51.9%        22.7%        19.6%         2.5%         1.3%
-  broken lines: inside                 1745        28.9%        23.8%        11.1%         1.5%         0.7%
-  first behind a drawing, against the pieces shuffled         +3.0         +2.2         -2.4         -4.5         -3.1
+  first of a line                      1228        42.1%        36.2%        20.0%         0.6%         0.5%
+  first behind a drawing                520        42.9%        22.7%        19.6%         2.5%         1.3%
+  inside                               6727        19.5%        26.4%        12.4%         1.6%         1.0%
+  last before a drawing                 448        38.4%        23.4%        18.8%         2.9%         3.6%
+  last of a line                       1358        38.4%        20.0%        24.2%        10.2%         4.3%
+  broken lines: first behind a drawing    520        42.9%        22.7%        19.6%         2.5%         1.3%
+  broken lines: inside                 1745        17.4%        23.8%        11.1%         1.5%         0.7%
+  first behind a drawing, against the pieces shuffled         +1.4         +2.3         -2.6         -5.1         -2.8
 
 hand 2: 1142 lines, 130 broken by a drawing
   place                               words  d y s first    q o first         once       ends m   ends ly ry
-  first of a line                      1090        45.2%        29.0%        16.3%         0.1%         0.2%
-  first behind a drawing                161        45.3%        37.9%        14.3%         0.6%         1.2%
-  inside                               7819        24.3%        44.1%         8.2%         0.5%         0.7%
-  last before a drawing                 146        20.5%        39.7%        13.7%         4.1%        11.0%
-  last of a line                       1139        23.9%        41.1%        19.3%        13.0%         9.7%
-  broken lines: first behind a drawing    161        45.3%        37.9%        14.3%         0.6%         1.2%
-  broken lines: inside                  665        22.4%        40.8%         8.4%         1.4%         0.3%
-  first behind a drawing, against the pieces shuffled         +5.5         +1.0         -0.4         -3.1         -1.4
+  first of a line                       993        46.0%        30.8%        13.8%         0.1%         0.1%
+  first behind a drawing                167        37.1%        37.7%        14.4%         0.6%         1.2%
+  inside                               7817        12.3%        44.1%         8.2%         0.5%         0.7%
+  last before a drawing                 148        16.2%        39.2%        13.5%         4.1%        10.8%
+  last of a line                       1139        19.8%        41.1%        19.3%        13.0%         9.7%
+  broken lines: first behind a drawing    167        37.1%        37.7%        14.4%         0.6%         1.2%
+  broken lines: inside                  663        12.4%        40.9%         8.1%         1.4%         0.3%
+  first behind a drawing, against the pieces shuffled         +5.6         +1.1         -0.7         -3.2         -1.4
 
 hand 3: 1180 lines, 22 broken by a drawing
   place                               words  d y s first    q o first         once       ends m   ends ly ry
-  first of a line                      1149        49.0%        20.2%        28.1%         0.3%         0.9%
-  first behind a drawing                 23        47.8%        43.5%        34.8%         0.0%         0.0%
-  inside                               9332        14.7%        42.9%        12.1%         0.8%         1.0%
-  last before a drawing                  23        26.1%        26.1%        26.1%         0.0%         0.0%
-  last of a line                       1178        15.0%        36.4%        27.2%        23.9%         6.8%
-  broken lines: first behind a drawing     23        47.8%        43.5%        34.8%         0.0%         0.0%
-  broken lines: inside                   94        20.2%        45.7%         8.5%         0.0%         1.1%
-  first behind a drawing, against the pieces shuffled         +2.7         +0.1         +2.1         -1.5         -0.5
+  first of a line                       886        56.7%        24.6%        21.4%         0.2%         0.5%
+  first behind a drawing                 23        39.1%        43.5%        34.8%         0.0%         0.0%
+  inside                               9332         6.2%        42.9%        12.1%         0.8%         1.0%
+  last before a drawing                  23        21.7%        26.1%        26.1%         0.0%         0.0%
+  last of a line                       1178        11.5%        36.4%        27.2%        23.9%         6.8%
+  broken lines: first behind a drawing     23        39.1%        43.5%        34.8%         0.0%         0.0%
+  broken lines: inside                   94         8.5%        45.7%         8.5%         0.0%         1.1%
+  first behind a drawing, against the pieces shuffled         +2.2         +0.1         +2.2         -1.5         -0.5

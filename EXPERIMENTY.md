@@ -773,22 +773,26 @@ Po rozdělení slitých slov dával test mřížky u rukou 2 a 3 signál vázan�
 ### Začíná písař za kresbou znovu jako na začátku řádku?
 Otázka RemoteFox při úvaze o fragmentovaných stránkách: nedělá se u kreseb něco jiného než v souvislém textu, třeba nový začátek po každém přerušení? Třetina řádků na stránkách bylin je přerušená kresbou: text skončí, v cestě stojí rostlina a text pokračuje za ní. První slovo řádku je zvláštní (začíná na `d`, `y`, `s` dvakrát častěji než slovo uvnitř). Patří to levému okraji, nebo každému začátku psaní? Každé slovo textu odstavců, jak je psán, dostalo jedno z pěti míst; první řádky odstavců zvlášť.
 
-**Výsledek:** **první slovo za kresbou se chová jako první slovo řádku. Zvláštnost začátku nepatří okraji stránky, patří každému místu, kde se začíná psát.**
+> !! **Oprava po recenzi z 6. 10.** ([recenze](docs/pozorovani/recenze_2026-10-06_b.md)). První verze skriptu počítala slova na `sh` jako slova na `s` a začátky odstavců poznala jen z části. Tabulka a čísla níž jsou z opraveného běhu. Jev drží, ale „stejně často“ neplatilo, a z přepisu neplyne, že znak navíc není značka psaná do sloupce podél kresby.
+
+**Výsledek:** **první slovo za kresbou začíná na `d`, `y`, `s` skoro tak často jako první slovo řádku (42 proti 48 %, uvnitř týchž řádků 16 %). Zvláštnost začátku nepatří jen levému okraji stránky.**
 
 | místo | slov | začíná na `d`, `y`, `s` | psané jednou | končí na `m` | končí na `ly`, `ry` |
 |---|---|---|---|---|---|
-| první v řádku | 3 728 | 47,4 % | 22,2 % | 0,4 % | 0,5 % |
-| první za kresbou | 744 | 50,3 % | 18,7 % | 1,9 % | 1,3 % |
-| uvnitř (jen přerušené řádky) | 2 699 | 26,8 % | 10,5 % | 1,4 % | 0,7 % |
-| uvnitř (všechny řádky) | 25 129 | 22,4 % | 11,1 % | 0,9 % | 0,9 % |
-| poslední před kresbou | 656 | 37,2 % | 18,1 % | 2,9 % | 5,2 % |
-| poslední v řádku | 3 855 | 28,1 % | 24,2 % | 15,6 % | 6,8 % |
+| první v řádku | 3 250 | 47,9 % | 18,7 % | 0,3 % | 0,3 % |
+| první za kresbou | 750 | 41,7 % | 18,7 % | 1,9 % | 1,3 % |
+| uvnitř (jen přerušené řádky) | 2 697 | 15,9 % | 10,5 % | 1,4 % | 0,7 % |
+| uvnitř (všechny řádky) | 25 127 | 12,1 % | 11,1 % | 0,9 % | 0,9 % |
+| poslední před kresbou | 658 | 32,4 % | 18,1 % | 2,9 % | 5,2 % |
+| poslední v řádku | 3 855 | 24,0 % | 24,2 % | 15,6 % | 6,8 % |
 
-- **Po rukou stejně:** první za kresbou začíná na `d`, `y`, `s` v 51,9 / 45,3 / 47,8 % u rukou 1 / 2 / 3, první v řádku ve 46,5 / 45,2 / 49,0 %, uvnitř týchž řádků ve 28,9 / 22,4 / 20,2 %. Ruka 3 má jen 23 takových slov.
-- **Proti slovům zamíchaným uvnitř kusu řádku:** +6,5 odchylky (ruka 1 +3,0, ruka 2 +5,5, ruka 3 +2,7).
-- **Konec před kresbou** je konec jen napůl: slova na `-ly`, `-ry` tam stojí skoro jako na konci řádku (5,2 proti 6,8 %), slova na `-m` ne (2,9 proti 15,6 %). To sedí s A32: `m` patří pravému okraji, `ly` a `ry` každému konci psaní.
+- **Po rukou:** první v řádku / první za kresbou / uvnitř týchž řádků: ruka 1 42,1 / 42,9 / 17,4 %; ruka 2 46,0 / 37,1 / 12,4 %; ruka 3 56,7 / 39,1 / 8,5 % (jen 23 slov ze čtyř stránek). U ruky 1 stejně často, u rukou 2 a 3 o něco míň.
+- **Proti slovům zamíchaným uvnitř kusu řádku:** +5,5 odchylky (ruka 1 +1,4, ruka 2 +5,6, ruka 3 +2,2).
+- **Znak navíc podle pravidla korpusu** (z recenze): na začátku řádku 18,4 %, za kresbou 10,4 %, na druhém slově řádku 1,0 %. Tedy asi polovina, ne stejně.
+- **Jev sedí jen na prvním slově:** druhé slovo za kresbou má 16,4 % proti 15,7 % uvnitř; krátké kusy psaní ani slovo `daiin` ho nedělají (z recenze).
+- **Konec před kresbou** je konec jen napůl: slova na `-ly`, `-ry` tam stojí skoro jako na konci řádku (5,2 proti 6,8 %), slova na `-m` ne (2,9 proti 15,6 %). To sedí s A32.
 
-Co z toho plyne: jednotkou není řádek stránky, ale souvislý kus psaní. Stránky s kresbami v textu mají na slovo víc začátků a konců než souvislý text, takže se míry citlivé na okraje řádku mezi oddíly liší už jen kvůli tomu. Počítáno na textu, jak je psán, podle prvního znaku slova; znak navíc se tu od běžného slova na `d`, `y`, `s` neodděluje.
+Co z toho plyne a co ne: zvláštnost začátku se váže i na začátek psaní za kresbou, nejen na levý okraj stránky. Neplyne z toho, že znak navíc není značka psaná do sloupce: text vpravo od kresby má vlastní levý okraj přes několik řádků v 718 ze 751 případů, takže sloupec značek podél kresby vyloučený není. Stránky s kresbami v textu mají na slovo víc začátků a konců než souvislý text. Přepis značí přerušení jako `<->` (746×) a `<~>` (6×); obojí se bere jako kresba, na skenech to ověřené není.
 
 **Soubory:** `scripts/drawing_restart.py`, `data/drawing_restart_run.txt`, FAKTA A35
 
@@ -827,7 +831,7 @@ Dotažení předchozího zápisu a čtyři úkoly k němu: vrstva korpusu pro `m
 | slova na `-or` | 31 | 62 |
 | slova na `-ol` | 45 | 105 |
 
-- **Po kmenech:** nerovnost vah přes 39 kmenů dá chí kvadrát 401; zamíchaný text 48 ± 12, zasazená záměna 47 ± 11, zasazená jiná slova 157 ± 33. Rukopis není jako záměna. U rukou 2 a 3 je blíž čtení „stojí tam jiná slova“ (−0,7 a +2,0 odchylky), u ruky 1 nesedí ani to (+14,1).
+- **Po kmenech:** nerovnost vah přes 39 kmenů dá chí kvadrát 401; zamíchaný text 48 ± 12. **Oprava po recenzi:** kontrola „zasazená záměna“ (47 ± 11) nic nezkouší, protože míra sčítá `r` + `l` + `m` a záměna ji změnit nemůže; a rodiny, které s `m` nesouvisejí, jsou na konci řádku stejně nerovné (7,3 až 8,9 na kmen proti 10,3). Věta, že ruce 2 a 3 vypadají jako text s jinými slovy, oporu nemá. Závěr „z počtů neplyne a vyloučeno není“ stojí.
 - **Bez prahu na běžné kmeny** rodina na konci řádku přibývá (382 proti 327, +6,3): slova jako `ram`, `oram`, `alam`, `olkam`.
 - **`y`:** stejný obraz (rukopis 224, zasazené `y` 50 ± 10, zasazená jiná slova 83 ± 18). U ruky 2 se součty pro `y` dokonce přesně vyrovnají (282 proti 279). Rozdíl „`m` je záměna, `y` je navíc“ byl jen volba, komu se připíše jediný úbytek slov na `-l` a `-r`.
 - **Uhodnout `r`, nebo `l`:** z kmene, stránky a sousedního znaku 58 až 60 %, když „vždycky `r`“ dá 56 %. Vrstva `ends` v korpusu proto slovo jen označí: z 621 posledních slov na `-m` označí 381 a rozhodne 15. Na předposledním slově označí stejným pravidlem 55 ze 72, takže označení neznamená „tohle slovo bylo změněno“. Slovník se vrstvou skoro nezmění (B: 3 058 → 3 055 různých slov).
@@ -1986,7 +1990,9 @@ Kontrola se zasazenými překlepy je hrubá: stejná míra všude, žádný mode
 ### Co jsou slova psaná jednou? (čtyři výklady proti sobě)
 Otázka RemoteFox: kolik slov psaných jednou tam opravdu je a nejsou slitá nebo překlepy? Na podílu slov psaných jednou stojí hlavní důvod, proč projekt vyřazuje stroje s konečnou zásobou slov (kotouče, seznamy). Zkoušely se proti sobě čtyři výklady, každý s kontrolou nebo zasazeným textem: chybí mezera; jméno, které písař nechtěl rozdělit (RemoteFox: mezery jsou dělení textu na zhruba stejně dlouhé kusy); písařská chyba; výtvor okraje psaní. K tomu prohlídka 30 dlouhých slov psaných jednou a 30 dvojic běžných sousedů na skenech, naslepo.
 
-**Výsledek:** **podíl slov psaných jednou dělá hlavně psaní mezer, ne slovník.**
+> !! **Oprava po recenzi z 6. 10.** ([recenze](docs/pozorovani/recenze_2026-10-06_b.md)). Hlavní závěr níž je silnější než čísla. Řez „do konce“ dá 41 až 42 % i z textu se zamíchanými znaky (38 až 45 %) a obdobný řez srazí podíl i v textech jazyků; shoda čtyř korpusů je z konstrukce. Platí užší věta: 83 % slov psaných jednou nesedí do vzorce jednoho slova, a konečná sada **dílů** slov se slepováním dá v psaném textu tolik slov jednou co rukopis (70 až 80 % proti 66 %), takže podíl nevylučuje stroj, který psaná slova skládá z dílů. Seznam celých psaných slov dá 0 %; proti strojům s celými slovy na políčkách důvod platí dál. Kolik z podílu dělá psaní mezer, není rozhodnuté (41 až 63 % podle řezu).
+
+**Výsledek (původní znění, viz opravu výš):** **podíl slov psaných jednou dělá hlavně psaní mezer, ne slovník.**
 
 | jazyk B, prvních 20 000 slov, slova mimo vzorec rozdělená na slova vzorce až do konce | různých | jednou | z různých | ze všech slov |
 |---|---|---|---|---|
@@ -2097,7 +2103,7 @@ Dotažení jediné nové věci z přeměřených vyloučení. Po rozdělení sli
 
 - **Proč se výměna objeví až po řezu:** řez udělá z koncovek celá slova (u ruky 3 stojí `al` samo v 17 % případů před řezem a ve 39 % po něm) a profily koncovek přes jádra splynou (shoda `al` s `am` 0,962 → 0,993). Staré párování pak rozhoduje na třetím desetinném místě.
 - **Starý zisk párování** (ruka 3, stránky bez kreseb, opatrný řez): rukopis 0,062; zasazená obliba kusů bez přejmenování 0,055 ± 0,018; zasazený klíč `al` ↔ `am` bez obliby 0,005 ± 0,008. Stará míra tedy reaguje na oblibu a malý klíč nevidí.
-- **Společnost, `al`/`am` u ruky 3:** rukopis −1,99 bitu na slovo, zasazená obliba −2,00 ± 0,06 (+0,2 odchylky); zasazený klíč na celé straně +72 odchylek, vidět je od jedné stránky z dvanácti. Stejně `ar`/`am`, `al`/`ar`, `ol`/`or`. Platí v psaném textu i po obou řezech.
+- **Společnost, `al`/`am` u ruky 3:** rukopis −1,99 bitu na slovo, zasazená obliba −2,00 ± 0,06 (+0,2 odchylky); zasazený klíč na celé straně +72 odchylek. **Oprava po recenzi:** „vidět je od jedné stránky z dvanácti“ neplatí. Síla byla měřená proti nule bez klíče; když se zasazený text měří stejně jako rukopis, je klíč vidět až od třetiny stránek jedné strany (1 z 12 +0,3 odchylky, 4 z 12 +6,2, celá strana +31,8) a u ruky 2 od poloviny. Stejně `ar`/`am`, `al`/`ar`, `ol`/`or`. Platí v psaném textu i po obou řezech.
 - **Ruka 2:** výměna je jen mezi lázněmi a herbářem; uvnitř oddílu zmizí. **Ruka 1:** nad náhodou nic, test má malou sílu.
 - **Nerozhodnuto:** `aiin`/`ain` (skoro stejná společnost, test nemá sílu) a arch H2 ruky 3 (34 slov).
 - **Délka řádku to nedělá** (podezření z hlavní relace, vyvráceno): strany se délkou řádku neliší (12,54 proti 12,44 slova), podíl `am` po arších nejde za podílem posledních slov (+0,39 / −0,31 / −0,53) a u ruky 3 výměna zůstane i bez posledních slov řádku. U ruky 2 výměna koncovek na `a` bez posledních slov zmizí, ale rozdíl je v tom, čím řádek končí (na `am` končí 6,0 % řádků v lázních a 21,7 % jinde), ne kolik konců je.

@@ -15,6 +15,11 @@ in ly or ry. By hand, and for the broken lines alone (their inside words are the
 same scribe). In brackets the distance of "first behind a drawing" from the inside words of the same lines
 when the words of each piece of a line are shuffled, SHUFFLES times.
 
+The first glyph is the first glyph of the script (lines.GLYPHS), so a word in sh does not count as a word in s;
+the first version tested the first letter of the transliteration and gave 50 / 47 / 27 % where this gives
+42 / 48 / 16 % (review docs/pozorovani/recenze_2026-10-06_b.md, finding 3). The first lines of paragraphs are
+those the corpus marks as opening one, not only the lines with the mark @. A break is <-> or <~>.
+
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/drawing_restart.py > drawing_restart_run.txt
 """
 
@@ -24,17 +29,19 @@ import re
 import random
 import corpus
 import statistics
+from lines import GLYPHS
 from pathlib import Path
 from collections import Counter
 
 SOURCE = Path("ZL3b-n.txt")
-LOCUS = re.compile(r"<(f\w+)\.\d+,([@+=*])P\d*>\s+(.*)")
+LOCUS = re.compile(r"<(f\w+)\.(\d+),[@+=*]P\d*>\s+(.*)")
+BREAK = re.compile(r"<->|<~>")
 NOT_TEXT = re.compile(r"<[%$]>|<!.*?>|\{[^}]*\}|@\d+;|[\[\]?*]")
 PLACES = ("first of a line", "first behind a drawing", "inside", "last before a drawing", "last of a line")
 SHUFFLES = 200
 MEASURES = {
-    "d y s first": lambda word, counts: word[0] in "dys",
-    "q o first": lambda word, counts: word[0] in "qo",
+    "d y s first": lambda word, counts: first_glyph(word) in ("d", "y", "s"),
+    "q o first": lambda word, counts: first_glyph(word) in ("q", "o"),
     "once": lambda word, counts: counts[word] == 1,
     "ends m": lambda word, counts: word.endswith("m"),
     "ends ly ry": lambda word, counts: word.endswith(("ly", "ry")),
@@ -44,8 +51,9 @@ Line = tuple[str, bool, list[list[str]]]
 
 
 def main() -> None:
-    hands = {token.page: token.hand for token in corpus.tokens()}
-    lines = read_lines()
+    tokens = list(corpus.tokens())
+    hands = {token.page: token.hand for token in tokens}
+    lines = read_lines({(token.page, token.locus) for token in tokens if token.opens})
     counts = Counter(word for _, _, pieces in lines for piece in pieces for word in piece)
     rng = random.Random(5)
     for label, wanted in (("all hands", "12345-"), ("hand 1", "1"), ("hand 2", "2"), ("hand 3", "3")):
@@ -60,17 +68,17 @@ def main() -> None:
         print(f"  {'first behind a drawing, against the pieces shuffled':<41}" + "".join(f"{(real[name] - statistics.fmean(m[name] for m in mixed)) / (statistics.pstdev(m[name] for m in mixed) or 1e-9):>+13.1f}" for name in MEASURES))
 
 
-def read_lines() -> list[Line]:
+def read_lines(opening: set[tuple[str, str]]) -> list[Line]:
     lines = []
     for raw in SOURCE.read_text(encoding="utf-8").splitlines():
         found = LOCUS.match(raw)
         if not found:
             continue
 
-        pieces = [[word for word in re.split(r"[.,]", piece) if word] for piece in NOT_TEXT.sub("", found.group(3)).split("<->")]
+        pieces = [[word for word in re.split(r"[.,]", NOT_TEXT.sub("", piece)) if word] for piece in BREAK.split(found.group(3))]
         pieces = [piece for piece in pieces if piece]
         if pieces:
-            lines.append((found.group(1), found.group(2) == "@", pieces))
+            lines.append((found.group(1), (found.group(1), found.group(2)) in opening, pieces))
     return lines
 
 
@@ -89,6 +97,10 @@ def placed(lines: list[Line]) -> dict[str, list[str]]:
                 else:
                     places["inside"].append(word)
     return places
+
+
+def first_glyph(word: str) -> str:
+    return GLYPHS.findall(word)[0]
 
 
 def shares(words: list[str], counts: Counter) -> dict[str, float]:

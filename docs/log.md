@@ -3425,3 +3425,14 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - krátké kusy: 133 slitých slov ze tří a víc kusů do dvou znaků, poslední v řádku 39,8 %.
 - skeny naslepo 30 + 30: slova jednou 23 / 6 / 1 (bez mezery / úzká / zřetelná), dvojice 1 / 4 / 24 a 1 neurčeno.
 - → podíl slov jednou dělá hlavně psaní mezer; důvod proti konečné zásobě neplatí, dokud stroje neprojdou stejným slepováním a řezem. Horní mez (jeden vzorec). Recenze neproběhla.
+
+### Čtvrtá nezávislá recenze: čtyři rozbory z 5. 10. (`docs/pozorovani/recenze_2026-10-06_b.md`; subagent, jeden proces, čtyři malé běhy ve scratchpadu)
+
+- řez do konce nerozliší rukopis od zamíchaných znaků (prvních 20 000 slov očištěného B, týž `PatternCut.text_to_the_end`): rukopis 990 různých / 406 jednou / 41,0 %; znaky zamíchané uvnitř slov 41,3 a 38,0 %; znaky rozdané přes text 43,1 a 45,3 %; řetěz znaků řádu 1 41,7 a 42,2 %, řádu 2 39,5 a 40,6 %. Slova vzorce sama bez řezu 42,8 % (B). Ze 619 slov jednou po řezu bylo 456 už psanými slovy vzorce. 83 % slov jednou (2 696 z 3 262) je mimo vzorec. Očištěný i volný korpus dají po řezu týchž 43 806 kusů.
+- obdobný řez na 14 textech jazyků (hrubý vzorec jedné slabiky): podíl jednou z 52 až 64 % na 37 až 49 %.
+- zásoba 574 kusů: 70,1 % v pořadí rukopisu, 74 % losovaná, 79,5 % s jednou plochou mírou slepování, 71 až 76 % se zásobou 583 kusů z opatrného čtení; rukopis 65,9 %. `che` slité v 97 % z 995 výskytů, `ch` 96 %, `l` 89 %. Zásoba 716 celých psaných slov: 0 %.
+- `drawing_restart.py`: míra `word[0] in "dys"` brala `sh` jako `s`; začátky odstavců jen podle `@` (264 řádků ze 740). Opraveno v hlavní relaci a přeměřeno: první v řádku 47,9 %, za kresbou 41,7 % (750), uvnitř týchž řádků 15,9 %, uvnitř všech 12,1 %; ruce 42,1 / 42,9 / 17,4, 46,0 / 37,1 / 12,4, 56,7 / 39,1 / 8,5; proti zamíchání +5,5 (+1,4, +5,6, +2,2). Recenze: znak navíc podle pravidla 18,4 % / 10,4 % / 1,0 % (začátek řádku / za kresbou / druhé slovo); 718 ze 751 slov za kresbou má přerušený sousední řádek.
+- `ending_swap.py`, síla: klíč `al`/`am` u ruky 3 na 1 / 2 / 4 / 12 stránkách z 12: jak měřil skript +8,6 / +16,3 / +27,0 / +69,0; proti nule rozdané z textu s klíčem +0,3 / +0,9 / +6,2 / +31,8. Ruka 2: 7 z 22 stránek +2,4, 11 z 22 +8,4.
+- konec řádku: zasazená záměna = zamíchání z konstrukce; rodiny bez `m` 7,3 až 8,9 na kmen proti 10,3 u `r`/`l`/`m`.
+- neprověřeno: `line_end_y.py`, `line_end_hand1.py`, oddíly A, B, D ve `words_once.py`, test po arších v `ending_swap.py`, co `<->` značí na skenech.
+- → opraveno FAKTA A30, A35, A36, A37, A42, A44, H17, zápisy v EXPERIMENTY, ZMENY, TODO; přehledové dokumenty opravuje subagent; krajní korpusy dostaly podmínku kontroly se zamíchanými znaky.
