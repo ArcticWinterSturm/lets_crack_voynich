@@ -41,7 +41,7 @@ Podklady pro toho, kdo chce čísla: `docs/FAKTA.md` (tabulky všech měření),
 - **[Opisování s obměnou](HYPOTEZY.md#opisovani-s-obmenou-mrizky-hotove-generatory):** míst, která se vracejí se změnou, je řádově míň než v kterémkoli skutečném textu, a text bez obsahu jich má stejně.
 - **[Gramatika jazyka](docs/gramatika/SYNTEZA.md):** tvarosloví ano, skladba ne; jméno od slovesa odlišit nejde, koncovka ani začátek slovo do třídy neřadí. Platí to i [po rozdělení slitých slov](docs/gramatika/po_rezu.md).
 - **[Popisky jako čísla, názvy nebo jména věcí](HYPOTEZY.md#popisky-jako-jmena-cisla-nebo-nazvy):** popisky zodiaku nejsou jednotně psaná řada 1–30 (třetinu čísel mezi jinými slovy by test neviděl); popisky hvězd a znamení nejsou známé názvy zapsané záměnou znaků v běžném hláskování a bez předpony (jedenáct jazyků včetně hebrejštiny a arabštiny); první slovo odstavce není nadpis ani jméno rostliny.
-- **[Číslice jako zvláštní znaky](EXPERIMENTY.md#jsou-v-rukopisu-cislice-jako-zvlastni-znaky)** v textu nejsou.
+- **[Číslice jako zvláštní znaky](ZNACKY.md#jsou-v-rukopisu-cislice-jako-zvlastni-znaky)** v textu nejsou.
 
 Jen slabě (test má malou sílu): akrostich v prvních znacích řádků, bit na slovo ve volných tvarech, zpráva v označených slovech, jméno rostliny na stránce, číslovky psané slovy.
 

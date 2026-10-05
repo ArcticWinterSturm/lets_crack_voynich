@@ -3504,3 +3504,8 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - návod 4/9, 6/10, 11/12, 13/14, 7/12 (69 %); M6 C 29 %; klíč 1/2 29 %; zamíchaná písmena 28 % (1, 2, 6, 6, 2); M1 26 %; Naibbe opsaná 19 %, Naibbe 12 %; S5a 14 %; M7 A 11 %; G1 10 %; S1 8 %; O2, O10, M7 B, W8 4 %; M8 1 %.
 - jazyky psané (83): 0/9, nejvýš 3.
 - → pořadí strojů podle „N z 36“ neplatí; do TODO: šifru se samosrovnáním přidat do téže tabulky, kontroly na víc semínkách.
+
+### Úklid: zápisy o kole přestěhovány do `ZNACKY.md`
+
+- 14 zápisů z `EXPERIMENTY.md` (oddíly 5, 11, 14, 15) do `ZNACKY.md`, oddíl Pokusy; v experimentech seznam s odkazy a výsledkem jednou větou. Kotvy stejné, odkazy přepsány v `KARTA.md`, `ZMENY.md`, `docs/pozorovani/rada_znacek.md`, `docs/gramatika/lazne_ruka2.md`; 0 odkazů na chybějící nadpis (ověřeno zvlášť, build kotvy uvnitř stránek nekontroluje).
+- `EXPERIMENTY.md` 39 395 slov, `ZNACKY.md` 7 728.

@@ -72,18 +72,18 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 
 | otázka | výsledek | zápis |
 |---|---|---|
-| Jsou sloupce písmen na okrajích abeceda? | ne; písmena se opakují, na f49v periodicky | [zápis](EXPERIMENTY.md#sloupce-pismen-na-okraji-stranek) |
-| Co je řada na f57v? | sedmnáct znaků čtyřikrát za sebou, několik z nich jinde skoro není | [zápis](EXPERIMENTY.md#kruh-na-f57v) |
-| Říká značka na f49v něco o svém řádku? (T5) | nic měřitelného; test by viděl jen vliv na polovinu slov řádku | [zápis](EXPERIMENTY.md#rika-sloupec-znaku-na-f49v-neco-o-svych-radcich-t5) |
-| Je sloupec na f49v táž řada jako kruh? | společné tvary ano, pořadí ne | [zápis](EXPERIMENTY.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) |
-| Co ukáže sken f49v v plném rozlišení? | `e` a oblouček ze sloupce v kruhu protějšek nemají; číslice mají tvary jako foliace, odstín bledší | [zápis](EXPERIMENTY.md#co-ukaze-sken-f49v-v-plnem-rozliseni) |
-| Jsou jinde další zapsané značky? | ne; hledání samo najde f49v a f57v a nic dalšího | [zápis](EXPERIMENTY.md#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
+| Jsou sloupce písmen na okrajích abeceda? | ne; písmena se opakují, na f49v periodicky | [zápis](#sloupce-pismen-na-okraji-stranek) |
+| Co je řada na f57v? | sedmnáct znaků čtyřikrát za sebou, několik z nich jinde skoro není | [zápis](#kruh-na-f57v) |
+| Říká značka na f49v něco o svém řádku? (T5) | nic měřitelného; test by viděl jen vliv na polovinu slov řádku | [zápis](#rika-sloupec-znaku-na-f49v-neco-o-svych-radcich-t5) |
+| Je sloupec na f49v táž řada jako kruh? | společné tvary ano, pořadí ne | [zápis](#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) |
+| Co ukáže sken f49v v plném rozlišení? | `e` a oblouček ze sloupce v kruhu protějšek nemají; číslice mají tvary jako foliace, odstín bledší | [zápis](#co-ukaze-sken-f49v-v-plnem-rozliseni) |
+| Jsou jinde další zapsané značky? | ne; hledání samo najde f49v a f57v a nic dalšího | [zápis](#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
 | Jdou začátky řádků pod sebou po kruhu? (T6) | kruh se nepotvrdil; stejný krok dají oblíbené dvojice bez kruhu | [zápis](EXPERIMENTY.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6) |
-| Je f57v doslovný nákres kotoučů? (F1 až F3) | stroje postavené doslova podle stránky rukopis nenapíšou | [zápis](EXPERIMENTY.md#je-f57v-doslovny-nakres-kotoucu-f1-az-f3) |
-| Čte se na f57v proti značce slovo ze sousedního prstence? | ne; prstence nejsou zarovnané, stejné slovo proti téže značce 0krát ze 102 | [zápis](EXPERIMENTY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo) |
+| Je f57v doslovný nákres kotoučů? (F1 až F3) | stroje postavené doslova podle stránky rukopis nenapíšou | [zápis](#je-f57v-doslovny-nakres-kotoucu-f1-az-f3) |
+| Čte se na f57v proti značce slovo ze sousedního prstence? | ne; prstence nejsou zarovnané, stejné slovo proti téže značce 0krát ze 102 | [zápis](#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo) |
 | Jdou znaky navíc před řádky v pevném pořadí? (4. 10.) | ne; zasazenou řadu test najde s odchylkou +11 až +15, rukopis má −1,8; znak jde za slovem, před kterým stojí | [zápis](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi) |
 | Jsou klíče dva, znak řádku a stránka? (4. 10.) | ne; uvnitř stránky si řádky se stejným znakem nejsou podobnější (−0,6 až +2,4 odchylky), zasazený klíč nad pětinou slov test vidí s +11 až +55 | [zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky) |
-| Je f66r slovník znak ↔ slovo? | slabé; slovo končí znakem u sebe 4krát z 15 | [zápis](EXPERIMENTY.md#je-f66r-slovnik-znak-slovo) |
+| Je f66r slovník znak ↔ slovo? | slabé; slovo končí znakem u sebe 4krát z 15 | [zápis](#je-f66r-slovnik-znak-slovo) |
 
 Skoro všechno dopadlo „ne“ nebo „slabé“. Proč to přesto nepovažujeme za uzavřené, je v dalším oddílu.
 
@@ -141,9 +141,173 @@ V tomhle pořadí:
 7. **f49v a kresba (z 5. 10.).** Čím začínají slova za kresbou na f49v: na `d`, `y`, `s` stejně málo jako začátky řádků té stránky, nebo obvykle často? K tomu totéž na několika sousedních stránkách téže ruky pro srovnání. A na skenu: jdou řádky vlevo a vpravo od kresby v jedné lince, nebo má text vpravo vlastní řádky? Bez toho se nedá říct, jestli je slovo za kresbou pokračování řádku, nebo začátek řádku v pravém sloupci. Viz [Co mění 5. říjen](#co-meni-5-rijen).
 8. **Střed f57v a půlky kola (z 5. 10., domněnka RemoteFox, že střed je návod k použití kola).** (a) Na skenu ověřit, že devátá značka řady je ve dvou čtvrtinách `f` a ve dvou `p`, a co je šestnáctá značka v první čtvrtině; kde vůči postavám půlky začínají. (b) Pro každou ze čtyř postav zapsat, z které strany je vidět, kam míří která ruka a u kterého nápisu stojí; nechat to nezávisle popsat několik čtenářů jen nad výřezem středu, bez prstenců a bez výkladu. (c) Jestli postavy ukazují jedna na druhou dokola, zapsat to jako pořadí čtvrtin a dát ho jako pevnou podmínku do hledání kol (`TODO.md`, bod 9). (d) Položky „dvě nebo tři značky a slovo“ z prvního a třetího prstence použít jako zkoušku každého kola ještě před měřením: dá kolo na těch souřadnicích takové slovo?
 
+## Pokusy
+
+Zápisy všech pokusů, které se týkají kola na f57v, sloupců jednotlivých znaků na f49v a f66r a strojů postavených podle nich. Do 5. 10. 2026 stály v `EXPERIMENTY.md` rozházené po pěti oddílech; teď jsou tady, od nejstarších po nejnovější. V `EXPERIMENTY.md` zůstal [seznam s odkazy](EXPERIMENTY.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano). Obecné testy, které se netýkají přímo těchto listů (kolo s periodou v textu, obliba archu jako poloha na kruhu, znak navíc na začátku řádku), zůstávají v `EXPERIMENTY.md`.
+
+### Sloupce písmen na okraji stránek
+Vypsány okrajové sloupce jednotlivých znaků (f49v, f66r, f76r).
+
+**Výsledek:** **platí.** Písmena se opakují, na f49v periodicky, takže to není abeceda; číslování v cyklu vyloučené není.
+
+![Sloupec znaků na okraji f49v](images/cisla/f49v_sloupec_26.jpg)
+
+**Soubory:** `docs/log.md`, FAKTA E17
+
+### Kruh na f57v
+Řádek kruhového textu a výskyt jeho znaků jinde.
+
+**Výsledek:** **platí.** [Řada 17 znaků](docs/pozorovani/rada_znacek.md) stojí čtyřikrát za sebou; několik jejích znaků se jinde v rukopise skoro nevyskytuje. Co řada znamená, není známo.
+
+![Řada sedmnácti znaků na kruhu f57v, čtyřikrát za sebou](images/cisla/f57v_rada_ctyrikrat.jpg)
+
+**Soubory:** `images/f57v.jpg`, FAKTA I7
+
+### Jsou v rukopisu číslice jako zvláštní znaky?
+Soupis vzácných znaků přepisu (kde stojí, v jakém oddílu, samostatně nebo ve slově), sloupce znaků na okrajích stránek a kruh znaků na f57v, s pohledem na skeny.
+
+**Výsledek:** **platí** (nejsou). Vzácných znaků je nejmíň právě v receptech a lázních. Tři místa jsou řady znaků: f57v (17 znaků čtyřikrát dokola), f49v ([sloupec, ve kterém se třikrát vrací táž šestice](docs/pozorovani/cisla.md#f49v-sloupec-znaku-u-radku-vedle-nej-cislice-1-5); vedle něj arabské 1–5 jinou rukou) a f66r. Žádné prokazatelně nepočítá. Řady čárek `i`, `ii`, `iii` čísla nejsou.
+
+![Sloupec znaků na f49v a vedle něj arabské číslice 1 až 5](images/znacky/f49v_sloupec_a_cislice.jpg)
+
+**Soubory:** `scripts/numerals_hunt.py`, `docs/pozorovani/cisla.md`, FAKTA E18
+
+### Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?
+Pořadí znaků sloupců na f49v a f66r proti pořadí sedmnácti znaků kruhu na f57v, nejdřív z přepisu a pak s tvary ověřenými na skenech; proti zamíchání a proti všem pořadím šestice.
+
+**Výsledek:** **společná zásoba tvarů platí, pořadí staženo.** Z přepisu vyšlo pořadí kruhu na 7 z 20 000 zamíchání, ale se ztotožněními, která na skenech neobstála. S jistými tvary dá stejně dobrou shodu 46 % všech pořadí šestice. Obstálo: společné tvary `p o r y k d` a „dvojka“; kruh i sloupec rozlišují stejné dva tvary `r`; na f66r stojí `c` a `@172` ve stejném pořadí jako 16. a 17. místo kruhu. f66r proti pořadí kruhu: 12 kroků zpět proti 14,5 (9 %).
+
+![Znaky ze sloupce na f49v vedle téhož místa kruhu na f57v ve čtyřech opakováních](images/cisla/sloupec_kruh_srovnani.jpg)
+
+**Soubory:** `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `data/column_f66r_run.txt`, `docs/pozorovani/rada_znacek.md`, `docs/pozorovani/cisla.md`, FAKTA E22
+
+### Co ukáže sken f49v v plném rozlišení?
+f49v byla ve složce jen v polovičním rozlišení; stažena ve dvojnásobném (2935 × 3769 bodů). Na ní srovnány tvary: `e` a oblouček ze sloupce proti řadě na f57v, číslice 1 až 5 proti foliaci a značkám složek, šířka a odstín tahu. Okraj prohledán v celé výšce na další číslice.
+
+**Výsledek:** **`e` ze sloupce není znak 16. místa řady na f57v** (tři čitelné výskyty jsou kulaté `c` bez dlouhého tahu, čtvrtý nejde poznat). **Oblouček v řadě protějšek nemá** a jeho tři výskyty jsou tři různé tvary. **Číslice mají tvary jako foliace** (vzpřímená čtyřka, pětka jako vlnovka s praporkem), ne jako značky složek; odstín to nepotvrzuje (tah 2,6 až 3,7 bodu proti 3,4 až 4,5 u sloupce, číslice 2 až 5 bledší než foliace). Další číslice na okraji nejsou. Kdo a kdy číslice psal, je **otevřené**. Více listů herbáře je ve složce jen v polovičním rozlišení.
+
+![Číslice 1 až 5 z okraje f49v proti foliaci a značkám složek](images/znacky/f49v_cislice_proti_foliaci.jpg)
+
+**Soubory:** `docs/pozorovani/skeny_dluhy.md` (oddíly A, B1, B2), `data/scans/f49v_full.jpg`, `images/znacky/`, FAKTA E18, E22
+
+### Říká sloupec znaků na f49v něco o svých řádcích? (T5)
+Na f49v stojí před každým z 26 řádků jeden znak. Tři měření: jestli jsou si řádky pod stejným znakem podobnější než řádky pod různými (jádra, profil koncovek, první slovo; proti značkám zamíchaným mezi řádky, se zasazeným vlivem jako kontrolou síly); jestli je sloupec písmeno ze začátku řádku napsané stranou (jak často řádky začínají na `y`, `d`, `s` proti 88 stránkám téže ruky); a jestli řádky pod stejným znakem nebo na stejném místě cyklu sdílejí skupinu znaků (hledání nejlepší skupiny opakované na 5 000 zamícháních).
+
+**Výsledek:** **o obsahu řádku nic měřitelného; řada sama je pevná.** Profil koncovek pod stejným znakem 0,537 proti 0,463 (p 0,07), jádra p 0,25, první slovo p 0,62; test by s jistotou viděl jen vliv na polovinu slov řádku. Nejlepší společná skupina znaků (`oke` ve 4 z 5 řádků pod `y`) vyjde při zamíchaných značkách stejně silná v 600 z 5 000 případů. Řádky f49v začínají na `y`, `d` nebo `s` jen ve 12 % (medián stránek ruky 38 %, stejně nebo níž 5 z 88), přísnější míra rozdíl neukazuje (46 % proti 47 %). Nový popis: se sloučením `f` = `p` a `@192;` = `r` je sloupec řada `p o r y e ɔ` třikrát přesně, a arabské číslice 1 až 5 stojí u druhého až šestého znaku, tedy značka `p` a pět očíslovaných znaků. Na f76r nic, f66r nešlo spárovat. [Srovnání s kruhem](#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) na f57v má vysokou prioritu.
+
+![Sloupec znaků u 26 řádků na f49v, každý výřez s číslem řádku a přepisem](images/cisla/f49v_sloupec_26.jpg)
+
+**Soubory:** `scripts/column_f49v.py`, `scripts/margin_key.py`, `scripts/todo_mechanism.py`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T5), `docs/pozorovani/cisla.md`, FAKTA E18
+
+### Jsou v přepisu nebo na okrajích skenů další zapsané značky?
+Sedm hledání přes celý přepis (lokusy z jednoho znaku, první, druhý a poslední znak řádku čtený svisle, kusy řady z f57v, vzácné a osamělé znaky, hlavičky stránek a archů), každé proti zamíchání. K tomu prohlídka 207 skenů: celé stránky a 70 výřezů v plném rozlišení.
+
+**Výsledek:** **další řada značek není.** Hledání samo najde f49v a f57v (oba 0 z 1000 zamíchání) a nic dalšího. `o r y e` se svisle nevrací ani jednou, kus řady z f57v o čtyřech a více znacích taky ne, hlavička archu není. Na skenech jsou věci s povahou stupnice jen uvnitř kreseb (f67r2, f67v, rozety, f70r1, f69r). **Nové:** první znak řádku se pod sebou střídá se směrem: stejný znak pod sebou 267krát proti čekaným 492, `q` nad `ch` 37krát a obráceně 12krát, nesouměrnost 130 proti 77 ± 10 (0 z 1000). Pevný cyklus to není.
+
+**Soubory:** `scripts/setting_marks.py`, `data/setting_marks_run.txt`, `docs/pozorovani/znacky_nastaveni.md`, `docs/pozorovani/okraje_skenu.md`, FAKTA E19, E20
+
+### Je f57v nákres kotouče, na kterém se proti značce čte slovo?
+Druhý prstenec f57v nese řadu sedmnácti značek čtyřikrát dokola a v ostatních prstencích stojí jednotlivé znaky po dvou před slovem. Na skenu změřen střed, poloměry osmi kružnic a úhel začátku a konce každého slova a znaku všech čtyř prstenců. Zkoušeno: stojí značka řady proti začátku slova v sousedním prstenci častěji než při libovolném pootočení; nesou čtyři čtvrtiny proti téže značce stejná slova; jsou značky vynesené na dílky; začíná a končí slovo za značkami těmi značkami.
+
+**Výsledek:** **neplatí jako tabulka čtená po paprsku; obstojí jako výčet značek s textem.** Podíl jednotlivých znaků je výjimečný: 32 % kusů v prvním prstenci, 35 % ve třetím, 79 % ve čtvrtém; jiné kruhové texty mají medián 3 % a nejvíc 17 %. Znaky jsou na skenu opravdu oddělené (mezery 1,8° a 3,6°, uvnitř slov do 0,6°). Prstence ale zarovnané nejsou: stejně dobrých pootočení je 43, 57 a 99 %. Stejné slovo proti téže značce ve dvou čtvrtinách 0krát ze 102 dvojic. Rozteč značek kolísá od 2,5° do 8,0° a sleduje šířku znaku; dělicí čárky, vpichy ani ukazatel nejsou. Slovo začíná první a končí poslední značkou u 1 položky z 15 (při zamíchání stejně nebo víc 30 %). Osm kružnic má jeden střed s přesností na tři body.
+
+![Stránka f57v: čtyři prstence značek a slov kolem středu](images/cisla/f57v_kruhy.jpg)
+
+**Soubory:** `scripts/ring_strips.py`, `scripts/f57v_drawing.py`, `data/f57v_prstence.tsv`, `data/f57v_polozky.tsv`, `docs/pozorovani/f57v_kotouc.md`, `docs/pozorovani/rada_znacek.md`, `images/cisla/f57v_pasy.jpg`, `images/cisla/f57v_prepis.svg`, FAKTA I23, I24
+
+### Je f66r slovník? (znak ↔ slovo)
+Otázka RemoteFox. Vlevo od textu f66r stojí sloupec 15 slov a sloupec 34 jednotlivých znaků. Zkoušeno, jestli slovo končí nebo začíná znakem, u kterého stojí (nebo znakem pod ním), jestli jsou si podobná slova u stejné dvojice znaků a jestli slovo stojí v řádku textu ve své výšce; proti týmž slovům rozdaným znovu mezi svá místa. Polohy slov vůči znakům přeměřeny na skenu.
+
+**Výsledek:** **slabé.** Glosa k textu to není (0 z 15 slov stojí v řádku vedle sebe, na stránce jsou 2 z 15) a slovník „jeden znak = jedno slovo“ taky ne (tentýž znak stojí u různých slov). Slovo končí znakem u sebe 4krát z 15 (při novém rozdání 1,66; stejně nebo víc 3,3 %), tím nebo znakem pod ním 5krát (2,19; 2,0 %); začíná jím 1krát (1,74). Je to osm měr na patnácti slovech. Polohy potvrzeny: 12 slov sedí jednoznačně, 3 na hraně, a při posunu hraničních slov zůstává 4 z 15. Nejbližší čtení je tabulka příkladů ke značkám.
+
+![Sloupec slov a sloupec znaků vlevo od textu f66r](images/cisla/f66r_sloupec.jpg)
+
+**Soubory:** `scripts/glossary_f66r.py`, `data/glossary_f66r_run.txt`, `data/f66r_sloupce.tsv`, `docs/pozorovani/rada_znacek.md`, `docs/pozorovani/skeny_dluhy.md` (oddíl B3), FAKTA I25
+
+### Šifry nad řadou sedmnácti značek (M8 až M11)
+Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
+
+![f49v: sloupec značek na okraji, po jedné značce na řádek](images/cisla/f49v_sloupec_26.jpg)
+
+![f66r: sloupec značek před řádky textu](images/cisla/f66r_sloupec.jpg)
+
+**Výsledek:** **padá.** Všechny píšou v pořadí řeči (návaznost slov 0,42 až 0,92), slovo ze dvou písmen dá nejvýš 1 156 různých slov a zápis vyjde přes dvojnásobek vstupu. Napůl sedí jen pásek u prvního znaku řádku (o dva řádky níž se opakuje jako v rukopisu, o řádek níž ne).
+
+**Soubory:** `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `data/cipher_marks_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M8 až M11)
+
+### Je f57v doslovný nákres kotoučů? (F1 až F3)
+Šest otázek, každá s kontrolou: kružnice, řada sedmnácti proti postavám, dvojice značek před slovem jako pravidlo „vstup → výstup“, výskyt značek řady v textu, prázdné pásy, nápisy u postav. K tomu tři pomůcky postavené doslova podle stránky. Abeceda vstupu je doplněná, stránka ji neříká.
+
+![f57v: soustředné kružnice s postavami a řadou značek](images/cisla/f57v_kruhy.jpg)
+
+![f57v: řada sedmnácti značek opsaná čtyřikrát pod sebou](images/cisla/f57v_rada_ctyrikrat.jpg)
+
+**Výsledek:** **neplatí jako pomůcka na text.** Pro nákres: kružnice z jednoho vpichu po stejném kroku (stejně pravidelné je 1 % náhodných sad poloměrů) a řada čtyřikrát, každé opakování nad jednou postavou. Proti: položky „značky + slovo“ nemají žádné pravidlo, sedm ze šestnácti značek řady se v textu skoro nevyskytuje, prázdné pásy jsou holý pergamen, čtvrtý prstenec není druhý kotouč a nápisy u postav nejsou jedno slovo ve čtyřech nastaveních. Tři pomůcky text nepřečtou (F1 jen 55 % znaků, F2 není jednoznačná, F3 pokryje šest dvojic).
+
+**Soubory:** `scripts/f57v_device.py`, `data/f57v_device_run.txt`, `docs/pozorovani/f57v_nakres_kotoucu.md`, `docs/hypotezy_agenti/mechanismus.md` (F1 až F3)
+
+### Co říkají položky „značky a slovo“ na f57v?
+Otázka RemoteFox: „ten text ti nic neříká?“. V prstencích f57v stojí jednotlivé znaky po dvou a třech a za nimi slovo (`[o][d] soefchees`, `[s][y] daiir`, `[a][r] opaiin`, `[o][k] sher`). Domněnka z hlavní relace: dvě značky jsou souřadnice slova, tedy políčko tabulky 17 × 17. Agent nad položkami přemýšlel se vším, co víme o stavbě slova, a každý nápad zkoušel na všech položkách (20 podle skenu, 15 podle přepisu) proti dvěma kontrolám: značky rozdané znovu mezi položky a slova nahrazená náhodnými slovy rukopisu stejné délky. Sloupce na f66r, které mají stejný tvar, sloužily jako nezávislá zkouška. Zkoušeno 32 pravidel, přes sto porovnání.
+
+**Výsledek:** **slovo za značkami ze značek složené není a značky ho viditelně neurčují. Čtení „souřadnice v tabulce“ ani „klíč značka → hodnota“ položky nepodporují.** Vyloučené jsou jen vztahy viditelné na znacích; nastavení, které slovo změní k nepoznání, z dvaceti položek poznat nejde.
+
+- **Padlo:** slovo začíná první nebo končí poslední značkou, nebo značky obsahuje (2 z 20, stejně jako kontrola); značky a slovo dají dohromady známé slovo (2 z 20, kontrola 1,55 až 1,83); stejná značka na stejném místě dá stejný okraj slova, tedy test souřadnic (0 z 18 dvojic, kontrola 2,16).
+- **Značky stojí před dlouhými slovy:** 4,85 znaku proti 3,73 u ostatních slov prvního a třetího prstence (náhodou 0,10 %). V běžném textu i v kruzích jiných stránek je to obráceně. Jediné číslo, které unese vydělení počtem zkoušených pravidel.
+- **Skupina značek končí stejným znakem jako slovo před ní** (`defo [f][o]`, `yty [s][y]`, `okal [d][o][l]`): na f57v 3 ze 14, s f66r dohromady 7 z 29 (náhodou 0,32 %; se sadou podle skenu 7 z 34, 1,8 %). Běžný volný znak v textu se konci předchozího slova naopak vyhýbá (5,2 % proti 13,1 %). Slabé: stojí na sedmi položkách a pravidlo vzniklo po prohlédnutí položek.
+- **Značky nejsou obyčejné volné znaky rukopisu:** běžný volný znak dá se slovem za sebou známé slovo v 58 % případů, na f57v ve 3 z 20.
+- **Zásoba značek u slov:** 75 % je z řady sedmnácti a z nich 83 % z jejích prvních sedmi míst (`o l d r v x k`); vzácné znaky řady u slov nestojí nikdy.
+- **Čtvrtý prstenec** není řada čtená s krokem a s ostatními prstenci nesouvisí.
+
+Co by pomohlo: na skenu rozhodnout, jestli `defo [f][o]` (mezera 0,3°) není slovo `fo`, a nejisté mezery, které rozhodují, jestli je položek 15, nebo 20. Recenze neproběhla.
+
+**Soubory:** `scripts/f57v_items.py`, `data/f57v_items_run.txt`, [dokument](docs/pozorovani/f57v_polozky_cteni.md), FAKTA I31
+
+### Střed f57v očima pěti čtenářů naslepo: z které strany je která postava a kdo na koho ukazuje
+Hlavní relace přečetla střed f57v jako jednu postavu otočenou čtyřikrát o čtvrt kruhu (zezadu, z profilu, zepředu, z profilu) s rukama, které ukazují z postavy na postavu dokola, a rodina kol dostala to pořadí čtvrtin jako kandidáta. Jeden pohled na jeden výřez. Pět subagentů dostalo jen kruhový výřez středu bez prstenců, každý jinak otočený, a jen úkol popsat. Odpovědi jsou otočené zpět do polohy na stránce.
+
+![Střed f57v bez prstenců, jak ho dostali čtenáři](images/znacky/f57v_stred_bez_prstencu.jpg)
+
+**Výsledek:** **„jedna postava otočená čtyřikrát“ se nepotvrdila, ani ukazování dokola.**
+
+| postava na stránce | pět čtenářů | hlavní relace |
+|---|---|---|
+| nahoře | zezadu 4, nejde poznat 1 | zezadu |
+| vlevo | zepředu 5 | z profilu, tvář doprava |
+| dole | zezadu 4, z profilu 1 | z profilu, tvář doleva |
+| vpravo | zepředu 2, z profilu 2, nejde poznat 1 | zepředu |
+
+- **Shoda je na třech postavách:** nahoře zezadu, vlevo zepředu, dole zezadu. Pravá je sporná. Dvě postavy proti sobě jsou zezadu; čtyři různé pohledy to nejsou.
+- **Spodní postavu vidí z profilu jen čtenář s neotočeným obrázkem,** tedy ve stejné poloze, v jaké ji viděla hlavní relace. Čtyři s otočeným obrázkem ji vidí zezadu. Výklad postavy se mění s tím, jak je obrázek natočený.
+- **Ruce:** spodní a pravá postava mají ruce skoro u sebe (zmiňuje všech pět, z toho pět zmínek jako jisté nebo dost jisté); horní sahá k levé (čtyři, tři jisté). Spojení levé se spodní je u všech jen nejisté. Kruh „každá ukazuje na další“ z toho nevychází, spíš dvě dvojice.
+- **Ruce většinou končí u konců nápisů,** ne u postav; několik čtenářů to výslovně píše. Jestli ukazují na postavu, nebo na nápis, nejde říct.
+- **Na čem se shodnou všichni:** osmilaločná růžice s kroužkem a tečkou, čtyři postavy hlavami ke středu (těla za kružnicí nejsou), osm nápisů, z toho čtyři jako paprsky.
+
+Pět běhů téhož modelu; těla postav nejsou nakreslená, takže přiřazení paží je odhad i u čtenářů.
+
+**Soubory:** `scripts/readers_f57v.py`, `data/readers_f57v_run.txt`, čtení a zadání v `data/readers_f57v/`, FAKTA I33
+
+### Kolo postavené přesně podle f57v a rodina strojů nad ním (zkušební běh)
+Námět RemoteFox: kolo na f57v je klíč, střed listu říká „udělej kolo a k tomu ještě jednu permutaci“; postavit přesnou kopii prstenců a nechat projít různé výklady. Kolo je postavené z tabulek změřených na skenu (čtyři prstence, čtyři čtvrtiny, půlky podle `f` a `p`, střed). Nad ním rodina 66 milionů výkladů: co poloha vybírá, čím se krokuje, kdy se vrací do klidu, pořadí čtvrtin podle postav (všech 24), co se stane, „když vyjde tahle čtvrtina“, přepínač půlek a rozvrh po řádcích podle sloupce z f49v. Dvě podmínky před měřením: stroj musí jít přečíst zpět a psát z materiálu listu. Kontrola: totéž na dvanácti kontrolních kolech (obsah přeházený mezi prstenci; nahrazený jinými slovy a znaky rukopisu; řada nahrazená běžnými znaky). Zkušební běh: 240 výkladů, 3 texty, 13 kol, 9 912 běhů.
+
+![Kolo postavené podle f57v: co je na kterém úhlu a co se otáčí](images/znacky/f57v_kolo.svg)
+
+**Výsledek:** **skoro žádný výklad nejde přečíst zpět a skutečné kolo nedopadá líp než kontrolní.** Na listu je na to málo místa.
+
+- **Místo na listu:** pod sedmnácti značkami jedné čtvrtiny stojí v prvním prstenci jen 10 až 13 různých věcí, ve třetím 7 až 9, ve čtvrtém 6 až 11. Sedmnáct poloh tedy nevede k sedmnácti různým výsledkům a čtenář je od sebe nerozezná.
+- **Čtení zpět:** z 240 výkladů přečte aspoň 80 % jeden, a ten čte jen řadu značek samu, takže na obsahu ostatních prstenců nezávisí. Medián je 5 %. Kontrolní kola stejně (jeden až dva výklady).
+- **Síto** (vzdálenost od jazyka B na sudých stránkách, výklady vybrané na lichých; dvě půlky B jsou od sebe 0,45, jazyk A od B 3,46): nejlepší výklad na skutečném kole 2,64, na kontrolních 2,44 až 4,02. Nejblíž ze všech je kolo s nahrazeným obsahem. Nejlepší výklad skutečného kola jde přečíst z 15 %, šifra to tedy není.
+- **Pořadí čtvrtin podle rukou postav** (1 → 4 → 3 → 2): mezi všemi 24 pořadími vychází na místech 1, 13, 22, 5, 23, 12, 7, 6. Náhoda.
+- **Položky „značky a slovo“ jako vypracované příklady:** značky jako souřadnice najdou nejvýš 3 slova z 20, tři kontrolní kola z dvanácti stejně nebo víc. Značky jako záznam stavu po slově před nimi: 2,02 z 20, kontroly 0,57 až 2,44. Nepodpořeno ani jedno.
+- **Sloupec z f49v jako rozvrh po řádcích:** 113 výkladů z 1 970 pod pěti procenty, čekalo by se 98,5. Čtení „`e` a oblouček znamenají další čtvrtinu“ má dvakrát víc zásahů, než by mělo (23 a 23 proti 10 až 12), ale výklady na sobě závisejí; je to místo, kam se podívat, ne nález. Zasazený vliv na polovinu slov řádku test najde vždy.
+
+Meze: zkoušeno 240 výkladů z 66 milionů; síto je osm hrubých čísel na 2 000 slovech; texty na vstupu nemají kresby, takže „začni znovu po přerušení“ je jen začátek řádku; zkouška na položkách nemá zasazenou kontrolu. Jedenáct míst je odhad čtenářky (pohledy postav, směr otáčení, osa zrcadlení, které písmeno patří na které místo řady…); seznam je v dokumentu. Plné hledání je připravené jedním příkazem (asi hodina na tisíc výkladů), ale v téhle podobě nemá smysl: devět výkladů z deseti nejde přečíst a ty čitelné na obsahu prstenců nezávisejí.
+
+**Soubory:** `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, [dokument](docs/pozorovani/f57v_kola.md), FAKTA I32
+
 ## Deník
 
-- **5. 10. 2026, večer. Oprava čtení středu f57v.** ([zápis](EXPERIMENTY.md#stred-f57v-ocima-peti-ctenaru-naslepo-z-ktere-strany-je-ktera-postava-a-kdo-na-koho-ukazuje), I33.) Pět čtenářů naslepo nad výřezem středu, každý s jinak otočeným obrázkem. Moje čtení z téhož dne („jedna postava otočená čtyřikrát o čtvrt kruhu: zezadu, z profilu, zepředu, z profilu“ a „ruce ukazují z postavy na postavu dokola“) se nepotvrdilo. Čtenáři: nahoře zezadu (4 z 5), vlevo zepředu (5 z 5), dole zezadu (4 z 5), vpravo sporná. Spodní postavu vidí z profilu jen ten, kdo měl obrázek neotočený jako já; výklad se mění s natočením. Ruce: spodní a pravá mají ruce skoro u sebe, horní sahá k levé, a většinou končí u konců nápisů. Místo kruhu čtyř vycházejí dvě dvojice. Pořadí čtvrtin 1 → 4 → 3 → 2, které dostala rodina kol jako kandidáta, tedy oporu nemá (v pilotu stejně nijak nevynikalo); v rodině je i program „prohoď dvojice“, který dvojicím odpovídá.
+- **5. 10. 2026, večer. Všechno o kole na jednom místě.** Přání RemoteFox: nemít to rozházené. Čtrnáct zápisů pokusů o kole na f57v, o sloupcích na f49v a f66r a o strojích podle nich je přestěhováno z `EXPERIMENTY.md` sem do oddílu [Pokusy](#pokusy); tam po nich zůstal seznam s odkazy. Odkazy z ostatních dokumentů míří sem.
+- **5. 10. 2026, večer. Oprava čtení středu f57v.** ([zápis](#stred-f57v-ocima-peti-ctenaru-naslepo-z-ktere-strany-je-ktera-postava-a-kdo-na-koho-ukazuje), I33.) Pět čtenářů naslepo nad výřezem středu, každý s jinak otočeným obrázkem. Moje čtení z téhož dne („jedna postava otočená čtyřikrát o čtvrt kruhu: zezadu, z profilu, zepředu, z profilu“ a „ruce ukazují z postavy na postavu dokola“) se nepotvrdilo. Čtenáři: nahoře zezadu (4 z 5), vlevo zepředu (5 z 5), dole zezadu (4 z 5), vpravo sporná. Spodní postavu vidí z profilu jen ten, kdo měl obrázek neotočený jako já; výklad se mění s natočením. Ruce: spodní a pravá mají ruce skoro u sebe, horní sahá k levé, a většinou končí u konců nápisů. Místo kruhu čtyř vycházejí dvě dvojice. Pořadí čtvrtin 1 → 4 → 3 → 2, které dostala rodina kol jako kandidáta, tedy oporu nemá (v pilotu stejně nijak nevynikalo); v rodině je i program „prohoď dvojice“, který dvojicím odpovídá.
 - **5. 10. 2026, večer. Kolo postavené podle f57v, zkušební běh.** ([dokument](docs/pozorovani/f57v_kola.md), I32.) Přesná kopie prstenců jako otočná pomůcka a nad ní rodina výkladů včetně „prohoď čtvrtiny, když vyjde tahle“, pořadí čtvrtin podle postav a rozvrhu podle sloupce z f49v. ![Kolo postavené podle f57v](images/znacky/f57v_kolo.svg) Zkušební běh na 240 výkladech: skoro žádný nejde přečíst zpět a skutečné kolo nedopadá líp než kola s přeházeným nebo nahrazeným obsahem. Důvod je místo na listu: pod sedmnácti značkami čtvrtiny stojí v ostatních prstencích jen 6 až 13 různých věcí, takže sedmnáct poloh nedá sedmnáct rozlišitelných výsledků. Pořadí čtvrtin, které jsem dopoledne vyčetla z rukou postav, mezi 24 pořadími nijak nevyniká. Jediná stopa je u sloupce z f49v: čtení „`e` a oblouček znamenají další čtvrtinu“ má dvakrát víc zásahů, než by mělo, ale výklady na sobě závisejí. Co to neříká: zkoušeno 240 výkladů z 66 milionů a jedenáct míst ve výkladu listu je odhad jedné čtenářky. Co z toho plyne pro domněnku, že kolo je klíč: v podobě „prstence se čtou proti sobě tak, jak jsou nakreslené“ na to list nemá dost různého obsahu; zbývá čtení, kde list není celá pomůcka, ale jen její schéma nebo ukázka.
 - **5. 10. 2026, večer. Položky „značky a slovo“ přečtené proti kontrole.** ([dokument](docs/pozorovani/f57v_polozky_cteni.md), I31.) Domněnka z hlavní relace, že dvě značky jsou souřadnice slova za nimi (políčko tabulky 17 × 17), oporu nemá: slovo za značkami ze značek složené není, s nimi dohromady známé slovo nedá a stejná značka na stejném místě nedá stejný okraj slova (0 z 18 dvojic, kontrola 2,16). Co vyšlo: značky stojí před dlouhými slovy (4,85 proti 3,73 znaku, náhodou 0,10 %) a skupina značek končí stejným znakem jako slovo před ní (`defo [f][o]`, `yty [s][y]`, `okal [d][o][l]`; s f66r 7 z 29, náhodou 0,32 %). To druhé je slabé, ale připomíná šifru se samosrovnáním, kde stav pro další slovo je poslední znak slova právě napsaného: značky by pak byly záznam stavu po slově před nimi, ne souřadnice slova za nimi. Předáno do stavby kol jako další čtení ke zkoušce. Značky u slov jsou ze tří čtvrtin z řady sedmnácti, a to skoro jen z jejích prvních sedmi míst.
 - **5. 10. 2026, večer. Sloupec na f49v jako rozvrh po řádcích.** Otázka RemoteFox: nemůže být `p o r y e ɔ` výchozí nastavení kola, a dá se to na něm vůbec nastavit? (1) Čtyři ze šesti znaků jsou místa prstence se sedmnácti značkami (`p` 9, `o` 1, `r` 4 nebo 12 podle tvaru, `y` 15); `e` a oblouček na kruhu místo nemají. (2) Nové, z přepisu: stránka má tři odstavce (řádky 1 až 13, 14 až 17, 18 až 26) a cyklus sloupce běží přes jejich hranice: `f o r y e ɔ | k s | p o 2 y e` v prvním, `ɔ | @164 | p o` ve druhém, `2 y e ɔ | d y e k y` ve třetím. Sloupec si tedy počítá řádky po svém a odstavců si nevšímá; `p` ve sloupci není obvyklé `p` ze začátku odstavce. Čte se to jako rozvrh (jedno nastavení na řádek; `p` bez číslice je výchozí poloha, pak kroky 1 až 5), ne jako jedno výchozí nastavení. (3) Slabší shoda: první cyklus začíná `f` a má první tvar `r`, druhý a třetí začínají `p` a mají druhý tvar; na kole mají první dvě čtvrtiny `f` a druhé dvě `p`. Tři cykly, může to být náhoda. (4) Proti: řádky pod stejným znakem si měřitelně podobnější nejsou (T5), ale na 26 řádcích by test viděl jen vliv na polovinu slov. (5) Domněnka: `e` ve sloupci není poloha na kruhu, ale nastavení počtu `e` uprostřed slova. Předáno do stavby kol jako volitelný parametr (rozvrh po řádcích) se zkouškou přímo na 26 řádcích f49v.
@@ -159,8 +323,8 @@ V tomhle pořadí:
 
 ## Podklady
 
-- **Rozbory:** `docs/pozorovani/rada_znacek.md` (tři místa, srovnání tvarů a pořadí), `docs/pozorovani/f57v_kotouc.md` (úhly, zarovnání prstenců, čtvrtiny), `docs/pozorovani/skeny_dluhy.md` (sken f49v v plném rozlišení, číslice, stupnice v kresbách), `docs/pozorovani/cisla.md` (tvary znaků), `docs/pozorovani/znacky_nastaveni.md` a `docs/pozorovani/okraje_skenu.md` (hledání dalších míst), `docs/pozorovani/ocima_kontroly.md` (sloupec na f66r prohlédnutý na skenu, oddíl 2).
-- **Stroje podle f57v:** `docs/hypotezy_agenti/mechanismus.md`, stroje F1 až F3 a testy T5, T6.
+- **Rozbory:** `docs/pozorovani/rada_znacek.md` (tři místa, srovnání tvarů a pořadí), `docs/pozorovani/f57v_kotouc.md` (úhly, zarovnání prstenců, čtvrtiny), `docs/pozorovani/skeny_dluhy.md` (sken f49v v plném rozlišení, číslice, stupnice v kresbách), `docs/pozorovani/cisla.md` (tvary znaků), `docs/pozorovani/znacky_nastaveni.md` a `docs/pozorovani/okraje_skenu.md` (hledání dalších míst), `docs/pozorovani/ocima_kontroly.md` (sloupec na f66r prohlédnutý na skenu, oddíl 2). Z 5. 10.: `docs/pozorovani/f57v_polozky_cteni.md` (položky „značky a slovo“ proti kontrole) a `docs/pozorovani/f57v_kola.md` (kolo jako pomůcka, zkušební běh).
+- **Stroje podle f57v:** [F1 až F3, tři pomůcky postavené doslova podle f57v](docs/hypotezy_agenti/mechanismus.md#f1-az-f3-tri-pomucky-postavene-doslova-podle-f57v) s nákresy v `images/stroje/` (například [řetěz postav](images/stroje/f57v_04_retez_postav.svg)), stroje M8 až M11 nad řadou sedmnácti značek tamtéž, a z 5. 10. [přesná kopie kola s rodinou výkladů](docs/pozorovani/f57v_kola.md) (`images/znacky/f57v_kolo.svg`).
 - **Skripty:** `scripts/column_f49v.py`, `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `scripts/margin_key.py`, `scripts/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/glossary_f66r.py`, `scripts/line_initials.py`; test T6 je v `scripts/todo_mechanism.py`.
 - **Data:** `data/f57v_prstence.tsv` (každé slovo a znak čtyř prstenců s úhlem), `data/f57v_polozky.tsv` (skupiny znaků se slovem za nimi), `data/corpus/tokens.tsv` (sloupec `letter`: oddělený znak řádku a odstavce).
 - **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.

@@ -485,7 +485,7 @@ Tohle je [nejsilnější struktura nad slovem](../../EXPERIMENTY.md#ozvena-vraci
 - **Proti:** popisky jsou z téže malé zásoby pro všechny kresby. Dvanáct postav na f82r dostane `okor`, `darol`, `okal`, `okaldy`, `darary`… — pokud to jsou jména, jsou to jména lišící se jedním koncem.
 
 ![Stránka f82r s popisky postav v lázních](../../images/popisky/f82r.jpg)
-- **[Jednopísmenné popisky](../../EXPERIMENTY.md#sloupce-pismen-na-okraji-stranek)** ve sloupci u f75v a f76r (`s l l o r s`; `s d q o l k r s`) jsou přesně písmena, která slouží jako předpony (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). Stojí u levého okraje vedle řádků. Možné čtení: jsou to odtržené řádkové předpony.
+- **[Jednopísmenné popisky](../../ZNACKY.md#sloupce-pismen-na-okraji-stranek)** ve sloupci u f75v a f76r (`s l l o r s`; `s d q o l k r s`) jsou přesně písmena, která slouží jako předpony (`s-`, `d-`, `l-`, `r-`, `o-`, `q-`, `k-`). Stojí u levého okraje vedle řádků. Možné čtení: jsou to odtržené řádkové předpony.
 
 ![Sloupec jednopísmenných značek za řádky na f75v](../../images/znacky/f75v_znaky_za_radky.jpg)
 
