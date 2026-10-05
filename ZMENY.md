@@ -4,7 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 5. 10. 2026 večer: nic neběží. Co z poslední práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
+Dvě věci, každou dělá subagent (od 5. 10. pozdě večer):
+
+- **Krajní korpusy a přepočet všeho** (bod 8 v `TODO.md`). Do korpusu přibývá příznak řádku přerušeného kresbou a vrstva, která slitá slova rozdělí až do konce (a její opatrnější podoba). Zkouší se, jestli jdou hranice slov najít ze samotného textu bez mezer písaře, nejdřív na skutečných jazycích. Do měření přibudou nové podoby textu a vzorky souvislého a přerušeného textu zvlášť. Pak se přepočítají tabulky, všech 822 běhů strojů proti novým podobám (staré podoby se znovu nepočítají) a vyloučení. Je to běh na hodiny.
+- **Čtvrtá nezávislá recenze:** čtyři rozbory z 5. 10. večer, na kterých přepočet stojí: slova psaná jednou, konec řádku po kmenech, koncovky měnící strany obliby a nový začátek za kresbou. Nejvíc se prověřuje tvrzení, že podíl slov psaných jednou dělá psaní mezer: jestli ho nevyrábí sám řez.
 
 Hotové věci jsou hned níž.
 
