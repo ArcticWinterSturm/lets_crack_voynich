@@ -4,9 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Jedna věc, dělá ji subagent (od 5. 10. odpoledne):
+Dvě věci, každou dělá subagent (od 5. 10. odpoledne):
 
-- **Krajní korpusy a přepočet všeho** (bod 8 v `TODO.md`), po čtvrté recenzi v upravené podobě. Do korpusu přibývá příznak řádku přerušeného kresbou a místo slova v kusu psaní; do měření vzorky souvislého a přerušeného textu zvlášť; stroje se přepočítávají jen proti novým podobám. Korpus „rozdělený až do konce“ si místo v měření musí zasloužit: nejdřív se pro každou míru ověří, že v něm rukopis vyjde jinak než text se zamíchanými znaky. Totéž platí pro pokus najít hranice slov ze samotného textu. Je to běh na hodiny.
+- **Krajní korpusy a přepočet všeho** (bod 8 v `TODO.md`), po čtvrté recenzi v upravené podobě. Do korpusu přibývá příznak řádku přerušeného kresbou a místo slova v kusu psaní; do měření vzorky souvislého a přerušeného textu zvlášť; stroje se přepočítávají jen proti novým podobám. Korpus „rozdělený až do konce“ si místo v měření musí zasloužit: nejdřív se pro každou míru ověří, že v něm rukopis vyjde jinak než text se zamíchanými znaky. Totéž platí pro pokus najít hranice slov ze samotného textu. Je to běh na hodiny. Nově k tomu patří i **jazyky** (otázka RemoteFox): 503 srovnávacích textů se dosud měřilo jen proti rukopisu, jak je psán, a v jednotné cestě měření vůbec nebyly. Přibudou jako řádky vedle strojů, a to ve třech podobách: jak jsou psané, s hranicemi slov nalezenými stejnou metodou jako u rukopisu, a schválně poškozené stejně jako rukopis (slova slitá podle jeho zvyku a zase rozdělená).
+- **Gramatika po rozdělení slitých slov** (otázka RemoteFox). Pokusy o gramatiku v `docs/gramatika/` běžely na slovech, jak jsou psaná, a jejich závěr „tvarosloví ano, skladba ne“ stojí v kartě. Zkouší se, jestli drží na opatrně rozděleném textu: jestli třídy slov přežijí, jestli jsou odříznuté krátké kusy něco jako pomocná slova jazyka, jestli třída slova říká něco o třídě dalšího, a jestli paralelní místa mají na jednom místě slovo slité a na druhém rozdělené. Kontrola: stejný postup na textech jazyků poškozených stejně jako rukopis.
 
 Hotové věci jsou hned níž.
 
