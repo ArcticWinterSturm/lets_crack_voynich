@@ -1,0 +1,190 @@
+== items, set "scan": ring, angles, marks, word, word before; times in the manuscript outside f57v; beginning core ending; fits the slot pattern
+   1   308.2- 318.2  [v]           sal        before -          word   48x  marks+word   0x  s - al           fits
+   1   319.2- 330.8  [y]           soeos      before sal        word    0x  marks+word   0x  s oeos -         no
+   1   351.2-   5.6  [o][d]        soefchees  before okees      word    0x  marks+word   0x  s oefchees -     no
+   1     6.0-  20.5  [l][g]        sos        before soefchees  word    4x  marks+word   0x  s os -           fits
+   1    37.0-  52.5  [f][o]        rkedam     before defo       word    0x  marks+word   0x  - rked am        no
+   1    55.4-  67.2  [sh]          ofol       before rkedam     word    0x  marks+word   1x  o f ol           fits
+   1    96.2- 111.6  [s][y]        daiir      before yty        word   24x  marks+word   0x  d aii r          fits
+   1   158.6- 174.7  [a][r]        opaiin     before pchchy     word   15x  marks+word   0x  o p aiin         fits
+   1   195.5- 209.3  [v][r]        okeey      before karody     word  183x  marks+word   0x  o k eey          fits
+   1   248.2- 268.1  [d][o][l]     shkeal     before okal       word    0x  marks+word   0x  - shke al        fits
+   1   281.6- 295.9  [o][k]        sher       before das        word    0x  marks+word   0x  - she r          fits
+   1   297.6- 306.1  [s]           aiin       before sher       word  501x  marks+word 127x  - - aiin         fits
+   3   355.6-  20.1  [o][d]        okeeod     before shes       word    0x  marks+word   0x  o keeod -        fits
+   3    21.7-  45.9  [l][o]        lkeeol     before okeeod     word    2x  marks+word   0x  - lkee ol        no
+   3    90.8- 120.0  [s][y]        chedaiin   before aros       word   38x  marks+word   0x  - ched aiin      no
+   3   124.2- 141.6  [k]           eeety      before chedaiin   word    0x  marks+word   0x  - eeet y         no
+   3   146.8- 169.1  [x]           deeodal    before eeety      word    0x  marks+word   0x  d eeod al        no
+   3   198.9- 220.3  [ch]          kedar      before tchor      word    3x  marks+word   0x  - ked ar         no
+   3   233.2- 253.3  [@172;]       daiin      before dal        word  847x  marks+word   0x  d - aiin         fits
+   3   292.4- 314.8  [v]           daiin      before daro       word  847x  marks+word   0x  d - aiin         fits
+== items, set "transliteration": ring, angles, marks, word, word before; times in the manuscript outside f57v; beginning core ending; fits the slot pattern
+   1   308.2- 321.0  [v]           saly       before -          word    4x  marks+word   0x  s al y           fits
+   1   351.2-   5.6  [o][d]        soefchees  before okees      word    0x  marks+word   0x  s oefchees -     no
+   1    37.0-  52.5  [f][o]        rkedam     before defo       word    0x  marks+word   0x  - rked am        no
+   1    55.4-  67.2  [sh]          ofol       before rkedam     word    0x  marks+word   1x  o f ol           fits
+   1    96.2- 111.6  [s][y]        daiir      before yty        word   24x  marks+word   0x  d aii r          fits
+   1   158.6- 174.7  [a][r]        opaiin     before pchchy     word   15x  marks+word   0x  o p aiin         fits
+   1   248.2- 268.1  [d][o][l]     shkeal     before okal       word    0x  marks+word   0x  - shke al        fits
+   1   281.6- 295.9  [o][k]        sher       before das        word    0x  marks+word   0x  - she r          fits
+   3   355.6-  20.1  [o][d]        okeeod     before shes       word    0x  marks+word   0x  o keeod -        fits
+   3    21.7-  45.9  [l][o]        lkeeol     before okeeod     word    2x  marks+word   0x  - lkee ol        no
+   3    90.8- 120.0  [s][y]        chedaiin   before aros       word   38x  marks+word   0x  - ched aiin      no
+   3   124.2- 141.6  [k]           eeety      before chedaiin   word    0x  marks+word   0x  - eeet y         no
+   3   146.8- 169.1  [x]           deeodal    before eeety      word    0x  marks+word   0x  d eeod al        no
+   3   198.9- 220.3  [ch]          kedar      before tchor      word    3x  marks+word   0x  - ked ar         no
+   3   233.2- 253.3  [@172;]       daiin      before dal        word  847x  marks+word   0x  d - aiin         fits
+
+== rules on the items, set "scan" (20 items; with a word before: 19)
+   rule                                                       fits   (a) marks dealt again    (b) random words
+   1 word begins with the first mark                             2      1.77        54.4%    1.21       35.1%   [o][d]okeeod [l][o]lkeeol
+   2 word ends with the last mark                                2      1.09        29.9%    1.89       62.4%   [d][o][l]shkeal [o][d]okeeod
+   3 word holds every one of its marks                           2      1.60        49.5%    2.77       82.5%   [o][d]okeeod [l][o]lkeeol
+   4 word holds at least one of its marks                        5      6.40        87.9%    8.37       99.3%   [o][d]soefchees [a][r]opaiin [d][o][l]shkeal [o][d]okeeod [l][o]lkeeol
+   5 marks + word written together is a word elsewhere           2      1.55        49.9%    1.83       60.5%   [sh]ofol [s]aiin
+   6 marks backwards + word is a word elsewhere                  2      2.10        71.2%    1.64       53.2%   [sh]ofol [s]aiin
+   7 first mark + word + last mark is a word elsewhere           0      0.10       100.0%    0.02      100.0%   
+   8 word before ends with one of the marks                      4      2.76        28.4%    1.87        9.7%   [f][o]rkedam [s][y]daiir [d][o][l]shkeal [s][y]chedaiin
+   9 word before ends with the last mark                         3      1.49        17.7%    1.48       15.8%   [f][o]rkedam [s][y]daiir [d][o][l]shkeal
+   10 word before holds every one of the marks                   2      2.00        62.9%    1.81       57.6%   [f][o]rkedam [ch]kedar
+   11 word before + marks written together is a word             1      0.74        58.0%    1.27       79.5%   [y]soeos
+   12 word before ends as the word begins (seam skipped)         2      2.00       100.0%    0.72       15.2%   [o][d]soefchees [l][g]sos
+   13 the group of marks is itself a word elsewhere: 9 of 11 groups of two or three (od:8 lg:1 fo:0 sy:37 ar:401 vr:0 dol:109 ok:8 od:8 lo:20 sy:37); the same marks dealt among the places: 5.89, as many in 1.8%
+      first marks {'o': 3, 'l': 2, 'f': 1, 's': 2, 'a': 1, 'v': 1, 'd': 1}   last marks {'d': 2, 'g': 1, 'o': 2, 'y': 2, 'r': 2, 'l': 1, 'k': 1}
+   14 number of marks against number of glyphs of the word: correlation +0.24; dealt again as far from zero in 34%
+   15 same first mark -> same first glyph of the word, same last mark -> same last glyph: 0 of 18 pairs of items; dealt again 2.16, as many in 100.0%
+   16 the same group of marks -> a like word: likeness 0.33 over 3 pairs [('[v]sal', '[v]daiin'), ('[o][d]soefchees', '[o][d]okeeod'), ('[s][y]daiir', '[s][y]chedaiin')]; dealt again 0.20, as high in 15%
+
+== rules on the items, set "transliteration" (15 items; with a word before: 14)
+   rule                                                       fits   (a) marks dealt again    (b) random words
+   1 word begins with the first mark                             2      1.37        40.7%    1.06       28.9%   [o][d]okeeod [l][o]lkeeol
+   2 word ends with the last mark                                2      0.88        21.2%    1.26       38.2%   [d][o][l]shkeal [o][d]okeeod
+   3 word holds every one of its marks                           2      1.73        53.1%    2.13       68.5%   [o][d]okeeod [l][o]lkeeol
+   4 word holds at least one of its marks                        5      5.53        75.9%    7.34       98.0%   [o][d]soefchees [a][r]opaiin [d][o][l]shkeal [o][d]okeeod [l][o]lkeeol
+   5 marks + word written together is a word elsewhere           1      0.59        49.6%    1.13       74.7%   [sh]ofol
+   6 marks backwards + word is a word elsewhere                  1      0.86        65.2%    0.98       67.5%   [sh]ofol
+   7 first mark + word + last mark is a word elsewhere           0      0.00       100.0%    0.01      100.0%   
+   8 word before ends with one of the marks                      4      1.87         7.6%    1.33        2.1%   [f][o]rkedam [s][y]daiir [d][o][l]shkeal [s][y]chedaiin
+   9 word before ends with the last mark                         3      0.86         4.1%    1.09        6.9%   [f][o]rkedam [s][y]daiir [d][o][l]shkeal
+   10 word before holds every one of the marks                   2      1.27        37.4%    1.45       44.8%   [f][o]rkedam [ch]kedar
+   11 word before + marks written together is a word             0      0.34       100.0%    0.43      100.0%   
+   12 word before ends as the word begins (seam skipped)         1      1.00       100.0%    0.53       41.7%   [o][d]soefchees
+   13 the group of marks is itself a word elsewhere: 8 of 9 groups of two or three (od:8 fo:0 sy:37 ar:401 dol:109 ok:8 od:8 lo:20 sy:37); the same marks dealt among the places: 5.40, as many in 2.9%
+      first marks {'o': 3, 'f': 1, 's': 2, 'a': 1, 'd': 1, 'l': 1}   last marks {'d': 2, 'o': 2, 'y': 2, 'r': 1, 'l': 1, 'k': 1}
+   14 number of marks against number of glyphs of the word: correlation +0.18; dealt again as far from zero in 64%
+   15 same first mark -> same first glyph of the word, same last mark -> same last glyph: 0 of 8 pairs of items; dealt again 0.79, as many in 100.0%
+   16 the same group of marks -> a like word: likeness 0.38 over 2 pairs [('[o][d]soefchees', '[o][d]okeeod'), ('[s][y]daiir', '[s][y]chedaiin')]; dealt again 0.20, as high in 11%
+
+== the words after marks (20) against the other words of rings 1 and 3 (33); control: 20 of the 53 words picked at random; random words of the manuscript of the same length
+   17 word has no beginning (qo o q d y s)                              after marks  8 of 20, other words  9 of 33; picked at random 6.40, as many in 25.2%; random words 8.64, as many in 71.7%
+   18 word is nowhere else in the manuscript                            after marks  9 of 20, other words 10 of 33; picked at random 7.18, as many in 21.4%; random words 3.60, as many in 0.2%
+   19 word stands fewer than 5 times elsewhere                          after marks 12 of 20, other words 14 of 33; picked at random 9.83, as many in 17.0%; random words 6.27, as many in 0.4%
+   20 word does not fit the slot pattern                                after marks  8 of 20, other words 11 of 33; picked at random 7.15, as many in 41.5%; random words 6.77, as many in 33.6%
+   21 word begins with a glyph that seldom begins a word (r l e k t)    after marks  4 of 20, other words  2 of 33; picked at random 2.26, as many in 13.4%; random words 2.24, as many in 18.5%
+   22 mean number of glyphs: after marks 4.85, other words 3.73; picked at random as long in 0.10%
+      the same with the words as the transliteration divides them (an uncertain space is no space): after marks 5.20 over 15 words, all 52 words 4.35; picked at random as long in 0.32%
+      ring 4, for comparison: words after single glyphs aiin ar dar (mean 2.67 glyphs), its other words teodar otodal sheky oteeody (mean 5.75)
+
+== 23 likeness of the word before the marks and the word after them: 0.233 over 18 pairs; neighbouring words with no marks between: 0.192 over 33; labels dealt again as high in 28%
+
+== rings against each other at the same angle (control: the second ring turned by 15 to 345 degrees, 331 turns)
+   24 rings 1 and 3: likeness of a word of ring 3 to the likest word of ring 1 over it: 0.338; turned 0.265, as high in 7%
+   25 rings 1 and 3: single glyphs of ring 3 with the same single glyph of ring 1 within 8 degrees: 3; turned 0.67, as many in 6.6%
+   24 rings 1 and 4: likeness of a word of ring 4 to the likest word of ring 1 over it: 0.277; turned 0.310, as high in 67%
+   25 rings 1 and 4: single glyphs of ring 4 with the same single glyph of ring 1 within 8 degrees: 2; turned 1.95, as many in 65.6%
+   24 rings 3 and 4: likeness of a word of ring 4 to the likest word of ring 3 over it: 0.296; turned 0.290, as high in 47%
+   25 rings 3 and 4: single glyphs of ring 4 with the same single glyph of ring 3 within 8 degrees: 1; turned 0.87, as many in 54.7%
+      ring 3 daiin      305.6  over it in ring 1: sal aiin                     likest aiin      0.75
+      ring 3 otey       316.6  over it in ring 1: sal soeos                    likest soeos     0.20
+      ring 3 ofchey     329.3  over it in ring 1: soeos vs ar okees            likest okees     0.40
+      ring 3 shes       344.1  over it in ring 1: okees                        likest okees     0.40
+      ring 3 okeeod       8.1  over it in ring 1: soefchees sos okey           likest okey      0.50
+      ring 3 lkeeol      32.1  over it in ring 1: defo rkedam                  likest defo      0.33
+      ring 3 dkedar      49.0  over it in ring 1: rkedam ofol                  likest rkedam    0.67
+      ring 3 yf          66.7  over it in ring 1: ofol sar                     likest ofol      0.25
+      ring 3 aros        77.5  over it in ring 1: sar ddal yty                 likest sar       0.25
+      ring 3 chedaiin   102.4  over it in ring 1: daiir otey                   likest daiir     0.50
+      ring 3 eeety      130.9  over it in ring 1: dshdy dkals oty              likest oty       0.40
+      ring 3 deeodal    154.3  over it in ring 1: pchchy opaiin                likest opaiin    0.14
+      ring 3 vo         173.2  over it in ring 1: opaiin dal                   likest opaiin    0.00
+      ring 3 tchor      181.9  over it in ring 1: dal karody                   likest karody    0.17
+      ring 3 kedar      207.2  over it in ring 1: okeey daram qokar            likest qokar     0.40
+      ring 3 dal        223.3  over it in ring 1: qokar okal                   likest okal      0.50
+      ring 3 daiin      242.2  over it in ring 1: okal                         likest okal      0.00
+      ring 3 aiin       256.1  over it in ring 1: shkeal                       likest shkeal    0.00
+      ring 3 otal       267.7  over it in ring 1: shkeal dy das                likest shkeal    0.40
+      ring 3 daro       280.2  over it in ring 1: das sher                     likest das       0.50
+
+== ring 4: 28 single glyphs: o v l r m d @170; c f s y l k x l r @171; o r a t l s d y x s l
+   places in the row of seventeen (r taken as place 4; 5 glyphs are not in the row): 1 5 2 4 8 3 13 16 15 2 7 6 2 4 14 1 4 11 2 3 15 6 2
+   26 the row read with a fixed step: the commonest step is 4 places, 4 of 22 moves; order shuffled 3.67, as many in 52.9%
+   27 ring 4 against the single glyphs of ring 1 in their order (v y o d l g f o sh s y a r v r d o l o k s): longest common subsequence 9 of 21; ring 4 shuffled 8.72, as long in 56.9%
+   27 ring 4 against the single glyphs of ring 3 in their order (o d l o s y k x ch @172; v): longest common subsequence 7 of 11; ring 4 shuffled 5.45, as long in 10.1%
+   28 pairs of neighbouring single glyphs of ring 4 that also stand as a pair of marks in rings 1 and 3: 1 (s y); ring 4 shuffled 1.51, as many in 83.5%
+
+== 29 which glyphs stand alone. Ordinary paragraph text: 1138 loose single glyphs: s 27% y 23% l 14% o 13% r 12% d 4% sh 2% g 1%
+   the six commonest (s y l o r d) are 93% of them
+   marks of rings 1 and 3     32 glyphs; among the six commonest loose glyphs of the text 62%; in the row of seventeen 75%, of those in its first seven places (o l d r v x k) 83%; beginnings (o d y s q) 47%;  o:6 v:3 y:3 d:3 l:3 s:3 r:2 k:2 g:1 f:1 sh:1 a:1 x:1 ch:1 @172;:1
+   single glyphs of ring 4    28 glyphs; among the six commonest loose glyphs of the text 61%; in the row of seventeen 82%, of those in its first seven places (o l d r v x k) 70%; beginnings (o d y s q) 32%;  l:5 r:3 s:3 o:2 d:2 y:2 x:2 v:1 m:1 @170;:1 c:1 f:1 k:1 @171;:1 a:1 t:1
+   row of seventeen           17 glyphs; among the six commonest loose glyphs of the text 35%; in the row of seventeen 100%, of those in its first seven places (o l d r v x k) 47%; beginnings (o d y s q) 18%;  r:2 o:1 l:1 d:1 v:1 x:1 k:1 m:1 p:1 @169;:1 t:1 @170;:1 @171;:1 y:1 c:1 @172;:1
+   column of f66r             33 glyphs; among the six commonest loose glyphs of the text 52%; in the row of seventeen 73%, of those in its first seven places (o l d r v x k) 58%; beginnings (o d y s q) 45%;  o:5 y:4 d:4 f:4 x:3 s:2 sh:2 t:2 @169;:1 c:1 @172;:1 @195;:1 l:1 r:1 p:1
+
+== 30 loose single glyphs inside the lines of ordinary paragraph text, and of the ring and ray texts of other pages (not first, not last in the line; both neighbours are words)
+   control: the single glyphs dealt again among their places inside the hand, 200 times; 'words' = the same question for a word in place of the glyph (its first glyph against the word before, its last against the word after)
+   hand 1, paragraph text: 337 loose glyphs, 6474 words between two words; mean glyphs of the word after a loose glyph 3.62, of the word after a word 4.09
+      word before ends with the glyph             3.3% (11); dealt again  10.5%, as many in 100.0%; words: 1.9%
+      word after begins with the glyph            3.0% (10); dealt again   3.5%, as many in 74.0%; words: 2.1%
+      glyph + word after is a word elsewhere     51.3% (173); dealt again  38.5%, as many in 0.0%
+      word before + glyph is a word elsewhere    23.4% (79); dealt again  15.1%, as many in 0.0%
+   hand 2, paragraph text: 187 loose glyphs, 7758 words between two words; mean glyphs of the word after a loose glyph 3.74, of the word after a word 4.40
+      word before ends with the glyph             3.7% (7); dealt again  14.6%, as many in 100.0%; words: 1.9%
+      word after begins with the glyph            2.1% (4); dealt again   3.6%, as many in 93.0%; words: 2.1%
+      glyph + word after is a word elsewhere     67.4% (126); dealt again  50.9%, as many in 0.0%
+      word before + glyph is a word elsewhere    25.7% (48); dealt again  16.1%, as many in 0.0%
+   hand 3, paragraph text: 222 loose glyphs, 8599 words between two words; mean glyphs of the word after a loose glyph 4.14, of the word after a word 4.70
+      word before ends with the glyph             9.5% (21); dealt again  15.7%, as many in 99.5%; words: 2.2%
+      word after begins with the glyph            4.1% (9); dealt again   4.4%, as many in 64.5%; words: 2.3%
+      glyph + word after is a word elsewhere     59.5% (132); dealt again  49.1%, as many in 0.0%
+      word before + glyph is a word elsewhere    26.1% (58); dealt again  19.7%, as many in 0.5%
+   hand 12345, paragraph text: 772 loose glyphs, 23773 words between two words; mean glyphs of the word after a loose glyph 3.80, of the word after a word 4.43
+      word before ends with the glyph             5.2% (40); dealt again  13.1%, as many in 100.0%; words: 2.1%
+      word after begins with the glyph            3.1% (24); dealt again   3.4%, as many in 76.0%; words: 2.2%
+      glyph + word after is a word elsewhere     58.3% (450); dealt again  44.8%, as many in 0.0%
+      word before + glyph is a word elsewhere    24.9% (192); dealt again  16.5%, as many in 0.0%
+   hand 12345, ring and ray texts of other pages: 73 loose glyphs, 1870 words between two words; mean glyphs of the word after a loose glyph 4.23, of the word after a word 4.66
+      word before ends with the glyph             5.5% (4); dealt again  15.5%, as many in 100.0%; words: 2.3%
+      word after begins with the glyph            4.1% (3); dealt again   7.2%, as many in 93.0%; words: 2.6%
+      glyph + word after is a word elsewhere     49.3% (36); dealt again  38.9%, as many in 0.0%
+      word before + glyph is a word elsewhere    43.8% (32); dealt again  26.8%, as many in 0.0%
+   f57v, set "scan": word before ends with the last mark 3 of 19; word after begins with the last mark 0 of 20; last mark + word is a word elsewhere 3 of 20; word before + first mark is a word elsewhere 1 of 19
+   f57v, set "transliteration": word before ends with the last mark 3 of 14; word after begins with the last mark 0 of 15; last mark + word is a word elsewhere 2 of 15; word before + first mark is a word elsewhere 0 of 14
+
+== 31 f66r: 15 words, each with the glyph at its place and the glyph below; control: the words dealt again among their places
+      rary    y      o      times elsewhere    4  parts - rar y
+      sals    s      sh     times elsewhere    1  parts s als -
+      qor     y      d      times elsewhere   20  parts qo - r
+      dary    f      @169;  times elsewhere   21  parts d ar y
+      ykeol   x      air    times elsewhere   14  parts y ke ol
+      saly    sh     y      times elsewhere    3  parts s al y
+      salf    f      f      times elsewhere    0  parts s alf -
+      fary    y      o      times elsewhere    0  parts - far y
+      qotesy  d      s      times elsewhere    0  parts qo tes y
+      ykaly   c      @172;  times elsewhere    6  parts y kal y
+      doly    x      t      times elsewhere    5  parts d ol y
+      saiin   o      @195;  times elsewhere  126  parts s - aiin
+      qokal   r      t      times elsewhere  194  parts qo k al
+      qolsa   o      x      times elsewhere    0  parts qo lsa -
+      raral   p      d      times elsewhere    0  parts - rar al
+   word ends with the glyph at its place (f57v rule 9)         4 of 15; dealt again 1.68, as many in 3.4%
+   word begins with the glyph at its place (f57v rule 1)       1 of 15; dealt again 1.08, as many in 68.6%
+   word holds the glyph at its place (f57v rule 4)             5 of 15; dealt again 3.53, as many in 23.6%
+   glyph + word is a word elsewhere (f57v rule 5)              2 of 15; dealt again 1.13, as many in 30.2%
+   word + glyph is a word elsewhere (f57v rule 11)             1 of 15; dealt again 0.66, as many in 54.8%
+   word ends with the two glyphs at and below it               0 of 15; dealt again 0.00, as many in 100.0%
+   word ends with the glyph at its place or the one below      5 of 15; dealt again 2.20, as many in 2.3%
+   32 both places together, word before the glyph ends with it: f57v "scan" + f66r = 7 of 34; both dealt again 3.17, as many in 1.80%
+   32 both places together, word before the glyph ends with it: f57v "transliteration" + f66r = 7 of 29; both dealt again 2.54, as many in 0.32%
+   word has no beginning                3 of 15; random words of the same length 6.94, as many in 99.2%
+   word is nowhere else                 5 of 15; random words of the same length 1.62, as many in 1.7%
+   word does not fit the slot pattern   5 of 15; random words of the same length 3.91, as many in 34.5%

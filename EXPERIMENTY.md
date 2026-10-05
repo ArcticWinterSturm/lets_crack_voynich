@@ -605,6 +605,23 @@ Na f49v stojí před každým z 26 řádků jeden znak. Tři měření: jestli j
 
 **Soubory:** `scripts/column_f49v.py`, `scripts/margin_key.py`, `scripts/todo_mechanism.py`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T5), `docs/pozorovani/cisla.md`, FAKTA E18
 
+### Co říkají položky „značky a slovo“ na f57v?
+Otázka RemoteFox: „ten text ti nic neříká?“. V prstencích f57v stojí jednotlivé znaky po dvou a třech a za nimi slovo (`[o][d] soefchees`, `[s][y] daiir`, `[a][r] opaiin`, `[o][k] sher`). Domněnka z hlavní relace: dvě značky jsou souřadnice slova, tedy políčko tabulky 17 × 17. Agent nad položkami přemýšlel se vším, co víme o stavbě slova, a každý nápad zkoušel na všech položkách (20 podle skenu, 15 podle přepisu) proti dvěma kontrolám: značky rozdané znovu mezi položky a slova nahrazená náhodnými slovy rukopisu stejné délky. Sloupce na f66r, které mají stejný tvar, sloužily jako nezávislá zkouška. Zkoušeno 32 pravidel, přes sto porovnání.
+
+**Výsledek:** **slovo za značkami ze značek složené není a značky ho viditelně neurčují. Čtení „souřadnice v tabulce“ ani „klíč značka → hodnota“ položky nepodporují.** Vyloučené jsou jen vztahy viditelné na znacích; nastavení, které slovo změní k nepoznání, z dvaceti položek poznat nejde.
+
+- **Padlo:** slovo začíná první nebo končí poslední značkou, nebo značky obsahuje (2 z 20, stejně jako kontrola); značky a slovo dají dohromady známé slovo (2 z 20, kontrola 1,55 až 1,83); stejná značka na stejném místě dá stejný okraj slova, tedy test souřadnic (0 z 18 dvojic, kontrola 2,16).
+- **Značky stojí před dlouhými slovy:** 4,85 znaku proti 3,73 u ostatních slov prvního a třetího prstence (náhodou 0,10 %). V běžném textu i v kruzích jiných stránek je to obráceně. Jediné číslo, které unese vydělení počtem zkoušených pravidel.
+- **Skupina značek končí stejným znakem jako slovo před ní** (`defo [f][o]`, `yty [s][y]`, `okal [d][o][l]`): na f57v 3 ze 14, s f66r dohromady 7 z 29 (náhodou 0,32 %; se sadou podle skenu 7 z 34, 1,8 %). Běžný volný znak v textu se konci předchozího slova naopak vyhýbá (5,2 % proti 13,1 %). Slabé: stojí na sedmi položkách a pravidlo vzniklo po prohlédnutí položek.
+- **Značky nejsou obyčejné volné znaky rukopisu:** běžný volný znak dá se slovem za sebou známé slovo v 58 % případů, na f57v ve 3 z 20.
+- **Zásoba značek u slov:** 75 % je z řady sedmnácti a z nich 83 % z jejích prvních sedmi míst (`o l d r v x k`); vzácné znaky řady u slov nestojí nikdy.
+- **Čtvrtý prstenec** není řada čtená s krokem a s ostatními prstenci nesouvisí.
+
+Co by pomohlo: na skenu rozhodnout, jestli `defo [f][o]` (mezera 0,3°) není slovo `fo`, a nejisté mezery, které rozhodují, jestli je položek 15, nebo 20. Recenze neproběhla.
+
+**Soubory:** `scripts/f57v_items.py`, `data/f57v_items_run.txt`, [dokument](docs/pozorovani/f57v_polozky_cteni.md), FAKTA I31
+
+
 ### Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?
 Pořadí znaků sloupců na f49v a f66r proti pořadí sedmnácti znaků kruhu na f57v, nejdřív z přepisu a pak s tvary ověřenými na skenech; proti zamíchání a proti všem pořadím šestice.
 

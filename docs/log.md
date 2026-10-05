@@ -3448,3 +3448,15 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - paralely ≥ 24: 73/23, 52/27, 60/19; `XY` ↔ `X Y` 1 z 332 (náhodně 0,5 ± 0,7), síla nulová (0 ze 131 zasazených).
 - nálezy: `grammar_tests.py` `spread` nevypíše třídu bez jádra; FAKTA P12 „asi 35 tisícin“ proti 54 ze skriptu; `class_seam.py` na rozděleném textu řez vrací.
 - → verdikt drží; slévání pořadí neschová.
+
+### Položky „značky a slovo“ na f57v (`scripts/f57v_items.py`, `data/f57v_items_run.txt`; `docs/pozorovani/f57v_polozky_cteni.md`; FAKTA I31; subagent, jeden proces, běh 10 s)
+
+- 20 položek podle skenu, 15 podle přepisu; kontroly: značky rozdané znovu mezi položky, slova nahrazená náhodnými stejné délky; 32 pravidel, přes sto porovnání.
+- padlo: začíná / končí / obsahuje značku 2 z 20 (kontrola stejně; „obsahuje aspoň jednu“ 5 proti 6,4–8,4); značky + slovo = známé slovo 2 z 20 (1,55–1,83); souřadnice 0 z 18 dvojic (2,16); stejná skupina → podobné slovo 0,33 proti 0,20 (15 %, 3 dvojice); slovo za značkami jako kopie slova před 0,233 proti 0,192 (28 %).
+- délka slova za značkami 4,85 proti 3,73 (0,10 %); s dělením podle přepisu 5,20 proti 4,35 (0,32 %); v běžném textu 3,80 proti 4,43, v jiných kruzích 4,23 proti 4,66.
+- skupina končí znakem slova před ní: f57v 3 ze 14 (kontrola 0,86–1,09; 4,1 a 6,9 %), sken 3 z 19 (18 a 16 %); f66r 4 z 15 (3,3 %); dohromady 7 z 29 (0,32 %), sken 7 z 34 (1,8 %); běžný volný znak 5,2 % proti 13,1 %.
+- běžný volný znak + slovo = známé slovo 58,3 % (rozdané 44,8 %; 772 znaků); f57v 3 z 20, f66r 1–2 z 15.
+- skupina značek je sama malé slovo 9 z 11 (kontrola 5,89; 1,8 %). 1. a 3. prstenec na stejném úhlu: slova 0,338 proti 0,265 (7 %), značky 3 proti 0,67 (6,6 %).
+- značky u slov: 75 % z řady, z nich 83 % z míst 1–7; `@169`–`@171` u slov nikdy. 4. prstenec: krok 4× z 22 (3,67); podposloupnost se 3. prstencem 7 z 11 (5,45).
+- týž den z hlavní relace do `ZNACKY.md` (pozorování, neměřeno): střed f57v, průchody řady f f p p, cyklus sloupce f49v přes hranice odstavců (řádky 1–13, 14–17, 18–26).
+- → souřadnice ne; „značky = stav po slově před“ jako slabá stopa předáno do stavby kol.
