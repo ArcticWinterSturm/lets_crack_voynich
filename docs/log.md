@@ -3338,4 +3338,5 @@ Není to měření, je to úprava stavby webu. Důvod: čtenář narazí na obr�
 - původ není zapsán u: `images/znacky` 42, `images/sanskrt` 38, `images/paralely` 28, `images/opravy` 27, `images/cisla` 20 z 22, `images/ocima` 12, `images/glyphs` 11 ze 120, `images/` 4.
 - stavba 17,3 s před, 18,0 s po (3 021 stránek místo 759); kontrola rozbitých odkazů dostala mezipaměť, ověřena třemi nastrčenými rozbitými odkazy (našla všechny tři).
 - → hotovo; zbývá doplnit původ osmi složek a skeny skládačky 85/86.
-
+- dodatek téhož dne: stránka skenu má pod obrázkem přepis svých listů (`data/ZL3b-n.txt`, řádky s označením). 227 listů přepisu, 220 má sken, 197 skenů z 215 má text; bez skenu f69v, f85r1, f85r2, f86v3 až f86v6.
+- polohy textu na skenech uložené nejsou: `data/scans/lines.pkl` má 3 782 narovnaných řádků ze 76 listů bez souřadnic na skenu; polohy mají jen popisky (`data/labels/*.json`).

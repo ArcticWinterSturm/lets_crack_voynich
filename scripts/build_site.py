@@ -158,6 +158,9 @@ CODED_SOURCES = (
 CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,2})(?![\w-])")
 FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
 SCAN_DIRECTORY = "data/scans"
+TRANSLITERATION = "data/ZL3b-n.txt"
+TRANSLITERATION_GUIDE = "RUKOPIS.md"
+TRANSLITERATION_LOCUS = re.compile(r"<(f\w+)\.\d+,")
 FILE_FOLIO = re.compile(r"(f\d{1,3}[rv])(\d*)|fRos")
 # Pictures put together from several scans whose file name does not say so; the pages come from the captions
 # of the pictures in docs/pozorovani/cisla.md.
@@ -296,6 +299,8 @@ class Site:
         self.linked_folios = 0
         self.scans_behind: dict[str, list[str]] = {}
         self.derived_images: dict[str, list[str]] = {}
+        self.transliteration: dict[str, list[str]] = {}
+        self.pages_on_scan: dict[str, list[str]] = {}
         self.unassigned_images: list[str] = []
         self.image_uses: dict[str, list[ImageUse]] = {}
         self.scan_mentions: dict[str, list[ImageUse]] = {}
@@ -355,12 +360,20 @@ class Site:
             )
 
         self.relate_images_to_scans()
+        self.relate_pages_to_scans()
 
     def image_dirs(self) -> list[str]:
         return sorted({parent_of(path) for path in self.images}, key=natural_key)
 
     def file_dirs(self) -> list[str]:
         return sorted({parent_of(path) for path in self.listed_files}, key=natural_key)
+
+    def relate_pages_to_scans(self) -> None:
+        self.transliteration = read_transliteration()
+        for page in self.transliteration:
+            scan = self.scan_of(page)
+            if scan is not None:
+                self.pages_on_scan.setdefault(scan, []).append(page)
 
     def relate_images_to_scans(self) -> None:
         for path in self.images:
@@ -1080,13 +1093,34 @@ class Site:
             f'<div class="about">{self.render_descriptions(out, path)}{self.render_origin_section(out, path)}</div>'
             f'<p class="steps">{steps}</p>'
             f'<p class="shown"><img src="{relative_href(out, self.preview_of(path))}" alt="{name}"></p>'
-            '<div class="about">'
+            + self.render_transliteration(out, path)
+            +            '<div class="about">'
             + self.render_backlinks(out, "Použit v", self.image_uses.get(path, []), "Žádný dokument obrázek nepoužívá.")
             + self.render_backlinks(out, "Zmíněn v", self.scan_mentions.get(path, []), "")
             + "</div>"
             + self.render_derived_images(out, path)
         )
         self.write_page(out, path, body, wide=True)
+
+    def render_transliteration(self, page_out: str, scan: str) -> str:
+        """
+        The transliteration of the pages a scan shows, line by line as the file has it.
+        """
+        pages = self.pages_on_scan.get(scan, [])
+        if not pages:
+            return ""
+
+        blocks = "".join(
+            f'<h3 id="{html.escape(page)}">{html.escape(page)}</h3><pre>{html.escape(chr(10).join(self.transliteration[page]))}</pre>'
+            for page in pages
+        )
+        source = f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION])}">{html.escape(TRANSLITERATION)}</a>'
+        guide = f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION_GUIDE], "prepis")}">jak se přepis čte</a>'
+        return (
+            '<div class="about"><h2>Přepis</h2>'
+            f'<p class="meta">Každý řádek písma zvlášť, před ním jeho označení; tečka je mezera mezi slovy. Zdroj: {source} · {guide}</p>'
+            f"{blocks}</div>"
+        )
 
     def render_descriptions(self, page_out: str, image: str) -> str:
         """
@@ -1406,6 +1440,18 @@ def describe_relation_to_scans(image: str, scan_count: int) -> str:
 def count_images(count: int) -> str:
     noun = "obrázek" if count == 1 else "obrázky" if count in (2, 3, 4) else "obrázků"
     return f"{count} {noun}"
+
+
+def read_transliteration() -> dict[str, list[str]]:
+    """
+    The lines of the transliteration by page, without the comments of the file.
+    """
+    pages: dict[str, list[str]] = {}
+    for line in (ROOT / TRANSLITERATION).read_text(encoding="utf-8").splitlines():
+        locus = TRANSLITERATION_LOCUS.match(line)
+        if locus:
+            pages.setdefault(locus.group(1), []).append(line)
+    return pages
 
 
 def describe_image(path: str) -> str:
