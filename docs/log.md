@@ -3354,3 +3354,15 @@ Není to měření rukopisu, je to pomůcka pro čtení skenů: po najetí na ř
 - neověřeno: chování vrstvy v prohlížeči (poloha rámečku, dotyk, úzká obrazovka); čteno jen z HTML.
 - vedlejší: kde detekce našla míň řádků než přepis (f103r 53/54, f112v 46/47, f116r 49/50, f25r 6/7, f27r 12/13, f28v 8/9, f37v 22/23, f42r 22/23, f9v 11/12; f32r 17/19, f58v 37/39, f8r 19/21, f75r 50/53), nikdo ručně neprohlédl. Přebytky jsou chyby detekce (kresby, hvězdy), ne údaj o rukopisu.
 - → hotovo pro 68 listů; zbytek v `TODO.md`.
+
+### Šest čtenářů z roku 1450 nad lázněmi (`scripts/readers_1450.py`, `data/readers_1450_run.txt`, `data/readers_1450/`; `docs/pozorovani/lazne_ctenari_1450.md`; FAKTA I30; šest subagentů)
+
+Námět RemoteFox: subagent bez informací, jen obrázky, a otázka „žiješ v roce 1450, co tohle pro tebe znamená?“. Zkouška formy na lázních.
+
+- šest řemesel a krajů; 20 listů f75r až f84v zamíchaných, náhodná jména, zakryté číslo listu.
+- počet postav: šest čtenářů se shodne na jednu postavu u 16 listů z 20 (liší se f75v, f84r, f82r, f78r); barva vody stejně u 18 z 20.
+- pořadí: 11 / 14 / 16 / 16 / 16 / 17 sousedství z 19 jako ve vazbě, ale složeno z proužku protější strany na okraji snímku a z prosáklé barvy; všichni to sami napsali. → pořadí tenhle pokus neměří; příště oříznout snímky.
+- čtení: lázně pro ženy, nebo podobenství těla (lékař, bába) či destilace (apatykář, alchymista); stejné námitky u všech (žádný muž, oheň, nářadí, bylina).
+- předpověď „slovo podle barvy vody“ (čtyři čtenáři, stejné listy): `chckhy` 19,7 proti 6,5 na tisíc, `dy` 13,2 proti 4,3, `okar` 11,3 proti 2,9; náhodné rozdělení 7 ku 4 dá aspoň tři slova v 7,5 % z 2000; zelené listy na arších M.1 a M.4, modré M.2, M.2, M.3, M.1.
+- předpověď „nápisy f75v jsou různé“: neplatí, 6 z 36 slov dvakrát. „Vrátí se na f84r“: `okedy`, `okoly`.
+- → jako zdroj hypotéz slabé, jako zdroj spočitatelného popisu kreseb použitelné.

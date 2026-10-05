@@ -2640,6 +2640,20 @@ Test nevidí: klíč nad celým slovem (všechny zkoušky kromě první potřebu
 
 **Soubory:** `scripts/label_key.py`, `data/label_key_run.txt`, `docs/pozorovani/popisky_klic.md`, FAKTA I29
 
+### Co vidí v lázních člověk z roku 1450? (šest čtenářů naslepo)
+Námět RemoteFox: subagent bez informací z projektu, s rámcem „žiješ v roce 1450 s tehdejším poznáním světa“. Šest čtenářů s různým řemeslem a krajem (lazebník, lékař, apatykář, hvězdář, alchymista, porodní bába) dostalo dvacet listů lázní zamíchaných, pod náhodnými jmény a se zakrytým číslem listu. Měli popsat, co je nakresleno a dá se spočítat, říct, co je to za knihu, seřadit listy a napsat tři věci, které by musely platit o písmu. Malý pokus na zkoušku formy.
+
+**Výsledek:** **popis kreseb je opakovatelný, výklad se sbíhá ke dvěma čtením známým z literatury a předpovědi o písmu nic nového nedaly.**
+
+- **Počty:** počet postav na listu se u šesti čtenářů liší nejvýš o jednu na 16 listech z 20; barva vody stejně na 18 z 20. Je to šest běhů téhož modelu, proti skenu nekontrolováno.
+- **Pořadí neměřeno:** čtenáři složili pořadí z proužku protější strany na okraji snímku a z prosáklé barvy (11 až 17 sousedství z 19 jako ve vazbě), ne z děje.
+- **Čtení:** lázně pro ženy, nebo podobenství vnitřku těla či destilace; všem chybí muž, oheň, nářadí a bylina.
+- **Slovo podle barvy vody:** tři slova jsou na všech sedmi zelených listech a třikrát řidší na čtyřech modrých (`chckhy`, `dy`, `okar`); náhodné rozdělení týchž listů dá aspoň tři v 7,5 % případů a barva jde z části s archem.
+- **Nápisy:** že se nápisy na f75v neopakují, neplatí (6 z 36 slov dvakrát); že se vracejí na f84r, platí jen pro obecná slova (`okedy`, `okoly`).
+
+`scripts/readers_1450.py` → `data/readers_1450_run.txt`; čtení v `data/readers_1450/`; [dokument](docs/pozorovani/lazne_ctenari_1450.md); `docs/FAKTA.md` I30.
+
+
 ## 16. Rešerše
 
 ### Aljamiado a směr čtení

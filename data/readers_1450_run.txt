@@ -1,0 +1,46 @@
+agreement: the number of figures by reader, and the colour of the water
+  page   list  sheet    alchymista    apatykar     hvezdar    lazebnik       lekar  porodni_ba   colour
+  f75r   13    M.1              14          14          14          14          14          14   obojí 6
+  f75v   10    M.1              28          27          27          26          27          27   obojí 6
+  f76r   01    M.2               0           0           0           0           0           0   žádná 6
+  f76v   03    M.2               5           5           5           5           5           5   modrá 6
+  f77r   19    M.3               4           4           4           4           4           4   modrá 6
+  f77v   12    M.3               7           7           7           7           7           7   obojí 5, modrá 1
+  f78r   11    M.4              16          15          16          16          16          17   obojí 6
+  f78v   07    M.4               9           9           9           9           9           9   obojí 6
+  f79r   04    M.5               7           7           7           7           7           7   obojí 6
+  f79v   02    M.5               4           4           4           4           4           4   obojí 6
+  f80r   09    M.5              15          15          15          15          15          16   modrá 6
+  f80v   06    M.5              12          12          11          11          12          12   modrá 5, obojí 1
+  f81r   15    M.4              13          13          13          13          13          13   obojí 6
+  f81v   20    M.4              16          16          16          16          16          16   zelená 6
+  f82r   17    M.3              16          14          15          15          14          15   obojí 6
+  f82v   16    M.3               8           8           8           8           8           8   obojí 6
+  f83r   08    M.2               5           5           5           5           5           5   modrá 6
+  f83v   05    M.2               4           4           4           4           4           4   obojí 6
+  f84r   14    M.1              31          33          33          32          32          33   obojí 6
+  f84v   18    M.1              17          17          17          17          17          16   modrá 6
+  pages where all six agree within one figure: 16 of 20
+
+order: neighbours in the reader's order that are neighbours in the binding (of 19)
+  alchymista     16
+  apatykar       14
+  hvezdar        17
+  lazebnik       11
+  lekar          16
+  porodni_baba   16
+
+water: a word on every page of one colour and at least three times rarer on the other
+  green: f78v (M.4), f75v (M.1), f78r (M.4), f75r (M.1), f84r (M.1), f81r (M.4), f81v (M.4)
+  blue:  f76v (M.2), f83r (M.2), f84v (M.1), f77r (M.3)
+  green: chckhy 19.7 against 6.5 per 1000, dy 13.2 against 4.3 per 1000, okar 11.3 against 2.9 per 1000
+    random split: mean 0.87 words, at least 3 in 7.5% of the splits
+  blue: r 8.6 against 2.3 per 1000
+    random split: mean 1.62 words, at least 1 in 81.0% of the splits
+
+labels
+  list 10 (f75v): 36 label words, repeated inside the page: {'s': 2, 'l': 2, 'daldy': 2, 'dal': 2, 'ykedy': 2, 'okeey': 2}
+  shared by list 10 and list 14 (f84r): ['okedy', 'okoly']
+  labels of list 10 found in the text of the same page: 15 of 36
+  first glyph of the 134 label words of the twenty pages: o 76, d 22, s 11, l 7, y 4
+  label words on two or more of the pages: okain 4, okedy 4, okol 3, okchdy 3, o 3, s 2, okal 2, darol 2, l 2, okoly 2, r 2, okaly 2

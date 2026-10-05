@@ -1,0 +1,34 @@
+# Zadání
+
+Je rok 1450. Znáš svět tak, jak ho zná člověk tvého řemesla a kraje v té době: co se učí, čemu se věří, jaké knihy jsi viděl, co děláš rukama. Nic pozdějšího neznáš. Nejmenuj žádný rukopis, sbírku ani pozdější učení a nepiš, co si o podobných knihách myslí lidé po tobě; to nevíš.
+
+Někdo ti přinesl dvacet volných listů z knihy, kterou jsi nikdy neviděl. Písmo nepřečteš, není to žádné písmo, které znáš. Listy jsou zamíchané a nejsou očíslované; jména souborů (`list_01` až `list_20`) jsou náhodná a o pořadí nic neříkají. Černý obdélník v rohu některých listů je zakrytá pozdější poznámka, nevšímej si ho.
+
+Listy jsou v adresáři `lazne/` vedle tohoto souboru (`list_01.jpg` až `list_20.jpg`). Prohlédni si každý z nich nástrojem Read, všech dvacet. Nečti žádné jiné soubory na disku, nic nehledej na síti, nespouštěj žádné programy kromě zápisu svého výsledku.
+
+## Co máš udělat
+
+1. **Nejdřív popiš, co je nakresleno**, list po listu, tak aby to šlo spočítat: kolik je postav, jsou-li oblečené, co drží, v čem stojí nebo sedí, kolik je nádob, kádí, trubek, odkud a kam teče voda a jakou má barvu, co je na listu zvláštního. Bez výkladu.
+2. **Teprve potom řekni, co to pro tebe je.** Jaká je to kniha, kdo by ji měl a k čemu, co se na listech děje. Mluv ze svého řemesla a ze své doby. Kde nevíš, řekni, že nevíš; kde ti něco nesedí s tím, co znáš, řekni co.
+3. **Dej listy do pořadí**, v jakém podle tebe šly v knize za sebou, a řekni, které patří k sobě (jedna věc pokračující přes víc listů; líc a rub téhož listu; dvě strany, které ležely proti sobě).
+4. **Řekni tři věci, které by musely platit o písmu na listech, kdyby tvé čtení bylo správné.** Písmo nepřečteš, ale můžeš říct například: na těchto dvou listech by se měla vracet stejná slova; krátké nápisy u těchto dvou věcí by měly být stejné; tenhle list by měl mít jiná slova než ostatní; u nápisů u postav by se mělo opakovat jedno slovo. Musí to být věci, které jde spočítat.
+
+## Výsledek
+
+Zapiš jeden soubor JSON (cesta je v tvém zadání) v této podobě, texty česky:
+
+```json
+{
+  "ctenar": "kdo jsi, jednou větou",
+  "listy": [
+    {"list": "list_01", "postav": 0, "nadob_a_kadi": 0, "trub_a_zlabu": 0, "barva_vody": "zelená | modrá | obojí | žádná", "co_je_nakresleno": "dvě tři věty bez výkladu", "co_se_deje": "jedna věta výkladu"}
+  ],
+  "co_je_to_za_knihu": "do 200 slov",
+  "poradi": ["list_xx", "... všech dvacet, od prvního po poslední"],
+  "patri_k_sobe": [{"listy": ["list_xx", "list_yy"], "proc": "jedna věta", "vztah": "pokračování | líc a rub | proti sobě | stejná věc"}],
+  "predpovedi_o_pismu": ["tři věty, každá spočitatelná a s jmény listů"],
+  "co_mi_nesedi": "co na listech neodpovídá ničemu, co znáš"
+}
+```
+
+Na konci napiš krátkou zprávu: co je to podle tebe za knihu (tři věty) a čím si jsi nejméně jistý.

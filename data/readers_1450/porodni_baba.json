@@ -1,0 +1,239 @@
+{
+  "ctenar": "Porodní bába z Florencie léta Páně 1450, která pomáhá ženám při porodu, zná jejich nemoci, koupele, nakuřování a byliny, čte málo a knihy lékařů zná z obrazů a z doslechu.",
+  "listy": [
+    {
+      "list": "list_01",
+      "postav": 0,
+      "nadob_a_kadi": 0,
+      "trub_a_zlabu": 0,
+      "barva_vody": "žádná",
+      "co_je_nakresleno": "Jen písmo, žádný obraz ani barva. Tři kusy textu pod sebou, první dlouhý; u levého kraje prvního kusu je asi jedenáct drobných znamének, každé u jiného řádku. Hřbet je vlevo.",
+      "co_se_deje": "Seznam nebo výčet, snad předpisy či dny, ke kterým se něco počítá; obraz k němu není."
+    },
+    {
+      "list": "list_02",
+      "postav": 4,
+      "nadob_a_kadi": 5,
+      "trub_a_zlabu": 3,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Po levém kraji shora dolů čtyři nahé ženy spojené jednou rourou: nahoře žena v kádi pod modrým baldachýnem drží v ruce křížek, pod ní žena ležící v modré míse, třetí stojí na podstavci a drží modrou misku, čtvrtá leží na kraji zeleného jezírka. Voda nahoře modrá, kape rourou dolů přes několik baněk, dole je zelená louže přes celou šíři listu. V zelené louži a pod ní pět zvířat: jedno šupinaté jako ryba, jedno načervenalé, jedno bílé, jedno nažloutlé, jedno skvrnité jako ještěrka. Hřbet je vpravo.",
+      "co_se_deje": "Čistá voda shora prochází tělem dolů a dole se z ní stává zelená kalná, ve které žije havěť; tak se mluví o zkažené vlhkosti v ženě."
+    },
+    {
+      "list": "list_03",
+      "postav": 5,
+      "nadob_a_kadi": 4,
+      "trub_a_zlabu": 2,
+      "barva_vody": "modrá",
+      "co_je_nakresleno": "Pět nahých žen: jedna vpravo nahoře stojí v sudu a rukou něco rozstřikuje; vlevo jedna pod šupinatou homolí drží cosi, z čeho stříká modrý pramínek; třetí stojí v kádi a drží za stopku červenobílý svazek; čtvrtá s věncem na hlavě stojí v šupinaté mušli; pátá vězí hlavou napřed v dolním šupinatém rohu, ze kterého prší kapky. Vody je málo, jen modré čárky. Hřbet je vpravo.",
+      "co_se_deje": "Žena drží v ruce něco červeného masitého, co mi nejvíc připomíná lůžko po porodu nebo kus masa z matky; šupinaté rohy jsou cesty, kterými něco odchází dolů."
+    },
+    {
+      "list": "list_04",
+      "postav": 7,
+      "nadob_a_kadi": 6,
+      "trub_a_zlabu": 3,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Po levém kraji shora dolů sedm nahých žen na jedné rouře: nahoře jedna, pod ní jedna u modré trubky, pak dvě proti sobě v miskách, pak dvě v modré kádi, dole jedna po pás v zeleném jezírku drží rouru napříč. Voda je nahoře modrá, teče dolů a končí v zeleném; zelená barva je dole rozmazaná přes půl listu. Hřbet je vlevo.",
+      "co_se_deje": "Totéž co na list_02: voda sestupuje stupeň po stupni skrz ženy a dole zezelená."
+    },
+    {
+      "list": "list_05",
+      "postav": 4,
+      "nadob_a_kadi": 6,
+      "trub_a_zlabu": 5,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Čtyři nahé ženy, každá v malé kádi: jedna vlevo nahoře drží tečkovanou rouru, druhá drží hrdlo velké zelené koule, třetí vpravo má ruce nahoře v zeleném oblouku, čtvrtá dole si lije vodu z konve. Uprostřed dvě velké zelené koule spojené šupinatým uzlem, ze kterého dolů prší kapky. U žen čtyři krátké nápisy. Dole zelená rozvidlená roura se dvěma ústími. Hřbet je vpravo.",
+      "co_se_deje": "Dvě koule s hrdly a rohy jsou podle mě ženská semenná varlata a rohy matky, jak o nich mluví lékaři; ženy u nich ukazují, kudy semeno a vlhkost jdou."
+    },
+    {
+      "list": "list_06",
+      "postav": 12,
+      "nadob_a_kadi": 8,
+      "trub_a_zlabu": 3,
+      "barva_vody": "modrá",
+      "co_je_nakresleno": "Dvanáct nahých žen po obou krajích a dole: vlevo tři nad sebou (horní s korunou drží vřetánko, dvě stojí v pohárech s modrou vodou), dole vlevo tři, z nich jedna leží, dole uprostřed jedna, vpravo dole jedna, vpravo nad sebou jedna v modré kádi, jedna v míse, dvě objaté. Vlevo mezi ženami leží na podložce šupinaté zvíře. Dole přes celý list modrý potok, do kterého vše stéká; u ležící ženy a u dvojice vpravo trochu zelené. Hřbet je vpravo.",
+      "co_se_deje": "Koupel v čisté vodě, ženy s korunami jsou buď nevěsty, nebo ty, které počaly; ležící žena dole je nemocná nebo rodička, které ostatní pomáhají."
+    },
+    {
+      "list": "list_07",
+      "postav": 9,
+      "nadob_a_kadi": 1,
+      "trub_a_zlabu": 1,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Devět nahých žen v řadě po pás v jedné dlouhé zelené kádi, pod prsy mají modré vlnky. Káď stojí na zděné podezdívce se sedmi modrými okénky. Zleva shora do ní vede jedna modrá hadovitá roura. Hřbet je vpravo.",
+      "co_se_deje": "Společná bylinná lázeň pro ženy, voda se přivádí rourou a pod kádí se topí nebo je tam sedm komor."
+    },
+    {
+      "list": "list_08",
+      "postav": 5,
+      "nadob_a_kadi": 5,
+      "trub_a_zlabu": 3,
+      "barva_vody": "modrá",
+      "co_je_nakresleno": "Pět nahých žen: tři nad sebou vlevo nahoře, každá v šupinaté mušli, horní drží rouru, ze které stříká; dole dvě ženy spojené modrým obloukem, levá stojí v kádi s červeným pásem a pod ní modrý ocas, pravá v kádi, ze které visí hadice ke klubku s modrými výběžky. U dolního obrazu čtyři krátké nápisy a kousek textu uvnitř oblouku. Hřbet je vlevo.",
+      "co_se_deje": "Červený pás na kádi je krev; oblouk mezi dvěma ženami ukazuje, že co jedné odchází, druhé přichází, snad mléko a měsíční krev, o kterých se říká, že jsou jedno."
+    },
+    {
+      "list": "list_09",
+      "postav": 16,
+      "nadob_a_kadi": 5,
+      "trub_a_zlabu": 2,
+      "barva_vody": "modrá",
+      "co_je_nakresleno": "Nahoře řada asi deseti žen s nápisy nad hlavami: většina nahá, jedna s korunou sedí v modré kádi, jedna je oblečená v červeně pruhovaných šatech, jedna v rohu se naklání k rouře. Od ní teče modrá voda po pravém kraji dolů do modrého potoka přes celý list; u potoka vlevo dvě ženy, vpravo dvě, z nich jedna s korunou. Dole vlevo žena v míse se zelenou skvrnou drží kroužek, vpravo dole žena v poháru. Hřbet je vlevo.",
+      "co_se_deje": "Řada žen nahoře je výčet, každá se jmenuje jinak, snad stavy ženy nebo druhy nemocí; oblečená je jediná, která do lázně nejde."
+    },
+    {
+      "list": "list_10",
+      "postav": 27,
+      "nadob_a_kadi": 3,
+      "trub_a_zlabu": 12,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Nahoře velká šupinatá roura s modrým okem na konci vede dolů do modrého baldachýnu; z něj visí deset rourek, každá s dvouřádkovým nápisem, a každá končí nad hlavou jedné z deseti nahých žen v zelené kádi. Z kádě vede tenká roura dolů do druhé, bledě modré kádě, kde je nacpáno asi sedmnáct žen. Z druhé kádě odtéká pramínek dolů z listu. Kolem dolní kádě řada krátkých nápisů.",
+      "co_se_deje": "Každá z deseti žen dostává svou vlastní vodu se svým jménem, tedy deset různých koupelí nebo deset měsíců, kolik se počítá do porodu; dolní káď je, kam se všechno slévá."
+    },
+    {
+      "list": "list_11",
+      "postav": 17,
+      "nadob_a_kadi": 2,
+      "trub_a_zlabu": 3,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Nahoře dva vějíře se šupinami, z každého vede roura složená z tečkovaných soudků s červeným vnitřkem; soudků jsem napočítala sedm. Roury se spojí a ústí do kulaté zelené kádě s asi osmi ženami, z nichž tři leží. Z ní vede modrý pramínek do druhé kulaté zelené kádě s asi devíti ženami. U soudků a kádí osm krátkých nápisů. Hřbet je vlevo.",
+      "co_se_deje": "Dva prameny shora, sedm soudků a pak kulatá nádoba: tak se vypráví o matce se sedmi komůrkami, do které jdou dvě cesty; červený vnitřek soudků je krev."
+    },
+    {
+      "list": "list_12",
+      "postav": 7,
+      "nadob_a_kadi": 7,
+      "trub_a_zlabu": 5,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Nahoře tři nahé ženy ve třech šupinatých mísách spojených jedním žlabem, drží konce rour; prostřední stojí nad temně modrou studní a pod ní visí tři váčky. Uprostřed vlevo žena v kádi s výtokem, vpravo žena u roury stočené čtyřikrát jako střevo. Dole vlevo žena s vysokou korunou v modrém poháru na noze, dole vpravo žena v zelené kádi pod modrým mrakem, ze kterého prší. Sedm krátkých nápisů. Hřbet je vpravo.",
+      "co_se_deje": "Stočená roura je střevo nebo cesta, kterou se vlhkost dlouho táhne; tři váčky pod prostřední ženou jsou to, co z matky visí."
+    },
+    {
+      "list": "list_13",
+      "postav": 14,
+      "nadob_a_kadi": 3,
+      "trub_a_zlabu": 3,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Nahoře modrý baldachýn s křížkem, z něj padá zelený vodopád a v něm pod sebou pět nahých žen; vodopád se rozlévá do zeleného jezera, u kterého jsou další tři ženy, jedna leží, jedna stojí v kádi u odtoku. Z jezera vede modrá stružka do druhého zeleného jezírka s pěti ženami, které se drží za ruce; vedle něj vpravo jedna bledá žena s korunou, nevybarvená. Uvnitř obrazu u vodopádu je sloupek písma. Hřbet je vlevo.",
+      "co_se_deje": "Zelená voda padá shora přes pět žen jako přes pět stupňů a sbírá se dole; je to buď pramen léčivé vody, nebo vlhkost sestupující tělem."
+    },
+    {
+      "list": "list_14",
+      "postav": 33,
+      "nadob_a_kadi": 5,
+      "trub_a_zlabu": 2,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Tři kádě pod sebou. Horní zelená pod šupinatou klenbou se sedmi oblouky a sedmi nápisy, v ní dvanáct žen. Prostřední zelená s deseti ženami, jedna drží modrou nádobu, jedna červenou. Dolní kulatá s modrou vodou a asi jedenácti ženami. Všechny tři spojuje modrá stružka po levém kraji, která dole odtéká z listu. Hřbet je vlevo.",
+      "co_se_deje": "Lázeň o třech stupních: nejdřív bylinná pod klenbou, pak bylinná, nakonec čistá voda na opláchnutí, jak se to dělá i u nás."
+    },
+    {
+      "list": "list_15",
+      "postav": 13,
+      "nadob_a_kadi": 2,
+      "trub_a_zlabu": 1,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Dvě zelené kádě, horní se sedmi ženami, dolní se šesti; ženy stojí po pás, drží se za ruce nebo za lokty, pod prsy modré vlnky. Kádě spojuje jedna modrá roura po levém kraji. Dolní káď je bednářská, z dužin. Hřbet je vlevo.",
+      "co_se_deje": "Společná bylinná koupel, voda z horní kádě se pouští do dolní."
+    },
+    {
+      "list": "list_16",
+      "postav": 8,
+      "nadob_a_kadi": 7,
+      "trub_a_zlabu": 4,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Nahoře tři ženy: jedna v poháru drží modrou hadici, prostřední sedí u modrého mraku a drží červenou věc, třetí stojí v poháru u duhy červené, žluté a modré. Vlevo uprostřed žena pod zeleným obloukem s hrdlem nahoře, vpravo žena v košíku. Dole zelené jezero, v něm dvě ženy v kádi, dvě duhy zelenomodré, a žena v kádi, která drží zelenou rozvidlenou rouru. V pergamenu je dole zašitá trhlina a nahoře dírka. Asi dvanáct krátkých nápisů.",
+      "co_se_deje": "Duhy a mraky jsou páry a výpary, tedy nakuřování a napařování zdola, jak se dává ženám na zadrženou krev."
+    },
+    {
+      "list": "list_17",
+      "postav": 15,
+      "nadob_a_kadi": 7,
+      "trub_a_zlabu": 4,
+      "barva_vody": "obojí",
+      "co_je_nakresleno": "Nahoře dvě ženy v kádích, každá drží konec oblouku, který se uprostřed sbíhá do pruhované nádoby s modrou a červenou. Pod tím žena s modrým kloboukem u roury se dvěma hrdly, dlouhá roura s hvězdou a jedna žena ležící zabalená v zeleném v míse na noze. Dole zubaté zelené jezero: čtyři velké ženy nad ním a asi sedm hlav v něm, z nich dvě s korunou; nad jezerem dva sloupy páry nebo deště. Zašitá trhlina dole a asi deset krátkých nápisů. Hřbet je vlevo.",
+      "co_se_deje": "Ležící zabalená žena je nemocná nebo šestinedělka v lůžku; ostatní jsou v bylinné lázni a nad nimi se zvedá pára."
+    },
+    {
+      "list": "list_18",
+      "postav": 16,
+      "nadob_a_kadi": 2,
+      "trub_a_zlabu": 3,
+      "barva_vody": "modrá",
+      "co_je_nakresleno": "Dvě kulaté kádě s modrou vodou pod sebou, v horní asi sedm žen, v dolní asi devět, některé leží. Do horní prší ze šupinatého mraku v rohu. Kádě spojuje modrá stružka, která pak teče dolů z listu. U kádí dva sloupky písma na kraji. Hřbet je vpravo, vedle listu už nic není vidět.",
+      "co_se_deje": "Koupel v čisté dešťové vodě, bez bylin; poslední opláchnutí nebo konec celé věci."
+    },
+    {
+      "list": "list_19",
+      "postav": 4,
+      "nadob_a_kadi": 4,
+      "trub_a_zlabu": 4,
+      "barva_vody": "modrá",
+      "co_je_nakresleno": "Nahoře dvě ženy, každá v kádi, drží konce jednoho dlouhého žlutozeleného žlabu; žlab má pět výpustí dolů, z jedné kape červené, z ostatních modré nebo tečky. Z levé ženy teče modrá voda dolů. Pod tím žena v nálevce drží rouru stočenou do kruhu se třemi ústími, ještě níž žena v kádi sahá do modré koule nad šupinatým vodopádem. Asi deset krátkých nápisů. Hřbet je vlevo.",
+      "co_se_deje": "Pět výpustí a z jedné teče krev: to je měsíční čištění mezi jinými výtoky ženského těla."
+    },
+    {
+      "list": "list_20",
+      "postav": 16,
+      "nadob_a_kadi": 1,
+      "trub_a_zlabu": 1,
+      "barva_vody": "zelená",
+      "co_je_nakresleno": "Jedna velká zelená káď, v ní šestnáct nahých žen ve dvou řadách po osmi, po pás ve vodě. Zleva shora do kádě vede jedna zelená roura. Káď má vespod obrys podstavce a jeden krátký nápis vlevo. Hřbet je vpravo.",
+      "co_se_deje": "Velká společná bylinná lázeň, do které se odvar přivádí rourou."
+    }
+  ],
+  "co_je_to_za_knihu": "Je to kniha o ženách a o vodě, psaná pro lékaře nebo pro bohatou paní, ne pro bábu: je v ní mnoho písma a žádná ruka při díle. Na listech nejsou muži, není tu dítě, není porodní stolice. Ženy jsou nahé, s břichy kulatými, jak se ženy malují; některé mají věnce a koruny. Čtu v tom dvě věci dohromady. Zaprvé lázně: kádě, do kterých se rourou přivádí voda, zelená je odvar z bylin (sléz, pelyněk, heřmánek, co se dává na matku), modrá je voda čistá. Zadruhé vnitřek ženy: roury, rohy, koule a váčky nejsou žádné lázeňské nářadí, vypadají jako to, co lékaři vyprávějí o matce, jejích rozích, semenných nádobách a cestách, kudy jde krev a vlhkost. Žena stojící v ústí roury ukazuje místo, kde se co děje. Kniha tedy učí, jaká vlhkost kudy v ženě teče, kdy se zkazí, a jakou koupelí nebo napářkou se to napraví, aby žena měla své krvácení a počala. List bez obrazů je výčet předpisů. Zda jde o skutečné lázně, nebo jen o podobenství těla, nevím.",
+  "poradi": [
+    "list_13",
+    "list_10",
+    "list_01",
+    "list_03",
+    "list_19",
+    "list_05",
+    "list_14",
+    "list_12",
+    "list_11",
+    "list_07",
+    "list_04",
+    "list_02",
+    "list_09",
+    "list_06",
+    "list_15",
+    "list_20",
+    "list_17",
+    "list_16",
+    "list_08",
+    "list_18"
+  ],
+  "patri_k_sobe": [
+    {"listy": ["list_13", "list_10"], "proc": "Na list_10 nahoře prosvítá modrozelená skvrna právě tam, kde má list_13 z druhé strany baldachýn s vodopádem.", "vztah": "líc a rub"},
+    {"listy": ["list_10", "list_01"], "proc": "Na pravém kraji list_10 je vidět kousek protějšího listu se samým písmem a znaménky na kraji, což je list_01.", "vztah": "proti sobě"},
+    {"listy": ["list_01", "list_03"], "proc": "Zbývá to tak po vyloučení a list_01 nemá prosáklou zelenou, kterou by musel mít od list_05; jistá si nejsem.", "vztah": "líc a rub"},
+    {"listy": ["list_03", "list_19"], "proc": "Na pravém kraji list_03 je vidět modrý pramínek a krátký nápis ve stejné výšce, jako je má list_19 u levého kraje.", "vztah": "proti sobě"},
+    {"listy": ["list_19", "list_05"], "proc": "Zbývá to po vyloučení a oba listy mají kraj zvlněný ve stejné výšce; jistá si nejsem.", "vztah": "líc a rub"},
+    {"listy": ["list_05", "list_14"], "proc": "Na pravém kraji list_05 je vidět zelená nahoře, modrá stružka pod ní a krátký nápis ve výšce, kde má list_14 nápis u stružky.", "vztah": "proti sobě"},
+    {"listy": ["list_14", "list_12"], "proc": "Zbývá to po vyloučení, žádnou prosáklou barvu jsem nenašla; jistá si nejsem.", "vztah": "líc a rub"},
+    {"listy": ["list_12", "list_11"], "proc": "Na pravém kraji list_12 je vidět šupinatý vějíř, kterým začíná list_11, a na levém kraji list_11 jsou vidět ženy v kádích z pravého kraje list_12.", "vztah": "proti sobě"},
+    {"listy": ["list_11", "list_07"], "proc": "Na list_07 prosvítají dva modré ovály tam, kde má list_11 z druhé strany dvě kulaté kádě, a na list_11 prosvítá podlouhlá skvrna kádě z list_07.", "vztah": "líc a rub"},
+    {"listy": ["list_07", "list_04"], "proc": "Na kraji každého je vidět kousek druhého: zelená káď z list_07 u list_04 a zelené jezírko z list_04 u list_07.", "vztah": "proti sobě"},
+    {"listy": ["list_04", "list_02"], "proc": "Zelená barva z dolní louže list_02 prosákla skrz a je rozmazaná dole na list_04; oba mají stejný sloupec žen na rouře od modré k zelené.", "vztah": "líc a rub"},
+    {"listy": ["list_02", "list_09"], "proc": "Na pravém kraji list_02 jsou vidět ženy u modrého potoka z levého kraje list_09 a na list_09 dole vlevo kousek zelené louže z list_02.", "vztah": "proti sobě"},
+    {"listy": ["list_09", "list_06"], "proc": "Dole na list_09 prosvítá bledě modrý pruh tam, kde má list_06 z druhé strany modrý potok.", "vztah": "líc a rub"},
+    {"listy": ["list_06", "list_15"], "proc": "Na levém kraji list_15 je vidět sloupec žen z pravého kraje list_06 a na kraji list_06 modrá roura z list_15.", "vztah": "proti sobě"},
+    {"listy": ["list_15", "list_20"], "proc": "Zelená roura z list_20 prosvítá jako šmouha na pravé straně list_15 a zelená horní káď z list_15 prosvítá nahoře na list_20.", "vztah": "líc a rub"},
+    {"listy": ["list_20", "list_17"], "proc": "Na pravém kraji list_20 je vidět žena s modrým kloboukem a zelené jezero dole, obojí z levého kraje list_17.", "vztah": "proti sobě"},
+    {"listy": ["list_17", "list_16"], "proc": "Oba mají dole tutéž zašitou trhlinu v pergamenu, na jednom vlevo a na druhém vpravo, a oba mají zelené jezero na témž místě.", "vztah": "líc a rub"},
+    {"listy": ["list_16", "list_08"], "proc": "Na pravém kraji list_16 jsou vidět šupinaté mušle a červený pás na kádi z levého kraje list_08.", "vztah": "proti sobě"},
+    {"listy": ["list_08", "list_18"], "proc": "Na list_08 prosvítají modré kruhy tam, kde má list_18 z druhé strany dvě modré kádě; méně jisté než ostatní.", "vztah": "líc a rub"},
+    {"listy": ["list_02", "list_04", "list_13"], "proc": "Na všech třech sestupuje voda shora po ženách stojících nad sebou a dole končí v zeleném jezeře.", "vztah": "stejná věc"},
+    {"listy": ["list_07", "list_15", "list_20", "list_14", "list_10"], "proc": "Všude řada žen po pás v zelené kádi s jedním přívodem, liší se jen počet žen (9, 7 a 6, 16, 12 a 10, 10).", "vztah": "stejná věc"},
+    {"listy": ["list_11", "list_18"], "proc": "Oba mají dvě kulaté kádě pod sebou spojené stružkou a ženy v nich natěsnané a ležící, jednou v zelené a jednou v modré vodě.", "vztah": "stejná věc"},
+    {"listy": ["list_05", "list_19", "list_08", "list_12", "list_03", "list_16"], "proc": "Na všech jsou jednotlivé ženy v malých kádích u rour, rohů a váčků s krátkými nápisy, tedy vnitřek těla, ne společná lázeň.", "vztah": "stejná věc"}
+  ],
+  "predpovedi_o_pismu": [
+    "Je-li zelená voda bylinný odvar a modrá čistá voda, pak musí být aspoň jedno slovo, které se vyskytuje na každém ze sedmi listů se zelenou kádí plnou žen (list_07, list_10, list_11, list_13, list_14, list_15, list_20) a které chybí nebo je aspoň třikrát řidší na listech jen s modrou vodou (list_03, list_08, list_18, list_19).",
+    "Je-li deset rourek na list_10 deset různých vod nebo měsíců, pak žádné dva z deseti dvouřádkových nápisů nad ženami nesmějí být stejné, ale aspoň šest z deseti musí začínat stejným prvním slovem nebo stejným začátkem slova; a sedm nápisů pod klenbou na list_14 by s nimi mělo mít aspoň dvě slova společná.",
+    "Je-li list_01 výčet předpisů k obrazům, pak se aspoň polovina krátkých nápisů u rour a žen z list_05, list_08, list_11, list_12, list_16, list_17 a list_19 musí najít jako celé slovo v textu list_01, a počet znamének na jeho levém kraji (asi jedenáct) by měl odpovídat počtu odstavců nebo vět, které začínají stejným slovem."
+  ],
+  "co_mi_nesedi": "Nikde není dítě, těhotná žena nakreslená jinak než ostatní, porodní stolice, bába ani lékař; kniha o ženských věcech, jak ji znám z doslechu, mívá dítě v matce v různých polohách. Nikde není muž, a o početí se bez muže nepíše. Pod kádí není oheň ani kotel, a nevidím jedinou bylinu, ačkoli zelená voda bez bylin nedává smysl. Roury nejsou lázeňské: žádný bednář ani kotlář nedělá roury šupinaté, stočené jako střevo, s rohy a váčky, a ženy v nich stojí, jako by byly samy tou vodou. Nerozumím zvířatům v zelené louži na list_02 ani šupinatému zvířeti na list_06. Nerozumím duhám na list_16, hvězdě na list_17 a křížku v ruce ženy na list_02. Jedna jediná žena je oblečená (list_09) a nevím proč. Koruny a věnce mají některé ženy v lázni, kde by je nikdo nenosil. Červené je na listech velmi málo, a přitom by kniha o ženské krvi měla být červená celá; to mě nejvíc mate. A písmo neznám vůbec, není latinské, řecké ani židovské, jak jsem je viděla."
+}
