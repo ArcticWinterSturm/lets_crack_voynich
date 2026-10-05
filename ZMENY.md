@@ -4,9 +4,11 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Jedna věc, dělá ji subagent (od 5. 10. odpoledne):
+Tři věci, každou dělá subagent (od 5. 10.):
 
 - **Krajní korpusy a přepočet všeho** (bod 8 v `TODO.md`), po čtvrté recenzi v upravené podobě. Do korpusu přibývá příznak řádku přerušeného kresbou a místo slova v kusu psaní; do měření vzorky souvislého a přerušeného textu zvlášť; stroje se přepočítávají jen proti novým podobám. Korpus „rozdělený až do konce“ si místo v měření musí zasloužit: nejdřív se pro každou míru ověří, že v něm rukopis vyjde jinak než text se zamíchanými znaky. Totéž platí pro pokus najít hranice slov ze samotného textu. Je to běh na hodiny. Nově k tomu patří i **jazyky** (otázka RemoteFox): 503 srovnávacích textů se dosud měřilo jen proti rukopisu, jak je psán, a v jednotné cestě měření vůbec nebyly. Přibudou jako řádky vedle strojů, a to ve třech podobách: jak jsou psané, s hranicemi slov nalezenými stejnou metodou jako u rukopisu, a schválně poškozené stejně jako rukopis (slova slitá podle jeho zvyku a zase rozdělená).
+- **Kola podle f57v** (námět RemoteFox: kolo je klíč a střed listu je návod k použití). Staví se přesná kopie prstenců z f57v jako otočná pomůcka a rodina strojů nad ní: co se otáčí proti čemu, čím se krokuje, kdy se vrací do klidu, a „prohoď tyhle čtvrtiny, když vyjde tohle“ podle toho, kdo z postav uprostřed ukazuje na koho. Každé kolo musí jít přečíst zpět. Stejné hledání běží na kontrolních kolech s přeházeným obsahem; když dopadnou stejně, hledání o f57v nic neříká. Teď jen malý zkušební běh, velké hledání až po přepočtu.
+- **Co říkají položky „značky a slovo“ na f57v** (otázka RemoteFox: „ten text ti nic neříká?“). V prstencích stojí jednotlivé znaky po dvou a třech a za nimi slovo, třeba `[o][d] soefchees`. Agent nad nimi přemýšlí se vším, co víme o stavbě slova, a každý nápad zkouší na všech položkách proti kontrole (značky přeházené mezi položkami). Druhé takové místo, sloupce na f66r, slouží jako nezávislá zkouška.
 
 Hotové věci jsou hned níž.
 
