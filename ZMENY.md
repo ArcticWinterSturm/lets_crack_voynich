@@ -6,6 +6,8 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Stav k 6. 10. 2026, 19:30. Lamač tabulkové šifry nad všemi podobami textu doběhl a je zapsaný (níž). Postavený je bucket korpus a stroje proti němu jsou změřené (20:22). Druhá relace měří značky na kole f57v a pomůcku podle [teorie kola](ZNACKY.md#remotefoxova-teorie-kola). Luštění žádné.
 
+Hlavní relace, od 20:45 samostatně (RemoteFox dal na večer volnou ruku): nezávislá recenze dnešních výsledků o kole (I37 až I41 a čtení skenu); značky prvního a třetího prstence f57v znak po znaku na skenu; a zkoušky teorie kola, které se dívají na význam uvnitř archu (mění znak na začátku řádku, místo v řádku a arch to, co následuje po témž slově?).
+
 Hotové věci jsou hned níž.
 
 ## 6. 10. 2026
