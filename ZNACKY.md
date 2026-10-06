@@ -221,6 +221,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Je f66r slovník znak ↔ slovo? | Slabé. Slovo končí znakem u sebe 4krát z 15, tím nebo znakem pod ním 5krát, začíná jím 1krát. Glosa k textu to není a slovník „jeden znak = jedno slovo“ taky ne. Nejbližší čtení je tabulka příkladů ke značkám. | táž slova rozdaná znovu mezi svá místa: 1,66 (stejně nebo víc 3,3 %), 2,19 (2,0 %), 1,74; je to osm měr na patnácti slovech, takže 2 až 3 % u jedné míry není nález | I25 | [zápis](#je-f66r-slovnik-znak-slovo) |
 | Co říkají položky „značky a slovo“ na f57v? | Slovo ze značek složené není a značky ho viditelně neurčují. Vyšly dvě věci, viz pod tabulkou. | značky rozdané znovu mezi položky; slova nahrazená náhodnými stejné délky; 32 pravidel, přes sto porovnání; bez recenze | I31 | [zápis](#co-rikaji-polozky-znacky-a-slovo-na-f57v) |
 | Jsou dvojice značek záměna „piš druhý znak místo prvního“? | Na okraji slova ne. Druhý znak dvojice je u pěti z osmi znak konce slova (`g`, `y`, `r`, `r`, `l`), první je častěji znak začátku; `ar` a `ol` jsou samy běžná slova. | podíl druhů slov s dvojčetem proti všem dvojicím běžných znaků, pět podob textu: na začátku nejvýš `l` → `o` (19. až 32. z 323 až 513), na konci `s` → `y` (8. až 15. z 190 až 324), obojí záměna za nejběžnější začátek a konec; jen záměna jednoho znaku na okraji, bez zasazené kontroly | I37 | [zápis](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni) |
+| Chová se značka před slovem jako konec předchozího slova (stav)? | Ano. Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou: průměr +0,49 až +0,87 bitu u 13 položek. | při novém rozdání slov mezi skupiny stejně nebo víc 0 až 1 % (pět podob textu); první značka nic (−0,4 až −0,8); konec slova před skupinou místo značky +0,01 až +0,21 (2 až 12 %); třináct položek, bez recenze | I38 | [zápis](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -622,6 +623,39 @@ Totéž po dvojicích (kde ve slovech běžného textu stojí první a kde druh�
 - **Jako záměna „piš druhý místo prvního“ na okraji slova nevycházejí.** Počítal se podíl druhů slov, které mají dvojče lišící se jen tou záměnou na začátku nebo na konci, proti témuž podílu u všech uspořádaných dvojic běžných znaků. Na začátku slova je nejvýš `l` → `o` (19. až 32. z 323 až 513 dvojic ve čtyřech podobách z pěti; 43 % druhů na `l-` má dvojče na `o-`), ostatní dvojice jsou uprostřed pořadí. Na konci je nejvýš `s` → `y` (8. až 15. z 190 až 324 dvojic; 40 až 47 % druhů na `-s` má dvojče na `-y`) a `o` ↔ `d` (14. až 38.). Všechno tři je vysoko, ale `o-` je nejběžnější začátek a `-y` nejběžnější konec vůbec, takže dvojče s nimi má skoro cokoli.
 - **Meze.** Zkouší jen záměnu jednoho znaku na okraji slova. Pravidlo, které mění kus slova (`qo-` → `y-`), nevidí, a pravidlo platné jen v některém stavu taky ne. `g`, `v`, `x` jsou v textu tak vzácné, že o nich test neříká nic. Bez zasazené kontroly a bez recenze (I37).
 
+**Položky „značky, potom slovo“ jdou po švu: poslední značka se chová jako konec předchozího slova.** Otázka RemoteFox (6. 10. 2026) k tomu, jak by pomůcka dělala šev: „Vidíme někde na tom kole něco takového? Nejsou náhodou ty páry písmen návod na tohle?“ Čtení: poslední značka skupiny je stav a slovo za ní ukazuje, jak se po tom stavu začíná. Pak má slovo za značkou začínat tak, jak v běžném textu začínají slova po slově, které tím znakem končí. Počítá se, kolikrát častěji než obvykle takový začátek po takovém konci v textu stojí.
+
+| položka | značka → začátek slova | kolikrát častěji než obvykle (text, jak je psán) |
+|---|---|---|
+| `f o rkedam` | `o` → `r-` | 4,6× |
+| `l o lkeeol` | `o` → `l-` | 3,4× |
+| `s aiin` | `s` → `a-` | 5,0× |
+| `k eeety` | `k` → `e-` | 8,5× (v textu jen 3 ze 138) |
+| `o k sher` | `k` → `sh-` | 2,0× |
+| `d o l shkeal` | `l` → `sh-` | 1,3× |
+| `a r opaiin`, `v r okeey` | `r` → `o-` | 1,2× |
+| `y soeos` | `y` → `s-` | 1,4× |
+| `s y daiir` | `y` → `d-` | 1,1× |
+| `o d soefchees` | `d` → `s-` | 0,95× |
+| `o d okeeod` | `d` → `o-` | 0,86× |
+| `s y chedaiin` | `y` → `ch-` | 0,68× |
+
+Čtyři položky ze sedmnácti spočítat nejdou (`v`, `g`, `x`, `@172` text jako konec slova skoro nemá).
+
+| čtení | položek | průměr, bity (pět podob textu) | po směru švu | při novém rozdání slov mezi skupiny stejně nebo víc |
+|---|---|---|---|---|
+| **poslední značka je stav** | 13 | +0,49 až +0,87 | 9 až 10 | 0 až 1,0 % |
+| první značka je stav | 8 | −0,41 až −0,78 | 1 až 2 | 74 až 88 % |
+| bez značek: poslední znak slova před skupinou | 16 | +0,01 až +0,21 | 5 až 9 | 2,4 až 12,5 % |
+| poslední značka, jen kde se liší od konce slova před skupinou | 8 až 10 | +0,43 až +0,84 | 5 až 7 | 0 až 4,7 % |
+
+- **Značku je k tomu potřeba.** Kdyby šlo o obyčejný šev, který běží přes značky, vyšlo by to stejně s koncem slova před skupinou. Nevyjde. A vyjde to i u položek, kde se značka od konce toho slova liší.
+- **První značka dvojice stav není.** Co dělá, z toho vidět není.
+- **Není to jen „značka je odštípnutý první znak slova“.** Šev textu se počítal i jen po slovech o třech a víc znacích, bez volných znaků, a vychází stejně.
+- **Sedí to se zásobou značek.** Nejčastější jednotlivé znaky v prstencích 1, 3 a 4 jsou `o` (8), `l` (8), `s` (6), `y` (5), `d` (5), `r` (5): znaky, kterými slova končí. `q`, `ch` a `sh`, tedy typické začátky, jako jednotlivý znak nestojí nikdy.
+- **Co z toho plyne.** Jednotlivý znak na kole se k dalšímu slovu chová jako konec slova. V teorii kola je konec slova nastavení vnitřního kola (K2), takže položky se dají číst jako ukázky „po tomhle nastavení piš slovo takhle“. Podporuje to hypotézu 5 výš a čtení (b) u otázky o střídání značek a slova. Mezi „začátek se přepisuje podle stavu“ a „začátek se čte z vlastního prstence“ to nerozhoduje.
+- **Meze.** Třináct položek na jedné stránce; jedno čtení řečené před počítáním a tři kontrolní; přeházení mění jen to, které slovo stojí za kterou skupinou. Bez recenze (I38).
+
 ### Jiná vysvětlení týchž věcí
 
 Než se stroj se sléváním a stavem postaví, co jiného vysvětlí totéž: pár hodně častých tvarů, žádné pořadí sousedních slov a stejný popisek u různých věcí.
@@ -938,6 +972,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova.** Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [oddíl](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni).
 - **6. 10. 2026, k večeru. Sken f57v v plném rozlišení a pět hypotéz hlavní relace.** Všechny čtyři prstence začínají na jednom paprsku, slova z růžice míří na hranice čtvrtin a hlavy sedí uprostřed nich. Oprava: na kole se neopakuje obsah, opakuje se index (čtyři tabulky pod jednou řadou). RemoteFox čte střed jako transpozici, ne jako návod k použití. Neměřeno. Viz [oddíl](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni).
 
 - **6. 10. 2026, k večeru. Bity jednotky po podobách textu a návrh bucket korpusu.** Jednotka po posledním rozdělení nese 7,94 bitu, tolik co prostřední slabika; jádro se v ní chová jako 13 stejně častých voleb, začátek jako 4, koncovka jako 5 (rychlý počet, mimo skripty). Návrh RemoteFox: šestá podoba textu, kde je každá jednotka právě jeden bucket. Viz [bity](#kolik-nese-jedna-jednotka-podle-podoby-textu) a [bucket korpus](#bucket-korpus-navrh).

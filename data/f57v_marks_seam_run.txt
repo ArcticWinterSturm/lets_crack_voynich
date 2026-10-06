@@ -1,0 +1,82 @@
+items: word before, marks, word after
+  ring 1  -            [v]  sal
+  ring 1  sal          [y]  soeos
+  ring 1  okees        [o d]  soefchees
+  ring 1  soefchees    [l g]  sos
+  ring 1  defo         [f o]  rkedam
+  ring 1  yty          [s y]  daiir
+  ring 1  pchchy       [a r]  opaiin
+  ring 1  karody       [v r]  okeey
+  ring 1  okal         [d o l]  shkeal
+  ring 1  das          [o k]  sher
+  ring 1  sher         [s]  aiin
+  ring 3  shes         [o d]  okeeod
+  ring 3  okeeod       [l o]  lkeeol
+  ring 3  aros         [s y]  chedaiin
+  ring 3  chedaiin     [k]  eeety
+  ring 3  eeety        [x]  deeodal
+  ring 3  dal          [@172;]  daiin
+
+=== written, after words of at least 1 glyphs
+  last mark                              13 items  mean +0.847  with the seam 10  dealt anew as much or more 0.00%
+      y>s +0.46  d>s -0.07  o>r +2.19  y>d +0.17  r>o +0.27  r>o +0.27  l>ch +0.33  k>ch +1.01  s>a +2.33  d>o -0.22  o>l +1.75  y>ch -0.56  k>e +3.08
+  first mark                              8 items  mean -0.443  with the seam  2  dealt anew as much or more 77.70%
+      o>s +0.56  l>s +0.05  s>d -1.54  d>ch -0.25  o>ch -0.77  o>o -1.42  l>l -0.13  s>ch -0.05
+  word before                            16 items  mean +0.174  with the seam  9  dealt anew as much or more 2.36%
+      l>s +0.05  s>s -0.65  s>s -0.65  o>r +2.19  y>d +0.17  y>o -0.21  y>o -0.21  l>ch +0.33  s>ch -0.05  r>a +1.63  s>o +0.19  d>l +0.63  s>ch -0.05  n>e -1.28  y>d +0.17  l>d +0.54
+  last mark, other than the word before  10 items  mean +0.832  with the seam  7  dealt anew as much or more 0.00%
+      y>s +0.46  d>s -0.07  r>o +0.27  r>o +0.27  k>ch +1.01  s>a +2.33  d>o -0.22  o>l +1.75  y>ch -0.56  k>e +3.08
+
+=== written, after words of at least 3 glyphs
+  last mark                              13 items  mean +0.850  with the seam 10  dealt anew as much or more 0.00%
+  first mark                              8 items  mean -0.465  with the seam  2  dealt anew as much or more 81.48%
+  word before                            16 items  mean +0.208  with the seam  9  dealt anew as much or more 2.66%
+  last mark, other than the word before  10 items  mean +0.813  with the seam  7  dealt anew as much or more 0.00%
+
+=== clean, after words of at least 1 glyphs
+  last mark                              13 items  mean +0.854  with the seam 10  dealt anew as much or more 0.00%
+  first mark                              8 items  mean -0.423  with the seam  2  dealt anew as much or more 77.22%
+  word before                            16 items  mean +0.178  with the seam  9  dealt anew as much or more 2.40%
+  last mark, other than the word before  10 items  mean +0.839  with the seam  7  dealt anew as much or more 0.00%
+
+=== clean, after words of at least 3 glyphs
+  last mark                              13 items  mean +0.867  with the seam 10  dealt anew as much or more 0.00%
+  first mark                              8 items  mean -0.444  with the seam  2  dealt anew as much or more 80.48%
+  word before                            16 items  mean +0.214  with the seam  9  dealt anew as much or more 2.80%
+  last mark, other than the word before  10 items  mean +0.828  with the seam  7  dealt anew as much or more 0.00%
+
+=== careful, after words of at least 1 glyphs
+  last mark                              13 items  mean +0.533  with the seam 10  dealt anew as much or more 0.00%
+  first mark                              8 items  mean -0.633  with the seam  2  dealt anew as much or more 80.66%
+  word before                            16 items  mean +0.032  with the seam  7  dealt anew as much or more 8.34%
+  last mark, other than the word before  10 items  mean +0.447  with the seam  7  dealt anew as much or more 0.14%
+
+=== careful, after words of at least 3 glyphs
+  last mark                              13 items  mean +0.486  with the seam  9  dealt anew as much or more 0.10%
+  first mark                              8 items  mean -0.779  with the seam  2  dealt anew as much or more 88.08%
+  word before                            16 items  mean +0.070  with the seam  6  dealt anew as much or more 11.20%
+  last mark, other than the word before  10 items  mean +0.431  with the seam  7  dealt anew as much or more 0.30%
+
+=== loose, after words of at least 1 glyphs
+  last mark                              13 items  mean +0.608  with the seam  9  dealt anew as much or more 0.24%
+  first mark                              9 items  mean -0.668  with the seam  1  dealt anew as much or more 87.08%
+  word before                            16 items  mean +0.013  with the seam  5  dealt anew as much or more 11.50%
+  last mark, other than the word before  10 items  mean +0.553  with the seam  7  dealt anew as much or more 0.82%
+
+=== loose, after words of at least 3 glyphs
+  last mark                              11 items  mean +0.590  with the seam  7  dealt anew as much or more 0.98%
+  first mark                              8 items  mean -0.511  with the seam  2  dealt anew as much or more 84.72%
+  word before                            16 items  mean +0.109  with the seam  7  dealt anew as much or more 12.48%
+  last mark, other than the word before   8 items  mean +0.427  with the seam  5  dealt anew as much or more 4.72%
+
+=== standing, after words of at least 1 glyphs
+  last mark                              13 items  mean +0.614  with the seam 10  dealt anew as much or more 0.00%
+  first mark                              8 items  mean -0.411  with the seam  2  dealt anew as much or more 73.70%
+  word before                            16 items  mean +0.086  with the seam  9  dealt anew as much or more 5.52%
+  last mark, other than the word before  10 items  mean +0.605  with the seam  7  dealt anew as much or more 0.10%
+
+=== standing, after words of at least 3 glyphs
+  last mark                              13 items  mean +0.712  with the seam  9  dealt anew as much or more 0.00%
+  first mark                              8 items  mean -0.644  with the seam  2  dealt anew as much or more 86.16%
+  word before                            16 items  mean +0.148  with the seam  7  dealt anew as much or more 4.82%
+  last mark, other than the word before  10 items  mean +0.699  with the seam  7  dealt anew as much or more 0.08%

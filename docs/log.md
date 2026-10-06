@@ -3734,3 +3734,10 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - jako slovo: `ar` 331 / 353 / 815 / 663 / 528 (psaný / očištěný / opatrný řez / volný řez / samostatná slova); `ol` 531 / 611 / 1 760 / 1 695 / 946; `sy` 35 až 53.
 - dvojčata po záměně, místo mezi všemi dvojicemi běžných znaků (pět podob): začátek `l` → `o` 31. z 513 / 30. z 360 / 32. z 323 / 250. z 324 / 19. z 360; konec `s` → `y` 12. z 324 / 8. z 200 / 8. z 200 / 15. z 190 / 8. z 200; konec `o` → `d` 30. / 20. / 15. / 18. / 14.
 - → žádná dvojice nevyčnívá jinak než záměnou za nejběžnější začátek (`o-`) nebo konec (`-y`). Bez zasazené kontroly.
+
+### Položky „značky, potom slovo“ na f57v proti švu textu (`scripts/f57v_marks_seam.py`, `data/f57v_marks_seam_run.txt`; FAKTA I38; hlavní relace)
+
+- poslední značka → první znak slova, log2 poměru k běžnému, text jak je psán: `y`>`s` +0,46; `d`>`s` −0,07; `o`>`r` +2,19; `y`>`d` +0,17; `r`>`o` +0,27 (dvakrát); `l`>`ch` +0,33; `k`>`ch` +1,01; `s`>`a` +2,33; `d`>`o` −0,22; `o`>`l` +1,75; `y`>`ch` −0,56; `k`>`e` +3,08.
+- průměr / po směru švu / náhodou (5 000 rozdání), po podobách (psaný / očištěný / opatrný / volný / samostatná slova): +0,847 / 10 / 0,00 %; +0,854 / 10 / 0,00 %; +0,533 / 10 / 0,00 %; +0,608 / 9 / 0,24 %; +0,614 / 10 / 0,00 %. Jen po slovech o třech a víc znacích: +0,850 / +0,867 / +0,486 / +0,590 / +0,712 (0,00 až 0,98 %).
+- první značka (8 položek): −0,41 až −0,78 (74 až 88 %). Poslední znak slova před skupinou (16): +0,01 až +0,21 (2,4 až 12,5 %). Poslední značka jen tam, kde se od toho znaku liší (8 až 10): +0,43 až +0,84 (0,00 až 4,72 %).
+- → značka se k dalšímu slovu chová jako konec slova; bez značky to nevyjde.
