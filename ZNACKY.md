@@ -297,6 +297,22 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 - **f76r** má na okraji také sloupec jednotlivých znaků. Nic se na něm nenašlo ([zápis T5](#rika-sloupec-znaku-na-f49v-neco-o-svych-radcich-t5)).
 - **Další řada značek v pevném pořadí nikde není,** v přepisu ani na okrajích 207 skenů (E19). Věci s povahou stupnice jsou jen uvnitř kreseb (f67r2, f67v, rozety, f70r1, f69r) a nepočítají: žádná řada počtů neroste po jedné a sedmnáctka není nikde (I26).
 
+### Kde ty listy leží v knize
+
+Z hlaviček přepisu (složka, arch, list, ruka podle Davis). Ve spisu to dosud nestálo; upozornila na to rešerše literatury (Stolfi 1999).
+
+| list | složka | arch a list | ruka | co z toho plyne |
+|---|---|---|---|---|
+| f49v | G (sedmá) | vnější arch, první list, rub | 1 | |
+| f57v | H (osmá) | vnější arch, první list, rub | 1 | líc téhož listu (f57r) a celý zbytek archu píše ruka 5 |
+| f66r | H (osmá) | vnější arch, poslední list, líc | 5 | **týž arch jako f57v, a tatáž strana pergamenu:** f57v a f66r jsou dvě vnitřní strany vnějšího archu složky; na rozloženém archu leží kolo a sloupce vedle sebe |
+| f76r | M | druhý arch, druhý list, líc | 2 | |
+| f1r | A (první) | vnější arch, první list, líc | 1 | sloupce abecedy tu jsou pozdější (Marci) |
+
+- **Kolo na f57v a sloupce na f66r jsou jeden kus pergamenu.** Jednotkou obliby v rukopisu je arch (H5), takže tyhle dva listy vznikly spolu. Ze složky H chybí listy f59 až f64, proto v knize vypadají daleko od sebe.
+- **Arch H1 je jeden ze dvou archů rukopisu, kde se potkají dvě ruce** (H12): kolo psala ruka 1, všechno ostatní na archu ruka 5.
+- **f49v a f57v jsou obě rub prvního listu složky,** dvou složek po sobě. Tři místa ze čtyř původních stojí na vnějším archu své složky. Je to pozorování na čtyřech místech, ne měření.
+
 ### Proč na těch listech záleží
 
 1. **Jednotlivé znaky se jinde nepíšou.** Rukopis píše slova. Řada samostatných znaků stojí jen na těchhle místech.
@@ -306,6 +322,20 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 5. **Sedmnáct.** Kruh má sedmnáct značek a slovo rukopisu se skládá z kusů, kterých je nad 1 % výskytů také sedmnáct vpředu a sedmnáct vzadu. To druhé číslo ale závisí na našem prahu, takže je to shoda k zapamatování, ne doklad.
 
 Dva další důvody, které ve spisu dřív stály (řádky na f49v skoro nezačínají na `y`, `d`, `s`; první znak řádku se pod sebou střídá), patří k otázce znaku navíc na začátku řádku a jsou [níž](#znak-navic-na-zacatku-radku-a-sloupec-na-f49v).
+
+### Co o nich říká literatura
+
+Otázka RemoteFox (6. 10. 2026): „To si toho nikdo nevšiml? Vždyť je to podezřelý.“ Všimli si toho od začátku, a nikdo to nedotáhl. Celá rešerše se zdroji je v [dokumentu](docs/reserse/f57v_literatura.md); citáty z webu prošly nástrojem, který stránky převádí na text, takže nejsou ověřený opis, D'Imperio je čtená přímo.
+
+- **Tiltman (přednáška 1967, tisk 1968)** jmenuje f49v, f57v a f66r jako jednu skupinu stránek, kde znaky stojí jednotlivě a v řadách. O f57v: posloupnost „must surely have some significance“; jeden kruh má 17 znaků čtyřikrát.
+- **D'Imperio (1978)** je vede v oddílu „Linear Sequences that Look Like Keys“ (f1r, f49v, f57v, f66r, f69r, f76r). f57v podle ní „has been subjected to much attention by students as a possible key“, a zároveň: „No consistent alphabetic or numeric order can be traced from one to the next.“ Název „řady podobné klíči“ je tedy starý a od začátku bez dokladu.
+- **Brumbaugh (sedmdesátá léta)** je jediný, kdo s nimi soustavně pracoval jako s klíči (f1r, f17r, f49v, f66r, f76r a druhý prstenec f57v) a postavil z nich tabulku písmen na číslice. Tiltmana nepřesvědčil a nikdo to nepotvrdil. Známe to jen z D'Imperio.
+- **Stolfi (1999), podle Mardleho:** rozdíly mezi čtyřmi průchody řady ukazují, že `f` a `p`, `j` a `d` a znaky šestnáctého místa jsou varianty téhož. Jsou to tatáž tři místa, která jsme z přepisu vyčetly samy ([tabulka](#f57v-kolo)). U f66r si všiml, že **34 = 2 × 17**, a navrhl číst sloupec jako 17 dvojic; a že f66r je na stejné straně stejného archu jako f57v (z hlaviček přepisu potvrzeno, oddíl výš).
+- **Po roce 2000** se o nich píše neutrálně jako o „key-like sequences“ s dodatkem, že souvislost s šifrou nikdo neprokázal (Zandbergen). Výklad obsahu f57v hlavní proud nemá: noční hodiny nebo sluneční hodiny a světové strany (Pelling), počítání dnů (J. K. Petersen), číslice nebo tabulka (Emma May Smith), šifrovací kotouč (jen na fóru, bez testu).
+- **Číslice 1 až 5 na f49v:** podle Reedse (1998) připomínají ruku foliace, podle Zandbergena (1999) mají stejný inkoust jako sloupec, podle Pellinga (2009) jsou ze 16. století. Shoda není, stejně jako u nás ze skenu.
+- **Test „řada nebo sloupec je klíč nebo nastavení pomůcky“ v recenzované práci rešerše nenašla žádný.** Jen neformální pokusy na fóru bez výsledku. Měření se zasazenou kontrolou, jaká jsou v tomhle spisu, k těm listům nikdo nezveřejnil; a čtení „značka je stav pomůcky, ne abeceda klíče“ rešerše u nikoho nenašla.
+
+Neotevřené zůstaly Tiltmanův originál, Brumbaughovy vlastní práce a Pellingova kniha.
 
 ## Co je změřeno
 
@@ -453,6 +483,7 @@ Otevřené otázky a kroky v pořadí, v jakém je chceme dělat. Plán pro kola
 6. **Co je znak navíc a co obyčejné slovo.** `t` a `s` před `o` a `t` před `a` můžou být slova na `to-`, `so-`, `ta-`. Oddělit je od `y` a `d` před `ch` a `sh` a zopakovat test pořadí na každé skupině zvlášť.
 7. **Odstavec.** Váže se první znak odstavce (`p`, `t`, `k`, `f`) na slovo za sebou stejně jako znak řádku? Na znak prvního označeného řádku pod sebou se neváže.
 8. **Recenze.** Čtení položek (I31) a zkušební běh kol (I32) nezávislou recenzí neprošly.
+10. **f66r jako 17 dvojic a arch H1 jako celek** (z rešerše literatury). Sloupec na f66r má 34 znaků; číst ho po dvojicích proti sedmnácti místům řady z f57v, která leží na téže straně téhož archu. A projít arch H1 celý (f57r, f57v, f66r, f66v): co na něm píše ruka 5 kolem kola od ruky 1. K tomu dohledat Brumbaughovy práce a Tiltmanův originál.
 9. **Skeny.** Více listů herbáře je ve složce jen v polovičním rozlišení.
 
 Kroky 6 a 7 patří znaku navíc obecně a jsou i v `TODO.md`, bod 2.
@@ -690,6 +721,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **6. 10. 2026, odpoledne. Rešerše literatury a poloha listů v knize.** Listů si všímali od Tiltmana (1967) a D'Imperio (1978) jako „řad podobných klíči“, soustavně s nimi pracoval jen Brumbaugh, a test s kontrolou nikdo nezveřejnil. Z rešerše a z hlaviček přepisu: f57v a f66r jsou dvě vnitřní strany téhož archu, kolo na něm psala ruka 1 a zbytek ruka 5; sloupec na f66r má 34 = 2 × 17 znaků. Viz [poloha](#kde-ty-listy-lezi-v-knize) a [literatura](#co-o-nich-rika-literatura).
 - **6. 10. 2026, odpoledne. Teorie kola přestěhována sem a doplněna.** Na přání RemoteFox stojí hypotéza v čele spisu. Přibylo, co k ní dodal: znak na začátku a zdvojení, popisky jako hlavní opora, měřit hlavně na normalizovaném korpusu. Sloupec `p o r y e ɔ` na f49v prověřen řádek po řádku: značka stojí u každého řádku, i před slovem na `q`, a řádky té stránky začínají jako slova uvnitř řádku (na `y`, `d`, `s` 12 % proti mediánu 38 %). Viz [oddíl](#sloupec-p-o-r-y-e-na-f49v-je-to-zapsane-nastaveni).
 - **6. 10. 2026, odpoledne. Co RemoteFox myslí transpozicí.** Ne přehazování slov v řádku, ale úpravu slova: nahrazený kus (`qo-` → `y-`), přidaná koncovka „nebo něco takového“. Noční a dopolední měření (F25, F26, F30) tedy zkoušela jiné čtení středu, než jaké říkal. Zapsáno jako krok 2 v [teorii kola](#remotefoxova-teorie-kola); neměřeno.
 - **6. 10. 2026, dopoledne. Střed jako „prohoď dvojice“ a skladba řádku.** Lamač tabulkové šifry puštěný na text s vráceným prohozením slov po dvou, po čtyřech a pozpátku nenašel nic (F30). Skladba řádku: koncovka, začátek ani druhý znak slova nejsou v řádku vyvážené, jak by je nechala písmena, ať slova stojí jakkoli; pro tabulku přes celá slova to rozhodnout nejde (F28). Viz [zápis](#je-stred-kola-navod-k-preskladani-slov).
@@ -721,4 +753,5 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **Znak navíc na začátku řádku:** [Vlastnosti, Řádek a odstavec](VLASTNOSTI.md#radek-a-odstavec), [normalizovaný korpus](docs/pozorovani/normalizovany_korpus.md), zápisy v `EXPERIMENTY.md` ([T6](EXPERIMENTY.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6), [pevné pořadí](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), [dva klíče](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), [čím řádek začíná](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), [za kresbou](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku)). V `EXPERIMENTY.md` je i [seznam zápisů přestěhovaných sem](EXPERIMENTY.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano).
 - **Skripty:** `scripts/column_f49v.py`, `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `scripts/margin_key.py`, `scripts/numerals_hunt.py`, `scripts/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/glossary_f66r.py`, `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `scripts/f57v_items.py`, `scripts/readers_f57v.py`, `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `scripts/line_initials.py`; testy T5 a T6 jsou v `scripts/todo_mechanism.py`. Ke znaku navíc: `scripts/marks_order.py`, `scripts/marks_page.py`, `scripts/drawing_restart.py`.
 - **Data:** `data/f57v_prstence.tsv` (každé slovo a znak čtyř prstenců s úhlem), `data/f57v_polozky.tsv` (skupiny znaků se slovem za nimi), `data/f66r_sloupce.tsv` (polohy slov a znaků na f66r), `data/f57v_wheels.tsv` (výsledky zkušebního běhu kol), `data/readers_f57v/` (zadání a odpovědi čtenářů), `data/corpus/tokens.tsv` (sloupec `letter`: oddělený znak řádku a odstavce). Výpisy běhů jsou uvedené u každého zápisu v oddílu Pokusy.
+- **Literatura:** [rešerše k f57v, f49v a f66r](docs/reserse/f57v_literatura.md) (6. 10. 2026): kdo si listů všiml, výklady, číslice na f49v, co se nenašlo.
 - **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f49v_full.jpg` (dvojnásobné rozlišení), `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.
