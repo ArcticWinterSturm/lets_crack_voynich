@@ -654,6 +654,35 @@ List čtený jako popis principu (index o sedmnácti polohách, čtyři tabulky,
 
 Věta „střed říká, jak se kolo používá“ je čtení hlavní relace. RemoteFox (6. 10. 2026): „Nemyslím si, že ve středu je to, co říká, jak se kolo používá, myslím si, že tam je transpozice. […] vizuální řečení slova ‚transpozice‘, ale možná se pletu a je to jen intuice.“ Přirovnal to k obrázku dvou postav, které ukazují jedna na druhou a každá má u sebe nápis: tohle odkazuje na tamto. Transpozicí myslí úpravu slova (krok 2 teorie), ne pořadí slov. Úhly výš jsou pozorování a s jeho čtením se nevylučují: osm nápisů středu (čtyři u postav, čtyři z růžice) by pak byly řetězce, které se za sebe dosazují. Každý stojí v rukopisu jednou, takže na listu samém se to změřit nedá.
 
+#### Dvojice a slovo jako ukázka přepisovacího pravidla: `okeeod` a `lkeeol`
+
+Čtení RemoteFox (6. 10. 2026 večer), po krocích, jak ho říkal: „Točíš těmi koly se znaky, to je asi jasné, a pak […] tyhle páry, co ti říkají buď co máš transponovat, nebo jak vypadají koncovky, a ten text kolem bude něco jako ‚v tomhle kvadrantu přidej koncovku‘.“ K dvojici slov níž: „To je doslova návod, jak je to skládaný za sebe.“ „Říká ti to, jak máš dělat rewrite rules, když na to narazíš.“ „V šifrovaném textu, kde nedává smysl nic, najednou máš nějaké ukázky, jak nahrazovat stringy.“
+
+Ve třetím prstenci stojí nahoře hned za sebou dvě položky se stejným středem slova:
+
+| značky | slovo | začátek | střed | konec |
+|---|---|---|---|---|
+| `o` `d` | `okeeod` | `o` | `kee` | `od` |
+| `l` `o` | `lkeeol` | `l` | `kee` | `ol` |
+
+- **Slovo začíná první značkou a končí oběma značkami, `o` napřed.** Čteno jako ukázka kroku 2 teorie: vezmi střed `kee`; s nastavením `o d` z něj napiš `okeeod`, s nastavením `l o` napiš `lkeeol`.
+- **Střed je běžný, obleky vzácné.** `kee` je asi ve dvou tisících slov rukopisu a obvykle má před sebou `qo` nebo `o` a za sebou `y` nebo `dy`. `okeeod` stojí v celém rukopisu jednou, tady; `lkeeol` třikrát; konec `-od` má po `kee` deset slov.
+- **Na skenu jsou obě dvojice jasné** a `o d` i `s y` jsou v prvním i třetím prstenci tytéž znaky; `l g` a `l o` se liší druhým znakem (`g` vypadá jako `d` s dlouhým ocáskem dolů).
+
+![Dvojice značek prvního a třetího prstence f57v se slovem za nimi, výřezy ze skenu](images/znacky/f57v_dvojice_tvary.jpg)
+
+Co k tomu říkají čísla. Druhé a třetí jsou **rychlé počty z rozhovoru, mimo skripty projektu, bez výpisu**; než se o ně cokoli opře, patří přepočítat skriptem.
+
+| půlka čtení | jak dopadla |
+|---|---|
+| značka říká, jak slovo **začíná** | drží na 13 položkách: slovo za značkou začíná tak, jak v textu začínají slova po slově končícím tou značkou ([zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova), I38) |
+| značka říká, jak slovo **končí** | jen u těchhle dvou slov. U ostatních položek ne (slovo začíná první nebo končí poslední značkou u 2 z 20, tolik co náhodou; I31) |
+| okraje slova se obecně volí spolu | slabě ano: první a poslední znak při stejném středu slova 0,039 až 0,093 bitu proti 0,025 až 0,057 po přeházení okrajů mezi slovy se stejným středem (ruce 1, 2, 3; text na samostatná slova; 8 až 13 odchylek; v textu, jak je psán, 3,5 až 5,5). Rámy z kola v tom nejsou: `o…d` je v textu přesně tak často, jak dá nezávislost, `l…l` o něco míň |
+| „v tomhle kvadrantu přidej koncovku“ | jako celek od náhody nerozeznatelné (62 slov na čtyři čtvrtiny; náhodné rozdání dá stejně silný vzor ve 22 až 32 % případů). Jedna čtvrtina vyčnívá: z devíti slov kola na `-s` jich šest stojí v první čtvrtině (`soeos`, `vs`, `okees`, `soefchees`, `sos`, `shes`) a čtyři slova té čtvrtiny na `s` i začínají. Vybráno až po prohlédnutí. Mění to starší čtení „slovo za značkou začíná na `s`“: může to být věc čtvrtiny, ne značek |
+
+- **Slova za dvojicemi nejsou tabulka, kterou se kniha psala.** `okeeod`, `soefchees`, `rkedam` a `shkeal` stojí v rukopisu jen tady. Jsou to spíš příklady, jak se pravidlo dělá, než pravidla sama.
+- **Co by to posunulo:** najít v textu pravidlo pro konec slova stejným způsobem, jakým I38 našlo pravidlo pro začátek, a projít značky prvního a třetího prstence na skenu znak po znaku (přepis u čtvrtého prstence tvary slévá i dělí jinak, než jak vypadají).
+
 #### Co znamená střídání značek a slova: tři čtení
 
 Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: jistě to nevíme. Co je vidět, je v oddílu [Skupiny značek mezi slovy](#skupiny-znacek-mezi-slovy): jedenáct položek „skupina značek, pak jedno až šest slov“, dvojice `o d` a `s y` na stejném paprsku ve dvou prstencích, a slova za skupinou častěji na `s`.
@@ -1192,6 +1221,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **6. 10. 2026, večer. `okeeod` a `lkeeol` jako ukázka přepisovacího pravidla.** Čtení RemoteFox: dvojice před slovem říká, jak se slovo skládá. Dvě sousední položky třetího prstence mají stejný střed `kee` a okraje ze svých značek. Polovina o začátku slova drží (I38), polovina o konci jen u těch dvou slov. Viz [oddíl](#dvojice-a-slovo-jako-ukazka-prepisovaciho-pravidla-okeeod-a-lkeeol).
 - **6. 10. 2026, večer. Prstence se střídají: text, znaky, text, znaky.** Pozorování RemoteFox. Čtvrtý prstenec nese tutéž zásobu znaků jako řada sedmnácti, přeházenou a s opakováním; na výřezech ze skenu je `l` tentýž znak čtyřikrát a přepis slévá i dělí tvary jinak, než jak vypadají. Viz [oddíl](#prstence-se-stridaji-text-znaky-text-znaky).
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
