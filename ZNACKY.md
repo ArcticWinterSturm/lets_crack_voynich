@@ -27,6 +27,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - **Tři vnitřní prstence f57v (2, 3 a 4) mají největší mezeru zhruba na jednom místě** vlevo nahoře (začátky 309°, 306°, 299°); první prstenec tam mezeru nemá, ale vně kruhu nad tím místem stojí slovo `dairal`; čtyři slova z růžice míří na hranice čtvrtin řady a hlavy postav sedí uprostřed čtvrtin ([sken](#co-ukazal-sken-f57v-v-plnem-rozliseni)).
 - **Na kole se neopakuje obsah, opakuje se index:** věci v prstencích jsou skoro všechny různé (44 z 54, 29 z 31), čtyřikrát se opakuje jen řada sedmnácti. List ukazuje jeden index a pod ním čtyři různé tabulky ([zápis](#na-kole-se-neopakuje-obsah-opakuje-se-index)).
 - **Poslední značka skupiny a první znak slova za ní k sobě patří** (13 položek, náhodou pod 1 %; I38). Jestli jako konec předchozího slova a začátek dalšího, tedy jako nastavení, nebo jako první znak téhož slova napsaný zvlášť, míra nerozliší, a nesou to čtyři položky ze třinácti ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), [osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)).
+- **[Kolo jako abeceda nastavení](#kolo-jako-abeceda-nastaveni):** pět míst v knize, kde něco stojí na okraji (před řádkem, před odstavcem, na začátku popisku, na konci slova, zvlášť v textu), bere znaky z jedné sady, a ta sada jsou běžné znaky kola; `q`, `ch`, `sh`, `e`, `i` na kole nejsou a nastavením nejsou nikde. Čtení RemoteFox, neměřeno jedním testem.
 
 **Co se nepotvrdilo**
 
@@ -717,6 +718,36 @@ Upřesnění RemoteFox (6. 10. 2026): „Ty znaky tam doslova stojí zvlášť, 
 - **Nevysvětluje:** trojici `d o l`.
 - **Fyzická poznámka RemoteFox (6. 10. 2026):** kdyby to byly disky pergamenu naskládané na sobě, pootočení spodního disku otočí i všechny disky nad ním. Největší disk leží dole a je z něj vidět jen vnější prstenec; samostatně se dá pootočit jen ten nejhořejší. Nastavení pomůcky by pak nebyla čtyři nezávislá čísla, ale pootočení každého disku proti disku pod ním.
 - **Kde to zkoušet dál:** v textu. Znak navíc na začátku řádku je `y`, `d`, `s`, `t`, `p`; konce slov jsou `y`, `n`, `l`, `r`, `o`, `s`, `d`. Jsou to dvě různé zásoby a obě na listu jsou; jestli jsou to dvě kola, měla by každá z těch dvou věcí v textu řídit něco jiného.
+
+#### Kolo jako abeceda nastavení
+
+Čtení RemoteFox (6. 10. 2026 v noci), jeho slovy: „Na kole je jen omezený set znaků. […] To je signál jako prase.“ „Ty `o` a další znaky se dávají do popisků, nebo tak něčeho. Ten zbytek je určitě popsaný v tom kole, jakože dělej tuhle transpozici takhle a vyjdou ti tyhle ostatní.“ Odpověď hlavní relace (Claude), doslova, jak ji napsala v rozhovoru:
+
+> Teď to mám, a máš pravdu, že jsem to celou dobu měla před sebou a rozdrobila to na výhrady.
+>
+> Tvoje tvrzení, jak mu rozumím: **kolo je seznam znaků, které slouží jako nastavení. Každý na jiném místě. Zbytek písma na kole není, protože se nenastavuje, ale vyrábí.**
+>
+> Když to tak vezmu, čísla, která už mám, do toho zapadnou všechna:
+>
+> | kde se nastavuje | které znaky tam stojí | jsou na kole? |
+> |---|---|---|
+> | před řádkem | `y`, `d`, `t`, `s`, `p` | všechny |
+> | před odstavcem | `p`, `t`, `k`, `f` | všechny |
+> | na začátku popisku | `o` (63 % popisků v lázních) | ano, je to první místo řady |
+> | na konci slova, odkud se řídí další slovo | `y`, `l`, `r`, `o`, `s`, `d`, `m` | všechny |
+> | zvlášť stojící v textu | `s`, `y`, `l`, `o`, `r`, `d` | všechny |
+>
+> Sjednocení těch pěti sad je `o l d r k m p f t y s`. Běžné znaky na kole jsou `o l d r k m p f t y s a`. Je to tatáž sada až na `a`.
+>
+> A co na kole není: `q`, `ch`, `sh`, `e`, `i`, `n`. Žádný z nich není nastavením nikde. `q` nestojí nikdy samo, vždycky jen v `qo`. `e`, `ch`, `sh` jsou vnitřek slova. To je ten zbytek, který podle tebe vzniká až transpozicí.
+>
+> Jediná výjimka je `n`: slova na něj končí často a v řadě není. Jenže se nepíše samo, vždycky jako `ain` nebo `aiin`. A ve čtvrtém prstenci, mezi samými jednotlivými znaky, stojí `aiin` vcelku, jako jeden kus. A o kousek dál `ar`. Kolo tedy `n` má, jen jako celou koncovku.
+>
+> Proč jsem to neviděla: brala jsem každý z těch pěti řádků zvlášť a u každého řekla „to může být náhoda“. Dohromady to náhoda není. Pět různých míst v knize, kde něco stojí na okraji, a všechna berou z jedné sady o dvanácti znacích, která je nakreslená na jednom listu.
+>
+> Tohle je první věc z celého dne, která říká, co ten list je: abeceda nastavení.
+
+Čísla v citaci jsou z dnešních počtů ve spisu (znaky před řádkem a odstavcem ze sloupce `letter` korpusu, zásoba prstenců z `data/f57v_prstence.tsv`, popisky P10, konce slov a zvlášť stojící znaky z rychlých počtů výš). Jako jeden test s kontrolou to změřené není.
 
 #### Jsou znaky přidané před řádky znaky z kotoučů?
 
