@@ -4,6 +4,8 @@
 
 > !! **[Kolo k otáčení](tools/f57v_kolo/index.html):** stránka, kde jde každým prstencem f57v točit myší, přepnout sken na čitelný přepis a číst, co stojí na jednom paprsku. Pod kolem je pomůcka z pokusů: napíšeš větu a vidíš po slabikách, co z ní pomůcka udělá a v jakém nastavení (`scripts/f57v_turntable.py`).
 
+> !! **Teorie krátce, s tím, co ji podporuje a co ne: [RemoteFoxova teorie](remotefox_teorie.md).**
+
 > !! **Hypotéza, ke které tenhle spis patří, je v oddílu [RemoteFoxova teorie kola](#remotefoxova-teorie-kola), za popisem listů a měřeními.** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu úprava napsaného slova (nahrazený kus, přidaná koncovka; střed f57v). Znak na začátku řádku a popisku je v ní nastavení šifrování, a popisky, kde totéž slovo stojí u různých věcí, jsou její hlavní opora. Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
 
 Pracovní spis k jedné věci: ke kolu nakreslenému na f57v a ke sloupcům jednotlivých znaků na f49v a f66r. Jsou to místa, kde si písař nejspíš zapsal řadu značek v pevném pořadí, a je to jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Tady je všechno, co o těch listech víme: co na nich je, co je změřeno, co se nepotvrdilo, co zbývá, zápisy všech pokusů a deník. Podrobné rozbory zůstávají ve svých dokumentech a odtud se na ně odkazuje.

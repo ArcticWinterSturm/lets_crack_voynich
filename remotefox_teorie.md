@@ -1,0 +1,70 @@
+# RemoteFoxova teorie
+
+> !! **Text je šifra psaná jednoduchou pomůckou z otočných kol. Co slovo znamená, záleží na tom, jak jsou kola zrovna nastavená, a nastavení se bere z toho, co je už na stránce napsané.** Kolo na f57v je popis té pomůcky.
+
+Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou ve spisu [Kolo a značky](ZNACKY.md). Kolo si jde osahat: [prstenci f57v se dá točit](tools/f57v_kolo/index.html).
+
+## Co si myslím
+
+**Postup psaní:**
+
+1. Na začátku řádku si vymysli znak, jiný než na začátku řádku nad ním, a zapiš ho.
+2. Nastav jím kola. K tomu je ještě jedno kolo na arch nebo stránku, nebo je to čtvrtina těch kol.
+3. Z kol vyjde kořen slova.
+4. Začátek slova se vezme podle slova před ním.
+5. Pravidlo, jehož ukázka je ve třetím prstenci kola, vyrobí ke kořenu koncovku.
+6. Zapiš, pootoč kolem o kousek, pokračuj. Na konci řádku reset.
+
+**Proč tomu věřím:**
+
+- **Popisky.** Stejný popisek stojí u úplně různých věcí. Něco se tedy nastavuje po stránkách a stejný zápis pak znamená jinde něco jiného. Popisek je normální slovo se znakem nastavení na začátku.
+- **Bylo to primitivní.** Žádná matematika, žádné velké tabulky. Pět různých písařů u svíčky zvládlo tak pět kroků.
+- **Pokazili to.** Co je v textu moc časté, je stopa po tom, jak s pomůckou zacházeli: točili málo a vraceli na výchozí polohu. Během řádku ne víc než o čtvrt kruhu, jinak by to nešlo číst zpět.
+- **Šifra není rozvláčná.** Slabika nebo slovo na slovo, jinak by jednoslovné popisky nic neříkaly.
+- **Statistiky to neuvidí.** Řádků se stejným znakem je na stránce málo a druhé kolo to po stránkách zamíchá.
+
+**Jak čtu list s kolem:**
+
+- Je to návod, možná jen popis principu. Nikdo nekreslí kružítkem něco zbytečného.
+- Druhý a čtvrtý prstenec jsou znaky, tedy to, čím se točí. První a třetí jsou text: pokyny nebo ukázky.
+- Na kole je jen omezená sada znaků, a jsou to znaky nastavení. Zbytek písma vzniká až transpozicí.
+- Dvojice před slovem jsou dvě samostatné věci (`o d`, ne `od`). `o d okeeod` a `l o lkeeol` ukazují, jak se slovo skládá.
+- Střed je obrázek slova „transpozice“: úprava slova samého, ne přehazování slov.
+
+## Co to podporuje
+
+| co | číslo | kde |
+|---|---|---|
+| pomůcka se stavem schová pořadí řeči a jde přitom číst | návaznost slov klesne desetkrát až dvacetkrát, se slovem jako jednotkou na úroveň rukopisu; čtení zpět 99 % | I39 |
+| „statistiky to neuvidí“ | tabulku měněnou archem i znakem naráz náš test přes celou ruku nevidí vůbec | I42 |
+| na kole jsou znaky z okrajů | 21 druhů znaků z 23 zařazeno shodně, náhodou jednou z deseti tisíc | I44 |
+| kolo a sloupce na f49v a f66r patří k sobě | stejná sada znaků, jiné osamělé znaky v rukopisu ji nemají; kolo a f66r jsou jeden arch | I44 |
+| stejný popisek u různých věcí | 75 slov ze 121 | I28 |
+| konec slova řídí začátek dalšího, jen uvnitř řádku | `qo-` po slově na `-y` v 52 %, jinak v 17 % | D6 |
+| znak na začátku řádku je volený | znak navíc u 24 % řádků; stejný pod sebou 267krát místo 492 | A21, E20 |
+| točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
+| čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
+
+## Co to nepodporuje
+
+| co | číslo | kde |
+|---|---|---|
+| poslední znak slova sám tabulkou neotáčí | u rukou 2 a 3 nic (8,7 proti 66, které by dala tabulka) | I36 |
+| znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
+| znak navíc se znaku nad sebou nevyhýbá a nejde v pořadí řady | stejný pod sebou ve 29 %, tolik co náhodou | A23 |
+| šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
+| pomůcka nepíše text jako rukopis | 10 až 25 měr z 36, kus rukopisu má 34 až 36 | I39, I40 |
+| doslovné kolo text nepřečte | pokryje desetinu slov a polovinu až dvě třetiny znaků | I32 |
+| pravidlo pro koncovku | sedí jen ta dvě slova; jinde na kole ani v textu ne | I31 |
+| značka před slovem jako nastavení | stejně dobře vychází „první znak slova psaný zvlášť“ | I38 |
+| znaky kola jako nastavení | „plná písmena proti tahům“ vysvětlí tutéž sadu o znak líp | I44 |
+| popisky jako důkaz | stejně by to vypadalo, kdyby popisek nenesl nic; totéž slovo stojí u dvou věcí i na jedné stránce | I28, I29 |
+| otočit to a přečíst | první lamač nerozlouskl ani vlastní pomůcku | I41 |
+
+## Co se nedá rozhodnout
+
+- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42).
+- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne.
+- **Nastavení, nebo jen písmena?** Liší se ve dvou znacích, `q` a `a`; z listu samého to nejde (I44).
+
+Co by to posunulo, je ve spisu: [Co by rozhodlo](ZNACKY.md#co-by-rozhodlo).
