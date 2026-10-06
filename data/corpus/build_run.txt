@@ -32,3 +32,79 @@ pieces, standing: neighbours of the pattern glued and cut again (known answer)
   2           9393                            4.7%               93.7%       1.6%             74.0%       9.3%       12.0%
   3           4598                            0.2%               88.4%      11.4%             64.5%      23.7%       11.6%
   words outside the pattern in the text of paragraphs: 8700 of 34390 (25.3%); the layer pieces cuts all of them, the layer standing 3713
+
+bucket: a piece is a word without a core met in front of a word of the pattern 20 times and more and written together with it in more than 50% of them; learned on the text of paragraphs (34390 words)
+  the words without a core met 20 times and more: 29, of them pieces 12 (together / apart / share together; beginning, core, ending as word_parts reads the word)
+    d           60     1   98%   - d -       piece
+    o          230    13   95%   - o -       piece
+    l         1079   135   89%   - - l       piece
+    qo         110    16   87%   q o -       piece
+    r          271   111   71%   - - r       piece
+    s           32    14   70%   - s -       piece
+    ol         909   428   68%   o - l       piece
+    sol         30    17   64%   s - ol      piece
+    sal         27    22   55%   s - al      piece
+    al         161   133   55%   - - al      piece
+    y           44    40   52%   - - y       piece
+    sor         14    13   52%   s - or      piece
+    dal        117   121   49%   d - al      stays a word
+    qol         94   108   47%   qo - l      stays a word
+    qor          9    14   39%   qo - r      stays a word
+    dol         39    70   36%   d - ol      stays a word
+    dy          48    89   35%   d - y       stays a word
+    or         147   306   32%   o - r       stays a word
+    ar          90   221   29%   - - ar      stays a word
+    sar         17    43   28%   s - ar      stays a word
+    dar         42   171   20%   d - ar      stays a word
+    dor         10    48   17%   d - or      stays a word
+    dam          2    18   10%   d - am      stays a word
+    ody          2    21    9%   o - dy      stays a word
+    sain         3   127    2%   s - ain     stays a word
+    dain        14   648    2%   d - ain     stays a word
+    ain          8   428    2%   - - ain     stays a word
+    qoain        0    22    0%   qo - ain    stays a word
+    oain         0    35    0%   o - ain     stays a word
+  the pieces of docs/FAKTA.md A17, text of paragraphs / hands 2 and 3: l 89% / 90%, r 71% / 79%, ol 68% / 70%, al 55% / 55%, or 32% / 34%, ar 29% / 30%, dy 35% / 38%, dain 2% / 2%
+
+  what the choices do: pieces, units of the text of paragraphs, units of two pieces and more, the longest unit in glyphs (cut into standing words: 38717 units, as written 34390)
+    more than 40%                                                  14 pieces  34142 units   522  16   al d dal l o ol qo qol r s sal sol sor y
+    more than 50%                                                  12 pieces  34730 units   430  12   al d l o ol qo r s sal sol sor y
+    more than 60%                                                   8 pieces  35720 units   262  12   d l o ol qo r s sol
+    learned on hands 2 and 3 only                                  10 pieces  35238 units   364  12   al d dal l o ol qo r sal sol
+    without the condition of no core (every word of the pattern)   63 pieces  32526 units  1066  18   
+
+  what the layer does to the text of paragraphs: 34730 units; 3999 pieces glued into 3496 units
+    units glued inside one written word (the cut into standing words taken back): 1302
+    units glued across a space: 2194; pieces glued to the unit before them (end of the line, a drawing): 536
+    pieces of writing of nothing but pieces, left as one unit that is no bucket: 12
+    units outside the pattern: 7818 (22.5%); cut into standing words 14.0%, as written 25.3%
+
+  empty hits: a word in front of the next written word, the two glued; how often the manuscript writes the same two as one word, and how often the space between them is uncertain in the transliteration
+    pieces                                             12 types, in front of a word  1794; written as one word somewhere 63.7%, never   652; never and the word behind stands 10 times and more   394; uncertain space 41.4%
+    words without a core that stay (control)           17 types, in front of a word  3286; written as one word somewhere 23.3%, never  2521; never and the word behind stands 10 times and more  1849; uncertain space  9.8%
+    words with a core, mostly together (not taken)     51 types, in front of a word   832; written as one word somewhere 40.3%, never   497; never and the word behind stands 10 times and more   314; uncertain space 29.4%
+    the other words (control)                         109 types, in front of a word 13043; written as one word somewhere  8.1%, never 11983; never and the word behind stands 10 times and more  9377; uncertain space  4.7%
+      ol     in front of a word   560; written as one word somewhere 63.9%, never   202; uncertain space 29.6%
+      l      in front of a word   162; written as one word somewhere 79.6%, never    33; uncertain space 61.1%
+      r      in front of a word   129; written as one word somewhere 64.3%, never    46; uncertain space 34.9%
+      al     in front of a word   184; written as one word somewhere 39.7%, never   111; uncertain space 19.0%
+      o      in front of a word   147; written as one word somewhere 81.6%, never    27; uncertain space 72.1%
+      qo     in front of a word    51; written as one word somewhere 54.9%, never    23; uncertain space 47.1%
+      y      in front of a word   217; written as one word somewhere 58.1%, never    91; uncertain space 60.8%
+      d      in front of a word    30; written as one word somewhere 80.0%, never     6; uncertain space 70.0%
+      sal    in front of a word    30; written as one word somewhere 23.3%, never    23; uncertain space 10.0%
+      sol    in front of a word    25; written as one word somewhere 20.0%, never    20; uncertain space 20.0%
+      s      in front of a word   241; written as one word somewhere 77.2%, never    55; uncertain space 43.6%
+      sor    in front of a word    18; written as one word somewhere 16.7%, never    15; uncertain space 11.1%
+    all spaces inside pieces of writing: uncertain 8.1%
+
+bucket: a text with known boundaries (hands 2 and 3, the words of the pattern glued with the shares of the manuscript; the layer learned on the glued text)
+  true words 16221, written words 14964, true units 15408, units of the layer 15385; true units given back whole 96.8%, units of the layer that are true units 97.0%
+  pieces: true 7 types (814 words), learned 3 types; true and learned 3 (681 words); learned and not true 0 (0 words): 
+    true and not learned: d o qo sol
+  boundaries of units written together (the cut must find them): found 638 of 817 (78.1%)
+  boundaries of units written with a space (must stay): kept 12190 of 12191 (100.0%)
+  pieces written apart from their word (must be glued): glued 290 of 373 (77.7%)
+  pieces written together with their word (must stay): kept 419 of 440 (95.2%)
+  cuts inside a true word: 53 (0.33% of the true words)
+  true pieces: 814; in the right unit 81.2%, left standing alone 9.7%, in another unit 9.1%

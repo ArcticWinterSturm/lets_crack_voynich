@@ -558,7 +558,7 @@ Výklad, ne měření. Pomůcka je slabá: krátký stav, málo poloh, arch otá
 
 K otázce RemoteFox, co říkají bity o omezené abecedě. Bity na slovo jsou nejistota, které slovo přijde, když nevíme nic dalšího; 8,9 bitu je stejná nejistota jako losovat ze 480 stejně častých slov, ačkoli různých slov jsou v textu tisíce. Rozdíl mezi těmi dvěma čísly je to, že pár tvarů je hodně častých. Stejně se dá přepočítat každá část slova: kolika stejně častým volbám odpovídá.
 
-Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. **Rychlý počet 6. 10. 2026 mimo skripty projektu, nezapsaný v tabulkách; přepočet skriptem je v `TODO.md`.**
+Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/word_bits.py`, `data/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
 
 | podoba textu | slovo | začátek | jádro | koncovka | tři nejčastější jádra |
 |---|---|---|---|---|---|
@@ -567,34 +567,42 @@ Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový 
 | opatrný řez | 7,50 | 1,92 (4 ze 7) | 3,41 (11 ze 716) | 2,16 (5 z 16) | prázdné 31 %, `k` 24 %, `ch` 14 % |
 | volný řez | 7,38 | 2,00 (4 ze 7) | 3,15 (9 ze 465) | 2,24 (5 z 16) | prázdné 30 %, `k` 25 %, `ch` 15 % |
 | **na samostatná slova** | **7,94** | 1,97 (4 ze 7) | **3,68 (13 z 581)** | 2,29 (5 z 16) | `k` 25 %, prázdné 23 %, `ch` 13 % |
+| **bucket korpus** | **8,57** | 2,06 (4 ze 7) | **4,26 (19 z 989)** | 2,25 (5 z 16) | `k` 26 %, prázdné 15 %, `ch` 13 % |
 
 Stejnou mírou na 20 000 jednotkách 40 srovnávacích textů (`data/syllable_units_run.txt`): slabika 7,38 až 8,69 bitu (medián 7,86), slovo 7,83 až 10,51 (medián 8,96).
 
-- **Psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co prostřední slabika.** „Slabika na slabiku, nejvýš slovo“ sedí na bity, aniž by se muselo cokoli slévat, pokud zprávu nese celá jednotka.
-- **Pomůcka se v normalizovaném textu chová jako 13 × 4 × 5 poloh.** Jádro se rozdělením smrskne nejvíc (z 25 na 13 stejně častých voleb), začátek a koncovka se skoro nehnou. Řádově to sedí k počtům na kole (sedmnáct značek, pod nimi 6 až 13 různých věcí), ale počet stejně častých voleb a počet různých věcí na obrázku nejsou tatáž veličina.
-- **Kolik slévání která podoba potřebuje.** Když zprávu nese celá jednotka, žádné. Kdyby ji neslo jen jádro (3,7 bitu) a vstupem byla slabika (7,9), padalo by na jedno jádro asi osmnáct různých slabik.
+- **Psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co prostřední slabika, jednotka bucket korpusu leží mezi nimi, blíž slovu (8,57).** „Slabika na slabiku, nejvýš slovo“ sedí na bity, aniž by se muselo cokoli slévat, pokud zprávu nese celá jednotka.
+- **Pomůcka se chová jako 19 × 4 × 5 poloh, ne 13 × 4 × 5.** Jádro se řezem smrskne z 25 na 13 stejně častých voleb, ale šest desetin toho poklesu dělaly kusy bez jádra, které řez odřízl od jejich slov: v [bucket korpusu](#bucket-korpus), kde se kusy vrátí, má jádro 19 voleb (ruce 1 / 2 / 3: 22 / 14 / 25). Začátek a koncovka se mezi podobami skoro nehnou. Řádově to sedí k počtům na kole (sedmnáct značek, pod nimi 6 až 13 různých věcí), ale počet stejně častých voleb a počet různých věcí na obrázku nejsou tatáž veličina.
+- **Kolik slévání která podoba potřebuje.** Když zprávu nese celá jednotka, žádné. Kdyby ji neslo jen jádro a vstupem byla slabika (7,9 bitu), padalo by na jedno jádro asi osmnáct různých slabik po řezu (jádro 3,7 bitu) a asi dvanáct v bucket korpusu (4,3 bitu).
 - **Kolik z toho je vidět jako stav.** Skoro nic: konec předchozího slova vysvětlí ze dvou bitů začátku asi čtvrt bitu (šev 0,13 až 0,25), arch z koncovky kolem 0,12 až 0,15. Zbytek je buď zpráva, nebo volba písaře. Věta „začátek je celý stav; na vstup zbývá pět až šest bitů“, která stála v listu vlastností šifry, byla silnější než měření.
 - **Meze.** Míra se z dvaceti tisíc slov počítá s chybou směrem dolů; platí srovnání mezi řádky, ne čísla sama. Starší rozklad 1,41 + 5,26 + 2,24 (A11) je z prvních dnů a dělil slovo jinak; dnešním dělením nevyjde, i když součet sedí. A čísla visí na podobě textu: řezy vyrábějí hlavně jednotky bez jádra (16 % jak je psán, 23 až 31 % po řezech). Proto návrh níž.
 
-### Bucket korpus (návrh)
+### Bucket korpus
 
 > „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní. Nazvat to bucket korpusem.“ (RemoteFox, 6. 10. 2026)
 
 Hypotéza říká, že pomůcka vydá jeden bucket na jednotku vstupu, takže se má měřit na textu, kde je jednotkou právě jeden bucket. Žádná z pěti podob taková není: psaný text má slitá slova o dvou bucketech, řezy naopak vyrábějí kusy, které bucket nejsou.
 
 - **Jedno pravidlo, dva směry.** Slovo ze dvou bucketů se rozdělí (`chedyqokal` → `chedy` + `qokal`); kus, který bucket není, se přilepí k sousedovi. Ke kterému, říká rukopis sám: `l` píše dohromady s dalším slovem v 90 % případů, `r` v 78 %, `ol` v 71 % (A17), tedy dopředu.
-- **Jen hutný text.** Řádky přerušené kresbou a popisky ven; korpus už příznak přerušeného řádku a vzorky souvislého textu má. Cena: vypadne většina herbáře, tedy skoro celá ruka 1 a podoba A; zůstanou hlavně recepty a lázně.
+- **Jen hutný text.** Řádky přerušené kresbou a popisky ven; korpus už příznak přerušeného řádku a vzorky souvislého textu má. Odhad, že tím vypadne skoro celá ruka 1, nevyšel: v hutném vzorku zůstane ruce 1 7 024 slov z 10 481, ruce 2 9 574 z 10 806 a ruce 3 11 520 z 11 703.
 - **Kdy je jednotka bez jádra bucket.** `daiin` je zjevně slovo a jádro nemá; `ol` stojí samo ve čtvrtině případů, `or` a `ar` v polovině. Návrh: co se píše většinou slitě, je kus; co většinou samo, je slovo. Je to volba a výsledek na ní bude záviset.
 - **Kruh.** Bucket je náš model. Na takovém korpusu nejde testovat, jestli slovo bucket je; jde testovat všechno mezi buckety: stav, pořadí, bity na jednotku.
 - **Musí si místo zasloužit jako ostatní podoby:** kontrola na textu se známými hranicemi a zkouška, že v něm míry poznají rukopis od zamíchaných znaků ([Jak měříme](SYSTEM.md)). Rozdělení „do konce“ na té zkoušce vypadlo.
 
-Byla by to šestá podoba vedle stávajících, ne náhrada posledního rozdělení; rozdíl mezi nimi je sám výsledek (kolik z „jádro má jen 13 voleb“ dělá řez). Zatím nepostaveno; krok je v `TODO.md`, oddíl Teď.
+**Postaveno 6. 10. 2026 večer** ([dokument s kontrolami](docs/pozorovani/bucket_korpus.md), [stránka o korpusech](docs/system/korpusy.md), A49). Je to šestá podoba vedle stávajících, ne náhrada posledního rozdělení.
+
+- **Co vyšlo z dat jako kus:** dvanáct slov bez jádra, která rukopis píše s dalším slovem většinou dohromady: `d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`. Slovy zůstávají `dal`, `qol`, `dy`, `or`, `ar`, `dar`, `daiin`. Slovo s jádrem je bucket vždy; bez té podmínky vyšlo kusů 63 a lepily se celé řádky zvlášť psaných slov.
+- **Podoba se podobá psanému textu, ne řezům.** Text odstavců má 34 730 jednotek (psaný 34 390, po řezu na samostatná slova 38 717); rozdělení slitých slov a přilepení kusů se v počtu skoro vyruší.
+- **Hlavní výsledek:** z poklesu jádra po řezu (25 → 13 stejně častých voleb) zůstane v bucket korpusu 25 → 19. Šest desetin poklesu dělaly kusy bez jádra (ruka 2 59 %, ruka 3 55 %, ruka 1 37 %). Jednotek bez jádra je 14,8 %, míň než v psaném textu (16,3 %). Hutný text dává totéž (27 / 13 / 20 voleb).
+- **Kontroly:** na textu se známými hranicemi vrátí 96,8 % jednotek celých, ze slitých hranic najde 78,1 % a ze zvlášť psaných kusů přilepí 77,7 %. Zkouškou podoby prošla (12 měr z 36 pozná rukopis od textů beze slov; očištěný text 11, opatrný řez 14), takže je mezi podobami pro stroje.
+- **Kde je slabá:** z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis slitě nepíše nikdy, a čtyři kusy (`al`, `sal`, `sol`, `sor`) se v té kontrole chovají spíš jako slova. S prahem 60 % místo 50 % vyjde jádro na 17 voleb místo 19. Podíl slov psaných jednou v téhle podobě rukopis od slov losovaných podle dvou znaků neodliší, stejně jako v psaném textu. Kus lepený dozadu (`am`, `dy` za slovem) pravidlo nevidí.
+- **Co zbývá:** stroje proti téhle podobě změřené nejsou; recenze neproběhla (`TODO.md`).
 
 ### Co je v hypotéze ještě otevřené
 
 Seznam děr z rozhovoru 6. 10. 2026, od té, která rozhoduje nejvíc. RemoteFox: „Mám pocit, že jsme blízko dobré hypotézy, jen ji to chce dořešit a konkretizovat.“
 
-1. **Jednotka vstupu: slabika, nebo slovo.** Bity sedí na obojí podle podoby textu: psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co slabika ([tabulka](#kolik-nese-jedna-jednotka-podle-podoby-textu)). Rozhoduje to, jaký stroj se staví; pomůže [bucket korpus](#bucket-korpus-navrh).
+1. **Jednotka vstupu: slabika, nebo slovo.** Bity sedí na obojí podle podoby textu: psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co slabika ([tabulka](#kolik-nese-jedna-jednotka-podle-podoby-textu)). Rozhoduje to, jaký stroj se staví; pomůže [bucket korpus](#bucket-korpus).
 2. **Kam do slova stav sahá.** Vidět je na okrajích: začátek jde za koncem předchozího slova, koncovka za archem. Jestli pomůcka míchá význam, musí sahat i do jádra. Jedno číslo říká, že slabě sahá: konec předchozího slova ví o jádru dalšího slova 0,067 bitu v podobě A a 0,117 v podobě B, v B stejně jako o jeho začátku (0,116); po opatrném řezu 0,138 a 0,154 (D19). Jádro nese 3,7 až 4,6 bitu, takže je to pár procent: míchalo se málo.
 3. **Odkud je slévání.** Tři kandidáti, kteří se nevylučují: vstup se před zápisem ořízne (začátek slova nebo první slabika, takže různá slova se stejným začátkem vyjdou stejně); kolo má pod víc polohami totéž; a polohy, které se skoro nepoužívají. Nezodpovězená otázka na RemoteFox, který tajné abecedy rukou psal: když se zkracuje z hlavy a rychle, bere se začátek slova, nebo jeho kostra?
 4. **Kdo to četl.** Se sléváním text nejde přečíst bez kontextu. Buď to byla pomůcka pro toho, kdo obsah znal, nebo čtení nahrazovaly kresby.
@@ -677,7 +685,7 @@ Každý test musí umět dvě věci: dívat se na to, co následuje při daném 
 10. **Stroj se sléváním a stavem:** postavit pomůcku podle oddílu „Proč víc kol nestačí“ (jednotka slabika nebo slovo, málo poloh, víc vstupů na jedno políčko, stav z posledního znaku slova, návrat do klidu na začátku řádku, arch otáčí o jedno až dvě místa) a změřit ji jednou cestou jako ostatní stroje. Otázky: kolik slévání je potřeba, aby vazba sousedů spadla na úroveň rukopisu; zůstanou přitom četnosti tvarů nerovné; a kolik vstupu jde potom přečíst zpět.
 11. **Je šev pootočení kola?** Rozdělení začátků slova po každém konci předchozího slova: jsou to posuny jednoho rozdělení po kruhu, nebo nezávislé obliby? Hledá se pořadí začátků na kruhu a posun pro každý konec; nula jsou táž rozdělení s řádky zamíchanými, kontrola je zasazené kolo.
 
-Všech jedenáct bodů přes pět podob textu a po rukou; rozhoduje normalizovaný korpus (odstavec „Na čem měřit“ výš). Až bude [bucket korpus](#bucket-korpus-navrh), i přes něj.
+Všech jedenáct bodů přes šest podob textu a po rukou, tedy i přes [bucket korpus](#bucket-korpus); rozhoduje normalizovaný korpus (odstavec „Na čem měřit“ výš).
 
 ## Co dál
 
@@ -1088,7 +1096,8 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova.** Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova).
 - **6. 10. 2026, k večeru. Sken f57v v plném rozlišení a pět hypotéz hlavní relace.** Všechny čtyři prstence začínají na jednom paprsku, slova z růžice míří na hranice čtvrtin a hlavy sedí uprostřed nich. Oprava: na kole se neopakuje obsah, opakuje se index (čtyři tabulky pod jednou řadou). RemoteFox čte střed jako transpozici, ne jako návod k použití. Neměřeno. Viz [sken](#co-ukazal-sken-f57v-v-plnem-rozliseni) a [hypotézy](#hypotezy-z-prohlidky-skenu).
 
-- **6. 10. 2026, k večeru. Bity jednotky po podobách textu a návrh bucket korpusu.** Jednotka po posledním rozdělení nese 7,94 bitu, tolik co prostřední slabika; jádro se v ní chová jako 13 stejně častých voleb, začátek jako 4, koncovka jako 5 (rychlý počet, mimo skripty). Návrh RemoteFox: šestá podoba textu, kde je každá jednotka právě jeden bucket. Viz [bity](#kolik-nese-jedna-jednotka-podle-podoby-textu) a [bucket korpus](#bucket-korpus-navrh).
+- **6. 10. 2026, večer. Bucket korpus postaven.** Šestá podoba textu: slovo ze dvou bucketů rozdělené, dvanáct kusů bez jádra přilepených k dalšímu slovu. Prošla kontrolami i zkouškou podoby. Jádro v ní má 19 stejně častých voleb, ne 13: šest desetin poklesu po řezu dělaly kusy bez jádra. Viz [oddíl](#bucket-korpus) a [dokument](docs/pozorovani/bucket_korpus.md).
+- **6. 10. 2026, k večeru. Bity jednotky po podobách textu a návrh bucket korpusu.** Jednotka po posledním rozdělení nese 7,94 bitu, tolik co prostřední slabika; jádro se v ní chová jako 13 stejně častých voleb, začátek jako 4, koncovka jako 5 (rychlý počet, mimo skripty). Návrh RemoteFox: šestá podoba textu, kde je každá jednotka právě jeden bucket. Viz [bity](#kolik-nese-jedna-jednotka-podle-podoby-textu) a [bucket korpus](#bucket-korpus).
 - **6. 10. 2026, k večeru. Časté tvary jako stopa po chybě.** Úvaha RemoteFox obrácená: co je v textu moc časté, není důvod proti šifře, ale místo, kde ji pokazili. K hypotéze zapsáno osm pozorování, která už v projektu stála (procento použitých nastavení, počítadlo `e`, málo různých věcí pod značkami kola, značky ze začátku řady, drobné knoflíky archu), výklad „slévání a stav“, jeho věta, že šifra není neefektivní, a tabulka jiných vysvětlení. Oddíl hypotézy se přestěhoval za popis listů a měření. Viz [oddíl](#proc-vic-kol-nestaci-a-co-rikaji-caste-tvary).
 - **6. 10. 2026, odpoledne. Rešerše literatury a poloha listů v knize.** Listů si všímali od Tiltmana (1967) a D'Imperio (1978) jako „řad podobných klíči“, soustavně s nimi pracoval jen Brumbaugh, a test s kontrolou nikdo nezveřejnil. Z rešerše a z hlaviček přepisu: f57v a f66r jsou dvě vnitřní strany téhož archu, kolo na něm psala ruka 1 a zbytek ruka 5; sloupec na f66r má 34 = 2 × 17 znaků. Viz [poloha](#kde-ty-listy-lezi-v-knize) a [literatura](#co-o-nich-rika-literatura).
 - **6. 10. 2026, odpoledne. Teorie kola přestěhována sem a doplněna.** Na přání RemoteFox stojí hypotéza v čele spisu. Přibylo, co k ní dodal: znak na začátku a zdvojení, popisky jako hlavní opora, měřit hlavně na normalizovaném korpusu. Sloupec `p o r y e ɔ` na f49v prověřen řádek po řádku: značka stojí u každého řádku, i před slovem na `q`, a řádky té stránky začínají jako slova uvnitř řádku (na `y`, `d`, `s` 12 % proti mediánu 38 %). Viz [oddíl](#sloupec-p-o-r-y-e-na-f49v-je-to-zapsane-nastaveni).

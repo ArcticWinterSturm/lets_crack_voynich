@@ -2019,6 +2019,27 @@ Pravidlo sejme jen znak před běžným slovem. Řez používá kusy naučené n
 
 **Soubory:** `scripts/corpus.py`, `data/corpus/tokens.tsv`, `data/corpus/build_run.txt`, `data/corpus/table_run.txt`, `docs/pozorovani/normalizovany_korpus.md`, FAKTA A21, A22
 
+### Bucket korpus: kolik z úbytku jádra po řezu dělá řez?
+Návrh RemoteFox (6. 10.): podoba textu, kde je každá jednotka právě jeden bucket začátek, jádro, koncovka, a jen hutný text. Hypotéza teorie kola říká, že pomůcka vydá jeden bucket na jednotku vstupu, a žádná z pěti podob takovou jednotku nemá: psaný text má slitá slova o dvou bucketech, řezy vyrábějí kusy bez jádra. Vrstva `bucket`: převzatý řez na samostatná slova, a kus (slovo bez jádra, které rukopis píše s dalším slovem dohromady ve víc než 50 % z aspoň dvaceti rozpoznatelných míst) se přilepí k další jednotce téhož kusu psaní, na konci řádku a před kresbou dozadu. Hutný text je výběr řádků odstavců bez kresby, ne vrstva. Kontroly: text se známými hranicemi (slova vzorce slitá s podíly rukopisu), plané zásahy (píše rukopis slepenou dvojici někde jako jedno slovo?) a zkouška podoby proti čtyřem textům beze slov. Míra: entropie jednotky a její řetězový rozklad (začátek; jádro při známém začátku; koncovka při známém začátku a jádru), šest podob, B a ruce, prvních 20 000 jednotek. Předpověď před měřením: jádro 4,2 až 4,4 bitu, jednotek bez jádra 17 až 19 %.
+
+**Výsledek:** **šest desetin. Jádro má po řezu na samostatná slova 13 stejně častých voleb místo 25; v bucket korpusu 19. Podoba prošla kontrolami i zkouškou a podobá se psanému textu, ne řezům.**
+
+| podoba, B | jednotka | začátek | jádro | koncovka | bez jádra |
+|---|---|---|---|---|---|
+| jak je psán | 8,91 | 2,05 | 4,64 (25 voleb) | 2,22 | 16,3 % |
+| na samostatná slova | 7,94 | 1,97 | 3,68 (13) | 2,29 | 23,0 % |
+| bucket korpus | 8,57 | 2,06 | 4,26 (19) | 2,25 | 14,8 % |
+
+- **Kusů je dvanáct:** `d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`. Text odstavců má 34 730 jednotek (psaný 34 390, po řezu 38 717).
+- **Po rukou** zmizí z poklesu jádra 37 % (ruka 1), 59 % (ruka 2), 55 % (ruka 3); jádro bucket korpusu má 22 / 14 / 25 voleb. Hutný text dává totéž (B 27 / 13 / 20).
+- **Známé hranice:** 96,8 % pravých jednotek vrácených celých, slité hranice nalezeny ze 78,1 %, zvlášť psané kusy přilepeny v 77,7 %, řez uvnitř slova 0,33 %.
+- **Plané zásahy:** z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis jako jedno slovo nepíše nikdy; dvojici s kusem píše jinde dohromady v 64 %, s kontrolním slovem ve 23 %. `al`, `sal`, `sol`, `sor` se chovají jako slova (17 až 40 %).
+- **Zkouška podoby:** 12 měr z 36 pozná rukopis od všech čtyř textů beze slov (očištěný 11, opatrný řez 14), z jedenácti měr očištěného textu drží 9. Podíl slov psaných jednou rukopis od slov losovaných podle dvou znaků neodliší (62,7 proti 64,9 %).
+
+Meze. Práh 50 % (při 60 % má jádro 17 voleb), podmínka „kus nemá jádro“ (bez ní 63 kusů a slepené řádky zvlášť psaných slov) a směr lepení jsou volba. Řez je převzatý i s chybami (`keodaiin` → `keo` + `daiin`). Kus lepený dozadu pravidlo nevidí. Stavbu slova na téhle podobě testovat nejde, protože na ní podoba stojí; testovat jde to, co je mezi buckety. Předpověď jádra vyšla, předpověď jednotek bez jádra ne (14,8 %). Stroje proti podobě změřené nejsou; bez recenze.
+
+**Soubory:** `scripts/corpus.py` (vrstva `bucket`), `scripts/word_bits.py`, `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`, `docs/pozorovani/bucket_korpus.md`, FAKTA A49
+
 ### Sedí některý stroj na některou ze čtyř podob rukopisu? (systém měření)
 Všech 68 strojů a šifer (66 strojů a dvě podoby šifry Naibbe), návod pro písaře a čtyři kontroly prošly [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov, sloučení variant), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu. Bere se medián stroje přes jeho texty.
 

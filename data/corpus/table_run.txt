@@ -8,6 +8,7 @@ the whole manuscript
   and cut carefully            45290      4648   67%     6.9%     8.9%        3638   67%     5.4%
   and cut loosely              47349      3603   55%     4.2%     1.9%        2604   55%     3.0%
   and cut into standing words   43450      4195   61%     5.9%    14.1%        3094   62%     4.4%
+  and cut into buckets         38828      6079   66%    10.3%    22.9%        4735   65%     8.0%
   and cut to the end           49190      2720   43%     2.4%     0.0%        1750   37%     1.3%
   cut carefully only           46235      5464   69%     8.1%    10.9%        4360   69%     6.5%
   cut loosely only             48323      4386   60%     5.5%     3.7%        3309   62%     4.2%
@@ -21,6 +22,7 @@ text of paragraphs
   and cut carefully            40656      4048   65%     6.4%     8.2%        3109   64%     4.9%
   and cut loosely              42401      3210   54%     4.1%     1.6%        2277   53%     2.9%
   and cut into standing words   38717      3732   59%     5.7%    14.0%        2701   60%     4.2%
+  and cut into buckets         34730      5385   64%    10.0%    22.5%        4140   64%     7.7%
   and cut to the end           43806      2523   43%     2.5%     0.0%        1624   38%     1.4%
   cut carefully only           41383      4733   67%     7.6%    10.0%        3703   67%     6.0%
   cut loosely only             43164      3853   58%     5.2%     3.2%        2846   59%     3.9%
@@ -34,6 +36,7 @@ language B, first 20000 paragraph words
   and cut carefully            20000      2233   63%     7.0%     7.7%        1708   63%     5.4%
   and cut loosely              20000      1827   55%     5.0%     1.6%        1317   53%     3.5%
   and cut into standing words   20000      2207   58%     6.4%    15.4%        1574   57%     4.5%
+  and cut into buckets         20000      3378   63%    10.7%    24.6%        2582   63%     8.2%
   and cut to the end           20000      1480   47%     3.4%     0.0%         989   41%     2.0%
   cut carefully only           20000      2502   64%     8.0%     9.1%        1935   64%     6.2%
   cut loosely only             20000      2061   57%     5.9%     2.6%        1512   56%     4.2%

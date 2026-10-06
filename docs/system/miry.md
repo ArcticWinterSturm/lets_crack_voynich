@@ -78,6 +78,7 @@ Od 5. 10. 2026 musí každá míra v každé podobě textu projít kontrolou: po
 | opatrně rozdělený | 14 | 29 | 17 |
 | volně rozdělený | 16 | 32 | 17 |
 | na samostatná slova | 14 | 27 | 15 |
+| bucket korpus | 12 | 28 | 17 |
 | do konce (jen studie) | 10 | 22 | 13 |
 
 - **Ve všech podobách platí:** šev (všechny tři míry švu uvnitř řádku), `qok` po `-y`, `ok` po `-n`, obliba koncovek a arch → zadní kus. To jsou vlastnosti textu, které neudělá ani tvar slova, ani mezery.

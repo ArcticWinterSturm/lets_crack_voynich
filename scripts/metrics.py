@@ -4,7 +4,9 @@ One set of measures on every form of the corpus, stored as tables that machines 
     corpora (scripts/corpus.py)  ->  one set of measures  ->  a table for each corpus  <-  machines
 
 The corpora are stacks of layers of the normalized corpus: the text as written, cleaned (noise and the letters in
-front of lines and paragraphs taken off), cut carefully, cut loosely, cut into standing words; the free variants
+front of lines and paragraphs taken off), cut carefully, cut loosely, cut into standing words, cut into buckets
+(every unit one beginning + core + ending: the standing words with the pieces without a core glued to their
+neighbours; in STACKS since 6 Oct 2026, when scripts/extreme_corpora.py earn let it stay); the free variants
 are merged in all of them, as the old readers do. The text cut to the end (STUDIED) gets a table and no
 machines: its measures of the vocabulary come out the same for the manuscript and for its glyphs in any order
 (scripts/extreme_corpora.py earn, docs/pozorovani/krajni_korpusy.md), so nothing is tested against it. The measures are the 21 facts of the sieve (scripts/facts.py) and the numbers of
@@ -17,7 +19,9 @@ the pieces of the manuscript, the cut to the end by the pattern and by the words
 
 Samples: A, B, their halves, hands, alternate pages; and three that keep the layout of the page apart (FAKTA
 A35): "B continuous" (lines not broken by a drawing on the pages of recipes, of text only and of the baths),
-"A unbroken" and "A broken" (lines of A without and with a drawing in them). A table carries a second range,
+"A unbroken" and "A broken" (lines of A without and with a drawing in them); and the dense text, the lines of
+paragraphs that no drawing breaks on any page: "dense B" and "dense hand 1" to "dense hand 3" (dense A is
+"A unbroken"). A table carries a second range,
 from B continuous and its halves; the range of B is made as before. A measure that a cut makes trivial has no
 range in that corpus (NO_RANGE, with the reason).
 
@@ -146,16 +150,22 @@ STACKS = {
     "careful": ("noise", "letters", "careful"),
     "loose": ("noise", "letters", "loose"),
     "standing": ("noise", "letters", "standing"),
+    "bucket": ("noise", "letters", "bucket"),
 }
 STUDIED = {"pieces": ("noise", "letters", "pieces")}
 LAYERS = {**STACKS, **STUDIED}
 CONTINUOUS = "B continuous"
+DENSE = "dense"
 SELECTED = {
     CONTINUOUS: {"language": "B", "broken": False, "pictures": "STB"},
     "A unbroken": {"language": "A", "broken": False},
     "A broken": {"language": "A", "broken": True},
+    f"{DENSE} B": {"language": "B", "broken": False},
+    f"{DENSE} hand 1": {"hands": "1", "broken": False},
+    f"{DENSE} hand 2": {"hands": "2", "broken": False},
+    f"{DENSE} hand 3": {"hands": "3", "broken": False},
 }
-SAMPLES = ("A", "A1", "A2", "B", "B1", "B2", "B11", "B12", "B21", "B22", "even", "odd", "q0", "q1", "q2", "q3", "hand 1", "hand 2", "hand 3", CONTINUOUS, f"{CONTINUOUS} 1", f"{CONTINUOUS} 2", "A unbroken", "A broken")
+SAMPLES = ("A", "A1", "A2", "B", "B1", "B2", "B11", "B12", "B21", "B22", "even", "odd", "q0", "q1", "q2", "q3", "hand 1", "hand 2", "hand 3", CONTINUOUS, f"{CONTINUOUS} 1", f"{CONTINUOUS} 2", "A unbroken", "A broken", f"{DENSE} B", f"{DENSE} hand 1", f"{DENSE} hand 2", f"{DENSE} hand 3")
 STRIDES = {"even": (2, 0), "odd": (2, 1), "q0": (4, 0), "q1": (4, 1), "q2": (4, 2), "q3": (4, 3)}
 RANGED = {"B": ("B", "B1", "B2"), "A": ("A", "A1", "A2"), CONTINUOUS: (CONTINUOUS, f"{CONTINUOUS} 1", f"{CONTINUOUS} 2")}
 LAYOUT = {
@@ -195,7 +205,7 @@ def main() -> None:
     mode = sys.argv[1] if len(sys.argv) > 1 else "tables"
     STORE.mkdir(exist_ok=True)
     if mode == "tables":
-        tables()
+        tables(sys.argv[2:])
     elif mode == "machines":
         machines(sys.argv[2:])
     elif mode == "verify":
@@ -212,10 +222,11 @@ def main() -> None:
         raise ValueError(f"unknown mode {mode}")
 
 
-def tables() -> None:
+def tables(arguments: list[str]) -> None:
+    workers = next((int(argument.split("=")[1]) for argument in arguments if argument.startswith("workers=")), WORKERS)
     TABLES.mkdir(exist_ok=True)
     jobs = [(stack, sample) for stack in LAYERS for sample in SAMPLES]
-    with Pool(WORKERS) as pool:
+    with Pool(workers) as pool:
         found = dict(zip(jobs, pool.map(sample_row, jobs)))
 
     for stack in LAYERS:
@@ -701,8 +712,10 @@ def cut_text(text: Text, form: str) -> Text:
     A text that is not the manuscript cut as a layer of the corpus cuts: carefully and loosely by the pieces
     of the manuscript and the words of the text; to the end by the pattern, ties by the pieces the loose cut
     of the same text gives; into standing words by the words that stand corpus.COMMON times and more in the
-    text itself. The last two are found on the words with the free variants merged, as in the corpus, and
-    the words stay spelled as they were.
+    text itself; into buckets by that cut into standing words and the pieces the text itself mostly writes
+    together with the next word (corpus.pieces_of), a line taken for one piece of writing. The last three
+    are found on the words with the free variants merged, as in the corpus, and the words stay spelled as
+    they were.
     """
     cutter = Cutter([line for paragraph in text for line in paragraph], pieces=manuscript_cutter().pieces)
     if form in ("careful", "loose"):
@@ -711,6 +724,10 @@ def cut_text(text: Text, form: str) -> Text:
 
     pattern = corpus.PatternCut(Counter(corpus.glyphs_of("".join(part), True) for paragraph in text for line in paragraph for w in line for part in cutter.loose(w)))
     alone = corpus.standing_alone([w for paragraph in merged(text) for line in paragraph for w in line])
+    if form == "bucket":
+        glued = corpus.pieces_of(corpus.glued_ahead([line for paragraph in merged(text) for line in paragraph]))
+        return [[[corpus.glyphs_of(unit, False) for units in corpus.into_buckets([corpus.cuts_to_the_end(pattern, alone, "".join(w), "-")[1].split() for w in line], glued) for unit in units] for line in paragraph] for paragraph in text]
+
     column = ("pieces", "standing").index(form)
     return [[[corpus.glyphs_of(part, False) for w in line for part in corpus.cuts_to_the_end(pattern, alone, "".join(w), "-")[column].split()] for line in paragraph] for paragraph in text]
 
@@ -1044,7 +1061,7 @@ def markdown() -> None:
     tables_ = {stack: stored_table(stack) for stack in STACKS}
     out = ["# Referenční tabulky měr", "", f"Výsledky pro čtvrtý box [systému měření](../../SYSTEM.md): co naměří stejná sada měr na každé z {len(STACKS)} podob rukopisu. Proti těmhle číslům se zkoušejí stroje. Stránku vyrábí `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje.", ""]
     out += how_to_read(tables_["written"])
-    out += ["## Čtyři korpusy vedle sebe", "", "Od 5. 10. 2026 je jich pět: přibyl rozdělený na samostatná slova (nadpis zůstal kvůli odkazům, které na něj vedou). Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět, co která úprava textu s mírou udělá. Podrobné tabulky s jazykem A, půlkami, rukama a rozsahem pro stroje jsou pod tím, pro každý korpus zvlášť.", ""]
+    out += ["## Čtyři korpusy vedle sebe", "", f"Od 6. 10. 2026 je jich {len(STACKS)}: 5. 10. přibyl rozdělený na samostatná slova a 6. 10. bucket korpus (nadpis zůstal kvůli odkazům, které na něj vedou). Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět, co která úprava textu s mírou udělá. Podrobné tabulky s jazykem A, půlkami, rukama a rozsahem pro stroje jsou pod tím, pro každý korpus zvlášť.", ""]
     for group in GROUPS:
         out += [f"### {group}", "", "| míra | co říká | " + " | ".join(CZECH_STACKS[stack].lower() for stack in STACKS) + " |", "|---|---|" + "---|" * len(STACKS)]
         out += [f"| {czech_name} | {meaning} | " + " | ".join(told(tables_[stack][name]["B"], kind) for stack in STACKS) + " |" for name, (kind, czech_name, meaning, where) in MEASURES.items() if where == group]
@@ -1056,6 +1073,13 @@ def markdown() -> None:
             row = tables_[stack][name]
             span = "bez rozsahu" if not ranged(stack, name) else several([row[f"{CONTINUOUS} low"], row[f"{CONTINUOUS} high"]], kind, " až ", floor=True)
             out.append(f"| {czech_name} | {told(row['A'], kind)} | {told(row['A unbroken'], kind)} | {told(row['A broken'], kind)} | {told(row['B'], kind)} | {told(row[CONTINUOUS], kind)} | {several([row[f'{CONTINUOUS} 1'], row[f'{CONTINUOUS} 2']], kind)} | {span} |")
+        out.append("")
+    out += ["## Jen hutný text", "", "Hutný text jsou řádky odstavců, které nepřerušuje kresba, na všech stránkách (souvislý B výš bere jen recepty, stránky s textem a lázně). Vzorek je výběr řádků, podoba textu se nemění; hutné A je sloupec „A nepřerušené“ v tabulkách výš. Vzorky jsou různě dlouhé (počet slov je v tabulce) a míry slovníku na délce závisí.", ""]
+    for stack in STACKS:
+        out += [f"### {CZECH_STACKS[stack]}", "", "| míra | B | B hutný | ruce 1 / 2 / 3 | ruce 1 / 2 / 3, hutný text |", "|---|---|---|---|---|"]
+        for name, (kind, czech_name, meaning, where) in MEASURES.items():
+            row = tables_[stack][name]
+            out.append(f"| {czech_name} | {told(row['B'], kind)} | {told(row[f'{DENSE} B'], kind)} | {several([row[f'hand {hand}'] for hand in '123'], kind)} | {several([row[f'{DENSE} hand {hand}'] for hand in '123'], kind)} |")
         out.append("")
     for stack in STACKS:
         out += [f"## {CZECH_STACKS[stack]}", "", f"Co tahle podoba je: [korpusy](korpusy.md#{corpus_anchor(stack)}). Slov v odstavcích: jazyk A {count(tables_[stack]['words']['A'])}, jazyk B {count(tables_[stack]['words']['B'])}.", ""]
@@ -1147,7 +1171,7 @@ def how_to_read(table: dict[str, dict[str, float]]) -> list[str]:
         "",
         "Každý řádek je jedna míra, každá tabulka jedna skupina měr. Co která míra počítá podrobně, je v [seznamu měr](miry.md).",
         "",
-        "Stránka má dvě osy. **Korpus** říká, jak je text upravený (jak je psán, očištěný, opatrně nebo volně rozdělený, rozdělený na samostatná slova); každý korpus má níž vlastní oddíl. **Sloupce** uvnitř oddílu říkají, která část rukopisu se měřila:",
+        "Stránka má dvě osy. **Korpus** říká, jak je text upravený (jak je psán, očištěný, opatrně nebo volně rozdělený, rozdělený na samostatná slova, bucket korpus); každý korpus má níž vlastní oddíl. **Sloupce** uvnitř oddílu říkají, která část rukopisu se měřila:",
         "",
         "- **A, B:** dva „jazyky“ rukopisu, tedy dvě skupiny stránek, které se liší slovníkem a pravopisem (A píše hlavně ruka 1, B ruce 2 a 3). Měří se jen text odstavců, bez popisků.",
         "- **Půlky B:** jazyk B rozdělený v půli na první a druhou část. Rozdíl mezi nimi ukazuje, jak moc míra kolísá uvnitř jednoho textu.",
@@ -1168,7 +1192,7 @@ def stored_table(stack: str) -> dict[str, dict[str, float]]:
 
 
 def corpus_anchor(stack: str) -> str:
-    return {"written": "jak-je-psan", "clean": "ocisteny", "careful": "opatrne-rozdeleny", "loose": "volne-rozdeleny", "standing": "rozdeleny-na-samostatna-slova", "pieces": "rozdeleny-do-konce-jen-studie"}[stack]
+    return {"written": "jak-je-psan", "clean": "ocisteny", "careful": "opatrne-rozdeleny", "loose": "volne-rozdeleny", "standing": "rozdeleny-na-samostatna-slova", "pieces": "rozdeleny-do-konce-jen-studie", "bucket": "bucket-korpus"}[stack]
 
 
 def several(values: list[float], kind: str, between: str = " / ", floor: bool = False) -> str:
@@ -1232,6 +1256,7 @@ CZECH_STACKS = {
     "loose": "Volně rozdělený",
     "standing": "Rozdělený na samostatná slova",
     "pieces": "Rozdělený do konce (jen studie)",
+    "bucket": "Bucket korpus",
 }
 CZECH_REASONS: dict[str, str] = {}
 CZECH_FORMS = {

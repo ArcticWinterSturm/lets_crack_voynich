@@ -113,6 +113,55 @@ def test_layers_that_cut_do_not_go_together():
         corpus.words_of(token, ("careful", "pieces"))
     with pytest.raises(ValueError):
         corpus.words_of(token, ("pieces", "ends"))
+    with pytest.raises(ValueError):
+        corpus.words_of(token, ("noise", "standing", "bucket"))
+    with pytest.raises(ValueError):
+        corpus.words_of(token, ("noise", "bucket", "ends"))
+
+
+def test_the_bucket_layer_needs_the_noise_layer():
+    token = corpus.tokens()[0]
+    with pytest.raises(ValueError):
+        corpus.words_of(token, ("letters", "bucket"))
+
+
+def test_the_bucket_layer_only_moves_spaces_inside_a_piece_of_writing():
+    kept = [token for token in corpus.tokens() if token.noise == "-"]
+    emptied = 0
+    for part in corpus.writing(kept):
+        assert "".join("".join(token.bucket_stem.split()) for token in part) == "".join(token.stem for token in part)
+        assert "".join("".join(token.bucket.split()) for token in part) == "".join(token.written for token in part)
+        emptied += sum(not token.bucket_stem for token in part)
+    assert emptied > 1500
+    for token in corpus.tokens():
+        if token.noise != "-":
+            assert (token.bucket, token.bucket_stem) == (token.standing, token.standing_stem)
+
+
+def test_the_bucket_layer_glues_every_piece_of_the_cut_into_standing_words_to_a_neighbour():
+    kept = [token for token in corpus.tokens() if token.noise == "-"]
+    pieces = corpus.pieces_of(corpus.glued_ahead(corpus.stems_of(corpus.writing([token for token in kept if token.kind == "P"]))))
+    names = {"".join(piece) for piece in pieces}
+    assert names >= {"l", "r", "ol", "al"}
+    assert not names & {"or", "ar", "dy", "dain", "che", "cho"}
+    assert all(corpus.without_core(piece) for piece in pieces)
+
+    layers = ("noise", "letters", "bucket", "merged")
+    for part in corpus.writing(kept):
+        units = [corpus.glyphs_of(unit, True) for token in part for unit in token.standing_stem.split()]
+        hosts = ["".join(unit) for unit in units if unit not in pieces]
+        buckets = ["".join(word) for token in part for word in corpus.words_of(token, layers)]
+        assert len(buckets) == max(len(hosts), 1)
+        assert all(bucket.endswith(host) for bucket, host in zip(buckets[:-1], hosts[:-1]))
+        assert not hosts or hosts[-1] in buckets[-1]
+
+
+def test_pieces_go_ahead_and_at_the_end_of_a_piece_of_writing_back():
+    pieces = frozenset({("l",), ("o", "l")})
+    assert corpus.into_buckets([["chedy"], ["l"], ["ol"], ["qokal"], ["or"]], pieces) == [["chedy"], [], [], ["lolqokal"], ["or"]]
+    assert corpus.into_buckets([["chedy", "qokal"], ["l"]], pieces) == [["chedy", "qokall"], []]
+    assert corpus.into_buckets([["ol", "chedy"], ["dar"]], pieces) == [["olchedy"], ["dar"]]
+    assert corpus.into_buckets([["l"], ["ol"]], pieces) == [["lol"], []]
 
 
 def test_the_place_in_the_piece_of_writing_follows_the_breaks_by_a_drawing():

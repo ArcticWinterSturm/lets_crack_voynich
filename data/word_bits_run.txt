@@ -1,0 +1,150 @@
+UNITS: the entropy of one unit and of its beginning, core and ending; the first 20000 units of a sample, free variants merged
+  pieces of the bucket form (12): al d l o ol qo r s sal sol sor y
+  pieces over 60% (8): d l o ol qo r s sol; with a core too: 63
+
+THE WHOLE TEXT OF PARAGRAPHS
+  units in the sample (all of them, the forms in the order written, clean, careful, loose, standing, bucket): B 23084 / 22873 / 27485 / 28621 / 25695 / 23050; hand 1 10481 / 10246 / 11630 / 12153 / 11497 / 10330; hand 2 10806 / 10711 / 12693 / 13126 / 11849 / 10633; hand 3 11703 / 11591 / 14160 / 14774 / 13236 / 11856
+
+  B; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 9425 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                          20000   8.91     2.05 (4 of 7)     4.64 (25 of 1311)    2.22 (5 of 16)    16.3%   k 24%, - 16%, ch 12%              |            9.03  2.05  4.71  2.27 |             8.41  2.12  4.20  2.09    17.4%
+  clean                            20000   8.72     2.01 (4 of 7)     4.48 (22 of 1193)    2.23 (5 of 16)    16.8%   k 24%, - 17%, ch 12%              |            8.83  2.01  4.55  2.28 |             8.19  2.08  4.01  2.10    18.1%
+  careful                          20000   7.50     1.92 (4 of 7)      3.41 (11 of 716)    2.16 (4 of 16)    31.2%   - 31%, k 24%, ch 14%              |            7.56  1.92  3.45  2.19 |             7.22  1.98  3.16  2.09    31.8%
+  loose                            20000   7.38     2.00 (4 of 7)       3.15 (9 of 465)    2.24 (5 of 16)    29.8%   - 30%, k 25%, ch 15%              |            7.43  2.00  3.17  2.26 |             7.14  2.00  2.99  2.15    30.0%
+  standing                         20000   7.94     1.97 (4 of 7)      3.68 (13 of 581)    2.29 (5 of 16)    23.0%   k 25%, - 23%, ch 13%              |            8.00  1.97  3.71  2.31 |             7.64  2.02  3.42  2.20    23.8%
+  bucket                           20000   8.57     2.06 (4 of 7)      4.26 (19 of 989)    2.25 (5 of 16)    14.8%   k 26%, - 15%, ch 13%              |            8.66  2.06  4.31  2.29 |             8.13  2.13  3.85  2.15    15.7%
+  pieces glued, nothing cut        20000   9.04     2.06 (4 of 7)     4.80 (28 of 1424)    2.18 (5 of 16)    11.9%   k 24%, - 12%, ch 12%              |            9.17  2.07  4.87  2.23 |             8.45  2.16  4.21  2.08    13.1%
+  bucket, pieces over 60 %         20000   8.39     2.02 (4 of 7)      4.06 (17 of 853)    2.31 (5 of 16)    17.4%   k 26%, - 17%, ch 13%              |            8.47  2.02  4.10  2.34 |             8.03  2.09  3.74  2.20    17.8%
+  bucket, pieces with a core too   20000   8.77     2.05 (4 of 7)     4.56 (24 of 1414)    2.16 (4 of 16)    14.3%   k 25%, - 14%, ch 12%              |            8.89  2.05  4.63  2.20 |             8.19  2.14  3.98  2.07    15.6%
+
+  hand 1; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 9425 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                          10481   9.00     2.05 (4 of 7)     5.13 (35 of 1080)    1.82 (4 of 16)    17.0%   - 17%, ch 13%, k 10%              |            9.16  2.05  5.23  1.88 |             8.93  2.03  5.08  1.81    16.8%
+  clean                            10246   8.72     2.00 (4 of 7)      4.86 (29 of 914)    1.85 (4 of 16)    17.8%   - 18%, ch 14%, k 10%              |            8.86  2.00  4.95  1.91 |             8.66  1.99  4.83  1.85    17.6%
+  careful                          11630   7.90     1.93 (4 of 7)      4.09 (17 of 629)    1.87 (4 of 16)    25.4%   - 25%, ch 15%, k 10%              |            7.99  1.93  4.15  1.91 |             7.79  1.91  3.99  1.89    24.7%
+  loose                            12153   7.79     2.02 (4 of 7)      3.75 (13 of 391)    2.02 (4 of 16)    24.0%   - 24%, ch 17%, k 12%              |            7.86  2.02  3.79  2.05 |             7.66  2.00  3.63  2.03    23.4%
+  standing                         11497   8.00     1.95 (4 of 7)      4.11 (17 of 507)    1.94 (4 of 16)    21.7%   - 22%, ch 15%, k 11%              |            8.08  1.95  4.15  1.98 |             7.88  1.93  3.99  1.95    21.6%
+  bucket                           10330   8.52     2.11 (4 of 7)      4.48 (22 of 783)    1.93 (4 of 16)    17.1%   - 17%, ch 16%, k 12%              |            8.64  2.11  4.56  1.98 |             8.45  2.09  4.42  1.93    17.0%
+  pieces glued, nothing cut         9599   8.97     2.11 (4 of 7)     5.04 (33 of 1056)    1.83 (4 of 16)    14.8%   - 15%, ch 14%, k 10%              |            9.15  2.11  5.15  1.89 |             8.97  2.11  5.03  1.83    14.8%
+  bucket, pieces over 60 %         10553   8.43     2.07 (4 of 7)      4.40 (21 of 727)    1.97 (4 of 16)    19.1%   - 19%, ch 15%, k 12%              |            8.55  2.07  4.47  2.01 |             8.35  2.05  4.33  1.97    19.1%
+  bucket, pieces with a core too    9425   8.84     2.12 (4 of 7)     4.89 (30 of 1105)    1.82 (4 of 16)    17.3%   - 17%, ch 15%, k 10%              |            9.01  2.12  5.00  1.88 |             8.84  2.12  4.89  1.82    17.3%
+
+  hand 2; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 9425 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                          10806   8.40     2.14 (4 of 7)      4.12 (17 of 765)    2.14 (4 of 16)    18.4%   k 25%, - 18%, ch 13%              |            8.53  2.14  4.19  2.19 |             8.26  2.13  4.02  2.11    18.1%
+  clean                            10711   8.20     2.10 (4 of 7)      3.94 (15 of 684)    2.15 (4 of 16)    19.1%   k 25%, - 19%, ch 13%              |            8.31  2.10  4.01  2.20 |             8.06  2.08  3.85  2.13    18.7%
+  careful                          12693   7.16     1.99 (4 of 7)       3.03 (8 of 434)    2.14 (4 of 16)    32.7%   - 33%, k 25%, ch 15%              |            7.22  1.99  3.07  2.16 |             7.02  1.96  2.96  2.10    32.5%
+  loose                            13126   7.08     2.04 (4 of 7)       2.84 (7 of 321)    2.20 (5 of 16)    31.3%   - 31%, k 26%, ch 16%              |            7.13  2.04  2.87  2.22 |             6.95  2.00  2.80  2.16    31.0%
+  standing                         11849   7.61     2.05 (4 of 7)      3.32 (10 of 342)    2.25 (5 of 16)    24.8%   k 26%, - 25%, ch 14%              |            7.68  2.05  3.35  2.28 |             7.47  2.02  3.23  2.21    24.4%
+  bucket                           10633   8.13     2.15 (4 of 7)      3.79 (14 of 590)    2.19 (5 of 16)    16.8%   k 27%, - 17%, ch 14%              |            8.24  2.15  3.85  2.24 |             8.03  2.14  3.72  2.17    16.3%
+  pieces glued, nothing cut        10028   8.45     2.17 (4 of 7)      4.17 (18 of 784)    2.11 (4 of 16)    14.0%   k 26%, - 14%, ch 13%              |            8.59  2.17  4.25  2.17 |             8.40  2.15  4.14  2.10    13.7%
+  bucket, pieces over 60 %         10883   8.02     2.12 (4 of 7)      3.66 (13 of 515)    2.25 (5 of 16)    18.9%   k 26%, - 19%, ch 14%              |            8.12  2.12  3.71  2.29 |             7.90  2.10  3.57  2.23    18.3%
+  bucket, pieces with a core too   10238   8.20     2.16 (4 of 7)      3.93 (15 of 746)    2.11 (4 of 16)    16.6%   k 26%, - 17%, ch 14%              |            8.32  2.16  4.01  2.16 |             8.12  2.14  3.89  2.09    16.4%
+
+  hand 3; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 9425 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                          11703   9.15     1.91 (4 of 7)     5.10 (34 of 1072)    2.14 (4 of 16)    13.9%   k 22%, - 14%, ch 10%              |            9.31  1.91  5.19  2.21 |             9.06  1.91  5.02  2.13    13.8%
+  clean                            11591   8.96     1.87 (4 of 7)      4.94 (31 of 977)    2.16 (4 of 16)    14.4%   k 22%, - 14%, ch 10%              |            9.11  1.87  5.02  2.23 |             8.89  1.87  4.86  2.16    14.4%
+  careful                          14160   7.69     1.74 (3 of 7)      3.78 (14 of 662)    2.17 (5 of 16)    30.4%   - 30%, k 22%, ch 11%              |            7.77  1.74  3.83  2.20 |             7.62  1.76  3.69  2.17    29.6%
+  loose                            14774   7.59     1.84 (4 of 7)      3.46 (11 of 451)    2.28 (5 of 16)    29.1%   - 29%, k 23%, ch 13%              |            7.65  1.85  3.49  2.31 |             7.55  1.87  3.39  2.28    28.6%
+  standing                         13236   8.14     1.81 (4 of 7)      4.08 (17 of 551)    2.26 (5 of 16)    21.6%   k 23%, - 22%, ch 11%              |            8.22  1.81  4.12  2.29 |             8.05  1.82  3.96  2.27    21.4%
+  bucket                           11856   8.72     1.92 (4 of 7)      4.64 (25 of 828)    2.16 (4 of 16)    12.9%   k 24%, - 13%, ch 11%              |            8.85  1.92  4.71  2.21 |             8.64  1.93  4.54  2.17    13.0%
+  pieces glued, nothing cut        10980   9.18     1.93 (4 of 7)     5.18 (36 of 1088)    2.08 (4 of 16)     9.8%   k 22%, ch 10%, - 10%              |            9.36  1.93  5.28  2.15 |             9.13  1.93  5.12  2.08     9.9%
+  bucket, pieces over 60 %         12293   8.51     1.87 (4 of 7)      4.41 (21 of 714)    2.23 (5 of 16)    16.5%   k 24%, - 16%, ch 11%              |            8.62  1.87  4.47  2.28 |             8.40  1.89  4.26  2.25    16.8%
+  bucket, pieces with a core too   11113   8.91     1.92 (4 of 7)     4.92 (30 of 1088)    2.07 (4 of 16)    12.3%   k 23%, - 12%, ch 11%              |            9.06  1.92  5.02  2.13 |             8.82  1.92  4.83  2.07    12.5%
+  the unit as a word and as its three parts: the entropy differs by at most 0.0000 bits
+
+THE DENSE TEXT (LINES OF PARAGRAPHS THAT NO DRAWING BREAKS)
+  units in the sample (all of them, the forms in the order written, clean, careful, loose, standing, bucket): B 21404 / 21218 / 25558 / 26602 / 23857 / 21394; hand 1 7024 / 6888 / 7809 / 8165 / 7705 / 6933; hand 2 9574 / 9495 / 11274 / 11653 / 10502 / 9422; hand 3 11520 / 11411 / 13951 / 14548 / 13036 / 11675
+
+  B; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 6343 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                          20000   8.97     2.03 (4 of 7)     4.74 (27 of 1338)    2.20 (5 of 16)    15.8%   k 24%, - 16%, ch 11%              |            9.09  2.03  4.81  2.26 |             8.33  2.11  4.19  2.03    17.2%
+  clean                            20000   8.77     1.98 (4 of 7)     4.58 (24 of 1217)    2.21 (5 of 16)    16.3%   k 24%, - 16%, ch 12%              |            8.88  1.98  4.64  2.26 |             8.12  2.06  4.01  2.05    17.8%
+  careful                          20000   7.48     1.89 (4 of 7)      3.42 (11 of 713)    2.17 (5 of 16)    31.0%   - 31%, k 24%, ch 14%              |            7.54  1.89  3.45  2.20 |             7.21  1.98  3.18  2.05    31.2%
+  loose                            20000   7.36     1.97 (4 of 7)       3.14 (9 of 476)    2.26 (5 of 16)    29.8%   - 30%, k 25%, ch 15%              |            7.41  1.97  3.16  2.28 |             7.12  2.00  3.00  2.12    29.7%
+  standing                         20000   7.95     1.95 (4 of 7)      3.71 (13 of 579)    2.29 (5 of 16)    22.7%   k 25%, - 23%, ch 13%              |            8.00  1.95  3.74  2.32 |             7.62  2.02  3.43  2.16    23.4%
+  bucket                           20000   8.61     2.04 (4 of 7)     4.35 (20 of 1008)    2.23 (5 of 16)    14.3%   k 25%, - 14%, ch 12%              |            8.71  2.04  4.40  2.27 |             8.08  2.11  3.86  2.11    15.4%
+  pieces glued, nothing cut        19986   9.07     2.04 (4 of 7)     4.87 (29 of 1445)    2.16 (4 of 16)    11.2%   k 24%, ch 12%, - 11%              |            9.20  2.04  4.95  2.22 |             8.38  2.13  4.22  2.02    12.4%
+  bucket, pieces over 60 %         20000   8.43     1.99 (4 of 7)      4.14 (18 of 853)    2.29 (5 of 16)    17.1%   k 25%, - 17%, ch 13%              |            8.51  1.99  4.19  2.33 |             7.98  2.07  3.75  2.16    17.6%
+  bucket, pieces with a core too   20000   8.81     2.03 (4 of 7)     4.64 (25 of 1451)    2.14 (4 of 16)    13.7%   k 24%, - 14%, ch 12%              |            8.93  2.03  4.71  2.19 |             8.15  2.12  4.00  2.02    15.1%
+
+  hand 1; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 6343 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                           7024   8.89     2.06 (4 of 7)      5.07 (34 of 804)    1.76 (3 of 16)    16.9%   - 17%, ch 12%, k 10%              |            9.07  2.06  5.18  1.83 |             8.83  2.04  5.04  1.75    16.7%
+  clean                             6888   8.61     2.00 (4 of 7)      4.81 (28 of 696)    1.79 (3 of 16)    17.7%   - 18%, ch 13%, k 10%              |            8.78  2.01  4.92  1.86 |             8.55  1.99  4.78  1.78    17.7%
+  careful                           7809   7.84     1.94 (4 of 7)      4.07 (17 of 478)    1.83 (4 of 16)    25.4%   - 25%, ch 14%, k 10%              |            7.95  1.94  4.13  1.87 |             7.75  1.92  4.00  1.83    24.8%
+  loose                             8165   7.75     2.03 (4 of 7)      3.75 (13 of 305)    1.97 (4 of 16)    24.0%   - 24%, ch 16%, k 12%              |            7.83  2.03  3.80  2.01 |             7.64  2.02  3.64  1.98    23.5%
+  standing                          7705   7.96     1.96 (4 of 7)      4.10 (17 of 401)    1.89 (4 of 16)    21.6%   - 22%, ch 14%, k 11%              |            8.06  1.96  4.16  1.94 |             7.85  1.94  4.03  1.89    21.5%
+  bucket                            6933   8.41     2.11 (4 of 7)      4.43 (22 of 596)    1.86 (4 of 16)    17.1%   - 17%, ch 14%, k 12%              |            8.56  2.12  4.53  1.92 |             8.34  2.10  4.38  1.86    17.1%
+  pieces glued, nothing cut         6461   8.83     2.12 (4 of 7)      4.96 (31 of 793)    1.76 (3 of 16)    14.7%   - 15%, ch 13%, k 10%              |            9.03  2.12  5.08  1.83 |             8.82  2.11  4.95  1.75    14.7%
+  bucket, pieces over 60 %          7086   8.34     2.07 (4 of 7)      4.36 (21 of 555)    1.91 (4 of 16)    19.1%   - 19%, ch 14%, k 11%              |            8.48  2.07  4.44  1.96 |             8.26  2.06  4.30  1.90    19.2%
+  bucket, pieces with a core too    6343   8.69     2.12 (4 of 7)      4.82 (28 of 823)    1.75 (3 of 16)    17.2%   - 17%, ch 14%, k 10%              |            8.88  2.13  4.94  1.81 |             8.69  2.12  4.82  1.75    17.2%
+
+  hand 2; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 6343 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                           9574   8.35     2.14 (4 of 7)      4.08 (17 of 694)    2.12 (4 of 16)    17.9%   k 25%, - 18%, ch 13%              |            8.48  2.14  4.16  2.18 |             8.16  2.11  3.99  2.06    17.6%
+  clean                             9495   8.14     2.10 (4 of 7)      3.91 (15 of 622)    2.13 (4 of 16)    18.5%   k 25%, - 19%, ch 14%              |            8.26  2.10  3.98  2.18 |             7.95  2.06  3.82  2.08    18.2%
+  careful                          11274   7.11     1.98 (4 of 7)       3.01 (8 of 392)    2.12 (4 of 16)    32.4%   - 32%, k 25%, ch 15%              |            7.17  1.98  3.04  2.15 |             7.01  1.96  2.98  2.07    31.8%
+  loose                            11653   7.04     2.03 (4 of 7)       2.82 (7 of 296)    2.19 (5 of 16)    31.1%   - 31%, k 26%, ch 16%              |            7.09  2.03  2.85  2.21 |             6.95  2.00  2.81  2.13    30.3%
+  standing                         10502   7.58     2.05 (4 of 7)      3.29 (10 of 307)    2.24 (5 of 16)    24.4%   k 26%, - 24%, ch 14%              |            7.64  2.05  3.32  2.27 |             7.45  2.01  3.25  2.19    23.9%
+  bucket                            9422   8.09     2.15 (4 of 7)      3.76 (14 of 525)    2.18 (5 of 16)    16.2%   k 27%, - 16%, ch 14%              |            8.20  2.15  3.82  2.23 |             7.94  2.11  3.69  2.14    15.5%
+  pieces glued, nothing cut         8879   8.40     2.16 (4 of 7)      4.14 (18 of 709)    2.10 (4 of 16)    13.2%   k 26%, ch 13%, - 13%              |            8.54  2.16  4.22  2.16 |             8.21  2.13  4.03  2.05    12.2%
+  bucket, pieces over 60 %          9642   7.98     2.11 (4 of 7)      3.63 (12 of 459)    2.24 (5 of 16)    18.3%   k 27%, - 18%, ch 14%              |            8.08  2.11  3.68  2.29 |             7.85  2.08  3.58  2.19    17.6%
+  bucket, pieces with a core too    9084   8.15     2.15 (4 of 7)      3.90 (15 of 660)    2.10 (4 of 16)    15.9%   k 27%, - 16%, ch 14%              |            8.28  2.15  3.97  2.16 |             7.97  2.11  3.80  2.06    15.0%
+
+  hand 3; in brackets the number of equally common choices and the number of different values; then the same with the correction of Miller and Madow, and on the first 6343 units
+  form                             units   unit         beginning                  core            ending  no core   commonest cores                   | corrected: unit  beg.  core  end. | equal size: unit  beg.  core  end.  no core
+  written                          11520   9.14     1.90 (4 of 7)     5.10 (34 of 1062)    2.14 (4 of 16)    13.9%   k 22%, - 14%, ch 10%              |            9.30  1.90  5.19  2.21 |             9.02  1.95  5.02  2.05    13.3%
+  clean                            11411   8.95     1.86 (4 of 7)      4.93 (31 of 969)    2.16 (4 of 16)    14.3%   k 22%, - 14%, ch 10%              |            9.11  1.86  5.02  2.23 |             8.83  1.90  4.85  2.08    14.0%
+  careful                          13951   7.68     1.73 (3 of 7)      3.78 (14 of 657)    2.17 (4 of 16)    30.4%   - 30%, k 22%, ch 11%              |            7.76  1.73  3.83  2.20 |             7.66  1.79  3.78  2.09    29.6%
+  loose                            14548   7.58     1.84 (4 of 7)      3.46 (11 of 446)    2.28 (5 of 16)    29.2%   - 29%, k 23%, ch 13%              |            7.64  1.84  3.49  2.31 |             7.59  1.91  3.47  2.22    28.1%
+  standing                         13036   8.13     1.80 (3 of 7)      4.08 (17 of 545)    2.25 (5 of 16)    21.6%   k 23%, - 22%, ch 11%              |            8.21  1.80  4.12  2.29 |             8.03  1.84  4.00  2.18    21.7%
+  bucket                           11675   8.71     1.92 (4 of 7)      4.64 (25 of 816)    2.16 (4 of 16)    12.9%   k 24%, - 13%, ch 12%              |            8.84  1.92  4.71  2.21 |             8.55  1.96  4.49  2.10    13.1%
+  pieces glued, nothing cut        10812   9.17     1.92 (4 of 7)     5.17 (36 of 1077)    2.08 (4 of 16)     9.7%   k 22%, ch 10%, - 10%              |            9.35  1.92  5.27  2.15 |             8.99  1.96  5.02  2.01     9.6%
+  bucket, pieces over 60 %         12106   8.50     1.87 (4 of 7)      4.40 (21 of 704)    2.23 (5 of 16)    16.5%   k 24%, - 16%, ch 11%              |            8.61  1.87  4.46  2.28 |             8.36  1.91  4.28  2.17    16.9%
+  bucket, pieces with a core too   10941   8.90     1.92 (4 of 7)     4.92 (30 of 1074)    2.06 (4 of 16)    12.3%   k 23%, - 12%, ch 11%              |            9.05  1.92  5.01  2.12 |             8.68  1.95  4.72  2.01    12.8%
+  the unit as a word and as its three parts: the entropy differs by at most 0.0000 bits
+
+REFERENCE: the quick count of 6 Oct for B (unit / beginning / core / ending) against this script, the whole text of paragraphs
+  written   8.91 / 2.05 / 4.64 / 2.22   here 8.91 / 2.05 / 4.64 / 2.22   largest difference 0.003
+  clean     8.72 / 2.01 / 4.48 / 2.23   here 8.72 / 2.01 / 4.48 / 2.23   largest difference 0.004
+  careful   7.50 / 1.92 / 3.41 / 2.16   here 7.50 / 1.92 / 3.41 / 2.16   largest difference 0.005
+  loose     7.38 / 2.00 / 3.15 / 2.24   here 7.38 / 2.00 / 3.15 / 2.24   largest difference 0.004
+  standing  7.94 / 1.97 / 3.68 / 2.29   here 7.94 / 1.97 / 3.68 / 2.29   largest difference 0.004
+  the five rows come out the same (largest difference 0.005, rounding allows 0.005)
+
+CORRECTION: the difference of the core between two forms in bits, as counted / corrected by Miller and Madow / on texts of the same size; and the share of units without a core as counted / on the same size
+  the whole text of paragraphs
+    B      standing - written -0.96 / -1.00 / -0.78; bucket - written -0.38 / -0.40 / -0.35; bucket - standing +0.58 / +0.60 / +0.43; bucket - clean -0.22 / -0.23 / -0.16   | no core: written 16.3% / 17.4%; standing 23.0% / 23.8%; bucket 14.8% / 15.7%
+    hand 1 standing - written -1.02 / -1.08 / -1.09; bucket - written -0.65 / -0.67 / -0.66; bucket - standing +0.38 / +0.41 / +0.43; bucket - clean -0.38 / -0.39 / -0.40   | no core: written 17.0% / 16.8%; standing 21.7% / 21.6%; bucket 17.1% / 17.0%
+    hand 2 standing - written -0.80 / -0.85 / -0.79; bucket - written -0.33 / -0.35 / -0.29; bucket - standing +0.47 / +0.50 / +0.49; bucket - clean -0.15 / -0.16 / -0.13   | no core: written 18.4% / 18.1%; standing 24.8% / 24.4%; bucket 16.8% / 16.3%
+    hand 3 standing - written -1.02 / -1.07 / -1.06; bucket - written -0.46 / -0.48 / -0.48; bucket - standing +0.57 / +0.59 / +0.58; bucket - clean -0.29 / -0.31 / -0.32   | no core: written 13.9% / 13.8%; standing 21.6% / 21.4%; bucket 12.9% / 13.0%
+  the dense text (lines of paragraphs that no drawing breaks)
+    B      standing - written -1.04 / -1.07 / -0.76; bucket - written -0.39 / -0.41 / -0.33; bucket - standing +0.64 / +0.66 / +0.43; bucket - clean -0.23 / -0.24 / -0.15   | no core: written 15.8% / 17.2%; standing 22.7% / 23.4%; bucket 14.3% / 15.4%
+    hand 1 standing - written -0.96 / -1.02 / -1.01; bucket - written -0.63 / -0.66 / -0.66; bucket - standing +0.33 / +0.36 / +0.35; bucket - clean -0.38 / -0.39 / -0.40   | no core: written 16.9% / 16.7%; standing 21.6% / 21.5%; bucket 17.1% / 17.1%
+    hand 2 standing - written -0.79 / -0.84 / -0.73; bucket - written -0.32 / -0.34 / -0.30; bucket - standing +0.47 / +0.50 / +0.43; bucket - clean -0.15 / -0.16 / -0.13   | no core: written 17.9% / 17.6%; standing 24.4% / 23.9%; bucket 16.2% / 15.5%
+    hand 3 standing - written -1.02 / -1.07 / -1.02; bucket - written -0.46 / -0.48 / -0.53; bucket - standing +0.56 / +0.59 / +0.49; bucket - clean -0.30 / -0.31 / -0.36   | no core: written 13.9% / 13.3%; standing 21.6% / 21.7%; bucket 12.9% / 13.1%
+  a difference between two forms moves by at most 0.32 bits with the estimate, and changes its sign in 0 of 32 comparisons
+
+ANSWER: how much of "the core has 13 equally common choices after the cut" is the cut? The core in bits, in equally common choices (corrected in brackets), and the share of units without a core
+  the whole text of paragraphs
+                                     written                           clean       pieces glued, nothing cut                        standing                          bucket        bucket, pieces over 60 %  bucket, pieces with a core too
+    B                    4.64 = 25 (26), 16%             4.48 = 22 (23), 17%             4.80 = 28 (29), 12%             3.68 = 13 (13), 23%             4.26 = 19 (20), 15%             4.06 = 17 (17), 17%             4.56 = 24 (25), 14%
+    hand 1               5.13 = 35 (38), 17%             4.86 = 29 (31), 18%             5.04 = 33 (35), 15%             4.11 = 17 (18), 22%             4.48 = 22 (24), 17%             4.40 = 21 (22), 19%             4.89 = 30 (32), 17%
+    hand 2               4.12 = 17 (18), 18%             3.94 = 15 (16), 19%             4.17 = 18 (19), 14%             3.32 = 10 (10), 25%             3.79 = 14 (14), 17%             3.66 = 13 (13), 19%             3.93 = 15 (16), 17%
+    hand 3               5.10 = 34 (37), 14%             4.94 = 31 (32), 14%             5.18 = 36 (39), 10%             4.08 = 17 (17), 22%             4.64 = 25 (26), 13%             4.41 = 21 (22), 16%             4.92 = 30 (32), 12%
+    B       from written to standing the core falls by 0.96 bits (25 -> 13 choices); in the bucket form by 0.38 (19 choices): 40% of the fall is left, 60% was units without a core made by the cut; with the pieces glued and nothing cut the core has 28 choices; units without a core 16.3% written, 23.0% standing, 14.8% bucket
+    hand 1  from written to standing the core falls by 1.02 bits (35 -> 17 choices); in the bucket form by 0.65 (22 choices): 63% of the fall is left, 37% was units without a core made by the cut; with the pieces glued and nothing cut the core has 33 choices; units without a core 17.0% written, 21.7% standing, 17.1% bucket
+    hand 2  from written to standing the core falls by 0.80 bits (17 -> 10 choices); in the bucket form by 0.33 (14 choices): 41% of the fall is left, 59% was units without a core made by the cut; with the pieces glued and nothing cut the core has 18 choices; units without a core 18.4% written, 24.8% standing, 16.8% bucket
+    hand 3  from written to standing the core falls by 1.02 bits (34 -> 17 choices); in the bucket form by 0.46 (25 choices): 45% of the fall is left, 55% was units without a core made by the cut; with the pieces glued and nothing cut the core has 36 choices; units without a core 13.9% written, 21.6% standing, 12.9% bucket
+  the dense text (lines of paragraphs that no drawing breaks)
+                                     written                           clean       pieces glued, nothing cut                        standing                          bucket        bucket, pieces over 60 %  bucket, pieces with a core too
+    B                    4.74 = 27 (28), 16%             4.58 = 24 (25), 16%             4.87 = 29 (31), 11%             3.71 = 13 (13), 23%             4.35 = 20 (21), 14%             4.14 = 18 (18), 17%             4.64 = 25 (26), 14%
+    hand 1               5.07 = 34 (36), 17%             4.81 = 28 (30), 18%             4.96 = 31 (34), 15%             4.10 = 17 (18), 22%             4.43 = 22 (23), 17%             4.36 = 21 (22), 19%             4.82 = 28 (31), 17%
+    hand 2               4.08 = 17 (18), 18%             3.91 = 15 (16), 19%             4.14 = 18 (19), 13%             3.29 = 10 (10), 24%             3.76 = 14 (14), 16%             3.63 = 12 (13), 18%             3.90 = 15 (16), 16%
+    hand 3               5.10 = 34 (36), 14%             4.93 = 31 (32), 14%             5.17 = 36 (39), 10%             4.08 = 17 (17), 22%             4.64 = 25 (26), 13%             4.40 = 21 (22), 16%             4.92 = 30 (32), 12%
+    B       from written to standing the core falls by 1.04 bits (27 -> 13 choices); in the bucket form by 0.39 (20 choices): 38% of the fall is left, 62% was units without a core made by the cut; with the pieces glued and nothing cut the core has 29 choices; units without a core 15.8% written, 22.7% standing, 14.3% bucket
+    hand 1  from written to standing the core falls by 0.96 bits (34 -> 17 choices); in the bucket form by 0.63 (22 choices): 66% of the fall is left, 34% was units without a core made by the cut; with the pieces glued and nothing cut the core has 31 choices; units without a core 16.9% written, 21.6% standing, 17.1% bucket
+    hand 2  from written to standing the core falls by 0.79 bits (17 -> 10 choices); in the bucket form by 0.32 (14 choices): 41% of the fall is left, 59% was units without a core made by the cut; with the pieces glued and nothing cut the core has 18 choices; units without a core 17.9% written, 24.4% standing, 16.2% bucket
+    hand 3  from written to standing the core falls by 1.02 bits (34 -> 17 choices); in the bucket form by 0.46 (25 choices): 45% of the fall is left, 55% was units without a core made by the cut; with the pieces glued and nothing cut the core has 36 choices; units without a core 13.9% written, 21.6% standing, 12.9% bucket

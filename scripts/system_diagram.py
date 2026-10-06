@@ -75,7 +75,7 @@ text { fill: var(--text, #22201c); font: 14px system-ui, sans-serif; }
 
 
 def main() -> None:
-    refused = [(f"{CZECH_STACKS[stack].lower().split(' (')[0]}: neprošel", f"{PAGES}/korpusy.md#rozdeleny-do-konce-jen-studie") for stack in STUDIED] + list(REFUSED)
+    refused = [(f"{CZECH_STACKS[stack].lower().split(' (')[0]}: neprošel", f"{PAGES}/korpusy.md#{slug(CZECH_STACKS[stack])}") for stack in STUDIED] + list(REFUSED)
     rows = max(len(STACKS) + len(refused), len(SOURCES))
     bottom = TOP + rows * ROW - (ROW - BOX)
     height = bottom + 74

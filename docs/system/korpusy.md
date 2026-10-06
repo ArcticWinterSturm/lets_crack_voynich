@@ -1,4 +1,4 @@
-# Korpusy: pět podob téhož textu a jedna studie
+# Korpusy: šest podob téhož textu a jedna studie
 
 Druhý box [systému měření](../../SYSTEM.md). Přepis rukopisu (`data/ZL3b-n.txt`) se nikdy nepřepisuje. Všech 39 026 slov je v jedné tabulce `data/corpus/tokens.tsv`, každé na svém řádku s polohou a s tím, co z něj udělá která úprava. Korpus je pak jen seznam vrstev, které se zapnou. Sloupce tabulky a čtení z Pythonu popisuje [normalizovaný korpus](../pozorovani/normalizovany_korpus.md).
 
@@ -11,9 +11,10 @@ Druhý box [systému měření](../../SYSTEM.md). Přepis rukopisu (`data/ZL3b-n
 | opatrně rozdělený | k tomu opatrný řez | slitá slova rozdělená tam, kde rukopis sám píše kus i zvlášť | víc o šestinu |
 | volně rozdělený | k tomu volný řez | rozdělené každé slovo, které jde složit ze dvou slov vzorce | víc o čtvrtinu |
 | rozdělený na samostatná slova | místo toho řez na slova, která stojí i sama | slovo mimo vzorec rozdělené, jen když je celé řetízkem slov psaných samostatně aspoň desetkrát | 25 695 |
+| bucket korpus | řez na samostatná slova a kusy přilepené k sousedovi | každá jednotka jeden bucket: po řezu se kus bez jádra, který rukopis píše většinou slitě (`l`, `r`, `ol`, `o`, `d` …), přilepí k dalšímu slovu | 23 050 |
 | rozdělený do konce (jen studie) | místo toho řez až do konce | každé slovo mimo vzorec rozdělené na slova vzorce | 29 629 |
 
-Prvních pět je v systému měření a zkoušejí se proti nim stroje. Šestý má tabulku, ale stroje se proti němu nezkoušejí: [neobstál v kontrole](#rozdeleny-do-konce-jen-studie).
+Prvních šest je v systému měření. Stroje jsou změřené proti prvním pěti; proti bucket korpusu, který přibyl 6. 10. 2026, zatím ne. Sedmý má tabulku, ale stroje se proti němu nezkoušejí: [neobstál v kontrole](#rozdeleny-do-konce-jen-studie).
 
 Ve všech se navíc slučují volné varianty znaků (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`), jak to dělaly staré skripty.
 
@@ -28,6 +29,7 @@ Ve všech se navíc slučují volné varianty znaků (`t`→`k`, `f`→`p`, `sh`
 | opatrně rozdělený | `ched ar shear qokchdy qokees cheol y pchdaiin chedy l r ar ched ain` |
 | volně rozdělený | `che dar shear qokchdy qokees cheol ypch daiin chedy l r ar che dain` |
 | na samostatná slova | `chedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain` |
+| bucket korpus | `chedar shear qokchdy qokees cheol ypchdaiin chedy lr ar chedain` |
 | do konce | `che dar shear qokchdy qokees cheol ypch daiin chedy l r ar che dain` |
 
 Řádek f50r.4, ruka 2:
@@ -39,6 +41,7 @@ Ve všech se navíc slučují volné varianty znaků (`t`→`k`, `f`→`p`, `sh`
 | opatrně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` |
 | volně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` |
 | na samostatná slova | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ols` |
+| bucket korpus | `chdy qokas chedy qokchdy qokaiin or ar alolkeo daiin ols` |
 | do konce | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` |
 
 Řádek f58v.20, ruka 3:
@@ -50,9 +53,10 @@ Ve všech se navíc slučují volné varianty znaků (`t`→`k`, `f`→`p`, `sh`
 | opatrně rozdělený | `ol ain ar ykeain qokeey otal chol okal ar chkal ar ol` |
 | volně rozdělený | `ol ain ar ykeain qokeey otal chol okal ar chkalarol` |
 | na samostatná slova | `olain ar ykeain qokeey otal chol okal ar chkal ar ol` |
+| bucket korpus | `olain ar ykeain qokeey otal chol okal ar chkal arol` |
 | do konce | `ol ain ar ykeain qokeey otal chol okal ar chkal ar ol` |
 
-Na příkladech je vidět každá vrstva: `p` a `t` před prvním slovem zmizí, `chhty` vypadne jako šum, `alol` se rozdělí na `al ol`. A taky to, kde se podoby rozcházejí: opatrný řez dělí `chedar` na `ched ar`, volný na `che dar`, řez na samostatná slova ho nechá celé (`che` samo skoro nestojí) a `chkalarol`, které volný řez nechal, rozdělí na tři.
+Na příkladech je vidět každá vrstva: `p` a `t` před prvním slovem zmizí, `chhty` vypadne jako šum, `alol` se rozdělí na `al ol`. A taky to, kde se podoby rozcházejí: opatrný řez dělí `chedar` na `ched ar`, volný na `che dar`, řez na samostatná slova ho nechá celé (`che` samo skoro nestojí) a `chkalarol`, které volný řez nechal, rozdělí na tři. Bucket korpus vychází z řezu na samostatná slova a kusy bez jádra lepí k sousedovi: `al ol keo` slepí do `alolkeo` (dopředu) a `ol` na konci řádku přilepí dozadu k `ar`.
 
 ## Jak je psán
 
@@ -97,6 +101,21 @@ Opatrná mez toho, co může schovávat psaní mezer. Slovo, které nesedí do [
 - **U stroje:** slova, která stojí samostatně, se berou z textu stroje (aspoň desetkrát). Stroj, který kusy samostatně nepíše, se nerozdělí.
 - **Obstál v kontrole se zamíchanými znaky, u slov jednou těsně:** rukopis má 54 % různých slov psaných jednou, čtyři texty beze slov 63 až 81 % ([krajní korpusy](../pozorovani/krajni_korpusy.md)). Rukopis vedený cestou stroje má 60 %, protože slova stojící samostatně se pak berou jen z jeho 23 000 slov; stroj je tím v téhle míře o pár bodů zvýhodněný.
 
+## Bucket korpus
+
+Návrh RemoteFox z 6. 10. 2026 ([spis teorie kola](../../ZNACKY.md#bucket-korpus)): podoba, kde je každá jednotka právě jeden bucket začátek, jádro, koncovka. Jedno pravidlo, dva směry. Slovo ze dvou bucketů se rozdělí: bere se hotový řez na samostatná slova, nový se nepsal. Kus, který bucket není, se přilepí k sousedovi.
+
+- **Co je kus:** slovo bez jádra (jen koncovka, jen začátek, nebo obojí), které rukopis píše s dalším slovem většinou dohromady: aspoň 20 míst, kde se to dá poznat, a víc než 50 % z nich slitě. Měří se jako v `docs/FAKTA.md` A17, ale pro každé slovo. Vyjde 12 kusů: `d` 98 %, `o` 95 %, `l` 89 %, `qo` 87 %, `r` 71 %, `s` 70 %, `ol` 68 %, `sol` 64 %, `sal` 55 %, `al` 55 %, `y` 52 %, `sor` 52 %. Slovy zůstávají `dal` 49 %, `qol` 47 %, `dy` 35 %, `or` 32 %, `ar` 29 %, `daiin` 2 %.
+- **Kam se lepí:** dopředu, k další jednotce téhož [kusu psaní](#radky-prerusene-kresbou); víc kusů za sebou k témuž slovu; na konci řádku nebo před kresbou dozadu.
+- **Kolik:** v textu odstavců 3 999 kusů slepených do 3 496 jednotek, z toho 2 194 přes mezeru a 1 302 uvnitř jednoho psaného slova (tam se jen vrací řez); 536 kusů šlo dozadu. Jednotek je 34 730; psaných slov 34 390, po řezu na samostatná slova 38 717.
+- **Kontrola na textu se známými hranicemi** (slova vzorce slitá s podíly rukopisu, jako u opatrného řezu): 96,8 % pravých jednotek vrátí celých; ze slitých hranic najde 78,1 %, ze zvlášť psaných kusů přilepí 77,7 %, uvnitř pravého slova řízne u 0,33 % slov.
+- **Plané zásahy:** kus stojí před dalším psaným slovem 1 794krát a vrstva je slepí; 652 z těch dvojic rukopis jako jedno slovo nepíše nikdy. Dvojici s kusem píše rukopis jinde dohromady v 64 %, dvojici se slovem bez jádra, které zůstává, ve 23 %. Kusy `al`, `sal`, `sol`, `sor` se v té kontrole chovají jako slova (17 až 40 %); práh je vzal těsně.
+- **Obstál v kontrole se zamíchanými znaky:** rukopis od všech čtyř textů beze slov pozná 12 měr z 36 (očištěný text 11, opatrný řez 14, volný 16, na samostatná slova 14) a z jedenácti měr, které platí v očištěném textu, drží 9. Podíl slov psaných jednou v něm ale rukopis od slov losovaných podle dvou znaků neodliší (63 % proti 65 %), stejně jako v psaném a očištěném textu.
+- **Podobá se psanému textu, ne řezům:** různých slov v 9 000 je 1 418 (psaný 1 732, na samostatná slova 906), návaznost slov 0,010 bitu (psaný 0,005, opatrný řez 0,031), čtyři nejčastější jádra 55 % slov (psaný 54 %, opatrný řez 70 %).
+- **Stroj:** kusy se učí z textu stroje stejným měřením, slova stojící samostatně také. Stroje proti téhle podobě zatím změřené nejsou.
+- **Kruh:** co je bucket, je model, na kterém podoba stojí. Jestli slovo bucket je, se na ní testovat nedá; dá se testovat to, co je mezi buckety (stav, pořadí, bity na jednotku).
+- **Podrobně:** [bucket korpus](../pozorovani/bucket_korpus.md), včetně toho, proč kusem není slovo s jádrem (`che`, `cho`) a co dělá práh.
+
 ## Rozdělený do konce (jen studie)
 
 Horní mez: každé slovo mimo vzorec se rozdělí na slova vzorce, na nejméně kusů, při shodě na ty častější (pravidlo ze `scripts/words_once.py`, test hlídá, že dává do slova totéž).
@@ -115,6 +134,7 @@ Každý řádek tabulky `data/corpus/tokens.tsv` má od 5. 10. čtyři další s
 - **Slovo rozdělené značkou:** na f34r.9 stojí `qod<->ar<->ch…`; čtenář z toho dělá tři slova ve třech kusech, jako starý čtenář přepisu. Kusů o jediném slově je 193 z 1 368 kusů přerušených řádků.
 - **Kontrola sloupců:** první slovo za kresbou začíná na `d`, `y`, `s` (po glyfech, `sh` není `s`) ve 41,6 %, první slovo řádku mimo začátek odstavce ve 48,3 %, slovo uvnitř týchž řádků v 15,6 %; recenze z 6. 10. má jinou cestou 41,5 / 48,5 / 15,7 %.
 - **Vzorky:** [tabulky](tabulky.md) mají tři vzorky navíc: B souvislý (řádky bez přerušení v receptech, na stránkách s textem a v lázních; 18 490 slov očištěného textu), A nepřerušené (7 627) a A přerušené (3 358).
+- **Jen hutný text** (od 6. 10. 2026, k [bucket korpusu](#bucket-korpus)): čtyři další vzorky berou všechny řádky odstavců, které kresba nepřerušuje, na kterékoli stránce: hutné B (21 218 slov očištěného textu z 22 873) a hutný text rukou 1 / 2 / 3 (6 888 / 9 495 / 11 411 slov z 10 246 / 10 711 / 11 591). Ruce 1 tedy zůstanou dvě třetiny textu, ruce 3 skoro všechno. Je to výběr řádků, ne vrstva: každá podoba se dá měřit na celém textu i jen na hutném.
 
 ## Co se korpusem nestalo
 
@@ -133,13 +153,13 @@ Prvních 20 000 slov odstavců B:
 | opatrně rozdělený | 1 708 | 63 % | 5,4 % |
 | volně rozdělený | 1 317 | 53 % | 3,5 % |
 | na samostatná slova | 1 574 | 57 % | 4,5 % |
+| bucket korpus | 2 582 | 63 % | 8,2 % |
 | do konce (jen studie) | 989 | 41 % | 2,0 % |
 
 ## Co ještě není vrstva
 
-Pět úprav, které jsou samy hypotézou o tom, co písař dělal. Každá potřebuje vlastní kontrolu, než se stane korpusem:
+Čtyři úpravy, které jsou samy hypotézou o tom, co písař dělal. Každá potřebuje vlastní kontrolu, než se stane korpusem (pátá, [bucket korpus](#bucket-korpus), je od 6. 10. 2026 postavená):
 
-- **Bucket korpus** (návrh RemoteFox, 6. 10. 2026; [popis a důvody](../../ZNACKY.md#bucket-korpus-navrh)). Šestá podoba, kde je každá jednotka právě jeden bucket začátek, jádro, koncovka: slovo ze dvou bucketů se rozdělí, kus, který bucket není, se přilepí k sousedovi (dopředu, jak to dělá rukopis), a měří se jen hutný text bez řádků přerušených kresbou. Dnešní podoby tohle nedělají: psaný text má slitá slova o dvou bucketech a řezy naopak vyrábějí kusy bez jádra (jednotek bez jádra je 16 % v psaném textu a 23 až 31 % po řezech). Hypotézou je tu dělení slova samo a rozhodnutí, kdy je jednotka bez jádra bucket (`daiin` ano; `ol`, `or`, `ar` podle toho, jestli stojí většinou samy). Zatím nepostaveno.
 - **Konec řádku.** Poslední slovo řádku je psané jednou dvakrát častěji než slovo uvnitř. Může to být zkracování, když dochází místo. Od 5. 10. má korpus pro konec řádku pomocnou vrstvu `ends` (sloupce `end`, `restored`, `careful_restored`, `loose_restored` v `data/corpus/tokens.tsv`): poslední slovo řádku na `-m`, jehož tvar na `-r` nebo `-l` je uvnitř řádků běžný, označí, a jen v 15 případech z 381 rozhodne, který znak by tam byl. Do čtyř korpusů měření nepatří, protože není jisté, že se na konci řádku něco mění ([dokument](../pozorovani/konec_radku_m.md), `docs/FAKTA.md` A30, A31).
 - **Počet čárek.** `aiin` proti `aiiin`, `ee` proti `eee`. Může to být chyba v počítání tahů, ale taky to může nést obsah.
 - **Pravopis ruky.** Ruka 1 píše `ain`, `or`, `cho`, kde ruce 2 a 3 píšou `aiin`, `ol`, `cheo`.

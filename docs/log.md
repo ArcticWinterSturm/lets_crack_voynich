@@ -3749,3 +3749,15 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - na samostatná slova, 12 000 slov, měr z 36: kus B 35; slabika vlastní 18 (latina) a 21 (italština); málo 15 a 17; stojí 12 a 15; slovo vlastní 15 a 15; 68 políček 7 až 8.
 - čtení zpět: vlastní políčko 100 %; 68 políček slabika 53 až 64 %, slovo 34 až 51 %.
 - → otáčení schová pořadí řeči; šev a vazbu na jádro nedělá.
+
+### Bucket korpus (`scripts/corpus.py` vrstva `bucket`, `scripts/word_bits.py`, `extreme_corpora.py earn`; `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`; FAKTA A49; návrh RemoteFox, stavěl agent)
+
+- kus = slovo bez jádra slité s dalším slovem ve víc než 50 % z aspoň 20 míst: `d` 98 %, `o` 95 %, `l` 89 %, `qo` 87 %, `r` 71 %, `s` 70 %, `ol` 68 %, `sol` 64 %, `sal` 55 %, `al` 55 %, `y` 52 %, `sor` 52 %; zůstávají `dal` 49 %, `qol` 47 %, `dy` 35 %, `or` 32 %, `ar` 29 %, `dar` 20 %, `dain` 2 %.
+- text odstavců: psaný 34 390 jednotek, na samostatná slova 38 717, bucket 34 730; slepeno 3 999 kusů do 3 496 jednotek, z toho 2 194 přes mezeru, 536 dozadu.
+- známé hranice: jednotky celé 96,8 %; slité hranice nalezeny 78,1 %; zvlášť psané kusy přilepeny 77,7 %; řez uvnitř slova 0,33 %.
+- plané zásahy: 652 z 1 794 slepení přes mezeru na dvojicích, které rukopis slitě nepíše nikdy; kusy 63,7 % jinde jako jedno slovo, kontrolní slova bez jádra 23,3 %; `al` 39,7 %, `sal` 23,3 %, `sol` 20,0 %, `sor` 16,7 %.
+- zkouška podoby: 12 měr z 36, z jedenácti měr očištěného textu drží 9; slova jednou 62,7 % proti 64,9 % u řetězu řádu 2.
+- bity, B, prvních 20 000 (jednotka / začátek / jádro / koncovka; voleb jádra; bez jádra): psaný 8,91 / 2,05 / 4,64 / 2,22; 25; 16,3 %. Očištěný 8,72 / 2,01 / 4,48 / 2,23; 22; 16,8 %. Opatrný 7,50 / 1,92 / 3,41 / 2,16; 11; 31,2 %. Volný 7,38 / 2,00 / 3,15 / 2,24; 9; 29,8 %. Na samostatná slova 7,94 / 1,97 / 3,68 / 2,29; 13; 23,0 %. Bucket 8,57 / 2,06 / 4,26 / 2,25; 19; 14,8 %.
+- ruce 1 / 2 / 3, voleb jádra: psaný 35 / 17 / 34; na samostatná slova 17 / 10 / 17; bucket 22 / 14 / 25. Hutný text B: 27 / 13 / 20.
+- práh 60 %: 8 kusů, jádro B 4,06 bitu (17 voleb); bez podmínky „bez jádra“ 63 kusů.
+- → šest desetin poklesu jádra po řezu dělaly kusy bez jádra; pomůcka se chová jako 19 × 4 × 5, ne 13 × 4 × 5.

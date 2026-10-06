@@ -34,6 +34,27 @@ standing  to the end: the fewest pieces, ties by the commonest pieces (the rule 
           pattern is cut only when it is wholly a chain of written words that stand COMMON times and more in
           the text of paragraphs, and stays whole otherwise. The truth lies between the two. Control printed by
           build: words of the pattern that stand next to each other, glued by two and by three and cut again.
+bucket    Every unit one bucket beginning + core + ending (RemoteFox, 6 Oct 2026, ZNACKY.md): the cut into
+          standing words, and then every piece glued to its neighbour. A piece is a word without a core (an
+          ending alone, a beginning alone, or a beginning and an ending: l, ol, o, d) that the manuscript
+          mostly writes together with the word behind it, measured the way scripts/glued_words.py measures
+          its list, for every word: together are the written words outside the pattern that begin with it
+          and whose rest is a word of the pattern, apart the places where it stands in front of a word of
+          the pattern and the two would not be one word of the pattern. A word without a core met MET_FLOOR
+          times and more and written together in more than MOSTLY of them is a piece (l, r, ol, al, o, d);
+          or, ar, daiin, dy stay words. A word with a core is a bucket whatever its share: for che, cho,
+          cheo the measure counts every word outside the pattern that begins with them (chodaiin, choky),
+          and taken for pieces they glue lines of words written apart into one unit (build prints the rule
+          without that condition). The pieces are learned on the text of paragraphs without noise, on the
+          stems with the free variants merged. A piece goes to the unit behind it in its piece of writing,
+          several pieces in a row to
+          the same one; at the end of the piece of writing (the end of the line, a drawing) to the unit
+          before it. The glued unit stands in the row of the word it was glued to and the row of the piece
+          holds nothing, so the layer needs the layer noise (the neighbours are the words left without it)
+          and reads back only over a whole piece of writing. What is one bucket is the model itself: the
+          layer cannot test it. Controls printed by build: a text with known boundaries (words of the
+          pattern glued with the shares of the manuscript, as scripts/unglued.py check), and the units
+          glued across a space that the manuscript never writes as one word.
 merged    The free variants merged as lines.voynich_paragraphs does (t->k, f->p, sh->ch, ii/iii->i...). Not
           stored, applied on reading.
 
@@ -60,13 +81,17 @@ from __future__ import annotations
 import re
 import sys
 import math
+import random
 import functools
+import word_parts
 from pathlib import Path
 from lines import GLYPHS
 from slot_rings import cut
 from q_marker import LOCUS
 from variants import merge
 from unglued import fits
+from unglued import glue
+from unglued import Cutter
 from unglued import cut_by
 from q_marker import tokenize
 from q_marker import PAGE_VAR
@@ -78,13 +103,19 @@ from q_marker import ALTERNATIVE
 from q_marker import PAGE_HEADER
 from dataclasses import fields
 from dataclasses import dataclass
+from unglued import glue_rates
 from q_marker import INLINE_COMMENT
 from unglued import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")
-LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "pieces", "standing", "ends", "merged")
-CUTS = ("careful", "loose", "pieces", "standing")
+LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "pieces", "standing", "bucket", "ends", "merged")
+CUTS = ("careful", "loose", "pieces", "standing", "bucket")
+WHOLE_LINE = ("pieces", "standing", "bucket")
+MOSTLY = 0.5
+MET_FLOOR = 20
+MOSTLY_SWEEP = (0.4, 0.5, 0.6)
+CHECK_HANDS = "23"
 RARE = set("gxvbjzuch")
 ENRICHED = 1.5
 GLYPH_FLOOR = 20
@@ -105,6 +136,7 @@ STACKS = (
     ("and cut carefully", ("noise", "letters", "careful")),
     ("and cut loosely", ("noise", "letters", "loose")),
     ("and cut into standing words", ("noise", "letters", "standing")),
+    ("and cut into buckets", ("noise", "letters", "bucket")),
     ("and cut to the end", ("noise", "letters", "pieces")),
     ("cut carefully only", ("careful",)),
     ("cut loosely only", ("loose",)),
@@ -140,6 +172,7 @@ def build() -> None:
         row.pieces, row.standing = cuts_to_the_end(pattern, alone, row.written, row.noise)
         row.pieces_stem, row.standing_stem = cuts_to_the_end(pattern, alone, row.stem, row.noise)
 
+    glued_pieces = mark_buckets(rows)
     TABLE.parent.mkdir(exist_ok=True)
     names = [f.name for f in fields(Token)]
     TABLE.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
@@ -150,6 +183,8 @@ def build() -> None:
     lines_of_text = {(row.page, row.locus): row.broken for row in rows if row.kind == "P"}
     print(f"lines of the text of paragraphs {len(lines_of_text)}, broken by a drawing {sum(lines_of_text.values())}; pieces of writing {len({(row.page, row.locus, row.part) for row in rows if row.kind == 'P'})}")
     check_pieces(pattern, alone, text)
+    told_buckets(rows, glued_pieces)
+    check_buckets(text)
 
 
 def read_source() -> list[Token]:
@@ -377,6 +412,280 @@ def check_pieces(pattern: PatternCut, alone: frozenset[Word], text: list[Token])
     print(f"  words outside the pattern in the text of paragraphs: {len(outside)} of {len(text)} ({len(outside) / len(text):.1%}); the layer pieces cuts all of them, the layer standing {sum(len(pattern.into_words(w, alone)) > 1 for w in outside)}")
 
 
+def mark_buckets(rows: list[Token]) -> frozenset[Word]:
+    """
+    The columns bucket and bucket_stem: the cut into standing words with every piece glued to its neighbour in
+    its piece of writing. Gives the pieces.
+    """
+    kept = [row for row in rows if row.noise == "-"]
+    pieces = pieces_of(glued_ahead(stems_of(writing([row for row in kept if row.kind == "P"]))))
+    for row in rows:
+        row.bucket, row.bucket_stem = row.standing, row.standing_stem
+
+    for part in writing(kept):
+        for column, source in (("bucket", "standing"), ("bucket_stem", "standing_stem")):
+            for row, units in zip(part, into_buckets([getattr(row, source).split() for row in part], pieces)):
+                setattr(row, column, " ".join(units))
+    return pieces
+
+
+def writing(rows: list[Token]) -> list[list[Token]]:
+    """
+    The rows by pieces of writing: the line, or the part of a line on one side of a drawing.
+    """
+    out: dict[tuple[str, str, int], list[Token]] = {}
+    for row in rows:
+        out.setdefault((row.page, row.locus, row.part), []).append(row)
+    return list(out.values())
+
+
+def stems_of(pieces_of_writing: list[list[Token]]) -> list[list[Word]]:
+    return [[glyphs_of(row.stem, True) for row in part] for part in pieces_of_writing]
+
+
+def glued_ahead(lines: list[list[Word]]) -> dict[Word, tuple[int, int]]:
+    """
+    For every word of the pattern, how often it is written together with the word behind it and how often
+    apart, where the two can be told: together are the written words outside the pattern that begin with it
+    and whose rest is a word of the pattern, apart the places where it stands in front of a word of the pattern
+    and the two glued would not be a word of the pattern. The measure of scripts/glued_words.py, for every word.
+    """
+    together, apart = Counter(), Counter()
+    for word, n in Counter(word for line in lines for word in line).items():
+        if fits(word):
+            continue
+
+        for k in range(1, len(word)):
+            if fits(word[:k]) and fits(word[k:]):
+                together[word[:k]] += n
+
+    for line in lines:
+        for first, second in zip(line, line[1:]):
+            if fits(first) and fits(second) and not fits(first + second):
+                apart[first] += 1
+    return {word: (together[word], apart[word]) for word in together.keys() | apart.keys()}
+
+
+def pieces_of(met: dict[Word, tuple[int, int]], mostly: float = MOSTLY) -> frozenset[Word]:
+    return frozenset(word for word in mostly_glued(met, mostly) if without_core(word))
+
+
+def mostly_glued(met: dict[Word, tuple[int, int]], mostly: float = MOSTLY) -> frozenset[Word]:
+    return frozenset(word for word, (together, apart) in met.items() if together + apart >= MET_FLOOR and together > mostly * (together + apart))
+
+
+def without_core(word: Word) -> bool:
+    """
+    An ending alone, a beginning alone, or a beginning and an ending. word_parts gives a beginning that stands
+    alone to the core, because it takes a beginning only off a longer word.
+    """
+    return word in word_parts.PREFIXES or not word_parts.split(word)[1]
+
+
+def buckets_of(written: list[list[str]], pieces: frozenset[Word]) -> list[Bucket]:
+    """
+    One piece of writing, given as its written words and each of them as its units, made into buckets: a piece
+    goes to the next unit that is not a piece, the pieces left at the end to the last bucket; a piece of
+    writing of nothing but pieces is one unit that is no bucket.
+    """
+    out: list[Bucket] = []
+    waiting: list[tuple[int, str]] = []
+    for at, units in enumerate(written):
+        for unit in units:
+            if glyphs_of(unit, True) in pieces:
+                waiting.append((at, unit))
+                continue
+
+            out.append(Bucket("".join(piece for _, piece in waiting) + unit, at, [k for k, _ in waiting] + [at], len(waiting)))
+            waiting = []
+
+    if waiting and out:
+        out[-1].text += "".join(piece for _, piece in waiting)
+        out[-1].rows += [k for k, _ in waiting]
+        out[-1].pieces += len(waiting)
+        out[-1].back = len(waiting)
+    elif waiting:
+        out.append(Bucket("".join(piece for _, piece in waiting), waiting[0][0], [k for k, _ in waiting], len(waiting), hosted=False))
+    return out
+
+
+def into_buckets(written: list[list[str]], pieces: frozenset[Word]) -> list[list[str]]:
+    """
+    The buckets of one piece of writing as the units every written word holds: a bucket stands with the word
+    its pieces were glued to, and a word whose units all went to a neighbour holds nothing.
+    """
+    out: list[list[str]] = [[] for _ in written]
+    for bucket in buckets_of(written, pieces):
+        out[bucket.row].append(bucket.text)
+    return out
+
+
+def told_buckets(rows: list[Token], pieces: frozenset[Word]) -> None:
+    text = [row for row in rows if row.kind == "P" and row.noise == "-"]
+    parts = writing(text)
+    met = glued_ahead(stems_of(parts))
+    print(f"\nbucket: a piece is a word without a core met in front of a word of the pattern {MET_FLOOR} times and more and written together with it in more than {MOSTLY:.0%} of them; learned on the text of paragraphs ({len(text)} words)")
+    measured = sorted((word for word in met if sum(met[word]) >= MET_FLOOR and without_core(word)), key=lambda word: -shared(met, word))
+    print(f"  the words without a core met {MET_FLOOR} times and more: {len(measured)}, of them pieces {len(pieces)} (together / apart / share together; beginning, core, ending as word_parts reads the word)")
+    for word in measured:
+        together, apart = met[word]
+        print(f"    {''.join(word):<8}{together:>6}{apart:>6}{together / (together + apart):>6.0%}   {' '.join(word_parts.parts(word)):<12}{'piece' if word in pieces else 'stays a word'}")
+    second = glued_ahead(stems_of(writing([row for row in text if row.hand in CHECK_HANDS])))
+    named = [glyphs_of(name, True) for name in ("l", "r", "ol", "al", "or", "ar", "dy", "daiin")]
+    print(f"  the pieces of docs/FAKTA.md A17, text of paragraphs / hands {' and '.join(CHECK_HANDS)}: " + ", ".join(f"{''.join(word)} {shared(met, word):.0%} / {shared(second, word):.0%}" for word in named))
+
+    standing = [[row.standing_stem.split() for row in part] for part in parts]
+    units = sum(len(word) for part in standing for word in part)
+    print(f"\n  what the choices do: pieces, units of the text of paragraphs, units of two pieces and more, the longest unit in glyphs (cut into standing words: {units} units, as written {len(text)})")
+    variants = {f"more than {mostly:.0%}": pieces_of(met, mostly) for mostly in MOSTLY_SWEEP}
+    variants[f"learned on hands {' and '.join(CHECK_HANDS)} only"] = pieces_of(second)
+    variants["without the condition of no core (every word of the pattern)"] = mostly_glued(met)
+    for label, other in variants.items():
+        found = [bucket for part in standing for bucket in buckets_of(part, other)]
+        print(f"    {label:<62}{len(other):>3} pieces{len(found):>7} units{sum(bucket.pieces > 1 for bucket in found):>6}{max(len(glyphs_of(bucket.text, True)) for bucket in found):>4}   {' '.join(sorted(''.join(piece) for piece in other)) if len(other) < 20 else ''}")
+
+    made = [bucket for part in standing for bucket in buckets_of(part, pieces)]
+    glued = [bucket for bucket in made if bucket.pieces]
+    across = [bucket for bucket in glued if len(set(bucket.rows)) > 1]
+    print(f"\n  what the layer does to the text of paragraphs: {len(made)} units; {sum(bucket.pieces for bucket in made)} pieces glued into {len(glued)} units")
+    print(f"    units glued inside one written word (the cut into standing words taken back): {len(glued) - len(across)}")
+    print(f"    units glued across a space: {len(across)}; pieces glued to the unit before them (end of the line, a drawing): {sum(bucket.back for bucket in made)}")
+    print(f"    pieces of writing of nothing but pieces, left as one unit that is no bucket: {sum(not bucket.hosted for bucket in made)}")
+    outside = sum(not fits(glyphs_of(bucket.text, True)) for bucket in made)
+    print(f"    units outside the pattern: {outside} ({outside / len(made):.1%}); cut into standing words {sum(not fits(glyphs_of(unit, True)) for part in standing for word in part for unit in word) / units:.1%}, as written {sum(not fits(glyphs_of(row.stem, True)) for row in text) / len(text):.1%}")
+
+    written = Counter(glyphs_of(row.stem, True) for row in text)
+    print("\n  empty hits: a word in front of the next written word, the two glued; how often the manuscript writes the same two as one word, and how often the space between them is uncertain in the transliteration")
+    often = frozenset(word for word in met if sum(met[word]) >= MET_FLOOR)
+    groups = {
+        "pieces": pieces,
+        "words without a core that stay (control)": frozenset(measured) - pieces,
+        "words with a core, mostly together (not taken)": mostly_glued(met) - pieces,
+        "the other words (control)": often - mostly_glued(met) - frozenset(measured),
+    }
+    for label, kinds in groups.items():
+        seen = pairs_ahead(parts, kinds, written)
+        print(f"    {label:<48} {len(kinds):>4} types, in front of a word {seen['met']:>5}; written as one word somewhere {seen['as one'] / max(seen['met'], 1):>5.1%}, never {seen['met'] - seen['as one']:>5}; never and the word behind stands {COMMON} times and more {seen['never, common']:>5}; uncertain space {seen['uncertain'] / max(seen['met'], 1):>5.1%}")
+    for piece in sorted(pieces, key=lambda piece: -sum(met[piece])):
+        seen = pairs_ahead(parts, frozenset([piece]), written)
+        print(f"      {''.join(piece):<6} in front of a word {seen['met']:>5}; written as one word somewhere {seen['as one'] / max(seen['met'], 1):>5.1%}, never {seen['met'] - seen['as one']:>5}; uncertain space {seen['uncertain'] / max(seen['met'], 1):>5.1%}")
+    spaces = Counter(row.after for part in parts for row in part[:-1])
+    print(f"    all spaces inside pieces of writing: uncertain {spaces[','] / sum(spaces.values()):.1%}")
+
+
+def shared(met: dict[Word, tuple[int, int]], word: Word) -> float:
+    together, apart = met.get(word, (0, 0))
+    return together / max(together + apart, 1)
+
+
+def pairs_ahead(parts: list[list[Token]], kinds: frozenset[Word], written: Counter) -> Counter:
+    """
+    The written words of the given kinds that have a word behind them in their piece of writing: how many of
+    the pairs the text also writes as one word, and the kind of the space between the two.
+    """
+    seen = Counter()
+    for part in parts:
+        for row, after in zip(part, part[1:]):
+            first, second = glyphs_of(row.stem, True), glyphs_of(after.stem, True)
+            if first not in kinds:
+                continue
+
+            seen["met"] += 1
+            seen["as one"] += written[first + second] > 0
+            seen["never, common"] += written[first + second] == 0 and written[second] >= COMMON
+            seen["uncertain"] += row.after == ","
+    return seen
+
+
+def check_buckets(text: list[Token]) -> None:
+    """
+    The known answer of the layer bucket, made as scripts/unglued.py check makes its first truth: the words of
+    the pattern of hands CHECK_HANDS, glued to their neighbours with the shares the manuscript has for every
+    word (unglued.glue_rates over the loose cut). The true pieces are the words glued to the next word with a
+    share over MOSTLY that have no core, a true unit is a word with the pieces in front of it (the pieces at
+    the end of a line with the word before them). The layer is learned on the glued text alone: the words
+    standing alone, the pieces, the cut. The shares that glue the text are counted over every place a word
+    stands in, the shares the layer learns only over the places where the two words can be told apart, so
+    the two lists of pieces need not agree.
+    """
+    lines: dict[tuple[str, str], list[Word]] = {}
+    for row in text:
+        if row.hand in CHECK_HANDS:
+            lines.setdefault((row.page, row.locus), []).append(glyphs_of(row.stem, True))
+
+    loose = manuscript_cutter().loose
+    rates = glue_rates(list(lines.values()), loose)
+    glued, truth = glue([[word for word in line if fits(word)] for line in lines.values()], rates, random.Random(1))
+    true_pieces = frozenset(piece for (side, piece), rate in rates.items() if side == "front" and rate > MOSTLY and without_core(piece))
+    words = [word for line in glued for word in line]
+    pattern = PatternCut(Counter(part for word in words for part in loose(word)))
+    alone = standing_alone(words)
+    pieces = pieces_of(glued_ahead(glued))
+
+    seen = Counter()
+    for line, parts_of in zip(glued, truth):
+        true_words = ["".join(word) for parts in parts_of for word in parts]
+        true_units = [unit for units in into_buckets([[word] for word in true_words], true_pieces) for unit in units]
+        found_units = [unit for units in into_buckets([cuts_to_the_end(pattern, alone, "".join(word), "-")[1].split() for word in line], pieces) for unit in units]
+        joints, spaces = ends_of(true_words), set(ends_of(["".join(word) for word in line]))
+        true, found = spans_of(true_units), spans_of(found_units)
+        true_ends, found_ends = {end for _, end in true[:-1]}, {end for _, end in found[:-1]}
+        for joint in joints:
+            kind = ("boundary" if joint in true_ends else "piece") + (", apart" if joint in spaces else ", together")
+            seen[kind] += 1
+            seen[kind, joint in found_ends] += 1
+        seen["cut inside a word"] += len(found_ends - set(joints))
+        seen["true units"] += len(true)
+        seen["found units"] += len(found)
+        seen["units right"] += len(set(true) & set(found))
+        for word, start, end in zip(true_words, [0, *joints], [*joints, len("".join(true_words))]):
+            if glyphs_of(word, True) not in true_pieces:
+                continue
+
+            seen["pieces"] += 1
+            unit = next(span for span in true if span[0] <= start and end <= span[1])
+            if unit in found:
+                seen["piece, right"] += 1
+            elif (start in found_ends or start == 0) and (end in found_ends or end == true[-1][1]):
+                seen["piece, alone"] += 1
+            else:
+                seen["piece, elsewhere"] += 1
+
+    kinds = Counter(word for parts_of in truth for parts in parts_of for word in parts)
+    print(f"\nbucket: a text with known boundaries (hands {' and '.join(CHECK_HANDS)}, the words of the pattern glued with the shares of the manuscript; the layer learned on the glued text)")
+    print(f"  true words {sum(kinds.values())}, written words {len(words)}, true units {seen['true units']}, units of the layer {seen['found units']}; true units given back whole {seen['units right'] / seen['true units']:.1%}, units of the layer that are true units {seen['units right'] / seen['found units']:.1%}")
+    print(f"  pieces: true {len(true_pieces)} types ({sum(kinds[piece] for piece in true_pieces)} words), learned {len(pieces)} types; true and learned {len(true_pieces & pieces)} ({sum(kinds[piece] for piece in true_pieces & pieces)} words); learned and not true {len(pieces - true_pieces)} ({sum(kinds[piece] for piece in pieces - true_pieces)} words): {' '.join(sorted(''.join(piece) for piece in pieces - true_pieces))}")
+    print(f"    true and not learned: {' '.join(sorted(''.join(piece) for piece in true_pieces - pieces if kinds[piece]))}")
+    for kind, right, label in (
+        ("boundary, together", True, "boundaries of units written together (the cut must find them): found"),
+        ("boundary, apart", True, "boundaries of units written with a space (must stay): kept"),
+        ("piece, apart", False, "pieces written apart from their word (must be glued): glued"),
+        ("piece, together", False, "pieces written together with their word (must stay): kept"),
+    ):
+        print(f"  {label} {seen[kind, right]} of {seen[kind]} ({seen[kind, right] / max(seen[kind], 1):.1%})")
+    print(f"  cuts inside a true word: {seen['cut inside a word']} ({seen['cut inside a word'] / sum(kinds.values()):.2%} of the true words)")
+    print(f"  true pieces: {seen['pieces']}; in the right unit {seen['piece, right'] / seen['pieces']:.1%}, left standing alone {seen['piece, alone'] / seen['pieces']:.1%}, in another unit {seen['piece, elsewhere'] / seen['pieces']:.1%}")
+
+
+def ends_of(words: list[str]) -> list[int]:
+    """
+    The places in a line, counted in characters of the transliteration, where a word ends and another begins.
+    """
+    out, at = [], 0
+    for word in words[:-1]:
+        at += len(word)
+        out.append(at)
+    return out
+
+
+def spans_of(units: list[str]) -> list[tuple[int, int]]:
+    out, at = [], 0
+    for unit in units:
+        out.append((at, at + len(unit)))
+        at += len(unit)
+    return out
+
+
 def table() -> None:
     rows = tokens()
     samples = {
@@ -411,8 +720,13 @@ def tokens() -> tuple[Token, ...]:
 
 def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
     """
-    The words one row gives under the layers: none when the noise layer drops it, several when it is cut.
+    The words one row gives under the layers: none when the noise layer drops it, several when it is cut. Under
+    the layer bucket a row gives the units glued to its word and none when its word was glued to a neighbour.
     """
+    form = [layer for layer in CUTS if layer in layers]
+    if len(form) > 1 or (form and form[0] in WHOLE_LINE and "ends" in layers) or ("bucket" in form and "noise" not in layers):
+        raise ValueError(f"layers {layers} do not go together")
+
     if "noise" in layers and token.noise != "-":
         return []
 
@@ -420,9 +734,6 @@ def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
         return []
 
     kept = "restored" if "ends" in layers and decided(token) else "stem" if "letters" in layers else ""
-    form = [layer for layer in CUTS if layer in layers]
-    if len(form) > 1 or (form and form[0] in ("pieces", "standing") and "ends" in layers):
-        raise ValueError(f"layers {layers} do not go together")
 
     text = getattr(token, f"{form[0]}_{kept}" if kept else form[0]) if form else getattr(token, kept or "written")
     return [glyphs_of(part, "merged" in layers) for part in text.split()]
@@ -521,10 +832,28 @@ class Token:
     standing: str = ""
     pieces_stem: str = ""
     standing_stem: str = ""
+    bucket: str = ""
+    bucket_stem: str = ""
 
     def __post_init__(self) -> None:
         self.stem = self.stem or self.written
         self.restored = self.restored or self.written
+
+
+@dataclass
+class Bucket:
+    """
+    One unit of the layer bucket in a piece of writing: its text, the written word it stands with, the written
+    words its units came from, how many of its units are pieces and how many of those were glued to it from
+    behind. A unit made of pieces alone is not hosted.
+    """
+
+    text: str
+    row: int
+    rows: list[int]
+    pieces: int = 0
+    back: int = 0
+    hosted: bool = True
 
 
 class PatternCut:
