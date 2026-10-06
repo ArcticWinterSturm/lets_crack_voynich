@@ -1,0 +1,104 @@
+
+##### free variants as written: 4056 lines, 1125 with an extra glyph
+
+=== hands 123
+  whole, 1 apart                       pairs  3150  the same   230 ( 7.3%)  awaited   434.3 ± 17.9  z  -11.4  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs  2480  the same   393 (15.8%)  awaited   344.5 ± 15.8  z   +3.1  dealt anew as few or fewer 100.0%
+  word, 1 apart                        pairs  3150  the same   309 ( 9.8%)  awaited   445.1 ± 17.7  z   -7.7  dealt anew as few or fewer 0.0%
+  word, 2 apart                        pairs  2480  the same   393 (15.8%)  awaited   352.2 ± 15.9  z   +2.6  dealt anew as few or fewer 99.4%
+  plain, 1 apart                       pairs  1717  the same   125 ( 7.3%)  awaited   263.9 ± 13.3  z  -10.5  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs  1359  the same   259 (19.1%)  awaited   211.6 ± 12.3  z   +3.8  dealt anew as few or fewer 100.0%
+  extra, 1 apart                       pairs   204  the same    38 (18.6%)  awaited    49.9 ±  5.7  z   -2.1  dealt anew as few or fewer 1.9%
+  extra, 2 apart                       pairs   179  the same    50 (27.9%)  awaited    48.2 ±  5.4  z   +0.3  dealt anew as few or fewer 65.5%
+  has extra, 1 apart                   pairs  3150  the same  1921 (61.0%)  awaited  1916.7 ± 21.9  z   +0.2  dealt anew as few or fewer 58.8%
+  has extra, 2 apart                   pairs  2480  the same  1538 (62.0%)  awaited  1519.0 ± 20.2  z   +0.9  dealt anew as few or fewer 83.7%
+
+=== hands 1
+  whole, 1 apart                       pairs  1214  the same    61 ( 5.0%)  awaited   149.6 ± 10.9  z   -8.2  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs   993  the same   143 (14.4%)  awaited   123.2 ± 10.0  z   +2.0  dealt anew as few or fewer 97.9%
+  word, 1 apart                        pairs  1214  the same   100 ( 8.2%)  awaited   175.0 ± 10.7  z   -7.0  dealt anew as few or fewer 0.0%
+  word, 2 apart                        pairs   993  the same   153 (15.4%)  awaited   143.9 ± 10.3  z   +0.9  dealt anew as few or fewer 82.0%
+  plain, 1 apart                       pairs   687  the same    33 ( 4.8%)  awaited    99.1 ±  8.4  z   -7.9  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs   570  the same    98 (17.2%)  awaited    84.4 ±  8.0  z   +1.7  dealt anew as few or fewer 94.8%
+  extra, 1 apart                       pairs    59  the same    11 (18.6%)  awaited    12.8 ±  2.7  z   -0.7  dealt anew as few or fewer 31.6%
+  extra, 2 apart                       pairs    59  the same    16 (27.1%)  awaited    16.6 ±  3.0  z   -0.2  dealt anew as few or fewer 48.4%
+  has extra, 1 apart                   pairs  1214  the same   746 (61.4%)  awaited   749.9 ± 12.8  z   -0.3  dealt anew as few or fewer 41.6%
+  has extra, 2 apart                   pairs   993  the same   629 (63.3%)  awaited   614.0 ± 11.4  z   +1.3  dealt anew as few or fewer 90.9%
+
+=== hands 2
+  whole, 1 apart                       pairs  1060  the same    92 ( 8.7%)  awaited   165.4 ± 10.8  z   -6.8  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs   902  the same   167 (18.5%)  awaited   141.0 ±  9.7  z   +2.7  dealt anew as few or fewer 99.7%
+  word, 1 apart                        pairs  1060  the same   111 (10.5%)  awaited   156.2 ± 10.7  z   -4.2  dealt anew as few or fewer 0.0%
+  word, 2 apart                        pairs   902  the same   166 (18.4%)  awaited   132.1 ±  9.5  z   +3.6  dealt anew as few or fewer 99.9%
+  plain, 1 apart                       pairs   570  the same    52 ( 9.1%)  awaited   101.1 ±  8.1  z   -6.0  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs   474  the same   115 (24.3%)  awaited    84.6 ±  7.5  z   +4.0  dealt anew as few or fewer 100.0%
+  extra, 1 apart                       pairs    93  the same    20 (21.5%)  awaited    24.9 ±  4.0  z   -1.2  dealt anew as few or fewer 13.3%
+  extra, 2 apart                       pairs    69  the same    23 (33.3%)  awaited    18.3 ±  3.7  z   +1.3  dealt anew as few or fewer 92.0%
+  has extra, 1 apart                   pairs  1060  the same   663 (62.5%)  awaited   646.6 ± 12.8  z   +1.3  dealt anew as few or fewer 90.2%
+  has extra, 2 apart                   pairs   902  the same   543 (60.2%)  awaited   552.4 ± 11.9  z   -0.8  dealt anew as few or fewer 23.7%
+
+=== hands 3
+  whole, 1 apart                       pairs   876  the same    77 ( 8.8%)  awaited   119.6 ±  9.5  z   -4.5  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs   585  the same    83 (14.2%)  awaited    79.6 ±  7.9  z   +0.4  dealt anew as few or fewer 70.7%
+  word, 1 apart                        pairs   876  the same    98 (11.2%)  awaited   114.7 ±  9.3  z   -1.8  dealt anew as few or fewer 2.5%
+  word, 2 apart                        pairs   585  the same    74 (12.6%)  awaited    75.6 ±  7.7  z   -0.2  dealt anew as few or fewer 43.5%
+  plain, 1 apart                       pairs   460  the same    40 ( 8.7%)  awaited    63.3 ±  7.3  z   -3.2  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs   315  the same    46 (14.6%)  awaited    43.2 ±  5.9  z   +0.5  dealt anew as few or fewer 73.1%
+  extra, 1 apart                       pairs    52  the same     7 (13.5%)  awaited    12.3 ±  3.0  z   -1.8  dealt anew as few or fewer 5.7%
+  extra, 2 apart                       pairs    51  the same    11 (21.6%)  awaited    13.3 ±  3.0  z   -0.8  dealt anew as few or fewer 27.4%
+  has extra, 1 apart                   pairs   876  the same   512 (58.4%)  awaited   520.9 ± 12.0  z   -0.7  dealt anew as few or fewer 25.0%
+  has extra, 2 apart                   pairs   585  the same   366 (62.6%)  awaited   351.9 ± 10.1  z   +1.4  dealt anew as few or fewer 93.1%
+
+##### free variants merged: 4056 lines, 1125 with an extra glyph
+
+=== hands 123
+  whole, 1 apart                       pairs  3150  the same   239 ( 7.6%)  awaited   467.6 ± 18.7  z  -12.2  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs  2480  the same   423 (17.1%)  awaited   369.6 ± 16.4  z   +3.3  dealt anew as few or fewer 99.9%
+  word, 1 apart                        pairs  3150  the same   395 (12.5%)  awaited   551.4 ± 18.7  z   -8.4  dealt anew as few or fewer 0.0%
+  word, 2 apart                        pairs  2480  the same   480 (19.4%)  awaited   433.9 ± 17.4  z   +2.7  dealt anew as few or fewer 99.5%
+  plain, 1 apart                       pairs  1717  the same   130 ( 7.6%)  awaited   284.2 ± 14.5  z  -10.7  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs  1359  the same   281 (20.7%)  awaited   228.0 ± 13.0  z   +4.1  dealt anew as few or fewer 100.0%
+  extra, 1 apart                       pairs   204  the same    38 (18.6%)  awaited    49.9 ±  5.4  z   -2.2  dealt anew as few or fewer 1.8%
+  extra, 2 apart                       pairs   179  the same    50 (27.9%)  awaited    48.3 ±  5.3  z   +0.3  dealt anew as few or fewer 65.4%
+  has extra, 1 apart                   pairs  3150  the same  1921 (61.0%)  awaited  1918.3 ± 21.9  z   +0.1  dealt anew as few or fewer 54.9%
+  has extra, 2 apart                   pairs  2480  the same  1538 (62.0%)  awaited  1518.6 ± 19.9  z   +1.0  dealt anew as few or fewer 84.2%
+
+=== hands 1
+  whole, 1 apart                       pairs  1214  the same    65 ( 5.4%)  awaited   169.7 ± 11.4  z   -9.2  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs   993  the same   164 (16.5%)  awaited   139.5 ± 10.4  z   +2.3  dealt anew as few or fewer 99.0%
+  word, 1 apart                        pairs  1214  the same   140 (11.5%)  awaited   226.7 ± 11.7  z   -7.4  dealt anew as few or fewer 0.0%
+  word, 2 apart                        pairs   993  the same   206 (20.7%)  awaited   186.1 ± 10.8  z   +1.9  dealt anew as few or fewer 97.0%
+  plain, 1 apart                       pairs   687  the same    37 ( 5.4%)  awaited   113.7 ±  8.8  z   -8.7  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs   570  the same   115 (20.2%)  awaited    96.1 ±  8.3  z   +2.3  dealt anew as few or fewer 99.3%
+  extra, 1 apart                       pairs    59  the same    11 (18.6%)  awaited    12.6 ±  2.7  z   -0.6  dealt anew as few or fewer 35.5%
+  extra, 2 apart                       pairs    59  the same    16 (27.1%)  awaited    16.7 ±  3.0  z   -0.2  dealt anew as few or fewer 49.7%
+  has extra, 1 apart                   pairs  1214  the same   746 (61.4%)  awaited   750.2 ± 13.2  z   -0.3  dealt anew as few or fewer 39.6%
+  has extra, 2 apart                   pairs   993  the same   629 (63.3%)  awaited   613.6 ± 11.9  z   +1.3  dealt anew as few or fewer 91.3%
+
+=== hands 2
+  whole, 1 apart                       pairs  1060  the same    97 ( 9.2%)  awaited   170.4 ± 11.0  z   -6.7  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs   902  the same   174 (19.3%)  awaited   144.7 ± 10.5  z   +2.8  dealt anew as few or fewer 99.7%
+  word, 1 apart                        pairs  1060  the same   136 (12.8%)  awaited   180.4 ± 11.3  z   -3.9  dealt anew as few or fewer 0.0%
+  word, 2 apart                        pairs   902  the same   184 (20.4%)  awaited   153.0 ± 10.6  z   +2.9  dealt anew as few or fewer 99.7%
+  plain, 1 apart                       pairs   570  the same    53 ( 9.3%)  awaited   103.6 ±  8.1  z   -6.3  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs   474  the same   119 (25.1%)  awaited    86.0 ±  7.7  z   +4.3  dealt anew as few or fewer 100.0%
+  extra, 1 apart                       pairs    93  the same    20 (21.5%)  awaited    24.7 ±  3.9  z   -1.2  dealt anew as few or fewer 12.4%
+  extra, 2 apart                       pairs    69  the same    23 (33.3%)  awaited    18.4 ±  3.6  z   +1.3  dealt anew as few or fewer 92.3%
+  has extra, 1 apart                   pairs  1060  the same   663 (62.5%)  awaited   646.2 ± 12.9  z   +1.3  dealt anew as few or fewer 90.9%
+  has extra, 2 apart                   pairs   902  the same   543 (60.2%)  awaited   553.1 ± 12.3  z   -0.8  dealt anew as few or fewer 20.5%
+
+=== hands 3
+  whole, 1 apart                       pairs   876  the same    77 ( 8.8%)  awaited   127.8 ±  9.9  z   -5.1  dealt anew as few or fewer 0.0%
+  whole, 2 apart                       pairs   585  the same    85 (14.5%)  awaited    85.5 ±  8.1  z   -0.1  dealt anew as few or fewer 50.2%
+  word, 1 apart                        pairs   876  the same   119 (13.6%)  awaited   143.6 ± 10.0  z   -2.5  dealt anew as few or fewer 0.5%
+  word, 2 apart                        pairs   585  the same    90 (15.4%)  awaited    94.6 ±  8.5  z   -0.5  dealt anew as few or fewer 32.8%
+  plain, 1 apart                       pairs   460  the same    40 ( 8.7%)  awaited    66.9 ±  7.2  z   -3.7  dealt anew as few or fewer 0.0%
+  plain, 2 apart                       pairs   315  the same    47 (14.9%)  awaited    45.7 ±  6.0  z   +0.2  dealt anew as few or fewer 63.1%
+  extra, 1 apart                       pairs    52  the same     7 (13.5%)  awaited    12.4 ±  3.0  z   -1.8  dealt anew as few or fewer 4.9%
+  extra, 2 apart                       pairs    51  the same    11 (21.6%)  awaited    13.3 ±  2.8  z   -0.8  dealt anew as few or fewer 24.8%
+  has extra, 1 apart                   pairs   876  the same   512 (58.4%)  awaited   521.9 ± 12.3  z   -0.8  dealt anew as few or fewer 21.8%
+  has extra, 2 apart                   pairs   585  the same   366 (62.6%)  awaited   352.1 ± 10.2  z   +1.4  dealt anew as few or fewer 91.9%
+
+##### planted, hands 123, free variants as written
+  dealt anew (nothing to find)         pairs  3328  the same   468 (14.1%)  awaited   456.0 ± 18.4  z   +0.7  dealt anew as few or fewer 74.6%
+  a scribe avoiding the glyph above    pairs  3328  the same    31 ( 0.9%)  awaited   456.4 ± 18.5  z  -23.0  dealt anew as few or fewer 0.0%

@@ -3826,3 +3826,11 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - 1 256 řádků, 9 810 mezer. Medián v roztečích řádku: jistá mezi slovy 0,411; jistá vedle osamělého znaku 0,340; nejistá mezi slovy 0,127; nejistá vedle osamělého znaku 0,109; nejširší uvnitř slova 0,111.
 - osamělý znak uvnitř řádku (263): zvlášť z obou stran 9 %, jen od slova před 24 %, jen od slova za 18 %, z žádné 49 %; slova (7 556): 25 / 27 / 27 / 21 %.
 - → osamělé znaky textu jsou kusy sousedních slov, ne značky.
+
+### Začátek řádku proti řádku nad sebou (`scripts/line_start_under.py`, `data/line_start_under_run.txt`; FAKTA I46; hlavní relace)
+
+- všechny ruce, o řádek níž (stejných / čekáno / z): celý první znak 230 / 434,3 / −11,4; po sejmutí znaku navíc 309 / 445,1 / −7,7; bez znaku navíc 125 / 263,9 / −10,5; znak navíc 38 / 49,9 / −2,1; má znak navíc 1 921 / 1 916,7 / +0,2.
+- po rukou, celý první znak: ruka 1 61 / 149,6 / −8,2; ruka 2 92 / 165,4 / −6,8; ruka 3 77 / 119,6 / −4,5.
+- o dva řádky níž, celý první znak: 393 / 344,5 / +3,1.
+- kontroly: rozdání +0,7; zasazené vyhýbání 31 / 456,4 / −23,0.
+- → vyhýbání patří prvnímu znaku řádku jako takovému.

@@ -24,6 +24,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - **Všechna tři místa berou ze společné zásoby tvarů,** včetně vzácných znaků, které se v běžném textu skoro nevyskytují. Kruh i sloupec na f49v rozlišují stejné dva tvary znaku, který přepis píše `r` (E22).
 - **Kolo na f57v a sloupce na f66r jsou jeden arch pergamenu,** dvě vnitřní strany vnějšího archu osmé složky; kolo psala ruka 1, zbytek archu ruka 5 ([poloha listů](#kde-ty-listy-lezi-v-knize)).
 - **Jinde v rukopisu další taková řada není,** v přepisu ani na okrajích skenů (E19).
+- **Řádek nezačíná stejným znakem jako řádek nad ním:** stejný první znak pod sebou stojí 230krát místo 434, u všech tří rukou, i na korpusu a i u řádků bez znaku navíc (I46, [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast)).
 - **Pomůcka postavená podle teorie kola pořadí řeči schová a jde přitom číst zpět,** ale nedělá šev ani vazbu konce slova na jádro dalšího; rychlý pokus na latině a italštině (I39, [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus)).
 - **S krokem 2 (začátek slova podle konce předchozího) má pomůcka i šev** a pořadí zůstává schované; rukopisu je blíž, ale pořád daleko (I40, [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni)).
 - **Tři vnitřní prstence f57v (2, 3 a 4) mají největší mezeru zhruba na jednom místě** vlevo nahoře (začátky 309°, 306°, 299°); první prstenec tam mezeru nemá, ale vně kruhu nad tím místem stojí slovo `dairal`; čtyři slova z růžice míří na hranice čtvrtin řady a hlavy postav sedí uprostřed čtvrtin ([sken](#co-ukazal-sken-f57v-v-plnem-rozliseni)).
@@ -36,6 +37,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - Sloupec na f49v nejde v pořadí kruhu (E22).
 - Jednotlivé vrstvy teorie kola jako tabulka u rukou 2 a 3 nejsou: znak na začátku řádku spolehlivě, místo v řádku a arch slabě (I42). Obě kola naráz test nerozhodne.
 - Šev není jedno rozdělení začátků posunuté po kruhu (I43).
+- „Znak, který si písař vymyslí proti řádku nad sebou“ není znak, který korpus odděluje jako přidaný navíc: vyhýbání znaku nad sebou patří prvnímu znaku řádku jako takovému (I46).
 - Osamělé znaky v běžném textu nejsou značky jako na kole: na skenech stojí zvlášť z obou stran jen 9 % z nich, obyčejná slova ve 25 % (I45).
 - První lamač vlastní pomůcku z jejího výstupu nerozlouskl: četnosti samy kolo neurčí (I41, [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac)).
 - Značka před řádkem na f49v o obsahu řádku nic měřitelného neříká; test by ale viděl jen vliv na polovinu slov řádku (E18).
@@ -382,6 +384,7 @@ Znak přidaný navíc před první slovo řádku je vlastní téma. Popsaný je 
 | Čím se znak navíc řídí? | Zčásti prvním znakem slova, před kterým stojí: 0,447 bitu z 2,16, zamíchané 0,039 (před `ch` je to `y` nebo `d`, před `o` `s`, před `a` `t`). Začátek slova a ruka vysvětlí asi 0,6 bitu, zbylých asi 1,6 neurčuje nic, co jsme měřily. Chová se jako kus slova, ne jako značka řádku. | A23 | tamtéž |
 | Je znak navíc „konec slova, které tam není“, tedy šev? | Ne. Uvnitř řádku končí slovo před `ch` na `y`, `n`, `l` nebo `r`; `n`, `l`, `r` jako znak navíc nestojí nikdy. Po `-y` začíná další slovo na `q` ve 28 %, po znaku navíc `y` nikdy. | A23 | tamtéž |
 | Jsou klíče dva, znak řádku a stránka? | Ne. Uvnitř stránky si řádky se stejným znakem nejsou podobnější (−0,6 až +2,4 odchylky); zasazený klíč nad pětinou slov test vidí s +11 až +55. Malý signál u prvního znaku všech řádků dělají první řádky odstavců. | A24 | [zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky) |
+| Vyhýbá se začátek řádku řádku nad sebou i na korpusu, a která jeho část? | Ano, silně a u všech rukou: stejný první znak pod sebou 230krát místo 434 (−11,4 odchylky). Patří to prvnímu znaku řádku jako takovému: řádky bez znaku navíc −10,5, znak navíc sám jen −2,1, a to, jestli řádek znak navíc má, se nestřídá. | I46 | [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast) |
 | Střídá se první znak řádku pod sebou? | Ano, a se směrem: stejný znak pod sebou 267krát místo čekaných 492, `q` nad `ch` 37krát a obráceně 12krát, `y` nad `d` 58krát a obráceně 33krát; nesouměrnost 130 proti 77 ± 10 (0 z 1 000 zamíchání). Pevný cyklus to není. U oddělených znaků navíc tohle střídání není, patří tedy začátkům slov, ne značce. | E20 | [zápis](#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
 | Čím řádek začíná? | První slovo řádku má začátek nebo vysoký znak v 84 % případů, uvnitř řádku v 60 %, u všech rukou stejně. Nový jev to není: celý přebytek dělají `d`, `y`, `s`, tedy tatáž čtvrtina řádků se znakem navíc spočítaná jinak (`q` a `o` je na začátku řádku míň než uvnitř). Řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe. | A25 | [zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym) |
 | Začíná se za kresbou znovu jako na začátku řádku? | Skoro. Na `d`, `y`, `s` začíná 47,9 % prvních slov řádku, 41,7 % prvních slov za kresbou uprostřed řádku (750 slov), 15,9 % slov uvnitř týchž přerušených řádků a 12,1 % slov uvnitř všech řádků. Kresba přeruší na stránkách bylin třetinu řádků. Čísla po rukou jsou v zápisu. | A35 | [zápis](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku) |
@@ -1156,6 +1159,30 @@ Meze: nejistá mezera nemůže vyjít širší než nejužší jistá mezera sv�
 
 **Soubory:** `scripts/glyph_gaps.py`, `data/glyph_gaps_run.txt`, FAKTA I45
 
+#### Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?
+
+První krok teorie: na začátku řádku si písař vymyslí znak, jiný než má řádek nad ním. Opora byla E20 (stejný první znak pod sebou 267krát místo 492), počítaná na syrovém přepisu, kde je první znak řádku jednou znak přidaný navíc a jindy obyčejný začátek slova. Spis měl jako první úkol přeměřit to na korpusu, se znakem navíc sejmutým i nesejmutým. Dvojice řádků pod sebou uvnitř odstavce (první řádek odstavce vynechán); počet dvojic se stejnou hodnotou proti hodnotám rozdaným znovu mezi řádky stránky (tisíckrát). Hodnoty: celý první znak řádku; první znak prvního slova po sejmutí znaku navíc; první znak jen u dvojic řádků, které znak navíc nemají; znak navíc jen u dvojic, které ho mají oba; a jestli řádek znak navíc vůbec má. Zasazená kontrola: písař, který se znaku nad sebou vyhýbá, a prosté rozdání.
+
+**Výsledek:** **vyhýbání platí, u všech tří rukou a silně, ale patří prvnímu znaku řádku jako takovému, ne znaku navíc.** Všechny ruce, volné tvary nesloučené:
+
+| co se porovnává | dvojic | stejných | čekáno | odchylek |
+|---|---|---|---|---|
+| celý první znak řádku | 3 150 | 230 (7,3 %) | 434 | −11,4 |
+| první znak slova po sejmutí znaku navíc | 3 150 | 309 (9,8 %) | 445 | −7,7 |
+| první znak, oba řádky bez znaku navíc | 1 717 | 125 (7,3 %) | 264 | −10,5 |
+| znak navíc, oba řádky ho mají | 204 | 38 (18,6 %) | 50 | −2,1 |
+| má řádek znak navíc? | 3 150 | 1 921 (61,0 %) | 1 917 | +0,2 |
+
+- **Po rukou:** celý první znak −8,2 / −6,8 / −4,5 odchylky (ruce 1 / 2 / 3); u ruky 1 je stejný znak pod sebou jen v 5,0 % dvojic. Řádky bez znaku navíc −7,9 / −6,0 / −3,2. Se sloučenými volnými tvary stejně (−12,2 dohromady).
+- **O dva řádky níž se znak naopak vrací** o něco častěji, než by měl (393 proti 345, +3,1 odchylky): střídání, ne jen vyhýbání.
+- **Znak navíc sám se vyhýbá jen slabě** (38 proti 50; rozdání znovu dá tak málo v 1,9 % případů) a po rukou zvlášť to průkazné není. A to, jestli řádek znak navíc má, se pod sebou nestřídá vůbec.
+- **Kontroly:** prosté rozdání +0,7, zasazené vyhýbání −23,0.
+- **Co z toho plyne pro teorii:** první krok drží v podobě „řádek nezačíná stejným znakem jako řádek nad ním“. Nedrží v podobě, kterou jsme mu dávaly my: že tím vymyšleným znakem je znak, který korpus odděluje jako přidaný navíc. Písař se vyhýbá opakování i tam, kde řádek začíná obyčejným slovem. Jestli je první znak řádku nastavení, je jím první znak řádku celý, ať je to znak navíc, nebo začátek slova; dělení korpusu na „znak navíc“ a „slovo“ tuhle věc nesleduje.
+
+Meze: nula rozdává hodnoty uvnitř stránky, takže drží oblibu stránky, ale ne polohu v odstavci; první řádky odstavců jsou vynechané. Bez recenze.
+
+**Soubory:** `scripts/line_start_under.py`, `data/line_start_under_run.txt`, FAKTA I46
+
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
@@ -1448,6 +1475,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
+- **7. 10. 2026, v noci. Začátek řádku proti řádku nad sebou.** Vyhýbání platí i na korpusu a u všech rukou (230 stejných místo 434), ale patří prvnímu znaku řádku jako takovému, ne znaku navíc (I46). Viz [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast).
 - **7. 10. 2026, po půlnoci. Osamělé znaky v textu proti skenům.** Mezery změřené z inkoustu na 68 stránkách: nejistá mezera je stejně úzká jako mezera uvnitř slova a osamělý znak stojí zvlášť z obou stran jen v 9 % případů. Značky jako na kole to nejsou (I45). Viz [zápis](#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole).
 - **6. 10. 2026, v noci. Kolo jako abeceda nastavení.** Čtení RemoteFox: na kole je omezená sada znaků a je to sada znaků, které v knize stojí na okraji. Test s kontrolou: shoda u 21 druhů z 23, náhodou 0,01 %; výklad otevřený, „plná písmena proti tahům“ vysvětluje totéž (I44). Viz [čtení](#kolo-jako-abeceda-nastaveni) a [test](#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji).
 - **6. 10. 2026, v noci. Vrstvy teorie jednotlivě a uvnitř archu; šev jako pootočení.** Znak na začátku řádku, místo v řádku a arch jako stav tabulky u rukou 2 a 3 nejsou; tabulku, která se mění s archem i švem naráz, test přes celou ruku nevidí a uvnitř archu jen slabě, takže ta zůstává otevřená (I42). Šev není jedno rozdělení posunuté po kruhu (I43). Viz [vrstvy](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu) a [šev](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu).

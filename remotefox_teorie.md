@@ -41,7 +41,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | kolo a sloupce na f49v a f66r patří k sobě | stejná sada znaků, jiné osamělé znaky v rukopisu ji nemají; kolo a f66r jsou jeden arch | I44 |
 | stejný popisek u různých věcí | 75 slov ze 121 | I28 |
 | konec slova řídí začátek dalšího, jen uvnitř řádku | `qo-` po slově na `-y` v 52 %, jinak v 17 % | D6 |
-| znak na začátku řádku je volený | znak navíc u 24 % řádků; stejný pod sebou 267krát místo 492 | A21, E20 |
+| řádek nezačíná stejným znakem jako řádek nad ním | stejný první znak pod sebou 230krát místo 434, u všech tří rukou | I46 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
 | koncovku vyrábí pravidlo z kořene | koncovka je z velké části daná jádrem slova: 0,83 až 0,87 bitu z 2,2; předchozí slovo ji neřídí | G10, G2 |
 | čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
@@ -52,7 +52,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 |---|---|---|
 | poslední znak slova sám tabulkou neotáčí | u rukou 2 a 3 nic (8,7 proti 66, které by dala tabulka) | I36 |
 | znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
-| znak navíc se znaku nad sebou nevyhýbá a nejde v pořadí řady | stejný pod sebou ve 29 %, tolik co náhodou | A23 |
+| vymyšlený znak není „znak navíc“ | vyhýbání patří prvnímu znaku řádku jako takovému, i u řádků bez znaku navíc; znak navíc sám se vyhýbá jen slabě a nejde v pořadí řady | I46, A23 |
 | šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
 | pomůcka nepíše text jako rukopis | 10 až 25 měr z 36, kus rukopisu má 34 až 36 | I39, I40 |
 | doslovné kolo text nepřečte | pokryje desetinu slov a polovinu až dvě třetiny znaků | I32 |
