@@ -26,150 +26,150 @@ first glyph                          classes 12  H0 2.856  I1 0.071  I2 0.132  c
 
 == cleaned, hand 1: 1169 lines, 6879 words inside lines
 ending                               classes 16  H0 3.391  I1 0.077  I2 0.361  chains 0.309 ± 0.009  excess +0.052 (+5.7 sd)  lines shuffled +0.037
-   planted wheel, 0% of places random classes 16  H0 3.942  I1 0.126  I2 0.949  chains 0.591 ± 0.011  excess +0.359 (+34.0 sd)
-   planted wheel, 30% of places random classes 16  H0 3.857  I1 0.058  I2 0.636  chains 0.565 ± 0.012  excess +0.072 (+6.0 sd)
-   planted wheel, 60% of places random classes 16  H0 3.701  I1 0.040  I2 0.511  chains 0.504 ± 0.013  excess +0.007 (+0.6 sd)
-endings grouped                      classes 12  H0 3.022  I1 0.050  I2 0.217  chains 0.185 ± 0.008  excess +0.031 (+3.9 sd)  lines shuffled +0.025
-   planted wheel, 0% of places random classes 12  H0 3.551  I1 0.082  I2 0.448  chains 0.258 ± 0.009  excess +0.190 (+22.1 sd)
-   planted wheel, 30% of places random classes 12  H0 3.455  I1 0.032  I2 0.277  chains 0.253 ± 0.009  excess +0.023 (+2.6 sd)
-   planted wheel, 60% of places random classes 12  H0 3.296  I1 0.018  I2 0.243  chains 0.239 ± 0.009  excess +0.004 (+0.4 sd)
-core                                 classes 15  H0 3.072  I1 0.064  I2 0.280  chains 0.249 ± 0.009  excess +0.031 (+3.4 sd)  lines shuffled +0.031
-   planted wheel, 0% of places random classes 15  H0 3.858  I1 0.101  I2 0.839  chains 0.511 ± 0.011  excess +0.327 (+28.7 sd)
-   planted wheel, 30% of places random classes 15  H0 3.709  I1 0.052  I2 0.531  chains 0.473 ± 0.011  excess +0.058 (+5.4 sd)
-   planted wheel, 60% of places random classes 15  H0 3.548  I1 0.035  I2 0.439  chains 0.423 ± 0.012  excess +0.016 (+1.3 sd)
-beginning                            classes 7   H0 2.006  I1 0.014  I2 0.043  chains 0.033 ± 0.003  excess +0.011 (+3.5 sd)  lines shuffled +0.008
-   planted wheel, 0% of places random classes 7   H0 2.773  I1 0.023  I2 0.074  chains 0.041 ± 0.003  excess +0.033 (+9.5 sd)
-   planted wheel, 30% of places random classes 7   H0 2.644  I1 0.017  I2 0.050  chains 0.042 ± 0.004  excess +0.008 (+2.2 sd)
-   planted wheel, 60% of places random classes 7   H0 2.399  I1 0.006  I2 0.041  chains 0.043 ± 0.004  excess -0.003 (-0.7 sd)
-last glyph                           classes 9   H0 2.599  I1 0.023  I2 0.103  chains 0.083 ± 0.005  excess +0.020 (+3.7 sd)  lines shuffled +0.016
-   planted wheel, 0% of places random classes 9   H0 3.143  I1 0.059  I2 0.190  chains 0.098 ± 0.006  excess +0.092 (+16.6 sd)
-   planted wheel, 30% of places random classes 9   H0 3.072  I1 0.016  I2 0.113  chains 0.098 ± 0.006  excess +0.014 (+2.5 sd)
-   planted wheel, 60% of places random classes 9   H0 2.891  I1 0.014  I2 0.110  chains 0.099 ± 0.005  excess +0.011 (+2.1 sd)
-first glyph                          classes 12  H0 2.942  I1 0.064  I2 0.169  chains 0.146 ± 0.006  excess +0.023 (+3.6 sd)  lines shuffled +0.021
-   planted wheel, 0% of places random classes 12  H0 3.539  I1 0.067  I2 0.476  chains 0.261 ± 0.009  excess +0.215 (+25.1 sd)
-   planted wheel, 30% of places random classes 12  H0 3.433  I1 0.033  I2 0.287  chains 0.251 ± 0.008  excess +0.036 (+4.4 sd)
-   planted wheel, 60% of places random classes 12  H0 3.267  I1 0.018  I2 0.244  chains 0.235 ± 0.008  excess +0.010 (+1.3 sd)
+   planted wheel, 0% of places random classes 16  H0 3.942  I1 0.126  I2 0.949  chains 0.591 ± 0.011  excess +0.359 (+34.0 sd)  lines shuffled +0.028
+   planted wheel, 30% of places random classes 16  H0 3.860  I1 0.053  I2 0.632  chains 0.569 ± 0.012  excess +0.063 (+5.2 sd)  lines shuffled +0.018
+   planted wheel, 60% of places random classes 16  H0 3.706  I1 0.041  I2 0.534  chains 0.500 ± 0.012  excess +0.035 (+2.9 sd)  lines shuffled +0.024
+endings grouped                      classes 12  H0 3.022  I1 0.050  I2 0.217  chains 0.185 ± 0.007  excess +0.032 (+4.5 sd)  lines shuffled +0.024
+   planted wheel, 0% of places random classes 12  H0 3.539  I1 0.077  I2 0.445  chains 0.259 ± 0.008  excess +0.186 (+21.9 sd)  lines shuffled +0.010
+   planted wheel, 30% of places random classes 12  H0 3.454  I1 0.033  I2 0.295  chains 0.254 ± 0.008  excess +0.041 (+5.0 sd)  lines shuffled +0.006
+   planted wheel, 60% of places random classes 12  H0 3.328  I1 0.023  I2 0.247  chains 0.238 ± 0.008  excess +0.009 (+1.1 sd)  lines shuffled +0.009
+core                                 classes 15  H0 3.072  I1 0.064  I2 0.280  chains 0.249 ± 0.009  excess +0.031 (+3.3 sd)  lines shuffled +0.028
+   planted wheel, 0% of places random classes 15  H0 3.850  I1 0.100  I2 0.798  chains 0.503 ± 0.011  excess +0.295 (+27.3 sd)  lines shuffled +0.017
+   planted wheel, 30% of places random classes 15  H0 3.747  I1 0.053  I2 0.533  chains 0.484 ± 0.011  excess +0.049 (+4.4 sd)  lines shuffled +0.013
+   planted wheel, 60% of places random classes 15  H0 3.548  I1 0.038  I2 0.456  chains 0.426 ± 0.011  excess +0.031 (+2.8 sd)  lines shuffled +0.019
+beginning                            classes 7   H0 2.006  I1 0.014  I2 0.043  chains 0.032 ± 0.003  excess +0.011 (+3.7 sd)  lines shuffled +0.008
+   planted wheel, 0% of places random classes 7   H0 2.792  I1 0.029  I2 0.069  chains 0.041 ± 0.003  excess +0.028 (+8.0 sd)  lines shuffled +0.003
+   planted wheel, 30% of places random classes 7   H0 2.664  I1 0.011  I2 0.048  chains 0.042 ± 0.004  excess +0.007 (+1.7 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 7   H0 2.415  I1 0.005  I2 0.047  chains 0.043 ± 0.004  excess +0.004 (+1.1 sd)  lines shuffled -0.000
+last glyph                           classes 9   H0 2.599  I1 0.023  I2 0.103  chains 0.083 ± 0.005  excess +0.020 (+4.0 sd)  lines shuffled +0.013
+   planted wheel, 0% of places random classes 9   H0 3.134  I1 0.047  I2 0.174  chains 0.098 ± 0.006  excess +0.076 (+13.1 sd)  lines shuffled +0.005
+   planted wheel, 30% of places random classes 9   H0 3.063  I1 0.017  I2 0.116  chains 0.098 ± 0.005  excess +0.018 (+3.5 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 9   H0 2.914  I1 0.010  I2 0.100  chains 0.099 ± 0.006  excess +0.001 (+0.1 sd)  lines shuffled -0.001
+first glyph                          classes 12  H0 2.942  I1 0.064  I2 0.169  chains 0.146 ± 0.007  excess +0.023 (+3.3 sd)  lines shuffled +0.019
+   planted wheel, 0% of places random classes 12  H0 3.539  I1 0.065  I2 0.481  chains 0.260 ± 0.008  excess +0.221 (+26.8 sd)  lines shuffled +0.005
+   planted wheel, 30% of places random classes 12  H0 3.417  I1 0.032  I2 0.282  chains 0.253 ± 0.008  excess +0.029 (+3.6 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 12  H0 3.248  I1 0.020  I2 0.246  chains 0.233 ± 0.008  excess +0.013 (+1.6 sd)  lines shuffled +0.005
 
 == cleaned, hand 2: 1136 lines, 8154 words inside lines
-ending                               classes 16  H0 3.658  I1 0.091  I2 0.387  chains 0.354 ± 0.010  excess +0.033 (+3.4 sd)  lines shuffled +0.032
-   planted wheel, 0% of places random classes 16  H0 3.953  I1 0.110  I2 0.873  chains 0.480 ± 0.009  excess +0.393 (+45.5 sd)
-   planted wheel, 30% of places random classes 16  H0 3.890  I1 0.049  I2 0.533  chains 0.469 ± 0.010  excess +0.064 (+6.3 sd)
-   planted wheel, 60% of places random classes 16  H0 3.828  I1 0.033  I2 0.441  chains 0.447 ± 0.010  excess -0.006 (-0.6 sd)
-endings grouped                      classes 12  H0 2.968  I1 0.055  I2 0.149  chains 0.135 ± 0.006  excess +0.014 (+2.5 sd)  lines shuffled +0.017
-   planted wheel, 0% of places random classes 12  H0 3.557  I1 0.075  I2 0.412  chains 0.198 ± 0.007  excess +0.214 (+31.3 sd)
-   planted wheel, 30% of places random classes 12  H0 3.464  I1 0.032  I2 0.226  chains 0.197 ± 0.006  excess +0.028 (+4.4 sd)
-   planted wheel, 60% of places random classes 12  H0 3.277  I1 0.018  I2 0.188  chains 0.186 ± 0.006  excess +0.002 (+0.3 sd)
-core                                 classes 15  H0 2.890  I1 0.083  I2 0.189  chains 0.166 ± 0.007  excess +0.022 (+3.2 sd)  lines shuffled +0.021
-   planted wheel, 0% of places random classes 15  H0 3.827  I1 0.102  I2 0.710  chains 0.384 ± 0.008  excess +0.326 (+38.6 sd)
-   planted wheel, 30% of places random classes 15  H0 3.754  I1 0.049  I2 0.437  chains 0.382 ± 0.008  excess +0.055 (+6.5 sd)
-   planted wheel, 60% of places random classes 15  H0 3.488  I1 0.025  I2 0.342  chains 0.325 ± 0.008  excess +0.017 (+2.0 sd)
-beginning                            classes 7   H0 2.071  I1 0.016  I2 0.039  chains 0.024 ± 0.002  excess +0.014 (+6.2 sd)  lines shuffled +0.007
-   planted wheel, 0% of places random classes 7   H0 2.779  I1 0.030  I2 0.074  chains 0.031 ± 0.003  excess +0.042 (+16.0 sd)
-   planted wheel, 30% of places random classes 7   H0 2.686  I1 0.011  I2 0.048  chains 0.032 ± 0.003  excess +0.016 (+5.7 sd)
-   planted wheel, 60% of places random classes 7   H0 2.489  I1 0.005  I2 0.034  chains 0.032 ± 0.003  excess +0.001 (+0.5 sd)
-last glyph                           classes 9   H0 2.126  I1 0.021  I2 0.057  chains 0.047 ± 0.003  excess +0.009 (+2.7 sd)  lines shuffled +0.012
-   planted wheel, 0% of places random classes 9   H0 3.145  I1 0.044  I2 0.174  chains 0.074 ± 0.004  excess +0.100 (+22.9 sd)
-   planted wheel, 30% of places random classes 9   H0 2.974  I1 0.015  I2 0.106  chains 0.076 ± 0.004  excess +0.030 (+7.2 sd)
-   planted wheel, 60% of places random classes 9   H0 2.667  I1 0.010  I2 0.084  chains 0.074 ± 0.004  excess +0.010 (+2.6 sd)
-first glyph                          classes 12  H0 2.870  I1 0.085  I2 0.157  chains 0.133 ± 0.006  excess +0.024 (+3.9 sd)  lines shuffled +0.020
-   planted wheel, 0% of places random classes 12  H0 3.552  I1 0.077  I2 0.405  chains 0.198 ± 0.007  excess +0.207 (+28.7 sd)
-   planted wheel, 30% of places random classes 12  H0 3.431  I1 0.034  I2 0.229  chains 0.197 ± 0.007  excess +0.032 (+4.7 sd)
-   planted wheel, 60% of places random classes 12  H0 3.236  I1 0.014  I2 0.197  chains 0.183 ± 0.006  excess +0.014 (+2.3 sd)
+ending                               classes 16  H0 3.658  I1 0.091  I2 0.387  chains 0.355 ± 0.008  excess +0.032 (+3.9 sd)  lines shuffled +0.029
+   planted wheel, 0% of places random classes 16  H0 3.968  I1 0.157  I2 0.867  chains 0.480 ± 0.009  excess +0.388 (+45.0 sd)  lines shuffled +0.020
+   planted wheel, 30% of places random classes 16  H0 3.871  I1 0.056  I2 0.510  chains 0.461 ± 0.009  excess +0.048 (+5.4 sd)  lines shuffled +0.017
+   planted wheel, 60% of places random classes 16  H0 3.816  I1 0.031  I2 0.458  chains 0.446 ± 0.010  excess +0.012 (+1.2 sd)  lines shuffled +0.011
+endings grouped                      classes 12  H0 2.968  I1 0.055  I2 0.149  chains 0.135 ± 0.005  excess +0.014 (+2.6 sd)  lines shuffled +0.017
+   planted wheel, 0% of places random classes 12  H0 3.557  I1 0.076  I2 0.384  chains 0.198 ± 0.007  excess +0.186 (+25.3 sd)  lines shuffled +0.004
+   planted wheel, 30% of places random classes 12  H0 3.433  I1 0.031  I2 0.219  chains 0.197 ± 0.007  excess +0.022 (+3.2 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 12  H0 3.304  I1 0.022  I2 0.187  chains 0.185 ± 0.006  excess +0.002 (+0.3 sd)  lines shuffled +0.003
+core                                 classes 15  H0 2.890  I1 0.083  I2 0.189  chains 0.166 ± 0.006  excess +0.023 (+3.6 sd)  lines shuffled +0.023
+   planted wheel, 0% of places random classes 15  H0 3.852  I1 0.120  I2 0.712  chains 0.392 ± 0.009  excess +0.320 (+34.3 sd)  lines shuffled +0.013
+   planted wheel, 30% of places random classes 15  H0 3.670  I1 0.056  I2 0.412  chains 0.363 ± 0.008  excess +0.050 (+6.0 sd)  lines shuffled +0.008
+   planted wheel, 60% of places random classes 15  H0 3.478  I1 0.028  I2 0.335  chains 0.327 ± 0.008  excess +0.009 (+1.0 sd)  lines shuffled +0.011
+beginning                            classes 7   H0 2.071  I1 0.016  I2 0.039  chains 0.025 ± 0.002  excess +0.014 (+5.8 sd)  lines shuffled +0.007
+   planted wheel, 0% of places random classes 7   H0 2.781  I1 0.046  I2 0.068  chains 0.032 ± 0.003  excess +0.036 (+13.3 sd)  lines shuffled +0.003
+   planted wheel, 30% of places random classes 7   H0 2.684  I1 0.009  I2 0.043  chains 0.032 ± 0.003  excess +0.011 (+4.2 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 7   H0 2.490  I1 0.005  I2 0.035  chains 0.033 ± 0.003  excess +0.002 (+0.8 sd)  lines shuffled +0.001
+last glyph                           classes 9   H0 2.126  I1 0.021  I2 0.057  chains 0.048 ± 0.004  excess +0.008 (+2.4 sd)  lines shuffled +0.012
+   planted wheel, 0% of places random classes 9   H0 3.145  I1 0.056  I2 0.162  chains 0.074 ± 0.004  excess +0.087 (+19.4 sd)  lines shuffled +0.002
+   planted wheel, 30% of places random classes 9   H0 2.980  I1 0.017  I2 0.092  chains 0.076 ± 0.004  excess +0.016 (+3.8 sd)  lines shuffled -0.001
+   planted wheel, 60% of places random classes 9   H0 2.705  I1 0.010  I2 0.074  chains 0.075 ± 0.004  excess -0.000 (-0.1 sd)  lines shuffled +0.001
+first glyph                          classes 12  H0 2.870  I1 0.085  I2 0.157  chains 0.133 ± 0.006  excess +0.023 (+3.9 sd)  lines shuffled +0.024
+   planted wheel, 0% of places random classes 12  H0 3.558  I1 0.074  I2 0.385  chains 0.197 ± 0.007  excess +0.189 (+29.0 sd)  lines shuffled +0.007
+   planted wheel, 30% of places random classes 12  H0 3.428  I1 0.028  I2 0.234  chains 0.196 ± 0.006  excess +0.038 (+6.2 sd)  lines shuffled +0.003
+   planted wheel, 60% of places random classes 12  H0 3.224  I1 0.020  I2 0.181  chains 0.178 ± 0.006  excess +0.003 (+0.4 sd)  lines shuffled +0.003
 
 == cleaned, hand 3: 1135 lines, 9141 words inside lines
-ending                               classes 16  H0 3.680  I1 0.078  I2 0.346  chains 0.324 ± 0.009  excess +0.022 (+2.4 sd)  lines shuffled +0.029
-   planted wheel, 0% of places random classes 16  H0 3.958  I1 0.126  I2 0.819  chains 0.414 ± 0.008  excess +0.405 (+53.7 sd)
-   planted wheel, 30% of places random classes 16  H0 3.913  I1 0.049  I2 0.480  chains 0.412 ± 0.008  excess +0.068 (+8.1 sd)
-   planted wheel, 60% of places random classes 16  H0 3.830  I1 0.024  I2 0.407  chains 0.397 ± 0.008  excess +0.010 (+1.2 sd)
-endings grouped                      classes 12  H0 3.044  I1 0.052  I2 0.140  chains 0.126 ± 0.005  excess +0.014 (+2.5 sd)  lines shuffled +0.016
-   planted wheel, 0% of places random classes 12  H0 3.542  I1 0.079  I2 0.365  chains 0.167 ± 0.006  excess +0.198 (+34.9 sd)
-   planted wheel, 30% of places random classes 12  H0 3.465  I1 0.035  I2 0.213  chains 0.169 ± 0.006  excess +0.044 (+7.2 sd)
-   planted wheel, 60% of places random classes 12  H0 3.306  I1 0.018  I2 0.156  chains 0.156 ± 0.006  excess -0.000 (-0.0 sd)
-core                                 classes 15  H0 2.799  I1 0.063  I2 0.172  chains 0.155 ± 0.006  excess +0.017 (+3.1 sd)  lines shuffled +0.020
-   planted wheel, 0% of places random classes 15  H0 3.852  I1 0.107  I2 0.696  chains 0.341 ± 0.008  excess +0.355 (+44.3 sd)
-   planted wheel, 30% of places random classes 15  H0 3.701  I1 0.052  I2 0.392  chains 0.328 ± 0.007  excess +0.064 (+9.0 sd)
-   planted wheel, 60% of places random classes 15  H0 3.381  I1 0.032  I2 0.284  chains 0.276 ± 0.007  excess +0.008 (+1.1 sd)
-beginning                            classes 7   H0 1.794  I1 0.008  I2 0.024  chains 0.018 ± 0.002  excess +0.006 (+3.3 sd)  lines shuffled +0.003
-   planted wheel, 0% of places random classes 7   H0 2.786  I1 0.035  I2 0.061  chains 0.027 ± 0.002  excess +0.034 (+14.5 sd)
-   planted wheel, 30% of places random classes 7   H0 2.669  I1 0.010  I2 0.035  chains 0.027 ± 0.002  excess +0.008 (+3.1 sd)
-   planted wheel, 60% of places random classes 7   H0 2.404  I1 0.006  I2 0.031  chains 0.028 ± 0.002  excess +0.003 (+1.6 sd)
-last glyph                           classes 9   H0 2.300  I1 0.026  I2 0.051  chains 0.047 ± 0.003  excess +0.004 (+1.2 sd)  lines shuffled +0.007
-   planted wheel, 0% of places random classes 9   H0 3.139  I1 0.037  I2 0.167  chains 0.062 ± 0.004  excess +0.105 (+25.7 sd)
-   planted wheel, 30% of places random classes 9   H0 3.029  I1 0.017  I2 0.079  chains 0.065 ± 0.003  excess +0.015 (+4.3 sd)
-   planted wheel, 60% of places random classes 9   H0 2.790  I1 0.006  I2 0.065  chains 0.065 ± 0.003  excess -0.000 (-0.1 sd)
-first glyph                          classes 12  H0 2.850  I1 0.070  I2 0.133  chains 0.111 ± 0.005  excess +0.022 (+4.7 sd)  lines shuffled +0.018
-   planted wheel, 0% of places random classes 12  H0 3.540  I1 0.066  I2 0.359  chains 0.167 ± 0.006  excess +0.192 (+31.2 sd)
-   planted wheel, 30% of places random classes 12  H0 3.435  I1 0.027  I2 0.208  chains 0.168 ± 0.006  excess +0.039 (+6.5 sd)
-   planted wheel, 60% of places random classes 12  H0 3.235  I1 0.014  I2 0.175  chains 0.160 ± 0.005  excess +0.015 (+2.8 sd)
+ending                               classes 16  H0 3.680  I1 0.078  I2 0.346  chains 0.323 ± 0.008  excess +0.022 (+2.9 sd)  lines shuffled +0.027
+   planted wheel, 0% of places random classes 16  H0 3.961  I1 0.141  I2 0.815  chains 0.414 ± 0.008  excess +0.401 (+47.8 sd)  lines shuffled +0.015
+   planted wheel, 30% of places random classes 16  H0 3.893  I1 0.052  I2 0.480  chains 0.407 ± 0.008  excess +0.073 (+8.7 sd)  lines shuffled +0.011
+   planted wheel, 60% of places random classes 16  H0 3.828  I1 0.031  I2 0.417  chains 0.395 ± 0.009  excess +0.022 (+2.6 sd)  lines shuffled +0.009
+endings grouped                      classes 12  H0 3.044  I1 0.052  I2 0.140  chains 0.126 ± 0.005  excess +0.014 (+2.7 sd)  lines shuffled +0.015
+   planted wheel, 0% of places random classes 12  H0 3.534  I1 0.064  I2 0.358  chains 0.167 ± 0.005  excess +0.190 (+36.4 sd)  lines shuffled +0.003
+   planted wheel, 30% of places random classes 12  H0 3.453  I1 0.027  I2 0.204  chains 0.166 ± 0.006  excess +0.038 (+6.3 sd)  lines shuffled -0.000
+   planted wheel, 60% of places random classes 12  H0 3.321  I1 0.013  I2 0.160  chains 0.160 ± 0.005  excess -0.000 (-0.0 sd)  lines shuffled +0.002
+core                                 classes 15  H0 2.799  I1 0.063  I2 0.172  chains 0.155 ± 0.006  excess +0.017 (+3.0 sd)  lines shuffled +0.018
+   planted wheel, 0% of places random classes 15  H0 3.871  I1 0.134  I2 0.697  chains 0.343 ± 0.008  excess +0.354 (+46.0 sd)  lines shuffled +0.009
+   planted wheel, 30% of places random classes 15  H0 3.724  I1 0.050  I2 0.383  chains 0.328 ± 0.007  excess +0.055 (+7.4 sd)  lines shuffled +0.003
+   planted wheel, 60% of places random classes 15  H0 3.396  I1 0.024  I2 0.289  chains 0.280 ± 0.007  excess +0.009 (+1.2 sd)  lines shuffled +0.009
+beginning                            classes 7   H0 1.794  I1 0.008  I2 0.024  chains 0.018 ± 0.002  excess +0.006 (+3.2 sd)  lines shuffled +0.006
+   planted wheel, 0% of places random classes 7   H0 2.787  I1 0.026  I2 0.065  chains 0.027 ± 0.003  excess +0.038 (+15.2 sd)  lines shuffled +0.001
+   planted wheel, 30% of places random classes 7   H0 2.656  I1 0.019  I2 0.035  chains 0.027 ± 0.002  excess +0.008 (+3.4 sd)  lines shuffled -0.000
+   planted wheel, 60% of places random classes 7   H0 2.385  I1 0.005  I2 0.028  chains 0.028 ± 0.002  excess +0.000 (+0.1 sd)  lines shuffled -0.000
+last glyph                           classes 9   H0 2.300  I1 0.026  I2 0.051  chains 0.047 ± 0.003  excess +0.004 (+1.2 sd)  lines shuffled +0.008
+   planted wheel, 0% of places random classes 9   H0 3.144  I1 0.050  I2 0.153  chains 0.063 ± 0.004  excess +0.091 (+24.0 sd)  lines shuffled +0.002
+   planted wheel, 30% of places random classes 9   H0 3.025  I1 0.018  I2 0.084  chains 0.064 ± 0.004  excess +0.020 (+5.6 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 9   H0 2.811  I1 0.008  I2 0.065  chains 0.064 ± 0.003  excess +0.001 (+0.2 sd)  lines shuffled +0.001
+first glyph                          classes 12  H0 2.850  I1 0.070  I2 0.133  chains 0.111 ± 0.005  excess +0.022 (+4.7 sd)  lines shuffled +0.019
+   planted wheel, 0% of places random classes 12  H0 3.547  I1 0.066  I2 0.393  chains 0.168 ± 0.006  excess +0.225 (+35.7 sd)  lines shuffled -0.000
+   planted wheel, 30% of places random classes 12  H0 3.446  I1 0.031  I2 0.197  chains 0.167 ± 0.005  excess +0.030 (+5.9 sd)  lines shuffled +0.001
+   planted wheel, 60% of places random classes 12  H0 3.247  I1 0.017  I2 0.158  chains 0.161 ± 0.005  excess -0.003 (-0.5 sd)  lines shuffled +0.006
 
 == cut carefully, hand 1: 1254 lines, 8369 words inside lines
-ending                               classes 16  H0 3.385  I1 0.077  I2 0.298  chains 0.254 ± 0.008  excess +0.044 (+5.7 sd)  lines shuffled +0.030
-endings grouped                      classes 12  H0 3.050  I1 0.054  I2 0.176  chains 0.152 ± 0.006  excess +0.025 (+4.1 sd)  lines shuffled +0.016
-core                                 classes 15  H0 3.141  I1 0.071  I2 0.249  chains 0.215 ± 0.008  excess +0.034 (+4.4 sd)  lines shuffled +0.027
-beginning                            classes 7   H0 1.927  I1 0.013  I2 0.032  chains 0.025 ± 0.002  excess +0.008 (+3.5 sd)  lines shuffled +0.005
-last glyph                           classes 9   H0 2.680  I1 0.023  I2 0.086  chains 0.069 ± 0.004  excess +0.017 (+4.8 sd)  lines shuffled +0.009
-first glyph                          classes 12  H0 2.996  I1 0.060  I2 0.138  chains 0.125 ± 0.006  excess +0.013 (+2.3 sd)  lines shuffled +0.015
+ending                               classes 16  H0 3.385  I1 0.077  I2 0.298  chains 0.254 ± 0.008  excess +0.044 (+5.9 sd)  lines shuffled +0.030
+endings grouped                      classes 12  H0 3.050  I1 0.054  I2 0.176  chains 0.152 ± 0.006  excess +0.024 (+4.0 sd)  lines shuffled +0.017
+core                                 classes 15  H0 3.141  I1 0.071  I2 0.249  chains 0.216 ± 0.007  excess +0.033 (+4.8 sd)  lines shuffled +0.022
+beginning                            classes 7   H0 1.927  I1 0.013  I2 0.032  chains 0.025 ± 0.002  excess +0.008 (+3.4 sd)  lines shuffled +0.008
+last glyph                           classes 9   H0 2.680  I1 0.023  I2 0.086  chains 0.069 ± 0.004  excess +0.017 (+4.4 sd)  lines shuffled +0.009
+first glyph                          classes 12  H0 2.996  I1 0.060  I2 0.138  chains 0.125 ± 0.005  excess +0.013 (+2.4 sd)  lines shuffled +0.015
 
 == cut carefully, hand 2: 1173 lines, 10185 words inside lines
-ending                               classes 16  H0 3.664  I1 0.091  I2 0.301  chains 0.269 ± 0.007  excess +0.032 (+4.5 sd)  lines shuffled +0.024
-endings grouped                      classes 12  H0 3.091  I1 0.059  I2 0.119  chains 0.105 ± 0.005  excess +0.014 (+3.0 sd)  lines shuffled +0.013
-core                                 classes 15  H0 2.646  I1 0.093  I2 0.126  chains 0.101 ± 0.005  excess +0.025 (+5.5 sd)  lines shuffled +0.017
-beginning                            classes 7   H0 1.950  I1 0.019  I2 0.031  chains 0.018 ± 0.002  excess +0.012 (+7.2 sd)  lines shuffled +0.005
-last glyph                           classes 9   H0 2.269  I1 0.033  I2 0.051  chains 0.042 ± 0.003  excess +0.009 (+3.3 sd)  lines shuffled +0.007
-first glyph                          classes 12  H0 2.968  I1 0.142  I2 0.120  chains 0.098 ± 0.004  excess +0.022 (+5.2 sd)  lines shuffled +0.017
+ending                               classes 16  H0 3.664  I1 0.091  I2 0.301  chains 0.270 ± 0.008  excess +0.031 (+4.1 sd)  lines shuffled +0.023
+endings grouped                      classes 12  H0 3.091  I1 0.059  I2 0.119  chains 0.105 ± 0.004  excess +0.014 (+3.2 sd)  lines shuffled +0.011
+core                                 classes 15  H0 2.646  I1 0.093  I2 0.126  chains 0.100 ± 0.005  excess +0.026 (+5.3 sd)  lines shuffled +0.017
+beginning                            classes 7   H0 1.950  I1 0.019  I2 0.031  chains 0.018 ± 0.002  excess +0.013 (+7.2 sd)  lines shuffled +0.006
+last glyph                           classes 9   H0 2.269  I1 0.033  I2 0.051  chains 0.041 ± 0.003  excess +0.010 (+3.6 sd)  lines shuffled +0.007
+first glyph                          classes 12  H0 2.968  I1 0.142  I2 0.120  chains 0.097 ± 0.004  excess +0.023 (+5.2 sd)  lines shuffled +0.016
 
 == cut carefully, hand 3: 1163 lines, 11753 words inside lines
-ending                               classes 16  H0 3.688  I1 0.093  I2 0.275  chains 0.242 ± 0.006  excess +0.033 (+5.9 sd)  lines shuffled +0.019
-endings grouped                      classes 12  H0 3.172  I1 0.068  I2 0.127  chains 0.097 ± 0.004  excess +0.030 (+7.6 sd)  lines shuffled +0.010
-core                                 classes 15  H0 2.725  I1 0.068  I2 0.127  chains 0.103 ± 0.004  excess +0.024 (+6.4 sd)  lines shuffled +0.016
-beginning                            classes 7   H0 1.674  I1 0.008  I2 0.018  chains 0.013 ± 0.001  excess +0.005 (+3.3 sd)  lines shuffled +0.003
-last glyph                           classes 9   H0 2.468  I1 0.040  I2 0.056  chains 0.038 ± 0.002  excess +0.017 (+7.3 sd)  lines shuffled +0.005
-first glyph                          classes 12  H0 2.951  I1 0.136  I2 0.106  chains 0.081 ± 0.003  excess +0.025 (+7.3 sd)  lines shuffled +0.013
+ending                               classes 16  H0 3.688  I1 0.093  I2 0.275  chains 0.242 ± 0.006  excess +0.033 (+5.1 sd)  lines shuffled +0.019
+endings grouped                      classes 12  H0 3.172  I1 0.068  I2 0.127  chains 0.097 ± 0.004  excess +0.030 (+7.7 sd)  lines shuffled +0.011
+core                                 classes 15  H0 2.725  I1 0.068  I2 0.127  chains 0.103 ± 0.004  excess +0.024 (+5.6 sd)  lines shuffled +0.016
+beginning                            classes 7   H0 1.674  I1 0.008  I2 0.018  chains 0.013 ± 0.001  excess +0.005 (+4.0 sd)  lines shuffled +0.003
+last glyph                           classes 9   H0 2.468  I1 0.040  I2 0.056  chains 0.039 ± 0.003  excess +0.017 (+6.3 sd)  lines shuffled +0.005
+first glyph                          classes 12  H0 2.951  I1 0.136  I2 0.106  chains 0.081 ± 0.004  excess +0.025 (+7.0 sd)  lines shuffled +0.013
 
 == cut loosely, hand 1: 1290 lines, 8936 words inside lines
-ending                               classes 16  H0 3.322  I1 0.065  I2 0.276  chains 0.232 ± 0.008  excess +0.044 (+5.8 sd)  lines shuffled +0.025
-endings grouped                      classes 12  H0 3.002  I1 0.044  I2 0.163  chains 0.140 ± 0.005  excess +0.023 (+4.5 sd)  lines shuffled +0.016
-core                                 classes 15  H0 3.172  I1 0.072  I2 0.231  chains 0.208 ± 0.007  excess +0.023 (+3.4 sd)  lines shuffled +0.021
-beginning                            classes 7   H0 2.011  I1 0.014  I2 0.034  chains 0.026 ± 0.002  excess +0.009 (+3.7 sd)  lines shuffled +0.003
-last glyph                           classes 9   H0 2.765  I1 0.040  I2 0.083  chains 0.067 ± 0.004  excess +0.016 (+4.4 sd)  lines shuffled +0.008
-first glyph                          classes 12  H0 2.972  I1 0.053  I2 0.138  chains 0.115 ± 0.005  excess +0.023 (+4.5 sd)  lines shuffled +0.013
+ending                               classes 16  H0 3.322  I1 0.065  I2 0.276  chains 0.232 ± 0.007  excess +0.044 (+6.1 sd)  lines shuffled +0.028
+endings grouped                      classes 12  H0 3.002  I1 0.044  I2 0.163  chains 0.141 ± 0.005  excess +0.023 (+4.2 sd)  lines shuffled +0.016
+core                                 classes 15  H0 3.172  I1 0.072  I2 0.231  chains 0.210 ± 0.007  excess +0.022 (+3.2 sd)  lines shuffled +0.023
+beginning                            classes 7   H0 2.011  I1 0.014  I2 0.034  chains 0.026 ± 0.002  excess +0.009 (+3.8 sd)  lines shuffled +0.004
+last glyph                           classes 9   H0 2.765  I1 0.040  I2 0.083  chains 0.067 ± 0.004  excess +0.016 (+4.2 sd)  lines shuffled +0.008
+first glyph                          classes 12  H0 2.972  I1 0.053  I2 0.138  chains 0.115 ± 0.005  excess +0.022 (+4.7 sd)  lines shuffled +0.011
 
 == cut loosely, hand 2: 1180 lines, 10630 words inside lines
-ending                               classes 16  H0 3.655  I1 0.106  I2 0.295  chains 0.254 ± 0.006  excess +0.041 (+6.5 sd)  lines shuffled +0.023
-endings grouped                      classes 12  H0 3.106  I1 0.070  I2 0.120  chains 0.101 ± 0.004  excess +0.020 (+5.0 sd)  lines shuffled +0.012
-core                                 classes 15  H0 2.731  I1 0.126  I2 0.140  chains 0.111 ± 0.005  excess +0.029 (+6.4 sd)  lines shuffled +0.023
-beginning                            classes 7   H0 1.994  I1 0.019  I2 0.027  chains 0.018 ± 0.002  excess +0.008 (+5.6 sd)  lines shuffled +0.005
-last glyph                           classes 9   H0 2.379  I1 0.044  I2 0.054  chains 0.041 ± 0.003  excess +0.013 (+5.0 sd)  lines shuffled +0.006
-first glyph                          classes 12  H0 3.012  I1 0.151  I2 0.121  chains 0.097 ± 0.004  excess +0.024 (+6.4 sd)  lines shuffled +0.016
+ending                               classes 16  H0 3.655  I1 0.106  I2 0.295  chains 0.255 ± 0.007  excess +0.040 (+6.2 sd)  lines shuffled +0.023
+endings grouped                      classes 12  H0 3.106  I1 0.070  I2 0.120  chains 0.101 ± 0.004  excess +0.020 (+4.5 sd)  lines shuffled +0.011
+core                                 classes 15  H0 2.731  I1 0.126  I2 0.140  chains 0.111 ± 0.005  excess +0.029 (+5.4 sd)  lines shuffled +0.023
+beginning                            classes 7   H0 1.994  I1 0.019  I2 0.027  chains 0.018 ± 0.002  excess +0.009 (+5.0 sd)  lines shuffled +0.005
+last glyph                           classes 9   H0 2.379  I1 0.044  I2 0.054  chains 0.041 ± 0.003  excess +0.014 (+4.9 sd)  lines shuffled +0.006
+first glyph                          classes 12  H0 3.012  I1 0.151  I2 0.121  chains 0.097 ± 0.004  excess +0.023 (+5.7 sd)  lines shuffled +0.015
 
 == cut loosely, hand 3: 1165 lines, 12371 words inside lines
-ending                               classes 16  H0 3.658  I1 0.095  I2 0.264  chains 0.227 ± 0.006  excess +0.037 (+6.7 sd)  lines shuffled +0.018
-endings grouped                      classes 12  H0 3.165  I1 0.066  I2 0.127  chains 0.092 ± 0.004  excess +0.035 (+9.2 sd)  lines shuffled +0.009
-core                                 classes 15  H0 2.853  I1 0.084  I2 0.138  chains 0.113 ± 0.005  excess +0.025 (+5.4 sd)  lines shuffled +0.017
-beginning                            classes 7   H0 1.796  I1 0.017  I2 0.021  chains 0.013 ± 0.001  excess +0.008 (+5.3 sd)  lines shuffled +0.004
-last glyph                           classes 9   H0 2.569  I1 0.047  I2 0.058  chains 0.039 ± 0.002  excess +0.019 (+8.6 sd)  lines shuffled +0.005
-first glyph                          classes 12  H0 3.000  I1 0.147  I2 0.106  chains 0.081 ± 0.003  excess +0.025 (+7.7 sd)  lines shuffled +0.014
+ending                               classes 16  H0 3.658  I1 0.095  I2 0.264  chains 0.227 ± 0.006  excess +0.037 (+6.6 sd)  lines shuffled +0.017
+endings grouped                      classes 12  H0 3.165  I1 0.066  I2 0.127  chains 0.093 ± 0.004  excess +0.034 (+9.3 sd)  lines shuffled +0.011
+core                                 classes 15  H0 2.853  I1 0.084  I2 0.138  chains 0.113 ± 0.004  excess +0.024 (+6.1 sd)  lines shuffled +0.015
+beginning                            classes 7   H0 1.796  I1 0.017  I2 0.021  chains 0.013 ± 0.001  excess +0.008 (+5.2 sd)  lines shuffled +0.004
+last glyph                           classes 9   H0 2.569  I1 0.047  I2 0.058  chains 0.039 ± 0.002  excess +0.019 (+7.9 sd)  lines shuffled +0.004
+first glyph                          classes 12  H0 3.000  I1 0.147  I2 0.106  chains 0.081 ± 0.003  excess +0.025 (+7.2 sd)  lines shuffled +0.013
 
 == standing words, hand 1: 1268 lines, 8263 words inside lines
-ending                               classes 16  H0 3.372  I1 0.066  I2 0.307  chains 0.260 ± 0.009  excess +0.048 (+5.5 sd)  lines shuffled +0.037
-endings grouped                      classes 12  H0 3.030  I1 0.043  I2 0.183  chains 0.156 ± 0.006  excess +0.027 (+4.2 sd)  lines shuffled +0.020
-core                                 classes 15  H0 3.174  I1 0.061  I2 0.261  chains 0.236 ± 0.008  excess +0.026 (+3.3 sd)  lines shuffled +0.026
-beginning                            classes 7   H0 1.957  I1 0.013  I2 0.033  chains 0.027 ± 0.002  excess +0.006 (+2.4 sd)  lines shuffled +0.006
-last glyph                           classes 9   H0 2.681  I1 0.021  I2 0.094  chains 0.071 ± 0.004  excess +0.023 (+5.7 sd)  lines shuffled +0.012
-first glyph                          classes 12  H0 2.950  I1 0.064  I2 0.133  chains 0.119 ± 0.005  excess +0.014 (+2.8 sd)  lines shuffled +0.015
+ending                               classes 16  H0 3.372  I1 0.066  I2 0.307  chains 0.259 ± 0.008  excess +0.049 (+5.8 sd)  lines shuffled +0.034
+endings grouped                      classes 12  H0 3.030  I1 0.043  I2 0.183  chains 0.157 ± 0.006  excess +0.026 (+4.3 sd)  lines shuffled +0.020
+core                                 classes 15  H0 3.174  I1 0.061  I2 0.261  chains 0.235 ± 0.008  excess +0.026 (+3.2 sd)  lines shuffled +0.024
+beginning                            classes 7   H0 1.957  I1 0.013  I2 0.033  chains 0.027 ± 0.002  excess +0.006 (+2.4 sd)  lines shuffled +0.005
+last glyph                           classes 9   H0 2.681  I1 0.021  I2 0.094  chains 0.071 ± 0.005  excess +0.023 (+4.9 sd)  lines shuffled +0.011
+first glyph                          classes 12  H0 2.950  I1 0.064  I2 0.133  chains 0.119 ± 0.005  excess +0.014 (+2.6 sd)  lines shuffled +0.012
 
 == standing words, hand 2: 1160 lines, 9324 words inside lines
-ending                               classes 16  H0 3.693  I1 0.074  I2 0.341  chains 0.309 ± 0.008  excess +0.032 (+4.2 sd)  lines shuffled +0.026
-endings grouped                      classes 12  H0 3.068  I1 0.047  I2 0.133  chains 0.120 ± 0.005  excess +0.014 (+2.6 sd)  lines shuffled +0.014
-core                                 classes 15  H0 2.875  I1 0.074  I2 0.174  chains 0.149 ± 0.006  excess +0.025 (+3.9 sd)  lines shuffled +0.017
-beginning                            classes 7   H0 2.026  I1 0.017  I2 0.033  chains 0.021 ± 0.002  excess +0.012 (+6.1 sd)  lines shuffled +0.006
-last glyph                           classes 9   H0 2.258  I1 0.022  I2 0.059  chains 0.048 ± 0.003  excess +0.010 (+3.4 sd)  lines shuffled +0.007
-first glyph                          classes 12  H0 2.934  I1 0.087  I2 0.139  chains 0.118 ± 0.005  excess +0.021 (+4.1 sd)  lines shuffled +0.017
+ending                               classes 16  H0 3.693  I1 0.074  I2 0.341  chains 0.309 ± 0.008  excess +0.032 (+4.0 sd)  lines shuffled +0.026
+endings grouped                      classes 12  H0 3.068  I1 0.047  I2 0.133  chains 0.120 ± 0.004  excess +0.013 (+3.1 sd)  lines shuffled +0.012
+core                                 classes 15  H0 2.875  I1 0.074  I2 0.174  chains 0.148 ± 0.006  excess +0.025 (+4.1 sd)  lines shuffled +0.020
+beginning                            classes 7   H0 2.026  I1 0.017  I2 0.033  chains 0.021 ± 0.002  excess +0.012 (+5.6 sd)  lines shuffled +0.007
+last glyph                           classes 9   H0 2.258  I1 0.022  I2 0.059  chains 0.048 ± 0.003  excess +0.010 (+3.3 sd)  lines shuffled +0.008
+first glyph                          classes 12  H0 2.934  I1 0.087  I2 0.139  chains 0.118 ± 0.006  excess +0.021 (+3.8 sd)  lines shuffled +0.017
 
 == standing words, hand 3: 1156 lines, 10817 words inside lines
-ending                               classes 16  H0 3.706  I1 0.075  I2 0.294  chains 0.269 ± 0.007  excess +0.025 (+3.7 sd)  lines shuffled +0.022
-endings grouped                      classes 12  H0 3.150  I1 0.052  I2 0.126  chains 0.107 ± 0.004  excess +0.019 (+4.5 sd)  lines shuffled +0.012
-core                                 classes 15  H0 2.874  I1 0.058  I2 0.167  chains 0.141 ± 0.006  excess +0.026 (+4.7 sd)  lines shuffled +0.017
-beginning                            classes 7   H0 1.758  I1 0.008  I2 0.018  chains 0.015 ± 0.002  excess +0.003 (+1.9 sd)  lines shuffled +0.003
-last glyph                           classes 9   H0 2.460  I1 0.029  I2 0.056  chains 0.045 ± 0.003  excess +0.011 (+4.1 sd)  lines shuffled +0.005
-first glyph                          classes 12  H0 2.921  I1 0.076  I2 0.114  chains 0.094 ± 0.004  excess +0.020 (+5.1 sd)  lines shuffled +0.012
+ending                               classes 16  H0 3.706  I1 0.075  I2 0.294  chains 0.268 ± 0.006  excess +0.026 (+4.1 sd)  lines shuffled +0.020
+endings grouped                      classes 12  H0 3.150  I1 0.052  I2 0.126  chains 0.107 ± 0.004  excess +0.019 (+4.2 sd)  lines shuffled +0.011
+core                                 classes 15  H0 2.874  I1 0.058  I2 0.167  chains 0.141 ± 0.005  excess +0.026 (+5.3 sd)  lines shuffled +0.016
+beginning                            classes 7   H0 1.758  I1 0.008  I2 0.018  chains 0.015 ± 0.002  excess +0.003 (+2.0 sd)  lines shuffled +0.005
+last glyph                           classes 9   H0 2.460  I1 0.029  I2 0.056  chains 0.045 ± 0.002  excess +0.011 (+4.5 sd)  lines shuffled +0.005
+first glyph                          classes 12  H0 2.921  I1 0.076  I2 0.114  chains 0.094 ± 0.004  excess +0.020 (+5.0 sd)  lines shuffled +0.014

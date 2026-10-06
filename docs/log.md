@@ -3643,3 +3643,11 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - namátková kontrola hlavní relace: deset skriptů, žádný nečte `corpus`.
 - noc začala čtením přes 31 čtecích agentů; RemoteFox k tomu dvakrát: stačilo přečíst `.md`. Hlavní relace pak četla `ZNACKY.md`, `SIFRA.md` a `HYPOTEZY.md` sama.
 
+### Skryté kolo, druhý běh: zasazené kolo proti přeházeným řádkům (`scripts/hidden_wheel.py`, `data/hidden_wheel_run.txt`, první běh `data/hidden_wheel_run_first.txt`; FAKTA F22; hlavní relace)
+
+- první běh měřil zasazené kolo jen proti řetězům; závěr o rukopisu ale stojí na srovnání s řádky se slovy v náhodném pořadí. Stejná díra jako u kódu ve variantách, nalezená při přípravě recenze.
+- zasazené kolo, přebytek nad řetězy / totéž s přeházenými řádky: koncovka +0,359 / +0,028, +0,388 / +0,020, +0,401 / +0,015 (ruce 1 / 2 / 3); přes šest proudů a tři ruce přebytek +0,028 až +0,401, s přeházenými řádky −0,000 až +0,028.
+- rozdíl „přebytek minus přeházené řádky“: kolo +0,176 až +0,386 (12 až 16 tříd) a +0,025 až +0,089 (7 a 9 tříd); kolo se 30 % náhodných míst +0,021 až +0,062 a +0,006 až +0,019; rukopis nejvýš +0,008 (jak je psán), +0,015 (očištěný), +0,019 (opatrný řez), +0,023 (volný řez), +0,015 (na samostatná slova).
+- čísla rukopisu se proti prvnímu běhu pohnula jen ve třetím desetinném místě (jiná losování): volný řez nejvýš +0,023 místo +0,026, na samostatná slova +0,015 místo +0,011.
+- → nula řádků kolo neschová; závěr F22 stojí.
+

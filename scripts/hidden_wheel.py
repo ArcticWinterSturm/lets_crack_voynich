@@ -19,7 +19,8 @@ Nulls     (a) chains of the first order with the transitions of the stream and t
 Planted   A Latin text, its letters on a wheel of as many places as the stream has classes, in random order; the
           steps written inside the lines of the manuscript, every line from a random place; the step of
           frequency rank k written as the class of rank k; 0, 30 and 60 % of the places replaced by a class
-          drawn from the stream (errors or nulls).
+          drawn from the stream (errors or nulls). Measured against both nulls: the conclusion stands on
+          null (b), so the planted wheel must lose its excess when its own lines are shuffled.
 Classes   The ending (word_parts), endings grouped, the core (the commonest CORES and the rest), the beginning,
           the last glyph, the first glyph. Free variants merged by the corpus layer "merged".
 Texts     The five forms of the text (corpus.py), hands 1, 2 and 3 apart.
@@ -74,7 +75,7 @@ def main() -> None:
 
                 if form == PLANTED_FORM:
                     for noise in NOISE:
-                        report(f"   planted wheel, {noise:.0%} of places random", planted(stream, latin, noise, rng), rng, shuffled=False)
+                        report(f"   planted wheel, {noise:.0%} of places random", planted(stream, latin, noise, rng), rng, shuffled=True)
 
 
 def classes_of(lines: list[list[Word]]) -> dict[str, Callable[[Word], str]]:
