@@ -23,10 +23,11 @@ Proč běží: lamač (F27, F29, F30) běžel jen nad textem, jak je psán. Meze
 
 ## RemoteFoxova teorie kola
 
-- Formalizace je v `HYPOTEZY.md`, oddíl „RemoteFoxova teorie kola“, s odkazem na začátku `ZNACKY.md`. RemoteFox ji ještě neviděl a nepotvrdil, že sedí.
+- Formalizace je od 6. 10. odpoledne v `ZNACKY.md`, první oddíl „RemoteFoxova teorie kola“ (přestěhována z `HYPOTEZY.md` na jeho pokyn; tam zůstal krátký odstavec). Zápisy jejích testů patří taky do `ZNACKY.md`.
 - Potvrzeno 6. 10. odpoledne (už v nové relaci): „transpozice“ je úprava slova, tedy nahrazený kus slova nebo přidaná koncovka „nebo něco takového“, ne přehazování slov v řádku. Zapsáno v kroku 2 formalizace a ve `ZNACKY.md`.
 - Potvrzeno tamtéž: „aby nebylo stejné jako předchozí písmeno“ znamená první znak řádku nad ním („to je to, co jsme naměřily“, E20).
 - Obě místa, která si hlavní relace vyložila sama, tím sedí. Výslovné „měř“ k testům 1 až 5 zatím nepadlo.
+- Sloupec `p o r y e ɔ` na f49v prověřen řádek po řádku (vlastní oddíl ve spisu); k tomu bod 9 v „Co by rozhodlo“. Rešerše literatury k f57v: `docs/reserse/f57v_literatura.md` (agent, 6. 10. odpoledne).
 - Doplněno 6. 10. odpoledne na jeho pokyn (blok „Co k tomu RemoteFox dodal“ v oddílu): znak na začátku a zdvojení, popisky jako hlavní opora, měřit hlavně na normalizovaném korpusu. K tomu body 7 a 8 v „Co by rozhodlo“. E20 stojí jen na textu, jak je psán, a má se přeměřit první.
 - Stav: jako celek neměřená. Dosavadní testy měřily jednu vrstvu a průměrovaly přes stránky, nebo měřily jen četnosti a tvary.
 - Další krok, až RemoteFox formalizaci potvrdí: testy 1 až 5 z odstavce „Co by rozhodlo“ (uvnitř archu, se zasazenou kontrolou). Nepouštět bez jeho slova; chtěl nejdřív vidět, že si rozumíme.
