@@ -9,6 +9,7 @@ Pozor na slovo „nové“. Znamená „při rešerši jsme to nenašli“, ne �
 - **Náměty 1 až 9** mají stejné nadpisy a pořadí jako dřív: podle toho, jak silný a hotový námět je. Kde pozdější výsledek námět doplnil nebo oslabil, stojí u něj odstavec „Stav k 5. 10. 2026“. Žádný z devíti nepadl celý. Oslabené jsou 2, 3, 4, 5 a 7; námět 1 drží s jedním dluhem v měření; z námětů 8 a 9 se část přesunula do nových námětů 12 a 10 a samy jsou teď spíš oddíly než články; námět 6 drží.
 - **Náměty 10 až 15** jsou nové, z posledních tří dnů. Žádný neprošel rešerší a jen část prošla recenzí, takže jsou všechny slabší než první čtyři. Pořadí je zhruba podle toho, jak pevně stojí.
 - **Náměty 16 až 18** jsou z přepočtu z večera 5. 10. ([krajní korpusy](../pozorovani/krajni_korpusy.md)): jazyky vedené stejným poškozením jako rukopis, kontrola, kterou musí projít podoba textu, a pravítko pro podoby A a B. Od té doby je prošla [pátá recenze](../pozorovani/recenze_2026-10-05_e.md): námět 16 drží a je pevnější, 17 a 18 jsou slabší. Týž přepočet změnil náměty 2, 3, 7, 10 a 13; u každého je odstavec „Po přepočtu z 5. 10.“.
+- **Námět 21** je z 6. 10.: kolo na f57v a sloupce značek. Stojí na rešerši literatury a na pozorování o archu; měření, které by z něj udělalo článek, hotové není.
 - **Čtyři další kandidáti na námět jsou posouzení.** Námitka z praxe ručního šifrování je východiskem námětu 15. Nástroje (přepis nad skenem, galerie), šest čtenářů z roku 1450 a konec řádku samostatný článek nenesou a jsou s důvodem v oddílu [Co na článek není](#co-na-clanek-neni).
 - **Co se 5. 10. stáhlo nebo zeslabilo,** je sepsané zvlášť v oddílu [pod náměty](#co-se-5-10-2026-stahlo-nebo-zeslabilo), aby se o to žádný článek neopřel.
 - **Průchod z 6. 10.** zapracoval [pátou recenzi](../pozorovani/recenze_2026-10-05_e.md) a čtyři výsledky, které recenzí neprošly: [šest jazyků se švem](../pozorovani/sev_v_jazycich.md), [test periody po arších](../pozorovani/perioda_po_arsich.md), pořadí strojů podle rozlišujících měr a popisky. Změnily se náměty 1, 2, 3, 6, 7, 10, 11, 12, 13, 14, 16, 17 a 18 (u každého je to označené datem 6. 10. nebo pátou recenzí) a přibyly náměty 19 a 20. Článek teď nese šev v jazycích (19) a test, který nevidí to, kvůli čemu vznikl (20). Námět 16 je v hlavní větě pevnější. Námět 18 jako samostatné tvrzení padl a námět 17 se musí přejmenovat: jeho kontrola není text beze slov.
@@ -527,6 +528,28 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 - **Šest textů, 20 zamíchání** u síly a 30 u rukopisu; nejvyšší hodnoty jsou vybrané z několika tisíc testů.
 - **Zbytek bez výkladu:** testy po arších jsou proti nule držící místo v řádku kladné asi dvakrát častěji, než dá náhoda (34 ze 432), bez oblíbené velikosti.
 - **Co test nehledal:** mřížku položenou na stránku přes několik řádků pod sebou.
+
+## 21. Kolo na f57v a sloupce značek: šedesát let „řad podobných klíči“, jeden arch, žádné měření
+
+**Co jsme viděli.** Tři místa rukopisu nesou řady jednotlivých znaků: kruh sedmnácti znaků čtyřikrát dokola na f57v, sloupec před řádky na f49v (`p o r y e ɔ` třikrát, s číslicemi 1 až 5) a sloupec 34 znaků vedle sloupce 15 slov na f66r. Všechno je ve spisu [Kolo na f57v a sloupce značek](../../ZNACKY.md), v jehož čele stojí [RemoteFoxova teorie kola](../../ZNACKY.md#remotefoxova-teorie-kola).
+
+- **Kolo a sloupce na f66r jsou jeden arch pergamenu:** dvě vnitřní strany vnějšího archu osmé složky; na rozloženém archu leží vedle sebe. Kolo psala ruka 1, zbytek archu ruka 5 (jeden ze dvou archů rukopisu se dvěma rukama). Sloupec na f49v psala taky ruka 1.
+- **Sloupec na f49v jsou znaky na začátku řádků, ne poznámky po straně** (poznámka jsou až číslice). Značka stojí u každého z 26 řádků, i před osmi řádky na `q`, kde jinde znak navíc nestojí nikdy; a řádky té stránky začínají jako slova uvnitř řádku (na `y`, `d`, `s` 12 % proti mediánu 38 % u 66 stránek téže ruky). Čtení jedné stránky a rychlý počet, bez kontroly.
+- **Tři místa sdílejí zásobu tvarů,** včetně vzácných znaků a dvou tvarů `r` (E22). Pořadí kruhu sloupec na f49v nedrží.
+- **Co ty listy nejsou, změřeno se zasazenou kontrolou:** tabulka čtená po paprsku (I24), souřadnice slova v tabulce 17 × 17 (I31), doslovný nákres pomůcky, která text přečte (F1 až F3, I32), abeceda „písmen“ s výplní kolem (I35), kolo se skrytou polohou nad jedním rysem slova (F22), tabulka otáčená posledním znakem předchozího slova u rukou 2 a 3 (I36), trasa přes 17 poloh a 4 čtvrtiny (F26).
+- **Co změřeno není:** teorie jako celek, tedy značka jako stav pomůcky (nastavení po stránce, po řádku a po slově naráz), která mění význam slova a četnosti nechá. Devět testů, které by rozhodly, je ve spisu.
+
+**Co je známé.** Skoro všechno z popisu ([rešerše](../reserse/f57v_literatura.md)). Tiltman (1967) a D'Imperio (1978, oddíl „Linear Sequences that Look Like Keys“) vedou ta místa jako jednu skupinu. Brumbaugh s nimi pracoval jako s klíči a nepřesvědčil. Stolfi (1999, podle Mardleho) popsal varianty mezi čtyřmi průchody řady (`f`/`p`, `j`/`d`), všiml si, že 34 = 2 × 17, a že f66r je na stejné straně stejného archu jako f57v. Číslice na f49v řešili Reeds, Zandbergen a Pelling bez shody. Výklady obsahu f57v (hodiny, světové strany, počítání dnů, číslice, šifrovací kotouč) nemají hlavní proud.
+
+**Co by bylo nové.** Při rešerši jsme nenašly: (1) žádný test se zasazenou kontrolou, jestli ty řady něco dělají s textem; literatura je buď popisuje, nebo z nich skládá abecedu klíče; (2) čtení „značka je stav pomůcky, ne abeceda“ a k němu sadu záporných výsledků o tom, co kolo není; (3) pozorování o sloupci na f49v (stojí i před slovy na `q`; řádky stránky začínají jako slova uvnitř řádku); (4) spojení tří věcí, které jednotlivě známé jsou nebo být můžou: týž arch, dvě ruce na něm, a arch jako jednotka textu. Jestli si někdo všiml, že kolo psala jiná ruka než zbytek archu, jsme nehledaly.
+
+**Co chybí.**
+
+- **Měření.** Článek by stál na výsledku testů teorie kola, a ty nejsou puštěné. Bez nich je to přehled s pozorováním o archu.
+- **Rešerše má díry:** citáty z webu prošly nástrojem, který stránky převádí na text; Tiltmanův originál, Brumbaughovy práce a Pellingova kniha nepřečtené; fórum za přihlášením neprohledané. „Nikdo to nezměřil“ znamená „nenašly jsme“.
+- **Sken f57v:** devátá značka řady (`f` ve dvou čtvrtinách, `p` ve dvou) a šestnáctá jsou čtené jen z přepisu.
+- **Recenze:** čtení položek „značky a slovo“ (I31), zkušební běh kol (I32) a prověření f49v nezávislou recenzí neprošly.
+- **Arch H1 jako celek** nikdo neprošel: co na něm píše ruka 5 kolem kola od ruky 1.
 
 ## Co se 5. 10. 2026 stáhlo nebo zeslabilo
 

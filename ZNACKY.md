@@ -123,6 +123,17 @@ Co z toho plyne pro teorii, kdyby sloupec opravdu byl zapsané nastavení řádk
 2. **Je zapsané v zásobě kola, ne v zásobě začátků slov.** Znak na začátku řádku jinde (`y`, `d`, `s`) a značka sloupce by pak byly buď dva zápisy téže věci, nebo dvě různé části stavu: sloupec rozvrh po řádcích (K1 nebo K3), znak u slova začátek K2. Číslice 1 až 5 u druhého až šestého znaku čtou sloupec jako výchozí polohu a pět kroků.
 3. **Jinde ten cyklus zapsaný není.** `o r y e` se svisle nevrací ani jednou (E19) a první znaky řádků po žádném kruhu nejdou (E21). Buď je f49v jediná stránka, kde si písař rozvrh napsal, nebo je to věc jen té stránky. Rozhodnout to může jen test, který vidí význam (bod 9 v „Co by rozhodlo“), a sken: jestli se na f49v psalo přes kresbu řádek po řádku.
 
+### Kolo a sloupce jsou jeden arch, a co o nich ví literatura
+
+Dvě věci z 6. 10. 2026, které k hypotéze patří; podrobně níž v oddílech [Kde ty listy leží v knize](#kde-ty-listy-lezi-v-knize) a [Co o nich říká literatura](#co-o-nich-rika-literatura).
+
+- **Kolo na f57v a sloupce na f66r jsou jeden kus pergamenu.** Jsou to dvě vnitřní strany vnějšího archu osmé složky (z hlaviček přepisu; všiml si toho už Stolfi 1999). Na rozloženém archu leží vedle sebe; v knize jsou od sebe jen proto, že mezi nimi chybějí listy f59 až f64. Jednotkou rukopisu je arch (H5), takže kolo a sloupce vznikly spolu a nejspíš patří k jedné věci.
+- **Kolo psala ruka 1 na archu, který jinak celý psala ruka 5.** Je to jeden ze dvou archů rukopisu, kde se potkají dvě ruce (H12). Sloupec `p o r y e ɔ` na f49v je taky od ruky 1. Oba zápisy, které teorie čte jako nastavení, tedy psal týž písař; sloupce na f66r ruka 5.
+- **Sloupec na f66r má 34 znaků, dvakrát sedmnáct** (Stolfi 1999 ho navrhl číst jako 17 dvojic se 17 slovy, z nichž dvě chybějí). Polohy změřené na skenu (`data/f66r_sloupce.tsv`) to podpírají jen volně: 15 slov stojí zhruba u každého druhého znaku (rozestupy 2, 2, 3, 2, 3, 2, 2, 2, 3, 2, 2, 3, 2, 3), přesné dvojice to nejsou, a znaky jdou po řádcích textu, jeden na řádek, stejně jako sloupec na f49v (P37).
+- **Literatura si těch listů všímá šedesát let a nikdo je nezměřil.** Tiltman (1967) a D'Imperio (1978) je vedou jako „řady podobné klíči“; soustavně s nimi pracoval jen Brumbaugh, který z nich skládal abecedu klíče a nepřesvědčil; od té doby se popisují neutrálně. Test se zasazenou kontrolou rešerše nenašla žádný, a čtení „značka je stav pomůcky, ne abeceda klíče“ taky u nikoho. Pozor na „nikdo“: znamená to „při rešerši jsme nenašly“; Tiltmanův originál, Brumbaughovy práce a část fóra zůstaly nepřečtené.
+
+Co z toho plyne pro teorii, jako čtení, ne měření: jestli je kolo pomůcka a sloupce na f66r příklady nebo tabulka k ní, je arch H1 jejím listem návodu, psaným dvěma lidmi. Krok k tomu je v oddílu [Co dál](#co-dal).
+
 ### Co už je změřeno a proč to teorii jako celek netestuje
 
 Dvě slabiny se opakují: test měří četnosti a tvary (kolo, které mění jen význam, nevidí), nebo měří jednu vrstvu a průměruje přes všechny stránky (když K1 mění tabulku po stránkách, signál se v průměru rozplyne).
@@ -165,6 +176,7 @@ Všech devět bodů přes pět podob textu a po rukou; rozhoduje normalizovaný 
 - **Na f49v** stojí před každým z 26 řádků jeden znak a řada `p o r y e ɔ` se v tom sloupci opakuje třikrát přesně. Vedle druhého až šestého znaku jsou arabské číslice 1 až 5 (E18).
 - **Na f66r** je sloupec 34 jednotlivých znaků a vedle něj sloupec 15 slov.
 - **Všechna tři místa berou ze společné zásoby tvarů,** včetně vzácných znaků, které se v běžném textu skoro nevyskytují. Kruh i sloupec na f49v rozlišují stejné dva tvary znaku, který přepis píše `r` (E22).
+- **Kolo na f57v a sloupce na f66r jsou jeden arch pergamenu,** dvě vnitřní strany vnějšího archu osmé složky; kolo psala ruka 1, zbytek archu ruka 5 ([poloha listů](#kde-ty-listy-lezi-v-knize)).
 - **Jinde v rukopisu další taková řada není,** v přepisu ani na okrajích skenů (E19).
 
 **Co se nepotvrdilo**
@@ -483,7 +495,7 @@ Otevřené otázky a kroky v pořadí, v jakém je chceme dělat. Plán pro kola
 6. **Co je znak navíc a co obyčejné slovo.** `t` a `s` před `o` a `t` před `a` můžou být slova na `to-`, `so-`, `ta-`. Oddělit je od `y` a `d` před `ch` a `sh` a zopakovat test pořadí na každé skupině zvlášť.
 7. **Odstavec.** Váže se první znak odstavce (`p`, `t`, `k`, `f`) na slovo za sebou stejně jako znak řádku? Na znak prvního označeného řádku pod sebou se neváže.
 8. **Recenze.** Čtení položek (I31) a zkušební běh kol (I32) nezávislou recenzí neprošly.
-10. **f66r jako 17 dvojic a arch H1 jako celek** (z rešerše literatury). Sloupec na f66r má 34 znaků; číst ho po dvojicích proti sedmnácti místům řady z f57v, která leží na téže straně téhož archu. A projít arch H1 celý (f57r, f57v, f66r, f66v): co na něm píše ruka 5 kolem kola od ruky 1. K tomu dohledat Brumbaughovy práce a Tiltmanův originál.
+10. **f66r jako 17 dvojic a arch H1 jako celek** (z rešerše literatury). Sloupec na f66r má 34 znaků; číst ho po dvojicích proti sedmnácti místům řady z f57v, která leží na téže straně téhož archu (polohy na skenu dvojice podpírají jen volně: 15 slov na 34 znaků, rozestupy 2 až 3). A projít arch H1 celý (f57r, f57v, f66r, f66v): co na něm píše ruka 5 kolem kola od ruky 1. K tomu dohledat Brumbaughovy práce a Tiltmanův originál.
 9. **Skeny.** Více listů herbáře je ve složce jen v polovičním rozlišení.
 
 Kroky 6 a 7 patří znaku navíc obecně a jsou i v `TODO.md`, bod 2.
@@ -753,5 +765,5 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **Znak navíc na začátku řádku:** [Vlastnosti, Řádek a odstavec](VLASTNOSTI.md#radek-a-odstavec), [normalizovaný korpus](docs/pozorovani/normalizovany_korpus.md), zápisy v `EXPERIMENTY.md` ([T6](EXPERIMENTY.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6), [pevné pořadí](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), [dva klíče](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), [čím řádek začíná](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), [za kresbou](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku)). V `EXPERIMENTY.md` je i [seznam zápisů přestěhovaných sem](EXPERIMENTY.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano).
 - **Skripty:** `scripts/column_f49v.py`, `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `scripts/margin_key.py`, `scripts/numerals_hunt.py`, `scripts/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/glossary_f66r.py`, `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `scripts/f57v_items.py`, `scripts/readers_f57v.py`, `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `scripts/line_initials.py`; testy T5 a T6 jsou v `scripts/todo_mechanism.py`. Ke znaku navíc: `scripts/marks_order.py`, `scripts/marks_page.py`, `scripts/drawing_restart.py`.
 - **Data:** `data/f57v_prstence.tsv` (každé slovo a znak čtyř prstenců s úhlem), `data/f57v_polozky.tsv` (skupiny znaků se slovem za nimi), `data/f66r_sloupce.tsv` (polohy slov a znaků na f66r), `data/f57v_wheels.tsv` (výsledky zkušebního běhu kol), `data/readers_f57v/` (zadání a odpovědi čtenářů), `data/corpus/tokens.tsv` (sloupec `letter`: oddělený znak řádku a odstavce). Výpisy běhů jsou uvedené u každého zápisu v oddílu Pokusy.
-- **Literatura:** [rešerše k f57v, f49v a f66r](docs/reserse/f57v_literatura.md) (6. 10. 2026): kdo si listů všiml, výklady, číslice na f49v, co se nenašlo.
+- **Literatura:** [rešerše k f57v, f49v a f66r](docs/reserse/f57v_literatura.md) (6. 10. 2026): kdo si listů všiml, výklady, číslice na f49v, co se nenašlo. Námět na článek z toho je v [námětech](docs/clanky/NAMETY.md), číslo 21.
 - **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f49v_full.jpg` (dvojnásobné rozlišení), `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.
