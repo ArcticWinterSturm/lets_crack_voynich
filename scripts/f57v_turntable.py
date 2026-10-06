@@ -3,21 +3,38 @@ The wheel of f57v cut into its rings, to be turned by hand in a browser (RemoteF
 
 Cuts the scan into the centre and the four rings (one picture each, the rest transparent) and writes a page
 that stacks them: every ring can be dragged round or stepped by one place of the row of seventeen (360/68
-degrees) and by a quarter. A pointer shows one radius, and under the wheel stands what each ring has on that
-radius, read from the table of the rings measured on the scan (data/f57v_prstence.tsv).
+degrees) and by a quarter. Every ring has a second picture with the transliteration drawn along it, and the
+page switches between the scan and the transliteration. A pointer shows one radius, and under the wheel
+stands what each ring has on that radius, read from the table of the rings measured on the scan
+(data/f57v_prstence.tsv).
 
-The rings are cut in the middle of the empty bands between them.
+Under the wheel is the device of the trials (wheel_device_step2.py, FAKTA I39): a sentence typed in is cut
+into syllables and written by the device, unit by unit, with the state shown. It is the device of the trial,
+not the drawn wheel read literally: the ring of words is the rests of language B, commonest first, a syllable
+has the place of its rank in Caesar (an unknown syllable gets a place behind them), and only the order of the
+row of seventeen is taken from the leaf.
 
-Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/f57v_turntable.py
+The rings are cut in the middle of the empty bands between them. The first script of the page has no access
+to the document, so it can be tried without a browser (tests at the end of main).
+
+Run from data/: PYTHONPATH=../scripts uv run --project .. --with quickjs python ../scripts/f57v_turntable.py
 """
 
 from __future__ import annotations
 
 import csv
 import json
+import math
+import corpus
+import metrics
+import quickjs
+import f57v_drawing
+import wheel_device_trial as trial
+import wheel_device_step2 as device
 from PIL import Image
 from pathlib import Path
 from PIL import ImageDraw
+from collections import Counter
 
 SCAN = Path("scans/f57v.jpg")
 RINGS_TABLE = Path("f57v_prstence.tsv")
@@ -27,6 +44,90 @@ CUTS = {"stred": (0, 505), "prstenec4": (505, 639), "prstenec3": (639, 827), "pr
 NAMES = {"prstenec1": "1. prstenec (vnější)", "prstenec2": "2. prstenec (řada sedmnácti)", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec", "stred": "střed"}
 OUTER = 1235
 SIDE = 1240
+SCALE = SIDE / (2 * OUTER)
+RING_WORDS = 2400
+SENTENCE = "gallia est omnis divisa in partes tres quarum unam incolunt belgae"
+
+CORE = """
+const data = __DATA__;
+const step = 360 / 68;
+const GLYPH = /c[ktpf]h|ch|sh|i+|./g;
+const VOWELS = "aeiouy";
+
+function norm(angle) { return ((angle % 360) + 360) % 360; }
+
+function standing(key, angle, turned) {
+  const ring = data.items[key];
+  if (!ring) return "";
+  const at = norm(angle - turned);
+  const hit = ring.filter(([text, from, to]) => norm(at - from) <= norm(to - from));
+  if (hit.length) return hit.map(item => item[0]).join(" ");
+  const next = ring.map(([text, from]) => [norm(from - at), text]).sort((a, b) => a[0] - b[0])[0];
+  const last = ring.map(([text, from, to]) => [norm(at - to), text]).sort((a, b) => a[0] - b[0])[0];
+  return `(mezi ${last[1]} a ${next[1]})`;
+}
+
+function syllables(word) {
+  const parts = [""];
+  for (let i = 0; i < word.length; i++) {
+    const opens = !VOWELS.includes(word[i]) && i + 1 < word.length && VOWELS.includes(word[i + 1]) && [...parts[parts.length - 1]].some(letter => VOWELS.includes(letter));
+    if (opens) parts.push("");
+    parts[parts.length - 1] += word[i];
+  }
+  return parts;
+}
+
+function unitsOf(text) {
+  const plain = text.toLowerCase().normalize("NFD").replace(/[^a-z]+/g, " ").trim();
+  return plain ? plain.split(" ").flatMap(syllables) : [];
+}
+
+function placeOf(unit) {
+  if (unit in data.places) return data.places[unit];
+  let hash = 7;
+  for (const letter of unit) hash = (hash * 31 + letter.charCodeAt(0)) % 100003;
+  const known = Object.keys(data.places).length;
+  return known + hash % (data.ring.length - known);
+}
+
+function dealer(seed) {
+  let state = seed;
+  return () => { state = (state * 1103515245 + 12345) % 2147483648; return state / 2147483648; };
+}
+
+function startFor(end, rest, second, deal) {
+  const cell = data.starts[end + "|" + rest.match(GLYPH)[0]];
+  if (second === "none" || !cell) return "";
+  if (second === "rule") return cell[0][0];
+  let left = deal() * cell.reduce((sum, item) => sum + item[1], 0);
+  for (const [start, times] of cell) { left -= times; if (left < 0) return start; }
+  return cell[0][0];
+}
+
+function encode(text, options) {
+  const units = unitsOf(text);
+  const deal = dealer(1);
+  const rows = [];
+  let madeUp = options.madeUp;
+  let inner = 0;
+  let previous = "";
+  units.forEach((unit, index) => {
+    const first = index % data.line === 0;
+    if (first) {
+      if (index) madeUp = data.madeUp[(data.madeUp.indexOf(madeUp) + 1) % data.madeUp.length];
+      inner = data.row.indexOf(madeUp);
+    }
+    const turned = options.turning === "small" ? options.quarter + inner % 3 : options.quarter * data.row.length + inner;
+    const rest = data.ring[(placeOf(unit) + turned) % data.ring.length];
+    const start = first ? madeUp : startFor(previous[previous.length - 1], rest, options.second, deal);
+    const word = start + rest;
+    rows.push({unit, first, state: data.row[inner], place: inner, turned, rest, start, word});
+    if (data.row.includes(word[word.length - 1])) inner = data.row.indexOf(word[word.length - 1]);
+    previous = word;
+  });
+  return rows;
+}
+"""
 
 PAGE = """<!doctype html>
 <html lang="cs">
@@ -37,57 +138,73 @@ PAGE = """<!doctype html>
 <style>
   body { font-family: sans-serif; margin: 12px; background: #f4efe6; color: #222; }
   #wheel { position: relative; width: min(92vmin, 1240px); aspect-ratio: 1; margin: 0 auto; touch-action: none; user-select: none; }
-  #wheel img { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #wheel div.ring { position: absolute; inset: 0; pointer-events: none; }
+  #wheel img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #wheel.text img.scan, #wheel:not(.text) img.drawn { display: none; }
   #pointer { position: absolute; left: 50%; top: 0; width: 2px; height: 50%; background: rgba(200, 0, 0, 0.75); transform-origin: 50% 100%; pointer-events: none; }
   table { border-collapse: collapse; margin: 12px auto; }
   td, th { padding: 4px 8px; border-bottom: 1px solid #ccc; text-align: left; }
   button { margin: 0 2px; }
-  .read { font-family: monospace; font-size: 1.1em; }
-  p { max-width: 60em; margin: 8px auto; }
+  .read, #written, #out td { font-family: monospace; font-size: 1.1em; }
+  p, h2 { max-width: 60em; margin: 10px auto; }
+  #sentence { width: min(90vw, 50em); font-size: 1em; }
+  #written { background: #fff; padding: 8px; }
+  #out tr.first td { border-top: 2px solid #999; }
+  #out tr { cursor: pointer; }
 </style>
 </head>
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (jednotlivé znaky červeně)</p>
 <div id="wheel">__LAYERS__<div id="pointer"></div></div>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
+
+<h2>Pomůcka z pokusu: napiš větu</h2>
+<p>Tohle <b>není</b> doslova nakreslené kolo, ale pomůcka, kterou jsme podle teorie kola postavily a měřily (FAKTA I39). Z listu si bere jen pořadí řady sedmnácti. Kolo slov nese nejčastější slova rukopisu bez začátku; slabika má na kole místo podle toho, jak je častá v Caesarovi. Vnější kolo je čtvrtina podle stránky, vnitřní se na začátku řádku nastaví na vymyšlený znak a po každém slově na jeho poslední znak (když v řadě je). Začátek slova se doplní podle konce slova před ním (krok 2). Řádek má devět jednotek. Klikni na řádek tabulky a druhý prstenec se natočí tak, aby znak nastavení stál na paprsku.</p>
+<p><input id="sentence" value="__SENTENCE__"></p>
+<p>stránka (čtvrtina): <select id="quarter"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select>
+ znak na začátku řádku: <select id="madeUp"></select>
+ kola se točí: <select id="turning"><option value="full">naplno</option><option value="small">málo</option></select>
+ krok 2: <select id="second"><option value="dealt">volně (jako písař)</option><option value="rule">pevné pravidlo</option><option value="none">vynechat</option></select></p>
+<p id="written"></p>
+<table id="out"></table>
+<script>__CORE__</script>
 <script>
 const names = __NAMES__;
 const cuts = __CUTS__;
-const items = __ITEMS__;
-const step = 360 / 68;
 const turn = Object.fromEntries(Object.keys(names).map(key => [key, 0]));
 const wheel = document.getElementById("wheel");
 const ray = document.getElementById("ray");
 const controls = document.getElementById("controls");
+const out = document.getElementById("out");
+let rows = [];
 
 controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th><th>na paprsku</th></tr>" + Object.keys(names).map(key =>
   `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
   [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
   `</td><td class="read" id="read-${key}"></td></tr>`).join("");
-
-function norm(angle) { return ((angle % 360) + 360) % 360; }
-
-function standing(key, angle) {
-  const ring = items[key];
-  if (!ring) return "";
-  const at = norm(angle - turn[key]);
-  const hit = ring.filter(([text, from, to]) => norm(at - from) <= norm(to - from));
-  if (hit.length) return hit.map(item => item[0]).join(" ");
-  const next = ring.map(([text, from]) => [norm(from - at), text]).sort((a, b) => a[0] - b[0])[0];
-  const last = ring.map(([text, from, to]) => [norm(at - to), text]).sort((a, b) => a[0] - b[0])[0];
-  return `(mezi ${last[1]} a ${next[1]})`;
-}
+document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
 
 function draw() {
   for (const key of Object.keys(names)) {
     document.getElementById(key).style.transform = `rotate(${turn[key]}deg)`;
-    const places = turn[key] / step;
-    document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${places.toFixed(1)} místa)`;
-    document.getElementById(`read-${key}`).textContent = standing(key, Number(ray.value));
+    document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${(turn[key] / step).toFixed(1)} místa)`;
+    document.getElementById(`read-${key}`).textContent = standing(key, Number(ray.value), turn[key]);
   }
   document.getElementById("pointer").style.transform = `rotate(${ray.value}deg)`;
   document.getElementById("rayAngle").textContent = `${Number(ray.value).toFixed(1)}°`;
+}
+
+function write() {
+  const options = {quarter: Number(document.getElementById("quarter").value), madeUp: document.getElementById("madeUp").value, turning: document.getElementById("turning").value, second: document.getElementById("second").value};
+  rows = encode(document.getElementById("sentence").value, options);
+  rows.forEach(row => { row.quarter = options.quarter; });
+  const lines = [];
+  rows.forEach(row => { if (row.first) lines.push([]); lines[lines.length - 1].push(row.word); });
+  document.getElementById("written").innerHTML = lines.map(line => line.join(" ")).join("<br>");
+  out.innerHTML = "<tr><th>jednotka</th><th>vnitřní kolo stojí na</th><th>pootočení kola slov</th><th>z kola</th><th>začátek</th><th>napsáno</th></tr>" + rows.map((row, index) =>
+    `<tr data-index="${index}" class="${row.first ? "first" : ""}"><td>${row.unit}</td><td>${row.state} (${row.place + 1}. místo řady)${row.first ? ", vymyšlený znak" : ""}</td><td>${row.turned}</td><td>${row.rest}</td><td>${row.start || "–"}</td><td><b>${row.word}</b></td></tr>`).join("");
 }
 
 function place(event) {
@@ -117,9 +234,21 @@ controls.addEventListener("click", event => {
   turn[button.dataset.key] += Number(button.dataset.by);
   draw();
 });
+out.addEventListener("click", event => {
+  const line = event.target.closest("tr[data-index]");
+  if (!line) return;
+  const row = rows[Number(line.dataset.index)];
+  const sign = data.items.prstenec2[row.quarter * data.row.length + row.place];
+  turn.prstenec2 = Number(ray.value) - (sign[1] + norm(sign[2] - sign[1]) / 2);
+  draw();
+  wheel.scrollIntoView({behavior: "smooth"});
+});
 document.getElementById("reset").addEventListener("click", () => { for (const key in turn) turn[key] = 0; draw(); });
+document.getElementById("drawn").addEventListener("change", event => wheel.classList.toggle("text", event.target.checked));
 ray.addEventListener("input", draw);
+for (const id of ["sentence", "quarter", "madeUp", "turning", "second"]) document.getElementById(id).addEventListener("input", write);
 draw();
+write();
 </script>
 </body>
 </html>
@@ -128,9 +257,30 @@ draw();
 
 def main() -> None:
     FOLDER.mkdir(parents=True, exist_ok=True)
+    items = ring_items()
+    cut_scan()
+    for ring in (1, 2, 3, 4):
+        (FOLDER / f"prstenec{ring}.svg").write_text(drawn_ring(f"prstenec{ring}", items[f"prstenec{ring}"]))
+    (FOLDER / "stred.svg").write_text(drawn_centre())
+
+    core = CORE.replace("__DATA__", json.dumps({"items": items, **device_data()}, ensure_ascii=False))
+    layers = "".join(f'<div class="ring" id="{name}"><img class="scan" src="{name}.webp" alt=""><img class="drawn" src="{name}.svg" alt=""></div>' for name in CUTS)
+    page = PAGE.replace("__LAYERS__", layers).replace("__CORE__", core).replace("__NAMES__", json.dumps(NAMES, ensure_ascii=False))
+    page = page.replace("__CUTS__", json.dumps(CUTS)).replace("__OUTER__", str(OUTER)).replace("__SENTENCE__", SENTENCE)
+    (FOLDER / "index.html").write_text(page)
+    try_core(core)
+    print(f"written: {FOLDER / 'index.html'}, {len(CUTS)} cuts of the scan and {len(CUTS)} drawings")
+
+
+def ring_items() -> dict[str, list[tuple[str, float, float]]]:
+    with RINGS_TABLE.open() as table:
+        rows = list(csv.DictReader(table, delimiter="\t"))
+    return {f"prstenec{ring}": [(row["text"], float(row["uhel_zacatku"]), float(row["uhel_konce"])) for row in rows if row["prstenec"] == str(ring)] for ring in (1, 2, 3, 4)}
+
+
+def cut_scan() -> None:
     scan = Image.open(SCAN).convert("RGBA")
-    box = (CENTRE[0] - OUTER, CENTRE[1] - OUTER, CENTRE[0] + OUTER, CENTRE[1] + OUTER)
-    square = scan.crop(box)
+    square = scan.crop((CENTRE[0] - OUTER, CENTRE[1] - OUTER, CENTRE[0] + OUTER, CENTRE[1] + OUTER))
     for name, (inner, outer) in CUTS.items():
         mask = Image.new("L", square.size, 0)
         pen = ImageDraw.Draw(mask)
@@ -140,13 +290,84 @@ def main() -> None:
         layer.putalpha(mask)
         layer.resize((SIDE, SIDE), Image.LANCZOS).save(FOLDER / f"{name}.webp", quality=82)
 
-    with RINGS_TABLE.open() as table:
-        rows = list(csv.DictReader(table, delimiter="\t"))
-    items = {f"prstenec{ring}": [(row["text"], float(row["uhel_zacatku"]), float(row["uhel_konce"])) for row in rows if row["prstenec"] == str(ring)] for ring in (1, 2, 3, 4)}
-    layers = "".join(f'<img id="{name}" src="{name}.webp" alt="">' for name in CUTS)
-    page = PAGE.replace("__LAYERS__", layers).replace("__NAMES__", json.dumps(NAMES, ensure_ascii=False)).replace("__CUTS__", json.dumps(CUTS)).replace("__ITEMS__", json.dumps(items, ensure_ascii=False)).replace("__OUTER__", str(OUTER))
-    (FOLDER / "index.html").write_text(page)
-    print(f"written: {FOLDER / 'index.html'} and {len(CUTS)} pictures")
+
+def drawn_ring(name: str, items: list[tuple[str, float, float]]) -> str:
+    inner, outer = CUTS[name]
+    middle = (inner + outer) / 2
+    shapes = [band(inner, outer)]
+    for number, (text, start, end) in enumerate(items):
+        span = (end - start) % 360
+        shapes.append(f'<path id="a{number}" d="{arc(middle - 12, start - 6, start + span + 6)}" fill="none"/>')
+        colour = "#b00000" if len(text) == 1 or text.startswith("@") else "#111111"
+        shown = text.replace("@", "").replace(";", "")
+        size = 14 if text.startswith("@") else 19 if colour == "#111111" else 21
+        shapes.append(f'<text font-family="monospace" font-size="{size}" fill="{colour}"><textPath href="#a{number}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>')
+    return svg(shapes)
+
+
+def drawn_centre() -> str:
+    shapes = [band(0, CUTS["stred"][1]), f'<circle cx="{SIDE / 2}" cy="{SIDE / 2}" r="{60 * SCALE:.1f}" fill="none" stroke="#777"/>']
+    for angle, label in f57v_drawing.FIGURES:
+        x, y = point(330, angle)
+        shapes.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="sans-serif" font-size="16" fill="#777" text-anchor="middle">{label}</text>')
+    for number, (text, start, end, radius) in enumerate(f57v_drawing.ALONG):
+        shapes.append(f'<path id="c{number}" d="{arc(radius, start - 8, end + 8)}" fill="none"/>')
+        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#c{number}" startOffset="50%" text-anchor="middle">{text}</textPath></text>')
+    for number, (text, angle, start, end) in enumerate(f57v_drawing.RAYS):
+        (x1, y1), (x2, y2) = point(start - 20, angle), point(end + 20, angle)
+        shapes.append(f'<path id="r{number}" d="M {x1:.1f} {y1:.1f} L {x2:.1f} {y2:.1f}" fill="none"/>')
+        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#r{number}" startOffset="50%" text-anchor="middle">{text}</textPath></text>')
+    return svg(shapes)
+
+
+def band(inner: float, outer: float) -> str:
+    centre = SIDE / 2
+    ring = f"M {centre - outer * SCALE:.1f} {centre} a {outer * SCALE:.1f} {outer * SCALE:.1f} 0 1 0 {2 * outer * SCALE:.1f} 0 a {outer * SCALE:.1f} {outer * SCALE:.1f} 0 1 0 {-2 * outer * SCALE:.1f} 0 Z"
+    hole = f"M {centre - inner * SCALE:.1f} {centre} a {inner * SCALE:.1f} {inner * SCALE:.1f} 0 1 0 {2 * inner * SCALE:.1f} 0 a {inner * SCALE:.1f} {inner * SCALE:.1f} 0 1 0 {-2 * inner * SCALE:.1f} 0 Z" if inner else ""
+    return f'<path d="{ring} {hole}" fill="#fbf7ee" fill-rule="evenodd" stroke="#999" stroke-width="1"/>'
+
+
+def arc(radius: float, start: float, end: float) -> str:
+    (x1, y1), (x2, y2) = point(radius, start), point(radius, end)
+    large = 1 if (end - start) % 360 > 180 else 0
+    return f"M {x1:.1f} {y1:.1f} A {radius * SCALE:.1f} {radius * SCALE:.1f} 0 {large} 1 {x2:.1f} {y2:.1f}"
+
+
+def point(radius: float, angle: float) -> tuple[float, float]:
+    turn = math.radians(angle)
+    return SIDE / 2 + radius * SCALE * math.sin(turn), SIDE / 2 - radius * SCALE * math.cos(turn)
+
+
+def svg(shapes: list[str]) -> str:
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SIDE} {SIDE}">' + "".join(shapes) + "</svg>"
+
+
+def device_data() -> dict:
+    text = corpus.paragraphs(metrics.LAYERS["written"], language="B")
+    rests = Counter(device.rest_of(word) for paragraph in text for line in paragraph for word in line if device.rest_of(word))
+    units = trial.units_of(trial.PLAIN["latin"].read_text().split(), "syllable")
+    starts = {f"{end}|{head}": [["".join(start), times] for start, times in cell.most_common()] for (end, head), cell in device.start_table(text).items()}
+    return {
+        "ring": ["".join(rest) for rest, _ in rests.most_common(RING_WORDS)],
+        "places": {unit: place for place, (unit, _) in enumerate(Counter(units).most_common())},
+        "starts": starts,
+        "row": list(trial.ROW),
+        "madeUp": list(trial.MADE_UP),
+        "line": trial.LINE,
+    }
+
+
+def try_core(core: str) -> None:
+    engine = quickjs.Context()
+    engine.eval(core)
+    assert engine.eval('syllables("gallia").join("-")') == "gal-lia"
+    assert engine.eval('standing("prstenec2", 310, 0)') == "o"
+    assert engine.eval('standing("prstenec2", 310 + 90, 90)') == "o"
+    for second in ("dealt", "rule", "none"):
+        written = engine.eval(f'encode({json.dumps(SENTENCE)}, {{quarter: 1, madeUp: "y", turning: "full", second: "{second}"}}).map(row => row.word).join(" ")')
+        print(f"  {second}: {written}")
+    assert engine.eval('encode("", {quarter: 0, madeUp: "y", turning: "small", second: "rule"}).length') == 0
+    assert engine.eval('encode("xyzzy qwrtp", {quarter: 3, madeUp: "d", turning: "small", second: "dealt"}).length') > 0
 
 
 if __name__ == "__main__":
