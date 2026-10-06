@@ -622,7 +622,8 @@ Hypotéza říká, že pomůcka vydá jeden bucket na jednotku vstupu, takže se
 - **Hlavní výsledek:** z poklesu jádra po řezu (25 → 13 stejně častých voleb) zůstane v bucket korpusu 25 → 19. Šest desetin poklesu dělaly kusy bez jádra (ruka 2 59 %, ruka 3 55 %, ruka 1 37 %). Jednotek bez jádra je 14,8 %, míň než v psaném textu (16,3 %). Hutný text dává totéž (27 / 13 / 20 voleb).
 - **Kontroly:** na textu se známými hranicemi vrátí 96,8 % jednotek celých, ze slitých hranic najde 78,1 % a ze zvlášť psaných kusů přilepí 77,7 %. Zkouškou podoby prošla (12 měr z 36 pozná rukopis od textů beze slov; očištěný text 11, opatrný řez 14), takže je mezi podobami pro stroje.
 - **Kde je slabá:** z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis slitě nepíše nikdy, a čtyři kusy (`al`, `sal`, `sol`, `sor`) se v té kontrole chovají spíš jako slova. S prahem 60 % místo 50 % vyjde jádro na 17 voleb místo 19. Podíl slov psaných jednou v téhle podobě rukopis od slov losovaných podle dvou znaků neodliší, stejně jako v psaném textu. Kus lepený dozadu (`am`, `dy` za slovem) pravidlo nevidí.
-- **Co zbývá:** stroje proti téhle podobě změřené nejsou; recenze neproběhla (`TODO.md`).
+- **Stroje proti téhle podobě** (822 běhů, [výsledky](docs/system/vysledky_stroju.md#bucket-korpus)): návod pro písaře 29 měr z 36, listy se seznamem slov 16 až 20 (S8 nad zamíchanými slovy vstupu 20, S1 nad zamíchanými 19, S1 18, S5a 16), Naibbe 14, kotouče M7 A 9, kontrola se zamíchanými písmeny 11; medián všech 73 řádků 10, nejméně 3. Reference: vzorek téhož textu 33 až 36, jiná část rukopisu 25, jazyk A 22, ruka 1 20. Obraz je stejný jako v ostatních podobách: typický stroj má míň než polovinu toho, co jiná část rukopisu, a listy nad zamíchanými slovy vstupu vyjdou stejně nebo líp než nad textem, takže jejich blízkost dělají tabulky opsané z rukopisu.
+- **Co zbývá:** recenze neproběhla; lamač podobu nezná (`TODO.md`).
 
 ### Co je v hypotéze ještě otevřené
 

@@ -3782,3 +3782,10 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - návaznost v tisícinách bitu (otevřený / napsaná slova / zbytky / po lamači / lamač na zamíchaném) a správně přečteno: latina slabika naplno 1 067,2 / 87,0 / 208,5 / 190,4 / 9,6; 6 %. Čtvrtina neznámá 202,0 / 4,0; 2 %. Řada pozpátku 204,0 / 2,3; 3 %. Kola málo 1 067,2 / 109,1 / 276,6 / 280,2 / 7,9; 13 %. Slovo 207,1 / 12,8 / 31,4 / 23,2 / 1,9; 7 %. Italština 849,6 / 70,9 / 175,0 / 134,8 / −1,8; 6 %.
 - entropie přečtených jednotek: lamač 7,91, pravé kolo 8,005 (počítáno zvlášť), zamíchaný text 8,25.
 - → lamač maximalizuje věc, ve které pravda nevyhrává; hledat podle návaznosti.
+
+### Stroje proti bucket korpusu (`metrics.py machines workers=3`, `summary`, `markdown`; `data/metrics/machines_bucket_run.txt`, `data/metrics/machines_bucket.tsv`; 19:31 až 20:22)
+
+- 822 běhů, 50,7 minuty, žádná chyba; staré podoby se nepočítaly znovu.
+- měr z 36 v rozsahu B: návod 29; S8 nad zamíchanými slovy 20; S1 nad zamíchanými 19; S1, S4, S7 18; S5a nad zamíchanými 17; S5a, S8 16; Naibbe s opisem 15; Naibbe 14; M1 12; kontrola se zamíchanými písmeny 11; M7 B 10; M7 A 9; medián 73 řádků 10, nejméně 3 (W5, W7).
+- reference: liché stránky B proti sudým 33, sudé proti lichým 34, proti tabulce 36; půlky B 25 a 25; jazyk A 22; ruka 1 20.
+- → v bucket podobě stejný obraz jako v ostatních: kromě návodu nikdo nad polovinou toho, co má jiná část rukopisu.

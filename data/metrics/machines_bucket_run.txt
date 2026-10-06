@@ -1,0 +1,824 @@
+822 runs to do (822 measurements), 822 runs stored, 3 workers
+     1/822    0.4 min  S1            aragonese_cuento_tristan_leonis           bucket 18
+     2/822    0.5 min  S1            albanian_buzuku_meshari                   bucket 21
+     3/822    0.5 min  S1            berber_kabyle_new_testament               bucket 14
+     4/822    0.9 min  S1            castilian_castigos_documentos_sancho_iv   bucket 18
+     5/822    0.9 min  S1            estonian_bible_nt                         bucket 17
+     6/822    0.9 min  S1            frm_cent_nouvelles_nouvelles_1            bucket 18
+     7/822    1.2 min  S1            hawaiian_baibala_nt_1868                  bucket 14
+     8/822    1.2 min  S1            italian_boccaccio_comento_inferno         bucket 16
+     9/822    1.3 min  S1            kannada_bible_nt_romanized                bucket 17
+    10/822    1.5 min  S1            latin_herbarium_egerton747                bucket 19
+    11/822    1.5 min  S1            maltese_leipzig_news_2020                 bucket 15
+    12/822    1.5 min  S1            lithuanian_bible_nt_modern                bucket 14
+    13/822    1.8 min  S1            nahuatl_bible_nt_modern                   bucket 20
+    14/822    1.8 min  S1            maori_bible_nt                            bucket 10
+    15/822    1.9 min  S1            me_alphabet_of_tales                      bucket 18
+    16/822    2.1 min  S1            pali_milindapanha                         bucket 18
+    17/822    2.2 min  S1            occitan_legenda_aurea_tausend             bucket 17
+    18/822    2.2 min  S1            portuguese_duarte_leal_conselheiro_ensin  bucket 19
+    19/822    2.4 min  S1            romani_bible_nt_kalderash                 bucket 15
+    20/822    2.5 min  S1            sanskrit_pancatantra                      bucket 15
+    21/822    2.5 min  S1            tagalog_bible_nt_1905                     bucket 13
+    22/822    2.8 min  S1            telugu_bible_nt_romanized                 bucket 14
+    23/822    2.9 min  S1            welsh_mabinogion_red_book                 bucket 14
+    24/822    2.9 min  S1            venetian_tristano_veneto                  bucket 19
+    25/822    3.2 min  S1            yoruba_bible_nt                           bucket 16
+    26/822    3.2 min  S4            aragonese_cuento_tristan_leonis           bucket 18
+    27/822    3.2 min  S4            albanian_buzuku_meshari                   bucket 19
+    28/822    3.5 min  S4            berber_kabyle_new_testament               bucket 13
+    29/822    3.5 min  S4            estonian_bible_nt                         bucket 17
+    30/822    3.5 min  S4            castilian_castigos_documentos_sancho_iv   bucket 17
+    31/822    3.7 min  S4            hawaiian_baibala_nt_1868                  bucket 10
+    32/822    3.7 min  S4            frm_cent_nouvelles_nouvelles_1            bucket 20
+    33/822    3.8 min  S4            italian_boccaccio_comento_inferno         bucket 16
+    34/822    3.9 min  S4            latin_herbarium_egerton747                bucket 17
+    35/822    3.9 min  S4            kannada_bible_nt_romanized                bucket 18
+    36/822    4.0 min  S4            lithuanian_bible_nt_modern                bucket 16
+    37/822    4.1 min  S4            maori_bible_nt                            bucket 12
+    38/822    4.1 min  S4            maltese_leipzig_news_2020                 bucket 14
+    39/822    4.2 min  S4            me_alphabet_of_tales                      bucket 17
+    40/822    4.3 min  S4            nahuatl_bible_nt_modern                   bucket 20
+    41/822    4.3 min  S4            occitan_legenda_aurea_tausend             bucket 17
+    42/822    4.4 min  S4            pali_milindapanha                         bucket 16
+    43/822    4.5 min  S4            portuguese_duarte_leal_conselheiro_ensin  bucket 17
+    44/822    4.5 min  S4            romani_bible_nt_kalderash                 bucket 18
+    45/822    4.6 min  S4            sanskrit_pancatantra                      bucket 14
+    46/822    4.7 min  S4            tagalog_bible_nt_1905                     bucket 12
+    47/822    4.7 min  S4            telugu_bible_nt_romanized                 bucket 14
+    48/822    4.7 min  S4            venetian_tristano_veneto                  bucket 18
+    49/822    4.8 min  S4            welsh_mabinogion_red_book                 bucket 15
+    50/822    4.9 min  S4            yoruba_bible_nt                           bucket 14
+    51/822    4.9 min  S5a           albanian_buzuku_meshari                   bucket 20
+    52/822    5.0 min  S5a           aragonese_cuento_tristan_leonis           bucket 17
+    53/822    5.1 min  S5a           berber_kabyle_new_testament               bucket 15
+    54/822    5.1 min  S5a           castilian_castigos_documentos_sancho_iv   bucket 16
+    55/822    5.2 min  S5a           estonian_bible_nt                         bucket 13
+    56/822    5.3 min  S5a           frm_cent_nouvelles_nouvelles_1            bucket 18
+    57/822    5.3 min  S5a           hawaiian_baibala_nt_1868                  bucket 12
+    58/822    5.4 min  S5a           italian_boccaccio_comento_inferno         bucket 16
+    59/822    5.5 min  S5a           kannada_bible_nt_romanized                bucket 15
+    60/822    5.5 min  S5a           latin_herbarium_egerton747                bucket 12
+    61/822    5.7 min  S5a           lithuanian_bible_nt_modern                bucket 10
+    62/822    5.8 min  S5a           maori_bible_nt                            bucket 12
+    63/822    5.8 min  S5a           maltese_leipzig_news_2020                 bucket 11
+    64/822    5.9 min  S5a           me_alphabet_of_tales                      bucket 18
+    65/822    5.9 min  S5a           nahuatl_bible_nt_modern                   bucket 18
+    66/822    6.0 min  S5a           occitan_legenda_aurea_tausend             bucket 16
+    67/822    6.1 min  S5a           pali_milindapanha                         bucket 14
+    68/822    6.1 min  S5a           portuguese_duarte_leal_conselheiro_ensin  bucket 12
+    69/822    6.2 min  S5a           romani_bible_nt_kalderash                 bucket 18
+    70/822    6.3 min  S5a           sanskrit_pancatantra                      bucket 12
+    71/822    6.3 min  S5a           tagalog_bible_nt_1905                     bucket 13
+    72/822    6.4 min  S5a           telugu_bible_nt_romanized                 bucket 12
+    73/822    6.5 min  S5a           venetian_tristano_veneto                  bucket 20
+    74/822    6.5 min  S5a           welsh_mabinogion_red_book                 bucket 13
+    75/822    6.6 min  S5a           yoruba_bible_nt                           bucket 15
+    76/822    6.7 min  S8            albanian_buzuku_meshari                   bucket 19
+    77/822    6.7 min  S8            aragonese_cuento_tristan_leonis           bucket 17
+    78/822    6.8 min  S8            berber_kabyle_new_testament               bucket 16
+    79/822    6.9 min  S8            castilian_castigos_documentos_sancho_iv   bucket 13
+    80/822    6.9 min  S8            estonian_bible_nt                         bucket 15
+    81/822    7.0 min  S8            frm_cent_nouvelles_nouvelles_1            bucket 19
+    82/822    7.1 min  S8            hawaiian_baibala_nt_1868                  bucket 11
+    83/822    7.1 min  S8            italian_boccaccio_comento_inferno         bucket 15
+    84/822    7.2 min  S8            kannada_bible_nt_romanized                bucket 15
+    85/822    7.3 min  S8            latin_herbarium_egerton747                bucket 17
+    86/822    7.4 min  S8            lithuanian_bible_nt_modern                bucket 14
+    87/822    7.5 min  S8            maltese_leipzig_news_2020                 bucket 13
+    88/822    7.5 min  S8            maori_bible_nt                            bucket 10
+    89/822    7.6 min  S8            me_alphabet_of_tales                      bucket 18
+    90/822    7.7 min  S8            nahuatl_bible_nt_modern                   bucket 19
+    91/822    7.7 min  S8            occitan_legenda_aurea_tausend             bucket 17
+    92/822    7.9 min  S8            pali_milindapanha                         bucket 17
+    93/822    8.0 min  S8            romani_bible_nt_kalderash                 bucket 17
+    94/822    8.0 min  S8            portuguese_duarte_leal_conselheiro_ensin  bucket 15
+    95/822    8.2 min  S8            tagalog_bible_nt_1905                     bucket 17
+    96/822    8.3 min  S8            sanskrit_pancatantra                      bucket 10
+    97/822    8.3 min  S8            telugu_bible_nt_romanized                 bucket 13
+    98/822    8.5 min  S8            venetian_tristano_veneto                  bucket 17
+    99/822    8.5 min  S8            welsh_mabinogion_red_book                 bucket 14
+   100/822    8.5 min  S8            yoruba_bible_nt                           bucket 11
+   101/822    8.7 min  W8            albanian_buzuku_meshari                   bucket 10
+   102/822    8.7 min  W8            berber_kabyle_new_testament               bucket 7
+   103/822    8.8 min  W8            estonian_bible_nt                         bucket 5
+   104/822    8.9 min  W8            hawaiian_baibala_nt_1868                  bucket 5
+   105/822    9.0 min  W8            kannada_bible_nt_romanized                bucket 3
+   106/822    9.0 min  W8            lithuanian_bible_nt_modern                bucket 4
+   107/822    9.1 min  W8            maori_bible_nt                            bucket 7
+   108/822    9.2 min  W8            nahuatl_bible_nt_modern                   bucket 10
+   109/822    9.2 min  W8            pali_milindapanha                         bucket 6
+   110/822    9.2 min  W8            romani_bible_nt_kalderash                 bucket 11
+   111/822    9.4 min  W8            tagalog_bible_nt_1905                     bucket 11
+   112/822    9.4 min  W8            yoruba_bible_nt                           bucket 15
+   113/822    9.4 min  W8            venetian_tristano_veneto                  bucket 12
+   114/822    9.5 min  O10           albanian_buzuku_meshari                   bucket 10
+   115/822    9.6 min  O10           basque_axular_gero                        bucket 11
+   116/822    9.6 min  O10           castilian_castigos_documentos_sancho_iv   bucket 11
+   117/822    9.7 min  O10           finnish_bible_nt_1938                     bucket 10
+   118/822    9.7 min  O10           hawaiian_baibala_nt_1868                  bucket 12
+   119/822    9.8 min  O10           kannada_bible_nt_romanized                bucket 10
+   120/822    9.9 min  O10           leonese_fuero_juzgo_fueros                bucket 12
+   121/822    9.9 min  O10           maltese_leipzig_news_2020                 bucket 11
+   122/822    9.9 min  O10           mdu_ars_moriendi_1488                     bucket 10
+   123/822   10.0 min  O2            albanian_buzuku_meshari                   bucket 10
+   124/822   10.0 min  O2            basque_axular_gero                        bucket 12
+   125/822   10.1 min  O2            castilian_castigos_documentos_sancho_iv   bucket 11
+   126/822   10.2 min  O2            finnish_bible_nt_1938                     bucket 11
+   127/822   10.2 min  O2            hawaiian_baibala_nt_1868                  bucket 10
+   128/822   10.2 min  O2            kannada_bible_nt_romanized                bucket 11
+   129/822   10.3 min  O2            leonese_fuero_juzgo_fueros                bucket 12
+   130/822   10.3 min  O2            maltese_leipzig_news_2020                 bucket 13
+   131/822   10.4 min  O2            mdu_ars_moriendi_1488                     bucket 10
+   132/822   10.5 min  M7 B          albanian_buzuku_meshari                   bucket 9
+   133/822   10.5 min  M7 B          aragonese_cuento_tristan_leonis           bucket 10
+   134/822   10.5 min  M7 B          berber_kabyle_new_testament               bucket 11
+   135/822   10.6 min  M7 B          castilian_castigos_documentos_sancho_iv   bucket 11
+   136/822   10.6 min  M7 B          estonian_bible_nt                         bucket 11
+   137/822   10.7 min  M7 B          frm_cent_nouvelles_nouvelles_1            bucket 11
+   138/822   10.8 min  M7 B          hawaiian_baibala_nt_1868                  bucket 9
+   139/822   10.8 min  M7 B          italian_boccaccio_comento_inferno         bucket 10
+   140/822   10.9 min  M7 B          kannada_bible_nt_romanized                bucket 10
+   141/822   11.0 min  M7 B          latin_herbarium_egerton747                bucket 9
+   142/822   11.0 min  M7 B          lithuanian_bible_nt_modern                bucket 9
+   143/822   11.0 min  M7 B          maltese_leipzig_news_2020                 bucket 10
+   144/822   11.1 min  M7 B          maori_bible_nt                            bucket 11
+   145/822   11.2 min  M7 B          me_alphabet_of_tales                      bucket 9
+   146/822   11.2 min  M7 B          nahuatl_bible_nt_modern                   bucket 11
+   147/822   11.3 min  M7 B          occitan_legenda_aurea_tausend             bucket 9
+   148/822   11.3 min  M7 B          pali_milindapanha                         bucket 11
+   149/822   11.4 min  M7 B          portuguese_duarte_leal_conselheiro_ensin  bucket 10
+   150/822   11.5 min  M7 B          romani_bible_nt_kalderash                 bucket 9
+   151/822   11.6 min  M7 B          sanskrit_pancatantra                      bucket 10
+   152/822   11.7 min  M7 B          tagalog_bible_nt_1905                     bucket 10
+   153/822   11.7 min  M7 B          telugu_bible_nt_romanized                 bucket 10
+   154/822   11.8 min  M7 B          venetian_tristano_veneto                  bucket 11
+   155/822   11.9 min  M7 B          welsh_mabinogion_red_book                 bucket 10
+   156/822   11.9 min  M7 B          yoruba_bible_nt                           bucket 9
+   157/822   12.0 min  G1            albanian_buzuku_meshari                   bucket 7
+   158/822   12.1 min  G1            berber_kabyle_new_testament               bucket 10
+   159/822   12.1 min  G1            estonian_bible_nt                         bucket 7
+   160/822   12.2 min  G1            hawaiian_baibala_nt_1868                  bucket 7
+   161/822   12.3 min  G1            kannada_bible_nt_romanized                bucket 7
+   162/822   12.3 min  G1            lithuanian_bible_nt_modern                bucket 11
+   163/822   12.4 min  G1            maori_bible_nt                            bucket 5
+   164/822   12.5 min  G1            nahuatl_bible_nt_modern                   bucket 6
+   165/822   12.5 min  G1            pali_milindapanha                         bucket 7
+   166/822   12.6 min  G1            romani_bible_nt_kalderash                 bucket 9
+   167/822   12.7 min  G1            tagalog_bible_nt_1905                     bucket 7
+   168/822   12.7 min  G1            venetian_tristano_veneto                  bucket 9
+   169/822   12.7 min  G1            yoruba_bible_nt                           bucket 8
+   170/822   12.8 min  G2            albanian_buzuku_meshari                   bucket 13
+   171/822   12.9 min  G2            berber_kabyle_new_testament               bucket 11
+   172/822   12.9 min  G2            estonian_bible_nt                         bucket 13
+   173/822   13.0 min  G2            hawaiian_baibala_nt_1868                  bucket 7
+   174/822   13.1 min  G2            kannada_bible_nt_romanized                bucket 12
+   175/822   13.1 min  G2            lithuanian_bible_nt_modern                bucket 12
+   176/822   13.1 min  G2            maori_bible_nt                            bucket 7
+   177/822   13.2 min  G2            nahuatl_bible_nt_modern                   bucket 11
+   178/822   13.2 min  G2            pali_milindapanha                         bucket 11
+   179/822   13.3 min  G2            romani_bible_nt_kalderash                 bucket 12
+   180/822   13.4 min  G2            tagalog_bible_nt_1905                     bucket 7
+   181/822   13.4 min  G2            venetian_tristano_veneto                  bucket 10
+   182/822   13.4 min  G2            yoruba_bible_nt                           bucket 11
+   183/822   13.6 min  Naibbe        author's ciphertext of Pliny              bucket 14
+   184/822   13.6 min  Naibbe        albanian_buzuku_meshari                   bucket 15
+   185/822   13.6 min  Naibbe        breton_sarmoniou_quere                    bucket 12
+   186/822   13.8 min  Naibbe        frm_cent_nouvelles_nouvelles_1            bucket 13
+   187/822   13.8 min  Naibbe        judeocastilian_biblia_hebrea_romanceada_  bucket 14
+   188/822   13.8 min  Naibbe        lithuanian_bible_nt_modern                bucket 18
+   189/822   14.0 min  Naibbe        mdu_ars_moriendi_1488                     bucket 15
+   190/822   14.0 min  Naibbe        occitan_legenda_aurea_tausend             bucket 13
+   191/822   14.0 min  Naibbe        quechua_bible_nt_quichua                  bucket 13
+   192/822   14.1 min  Naibbe        tagalog_bible_nt_1905                     bucket 11
+   193/822   14.2 min  Naibbe        vietnamese_bible_nt_1934                  bucket 14
+   194/822   14.2 min  Naibbe copied albanian_buzuku_meshari                   bucket 16
+   195/822   14.3 min  Naibbe copied breton_sarmoniou_quere                    bucket 12
+   196/822   14.3 min  Naibbe copied frm_cent_nouvelles_nouvelles_1            bucket 16
+   197/822   14.4 min  Naibbe copied judeocastilian_biblia_hebrea_romanceada_  bucket 14
+   198/822   14.5 min  Naibbe copied lithuanian_bible_nt_modern                bucket 17
+   199/822   14.5 min  Naibbe copied mdu_ars_moriendi_1488                     bucket 14
+   200/822   14.6 min  Naibbe copied occitan_legenda_aurea_tausend             bucket 13
+   201/822   14.7 min  Naibbe copied quechua_bible_nt_quichua                  bucket 13
+   202/822   14.7 min  Naibbe copied tagalog_bible_nt_1905                     bucket 14
+   203/822   14.8 min  Naibbe copied vietnamese_bible_nt_1934                  bucket 15
+   204/822   14.9 min  recipe        101                                       bucket 28
+   205/822   14.9 min  recipe        7                                         bucket 29
+   206/822   15.0 min  recipe        8                                         bucket 27
+   207/822   15.1 min  shuffled      albanian_buzuku_meshari                   bucket 13
+   208/822   15.1 min  shuffled      aragonese_cuento_tristan_leonis           bucket 10
+   209/822   15.1 min  shuffled      berber_kabyle_new_testament               bucket 11
+   210/822   15.2 min  shuffled      castilian_castigos_documentos_sancho_iv   bucket 11
+   211/822   15.2 min  shuffled      estonian_bible_nt                         bucket 10
+   212/822   15.3 min  shuffled      frm_cent_nouvelles_nouvelles_1            bucket 13
+   213/822   15.3 min  shuffled      hawaiian_baibala_nt_1868                  bucket 12
+   214/822   15.3 min  shuffled      italian_boccaccio_comento_inferno         bucket 11
+   215/822   15.4 min  shuffled      kannada_bible_nt_romanized                bucket 18
+   216/822   15.5 min  shuffled      latin_herbarium_egerton747                bucket 11
+   217/822   15.5 min  shuffled      lithuanian_bible_nt_modern                bucket 12
+   218/822   15.5 min  shuffled      maltese_leipzig_news_2020                 bucket 11
+   219/822   15.6 min  shuffled      maori_bible_nt                            bucket 12
+   220/822   15.6 min  shuffled      me_alphabet_of_tales                      bucket 11
+   221/822   15.7 min  shuffled      nahuatl_bible_nt_modern                   bucket 12
+   222/822   15.8 min  shuffled      occitan_legenda_aurea_tausend             bucket 11
+   223/822   15.8 min  shuffled      pali_milindapanha                         bucket 16
+   224/822   15.8 min  shuffled      portuguese_duarte_leal_conselheiro_ensin  bucket 10
+   225/822   15.9 min  shuffled      romani_bible_nt_kalderash                 bucket 11
+   226/822   15.9 min  shuffled      sanskrit_pancatantra                      bucket 16
+   227/822   16.0 min  shuffled      tagalog_bible_nt_1905                     bucket 10
+   228/822   16.1 min  shuffled      telugu_bible_nt_romanized                 bucket 13
+   229/822   16.1 min  shuffled      venetian_tristano_veneto                  bucket 13
+   230/822   16.1 min  shuffled      welsh_mabinogion_red_book                 bucket 11
+   231/822   16.2 min  shuffled      yoruba_bible_nt                           bucket 11
+   232/822   16.2 min  S1 mixed      albanian_buzuku_meshari                   bucket 19
+   233/822   16.3 min  S1 mixed      aragonese_cuento_tristan_leonis           bucket 18
+   234/822   16.4 min  S1 mixed      berber_kabyle_new_testament               bucket 15
+   235/822   16.4 min  S1 mixed      castilian_castigos_documentos_sancho_iv   bucket 19
+   236/822   16.5 min  S1 mixed      estonian_bible_nt                         bucket 16
+   237/822   16.5 min  S1 mixed      frm_cent_nouvelles_nouvelles_1            bucket 18
+   238/822   16.6 min  S1 mixed      hawaiian_baibala_nt_1868                  bucket 14
+   239/822   16.6 min  S1 mixed      italian_boccaccio_comento_inferno         bucket 15
+   240/822   16.7 min  S1 mixed      kannada_bible_nt_romanized                bucket 16
+   241/822   16.7 min  S1 mixed      latin_herbarium_egerton747                bucket 17
+   242/822   16.8 min  S1 mixed      lithuanian_bible_nt_modern                bucket 14
+   243/822   16.9 min  S1 mixed      maltese_leipzig_news_2020                 bucket 16
+   244/822   16.9 min  S1 mixed      maori_bible_nt                            bucket 14
+   245/822   17.0 min  S1 mixed      me_alphabet_of_tales                      bucket 18
+   246/822   17.0 min  S1 mixed      nahuatl_bible_nt_modern                   bucket 20
+   247/822   17.1 min  S1 mixed      occitan_legenda_aurea_tausend             bucket 20
+   248/822   17.1 min  S1 mixed      pali_milindapanha                         bucket 15
+   249/822   17.2 min  S1 mixed      portuguese_duarte_leal_conselheiro_ensin  bucket 19
+   250/822   17.2 min  S1 mixed      romani_bible_nt_kalderash                 bucket 16
+   251/822   17.3 min  S1 mixed      sanskrit_pancatantra                      bucket 17
+   252/822   17.4 min  S1 mixed      tagalog_bible_nt_1905                     bucket 16
+   253/822   17.4 min  S1 mixed      telugu_bible_nt_romanized                 bucket 12
+   254/822   17.5 min  S1 mixed      venetian_tristano_veneto                  bucket 18
+   255/822   17.5 min  S1 mixed      welsh_mabinogion_red_book                 bucket 14
+   256/822   17.6 min  S1 mixed      yoruba_bible_nt                           bucket 15
+   257/822   17.7 min  S5a mixed     albanian_buzuku_meshari                   bucket 19
+   258/822   17.7 min  S5a mixed     aragonese_cuento_tristan_leonis           bucket 18
+   259/822   17.7 min  S5a mixed     berber_kabyle_new_testament               bucket 17
+   260/822   17.8 min  S5a mixed     castilian_castigos_documentos_sancho_iv   bucket 17
+   261/822   17.9 min  S5a mixed     estonian_bible_nt                         bucket 12
+   262/822   17.9 min  S5a mixed     frm_cent_nouvelles_nouvelles_1            bucket 17
+   263/822   18.0 min  S5a mixed     hawaiian_baibala_nt_1868                  bucket 14
+   264/822   18.1 min  S5a mixed     italian_boccaccio_comento_inferno         bucket 13
+   265/822   18.1 min  S5a mixed     kannada_bible_nt_romanized                bucket 16
+   266/822   18.2 min  S5a mixed     latin_herbarium_egerton747                bucket 12
+   267/822   18.3 min  S5a mixed     lithuanian_bible_nt_modern                bucket 12
+   268/822   18.3 min  S5a mixed     maltese_leipzig_news_2020                 bucket 12
+   269/822   18.4 min  S5a mixed     maori_bible_nt                            bucket 14
+   270/822   18.5 min  S5a mixed     me_alphabet_of_tales                      bucket 19
+   271/822   18.5 min  S5a mixed     nahuatl_bible_nt_modern                   bucket 19
+   272/822   18.6 min  S5a mixed     occitan_legenda_aurea_tausend             bucket 17
+   273/822   18.6 min  S5a mixed     pali_milindapanha                         bucket 12
+   274/822   18.7 min  S5a mixed     portuguese_duarte_leal_conselheiro_ensin  bucket 11
+   275/822   18.7 min  S5a mixed     romani_bible_nt_kalderash                 bucket 14
+   276/822   18.8 min  S5a mixed     tagalog_bible_nt_1905                     bucket 14
+   277/822   18.8 min  S5a mixed     sanskrit_pancatantra                      bucket 11
+   278/822   18.9 min  S5a mixed     telugu_bible_nt_romanized                 bucket 12
+   279/822   19.0 min  S5a mixed     venetian_tristano_veneto                  bucket 18
+   280/822   19.0 min  S5a mixed     welsh_mabinogion_red_book                 bucket 14
+   281/822   19.1 min  S5a mixed     yoruba_bible_nt                           bucket 16
+   282/822   19.2 min  S8 mixed      albanian_buzuku_meshari                   bucket 18
+   283/822   19.2 min  S8 mixed      aragonese_cuento_tristan_leonis           bucket 17
+   284/822   19.3 min  S8 mixed      berber_kabyle_new_testament               bucket 17
+   285/822   19.4 min  S8 mixed      castilian_castigos_documentos_sancho_iv   bucket 17
+   286/822   19.4 min  S8 mixed      estonian_bible_nt                         bucket 18
+   287/822   19.5 min  S8 mixed      frm_cent_nouvelles_nouvelles_1            bucket 17
+   288/822   19.5 min  S8 mixed      hawaiian_baibala_nt_1868                  bucket 10
+   289/822   19.6 min  S8 mixed      italian_boccaccio_comento_inferno         bucket 17
+   290/822   19.7 min  S8 mixed      kannada_bible_nt_romanized                bucket 14
+   291/822   19.7 min  S8 mixed      latin_herbarium_egerton747                bucket 16
+   292/822   19.8 min  S8 mixed      lithuanian_bible_nt_modern                bucket 15
+   293/822   19.9 min  S8 mixed      maltese_leipzig_news_2020                 bucket 15
+   294/822   19.9 min  S8 mixed      maori_bible_nt                            bucket 11
+   295/822   20.0 min  S8 mixed      me_alphabet_of_tales                      bucket 19
+   296/822   20.1 min  S8 mixed      nahuatl_bible_nt_modern                   bucket 19
+   297/822   20.1 min  S8 mixed      occitan_legenda_aurea_tausend             bucket 20
+   298/822   20.2 min  S8 mixed      pali_milindapanha                         bucket 14
+   299/822   20.3 min  S8 mixed      romani_bible_nt_kalderash                 bucket 17
+   300/822   20.3 min  S8 mixed      portuguese_duarte_leal_conselheiro_ensin  bucket 18
+   301/822   20.4 min  S8 mixed      sanskrit_pancatantra                      bucket 9
+   302/822   20.5 min  S8 mixed      tagalog_bible_nt_1905                     bucket 19
+   303/822   20.5 min  S8 mixed      telugu_bible_nt_romanized                 bucket 15
+   304/822   20.6 min  S8 mixed      venetian_tristano_veneto                  bucket 17
+   305/822   20.7 min  S8 mixed      welsh_mabinogion_red_book                 bucket 16
+   306/822   20.7 min  S8 mixed      yoruba_bible_nt                           bucket 11
+   307/822   20.8 min  pairs both    albanian_buzuku_meshari                   bucket 10
+   308/822   20.8 min  pairs both    breton_sarmoniou_quere                    bucket 10
+   309/822   20.9 min  pairs both    frm_cent_nouvelles_nouvelles_1            bucket 11
+   310/822   20.9 min  pairs both    judeocastilian_biblia_hebrea_romanceada_  bucket 11
+   311/822   21.0 min  pairs both    lithuanian_bible_nt_modern                bucket 11
+   312/822   21.0 min  pairs both    mdu_ars_moriendi_1488                     bucket 10
+   313/822   21.1 min  pairs both    occitan_legenda_aurea_tausend             bucket 11
+   314/822   21.1 min  pairs both    quechua_bible_nt_quichua                  bucket 9
+   315/822   21.2 min  pairs both    tagalog_bible_nt_1905                     bucket 9
+   316/822   21.2 min  pairs both    vietnamese_bible_nt_1934                  bucket 13
+   317/822   21.3 min  M1            albanian_buzuku_meshari                   bucket 11
+   318/822   21.3 min  M1            breton_sarmoniou_quere                    bucket 13
+   319/822   21.4 min  M1            frm_cent_nouvelles_nouvelles_1            bucket 11
+   320/822   21.4 min  M1            judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   321/822   21.5 min  M1            lithuanian_bible_nt_modern                bucket 11
+   322/822   21.5 min  M1            mdu_ars_moriendi_1488                     bucket 12
+   323/822   21.6 min  M1            occitan_legenda_aurea_tausend             bucket 11
+   324/822   21.6 min  M1            quechua_bible_nt_quichua                  bucket 13
+   325/822   21.7 min  M1            tagalog_bible_nt_1905                     bucket 12
+   326/822   21.7 min  M1            vietnamese_bible_nt_1934                  bucket 11
+   327/822   21.7 min  consonants    albanian_buzuku_meshari                   bucket 12
+   328/822   21.8 min  consonants    breton_sarmoniou_quere                    bucket 11
+   329/822   21.8 min  consonants    frm_cent_nouvelles_nouvelles_1            bucket 11
+   330/822   21.9 min  consonants    judeocastilian_biblia_hebrea_romanceada_  bucket 15
+   331/822   22.0 min  consonants    lithuanian_bible_nt_modern                bucket 14
+   332/822   22.0 min  consonants    mdu_ars_moriendi_1488                     bucket 14
+   333/822   22.0 min  consonants    occitan_legenda_aurea_tausend             bucket 11
+   334/822   22.1 min  consonants    quechua_bible_nt_quichua                  bucket 13
+   335/822   22.1 min  consonants    tagalog_bible_nt_1905                     bucket 11
+   336/822   22.2 min  consonants    vietnamese_bible_nt_1934                  bucket 11
+   337/822   22.3 min  key 3/4       albanian_buzuku_meshari                   bucket 10
+   338/822   22.4 min  key 3/4       breton_sarmoniou_quere                    bucket 12
+   339/822   22.4 min  key 3/4       frm_cent_nouvelles_nouvelles_1            bucket 10
+   340/822   22.6 min  key 3/4       judeocastilian_biblia_hebrea_romanceada_  bucket 11
+   341/822   22.6 min  key 3/4       lithuanian_bible_nt_modern                bucket 9
+   342/822   22.6 min  key 3/4       mdu_ars_moriendi_1488                     bucket 13
+   343/822   22.8 min  key 3/4       occitan_legenda_aurea_tausend             bucket 11
+   344/822   22.8 min  key 3/4       quechua_bible_nt_quichua                  bucket 12
+   345/822   22.8 min  key 3/4       tagalog_bible_nt_1905                     bucket 12
+   346/822   23.0 min  key 3/4       vietnamese_bible_nt_1934                  bucket 11
+   347/822   23.0 min  M6 B          albanian_buzuku_meshari                   bucket 12
+   348/822   23.1 min  M6 B          breton_sarmoniou_quere                    bucket 12
+   349/822   23.2 min  M6 B          judeocastilian_biblia_hebrea_romanceada_  bucket 12
+   350/822   23.2 min  M6 B          frm_cent_nouvelles_nouvelles_1            bucket 10
+   351/822   23.3 min  M6 B          lithuanian_bible_nt_modern                bucket 11
+   352/822   23.4 min  M6 B          mdu_ars_moriendi_1488                     bucket 13
+   353/822   23.5 min  M6 B          occitan_legenda_aurea_tausend             bucket 11
+   354/822   23.5 min  M6 B          quechua_bible_nt_quichua                  bucket 16
+   355/822   23.6 min  M7 A          albanian_buzuku_meshari                   bucket 11
+   356/822   23.6 min  M6 B          tagalog_bible_nt_1905                     bucket 16
+   357/822   23.7 min  M6 B          vietnamese_bible_nt_1934                  bucket 11
+   358/822   23.8 min  M7 A          breton_sarmoniou_quere                    bucket 11
+   359/822   23.8 min  M7 A          frm_cent_nouvelles_nouvelles_1            bucket 10
+   360/822   23.8 min  M7 A          judeocastilian_biblia_hebrea_romanceada_  bucket 11
+   361/822   23.9 min  M7 A          lithuanian_bible_nt_modern                bucket 10
+   362/822   23.9 min  M7 A          mdu_ars_moriendi_1488                     bucket 13
+   363/822   24.0 min  M7 A          occitan_legenda_aurea_tausend             bucket 9
+   364/822   24.1 min  M7 A          quechua_bible_nt_quichua                  bucket 7
+   365/822   24.1 min  M7 A          tagalog_bible_nt_1905                     bucket 7
+   366/822   24.1 min  M7 A          vietnamese_bible_nt_1934                  bucket 10
+   367/822   24.2 min  triples       albanian_buzuku_meshari                   bucket 11
+   368/822   24.3 min  triples       breton_sarmoniou_quere                    bucket 14
+   369/822   24.3 min  triples       frm_cent_nouvelles_nouvelles_1            bucket 14
+   370/822   24.4 min  triples       judeocastilian_biblia_hebrea_romanceada_  bucket 14
+   371/822   24.4 min  triples       lithuanian_bible_nt_modern                bucket 14
+   372/822   24.5 min  triples       mdu_ars_moriendi_1488                     bucket 13
+   373/822   24.6 min  triples       occitan_legenda_aurea_tausend             bucket 14
+   374/822   24.6 min  triples       quechua_bible_nt_quichua                  bucket 8
+   375/822   24.6 min  triples       tagalog_bible_nt_1905                     bucket 8
+   376/822   24.8 min  triples       vietnamese_bible_nt_1934                  bucket 13
+   377/822   24.8 min  M6 C          albanian_buzuku_meshari                   bucket 9
+   378/822   24.9 min  M6 C          breton_sarmoniou_quere                    bucket 10
+   379/822   25.0 min  M6 C          frm_cent_nouvelles_nouvelles_1            bucket 10
+   380/822   25.0 min  M6 C          judeocastilian_biblia_hebrea_romanceada_  bucket 10
+   381/822   25.1 min  M6 C          lithuanian_bible_nt_modern                bucket 5
+   382/822   25.2 min  M6 C          mdu_ars_moriendi_1488                     bucket 12
+   383/822   25.3 min  M6 C          occitan_legenda_aurea_tausend             bucket 11
+   384/822   25.4 min  M6 C          quechua_bible_nt_quichua                  bucket 11
+   385/822   25.4 min  M6 C          tagalog_bible_nt_1905                     bucket 12
+   386/822   25.5 min  fillers       albanian_buzuku_meshari                   bucket 10
+   387/822   25.5 min  M6 C          vietnamese_bible_nt_1934                  bucket 10
+   388/822   25.6 min  fillers       breton_sarmoniou_quere                    bucket 8
+   389/822   25.7 min  fillers       judeocastilian_biblia_hebrea_romanceada_  bucket 10
+   390/822   25.7 min  fillers       frm_cent_nouvelles_nouvelles_1            bucket 8
+   391/822   25.8 min  fillers       lithuanian_bible_nt_modern                bucket 9
+   392/822   25.9 min  fillers       mdu_ars_moriendi_1488                     bucket 8
+   393/822   25.9 min  fillers       occitan_legenda_aurea_tausend             bucket 11
+   394/822   26.0 min  fillers       quechua_bible_nt_quichua                  bucket 9
+   395/822   26.1 min  fillers       tagalog_bible_nt_1905                     bucket 13
+   396/822   26.1 min  fillers       vietnamese_bible_nt_1934                  bucket 7
+   397/822   26.2 min  M6 A          albanian_buzuku_meshari                   bucket 12
+   398/822   26.3 min  M6 A          breton_sarmoniou_quere                    bucket 9
+   399/822   26.3 min  M6 A          frm_cent_nouvelles_nouvelles_1            bucket 9
+   400/822   26.4 min  M6 A          judeocastilian_biblia_hebrea_romanceada_  bucket 13
+   401/822   26.5 min  M6 A          lithuanian_bible_nt_modern                bucket 9
+   402/822   26.5 min  M6 A          mdu_ars_moriendi_1488                     bucket 14
+   403/822   26.6 min  M6 A          occitan_legenda_aurea_tausend             bucket 11
+   404/822   26.6 min  M6 A          quechua_bible_nt_quichua                  bucket 9
+   405/822   26.7 min  M6 A          tagalog_bible_nt_1905                     bucket 13
+   406/822   26.8 min  M6 A          vietnamese_bible_nt_1934                  bucket 11
+   407/822   26.8 min  step in line  albanian_buzuku_meshari                   bucket 13
+   408/822   26.9 min  step in line  breton_sarmoniou_quere                    bucket 11
+   409/822   27.0 min  step in line  frm_cent_nouvelles_nouvelles_1            bucket 13
+   410/822   27.1 min  step in line  judeocastilian_biblia_hebrea_romanceada_  bucket 15
+   411/822   27.1 min  step in line  lithuanian_bible_nt_modern                bucket 13
+   412/822   27.2 min  step in line  mdu_ars_moriendi_1488                     bucket 14
+   413/822   27.3 min  step in line  occitan_legenda_aurea_tausend             bucket 13
+   414/822   27.3 min  step in line  quechua_bible_nt_quichua                  bucket 14
+   415/822   27.4 min  step in line  tagalog_bible_nt_1905                     bucket 14
+   416/822   27.5 min  step in line  vietnamese_bible_nt_1934                  bucket 10
+   417/822   27.5 min  key 1/2       albanian_buzuku_meshari                   bucket 8
+   418/822   27.6 min  key 1/2       breton_sarmoniou_quere                    bucket 12
+   419/822   27.7 min  key 1/2       frm_cent_nouvelles_nouvelles_1            bucket 12
+   420/822   27.7 min  key 1/2       judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   421/822   27.9 min  key 1/2       lithuanian_bible_nt_modern                bucket 8
+   422/822   28.0 min  key 1/2       occitan_legenda_aurea_tausend             bucket 9
+   423/822   28.0 min  key 1/2       mdu_ars_moriendi_1488                     bucket 11
+   424/822   28.1 min  key 1/2       quechua_bible_nt_quichua                  bucket 11
+   425/822   28.1 min  key 1/2       tagalog_bible_nt_1905                     bucket 12
+   426/822   28.2 min  key 1/2       vietnamese_bible_nt_1934                  bucket 11
+   427/822   28.2 min  first syllablesalbanian_buzuku_meshari                   bucket 10
+   428/822   28.3 min  first syllablesbreton_sarmoniou_quere                    bucket 8
+   429/822   28.4 min  first syllablesfrm_cent_nouvelles_nouvelles_1            bucket 11
+   430/822   28.4 min  first syllablesjudeocastilian_biblia_hebrea_romanceada_  bucket 10
+   431/822   28.5 min  first syllableslithuanian_bible_nt_modern                bucket 10
+   432/822   28.6 min  first syllablesmdu_ars_moriendi_1488                     bucket 12
+   433/822   28.6 min  first syllablesoccitan_legenda_aurea_tausend             bucket 12
+   434/822   28.7 min  first syllablesquechua_bible_nt_quichua                  bucket 12
+   435/822   28.7 min  first syllablestagalog_bible_nt_1905                     bucket 10
+   436/822   28.8 min  first syllablesvietnamese_bible_nt_1934                  bucket 9
+   437/822   28.9 min  key 1/4       albanian_buzuku_meshari                   bucket 9
+   438/822   28.9 min  key 1/4       breton_sarmoniou_quere                    bucket 12
+   439/822   29.0 min  key 1/4       frm_cent_nouvelles_nouvelles_1            bucket 14
+   440/822   29.1 min  key 1/4       judeocastilian_biblia_hebrea_romanceada_  bucket 10
+   441/822   29.2 min  key 1/4       lithuanian_bible_nt_modern                bucket 11
+   442/822   29.2 min  key 1/4       mdu_ars_moriendi_1488                     bucket 9
+   443/822   29.3 min  key 1/4       occitan_legenda_aurea_tausend             bucket 11
+   444/822   29.3 min  key 1/4       quechua_bible_nt_quichua                  bucket 13
+   445/822   29.4 min  key 1/4       tagalog_bible_nt_1905                     bucket 13
+   446/822   29.5 min  key 1/4       vietnamese_bible_nt_1934                  bucket 10
+   447/822   29.5 min  leaps         albanian_buzuku_meshari                   bucket 10
+   448/822   29.6 min  leaps         breton_sarmoniou_quere                    bucket 8
+   449/822   29.7 min  leaps         judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   450/822   29.7 min  leaps         frm_cent_nouvelles_nouvelles_1            bucket 10
+   451/822   29.8 min  leaps         lithuanian_bible_nt_modern                bucket 9
+   452/822   29.9 min  leaps         mdu_ars_moriendi_1488                     bucket 10
+   453/822   29.9 min  leaps         occitan_legenda_aurea_tausend             bucket 11
+   454/822   30.0 min  leaps         quechua_bible_nt_quichua                  bucket 10
+   455/822   30.1 min  leaps         tagalog_bible_nt_1905                     bucket 11
+   456/822   30.1 min  leaps         vietnamese_bible_nt_1934                  bucket 11
+   457/822   30.1 min  indicator     albanian_buzuku_meshari                   bucket 9
+   458/822   30.2 min  indicator     breton_sarmoniou_quere                    bucket 10
+   459/822   30.3 min  indicator     frm_cent_nouvelles_nouvelles_1            bucket 9
+   460/822   30.3 min  indicator     judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   461/822   30.4 min  indicator     lithuanian_bible_nt_modern                bucket 10
+   462/822   30.4 min  indicator     mdu_ars_moriendi_1488                     bucket 8
+   463/822   30.4 min  indicator     occitan_legenda_aurea_tausend             bucket 10
+   464/822   30.5 min  indicator     quechua_bible_nt_quichua                  bucket 8
+   465/822   30.5 min  indicator     tagalog_bible_nt_1905                     bucket 10
+   466/822   30.6 min  indicator     vietnamese_bible_nt_1934                  bucket 11
+   467/822   30.7 min  key from inputalbanian_buzuku_meshari                   bucket 8
+   468/822   30.8 min  key from inputbreton_sarmoniou_quere                    bucket 8
+   469/822   30.8 min  key from inputfrm_cent_nouvelles_nouvelles_1            bucket 8
+   470/822   30.9 min  key from inputjudeocastilian_biblia_hebrea_romanceada_  bucket 8
+   471/822   31.0 min  key from inputmdu_ars_moriendi_1488                     bucket 7
+   472/822   31.0 min  key from inputlithuanian_bible_nt_modern                bucket 5
+   473/822   31.1 min  key from inputoccitan_legenda_aurea_tausend             bucket 8
+   474/822   31.2 min  key from inputtagalog_bible_nt_1905                     bucket 12
+   475/822   31.2 min  key from inputquechua_bible_nt_quichua                  bucket 8
+   476/822   31.4 min  key from inputvietnamese_bible_nt_1934                  bucket 9
+   477/822   31.4 min  S5b           albanian_buzuku_meshari                   bucket 11
+   478/822   31.4 min  S5b           breton_sarmoniou_quere                    bucket 10
+   479/822   31.6 min  S5b           frm_cent_nouvelles_nouvelles_1            bucket 14
+   480/822   31.6 min  S5b           judeocastilian_biblia_hebrea_romanceada_  bucket 11
+   481/822   31.6 min  S5b           lithuanian_bible_nt_modern                bucket 12
+   482/822   31.8 min  S5b           mdu_ars_moriendi_1488                     bucket 11
+   483/822   31.8 min  S5b           occitan_legenda_aurea_tausend             bucket 13
+   484/822   31.8 min  S5b           quechua_bible_nt_quichua                  bucket 14
+   485/822   31.9 min  S5b           tagalog_bible_nt_1905                     bucket 13
+   486/822   32.0 min  S6            albanian_buzuku_meshari                   bucket 9
+   487/822   32.0 min  S5b           vietnamese_bible_nt_1934                  bucket 13
+   488/822   32.1 min  S6            breton_sarmoniou_quere                    bucket 12
+   489/822   32.2 min  S6            frm_cent_nouvelles_nouvelles_1            bucket 12
+   490/822   32.2 min  S6            judeocastilian_biblia_hebrea_romanceada_  bucket 10
+   491/822   32.3 min  S6            lithuanian_bible_nt_modern                bucket 13
+   492/822   32.3 min  S6            mdu_ars_moriendi_1488                     bucket 12
+   493/822   32.3 min  S6            occitan_legenda_aurea_tausend             bucket 12
+   494/822   32.5 min  S6            quechua_bible_nt_quichua                  bucket 13
+   495/822   32.5 min  S6            tagalog_bible_nt_1905                     bucket 13
+   496/822   32.5 min  S6            vietnamese_bible_nt_1934                  bucket 11
+   497/822   32.6 min  S7            albanian_buzuku_meshari                   bucket 17
+   498/822   32.7 min  S7            breton_sarmoniou_quere                    bucket 15
+   499/822   32.7 min  S7            frm_cent_nouvelles_nouvelles_1            bucket 18
+   500/822   32.8 min  S7            judeocastilian_biblia_hebrea_romanceada_  bucket 15
+   501/822   32.8 min  S7            lithuanian_bible_nt_modern                bucket 16
+   502/822   32.8 min  S7            mdu_ars_moriendi_1488                     bucket 17
+   503/822   33.0 min  S7            occitan_legenda_aurea_tausend             bucket 15
+   504/822   33.0 min  S7            tagalog_bible_nt_1905                     bucket 14
+   505/822   33.0 min  S7            quechua_bible_nt_quichua                  bucket 19
+   506/822   33.1 min  S7            vietnamese_bible_nt_1934                  bucket 15
+   507/822   33.2 min  S2            albanian_buzuku_meshari                   bucket 16
+   508/822   33.2 min  S2            breton_sarmoniou_quere                    bucket 14
+   509/822   33.3 min  S2            frm_cent_nouvelles_nouvelles_1            bucket 17
+   510/822   33.3 min  S2            judeocastilian_biblia_hebrea_romanceada_  bucket 16
+   511/822   33.3 min  S2            lithuanian_bible_nt_modern                bucket 11
+   512/822   33.5 min  S2            mdu_ars_moriendi_1488                     bucket 14
+   513/822   33.5 min  S2            occitan_legenda_aurea_tausend             bucket 18
+   514/822   33.5 min  S2            quechua_bible_nt_quichua                  bucket 13
+   515/822   33.6 min  S2            tagalog_bible_nt_1905                     bucket 14
+   516/822   33.7 min  S2            vietnamese_bible_nt_1934                  bucket 14
+   517/822   33.7 min  S3            albanian_buzuku_meshari                   bucket 13
+   518/822   33.8 min  S3            breton_sarmoniou_quere                    bucket 11
+   519/822   33.8 min  S3            frm_cent_nouvelles_nouvelles_1            bucket 14
+   520/822   33.8 min  S3            judeocastilian_biblia_hebrea_romanceada_  bucket 14
+   521/822   34.0 min  S3            lithuanian_bible_nt_modern                bucket 12
+   522/822   34.0 min  S3            mdu_ars_moriendi_1488                     bucket 11
+   523/822   34.0 min  S3            occitan_legenda_aurea_tausend             bucket 14
+   524/822   34.1 min  S3            quechua_bible_nt_quichua                  bucket 12
+   525/822   34.2 min  S3            tagalog_bible_nt_1905                     bucket 11
+   526/822   34.2 min  S3            vietnamese_bible_nt_1934                  bucket 13
+   527/822   34.3 min  G3            albanian_buzuku_meshari                   bucket 7
+   528/822   34.4 min  G3            berber_kabyle_new_testament               bucket 9
+   529/822   34.4 min  G3            estonian_bible_nt                         bucket 9
+   530/822   34.5 min  G3            hawaiian_baibala_nt_1868                  bucket 5
+   531/822   34.6 min  G3            kannada_bible_nt_romanized                bucket 7
+   532/822   34.6 min  G3            lithuanian_bible_nt_modern                bucket 10
+   533/822   34.6 min  G3            maori_bible_nt                            bucket 5
+   534/822   34.7 min  G3            nahuatl_bible_nt_modern                   bucket 9
+   535/822   34.8 min  G3            pali_milindapanha                         bucket 7
+   536/822   34.8 min  G3            romani_bible_nt_kalderash                 bucket 6
+   537/822   34.9 min  G3            tagalog_bible_nt_1905                     bucket 5
+   538/822   35.0 min  G3            venetian_tristano_veneto                  bucket 5
+   539/822   35.0 min  G3            yoruba_bible_nt                           bucket 7
+   540/822   35.1 min  G4            albanian_buzuku_meshari                   bucket 7
+   541/822   35.1 min  G4            berber_kabyle_new_testament               bucket 8
+   542/822   35.2 min  G4            estonian_bible_nt                         bucket 9
+   543/822   35.3 min  G4            hawaiian_baibala_nt_1868                  bucket 4
+   544/822   35.3 min  G4            kannada_bible_nt_romanized                bucket 7
+   545/822   35.4 min  G4            lithuanian_bible_nt_modern                bucket 10
+   546/822   35.4 min  G4            maori_bible_nt                            bucket 9
+   547/822   35.5 min  G4            nahuatl_bible_nt_modern                   bucket 9
+   548/822   35.6 min  G4            pali_milindapanha                         bucket 8
+   549/822   35.6 min  G4            romani_bible_nt_kalderash                 bucket 5
+   550/822   35.7 min  G4            tagalog_bible_nt_1905                     bucket 8
+   551/822   35.8 min  G4            venetian_tristano_veneto                  bucket 9
+   552/822   35.8 min  G4            yoruba_bible_nt                           bucket 7
+   553/822   35.8 min  O1            albanian_buzuku_meshari                   bucket 12
+   554/822   35.9 min  O1            basque_axular_gero                        bucket 10
+   555/822   35.9 min  O1            castilian_castigos_documentos_sancho_iv   bucket 10
+   556/822   36.0 min  O1            finnish_bible_nt_1938                     bucket 13
+   557/822   36.1 min  O1            hawaiian_baibala_nt_1868                  bucket 11
+   558/822   36.1 min  O1            kannada_bible_nt_romanized                bucket 10
+   559/822   36.1 min  O1            leonese_fuero_juzgo_fueros                bucket 11
+   560/822   36.2 min  O1            maltese_leipzig_news_2020                 bucket 11
+   561/822   36.2 min  O1            mdu_ars_moriendi_1488                     bucket 13
+   562/822   36.3 min  O3            albanian_buzuku_meshari                   bucket 12
+   563/822   36.4 min  O3            basque_axular_gero                        bucket 13
+   564/822   36.4 min  O3            castilian_castigos_documentos_sancho_iv   bucket 10
+   565/822   36.4 min  O3            finnish_bible_nt_1938                     bucket 13
+   566/822   36.5 min  O3            hawaiian_baibala_nt_1868                  bucket 9
+   567/822   36.5 min  O3            kannada_bible_nt_romanized                bucket 12
+   568/822   36.6 min  O3            leonese_fuero_juzgo_fueros                bucket 14
+   569/822   36.7 min  O3            maltese_leipzig_news_2020                 bucket 11
+   570/822   36.7 min  O3            mdu_ars_moriendi_1488                     bucket 13
+   571/822   36.7 min  O4            albanian_buzuku_meshari                   bucket 6
+   572/822   36.8 min  O4            basque_axular_gero                        bucket 6
+   573/822   36.8 min  O4            castilian_castigos_documentos_sancho_iv   bucket 9
+   574/822   36.9 min  O4            finnish_bible_nt_1938                     bucket 9
+   575/822   37.0 min  O4            hawaiian_baibala_nt_1868                  bucket 6
+   576/822   37.0 min  O4            kannada_bible_nt_romanized                bucket 8
+   577/822   37.1 min  O4            leonese_fuero_juzgo_fueros                bucket 8
+   578/822   37.1 min  O4            maltese_leipzig_news_2020                 bucket 15
+   579/822   37.1 min  O4            mdu_ars_moriendi_1488                     bucket 7
+   580/822   37.2 min  O5            albanian_buzuku_meshari                   bucket 11
+   581/822   37.3 min  O5            basque_axular_gero                        bucket 12
+   582/822   37.3 min  O5            castilian_castigos_documentos_sancho_iv   bucket 11
+   583/822   37.4 min  O5            finnish_bible_nt_1938                     bucket 15
+   584/822   37.4 min  O5            hawaiian_baibala_nt_1868                  bucket 6
+   585/822   37.4 min  O5            kannada_bible_nt_romanized                bucket 9
+   586/822   37.5 min  O5            leonese_fuero_juzgo_fueros                bucket 12
+   587/822   37.6 min  O5            maltese_leipzig_news_2020                 bucket 14
+   588/822   37.6 min  O5            mdu_ars_moriendi_1488                     bucket 13
+   589/822   37.7 min  O6            albanian_buzuku_meshari                   bucket 12
+   590/822   37.7 min  O6            basque_axular_gero                        bucket 13
+   591/822   37.7 min  O6            castilian_castigos_documentos_sancho_iv   bucket 14
+   592/822   37.8 min  O6            finnish_bible_nt_1938                     bucket 13
+   593/822   37.8 min  O6            hawaiian_baibala_nt_1868                  bucket 7
+   594/822   37.9 min  O6            kannada_bible_nt_romanized                bucket 11
+   595/822   37.9 min  O6            leonese_fuero_juzgo_fueros                bucket 13
+   596/822   38.0 min  O6            maltese_leipzig_news_2020                 bucket 14
+   597/822   38.0 min  O6            mdu_ars_moriendi_1488                     bucket 13
+   598/822   38.1 min  O7            albanian_buzuku_meshari                   bucket 6
+   599/822   38.1 min  O7            basque_axular_gero                        bucket 9
+   600/822   38.2 min  O7            castilian_castigos_documentos_sancho_iv   bucket 10
+   601/822   38.3 min  O7            finnish_bible_nt_1938                     bucket 10
+   602/822   38.3 min  O7            hawaiian_baibala_nt_1868                  bucket 10
+   603/822   38.3 min  O7            kannada_bible_nt_romanized                bucket 5
+   604/822   38.4 min  O7            leonese_fuero_juzgo_fueros                bucket 11
+   605/822   38.4 min  O7            maltese_leipzig_news_2020                 bucket 8
+   606/822   38.5 min  O7            mdu_ars_moriendi_1488                     bucket 6
+   607/822   38.6 min  O8            albanian_buzuku_meshari                   bucket 11
+   608/822   38.6 min  O8            basque_axular_gero                        bucket 10
+   609/822   38.7 min  O8            castilian_castigos_documentos_sancho_iv   bucket 10
+   610/822   38.8 min  O8            hawaiian_baibala_nt_1868                  bucket 9
+   611/822   38.8 min  O8            finnish_bible_nt_1938                     bucket 13
+   612/822   38.8 min  O8            kannada_bible_nt_romanized                bucket 11
+   613/822   38.9 min  O8            leonese_fuero_juzgo_fueros                bucket 12
+   614/822   38.9 min  O8            maltese_leipzig_news_2020                 bucket 11
+   615/822   39.0 min  O8            mdu_ars_moriendi_1488                     bucket 12
+   616/822   39.1 min  O9            albanian_buzuku_meshari                   bucket 11
+   617/822   39.1 min  O9            basque_axular_gero                        bucket 10
+   618/822   39.2 min  O9            castilian_castigos_documentos_sancho_iv   bucket 11
+   619/822   39.2 min  O9            hawaiian_baibala_nt_1868                  bucket 6
+   620/822   39.3 min  O9            finnish_bible_nt_1938                     bucket 12
+   621/822   39.3 min  O9            kannada_bible_nt_romanized                bucket 10
+   622/822   39.4 min  O9            leonese_fuero_juzgo_fueros                bucket 12
+   623/822   39.4 min  O9            maltese_leipzig_news_2020                 bucket 16
+   624/822   39.5 min  O9            mdu_ars_moriendi_1488                     bucket 11
+   625/822   39.7 min  W1            latin_herbarium_egerton747                bucket 6
+   626/822   39.7 min  W1            italian_boccaccio_comento_inferno         bucket 10
+   627/822   39.8 min  W1            oldczech_bible_kladrubska_pentateuch      bucket 10
+   628/822   40.0 min  W1            mhg_herbort_von_fritzlar_liet_von         bucket 14
+   629/822   40.1 min  W2            italian_boccaccio_comento_inferno         bucket 10
+   630/822   40.1 min  W2            latin_herbarium_egerton747                bucket 9
+   631/822   40.2 min  W2            oldczech_bible_kladrubska_pentateuch      bucket 8
+   632/822   40.4 min  W2            mhg_herbort_von_fritzlar_liet_von         bucket 16
+   633/822   40.4 min  W3            latin_herbarium_egerton747                bucket 7
+   634/822   40.6 min  W3            italian_boccaccio_comento_inferno         bucket 10
+   635/822   40.6 min  W3            oldczech_bible_kladrubska_pentateuch      bucket 11
+   636/822   40.7 min  W3            mhg_herbort_von_fritzlar_liet_von         bucket 19
+   637/822   40.8 min  W4            latin_herbarium_egerton747                bucket 5
+   638/822   40.9 min  W4            italian_boccaccio_comento_inferno         bucket 6
+   639/822   40.9 min  W4            oldczech_bible_kladrubska_pentateuch      bucket 6
+   640/822   41.0 min  W4            mhg_herbort_von_fritzlar_liet_von         bucket 17
+   641/822   41.2 min  W5            latin_herbarium_egerton747                bucket 3
+   642/822   41.2 min  W5            italian_boccaccio_comento_inferno         bucket 5
+   643/822   41.3 min  W5            oldczech_bible_kladrubska_pentateuch      bucket 4
+   644/822   41.4 min  W5            mhg_herbort_von_fritzlar_liet_von         bucket 6
+   645/822   41.5 min  W6            latin_herbarium_egerton747                bucket 6
+   646/822   41.6 min  W6            italian_boccaccio_comento_inferno         bucket 6
+   647/822   41.6 min  W6            oldczech_bible_kladrubska_pentateuch      bucket 7
+   648/822   41.7 min  W6            mhg_herbort_von_fritzlar_liet_von         bucket 15
+   649/822   41.8 min  W7            latin_herbarium_egerton747                bucket 3
+   650/822   41.8 min  W7            italian_boccaccio_comento_inferno         bucket 6
+   651/822   41.9 min  W7            oldczech_bible_kladrubska_pentateuch      bucket 4
+   652/822   42.0 min  W7            mhg_herbort_von_fritzlar_liet_von         bucket 6
+   653/822   42.0 min  P1            albanian_buzuku_meshari                   bucket 9
+   654/822   42.1 min  P1            breton_sarmoniou_quere                    bucket 14
+   655/822   42.1 min  P1            judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   656/822   42.1 min  P1            frm_cent_nouvelles_nouvelles_1            bucket 12
+   657/822   42.2 min  P1            lithuanian_bible_nt_modern                bucket 11
+   658/822   42.3 min  P1            occitan_legenda_aurea_tausend             bucket 12
+   659/822   42.3 min  P1            mdu_ars_moriendi_1488                     bucket 12
+   660/822   42.4 min  P1            quechua_bible_nt_quichua                  bucket 8
+   661/822   42.5 min  P1            tagalog_bible_nt_1905                     bucket 7
+   662/822   42.5 min  P1            vietnamese_bible_nt_1934                  bucket 9
+   663/822   42.5 min  P2            albanian_buzuku_meshari                   bucket 9
+   664/822   42.6 min  P2            breton_sarmoniou_quere                    bucket 11
+   665/822   42.6 min  P2            frm_cent_nouvelles_nouvelles_1            bucket 11
+   666/822   42.7 min  P2            judeocastilian_biblia_hebrea_romanceada_  bucket 12
+   667/822   42.8 min  P2            mdu_ars_moriendi_1488                     bucket 10
+   668/822   42.8 min  P2            lithuanian_bible_nt_modern                bucket 13
+   669/822   42.9 min  P2            occitan_legenda_aurea_tausend             bucket 11
+   670/822   43.0 min  P2            quechua_bible_nt_quichua                  bucket 11
+   671/822   43.0 min  P2            tagalog_bible_nt_1905                     bucket 11
+   672/822   43.1 min  P2            vietnamese_bible_nt_1934                  bucket 14
+   673/822   43.1 min  P3            albanian_buzuku_meshari                   bucket 10
+   674/822   43.2 min  P3            breton_sarmoniou_quere                    bucket 14
+   675/822   43.2 min  P3            frm_cent_nouvelles_nouvelles_1            bucket 14
+   676/822   43.3 min  P3            judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   677/822   43.3 min  P3            lithuanian_bible_nt_modern                bucket 11
+   678/822   43.4 min  P3            mdu_ars_moriendi_1488                     bucket 12
+   679/822   43.5 min  P3            occitan_legenda_aurea_tausend             bucket 11
+   680/822   43.5 min  P3            quechua_bible_nt_quichua                  bucket 8
+   681/822   43.5 min  P3            tagalog_bible_nt_1905                     bucket 10
+   682/822   43.6 min  P5            albanian_buzuku_meshari                   bucket 6
+   683/822   43.6 min  P3            vietnamese_bible_nt_1934                  bucket 11
+   684/822   43.7 min  P5            breton_sarmoniou_quere                    bucket 8
+   685/822   43.8 min  P5            judeocastilian_biblia_hebrea_romanceada_  bucket 7
+   686/822   43.8 min  P5            frm_cent_nouvelles_nouvelles_1            bucket 10
+   687/822   43.8 min  P5            lithuanian_bible_nt_modern                bucket 8
+   688/822   43.9 min  P5            mdu_ars_moriendi_1488                     bucket 7
+   689/822   43.9 min  P5            occitan_legenda_aurea_tausend             bucket 7
+   690/822   44.0 min  P5            quechua_bible_nt_quichua                  bucket 5
+   691/822   44.1 min  P5            tagalog_bible_nt_1905                     bucket 6
+   692/822   44.1 min  P5            vietnamese_bible_nt_1934                  bucket 9
+   693/822   44.1 min  P6            albanian_buzuku_meshari                   bucket 7
+   694/822   44.2 min  P6            breton_sarmoniou_quere                    bucket 9
+   695/822   44.2 min  P6            frm_cent_nouvelles_nouvelles_1            bucket 7
+   696/822   44.3 min  P6            judeocastilian_biblia_hebrea_romanceada_  bucket 8
+   697/822   44.3 min  P6            lithuanian_bible_nt_modern                bucket 7
+   698/822   44.4 min  P6            mdu_ars_moriendi_1488                     bucket 7
+   699/822   44.4 min  P6            occitan_legenda_aurea_tausend             bucket 7
+   700/822   44.5 min  P6            quechua_bible_nt_quichua                  bucket 5
+   701/822   44.5 min  P6            tagalog_bible_nt_1905                     bucket 4
+   702/822   44.5 min  P6            vietnamese_bible_nt_1934                  bucket 7
+   703/822   44.6 min  P7            albanian_buzuku_meshari                   bucket 9
+   704/822   44.6 min  P7            breton_sarmoniou_quere                    bucket 13
+   705/822   44.7 min  P7            frm_cent_nouvelles_nouvelles_1            bucket 11
+   706/822   44.8 min  P7            judeocastilian_biblia_hebrea_romanceada_  bucket 12
+   707/822   44.8 min  P7            lithuanian_bible_nt_modern                bucket 13
+   708/822   44.9 min  P7            mdu_ars_moriendi_1488                     bucket 11
+   709/822   44.9 min  P7            occitan_legenda_aurea_tausend             bucket 11
+   710/822   44.9 min  P7            quechua_bible_nt_quichua                  bucket 7
+   711/822   45.0 min  P7            tagalog_bible_nt_1905                     bucket 7
+   712/822   45.1 min  P7            vietnamese_bible_nt_1934                  bucket 10
+   713/822   45.1 min  P8            albanian_buzuku_meshari                   bucket 11
+   714/822   45.2 min  P8            breton_sarmoniou_quere                    bucket 10
+   715/822   45.2 min  P8            frm_cent_nouvelles_nouvelles_1            bucket 11
+   716/822   45.2 min  P8            judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   717/822   45.3 min  P8            lithuanian_bible_nt_modern                bucket 11
+   718/822   45.4 min  P8            mdu_ars_moriendi_1488                     bucket 13
+   719/822   45.4 min  P8            occitan_legenda_aurea_tausend             bucket 10
+   720/822   45.5 min  P8            quechua_bible_nt_quichua                  bucket 10
+   721/822   45.5 min  P8            tagalog_bible_nt_1905                     bucket 9
+   722/822   45.6 min  P8            vietnamese_bible_nt_1934                  bucket 11
+   723/822   45.6 min  P9            albanian_buzuku_meshari                   bucket 10
+   724/822   45.7 min  P9            breton_sarmoniou_quere                    bucket 10
+   725/822   45.7 min  P9            frm_cent_nouvelles_nouvelles_1            bucket 12
+   726/822   45.8 min  P9            judeocastilian_biblia_hebrea_romanceada_  bucket 11
+   727/822   45.9 min  P9            lithuanian_bible_nt_modern                bucket 10
+   728/822   45.9 min  P9            mdu_ars_moriendi_1488                     bucket 11
+   729/822   45.9 min  P9            occitan_legenda_aurea_tausend             bucket 12
+   730/822   46.0 min  P9            quechua_bible_nt_quichua                  bucket 10
+   731/822   46.0 min  P9            tagalog_bible_nt_1905                     bucket 13
+   732/822   46.1 min  P9            vietnamese_bible_nt_1934                  bucket 13
+   733/822   46.2 min  P10           albanian_buzuku_meshari                   bucket 8
+   734/822   46.2 min  P10           breton_sarmoniou_quere                    bucket 10
+   735/822   46.2 min  P10           frm_cent_nouvelles_nouvelles_1            bucket 7
+   736/822   46.3 min  P10           judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   737/822   46.3 min  P10           lithuanian_bible_nt_modern                bucket 11
+   738/822   46.4 min  P10           mdu_ars_moriendi_1488                     bucket 9
+   739/822   46.5 min  P10           occitan_legenda_aurea_tausend             bucket 7
+   740/822   46.5 min  P10           quechua_bible_nt_quichua                  bucket 4
+   741/822   46.5 min  P10           tagalog_bible_nt_1905                     bucket 3
+   742/822   46.6 min  M7b a         albanian_buzuku_meshari                   bucket 6
+   743/822   46.6 min  P10           vietnamese_bible_nt_1934                  bucket 8
+   744/822   46.7 min  M7b a         breton_sarmoniou_quere                    bucket 10
+   745/822   46.7 min  M7b a         frm_cent_nouvelles_nouvelles_1            bucket 8
+   746/822   46.8 min  M7b a         judeocastilian_biblia_hebrea_romanceada_  bucket 7
+   747/822   46.8 min  M7b a         lithuanian_bible_nt_modern                bucket 7
+   748/822   46.9 min  M7b a         mdu_ars_moriendi_1488                     bucket 8
+   749/822   46.9 min  M7b a         occitan_legenda_aurea_tausend             bucket 8
+   750/822   46.9 min  M7b a         quechua_bible_nt_quichua                  bucket 4
+   751/822   47.0 min  M7b a         tagalog_bible_nt_1905                     bucket 6
+   752/822   47.0 min  M7b a         vietnamese_bible_nt_1934                  bucket 8
+   753/822   47.1 min  M7b b         albanian_buzuku_meshari                   bucket 5
+   754/822   47.2 min  M7b b         breton_sarmoniou_quere                    bucket 8
+   755/822   47.2 min  M7b b         frm_cent_nouvelles_nouvelles_1            bucket 6
+   756/822   47.3 min  M7b b         judeocastilian_biblia_hebrea_romanceada_  bucket 6
+   757/822   47.3 min  M7b b         lithuanian_bible_nt_modern                bucket 3
+   758/822   47.4 min  M7b b         mdu_ars_moriendi_1488                     bucket 6
+   759/822   47.4 min  M7b b         occitan_legenda_aurea_tausend             bucket 6
+   760/822   47.5 min  M7b b         quechua_bible_nt_quichua                  bucket 6
+   761/822   47.5 min  M7b b         tagalog_bible_nt_1905                     bucket 4
+   762/822   47.6 min  M7b b         vietnamese_bible_nt_1934                  bucket 8
+   763/822   47.7 min  M8            albanian_buzuku_meshari                   bucket 7
+   764/822   47.7 min  M8            breton_sarmoniou_quere                    bucket 10
+   765/822   47.7 min  M8            frm_cent_nouvelles_nouvelles_1            bucket 11
+   766/822   47.8 min  M8            judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   767/822   47.9 min  M8            lithuanian_bible_nt_modern                bucket 10
+   768/822   47.9 min  M8            mdu_ars_moriendi_1488                     bucket 11
+   769/822   48.0 min  M8            occitan_legenda_aurea_tausend             bucket 12
+   770/822   48.0 min  M8            quechua_bible_nt_quichua                  bucket 5
+   771/822   48.1 min  M8            tagalog_bible_nt_1905                     bucket 7
+   772/822   48.2 min  M8            vietnamese_bible_nt_1934                  bucket 7
+   773/822   48.2 min  M9            albanian_buzuku_meshari                   bucket 9
+   774/822   48.3 min  M9            breton_sarmoniou_quere                    bucket 12
+   775/822   48.3 min  M9            frm_cent_nouvelles_nouvelles_1            bucket 9
+   776/822   48.4 min  M9            judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   777/822   48.4 min  M9            lithuanian_bible_nt_modern                bucket 9
+   778/822   48.5 min  M9            mdu_ars_moriendi_1488                     bucket 11
+   779/822   48.5 min  M9            occitan_legenda_aurea_tausend             bucket 9
+   780/822   48.6 min  M9            quechua_bible_nt_quichua                  bucket 9
+   781/822   48.7 min  M9            tagalog_bible_nt_1905                     bucket 11
+   782/822   48.7 min  M9            vietnamese_bible_nt_1934                  bucket 10
+   783/822   48.8 min  M10           albanian_buzuku_meshari                   bucket 9
+   784/822   48.9 min  M10           breton_sarmoniou_quere                    bucket 8
+   785/822   48.9 min  M10           frm_cent_nouvelles_nouvelles_1            bucket 10
+   786/822   48.9 min  M10           judeocastilian_biblia_hebrea_romanceada_  bucket 9
+   787/822   49.0 min  M10           lithuanian_bible_nt_modern                bucket 9
+   788/822   49.0 min  M10           mdu_ars_moriendi_1488                     bucket 10
+   789/822   49.1 min  M10           occitan_legenda_aurea_tausend             bucket 8
+   790/822   49.2 min  M10           quechua_bible_nt_quichua                  bucket 9
+   791/822   49.2 min  M10           tagalog_bible_nt_1905                     bucket 9
+   792/822   49.3 min  M10           vietnamese_bible_nt_1934                  bucket 9
+   793/822   49.3 min  M11           albanian_buzuku_meshari                   bucket 7
+   794/822   49.4 min  M11           breton_sarmoniou_quere                    bucket 9
+   795/822   49.4 min  M11           frm_cent_nouvelles_nouvelles_1            bucket 9
+   796/822   49.5 min  M11           judeocastilian_biblia_hebrea_romanceada_  bucket 10
+   797/822   49.5 min  M11           lithuanian_bible_nt_modern                bucket 12
+   798/822   49.6 min  M11           mdu_ars_moriendi_1488                     bucket 10
+   799/822   49.6 min  M11           occitan_legenda_aurea_tausend             bucket 8
+   800/822   49.7 min  M11           quechua_bible_nt_quichua                  bucket 13
+   801/822   49.7 min  M11           tagalog_bible_nt_1905                     bucket 10
+   802/822   49.8 min  M11           vietnamese_bible_nt_1934                  bucket 10
+   803/822   49.8 min  table         albanian_buzuku_meshari                   bucket 10
+   804/822   49.9 min  table         breton_sarmoniou_quere                    bucket 11
+   805/822   49.9 min  table         frm_cent_nouvelles_nouvelles_1            bucket 10
+   806/822   50.0 min  table         judeocastilian_biblia_hebrea_romanceada_  bucket 11
+   807/822   50.0 min  table         lithuanian_bible_nt_modern                bucket 11
+   808/822   50.1 min  table         mdu_ars_moriendi_1488                     bucket 13
+   809/822   50.1 min  table         occitan_legenda_aurea_tausend             bucket 11
+   810/822   50.2 min  table         quechua_bible_nt_quichua                  bucket 8
+   811/822   50.2 min  table         tagalog_bible_nt_1905                     bucket 11
+   812/822   50.3 min  table         vietnamese_bible_nt_1934                  bucket 13
+   813/822   50.3 min  table bare    albanian_buzuku_meshari                   bucket 6
+   814/822   50.4 min  table bare    breton_sarmoniou_quere                    bucket 9
+   815/822   50.4 min  table bare    frm_cent_nouvelles_nouvelles_1            bucket 9
+   816/822   50.5 min  table bare    judeocastilian_biblia_hebrea_romanceada_  bucket 7
+   817/822   50.5 min  table bare    lithuanian_bible_nt_modern                bucket 7
+   818/822   50.5 min  table bare    mdu_ars_moriendi_1488                     bucket 10
+   819/822   50.6 min  table bare    occitan_legenda_aurea_tausend             bucket 9
+   820/822   50.7 min  table bare    quechua_bible_nt_quichua                  bucket 10
+   821/822   50.7 min  table bare    tagalog_bible_nt_1905                     bucket 6
+   822/822   50.7 min  table bare    vietnamese_bible_nt_1934                  bucket 10
+1644 appended rows written as 822 runs

@@ -157,7 +157,7 @@ Stejná zkouška jako u ostatních podob (`scripts/extreme_corpora.py earn`, vý
 - **Výhrada: slova psaná jednou.** Opatrný a volný řez a řez na samostatná slova získaly podíl slov psaných jednou jako platnou míru. Bucket korpus ne: rukopis má 62,7 % (rozsah 59,6 až 65,9 %) a slova losovaná podle dvou znaků 64,9 %. Je na tom jako psaný a očištěný text. Tvrzení o slovech psaných jednou se o tuhle podobu opírat nemají.
 - **Pravidlo pro zařazení jsem si určila před během:** verdikt skriptu „zůstává“ a ne míň platných měr než očištěný text. Rozdělení „do konce“ má verdikt stejný, ale platných měr 10 a slovník v něm nepozná rukopis od žádné kontroly.
 - **Reference škály** (kus rukopisu proti rozsahu z jiného kusu, měr z 36): stránky střídavě 33, 34 a 36, půlky B 25 a 25, jazyk A 22, ruka 1 20. Jako u ostatních podob.
-- **Co ještě chybí:** stroje proti téhle podobě změřené nejsou.
+- **Stroje proti téhle podobě** (doměřeno 6. 10. večer, 822 běhů; [výsledky](../system/vysledky_stroju.md#bucket-korpus)): návod pro písaře 29 měr z 36, listy se seznamem slov 16 až 20 (S8 nad zamíchanými slovy vstupu 20, S1 nad zamíchanými 19, S1 18, S5a 16), Naibbe 14, kotouče M7 A 9, kontrola se zamíchanými písmeny 11; medián všech 73 řádků 10, nejméně 3. Reference: vzorek téhož textu 33 až 36, jiná část rukopisu 25, jazyk A 22, ruka 1 20.
 
 ## Kolik nese jedna jednotka
 
@@ -254,7 +254,6 @@ Entropie spočítaná z četností vychází níž, tím víc, čím víc je rů
 
 ## Co dál
 
-- Stroje proti bucket korpusu (`metrics.py machines` dopočítá jen chybějící podobu, pak `summary` a `markdown`).
 - Testy stavu a pořadí z teorie kola pustit na bucket korpusu vedle pěti podob; lamač tabulkové šifry má podobu `--form`, bucket v něm zatím není.
 - Kus lepený dozadu: totéž měření pro slití s předchozím slovem a rozhodnout, jestli `am`, `dy`, `ain` za slovem patří k němu.
 - Nezávislá recenze `scripts/corpus.py` (vrstva `bucket`) a `scripts/word_bits.py`.
