@@ -24,9 +24,9 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - **Jinde v rukopisu další taková řada není,** v přepisu ani na okrajích skenů (E19).
 - **Pomůcka postavená podle teorie kola pořadí řeči schová a jde přitom číst zpět,** ale nedělá šev ani vazbu konce slova na jádro dalšího; rychlý pokus na latině a italštině (I39, [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus)).
 - **S krokem 2 (začátek slova podle konce předchozího) má pomůcka i šev** a pořadí zůstává schované; rukopisu je blíž, ale pořád daleko (I40, [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni)).
-- **Všechny čtyři prstence f57v začínají na jednom paprsku** vlevo nahoře (299° až 309°), nad ním stojí vně kruhu slovo `dairal`; čtyři slova z růžice míří na hranice čtvrtin řady a hlavy postav sedí uprostřed čtvrtin ([sken](#co-ukazal-sken-f57v-v-plnem-rozliseni)).
+- **Tři vnitřní prstence f57v (2, 3 a 4) mají největší mezeru zhruba na jednom místě** vlevo nahoře (začátky 309°, 306°, 299°); první prstenec tam mezeru nemá, ale vně kruhu nad tím místem stojí slovo `dairal`; čtyři slova z růžice míří na hranice čtvrtin řady a hlavy postav sedí uprostřed čtvrtin ([sken](#co-ukazal-sken-f57v-v-plnem-rozliseni)).
 - **Na kole se neopakuje obsah, opakuje se index:** věci v prstencích jsou skoro všechny různé (44 z 54, 29 z 31), čtyřikrát se opakuje jen řada sedmnácti. List ukazuje jeden index a pod ním čtyři různé tabulky ([zápis](#na-kole-se-neopakuje-obsah-opakuje-se-index)).
-- **Značka před slovem se chová jako konec předchozího slova:** slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %; bez recenze; I38). Je to první měření, které značky na kole spojuje s něčím v běžném textu ([zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova)).
+- **Poslední značka skupiny a první znak slova za ní k sobě patří** (13 položek, náhodou pod 1 %; I38). Jestli jako konec předchozího slova a začátek dalšího, tedy jako nastavení, nebo jako první znak téhož slova napsaný zvlášť, míra nerozliší, a nesou to čtyři položky ze třinácti ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), [osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)).
 
 **Co se nepotvrdilo**
 
@@ -47,7 +47,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 **Co je otevřené**
 
 - **[Teorie kola](#remotefoxova-teorie-kola) jako celek:** dvě kola a tabulka záměn naráz. Testy níž měřily vždy jednu vrstvu a průměrovaly přes ostatní.
-- Co řada sedmnácti znamená. Kde začíná, už víme (na společném paprsku všech prstenců).
+- Co řada sedmnácti znamená. Kde začíná, víme zhruba (největší mezera prstenců 2, 3 a 4 vlevo nahoře).
 - Co dělá první značka dvojice před slovem; nastavení nese ta poslední (I38).
 - [Pět hypotéz z prohlídky skenu](#hypotezy-z-prohlidky-skenu): stavů je nejvýš 17 × 4, otočení je posun, viditelný stav neotáčí jádrem slova, čtvrtina je kandidát na kolo stránky, políčko je někdy znak a někdy slovo. Neměřené, kromě té poslední.
 - Jestli je list f57v celá pomůcka, nebo jen její schéma (17 poloh, 4 čtvrtiny, 2 půlky) s ukázkou.
@@ -126,7 +126,7 @@ Sken 3028 × 3769 bodů, čtený po čtvrtinách a střed zvlášť (6. 10. 2026
 
 | co | kde | odkud číslo |
 |---|---|---|
-| všechny čtyři prstence začínají na stejném paprsku vlevo nahoře | 308°, 309°, 306°, 299°; u prstenců 2, 3 a 4 je tam největší mezera celého prstence (8,6°, 10,1°, 10,5°) a přes pás čárka | tabulka; čárky okem |
+| prstence 2, 3 a 4 mají největší mezeru zhruba na jednom místě vlevo nahoře | začátky 309°, 306°, 299°; mezery 8,6°, 10,1°, 10,5°, přes pás čárka. První prstenec tam mezeru nemá (2,2°, 23. největší z 54) a jeho slovo `aiin` to místo překrývá; mezera čtvrtého prstence se s mezerou druhého nepřekrývá (osmá recenze) | tabulka; čárky okem |
 | nad tím paprskem stojí vně kruhu slovo `dairal` | jediná věc mimo prstence | přepis, sken |
 | řada sedmnácti začíná čtyřikrát | 309°, 46°, 135°, 220°; čtvrtiny jsou široké 98°, 89°, 85°, 89° | tabulka |
 | čtyři slova z růžice míří na hranice čtvrtin | 57°, 142°, 226°, 327°, tedy 6 až 18° za začátkem řady | okem |
@@ -166,7 +166,7 @@ Pozorování RemoteFox (6. 10. 2026): „Zvnějšku: kolo 1 jsou nějaké instru
 ![Opakované jednotlivé znaky čtvrtého prstence f57v, výřezy ze skenu vedle sebe](images/znacky/f57v_prstenec4_opakovane_znaky.jpg)
 
 - **Opakování nevadí, když se kolem točí málo** (úvaha RemoteFox: „když je tam `l` pětkrát, tak to buď není `l`, nebo se tím netočí úplně“). Dvě nejbližší `l` jsou od sebe 25°, skoro pět míst řady; při otáčení o jedno dvě místa se dvě `l` pod tentýž znak řady nedostanou. Sedí to s tím, že četnosti jako v rukopisu nechávají v pokusu jen kola točená málo (I39, I40), a s tím, že arch hýbe jen drobnostmi (H9).
-- **Co nejde vyloučit:** čtvrtý prstenec není abeceda, ale text psaný po jednotlivých znacích. A obě řady znaků dohromady pokryjí jen 54 % znaků běžného textu (chybí `e`, `a`, `ch`, `n`, `q`); z 55 slov napsaných na kole jich 35 stojí i v textu a dělají 9,9 % jeho slov.
+- **Co nejde vyloučit:** čtvrtý prstenec není abeceda, ale text psaný po jednotlivých znacích. Řada sama pokryje 55 % znaků běžného textu, s jednotlivými znaky čtvrtého prstence 65 % (chybí `e`, `ch`, `n`, `q`); z 55 slov napsaných na kole jich 35 stojí i v textu a dělají 9,9 % jeho slov.
 
 #### Skupiny značek mezi slovy
 
@@ -196,7 +196,7 @@ V prvním a třetím prstenci stojí mezi slovy jednotlivé znaky po jednom, po 
 
 ![Jednotlivé znaky prvního a třetího prstence f57v, výřezy ze skenu seřazené podle přepisu](images/znacky/f57v_znacky_prstence_1_3.jpg)
 
-Co ty skupiny znamenají, je v oddílu [Co znamená střídání značek a slova](#co-znamena-stridani-znacek-a-slova-tri-cteni); dvě měření nad nimi jsou mezi pokusy ([dvojice jako záměna](#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov), [značka jako konec předchozího slova](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova)).
+Co ty skupiny znamenají, je v oddílu [Co znamená střídání značek a slova](#co-znamena-stridani-znacek-a-slova-tri-cteni); dvě měření nad nimi jsou mezi pokusy ([dvojice jako záměna](#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov), [značka jako konec předchozího slova](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri)).
 
 ### f49v: sloupec před řádky
 
@@ -312,7 +312,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Je f66r slovník znak ↔ slovo? | Slabé. Slovo končí znakem u sebe 4krát z 15, tím nebo znakem pod ním 5krát, začíná jím 1krát. Glosa k textu to není a slovník „jeden znak = jedno slovo“ taky ne. Nejbližší čtení je tabulka příkladů ke značkám. | táž slova rozdaná znovu mezi svá místa: 1,66 (stejně nebo víc 3,3 %), 2,19 (2,0 %), 1,74; je to osm měr na patnácti slovech, takže 2 až 3 % u jedné míry není nález | I25 | [zápis](#je-f66r-slovnik-znak-slovo) |
 | Co říkají položky „značky a slovo“ na f57v? | Slovo ze značek složené není a značky ho viditelně neurčují. Vyšly dvě věci, viz pod tabulkou. | značky rozdané znovu mezi položky; slova nahrazená náhodnými stejné délky; 32 pravidel, přes sto porovnání; bez recenze | I31 | [zápis](#co-rikaji-polozky-znacky-a-slovo-na-f57v) |
 | Jsou dvojice značek záměna „piš druhý znak místo prvního“? | Na okraji slova ne. Druhý znak dvojice je u pěti z osmi znak konce slova (`g`, `y`, `r`, `r`, `l`), první je častěji znak začátku; `ar` a `ol` jsou samy běžná slova. | podíl druhů slov s dvojčetem proti všem dvojicím běžných znaků, pět podob textu: na začátku nejvýš `l` → `o` (19. až 32. z 323 až 513), na konci `s` → `y` (8. až 15. z 190 až 324), obojí záměna za nejběžnější začátek a konec; jen záměna jednoho znaku na okraji, bez zasazené kontroly | I37 | [zápis](#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov) |
-| Chová se značka před slovem jako konec předchozího slova (stav)? | Ano. Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou: průměr +0,49 až +0,87 bitu u 13 položek. | při novém rozdání slov mezi skupiny stejně nebo víc 0 až 1 % (pět podob textu); první značka nic (−0,4 až −0,8); konec slova před skupinou místo značky +0,01 až +0,21 (2 až 12 %); třináct položek, bez recenze | I38 | [zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova) |
+| Patří poslední značka skupiny k prvnímu znaku slova za ní? | Ano: proti švu textu +0,49 až +0,87 bitu u 13 položek, proti sousedství znaků uvnitř slova +0,41 až +0,84. Jestli je značka konec předchozího slova (nastavení), nebo první znak téhož slova psaný zvlášť, míra nerozliší. | přeházení slov mezi skupinami pod 1 % v obou případech; nesou to čtyři položky (`k eeety`, `s aiin`, `f o rkedam`, `l o lkeeol`), bez nich +0,18 až −0,12 (2,6 až 9 %); první značka nic; osmá recenze výklad zúžila | I38 ⚠ | [zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -652,7 +652,7 @@ List čtený jako popis principu (index o sedmnácti polohách, čtyři tabulky,
 2. **Otočení je posun.** Tabulka pro jinou polohu je táž řada o pár míst dál. Rozdělení toho, co následuje po různých stavech, pak mají být jedno rozdělení posunuté po kruhu. *Ověření:* bod 11 v [Co by rozhodlo](#co-by-rozhodlo), a kolo k němu dává pořadí stavů `o l d r v x k m p … t r … y`: místo hledání libovolného kruhu stačí zkusit tenhle.
 3. **Posun rozhází četnosti, takže viditelný stav neotáčí jádrem.** Po každém stavu by byl nejčastější jiný tvar; v rukopisu jsou jádra po každém konci slova skoro stejně častá (D19). Otáčet se může jen tím, co dělá začátek slova, tam vazba je. *Ověření:* totéž číslo jako D19 spočítané pro začátek, jádro a koncovku zvlášť proti každému kandidátu na stav (konec předchozího slova, první znak řádku, arch).
 4. **Čtvrtina je kandidát na kolo stránky.** Čtyři tabulky, dvě půlky. Stránky by pak měly padat do čtyř druhů a uvnitř druhu by pořadí slov mělo zbýt. *Ověření:* bod 1 tamtéž, s konkrétním číslem čtyři; a rychlý počet předem, kolik ví arch o jádru slova.
-5. **Políčko je někdy znak, někdy slovo.** V prvním prstenci se střídají dva tři jednotlivé znaky a slovo. To by byl znak navíc před slovem. *Ověření:* první zkouška vyšla: slovo za značkou začíná tak, jak v textu začínají slova po slově končícím tou značkou ([zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova), I38).
+5. **Políčko je někdy znak, někdy slovo.** V prvním prstenci se střídají dva tři jednotlivé znaky a slovo. To by byl znak navíc před slovem. *Ověření:* první zkouška nerozhodla: poslední značka a první znak slova za ní k sobě patří, ale stejně dobře jako dva sousední znaky jednoho slova ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), I38).
 
 #### Střed čte RemoteFox jako transpozici
 
@@ -679,7 +679,7 @@ Co k tomu říkají čísla. Druhé a třetí jsou **rychlé počty z rozhovoru,
 
 | půlka čtení | jak dopadla |
 |---|---|
-| značka říká, jak slovo **začíná** | drží na 13 položkách: slovo za značkou začíná tak, jak v textu začínají slova po slově končícím tou značkou ([zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova), I38) |
+| značka říká, jak slovo **začíná** | značka a první znak slova k sobě patří (13 položek, nesou to čtyři); jestli jako nastavení, nebo jako první znak slova psaný zvlášť, míra nerozliší ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), I38) |
 | značka říká, jak slovo **končí** | jen u těchhle dvou slov. U ostatních položek ne (slovo začíná první nebo končí poslední značkou u 2 z 20, tolik co náhodou; I31) |
 | okraje slova se obecně volí spolu | slabě ano: první a poslední znak při stejném středu slova 0,039 až 0,093 bitu proti 0,025 až 0,057 po přeházení okrajů mezi slovy se stejným středem (ruce 1, 2, 3; text na samostatná slova; 8 až 13 odchylek; v textu, jak je psán, 3,5 až 5,5). Rámy z kola v tom nejsou: `o…d` je v textu přesně tak často, jak dá nezávislost, `l…l` o něco míň |
 | „v tomhle kvadrantu přidej koncovku“ | jako celek od náhody nerozeznatelné (62 slov na čtyři čtvrtiny; náhodné rozdání dá stejně silný vzor ve 22 až 32 % případů). Jedna čtvrtina vyčnívá: z devíti slov kola na `-s` jich šest stojí v první čtvrtině (`soeos`, `vs`, `okees`, `soefchees`, `sos`, `shes`) a čtyři slova té čtvrtiny na `s` i začínají. Vybráno až po prohlédnutí. Mění to starší čtení „slovo za značkou začíná na `s`“: může to být věc čtvrtiny, ne značek |
@@ -707,7 +707,7 @@ Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: jis
 
 - **Tři čtení.** (a) Heslo a pod ním slova: dvojice je nadpis výseče a rejstřík je sdílený mezi prstenci. (b) Nastavení zapsané uvnitř textu: kruh nemá začátek řádku, takže to, co se jinde píše jako znak před prvním slovem řádku, stojí tady mezi slovy, a dva znaky jsou dvě části stavu. (c) Znak odlomený od slova za sebou. Čtení (c) položky nepodporují (I31). Pro (a) mluví dvojice na stejném paprsku ve dvou prstencích; pro (b) to, že skupina končí stejným znakem jako slovo před ní u 3 z 11 skupin prstence (`defo` `f o`, `yty` `s y`, `okal` `d o l`; s f66r 7 z 29, I31), a slova na `s`.
 - **Co by rozhodlo:** na listu samém je to dvacet položek a víc z nich nevytáhneme. Čtení (b) má důsledek mimo list: v kruhových textech jiných stránek by jednotlivé znaky mezi slovy měly stát taky a slovo za nimi by se mělo chovat jako první slovo řádku. Podíl jednotlivých znaků je ale na f57v výjimečný (32 % kusů proti mediánu 3 % jinde, I24), takže je na to málo materiálu.
-- **Co k tomu přibylo měřením:** čtení (b) dostalo oporu. Poslední značka skupiny se k dalšímu slovu chová jako konec předchozího slova, tedy jako nastavení ([zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova), I38). První značka dvojice tu roli nehraje a co dělá, nevíme.
+- **Co k tomu přibylo měřením:** poslední značka skupiny a první znak slova za ní k sobě patří ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), I38). Mezi čtením (b) a (c) to ale nerozhoduje: stejně dobře to vychází, když se značka vezme jako první znak téhož slova ([osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)). První značka dvojice tu roli nehraje a co dělá, nevíme.
 
 ### Jiná vysvětlení týchž věcí
 
@@ -967,11 +967,11 @@ Totéž po dvojicích (kde ve slovech běžného textu stojí první a kde druh�
 
 **Soubory:** `scripts/f57v_mark_pairs.py`, `data/f57v_mark_pairs_run.txt`, `images/znacky/f57v_dvojice.jpg`, FAKTA I37
 
-#### Značka před slovem se chová jako konec předchozího slova
+#### Poslední značka a první znak slova za ní k sobě patří
 
 Otázka RemoteFox (6. 10. 2026) k tomu, jak by pomůcka dělala šev: „Vidíme někde na tom kole něco takového? Nejsou náhodou ty páry písmen návod na tohle?“
 
-**Výsledek:** **platí na třinácti položkách: slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou. Bez značek to nevyjde. Bez recenze.**
+**Výsledek:** **poslední značka skupiny a první znak slova za ní k sobě patří: platí, ale nesou to čtyři položky ze třinácti a míra nerozliší, jestli je značka konec předchozího slova, nebo první znak téhož slova napsaný zvlášť.** Proti švu textu +0,49 až +0,87 bitu, proti sousedství znaků uvnitř slova +0,41 až +0,84; přeházení v obou případech pod 1 %. Bez položek `k eeety`, `s aiin`, `f o rkedam`, `l o lkeeol` zbývá +0,18 až −0,12 (2,6 až 9 %).
 
 **Co se zkouší.** V běžném textu se začátek slova řídí posledním znakem slova před ním (šev). Jestli jsou značky na kole nastavení pomůcky, má se slovo za značkou chovat, jako by před ním stálo slovo, které tou značkou končí.
 
@@ -984,9 +984,9 @@ Totéž pro každou položku (číslo nad 1 znamená „po směru švu“, pod 1
 | `f o rkedam` | `o` → `r-` | 4,6× |
 | `l o lkeeol` | `o` → `l-` | 3,4× |
 | `s aiin` | `s` → `a-` | 5,0× |
-| `k eeety` | `k` → `e-` | 8,5× (v textu jen 3 případy ze 138) |
-| `o k sher` | `k` → `sh-` | 2,0× |
-| `d o l shkeal` | `l` → `sh-` | 1,3× |
+| `k eeety` | `k` → `e-` | 8,5× (3 případy ze 129, všechny přes nejistou mezeru; přes jisté mezery žádný ze 78) |
+| `o k sher` | `k` → `sh-` | 2,0× (`ch-` a `sh-` dohromady) |
+| `d o l shkeal` | `l` → `sh-` | 1,3× (`ch-` a `sh-` dohromady) |
 | `a r opaiin`, `v r okeey` | `r` → `o-` | 1,2× |
 | `y soeos` | `y` → `s-` | 1,4× |
 | `s y daiir` | `y` → `d-` | 1,1× |
@@ -1007,14 +1007,15 @@ Deset položek ze třinácti jde po směru švu. Čtyři další položky spoč�
 
 Jak to číst: první řádek je to, co se zkouší, a vychází. Druhý říká, že první značka dvojice tu roli nehraje. Třetí je kontrola, jestli nejde o obyčejný šev mezi slovem před značkami a slovem za nimi, který by značky jen přeskočil: nejde. Čtvrtý to potvrzuje z druhé strany: vychází to i tam, kde značka říká něco jiného než konec slova před ní.
 
-- **Značku je k tomu potřeba.** Kdyby šlo o obyčejný šev, který běží přes značky, vyšlo by to stejně s koncem slova před skupinou. Nevyjde. A vyjde to i u položek, kde se značka od konce toho slova liší.
+- **Značku je k tomu potřeba.** Kdyby šlo o obyčejný šev, který běží přes značky, vyšlo by to stejně s koncem slova před skupinou. Vychází to slabě (+0,01 až +0,21; přeházení 2,4 až 12,5 %). A vyjde to i u položek, kde se značka od konce toho slova liší.
 - **První značka dvojice stav není.** Co dělá, z toho vidět není.
-- **Není to jen „značka je odštípnutý první znak slova“.** Šev textu se počítal i jen po slovech o třech a víc znacích, bez volných znaků, a vychází stejně.
-- **Sedí to se zásobou značek.** Nejčastější jednotlivé znaky v prstencích 1, 3 a 4 jsou `o` (8), `l` (8), `s` (6), `y` (5), `d` (5), `r` (5): znaky, kterými slova končí. `q`, `ch` a `sh`, tedy typické začátky, jako jednotlivý znak nestojí nikdy.
-- **Co z toho plyne.** Jednotlivý znak na kole se k dalšímu slovu chová jako konec slova. V teorii kola je konec slova nastavení vnitřního kola (K2), takže položky se dají číst jako ukázky „po tomhle nastavení piš slovo takhle“. Podporuje to pátou z [hypotéz z prohlídky skenu](#hypotezy-z-prohlidky-skenu) a čtení (b) u [otázky o střídání značek a slova](#co-znamena-stridani-znacek-a-slova-tri-cteni). S výsledkem I36 (tabulku významů poslední znak předchozího slova neotáčí) se to nepere: tady jde jen o začátek dalšího slova, ne o to, co slovo znamená. Mezi „začátek se přepisuje podle stavu“ a „začátek se čte z vlastního prstence“ to nerozhoduje.
+- **Odštípnutý první znak slova to být může** ([osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)). Počítání švu jen po slovech o třech a víc znacích to nevylučuje, říká jen něco o textu, ne o položkách. Tytéž položky vyjdou stejně dobře proti sousedství znaků uvnitř slov běžného textu: +0,80 / +0,77 / +0,41 / +0,59 / +0,45 bitu v pěti podobách (přeházení nejvýš 0,02 %). A `saiin` je běžné slovo (122krát), `olkeeol` stojí v textu dvakrát.
+- **Nesou to čtyři položky jednoho druhu.** Ze součtu 11,01 dělají `k` → `e-`, `s` → `a-`, `o` → `r-`, `o` → `l-` 9,35; jsou to ty, kde slovo za značkou začíná znakem, kterým slova běžně nezačínají. Vynechání kterékoli jedné položky výsledek nezmění (+0,66 až +0,97; nejvýš 0,15 %), vynechání všech čtyř ano. Jen přes jisté mezery textu vychází +0,65 (0,06 %).
+- **Sedí to se zásobou značek.** Nejčastější jednotlivé znaky v prstencích 1, 3 a 4 jsou `o` (8), `l` (8), `s` (6), `y` (5), `d` (5), `r` (5); `l`, `s`, `y`, `r` jsou znaky konce slova, `o` a `d` znaky začátku (I37). `q`, `ch` a `sh`, tedy typické začátky, jako jednotlivý znak nestojí nikdy.
+- **Co z toho plyne.** Značka a začátek slova za ní jsou svázané tak, jak jsou v textu svázané sousední znaky. S teorií kola se to dá číst jako nastavení („po tomhle nastavení piš slovo takhle“), bez ní jako slovo, jehož první znak je napsaný zvlášť. Na listu, kde jsou mezery u značek třikrát až šestkrát širší než uvnitř slov, je odstup úmysl (námitka RemoteFox níž); co ten odstup znamená, tohle měření neříká. S výsledkem I36 se to nepere.
 - **Dvě čtení téhož čísla** (z rozhovoru 6. 10. 2026 večer). Největší díl shody dělají položky `f o rkedam` a `l o lkeeol`: po `o` začíná slovo na `r-` nebo `l-`. V textu je to tak proto, že `ol` a `or` bývají rozdělené mezerou: z 27 slov na `-lo` jich 9 stojí před slovem na `l`, `r` nebo `m` (`alo laiin`, `okalo l`) a 8 na konci řádku; u `-ro` 9 a 8 z 20 (rychlý počet mimo skripty). Položka `l o lkeeol` se pak dá číst i jako `l` a `olkeeol` (slovo, které rukopis zná), tedy „značka je první znak slova napsaný zvlášť“, ne „značka je nastavení“. Námitka RemoteFox: tak se dá dívat na běžný text, ale ne na list kreslený kružítkem, kde jsou dva celé prstence jen z jednotlivých znaků; tam je odstup úmysl. Sedí k ní změřené mezery (1,8° až 3,6° u značek, do 0,6° uvnitř slov; I23). Obrácené čtení, které z toho plyne: volné `o` před slovem na `l-` v běžném textu nemusí být přeřeknutá mezera, ale tatáž značka jako na kole, v textu jen hůř vidět. Rozhodlo by změřit na skenech, jak daleko od slova takové volné znaky v textu stojí proti běžné mezeře.
 - **Proč `lkeeol` a ne `lkeelo`** (otázka RemoteFox). Konec slova v tomhle písmu snese `o` jen před souhláskou: `-ol` 2 738krát proti `-lo` 27krát, `-od` 181 proti `-do` 12, `-or` 1 676 proti `-ro` 20 (odstavcový text, rychlý počet mimo skripty). Pravidlo „na konec dej obě značky“ je tedy u `o d` → `od` i `l o` → `ol` totéž; pořadí určuje písmo, ne značky.
-- **Meze.** Třináct položek na jedné stránce; jedno čtení řečené před počítáním a tři kontrolní; přeházení mění jen to, které slovo stojí za kterou skupinou. Bez recenze (I38).
+- **Meze.** Třináct položek na jedné stránce; jedno čtení řečené před počítáním a tři kontrolní; přeházení mění jen to, které slovo stojí za kterou skupinou. Prošlo [osmou recenzí](docs/pozorovani/recenze_2026-10-06_e.md), která číslo potvrdila a výklad zúžila (I38).
 
 **Soubory:** `scripts/f57v_marks_seam.py`, `data/f57v_marks_seam_run.txt`, FAKTA I38
 
@@ -1080,7 +1081,7 @@ ven:     dkar olkeedy qochey oeedy ory keeedy qokeor lal qol ylky ycheol lal lsh
 
 Slabika `cae` vyjde poprvé `dtam`, podruhé `lkeey`: stejný vstup, jiné nastavení, jiné slovo.
 
-**Výsledek:** **otáčení pořadí řeči schová a text jde přitom přečíst zpět; šev pomůcka nedělá vůbec, a kolo o 68 políčkách je na text malé.** Text, jak je psán, 12 000 slov, latina / italština:
+**Výsledek:** **otáčení srazí návaznost slov desetkrát až dvacetkrát a text jde přitom přečíst zpět; na úroveň rukopisu ji dostane jen jednotka slovo, se slabikou zůstává třikrát až osmkrát nad ním; šev pomůcka nedělá vůbec, a kolo o 68 políčkách je na text malé.** Text, jak je psán, 12 000 slov, latina / italština:
 
 | | návaznost slov | šev | konec slova → jádro dalšího | deset nejčastějších slov | jde přečíst zpět | měr v rozsahu B (jak je psán / samostatná slova) |
 |---|---|---|---|---|---|---|
@@ -1101,9 +1102,9 @@ Slabika `cae` vyjde poprvé `dtam`, podruhé `lkeey`: stejný vstup, jiné nasta
 - **Kola, která se točí naplno, četnosti srovnají** (deset nejčastějších slov 9 až 16 % proti 23 %). Kola, která se točí málo, je nechají jako v rukopisu (21 až 24 %) a pořadí schovají skoro stejně.
 - **Celkově je pomůcka od rukopisu daleko:** do rozsahu B jí padne 10 až 21 měr z 36, stejně velkému kusu rukopisu 34 až 35. Nejblíž je slabika s vlastním políčkem po rozdělení na samostatná slova (18 až 21).
 
-Co z toho plyne pro teorii: stav daný posledním znakem slova stačí na to, aby pořadí zmizelo a text zůstal čitelný; to je její silné místo. Šev a vazbu na jádro ale musí dělat něco dalšího, nejspíš krok 2 (úprava začátku slova podle stavu). Že to tak je i na listu, naznačuje [značka před slovem](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova) (I38).
+Co z toho plyne pro teorii: stav daný posledním znakem slova stačí na to, aby pořadí zmizelo a text zůstal čitelný; to je její silné místo. Šev a vazbu na jádro ale musí dělat něco dalšího, nejspíš krok 2 (úprava začátku slova podle stavu). Jestli to tak je i na listu, I38 nerozhoduje ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri)).
 
-Meze: rychlý pokus, jedna stavba kola z mnoha možných (kolo seřazené podle četnosti, mé pravidlo pro znaky mimo řadu, pět vymyšlených znaků); dělení na slabiky je hrubé; u textu o 3 500 slovech drží i kus rukopisu jen 18 až 27 měr z 36, takže rozhoduje delší text. Bez recenze.
+Meze: rychlý pokus, jedna stavba kola z mnoha možných (kolo seřazené podle četnosti, mé pravidlo pro znaky mimo řadu, pět vymyšlených znaků); dělení na slabiky je hrubé; u textu o 3 500 slovech drží i kus rukopisu jen 18 až 27 měr z 36, takže rozhoduje delší text. Čtení zpět 100 % je u vlastního políčka dané stavbou výpočtu; čtením napsaného slova vychází 99,0 až 99,7 % ([osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)).
 
 **Soubory:** `scripts/wheel_device_trial.py`, `data/wheel_device_trial_run.txt`, FAKTA I39
 
@@ -1144,11 +1145,11 @@ ven:     dtchdy yfchedy ols opaiin olkar qoteedy qokchdy do chckhhy plshey chckh
 | slovo, krok 2 volně | 0,001 / 0,000 | 0,14 | −0,05 | 7 / 8 % | 13 až 14 / 12 až 15 / 10 |
 
 - **Šev je, protože jsme ho vložily.** Tabulka začátků je opsaná z rukopisu, takže to, že šev vyjde, nic nedokazuje. Zajímavé je, co se stalo okolo.
-- **Pořadí řeči zůstalo schované** (0,000 až 0,018 při volném kroku 2) **a čtení zpět drží** (98 až 99 %). Krok 2 pomůcku nerozbil.
-- **Pevné pravidlo dá šev hlubší než rukopis (0,43 proti 0,24), volné mělčí (0,14).** Rukopis je mezi nimi: pravidlo se dodržovalo častěji, než jak často se začátky v rukopisu střídají, ale ne vždy. Nebo tabulka závisí na víc než na prvním znaku zbytku.
+- **Návaznost slov je při volném kroku 2 nízká (0,000 až 0,018) a čtení zpět drží (98 až 99 %); nízká je ale zčásti proto, že losovaný začátek drobí slovník.** Pevné pravidlo dá 0,041 až 0,061, víc než pomůcka bez kroku 2, a po sundání začátků návaznost vyskočí z 87 na 208 tisícin bitu (I41). Krok 2 pomůcku nerozbil, ale lepší schování to není.
+- **Pevné pravidlo dá šev hlubší než rukopis (0,43 proti 0,24), volné mělčí (0,14).** Volná podoba má mělčí šev, protože zbytek slova si pomůcka vybírá nezávisle na konci předchozího slova; v rukopisu na něm závisí i první znak zbytku (v podobě B 0,11 bitu z 0,26 celého švu). Tabulka začátků sama šev rukopisu udělat nemůže.
 - **Vazba konce slova na jádro dalšího se neobjevila ani s krokem 2.** Objeví se jen se stojícími koly (0,075 v latině, rukopis 0,082), tedy tam, kde prosvítá pořadí otevřeného textu. To je místo k zamyšlení: jedinou věc, kterou pomůcka nemá a rukopis ano, dělá v pokusu pořadí řeči.
 - **Slovník je moc plochý.** S krokem 2 má pomůcka 9,2 bitu na slovo (rukopis 8,9) a deset nejčastějších slov dělá 11 až 16 % textu (rukopis 23 %): každý zbytek se píše s několika začátky. Jednotka slovo je na tom hůř (10,4 až 10,8 bitu).
-- **Nejblíž je slabika s koly točenými málo a krokem 2 volně:** 16 až 18 měr z 36 v textu, jak je psán, 20 až 25 po řezech slitých slov. Kus rukopisu má 34 až 36.
+- **Nejblíž je slabika s koly točenými málo a krokem 2 volně:** 16 až 18 měr z 36 v textu, jak je psán, 20 až 25 po řezech slitých slov. Kus rukopisu má 34 až 36. Kontrola se stojícími koly má ale stejně nebo víc (17 až 18, po řezech 21 až 25): počet měr tedy kola od tabulky začátků neodliší a přírůstek proti pomůcce bez kroku 2 dělá tabulka opsaná z rukopisu.
 
 Meze: jedna stavba z mnoha; tabulka začátků vidí jen první znak zbytku; ve variantě bez kroku 2 je čtení zpět 95 až 96 %, protože se tu počítá skutečným čtením a první slovo řádku má začátek přepsaný. Bez recenze.
 
@@ -1171,13 +1172,13 @@ Co lamač ví: co je vidět na stránce (první znak řádku, poslední znak ka�
 | latina, slovo, kola naplno | 207 | 31 | 23 | 7 % | 2 |
 | italština, slabika, kola naplno | 850 | 175 | 135 | 6 % | −2 |
 
-- **Chyba není v hledání, ale v tom, co lamač maximalizuje.** Pravé kolo dává v jeho míře 8,005 bitu, nepravé kolo, které našel, 7,91: nepravé je „lepší“ než pravda. Na jeden zbytek připadá v mediánu 9 různých pootočení a každé je vidět jednou; se 461 volnými místy se vždycky najde uspořádání, které vypadá líp než skutečnost.
-- **Se špatným pravidlem dopadne stejně jako se správným.** Lamač tedy nepozná ani to, jestli je pravidlo otáčení dobře.
+- **Chyba není v hledání, ale v tom, co lamač maximalizuje.** Pravé kolo dává v jeho míře 8,005 bitu, nepravé kolo, které našel, 7,91: nepravé je „lepší“ než pravda. Na jeden zbytek připadá v mediánu 9 různých pootočení (v ostatních případech 5 až 7) a 55 % z nich je vidět jen jednou (27 až 71 %); se 461 volnými místy se vždycky najde uspořádání, které vypadá líp než skutečnost.
+- **Se špatným pravidlem čitelný text nevznikne taky,** ale lamačova míra obě pravidla rozliší: 7,91 se správným, 8,06 se špatným, 8,25 na zamíchaném textu (jeden běh, bez rozptylu). V italštině je rozdíl mezi nalezeným a pravým kolem jen 7,821 proti 7,823.
 - **Kontrola na zamíchaném textu je čistá** (2 až 10 tisícin bitu): návaznost, která po lamači zbyla, není vymyšlená, je to ta, kterou má výstup už před ním.
 - **Co z toho plyne:** četnosti samy kolo neurčí, ani u vlastní pomůcky a ani když lamač zná všechno kromě klíče. Hledat se musí podle toho, co se doopravdy hledá, tedy podle návaznosti slov (signál je velký, 1 067 proti 208), a na polovině řádků, aby šlo na druhé polovině ověřit, že si ji lamač nevymyslel.
 - **Vedlejší pozorování:** už samo sundání začátku vrátí pomůcce část návaznosti (87 → 208 u slov a zbytků). V rukopisu to tak není: slova bez začátku na sebe nenavazují o nic víc (F29, F24). Začátek v rukopisu tedy pořadí neschovává.
 
-Meze: jeden lamač, jedna míra, 12 000 slov; umisťují se jen zbytky psané aspoň čtyřikrát (92 až 96 % textu, u slov 71 %). Bez recenze.
+Meze: jeden lamač, jedna míra, 12 000 slov; umisťují se jen zbytky psané aspoň čtyřikrát (92 až 96 % textu, u slov 71 %). Prošlo [osmou recenzí](docs/pozorovani/recenze_2026-10-06_e.md).
 
 **Soubory:** `scripts/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`, FAKTA I41
 
@@ -1246,7 +1247,8 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
-- **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova.** Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova).
+- **6. 10. 2026, pozdě večer. Osmá recenze.** Patnáct nálezů, jeden vážný: I38 nerozliší značku jako nastavení od prvního znaku slova psaného zvlášť a nesou ho čtyři položky ze třinácti. Opraveno šestnáct vět o I37 až I41 a o skenu (společný paprsek platí pro prstence 2 až 4, ne pro první; řada pokryje 55 % znaků textu, se čtvrtým prstencem 65 %). Viz [recenze](docs/pozorovani/recenze_2026-10-06_e.md).
+- **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova** (po recenzi zúženo). Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri).
 - **6. 10. 2026, k večeru. Sken f57v v plném rozlišení a pět hypotéz hlavní relace.** Všechny čtyři prstence začínají na jednom paprsku, slova z růžice míří na hranice čtvrtin a hlavy sedí uprostřed nich. Oprava: na kole se neopakuje obsah, opakuje se index (čtyři tabulky pod jednou řadou). RemoteFox čte střed jako transpozici, ne jako návod k použití. Neměřeno. Viz [sken](#co-ukazal-sken-f57v-v-plnem-rozliseni) a [hypotézy](#hypotezy-z-prohlidky-skenu).
 
 - **6. 10. 2026, večer. Bucket korpus postaven.** Šestá podoba textu: slovo ze dvou bucketů rozdělené, dvanáct kusů bez jádra přilepených k dalšímu slovu. Prošla kontrolami i zkouškou podoby. Jádro v ní má 19 stejně častých voleb, ne 13: šest desetin poklesu po řezu dělaly kusy bez jádra. Viz [oddíl](#bucket-korpus) a [dokument](docs/pozorovani/bucket_korpus.md).

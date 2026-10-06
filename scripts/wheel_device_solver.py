@@ -16,7 +16,9 @@ wheel one by one, each at the free place where the units of the text so far come
 likelihood of the model: the sum of n log n over the units), and goes round again until nothing moves. Only
 rests written at least LEAST times are placed. The order of words is never used in the search; it is measured
 afterwards, on the units read with the wheel found, as the information of neighbouring units over the same
-units paired at random (lines.excess_information, millibits).
+units paired at random (lines.excess_information, millibits). Next to the entropy the breaker reaches stands
+the entropy the same text has when read with the true wheel, and that of the plain units themselves: if the
+breaker reaches less than the true wheel gives, the fault is in what it maximises, not in the search.
 
 Controls: the same text with the rests dealt anew among the places of the text (the breaker must find no
 order there), and a breaker with a wrong rule of turning (the row read backwards).
@@ -85,8 +87,8 @@ def main() -> None:
         print(f"\n##### {case.language}: {case.name}")
         print(f"  {len(units)} units, {len(rank)} different; {len({rest for line in seen for rest, _ in line})} different rests")
         print(f"  order of the plain units {order(truth):7.1f} mbit, of the written words {order(written):7.1f}, of the rests {order([[rest for rest, _ in line] for line in seen]):7.1f}")
-        report("the breaker", seen, truth)
-        report("control: rests dealt anew", dealt_anew(seen), truth)
+        report("the breaker", seen, truth, {rest: cell for cell, rest in enumerate(ring)})
+        report("control: rests dealt anew", dealt_anew(seen), truth, None)
 
 
 def observed(written: list[list[Word]], case: Case) -> Seen:
@@ -116,13 +118,18 @@ def dealt_anew(seen: Seen) -> Seen:
     return [[(next(dealt), turn) for _, turn in line] for line in seen]
 
 
-def report(name: str, seen: Seen, truth: list[list[int]]) -> None:
+def report(name: str, seen: Seen, truth: list[list[int]], wheel: dict[Word, int] | None) -> None:
     places, entropy = solve(seen)
     read = [[places[rest] - turn if rest in places else ("?", rest) for rest, turn in line] for line in seen]
     pairs = [(found - true, found) for found_line, true_line in zip(read, truth) for found, true in zip(found_line, true_line) if isinstance(found, int)]
     covered = len(pairs) / sum(len(line) for line in seen)
     shift, right = Counter(difference for difference, _ in pairs).most_common(1)[0]
-    print(f"  {name}: {len(places)} rests placed, {covered:.0%} of the text; entropy of the units read {entropy:.2f} bits; read as the plain unit {right / len(pairs):.0%} of the placed; order of the units read {order(read):7.1f} mbit")
+    true = Counter(true for found_line, true_line in zip(read, truth) for found, true in zip(found_line, true_line) if isinstance(found, int))
+    turns = Counter((rest, turn) for line in seen for rest, turn in line if rest in places)
+    per_rest = sorted(Counter(rest for rest, _ in turns).values())
+    once = sum(1 for times in turns.values() if times == 1) / len(turns)
+    by_wheel = entropy_of(Counter(wheel[rest] - turn for line in seen for rest, turn in line if rest in places and rest in wheel)) if wheel else float("nan")
+    print(f"  {name}: {len(places)} rests placed, {covered:.0%} of the text; entropy of the units read {entropy:.3f} bits, read with the true wheel {by_wheel:.3f}, of the plain units themselves {entropy_of(true):.3f}; read as the plain unit {right / len(pairs):.0%} of the placed; order of the units read {order(read):7.1f} mbit; turns per rest (median) {per_rest[len(per_rest) // 2]}, pairs of rest and turn seen once {once:.0%}")
 
 
 def solve(seen: Seen) -> tuple[dict[Word, int], float]:
@@ -167,6 +174,11 @@ def solve(seen: Seen) -> tuple[dict[Word, int], float]:
     total = counts.sum()
     entropy = math.log2(total) - float(n_log_n(counts).sum()) / total / math.log(2)
     return places, entropy
+
+
+def entropy_of(counts: Counter) -> float:
+    total = sum(counts.values())
+    return -sum(times / total * math.log2(times / total) for times in counts.values())
 
 
 def n_log_n(values: numpy.ndarray) -> numpy.ndarray:
