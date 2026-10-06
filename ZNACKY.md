@@ -457,7 +457,7 @@ Rozhovor z 6. 10. 2026. RemoteFox se ptal, kde je díra v selské úvaze, a pak 
 | počet `e` vypadá jako počítadlo, které většinou stojí na nule | žádné 65,8 %, jedno 22,1 %, dvě 11,2 %, tři 0,9 % (A14) | výchozí poloha a malé kroky od ní |
 | tři jádra dělají skoro polovinu slov | `k` 22,4 %, prázdné 10,9 %, `ch` 10,7 % (podoba B; C6) | hodně vstupů padá na totéž políčko |
 | řada na kole je čtyřikrát stejná | 17 značek × 4 (I7) | otočení o čtvrt kruhu v tom prstenci nic nezmění |
-| pod sedmnácti značkami stojí málo různých věcí | v ostatních prstencích 10 až 13, 7 až 9 a 6 až 11 různých věcí (I32) | víc poloh dává stejný výstup. Dosud jsme to četly jako „kolo nemá dost místa, aby bylo klíč“; v tomhle čtení je to ta chyba, ze které padají časté tvary i stejný tvar pro různé věci |
+| pod sedmnácti značkami stojí málo různých věcí | v ostatních prstencích 10 až 13, 7 až 9 a 6 až 11 různých věcí (I32) | víc poloh dává stejný výstup. Dosud jsme to četly jako „kolo nemá dost místa, aby bylo klíč“; v tomhle čtení je to ta chyba, ze které padají časté tvary i stejný tvar pro různé věci. **Pozor, z obrázku to neplyne:** věci se v prstencích skoro neopakují (44 různých z 54, 29 z 31), jen je slovo širší než značka ([prohlídka skenu](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni)) |
 | značky u slov jsou ze začátku řady | 75 % značek u slov je z řady sedmnácti a z nich 83 % z jejích prvních sedmi míst (I31); sedm míst ze sedmnácti je 41 % | kolem se točilo jen kousek od začátku. Stojí to na dvaceti až třiceti položkách |
 | arch hýbe jen drobnostmi | s archem se nejvíc mění počet `e` před `y` (9,2 % vlastní nejistoty), `a` nebo `o` před `l`/`r` (6,4 %), `q` před `o` (5,1 %); délka slova 1,3 % (H9). Pořadí oblíbenosti zadních kusů mezi archy drží na 0,68 až 0,75, pootočený kotouč dá 0,07; slova, která se na arších shlukují, mají v 91 % stejný konec (H4) | stránkové kolo jádrem nehýbe, nebo se točí tak málo, že vyjde sourozenec téhož tvaru: „o jednu, o dvě doprava“ |
 | stav má jeden článek a na konci řádku se vrací do klidu | slovo o dvě dál kolem nuly (F16, F17), přes konec řádku nic (E1) | „resetovali na default“; pět kroků u svíčky, žádný stav, který by se vlekl |
@@ -520,6 +520,68 @@ Seznam děr z rozhovoru 6. 10. 2026, od té, která rozhoduje nejvíc. RemoteFox
 4. **Kdo to četl.** Se sléváním text nejde přečíst bez kontextu. Buď to byla pomůcka pro toho, kdo obsah znal, nebo čtení nahrazovaly kresby.
 5. **Co je sloupec `p o r y e ɔ`:** rozvrh nastavení po řádcích, nebo jiný zápis téhož, co jinde nese znak u prvního slova ([oddíl](#sloupec-p-o-r-y-e-na-f49v-je-to-zapsane-nastaveni)).
 6. **Co do hypotézy nepatří.** Přeskládání slov: podle RemoteFox chce mezikrok na papíře, nadělá chyby a na celou knihu je nepraktické ([Provedení](SIFRA.md#provedeni)). A šifry, kde psané slovo nese jedno písmeno ([Šifra není neefektivní](#sifra-neni-neefektivni)).
+
+### Prohlídka skenu f57v a pět hypotéz z ní
+
+> ○ **Hypotézy hlavní relace (Claude), neměřené.** Vznikly 6. 10. 2026 večer nad skenem v plném rozlišení (3028 × 3769 bodů, čtený po čtvrtinách a střed zvlášť). Nic z toho není výsledek; u každé je napsané, co by ji ověřilo.
+
+Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po částech, prostě viď, co tam fakt je a jaký to má mezi sebou úhly a co to znamená.“ „Představ si, že tímhle otáčíš, jaký to má implikace pro statistiky.“ „Možná to není 1:1, možná je to obecný popis principu a ne doslovná pomůcka.“
+
+**Co na skenu je.** Úhly: nula nahoře, roste po směru hodin. Úhly prstenců jsou z tabulky změřené na skenu (`data/f57v_prstence.tsv`); úhly ve středu jsou odhad okem z výřezu, ±5°, a měření teprve potřebují.
+
+| co | kde | odkud číslo |
+|---|---|---|
+| všechny čtyři prstence začínají na stejném paprsku vlevo nahoře | 308°, 309°, 306°, 299°; u prstenců 2, 3 a 4 je tam největší mezera celého prstence (8,6°, 10,1°, 10,5°) a přes pás čárka | tabulka; čárky okem |
+| nad tím paprskem stojí vně kruhu slovo `dairal` | jediná věc mimo prstence | přepis, sken |
+| řada sedmnácti začíná čtyřikrát | 309°, 46°, 135°, 220°; čtvrtiny jsou široké 98°, 89°, 85°, 89° | tabulka |
+| čtyři slova z růžice míří na hranice čtvrtin | 57°, 142°, 226°, 327°, tedy 6 až 18° za začátkem řady | okem |
+| čtyři hlavy sedí uprostřed čtvrtin | 11°, 95°, 178°, 271° | okem |
+| ruce končí u hranic čtvrtin, ne u postav | na obou dolních hranicích se scházejí dvě ruce, na horních po jedné, obě od horní postavy | okem; sedí s I33 |
+| půlky `f` a `p` dělí táž čára jako začátek prstenců | deváté místo řady je `f` na 348° a 82°, `p` na 173° a 252° | tabulka |
+| `@172`, poslední znak řady, je místy psaný tmavším a silnějším tahem | prstenec 2 vlevo dole a vpravo dole, prstenec 3 vlevo dole | okem |
+
+**Oprava: na kole se neopakuje obsah, opakuje se index.**
+
+| prstenec | kusů | různých | co se opakuje |
+|---|---|---|---|
+| 1 | 54 | 44 | jednotlivé znaky (`o` čtyřikrát), `okal` dvakrát |
+| 2, řada | 68 | 18 | celá řada čtyřikrát |
+| 3 | 31 | 29 | `daiin` dvakrát |
+| 4 | 35 | 23 | jednotlivé znaky (`l` pětkrát, `r` a `s` třikrát) |
+
+„Pod sedmnácti značkami jedné čtvrtiny stojí jen 6 až 13 různých věcí“ (I32) tedy neznamená, že se věci opakují. Slovo je širší než značka: v prvním prstenci je 54 kusů na 68 míst řady. Řádek v tabulce oddílu [Proč víc kol nestačí](#proc-vic-kol-nestaci-a-co-rikaji-caste-tvary), který z toho četl „víc poloh dává stejný výstup“, z obrázku neplyne. Obrázek ukazuje jeden index a pod ním čtyři různé obsahy, tedy čtyři tabulky. Z toho, že se index opakuje, neplyne ani, že by text nešel přečíst zpět: stejná značka dá ve čtyřech čtvrtinách čtyři různé věci a čtenář potřebuje vědět jen čtvrtinu.
+
+**Pět hypotéz.** List čtený jako popis principu (index o sedmnácti polohách, čtyři tabulky, nula, hranice), kterým se otáčí.
+
+1. **Stavů je málo:** nejvýš 17 poloh × 4 čtvrtiny. Otočení o čtvrt kruhu index nezmění, změní jen tabulku. *Ověření:* žádné přímé; je to rámec pro další čtyři.
+2. **Otočení je posun.** Tabulka pro jinou polohu je táž řada o pár míst dál. Rozdělení toho, co následuje po různých stavech, pak mají být jedno rozdělení posunuté po kruhu. *Ověření:* bod 11 v [Co by rozhodlo](#co-by-rozhodlo), a kolo k němu dává pořadí stavů `o l d r v x k m p … t r … y`: místo hledání libovolného kruhu stačí zkusit tenhle.
+3. **Posun rozhází četnosti, takže viditelný stav neotáčí jádrem.** Po každém stavu by byl nejčastější jiný tvar; v rukopisu jsou jádra po každém konci slova skoro stejně častá (D19). Otáčet se může jen tím, co dělá začátek slova, tam vazba je. *Ověření:* totéž číslo jako D19 spočítané pro začátek, jádro a koncovku zvlášť proti každému kandidátu na stav (konec předchozího slova, první znak řádku, arch).
+4. **Čtvrtina je kandidát na kolo stránky.** Čtyři tabulky, dvě půlky. Stránky by pak měly padat do čtyř druhů a uvnitř druhu by pořadí slov mělo zbýt. *Ověření:* bod 1 tamtéž, s konkrétním číslem čtyři; a rychlý počet předem, kolik ví arch o jádru slova.
+5. **Políčko je někdy znak, někdy slovo.** V prvním prstenci se střídají dva tři jednotlivé znaky a slovo. To by byl znak navíc před slovem. *Ověření:* viz níž, a krok 5 v oddílu [Co dál](#co-dal).
+
+**Střed čte RemoteFox jinak.** Věta „střed říká, jak se kolo používá“ je čtení hlavní relace. RemoteFox (6. 10. 2026): „Nemyslím si, že ve středu je to, co říká, jak se kolo používá, myslím si, že tam je transpozice. […] vizuální řečení slova ‚transpozice‘, ale možná se pletu a je to jen intuice.“ Přirovnal to k obrázku dvou postav, které ukazují jedna na druhou a každá má u sebe nápis: tohle odkazuje na tamto. Transpozicí myslí úpravu slova (krok 2 teorie), ne pořadí slov. Úhly výš jsou pozorování a s jeho čtením se nevylučují: osm nápisů středu (čtyři u postav, čtyři z růžice) by pak byly řetězce, které se za sebe dosazují. Každý stojí v rukopisu jednou, takže na listu samém se to změřit nedá.
+
+**Co znamená střídání značek a slova v prvním prstenci.** Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: nevíme. Co je vidět (skupina jednotlivých znaků, úhel, slova za ní až k další skupině):
+
+| skupina | úhel | slova za ní |
+|---|---|---|
+| `v` | 308° | `sal` |
+| `y` | 319° | `soeos vs ar okees` |
+| `o d` | 351° | `soefchees` |
+| `l g` | 6° | `sos okey defo` |
+| `f o` | 37° | `rkedam sh ofol sar ddal yty` |
+| `s y` | 96° | `daiir otey dshdy dkals oty pchchy` |
+| `a r` | 159° | `opaiin dal karody` |
+| `v r` | 196° | `okeey daram qokar okal okal` |
+| `d o l` | 248° | `shkeal dy das` |
+| `o k` | 282° | `sher` |
+| `s` | 298° | `aiin` |
+
+- **Je to řada položek „skupina značek, potom jedno až šest slov“,** jedenáct dokola, z toho osm skupin o dvou a třech znacích. Rozestupy pravidelné nejsou (11° až 62°) a se značkami řady proti sobě nesouvisejí.
+- **Tatáž dvojice stojí v prvním i třetím prstenci na stejném paprsku:** `o d` na 351° a 356°, `s y` na 96° a 91° (rozdíl 4,4° a 5,4°; `docs/pozorovani/f57v_kotouc.md`). Slova za ní jsou pokaždé jiná (`soefchees` a `okeeod`, `daiir` a `chedaiin`). Je to jediná věc, která se na listu mimo řadu opakuje i s polohou. Dvojice tedy spíš označuje paprsek než slovo.
+- **Slovo hned za skupinou začíná v prvním prstenci na `s` nebo `sh` u 6 z 11 skupin** (`sal`, `soeos`, `soefchees`, `sos`, `shkeal`, `sher`), ostatní slova prstence u 2 z 23 (`sh`, `sar`); při náhodném rozdání stejně nebo víc v 0,7 % případů. Pravidlo vzniklo po prohlédnutí, je to jedna míra z mnoha možných, a ve třetím prstenci neplatí (0 ze 6).
+- **Tři čtení.** (a) Heslo a pod ním slova: dvojice je nadpis výseče a rejstřík je sdílený mezi prstenci. (b) Nastavení zapsané uvnitř textu: kruh nemá začátek řádku, takže to, co se jinde píše jako znak před prvním slovem řádku, stojí tady mezi slovy, a dva znaky jsou dvě části stavu. (c) Znak odlomený od slova za sebou. Čtení (c) položky nepodporují (I31). Pro (a) mluví dvojice na stejném paprsku ve dvou prstencích; pro (b) to, že skupina končí stejným znakem jako slovo před ní u 3 z 11 skupin prstence (`defo` `f o`, `yty` `s y`, `okal` `d o l`; s f66r 7 z 29, I31), a slova na `s`.
+- **Co by rozhodlo:** na listu samém je to dvacet položek a víc z nich nevytáhneme. Čtení (b) má důsledek mimo list: v kruhových textech jiných stránek by jednotlivé znaky mezi slovy měly stát taky a slovo za nimi by se mělo chovat jako první slovo řádku. Podíl jednotlivých znaků je ale na f57v výjimečný (32 % kusů proti mediánu 3 % jinde, I24), takže je na to málo materiálu.
 
 ### Jiná vysvětlení týchž věcí
 
@@ -836,6 +898,8 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 ## Deník
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
+
+- **6. 10. 2026, k večeru. Sken f57v v plném rozlišení a pět hypotéz hlavní relace.** Všechny čtyři prstence začínají na jednom paprsku, slova z růžice míří na hranice čtvrtin a hlavy sedí uprostřed nich. Oprava: na kole se neopakuje obsah, opakuje se index (čtyři tabulky pod jednou řadou). RemoteFox čte střed jako transpozici, ne jako návod k použití. Neměřeno. Viz [oddíl](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni).
 
 - **6. 10. 2026, k večeru. Bity jednotky po podobách textu a návrh bucket korpusu.** Jednotka po posledním rozdělení nese 7,94 bitu, tolik co prostřední slabika; jádro se v ní chová jako 13 stejně častých voleb, začátek jako 4, koncovka jako 5 (rychlý počet, mimo skripty). Návrh RemoteFox: šestá podoba textu, kde je každá jednotka právě jeden bucket. Viz [bity](#kolik-nese-jedna-jednotka-podle-podoby-textu) a [bucket korpus](#bucket-korpus-navrh).
 - **6. 10. 2026, k večeru. Časté tvary jako stopa po chybě.** Úvaha RemoteFox obrácená: co je v textu moc časté, není důvod proti šifře, ale místo, kde ji pokazili. K hypotéze zapsáno osm pozorování, která už v projektu stála (procento použitých nastavení, počítadlo `e`, málo různých věcí pod značkami kola, značky ze začátku řady, drobné knoflíky archu), výklad „slévání a stav“, jeho věta, že šifra není neefektivní, a tabulka jiných vysvětlení. Oddíl hypotézy se přestěhoval za popis listů a měření. Viz [oddíl](#proc-vic-kol-nestaci-a-co-rikaji-caste-tvary).

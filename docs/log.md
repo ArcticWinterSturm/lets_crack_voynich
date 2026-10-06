@@ -3718,3 +3718,12 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - stolice v řádcích ruky 2, celá slova: 0,955 / 0,961 / 0,958 / 0,948 / 0,627 pro 0 / 15 / 30 / 45 / 60 % nul.
 - ruce 2 a 3 dohromady, celá slova (skutečný / zamíchaný se švem 2× / s rámem): latina 184 / 557, 867 / 948; italština 415 / 353, 324 / 137; němčina 1 011 / 1 012, 992 / 744. Slova bez začátku: 714 / 776, 779 / 687; 738 / 762, 760 / 724; 760 / 786, 783 / 699.
 - → nic; zisky v řádcích dvou rukou kolísají o stovky natů běh od běhu, tabulka by dala tisíce.
+
+### Prohlídka skenu f57v v plném rozlišení (`data/scans/f57v.jpg`, `data/f57v_prstence.tsv`; hlavní relace, 6. 10. 2026 večer)
+
+- začátky prstenců 1 až 4: 308,2° / 308,6° / 305,6° / 298,9°; mezera před začátkem 2,1° / 8,6° / 10,1° / 10,5° (u prstenců 2 až 4 největší mezera prstence).
+- začátky řady: 308,6° / 46,2° / 135,2° / 219,8°; šířky čtvrtin 97,7° / 88,9° / 84,7° / 88,7°. Deváté místo: `f` 348,0° a 82,2°, `p` 172,7° a 251,8°.
+- střed, odhad okem z výřezu (±5°): slova z růžice 57° / 142° / 226° / 327°; hlavy 11° / 95° / 178° / 271°.
+- kusů / různých: prstenec 1 54 / 44, prstenec 2 68 / 18, prstenec 3 31 / 29, prstenec 4 35 / 23.
+- prstenec 1: 11 skupin jednotlivých znaků, rozestupy 11 až 62°; konec skupiny = konec slova před ní u 3 z 11; slovo hned za skupinou na `s`/`sh` 6 z 11, ostatní slova 2 z 23 (hypergeometricky stejně nebo víc 0,69 %; pravidlo po prohlédnutí).
+- → hypotézy, ne výsledek; zapsáno ve `ZNACKY.md`, oddíl Prohlídka skenu f57v a pět hypotéz z ní.
