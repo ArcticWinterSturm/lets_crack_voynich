@@ -202,7 +202,7 @@ Všech devět bodů přes pět podob textu a po rukou; rozhoduje normalizovaný 
 - Kdo a kdy psal číslice 1 až 5 na f49v.
 - Několik věcí je přečtených jen z přepisu a čeká na sken, hlavně `f` a `p` na devátém místě řady.
 - Jestli je střed listu návod k úpravě slova: nahrazení kusu slova nebo přidání koncovky. Tak to RemoteFox myslí (upřesnění z 6. 10. odpoledne) a změřené to není.
-- Jestli je střed listu návod k přeskládání slov. Tak jsme jeho „prohazuj řetězce“ četly 6. 10. v noci a dopoledne; on to tak nemyslel. Volné přeházení slov uvnitř řádku měření nevylučuje: u ruky 3 se skutečné pořadí vnitřních slov řádku od přeházeného neliší víc, než test rozliší (F25).
+- Jestli je střed listu návod k přeskládání slov. Tak jsme jeho „prohazuj řetězce“ četly 6. 10. v noci a dopoledne; on to tak nemyslel, a přeskládání slov má podle něj nízkou prioritu: chce mezikrok na papíře, nadělá chyby a na celou knihu je nepraktické ([Provedení](SIFRA.md#provedeni)). Volné přeházení slov uvnitř řádku měření nevylučuje: u ruky 3 se skutečné pořadí vnitřních slov řádku od přeházeného neliší víc, než test rozliší (F25).
 
 Pořadí dalších kroků je v oddílu [Co dál](#co-dal).
 
