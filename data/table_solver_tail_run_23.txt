@@ -1,0 +1,13 @@
+the manuscript as written, the unit is the tail, the words of a line written, 3 starts of 60 s: gain of the best key found (nats, bits per word), share of nulls in it, the starts as in the bench; null none = the true text, edges and frame = words permuted inside the page
+hand 23 latin    null none  seed 1: gain    714 (0.0458 bit/word)  nulls 0.84  starts 1.00 0.82 0.81 | ?????? ??p ? ib u 
+hand 23 latin    null edges seed 1: gain    776 (0.0497 bit/word)  nulls 0.83  starts 1.00 0.81 0.79 | ???t?a  m?? ?d? um 
+hand 23 latin    null edges seed 2: gain    779 (0.0499 bit/word)  nulls 0.83  starts 1.00 0.80 0.79 | ????u l ? i?u? o 
+hand 23 latin    null frame seed 1: gain    687 (0.0440 bit/word)  nulls 0.83  starts 1.00 0.78 0.70 | ????? ??g ??i t t u
+hand 23 italian  null none  seed 1: gain    738 (0.0473 bit/word)  nulls 0.84  starts 1.00 0.82 0.81 | ?????? ??sa ? at  
+hand 23 italian  null edges seed 1: gain    762 (0.0489 bit/word)  nulls 0.83  starts 1.00 0.80 0.72 | ???n?n d a?? ?c? a e
+hand 23 italian  null edges seed 2: gain    760 (0.0487 bit/word)  nulls 0.84  starts 1.00 0.77 0.67 | ????h ii ? ?r? a 
+hand 23 italian  null frame seed 1: gain    724 (0.0464 bit/word)  nulls 0.84  starts 1.00 0.81 0.61 | ????? ??oe ?u? i u 
+hand 23 german   null none  seed 1: gain    760 (0.0487 bit/word)  nulls 0.84  starts 1.00 0.73 0.73 | ?????? ??in ? ci v 
+hand 23 german   null edges seed 1: gain    786 (0.0504 bit/word)  nulls 0.83  starts 1.00 0.72 0.63 | ???z?z  i?? ?l? di n
+hand 23 german   null edges seed 2: gain    783 (0.0502 bit/word)  nulls 0.82  starts 1.00 0.80 0.68 | ????a l ?e ?? ne r
+hand 23 german   null frame seed 1: gain    699 (0.0448 bit/word)  nulls 0.82  starts 1.00 0.71 0.71 | ????? ??n ?r? ete r g

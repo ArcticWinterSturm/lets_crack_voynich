@@ -3712,3 +3712,9 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - stolice, tabulka v řádcích rukou 2 a 3 s nevráceným prohozením (podíl klíče bez nul / se 30 % nul; zisk): po dvou 0,012 / 0,230 (1 088 / 1 150), po čtyřech 0,054 / 0,329 (885 / 1 038), pozpátku 0,117 / 0,321 (965 / 821).
 - rukopis, skutečný / zamíchaný (ruka 1 latina; italština, ruka 2, ruka 3): po dvou 611 / 640; 656 / 647, 533 / 546; 534 / 545, 730 / 732; 740 / 737. Po čtyřech 652 / 605; 643 / 646, 547 / 564; 531 / 555, 680 / 720; 743 / 717. Pozpátku 614 / 608; 626 / 652, 285 / 238; 89 / 224, 704 / 752; 707 / 647.
 - → tabulka „písmeno na slovo“ psaná s prohozením slov po dvou, po čtyřech nebo pozpátku v rukopisu není (do 45 % nul).
+
+### Lamač, doplňky: ruka 2 a ruce 2 a 3 dohromady (`data/table_solver_bench.txt`, `data/table_solver_run_23.txt`, `data/table_solver_tail_run_23.txt`; FAKTA F27, F29; hlavní relace)
+
+- stolice v řádcích ruky 2, celá slova: 0,955 / 0,961 / 0,958 / 0,948 / 0,627 pro 0 / 15 / 30 / 45 / 60 % nul.
+- ruce 2 a 3 dohromady, celá slova (skutečný / zamíchaný se švem 2× / s rámem): latina 184 / 557, 867 / 948; italština 415 / 353, 324 / 137; němčina 1 011 / 1 012, 992 / 744. Slova bez začátku: 714 / 776, 779 / 687; 738 / 762, 760 / 724; 760 / 786, 783 / 699.
+- → nic; zisky v řádcích dvou rukou kolísají o stovky natů běh od běhu, tabulka by dala tisíce.
