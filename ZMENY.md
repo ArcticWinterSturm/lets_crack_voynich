@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 6. 10. 2026, 12:26. Nic neběží. Zadání RemoteFox z noci na 6. 10. (brát text jako šifru, která návaznost slov schovává z konstrukce, a zkusit postavit mechanismus, který sedí na změřené vlastnosti a jde dekódovat) je zpracované a zapsané v odrážkách níž: sedm nočních měření a šestá recenze, dvě zkoušky ke kolu (tabulka otáčená posledním znakem předchozího slova; skladba řádku), přestavěný lamač tabulkové šifry ve čtyřech podobách (celá slova, slova bez začátku, slova se stavem, vrácená prohození slov v řádku) a sedmá recenze. Luštění žádné. Všechno, co šlo proměnit v test se zasazenou kontrolou, dopadlo záporně; co zůstává otevřené a proč, je v oddílu „Teď“ v [Co dál](TODO.md) a v [Šifře](SIFRA.md), oddíl Kde testy nevidí.
+Stav k 6. 10. 2026, 15:01. **Běží lamač tabulkové šifry nad textem po rozdělení slitých slov a nad vyčištěným textem**, asi do půl osmé večer. Námitka RemoteFox: lamač běžel jen nad textem, jak je psán, a mezery rukopisu nejsou spolehlivé hranice slov. Do doběhnutí platí výsledek lamače (F27, F29, F30) jen pro text, jak je psán. První číslo už je: v podobě „na samostatná slova“ najde lamač zasazenou tabulku z 97 až 99 % i se 60 % nulových slov. Nově je sepsaná [RemoteFoxova teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola) jako jedna hypotéza; jako celek zatím měřená není. Kde přesně práce stojí a co udělat dál, je v [předávce](docs/stav_prace.md). Luštění žádné.
 
 Hotové věci jsou hned níž.
 

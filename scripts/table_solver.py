@@ -37,8 +37,12 @@ Null      The solver fits whatever a text has (the seam too), so the manuscript 
           the words permuted inside the page among places with the same first and last glyph ("edges"), and
           with the same frame ("frame", table_cipher_bench.seam_shuffled). Whole words are permuted and the
           units made after. Only what the true order adds counts.
-Text      As written, free variants merged; hands 1, 2 and 3 apart. Language models from data/period: a
-          solver never learns from the text it reads.
+Text      Free variants merged; hands 1, 2 and 3 apart, or together with --hands. The form of the text is
+          chosen with --form: written (the default), cleaned, careful and loose (glued words cut), standing
+          (cut into words that stand alone). The spaces of the manuscript are not word boundaries to rely on,
+          so a table over the written words may be a table over the wrong units; the planted table of a
+          form is dealt over the words of that form. Language models from data/period: a solver never learns
+          from the text it reads.
 First     Two earlier versions are gone. A soft one (EM over a hidden Markov model with a null channel, built
           by an agent): with annealing every start fell into the same colourless point, without it the
           likelihood rose above the likelihood of the true key with a quarter of the key right. And this
@@ -89,6 +93,13 @@ HANDS = ("1", "2", "3")
 LANGUAGES = ("latin", "italian", "german")
 CONTROLS = (("none", 1), ("edges", 1), ("edges", 2), ("frame", 1))
 SHOWN = 6
+FORMS = {
+    "written": bench.WRITTEN,
+    "cleaned": ("noise", "letters", "merged"),
+    "careful": ("noise", "letters", "careful", "merged"),
+    "loose": ("noise", "letters", "loose", "merged"),
+    "standing": ("noise", "letters", "standing", "merged"),
+}
 
 Planted = tuple[list[bench.Line], bench.Key]
 
@@ -105,16 +116,17 @@ def main() -> None:
     parser.add_argument("--languages", nargs="+", default=LANGUAGES)
     parser.add_argument("--controls", type=int, default=len(CONTROLS))
     parser.add_argument("--order", choices=tuple(ORDERS), default="written")
+    parser.add_argument("--form", choices=tuple(FORMS), default="written")
     args = parser.parse_args()
-    search = Search(args.unit, args.order, args.seconds, args.starts)
-    how = f"the unit is the {args.unit}, the words of a line {args.order}, {args.starts} starts of {args.seconds:.0f} s"
+    search = Search(args.unit, args.order, args.form, args.seconds, args.starts)
+    how = f"the form of the text is {args.form}, the unit is the {args.unit}, the words of a line {args.order}, {args.starts} starts of {args.seconds:.0f} s"
     if args.command == "bench":
         jobs = [(hands, nulls, search) for hands in args.hands or BENCH_HANDS for nulls in args.nulls]
         print(f"planted table in the lines of the manuscript, {how}: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does")
         work = planted_run
     else:
         jobs = [(hands, language, null, seed, search) for hands in args.hands or HANDS for language in args.languages for null, seed in CONTROLS[: args.controls]]
-        print(f"the manuscript as written, {how}: gain of the best key found (nats, bits per word), share of nulls in it, the starts as in the bench; null none = the true text, edges and frame = words permuted inside the page")
+        print(f"the manuscript, {how}: gain of the best key found (nats, bits per word), share of nulls in it, the starts as in the bench; null none = the true text, edges and frame = words permuted inside the page")
         work = manuscript_run
 
     with Pool(args.processes) as pool:
@@ -125,7 +137,7 @@ def main() -> None:
 def planted_run(job: tuple[str, float, Search]) -> str:
     hands, nulls, search = job
     unit = UNITS[search.unit]
-    made, key = unit.planted(bench.text(bench.WRITTEN, hands), bench.letters_of(bench.plain_of("latin")), nulls, np.random.default_rng(7))
+    made, key = unit.planted(bench.text(FORMS[search.form], hands), bench.letters_of(bench.plain_of("latin")), nulls, np.random.default_rng(7))
     made = unit.seen(ordered(made, ORDERS[search.order], np.random.default_rng(0)))
     found = solve(made, "latin", np.random.default_rng(1007), search.seconds, search.starts)
     true = gain_of(key, made, "latin")
@@ -134,7 +146,7 @@ def planted_run(job: tuple[str, float, Search]) -> str:
 
 def manuscript_run(job: tuple[str, str, str, int, Search]) -> str:
     hands, language, null, seed, search = job
-    lines = bench.text(bench.WRITTEN, hands)
+    lines = bench.text(FORMS[search.form], hands)
     if null != "none":
         lines = bench.seam_shuffled(lines, np.random.default_rng(seed), "page", null)
 
@@ -420,6 +432,7 @@ class Solution:
 class Search:
     unit: str
     order: str
+    form: str
     seconds: float
     starts: int
 

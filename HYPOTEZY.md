@@ -242,6 +242,68 @@ Rodina úsporných šifer má osmnáct členů a jednu kontrolu; se stroji z 3. 
 
 [Třetí recenze](docs/pozorovani/recenze_2026-10-06.md) prošla dávku strojů z 3. 10. Hlavní záporný závěr stojí: žádný ze zkoušených strojů rukopis nevyrobí. Opravila čtyři věci: stroj S1 šev nesplní; z toho, v čem S1 sedí, je z mechanismu jen schované pořadí řeči; mřížku měněnou po arších test periody tak, jak běžel, vidět nemohl (v opravené podobě běžel 5. 10.: rukopis v něm nemá nic, ale test nemá sílu; `docs/pozorovani/perioda_po_arsich.md`); a věty typu „vejde se do čtyř pásem“ jsou mediány na hraně ručně zvolených pásem (S1 splní všechna pásma u 14 textů z 50). Neprověřila vnitřky strojů O, P a W a testy T1 až T7.
 
+### RemoteFoxova teorie kola
+
+> !! **Jedna hypotéza, ne sada nápadů.** Text se píše dvěma koly a malou tabulkou záměn. Vnější kolo se nastaví na stránku (nebo arch), vnitřní na začátku řádku na znak, který si písař vymyslí, a po každém slově na poslední znak toho slova. Jedna jednotka textu dá jedno slovo. Stav: ○ **jako celek neměřeno.** Dosavadní testy měřily vždy jednu vrstvu a přes ostatní průměrovaly.
+
+Patří k [spisu o kole a značkách](ZNACKY.md); kolo na f57v a sloupce značek na f49v a f66r jsou v tomhle čtení pomůcka a zápis jejího nastavení. Formulace, které RemoteFox od 3. 10. postupně říkal a které se tu braly jako samostatné nápady (znak řádku jako klíč, dva klíče „znak řádku a stránka“, `p o r y e ɔ` jako výchozí nastavení kola, šifra, která se srovnává podle posledního znaku, kolo, které „mixuje všechno možné“, střed f57v jako transpozice), jsou části téhle jedné věci.
+
+**Popis doslova (RemoteFox, 6. 10. 2026):**
+
+> „Máš vnější kolo (1) nastavené po stránkách nebo něčem takovém, nastavíš kolo (2) na první písmeno řádku, co si vymyslíš, aby nebylo stejné jako předchozí písmeno, vezmeš text, co máš, převedeš ho po [slovech, slabikách, písmenech, nevím], výstup je jedno slovo. Možná než to zapíšeš, tak to převedeš nějakou transpozicí, alá ty lidi, co na sebe míří uprostřed: když je to `qo-`, tak uděláš `y-` nebo co. Zapíšeš, vezmeš poslední znak předchozího slova, nastavíš kolo 2, opakuješ. Tohle je jedna hypotéza. Možná děláš transpozici předtím? Možná máš o kolo navíc, jedno, co rotuješ po každém slově?“
+
+**Formálně.** Pomůcka má stav ze dvou (nebo tří) částí:
+
+| část stavu | kdy se nastavuje | je vidět na stránce? |
+|---|---|---|
+| K1, vnější kolo | jednou na stránku nebo arch | ne přímo; čtenář ho musí znát |
+| K2, vnitřní kolo | na začátku řádku na vymyšlený znak z₀, jiný než z₀ řádku nad ním; po každém napsaném slově na poslední znak toho slova | ano: první znak řádku a poslední znak každého slova |
+| K3, kolo navíc (varianta) | po každém slově o krok | jen jako místo slova v řádku |
+
+Postup pro jednu jednotku textu (slovo, slabiku nebo písmeno; které, je otevřené):
+
+1. Na nastavení (K1, K2, případně K3) se přečte slovo pro tu jednotku: jedna jednotka, jedno slovo.
+2. Možná se slovo ještě převede tabulkou záměn kusů slova („transpozice“): například začátek `qo-` se napíše jako `y-`. Tak se čte střed f57v: postavy, které na sebe ukazují, a řetězce kolem nich říkají, co se s čím prohazuje. Varianta: záměna se dělá před krokem 1, ne po něm.
+3. Slovo se zapíše.
+4. K2 se nastaví na poslední znak napsaného slova (a K3 se pootočí o krok). Další jednotka.
+
+Na začátku řádku si písař vymyslí znak z₀, jiný než na začátku řádku nad ním, napíše ho jako první znak řádku a nastaví na něj K2.
+
+Čtení zpět: čtenář zná K1, K2 čte z prvního znaku řádku a pak z konce každého slova, K3 odpočítá. Vrátí záměnu z kroku 2 a na daném nastavení najde jednotku. Jde to, pokud na jednom nastavení neznamená jedno slovo dvě různé jednotky a pokud jde záměna vrátit.
+
+**Co by to v rukopisu vysvětlilo.**
+
+| část | co by nechala | co víme |
+|---|---|---|
+| K2 po slově | konec slova řídí začátek dalšího, a jen uvnitř řádku | šev: totéž slovo má `qo-` po slově na `-y` v 52 %, jinak v 17 % (D6); sahá i za první znak (D18); přes konec řádku se trhá |
+| z₀ na začátku řádku | první znak řádku je volený, liší se od znaku nad sebou, a slovo za ním se řídí jím | stejný první znak pod sebou 267krát místo čekaných 492 (E20); znak navíc před prvním slovem u 24 % řádků (A21); znak a začátek slova za ním spolu souvisí (A23); sloupec `p o r y e ɔ` na f49v jako z₀ zapsané stranou (E18, E22) |
+| K1 po stránkách | táž jednotka se na jiné stránce píše jinak, totéž slovo tam znamená něco jiného | obliba koncovek a slov po arších (H17); popisky, kde totéž slovo stojí u různých věcí (I28). To druhé je výklad hlavní relace, ne výrok RemoteFox |
+| stav jako celek | sousední slova na sebe nenavazují, protože totéž slovo znamená podle stavu různé věci | návaznost slov 0,005 bitu; zasazená tabulka se stavem ji stáhne na třetinu (I36) |
+| příklady na listu | položky „značka, stav, slovo“ | skupina značek na f57v končí znakem slova před sebou 7krát z 29 (I31) |
+
+**Co už je změřeno, a proč to teorii jako celek netestuje.** Dvě slabiny se opakují: test měří četnosti a tvary (kolo, které mění jen význam, nevidí), nebo měří jednu vrstvu a průměruje přes všechny stránky (když K1 mění tabulku po stránkách, signál se v průměru rozplyne).
+
+| co se měřilo | co vyšlo | proč to nestačí |
+|---|---|---|
+| stroj „řádek tabulky určuje poslední znak napsaného slova“, dvě kola ([první](EXPERIMENTY.md#padaji-pravidelnosti-rukopisu-samy-z-sifry-ktera-se-srovnava-podle-posledniho-znaku), [druhé](EXPERIMENTY.md#da-stroj-se-samosrovnanim-zacatek-radku-oblibu-archu-a-slova-psana-jednou-jako-vedlejsi-ucinek-druhe-kolo)) | šev padá sám, ale jen když stav mění začátek slova; pořadí řeči v textu stroje zůstává (1,19 bitu proti 0,005) | stroje měly malou tabulku bez volby mezi tvary a bez K1; s velkou tabulkou pořadí mizí (I36) |
+| [znak řádku × stránka jako klíč](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky) (A24) | řádky pod stejným znakem si nejsou podobnější | měří četnosti; klíč, který mění význam a četnosti nechá, nevidí (stojí v mezích zápisu) |
+| [periody kol](docs/pozorovani/periody_kol.md) po slově, řádku, archu | žádná perioda 2 až 40 | měří, jestli se vrací stejný tvar; kolo, které tvary nechá a mění význam, nevidí |
+| [tabulka otáčená posledním znakem předchozího slova](ZNACKY.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu) (I36) | u rukou 2 a 3 není, u ruky 1 nejde změřit | vidí význam, ale průměruje přes všechny stránky ruky; vylučuje jen K2 bez K1 |
+| [lamač nad slovy bez začátku](EXPERIMENTY.md#najde-lamac-v-rukopisu-tabulku-pismeno-na-slovo) (F29) a nad celými slovy (F27) | nic u žádné ruky | hledá jednu tabulku na ruku; tabulku měněnou po stránkách nenajde. Zatím jen text, jak je psán |
+| [kolo se skrytou polohou](EXPERIMENTY.md#je-trida-slova-krok-na-kole-jehoz-poloha-na-strance-neni) (F22) | nad jedním rysem slova není | K3 nad celými slovy nevidí |
+| obliba archu jako přejmenování koncovek (H17) | je to obliba, ne přejmenování | K1, které by přehazovalo koncovky, padá; K1, které mění celá slova, ne |
+
+**Stav.** Jednotlivé vrstvy ve své nejjednodušší podobě padly nebo nevyšly. Teorie jako celek, kde význam slova závisí na K1 a K2 zároveň, změřená není. Nejtěžší místo pro ni je známé: zápis se stavem, který schová pořadí, většinou srovná četnosti naplocho, a rukopis má četnosti velmi nerovné (oddíl [Zápis se stavem](#zapis-se-stavem) výš).
+
+**Co by rozhodlo.** Každý test musí umět dvě věci: dívat se na to, co následuje při daném stavu (ne na četnosti), a nepřůměrovat přes K1, tedy měřit uvnitř archu nebo stránky a sčítat. Ke každému patří zasazená kontrola, která ukáže, jestli na to text jednoho archu vůbec stačí.
+
+1. **K1:** znamená totéž slovo na různých arších totéž? Vazba sousedních slov nad šev spočítaná uvnitř archů a sečtená, proti téže vazbě přes celou ruku. Kontrola: tabulka jiná na každý arch.
+2. **K2 uvnitř archu:** zkouška z I36 znovu, ale po arších.
+3. **z₀:** mění první znak řádku, co znamenají slova za ním? Stejná zkouška se stavem „první znak řádku“.
+4. **K3:** totéž se stavem „místo slova v řádku“.
+5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek.
+6. Teprve když 1 až 5 něco nechají: lamač s oběma koly naráz (jedna tabulka, posun podle archu a podle posledního znaku).
+
 ### Rozvláčná šifra: Naibbe a dva kralykovy návrhy
 
 Kralykova úvaha (3. 10.): šifra slovo po slově předvídatelnost řeči nezakryje, takže buď míchá pořadí, nebo je silně rozvláčná. Vzorem je šifra Naibbe (Greshko 2025): jedno nebo dvě písmena se píšou jedním slovem ze šesti tabulek, tabulku volí karta, výplň žádná; tabulky jsou veřejné a sami jsme ji neměřili. Kralyk navrhuje dvě podoby a ke každé pokus. V první volbu tabulky neurčuje karta, ale opis od sousedních slov; ve druhé je signál řídký, platí jedno slovo a za ním je 5 až 10 slov vaty, jejichž počet to slovo určuje. Obě sedí na nulovou návaznost slov, chybějící opakované řady a na to, že text nemá klíč ani periodu; první navíc na volné tvary `k`/`t`, které v tabulkách Naibbe nenesou nic. Obě visí na švu, který z opisování neplyne (soused dostane stejný začátek, ne začátek podle posledního znaku slova před tím), na délce zápisu (asi tři a asi šest znaků na písmeno vstupu proti podmínce dvou) a na tom, že opisování vrací vzácná slova do okolí, což rukopis nedělá. První navíc na proudu jader a koncovek, kde by u slov za jedno písmeno měl být vidět sled písmen, a na slovníku; druhá na tom, že většina textu by byla vata, takže všechno ostatní by vysvětloval písař, ne šifra. Rozbor proti měřením a šest testů, které by rozhodly, je v `docs/hypotezy_agenti/kralyk.md`.
@@ -301,6 +363,7 @@ Stav k 6. 10. 2026, po pěti nezávislých recenzích z 5. 10. ([první](docs/po
 | totéž s velkým listem a přívěskem (S4 až S8) | ○ zúženo | přívěsek nesoucí konec slova (S5a) zlepší slovník (3 064 slov, 42 % jednou) a délku slova; na 64 % slov jednou se dostane jen úplný glosář (S8) a ten vrátí vlastní slova dokumentu (0,28 proti 0,01 až 0,07). Slovo za slovo tedy nedá slova psaná jednou a chybějící téma naráz. Z měr, které rukopis odliší od textu bez pořadí, splní S5a 14 % |
 | šifra, která se srovnává podle posledního znaku napsaného slova (5. 10.) | ○ zúženo | šev z ní padá sám (0,34 až 0,36 bitu) a na konci řádku se sám přetrhne; čte se zpět na 97 až 100 %. Nesedí: 16 až 23 měr z 36, pořadí řeči zůstává (návaznost 1,19 bitu, s psaním řádku na přeskáčku 0,036 proti 0,005), slov psaných jednou nejvýš 52 %. Oblibu archu dá jiný list na každý arch, ale čtyři jádra pak spadnou ze 40 na 25 % (rukopis 54 %) |
 | písmeno nebo jiná malá jednotka na slovo, zbytek slova volí písař (homofony) | ○ | sedělo by na oblibu archu, nerovné četnosti a na to, že se vzácné slovo nevrací. Slepé hledání tříd na to nemá sílu (`class_seam.py`). Proti: kapacita (35 tisíc písmen je pár stran), útok s přechody evropských jazyků (+0,01 proti +0,28 u simulace), a jednotlivé části slova ani jejich dvojice pořadí nenesou. Od 6. 10. užší: u rukou 2 a 3 není nosič s nejvýš čtvrtinou nulových slov žádný z dvanácti rozhodnutelných kusů a tvarů slova (po sloučení slov se stejným kusem vazba na další slovo klesá, u nosiče roste 1,15 až 4,3krát); u ruky 1 a s polovinou nul to pokus nerozhodne (F24), a celé slovo jako písmeno z tabulky v pořadí řeči bez nul padá u rukou 2 a 3 (F25). [Lamač tabulky](EXPERIMENTY.md#najde-lamac-v-rukopisu-tabulku-pismeno-na-slovo) nezíská na rukopisu u žádné ruky nic nad zamíchaný text, a zasazenou tabulku přitom najde až se 45 % nulových slov (u ruky 3 se 30 %; F27). Při jakémkoli pořadí slov v řádku nenese písmeno ani koncovka, začátek nebo druhý znak slova (F28). Zbývá tabulka s více než polovinou nul, tabulka měněná po arších a tabulka přes celá slova se slovy přeházenými uvnitř řádku |
+| [RemoteFoxova teorie kola](#remotefoxova-teorie-kola): vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jednotka na slovo, k tomu tabulka záměn kusů slova (střed f57v) | ○ | jako celek neměřeno. Vrstvy zvlášť: poslední znak předchozího slova jako stav u rukou 2 a 3 není (I36), jedna tabulka na ruku není (F27, F29), znak řádku a periody měřené jen na četnostech a tvarech (A24, periody kol). Žádný z těch testů neměřil význam uvnitř jednoho archu; co by rozhodlo, je v oddílu |
 | slova řádku psaná v jiném pořadí, než v jakém vznikla, šev až při psaní; [střed kola na f57v jako návod k přeskládání](ZNACKY.md#je-stred-kola-navod-k-preskladani-slov) (RemoteFox, 6. 10.) | ○ | u ruky 3 se pořadí vnitřních slov řádku od přeházeného neliší víc, než test rozliší (0,9 odchylky z padesáti přeházení; latina 10,9), ruka 2 má opakování, ruka 1 slabou vazbu u souseda (F25); důvod, pro který se přeházení v řádku 30. 9. odložilo (E7), stál na švu. Stejně vypadá postup, který slova losuje bez paměti. Pevné trasy přes mřížku 4 × 17 a 17 × 4 padly (F26). Co přeházení nechá, je [skladba řádku](EXPERIMENTY.md#ma-radek-skladbu-jakou-by-nechal-text-prehazeny-uvnitr-radku): koncovka, začátek ani druhý znak v ní nejsou vyvážené jako písmena, takže kus slova písmeno nenese ani při přeházených slovech; tabulku přes celá slova míra nevidí kvůli barvě řádku (F28) |
 | šifra Naibbe s Greshkovými tabulkami, i s tabulkou opisovanou od sousedů (kralyk) | ✖ pro tyhle tabulky | trefí návaznost slov (0,006), četnosti jader a velikost slovníku, ale nemá šev (0,005 proti 0,245) a slov psaných jednou má 41 %; opis nespraví ani jedno. Rukopis rozložený těmi tabulkami sled písmen nenese (+0,012 bitu; šifra +0,588). Šifru téhož typu s jinými tabulkami test nevidí; `docs/hypotezy_agenti/kralyk.md`. Proti rukopisu s rozdělenými slitými slovy se vejde do čtyř pásem souhrnné tabulky (návaznost 0,051, čtyři jádra 61 %, 2 007 slov) a šev má 0,121, ale slov psaných jednou 43 % proti 63 % a oblibu archu žádnou. Z měr, které rukopis odliší od textu bez pořadí, splní 12 až 19 %, míň než kontrola ze zamíchaných písmen (28 %) |
 | řídká šifra s pevným odstupem: platné slovo a 5 až 10 slov vaty (kralyk) | ○ zúženo | přeskok podle rysu slova poznatelného od oka není (zasazený řetěz nalezen ve 14 případech ze 14, v rukopisu žádný rys) a vata psaná opisem platného slova taky ne. Zbývá přeskok podle celého slova, na který test pevného odstupu nemá sílu, stálý přeskok a kombinace rysů. Hotové míry vzdálenosti a návaznosti řetěz nevidí; `docs/hypotezy_agenti/kralyk.md` |

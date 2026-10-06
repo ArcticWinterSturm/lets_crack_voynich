@@ -2,6 +2,8 @@
 
 > !! **Vysoká priorita.** Dvě místa, kde si písař nejspíš zapsal řadu značek: sloupec před řádky na f49v (`p o r y e ɔ` třikrát ve stejném pořadí, s připsanými číslicemi 1 až 5) a kruh sedmnácti jednotlivých znaků na f57v, čtyřikrát dokola. Náhodná písmena si nikdo na okraj nepíše; je to kandidát na zapsané nastavení pomůcky.
 
+> !! **Hypotéza, ke které tenhle spis patří: [RemoteFoxova teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola).** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu tabulka záměn kusů slova (střed f57v). Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
+
 Pracovní spis k jedné věci: ke kolu nakreslenému na f57v a ke sloupcům jednotlivých znaků na f49v a f66r. Jsou to místa, kde si písař nejspíš zapsal řadu značek v pevném pořadí, a je to jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Tady je všechno, co o těch listech víme: co na nich je, co je změřeno, co se nepotvrdilo, co zbývá, zápisy všech pokusů a deník. Podrobné rozbory zůstávají ve svých dokumentech a odtud se na ně odkazuje.
 
 Stránka se čte odshora: nejdřív stav, pak popis listů, pak měření podle témat. Zápisy pokusů a deník jsou vzadu a slouží k dohledání.
@@ -32,6 +34,7 @@ Stránka se čte odshora: nejdřív stav, pak popis listů, pak měření podle 
 
 **Co je otevřené**
 
+- **[Teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola) jako celek:** dvě kola a tabulka záměn naráz. Testy níž měřily vždy jednu vrstvu a průměrovaly přes ostatní.
 - Co řada sedmnácti znamená a kde začíná.
 - Jestli je list f57v celá pomůcka, nebo jen její schéma (17 poloh, 4 čtvrtiny, 2 půlky) s ukázkou.
 - Co je sloupec na f49v: vlastní věc té stránky, nebo značka řádku napsaná stranou. Měření mezi tím nerozhodlo.

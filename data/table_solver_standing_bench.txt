@@ -1,0 +1,16 @@
+planted table in the lines of the manuscript, the form of the text is standing, the unit is the word, the words of a line written, 5 starts of 60 s: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does
+hands 23 nulls 0.0 : right 0.986  gain  11353  true  11588  nulls found 0.01  starts 1.00 0.99 0.99 0.98 0.00 | amicumind uitquius tisamicorumpre cibu?condes cenditi?sta i?
+hands 23 nulls 0.15: right 0.996  gain   9707  true   9695  nulls found 0.15  starts 1.00 1.00 1.00 1.00 1.00 | amicumi nduit? uiiustisami cor?m??re ci?uscon?e s?
+hands 23 nulls 0.3 : right 0.995  gain   7881  true   7859  nulls found 0.30  starts 1.00 1.00 1.00 1.00 1.00 | amic umin?g u?itquiiust is?mco rumpre?i ?
+hands 23 nulls 0.45: right 0.990  gain   5930  true   5832  nulls found 0.45  starts 1.00 1.00 1.00 1.00 1.00 | ami? cumin duit?uiius ti?ami cor?um??r 
+hands 23 nulls 0.6 : right 0.991  gain   3891  true   3799  nulls found 0.60  starts 1.00 1.00 1.00 1.00 0.54 | am icumi nduitqu ii?st i???am ?
+hands 1  nulls 0.0 : right 0.975  gain   4534  true   4560  nulls found 0.01  starts 1.00 0.99 0.99 0.99 0.99 | amicumingu itquiiustis yfic?rum?rec i?uscon?es cen?it i
+hands 1  nulls 0.15: right 0.980  gain   3888  true   3873  nulls found 0.15  starts 1.00 1.00 0.99 0.99 0.99 | micumin? uit?uiiust isamicorum? recibu?co ndes c
+hands 1  nulls 0.3 : right 0.981  gain   3011  true   2944  nulls found 0.29  starts 1.00 0.99 0.99 0.99 0.27 | jamicum? nd?itqu iiustisa micorumpr eci? b
+hands 1  nulls 0.45: right 0.976  gain   2393  true   2344  nulls found 0.44  starts 1.00 0.99 0.99 0.99 0.99 | ?amicum indu isquiiu stisams ico r
+hands 1  nulls 0.6 : right 0.974  gain   1649  true   1591  nulls found 0.59  starts 1.00 0.98 0.98 0.92 0.56 | amicu? indu it?ui iusti sa m
+hands 3  nulls 0.0 : right 0.982  gain   5447  true   5490  nulls found 0.01  starts 1.00 1.00 0.99 0.99 0.99 | amicumnduit ?uiiu?t??amic orumpreci? u??onde?cen ditiustai?itur amicor
+hands 3  nulls 0.15: right 0.983  gain   4468  true   4432  nulls found 0.15  starts 1.00 0.99 0.99 0.99 0.99 | ?amicumi??ui t?uii??tisam icorump recibusc? ondes?enditius ?ai?itura
+hands 3  nulls 0.3 : right 0.984  gain   3707  true   3670  nulls found 0.29  starts 1.00 0.99 0.99 0.99 0.99 | amicu??nd uitqui?usti samico rumpre cibu?condesc ?n??diti
+hands 3  nulls 0.45: right 0.982  gain   2793  true   2716  nulls found 0.44  starts 1.00 0.99 0.99 0.99 0.99 | a?mic??i ndu?i?quii ustisa mi?c orum?recibu ?con??d
+hands 3  nulls 0.6 : right 0.985  gain   2062  true   2002  nulls found 0.58  starts 1.00 0.99 0.99 0.77 0.64 | ?ami??m i?n?ui tquiiu s??t is?micor u?
