@@ -2,7 +2,7 @@
 
 > !! **Vysoká priorita.** Dvě místa, kde si písař nejspíš zapsal řadu značek: sloupec před řádky na f49v (`p o r y e ɔ` třikrát ve stejném pořadí, s připsanými číslicemi 1 až 5) a kruh sedmnácti jednotlivých znaků na f57v, čtyřikrát dokola. Náhodná písmena si nikdo na okraj nepíše; je to kandidát na zapsané nastavení pomůcky.
 
-> !! **Hypotéza, ke které tenhle spis patří: [RemoteFoxova teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola).** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu tabulka záměn kusů slova (střed f57v). Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
+> !! **Hypotéza, ke které tenhle spis patří: [RemoteFoxova teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola).** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu úprava napsaného slova (nahrazený kus, přidaná koncovka; střed f57v). Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
 
 Pracovní spis k jedné věci: ke kolu nakreslenému na f57v a ke sloupcům jednotlivých znaků na f49v a f66r. Jsou to místa, kde si písař nejspíš zapsal řadu značek v pevném pořadí, a je to jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Tady je všechno, co o těch listech víme: co na nich je, co je změřeno, co se nepotvrdilo, co zbývá, zápisy všech pokusů a deník. Podrobné rozbory zůstávají ve svých dokumentech a odtud se na ně odkazuje.
 
@@ -40,7 +40,8 @@ Stránka se čte odshora: nejdřív stav, pak popis listů, pak měření podle 
 - Co je sloupec na f49v: vlastní věc té stránky, nebo značka řádku napsaná stranou. Měření mezi tím nerozhodlo.
 - Kdo a kdy psal číslice 1 až 5 na f49v.
 - Několik věcí je přečtených jen z přepisu a čeká na sken, hlavně `f` a `p` na devátém místě řady.
-- Jestli je střed listu návod k přeskládání slov (čtení RemoteFox z 6. 10.). Volné přeházení slov uvnitř řádku měření nevylučuje: u ruky 3 se skutečné pořadí vnitřních slov řádku od přeházeného neliší víc, než test rozliší (F25).
+- Jestli je střed listu návod k úpravě slova: nahrazení kusu slova nebo přidání koncovky. Tak to RemoteFox myslí (upřesnění z 6. 10. odpoledne) a změřené to není.
+- Jestli je střed listu návod k přeskládání slov. Tak jsme jeho „prohazuj řetězce“ četly 6. 10. v noci a dopoledne; on to tak nemyslel. Volné přeházení slov uvnitř řádku měření nevylučuje: u ruky 3 se skutečné pořadí vnitřních slov řádku od přeházeného neliší víc, než test rozliší (F25).
 
 Pořadí dalších kroků je v oddílu [Co dál](#co-dal).
 
@@ -490,6 +491,8 @@ Sázka RemoteFox (6. 10.): kolo na f57v je návod, možná ne převodník jedna 
 #### Je střed kola návod k přeskládání slov?
 Čtení RemoteFox (6. 10.): „takhle bych nakreslil význam transpozice, kdybych nevěděl, jak to vyjádřit: banda postav, co na sebe ukazuje prsty, a kolem nich řetězce. Prohazuj řetězce.“ A jeho důvod, proč list brát vážně: kdyby byl zbytečný, nikdo by jím nezabral stránku; pomůcka se dá snadno vyrobit a nejspíš něco míchá. Sedí to s tím, co na středu viděli čtenáři naslepo: dvě dvojice postav (spodní s pravou, horní s levou), ne kruh čtyř (I33). Na listu samém se to změřit nedá, čtyři nápisy u postav a čtyři slova v kříži stojí v rukopisu jednou. Změřit jde, co by takové přeskládání udělalo s textem. Měření je obecné a jeho zápis je v Experimentech ([Je pořadí slov v řádku něčím víc než švem?](EXPERIMENTY.md#je-poradi-slov-v-radku-necim-vic-nez-svem)); tady jsou tři čtení listu a co s nimi čísla dělají.
 
+> !! **Upřesnění RemoteFox (6. 10. 2026 odpoledne):** „řetězce“ nejsou slova v řádku. Transpozicí myslel úpravu slova samého: „jsem myslel že nahrazuješ části slova, nebo přidáváš koncovky, nebo něco takového“, například `qo-` napsané jako `y-`. Všechna čtení níž berou řetězec jako celé slovo a měří pořadí slov; platí jako měření pořadí, ale jeho čtení středu netestují. To je krok 2 v [teorii kola](HYPOTEZY.md#remotefoxova-teorie-kola) a změřené není.
+
 **Výsledek:** **trasa přes 17 poloh a 4 čtvrtiny padá; prohazování po dvou, po čtyřech a obrácený řádek padají pro tabulku „písmeno na slovo“ do 45 % nulových slov; volné přeházení slov uvnitř řádku je otevřené a od postupu bez paměti ho měření neodliší.**
 
 - **Řetězce jsou kusy textu po sedmnácti nebo po čtyřech:** slova psaná trasou přes mřížku 4 × 17 nebo 17 × 4. Zasazená tabulka psaná takovou trasou má vrchol vazby na vzdálenosti 4 nebo 17 (46 až 73 tisícin bitu, se 30 % nulových slov 24 až 43); rukopis nemá do vzdálenosti 24 nikde víc než 16,4 (F26).
@@ -538,6 +541,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **6. 10. 2026, odpoledne. Co RemoteFox myslí transpozicí.** Ne přehazování slov v řádku, ale úpravu slova: nahrazený kus (`qo-` → `y-`), přidaná koncovka „nebo něco takového“. Noční a dopolední měření (F25, F26, F30) tedy zkoušela jiné čtení středu, než jaké říkal. Zapsáno jako krok 2 v [teorii kola](HYPOTEZY.md#remotefoxova-teorie-kola); neměřeno.
 - **6. 10. 2026, dopoledne. Střed jako „prohoď dvojice“ a skladba řádku.** Lamač tabulkové šifry puštěný na text s vráceným prohozením slov po dvou, po čtyřech a pozpátku nenašel nic (F30). Skladba řádku: koncovka, začátek ani druhý znak slova nejsou v řádku vyvážené, jak by je nechala písmena, ať slova stojí jakkoli; pro tabulku přes celá slova to rozhodnout nejde (F28). Viz [zápis](#je-stred-kola-navod-k-preskladani-slov).
 - **6. 10. 2026, ráno. Tabulka otáčená švem.** Položky „značky a slovo“ čtené jako příklady k tabulce se stavem: slovo se čte tabulkou, kterou určí poslední znak slova před ním. Změřeno na celém textu se zasazenou kontrolou: u rukou 2 a 3 nic, u ruky 1 test nerozhodl (I36). Viz [zápis](#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu).
 - **6. 10. 2026, nad ránem. Střed jako návod k přeskládání.** Čtení RemoteFox: postavy, které na sebe ukazují, a řetězce kolem nich znamenají „prohazuj řetězce“. Trasa přes mřížku 4 × 17 a 17 × 4 v proudu slov není (F26). Volné přeházení slov v řádku vyloučit nejde: u ruky 3 se skutečné pořadí vnitřních slov od přeházeného neliší víc, než test rozliší (F25), a stará námitka proti přeházení (E7) stála na švu. Viz [zápis](#je-stred-kola-navod-k-preskladani-slov).

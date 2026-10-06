@@ -263,7 +263,7 @@ Patří k [spisu o kole a značkách](ZNACKY.md); kolo na f57v a sloupce značek
 Postup pro jednu jednotku textu (slovo, slabiku nebo písmeno; které, je otevřené):
 
 1. Na nastavení (K1, K2, případně K3) se přečte slovo pro tu jednotku: jedna jednotka, jedno slovo.
-2. Možná se slovo ještě převede tabulkou záměn kusů slova („transpozice“): například začátek `qo-` se napíše jako `y-`. Tak se čte střed f57v: postavy, které na sebe ukazují, a řetězce kolem nich říkají, co se s čím prohazuje. Varianta: záměna se dělá před krokem 1, ne po něm.
+2. Možná se slovo ještě upraví („transpozice“): nahradí se kus slova, přidá se koncovka, nebo něco podobného; například začátek `qo-` se napíše jako `y-`. Tak se čte střed f57v: postavy, které na sebe ukazují, a řetězce kolem nich říkají, co se s čím prohazuje. Varianta: úprava se dělá před krokem 1, ne po něm. **Potvrzeno RemoteFox 6. 10. 2026 odpoledne:** „jsem myslel že nahrazuješ části slova, nebo přidáváš koncovky, nebo něco takového“. Přehazování slov v řádku tím nemyslí; to je jiné čtení středu, které se měřilo 6. 10. v noci a dopoledne.
 3. Slovo se zapíše.
 4. K2 se nastaví na poslední znak napsaného slova (a K3 se pootočí o krok). Další jednotka.
 
@@ -292,6 +292,7 @@ Na začátku řádku si písař vymyslí znak z₀, jiný než na začátku řá
 | [lamač nad slovy bez začátku](EXPERIMENTY.md#najde-lamac-v-rukopisu-tabulku-pismeno-na-slovo) (F29) a nad celými slovy (F27) | nic u žádné ruky | hledá jednu tabulku na ruku; tabulku měněnou po stránkách nenajde. Zatím jen text, jak je psán |
 | [kolo se skrytou polohou](EXPERIMENTY.md#je-trida-slova-krok-na-kole-jehoz-poloha-na-strance-neni) (F22) | nad jedním rysem slova není | K3 nad celými slovy nevidí |
 | obliba archu jako přejmenování koncovek (H17) | je to obliba, ne přejmenování | K1, které by přehazovalo koncovky, padá; K1, které mění celá slova, ne |
+| [střed f57v jako přehazování slov v řádku](ZNACKY.md#je-stred-kola-navod-k-preskladani-slov): trasy přes mřížku (F26), prohození po dvou, po čtyřech a pozpátku (F30), volné přeházení (F25) | trasy a pevná prohození padly, volné přeházení je otevřené | měří pořadí slov; RemoteFox transpozicí myslí úpravu kusů slova (krok 2), a tu žádný z těch tří testů nezkouší |
 
 **Stav.** Jednotlivé vrstvy ve své nejjednodušší podobě padly nebo nevyšly. Teorie jako celek, kde význam slova závisí na K1 a K2 zároveň, změřená není. Nejtěžší místo pro ni je známé: zápis se stavem, který schová pořadí, většinou srovná četnosti naplocho, a rukopis má četnosti velmi nerovné (oddíl [Zápis se stavem](#zapis-se-stavem) výš).
 
@@ -301,7 +302,7 @@ Na začátku řádku si písař vymyslí znak z₀, jiný než na začátku řá
 2. **K2 uvnitř archu:** zkouška z I36 znovu, ale po arších.
 3. **z₀:** mění první znak řádku, co znamenají slova za ním? Stejná zkouška se stavem „první znak řádku“.
 4. **K3:** totéž se stavem „místo slova v řádku“.
-5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek.
+5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek. Po upřesnění RemoteFox (nahrazené kusy nebo přidané koncovky) totéž pro koncovku: je plně daná stavem a zbytkem slova?
 6. Teprve když 1 až 5 něco nechají: lamač s oběma koly naráz (jedna tabulka, posun podle archu a podle posledního znaku).
 
 ### Rozvláčná šifra: Naibbe a dva kralykovy návrhy
