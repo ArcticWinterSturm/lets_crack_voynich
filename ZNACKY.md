@@ -192,6 +192,10 @@ V prvním a třetím prstenci stojí mezi slovy jednotlivé znaky po jednom, po 
 - **Tatáž dvojice stojí v prvním i třetím prstenci na stejném paprsku:** `o d` na 351° a 356°, `s y` na 96° a 91° (rozdíl 4,4° a 5,4°; `docs/pozorovani/f57v_kotouc.md`). Slova za ní jsou pokaždé jiná (`soefchees` a `okeeod`, `daiir` a `chedaiin`). Je to jediná věc, která se na listu mimo řadu opakuje i s polohou. Dvojice tedy spíš označuje paprsek než slovo.
 - **Slovo hned za skupinou začíná v prvním prstenci na `s` nebo `sh` u 6 z 11 skupin** (`sal`, `soeos`, `soefchees`, `sos`, `shkeal`, `sher`), ostatní slova prstence u 2 z 23 (`sh`, `sar`); při náhodném rozdání stejně nebo víc v 0,7 % případů. Pravidlo vzniklo po prohlédnutí, je to jedna míra z mnoha možných, a ve třetím prstenci neplatí (0 ze 6).
 
+- **Značky prvního a třetího prstence přepis čte spolehlivěji než znaky čtvrtého.** Všech 31 jednotlivých znaků obou prstenců vyříznutých ze skenu a seřazených podle přepisu (čtení hlavní relace, jeden pohled): stejně přepsané znaky jsou stejné tvary (`o` šestkrát, `v`, `y` a `d` po třech, `k` dvakrát). `s` a `r` jsou tu dva různé tvary: `r` je háček, `s` háček s nožkou. `g` je `d` s dlouhým ocáskem dolů a je na listu jedno. Počty nad značkami (I31, I37, I38) tedy na přepisu stát můžou. Jeden výřez (`l` na 6°) je posunutý na konec předchozího slova.
+
+![Jednotlivé znaky prvního a třetího prstence f57v, výřezy ze skenu seřazené podle přepisu](images/znacky/f57v_znacky_prstence_1_3.jpg)
+
 Co ty skupiny znamenají, je v oddílu [Co znamená střídání značek a slova](#co-znamena-stridani-znacek-a-slova-tri-cteni); dvě měření nad nimi jsou mezi pokusy ([dvojice jako záměna](#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov), [značka jako konec předchozího slova](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova)).
 
 ### f49v: sloupec před řádky
