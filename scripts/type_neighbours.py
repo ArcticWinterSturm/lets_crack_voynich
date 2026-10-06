@@ -150,6 +150,10 @@ def pairs_that_carry(lines: list[Line], rng: np.random.Generator) -> None:
 
 
 def g_cells(seen: np.ndarray, expected: np.ndarray) -> np.ndarray:
+    """
+    The cells of G. An expectation under 0.02 counts as 0.02: it keeps the logarithm of rare cells finite and
+    understates them.
+    """
     with np.errstate(divide="ignore", invalid="ignore"):
         return 2 * np.where(seen > 0, seen * np.log(seen / np.maximum(expected, 0.02)), 0.0)
 

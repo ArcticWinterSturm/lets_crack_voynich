@@ -3651,3 +3651,43 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - čísla rukopisu se proti prvnímu běhu pohnula jen ve třetím desetinném místě (jiná losování): volný řez nejvýš +0,023 místo +0,026, na samostatná slova +0,015 místo +0,011.
 - → nula řádků kolo neschová; závěr F22 stojí.
 
+### Lamač tabulky „písmeno na slovo“, první běh (`scripts/table_solver.py`, `data/table_solver_bench_first.txt`, `data/table_solver_run_first.txt`; FAKTA F27; hlavní relace, první verze agent)
+
+- skóre klíče: log P(písmena | trojice z jiných textů jazyka) + Σ n · ln(n / počet slov jeho písmene) + cena podílu nul; žíhané Gibbsovo vzorkování po tvarech, teplota 1,5 → 0,2, 300 s na běh; první dvě pětiny času písmeno nebo nerozhodnuto, pak i nula.
+- cesta k hledání, které funguje: (1) agentova měkká verze (EM-HMM s kanálem nul): se žíháním spadnou všechny starty do stejného bodu (věrohodnost −138 672, klíč z 10 % správně), bez žíhání vystoupá věrohodnost na −133 262, nad pravý klíč (−133 346), s 24 % klíče správně; (2) tatáž verze našla tabulku bez nul z 96 % jen proto, že tvrdé hledání po EM startovalo ze tří častých písmen (`t`, `i`, `e`); (3) tvrdé hledání z náhodného klíče nebo z jednoho písmene: 2 až 3 % klíče, 69 až 71 % nul; (4) nuly zakázané v první půlce: bez nul 96 %, s 15 % nul 16 %; (5) nerozhodnuté tvary: bez nul 96 %, s 15 % nul 96 %.
+- zasazená tabulka (podíl klíče; zisk nalezený / pravý), řádky rukou 2 a 3: 0,958 (7 324 / 7 224), 0,962 (6 520 / 6 314), 0,469 (902 / 4 802) pro 0 / 15 / 30 % nul; ruka 1: 0,918 (2 705 / 2 451), 0,479 (1 263 / 2 090), 0,421 (744 / 1 601); ruka 3: 0,918 (3 009 / 2 703), 0,824 (2 228 / 2 092), 0,881 (1 944 / 1 545).
+- rukopis, zisk skutečný / zamíchaný se švem (2×) / s rámem: ruka 1 latina 262 / 57, −28 / 171; italština −47 / 168, 37 / 91; němčina 106 / 100, −85 / 62. Ruka 2: −87 / −147, −331 / −223; −393 / −390, −221 / 62; 28 / −289, −239 / −591. Ruka 3: −44 / 151, 261 / 140; 96 / 258, −63 / 195; 218 / 55, 89 / 339.
+- průzkum se starší verzí na ruce 1 (mimo projekt): skutečný 656 a 578, zamíchaný se švem 532, 639, 674, s rámem 656 a 589; zasazená tabulka v řádcích ruky 1 bez nul 0,929 (zisk 2 756), s 15 % nul 0,928 (2 337).
+- → tabulka bez nul nebo s málo nulami v pořadí řeči v rukopisu není; těžké nuly lamač nevidí.
+
+### Šestá recenze nočních měření (`docs/pozorovani/recenze_2026-10-06_c.md`; pět čtenářek a pět druhých čtenářek, zapsala hlavní relace)
+
+- sedm středních nálezů: 2 potvrzené (velikost vazby „čtvrtina až polovina nul“ platí pod nulou švu jen pro čtvrtinu; čísla 7,6 a 29,8 v odrážce o F23 jsou z jiného skriptu), 3 nejasné (nosič jádro s koncovkou u ruky 1; odchylky z deseti přeházení; kolik vazby zbude pod jemnou nulou), 2 vyvrácené. Čtrnáct drobných.
+- opraveno v zápisech, FAKTA, Značkách, Šifře, Hypotézách, kartě a změnách; dva dopočty (nosiče v řádcích ruky 1; padesát přeházení) běží.
+- → žádný závěr se neobrátil.
+
+### Dopočty po šesté recenzi (`data/shape_or_word_run.txt`, `data/tie_by_distance_run.txt`; FAKTA F24, F25; hlavní relace)
+
+- nosiče kusů slova v řádcích ruky 1 a s polovinou nul: v řádcích rukou 2 a 3 se čtvrtinou nul je podíl nosiče 1,15 až 4,3 u devíti rozhodnutelných kusů, rukopis 0,09 až 0,74; s polovinou nul a v řádcích ruky 1 se podíl rozsype (0,6 až desítky, i záporně). Jádro s koncovkou u ruky 1: rukopis 0,95, nosič 1,07 a 1,21. → F24 zúženo na ruce 2 a 3 a nejvýš čtvrtinu nul.
+- pořadí slov v řádku s padesáti přeházeními (vazba u souseda, odchylky proti přeházeným): ruce 2 a 3 21,8 (3,7), ruka 2 29,4 (3,6), ruka 3 8,7 (0,9), ruka 1 20,7 (2,2); tabulka v řádcích ruky 3 bez nul 41,8 (5,1), se 30 % nul 20,2 (2,1), v řádcích ruky 1 bez nul 23,8 (3,9). → závěry F25 drží; tabulku se třetinou nul test u ruky 3 nevidí.
+- `wheel_skeleton.py` a `type_neighbours.py` po úpravách dávají výpis shodný se zapsaným (zasazování přes kus slova přesunuto do `table_cipher_bench.planted_over`).
+
+### Tabulka otáčená švem: stav = poslední znak předchozího slova (`scripts/state_from_seam.py`, `data/state_from_seam_run.txt`, `data/table_solver_state_bench.txt`, `data/table_solver_state_run.txt`; FAKTA I36; hlavní relace)
+
+- námět: položky „značky a slovo“ na f57v končí znakem slova před sebou (7 z 29, I31) → příklady k tabulce se stavem; šev jako otáčení kola. Šifra schovává pořadí z konstrukce a jde číst.
+- míra: trojice vnitřních slov a b c; G tabulky (třída posledního znaku a) × (slovo c) uvnitř vrstev slova b; nula = stavy prohozené mezi trojicemi téhož b; srovnání s řádky přeházenými; zrcadlově s prvním znakem c.
+- první verze míry (trojná interakce po vyrovnání dvojných tabulek, nula švu) byla špatně: jedna tabulka pro všechny stavy vyšla −57,5 tisíciny bitu (−4,8 odchylky), ruka 3 −26,8 (−2,7). Zamíchání mění dvojné tabulky a tím vychýlení řídké G.
+- zasazená tabulka se stavem (tisíciny bitu na trojici, odchylky), řádky rukou 2 a 3: 66,1 (10,1), se čtvrtinou nul 41,8 (7,5), s polovinou 21,8 (3,5), s osmi stavy 73,9 (13,1); jedna tabulka 3,6 (0,6); vazba sousedních tvarů 30,9 proti 90,1 u jedné tabulky.
+- rukopis, jak je psán: ruce 2 a 3 8,7 (1,4), ruka 2 13,1 (1,5), ruka 3 4,7 (0,6), ruka 1 16,3 (1,7); zasazená v řádcích ruky 1 13,6 až 40,4.
+- po řezu: ruce 2 a 3 19,9 až 22,7 (3,8 až 4,9), zrcadlově 14,7 až 22,6; tabulka zrcadlově −2,3 až 8,2, latina 42,7 a 46,7.
+- lamač nad slovy se stavem: stolice v řádcích rukou 2 a 3 bez nul 0,883 (5 396 / 5 152), s nulami 0,089 až 0,225 (zisk 3 053 až 3 217 = klíč, který čte jen řetěz stavů); rukopis latina 3 403 proti 3 475, 3 396, 3 387; italština 3 355 proti 3 195, 3 215, 3 340; němčina 3 705 proti 3 471, 3 388, 3 805.
+- → u rukou 2 a 3 tabulka otáčená švem s nejvýš čtvrtinou nul není; ruka 1 nerozhodnuto.
+
+### Skladba řádku: co nechá text přeházený uvnitř řádku (`scripts/line_composition.py`, `data/line_composition_run.txt`; FAKTA F28; hlavní relace)
+
+- míra: počty tříd na řádek (vnitřní slova), kovariance přes řádky minus kovariance pod nulou (slova prohozená mezi vnitřními místy stránky; druhá nula jen mezi stejně dlouhými slovy), škála průměrných počtů; nejmenší vlastní číslo = nejvyváženější směs, největší = barva řádku.
+- kontroly, řádky rukou 2 a 3 (nejmenší vlastní číslo, odchylky): tabulka přes slova −0,512 (−13,3), se čtvrtinou nul −0,500 (−12,4), s polovinou −0,506 (−13,1); přečtená klíčem −0,755 (−38,8); přes koncovku −0,688 (−34,9), začátek −0,424 (−17,3), druhý znak −0,686 (−38,6), jádro −0,613 (−26,5), jádro s koncovkou −0,580 (−24,8), vysoký znak −0,119 (−4,3); latina slovo za slovo −0,541 (−18,3).
+- obarvená tabulka (tvar písmene podle koncovky rukopisu na místě): −0,459 (−3,7), se čtvrtinou nul −0,456 (−3,9); ruka 1 −3,3 / 0,2; ruka 2 −1,4 / −2,3; ruka 3 −1,2 / −3,7. → obyčejná kontrola sílu přeceňovala.
+- rukopis, jak je psán, ruce 2 a 3: slova −0,432 (−2,8), pod nulou hlídající délku −0,466 (−6,0; `qokain` proti `chckhy`, `chey`, `y`, `chedy`); koncovka −0,172 (−2,0), začátek −0,095 (−0,7), druhý znak −0,199 (−4,6), jádro −0,314 (−1,5), délka −0,172 (−5,3). Ruka 1: slova 0,0, kusy −2,1 až +1,4.
+- po opatrném řezu ruce 2 a 3 slova −0,684 (−31): kusy jednoho slova v jednom řádku; podoby po řezu vyřazeny. Pokus po odstavcích bez síly (přečtená klíčem −1,3), vyřazen.
+- → koncovka, začátek a druhý znak písmeno nenesou při žádném pořadí slov v řádku; tabulka přes celá slova s volným přeházením v řádku zůstává otevřená.

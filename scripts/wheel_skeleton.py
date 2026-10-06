@@ -32,15 +32,13 @@ from __future__ import annotations
 import numpy as np
 from lines import GLYPHS
 from collections import Counter
-from collections import defaultdict
 from table_cipher_bench import Line
-from table_cipher_bench import NULL
 from table_cipher_bench import text
-from table_cipher_bench import dealt
-from table_cipher_bench import edges
 from type_neighbours import g_cells
 from collections.abc import Callable
+from table_cipher_bench import edges
 from table_cipher_bench import letters_of
+from table_cipher_bench import planted_over
 
 TOP = 150
 SHUFFLES = 200
@@ -122,37 +120,10 @@ def pairs(types: np.ndarray, left: np.ndarray, lag: int) -> np.ndarray:
 
 def planted_on(lines: list[Line], reduce: Reduced, plain: str, rng: np.random.Generator, nulls: float = 0.0) -> list[Line]:
     """
-    The Latin text written one letter per word; the letter is carried by the reduced type, the whole word is
-    drawn among the words of the manuscript with that reduced type by their frequency. A share of the tokens
-    may be nulls: reduced types that never stand for a letter.
+    The Latin text written one letter per word; the letter is carried by the reduced type
+    (table_cipher_bench.planted_over).
     """
-    counts = Counter(word for line in lines for word in line.words)
-    by_reduced: dict[str, list[str]] = defaultdict(list)
-    for word in counts:
-        by_reduced[reduce(word)].append(word)
-
-    reduced_counts = Counter({name: sum(counts[word] for word in members) for name, members in by_reduced.items()})
-    key = dealt(reduced_counts, Counter(plain), nulls, rng)
-    of_letter: dict[str, list[str]] = defaultdict(list)
-    for name, letter in key.items():
-        of_letter[letter].extend(by_reduced[name])
-
-    draw = {}
-    for letter, members in of_letter.items():
-        weights = np.array([counts[word] for word in members], dtype=float)
-        draw[letter] = (members, np.cumsum(weights / weights.sum()))
-
-    feed = iter(letter for letter in plain if letter in draw)
-    out = []
-    for line in lines:
-        made = []
-        for _ in line.words:
-            members, steps = draw[NULL if NULL in draw and rng.random() < nulls else next(feed)]
-            made.append(members[min(int(np.searchsorted(steps, rng.random())), len(members) - 1)])
-
-        out.append(Line(line.page, line.paragraph, made))
-
-    return out
+    return planted_over(lines, reduce, plain, nulls, rng)[0]
 
 
 def whole(word: str) -> str:

@@ -1,0 +1,13 @@
+the manuscript as written, the unit is the state, 5 starts of 60 s: gain of the best key found (nats, bits per word), share of nulls in it, the starts as in the bench; null none = the true text, edges and frame = words permuted inside the page
+hand 23 latin    null none  seed 1: gain   3403 (0.2181 bit/word)  nulls 0.29  starts 1.00 0.37 0.36 0.36 0.34 | ?????po?? i??ui urh?ition f?e?c? ur??ite? ?
+hand 23 latin    null edges seed 1: gain   3475 (0.2227 bit/word)  nulls 0.28  starts 1.00 0.34 0.32 0.31 0.22 | ??s?l?e?? l?r ume?ral?or re?ra?c? ur??ia?e ?
+hand 23 latin    null edges seed 2: gain   3396 (0.2176 bit/word)  nulls 0.28  starts 1.00 0.45 0.36 0.33 0.33 | ??h???us v??do ??de?por d?e?u?p? o???pu?s ?
+hand 23 latin    null frame seed 1: gain   3387 (0.2171 bit/word)  nulls 0.28  starts 1.00 0.43 0.40 0.34 0.30 | ?????jam? ???di a?h?acios tindo?c? er??i?o?f ?
+hand 23 italian  null none  seed 1: gain   3355 (0.2151 bit/word)  nulls 0.27  starts 1.00 0.21 0.21 0.18 0.18 | ?????ff?? i??nwv lag?nsupro efan?l?b? ta??pel? ?
+hand 23 italian  null edges seed 1: gain   3195 (0.2048 bit/word)  nulls 0.26  starts 1.00 0.44 0.44 0.43 0.38 | ??z?n?e?? s?siiix jlt?sig?on ta?so?l? em??vo?t ?
+hand 23 italian  null edges seed 2: gain   3215 (0.2060 bit/word)  nulls 0.29  starts 1.00 0.46 0.41 0.40 0.38 | ??p???adm j??ri ??ra?ra rm?i?o?m? a???rmo?r ?
+hand 23 italian  null frame seed 1: gain   3340 (0.2140 bit/word)  nulls 0.27  starts 1.00 0.39 0.37 0.37 0.32 | ?????tep? l???h e?r?obex tilo?r? el???o?h ?
+hand 23 german   null none  seed 1: gain   3705 (0.2375 bit/word)  nulls 0.25  starts 1.00 0.21 0.20 0.19 0.19 | ?????rw?? i??vz gep?rrvcho vch?m?c? ge??chm?u ?
+hand 23 german   null edges seed 1: gain   3471 (0.2224 bit/word)  nulls 0.24  starts 1.00 0.38 0.37 0.37 0.37 | ???a?a?? h?zz ena?zim?cap c?zi?h? vn??cei?a ?
+hand 23 german   null edges seed 2: gain   3388 (0.2171 bit/word)  nulls 0.23  starts 1.00 0.58 0.42 0.40 0.40 | ??h???ynh u??wi ??twde?wden w?c?e?h? i???dhe?u ?
+hand 23 german   null frame seed 1: gain   3805 (0.2439 bit/word)  nulls 0.24  starts 1.00 0.29 0.29 0.28 0.24 | ?????tvp? e???oz i?v?dermac aloi?h? an??m?i? ?

@@ -24,8 +24,9 @@ Text      Hands 2 and 3 and hand 1 as written, hands 2 and 3 cut carefully and a
           variants merged.
 Pieces    The second table asks the same of every piece of the word (beginning, core, ending of word_parts,
           their pairs, the number of e, the tall sign, the length): the tie of the piece in the manuscript
-          as a share of the tie of whole words, and the same share in a text where that piece carries the
-          letter (a quarter of the tokens nulls). A carrier shows as a share above one.
+          as a share of the tie of whole words, and the same share in texts where that piece carries the
+          letter: written into the lines of hands 2 and 3 and into the lines of hand 1, with a quarter and
+          a half of the tokens nulls (one deal each). A carrier shows as a share above one.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/shape_or_word.py > shape_or_word_run.txt
 """
@@ -59,7 +60,8 @@ TEXTS = (
 )
 SHAPES: dict[str, Key | None] = {"word": None, "frame+e": frame_and_e, "frame": frame, "ending": ending}
 CARRIERS: dict[str, Key] = {"frame": frame, "ending": ending}
-PIECE_NULLS = 0.25
+PIECE_NULLS = (0.25, 0.5)
+CARRIED_IN = (0, 1)
 TALL = ("k", "p", "ckh", "cph")
 
 
@@ -85,8 +87,9 @@ def main() -> None:
                     made = planted_on(lines, shape, latin, rng, nulls)
                     print(row(f"   table over {carrier}, nulls {nulls}, deal {deal + 1}", made, rng), flush=True)
 
-    print(f"\ntie of a piece of the word as a share of the tie of whole words (the tie of the piece in thousandths of a bit, z); the last column: the same share where the piece carries the letter, nulls {PIECE_NULLS}")
-    print(f"{'piece':<20} {'classes':>7} | " + " | ".join(f"{name:<28}" for name, _, _ in TEXTS[:3]) + " | carrier")
+    carriers = [f"{TEXTS[i][0].split(', ')[1]} nulls {nulls}" for i in CARRIED_IN for nulls in PIECE_NULLS]
+    print("\ntie of a piece of the word as a share of the tie of whole words (the tie of the piece in thousandths of a bit, z); then the same share where the piece carries the letter (tie of the piece / of whole words)")
+    print(f"{'piece':<20} {'classes':>7} | " + " | ".join(f"{name:<28}" for name, _, _ in TEXTS[:3]) + " | " + " | ".join(f"{name:<22}" for name in carriers))
     texts = [[line for line in text(layers, hands) if len(line.words) >= 2] for _, layers, hands in TEXTS[:3]]
     whole = [tie_of(lines, None, rng)[0] for lines in texts]
     for name, piece in PIECES.items():
@@ -95,9 +98,14 @@ def main() -> None:
             tie, z = tie_of(lines, piece, rng)
             cells.append(f"{tie / base:5.2f}  {tie:5.1f} ({z:+5.1f})".ljust(28))
 
-        made = planted_on(texts[0], piece, latin, rng, PIECE_NULLS)
-        carried = tie_of(made, piece, rng)[0] / tie_of(made, None, rng)[0]
-        print(f"{name:<20} {len({piece(word) for line in texts[0] for word in line.words}):>7} | " + " | ".join(cells) + f" | {carried:5.2f}", flush=True)
+        carried = []
+        for i in CARRIED_IN:
+            for nulls in PIECE_NULLS:
+                made = planted_on(texts[i], piece, latin, rng, nulls)
+                of_piece, of_word = tie_of(made, piece, rng)[0], tie_of(made, None, rng)[0]
+                carried.append(f"{of_piece / of_word:5.2f}  {of_piece:5.1f}/{of_word:5.1f}".ljust(22))
+
+        print(f"{name:<20} {len({piece(word) for line in texts[0] for word in line.words}):>7} | " + " | ".join(cells) + " | " + " | ".join(carried), flush=True)
 
 
 def row(name: str, lines: list[Line], rng: np.random.Generator) -> str:

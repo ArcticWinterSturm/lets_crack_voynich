@@ -15,6 +15,9 @@ planted(...)           A plain text written into the lines of the manuscript wit
                        type of a unit is drawn by the frequency the type has in the manuscript. The key comes
                        back with the text. Nothing of the seam or of the shape of the words is used: the
                        planted table is blind to glyphs, as an arbitrary table would be.
+planted_over(...)      The same with the table dealt over a shape of the word (its core and ending, a
+                       skeleton): the shape carries the letter, the word is drawn among the words of the
+                       manuscript that have the shape.
 seam_shuffled(...)     The null of the project that keeps the seam: the words of a page (or of a paragraph)
                        permuted only among the places with the same first and last glyph ("edges"), or with
                        the same beginning, first glyph of the core, ending and last glyph ("frame": the tie that the
@@ -44,6 +47,7 @@ from word_parts import parts
 from collections import Counter
 from dataclasses import dataclass
 from collections import defaultdict
+from collections.abc import Callable
 
 FLOOR = 4
 NULL = ""
@@ -147,6 +151,44 @@ def planted(lines: list[Line], plain: str, nulls: float, pairs: float, rng: np.r
         for _ in line.words:
             unit = NULL if NULL in draw and rng.random() < nulls else next(feed)
             members, steps = draw[unit]
+            made.append(members[min(int(np.searchsorted(steps, rng.random())), len(members) - 1)])
+
+        out.append(Line(line.page, line.paragraph, made))
+
+    return out, key
+
+
+def planted_over(lines: list[Line], shape: Callable[[str], str], plain: str, nulls: float, rng: np.random.Generator) -> tuple[list[Line], Key]:
+    """
+    The plain text written one letter per word; the letter is carried by the shape of the word, the whole word
+    is drawn among the words of the manuscript with that shape by their frequency. A share of the tokens may be
+    nulls: shapes that never stand for a letter.
+
+    Returns:
+        The planted text and its key: shape -> the letter or NULL.
+    """
+    counts = Counter(word for line in lines for word in line.words)
+    by_shape: dict[str, list[str]] = defaultdict(list)
+    for word in counts:
+        by_shape[shape(word)].append(word)
+
+    shape_counts = Counter({name: sum(counts[word] for word in members) for name, members in by_shape.items()})
+    key = dealt(shape_counts, Counter(plain), nulls, rng)
+    of_letter: dict[str, list[str]] = defaultdict(list)
+    for name, letter in key.items():
+        of_letter[letter].extend(by_shape[name])
+
+    draw = {}
+    for letter, members in of_letter.items():
+        weights = np.array([counts[word] for word in members], dtype=float)
+        draw[letter] = (members, np.cumsum(weights / weights.sum()))
+
+    feed = iter(letter for letter in plain if letter in draw)
+    out = []
+    for line in lines:
+        made = []
+        for _ in line.words:
+            members, steps = draw[NULL if NULL in draw and rng.random() < nulls else next(feed)]
             made.append(members[min(int(np.searchsorted(steps, rng.random())), len(members) - 1)])
 
         out.append(Line(line.page, line.paragraph, made))

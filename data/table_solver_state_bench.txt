@@ -1,0 +1,6 @@
+planted table in the lines of the manuscript, the unit is the state, 5 starts of 60 s: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does
+hands 23 nulls 0.0 : right 0.883  gain   5396  true   5152  nulls found 0.01  starts 1.00 0.94 0.89 0.45 0.40 | a??c?min? ??p???u st?fi???or?m p????bu?t c?i???nd?di us
+hands 23 nulls 0.15: right 0.089  gain   3072  true   4212  nulls found 0.22  starts 1.00 0.42 0.28 0.24 0.23 | no?sdam b?iubie ??ausi??it ??ra??r du?on?r?? c?
+hands 23 nulls 0.3 : right 0.167  gain   3053  true   2966  nulls found 0.23  starts 1.00 0.39 0.34 0.29 0.26 | ??u?oli? ????nsu ?do??vi?u ?u??????b re?vtisant c?
+hands 23 nulls 0.45: right 0.163  gain   3217  true   1726  nulls found 0.25  starts 1.00 0.45 0.37 0.37 0.31 | biq?ic en?cid? ?c???vasc?? or?tpob ?idium??e? ci
+hands 23 nulls 0.6 : right 0.225  gain   3217  true   1073  nulls found 0.26  starts 1.00 0.48 0.48 0.44 0.41 | i??va?e ebri?? ho??j?ns tr??te? ??tem?adf a?

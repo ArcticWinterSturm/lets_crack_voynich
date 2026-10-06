@@ -1,0 +1,10 @@
+planted table in the lines of the manuscript, 300 s a run: share of the key found, gain found and gain of the true key (nats), share of nulls found
+hands 23 nulls 0.0 : right 0.958  gain   7324  true   7224  nulls found 0.01 | am?cumind uit?uiu stisamicorum prefi?usco ndescen?iti us
+hands 23 nulls 0.15: right 0.962  gain   6520  true   6314  nulls found 0.15 | aminumi n?uitqui ius?tisamico rumh?ecibu scongeste n?
+hands 23 nulls 0.3 : right 0.469  gain    902  true   4802  nulls found 0.26 | emicom illaecl ai?iunset emicat i?mp?efe ?u
+hands 1  nulls 0.0 : right 0.918  gain   2705  true   2451  nulls found 0.01 | amicumindu it?uiiustis amy?orump reci?u?co ??esce n
+hands 1  nulls 0.15: right 0.479  gain   1263  true   2090  nulls found 0.13 | ermitepen dues?ii?s die?ic onemvltit epus? o
+hands 1  nulls 0.3 : right 0.421  gain    744  true   1601  nulls found 0.21 | e?tic?abe n?daet?u?e atut?i fic?omut rif? ?
+hands 3  nulls 0.0 : right 0.918  gain   3009  true   2703  nulls found 0.01 | abicumind ui???iius tisamit? rumpr??i ??scond??cen? iti?s?i?
+hands 3  nulls 0.15: right 0.824  gain   2228  true   2092  nulls found 0.15 | ami?um ???d?i? ??iiust isaminor umprap??usc? nd?escav
+hands 3  nulls 0.3 : right 0.881  gain   1944  true   1545  nulls found 0.29 | ?amic ??m?ng uitqui iustisa micoru?frep? i?s?usp

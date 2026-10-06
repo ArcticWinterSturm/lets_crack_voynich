@@ -30,6 +30,8 @@ Stream    The last table measures the tie along the whole paragraph (all words, 
           of ROWS x COLUMNS (filled by rows, read by columns) across the page, and the other way round.
 Text      The five forms of the text, hands 2 and 3 and hand 1; hands 2 and 3 apart as written. Free variants
           merged.
+Many      The spread of SCRAMBLES scrambles is a rough yardstick, so the rows the conclusions stand on are
+          measured once more at the end with MANY scrambles.
 First run tie_by_distance_run_first.txt measured all the words of a line against the null only: hand 1 had a
           tie growing with distance (13 -> 70), the pairs of the first and the last word of the line.
 
@@ -55,6 +57,8 @@ from table_cipher_bench import letters_of
 SHUFFLES = 200
 REFERENCE_SHUFFLES = 100
 SCRAMBLES = 10
+MANY = 50
+MANY_TABLES = (("1", 0.0), ("3", 0.0), ("3", 0.3))
 INNER = 3
 LAGS = tuple(range(1, 7))
 SHAPE_LAGS = tuple(range(1, 5))
@@ -129,15 +133,24 @@ def main() -> None:
         for rows, columns in ((ROWS, COLUMNS), (COLUMNS, ROWS)):
             print(f"{f'table, nulls {nulls}, route {rows} x {columns}':<40} " + " ".join(f"{tie:5.1f}" for tie in ties_of(joined(routed(made, rows, columns)), edges, "paragraph", stream, SHUFFLES, rng)), flush=True)
 
+    head = " ".join(f"{lag:>6}" for lag in LAGS)
+    print(f"\nthe first table once more with {MANY} scrambles: tie per pair of inner words, true order | inner words in random order | z of the difference")
+    print(f"{'':<40} {head} | {head} | {head}")
+    for hands in ("23", "1", "2", "3"):
+        print(order(f"as written, hands {hands}", text(FORMS[0][1], hands), edges, "paragraph", LAGS, rng, MANY), flush=True)
 
-def order(name: str, lines: list[Line], key: Key, inside: str, lags: tuple[int, ...], rng: np.random.Generator) -> str:
+    for hands, nulls in MANY_TABLES:
+        print(order(f"table in the lines of hand {hands}, nulls {nulls}", planted(text(FORMS[0][1], hands), latin, nulls, 0.0, rng)[0], edges, "paragraph", LAGS, rng, MANY), flush=True)
+
+
+def order(name: str, lines: list[Line], key: Key, inside: str, lags: tuple[int, ...], rng: np.random.Generator, scrambles: int = SCRAMBLES) -> str:
     """
     The tie of the inner words in their true order, the mean over the same lines scrambled, and the z of the
     difference against the spread of the scrambled.
     """
     inner = [Line(line.page, line.paragraph, line.words[1:-1]) for line in lines if len(line.words) >= INNER + 2]
     true = np.array(ties_of(inner, key, inside, lags, SHUFFLES, rng))
-    mixed = np.array([ties_of(ordered(inner, scrambled, rng), key, inside, lags, REFERENCE_SHUFFLES, rng) for _ in range(SCRAMBLES)])
+    mixed = np.array([ties_of(ordered(inner, scrambled, rng), key, inside, lags, REFERENCE_SHUFFLES, rng) for _ in range(scrambles)])
     mean, spread = mixed.mean(0), mixed.std(0, ddof=1)
     return f"{name:<40} " + " | ".join(" ".join(f"{value:6.1f}" for value in row) for row in (true, mean, (true - mean) / spread))
 
