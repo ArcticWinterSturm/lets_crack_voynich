@@ -718,6 +718,26 @@ Upřesnění RemoteFox (6. 10. 2026): „Ty znaky tam doslova stojí zvlášť, 
 - **Fyzická poznámka RemoteFox (6. 10. 2026):** kdyby to byly disky pergamenu naskládané na sobě, pootočení spodního disku otočí i všechny disky nad ním. Největší disk leží dole a je z něj vidět jen vnější prstenec; samostatně se dá pootočit jen ten nejhořejší. Nastavení pomůcky by pak nebyla čtyři nezávislá čísla, ale pootočení každého disku proti disku pod ním.
 - **Kde to zkoušet dál:** v textu. Znak navíc na začátku řádku je `y`, `d`, `s`, `t`, `p`; konce slov jsou `y`, `n`, `l`, `r`, `o`, `s`, `d`. Jsou to dvě různé zásoby a obě na listu jsou; jestli jsou to dvě kola, měla by každá z těch dvou věcí v textu řídit něco jiného.
 
+#### Jsou znaky přidané před řádky znaky z kotoučů?
+
+Otázka RemoteFox (6. 10. 2026 v noci): „Co nám první písmena, co jsou přidaná před ty řádky, říkají o těch kolech? Má to nějakou korelaci s nějakým tím kotoučem?“ Rychlý počet mimo skripty, ze sloupce `letter` korpusu a z tabulky prstenců.
+
+| znak | před řádkem | před odstavcem | místo v řadě sedmnácti | ve 4. prstenci | jako značka v 1. a 3. prstenci |
+|---|---|---|---|---|---|
+| `y` | 237 | | 15. | 2× | 3× |
+| `d` | 214 | | 3. | 2× | 3× |
+| `t` | 157 | 94 | 11. | 1× | |
+| `s` | 156 | | není | 3× | 3× |
+| `p` | 37 | 182 | 9. | 1× (jako `f`) | 1× (jako `f`) |
+| `k` | | 34 | 7. | 1× | 2× |
+| `f` | | 14 | 9. | 1× | 1× |
+
+Znak navíc má 801 řádků z 3 390 a 324 odstavců ze 740.
+
+- **Všech sedm znaků je na prstencích znaků,** šest v řadě sedmnácti, `s` jen ve vnitřním prstenci. Znaky, které se před řádek nepíšou nikdy (`q`, `ch`, `sh`, `e`, `n`), na kole nejsou.
+- **Jako nález to nestačí.** Kolo nese skoro všechny jednoduché znaky písma a chybějí mu hlavně ty, které se píšou v řetízcích; že sedm znaků padne mezi třináct běžných znaků kola, vyjde náhodou zhruba jednou z dvaceti. Znaky navíc pod sebou nejdou v pořadí řady (A23) a jako stav tabulky se znak na začátku řádku u rukou 2 a 3 nechová (I42).
+- **Dvě stopy:** vysoké znaky, kterými začínají odstavce, stojí v řadě ob jedno místo (`k` 7., `p`/`f` 9., `t` 11.); a `s` stojí před řádkem 156krát, ve dvojicích značek jen na prvním místě, ve vnitřním prstenci třikrát a v řadě nikdy. Jestli jsou kola dvě, `s` patří tomu druhému.
+
 #### Co znamená střídání značek a slova: tři čtení
 
 Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: jistě to nevíme. Co je vidět, je v oddílu [Skupiny značek mezi slovy](#skupiny-znacek-mezi-slovy): jedenáct položek „skupina značek, pak jedno až šest slov“, dvojice `o d` a `s y` na stejném paprsku ve dvou prstencích, a slova za skupinou častěji na `s`.
