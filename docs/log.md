@@ -3741,3 +3741,11 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - průměr / po směru švu / náhodou (5 000 rozdání), po podobách (psaný / očištěný / opatrný / volný / samostatná slova): +0,847 / 10 / 0,00 %; +0,854 / 10 / 0,00 %; +0,533 / 10 / 0,00 %; +0,608 / 9 / 0,24 %; +0,614 / 10 / 0,00 %. Jen po slovech o třech a víc znacích: +0,850 / +0,867 / +0,486 / +0,590 / +0,712 (0,00 až 0,98 %).
 - první značka (8 položek): −0,41 až −0,78 (74 až 88 %). Poslední znak slova před skupinou (16): +0,01 až +0,21 (2,4 až 12,5 %). Poslední značka jen tam, kde se od toho znaku liší (8 až 10): +0,43 až +0,84 (0,00 až 4,72 %).
 - → značka se k dalšímu slovu chová jako konec slova; bez značky to nevyjde.
+
+### Pomůcka podle teorie kola na krátkém textu (`scripts/wheel_device_trial.py`, `data/wheel_device_trial_run.txt`; FAKTA I39; hlavní relace)
+
+- latina 12 000 slov, jak je psán (návaznost / šev / konec → jádro / deset nejčastějších / měr z 36): kus B 0,002 / 0,247 / 0,069 / 0,234 / 34; slabika vlastní políčko 0,038 / 0,001 / −0,050 / 0,146 / 13; slabika 68 políček 0,012 / 0,004 / −0,010 / 0,347 / 5; slabika málo 0,031 / 0,001 / −0,041 / 0,212 / 11; slabika stojí 0,496 / 0,011 / 0,016 / 0,219 / 9; slovo vlastní 0,004 / 0,001 / −0,071 / 0,093 / 16; slovo stojí 0,100 / 0,003 / −0,047 / 0,157 / 15; slovo 68 políček 0,001 / 0,002 / −0,013 / 0,347 / 7.
+- italština 12 000 slov, jak je psán: slabika vlastní 0,017 / 0,003 / −0,051 / 0,159 / 13; slabika stojí 0,395 / 0,009 / 0,008 / 0,250 / 10; slovo vlastní 0,011 / 0,006 / −0,068 / 0,111 / 17; slovo stojí 0,049 / 0,001 / −0,031 / 0,205 / 16.
+- na samostatná slova, 12 000 slov, měr z 36: kus B 35; slabika vlastní 18 (latina) a 21 (italština); málo 15 a 17; stojí 12 a 15; slovo vlastní 15 a 15; 68 políček 7 až 8.
+- čtení zpět: vlastní políčko 100 %; 68 políček slabika 53 až 64 %, slovo 34 až 51 %.
+- → otáčení schová pořadí řeči; šev a vazbu na jádro nedělá.
