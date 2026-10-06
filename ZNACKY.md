@@ -220,6 +220,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Začíná a končí slovo za značkami těmi značkami? | Ne: u 1 položky z 15. | při zamíchání stejně nebo víc 30 % | I24 | tamtéž |
 | Je f66r slovník znak ↔ slovo? | Slabé. Slovo končí znakem u sebe 4krát z 15, tím nebo znakem pod ním 5krát, začíná jím 1krát. Glosa k textu to není a slovník „jeden znak = jedno slovo“ taky ne. Nejbližší čtení je tabulka příkladů ke značkám. | táž slova rozdaná znovu mezi svá místa: 1,66 (stejně nebo víc 3,3 %), 2,19 (2,0 %), 1,74; je to osm měr na patnácti slovech, takže 2 až 3 % u jedné míry není nález | I25 | [zápis](#je-f66r-slovnik-znak-slovo) |
 | Co říkají položky „značky a slovo“ na f57v? | Slovo ze značek složené není a značky ho viditelně neurčují. Vyšly dvě věci, viz pod tabulkou. | značky rozdané znovu mezi položky; slova nahrazená náhodnými stejné délky; 32 pravidel, přes sto porovnání; bez recenze | I31 | [zápis](#co-rikaji-polozky-znacky-a-slovo-na-f57v) |
+| Jsou dvojice značek záměna „piš druhý znak místo prvního“? | Na okraji slova ne. Druhý znak dvojice je u pěti z osmi znak konce slova (`g`, `y`, `r`, `r`, `l`), první je častěji znak začátku; `ar` a `ol` jsou samy běžná slova. | podíl druhů slov s dvojčetem proti všem dvojicím běžných znaků, pět podob textu: na začátku nejvýš `l` → `o` (19. až 32. z 323 až 513), na konci `s` → `y` (8. až 15. z 190 až 324), obojí záměna za nejběžnější začátek a konec; jen záměna jednoho znaku na okraji, bez zasazené kontroly | I37 | [zápis](#prohlidka-skenu-f57v-a-pet-hypotez-z-ni) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -582,6 +583,31 @@ Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po čá
 - **Slovo hned za skupinou začíná v prvním prstenci na `s` nebo `sh` u 6 z 11 skupin** (`sal`, `soeos`, `soefchees`, `sos`, `shkeal`, `sher`), ostatní slova prstence u 2 z 23 (`sh`, `sar`); při náhodném rozdání stejně nebo víc v 0,7 % případů. Pravidlo vzniklo po prohlédnutí, je to jedna míra z mnoha možných, a ve třetím prstenci neplatí (0 ze 6).
 - **Tři čtení.** (a) Heslo a pod ním slova: dvojice je nadpis výseče a rejstřík je sdílený mezi prstenci. (b) Nastavení zapsané uvnitř textu: kruh nemá začátek řádku, takže to, co se jinde píše jako znak před prvním slovem řádku, stojí tady mezi slovy, a dva znaky jsou dvě části stavu. (c) Znak odlomený od slova za sebou. Čtení (c) položky nepodporují (I31). Pro (a) mluví dvojice na stejném paprsku ve dvou prstencích; pro (b) to, že skupina končí stejným znakem jako slovo před ní u 3 z 11 skupin prstence (`defo` `f o`, `yty` `s y`, `okal` `d o l`; s f66r 7 z 29, I31), a slova na `s`.
 - **Co by rozhodlo:** na listu samém je to dvacet položek a víc z nich nevytáhneme. Čtení (b) má důsledek mimo list: v kruhových textech jiných stránek by jednotlivé znaky mezi slovy měly stát taky a slovo za nimi by se mělo chovat jako první slovo řádku. Podíl jednotlivých znaků je ale na f57v výjimečný (32 % kusů proti mediánu 3 % jinde, I24), takže je na to málo materiálu.
+
+**Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?** Otázka RemoteFox (6. 10. 2026): „Ty dvojice písmen nejsou náhodou podezřelé k nějaké substituci, nebo co nám říkají? Jsou to ta písmena používaná jen na začátcích?“ Na obrázku jsou skupiny značek červeně, první slovo za nimi žlutě a modrá čára spojuje dvojice, které stojí v prvním i třetím prstenci na jednom paprsku.
+
+![Skupiny jednotlivých znaků v prvním a třetím prstenci f57v a první slovo za nimi](images/znacky/f57v_dvojice.jpg)
+
+Kde znaky značek stojí ve slovech běžného textu (podíl výskytů znaku; text, jak je psán, a v závorce rozsah přes ostatní čtyři podoby):
+
+| znak | kolikrát | na začátku slova | na konci slova | kde ve dvojicích |
+|---|---|---|---|---|
+| `o` | 22 337 | 31 % (33 až 39) | 5 % | první v `o d`, `o k`; druhý ve `f o`, `l o` |
+| `d` | 11 861 | 27 % (26 až 38) | 4 % (5 až 10) | druhý v `o d`; první v `d o l` |
+| `f` | 353 | 30 % (28 až 44) | 5 % | první ve `f o` |
+| `s` | 2 257 | 39 % (33 až 39) | 36 % | první v `s y` |
+| `a` | 12 854 | 14 % (14 až 27) | 0 % | první v `a r` |
+| `l` | 9 477 | 13 % (2 až 13) | 56 % (56 až 77) | první v `l g`, `l o`; poslední v `d o l` |
+| `y` | 16 106 | 9 % | 87 % (88 až 90) | druhý v `s y` |
+| `r` | 6 543 | 5 % (1 až 5) | 77 % (77 až 87) | druhý v `a r`, `v r` |
+| `g` | 121 | 2 % | 84 % | druhý v `l g`; po očištění textu z něj zmizí |
+| `k` | 9 191 | 13 % (13 až 27) | 1 % | druhý v `o k` |
+| `v` | 1 | | | první ve `v r`; text ho nepoužívá |
+
+- **Nejsou to jen znaky ze začátků.** Druhý znak dvojice je znak konce slova u pěti dvojic z osmi (`g`, `y`, `r`, `r`, `l`); první znak je častěji znak začátku (`o`, `f`, `s`, `d`), ale ne vždy (`l`, `a`, `v`). Čtení „první znak je začátek slova, druhý jeho konec“ sedí čistě na `s y`, na `d o l` a napůl na `a r` a `v r`; `f o` jsou dva začátky a `l g` dva konce.
+- **Dvě dvojice jsou samy běžná krátká slova:** `ar` stojí v textu 331krát (po řezech 528 až 815krát), `ol` z trojice `d o l` 531krát (946 až 1 760krát). Ostatní jako slova skoro nestojí (`sy` 35, `lo` 20, `do` 14, `od` 7, `ok` 7, `lg` 1, `fo` 0).
+- **Jako záměna „piš druhý místo prvního“ na okraji slova nevycházejí.** Počítal se podíl druhů slov, které mají dvojče lišící se jen tou záměnou na začátku nebo na konci, proti témuž podílu u všech uspořádaných dvojic běžných znaků. Na začátku slova je nejvýš `l` → `o` (19. až 32. z 323 až 513 dvojic ve čtyřech podobách z pěti; 43 % druhů na `l-` má dvojče na `o-`), ostatní dvojice jsou uprostřed pořadí. Na konci je nejvýš `s` → `y` (8. až 15. z 190 až 324 dvojic; 40 až 47 % druhů na `-s` má dvojče na `-y`) a `o` ↔ `d` (14. až 38.). Všechno tři je vysoko, ale `o-` je nejběžnější začátek a `-y` nejběžnější konec vůbec, takže dvojče s nimi má skoro cokoli.
+- **Meze.** Zkouší jen záměnu jednoho znaku na okraji slova. Pravidlo, které mění kus slova (`qo-` → `y-`), nevidí, a pravidlo platné jen v některém stavu taky ne. `g`, `v`, `x` jsou v textu tak vzácné, že o nich test neříká nic. Bez zasazené kontroly a bez recenze (I37).
 
 ### Jiná vysvětlení týchž věcí
 

@@ -3727,3 +3727,10 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - kusů / různých: prstenec 1 54 / 44, prstenec 2 68 / 18, prstenec 3 31 / 29, prstenec 4 35 / 23.
 - prstenec 1: 11 skupin jednotlivých znaků, rozestupy 11 až 62°; konec skupiny = konec slova před ní u 3 z 11; slovo hned za skupinou na `s`/`sh` 6 z 11, ostatní slova 2 z 23 (hypergeometricky stejně nebo víc 0,69 %; pravidlo po prohlédnutí).
 - → hypotézy, ne výsledek; zapsáno ve `ZNACKY.md`, oddíl Prohlídka skenu f57v a pět hypotéz z ní.
+
+### Dvojice značek na f57v jako záměna (`scripts/f57v_mark_pairs.py`, `data/f57v_mark_pairs_run.txt`; FAKTA I37; hlavní relace)
+
+- kde znak stojí ve slovech, text jak je psán (začátek / konec): `o` 31,4 / 4,5 %; `d` 27,3 / 4,4; `f` 30,3 / 4,8; `s` 38,9 / 36,1; `a` 14,0 / 0,4; `l` 13,1 / 55,5; `y` 9,2 / 86,6; `r` 5,3 / 77,0; `g` 1,7 / 84,3; `k` 13,0 / 0,8; `v` jednou v celém textu.
+- jako slovo: `ar` 331 / 353 / 815 / 663 / 528 (psaný / očištěný / opatrný řez / volný řez / samostatná slova); `ol` 531 / 611 / 1 760 / 1 695 / 946; `sy` 35 až 53.
+- dvojčata po záměně, místo mezi všemi dvojicemi běžných znaků (pět podob): začátek `l` → `o` 31. z 513 / 30. z 360 / 32. z 323 / 250. z 324 / 19. z 360; konec `s` → `y` 12. z 324 / 8. z 200 / 8. z 200 / 15. z 190 / 8. z 200; konec `o` → `d` 30. / 20. / 15. / 18. / 14.
+- → žádná dvojice nevyčnívá jinak než záměnou za nejběžnější začátek (`o-`) nebo konec (`-y`). Bez zasazené kontroly.

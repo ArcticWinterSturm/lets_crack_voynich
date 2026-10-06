@@ -1,0 +1,164 @@
+groups of single glyphs and the words after them
+  ring 1  [v]  308.2-310.1  sal
+  ring 1  [y]  319.2-321.0  soeos vs ar okees
+  ring 1  [o d]  351.2-355.4  soefchees
+  ring 1  [l g]    6.0- 13.9  sos okey defo
+  ring 1  [f o]   37.0- 41.8  rkedam sh ofol sar ddal yty
+  ring 1  [s y]   96.2-101.9  daiir otey dshdy dkals oty pchchy
+  ring 1  [a r]  158.6-164.2  opaiin dal karody
+  ring 1  [v r]  195.5-200.2  okeey daram qokar okal okal
+  ring 1  [d o l]  248.2-256.4  shkeal dy das
+  ring 1  [o k]  281.6-287.4  sher
+  ring 1  [s]  297.6-299.6  aiin
+  ring 3  [o d]  355.6-  4.0  okeeod
+  ring 3  [l o]   21.7- 28.9  lkeeol dkedar yf aros
+  ring 3  [s y]   90.8- 99.0  chedaiin
+  ring 3  [k]  124.2-128.4  eeety
+  ring 3  [x]  146.8-150.5  deeodal vo tchor ch' kedar dal
+  ring 3  [@172;]  233.2-237.1  daiin aiin otal daro
+  ring 3  [v]  292.4-295.6  
+
+=== written: 34863 words, 7022 kinds
+  where the glyph stands in words (share of its occurrences)
+  glyph     times   start     end  inside   alone
+  @172;         0
+  a         12854   14.0%    0.4%   85.5%    0.0%
+  d         11861   27.3%    4.4%   67.9%    0.4%
+  f           353   30.3%    4.8%   64.6%    0.3%
+  g           121    1.7%   84.3%    4.1%    9.9%
+  k          9191   13.0%    0.8%   86.1%    0.1%
+  l          9477   13.1%   55.5%   29.7%    1.7%
+  o         22337   31.4%    4.5%   63.4%    0.7%
+  r          6543    5.3%   77.0%   15.6%    2.1%
+  s          2257   38.9%   36.1%   11.3%   13.7%
+  v             1  100.0%    0.0%    0.0%    0.0%
+  x            21   28.6%   33.3%   38.1%    0.0%
+  y         16106    9.2%   86.6%    2.6%    1.6%
+  the pair as a swap: kinds with a twin / kinds, and the place among all ordered pairs of common glyphs
+  pair      as a word  start a>b            start b>a            end a>b              end b>a
+  a r             331  3/255 354. of 513    3/111 311. of 513    1/28 98. of 324      1/992 228. of 324  
+  d o              14  87/511 149. of 513   87/1326 243. of 513  65/287 38. of 324    65/257 30. of 324  
+  f o               0  19/79 95. of 513     19/1326 340. of 513  4/14 (few)           4/257 140. of 324  
+  l g               1  0/339 412. of 513    0/1 (few)            29/808 97. of 324    29/84 17. of 324   
+  l o              20  147/339 31. of 513   147/1326 192. of 513  20/808 122. of 324   20/257 68. of 324  
+  o d               7  87/1326 243. of 513  87/511 149. of 513   65/257 30. of 324    65/287 38. of 324  
+  o k               7  60/1326 275. of 513  60/317 137. of 513   5/257 135. of 324    5/21 35. of 324    
+  o l             531  147/1326 192. of 513  147/339 31. of 513   20/257 68. of 324    20/808 122. of 324 
+  s y              35  45/254 144. of 513   45/503 213. of 513   165/391 12. of 324   165/2679 77. of 324
+  v r               0  1/1 (few)            1/111 360. of 513    0/0 (few)            0/992 239. of 324  
+
+=== clean: 34390 words, 6386 kinds
+  where the glyph stands in words (share of its occurrences)
+  glyph     times   start     end  inside   alone
+  @172;         0
+  a         12697   14.4%    0.4%   85.1%    0.0%
+  d         11555   26.1%    4.6%   69.0%    0.4%
+  f           325   28.3%    4.6%   66.8%    0.3%
+  g             0
+  k          9029   12.8%    0.8%   86.4%    0.1%
+  l          9421   13.1%   55.7%   29.4%    1.8%
+  o         22076   32.9%    4.5%   61.9%    0.7%
+  r          6480    5.2%   77.3%   15.3%    2.1%
+  s          2070   34.7%   38.8%   11.5%   15.0%
+  v             0
+  x             0
+  y         15615    7.9%   87.9%    2.5%    1.7%
+  the pair as a swap: kinds with a twin / kinds, and the place among all ordered pairs of common glyphs
+  pair      as a word  start a>b            start b>a            end a>b              end b>a
+  a r             353  3/225 305. of 360    3/106 277. of 360    1/26 65. of 200      1/915 170. of 200  
+  d o              14  79/450 122. of 360   79/1276 223. of 360  60/275 24. of 200    60/236 20. of 200  
+  f o               0  16/70 94. of 360     16/1276 307. of 360  4/12 (few)           4/236 97. of 200   
+  l g               0  0/333 337. of 360    0/0 (few)            0/774 179. of 200    0/0 (few)          
+  l o              20  147/333 30. of 360   147/1276 166. of 360  20/774 84. of 200    20/236 46. of 200  
+  o d               7  79/1276 223. of 360  79/450 122. of 360   60/236 20. of 200    60/275 24. of 200  
+  o k               7  59/1276 249. of 360  59/298 111. of 360   5/236 93. of 200     5/19 (few)         
+  o l             611  147/1276 166. of 360  147/333 30. of 360   20/236 46. of 200    20/774 84. of 200  
+  s y              35  26/213 155. of 360   26/424 224. of 360   153/364 8. of 200    153/2436 54. of 200
+  v r               0  0/0 (few)            0/106 337. of 360    0/0 (few)            0/915 179. of 200  
+
+=== careful: 40656 words, 4048 kinds
+  where the glyph stands in words (share of its occurrences)
+  glyph     times   start     end  inside   alone
+  @172;         0
+  a         12697   27.3%    0.4%   72.2%    0.1%
+  d         11555   31.7%   10.4%   56.7%    1.2%
+  f           325   35.1%    6.5%   57.5%    0.9%
+  g             0
+  k          9029   23.8%    2.6%   73.5%    0.1%
+  l          9421    1.5%   76.1%    8.2%   14.1%
+  o         22076   36.4%    6.6%   55.7%    1.3%
+  r          6480    0.6%   86.5%    5.3%    7.5%
+  s          2070   33.0%   35.0%    8.2%   23.8%
+  v             0
+  x             0
+  y         15615    7.3%   89.4%    1.0%    2.3%
+  the pair as a swap: kinds with a twin / kinds, and the place among all ordered pairs of common glyphs
+  pair      as a word  start a>b            start b>a            end a>b              end b>a
+  a r             815  0/106 302. of 323    0/17 (few)           1/25 67. of 200      1/512 167. of 200  
+  d o              17  63/254 73. of 323    63/804 184. of 323   47/191 22. of 200    47/152 15. of 200  
+  f o               0  16/62 69. of 323     16/804 273. of 323   3/12 (few)           3/152 97. of 200   
+  l g               0  0/90 302. of 323     0/0 (few)            0/454 176. of 200    0/0 (few)          
+  l o               7  37/90 32. of 323     37/804 233. of 323   9/454 95. of 200     9/152 61. of 200   
+  o d              79  63/804 184. of 323   63/254 73. of 323    47/152 15. of 200    47/191 22. of 200  
+  o k               7  56/804 195. of 323   56/228 75. of 323    3/152 97. of 200     3/17 (few)         
+  o l            1760  37/804 233. of 323   37/90 32. of 323     9/152 61. of 200     9/454 95. of 200   
+  s y              39  26/98 66. of 323     26/307 178. of 323   102/253 8. of 200    102/1586 55. of 200
+  v r               0  0/0 (few)            0/17 (few)           0/0 (few)            0/512 176. of 200  
+
+=== loose: 42401 words, 3210 kinds
+  where the glyph stands in words (share of its occurrences)
+  glyph     times   start     end  inside   alone
+  @172;         0
+  a         12697   22.6%    0.7%   76.4%    0.4%
+  d         11555   38.4%    7.6%   52.6%    1.4%
+  f           325   43.7%    3.1%   48.6%    4.6%
+  g             0
+  k          9029   27.1%    0.7%   71.5%    0.6%
+  l          9421    1.7%   77.1%    7.8%   13.4%
+  o         22076   38.9%    6.2%   52.9%    2.1%
+  r          6480    1.1%   86.3%    6.0%    6.7%
+  s          2070   38.7%   35.9%    4.4%   20.9%
+  v             0
+  x             0
+  y         15615    9.0%   88.6%    0.5%    1.9%
+  the pair as a swap: kinds with a twin / kinds, and the place among all ordered pairs of common glyphs
+  pair      as a word  start a>b            start b>a            end a>b              end b>a
+  a r             663  0/67 250. of 324     0/46 250. of 324     2/21 60. of 190      2/407 128. of 190  
+  d o              21  95/207 60. of 324    95/647 151. of 324   66/219 28. of 190    66/145 18. of 190  
+  f o               2  30/50 37. of 324     30/647 209. of 324   1/4 (few)            1/145 120. of 190  
+  l g               0  0/128 250. of 324    0/0 (few)            0/365 165. of 190    0/0 (few)          
+  l o               0  0/128 250. of 324    0/647 250. of 324    13/365 82. of 190    13/145 63. of 190  
+  o d              22  95/647 151. of 324   95/207 60. of 324    66/145 18. of 190    66/219 28. of 190  
+  o k              25  82/647 162. of 324   82/157 47. of 324    1/145 120. of 190    1/5 (few)          
+  o l            1695  0/647 250. of 324    0/128 250. of 324    13/145 63. of 190    13/365 82. of 190  
+  s y              43  39/118 90. of 324    39/295 158. of 324   111/236 15. of 190   111/1065 58. of 190
+  v r               0  0/0 (few)            0/46 250. of 324     0/0 (few)            0/407 165. of 190  
+
+=== standing: 38717 words, 3732 kinds
+  where the glyph stands in words (share of its occurrences)
+  glyph     times   start     end  inside   alone
+  @172;         0
+  a         12697   18.7%    0.4%   80.9%    0.0%
+  d         11555   30.9%    4.6%   62.8%    1.8%
+  f           325   33.2%    4.6%   61.8%    0.3%
+  g             0
+  k          9029   17.7%    1.3%   79.8%    1.2%
+  l          9421    9.5%   68.7%   15.6%    6.2%
+  o         22076   36.0%    5.9%   56.3%    1.8%
+  r          6480    3.9%   85.0%    6.9%    4.2%
+  s          2070   34.8%   37.5%    6.6%   21.1%
+  v             0
+  x             0
+  y         15615    7.3%   89.5%    0.5%    2.7%
+  the pair as a swap: kinds with a twin / kinds, and the place among all ordered pairs of common glyphs
+  pair      as a word  start a>b            start b>a            end a>b              end b>a
+  a r             528  0/93 335. of 360     0/23 335. of 360     1/26 71. of 200      1/499 165. of 200  
+  d o              31  62/191 67. of 360    62/773 212. of 360   41/168 22. of 200    41/123 14. of 200  
+  f o               0  14/69 109. of 360    14/773 301. of 360   3/12 (few)           3/123 94. of 200   
+  l g               0  0/114 335. of 360    0/0 (few)            0/429 175. of 200    0/0 (few)          
+  l o              34  69/114 19. of 360    69/773 200. of 360   10/429 97. of 200    10/123 50. of 200  
+  o d               7  62/773 212. of 360   62/191 67. of 360    41/123 14. of 200    41/168 22. of 200  
+  o k              37  55/773 225. of 360   55/170 68. of 360    2/123 103. of 200    2/9 (few)          
+  o l             946  69/773 200. of 360   69/114 19. of 360    10/123 50. of 200    10/429 97. of 200  
+  s y              53  24/98 91. of 360     24/287 210. of 360   103/236 8. of 200    103/1411 55. of 200
+  v r               0  0/0 (few)            0/23 335. of 360     0/0 (few)            0/499 175. of 200  
