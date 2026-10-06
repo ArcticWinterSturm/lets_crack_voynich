@@ -8,7 +8,11 @@ page switches between the scan and the transliteration. A pointer shows one radi
 stands what each ring has on that radius, read from the table of the rings measured on the scan
 (data/f57v_prstence.tsv).
 
-Under the wheel is the device of the trials (wheel_device_step2.py, FAKTA I39): a sentence typed in is cut
+Under the wheel the manuscript is read by the drawn wheel: a line of the manuscript is typed in or chosen,
+every glyph (or word, or the last glyph of a word) is looked up on one ring, and what the other rings have
+on that radius is written out, with the rings as they are turned. Turning is the only setting.
+
+Folded under that is the device of the trials (wheel_device_step2.py, FAKTA I39): a sentence typed in is cut
 into syllables and written by the device, unit by unit, with the state shown. It is the device of the trial,
 not the drawn wheel read literally: the ring of words is the rests of language B, commonest first, a syllable
 has the place of its rank in Caesar (an unknown syllable gets a place behind them), and only the order of the
@@ -28,6 +32,7 @@ import math
 import corpus
 import metrics
 import quickjs
+import label_pages
 import f57v_drawing
 import wheel_device_trial as trial
 import wheel_device_step2 as device
@@ -47,6 +52,8 @@ SIDE = 1240
 SCALE = SIDE / (2 * OUTER)
 RING_WORDS = 2400
 SENTENCE = "gallia est omnis divisa in partes tres quarum unam incolunt belgae"
+SAMPLE_PAGES = ("f1r", "f49v", "f57r", "f58r", "f66r", "f75r", "f78r", "f103r", "f108v")
+SAMPLE_LINES = 3
 
 CORE = """
 const data = __DATA__;
@@ -56,15 +63,34 @@ const VOWELS = "aeiouy";
 
 function norm(angle) { return ((angle % 360) + 360) % 360; }
 
-function standing(key, angle, turned) {
+function standing(key, angle, turned, gap) {
   const ring = data.items[key];
   if (!ring) return "";
   const at = norm(angle - turned);
   const hit = ring.filter(([text, from, to]) => norm(at - from) <= norm(to - from));
   if (hit.length) return hit.map(item => item[0]).join(" ");
+  if (gap !== undefined) return gap;
   const next = ring.map(([text, from]) => [norm(from - at), text]).sort((a, b) => a[0] - b[0])[0];
   const last = ring.map(([text, from, to]) => [norm(at - to), text]).sort((a, b) => a[0] - b[0])[0];
   return `(mezi ${last[1]} a ${next[1]})`;
+}
+
+function reading(text, mode, from, turns, ray) {
+  const words = text.trim().split(/[\\s.,]+/).filter(word => word);
+  const rows = [];
+  words.forEach((word, index) => {
+    const glyphs = word.match(GLYPH) || [];
+    const tokens = mode === "word" ? [word] : mode === "last" ? glyphs.slice(-1) : glyphs;
+    tokens.forEach((token, place) => {
+      const met = data.items[from].filter(item => item[0] === token || (token === "p" && item[0] === "f") || (token === "f" && item[0] === "p"))
+        .map(item => norm(item[1] + norm(item[2] - item[1]) / 2 + turns[from]))
+        .sort((a, b) => norm(a - ray) - norm(b - ray));
+      const row = {word, token, opens: place === 0, index, angle: met.length ? met[0] : null, read: {}};
+      for (const key of Object.keys(data.items)) row.read[key] = met.length && key !== from ? standing(key, met[0], turns[key], "·") : "";
+      rows.push(row);
+    });
+  });
+  return rows;
 }
 
 function syllables(word) {
@@ -160,7 +186,16 @@ PAGE = """<!doctype html>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
 
-<h2>Pomůcka z pokusu: napiš větu</h2>
+<h2>Čti rukopis kolem</h2>
+<p>Vstup je text rukopisu (EVA), výstup to, co z nakresleného kola vypadne. Každý znak vstupu se najde na zvoleném prstenci (z jeho čtyř výskytů ten první od paprsku po směru hodin) a vypíše se, co na tom místě stojí v ostatních prstencích, tak jak jsou právě natočené. <b>Nastavení je otáčení:</b> toč prstenci nebo paprskem a výstup se mění. „·“ znamená mezeru mezi kusy, „–“ znak, který na prstenci není.</p>
+<p><input id="voynich" value="__VOYNICH__" style="width: min(90vw, 50em); font-size: 1em; font-family: monospace"></p>
+<p>řádek rukopisu: <select id="sample"></select>
+ hledat: <select id="mode"><option value="glyph">každý znak</option><option value="last">poslední znak slova</option><option value="word">celé slovo</option></select>
+ na prstenci: <select id="from"><option value="prstenec2">2 (řada sedmnácti)</option><option value="prstenec1">1</option><option value="prstenec3">3</option><option value="prstenec4">4</option></select></p>
+<table id="lines"></table>
+<details><summary>po znacích</summary><table id="readout"></table></details>
+
+<details><summary><b>Pomůcka z pokusu: napiš větu</b> (opačný směr, latina dovnitř)</summary>
 <p>Tohle <b>není</b> doslova nakreslené kolo, ale pomůcka, kterou jsme podle teorie kola postavily a měřily (FAKTA I39). Z listu si bere jen pořadí řady sedmnácti. Kolo slov nese nejčastější slova rukopisu bez začátku; slabika má na kole místo podle toho, jak je častá v Caesarovi. Vnější kolo je čtvrtina podle stránky, vnitřní se na začátku řádku nastaví na vymyšlený znak a po každém slově na jeho poslední znak (když v řadě je). Začátek slova se doplní podle konce slova před ním (krok 2). Řádek má devět jednotek. Klikni na řádek tabulky a druhý prstenec se natočí tak, aby znak nastavení stál na paprsku.</p>
 <p><input id="sentence" value="__SENTENCE__"></p>
 <p>stránka (čtvrtina): <select id="quarter"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select>
@@ -169,6 +204,7 @@ PAGE = """<!doctype html>
  krok 2: <select id="second"><option value="dealt">volně (jako písař)</option><option value="rule">pevné pravidlo</option><option value="none">vynechat</option></select></p>
 <p id="written"></p>
 <table id="out"></table>
+</details>
 <script>__CORE__</script>
 <script>
 const names = __NAMES__;
@@ -185,6 +221,7 @@ controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th><th>na p
   [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
   `</td><td class="read" id="read-${key}"></td></tr>`).join("");
 document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
+document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
 
 function draw() {
   for (const key of Object.keys(names)) {
@@ -194,6 +231,19 @@ function draw() {
   }
   document.getElementById("pointer").style.transform = `rotate(${ray.value}deg)`;
   document.getElementById("rayAngle").textContent = `${Number(ray.value).toFixed(1)}°`;
+  readOut();
+}
+
+function readOut() {
+  const from = document.getElementById("from").value;
+  const read = reading(document.getElementById("voynich").value, document.getElementById("mode").value, from, turn, Number(ray.value));
+  const others = Object.keys(data.items).filter(key => key !== from);
+  const cell = (row, key) => row.angle === null ? "–" : row.read[key];
+  const line = key => read.map(row => (row.opens && row.index ? "&nbsp;| " : "") + cell(row, key)).join(" ");
+  document.getElementById("lines").innerHTML = `<tr><td>vstup</td><td class="read">${read.map(row => (row.opens && row.index ? "&nbsp;| " : "") + row.token).join(" ")}</td></tr>` +
+    others.map(key => `<tr><td>${names[key]}</td><td class="read">${line(key)}</td></tr>`).join("");
+  document.getElementById("readout").innerHTML = "<tr><th>slovo</th><th>znak</th><th>úhel</th>" + others.map(key => `<th>${names[key]}</th>`).join("") + "</tr>" +
+    read.map(row => `<tr><td>${row.opens ? row.word : ""}</td><td class="read">${row.token}</td><td>${row.angle === null ? "není" : row.angle.toFixed(0) + "°"}</td>` + others.map(key => `<td class="read">${cell(row, key)}</td>`).join("") + "</tr>").join("");
 }
 
 function write() {
@@ -246,6 +296,11 @@ out.addEventListener("click", event => {
 document.getElementById("reset").addEventListener("click", () => { for (const key in turn) turn[key] = 0; draw(); });
 document.getElementById("drawn").addEventListener("change", event => wheel.classList.toggle("text", event.target.checked));
 ray.addEventListener("input", draw);
+for (const id of ["voynich", "mode", "from"]) document.getElementById(id).addEventListener("input", readOut);
+document.getElementById("sample").addEventListener("change", event => {
+  if (event.target.value) document.getElementById("voynich").value = data.samples[event.target.value];
+  readOut();
+});
 for (const id of ["sentence", "quarter", "madeUp", "turning", "second"]) document.getElementById(id).addEventListener("input", write);
 draw();
 write();
@@ -267,6 +322,7 @@ def main() -> None:
     layers = "".join(f'<div class="ring" id="{name}"><img class="scan" src="{name}.webp" alt=""><img class="drawn" src="{name}.svg" alt=""></div>' for name in CUTS)
     page = PAGE.replace("__LAYERS__", layers).replace("__CORE__", core).replace("__NAMES__", json.dumps(NAMES, ensure_ascii=False))
     page = page.replace("__CUTS__", json.dumps(CUTS)).replace("__OUTER__", str(OUTER)).replace("__SENTENCE__", SENTENCE)
+    page = page.replace("__VOYNICH__", next(iter(samples().values())))
     (FOLDER / "index.html").write_text(page)
     try_core(core)
     print(f"written: {FOLDER / 'index.html'}, {len(CUTS)} cuts of the scan and {len(CUTS)} drawings")
@@ -354,7 +410,13 @@ def device_data() -> dict:
         "row": list(trial.ROW),
         "madeUp": list(trial.MADE_UP),
         "line": trial.LINE,
+        "samples": samples(),
     }
+
+
+def samples() -> dict[str, str]:
+    pages = label_pages.read()
+    return {line.locus: " ".join("".join(word) for word in line.words) for name in SAMPLE_PAGES for line in [line for line in pages[name].lines if line.kind.startswith("P")][:SAMPLE_LINES]}
 
 
 def try_core(core: str) -> None:
@@ -366,6 +428,15 @@ def try_core(core: str) -> None:
     for second in ("dealt", "rule", "none"):
         written = engine.eval(f'encode({json.dumps(SENTENCE)}, {{quarter: 1, madeUp: "y", turning: "full", second: "{second}"}}).map(row => row.word).join(" ")')
         print(f"  {second}: {written}")
+    turns = "{prstenec1: 0, prstenec2: 0, prstenec3: 0, prstenec4: 0}"
+    assert engine.eval(f'reading("daiin", "glyph", "prstenec2", {turns}, 305).map(row => row.token).join(" ")') == "d a ii n"
+    assert engine.eval(f'reading("daiin", "glyph", "prstenec2", {turns}, 305)[1].angle') is None
+    assert engine.eval(f'reading("okal", "last", "prstenec2", {turns}, 305)[0].token') == "l"
+    assert engine.eval(f'reading("daiin", "word", "prstenec3", {turns}, 305)[0].angle') is not None
+    still = engine.eval(f'reading("qokal dar", "glyph", "prstenec2", {turns}, 305).map(row => row.read.prstenec1).join("/")')
+    turned = engine.eval('reading("qokal dar", "glyph", "prstenec2", {prstenec1: 40, prstenec2: 0, prstenec3: 0, prstenec4: 0}, 305).map(row => row.read.prstenec1).join("/")')
+    assert still != turned
+    print(f"  reading of qokal dar on ring 1: {still}; with ring 1 turned by 40: {turned}")
     assert engine.eval('encode("", {quarter: 0, madeUp: "y", turning: "small", second: "rule"}).length') == 0
     assert engine.eval('encode("xyzzy qwrtp", {quarter: 3, madeUp: "d", turning: "small", second: "dealt"}).length') > 0
 
