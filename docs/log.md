@@ -3869,3 +3869,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - rukopis, ruce 2 a 3, jak je psán, délky 2 až 7: +0,3 / −0,6 / +1,6 / +1,5 / +1,2 / +0,7; náhodná číslování −1,6 až +1,9.
 - rukopis, ruka 1, délka 3 po podobách: +2,5 / +2,9 / +3,3 / +2,5 / +3,8; náhodná číslování nejvýš +2,1 / +1,3 / +1,6 / +2,4 / +1,4.
 - → ruce 2 a 3: není; ruka 1: stopa cyklu tří, test bez síly.
+- došetření ruky 1 (`scripts/state_line_cycle_hand1.py`, `data/state_line_cycle_hand1_run.txt`), cyklus tří po podobách: +2,3 / +3,3 / +2,6 / +3,3 / +3,4, znova +2,4 / +3,1 / +3,0 / +1,5 / +3,2; 60 náhodných číslování nejvýš +3,0 / +3,1 / +2,4 / +2,4 / +2,8, stejně vysoko 2 / 1 / 0 / 6 / 0; od odstavce +1,3 / +1,7 / +2,4 / +1,9 / +1,6; půlky stránek +0,7 +0,1 / +0,8 +0,4 / +0,8 +1,4 / +0,5 +0,2 / +0,9 +1,6; třetina stránky +2,2 / +1,9 / +1,0 / +0,5 / +0,7; bloky po třech +0,3 / +0,3 / −0,2 / +1,3 / +1,2. → nepotvrzeno.
+
+### Hledání dělení archů bez hádání (`scripts/state_groups_search.py`, `data/state_groups_search_run.txt`; FAKTA I52; hlavní relace)
+
+- zasazené kolo o čtyřech, řádky rukou 2 a 3, 4 skupiny, bez nul: vlastní půlka 36,4 a 36,9, druhá 10,4 a 6,2 (z 0,0 a −0,6), shoda půlek −0,04, s pravdou +0,22 (celý text), +0,09 a −0,08 (půlky). Čtvrtina nul: z +1,7 a +2,3, shoda půlek +0,27, s pravdou −0,11, +0,47 a +0,23. Bez kola: z −0,4 a +0,4, shoda −0,06.
+- rukopis, 4 skupiny, z druhé půlky po podobách (dvě půlky): ruce 2 a 3 +1,1 +0,5 / 0,0 +0,1 / +0,1 +0,8 / +1,6 +0,7 / +1,0 −0,1; ruka 1 +0,1 +1,1 / +1,6 +0,5 / +0,1 +1,2 / −0,9 +2,2 / +0,4 +1,3.
+- → hledání nemá sílu; kolo z textu samého najít nejde.

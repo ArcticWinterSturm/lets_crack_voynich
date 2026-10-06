@@ -1,0 +1,121 @@
+a grouping of the sheets searched for in each half of the lines: its measure in its own half and in the other half (thousandths of a bit per pair), z of the other half against the groups dealt anew, and the likeness of the groupings of the two halves (adjusted Rand index)
+
+##### planted in the lines of hands 23: 1959 lines, 19 sheets
+
+  hidden wheel of four, nulls 0.0
+    2 groups | half 1: own   31.4, other   16.8, z  +0.6 | half 2: own   37.5, other    8.4, z  -0.8 | halves alike -0.05 | found in the whole text against the truth +0.08, in the halves -0.06 +0.08
+      the whole text, measure   38.8: D2 E1 F3 G2 M4 T1 T5 T6 / E2 H2 M1 M2 M3 M5 N1 Q2 T2 T3 T4
+    4 groups | half 1: own   36.4, other   10.4, z  -0.0 | half 2: own   36.9, other    6.2, z  -0.6 | halves alike -0.04 | found in the whole text against the truth +0.22, in the halves +0.09 -0.08
+      the whole text, measure   41.1: E1 M3 M5 N1 / D2 Q2 T2 T6 / E2 F3 H2 M2 T1 T5 / G2 M1 M4 T3 T4
+
+  hidden wheel of four, nulls 0.25
+    2 groups | half 1: own   32.4, other    5.7, z  +0.1 | half 2: own   22.9, other   15.5, z  +0.9 | halves alike -0.03 | found in the whole text against the truth -0.03, in the halves +0.08 -0.04
+      the whole text, measure   15.5: D2 E2 F3 G2 M2 M3 M4 M5 Q2 T2 T4 T5 / E1 H2 M1 N1 T1 T3 T6
+    4 groups | half 1: own   39.3, other   14.5, z  +1.7 | half 2: own   33.0, other   24.1, z  +2.3 | halves alike +0.27 | found in the whole text against the truth -0.11, in the halves +0.47 +0.23
+      the whole text, measure   23.0: E1 M2 N1 T6 / E2 M1 M3 T2 / D2 H2 M4 M5 T1 T3 T4 / F3 G2 Q2 T5
+
+  no wheel, the table by the last glyph alone
+    2 groups | half 1: own   57.1, other   28.2, z  -0.3 | half 2: own   52.5, other   29.9, z  -1.0 | halves alike -0.04
+      the whole text, measure   61.2: D2 F3 G2 M3 M4 Q2 T6 / E1 E2 H2 M1 M2 M5 N1 T1 T2 T3 T4 T5
+    4 groups | half 1: own   57.1, other   28.2, z  -0.4 | half 2: own   56.2, other   29.1, z  +0.4 | halves alike -0.06
+      the whole text, measure   62.1: F3 Q2 T6 / D2 E1 E2 G2 H2 M1 M2 M4 M5 N1 T1 T2 T3 T4 T5 /  / M3
+
+##### planted in the lines of hands 1: 1250 lines, 27 sheets
+
+  hidden wheel of four, nulls 0.0
+    2 groups | half 1: own   20.5, other   -2.7, z  -0.3 | half 2: own   39.7, other  -11.5, z  +0.3 | halves alike -0.04 | found in the whole text against the truth -0.00, in the halves +0.05 +0.01
+      the whole text, measure   21.4: A1 A2 A4 B2 B3 B4 C1 C2 C4 D1 D4 E3 G1 G3 O2 Q1 S2 / A3 B1 C3 D3 E4 F2 F4 G4 O1 S1
+    4 groups | half 1: own   37.3, other   10.8, z  +1.5 | half 2: own   51.0, other  -13.9, z  -0.9 | halves alike +0.03 | found in the whole text against the truth +0.00, in the halves -0.01 -0.06
+      the whole text, measure   33.8: A1 A4 B2 B3 C1 D4 F2 G1 G3 O1 / A3 B4 D1 E3 F4 G4 S1 / E4 Q1 S2 / A2 B1 C2 C3 C4 D3 O2
+
+  hidden wheel of four, nulls 0.25
+    2 groups | half 1: own   13.9, other   -1.7, z  +0.4 | half 2: own   18.2, other   -8.4, z  +0.7 | halves alike +0.20 | found in the whole text against the truth -0.02, in the halves +0.05 -0.05
+      the whole text, measure   23.8: A3 B1 B2 B3 C1 C3 C4 E3 E4 F2 G3 O1 / A1 A2 A4 B4 C2 D1 D3 D4 F4 G1 G4 O2 Q1 S1 S2
+    4 groups | half 1: own   44.6, other   -1.9, z  -0.0 | half 2: own   33.0, other  -17.0, z  -1.0 | halves alike +0.06 | found in the whole text against the truth -0.05, in the halves +0.04 +0.04
+      the whole text, measure   36.7: B3 C1 C4 O1 / A1 A3 C3 F2 F4 G4 Q1 S2 / A2 B1 B2 E3 E4 G3 / A4 B4 C2 D1 D3 D4 G1 O2 S1
+
+  no wheel, the table by the last glyph alone
+    2 groups | half 1: own   29.6, other  -11.6, z  -1.3 | half 2: own   38.6, other    3.3, z  +0.3 | halves alike -0.03
+      the whole text, measure   30.1: A1 A2 C2 D4 E3 E4 G1 G3 O1 O2 / A3 A4 B1 B2 B3 B4 C1 C3 C4 D1 D3 F2 F4 G4 Q1 S1 S2
+    4 groups | half 1: own   42.4, other   -8.5, z  -0.9 | half 2: own   48.2, other   -7.8, z  -1.3 | halves alike +0.03
+      the whole text, measure   40.9: A2 B4 C2 C3 F4 G3 O2 / A3 B1 B2 B3 C1 C4 D4 E3 F2 Q1 S1 S2 / A1 D1 E4 G1 G4 O1 / A4 D3
+
+##### as written, hands 23: 1959 lines
+
+  manuscript
+    2 groups | half 1: own   28.6, other   -3.0, z  +0.8 | half 2: own    9.5, other    8.0, z  -0.1 | halves alike -0.05
+      the whole text, measure   17.7: D2 E1 G2 M1 M2 M3 M5 N1 T2 T4 / E2 F3 H2 M4 Q2 T1 T3 T5 T6
+    4 groups | half 1: own   34.4, other    0.8, z  +1.1 | half 2: own   22.8, other    9.5, z  +0.5 | halves alike -0.06
+      the whole text, measure   23.7: E2 M2 Q2 T3 T5 T6 / D2 G2 M4 T4 / F3 H2 M3 M5 T1 / E1 M1 N1 T2
+
+##### as written, hands 1: 1250 lines
+
+  manuscript
+    2 groups | half 1: own   35.6, other   21.4, z  +0.1 | half 2: own   57.7, other    0.5, z  -0.1 | halves alike -0.03
+      the whole text, measure   35.9: A1 A3 B1 B4 C1 C2 D1 D4 E3 Q1 S1 S2 / A2 A4 B2 B3 C3 C4 D3 E4 F2 F4 G1 G3 G4 O1 O2
+    4 groups | half 1: own   48.1, other   20.2, z  +0.1 | half 2: own   62.5, other    7.2, z  +1.1 | halves alike -0.04
+      the whole text, measure   41.1: A1 A3 B2 C1 C2 D1 D4 F4 G3 O2 S1 S2 / A2 A4 F2 G1 / B1 B3 D3 E3 Q1 / B4 C3 C4 E4 G4 O1
+
+##### cleaned, hands 23: 1959 lines
+
+  manuscript
+    2 groups | half 1: own   20.2, other    5.9, z  -0.4 | half 2: own   30.5, other   -2.0, z  +0.7 | halves alike +0.02
+      the whole text, measure   15.6: G2 H2 M1 M4 M5 N1 T2 T3 T4 / D2 E1 E2 F3 M2 M3 Q2 T1 T5 T6
+    4 groups | half 1: own   26.8, other    7.9, z  +0.0 | half 2: own   37.1, other   -4.7, z  +0.1 | halves alike -0.01
+      the whole text, measure   21.4: E2 M5 T4 / D2 E1 F3 M2 M3 Q2 T1 T3 T5 T6 / H2 / G2 M1 M4 N1 T2
+
+##### cleaned, hands 1: 1249 lines
+
+  manuscript
+    2 groups | half 1: own   22.6, other   13.5, z  +0.5 | half 2: own   52.4, other  -13.0, z  -0.5 | halves alike -0.00
+      the whole text, measure   33.5: A2 A4 B1 B3 C4 D3 E3 F2 G1 G3 O1 / A1 A3 B2 B4 C1 C2 C3 D1 D4 E4 F4 G4 O2 Q1 S1 S2
+    4 groups | half 1: own   38.8, other   20.3, z  +1.6 | half 2: own   61.8, other   -5.8, z  +0.5 | halves alike +0.00
+      the whole text, measure   42.5: A3 B1 B3 D1 D4 G3 O1 S1 S2 / A1 A4 C2 C4 E3 Q1 / C1 D3 G1 / A2 B2 B4 C3 E4 F2 F4 G4 O2
+
+##### cut carefully, hands 23: 1959 lines
+
+  manuscript
+    2 groups | half 1: own   20.0, other   13.8, z  -0.1 | half 2: own   31.9, other    3.6, z  +0.1 | halves alike -0.05
+      the whole text, measure   24.6: D2 E1 E2 F3 M1 M2 M3 M4 M5 N1 T1 T2 / G2 H2 Q2 T3 T4 T5 T6
+    4 groups | half 1: own   22.9, other   14.1, z  +0.1 | half 2: own   37.9, other    4.2, z  +0.8 | halves alike -0.04
+      the whole text, measure   28.5: F3 M2 T2 T3 / G2 M1 / D2 E1 M4 M5 Q2 T1 / E2 H2 M3 N1 T4 T5 T6
+
+##### cut carefully, hands 1: 1249 lines
+
+  manuscript
+    2 groups | half 1: own   31.1, other   18.5, z  +0.7 | half 2: own   39.6, other   -3.6, z  -0.6 | halves alike -0.03
+      the whole text, measure   34.6: A2 A3 A4 B1 B3 B4 C1 C2 C4 D1 F2 F4 G1 G4 O2 Q1 S2 / A1 B2 C3 D3 D4 E3 E4 G3 O1 S1
+    4 groups | half 1: own   47.8, other   11.1, z  +0.1 | half 2: own   47.6, other    8.1, z  +1.2 | halves alike -0.04
+      the whole text, measure   39.8: A1 A3 B1 B4 C1 C2 D1 D4 E3 E4 G3 G4 S1 / A2 C3 C4 F2 F4 G1 O2 S2 / A4 B3 Q1 / B2 D3 O1
+
+##### cut loosely, hands 23: 1959 lines
+
+  manuscript
+    2 groups | half 1: own   26.3, other   26.8, z  +0.3 | half 2: own   44.3, other    9.7, z  +0.3 | halves alike -0.03
+      the whole text, measure   33.7: D2 E2 M1 M2 M3 M4 M5 N1 T2 T3 T4 / E1 F3 G2 H2 Q2 T1 T5 T6
+    4 groups | half 1: own   30.2, other   30.2, z  +1.6 | half 2: own   45.7, other   11.0, z  +0.7 | halves alike +0.17
+      the whole text, measure   36.5: M1 T3 T5 T6 / E1 F3 N1 / D2 E2 M3 M4 M5 T2 T4 / G2 H2 M2 Q2 T1
+
+##### cut loosely, hands 1: 1249 lines
+
+  manuscript
+    2 groups | half 1: own   18.5, other   22.3, z  +0.3 | half 2: own   47.8, other   -3.5, z  +0.3 | halves alike -0.03
+      the whole text, measure   29.4: A4 B1 B3 C3 C4 D1 D3 F2 F4 G1 G3 G4 O2 Q1 S1 S2 / A1 A2 A3 B2 B4 C1 C2 D4 E3 E4 O1
+    4 groups | half 1: own   41.5, other    8.5, z  -0.9 | half 2: own   57.6, other   12.3, z  +2.2 | halves alike +0.04
+      the whole text, measure   40.0: B3 C2 C4 D1 Q1 / B1 B2 D3 / A1 B4 C3 E3 E4 G3 G4 O1 S1 / A2 A3 A4 C1 D4 F2 F4 G1 O2 S2
+
+##### standing words, hands 23: 1959 lines
+
+  manuscript
+    2 groups | half 1: own   35.2, other   -1.4, z  -0.1 | half 2: own   16.5, other   20.8, z  +1.8 | halves alike +0.18
+      the whole text, measure   29.1: D2 E1 E2 G2 H2 M1 M2 M3 M4 M5 N1 Q2 T1 T2 T4 / F3 T3 T5 T6
+    4 groups | half 1: own   39.8, other    3.0, z  +1.0 | half 2: own   26.5, other   10.4, z  -0.1 | halves alike +0.24
+      the whole text, measure   31.6: T5 / G2 M2 M3 T1 T2 / D2 E1 E2 M1 M4 M5 N1 Q2 T4 / F3 H2 T3 T6
+
+##### standing words, hands 1: 1249 lines
+
+  manuscript
+    2 groups | half 1: own   14.6, other    9.0, z  -1.4 | half 2: own   42.3, other  -15.6, z  -1.6 | halves alike -0.02
+      the whole text, measure   30.0: A2 A4 B3 C4 D1 D3 F2 G1 G4 O2 Q1 S2 / A1 A3 B1 B2 B4 C1 C2 C3 D4 E3 E4 F4 G3 O1 S1
+    4 groups | half 1: own   33.9, other   12.0, z  +0.4 | half 2: own   49.1, other    4.4, z  +1.3 | halves alike -0.04
+      the whole text, measure   36.5: A1 B2 B4 C2 D4 / A4 B1 E3 E4 G3 O1 S1 / A2 A3 C1 C4 D1 F2 F4 G1 O2 S2 / B3 C3 D3 G4 Q1

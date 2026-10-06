@@ -69,8 +69,8 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 
 ## Co se nedá rozhodnout
 
-- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42). S kolem stránky zjednodušeným na pár skupin stránek (I50) vyšlo nic, ale jen pro dělení, která jsme uměli vyjmenovat.
-- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Rozvrh po řádcích u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí, takže je to jen stopa (I51).
+- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42). S kolem stránky zjednodušeným na pár skupin stránek (I50) vyšlo nic, ale jen pro dělení, která jsme uměli vyjmenovat. Najít dělení z textu bez hádání nejde, hledání nenajde ani zasazené kolo (I52); kandidáta musí dát něco mimo text, třeba kresba na stránce, a ten se pak ověřit dá.
+- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Rozvrh po řádcích u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí a došetření ho nepotvrdilo (I51).
 - **Nastavení, nebo jen písmena?** Liší se ve dvou znacích, `q` a `a`; z listu samého to nejde (I44).
 
 Co by to posunulo, je ve spisu: [Co by rozhodlo](ZNACKY.md#co-by-rozhodlo).
