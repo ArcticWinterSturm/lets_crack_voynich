@@ -166,3 +166,6 @@ hands 23 | ain +0.31 s -0.30 qokain +0.27 chckhy -0.20 kal +0.18 dain +0.17 | qo
 hands 1  | ain +0.33 l -0.33 cheo +0.31 s -0.29 r -0.25 o +0.24 | cheo +0.38 ain +0.26 l -0.25 kchol -0.23 okeey +0.23 s -0.20
 hands 2  | chedy +0.38 qokain -0.38 cheey +0.27 chckhy +0.25 cheedy +0.24 qol -0.21 | qokain +0.40 chckhy -0.32 chedy -0.28 chey -0.26 cheedy -0.24 y -0.22
 hands 3  | dain +0.22 qokain +0.22 qokey +0.22 chal -0.22 rain +0.21 y -0.21 | chal +0.31 qokain -0.28 y +0.27 rain -0.23 l +0.23 chckhy +0.19
+
+why the forms with glued words cut are left out: the pieces of one word stay in one line
+cut carefully, hands 23: words                                                 143 classes  2336 lines | -0.681 (-27.0)  0.933 (+19.1) | -0.678 (-33.1)  0.898 (+16.8)

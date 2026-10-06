@@ -33,7 +33,7 @@ First     The first run had no coloured control and read the plain one as power.
 Text      As written and cleaned; hands 2 and 3 together and every hand apart. Free variants merged. First
           and last word of a line left out, lines with fewer than INNER inner words too. The forms with
           glued words cut are left out: the pieces of one word stay in one line, which is a balance by
-          construction (hands 2 and 3 cut carefully: -0.684, z -31).
+          construction; the last row of the output shows it for hands 2 and 3 cut carefully.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/line_composition.py > line_composition_run.txt
@@ -69,6 +69,7 @@ NULL_SHARES = (0.0, 0.25, 0.5)
 PLANTED_HANDS = ("23", "1", "2", "3")
 PLANTED_PIECES = ("ending", "beginning", "tall sign", "second glyph", "core", "core + ending")
 HANDS = ("23", "1", "2", "3")
+CUT = ("noise", "letters", "careful", "merged")
 FORMS = (
     ("as written", ("unreadable", "merged")),
     ("cleaned", ("noise", "letters", "merged")),
@@ -105,6 +106,9 @@ def main() -> None:
     for hands in HANDS:
         counted = counted_of(text(FORMS[0][1], hands), whole)
         print(f"hands {hands:<2} | {counted.most_balanced(counted.page, rng)} | {counted.most_balanced(counted.sized, rng)}", flush=True)
+
+    print("\nwhy the forms with glued words cut are left out: the pieces of one word stay in one line")
+    report("cut carefully, hands 23: words", text(CUT, "23"), whole, rng)
 
 
 def report(name: str, lines: list[Line], kind: Kind, rng: np.random.Generator) -> None:

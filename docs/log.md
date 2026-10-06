@@ -3678,7 +3678,7 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - míra: trojice vnitřních slov a b c; G tabulky (třída posledního znaku a) × (slovo c) uvnitř vrstev slova b; nula = stavy prohozené mezi trojicemi téhož b; srovnání s řádky přeházenými; zrcadlově s prvním znakem c.
 - první verze míry (trojná interakce po vyrovnání dvojných tabulek, nula švu) byla špatně: jedna tabulka pro všechny stavy vyšla −57,5 tisíciny bitu (−4,8 odchylky), ruka 3 −26,8 (−2,7). Zamíchání mění dvojné tabulky a tím vychýlení řídké G.
 - zasazená tabulka se stavem (tisíciny bitu na trojici, odchylky), řádky rukou 2 a 3: 66,1 (10,1), se čtvrtinou nul 41,8 (7,5), s polovinou 21,8 (3,5), s osmi stavy 73,9 (13,1); jedna tabulka 3,6 (0,6); vazba sousedních tvarů 30,9 proti 90,1 u jedné tabulky.
-- rukopis, jak je psán: ruce 2 a 3 8,7 (1,4), ruka 2 13,1 (1,5), ruka 3 4,7 (0,6), ruka 1 16,3 (1,7); zasazená v řádcích ruky 1 13,6 až 40,4.
+- rukopis, jak je psán: ruce 2 a 3 8,7 (1,4), ruka 2 13,1 (1,5), ruka 3 4,7 (0,6), ruka 1 16,3 (1,7); zasazená v řádcích ruky 1 13,4 až 40,4.
 - po řezu: ruce 2 a 3 19,9 až 22,7 (3,8 až 4,9), zrcadlově 14,7 až 22,6; tabulka zrcadlově −2,3 až 8,2, latina 42,7 a 46,7.
 - lamač nad slovy se stavem: stolice v řádcích rukou 2 a 3 bez nul 0,883 (5 396 / 5 152), s nulami 0,089 až 0,225 (zisk 3 053 až 3 217 = klíč, který čte jen řetěz stavů); rukopis latina 3 403 proti 3 475, 3 396, 3 387; italština 3 355 proti 3 195, 3 215, 3 340; němčina 3 705 proti 3 471, 3 388, 3 805.
 - → u rukou 2 a 3 tabulka otáčená švem s nejvýš čtvrtinou nul není; ruka 1 nerozhodnuto.
@@ -3689,5 +3689,26 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - kontroly, řádky rukou 2 a 3 (nejmenší vlastní číslo, odchylky): tabulka přes slova −0,512 (−13,3), se čtvrtinou nul −0,500 (−12,4), s polovinou −0,506 (−13,1); přečtená klíčem −0,755 (−38,8); přes koncovku −0,688 (−34,9), začátek −0,424 (−17,3), druhý znak −0,686 (−38,6), jádro −0,613 (−26,5), jádro s koncovkou −0,580 (−24,8), vysoký znak −0,119 (−4,3); latina slovo za slovo −0,541 (−18,3).
 - obarvená tabulka (tvar písmene podle koncovky rukopisu na místě): −0,459 (−3,7), se čtvrtinou nul −0,456 (−3,9); ruka 1 −3,3 / 0,2; ruka 2 −1,4 / −2,3; ruka 3 −1,2 / −3,7. → obyčejná kontrola sílu přeceňovala.
 - rukopis, jak je psán, ruce 2 a 3: slova −0,432 (−2,8), pod nulou hlídající délku −0,466 (−6,0; `qokain` proti `chckhy`, `chey`, `y`, `chedy`); koncovka −0,172 (−2,0), začátek −0,095 (−0,7), druhý znak −0,199 (−4,6), jádro −0,314 (−1,5), délka −0,172 (−5,3). Ruka 1: slova 0,0, kusy −2,1 až +1,4.
-- po opatrném řezu ruce 2 a 3 slova −0,684 (−31): kusy jednoho slova v jednom řádku; podoby po řezu vyřazeny. Pokus po odstavcích bez síly (přečtená klíčem −1,3), vyřazen.
+- po opatrném řezu ruce 2 a 3 slova −0,681 (−27,0; v prvním běhu −0,684 a −31): kusy jednoho slova v jednom řádku; podoby po řezu vyřazeny, řádek je na konci výpisu. Pokus po odstavcích bez síly (přečtená klíčem −1,3), vyřazen.
 - → koncovka, začátek a druhý znak písmeno nenesou při žádném pořadí slov v řádku; tabulka přes celá slova s volným přeházením v řádku zůstává otevřená.
+
+### Lamač tabulky „písmeno na slovo“, druhý běh (`scripts/table_solver.py`, `data/table_solver_bench.txt`, `data/table_solver_run.txt`, `data/table_solver_tail_bench.txt`, `data/table_solver_tail_run.txt`; FAKTA F27, F29; hlavní relace)
+
+- proč znovu: při přípravě běhu nad slovy bez začátku vyšla táž zasazená úloha jednou na 98 % a jednou na 0 % klíče. Hledání od teploty 1,5 je kalení, ne žíhání: časté tvary jsou od prvního průchodu zamrzlé. Průzkum (mimo projekt): teplota 1,5 / 8 / 40 najde tabulku se 30 % nul v řádcích rukou 2 a 3 v 1 / 3 / 3 startech ze tří; teplota 150 škrtá přes míru (62 až 77 % nul).
+- nové hledání: teplota 40 → 0,2, start 60 s, pět startů na zkoušce a tři na rukopisu, nejlepší podle skóre; k tomu shoda startů s nejlepším.
+- stolice, celá slova (podíl klíče): ruce 2 a 3 0,960 / 0,964 / 0,962 / 0,955 / 0,660 pro 0 / 15 / 30 / 45 / 60 % nul; ruka 1 0,916 / 0,924 / 0,921 / 0,888 / 0,643; ruka 3 0,917 / 0,915 / 0,887 / 0,580 / 0,485.
+- rukopis, celá slova (skutečný / zamíchaný se švem 2× / s rámem): ruka 1 latina 589 / 637, 636 / 640; italština 653 / 647, 678 / 639; němčina 637 / 653, 631 / 679. Ruka 2: 398 / 194, 137 / 532; 220 / 288, 236 / 129; 306 / 528, 573 / 529. Ruka 3: 675 / 714, 689 / 695; 641 / 780, 606 / 749; 747 / 762, 788 / 747.
+- stolice, slova bez začátku: ruce 2 a 3 0,980 / 0,983 / 0,981 / 0,976 / 0,962; ruka 1 0,963 / 0,967 / 0,968 / 0,950 / 0,930; ruka 3 0,964 / 0,966 / 0,954 / 0,933 / 0,773.
+- rukopis, slova bez začátku: ruka 1 445 / 433, 468 / 441; 436 / 437, 468 / 477; 457 / 467, 444 / 447. Ruka 2: 382 / 382, 367 / 359; 363 / 376, 377 / 394; 369 / 397, 390 / 397. Ruka 3: 419 / 553, 561 / 536; 364 / 406, 591 / 544; 575 / 599, 588 / 540.
+- → tabulka písmeno na slovo (i na slovo bez začátku) v pořadí řeči do 45 % nul v rukopisu není, u žádné ruky; rozhodnutá je tím i ruka 1.
+
+### Sedmá recenze ranních výsledků (`docs/pozorovani/recenze_2026-10-06_d.md`; čtyři čtenářky a sedm druhých čtení, zapsala hlavní relace)
+
+- sedm středních nálezů: 5 potvrzených (věta „uvnitř rozsahu“ u lamače; malá síla „ani jednou z devíti“; počet startů v mezích; stará věta v kartě; čísla z deseti přeházení v oddílu L), 2 vyvrácené (druhý znak v nadpisu skladby; kontroly kusů bez nul). Deset drobných.
+- → žádný závěr se neobrátil; opraveno v zápisech, FAKTA, kartě, Značkách, změnách.
+
+### Lamač po vrácení prohození slov v řádku (`scripts/table_solver.py --order`, `data/table_solver_twos_run.txt`, `data/table_solver_fours_run.txt`, `data/table_solver_backwards_run.txt`; FAKTA F30; hlavní relace)
+
+- stolice, tabulka v řádcích rukou 2 a 3 s nevráceným prohozením (podíl klíče bez nul / se 30 % nul; zisk): po dvou 0,012 / 0,230 (1 088 / 1 150), po čtyřech 0,054 / 0,329 (885 / 1 038), pozpátku 0,117 / 0,321 (965 / 821).
+- rukopis, skutečný / zamíchaný (ruka 1 latina; italština, ruka 2, ruka 3): po dvou 611 / 640; 656 / 647, 533 / 546; 534 / 545, 730 / 732; 740 / 737. Po čtyřech 652 / 605; 643 / 646, 547 / 564; 531 / 555, 680 / 720; 743 / 717. Pozpátku 614 / 608; 626 / 652, 285 / 238; 89 / 224, 704 / 752; 707 / 647.
+- → tabulka „písmeno na slovo“ psaná s prohozením slov po dvou, po čtyřech nebo pozpátku v rukopisu není (do 45 % nul).

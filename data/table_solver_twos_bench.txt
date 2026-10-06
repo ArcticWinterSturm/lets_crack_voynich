@@ -1,0 +1,3 @@
+planted table in the lines of the manuscript, the unit is the word, the words of a line twos, 5 starts of 60 s: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does
+hands 23 nulls 0.0 : right 0.012  gain   1088  true -15388  nulls found 0.75  starts 1.00 0.62 0.60 0.60 0.59 | u?t ?g uid em?is ? a
+hands 23 nulls 0.3 : right 0.230  gain   1150  true  -7738  nulls found 0.74  starts 1.00 0.63 0.58 0.58 0.55 | rit vid ?u ta ??ra m?

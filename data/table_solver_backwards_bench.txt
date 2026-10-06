@@ -1,0 +1,3 @@
+planted table in the lines of the manuscript, the unit is the word, the words of a line backwards, 5 starts of 60 s: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does
+hands 23 nulls 0.0 : right 0.117  gain    965  true  -7950  nulls found 0.05  starts 1.00 0.41 0.34 0.29 0.28 | scaus?ti euue?ma rufomaronc umre?acem asa?turverc re
+hands 23 nulls 0.3 : right 0.321  gain    821  true  -5117  nulls found 0.33  starts 1.00 0.59 0.54 0.54 0.48 | notali gneeba retaa?ae misoni esa?nd?e ?
