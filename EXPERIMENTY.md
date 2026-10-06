@@ -2342,7 +2342,7 @@ Nejmenší vlastní číslo (odchylky od zamíchaného), nula prohazuje mezi vni
 | celá slova, obarvená tabulka | −0,459 (−3,7) / −0,418 (−3,3) / −0,505 (−1,4) / −0,479 (−1,2) | |
 
 - **Kus s málo třídami.** Koncovek, začátků a druhých znaků je míň než písmen nebo zhruba tolik, takže tvar pro písmeno není z čeho vybírat a barva řádku vyvážení rozmazat nemůže. Nosič by nechal −0,42 až −0,69 (14 až 39 odchylek), rukopis má −0,07 až −0,27 (od −4,6 do +1,2). U koncovek je to naopak: největší vlastní číslo rukopisu je 0,38 až 0,57 (5 až 21 odchylek), řádky jsou koncovkami obarvené, ne vyvážené. Platí to i pro ruku 1, kde pokus o nosiči (F24) nerozhodl, a nezávisí to na pořadí slov v řádku.
-- **Druhý znak u rukou 2 a 3** má −0,199 (4,6 odchylky), u ruky 2 −0,265 (3,7); pod nulou, která hlídá délku slov, 5,6 a 5,3 odchylky. Je to třetina toho, co by nechal nosič, ale nula to není. Co ta směs je, není rozebráno.
+- **Druhý znak u rukou 2 a 3** má −0,199 (4,6 odchylky), u ruky 2 −0,265 (3,7); pod nulou, která hlídá délku slov, 5,6 a 5,3 odchylky. Je to třetina toho, co by nechal nosič, ale nula to není. Směs je u ruky 2 `o` na druhém místě (slova na `qo-`) proti `e` a `ckh` (`chedy`, `chey`, `chckhy`) a ty dvě třídy chodí spolu: je to táž dvojice jako u celých slov níž, řetězy typu `chedy qokain chedy`, ne vyvážení písmen (rozebráno mimo skript).
 - **Celá slova.** Obyčejná tabulka nechá u rukou 2 a 3 −0,512 (13,3 odchylky), i s polovinou nulových slov (−0,506; 13,1), protože nejčastější tvary nesou velký díl svého písmene. Rukopis má −0,432 (2,8). Obarvená tabulka ale dá −0,459 (3,7) a se čtvrtinou nul −0,456 (3,9), tedy tolik co rukopis. U ruky 1 a ruky 3 je slabá už obyčejná tabulka (3,6 a 4,4).
 - **Nejvyváženější směs slov v rukopisu** je u rukou 2 a 3 `ain` a `qokain` proti `s` a `chckhy`; pod nulou, která hlídá délku, `qokain` proti `chckhy`, `chey`, `y`, `chedy` (−0,466; 6,0 odchylky). Jsou to dvě známé věci: slovo psané s mezerou (`s ain` vedle `sain`) a řetězy typu `chedy qokain chedy` (F6). Dvě třídy, které chodí spolu, dají vyváženou směs stejně jako dvě, které se střídají.
 - **Délka slova je vyvážená** (−0,172; 5,3 odchylky u rukou 2 a 3): řádek se píše do okraje. Míra tedy vidí vyvážení, které v rukopisu opravdu je.
@@ -2442,36 +2442,42 @@ Odhad velikosti cribu na kruhovém textu zodiaku.
 **Soubory:** `docs/log.md`, FAKTA I8
 
 ### Najde lamač v rukopisu tabulku „písmeno na slovo“?
-Zadání RemoteFox (6. 10.): brát text jako šifru a zkusit ji dekódovat. Nejprostší šifra, která pořadí řeči schová před mírami projektu, je tabulka: každý tvar slova je vždy totéž písmeno, nebo vždy nula, a písař si mezi tvary jednoho písmene volí. Adresát ji čte tabulkou, takže tabulku jde hledat. Klíč dává každému tvaru, který stojí aspoň čtyřikrát, písmeno, nebo z něj dělá nulu. Skóre klíče je věrohodnost přečtených písmen podle trojic písmen z jiných textů téhož jazyka, plus cena tabulky a podílu nul. Hledá se žíháním, tvar po tvaru. Na začátku je každý tvar nerozhodnutý (stojí v řadě jako písmeno, které nikdo nezná); první dvě pětiny času smí být tvar písmeno nebo nerozhodnutý, potom i nula. Zisk je skóre nejlepšího klíče nad klíčem, který nečte nic, v natech. Kontrola: latinský text zapsaný tabulkou rozdanou přes tvary rukopisu do řádků rukou 2 a 3, ruky 1 a ruky 3, bez nul a s 15 a 30 % nulových slov. Nula pro rukopis: lamač se přizpůsobí čemukoli, co v textu je, i švu, takže se rukopis srovnává sám se sebou se slovy prohozenými uvnitř stránky mezi místy se stejným prvním a posledním znakem (dvě semínka) a se stejným rámem slova (jedno). Tři ruce, tři jazyky (latina, italština, němčina), text, jak je psán, pět minut na běh. Předpověď před měřením: po nočním měření pořadí (F25) nic.
+Zadání RemoteFox (6. 10.): brát text jako šifru a zkusit ji dekódovat. Nejprostší šifra, která pořadí řeči schová před mírami projektu, je tabulka: každý tvar slova je vždy totéž písmeno, nebo vždy nula, a písař si mezi tvary jednoho písmene volí. Adresát ji čte tabulkou, takže tabulku jde hledat. Klíč dává každému tvaru, který stojí aspoň čtyřikrát, písmeno, nebo z něj dělá nulu. Skóre klíče je věrohodnost přečtených písmen podle trojic písmen z jiných textů téhož jazyka, plus cena tabulky a podílu nul. Hledá se žíháním, tvar po tvaru, od teploty 40 k 0,2. Na začátku je každý tvar nerozhodnutý (stojí v řadě jako písmeno, které nikdo nezná); první dvě pětiny času smí být tvar písmeno nebo nerozhodnutý, potom i nula. Hledání se pouští několikrát od začátku, pokaždé na minutu (pětkrát na zkoušce, třikrát na rukopisu), a bere se klíč s nejlepším skóre; u každého startu se píše, jak velký díl textu čte stejně jako ten nejlepší. Zisk je skóre nejlepšího klíče nad klíčem, který nečte nic, v natech. Kontrola: latinský text zapsaný tabulkou rozdanou přes tvary rukopisu do řádků rukou 2 a 3, ruky 1 a ruky 3, bez nul a s 15, 30, 45 a 60 % nulových slov. Nula pro rukopis: lamač se přizpůsobí čemukoli, co v textu je, i švu, takže se rukopis srovnává sám se sebou se slovy prohozenými uvnitř stránky mezi místy se stejným prvním a posledním znakem (dvě semínka) a se stejným rámem slova (jedno). Tři ruce, tři jazyky (latina, italština, němčina), text, jak je psán. Předpověď před měřením: po nočním měření pořadí (F25) nic.
 
-> !! **Přepočítává se (6. 10. ráno).** Čísla níž jsou z prvního běhu: jeden start hledání na úlohu, studený začátek. Takové hledání končí ve třetině až dvou třetinách případů u nesmyslného klíče, i když v textu tabulka je; s teplejším začátkem a pěti starty najde na zkoušce i tabulky s 30 až 45 % nulových slov. Do doběhnutí nového běhu platí závěr s výhradou.
-
-**Výsledek:** **nenašel nic. Zisk na skutečném textu se od zisku na zamíchaném neliší a je několikrát menší než zisk, který na zasazené tabulce dá i nepovedený běh. Platí pro tabulku bez nul u všech tří rukou a s 15 % nul u rukou 2 a 3; těžší nuly lamač spolehlivě nenajde ani v kontrole.**
+**Výsledek:** **nenašel nic. Zisk na skutečném textu leží uvnitř rozsahu zisků na zamíchaném u všech tří rukou a tří jazyků a starty hledání se na klíči neshodnou. Zasazenou tabulku přitom lamač najde až se 45 % nulových slov v řádcích ruky 1 a rukou 2 a 3 dohromady a se 30 % v řádcích ruky 3.**
 
 Zasazená tabulka: podíl nalezeného klíče a zisk (v závorce zisk pravého klíče).
 
-| řádky | bez nul | 15 % nul | 30 % nul |
-|---|---|---|---|
-| ruce 2 a 3 | 95,8 %, 7 324 (7 224) | 96,2 %, 6 520 (6 314) | 46,9 %, 902 (4 802) |
-| ruka 1 | 91,8 %, 2 705 (2 451) | 47,9 %, 1 263 (2 090) | 42,1 %, 744 (1 601) |
-| ruka 3 | 91,8 %, 3 009 (2 703) | 82,4 %, 2 228 (2 092) | 88,1 %, 1 944 (1 545) |
+| řádky | bez nul | 15 % nul | 30 % nul | 45 % nul | 60 % nul |
+|---|---|---|---|---|---|
+| ruce 2 a 3 | 96,0 %, 7 329 (7 224) | 96,4 %, 6 503 (6 314) | 96,2 %, 5 044 (4 802) | 95,5 %, 3 681 (3 372) | 66,0 %, 1 236 (2 216) |
+| ruka 1 | 91,6 %, 2 696 (2 451) | 92,4 %, 2 310 (2 090) | 92,1 %, 1 847 (1 601) | 88,8 %, 1 542 (1 223) | 64,3 %, 837 (668) |
+| ruka 3 | 91,7 %, 2 997 (2 703) | 91,5 %, 2 430 (2 092) | 88,7 %, 1 973 (1 545) | 58,0 %, 1 052 (1 033) | 48,5 %, 930 (783) |
+
+Kde lamač tabulku najde, čtou ostatní čtyři starty stejně jako nejlepší 73 až 99 % textu; kde ji nenajde, 46 až 64 %.
 
 Rukopis: zisk na skutečném textu / na zamíchaném se švem (dvě semínka) / na zamíchaném s rámem.
 
 | | latina | italština | němčina |
 |---|---|---|---|
-| ruka 1 | 262 / 57, −28 / 171 | −47 / 168, 37 / 91 | 106 / 100, −85 / 62 |
-| ruka 2 | −87 / −147, −331 / −223 | −393 / −390, −221 / 62 | 28 / −289, −239 / −591 |
-| ruka 3 | −44 / 151, 261 / 140 | 96 / 258, −63 / 195 | 218 / 55, 89 / 339 |
+| ruka 1 | 589 / 637, 636 / 640 | 653 / 647, 678 / 639 | 637 / 653, 631 / 679 |
+| ruka 2 | 398 / 194, 137 / 532 | 220 / 288, 236 / 129 | 306 / 528, 573 / 529 |
+| ruka 3 | 675 / 714, 689 / 695 | 641 / 780, 606 / 749 | 747 / 762, 788 / 747 |
 
-- **Skutečný text má zisk −393 až 262, zamíchaný −591 až 339.** Nad všemi třemi svými zamíchanými verzemi leží skutečný text ve čtyřech případech z devíti; náhodou by to bylo průměrně 2,25 a čtyři nebo víc vyjdou v šestině případů.
-- **Zasazená tabulka dá 1 944 až 7 324, kde lamač klíč najde, a 744 až 1 263, kde ho nenajde.** I nepovedený běh na tabulce tedy získá třikrát až pětkrát víc než cokoli v rukopisu.
-- **Čtení z rukopisu nejsou text** (`?en?r?c ?sc?n?p ?s???u…`); ze zasazené tabulky lamač čte `am?cumind uit?uiu stisamicorum…` (správně `amicumind uitquiiu stisamicorum`).
-- **V klíči pro rukopis je 36 až 55 % slov nulových, v zamíchaném 32 až 56 %:** lamač se nemá čeho chytit a škrtá.
+- **Skutečný text má zisk 220 až 747, zamíchaný 129 až 788.** Nad všemi třemi svými zamíchanými verzemi neleží skutečný text ani v jednom z devíti případů.
+- **Starty se neshodnou.** Další dva starty čtou stejně jako nejlepší 46 až 69 % skutečného textu a 37 až 67 % zamíchaného; u zasazené tabulky, kterou lamač našel, je to 73 až 99 %. Shoda kolem poloviny je hlavně shoda na tom, která slova škrtnout.
+- **Zisk 600 až 750 u rukou 1 a 3 je cena škrtání, ne čtení.** Klíč pro rukopis dělá z 55 až 69 % slov nuly (pro zamíchaný text z 49 až 73 %) a stejný zisk má v textu bez pořadí. Kde zisk pravého klíče zasazené tabulky klesne na tuhle úroveň (60 % nul: 668 a 783 u rukou 1 a 3), dosah lamače končí.
+- **Zasazená tabulka** dá v řádcích ruky 1 1 542 až 2 696 (do 45 % nul) a v řádcích ruky 3 1 973 až 2 997 (do 30 % nul), tedy dvakrát až pětkrát víc než rukopis.
+- **Ruka 1**, u které nerozhodlo měření pořadí (F25) ani zkouška tabulky se stavem (I36), tu má odpověď: 589 / 653 / 637 proti 631 až 679 na zamíchaném.
+- **Čtení z rukopisu nejsou text** (`?ti?e?ti ?a?a?aa ?sa??? me???…`); ze zasazené tabulky lamač čte `am?cumind uit?uiu stisamicorum…` (správně `amicumind uitquiiu stisamicorum`).
 
-Meze. Tabulku se 30 % nul najde lamač jen někdy (v řádcích ruky 3 ano, jinde ne) a v krátké ruce 1 nezvládne už 15 % nul; pro ruku 1 tedy výsledek platí jen pro tabulku bez nul. Běžely tři jazyky, čeština, okcitánština a kastilština ne. Skutečný text má jeden běh na ruku a jazyk. Lamač hledá písmeno na slovo; dvojice písmen na slovo ani slabiky nehledá. Hledání je křehké a třikrát se přestavovalo: měkká verze (EM nad skrytým Markovovým modelem s kanálem nul, stavěná agentem) měla věrohodnost, která pravdu nepozná (z náhodného startu vystoupala nad věrohodnost pravého klíče se čtvrtinou klíče správně); tvrdé hledání, které smí škrtat od začátku, skončí se dvěma třetinami textu škrtnutými; s nulami zakázanými v první půlce času najde tabulku bez nul, ale s 15 % nul už ne. Průzkumné běhy starší verze na ruce 1 (výpisy mimo projekt) daly totéž: skutečný text 578 a 656, zamíchaný 532 až 674. Předpověď vyšla. Bez recenze.
+**První běh a co na něm bylo špatně** (`data/table_solver_bench_first.txt`, `data/table_solver_run_first.txt`). Jeden start na pět minut, teplota od 1,5. Tabulku se 30 % nul našel jen v řádcích ruky 3 (46,9 % klíče u rukou 2 a 3), u ruky 1 nezvládl už 15 % nul (47,9 %), a první zápis z toho udělal mez metody. Byla to chyba hledání. Při teplotě 1,5 jsou časté tvary od prvního průchodu zamrzlé a třetina až dvě třetiny startů skončí u klíče, který nečte nic (zisk pod nulou, žádný tvar správně); ukázalo se to, až když stejná úloha vyšla jednou na 98 % a jednou na 0 %. Rukopis dopadl v prvním běhu stejně jako teď (skutečný text −393 až 262, zamíchaný −591 až 339), jen bez síly, kterou zápis tvrdil. Ještě dřív padly dvě jiné podoby: měkká verze (EM nad skrytým Markovovým modelem s kanálem nul, stavěná agentem), jejíž věrohodnost pravdu nepozná (z náhodného startu vystoupala nad věrohodnost pravého klíče se čtvrtinou klíče správně), a tvrdé hledání, které smí škrtat od začátku a skončí se dvěma třetinami textu škrtnutými.
 
-**Soubory:** `scripts/table_solver.py`, `scripts/table_cipher_bench.py`, `data/table_solver_bench_first.txt`, `data/table_solver_run_first.txt`, FAKTA F27
+Meze. Lamač hledá jednu tabulku na ruku; tabulku, která se mění po arších nebo po oddílech, by nenašel. Hledá písmeno na slovo; dvojice písmen na slovo ani slabiky nehledá. Tři jazyky; čeština, okcitánština a kastilština neběžely. Nad 45 % nulových slov (u ruky 3 nad 30 %) nevidí nic. Ruka 2 nemá zkoušku ve vlastních řádcích, jen s rukou 3 dohromady. Pořadí řeči předpokládá: tabulku se slovy přeházenými v řádku nenajde (zkouška níž). Předpověď vyšla. Bez recenze.
+
+**Další jednotky a pořadí.** Totéž hledání běží ještě ve třech podobách; jejich výsledky se sem dopíšou, až doběhnou. **Slova bez začátku:** jednotkou je jádro s koncovkou a začátek slova (`qo`, `o`, `d`, `y`, `s`) se bere jako znak navíc, který nic nečte. Je to jedna ze stop RemoteFox a kus, u kterého pokus o nosiči u ruky 1 nerozhodl (F24). **Vrácená prohození:** před čtením se slova každého řádku vrátí z prohození po dvou (2 1 4 3), po čtyřech (3 4 1 2) nebo z obráceného pořadí; to jsou tři podoby čtení středu kola jako „prohazuj řetězce“. Zasazenou tabulku, jejíž slova někdo takhle prohodil a nikdo je nevrátil, lamač nepřečte (bez nul 1 až 12 % klíče), takže běh s vrácením má smysl. **Slova se stavem:** tabulka otáčená posledním znakem předchozího slova je hotová a zapsaná ve [Značkách](ZNACKY.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu).
+
+**Soubory:** `scripts/table_solver.py`, `scripts/table_cipher_bench.py`, `data/table_solver_bench.txt`, `data/table_solver_run.txt`, první běh `data/table_solver_bench_first.txt`, `data/table_solver_run_first.txt`, FAKTA F27
 
 ## 13. Generátory a síto faktů
 
