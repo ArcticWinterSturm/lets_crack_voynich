@@ -3847,3 +3847,9 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - znak navíc podle počtu slov řádku uvnitř odstavce: 1 slovo 3,4 % (29 řádků); 2 slova 27,1 % (59); 3 slova 23,6 % (140); 4 až 6 22,7 % (831); 7 a víc 24,1 % (2 330).
 - popisky, podobnost zbytků: rukopis +0,0774 (z +7,8); obyčejná slova +0,1361 (z +24,3); zasazené +0,1097 (z +12,7). Shoda posledních dvou znaků: rukopis +0,0097 (z +0,1); zasazené +0,0425 (z +6,0); obyčejná slova +0,0138 (z +1,9).
 - → znak navíc patří začátku kusu textu; první znak popisku klíč ke konci není.
+
+### První lamač na delším textu (`scripts/wheel_device_solver_scale.py`, `data/wheel_device_solver_scale_run.txt`; FAKTA I49; hlavní relace)
+
+- kola naplno, 12 / 24 / 48 / 96 tisíc slov: správně 6 / 5 / 5 / 4 %; entropie lamače 7,821 / 7,954 / 8,249 / 8,559, pravého kola 7,823 / 7,952 / 8,120 / 8,266; návaznost po lamači 134,8 / 210,1 / 307,1 / 442,6, zbytků 175,0 / 261,6 / 373,0 / 474,9, otevřeného textu 849,6 / 1 058,0 / 1 350,8 / 1 587,8.
+- kola málo: správně 11 / 11 / 20 / 21 %; návaznost po lamači 184,1 / 280,9 / 389,8 / 516,8, zbytků 181,1 / 259,8 / 366,0 / 474,1.
+- → víc textu nepomůže; u dlouhých textů selhává i hledání.

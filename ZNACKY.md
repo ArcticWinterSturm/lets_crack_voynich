@@ -1401,6 +1401,28 @@ Meze: jeden lamač, jedna míra, 12 000 slov; umisťují se jen zbytky psané as
 
 **Soubory:** `scripts/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`, FAKTA I41
 
+#### Stačilo by prvnímu lamači víc textu?
+
+Pokračování předchozího pokusu (I41). Lamač neuspěl na 12 000 slovech, protože měl na každé slovo kola málo svědectví. Rukopis má kolem 35 tisíc slov. Tentýž lamač na textech rostoucí délky (italština po slabikách, pomůcka s krokem 2, čtvrtina stránky známá), 12 až 96 tisíc napsaných slov.
+
+**Výsledek:** **nestačilo. Víc textu tomuhle lamači nepomůže, a u dlouhých textů selhává už hledání.**
+
+| napsaných slov | různých jednotek | kola naplno: správně přečteno | lamač / pravé kolo (bity) | kola málo: správně přečteno | lamač / pravé kolo |
+|---|---|---|---|---|---|
+| 12 000 | 1 257 | 6 % | 7,82 / 7,82 | 11 % | 7,62 / 7,70 |
+| 24 000 | 1 800 | 5 % | 7,95 / 7,95 | 11 % | 7,80 / 7,87 |
+| 48 000 | 2 326 | 5 % | 8,25 / 8,12 | 20 % | 7,98 / 8,04 |
+| 96 000 | 3 530 | 4 % | 8,56 / 8,27 | 21 % | 8,15 / 8,18 |
+
+- **Svědectví na slovo kola s délkou textu neroste:** medián různých pootočení na zbytek je 7 až 8 při každé délce. S delším textem přibývají nové vzácné jednotky stejně rychle jako výskyty starých.
+- **Při kolech točených naplno lamač u delších textů nedosáhne ani hodnoty pravého kola** (8,56 proti 8,27 bitu při 96 tisících): chamtivé kladení slov jedno po druhém uvízne. U 12 tisíc slov byla chyba v míře (nepravé kolo skórovalo líp než pravé), tady už i v hledání.
+- **Při kolech točených málo se zlepšuje pomalu** (11 → 21 %), a jednotky přečtené lamačem na sebe navazují o málo víc než zbytky před ním (517 proti 474 tisícinám bitu při 96 tisících; otevřený text 1 588).
+- **Co z toho plyne:** tímhle lamačem se nedá říct, kolik textu by na otočení pomůcky stačilo. Je potřeba jiný: s lepším hledáním a s mírou, která se opírá o návaznost slov.
+
+Meze: jeden lamač, jeden jazyk, jedno rozdání. Bez recenze.
+
+**Soubory:** `scripts/wheel_device_solver_scale.py`, `data/wheel_device_solver_scale_run.txt`, FAKTA I49
+
 #### Mění stav to, co následuje po slově? Vrstvy teorie jednotlivě a uvnitř archu
 
 Body 1 až 4 z [Co by rozhodlo](#co-by-rozhodlo). Tabulka otáčená švem se měřila přes celou ruku (I36) a u rukou 2 a 3 není; tabulka, která se mění i s archem, by se ale v takovém měření zprůměrovala. Tady táž míra pro každý druh stavu teorie a navíc s archem drženým pevně. Míra: sousední vnitřní slova řádku b c a stav místa; kolik stav říká o slově c, když je slovo b známé (pod šifrou se stavem je totéž slovo b v jiném stavu jiná jednotka a jednotka říká, co přijde). Stavy: šev (poslední znak slova před b), začátek řádku (první znak řádku, jak je psán; vymyšlený znak teorie), místo slova v řádku, arch; a šev i začátek řádku ještě „uvnitř archu“ (vrstvy tvoří arch a slovo b dohromady). Nula: stavy přeházené mezi dvojicemi téže vrstvy. Co dělá skladba řádku a archu, odečítá srovnání s týmiž řádky s vnitřními slovy v náhodném pořadí (dvacetkrát); výsledek je rozdíl v odchylkách přeházených. Zasazená kontrola pro každý druh stavu: latina písmeno na slovo, tabulka jiná pro každý stav, v řádcích rukopisu, s 0 a 25 % nulových slov; a jedna, kde se tabulka mění s archem i posledním znakem naráz, tedy případ, který I36 vidět nemohlo. Pět podob textu (bez bucket korpusu), ruce 2 a 3 dohromady a 1, 2, 3; první řádky odstavců vynechané.

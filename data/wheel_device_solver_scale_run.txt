@@ -1,0 +1,33 @@
+italian: 178210 syllables at hand
+
+##### syllable, step 2 dealt, 12000 written words, 1257 different units
+  order of the plain units   849.6 mbit, of the rests   175.0
+  the breaker: 474 rests placed, 92% of the text; entropy of the units read 7.821 bits, read with the true wheel 7.823, of the plain units themselves 7.781; read as the plain unit 6% of the placed; order of the units read   134.8 mbit; turns per rest (median) 7, pairs of rest and turn seen once 57%
+
+##### syllable, step 2 dealt, 24000 written words, 1800 different units
+  order of the plain units  1058.0 mbit, of the rests   261.6
+  the breaker: 659 rests placed, 94% of the text; entropy of the units read 7.954 bits, read with the true wheel 7.952, of the plain units themselves 7.908; read as the plain unit 5% of the placed; order of the units read   210.1 mbit; turns per rest (median) 8, pairs of rest and turn seen once 52%
+
+##### syllable, step 2 dealt, 48000 written words, 2326 different units
+  order of the plain units  1350.8 mbit, of the rests   373.0
+  the breaker: 938 rests placed, 97% of the text; entropy of the units read 8.249 bits, read with the true wheel 8.120, of the plain units themselves 8.074; read as the plain unit 5% of the placed; order of the units read   307.1 mbit; turns per rest (median) 8, pairs of rest and turn seen once 49%
+
+##### syllable, step 2 dealt, 96000 written words, 3530 different units
+  order of the plain units  1587.8 mbit, of the rests   474.9
+  the breaker: 1377 rests placed, 97% of the text; entropy of the units read 8.559 bits, read with the true wheel 8.266, of the plain units themselves 8.219; read as the plain unit 4% of the placed; order of the units read   442.6 mbit; turns per rest (median) 8, pairs of rest and turn seen once 47%
+
+##### syllable, small turns, dealt, 12000 written words, 1257 different units
+  order of the plain units   849.6 mbit, of the rests   181.1
+  the breaker: 430 rests placed, 91% of the text; entropy of the units read 7.617 bits, read with the true wheel 7.697, of the plain units themselves 7.715; read as the plain unit 11% of the placed; order of the units read   184.1 mbit; turns per rest (median) 5, pairs of rest and turn seen once 32%
+
+##### syllable, small turns, dealt, 24000 written words, 1800 different units
+  order of the plain units  1058.0 mbit, of the rests   259.8
+  the breaker: 625 rests placed, 94% of the text; entropy of the units read 7.798 bits, read with the true wheel 7.869, of the plain units themselves 7.885; read as the plain unit 11% of the placed; order of the units read   280.9 mbit; turns per rest (median) 5, pairs of rest and turn seen once 29%
+
+##### syllable, small turns, dealt, 48000 written words, 2326 different units
+  order of the plain units  1350.8 mbit, of the rests   366.0
+  the breaker: 894 rests placed, 96% of the text; entropy of the units read 7.981 bits, read with the true wheel 8.036, of the plain units themselves 8.051; read as the plain unit 20% of the placed; order of the units read   389.8 mbit; turns per rest (median) 5, pairs of rest and turn seen once 27%
+
+##### syllable, small turns, dealt, 96000 written words, 3530 different units
+  order of the plain units  1587.8 mbit, of the rests   474.1
+  the breaker: 1303 rests placed, 97% of the text; entropy of the units read 8.146 bits, read with the true wheel 8.181, of the plain units themselves 8.192; read as the plain unit 21% of the placed; order of the units read   516.8 mbit; turns per rest (median) 5, pairs of rest and turn seen once 26%
