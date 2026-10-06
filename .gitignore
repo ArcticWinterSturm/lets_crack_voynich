@@ -7,3 +7,4 @@ site/
 .syncthing.*
 data/metrics/texts/
 data/cut_cache/
+data/scans/*.pkl
