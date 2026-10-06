@@ -148,6 +148,17 @@ Sken 3028 × 3769 bodů, čtený po čtvrtinách a střed zvlášť (6. 10. 2026
 
 „Pod sedmnácti značkami jedné čtvrtiny stojí jen 6 až 13 různých věcí“ (I32) tedy neznamená, že se věci opakují. Slovo je širší než značka: v prvním prstenci je 54 kusů na 68 míst řady. Řádek v tabulce oddílu [Proč víc kol nestačí](#proc-vic-kol-nestaci-a-co-rikaji-caste-tvary), který z toho četl „víc poloh dává stejný výstup“, z obrázku neplyne. Obrázek ukazuje jeden index a pod ním čtyři různé obsahy, tedy čtyři tabulky. Z toho, že se index opakuje, neplyne ani, že by text nešel přečíst zpět: stejná značka dá ve čtyřech čtvrtinách čtyři různé věci a čtenář potřebuje vědět jen čtvrtinu.
 
+#### Řada není čtyřikrát úplně stejná
+
+Upozornění kralyka (6. 10. 2026): „Ty 4 sekvence na druhým zvenku jsou zajímavý, ale jedna z nich má jeden znak jinak, ten předposlední, `c` vs `I`. Ta horní to má jinak. Díval jsem se do originálu a fakt to tam je.“ Přepis to má stejně (`I` v první čtvrtině, `c` v ostatních). Výřezy pěti míst řady ve všech čtyřech čtvrtinách (čtení hlavní relace, jeden pohled):
+
+![Šestnáctý, devátý, třetí, dvanáctý a čtvrtý znak řady f57v ve čtyřech čtvrtinách](images/znacky/f57v_rada_rozdily.jpg)
+
+- **Šestnácté místo:** v první čtvrtině hranatý znak se špičkou vlevo a dlouhým rovným ramenem, ve zbylých třech oblé `c` s ocáskem.
+- **Deváté místo se mění postupně,** ne jen „dvakrát `f`, dvakrát `p`“: v první čtvrtině nejjednodušší tvar s jednou smyčkou, ve druhé dvě smyčky, ve třetí a čtvrté přibude klička vlevo.
+- **Třetí místo** (`d`) je všude stejné; **čtvrté a dvanácté** (obě v přepisu `r`) jsou dva různé tvary a každý je ve všech čtvrtinách svůj.
+- **Dvě čtení:** písař se rozepisoval (první opakování psal první a tvar si ustálil potom; sedí na šestnácté místo, hůř na deváté), nebo jsou rozdíly schválně a čtvrtiny se jimi od sebe poznají. Čtyři tabulky pod jedním indexem takovou značku potřebují; z řady psané čtyřikrát přesně stejně by nešlo poznat, ve které čtvrtině čtenář je.
+
 #### Prstence se střídají: text, znaky, text, znaky
 
 Pozorování RemoteFox (6. 10. 2026): „Zvnějšku: kolo 1 jsou nějaké instrukce, kolo 2 jsou znaky, takže asi to, čím se točí, kolo 3 jsou zase nějaké instrukce nebo vyprávění, kolo 4 (u středu) zase znaky.“ Počty z tabulky prstenců to drží:
