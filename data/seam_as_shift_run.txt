@@ -1,0 +1,664 @@
+
+##### written, hands 23: 19065 pairs
+  manuscript
+    after -y    8700 pairs  entropy 2.78 (2.75 to 2.81)  q:33% o:21% ch:16% l:8% d:7%
+    after -n    3487 pairs  entropy 2.21 (2.15 to 2.26)  ch:41% o:34% q:7% a:6% d:4%
+    after -r    2884 pairs  entropy 2.39 (2.33 to 2.44)  ch:30% o:30% a:25% q:5% y:3%
+    after -l    2769 pairs  entropy 2.77 (2.71 to 2.81)  ch:35% o:22% k:12% q:10% d:7%
+    after -s     367 pairs  entropy 2.29 (2.13 to 2.40)  a:38% o:28% ch:18% q:6% y:4%
+    after -o     302 pairs  entropy 3.19 (3.04 to 3.27)  l:26% d:13% o:10% q:10% ch:9%
+    after -d     268 pairs  entropy 2.83 (2.63 to 2.94)  q:27% o:23% ch:18% a:11% l:8%
+    entropies from 2.21 to 3.19
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -d: 0.076  17.2%
+      -l and -d: 0.095  3.5%
+      -r and -s: 0.106  0.5%
+      -y and -s: 0.142  0.0%
+      -y and -r: 0.174  0.0%
+      -y and -o: 0.208  0.0%
+      -y and -n: 0.214  0.0%
+      -y and -l: 0.066  0.0%
+      -s and -o: 0.348  0.0%
+      -s and -d: 0.173  0.0%
+      -r and -o: 0.349  0.0%
+      -r and -l: 0.211  0.0%
+      -r and -d: 0.174  0.0%
+      -o and -d: 0.184  0.0%
+      -n and -s: 0.111  0.0%
+      -n and -r: 0.193  0.0%
+      -n and -o: 0.361  0.0%
+      -n and -l: 0.191  0.0%
+      -n and -d: 0.259  0.0%
+      -l and -s: 0.165  0.0%
+      -l and -o: 0.185  0.0%
+  planted shift
+    after -y    8700 pairs  entropy 2.83 (2.80 to 2.85)  o:25% ch:25% q:20% a:7% d:6%
+    after -n    3487 pairs  entropy 2.88 (2.83 to 2.92)  a:26% q:25% g:19% d:7% ckh:6%
+    after -r    2884 pairs  entropy 2.84 (2.79 to 2.88)  o:26% r:26% c:18% q:8% g:6%
+    after -l    2769 pairs  entropy 2.83 (2.78 to 2.88)  o:26% r:25% c:20% q:7% x:5%
+    after -s     367 pairs  entropy 2.97 (2.82 to 3.07)  r:25% y:22% k:19% a:7% c:6%
+    after -o     302 pairs  entropy 2.89 (2.72 to 3.01)  r:24% ckh:23% i:20% o:9% cph:6%
+    after -d     268 pairs  entropy 2.88 (2.70 to 2.99)  l:28% p:23% ckh:17% ch:8% e:6%
+    entropies from 2.83 to 2.97
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -n and -r: 0.017  94.0%
+      -s and -o: 0.044  87.2%
+      -y and -l: 0.017  81.8%
+      -s and -d: 0.052  79.2%
+      -n and -o: 0.041  78.8%
+      -o and -d: 0.054  78.2%
+      -n and -d: 0.044  78.2%
+      -r and -d: 0.046  76.0%
+      -r and -l: 0.022  73.5%
+      -y and -o: 0.048  60.0%
+      -r and -o: 0.052  56.0%
+      -n and -s: 0.047  55.0%
+      -y and -r: 0.022  51.2%
+      -n and -l: 0.025  49.0%
+      -l and -o: 0.053  44.5%
+      -y and -d: 0.056  41.5%
+      -l and -d: 0.061  41.5%
+      -y and -n: 0.022  39.0%
+      -y and -s: 0.054  30.2%
+      -l and -s: 0.060  23.2%
+      -r and -s: 0.060  20.8%
+
+##### written, hands 1: 8151 pairs
+  manuscript
+    after -y    2663 pairs  entropy 2.97 (2.92 to 3.01)  ch:25% d:18% q:15% o:14% k:12%
+    after -l    1677 pairs  entropy 2.67 (2.59 to 2.74)  ch:36% d:23% o:16% q:7% ckh:4%
+    after -r    1440 pairs  entropy 2.63 (2.54 to 2.71)  ch:42% o:20% d:10% ckh:7% q:5%
+    after -n    1276 pairs  entropy 2.80 (2.70 to 2.86)  ch:33% o:17% d:16% ckh:11% q:10%
+    after -o     459 pairs  entropy 3.28 (3.14 to 3.37)  ch:23% k:18% d:15% q:9% o:7%
+    after -s     256 pairs  entropy 2.69 (2.45 to 2.81)  ch:39% o:21% ckh:8% y:8% a:7%
+    entropies from 2.63 to 3.28
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -r and -s: 0.066  33.2%
+      -l and -s: 0.109  1.0%
+      -y and -s: 0.194  0.0%
+      -y and -r: 0.216  0.0%
+      -y and -o: 0.104  0.0%
+      -y and -n: 0.102  0.0%
+      -y and -l: 0.183  0.0%
+      -r and -o: 0.214  0.0%
+      -r and -n: 0.152  0.0%
+      -o and -s: 0.201  0.0%
+      -n and -s: 0.144  0.0%
+      -n and -o: 0.146  0.0%
+      -l and -r: 0.105  0.0%
+      -l and -o: 0.190  0.0%
+      -l and -n: 0.118  0.0%
+  planted shift
+    after -y    2663 pairs  entropy 2.94 (2.88 to 2.99)  o:31% l:17% ckh:17% v:10% cph:7%
+    after -l    1677 pairs  entropy 2.91 (2.84 to 2.97)  c:32% k:17% a:16% ch:11% d:7%
+    after -r    1440 pairs  entropy 2.91 (2.83 to 2.96)  d:33% r:17% ckh:14% k:11% ch:7%
+    after -n    1276 pairs  entropy 2.95 (2.87 to 3.01)  p:32% d:17% i:17% c:9% r:6%
+    after -o     459 pairs  entropy 2.88 (2.73 to 2.96)  ckh:32% cph:17% ch:16% e:10% q:7%
+    after -s     256 pairs  entropy 2.77 (2.58 to 2.90)  y:36% v:16% a:15% p:10% i:6%
+    entropies from 2.77 to 2.95
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -l and -o: 0.018  100.0%
+      -r and -o: 0.040  85.5%
+      -y and -o: 0.036  84.8%
+      -r and -s: 0.044  84.5%
+      -n and -o: 0.041  77.0%
+      -o and -s: 0.054  76.5%
+      -l and -s: 0.053  73.8%
+      -y and -n: 0.030  70.5%
+      -l and -r: 0.033  69.5%
+      -l and -n: 0.037  53.5%
+      -n and -s: 0.066  40.2%
+      -y and -l: 0.038  27.3%
+      -y and -s: 0.077  16.5%
+      -r and -n: 0.054  9.5%
+      -y and -r: 0.051  5.5%
+
+##### written, hands 2: 9109 pairs
+  manuscript
+    after -y    4568 pairs  entropy 2.79 (2.75 to 2.82)  q:34% o:20% ch:15% d:10% l:7%
+    after -n    1421 pairs  entropy 2.11 (2.03 to 2.19)  ch:42% o:36% d:6% q:5% y:5%
+    after -l    1379 pairs  entropy 2.68 (2.58 to 2.75)  ch:37% o:23% k:10% d:9% q:9%
+    after -r    1290 pairs  entropy 2.31 (2.23 to 2.37)  ch:34% o:31% a:20% q:5% y:4%
+    entropies from 2.11 to 2.79
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.166  0.0%
+      -y and -n: 0.243  0.0%
+      -y and -l: 0.087  0.0%
+      -n and -r: 0.150  0.0%
+      -n and -l: 0.179  0.0%
+      -l and -r: 0.180  0.0%
+  planted shift
+    after -y    4568 pairs  entropy 2.82 (2.78 to 2.85)  ch:26% o:24% q:21% d:8% k:4%
+    after -n    1421 pairs  entropy 2.78 (2.70 to 2.85)  q:25% ch:25% o:24% d:8% k:4%
+    after -l    1379 pairs  entropy 2.81 (2.74 to 2.87)  e:25% x:25% cph:23% y:7% r:5%
+    after -r    1290 pairs  entropy 2.79 (2.71 to 2.86)  s:26% r:25% x:21% k:8% y:5%
+    entropies from 2.78 to 2.82
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.020  91.5%
+      -n and -l: 0.028  65.5%
+      -l and -r: 0.031  65.2%
+      -n and -r: 0.033  49.5%
+      -y and -l: 0.032  37.0%
+      -y and -n: 0.033  30.2%
+
+##### written, hands 3: 9956 pairs
+  manuscript
+    after -y    4132 pairs  entropy 2.73 (2.68 to 2.77)  q:32% o:22% ch:18% l:9% k:5%
+    after -n    2066 pairs  entropy 2.22 (2.15 to 2.28)  ch:41% o:33% a:9% q:9% y:3%
+    after -r    1594 pairs  entropy 2.42 (2.34 to 2.48)  o:29% a:28% ch:27% q:6% k:2%
+    after -l    1390 pairs  entropy 2.81 (2.74 to 2.87)  ch:32% o:21% k:13% q:11% l:8%
+    entropies from 2.22 to 2.81
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.149  0.0%
+      -y and -n: 0.192  0.0%
+      -y and -l: 0.079  0.0%
+      -r and -l: 0.210  0.0%
+      -n and -r: 0.196  0.0%
+      -n and -l: 0.211  0.0%
+  planted shift
+    after -y    4132 pairs  entropy 2.76 (2.71 to 2.79)  g:27% k:25% ch:19% o:8% c:7%
+    after -n    2066 pairs  entropy 2.79 (2.73 to 2.84)  c:27% s:24% l:20% ckh:8% q:6%
+    after -r    1594 pairs  entropy 2.76 (2.69 to 2.81)  k:27% g:26% ch:18% o:8% c:6%
+    after -l    1390 pairs  entropy 2.77 (2.70 to 2.83)  s:26% c:25% l:20% ckh:8% q:6%
+    entropies from 2.76 to 2.79
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.025  70.2%
+      -n and -l: 0.032  61.8%
+      -n and -r: 0.034  48.2%
+      -y and -l: 0.032  41.2%
+      -y and -n: 0.030  34.0%
+      -r and -l: 0.044  18.8%
+
+##### clean, hands 23: 18858 pairs
+  manuscript
+    after -y    8575 pairs  entropy 2.76 (2.73 to 2.79)  q:33% o:21% ch:16% l:8% d:7%
+    after -n    3467 pairs  entropy 2.21 (2.16 to 2.25)  ch:41% o:34% q:7% a:6% d:4%
+    after -r    2856 pairs  entropy 2.40 (2.34 to 2.45)  o:30% ch:30% a:24% q:6% y:3%
+    after -l    2762 pairs  entropy 2.76 (2.71 to 2.81)  ch:34% o:22% k:12% q:10% d:7%
+    after -s     365 pairs  entropy 2.27 (2.11 to 2.38)  a:38% o:28% ch:18% q:6% y:4%
+    after -o     299 pairs  entropy 3.18 (3.01 to 3.26)  l:27% d:13% o:11% q:10% k:9%
+    after -d     268 pairs  entropy 2.80 (2.61 to 2.90)  q:27% o:23% ch:18% a:11% l:8%
+    entropies from 2.21 to 3.18
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -d: 0.079  8.8%
+      -l and -d: 0.096  2.0%
+      -y and -s: 0.140  0.0%
+      -y and -r: 0.171  0.0%
+      -y and -o: 0.200  0.0%
+      -y and -n: 0.208  0.0%
+      -y and -l: 0.064  0.0%
+      -s and -o: 0.339  0.0%
+      -s and -d: 0.169  0.0%
+      -r and -s: 0.104  0.0%
+      -r and -o: 0.338  0.0%
+      -r and -l: 0.206  0.0%
+      -r and -d: 0.171  0.0%
+      -o and -d: 0.182  0.0%
+      -n and -s: 0.105  0.0%
+      -n and -r: 0.186  0.0%
+      -n and -o: 0.354  0.0%
+      -n and -l: 0.189  0.0%
+      -n and -d: 0.257  0.0%
+      -l and -s: 0.164  0.0%
+      -l and -o: 0.177  0.0%
+
+##### clean, hands 1: 7929 pairs
+  manuscript
+    after -y    2565 pairs  entropy 2.93 (2.89 to 2.97)  ch:25% d:18% q:15% o:14% k:12%
+    after -l    1654 pairs  entropy 2.65 (2.57 to 2.71)  ch:36% d:23% o:16% q:7% ckh:4%
+    after -r    1422 pairs  entropy 2.60 (2.53 to 2.68)  ch:42% o:21% d:10% ckh:7% q:5%
+    after -n    1253 pairs  entropy 2.74 (2.67 to 2.80)  ch:33% o:18% d:16% ckh:11% q:10%
+    after -o     443 pairs  entropy 3.21 (3.07 to 3.28)  ch:24% k:18% d:15% q:9% o:7%
+    entropies from 2.60 to 3.21
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.221  0.0%
+      -y and -o: 0.105  0.0%
+      -y and -n: 0.097  0.0%
+      -y and -l: 0.182  0.0%
+      -r and -o: 0.205  0.0%
+      -r and -n: 0.154  0.0%
+      -n and -o: 0.142  0.0%
+      -l and -r: 0.105  0.0%
+      -l and -o: 0.178  0.0%
+      -l and -n: 0.112  0.0%
+
+##### clean, hands 2: 9016 pairs
+  manuscript
+    after -y    4512 pairs  entropy 2.78 (2.74 to 2.81)  q:34% o:20% ch:15% d:10% l:7%
+    after -n    1413 pairs  entropy 2.10 (2.03 to 2.18)  ch:42% o:36% d:6% q:5% y:5%
+    after -l    1376 pairs  entropy 2.67 (2.59 to 2.73)  ch:37% o:23% k:10% d:9% q:9%
+    after -r    1279 pairs  entropy 2.32 (2.23 to 2.39)  ch:34% o:31% a:20% q:5% y:4%
+    entropies from 2.10 to 2.78
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.166  0.0%
+      -y and -n: 0.240  0.0%
+      -y and -l: 0.084  0.0%
+      -n and -r: 0.146  0.0%
+      -n and -l: 0.178  0.0%
+      -l and -r: 0.179  0.0%
+
+##### clean, hands 3: 9842 pairs
+  manuscript
+    after -y    4063 pairs  entropy 2.71 (2.67 to 2.75)  q:32% o:22% ch:18% l:9% k:5%
+    after -n    2054 pairs  entropy 2.23 (2.17 to 2.29)  ch:41% o:33% q:9% a:9% y:3%
+    after -r    1577 pairs  entropy 2.42 (2.34 to 2.49)  o:29% a:27% ch:27% q:6% k:2%
+    after -l    1386 pairs  entropy 2.80 (2.73 to 2.86)  ch:32% o:21% k:13% q:11% l:8%
+    entropies from 2.23 to 2.80
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.143  0.0%
+      -y and -n: 0.184  0.0%
+      -y and -l: 0.083  0.0%
+      -r and -l: 0.202  0.0%
+      -n and -r: 0.196  0.0%
+      -n and -l: 0.208  0.0%
+
+##### careful, hands 23: 20468 pairs
+  manuscript
+    after -y    7824 pairs  entropy 2.53 (2.49 to 2.55)  q:37% o:23% ch:18% d:8% k:6%
+    after -l    4008 pairs  entropy 2.60 (2.56 to 2.64)  ch:33% k:20% o:19% d:8% a:8%
+    after -n    3446 pairs  entropy 2.16 (2.10 to 2.20)  ch:42% o:34% q:7% a:6% d:4%
+    after -r    3214 pairs  entropy 2.28 (2.23 to 2.32)  o:30% a:29% ch:28% q:5% y:2%
+    after -d     774 pairs  entropy 1.70 (1.57 to 1.81)  a:66% o:13% q:9% ch:7% y:2%
+    after -o     419 pairs  entropy 2.93 (2.79 to 3.02)  d:29% k:22% a:13% ch:8% o:8%
+    after -s     334 pairs  entropy 2.14 (1.98 to 2.25)  a:40% o:31% ch:16% q:6% y:4%
+    entropies from 1.70 to 2.93
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -n and -s: 0.088  0.5%
+      -l and -o: 0.110  0.2%
+      -y and -s: 0.110  0.0%
+      -y and -r: 0.160  0.0%
+      -y and -o: 0.137  0.0%
+      -y and -n: 0.174  0.0%
+      -y and -l: 0.080  0.0%
+      -y and -d: 0.291  0.0%
+      -r and -s: 0.141  0.0%
+      -r and -o: 0.229  0.0%
+      -r and -d: 0.375  0.0%
+      -o and -s: 0.226  0.0%
+      -n and -r: 0.217  0.0%
+      -n and -o: 0.248  0.0%
+      -n and -d: 0.263  0.0%
+      -l and -s: 0.170  0.0%
+      -l and -r: 0.179  0.0%
+      -l and -n: 0.221  0.0%
+      -l and -d: 0.322  0.0%
+      -d and -s: 0.271  0.0%
+      -d and -o: 0.363  0.0%
+
+##### careful, hands 1: 8813 pairs
+  manuscript
+    after -y    2606 pairs  entropy 2.90 (2.86 to 2.94)  ch:25% d:18% q:15% o:14% k:13%
+    after -l    1928 pairs  entropy 2.61 (2.53 to 2.67)  ch:34% d:26% o:17% q:6% k:4%
+    after -r    1544 pairs  entropy 2.62 (2.55 to 2.68)  ch:41% o:21% d:10% a:7% ckh:6%
+    after -n    1251 pairs  entropy 2.71 (2.64 to 2.77)  ch:33% o:18% d:16% ckh:11% q:10%
+    after -o     653 pairs  entropy 2.94 (2.83 to 3.01)  d:26% k:20% ch:20% ckh:11% o:6%
+    entropies from 2.61 to 2.94
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.213  0.0%
+      -y and -o: 0.111  0.0%
+      -y and -n: 0.101  0.0%
+      -y and -l: 0.205  0.0%
+      -r and -o: 0.170  0.0%
+      -r and -n: 0.144  0.0%
+      -n and -o: 0.122  0.0%
+      -l and -r: 0.135  0.0%
+      -l and -o: 0.144  0.0%
+      -l and -n: 0.118  0.0%
+
+##### careful, hands 2: 9817 pairs
+  manuscript
+    after -y    4178 pairs  entropy 2.55 (2.51 to 2.59)  q:37% o:21% ch:16% d:11% k:6%
+    after -l    2107 pairs  entropy 2.53 (2.47 to 2.58)  ch:36% k:20% o:19% d:10% q:6%
+    after -r    1429 pairs  entropy 2.28 (2.20 to 2.34)  ch:32% o:31% a:23% q:5% y:3%
+    after -n    1410 pairs  entropy 2.08 (2.00 to 2.14)  ch:42% o:36% d:6% q:5% y:5%
+    after -d     276 pairs  entropy 1.81 (1.61 to 1.95)  a:59% o:18% q:12% ch:7% y:3%
+    entropies from 1.81 to 2.55
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -l: 0.056  0.2%
+      -y and -r: 0.175  0.0%
+      -y and -n: 0.200  0.0%
+      -y and -d: 0.221  0.0%
+      -r and -n: 0.183  0.0%
+      -r and -d: 0.292  0.0%
+      -n and -d: 0.233  0.0%
+      -l and -r: 0.148  0.0%
+      -l and -n: 0.223  0.0%
+      -l and -d: 0.232  0.0%
+
+##### careful, hands 3: 10651 pairs
+  manuscript
+    after -y    3646 pairs  entropy 2.46 (2.41 to 2.50)  q:36% o:25% ch:20% k:6% d:5%
+    after -n    2036 pairs  entropy 2.16 (2.09 to 2.22)  ch:41% o:33% a:9% q:9% d:3%
+    after -l    1901 pairs  entropy 2.64 (2.58 to 2.69)  ch:31% k:21% o:19% a:11% q:8%
+    after -r    1785 pairs  entropy 2.24 (2.17 to 2.30)  a:33% o:29% ch:25% q:5% k:2%
+    after -d     498 pairs  entropy 1.60 (1.44 to 1.73)  a:69% o:11% q:8% ch:7% d:2%
+    after -o     333 pairs  entropy 2.92 (2.75 to 3.02)  d:29% k:21% a:14% o:8% ch:8%
+    entropies from 1.60 to 2.92
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -l and -o: 0.100  1.2%
+      -y and -r: 0.095  0.0%
+      -y and -o: 0.162  0.0%
+      -y and -n: 0.164  0.0%
+      -y and -l: 0.123  0.0%
+      -y and -d: 0.345  0.0%
+      -r and -o: 0.228  0.0%
+      -r and -d: 0.382  0.0%
+      -n and -r: 0.160  0.0%
+      -n and -o: 0.242  0.0%
+      -n and -l: 0.229  0.0%
+      -n and -d: 0.284  0.0%
+      -l and -r: 0.172  0.0%
+      -l and -d: 0.386  0.0%
+      -d and -o: 0.398  0.0%
+
+##### loose, hands 23: 20732 pairs
+  manuscript
+    after -y    7616 pairs  entropy 2.53 (2.49 to 2.56)  q:38% o:23% ch:16% d:8% k:6%
+    after -l    4026 pairs  entropy 2.64 (2.60 to 2.68)  ch:32% k:22% o:19% d:8% a:8%
+    after -n    3358 pairs  entropy 2.18 (2.13 to 2.23)  ch:41% o:34% q:8% a:7% d:4%
+    after -r    3122 pairs  entropy 2.32 (2.26 to 2.36)  o:30% a:29% ch:27% q:5% y:3%
+    after -e    1086 pairs  entropy 2.59 (2.52 to 2.65)  k:29% d:26% ckh:16% ch:11% o:10%
+    after -d     501 pairs  entropy 2.34 (2.19 to 2.44)  a:49% o:15% q:14% ch:9% y:6%
+    after -o     389 pairs  entropy 2.66 (2.46 to 2.81)  d:49% o:8% ch:8% a:8% q:7%
+    after -s     336 pairs  entropy 2.19 (2.03 to 2.30)  a:40% o:30% ch:16% q:6% y:4%
+    entropies from 2.18 to 2.66
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -s: 0.090  1.2%
+      -d and -o: 0.143  0.2%
+      -y and -r: 0.161  0.0%
+      -y and -o: 0.243  0.0%
+      -y and -n: 0.155  0.0%
+      -y and -l: 0.088  0.0%
+      -y and -e: 0.114  0.0%
+      -y and -d: 0.125  0.0%
+      -r and -s: 0.127  0.0%
+      -r and -o: 0.399  0.0%
+      -r and -e: 0.159  0.0%
+      -r and -d: 0.273  0.0%
+      -o and -s: 0.299  0.0%
+      -n and -s: 0.089  0.0%
+      -n and -r: 0.209  0.0%
+      -n and -o: 0.262  0.0%
+      -n and -e: 0.204  0.0%
+      -n and -d: 0.210  0.0%
+      -l and -s: 0.161  0.0%
+      -l and -r: 0.161  0.0%
+      -l and -o: 0.253  0.0%
+      -l and -n: 0.213  0.0%
+      -l and -e: 0.100  0.0%
+      -l and -d: 0.187  0.0%
+      -e and -s: 0.153  0.0%
+      -e and -o: 0.317  0.0%
+      -e and -d: 0.209  0.0%
+      -d and -s: 0.171  0.0%
+
+##### loose, hands 1: 8430 pairs
+  manuscript
+    after -y    2428 pairs  entropy 2.93 (2.88 to 2.97)  ch:22% d:19% q:16% o:14% k:13%
+    after -l    1857 pairs  entropy 2.65 (2.58 to 2.71)  ch:32% d:27% o:16% q:6% k:4%
+    after -r    1483 pairs  entropy 2.69 (2.61 to 2.76)  ch:39% o:21% d:10% a:8% ckh:6%
+    after -n    1175 pairs  entropy 2.76 (2.68 to 2.82)  ch:31% o:18% d:16% ckh:12% q:10%
+    after -o     601 pairs  entropy 2.75 (2.61 to 2.86)  d:41% ch:15% k:14% q:7% o:5%
+    entropies from 2.65 to 2.93
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -r and -o: 0.082  1.5%
+      -y and -r: 0.218  0.0%
+      -y and -o: 0.220  0.0%
+      -y and -n: 0.098  0.0%
+      -y and -l: 0.198  0.0%
+      -r and -n: 0.152  0.0%
+      -n and -o: 0.157  0.0%
+      -l and -r: 0.134  0.0%
+      -l and -o: 0.140  0.0%
+      -l and -n: 0.127  0.0%
+
+##### loose, hands 2: 9989 pairs
+  manuscript
+    after -y    4086 pairs  entropy 2.55 (2.51 to 2.59)  q:38% o:22% ch:15% d:11% k:5%
+    after -l    2110 pairs  entropy 2.55 (2.49 to 2.59)  ch:35% k:21% o:19% d:10% q:6%
+    after -r    1396 pairs  entropy 2.31 (2.23 to 2.37)  o:31% ch:31% a:23% q:5% y:4%
+    after -n    1392 pairs  entropy 2.09 (2.01 to 2.16)  ch:42% o:36% d:6% q:6% y:5%
+    after -e     493 pairs  entropy 2.48 (2.35 to 2.56)  k:37% ckh:23% d:18% ch:7% p:5%
+    entropies from 2.09 to 2.55
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -l and -e: 0.051  32.5%
+      -y and -e: 0.063  10.5%
+      -y and -r: 0.174  0.0%
+      -y and -n: 0.186  0.0%
+      -y and -l: 0.060  0.0%
+      -r and -n: 0.180  0.0%
+      -r and -e: 0.133  0.0%
+      -n and -e: 0.181  0.0%
+      -l and -r: 0.141  0.0%
+      -l and -n: 0.215  0.0%
+
+##### loose, hands 3: 10743 pairs
+  manuscript
+    after -y    3530 pairs  entropy 2.46 (2.41 to 2.50)  q:37% o:25% ch:18% k:6% d:5%
+    after -n    1966 pairs  entropy 2.19 (2.13 to 2.25)  ch:40% o:33% a:9% q:9% y:3%
+    after -l    1916 pairs  entropy 2.70 (2.64 to 2.75)  ch:29% k:22% o:18% a:11% q:8%
+    after -r    1726 pairs  entropy 2.28 (2.21 to 2.34)  a:33% o:30% ch:24% q:6% k:2%
+    after -e     593 pairs  entropy 2.54 (2.43 to 2.61)  d:32% k:23% ch:15% o:14% ckh:10%
+    after -d     334 pairs  entropy 2.19 (1.98 to 2.32)  a:55% q:12% o:11% ch:10% d:3%
+    after -o     297 pairs  entropy 2.71 (2.50 to 2.85)  d:46% a:9% ch:8% k:8% o:8%
+    entropies from 2.19 to 2.71
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.102  0.0%
+      -y and -o: 0.263  0.0%
+      -y and -n: 0.146  0.0%
+      -y and -l: 0.127  0.0%
+      -y and -e: 0.142  0.0%
+      -y and -d: 0.240  0.0%
+      -r and -o: 0.364  0.0%
+      -r and -e: 0.180  0.0%
+      -r and -d: 0.309  0.0%
+      -n and -r: 0.151  0.0%
+      -n and -o: 0.268  0.0%
+      -n and -l: 0.221  0.0%
+      -n and -e: 0.185  0.0%
+      -n and -d: 0.215  0.0%
+      -l and -r: 0.174  0.0%
+      -l and -o: 0.268  0.0%
+      -l and -e: 0.089  0.0%
+      -l and -d: 0.278  0.0%
+      -e and -o: 0.280  0.0%
+      -e and -d: 0.256  0.0%
+      -d and -o: 0.163  0.0%
+
+##### standing, hands 23: 20033 pairs
+  manuscript
+    after -y    8389 pairs  entropy 2.73 (2.70 to 2.76)  q:34% o:21% ch:16% d:8% l:6%
+    after -l    3474 pairs  entropy 2.72 (2.68 to 2.76)  ch:34% o:21% k:16% q:8% d:7%
+    after -n    3459 pairs  entropy 2.19 (2.14 to 2.24)  ch:41% o:34% q:7% a:6% d:4%
+    after -r    3118 pairs  entropy 2.34 (2.29 to 2.39)  o:30% ch:29% a:27% q:5% y:3%
+    after -o     402 pairs  entropy 3.25 (3.11 to 3.33)  d:26% a:13% l:13% o:9% ch:9%
+    after -s     363 pairs  entropy 2.28 (2.10 to 2.40)  a:39% o:29% ch:16% q:6% y:3%
+    after -d     310 pairs  entropy 2.78 (2.63 to 2.87)  q:23% o:22% a:20% ch:17% l:5%
+    after -e     255 pairs  entropy 2.80 (2.59 to 2.91)  d:26% k:24% o:20% ckh:9% ch:8%
+    entropies from 2.19 to 3.25
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -d and -e: 0.096  9.5%
+      -y and -l: 0.032  1.5%
+      -n and -s: 0.107  0.2%
+      -l and -e: 0.114  0.2%
+      -y and -s: 0.126  0.0%
+      -y and -r: 0.179  0.0%
+      -y and -o: 0.201  0.0%
+      -y and -n: 0.198  0.0%
+      -y and -e: 0.116  0.0%
+      -y and -d: 0.163  0.0%
+      -s and -e: 0.182  0.0%
+      -s and -d: 0.235  0.0%
+      -r and -s: 0.117  0.0%
+      -r and -o: 0.341  0.0%
+      -r and -e: 0.164  0.0%
+      -r and -d: 0.216  0.0%
+      -o and -s: 0.326  0.0%
+      -o and -e: 0.179  0.0%
+      -o and -d: 0.236  0.0%
+      -n and -r: 0.210  0.0%
+      -n and -o: 0.366  0.0%
+      -n and -e: 0.256  0.0%
+      -n and -d: 0.310  0.0%
+      -l and -s: 0.142  0.0%
+      -l and -r: 0.187  0.0%
+      -l and -o: 0.188  0.0%
+      -l and -n: 0.208  0.0%
+      -l and -d: 0.166  0.0%
+
+##### standing, hands 1: 8379 pairs
+  manuscript
+    after -y    2584 pairs  entropy 2.92 (2.87 to 2.96)  ch:24% d:18% q:15% o:14% k:13%
+    after -l    1828 pairs  entropy 2.63 (2.56 to 2.69)  ch:35% d:24% o:17% q:7% ckh:4%
+    after -r    1513 pairs  entropy 2.62 (2.53 to 2.68)  ch:42% o:21% d:10% a:6% ckh:6%
+    after -n    1238 pairs  entropy 2.73 (2.66 to 2.78)  ch:33% o:18% d:16% ckh:11% q:10%
+    after -o     573 pairs  entropy 3.04 (2.91 to 3.12)  d:28% ch:19% k:16% o:7% ckh:7%
+    entropies from 2.62 to 3.04
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.224  0.0%
+      -y and -o: 0.127  0.0%
+      -y and -n: 0.103  0.0%
+      -y and -l: 0.197  0.0%
+      -r and -o: 0.163  0.0%
+      -r and -n: 0.154  0.0%
+      -n and -o: 0.118  0.0%
+      -l and -r: 0.121  0.0%
+      -l and -o: 0.130  0.0%
+      -l and -n: 0.118  0.0%
+
+##### standing, hands 2: 9543 pairs
+  manuscript
+    after -y    4450 pairs  entropy 2.75 (2.71 to 2.79)  q:35% o:20% ch:15% d:10% k:6%
+    after -l    1718 pairs  entropy 2.64 (2.57 to 2.69)  ch:37% o:22% k:14% d:9% q:7%
+    after -n    1412 pairs  entropy 2.10 (2.02 to 2.18)  ch:42% o:36% d:6% q:5% y:5%
+    after -r    1390 pairs  entropy 2.30 (2.23 to 2.36)  ch:32% o:32% a:21% q:5% y:3%
+    entropies from 2.10 to 2.75
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -l: 0.047  3.0%
+      -y and -r: 0.184  0.0%
+      -y and -n: 0.233  0.0%
+      -n and -r: 0.164  0.0%
+      -l and -r: 0.170  0.0%
+      -l and -n: 0.198  0.0%
+
+##### standing, hands 3: 10490 pairs
+  manuscript
+    after -y    3939 pairs  entropy 2.68 (2.63 to 2.72)  q:33% o:23% ch:18% l:7% k:6%
+    after -n    2047 pairs  entropy 2.20 (2.13 to 2.27)  ch:41% o:33% a:9% q:9% y:3%
+    after -l    1756 pairs  entropy 2.75 (2.70 to 2.80)  ch:31% o:20% k:17% a:10% q:9%
+    after -r    1728 pairs  entropy 2.33 (2.26 to 2.39)  a:31% o:29% ch:25% q:6% k:2%
+    after -o     321 pairs  entropy 3.23 (3.09 to 3.32)  d:25% l:15% a:14% o:9% k:8%
+    entropies from 2.20 to 3.23
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -r: 0.139  0.0%
+      -y and -o: 0.208  0.0%
+      -y and -n: 0.188  0.0%
+      -y and -l: 0.081  0.0%
+      -r and -o: 0.324  0.0%
+      -n and -r: 0.173  0.0%
+      -n and -o: 0.340  0.0%
+      -n and -l: 0.226  0.0%
+      -l and -r: 0.177  0.0%
+      -l and -o: 0.158  0.0%
+
+##### bucket, hands 23: 19799 pairs
+  manuscript
+    after -y    8778 pairs  entropy 2.81 (2.78 to 2.83)  q:33% o:21% ch:15% l:9% d:7%
+    after -n    3506 pairs  entropy 2.24 (2.19 to 2.29)  ch:41% o:34% q:7% a:6% y:5%
+    after -r    3175 pairs  entropy 2.41 (2.36 to 2.45)  o:30% ch:28% a:26% q:5% y:3%
+    after -l    2565 pairs  entropy 2.83 (2.79 to 2.88)  ch:32% o:21% k:14% q:9% d:7%
+    after -o     460 pairs  entropy 3.23 (3.11 to 3.30)  l:22% d:22% a:11% r:9% ch:7%
+    after -s     381 pairs  entropy 2.40 (2.25 to 2.51)  a:37% o:28% ch:16% q:5% y:4%
+    after -d     332 pairs  entropy 2.87 (2.73 to 2.96)  o:22% q:21% a:18% ch:16% l:7%
+    after -e     261 pairs  entropy 2.89 (2.70 to 2.99)  d:25% k:23% o:19% ckh:9% ch:8%
+    entropies from 2.24 to 3.23
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -d and -e: 0.107  5.5%
+      -y and -l: 0.040  2.8%
+      -y and -e: 0.098  1.8%
+      -l and -e: 0.104  0.8%
+      -y and -s: 0.133  0.0%
+      -y and -r: 0.179  0.0%
+      -y and -o: 0.159  0.0%
+      -y and -n: 0.214  0.0%
+      -y and -d: 0.136  0.0%
+      -s and -e: 0.167  0.0%
+      -s and -d: 0.226  0.0%
+      -r and -s: 0.107  0.0%
+      -r and -o: 0.296  0.0%
+      -r and -l: 0.194  0.0%
+      -r and -e: 0.163  0.0%
+      -r and -d: 0.234  0.0%
+      -o and -s: 0.268  0.0%
+      -o and -e: 0.140  0.0%
+      -o and -d: 0.143  0.0%
+      -n and -s: 0.117  0.0%
+      -n and -r: 0.202  0.0%
+      -n and -o: 0.309  0.0%
+      -n and -l: 0.219  0.0%
+      -n and -e: 0.265  0.0%
+      -n and -d: 0.320  0.0%
+      -l and -s: 0.151  0.0%
+      -l and -o: 0.135  0.0%
+      -l and -d: 0.129  0.0%
+
+##### bucket, hands 1: 8594 pairs
+  manuscript
+    after -y    2689 pairs  entropy 2.99 (2.94 to 3.03)  ch:23% d:18% q:15% o:14% k:13%
+    after -l    1693 pairs  entropy 2.69 (2.61 to 2.75)  ch:33% d:25% o:17% q:7% s:4%
+    after -r    1566 pairs  entropy 2.69 (2.61 to 2.75)  ch:40% o:21% d:10% ckh:6% y:6%
+    after -n    1275 pairs  entropy 2.78 (2.70 to 2.84)  ch:32% o:18% d:16% ckh:11% q:10%
+    after -o     617 pairs  entropy 3.26 (3.16 to 3.32)  d:24% ch:17% k:14% r:8% o:6%
+    after -s     281 pairs  entropy 2.75 (2.55 to 2.88)  ch:35% o:24% y:10% d:8% ckh:7%
+    entropies from 2.69 to 3.26
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -r and -s: 0.074  19.0%
+      -l and -s: 0.084  10.5%
+      -n and -s: 0.118  0.8%
+      -y and -s: 0.183  0.0%
+      -y and -r: 0.209  0.0%
+      -y and -o: 0.144  0.0%
+      -y and -n: 0.108  0.0%
+      -y and -l: 0.191  0.0%
+      -r and -o: 0.204  0.0%
+      -r and -n: 0.155  0.0%
+      -o and -s: 0.191  0.0%
+      -n and -o: 0.177  0.0%
+      -l and -r: 0.119  0.0%
+      -l and -o: 0.199  0.0%
+      -l and -n: 0.112  0.0%
+
+##### bucket, hands 2: 9319 pairs
+  manuscript
+    after -y    4629 pairs  entropy 2.82 (2.79 to 2.86)  q:33% o:19% ch:14% d:10% l:7%
+    after -n    1430 pairs  entropy 2.14 (2.05 to 2.21)  ch:42% o:35% d:6% y:6% q:5%
+    after -r    1397 pairs  entropy 2.36 (2.27 to 2.42)  ch:32% o:31% a:21% q:5% y:5%
+    after -l    1235 pairs  entropy 2.75 (2.66 to 2.81)  ch:34% o:22% k:12% d:10% q:9%
+    entropies from 2.14 to 2.82
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -y and -l: 0.054  1.5%
+      -y and -r: 0.185  0.0%
+      -y and -n: 0.245  0.0%
+      -r and -l: 0.180  0.0%
+      -n and -r: 0.158  0.0%
+      -n and -l: 0.210  0.0%
+
+##### bucket, hands 3: 10480 pairs
+  manuscript
+    after -y    4149 pairs  entropy 2.75 (2.71 to 2.79)  q:32% o:22% ch:17% l:10% k:5%
+    after -n    2076 pairs  entropy 2.26 (2.19 to 2.33)  ch:40% o:33% q:9% a:8% y:4%
+    after -r    1778 pairs  entropy 2.41 (2.34 to 2.47)  a:30% o:30% ch:25% q:5% y:3%
+    after -l    1330 pairs  entropy 2.85 (2.78 to 2.90)  ch:29% o:20% k:15% q:10% a:8%
+    after -o     380 pairs  entropy 3.18 (3.03 to 3.26)  l:24% d:21% a:12% r:9% o:7%
+    entropies from 2.26 to 3.18
+    two endings as one distribution shifted (distance of the sorted shares; share of draws from one distribution at least as far):
+      -l and -o: 0.120  0.2%
+      -y and -r: 0.155  0.0%
+      -y and -o: 0.157  0.0%
+      -y and -n: 0.190  0.0%
+      -y and -l: 0.071  0.0%
+      -r and -o: 0.276  0.0%
+      -r and -l: 0.197  0.0%
+      -n and -r: 0.176  0.0%
+      -n and -o: 0.279  0.0%
+      -n and -l: 0.234  0.0%

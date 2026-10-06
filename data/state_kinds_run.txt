@@ -1,0 +1,285 @@
+what the state tells of the next word once the word is known: thousandths of a bit per pair above the states permuted inside the strata (z) | the same lines scrambled, mean ± spread of 20 | z of the difference
+
+##### planted in the lines of hands 23: 1959 lines, 19 sheets
+table by seam, nulls 0.0           seam                   7070 pairs    82.2 (+13.8) |    -1.2 ±  6.5 |  +12.9
+table by seam, nulls 0.0           seam in sheet          7070 pairs     6.7 ( +1.5) |    -0.7 ±  4.6 |   +1.6
+table by seam, nulls 0.0           line start             7070 pairs     0.9 ( +0.1) |    -1.9 ±  4.0 |   +0.7
+table by seam, nulls 0.0           line start in sheet    7070 pairs     4.3 ( +1.1) |     1.6 ±  3.8 |   +0.7
+table by seam, nulls 0.0           place                  7070 pairs    -2.4 ( -0.4) |     0.4 ±  7.0 |   -0.4
+table by seam, nulls 0.0           sheet                  7070 pairs     1.5 ( +0.2) |    -3.8 ±  6.0 |   +0.9
+table by seam, nulls 0.25          seam                   7028 pairs    32.1 ( +4.9) |     0.7 ±  7.4 |   +4.2
+table by seam, nulls 0.25          seam in sheet          7028 pairs     8.6 ( +1.8) |    -1.0 ±  4.9 |   +2.0
+table by seam, nulls 0.25          line start             7028 pairs     4.5 ( +0.7) |    -2.8 ±  6.4 |   +1.1
+table by seam, nulls 0.25          line start in sheet    7028 pairs    -2.5 ( -0.6) |    -2.4 ±  4.4 |   -0.0
+table by seam, nulls 0.25          place                  7028 pairs     1.2 ( +0.2) |     0.4 ±  7.7 |   +0.1
+table by seam, nulls 0.25          sheet                  7028 pairs    13.5 ( +2.3) |     0.6 ±  6.0 |   +2.2
+table by line start, nulls 0.0     seam                   7192 pairs    -2.0 ( -0.3) |    -1.0 ±  6.9 |   -0.1
+table by line start, nulls 0.0     seam in sheet          7192 pairs    -7.8 ( -2.0) |     0.8 ±  4.0 |   -2.1
+table by line start, nulls 0.0     line start             7192 pairs    68.0 (+11.4) |     6.9 ±  6.2 |   +9.9
+table by line start, nulls 0.0     line start in sheet    7192 pairs     6.7 ( +1.8) |    -2.1 ±  3.6 |   +2.4
+table by line start, nulls 0.0     place                  7192 pairs    -9.5 ( -1.6) |     2.2 ±  6.6 |   -1.8
+table by line start, nulls 0.0     sheet                  7192 pairs    12.6 ( +2.1) |    -3.0 ±  4.4 |   +3.6
+table by line start, nulls 0.25    seam                   7099 pairs     6.4 ( +1.0) |     2.4 ±  5.3 |   +0.8
+table by line start, nulls 0.25    seam in sheet          7099 pairs    -6.2 ( -1.4) |     0.8 ±  5.2 |   -1.3
+table by line start, nulls 0.25    line start             7099 pairs    71.5 (+11.8) |     8.6 ±  8.2 |   +7.6
+table by line start, nulls 0.25    line start in sheet    7099 pairs     8.2 ( +2.1) |     3.2 ±  4.3 |   +1.2
+table by line start, nulls 0.25    place                  7099 pairs    -4.1 ( -0.7) |    -0.4 ±  5.5 |   -0.7
+table by line start, nulls 0.25    sheet                  7099 pairs    -0.1 ( -0.0) |     1.1 ±  7.2 |   -0.2
+table by place, nulls 0.0          seam                   7158 pairs     0.4 ( +0.1) |    -0.2 ±  6.5 |   +0.1
+table by place, nulls 0.0          seam in sheet          7158 pairs    -0.7 ( -0.2) |    -1.2 ±  3.7 |   +0.1
+table by place, nulls 0.0          line start             7158 pairs    -5.4 ( -0.9) |    -0.0 ±  7.8 |   -0.7
+table by place, nulls 0.0          line start in sheet    7158 pairs     2.3 ( +0.6) |    -0.6 ±  3.3 |   +0.9
+table by place, nulls 0.0          place                  7158 pairs    85.9 (+13.8) |     2.5 ±  6.0 |  +13.9
+table by place, nulls 0.0          sheet                  7158 pairs     0.3 ( +0.1) |    -2.4 ±  5.9 |   +0.5
+table by place, nulls 0.25         seam                   7116 pairs     0.9 ( +0.1) |     0.9 ±  6.3 |   +0.0
+table by place, nulls 0.25         seam in sheet          7116 pairs    -9.5 ( -2.4) |    -1.9 ±  5.1 |   -1.5
+table by place, nulls 0.25         line start             7116 pairs    -4.2 ( -0.7) |    -2.0 ±  5.8 |   -0.4
+table by place, nulls 0.25         line start in sheet    7116 pairs     1.0 ( +0.3) |     0.0 ±  2.7 |   +0.4
+table by place, nulls 0.25         place                  7116 pairs    53.7 ( +9.3) |     1.5 ±  6.6 |   +7.9
+table by place, nulls 0.25         sheet                  7116 pairs    -1.3 ( -0.2) |    -3.3 ±  6.6 |   +0.3
+table by sheet, nulls 0.0          seam                   7006 pairs    -3.0 ( -0.5) |     3.2 ±  8.0 |   -0.8
+table by sheet, nulls 0.0          seam in sheet          7006 pairs    -0.1 ( -0.0) |     0.4 ±  4.2 |   -0.1
+table by sheet, nulls 0.0          line start             7006 pairs     9.0 ( +1.5) |     1.4 ±  4.9 |   +1.6
+table by sheet, nulls 0.0          line start in sheet    7006 pairs    11.3 ( +2.6) |    -0.8 ±  3.8 |   +3.2
+table by sheet, nulls 0.0          place                  7006 pairs   -10.9 ( -1.6) |    -1.6 ±  5.4 |   -1.7
+table by sheet, nulls 0.0          sheet                  7006 pairs    39.8 ( +6.7) |     3.9 ±  6.2 |   +5.8
+table by sheet, nulls 0.25         seam                   7091 pairs    -2.4 ( -0.3) |     0.3 ±  7.2 |   -0.4
+table by sheet, nulls 0.25         seam in sheet          7091 pairs    -3.6 ( -0.9) |    -3.1 ±  4.5 |   -0.1
+table by sheet, nulls 0.25         line start             7091 pairs    -0.4 ( -0.1) |     0.9 ±  5.0 |   -0.3
+table by sheet, nulls 0.25         line start in sheet    7091 pairs     5.3 ( +1.3) |     1.4 ±  4.4 |   +0.9
+table by sheet, nulls 0.25         place                  7091 pairs     7.8 ( +1.2) |    -1.0 ±  5.0 |   +1.8
+table by sheet, nulls 0.25         sheet                  7091 pairs    33.0 ( +5.8) |     4.6 ±  6.0 |   +4.7
+table by sheet and seam, nulls 0.0 seam                   7097 pairs    -5.2 ( -0.9) |     1.6 ±  5.8 |   -1.2
+table by sheet and seam, nulls 0.0 seam in sheet          7097 pairs    11.1 ( +2.8) |     1.9 ±  4.1 |   +2.2
+table by sheet and seam, nulls 0.0 line start             7097 pairs     0.8 ( +0.1) |     1.4 ±  5.8 |   -0.1
+table by sheet and seam, nulls 0.0 line start in sheet    7097 pairs     2.8 ( +0.8) |    -0.1 ±  3.8 |   +0.8
+table by sheet and seam, nulls 0.0 place                  7097 pairs    -7.1 ( -1.1) |    -2.0 ±  5.6 |   -0.9
+table by sheet and seam, nulls 0.0 sheet                  7097 pairs     7.4 ( +1.2) |    -2.5 ±  5.4 |   +1.8
+table by sheet and seam, nulls 0.25 seam                   7101 pairs    -3.4 ( -0.5) |    -0.4 ±  7.2 |   -0.4
+table by sheet and seam, nulls 0.25 seam in sheet          7101 pairs    11.7 ( +2.8) |    -1.0 ±  3.4 |   +3.7
+table by sheet and seam, nulls 0.25 line start             7101 pairs     0.4 ( +0.1) |    -1.3 ±  5.1 |   +0.3
+table by sheet and seam, nulls 0.25 line start in sheet    7101 pairs     4.9 ( +1.2) |    -2.1 ±  2.2 |   +3.2
+table by sheet and seam, nulls 0.25 place                  7101 pairs    10.4 ( +1.6) |     2.9 ±  6.6 |   +1.1
+table by sheet and seam, nulls 0.25 sheet                  7101 pairs    17.1 ( +2.9) |    -1.9 ±  5.6 |   +3.4
+
+##### planted in the lines of hands 1: 1250 lines, 27 sheets
+table by seam, nulls 0.0           seam                   2537 pairs    37.2 ( +3.8) |     2.8 ±  9.8 |   +3.5
+table by seam, nulls 0.0           seam in sheet          2537 pairs     3.1 ( +0.7) |     0.2 ±  4.4 |   +0.7
+table by seam, nulls 0.0           line start             2537 pairs    -3.4 ( -0.4) |    -4.3 ±  6.6 |   +0.1
+table by seam, nulls 0.0           line start in sheet    2537 pairs     0.5 ( +0.1) |     0.2 ±  4.2 |   +0.1
+table by seam, nulls 0.0           place                  2537 pairs    11.6 ( +1.2) |     0.0 ±  9.0 |   +1.3
+table by seam, nulls 0.0           sheet                  2537 pairs     9.2 ( +1.1) |    -0.5 ±  8.2 |   +1.2
+table by seam, nulls 0.25          seam                   2516 pairs    -1.6 ( -0.2) |    -0.5 ± 10.0 |   -0.1
+table by seam, nulls 0.25          seam in sheet          2516 pairs     2.9 ( +0.7) |    -0.5 ±  3.3 |   +1.0
+table by seam, nulls 0.25          line start             2516 pairs     3.3 ( +0.3) |     0.1 ±  9.4 |   +0.3
+table by seam, nulls 0.25          line start in sheet    2516 pairs     3.5 ( +0.9) |     1.7 ±  3.6 |   +0.5
+table by seam, nulls 0.25          place                  2516 pairs    10.0 ( +1.2) |     1.6 ±  9.3 |   +0.9
+table by seam, nulls 0.25          sheet                  2516 pairs     6.4 ( +0.7) |     3.8 ±  6.2 |   +0.4
+table by line start, nulls 0.0     seam                   2499 pairs     8.5 ( +0.9) |    -3.7 ±  7.7 |   +1.6
+table by line start, nulls 0.0     seam in sheet          2499 pairs     5.3 ( +1.4) |    -0.8 ±  3.6 |   +1.7
+table by line start, nulls 0.0     line start             2499 pairs    20.4 ( +2.2) |    -2.1 ±  7.8 |   +2.9
+table by line start, nulls 0.0     line start in sheet    2499 pairs     1.2 ( +0.4) |    -2.2 ±  3.5 |   +1.0
+table by line start, nulls 0.0     place                  2499 pairs     9.0 ( +1.1) |     1.3 ± 11.3 |   +0.7
+table by line start, nulls 0.0     sheet                  2499 pairs    -6.1 ( -0.7) |    -2.9 ±  7.3 |   -0.4
+table by line start, nulls 0.25    seam                   2581 pairs    -8.7 ( -1.0) |    -4.5 ±  6.0 |   -0.7
+table by line start, nulls 0.25    seam in sheet          2581 pairs     2.0 ( +0.5) |    -0.8 ±  3.6 |   +0.8
+table by line start, nulls 0.25    line start             2581 pairs     9.2 ( +1.0) |     3.9 ± 12.4 |   +0.4
+table by line start, nulls 0.25    line start in sheet    2581 pairs     0.2 ( +0.1) |     1.1 ±  3.0 |   -0.3
+table by line start, nulls 0.25    place                  2581 pairs     0.9 ( +0.1) |     2.3 ±  9.1 |   -0.1
+table by line start, nulls 0.25    sheet                  2581 pairs     4.7 ( +0.5) |     4.6 ±  8.1 |   +0.0
+table by place, nulls 0.0          seam                   2554 pairs   -15.8 ( -1.7) |     2.7 ± 11.2 |   -1.7
+table by place, nulls 0.0          seam in sheet          2554 pairs    -5.7 ( -1.4) |    -0.9 ±  3.2 |   -1.5
+table by place, nulls 0.0          line start             2554 pairs    -5.5 ( -0.5) |    -4.8 ± 10.1 |   -0.1
+table by place, nulls 0.0          line start in sheet    2554 pairs     1.4 ( +0.3) |    -1.0 ±  3.6 |   +0.7
+table by place, nulls 0.0          place                  2554 pairs    42.1 ( +4.3) |    -1.5 ±  9.5 |   +4.6
+table by place, nulls 0.0          sheet                  2554 pairs     1.3 ( +0.2) |    -6.8 ±  7.3 |   +1.1
+table by place, nulls 0.25         seam                   2552 pairs    -6.0 ( -0.6) |     1.3 ± 10.4 |   -0.7
+table by place, nulls 0.25         seam in sheet          2552 pairs     5.1 ( +1.3) |     1.4 ±  5.3 |   +0.7
+table by place, nulls 0.25         line start             2552 pairs     4.5 ( +0.5) |     5.2 ±  9.4 |   -0.1
+table by place, nulls 0.25         line start in sheet    2552 pairs     2.0 ( +0.6) |     0.3 ±  3.9 |   +0.4
+table by place, nulls 0.25         place                  2552 pairs    29.3 ( +3.2) |    -2.0 ±  8.3 |   +3.8
+table by place, nulls 0.25         sheet                  2552 pairs   -16.6 ( -2.1) |    -3.0 ±  8.4 |   -1.6
+table by sheet, nulls 0.0          seam                   2525 pairs    -3.7 ( -0.4) |     1.9 ±  9.0 |   -0.6
+table by sheet, nulls 0.0          seam in sheet          2525 pairs     0.8 ( +0.2) |    -0.7 ±  4.3 |   +0.3
+table by sheet, nulls 0.0          line start             2525 pairs     8.6 ( +0.9) |    -2.2 ±  6.9 |   +1.6
+table by sheet, nulls 0.0          line start in sheet    2525 pairs     4.9 ( +1.1) |    -0.7 ±  4.3 |   +1.3
+table by sheet, nulls 0.0          place                  2525 pairs    -2.6 ( -0.3) |     0.7 ±  9.5 |   -0.3
+table by sheet, nulls 0.0          sheet                  2525 pairs    18.4 ( +2.2) |     0.0 ±  4.9 |   +3.7
+table by sheet, nulls 0.25         seam                   2507 pairs     7.2 ( +0.8) |     1.8 ±  6.4 |   +0.9
+table by sheet, nulls 0.25         seam in sheet          2507 pairs    -7.7 ( -2.1) |    -0.1 ±  3.5 |   -2.2
+table by sheet, nulls 0.25         line start             2507 pairs    -1.4 ( -0.1) |    -0.4 ±  7.3 |   -0.1
+table by sheet, nulls 0.25         line start in sheet    2507 pairs    -0.9 ( -0.3) |    -2.6 ±  3.2 |   +0.5
+table by sheet, nulls 0.25         place                  2507 pairs     7.6 ( +0.8) |    -1.7 ±  8.7 |   +1.1
+table by sheet, nulls 0.25         sheet                  2507 pairs     3.1 ( +0.4) |    -1.9 ±  7.3 |   +0.7
+table by sheet and seam, nulls 0.0 seam                   2558 pairs    -0.4 ( -0.0) |    -1.7 ± 11.6 |   +0.1
+table by sheet and seam, nulls 0.0 seam in sheet          2558 pairs     6.6 ( +1.5) |    -0.9 ±  4.0 |   +1.9
+table by sheet and seam, nulls 0.0 line start             2558 pairs    -5.8 ( -0.6) |     0.4 ± 10.8 |   -0.6
+table by sheet and seam, nulls 0.0 line start in sheet    2558 pairs    -1.9 ( -0.4) |    -0.9 ±  3.8 |   -0.3
+table by sheet and seam, nulls 0.0 place                  2558 pairs    -1.8 ( -0.2) |    -1.8 ± 10.0 |   +0.0
+table by sheet and seam, nulls 0.0 sheet                  2558 pairs     2.1 ( +0.2) |     0.4 ±  6.8 |   +0.2
+table by sheet and seam, nulls 0.25 seam                   2554 pairs    11.5 ( +1.2) |    -3.4 ±  9.2 |   +1.6
+table by sheet and seam, nulls 0.25 seam in sheet          2554 pairs    -0.5 ( -0.1) |    -0.7 ±  4.2 |   +0.0
+table by sheet and seam, nulls 0.25 line start             2554 pairs     1.0 ( +0.1) |     1.5 ±  7.2 |   -0.1
+table by sheet and seam, nulls 0.25 line start in sheet    2554 pairs    -9.4 ( -2.4) |    -1.5 ±  3.4 |   -2.3
+table by sheet and seam, nulls 0.25 place                  2554 pairs     6.6 ( +0.7) |     6.1 ±  8.9 |   +0.1
+table by sheet and seam, nulls 0.25 sheet                  2554 pairs     6.0 ( +0.7) |    -3.3 ±  9.6 |   +1.0
+
+##### as written, hands 23
+manuscript                         seam                   7625 pairs     4.1 ( +0.6) |     2.3 ±  6.7 |   +0.3
+manuscript                         seam in sheet          7625 pairs     0.5 ( +0.1) |    -0.4 ±  3.6 |   +0.3
+manuscript                         line start             7625 pairs     1.8 ( +0.3) |    11.0 ±  6.6 |   -1.4
+manuscript                         line start in sheet    7625 pairs     1.5 ( +0.3) |     0.7 ±  4.4 |   +0.2
+manuscript                         place                  7625 pairs    24.1 ( +4.1) |    -3.2 ±  5.8 |   +4.7
+manuscript                         sheet                  7625 pairs    52.9 ( +7.5) |    43.6 ±  7.0 |   +1.3
+
+##### as written, hands 1
+manuscript                         seam                   2744 pairs    10.9 ( +1.1) |     3.2 ±  9.3 |   +0.8
+manuscript                         seam in sheet          2744 pairs     0.4 ( +0.1) |     1.2 ±  5.0 |   -0.2
+manuscript                         line start             2744 pairs    14.9 ( +1.6) |     0.0 ±  4.2 |   +3.6
+manuscript                         line start in sheet    2744 pairs     7.0 ( +1.4) |    -0.1 ±  2.6 |   +2.7
+manuscript                         place                  2744 pairs     9.4 ( +1.1) |    -1.9 ±  9.0 |   +1.3
+manuscript                         sheet                  2744 pairs    39.3 ( +4.5) |    16.1 ±  7.4 |   +3.2
+
+##### as written, hands 2
+manuscript                         seam                   4073 pairs    12.8 ( +1.5) |     2.9 ±  7.6 |   +1.3
+manuscript                         seam in sheet          4073 pairs     3.0 ( +0.5) |    -0.2 ±  6.7 |   +0.5
+manuscript                         line start             4073 pairs     1.1 ( +0.1) |     8.5 ±  8.4 |   -0.9
+manuscript                         line start in sheet    4073 pairs     7.7 ( +1.3) |    -2.9 ±  5.0 |   +2.1
+manuscript                         place                  4073 pairs    19.1 ( +2.2) |    -0.5 ±  8.6 |   +2.3
+manuscript                         sheet                  4073 pairs    53.3 ( +5.4) |    38.1 ± 10.6 |   +1.4
+
+##### as written, hands 3
+manuscript                         seam                   3653 pairs     2.2 ( +0.2) |    -1.8 ±  8.1 |   +0.5
+manuscript                         seam in sheet          3653 pairs    -3.6 ( -0.5) |     0.5 ±  6.3 |   -0.7
+manuscript                         line start             3653 pairs    -7.5 ( -0.9) |     2.7 ±  6.9 |   -1.5
+manuscript                         line start in sheet    3653 pairs    -0.3 ( -0.0) |    -1.6 ±  6.2 |   +0.2
+manuscript                         place                  3653 pairs     1.8 ( +0.2) |    -2.2 ±  8.9 |   +0.4
+manuscript                         sheet                  3653 pairs    19.8 ( +2.0) |    21.5 ± 10.5 |   -0.2
+
+##### cleaned, hands 23
+manuscript                         seam                   7573 pairs     5.8 ( +0.9) |     1.2 ±  7.1 |   +0.7
+manuscript                         seam in sheet          7573 pairs     0.4 ( +0.1) |    -0.3 ±  5.4 |   +0.1
+manuscript                         line start             7573 pairs     3.9 ( +0.7) |     7.9 ±  6.3 |   -0.6
+manuscript                         line start in sheet    7573 pairs     3.0 ( +0.7) |    -0.1 ±  5.5 |   +0.6
+manuscript                         place                  7573 pairs    24.5 ( +3.8) |    -0.8 ±  6.6 |   +3.8
+manuscript                         sheet                  7573 pairs    55.0 ( +7.6) |    44.0 ±  5.2 |   +2.1
+
+##### cleaned, hands 1
+manuscript                         seam                   2673 pairs     9.9 ( +1.0) |     2.5 ±  9.2 |   +0.8
+manuscript                         seam in sheet          2673 pairs     1.8 ( +0.4) |     0.8 ±  3.9 |   +0.3
+manuscript                         line start             2673 pairs    11.6 ( +1.3) |     2.0 ±  8.6 |   +1.1
+manuscript                         line start in sheet    2673 pairs     4.6 ( +1.0) |     2.2 ±  5.7 |   +0.4
+manuscript                         place                  2673 pairs     5.4 ( +0.6) |    -1.4 ±  9.8 |   +0.7
+manuscript                         sheet                  2673 pairs    35.9 ( +3.7) |    17.3 ±  8.4 |   +2.2
+
+##### cleaned, hands 2
+manuscript                         seam                   4046 pairs    12.5 ( +1.4) |    -1.6 ±  8.0 |   +1.8
+manuscript                         seam in sheet          4046 pairs     0.5 ( +0.1) |     0.6 ±  6.9 |   -0.0
+manuscript                         line start             4046 pairs    -0.8 ( -0.1) |     5.8 ±  8.2 |   -0.8
+manuscript                         line start in sheet    4046 pairs    10.1 ( +1.7) |     0.3 ±  5.4 |   +1.8
+manuscript                         place                  4046 pairs    19.2 ( +2.5) |    -2.9 ±  8.4 |   +2.6
+manuscript                         sheet                  4046 pairs    55.9 ( +6.0) |    35.9 ±  8.7 |   +2.3
+
+##### cleaned, hands 3
+manuscript                         seam                   3629 pairs     5.3 ( +0.6) |     3.8 ±  5.1 |   +0.3
+manuscript                         seam in sheet          3629 pairs    -1.2 ( -0.2) |     1.7 ±  6.0 |   -0.5
+manuscript                         line start             3629 pairs    -6.1 ( -0.7) |     4.2 ±  7.8 |   -1.3
+manuscript                         line start in sheet    3629 pairs     0.2 ( +0.0) |     2.1 ±  6.0 |   -0.3
+manuscript                         place                  3629 pairs     0.0 ( +0.0) |    -2.8 ±  9.4 |   +0.3
+manuscript                         sheet                  3629 pairs    18.6 ( +2.1) |    23.2 ±  8.0 |   -0.6
+
+##### cut carefully, hands 23
+manuscript                         seam                  11892 pairs    17.1 ( +3.5) |     7.2 ±  4.5 |   +2.2
+manuscript                         seam in sheet         11892 pairs     4.8 ( +1.1) |    -0.2 ±  3.8 |   +1.3
+manuscript                         line start            11892 pairs     5.5 ( +1.2) |     8.0 ±  3.7 |   -0.7
+manuscript                         line start in sheet   11892 pairs     9.9 ( +2.5) |     1.5 ±  2.5 |   +3.3
+manuscript                         place                 11892 pairs     7.1 ( +1.4) |    -0.9 ±  5.6 |   +1.4
+manuscript                         sheet                 11892 pairs   102.8 (+17.7) |    81.4 ±  7.2 |   +3.0
+
+##### cut carefully, hands 1
+manuscript                         seam                   3811 pairs    18.4 ( +2.3) |     2.5 ±  9.7 |   +1.6
+manuscript                         seam in sheet          3811 pairs     3.6 ( +0.9) |     0.3 ±  4.6 |   +0.7
+manuscript                         line start             3811 pairs    17.4 ( +2.1) |     6.2 ±  5.6 |   +2.0
+manuscript                         line start in sheet    3811 pairs     3.1 ( +0.8) |     2.4 ±  5.2 |   +0.1
+manuscript                         place                  3811 pairs    16.2 ( +1.9) |    -0.2 ±  7.7 |   +2.1
+manuscript                         sheet                  3811 pairs    34.7 ( +4.4) |    20.8 ±  5.7 |   +2.4
+
+##### cut carefully, hands 2
+manuscript                         seam                   6086 pairs    21.9 ( +2.9) |     6.7 ±  6.9 |   +2.2
+manuscript                         seam in sheet          6086 pairs     7.0 ( +1.3) |    -0.7 ±  6.0 |   +1.3
+manuscript                         line start             6086 pairs     3.5 ( +0.5) |     7.1 ±  5.4 |   -0.7
+manuscript                         line start in sheet    6086 pairs    11.8 ( +2.3) |     1.7 ±  4.8 |   +2.1
+manuscript                         place                  6086 pairs     8.6 ( +1.3) |     1.1 ±  5.7 |   +1.3
+manuscript                         sheet                  6086 pairs    83.5 (+12.1) |    66.0 ±  6.5 |   +2.7
+
+##### cut carefully, hands 3
+manuscript                         seam                   5883 pairs    16.4 ( +2.4) |     4.7 ±  4.8 |   +2.5
+manuscript                         seam in sheet          5883 pairs     3.2 ( +0.5) |     1.6 ±  5.9 |   +0.3
+manuscript                         line start             5883 pairs     0.9 ( +0.1) |     3.0 ±  8.6 |   -0.2
+manuscript                         line start in sheet    5883 pairs     4.8 ( +0.8) |     2.0 ±  6.5 |   +0.4
+manuscript                         place                  5883 pairs     8.0 ( +1.1) |     0.1 ±  7.0 |   +1.1
+manuscript                         sheet                  5883 pairs    73.2 ( +9.8) |    51.2 ±  9.5 |   +2.3
+
+##### cut loosely, hands 23
+manuscript                         seam                  12688 pairs    21.8 ( +5.0) |     7.7 ±  4.2 |   +3.3
+manuscript                         seam in sheet         12688 pairs     8.9 ( +2.4) |     0.4 ±  4.0 |   +2.1
+manuscript                         line start            12688 pairs    11.8 ( +2.3) |     9.4 ±  3.0 |   +0.8
+manuscript                         line start in sheet   12688 pairs     8.4 ( +2.4) |     2.5 ±  2.8 |   +2.1
+manuscript                         place                 12688 pairs     9.7 ( +1.9) |     1.2 ±  5.4 |   +1.6
+manuscript                         sheet                 12688 pairs   109.4 (+20.1) |    76.9 ±  5.6 |   +5.8
+
+##### cut loosely, hands 1
+manuscript                         seam                   4150 pairs    12.6 ( +1.6) |     3.5 ±  8.3 |   +1.1
+manuscript                         seam in sheet          4150 pairs     2.0 ( +0.5) |    -0.2 ±  3.0 |   +0.7
+manuscript                         line start             4150 pairs    20.3 ( +2.5) |    10.6 ±  6.5 |   +1.5
+manuscript                         line start in sheet    4150 pairs     7.0 ( +1.8) |     2.2 ±  2.9 |   +1.6
+manuscript                         place                  4150 pairs     9.1 ( +1.2) |    -1.2 ±  8.7 |   +1.2
+manuscript                         sheet                  4150 pairs    37.3 ( +5.4) |    17.9 ±  6.8 |   +2.8
+
+##### cut loosely, hands 2
+manuscript                         seam                   6450 pairs    22.8 ( +3.5) |    10.3 ±  7.4 |   +1.7
+manuscript                         seam in sheet          6450 pairs    11.0 ( +2.1) |     0.3 ±  4.9 |   +2.2
+manuscript                         line start             6450 pairs    11.8 ( +1.9) |     8.5 ±  7.6 |   +0.4
+manuscript                         line start in sheet    6450 pairs    13.2 ( +2.6) |     1.7 ±  3.7 |   +3.1
+manuscript                         place                  6450 pairs    15.4 ( +2.2) |    -1.1 ±  6.4 |   +2.6
+manuscript                         sheet                  6450 pairs    88.8 (+12.9) |    62.6 ±  5.5 |   +4.8
+
+##### cut loosely, hands 3
+manuscript                         seam                   6319 pairs    18.4 ( +2.5) |     5.0 ±  6.3 |   +2.1
+manuscript                         seam in sheet          6319 pairs     7.6 ( +1.4) |     1.7 ±  6.1 |   +1.0
+manuscript                         line start             6319 pairs    15.7 ( +2.2) |     4.3 ±  6.9 |   +1.6
+manuscript                         line start in sheet    6319 pairs     9.4 ( +1.6) |     0.1 ±  4.6 |   +2.0
+manuscript                         place                  6319 pairs     9.1 ( +1.2) |     1.0 ±  6.8 |   +1.2
+manuscript                         sheet                  6319 pairs    79.1 (+12.0) |    48.6 ±  8.1 |   +3.7
+
+##### standing words, hands 23
+manuscript                         seam                   9982 pairs    20.8 ( +3.8) |     4.1 ±  5.7 |   +2.9
+manuscript                         seam in sheet          9982 pairs     5.5 ( +1.6) |    -0.2 ±  4.2 |   +1.4
+manuscript                         line start             9982 pairs     2.3 ( +0.4) |     8.4 ±  5.0 |   -1.2
+manuscript                         line start in sheet    9982 pairs     9.3 ( +2.4) |     2.1 ±  3.5 |   +2.0
+manuscript                         place                  9982 pairs    11.9 ( +2.1) |     0.6 ±  4.0 |   +2.8
+manuscript                         sheet                  9982 pairs    63.3 (+10.6) |    50.9 ±  4.9 |   +2.6
+
+##### standing words, hands 1
+manuscript                         seam                   3708 pairs    14.7 ( +1.6) |     1.5 ±  6.9 |   +1.9
+manuscript                         seam in sheet          3708 pairs     1.1 ( +0.3) |     0.0 ±  2.4 |   +0.5
+manuscript                         line start             3708 pairs    18.0 ( +2.3) |     2.8 ±  6.9 |   +2.2
+manuscript                         line start in sheet    3708 pairs     3.4 ( +0.8) |     0.9 ±  3.1 |   +0.8
+manuscript                         place                  3708 pairs     8.1 ( +1.0) |     0.6 ±  7.5 |   +1.0
+manuscript                         sheet                  3708 pairs    36.1 ( +4.9) |    21.7 ±  8.5 |   +1.7
+
+##### standing words, hands 2
+manuscript                         seam                   5143 pairs    16.5 ( +2.2) |     3.7 ±  8.7 |   +1.5
+manuscript                         seam in sheet          5143 pairs     4.4 ( +0.9) |     0.5 ±  5.7 |   +0.7
+manuscript                         line start             5143 pairs     2.8 ( +0.4) |     4.9 ±  6.3 |   -0.3
+manuscript                         line start in sheet    5143 pairs    13.8 ( +2.6) |     1.1 ±  5.1 |   +2.5
+manuscript                         place                  5143 pairs     4.7 ( +0.6) |    -3.8 ±  6.6 |   +1.3
+manuscript                         sheet                  5143 pairs    53.7 ( +6.4) |    36.2 ±  7.8 |   +2.2
+
+##### standing words, hands 3
+manuscript                         seam                   4988 pairs    20.2 ( +2.7) |    -0.6 ±  7.9 |   +2.6
+manuscript                         seam in sheet          4988 pairs     5.9 ( +1.0) |    -0.5 ±  5.4 |   +1.2
+manuscript                         line start             4988 pairs     5.9 ( +0.7) |     2.8 ±  7.8 |   +0.4
+manuscript                         line start in sheet    4988 pairs     7.3 ( +1.4) |     3.0 ±  5.0 |   +0.9
+manuscript                         place                  4988 pairs     4.9 ( +0.7) |    -0.8 ±  6.2 |   +0.9
+manuscript                         sheet                  4988 pairs    45.7 ( +5.6) |    33.6 ±  6.9 |   +1.7

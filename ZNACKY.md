@@ -31,6 +31,8 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 **Co se nepotvrdilo**
 
 - Sloupec na f49v nejde v pořadí kruhu (E22).
+- Jednotlivé vrstvy teorie kola jako tabulka u rukou 2 a 3 nejsou: znak na začátku řádku spolehlivě, místo v řádku a arch slabě (I42). Obě kola naráz test nerozhodne.
+- Šev není jedno rozdělení začátků posunuté po kruhu (I43).
 - První lamač vlastní pomůcku z jejího výstupu nerozlouskl: četnosti samy kolo neurčí (I41, [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac)).
 - Značka před řádkem na f49v o obsahu řádku nic měřitelného neříká; test by ale viděl jen vliv na polovinu slov řádku (E18).
 - f57v není tabulka, kde se proti značce čte slovo ze sousedního prstence (I24).
@@ -353,6 +355,8 @@ Co ze stránky f57v zbývá: je výjimečná tím, **co** na ní stojí (řada �
 | Pomůcka podle teorie kola na latině a italštině (rychlý pokus): kolo slov, K1 po stránce, K2 podle posledního znaku slova, sedm variant | Otáčení pořadí řeči schová (návaznost 0,004 až 0,038 proti 0,05 až 0,50 se stojícími koly; rukopis 0,005) a text jde přečíst zpět celý. Šev nedělá (0,00 proti 0,24), vazbu konce slova na jádro dalšího taky ne. Kolo o 68 políčkách je malé (68 slov, čtení zpět 34 až 59 %). | kontrola se stojícími koly; stejně velký kus rukopisu drží 34 až 35 měr z 36, pomůcka 10 až 21; jedna stavba kola z mnoha, bez recenze | I39 | [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus) |
 | Táž pomůcka s krokem 2: kolo nese slova bez začátku, začátek se doplní podle konce předchozího slova (tabulka opsaná z podoby B) | Šev je (pevné pravidlo 0,43, volně 0,14; rukopis 0,24), pořadí řeči zůstává schované (0,000 až 0,018) a čtení zpět drží (98 až 99 %). Vazba konce slova na jádro dalšího se neobjeví; slovník je moc plochý (deset nejčastějších slov 11 až 16 % proti 23 %). | šev je vložený, ne nález; nejblíž slabika, kola málo, krok 2 volně: 16 až 25 měr z 36, kus rukopisu 34 až 36; bez recenze | I40 | [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) |
 | Lamač na vlastní pomůcce: najde kolo jen z výstupu? | Ne. Návaznost po lamači je stejná jako před ním (190 proti 208, otevřený text 1 067) a správně přečte 2 až 13 %. Nepravé kolo má v jeho míře lepší hodnotu než pravé. | zamíchaný text 2 až 10; špatné pravidlo otáčení dopadne stejně; četnosti kolo neurčí, hledat je třeba podle návaznosti; bez recenze | I41 | [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac) |
+| Táž míra jako u I36 pro každý druh stavu teorie (šev, znak na začátku řádku, místo v řádku, arch) a uvnitř archu | U rukou 2 a 3 jednotlivé vrstvy nejsou: znak na začátku řádku −1,4 až +0,8 odchylky (zasazená tabulka 7,6 až 9,9), místo +1,4 až +4,7 (7,9 až 13,9), arch +1,3 až +2,1 v textu, jak je psán (4,7 až 5,8). Obě kola naráz: otevřené. | tabulku podle archu a švu naráz test přes celou ruku nevidí (−1,2) a uvnitř archu jen slabě (+2,2 až +3,7; rukopis +0,1 až +2,1); u ruky 1 test nerozhodne; bez recenze | I42 | [zápis](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu) |
+| Je šev jedno rozdělení začátků posunuté po kruhu? | Ne. Po různých koncích slova jsou začátky různě nerovné: 2,21 až 3,19 bitu při nejistotě ±0,05, ve všech podobách a u všech rukou. `-y` a `-l` jsou si u rukou 2 a 3 nápadně blízko. | zasazený posun test nechá projít (2,83 až 2,97; dvojice se shodují); jen čistý posun přes všechny začátky; bez recenze | I43 | [zápis](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu) |
 
 **Proč přesná kopie kola nevychází: na listu je málo místa.** Pod sedmnácti značkami jedné čtvrtiny stojí v prvním prstenci jen 10 až 13 různých věcí, ve třetím 7 až 9, ve čtvrtém 6 až 11. Sedmnáct poloh tedy nevede k sedmnácti různým výsledkům a čtenář je od sebe nerozezná. Z 240 výkladů přečte aspoň 80 % vstupu jediný, a ten čte jen řadu značek samu.
 
@@ -711,6 +715,7 @@ Upřesnění RemoteFox (6. 10. 2026): „Ty znaky tam doslova stojí zvlášť, 
 - **Pro:** oba prstence znaků mají skoro stejnou zásobu a liší se v pár kusech; `s` a `a` jsou jen ve čtvrtém prstenci. Ve dvojicích stojí `s` a `a` jen na prvním místě (`s y` dvakrát, `a r`), na druhém nikdy. Druhé značky jsou všechny z řady sedmnácti kromě `g`, které na skenu vypadá jako `d` s ocáskem. Oba znaky na „svém“ prstenci má při tomhle čtení 10 položek z 11, při obráceném 7 z 11.
 - **Nepotvrzeno:** jedno společné pootočení prstenců, při kterém by značky každé dvojice padly na paprsek, kde dvojice stojí, není. Sedí nejvýš u 4 položek z 10 a náhodně přeházené úhly dají stejně dobrý výsledek v 16 až 100 % případů. Test je slabý, protože se znaky na prstencích opakují (rychlý počet mimo skripty).
 - **Nevysvětluje:** trojici `d o l`.
+- **Fyzická poznámka RemoteFox (6. 10. 2026):** kdyby to byly disky pergamenu naskládané na sobě, pootočení spodního disku otočí i všechny disky nad ním. Největší disk leží dole a je z něj vidět jen vnější prstenec; samostatně se dá pootočit jen ten nejhořejší. Nastavení pomůcky by pak nebyla čtyři nezávislá čísla, ale pootočení každého disku proti disku pod ním.
 - **Kde to zkoušet dál:** v textu. Znak navíc na začátku řádku je `y`, `d`, `s`, `t`, `p`; konce slov jsou `y`, `n`, `l`, `r`, `o`, `s`, `d`. Jsou to dvě různé zásoby a obě na listu jsou; jestli jsou to dvě kola, měla by každá z těch dvou věcí v textu řídit něco jiného.
 
 #### Co znamená střídání značek a slova: tři čtení
@@ -769,7 +774,9 @@ Každý test musí umět dvě věci: dívat se na to, co následuje při daném 
 9. **Rozvrh po řádcích:** jestli je sloupec na f49v rozvrh nastavení, měl by se cyklus projevit i tam, kde zapsaný není. Zkouška z bodu 3 se stavem „kolikátý řádek od začátku odstavce nebo stránky, modulo 6“, s jinými délkami cyklu jako kontrolou. Na f49v samé to rozhodnout nejde (26 řádků, a cyklus tam přerušují vložky); k ní patří čtení na skenu, jestli se psalo přes kresbu.
 
 10. **Stroj se sléváním a stavem:** postavit pomůcku podle oddílu „Proč víc kol nestačí“ (jednotka slabika nebo slovo, málo poloh, víc vstupů na jedno políčko, stav z posledního znaku slova, návrat do klidu na začátku řádku, arch otáčí o jedno až dvě místa) a změřit ji jednou cestou jako ostatní stroje. Otázky: kolik slévání je potřeba, aby vazba sousedů spadla na úroveň rukopisu; zůstanou přitom četnosti tvarů nerovné; a kolik vstupu jde potom přečíst zpět.
-11. **Je šev pootočení kola?** Rozdělení začátků slova po každém konci předchozího slova: jsou to posuny jednoho rozdělení po kruhu, nebo nezávislé obliby? Hledá se pořadí začátků na kruhu a posun pro každý konec; nula jsou táž rozdělení s řádky zamíchanými, kontrola je zasazené kolo.
+11. **Je šev pootočení kola?** *Změřeno 6. 10. večer: čistý posun jednoho rozdělení to není ([zápis](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu), I43).* Rozdělení začátků slova po každém konci předchozího slova: jsou to posuny jednoho rozdělení po kruhu, nebo nezávislé obliby? Hledá se pořadí začátků na kruhu a posun pro každý konec; nula jsou táž rozdělení s řádky zamíchanými, kontrola je zasazené kolo.
+
+*Body 1 až 4 změřeny 6. 10. večer ([zápis](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu), I42): vrstvy jednotlivě u rukou 2 a 3 nejsou, obě kola naráz test nerozhodne.*
 
 Všech jedenáct bodů přes šest podob textu a po rukou, tedy i přes [bucket korpus](#bucket-korpus); rozhoduje normalizovaný korpus (odstavec „Na čem měřit“ výš).
 
@@ -1194,6 +1201,70 @@ Meze: jeden lamač, jedna míra, 12 000 slov; umisťují se jen zbytky psané as
 
 **Soubory:** `scripts/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`, FAKTA I41
 
+#### Mění stav to, co následuje po slově? Vrstvy teorie jednotlivě a uvnitř archu
+
+Body 1 až 4 z [Co by rozhodlo](#co-by-rozhodlo). Tabulka otáčená švem se měřila přes celou ruku (I36) a u rukou 2 a 3 není; tabulka, která se mění i s archem, by se ale v takovém měření zprůměrovala. Tady táž míra pro každý druh stavu teorie a navíc s archem drženým pevně. Míra: sousední vnitřní slova řádku b c a stav místa; kolik stav říká o slově c, když je slovo b známé (pod šifrou se stavem je totéž slovo b v jiném stavu jiná jednotka a jednotka říká, co přijde). Stavy: šev (poslední znak slova před b), začátek řádku (první znak řádku, jak je psán; vymyšlený znak teorie), místo slova v řádku, arch; a šev i začátek řádku ještě „uvnitř archu“ (vrstvy tvoří arch a slovo b dohromady). Nula: stavy přeházené mezi dvojicemi téže vrstvy. Co dělá skladba řádku a archu, odečítá srovnání s týmiž řádky s vnitřními slovy v náhodném pořadí (dvacetkrát); výsledek je rozdíl v odchylkách přeházených. Zasazená kontrola pro každý druh stavu: latina písmeno na slovo, tabulka jiná pro každý stav, v řádcích rukopisu, s 0 a 25 % nulových slov; a jedna, kde se tabulka mění s archem i posledním znakem naráz, tedy případ, který I36 vidět nemohlo. Pět podob textu (bez bucket korpusu), ruce 2 a 3 dohromady a 1, 2, 3; první řádky odstavců vynechané.
+
+**Výsledek:** **jednotlivé vrstvy u rukou 2 a 3 padají (tabulka podle znaku na začátku řádku spolehlivě, podle místa v řádku a podle archu slabě); obě kola naráz zůstávají otevřená, protože na ně test nemá sílu; u ruky 1 test nerozhodne skoro nic.** Čísla jsou rozdíl proti přeházeným řádkům v odchylkách.
+
+Zasazené tabulky v řádcích rukou 2 a 3, bez nul / se čtvrtinou nulových slov:
+
+| tabulka podle | stav, kterým se měří | co test vidí |
+|---|---|---|
+| švu | šev | +12,9 / +4,2 |
+| znaku na začátku řádku | začátek řádku | +9,9 / +7,6 |
+| místa v řádku | místo | +13,9 / +7,9 |
+| archu | arch | +5,8 / +4,7 |
+| archu a švu naráz | šev přes celou ruku | −1,2 / −0,4 (slepý, jak se čekalo) |
+| archu a švu naráz | šev uvnitř archu | +2,2 / +3,7 |
+
+Rukopis, ruce 2 a 3, po podobách (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova):
+
+| stav | rukopis | zasazená tabulka by dala | závěr |
+|---|---|---|---|
+| začátek řádku | −1,4 / −0,6 / −0,7 / +0,8 / −1,2 | 7,6 až 9,9 | padá spolehlivě |
+| místo v řádku | +4,7 / +3,8 / +1,4 / +1,6 / +2,8 | 7,9 až 13,9 | padá slabě; +4,7 dělá smíchání dvou rukou (ruka 2 sama +2,3, ruka 3 +0,4) |
+| arch | +1,3 / +2,1 / +3,0 / +5,8 / +2,6 | 4,7 až 5,8 | v textu, jak je psán, a v očištěném padá slabě; po řezech číslo roste na úroveň kontroly, ale řez sám vyrábí pořadí (C13) |
+| šev | +0,3 / +0,7 / +2,2 / +3,3 / +2,9 | 4,2 až 12,9 | jako v I36: není; růst po řezech je známý účinek řezu |
+| šev uvnitř archu | +0,3 / +0,1 / +1,3 / +2,1 / +1,4 | 2,2 až 3,7 | **otevřené**, test na to nestačí |
+| začátek řádku uvnitř archu | +0,2 / +0,6 / +3,3 / +2,1 / +2,0 | neměřeno | otevřené |
+
+- **Slepá skvrna I36 je skutečná.** Tabulku, která se mění s archem i posledním znakem naráz, test přes celou ruku nevidí vůbec (−1,2). To je přesně to, co teorie kola tvrdila o dosavadních měřeních.
+- **Uvnitř archu ji vidí jen slabě** (+2,2 až +3,7) a rukopis dává +0,1 až +2,1. Od sebe se to odlišit nedá. Zkoušela jsem na zasazené kontrole (ne na rukopisu) jiný počet nejčastějších slov, od 20 do 1 000: bez nulových slov vyjde nejvýš +5,1, se čtvrtinou nul nikdy víc než +2,1. Devatenáct archů krát pět stavů krát slovo je na 18 tisíc slov moc buněk.
+- **Znak na začátku řádku jako stav tabulky u rukou 2 a 3 není,** v žádné podobě textu. Zasazenou tabulku by test viděl se 7,6 až 9,9 odchylky i se čtvrtinou nulových slov.
+- **Ruka 1:** zasazené tabulky dávají v jejích řádcích jen +2,9 až +4,6 bez nul a +0,4 až +3,8 se čtvrtinou nul, obě kola naráz +1,9 a 0,0. Rukopis: začátek řádku +3,6 / +1,1 / +2,0 / +1,5 / +2,2, arch +3,2 / +2,2 / +2,4 / +2,8 / +1,7, ostatní do +2,7. Největší číslo ruky 1 je právě začátek řádku v textu, jak je psán (+3,6, zasazená tabulka +2,9), a ruka 1 je ta, která psala kolo i sloupec na f49v. Je to jedno číslo ze 120 a po očištění textu klesá na +1,1: stopa, ne nález.
+
+Co z toho plyne pro teorii: K2 samo (I36), znak řádku samo, místo v řádku samo a arch samo jako tabulka u rukou 2 a 3 nejsou. Zbývá jen kombinace, kde se význam slova mění až s archem a stavem dohromady, a tu z textu téhle velikosti tímhle způsobem nerozhodneme. Cesta dál vede přes menší počet stavů (čtyři čtvrtiny místo devatenácti archů, kdyby šlo předem říct, který arch patří do které) nebo přes jinou míru.
+
+Meze: stav je třída znaku (čtyři nejčastější a ostatní), první glyf řádku se bere ze slova, jak je psán, i v podobách, které znak navíc snímají; nulová slova jen do čtvrtiny; jedno rozdání každé zasazené tabulky. Bez recenze.
+
+**Soubory:** `scripts/state_kinds.py`, `data/state_kinds_run.txt`, FAKTA I42
+
+#### Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)
+
+Bod 11 z [Co by rozhodlo](#co-by-rozhodlo). Jestli poslední znak napsaného slova nastavuje kolo a začátek dalšího slova se z něj čte na místě posunutém o to nastavení, je rozdělení začátků po každém konci slova totéž rozdělení, jen pootočené: stejné podíly, jen u jiných začátků. Ať je pořadí na kruhu jakékoli, musí platit dvě věci, které jdou zkusit bez jeho znalosti: začátky jsou po každém konci stejně nerovné (stejná entropie) a podíly seřazené od největšího jsou stejné. Měřeno pro každý častý konec slova (aspoň 250 dvojic uvnitř řádku), s rozptylem ze 400 převzorkování; a pro každé dva konce vzdálenost seřazených podílů proti téže vzdálenosti u dvou vzorků z jednoho rozdělení. Zasazená kontrola: šev vyrobený posunem po kruhu, se stejnými počty dvojic. Šest podob textu.
+
+**Výsledek:** **padá spolehlivě: šev není jedno rozdělení posunuté po kruhu.** Ruce 2 a 3, text, jak je psán:
+
+| po slově na | dvojic | nejčastější začátky dalšího slova | entropie (rozptyl) |
+|---|---|---|---|
+| `-n` | 3 487 | `ch` 41 %, `o` 34 %, `q` 7 % | 2,21 (2,15 až 2,26) |
+| `-s` | 367 | `a` 38 %, `o` 28 %, `ch` 18 % | 2,29 (2,13 až 2,40) |
+| `-r` | 2 884 | `ch` 30 %, `o` 30 %, `a` 25 % | 2,39 (2,33 až 2,44) |
+| `-l` | 2 769 | `ch` 35 %, `o` 22 %, `k` 12 % | 2,77 (2,71 až 2,81) |
+| `-y` | 8 700 | `q` 33 %, `o` 21 %, `ch` 16 % | 2,78 (2,75 až 2,81) |
+| `-d` | 268 | `q` 27 %, `o` 23 %, `ch` 18 % | 2,83 (2,63 až 2,94) |
+| `-o` | 302 | `l` 26 %, `d` 13 %, `o` 10 % | 3,19 (3,04 až 3,27) |
+
+- **Po různých koncích jsou začátky různě nerovné:** od 2,21 do 3,19 bitu, při nejistotě kolem ±0,05. Zasazený posun dá 2,83 až 2,97 a test ho nechá projít (dvojice konců se shodují v 79 až 94 % případů).
+- **Platí to ve všech podobách textu a u všech rukou:** rozpětí entropií je 0,3 až 1,3 bitu (ruka 1 v textu, jak je psán: 2,63 až 3,28).
+- **Jedna dvojice konců je si nápadně blízko: `-y` a `-l`.** Seřazené podíly 33, 21, 16, 8 % a 35, 22, 12, 10 %, v textu na samostatná slova 34, 21, 16, 8 % u obou; jen u jiných začátků (`q`, `o`, `ch` proti `ch`, `o`, `k`). U rukou 2 a 3 je to nejbližší dvojice (vzdálenost 0,03 až 0,09) a v textu na samostatná slova a v bucket korpusu se s jedním rozdělením snese (1,5 až 3 % vzorků je aspoň tak daleko); v textu, jak je psán, ne. U ruky 1 to neplatí (0,18 až 0,21). Dva konce ze sedmi nejsou kolo, ale je to místo, kam se podívat: `o` zůstává u obou druhé a `q` s `ch` si mění místo.
+- **Co to pro teorii znamená:** šev v rukopisu není obyčejný posun jedné tabulky začátků. Jestli je to čtení z kola, má každé nastavení vlastní rozdělení, tedy vlastní tabulku, ne tutéž pootočenou.
+
+Meze: zkouší jen čistý posun jednoho rozdělení přes všechny začátky; kolo, kde se posouvá jen část začátků, nebo dvě kola naráz, nevidí. Bez recenze.
+
+**Soubory:** `scripts/seam_as_shift.py`, `data/seam_as_shift_run.txt`, FAKTA I43
+
 #### Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)
 Sázka RemoteFox (6. 10.): kolo na f57v je návod, možná ne převodník jedna ku jedné, ale „tohle si nikdo nepoznamená jen tak“. Nejprostší věc, kterou list říká, je, které znaky stojí samy: řada sedmnácti má `o l d r k m p/f t y` a k nim znaky, které text nepoužívá, a vynechává znaky, které tvoří řetízky (`e`, `a`, `i`, `n`, `ch`, `sh`, `q`, `s`). Čteno jako návod: „tohle jsou písmena, ostatní je výplň“, nebo obráceně. Kdyby jedna z koster nesla otevřený text, byla by slova se stejnou kostrou homofony a po redukci na kostru by se muselo ukázat pořadí řeči: vazba kostry na další kostru by byla několikrát silnější než vazba celých slov, protože by ji přestala zakrývat výplň. Měřeno mírou z [vazby častých tvarů](EXPERIMENTY.md#maji-caste-tvary-slov-vlastni-sousedy-nad-sev-a-je-to-vec-slova-nebo-jeho-tvaru) pro pět koster: znaky kola v pořadí, jak ve slově stojí; totéž bez `o` a `y`; jen vysoký znak; znaky mimo kolo; znaky mimo kolo jako počty (kolik `e`, kolik čárek `i`, `a` ano nebo ne, lavice ano nebo ne). Ruce 2 a 3 a ruka 1, text, jak je psán, a po opatrném řezu; nula prohazuje celá slova se zachovaným švem a teprve pak se redukuje. Kontrola pro každou kostru: latinský text písmeno na slovo, tabulka rozdaná přes kostry rukopisu, celé slovo losované mezi slovy s tou kostrou; to je šifra, kterou by takový návod popisoval. Předpověď před měřením: nosná kostra vazbu zvedne, nenosná sníží.
 
@@ -1259,6 +1330,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
+- **6. 10. 2026, v noci. Vrstvy teorie jednotlivě a uvnitř archu; šev jako pootočení.** Znak na začátku řádku, místo v řádku a arch jako stav tabulky u rukou 2 a 3 nejsou; tabulku, která se mění s archem i švem naráz, test přes celou ruku nevidí a uvnitř archu jen slabě, takže ta zůstává otevřená (I42). Šev není jedno rozdělení posunuté po kruhu (I43). Viz [vrstvy](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu) a [šev](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu).
 - **6. 10. 2026, pozdě večer. Osmá recenze.** Patnáct nálezů, jeden vážný: I38 nerozliší značku jako nastavení od prvního znaku slova psaného zvlášť a nesou ho čtyři položky ze třinácti. Opraveno šestnáct vět o I37 až I41 a o skenu (společný paprsek platí pro prstence 2 až 4, ne pro první; řada pokryje 55 % znaků textu, se čtvrtým prstencem 65 %). Viz [recenze](docs/pozorovani/recenze_2026-10-06_e.md).
 - **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova** (po recenzi zúženo). Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri).
 - **6. 10. 2026, k večeru. Sken f57v v plném rozlišení a pět hypotéz hlavní relace.** Všechny čtyři prstence začínají na jednom paprsku, slova z růžice míří na hranice čtvrtin a hlavy sedí uprostřed nich. Oprava: na kole se neopakuje obsah, opakuje se index (čtyři tabulky pod jednou řadou). RemoteFox čte střed jako transpozici, ne jako návod k použití. Neměřeno. Viz [sken](#co-ukazal-sken-f57v-v-plnem-rozliseni) a [hypotézy](#hypotezy-z-prohlidky-skenu).

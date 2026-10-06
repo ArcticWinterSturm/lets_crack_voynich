@@ -3789,3 +3789,22 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - měr z 36 v rozsahu B: návod 29; S8 nad zamíchanými slovy 20; S1 nad zamíchanými 19; S1, S4, S7 18; S5a nad zamíchanými 17; S5a, S8 16; Naibbe s opisem 15; Naibbe 14; M1 12; kontrola se zamíchanými písmeny 11; M7 B 10; M7 A 9; medián 73 řádků 10, nejméně 3 (W5, W7).
 - reference: liché stránky B proti sudým 33, sudé proti lichým 34, proti tabulce 36; půlky B 25 a 25; jazyk A 22; ruka 1 20.
 - → v bucket podobě stejný obraz jako v ostatních: kromě návodu nikdo nad polovinou toho, co má jiná část rukopisu.
+
+### Osmá recenze (`docs/pozorovani/recenze_2026-10-06_e.md`; nezávislá čtenářka, zapsala hlavní relace)
+
+- 15 nálezů: 1 vážný, 9 středních, 5 drobných. I38 proti sousedství znaků uvnitř slova +0,797 / +0,767 / +0,408 / +0,588 / +0,453; bez čtyř největších položek +0,184 až −0,122 (2,6 až 9,0 %); jen přes jisté mezery +0,654 (0,06 %).
+- I41: pravé kolo čtené lamačem 8,005 / 8,254 / 8,176 / 7,924 / 8,843 / 7,823 proti nalezeným 7,914 / 8,207 / 8,057 / 7,831 / 8,449 / 7,821; teď i ve výpisu.
+- → výklad I38 zúžen; šestnáct vět opraveno.
+
+### Vrstvy teorie kola jednotlivě a uvnitř archu (`scripts/state_kinds.py`, `data/state_kinds_run.txt`; FAKTA I42; hlavní relace)
+
+- zasazené, ruce 2 a 3 (bez nul / čtvrtina nul), z rozdílu proti přeházeným řádkům: šev 12,9 / 4,2; začátek řádku 9,9 / 7,6; místo 13,9 / 7,9; arch 5,8 / 4,7; arch a šev: šev −1,2 / −0,4, šev uvnitř archu 2,2 / 3,7.
+- rukopis ruce 2 a 3, pět podob: šev 0,3 / 0,7 / 2,2 / 3,3 / 2,9; šev uvnitř archu 0,3 / 0,1 / 1,3 / 2,1 / 1,4; začátek řádku −1,4 / −0,6 / −0,7 / 0,8 / −1,2; začátek řádku uvnitř archu 0,2 / 0,6 / 3,3 / 2,1 / 2,0; místo 4,7 / 3,8 / 1,4 / 1,6 / 2,8; arch 1,3 / 2,1 / 3,0 / 5,8 / 2,6.
+- síla testu uvnitř archu při jiném počtu nejčastějších slov (20 / 40 / 80 / 150 / 400 / 1 000), bez nul: 2,5 / 1,0 / 2,5 / 3,9 / 2,9 / 5,1; čtvrtina nul: −0,9 / 0,1 / 1,1 / 2,0 / 2,1 / 1,6 (mimo výpis).
+- → vrstvy jednotlivě nejsou; obě kola naráz otevřená.
+
+### Šev jako pootočení kola (`scripts/seam_as_shift.py`, `data/seam_as_shift_run.txt`; FAKTA I43; hlavní relace)
+
+- entropie začátků po koncích, ruce 2 a 3, jak je psán: 2,21 až 3,19; zasazený posun 2,83 až 2,97.
+- `-y` a `-l`: vzdálenost seřazených podílů 0,066 (psaný), 0,032 (samostatná slova; 1,5 %), 0,040 (bucket; 2,8 %).
+- → čistý posun jednoho rozdělení šev není.
