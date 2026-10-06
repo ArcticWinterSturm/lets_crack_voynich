@@ -24,7 +24,7 @@
 </head>
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
-<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (jednotlivé znaky červeně)</p>
+<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (jednotlivé znaky červeně) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
 <div id="wheel"><div class="ring" id="stred"><img class="scan" src="stred.webp" alt=""><img class="drawn" src="stred.svg" alt=""></div><div class="ring" id="prstenec4"><img class="scan" src="prstenec4.webp" alt=""><img class="drawn" src="prstenec4.svg" alt=""></div><div class="ring" id="prstenec3"><img class="scan" src="prstenec3.webp" alt=""><img class="drawn" src="prstenec3.svg" alt=""></div><div class="ring" id="prstenec2"><img class="scan" src="prstenec2.webp" alt=""><img class="drawn" src="prstenec2.svg" alt=""></div><div class="ring" id="prstenec1"><img class="scan" src="prstenec1.webp" alt=""><img class="drawn" src="prstenec1.svg" alt=""></div><div id="pointer"></div></div>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
@@ -164,6 +164,11 @@ controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th><th>na p
 document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
 document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
 
+function carried(key) {
+  const order = Object.keys(names);
+  return document.getElementById("stacked").checked ? order.slice(order.indexOf(key)) : [key];
+}
+
 function draw() {
   for (const key of Object.keys(names)) {
     document.getElementById(key).style.transform = `rotate(${turn[key]}deg)`;
@@ -210,19 +215,19 @@ wheel.addEventListener("pointerdown", event => {
   const [radius, angle] = place(event);
   const key = Object.keys(cuts).find(name => radius >= cuts[name][0] && radius < cuts[name][1]);
   if (!key) return;
-  held = [key, angle, turn[key]];
+  held = [key, angle, Object.assign({}, turn)];
   wheel.setPointerCapture(event.pointerId);
 });
 wheel.addEventListener("pointermove", event => {
   if (!held) return;
-  turn[held[0]] = held[2] + place(event)[1] - held[1];
+  for (const key of carried(held[0])) turn[key] = held[2][key] + place(event)[1] - held[1];
   draw();
 });
 wheel.addEventListener("pointerup", () => { held = null; });
 controls.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
-  turn[button.dataset.key] += Number(button.dataset.by);
+  for (const key of carried(button.dataset.key)) turn[key] += Number(button.dataset.by);
   draw();
 });
 out.addEventListener("click", event => {

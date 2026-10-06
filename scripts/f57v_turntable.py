@@ -18,7 +18,9 @@ not the drawn wheel read literally: the ring of words is the rests of language B
 has the place of its rank in Caesar (an unknown syllable gets a place behind them), and only the order of the
 row of seventeen is taken from the leaf.
 
-The rings are cut in the middle of the empty bands between them; the outermost cut reaches past the outer
+A switch makes the rings behave as discs lying on one another (turning a ring carries every ring inside it,
+as a lower disc of parchment carries those on top of it). The rings are cut in the middle of the empty bands
+between them; the outermost cut reaches past the outer
 circle, so that the word `dairal` written outside it at the start of the rings turns with the first ring. The first script of the page has no access
 to the document, so it can be tried without a browser (tests at the end of main).
 
@@ -183,7 +185,7 @@ PAGE = """<!doctype html>
 </head>
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
-<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (jednotlivé znaky červeně)</p>
+<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (jednotlivé znaky červeně) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
 <div id="wheel">__LAYERS__<div id="pointer"></div></div>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
@@ -224,6 +226,11 @@ controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th><th>na p
   `</td><td class="read" id="read-${key}"></td></tr>`).join("");
 document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
 document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
+
+function carried(key) {
+  const order = Object.keys(names);
+  return document.getElementById("stacked").checked ? order.slice(order.indexOf(key)) : [key];
+}
 
 function draw() {
   for (const key of Object.keys(names)) {
@@ -271,19 +278,19 @@ wheel.addEventListener("pointerdown", event => {
   const [radius, angle] = place(event);
   const key = Object.keys(cuts).find(name => radius >= cuts[name][0] && radius < cuts[name][1]);
   if (!key) return;
-  held = [key, angle, turn[key]];
+  held = [key, angle, Object.assign({}, turn)];
   wheel.setPointerCapture(event.pointerId);
 });
 wheel.addEventListener("pointermove", event => {
   if (!held) return;
-  turn[held[0]] = held[2] + place(event)[1] - held[1];
+  for (const key of carried(held[0])) turn[key] = held[2][key] + place(event)[1] - held[1];
   draw();
 });
 wheel.addEventListener("pointerup", () => { held = null; });
 controls.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
-  turn[button.dataset.key] += Number(button.dataset.by);
+  for (const key of carried(button.dataset.key)) turn[key] += Number(button.dataset.by);
   draw();
 });
 out.addEventListener("click", event => {
