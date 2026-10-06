@@ -1,0 +1,44 @@
+lines measured: 1256; gaps: 9810; in clear lines: 1998
+
+=== hands 123
+  sure space       between words              7876  median 0.411 pitch  of the sure gap of the line 1.00  as wide as it or wider 56%
+  sure space       next to a single glyph      341  median 0.340 pitch  of the sure gap of the line 1.00  as wide as it or wider 50%
+  uncertain space  between words               535  median 0.127 pitch  of the sure gap of the line 0.33  as wide as it or wider 0%
+  uncertain space  next to a single glyph      228  median 0.109 pitch  of the sure gap of the line 0.32  as wide as it or wider 0%
+  widest gap inside a word, per stretch            8346  median 0.111 pitch
+  single glyphs inside lines: 263; apart on both sides 9%, only from the word before 24%, only from the word after 18%, on neither 49%
+  words of two glyphs and more inside lines: 7556; apart on both sides 25%, only from the word before 27%, only from the word after 27%, on neither 21%
+
+=== hands 1
+  sure space       between words              1444  median 0.371 pitch  of the sure gap of the line 1.00  as wide as it or wider 57%
+  sure space       next to a single glyph      125  median 0.304 pitch  of the sure gap of the line 1.00  as wide as it or wider 55%
+  uncertain space  between words               100  median 0.129 pitch  of the sure gap of the line 0.40  as wide as it or wider 0%
+  uncertain space  next to a single glyph       53  median 0.134 pitch  of the sure gap of the line 0.37  as wide as it or wider 0%
+  widest gap inside a word, per stretch            1719  median 0.119 pitch
+  single glyphs inside lines: 83; apart on both sides 10%, only from the word before 25%, only from the word after 27%, on neither 39%
+  words of two glyphs and more inside lines: 1308; apart on both sides 25%, only from the word before 28%, only from the word after 30%, on neither 17%
+
+=== hands 2
+  sure space       between words              2264  median 0.429 pitch  of the sure gap of the line 1.00  as wide as it or wider 56%
+  sure space       next to a single glyph       70  median 0.375 pitch  of the sure gap of the line 0.94  as wide as it or wider 47%
+  uncertain space  between words               137  median 0.125 pitch  of the sure gap of the line 0.29  as wide as it or wider 0%
+  uncertain space  next to a single glyph       55  median 0.107 pitch  of the sure gap of the line 0.28  as wide as it or wider 0%
+  widest gap inside a word, per stretch            2321  median 0.117 pitch
+  single glyphs inside lines: 55; apart on both sides 4%, only from the word before 31%, only from the word after 16%, on neither 49%
+  words of two glyphs and more inside lines: 2161; apart on both sides 26%, only from the word before 26%, only from the word after 26%, on neither 22%
+
+=== hands 3
+  sure space       between words              4168  median 0.411 pitch  of the sure gap of the line 1.00  as wide as it or wider 55%
+  sure space       next to a single glyph      146  median 0.355 pitch  of the sure gap of the line 0.96  as wide as it or wider 48%
+  uncertain space  between words               298  median 0.128 pitch  of the sure gap of the line 0.32  as wide as it or wider 0%
+  uncertain space  next to a single glyph      120  median 0.104 pitch  of the sure gap of the line 0.28  as wide as it or wider 0%
+  widest gap inside a word, per stretch            4306  median 0.107 pitch
+  single glyphs inside lines: 125; apart on both sides 10%, only from the word before 20%, only from the word after 14%, on neither 56%
+  words of two glyphs and more inside lines: 4087; apart on both sides 24%, only from the word before 27%, only from the word after 27%, on neither 22%
+
+=== hands 123, clear lines only
+  sure space       between words              1814  median 0.458 pitch  of the sure gap of the line 1.00  as wide as it or wider 56%
+  sure space       next to a single glyph       60  median 0.397 pitch  of the sure gap of the line 1.00  as wide as it or wider 53%
+  uncertain space  between words                88  median 0.118 pitch  of the sure gap of the line 0.29  as wide as it or wider 0%
+  uncertain space  next to a single glyph       36  median 0.113 pitch  of the sure gap of the line 0.33  as wide as it or wider 0%
+  widest gap inside a word, per stretch            9095  median 0.111 pitch

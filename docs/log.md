@@ -3816,3 +3816,13 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - mřížka prahů: pod 1 % ve 432 z 432; nejhorší 0,1718 % (T 18 z 21).
 - jiné seznamy: f49v T 18 (0,693 %), f66r T 19 (0,217 %), kruhové texty mimo f57v T 15 (14,0 %), popisky T 18 (1,01 %), popisky bez f49v, f66r, f57v T 16 (6,02 %).
 - → shoda sad platí; výklad otevřený (plná písmena proti tahům T 22).
+
+## 7. 10. 2026
+
+Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushovat, zapisovat a commitovat.
+
+### Mezery kolem osamělých znaků na skenech (`scripts/glyph_gaps.py`, `data/glyph_gaps_run.txt`; FAKTA I45; hlavní relace)
+
+- 1 256 řádků, 9 810 mezer. Medián v roztečích řádku: jistá mezi slovy 0,411; jistá vedle osamělého znaku 0,340; nejistá mezi slovy 0,127; nejistá vedle osamělého znaku 0,109; nejširší uvnitř slova 0,111.
+- osamělý znak uvnitř řádku (263): zvlášť z obou stran 9 %, jen od slova před 24 %, jen od slova za 18 %, z žádné 49 %; slova (7 556): 25 / 27 / 27 / 21 %.
+- → osamělé znaky textu jsou kusy sousedních slov, ne značky.

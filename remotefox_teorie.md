@@ -43,6 +43,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | konec slova řídí začátek dalšího, jen uvnitř řádku | `qo-` po slově na `-y` v 52 %, jinak v 17 % | D6 |
 | znak na začátku řádku je volený | znak navíc u 24 % řádků; stejný pod sebou 267krát místo 492 | A21, E20 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
+| koncovku vyrábí pravidlo z kořene | koncovka je z velké části daná jádrem slova: 0,83 až 0,87 bitu z 2,2; předchozí slovo ji neřídí | G10, G2 |
 | čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
 
 ## Co to nepodporuje
@@ -59,6 +60,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | značka před slovem jako nastavení | stejně dobře vychází „první znak slova psaný zvlášť“ | I38 |
 | znaky kola jako nastavení | „plná písmena proti tahům“ vysvětlí tutéž sadu o znak líp | I44 |
 | popisky jako důkaz | stejně by to vypadalo, kdyby popisek nenesl nic; totéž slovo stojí u dvou věcí i na jedné stránce | I28, I29 |
+| značky nastavení jsou vidět i v textu | osamělé znaky v textu na skenech zvlášť nestojí: z obou stran jen 9 %, obyčejná slova 25 % | I45 |
 | otočit to a přečíst | první lamač nerozlouskl ani vlastní pomůcku | I41 |
 
 ## Co se nedá rozhodnout

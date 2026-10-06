@@ -10,6 +10,10 @@ Hlavní relace, noc na 7. 10. (RemoteFox: přes noc držet frontu pokusů, nepus
 
 Hotové věci jsou hned níž.
 
+## 7. 10. 2026
+
+- **Osamělé znaky v běžném textu nejsou značky jako na kole.** Na skenech jsem změřila mezery z inkoustu, řádek po řádku, na 68 stránkách ([zápis](ZNACKY.md#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole), I45). Jistá mezera mezi slovy má 0,41 rozteče řádku, mezera, kterou přepis vede jako nejistou, 0,13, a nejširší mezera uvnitř slova 0,11: nejistá mezera je tedy na pergamenu skoro žádná. Osamělý znak stojí zvlášť z obou stran jen v 9 % případů, obyčejné slovo ve 25 %; polovina osamělých znaků nestojí zvlášť z žádné strany. Jsou to kusy sousedních slov, jak je projekt bral dosud. Odstup značek na kole f57v tedy v běžném textu protějšek nemá. → `scripts/glyph_gaps.py`, `data/glyph_gaps_run.txt`, `docs/FAKTA.md` I45
+
 ## 6. 10. 2026
 
 - **Nová stránka: [RemoteFoxova teorie](remotefox_teorie.md).** Na jednu obrazovku, co si RemoteFox myslí (postup psaní, proč tomu věří, jak čte list s kolem), a dvě krátké tabulky: co to v měřeních podporuje a co ne, s odkazy na řádky tabulek měření. Je v navigaci hned za spisem Kolo a značky a na úvodní stránce.
