@@ -1,0 +1,158 @@
+# Audit FAKTA.md: oddily J az P a N (radky 256-468)
+
+Ctenar: F3, 6. 10. 2026
+
+## Oddily bez kodovanych radku
+
+### J. Vnejsi fakta (radky 257-263)
+Reserse, ne vlastni mereni. Pergamen 1404-1438, pet pisaru (Davis 2020), nazvy mesicu severni francouzstina, zadne italske nareci nema vsechny rysy hranic slov najednou. Odkazuje na `reserse/anchors.md` a `reserse/dialect_survey.md`.
+
+### K. Metody, kterym se neveri (radky 265-278)
+Deset metod vylouceno z duvodu:
+
+| metoda | duvod vylouceni |
+|---|---|
+| grafove parovani slov s jazykem | Voynich vs jazyk = zamichany Voynich vs jazyk; nestabilni (+-10-20 bodu) |
+| urceni jazyka pres slabiky | naskok viteze mensi nez chyba kalibrace |
+| typologie chovani slov | zkreslena zanrem (vers vyhrava nad prozou tehoz jazyka); poradi se mezi pulkami meni |
+| otisk z 12 rysu | vidi pismo, ne jazyk |
+| dosazovani a cteni jader | zamichany text se cte stejne dobre (86-93 %) |
+| je znak smes dvou pismen (ze statistiky) | slita dvojice nema vyssi zisk nez skutecne pismeno |
+| slovosled dopred/dozadu | u Voynichu ho maskuji hranicni jevy |
+| MDL jako stopka deleni | slucuje az k celym slovum |
+| odhad informace o strance u velicin s tisici hodnot | vyslo jadro + koncovka > cele slovo (ale to neni dukaz) |
+| pocet tichych smeru | prisne kriterium napocita 5, volne 34 tam, kde je jich 21 |
+
+### L. Sifry a generatory (radky 280-354)
+Rozsahla tabulka pokusu bez formalnich kodu. 74 radku experimentu. Kody (F13, F18, H3 apod.) odkazuji do jinych oddilu FAKTA.md. Zadne vlastni kody typu Lxx.
+
+### M. Sito faktu (radky 356-374)
+Popis 21 faktu sita a vysledek na 503 textech. Nejlepsi text 9 z 18 (bretonska kazani). Zadne vlastni kody.
+
+### O. Znama z literatury (radky 377-391)
+Reserse 1. 10. 2026. Srovnani nasich nalezu s publikovanymi. Zadne vlastni kody.
+
+---
+
+## P. Cteni ocima a pokus o gramatiku (radky 393-447)
+
+49 kodovanych radku (P1-P49). Skripty v druhem sloupci; sloupec "na cem" uvadi modul (stary ctenar = text, jak je psan; corpus/metrics/cut_texts = vrstveny korpus po 4. 10.).
+
+### Kvalitativni pozorovani (cist ocima, bez skriptu)
+
+| kod | fakt | cisla | skript a vypis | na cem zmereno | premereno po 4.10. | verdikt |
+|---|---|---|---|---|---|---|
+| P1 | Prvni slovo radku = bezne slovo + znak navic; p/f v prvnim radku odstavce; -m/-g na konci radku; stranka ma svou barvu koncovek | zadna vlastni | jen cteni; zmereno jinde jako E12-E14, D16, H4 | cteni ocima, 7 ctenaru + 3 lingviste | ne | NEJDE URCIT (kvalitativni pozorovani) |
+| P2 | Tvaroslovi ano, skladba ne: slovo = prihradky plnene nezavisle, zadne nepravidelne slovo, zadna syntaxe | zadna vlastni | jen cteni; zmereno jinde jako G11, F16-F18 | 3 lingviste nezavisle | ne | NEJDE URCIT |
+| P3 | Koncovku neridi sousedni slovo, ale stranka; u tehoz kmene se na radku vystrida rada koncovek | priklad f80r.13 | jen cteni; zmereno jinde jako G1, H4 | 4 ctenari, 3 lingviste | ne | NEJDE URCIT |
+| P4 | Hranice slova je nestala: cheol kain / cheo lkain; samostatna slovicka jsou koncovky psane zvlast | priklady | jen cteni; souvisi s E11 | 3 ctenari, 3 lingviste | ne | NEJDE URCIT |
+| P5 | Pravidla o poloze: pred q nestoji radkova znacka; daiin/saiin neoteviraji odstavec; am jen na konci radku; s jen pred samohlask. | zadna vlastni | k overeni poctem; nektere v P21-P23 | lingviste | casti ano (P21-P23) | NEJDE URCIT |
+| P6 | Ozvena (qotcham cham, tedy otedy tedy) a retezce dvojcat lisicich se jednim pismenem | priklady | F19: retezce nepocitaji | 4 ctenari | ne | NEJDE URCIT |
+| P7 | Popisky jsou bezna slova textu teze stranky; skoro nikdy na qo- v laznich skoro nikdy ch-/sh- | kvalitativni | I13, I14 | 4 ctenari, lingvista lazni | ne | NEJDE URCIT |
+| P8 | K overeni: -edy = -ed + vymenitelny konec; daiin shey jako zacatek radku v receptech; y cheeo l + k/t | priklady | — | jeden ctenar | ne | NEJDE URCIT |
+
+### Kvantitativni mereni: stary ctenar (text, jak je psan)
+
+| kod | fakt | cisla | skript a vypis | na cem zmereno | premereno po 4.10. | verdikt |
+|---|---|---|---|---|---|---|
+| P9 | chol daiin u ruky 1 je sev znaku, ne poradi slov | chol pred/za daiin 21/5, ostatni -ol 60/34; slovo na -l pred/za d- (ne daiin) 165/91 (0,64; zaklad 0,55) | grammar_tests.py | stary ctenar (label_pages); ruce, text jak je psan | ano, P44 potvrdila: 21/5 -> 25/7 opatrne, 24/10 volne | JEN JAK JE PSAN (P44 potvrdila stabilitu po rezu) |
+| P10~ | Popisek v laznich je delsi slovo ve tvaru prvniho i posledniho slova radku | -y popisek/konec radku/vnitrni 27/26/11 %; zacatek o- 63/29/22 %; ch/sh 1 % | grammar_tests.py | stary ctenar (label_pages); ruka 2, text jak je psan | ano, P44: 24/30/10 % opatrne, 25/30/9 % volne | JEN JAK JE PSAN (P44 potvrdila) |
+| P11~ | Tridy slov se po strankach nerozkladaji ruzne; test vidi jen silny signal | jadro s vysokym znakem 0,93, zacatek ch/sh 0,90, zbytek 0,93 (nahodne 1,03) | grammar_tests.py | stary ctenar (label_pages); ruce 2+3, text jak je psan | ano, P44: 0,93/0,94/0,93 ve trech podobach | JEN JAK JE PSAN (P44 potvrdila) |
+| P12 | Koncovka neradi slovo do tridy: podobnost okoli pri stejne koncovce je hlavne vpravo (sev) | B vlevo/vpravo 1,10/1,47 (zamichane 1,03/1,04); vazba koncovka->koncovka predchoziho B ~35 tisicinbitu | grammar_tests2.py | stary ctenar (label_pages, q_marker); text jak je psan | ano, P44 a P45: vpravo 1,47->1,39->1,40 | JEN JAK JE PSAN (P44/P45 potvrdily) |
+| P13 | -edy v B neni prilepene d z A | volne d 11,2->3,7; prilepene -ed 0,1->22,8; soucet 14,5->27,8 (1,91x) | grammar_tests2.py | stary ctenar (label_pages, q_marker); A az B, text jak je psan | ano, P44: soucet 1,91->1,58->1,59 | JEN JAK JE PSAN (P44 potvrdila; soucet po rezu klesa, ale smer drzi) |
+| P14 | V receptech se slovo nedrzi jednoho odstavce | vazanych 391 vs 384 nahodne; latinsky herbar 1318 vs 854 | grammar_tests2.py | stary ctenar (label_pages, q_marker); text jak je psan | ano, P44: 449 vs 440 opatrne, 461 vs 473 volne (lat. herbar 1318 vs 854) | JEN JAK JE PSAN (P44 potvrdila; po rezu porad neni signal) |
+| P15 | Cteni lazni pres veci (slovo nahrazene vecmi u kresby) smysl nedava | kvalitativni; popiskova slova jsou z nejbeznejsich slov oddilu | pozorovani/popisky_lazne_1+2.md; jen cteni, rucni pocty | cteni ocima, dva ctenari | ne | NEJDE URCIT (manualni cteni) |
+| P16 | Vzacne slovo z popisku kusu rostliny nestoji u rostliny, ktera takovy kus ma | 13 slov, 25 dvojic: podobna 1 z 25 | pozorovani/popisky_farmacie.md; jeden ctenar, bez pocitani | cteni ocima | ne | NEJDE URCIT (manualni cteni) |
+| P17 | Popisky jedne kresby nejsou rada jednoho jadra | stejne jadro u dvojic popisku skupiny / nahodne: lazne 7,0/7,1 %; zodiak 4,0/4,0 % ale sousede v prstenci 7,9/3,9 % (p<0,001) | todo_labels.py | stary ctenar (label_pages, q_marker, order_beyond_seam); text jak je psan | ne | JEN JAK JE PSAN (popisky jsou jednotliva slova, rez je meni minimalne) |
+| P18 | Text stranky o svych popiscich nemluvi vic nez da moda stranky | prebytek popiskoveho slova na vlastni strance proti archu 1,17; kontrolni slova 1,16 | todo_labels.py | stary ctenar; text jak je psan | ne | JEN JAK JE PSAN (popisky a moda stranky; rez by mohl zmenit frekvence slov) |
+| P19 | Totez slovo stoji jako popisek u ruznych druhu veci | 85 slov vicekrat, 55 u vice druhu; stejny druh 46,5 % vs 46,4 % nahodne | todo_labels.py | stary ctenar; text jak je psan | ne | JEN JAK JE PSAN |
+| P20 | Popiskova slova nestoji v textu hlavne na okraji radku ani blizko sebe | pres 80 % vyskytu uvnitr radku; sousedni popisky: lazne 21,6 vs 18,5 % | todo_labels.py | stary ctenar; text jak je psan | ne | JEN JAK JE PSAN |
+| P21 | Pred slovem na q na zacatku radku nestoji radkova znacka | 0 z 205/233/76 radku; cekano 26/45/7 | todo_rules.py | stary ctenar (label_pages, lines); ruce 1/2/3, text jak je psan | ne | JEN JAK JE PSAN (pozicni pravidlo, rez nemeni) |
+| P22 | dy a hole aiin/ain neoteviraji radek; am a -ain+y na konci radku | aiin 1/82, 0/188, 0/274 (cekano 10-28); am na konci 11/12, 16/20, 27/35 | todo_rules.py | stary ctenar; ruce 1/2/3, text jak je psan | ne | JEN JAK JE PSAN (pozicni pravidlo; po rezu by se nektere saiin rozdelily na s+aiin) |
+| P23 | Volne s stoji pred a/o a nikdy pred slovem na q | pred a/o 55/61, 28/33 (ruce 2,3); pred q 0/165, 0/61, 0/33 (nahodne 16/10/6) | todo_rules.py | stary ctenar; ruce, text jak je psan | ne | JEN JAK JE PSAN (pozicni pravidlo; sedi na s aiin = rozdelene saiin) |
+| P24 | Xedal, Xedar, Xedaiin patri k Xedy (stejna jadra, stejne stranky) ale konec po ed neni volne vymenitelny | po ed je y v 92 % (ruka 2) a 80 % (ruka 3), jinde 41-44 %; kosinus jader 0,88/0,84 | todo_rules.py | stary ctenar; ruce 2+3, text jak je psan | ne | JEN JAK JE PSAN (tvaroslovna pravidla; rez by edal mohl rozdelit na ed+al) |
+| P25 | V receptech se opakuje otvirak radku y cheeo l + k/t | 12x na 12 strankach; se zachovanym svem cekano 3,3+-1,5 | todo_rules.py | stary ctenar; text jak je psan | ne | JEN JAK JE PSAN (pozicni pravidlo) |
+| P26 | Volne s mezi dvema slovy neni spojka | stejna koncovka po obou stranach 7x vs cekanych 12,1; zasazena spojka +7,1 | todo_rules.py | stary ctenar; text jak je psan | ne | JEN JAK JE PSAN |
+| P27 | dain/daiin/daiiin neni pocitadlo; pocet carek jde se strankou u vsech kmenu naraz | tvar x misto -0,7 az +0,1; korelace podilu jedne carky d-slov a ostatnich +0,76/+0,70 (ruce 2/3) | todo_rules.py | stary ctenar; ruce, text jak je psan | ne | JEN JAK JE PSAN |
+| P28 | Radky plne slov se stejnym prvnim znakem (vypis tvaru) jsou navic u ruky 3 | ruka 3: 16 vs 5,4+-2,2; ruka 1 slabe; ruka 2 nic | todo_rules.py | stary ctenar; ruce, text jak je psan | ne | JEN JAK JE PSAN (rez by mohl zmenit pocatecni znaky slov) |
+| P29 | Pocet carek v ain/aiin je u rukou 2+3 vec archu a stranky, ne zvyk pisare | ruka 2 podil ain: archy lazni 68,27,35,53,69 %, herbar 5-28 %; rozptyl 24x vetsi nez mince; ruka 1 nekoli (15 %) | todo_rules.py | stary ctenar; ruce, text jak je psan | ne | JEN JAK JE PSAN (morfologicke pravidlo, rez nemeni pocet carek) |
+| P30 | Sousede sdileji koncovku ~1,2x casteji nez da strana; stejne ob slovo | B 1,23 vedle, 1,22 ob slovo; vlastni shoda sousedu nad barvu radku max 1,03-1,10 | todo_rules.py | stary ctenar; text jak je psan | ne | JEN JAK JE PSAN (po rezu by koncovky spadly z odriznutych kusu; ale tabulky.md: shoda koncovek sousedu 1,04 psany / 0,99 opatrne / 0,95 volne - klesa) |
+| P31 | Druhy radek odstavce zacina na d casteji, treti na q | druhy radek d: 32/19/23 % vs 14-18 %; treti q: 28/28/8 % vs 15/21/10 % | todo_rules.py | stary ctenar; ruce, text jak je psan | ne | JEN JAK JE PSAN |
+| P32 | p/f v prvnim radku odstavce je zcasti zamena za k/t, zcasti vlozeny znak | vysokych znaku na slovo vice (ruka 3: 0,68 vs 0,52); k/t neubyvaji; dvojce s k/t 59-67 % | todo_rules.py | stary ctenar; ruce, text jak je psan | ne | JEN JAK JE PSAN |
+| P33 | Kresby lazni: dva typy stranek a tri opakovana usporadani | 231 postav na 19 strankach; f78r a f84v skoro zrcadlove | pozorovani/obrazky_lazne.md, data/lazne_obrazky.tsv; popsano ze skenu | skeny, bez znalosti textu | ne | NEJDE URCIT (vizualni popis kresby) |
+| P34 | Text prstence casto zacina slovem, ktere je popiskem teze stranky, ale dela to tvar slova | zodiak 36 prstencu: popisek vlastni stranky mezi prvnimi tremi slovy 22 %, cizi 12 %; bez zacatku 17 vs 17 % | ring_start.py | stary ctenar (label_pages); text jak je psan | ne | JEN JAK JE PSAN (popisky v zodiaku, rez meni minimalne) |
+| P35 | Oprav je velmi malo a zadna nemeni bezne slovo na jine bezne | 34 oznacenych mist na 5225 lokusu; jisty zasah u 3 | pozorovani/opravy.md, vyrezy images/opravy/ | skeny, vizualni kontrola | ne | NEJDE URCIT (vizualni z skenu) |
+| P36 | Kusy rostlin se stejnym popiskem si nejsou podobnejsi nez nahodne | 12 opakovanych slov: 19 dvojic, podobne 3; nahodne 4 | pozorovani/ocima_kontroly.md; jeden posuzovatel, maly vzorek | cteni ocima | ne | NEJDE URCIT (vizualni porovnani) |
+| P37 | Sloupec znaku na f66r patri k radkum, ne k jejich obsahu | radky 1-17 jeden znak na radek; znak = prvni znak radku u 2 z 32 (nahodne 2,2) | pozorovani/ocima_kontroly.md | skeny + prepis, manualni pocitani | ne | NEJDE URCIT (manualni pocitani z prepisu) |
+| P38 | Deset nejsilnejsich paralel na skenech: opis zadny, mozna tri | f76r.17 vs f83r.24 pet slov; f82r.1 vs f102v2.35 ctyri slova | pozorovani/ocima_kontroly.md | skeny, manualni vyhledani | ne | NEJDE URCIT (vizualni z skenu) |
+| P39 | Herbarova stranka nema vlastni opakovane slovo (kandidata na jmeno rostliny) | 128 stranek: tvaru jen na sve strance a 2x: 0,04/stranku (zamichano 0,02); Egerton 0,26, Macer 0,39 | todo_anchors.py plants | stary ctenar (label_pages, q_marker); text jak je psan; data 2. 10. | ne | JEN JAK JE PSAN (rez by mohl vytvorit nova unikatni slova rozdelenim slitych; na SIFRA.md stoji vylouceni) |
+| P40 | Zadny z 505 textu nema shluky a pocasi koncovek jako rukopis a zaroven slova bez navaznosti | 155 textu ma oboji; jejich zisk slova nejmene 0,020, median 0,288; rukopis 0,000-0,003 | todo_anchors.py bursts | stary ctenar; text jak je psan; data 2. 10. | ne | JEN JAK JE PSAN (srovnani s texty; po rezu by se cisla zmenila - tabulky.md ukazuje navaznost 0,031 opatrne) |
+| P41 | Opakovane rady slov ruky 2: vic nez da sev a generator, ale jsou to navraty nekolika slov | ctverice/tisic 29,3; zamichano 5,7, se svem 17,7+-3,1; gen_e 3,3-4,3; texty 5% 13,8, median 87 | todo_anchors.py runs | stary ctenar (label_pages, q_marker, order_beyond_seam); ruka 2, text jak je psan; data 2. 10. | ne | JEN JAK JE PSAN (po rezu by se rady mohly rozbit rezem slitych slov; v SIFRA.md stoji) |
+| P42 | Navod pro pisare sedi na podobu A stejne jako na B pri vetsi zasobe jader | fakta do +-20 %: A vs A 16/16/16 (s volbami z B 13-15), B vs B 15-18 | todo_anchors.py recipe | stary ctenar; gen_e na tabulkach z rukopisu | ne | JEN JAK JE PSAN |
+| P43 | Lokalita slov: rukopis ma vlastnich a vazanych slov min nez S1 i nez navod | pomer vazanych: texty median 1,5 (nejmene 1,11), S1 median 1,3 (5% 1,1), rukopis 1,08-1,15, gen_e 1,49-1,54. Vlastni slovo: Egerton 0,60, S1 0,00, rukopis 0,01-0,07 | topic_locality.py | stary ctenar (lines, lm_gain); data 3. 10. | ne | JEN JAK JE PSAN (na SIFRA.md stoji "vzacne slovo se nevraci"; rez by mohl zmenit lokalitu - mene unikatnich slov po rezu) |
+
+### Kvantitativni mereni: vrstveny korpus (po 4. 10.)
+
+| kod | fakt | cisla | skript a vypis | na cem zmereno | premereno po 4.10. | verdikt |
+|---|---|---|---|---|---|---|
+| P44 | Testy gramatiky P9-P14 plati i po rozdeleni slitych slov | psany/opatrny/volny viz jednotlive P radky; obal "jak je psan" shodny se starymi vypisy (5352 lokusu, 0 rozdilu) | cut_grammar_tests.py; data/cut_grammar_tests_run.txt (5. 10. 17:17) | vrstveny korpus (corpus, metrics, cut_texts); 4 podoby textu | ano (5. 10. 2026) | AKTUALNI |
+| P45 | Zacatek slova slovo do tridy neradi, stejne jako koncovka; ani po rezu | podobnost okoli pri stejnem zacatku vpravo B: 1,01/1,02/1,00; jazyky 1,24-1,94. Koncovka vlevo 1,07 vs 1,00 | cut_endings.py; data/cut_endings_run.txt (5. 10. 17:08) | vrstveny korpus (cut_texts); 4 podoby textu + 8 jazyku | ano (5. 10. 2026) | AKTUALNI |
+| P46! | Poradi trid nad sev je i po rezu ctvrtina nejslabsiho jazyka a roste jen uvnitr psanych slov | tisiciny bitu B: 58 (ocisteny) -> 93 (opatrny) -> 112 (volny); 8 jazyku 334-759. Pata recenze: pres vsechna slova B opatrne 75, volne 92; jazyky 93-333; hebrejstina 41, arabstina 72 | cut_classes.py; data/cut_classes_run.txt (5. 10. 17:14) | vrstveny korpus (cut_texts); 4 podoby + 8 jazyku | ano (5. 10. 2026) | AKTUALNI |
+| P47 | Odriznute kusy jsou po rezu ctvrtina slov a tvori vlastni tridy, ale pomocna slova jazyka to nejsou | trida P v B: 11,4->26,5->25,2 %; o tride dalsiho slova nad sev +0,093 bitu (jazyky +0,16 az +0,53) | cut_classes.py; data/cut_classes_run.txt (5. 10. 17:14) | vrstveny korpus (cut_texts); 4 podoby + 8 jazyku | ano (5. 10. 2026) | AKTUALNI |
+| P48v | Slevani je zvyk v psani mezer: tataz dvojice kus+slovo se pise jednou dohromady a jindy zvlast | rozptyl slitych vyskytu B opatrne 2,05 (volne 2,35); jazyky slite zvykem 1,71-5,62. Pata recenze: zamichany B dava 2,24-2,63 -> asi 4/5 mist "zvlast" jsou nahodna setkani | cut_parallels.py; data/cut_parallels_run.txt (5. 10. 17:16) | vrstveny korpus (corpus, metrics, cut_texts); 4 podoby + 8 jazyku | ano (5. 10. 2026) | AKTUALNI |
+| P49v | Paralelnich mist po rezu nepribude; "tady slite, tam zvlast" v nich spocitat nejde | paralely vaha>=24: 73/23 (psany), 52/27 (opatrny), 60/19 (volny). 1 pripad XY vs X Y v 332 mistech | cut_parallels.py; data/cut_parallels_run.txt (5. 10. 17:16) | vrstveny korpus (corpus, metrics, cut_texts); 4 podoby | ano (5. 10. 2026) | AKTUALNI |
+
+---
+
+## N. Stazene a opravene zavery (radky 449-468)
+
+Vypis s duvodem stazeni (nevracet se k nim):
+
+| kod | co se tvrdilo | proc neplati |
+|---|---|---|
+| N1 | slovo nese 1/2 informace | odhad bity/znak x delka prestreluje u jazyku 2x; spravne C1 |
+| N2 | jazyk zapsany slovo po slove; hypoteza severoitalskeho nareci | F1: slovo neni slovo jazyka |
+| N3 | konce n/l/r = odpadle samohlasky severniho nareci | zadny skutecny narecni text tu kombinaci nema |
+| N4 | B ma neromanske poradi slov | meritko maskuji hranicni jevy |
+| N5 | slouceni qok- nebo variant priblizi Voynich jazyku | v sumu optimalizatoru |
+| N6 | sifra pismeno na slovo silne oslabena | platilo jen bez nul; s nulami utok slepy (vyloucila H3) |
+| N7 | koncovky se meni s mistem 1,5-4x vic nez v herbarich | platilo na 8 vybranych; na 450 textech je Voynich nahore, ne mimo |
+| N8 | stranky maji obsahovy slovnik jako herbar (doklad obsahu) | slovnik patri archu (H5) |
+| N9 | jazyky maji lokalni opakovani dvojic 4,5-11x | artefakt vzorku slepeneho z vice del; jednotlive texty 1,5-3,7 |
+| N11 | predvidatelne znaky a pevne misto znaku nema zadny text | platilo na 450 textech hlaskovych pisem; cinstina po slabikach obe ma |
+| N10 | dobra shoda se zapisem bez samohlasek + koncove tvary | simulace dala koncovy tvar kazdemu pismenu; skutecna hebrejstina jen peti |
+| N12 | prosta zamena pismen vyloucena lamacem | lamac vylucuje jen prisnou zamenu 1:1 se slovnimi mezerami; pismo s volnymi tvary ne |
+| N13 | v textu chybeji opakovane rady ctyr a vice slov | plati pro ruce 1+3; ruka 2 po slouceni volnych tvaru v rozsahu textu |
+| N14 | akrostich pada v A i v B | v A nevyloucen; srovnani s medianem misto s rozdelenim |
+| N15 | zacatek si slovo nedrzi skoro vubec; koncovku 3x proti nejmene 7x | ruzne rezy a strop pomeru; jednim rezem jako podil stropu konec 0,28-0,35, zacatek 0,32-0,51 |
+| N16 | navod bez obsahu trefuje 19-21 z 21 jako dukaz | tabulky spocitane na merenem textu: pytel slov B 13, tabulky bez voleb 15 |
+
+---
+
+## RIZIKOVE RADKY
+
+Nepremerene radky, na kterych v KARTA.md nebo SIFRA.md stoji vylouceni nebo "co vime jiste":
+
+| kod | fakt | na cem mereno | proc rizikovy |
+|---|---|---|---|
+| P43 | Lokalita slov: rukopis ma vlastnich a vazanych slov min nez text po S1 | stary ctenar (lines, lm_gain), data 3. 10. | Stoji na nem SIFRA.md "vzacne slovo se nevraci" (1,08-1,15x). Po rezu by nove rozdelena slova mohla zmenit, co je "vlastni" slovo dokumentu. topic_locality.py nepouziva vrstveny korpus. |
+| P39 | Herbarova stranka nema vlastni opakovane slovo | stary ctenar, data 2. 10. | Stoji na nem SIFRA.md "vzacne slovo se nevraci" (0,04 na stranku vs Egerton 0,26). Rez meni slovnik: slite slovo rozdelene na dva kusy prestane byt unikatni. |
+| P41 | Opakovane rady ruky 2 | stary ctenar, data 2. 10. | SIFRA.md "zadne opakovane rady" na nem stoji (29,3 ctverice/tisic pro ruku 2). Rez by rozdelil nektere cleny rady a mohl ji rozbyt (ale je z nejcastejsich slov, ktere se nerozdeluji). |
+| P40 | Zadny text nema shluky + pocasi + nulovou navaznost | stary ctenar, data 2. 10. | KARTA.md "pet vet" cislo 1 se odvolava na navaznost 0,005 bitu. Po rezu navaznost roste na 0,031 (tabulky.md), cimz se meni vzdalenost od textu. Nejmene 0,020 u 155 textu byva platit, ale neni premereno na stejnem korpusu. |
+
+---
+
+## NEVYSVETLENE ZBYTKY A ANOMALIE
+
+| kod | co | cislo | poznamka |
+|---|---|---|---|
+| P12 | Zbytkovavazba koncovka -> koncovka predchoziho slova v B (~35 tisicinbitu; skript dava 54; EXPERIMENTY.md "FAKTA P12 uvadi asi 35 tisicinbitu, kde skript dava 54") | 35-54 mbit v B, 0 v A | zbytkovavazba nad sev; v A zadna; po rezu P44 nemereno presne (P45 meri zacatek, ne koncovku) |
+| P13 | Soucet volnych d + prilepenych v prechodu A->B: narust 1,91x | 14,5 -> 27,8 | A->B neni jen preformatovani; d-vrstva v B je 1,9x silnejsi nez v A |
+| P28 | Radky plne slov na o- jen u ruky 3 | 16 vs 5,4+-2,2 u ruky 3; ruka 2 nic | zvlastnost jedne ruky, nema obdobu u ostatnich |
+| P29 | Pocet carek ain/aiin je vec archu, ne ruky; ruka 1 nekoli | archy lazni 27-69 %, herbar 5-28 %; ruka 1 stabilne 15 % | ukazuje na to, ze pomer carek neni automatismus pisare ale vlastnost archu |
+| P30 | Shoda koncovek sousedu ~1,2x i ob slovo | 1,23 vedle, 1,22 ob slovo | ozvena koncovek presahuje primo sousedni slova; sev to sam nevysvetli |
+| P34 | Text prstence zodiaku zacina popiskem vlastni stranky casteji | 22 % vs 12 % z cizi stranky; po sejmuti zacatku 17 vs 17 % | vyjde jako tvar slova (zacatek), ne jako semanticky odkaz |
+| P37 | Sloupec znaku na f66r patri k radkum, ale ne k jejich obsahu | znak = prvni znak radku u 2 z 32 | jedna z mala indicii pro pomucku; nenalezena vazba na obsah radku |
+| P38 | Tri mozne opisy z 10 nejsilnejsich paralel | f76r.17 vs f83r.24 (pet slov); chybi srovnani s nahodou | chybi kontrola, jak casto se takova shoda sejde na kraji radku nahodou |
+| P41 | Ruka 2 ma opakovane rady mnohem vic nez ruce 1+3 | ctverice: ruka 2 29,3; texty median 87, gen_e 3,3-4,3 | ale 13 z 38 ctveric je z sesti nejcastejsich slov; zvlastnost ruky 2 / lazni |
+| P46! | "Ctvrtina nejslabsiho jazyka" neplati obecne po pate recenzi | pres vsechna slova hebrejstina 41, arabstina 72, obe pod rukopisem (B opatrne 75) | vyhrada z recenze: rukopis po rezu ma poradi trid na urovni hebrejstiny a arabstiny, ne pod nimi |

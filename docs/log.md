@@ -3570,3 +3570,76 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - `KARTA.md` 2 997 → 2 970 slov; nový úvodní odstavec pod „Pět vět“.
 - FAKTA: D6 z ✔ na ⚠ (obecný test směr švu nerozhodne), poznámka u A47.
 - zůstává: nadpis „Čtyři podoby téhož textu“ v `RUKOPIS.md` (podob je pět; přejmenování by změnilo kotvu), tělo rozboru v `krajni_korpusy.md` a jeden bod v `po_rezu.md` v původním znění pod výstrahou.
+
+### Zadání z noci na 6. 10.: brát text jako šifru; čtení všech analýz a hledání děr ve vyloučeních (hlavní relace, od 2:00)
+
+RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra být nemůže, protože slova na sebe nenavazují; chybějící návaznost má naopak číst jako vlastnost šifry, která ji schovává z konstrukce. Zadání: přečíst všechno, co je změřeno (tabulkám věřit, ale hlídat, na které podobě korpusu číslo vzniklo), a zkusit postavit mechanismus, který sedí na vlastnosti a jde dekódovat. Stopy: kolo na f57v a sloupce značek, znak navíc na začátku řádku a slova (kde chybí, zdvojil by začátek), popisky (šifra znovu používá výstup). Hlavní relace přečetla přehledové kapitoly a celou tabulku faktů; 31 čtenářů ve třech dávkách četlo pokusy, rozbory, stroje, gramatiku a deník a psalo výtahy mimo projekt. Při čtení návrhů kodéra vyšla díra: všechna vyloučení klíčů a stavů počítají se stavem, který je vidět na stránce (poslední znak slova, značka řádku, místo). Stav, který drží pomůcka a na stránce není, nikdo nezkoušel.
+
+### Skryté kolo: je třída slova krok, když poloha na stránce není? (`scripts/hidden_wheel.py`, `data/hidden_wheel_run.txt`; FAKTA F22; hlavní relace)
+
+- míra: informace druhého řádu H(třída | jedna před) − H(třída | dvě před) uvnitř řádků bez krajních slov, proti řetězům prvního řádu (200 běhů) a proti týmž řádkům se slovy v náhodném pořadí (20 běhů); šest proudů tříd, pět podob textu, ruce 1 / 2 / 3.
+- rukopis, 90 měření: přebytek nad řetězy +0,003 až +0,052 bitu; řádky se slovy v náhodném pořadí +0,003 až +0,040. Rozdíl největší / průměrný: jak je psán +0,008 / +0,002, očištěný +0,015 / +0,002, opatrný řez +0,020 / +0,008, volný řez +0,026 / +0,010, na samostatná slova +0,011 / +0,005.
+- jak je psán, koncovka: +0,047 / +0,033 / +0,022 proti +0,040 / +0,033 / +0,025; jádro +0,028 / +0,023 / +0,015 proti +0,029 / +0,020 / +0,021.
+- zasazené kolo (latina, Platearius; očištěný text): koncovka +0,359 / +0,393 / +0,405 (34,0 / 45,5 / 53,7 odchylky), sloučené koncovky +0,190 / +0,214 / +0,198, jádro +0,327 / +0,326 / +0,355, začátek +0,033 / +0,042 / +0,034, poslední znak +0,092 / +0,100 / +0,105, první znak +0,215 / +0,207 / +0,192.
+- zasazené kolo se 30 % náhodných míst: koncovka +0,072 / +0,064 / +0,068 (6,0 až 8,1 odchylky), jádro +0,058 / +0,055 / +0,064; se 60 %: −0,006 až +0,017.
+- první verze (průzkum mimo projekt) měla jen nulu z řetězů a četla přebytek +0,02 (4 až 10 odchylek) jako možný zbytek; nula se slovy v náhodném pořadí ukázala, že je to složení řádku.
+- → čisté kolo nad jedním rysem slova v textu není; nad polovinu náhodných míst a nad libovolné třídy celých slov test nevidí.
+
+### Kód písmen v bitech ve volných tvarech, čtený bez zarovnání (`scripts/variant_code.py`, `data/variant_code_run.txt`; FAKTA B9; hlavní relace)
+
+- míra: zisk(k) = H(bit | 1 před) − H(bit | k před), k do 9; čtyři volby × ruce 1 až 3, syrový přepis; nuly: řetězy prvního řádu s přechody stránky (200 běhů) a bity každého řádku v náhodném pořadí (100 běhů).
+- rukopis nad řetězy při šesti předchozích bitech: `k`/`t` +0,0293 / +0,0120 / +0,0077 (9,0 / 4,9 / 3,6 odchylky), `ain`/`aiin` ruky 2 +0,0590 (6,6), `ch`/`sh` nejvýš +0,0087, `e`/`ee` nejvýš +0,0077.
+- rukopis proti řádkům s přeházenými bity, 48 srovnání: −2,4 až +1,8 odchylky; v osmi dlouhých proudech (3 896 až 5 633 bitů) −0,006 až +0,006 bitu.
+- zasazený kód proti téže nule, osm dlouhých proudů: pět bitů na písmeno +0,073 až +0,085 (27,3 až 45,5 odchylky), s 5 % ztracených bitů +0,037 až +0,046 (12,8 až 30,0); úsporný kód při devíti předchozích +0,103 až +0,122 (14,4 až 23,4), s 5 % ztracených +0,037 až +0,065 (6,9 až 10,6).
+- čtyři kratší proudy (`ain`/`aiin` 1 532 / 1 601 / 2 394 bitů, `e`/`ee` ruky 1 2 353; 1,6 až 2,5 bitu na řádek): pět bitů bez ztrát 5,1 až 19,8 odchylky, s 5 % ztrát 1,8 / 2,1 / 11,6 / 7,6; úsporný kód 1,7 až 6,8, se ztrátami 2,3 až 4,3.
+- první běh měřil zasazený kód jen proti řetězům, ne proti nule řádků, na které závěr stojí; doplněno, čísla jsou z druhého běhu.
+- → kód písmen v bitech v dlouhých proudech není; co má rukopis nad setrvačnost ruky, dělá složení řádku. Slabé pro `ain`/`aiin` a `e`/`ee` ruky 1.
+
+### Kostry slov podle kola f57v (`scripts/wheel_skeleton.py`, `data/wheel_skeleton_run.txt`; FAKTA I35; hlavní relace)
+
+- míra: vazba 150 nejčastějších zredukovaných tvarů na další, tisíciny bitu na výskyt, nula prohazuje celá slova se zachovaným švem uvnitř odstavce a teprve pak redukuje.
+- ruce 2 a 3, jak je psán: celá slova 37,3 (9,1 odchylky); znaky kola 23,5 (10,1); bez `o` a `y` 15,8 (11,2); jen vysoký znak 5,6 (40,7); znaky mimo kolo 11,4 (6,3); jejich počty 5,6 (8,9).
+- zasazená šifra, kde kostra nese písmeno, po redukci: 148,0 / 125,4 / 27,7 / 168,4 / 165,0 (62,8 až 198,8 odchylky).
+- ruka 1: 19,4 → 14,6 / 3,1 / 3,1 / 9,7 / 6,4 (kontrola 77,7 / 62,0 / 15,9 / 105,4 / 111,9); opatrný řez, ruce 2 a 3: 40,7 → 23,7 / 13,5 / 3,9 / 13,5 / 5,2 (kontrola 188,5 / 100,4 / 27,7 / 153,9 / 137,7).
+- výhrady z téže noci: nula nedrží místo v řádku (vysoký znak má proto 40,7 odchylky) a kontroly jsou bez nulových slov.
+- → „kostra je písmeno, zbytek výplň“ neplatí ani jedním směrem, pokud kostra není schovaná pod těžkými nulami.
+
+### Vazba častých tvarů nad šev a její dvě opravy (`scripts/type_neighbours.py`, `data/type_neighbours_run.txt`; FAKTA F23; hlavní relace)
+
+- míra: G = 2 · Σ N · ln(N / E) pro 150 nejčastějších tvarů a slovo o 1 / 2 / 3 místa dál, E průměr nuly (200 běhů), přebytek nad nulou s vynecháním jednoho běhu, tisíciny bitu na výskyt.
+- rukopis nad nulou švu v odstavci, pět podob × ruce 1, 2, 3 a 2 s 3: 21,2 až 47,2 / −3,6 až 25,5 / 1,3 až 14,8; plná slova 12,7 až 28,0. Zasazená tabulka bez nul 84,0 / 10,8 / 7,2, s polovinou nul 20,5 / 3,2 / 6,6.
+- nuly uvnitř stránky, ruce 2 a 3 (šev / a koncovka / rám / a počet `e`): 67,1 / 14,3 / 6,8 / 6,6; podíl míst s jiným slovem 52 / 27 / 17 / 11 %.
+- patnáct rozdání tabulky slepé k tvaru, nula švu | rám a počet `e`: bez nul 124,1 až 145,1 | 21,0 až 28,6; čtvrtina nul 61,7 až 79,6 | 4,3 až 11,7; polovina 30,6 až 45,4 | 1,0 až 7,0.
+- oprava 1: první verze jemných nul nedržela poslední znak u slov bez koncovky; přepočteno.
+- oprava 2: „vazbu ze tří čtvrtin až devíti desetin dělá tvar“ neplyne, tabulka slepá k tvaru se pod jemnou nulou zmenší stejně. Staženo ještě před commitem.
+- oprava 3: nula nedrží místo v řádku; vyšlo najevo u vysokého znaku (11,5 tisíciny bitu se 193,6 odchylky) a u prvního běhu vazby podle vzdálenosti.
+- → číslo „21 až 47“ není pořadí; kolik pořadí je, říká F25.
+
+### Nese vazbu některý kus slova? (`scripts/shape_or_word.py`, `data/shape_or_word_run.txt`; FAKTA F24; hlavní relace)
+
+- míra: vazba po nahrazení slova kusem, nula stejná (šev uvnitř stránky); podíl na vazbě celých slov.
+- tvary, ruce 2 a 3: 66,5 → 46,8 / 44,5 / 33,9 (rám s `e` / rám / koncovka s krajními znaky); ruka 1 32,5 → 27,4 / 21,6 / 14,3; opatrný řez 71,6 → 59,4 / 54,9 / 47,1; na samostatná slova 70,2 → 62,5 / 56,8 / 45,5.
+- tabulka slepá k tvaru (6 rozdání): podíly 0,66 až 0,80 / 0,44 až 0,59 / 0,23 až 0,33.
+- tabulka přes rám: 124,0 a 122,9 → 204,1 a 199,8 na rámu; čtvrtina nul 90,5 a 62,7 → 133,0 a 95,3; polovina 53,4 a 27,2 → 69,1 a 55,4. Tabulka přes koncovku: 124,6 a 126,6 → 242,9 a 238,9; 75,6 a 76,2 → 129,8 a 154,2; 22,4 a 15,6 → 65,2 a 53,3.
+- kusy, podíl (ruce 2 a 3 / ruka 1 / opatrný řez | nosič se čtvrtinou nul): začátek 0,00 / 0,01 / 0,00 | 0,84; jádro 0,43 / 0,55 / 0,32 | 2,71; koncovka 0,23 / 0,17 / 0,22 | 3,82; začátek s jádrem 0,65 / 0,66 / 0,50 | 1,31; jádro s koncovkou 0,72 / 0,93 / 0,79 | 1,45; začátek s koncovkou 0,43 / 0,27 / 0,56 | 2,14; jádro bez `e` 0,44 / 0,77 / 0,36 | 4,17; počet `e` 0,04 / 0,05 / 0,02 | kontrola nevyšla; vysoký znak 0,17 / 0,14 / 0,11 | kontrola nevyšla; vysoký znak s `e` 0,33 / 0,27 / 0,23 | 2,28; délka 0,09 / 0,06 / 0,08 | 7,57; druhý znak 0,21 / 0,24 / 0,29 | 1,93.
+- → žádný kus není nosič s volným zbytkem; tři kusy pokus nerozhodne.
+
+### Pořadí slov v řádku se švem odečteným; střed kola jako návod k přeskládání (`scripts/tie_by_distance.py`, `data/tie_by_distance_run.txt`, `data/tie_by_distance_run_first.txt`; FAKTA F25, F26; hlavní relace)
+
+- námět RemoteFox nad ránem: střed f57v je nákres přeskládání („postavy na sebe ukazují, kolem nich řetězce: prohazuj řetězce“); list by nikdo nekreslil zbytečně, pomůcka se dá snadno vyrobit a nejspíš něco míchá.
+- první běh (všechna slova řádku, jen proti nule): ruka 1 13,4 / 13,1 / 26,3 / 43,2 / 47,1 / 48,2 / 70,1 na vzdálenost 2 až 8, tedy růst; páry z prvního a posledního slova řádku. Přepsáno na vnitřní slova a srovnání s týmiž řádky přeházenými (10 přeházení, 100 běhů nuly na každé).
+- vnitřní slova, vzdálenost 1 / 2 / 3, tisíciny bitu na pár (rozdíl proti přeházeným v odchylkách): ruce 2 a 3 20,8 / 15,7 / 4,1 (5,3 / 1,9 / −0,4); ruka 2 29,8 / 33,8 / 5,5 (3,1 / 2,7 / −1,0); ruka 3 7,6 / 10,2 / 2,9 (0,7 / 0,9 / −0,2); ruka 1 18,1 / 2,6 / −0,9 (2,0 / −0,8 / −0,2).
+- ostatní podoby, vzdálenost 1: očištěný 20,7 (3,4) a 20,0 (3,4) pro ruce 2 s 3 a ruku 1; opatrný řez 32,2 (6,2) a 23,4 (2,4); volný řez 37,4 (9,1) a 19,9 (2,9); na samostatná slova 25,8 (8,6) a 22,6 (3,6).
+- kontroly: latina slovo za slovo 37,9 / 14,0 / 6,1 (10,9 / 3,4 / 1,0); italština 80,3 / 18,2 / 8,3 (31,4 / 2,7 / 2,8); tabulka bez nul 75,6 / 16,1 / −0,4 (11,7 / 2,4 / 0,1); 30 % nul 47,6 (8,6); 50 % 18,7 (2,1); 70 % 10,1 (3,1, přeházené řádky daly −7,0); po dvou 11,6 / 19,1 / 27,7 (0,9 / 3,5 / 2,5); po čtyřech 19,8 / 7,3 / −1,8 (3,8 / 1,2 / −0,5).
+- tabulka v řádcích jedné ruky, vzdálenost 1: ruka 1 27,7 (5,6) / 7,2 (−0,1) / −5,5 (−0,6) pro 0 / 30 / 50 % nul; ruka 3 38,8 (6,9) / 20,6 (3,1) / 17,3 (2,8).
+- nad tvar slova (nula drží rám a počet `e`, stránka), vzdálenost 1 / 2: ruce 2 a 3 4,8 / 3,6 (1,5 / 0,6); ruka 1 5,9 / 4,2 (1,1 / 1,1); opatrný řez 7,7 (3,0) a 5,8 (1,6); tabulka bez nul 17,3 / 6,1 (12,0 / 1,8), 30 % nul 11,5 (4,7), 50 % 7,2 (1,8).
+- proud podél odstavce do vzdálenosti 24 (všechna slova): rukopis u souseda 16,6 až 37,9, dál nejvýš 16,4 (ruka 1, vzdálenost 7); trasa 4 × 17 vrchol 72,8 na vzdálenosti 4 (30 % nul 42,6); trasa 17 × 4 vrchol 45,8 na vzdálenosti 17 (24,2).
+- → E7 stálo na švu. Ruka 3: pořadí vnitřních slov k nerozeznání od přeházeného. Ruka 2: opakování u souseda a o slovo dál. Ruka 1: asi 20 tisícin bitu jen u souseda, test tam nemá sílu. Trasy přes mřížku nejsou. Volné přeházení od losování bez paměti neodlišeno.
+
+### Kterou podobu textu čtou řádky tabulek (audit, tři čtenáři; `docs/pozorovani/audit_verzi_korpusu.md`)
+
+- 268 řádků s kódem: 92 na vrstveném korpusu nebo přeměřených po 4. 10., 145 jen jak je psán, 15 kvalitativních.
+- rizikových 16: A13 až A15, D14, D15, D18, F4, G5, G6, G8, G12, I10, P39 až P41, P43.
+- namátková kontrola hlavní relace: deset skriptů, žádný nečte `corpus`.
+- noc začala čtením přes 31 čtecích agentů; RemoteFox k tomu dvakrát: stačilo přečíst `.md`. Hlavní relace pak četla `ZNACKY.md`, `SIFRA.md` a `HYPOTEZY.md` sama.
+

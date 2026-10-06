@@ -1,0 +1,39 @@
+tie of the commonest shapes to the shape of the next word, thousandths of a bit per occurrence (z); null: whole words permuted keeping the seam inside the page
+text                                         word           | frame+e        | frame          | ending        
+as written, hands 2 and 3                     66.5 (+12.8)  |  46.8 ( +9.9)  |  44.5 (+11.9)  |  33.9 (+10.6) 
+   table blind to shape, nulls 0.0, deal 1   131.5 (+24.2)  |  89.8 (+18.5)  |  65.2 (+16.3)  |  43.1 (+12.3) 
+   table blind to shape, nulls 0.0, deal 2   130.9 (+25.2)  |  93.5 (+20.3)  |  72.7 (+17.0)  |  43.8 (+13.3) 
+   table blind to shape, nulls 0.25, deal 1   82.8 (+14.7)  |  59.5 (+13.2)  |  42.6 (+10.7)  |  27.7 ( +7.5) 
+   table blind to shape, nulls 0.25, deal 2   75.1 (+14.0)  |  58.0 (+12.6)  |  38.3 ( +9.1)  |  20.8 ( +5.9) 
+   table blind to shape, nulls 0.5, deal 1    26.1 ( +4.5)  |  17.3 ( +3.8)  |  11.6 ( +2.8)  |   6.0 ( +1.7) 
+   table blind to shape, nulls 0.5, deal 2    35.7 ( +6.9)  |  28.5 ( +5.9)  |  21.1 ( +5.0)  |  10.4 ( +2.8) 
+   table over frame, nulls 0.0, deal 1       124.0 (+23.6)  | 170.3 (+38.7)  | 204.1 (+49.2)  | 133.2 (+35.6) 
+   table over frame, nulls 0.0, deal 2       122.9 (+23.1)  | 172.4 (+35.4)  | 199.8 (+48.1)  | 146.0 (+43.6) 
+   table over frame, nulls 0.25, deal 1       90.5 (+16.5)  | 120.0 (+25.9)  | 133.0 (+31.2)  |  90.0 (+25.5) 
+   table over frame, nulls 0.25, deal 2       62.7 (+12.7)  |  85.8 (+18.2)  |  95.3 (+21.4)  |  59.4 (+15.9) 
+   table over frame, nulls 0.5, deal 1        53.4 (+10.4)  |  65.1 (+15.1)  |  69.1 (+16.4)  |  44.8 (+14.0) 
+   table over frame, nulls 0.5, deal 2        27.2 ( +5.4)  |  48.1 ( +9.8)  |  55.4 (+13.3)  |  30.6 ( +8.2) 
+   table over ending, nulls 0.0, deal 1      124.6 (+23.3)  | 174.0 (+34.8)  | 200.5 (+50.9)  | 242.9 (+70.4) 
+   table over ending, nulls 0.0, deal 2      126.6 (+23.7)  | 173.5 (+36.9)  | 192.1 (+47.3)  | 238.9 (+65.3) 
+   table over ending, nulls 0.25, deal 1      75.6 (+15.2)  |  98.3 (+24.8)  | 106.6 (+27.0)  | 129.8 (+36.2) 
+   table over ending, nulls 0.25, deal 2      76.2 (+13.1)  |  97.6 (+21.6)  | 110.6 (+26.2)  | 154.2 (+40.7) 
+   table over ending, nulls 0.5, deal 1       22.4 ( +4.1)  |  35.7 ( +7.7)  |  51.3 (+12.1)  |  65.2 (+18.0) 
+   table over ending, nulls 0.5, deal 2       15.6 ( +3.1)  |  36.7 ( +8.1)  |  42.9 (+10.9)  |  53.3 (+15.2) 
+as written, hand 1                            32.5 ( +4.7)  |  27.4 ( +4.8)  |  21.6 ( +4.7)  |  14.3 ( +3.6) 
+cut carefully, hands 2 and 3                  71.6 (+20.5)  |  59.4 (+19.3)  |  54.9 (+19.7)  |  47.1 (+20.6) 
+standing words, hands 2 and 3                 70.2 (+16.4)  |  62.5 (+17.1)  |  56.8 (+18.1)  |  45.5 (+16.2) 
+
+tie of a piece of the word as a share of the tie of whole words (the tie of the piece in thousandths of a bit, z); the last column: the same share where the piece carries the letter, nulls 0.25
+piece                classes | as written, hands 2 and 3    | as written, hand 1           | cut carefully, hands 2 and 3 | carrier
+beginning                  7 |  0.00    0.0 ( +0.1)         |  0.01    0.4 ( +2.3)         |  0.00    0.2 ( +2.0)         |  0.84
+core                    1463 |  0.43   28.3 ( +8.2)         |  0.55   18.0 ( +3.8)         |  0.32   22.7 (+10.3)         |  2.71
+ending                    16 |  0.23   15.2 (+29.7)         |  0.17    5.7 ( +5.7)         |  0.22   15.3 (+34.2)         |  3.82
+beginning + core        2066 |  0.65   42.7 (+13.1)         |  0.66   21.7 ( +4.1)         |  0.50   35.3 (+13.3)         |  1.31
+core + ending           2630 |  0.72   47.3 (+10.9)         |  0.93   30.7 ( +4.9)         |  0.79   55.7 (+17.1)         |  1.45
+beginning + ending       111 |  0.43   28.4 (+12.0)         |  0.27    8.8 ( +3.0)         |  0.56   39.4 (+22.4)         |  2.14
+core without e          1095 |  0.44   28.8 (+10.7)         |  0.77   25.3 ( +6.0)         |  0.36   25.3 (+14.6)         |  4.17
+number of e                4 |  0.04    2.6 (+22.7)         |  0.05    1.5 ( +6.1)         |  0.02    1.7 (+18.5)         | -1.00
+tall sign                  3 |  0.17   11.5 (+193.6)        |  0.14    4.7 (+46.9)         |  0.11    7.7 (+164.3)        | -3.48
+tall sign + e             12 |  0.33   21.6 (+47.1)         |  0.27    8.8 (+13.2)         |  0.23   16.4 (+48.5)         |  2.28
+length                     8 |  0.09    5.7 (+21.8)         |  0.06    1.9 ( +4.2)         |  0.08    5.7 (+29.1)         |  7.57
+second glyph              24 |  0.21   14.1 (+22.2)         |  0.24    7.9 ( +6.9)         |  0.29   20.5 (+44.7)         |  1.93

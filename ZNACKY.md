@@ -25,6 +25,9 @@ Stránka se čte odshora: nejdřív stav, pak popis listů, pak měření podle 
 - Stroje postavené podle listu text rukopisu nenapíšou: tři pomůcky doslova podle f57v, čtyři šifry nad řadou sedmnácti, a ve zkušebním běhu ani přesná kopie kola (I32).
 - Čtení středu f57v jako jedné postavy otočené čtyřikrát, s rukama ukazujícíma dokola, jsme stáhly týž den, kdy vzniklo (I33).
 - Znaky přidané navíc před první slovo řádku nejsou řada značek: nejdou pod sebou v žádném pevném pořadí, ani v pořadí kruhu (A23).
+- Kolo jako pomůcka se skrytou polohou (zapisuje se krok od písmene k písmenu, polohu drží kolo) nad jedním rysem slova v textu není (F22).
+- Znaky řady nejsou „písmena“, kolem kterých je zbytek slova výplň, a obráceně taky ne: slova zredukovaná na kostru ze znaků kola nebo ze znaků mimo kolo na sebe navazují míň než celá slova (I35).
+- Slova nejsou přeskládaná trasou přes 17 poloh a 4 čtvrtiny (mřížka 4 × 17 ani 17 × 4): v proudu slov není mimo souseda žádný vrchol vazby (F26).
 
 **Co je otevřené**
 
@@ -33,6 +36,7 @@ Stránka se čte odshora: nejdřív stav, pak popis listů, pak měření podle 
 - Co je sloupec na f49v: vlastní věc té stránky, nebo značka řádku napsaná stranou. Měření mezi tím nerozhodlo.
 - Kdo a kdy psal číslice 1 až 5 na f49v.
 - Několik věcí je přečtených jen z přepisu a čeká na sken, hlavně `f` a `p` na devátém místě řady.
+- Jestli je střed listu návod k přeskládání slov (čtení RemoteFox z 6. 10.). Volné přeházení slov uvnitř řádku měření nevylučuje: u ruky 3 se skutečné pořadí vnitřních slov řádku od přeházeného neliší (F25).
 
 Pořadí dalších kroků je v oddílu [Co dál](#co-dal).
 
@@ -198,6 +202,10 @@ Co ze stránky f57v zbývá: je výjimečná tím, **co** na ní stojí (řada �
 | Položky jako vypracované příklady kola | Značky jako souřadnice najdou nejvýš 3 slova z 20. | tři kontrolní kola z dvanácti stejně nebo víc; zkouška nemá zasazenou kontrolu | I32 | tamtéž |
 | Sloupec z f49v jako rozvrh po řádcích | 113 výkladů z 1 970 pod pěti procenty, čekalo by se 98,5. Nepodpořeno. Jedna stopa: čtení „`e` a oblouček znamenají další čtvrtinu“ má dvakrát víc zásahů, než by mělo (23 a 23 proti 10 až 12). | zasazený vliv na polovinu slov řádku test najde vždy; výklady na sobě závisejí, takže stopa je místo, kam se podívat, ne nález | I32 | tamtéž |
 | Je v textu vidět kolo s periodou? | Žádná perioda 2 až 40 nepřešla práh (nejvýš 4,1 při prahu 5). | kolo krokované po řádku by test našel, jen kdyby řídilo každý řádek; při polovině řádků ho najde v 0 až 17 % případů, a dívá se jen na první slovo řádku, které má často znak navíc. Značku, která se posouvá jen u části řádků, nevylučuje ([třetí recenze](docs/pozorovani/recenze_2026-10-06.md), nález 6) | | [zápis v Experimentech](EXPERIMENTY.md#je-v-textu-videt-kolo-s-periodou) |
+| Kolo se skrytou polohou: zapisuje se krok od naposledy napsaného písmene k dalšímu, poloha na stránce není | Nad jedním rysem slova v textu není. Informace druhého řádu, kterou takový proud musí mít (+0,03 až +0,41 bitu podle počtu tříd), chybí; co tam je (+0,003 až +0,052), dají i řádky se slovy v náhodném pořadí. | zasazené kolo: čtyři proudy s 12 až 16 třídami +0,19 až +0,41 bitu (22 až 54 odchylek), dva proudy se 7 a 9 třídami +0,03 až +0,11 (9,5 až 26); se 30 % náhodných míst 2,2 až 9,0 odchylky; nevidí kolo s víc než asi polovinou náhodných míst ani krok daný libovolnou třídou celých slov; bez recenze | F22 | [zápis v Experimentech](EXPERIMENTY.md#je-trida-slova-krok-na-kole-jehoz-poloha-na-strance-neni) |
+| Střed jako návod k přeskládání: slova psaná trasou přes mřížku 4 × 17 nebo 17 × 4 | Padá. Vazba podél odstavce nemá v rukopisu do vzdálenosti 24 žádný vrchol (nejvýš 16 tisícin bitu); zasazená trasa dá 46 až 73 na vzdálenosti 4 nebo 17. | zasazená tabulka psaná trasou, i se 30 % nulových slov (24 až 43); prohazování po dvou a po čtyřech vidí jen slabě; bez recenze | F26 | [zápis](#je-stred-kola-navod-k-preskladani-slov) |
+| Střed jako návod k přeskládání: slova řádku přeházená bez pevného vzoru | Otevřené. U ruky 3 se pořadí vnitřních slov řádku od přeházeného neliší (0,7 odchylky), u ruky 2 je opakování, u ruky 1 slabá vazba jen u souseda. | latina slovo za slovo 10,9 odchylky, tabulka bez nul 11,7; od losování slov bez paměti to neodliší; síla po rukou malá; bez recenze | F25 | tamtéž |
+| Kostry slov: znaky řady jako písmena a zbytek slova výplň, a obráceně | Padá. Redukce na kostru vazbu na další slovo snižuje (37 tisícin bitu u celých slov, 24 / 16 / 6 u koster z kola, 11 / 6 u koster ze zbytku); kde kostra písmeno nese, zvedá ji na 125 až 168. | zasazená šifra pro každou kostru, 63 až 199 odchylek; zkouší jen čtení jedno slovo = jedna jednotka; bez recenze | I35 | [zápis](#rika-kolo-ktere-znaky-jsou-pismena-kostry-slov-ze-znaku-kola-a-ze-zbytku) |
 
 **Proč přesná kopie kola nevychází: na listu je málo místa.** Pod sedmnácti značkami jedné čtvrtiny stojí v prvním prstenci jen 10 až 13 různých věcí, ve třetím 7 až 9, ve čtvrtém 6 až 11. Sedmnáct poloh tedy nevede k sedmnácti různým výsledkům a čtenář je od sebe nerozezná. Z 240 výkladů přečte aspoň 80 % vstupu jediný, a ten čte jen řadu značek samu.
 
@@ -277,6 +285,7 @@ Otevřené otázky a kroky v pořadí, v jakém je chceme dělat. Plán pro kola
 6. **Kde řada na f57v začíná** vůči čtyřem postavám a kde vůči nim začínají půlky s `f` a s `p`.
 7. **Kdo a kdy psal číslice 1 až 5 na f49v.**
 8. **Jsou značky před slovem záznam stavu po slově před nimi?** Slabá stopa z položek (7 z 29), ve zkušebním běhu nepodpořená.
+9. **Je střed návod k přeskládání slov?** Čtení RemoteFox z 6. 10. Pevné trasy přes 17 poloh a 4 čtvrtiny padly (F26); volné přeházení uvnitř řádku je otevřené (F25). Rozhodlo by čtení, při kterém přeházení řídí něco, co je na řádku vidět (znak na jeho začátku), nebo záchytný bod zvenku.
 
 ### Kroky
 
@@ -294,7 +303,7 @@ Kroky 6 a 7 patří znaku navíc obecně a jsou i v `TODO.md`, bod 2.
 
 ## Pokusy
 
-Zápisy všech čtrnácti pokusů, které se týkají kola na f57v, sloupců jednotlivých znaků na f49v a f66r a strojů postavených podle nich, v plném znění. Jsou ve třech skupinách podle tématu, uvnitř skupiny od nejstaršího. Do 5. 10. 2026 stály v `EXPERIMENTY.md` rozházené po pěti oddílech; tam po nich zůstal [seznam s odkazy](EXPERIMENTY.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano). Obecné testy, které se netýkají přímo těchto listů (kolo s periodou v textu, obliba archu jako poloha na kruhu, znak navíc na začátku řádku), zůstávají v `EXPERIMENTY.md`. Nový pokus o těchhle listech se zapisuje sem.
+Zápisy všech šestnácti pokusů, které se týkají kola na f57v, sloupců jednotlivých znaků na f49v a f66r a strojů postavených podle nich, v plném znění. Jsou ve třech skupinách podle tématu, uvnitř skupiny od nejstaršího. Do 5. 10. 2026 stály v `EXPERIMENTY.md` rozházené po pěti oddílech; tam po nich zůstal [seznam s odkazy](EXPERIMENTY.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano). Obecné testy, které se netýkají přímo těchto listů (kolo s periodou v textu, obliba archu jako poloha na kruhu, znak navíc na začátku řádku), zůstávají v `EXPERIMENTY.md`. Nový pokus o těchhle listech se zapisuje sem.
 
 ### Pokusy o listech a tvarech značek
 
@@ -465,9 +474,32 @@ Meze: zkoušeno 240 výkladů z 66 milionů; síto je osm hrubých čísel na 2 
 
 **Soubory:** `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, [dokument](docs/pozorovani/f57v_kola.md), FAKTA I32
 
+#### Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)
+Sázka RemoteFox (6. 10.): kolo na f57v je návod, možná ne převodník jedna ku jedné, ale „tohle si nikdo nepoznamená jen tak“. Nejprostší věc, kterou list říká, je, které znaky stojí samy: řada sedmnácti má `o l d r k m p/f t y` a k nim znaky, které text nepoužívá, a vynechává znaky, které tvoří řetízky (`e`, `a`, `i`, `n`, `ch`, `sh`, `q`, `s`). Čteno jako návod: „tohle jsou písmena, ostatní je výplň“, nebo obráceně. Kdyby jedna z koster nesla otevřený text, byla by slova se stejnou kostrou homofony a po redukci na kostru by se muselo ukázat pořadí řeči: vazba kostry na další kostru by byla několikrát silnější než vazba celých slov, protože by ji přestala zakrývat výplň. Měřeno mírou z [vazby častých tvarů](EXPERIMENTY.md#maji-caste-tvary-slov-vlastni-sousedy-nad-sev-a-je-to-vec-slova-nebo-jeho-tvaru) pro pět koster: znaky kola v pořadí, jak ve slově stojí; totéž bez `o` a `y`; jen vysoký znak; znaky mimo kolo; znaky mimo kolo jako počty (kolik `e`, kolik čárek `i`, `a` ano nebo ne, lavice ano nebo ne). Ruce 2 a 3 a ruka 1, text, jak je psán, a po opatrném řezu; nula prohazuje celá slova se zachovaným švem a teprve pak se redukuje. Kontrola pro každou kostru: latinský text písmeno na slovo, tabulka rozdaná přes kostry rukopisu, celé slovo losované mezi slovy s tou kostrou; to je šifra, kterou by takový návod popisoval. Předpověď před měřením: nosná kostra vazbu zvedne, nenosná sníží.
+
+**Výsledek:** **padlo spolehlivě pro obě podoby „kostra je písmeno, zbytek výplň“; o jiných čteních kola to neříká nic.** Kde kostra písmeno nese, vazba po redukci vyskočí: u rukou 2 a 3 ze 42 až 76 tisícin bitu na výskyt mezi celými slovy na 125 až 168 mezi kostrami (63 až 199 odchylek), u samotného vysokého znaku na 28 (90 odchylek). V rukopisu redukce vazbu snižuje: celá slova 37,3; kostra ze znaků kola 23,5; bez `o` a `y` 15,8; vysoký znak 5,6; znaky mimo kolo 11,4; jejich počty 5,6. U ruky 1 stejně (19,4 → 14,6 / 3,1 / 3,1 / 9,7 / 6,4; kontrola 16 až 112) a po opatrném řezu taky (40,7 → 23,7 / 13,5 / 3,9 / 13,5 / 5,2; kontrola 28 až 189). Malá vazba koster většinou zůstává jistě nad nulou (až 41 odchylek), ale je to táž vazba tvarů, kterou mají celá slova, jen zmenšená. Předpověď vyšla v podobě „nenosná“. Meze: zkouší jen čtení, kde jedno slovo nese jednu jednotku danou kostrou. Kostru jako několik písmen za sebou, kolo jako klíč s více abecedami, kolo jako návod k něčemu jinému než k výběru znaků a kolo jako předpis bez obsahu tenhle pokus nezkouší. Dvě výhrady, které vyšly najevo až potom: nula téhle míry nedrží místo v řádku, což čísla rukopisu zvedá a kontrolám nepřidává nic (F23), a kontroly byly bez nulových slov, takže kostru schovanou pod těžkými nulami pokus nevidí.
+
+**Soubory:** `scripts/wheel_skeleton.py`, `data/wheel_skeleton_run.txt`, FAKTA I35
+
+#### Je střed kola návod k přeskládání slov?
+Čtení RemoteFox (6. 10.): „takhle bych nakreslil význam transpozice, kdybych nevěděl, jak to vyjádřit: banda postav, co na sebe ukazuje prsty, a kolem nich řetězce. Prohazuj řetězce.“ A jeho důvod, proč list brát vážně: kdyby byl zbytečný, nikdo by jím nezabral stránku; pomůcka se dá snadno vyrobit a nejspíš něco míchá. Sedí to s tím, co na středu viděli čtenáři naslepo: dvě dvojice postav (spodní s pravou, horní s levou), ne kruh čtyř (I33). Na listu samém se to změřit nedá, čtyři nápisy u postav a čtyři slova v kříži stojí v rukopisu jednou. Změřit jde, co by takové přeskládání udělalo s textem. Měření je obecné a jeho zápis je v Experimentech ([Je pořadí slov v řádku něčím víc než švem?](EXPERIMENTY.md#je-poradi-slov-v-radku-necim-vic-nez-svem)); tady jsou tři čtení listu a co s nimi čísla dělají.
+
+**Výsledek:** **trasa přes 17 poloh a 4 čtvrtiny padá; prohazování po čtveřicích padá jen slabě; volné přeházení slov uvnitř řádku je otevřené a od postupu bez paměti ho měření neodliší.**
+
+- **Řetězce jsou kusy textu po sedmnácti nebo po čtyřech:** slova psaná trasou přes mřížku 4 × 17 nebo 17 × 4. Zasazená tabulka psaná takovou trasou má vrchol vazby na vzdálenosti 4 nebo 17 (46 až 73 tisícin bitu, se 30 % nulových slov 24 až 43); rukopis nemá do vzdálenosti 24 nikde víc než 16 (F26).
+- **Řetězce jsou slova a prohazují se po čtyřech nebo po dvou:** kontrola je vidět slabě (2,5 až 3,8 odchylky) a rukopis kromě opakování u ruky 2 nic takového nemá.
+- **Slova řádku se přeházejí bez pevného vzoru,** nebo se vzorem, který se mění řádek od řádku, a šev vzniká až při psaní. U ruky 3 se skutečné pořadí vnitřních slov řádku od přeházeného neliší (0,7 odchylky; latina slovo za slovo 10,9), u ruky 2 je opakování u souseda a o slovo dál, u ruky 1 slabá vazba jen u souseda (F25). Stejná čísla dá postup, který slova řádku losuje bez paměti. Stará námitka proti přeházení (E7) stála na švu a neplatí.
+
+Aby se takový text dal číst zpět, musel by buď nést obsah, kterému na pořadí uvnitř řádku nezáleží (výčet), nebo by čtenář musel znát vzor přeházení. Ve slovech samých vzor zapsaný není: místo v řádku o vnitřních slovech neříká skoro nic (A26), řádek tedy není seřazený podle žádného rysu slova. Bez recenze.
+
+**Soubory:** `scripts/tie_by_distance.py`, `data/tie_by_distance_run.txt`, FAKTA F25, F26
+
 ## Deník
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
+
+- **6. 10. 2026, nad ránem. Střed jako návod k přeskládání.** Čtení RemoteFox: postavy, které na sebe ukazují, a řetězce kolem nich znamenají „prohazuj řetězce“. Trasa přes mřížku 4 × 17 a 17 × 4 v proudu slov není (F26). Volné přeházení slov v řádku vyloučit nejde: u ruky 3 se skutečné pořadí vnitřních slov od přeházeného neliší (F25), a stará námitka proti přeházení (E7) stála na švu. Viz [zápis](#je-stred-kola-navod-k-preskladani-slov).
+- **6. 10. 2026, v noci. Sázka RemoteFox: kolo je návod, i kdyby nebylo převodník jedna ku jedné.** Hlavní relace si f57v, f49v a f66r poprvé prohlédla na skenech (pásy f57v narovnané, sloupec s číslicemi na f49v, oba sloupce na f66r). Dvě zkoušky na celém textu, obě se zasazenou kontrolou: kolo jako pomůcka se skrytou polohou (F22) a znaky řady jako písmena s výplní kolem, i obráceně (I35). Obojí padlo v podobě, kterou šlo změřit; čtení kola jako návodu k něčemu jinému zůstává otevřené. Viz [Stroje a kola](#stroje-a-kola).
 
 - **5. 10. 2026, pozdě večer. Spis přestavěn.** Na přání RemoteFox je stránka seřazená podle témat místo podle dnů: stav, popis listů, měření, stažená čtení, kroky, pokusy. Dlouhé zápisy deníku jsou rozpuštěné do oddílů výš.
 - **5. 10. 2026, večer. Všechno o kole na jednom místě.** Přání RemoteFox: nemít to rozházené. Čtrnáct zápisů pokusů je přestěhováno z `EXPERIMENTY.md` do oddílu [Pokusy](#pokusy); tam po nich zůstal seznam s odkazy a odkazy z ostatních dokumentů míří sem.
