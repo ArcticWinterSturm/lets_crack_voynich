@@ -114,6 +114,8 @@ Deváté místo dělí kolo na dvě půlky: první dvě čtvrtiny mají `f`, dru
 
 Čtenářů bylo pět, všechno běhy téhož modelu; každý dostal výřez středu bez prstenců a jinak otočený. Celá tabulka jejich odpovědí je v [zápisu](#stred-f57v-ocima-peti-ctenaru-naslepo-z-ktere-strany-je-ktera-postava-a-kdo-na-koho-ukazuje).
 
+> **Kolo k otáčení:** [stránka, kde jde každým prstencem točit myší](tools/f57v_kolo/index.html) a číst, co stojí na jednom paprsku (`scripts/f57v_turntable.py`; přání RemoteFox, 6. 10. 2026: „nejradši bych si to vystřihl a šel s tím točit“).
+
 ### Co ukázal sken f57v v plném rozlišení
 
 Sken 3028 × 3769 bodů, čtený po čtvrtinách a střed zvlášť (6. 10. 2026 večer, hlavní relace). Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po částech, prostě viď, co tam fakt je a jaký to má mezi sebou úhly a co to znamená.“ „Představ si, že tímhle otáčíš, jaký to má implikace pro statistiky.“ „Možná to není 1:1, možná je to obecný popis principu a ne doslovná pomůcka.“
@@ -464,7 +466,7 @@ Všechna měření popisků stojí na popiscích, jak jsou psané; řez slitých
 
 #### Na čem měřit
 
-Testy téhle teorie se pouštějí přes všech pět podob textu a rozhoduje normalizovaný korpus, hlavně poslední rozdělení (na samostatná slova). Dvě věci k tomu. Řez sám vyrábí pořadí, protože kusy jednoho slova stojí vedle sebe (C13), takže nula musí prohazovat celá psaná slova i s jejich kusy. A z měření, o která se oddíl opírá, stojí na vrstveném korpusu A21, A23, A24, A25, kolo se skrytou polohou (F22, pět podob) a tabulka otáčená švem (I36, pět podob); po řezu jsou přeměřené periody kol a obliba archu (H17). Jen na textu, jak je psán, stojí lamač (F27, F29, F30; ostatní podoby se počítají), výběr písmene podle slova (E14) a hlavně **vyhýbání prvního znaku řádku znaku nad ním (E20, 267 proti 492)**, o které se opírá z₀. To se má přeměřit na normalizovaném korpusu jako první, se znakem navíc sejmutým i nesejmutým.
+Testy téhle teorie se pouštějí přes všech pět podob textu a rozhoduje normalizovaný korpus, hlavně poslední rozdělení (na samostatná slova). Dvě věci k tomu. Řez sám vyrábí pořadí, protože kusy jednoho slova stojí vedle sebe (C13), takže nula musí prohazovat celá psaná slova i s jejich kusy. A z měření, o která se oddíl opírá, stojí na vrstveném korpusu A21, A23, A24, A25, kolo se skrytou polohou (F22, pět podob) a tabulka otáčená švem (I36, pět podob); po řezu jsou přeměřené periody kol a obliba archu (H17). Lamač celých slov (F27) doběhl 6. 10. večer v pěti podobách a nenašel nic v žádné; jen na textu, jak je psán, stojí lamač nad slovy bez začátku a po vrácení prohození (F29, F30), výběr písmene podle slova (E14) a hlavně **vyhýbání prvního znaku řádku znaku nad ním (E20, 267 proti 492)**, o které se opírá z₀. To se má přeměřit na normalizovaném korpusu jako první, se znakem navíc sejmutým i nesejmutým.
 
 ### Sloupec `p o r y e ɔ` na f49v: je to zapsané nastavení?
 
