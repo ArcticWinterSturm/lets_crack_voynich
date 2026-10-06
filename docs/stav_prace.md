@@ -1,4 +1,4 @@
-# Stav práce k 6. 10. 2026, 19:40
+# Stav práce k 6. 10. 2026, 19:30
 
 *Předávka před restartem Claude. Kdo pokračuje, čte tohle první; až bude zpracované, soubor se má přepsat nebo smazat.*
 

@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 6. 10. 2026, 19:40. Lamač tabulkové šifry nad všemi podobami textu doběhl a je zapsaný (níž). Postavený je bucket korpus; **od 19:40 se proti němu měří všechny stroje** (`metrics.py machines`, tři jádra, výpis `data/metrics/machines_bucket_run.txt`). Druhá relace měří značky na kole f57v a pomůcku podle [teorie kola](ZNACKY.md#remotefoxova-teorie-kola). Luštění žádné.
+Stav k 6. 10. 2026, 19:30. Lamač tabulkové šifry nad všemi podobami textu doběhl a je zapsaný (níž). Postavený je bucket korpus; **od 19:30 se proti němu měří všechny stroje** (`metrics.py machines`, tři jádra, výpis `data/metrics/machines_bucket_run.txt`). Druhá relace měří značky na kole f57v a pomůcku podle [teorie kola](ZNACKY.md#remotefoxova-teorie-kola). Luštění žádné.
 
 Hotové věci jsou hned níž.
 
