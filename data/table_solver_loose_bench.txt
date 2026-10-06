@@ -1,0 +1,16 @@
+planted table in the lines of the manuscript, the form of the text is loose, the unit is the word, the words of a line written, 5 starts of 60 s: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does
+hands 23 nulls 0.0 : right 0.989  gain  12969  true  13305  nulls found 0.01  starts 1.00 1.00 1.00 1.00 0.99 | ?micuminduit quiiustisami corumprecibusc ondescenditiu staigituram ico
+hands 23 nulls 0.15: right 0.993  gain  11173  true  11168  nulls found 0.15  starts 1.00 1.00 1.00 1.00 1.00 | amicum?in duit?uiius tisamicoru ?mpre?ibus condescendi tiu
+hands 23 nulls 0.3 : right 0.992  gain   9059  true   8985  nulls found 0.30  starts 1.00 1.00 1.00 1.00 0.28 | amicum ind?uit? ?uiiustisam icor?mpr ecibuscon des
+hands 23 nulls 0.45: right 0.994  gain   6900  true   6877  nulls found 0.45  starts 1.00 1.00 1.00 1.00 0.55 | amicu mindu it?uii?us tisa?ico rumpre c?i
+hands 23 nulls 0.6 : right 0.992  gain   4690  true   4644  nulls found 0.60  starts 1.00 0.77 0.75 0.64 0.63 | amicu ming uit?mqu iius tis a
+hands 1  nulls 0.0 : right 0.979  gain   5124  true   5175  nulls found 0.01  starts 1.00 0.99 0.99 0.99 0.98 | amicuminguitq uiiustisadic orumpreci?usc ondescendi tiusta i
+hands 1  nulls 0.15: right 0.985  gain   4381  true   4383  nulls found 0.15  starts 1.00 0.99 0.99 0.99 0.99 | a?micumindui tquiiust ?isamicorum ?reci?us condes 
+hands 1  nulls 0.3 : right 0.988  gain   3608  true   3595  nulls found 0.29  starts 1.00 0.99 0.99 0.99 0.99 | ?amicumin ?duit?u iiust?i samico rumpre 
+hands 1  nulls 0.45: right 0.985  gain   2686  true   2612  nulls found 0.44  starts 1.00 1.00 1.00 1.00 0.39 | amicum indu itq uiius tisam 
+hands 1  nulls 0.6 : right 0.974  gain   2020  true   1932  nulls found 0.58  starts 1.00 0.74 0.65 0.63 0.58 | ami?cu? m?in?? u?i st?u iiust ?
+hands 3  nulls 0.0 : right 0.981  gain   6360  true   6462  nulls found 0.01  starts 1.00 0.99 0.99 0.99 0.99 | amicuminduit quiustisam icoru?preci buscon?esce nditiustaigitu r?micor
+hands 3  nulls 0.15: right 0.987  gain   5373  true   5395  nulls found 0.15  starts 1.00 0.99 0.99 0.99 0.14 | amicuminduit quiiustisam iorumpre cibuscond escenditiust aigituram
+hands 3  nulls 0.3 : right 0.990  gain   4327  true   4278  nulls found 0.30  starts 1.00 1.00 1.00 1.00 1.00 | amicumindui t?uiiusti samicorum preci?us con?descendit iustai?i
+hands 3  nulls 0.45: right 0.986  gain   3228  true   3186  nulls found 0.45  starts 1.00 0.99 0.99 0.99 0.42 | amicumi ndui tquiius tisa micorumpre cibrus
+hands 3  nulls 0.6 : right 0.980  gain   2349  true   2233  nulls found 0.59  starts 1.00 1.00 0.99 0.73 0.67 | amicumi ndui t?uii u ?stina?m pic?o?

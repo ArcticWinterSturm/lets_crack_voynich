@@ -3761,3 +3761,11 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - ruce 1 / 2 / 3, voleb jádra: psaný 35 / 17 / 34; na samostatná slova 17 / 10 / 17; bucket 22 / 14 / 25. Hutný text B: 27 / 13 / 20.
 - práh 60 %: 8 kusů, jádro B 4,06 bitu (17 voleb); bez podmínky „bez jádra“ 63 kusů.
 - → šest desetin poklesu jádra po řezu dělaly kusy bez jádra; pomůcka se chová jako 19 × 4 × 5, ne 13 × 4 × 5.
+
+### Lamač tabulkové šifry nad pěti podobami textu (`scripts/table_solver.py --form`; `data/table_solver_{cleaned,careful,loose,standing}_{bench,run,run_23}.txt`; FAKTA F27; fronta odpojená od relace, 15:00 až 19:28)
+
+- zasazená tabulka, podíl klíče bez nul a se 60 % nul, řádky rukou 2 a 3 / ruka 1 / ruka 3: očištěný 96,7 a 77,8 % / 94,4 a 47,8 % / 94,3 a 65,1 % (do 45 % nul 89,6 až 97,1 %); opatrný 98,6 a 98,8 / 97,7 a 96,0 / 97,6 a 97,9; volný 98,9 a 99,2 / 97,9 a 97,4 / 98,1 a 98,0; samostatná slova 98,6 a 99,1 / 97,5 a 97,4 / 98,2 a 98,5.
+- rukopis, skutečný text / zamíchaný (rozsah): očištěný −84 až 739 / 75 až 900; opatrný −1 998 až 553 / −2 598 až 572; volný −2 402 až 248 / −3 347 až 584; samostatná slova −605 až 533 / −1 338 až 600.
+- skutečný text nad všemi třemi zamíchanými: očištěný 2 z 12, opatrný 2, volný 4, samostatná slova 3; dohromady 11 ze 48 (náhodou 12); pod všemi 16.
+- starty se shodnou na 31 až 79 % skutečného textu; v klíči 46 až 86 % nul.
+- → v žádné podobě nic; řez výsledek neobrátil a nula po celých psaných slovech potřeba není.

@@ -1,0 +1,37 @@
+the manuscript, the form of the text is standing, the unit is the word, the words of a line written, 3 starts of 60 s: gain of the best key found (nats, bits per word), share of nulls in it, the starts as in the bench; null none = the true text, edges and frame = words permuted inside the page
+hand 1 latin    null none  seed 1: gain    415 (0.0521 bit/word)  nulls 0.74  starts 1.00 0.68 0.68 | ?u?m?s s??ss iga? t??? ulub ?
+hand 1 latin    null edges seed 1: gain    512 (0.0642 bit/word)  nulls 0.78  starts 1.00 0.72 0.69 | ?tu?a ?n??n te?? mr??p ecol 
+hand 1 latin    null edges seed 2: gain    468 (0.0587 bit/word)  nulls 0.79  starts 1.00 0.75 0.66 | ?n?e? ur??rr em? pl??n i?isg 
+hand 1 latin    null frame seed 1: gain    529 (0.0664 bit/word)  nulls 0.79  starts 1.00 0.77 0.74 | ?q?t?t ???t ur? mp?? jus? ?
+hand 1 italian  null none  seed 1: gain    495 (0.0621 bit/word)  nulls 0.79  starts 1.00 0.74 0.70 | ?p?e?r e?ie?l leeu? tu??? nao ?
+hand 1 italian  null edges seed 1: gain    523 (0.0656 bit/word)  nulls 0.79  starts 1.00 0.75 0.69 | ?hes?u ?o??i r?? ao??i vegl 
+hand 1 italian  null edges seed 2: gain    497 (0.0624 bit/word)  nulls 0.80  starts 1.00 0.78 0.72 | ?on?e? gl??ll od? l??i ?epu 
+hand 1 italian  null frame seed 1: gain    486 (0.0610 bit/word)  nulls 0.81  starts 1.00 0.76 0.76 | ?b??r ???i sot? av?? ach? ?
+hand 1 german   null none  seed 1: gain    533 (0.0668 bit/word)  nulls 0.77  starts 1.00 0.73 0.69 | ?w?n?e n?e?d iec? u??? leil ?
+hand 1 german   null edges seed 1: gain    504 (0.0632 bit/word)  nulls 0.79  starts 1.00 0.73 0.65 | ?me?n ?eu??e ni?? t?e? nph 
+hand 1 german   null edges seed 2: gain    500 (0.0627 bit/word)  nulls 0.77  starts 1.00 0.75 0.71 | ?ee?t?e c?? nvn?n zm??r s?old 
+hand 1 german   null frame seed 1: gain    487 (0.0612 bit/word)  nulls 0.78  starts 1.00 0.74 0.70 | ???d ??? erb? h?? thu? ?
+hand 2 latin    null none  seed 1: gain    394 (0.0480 bit/word)  nulls 0.85  starts 1.00 0.61 0.51 | n???u? ??isc es tmau ??sr e
+hand 2 latin    null edges seed 1: gain   -116 (-0.0141 bit/word)  nulls 0.72  starts 1.00 0.55 0.53 | ?i? l?i?r ie r??l c??? 
+hand 2 latin    null edges seed 2: gain   -330 (-0.0402 bit/word)  nulls 0.68  starts 1.00 0.64 0.53 | ??? ?cip?op ropp?i f??v ??oo m
+hand 2 latin    null frame seed 1: gain   -311 (-0.0378 bit/word)  nulls 0.66  starts 1.00 0.58 0.54 | ????sp a??iorp or bi i??err e
+hand 2 italian  null none  seed 1: gain   -605 (-0.0736 bit/word)  nulls 0.58  starts 1.00 0.71 0.53 | g???so? e??aix cio pup a?? 
+hand 2 italian  null edges seed 1: gain   -670 (-0.0815 bit/word)  nulls 0.57  starts 1.00 0.63 0.42 | e?a?i u?ab?ig henobbo z??g u??i?i e
+hand 2 italian  null edges seed 2: gain   -116 (-0.0142 bit/word)  nulls 0.72  starts 1.00 0.57 0.52 | ??? ?re?fa cb?e c??n d??abb s
+hand 2 italian  null frame seed 1: gain   -580 (-0.0707 bit/word)  nulls 0.59  starts 1.00 0.78 0.59 | ????rs o??amb remi patr a??tmp 
+hand 2 german   null none  seed 1: gain    -23 (-0.0028 bit/word)  nulls 0.69  starts 1.00 0.53 0.52 | n???w? t??o wiee alte e??er a
+hand 2 german   null edges seed 1: gain   -193 (-0.0235 bit/word)  nulls 0.68  starts 1.00 0.69 0.58 | l?n?i ?n?hw az e??a it??h?h t
+hand 2 german   null edges seed 2: gain     11 (0.0013 bit/word)  nulls 0.71  starts 1.00 0.74 0.60 | ??? ?mer?z wirr?e m??l ??aii n
+hand 2 german   null frame seed 1: gain    402 (0.0489 bit/word)  nulls 0.83  starts 1.00 0.65 0.50 | ????a ??iv ki ndi ??id 
+hand 3 latin    null none  seed 1: gain    481 (0.0524 bit/word)  nulls 0.77  starts 1.00 0.72 0.62 | ?a?ho? ul ?amror ac? l?ur a?r
+hand 3 latin    null edges seed 1: gain    510 (0.0555 bit/word)  nulls 0.77  starts 1.00 0.71 0.67 | egri? or?s ??m l? tur ?nq??c
+hand 3 latin    null edges seed 2: gain    460 (0.0501 bit/word)  nulls 0.79  starts 1.00 0.67 0.66 | laminq? are? ?iho? ??? alie? ?nc
+hand 3 latin    null frame seed 1: gain    499 (0.0544 bit/word)  nulls 0.78  starts 1.00 0.73 0.71 | ?tmu? f?d ?st ia? f?nd? orub
+hand 3 italian  null none  seed 1: gain    362 (0.0395 bit/word)  nulls 0.75  starts 1.00 0.59 0.59 | ?a?j? csep ?axonor rx? ?icacel e?f
+hand 3 italian  null edges seed 1: gain    364 (0.0397 bit/word)  nulls 0.74  starts 1.00 0.65 0.59 | oade? r?mp ?o?ns si? aono ?nfo??
+hand 3 italian  null edges seed 2: gain    171 (0.0186 bit/word)  nulls 0.69  starts 1.00 0.60 0.56 | olov? ceg?y ?ome? yi??? znciog? ?yl
+hand 3 italian  null frame seed 1: gain    413 (0.0450 bit/word)  nulls 0.76  starts 1.00 0.66 0.56 | ?ois? eb?o ?x i? ?o? oneit
+hand 3 german   null none  seed 1: gain    504 (0.0550 bit/word)  nulls 0.78  starts 1.00 0.71 0.68 | ?da?vi? nwol ?ltil ta? i?tom i?
+hand 3 german   null edges seed 1: gain    427 (0.0465 bit/word)  nulls 0.76  starts 1.00 0.65 0.63 | rnmv? u?de ?n?el ei? nihc ?w??d
+hand 3 german   null edges seed 2: gain    377 (0.0411 bit/word)  nulls 0.75  starts 1.00 0.60 0.60 | rgedic? zevo?y ?be? yi??? rv? ?dy
+hand 3 german   null frame seed 1: gain    510 (0.0556 bit/word)  nulls 0.78  starts 1.00 0.73 0.67 | ?vbwi? f?m ?vnr ed? b?? tdaz

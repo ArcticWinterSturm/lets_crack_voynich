@@ -1,25 +1,10 @@
-# Stav práce k 6. 10. 2026, 15:01
+# Stav práce k 6. 10. 2026, 19:40
 
 *Předávka před restartem Claude. Kdo pokračuje, čte tohle první; až bude zpracované, soubor se má přepsat nebo smazat.*
 
-## Co běží
+## Co doběhlo
 
-**Lamač tabulkové šifry nad zbylými podobami textu**, odpojeně od jakékoli relace:
-
-- fronta `/tmp/claude-1000/voynich-solver-forms/queue.py`, průběh v `queue.log` tamtéž, výstupy vedle ní jako `<podoba>_bench.txt`, `<podoba>_run.txt` a `<podoba>_run_23.txt`;
-- pořadí: `standing` (jen rukopis; stolice je už v `data/table_solver_standing_bench.txt`), `loose`, `careful`, `cleaned`;
-- tři procesy, skončí řádkem `ALL DONE` asi v 19:30. Do té doby nepouštět nic dalšího těžkého (stroj má čtyři jádra);
-- kontrola: `cat /tmp/claude-1000/voynich-solver-forms/queue.log`;
-- kdyby ji restart zabil: z `STEPS` v `queue.py` umazat hotové kroky a pustit `cd /tmp/claude-1000/voynich-solver-forms && (setsid nohup python3 queue.py > /dev/null 2>&1 &)`.
-
-Proč běží: lamač (F27, F29, F30) běžel jen nad textem, jak je psán. Mezery rukopisu nejsou spolehlivé hranice slov a zadání říká měřit přes všech pět podob. Námitka RemoteFox ze 6. 10. odpoledne.
-
-## Co udělat, až doběhne
-
-1. Zkopírovat výstupy do `data/` jako `table_solver_<podoba>_bench.txt`, `table_solver_<podoba>_run.txt`, `table_solver_<podoba>_run_23.txt`.
-2. Dopsat pět podob do zápisu lamače (`EXPERIMENTY.md`, „Najde lamač v rukopisu tabulku…“), do F27 v `docs/FAKTA.md`, do odrážky ve `ZMENY.md` a do `docs/log.md`. Z „Právě se dělá“ smazat větu, že výsledek platí jen pro text, jak je psán.
-3. Zatím známé: stolice v podobě `standing` najde zasazenou tabulku z 97 až 99 % i se 60 % nulových slov u všech rukou.
-4. Pozor u podob po řezu (`standing`, `loose`, `careful`): řez sám vyrábí pořadí, protože kusy jednoho slova stojí vedle sebe. Zisk nad obyčejně zamíchaným textem tam ještě neznamená šifru. Když skutečný text nad obyčejnou nulu nevyjde, je to čistý záporný výsledek. Když vyjde, je potřeba nula, která prohazuje celá psaná slova i s jejich kusy: `table_cipher_bench.text` musí držet, které kusy patří k jednomu psanému slovu, a `seam_shuffled` dostat volbu míchat po psaných slovech. To zatím napsané není.
+**Lamač tabulkové šifry nad pěti podobami textu** doběhl 6. 10. v 19:28 a je zpracovaný: výpisy v `data/table_solver_<podoba>_*.txt`, zápis v `EXPERIMENTY.md` („Najde lamač v rukopisu tabulku…“, odstavec „Pět podob textu“), F27, `ZMENY.md`, `docs/log.md`. Výsledek: nic v žádné podobě. Nula po celých psaných slovech nebyla potřeba, protože skutečný text nevyšel ani nad obyčejnou nulu.
 
 ## RemoteFoxova teorie kola
 

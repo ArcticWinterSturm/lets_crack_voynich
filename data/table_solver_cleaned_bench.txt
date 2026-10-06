@@ -1,0 +1,16 @@
+planted table in the lines of the manuscript, the form of the text is cleaned, the unit is the word, the words of a line written, 5 starts of 60 s: share of the key found, gain found and gain of the true key (nats), share of nulls found, and for every start the share of tokens it reads as the best start does
+hands 23 nulls 0.0 : right 0.967  gain   7536  true   7471  nulls found 0.01  starts 1.00 0.99 0.99 0.99 0.98 | amicumi? duitquii ustisalicoru ?ffeci?usc ondescendit iu
+hands 23 nulls 0.15: right 0.971  gain   6536  true   6391  nulls found 0.15  starts 1.00 0.99 0.99 0.99 0.99 | ami?umi nduit?u iiustisamac? rumprecibu scondesc en
+hands 23 nulls 0.3 : right 0.966  gain   5154  true   4927  nulls found 0.29  starts 1.00 0.99 0.99 0.99 0.98 | amicu mindu it?u??ii? stisamico r?umprec ib
+hands 23 nulls 0.45: right 0.965  gain   3831  true   3651  nulls found 0.43  starts 1.00 0.99 0.98 0.91 0.82 | a???m ?icum indu?it? uidius tisami c
+hands 23 nulls 0.6 : right 0.778  gain   1469  true   2476  nulls found 0.59  starts 1.00 0.71 0.69 0.64 0.62 | anc ?icu in?? u?itq uii?u t
+hands 1  nulls 0.0 : right 0.944  gain   2797  true   2665  nulls found 0.01  starts 1.00 0.98 0.98 0.97 0.97 | amix?mindu it?uiust?s amicoru?? reci?usco ndesc? n
+hands 1  nulls 0.15: right 0.945  gain   2384  true   2204  nulls found 0.13  starts 1.00 0.97 0.97 0.96 0.96 | alicumi? duit?uiiu? tisomi coru?m?re ctibus c
+hands 1  nulls 0.3 : right 0.937  gain   2005  true   1806  nulls found 0.27  starts 1.00 0.99 0.98 0.77 0.68 | alicumin ?uit?uiius ti?a??m ic?orum preci b
+hands 1  nulls 0.45: right 0.905  gain   1402  true   1151  nulls found 0.42  starts 1.00 0.94 0.52 0.51 0.47 | amicu minduit?ui iu??? stina msicor u
+hands 1  nulls 0.6 : right 0.478  gain    761  true    845  nulls found 0.64  starts 1.00 0.58 0.58 0.58 0.56 | sub dit?? ?ta? ?s ?oa r
+hands 3  nulls 0.0 : right 0.943  gain   3322  true   3136  nulls found 0.01  starts 1.00 0.99 0.98 0.98 0.98 | ?micuming ui??u?ius tisomic? ru?praci ??sconde??end i?i?s?ai?
+hands 3  nulls 0.15: right 0.914  gain   2644  true   2390  nulls found 0.14  starts 1.00 0.97 0.96 0.96 0.95 | amicu?ind uat?ui? usvisam ico?um? r?eci?usc?n descen?n
+hands 3  nulls 0.3 : right 0.915  gain   2186  true   1924  nulls found 0.27  starts 1.00 0.97 0.96 0.96 0.96 | amicu?in? uit??i? usxi?sa micar?i mpre?ci?u scon?
+hands 3  nulls 0.45: right 0.896  gain   1679  true   1409  nulls found 0.40  starts 1.00 0.91 0.84 0.65 0.46 | ami???mmi ?ndui? quoi?us tissa? miic?o?u ?m?resb
+hands 3  nulls 0.6 : right 0.651  gain    903  true    862  nulls found 0.56  starts 1.00 0.54 0.54 0.52 0.49 | str u si?va ?au? is?itu? ?tao

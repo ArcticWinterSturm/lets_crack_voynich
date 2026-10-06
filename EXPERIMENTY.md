@@ -2498,6 +2498,33 @@ Rukopis: zisk na skutečném textu / na zamíchaném se švem (dvě semínka) / 
 
 Meze. Lamač hledá jednu tabulku na ruku; tabulku, která se mění po arších nebo po oddílech, by nenašel. Hledá písmeno na slovo; dvojice písmen na slovo ani slabiky nehledá. Tři jazyky; čeština, okcitánština a kastilština neběžely. Nad 45 % nulových slov (u ruky 3 nad 30 %) nevidí nic. Zisky na rukou 2 a 3 dohromady kolísají běh od běhu o stovky natů (184 až 1 012), takže rozdíl 62 natů u italštiny neznamená nic. Pořadí řeči předpokládá: tabulku se slovy přeházenými v řádku nenajde (zkouška níž). Na zkoušce běží pět startů, na rukopisu tři; kde lamač na zkoušce tabulku do 45 % nul našel, došlo k ní všech pět startů (u slov bez začátku jednou čtyři z pěti), takže tři starty ji minou sotva, ale stejné to není. Předpověď vyšla. Celá slova prošla [sedmou recenzí](docs/pozorovani/recenze_2026-10-06_d.md) (tři potvrzené nálezy: věta výsledku byla věcně špatně, „ani jednou z devíti“ je slabé a chyběla mez o počtu startů; opraveno); slova bez začátku a vrácená prohození doběhly až po ní.
 
+**Pět podob textu** (doplněno 6. 10. večer; námitka RemoteFox, že lamač běžel jen nad textem, jak je psán, a mezery rukopisu nejsou spolehlivé hranice slov). Totéž hledání nad textem očištěným, opatrně a volně rozděleným a rozděleným na samostatná slova; zkouška i rukopis, tři ruce a ruce 2 a 3 dohromady, tři jazyky. Předpověď: nic.
+
+Zasazená tabulka, podíl nalezeného klíče (zisk) bez nul / 15 / 30 / 45 / 60 % nul:
+
+| podoba | řádky rukou 2 a 3 | ruka 1 | ruka 3 |
+|---|---|---|---|
+| očištěný | 96,7 % (7 536) / 97,1 % / 96,6 % / 96,5 % (3 831) / 77,8 % | 94,4 % (2 797) / 94,5 % / 93,7 % / 90,5 % (1 402) / 47,8 % | 94,3 % (3 322) / 91,4 % / 91,5 % / 89,6 % (1 679) / 65,1 % |
+| opatrný řez | 98,6 % (11 936) / 99,2 % / 99,2 % / 99,2 % / 98,8 % (4 064) | 97,7 % (4 546) / 97,4 % / 98,0 % / 98,1 % / 96,0 % (1 715) | 97,6 % (5 594) / 98,8 % / 98,8 % / 98,0 % / 97,9 % (2 050) |
+| volný řez | 98,9 % (12 969) / 99,3 % / 99,2 % / 99,4 % / 99,2 % (4 690) | 97,9 % (5 124) / 98,5 % / 98,8 % / 98,5 % / 97,4 % (2 020) | 98,1 % (6 360) / 98,7 % / 99,0 % / 98,6 % / 98,0 % (2 349) |
+| na samostatná slova | 98,6 % (11 353) / 99,6 % / 99,5 % / 99,0 % / 99,1 % (3 891) | 97,5 % (4 534) / 98,0 % / 98,1 % / 97,6 % / 97,4 % (1 649) | 98,2 % (5 447) / 98,3 % / 98,4 % / 98,2 % / 98,5 % (2 062) |
+
+Rukopis, zisk nejlepšího klíče na skutečném textu a na třech zamíchaných verzích (rozsah přes ruce 1, 2, 3, ruce 2 a 3 dohromady a tři jazyky), a kolikrát z dvanácti leží skutečný text nad všemi třemi zamíchanými a pod všemi třemi:
+
+| podoba | skutečný text | zamíchaný | nad všemi | pod všemi |
+|---|---|---|---|---|
+| očištěný | −84 až 739 | 75 až 900 | 2 | 4 |
+| opatrný řez | −1 998 až 553 | −2 598 až 572 | 2 | 7 |
+| volný řez | −2 402 až 248 | −3 347 až 584 | 4 | 3 |
+| na samostatná slova | −605 až 533 | −1 338 až 600 | 3 | 2 |
+
+- **Nic v žádné podobě.** Ze 48 případů leží skutečný text nad všemi třemi zamíchanými v 11 a pod všemi v 16; náhodou by to bylo po dvanácti. Kde leží nad, je to o desítky až stovky natů (nejvíc ruka 2 s latinou na samostatných slovech, 394 proti −116 až −330, a ruce 2 a 3 s latinou po volném řezu, −163 proti −1 073 až −3 347); zasazená tabulka dá v týchž řádcích 1 649 až 12 969.
+- **Po řezu jsou zisky často záporné:** nejlepší klíč, který lamač za tři minuty najde, čte hůř než klíč, který nečte nic. Starty se shodnou na 31 až 79 % textu; u zasazené tabulky na 99 až 100 %.
+- **Síla je po řezu větší než v psaném textu:** tabulku najde lamač i se 60 % nulových slov (96,0 až 99,2 % klíče), v psaném a očištěném textu jen do 45 %.
+- **Obava z předávky se nenaplnila.** Řez sám vyrábí pořadí (kusy jednoho slova stojí vedle sebe), takže zisk nad obyčejně zamíchaným textem by po řezu ještě šifru neznamenal a chtěl by nulu, která prohazuje celá psaná slova. Skutečný text ale nad obyčejnou nulu nevyšel, takže je to čistý záporný výsledek a ta nula potřeba není.
+
+Meze jako výš (jedna tabulka na ruku, písmeno na slovo, tři jazyky, pořadí řeči, pět startů na zkoušce a tři na rukopisu). Zkouška v řádcích samotné ruky 2 v těch čtyřech podobách neběžela. Slova bez začátku (F29) a vrácená prohození (F30) běžela dál jen nad textem, jak je psán; bucket korpus lamač nezná. Při krocích nad opatrným řezem a očištěným textem běžely na stroji další dva procesy se sníženou prioritou. Bez recenze.
+
 **Slova bez začátku.** Totéž hledání s jinou jednotkou: jádro s koncovkou, a začátek slova (`qo`, `o`, `d`, `y`, `s`) se bere jako znak navíc, který nic nečte. Je to jedna ze stop RemoteFox a kus, u kterého pokus o nosiči u ruky 1 nerozhodl (F24). Zasazená tabulka je rozdaná přes slova bez začátku a celé slovo se losuje mezi slovy rukopisu s tím zbytkem; nula prohazuje celá slova a začátek se odřízne až potom.
 
 | řádky | bez nul | 15 % nul | 30 % nul | 45 % nul | 60 % nul |
