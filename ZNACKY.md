@@ -604,6 +604,19 @@ Kde znaky značek stojí ve slovech běžného textu (podíl výskytů znaku; te
 | `k` | 9 191 | 13 % (13 až 27) | 1 % | druhý v `o k` |
 | `v` | 1 | | | první ve `v r`; text ho nepoužívá |
 
+Totéž po dvojicích (kde ve slovech běžného textu stojí první a kde druhý znak):
+
+| dvojice | první znak | druhý znak |
+|---|---|---|
+| `s y` | začátek (39 % výskytů) | konec (87 %) |
+| `d o l` | začátek | konec (`l` 56 až 77 %) |
+| `a r` | vnitřek slova | konec (77 %) |
+| `v r` | text ho nepoužívá | konec |
+| `l g` | konec | konec (84 %) |
+| `o d` | začátek | spíš začátek |
+| `f o` | začátek | začátek |
+| `o k` | začátek | vnitřek |
+
 - **Nejsou to jen znaky ze začátků.** Druhý znak dvojice je znak konce slova u pěti dvojic z osmi (`g`, `y`, `r`, `r`, `l`); první znak je častěji znak začátku (`o`, `f`, `s`, `d`), ale ne vždy (`l`, `a`, `v`). Čtení „první znak je začátek slova, druhý jeho konec“ sedí čistě na `s y`, na `d o l` a napůl na `a r` a `v r`; `f o` jsou dva začátky a `l g` dva konce.
 - **Dvě dvojice jsou samy běžná krátká slova:** `ar` stojí v textu 331krát (po řezech 528 až 815krát), `ol` z trojice `d o l` 531krát (946 až 1 760krát). Ostatní jako slova skoro nestojí (`sy` 35, `lo` 20, `do` 14, `od` 7, `ok` 7, `lg` 1, `fo` 0).
 - **Jako záměna „piš druhý místo prvního“ na okraji slova nevycházejí.** Počítal se podíl druhů slov, které mají dvojče lišící se jen tou záměnou na začátku nebo na konci, proti témuž podílu u všech uspořádaných dvojic běžných znaků. Na začátku slova je nejvýš `l` → `o` (19. až 32. z 323 až 513 dvojic ve čtyřech podobách z pěti; 43 % druhů na `l-` má dvojče na `o-`), ostatní dvojice jsou uprostřed pořadí. Na konci je nejvýš `s` → `y` (8. až 15. z 190 až 324 dvojic; 40 až 47 % druhů na `-s` má dvojče na `-y`) a `o` ↔ `d` (14. až 38.). Všechno tři je vysoko, ale `o-` je nejběžnější začátek a `-y` nejběžnější konec vůbec, takže dvojče s nimi má skoro cokoli.
