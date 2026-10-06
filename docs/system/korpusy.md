@@ -137,8 +137,9 @@ Prvních 20 000 slov odstavců B:
 
 ## Co ještě není vrstva
 
-Čtyři úpravy, které jsou samy hypotézou o tom, co písař dělal. Každá potřebuje vlastní kontrolu, než se stane korpusem:
+Pět úprav, které jsou samy hypotézou o tom, co písař dělal. Každá potřebuje vlastní kontrolu, než se stane korpusem:
 
+- **Bucket korpus** (návrh RemoteFox, 6. 10. 2026; [popis a důvody](../../ZNACKY.md#bucket-korpus-navrh)). Šestá podoba, kde je každá jednotka právě jeden bucket začátek, jádro, koncovka: slovo ze dvou bucketů se rozdělí, kus, který bucket není, se přilepí k sousedovi (dopředu, jak to dělá rukopis), a měří se jen hutný text bez řádků přerušených kresbou. Dnešní podoby tohle nedělají: psaný text má slitá slova o dvou bucketech a řezy naopak vyrábějí kusy bez jádra (jednotek bez jádra je 16 % v psaném textu a 23 až 31 % po řezech). Hypotézou je tu dělení slova samo a rozhodnutí, kdy je jednotka bez jádra bucket (`daiin` ano; `ol`, `or`, `ar` podle toho, jestli stojí většinou samy). Zatím nepostaveno.
 - **Konec řádku.** Poslední slovo řádku je psané jednou dvakrát častěji než slovo uvnitř. Může to být zkracování, když dochází místo. Od 5. 10. má korpus pro konec řádku pomocnou vrstvu `ends` (sloupce `end`, `restored`, `careful_restored`, `loose_restored` v `data/corpus/tokens.tsv`): poslední slovo řádku na `-m`, jehož tvar na `-r` nebo `-l` je uvnitř řádků běžný, označí, a jen v 15 případech z 381 rozhodne, který znak by tam byl. Do čtyř korpusů měření nepatří, protože není jisté, že se na konci řádku něco mění ([dokument](../pozorovani/konec_radku_m.md), `docs/FAKTA.md` A30, A31).
 - **Počet čárek.** `aiin` proti `aiiin`, `ee` proti `eee`. Může to být chyba v počítání tahů, ale taky to může nést obsah.
 - **Pravopis ruky.** Ruka 1 píše `ain`, `or`, `cho`, kde ruce 2 a 3 píšou `aiin`, `ol`, `cheo`.
