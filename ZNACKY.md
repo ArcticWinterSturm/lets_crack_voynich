@@ -148,6 +148,26 @@ Sken 3028 × 3769 bodů, čtený po čtvrtinách a střed zvlášť (6. 10. 2026
 
 „Pod sedmnácti značkami jedné čtvrtiny stojí jen 6 až 13 různých věcí“ (I32) tedy neznamená, že se věci opakují. Slovo je širší než značka: v prvním prstenci je 54 kusů na 68 míst řady. Řádek v tabulce oddílu [Proč víc kol nestačí](#proc-vic-kol-nestaci-a-co-rikaji-caste-tvary), který z toho četl „víc poloh dává stejný výstup“, z obrázku neplyne. Obrázek ukazuje jeden index a pod ním čtyři různé obsahy, tedy čtyři tabulky. Z toho, že se index opakuje, neplyne ani, že by text nešel přečíst zpět: stejná značka dá ve čtyřech čtvrtinách čtyři různé věci a čtenář potřebuje vědět jen čtvrtinu.
 
+#### Prstence se střídají: text, znaky, text, znaky
+
+Pozorování RemoteFox (6. 10. 2026): „Zvnějšku: kolo 1 jsou nějaké instrukce, kolo 2 jsou znaky, takže asi to, čím se točí, kolo 3 jsou zase nějaké instrukce nebo vyprávění, kolo 4 (u středu) zase znaky.“ Počty z tabulky prstenců to drží:
+
+| prstenec | jednotlivých znaků | co to je |
+|---|---|---|
+| 1 (vnější) | 20 z 54 | slova, mezi nimi skupiny značek |
+| 2 | 68 z 68 | jen znaky: řada sedmnácti čtyřikrát |
+| 3 | 10 z 31 | slova, mezi nimi značky |
+| 4 (u středu) | 28 z 35 | skoro jen znaky; pět slov za sebou na 154° až 270° |
+
+- **Čtvrtý prstenec je táž zásoba znaků jako řada sedmnácti, v jiném pořadí a s opakováním.** Z 16 různých znaků řady jich používá 14, včetně vzácných, které rukopis jinde skoro nemá (`v`, `x`, `m`, `c`, `@170`, `@171`); chybí `@169` a `@172`, navíc má `s` a `a`. Pořadí: `o v l r m` (`aiin`) `d @170 c f s y l k x l r @171` (`ar`) `o r a t l s d y`, pět slov, `x s l`.
+- **Tak vypadá šifrovací kotouč:** venku abeceda v pořádku, uvnitř táž abeceda přeházená, a jedním se točí proti druhému. Je to čtení, ne měření.
+- **Co se ve čtvrtém prstenci opravdu opakuje** (výřezy ze skenu vedle sebe; čtení hlavní relace, RemoteFox ho na obrázku potvrdil: „ty znaky jsou totožné“). Přepis slévá tvary, které stejné nejsou, a dělí tvary, které stejné jsou: `l` je tentýž znak čtyřikrát (35°, 60°, 127°, 284°), pátý na 314° je vybledlý a vypadá spíš jako křížek; dvě `x` jsou dva různé znaky; tři `s` a dvě ze tří `r` jsou jeden tvar (dvojka s obloučkem), třetí `r` je jen čárka s tečkou.
+
+![Opakované jednotlivé znaky čtvrtého prstence f57v, výřezy ze skenu vedle sebe](images/znacky/f57v_prstenec4_opakovane_znaky.jpg)
+
+- **Opakování nevadí, když se kolem točí málo** (úvaha RemoteFox: „když je tam `l` pětkrát, tak to buď není `l`, nebo se tím netočí úplně“). Dvě nejbližší `l` jsou od sebe 25°, skoro pět míst řady; při otáčení o jedno dvě místa se dvě `l` pod tentýž znak řady nedostanou. Sedí to s tím, že četnosti jako v rukopisu nechávají v pokusu jen kola točená málo (I39, I40), a s tím, že arch hýbe jen drobnostmi (H9).
+- **Co nejde vyloučit:** čtvrtý prstenec není abeceda, ale text psaný po jednotlivých znacích. A obě řady znaků dohromady pokryjí jen 54 % znaků běžného textu (chybí `e`, `a`, `ch`, `n`, `q`); z 55 slov napsaných na kole jich 35 stojí i v textu a dělají 9,9 % jeho slov.
+
 #### Skupiny značek mezi slovy
 
 V prvním a třetím prstenci stojí mezi slovy jednotlivé znaky po jednom, po dvou a po třech. Na obrázku jsou skupiny červeně, první slovo za nimi žlutě a modrá čára spojuje dvojice, které stojí v obou prstencích na jednom paprsku. Tabulka je první prstenec: skupina, úhel, slova za ní až k další skupině.
@@ -1171,6 +1191,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **6. 10. 2026, večer. Prstence se střídají: text, znaky, text, znaky.** Pozorování RemoteFox. Čtvrtý prstenec nese tutéž zásobu znaků jako řada sedmnácti, přeházenou a s opakováním; na výřezech ze skenu je `l` tentýž znak čtyřikrát a přepis slévá i dělí tvary jinak, než jak vypadají. Viz [oddíl](#prstence-se-stridaji-text-znaky-text-znaky).
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
