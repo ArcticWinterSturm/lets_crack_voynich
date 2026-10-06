@@ -18,7 +18,8 @@ not the drawn wheel read literally: the ring of words is the rests of language B
 has the place of its rank in Caesar (an unknown syllable gets a place behind them), and only the order of the
 row of seventeen is taken from the leaf.
 
-The rings are cut in the middle of the empty bands between them. The first script of the page has no access
+The rings are cut in the middle of the empty bands between them; the outermost cut reaches past the outer
+circle, so that the word `dairal` written outside it at the start of the rings turns with the first ring. The first script of the page has no access
 to the document, so it can be tried without a browser (tests at the end of main).
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. --with quickjs python ../scripts/f57v_turntable.py
@@ -45,9 +46,10 @@ SCAN = Path("scans/f57v.jpg")
 RINGS_TABLE = Path("f57v_prstence.tsv")
 FOLDER = Path("../tools/f57v_kolo")
 CENTRE = (1728, 1459)
-CUTS = {"stred": (0, 505), "prstenec4": (505, 639), "prstenec3": (639, 827), "prstenec2": (827, 1020), "prstenec1": (1020, 1235)}
+CUTS = {"stred": (0, 505), "prstenec4": (505, 639), "prstenec3": (639, 827), "prstenec2": (827, 1020), "prstenec1": (1020, 1340)}
 NAMES = {"prstenec1": "1. prstenec (vnější)", "prstenec2": "2. prstenec (řada sedmnácti)", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec", "stred": "střed"}
-OUTER = 1235
+OUTER = 1340
+OUTSIDE = ("dairal", 317, 1262)
 SIDE = 1240
 SCALE = SIDE / (2 * OUTER)
 RING_WORDS = 2400
@@ -358,6 +360,10 @@ def drawn_ring(name: str, items: list[tuple[str, float, float]]) -> str:
         shown = text.replace("@", "").replace(";", "")
         size = 14 if text.startswith("@") else 19 if colour == "#111111" else 21
         shapes.append(f'<text font-family="monospace" font-size="{size}" fill="{colour}"><textPath href="#a{number}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>')
+    if name == "prstenec1":
+        word, angle, radius = OUTSIDE
+        shapes.append(f'<path id="outside" d="{arc(radius, angle - 12, angle + 12)}" fill="none"/>')
+        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111111"><textPath href="#outside" startOffset="50%" text-anchor="middle">{word}</textPath></text>')
     return svg(shapes)
 
 
