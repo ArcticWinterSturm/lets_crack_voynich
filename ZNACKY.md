@@ -23,6 +23,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - **Kolo na f57v a sloupce na f66r jsou jeden arch pergamenu,** dvě vnitřní strany vnějšího archu osmé složky; kolo psala ruka 1, zbytek archu ruka 5 ([poloha listů](#kde-ty-listy-lezi-v-knize)).
 - **Jinde v rukopisu další taková řada není,** v přepisu ani na okrajích skenů (E19).
 - **Pomůcka postavená podle teorie kola pořadí řeči schová a jde přitom číst zpět,** ale nedělá šev ani vazbu konce slova na jádro dalšího; rychlý pokus na latině a italštině (I39, [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus)).
+- **S krokem 2 (začátek slova podle konce předchozího) má pomůcka i šev** a pořadí zůstává schované; rukopisu je blíž, ale pořád daleko (I40, [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni)).
 - **Všechny čtyři prstence f57v začínají na jednom paprsku** vlevo nahoře (299° až 309°), nad ním stojí vně kruhu slovo `dairal`; čtyři slova z růžice míří na hranice čtvrtin řady a hlavy postav sedí uprostřed čtvrtin ([sken](#co-ukazal-sken-f57v-v-plnem-rozliseni)).
 - **Na kole se neopakuje obsah, opakuje se index:** věci v prstencích jsou skoro všechny různé (44 z 54, 29 z 31), čtyřikrát se opakuje jen řada sedmnácti. List ukazuje jeden index a pod ním čtyři různé tabulky ([zápis](#na-kole-se-neopakuje-obsah-opakuje-se-index)).
 - **Značka před slovem se chová jako konec předchozího slova:** slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %; bez recenze; I38). Je to první měření, které značky na kole spojuje s něčím v běžném textu ([zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova)).
@@ -30,6 +31,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 **Co se nepotvrdilo**
 
 - Sloupec na f49v nejde v pořadí kruhu (E22).
+- První lamač vlastní pomůcku z jejího výstupu nerozlouskl: četnosti samy kolo neurčí (I41, [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac)).
 - Značka před řádkem na f49v o obsahu řádku nic měřitelného neříká; test by ale viděl jen vliv na polovinu slov řádku (E18).
 - f57v není tabulka, kde se proti značce čte slovo ze sousedního prstence (I24).
 - Položky „dvě nebo tři značky a slovo“ na f57v nejsou souřadnice slova v tabulce (I31).
@@ -314,6 +316,8 @@ Co ze stránky f57v zbývá: je výjimečná tím, **co** na ní stojí (řada �
 | Kostry slov: znaky řady jako písmena a zbytek slova výplň, a obráceně | Padá. Redukce na kostru vazbu na další slovo snižuje (37 tisícin bitu u celých slov, 24 / 16 / 6 u koster z kola, 11 / 6 u koster ze zbytku); kde kostra písmeno nese, zvedá ji na 125 až 168. | zasazená šifra pro každou kostru, 63 až 199 odchylek; zkouší jen čtení jedno slovo = jedna jednotka; prošlo šestou recenzí | I35 | [zápis](#rika-kolo-ktere-znaky-jsou-pismena-kostry-slov-ze-znaku-kola-a-ze-zbytku) |
 | Tabulka otáčená švem: slovo se čte tabulkou, kterou určí poslední znak slova před ním | U rukou 2 a 3 není. Co říká konec slova a o slově c při známém slově b mezi nimi, je 8,7 tisíciny bitu na trojici (1,4 odchylky); tabulka by dala 66,1 (10,1), se čtvrtinou nul 41,8 (7,5). U ruky 1 nerozhodnuto (16,3 proti 13,4 až 40,4). | zasazená tabulka se stavem v řádcích každé ruky, i s osmi stavy místo pěti; s polovinou nul dá jen 21,8 (3,5); lamač nad slovy se stavem najde jen tabulku bez nul u rukou 2 a 3; stav jen jako třída posledního znaku; prošlo sedmou recenzí | I36 | [zápis](#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu) |
 | Pomůcka podle teorie kola na latině a italštině (rychlý pokus): kolo slov, K1 po stránce, K2 podle posledního znaku slova, sedm variant | Otáčení pořadí řeči schová (návaznost 0,004 až 0,038 proti 0,05 až 0,50 se stojícími koly; rukopis 0,005) a text jde přečíst zpět celý. Šev nedělá (0,00 proti 0,24), vazbu konce slova na jádro dalšího taky ne. Kolo o 68 políčkách je malé (68 slov, čtení zpět 34 až 59 %). | kontrola se stojícími koly; stejně velký kus rukopisu drží 34 až 35 měr z 36, pomůcka 10 až 21; jedna stavba kola z mnoha, bez recenze | I39 | [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus) |
+| Táž pomůcka s krokem 2: kolo nese slova bez začátku, začátek se doplní podle konce předchozího slova (tabulka opsaná z podoby B) | Šev je (pevné pravidlo 0,43, volně 0,14; rukopis 0,24), pořadí řeči zůstává schované (0,000 až 0,018) a čtení zpět drží (98 až 99 %). Vazba konce slova na jádro dalšího se neobjeví; slovník je moc plochý (deset nejčastějších slov 11 až 16 % proti 23 %). | šev je vložený, ne nález; nejblíž slabika, kola málo, krok 2 volně: 16 až 25 měr z 36, kus rukopisu 34 až 36; bez recenze | I40 | [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) |
+| Lamač na vlastní pomůcce: najde kolo jen z výstupu? | Ne. Návaznost po lamači je stejná jako před ním (190 proti 208, otevřený text 1 067) a správně přečte 2 až 13 %. Nepravé kolo má v jeho míře lepší hodnotu než pravé. | zamíchaný text 2 až 10; špatné pravidlo otáčení dopadne stejně; četnosti kolo neurčí, hledat je třeba podle návaznosti; bez recenze | I41 | [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac) |
 
 **Proč přesná kopie kola nevychází: na listu je málo místa.** Pod sedmnácti značkami jedné čtvrtiny stojí v prvním prstenci jen 10 až 13 různých věcí, ve třetím 7 až 9, ve čtvrtém 6 až 11. Sedmnáct poloh tedy nevede k sedmnácti různým výsledkům a čtenář je od sebe nerozezná. Z 240 výkladů přečte aspoň 80 % vstupu jediný, a ten čte jen řadu značek samu.
 
@@ -1033,6 +1037,80 @@ Meze: rychlý pokus, jedna stavba kola z mnoha možných (kolo seřazené podle 
 
 **Soubory:** `scripts/wheel_device_trial.py`, `data/wheel_device_trial_run.txt`, FAKTA I39
 
+#### Pomůcka s krokem 2: začátek slova podle nastavení
+
+Pokyn RemoteFox (6. 10. 2026): přidat do pomůcky krok 2 a pustit to znova. Krok 2 teorie je úprava slova před zápisem. Tady: kolo nese slova bez začátku (nejčastější zbytky slov podoby B a za nimi zbytky, které jsou jen jinde v rukopisu, celkem 5 186), jednotka vybírá zbytek jako dřív a začátek se doplní podle malé tabulky „poslední znak právě napsaného slova × první znak zbytku → začátek“. Tabulka je opsaná z podoby B, ze sousedních slov uvnitř řádku, a má 261 políček. Dvě podoby: pevné pravidlo (vždy nejčastější začátek políčka) a volně (začátek losovaný tak často, jak ho na tom místě má rukopis; písař, který pravidlo dodržuje nedbale). První slovo řádku dostane místo začátku vymyšlený znak řádku. Čtenář začátek sundá a zbytek přečte na kole. Latina a italština, 12 000 slov, osm variant, pět podob textu.
+
+Kus tabulky, čitelný jako návod u stolku:
+
+| po slově na | před zbytkem na | začátek |
+|---|---|---|
+| `-y` | `k-` | `qo` 65 %, `o` 21 %, nic 10 % |
+| `-y` | `t-` | `o` 40 %, `qo` 39 %, nic 15 % |
+| `-y` | `a-` | `d` 68 %, `s` 14 %, nic 14 % |
+| `-n` | `k-` | `o` 60 %, `qo` 28 %, `y` 10 % |
+| `-l` | `k-` | nic 47 %, `qo` 25 %, `o` 25 % |
+| `-y`, `-n`, `-l`, `-r` | `ch-`, `sh-` | nic 95 až 99 % |
+
+Jedna věta, slabika, krok 2 volně:
+
+```
+dovnitř: cae sar bel lum gal li cum i c iu li cae sa ris
+ven:     dtchdy yfchedy ols opaiin olkar qoteedy qokchdy do chckhhy plshey chckhy okeeey or sheckhy
+```
+
+**Výsledek:** **s krokem 2 má pomůcka šev, pořadí řeči zůstává schované a text jde číst zpět z 98 až 99 %. Rukopisu je blíž než bez kroku 2, ale pořád daleko.** Text, jak je psán, latina / italština:
+
+| | návaznost slov | šev | konec slova → jádro dalšího | deset nejčastějších slov | měr v rozsahu B (jak je psán / po opatrném a volném řezu / samostatná slova) |
+|---|---|---|---|---|---|
+| **rukopis B celý** | 0,005 | 0,244 | 0,082 | 23 % | |
+| stejně velký kus B | 0,002 | 0,247 | 0,069 | 23 % | 34 / 35 / 35 z 36 |
+| slabika, bez kroku 2 | 0,038 / 0,017 | 0,00 | −0,05 | 15 / 16 % | 13 / 14 až 17 / 18 až 21 |
+| slabika, krok 2 pevné pravidlo | 0,061 / 0,041 | 0,43 | −0,03 | 12 / 14 % | 15 až 16 / 14 až 17 / 16 až 18 |
+| slabika, krok 2 volně | 0,014 / 0,008 | 0,14 | −0,03 | 11 / 12 % | 16 až 18 / 21 až 25 / 17 |
+| slabika, kola se točí málo, krok 2 volně | 0,018 / 0,010 | 0,15 | −0,03 | 14 / 16 % | 16 až 18 / 20 až 25 / 20 až 21 |
+| slabika, kola stojí, krok 2 volně (kontrola) | 0,291 / 0,173 | 0,15 | 0,075 / 0,033 | 15 / 17 % | 17 až 18 / 21 až 25 / 19 až 23 |
+| slovo, krok 2 pevné pravidlo | 0,011 / 0,006 | 0,41 | −0,05 | 8 / 9 % | 7 až 11 / 8 až 12 / 10 až 11 |
+| slovo, krok 2 volně | 0,001 / 0,000 | 0,14 | −0,05 | 7 / 8 % | 13 až 14 / 12 až 15 / 10 |
+
+- **Šev je, protože jsme ho vložily.** Tabulka začátků je opsaná z rukopisu, takže to, že šev vyjde, nic nedokazuje. Zajímavé je, co se stalo okolo.
+- **Pořadí řeči zůstalo schované** (0,000 až 0,018 při volném kroku 2) **a čtení zpět drží** (98 až 99 %). Krok 2 pomůcku nerozbil.
+- **Pevné pravidlo dá šev hlubší než rukopis (0,43 proti 0,24), volné mělčí (0,14).** Rukopis je mezi nimi: pravidlo se dodržovalo častěji, než jak často se začátky v rukopisu střídají, ale ne vždy. Nebo tabulka závisí na víc než na prvním znaku zbytku.
+- **Vazba konce slova na jádro dalšího se neobjevila ani s krokem 2.** Objeví se jen se stojícími koly (0,075 v latině, rukopis 0,082), tedy tam, kde prosvítá pořadí otevřeného textu. To je místo k zamyšlení: jedinou věc, kterou pomůcka nemá a rukopis ano, dělá v pokusu pořadí řeči.
+- **Slovník je moc plochý.** S krokem 2 má pomůcka 9,2 bitu na slovo (rukopis 8,9) a deset nejčastějších slov dělá 11 až 16 % textu (rukopis 23 %): každý zbytek se píše s několika začátky. Jednotka slovo je na tom hůř (10,4 až 10,8 bitu).
+- **Nejblíž je slabika s koly točenými málo a krokem 2 volně:** 16 až 18 měr z 36 v textu, jak je psán, 20 až 25 po řezech slitých slov. Kus rukopisu má 34 až 36.
+
+Meze: jedna stavba z mnoha; tabulka začátků vidí jen první znak zbytku; ve variantě bez kroku 2 je čtení zpět 95 až 96 %, protože se tu počítá skutečným čtením a první slovo řádku má začátek přepsaný. Bez recenze.
+
+**Soubory:** `scripts/wheel_device_step2.py`, `data/wheel_device_step2_run.txt`, FAKTA I40
+
+#### Jde pomůcka rozlousknout z vlastního výstupu? (první lamač)
+
+Plán RemoteFox (6. 10. 2026): „Zkoušíme to na reálném textu, abysme viděly, jestli z toho vypadne něco jako Voynich a kdy; pak vezmeme tohle nastavení a co to být nemůže a co musí, a otočíme to, vrazíme do toho Voynich a mělo by z toho vypadnout něco jako text […] aspoň by to mělo mít vztahy mezi slovy.“ Než se pomůcka otočí proti rukopisu, musí lamač rozlousknout pomůcku, u které odpověď známe. Latina a italština zašifrované pomůckou s krokem 2; lamač dostane jen napsané řádky.
+
+Co lamač ví: co je vidět na stránce (první znak řádku, poslední znak každého slova), jak se sundá začátek slova a jak nastavení otáčí kolem (místo znaku v řadě z f57v; čtvrtinu stránky zná, nebo ne). Co neví: kde která slova na kole stojí, tedy klíč. Jak pracuje: zbytek slova stojící na místě p, napsaný při pootočení s, je jednotka p − s. Lamač klade zbytky na kolo jeden po druhém tam, kde se jednotky textu „srazí“ do co nejméně častých (věrohodnost modelu), a obchází je, dokud se něco hýbe. Pořadí slov při hledání nepoužívá; měří se až potom, na jednotkách přečtených nalezeným kolem (informace sousedních jednotek nad náhodné spárování, tisíciny bitu). Kontroly: tentýž text se zbytky rozdanými znovu, a lamač se špatným pravidlem otáčení (řada čtená pozpátku).
+
+**Výsledek:** **nerozlouskl. Návaznost po „odšifrování“ je stejná jako před ním a správně přečte 2 až 13 % textu.**
+
+| pomůcka | návaznost: otevřený text | výstup, slova bez začátku | po lamači | správně přečteno | lamač na zamíchaném |
+|---|---|---|---|---|---|
+| latina, slabika, kola naplno | 1 067 | 208 | 190 | 6 % | 10 |
+| táž, čtvrtina stránky neznámá | 1 067 | 208 | 202 | 2 % | 4 |
+| táž, špatné pravidlo otáčení | 1 067 | 208 | 204 | 3 % | 2 |
+| latina, slabika, kola málo | 1 067 | 277 | 280 | 13 % | 8 |
+| latina, slovo, kola naplno | 207 | 31 | 23 | 7 % | 2 |
+| italština, slabika, kola naplno | 850 | 175 | 135 | 6 % | −2 |
+
+- **Chyba není v hledání, ale v tom, co lamač maximalizuje.** Pravé kolo dává v jeho míře 8,005 bitu, nepravé kolo, které našel, 7,91: nepravé je „lepší“ než pravda. Na jeden zbytek připadá v mediánu 9 různých pootočení a každé je vidět jednou; se 461 volnými místy se vždycky najde uspořádání, které vypadá líp než skutečnost.
+- **Se špatným pravidlem dopadne stejně jako se správným.** Lamač tedy nepozná ani to, jestli je pravidlo otáčení dobře.
+- **Kontrola na zamíchaném textu je čistá** (2 až 10 tisícin bitu): návaznost, která po lamači zbyla, není vymyšlená, je to ta, kterou má výstup už před ním.
+- **Co z toho plyne:** četnosti samy kolo neurčí, ani u vlastní pomůcky a ani když lamač zná všechno kromě klíče. Hledat se musí podle toho, co se doopravdy hledá, tedy podle návaznosti slov (signál je velký, 1 067 proti 208), a na polovině řádků, aby šlo na druhé polovině ověřit, že si ji lamač nevymyslel.
+- **Vedlejší pozorování:** už samo sundání začátku vrátí pomůcce část návaznosti (87 → 208 u slov a zbytků). V rukopisu to tak není: slova bez začátku na sebe nenavazují o nic víc (F29, F24). Začátek v rukopisu tedy pořadí neschovává.
+
+Meze: jeden lamač, jedna míra, 12 000 slov; umisťují se jen zbytky psané aspoň čtyřikrát (92 až 96 % textu, u slov 71 %). Bez recenze.
+
+**Soubory:** `scripts/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`, FAKTA I41
+
 #### Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)
 Sázka RemoteFox (6. 10.): kolo na f57v je návod, možná ne převodník jedna ku jedné, ale „tohle si nikdo nepoznamená jen tak“. Nejprostší věc, kterou list říká, je, které znaky stojí samy: řada sedmnácti má `o l d r k m p/f t y` a k nim znaky, které text nepoužívá, a vynechává znaky, které tvoří řetízky (`e`, `a`, `i`, `n`, `ch`, `sh`, `q`, `s`). Čteno jako návod: „tohle jsou písmena, ostatní je výplň“, nebo obráceně. Kdyby jedna z koster nesla otevřený text, byla by slova se stejnou kostrou homofony a po redukci na kostru by se muselo ukázat pořadí řeči: vazba kostry na další kostru by byla několikrát silnější než vazba celých slov, protože by ji přestala zakrývat výplň. Měřeno mírou z [vazby častých tvarů](EXPERIMENTY.md#maji-caste-tvary-slov-vlastni-sousedy-nad-sev-a-je-to-vec-slova-nebo-jeho-tvaru) pro pět koster: znaky kola v pořadí, jak ve slově stojí; totéž bez `o` a `y`; jen vysoký znak; znaky mimo kolo; znaky mimo kolo jako počty (kolik `e`, kolik čárek `i`, `a` ano nebo ne, lavice ano nebo ne). Ruce 2 a 3 a ruka 1, text, jak je psán, a po opatrném řezu; nula prohazuje celá slova se zachovaným švem a teprve pak se redukuje. Kontrola pro každou kostru: latinský text písmeno na slovo, tabulka rozdaná přes kostry rukopisu, celé slovo losované mezi slovy s tou kostrou; to je šifra, kterou by takový návod popisoval. Předpověď před měřením: nosná kostra vazbu zvedne, nenosná sníží.
 
@@ -1093,6 +1171,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
 - **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova.** Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [zápis](#znacka-pred-slovem-se-chova-jako-konec-predchoziho-slova).

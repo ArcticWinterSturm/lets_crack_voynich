@@ -3769,3 +3769,16 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - skutečný text nad všemi třemi zamíchanými: očištěný 2 z 12, opatrný 2, volný 4, samostatná slova 3; dohromady 11 ze 48 (náhodou 12); pod všemi 16.
 - starty se shodnou na 31 až 79 % skutečného textu; v klíči 46 až 86 % nul.
 - → v žádné podobě nic; řez výsledek neobrátil a nula po celých psaných slovech potřeba není.
+
+### Pomůcka s krokem 2 (`scripts/wheel_device_step2.py`, `data/wheel_device_step2_run.txt`; FAKTA I40; hlavní relace)
+
+- latina, jak je psán (návaznost / šev / konec → jádro / bitů na slovo / deset nejčastějších): bez kroku 2 0,038 / 0,001 / −0,050 / 8,22 / 0,146; pravidlo 0,061 / 0,426 / −0,033 / 8,85 / 0,120; volně 0,014 / 0,137 / −0,034 / 9,20 / 0,112; málo volně 0,018 / 0,145 / −0,033 / 8,90 / 0,141; stojí volně 0,291 / 0,155 / 0,075 / 8,89 / 0,147; slovo pravidlo 0,011 / 0,407 / −0,052 / 10,55 / 0,080; slovo volně 0,001 / 0,143 / −0,054 / 10,82 / 0,072.
+- měr v rozsahu B (psaný / očištěný / opatrný / volný / samostatná slova), latina: bez kroku 2 13/11/14/14/18; pravidlo 15/13/14/15/18; volně 16/16/21/21/17; málo volně 18/16/24/25/21; stojí 17/19/21/25/19; kus B 34/36/35/35/35. Italština: 13/15/17/15/21; 16/16/17/15/16; 18/17/24/25/17; 16/18/20/23/20; 18/20/21/22/23.
+- čtení zpět 98 až 99 %, bez kroku 2 95 až 96 %.
+- → krok 2 dá šev a nic nerozbije; vazbu konce na jádro a nerovné četnosti nedá.
+
+### První lamač na vlastní pomůcce (`scripts/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`; FAKTA I41; hlavní relace)
+
+- návaznost v tisícinách bitu (otevřený / napsaná slova / zbytky / po lamači / lamač na zamíchaném) a správně přečteno: latina slabika naplno 1 067,2 / 87,0 / 208,5 / 190,4 / 9,6; 6 %. Čtvrtina neznámá 202,0 / 4,0; 2 %. Řada pozpátku 204,0 / 2,3; 3 %. Kola málo 1 067,2 / 109,1 / 276,6 / 280,2 / 7,9; 13 %. Slovo 207,1 / 12,8 / 31,4 / 23,2 / 1,9; 7 %. Italština 849,6 / 70,9 / 175,0 / 134,8 / −1,8; 6 %.
+- entropie přečtených jednotek: lamač 7,91, pravé kolo 8,005 (počítáno zvlášť), zamíchaný text 8,25.
+- → lamač maximalizuje věc, ve které pravda nevyhrává; hledat podle návaznosti.
