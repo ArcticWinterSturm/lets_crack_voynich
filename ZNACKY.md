@@ -510,7 +510,7 @@ Tvrzení má čtyři části a měření k nim říkají různé věci.
 |---|---|---|
 | popisky mají na začátku písmeno | popisek s jádrem na `k` má `ok` v 92 %, `qok` ve 2 %, holé `k` v 6 % (D9); 53 % popisků zodiaku začíná `ok-` nebo `ot-` (I3); v lázních začíná popisek na `o-` v 63 %, slovo uvnitř řádku ve 22 %, a holým `ch` nebo `sh` v 1 % proti 21,5 % (P10) | sedí: popisek začátek skoro vždy má |
 | je to totéž co písmena na začátku řádku | společné: slovo, před kterým nic nestojí, dostane začátek a holým `ch`, `sh` skoro nezačíná (první slovo řádku 10 % proti 27 % uvnitř, popisek v lázních 1 % proti 21,5 %; A25, P10). Rozdílné: řádek dostává `y`, `d`, `s`, popisek `o`; z řádků tabulky švu je popisku nejblíž „po `-s`, `-r`, `-n`“ a nejdál „začátek řádku“ ([Kterému místu v textu se popisek podobá](docs/hypotezy_agenti/mechanismus.md#kteremu-mistu-v-textu-se-popisek-podoba-zmereno)). Pravidlo korpusu pro znak navíc (znak, po kterém zbyde běžné slovo) u popisků nezasáhne častěji než uvnitř řádku: 7,9 % proti 7,3 %, první slovo řádku 33,1 % ([zápis](EXPERIMENTY.md#jsou-popisky-bezna-slova-s-jednim-nebo-dvema-znaky-navic-vpredu), I34) | napůl. Oba začátky patří slovu bez předchůdce, ale znak je jiný. Pravidlo I34 vidí jen znak před slovem, které je v textu běžné, a 47 % popisků se v textu nevyskytuje vůbec (I2): u nich nemá co najít |
-| první znak je nastavení šifrování | první písmeno popisku o druhu věci neříká nic: +0,005 bitu, p 0,13 ([Nastavuje první písmeno popisku něco?](docs/hypotezy_agenti/mechanismus.md#nastavuje-prvni-pismeno-popisku-neco-zmereno)) | netestuje to: je to test četností. Nastavení, které mění význam zbytku slova, nevidí. Jestli je první znak klíčem ke zbytku, zkoušeno není (I34) |
+| první znak je nastavení šifrování | první písmeno popisku o druhu věci neříká nic: +0,005 bitu, p 0,13 ([Nastavuje první písmeno popisku něco?](docs/hypotezy_agenti/mechanismus.md#nastavuje-prvni-pismeno-popisku-neco-zmereno)) | netestuje to: je to test četností. Nastavení, které mění význam zbytku slova, nevidí. Jestli je první znak klíčem ke zbytku, zkoušeno není (I34). Zkoušeno 7. 10. (I48): první znak konec slova neurčuje (zasazené pravidlo +6,0 odchylky, rukopis +0,1) a podobnost zbytků je stavba slov |
 | stejný popisek u různých věcí, protože šifra má na různých stránkách různé nastavení | stejné slovo stojí u úplně jiných věcí u 75 slov ze 121, u slov s třemi a více výskyty u 39 ze 45; `otedy` u postavy v zodiaku, u postavy v lázni i u trubky s vodou ([prohlédnuto očima](docs/pozorovani/popisky_opakovane.md), I28). Popisek se opakuje hlavně uvnitř své stránky: 35krát proti 17,6 při rozdání; a nosí oblibu koncovek své stránky (I29). Táž rostlina v herbáři a ve farmacii (40 párů): popisek se slovům druhé stránky nepodobá, pořadí 0,50 (I29) | sedí, a je to nejsilnější opora. Stejně by to ale vypadalo, kdyby popisek nenesl nic. Převodní pravidlo mezi stránkami nad koncovkou, začátkem nebo vysokým znakem se nenašlo; klíč nad celým slovem test nevidí ([zápis](EXPERIMENTY.md#jsou-popisky-jmena-veci-zapsana-klicem-podle-stranky), I29) |
 
 Jedno místo, které teorie musí unést: totéž slovo stojí i **na jedné stránce** u dvou různých věcí (`oky` u dvou kořenů na f99r, `okeody` na f102v1, `daldy` a `dal` u dvou žen na f75v; I28). Tam je nastavení stránky stejné. Sedí to jen s tím, co RemoteFox říká výslovně, že šifra vrací pro různá slova stejné výsledky, tedy i při jednom nastavení. Pak ale neplatí podmínka čtení zpět z formalizace výš („na jednom nastavení neznamená jedno slovo dvě různé jednotky“) a čtenář by potřeboval kontext nebo kresbu.
@@ -1208,6 +1208,36 @@ Meze: jen začátky podle dělení slova v projektu a jen zbytky, které se pí�
 
 **Soubory:** `scripts/doubled_start.py`, `data/doubled_start_run.txt`, FAKTA I47
 
+#### Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku
+
+Dva dluhy z `TODO.md` (bod 2, z 5. 10.), oba k teorii. (1) Mají znak navíc i řádky o jednom a dvou slovech? Podíl řádků se znakem navíc podle počtu slov v řádku. (2) Sázka RemoteFox: první znak popisku je klíč ke zbytku slova. Pak by si zbytky popisků pod stejným prvním znakem na jedné stránce měly být podobnější než pod různým. Míra: pro každou dvojici popisků stránky podobnost toho, co zbyde po prvním znaku (1 minus editační vzdálenost dělená delší délkou), a zvlášť shoda posledních dvou znaků; rozdíl mezi dvojicemi se stejným a s různým prvním znakem, proti prvním znakům rozdaným znovu mezi popisky stránky. Zasazená kontrola: u poloviny popisků je poslední znak daný prvním. A druhá kontrola, bez které by výsledek klamal: totéž na obyčejných slovech zevnitř řádků, dosazených na místa popisků (čtyřicetkrát), protože první znak slova se zbytkem souvisí už stavbou slov. 966 popisků na 42 stránkách.
+
+**Výsledek:** **(1) řádek o jednom slově znak navíc skoro nemá, od dvou slov výš ho má stejně často jako dlouhé řádky. (2) První znak popisku klíčem ke konci slova není, a podobnost zbytků je stavba slov, ne klíč.**
+
+| řádek uvnitř odstavce | řádků | se znakem navíc |
+|---|---|---|
+| 1 slovo | 29 | 3,4 % (jeden řádek) |
+| 2 slova | 59 | 27,1 % |
+| 3 slova | 140 | 23,6 % |
+| 4 až 6 slov | 831 | 22,7 % |
+| 7 a víc slov | 2 330 | 24,1 % |
+
+| popisky, dvojice na téže stránce | rozdíl stejný minus různý první znak | odchylek nad rozdáním |
+|---|---|---|
+| podobnost zbytků, rukopis | +0,077 | +7,8 |
+| podobnost zbytků, obyčejná slova na místě popisků | +0,136 (+0,116 až +0,159) | +24 (+18 až +29) |
+| shoda posledních dvou znaků, rukopis | +0,010 | +0,1 |
+| shoda posledních dvou znaků, zasazené pravidlo | +0,043 | +6,0 |
+| shoda posledních dvou znaků, obyčejná slova | +0,014 | +1,9 (−0,3 až +4,6) |
+
+- **Znak navíc potřebuje, aby za prvním slovem něco následovalo.** Osamělé slovo na řádku ho nemá (1 z 29; při obvyklé čtvrtině by jich bylo sedm), stejně jako ho nemají popisky (I34). Řádek o dvou slovech už ano. Patří tedy začátku kusu textu, ne začátku psaní.
+- **Zbytky popisků pod stejným prvním znakem si podobnější jsou (+7,8 odchylky), ale obyčejná slova ještě víc.** Je to tím, že první znak slova jde se zbytkem už stavbou slov (`o` stojí před `k` a `t`). Bez druhé kontroly by to vypadalo jako nález pro sázku; s ní je to nic.
+- **Pravidlo „první znak popisku určuje jeho konec“ není:** zasazené by test viděl se šesti odchylkami, rukopis má 0,1.
+
+Meze: klíč, který mění celý zbytek slova k nepoznání, tenhle test nevidí; měří jen podobnost tvarů. Bez recenze.
+
+**Soubory:** `scripts/label_first_glyph_key.py`, `data/label_first_glyph_key_run.txt`, FAKTA I48
+
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
@@ -1500,6 +1530,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
+- **7. 10. 2026, v noci. Krátké řádky a zbytky popisků.** Řádek o jednom slově znak navíc nemá (1 z 29), od dvou slov ano. První znak popisku klíčem ke konci slova není; podobnost zbytků pod stejným prvním znakem dávají obyčejná slova ještě silněji (I48). Viz [zápis](#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku).
 - **7. 10. 2026, v noci. Zdvojený začátek.** „Kde začátek chybí, zdvojil by“ platí pro `o` a `s` (`o` po `-o` desetkrát řidčeji), pro `y` jen u ruky 1, pro `d` nestále; šev má i jiná stejně silná vyhýbání (I47). Viz [zápis](#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou).
 - **7. 10. 2026, v noci. Začátek řádku proti řádku nad sebou.** Vyhýbání platí i na korpusu a u všech rukou (230 stejných místo 434), ale patří prvnímu znaku řádku jako takovému, ne znaku navíc (I46). Viz [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast).
 - **7. 10. 2026, po půlnoci. Osamělé znaky v textu proti skenům.** Mezery změřené z inkoustu na 68 stránkách: nejistá mezera je stejně úzká jako mezera uvnitř slova a osamělý znak stojí zvlášť z obou stran jen v 9 % případů. Značky jako na kole to nejsou (I45). Viz [zápis](#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole).

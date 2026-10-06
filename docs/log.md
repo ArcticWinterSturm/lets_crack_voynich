@@ -3841,3 +3841,9 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - po podobách (psaný / očištěný / opatrný / volný / samostatná slova / bucket), `o` po `-o`, ruce 2 a 3: 0,10 / 0,10 / 0,09 / 0,14 / 0,11 / 0,11; `y` po `-y`: 0,70 / 0,70 / 1,43 / 1,62 / 1,02 / 0,67.
 - kontroly: rozdané začátky 1,21 / 0,85 / 1,42 / 1,02; zasazené pravidlo 0,26 / 0,46 / 0,38 / 0,80.
 - → platí pro `o` a `s`; celý šev to nevysvětlí.
+
+### Krátké řádky a zbytky popisků (`scripts/label_first_glyph_key.py`, `data/label_first_glyph_key_run.txt`; FAKTA I48; hlavní relace)
+
+- znak navíc podle počtu slov řádku uvnitř odstavce: 1 slovo 3,4 % (29 řádků); 2 slova 27,1 % (59); 3 slova 23,6 % (140); 4 až 6 22,7 % (831); 7 a víc 24,1 % (2 330).
+- popisky, podobnost zbytků: rukopis +0,0774 (z +7,8); obyčejná slova +0,1361 (z +24,3); zasazené +0,1097 (z +12,7). Shoda posledních dvou znaků: rukopis +0,0097 (z +0,1); zasazené +0,0425 (z +6,0); obyčejná slova +0,0138 (z +1,9).
+- → znak navíc patří začátku kusu textu; první znak popisku klíč ke konci není.

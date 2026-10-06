@@ -1,0 +1,23 @@
+lines with an extra glyph before the first word, by the number of words in the line
+  lines inside a paragraph
+             1 words:    29 lines, with an extra glyph   3.4%
+             2 words:    59 lines, with an extra glyph  27.1%
+             3 words:   140 lines, with an extra glyph  23.6%
+        4 to 6 words:   831 lines, with an extra glyph  22.7%
+    7 and more words:  2330 lines, with an extra glyph  24.1%
+  lines that open a paragraph
+             2 words:     7 lines, with an extra glyph  14.3%
+             3 words:    19 lines, with an extra glyph  42.1%
+        4 to 6 words:    87 lines, with an extra glyph  37.9%
+    7 and more words:   627 lines, with an extra glyph  45.0%
+
+labels: 966 on 42 pages
+  manuscript
+    likeness of the rests      difference +0.0774, z +7.8 against the first glyphs dealt anew among the labels of the page
+    the same last two glyphs   difference +0.0097, z +0.1 against the first glyphs dealt anew among the labels of the page
+  planted: the last glyph set by the first in half of the labels
+    likeness of the rests      difference +0.1097, z +12.7 against the first glyphs dealt anew among the labels of the page
+    the same last two glyphs   difference +0.0425, z +6.0 against the first glyphs dealt anew among the labels of the page
+  control: ordinary words from inside lines in the place of the labels, 40 draws from 23159 words
+    likeness of the rests      difference +0.1361 (from +0.1159 to +0.1593); z +24.3 (from +18.2 to +28.7)
+    the same last two glyphs   difference +0.0138 (from -0.0019 to +0.0375); z +1.9 (from -0.3 to +4.6)

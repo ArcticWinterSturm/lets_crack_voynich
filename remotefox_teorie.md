@@ -61,6 +61,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | pravidlo pro koncovku | sedí jen ta dvě slova; jinde na kole ani v textu ne | I31 |
 | značka před slovem jako nastavení | stejně dobře vychází „první znak slova psaný zvlášť“ | I38 |
 | znaky kola jako nastavení | „plná písmena proti tahům“ vysvětlí tutéž sadu o znak líp | I44 |
+| první znak popisku jako klíč ke zbytku | konec slova neurčuje (0,1 odchylky, pravidlo by dalo 6); podobnost zbytků je stavba slov | I48 |
 | popisky jako důkaz | stejně by to vypadalo, kdyby popisek nenesl nic; totéž slovo stojí u dvou věcí i na jedné stránce | I28, I29 |
 | značky nastavení jsou vidět i v textu | osamělé znaky v textu na skenech zvlášť nestojí: z obou stran jen 9 %, obyčejná slova 25 % | I45 |
 | otočit to a přečíst | první lamač nerozlouskl ani vlastní pomůcku | I41 |
