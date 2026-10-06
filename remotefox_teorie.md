@@ -42,6 +42,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | stejný popisek u různých věcí | 75 slov ze 121 | I28 |
 | konec slova řídí začátek dalšího, jen uvnitř řádku | `qo-` po slově na `-y` v 52 %, jinak v 17 % | D6 |
 | řádek nezačíná stejným znakem jako řádek nad ním | stejný první znak pod sebou 230krát místo 434, u všech tří rukou | I46 |
+| začátek chybí tam, kde by zdvojil znak před sebou | `o` po slově na `-o` desetkrát řidčeji, `s` po `-s` stejně; u všech rukou | I47 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
 | koncovku vyrábí pravidlo z kořene | koncovka je z velké části daná jádrem slova: 0,83 až 0,87 bitu z 2,2; předchozí slovo ji neřídí | G10, G2 |
 | čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
@@ -53,6 +54,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | poslední znak slova sám tabulkou neotáčí | u rukou 2 a 3 nic (8,7 proti 66, které by dala tabulka) | I36 |
 | znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
 | vymyšlený znak není „znak navíc“ | vyhýbání patří prvnímu znaku řádku jako takovému, i u řádků bez znaku navíc; znak navíc sám se vyhýbá jen slabě a nejde v pořadí řady | I46, A23 |
+| zdvojení nevysvětlí celý šev | pro `y` platí jen u ruky 1, pro `d` nestále; stejně silná vyhýbání jsou i bez zdvojení (`d` po `-r`) | I47 |
 | šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
 | pomůcka nepíše text jako rukopis | 10 až 25 měr z 36, kus rukopisu má 34 až 36 | I39, I40 |
 | doslovné kolo text nepřečte | pokryje desetinu slov a polovinu až dvě třetiny znaků | I32 |

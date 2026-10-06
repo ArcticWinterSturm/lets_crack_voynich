@@ -3834,3 +3834,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - o dva řádky níž, celý první znak: 393 / 344,5 / +3,1.
 - kontroly: rozdání +0,7; zasazené vyhýbání 31 / 456,4 / −23,0.
 - → vyhýbání patří prvnímu znaku řádku jako takovému.
+
+### Zdvojený začátek slova (`scripts/doubled_start.py`, `data/doubled_start_run.txt`; FAKTA I47; hlavní relace)
+
+- ruce 2 a 3, jak je psán, poměr šancí (rozptyl): `o` po `-o` 0,10 (0,05 až 0,14); `y` po `-y` 0,70 (0,55 až 0,89); `d` po `-d` 0,34 (0,06 až 0,67); `s` po `-s` 0,03 (0,00 až 0,07). Ruka 1: 0,09 / 0,27 / 0,73 / 0,00.
+- po podobách (psaný / očištěný / opatrný / volný / samostatná slova / bucket), `o` po `-o`, ruce 2 a 3: 0,10 / 0,10 / 0,09 / 0,14 / 0,11 / 0,11; `y` po `-y`: 0,70 / 0,70 / 1,43 / 1,62 / 1,02 / 0,67.
+- kontroly: rozdané začátky 1,21 / 0,85 / 1,42 / 1,02; zasazené pravidlo 0,26 / 0,46 / 0,38 / 0,80.
+- → platí pro `o` a `s`; celý šev to nevysvětlí.

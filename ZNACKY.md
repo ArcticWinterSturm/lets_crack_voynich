@@ -24,6 +24,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - **Všechna tři místa berou ze společné zásoby tvarů,** včetně vzácných znaků, které se v běžném textu skoro nevyskytují. Kruh i sloupec na f49v rozlišují stejné dva tvary znaku, který přepis píše `r` (E22).
 - **Kolo na f57v a sloupce na f66r jsou jeden arch pergamenu,** dvě vnitřní strany vnějšího archu osmé složky; kolo psala ruka 1, zbytek archu ruka 5 ([poloha listů](#kde-ty-listy-lezi-v-knize)).
 - **Jinde v rukopisu další taková řada není,** v přepisu ani na okrajích skenů (E19).
+- **Začátek `o` a `s` se vynechává tam, kde by zdvojil znak před sebou:** `o` po slově na `-o` stojí desetkrát řidčeji, než by mělo, u všech rukou a ve všech podobách textu (I47, [zápis](#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou)).
 - **Řádek nezačíná stejným znakem jako řádek nad ním:** stejný první znak pod sebou stojí 230krát místo 434, u všech tří rukou, i na korpusu a i u řádků bez znaku navíc (I46, [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast)).
 - **Pomůcka postavená podle teorie kola pořadí řeči schová a jde přitom číst zpět,** ale nedělá šev ani vazbu konce slova na jádro dalšího; rychlý pokus na latině a italštině (I39, [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus)).
 - **S krokem 2 (začátek slova podle konce předchozího) má pomůcka i šev** a pořadí zůstává schované; rukopisu je blíž, ale pořád daleko (I40, [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni)).
@@ -499,7 +500,7 @@ Tvrzení: znak je všude, a kde chybí, zdvojil by začátek. V téhle podobě t
 | `r` | 14 | 51,9 | 0,27 |
 | `l` | 172 | 174,5 | 0,99 |
 
-Směr sedí s tím, co RemoteFox říká: znaky, které dělají začátek slova, stojí po slově končícím týmž znakem míň často, `l` ne. Důkaz to není. „Čekáno“ je prostá nezávislost, a šev sám dělá, že po `-y` chodí `qo-` a po `-o` něco jiného, takže část poměru je šev; je to o hranici slov uvnitř řádku, ne o znaku na začátku řádku; a je to jen text, jak je psán. Pořádné měření je bod 7 v „Co by rozhodlo“.
+Směr sedí s tím, co RemoteFox říká: znaky, které dělají začátek slova, stojí po slově končícím týmž znakem míň často, `l` ne. Důkaz to není. „Čekáno“ je prostá nezávislost, a šev sám dělá, že po `-y` chodí `qo-` a po `-o` něco jiného, takže část poměru je šev; je to o hranici slov uvnitř řádku, ne o znaku na začátku řádku; a je to jen text, jak je psán. Pořádné měření (7. 10. 2026, I47): platí pro `o` a `s`, pro `y` jen u ruky 1, pro `d` nestále ([zápis](#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou)).
 
 #### Popisky jako hlavní opora
 
@@ -1183,6 +1184,30 @@ Meze: nula rozdává hodnoty uvnitř stránky, takže drží oblibu stránky, al
 
 **Soubory:** `scripts/line_start_under.py`, `data/line_start_under_run.txt`, FAKTA I46
 
+#### Chybí začátek slova tam, kde by zdvojil znak před sebou?
+
+Tvrzení RemoteFox (6. 10. 2026): „Na začátcích slov jsou random znaky, někdy, ale když tam nejsou, tak protože by zdvojovaly začátek.“ Bod 7 z [Co by rozhodlo](#co-by-rozhodlo). Hrubý počet z noci na 6. 10. šel správným směrem, ale nešel odlišit od švu, který konec slova se začátkem dalšího váže tak jako tak. Míra: sousední slova uvnitř řádku; každé slovo je začátek (`qo`, `o`, `q`, `d`, `y`, `s`, nebo nic) a zbytek. Pro začátek p a poslední znak x slova před ním: šance, že zbytek stojí se začátkem p, a ne holý, po x, proti téže šanci po jakémkoli jiném konci, sdruženě přes zbytky, které se píšou obojím způsobem. Pod 1 znamená, že se po x začátek p vynechává. Tvrzení se týká dvojic, kde by začátek opakoval znak před sebou (`o` po `-o`, `y` po `-y`, `d` po `-d`, `s` po `-s`): mají být nejnižší svého začátku a hluboko pod 1. Ostatní dvojice ukazují, co dělá šev bez zdvojení. Rozptyl z dvou set převzorkování řádků. Zasazená kontrola: začátky rozdané znovu mezi slova se stejným zbytkem (vše má vyjít kolem 1), a totéž s pravidlem „zdvojující začátek se v polovině případů vynechá“. Šest podob textu, ruce 2 a 3 dohromady a ruka 1.
+
+**Výsledek:** **platí pro `o` a `s`, u všech rukou a ve všech podobách textu; pro `y` jen u ruky 1; pro `d` nestále. A není to celé pravidlo švu: stejně silná vyhýbání jsou i tam, kde o zdvojení nejde.**
+
+| začátek | po stejném znaku, ruce 2 a 3 | po stejném znaku, ruka 1 | nejnižší ve svém řádku? |
+|---|---|---|---|
+| `o` po `-o` | 0,10 (šest podob: 0,09 až 0,14) | 0,09 (0,08 až 0,12) | ano, vždy |
+| `s` po `-s` | 0,03 (0,00 až 0,10) | 0,00 (0,00 až 0,14) | ano, skoro vždy |
+| `y` po `-y` | 0,70 (0,67 až 1,62) | 0,27 (0,24 až 0,39) | u ruky 1 ano, u rukou 2 a 3 ne |
+| `d` po `-d` | 0,34 (0,04 až 0,34) | 0,73 (0,04 až 0,92) | někdy; po `-s` a `-r` je stejně nízko |
+
+- **`o` po slově na `-o` stojí desetkrát řidčeji, než by mělo,** a je to nejsilnější vyhýbání začátku `o` vůbec (další je po `-l` a `-y`, kolem 0,5). To je tvrzení RemoteFox přesně.
+- **Vedle toho je šev plný vyhýbání, která se zdvojením nesouvisejí:** `d` po `-r` 0,07 a po `-s` 0,01, `s` po `-r` 0,07, `qo` po `-o` 0,13 a po `-l` 0,18, `y` po `-l` 0,19 (ruce 2 a 3, text, jak je psán). A silných přitahování: `d` po `-y` 11,7krát, `o` po `-n` 7,2krát.
+- **Šev má dvě skupiny začátků:** `o` a `y` stojí po `-n`, `-r`, `-s` a vyhýbají se `-y`, `-l`, `-o`; `d` a `s` stojí po `-y` a vyhýbají se `-r`, `-s`, `-n`. Zdvojení je uvnitř toho jeden případ.
+- **Kontroly:** bez pravidla 0,85 až 1,42, se zasazeným pravidlem 0,26 / 0,46 / 0,38 (`s` má málo případů: 0,80).
+
+Co z toho plyne pro teorii: „kde začátek chybí, zdvojil by“ je pravda pro `o` a `s`, tedy pro dva ze čtyř znaků, a u `o` je to to nejsilnější, co šev pro ten začátek dělá. Jako vysvětlení celého švu to nestačí; ten vypadá jako tabulka „po tomhle konci tyhle začátky“, ve které je zdvojení jedno z políček.
+
+Meze: jen začátky podle dělení slova v projektu a jen zbytky, které se píšou se začátkem i bez; `d` a `s` po `-d` a `-s` mají málo případů a široký rozptyl. Bez recenze.
+
+**Soubory:** `scripts/doubled_start.py`, `data/doubled_start_run.txt`, FAKTA I47
+
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
@@ -1475,6 +1500,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
+- **7. 10. 2026, v noci. Zdvojený začátek.** „Kde začátek chybí, zdvojil by“ platí pro `o` a `s` (`o` po `-o` desetkrát řidčeji), pro `y` jen u ruky 1, pro `d` nestále; šev má i jiná stejně silná vyhýbání (I47). Viz [zápis](#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou).
 - **7. 10. 2026, v noci. Začátek řádku proti řádku nad sebou.** Vyhýbání platí i na korpusu a u všech rukou (230 stejných místo 434), ale patří prvnímu znaku řádku jako takovému, ne znaku navíc (I46). Viz [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast).
 - **7. 10. 2026, po půlnoci. Osamělé znaky v textu proti skenům.** Mezery změřené z inkoustu na 68 stránkách: nejistá mezera je stejně úzká jako mezera uvnitř slova a osamělý znak stojí zvlášť z obou stran jen v 9 % případů. Značky jako na kole to nejsou (I45). Viz [zápis](#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole).
 - **6. 10. 2026, v noci. Kolo jako abeceda nastavení.** Čtení RemoteFox: na kole je omezená sada znaků a je to sada znaků, které v knize stojí na okraji. Test s kontrolou: shoda u 21 druhů z 23, náhodou 0,01 %; výklad otevřený, „plná písmena proti tahům“ vysvětluje totéž (I44). Viz [čtení](#kolo-jako-abeceda-nastaveni) a [test](#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji).
