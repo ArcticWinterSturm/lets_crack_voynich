@@ -510,6 +510,17 @@ Hypotéza říká, že pomůcka vydá jeden bucket na jednotku vstupu, takže se
 
 Byla by to šestá podoba vedle stávajících, ne náhrada posledního rozdělení; rozdíl mezi nimi je sám výsledek (kolik z „jádro má jen 13 voleb“ dělá řez). Zatím nepostaveno; krok je v `TODO.md`, oddíl Teď.
 
+### Co je v hypotéze ještě otevřené
+
+Seznam děr z rozhovoru 6. 10. 2026, od té, která rozhoduje nejvíc. RemoteFox: „Mám pocit, že jsme blízko dobré hypotézy, jen ji to chce dořešit a konkretizovat.“
+
+1. **Jednotka vstupu: slabika, nebo slovo.** Bity sedí na obojí podle podoby textu: psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co slabika ([tabulka](#kolik-nese-jedna-jednotka-podle-podoby-textu)). Rozhoduje to, jaký stroj se staví; pomůže [bucket korpus](#bucket-korpus-navrh).
+2. **Kam do slova stav sahá.** Vidět je na okrajích: začátek jde za koncem předchozího slova, koncovka za archem. Jestli pomůcka míchá význam, musí sahat i do jádra. Jedno číslo říká, že slabě sahá: konec předchozího slova ví o jádru dalšího slova 0,067 bitu v podobě A a 0,117 v podobě B, v B stejně jako o jeho začátku (0,116); po opatrném řezu 0,138 a 0,154 (D19). Jádro nese 3,7 až 4,6 bitu, takže je to pár procent: míchalo se málo.
+3. **Odkud je slévání.** Tři kandidáti, kteří se nevylučují: vstup se před zápisem ořízne (začátek slova nebo první slabika, takže různá slova se stejným začátkem vyjdou stejně); kolo má pod víc polohami totéž; a polohy, které se skoro nepoužívají. Nezodpovězená otázka na RemoteFox, který tajné abecedy rukou psal: když se zkracuje z hlavy a rychle, bere se začátek slova, nebo jeho kostra?
+4. **Kdo to četl.** Se sléváním text nejde přečíst bez kontextu. Buď to byla pomůcka pro toho, kdo obsah znal, nebo čtení nahrazovaly kresby.
+5. **Co je sloupec `p o r y e ɔ`:** rozvrh nastavení po řádcích, nebo jiný zápis téhož, co jinde nese znak u prvního slova ([oddíl](#sloupec-p-o-r-y-e-na-f49v-je-to-zapsane-nastaveni)).
+6. **Co do hypotézy nepatří.** Přeskládání slov: podle RemoteFox chce mezikrok na papíře, nadělá chyby a na celou knihu je nepraktické ([Provedení](SIFRA.md#provedeni)). A šifry, kde psané slovo nese jedno písmeno ([Šifra není neefektivní](#sifra-neni-neefektivni)).
+
 ### Jiná vysvětlení týchž věcí
 
 Než se stroj se sléváním a stavem postaví, co jiného vysvětlí totéž: pár hodně častých tvarů, žádné pořadí sousedních slov a stejný popisek u různých věcí.
