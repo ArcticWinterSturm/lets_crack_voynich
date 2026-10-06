@@ -683,6 +683,15 @@ Co k tomu říkají čísla. Druhé a třetí jsou **rychlé počty z rozhovoru,
 - **Slova za dvojicemi nejsou tabulka, kterou se kniha psala.** `okeeod`, `soefchees`, `rkedam` a `shkeal` stojí v rukopisu jen tady. Jsou to spíš příklady, jak se pravidlo dělá, než pravidla sama.
 - **Co by to posunulo:** najít v textu pravidlo pro konec slova stejným způsobem, jakým I38 našlo pravidlo pro začátek, a projít značky prvního a třetího prstence na skenu znak po znaku (přepis u čtvrtého prstence tvary slévá i dělí jinak, než jak vypadají).
 
+#### Dvojice jako dvě samostatná nastavení: jeden znak na každý prstenec znaků
+
+Upřesnění RemoteFox (6. 10. 2026): „Ty znaky tam doslova stojí zvlášť, to není random. To není `od`, je to `o d`.“ Čtení hlavní relace, které z toho plyne: dvě značky jsou dvě nastavení, a list má právě dva prstence znaků. První značka je poloha vnitřního prstence (4.), druhá poloha řady sedmnácti (2.).
+
+- **Pro:** oba prstence znaků mají skoro stejnou zásobu a liší se v pár kusech; `s` a `a` jsou jen ve čtvrtém prstenci. Ve dvojicích stojí `s` a `a` jen na prvním místě (`s y` dvakrát, `a r`), na druhém nikdy. Druhé značky jsou všechny z řady sedmnácti kromě `g`, které na skenu vypadá jako `d` s ocáskem. Oba znaky na „svém“ prstenci má při tomhle čtení 10 položek z 11, při obráceném 7 z 11.
+- **Nepotvrzeno:** jedno společné pootočení prstenců, při kterém by značky každé dvojice padly na paprsek, kde dvojice stojí, není. Sedí nejvýš u 4 položek z 10 a náhodně přeházené úhly dají stejně dobrý výsledek v 16 až 100 % případů. Test je slabý, protože se znaky na prstencích opakují (rychlý počet mimo skripty).
+- **Nevysvětluje:** trojici `d o l`.
+- **Kde to zkoušet dál:** v textu. Znak navíc na začátku řádku je `y`, `d`, `s`, `t`, `p`; konce slov jsou `y`, `n`, `l`, `r`, `o`, `s`, `d`. Jsou to dvě různé zásoby a obě na listu jsou; jestli jsou to dvě kola, měla by každá z těch dvou věcí v textu řídit něco jiného.
+
 #### Co znamená střídání značek a slova: tři čtení
 
 Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: jistě to nevíme. Co je vidět, je v oddílu [Skupiny značek mezi slovy](#skupiny-znacek-mezi-slovy): jedenáct položek „skupina značek, pak jedno až šest slov“, dvojice `o d` a `s y` na stejném paprsku ve dvou prstencích, a slova za skupinou častěji na `s`.
