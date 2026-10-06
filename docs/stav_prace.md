@@ -25,7 +25,8 @@ Proč běží: lamač (F27, F29, F30) běžel jen nad textem, jak je psán. Meze
 
 - Formalizace je v `HYPOTEZY.md`, oddíl „RemoteFoxova teorie kola“, s odkazem na začátku `ZNACKY.md`. RemoteFox ji ještě neviděl a nepotvrdil, že sedí.
 - Potvrzeno 6. 10. odpoledne (už v nové relaci): „transpozice“ je úprava slova, tedy nahrazený kus slova nebo přidaná koncovka „nebo něco takového“, ne přehazování slov v řádku. Zapsáno v kroku 2 formalizace a ve `ZNACKY.md`.
-- Nepotvrzeno: jestli „aby nebylo stejné jako předchozí písmeno“ znamená první znak řádku nad ním. A formalizace jako celek.
+- Potvrzeno tamtéž: „aby nebylo stejné jako předchozí písmeno“ znamená první znak řádku nad ním („to je to, co jsme naměřily“, E20).
+- Obě místa, která si hlavní relace vyložila sama, tím sedí. Výslovné „měř“ k testům 1 až 5 zatím nepadlo.
 - Stav: jako celek neměřená. Dosavadní testy měřily jednu vrstvu a průměrovaly přes stránky, nebo měřily jen četnosti a tvary.
 - Další krok, až RemoteFox formalizaci potvrdí: testy 1 až 5 z odstavce „Co by rozhodlo“ (uvnitř archu, se zasazenou kontrolou). Nepouštět bez jeho slova; chtěl nejdřív vidět, že si rozumíme.
 - Před měřením projít všechny dosavadní pokusy po částech teorie (co vidí význam, co jen četnosti, co průměruje přes stránky), aby se nic neměřilo počtvrté. Zamýšleno jako workflow čtenářů, kteří jen čtou; nepuštěno.
