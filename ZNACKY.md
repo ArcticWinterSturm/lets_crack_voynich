@@ -529,7 +529,9 @@ Seznam děr z rozhovoru 6. 10. 2026, od té, která rozhoduje nejvíc. RemoteFox
 
 Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po částech, prostě viď, co tam fakt je a jaký to má mezi sebou úhly a co to znamená.“ „Představ si, že tímhle otáčíš, jaký to má implikace pro statistiky.“ „Možná to není 1:1, možná je to obecný popis principu a ne doslovná pomůcka.“
 
-**Co na skenu je.** Úhly: nula nahoře, roste po směru hodin. Úhly prstenců jsou z tabulky změřené na skenu (`data/f57v_prstence.tsv`); úhly ve středu jsou odhad okem z výřezu, ±5°, a měření teprve potřebují.
+#### Co je na skenu
+
+Úhly: nula nahoře, roste po směru hodin. Úhly prstenců jsou z tabulky změřené na skenu (`data/f57v_prstence.tsv`); úhly ve středu jsou odhad okem z výřezu, ±5°, a měření teprve potřebují.
 
 | co | kde | odkud číslo |
 |---|---|---|
@@ -542,7 +544,7 @@ Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po čá
 | půlky `f` a `p` dělí táž čára jako začátek prstenců | deváté místo řady je `f` na 348° a 82°, `p` na 173° a 252° | tabulka |
 | `@172`, poslední znak řady, je místy psaný tmavším a silnějším tahem | prstenec 2 vlevo dole a vpravo dole, prstenec 3 vlevo dole | okem |
 
-**Oprava: na kole se neopakuje obsah, opakuje se index.**
+#### Oprava: na kole se neopakuje obsah, opakuje se index
 
 | prstenec | kusů | různých | co se opakuje |
 |---|---|---|---|
@@ -553,7 +555,9 @@ Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po čá
 
 „Pod sedmnácti značkami jedné čtvrtiny stojí jen 6 až 13 různých věcí“ (I32) tedy neznamená, že se věci opakují. Slovo je širší než značka: v prvním prstenci je 54 kusů na 68 míst řady. Řádek v tabulce oddílu [Proč víc kol nestačí](#proc-vic-kol-nestaci-a-co-rikaji-caste-tvary), který z toho četl „víc poloh dává stejný výstup“, z obrázku neplyne. Obrázek ukazuje jeden index a pod ním čtyři různé obsahy, tedy čtyři tabulky. Z toho, že se index opakuje, neplyne ani, že by text nešel přečíst zpět: stejná značka dá ve čtyřech čtvrtinách čtyři různé věci a čtenář potřebuje vědět jen čtvrtinu.
 
-**Pět hypotéz.** List čtený jako popis principu (index o sedmnácti polohách, čtyři tabulky, nula, hranice), kterým se otáčí.
+#### Pět hypotéz
+
+List čtený jako popis principu (index o sedmnácti polohách, čtyři tabulky, nula, hranice), kterým se otáčí.
 
 1. **Stavů je málo:** nejvýš 17 poloh × 4 čtvrtiny. Otočení o čtvrt kruhu index nezmění, změní jen tabulku. *Ověření:* žádné přímé; je to rámec pro další čtyři.
 2. **Otočení je posun.** Tabulka pro jinou polohu je táž řada o pár míst dál. Rozdělení toho, co následuje po různých stavech, pak mají být jedno rozdělení posunuté po kruhu. *Ověření:* bod 11 v [Co by rozhodlo](#co-by-rozhodlo), a kolo k němu dává pořadí stavů `o l d r v x k m p … t r … y`: místo hledání libovolného kruhu stačí zkusit tenhle.
@@ -561,9 +565,13 @@ Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po čá
 4. **Čtvrtina je kandidát na kolo stránky.** Čtyři tabulky, dvě půlky. Stránky by pak měly padat do čtyř druhů a uvnitř druhu by pořadí slov mělo zbýt. *Ověření:* bod 1 tamtéž, s konkrétním číslem čtyři; a rychlý počet předem, kolik ví arch o jádru slova.
 5. **Políčko je někdy znak, někdy slovo.** V prvním prstenci se střídají dva tři jednotlivé znaky a slovo. To by byl znak navíc před slovem. *Ověření:* viz níž, a krok 5 v oddílu [Co dál](#co-dal).
 
-**Střed čte RemoteFox jinak.** Věta „střed říká, jak se kolo používá“ je čtení hlavní relace. RemoteFox (6. 10. 2026): „Nemyslím si, že ve středu je to, co říká, jak se kolo používá, myslím si, že tam je transpozice. […] vizuální řečení slova ‚transpozice‘, ale možná se pletu a je to jen intuice.“ Přirovnal to k obrázku dvou postav, které ukazují jedna na druhou a každá má u sebe nápis: tohle odkazuje na tamto. Transpozicí myslí úpravu slova (krok 2 teorie), ne pořadí slov. Úhly výš jsou pozorování a s jeho čtením se nevylučují: osm nápisů středu (čtyři u postav, čtyři z růžice) by pak byly řetězce, které se za sebe dosazují. Každý stojí v rukopisu jednou, takže na listu samém se to změřit nedá.
+#### Střed čte RemoteFox jako transpozici
 
-**Co znamená střídání značek a slova v prvním prstenci.** Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: nevíme. Co je vidět (skupina jednotlivých znaků, úhel, slova za ní až k další skupině):
+Věta „střed říká, jak se kolo používá“ je čtení hlavní relace. RemoteFox (6. 10. 2026): „Nemyslím si, že ve středu je to, co říká, jak se kolo používá, myslím si, že tam je transpozice. […] vizuální řečení slova ‚transpozice‘, ale možná se pletu a je to jen intuice.“ Přirovnal to k obrázku dvou postav, které ukazují jedna na druhou a každá má u sebe nápis: tohle odkazuje na tamto. Transpozicí myslí úpravu slova (krok 2 teorie), ne pořadí slov. Úhly výš jsou pozorování a s jeho čtením se nevylučují: osm nápisů středu (čtyři u postav, čtyři z růžice) by pak byly řetězce, které se za sebe dosazují. Každý stojí v rukopisu jednou, takže na listu samém se to změřit nedá.
+
+#### Co znamená střídání značek a slova v prvním prstenci
+
+Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: nevíme. Co je vidět (skupina jednotlivých znaků, úhel, slova za ní až k další skupině):
 
 | skupina | úhel | slova za ní |
 |---|---|---|
@@ -585,7 +593,9 @@ Zadání RemoteFox: „Najdi si full scan a podívej se na něj, klidně po čá
 - **Tři čtení.** (a) Heslo a pod ním slova: dvojice je nadpis výseče a rejstřík je sdílený mezi prstenci. (b) Nastavení zapsané uvnitř textu: kruh nemá začátek řádku, takže to, co se jinde píše jako znak před prvním slovem řádku, stojí tady mezi slovy, a dva znaky jsou dvě části stavu. (c) Znak odlomený od slova za sebou. Čtení (c) položky nepodporují (I31). Pro (a) mluví dvojice na stejném paprsku ve dvou prstencích; pro (b) to, že skupina končí stejným znakem jako slovo před ní u 3 z 11 skupin prstence (`defo` `f o`, `yty` `s y`, `okal` `d o l`; s f66r 7 z 29, I31), a slova na `s`.
 - **Co by rozhodlo:** na listu samém je to dvacet položek a víc z nich nevytáhneme. Čtení (b) má důsledek mimo list: v kruhových textech jiných stránek by jednotlivé znaky mezi slovy měly stát taky a slovo za nimi by se mělo chovat jako první slovo řádku. Podíl jednotlivých znaků je ale na f57v výjimečný (32 % kusů proti mediánu 3 % jinde, I24), takže je na to málo materiálu.
 
-**Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?** Otázka RemoteFox (6. 10. 2026): „Ty dvojice písmen nejsou náhodou podezřelé k nějaké substituci, nebo co nám říkají? Jsou to ta písmena používaná jen na začátcích?“ Na obrázku jsou skupiny značek červeně, první slovo za nimi žlutě a modrá čára spojuje dvojice, které stojí v prvním i třetím prstenci na jednom paprsku.
+#### Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?
+
+Otázka RemoteFox (6. 10. 2026): „Ty dvojice písmen nejsou náhodou podezřelé k nějaké substituci, nebo co nám říkají? Jsou to ta písmena používaná jen na začátcích?“ Na obrázku jsou skupiny značek červeně, první slovo za nimi žlutě a modrá čára spojuje dvojice, které stojí v prvním i třetím prstenci na jednom paprsku.
 
 ![Skupiny jednotlivých znaků v prvním a třetím prstenci f57v a první slovo za nimi](images/znacky/f57v_dvojice.jpg)
 
@@ -623,14 +633,22 @@ Totéž po dvojicích (kde ve slovech běžného textu stojí první a kde druh�
 - **Jako záměna „piš druhý místo prvního“ na okraji slova nevycházejí.** Počítal se podíl druhů slov, které mají dvojče lišící se jen tou záměnou na začátku nebo na konci, proti témuž podílu u všech uspořádaných dvojic běžných znaků. Na začátku slova je nejvýš `l` → `o` (19. až 32. z 323 až 513 dvojic ve čtyřech podobách z pěti; 43 % druhů na `l-` má dvojče na `o-`), ostatní dvojice jsou uprostřed pořadí. Na konci je nejvýš `s` → `y` (8. až 15. z 190 až 324 dvojic; 40 až 47 % druhů na `-s` má dvojče na `-y`) a `o` ↔ `d` (14. až 38.). Všechno tři je vysoko, ale `o-` je nejběžnější začátek a `-y` nejběžnější konec vůbec, takže dvojče s nimi má skoro cokoli.
 - **Meze.** Zkouší jen záměnu jednoho znaku na okraji slova. Pravidlo, které mění kus slova (`qo-` → `y-`), nevidí, a pravidlo platné jen v některém stavu taky ne. `g`, `v`, `x` jsou v textu tak vzácné, že o nich test neříká nic. Bez zasazené kontroly a bez recenze (I37).
 
-**Položky „značky, potom slovo“ jdou po švu: poslední značka se chová jako konec předchozího slova.** Otázka RemoteFox (6. 10. 2026) k tomu, jak by pomůcka dělala šev: „Vidíme někde na tom kole něco takového? Nejsou náhodou ty páry písmen návod na tohle?“ Čtení: poslední značka skupiny je stav a slovo za ní ukazuje, jak se po tom stavu začíná. Pak má slovo za značkou začínat tak, jak v běžném textu začínají slova po slově, které tím znakem končí. Počítá se, kolikrát častěji než obvykle takový začátek po takovém konci v textu stojí.
+#### Značka před slovem se chová jako konec předchozího slova
 
-| položka | značka → začátek slova | kolikrát častěji než obvykle (text, jak je psán) |
+Otázka RemoteFox (6. 10. 2026) k tomu, jak by pomůcka dělala šev: „Vidíme někde na tom kole něco takového? Nejsou náhodou ty páry písmen návod na tohle?“
+
+**Co se zkouší.** V běžném textu se začátek slova řídí posledním znakem slova před ním (šev). Jestli jsou značky na kole nastavení pomůcky, má se slovo za značkou chovat, jako by před ním stálo slovo, které tou značkou končí.
+
+**Jak se to počítá, na jednom příkladu.** Na kole stojí `f o rkedam`: značky `f` a `o`, za nimi slovo `rkedam`. Vezmu poslední značku, `o`, a první znak slova, `r`. V běžném textu najdu všechna slova končící na `-o` a podívám se, čím začíná slovo za nimi. Na `r-` začíná 4,6krát častěji, než slova na `r-` začínají obvykle. Položka na kole tedy dělá totéž co text: po `o` přichází `r-`.
+
+Totéž pro každou položku (číslo nad 1 znamená „po směru švu“, pod 1 „proti“):
+
+| položka na kole | poslední značka → začátek slova | kolikrát častěji než obvykle to tak je v textu |
 |---|---|---|
 | `f o rkedam` | `o` → `r-` | 4,6× |
 | `l o lkeeol` | `o` → `l-` | 3,4× |
 | `s aiin` | `s` → `a-` | 5,0× |
-| `k eeety` | `k` → `e-` | 8,5× (v textu jen 3 ze 138) |
+| `k eeety` | `k` → `e-` | 8,5× (v textu jen 3 případy ze 138) |
 | `o k sher` | `k` → `sh-` | 2,0× |
 | `d o l shkeal` | `l` → `sh-` | 1,3× |
 | `a r opaiin`, `v r okeey` | `r` → `o-` | 1,2× |
@@ -640,14 +658,18 @@ Totéž po dvojicích (kde ve slovech běžného textu stojí první a kde druh�
 | `o d okeeod` | `d` → `o-` | 0,86× |
 | `s y chedaiin` | `y` → `ch-` | 0,68× |
 
-Čtyři položky ze sedmnácti spočítat nejdou (`v`, `g`, `x`, `@172` text jako konec slova skoro nemá).
+Deset položek ze třinácti jde po směru švu. Čtyři další položky spočítat nejdou, protože znaky `v`, `g`, `x`, `@172` text na konci slova skoro nemá.
 
-| čtení | položek | průměr, bity (pět podob textu) | po směru švu | při novém rozdání slov mezi skupiny stejně nebo víc |
-|---|---|---|---|---|
-| **poslední značka je stav** | 13 | +0,49 až +0,87 | 9 až 10 | 0 až 1,0 % |
-| první značka je stav | 8 | −0,41 až −0,78 | 1 až 2 | 74 až 88 % |
-| bez značek: poslední znak slova před skupinou | 16 | +0,01 až +0,21 | 5 až 9 | 2,4 až 12,5 % |
-| poslední značka, jen kde se liší od konce slova před skupinou | 8 až 10 | +0,43 až +0,84 | 5 až 7 | 0 až 4,7 % |
+**Je to náhoda?** Stejných třináct slov rozdám za skupiny značek náhodně, pět tisíckrát, a dívám se, jak často vyjde shoda aspoň tak dobrá jako ta skutečná. K tomu tři jiná čtení týchž položek pro srovnání. Čísla jsou rozsah přes pět podob textu.
+
+| co beru jako nastavení | položek | v průměru kolikrát častěji než obvykle | náhodné rozdání vyjde stejně dobře nebo líp |
+|---|---|---|---|
+| **poslední značku skupiny** | 13 | 1,4× až 1,8× | v 0 až 1 % případů |
+| první značku skupiny | 8 | 0,6× až 0,75×, tedy proti švu | v 74 až 88 % |
+| žádnou značku, jen poslední znak slova, které stojí před skupinou | 16 | 1,0× až 1,2× | ve 2 až 12 % |
+| poslední značku, a jen položky, kde se liší od konce slova před skupinou | 8 až 10 | 1,35× až 1,8× | v 0 až 5 % |
+
+Jak to číst: první řádek je to, co se zkouší, a vychází. Druhý říká, že první značka dvojice tu roli nehraje. Třetí je kontrola, jestli nejde o obyčejný šev mezi slovem před značkami a slovem za nimi, který by značky jen přeskočil: nejde. Čtvrtý to potvrzuje z druhé strany: vychází to i tam, kde značka říká něco jiného než konec slova před ní.
 
 - **Značku je k tomu potřeba.** Kdyby šlo o obyčejný šev, který běží přes značky, vyšlo by to stejně s koncem slova před skupinou. Nevyjde. A vyjde to i u položek, kde se značka od konce toho slova liší.
 - **První značka dvojice stav není.** Co dělá, z toho vidět není.
