@@ -37,6 +37,8 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 
 - Sloupec na f49v nejde v pořadí kruhu (E22).
 - Jednotlivé vrstvy teorie kola jako tabulka u rukou 2 a 3 nejsou: znak na začátku řádku spolehlivě, místo v řádku a arch slabě (I42). Obě kola naráz test nerozhodne.
+- Kolo stránky jako jednoduché dělení stránek do skupin (stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech, složka, druh stránky) u rukou 2 a 3 nevyčnívá nad náhodná dělení (I50); padá slabě, u ruky 1 test nestačí.
+- Rozvrh nastavení po řádcích (číslo řádku na stránce v cyklu dvou až sedmi) u rukou 2 a 3 není (I51). U ruky 1 test nestačí a cyklus tří tam vychází nad náhodná číslování; stopa k došetření.
 - Šev není jedno rozdělení začátků posunuté po kruhu (I43).
 - „Znak, který si písař vymyslí proti řádku nad sebou“ není znak, který korpus odděluje jako přidaný navíc: vyhýbání znaku nad sebou patří prvnímu znaku řádku jako takovému (I46).
 - Osamělé znaky v běžném textu nejsou značky jako na kole: na skenech stojí zvlášť z obou stran jen 9 % z nich, obyčejná slova ve 25 % (I45).
@@ -365,6 +367,8 @@ Co ze stránky f57v zbývá: je výjimečná tím, **co** na ní stojí (řada �
 | Táž pomůcka s krokem 2: kolo nese slova bez začátku, začátek se doplní podle konce předchozího slova (tabulka opsaná z podoby B) | Šev je (pevné pravidlo 0,43, volně 0,14; rukopis 0,24), pořadí řeči zůstává schované (0,000 až 0,018) a čtení zpět drží (98 až 99 %). Vazba konce slova na jádro dalšího se neobjeví; slovník je moc plochý (deset nejčastějších slov 11 až 16 % proti 23 %). | šev je vložený, ne nález; nejblíž slabika, kola málo, krok 2 volně: 16 až 25 měr z 36, kus rukopisu 34 až 36; bez recenze | I40 | [zápis](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) |
 | Lamač na vlastní pomůcce: najde kolo jen z výstupu? | Ne. Návaznost po lamači je stejná jako před ním (190 proti 208, otevřený text 1 067) a správně přečte 2 až 13 %. Nepravé kolo má v jeho míře lepší hodnotu než pravé. | zamíchaný text 2 až 10; špatné pravidlo otáčení dopadne stejně; četnosti kolo neurčí, hledat je třeba podle návaznosti; bez recenze | I41 | [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac) |
 | Táž míra jako u I36 pro každý druh stavu teorie (šev, znak na začátku řádku, místo v řádku, arch) a uvnitř archu | U rukou 2 a 3 jednotlivé vrstvy nejsou: znak na začátku řádku −1,4 až +0,8 odchylky (zasazená tabulka 7,6 až 9,9), místo +1,4 až +4,7 (7,9 až 13,9), arch +1,3 až +2,1 v textu, jak je psán (4,7 až 5,8). Obě kola naráz: otevřené. | tabulku podle archu a švu naráz test přes celou ruku nevidí (−1,2) a uvnitř archu jen slabě (+2,2 až +3,7; rukopis +0,1 až +2,1); u ruky 1 test nerozhodne; bez recenze | I42 | [zápis](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu) |
+| Kolo stránky jako jednoduché dělení stránek do skupin (stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech, složka, druh stránky, ruka), šev uvnitř skupiny | U rukou 2 a 3 v textu, jak je psán, a v očištěném −0,3 až +1,7 odchylky; šestnáct náhodných dělení archů do čtyř −1,6 až +1,9; zasazené kolo o čtyřech polohách +2,9 až +5,0. Po řezech čísla rostou u všech dělení stejně (hladina řezu). U ruky 1 test sílu nemá | [zápis](#je-kolo-stranky-nejake-jednoduche-deleni-stranek), I50 |
+| Rozvrh po řádcích: číslo řádku na stránce modulo 2 až 7 jako stav | U rukou 2 a 3 nejvýš +2,3 odchylky, zasazený cyklus šesti +13,4 (se čtvrtinou nul +4,1). U ruky 1 test sílu nemá (+1,8 / +2,1) a cyklus tří tam dává +2,5 až +3,8 ve všech podobách, nad osm náhodných číslování | [zápis](#je-v-textu-rozvrh-nastaveni-po-radcich), I51 |
 | Je šev jedno rozdělení začátků posunuté po kruhu? | Ne. Po různých koncích slova jsou začátky různě nerovné: 2,21 až 3,19 bitu při nejistotě ±0,05, ve všech podobách a u všech rukou. `-y` a `-l` jsou si u rukou 2 a 3 nápadně blízko. | zasazený posun test nechá projít (2,83 až 2,97; dvojice se shodují); jen čistý posun přes všechny začátky; bez recenze | I43 | [zápis](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu) |
 
 **Proč přesná kopie kola nevychází: na listu je málo místa.** Pod sedmnácti značkami jedné čtvrtiny stojí v prvním prstenci jen 10 až 13 různých věcí, ve třetím 7 až 9, ve čtvrtém 6 až 11. Sedmnáct poloh tedy nevede k sedmnácti různým výsledkům a čtenář je od sebe nerozezná. Z 240 výkladů přečte aspoň 80 % vstupu jediný, a ten čte jen řadu značek samu.
@@ -831,12 +835,14 @@ Každý test musí umět dvě věci: dívat se na to, co následuje při daném 
 7. **Zdvojení začátku:** chybí začátek slova právě tam, kde by opakoval znak před sebou? Uvnitř řádku je to poslední znak předchozího slova, na začátku řádku znak navíc. Počet zdvojení proti nule, která drží šev (prostá nezávislost konce a začátku nestačí), a se zasazenou kontrolou: pravidlo „vynech začátek, když by zdvojil“ zasazené do textu, který ho nemá. K tomu přeměřit vyhýbání prvního znaku řádku znaku nad ním (E20) na normalizovaném korpusu.
 8. **Popisky jako výstup se stavem:** je první znak popisku klíčem ke zbytku slova? Jsou si zbytky popisků pod stejným prvním znakem na téže stránce podobnější než pod různým, a dá táž věc nakreslená dvakrát (páry rostlin) pod stejným prvním znakem stejný zbytek? Test odtrháváním znaků (I34) tohle nevidí. Síla bude malá: popisků je 1 037 a dvojic „táž věc dvakrát“ určených lidmi pět.
 
-9. **Rozvrh po řádcích:** jestli je sloupec na f49v rozvrh nastavení, měl by se cyklus projevit i tam, kde zapsaný není. Zkouška z bodu 3 se stavem „kolikátý řádek od začátku odstavce nebo stránky, modulo 6“, s jinými délkami cyklu jako kontrolou. Na f49v samé to rozhodnout nejde (26 řádků, a cyklus tam přerušují vložky); k ní patří čtení na skenu, jestli se psalo přes kresbu.
+9. **Rozvrh po řádcích:** jestli je sloupec na f49v rozvrh nastavení, měl by se cyklus projevit i tam, kde zapsaný není. Zkouška z bodu 3 se stavem „kolikátý řádek od začátku odstavce nebo stránky, modulo 6“, s jinými délkami cyklu jako kontrolou. Na f49v samé to rozhodnout nejde (26 řádků, a cyklus tam přerušují vložky); k ní patří čtení na skenu, jestli se psalo přes kresbu. *Změřeno 7. 10. v noci ([zápis](#je-v-textu-rozvrh-nastaveni-po-radcich), I51): u rukou 2 a 3 není, u ruky 1 stopa cyklu tří, kterou test neumí potvrdit ani vyvrátit.*
 
 10. **Stroj se sléváním a stavem:** postavit pomůcku podle oddílu „Proč víc kol nestačí“ (jednotka slabika nebo slovo, málo poloh, víc vstupů na jedno políčko, stav z posledního znaku slova, návrat do klidu na začátku řádku, arch otáčí o jedno až dvě místa) a změřit ji jednou cestou jako ostatní stroje. Otázky: kolik slévání je potřeba, aby vazba sousedů spadla na úroveň rukopisu; zůstanou přitom četnosti tvarů nerovné; a kolik vstupu jde potom přečíst zpět.
 11. **Je šev pootočení kola?** *Změřeno 6. 10. večer: čistý posun jednoho rozdělení to není ([zápis](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu), I43).* Rozdělení začátků slova po každém konci předchozího slova: jsou to posuny jednoho rozdělení po kruhu, nebo nezávislé obliby? Hledá se pořadí začátků na kruhu a posun pro každý konec; nula jsou táž rozdělení s řádky zamíchanými, kontrola je zasazené kolo.
 
 *Body 1 až 4 změřeny 6. 10. večer ([zápis](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu), I42): vrstvy jednotlivě u rukou 2 a 3 nejsou, obě kola naráz test nerozhodne.*
+
+*K bodu 2 změřeno 7. 10. v noci ([zápis](#je-kolo-stranky-nejake-jednoduche-deleni-stranek), I50): s kolem stránky jako jednoduchým dělením stránek do dvou až devíti skupin (méně buněk, víc síly) u rukou 2 a 3 žádné dělení nevyčnívá nad náhodná.*
 
 Všech jedenáct bodů přes šest podob textu a po rukou, tedy i přes [bucket korpus](#bucket-korpus); rozhoduje normalizovaný korpus (odstavec „Na čem měřit“ výš).
 
@@ -1462,6 +1468,92 @@ Meze: stav je třída znaku (čtyři nejčastější a ostatní), první glyf ř
 
 **Soubory:** `scripts/state_kinds.py`, `data/state_kinds_run.txt`, FAKTA I42
 
+#### Je kolo stránky nějaké jednoduché dělení stránek?
+
+Navazuje na [zápis výš](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu): zkouška obou kol naráz neměla sílu, protože devatenáct archů krát pět stavů švu je moc buněk. RemoteFox ale říká, že kolo stránky se nastavovalo něčím primitivním („sudý arch, pootoč o jedno“, „stránka s bylinou, nastav takhle“), a řada na kole se opakuje čtyřikrát. Kdyby stránky padaly do pár skupin podle takového pravidla, má táž zkouška uvnitř skupin buněk mnohem míň. Zkusila jsem tedy přímo dělení, která si písař udrží bez poznámky: stránka po dvou a po čtyřech (v pořadí knihy), líc a rub listu, arch po dvou a po čtyřech, složka, druh stránky (podle kresby), ruka, a pro srovnání arch sám. Míra je táž jako v I42, jen místo archu stojí skupina stránky: kolik šev (a první znak řádku) říká o dalším slově, když je slovo známé, uvnitř vrstev ze skupiny a slova; a skupina sama jako stav. Proti týmž řádkům s vnitřními slovy v náhodném pořadí; číslo je rozdíl v odchylkách přeházených. Nula navíc: šestnáct náhodných rozdělení archů do čtyř skupin, tedy co dá dělení bez významu. Zasazená kontrola: latina písmeno na slovo, tabulka jiná pro každou dvojici skupina a poslední znak, se skupinou skrytou jako „stránka po čtyřech“ a jako náhodné rozdělení archů do čtyř; 0 a 25 % nulových slov; měřeno pravým dělením i všemi ostatními. Pět podob textu (bez bucket korpusu), ruce 2 a 3 dohromady a ruka 1; náhodná dělení jen v textu, jak je psán, a v samostatných slovech.
+
+**Výsledek:** **u rukou 2 a 3 žádné ze zkoušených dělení nevyčnívá nad náhodná dělení; kolo o čtyřech polohách, které by měnilo celou tabulku, tím padá slabě. U ruky 1 test sílu nemá.**
+
+Co test vidí, když je kolo zasazené (šev uvnitř skupiny, bez nul / se čtvrtinou nulových slov):
+
+| skryté kolo | měřeno pravým dělením | měřeno jiným dělením | ruka 1, pravým dělením |
+|---|---|---|---|
+| stránka po čtyřech | +5,0 / +4,9 | +0,3 až +3,9 / +0,3 až +2,2 | +1,2 / −0,5 |
+| náhodné rozdělení archů do čtyř | +4,1 / +2,9 | +0,2 až +2,3 / +0,3 až +3,7 | +2,5 / −0,3 |
+
+Rukopis, ruce 2 a 3, šev uvnitř skupiny (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova):
+
+| dělení (počet skupin) | šev uvnitř skupiny | skupina sama jako stav |
+|---|---|---|
+| stránka po dvou (2) | −0,2 / +0,3 / +2,7 / +3,3 / +1,5 | +0,8 / +0,8 / −0,5 / −0,4 / +0,5 |
+| stránka po čtyřech (4) | +0,3 / +0,5 / +2,5 / +4,1 / +1,7 | −0,1 / −0,4 / +0,3 / −0,3 / +0,3 |
+| líc a rub (2) | +0,9 / +0,6 / +1,4 / +2,0 / +1,3 | +0,4 / +0,4 / +0,8 / +0,7 / +0,7 |
+| arch po dvou (2) | +0,3 / +0,9 / +2,0 / +4,6 / +2,1 | −1,0 / −0,6 / −0,4 / +0,8 / −1,0 |
+| arch po čtyřech (4) | +1,7 / +0,8 / +2,4 / +3,4 / +1,8 | +1,4 / +1,3 / +0,2 / +1,1 / +0,3 |
+| složka (9) | +0,4 / +0,4 / +1,1 / +2,1 / +1,9 | +2,3 / +2,7 / +2,5 / +3,5 / +2,2 |
+| druh stránky (5) | +0,3 / +0,2 / +1,3 / +2,5 / +2,7 | +1,0 / +1,1 / +1,3 / +2,3 / +0,8 |
+| ruka (2) | +1,0 / +1,4 / +2,0 / +3,7 / +2,1 | −0,9 / −0,5 / +0,4 / +1,8 / +0,1 |
+| arch (19) | +0,3 / −0,3 / +0,7 / +3,0 / +1,2 | +1,9 / +1,7 / +4,0 / +5,7 / +2,3 |
+| **16 náhodných dělení do čtyř** (jak je psán; samostatná slova) | −1,6 až +1,9, střed +0,6; +0,9 až +6,3, střed +2,7 | −1,2 až +2,5, střed +0,5; −0,1 až +2,8, střed +1,2 |
+
+- **V textu, jak je psán, a v očištěném je všechno do +1,7,** uvnitř rozsahu náhodných dělení (−1,6 až +1,9). Zasazené kolo o čtyřech polohách dává pravým dělením +2,9 až +5,0.
+- **Po řezech čísla rostou u všech dělení stejně,** i u těch, která kolem být nemohou (dvě ruce: +3,7 ve volném řezu). Náhodná dělení dávají v samostatných slovech +0,9 až +6,3. Je to hladina, kterou vyrábí řez slitých slov (jako u švu přes celou ruku v I42), ne vlastnost některého dělení.
+- **První znak řádku uvnitř skupiny:** −1,6 až +1,9 u všech dělení a podob, náhodná dělení −1,1 až +0,8 a −1,6 až +2,2. Nic.
+- **Skupina sama jako stav:** vyčnívá jen arch (+4,0 a +5,7 po řezech) a složka (+2,2 až +3,5), tedy známá obliba archu (H17), a i ta je v textu, jak je psán, uvnitř náhodných dělení.
+- **Ruka 1:** zasazené kolo test v jejích řádcích nevidí (+1,2 / −0,5 a +2,5 / −0,3), takže její čísla (největší +2,9 u archu po čtyřech jako stavu, náhodná dělení až +3,0 a +4,3) neříkají nic.
+
+Co z toho plyne pro teorii: kolo stránky, které by mělo čtyři polohy, řídilo se pořadím stránek, lícem a rubem, archem, složkou nebo druhem stránky a měnilo by celou tabulku, u rukou 2 a 3 není vidět. Zbývá kolo s víc polohami, kolo nastavené něčím, co v seznamu není (obsahem stránky, rozhodnutím písaře), a kolo, které mění jen část tabulky.
+
+Meze: test není ostrý. Špatné dělení dalo na zasazeném kole až +3,9 (stránka po dvou je hrubší podoba stránky po čtyřech, takže část signálu vidí právem; ale jednou vyšla +3,7 i ruka, která se skrytým kolem nesouvisí). Jedno číslo pod čtyři tedy nic neznamená a závěr stojí na tom, že v nejčistších podobách textu nevyčnívá žádné. Náhodná dělení jen ve dvou podobách z pěti; stav je třída znaku jako v I42. Bez recenze.
+
+**Dodatečná kontrola síly.** Závěr „nevyčnívá nad náhodná dělení“ něco říká, jen když pravé dělení zasazeného kola nad náhodnými děleními téhož zasazeného textu vyčnívá; to první běh neměřil (měřil jen jmenovaná špatná dělení). Doplněno: v řádcích rukou 2 a 3, tři rozdání každého případu, pravé dělení proti šestnácti náhodným.
+
+| skryté kolo | nulová slova | pravé dělení (tři rozdání) | 16 náhodných dělení | kolik náhodných je stejně vysoko |
+|---|---|---|---|---|
+| stránka po čtyřech | 0 | +5,5 / +7,3 / +5,4 | nejvýš +2,7 / +4,6 / +1,8 | 0 / 0 / 0 |
+| stránka po čtyřech | čtvrtina | +2,4 / +2,6 / +3,0 | nejvýš +3,1 / +1,5 / +1,8 | 3 / 0 / 0 |
+| náhodné rozdělení archů | 0 | +6,6 / +8,1 / +7,5 | nejvýš +4,4 / +4,4 / +7,1 | 0 / 0 / 0 |
+| náhodné rozdělení archů | čtvrtina | +2,0 / +5,5 / +3,4 | nejvýš +3,9 / +4,7 / +3,0 | 7 / 0 / 0 |
+
+Bez nulových slov test pravé dělení pozná pokaždé, se čtvrtinou nul ve čtyřech rozdáních ze šesti. „Padá slabě“ tedy platí pro kolo, které mění tabulku většiny slov; kolo, které se týká menší části textu, test nevidí.
+
+**Soubory:** `scripts/state_groups.py`, `data/state_groups_run.txt`, `scripts/state_groups_power.py`, `data/state_groups_power_run.txt`, FAKTA I50
+
+#### Je v textu rozvrh nastavení po řádcích?
+
+Bod 9 z [Co by rozhodlo](#co-by-rozhodlo). Sloupec na f49v jde v cyklu šesti značek, jedna na řádek, přes hranice odstavců. Kdyby to byl rozvrh nastavení pomůcky, měl by se cyklus projevit i tam, kde zapsaný není. A první znak řádku se vyhýbá znaku nad sebou a o dva řádky níž se vrací (I46), což by dělal cyklus dvou. Míra je táž jako v I42 a I50, jen místo archu stojí místo řádku v cyklu: číslo řádku na stránce (od prvního řádku odstavcového textu) modulo 2 až 7. Tři pohledy: cyklus sám jako stav (říká místo v cyklu něco o dalším slově, když je slovo známé), a šev a první znak řádku uvnitř vrstev cyklu. Proti týmž řádkům s vnitřními slovy v náhodném pořadí. Nula navíc: řádky každé stránky očíslované v náhodném pořadí, osmkrát, cyklus šesti. Zasazená kontrola: latina písmeno na slovo, tabulka jiná pro každé místo cyklu šesti, sama a spolu s posledním znakem předchozího slova; 0 a 25 % nulových slov; měřeno pravou délkou cyklu i ostatními. Pět podob textu (bez bucket korpusu), ruce 2 a 3 dohromady a ruka 1.
+
+**Výsledek:** **u rukou 2 a 3 rozvrh po řádcích není (bez nulových slov padá spolehlivě, se čtvrtinou nul slabě). U ruky 1 test sílu nemá, a právě tam vychází cyklus tří řádků ve všech podobách nad náhodná číslování: stopa k došetření, ne nález.**
+
+Zasazený cyklus šesti, cyklus jako stav, podle délky, kterou se měří (bez nul / se čtvrtinou nul):
+
+| měřeno délkou | řádky rukou 2 a 3 | řádky ruky 1 |
+|---|---|---|
+| 6 (pravá) | +13,4 / +4,1 | +1,8 / +2,1 |
+| 2 a 3 (dělitelé šesti, část vidí právem) | +4,0 a +5,3 / +1,8 a +5,1 | −0,4 a +0,6 / +0,8 a +2,1 |
+| 4, 5, 7 (špatné) | +1,5, +2,3, +1,4 / +0,9, +3,8, 0,0 | +1,0, −0,3, +1,6 / −0,4, +0,7, +2,1 |
+
+Když se tabulka mění s cyklem i švem naráz, vidí test v řádcích rukou 2 a 3 pravou délkou +5,1 / +3,0 (cyklus jako stav) a +5,5 / +1,3 (šev uvnitř cyklu).
+
+Rukopis, cyklus jako stav (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova):
+
+| délka cyklu | ruce 2 a 3 | ruka 1 |
+|---|---|---|
+| 2 | +0,3 / +0,3 / 0,0 / −0,8 / +0,6 | 0,0 / +0,3 / −0,1 / +0,2 / −0,2 |
+| 3 | −0,6 / −0,4 / −0,1 / +0,8 / −0,3 | **+2,5 / +2,9 / +3,3 / +2,5 / +3,8** |
+| 4 | +1,6 / +1,2 / +0,4 / −0,7 / +1,4 | +0,9 / +1,2 / +0,4 / +0,7 / +1,1 |
+| 5 | +1,5 / +1,2 / 0,0 / +1,1 / +2,3 | −0,2 / −0,8 / −1,2 / +0,3 / +1,0 |
+| 6 | +1,2 / +0,8 / −0,8 / +0,3 / +0,6 | +1,4 / +2,8 / +1,9 / +3,5 / +2,1 |
+| 7 | +0,7 / +1,4 / +0,1 / +0,5 / −0,4 | +1,9 / +2,9 / +1,1 / +1,8 / +3,3 |
+| 8 náhodných číslování (cyklus 6), nejvyšší | +1,9 / +2,1 / +3,0 / +0,9 / +0,7 | +2,1 / +1,3 / +1,6 / +2,4 / +1,4 |
+
+- **Ruce 2 a 3:** cyklus jako stav nejvýš +2,3, zasazený cyklus šesti +13,4 a se čtvrtinou nul +4,1. Šev uvnitř cyklu −0,9 až +4,0 (nejvyšší u délky 5 ve volném řezu, kde náhodná číslování dávají +1,2 až +3,5), první znak řádku uvnitř cyklu −1,8 až +0,9. Cyklus dvou, který by vysvětlil návrat znaku o dva řádky níž, dává −0,8 až +0,6.
+- **Ruka 1:** zasazený cyklus test v jejích řádcích nevidí (+1,8 / +2,1 pravou délkou, špatná délka 7 dá totéž). Rukopis přitom dává u délky 3 ve všech pěti podobách +2,5 až +3,8, pokaždé nad všemi osmi náhodnými číslováními; délky 6 a 7 jsou hned za ní. Podoby textu nejsou nezávislé, délek se zkoušelo šest a osm náhodných číslování je málo, takže je to stopa. Ruka 1 je ta, která psala f49v i kolo. Došetření je ve frontě: víc náhodných číslování, číslování od začátku odstavce místo od začátku stránky, a jestli cyklus tří vyjde zvlášť na dvou půlkách stránek.
+
+Meze: řádky se číslují od prvního řádku odstavcového textu stránky; rozvrh, který by běžel dál přes stránky nebo začínal znovu s odstavcem, test nezkouší. Se čtvrtinou nulových slov dala u zasazeného cyklu špatná délka 5 skoro totéž co pravá (+3,8 proti +4,1), takže při neúplné tabulce test délku nerozliší. Jedno rozdání každé zasazené tabulky. Bez recenze.
+
+**Soubory:** `scripts/state_line_cycle.py`, `data/state_line_cycle_run.txt`, FAKTA I51
+
 #### Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)
 
 Bod 11 z [Co by rozhodlo](#co-by-rozhodlo). Jestli poslední znak napsaného slova nastavuje kolo a začátek dalšího slova se z něj čte na místě posunutém o to nastavení, je rozdělení začátků po každém konci slova totéž rozdělení, jen pootočené: stejné podíly, jen u jiných začátků. Ať je pořadí na kruhu jakékoli, musí platit dvě věci, které jdou zkusit bez jeho znalosti: začátky jsou po každém konci stejně nerovné (stejná entropie) a podíly seřazené od největšího jsou stejné. Měřeno pro každý častý konec slova (aspoň 250 dvojic uvnitř řádku), s rozptylem ze 400 převzorkování; a pro každé dva konce vzdálenost seřazených podílů proti téže vzdálenosti u dvou vzorků z jednoho rozdělení. Zasazená kontrola: šev vyrobený posunem po kruhu, se stejnými počty dvojic. Šest podob textu.
@@ -1553,6 +1645,8 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
 - **7. 10. 2026, v noci. Krátké řádky a zbytky popisků.** Řádek o jednom slově znak navíc nemá (1 z 29), od dvou slov ano. První znak popisku klíčem ke konci slova není; podobnost zbytků pod stejným prvním znakem dávají obyčejná slova ještě silněji (I48). Viz [zápis](#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku).
+- **7. 10. 2026, po půlnoci. Rozvrh po řádcích.** Číslo řádku v cyklu dvou až sedmi jako stav: u rukou 2 a 3 nic (zasazený cyklus +13,4), u ruky 1 cyklus tří +2,5 až +3,8 tam, kde test sílu nemá. I51. K I50 doplněna kontrola síly proti náhodným dělením zasazeného textu.
+- **7. 10. 2026, po půlnoci. Kolo stránky jako dělení stránek.** Devět jednoduchých dělení stránek do skupin místo devatenácti archů: u rukou 2 a 3 žádné nevyčnívá nad šestnáct náhodných dělení, zasazené kolo o čtyřech polohách test vidí (+2,9 až +5,0). Padá slabě; ruka 1 nerozhodnuta. I50.
 - **7. 10. 2026, v noci. Zdvojený začátek.** „Kde začátek chybí, zdvojil by“ platí pro `o` a `s` (`o` po `-o` desetkrát řidčeji), pro `y` jen u ruky 1, pro `d` nestále; šev má i jiná stejně silná vyhýbání (I47). Viz [zápis](#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou).
 - **7. 10. 2026, v noci. Začátek řádku proti řádku nad sebou.** Vyhýbání platí i na korpusu a u všech rukou (230 stejných místo 434), ale patří prvnímu znaku řádku jako takovému, ne znaku navíc (I46). Viz [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast).
 - **7. 10. 2026, po půlnoci. Osamělé znaky v textu proti skenům.** Mezery změřené z inkoustu na 68 stránkách: nejistá mezera je stejně úzká jako mezera uvnitř slova a osamělý znak stojí zvlášť z obou stran jen v 9 % případů. Značky jako na kole to nejsou (I45). Viz [zápis](#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole).

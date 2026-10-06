@@ -1,0 +1,731 @@
+what the state tells of the next word once the word is known, inside the groups of pages: thousandths of a bit per pair above the null (z) | the same lines scrambled | z of the difference
+
+##### planted in the lines of hands 23: 1959 lines, 19 sheets, 77 pages
+
+  hidden wheel: page by four, nulls 0.0
+    the true grouping              seam in sheet          7075 pairs    27.7 ( +4.8) |    -0.6 ±  5.6 |   +5.0
+    the true grouping              line start in sheet    7075 pairs    -2.6 ( -0.5) |    -0.7 ±  5.2 |   -0.4
+    the true grouping              sheet                  7075 pairs    21.5 ( +4.0) |     0.8 ±  7.0 |   +3.0
+    page by two                    seam in sheet          7075 pairs    22.7 ( +3.7) |    -0.8 ±  6.0 |   +3.9
+    page by two                    line start in sheet    7075 pairs    -5.7 ( -1.0) |    -3.0 ±  4.8 |   -0.6
+    page by two                    sheet                  7075 pairs    16.0 ( +3.4) |    -1.9 ±  4.9 |   +3.7
+    side                           seam in sheet          7075 pairs    22.4 ( +3.5) |     2.0 ±  6.5 |   +3.1
+    side                           line start in sheet    7075 pairs    -6.3 ( -1.1) |    -2.8 ±  6.6 |   -0.5
+    side                           sheet                  7075 pairs     0.5 ( +0.1) |    -2.2 ±  4.8 |   +0.6
+    sheet by two                   seam in sheet          7075 pairs    16.2 ( +2.6) |     0.1 ±  4.5 |   +3.5
+    sheet by two                   line start in sheet    7075 pairs    -7.1 ( -1.2) |     0.5 ±  5.1 |   -1.5
+    sheet by two                   sheet                  7075 pairs     1.7 ( +0.4) |     2.2 ±  4.6 |   -0.1
+    sheet by four                  seam in sheet          7075 pairs     3.9 ( +0.7) |     2.0 ±  5.7 |   +0.3
+    sheet by four                  line start in sheet    7075 pairs    -3.4 ( -0.7) |    -3.1 ±  6.2 |   -0.0
+    sheet by four                  sheet                  7075 pairs    -7.0 ( -1.3) |    -0.3 ±  3.4 |   -2.0
+    quire                          seam in sheet          7075 pairs     3.2 ( +0.5) |    -0.1 ±  6.1 |   +0.5
+    quire                          line start in sheet    7075 pairs    -9.8 ( -2.2) |    -1.7 ±  4.1 |   -2.0
+    quire                          sheet                  7075 pairs     4.0 ( +0.5) |    -0.9 ±  7.2 |   +0.7
+    kind of page                   seam in sheet          7075 pairs     8.8 ( +1.5) |     0.9 ±  5.9 |   +1.3
+    kind of page                   line start in sheet    7075 pairs    -6.7 ( -1.4) |    -2.6 ±  5.4 |   -0.8
+    kind of page                   sheet                  7075 pairs    -2.5 ( -0.4) |     2.0 ±  5.3 |   -0.9
+    hand                           seam in sheet          7075 pairs    13.6 ( +2.3) |    -0.6 ±  5.4 |   +2.6
+    hand                           line start in sheet    7075 pairs    -7.5 ( -1.5) |    -2.3 ±  7.2 |   -0.7
+    hand                           sheet                  7075 pairs    -2.1 ( -0.5) |    -1.1 ±  5.3 |   -0.2
+    sheet                          seam in sheet          7075 pairs     2.4 ( +0.6) |    -0.6 ±  4.9 |   +0.6
+    sheet                          line start in sheet    7075 pairs     2.8 ( +0.7) |    -1.9 ±  3.1 |   +1.5
+    sheet                          sheet                  7075 pairs     7.8 ( +1.4) |    -3.7 ±  5.7 |   +2.0
+
+  hidden wheel: page by four, nulls 0.25
+    the true grouping              seam in sheet          7088 pairs    18.4 ( +3.3) |    -0.1 ±  3.8 |   +4.9
+    the true grouping              line start in sheet    7088 pairs    -1.1 ( -0.2) |    -0.5 ±  4.2 |   -0.2
+    the true grouping              sheet                  7088 pairs    19.6 ( +3.4) |     1.0 ±  5.8 |   +3.2
+    page by two                    seam in sheet          7088 pairs    11.6 ( +1.8) |     1.3 ±  5.4 |   +1.9
+    page by two                    line start in sheet    7088 pairs    -1.4 ( -0.3) |    -1.6 ±  4.4 |   +0.0
+    page by two                    sheet                  7088 pairs     9.3 ( +1.9) |     1.0 ±  4.7 |   +1.7
+    side                           seam in sheet          7088 pairs     2.4 ( +0.4) |     0.7 ±  6.4 |   +0.3
+    side                           line start in sheet    7088 pairs    -0.1 ( -0.0) |    -2.4 ±  7.4 |   +0.3
+    side                           sheet                  7088 pairs     7.6 ( +1.5) |     1.1 ±  4.3 |   +1.5
+    sheet by two                   seam in sheet          7088 pairs     4.2 ( +0.6) |     1.1 ±  6.0 |   +0.5
+    sheet by two                   line start in sheet    7088 pairs    -4.0 ( -0.7) |     2.5 ±  6.7 |   -1.0
+    sheet by two                   sheet                  7088 pairs    -2.3 ( -0.5) |    -1.1 ±  5.3 |   -0.2
+    sheet by four                  seam in sheet          7088 pairs    12.9 ( +2.2) |    -0.3 ±  5.8 |   +2.2
+    sheet by four                  line start in sheet    7088 pairs     3.8 ( +0.7) |     0.5 ±  5.7 |   +0.6
+    sheet by four                  sheet                  7088 pairs    -0.8 ( -0.2) |    -0.7 ±  5.9 |   -0.0
+    quire                          seam in sheet          7088 pairs     7.5 ( +1.3) |     1.1 ±  6.8 |   +0.9
+    quire                          line start in sheet    7088 pairs     1.2 ( +0.2) |    -2.5 ±  4.1 |   +0.9
+    quire                          sheet                  7088 pairs    -2.9 ( -0.4) |     3.4 ±  5.8 |   -1.1
+    kind of page                   seam in sheet          7088 pairs     7.8 ( +1.4) |     0.3 ±  6.2 |   +1.2
+    kind of page                   line start in sheet    7088 pairs     0.4 ( +0.1) |    -1.8 ±  5.2 |   +0.4
+    kind of page                   sheet                  7088 pairs     0.8 ( +0.1) |     1.5 ±  5.8 |   -0.1
+    hand                           seam in sheet          7088 pairs     8.4 ( +1.4) |    -1.2 ±  6.6 |   +1.5
+    hand                           line start in sheet    7088 pairs     2.1 ( +0.4) |    -1.3 ±  4.7 |   +0.7
+    hand                           sheet                  7088 pairs    -5.6 ( -1.2) |     0.3 ±  4.3 |   -1.4
+    sheet                          seam in sheet          7088 pairs     4.8 ( +1.1) |    -0.1 ±  5.2 |   +1.0
+    sheet                          line start in sheet    7088 pairs     0.6 ( +0.2) |    -0.3 ±  3.8 |   +0.2
+    sheet                          sheet                  7088 pairs     1.2 ( +0.2) |     0.4 ±  4.6 |   +0.2
+
+  hidden wheel: random, nulls 0.0
+    the true grouping              seam in sheet          6967 pairs    24.6 ( +4.6) |    -0.5 ±  6.1 |   +4.1
+    the true grouping              line start in sheet    6967 pairs     5.5 ( +1.1) |     0.5 ±  4.1 |   +1.2
+    the true grouping              sheet                  6967 pairs    19.2 ( +3.7) |     5.5 ±  5.0 |   +2.7
+    page by two                    seam in sheet          6967 pairs    13.6 ( +2.3) |    -0.6 ±  6.9 |   +2.1
+    page by two                    line start in sheet    6967 pairs     3.3 ( +0.6) |     0.4 ±  5.1 |   +0.6
+    page by two                    sheet                  6967 pairs    -7.9 ( -1.7) |    -1.8 ±  3.8 |   -1.6
+    page by four                   seam in sheet          6967 pairs     3.1 ( +0.6) |    -1.2 ±  6.2 |   +0.7
+    page by four                   line start in sheet    6967 pairs     4.4 ( +1.0) |    -2.4 ±  5.4 |   +1.3
+    page by four                   sheet                  6967 pairs    -1.8 ( -0.3) |    -4.2 ±  5.3 |   +0.5
+    side                           seam in sheet          6967 pairs    12.5 ( +2.0) |    -1.0 ±  5.9 |   +2.3
+    side                           line start in sheet    6967 pairs     8.6 ( +1.6) |     0.6 ±  5.2 |   +1.5
+    side                           sheet                  6967 pairs    -1.4 ( -0.3) |     1.5 ±  3.8 |   -0.8
+    sheet by two                   seam in sheet          6967 pairs     8.6 ( +1.3) |     3.2 ±  6.0 |   +0.9
+    sheet by two                   line start in sheet    6967 pairs     2.0 ( +0.3) |    -0.4 ±  3.4 |   +0.7
+    sheet by two                   sheet                  6967 pairs    -6.9 ( -1.4) |    -1.0 ±  5.1 |   -1.2
+    sheet by four                  seam in sheet          6967 pairs     2.0 ( +0.3) |     0.4 ±  7.1 |   +0.2
+    sheet by four                  line start in sheet    6967 pairs     2.3 ( +0.4) |     0.1 ±  5.9 |   +0.4
+    sheet by four                  sheet                  6967 pairs    -3.1 ( -0.5) |     0.9 ±  5.6 |   -0.7
+    quire                          seam in sheet          6967 pairs     4.9 ( +0.9) |    -0.0 ±  3.7 |   +1.3
+    quire                          line start in sheet    6967 pairs    -1.5 ( -0.3) |     0.5 ±  6.3 |   -0.3
+    quire                          sheet                  6967 pairs    10.1 ( +1.3) |    11.8 ±  6.3 |   -0.3
+    kind of page                   seam in sheet          6967 pairs     6.4 ( +1.1) |    -1.6 ±  4.4 |   +1.8
+    kind of page                   line start in sheet    6967 pairs     2.2 ( +0.4) |     1.1 ±  5.2 |   +0.2
+    kind of page                   sheet                  6967 pairs    13.0 ( +2.0) |     8.9 ±  5.6 |   +0.7
+    hand                           seam in sheet          6967 pairs     8.2 ( +1.4) |     1.7 ±  6.2 |   +1.1
+    hand                           line start in sheet    6967 pairs     4.4 ( +0.8) |     0.9 ±  6.7 |   +0.5
+    hand                           sheet                  6967 pairs     3.6 ( +0.8) |    -0.4 ±  5.2 |   +0.8
+    sheet                          seam in sheet          6967 pairs     6.7 ( +1.4) |     1.5 ±  4.4 |   +1.2
+    sheet                          line start in sheet    6967 pairs     1.5 ( +0.4) |    -0.3 ±  3.1 |   +0.6
+    sheet                          sheet                  6967 pairs     9.9 ( +1.7) |     3.1 ±  4.7 |   +1.4
+
+  hidden wheel: random, nulls 0.25
+    the true grouping              seam in sheet          7114 pairs    17.2 ( +3.2) |     1.6 ±  5.4 |   +2.9
+    the true grouping              line start in sheet    7114 pairs    -2.1 ( -0.4) |     4.8 ±  5.5 |   -1.3
+    the true grouping              sheet                  7114 pairs    13.9 ( +2.4) |     0.8 ±  4.9 |   +2.7
+    page by two                    seam in sheet          7114 pairs     9.8 ( +1.7) |    -1.1 ±  5.2 |   +2.1
+    page by two                    line start in sheet    7114 pairs    -0.3 ( -0.1) |     0.3 ±  5.9 |   -0.1
+    page by two                    sheet                  7114 pairs    -1.1 ( -0.2) |     1.8 ±  5.3 |   -0.5
+    page by four                   seam in sheet          7114 pairs     6.1 ( +1.2) |    -0.2 ±  5.2 |   +1.2
+    page by four                   line start in sheet    7114 pairs    -2.4 ( -0.5) |     0.9 ±  5.7 |   -0.6
+    page by four                   sheet                  7114 pairs    -5.3 ( -0.9) |    -0.8 ±  5.2 |   -0.9
+    side                           seam in sheet          7114 pairs    12.4 ( +2.1) |     2.8 ±  6.1 |   +1.6
+    side                           line start in sheet    7114 pairs    11.6 ( +2.1) |     2.9 ±  5.5 |   +1.6
+    side                           sheet                  7114 pairs    -1.3 ( -0.3) |     1.4 ±  6.0 |   -0.4
+    sheet by two                   seam in sheet          7114 pairs     6.4 ( +1.1) |     4.8 ±  5.1 |   +0.3
+    sheet by two                   line start in sheet    7114 pairs     4.9 ( +0.9) |     3.1 ±  5.5 |   +0.3
+    sheet by two                   sheet                  7114 pairs     5.1 ( +1.1) |     0.2 ±  4.8 |   +1.0
+    sheet by four                  seam in sheet          7114 pairs     6.8 ( +1.2) |     3.2 ±  4.3 |   +0.8
+    sheet by four                  line start in sheet    7114 pairs     0.6 ( +0.1) |     0.3 ±  4.6 |   +0.1
+    sheet by four                  sheet                  7114 pairs    13.9 ( +2.6) |    -0.1 ±  6.4 |   +2.2
+    quire                          seam in sheet          7114 pairs     7.1 ( +1.3) |    -1.3 ±  6.5 |   +1.3
+    quire                          line start in sheet    7114 pairs     3.2 ( +0.6) |     1.8 ±  5.0 |   +0.3
+    quire                          sheet                  7114 pairs    11.3 ( +1.4) |     4.4 ±  6.7 |   +1.0
+    kind of page                   seam in sheet          7114 pairs     4.8 ( +0.9) |     1.5 ±  6.0 |   +0.5
+    kind of page                   line start in sheet    7114 pairs    -3.6 ( -0.6) |     2.2 ±  5.3 |   -1.1
+    kind of page                   sheet                  7114 pairs    14.7 ( +2.5) |     4.5 ±  4.9 |   +2.1
+    hand                           seam in sheet          7114 pairs    12.2 ( +2.0) |    -0.1 ±  3.3 |   +3.7
+    hand                           line start in sheet    7114 pairs    10.1 ( +1.8) |     0.5 ±  4.6 |   +2.1
+    hand                           sheet                  7114 pairs     4.6 ( +1.0) |     3.0 ±  5.3 |   +0.3
+    sheet                          seam in sheet          7114 pairs    10.7 ( +2.7) |    -0.1 ±  4.2 |   +2.5
+    sheet                          line start in sheet    7114 pairs    -3.4 ( -0.9) |     0.5 ±  3.7 |   -1.1
+    sheet                          sheet                  7114 pairs    15.6 ( +2.6) |     2.5 ±  5.4 |   +2.4
+
+##### planted in the lines of hands 1: 1250 lines, 27 sheets, 112 pages
+
+  hidden wheel: page by four, nulls 0.0
+    the true grouping              seam in sheet          2510 pairs    16.8 ( +2.2) |     5.8 ±  9.4 |   +1.2
+    the true grouping              line start in sheet    2510 pairs     0.1 ( +0.0) |    -3.9 ±  6.4 |   +0.6
+    the true grouping              sheet                  2510 pairs    19.6 ( +2.2) |     2.3 ±  8.5 |   +2.0
+    page by two                    seam in sheet          2510 pairs    17.1 ( +2.0) |     0.2 ±  6.9 |   +2.4
+    page by two                    line start in sheet    2510 pairs    -0.8 ( -0.1) |    -3.1 ±  6.9 |   +0.3
+    page by two                    sheet                  2510 pairs    10.1 ( +1.5) |     0.5 ±  7.0 |   +1.4
+    side                           seam in sheet          2510 pairs    10.7 ( +1.4) |     4.5 ±  8.8 |   +0.7
+    side                           line start in sheet    2510 pairs     2.3 ( +0.3) |    -6.0 ±  6.7 |   +1.2
+    side                           sheet                  2510 pairs     6.6 ( +0.9) |     0.7 ±  6.9 |   +0.8
+    sheet by two                   seam in sheet          2510 pairs     0.1 ( +0.0) |    -3.7 ±  7.5 |   +0.5
+    sheet by two                   line start in sheet    2510 pairs    -6.2 ( -0.8) |    -2.2 ±  8.3 |   -0.5
+    sheet by two                   sheet                  2510 pairs    14.5 ( +1.9) |     3.7 ±  5.4 |   +2.0
+    sheet by four                  seam in sheet          2510 pairs     2.0 ( +0.3) |     2.7 ±  7.5 |   -0.1
+    sheet by four                  line start in sheet    2510 pairs    -5.0 ( -0.7) |    -3.8 ±  8.2 |   -0.1
+    sheet by four                  sheet                  2510 pairs    26.6 ( +2.9) |     2.6 ±  8.6 |   +2.8
+    quire                          seam in sheet          2510 pairs     9.7 ( +1.6) |     1.4 ±  4.7 |   +1.8
+    quire                          line start in sheet    2510 pairs   -11.0 ( -1.9) |    -3.3 ±  6.9 |   -1.1
+    quire                          sheet                  2510 pairs     1.8 ( +0.2) |    -3.3 ±  7.3 |   +0.7
+    kind of page                   seam in sheet          2510 pairs     9.3 ( +1.2) |     3.0 ±  6.3 |   +1.0
+    kind of page                   line start in sheet    2510 pairs     7.3 ( +0.8) |    -4.1 ±  7.6 |   +1.5
+    kind of page                   sheet                  2510 pairs    -4.0 ( -0.5) |     3.8 ±  5.8 |   -1.3
+    hand                           seam in sheet          2510 pairs    10.0 ( +1.1) |     2.8 ±  7.1 |   +1.0
+    hand                           line start in sheet    2510 pairs     0.6 ( +0.1) |    -3.2 ±  8.7 |   +0.4
+    hand                           sheet                  2510 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+    sheet                          seam in sheet          2510 pairs     4.6 ( +1.0) |    -0.4 ±  2.6 |   +1.9
+    sheet                          line start in sheet    2510 pairs    -7.1 ( -1.5) |    -3.1 ±  3.4 |   -1.2
+    sheet                          sheet                  2510 pairs    10.9 ( +1.3) |    -1.3 ±  6.9 |   +1.8
+
+  hidden wheel: page by four, nulls 0.25
+    the true grouping              seam in sheet          2531 pairs    -4.7 ( -0.6) |    -2.1 ±  5.9 |   -0.5
+    the true grouping              line start in sheet    2531 pairs     1.6 ( +0.2) |     6.2 ±  8.0 |   -0.6
+    the true grouping              sheet                  2531 pairs    18.3 ( +2.3) |     6.8 ± 10.5 |   +1.1
+    page by two                    seam in sheet          2531 pairs    -1.6 ( -0.2) |    -0.2 ±  5.5 |   -0.2
+    page by two                    line start in sheet    2531 pairs     0.6 ( +0.1) |     1.8 ±  7.7 |   -0.2
+    page by two                    sheet                  2531 pairs    -9.0 ( -1.2) |    -1.9 ±  5.8 |   -1.2
+    side                           seam in sheet          2531 pairs     6.7 ( +0.8) |    -1.7 ± 10.1 |   +0.8
+    side                           line start in sheet    2531 pairs     1.6 ( +0.2) |     3.3 ±  9.2 |   -0.2
+    side                           sheet                  2531 pairs    -8.4 ( -1.0) |     4.2 ±  6.2 |   -2.0
+    sheet by two                   seam in sheet          2531 pairs    -1.1 ( -0.1) |    -0.2 ±  7.1 |   -0.1
+    sheet by two                   line start in sheet    2531 pairs     0.9 ( +0.1) |     3.5 ± 10.1 |   -0.3
+    sheet by two                   sheet                  2531 pairs     5.7 ( +0.7) |     1.2 ±  6.4 |   +0.7
+    sheet by four                  seam in sheet          2531 pairs    -2.5 ( -0.3) |    -2.7 ±  6.1 |   +0.0
+    sheet by four                  line start in sheet    2531 pairs     0.7 ( +0.1) |     1.5 ±  5.7 |   -0.1
+    sheet by four                  sheet                  2531 pairs    -0.9 ( -0.1) |    -0.3 ±  6.8 |   -0.1
+    quire                          seam in sheet          2531 pairs    -3.1 ( -0.5) |     0.7 ±  5.5 |   -0.7
+    quire                          line start in sheet    2531 pairs    -0.2 ( -0.0) |     0.2 ±  5.2 |   -0.1
+    quire                          sheet                  2531 pairs    14.7 ( +1.8) |    -0.6 ±  8.2 |   +1.9
+    kind of page                   seam in sheet          2531 pairs    18.5 ( +2.3) |     1.9 ± 10.5 |   +1.6
+    kind of page                   line start in sheet    2531 pairs     0.6 ( +0.1) |     0.7 ±  7.2 |   -0.0
+    kind of page                   sheet                  2531 pairs    -5.9 ( -0.7) |    -1.5 ±  7.0 |   -0.6
+    hand                           seam in sheet          2531 pairs    14.1 ( +1.8) |    -0.7 ±  9.6 |   +1.5
+    hand                           line start in sheet    2531 pairs    -3.4 ( -0.4) |     2.9 ±  7.9 |   -0.8
+    hand                           sheet                  2531 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+    sheet                          seam in sheet          2531 pairs    -2.3 ( -0.6) |    -1.4 ±  3.4 |   -0.3
+    sheet                          line start in sheet    2531 pairs    -3.9 ( -0.9) |     0.6 ±  5.1 |   -0.9
+    sheet                          sheet                  2531 pairs    10.3 ( +1.1) |     3.3 ±  6.8 |   +1.0
+
+  hidden wheel: random, nulls 0.0
+    the true grouping              seam in sheet          2560 pairs    19.2 ( +2.7) |     0.5 ±  7.6 |   +2.5
+    the true grouping              line start in sheet    2560 pairs    -3.4 ( -0.4) |    -1.3 ±  6.9 |   -0.3
+    the true grouping              sheet                  2560 pairs    22.6 ( +2.5) |     2.3 ±  7.6 |   +2.7
+    page by two                    seam in sheet          2560 pairs     6.6 ( +0.8) |    -0.8 ±  7.3 |   +1.0
+    page by two                    line start in sheet    2560 pairs     2.4 ( +0.3) |    -2.6 ±  8.6 |   +0.6
+    page by two                    sheet                  2560 pairs    -8.3 ( -1.2) |    -5.3 ±  7.3 |   -0.4
+    page by four                   seam in sheet          2560 pairs     8.2 ( +1.2) |    -0.9 ±  6.6 |   +1.4
+    page by four                   line start in sheet    2560 pairs    -3.2 ( -0.4) |     1.2 ±  6.6 |   -0.7
+    page by four                   sheet                  2560 pairs   -22.5 ( -2.4) |    -6.6 ±  5.6 |   -2.9
+    side                           seam in sheet          2560 pairs     9.6 ( +1.2) |    -0.8 ±  9.1 |   +1.1
+    side                           line start in sheet    2560 pairs   -11.4 ( -1.6) |    -2.0 ±  8.0 |   -1.2
+    side                           sheet                  2560 pairs   -16.6 ( -2.4) |    -3.8 ±  6.8 |   -1.9
+    sheet by two                   seam in sheet          2560 pairs     8.3 ( +1.0) |    -2.1 ±  9.0 |   +1.2
+    sheet by two                   line start in sheet    2560 pairs   -11.4 ( -1.5) |    -0.2 ±  5.9 |   -1.9
+    sheet by two                   sheet                  2560 pairs     6.3 ( +0.9) |     1.2 ±  4.9 |   +1.0
+    sheet by four                  seam in sheet          2560 pairs     3.1 ( +0.4) |     3.4 ± 11.3 |   -0.0
+    sheet by four                  line start in sheet    2560 pairs    -2.1 ( -0.3) |     2.2 ±  5.3 |   -0.8
+    sheet by four                  sheet                  2560 pairs    -8.2 ( -0.9) |    -1.3 ±  8.4 |   -0.8
+    quire                          seam in sheet          2560 pairs    17.1 ( +2.9) |    -0.6 ±  4.9 |   +3.6
+    quire                          line start in sheet    2560 pairs    10.7 ( +1.9) |     1.7 ±  4.3 |   +2.1
+    quire                          sheet                  2560 pairs     6.2 ( +0.7) |     2.0 ±  8.7 |   +0.5
+    kind of page                   seam in sheet          2560 pairs    13.7 ( +1.7) |    -3.0 ± 12.2 |   +1.4
+    kind of page                   line start in sheet    2560 pairs     7.8 ( +0.9) |     2.2 ±  7.8 |   +0.7
+    kind of page                   sheet                  2560 pairs    12.1 ( +1.6) |    -4.5 ±  7.4 |   +2.2
+    hand                           seam in sheet          2560 pairs    14.4 ( +1.7) |     0.2 ±  8.9 |   +1.6
+    hand                           line start in sheet    2560 pairs     2.3 ( +0.3) |     0.6 ±  8.9 |   +0.2
+    hand                           sheet                  2560 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+    sheet                          seam in sheet          2560 pairs     7.2 ( +1.7) |    -0.1 ±  3.5 |   +2.1
+    sheet                          line start in sheet    2560 pairs    -2.8 ( -0.6) |    -0.0 ±  3.6 |   -0.8
+    sheet                          sheet                  2560 pairs    -1.8 ( -0.2) |     2.2 ±  5.6 |   -0.7
+
+  hidden wheel: random, nulls 0.25
+    the true grouping              seam in sheet          2533 pairs    -0.7 ( -0.1) |     1.7 ±  7.5 |   -0.3
+    the true grouping              line start in sheet    2533 pairs    -0.9 ( -0.1) |     2.6 ±  7.5 |   -0.5
+    the true grouping              sheet                  2533 pairs    -3.4 ( -0.4) |    -5.5 ± 10.2 |   +0.2
+    page by two                    seam in sheet          2533 pairs   -27.5 ( -3.3) |    -0.3 ±  8.0 |   -3.4
+    page by two                    line start in sheet    2533 pairs   -15.0 ( -1.8) |     1.1 ±  7.5 |   -2.1
+    page by two                    sheet                  2533 pairs    13.1 ( +1.9) |     0.5 ±  6.2 |   +2.0
+    page by four                   seam in sheet          2533 pairs   -22.1 ( -3.1) |     2.7 ±  5.9 |   -4.2
+    page by four                   line start in sheet    2533 pairs    -1.5 ( -0.2) |    -1.0 ±  6.8 |   -0.1
+    page by four                   sheet                  2533 pairs     9.3 ( +1.1) |    -0.7 ±  7.9 |   +1.3
+    side                           seam in sheet          2533 pairs   -23.2 ( -2.8) |     2.0 ±  9.2 |   -2.7
+    side                           line start in sheet    2533 pairs    -5.4 ( -0.7) |    -3.8 ±  6.5 |   -0.2
+    side                           sheet                  2533 pairs    -3.3 ( -0.5) |    -0.8 ±  8.2 |   -0.3
+    sheet by two                   seam in sheet          2533 pairs    -8.7 ( -1.2) |    -0.1 ±  9.7 |   -0.9
+    sheet by two                   line start in sheet    2533 pairs    -0.4 ( -0.1) |    -1.2 ±  7.9 |   +0.1
+    sheet by two                   sheet                  2533 pairs     7.9 ( +1.1) |     2.6 ± 10.3 |   +0.5
+    sheet by four                  seam in sheet          2533 pairs    -6.4 ( -0.9) |    -0.6 ±  8.2 |   -0.7
+    sheet by four                  line start in sheet    2533 pairs     6.6 ( +0.9) |     2.8 ±  6.9 |   +0.5
+    sheet by four                  sheet                  2533 pairs     8.1 ( +1.0) |    -2.6 ±  7.9 |   +1.4
+    quire                          seam in sheet          2533 pairs    -1.0 ( -0.2) |     0.5 ±  5.4 |   -0.3
+    quire                          line start in sheet    2533 pairs    -0.3 ( -0.0) |    -0.5 ±  5.2 |   +0.0
+    quire                          sheet                  2533 pairs     2.4 ( +0.3) |    -9.1 ±  8.9 |   +1.3
+    kind of page                   seam in sheet          2533 pairs   -12.4 ( -1.5) |     0.6 ±  6.6 |   -2.0
+    kind of page                   line start in sheet    2533 pairs    -2.0 ( -0.3) |    -3.1 ±  8.1 |   +0.1
+    kind of page                   sheet                  2533 pairs     0.4 ( +0.0) |     4.9 ±  4.8 |   -0.9
+    hand                           seam in sheet          2533 pairs   -18.8 ( -2.3) |     1.0 ±  9.0 |   -2.2
+    hand                           line start in sheet    2533 pairs   -12.2 ( -1.4) |     0.3 ±  7.8 |   -1.6
+    hand                           sheet                  2533 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+    sheet                          seam in sheet          2533 pairs    -0.4 ( -0.1) |    -1.7 ±  3.5 |   +0.4
+    sheet                          line start in sheet    2533 pairs     3.8 ( +1.1) |     1.0 ±  3.3 |   +0.8
+    sheet                          sheet                  2533 pairs     0.1 ( +0.0) |    -5.6 ±  6.4 |   +0.9
+
+##### as written, hands 23: 1959 lines
+  page by two (2)                  seam in sheet          7625 pairs    -0.0 ( -0.0) |     1.8 ±  8.1 |   -0.2
+  page by two (2)                  line start in sheet    7625 pairs     4.3 ( +0.7) |     8.0 ±  6.1 |   -0.6
+  page by two (2)                  sheet                  7625 pairs     4.2 ( +0.9) |     1.5 ±  3.2 |   +0.8
+  page by four (4)                 seam in sheet          7625 pairs     0.6 ( +0.1) |    -1.9 ±  7.3 |   +0.3
+  page by four (4)                 line start in sheet    7625 pairs     0.6 ( +0.1) |     7.2 ±  4.1 |   -1.6
+  page by four (4)                 sheet                  7625 pairs     5.2 ( +0.9) |     5.7 ±  4.7 |   -0.1
+  side (2)                         seam in sheet          7625 pairs     3.6 ( +0.6) |    -2.1 ±  6.1 |   +0.9
+  side (2)                         line start in sheet    7625 pairs     7.7 ( +1.3) |     6.5 ±  6.0 |   +0.2
+  side (2)                         sheet                  7625 pairs     4.7 ( +1.1) |     2.8 ±  5.1 |   +0.4
+  sheet by two (2)                 seam in sheet          7625 pairs     2.4 ( +0.4) |     0.4 ±  6.0 |   +0.3
+  sheet by two (2)                 line start in sheet    7625 pairs     8.6 ( +1.5) |     8.7 ±  5.7 |   -0.0
+  sheet by two (2)                 sheet                  7625 pairs    -1.5 ( -0.3) |     4.9 ±  6.6 |   -1.0
+  sheet by four (4)                seam in sheet          7625 pairs     5.5 ( +0.9) |    -2.3 ±  4.6 |   +1.7
+  sheet by four (4)                line start in sheet    7625 pairs     6.7 ( +1.3) |     4.6 ±  4.4 |   +0.5
+  sheet by four (4)                sheet                  7625 pairs    20.3 ( +3.4) |    12.3 ±  5.8 |   +1.4
+  quire (9)                        seam in sheet          7625 pairs     0.2 ( +0.0) |    -2.0 ±  4.9 |   +0.4
+  quire (9)                        line start in sheet    7625 pairs    -1.1 ( -0.2) |     2.2 ±  4.3 |   -0.8
+  quire (9)                        sheet                  7625 pairs    56.3 ( +7.7) |    41.6 ±  6.5 |   +2.3
+  kind of page (5)                 seam in sheet          7625 pairs     0.6 ( +0.1) |    -0.7 ±  4.7 |   +0.3
+  kind of page (5)                 line start in sheet    7625 pairs     0.9 ( +0.2) |     1.1 ±  5.5 |   -0.0
+  kind of page (5)                 sheet                  7625 pairs    55.8 ( +9.5) |    49.7 ±  6.1 |   +1.0
+  hand (2)                         seam in sheet          7625 pairs     7.5 ( +1.1) |     0.4 ±  6.8 |   +1.0
+  hand (2)                         line start in sheet    7625 pairs    -1.2 ( -0.2) |     7.3 ±  5.1 |   -1.6
+  hand (2)                         sheet                  7625 pairs    23.8 ( +4.6) |    28.1 ±  4.8 |   -0.9
+  sheet (19)                       seam in sheet          7625 pairs     0.5 ( +0.1) |    -0.6 ±  3.6 |   +0.3
+  sheet (19)                       line start in sheet    7625 pairs     1.8 ( +0.4) |    -2.0 ±  3.8 |   +1.0
+  sheet (19)                       sheet                  7625 pairs    53.8 ( +8.0) |    41.8 ±  6.4 |   +1.9
+  random four, 1                   seam in sheet          7625 pairs     5.6 ( +1.0) |    -1.0 ±  5.9 |   +1.1
+  random four, 1                   line start in sheet    7625 pairs     6.3 ( +1.1) |     6.6 ±  5.2 |   -0.0
+  random four, 1                   sheet                  7625 pairs    23.3 ( +3.6) |    15.9 ±  5.0 |   +1.5
+  random four, 2                   seam in sheet          7625 pairs     8.1 ( +1.4) |     1.7 ±  4.3 |   +1.5
+  random four, 2                   line start in sheet    7625 pairs     1.4 ( +0.2) |     5.6 ±  4.9 |   -0.9
+  random four, 2                   sheet                  7625 pairs    34.8 ( +6.8) |    29.0 ±  4.3 |   +1.3
+  random four, 3                   seam in sheet          7625 pairs    -3.2 ( -0.6) |     0.6 ±  6.0 |   -0.6
+  random four, 3                   line start in sheet    7625 pairs     3.7 ( +0.7) |     4.0 ±  4.2 |   -0.1
+  random four, 3                   sheet                  7625 pairs    22.9 ( +4.0) |    20.1 ±  6.8 |   +0.4
+  random four, 4                   seam in sheet          7625 pairs     4.9 ( +0.8) |    -0.7 ±  5.4 |   +1.0
+  random four, 4                   line start in sheet    7625 pairs     7.3 ( +1.3) |     3.2 ±  6.2 |   +0.7
+  random four, 4                   sheet                  7625 pairs    17.3 ( +3.1) |    15.3 ±  3.7 |   +0.5
+  random four, 5                   seam in sheet          7625 pairs    11.0 ( +1.9) |    -0.0 ±  5.9 |   +1.9
+  random four, 5                   line start in sheet    7625 pairs     3.5 ( +0.6) |     6.5 ±  5.9 |   -0.5
+  random four, 5                   sheet                  7625 pairs    11.6 ( +1.9) |    21.0 ±  8.2 |   -1.2
+  random four, 6                   seam in sheet          7625 pairs    -0.9 ( -0.2) |    -1.2 ±  5.7 |   +0.1
+  random four, 6                   line start in sheet    7625 pairs     1.4 ( +0.3) |     2.8 ±  4.6 |   -0.3
+  random four, 6                   sheet                  7625 pairs    25.5 ( +4.2) |    30.3 ±  5.7 |   -0.8
+  random four, 7                   seam in sheet          7625 pairs    -2.6 ( -0.4) |     0.4 ±  5.0 |   -0.6
+  random four, 7                   line start in sheet    7625 pairs     7.0 ( +1.3) |     5.0 ±  5.7 |   +0.3
+  random four, 7                   sheet                  7625 pairs    43.9 ( +7.4) |    30.7 ±  5.2 |   +2.5
+  random four, 8                   seam in sheet          7625 pairs    -0.7 ( -0.1) |    -1.7 ±  5.1 |   +0.2
+  random four, 8                   line start in sheet    7625 pairs     0.4 ( +0.1) |     6.3 ±  5.2 |   -1.1
+  random four, 8                   sheet                  7625 pairs    23.4 ( +4.3) |    26.8 ±  6.4 |   -0.5
+  random four, 9                   seam in sheet          7625 pairs     4.3 ( +0.7) |     1.1 ±  5.5 |   +0.6
+  random four, 9                   line start in sheet    7625 pairs     4.1 ( +0.7) |     5.2 ±  5.2 |   -0.2
+  random four, 9                   sheet                  7625 pairs    19.3 ( +3.0) |    20.3 ±  5.7 |   -0.2
+  random four, 10                  seam in sheet          7625 pairs     3.7 ( +0.7) |    -0.1 ±  5.4 |   +0.7
+  random four, 10                  line start in sheet    7625 pairs     2.5 ( +0.4) |     5.6 ±  5.3 |   -0.6
+  random four, 10                  sheet                  7625 pairs    26.4 ( +4.5) |    23.0 ±  6.2 |   +0.6
+  random four, 11                  seam in sheet          7625 pairs     5.1 ( +0.8) |    -0.6 ±  5.5 |   +1.1
+  random four, 11                  line start in sheet    7625 pairs     8.3 ( +1.4) |     4.5 ±  4.8 |   +0.8
+  random four, 11                  sheet                  7625 pairs    17.0 ( +2.7) |    22.5 ±  5.8 |   -1.0
+  random four, 12                  seam in sheet          7625 pairs     3.7 ( +0.6) |     0.1 ±  5.4 |   +0.7
+  random four, 12                  line start in sheet    7625 pairs     5.5 ( +1.0) |     5.8 ±  5.0 |   -0.1
+  random four, 12                  sheet                  7625 pairs    28.9 ( +5.1) |    22.6 ±  7.4 |   +0.9
+  random four, 13                  seam in sheet          7625 pairs    -1.2 ( -0.2) |    -0.0 ±  6.5 |   -0.2
+  random four, 13                  line start in sheet    7625 pairs     8.0 ( +1.4) |     4.1 ±  4.6 |   +0.8
+  random four, 13                  sheet                  7625 pairs    16.4 ( +2.8) |    18.0 ±  5.1 |   -0.3
+  random four, 14                  seam in sheet          7625 pairs     2.2 ( +0.3) |    -0.6 ±  4.9 |   +0.6
+  random four, 14                  line start in sheet    7625 pairs     4.8 ( +0.8) |     5.5 ±  5.1 |   -0.1
+  random four, 14                  sheet                  7625 pairs    23.5 ( +3.9) |    20.0 ±  6.8 |   +0.5
+  random four, 15                  seam in sheet          7625 pairs     7.5 ( +1.3) |     0.3 ±  4.0 |   +1.8
+  random four, 15                  line start in sheet    7625 pairs     3.0 ( +0.5) |     1.6 ±  5.0 |   +0.3
+  random four, 15                  sheet                  7625 pairs    36.3 ( +5.9) |    30.5 ±  5.7 |   +1.0
+  random four, 16                  seam in sheet          7625 pairs    -6.6 ( -1.2) |     0.1 ±  4.1 |   -1.6
+  random four, 16                  line start in sheet    7625 pairs     5.4 ( +0.9) |     6.3 ±  7.9 |   -0.1
+  random four, 16                  sheet                  7625 pairs    33.3 ( +5.7) |    25.2 ±  6.1 |   +1.3
+
+##### as written, hands 1: 1250 lines
+  page by two (2)                  seam in sheet          2744 pairs     7.5 ( +0.9) |     2.7 ±  7.9 |   +0.6
+  page by two (2)                  line start in sheet    2744 pairs    10.5 ( +1.3) |     0.0 ± 10.2 |   +1.0
+  page by two (2)                  sheet                  2744 pairs    -9.1 ( -1.2) |     2.3 ±  5.1 |   -2.2
+  page by four (4)                 seam in sheet          2744 pairs    11.9 ( +1.5) |    -1.7 ±  5.9 |   +2.3
+  page by four (4)                 line start in sheet    2744 pairs     1.2 ( +0.2) |     0.4 ±  7.6 |   +0.1
+  page by four (4)                 sheet                  2744 pairs    -5.1 ( -0.5) |     1.8 ±  7.8 |   -0.9
+  side (2)                         seam in sheet          2744 pairs     5.7 ( +0.7) |    -0.5 ±  8.0 |   +0.8
+  side (2)                         line start in sheet    2744 pairs    -1.2 ( -0.1) |     3.6 ±  7.2 |   -0.7
+  side (2)                         sheet                  2744 pairs    -8.8 ( -1.2) |    -0.1 ±  5.1 |   -1.7
+  sheet by two (2)                 seam in sheet          2744 pairs     9.9 ( +1.2) |     3.2 ±  9.2 |   +0.7
+  sheet by two (2)                 line start in sheet    2744 pairs     8.0 ( +1.0) |     4.7 ±  8.1 |   +0.4
+  sheet by two (2)                 sheet                  2744 pairs     6.8 ( +0.8) |    -1.0 ±  6.8 |   +1.1
+  sheet by four (4)                seam in sheet          2744 pairs    -4.7 ( -0.6) |     1.0 ±  7.7 |   -0.7
+  sheet by four (4)                line start in sheet    2744 pairs    -0.1 ( -0.0) |     1.8 ±  7.3 |   -0.3
+  sheet by four (4)                sheet                  2744 pairs    23.8 ( +2.7) |     1.7 ±  7.5 |   +2.9
+  quire (10)                       seam in sheet          2744 pairs    -0.1 ( -0.0) |     0.2 ±  5.3 |   -0.1
+  quire (10)                       line start in sheet    2744 pairs     5.2 ( +0.8) |     3.6 ±  6.2 |   +0.3
+  quire (10)                       sheet                  2744 pairs    26.7 ( +3.1) |    14.9 ±  9.0 |   +1.3
+  kind of page (3)                 seam in sheet          2744 pairs     2.2 ( +0.2) |     3.9 ±  6.7 |   -0.3
+  kind of page (3)                 line start in sheet    2744 pairs    17.5 ( +2.0) |     3.2 ±  8.2 |   +1.7
+  kind of page (3)                 sheet                  2744 pairs    16.0 ( +1.9) |    17.8 ±  7.5 |   -0.2
+  hand (1)                         seam in sheet          2744 pairs    11.3 ( +1.2) |     4.2 ±  9.2 |   +0.8
+  hand (1)                         line start in sheet    2744 pairs    13.7 ( +1.6) |     2.3 ±  5.7 |   +2.0
+  hand (1)                         sheet                  2744 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+  sheet (27)                       seam in sheet          2744 pairs     1.1 ( +0.2) |    -0.7 ±  6.2 |   +0.3
+  sheet (27)                       line start in sheet    2744 pairs     6.9 ( +1.5) |     1.6 ±  5.1 |   +1.0
+  sheet (27)                       sheet                  2744 pairs    39.8 ( +4.3) |    16.3 ±  8.7 |   +2.7
+  random four, 1                   seam in sheet          2744 pairs    -2.7 ( -0.4) |     2.0 ±  6.9 |   -0.7
+  random four, 1                   line start in sheet    2744 pairs    29.0 ( +4.0) |     1.7 ±  6.3 |   +4.3
+  random four, 1                   sheet                  2744 pairs     2.3 ( +0.3) |    10.4 ± 10.1 |   -0.8
+  random four, 2                   seam in sheet          2744 pairs     3.1 ( +0.4) |     2.5 ±  6.2 |   +0.1
+  random four, 2                   line start in sheet    2744 pairs     9.0 ( +1.1) |     2.0 ±  6.8 |   +1.0
+  random four, 2                   sheet                  2744 pairs    28.8 ( +3.1) |     3.5 ± 10.5 |   +2.4
+  random four, 3                   seam in sheet          2744 pairs     2.5 ( +0.3) |    -0.8 ±  7.2 |   +0.5
+  random four, 3                   line start in sheet    2744 pairs     5.5 ( +0.8) |     0.2 ±  6.0 |   +0.9
+  random four, 3                   sheet                  2744 pairs    17.9 ( +2.0) |     3.8 ±  9.1 |   +1.5
+  random four, 4                   seam in sheet          2744 pairs     4.0 ( +0.5) |     2.2 ±  8.7 |   +0.2
+  random four, 4                   line start in sheet    2744 pairs    25.0 ( +3.6) |     2.7 ±  6.3 |   +3.5
+  random four, 4                   sheet                  2744 pairs    21.4 ( +2.4) |     8.9 ±  8.4 |   +1.5
+  random four, 5                   seam in sheet          2744 pairs     3.6 ( +0.5) |     2.4 ±  9.1 |   +0.1
+  random four, 5                   line start in sheet    2744 pairs     9.6 ( +1.3) |     1.3 ±  6.1 |   +1.4
+  random four, 5                   sheet                  2744 pairs     7.9 ( +1.0) |     1.9 ±  8.7 |   +0.7
+  random four, 6                   seam in sheet          2744 pairs    14.9 ( +1.9) |     2.5 ±  5.8 |   +2.2
+  random four, 6                   line start in sheet    2744 pairs    19.4 ( +2.6) |     4.9 ±  8.9 |   +1.6
+  random four, 6                   sheet                  2744 pairs     1.5 ( +0.2) |     5.3 ±  9.6 |   -0.4
+  random four, 7                   seam in sheet          2744 pairs     6.1 ( +0.7) |    -0.2 ±  6.8 |   +0.9
+  random four, 7                   line start in sheet    2744 pairs    10.7 ( +1.5) |     4.2 ±  6.1 |   +1.1
+  random four, 7                   sheet                  2744 pairs    22.0 ( +2.3) |     5.7 ± 10.0 |   +1.6
+  random four, 8                   seam in sheet          2744 pairs     4.1 ( +0.5) |     5.6 ±  6.0 |   -0.2
+  random four, 8                   line start in sheet    2744 pairs     7.2 ( +1.0) |    -0.4 ±  7.9 |   +1.0
+  random four, 8                   sheet                  2744 pairs    22.2 ( +2.4) |    15.5 ±  8.3 |   +0.8
+  random four, 9                   seam in sheet          2744 pairs     6.0 ( +0.8) |    -1.6 ±  5.8 |   +1.3
+  random four, 9                   line start in sheet    2744 pairs    -3.1 ( -0.4) |    -1.3 ±  6.2 |   -0.3
+  random four, 9                   sheet                  2744 pairs    21.7 ( +2.5) |     1.2 ±  6.8 |   +3.0
+  random four, 10                  seam in sheet          2744 pairs    -7.5 ( -1.0) |     1.0 ±  5.9 |   -1.4
+  random four, 10                  line start in sheet    2744 pairs    16.6 ( +2.1) |     0.4 ±  6.1 |   +2.6
+  random four, 10                  sheet                  2744 pairs    16.5 ( +1.8) |     4.6 ±  7.3 |   +1.6
+  random four, 11                  seam in sheet          2744 pairs     2.7 ( +0.4) |     1.4 ±  6.4 |   +0.2
+  random four, 11                  line start in sheet    2744 pairs     6.0 ( +0.8) |     4.1 ±  8.6 |   +0.2
+  random four, 11                  sheet                  2744 pairs    22.2 ( +2.4) |     4.1 ±  8.8 |   +2.1
+  random four, 12                  seam in sheet          2744 pairs     3.6 ( +0.5) |     0.5 ±  6.8 |   +0.5
+  random four, 12                  line start in sheet    2744 pairs    19.6 ( +2.6) |     3.3 ±  7.7 |   +2.1
+  random four, 12                  sheet                  2744 pairs     4.9 ( +0.5) |     2.1 ±  7.7 |   +0.4
+  random four, 13                  seam in sheet          2744 pairs    -0.3 ( -0.0) |     2.1 ±  7.2 |   -0.3
+  random four, 13                  line start in sheet    2744 pairs    10.0 ( +1.4) |     4.2 ±  4.4 |   +1.3
+  random four, 13                  sheet                  2744 pairs    29.6 ( +3.1) |    12.9 ±  5.9 |   +2.8
+  random four, 14                  seam in sheet          2744 pairs     9.8 ( +1.4) |     0.0 ±  7.8 |   +1.3
+  random four, 14                  line start in sheet    2744 pairs    10.6 ( +1.5) |     3.8 ±  5.9 |   +1.1
+  random four, 14                  sheet                  2744 pairs     7.7 ( +0.9) |     7.1 ±  7.4 |   +0.1
+  random four, 15                  seam in sheet          2744 pairs     3.5 ( +0.4) |     2.7 ±  6.4 |   +0.1
+  random four, 15                  line start in sheet    2744 pairs    17.6 ( +2.3) |     2.8 ±  6.9 |   +2.1
+  random four, 15                  sheet                  2744 pairs    11.8 ( +1.2) |     8.5 ±  9.2 |   +0.4
+  random four, 16                  seam in sheet          2744 pairs    -1.5 ( -0.2) |     2.3 ±  6.6 |   -0.6
+  random four, 16                  line start in sheet    2744 pairs    -2.1 ( -0.3) |     3.4 ±  7.5 |   -0.7
+  random four, 16                  sheet                  2744 pairs    14.8 ( +1.6) |     8.8 ± 10.3 |   +0.6
+
+##### cleaned, hands 23: 1959 lines
+  page by two (2)                  seam in sheet          7573 pairs     2.2 ( +0.3) |     0.3 ±  6.7 |   +0.3
+  page by two (2)                  line start in sheet    7573 pairs     5.3 ( +1.0) |     7.0 ±  4.8 |   -0.4
+  page by two (2)                  sheet                  7573 pairs     3.7 ( +0.8) |     0.7 ±  4.0 |   +0.8
+  page by four (4)                 seam in sheet          7573 pairs     1.8 ( +0.3) |    -0.6 ±  5.2 |   +0.5
+  page by four (4)                 line start in sheet    7573 pairs     1.4 ( +0.3) |     6.5 ±  4.6 |   -1.1
+  page by four (4)                 sheet                  7573 pairs     4.2 ( +0.7) |     6.3 ±  5.5 |   -0.4
+  side (2)                         seam in sheet          7573 pairs     3.7 ( +0.6) |     0.5 ±  5.4 |   +0.6
+  side (2)                         line start in sheet    7573 pairs     8.1 ( +1.3) |     7.5 ±  5.3 |   +0.1
+  side (2)                         sheet                  7573 pairs     5.0 ( +1.1) |     3.1 ±  4.3 |   +0.4
+  sheet by two (2)                 seam in sheet          7573 pairs     4.4 ( +0.7) |    -0.2 ±  5.0 |   +0.9
+  sheet by two (2)                 line start in sheet    7573 pairs    10.9 ( +1.9) |     7.2 ±  5.0 |   +0.7
+  sheet by two (2)                 sheet                  7573 pairs    -1.0 ( -0.2) |     2.2 ±  5.0 |   -0.6
+  sheet by four (4)                seam in sheet          7573 pairs     5.1 ( +0.8) |    -1.4 ±  7.9 |   +0.8
+  sheet by four (4)                line start in sheet    7573 pairs     8.9 ( +1.6) |     4.0 ±  4.8 |   +1.0
+  sheet by four (4)                sheet                  7573 pairs    20.0 ( +3.2) |    12.3 ±  6.1 |   +1.3
+  quire (9)                        seam in sheet          7573 pairs     1.8 ( +0.3) |    -0.0 ±  4.8 |   +0.4
+  quire (9)                        line start in sheet    7573 pairs    -0.2 ( -0.0) |     3.0 ±  4.2 |   -0.8
+  quire (9)                        sheet                  7573 pairs    57.5 ( +8.3) |    42.5 ±  5.6 |   +2.7
+  kind of page (5)                 seam in sheet          7573 pairs     1.4 ( +0.3) |     0.7 ±  4.6 |   +0.2
+  kind of page (5)                 line start in sheet    7573 pairs     2.4 ( +0.4) |     5.4 ±  5.1 |   -0.6
+  kind of page (5)                 sheet                  7573 pairs    57.3 ( +8.5) |    52.5 ±  4.2 |   +1.1
+  hand (2)                         seam in sheet          7573 pairs     8.8 ( +1.5) |     0.2 ±  6.0 |   +1.4
+  hand (2)                         line start in sheet    7573 pairs    -0.3 ( -0.1) |     6.7 ±  5.7 |   -1.2
+  hand (2)                         sheet                  7573 pairs    25.1 ( +5.2) |    28.3 ±  5.8 |   -0.5
+  sheet (19)                       seam in sheet          7573 pairs    -0.0 ( -0.0) |     1.2 ±  4.2 |   -0.3
+  sheet (19)                       line start in sheet    7573 pairs     3.1 ( +0.6) |    -0.8 ±  3.6 |   +1.1
+  sheet (19)                       sheet                  7573 pairs    54.1 ( +7.7) |    42.1 ±  7.1 |   +1.7
+
+##### cleaned, hands 1: 1249 lines
+  page by two (2)                  seam in sheet          2673 pairs     9.9 ( +1.1) |     4.0 ±  8.0 |   +0.7
+  page by two (2)                  line start in sheet    2673 pairs    10.3 ( +1.2) |     4.5 ±  8.1 |   +0.7
+  page by two (2)                  sheet                  2673 pairs    -7.9 ( -1.1) |     4.8 ±  7.6 |   -1.7
+  page by four (4)                 seam in sheet          2673 pairs    12.1 ( +1.6) |    -0.4 ±  6.0 |   +2.1
+  page by four (4)                 line start in sheet    2673 pairs    -0.1 ( -0.0) |     2.1 ±  6.5 |   -0.3
+  page by four (4)                 sheet                  2673 pairs    -2.2 ( -0.2) |     6.2 ± 10.2 |   -0.8
+  side (2)                         seam in sheet          2673 pairs     5.8 ( +0.7) |    -0.1 ±  7.3 |   +0.8
+  side (2)                         line start in sheet    2673 pairs    -2.8 ( -0.3) |     3.0 ±  7.1 |   -0.8
+  side (2)                         sheet                  2673 pairs    -9.1 ( -1.2) |     1.0 ±  7.7 |   -1.3
+  sheet by two (2)                 seam in sheet          2673 pairs     7.5 ( +0.8) |    -0.6 ±  6.8 |   +1.2
+  sheet by two (2)                 line start in sheet    2673 pairs     5.0 ( +0.6) |     6.1 ±  7.8 |   -0.1
+  sheet by two (2)                 sheet                  2673 pairs     7.9 ( +1.2) |     3.9 ±  7.7 |   +0.5
+  sheet by four (4)                seam in sheet          2673 pairs    -5.6 ( -0.7) |     0.6 ±  7.3 |   -0.8
+  sheet by four (4)                line start in sheet    2673 pairs    -0.5 ( -0.1) |     0.7 ±  7.4 |   -0.2
+  sheet by four (4)                sheet                  2673 pairs    20.0 ( +2.3) |     3.9 ± 10.9 |   +1.5
+  quire (10)                       seam in sheet          2673 pairs     0.6 ( +0.1) |    -1.0 ±  6.8 |   +0.2
+  quire (10)                       line start in sheet    2673 pairs     7.2 ( +1.1) |     1.2 ±  6.2 |   +1.0
+  quire (10)                       sheet                  2673 pairs    29.1 ( +3.0) |    11.6 ± 11.2 |   +1.6
+  kind of page (3)                 seam in sheet          2673 pairs     1.3 ( +0.1) |     2.2 ±  6.5 |   -0.1
+  kind of page (3)                 line start in sheet    2673 pairs    14.3 ( +1.8) |     5.5 ±  8.7 |   +1.0
+  kind of page (3)                 sheet                  2673 pairs    16.5 ( +2.1) |    13.4 ±  6.7 |   +0.5
+  hand (1)                         seam in sheet          2673 pairs    11.1 ( +1.1) |     4.1 ±  7.1 |   +1.0
+  hand (1)                         line start in sheet    2673 pairs    10.9 ( +1.2) |     2.9 ±  9.5 |   +0.8
+  hand (1)                         sheet                  2673 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+  sheet (27)                       seam in sheet          2673 pairs     1.8 ( +0.4) |    -1.4 ±  5.3 |   +0.6
+  sheet (27)                       line start in sheet    2673 pairs     4.2 ( +0.9) |     1.5 ±  5.2 |   +0.5
+  sheet (27)                       sheet                  2673 pairs    35.3 ( +4.4) |    15.2 ±  8.3 |   +2.4
+
+##### cut carefully, hands 23: 1959 lines
+  page by two (2)                  seam in sheet         11892 pairs    16.1 ( +3.2) |     6.2 ±  3.6 |   +2.7
+  page by two (2)                  line start in sheet   11892 pairs     8.5 ( +1.8) |     6.8 ±  4.6 |   +0.4
+  page by two (2)                  sheet                 11892 pairs     1.7 ( +0.5) |     3.6 ±  3.7 |   -0.5
+  page by four (4)                 seam in sheet         11892 pairs    15.3 ( +3.5) |     2.7 ±  5.1 |   +2.5
+  page by four (4)                 line start in sheet   11892 pairs     4.4 ( +0.9) |     8.2 ±  4.5 |   -0.8
+  page by four (4)                 sheet                 11892 pairs     9.2 ( +2.2) |     7.1 ±  6.2 |   +0.3
+  side (2)                         seam in sheet         11892 pairs    11.3 ( +2.6) |     2.9 ±  5.8 |   +1.4
+  side (2)                         line start in sheet   11892 pairs     2.6 ( +0.5) |     6.7 ±  4.0 |   -1.0
+  side (2)                         sheet                 11892 pairs     6.6 ( +2.1) |     3.3 ±  4.1 |   +0.8
+  sheet by two (2)                 seam in sheet         11892 pairs    16.9 ( +3.3) |     4.2 ±  6.3 |   +2.0
+  sheet by two (2)                 line start in sheet   11892 pairs     5.9 ( +1.2) |     5.8 ±  6.2 |   +0.0
+  sheet by two (2)                 sheet                 11892 pairs     6.9 ( +1.9) |     8.2 ±  3.5 |   -0.4
+  sheet by four (4)                seam in sheet         11892 pairs    14.0 ( +2.9) |     2.1 ±  4.9 |   +2.4
+  sheet by four (4)                line start in sheet   11892 pairs    13.1 ( +2.6) |     7.0 ±  4.3 |   +1.4
+  sheet by four (4)                sheet                 11892 pairs    18.8 ( +3.7) |    17.8 ±  6.6 |   +0.2
+  quire (9)                        seam in sheet         11892 pairs     7.8 ( +1.6) |     2.8 ±  4.5 |   +1.1
+  quire (9)                        line start in sheet   11892 pairs     7.9 ( +1.8) |     2.8 ±  4.5 |   +1.1
+  quire (9)                        sheet                 11892 pairs    97.8 (+16.6) |    83.9 ±  5.5 |   +2.5
+  kind of page (5)                 seam in sheet         11892 pairs     9.9 ( +2.0) |     3.8 ±  4.7 |   +1.3
+  kind of page (5)                 line start in sheet   11892 pairs     6.6 ( +1.4) |     5.1 ±  4.7 |   +0.3
+  kind of page (5)                 sheet                 11892 pairs    78.6 (+16.1) |    70.8 ±  6.2 |   +1.3
+  hand (2)                         seam in sheet         11892 pairs    17.3 ( +3.3) |     6.1 ±  5.5 |   +2.0
+  hand (2)                         line start in sheet   11892 pairs     5.2 ( +1.1) |     6.6 ±  5.8 |   -0.2
+  hand (2)                         sheet                 11892 pairs    42.9 (+11.2) |    41.4 ±  3.7 |   +0.4
+  sheet (19)                       seam in sheet         11892 pairs     5.1 ( +1.3) |     2.4 ±  4.1 |   +0.7
+  sheet (19)                       line start in sheet   11892 pairs     9.4 ( +2.5) |     0.7 ±  5.0 |   +1.8
+  sheet (19)                       sheet                 11892 pairs   103.2 (+18.2) |    79.2 ±  6.0 |   +4.0
+
+##### cut carefully, hands 1: 1249 lines
+  page by two (2)                  seam in sheet          3811 pairs     4.8 ( +0.6) |    -0.3 ±  7.7 |   +0.7
+  page by two (2)                  line start in sheet    3811 pairs    11.0 ( +1.4) |     4.5 ±  6.7 |   +1.0
+  page by two (2)                  sheet                  3811 pairs     2.0 ( +0.3) |    -3.6 ±  8.3 |   +0.7
+  page by four (4)                 seam in sheet          3811 pairs     5.7 ( +0.8) |     1.8 ±  5.0 |   +0.8
+  page by four (4)                 line start in sheet    3811 pairs     5.4 ( +0.8) |     3.5 ±  6.2 |   +0.3
+  page by four (4)                 sheet                  3811 pairs     7.4 ( +0.9) |     1.1 ±  6.6 |   +1.0
+  side (2)                         seam in sheet          3811 pairs     7.1 ( +0.9) |     3.1 ±  9.2 |   +0.4
+  side (2)                         line start in sheet    3811 pairs     2.2 ( +0.3) |     3.5 ±  6.9 |   -0.2
+  side (2)                         sheet                  3811 pairs     3.2 ( +0.5) |     0.6 ±  8.8 |   +0.3
+  sheet by two (2)                 seam in sheet          3811 pairs    13.8 ( +1.8) |     3.0 ±  5.4 |   +2.0
+  sheet by two (2)                 line start in sheet    3811 pairs    11.6 ( +1.5) |     7.2 ±  8.6 |   +0.5
+  sheet by two (2)                 sheet                  3811 pairs    11.3 ( +1.8) |     7.5 ±  4.8 |   +0.8
+  sheet by four (4)                seam in sheet          3811 pairs     6.8 ( +1.0) |     1.5 ±  6.5 |   +0.8
+  sheet by four (4)                line start in sheet    3811 pairs     7.3 ( +1.0) |     2.4 ±  5.7 |   +0.9
+  sheet by four (4)                sheet                  3811 pairs    13.4 ( +1.6) |     9.0 ±  9.2 |   +0.5
+  quire (10)                       seam in sheet          3811 pairs    -0.4 ( -0.1) |     1.0 ±  5.9 |   -0.2
+  quire (10)                       line start in sheet    3811 pairs     0.8 ( +0.1) |     3.1 ±  7.7 |   -0.3
+  quire (10)                       sheet                  3811 pairs    33.5 ( +3.9) |    25.0 ±  7.8 |   +1.1
+  kind of page (3)                 seam in sheet          3811 pairs     9.5 ( +1.2) |     2.7 ±  5.7 |   +1.2
+  kind of page (3)                 line start in sheet    3811 pairs    10.2 ( +1.3) |     3.1 ±  6.4 |   +1.1
+  kind of page (3)                 sheet                  3811 pairs    22.1 ( +3.3) |    25.6 ±  7.2 |   -0.5
+  hand (1)                         seam in sheet          3811 pairs    18.3 ( +2.0) |     1.7 ±  7.1 |   +2.3
+  hand (1)                         line start in sheet    3811 pairs    17.6 ( +2.2) |     5.5 ±  8.9 |   +1.4
+  hand (1)                         sheet                  3811 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+  sheet (27)                       seam in sheet          3811 pairs     3.3 ( +0.8) |     1.1 ±  3.9 |   +0.5
+  sheet (27)                       line start in sheet    3811 pairs     3.3 ( +0.9) |     1.7 ±  3.3 |   +0.5
+  sheet (27)                       sheet                  3811 pairs    34.3 ( +4.5) |    23.4 ±  8.8 |   +1.2
+
+##### cut loosely, hands 23: 1959 lines
+  page by two (2)                  seam in sheet         12688 pairs    25.5 ( +5.3) |     7.4 ±  5.5 |   +3.3
+  page by two (2)                  line start in sheet   12688 pairs    12.5 ( +2.5) |     7.1 ±  5.3 |   +1.0
+  page by two (2)                  sheet                 12688 pairs     1.9 ( +0.5) |     3.9 ±  4.4 |   -0.4
+  page by four (4)                 seam in sheet         12688 pairs    22.7 ( +4.7) |     3.1 ±  4.8 |   +4.1
+  page by four (4)                 line start in sheet   12688 pairs    12.4 ( +2.5) |     8.0 ±  4.5 |   +1.0
+  page by four (4)                 sheet                 12688 pairs     8.8 ( +1.6) |    10.1 ±  4.1 |   -0.3
+  side (2)                         seam in sheet         12688 pairs    16.2 ( +3.5) |     5.3 ±  5.5 |   +2.0
+  side (2)                         line start in sheet   12688 pairs    11.3 ( +2.4) |     8.1 ±  5.1 |   +0.6
+  side (2)                         sheet                 12688 pairs     7.9 ( +2.0) |     4.9 ±  4.1 |   +0.7
+  sheet by two (2)                 seam in sheet         12688 pairs    21.3 ( +4.1) |     5.4 ±  3.4 |   +4.6
+  sheet by two (2)                 line start in sheet   12688 pairs    11.8 ( +2.4) |     5.5 ±  5.2 |   +1.2
+  sheet by two (2)                 sheet                 12688 pairs     9.9 ( +2.9) |     6.4 ±  4.1 |   +0.8
+  sheet by four (4)                seam in sheet         12688 pairs    18.5 ( +3.8) |     2.9 ±  4.6 |   +3.4
+  sheet by four (4)                line start in sheet   12688 pairs    16.3 ( +3.5) |     7.5 ±  5.1 |   +1.7
+  sheet by four (4)                sheet                 12688 pairs    22.1 ( +4.5) |    16.5 ±  5.1 |   +1.1
+  quire (9)                        seam in sheet         12688 pairs    13.1 ( +2.8) |     3.7 ±  4.5 |   +2.1
+  quire (9)                        line start in sheet   12688 pairs     9.6 ( +2.1) |     4.3 ±  3.8 |   +1.4
+  quire (9)                        sheet                 12688 pairs   101.0 (+20.1) |    83.5 ±  4.9 |   +3.5
+  kind of page (5)                 seam in sheet         12688 pairs    16.3 ( +3.5) |     4.8 ±  4.6 |   +2.5
+  kind of page (5)                 line start in sheet   12688 pairs     7.9 ( +1.7) |     4.1 ±  5.0 |   +0.8
+  kind of page (5)                 sheet                 12688 pairs    78.7 (+15.0) |    67.9 ±  4.8 |   +2.3
+  hand (2)                         seam in sheet         12688 pairs    20.9 ( +4.3) |     5.8 ±  4.1 |   +3.7
+  hand (2)                         line start in sheet   12688 pairs     8.2 ( +1.8) |     7.6 ±  5.4 |   +0.1
+  hand (2)                         sheet                 12688 pairs    45.3 (+12.4) |    37.8 ±  4.3 |   +1.8
+  sheet (19)                       seam in sheet         12688 pairs     8.9 ( +2.5) |     0.7 ±  2.8 |   +3.0
+  sheet (19)                       line start in sheet   12688 pairs     8.6 ( +2.3) |     2.8 ±  3.5 |   +1.6
+  sheet (19)                       sheet                 12688 pairs   109.6 (+19.6) |    77.8 ±  5.6 |   +5.7
+
+##### cut loosely, hands 1: 1249 lines
+  page by two (2)                  seam in sheet          4150 pairs     2.8 ( +0.4) |    -1.7 ±  7.7 |   +0.6
+  page by two (2)                  line start in sheet    4150 pairs    14.8 ( +1.9) |     6.4 ±  8.4 |   +1.0
+  page by two (2)                  sheet                  4150 pairs     3.1 ( +0.4) |     3.4 ±  4.7 |   -0.1
+  page by four (4)                 seam in sheet          4150 pairs    -0.5 ( -0.1) |     1.9 ±  8.4 |   -0.3
+  page by four (4)                 line start in sheet    4150 pairs     4.3 ( +0.7) |     1.0 ±  4.6 |   +0.7
+  page by four (4)                 sheet                  4150 pairs     6.3 ( +0.8) |     5.6 ±  6.7 |   +0.1
+  side (2)                         seam in sheet          4150 pairs     3.6 ( +0.5) |     2.8 ±  7.5 |   +0.1
+  side (2)                         line start in sheet    4150 pairs     8.7 ( +1.2) |     4.4 ±  7.1 |   +0.6
+  side (2)                         sheet                  4150 pairs    -4.4 ( -0.7) |    -1.0 ±  6.3 |   -0.5
+  sheet by two (2)                 seam in sheet          4150 pairs    12.4 ( +1.7) |     6.6 ±  6.5 |   +0.9
+  sheet by two (2)                 line start in sheet    4150 pairs    10.9 ( +1.5) |     5.5 ±  6.4 |   +0.8
+  sheet by two (2)                 sheet                  4150 pairs    15.8 ( +2.3) |     6.6 ±  6.1 |   +1.5
+  sheet by four (4)                seam in sheet          4150 pairs     2.4 ( +0.4) |     0.2 ±  6.0 |   +0.4
+  sheet by four (4)                line start in sheet    4150 pairs    12.2 ( +2.0) |     4.6 ±  5.3 |   +1.4
+  sheet by four (4)                sheet                  4150 pairs    19.2 ( +2.7) |     7.5 ±  6.7 |   +1.8
+  quire (10)                       seam in sheet          4150 pairs     1.2 ( +0.2) |     1.1 ±  4.5 |   +0.0
+  quire (10)                       line start in sheet    4150 pairs     7.3 ( +1.3) |     2.2 ±  5.6 |   +0.9
+  quire (10)                       sheet                  4150 pairs    30.0 ( +3.7) |    23.7 ±  5.1 |   +1.2
+  kind of page (3)                 seam in sheet          4150 pairs     5.0 ( +0.7) |     4.6 ±  8.4 |   +0.0
+  kind of page (3)                 line start in sheet    4150 pairs    10.9 ( +1.6) |     5.9 ±  6.6 |   +0.8
+  kind of page (3)                 sheet                  4150 pairs    29.3 ( +4.0) |    22.0 ±  5.9 |   +1.2
+  hand (1)                         seam in sheet          4150 pairs    14.2 ( +2.0) |     1.0 ±  7.3 |   +1.8
+  hand (1)                         line start in sheet    4150 pairs    20.1 ( +2.6) |     8.2 ±  6.1 |   +1.9
+  hand (1)                         sheet                  4150 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+  sheet (27)                       seam in sheet          4150 pairs     1.9 ( +0.4) |     0.6 ±  4.5 |   +0.3
+  sheet (27)                       line start in sheet    4150 pairs     7.3 ( +2.0) |     2.3 ±  5.4 |   +0.9
+  sheet (27)                       sheet                  4150 pairs    37.9 ( +4.5) |    20.1 ±  8.4 |   +2.1
+
+##### standing words, hands 23: 1959 lines
+  page by two (2)                  seam in sheet          9982 pairs    11.1 ( +2.0) |     2.3 ±  5.8 |   +1.5
+  page by two (2)                  line start in sheet    9982 pairs     3.0 ( +0.6) |     6.2 ±  4.2 |   -0.8
+  page by two (2)                  sheet                  9982 pairs     4.4 ( +1.0) |     2.2 ±  4.7 |   +0.5
+  page by four (4)                 seam in sheet          9982 pairs     7.2 ( +1.5) |    -0.6 ±  4.5 |   +1.7
+  page by four (4)                 line start in sheet    9982 pairs     3.4 ( +0.7) |     6.0 ±  4.8 |   -0.6
+  page by four (4)                 sheet                  9982 pairs     7.3 ( +1.4) |     5.7 ±  4.8 |   +0.3
+  side (2)                         seam in sheet          9982 pairs     7.7 ( +1.6) |    -0.0 ±  5.9 |   +1.3
+  side (2)                         line start in sheet    9982 pairs     6.9 ( +1.4) |     6.5 ±  4.0 |   +0.1
+  side (2)                         sheet                  9982 pairs     7.2 ( +1.6) |     3.5 ±  5.6 |   +0.7
+  sheet by two (2)                 seam in sheet          9982 pairs    14.1 ( +2.5) |     4.5 ±  4.6 |   +2.1
+  sheet by two (2)                 line start in sheet    9982 pairs     3.6 ( +0.7) |     7.6 ±  7.2 |   -0.6
+  sheet by two (2)                 sheet                  9982 pairs     1.8 ( +0.4) |     6.4 ±  4.7 |   -1.0
+  sheet by four (4)                seam in sheet          9982 pairs    10.5 ( +2.1) |     0.9 ±  5.2 |   +1.8
+  sheet by four (4)                line start in sheet    9982 pairs    10.7 ( +2.1) |     6.1 ±  4.8 |   +1.0
+  sheet by four (4)                sheet                  9982 pairs    16.8 ( +3.0) |    15.0 ±  6.2 |   +0.3
+  quire (9)                        seam in sheet          9982 pairs    10.4 ( +2.1) |     2.1 ±  4.3 |   +1.9
+  quire (9)                        line start in sheet    9982 pairs     5.1 ( +1.1) |     6.0 ±  4.2 |   -0.2
+  quire (9)                        sheet                  9982 pairs    61.8 (+10.2) |    49.0 ±  5.7 |   +2.2
+  kind of page (5)                 seam in sheet          9982 pairs    11.7 ( +2.2) |     2.1 ±  3.6 |   +2.7
+  kind of page (5)                 line start in sheet    9982 pairs     5.1 ( +1.1) |     4.3 ±  4.5 |   +0.2
+  kind of page (5)                 sheet                  9982 pairs    56.2 ( +9.2) |    50.3 ±  6.9 |   +0.8
+  hand (2)                         seam in sheet          9982 pairs    16.8 ( +3.1) |     2.1 ±  7.1 |   +2.1
+  hand (2)                         line start in sheet    9982 pairs     3.3 ( +0.6) |     5.1 ±  3.1 |   -0.6
+  hand (2)                         sheet                  9982 pairs    32.3 ( +8.1) |    31.7 ±  5.3 |   +0.1
+  sheet (19)                       seam in sheet          9982 pairs     5.9 ( +1.5) |     0.4 ±  4.7 |   +1.2
+  sheet (19)                       line start in sheet    9982 pairs     9.1 ( +2.2) |     0.5 ±  4.6 |   +1.9
+  sheet (19)                       sheet                  9982 pairs    63.3 (+11.0) |    48.5 ±  6.5 |   +2.3
+  random four, 1                   seam in sheet          9982 pairs    13.7 ( +2.8) |    -0.1 ±  4.9 |   +2.8
+  random four, 1                   line start in sheet    9982 pairs     0.3 ( +0.1) |     6.4 ±  3.8 |   -1.6
+  random four, 1                   sheet                  9982 pairs    31.4 ( +5.6) |    27.3 ±  7.3 |   +0.6
+  random four, 2                   seam in sheet          9982 pairs    14.9 ( +3.0) |     1.4 ±  4.9 |   +2.8
+  random four, 2                   line start in sheet    9982 pairs     6.6 ( +1.4) |     2.8 ±  5.1 |   +0.7
+  random four, 2                   sheet                  9982 pairs    32.6 ( +6.1) |    33.4 ±  5.5 |   -0.1
+  random four, 3                   seam in sheet          9982 pairs    19.6 ( +3.7) |     1.4 ±  3.7 |   +4.9
+  random four, 3                   line start in sheet    9982 pairs    13.8 ( +2.7) |     4.7 ±  4.2 |   +2.2
+  random four, 3                   sheet                  9982 pairs    35.3 ( +6.1) |    26.8 ±  6.6 |   +1.3
+  random four, 4                   seam in sheet          9982 pairs    15.4 ( +2.8) |    -0.4 ±  5.4 |   +2.9
+  random four, 4                   line start in sheet    9982 pairs     7.9 ( +1.5) |     3.7 ±  3.4 |   +1.2
+  random four, 4                   sheet                  9982 pairs    51.0 ( +9.4) |    37.4 ±  5.7 |   +2.4
+  random four, 5                   seam in sheet          9982 pairs    15.7 ( +3.3) |     1.3 ±  5.3 |   +2.7
+  random four, 5                   line start in sheet    9982 pairs    15.8 ( +3.4) |     6.0 ±  4.9 |   +2.0
+  random four, 5                   sheet                  9982 pairs    27.0 ( +5.1) |    26.4 ±  5.5 |   +0.1
+  random four, 6                   seam in sheet          9982 pairs    12.3 ( +2.3) |     0.8 ±  4.5 |   +2.6
+  random four, 6                   line start in sheet    9982 pairs     5.0 ( +0.9) |     3.2 ±  6.0 |   +0.3
+  random four, 6                   sheet                  9982 pairs    39.2 ( +6.6) |    29.7 ±  5.4 |   +1.7
+  random four, 7                   seam in sheet          9982 pairs    15.1 ( +2.8) |     2.3 ±  5.3 |   +2.4
+  random four, 7                   line start in sheet    9982 pairs    -0.4 ( -0.1) |     4.8 ±  3.9 |   -1.3
+  random four, 7                   sheet                  9982 pairs    29.9 ( +5.7) |    21.2 ±  5.3 |   +1.6
+  random four, 8                   seam in sheet          9982 pairs    14.7 ( +3.0) |     1.3 ±  3.6 |   +3.7
+  random four, 8                   line start in sheet    9982 pairs    10.8 ( +2.1) |     3.9 ±  4.3 |   +1.6
+  random four, 8                   sheet                  9982 pairs    45.5 ( +8.5) |    31.3 ±  5.4 |   +2.6
+  random four, 9                   seam in sheet          9982 pairs     9.8 ( +2.1) |     2.6 ±  3.6 |   +2.0
+  random four, 9                   line start in sheet    9982 pairs     4.1 ( +0.8) |     2.9 ±  3.6 |   +0.3
+  random four, 9                   sheet                  9982 pairs    42.4 ( +7.5) |    33.5 ±  5.1 |   +1.7
+  random four, 10                  seam in sheet          9982 pairs    12.4 ( +2.5) |     2.1 ±  5.6 |   +1.8
+  random four, 10                  line start in sheet    9982 pairs     6.5 ( +1.3) |     2.8 ±  4.9 |   +0.8
+  random four, 10                  sheet                  9982 pairs    35.1 ( +7.3) |    33.3 ±  5.1 |   +0.4
+  random four, 11                  seam in sheet          9982 pairs     7.8 ( +1.6) |     2.7 ±  5.5 |   +0.9
+  random four, 11                  line start in sheet    9982 pairs     9.6 ( +2.0) |     6.4 ±  4.5 |   +0.7
+  random four, 11                  sheet                  9982 pairs    22.6 ( +4.4) |    20.5 ±  5.8 |   +0.4
+  random four, 12                  seam in sheet          9982 pairs    17.6 ( +3.2) |     0.4 ±  2.7 |   +6.3
+  random four, 12                  line start in sheet    9982 pairs     6.0 ( +1.1) |     3.3 ±  4.5 |   +0.6
+  random four, 12                  sheet                  9982 pairs    45.4 ( +8.5) |    31.1 ±  5.1 |   +2.8
+  random four, 13                  seam in sheet          9982 pairs    10.7 ( +2.2) |     0.0 ±  4.2 |   +2.5
+  random four, 13                  line start in sheet    9982 pairs     9.2 ( +1.9) |     4.3 ±  3.8 |   +1.3
+  random four, 13                  sheet                  9982 pairs    22.4 ( +4.2) |    18.3 ±  6.8 |   +0.6
+  random four, 14                  seam in sheet          9982 pairs     8.6 ( +1.7) |     1.3 ±  4.8 |   +1.5
+  random four, 14                  line start in sheet    9982 pairs     8.5 ( +1.6) |     4.6 ±  4.9 |   +0.8
+  random four, 14                  sheet                  9982 pairs    19.6 ( +3.4) |    20.0 ±  6.8 |   -0.1
+  random four, 15                  seam in sheet          9982 pairs    11.9 ( +2.3) |     0.9 ±  4.3 |   +2.6
+  random four, 15                  line start in sheet    9982 pairs     5.0 ( +1.0) |     3.9 ±  4.4 |   +0.3
+  random four, 15                  sheet                  9982 pairs    34.0 ( +5.7) |    28.0 ±  5.6 |   +1.1
+  random four, 16                  seam in sheet          9982 pairs    14.3 ( +2.9) |     0.6 ±  4.6 |   +3.0
+  random four, 16                  line start in sheet    9982 pairs     9.2 ( +1.9) |     5.5 ±  5.1 |   +0.7
+  random four, 16                  sheet                  9982 pairs    23.5 ( +4.4) |    16.9 ±  5.0 |   +1.3
+
+##### standing words, hands 1: 1249 lines
+  page by two (2)                  seam in sheet          3708 pairs    10.2 ( +1.6) |    -0.0 ±  8.5 |   +1.2
+  page by two (2)                  line start in sheet    3708 pairs     8.7 ( +1.3) |     7.0 ±  5.6 |   +0.3
+  page by two (2)                  sheet                  3708 pairs    -3.5 ( -0.4) |    -0.8 ±  5.5 |   -0.5
+  page by four (4)                 seam in sheet          3708 pairs     9.5 ( +1.4) |     0.7 ±  4.9 |   +1.8
+  page by four (4)                 line start in sheet    3708 pairs     2.1 ( +0.4) |     2.7 ±  5.2 |   -0.1
+  page by four (4)                 sheet                  3708 pairs    -0.5 ( -0.1) |     2.3 ±  9.4 |   -0.3
+  side (2)                         seam in sheet          3708 pairs     6.7 ( +1.0) |     0.4 ±  7.6 |   +0.8
+  side (2)                         line start in sheet    3708 pairs     5.3 ( +0.7) |     2.7 ±  8.3 |   +0.3
+  side (2)                         sheet                  3708 pairs    -6.4 ( -0.9) |     2.7 ±  5.9 |   -1.5
+  sheet by two (2)                 seam in sheet          3708 pairs    12.7 ( +1.7) |     1.4 ±  5.4 |   +2.1
+  sheet by two (2)                 line start in sheet    3708 pairs    14.7 ( +2.1) |     3.8 ±  6.9 |   +1.6
+  sheet by two (2)                 sheet                  3708 pairs    14.2 ( +2.0) |     4.9 ±  7.4 |   +1.3
+  sheet by four (4)                seam in sheet          3708 pairs     7.7 ( +1.2) |     1.2 ±  4.2 |   +1.6
+  sheet by four (4)                line start in sheet    3708 pairs    15.4 ( +2.5) |     3.4 ±  4.5 |   +2.6
+  sheet by four (4)                sheet                  3708 pairs    15.9 ( +2.1) |     5.9 ±  8.8 |   +1.1
+  quire (10)                       seam in sheet          3708 pairs    -2.4 ( -0.5) |     0.7 ±  5.1 |   -0.6
+  quire (10)                       line start in sheet    3708 pairs     4.4 ( +0.9) |     2.5 ±  3.9 |   +0.5
+  quire (10)                       sheet                  3708 pairs    38.5 ( +5.3) |    23.8 ±  8.4 |   +1.8
+  kind of page (3)                 seam in sheet          3708 pairs     6.5 ( +0.8) |     2.9 ±  6.3 |   +0.6
+  kind of page (3)                 line start in sheet    3708 pairs    11.6 ( +1.6) |     3.0 ±  7.0 |   +1.2
+  kind of page (3)                 sheet                  3708 pairs    19.5 ( +2.4) |    18.3 ±  6.4 |   +0.2
+  hand (1)                         seam in sheet          3708 pairs    14.1 ( +1.6) |     2.6 ±  6.7 |   +1.7
+  hand (1)                         line start in sheet    3708 pairs    17.7 ( +2.2) |     5.8 ±  8.3 |   +1.4
+  hand (1)                         sheet                  3708 pairs     0.0 ( +nan) |     0.0 ±  0.0 |   +nan
+  sheet (27)                       seam in sheet          3708 pairs     1.4 ( +0.4) |    -0.6 ±  3.4 |   +0.6
+  sheet (27)                       line start in sheet    3708 pairs     4.1 ( +1.0) |     1.8 ±  3.7 |   +0.6
+  sheet (27)                       sheet                  3708 pairs    33.9 ( +4.5) |    19.3 ±  7.2 |   +2.0
+  random four, 1                   seam in sheet          3708 pairs    -0.3 ( -0.1) |    -0.1 ±  5.7 |   -0.0
+  random four, 1                   line start in sheet    3708 pairs     6.2 ( +0.9) |     1.8 ±  5.0 |   +0.9
+  random four, 1                   sheet                  3708 pairs    11.1 ( +1.4) |    11.1 ±  6.6 |   -0.0
+  random four, 2                   seam in sheet          3708 pairs    -5.3 ( -0.9) |     1.3 ±  5.3 |   -1.3
+  random four, 2                   line start in sheet    3708 pairs     5.7 ( +0.9) |     2.5 ±  5.4 |   +0.6
+  random four, 2                   sheet                  3708 pairs     6.7 ( +0.8) |     7.7 ±  9.0 |   -0.1
+  random four, 3                   seam in sheet          3708 pairs    -7.1 ( -1.1) |     2.6 ±  5.6 |   -1.7
+  random four, 3                   line start in sheet    3708 pairs    19.4 ( +3.2) |     2.4 ±  7.5 |   +2.3
+  random four, 3                   sheet                  3708 pairs    30.5 ( +3.7) |     8.4 ±  5.4 |   +4.1
+  random four, 4                   seam in sheet          3708 pairs     0.1 ( +0.0) |     0.8 ±  7.4 |   -0.1
+  random four, 4                   line start in sheet    3708 pairs     9.5 ( +1.5) |     3.4 ±  5.3 |   +1.2
+  random four, 4                   sheet                  3708 pairs    45.2 ( +5.5) |    17.2 ±  5.3 |   +5.3
+  random four, 5                   seam in sheet          3708 pairs    -2.2 ( -0.4) |     3.2 ±  5.7 |   -0.9
+  random four, 5                   line start in sheet    3708 pairs    14.1 ( +2.2) |     3.7 ±  5.5 |   +1.9
+  random four, 5                   sheet                  3708 pairs    18.5 ( +2.3) |     4.0 ±  7.5 |   +1.9
+  random four, 6                   seam in sheet          3708 pairs    -0.4 ( -0.1) |     3.7 ±  3.6 |   -1.1
+  random four, 6                   line start in sheet    3708 pairs    14.9 ( +2.5) |     0.1 ±  6.5 |   +2.3
+  random four, 6                   sheet                  3708 pairs    12.5 ( +1.5) |    18.8 ±  8.0 |   -0.8
+  random four, 7                   seam in sheet          3708 pairs     5.1 ( +0.8) |     1.0 ±  5.2 |   +0.8
+  random four, 7                   line start in sheet    3708 pairs     9.5 ( +1.6) |     3.9 ±  5.3 |   +1.1
+  random four, 7                   sheet                  3708 pairs    31.4 ( +4.3) |    13.6 ± 10.9 |   +1.6
+  random four, 8                   seam in sheet          3708 pairs    -2.1 ( -0.3) |     0.6 ±  6.5 |   -0.4
+  random four, 8                   line start in sheet    3708 pairs    10.3 ( +1.6) |     3.1 ±  7.0 |   +1.0
+  random four, 8                   sheet                  3708 pairs    17.1 ( +2.1) |     7.0 ±  7.9 |   +1.3
+  random four, 9                   seam in sheet          3708 pairs     6.1 ( +0.9) |     3.4 ±  4.7 |   +0.6
+  random four, 9                   line start in sheet    3708 pairs    14.1 ( +2.2) |     3.6 ±  6.4 |   +1.6
+  random four, 9                   sheet                  3708 pairs    33.6 ( +4.2) |     7.2 ±  5.5 |   +4.8
+  random four, 10                  seam in sheet          3708 pairs     1.4 ( +0.2) |     1.9 ±  6.5 |   -0.1
+  random four, 10                  line start in sheet    3708 pairs     9.5 ( +1.5) |     7.7 ±  5.9 |   +0.3
+  random four, 10                  sheet                  3708 pairs    16.4 ( +2.1) |     9.4 ±  9.0 |   +0.8
+  random four, 11                  seam in sheet          3708 pairs     9.2 ( +1.6) |     0.7 ±  3.5 |   +2.4
+  random four, 11                  line start in sheet    3708 pairs    10.0 ( +1.4) |     4.3 ±  6.1 |   +0.9
+  random four, 11                  sheet                  3708 pairs    14.2 ( +1.6) |     9.6 ±  7.1 |   +0.6
+  random four, 12                  seam in sheet          3708 pairs     1.0 ( +0.2) |     1.0 ±  5.2 |   +0.0
+  random four, 12                  line start in sheet    3708 pairs    11.8 ( +2.1) |     4.8 ±  5.1 |   +1.4
+  random four, 12                  sheet                  3708 pairs    19.3 ( +2.6) |    11.2 ±  9.1 |   +0.9
+  random four, 13                  seam in sheet          3708 pairs     2.6 ( +0.4) |    -0.7 ±  4.0 |   +0.9
+  random four, 13                  line start in sheet    3708 pairs    12.5 ( +2.0) |     4.8 ±  4.3 |   +1.8
+  random four, 13                  sheet                  3708 pairs    11.5 ( +1.6) |     5.9 ±  6.6 |   +0.8
+  random four, 14                  seam in sheet          3708 pairs     0.2 ( +0.0) |     1.5 ±  5.0 |   -0.3
+  random four, 14                  line start in sheet    3708 pairs     7.3 ( +1.1) |    -0.3 ±  5.2 |   +1.5
+  random four, 14                  sheet                  3708 pairs    10.9 ( +1.3) |     7.3 ±  6.4 |   +0.6
+  random four, 15                  seam in sheet          3708 pairs     1.4 ( +0.2) |    -1.1 ±  4.9 |   +0.5
+  random four, 15                  line start in sheet    3708 pairs     4.8 ( +0.8) |     2.4 ±  7.5 |   +0.3
+  random four, 15                  sheet                  3708 pairs    34.3 ( +4.4) |    16.3 ±  9.6 |   +1.9
+  random four, 16                  seam in sheet          3708 pairs     0.2 ( +0.0) |     2.7 ±  6.9 |   -0.4
+  random four, 16                  line start in sheet    3708 pairs     9.5 ( +1.5) |     2.1 ±  5.8 |   +1.3
+  random four, 16                  sheet                  3708 pairs    20.3 ( +2.7) |     7.9 ±  6.5 |   +1.9

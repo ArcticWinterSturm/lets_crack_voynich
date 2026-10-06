@@ -3853,3 +3853,19 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - kola naplno, 12 / 24 / 48 / 96 tisíc slov: správně 6 / 5 / 5 / 4 %; entropie lamače 7,821 / 7,954 / 8,249 / 8,559, pravého kola 7,823 / 7,952 / 8,120 / 8,266; návaznost po lamači 134,8 / 210,1 / 307,1 / 442,6, zbytků 175,0 / 261,6 / 373,0 / 474,9, otevřeného textu 849,6 / 1 058,0 / 1 350,8 / 1 587,8.
 - kola málo: správně 11 / 11 / 20 / 21 %; návaznost po lamači 184,1 / 280,9 / 389,8 / 516,8, zbytků 181,1 / 259,8 / 366,0 / 474,1.
 - → víc textu nepomůže; u dlouhých textů selhává i hledání.
+
+### Kolo stránky jako dělení stránek do skupin (`scripts/state_groups.py`, `data/state_groups_run.txt`; FAKTA I50; hlavní relace)
+
+- zasazené kolo, řádky rukou 2 a 3, šev uvnitř skupiny, pravým dělením: stránka po čtyřech +5,0 / +4,9 (0 / 25 % nul), náhodné rozdělení archů do čtyř +4,1 / +2,9; špatným dělením nejvýš +3,9 (stránka po dvou) a +3,7 (ruka). Řádky ruky 1: +1,2 / −0,5 a +2,5 / −0,3.
+- rukopis, ruce 2 a 3, šev uvnitř skupiny, jak je psán: stránka po dvou −0,2, po čtyřech +0,3, líc a rub +0,9, arch po dvou +0,3, po čtyřech +1,7, složka +0,4, druh stránky +0,3, ruka +1,0, arch +0,3; 16 náhodných −1,6 až +1,9, střed +0,6.
+- volný řez: +2,0 až +4,6 u všech dělení; samostatná slova +1,2 až +2,7, náhodná +0,9 až +6,3, střed +2,7.
+- skupina sama jako stav: arch +1,9 / +1,7 / +4,0 / +5,7 / +2,3, složka +2,3 / +2,7 / +2,5 / +3,5 / +2,2; náhodná −1,2 až +2,5 a −0,1 až +2,8.
+- → žádné jednoduché dělení nevyčnívá; padá slabě; ruka 1 nerozhodnuta.
+- kontrola síly (`scripts/state_groups_power.py`, `data/state_groups_power_run.txt`), pravé dělení / nejvyšší ze 16 náhodných / kolik náhodných stejně vysoko, tři rozdání: stránka po čtyřech bez nul +5,5 / +2,7 / 0, +7,3 / +4,6 / 0, +5,4 / +1,8 / 0; se čtvrtinou nul +2,4 / +3,1 / 3, +2,6 / +1,5 / 0, +3,0 / +1,8 / 0; náhodné rozdělení bez nul +6,6 / +4,4 / 0, +8,1 / +4,4 / 0, +7,5 / +7,1 / 0; se čtvrtinou nul +2,0 / +3,9 / 7, +5,5 / +4,7 / 0, +3,4 / +3,0 / 0.
+
+### Rozvrh nastavení po řádcích (`scripts/state_line_cycle.py`, `data/state_line_cycle_run.txt`; FAKTA I51; hlavní relace)
+
+- zasazený cyklus šesti, řádky rukou 2 a 3, cyklus jako stav, délkou 2 / 3 / 4 / 5 / 6 / 7: bez nul +4,0 / +5,3 / +1,5 / +2,3 / +13,4 / +1,4; čtvrtina nul +1,8 / +5,1 / +0,9 / +3,8 / +4,1 / 0,0. S cyklem i švem: délkou 6 +5,1 / +3,0, šev uvnitř cyklu +5,5 / +1,3. Řádky ruky 1, délkou 6: +1,8 / +2,1; s cyklem i švem +1,2 / +1,2.
+- rukopis, ruce 2 a 3, jak je psán, délky 2 až 7: +0,3 / −0,6 / +1,6 / +1,5 / +1,2 / +0,7; náhodná číslování −1,6 až +1,9.
+- rukopis, ruka 1, délka 3 po podobách: +2,5 / +2,9 / +3,3 / +2,5 / +3,8; náhodná číslování nejvýš +2,1 / +1,3 / +1,6 / +2,4 / +1,4.
+- → ruce 2 a 3: není; ruka 1: stopa cyklu tří, test bez síly.

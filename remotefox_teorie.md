@@ -53,6 +53,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 |---|---|---|
 | poslední znak slova sám tabulkou neotáčí | u rukou 2 a 3 nic (8,7 proti 66, které by dala tabulka) | I36 |
 | znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
+| kolo stránky není žádné jednoduché dělení stránek | stránka po dvou a po čtyřech, líc a rub, arch, složka, druh stránky: u rukou 2 a 3 −0,3 až +1,7 odchylky, náhodná dělení −1,6 až +1,9, kolo o čtyřech polohách by dalo +2,9 až +5,0 (slabé vyloučení) | I50 |
 | vymyšlený znak není „znak navíc“ | vyhýbání patří prvnímu znaku řádku jako takovému, i u řádků bez znaku navíc; znak navíc sám se vyhýbá jen slabě a nejde v pořadí řady | I46, A23 |
 | zdvojení nevysvětlí celý šev | pro `y` platí jen u ruky 1, pro `d` nestále; stejně silná vyhýbání jsou i bez zdvojení (`d` po `-r`) | I47 |
 | šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
@@ -68,8 +69,8 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 
 ## Co se nedá rozhodnout
 
-- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42).
-- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne.
+- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42). S kolem stránky zjednodušeným na pár skupin stránek (I50) vyšlo nic, ale jen pro dělení, která jsme uměli vyjmenovat.
+- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Rozvrh po řádcích u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí, takže je to jen stopa (I51).
 - **Nastavení, nebo jen písmena?** Liší se ve dvou znacích, `q` a `a`; z listu samého to nejde (I44).
 
 Co by to posunulo, je ve spisu: [Co by rozhodlo](ZNACKY.md#co-by-rozhodlo).
