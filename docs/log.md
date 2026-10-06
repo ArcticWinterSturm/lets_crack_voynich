@@ -3808,3 +3808,11 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - entropie začátků po koncích, ruce 2 a 3, jak je psán: 2,21 až 3,19; zasazený posun 2,83 až 2,97.
 - `-y` a `-l`: vzdálenost seřazených podílů 0,066 (psaný), 0,032 (samostatná slova; 1,5 %), 0,040 (bucket; 2,8 %).
 - → čistý posun jednoho rozdělení šev není.
+
+### Kolo jako abeceda nastavení (`scripts/wheel_alphabet.py`, `data/wheel_alphabet_run.txt`; FAKTA I44; subagent, zapsala hlavní relace)
+
+- G 23 druhů, W 12, S 12, společných 11, T 21; p přesné 0,00984 %, podle četnosti 0,00350 %; dvanáct nejčastějších znaků T 15 (15,0 %).
+- sady: před řádkem `y d t s p`; před odstavcem `k t p f`; popisek `o y`; konec slova `o y d l r n s m`. Bez před odstavcem T 19 (0,217 %), bez konce slova T 19 (0,101 %), bez ostatních T 21.
+- mřížka prahů: pod 1 % ve 432 z 432; nejhorší 0,1718 % (T 18 z 21).
+- jiné seznamy: f49v T 18 (0,693 %), f66r T 19 (0,217 %), kruhové texty mimo f57v T 15 (14,0 %), popisky T 18 (1,01 %), popisky bez f49v, f66r, f57v T 16 (6,02 %).
+- → shoda sad platí; výklad otevřený (plná písmena proti tahům T 22).

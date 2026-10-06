@@ -27,7 +27,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - **Tři vnitřní prstence f57v (2, 3 a 4) mají největší mezeru zhruba na jednom místě** vlevo nahoře (začátky 309°, 306°, 299°); první prstenec tam mezeru nemá, ale vně kruhu nad tím místem stojí slovo `dairal`; čtyři slova z růžice míří na hranice čtvrtin řady a hlavy postav sedí uprostřed čtvrtin ([sken](#co-ukazal-sken-f57v-v-plnem-rozliseni)).
 - **Na kole se neopakuje obsah, opakuje se index:** věci v prstencích jsou skoro všechny různé (44 z 54, 29 z 31), čtyřikrát se opakuje jen řada sedmnácti. List ukazuje jeden index a pod ním čtyři různé tabulky ([zápis](#na-kole-se-neopakuje-obsah-opakuje-se-index)).
 - **Poslední značka skupiny a první znak slova za ní k sobě patří** (13 položek, náhodou pod 1 %; I38). Jestli jako konec předchozího slova a začátek dalšího, tedy jako nastavení, nebo jako první znak téhož slova napsaný zvlášť, míra nerozliší, a nesou to čtyři položky ze třinácti ([zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), [osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)).
-- **[Kolo jako abeceda nastavení](#kolo-jako-abeceda-nastaveni):** pět míst v knize, kde něco stojí na okraji (před řádkem, před odstavcem, na začátku popisku, na konci slova, zvlášť v textu), bere znaky z jedné sady, a ta sada jsou běžné znaky kola; `q`, `ch`, `sh`, `e`, `i` na kole nejsou a nastavením nejsou nikde. Čtení RemoteFox, neměřeno jedním testem.
+- **[Kolo jako abeceda nastavení](#kolo-jako-abeceda-nastaveni):** pět míst v knize, kde něco stojí na okraji (před řádkem, před odstavcem, na začátku popisku, na konci slova, zvlášť v textu), bere znaky z jedné sady, a ta sada jsou běžné znaky kola; `q`, `ch`, `sh`, `e`, `i` na kole nejsou a nastavením nejsou nikde. Čtení RemoteFox. Test (I44): shoda sad platí u 21 druhů znaků z 23 a náhoda to není (0,01 %); jestli jde o nastavení, nebo jen o „plná písmena proti tahům“, test nerozliší ([zápis](#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji)).
 
 **Co se nepotvrdilo**
 
@@ -312,6 +312,7 @@ Podle témat. U každého výsledku stojí kontrola nebo mez testu, kód řádku
 | Co ukáže sken f49v v plném rozlišení? | `e` a oblouček ze sloupce v kruhu protějšek nemají. Číslice mají tvary jako foliace, odstín bledší. | sken 2935 × 3769 bodů, znak 20 až 45 bodů; stáří číslic v literatuře neověřeno | E22, E18 | [zápis](#co-ukaze-sken-f49v-v-plnem-rozliseni) |
 | Jsou jinde další zapsané značky? | Ne. `o r y e` se svisle nevrací ani jednou, kus řady z f57v o čtyřech a více znacích taky ne, hlavička stránky ani archu není. | totéž hledání samo najde f49v a f57v (oba 0 z 1 000 zamíchání) | E19 | [zápis](#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
 | Z které strany jsou postavy ve středu f57v a kdo na koho ukazuje? | Shoda na třech postavách (nahoře zezadu, vlevo zepředu, dole zezadu), pravá sporná. Ruce nejdou dokola, spíš dvě dvojice. | pět čtenářů naslepo, každý s jinak otočeným výřezem; pět běhů téhož modelu | I33 | [zápis](#stred-f57v-ocima-peti-ctenaru-naslepo-z-ktere-strany-je-ktera-postava-a-kdo-na-koho-ukazuje) |
+| Je sada znaků na prstencích znaků f57v táž jako sada znaků z okrajů (před řádkem, odstavcem, v popisku, na konci slova)? | Ano: 21 druhů z 23 zařazeno shodně, společných 11 z 12; neshodují se `a` a `n`. Tutéž vlastnost mají sloupce na f49v a f66r, jiné seznamy osamělých znaků ne. Výklad „nastavení“ otevřený. | náhodná podmnožina 0,0098 %; pod 1 % ve všech 432 kombinacích prahů; jen jednotlivé znaky přepisu 2,7 %; nesou to dvě sady ze čtyř; „plná písmena proti tahům“ vysvětluje totéž | I44 | [zápis](#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji) |
 
 Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [Je sloupec na f49v táž řada jako kruh](#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r).
 
@@ -747,7 +748,7 @@ Upřesnění RemoteFox (6. 10. 2026): „Ty znaky tam doslova stojí zvlášť, 
 >
 > Tohle je první věc z celého dne, která říká, co ten list je: abeceda nastavení.
 
-Čísla v citaci jsou z dnešních počtů ve spisu (znaky před řádkem a odstavcem ze sloupce `letter` korpusu, zásoba prstenců z `data/f57v_prstence.tsv`, popisky P10, konce slov a zvlášť stojící znaky z rychlých počtů výš). Jako jeden test s kontrolou to změřené není.
+Čísla v citaci jsou z dnešních počtů ve spisu (znaky před řádkem a odstavcem ze sloupce `letter` korpusu, zásoba prstenců z `data/f57v_prstence.tsv`, popisky P10, konce slov a zvlášť stojící znaky z rychlých počtů výš). **Změřeno týž večer jedním testem s kontrolou** ([zápis](#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji), I44). Co z citace drží: sada znaků na obou prstencích znaků a sada znaků z okrajů se shodují u 21 druhů z 23 a náhodou to nejde (0,01 %), ať se prahy nastaví jakkoli. Co je potřeba opravit: nezávislé opory jsou dvě (konec slova a začátek odstavce), ne pět; `ch` a `sh` na kole stojí, samostatně v prvním a třetím prstenci, jen ne v prstencích znaků; a výklad „nastavení“ test neodliší od prostšího „kolo vypisuje plná písmena a zbytek jsou tahy a slitky“. Tutéž vlastnost mají i sloupce na f49v a f66r, jiné seznamy osamělých znaků v rukopisu ne.
 
 #### Jsou znaky přidané před řádky znaky z kotoučů?
 
@@ -923,6 +924,45 @@ Sedm hledání přes celý přepis (lokusy z jednoho znaku, první, druhý a pos
 **Výsledek:** **další řada značek není.** Hledání samo najde f49v a f57v (oba 0 z 1000 zamíchání) a nic dalšího. `o r y e` se svisle nevrací ani jednou, kus řady z f57v o čtyřech a více znacích taky ne, hlavička archu není. Na skenech jsou věci s povahou stupnice jen uvnitř kreseb (f67r2, f67v, rozety, f70r1, f69r). **Nové:** první znak řádku se pod sebou střídá se směrem: stejný znak pod sebou 267krát proti čekaným 492, `q` nad `ch` 37krát a obráceně 12krát, nesouměrnost 130 proti 77 ± 10 (0 z 1000). Pevný cyklus to není.
 
 **Soubory:** `scripts/setting_marks.py`, `data/setting_marks_run.txt`, `docs/pozorovani/znacky_nastaveni.md`, `docs/pozorovani/okraje_skenu.md`, FAKTA E19, E20
+
+#### Je sada znaků na kole táž jako sada znaků, které v knize stojí na okraji?
+
+Test čtení [Kolo jako abeceda nastavení](#kolo-jako-abeceda-nastaveni), na pokyn RemoteFox jedním testem s kontrolou (subagent; definice a prahy dané předem, hlavní varianta ta pro hypotézu méně příznivá; [zpráva](docs/pozorovani/kolo_abeceda_nastaveni.md)). Zásoba písma G: druhy glyfů s aspoň 100 výskyty v odstavcovém textu (23 druhů). W: druhy, které stojí jako jednotlivý znak ve 2. nebo 4. prstenci f57v. S, „nastavení“, je sjednocení čtyř sad: znak přidaný před řádek (aspoň 10krát), před odstavec (aspoň 10krát), první znak popisku (aspoň 5 % popisků a 1,5krát častěji než uvnitř řádků), poslední znak slova (aspoň 1 % slov). Míra T: kolik druhů z G je zařazeno shodně (v obou sadách, nebo v žádné). Nula: náhodná podmnožina G stejné velikosti místo W, přesným výčtem; druhá nula losuje podle četnosti znaku.
+
+**Výsledek:** **shoda sad platí; výklad „abeceda nastavení“ je otevřený.** T = 21 z 23: na kole 12 druhů (`o y a d l k r t s p m f`), nastavením 12 (`o y d l k r n t s p m f`), společných 11. Neshodují se `a` (na kole jednou, nastavením není) a `n` (končí jím 17 % slov, jako jednotlivý znak na kole není). Náhodná podmnožina dá stejnou nebo lepší shodu v 0,0098 % případů, losovaná podle četnosti v 0,0035 %. Kdyby kolo neslo prostě dvanáct nejčastějších znaků, vyšlo by T = 15 (15 %).
+
+| znak | výskytů | na kole | před řádkem | před odstavcem | první v popisku | poslední ve slově | shoda |
+|---|---|---|---|---|---|---|---|
+| `o` | 22 076 | ano | | | 57 % | 3,0 % | ano |
+| `e` | 17 905 | | | | | | ano |
+| `y` | 15 852 | ano | 237 | | 7,5 % | 41 % | ano |
+| `a` | 12 697 | ano | | | | | **ne** |
+| `d` | 11 769 | ano | 214 | | | 1,6 % | ano |
+| `ch` | 10 005 | | | | | | ano |
+| `l` | 9 421 | ano | | | | 16 % | ano |
+| `k` | 9 063 | ano | | 34 | | | ano |
+| `r` | 6 480 | ano | | | | 15 % | ano |
+| `n` | 5 783 | | | | | 17 % | **ne** |
+| `q` | 5 307 | | | | | | ano |
+| `t` | 5 039 | ano | 157 | 94 | | | ano |
+| `sh` | 4 212 | | | | | | ano |
+| `s` | 2 226 | ano | 156 | | | 2,4 % | ano |
+| `p` | 1 270 | ano | 37 | 182 | | | ano |
+| `m` | 921 | ano | | | | 2,7 % | ano |
+| `f` | 339 | ano | | 14 | | | ano |
+
+(Zbylých šest druhů zásoby, `ii`, `i`, `iii`, `cth`, `ckh`, `cph`, na kole není a nastavením není.)
+
+- **Na prazích to nestojí.** Ve všech 432 kombinacích prahů je náhoda pod 1 %, u obou nul; nejhorší případ 0,17 %.
+- **Na složení zásoby stojí víc.** Sedm druhů z 23 jsou běhy a slitky (`ii`, `iii`, `ch`, `sh`, `cth`, `ckh`, `cph`), které se shodují „v žádné sadě“ skoro z konstrukce. Bez `ii`, `iii` a vysokých znaků s lavicí (18 druhů) je T 16 a náhoda 0,39 %; jen s jednotlivými znaky přepisu (16 druhů) T 14 ze 16 a náhoda 2,7 % (podle četnosti 0,05 %).
+- **Nezávislé opory jsou dvě, ne pět.** Shodu nesou „poslední znak slova“ (`l r m o`) a „před odstavcem“ (`k f`); bez kterékoli z nich je T 19. „Před řádkem“ a „první v popisku“ nepřidají nic, co by už v ostatních nebylo. Každá sada sama je slabá (náhoda 1,9 až 26 %). Zvlášť stojící znaky v textu (`o y d l r s`) nezmění nic.
+- **Proti čtení: `ch` a `sh` na kole jsou, jen ne v prstencích znaků.** V prvním prstenci stojí samostatně `sh` (mezi `rkedam` a `ofol`) a ve třetím `ch'`. Když se počítají i značky prvního a třetího prstence včetně nich, T klesne na 19 (náhoda 0,25 %). Věta citace „co na kole není: `q`, `ch`, `sh`, `e`, `i`, `n`“ platí pro oba prstence znaků, ne pro celé kolo.
+- **Kolo v tom není samo, ale ani to není vlastnost jakéhokoli seznamu.** Sloupec na f49v dá T 18 (náhoda 0,69 %), sloupec na f66r T 19 (0,22 %). Osamělé znaky v ostatních kruhových textech T 15 (14 %) a v obyčejných popiscích T 16 (6 %): chybějí jim vysoké znaky a `m`. Tři místa, která spis vede jako řady značek, mají tedy tutéž vlastnost a jiné seznamy osamělých znaků ne. f49v ale nese čtyřikrát `e` a f66r dvakrát `sh`.
+- **Konkurenční vysvětlení test neodliší.** Dělení „plná písmena proti tahům a slitkům“ (`e`, `i`, `ch`, `sh` složené z obloučků a čárek, `n` jako `i` s ocáskem) vysvětluje kolo o jeden znak líp (T 22 z 23) a nastavení k němu nepřidávají nic prokazatelného. Pak by shoda s okraji slov byla vlastnost písma, ne pomůcky. Z těchhle dat to rozhodnout nejde.
+
+Meze: test vidí jen zásobu G; sedm ze sedmnácti míst řady jsou znaky, které text skoro nemá (`v`, `x`, `c`, `I`, `@169` až `@172`), a ty do něj nevstupují. Co se počítá za okraj, je volba (konec slova ano, začátek ne; se začátkem slova by nastavením bylo i `q`). Zasazená kontrola se známou odpovědí tu není, sílu udává přesná nula. Bez recenze.
+
+**Soubory:** `scripts/wheel_alphabet.py`, `data/wheel_alphabet_run.txt`, [zpráva](docs/pozorovani/kolo_abeceda_nastaveni.md), FAKTA I44
 
 #### Střed f57v očima pěti čtenářů naslepo: z které strany je která postava a kdo na koho ukazuje
 Hlavní relace přečetla střed f57v jako jednu postavu otočenou čtyřikrát o čtvrt kruhu (zezadu, z profilu, zepředu, z profilu) s rukama, které ukazují z postavy na postavu dokola, a rodina kol dostala to pořadí čtvrtin jako kandidáta. Jeden pohled na jeden výřez. Pět subagentů dostalo jen kruhový výřez středu bez prstenců, každý jinak otočený, a jen úkol popsat. Odpovědi jsou otočené zpět do polohy na stránce.
@@ -1381,6 +1421,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Krok 2 v pomůcce, první lamač, kolo k otáčení.** S krokem 2 má pomůcka šev a pořadí zůstává schované (I40). První lamač vlastní pomůcku nerozlouskl: nepravé kolo vyjde v jeho míře líp než pravé (I41). Přibyla [stránka s kolem k otáčení](tools/f57v_kolo/index.html). Viz [krok 2](#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni) a [lamač](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac).
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
+- **6. 10. 2026, v noci. Kolo jako abeceda nastavení.** Čtení RemoteFox: na kole je omezená sada znaků a je to sada znaků, které v knize stojí na okraji. Test s kontrolou: shoda u 21 druhů z 23, náhodou 0,01 %; výklad otevřený, „plná písmena proti tahům“ vysvětluje totéž (I44). Viz [čtení](#kolo-jako-abeceda-nastaveni) a [test](#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji).
 - **6. 10. 2026, v noci. Vrstvy teorie jednotlivě a uvnitř archu; šev jako pootočení.** Znak na začátku řádku, místo v řádku a arch jako stav tabulky u rukou 2 a 3 nejsou; tabulku, která se mění s archem i švem naráz, test přes celou ruku nevidí a uvnitř archu jen slabě, takže ta zůstává otevřená (I42). Šev není jedno rozdělení posunuté po kruhu (I43). Viz [vrstvy](#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu) a [šev](#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu).
 - **6. 10. 2026, pozdě večer. Osmá recenze.** Patnáct nálezů, jeden vážný: I38 nerozliší značku jako nastavení od prvního znaku slova psaného zvlášť a nesou ho čtyři položky ze třinácti. Opraveno šestnáct vět o I37 až I41 a o skenu (společný paprsek platí pro prstence 2 až 4, ne pro první; řada pokryje 55 % znaků textu, se čtvrtým prstencem 65 %). Viz [recenze](docs/pozorovani/recenze_2026-10-06_e.md).
 - **6. 10. 2026, večer. Značka před slovem se chová jako konec předchozího slova** (po recenzi zúženo). Slovo za skupinou značek začíná tak, jak v textu začínají slova po slově končícím poslední značkou (13 položek, náhodou do 1 %); bez značek to nevyjde (I38). Viz [zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri).
