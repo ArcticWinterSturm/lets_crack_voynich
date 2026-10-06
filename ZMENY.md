@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 6. 10. 2026, 0:50: nic neběží. Co z práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
+Stav k 6. 10. 2026, 2:16: běží čtení všech dosavadních analýz. Zadání RemoteFox z noci na 6. 10.: brát text jako šifru, která návaznost slov schovává z konstrukce, a zkusit postavit mechanismus, který sedí na změřené vlastnosti a jde dekódovat; stopy jsou kolo na f57v a sloupce značek, znak navíc na začátku řádku a slova, a popisky. Než se cokoli postaví, čte 31 čtenářů ve třech dávkách všechno, co už je změřeno (pokusy po oddílech, rozbory v `docs/pozorovani`, přehled strojů, gramatiku, deník), a tři z nich u každého řádku tabulky faktů dohledávají, na které podobě korpusu číslo vzniklo. Čtenáři v projektu nic nemění, výtahy píšou mimo něj. Nové měření zatím žádné neběží. Co z dřívější práce plyne jako další krok, je v oddílu „Teď“ v `TODO.md`.
 
 Hotové věci jsou hned níž.
 
