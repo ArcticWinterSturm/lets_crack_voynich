@@ -244,7 +244,7 @@ Rodina úsporných šifer má osmnáct členů a jednu kontrolu; se stroji z 3. 
 
 ### RemoteFoxova teorie kola
 
-> !! **Jedna hypotéza, ne sada nápadů.** Text se píše dvěma koly a malou tabulkou záměn. Vnější kolo se nastaví na stránku (nebo arch), vnitřní na začátku řádku na znak, který si písař vymyslí, a po každém slově na poslední znak toho slova. Jedna jednotka textu dá jedno slovo. Stav: ○ **jako celek neměřeno.** Dosavadní testy měřily vždy jednu vrstvu a přes ostatní průměrovaly.
+> !! **Jedna hypotéza, ne sada nápadů.** Text se píše dvěma koly a malou tabulkou záměn. Vnější kolo se nastaví na stránku (nebo arch), vnitřní na začátku řádku na znak, který si písař vymyslí, a po každém slově na poslední znak toho slova. Jedna jednotka textu dá jedno slovo. Znak na začátku řádku i popisku je nastavení; stejný výstup může na jiné stránce znamenat jinou věc. Stav: ○ **jako celek neměřeno.** Dosavadní testy měřily vždy jednu vrstvu a přes ostatní průměrovaly.
 
 Patří k [spisu o kole a značkách](ZNACKY.md); kolo na f57v a sloupce značek na f49v a f66r jsou v tomhle čtení pomůcka a zápis jejího nastavení. Formulace, které RemoteFox od 3. 10. postupně říkal a které se tu braly jako samostatné nápady (znak řádku jako klíč, dva klíče „znak řádku a stránka“, `p o r y e ɔ` jako výchozí nastavení kola, šifra, která se srovnává podle posledního znaku, kolo, které „mixuje všechno možné“, střed f57v jako transpozice), jsou části téhle jedné věci.
 
@@ -277,9 +277,49 @@ Na začátku řádku si písař vymyslí znak z₀, jiný než na začátku řá
 |---|---|---|
 | K2 po slově | konec slova řídí začátek dalšího, a jen uvnitř řádku | šev: totéž slovo má `qo-` po slově na `-y` v 52 %, jinak v 17 % (D6); sahá i za první znak (D18); přes konec řádku se trhá |
 | z₀ na začátku řádku | první znak řádku je volený, liší se od znaku nad sebou, a slovo za ním se řídí jím | stejný první znak pod sebou 267krát místo čekaných 492 (E20); znak navíc před prvním slovem u 24 % řádků (A21); znak a začátek slova za ním spolu souvisí (A23); sloupec `p o r y e ɔ` na f49v jako z₀ zapsané stranou (E18, E22) |
-| K1 po stránkách | táž jednotka se na jiné stránce píše jinak, totéž slovo tam znamená něco jiného | obliba koncovek a slov po arších (H17); popisky, kde totéž slovo stojí u různých věcí (I28). To druhé je výklad hlavní relace, ne výrok RemoteFox |
+| K1 po stránkách | táž jednotka se na jiné stránce píše jinak, totéž slovo tam znamená něco jiného | obliba koncovek a slov po arších (H17); popisky, kde totéž slovo stojí u různých věcí (I28). Popisky jsou podle RemoteFox hlavní důvod, proč té teorii věří (jeho slova a měření k nim níž) |
 | stav jako celek | sousední slova na sebe nenavazují, protože totéž slovo znamená podle stavu různé věci | návaznost slov 0,005 bitu; zasazená tabulka se stavem ji stáhne na třetinu (I36) |
 | příklady na listu | položky „značka, stav, slovo“ | skupina značek na f57v končí znakem slova před sebou 7krát z 29 (I31) |
+
+**Co k tomu RemoteFox dodal (6. 10. 2026), doslova, a co k tomu stojí v měřeních.** Tři věci: znak na začátku a zdvojení, popisky, a na čem se má měřit.
+
+> „Na začátcích slov jsou random znaky, někdy, ale když tam nejsou, tak protože by zdvojovaly začátek.“
+
+> „Ty popisky jsou, co mě přesvědčuje o tomhle. Popisky maj z velký části písmena navíc na začátku, to samý co písmena na začátku řádku; moje hypotéza je, že je to nastavení šifrování. Popisky jsou stejný pro různý věci na stránkách: tohle značí, že ta šifra vrací pro různý slova stejný výsledky, a naopak, pro stejný slova na různých stránkách je ten tvar různý. `otedy` bude jednou trubka a jindy žena, ale to je protože ta šifra má různý nastavení a dává stejný output symbol pro různý věci na různých stránkách nebo částech.“
+
+> „Spousta věcí předtím padala na těch statistických měřeních nenormalizovanýho textu, a my jsme zjistili, že spousta slov byla slitá a ovlivňovala to měření, takže to chce měřit hlavně na normalizovaném korpusu (ten poslední a tak).“
+
+*Znak na začátku: je všude, a kde chybí, zdvojil by začátek.* V téhle podobě to změřené není. Co k tomu v projektu je:
+
+- **Řádek skoro vždy začíná slovem, které začátek má** ([zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), A25, vrstvený korpus). První slovo řádku má na místě začátku `q`, `o`, `d`, `y` nebo `s` v 75 % případů a v dalších 9 % začíná vysokým znakem; slovo uvnitř řádku v 51 a 9 %. Holým `ch` nebo `sh` začíná 10 % řádků proti 27 % slov uvnitř. Zápis z toho vyvodil: „čtvrtina se znakem navíc je jen viditelná část; u většiny řádků už první slovo začátek má samo, přídavek je vidět jen tam, kde by ho jinak nemělo“. [Druhá recenze](docs/pozorovani/recenze_2026-10-05_b.md) to zeslabila: celý přebytek dělají `d`, `y`, `s` (45 % proti 12 %), kdežto `q` a `o` je na začátku řádku míň než uvnitř (30 % proti 39 %); podle ní je to tatáž čtvrtina řádků jako znak navíc (A21), spočítaná jinak.
+- **Znak stojí místo začátku, nepřidává se před něj** ([Proč písmeno na začátku řádku](docs/hypotezy_agenti/mechanismus.md#proc-pismeno-na-zacatku-radku-zmereno)). Po slově na `-y` začíná další slovo na `qok` nebo `qot`; po `y` na začátku řádku rovnou na `k` nebo `t`: píše se `ykal`, ne `yqokal`. Slova na `yk-` a `yt-` mají v 79 až 87 % dvojče na `ok-` a `ot-`.
+- **Jediné přímé počítání zdvojení** je průzkumné, z noci na 6. 10., a do projektu se nedostalo (skript mimo repozitář, bez nuly, která drží šev, a bez zasazené kontroly). Podoba B, ruce 2 a 3, text, jak je psán, dvojice sousedních slov uvnitř řádku: jak často první znak slova opakuje poslední znak slova před ním, proti počtu, který by dala nezávislost konce a začátku.
+
+| znak | viděno | čekáno | poměr |
+|---|---|---|---|
+| `o` | 38 | 105,1 | 0,36 |
+| `y` | 169 | 237,1 | 0,71 |
+| `d` | 6 | 14,8 | 0,41 |
+| `s` | 4 | 6,8 | 0,59 |
+| `r` | 14 | 51,9 | 0,27 |
+| `l` | 172 | 174,5 | 0,99 |
+
+Směr sedí s tím, co RemoteFox říká: znaky, které dělají začátek slova, stojí po slově končícím týmž znakem míň často, `l` ne. Důkaz to není. „Čekáno“ je prostá nezávislost, a šev sám dělá, že po `-y` chodí `qo-` a po `-o` něco jiného, takže část poměru je šev; je to o hranici slov uvnitř řádku, ne o znaku na začátku řádku; a je to jen text, jak je psán. Pořádné měření je bod 7 v „Co by rozhodlo“.
+
+*Popisky.* Tvrzení má čtyři části a měření k nim říkají různé věci.
+
+| co RemoteFox říká | co je změřeno | jak to vychází |
+|---|---|---|
+| popisky mají na začátku písmeno | popisek s jádrem na `k` má `ok` v 92 %, `qok` ve 2 %, holé `k` v 6 % (D9); 53 % popisků zodiaku začíná `ok-` nebo `ot-` (I3); v lázních začíná popisek na `o-` v 63 %, slovo uvnitř řádku ve 22 %, a holým `ch` nebo `sh` v 1 % proti 21,5 % (P10) | sedí: popisek začátek skoro vždy má |
+| je to totéž co písmena na začátku řádku | společné: slovo, před kterým nic nestojí, dostane začátek a holým `ch`, `sh` skoro nezačíná (první slovo řádku 10 % proti 27 % uvnitř, popisek v lázních 1 % proti 21,5 %; A25, P10). Rozdílné: řádek dostává `y`, `d`, `s`, popisek `o`; z řádků tabulky švu je popisku nejblíž „po `-s`, `-r`, `-n`“ a nejdál „začátek řádku“ ([Kterému místu v textu se popisek podobá](docs/hypotezy_agenti/mechanismus.md#kteremu-mistu-v-textu-se-popisek-podoba-zmereno)). Pravidlo korpusu pro znak navíc (znak, po kterém zbyde běžné slovo) u popisků nezasáhne častěji než uvnitř řádku: 7,9 % proti 7,3 %, první slovo řádku 33,1 % ([zápis](EXPERIMENTY.md#jsou-popisky-bezna-slova-s-jednim-nebo-dvema-znaky-navic-vpredu), I34) | napůl. Oba začátky patří slovu bez předchůdce, ale znak je jiný. Pravidlo I34 vidí jen znak před slovem, které je v textu běžné, a 47 % popisků se v textu nevyskytuje vůbec (I2): u nich nemá co najít |
+| první znak je nastavení šifrování | první písmeno popisku o druhu věci neříká nic: +0,005 bitu, p 0,13 ([Nastavuje první písmeno popisku něco?](docs/hypotezy_agenti/mechanismus.md#nastavuje-prvni-pismeno-popisku-neco-zmereno)) | netestuje to: je to test četností. Nastavení, které mění význam zbytku slova, nevidí. Jestli je první znak klíčem ke zbytku, zkoušeno není (I34) |
+| stejný popisek u různých věcí, protože šifra má na různých stránkách různé nastavení | stejné slovo stojí u úplně jiných věcí u 75 slov ze 121, u slov s třemi a více výskyty u 39 ze 45; `otedy` u postavy v zodiaku, u postavy v lázni i u trubky s vodou ([prohlédnuto očima](docs/pozorovani/popisky_opakovane.md), I28). Popisek se opakuje hlavně uvnitř své stránky: 35krát proti 17,6 při rozdání; a nosí oblibu koncovek své stránky (I29). Táž rostlina v herbáři a ve farmacii (40 párů): popisek se slovům druhé stránky nepodobá, pořadí 0,50 (I29) | sedí, a je to nejsilnější opora. Stejně by to ale vypadalo, kdyby popisek nenesl nic. Převodní pravidlo mezi stránkami nad koncovkou, začátkem nebo vysokým znakem se nenašlo; klíč nad celým slovem test nevidí ([zápis](EXPERIMENTY.md#jsou-popisky-jmena-veci-zapsana-klicem-podle-stranky), I29) |
+
+Jedno místo, které teorie musí unést: totéž slovo stojí i **na jedné stránce** u dvou různých věcí (`oky` u dvou kořenů na f99r, `okeody` na f102v1, `daldy` a `dal` u dvou žen na f75v; I28). Tam je nastavení stránky stejné. Sedí to jen s tím, co RemoteFox říká výslovně, že šifra vrací pro různá slova stejné výsledky, tedy i při jednom nastavení. Pak ale neplatí podmínka čtení zpět z formalizace výš („na jednom nastavení neznamená jedno slovo dvě různé jednotky“) a čtenář by potřeboval kontext nebo kresbu.
+
+Všechna měření popisků stojí na popiscích, jak jsou psané; řez slitých slov se jich netýká, protože stojí samy.
+
+*Na čem měřit.* Testy téhle teorie se pouštějí přes všech pět podob textu a rozhoduje normalizovaný korpus, hlavně poslední rozdělení (na samostatná slova). Dvě věci k tomu. Řez sám vyrábí pořadí, protože kusy jednoho slova stojí vedle sebe (C13), takže nula musí prohazovat celá psaná slova i s jejich kusy. A z měření, o která se oddíl opírá, stojí na vrstveném korpusu A21, A23, A24, A25, kolo se skrytou polohou (F22, pět podob) a tabulka otáčená švem (I36, pět podob); po řezu jsou přeměřené periody kol a obliba archu (H17). Jen na textu, jak je psán, stojí lamač (F27, F29, F30; ostatní podoby se počítají), výběr písmene podle slova (E14) a hlavně **vyhýbání prvního znaku řádku znaku nad ním (E20, 267 proti 492)**, o které se opírá z₀. To se má přeměřit na normalizovaném korpusu jako první, se znakem navíc sejmutým i nesejmutým.
 
 **Co už je změřeno, a proč to teorii jako celek netestuje.** Dvě slabiny se opakují: test měří četnosti a tvary (kolo, které mění jen význam, nevidí), nebo měří jednu vrstvu a průměruje přes všechny stránky (když K1 mění tabulku po stránkách, signál se v průměru rozplyne).
 
@@ -304,6 +344,10 @@ Na začátku řádku si písař vymyslí znak z₀, jiný než na začátku řá
 4. **K3:** totéž se stavem „místo slova v řádku“.
 5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek. Po upřesnění RemoteFox (nahrazené kusy nebo přidané koncovky) totéž pro koncovku: je plně daná stavem a zbytkem slova?
 6. Teprve když 1 až 5 něco nechají: lamač s oběma koly naráz (jedna tabulka, posun podle archu a podle posledního znaku).
+7. **Zdvojení začátku:** chybí začátek slova právě tam, kde by opakoval znak před sebou? Uvnitř řádku je to poslední znak předchozího slova, na začátku řádku znak navíc. Počet zdvojení proti nule, která drží šev (prostá nezávislost konce a začátku nestačí), a se zasazenou kontrolou: pravidlo „vynech začátek, když by zdvojil“ zasazené do textu, který ho nemá. K tomu přeměřit vyhýbání prvního znaku řádku znaku nad ním (E20) na normalizovaném korpusu.
+8. **Popisky jako výstup se stavem:** je první znak popisku klíčem ke zbytku slova? Jsou si zbytky popisků pod stejným prvním znakem na téže stránce podobnější než pod různým, a dá táž věc nakreslená dvakrát (páry rostlin) pod stejným prvním znakem stejný zbytek? Test odtrháváním znaků (I34) tohle nevidí. Síla bude malá: popisků je 1 037 a dvojic „táž věc dvakrát“ určených lidmi pět.
+
+Všech osm bodů přes pět podob textu a po rukou; rozhoduje normalizovaný korpus (odstavec „Na čem měřit“ výš).
 
 ### Rozvláčná šifra: Naibbe a dva kralykovy návrhy
 

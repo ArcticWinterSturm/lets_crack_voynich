@@ -2,7 +2,7 @@
 
 > !! **Vysoká priorita.** Dvě místa, kde si písař nejspíš zapsal řadu značek: sloupec před řádky na f49v (`p o r y e ɔ` třikrát ve stejném pořadí, s připsanými číslicemi 1 až 5) a kruh sedmnácti jednotlivých znaků na f57v, čtyřikrát dokola. Náhodná písmena si nikdo na okraj nepíše; je to kandidát na zapsané nastavení pomůcky.
 
-> !! **Hypotéza, ke které tenhle spis patří: [RemoteFoxova teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola).** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu úprava napsaného slova (nahrazený kus, přidaná koncovka; střed f57v). Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
+> !! **Hypotéza, ke které tenhle spis patří: [RemoteFoxova teorie kola](HYPOTEZY.md#remotefoxova-teorie-kola).** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu úprava napsaného slova (nahrazený kus, přidaná koncovka; střed f57v). Znak na začátku řádku a popisku je v ní nastavení šifrování, a popisky, kde totéž slovo stojí u různých věcí, jsou její hlavní opora. Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
 
 Pracovní spis k jedné věci: ke kolu nakreslenému na f57v a ke sloupcům jednotlivých znaků na f49v a f66r. Jsou to místa, kde si písař nejspíš zapsal řadu značek v pevném pořadí, a je to jediný hmatatelný kandidát na pomůcku, kterou se text psal nebo četl. Tady je všechno, co o těch listech víme: co na nich je, co je změřeno, co se nepotvrdilo, co zbývá, zápisy všech pokusů a deník. Podrobné rozbory zůstávají ve svých dokumentech a odtud se na ně odkazuje.
 
