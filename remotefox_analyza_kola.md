@@ -2,9 +2,9 @@
 
 Všechno, co o kole na listu f57v víme z vlastního čtení: co na něm stojí znak po znaku, kde ho čteme jinak než běžný přepis a proč, a co stojí na listu naproti. Co si o kole myslí RemoteFox, je na stránce [RemoteFoxova teorie](remotefox_teorie.md); měření a všechny pokusy jsou ve spisu [Kolo a značky](ZNACKY.md).
 
-> !! **RemoteFox:** Slova ve Voynichu na sebe nenavazují: z jednoho slova se nedá odhadnout další, jak to jde v každém jazyce ([Pořadí slov](VLASTNOSTI.md#poradi-slov)). Je tedy jasné, že je něco míchá. A protože poslední znak předchozího slova ovlivňuje začátek následujícího podle nějakých pravidel ([šev mezi slovy](VLASTNOSTI.md#sev-mezi-slovy)), byla od začátku moje teorie, že klíčem je vždycky poslední písmeno předchozího slova. Na začátcích řádků se ke slovům doslova přidávají zvláštní písmena, aby bylo čím šifrovat ([znak navíc na začátku řádku](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic)). Nejasné bylo, jaký šifrovací algoritmus se použil ([přehled zkoušených strojů](docs/hypotezy_agenti/mechanismus.md)). A pak při zadání „najdi všechno, co by mohlo fungovat jako čísla“ narazím na tuhle totálně alien WTF stránku. Zcela očividně popisuje šifrovací stroj: čtyřikrát opakují abecedu a tak podobně.
+> !! **RemoteFox:** Slova ve Voynichu na sebe nenavazují: z jednoho slova se nedá odhadnout další, jak to jde v každém jazyce ([Pořadí slov](VLASTNOSTI.md#poradi-slov)). Je tedy jasné, že je něco randomizuje na úrovni ciphertextu, takže vztahy mezi slovy mizí. A protože poslední znak předchozího slova ovlivňuje začátek následujícího podle nějakých pravidel ([šev mezi slovy](VLASTNOSTI.md#sev-mezi-slovy)), byla od začátku moje teorie, že klíčem je vždycky poslední písmeno předchozího slova. Na začátcích řádků se ke slovům doslova přidávají zvláštní písmena, aby bylo čím šifrovat ([znak navíc na začátku řádku](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic)). Nejasné bylo, jaký šifrovací algoritmus se použil ([přehled zkoušených strojů](docs/hypotezy_agenti/mechanismus.md)). A pak při zadání „najdi všechno, co by mohlo fungovat jako čísla“ narazím na tuhle totálně alien WTF stránku. Zcela očividně popisuje šifrovací stroj: čtyřikrát opakují abecedu a tak podobně.
 >
-> V celém Voynichu nedává smysl naprosto nic. Jakože nic, doslova se to vzpírá analýzám: stejné popisky stojí u různých věcí ([popisky a obrázky](VLASTNOSTI.md#popisky-a-obrazky)), slova mají gramatiku slova, ale nemají gramatiku věty. A pak tohle. Na tomhle dává smysl úplně všechno. A doslova to má na protější stránce tutoriál, lol ([list f66r](#list-naproti-kolu-f66r)). A speciální znaky, které jsou použité jen na těchhle dvou místech ([čtyři znaky](#ctyri-znaky-ktere-jsou-v-celem-rukopisu-jen-tady)).
+> V celém Voynichu nedává smysl naprosto nic. Jakože nic, doslova se to vzpírá analýzám: stejné popisky stojí u různých věcí ([popisky a obrázky](VLASTNOSTI.md#popisky-a-obrazky)), slova mají gramatiku slova, ale nemají gramatiku věty. A pak tohle. Na tomhle dává smysl úplně všechno. A doslova to má na protější stránce tutoriál, lol ([list f66r](#list-naproti-kolu-f66r)). A speciální znaky, které jsou použité jen na těchhle dvou místech ([pět znaků](#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)).
 >
 > **Moje pointa: tohle je EXTRÉMNĚ podezřelé a vsadím se, že je to doslova algoritmus, kterým je to šifrované.**
 
@@ -19,6 +19,8 @@ Všechno, co o kole na listu f57v víme z vlastního čtení: co na něm stojí 
 Tři obrázky téhož: sken, přepis do latinky, a sken s latinkou napsanou hned vně každého prstence, nad slovem, ke kterému patří, a u nápisů ve středu vedle nich (značky červeně, slova modře, čtyři znaky, které přepis vede jen pod číslem, fialově). Čtyři prstence kolem středu se čtyřmi postavami, čte se po směru hodinových ručiček. V tabulkách níž je číslo (169v, 170, 171, 172) vzácný znak, který v latinkovém přepisu nemá písmeno. Vlevo nahoře stojí vně kruhu jediné slovo, `dairal`.
 
 ## Kde čteme kolo jinak než přepis
+
+[toggle] Podrobnosti: co jsme při čtení kontrolovali a kde se naše čtení liší od přepisu
 
 > !! Kolo na téhle stránce je naše normalizovaná verze, ne běžný přepis. Prošli jsme ho s RemoteFox 7. 10. 2026 znak po znaku.
 
@@ -82,9 +84,62 @@ Druhý a čtvrtý prstenec (počítáno zvenku) jsou z jednotlivých znaků, ne 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `c` | `172` ![znak 172](images/teorie/znak_172.jpg) |
 
-Čísla 169, 170, 171 a 172 jsou znaky, pro které přepis nemá písmeno ([níž](#ctyri-znaky-ktere-jsou-v-celem-rukopisu-jen-tady)). Znak 169 stojí vždy těsně se znakem `v`.
+Čísla 169, 170, 171 a 172 jsou znaky, pro které přepis nemá písmeno ([níž](#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)). Znak 169 stojí vždy těsně se znakem `v`.
 
-**Čtyři opakování se liší na jediném místě:** na devátém je v první a druhé čtvrtině `f`, ve třetí a čtvrté `p`. Na šestnáctém má běžný přepis v první čtvrtině `I` a jinde `c`; čteme `c` všude ([proč](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach), [zápis měření](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna)).
+> !! **Extrémně podezřelé: znak `v` se v textu knihy nepoužívá. Je to znak kola.**
+>
+> [toggle] Podrobnosti: kde všude v stojí a co mohlo být na f3r
+>
+> V celém přepisu stojí `v` patnáctkrát. Čtrnáctkrát na kole f57v, jednou jinde.
+>
+> | kde na kole | kolikrát |
+> |---|---|
+> | řada sedmnácti, páté místo | 4 |
+> | těsně u znaku 169 (přepis `169v`) | 4 |
+> | prstenec 1: `v` na začátku, `vs`, `v` před `r` | 3 |
+> | prstenec 3: `vo`, `v` na konci | 2 |
+> | prstenec 4 | 1 |
+>
+> Jediný výskyt mimo kolo je na listu [f3r](data/scans/f3r.jpg), řádek 9, ve slově `vor` (`sho vor sheoldam otchody ol`, herbář ruky 1):
+>
+> ![f3r, řádek 9; druhé slovo zleva čte přepis vor](images/teorie/f3r_vor.jpg)
+>
+> První znak toho slova je malá stříška s krátkým ramenem vlevo, tvarem `v` z kola podobná, jen užší. Je to jediný takový znak v běžném textu celé knihy: buď opravdu `v`, nebo nedotažený jiný znak. Z jednoho výskytu to rozhodnout nejde.
+>
+> **Co by tam mohlo stát místo `v`:** slova na `-or` s jedním znakem vpředu, vyříznutá ze stránek téže ruky ve stejném měřítku.
+>
+> ![Slovo vor z f3r vedle slov ror, lor a sor téže ruky](images/teorie/f3r_vor_kandidati.jpg)
+>
+> | slovo | kolikrát v podobě A | z toho hned po slově na `-o` | kolikrát by se po `-o` čekalo |
+> |---|---|---|---|
+> | `vor` | 1 | 1 | 0,1 |
+> | `ror` | 1 | 1 | 0,1 |
+> | `lor` | 4 | 0 | 0,2 |
+> | `sor` | 20 | 0 | 1,2 |
+>
+> `vor` stojí po slově `sho`, tedy po slově na `-o`. Jediné `ror` v celé knize stojí ve stejném okolí: `shctheo ror sheol ol` (f90v1, řádek 6) proti `sho vor sheoldam otchody ol`.
+>
+> K číslovaným znakům 169 až 172, které jsou jen na kole a na listu naproti, tak patří pátý: obyčejně vypadající písmeno, které má v řadě vlastní místo, na kole slouží i jako značka před slovy, a kniha jím nepíše.
+
+> ?? **RemoteFox, hypotéza:** Je znak `v` separátor? Takhle vypadá abeceda, když se rozdělí znaky, které jsou jen na kole a nikde jinde: dvakrát čtyři, dvakrát dva.
+>
+> | `o l d r` | `x k m f/p` | `t r` | `y c` |
+> |---|---|---|---|
+> | za nimi `v` | za nimi `169` | za nimi `170 171` | za nimi `172` |
+
+> ?? **RemoteFox, hypotéza:** Je znak `v` vizuální zobáček, který ukazuje na slovo nad sebou? Možná když se s kruhy rotuje?
+
+**Čtyři opakování se liší na jediném místě:** na devátém je v první a druhé čtvrtině `f`, ve třetí a čtvrté `p`.
+
+![Devátý znak řady sedmnácti na f57v ve čtyřech čtvrtinách](images/teorie/f57v_devaty_znak.jpg)
+
+Zleva první až čtvrtá čtvrtina, znak otočený, aby stál rovně. V první a druhé má jednu smyčku vpravo, ve třetí a čtvrté přibude druhá vlevo.
+
+> ++ **Potvrzeno:** Znaky, které se před řádek nepíšou nikdy, v řadě na kole nejsou: `q`, `ch`, `sh`, `e`, `n`.
+>
+> Před první slovo řádku se v rukopisu navíc píše jen `y`, `d`, `t`, `s` a `p` (na začátku odstavce ještě `k` a `f`). Znaky `q`, `ch`, `sh`, `e` a `n` tam nestojí nikdy, a v řadě sedmnácti druhého prstence není ani jeden z nich. Přitom `ch`, `q` a `sh` patří k nejčastějším začátkům slov uvnitř řádku: abeceda na kole tedy není abeceda běžného textu, ale spíš zásoba znaků, kterými se začíná řádek.
+>
+> Meze: platí to pro řadu, tedy pro druhý prstenec. `sh` jako samostatný znak na kole stojí dvakrát, v prvním a ve třetím prstenci. A opačným směrem to neplatí: `o`, `l`, `r` a `m` v řadě jsou, a navíc před řádek se nepíšou.
 
 ### Čtvrtý prstenec: celý text
 
@@ -127,6 +182,23 @@ Co je na pásech vidět: znaky čtvrtého prstence nestojí pod znaky řady prav
 
 Plný přepis obou prstenců, rozdělený na stejné čtvrtiny jako řada znaků. Jednotlivé znaky (značky) jsou tučně, slova obyčejně. Tučně jsou i `vs` a `ar` na začátku prvního prstence a `yf` a `vo` ve třetím: čtu je jako značky, ne jako slova. Začátek prvního prstence čtu `sa` a pak dvě značky `l` a `y`; přepis tam má `sal,y`. Na skenu jsou u sebe jen `s` a `a` (mezera 7 bodů), kdežto mezi `a` a `l` je 17 bodů a mezi `l` a `y` 20, tedy `l` stojí od obou sousedů stejně daleko. A `dydas` a `saiin` v prvním prstenci čtu každé jako jedno slovo; přepis je dělí nejistou mezerou (`dy,das` a `s,aiin`). Na skenu je mezi `dy` a `das` 0,75°, kdežto kolem nich 1,8° a 2,25°; mezi `s` a `aiin` jen 0,15°, tedy jsou psané u sebe. `saiin` stojí i ve sloupci slov na f66r.
 
+> ++ **RemoteFox, hypotéza:** První čtvrtina třetího prstence zní
+>
+> `daiin otey ofchey shes` **`o d`** `okeeod` **`l o`** `lkeeol`
+>
+> Čtu to jako zápis pravidla: nejdřív pár slov, která říkají, co se má dělat, a pak dva příklady, každý jako dvojice značek a slovo, které z nich vznikne. Něco jako „…rewrite rules pro `o d` `okeeod` ↔ `l o` `lkeeol`“.
+>
+> Obě slova mají stejný střed a liší se jen krajem, a ten kraj je právě z písmen značek před slovem:
+>
+> | značky | slovo | rozklad |
+> |---|---|---|
+> | `o d` | `okeeod` | `o` + `kee` + `od` |
+> | `l o` | `lkeeol` | `l` + `kee` + `ol` |
+>
+> Proč mi na tom záleží: samotné kolo nedává statistiky, které by odpovídaly tomu, co dělá text rukopisu ([první](docs/pozorovani/lamac_kola_2.md) a [druhý lamač kola](docs/pozorovani/lamac_kola_3.md)). Co by to spravilo? Malá sada rewrite rules, která se na výstup kola použije potom. A tady stojí dvojice písmen s vysvětlujícím textem kolem, přesně tam, kde by návod k pomůcce taková pravidla měl. **Je extrémně podezřelé, že tohle je ono.**
+>
+> Změřené to není: je to čtení jednoho místa, ne výsledek pokusu ([hypotéza 4 a poznámka k ní](#hypotezy-k-overeni)).
+
 ### Začátek, vně kruhu
 
 `dairal`
@@ -153,7 +225,53 @@ Plný přepis obou prstenců, rozdělený na stejné čtvrtiny jako řada znaků
 
 Bez výkladu: `dairal` stojí na 317°, přímo nad prvními položkami prvního prstence, a tři vnitřní prstence mají na témže místě (299° až 309°) největší mezeru, tedy svůj začátek. Skupiny značek stojí před slovem vždy po dvou nebo třech (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k` v prvním prstenci; `o d`, `l o`, `s y` ve třetím; [zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)), a dvakrát je za nimi slovo, které jimi začíná a končí: `o d okeeod`, `l o lkeeol`. Dvojice `o d` a `s y` stojí v obou prstencích. Jestli jsou prstence 1 a 3 jeden text psaný za sebou, změřeno není.
 
+## Pět znaků, které jsou v celém rukopisu jen tady
+
+Pět míst řady sedmnácti nejsou písmena běžného textu. Pro čtyři z nich (desáté, třinácté, čtrnácté a sedmnácté) přepis nemá písmeno a vede je pod číslem; na obrázcích nahoře jsou fialově. Páté je znak `v` na pátém místě řady: písmeno v přepisu má, ale kniha jím nepíše ([rámeček u řady](#druhy-prstenec-rada-sedmnacti)).
+
+| znak | číslo v přepisu | kolikrát v celém rukopisu | kde |
+|---|---|---|---|
+| ![znak 169](images/teorie/znak_169.jpg) | 169 | 5 | f57v 4×, f66r 1× |
+| ![znak 170](images/teorie/znak_170.jpg) | 170 | 5 | f57v 5× |
+| ![znak 171](images/teorie/znak_171.jpg) | 171 | 5 | f57v 5× |
+| ![znak 172](images/teorie/znak_172.jpg) | 172 | 6 | f57v 5×, f66r 1× |
+| ![znak v](images/teorie/znak_v.jpg) | písmeno `v` | 15 | f57v 14×, f3r 1× |
+
+f57v je tenhle list s kolem, f66r je sloupec jednotlivých značek na druhém listu téhož archu. Znak 169 stojí v řadě vždy těsně se znakem `v` (v přepisu `169v`). **V běžném textu knihy čtyři číslované znaky nestojí ani jednou:** jsou jen v řadě na kole (každý čtyřikrát, v každé čtvrtině na stejném místě), jednou navíc ve vnitřních prstencích kola (170 a 171 ve čtvrtém, 172 ve třetím), a dva z nich ještě jednou ve sloupci na f66r. **Znak `v` stojí v běžném textu jednou,** ve slově `vor` na f3r, a na skenu není jisté, že je to tentýž znak; na kole stojí čtrnáctkrát, v řadě i jako značka před slovy ve všech třech ostatních prstencích. Ve sloupci na f66r není.
+
+**Moje teorie:** možná to nejsou znaky abecedy, ale oddělovače, nebo zvláštní značky s pokyny, co s kolem dělat. Do textu se nepíšou, protože nejsou jeho součástí; jsou součástí pomůcky.
+
+Co se k tomu dá říct z poloh, bez výkladu: v řadě nestojí pravidelně (místa 5, 10, 13, 14 a 17), takže ji na stejně dlouhé úseky nedělí. Sedmnácté místo, znak 172, je poslední znak řady před tím, než začne další opakování; jako oddělovač čtvrtin by se choval právě on. Čtvrtý prstenec je v první polovině kruhu skoro samý jednotlivý znak, ve třetí a čtvrté čtvrtině přechází do slov (`dar`, `teodar`, `otodal`, `sheky`, `oteeody`).
+
 ## Střed: čtyři postavy a osm nápisů
+
+> !! **RemoteFox, hypotéza:** Střed popisuje, kdy použít které pravidlo. Je rozdělený na čtvrtiny, stejně jako je abeceda čtyřikrát dokola. Postavy na sebe ukazují a doslova říkají něco o těch čtvrtinách: „když jsi tady, použij tuhle část“, nebo „v dalším kroku tuhle“, něco takového. Některé mají dvě ruce, jiné jen jednu. Možná ruce určují, který kruh použít (dvě ruce, druhý kruh?). Nevím.
+
+### Ruce postav a hranice čtvrtin
+
+Co je na skenu vidět, odečteno okem (úhly na deset stupňů; 0° je nahoře, po směru hodinových ručiček):
+
+| postava | kde | rukou | kam která ruka sahá |
+|---|---|---|---|
+| horní | 12° | dvě | levá na asi 307°, k začátku nápisů `otardaly` a `arkaldy`; pravá na asi 37°, k začátku nápisu `otodaram` |
+| pravá | 93° | jedna | sevřená ruka na asi 120°, směrem ke středu u nápisu `okeely` |
+| dolní | 182° | dvě | jedna zdvižená na asi 139°, proti ruce pravé postavy; druhá na asi 216°, u konce nápisu `olkeedal` |
+| levá | 270° | jedna | na asi 234°, u začátku nápisu `ocfhor okear` |
+
+Dvě ruce mají postavy nahoře a dole, jednu postavy vlevo a vpravo; stejnoruké postavy tedy stojí proti sobě.
+
+**Všech šest rukou končí u hranic čtvrtin, ne uprostřed nich.** Čtyři opakování řady sedmnácti začínají na 46°, 135°, 220° a 309°:
+
+| hranice čtvrtin (začátek řady) | ruce u ní | paprskový nápis u ní |
+|---|---|---|
+| 46° | pravá ruka horní postavy (37°) | `aralarar` (57°) |
+| 135° | ruka pravé postavy (120°) a zdvižená ruka dolní (139°) | `okeely` (135°) |
+| 220° | druhá ruka dolní postavy (216°) a ruka levé (234°) | `ocfhor okear` (224°) |
+| 309° | levá ruka horní postavy (307°) | `arkaldy` (334°) |
+
+Na dvou hranicích (135° a 220°) se tak potkávají ruce dvou sousedních postav, na dvou je ruka jedna. To je to „ukazují na sebe“.
+
+Co z toho neplyne: že ruce něco říkají o pravidlech. Postavy stojí uprostřed svých čtvrtin a paže roztažené do stran skončí u hranic samy od sebe; pro kresbu čtyř postav v kruhu je to obvyklé rozvržení. Jisté je jen rozvržení: střed je dělený na čtyři stejně jako řada, hranice jsou vyznačené nápisem a rukama. Úhly rukou jsou odečtené z obrázku od oka, ne změřené.
 
 Uprostřed kola je růžice, kolem ní čtyři postavy a osm nápisů. Čtyři jdou obloukem kolem postav, čtyři vedou paprskem od růžice ven. Na obrázku skenu s latinkou jsou modře vedle svého místa.
 
@@ -170,22 +288,40 @@ Uprostřed kola je růžice, kolem ní čtyři postavy a osm nápisů. Čtyři j
 
 Dva z nich mají v přepisu nejisté čtení: `otodaram` může končit na `g` místo `m` a `arkaldy` může být `arkoldy`. `aralarar` má přepis jako `ara?arar`, s jedním nečitelným znakem. Na skenu je ten čtvrtý znak celý; čtu ho jako `l`. Podle stavby slov tam `l` sedí: po `ar` píše tohle písmo `al` dvakrát častěji než další `ar` (`aral` je v knize dvacetkrát, `arar` devětkrát). Nápis je tedy `aral` a `arar` za sebou. Slova ze středu se v prstencích neopakují. Střed čtu jako obrázek slova „transpozice“ ([Jak čtu list s kolem](remotefox_teorie.md#jak-ctu-list-s-kolem)).
 
-## Čtyři znaky, které jsou v celém rukopisu jen tady
+### Čtyři čtvrtiny a čára na začátku
 
-Čtyři místa řady sedmnácti (desáté, třinácté, čtrnácté a sedmnácté) nejsou písmena běžného textu. Přepis pro ně nemá písmeno a vede je pod číslem. Na obrázcích nahoře jsou fialově.
+![Kolo na f57v rozdělené na čtyři čtvrtiny řady sedmnácti](images/teorie/f57v_kolo_ctvrtiny.jpg)
 
-| znak | číslo v přepisu | kolikrát v celém rukopisu | kde |
-|---|---|---|---|
-| ![znak 169](images/teorie/znak_169.jpg) | 169 | 5 | f57v 4×, f66r 1× |
-| ![znak 170](images/teorie/znak_170.jpg) | 170 | 5 | f57v 5× |
-| ![znak 171](images/teorie/znak_171.jpg) | 171 | 5 | f57v 5× |
-| ![znak 172](images/teorie/znak_172.jpg) | 172 | 6 | f57v 5×, f66r 1× |
+Čtvrtina je jedno opakování řady sedmnácti ve druhém prstenci. Hranice je střed mezery mezi posledním znakem jednoho opakování a prvním znakem dalšího, protažený od středu ven (černě). První hranice je přes prstence vedená jinak: po čáře, která je tam opravdu nakreslená (růžově, popsaná níž); spočítaný paprsek u ní jde jen od středu ke čtvrtému prstenci.
 
-f57v je tenhle list s kolem, f66r je sloupec jednotlivých značek na druhém listu téhož archu. Znak 169 stojí v řadě vždy těsně se znakem `v` (v přepisu `169v`). **V běžném textu knihy tyhle čtyři znaky nestojí ani jednou:** jsou jen v řadě na kole (každý čtyřikrát, v každé čtvrtině na stejném místě), jednou navíc ve vnitřních prstencích kola (170 a 171 ve čtvrtém, 172 ve třetím), a dva z nich ještě jednou ve sloupci na f66r.
+**Na začátku je čára opravdu nakreslená.** Začátek prstenců narovnaný ze skenu a zvětšený; červené šipky ukazují na tahy vedené přes pás:
 
-**Moje teorie:** možná to nejsou znaky abecedy, ale oddělovače, nebo zvláštní značky s pokyny, co s kolem dělat. Do textu se nepíšou, protože nejsou jeho součástí; jsou součástí pomůcky.
+![Začátek prstenců f57v narovnaný a zvětšený, šipky u tahů nakreslených přes pásy](images/teorie/f57v_zacatek_cary.jpg)
 
-Co se k tomu dá říct z poloh, bez výkladu: v řadě nestojí pravidelně (místa 10, 13, 14 a 17), takže ji na stejně dlouhé úseky nedělí. Sedmnácté místo, znak 172, je poslední znak řady před tím, než začne další opakování; jako oddělovač čtvrtin by se choval právě on. Čtvrtý prstenec je v první polovině kruhu skoro samý jednotlivý znak, ve třetí a čtvrté čtvrtině přechází do slov (`dar`, `teodar`, `otodal`, `sheky`, `oteeody`).
+### Přechodový graf středu
+
+> !! **RemoteFox, hypotéza:** Střed je přechodový graf. Čtyři postavy jsou čtyři stavy, jedna na každou čtvrtinu řady, a osm nápisů jsou přechody mezi nimi. Když se do středu protáhnou hranice čtvrtin ([obrázek výš](#ctyri-ctvrtiny-a-cara-na-zacatku)), je to vidět: nápis psaný obloukem leží na hranici dvou čtvrtin a vede z jedné do druhé, nápis psaný paprskem leží uvnitř čtvrtiny a vede přes střed do protější.
+
+| ze čtvrtiny | do 1 | do 2 | do 3 | do 4 |
+|---|---|---|---|---|
+| **1** | – | `otodaram` | `arkaldy` | `otardaly` |
+| **2** | `otodaram` | – | `oparairdly` | `aralarar` |
+| **3** | `okeely` | `oparairdly` | – | `olkeedal` |
+| **4** | `otardaly` | `ocfhor okear` | `olkeedal` | – |
+
+![Přechodový graf středu f57v: čtyři čtvrtiny jako uzly, osm nápisů jako přechody](images/teorie/f57v_prechodovy_graf.svg)
+
+Čtvrtina 1 je nahoře a čísluje se po směru hodinových ručiček, jako na kole. Z každé čtvrtiny vedou tři cesty, do každé jiné čtvrtiny jedna:
+
+- **Obloukem k sousedovi, oběma směry stejným slovem.** `otodaram` spojuje 1 a 2, `oparairdly` 2 a 3, `olkeedal` 3 a 4, `otardaly` 4 a 1.
+- **Paprskem naproti, každým směrem vlastním slovem.** `arkaldy` z 1 do 3, `aralarar` z 2 do 4, `okeely` z 3 do 1, `ocfhor okear` z 4 do 2.
+
+Co z grafu plyne a co ne:
+
+- **Graf je úplný:** z každého stavu se dá jedním krokem do každého jiného. Žádný sled stavů tedy nezakazuje a v textu není zakázaná dvojice, kterou by šlo hledat. Předpověď z něj vznikne, až bude jasné, co v psaném slově hraje roli popisku přechodu.
+- **Těch osm slov samo to není:** každé stojí v celém rukopisu jednou, tady.
+- **Ruce postav říkají něco jiného než nápisy.** Podle rukou ([výš](#ruce-postav-a-hranice-ctvrtin)) do první čtvrtiny nevede nic: horní postava sahá k oběma svým hranicím, pravá a levá jen ke spodní, spodní k oběma. Podle nápisů vedou do první čtvrtiny tři cesty. Obojí naráz platit nemusí; graf v tabulce stojí na nápisech.
+- **Je to čtení, ne měření.** Že nápis znamená přechod, z listu neplyne; plyne z něj jen, kde nápisy leží.
 
 ## List naproti kolu: f66r
 
@@ -219,8 +355,9 @@ Seznam věcí, které si RemoteFox o kole myslí a které zatím nikdo nezměři
 | 1 | **Prstence 1 a 3 jsou jeden text a čte se nejdřív třetí, potom první.** Do třetího se nevešel, tak pokračuje ve vnějším. | Šev mezi koncem třetího a začátkem prvního je jediné místo, z toho se rozhodnout nedá. Zbývá obsah: jestli se skupiny značek v prvním prstenci vztahují ke slovům třetího a naopak, a jestli se dvojice, které stojí v obou (`o d`, `s y`), v prvním chovají jako pokračování. | neměřeno |
 | 2 | **`dairal` vně kruhu znamená něco jako „start“.** | Kde stojí zbylé čtyři výskyty slova `dairal` v rukopisu: jestli na začátku řádku, odstavce nebo stránky častěji, než by vyšlo náhodou. Na f66r stojí v textu, ne ve sloupcích. | neměřeno |
 | 3 | **Text prstenců 1 a 3 se možná čte zprava doleva.** | Slova obou prstenců rozložit na začátek, jádro a koncovku jednou popředu a jednou pozpátku a porovnat, kolik jich dá platný tvar. A totéž u skupin značek: jestli pozpátku sedí na sousední slova líp než popředu. | neměřeno |
-| 4 | **První čtvrtina třetího prstence je zápis rewrite rule se dvěma příklady:** `o d` `okeeod` a `l o` `lkeeol`, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. | Projít všechny skupiny značek v obou prstencích a spočítat, kolikrát značky sedí na kraje slova za nimi; proti tomu tytéž značky rozházené mezi slova náhodně. Zatím známo: sedí to právě u těchhle dvou. Otevřené: `o d` jsou poslední dva znaky slova `okeeod` v tom pořadí, jak stojí, kdežto `l o` jsou poslední dva znaky slova `lkeeol` obráceně. | neměřeno, návrh rámečku čeká na schválení |
+| 4 | **První čtvrtina třetího prstence je zápis rewrite rule se dvěma příklady:** `o d` `okeeod` a `l o` `lkeeol`, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. | Projít všechny skupiny značek v obou prstencích a spočítat, kolikrát značky sedí na kraje slova za nimi; proti tomu tytéž značky rozházené mezi slova náhodně. Zatím známo: sedí to právě u těchhle dvou. Otevřené: `o d` jsou poslední dva znaky slova `okeeod` v tom pořadí, jak stojí, kdežto `l o` jsou poslední dva znaky slova `lkeeol` obráceně. | neměřeno; rámeček je u [prstenců 1 a 3](#prstence-1-a-3-rewrite-rules) |
 | 5 | **Prstence 1 a 3 jsou návod, jak se staví šev,** tedy jak poslední znak slova určí začátek dalšího. | Dvojice značek vzít jako dvojici „poslední znak, první znak“ a podívat se do tabulky švu z textu rukopisu, jestli jsou to dvojice, které text u sebe má nápadně často nebo nápadně zřídka. Částečně zkoušeno jinou cestou ([zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)). | neměřeno v téhle podobě |
+| 6 | **Střed říká, kdy použít které pravidlo.** Je rozdělený na čtvrtiny stejně jako řada, která je čtyřikrát dokola. Postavy na sebe ukazují a říkají něco o čtvrtinách, něco jako „když jsi tady, použij tuhle část“ nebo „v dalším kroku tuhle“. Některé mají dvě ruce, jiné jednu. | Poloha se změřit dá a sedí zhruba: čtyři nápisy psané paprskem od středu leží na 57°, 135°, 224° a 334°, čtyři opakování řady začínají na 46°, 135°, 220° a 309° (rozdíl 11°, 0°, 4° a 25°). V každé výseči mezi paprsky je jedna postava. Ruce jsou popsané [u středu](#ruce-postav-a-hranice-ctvrtin): horní a dolní postava mají dvě, levá a pravá jednu, a všech šest rukou končí u hranic čtvrtin. Zbývá: jestli počet rukou určuje, který prstenec se použije (dvě ruce, druhý prstenec?), a podívat se, jestli se text prstenců 1 a 3 liší čtvrtinu od čtvrtiny tak, aby to dávalo čtyři sady pravidel. Řada sama se mezi čtvrtinami liší jen devátým místem (`f`, `f`, `p`, `p`). | poloha a ruce popsány; střed čtený jako přechodový graf je [u středu](#prechodovy-graf-stredu); zbytek ne |
 
 ### Poznámka k hypotézám 3 a 4: jeden příklad sedí popředu, druhý pozpátku
 
@@ -238,3 +375,315 @@ Co s tím jde udělat, zatím bez měření:
 - **Značky nejsou konec slova, ale jeho kraje.** První značka je první znak slova (`o` v `okeeod`, `l` v `lkeeol`), druhá je znak z konce. Pak sedí první značka u obou stejně a liší se jen to, který znak konce druhá značka bere: poslední (`d`), nebo předposlední (`o`).
 - **Jsou to dvě různá pravidla,** ne dva příklady jednoho.
 - **Je to náhoda dvou míst.** Dvě slova na rozhodnutí nestačí; proto je u čtvrté hypotézy test přes všechny skupiny značek v obou prstencích.
+
+## Grafické vztahy v kole
+
+Co je na kole vidět, když se místa, která k sobě patří, spojí čarou. Jen kresba a polohy, bez výkladu.
+
+### Stejná slova
+
+![Kolo na f57v, sken s latinkou; slova, která v prstencích stojí dvakrát, jsou podbarvená a spojená čarou](images/teorie/f57v_kolo_stejna_slova.jpg)
+
+Tentýž sken s latinkou jako nahoře. Každé slovo, které v prstencích stojí víckrát, je na skenu podbarvené a jeho výskyty spojuje čára, každé slovo svou barvou.
+
+| slovo | barva | první místo | druhé místo | o kolik stupňů od sebe |
+|---|---|---|---|---|
+| `ar` | růžová | prstenec 1, 1. čtvrtina, 340° | prstenec 4, 2. čtvrtina, 90° | 110° |
+| `otey` | zelená | prstenec 1, 2. čtvrtina, 117° | prstenec 3, 1. čtvrtina, 321° | 156° |
+| `dal` | oranžová | prstenec 1, 3. čtvrtina, 179° | prstenec 3, 4. čtvrtina, 227° | 48° |
+| `okal` | tyrkysová | prstenec 1, 4. čtvrtina, 236° | prstenec 1, 4. čtvrtina, 244° | 8° |
+| `daiin` | žlutá | prstenec 3, 1. čtvrtina, 310° | prstenec 3, 4. čtvrtina, 248° | 62° |
+| `aiin` | černá | prstenec 3, 4. čtvrtina, 260° | prstenec 4, 1. čtvrtina, 343° | 82° |
+
+Úhly jsou středy inkoustu položky (0° nahoře, po směru hodinových ručiček), čtvrtiny jsou čtvrtiny řady sedmnácti.
+
+Co je na obrázku vidět:
+
+- **Opakuje se šest slov a každé právě dvakrát.** Slova středu ani `dairal` vně kruhu v prstencích nestojí.
+- **Čtyři páry spojují dva různé prstence** (`ar` první se čtvrtým, `otey` a `dal` první se třetím, `aiin` třetí se čtvrtým), **dva leží v jednom prstenci:** `okal okal` hned za sebou v prvním a `daiin` dvakrát ve třetím.
+- **Žádný pár neleží na jednom paprsku.** Mezi různými prstenci jsou si nejblíž oba výskyty `dal`, 48° od sebe. Dvojice značek `o d` a `s y` se chovají obráceně: stojí v prvním a třetím prstenci na stejném paprsku (351° a 356°, 96° a 91°; [skupiny značek](ZNACKY.md#skupiny-znacek-mezi-slovy)).
+- **Ve třetím prstenci leží všech pět výskytů opakovaných slov u jeho začátku,** na 103° z kruhu: konec prstence je `dal` `172` `daiin` `aiin` a začátek `daiin` `otey`. V prvním prstenci jsou rozložené po celém kruhu. Všimla jsem si toho až na obrázku, proti náhodě to změřené není.
+
+Co obrázek nespojuje:
+
+- **Jednotlivé značky a řadu sedmnácti.** Slovem se tu rozumí položka o dvou a více znacích.
+- **Slovo schované v delším slově.** `aiin` stojí i v `daiin`, `saiin`, `opaiin` a `chedaiin`, `dal` v `ddal`, `deeodal`, `otodal` a v nápisu `olkeedal` ve středu; spojené jsou jen položky, které se shodují celé.
+- **Značku se slovem rozlišuje jen čtení.** `ar` v prvním prstenci čtu jako značku ([proč](#prstence-1-a-3-rewrite-rules)), ve čtvrtém stojí mezi jednotlivými znaky jako slovo; zápis je stejný, proto je spojené.
+
+### Slova uvnitř delších slov
+
+![Kolo na f57v; slova, která stojí samostatně a zároveň uvnitř delšího slova, podbarvená a spojená čarou](images/teorie/f57v_kolo_slova_v_slovech.jpg)
+
+Krátké slovo je tu položka o dvou a více znacích, která na kole stojí i sama; delší slovo je jiná položka prstenců 1, 3 a 4, nápis středu nebo `dairal`, která ji obsahuje jako souvislý úsek znaků. U delšího slova je podbarvená jen část, kde krátké slovo leží, a čára vede k nejbližšímu místu, kde krátké slovo stojí samo. Jedno krátké slovo má jednu barvu: `sa` růžová, `aiin` zelená, `dal` oranžová, `daiin` tyrkysová, `daram` žlutá, `kedar` černá.
+
+`ar` leží uvnitř šestnácti slov a `dar` uvnitř šesti; každé má vlastní obrázek, jinak by se čáry slily.
+
+![Kolo na f57v; kde všude stojí ar uvnitř delšího slova](images/teorie/f57v_kolo_slova_v_slovech_ar.jpg)
+
+![Kolo na f57v; kde všude stojí dar uvnitř delšího slova](images/teorie/f57v_kolo_slova_v_slovech_dar.jpg)
+
+| krátké slovo | kde stojí samostatně (prstenec, úhel) | ve kterých delších slovech (slovo, prstenec nebo střed, úhel) | počet: samostatně / v delších slovech |
+|---|---|---|---|
+| `ar` | prstenec 1, 340°; prstenec 4, 90° | `sar` (prstenec 1, 73°); `karody` (prstenec 1, 186°); `daram` (prstenec 1, 215°); `qokar` (prstenec 1, 230°); `dkedar` (prstenec 3, 61°); `aros` (prstenec 3, 80°); `kedar` (prstenec 3, 218°); `daro` (prstenec 3, 285°); `dar` (prstenec 4, 168°); `teodar` (prstenec 4, 194°); `otodaram` (střed, 60°); `oparairdly` (střed, 135°); `otardaly` (střed, 271°); `aralarar` (střed, 57°, 3×); `okear` (střed, 227°); `arkaldy` (střed, 331°) | 2 / 16 |
+| `sa` | prstenec 1, 313° | `sar` (prstenec 1, 71°); `saiin` (prstenec 1, 300°) | 1 / 2 |
+| `aiin` | prstenec 3, 260°; prstenec 4, 343° | `opaiin` (prstenec 1, 172°); `saiin` (prstenec 1, 303°); `daiin` (prstenec 3, 311°); `chedaiin` (prstenec 3, 116°); `daiin` (prstenec 3, 249°) | 2 / 5 |
+| `dal` | prstenec 1, 179°; prstenec 3, 227° | `ddal` (prstenec 1, 83°); `deeodal` (prstenec 3, 166°); `otodal` (prstenec 4, 219°); `olkeedal` (střed, 220°); `otardaly` (střed, 288°) | 2 / 5 |
+| `dar` | prstenec 4, 166° | `daram` (prstenec 1, 214°); `dkedar` (prstenec 3, 60°); `kedar` (prstenec 3, 216°); `daro` (prstenec 3, 284°); `teodar` (prstenec 4, 192°); `otodaram` (střed, 59°) | 1 / 6 |
+| `daiin` | prstenec 3, 310°; prstenec 3, 248° | `chedaiin` (prstenec 3, 114°) | 2 / 1 |
+| `daram` | prstenec 1, 216° | `otodaram` (střed, 62°) | 1 / 1 |
+| `kedar` | prstenec 3, 214° | `dkedar` (prstenec 3, 58°) | 1 / 1 |
+
+- **Krátkých slov je osm a dvojic „krátké slovo, delší slovo“ 37,** z toho 16 připadá na `ar`. `dairal` není v žádné, ani jako krátké, ani jako delší slovo.
+- **Slova do sebe zapadají v řetězech:** `ar` leží v `dar`, `dar` v `kedar` a v `daram`, `kedar` v `dkedar` a `daram` v `otodaram`. Stejně `aiin` v `daiin` a `daiin` v `chedaiin`.
+- **Šest z osmi nápisů středu obsahuje `ar`** (`otodaram`, `oparairdly`, `otardaly`, `arkaldy`, `okear` z nápisu `ocfhor okear` a `aralarar`, ten třikrát); nemají ho `olkeedal` a `okeely`.
+- **Meze.** Poloha podbarvené části uvnitř slova je odhad úměrný pořadí znaků, ne měření inkoustu. Čára vede jen k nejbližšímu samostatnému výskytu; kde jdou dvě čáry téže barvy skoro stejným směrem, překrývají se. `ar` v prvním prstenci čtu jako značku. Proti náhodě nic z toho změřené není: `ar` je v celém rukopisu běžná koncovka a běžné slovo.
+
+Rozdělení kola na čtyři čtvrtiny a čára nakreslená na začátku jsou [u středu](#ctyri-ctvrtiny-a-cara-na-zacatku); hranice čtvrtin se v oddílech níž berou odtamtud.
+
+### Čáry ze středu skrz nápisy
+
+Námět Indyho: protáhnout čáru ze středu kola skrz každý ze čtyř nápisů psaných paprskem až na okraj.
+
+![Kolo na f57v s čarami vedenými ze středu skrz čtyři nápisy psané paprskem](images/teorie/f57v_kolo_cary_z_napisu.jpg)
+
+Plná čára vede přesně ze středu kola středem inkoustu nápisu a dál na okraj. Čárkovaná je osa slova samého, tedy směr, kterým je slovo napsané; ta středem kola projít nemusí. Barva je barva čtvrtiny, ve které nápis leží. „Míjí střed o“ je v bodech skenu.
+
+| nápis | čára | úhel u nápisu | úhel na okraji | míjí střed o | řada | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|---|---|---|
+| `aralarar` | ze středu skrz střed slova | 57.2° | 57.2° | 0 | 3. místo 2. čtvrtiny, `d` | `sh` | `dkedar` | `x` |
+| `aralarar` | osa slova | 58.5° | 59.6° | 5 | mezera | mezera | `dkedar` | mezera |
+| `okeely` | ze středu skrz střed slova | 134.6° | 134.6° | 0 | mezera | `dkals` | `eeety` | mezera |
+| `okeely` | osa slova | 135.8° | 142.7° | 23 | mezera | mezera | mezera | mezera |
+| `ocfhor okear` | ze středu skrz střed slova | 225.5° | 225.5° | 0 | 3. místo 4. čtvrtiny, `d` | `qokar` | `dal` | mezera |
+| `ocfhor okear` | osa slova | 226.3° | 236.2° | 45 | 5. místo 4. čtvrtiny, `v` | `okal` | `172` | `sheky` |
+| `arkaldy` | ze středu skrz střed slova | 327.2° | 327.2° | 0 | mezera | `soeos` | mezera | `m` |
+| `arkaldy` | osa slova | 326.8° | 316.6° | 45 | mezera | `l` | `otey` | mezera |
+
+- **Plné čáry končí na 57°, 135°, 226° a 327°.** `aralarar` i `ocfhor okear` protnou v řadě třetí místo, znak `d`, jedna ve druhé a druhá ve čtvrté čtvrtině. `okeely` padne do mezery mezi druhou a třetí čtvrtinou, tedy na hranici. `arkaldy` padne do mezery mezi čtvrtým a pátým místem první čtvrtiny.
+- **Protější čáry neleží v jedné přímce:** `aralarar` s `ocfhor okear` svírají 168° a `okeely` s `arkaldy` 167°.
+- **Přesně od středu je napsaný jen `aralarar`** (osa míjí střed o 5 bodů). Osy ostatních tří ho míjejí o 23 až 45 bodů a na okraji končí o 8° až 11° jinde než plná čára: `okeely` na 143° a `ocfhor okear` na 236°, obě stočené po směru hodin, `arkaldy` na 317°, stočená proti směru.
+- **Meze.** Střed inkoustu je jistý asi na stupeň. Osa krátkého slova jen na několik stupňů: do inkoustu se u `okeely` plete obrys růžice a u všech smyčky vysokých znaků, a bez ořezu vyšly osy o 3° až 5° jinak. Na okraji kola je to chyba jednoho místa řady. Kolik shod by daly čtyři čáry vedené náhodně, změřené není.
+
+#### Čáry, které projdou stejným znakem a nápisy zároveň
+
+Otázka RemoteFox: dá se to udělat tak, aby čáry byly zhruba v pravých úhlech a zároveň prošly stejnými písmeny? Dá, když čáry nevycházejí přesně ze středu kružnic a když nemusejí svírat přesně 90°.
+
+![Kolo na f57v; čtyři čáry z jednoho bodu, každá skrz nápis své čtvrtiny a skrz znak d na třetím místě řady](images/teorie/f57v_kolo_cary_jednim_znakem.jpg)
+
+Pro každé místo řady jsem vedla čtyři čáry, v každé čtvrtině jednu: od znaku na tom místě středem inkoustu nápisu, který v té čtvrtině leží. Tabulka říká, jestli se ty čtyři čáry sejdou v jednom bodě.
+
+| místo | znak | společný bod: bodů od středu, směr | čáry ho míjejí o (bodů skenu, 1. až 4. čtvrtina) | úhly mezi sousedními čarami |
+|---|---|---|---|---|
+| 1 | `o` | 44, 54° | 41, 42, 37, 34 | 100°, 93°, 83°, 85° |
+| 2 | `l` | 41, 55° | 23, 24, 20, 20 | 100°, 92°, 81°, 87° |
+| 3 | `d` | 40, 57° | 1, 1, 1, 2 | 100°, 92°, 78°, 90° |
+| 4 | `r` | 36, 67° | 24, 23, 21, 19 | 98°, 92°, 79°, 91° |
+| 5 | `v` | 33, 76° | 44, 44, 38, 38 | 97°, 92°, 79°, 92° |
+| 6 | `x` | 30, 76° | 69, 68, 57, 60 | 97°, 91°, 78°, 94° |
+| 7 | `k` | 29, 84° | 91, 92, 74, 81 | 97°, 91°, 78°, 95° |
+| 8 | `m` | 25, 92° | 107, 108, 88, 98 | 96°, 91°, 78°, 95° |
+| 9 | `f` | 23, 107° | 125, 134, 103, 121 | 96°, 90°, 80°, 93° |
+| 10 | `169v` | 17, 116° | 145, 152, 121, 143 | 95°, 90°, 81°, 95° |
+| 11 | `t` | 10, 131° | 161, 168, 138, 163 | 92°, 90°, 82°, 96° |
+| 12 | `r` | 3, 166° | 171, 179, 152, 182 | 90°, 89°, 85°, 96° |
+| 13 | `170` | 4, 24° | 184, 188, 159, 198 | 90°, 87°, 85°, 98° |
+| 14 | `171` | 9, 41° | 197, 197, 162, 212 | 91°, 84°, 86°, 99° |
+| 15 | `y` | 10, 43° | 204, 204, 166, 220 | 92°, 83°, 87°, 98° |
+| 16 | `c` | 15, 56° | 210, 203, 164, 226 | 92°, 81°, 86°, 101° |
+| 17 | `172` | 17, 65° | 213, 202, 163, 229 | 90°, 82°, 85°, 103° |
+
+- **U třetího místa řady, znaku `d`, se čtyři čáry sejdou v jednom bodě na 1 až 2 body skenu.** U sousedních míst se míjejí o 20 a víc, dál po řadě o desítky až stovky.
+- **Ten bod leží 40 bodů od středu kružnic, směrem k nápisu `aralarar`** (57°); poloměr řady je 925 bodů.
+- **Úhly mezi sousedními čarami jsou 100°, 92°, 78° a 90°,** tedy kříž, ale ne pravoúhlý.
+- **Meze.** Střed znaku a střed nápisu znám na několik bodů, takže shoda na 1 až 2 body je lepší než měření samo; poctivě je to „v mezích měření“. Že se čáry u nějakého místa na začátku řady skoro sejdou, plyne už z toho, kde nápisy leží; že to vyjde přesně na znak, a ne mezi dva, je náhoda asi jedna ku pěti. Je to konstrukce, která jde udělat, ne důkaz, že ji písař udělal.
+
+Dvě další věci z téhož počítání. Přímky vedené rovnou dvojicí protějších nápisů jsou na sebe kolmé a obě končí u druhého a čtvrtého místa řady, tedy těsně z obou stran vedle `d`:
+
+| přímka | konec v 1. nebo 2. čtvrtině | konec ve 3. nebo 4. čtvrtině |
+|---|---|---|
+| nápisy 1. a 3. čtvrtiny | 322.8°, nejblíž 4. místo 1. čtvrtiny `r` (-1.9°) | 140.3°, nejblíž 2. místo 3. čtvrtiny `l` (-0.2°) |
+| nápisy 2. a 4. čtvrtiny | 52.8°, nejblíž 2. místo 2. čtvrtiny `l` (+1.3°) | 230.0°, nejblíž 4. místo 4. čtvrtiny `r` (-1.2°) |
+
+Svírají 89,8° a kříží se 30 bodů od středu kola.
+
+A řada sama je do kříže rozvržená, jen ne kolem středu kružnic. Přímka tímtéž místem řady v první a třetí čtvrtině a přímka tímtéž místem ve druhé a čtvrté svírají u všech sedmnácti míst 86° až 90° a kříží se 55 až 108 bodů pod středem kružnic. Kříž s rameny po 90° vedený přímo ze středu kružnic naopak stejným místem ve všech čtyřech čtvrtinách neprojde, protože čtvrtiny nejsou stejně široké.
+
+| místo | znak | úhel mezi přímkami | kříží se: bodů od středu, směr |
+|---|---|---|---|
+| 1 | `o` | 88.8° | 76, 181° |
+| 2 | `l` | 89.8° | 86, 176° |
+| 3 | `d` | 89.1° | 100, 177° |
+| 4 | `r` | 88.4° | 94, 179° |
+| 5 | `v` | 87.9° | 90, 180° |
+| 6 | `x` | 87.3° | 103, 180° |
+| 7 | `k` | 87.0° | 106, 187° |
+| 8 | `m` | 86.6° | 99, 190° |
+| 9 | `f` | 87.3° | 93, 199° |
+| 10 | `169v` | 86.8° | 86, 201° |
+| 11 | `t` | 86.0° | 73, 202° |
+| 12 | `r` | 86.3° | 55, 194° |
+| 13 | `170` | 86.3° | 63, 185° |
+| 14 | `171` | 87.1° | 80, 186° |
+| 15 | `y` | 87.6° | 82, 194° |
+| 16 | `c` | 87.3° | 101, 193° |
+| 17 | `172` | 85.8° | 108, 198° |
+
+### Čáry ze středu do každého `v`
+
+Znak `v` kniha v textu nepoužívá ([rámeček u řady](#druhy-prstenec-rada-sedmnacti)). Tady je čára ze středu kola do každého ze čtrnácti `v`, znak sám je v kroužku. Růžově `v` na pátém místě řady, fialově `v` u znaku 169, zeleně `v` jako značka mezi slovy.
+
+![Kolo na f57v s čarou ze středu do každého znaku v](images/teorie/f57v_kolo_cary_do_v.jpg)
+
+| č. | prstenec | položka | co to je | úhel |
+|---|---|---|---|---|
+| 1 | 1 | `v` | značka | 309.1° |
+| 2 | 1 | `vs` | značka | 333.4° |
+| 3 | 1 | `v` | značka | 196.3° |
+| 4 | 2 | `v` | řada sedmnácti | 329.8° |
+| 5 | 2 | `169v` | u znaku 169 | 358.0° |
+| 6 | 2 | `v` | řada sedmnácti | 65.2° |
+| 7 | 2 | `169v` | u znaku 169 | 91.4° |
+| 8 | 2 | `v` | řada sedmnácti | 155.0° |
+| 9 | 2 | `169v` | u znaku 169 | 181.9° |
+| 10 | 2 | `v` | řada sedmnácti | 235.5° |
+| 11 | 2 | `169v` | u znaku 169 | 261.8° |
+| 12 | 3 | `vo` | značka | 174.8° |
+| 13 | 3 | `v` | značka | 294.0° |
+| 14 | 4 | `v` | značka | 307.1° |
+
+Na jednom paprsku: 1 a 14 (2.0°).
+
+Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
+
+- **`v` u znaku 169 stojí na osách listu:** nahoře (358°), vpravo (91°) a dole (182°), do dvou stupňů přesně; čtvrté, vlevo, je o osm stupňů vedle (262°). Skoro tam, kde hlavy postav středu (12°, 93°, 182°, 270°).
+- **Čtyři ze šesti značek `v` stojí u začátku prstenců,** mezi 294° a 333°: první položka prvního prstence, druhá položka čtvrtého, poslední položka třetího (těsně před nakreslenou čarou) a `vs` v prvním. Zbylé dvě jsou dole (175° a 196°).
+- **`v` na začátku prvního a čtvrtého prstence leží na jednom paprsku** (309° a 307°).
+- **Dvojic na jednom paprsku a na jedné přímce přes střed je tolik, kolik dá náhoda:** z 91 dvojic se do tří stupňů čeká asi jedna a půl od každého druhu, vyšla jedna a jedna.
+- **Meze.** U `169v`, `vs` a `vo` je úhel `v` odhad podle pořadí znaků v položce, ne měření inkoustu. „Osy listu“ jsou osy skenu; o kolik je list na skenu pootočený, jsem neměřila.
+
+### Čtvrtiny narovnané do řádků
+
+Každá čtvrtina vyříznutá ze skenu a narovnaná: úhel běží doprava, vnější prstenec je nahoře, vnitřní dole. Co na kole stojí na jednom paprsku, stojí tady nad sebou. Nad každou položkou je její čtení (značky červeně, slova modře, číslované znaky fialově), nahoře stupnice úhlů, svislé černé čáry jsou hranice čtvrtiny. Výřez začíná 7° před hranicí a končí 3° za další, takže se sousední obrázky na krajích překrývají.
+
+**První čtvrtina**
+
+![První čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_1.jpg)
+
+**Druhá čtvrtina**
+
+![Druhá čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_2.jpg)
+
+**Třetí čtvrtina**
+
+![Třetí čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_3.jpg)
+
+**Čtvrtá čtvrtina**
+
+![Čtvrtá čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_4.jpg)
+
+Měřítko úhlu je pro všechny prstence jedno, to přirozené pro druhý prstenec. Písmo prvního prstence proto vychází asi o pětinu užší než na skenu, třetího o čtvrtinu širší a čtvrtého o šest desetin širší; výška znaků se nemění. Ve druhé čtvrtině je nahoře vidět okraj listu: kolo sahá skoro ke hřbetu a kus pásu vně prvního prstence už na skenu není (bílá).
+
+### Loukotě: co leží pod kterým znakem řady
+
+![Kolo na f57v s loukotí vedenou každým znakem řady sedmnácti](images/teorie/f57v_kolo_loukote.jpg)
+
+Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, v barvě své čtvrtiny (první růžová, druhá zelená, třetí oranžová, čtvrtá tyrkysová). Přes inkoust řady samé je vynechaný. Loukoť položku protíná, když střed znaku řady leží mezi začátkem a koncem jejího inkoustu.
+
+| prstenec | na značku | z toho na tentýž znak, jaký má řada | na slovo | do mezery |
+|---|---|---|---|---|
+| 1 | 9 | 0 (žádný) | 40 | 19 |
+| 3 | 9 | 0 (žádný) | 37 | 22 |
+| 4 | 24 | 3 (`l`, `r`, `d`) | 21 | 23 |
+
+- **Jednomu znaku řady neodpovídá jedna věc pod ním.** V prvním a třetím prstenci padne loukoť nejčastěji na slovo (40 a 37 z 68) a totéž slovo protnou dvě až pět loukotí za sebou (`teodar` pět, `otodal` pět přes hranici čtvrtin); asi třetina loukotí padne do mezery (19 až 23 z 68).
+- **Ve čtvrtém prstenci padne na jednotlivý znak 24 loukotí z 68 a jen třikrát je to tentýž znak, jaký má řada:** `l` a `r` v první čtvrtině, `d` ve třetí.
+- **Stejné místo řady nedá ve dvou čtvrtinách stejnou položku ani jednou,** v žádném ze tří prstenců.
+- Že prstence proti sobě zarovnané nejsou, vyšlo už z měření ([zápis](ZNACKY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo), I24); tady je to znak po znaku.
+
+**1. čtvrtina**
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 309° | `v` | `daiin` | · |
+| 2 | `l` | 314° | `sa` | `daiin` | `l` |
+| 3 | `d` | 319° | · | `otey` | · |
+| 4 | `r` | 325° | `soeos` | `otey` | `r` |
+| 5 | `v` | 330° | `soeos` | `ofchey` | `m` |
+| 6 | `x` | 336° | `vs` | `ofchey` | · |
+| 7 | `k` | 341° | `ar` | `ofchey` | `aiin` |
+| 8 | `m` | 345° | `okees` | `shes` | `aiin` |
+| 9 | `f` | 350° | `okees` | `shes` | · |
+| 10 | `169v` | 357° | · | `o` | `d` |
+| 11 | `t` | 4° | `soefchees` | `d` | `170` |
+| 12 | `r` | 10° | `l` | `okeeod` | `c` |
+| 13 | `170` | 17° | `sos` | `okeeod` | `f` |
+| 14 | `171` | 24° | `okey` | `l` | `s` |
+| 15 | `y` | 30° | · | · | · |
+| 16 | `c` | 35° | · | `lkeeol` | `l` |
+| 17 | `172` | 42° | `o` | `lkeeol` | · |
+
+**2. čtvrtina**
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 47° | `rkedam` | · | `k` |
+| 2 | `l` | 52° | `rkedam` | `dkedar` | · |
+| 3 | `d` | 57° | `sh` | `dkedar` | `x` |
+| 4 | `r` | 61° | · | `dkedar` | `l` |
+| 5 | `v` | 65° | `ofol` | · | · |
+| 6 | `x` | 71° | `sar` | `yf` | `r` |
+| 7 | `k` | 76° | · | · | `171` |
+| 8 | `m` | 79° | `ddal` | `aros` | `171` |
+| 9 | `f` | 85° | `ddal` | `aros` | `171` |
+| 10 | `169v` | 90° | `yty` | · | `ar` |
+| 11 | `t` | 95° | · | · | · |
+| 12 | `r` | 100° | · | · | `o` |
+| 13 | `170` | 106° | `daiir` | `chedaiin` | `r` |
+| 14 | `171` | 114° | `otey` | `chedaiin` | `a` |
+| 15 | `y` | 121° | · | · | `t` |
+| 16 | `c` | 126° | `dshdy` | `k` | · |
+| 17 | `172` | 131° | · | `eeety` | · |
+
+**3. čtvrtina**
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 136° | `dkals` | `eeety` | `s` |
+| 2 | `l` | 141° | `dkals` | `eeety` | · |
+| 3 | `d` | 146° | `oty` | · | `d` |
+| 4 | `r` | 151° | `pchchy` | · | · |
+| 5 | `v` | 155° | `pchchy` | `deeodal` | · |
+| 6 | `x` | 160° | `a` | `deeodal` | · |
+| 7 | `k` | 166° | · | `deeodal` | `dar` |
+| 8 | `m` | 170° | `opaiin` | · | `dar` |
+| 9 | `p` | 175° | · | `vo` | `teodar` |
+| 10 | `169v` | 181° | · | · | `teodar` |
+| 11 | `t` | 186° | `karody` | `tchor` | `teodar` |
+| 12 | `r` | 191° | `karody` | `tchor` | `teodar` |
+| 13 | `170` | 195° | · | `tchor` | `teodar` |
+| 14 | `171` | 201° | · | `sh` | · |
+| 15 | `y` | 207° | `okeey` | · | `otodal` |
+| 16 | `c` | 211° | · | `kedar` | `otodal` |
+| 17 | `172` | 217° | `daram` | `kedar` | `otodal` |
+
+**4. čtvrtina**
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 221° | · | · | `otodal` |
+| 2 | `l` | 223° | `qokar` | · | `otodal` |
+| 3 | `d` | 227° | `qokar` | `dal` | · |
+| 4 | `r` | 231° | `qokar` | · | `sheky` |
+| 5 | `v` | 236° | `okal` | `172` | `sheky` |
+| 6 | `x` | 239° | · | · | `sheky` |
+| 7 | `k` | 244° | `okal` | `daiin` | · |
+| 8 | `m` | 248° | `d` | `daiin` | · |
+| 9 | `p` | 255° | `l` | · | `oteeody` |
+| 10 | `169v` | 261° | `shkeal` | `aiin` | `oteeody` |
+| 11 | `t` | 267° | `shkeal` | · | `oteeody` |
+| 12 | `r` | 273° | `dydas` | `otal` | `x` |
+| 13 | `170` | 279° | `dydas` | · | · |
+| 14 | `171` | 285° | · | `daro` | `l` |
+| 15 | `y` | 291° | `sher` | · | · |
+| 16 | `c` | 294° | `sher` | `v` | · |
+| 17 | `172` | 299° | `saiin` | · | · |

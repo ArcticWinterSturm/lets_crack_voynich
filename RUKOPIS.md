@@ -84,7 +84,7 @@ Počítáno přes celý přepis (všechny druhy textu, u nejistých míst první
 
 **Znaky bez písmene**
 
-Přepis je píše číslem (`@169;`). Různých je 85, z toho 51 stojí v celém rukopisu jednou. Čtyři z nich tvoří řadu na kole f57v a jinde než tam a ve sloupci na f66r nejsou (rozbor v [teorii kola](remotefox_analyza_kola.md#ctyri-znaky-ktere-jsou-v-celem-rukopisu-jen-tady)):
+Přepis je píše číslem (`@169;`). Různých je 85, z toho 51 stojí v celém rukopisu jednou. Čtyři z nich tvoří řadu na kole f57v a jinde než tam a ve sloupci na f66r nejsou (rozbor v [teorii kola](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)):
 
 | znak | `169` | `170` | `171` | `172` |
 |---|---:|---:|---:|---:|

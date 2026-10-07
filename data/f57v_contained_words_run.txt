@@ -1,0 +1,14 @@
+### Slova uvnitř delších slov
+
+| krátké slovo | kde stojí samostatně (prstenec, úhel) | ve kterých delších slovech (slovo, prstenec nebo střed, úhel) | počet: samostatně / v delších slovech |
+|---|---|---|---|
+| `ar` | prstenec 1, 340°; prstenec 4, 90° | `sar` (prstenec 1, 73°); `karody` (prstenec 1, 186°); `daram` (prstenec 1, 215°); `qokar` (prstenec 1, 230°); `dkedar` (prstenec 3, 61°); `aros` (prstenec 3, 80°); `kedar` (prstenec 3, 218°); `daro` (prstenec 3, 285°); `dar` (prstenec 4, 168°); `teodar` (prstenec 4, 194°); `otodaram` (střed, 60°); `oparairdly` (střed, 135°); `otardaly` (střed, 271°); `aralarar` (střed, 57°, 3×); `okear` (střed, 227°); `arkaldy` (střed, 331°) | 2 / 16 |
+| `sa` | prstenec 1, 313° | `sar` (prstenec 1, 71°); `saiin` (prstenec 1, 300°) | 1 / 2 |
+| `aiin` | prstenec 3, 260°; prstenec 4, 343° | `opaiin` (prstenec 1, 172°); `saiin` (prstenec 1, 303°); `daiin` (prstenec 3, 311°); `chedaiin` (prstenec 3, 116°); `daiin` (prstenec 3, 249°) | 2 / 5 |
+| `dal` | prstenec 1, 179°; prstenec 3, 227° | `ddal` (prstenec 1, 83°); `deeodal` (prstenec 3, 166°); `otodal` (prstenec 4, 219°); `olkeedal` (střed, 220°); `otardaly` (střed, 288°) | 2 / 5 |
+| `dar` | prstenec 4, 166° | `daram` (prstenec 1, 214°); `dkedar` (prstenec 3, 60°); `kedar` (prstenec 3, 216°); `daro` (prstenec 3, 284°); `teodar` (prstenec 4, 192°); `otodaram` (střed, 59°) | 1 / 6 |
+| `daiin` | prstenec 3, 310°; prstenec 3, 248° | `chedaiin` (prstenec 3, 114°) | 2 / 1 |
+| `daram` | prstenec 1, 216° | `otodaram` (střed, 62°) | 1 / 1 |
+| `kedar` | prstenec 3, 214° | `dkedar` (prstenec 3, 58°) | 1 / 1 |
+
+Krátkých slov: 8, dvojic (krátké slovo, delší slovo): 37; bez `ar`: 21.

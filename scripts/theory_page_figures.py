@@ -14,6 +14,10 @@ of angle, with the readings under them (f57v_pasy_N.jpg). And the tables, printe
 seventeen once (where the four repetitions differ, both signs); the full transliteration of rings 1, 3 and 4,
 cut at the quarters of the row, single marks set apart from words. An item that starts up to LEEWAY degrees
 before the first sign of a quarter goes with that quarter: the rings of text start a little before the row.
+One more picture for the chapter on the graphic relations of the wheel: the scan with the transliteration
+again, the words that stand in the rings more than once marked over (RING_INK, the ink of the rings as
+above) and joined by a line, each word in a colour of its own (f57v_kolo_stejna_slova.jpg), and a table of
+them.
 
 Angles    From data/f57v_prstence.tsv (the ink of every item, measured on the scan; 0 degrees at the top,
           clockwise).
@@ -25,6 +29,14 @@ Signs     A rare sign of the transliteration with no letter of its own is shown 
           171, 172), in the pictures in a colour of its own (NUMBERED). A table of the four with a picture of
           each and how often and where it stands in the whole transliteration is printed too.
 
+Sign v    The letter v of the transliteration (the fifth sign of the row) is counted over the whole
+          transliteration by page, and the one line outside f57v where it stands (ELSEWHERE: the scan and the
+          box of the line on it) is cut out enlarged (f3r_vor.jpg). Beside it stand words that could be
+          meant there instead (CANDIDATES: the word, its locus, the scan and the box of the word on it,
+          found by eye), all at one scale of the script (f3r_vor_kandidati.jpg), and a table of how often
+          each stands in the paragraphs of language A and how often right after a word that ends in o, as
+          vor does.
+
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/theory_page_figures.py > theory_page_figures_run.txt
 """
@@ -35,6 +47,7 @@ import io
 import re
 import math
 import corpus
+import q_marker
 import cairosvg
 import numpy as np
 import f57v_drawing
@@ -54,6 +67,7 @@ FOLDER = Path("../images/teorie")
 SHOWN = 1100
 ROW = 17
 PLACE = 16
+DIFFERING = 9
 ENLARGED = 3
 SIGN = 1
 INK = 120
@@ -95,6 +109,22 @@ WRITTEN = 46
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 MARKED_INK = "#c00000"
 WORD_INK = "#0a2f9c"
+RING_INK = {"prstenec1": (1090, 1160), "prstenec2": (890, 960), "prstenec3": (700, 750), "prstenec4": (530, 600)}
+LINK_COLOURS = ("#e6007e", "#00a651", "#ff8c00", "#00a0c6", "#ffd400", "#111111")
+BOW = 0.2
+ELSEWHERE = (Path("scans/f3r.jpg"), (380, 1150, 1420, 1275))
+CANDIDATES = (
+    ("vor", "f3r.9", "scans/f3r.jpg", (555, 1185, 665, 1275)),
+    ("ror", "f90v1.6", "scans/c_90v_part.jpg", (470, 580, 540, 628)),
+    ("lor", "f6v.11", "scans/f6v.jpg", (575, 1275, 700, 1350)),
+    ("lor", "f45r.4", "scans/f45r.jpg", (155, 362, 232, 412)),
+    ("sor", "f16v.6", "scans/f16v.jpg", (570, 945, 700, 1030)),
+    ("sor", "f19v.2", "scans/f19v.jpg", (1285, 540, 1405, 625)),
+    ("sor", "f37r.7", "scans/f37r.jpg", (195, 592, 262, 640)),
+)
+FULL_WIDTH = 2800
+TILE_ZOOM = 3
+TILES_A_ROW = 4
 
 
 def main() -> None:
@@ -104,8 +134,11 @@ def main() -> None:
     cx, cy = wheel.CENTRE
     scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)).resize((SHOWN, SHOWN), Image.LANCZOS).save(FOLDER / "f57v_kolo_sken.jpg", quality=86)
     (FOLDER / "f57v_kolo_prepis.svg").write_text(drawing(items))
-    overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items).save(FOLDER / "f57v_kolo_sken_s_prepisem.jpg", quality=88)
-    sixteenth(scan, items["prstenec2"]).save(FOLDER / "f57v_sestnacty_znak.jpg", quality=90)
+    overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items, []).save(FOLDER / "f57v_kolo_sken_s_prepisem.jpg", quality=88)
+    repeated = repeated_words(items)
+    overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items, links_between(repeated)).save(FOLDER / "f57v_kolo_stejna_slova.jpg", quality=88)
+    sign_in_all_quarters(scan, items["prstenec2"], PLACE).save(FOLDER / "f57v_sestnacty_znak.jpg", quality=90)
+    sign_in_all_quarters(scan, items["prstenec2"], DIFFERING).save(FOLDER / "f57v_devaty_znak.jpg", quality=90)
     numbered(scan, items["prstenec2"])
     benches(scan, plain).save(FOLDER / "f57v_sh_srovnani.jpg", quality=90)
     opposite = Image.open(OPPOSITE).convert("RGB")
@@ -126,6 +159,25 @@ def main() -> None:
     for number in NUMBERS:
         found = Counter(locus.split(".")[0] for locus in loci(number))
         print(f"| ![znak {number}](images/teorie/znak_{number}.jpg) | {number} | {sum(found.values())} | " + ", ".join(f"{page} {count}×" for page, count in found.items()) + " |")
+    found = Counter(locus.split(".")[0] for locus in loci_of_letter("v"))
+    print(f"| ![znak v](images/teorie/znak_v.jpg) | písmeno `v` | {sum(found.values())} | " + ", ".join(f"{page} {count}×" for page, count in found.most_common()) + " |")
+    print()
+
+    leaf, line_box = ELSEWHERE
+    line = Image.open(leaf).convert("RGB").crop(line_box)
+    line.resize((line.width * 2, line.height * 2), Image.LANCZOS).save(FOLDER / "f3r_vor.jpg", quality=90)
+    with_v = loci_of_letter("v")
+    by_page = Counter(locus.split(".")[0] for locus in with_v)
+    print("### Znak v\n")
+    print(f"V celém přepisu {len(with_v)}×: " + ", ".join(f"{page} {count}×" for page, count in by_page.most_common()) + ". Mimo f57v: " + ", ".join(locus for locus in with_v if not locus.startswith("f57v.")) + ".\n")
+
+    candidate_words().save(FOLDER / "f3r_vor_kandidati.jpg", quality=92)
+    counts, after_o, share = counts_after_o(tuple(dict.fromkeys(word for word, *_ in CANDIDATES)))
+    print("### Kandidáti místo vor\n")
+    print("| slovo | kolikrát v podobě A | z toho hned po slově na `-o` | kolikrát by se po `-o` čekalo |")
+    print("|---|---|---|---|")
+    for word, count in counts.items():
+        print(f"| {code(word)} | {count} | {after_o[word]} | {count * share:.1f} |")
     print()
 
     print("### Střed\n")
@@ -138,6 +190,16 @@ def main() -> None:
     print()
 
     bounds = [row[quarter * ROW][1] - LEEWAY for quarter in range(len(row) // ROW)]
+    print("### Stejná slova\n")
+    print("| slovo | kde stojí | o kolik stupňů od sebe |")
+    print("|---|---|---|")
+    for text, places in repeated.items():
+        angles = [middle(item) for _, item in places]
+        print(f"| {code(text)} | " + "; ".join(f"prstenec {name[-1]}, {quarter_of(item, bounds) + 1}. čtvrtina, {angle:.0f}°" for (name, item), angle in zip(places, angles)) + " | " + ", ".join(f"{apart(first, second):.0f}°" for first, second in zip(angles, angles[1:])) + " |")
+    elsewhere = [CENTRE.get(text, text) for text, *_ in f57v_drawing.ALONG + f57v_drawing.RAYS] + [wheel.OUTSIDE[0]]
+    ring_words = {text for name in RINGS for text, _, _ in items[name]}
+    print("\nSlova středu a slovo vně kruhu, která stojí i v prstencích: " + (", ".join(code(word) for text in elsewhere for word in text.split() if word in ring_words) or "žádné") + "\n")
+
     for name, title in (("prstenec1", "Prstenec 1 (vnější)"), ("prstenec3", "Prstenec 3"), ("prstenec4", "Prstenec 4 (u středu)")):
         print(f"### {title}\n")
         print("| čtvrtina | přepis po směru hodinových ručiček |")
@@ -217,15 +279,15 @@ def drawing(items: dict[str, list[Item]]) -> str:
     return re.sub(r'fill="#b00000"(><textPath [^>]*>\d{3})', rf'fill="{NUMBERED}"\1', drawn)
 
 
-def overlaid(scan: Image.Image, items: dict[str, list[Item]]) -> Image.Image:
+def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str]) -> Image.Image:
     """
     The scan with the transliteration of every item written in the blank band just outside its ring, on the
     ray of the item; single marks red, words blue, both with a white edge. A label wider than the ink of its
     item (a letter of the fixed-width face is WIDE of its size) is set smaller, so that it does not run into
-    the label next to it.
+    the label next to it. The shapes of `beneath` are drawn over the scan and under the labels.
     """
     side = 2 * wheel.OUTER
-    shapes = []
+    shapes = list(beneath)
     labels = [(name, number, text, start, end, LABELS[name]) for name in RINGS for number, (text, start, end) in enumerate(items[name])]
     labels.append(("outside", 0, wheel.OUTSIDE[0], OUTSIDE_ANGLE - 5, OUTSIDE_ANGLE + 5, OUTSIDE))
     for name, number, text, start, end, radius in labels:
@@ -249,15 +311,78 @@ def overlaid(scan: Image.Image, items: dict[str, list[Item]]) -> Image.Image:
     return Image.alpha_composite(under, layer).convert("RGB")
 
 
-def sixteenth(scan: Image.Image, row: list[Item]) -> Image.Image:
+def repeated_words(items: dict[str, list[Item]]) -> dict[str, list[tuple[str, Item]]]:
     """
-    The sixteenth sign of the row of seventeen from each of the four quarters, every one turned upright, side
-    by side from the first quarter to the fourth.
+    The words that stand in the rings more than once, each with the ring and the item of every place it
+    stands at. A word is an item of two glyphs or more, whether RemoteFox reads it as a word or as a mark.
+    """
+    found: dict[str, list[tuple[str, Item]]] = {}
+    for name in RINGS:
+        for item in items[name]:
+            if not single(item[0]):
+                found.setdefault(item[0], []).append((name, item))
+
+    return {text: places for text, places in found.items() if len(places) > 1}
+
+
+def links_between(repeated: dict[str, list[tuple[str, Item]]]) -> list[str]:
+    """
+    The repeated words shown on the scan: the ink of every place of a word marked over in the colour of the
+    word, and a line from every place to the next place of the same word.
+    """
+    if len(repeated) > len(LINK_COLOURS):
+        raise ValueError(f"{len(repeated)} repeated words, {len(LINK_COLOURS)} colours")
+
+    shapes = []
+    for colour, places in zip(LINK_COLOURS, repeated.values()):
+        shapes += [marked_over(name, item, colour) for name, item in places]
+        for first, second in zip(places, places[1:]):
+            shapes += link(first, second, colour)
+
+    return shapes
+
+
+def marked_over(name: str, item: Item, colour: str) -> str:
+    inner, outer = RING_INK[name]
+    radius = (inner + outer) / 2
+    _, start, end = item
+    (x1, y1), (x2, y2) = at(radius, start), at(radius, start + (end - start) % 360)
+    return f'<path d="M {x1:.1f} {y1:.1f} A {radius} {radius} 0 0 1 {x2:.1f} {y2:.1f}" fill="none" stroke="{colour}" stroke-width="{outer - inner}" stroke-opacity="0.35"/>'
+
+
+def link(first: tuple[str, Item], second: tuple[str, Item], colour: str) -> list[str]:
+    """
+    A line between two places of one word, coloured with a white edge. It ends at the edge of the ink that
+    faces the other place; between two places of one ring it bows toward the centre, so that it does not run
+    along the ink of the ring.
+    """
+    (first_ring, first_item), (second_ring, second_item) = first, second
+    x1, y1 = at(facing_edge(first_ring, second_ring), middle(first_item))
+    x2, y2 = at(facing_edge(second_ring, first_ring), middle(second_item))
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    if first_ring == second_ring:
+        chord = math.hypot(x2 - x1, y2 - y1)
+        inward = math.hypot(wheel.OUTER - mx, wheel.OUTER - my)
+        mx, my = mx + (wheel.OUTER - mx) / inward * BOW * chord, my + (wheel.OUTER - my) / inward * BOW * chord
+
+    path = f'd="M {x1:.1f} {y1:.1f} Q {mx:.1f} {my:.1f} {x2:.1f} {y2:.1f}" fill="none" stroke-linecap="round"'
+    return [f'<path {path} stroke="#ffffff" stroke-width="13" stroke-opacity="0.85"/>', f'<path {path} stroke="{colour}" stroke-width="7"/>']
+
+
+def facing_edge(name: str, other: str) -> float:
+    inner, outer = RING_INK[name]
+    return outer if RING_INK[other][0] > inner else inner
+
+
+def sign_in_all_quarters(scan: Image.Image, row: list[Item], place: int) -> Image.Image:
+    """
+    The sign at one place of the row of seventeen from each of the four quarters, every one turned upright,
+    side by side from the first quarter to the fourth.
     """
     cx, cy = wheel.CENTRE
     tiles = []
     for quarter in range(len(row) // ROW):
-        turned = scan.rotate(middle(row[quarter * ROW + PLACE - 1]), center=(cx, cy), resample=Image.BICUBIC)
+        turned = scan.rotate(middle(row[quarter * ROW + place - 1]), center=(cx, cy), resample=Image.BICUBIC)
         tile = turned.crop((cx - 75, cy - 990, cx + 75, cy - 860))
         tiles.append(tile.resize((tile.width * ENLARGED, tile.height * ENLARGED), Image.LANCZOS))
 
@@ -291,12 +416,12 @@ def benches(scan: Image.Image, items: dict[str, list[Item]]) -> Image.Image:
 
 def numbered(scan: Image.Image, row: list[Item]) -> None:
     """
-    The signs of the row that the transliteration writes by a number, each cut upright from the second
-    quarter of the row, one picture a sign, cut close to its ink and kept at the size of the scan.
+    The signs of the row that the transliteration writes by a number, and the sign v, each cut upright from
+    the second quarter of the row, one picture a sign, cut close to its ink and kept at the size of the scan.
     """
     cx, cy = wheel.CENTRE
     for text, start, end in row[ROW : 2 * ROW]:
-        if "@" not in text:
+        if "@" not in text and text != "v":
             continue
 
         half = math.radians((end - start) % 360) / 2 * 925 + 16
@@ -305,7 +430,7 @@ def numbered(scan: Image.Image, row: list[Item]) -> None:
         dark = tile.convert("L").point(lambda value: 255 if value < INK else 0).getbbox()
         if dark:
             tile = tile.crop((max(dark[0] - EDGE, 0), max(dark[1] - EDGE, 0), min(dark[2] + EDGE, tile.width), min(dark[3] + EDGE, tile.height)))
-        tile.resize((round(tile.width * SIGN), round(tile.height * SIGN)), Image.LANCZOS).save(FOLDER / f"znak_{text[1:4]}.jpg", quality=92)
+        tile.resize((round(tile.width * SIGN), round(tile.height * SIGN)), Image.LANCZOS).save(FOLDER / f"znak_{text[1:4] if '@' in text else text}.jpg", quality=92)
 
 
 def loci(number: str) -> list[str]:
@@ -317,6 +442,61 @@ def loci(number: str) -> list[str]:
         locus = re.match(r"<(f\w+\.\d+)", line)
         if locus:
             out += [locus[1]] * len(re.findall(rf"@{number};", line))
+    return out
+
+
+def candidate_words() -> Image.Image:
+    """
+    The word vor of f3r and the words that could be meant there, each cut from its scan and brought to one
+    scale of the script, with its reading and locus under it.
+    """
+    letters = ImageFont.truetype(MONO, 26)
+    tiles = []
+    for word, locus, leaf, box in CANDIDATES:
+        scan = Image.open(leaf).convert("RGB")
+        zoom = TILE_ZOOM * FULL_WIDTH / scan.width
+        tile = scan.crop(box)
+        tiles.append((f"{word}  {locus}", tile.resize((round(tile.width * zoom), round(tile.height * zoom)), Image.LANCZOS)))
+
+    rows = [tiles[first : first + TILES_A_ROW] for first in range(0, len(tiles), TILES_A_ROW)]
+    wide = max(sum(tile.width + GUTTER for _, tile in row) for row in rows) + GUTTER
+    sheet = Image.new("RGB", (wide, sum(max(tile.height for _, tile in row) + WRITTEN + GUTTER for row in rows) + GUTTER), "#ffffff")
+    pen = ImageDraw.Draw(sheet)
+    top = GUTTER
+    for row in rows:
+        left = GUTTER
+        tall = max(tile.height for _, tile in row)
+        for caption, tile in row:
+            sheet.paste(tile, (left, top + tall - tile.height))
+            pen.text((left + tile.width / 2, top + tall + WRITTEN / 2), caption, fill=WORD_INK, font=letters, anchor="mm")
+            left += tile.width + GUTTER
+        top += tall + WRITTEN + GUTTER
+
+    return sheet
+
+
+def counts_after_o(words: tuple[str, ...]) -> tuple[dict[str, int], dict[str, int], float]:
+    """
+    For every word how often it stands in the paragraphs of language A and how often right after a word
+    that ends in o; and the share of all words with a word before them that follow a word ending in o.
+    """
+    lines = [line.words for line in q_marker.read_lines(TRANSLITERATION) if line.locus_type == "P" and line.language == "A"]
+    pairs = [(before, word) for line in lines for before, word in zip(line, line[1:])]
+    counts = {word: sum(line.count(word) for line in lines) for word in words}
+    after_o = {word: sum(1 for before, found in pairs if found == word and before.endswith("o")) for word in words}
+    return counts, after_o, sum(1 for before, _ in pairs if before.endswith("o")) / len(pairs)
+
+
+def loci_of_letter(letter: str) -> list[str]:
+    """
+    The loci of the transliteration where the letter stands in the text, once for every time it stands;
+    comments in angle brackets and the numbers of rare signs are not read.
+    """
+    out = []
+    for line in TRANSLITERATION.read_text(encoding="latin-1").splitlines():
+        locus = re.match(r"<(f\w+\.\d+)[^>]*>(.*)", line)
+        if locus:
+            out += [locus[1]] * re.sub(r"<[^>]*>|@\d+;", " ", locus[2]).count(letter)
     return out
 
 
@@ -374,9 +554,12 @@ def quartered(items: list[Item], bounds: list[float]) -> list[list[Item]]:
     """
     out: list[list[Item]] = [[] for _ in bounds]
     for item in items:
-        quarter = max(range(len(bounds)), key=lambda k: -((item[1] - bounds[k]) % 360))
-        out[quarter].append(item)
+        out[quarter_of(item, bounds)].append(item)
     return [sorted(found, key=lambda item: (item[1] - bounds[k]) % 360) for k, found in enumerate(out)]
+
+
+def quarter_of(item: Item, bounds: list[float]) -> int:
+    return max(range(len(bounds)), key=lambda k: -((item[1] - bounds[k]) % 360))
 
 
 def middle(item: Item) -> float:

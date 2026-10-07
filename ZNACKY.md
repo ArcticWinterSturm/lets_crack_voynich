@@ -104,7 +104,7 @@ Jen popis. U každé věci stojí, odkud ji víme: **sken** znamená změřeno n
 o l d r v x k m p @169 t r @170 @171 y c @172
 ```
 
-Čísla za zavináčem jsou vzácné znaky, které přepis neumí zapsat písmenem. Několik znaků řady se jinde v rukopisu skoro nevyskytuje: `v` stojí v celém rukopisu dvanáctkrát a pokaždé na f57v, `x` má na f57v 7 ze svých 12 výskytů (I7). Kolik takových znaků je, se v našich dokumentech liší podle toho, kdo počítal: pět až šest (I7), nebo sedm ze šestnácti (zápis F1 až F3; šestnáct proto, že `r` je v řadě dvakrát).
+Čísla za zavináčem jsou vzácné znaky, které přepis neumí zapsat písmenem. Několik znaků řady se jinde v rukopisu skoro nevyskytuje: `v` stojí v celém přepisu patnáctkrát, z toho čtrnáctkrát na f57v a jednou na f3r ve slově `vor` (dřív tu stálo „dvanáctkrát a pokaždé na f57v“; přepočítáno 7. 10., [rozpis](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti)), `x` má na f57v 7 ze svých 12 výskytů (I7). Kolik takových znaků je, se v našich dokumentech liší podle toho, kdo počítal: pět až šest (I7), nebo sedm ze šestnácti (zápis F1 až F3; šestnáct proto, že `r` je v řadě dvakrát).
 
 Každé opakování řady stojí nad jednou postavou středu (zápis F1 až F3). Čtyři průchody ale nejsou úplně stejné:
 
@@ -142,7 +142,7 @@ Sken 3028 × 3769 bodů, čtený po čtvrtinách a střed zvlášť (6. 10. 2026
 
 | co | kde | odkud číslo |
 |---|---|---|
-| prstence 2, 3 a 4 mají největší mezeru zhruba na jednom místě vlevo nahoře | začátky 309°, 306°, 299°; mezery 8,6°, 10,1°, 10,5°, přes pás čárka. První prstenec tam mezeru nemá (2,2°, 23. největší z 54) a jeho slovo `aiin` to místo překrývá; mezera čtvrtého prstence se s mezerou druhého nepřekrývá (osmá recenze) | tabulka; čárky okem |
+| prstence 2, 3 a 4 mají největší mezeru zhruba na jednom místě vlevo nahoře | začátky 309°, 306°, 299°; mezery 8,6°, 10,1°, 10,5°, přes pás čárka (při zvětšení 7. 10.: tah přes pás je nakreslený v prstencích 1, 2 a 3, na 307°, 304° a 303° až 301°, ve čtvrtém ne; tahy leží na jedné přímce, která míjí střed kola o 179 bodů skenu; [obrázek](remotefox_analyza_kola.md#ctyri-ctvrtiny-a-cara-na-zacatku)). První prstenec tam mezeru nemá (2,2°, 23. největší z 54) a jeho slovo `aiin` to místo překrývá; mezera čtvrtého prstence se s mezerou druhého nepřekrývá (osmá recenze) | tabulka; čárky okem |
 | nad tím paprskem stojí vně kruhu slovo `dairal` | jediná věc mimo prstence | přepis, sken |
 | řada sedmnácti začíná čtyřikrát | 309°, 46°, 135°, 220°; čtvrtiny jsou široké 98°, 89°, 85°, 89° | tabulka |
 | čtyři slova z růžice míří na hranice čtvrtin | 57°, 142°, 226°, 327°, tedy 6 až 18° za začátkem řady | okem |

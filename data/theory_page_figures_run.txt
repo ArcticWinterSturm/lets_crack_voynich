@@ -12,6 +12,20 @@
 | ![znak 170](images/teorie/znak_170.jpg) | 170 | 5 | f57v 5× |
 | ![znak 171](images/teorie/znak_171.jpg) | 171 | 5 | f57v 5× |
 | ![znak 172](images/teorie/znak_172.jpg) | 172 | 6 | f57v 5×, f66r 1× |
+| ![znak v](images/teorie/znak_v.jpg) | písmeno `v` | 15 | f57v 14×, f3r 1× |
+
+### Znak v
+
+V celém přepisu 15×: f57v 14×, f3r 1×. Mimo f57v: f3r.9.
+
+### Kandidáti místo vor
+
+| slovo | kolikrát v podobě A | z toho hned po slově na `-o` | kolikrát by se po `-o` čekalo |
+|---|---|---|---|
+| `vor` | 1 | 1 | 0.1 |
+| `ror` | 1 | 1 | 0.1 |
+| `lor` | 4 | 0 | 0.2 |
+| `sor` | 20 | 0 | 1.2 |
 
 ### Střed
 
@@ -25,6 +39,19 @@
 | `okeely` | paprskem od středu ven | mezi 4 a 5 |
 | `ocfhor okear` | paprskem od středu ven | mezi 7 a 8 |
 | `arkaldy` | paprskem od středu ven | 11 |
+
+### Stejná slova
+
+| slovo | kde stojí | o kolik stupňů od sebe |
+|---|---|---|
+| `ar` | prstenec 1, 1. čtvrtina, 340°; prstenec 4, 2. čtvrtina, 90° | 110° |
+| `otey` | prstenec 1, 2. čtvrtina, 117°; prstenec 3, 1. čtvrtina, 321° | 156° |
+| `dal` | prstenec 1, 3. čtvrtina, 179°; prstenec 3, 4. čtvrtina, 227° | 48° |
+| `okal` | prstenec 1, 4. čtvrtina, 236°; prstenec 1, 4. čtvrtina, 244° | 8° |
+| `daiin` | prstenec 3, 1. čtvrtina, 310°; prstenec 3, 4. čtvrtina, 248° | 62° |
+| `aiin` | prstenec 3, 4. čtvrtina, 260°; prstenec 4, 1. čtvrtina, 343° | 82° |
+
+Slova středu a slovo vně kruhu, která stojí i v prstencích: žádné
 
 ### Prstenec 1 (vnější)
 

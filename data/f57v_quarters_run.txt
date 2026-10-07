@@ -1,0 +1,245 @@
+### Hranice čtvrtin
+
+| čtvrtina | mezera před prvním znakem řady | hranice | šířka čtvrtiny |
+|---|---|---|---|
+| 1. | 300.0° až 308.6° (8.6°) | 304.3° | 100.4° |
+| 2. | 43.1° až 46.2° (3.1°) | 44.7° | 89.4° |
+| 3. | 133.0° až 135.2° (2.2°) | 134.1° | 85.0° |
+| 4. | 218.4° až 219.8° (1.4°) | 219.1° | 85.1° |
+
+### Čára na začátku
+
+| prstenec | přímka protíná střed pásu na | první položka za ní začíná na | o kolik za přímkou |
+|---|---|---|---|
+| 1 | 306.7° | 308.2° (`v`) | 1.5° |
+| 2 | 304.7° | 308.6° (`o`) | 3.8° |
+| 3 | 301.6° | 305.6° (`daiin`) | 4.1° |
+| 4 | 297.4° | 298.9° (`o`) | 1.4° |
+
+Přímka míjí střed kola o 179 bodů skenu (nejblíž mu je na 226°) a běží směrem 135.9°; konce tahů leží od přímky 4, 10, 20, 2, 3, 5 bodů.
+Směr jednotlivých tahů (od vnějšího konce k vnitřnímu): prstenec 1 132°, prstenec 2 124°, prstenec 3 135°.
+
+### Čáry ze středu skrz nápisy
+
+| nápis | čára | úhel u nápisu | úhel na okraji | míjí střed o | řada | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|---|---|---|
+| `aralarar` | ze středu skrz střed slova | 57.2° | 57.2° | 0 | 3. místo 2. čtvrtiny, `d` | `sh` | `dkedar` | `x` |
+| `aralarar` | osa slova | 58.5° | 59.6° | 5 | mezera | mezera | `dkedar` | mezera |
+| `okeely` | ze středu skrz střed slova | 134.6° | 134.6° | 0 | mezera | `dkals` | `eeety` | mezera |
+| `okeely` | osa slova | 135.8° | 142.7° | 23 | mezera | mezera | mezera | mezera |
+| `ocfhor okear` | ze středu skrz střed slova | 225.5° | 225.5° | 0 | 3. místo 4. čtvrtiny, `d` | `qokar` | `dal` | mezera |
+| `ocfhor okear` | osa slova | 226.3° | 236.2° | 45 | 5. místo 4. čtvrtiny, `v` | `okal` | `172` | `sheky` |
+| `arkaldy` | ze středu skrz střed slova | 327.2° | 327.2° | 0 | mezera | `soeos` | mezera | `m` |
+| `arkaldy` | osa slova | 326.8° | 316.6° | 45 | mezera | `l` | `otey` | mezera |
+
+### Čáry od stejného místa řady skrz nápisy
+
+| místo | znak | společný bod: bodů od středu, směr | čáry ho míjejí o (bodů skenu, 1. až 4. čtvrtina) | úhly mezi sousedními čarami |
+|---|---|---|---|---|
+| 1 | `o` | 44, 54° | 41, 42, 37, 34 | 100°, 93°, 83°, 85° |
+| 2 | `l` | 41, 55° | 23, 24, 20, 20 | 100°, 92°, 81°, 87° |
+| 3 | `d` | 40, 57° | 1, 1, 1, 2 | 100°, 92°, 78°, 90° |
+| 4 | `r` | 36, 67° | 24, 23, 21, 19 | 98°, 92°, 79°, 91° |
+| 5 | `v` | 33, 76° | 44, 44, 38, 38 | 97°, 92°, 79°, 92° |
+| 6 | `x` | 30, 76° | 69, 68, 57, 60 | 97°, 91°, 78°, 94° |
+| 7 | `k` | 29, 84° | 91, 92, 74, 81 | 97°, 91°, 78°, 95° |
+| 8 | `m` | 25, 92° | 107, 108, 88, 98 | 96°, 91°, 78°, 95° |
+| 9 | `f` | 23, 107° | 125, 134, 103, 121 | 96°, 90°, 80°, 93° |
+| 10 | `169v` | 17, 116° | 145, 152, 121, 143 | 95°, 90°, 81°, 95° |
+| 11 | `t` | 10, 131° | 161, 168, 138, 163 | 92°, 90°, 82°, 96° |
+| 12 | `r` | 3, 166° | 171, 179, 152, 182 | 90°, 89°, 85°, 96° |
+| 13 | `170` | 4, 24° | 184, 188, 159, 198 | 90°, 87°, 85°, 98° |
+| 14 | `171` | 9, 41° | 197, 197, 162, 212 | 91°, 84°, 86°, 99° |
+| 15 | `y` | 10, 43° | 204, 204, 166, 220 | 92°, 83°, 87°, 98° |
+| 16 | `c` | 15, 56° | 210, 203, 164, 226 | 92°, 81°, 86°, 101° |
+| 17 | `172` | 17, 65° | 213, 202, 163, 229 | 90°, 82°, 85°, 103° |
+
+Nejlíp se čáry scházejí u místa 3 (`d`).
+
+### Přímky dvojicí protějších nápisů
+
+| přímka | konec v 1. nebo 2. čtvrtině | konec ve 3. nebo 4. čtvrtině |
+|---|---|---|
+| nápisy 1. a 3. čtvrtiny | 322.8°, nejblíž 4. místo 1. čtvrtiny `r` (-1.9°) | 140.3°, nejblíž 2. místo 3. čtvrtiny `l` (-0.2°) |
+| nápisy 2. a 4. čtvrtiny | 52.8°, nejblíž 2. místo 2. čtvrtiny `l` (+1.3°) | 230.0°, nejblíž 4. místo 4. čtvrtiny `r` (-1.2°) |
+
+Přímky svírají 89.8° a kříží se 30 bodů od středu kola směrem 99°.
+
+### Přímky protějšími stejnými znaky řady
+
+| místo | znak | úhel mezi přímkami | kříží se: bodů od středu, směr |
+|---|---|---|---|
+| 1 | `o` | 88.8° | 76, 181° |
+| 2 | `l` | 89.8° | 86, 176° |
+| 3 | `d` | 89.1° | 100, 177° |
+| 4 | `r` | 88.4° | 94, 179° |
+| 5 | `v` | 87.9° | 90, 180° |
+| 6 | `x` | 87.3° | 103, 180° |
+| 7 | `k` | 87.0° | 106, 187° |
+| 8 | `m` | 86.6° | 99, 190° |
+| 9 | `f` | 87.3° | 93, 199° |
+| 10 | `169v` | 86.8° | 86, 201° |
+| 11 | `t` | 86.0° | 73, 202° |
+| 12 | `r` | 86.3° | 55, 194° |
+| 13 | `170` | 86.3° | 63, 185° |
+| 14 | `171` | 87.1° | 80, 186° |
+| 15 | `y` | 87.6° | 82, 194° |
+| 16 | `c` | 87.3° | 101, 193° |
+| 17 | `172` | 85.8° | 108, 198° |
+
+### Přechodový graf
+
+| ze čtvrtiny | nápis | do čtvrtiny | jak je nápis psaný |
+|---|---|---|---|
+| 1 | `otodaram` | 2 | obloukem |
+| 1 | `arkaldy` | 3 | paprskem |
+| 1 | `otardaly` | 4 | obloukem |
+| 2 | `otodaram` | 1 | obloukem |
+| 2 | `oparairdly` | 3 | obloukem |
+| 2 | `aralarar` | 4 | paprskem |
+| 3 | `okeely` | 1 | paprskem |
+| 3 | `oparairdly` | 2 | obloukem |
+| 3 | `olkeedal` | 4 | obloukem |
+| 4 | `otardaly` | 1 | obloukem |
+| 4 | `ocfhor okear` | 2 | paprskem |
+| 4 | `olkeedal` | 3 | obloukem |
+
+| nápis | jak je psaný | kde leží | od hranice |
+|---|---|---|---|
+| `otodaram` | obloukem | 43° až 72° | hranice 44.7° leží uvnitř, 2° od začátku nápisu |
+| `oparairdly` | obloukem | 124° až 156° | hranice 134.1° leží uvnitř, 10° od začátku nápisu |
+| `olkeedal` | obloukem | 196° až 226° | hranice 219.1° leží uvnitř, 23° od začátku nápisu |
+| `otardaly` | obloukem | 255° až 306° | hranice 304.3° leží uvnitř, 49° od začátku nápisu |
+| `aralarar` | paprskem | 57.2° | 12.5° za hranicí své čtvrtiny |
+| `okeely` | paprskem | 134.6° | 0.5° za hranicí své čtvrtiny |
+| `ocfhor okear` | paprskem | 225.5° | 6.4° za hranicí své čtvrtiny |
+| `arkaldy` | paprskem | 327.2° | 22.9° za hranicí své čtvrtiny |
+
+### Čáry ze středu do každého v
+
+| č. | prstenec | položka | co to je | úhel |
+|---|---|---|---|---|
+| 1 | 1 | `v` | značka | 309.1° |
+| 2 | 1 | `vs` | značka | 333.4° |
+| 3 | 1 | `v` | značka | 196.3° |
+| 4 | 2 | `v` | řada sedmnácti | 329.8° |
+| 5 | 2 | `169v` | u znaku 169 | 358.0° |
+| 6 | 2 | `v` | řada sedmnácti | 65.2° |
+| 7 | 2 | `169v` | u znaku 169 | 91.4° |
+| 8 | 2 | `v` | řada sedmnácti | 155.0° |
+| 9 | 2 | `169v` | u znaku 169 | 181.9° |
+| 10 | 2 | `v` | řada sedmnácti | 235.5° |
+| 11 | 2 | `169v` | u znaku 169 | 261.8° |
+| 12 | 3 | `vo` | značka | 174.8° |
+| 13 | 3 | `v` | značka | 294.0° |
+| 14 | 4 | `v` | značka | 307.1° |
+
+Na jednom paprsku: 1 a 14 (2.0°).
+Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
+
+### Co hranice protíná
+
+| hranice | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|
+| před 1. čtvrtinou, 304.3° | `saiin` | mezera | mezera |
+| před 2. čtvrtinou, 44.7° | `rkedam` | `lkeeol` | `k` |
+| před 3. čtvrtinou, 134.1° | `dkals` | `eeety` | mezera |
+| před 4. čtvrtinou, 219.1° | `daram` | `kedar` | `otodal` |
+
+### Loukotě, 1. čtvrtina
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 309° | `v` | `daiin` | · |
+| 2 | `l` | 314° | `sa` | `daiin` | `l` |
+| 3 | `d` | 319° | · | `otey` | · |
+| 4 | `r` | 325° | `soeos` | `otey` | `r` |
+| 5 | `v` | 330° | `soeos` | `ofchey` | `m` |
+| 6 | `x` | 336° | `vs` | `ofchey` | · |
+| 7 | `k` | 341° | `ar` | `ofchey` | `aiin` |
+| 8 | `m` | 345° | `okees` | `shes` | `aiin` |
+| 9 | `f` | 350° | `okees` | `shes` | · |
+| 10 | `169v` | 357° | · | `o` | `d` |
+| 11 | `t` | 4° | `soefchees` | `d` | `170` |
+| 12 | `r` | 10° | `l` | `okeeod` | `c` |
+| 13 | `170` | 17° | `sos` | `okeeod` | `f` |
+| 14 | `171` | 24° | `okey` | `l` | `s` |
+| 15 | `y` | 30° | · | · | · |
+| 16 | `c` | 35° | · | `lkeeol` | `l` |
+| 17 | `172` | 42° | `o` | `lkeeol` | · |
+
+### Loukotě, 2. čtvrtina
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 47° | `rkedam` | · | `k` |
+| 2 | `l` | 52° | `rkedam` | `dkedar` | · |
+| 3 | `d` | 57° | `sh` | `dkedar` | `x` |
+| 4 | `r` | 61° | · | `dkedar` | `l` |
+| 5 | `v` | 65° | `ofol` | · | · |
+| 6 | `x` | 71° | `sar` | `yf` | `r` |
+| 7 | `k` | 76° | · | · | `171` |
+| 8 | `m` | 79° | `ddal` | `aros` | `171` |
+| 9 | `f` | 85° | `ddal` | `aros` | `171` |
+| 10 | `169v` | 90° | `yty` | · | `ar` |
+| 11 | `t` | 95° | · | · | · |
+| 12 | `r` | 100° | · | · | `o` |
+| 13 | `170` | 106° | `daiir` | `chedaiin` | `r` |
+| 14 | `171` | 114° | `otey` | `chedaiin` | `a` |
+| 15 | `y` | 121° | · | · | `t` |
+| 16 | `c` | 126° | `dshdy` | `k` | · |
+| 17 | `172` | 131° | · | `eeety` | · |
+
+### Loukotě, 3. čtvrtina
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 136° | `dkals` | `eeety` | `s` |
+| 2 | `l` | 141° | `dkals` | `eeety` | · |
+| 3 | `d` | 146° | `oty` | · | `d` |
+| 4 | `r` | 151° | `pchchy` | · | · |
+| 5 | `v` | 155° | `pchchy` | `deeodal` | · |
+| 6 | `x` | 160° | `a` | `deeodal` | · |
+| 7 | `k` | 166° | · | `deeodal` | `dar` |
+| 8 | `m` | 170° | `opaiin` | · | `dar` |
+| 9 | `p` | 175° | · | `vo` | `teodar` |
+| 10 | `169v` | 181° | · | · | `teodar` |
+| 11 | `t` | 186° | `karody` | `tchor` | `teodar` |
+| 12 | `r` | 191° | `karody` | `tchor` | `teodar` |
+| 13 | `170` | 195° | · | `tchor` | `teodar` |
+| 14 | `171` | 201° | · | `sh` | · |
+| 15 | `y` | 207° | `okeey` | · | `otodal` |
+| 16 | `c` | 211° | · | `kedar` | `otodal` |
+| 17 | `172` | 217° | `daram` | `kedar` | `otodal` |
+
+### Loukotě, 4. čtvrtina
+
+| místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
+|---|---|---|---|---|---|
+| 1 | `o` | 221° | · | · | `otodal` |
+| 2 | `l` | 223° | `qokar` | · | `otodal` |
+| 3 | `d` | 227° | `qokar` | `dal` | · |
+| 4 | `r` | 231° | `qokar` | · | `sheky` |
+| 5 | `v` | 236° | `okal` | `172` | `sheky` |
+| 6 | `x` | 239° | · | · | `sheky` |
+| 7 | `k` | 244° | `okal` | `daiin` | · |
+| 8 | `m` | 248° | `d` | `daiin` | · |
+| 9 | `p` | 255° | `l` | · | `oteeody` |
+| 10 | `169v` | 261° | `shkeal` | `aiin` | `oteeody` |
+| 11 | `t` | 267° | `shkeal` | · | `oteeody` |
+| 12 | `r` | 273° | `dydas` | `otal` | `x` |
+| 13 | `170` | 279° | `dydas` | · | · |
+| 14 | `171` | 285° | · | `daro` | `l` |
+| 15 | `y` | 291° | `sher` | · | · |
+| 16 | `c` | 294° | `sher` | `v` | · |
+| 17 | `172` | 299° | `saiin` | · | · |
+
+### Kolik loukotí na co padne
+
+| prstenec | na značku | z toho na tentýž znak, jaký má řada | na slovo | do mezery |
+|---|---|---|---|---|
+| 1 | 9 | 0 (žádný) | 40 | 19 |
+| 3 | 9 | 0 (žádný) | 37 | 22 |
+| 4 | 24 | 3 (`l`, `r`, `d`) | 21 | 23 |
+
+Stejná položka pod stejným místem řady ve dvou nebo více čtvrtinách: žádná

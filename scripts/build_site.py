@@ -118,6 +118,7 @@ HOME_CARDS = [
 ]
 
 MARKDOWN = MarkdownIt("commonmark", {"html": False}).enable(["table", "strikethrough"])
+TOGGLE = "[toggle]"
 PATH_LIKE = re.compile(r"^[\w.~/-]+$")
 FACTS_SOURCE = "docs/FAKTA.md"
 MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
@@ -652,8 +653,8 @@ class Site:
         preamble.heading = f"{document.source} — {document.title}"
         document.sections = sections
         document.body = wrap_tables(
-            MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
-        ).replace("<blockquote>\n<p>!! ", '<blockquote class="alert">\n<p>')
+            MARKDOWN.renderer.render(folded(tokens), MARKDOWN.options, {})
+        ).replace("<blockquote>\n<p>!! ", '<blockquote class="alert">\n<p>').replace("<blockquote>\n<p>++ ", '<blockquote class="confirmed">\n<p>').replace("<blockquote>\n<p>?? ", '<blockquote class="hypothesis">\n<p>')
 
     def note_image(
         self,
@@ -1667,6 +1668,54 @@ def append_permalink(heading_inline: Token, anchor: str) -> None:
     heading_inline.children = [*(heading_inline.children or []), permalink]
 
 
+def folded(tokens: list[Token]) -> list[Token]:
+    """
+    A paragraph that starts with [toggle] folds what follows it into a block that stays closed until the
+    reader opens it; the rest of the paragraph is what the closed block shows. Outside a quoted box the block
+    runs to the next heading of the level of the heading above it (or a higher one), inside a box to the end
+    of the box.
+    """
+    out: list[Token] = []
+    level = 0
+    folded_under: int | None = None
+    folded_in_box: int | None = None
+    position = 0
+    while position < len(tokens):
+        token = tokens[position]
+        if token.type == "heading_open":
+            if folded_under is not None and int(token.tag[1]) <= folded_under:
+                out.append(raw_block("</details>\n"))
+                folded_under = None
+            level = int(token.tag[1])
+
+        if folded_in_box is not None and token.type == "blockquote_close" and token.level == folded_in_box:
+            out.append(raw_block("</details>\n"))
+            folded_in_box = None
+
+        if token.type == "paragraph_open" and tokens[position + 1].content.startswith(TOGGLE) and (folded_in_box if token.level else folded_under) is None:
+            shown = tokens[position + 1].content.removeprefix(TOGGLE).strip() or "Podrobnosti"
+            out.append(raw_block(f'<details class="fold"><summary>{html.escape(shown)}</summary>\n'))
+            if token.level:
+                folded_in_box = token.level - 1
+            else:
+                folded_under = level
+            position += 3
+            continue
+
+        out.append(token)
+        position += 1
+
+    if folded_under is not None:
+        out.append(raw_block("</details>\n"))
+    return out
+
+
+def raw_block(content: str) -> Token:
+    token = Token("html_block", "", 0)
+    token.content = content
+    return token
+
+
 def unique_slug(text: str, used: set[str]) -> str:
     base = slugify(text) or "sekce"
     slug = base
@@ -2021,6 +2070,14 @@ pre code { background: none; padding: 0; font-size: 1em; }
 blockquote { margin: 1em 0; padding: .1em 1em; border-left: 3px solid var(--accent); color: var(--muted); }
 blockquote.alert { border: 2px solid #c62828; border-left-width: 8px; background: rgba(198,40,40,.10); color: inherit; border-radius: 4px; }
 blockquote.alert strong:first-child { color: #c62828; }
+blockquote.confirmed { border: 2px solid #1565c0; border-left-width: 8px; background: rgba(21,101,192,.10); color: inherit; border-radius: 4px; }
+blockquote.confirmed strong:first-child { color: #1565c0; }
+blockquote.hypothesis { border: 2px solid #2e7d32; border-left-width: 8px; background: rgba(46,125,50,.10); color: inherit; border-radius: 4px; }
+blockquote.hypothesis strong:first-child { color: #2e7d32; }
+details.fold { margin: 1em 0; padding: .1em 1em; border: 1px solid var(--line); border-radius: 4px; }
+details.fold > summary { cursor: pointer; padding: .4em 0; color: var(--muted); }
+details.fold[open] > summary { margin-bottom: .4em; }
+blockquote details.fold { border: 0; padding: 0; margin: .2em 0 .6em; }
 .tw { overflow-x: auto; margin: 1.2em 0; }
 table { border-collapse: collapse; font: .88rem/1.45 system-ui, "DejaVu Sans", sans-serif; }
 th, td { border: 1px solid var(--line); padding: .35rem .6rem; vertical-align: top; text-align: left; }
@@ -2107,6 +2164,13 @@ SCRIPT = """
   if (toc && window.matchMedia("(max-width: 1150px)").matches) toc.removeAttribute("open");
   const current = side.querySelector("a.current");
   if (current) side.scrollTop = current.offsetTop - side.clientHeight / 2;
+  const unfold = () => {
+    const target = window.location.hash && document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    for (let node = target; node; node = node.parentElement) if (node.tagName === "DETAILS") node.open = true;
+    if (target) target.scrollIntoView();
+  };
+  unfold();
+  window.addEventListener("hashchange", unfold);
 
   const fold = (s) => s.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase();
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
