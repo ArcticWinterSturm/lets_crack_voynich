@@ -12,6 +12,9 @@ Measure   A part of the word (its start, or its ending; word_parts) is guessed o
           commonest at all. The share guessed right, next to the same share when the parts are dealt anew
           among the words with the same rest (DEALS times): what the state seems to add by the thinness of
           the counts alone. The difference is what the state tells.
+Planted   What the difference is when the answer is known: the parts dealt anew, and in a tenth, a quarter
+          and a half of the words the part set by a rule (one part for every rest and state, drawn from the
+          parts of that rest). In the text as written, for four of the states.
 States    Of the word before: its last glyph, its ending, its start. Of the place: the place of the word in
           the line, the first glyph of the line, the side of the leaf, the page, the sheet, the quire.
 Text      Five forms (state_kinds.FORMS); hands 2 and 3 together, and hand 1; lines that open a paragraph
@@ -36,6 +39,8 @@ PLACES = 4
 HANDS = ("23", "1")
 STATES = ("last glyph before", "ending before", "start before", "place in the line", "first glyph of the line", "side", "page", "sheet", "quire")
 PARTS = ("start", "ending")
+PLANTED = ("first glyph of the line", "place in the line", "last glyph before", "page")
+SHARES = (0.1, 0.25, 0.5)
 
 Word = tuple[str, ...]
 
@@ -66,6 +71,18 @@ def main() -> None:
                     null = sum(guessed(other, state)[1] for other in dealt) / DEALS
                     print(f"  {state:26} by the rest {alone:5.1%} | with the state {both:5.1%} | dealt anew {null:5.1%} | {100 * (both - null):+5.1f}", flush=True)
 
+    planted = random.Random(2)
+    for hands in HANDS:
+        lines = state_groups.text(state_kinds.FORMS[0][1], hands)
+        for part in PARTS:
+            words = [seen(line, part) for line in lines]
+            print(f"\n##### planted in the text as written, hands {hands}, the {part}: one {part} for every rest and state, in a share of the words; the rest of the words dealt anew")
+            for state in PLANTED:
+                for share in SHARES:
+                    made = ruled(words, state, share, planted)
+                    null = sum(guessed(anew(made, planted), state)[1] for _ in range(DEALS)) / DEALS
+                    print(f"  {state:26} rule in {share:4.0%} of the words: with the state {guessed(made, state)[1]:5.1%} | dealt anew {null:5.1%} | {100 * (guessed(made, state)[1] - null):+5.1f}", flush=True)
+
 
 def seen(line: state_groups.Placed, part: str) -> list[Seen]:
     out = []
@@ -88,6 +105,32 @@ def seen(line: state_groups.Placed, part: str) -> list[Seen]:
             "quire": line.quire,
         }
         out.append(Seen("".join(start if part == "start" else ending), rest, states))
+    return out
+
+
+def ruled(lines: list[list[Seen]], state: str, share: float, rng: random.Random) -> list[list[Seen]]:
+    """
+    The parts dealt anew, and then in a share of the words the part set by a rule: one part for every rest
+    and state, drawn from the parts of that rest.
+    """
+    parts: dict[Word, list[str]] = defaultdict(list)
+    for line in lines:
+        for word in line:
+            parts[word.rest].append(word.part)
+
+    rule: dict[tuple[Word, str], str] = {}
+    out = []
+    for line in anew(lines, rng):
+        made = []
+        for word in line:
+            part = word.part
+            if rng.random() < share:
+                key = (word.rest, word.states[state])
+                if key not in rule:
+                    rule[key] = rng.choice(parts[word.rest])
+                part = rule[key]
+            made.append(Seen(part, word.rest, word.states))
+        out.append(made)
     return out
 
 

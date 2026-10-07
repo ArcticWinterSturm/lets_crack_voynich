@@ -3919,3 +3919,4 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - koncovka (14 877 slov): poslední znak −0,3; první znak řádku +0,2; stránka 33,9 / 30,0 / +3,9; arch +1,7; složka +1,2.
 - ruka 1: začátek poslední znak +2,9, stránka +1,1; koncovka stránka +3,1.
 - → předchozí slovo a stránka; znak řádku nic.
+- zasazená kontrola (ruce 2 a 3, začátek / koncovka, pravidlo v 10 / 25 / 50 % slov): první znak řádku +0,1 +2,2 +9,1 / 0,0 +4,2 +18,7; místo +0,5 +0,7 +5,6 / −0,1 +2,7 +13,2; poslední znak +0,2 +1,5 +4,8 / +0,3 +3,7 +16,0; stránka +0,3 +2,3 +8,3 / +0,5 +3,5 +18,8. Ruka 1, znak řádku: −0,4 +0,9 +5,3 / +0,4 +2,8 +16,1.
