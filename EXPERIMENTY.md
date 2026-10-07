@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (od 6. 10. šestnáct) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 7. 10. je jich 39) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -544,6 +544,28 @@ Všechny zápisy (od 6. 10. šestnáct) o kole na f57v, o sloupcích jednotlivý
 - [Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)](ZNACKY.md#rika-kolo-ktere-znaky-jsou-pismena-kostry-slov-ze-znaku-kola-a-ze-zbytku): padlo pro obě podoby „kostra je písmeno, zbytek výplň“.
 - [Je střed kola návod k přeskládání slov?](ZNACKY.md#je-stred-kola-navod-k-preskladani-slov): trasa přes 17 poloh a 4 čtvrtiny padá, volné přeházení uvnitř řádku je otevřené.
 - [Otáčí tabulku poslední znak předchozího slova?](ZNACKY.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu): u rukou 2 a 3 ne, u ruky 1 nerozhodnuto.
+- [Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov): záměna na kraji slova to není; druhá značka je většinou znak z konce slova.
+- [Poslední značka a první znak slova za ní k sobě patří](ZNACKY.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri): patří k sobě; nastavení, nebo odtržený první znak slova, nerozhodnuto.
+- [Pomůcka podle teorie kola na krátkém textu (rychlý pokus)](ZNACKY.md#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus): otáčení schová pořadí řeči a jde číst zpět; šev pomůcka nedělá.
+- [Pomůcka s krokem 2: začátek slova podle nastavení](ZNACKY.md#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni): šev vznikne, protože je vložený; rukopisu se pomůcka blíží jen zčásti.
+- [Jde pomůcka rozlousknout z vlastního výstupu? (první lamač)](ZNACKY.md#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac): nerozlouskl; nepravé kolo skóruje líp než pravé.
+- [Mění stav to, co následuje po slově? Vrstvy teorie jednotlivě a uvnitř archu](ZNACKY.md#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu): vrstvy jednotlivě u rukou 2 a 3 nejsou; obě kola naráz otevřené.
+- [Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)](ZNACKY.md#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu): padá spolehlivě.
+- [Je sada znaků na kole táž jako sada znaků, které v knize stojí na okraji?](ZNACKY.md#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji): sady se shodují (21 z 23); výklad „nastavení“ otevřený, sloupce nad jiné seznamy nevyčnívají.
+- [Stojí osamělé znaky v běžném textu zvlášť jako značky na kole?](ZNACKY.md#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole): dvě třetiny visí na sousedním slově; o třetině měření nerozhodlo.
+- [Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?](ZNACKY.md#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast): platí u všech rukou; patří prvnímu znaku řádku jako takovému.
+- [Chybí začátek slova tam, kde by zdvojil znak před sebou?](ZNACKY.md#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou): platí pro `o` a `s`; celý šev to nevysvětlí.
+- [Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku](ZNACKY.md#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku): znak navíc má i řádek o jednom slově (první výsledek stažen); první znak popisku klíč není.
+- [Stačilo by prvnímu lamači víc textu?](ZNACKY.md#stacilo-by-prvnimu-lamaci-vic-textu): při kolech naplno nepomůže, při kolech točených málo pomalu.
+- [Je kolo stránky nějaké jednoduché dělení stránek?](ZNACKY.md#je-kolo-stranky-nejake-jednoduche-deleni-stranek): u rukou 2 a 3 nevyčnívá; padá slabě.
+- [Je v textu rozvrh nastavení po řádcích?](ZNACKY.md#je-v-textu-rozvrh-nastaveni-po-radcich): u rukou 2 a 3 není jako cyklus, který sám mění tabulku; u ruky 1 stopa cyklu tří.
+- [Dá se dělení archů najít hledáním, bez hádání?](ZNACKY.md#da-se-deleni-archu-najit-hledanim-bez-hadani): nerozhodnuto.
+- [Kolik textu by test obou kol naráz potřeboval?](ZNACKY.md#kolik-textu-by-test-obou-kol-naraz-potreboval): dvakrát až čtyřikrát víc slov na každý arch; z rukopisu rozhodnout nejde.
+- [Druhý lamač: jde pomůcka rozlousknout z návaznosti?](ZNACKY.md#druhy-lamac-jde-pomucka-rozlousknout-z-navaznosti): zčásti: se známou čtvrtinou stránky a 48 tisíci slov; křehké.
+- [Je začátek slova plně daný koncem předchozího slova a zbytkem slova?](ZNACKY.md#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova): ne; zčásti u rukou 2 a 3, slaběji u ruky 1.
+- [Je koncovka slova daná zbytkem slova a stavem?](ZNACKY.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem): ne; zbytek slova určí třetinu, předchozí slovo nic.
+- [Který stav říká něco o začátku a o koncovce slova?](ZNACKY.md#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova): předchozí slovo (začátek) a stránka (koncovka); první znak řádku u rukou 2 a 3 nic, u ruky 1 slabá stopa.
+- [Třetí lamač: posun stránky jako další neznámá](ZNACKY.md#treti-lamac-posun-stranky-jako-dalsi-neznama): zčásti a nespolehlivě; čísla jednoho běhu kolísají o desítky bodů.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.
