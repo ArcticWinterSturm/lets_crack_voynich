@@ -12,7 +12,7 @@ Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podp
 
 Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně každého prstence, nad slovem, ke kterému patří, a u nápisů ve středu vedle nich (značky červeně, slova modře, čtyři znaky, které přepis vede jen pod číslem, fialově). Čtyři prstence kolem středu se čtyřmi postavami, čte se po směru hodinových ručiček. V tabulkách níž je číslo (169v, 170, 171, 172) vzácný znak, který v latinkovém přepisu nemá písmeno. Vlevo nahoře stojí vně kruhu jediné slovo, `dairal`.
 
-> !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) · [čtyři znaky, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#ctyri-znaky-ktere-jsou-v-celem-rukopisu-jen-tady) · [prstence 1 a 3](remotefox_analyza_kola.md#prstence-1-a-3-pravidla-prepisu) · [nápisy ve středu](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [list naproti, f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r)
+> !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) · [čtyři znaky, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#ctyri-znaky-ktere-jsou-v-celem-rukopisu-jen-tady) · [prstence 1 a 3](remotefox_analyza_kola.md#prstence-1-a-3-rewrite-rules) · [nápisy ve středu](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [list naproti, f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r)
 
 ## Co si myslím
 
@@ -36,7 +36,7 @@ Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně ka
 ### Jak čtu list s kolem
 
 - Je to návod, možná jen popis principu. Nikdo nekreslí kružítkem něco zbytečného.
-- Druhý a čtvrtý prstenec jsou znaky, tedy to, čím se točí. První a třetí jsou text, a jsou jedna věc: sada pravidel přepisu, která se nevešla do jednoho prstence. Do šifrování samy nevstupují, říkají, jak přepisovat.
+- Druhý a čtvrtý prstenec jsou znaky, tedy to, čím se točí. První a třetí jsou text, a jsou jedna věc: sada rewrite rules, která se nevešla do jednoho prstence. Do šifrování samy nevstupují, říkají, jak přepisovat.
 - Slovo `dairal` vně kruhu je začátek.
 - Na kole je jen omezená sada znaků, a jsou to znaky nastavení. Zbytek písma vzniká až transpozicí.
 - Dvojice před slovem jsou dvě samostatné věci (`o d`, ne `od`). `o d okeeod` a `l o lkeeol` ukazují, jak se slovo skládá.

@@ -1,5 +1,5 @@
 """
-The tables of the wheel of f57v for the page of RemoteFox's theory (remotefox_teorie.md).
+The pictures and tables of the wheel of f57v for the pages remotefox_teorie.md and remotefox_analyza_kola.md.
 
 Three pictures: the wheel as it stands on the scan; the same wheel in the transliteration on white (the
 layers of the turnable wheel, f57v_turntable.py, in one drawing); and the scan with the transliteration
@@ -8,15 +8,15 @@ written over it, every item in the blank band just outside its ring (the ink of 
 sign of the row of seventeen from all four quarters side by side; and the scan of f66r, the other leaf of
 the sheet of the wheel, made smaller. The eight inscriptions of the centre are written into the scan too, each
 beside its ink (CENTRE_INK: three points of every inscription read off the scan against a grid of angles and
-distances) and listed in a table. And three tables,
-printed as markdown: rings 2 and 4 (the rings of single signs) by the four quarters of the row of seventeen, every sign
-of ring 4 under the sign of ring 2 it stands against on the scan; and the full transliteration of rings 1 and
-3 (the rings of text), cut at the same quarters, single marks set apart from words. An item of a ring of text
-that starts up to LEEWAY degrees before the first sign of a quarter goes with that quarter: the rings of
-text start a little before the row does.
+distances) and listed in a table. Rings 2 and 4 (the rings of single signs) are shown straightened: for
+every quarter of the row of seventeen one picture, the strip of ring 2 over the strip of ring 4 at one scale
+of angle, with the readings under them (f57v_pasy_N.jpg). And the tables, printed as markdown: the row of
+seventeen once (where the four repetitions differ, both signs); the full transliteration of rings 1, 3 and 4,
+cut at the quarters of the row, single marks set apart from words. An item that starts up to LEEWAY degrees
+before the first sign of a quarter goes with that quarter: the rings of text start a little before the row.
 
 Angles    From data/f57v_prstence.tsv (the ink of every item, measured on the scan; 0 degrees at the top,
-          clockwise). An item of ring 4 goes under the sign of ring 2 whose middle is nearest to its own.
+          clockwise).
 Readings  Where RemoteFox reads otherwise than the transliteration (words joined and split, signs read
           otherwise, items of two glyphs read as marks), the readings come from f57v_reading.py (joined, CENTRE,
           RED), shared with f57v_drawing.py. Only here: the table of angles keeps the items of the
@@ -36,9 +36,12 @@ import re
 import math
 import corpus
 import cairosvg
+import numpy as np
 import f57v_drawing
 import f57v_turntable as wheel
 from PIL import Image
+from PIL import ImageDraw
+from PIL import ImageFont
 from pathlib import Path
 from f57v_reading import RED
 from f57v_reading import Item
@@ -83,6 +86,15 @@ WIDE = 0.602
 ROOM = 14
 OVERLAID = 1800
 LEEWAY = 4.0
+STRIPS = (("prstenec2", 982, 866), ("prstenec4", 620, 510))
+STRIP = 1500
+SPARE = 3.2
+BRIM = 24
+PLACES = 28
+WRITTEN = 46
+MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
+MARKED_INK = "#c00000"
+WORD_INK = "#0a2f9c"
 
 
 def main() -> None:
@@ -99,20 +111,14 @@ def main() -> None:
     opposite = Image.open(OPPOSITE).convert("RGB")
     opposite.resize((LEAF, round(opposite.height * LEAF / opposite.width)), Image.LANCZOS).save(FOLDER / "f66r_sken.jpg", quality=86)
 
-    row, inner = items["prstenec2"], items["prstenec4"]
-    under: dict[int, list[str]] = {}
-    for text, start, end in inner:
-        nearest = min(range(len(row)), key=lambda k: apart(middle(row[k]), middle((text, start, end))))
-        under.setdefault(nearest, []).append(text)
-
-    print("### Prstence 2 a 4\n")
+    row = items["prstenec2"]
     for quarter in range(len(row) // ROW):
-        places = range(quarter * ROW, (quarter + 1) * ROW)
-        print(f"**{quarter + 1}. čtvrtina**\n")
-        print("| místo | " + " | ".join(str(k % ROW + 1) for k in places) + " |")
-        print("|---|" + "---|" * ROW)
-        print("| **prstenec 2** | " + " | ".join(code(row[k][0]) for k in places) + " |")
-        print("| **prstenec 4** | " + " | ".join(" ".join(code(text) for text in under.get(k, [])) for k in places) + " |\n")
+        unrolled(scan, items, quarter).save(FOLDER / f"f57v_pasy_{quarter + 1}.jpg", quality=90)
+
+    print("### Řada sedmnácti\n")
+    print("| místo | " + " | ".join(str(place + 1) for place in range(ROW)) + " |")
+    print("|---|" + "---|" * ROW)
+    print("| znak | " + " | ".join(" / ".join(dict.fromkeys(pictured(row[quarter * ROW + place][0]) for quarter in range(len(row) // ROW))) for place in range(ROW)) + " |\n")
 
     print("### Číslované znaky\n")
     print("| znak | číslo v přepisu | kolikrát v celém rukopisu | kde |")
@@ -132,13 +138,68 @@ def main() -> None:
     print()
 
     bounds = [row[quarter * ROW][1] - LEEWAY for quarter in range(len(row) // ROW)]
-    for name, title in (("prstenec1", "Prstenec 1 (vnější)"), ("prstenec3", "Prstenec 3")):
+    for name, title in (("prstenec1", "Prstenec 1 (vnější)"), ("prstenec3", "Prstenec 3"), ("prstenec4", "Prstenec 4 (u středu)")):
         print(f"### {title}\n")
         print("| čtvrtina | přepis po směru hodinových ručiček |")
         print("|---|---|")
         for quarter, found in enumerate(quartered(items[name], bounds)):
             print(f"| {quarter + 1}. | " + " ".join(f"**{code(text)}**" if single(text) or (name, text) in RED else code(text) for text, _, _ in found) + " |")
         print()
+
+
+def pictured(text: str) -> str:
+    """
+    The item as it is written in the tables, a sign written by a number with its picture beside it.
+    """
+    number = re.match(r"@(\d+);", text)
+    return f"{code(text)} ![znak {number[1]}](images/teorie/znak_{number[1]}.jpg)" if number else code(text)
+
+
+def unrolled(scan: Image.Image, items: dict[str, list[Item]], quarter: int) -> Image.Image:
+    """
+    One quarter of the row of seventeen with ring 4 under it, both rings straightened from the scan into
+    strips at one scale of angle: what stands at the same angle on the wheel stands one above the other.
+    Over the row the numbers of its places, under each strip its reading; faint lines run down from the
+    gaps of the row.
+    """
+    row = items["prstenec2"]
+    first = row[quarter * ROW][1] - SPARE
+    span = (row[(quarter + 1) * ROW % len(row)][1] + SPARE - first) % 360
+    pixels = np.asarray(scan)
+    cx, cy = wheel.CENTRE
+    strips = []
+    for name, outer, inner in STRIPS:
+        tall = round((outer - inner) * STRIP / (math.radians(span) * (outer + inner) / 2))
+        angle = np.radians(first + span * (np.arange(STRIP) + 0.5) / STRIP)[None, :]
+        radius = (outer - (outer - inner) * (np.arange(tall) + 0.5) / tall)[:, None]
+        across = np.clip(np.rint(cx + radius * np.sin(angle)).astype(int), 0, pixels.shape[1] - 1)
+        down = np.clip(np.rint(cy - radius * np.cos(angle)).astype(int), 0, pixels.shape[0] - 1)
+        strips.append((name, Image.fromarray(pixels[down, across])))
+
+    sheet = Image.new("RGB", (STRIP, PLACES + sum(strip.height + WRITTEN for _, strip in strips)), "#ffffff")
+    pen = ImageDraw.Draw(sheet)
+    letters = ImageFont.truetype(MONO, 25)
+    small = ImageFont.truetype(MONO, 17)
+    top = PLACES
+    for name, strip in strips:
+        sheet.paste(strip, (0, top))
+        for text, start, end in items[name]:
+            where = (middle((text, start, end)) - first) % 360
+            if not BRIM <= where / span * STRIP <= STRIP - BRIM:
+                continue
+
+            colour = NUMBERED if "@" in text else MARKED_INK if single(text) or (name, text) in RED else WORD_INK
+            pen.text((where / span * STRIP, top + strip.height + WRITTEN / 2), code(text).strip("`"), fill=colour, font=letters, anchor="mm")
+        top += strip.height + WRITTEN
+
+    for place in range(ROW):
+        item = row[quarter * ROW + place]
+        pen.text(((middle(item) - first) % 360 / span * STRIP, PLACES / 2), str(place + 1), fill="#666666", font=small, anchor="mm")
+        if place:
+            before = row[quarter * ROW + place - 1]
+            gap = ((before[2] + ((item[1] - before[2]) % 360) / 2 - first) % 360) / span * STRIP
+            pen.line((gap, PLACES + strips[0][1].height, gap, sheet.height), fill="#d9d9d9", width=1)
+    return sheet
 
 
 def drawing(items: dict[str, list[Item]]) -> str:
