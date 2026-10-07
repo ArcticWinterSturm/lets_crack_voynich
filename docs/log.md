@@ -3876,3 +3876,23 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - zasazené kolo o čtyřech, řádky rukou 2 a 3, 4 skupiny, bez nul: vlastní půlka 36,4 a 36,9, druhá 10,4 a 6,2 (z 0,0 a −0,6), shoda půlek −0,04, s pravdou +0,22 (celý text), +0,09 a −0,08 (půlky). Čtvrtina nul: z +1,7 a +2,3, shoda půlek +0,27, s pravdou −0,11, +0,47 a +0,23. Bez kola: z −0,4 a +0,4, shoda −0,06.
 - rukopis, 4 skupiny, z druhé půlky po podobách (dvě půlky): ruce 2 a 3 +1,1 +0,5 / 0,0 +0,1 / +0,1 +0,8 / +1,6 +0,7 / +1,0 −0,1; ruka 1 +0,1 +1,1 / +1,6 +0,5 / +0,1 +1,2 / −0,9 +2,2 / +0,4 +1,3.
 - → hledání nemá sílu; kolo z textu samého najít nejde.
+
+### Devátá recenze a opravy (`docs/pozorovani/recenze_2026-10-07.md`; hlavní relace)
+
+- I48: sloupec `letter` korpusu se plní jen v lokusech o víc než jednom slově; pravidlo korpusu použité ručně: řádky o dvou a víc slovech 801 z 3 319, jednoslovné 10 z 29 (`data/label_first_glyph_key_run.txt`, dva nové řádky). „1 z 29“ staženo (N18).
+- I47 v četnostech (vlastní přepočet): `o` po `-o` 28 z 227, čekáno 117 (ruce 2 a 3) a 28 z 227, čekáno 126 (ruka 1); `s` po `-s` 1 ze 157, čekáno 17; `y` po `-y` 166 z 1 184, čekáno 217, a 73 z 583, čekáno 182; `d` po `-d` 6 z 62, čekáno 16, a 11 ze 46, čekáno 13.
+- I45: obě mezery jisté má 311 z 934 osamělých znaků uvnitř řádku (33 %) a 21 528 z 25 907 delších slov (83 %).
+- I52, druhý běh s tiskem pravého dělení (jiné rozdání u textů s nulovými slovy): pravé dělení celý text 33,5 proti 17,9 ± 4,4 (+3,6) a 20,4 proti 9,7 ± 4,1 (+2,6); půlky +1,8 +1,2 a +1,7 +1,0; ruka 1 +0,1 a +0,1. Rukopis 4 skupiny: ruce 2 a 3 −1,9 až +0,7, ruka 1 −1,2 až +0,7.
+- `state_kinds.planted`: nulová slova se brala z množiny v pořadí hashů, texty s nulami nebyly mezi běhy opakovatelné; seřazeno.
+
+### Kolik textu potřebuje zkouška obou kol (`scripts/state_kinds_size.py`, `data/state_kinds_size_run.txt`; FAKTA I53; hlavní relace)
+
+- 19 archů, šev uvnitř archu, 1× / 2× / 4× / 8×, dvě rozdání: bez nul +2,6 +0,7 / +7,1 +6,7 / +12,6 +14,1 / +18,6 +28,7; čtvrtina nul +1,1 +0,1 / +1,6 +2,1 / +5,4 +4,3 / +10,6 +14,5.
+- 4 polohy: bez nul +5,1 +2,8 / +11,7 +11,4 / +27,4 +20,3 / +51,4 +45,8; čtvrtina nul +1,3 +3,1 / +6,7 +4,4 / +8,8 +17,7 / +19,0 +31,4.
+- → krátké dvakrát až čtyřikrát.
+
+### Druhý lamač (`scripts/wheel_device_solver2.py`, `data/wheel_device_solver2_run.txt`, `docs/pozorovani/lamac_kola_2.md`; FAKTA I54; agent)
+
+- čtvrtina známá, správně při 12 / 24 / 48 tisících: latina málo 16,8 / 26,9 / 64,8 %, naplno 0,0 / 2,3 / 90,4 %; italština málo 7,9 / 47,5 / 35,4 %, naplno 0,0 / 1,2 / 80,1 %. Čtvrtina neznámá 0,0 až 5,5 %.
+- kontroly: zamíchané zbytky −11,1 až +12,1; řada pozpátku 2,3 až 3,4 %.
+- → zčásti; křehké; na rukopis nepuštěn.

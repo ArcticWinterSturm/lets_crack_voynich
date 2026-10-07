@@ -5,7 +5,9 @@ Two short counts round the glyph at the start of a line and of a label (TODO, po
    text, short lines should carry it as often as long ones; if it is chosen by what follows the first word,
    lines with nothing after the first word should lack it.
    Measure: the share of lines with an extra glyph (corpus column letter) by the number of words in the line,
-   lines that open a paragraph apart.
+   lines that open a paragraph apart. The column is filled only in loci of more than one word, so for the
+   one-word lines the rule of the corpus (corpus.enriched, corpus.letter_of) is put to them by hand; the
+   first run read the column alone and took its blank for "no extra glyph" (review of 7 Oct 2026).
 
 2. RemoteFox's bet: the first glyph of a label is the key to the rest of the word. Then the rests of labels
    under the same first glyph on one page should be more alike than under different first glyphs: the same
@@ -79,6 +81,16 @@ def short_lines() -> None:
             total = sum(found.values())
             if total:
                 print(f"    {size:>10} words: {total:5} lines, with an extra glyph {found['with'] / total:6.1%}")
+
+    text = [row for row in corpus.tokens() if row.kind == "P" and row.noise == "-" and row.length > 1]
+    inside = Counter(row.written for row in text if row.place > 1)
+    firsts = Counter(corpus.first_glyph(row.written) for row in text if row.place > 1)
+    starts = [row for row in text if row.place == 1 and not row.opens]
+    glyphs = corpus.enriched([row.written for row in starts], firsts)
+    alone = [tokens[0] for tokens in lines.values() if len(tokens) == 1 and not tokens[0].opens]
+    taken = [row.written for row in alone if corpus.letter_of(row.written, glyphs, inside)]
+    print(f"  the column of the corpus is filled only in loci of more than one word ({sum(1 for row in alone if row.length == 1)} of the {len(alone)} one-word lines are loci of one word), so the table above cannot show one-word lines")
+    print(f"  the rule of the corpus put to the lines by hand: lines of two words and more {sum(1 for row in starts if corpus.letter_of(row.written, glyphs, inside))} of {len(starts)}; one-word lines {len(taken)} of {len(alone)} ({' '.join(taken)})")
 
 
 def labels() -> dict[str, list[Word]]:

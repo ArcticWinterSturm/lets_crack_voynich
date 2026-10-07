@@ -121,7 +121,7 @@ def planted(lines: list[Line], plain: str, nulls: float, kind: str, rng: np.rand
     empty = null_types(counts, nulls, rng)
     rest = Counter({word: n for word, n in counts.items() if word not in empty})
     letters = Counter(plain)
-    fill = drawn_by(dict.fromkeys(empty, "-"), counts).get("-")
+    fill = drawn_by(dict.fromkeys(sorted(empty), "-"), counts).get("-")
     draws: dict = {}
     feed = iter(plain * 3)
     out = []

@@ -1,0 +1,288 @@
+
+##### latin, small turns, 12000 written words, 854 different units
+  === the quarter of the page known
+  the breaker: 356 rests in the even lines, 142 start as islands; placed 70 in islands of [17, 14, 10, 7, 7, 3]; 13 s
+    odd lines: read 48.0% of the words, as the plain unit 16.8% (every island its own shift 36.5%); order of the units read   305.6 mbit, of the rests   161.8, of the plain units   766.6
+    words whose rest stands at its true distance on the wheel 17.3%
+    measure (nats): wheel found -32232, the same rests at their true places -32105, the whole true wheel -30331, nothing placed -33450
+  control: rests dealt anew: 357 rests in the even lines, 142 start as islands; placed 0 in islands of []; 4 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -6.5 mbit, of the rests    -6.5, of the plain units   766.6
+    measure (nats): wheel found -34221, nothing placed -34221
+  control: the row read backwards: 356 rests in the even lines, 142 start as islands; placed 8 in islands of [2, 2, 2, 2]; 6 s
+    odd lines: read 6.6% of the words, as the plain unit 0.9% (every island its own shift 2.2%); order of the units read   158.1 mbit, of the rests   161.8, of the plain units   766.6
+    measure (nats): wheel found -33330, nothing placed -33376
+  === the quarter of the page not known
+  the breaker: 356 rests in the even lines, 142 start as islands; placed 5 in islands of [3, 2]; 3 s
+    odd lines: read 2.9% of the words, as the plain unit 0.5% (every island its own shift 0.9%); order of the units read   167.3 mbit, of the rests   161.8, of the plain units   766.6
+    words whose rest stands at its true distance on the wheel 1.7%
+    measure (nats): wheel found -30966, the same rests at their true places -30966, the whole true wheel -30159, nothing placed -31002
+  control: rests dealt anew: 357 rests in the even lines, 144 start as islands; placed 3 in islands of [3]; 3 s
+    odd lines: read 2.6% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -6.5 mbit, of the rests    -6.5, of the plain units   766.6
+    measure (nats): wheel found -31882, nothing placed -31904
+
+##### latin, small turns, 24000 written words, 1053 different units
+  === the quarter of the page known
+  the breaker: 485 rests in the even lines, 142 start as islands; placed 186 in islands of [61, 37, 25, 15, 13, 13]; 27 s
+    odd lines: read 77.7% of the words, as the plain unit 26.9% (every island its own shift 54.6%); order of the units read   731.4 mbit, of the rests   233.4, of the plain units  1027.2
+    words whose rest stands at its true distance on the wheel 27.1%
+    measure (nats): wheel found -66410, the same rests at their true places -65888, the whole true wheel -64130, nothing placed -72900
+  control: rests dealt anew: 484 rests in the even lines, 142 start as islands; placed 91 in islands of [61, 21, 9]; 29 s
+    odd lines: read 58.2% of the words, as the plain unit 0.4% (every island its own shift 0.6%); order of the units read     4.7 mbit, of the rests     3.0, of the plain units  1027.2
+    measure (nats): wheel found -73821, nothing placed -76018
+  control: the row read backwards: 485 rests in the even lines, 142 start as islands; placed 39 in islands of [5, 5, 3, 3, 3, 3]; 20 s
+    odd lines: read 33.4% of the words, as the plain unit 1.5% (every island its own shift 10.2%); order of the units read   280.9 mbit, of the rests   233.4, of the plain units  1027.2
+    measure (nats): wheel found -72416, nothing placed -72935
+  === the quarter of the page not known
+  the breaker: 485 rests in the even lines, 219 start as islands; placed 49 in islands of [8, 6, 6, 5, 5, 4]; 15 s
+    odd lines: read 37.5% of the words, as the plain unit 1.8% (every island its own shift 6.5%); order of the units read   285.4 mbit, of the rests   233.4, of the plain units  1027.2
+    words whose rest stands at its true distance on the wheel 5.4%
+    measure (nats): wheel found -66709, the same rests at their true places -66939, the whole true wheel -64948, nothing placed -67517
+  control: rests dealt anew: 484 rests in the even lines, 216 start as islands; placed 67 in islands of [25, 10, 8, 7, 7, 5]; 20 s
+    odd lines: read 49.7% of the words, as the plain unit 0.4% (every island its own shift 0.7%); order of the units read     1.4 mbit, of the rests     3.0, of the plain units  1027.2
+    measure (nats): wheel found -69105, nothing placed -70717
+
+##### latin, small turns, 47740 written words, 1273 different units
+  === the quarter of the page known
+  the breaker: 666 rests in the even lines, 142 start as islands; placed 238 in islands of [238]; 41 s
+    odd lines: read 83.7% of the words, as the plain unit 64.8% (every island its own shift 64.8%); order of the units read  1083.5 mbit, of the rests   339.2, of the plain units  1292.1
+    words whose rest stands at its true distance on the wheel 65.7%
+    measure (nats): wheel found -134537, the same rests at their true places -134232, the whole true wheel -131325, nothing placed -153532
+  control: rests dealt anew: 669 rests in the even lines, 142 start as islands; placed 164 in islands of [140, 13, 7, 4]; 57 s
+    odd lines: read 74.7% of the words, as the plain unit 0.6% (every island its own shift 0.7%); order of the units read   -10.6 mbit, of the rests    -5.4, of the plain units  1292.1
+    measure (nats): wheel found -154776, nothing placed -162883
+  control: the row read backwards: 666 rests in the even lines, 142 start as islands; placed 159 in islands of [134, 13, 6, 6]; 65 s
+    odd lines: read 72.5% of the words, as the plain unit 3.3% (every island its own shift 3.8%); order of the units read   364.6 mbit, of the rests   339.2, of the plain units  1292.1
+    measure (nats): wheel found -148696, nothing placed -153806
+  === the quarter of the page not known
+  the breaker: 666 rests in the even lines, 250 start as islands; placed 97 in islands of [42, 10, 7, 5, 4, 4]; 46 s
+    odd lines: read 58.2% of the words, as the plain unit 4.0% (every island its own shift 8.1%); order of the units read   399.1 mbit, of the rests   339.2, of the plain units  1292.1
+    words whose rest stands at its true distance on the wheel 12.1%
+    measure (nats): wheel found -138522, the same rests at their true places -138427, the whole true wheel -134839, nothing placed -141582
+  control: rests dealt anew: 669 rests in the even lines, 250 start as islands; placed 122 in islands of [69, 39, 5, 5, 4]; 57 s
+    odd lines: read 65.3% of the words, as the plain unit 0.4% (every island its own shift 0.6%); order of the units read     0.0 mbit, of the rests    -5.4, of the plain units  1292.1
+    measure (nats): wheel found -145553, nothing placed -151400
+
+##### table: odd lines (not used in the search); order in millibits
+  case                                           read  right  islands  wheel  order  rests  plain | dealt: right  order | backwards: right  order
+  latin small 12000 quarter known               48.0%  16.8%    36.5%  17.3%    306    162    767 |         0.0%     -7 |             0.9%    158
+  latin small 12000 quarter not known            2.9%   0.5%     0.9%   1.7%    167    162    767 |         0.0%     -6 |                        
+  latin small 24000 quarter known               77.7%  26.9%    54.6%  27.1%    731    233   1027 |         0.4%      5 |             1.5%    281
+  latin small 24000 quarter not known           37.5%   1.8%     6.5%   5.4%    285    233   1027 |         0.4%      1 |                        
+  latin small 47740 quarter known               83.7%  64.8%    64.8%  65.7%   1083    339   1292 |         0.6%    -11 |             3.3%    365
+  latin small 47740 quarter not known           58.2%   4.0%     8.1%  12.1%    399    339   1292 |         0.4%      0 |                        
+
+##### latin, full turns, 12000 written words, 854 different units
+  === the quarter of the page known
+  the breaker: 379 rests in the even lines, 14 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read   114.7 mbit, of the rests   114.7, of the plain units   766.6
+    words whose rest stands at its true distance on the wheel 0.0%
+    measure (nats): wheel found -36761, the same rests at their true places -36761, the whole true wheel -33201, nothing placed -36761
+  control: rests dealt anew: 392 rests in the even lines, 14 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -1.4 mbit, of the rests    -1.4, of the plain units   766.6
+    measure (nats): wheel found -37981, nothing placed -37981
+  control: the row read backwards: 379 rests in the even lines, 14 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read   114.7 mbit, of the rests   114.7, of the plain units   766.6
+    measure (nats): wheel found -36761, nothing placed -36761
+  === the quarter of the page not known
+  the breaker: 379 rests in the even lines, 62 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read   114.7 mbit, of the rests   114.7, of the plain units   766.6
+    words whose rest stands at its true distance on the wheel 0.0%
+    measure (nats): wheel found -34115, the same rests at their true places -34115, the whole true wheel -32970, nothing placed -34115
+  control: rests dealt anew: 392 rests in the even lines, 62 start as islands; placed 0 in islands of []; 5 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -1.4 mbit, of the rests    -1.4, of the plain units   766.6
+    measure (nats): wheel found -35038, nothing placed -35038
+
+##### latin, full turns, 24000 written words, 1053 different units
+  === the quarter of the page known
+  the breaker: 519 rests in the even lines, 14 start as islands; placed 11 in islands of [3, 2, 2, 2, 2]; 13 s
+    odd lines: read 8.1% of the words, as the plain unit 2.3% (every island its own shift 6.7%); order of the units read   203.4 mbit, of the rests   194.3, of the plain units  1027.2
+    words whose rest stands at its true distance on the wheel 2.3%
+    measure (nats): wheel found -81762, the same rests at their true places -81742, the whole true wheel -71844, nothing placed -81834
+  control: rests dealt anew: 524 rests in the even lines, 14 start as islands; placed 0 in islands of []; 10 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read     1.2 mbit, of the rests     1.2, of the plain units  1027.2
+    measure (nats): wheel found -85032, nothing placed -85032
+  control: the row read backwards: 519 rests in the even lines, 14 start as islands; placed 10 in islands of [4, 2, 2, 2]; 17 s
+    odd lines: read 7.4% of the words, as the plain unit 0.7% (every island its own shift 2.3%); order of the units read   202.5 mbit, of the rests   194.3, of the plain units  1027.2
+    measure (nats): wheel found -81761, nothing placed -81834
+  === the quarter of the page not known
+  the breaker: 519 rests in the even lines, 62 start as islands; placed 19 in islands of [5, 4, 4, 2, 2, 2]; 18 s
+    odd lines: read 12.2% of the words, as the plain unit 1.0% (every island its own shift 3.3%); order of the units read   213.5 mbit, of the rests   194.3, of the plain units  1027.2
+    words whose rest stands at its true distance on the wheel 2.3%
+    measure (nats): wheel found -75124, the same rests at their true places -75103, the whole true wheel -71783, nothing placed -75300
+  control: rests dealt anew: 524 rests in the even lines, 62 start as islands; placed 2 in islands of [2]; 13 s
+    odd lines: read 1.1% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read     1.2 mbit, of the rests     1.2, of the plain units  1027.2
+    measure (nats): wheel found -77763, nothing placed -77773
+
+##### latin, full turns, 47740 written words, 1273 different units
+  === the quarter of the page known
+  the breaker: 690 rests in the even lines, 14 start as islands; placed 418 in islands of [418]; 43 s
+    odd lines: read 91.5% of the words, as the plain unit 90.4% (every island its own shift 90.4%); order of the units read  1183.5 mbit, of the rests   285.0, of the plain units  1292.1
+    words whose rest stands at its true distance on the wheel 91.0%
+    measure (nats): wheel found -148991, the same rests at their true places -149215, the whole true wheel -147799, nothing placed -173637
+  control: rests dealt anew: 676 rests in the even lines, 14 start as islands; placed 2 in islands of [2]; 18 s
+    odd lines: read 1.5% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -2.7 mbit, of the rests    -2.8, of the plain units  1292.1
+    measure (nats): wheel found -181971, nothing placed -181984
+  control: the row read backwards: 690 rests in the even lines, 14 start as islands; placed 218 in islands of [218]; 58 s
+    odd lines: read 74.5% of the words, as the plain unit 2.3% (every island its own shift 2.3%); order of the units read   301.6 mbit, of the rests   285.0, of the plain units  1292.1
+    measure (nats): wheel found -167828, nothing placed -173637
+  === the quarter of the page not known
+  the breaker: 690 rests in the even lines, 62 start as islands; placed 187 in islands of [187]; 69 s
+    odd lines: read 70.2% of the words, as the plain unit 3.9% (every island its own shift 3.9%); order of the units read   326.1 mbit, of the rests   285.0, of the plain units  1292.1
+    words whose rest stands at its true distance on the wheel 12.5%
+    measure (nats): wheel found -154493, the same rests at their true places -152686, the whole true wheel -149207, nothing placed -158664
+  control: rests dealt anew: 676 rests in the even lines, 62 start as islands; placed 187 in islands of [187]; 56 s
+    odd lines: read 69.6% of the words, as the plain unit 0.4% (every island its own shift 0.4%); order of the units read     2.3 mbit, of the rests    -2.8, of the plain units  1292.1
+    measure (nats): wheel found -160054, nothing placed -165227
+
+##### table: odd lines (not used in the search); order in millibits
+  case                                           read  right  islands  wheel  order  rests  plain | dealt: right  order | backwards: right  order
+  latin full 12000 quarter known                 0.0%   0.0%     0.0%   0.0%    115    115    767 |         0.0%     -1 |             0.0%    115
+  latin full 12000 quarter not known             0.0%   0.0%     0.0%   0.0%    115    115    767 |         0.0%     -1 |                        
+  latin full 24000 quarter known                 8.1%   2.3%     6.7%   2.3%    203    194   1027 |         0.0%      1 |             0.7%    203
+  latin full 24000 quarter not known            12.2%   1.0%     3.3%   2.3%    214    194   1027 |         0.0%      1 |                        
+  latin full 47740 quarter known                91.5%  90.4%    90.4%  91.0%   1183    285   1292 |         0.0%     -3 |             2.3%    302
+  latin full 47740 quarter not known            70.2%   3.9%     3.9%  12.5%    326    285   1292 |         0.4%      2 |                        
+
+##### italian, small turns, 12000 written words, 1257 different units
+  === the quarter of the page known
+  the breaker: 345 rests in the even lines, 99 start as islands; placed 37 in islands of [7, 6, 4, 4, 4, 4]; 9 s
+    odd lines: read 38.9% of the words, as the plain unit 7.9% (every island its own shift 31.0%); order of the units read   189.1 mbit, of the rests   102.9, of the plain units   576.3
+    words whose rest stands at its true distance on the wheel 7.9%
+    measure (nats): wheel found -29986, the same rests at their true places -29797, the whole true wheel -27707, nothing placed -30634
+  control: rests dealt anew: 357 rests in the even lines, 99 start as islands; placed 5 in islands of [3, 2]; 4 s
+    odd lines: read 5.8% of the words, as the plain unit 0.1% (every island its own shift 0.1%); order of the units read     3.1 mbit, of the rests     4.1, of the plain units   576.3
+    measure (nats): wheel found -31198, nothing placed -31234
+  control: the row read backwards: 345 rests in the even lines, 99 start as islands; placed 12 in islands of [2, 2, 2, 2, 2, 2]; 6 s
+    odd lines: read 13.6% of the words, as the plain unit 2.2% (every island its own shift 6.7%); order of the units read   117.0 mbit, of the rests   102.9, of the plain units   576.3
+    measure (nats): wheel found -30559, nothing placed -30638
+  === the quarter of the page not known
+  the breaker: 345 rests in the even lines, 99 start as islands; placed 12 in islands of [4, 3, 3, 2]; 3 s
+    odd lines: read 14.1% of the words, as the plain unit 1.0% (every island its own shift 2.6%); order of the units read   120.2 mbit, of the rests   102.9, of the plain units   576.3
+    words whose rest stands at its true distance on the wheel 2.3%
+    measure (nats): wheel found -28241, the same rests at their true places -28345, the whole true wheel -27615, nothing placed -28383
+  control: rests dealt anew: 357 rests in the even lines, 99 start as islands; placed 19 in islands of [7, 5, 5, 2]; 4 s
+    odd lines: read 19.6% of the words, as the plain unit 0.3% (every island its own shift 0.3%); order of the units read    12.1 mbit, of the rests     4.1, of the plain units   576.3
+    measure (nats): wheel found -28900, nothing placed -29154
+
+##### italian, small turns, 24000 written words, 1800 different units
+  === the quarter of the page known
+  the breaker: 510 rests in the even lines, 142 start as islands; placed 107 in islands of [70, 12, 8, 5, 5, 3]; 22 s
+    odd lines: read 65.8% of the words, as the plain unit 47.5% (every island its own shift 54.3%); order of the units read   496.2 mbit, of the rests   155.4, of the plain units   781.8
+    words whose rest stands at its true distance on the wheel 48.1%
+    measure (nats): wheel found -62499, the same rests at their true places -62218, the whole true wheel -59844, nothing placed -67742
+  control: rests dealt anew: 517 rests in the even lines, 142 start as islands; placed 63 in islands of [53, 10]; 24 s
+    odd lines: read 54.3% of the words, as the plain unit 0.6% (every island its own shift 0.6%); order of the units read    -4.8 mbit, of the rests    -5.7, of the plain units   781.8
+    measure (nats): wheel found -67853, nothing placed -70518
+  control: the row read backwards: 510 rests in the even lines, 142 start as islands; placed 96 in islands of [63, 27, 4, 2]; 29 s
+    odd lines: read 63.7% of the words, as the plain unit 2.0% (every island its own shift 3.7%); order of the units read   195.3 mbit, of the rests   155.4, of the plain units   781.8
+    measure (nats): wheel found -65521, nothing placed -67565
+  === the quarter of the page not known
+  the breaker: 510 rests in the even lines, 187 start as islands; placed 44 in islands of [18, 9, 6, 4, 4, 3]; 14 s
+    odd lines: read 41.4% of the words, as the plain unit 1.9% (every island its own shift 4.5%); order of the units read   190.6 mbit, of the rests   155.4, of the plain units   781.8
+    words whose rest stands at its true distance on the wheel 3.8%
+    measure (nats): wheel found -61632, the same rests at their true places -61916, the whole true wheel -60270, nothing placed -62594
+  control: rests dealt anew: 517 rests in the even lines, 190 start as islands; placed 69 in islands of [32, 30, 3, 2, 2]; 20 s
+    odd lines: read 57.2% of the words, as the plain unit 0.5% (every island its own shift 0.8%); order of the units read    -0.3 mbit, of the rests    -5.7, of the plain units   781.8
+    measure (nats): wheel found -63578, nothing placed -65958
+
+##### italian, small turns, 48000 written words, 2326 different units
+  === the quarter of the page known
+  the breaker: 767 rests in the even lines, 142 start as islands; placed 270 in islands of [141, 129]; 58 s
+    odd lines: read 82.6% of the words, as the plain unit 35.4% (every island its own shift 41.2%); order of the units read   807.5 mbit, of the rests   256.0, of the plain units  1073.3
+    words whose rest stands at its true distance on the wheel 35.6%
+    measure (nats): wheel found -131867, the same rests at their true places -129906, the whole true wheel -127320, nothing placed -148313
+  control: rests dealt anew: 757 rests in the even lines, 142 start as islands; placed 137 in islands of [112, 12, 11, 2]; 44 s
+    odd lines: read 70.5% of the words, as the plain unit 0.7% (every island its own shift 0.7%); order of the units read    -2.2 mbit, of the rests    -2.7, of the plain units  1073.3
+    measure (nats): wheel found -147227, nothing placed -157069
+  control: the row read backwards: 767 rests in the even lines, 142 start as islands; placed 156 in islands of [60, 50, 14, 13, 10, 9]; 56 s
+    odd lines: read 72.7% of the words, as the plain unit 3.4% (every island its own shift 5.8%); order of the units read   295.4 mbit, of the rests   256.0, of the plain units  1073.3
+    measure (nats): wheel found -142230, nothing placed -148470
+  === the quarter of the page not known
+  the breaker: 767 rests in the even lines, 250 start as islands; placed 98 in islands of [29, 21, 10, 8, 7, 6]; 44 s
+    odd lines: read 63.1% of the words, as the plain unit 4.1% (every island its own shift 7.1%); order of the units read   342.3 mbit, of the rests   256.0, of the plain units  1073.3
+    words whose rest stands at its true distance on the wheel 8.6%
+    measure (nats): wheel found -133325, the same rests at their true places -133054, the whole true wheel -130430, nothing placed -136946
+  control: rests dealt anew: 757 rests in the even lines, 250 start as islands; placed 124 in islands of [72, 16, 5, 5, 5, 5]; 44 s
+    odd lines: read 67.1% of the words, as the plain unit 0.5% (every island its own shift 0.6%); order of the units read     3.8 mbit, of the rests    -2.7, of the plain units  1073.3
+    measure (nats): wheel found -138565, nothing placed -146153
+
+##### table: odd lines (not used in the search); order in millibits
+  case                                           read  right  islands  wheel  order  rests  plain | dealt: right  order | backwards: right  order
+  italian small 12000 quarter known             38.9%   7.9%    31.0%   7.9%    189    103    576 |         0.1%      3 |             2.2%    117
+  italian small 12000 quarter not known         14.1%   1.0%     2.6%   2.3%    120    103    576 |         0.3%     12 |                        
+  italian small 24000 quarter known             65.8%  47.5%    54.3%  48.1%    496    155    782 |         0.6%     -5 |             2.0%    195
+  italian small 24000 quarter not known         41.4%   1.9%     4.5%   3.8%    191    155    782 |         0.5%     -0 |                        
+  italian small 48000 quarter known             82.6%  35.4%    41.2%  35.6%    808    256   1073 |         0.7%     -2 |             3.4%    295
+  italian small 48000 quarter not known         63.1%   4.1%     7.1%   8.6%    342    256   1073 |         0.5%      4 |                        
+
+##### italian, full turns, 12000 written words, 1257 different units
+  === the quarter of the page known
+  the breaker: 379 rests in the even lines, 14 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    94.8 mbit, of the rests    94.8, of the plain units   576.3
+    words whose rest stands at its true distance on the wheel 0.0%
+    measure (nats): wheel found -33895, the same rests at their true places -33895, the whole true wheel -30688, nothing placed -33895
+  control: rests dealt anew: 391 rests in the even lines, 14 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read     8.5 mbit, of the rests     8.5, of the plain units   576.3
+    measure (nats): wheel found -34833, nothing placed -34833
+  control: the row read backwards: 379 rests in the even lines, 14 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    94.8 mbit, of the rests    94.8, of the plain units   576.3
+    measure (nats): wheel found -33895, nothing placed -33895
+  === the quarter of the page not known
+  the breaker: 379 rests in the even lines, 62 start as islands; placed 0 in islands of []; 5 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    94.8 mbit, of the rests    94.8, of the plain units   576.3
+    words whose rest stands at its true distance on the wheel 0.0%
+    measure (nats): wheel found -31589, the same rests at their true places -31589, the whole true wheel -30694, nothing placed -31589
+  control: rests dealt anew: 391 rests in the even lines, 62 start as islands; placed 0 in islands of []; 6 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read     8.5 mbit, of the rests     8.5, of the plain units   576.3
+    measure (nats): wheel found -32138, nothing placed -32138
+
+##### italian, full turns, 24000 written words, 1800 different units
+  === the quarter of the page known
+  the breaker: 548 rests in the even lines, 14 start as islands; placed 4 in islands of [2, 2]; 11 s
+    odd lines: read 2.5% of the words, as the plain unit 1.2% (every island its own shift 1.9%); order of the units read   160.1 mbit, of the rests   155.3, of the plain units   781.8
+    words whose rest stands at its true distance on the wheel 1.2%
+    measure (nats): wheel found -75260, the same rests at their true places -75275, the whole true wheel -66310, nothing placed -75285
+  control: rests dealt anew: 551 rests in the even lines, 14 start as islands; placed 0 in islands of []; 10 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -5.2 mbit, of the rests    -5.2, of the plain units   781.8
+    measure (nats): wheel found -78465, nothing placed -78465
+  control: the row read backwards: 548 rests in the even lines, 14 start as islands; placed 4 in islands of [2, 2]; 12 s
+    odd lines: read 2.5% of the words, as the plain unit 0.4% (every island its own shift 0.8%); order of the units read   160.1 mbit, of the rests   155.3, of the plain units   781.8
+    measure (nats): wheel found -75260, nothing placed -75285
+  === the quarter of the page not known
+  the breaker: 548 rests in the even lines, 62 start as islands; placed 7 in islands of [3, 2, 2]; 14 s
+    odd lines: read 5.6% of the words, as the plain unit 0.6% (every island its own shift 1.5%); order of the units read   164.2 mbit, of the rests   155.3, of the plain units   781.8
+    words whose rest stands at its true distance on the wheel 1.6%
+    measure (nats): wheel found -69523, the same rests at their true places -69560, the whole true wheel -66600, nothing placed -69582
+  control: rests dealt anew: 551 rests in the even lines, 62 start as islands; placed 0 in islands of []; 10 s
+    odd lines: read 0.0% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read    -5.2 mbit, of the rests    -5.2, of the plain units   781.8
+    measure (nats): wheel found -71998, nothing placed -71998
+
+##### italian, full turns, 48000 written words, 2326 different units
+  === the quarter of the page known
+  the breaker: 809 rests in the even lines, 14 start as islands; placed 379 in islands of [379]; 49 s
+    odd lines: read 87.1% of the words, as the plain unit 80.1% (every island its own shift 80.1%); order of the units read   808.5 mbit, of the rests   257.3, of the plain units  1073.3
+    words whose rest stands at its true distance on the wheel 80.4%
+    measure (nats): wheel found -146520, the same rests at their true places -143582, the whole true wheel -142019, nothing placed -166755
+  control: rests dealt anew: 790 rests in the even lines, 14 start as islands; placed 2 in islands of [2]; 18 s
+    odd lines: read 1.4% of the words, as the plain unit 0.0% (every island its own shift 0.0%); order of the units read   -11.1 mbit, of the rests   -11.2, of the plain units  1073.3
+    measure (nats): wheel found -175487, nothing placed -175501
+  control: the row read backwards: 809 rests in the even lines, 14 start as islands; placed 199 in islands of [199]; 56 s
+    odd lines: read 72.5% of the words, as the plain unit 2.8% (every island its own shift 2.8%); order of the units read   280.6 mbit, of the rests   257.3, of the plain units  1073.3
+    measure (nats): wheel found -160498, nothing placed -166755
+  === the quarter of the page not known
+  the breaker: 809 rests in the even lines, 58 start as islands; placed 138 in islands of [138]; 49 s
+    odd lines: read 64.0% of the words, as the plain unit 5.5% (every island its own shift 5.5%); order of the units read   286.1 mbit, of the rests   257.3, of the plain units  1073.3
+    words whose rest stands at its true distance on the wheel 14.3%
+    measure (nats): wheel found -149209, the same rests at their true places -147790, the whole true wheel -144108, nothing placed -153165
+  control: rests dealt anew: 790 rests in the even lines, 58 start as islands; placed 160 in islands of [160]; 45 s
+    odd lines: read 65.2% of the words, as the plain unit 0.3% (every island its own shift 0.3%); order of the units read     4.8 mbit, of the rests   -11.2, of the plain units  1073.3
+    measure (nats): wheel found -154825, nothing placed -160163
+
+##### table: odd lines (not used in the search); order in millibits
+  case                                           read  right  islands  wheel  order  rests  plain | dealt: right  order | backwards: right  order
+  italian full 12000 quarter known               0.0%   0.0%     0.0%   0.0%     95     95    576 |         0.0%      8 |             0.0%     95
+  italian full 12000 quarter not known           0.0%   0.0%     0.0%   0.0%     95     95    576 |         0.0%      8 |                        
+  italian full 24000 quarter known               2.5%   1.2%     1.9%   1.2%    160    155    782 |         0.0%     -5 |             0.4%    160
+  italian full 24000 quarter not known           5.6%   0.6%     1.5%   1.6%    164    155    782 |         0.0%     -5 |                        
+  italian full 48000 quarter known              87.1%  80.1%    80.1%  80.4%    809    257   1073 |         0.0%    -11 |             2.8%    281
+  italian full 48000 quarter not known          64.0%   5.5%     5.5%  14.3%    286    257   1073 |         0.3%      5 |                        

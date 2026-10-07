@@ -19,7 +19,8 @@ Test      The lines of the text split into two halves (every other line). The se
           grouping: the adjusted Rand index of the two (1 the same, 0 as alike as chance).
 Planted   A Latin text one letter per word, the table another for every pair of group and last glyph, the
           group a random grouping of the sheets into four; 0 and 25 % of null words. The search must find it
-          (adjusted Rand index against the truth) and both numbers of the test must show it. And the same
+          (adjusted Rand index against the truth) and both numbers of the test must show it; the measure of
+          the true grouping itself, in the whole text and in each half, is printed next to it. And the same
           text with the table by the last glyph alone (no wheel), where the test must show nothing.
 Text      Five forms; hands 2 and 3 together, and hand 1. Free variants merged.
 
@@ -84,6 +85,15 @@ def report(name: str, lines: list[state_kinds.Line], truth: dict[str, str] | Non
             line += f" | found in the whole text against the truth {likeness(best, known):+.2f}, in the halves {likeness(found[0], known):+.2f} {likeness(found[1], known):+.2f}"
         print(line, flush=True)
         print(f"      the whole text, measure {whole.gain(best):6.1f}: " + " / ".join(" ".join(sheet for sheet, group in zip(sheets, best) if group == number) for number in range(groups)), flush=True)
+
+    if truth is not None:
+        aside = np.random.default_rng(41)
+        known = np.array([int(truth[sheet]) for sheet in sheets])
+        parts = []
+        for part, sample in (("the whole text", whole), ("half 1", halves[0]), ("half 2", halves[1])):
+            dealt = np.array([sample.gain(aside.permutation(known)) for _ in range(DEALS)])
+            parts.append(f"{part} {sample.gain(known):6.1f} against {dealt.mean():6.1f} ± {dealt.std():4.1f} (z {(sample.gain(known) - dealt.mean()) / dealt.std():+5.1f})")
+        print("    the true grouping against the same groups dealt anew: " + " | ".join(parts), flush=True)
 
 
 def search(sample: View, groups: int, sheets: int, rng: np.random.Generator) -> np.ndarray:

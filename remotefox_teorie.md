@@ -36,13 +36,12 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | co | číslo | kde |
 |---|---|---|
 | pomůcka se stavem schová pořadí řeči a jde přitom číst | návaznost slov klesne desetkrát až dvacetkrát, se slovem jako jednotkou na úroveň rukopisu; čtení zpět 99 % | I39 |
-| „statistiky to neuvidí“ | tabulku měněnou archem i znakem naráz náš test přes celou ruku nevidí vůbec | I42 |
 | na kole jsou znaky z okrajů | 21 druhů znaků z 23 zařazeno shodně, náhodou jednou z deseti tisíc | I44 |
-| kolo a sloupce na f49v a f66r patří k sobě | stejná sada znaků, jiné osamělé znaky v rukopisu ji nemají; kolo a f66r jsou jeden arch | I44 |
+| kolo a sloupce na f49v a f66r patří k sobě | kolo a f66r jsou jeden arch. Shoda sad znaků to nedokládá: obyčejné popisky vycházejí podobně jako sloupce | I44 |
 | stejný popisek u různých věcí | 75 slov ze 121 | I28 |
 | konec slova řídí začátek dalšího, jen uvnitř řádku | `qo-` po slově na `-y` v 52 %, jinak v 17 % | D6 |
 | řádek nezačíná stejným znakem jako řádek nad ním | stejný první znak pod sebou 230krát místo 434, u všech tří rukou | I46 |
-| začátek chybí tam, kde by zdvojil znak před sebou | `o` po slově na `-o` desetkrát řidčeji, `s` po `-s` stejně; u všech rukou | I47 |
+| začátek chybí tam, kde by zdvojil znak před sebou | `o` po slově na `-o` čtyřikrát řidčeji (28 z 227 místo 117), `s` po `-s` skoro nikdy (1 ze 157); u všech rukou | I47 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
 | koncovku vyrábí pravidlo z kořene | koncovka je z velké části daná jádrem slova: 0,83 až 0,87 bitu z 2,2; předchozí slovo ji neřídí | G10, G2 |
 | čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
@@ -53,7 +52,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 |---|---|---|
 | poslední znak slova sám tabulkou neotáčí | u rukou 2 a 3 nic (8,7 proti 66, které by dala tabulka) | I36 |
 | znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
-| kolo stránky není žádné jednoduché dělení stránek | stránka po dvou a po čtyřech, líc a rub, arch, složka, druh stránky: u rukou 2 a 3 −0,3 až +1,7 odchylky, náhodná dělení −1,6 až +1,9, kolo o čtyřech polohách by dalo +2,9 až +5,0 (slabé vyloučení) | I50 |
+| kolo stránky jako jednoduché dělení stránek do čtyř skupin vidět není | stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech: u rukou 2 a 3 −0,2 až +1,7 odchylky, náhodná dělení −1,6 až +1,9; kolo o čtyřech polohách by dalo +5,4 až +8,1 bez nulových slov a +2,0 až +5,5 se čtvrtinou (dvakrát ze šesti nerozeznatelné od náhodného dělení). Pro složku, druh stránky a arch síla změřená není | I50 |
 | vymyšlený znak není „znak navíc“ | vyhýbání patří prvnímu znaku řádku jako takovému, i u řádků bez znaku navíc; znak navíc sám se vyhýbá jen slabě a nejde v pořadí řady | I46, A23 |
 | zdvojení nevysvětlí celý šev | pro `y` platí jen u ruky 1, pro `d` nestále; stejně silná vyhýbání jsou i bez zdvojení (`d` po `-r`) | I47 |
 | šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
@@ -64,13 +63,14 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | znaky kola jako nastavení | „plná písmena proti tahům“ vysvětlí tutéž sadu o znak líp | I44 |
 | první znak popisku jako klíč ke zbytku | konec slova neurčuje (0,1 odchylky, pravidlo by dalo 6); podobnost zbytků je stavba slov | I48 |
 | popisky jako důkaz | stejně by to vypadalo, kdyby popisek nenesl nic; totéž slovo stojí u dvou věcí i na jedné stránce | I28, I29 |
-| značky nastavení jsou vidět i v textu | osamělé znaky v textu na skenech zvlášť nestojí: z obou stran jen 9 %, obyčejná slova 25 % | I45 |
+| značky nastavení jsou vidět i v textu | dvě třetiny osamělých znaků v textu visí na skenech na sousedním slově; třetina stojí zvlášť jako slovo a o té měření nerozhodne | I45 |
 | otočit to a přečíst | první lamač nerozlouskl ani vlastní pomůcku | I41 |
 
 ## Co se nedá rozhodnout
 
-- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42). S kolem stránky zjednodušeným na pár skupin stránek (I50) vyšlo nic, ale jen pro dělení, která jsme uměli vyjmenovat. Najít dělení z textu bez hádání nejde, hledání nenajde ani zasazené kolo (I52); kandidáta musí dát něco mimo text, třeba kresba na stránce, a ten se pak ověřit dá.
-- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Rozvrh po řádcích u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí a došetření ho nepotvrdilo (I51).
-- **Nastavení, nebo jen písmena?** Liší se ve dvou znacích, `q` a `a`; z listu samého to nejde (I44).
+- **Obě kola naráz.** Každá vrstva sama u rukou 2 a 3 nic nedělá. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42): tabulku měněnou archem i znakem naráz test u devatenácti archů nevidí a potřeboval by dvakrát až čtyřikrát víc textu (I53); kolo o čtyřech polohách by viděl (I50). S kolem stránky zjednodušeným na pár skupin stránek (I50) vyšlo nic, ale jen pro dělení, která jsme uměli vyjmenovat. Najít dělení z textu bez hádání se nepovedlo (I52): hledání zasazené kolo najde nanejvýš zčásti a zkouška na půlce textu ho nepotvrdí. Kandidát, který přijde odjinud (třeba z kresby na stránce), se ověřit dá.
+- **Otočit pomůcku.** První lamač (podle četností) nerozlouskl ani vlastní pomůcku (I41, I49). Druhý, který hledá podle návaznosti, ji zčásti rozlouskne: se známou čtvrtinou stránky a 48 tisíci slov čte 35 až 90 % slov, při délce rukopisu 27 až 48 % u kol točených málo, bez znalosti čtvrtiny stránky nic (I54). Na rukopis puštěn nebyl.
+- **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Rozvrh po řádcích, který by sám měnil celou tabulku, u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí a došetření ho nepotvrdilo ani nevyvrátilo (I51).
+- **Nastavení, nebo jen písmena?** Liší se ve třech znacích, `a`, `n` a `q`; z listu samého to nejde (I44).
 
 Co by to posunulo, je ve spisu: [Co by rozhodlo](ZNACKY.md#co-by-rozhodlo).

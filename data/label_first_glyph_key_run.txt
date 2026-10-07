@@ -10,6 +10,8 @@ lines with an extra glyph before the first word, by the number of words in the l
              3 words:    19 lines, with an extra glyph  42.1%
         4 to 6 words:    87 lines, with an extra glyph  37.9%
     7 and more words:   627 lines, with an extra glyph  45.0%
+  the column of the corpus is filled only in loci of more than one word (25 of the 29 one-word lines are loci of one word), so the table above cannot show one-word lines
+  the rule of the corpus put to the lines by hand: lines of two words and more 801 of 3319; one-word lines 10 of 29 (dchaiin sorain dorain ydam ychty ychckhy dshedy solchey ycthy ycheod)
 
 labels: 966 on 42 pages
   manuscript
