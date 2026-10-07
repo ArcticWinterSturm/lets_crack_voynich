@@ -3920,3 +3920,14 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - ruka 1: začátek poslední znak +2,9, stránka +1,1; koncovka stránka +3,1.
 - → předchozí slovo a stránka; znak řádku nic.
 - zasazená kontrola (ruce 2 a 3, začátek / koncovka, pravidlo v 10 / 25 / 50 % slov): první znak řádku +0,1 +2,2 +9,1 / 0,0 +4,2 +18,7; místo +0,5 +0,7 +5,6 / −0,1 +2,7 +13,2; poslední znak +0,2 +1,5 +4,8 / +0,3 +3,7 +16,0; stránka +0,3 +2,3 +8,3 / +0,5 +3,5 +18,8. Ruka 1, znak řádku: −0,4 +0,9 +5,3 / +0,4 +2,8 +16,1.
+
+### Desátá recenze a opravy (`docs/pozorovani/recenze_2026-10-07_b.md`; hlavní relace)
+
+- I57 doměřeno (`data/parts_given_states_run.txt`, nové sloupce): ruka jako stav, ruce 2 a 3, začátek +2,2 / +2,0 / +2,0 / +2,1 / +2,3. Části rozdané jen uvnitř stránky, začátek: poslední znak +5,3 / +5,4 / +10,6 / +13,7 / +7,6 (ruka 1 +1,8 / +1,6 / +4,1 / +4,2 / +2,4); první znak řádku −0,1 / −0,2 / +0,1 / −0,5 / +0,1 (ruka 1 +0,8 / +0,5 / +0,7 / +0,7 / +1,1). Koncovka, první znak řádku: 0,0 / +0,1 / −0,2 / −0,2 / +0,3 (ruka 1 +0,4 / −0,1 / −0,1 / −0,2 / −0,2).
+- opraveno: I55 ruka 1 (slabší, ne nic), I45 (odstup v rozmezí kola), I53 (slova na arch), I54 (dva jednotlivé běhy), I50 a I51 (síla), I47 počty (29 z 229; 167 z 1 192; 74 z 585), řádky stránky teorie.
+
+### Třetí lamač (`scripts/wheel_device_solver3.py`, `data/wheel_device_solver3_run.txt`, `docs/pozorovani/lamac_kola_3.md`; FAKTA I58; agent)
+
+- čtvrtina neznámá, správně (stránky) při 12 / 24 / 48 tisících: latina málo 0,5 (26,7) / 26,9 (100) / 64,8 (100); naplno 0,0 (51,1) / 1,1 (50,6) / 5,6 (25,4); italština málo 1,2 (26,7) / 3,9 (50,6) / 35,4 (100); naplno 0,0 (26,7) / 0,4 (25,8) / 80,1 (100).
+- rozptyl přes tři rozdělení řádků: 64,8 / 8,1 / 2,4; 80,1 / 83,6 / 53,1; 35,4 / 27,9 / 65,9; vážená míra na ladicím případu 44,0 / 23,3 / 27,3.
+- → zčásti a nespolehlivě; na rukopis nepuštěn.

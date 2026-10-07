@@ -16,7 +16,8 @@ Measure   Neighbouring words inside a line. Every word is its start (word_parts:
 Spread    The lines resampled RESAMPLES times; the middle 95 % of the odds ratio.
 Planted   The starts of every rest dealt anew among its words (no tie to the word before is left): all ratios
           must come out near 1. And the same with the rule put in: a start that would repeat the glyph before
-          it is dropped every second time; the four pairs must come out near one half and the others near 1.
+          it is dropped every second time; the four pairs must come out well under 1 and the others near 1 (the
+          number is an odds ratio: dropping every second start gives 0.26 to 0.8 here, not one half).
 Text      Six forms; hands 2 and 3 together, and hand 1. Free variants merged. Pairs with fewer than FLOOR
           words on either side of the ratio are not shown.
 

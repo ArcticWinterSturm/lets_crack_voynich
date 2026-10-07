@@ -1,224 +1,244 @@
-a part of the word guessed on lines not learned from: share right by the rest alone | by the rest and the state | the same with the parts dealt anew among the words with the same rest (mean of 5) | the difference, in points
+a part of the word guessed on lines not learned from: share right by the rest alone | by the rest and the state | the same with the parts dealt anew among the words with the same rest (mean of 5) | the difference, in points | the same with the parts dealt anew only inside the page | the difference
 
 ##### as written, hands 23, the start: 16000 words
-  last glyph before          by the rest 63.6% | with the state 69.4% | dealt anew 62.2% |  +7.2
-  ending before              by the rest 63.6% | with the state 68.4% | dealt anew 61.3% |  +7.1
-  start before               by the rest 63.6% | with the state 63.3% | dealt anew 62.3% |  +1.1
-  place in the line          by the rest 63.6% | with the state 62.9% | dealt anew 62.6% |  +0.3
-  first glyph of the line    by the rest 63.6% | with the state 62.1% | dealt anew 61.5% |  +0.6
-  side                       by the rest 63.6% | with the state 63.1% | dealt anew 62.9% |  +0.2
-  page                       by the rest 63.6% | with the state 63.7% | dealt anew 60.3% |  +3.5
-  sheet                      by the rest 63.6% | with the state 64.4% | dealt anew 61.2% |  +3.2
-  quire                      by the rest 63.6% | with the state 65.6% | dealt anew 62.3% |  +3.3
+  last glyph before          by the rest 63.6% | with the state 69.4% | dealt anew 62.2% |  +7.2 | inside the page 64.1% |  +5.3
+  ending before              by the rest 63.6% | with the state 68.4% | dealt anew 61.3% |  +7.1 | inside the page 63.0% |  +5.4
+  start before               by the rest 63.6% | with the state 63.3% | dealt anew 62.3% |  +1.1 | inside the page 62.5% |  +0.8
+  place in the line          by the rest 63.6% | with the state 62.9% | dealt anew 62.6% |  +0.3 | inside the page 62.6% |  +0.3
+  first glyph of the line    by the rest 63.6% | with the state 62.1% | dealt anew 61.5% |  +0.6 | inside the page 62.2% |  -0.1
+  side                       by the rest 63.6% | with the state 63.1% | dealt anew 62.9% |  +0.2 | inside the page 63.1% |  +0.0
+  page                       by the rest 63.6% | with the state 63.7% | dealt anew 60.3% |  +3.5 | inside the page 63.5% |  +0.3
+  sheet                      by the rest 63.6% | with the state 64.4% | dealt anew 61.2% |  +3.2 | inside the page 64.6% |  -0.2
+  quire                      by the rest 63.6% | with the state 65.6% | dealt anew 62.3% |  +3.3 | inside the page 65.2% |  +0.4
+  hand                       by the rest 63.6% | with the state 65.1% | dealt anew 62.9% |  +2.2 | inside the page 64.8% |  +0.3
 
 ##### as written, hands 23, the ending: 14877 words
-  last glyph before          by the rest 35.8% | with the state 33.9% | dealt anew 34.2% |  -0.3
-  ending before              by the rest 35.8% | with the state 33.3% | dealt anew 32.9% |  +0.4
-  start before               by the rest 35.8% | with the state 34.7% | dealt anew 34.3% |  +0.4
-  place in the line          by the rest 35.8% | with the state 35.1% | dealt anew 35.0% |  +0.1
-  first glyph of the line    by the rest 35.8% | with the state 33.5% | dealt anew 33.3% |  +0.2
-  side                       by the rest 35.8% | with the state 35.5% | dealt anew 35.1% |  +0.4
-  page                       by the rest 35.8% | with the state 33.9% | dealt anew 30.0% |  +3.9
-  sheet                      by the rest 35.8% | with the state 34.0% | dealt anew 32.3% |  +1.7
-  quire                      by the rest 35.8% | with the state 35.2% | dealt anew 34.0% |  +1.2
+  last glyph before          by the rest 35.8% | with the state 33.9% | dealt anew 34.2% |  -0.3 | inside the page 34.4% |  -0.5
+  ending before              by the rest 35.8% | with the state 33.3% | dealt anew 32.9% |  +0.4 | inside the page 33.0% |  +0.3
+  start before               by the rest 35.8% | with the state 34.7% | dealt anew 34.3% |  +0.4 | inside the page 34.5% |  +0.2
+  place in the line          by the rest 35.8% | with the state 35.1% | dealt anew 35.0% |  +0.1 | inside the page 34.8% |  +0.3
+  first glyph of the line    by the rest 35.8% | with the state 33.5% | dealt anew 33.3% |  +0.2 | inside the page 33.5% |  +0.0
+  side                       by the rest 35.8% | with the state 35.5% | dealt anew 35.1% |  +0.4 | inside the page 35.4% |  +0.1
+  page                       by the rest 35.8% | with the state 33.9% | dealt anew 30.0% |  +3.9 | inside the page 33.8% |  +0.1
+  sheet                      by the rest 35.8% | with the state 34.0% | dealt anew 32.3% |  +1.7 | inside the page 34.5% |  -0.5
+  quire                      by the rest 35.8% | with the state 35.2% | dealt anew 34.0% |  +1.2 | inside the page 35.6% |  -0.3
+  hand                       by the rest 35.8% | with the state 35.1% | dealt anew 35.1% |  -0.1 | inside the page 35.4% |  -0.3
 
 ##### as written, hands 1, the start: 7396 words
-  last glyph before          by the rest 68.0% | with the state 69.2% | dealt anew 66.3% |  +2.9
-  ending before              by the rest 68.0% | with the state 67.4% | dealt anew 65.7% |  +1.7
-  start before               by the rest 68.0% | with the state 66.4% | dealt anew 66.7% |  -0.3
-  place in the line          by the rest 68.0% | with the state 67.0% | dealt anew 66.9% |  +0.0
-  first glyph of the line    by the rest 68.0% | with the state 66.9% | dealt anew 66.1% |  +0.8
-  side                       by the rest 68.0% | with the state 67.1% | dealt anew 67.5% |  -0.4
-  page                       by the rest 68.0% | with the state 66.3% | dealt anew 65.3% |  +1.1
-  sheet                      by the rest 68.0% | with the state 66.2% | dealt anew 65.1% |  +1.1
-  quire                      by the rest 68.0% | with the state 66.0% | dealt anew 66.0% |  -0.0
+  last glyph before          by the rest 68.0% | with the state 69.2% | dealt anew 66.3% |  +2.9 | inside the page 67.5% |  +1.8
+  ending before              by the rest 68.0% | with the state 67.4% | dealt anew 65.7% |  +1.7 | inside the page 66.7% |  +0.7
+  start before               by the rest 68.0% | with the state 66.4% | dealt anew 66.7% |  -0.3 | inside the page 66.6% |  -0.2
+  place in the line          by the rest 68.0% | with the state 67.0% | dealt anew 66.9% |  +0.0 | inside the page 66.9% |  +0.0
+  first glyph of the line    by the rest 68.0% | with the state 66.9% | dealt anew 66.1% |  +0.8 | inside the page 66.1% |  +0.8
+  side                       by the rest 68.0% | with the state 67.1% | dealt anew 67.5% |  -0.4 | inside the page 67.1% |  -0.1
+  page                       by the rest 68.0% | with the state 66.3% | dealt anew 65.3% |  +1.1 | inside the page 66.4% |  -0.1
+  sheet                      by the rest 68.0% | with the state 66.2% | dealt anew 65.1% |  +1.1 | inside the page 66.0% |  +0.2
+  quire                      by the rest 68.0% | with the state 66.0% | dealt anew 66.0% |  -0.0 | inside the page 66.2% |  -0.2
+  hand                       by the rest 68.0% | with the state 68.0% | dealt anew 68.2% |  -0.1 | inside the page 68.1% |  -0.1
 
 ##### as written, hands 1, the ending: 7136 words
-  last glyph before          by the rest 41.0% | with the state 38.9% | dealt anew 38.5% |  +0.4
-  ending before              by the rest 41.0% | with the state 37.7% | dealt anew 37.8% |  -0.1
-  start before               by the rest 41.0% | with the state 38.7% | dealt anew 38.9% |  -0.2
-  place in the line          by the rest 41.0% | with the state 39.4% | dealt anew 39.0% |  +0.4
-  first glyph of the line    by the rest 41.0% | with the state 39.0% | dealt anew 38.1% |  +0.9
-  side                       by the rest 41.0% | with the state 39.7% | dealt anew 39.8% |  -0.2
-  page                       by the rest 41.0% | with the state 37.9% | dealt anew 34.8% |  +3.1
-  sheet                      by the rest 41.0% | with the state 38.2% | dealt anew 36.3% |  +1.9
-  quire                      by the rest 41.0% | with the state 39.5% | dealt anew 38.0% |  +1.6
+  last glyph before          by the rest 41.0% | with the state 38.9% | dealt anew 38.5% |  +0.4 | inside the page 38.1% |  +0.8
+  ending before              by the rest 41.0% | with the state 37.7% | dealt anew 37.8% |  -0.1 | inside the page 37.4% |  +0.3
+  start before               by the rest 41.0% | with the state 38.7% | dealt anew 38.9% |  -0.2 | inside the page 38.7% |  -0.0
+  place in the line          by the rest 41.0% | with the state 39.4% | dealt anew 39.0% |  +0.4 | inside the page 39.3% |  +0.1
+  first glyph of the line    by the rest 41.0% | with the state 39.0% | dealt anew 38.1% |  +0.9 | inside the page 38.5% |  +0.4
+  side                       by the rest 41.0% | with the state 39.7% | dealt anew 39.8% |  -0.2 | inside the page 39.5% |  +0.2
+  page                       by the rest 41.0% | with the state 37.9% | dealt anew 34.8% |  +3.1 | inside the page 37.9% |  +0.0
+  sheet                      by the rest 41.0% | with the state 38.2% | dealt anew 36.3% |  +1.9 | inside the page 38.5% |  -0.3
+  quire                      by the rest 41.0% | with the state 39.5% | dealt anew 38.0% |  +1.6 | inside the page 39.3% |  +0.3
+  hand                       by the rest 41.0% | with the state 41.0% | dealt anew 40.6% |  +0.4 | inside the page 40.5% |  +0.4
 
 ##### cleaned, hands 23, the start: 15847 words
-  last glyph before          by the rest 63.5% | with the state 69.5% | dealt anew 62.2% |  +7.3
-  ending before              by the rest 63.5% | with the state 68.4% | dealt anew 61.2% |  +7.2
-  start before               by the rest 63.5% | with the state 63.5% | dealt anew 62.1% |  +1.4
-  place in the line          by the rest 63.5% | with the state 62.8% | dealt anew 62.6% |  +0.2
-  first glyph of the line    by the rest 63.5% | with the state 62.0% | dealt anew 61.7% |  +0.3
-  side                       by the rest 63.5% | with the state 63.1% | dealt anew 62.8% |  +0.3
-  page                       by the rest 63.5% | with the state 63.6% | dealt anew 59.9% |  +3.7
-  sheet                      by the rest 63.5% | with the state 64.4% | dealt anew 61.2% |  +3.2
-  quire                      by the rest 63.5% | with the state 65.5% | dealt anew 62.4% |  +3.1
+  last glyph before          by the rest 63.5% | with the state 69.5% | dealt anew 62.2% |  +7.3 | inside the page 64.1% |  +5.4
+  ending before              by the rest 63.5% | with the state 68.4% | dealt anew 61.2% |  +7.2 | inside the page 62.8% |  +5.6
+  start before               by the rest 63.5% | with the state 63.5% | dealt anew 62.1% |  +1.4 | inside the page 62.6% |  +0.9
+  place in the line          by the rest 63.5% | with the state 62.8% | dealt anew 62.6% |  +0.2 | inside the page 62.6% |  +0.2
+  first glyph of the line    by the rest 63.5% | with the state 62.0% | dealt anew 61.7% |  +0.3 | inside the page 62.2% |  -0.2
+  side                       by the rest 63.5% | with the state 63.1% | dealt anew 62.8% |  +0.3 | inside the page 63.0% |  +0.1
+  page                       by the rest 63.5% | with the state 63.6% | dealt anew 59.9% |  +3.7 | inside the page 63.5% |  +0.1
+  sheet                      by the rest 63.5% | with the state 64.4% | dealt anew 61.2% |  +3.2 | inside the page 64.3% |  +0.1
+  quire                      by the rest 63.5% | with the state 65.5% | dealt anew 62.4% |  +3.1 | inside the page 65.2% |  +0.3
+  hand                       by the rest 63.5% | with the state 65.0% | dealt anew 63.0% |  +2.0 | inside the page 64.9% |  +0.1
 
 ##### cleaned, hands 23, the ending: 14724 words
-  last glyph before          by the rest 35.9% | with the state 33.9% | dealt anew 34.5% |  -0.6
-  ending before              by the rest 35.9% | with the state 33.4% | dealt anew 32.7% |  +0.6
-  start before               by the rest 35.9% | with the state 34.8% | dealt anew 34.4% |  +0.4
-  place in the line          by the rest 35.9% | with the state 35.0% | dealt anew 34.6% |  +0.4
-  first glyph of the line    by the rest 35.9% | with the state 33.6% | dealt anew 33.4% |  +0.2
-  side                       by the rest 35.9% | with the state 35.6% | dealt anew 35.2% |  +0.5
-  page                       by the rest 35.9% | with the state 34.0% | dealt anew 30.0% |  +4.0
-  sheet                      by the rest 35.9% | with the state 34.1% | dealt anew 32.5% |  +1.6
-  quire                      by the rest 35.9% | with the state 35.3% | dealt anew 34.3% |  +1.0
+  last glyph before          by the rest 35.9% | with the state 33.9% | dealt anew 34.5% |  -0.6 | inside the page 34.5% |  -0.6
+  ending before              by the rest 35.9% | with the state 33.4% | dealt anew 32.7% |  +0.6 | inside the page 33.1% |  +0.3
+  start before               by the rest 35.9% | with the state 34.8% | dealt anew 34.4% |  +0.4 | inside the page 34.5% |  +0.3
+  place in the line          by the rest 35.9% | with the state 35.0% | dealt anew 34.6% |  +0.4 | inside the page 34.8% |  +0.2
+  first glyph of the line    by the rest 35.9% | with the state 33.6% | dealt anew 33.4% |  +0.2 | inside the page 33.5% |  +0.1
+  side                       by the rest 35.9% | with the state 35.6% | dealt anew 35.2% |  +0.5 | inside the page 35.5% |  +0.1
+  page                       by the rest 35.9% | with the state 34.0% | dealt anew 30.0% |  +4.0 | inside the page 34.1% |  -0.1
+  sheet                      by the rest 35.9% | with the state 34.1% | dealt anew 32.5% |  +1.6 | inside the page 34.9% |  -0.8
+  quire                      by the rest 35.9% | with the state 35.3% | dealt anew 34.3% |  +1.0 | inside the page 35.5% |  -0.2
+  hand                       by the rest 35.9% | with the state 35.2% | dealt anew 35.3% |  -0.1 | inside the page 35.3% |  -0.1
 
 ##### cleaned, hands 1, the start: 7213 words
-  last glyph before          by the rest 68.1% | with the state 68.8% | dealt anew 66.7% |  +2.1
-  ending before              by the rest 68.1% | with the state 67.4% | dealt anew 66.1% |  +1.3
-  start before               by the rest 68.1% | with the state 66.9% | dealt anew 66.8% |  +0.1
-  place in the line          by the rest 68.1% | with the state 67.3% | dealt anew 66.8% |  +0.4
-  first glyph of the line    by the rest 68.1% | with the state 66.5% | dealt anew 66.6% |  -0.1
-  side                       by the rest 68.1% | with the state 66.8% | dealt anew 67.4% |  -0.6
-  page                       by the rest 68.1% | with the state 66.6% | dealt anew 65.3% |  +1.3
-  sheet                      by the rest 68.1% | with the state 66.1% | dealt anew 65.6% |  +0.6
-  quire                      by the rest 68.1% | with the state 66.0% | dealt anew 66.1% |  -0.1
+  last glyph before          by the rest 68.1% | with the state 68.8% | dealt anew 66.7% |  +2.1 | inside the page 67.2% |  +1.6
+  ending before              by the rest 68.1% | with the state 67.4% | dealt anew 66.1% |  +1.3 | inside the page 66.4% |  +0.9
+  start before               by the rest 68.1% | with the state 66.9% | dealt anew 66.8% |  +0.1 | inside the page 66.9% |  -0.0
+  place in the line          by the rest 68.1% | with the state 67.3% | dealt anew 66.8% |  +0.4 | inside the page 67.1% |  +0.1
+  first glyph of the line    by the rest 68.1% | with the state 66.5% | dealt anew 66.6% |  -0.1 | inside the page 66.1% |  +0.5
+  side                       by the rest 68.1% | with the state 66.8% | dealt anew 67.4% |  -0.6 | inside the page 67.1% |  -0.3
+  page                       by the rest 68.1% | with the state 66.6% | dealt anew 65.3% |  +1.3 | inside the page 66.5% |  +0.1
+  sheet                      by the rest 68.1% | with the state 66.1% | dealt anew 65.6% |  +0.6 | inside the page 66.0% |  +0.2
+  quire                      by the rest 68.1% | with the state 66.0% | dealt anew 66.1% |  -0.1 | inside the page 66.2% |  -0.2
+  hand                       by the rest 68.1% | with the state 68.1% | dealt anew 68.1% |  +0.0 | inside the page 68.3% |  -0.2
 
 ##### cleaned, hands 1, the ending: 6953 words
-  last glyph before          by the rest 41.4% | with the state 39.1% | dealt anew 38.8% |  +0.4
-  ending before              by the rest 41.4% | with the state 38.4% | dealt anew 37.9% |  +0.5
-  start before               by the rest 41.4% | with the state 38.3% | dealt anew 39.2% |  -0.9
-  place in the line          by the rest 41.4% | with the state 39.6% | dealt anew 39.3% |  +0.3
-  first glyph of the line    by the rest 41.4% | with the state 38.9% | dealt anew 38.3% |  +0.6
-  side                       by the rest 41.4% | with the state 40.2% | dealt anew 40.0% |  +0.2
-  page                       by the rest 41.4% | with the state 38.3% | dealt anew 35.1% |  +3.3
-  sheet                      by the rest 41.4% | with the state 38.7% | dealt anew 36.8% |  +1.9
-  quire                      by the rest 41.4% | with the state 40.0% | dealt anew 38.0% |  +2.0
+  last glyph before          by the rest 41.4% | with the state 39.1% | dealt anew 38.8% |  +0.4 | inside the page 38.5% |  +0.6
+  ending before              by the rest 41.4% | with the state 38.4% | dealt anew 37.9% |  +0.5 | inside the page 38.3% |  +0.1
+  start before               by the rest 41.4% | with the state 38.3% | dealt anew 39.2% |  -0.9 | inside the page 38.8% |  -0.5
+  place in the line          by the rest 41.4% | with the state 39.6% | dealt anew 39.3% |  +0.3 | inside the page 39.6% |  -0.0
+  first glyph of the line    by the rest 41.4% | with the state 38.9% | dealt anew 38.3% |  +0.6 | inside the page 38.9% |  -0.1
+  side                       by the rest 41.4% | with the state 40.2% | dealt anew 40.0% |  +0.2 | inside the page 40.1% |  +0.0
+  page                       by the rest 41.4% | with the state 38.3% | dealt anew 35.1% |  +3.3 | inside the page 38.2% |  +0.1
+  sheet                      by the rest 41.4% | with the state 38.7% | dealt anew 36.8% |  +1.9 | inside the page 38.7% |  +0.0
+  quire                      by the rest 41.4% | with the state 40.0% | dealt anew 38.0% |  +2.0 | inside the page 39.7% |  +0.3
+  hand                       by the rest 41.4% | with the state 41.4% | dealt anew 40.9% |  +0.5 | inside the page 41.0% |  +0.4
 
 ##### cut carefully, hands 23, the start: 19368 words
-  last glyph before          by the rest 63.7% | with the state 74.4% | dealt anew 62.9% | +11.5
-  ending before              by the rest 63.7% | with the state 72.9% | dealt anew 61.9% | +10.9
-  start before               by the rest 63.7% | with the state 63.8% | dealt anew 63.1% |  +0.8
-  place in the line          by the rest 63.7% | with the state 63.6% | dealt anew 62.9% |  +0.7
-  first glyph of the line    by the rest 63.7% | with the state 62.0% | dealt anew 62.1% |  -0.1
-  side                       by the rest 63.7% | with the state 63.6% | dealt anew 63.4% |  +0.2
-  page                       by the rest 63.7% | with the state 64.7% | dealt anew 60.6% |  +4.1
-  sheet                      by the rest 63.7% | with the state 65.3% | dealt anew 61.6% |  +3.8
-  quire                      by the rest 63.7% | with the state 65.5% | dealt anew 62.5% |  +2.9
+  last glyph before          by the rest 63.7% | with the state 74.4% | dealt anew 62.9% | +11.5 | inside the page 63.8% | +10.6
+  ending before              by the rest 63.7% | with the state 72.9% | dealt anew 61.9% | +10.9 | inside the page 63.2% |  +9.7
+  start before               by the rest 63.7% | with the state 63.8% | dealt anew 63.1% |  +0.8 | inside the page 63.2% |  +0.6
+  place in the line          by the rest 63.7% | with the state 63.6% | dealt anew 62.9% |  +0.7 | inside the page 63.2% |  +0.4
+  first glyph of the line    by the rest 63.7% | with the state 62.0% | dealt anew 62.1% |  -0.1 | inside the page 61.9% |  +0.1
+  side                       by the rest 63.7% | with the state 63.6% | dealt anew 63.4% |  +0.2 | inside the page 63.5% |  +0.1
+  page                       by the rest 63.7% | with the state 64.7% | dealt anew 60.6% |  +4.1 | inside the page 64.8% |  -0.1
+  sheet                      by the rest 63.7% | with the state 65.3% | dealt anew 61.6% |  +3.8 | inside the page 65.6% |  -0.2
+  quire                      by the rest 63.7% | with the state 65.5% | dealt anew 62.5% |  +2.9 | inside the page 65.4% |  +0.0
+  hand                       by the rest 63.7% | with the state 65.1% | dealt anew 63.1% |  +2.0 | inside the page 65.1% |  -0.1
 
 ##### cut carefully, hands 23, the ending: 16081 words
-  last glyph before          by the rest 41.7% | with the state 40.9% | dealt anew 40.3% |  +0.5
-  ending before              by the rest 41.7% | with the state 40.2% | dealt anew 39.3% |  +0.9
-  start before               by the rest 41.7% | with the state 40.7% | dealt anew 40.4% |  +0.3
-  place in the line          by the rest 41.7% | with the state 41.0% | dealt anew 40.7% |  +0.2
-  first glyph of the line    by the rest 41.7% | with the state 39.9% | dealt anew 40.0% |  -0.0
-  side                       by the rest 41.7% | with the state 41.3% | dealt anew 40.9% |  +0.4
-  page                       by the rest 41.7% | with the state 40.6% | dealt anew 36.6% |  +4.0
-  sheet                      by the rest 41.7% | with the state 41.3% | dealt anew 38.9% |  +2.4
-  quire                      by the rest 41.7% | with the state 41.8% | dealt anew 40.1% |  +1.6
+  last glyph before          by the rest 41.7% | with the state 40.9% | dealt anew 40.3% |  +0.5 | inside the page 40.5% |  +0.4
+  ending before              by the rest 41.7% | with the state 40.2% | dealt anew 39.3% |  +0.9 | inside the page 39.5% |  +0.7
+  start before               by the rest 41.7% | with the state 40.7% | dealt anew 40.4% |  +0.3 | inside the page 40.6% |  +0.1
+  place in the line          by the rest 41.7% | with the state 41.0% | dealt anew 40.7% |  +0.2 | inside the page 41.0% |  -0.0
+  first glyph of the line    by the rest 41.7% | with the state 39.9% | dealt anew 40.0% |  -0.0 | inside the page 40.1% |  -0.2
+  side                       by the rest 41.7% | with the state 41.3% | dealt anew 40.9% |  +0.4 | inside the page 41.3% |  +0.0
+  page                       by the rest 41.7% | with the state 40.6% | dealt anew 36.6% |  +4.0 | inside the page 40.5% |  +0.1
+  sheet                      by the rest 41.7% | with the state 41.3% | dealt anew 38.9% |  +2.4 | inside the page 41.2% |  +0.1
+  quire                      by the rest 41.7% | with the state 41.8% | dealt anew 40.1% |  +1.6 | inside the page 41.6% |  +0.2
+  hand                       by the rest 41.7% | with the state 41.3% | dealt anew 41.0% |  +0.3 | inside the page 41.4% |  -0.1
 
 ##### cut carefully, hands 1, the start: 8248 words
-  last glyph before          by the rest 69.5% | with the state 73.1% | dealt anew 67.3% |  +5.8
-  ending before              by the rest 69.5% | with the state 70.2% | dealt anew 66.9% |  +3.3
-  start before               by the rest 69.5% | with the state 68.5% | dealt anew 67.9% |  +0.6
-  place in the line          by the rest 69.5% | with the state 68.2% | dealt anew 68.2% |  -0.0
-  first glyph of the line    by the rest 69.5% | with the state 68.0% | dealt anew 67.2% |  +0.8
-  side                       by the rest 69.5% | with the state 68.5% | dealt anew 68.6% |  -0.2
-  page                       by the rest 69.5% | with the state 66.9% | dealt anew 65.2% |  +1.7
-  sheet                      by the rest 69.5% | with the state 67.1% | dealt anew 66.2% |  +1.0
-  quire                      by the rest 69.5% | with the state 67.1% | dealt anew 67.4% |  -0.3
+  last glyph before          by the rest 69.5% | with the state 73.1% | dealt anew 67.3% |  +5.8 | inside the page 69.0% |  +4.1
+  ending before              by the rest 69.5% | with the state 70.2% | dealt anew 66.9% |  +3.3 | inside the page 67.8% |  +2.4
+  start before               by the rest 69.5% | with the state 68.5% | dealt anew 67.9% |  +0.6 | inside the page 68.4% |  +0.1
+  place in the line          by the rest 69.5% | with the state 68.2% | dealt anew 68.2% |  -0.0 | inside the page 68.1% |  +0.1
+  first glyph of the line    by the rest 69.5% | with the state 68.0% | dealt anew 67.2% |  +0.8 | inside the page 67.4% |  +0.7
+  side                       by the rest 69.5% | with the state 68.5% | dealt anew 68.6% |  -0.2 | inside the page 68.4% |  +0.0
+  page                       by the rest 69.5% | with the state 66.9% | dealt anew 65.2% |  +1.7 | inside the page 66.8% |  +0.1
+  sheet                      by the rest 69.5% | with the state 67.1% | dealt anew 66.2% |  +1.0 | inside the page 67.0% |  +0.1
+  quire                      by the rest 69.5% | with the state 67.1% | dealt anew 67.4% |  -0.3 | inside the page 67.1% |  -0.0
+  hand                       by the rest 69.5% | with the state 69.5% | dealt anew 69.3% |  +0.2 | inside the page 69.0% |  +0.4
 
 ##### cut carefully, hands 1, the ending: 7675 words
-  last glyph before          by the rest 45.4% | with the state 44.1% | dealt anew 43.3% |  +0.8
-  ending before              by the rest 45.4% | with the state 43.6% | dealt anew 42.8% |  +0.8
-  start before               by the rest 45.4% | with the state 43.7% | dealt anew 43.8% |  -0.1
-  place in the line          by the rest 45.4% | with the state 44.5% | dealt anew 43.9% |  +0.6
-  first glyph of the line    by the rest 45.4% | with the state 43.4% | dealt anew 43.1% |  +0.3
-  side                       by the rest 45.4% | with the state 44.7% | dealt anew 44.8% |  -0.1
-  page                       by the rest 45.4% | with the state 41.7% | dealt anew 38.9% |  +2.8
-  sheet                      by the rest 45.4% | with the state 43.0% | dealt anew 41.0% |  +2.0
-  quire                      by the rest 45.4% | with the state 44.2% | dealt anew 42.6% |  +1.6
+  last glyph before          by the rest 45.4% | with the state 44.1% | dealt anew 43.3% |  +0.8 | inside the page 43.2% |  +0.9
+  ending before              by the rest 45.4% | with the state 43.6% | dealt anew 42.8% |  +0.8 | inside the page 42.7% |  +0.9
+  start before               by the rest 45.4% | with the state 43.7% | dealt anew 43.8% |  -0.1 | inside the page 43.6% |  +0.0
+  place in the line          by the rest 45.4% | with the state 44.5% | dealt anew 43.9% |  +0.6 | inside the page 44.3% |  +0.2
+  first glyph of the line    by the rest 45.4% | with the state 43.4% | dealt anew 43.1% |  +0.3 | inside the page 43.5% |  -0.1
+  side                       by the rest 45.4% | with the state 44.7% | dealt anew 44.8% |  -0.1 | inside the page 44.6% |  +0.1
+  page                       by the rest 45.4% | with the state 41.7% | dealt anew 38.9% |  +2.8 | inside the page 41.7% |  +0.0
+  sheet                      by the rest 45.4% | with the state 43.0% | dealt anew 41.0% |  +2.0 | inside the page 43.1% |  -0.0
+  quire                      by the rest 45.4% | with the state 44.2% | dealt anew 42.6% |  +1.6 | inside the page 44.2% |  +0.1
+  hand                       by the rest 45.4% | with the state 45.4% | dealt anew 45.4% |  +0.1 | inside the page 45.3% |  +0.2
 
 ##### cut loosely, hands 23, the start: 20068 words
-  last glyph before          by the rest 60.8% | with the state 74.5% | dealt anew 59.6% | +14.9
-  ending before              by the rest 60.8% | with the state 71.1% | dealt anew 58.8% | +12.3
-  start before               by the rest 60.8% | with the state 62.0% | dealt anew 59.8% |  +2.1
-  place in the line          by the rest 60.8% | with the state 60.8% | dealt anew 60.0% |  +0.8
-  first glyph of the line    by the rest 60.8% | with the state 58.9% | dealt anew 58.9% |  +0.0
-  side                       by the rest 60.8% | with the state 60.6% | dealt anew 60.3% |  +0.3
-  page                       by the rest 60.8% | with the state 62.0% | dealt anew 57.2% |  +4.9
-  sheet                      by the rest 60.8% | with the state 62.7% | dealt anew 58.3% |  +4.4
-  quire                      by the rest 60.8% | with the state 63.0% | dealt anew 59.5% |  +3.4
+  last glyph before          by the rest 60.8% | with the state 74.5% | dealt anew 59.6% | +14.9 | inside the page 60.8% | +13.7
+  ending before              by the rest 60.8% | with the state 71.1% | dealt anew 58.8% | +12.3 | inside the page 60.2% | +10.9
+  start before               by the rest 60.8% | with the state 62.0% | dealt anew 59.8% |  +2.1 | inside the page 60.3% |  +1.7
+  place in the line          by the rest 60.8% | with the state 60.8% | dealt anew 60.0% |  +0.8 | inside the page 60.3% |  +0.4
+  first glyph of the line    by the rest 60.8% | with the state 58.9% | dealt anew 58.9% |  +0.0 | inside the page 59.4% |  -0.5
+  side                       by the rest 60.8% | with the state 60.6% | dealt anew 60.3% |  +0.3 | inside the page 60.6% |  +0.0
+  page                       by the rest 60.8% | with the state 62.0% | dealt anew 57.2% |  +4.9 | inside the page 62.0% |  +0.1
+  sheet                      by the rest 60.8% | with the state 62.7% | dealt anew 58.3% |  +4.4 | inside the page 62.4% |  +0.2
+  quire                      by the rest 60.8% | with the state 63.0% | dealt anew 59.5% |  +3.4 | inside the page 62.6% |  +0.3
+  hand                       by the rest 60.8% | with the state 62.5% | dealt anew 60.4% |  +2.1 | inside the page 62.4% |  +0.1
 
 ##### cut loosely, hands 23, the ending: 17221 words
-  last glyph before          by the rest 41.6% | with the state 42.0% | dealt anew 40.6% |  +1.4
-  ending before              by the rest 41.6% | with the state 41.4% | dealt anew 40.1% |  +1.3
-  start before               by the rest 41.6% | with the state 40.7% | dealt anew 41.0% |  -0.3
-  place in the line          by the rest 41.6% | with the state 41.2% | dealt anew 41.2% |  +0.1
-  first glyph of the line    by the rest 41.6% | with the state 40.3% | dealt anew 40.6% |  -0.3
-  side                       by the rest 41.6% | with the state 41.5% | dealt anew 41.4% |  +0.1
-  page                       by the rest 41.6% | with the state 41.1% | dealt anew 36.7% |  +4.4
-  sheet                      by the rest 41.6% | with the state 42.0% | dealt anew 39.5% |  +2.5
-  quire                      by the rest 41.6% | with the state 42.0% | dealt anew 40.7% |  +1.4
+  last glyph before          by the rest 41.6% | with the state 42.0% | dealt anew 40.6% |  +1.4 | inside the page 41.0% |  +1.0
+  ending before              by the rest 41.6% | with the state 41.4% | dealt anew 40.1% |  +1.3 | inside the page 40.3% |  +1.1
+  start before               by the rest 41.6% | with the state 40.7% | dealt anew 41.0% |  -0.3 | inside the page 41.0% |  -0.3
+  place in the line          by the rest 41.6% | with the state 41.2% | dealt anew 41.2% |  +0.1 | inside the page 41.2% |  +0.0
+  first glyph of the line    by the rest 41.6% | with the state 40.3% | dealt anew 40.6% |  -0.3 | inside the page 40.5% |  -0.2
+  side                       by the rest 41.6% | with the state 41.5% | dealt anew 41.4% |  +0.1 | inside the page 41.5% |  -0.1
+  page                       by the rest 41.6% | with the state 41.1% | dealt anew 36.7% |  +4.4 | inside the page 41.0% |  +0.1
+  sheet                      by the rest 41.6% | with the state 42.0% | dealt anew 39.5% |  +2.5 | inside the page 41.8% |  +0.2
+  quire                      by the rest 41.6% | with the state 42.0% | dealt anew 40.7% |  +1.4 | inside the page 41.9% |  +0.1
+  hand                       by the rest 41.6% | with the state 41.8% | dealt anew 41.4% |  +0.4 | inside the page 41.7% |  +0.1
 
 ##### cut loosely, hands 1, the start: 8647 words
-  last glyph before          by the rest 68.1% | with the state 71.4% | dealt anew 65.5% |  +5.9
-  ending before              by the rest 68.1% | with the state 68.8% | dealt anew 65.4% |  +3.4
-  start before               by the rest 68.1% | with the state 66.8% | dealt anew 66.6% |  +0.3
-  place in the line          by the rest 68.1% | with the state 66.6% | dealt anew 66.6% |  -0.0
-  first glyph of the line    by the rest 68.1% | with the state 66.4% | dealt anew 65.5% |  +0.9
-  side                       by the rest 68.1% | with the state 67.3% | dealt anew 67.2% |  +0.1
-  page                       by the rest 68.1% | with the state 64.5% | dealt anew 63.6% |  +0.8
-  sheet                      by the rest 68.1% | with the state 64.6% | dealt anew 64.0% |  +0.6
-  quire                      by the rest 68.1% | with the state 65.0% | dealt anew 65.3% |  -0.3
+  last glyph before          by the rest 68.1% | with the state 71.4% | dealt anew 65.5% |  +5.9 | inside the page 67.3% |  +4.2
+  ending before              by the rest 68.1% | with the state 68.8% | dealt anew 65.4% |  +3.4 | inside the page 66.2% |  +2.6
+  start before               by the rest 68.1% | with the state 66.8% | dealt anew 66.6% |  +0.3 | inside the page 66.9% |  -0.0
+  place in the line          by the rest 68.1% | with the state 66.6% | dealt anew 66.6% |  -0.0 | inside the page 66.3% |  +0.3
+  first glyph of the line    by the rest 68.1% | with the state 66.4% | dealt anew 65.5% |  +0.9 | inside the page 65.7% |  +0.7
+  side                       by the rest 68.1% | with the state 67.3% | dealt anew 67.2% |  +0.1 | inside the page 67.2% |  +0.1
+  page                       by the rest 68.1% | with the state 64.5% | dealt anew 63.6% |  +0.8 | inside the page 64.9% |  -0.5
+  sheet                      by the rest 68.1% | with the state 64.6% | dealt anew 64.0% |  +0.6 | inside the page 64.4% |  +0.2
+  quire                      by the rest 68.1% | with the state 65.0% | dealt anew 65.3% |  -0.3 | inside the page 65.2% |  -0.2
+  hand                       by the rest 68.1% | with the state 68.1% | dealt anew 68.0% |  +0.0 | inside the page 67.9% |  +0.2
 
 ##### cut loosely, hands 1, the ending: 8192 words
-  last glyph before          by the rest 44.1% | with the state 42.9% | dealt anew 41.9% |  +1.0
-  ending before              by the rest 44.1% | with the state 42.5% | dealt anew 41.0% |  +1.4
-  start before               by the rest 44.1% | with the state 42.4% | dealt anew 42.4% |  -0.0
-  place in the line          by the rest 44.1% | with the state 42.7% | dealt anew 42.3% |  +0.4
-  first glyph of the line    by the rest 44.1% | with the state 41.5% | dealt anew 41.2% |  +0.3
-  side                       by the rest 44.1% | with the state 42.9% | dealt anew 43.3% |  -0.4
-  page                       by the rest 44.1% | with the state 40.7% | dealt anew 36.9% |  +3.8
-  sheet                      by the rest 44.1% | with the state 41.6% | dealt anew 39.2% |  +2.4
-  quire                      by the rest 44.1% | with the state 42.7% | dealt anew 40.8% |  +1.9
+  last glyph before          by the rest 44.1% | with the state 42.9% | dealt anew 41.9% |  +1.0 | inside the page 42.0% |  +0.9
+  ending before              by the rest 44.1% | with the state 42.5% | dealt anew 41.0% |  +1.4 | inside the page 41.5% |  +0.9
+  start before               by the rest 44.1% | with the state 42.4% | dealt anew 42.4% |  -0.0 | inside the page 42.1% |  +0.3
+  place in the line          by the rest 44.1% | with the state 42.7% | dealt anew 42.3% |  +0.4 | inside the page 42.7% |  -0.1
+  first glyph of the line    by the rest 44.1% | with the state 41.5% | dealt anew 41.2% |  +0.3 | inside the page 41.7% |  -0.2
+  side                       by the rest 44.1% | with the state 42.9% | dealt anew 43.3% |  -0.4 | inside the page 43.1% |  -0.2
+  page                       by the rest 44.1% | with the state 40.7% | dealt anew 36.9% |  +3.8 | inside the page 41.1% |  -0.4
+  sheet                      by the rest 44.1% | with the state 41.6% | dealt anew 39.2% |  +2.4 | inside the page 41.3% |  +0.3
+  quire                      by the rest 44.1% | with the state 42.7% | dealt anew 40.8% |  +1.9 | inside the page 42.9% |  -0.2
+  hand                       by the rest 44.1% | with the state 44.1% | dealt anew 43.7% |  +0.4 | inside the page 43.9% |  +0.2
 
 ##### standing words, hands 23, the start: 17925 words
-  last glyph before          by the rest 64.2% | with the state 72.0% | dealt anew 63.0% |  +9.0
-  ending before              by the rest 64.2% | with the state 70.3% | dealt anew 62.0% |  +8.3
-  start before               by the rest 64.2% | with the state 64.2% | dealt anew 63.2% |  +1.1
-  place in the line          by the rest 64.2% | with the state 63.6% | dealt anew 63.3% |  +0.3
-  first glyph of the line    by the rest 64.2% | with the state 62.6% | dealt anew 62.3% |  +0.3
-  side                       by the rest 64.2% | with the state 63.9% | dealt anew 63.7% |  +0.3
-  page                       by the rest 64.2% | with the state 64.5% | dealt anew 60.4% |  +4.1
-  sheet                      by the rest 64.2% | with the state 65.6% | dealt anew 61.4% |  +4.2
-  quire                      by the rest 64.2% | with the state 66.1% | dealt anew 62.8% |  +3.3
+  last glyph before          by the rest 64.2% | with the state 72.0% | dealt anew 63.0% |  +9.0 | inside the page 64.4% |  +7.6
+  ending before              by the rest 64.2% | with the state 70.3% | dealt anew 62.0% |  +8.3 | inside the page 63.2% |  +7.0
+  start before               by the rest 64.2% | with the state 64.2% | dealt anew 63.2% |  +1.1 | inside the page 63.3% |  +0.9
+  place in the line          by the rest 64.2% | with the state 63.6% | dealt anew 63.3% |  +0.3 | inside the page 63.4% |  +0.1
+  first glyph of the line    by the rest 64.2% | with the state 62.6% | dealt anew 62.3% |  +0.3 | inside the page 62.5% |  +0.1
+  side                       by the rest 64.2% | with the state 63.9% | dealt anew 63.7% |  +0.3 | inside the page 63.8% |  +0.1
+  page                       by the rest 64.2% | with the state 64.5% | dealt anew 60.4% |  +4.1 | inside the page 64.3% |  +0.2
+  sheet                      by the rest 64.2% | with the state 65.6% | dealt anew 61.4% |  +4.2 | inside the page 65.3% |  +0.3
+  quire                      by the rest 64.2% | with the state 66.1% | dealt anew 62.8% |  +3.3 | inside the page 66.1% |  +0.0
+  hand                       by the rest 64.2% | with the state 65.8% | dealt anew 63.5% |  +2.3 | inside the page 65.5% |  +0.2
 
 ##### standing words, hands 23, the ending: 16005 words
-  last glyph before          by the rest 37.8% | with the state 36.8% | dealt anew 36.3% |  +0.5
-  ending before              by the rest 37.8% | with the state 35.6% | dealt anew 35.0% |  +0.6
-  start before               by the rest 37.8% | with the state 36.6% | dealt anew 36.6% |  +0.0
-  place in the line          by the rest 37.8% | with the state 37.1% | dealt anew 36.8% |  +0.2
-  first glyph of the line    by the rest 37.8% | with the state 35.6% | dealt anew 35.4% |  +0.2
-  side                       by the rest 37.8% | with the state 37.7% | dealt anew 37.2% |  +0.5
-  page                       by the rest 37.8% | with the state 36.6% | dealt anew 32.0% |  +4.5
-  sheet                      by the rest 37.8% | with the state 37.2% | dealt anew 34.6% |  +2.6
-  quire                      by the rest 37.8% | with the state 37.6% | dealt anew 36.2% |  +1.4
+  last glyph before          by the rest 37.8% | with the state 36.8% | dealt anew 36.3% |  +0.5 | inside the page 36.5% |  +0.3
+  ending before              by the rest 37.8% | with the state 35.6% | dealt anew 35.0% |  +0.6 | inside the page 35.3% |  +0.3
+  start before               by the rest 37.8% | with the state 36.6% | dealt anew 36.6% |  +0.0 | inside the page 36.7% |  -0.0
+  place in the line          by the rest 37.8% | with the state 37.1% | dealt anew 36.8% |  +0.2 | inside the page 36.8% |  +0.3
+  first glyph of the line    by the rest 37.8% | with the state 35.6% | dealt anew 35.4% |  +0.2 | inside the page 35.3% |  +0.3
+  side                       by the rest 37.8% | with the state 37.7% | dealt anew 37.2% |  +0.5 | inside the page 37.4% |  +0.3
+  page                       by the rest 37.8% | with the state 36.6% | dealt anew 32.0% |  +4.5 | inside the page 36.2% |  +0.4
+  sheet                      by the rest 37.8% | with the state 37.2% | dealt anew 34.6% |  +2.6 | inside the page 36.8% |  +0.4
+  quire                      by the rest 37.8% | with the state 37.6% | dealt anew 36.2% |  +1.4 | inside the page 37.8% |  -0.2
+  hand                       by the rest 37.8% | with the state 37.5% | dealt anew 37.3% |  +0.3 | inside the page 37.6% |  -0.0
 
 ##### standing words, hands 1, the start: 8179 words
-  last glyph before          by the rest 70.6% | with the state 72.1% | dealt anew 69.0% |  +3.2
-  ending before              by the rest 70.6% | with the state 70.4% | dealt anew 68.5% |  +1.9
-  start before               by the rest 70.6% | with the state 69.8% | dealt anew 69.1% |  +0.7
-  place in the line          by the rest 70.6% | with the state 69.3% | dealt anew 69.3% |  -0.0
-  first glyph of the line    by the rest 70.6% | with the state 69.5% | dealt anew 68.7% |  +0.8
-  side                       by the rest 70.6% | with the state 69.9% | dealt anew 70.1% |  -0.1
-  page                       by the rest 70.6% | with the state 68.2% | dealt anew 66.7% |  +1.5
-  sheet                      by the rest 70.6% | with the state 68.4% | dealt anew 67.1% |  +1.3
-  quire                      by the rest 70.6% | with the state 68.4% | dealt anew 68.3% |  +0.1
+  last glyph before          by the rest 70.6% | with the state 72.1% | dealt anew 69.0% |  +3.2 | inside the page 69.7% |  +2.4
+  ending before              by the rest 70.6% | with the state 70.4% | dealt anew 68.5% |  +1.9 | inside the page 68.9% |  +1.5
+  start before               by the rest 70.6% | with the state 69.8% | dealt anew 69.1% |  +0.7 | inside the page 69.8% |  -0.0
+  place in the line          by the rest 70.6% | with the state 69.3% | dealt anew 69.3% |  -0.0 | inside the page 69.3% |  -0.0
+  first glyph of the line    by the rest 70.6% | with the state 69.5% | dealt anew 68.7% |  +0.8 | inside the page 68.4% |  +1.1
+  side                       by the rest 70.6% | with the state 69.9% | dealt anew 70.1% |  -0.1 | inside the page 69.9% |  +0.1
+  page                       by the rest 70.6% | with the state 68.2% | dealt anew 66.7% |  +1.5 | inside the page 68.1% |  +0.1
+  sheet                      by the rest 70.6% | with the state 68.4% | dealt anew 67.1% |  +1.3 | inside the page 67.9% |  +0.5
+  quire                      by the rest 70.6% | with the state 68.4% | dealt anew 68.3% |  +0.1 | inside the page 68.4% |  -0.0
+  hand                       by the rest 70.6% | with the state 70.6% | dealt anew 70.6% |  -0.0 | inside the page 70.5% |  +0.0
 
 ##### standing words, hands 1, the ending: 7797 words
-  last glyph before          by the rest 43.4% | with the state 42.0% | dealt anew 41.1% |  +0.9
-  ending before              by the rest 43.4% | with the state 41.4% | dealt anew 40.1% |  +1.3
-  start before               by the rest 43.4% | with the state 42.0% | dealt anew 41.8% |  +0.2
-  place in the line          by the rest 43.4% | with the state 42.5% | dealt anew 41.9% |  +0.6
-  first glyph of the line    by the rest 43.4% | with the state 41.5% | dealt anew 40.9% |  +0.6
-  side                       by the rest 43.4% | with the state 43.1% | dealt anew 42.8% |  +0.3
-  page                       by the rest 43.4% | with the state 40.4% | dealt anew 37.0% |  +3.4
-  sheet                      by the rest 43.4% | with the state 40.9% | dealt anew 38.9% |  +2.0
-  quire                      by the rest 43.4% | with the state 42.0% | dealt anew 40.4% |  +1.6
+  last glyph before          by the rest 43.4% | with the state 42.0% | dealt anew 41.1% |  +0.9 | inside the page 41.1% |  +0.8
+  ending before              by the rest 43.4% | with the state 41.4% | dealt anew 40.1% |  +1.3 | inside the page 40.8% |  +0.6
+  start before               by the rest 43.4% | with the state 42.0% | dealt anew 41.8% |  +0.2 | inside the page 41.5% |  +0.5
+  place in the line          by the rest 43.4% | with the state 42.5% | dealt anew 41.9% |  +0.6 | inside the page 42.1% |  +0.4
+  first glyph of the line    by the rest 43.4% | with the state 41.5% | dealt anew 40.9% |  +0.6 | inside the page 41.7% |  -0.2
+  side                       by the rest 43.4% | with the state 43.1% | dealt anew 42.8% |  +0.3 | inside the page 42.8% |  +0.3
+  page                       by the rest 43.4% | with the state 40.4% | dealt anew 37.0% |  +3.4 | inside the page 40.4% |  -0.1
+  sheet                      by the rest 43.4% | with the state 40.9% | dealt anew 38.9% |  +2.0 | inside the page 41.3% |  -0.3
+  quire                      by the rest 43.4% | with the state 42.0% | dealt anew 40.4% |  +1.6 | inside the page 42.2% |  -0.2
+  hand                       by the rest 43.4% | with the state 43.4% | dealt anew 43.2% |  +0.2 | inside the page 43.4% |  +0.0
 
 ##### planted in the text as written, hands 23, the start: one start for every rest and state, in a share of the words; the rest of the words dealt anew
   first glyph of the line    rule in  10% of the words: with the state 61.8% | dealt anew 61.7% |  +0.1

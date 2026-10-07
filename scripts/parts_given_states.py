@@ -11,12 +11,16 @@ Measure   A part of the word (its start, or its ending; word_parts) is guessed o
           word in that state; where that was not seen, with that rest; where the rest was not seen, the
           commonest at all. The share guessed right, next to the same share when the parts are dealt anew
           among the words with the same rest (DEALS times): what the state seems to add by the thinness of
-          the counts alone. The difference is what the state tells.
+          the counts alone. The difference is what the state tells. It is not a gain of the guess: with a
+          state of many values (the page) the guess is no better than by the rest alone, and the number says
+          that the state carries what makes up for the thin counts. And that null breaks every tie but the
+          one of the rest to the part, so a state gets the credit for what it shares with the page; hence a
+          second null, the parts dealt anew only inside the page (review of 7 Oct 2026).
 Planted   What the difference is when the answer is known: the parts dealt anew, and in a tenth, a quarter
           and a half of the words the part set by a rule (one part for every rest and state, drawn from the
           parts of that rest). In the text as written, for four of the states.
 States    Of the word before: its last glyph, its ending, its start. Of the place: the place of the word in
-          the line, the first glyph of the line, the side of the leaf, the page, the sheet, the quire.
+          the line, the first glyph of the line, the side of the leaf, the page, the sheet, the quire, the hand.
 Text      Five forms (state_kinds.FORMS); hands 2 and 3 together, and hand 1; lines that open a paragraph
           left out; the first word of a line not guessed. Free variants merged.
 
@@ -37,7 +41,7 @@ from dataclasses import dataclass
 DEALS = 5
 PLACES = 4
 HANDS = ("23", "1")
-STATES = ("last glyph before", "ending before", "start before", "place in the line", "first glyph of the line", "side", "page", "sheet", "quire")
+STATES = ("last glyph before", "ending before", "start before", "place in the line", "first glyph of the line", "side", "page", "sheet", "quire", "hand")
 PARTS = ("start", "ending")
 PLANTED = ("first glyph of the line", "place in the line", "last glyph before", "page")
 SHARES = (0.1, 0.25, 0.5)
@@ -58,7 +62,8 @@ class Seen:
 
 def main() -> None:
     rng = random.Random(1)
-    print(f"a part of the word guessed on lines not learned from: share right by the rest alone | by the rest and the state | the same with the parts dealt anew among the words with the same rest (mean of {DEALS}) | the difference, in points")
+    inside = random.Random(3)
+    print(f"a part of the word guessed on lines not learned from: share right by the rest alone | by the rest and the state | the same with the parts dealt anew among the words with the same rest (mean of {DEALS}) | the difference, in points | the same with the parts dealt anew only inside the page | the difference")
     for form, layers in state_kinds.FORMS:
         for hands in HANDS:
             lines = state_groups.text(layers, hands)
@@ -66,10 +71,12 @@ def main() -> None:
                 words = [seen(line, part) for line in lines]
                 print(f"\n##### {form}, hands {hands}, the {part}: {sum(len(line) for line in words)} words")
                 dealt = [anew(words, rng) for _ in range(DEALS)]
+                kept = [anew(words, inside, "page") for _ in range(DEALS)]
                 for state in STATES:
                     alone, both = guessed(words, state)
                     null = sum(guessed(other, state)[1] for other in dealt) / DEALS
-                    print(f"  {state:26} by the rest {alone:5.1%} | with the state {both:5.1%} | dealt anew {null:5.1%} | {100 * (both - null):+5.1f}", flush=True)
+                    page = sum(guessed(other, state)[1] for other in kept) / DEALS
+                    print(f"  {state:26} by the rest {alone:5.1%} | with the state {both:5.1%} | dealt anew {null:5.1%} | {100 * (both - null):+5.1f} | inside the page {page:5.1%} | {100 * (both - page):+5.1f}", flush=True)
 
     planted = random.Random(2)
     for hands in HANDS:
@@ -103,6 +110,7 @@ def seen(line: state_groups.Placed, part: str) -> list[Seen]:
             "page": str(line.page),
             "sheet": line.sheet,
             "quire": line.quire,
+            "hand": line.hand,
         }
         out.append(Seen("".join(start if part == "start" else ending), rest, states))
     return out
@@ -134,14 +142,14 @@ def ruled(lines: list[list[Seen]], state: str, share: float, rng: random.Random)
     return out
 
 
-def anew(lines: list[list[Seen]], rng: random.Random) -> list[list[Seen]]:
-    by_rest: dict[Word, list[str]] = defaultdict(list)
+def anew(lines: list[list[Seen]], rng: random.Random, inside: str | None = None) -> list[list[Seen]]:
+    by_rest: dict[tuple[Word, str], list[str]] = defaultdict(list)
     for line in lines:
         for word in line:
-            by_rest[word.rest].append(word.part)
+            by_rest[(word.rest, word.states[inside] if inside else "")].append(word.part)
     for parts in by_rest.values():
         rng.shuffle(parts)
-    return [[Seen(by_rest[word.rest].pop(), word.rest, word.states) for word in line] for line in lines]
+    return [[Seen(by_rest[(word.rest, word.states[inside] if inside else "")].pop(), word.rest, word.states) for word in line] for line in lines]
 
 
 def guessed(lines: list[list[Seen]], state: str) -> tuple[float, float]:
