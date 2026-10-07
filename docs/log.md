@@ -3896,3 +3896,5 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - čtvrtina známá, správně při 12 / 24 / 48 tisících: latina málo 16,8 / 26,9 / 64,8 %, naplno 0,0 / 2,3 / 90,4 %; italština málo 7,9 / 47,5 / 35,4 %, naplno 0,0 / 1,2 / 80,1 %. Čtvrtina neznámá 0,0 až 5,5 %.
 - kontroly: zamíchané zbytky −11,1 až +12,1; řada pozpátku 2,3 až 3,4 %.
 - → zčásti; křehké; na rukopis nepuštěn.
+- I45 doměřeno (`data/glyph_gaps_run.txt`, poslední blok): jen obě mezery jisté: osamělé znaky 107, zvlášť z obou stran 21 %, užší mezera medián 0,75 (dolní čtvrtina 0,62, pod polovinou 6 %), širší 1,16; slova 7 171, 29 %, 0,82 (0,65, 9 %), 1,22.
+- I51 kontrola síly (`data/state_line_cycle_power_run.txt`), pravé číslování / nejvyšší ze 16 náhodných / stejně vysoko: cyklus sám bez nul +13,3 / +1,7 / 0, +11,3 / +1,3 / 0, +13,4 / +3,0 / 0; čtvrtina nul +7,7 / +3,1 / 0, +5,3 / +1,4 / 0, +3,0 / +2,0 / 0; cyklus a šev bez nul +4,5 / +2,0 / 0, +3,2 / +1,4 / 0, +2,8 / +1,3 / 0; čtvrtina nul +0,4 / +2,0 / 7, +5,7 / +1,3 / 0, +2,0 / +2,4 / 2.

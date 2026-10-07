@@ -63,7 +63,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | znaky kola jako nastavení | „plná písmena proti tahům“ vysvětlí tutéž sadu o znak líp | I44 |
 | první znak popisku jako klíč ke zbytku | konec slova neurčuje (0,1 odchylky, pravidlo by dalo 6); podobnost zbytků je stavba slov | I48 |
 | popisky jako důkaz | stejně by to vypadalo, kdyby popisek nenesl nic; totéž slovo stojí u dvou věcí i na jedné stránce | I28, I29 |
-| značky nastavení jsou vidět i v textu | dvě třetiny osamělých znaků v textu visí na skenech na sousedním slově; třetina stojí zvlášť jako slovo a o té měření nerozhodne | I45 |
+| značky nastavení jsou vidět i v textu | dvě třetiny osamělých znaků v textu visí na skenech na sousedním slově; třetina stojí zvlášť, ale jen tak daleko jako obyčejné slovo (21 % proti 29 % zvlášť z obou stran), bez odstupu, jaký mají značky na kole | I45 |
 | otočit to a přečíst | první lamač nerozlouskl ani vlastní pomůcku | I41 |
 
 ## Co se nedá rozhodnout

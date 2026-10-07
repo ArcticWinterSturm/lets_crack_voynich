@@ -20,7 +20,9 @@ Compared  Gaps next to a single glyph against gaps between words of two glyphs a
           apart, by hand. And the share of single glyphs that stand apart on both sides (both gaps at least
           as wide as the median sure gap of their line), next to the same share for words of two glyphs and
           more. An uncertain space cannot come out wider than the narrowest sure gap of its line: it is picked
-          from the gaps left after the sure ones.
+          from the gaps left after the sure ones. So the share "apart on both sides" mostly counts how many
+          glyphs have both spaces sure in the transliteration (review of 7 Oct 2026); the last block of the
+          output therefore takes only glyphs and words with both spaces sure and compares those.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/glyph_gaps.py > glyph_gaps_run.txt
@@ -62,6 +64,8 @@ def main() -> None:
     inside: dict[str, list[float]] = defaultdict(list)
     singles: dict[str, list[tuple[bool, bool]]] = defaultdict(list)
     others: dict[str, list[tuple[bool, bool]]] = defaultdict(list)
+    sure_singles: list[tuple[float, float]] = []
+    sure_others: list[tuple[float, float]] = []
     lines = 0
     for path in sorted(BOXES.glob("*.json")):
         boxes = json.loads(path.read_text())
@@ -91,12 +95,19 @@ def main() -> None:
                     if 0 < k < len(tokens) - 1:
                         apart = (line_gaps[k - 1][0] >= middle, line_gaps[k][0] >= middle)
                         (singles if len(glyphs) == 1 else others)[page["hand"]].append(apart)
+                        if line_gaps[k - 1][1] and line_gaps[k][1] and middle > 0:
+                            (sure_singles if len(glyphs) == 1 else sure_others).append((line_gaps[k - 1][0] / middle, line_gaps[k][0] / middle))
 
     print(f"lines measured: {lines}; gaps: {len(gaps)}; in clear lines: {sum(gap.clear for gap in gaps)}")
     for hands in ("123", "1", "2", "3"):
         chosen = [gap for gap in gaps if gap.hand in hands]
         report(f"hands {hands}", chosen, [width for hand in hands for width in inside[hand]], [pair for hand in hands for pair in singles[hand]], [pair for hand in hands for pair in others[hand]])
     report("hands 123, clear lines only", [gap for gap in gaps if gap.clear], [width for widths in inside.values() for width in widths], [], [])
+    print("\n=== hands 123, only glyphs and words with both spaces sure in the transliteration (gaps in units of the median sure gap of the line)")
+    for label, found in (("single glyphs inside lines", sure_singles), ("words of two glyphs and more inside lines", sure_others)):
+        narrower = sorted(min(pair) for pair in found)
+        wider = sorted(max(pair) for pair in found)
+        print(f"  {label}: {len(found)}; apart on both sides {sum(1 for pair in found if min(pair) >= 1) / len(found):.0%}; the narrower of its two gaps: median {statistics.median(narrower):.2f}, lower quarter {narrower[len(narrower) // 4]:.2f}, under a half of the sure gap {sum(1 for gap in narrower if gap < 0.5) / len(found):.0%}; the wider: median {statistics.median(wider):.2f}")
 
 
 def transliteration() -> dict[str, list[tuple[tuple[str, ...], str]]]:

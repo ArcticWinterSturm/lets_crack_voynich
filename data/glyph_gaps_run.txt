@@ -42,3 +42,7 @@ lines measured: 1256; gaps: 9810; in clear lines: 1998
   uncertain space  between words                88  median 0.118 pitch  of the sure gap of the line 0.29  as wide as it or wider 0%
   uncertain space  next to a single glyph       36  median 0.113 pitch  of the sure gap of the line 0.33  as wide as it or wider 0%
   widest gap inside a word, per stretch            9095  median 0.111 pitch
+
+=== hands 123, only glyphs and words with both spaces sure in the transliteration (gaps in units of the median sure gap of the line)
+  single glyphs inside lines: 107; apart on both sides 21%; the narrower of its two gaps: median 0.75, lower quarter 0.62, under a half of the sure gap 6%; the wider: median 1.16
+  words of two glyphs and more inside lines: 7171; apart on both sides 29%; the narrower of its two gaps: median 0.82, lower quarter 0.65, under a half of the sure gap 9%; the wider: median 1.22
