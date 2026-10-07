@@ -3938,3 +3938,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - zasazené pravidlo ve čtvrtině slov, ruka 1, jak je psán: všechna +0,79, čtvrté a další +1,31 (+3,4); samostatná slova +1,10 a +1,82 (+4,1).
 - ruce 2 a 3, jak je psán: všechna −0,15, druhé +0,23, čtvrté a další −0,80 (−2,7; 40 ze 40).
 - → řetěz přes první slovo.
+
+### Odstup značek na kole f57v (`scripts/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`; FAKTA I60; hlavní relace)
+
+- prstenec 1 (šířka znaku 1,63°): slovo a slovo 2,00° (21), značka a slovo 2,07° (24), značka a značka 1,40° (9); užší mezera značky 0,68 (dolní čtvrtina 0,53), slova 0,90.
+- prstenec 3 (2,63°): 2,83° (14), 3,37° (14), 2,25° (3); značky 0,89, slova 0,88.
+- prstenec 4 (3,62°): 4,85° (4), 3,68° (6), 2,95° (25). Prstenec 2 (2,37°): značka a značka 2,15° (60).
+- → značky stojí jako slova; odstup neodliší.

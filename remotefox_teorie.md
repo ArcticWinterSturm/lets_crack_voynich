@@ -64,13 +64,13 @@ Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podp
 | znaky kola jako nastavení | „plná písmena proti tahům“ vysvětlí tutéž sadu o znak líp | I44 |
 | první znak popisku jako klíč ke zbytku | konec slova neurčuje (0,1 odchylky, pravidlo by dalo 6); podobnost zbytků je stavba slov | I48 |
 | popisky jako důkaz | stejně by to vypadalo, kdyby popisek nenesl nic; totéž slovo stojí u dvou věcí i na jedné stránce | I28, I29 |
-| značky nastavení jsou vidět i v textu | dvě třetiny osamělých znaků v textu visí na skenech na sousedním slově; o zbylé třetině měření nerozhodlo: stojí asi třikrát dál než znaky uvnitř slova, o něco těsněji než slovo | I45 |
 | otočit to a přečíst | první lamač nerozlouskl ani vlastní pomůcku | I41 |
 
 ## Co se nedá rozhodnout
 
 - **Obě kola naráz.** Žádná vrstva sama u rukou 2 a 3 nemění, co po slově následuje. Zbývá přesně to, co teorie tvrdí: že se význam mění až s archem a stavem dohromady. Na to je textu málo (I42): tabulku měněnou archem i znakem naráz test u devatenácti archů nevidí a neuvidí: chybí dvojnásobek až čtyřnásobek slov na jeden arch, a to další text nepřinese (I53); kolo o čtyřech polohách by většinou viděl (I50). S kolem stránky zjednodušeným na pár skupin stránek (I50) vyšlo nic, ale jen pro dělení, která jsme uměli vyjmenovat. Najít dělení z textu bez hádání se nepovedlo (I52): hledání zasazené kolo najde nanejvýš zčásti a zkouška na půlce textu ho nepotvrdí. Kandidát, který přijde odjinud (třeba z kresby na stránce), se ověřit dá.
 - **Otočit pomůcku.** První lamač (podle četností) nerozlouskl ani vlastní pomůcku (I41, I49). Druhý, který hledá podle návaznosti, ji zčásti rozlouskne: se známou čtvrtinou stránky a 48 tisíci slov čte 35 až 90 % slov, při 24 tisících 27 a 48 % u kol točených málo (jednotlivé běhy); bez znalosti čtvrtiny stránky, což je případ rukopisu, nic (I54). Třetí lamač nastavení stránek hledat umí, ale najde ho jen ve 4 případech z 12, a tentýž případ dá při jiném rozdělení řádků 65 %, 8 % a 2 % (I58). Z návaznosti se kolo poznat dá; spolehlivě a z textu délky rukopisu zatím ne. Na rukopis puštěn nebyl.
+- **Jsou osamělé znaky v textu značky nastavení?** Dvě třetiny visí na skenech na sousedním slově. Třetina stojí zvlášť, stejně jako značky na kole; jenže značky na kole stojí stejně jako slova na kole, takže odstup značku od krátkého slova neodliší (I45, I60).
 - **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Rozvrh po řádcích, který by sám měnil celou tabulku, u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí a došetření ho nepotvrdilo ani nevyvrátilo (I51).
 - **Nastavení, nebo jen písmena?** Liší se ve třech znacích, `a`, `n` a `q`; z listu samého to nejde (I44).
 

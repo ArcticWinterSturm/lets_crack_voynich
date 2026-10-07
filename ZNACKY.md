@@ -45,7 +45,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - Ze stavů, které jdou z textu přečíst, říká o začátku slova něco předchozí slovo (+7 bodů nad text s částmi rozdanými znovu, při držené stránce +5) a o koncovce stránka (+4); u začátku je rozdíl mezi stránkami hlavně rozdíl rukou. První znak řádku, místo v řádku a líc nebo rub u rukou 2 a 3 nic; u ruky 1 má první znak řádku u začátků slov slabou stopu (+0,5 až +1,1) (I57), která sedí na druhém slově řádku a dál slábne: řetěz přes první slovo, ne nastavení řádku (I59).
 - Šev není jedno rozdělení začátků posunuté po kruhu (I43).
 - „Znak, který si písař vymyslí proti řádku nad sebou“ není znak, který korpus odděluje jako přidaný navíc: vyhýbání znaku nad sebou patří prvnímu znaku řádku jako takovému (I46).
-- Dvě třetiny osamělých znaků běžného textu visí na skenech na sousedním slově (nejistá mezera je úzká jako mezera uvnitř slova). Třetina stojí zvlášť: asi třikrát dál než znaky uvnitř slova (0,34 proti 0,11 rozteče), o něco těsněji než obyčejné slovo. Jestli je to odstup značek na kole, měření nerozhodlo (I45, po dvou recenzích).
+- Dvě třetiny osamělých znaků běžného textu visí na skenech na sousedním slově (nejistá mezera je úzká jako mezera uvnitř slova). Třetina stojí zvlášť: asi třikrát dál než znaky uvnitř slova (0,34 proti 0,11 rozteče), o něco těsněji než obyčejné slovo. Značky na kole f57v stojí od sousedů stejně jako slova na kole, takže tahle třetina je psaná stejně jako značky na kole; odstup značku od krátkého slova neodliší nikde (I45, I60).
 - Druhý lamač, který hledá podle návaznosti místo četností, vlastní pomůcku zčásti rozlouskne: se známou čtvrtinou stránky a 48 tisíci slov čte 35 až 90 % slov, bez znalosti čtvrtiny nic (I54, [zápis](#druhy-lamac-jde-pomucka-rozlousknout-z-navaznosti)). Třetí lamač nastavení stránek najít umí, ale jen ve 4 případech z 12, a čísla jednoho běhu kolísají o desítky bodů (I58, [zápis](#treti-lamac-posun-stranky-jako-dalsi-neznama)).
 - První lamač vlastní pomůcku z jejího výstupu nerozlouskl: četnosti samy kolo neurčí (I41, [zápis](#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac)).
 - Značka před řádkem na f49v o obsahu řádku nic měřitelného neříká; test by ale viděl jen vliv na polovinu slov řádku (E18).
@@ -342,6 +342,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Jsou dvojice značek záměna „piš druhý znak místo prvního“? | Na okraji slova ne. Druhý znak dvojice je u pěti z osmi znak konce slova (`g`, `y`, `r`, `r`, `l`), první je častěji znak začátku; `ar` a `ol` jsou samy běžná slova. | podíl druhů slov s dvojčetem proti všem dvojicím běžných znaků, pět podob textu: na začátku nejvýš `l` → `o` (19. až 32. z 323 až 513), na konci `s` → `y` (8. až 15. z 190 až 324), obojí záměna za nejběžnější začátek a konec; jen záměna jednoho znaku na okraji, bez zasazené kontroly | I37 | [zápis](#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov) |
 | Patří poslední značka skupiny k prvnímu znaku slova za ní? | Ano: proti švu textu +0,49 až +0,87 bitu u 13 položek, proti sousedství znaků uvnitř slova +0,41 až +0,84. Jestli je značka konec předchozího slova (nastavení), nebo první znak téhož slova psaný zvlášť, míra nerozliší. | přeházení slov mezi skupinami pod 1 % v obou případech; nesou to čtyři položky (`k eeety`, `s aiin`, `f o rkedam`, `l o lkeeol`), bez nich +0,18 až −0,12 (2,6 až 9 %); první značka nic; osmá recenze výklad zúžila | I38 ⚠ | [zápis](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri) |
 | Stojí osamělé znaky v běžném textu zvlášť jako značky na kole? | Zčásti. Dvě třetiny osamělých znaků visí na sousedovi nejistou mezerou; třetina stojí mezi jistými mezerami širokými 0,34 rozteče (mezi slovy 0,41). Jen s oběma mezerami jistými stojí zvlášť 21 % znaků proti 29 % slov: o něco těsněji než slova, asi třikrát dál než znaky uvnitř slova. Rozdíl 9 % proti 25 % přes všechny je hlavně značení přepisu; nejistá mezera je na skenu stejně úzká jako mezera uvnitř slova (0,13 proti 0,11 rozteče, jistá 0,41). | nejisté mezery třikrát užší než jisté (zčásti dané stavbou měření); 68 stránek s obrysy řádků, 1 256 řádků; po recenzi 7. 10. | I45 | [zápis](#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole) |
+| Stojí značky na kole f57v dál od sousedů než slova na kole? | Ne. Mezera značka a slovo 2,07° proti 2,00° mezi slovy (prstenec 1) a 3,37° proti 2,83° (prstenec 3); značka a značka těsněji (1,40° a 2,25°). Užší mezera značky 0,68 a 0,89 střední mezery mezi slovy, v textu 0,75 | úhly z jednoho měření skenu; 21 a 10 značek; srovnává se uvnitř prstence; bez recenze | I60 | [zápis](#stoji-znacky-na-kole-f57v-dal-od-sousedu-nez-slova-na-kole) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -1160,7 +1161,7 @@ Jak to číst: první řádek je to, co se zkouší, a vychází. Druhý říká
 
 Jednotlivý znak jako slovo je v odstavcovém textu každé třicáté slovo (1 125 z 34 390) a polovina z nich má mezeru zapsanou jako nejistou. Na f57v stojí značky třikrát až šestkrát dál od sousedů než znaky uvnitř slova. Jsou-li osamělé znaky textu značky téhož druhu, mají být mezery kolem nich na skenech široké jako mezery mezi slovy; jsou-li to kusy slov odtržené pochybnou mezerou, úzké jako mezery uvnitř slov. Měřeno na skenech: v každém řádku s obrysem (68 stránek, 1 256 řádků vcelku) se inkoust uvnitř obrysu sečte po sloupcích a běhy prázdných sloupců jsou mezery, v jednotkách rozteče řádků stránky. Řádek se zarovná jen podle mezer, které přepis vede jako jisté (tolik nejširších mezer, kolik je jistých); uvnitř každého úseku mezi dvěma jistými mezerami se nejširší zbylé mezery vezmou za jeho nejisté mezery a další nejširší je nejširší mezera uvnitř slova.
 
-**Výsledek:** **zčásti (po recenzi zúženo z „ne“). Dvě třetiny osamělých znaků visí na sousedním slově mezerou, kterou přepis vede jako nejistou a která je na skenu úzká jako mezera uvnitř slova. Třetina má obě mezery jisté a stojí od sousedů asi třikrát dál než znaky uvnitř slova (0,34 proti 0,11 rozteče), o něco těsněji než obyčejné slovo. Jestli je to odstup značek na kole, měření nerozhodlo.**
+**Výsledek:** **zčásti (po recenzi zúženo z „ne“). Dvě třetiny osamělých znaků visí na sousedním slově mezerou, kterou přepis vede jako nejistou a která je na skenu úzká jako mezera uvnitř slova. Třetina má obě mezery jisté a stojí od sousedů asi třikrát dál než znaky uvnitř slova (0,34 proti 0,11 rozteče), o něco těsněji než obyčejné slovo. Na kole f57v stojí značky proti slovům stejně ([zápis níž](#stoji-znacky-na-kole-f57v-dal-od-sousedu-nez-slova-na-kole), I60), takže tahle třetina je psaná jako značky na kole; odstup sám značku od krátkého slova neodliší.**
 
 | mezera | kolik | šířka (medián, v roztečích řádku) |
 |---|---|---|
@@ -1179,6 +1180,35 @@ Jednotlivý znak jako slovo je v odstavcovém textu každé třicáté slovo (1 
 Meze: nejistá mezera nemůže vyjít širší než nejužší jistá mezera svého řádku (vybírá se ze zbylých mezer); jen řádky bez kresby a stránky, kde se povedlo najít obrysy řádků; „zvlášť“ je práh podle střední mezery řádku; šířky jsou z inkoustu po sloupcích, takže šikmé tahy mezeru zužují. Po recenzi 7. 10. (`docs/pozorovani/recenze_2026-10-07.md`, nález 4).
 
 **Soubory:** `scripts/glyph_gaps.py`, `data/glyph_gaps_run.txt`, FAKTA I45
+
+#### Stojí značky na kole f57v dál od sousedů než slova na kole?
+
+Otázka, která po dvou recenzích zbyla u zápisu výš (I45): osamělý znak běžného textu s oběma mezerami jistými stojí o něco těsněji než slovo. Jestli je to „jako značky na kole“, záleží na tom, jak stojí značky na kole proti slovům na kole, a to změřené nebylo; spis říkal jen, že značky stojí třikrát až šestkrát dál než znaky uvnitř slova. Tady stejný metr jako v textu: mezery mezi sousedními položkami prstenců z úhlů v `data/f57v_prstence.tsv` (začátek a konec inkoustu každé položky, měřeno na skenu), podle toho, co stojí po stranách: slovo a slovo, značka a slovo, značka a značka. Značka je položka o jednom znaku. Prstence 1 a 3 mají slova a značky vedle sebe. A jako v textu: užší z obou mezer položky dělená střední mezerou mezi dvěma slovy téhož prstence.
+
+**Výsledek:** **nestojí. Značka na kole má od sousedního slova stejnou mezeru jako slovo od slova, a dvě značky vedle sebe stojí ještě těsněji. Odstup tedy značku od krátkého slova neodliší ani na kole, a osamělé znaky textu s jistými mezerami stojí stejně jako značky na kole.**
+
+| prstenec | slovo a slovo | značka a slovo | značka a značka |
+|---|---|---|---|
+| 1 (33 slov, 21 značek) | 2,00° (1,22 šířky znaku), 21 mezer | 2,07° (1,27), 24 mezer | 1,40° (0,86), 9 mezer |
+| 3 (21 slov, 10 značek) | 2,83° (1,07), 14 mezer | 3,37° (1,28), 14 mezer | 2,25° (0,85), 3 mezery |
+| 4 (7 slov, 28 značek) | 4,85° (1,34), 4 mezery | 3,68° (1,01), 6 mezer | 2,95° (0,81), 25 mezer |
+| 2 (jen řada značek) | | | 2,15° (0,91), 60 mezer |
+
+Užší z obou mezer položky, v jednotkách střední mezery mezi slovy:
+
+| | značky / osamělé znaky | slova |
+|---|---|---|
+| kolo, prstenec 1 | 0,68 (21 značek) | 0,90 (33 slov) |
+| kolo, prstenec 3 | 0,89 (10 značek) | 0,88 (21 slov) |
+| běžný text, jen s oběma mezerami jistými (I45) | 0,75 (107 znaků) | 0,82 (7 171 slov) |
+
+- **Na kole značka nemá zvláštní odstup.** Mezera mezi značkou a slovem je stejná jako mezi dvěma slovy (2,07° proti 2,00° v prstenci 1; 3,37° proti 2,83° v prstenci 3), kolem jedné a čtvrt šířky znaku. Mezi dvěma značkami je menší, necelá šířka znaku, tedy těsněji než slova. „Třikrát až šestkrát dál než znaky uvnitř slova“ platí stejně pro slova: je to prostě mezera mezi položkami.
+- **V textu vychází totéž:** osamělý znak s jistými mezerami má užší mezeru 0,75 střední mezery, značka na kole 0,68 a 0,89. Písař psal značky na kole s týmiž rozestupy jako slova, a osamělé znaky v textu taky.
+- **Co z toho plyne:** otázka „stojí osamělé znaky v textu zvlášť jako značky na kole“ je položená špatně. Značky na kole nestojí zvlášť jinak než slova. Odstup neřekne, jestli je jednotlivý znak značka, nebo krátké slovo, ani na kole, ani v textu; rozhodnout to musí něco jiného (které znaky to jsou, I44, a kde stojí). Třetina osamělých znaků textu, která má obě mezery jisté, je tím pádem psaná stejně jako značky na kole; dvě třetiny visí na sousedním slově.
+
+Meze: úhly jsou z jednoho měření skenu a mezera v úhlech je na vnitřních prstencích kratší oblouk (proto se srovnává uvnitř prstence a v šířkách znaku); značek je 21 a 10, takže rozdíl mezi 0,68 a 0,89 nic neznamená; položky se vzácnými znaky se počítají jako značky podle počtu znaků v přepisu. Bez recenze.
+
+**Soubory:** `scripts/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`, FAKTA I60
 
 #### Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?
 
@@ -1943,6 +1973,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
 - **7. 10. 2026, v noci. Krátké řádky a zbytky popisků.** Řádek o jednom slově znak navíc má jako ostatní (10 z 29; první „1 z 29“ byl artefakt korpusu, opraveno po recenzi). První znak popisku klíčem ke konci slova není; podobnost zbytků pod stejným prvním znakem dávají obyčejná slova taky (I48). Viz [zápis](#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku).
+- **7. 10. 2026, v pět ráno. Odstup značek na kole.** Značky na f57v stojí od sousedů stejně jako slova na kole; osamělé znaky textu s jistými mezerami taky. Odstup značku od krátkého slova neodliší. I60.
 - **7. 10. 2026, před pátou ráno. Dosah prvního znaku řádku.** Stopa u ruky 1 z I57 sedí na druhém slově řádku a od čtvrtého slova dál mizí: řetěz přes první slovo, ne nastavení řádku. I59.
 - **7. 10. 2026, v půl páté ráno. Desátá recenze a třetí lamač.** Recenze I53 až I57: dvanáct nálezů, žádný vážný; opraveno, že u ruky 1 předchozí slovo začátek řídí (slaběji), že „stránka +3 až +5“ není zisk hádání a u začátků je to hlavně rozdíl rukou, že osamělý znak s jistými mezerami má odstup v rozmezí značek na kole, a že I53 mluví o slovech na arch. U ruky 1 slabá stopa prvního znaku řádku u začátků slov. Třetí lamač najde nastavení stránek jen někdy a čísla jednoho běhu kolísají o desítky bodů (I58).
 - **7. 10. 2026, před čtvrtou ráno. Začátek slova podle stavu.** Bod 5: začátek slova plně daný koncem předchozího slova a zbytkem není (69 % proti 94 % u plného pravidla); u ruky 1 konec předchozího slova nepřidá nic. I55. K I50 a I51 doplněny kontroly síly, k I45 doměření znaků s oběma jistými mezerami.

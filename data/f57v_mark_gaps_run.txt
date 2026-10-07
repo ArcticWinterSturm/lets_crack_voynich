@@ -1,0 +1,26 @@
+gaps between neighbouring items of the rings of f57v: degrees | in widths of a glyph of the ring
+
+##### ring 1: 54 items, 33 of two glyphs and more, 21 marks; mean width of a glyph 1.63 degrees
+  word and word   21 gaps  median  2.00 degrees (1.22 glyphs)  from  0.65 to  4.45; without the widest  2.07 in the mean
+  mark and word   24 gaps  median  2.07 degrees (1.27 glyphs)  from  0.15 to  3.35; without the widest  1.88 in the mean
+  mark and mark    9 gaps  median  1.40 degrees (0.86 glyphs)  from  0.30 to  2.30; without the widest  1.22 in the mean
+  the narrower of the two gaps of the marks, over the median gap between words: 21 items, median 0.68, lower quarter 0.53, at least as wide as it 10%
+  the narrower of the two gaps of the words, over the median gap between words: 33 items, median 0.90, lower quarter 0.55, at least as wide as it 30%
+
+##### ring 2: 68 items, 4 of two glyphs and more, 64 marks; mean width of a glyph 2.37 degrees
+  mark and word    8 gaps  median  1.12 degrees (0.47 glyphs)  from  0.25 to  2.40; without the widest  1.01 in the mean
+  mark and mark   60 gaps  median  2.15 degrees (0.91 glyphs)  from  0.00 to  8.55; without the widest  2.10 in the mean
+
+##### ring 3: 31 items, 21 of two glyphs and more, 10 marks; mean width of a glyph 2.63 degrees
+  word and word   14 gaps  median  2.83 degrees (1.07 glyphs)  from  1.85 to  4.10; without the widest  2.76 in the mean
+  mark and word   14 gaps  median  3.37 degrees (1.28 glyphs)  from  1.55 to 10.10; without the widest  3.42 in the mean
+  mark and mark    3 gaps  median  2.25 degrees (0.85 glyphs)  from  1.15 to  3.35; without the widest  1.70 in the mean
+  the narrower of the two gaps of the marks, over the median gap between words: 10 items, median 0.89, lower quarter 0.80, at least as wide as it 30%
+  the narrower of the two gaps of the words, over the median gap between words: 21 items, median 0.88, lower quarter 0.80, at least as wide as it 24%
+
+##### ring 4: 35 items, 7 of two glyphs and more, 28 marks; mean width of a glyph 3.62 degrees
+  word and word    4 gaps  median  4.85 degrees (1.34 glyphs)  from  2.80 to  5.00; without the widest  4.17 in the mean
+  mark and word    6 gaps  median  3.68 degrees (1.01 glyphs)  from  0.95 to  6.35; without the widest  3.08 in the mean
+  mark and mark   25 gaps  median  2.95 degrees (0.81 glyphs)  from  0.05 to 10.45; without the widest  2.90 in the mean
+  the narrower of the two gaps of the marks, over the median gap between words: 28 items, median 0.55, lower quarter 0.27, at least as wide as it 4%
+  the narrower of the two gaps of the words, over the median gap between words: 7 items, median 0.58, lower quarter 0.53, at least as wide as it 0%
