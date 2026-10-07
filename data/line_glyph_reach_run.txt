@@ -1,91 +1,147 @@
-the start of a word guessed with the first glyph of the line: points above the starts dealt anew inside the page | spread of the 40 dealt | in spreads | dealt as high
+the start of a word guessed with the first glyph of the line: points above the starts dealt anew | spread of the 40 dealt | in spreads | dealt as high
 
 ##### as written, hands 1
   manuscript
-    every word but the first       7396 words  +0.65 | 0.26 |  +2.5 | 0
-    the second word                1243 words  +1.55 | 0.83 |  +1.9 | 1
-    the third word                 1209 words  -0.34 | 0.88 |  -0.4 | 21
-    the fourth word and further    4944 words  +0.31 | 0.29 |  +1.1 | 4
+    all words but the first, dealt inside the page                   7396 words  +0.65 | 0.26 |  +2.5 | 0
+    the same, dealt inside the page and the seam                     7396 words  +0.42 | 0.14 |  +2.9 | 0
+    the second word, dealt inside the page and the place             1243 words  +0.08 | 0.46 |  +0.2 | 20
+    the third word, dealt inside the page and the place              1209 words  -0.42 | 0.65 |  -0.6 | 27
+    the fourth word and further, dealt inside the page and the place   4944 words  +0.02 | 0.22 |  +0.1 | 17
+    the second word, dealt inside the page and the seam              1243 words  +0.52 | 0.48 |  +1.1 | 4
+    the third word, dealt inside the page and the seam               1209 words  +0.73 | 0.69 |  +1.1 | 5
+    the fourth word and further, dealt inside the page and the seam   4944 words  +0.12 | 0.26 |  +0.5 | 15
   planted: a rule by the first glyph of the line in 25% of the words
-    every word but the first       7396 words  +0.79 | 0.29 |  +2.7 | 0
-    the second word                1243 words  +0.75 | 0.69 |  +1.1 | 5
-    the third word                 1209 words  -0.49 | 0.82 |  -0.6 | 28
-    the fourth word and further    4944 words  +1.31 | 0.38 |  +3.4 | 0
+    all words but the first, dealt inside the page                   7396 words  +0.27 | 0.29 |  +0.9 | 7
+    the same, dealt inside the page and the seam                     7396 words  +0.15 | 0.22 |  +0.7 | 14
+    the second word, dealt inside the page and the place             1243 words  +0.16 | 0.32 |  +0.5 | 14
+    the third word, dealt inside the page and the place              1209 words  -0.20 | 0.43 |  -0.5 | 27
+    the fourth word and further, dealt inside the page and the place   4944 words  +0.21 | 0.35 |  +0.6 | 10
+    the second word, dealt inside the page and the seam              1243 words  -0.47 | 0.46 |  -1.0 | 32
+    the third word, dealt inside the page and the seam               1209 words  +0.36 | 0.68 |  +0.5 | 14
+    the fourth word and further, dealt inside the page and the seam   4944 words  +0.35 | 0.28 |  +1.2 | 3
 
 ##### as written, hands 23
   manuscript
-    every word but the first      16000 words  -0.15 | 0.26 |  -0.6 | 27
-    the second word                1944 words  +0.23 | 1.05 |  +0.2 | 17
-    the third word                 1932 words  +0.95 | 1.05 |  +0.9 | 7
-    the fourth word and further   12124 words  -0.80 | 0.29 |  -2.7 | 40
+    all words but the first, dealt inside the page                  16000 words  -0.06 | 0.29 |  -0.2 | 25
+    the same, dealt inside the page and the seam                    16000 words  -0.16 | 0.23 |  -0.7 | 31
+    the second word, dealt inside the page and the place             1944 words  -0.87 | 0.55 |  -1.6 | 36
+    the third word, dealt inside the page and the place              1932 words  +0.49 | 0.73 |  +0.7 | 8
+    the fourth word and further, dealt inside the page and the place  12124 words  -0.45 | 0.33 |  -1.4 | 37
+    the second word, dealt inside the page and the seam              1944 words  -0.41 | 0.71 |  -0.6 | 29
+    the third word, dealt inside the page and the seam               1932 words  +1.49 | 0.81 |  +1.8 | 0
+    the fourth word and further, dealt inside the page and the seam  12124 words  -0.52 | 0.31 |  -1.7 | 39
   planted: a rule by the first glyph of the line in 25% of the words
-    every word but the first      16000 words  +1.31 | 0.32 |  +4.2 | 0
-    the second word                1944 words  +0.93 | 1.09 |  +0.8 | 11
-    the third word                 1932 words  +2.20 | 0.95 |  +2.3 | 0
-    the fourth word and further   12124 words  +1.69 | 0.36 |  +4.6 | 0
+    all words but the first, dealt inside the page                  16000 words  +2.12 | 0.28 |  +7.6 | 0
+    the same, dealt inside the page and the seam                    16000 words  +1.61 | 0.24 |  +6.7 | 0
+    the second word, dealt inside the page and the place             1944 words  +0.21 | 0.67 |  +0.3 | 15
+    the third word, dealt inside the page and the place              1932 words  +2.48 | 0.73 |  +3.4 | 0
+    the fourth word and further, dealt inside the page and the place  12124 words  +1.69 | 0.32 |  +5.3 | 0
+    the second word, dealt inside the page and the seam              1944 words  +0.57 | 0.87 |  +0.7 | 11
+    the third word, dealt inside the page and the seam               1932 words  +2.41 | 0.87 |  +2.8 | 1
+    the fourth word and further, dealt inside the page and the seam  12124 words  +1.53 | 0.31 |  +5.0 | 0
 
 ##### cleaned, hands 1
   manuscript
-    every word but the first       7213 words  +0.49 | 0.25 |  +2.0 | 2
-    the second word                1240 words  +1.56 | 1.05 |  +1.5 | 4
-    the third word                 1202 words  +0.23 | 1.00 |  +0.2 | 15
-    the fourth word and further    4771 words  +0.58 | 0.39 |  +1.5 | 3
+    all words but the first, dealt inside the page                   7213 words  +0.51 | 0.21 |  +2.4 | 0
+    the same, dealt inside the page and the seam                     7213 words  +0.37 | 0.15 |  +2.5 | 0
+    the second word, dealt inside the page and the place             1240 words  +0.29 | 0.50 |  +0.6 | 14
+    the third word, dealt inside the page and the place              1202 words  -0.00 | 0.63 |  -0.0 | 20
+    the fourth word and further, dealt inside the page and the place   4771 words  +0.28 | 0.28 |  +1.0 | 7
+    the second word, dealt inside the page and the seam              1240 words  +0.82 | 0.42 |  +1.9 | 3
+    the third word, dealt inside the page and the seam               1202 words  +0.02 | 0.47 |  +0.0 | 22
+    the fourth word and further, dealt inside the page and the seam   4771 words  +0.33 | 0.21 |  +1.5 | 3
 
 ##### cleaned, hands 23
   manuscript
-    every word but the first      15847 words  -0.04 | 0.24 |  -0.2 | 25
-    the second word                1944 words  -0.10 | 0.87 |  -0.1 | 23
-    the third word                 1932 words  +0.82 | 1.06 |  +0.8 | 9
-    the fourth word and further   11971 words  -0.62 | 0.40 |  -1.6 | 38
+    all words but the first, dealt inside the page                  15847 words  -0.11 | 0.31 |  -0.3 | 25
+    the same, dealt inside the page and the seam                    15847 words  -0.18 | 0.22 |  -0.8 | 32
+    the second word, dealt inside the page and the place             1944 words  -1.24 | 0.46 |  -2.7 | 40
+    the third word, dealt inside the page and the place              1932 words  +0.51 | 0.61 |  +0.8 | 10
+    the fourth word and further, dealt inside the page and the place  11971 words  -0.38 | 0.38 |  -1.0 | 33
+    the second word, dealt inside the page and the seam              1944 words  -0.59 | 0.72 |  -0.8 | 32
+    the third word, dealt inside the page and the seam               1932 words  +1.44 | 0.84 |  +1.7 | 0
+    the fourth word and further, dealt inside the page and the seam  11971 words  -0.63 | 0.26 |  -2.4 | 40
 
 ##### cut carefully, hands 1
   manuscript
-    every word but the first       8248 words  +0.70 | 0.31 |  +2.2 | 0
-    the second word                1244 words  +1.31 | 1.10 |  +1.2 | 6
-    the third word                 1215 words  -0.11 | 1.08 |  -0.1 | 19
-    the fourth word and further    5789 words  +0.17 | 0.44 |  +0.4 | 12
+    all words but the first, dealt inside the page                   8248 words  +0.68 | 0.26 |  +2.6 | 0
+    the same, dealt inside the page and the seam                     8248 words  +0.43 | 0.23 |  +1.9 | 3
+    the second word, dealt inside the page and the place             1244 words  +0.06 | 0.46 |  +0.1 | 17
+    the third word, dealt inside the page and the place              1215 words  +0.43 | 0.37 |  +1.2 | 5
+    the fourth word and further, dealt inside the page and the place   5789 words  -0.16 | 0.26 |  -0.6 | 31
+    the second word, dealt inside the page and the seam              1244 words  +0.49 | 0.62 |  +0.8 | 6
+    the third word, dealt inside the page and the seam               1215 words  +0.62 | 0.54 |  +1.2 | 4
+    the fourth word and further, dealt inside the page and the seam   5789 words  -0.15 | 0.28 |  -0.6 | 28
 
 ##### cut carefully, hands 23
   manuscript
-    every word but the first      19368 words  -0.35 | 0.26 |  -1.4 | 38
-    the second word                1949 words  +1.68 | 0.81 |  +2.1 | 1
-    the third word                 1939 words  +1.03 | 1.09 |  +0.9 | 8
-    the fourth word and further   15480 words  -0.71 | 0.33 |  -2.2 | 40
+    all words but the first, dealt inside the page                  19368 words  -0.42 | 0.26 |  -1.6 | 37
+    the same, dealt inside the page and the seam                    19368 words  -0.10 | 0.18 |  -0.6 | 29
+    the second word, dealt inside the page and the place             1949 words  +0.33 | 0.59 |  +0.6 | 11
+    the third word, dealt inside the page and the place              1939 words  +0.32 | 0.72 |  +0.4 | 12
+    the fourth word and further, dealt inside the page and the place  15480 words  -0.63 | 0.33 |  -1.9 | 38
+    the second word, dealt inside the page and the seam              1949 words  +0.92 | 0.78 |  +1.2 | 5
+    the third word, dealt inside the page and the seam               1939 words  +1.95 | 0.83 |  +2.4 | 0
+    the fourth word and further, dealt inside the page and the seam  15480 words  -0.58 | 0.35 |  -1.7 | 38
 
 ##### cut loosely, hands 1
   manuscript
-    every word but the first       8647 words  +0.61 | 0.25 |  +2.5 | 0
-    the second word                1246 words  +1.99 | 0.89 |  +2.2 | 0
-    the third word                 1222 words  +1.76 | 0.93 |  +1.9 | 1
-    the fourth word and further    6179 words  +0.54 | 0.36 |  +1.5 | 4
+    all words but the first, dealt inside the page                   8647 words  +0.72 | 0.26 |  +2.8 | 0
+    the same, dealt inside the page and the seam                     8647 words  +0.15 | 0.15 |  +1.0 | 10
+    the second word, dealt inside the page and the place             1246 words  +0.09 | 0.44 |  +0.2 | 19
+    the third word, dealt inside the page and the place              1222 words  +0.00 | 0.41 |  +0.0 | 16
+    the fourth word and further, dealt inside the page and the place   6179 words  +0.51 | 0.31 |  +1.7 | 3
+    the second word, dealt inside the page and the seam              1246 words  +0.61 | 0.61 |  +1.0 | 9
+    the third word, dealt inside the page and the seam               1222 words  +0.83 | 0.52 |  +1.6 | 3
+    the fourth word and further, dealt inside the page and the seam   6179 words  +0.02 | 0.23 |  +0.1 | 17
 
 ##### cut loosely, hands 23
   manuscript
-    every word but the first      20068 words  -0.40 | 0.31 |  -1.3 | 35
-    the second word                1948 words  +2.78 | 1.11 |  +2.5 | 0
-    the third word                 1940 words  +0.38 | 1.05 |  +0.4 | 14
-    the fourth word and further   16180 words  -0.64 | 0.30 |  -2.1 | 39
+    all words but the first, dealt inside the page                  20068 words  -0.53 | 0.26 |  -2.1 | 39
+    the same, dealt inside the page and the seam                    20068 words  -0.08 | 0.22 |  -0.4 | 27
+    the second word, dealt inside the page and the place             1948 words  +1.71 | 0.65 |  +2.6 | 0
+    the third word, dealt inside the page and the place              1940 words  -0.36 | 0.79 |  -0.5 | 29
+    the fourth word and further, dealt inside the page and the place  16180 words  -0.79 | 0.26 |  -3.1 | 40
+    the second word, dealt inside the page and the seam              1948 words  +0.68 | 0.62 |  +1.1 | 7
+    the third word, dealt inside the page and the seam               1940 words  +1.43 | 0.78 |  +1.8 | 1
+    the fourth word and further, dealt inside the page and the seam  16180 words  -0.41 | 0.30 |  -1.4 | 35
 
 ##### standing words, hands 1
   manuscript
-    every word but the first       8179 words  +1.02 | 0.26 |  +3.9 | 0
-    the second word                1241 words  +1.53 | 0.73 |  +2.1 | 1
-    the third word                 1217 words  +0.25 | 0.84 |  +0.3 | 16
-    the fourth word and further    5721 words  +0.12 | 0.38 |  +0.3 | 17
+    all words but the first, dealt inside the page                   8179 words  +0.94 | 0.29 |  +3.2 | 0
+    the same, dealt inside the page and the seam                     8179 words  +0.54 | 0.16 |  +3.3 | 0
+    the second word, dealt inside the page and the place             1241 words  -0.41 | 0.43 |  -0.9 | 32
+    the third word, dealt inside the page and the place              1217 words  -0.12 | 0.77 |  -0.2 | 22
+    the fourth word and further, dealt inside the page and the place   5721 words  -0.02 | 0.31 |  -0.1 | 21
+    the second word, dealt inside the page and the seam              1241 words  +0.41 | 0.68 |  +0.6 | 13
+    the third word, dealt inside the page and the seam               1217 words  +0.51 | 0.59 |  +0.9 | 11
+    the fourth word and further, dealt inside the page and the seam   5721 words  +0.03 | 0.25 |  +0.1 | 18
   planted: a rule by the first glyph of the line in 25% of the words
-    every word but the first       8179 words  +1.10 | 0.31 |  +3.5 | 0
-    the second word                1241 words  +0.08 | 1.05 |  +0.1 | 21
-    the third word                 1217 words  +0.17 | 1.08 |  +0.2 | 16
-    the fourth word and further    5721 words  +1.82 | 0.44 |  +4.1 | 0
+    all words but the first, dealt inside the page                   8179 words  +0.89 | 0.26 |  +3.4 | 0
+    the same, dealt inside the page and the seam                     8179 words  +0.22 | 0.23 |  +1.0 | 5
+    the second word, dealt inside the page and the place             1241 words  -0.30 | 0.44 |  -0.7 | 30
+    the third word, dealt inside the page and the place              1217 words  -0.65 | 0.32 |  -2.0 | 39
+    the fourth word and further, dealt inside the page and the place   5721 words  +1.19 | 0.38 |  +3.1 | 0
+    the second word, dealt inside the page and the seam              1241 words  -0.41 | 0.71 |  -0.6 | 30
+    the third word, dealt inside the page and the seam               1217 words  -0.51 | 0.72 |  -0.7 | 32
+    the fourth word and further, dealt inside the page and the seam   5721 words  +0.97 | 0.23 |  +4.2 | 0
 
 ##### standing words, hands 23
   manuscript
-    every word but the first      17925 words  +0.05 | 0.27 |  +0.2 | 16
-    the second word                1949 words  +1.31 | 0.74 |  +1.8 | 2
-    the third word                 1936 words  +0.20 | 1.13 |  +0.2 | 19
-    the fourth word and further   14040 words  -0.37 | 0.37 |  -1.0 | 35
+    all words but the first, dealt inside the page                  17925 words  +0.09 | 0.29 |  +0.3 | 13
+    the same, dealt inside the page and the seam                    17925 words  -0.04 | 0.18 |  -0.2 | 22
+    the second word, dealt inside the page and the place             1949 words  -0.35 | 0.43 |  -0.8 | 30
+    the third word, dealt inside the page and the place              1936 words  +0.51 | 0.70 |  +0.7 | 9
+    the fourth word and further, dealt inside the page and the place  14040 words  -0.08 | 0.31 |  -0.3 | 25
+    the second word, dealt inside the page and the seam              1949 words  +0.17 | 0.72 |  +0.2 | 16
+    the third word, dealt inside the page and the seam               1936 words  +0.62 | 0.85 |  +0.7 | 11
+    the fourth word and further, dealt inside the page and the seam  14040 words  -0.26 | 0.27 |  -1.0 | 34
   planted: a rule by the first glyph of the line in 25% of the words
-    every word but the first      17925 words  +2.83 | 0.29 |  +9.8 | 0
-    the second word                1949 words  +3.49 | 1.12 |  +3.1 | 0
-    the third word                 1936 words  +1.95 | 1.25 |  +1.6 | 1
-    the fourth word and further   14040 words  +2.77 | 0.37 |  +7.5 | 0
+    all words but the first, dealt inside the page                  17925 words  +3.23 | 0.29 | +11.1 | 0
+    the same, dealt inside the page and the seam                    17925 words  +2.49 | 0.29 |  +8.6 | 0
+    the second word, dealt inside the page and the place             1949 words  +0.48 | 0.71 |  +0.7 | 9
+    the third word, dealt inside the page and the place              1936 words  +0.84 | 0.69 |  +1.2 | 3
+    the fourth word and further, dealt inside the page and the place  14040 words  +2.96 | 0.35 |  +8.4 | 0
+    the second word, dealt inside the page and the seam              1949 words  +1.48 | 0.79 |  +1.9 | 1
+    the third word, dealt inside the page and the seam               1936 words  +1.36 | 0.99 |  +1.4 | 4
+    the fourth word and further, dealt inside the page and the seam  14040 words  +2.49 | 0.32 |  +7.8 | 0

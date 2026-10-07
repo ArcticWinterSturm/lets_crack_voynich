@@ -3945,3 +3945,9 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - prstenec 3 (2,63°): 2,83° (14), 3,37° (14), 2,25° (3); značky 0,89, slova 0,88.
 - prstenec 4 (3,62°): 4,85° (4), 3,68° (6), 2,95° (25). Prstenec 2 (2,37°): značka a značka 2,15° (60).
 - → značky stojí jako slova; odstup neodliší.
+
+### Jedenáctá recenze a opravy (`docs/pozorovani/recenze_2026-10-07_c.md`; hlavní relace)
+
+- I59 druhý běh (`data/line_glyph_reach_run.txt`; první `_run_first.txt`), ruka 1, všechna slova, drží se stránka: +0,65 (0,26; +2,5; 0) / +0,51 (+2,4; 0) / +0,68 (+2,6; 0) / +0,72 (+2,8; 0) / +0,94 (+3,2; 0); drží se stránka a šev: +0,42 (+2,9; 0) / +0,37 (+2,5; 0) / +0,43 (+1,9; 3) / +0,15 (+1,0; 10) / +0,54 (+3,3; 0); druhé slovo, drží se stránka a místo: +0,08 / +0,29 / +0,06 / +0,09 / −0,41. Zasazené pravidlo ve čtvrtině slov, všechna slova: ruka 1 +0,27 (+0,9) a +0,89 (+3,4); ruce 2 a 3 +2,12 (+7,6) a +3,23 (+11,1). Ruce 2 a 3 rukopis: −0,06 / −0,11 / −0,42 / −0,53 / +0,09.
+- I60 druhý běh (`data/f57v_mark_gaps_run.txt`; první `_run_first.txt`): prstenec 2 má 68 značek, mezera 2,10° (0,65 šířky); prstenec 3 má 11 značek a 20 slov, slovo a slovo 2,83° (12), značka a slovo 3,37° (16). Užší mezera, prstenec 1: značky 0,68, slova o 2 a 3 znacích 0,70 (12), o 4 a víc 0,95 (21); prstenec 3: 0,90 / 0,88 (5) / 0,88 (15).
+- → I59 otevřené u ruky 1; I60 zúženo; I58 zúženo.

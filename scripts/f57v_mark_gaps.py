@@ -11,7 +11,9 @@ Measure   The gaps between neighbouring items of a ring, from the angles of data
           end of the ink of every item, measured on the scan): the start of the next item minus the end of
           this one, in degrees and as arc in the units of the mean width of one glyph of the ring (the width
           of the items of two glyphs and more over their number of glyphs). By what stands on the two sides:
-          word and word, mark and word, mark and mark; a mark is an item of one glyph. Rings 1 and 3 hold
+          word and word, mark and word, mark and mark; a mark is an item of one glyph (an item with a rare
+          sign of the transliteration, as `@169;v`, is one sign of the row and counts as a mark, and so does
+          `ch'`; the first run counted these as words of two glyphs). Rings 1 and 3 hold
           words and marks side by side; rings 2 and 4 hold marks (ring 4 with a few words).
 Compared  For every mark with a word or a mark on both sides: the narrower of its two gaps over the median
           gap between two words of its ring, the measure of glyph_gaps.py in the text; and the same for the
@@ -43,7 +45,7 @@ class Item:
 def main() -> None:
     rings: dict[str, list[Item]] = {}
     for row in csv.DictReader(TABLE.open(encoding="utf-8"), delimiter="\t"):
-        glyphs = len(corpus.glyphs_of(row["text"], False)) if "@" not in row["text"] else row["text"].count("@") + len(corpus.glyphs_of("".join(part.split(";", 1)[-1] for part in row["text"].split("@")[1:]), False))
+        glyphs = 1 if "@" in row["text"] else len(corpus.glyphs_of(row["text"].replace("'", ""), False))
         rings.setdefault(row["prstenec"], []).append(Item(row["text"], max(glyphs, 1), float(row["uhel_zacatku"]), float(row["uhel_konce"])))
 
     print("gaps between neighbouring items of the rings of f57v: degrees | in widths of a glyph of the ring")
@@ -65,8 +67,11 @@ def main() -> None:
                 print(f"  {kind:14} {len(found):3} gaps  median {statistics.median(found):5.2f} degrees ({statistics.median(found) / glyph:4.2f} glyphs)  from {found[0]:5.2f} to {found[-1]:5.2f}; without the widest {statistics.mean(found[:-1]) if len(found) > 1 else found[0]:5.2f} in the mean")
         if kinds["word and word"]:
             middle = statistics.median(kinds["word and word"])
-            for label, single in (("marks", True), ("words", False)):
-                narrower = sorted(min(gaps[k - 1], gaps[k]) / middle for k, item in enumerate(items) if (item.glyphs == 1) == single)
+            for label, sizes in (("marks", (1, 1)), ("words", (2, 99)), ("words of two and three glyphs", (2, 3)), ("words of four glyphs and more", (4, 99))):
+                narrower = sorted(min(gaps[k - 1], gaps[k]) / middle for k, item in enumerate(items) if sizes[0] <= item.glyphs <= sizes[1])
+                if not narrower:
+                    continue
+
                 print(f"  the narrower of the two gaps of the {label}, over the median gap between words: {len(narrower)} items, median {statistics.median(narrower):.2f}, lower quarter {narrower[len(narrower) // 4]:.2f}, at least as wide as it {sum(1 for value in narrower if value >= 1) / len(narrower):.0%}")
 
 
