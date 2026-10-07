@@ -3931,3 +3931,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - čtvrtina neznámá, správně (stránky) při 12 / 24 / 48 tisících: latina málo 0,5 (26,7) / 26,9 (100) / 64,8 (100); naplno 0,0 (51,1) / 1,1 (50,6) / 5,6 (25,4); italština málo 1,2 (26,7) / 3,9 (50,6) / 35,4 (100); naplno 0,0 (26,7) / 0,4 (25,8) / 80,1 (100).
 - rozptyl přes tři rozdělení řádků: 64,8 / 8,1 / 2,4; 80,1 / 83,6 / 53,1; 35,4 / 27,9 / 65,9; vážená míra na ladicím případu 44,0 / 23,3 / 27,3.
 - → zčásti a nespolehlivě; na rukopis nepuštěn.
+
+### Dosah prvního znaku řádku (`scripts/line_glyph_reach.py`, `data/line_glyph_reach_run.txt`; FAKTA I59; hlavní relace)
+
+- ruka 1, jak je psán: všechna +0,65 (rozptyl 0,26; +2,5; 0 ze 40), druhé slovo +1,55 (0,83; +1,9; 1), třetí −0,34, čtvrté a další +0,31 (0,29; +1,1; 4). Samostatná slova: +1,02 (+3,9; 0), +1,53, +0,25, +0,12.
+- zasazené pravidlo ve čtvrtině slov, ruka 1, jak je psán: všechna +0,79, čtvrté a další +1,31 (+3,4); samostatná slova +1,10 a +1,82 (+4,1).
+- ruce 2 a 3, jak je psán: všechna −0,15, druhé +0,23, čtvrté a další −0,80 (−2,7; 40 ze 40).
+- → řetěz přes první slovo.

@@ -1,0 +1,91 @@
+the start of a word guessed with the first glyph of the line: points above the starts dealt anew inside the page | spread of the 40 dealt | in spreads | dealt as high
+
+##### as written, hands 1
+  manuscript
+    every word but the first       7396 words  +0.65 | 0.26 |  +2.5 | 0
+    the second word                1243 words  +1.55 | 0.83 |  +1.9 | 1
+    the third word                 1209 words  -0.34 | 0.88 |  -0.4 | 21
+    the fourth word and further    4944 words  +0.31 | 0.29 |  +1.1 | 4
+  planted: a rule by the first glyph of the line in 25% of the words
+    every word but the first       7396 words  +0.79 | 0.29 |  +2.7 | 0
+    the second word                1243 words  +0.75 | 0.69 |  +1.1 | 5
+    the third word                 1209 words  -0.49 | 0.82 |  -0.6 | 28
+    the fourth word and further    4944 words  +1.31 | 0.38 |  +3.4 | 0
+
+##### as written, hands 23
+  manuscript
+    every word but the first      16000 words  -0.15 | 0.26 |  -0.6 | 27
+    the second word                1944 words  +0.23 | 1.05 |  +0.2 | 17
+    the third word                 1932 words  +0.95 | 1.05 |  +0.9 | 7
+    the fourth word and further   12124 words  -0.80 | 0.29 |  -2.7 | 40
+  planted: a rule by the first glyph of the line in 25% of the words
+    every word but the first      16000 words  +1.31 | 0.32 |  +4.2 | 0
+    the second word                1944 words  +0.93 | 1.09 |  +0.8 | 11
+    the third word                 1932 words  +2.20 | 0.95 |  +2.3 | 0
+    the fourth word and further   12124 words  +1.69 | 0.36 |  +4.6 | 0
+
+##### cleaned, hands 1
+  manuscript
+    every word but the first       7213 words  +0.49 | 0.25 |  +2.0 | 2
+    the second word                1240 words  +1.56 | 1.05 |  +1.5 | 4
+    the third word                 1202 words  +0.23 | 1.00 |  +0.2 | 15
+    the fourth word and further    4771 words  +0.58 | 0.39 |  +1.5 | 3
+
+##### cleaned, hands 23
+  manuscript
+    every word but the first      15847 words  -0.04 | 0.24 |  -0.2 | 25
+    the second word                1944 words  -0.10 | 0.87 |  -0.1 | 23
+    the third word                 1932 words  +0.82 | 1.06 |  +0.8 | 9
+    the fourth word and further   11971 words  -0.62 | 0.40 |  -1.6 | 38
+
+##### cut carefully, hands 1
+  manuscript
+    every word but the first       8248 words  +0.70 | 0.31 |  +2.2 | 0
+    the second word                1244 words  +1.31 | 1.10 |  +1.2 | 6
+    the third word                 1215 words  -0.11 | 1.08 |  -0.1 | 19
+    the fourth word and further    5789 words  +0.17 | 0.44 |  +0.4 | 12
+
+##### cut carefully, hands 23
+  manuscript
+    every word but the first      19368 words  -0.35 | 0.26 |  -1.4 | 38
+    the second word                1949 words  +1.68 | 0.81 |  +2.1 | 1
+    the third word                 1939 words  +1.03 | 1.09 |  +0.9 | 8
+    the fourth word and further   15480 words  -0.71 | 0.33 |  -2.2 | 40
+
+##### cut loosely, hands 1
+  manuscript
+    every word but the first       8647 words  +0.61 | 0.25 |  +2.5 | 0
+    the second word                1246 words  +1.99 | 0.89 |  +2.2 | 0
+    the third word                 1222 words  +1.76 | 0.93 |  +1.9 | 1
+    the fourth word and further    6179 words  +0.54 | 0.36 |  +1.5 | 4
+
+##### cut loosely, hands 23
+  manuscript
+    every word but the first      20068 words  -0.40 | 0.31 |  -1.3 | 35
+    the second word                1948 words  +2.78 | 1.11 |  +2.5 | 0
+    the third word                 1940 words  +0.38 | 1.05 |  +0.4 | 14
+    the fourth word and further   16180 words  -0.64 | 0.30 |  -2.1 | 39
+
+##### standing words, hands 1
+  manuscript
+    every word but the first       8179 words  +1.02 | 0.26 |  +3.9 | 0
+    the second word                1241 words  +1.53 | 0.73 |  +2.1 | 1
+    the third word                 1217 words  +0.25 | 0.84 |  +0.3 | 16
+    the fourth word and further    5721 words  +0.12 | 0.38 |  +0.3 | 17
+  planted: a rule by the first glyph of the line in 25% of the words
+    every word but the first       8179 words  +1.10 | 0.31 |  +3.5 | 0
+    the second word                1241 words  +0.08 | 1.05 |  +0.1 | 21
+    the third word                 1217 words  +0.17 | 1.08 |  +0.2 | 16
+    the fourth word and further    5721 words  +1.82 | 0.44 |  +4.1 | 0
+
+##### standing words, hands 23
+  manuscript
+    every word but the first      17925 words  +0.05 | 0.27 |  +0.2 | 16
+    the second word                1949 words  +1.31 | 0.74 |  +1.8 | 2
+    the third word                 1936 words  +0.20 | 1.13 |  +0.2 | 19
+    the fourth word and further   14040 words  -0.37 | 0.37 |  -1.0 | 35
+  planted: a rule by the first glyph of the line in 25% of the words
+    every word but the first      17925 words  +2.83 | 0.29 |  +9.8 | 0
+    the second word                1949 words  +3.49 | 1.12 |  +3.1 | 0
+    the third word                 1936 words  +1.95 | 1.25 |  +1.6 | 1
+    the fourth word and further   14040 words  +2.77 | 0.37 |  +7.5 | 0
