@@ -36,6 +36,8 @@ Sign v    The letter v of the transliteration (the fifth sign of the row) is cou
           found by eye), all at one scale of the script (f3r_vor_kandidati.jpg), and a table of how often
           each stands in the paragraphs of language A and how often right after a word that ends in o, as
           vor does.
+Other     FOUR_FIGURES: the leaf f85r2, a circle with four figures round its centre, cut from the scan of the
+          foldout it stands on (the scan and the box of the leaf, found by eye), made smaller (f85r2_kruh.jpg).
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/theory_page_figures.py > theory_page_figures_run.txt
@@ -68,6 +70,8 @@ SHOWN = 1100
 ROW = 17
 PLACE = 16
 DIFFERING = 9
+CENTRE_CUT = 520
+FOUR_FIGURES = (Path("scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg"), (610, 330, 3030, 3560))
 ENLARGED = 3
 SIGN = 1
 INK = 120
@@ -134,6 +138,7 @@ def main() -> None:
     cx, cy = wheel.CENTRE
     scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)).resize((SHOWN, SHOWN), Image.LANCZOS).save(FOLDER / "f57v_kolo_sken.jpg", quality=86)
     (FOLDER / "f57v_kolo_prepis.svg").write_text(drawing(items))
+    scan.crop((cx - CENTRE_CUT, cy - CENTRE_CUT, cx + CENTRE_CUT, cy + CENTRE_CUT)).save(FOLDER / "f57v_stred_sken.jpg", quality=90)
     overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items, []).save(FOLDER / "f57v_kolo_sken_s_prepisem.jpg", quality=88)
     repeated = repeated_words(items)
     overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items, links_between(repeated)).save(FOLDER / "f57v_kolo_stejna_slova.jpg", quality=88)
@@ -172,6 +177,9 @@ def main() -> None:
     print(f"V celém přepisu {len(with_v)}×: " + ", ".join(f"{page} {count}×" for page, count in by_page.most_common()) + ". Mimo f57v: " + ", ".join(locus for locus in with_v if not locus.startswith("f57v.")) + ".\n")
 
     candidate_words().save(FOLDER / "f3r_vor_kandidati.jpg", quality=92)
+    foldout, leaf_box = FOUR_FIGURES
+    other_circle = Image.open(foldout).convert("RGB").crop(leaf_box)
+    other_circle.resize((SHOWN, round(other_circle.height * SHOWN / other_circle.width)), Image.LANCZOS).save(FOLDER / "f85r2_kruh.jpg", quality=86)
     counts, after_o, share = counts_after_o(tuple(dict.fromkeys(word for word, *_ in CANDIDATES)))
     print("### Kandidáti místo vor\n")
     print("| slovo | kolikrát v podobě A | z toho hned po slově na `-o` | kolikrát by se po `-o` čekalo |")
@@ -190,6 +198,7 @@ def main() -> None:
     print()
 
     bounds = [row[quarter * ROW][1] - LEEWAY for quarter in range(len(row) // ROW)]
+    ring_by_quarters(scan, items, "prstenec4", bounds).save(FOLDER / "f57v_prstenec4_ctvrtiny.jpg", quality=90)
     print("### Stejná slova\n")
     print("| slovo | kde stojí | o kolik stupňů od sebe |")
     print("|---|---|---|")
@@ -202,10 +211,11 @@ def main() -> None:
 
     for name, title in (("prstenec1", "Prstenec 1 (vnější)"), ("prstenec3", "Prstenec 3"), ("prstenec4", "Prstenec 4 (u středu)")):
         print(f"### {title}\n")
-        print("| čtvrtina | přepis po směru hodinových ručiček |")
-        print("|---|---|")
+        print("| čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |")
+        print("|---|---|---|---|")
         for quarter, found in enumerate(quartered(items[name], bounds)):
-            print(f"| {quarter + 1}. | " + " ".join(f"**{code(text)}**" if single(text) or (name, text) in RED else code(text) for text, _, _ in found) + " |")
+            signs = sum(1 if "@" in text else len(corpus.glyphs_of(text.replace("'", ""), False)) for text, _, _ in found)
+            print(f"| {quarter + 1}. | " + " ".join(f"**{code(text)}**" if single(text) or (name, text) in RED else code(text) for text, _, _ in found) + f" | {len(found)} | {signs} |")
         print()
 
 
@@ -231,12 +241,7 @@ def unrolled(scan: Image.Image, items: dict[str, list[Item]], quarter: int) -> I
     cx, cy = wheel.CENTRE
     strips = []
     for name, outer, inner in STRIPS:
-        tall = round((outer - inner) * STRIP / (math.radians(span) * (outer + inner) / 2))
-        angle = np.radians(first + span * (np.arange(STRIP) + 0.5) / STRIP)[None, :]
-        radius = (outer - (outer - inner) * (np.arange(tall) + 0.5) / tall)[:, None]
-        across = np.clip(np.rint(cx + radius * np.sin(angle)).astype(int), 0, pixels.shape[1] - 1)
-        down = np.clip(np.rint(cy - radius * np.cos(angle)).astype(int), 0, pixels.shape[0] - 1)
-        strips.append((name, Image.fromarray(pixels[down, across])))
+        strips.append((name, straightened_strip(pixels, first, span, outer, inner)))
 
     sheet = Image.new("RGB", (STRIP, PLACES + sum(strip.height + WRITTEN for _, strip in strips)), "#ffffff")
     pen = ImageDraw.Draw(sheet)
@@ -261,6 +266,49 @@ def unrolled(scan: Image.Image, items: dict[str, list[Item]], quarter: int) -> I
             before = row[quarter * ROW + place - 1]
             gap = ((before[2] + ((item[1] - before[2]) % 360) / 2 - first) % 360) / span * STRIP
             pen.line((gap, PLACES + strips[0][1].height, gap, sheet.height), fill="#d9d9d9", width=1)
+    return sheet
+
+
+def straightened_strip(pixels: np.ndarray, first: float, span: float, outer: float, inner: float) -> Image.Image:
+    """
+    The band of the wheel between two distances from the centre, from the angle `first` over `span` degrees,
+    straightened into a strip STRIP points wide; the angle runs to the right, the outer edge is at the top.
+    """
+    cx, cy = wheel.CENTRE
+    tall = round((outer - inner) * STRIP / (math.radians(span) * (outer + inner) / 2))
+    angle = np.radians(first + span * (np.arange(STRIP) + 0.5) / STRIP)[None, :]
+    radius = (outer - (outer - inner) * (np.arange(tall) + 0.5) / tall)[:, None]
+    across = np.clip(np.rint(cx + radius * np.sin(angle)).astype(int), 0, pixels.shape[1] - 1)
+    down = np.clip(np.rint(cy - radius * np.cos(angle)).astype(int), 0, pixels.shape[0] - 1)
+    return Image.fromarray(pixels[down, across])
+
+
+def ring_by_quarters(scan: Image.Image, items: dict[str, list[Item]], name: str, bounds: list[float]) -> Image.Image:
+    """
+    One ring straightened from the scan, a strip a quarter, the four one under the other, each with the
+    number of its quarter over it and the readings of its items under it. The quarters are those of the
+    tables: an item goes with the quarter its start falls into.
+    """
+    outer, inner = next((outer, inner) for ring, outer, inner in STRIPS if ring == name)
+    pixels = np.asarray(scan)
+    letters = ImageFont.truetype(MONO, 25)
+    small = ImageFont.truetype(MONO, 17)
+    rows = []
+    for quarter, found in enumerate(quartered(items[name], bounds)):
+        span = (bounds[(quarter + 1) % len(bounds)] - bounds[quarter]) % 360
+        rows.append((bounds[quarter], span, found, straightened_strip(pixels, bounds[quarter], span, outer, inner)))
+
+    sheet = Image.new("RGB", (STRIP, sum(PLACES + strip.height + WRITTEN for *_, strip in rows)), "#ffffff")
+    pen = ImageDraw.Draw(sheet)
+    top = 0
+    for quarter, (first, span, found, strip) in enumerate(rows):
+        pen.text((6, top + PLACES / 2), f"{quarter + 1}. čtvrtina", fill="#666666", font=small, anchor="lm")
+        sheet.paste(strip, (0, top + PLACES))
+        for item in found:
+            colour = NUMBERED if "@" in item[0] else MARKED_INK if single(item[0]) or (name, item[0]) in RED else WORD_INK
+            pen.text(((middle(item) - first) % 360 / span * STRIP, top + PLACES + strip.height + WRITTEN / 2), code(item[0]).strip("`"), fill=colour, font=letters, anchor="mm")
+        top += PLACES + strip.height + WRITTEN
+
     return sheet
 
 

@@ -55,28 +55,28 @@ Slova středu a slovo vně kruhu, která stojí i v prstencích: žádné
 
 ### Prstenec 1 (vnější)
 
-| čtvrtina | přepis po směru hodinových ručiček |
-|---|---|
-| 1. | **`v`** `sa` **`l`** **`y`** `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`g`** `sos` `okey` `defo` **`f`** **`o`** |
-| 2. | `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` |
-| 3. | `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` |
-| 4. | `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
+| čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
+|---|---|---|---|
+| 1. | **`v`** `sa` **`l`** **`y`** `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`g`** `sos` `okey` `defo` **`f`** **`o`** | 18 | 44 |
+| 2. | `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` | 11 | 35 |
+| 3. | `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` | 12 | 40 |
+| 4. | `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` | 12 | 35 |
 
 ### Prstenec 3
 
-| čtvrtina | přepis po směru hodinových ručiček |
-|---|---|
-| 1. | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` |
-| 2. | `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `eeety` |
-| 3. | **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` |
-| 4. | `dal` **`172`** `daiin` `aiin` `otal` `daro` **`v`** |
+| čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
+|---|---|---|---|
+| 1. | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` | 10 | 32 |
+| 2. | `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `eeety` | 8 | 26 |
+| 3. | **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` | 6 | 20 |
+| 4. | `dal` **`172`** `daiin` `aiin` `otal` `daro` **`v`** | 7 | 20 |
 
 ### Prstenec 4 (u středu)
 
-| čtvrtina | přepis po směru hodinových ručiček |
-|---|---|
-| 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`c`** **`f`** **`s`** **`y`** **`l`** |
-| 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r`** **`a`** **`t`** **`l`** |
-| 3. | **`s`** **`d`** **`y`** `dar` `teodar` `otodal` |
-| 4. | `sheky` `oteeody` **`x`** **`s`** **`l`** **`o`** |
+| čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
+|---|---|---|---|
+| 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`c`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
+| 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r`** **`a`** **`t`** **`l`** | 11 | 12 |
+| 3. | **`s`** **`d`** **`y`** `dar` `teodar` `otodal` | 6 | 18 |
+| 4. | `sheky` `oteeody` **`x`** **`s`** **`l`** **`o`** | 6 | 15 |
 

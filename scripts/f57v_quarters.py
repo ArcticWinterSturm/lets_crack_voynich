@@ -13,7 +13,8 @@ a line from the centre through every inscription of the centre written along a r
 (f57v_kolo_cary_z_napisu.jpg; a suggestion of Indy), and a table of what the lines cross; and the lines
 that do pass through the same sign of the row in all four quarters and through the inscriptions at once
 (f57v_kolo_cary_jednim_znakem.jpg). And a line from the centre to every sign v of the wheel
-(f57v_kolo_cary_do_v.jpg), with a table of their angles. And the centre drawn as a graph of transitions
+(f57v_kolo_cary_do_v.jpg), with a table of their angles; the same for every sign written by a number
+that stands only on the wheel (f57v_kolo_cary_do_169.jpg and so on). And the centre drawn as a graph of transitions
 between the four quarters, as RemoteFox reads it (f57v_prechodovy_graf.svg), with its table.
 
 Bounds    A quarter is one repetition of the row of seventeen in ring 2. Its bound is the middle of the gap
@@ -113,6 +114,7 @@ TRIM = 12
 TRIMS = 3
 V_INKS = {"řada sedmnácti": "#e6007e", "u znaku 169": "#7b1fa2", "značka": "#00a651"}
 ON_ONE_LINE = 3
+ONLY_HERE = ("171", "169", "170", "172")
 GRAPH_SIDE = 900
 GRAPH_REACH = 300
 NODE = 64
@@ -141,8 +143,11 @@ def main() -> None:
     overlaid(wheel_square(scan), items, lines_to_one_sign(meetings[best][0], row, best)).save(FOLDER / "f57v_kolo_cary_jednim_znakem.jpg", quality=88)
     steps = transitions(bounds, rays)
     (FOLDER / "f57v_prechodovy_graf.svg").write_text(transition_graph(steps))
-    signs_v = places_of_v(items)
+    signs_v = places_of_sign(items, "v")
     overlaid(wheel_square(scan), items, lines_to_v(signs_v)).save(FOLDER / "f57v_kolo_cary_do_v.jpg", quality=88)
+    only_here = {number: places_of_sign(items, f"@{number};") for number in ONLY_HERE}
+    for number, found in only_here.items():
+        overlaid(wheel_square(scan), items, lines_to_v(found)).save(FOLDER / f"f57v_kolo_cary_do_{number}.jpg", quality=88)
 
     print("### Hranice čtvrtin\n")
     print("| čtvrtina | mezera před prvním znakem řady | hranice | šířka čtvrtiny |")
@@ -233,6 +238,15 @@ def main() -> None:
     one_line = [f"{first + 1} a {second + 1} ({abs(turn - 180):.1f}° od přímky)" for first, second, turn in pairs if abs(turn - 180) <= ON_ONE_LINE]
     print("\nNa jednom paprsku: " + ("; ".join(one_ray) or "žádná dvojice") + ".")
     print("Na jedné přímce přes střed: " + ("; ".join(one_line) or "žádná dvojice") + ".\n")
+
+    print("### Čáry ze středu do znaků psaných číslem\n")
+    print("| znak | prstenec | položka | úhel | co leží na téže loukoti v řadě |")
+    print("|---|---|---|---|---|")
+    for number, found in only_here.items():
+        for name, item, _, angle in found:
+            above = crossed_item(row, angle) if name != "prstenec2" else None
+            print(f"| {number} | {name[-1]} | {code(item)} | {angle:.1f}° | {code(above[0]) if above else '–'} |")
+    print()
 
     print("### Co hranice protíná\n")
     print("| hranice | prstenec 1 | prstenec 3 | prstenec 4 |")
@@ -619,20 +633,20 @@ def arrow(start: np.ndarray, end: np.ndarray, colour: str) -> str:
     return f'<path d="M {start[0]:.1f} {start[1]:.1f} L {back[0]:.1f} {back[1]:.1f}" fill="none" stroke="{colour}" stroke-width="5"/><polygon points="{head}" fill="{colour}"/>'
 
 
-def places_of_v(items: dict[str, list[Item]]) -> list[tuple[str, str, str, float]]:
+def places_of_sign(items: dict[str, list[Item]], sign: str) -> list[tuple[str, str, str, float]]:
     """
-    Every sign v of the wheel: its ring, the item it stands in, what kind of place that is (the row of
-    seventeen, beside the sign 169, a mark among the words) and its angle.
+    Every place where one sign stands on the wheel: its ring, the item it stands in, what kind of place that
+    is (the row of seventeen, a v beside the sign 169, a mark outside the row) and its angle.
     """
     found = []
     for name in RINGS:
         for item, start, end in items[name]:
             signs = re.findall(r"@\d+;|.", item)
-            if "v" not in signs:
+            if sign not in signs:
                 continue
 
-            kind = "u znaku 169" if "@169;" in signs else "řada sedmnácti" if name == "prstenec2" else "značka"
-            found.append((name, item, kind, (start + ((end - start) % 360) * (signs.index("v") + 0.5) / len(signs)) % 360))
+            kind = "u znaku 169" if sign == "v" and "@169;" in signs else "řada sedmnácti" if name == "prstenec2" else "značka"
+            found.append((name, item, kind, (start + ((end - start) % 360) * (signs.index(sign) + 0.5) / len(signs)) % 360))
 
     return found
 

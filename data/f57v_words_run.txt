@@ -1,0 +1,94 @@
+Různých slov na kole: 60; jen na kole 24, jinde nejvýš 5× 11, častěji 25.
+
+### Slova jen na kole
+
+| kde na kole | slova |
+|---|---|
+| prstenec 1 | `soeos`, `soefchees`, `defo`, `rkedam`, `ofol`, `ddal`, `dkals`, `pchchy`, `shkeal`, `dydas`, `sher` |
+| prstenec 3 | `okeeod`, `dkedar`, `aros`, `eeety`, `deeodal`, `daro` |
+| střed | `otodaram`, `oparairdly`, `otardaly`, `aralarar`, `okeely`, `ocfhor`, `arkaldy` |
+
+### Slova kola, která jinde stojí nejvýš 5×
+
+| slovo | kde na kole | kolikrát jinde | kde |
+|---|---|---|---|
+| `sa` | prstenec 1 | 3 | f45v.9, f77r.30, f112v.38 |
+| `sos` | prstenec 1 | 4 | f20v.2, f25v.1, f30v.7, f70v2.1 |
+| `dshdy` | prstenec 1 | 3 | f39r.11, f76r.53, f79r.11 |
+| `karody` | prstenec 1 | 1 | f105v.29 |
+| `ofchey` | prstenec 3 | 3 | f8r.9, f44r.8, f107r.38 |
+| `lkeeol` | prstenec 3 | 2 | f107r.35, f111r.8 |
+| `kedar` | prstenec 3 | 3 | f43r.7, f105v.8, f108v.17 |
+| `teodar` | prstenec 4 | 2 | f87r.12, f96v.6 |
+| `otodal` | prstenec 4 | 2 | f70v1.12, f107r.13 |
+| `olkeedal` | střed | 1 | f77v.3 |
+| `dairal` | vně kruhu | 4 | f66r.68, f67v1.27, f86v6.36, f115v.39 |
+
+### Běžná slova kola
+
+| slovo | kde na kole | kolikrát jinde | z toho v běžném textu | první v řádku | poslední v řádku |
+|---|---|---|---|---|---|
+| `daiin` | prstenec 3 | 846 | 816 | 158 (19 %) | 128 (16 %) |
+| `aiin` | prstenec 3, prstenec 4 | 501 | 459 | 0 (0 %) | 38 (8 %) |
+| `ar` | prstenec 4 | 401 | 331 | 2 (1 %) | 25 (8 %) |
+| `dar` | prstenec 4 | 322 | 286 | 37 (13 %) | 43 (15 %) |
+| `dal` | prstenec 1, prstenec 3 | 240 | 214 | 5 (2 %) | 47 (22 %) |
+| `okeey` | prstenec 1 | 183 | 159 | 12 (8 %) | 4 (3 %) |
+| `qokar` | prstenec 1 | 158 | 157 | 7 (4 %) | 3 (2 %) |
+| `okal` | prstenec 1 | 154 | 134 | 3 (2 %) | 13 (10 %) |
+| `otal` | prstenec 3 | 136 | 125 | 1 (1 %) | 11 (9 %) |
+| `saiin` | prstenec 1 | 127 | 122 | 56 (46 %) | 9 (7 %) |
+| `oty` | prstenec 1 | 117 | 103 | 3 (3 %) | 25 (24 %) |
+| `sar` | prstenec 1 | 80 | 69 | 30 (43 %) | 12 (17 %) |
+| `okey` | prstenec 1 | 64 | 55 | 2 (4 %) | 4 (7 %) |
+| `otey` | prstenec 1, prstenec 3 | 58 | 43 | 0 (0 %) | 1 (2 %) |
+| `chedaiin` | prstenec 3 | 38 | 33 | 1 (3 %) | 2 (6 %) |
+| `sheky` | prstenec 4 | 33 | 31 | 0 (0 %) | 1 (3 %) |
+| `daiir` | prstenec 1 | 24 | 17 | 7 (41 %) | 1 (6 %) |
+| `yty` | prstenec 1 | 22 | 20 | 2 (10 %) | 3 (15 %) |
+| `tchor` | prstenec 3 | 21 | 21 | 12 (57 %) | 0 (0 %) |
+| `okees` | prstenec 1 | 18 | 9 | 1 (11 %) | 0 (0 %) |
+| `opaiin` | prstenec 1 | 15 | 9 | 0 (0 %) | 1 (11 %) |
+| `shes` | prstenec 3 | 13 | 5 | 0 (0 %) | 1 (20 %) |
+| `oteeody` | prstenec 4 | 12 | 7 | 0 (0 %) | 0 (0 %) |
+| `daram` | prstenec 1 | 8 | 7 | 0 (0 %) | 5 (71 %) |
+| `okear` | střed | 8 | 6 | 0 (0 %) | 2 (33 %) |
+
+První v řádku je v běžném textu 12 % slov a poslední stejně tolik.
+
+### Kde stojí dairal
+
+| kde | druh textu | poloha v řádku | začíná tím řádkem odstavec? |
+|---|---|---|---|
+| f57v | slovo vně kola | samo | – |
+| f66r.68 | běžný text | 10. slovo z 12 | ne |
+| f67v1.27 | text po paprsku | 3. slovo z 3 | ne |
+| f86v6.36 | běžný text | 1. slovo z 10 | ne |
+| f115v.39 | běžný text | 1. slovo z 9 | ne |
+
+### Začátek řádku u příbuzných slov
+
+| slovo | v běžném textu | první v řádku |
+|---|---|---|
+| `air` | 64 | 0 (0 %) |
+| `dair` | 93 | 26 (28 %) |
+| `sair` | 26 | 12 (46 %) |
+| `airal` | 2 | 0 (0 %) |
+| `dairal` | 3 | 2 (67 %) |
+
+### Stránky se vzácnými slovy kola
+
+Vzácné slovo kola stojí jinde nejvýš 20×; je jich 17 a dělají 0,26 % slov textu.
+
+| stránka | oddíl | vzácná slova kola na ní | kolikrát | čekalo by se | tolik nebo víc náhodou |
+|---|---|---|---|---|---|
+| f68v1 | astronomie | `shes` 5× | 5 | 0,3 | 0,0 % |
+| f85r2 | kosmologie | `opaiin` 2×, `okees` 2× | 4 | 0,4 | 0,1 % |
+| f70v1 | zodiak | `oteeody`, `shes`, `otodal` | 3 | 0,2 | 0,2 % |
+| f73r | zodiak | `opaiin` 2×, `okees` | 3 | 0,3 | 0,2 % |
+| f70v2 | zodiak | `oteeody`, `sos`, `okees` | 3 | 0,3 | 0,5 % |
+| f68r1 | astronomie | `daram`, `okear` | 2 | 0,2 | 1,3 % |
+| f66r | text | `shes`, `dairal`, `okees` | 3 | 0,9 | 6,5 % |
+| f67v1 | astronomie | `dairal` | 1 | 0,2 | 17,5 % |
+| f115v | recepty | `dairal` | 1 | 1,1 | 65,9 % |
+| f86v6 | text | `dairal` | 1 | 1,3 | 72,4 % |
