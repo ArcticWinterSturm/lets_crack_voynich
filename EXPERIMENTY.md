@@ -3197,3 +3197,10 @@ Na čem jsme se spálili a co je dobré vědět, než se něco přeměří:
 - Model s volnými parametry si najde rytmus stavby slova a vydává ho za jazyk (útok `parts_hmm.py`, první běh): útok vždy s kalibrací a s kontrolou na textu bez obsahu.
 - Wikimedia API vrací 429: jen s User-Agentem, po jednom, s pauzami.
 - `.venv` se mezi stroji nepřenáší (Syncthing): `uv run` ho na novém stroji vytvoří znovu.
+- Sloupec `letter` korpusu (znak navíc před řádkem) je prázdný u lokusů o jednom slově, protože pravidlo se počítá jen z delších řádků. Prázdno tam neznamená „znak navíc nemá“ (I48, noc na 7. 10. 2026: „1 z 29“ nebylo měření).
+- Nula pro podmnožinu se rozdává uvnitř té podmnožiny. Rozdat přes celý text a pak vybrat druhá slova řádku dá falešný rozdíl, protože druhé slovo má jiné začátky než zbytek řádku (I59, první běh).
+- „Rozdíl proti textu rozdanému znovu“ není zisk hádání. Stav s mnoha hodnotami (stránka) hádání samo zhorší a číslo jen říká, že stav nese něco, co vyváží řídké počty; a nula, která ruší všechno, připíše stavu i to, co má společného se stránkou nebo rukou (I57).
+- Poměr šancí není poměr četností: „0,10“ u začátku `o` po `-o` je čtyřikrát řidčeji, ne desetkrát (I47).
+- Jeden běh lamače na jednom rozdělení řádků kolísá o desítky procentních bodů (I58); stejně tak jedno rozdání zasazené kontroly o polovinu (I50, I51). Kontrolu aspoň třikrát.
+- Zasazená kontrola se srovnává s náhodnými děleními téhož zasazeného textu, ne jen s pár jmenovanými špatnými (I50, I51).
+- Než se něco změří, přečíst pozorování k témuž listu: mezery značek na kole stály v `docs/pozorovani/f57v_kotouc.md` od 2. 10. (I60).
