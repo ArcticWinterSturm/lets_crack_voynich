@@ -1,0 +1,49 @@
+the ending of a word guessed on lines not learned from: share right | (a) the commonest ending, (b) by the last glyph before, (c) by the word without its ending, (d) by both | the share of words whose rest with that last glyph was seen in the learned lines
+
+##### written, hands 23: 18335 pairs of neighbouring words, with an ending 92.3%
+  manuscript                                                                   (a) 14.4%  (b) 14.9%  (c) 35.3%  (d) 33.7% | seen 87.5%
+  planted: endings dealt anew (nothing to find)                                (a) 14.4%  (b) 14.7%  (c) 34.9%  (d) 33.5% | seen 87.5%
+  planted: the ending set by the rest and the last glyph before, in all words  (a) 13.4%  (b) 22.9%  (c) 57.7%  (d) 90.4% | seen 87.5%
+  planted: the same rule in half of the words                                  (a) 13.2%  (b) 17.0%  (c) 42.5%  (d) 55.5% | seen 87.5%
+
+##### written, hands 1: 8347 pairs of neighbouring words, with an ending 83.6%
+  manuscript                                                                   (a) 18.4%  (b) 19.7%  (c) 40.3%  (d) 38.3% | seen 78.1%
+  planted: endings dealt anew (nothing to find)                                (a) 18.4%  (b) 18.3%  (c) 41.1%  (d) 38.5% | seen 78.1%
+  planted: the ending set by the rest and the last glyph before, in all words  (a) 19.6%  (b) 23.9%  (c) 50.9%  (d) 83.8% | seen 78.1%
+  planted: the same rule in half of the words                                  (a) 17.3%  (b) 21.1%  (c) 46.3%  (d) 56.4% | seen 78.1%
+
+##### clean, hands 23: 18126 pairs of neighbouring words, with an ending 92.6%
+  manuscript                                                                   (a) 14.6%  (b) 14.9%  (c) 35.2%  (d) 33.6% | seen 88.2%
+
+##### clean, hands 1: 8118 pairs of neighbouring words, with an ending 84.5%
+  manuscript                                                                   (a) 18.2%  (b) 19.9%  (c) 40.3%  (d) 38.5% | seen 80.0%
+
+##### careful, hands 23: 18652 pairs of neighbouring words, with an ending 88.5%
+  manuscript                                                                   (a) 11.1%  (b) 14.0%  (c) 40.7%  (d) 40.0% | seen 92.3%
+
+##### careful, hands 1: 8887 pairs of neighbouring words, with an ending 80.3%
+  manuscript                                                                   (a) 19.7%  (b) 20.2%  (c) 44.6%  (d) 43.2% | seen 86.8%
+
+##### loose, hands 23: 19813 pairs of neighbouring words, with an ending 83.9%
+  manuscript                                                                   (a) 16.1%  (b) 18.5%  (c) 41.1%  (d) 41.3% | seen 94.0%
+
+##### loose, hands 1: 9016 pairs of neighbouring words, with an ending 76.0%
+  manuscript                                                                   (a) 24.0%  (b) 24.9%  (c) 42.5%  (d) 41.5% | seen 89.2%
+
+##### standing, hands 23: 19101 pairs of neighbouring words, with an ending 90.1%
+  manuscript                                                                   (a) 13.3%  (b) 14.7%  (c) 37.3%  (d) 35.9% | seen 93.6%
+  planted: endings dealt anew (nothing to find)                                (a) 13.3%  (b) 14.1%  (c) 36.9%  (d) 35.6% | seen 93.6%
+  planted: the ending set by the rest and the last glyph before, in all words  (a) 14.7%  (b) 23.0%  (c) 71.7%  (d) 95.6% | seen 93.6%
+  planted: the same rule in half of the words                                  (a) 15.1%  (b) 17.3%  (c) 48.3%  (d) 59.7% | seen 93.6%
+
+##### standing, hands 1: 8762 pairs of neighbouring words, with an ending 81.1%
+  manuscript                                                                   (a) 18.9%  (b) 19.2%  (c) 42.2%  (d) 40.5% | seen 87.6%
+  planted: endings dealt anew (nothing to find)                                (a) 18.9%  (b) 19.1%  (c) 42.2%  (d) 40.3% | seen 87.6%
+  planted: the ending set by the rest and the last glyph before, in all words  (a) 22.1%  (b) 28.2%  (c) 56.4%  (d) 93.2% | seen 87.6%
+  planted: the same rule in half of the words                                  (a) 22.3%  (b) 24.4%  (c) 45.9%  (d) 61.0% | seen 87.6%
+
+##### bucket, hands 23: 18979 pairs of neighbouring words, with an ending 90.9%
+  manuscript                                                                   (a) 14.2%  (b) 14.8%  (c) 36.3%  (d) 34.6% | seen 89.6%
+
+##### bucket, hands 1: 8575 pairs of neighbouring words, with an ending 84.0%
+  manuscript                                                                   (a) 19.1%  (b) 20.5%  (c) 40.5%  (d) 38.5% | seen 81.9%

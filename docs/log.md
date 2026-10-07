@@ -3906,3 +3906,9 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - ruka 1 (8 574 dvojic): 53,5 / 68,5 / 68,8, viděno 73,7 %; rozdané znovu 68,3 / 67,3; pravidlo ve všech 75,7 / 90,5; v polovině 72,0 / 75,5.
 - samostatná slova, ruce 2 a 3: 49,7 / 63,1 / 70,3; pravidlo 75,8 / 96,6; polovina 68,3 / 76,2.
 - → začátek není plně daný; ruka 1 skoro vůbec.
+
+### Koncovka podle slova bez koncovky a konce předchozího slova (`scripts/ending_given_state.py`, `data/ending_given_state_run.txt`; FAKTA I56; hlavní relace)
+
+- ruce 2 a 3, jak je psán (18 335 dvojic): (a) 14,4 %, (b) 14,9 %, (c) 35,3 %, (d) 33,7 %; rozdané znovu 34,9 / 33,5; pravidlo ve všech 57,7 / 90,4; v polovině 42,5 / 55,5.
+- ruka 1 (8 347 dvojic): 18,4 / 19,7 / 40,3 / 38,3; rozdané znovu 41,1 / 38,5; pravidlo 50,9 / 83,8.
+- → předchozí slovo nepřidá nic; zbytek slova určuje třetinu.

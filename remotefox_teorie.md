@@ -43,7 +43,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | řádek nezačíná stejným znakem jako řádek nad ním | stejný první znak pod sebou 230krát místo 434, u všech tří rukou | I46 |
 | začátek chybí tam, kde by zdvojil znak před sebou | `o` po slově na `-o` čtyřikrát řidčeji (28 z 227 místo 117), `s` po `-s` skoro nikdy (1 ze 157); u všech rukou | I47 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
-| koncovku vyrábí pravidlo z kořene | koncovka je z velké části daná jádrem slova: 0,83 až 0,87 bitu z 2,2; předchozí slovo ji neřídí | G10, G2 |
+| koncovku nenastavuje stav z předchozího slova | konec předchozího slova o koncovce nepřidá nic (33,7 % proti 33,5 % po rozdání znovu), jak teorie čeká | I56, G2 |
 | čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
 
 ## Co to nepodporuje
@@ -54,6 +54,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
 | kolo stránky jako jednoduché dělení stránek do pár skupin vidět není | stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech, druh stránky, složka: u rukou 2 a 3 −0,2 až +1,7 odchylky, náhodná dělení −1,6 až +1,9; kolo o čtyřech polohách by dalo +5,4 až +8,1 bez nulových slov a +2,0 až +5,5 se čtvrtinou (dvakrát ze šesti nerozeznatelné od náhodného dělení). Kolo o dvou, pěti a devíti polohách (líc a rub, druh stránky, složka) by test bez nulových slov poznal taky, se čtvrtinou jen někdy | I50 |
 | vymyšlený znak není „znak navíc“ | vyhýbání patří prvnímu znaku řádku jako takovému, i u řádků bez znaku navíc; znak navíc sám se vyhýbá jen slabě a nejde v pořadí řady | I46, A23 |
+| pravidlo, které by z kořene dělalo koncovku, v textu není | ze slova bez koncovky jde uhodnout jen třetina koncovek (35 až 41 %; jádro říká 0,83 až 0,87 bitu z 2,2); týž kořen bere víc koncovek | I56, G10 |
 | začátek slova není jen ozdoba podle stavu z předchozího slova | ze zbytku slova a konce předchozího slova jde u rukou 2 a 3 uhodnout 69 % začátků, plné pravidlo by dalo 94 %, zbytek slova sám 63 %; u ruky 1 konec předchozího slova nepřidá nic (68,5 → 68,8 %) | I55 |
 | zdvojení nevysvětlí celý šev | pro `y` platí jen u ruky 1, pro `d` nestále; stejně silná vyhýbání jsou i bez zdvojení (`d` po `-r`) | I47 |
 | šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
