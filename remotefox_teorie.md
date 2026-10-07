@@ -2,11 +2,21 @@
 
 > !! **Text je šifra psaná jednoduchou pomůckou z otočných kol. Co slovo znamená, záleží na tom, jak jsou kola zrovna nastavená, a nastavení se bere z toho, co je už na stránce napsané.** Kolo na f57v je popis té pomůcky.
 
-Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou ve spisu [Kolo a značky](ZNACKY.md). Kolo si jde osahat: [prstenci f57v se dá točit](tools/f57v_kolo/index.html).
+Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou ve spisu [Kolo a značky](ZNACKY.md). Kolo je hned pod tímhle odstavcem, na skenu i v přepisu.
+
+## Kolo na f57v
+
+![Kolo na f57v, přepis do latinky](images/teorie/f57v_kolo_prepis.svg)
+
+![Kolo na f57v, sken s latinkou nad každým slovem](images/teorie/f57v_kolo_sken_s_prepisem.jpg)
+
+Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně každého prstence, nad slovem, ke kterému patří, a u nápisů ve středu vedle nich (značky červeně, slova modře, čtyři znaky, které přepis vede jen pod číslem, fialově). Čtyři prstence kolem středu se čtyřmi postavami, čte se po směru hodinových ručiček. V tabulkách níž je číslo (169v, 170, 171, 172) vzácný znak, který v latinkovém přepisu nemá písmeno. Vlevo nahoře stojí vně kruhu jediné slovo, `dairal`.
+
+> !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) · [čtyři znaky, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#ctyri-znaky-ktere-jsou-v-celem-rukopisu-jen-tady) · [prstence 1 a 3](remotefox_analyza_kola.md#prstence-1-a-3-pravidla-prepisu) · [nápisy ve středu](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [list naproti, f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r)
 
 ## Co si myslím
 
-**Postup psaní:**
+### Postup psaní
 
 1. Na začátku řádku si vymysli znak, jiný než na začátku řádku nad ním, a zapiš ho.
 2. Nastav jím kola. K tomu je ještě jedno kolo na arch nebo stránku, nebo je to čtvrtina těch kol.
@@ -15,7 +25,7 @@ Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podp
 5. Pravidlo, jehož ukázka je ve třetím prstenci kola, vyrobí ke kořenu koncovku.
 6. Zapiš, pootoč kolem o kousek, pokračuj. Na konci řádku reset.
 
-**Proč tomu věřím:**
+### Proč tomu věřím
 
 - **Popisky.** Stejný popisek stojí u úplně různých věcí. Něco se tedy nastavuje po stránkách a stejný zápis pak znamená jinde něco jiného. Popisek je normální slovo se znakem nastavení na začátku.
 - **Bylo to primitivní.** Žádná matematika, žádné velké tabulky. Pět různých písařů u svíčky zvládlo tak pět kroků.
@@ -23,13 +33,27 @@ Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podp
 - **Šifra není rozvláčná.** Slabika nebo slovo na slovo, jinak by jednoslovné popisky nic neříkaly.
 - **Statistiky to neuvidí.** Řádků se stejným znakem je na stránce málo a druhé kolo to po stránkách zamíchá.
 
-**Jak čtu list s kolem:**
+### Jak čtu list s kolem
 
 - Je to návod, možná jen popis principu. Nikdo nekreslí kružítkem něco zbytečného.
-- Druhý a čtvrtý prstenec jsou znaky, tedy to, čím se točí. První a třetí jsou text: pokyny nebo ukázky.
+- Druhý a čtvrtý prstenec jsou znaky, tedy to, čím se točí. První a třetí jsou text, a jsou jedna věc: sada pravidel přepisu, která se nevešla do jednoho prstence. Do šifrování samy nevstupují, říkají, jak přepisovat.
+- Slovo `dairal` vně kruhu je začátek.
 - Na kole je jen omezená sada znaků, a jsou to znaky nastavení. Zbytek písma vzniká až transpozicí.
 - Dvojice před slovem jsou dvě samostatné věci (`o d`, ne `od`). `o d okeeod` a `l o lkeeol` ukazují, jak se slovo skládá.
 - Střed je obrázek slova „transpozice“: úprava slova samého, ne přehazování slov.
+
+## Co je z toho vidět v tvarech slov
+
+V tvarech slov mají stopu dva kroky: konec slova nastavuje začátek dalšího (+7 bodů u rukou 2 a 3), a stránka posouvá, které koncovky se píšou. Začátek ale není jen ozdoba podle předchozího slova, zbytek slova o něm říká víc. Koncovku neurčí ani zbytek slova (uhodnout jde třetina), ani předchozí slovo.
+
+| krok | co je v textu vidět | kde |
+|---|---|---|
+| začátek slova podle slova před ním | ano, zčásti: ze zbytku slova jde uhodnout 63 % začátků, s koncem předchozího slova 69 %; pravidlo, které by začátek určovalo celý, by dalo 94 %. U ruky 1 slaběji | I55, I57 |
+| koncovka z kořene podle pravidla | ne takhle: ze slova bez koncovky jde uhodnout třetina koncovek, týž kořen bere víc koncovek; předchozí slovo nepřidá nic | I56 |
+| stránka nebo arch něco nastavuje | stránka posouvá, které koncovky se píšou (+4 body); u začátků je rozdíl mezi stránkami hlavně rozdíl rukou | I57 |
+| znak na začátku řádku nastavuje řádek | u rukou 2 a 3 v tvarech slov nic; u ruky 1 slabá stopa přes celý řádek, otevřené | I57, I59 |
+
+Čísla jsou z hádání části slova na řádcích, ze kterých se neučilo; „body“ jsou rozdíl proti textu, kde je ta část slova rozdaná znovu. Stav, který by měnil význam slova a tvar nechal, tímhle vidět není.
 
 ## Co to podporuje
 

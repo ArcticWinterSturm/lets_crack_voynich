@@ -1,9 +1,9 @@
 gaps between neighbouring items of the rings of f57v: degrees | in widths of a glyph of the ring
 
-##### ring 1: 54 items, 33 of two glyphs and more, 21 marks; mean width of a glyph 1.63 degrees
+##### ring 1: 54 items, 33 of two glyphs and more, 21 marks; mean width of a glyph 1.64 degrees
   word and word   21 gaps  median  2.00 degrees (1.22 glyphs)  from  0.65 to  4.45; without the widest  2.07 in the mean
-  mark and word   24 gaps  median  2.07 degrees (1.27 glyphs)  from  0.15 to  3.35; without the widest  1.88 in the mean
-  mark and mark    9 gaps  median  1.40 degrees (0.86 glyphs)  from  0.30 to  2.30; without the widest  1.22 in the mean
+  mark and word   24 gaps  median  2.07 degrees (1.26 glyphs)  from  0.15 to  3.35; without the widest  1.91 in the mean
+  mark and mark    9 gaps  median  1.40 degrees (0.85 glyphs)  from  0.30 to  2.30; without the widest  1.16 in the mean
   the narrower of the two gaps of the marks, over the median gap between words: 21 items, median 0.68, lower quarter 0.53, at least as wide as it 10%
   the narrower of the two gaps of the words, over the median gap between words: 33 items, median 0.90, lower quarter 0.55, at least as wide as it 30%
   the narrower of the two gaps of the words of two and three glyphs, over the median gap between words: 12 items, median 0.70, lower quarter 0.38, at least as wide as it 8%

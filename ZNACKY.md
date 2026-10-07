@@ -1189,7 +1189,7 @@ Otázka, která po dvou recenzích zbyla u zápisu výš (I45): osamělý znak b
 
 | prstenec | slovo a slovo | značka a slovo | značka a značka |
 |---|---|---|---|
-| 1 (33 slov, 21 značek) | 2,00° (1,22 šířky znaku), 21 mezer | 2,07° (1,27), 24 mezer | 1,40° (0,86), 9 mezer |
+| 1 (33 slov, 21 značek) | 2,00° (1,22 šířky znaku), 21 mezer | 2,07° (1,26), 24 mezer | 1,40° (0,85), 9 mezer |
 | 3 (20 slov, 11 značek) | 2,83° (1,07), 12 mezer | 3,37° (1,27), 16 mezer | 2,25° (0,85), 3 mezery |
 | 4 (7 slov, 28 značek) | 4,85° (1,34), 4 mezery | 3,68° (1,01), 6 mezer | 2,95° (0,81), 25 mezer |
 | 2 (řada, 68 značek) | | | 2,10° (0,65), 68 mezer |

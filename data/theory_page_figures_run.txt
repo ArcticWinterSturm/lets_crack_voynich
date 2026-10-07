@@ -1,0 +1,70 @@
+### Prstence 2 a 4
+
+**1. čtvrtina**
+
+| místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **prstenec 2** | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` | `169v` | `t` | `r` | `170` | `171` | `y` | `c` | `172` |
+| **prstenec 4** | `v` | `l` |  | `r` | `m` |  | `aiin` |  |  | `d` | `170` | `c` | `f` | `s` | `y` | `l` |  |
+
+**2. čtvrtina**
+
+| místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **prstenec 2** | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` | `169v` | `t` | `r` | `170` | `171` | `y` | `c` | `172` |
+| **prstenec 4** | `k` |  | `x` | `l` |  | `r` |  | `171` |  | `ar` |  | `o` | `r` | `a` | `t` | `l` |  |
+
+**3. čtvrtina**
+
+| místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **prstenec 2** | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `p` | `169v` | `t` | `r` | `170` | `171` | `y` | `c` | `172` |
+| **prstenec 4** | `s` |  | `d` |  | `y` |  | `dar` |  |  |  | `teodar` |  |  |  |  | `otodal` |  |
+
+**4. čtvrtina**
+
+| místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **prstenec 2** | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `p` | `169v` | `t` | `r` | `170` | `171` | `y` | `c` | `172` |
+| **prstenec 4** |  |  |  |  | `sheky` |  |  |  |  | `oteeody` |  | `x` |  | `s` `l` |  |  | `o` |
+
+### Číslované znaky
+
+| znak | číslo v přepisu | kolikrát v celém rukopisu | kde |
+|---|---|---|---|
+| ![znak 169](images/teorie/znak_169.jpg) | 169 | 5 | f57v 4×, f66r 1× |
+| ![znak 170](images/teorie/znak_170.jpg) | 170 | 5 | f57v 5× |
+| ![znak 171](images/teorie/znak_171.jpg) | 171 | 5 | f57v 5× |
+| ![znak 172](images/teorie/znak_172.jpg) | 172 | 6 | f57v 5×, f66r 1× |
+
+### Střed
+
+| nápis | jak je psaný | kde (hodiny) |
+|---|---|---|
+| `otodaram` | obloukem kolem postavy | 2 |
+| `oparairdly` | obloukem kolem postavy | mezi 4 a 5 |
+| `olkeedal` | obloukem kolem postavy | 7 |
+| `otardaly` | obloukem kolem postavy | mezi 9 a 10 |
+| `aralarar` | paprskem od středu ven | 2 |
+| `okeely` | paprskem od středu ven | mezi 4 a 5 |
+| `ocfhor okear` | paprskem od středu ven | mezi 7 a 8 |
+| `arkaldy` | paprskem od středu ven | 11 |
+
+### Prstenec 1 (vnější)
+
+| čtvrtina | přepis po směru hodinových ručiček |
+|---|---|
+| 1. | **`v`** `sa` **`l`** **`y`** `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`g`** `sos` `okey` `defo` **`f`** **`o`** |
+| 2. | `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` |
+| 3. | `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` |
+| 4. | `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
+
+### Prstenec 3
+
+| čtvrtina | přepis po směru hodinových ručiček |
+|---|---|
+| 1. | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` |
+| 2. | `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `eeety` |
+| 3. | **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` |
+| 4. | `dal` **`172`** `daiin` `aiin` `otal` `daro` **`v`** |
+

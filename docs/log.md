@@ -3951,3 +3951,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - I59 druhý běh (`data/line_glyph_reach_run.txt`; první `_run_first.txt`), ruka 1, všechna slova, drží se stránka: +0,65 (0,26; +2,5; 0) / +0,51 (+2,4; 0) / +0,68 (+2,6; 0) / +0,72 (+2,8; 0) / +0,94 (+3,2; 0); drží se stránka a šev: +0,42 (+2,9; 0) / +0,37 (+2,5; 0) / +0,43 (+1,9; 3) / +0,15 (+1,0; 10) / +0,54 (+3,3; 0); druhé slovo, drží se stránka a místo: +0,08 / +0,29 / +0,06 / +0,09 / −0,41. Zasazené pravidlo ve čtvrtině slov, všechna slova: ruka 1 +0,27 (+0,9) a +0,89 (+3,4); ruce 2 a 3 +2,12 (+7,6) a +3,23 (+11,1). Ruce 2 a 3 rukopis: −0,06 / −0,11 / −0,42 / −0,53 / +0,09.
 - I60 druhý běh (`data/f57v_mark_gaps_run.txt`; první `_run_first.txt`): prstenec 2 má 68 značek, mezera 2,10° (0,65 šířky); prstenec 3 má 11 značek a 20 slov, slovo a slovo 2,83° (12), značka a slovo 3,37° (16). Užší mezera, prstenec 1: značky 0,68, slova o 2 a 3 znacích 0,70 (12), o 4 a víc 0,95 (21); prstenec 3: 0,90 / 0,88 (5) / 0,88 (15).
 - → I59 otevřené u ruky 1; I60 zúženo; I58 zúženo.
+
+### Kolo a přepis prstenců na stránce teorie (`scripts/theory_page_figures.py`, `data/theory_page_figures_run.txt`; hlavní relace)
+
+- `images/teorie/f57v_kolo_sken.jpg` (výřez skenu kolem středu, 1 100 bodů), `images/teorie/f57v_kolo_prepis.svg` (vrstvy otočného kola v jednom nákresu).
+- prstenec 4 pod prstencem 2: položka jde pod znak, jehož střed je jejímu středu nejblíž; prstence 1 a 3 po čtvrtinách řady, položka začínající do 4° před čtvrtinou patří k ní.
+- čtení RemoteFox: prstence 1 a 3 jsou sada pravidel přepisu, `dairal` je začátek; neměřeno.
+- oprava `data/f57v_prstence.tsv`, prstenec 1, položky 10 až 12 (našel RemoteFox na obrázku s latinkou): koncový háček slova `soefchees` (6,0° až 8,25°) byl veden jako značka `l` a obě značky `l` a `g` dohromady jako `g`. Nově `soefchees` 357,75 až 8,40; `l` 9,45 až 11,10; `g` 11,60 až 13,90. I60 se pohnulo o setinu (šířky 1,26 a 0,85 znaku místo 1,27 a 0,86), mediány mezer stejné. Kontrola všech 188 položek proti inkoustu: u 184 padá hranice do mezery.
