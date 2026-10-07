@@ -42,6 +42,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - Hledat dělení archů do skupin bez hádání se nepovedlo (I52): zkouška na půlce textu nepotvrdí ani pravé dělení zasazeného kola a hledání ho najde nanejvýš zčásti. Nerozhodnuto; ověřit jde dělení řečené předem.
 - Začátek slova není plně daný koncem předchozího slova a zbytkem slova: u rukou 2 a 3 jde tak uhodnout 69 % začátků (plné pravidlo by dalo 94 %, zbytek slova sám dá 63 %), u ruky 1 konec předchozího slova nepřidá nic (I55).
 - Koncovku neurčuje zbytek slova (uhodnout jde 35 %) ani konec předchozího slova (nepřidá nic) (I56).
+- Z devíti stavů, které jdou z textu přečíst, říká o začátku slova něco jen předchozí slovo (+7 bodů) a stránka (+3 až +5), o koncovce jen stránka (+4); první znak řádku, místo v řádku a líc nebo rub nic (I57).
 - Šev není jedno rozdělení začátků posunuté po kruhu (I43).
 - „Znak, který si písař vymyslí proti řádku nad sebou“ není znak, který korpus odděluje jako přidaný navíc: vyhýbání znaku nad sebou patří prvnímu znaku řádku jako takovému (I46).
 - Dvě třetiny osamělých znaků běžného textu visí na skenech na sousedním slově (nejistá mezera je úzká jako mezera uvnitř slova). Třetina stojí zvlášť, ale jen tak jako obyčejné slovo (užší z obou mezer 0,75 střední mezery řádku, u slov 0,82); zvláštní odstup jako značky na kole nemá žádná (I45, po recenzi zúženo a doměřeno).
@@ -399,6 +400,7 @@ Znak přidaný navíc před první slovo řádku je vlastní téma. Popsaný je 
 | Vyhýbá se začátek řádku řádku nad sebou i na korpusu, a která jeho část? | Ano, silně a u všech rukou: stejný první znak pod sebou 230krát místo 434 (−11,4 odchylky). Patří to prvnímu znaku řádku jako takovému: řádky bez znaku navíc −10,5, znak navíc sám jen −2,1, a to, jestli řádek znak navíc má, se nestřídá. | I46 | [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast) |
 | Je začátek slova plně daný koncem předchozího slova a zbytkem slova (krok 2 teorie)? | Ne. Ruce 2 a 3: podle zbytku 62,7 %, se koncem předchozího slova 68,7 % správně uhodnutých začátků (po řezech až 72,2 %); ruka 1: 68,5 → 68,8 % | zasazené pravidlo ve všech slovech 94,0 %, v polovině slov 72,7 %, začátky rozdané znovu 61,2 %; hádá se nejčastější začátek; stav jen poslední znak; bez recenze | I55 | [zápis](#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova) |
 | Je koncovka daná slovem bez koncovky a koncem předchozího slova? | Ne. Ruce 2 a 3: podle slova bez koncovky 35,3 % správně, s koncem předchozího slova 33,7 %; ruka 1: 40,3 → 38,3 %. Předchozí slovo nepřidá nic | koncovky rozdané znovu 34,9 → 33,5 %; zasazené pravidlo 90,4 %, v polovině slov 55,5 %; hádá se nejčastější koncovka; bez recenze | I56 | [zápis](#je-koncovka-slova-dana-zbytkem-slova-a-stavem) |
+| Který z devíti stavů (z předchozího slova, z řádku, ze stránky) říká něco o začátku a koncovce téhož zbytku slova? | Začátek: poslední znak předchozího slova +7,2 bodu, stránka +3,5; koncovka: jen stránka +3,9. První znak řádku +0,2 až +0,9, místo v řádku a líc nebo rub do +0,8 | proti textu s částmi rozdanými znovu (pětkrát); hádá se nejčastější tvar; stav měnící význam, ne tvar, míra nevidí; bez recenze | I57 | [zápis](#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova) |
 | Střídá se první znak řádku pod sebou? | Ano, a se směrem: stejný znak pod sebou 267krát místo čekaných 492, `q` nad `ch` 37krát a obráceně 12krát, `y` nad `d` 58krát a obráceně 33krát; nesouměrnost 130 proti 77 ± 10 (0 z 1 000 zamíchání). Pevný cyklus to není. U oddělených znaků navíc tohle střídání není, patří tedy začátkům slov, ne značce. | E20 | [zápis](#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
 | Čím řádek začíná? | První slovo řádku má začátek nebo vysoký znak v 84 % případů, uvnitř řádku v 60 %, u všech rukou stejně. Nový jev to není: celý přebytek dělají `d`, `y`, `s`, tedy tatáž čtvrtina řádků se znakem navíc spočítaná jinak (`q` a `o` je na začátku řádku míň než uvnitř). Řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe. | A25 | [zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym) |
 | Začíná se za kresbou znovu jako na začátku řádku? | Skoro. Na `d`, `y`, `s` začíná 47,9 % prvních slov řádku, 41,7 % prvních slov za kresbou uprostřed řádku (750 slov), 15,9 % slov uvnitř týchž přerušených řádků a 12,1 % slov uvnitř všech řádků. Kresba přeruší na stránkách bylin třetinu řádků. Čísla po rukou jsou v zápisu. | A35 | [zápis](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku) |
@@ -1276,6 +1278,37 @@ Ostatní podoby, podle slova bez koncovky → s koncem předchozího slova (oči
 Meze: jako u začátku (hádá se nejčastější, stav je jen poslední znak předchozího slova, přihrádky podle `word_parts`). Stav daný něčím jiným (místo v řádku, řádek, stránka) test nevidí; že koncovka závisí na místě v řádku, je známé (D16). Bez recenze.
 
 **Soubory:** `scripts/ending_given_state.py`, `data/ending_given_state_run.txt`, FAKTA I56
+
+#### Který stav říká něco o začátku a o koncovce slova?
+
+Navazuje na dva zápisy výš (I55, I56): poslední znak předchozího slova rozhoduje o začátku jen zčásti a o koncovce vůbec. Teorie kola má ale víc stavů (znak vymyšlený na začátku řádku, stránka, arch). Tady totéž prosté hádání pro každý stav, který jde z textu přečíst, aby stály vedle sebe: část slova (začátek, nebo koncovka) se hádá na řádcích, ze kterých se neučilo, jako nejčastější u toho zbytku slova v tom stavu. Protože přidaný stav řídí počty a hádání tím samo o sobě kolísá, srovnává se s týmž hádáním na textu, kde jsou části rozdané znovu mezi slova se stejným zbytkem (pětkrát); rozdíl v bodech je to, co stav říká. Stavy: z předchozího slova jeho poslední znak, koncovka a začátek; z místa pořadí slova v řádku, první znak řádku, líc nebo rub, stránka, arch, složka. Pět podob textu (bez bucket korpusu), ruce 2 a 3 dohromady a ruka 1; první řádky odstavců a první slova řádků se neměří.
+
+**Výsledek:** **o začátku slova něco říká jen předchozí slovo a v menší míře stránka; o koncovce jen stránka. První znak řádku, místo v řádku a líc nebo rub neříkají nic, u žádné ruky.** Kolik bodů stav přidá (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova):
+
+| stav | začátek, ruce 2 a 3 | koncovka, ruce 2 a 3 | začátek, ruka 1 | koncovka, ruka 1 |
+|---|---|---|---|---|
+| poslední znak předchozího slova | +7,2 / +7,3 / +11,5 / +14,9 / +9,0 | −0,3 / −0,6 / +0,5 / +1,4 / +0,5 | +2,9 / +2,1 / +5,8 / +5,9 / +3,2 | +0,4 / +0,4 / +0,8 / +1,0 / +0,9 |
+| koncovka předchozího slova | +7,1 / +7,2 / +10,9 / +12,3 / +8,3 | +0,4 / +0,6 / +0,9 / +1,3 / +0,6 | +1,7 / +1,3 / +3,3 / +3,4 / +1,9 | −0,1 / +0,5 / +0,8 / +1,4 / +1,3 |
+| začátek předchozího slova | +1,1 / +1,4 / +0,8 / +2,1 / +1,1 | +0,4 / +0,4 / +0,3 / −0,3 / 0,0 | −0,3 / +0,1 / +0,6 / +0,3 / +0,7 | −0,2 / −0,9 / −0,1 / 0,0 / +0,2 |
+| místo slova v řádku | +0,3 / +0,2 / +0,7 / +0,8 / +0,3 | +0,1 / +0,4 / +0,2 / +0,1 / +0,2 | 0,0 / +0,4 / 0,0 / 0,0 / 0,0 | +0,4 / +0,3 / +0,6 / +0,4 / +0,6 |
+| **první znak řádku** | +0,6 / +0,3 / −0,1 / 0,0 / +0,3 | +0,2 / +0,2 / 0,0 / −0,3 / +0,2 | +0,8 / −0,1 / +0,8 / +0,9 / +0,8 | +0,9 / +0,6 / +0,3 / +0,3 / +0,6 |
+| líc nebo rub | +0,2 / +0,3 / +0,2 / +0,3 / +0,3 | +0,4 / +0,5 / +0,4 / +0,1 / +0,5 | −0,4 / −0,6 / −0,2 / +0,1 / −0,1 | −0,2 / +0,2 / −0,1 / −0,4 / +0,3 |
+| stránka | +3,5 / +3,7 / +4,1 / +4,9 / +4,1 | +3,9 / +4,0 / +4,0 / +4,4 / +4,5 | +1,1 / +1,3 / +1,7 / +0,8 / +1,5 | +3,1 / +3,3 / +2,8 / +3,8 / +3,4 |
+| arch | +3,2 / +3,2 / +3,8 / +4,4 / +4,2 | +1,7 / +1,6 / +2,4 / +2,5 / +2,6 | +1,1 / +0,6 / +1,0 / +0,6 / +1,3 | +1,9 / +1,9 / +2,0 / +2,4 / +2,0 |
+| složka | +3,3 / +3,1 / +2,9 / +3,4 / +3,3 | +1,2 / +1,0 / +1,6 / +1,4 / +1,4 | 0,0 / −0,1 / −0,3 / −0,3 / +0,1 | +1,6 / +2,0 / +1,6 / +1,9 / +1,6 |
+
+Ze zbytku slova samého jde uhodnout 64 % začátků a 36 % koncovek u rukou 2 a 3 (ruka 1: 68 a 41 %).
+
+- **Znak na začátku řádku neříká o slovech řádku nic:** +0,3 až +0,9 bodu u začátků i koncovek, u všech rukou a ve všech podobách. Je to třetí měření téhož jinou cestou (po A24 a I42), tentokrát bez tabulek a bez předpokladu o tom, co má stav měnit: stačilo by, aby se po určitém znaku na začátku řádku psaly jiné začátky nebo koncovky u téhož zbytku slova.
+- **Předchozí slovo řídí začátek, a je jedno, jestli se čte jeho poslední znak, nebo celá koncovka** (+7,2 a +7,1): stav je v posledním znaku. Začátek předchozího slova nepřidá skoro nic (+1). Stav se tedy slovem nenese dál než o jedno slovo.
+- **Stránka říká něco o začátku i o koncovce** (+3 až +5 bodů), a je to jediný stav, který říká něco o koncovce. To je obliba stránky a archu, známá (H17): stránka píše určitý tvar častěji. Jestli je to nastavení pomůcky, nebo móda písaře, tohle měření nerozliší; H17 ukázalo, že přejmenování koncovek to není.
+- **Ruka 1 má všechno slabší:** předchozí slovo přidá k začátku +2 až +6 bodů, stránka ke koncovce +3.
+
+Co to pro teorii znamená: z kroků, které jdou takhle vidět, v textu stojí jen dva. Poslední znak slova nastavuje začátek dalšího (u menší části slov), a stránka posouvá, které tvary se píšou. Znak vymyšlený na začátku řádku jako nastavení v textu stopu nemá.
+
+Meze: hádá se nejčastější tvar, takže stav, který by mezi dvěma skoro stejně častými tvary jen přesouval váhu, se projeví málo; stav, který by měnil význam slova a tvary nechal, tahle míra nevidí vůbec (to je věc I42, I50 a I51); první slovo řádku, kde by měl být vliv znaku řádku největší, se neměří. Bez recenze.
+
+**Soubory:** `scripts/parts_given_states.py`, `data/parts_given_states_run.txt`, FAKTA I57
 
 #### Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku
 

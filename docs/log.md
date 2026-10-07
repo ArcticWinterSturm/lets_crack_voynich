@@ -3912,3 +3912,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - ruce 2 a 3, jak je psán (18 335 dvojic): (a) 14,4 %, (b) 14,9 %, (c) 35,3 %, (d) 33,7 %; rozdané znovu 34,9 / 33,5; pravidlo ve všech 57,7 / 90,4; v polovině 42,5 / 55,5.
 - ruka 1 (8 347 dvojic): 18,4 / 19,7 / 40,3 / 38,3; rozdané znovu 41,1 / 38,5; pravidlo 50,9 / 83,8.
 - → předchozí slovo nepřidá nic; zbytek slova určuje třetinu.
+
+### Který stav říká něco o začátku a koncovce (`scripts/parts_given_states.py`, `data/parts_given_states_run.txt`; FAKTA I57; hlavní relace)
+
+- ruce 2 a 3, jak je psán, začátek (16 000 slov), se stavem / rozdané znovu / rozdíl: poslední znak 69,4 / 62,2 / +7,2; koncovka před 68,4 / 61,3 / +7,1; začátek před 63,3 / 62,3 / +1,1; místo 62,9 / 62,6 / +0,3; první znak řádku 62,1 / 61,5 / +0,6; líc a rub 63,1 / 62,9 / +0,2; stránka 63,7 / 60,3 / +3,5; arch 64,4 / 61,2 / +3,2; složka 65,6 / 62,3 / +3,3.
+- koncovka (14 877 slov): poslední znak −0,3; první znak řádku +0,2; stránka 33,9 / 30,0 / +3,9; arch +1,7; složka +1,2.
+- ruka 1: začátek poslední znak +2,9, stránka +1,1; koncovka stránka +3,1.
+- → předchozí slovo a stránka; znak řádku nic.
