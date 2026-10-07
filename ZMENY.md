@@ -6,11 +6,13 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Stav k 6. 10. 2026, 19:30. Lamač tabulkové šifry nad všemi podobami textu doběhl a je zapsaný (níž). Postavený je bucket korpus a stroje proti němu jsou změřené (20:22). Druhá relace měří značky na kole f57v a pomůcku podle [teorie kola](ZNACKY.md#remotefoxova-teorie-kola). Luštění žádné.
 
-Hlavní relace, noc na 7. 10., stav ve 3:10 (RemoteFox: přes noc držet frontu pokusů, nepushovat). Zapsáno níž: devátá recenze a opravy podle ní, doměření osamělých znaků s oběma jistými mezerami (I45), kontrola síly pro rozvrh po řádcích (I51), druhý lamač (I54), délka textu potřebná pro zkoušku obou kol (I53). Běží: agent rozšiřuje druhý lamač o posun stránky jako další neznámou (případ nejbližší rukopisu); na rukopis ho nepouští.
+Hlavní relace, noc na 7. 10., stav ve 3:46 (RemoteFox: přes noc držet frontu pokusů, nepushovat). Zapsáno níž: druhá kontrola síly ke kolu stránky (I50), devátá recenze a opravy podle ní, doměření osamělých znaků (I45), kontrola síly pro rozvrh po řádcích (I51), druhý lamač (I54), délka textu pro zkoušku obou kol (I53). Běží: agent rozšiřuje druhý lamač o posun stránky jako další neznámou (případ nejbližší rukopisu); na rukopis ho nepouští.
 
 Hotové věci jsou hned níž.
 
 ## 7. 10. 2026
+
+- **Kolo stránky (I50): test pozná i kolo o dvou, pěti a devíti polohách, a rukopis nevyčnívá ani proti náhodným dělením stránek.** Recenze namítla, že síla byla změřená jen pro čtyři polohy a že nula z náhodných dělení archů není táž nula pro dělení po stránkách ([zápis](ZNACKY.md#je-kolo-stranky-nejake-jednoduche-deleni-stranek)). Doplněno: zasazené kolo podle líce a rubu, druhu stránky a složky dává bez nulových slov pravým dělením +3,6 až +9,1 a je pokaždé nad všemi šestnácti náhodnými děleními; se čtvrtinou nul jen někdy, u složky vůbec. Stránka po dvou a po čtyřech, líc a rub a druh stránky v rukopisu dávají −0,3 až +2,2 a stojí mezi náhodnými děleními stránek. Slabé vyloučení tedy platí i pro složku a druh stránky, pořád jen pro kolo, které mění tabulku všech slov. → `scripts/state_groups_power2.py`, `data/state_groups_power2_run.txt`
 
 - **Rozvrh po řádcích (I51): doplněna kontrola síly, závěr u rukou 2 a 3 drží a je o něco širší.** Recenze postrádala srovnání pravého číslování řádků s náhodnými číslováními na zasazeném textu ([zápis](ZNACKY.md#je-v-textu-rozvrh-nastaveni-po-radcich)). Tři rozdání každého případu: cyklus, který sám mění tabulku, dává +11,3 až +13,4 bez nulových slov a +3,0 až +7,7 se čtvrtinou, pokaždé nad všemi šestnácti náhodnými číslováními. Cyklus složený se švem dává bez nulových slov +2,8 až +4,5, taky pokaždé nad náhodnými; se čtvrtinou nul ho test nerozliší. Rukopis u rukou 2 a 3 dává nejvýš +2,3 a stojí mezi náhodnými číslováními. → `scripts/state_line_cycle_power.py`, `data/state_line_cycle_power_run.txt`
 

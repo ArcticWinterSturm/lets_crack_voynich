@@ -1,0 +1,31 @@
+the seam inside the group, z of the difference from the same lines scrambled; hands 23, 1959 lines
+planted wheel by side (2 settings), nulls 0.0, draw 1: the true grouping  +9.1 | 16 random groupings of the pages from  +2.8 to  +6.6, middle  +4.5 | as high or higher: 0
+planted wheel by side (2 settings), nulls 0.0, draw 2: the true grouping  +7.6 | 16 random groupings of the pages from  +2.1 to  +6.2, middle  +4.2 | as high or higher: 0
+planted wheel by side (2 settings), nulls 0.25, draw 1: the true grouping  +6.8 | 16 random groupings of the pages from  +2.6 to  +6.6, middle  +4.0 | as high or higher: 0
+planted wheel by side (2 settings), nulls 0.25, draw 2: the true grouping  +1.6 | 16 random groupings of the pages from  +0.5 to  +3.8, middle  +1.8 | as high or higher: 9
+planted wheel by kind of page (5 settings), nulls 0.0, draw 1: the true grouping  +5.3 | 16 random groupings of the pages from  -0.2 to  +3.7, middle  +1.8 | as high or higher: 0
+planted wheel by kind of page (5 settings), nulls 0.0, draw 2: the true grouping  +3.6 | 16 random groupings of the pages from  -0.6 to  +1.9, middle  +0.7 | as high or higher: 0
+planted wheel by kind of page (5 settings), nulls 0.25, draw 1: the true grouping  +2.5 | 16 random groupings of the pages from  -0.6 to  +2.2, middle  +0.3 | as high or higher: 0
+planted wheel by kind of page (5 settings), nulls 0.25, draw 2: the true grouping  +1.6 | 16 random groupings of the pages from  -0.4 to  +2.0, middle  +0.6 | as high or higher: 2
+planted wheel by quire (9 settings), nulls 0.0, draw 1: the true grouping  +7.8 | 16 random groupings of the sheets from  +0.5 to  +4.1, middle  +2.2 | as high or higher: 0
+planted wheel by quire (9 settings), nulls 0.0, draw 2: the true grouping  +7.4 | 16 random groupings of the sheets from  +1.3 to  +3.7, middle  +2.5 | as high or higher: 0
+planted wheel by quire (9 settings), nulls 0.25, draw 1: the true grouping  +0.9 | 16 random groupings of the sheets from  -0.6 to  +2.5, middle  +2.0 | as high or higher: 11
+planted wheel by quire (9 settings), nulls 0.25, draw 2: the true grouping  +1.2 | 16 random groupings of the sheets from  -0.9 to  +1.9, middle  +0.3 | as high or higher: 2
+
+##### manuscript, as written
+  page by two (2):  -0.1 | 16 random groupings of the pages into 2 from  -0.5 to  +1.5, middle  +0.3 | as high or higher: 13
+  side (2):  +1.0 | 16 random groupings of the pages into 2 from  -0.5 to  +1.5, middle  +0.3 | as high or higher: 2
+  page by four (4):  +0.2 | 16 random groupings of the pages into 4 from  -1.0 to  +2.7, middle  +0.5 | as high or higher: 9
+  kind of page (5):  +0.4 | 16 random groupings of the pages into 5 from  -0.1 to  +2.2, middle  +0.8 | as high or higher: 12
+
+##### manuscript, cleaned
+  page by two (2):  +0.1 | 16 random groupings of the pages into 2 from  -0.7 to  +1.8, middle  +0.3 | as high or higher: 10
+  side (2):  +0.4 | 16 random groupings of the pages into 2 from  -0.7 to  +1.8, middle  +0.3 | as high or higher: 7
+  page by four (4):  +0.3 | 16 random groupings of the pages into 4 from  -0.8 to  +1.7, middle  +0.9 | as high or higher: 11
+  kind of page (5):  -0.3 | 16 random groupings of the pages into 5 from  -0.8 to  +2.8, middle  +0.7 | as high or higher: 13
+
+##### manuscript, standing words
+  page by two (2):  +1.2 | 16 random groupings of the pages into 2 from  +0.6 to  +3.6, middle  +2.1 | as high or higher: 13
+  side (2):  +0.7 | 16 random groupings of the pages into 2 from  +0.6 to  +3.6, middle  +2.1 | as high or higher: 15
+  page by four (4):  +1.7 | 16 random groupings of the pages into 4 from  -1.0 to  +4.1, middle  +1.7 | as high or higher: 8
+  kind of page (5):  +2.2 | 16 random groupings of the pages into 5 from  +0.2 to  +3.7, middle  +1.8 | as high or higher: 5
