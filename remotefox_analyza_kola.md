@@ -127,7 +127,7 @@ Druhý a čtvrtý prstenec (počítáno zvenku) jsou z jednotlivých znaků, ne 
 > |---|---|---|---|
 > | za nimi `v` | za nimi `169` | za nimi `170 171` | za nimi `172` |
 
-> ?? **RemoteFox, hypotéza:** Je znak `v` vizuální zobáček, který ukazuje na slovo nad sebou? Možná když se s kruhy rotuje?
+> ?? **RemoteFox, hypotéza:** Je znak `v` vizuální zobáček, který ukazuje na slovo nad sebou? Možná když se s kruhy rotuje? K tomu: na začátku prstenců stojí `v` na konci třetího a na začátku prvního ([spoj prstenců 1 a 3](#spoj-prstencu-1-a-3)).
 
 **Čtyři opakování se liší na jediném místě:** na devátém je v první a druhé čtvrtině `f`, ve třetí a čtvrté `p`.
 
@@ -232,6 +232,25 @@ Jediné slovo vně kruhu. V celé knize stojí pětkrát: tady a čtyřikrát v 
 ### Co k tomu říká měření
 
 Bez výkladu: `dairal` stojí na 317°, přímo nad prvními položkami prvního prstence, a tři vnitřní prstence mají na témže místě (299° až 309°) největší mezeru, tedy svůj začátek. Skupiny značek stojí před slovem vždy po dvou nebo třech (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k` v prvním prstenci; `o d`, `l o`, `s y` ve třetím; [zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)), a dvakrát je za nimi slovo, které jimi začíná a končí: `o d okeeod`, `l o lkeeol`. Dvojice `o d` a `s y` stojí v obou prstencích. Jestli jsou prstence 1 a 3 jeden text psaný za sebou, změřeno není.
+
+### Spoj prstenců 1 a 3
+
+Ověření [hypotézy 1](#hypotezy-k-overeni), že prstence 1 a 3 jsou jeden text čtený od třetího, protože se do něj nevešel.
+
+> ?? **RemoteFox, hypotéza:** To `v` je, že to skočilo seshora, nebo naopak, a spojuje to `saiin` a `daiin`.
+
+![Začátek prstenců f57v narovnaný a zvětšený: v prvním prstenci saiin, čára, v; ve třetím v, čára, daiin](images/teorie/f57v_zacatek_cary.jpg)
+
+V prvním prstenci stojí `saiin`, čára, `v`. Ve třetím `v`, čára, `daiin`. Třetí prstenec tedy končí znakem, kterým první začíná, a první končí slovem skoro stejným, jakým třetí začíná. Ze 1 643 způsobů, jak by oba prstence mohly začínat, to vyjde při jediném. A `v` stojí u začátku i ve čtvrtém prstenci.
+
+![Kolo na f57v: co mají prstence 1 a 3 společného, spojeno čarou; fialově saiin a daiin, oranžově v a v, žlutě volné místo na konci třetího prstence](images/teorie/f57v_kolo_prstence_1_3.jpg)
+
+- **Prstence jsou svázané do smyčky:** z konce třetího přes `v` a `v` do prvního, z konce prvního přes `saiin` a `daiin` zpátky do třetího. Na obrázku je to kříž vlevo nahoře.
+- **Směr skoku z toho neplyne.** Každé `v` ale stojí těsně u textu na své straně čáry, tedy na konci třetího prstence a na začátku prvního; to mluví spíš pro „ze třetího do prvního“.
+- **Že se text do třetího prstence nevešel, nesedí.** Končí volným místem (žlutě), dvakrát větším než kterákoli jiná mezera v něm, a písmo se ke konci nezužuje. V prvním prstenci se písmo ke konci dokonce rozšiřuje o 30 %, kdežto řadu sedmnácti, která se vejít musela čtyřikrát, písař stahuje.
+- **Rovnoběžné opisy téže věci to nejsou.** Na jednom paprsku stojí z toho, co prstence sdílejí, jen `s y` a skoro `o d` (krátké spojnice); to dá i náhoda.
+
+Jeden list a dvojice, kterých jsem si všimla dřív, než jsem je počítala. Čísla a meze: [zápis](ZNACKY.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho), I67.
 
 ## Pět znaků, které jsou v celém rukopisu jen tady
 
@@ -440,7 +459,7 @@ Seznam věcí, které si RemoteFox o kole myslí a které zatím nikdo nezměři
 
 | č. | hypotéza | čím by se dala ověřit | stav |
 |---|---|---|---|
-| 1 | **Prstence 1 a 3 jsou jeden text a čte se nejdřív třetí, potom první.** Do třetího se nevešel, tak pokračuje ve vnějším. | Šev mezi koncem třetího a začátkem prvního je jediné místo, z toho se rozhodnout nedá. Zbývá obsah: jestli se skupiny značek v prvním prstenci vztahují ke slovům třetího a naopak, a jestli se dvojice, které stojí v obou (`o d`, `s y`), v prvním chovají jako pokračování. | neměřeno |
+| 1 | **Prstence 1 a 3 jsou jeden text a čte se nejdřív třetí, potom první.** Do třetího se nevešel, tak pokračuje ve vnějším. | Šev mezi koncem třetího a začátkem prvního je jediné místo, z toho se rozhodnout nedá. Zbývá obsah: jestli se skupiny značek v prvním prstenci vztahují ke slovům třetího a naopak, a jestli se dvojice, které stojí v obou (`o d`, `s y`), v prvním chovají jako pokračování. | ověřeno: spoj drží, pořadí nerozhodnuto, „nevešel se“ nesedí: [spoj prstenců 1 a 3](#spoj-prstencu-1-a-3) |
 | 2 | **`dairal` vně kruhu znamená něco jako „start“.** | Kde stojí zbylé čtyři výskyty slova `dairal` v rukopisu: jestli na začátku řádku, odstavce nebo stránky častěji, než by vyšlo náhodou. Na f66r stojí v textu, ne ve sloupcích. | ověřeno, nerozhodnuto: [kde stojí `dairal`](#kde-stoji-dairal) |
 | 3 | **Text prstenců 1 a 3 se možná čte zprava doleva.** | Slova obou prstenců rozložit na začátek, jádro a koncovku jednou popředu a jednou pozpátku a porovnat, kolik jich dá platný tvar. A totéž u skupin značek: jestli pozpátku sedí na sousední slova líp než popředu. | neměřeno |
 | 4 | **První čtvrtina třetího prstence je zápis rewrite rule se dvěma příklady:** `o d` `okeeod` a `l o` `lkeeol`, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. | Projít všechny skupiny značek v obou prstencích a spočítat, kolikrát značky sedí na kraje slova za nimi; proti tomu tytéž značky rozházené mezi slova náhodně. Zatím známo: sedí to právě u těchhle dvou. Otevřené: `o d` jsou poslední dva znaky slova `okeeod` v tom pořadí, jak stojí, kdežto `l o` jsou poslední dva znaky slova `lkeeol` obráceně. | neměřeno; rámeček je u [prstenců 1 a 3](#prstence-1-a-3-rewrite-rules) |

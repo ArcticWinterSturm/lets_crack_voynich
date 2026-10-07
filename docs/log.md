@@ -4006,3 +4006,17 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - build: `[toggle] popisek` sbalí oddíl nebo zbytek rámečku, odkaz na kotvu uvnitř ho rozbalí; `> ?? ` je zelený rámeček hypotézy.
 - ze stránky smazáno na přání RemoteFox: tabulka hranic čtvrtin, tabulka tahů a přímky, co hranice protínají, ruce postav po úhlech, tabulka poloh nápisů; všechno je ve spisu `ZNACKY.md` a ve výpisu `data/f57v_quarters_run.txt`.
 - → stránka analýzy je čtecí; čísla patří sem, do spisu a do FAKTA.
+
+### Hypotéza 1: prstence 1 a 3 jako jeden text čtený od třetího (`scripts/f57v_ring_order.py`, `data/f57v_ring_order_run.txt`; FAKTA I67; hlavní relace)
+
+- mezera na spoji prstenců 1 / 2 / 3 / 4: 2,1° / 8,6° / 10,1° / 10,5°; střední mezera jinde 2,0° / 2,0° / 3,0° / 3,2°; největší jinde 4,5° / 4,2° / 5,2° / 6,3°.
+- šířka písmene (slova o 3+ písmenech, body skenu) po čtvrtinách od začátku: 1. prstenec 25,5 / 29,5 / 29,3 / 33,2, korelace s místem 0,50 (0,4 %); 3. prstenec 26,3 / 29,8 / 30,3 / 29,3, korelace 0,34 (8,2 %).
+- řada sedmnácti, čtyři opakování: 94,6° / 86,8° / 83,2° / 80,2°, mezery před nimi 8,6° / 3,1° / 2,2° / 1,4°.
+- spoj: 1. prstenec `sher saiin` | `v sa`, 3. prstenec `daro v` | `daiin otey`; ze 1 643 začátků: konec 3. = začátek 1. ve 22, konec 1. skoro jako začátek 3. ve 14, obojí v 1.
+- `v` u spoje: 1. prstenec první položka (4 z 53 začátků), 3. poslední (2 z 31), 4. druhá (4 z 35); naráz 0,06 %.
+- mezery kolem `v`: 1. prstenec 1,6° k `sa`, 2,1° přes čáru k `saiin`; 3. prstenec 3,3° k `daro`, 10,1° přes čáru k `daiin`.
+- společné věci a o kolik stojí vedle: `s y` 4,2°, `o d` 6,4°, `v` 15,2°, `dal` 48,4°, `sh` 144,2°, `otey` 155,8°; do 5° / 10° / 15° / 20° jich je 1 / 2 / 2 / 3, při pootočení tolik nebo víc v 16,7 / 5,1 / 8,3 / 5,1 % poloh.
+- značky 3. prstence se značkou 1. na paprsku: 2 z 10, při pootočení 3,6; značky proti slovu na paprsku ve druhém prstenci: 2 z 9 (při pootočení 1,2) a 0 ze 7 (0,5).
+- první běh: práh „do 6°“ zvolený od oka padl těsně pod `o d` (6,4°) a dal 1 ze 6; nahrazeno řadou čtyř vzdáleností. Rovnoběžnost prstenců, kterou jsem čekala, nevyšla.
+- RemoteFox nad čísly: „to V je, že to skočilo seshora, nebo naopak, a spojuje to saiin a daiin“.
+- → spoj prstence váže, směr čtení nerozhodnut (`v` stojí těsně u konce třetího a začátku prvního), „nevešel se“ nesedí; jiné kruhové stránky neměřeny.

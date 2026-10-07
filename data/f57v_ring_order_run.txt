@@ -1,0 +1,98 @@
+### Mezera na spoji prstence
+
+| prstenec | položek | mezera na spoji | střední mezera jinde | největší mezera jinde | místa navíc | to je znaků |
+|---|---|---|---|---|---|---|
+| 1 | 53 | 2,1° | 2,0° | 4,5° | 0,2° | 0,1 |
+| 2 (řada) | 68 | 8,6° | 2,0° | 4,2° | 6,6° | 1,3 |
+| 3 | 31 | 10,1° | 3,0° | 5,2° | 7,1° | 2,2 |
+| 4 | 35 | 10,5° | 3,2° | 6,3° | 7,2° | 1,3 |
+
+### Šířka písmene podél prstence
+
+Slova o třech písmenech a víc; šířka inkoustu slova na písmeno přepisu, v bodech skenu.
+
+| prstenec | 1. čtvrtina od začátku | 2. čtvrtina od začátku | 3. čtvrtina od začátku | 4. čtvrtina od začátku | první 4 slova | poslední 4 slova |
+|---|---|---|---|---|---|---|
+| 1 | 25,5 (6 slov) | 29,5 (8 slov) | 29,3 (8 slov) | 33,2 (7 slov) | 25,8 | 33,6 |
+| 3 | 26,3 (5 slov) | 29,8 (4 slov) | 30,3 (4 slov) | 29,3 (5 slov) | 26,6 | 28,9 |
+
+| prstenec | slov | roste šířka písmene s místem slova? (pořadová korelace) | stejně nebo víc při novém rozdání slov |
+|---|---|---|---|
+| 1 | 29 | 0,50 | 0,4 % |
+| 3 | 18 | 0,34 | 8,2 % |
+
+### Řada sedmnácti jako kontrola: co písař dělá, když má málo místa
+
+| opakování | od začátku prvního znaku po konec posledního | mezera před ním |
+|---|---|---|
+| 1. | 94,6° | 8,6° |
+| 2. | 86,8° | 3,1° |
+| 3. | 83,2° | 2,2° |
+| 4. | 80,2° | 1,4° |
+
+### Co stojí na spoji
+
+| prstenec | poslední dvě položky | první dvě položky |
+|---|---|---|
+| 1 | `sher` `saiin` | `v` `sa` |
+| 3 | `daro` `v` | `daiin` `otey` |
+
+Všech začátků obou prstenců naráz: 1643.
+
+| co | na listu | při kolika začátcích |
+|---|---|---|
+| konec 3. = začátek 1. | ano (`v`, `v`) | 22 z 1643 (1,3 %) |
+| konec 1. = začátek 3. | ne (`saiin`, `daiin`) | 22 z 1643 (1,3 %) |
+| aspoň jeden z obou spojů stejný | ano | 42 z 1643 (2,6 %) |
+| konec 1. a začátek 3. jsou slova lišící se nejvýš jedním písmenem | ano | 14 z 1643 (0,9 %) |
+| konec 3. a začátek 1. jsou slova lišící se nejvýš jedním písmenem | ne | 14 z 1643 (0,9 %) |
+| konec 3. = začátek 1. a zároveň konec 1. skoro jako začátek 3. | ano | 1 z 1643 (0,1 %) |
+
+### Znak v u spoje
+
+| prstenec | položek `v` | nejbližší ke spoji | tak blízko nebo blíž při kolika začátcích |
+|---|---|---|---|
+| 1 | 2 | 1. položka od začátku | 4 z 53 (7,5 %) |
+| 3 | 1 | 1. položka od konce | 2 z 31 (6,5 %) |
+| 4 | 1 | 2. položka od začátku | 4 z 35 (11,4 %) |
+
+Ve všech třech prstencích naráz: 0,06 % začátků.
+
+| prstenec | mezera mezi `v` a sousedem na téže straně čáry | mezera mezi `v` a sousedem přes čáru |
+|---|---|---|
+| 1 | 1,6° (`sa`) | 2,1° (`saiin`) |
+| 3 | 3,3° (`daro`) | 10,1° (`daiin`) |
+
+### Co mají prstence 1 a 3 společného a kde to stojí
+
+| co | v 1. prstenci | ve 3. prstenci | o kolik stupňů vedle |
+|---|---|---|---|
+| `s y` | 99° | 95° | 4,2° |
+| `o d` | 353° | 360° | 6,4° |
+| `v` | 309° | 294° | 15,2° |
+| `dal` | 179° | 227° | 48,4° |
+| `sh` | 57° | 201° | 144,2° |
+| `otey` | 117° | 321° | 155,8° |
+
+První prstenec pootočený proti třetímu po 0,5°, 720 poloh:
+
+| jak blízko protějšku | společných věcí tak blízko | tolik nebo víc při pootočení | nejvíc při pootočení |
+|---|---|---|---|
+| do 5° | 1 z 6 | 120 z 720 (16,7 %) | 1 |
+| do 10° | 2 z 6 | 37 z 720 (5,1 %) | 2 |
+| do 15° | 2 z 6 | 60 z 720 (8,3 %) | 3 |
+| do 20° | 3 z 6 | 37 z 720 (5,1 %) | 3 |
+
+### Značky třetího prstence, které mají na svém paprsku značku prvního
+
+Skupin značek ve 3. prstenci 10, značek v 1. prstenci 23. Značku prvního prstence má nad sebou 2 skupin: `s y`, `sh`. Při pootočení v průměru 3,6; tolik nebo víc v 674 z 720 (93,6 %) poloh.
+
+### Značky jednoho prstence proti slovu na témže paprsku ve druhém
+
+Sedí, když slovo začíná první značkou skupiny nebo končí její poslední značkou.
+
+| značky z | slovo z | skupin se slovem na paprsku | sedí | které | při pootočení v průměru | tolik nebo víc |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 9 z 12 | 2 | `l y` a `otey`, `d o l` a `daiin` | 1,2 | 243 z 720 (33,8 %) |
+| 3 | 1 | 7 z 10 | 0 | – | 0,5 | 720 z 720 (100,0 %) |
+
