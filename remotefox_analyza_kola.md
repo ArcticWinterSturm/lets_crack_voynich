@@ -209,6 +209,8 @@ Plný přepis obou prstenců, rozdělený na stejné čtvrtiny jako řada znaků
 
 `dairal`
 
+Jediné slovo vně kruhu. V celé knize stojí pětkrát: tady a čtyřikrát v textu jiných listů. Odstavec ani stránku nikde neotvírá; dvakrát stojí první v řádku a vypadá jako `airal` se znakem navíc ze začátku řádku. Všechna místa s odkazy na skeny: [Kde stojí `dairal`](#kde-stoji-dairal).
+
 ### Prstenec 1 (vnější)
 
 | čtvrtina | přepis po směru hodinových ručiček |
@@ -252,6 +254,8 @@ Co se k tomu dá říct z poloh, bez výkladu: v řadě nestojí pravidelně (m�
 ## Slova kola: která jsou jen tady a která i jinde
 
 Na kole je v našem čtení 60 různých slov: položky prstenců 1, 3 a 4, které nejsou značky, slova nápisů středu a `dairal`. Z nich 24 stojí v celé knize jen tady, 11 jinde nejvýš pětkrát a 25 je běžných.
+
+[toggle] Podrobnosti: tabulky slov, kde stojí dairal a na kterých stránkách se vzácná slova kola scházejí
 
 ### Slova, která jsou jen tady
 
@@ -355,13 +359,15 @@ Vzácné slovo kola je tu takové, které jinde stojí nejvýš dvacetkrát; je 
 | f115v | recepty | `dairal` | 1 | 1,1 | 65,9 % |
 | [f86v6](data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg) | text | `dairal` | 1 | 1,3 | 72,4 % |
 
-- **Vzácná slova kola se scházejí na stránkách s kruhy:** astronomie, zodiak, kosmologie. Kolo sdílí slovník s ostatními kruhovými texty knihy.
+- **Vzácná slova kola se scházejí na stránkách s kruhy:** astronomie, zodiak, kosmologie. Nejspíš to říká jen tolik, že kruhové texty knihy sdílejí slovník a kolo je jeden z nich. O vazbě kola právě na těchhle šest stránek to neříká nic, dokud se to nepřeměří proti jinému kruhovému textu.
 - **Se stránkami, kde stojí `dairal`, nejdou.** Jen f66r, list naproti kolu, má vedle `dairal` ještě `okees` a `shes`.
 - **f85r2 je kolu rozvržením nejbližší stránka knihy:** kruh, čtyři postavy kolem středu, čtyři paprsky, text ve čtyřech výsečích.
 
 ![List f85r2: kruh se čtyřmi postavami kolem středu a čtyřmi paprsky](images/teorie/f85r2_kruh.jpg)
 
-Opakování téhož slova na stránce se počítá pokaždé, takže f68v1 stojí na jediném slově. Pravděpodobnosti jsou hrubé a stránek je přes dvě stě; šest stránek pod dvěma procenty je ale víc, než by vyšlo náhodou, a všech šest jsou kruhy.
+Opakování téhož slova na stránce se počítá pokaždé, takže f68v1 stojí na jediném slově. Pravděpodobnosti jsou hrubé a stránek je přes dvě stě; šest stránek pod dvěma procenty je víc, než by vyšlo náhodou počítanou z celé knihy, a všech šest jsou kruhy.
+
+**Ta náhoda je ale špatná nula, a správná změřená není.** V knize převažují odstavce; text psaný do kruhu a popisky mají jiný slovník než odstavce a kolo je taky kruhový text. Stejný shluk by možná dal kterýkoli jiný kruhový text knihy, kdyby se vzal místo kola.
 
 ## Střed: čtyři postavy a osm nápisů
 
@@ -406,6 +412,28 @@ Co z grafu plyne a co ne:
 - **Ruce postav říkají něco jiného než nápisy.** Podle rukou ([výš](#ruce-postav-a-hranice-ctvrtin)) do první čtvrtiny nevede nic: horní postava sahá k oběma svým hranicím, pravá a levá jen ke spodní, spodní k oběma. Podle nápisů vedou do první čtvrtiny tři cesty. Obojí naráz platit nemusí; graf v tabulce stojí na nápisech.
 - **Je to čtení, ne měření.** Že nápis znamená přechod, z listu neplyne; plyne z něj jen, kde nápisy leží.
 
+## Čtvrtiny narovnané do řádků
+
+Každá čtvrtina vyříznutá ze skenu a narovnaná: úhel běží doprava, vnější prstenec je nahoře, vnitřní dole. Co na kole stojí na jednom paprsku, stojí tady nad sebou. Nad každou položkou je její čtení (značky červeně, slova modře, číslované znaky fialově), nahoře stupnice úhlů, svislé černé čáry jsou hranice čtvrtiny. Výřez začíná 7° před hranicí a končí 3° za další, takže se sousední obrázky na krajích překrývají.
+
+**První čtvrtina**
+
+![První čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_1.jpg)
+
+**Druhá čtvrtina**
+
+![Druhá čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_2.jpg)
+
+**Třetí čtvrtina**
+
+![Třetí čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_3.jpg)
+
+**Čtvrtá čtvrtina**
+
+![Čtvrtá čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_4.jpg)
+
+Měřítko úhlu je pro všechny prstence jedno, to přirozené pro druhý prstenec. Písmo prvního prstence proto vychází asi o pětinu užší než na skenu, třetího o čtvrtinu širší a čtvrtého o šest desetin širší; výška znaků se nemění. Ve druhé čtvrtině je nahoře vidět okraj listu: kolo sahá skoro ke hřbetu a kus pásu vně prvního prstence už na skenu není (bílá).
+
 ## Hypotézy k ověření
 
 Seznam věcí, které si RemoteFox o kole myslí a které zatím nikdo nezměřil. Každá má u sebe, čím by se dala ověřit. Co se ověří, odsud zmizí a zapíše se k příslušnému oddílu výš.
@@ -438,7 +466,7 @@ Co s tím jde udělat, zatím bez měření:
 
 ## Grafické vztahy v kole
 
-[toggle] Obrázky: stejná slova, čáry ze středu, čtvrtiny narovnané do řádků, loukotě
+[toggle] Obrázky: stejná slova, čáry ze středu, loukotě
 
 Co je na kole vidět, když se místa, která k sobě patří, spojí čarou. Jen kresba a polohy, bez výkladu.
 
@@ -622,28 +650,6 @@ Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
 - **`v` na začátku prvního a čtvrtého prstence leží na jednom paprsku** (309° a 307°).
 - **Dvojic na jednom paprsku a na jedné přímce přes střed je tolik, kolik dá náhoda:** z 91 dvojic se do tří stupňů čeká asi jedna a půl od každého druhu, vyšla jedna a jedna.
 - **Meze.** U `169v`, `vs` a `vo` je úhel `v` odhad podle pořadí znaků v položce, ne měření inkoustu. „Osy listu“ jsou osy skenu; o kolik je list na skenu pootočený, jsem neměřila.
-
-### Čtvrtiny narovnané do řádků
-
-Každá čtvrtina vyříznutá ze skenu a narovnaná: úhel běží doprava, vnější prstenec je nahoře, vnitřní dole. Co na kole stojí na jednom paprsku, stojí tady nad sebou. Nad každou položkou je její čtení (značky červeně, slova modře, číslované znaky fialově), nahoře stupnice úhlů, svislé černé čáry jsou hranice čtvrtiny. Výřez začíná 7° před hranicí a končí 3° za další, takže se sousední obrázky na krajích překrývají.
-
-**První čtvrtina**
-
-![První čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_1.jpg)
-
-**Druhá čtvrtina**
-
-![Druhá čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_2.jpg)
-
-**Třetí čtvrtina**
-
-![Třetí čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_3.jpg)
-
-**Čtvrtá čtvrtina**
-
-![Čtvrtá čtvrtina kola f57v narovnaná do řádků](images/teorie/f57v_ctvrtina_4.jpg)
-
-Měřítko úhlu je pro všechny prstence jedno, to přirozené pro druhý prstenec. Písmo prvního prstence proto vychází asi o pětinu užší než na skenu, třetího o čtvrtinu širší a čtvrtého o šest desetin širší; výška znaků se nemění. Ve druhé čtvrtině je nahoře vidět okraj listu: kolo sahá skoro ke hřbetu a kus pásu vně prvního prstence už na skenu není (bílá).
 
 ### Loukotě: co leží pod kterým znakem řady
 

@@ -3958,3 +3958,51 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - prstenec 4 pod prstencem 2: položka jde pod znak, jehož střed je jejímu středu nejblíž; prstence 1 a 3 po čtvrtinách řady, položka začínající do 4° před čtvrtinou patří k ní.
 - čtení RemoteFox: prstence 1 a 3 jsou sada pravidel přepisu, `dairal` je začátek; neměřeno.
 - oprava `data/f57v_prstence.tsv`, prstenec 1, položky 10 až 12 (našel RemoteFox na obrázku s latinkou): koncový háček slova `soefchees` (6,0° až 8,25°) byl veden jako značka `l` a obě značky `l` a `g` dohromady jako `g`. Nově `soefchees` 357,75 až 8,40; `l` 9,45 až 11,10; `g` 11,60 až 13,90. I60 se pohnulo o setinu (šířky 1,26 a 0,85 znaku místo 1,27 a 0,86), mediány mezer stejné. Kontrola všech 188 položek proti inkoustu: u 184 padá hranice do mezery.
+
+## 7. 10. 2026 večer a noc na 8. 10.: grafické vztahy v kole, znak `v`, slova kola
+
+Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: co k sobě na kole patří, spojit čarou. Z obrázků vypadly čtyři věci, které jsme nehledali: že čára na začátku je nakreslená a je to přímka mimo střed, že `v` je znak kola, že čáry od `d` skrz nápisy středu se sejdou, a že `dairal` má podobu ze začátku řádku. Střed čte jako přechodový graf. Tabulky úhlů nechal ze stránky smazat („máme oči“); čísla jsou tady, ve spisu a ve výpisech. Nic z toho nemá zasazenou kontrolu ani recenzi.
+
+### Stejná slova a slova v delších slovech (`scripts/theory_page_figures.py`, `scripts/f57v_contained_words.py`; hlavní relace a agent)
+
+- na kole se opakuje 6 slov, každé dvakrát: `ar` (prstenec 1 340°, prstenec 4 90°), `otey` (1: 117°, 3: 321°), `dal` (1: 179°, 3: 227°), `okal` (1: 236° a 244°), `daiin` (3: 310° a 248°), `aiin` (3: 260°, 4: 343°).
+- slova středu ani `dairal` se v prstencích neopakují; ve třetím prstenci leží všech pět výskytů opakovaných slov na 103° u jeho začátku.
+- slova uvnitř delších slov: 8 krátkých, 37 dvojic, bez `ar` 21; `ar` v 16 slovech, `dar` v 6.
+- → řetězy `ar` → `dar` → `kedar` → `dkedar`, `dar` → `daram` → `otodaram`, `aiin` → `daiin` → `chedaiin`; proti náhodě neměřeno.
+
+### Čtvrtiny, čára na začátku, loukotě, čáry skrz nápisy (`scripts/f57v_quarters.py`, `data/f57v_quarters_run.txt`; FAKTA I62, I63; hlavní relace)
+
+- hranice čtvrtin (středy mezer řady) 304,3° / 44,7° / 134,1° / 219,1°; mezery 8,6° / 3,1° / 2,2° / 1,4°; šířky 100,4° / 89,4° / 85,0° / 85,1°.
+- tahy přes pás na začátku: prstenec 1 asi 307°, prstenec 2 dvojitá čárka asi 304°, prstenec 3 z 303° na 301°, prstenec 4 nic (tečka na 296°); na hranicích 2 až 4 nic.
+- přímka šesti konci tahů: míjí střed o 179 bodů (nejblíž na 226°), směr 135,9°, odchylky 4, 10, 20, 2, 3, 5 bodů; středy pásů protíná na 306,7° / 304,7° / 301,6° / 297,4°; směr tahů 132° / 124° / 135°.
+- první běh: napsala jsem „není to jedna přímka“ a první hranici kreslila jako paprsek od středu; RemoteFox si všiml, že nesedí na sken.
+- loukotě (68): na značku / na slovo / do mezery: prstenec 1 9 / 40 / 19, prstenec 3 9 / 37 / 22, prstenec 4 24 / 21 / 23; týž znak jako v řadě jen ve 4. prstenci třikrát (`l`, `r`, `d`); stejná položka pod stejným místem ve dvou čtvrtinách 0×.
+- čáry ze středu středem nápisů 57,2° / 134,6° / 225,5° / 327,2° (`aralarar` a `ocfhor okear` na 3. místo řady, `okeely` na hranici 2|3, `arkaldy` mezi 4. a 5. místo); osy nápisů míjejí střed o 5 / 23 / 45 / 45 bodů.
+- čáry od místa řady skrz nápis téže čtvrtiny: místo 3 (`d`) 1, 1, 1, 2 body; místo 2 23, 24, 20, 20; místo 4 24, 23, 21, 19; místo 17 213, 202, 163, 229.
+- přímky dvojicí protějších nápisů 89,8°, kříží se 30 bodů od středu; přímky protějšími stejnými znaky řady 85,8° až 89,8°, kříží se 55 až 108 bodů pod středem.
+- → čára je nakreslená a je to přímka mimo střed; čáry od `d` se sejdou, ale je to konstrukce bez kontroly.
+
+### Znak `v` a kandidáti místo `vor` (`scripts/theory_page_figures.py`, `data/theory_page_figures_run.txt`; FAKTA I61; hlavní relace)
+
+- `v` v přepisu 15×: f57v 14×, f3r 1× (f3r.9 `vor`).
+- podoba A, celkem / po slově na `-o` (čekáno): `vor` 1 / 1 (0,1), `ror` 1 / 1 (0,1), `lor` 4 / 0 (0,2), `sor` 20 / 0 (1,2).
+- čáry ze středu: `v` u 169 na 358,0° / 91,4° / 181,9° / 261,8°; značky `v` na 309,1°, 333,4°, 196,3°, 174,8°, 294,0°, 307,1°.
+- číslované znaky mimo řadu: 170 ve 4. prstenci na 2,0° (pod `t`), 171 ve 4. na 79,7° (pod `m`), 172 ve 3. na 235,2° (pod `v`).
+- čtvrtý prstenec po čtvrtinách: 12 / 11 / 6 / 6 položek, 14 / 12 / 18 / 15 znaků; devátý znak řady: jedna smyčka v 1. a 2. čtvrtině, dvě ve 3. a 4.
+- → `v` je pátý znak, který je jen na kole; spis měl „dvanáctkrát“.
+
+### Slova kola v ostatní knize, `dairal` (`scripts/f57v_words.py`, `data/f57v_words_run.txt`; FAKTA I64 až I66; hlavní relace)
+
+- 60 různých slov kola: 24 jen tady, 11 jinde nejvýš 5×, 25 častěji.
+- `dairal`: f66r.68 (10. z 12), f67v1.27 (3. ze 3, paprsek), f86v6.36 a f115v.39 (první v řádku); odstavec nezačíná žádný.
+- první v řádku: `air` 0 / 64, `dair` 26 / 93, `sair` 12 / 26, `airal` 0 / 2, `dairal` 2 / 3; všechna slova 12 %.
+- vzácná slova kola (17, nejvýš 20× jinde, 0,26 % textu): f68v1 5 (čekáno 0,3), f85r2 4 (0,4), f70v1 3 (0,2), f73r 3 (0,3), f70v2 3 (0,3), f68r1 2 (0,2); f66r 3 (0,9).
+- snímek pro f86v6 určen podle odstavců (12, 7, 10, 16 řádků): pravá stránka `c_85r_part_86v_part_part_of_85_86_foldout.jpg`; levá textová stránka `c_86v_part…` je f86v5 (6, 5, 6, 8, 14).
+- → hypotéza 2 nerozhodnuta: slovo u kola má podobu ze začátku řádku; shluk na stránkách s kruhy může být věc druhu textu.
+
+### Stránka analýzy kola a build (`remotefox_analyza_kola.md`, `scripts/build_site.py`; hlavní relace)
+
+- nové kapitoly: Slova kola, Přechodový graf středu, Grafické vztahy v kole; oddíl o pěti znacích místo čtyř; f66r na konci.
+- build: `[toggle] popisek` sbalí oddíl nebo zbytek rámečku, odkaz na kotvu uvnitř ho rozbalí; `> ?? ` je zelený rámeček hypotézy.
+- ze stránky smazáno na přání RemoteFox: tabulka hranic čtvrtin, tabulka tahů a přímky, co hranice protínají, ruce postav po úhlech, tabulka poloh nápisů; všechno je ve spisu `ZNACKY.md` a ve výpisu `data/f57v_quarters_run.txt`.
+- → stránka analýzy je čtecí; čísla patří sem, do spisu a do FAKTA.

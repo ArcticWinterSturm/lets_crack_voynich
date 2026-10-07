@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 7. 10. je jich 39) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 43) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -566,6 +566,11 @@ Všechny zápisy (k 7. 10. je jich 39) o kole na f57v, o sloupcích jednotlivýc
 - [Je koncovka slova daná zbytkem slova a stavem?](ZNACKY.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem): ne; zbytek slova určí třetinu, předchozí slovo nic.
 - [Který stav říká něco o začátku a o koncovce slova?](ZNACKY.md#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova): předchozí slovo (začátek) a stránka (koncovka); první znak řádku u rukou 2 a 3 nic, u ruky 1 slabá stopa.
 - [Třetí lamač: posun stránky jako další neznámá](ZNACKY.md#treti-lamac-posun-stranky-jako-dalsi-neznama): zčásti a nespolehlivě; čísla jednoho běhu kolísají o desítky bodů.
+
+- [Stojí znak `v` jinde než na kole?](ZNACKY.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
+- [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](ZNACKY.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.
+- [Co leží na jedné loukoti se znaky řady a kam míří nápisy středu?](ZNACKY.md#co-lezi-na-jedne-loukoti-se-znaky-rady-a-kam-miri-napisy-stredu): prstence zarovnané nejsou; čáry od `d` skrz nápisy se sejdou, bez kontroly.
+- [Která slova kola stojí i jinde v knize, a kde stojí `dairal`?](ZNACKY.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal): 24 z 60 jen na kole; `dairal` nerozhodnuto; vzácná slova na stránkách s kruhy, bez kontroly.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.
