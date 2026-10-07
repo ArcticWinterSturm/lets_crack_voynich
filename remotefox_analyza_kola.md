@@ -243,6 +243,17 @@ Ověření [hypotézy 1](#hypotezy-k-overeni), že prstence 1 a 3 jsou jeden tex
 
 V prvním prstenci stojí `saiin`, čára, `v`. Ve třetím `v`, čára, `daiin`. Třetí prstenec tedy končí znakem, kterým první začíná, a první končí slovem skoro stejným, jakým třetí začíná. Ze 1 643 způsobů, jak by oba prstence mohly začínat, to vyjde při jediném. A `v` stojí u začátku i ve čtvrtém prstenci.
 
+**Smyčka vypsaná za sebou** (značky tučně, jako v tabulkách výš):
+
+| krok | co se čte |
+|---|---|
+| třetí prstenec, od čáry dokola | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `eeety` **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` `dal` **`172`** `daiin` `aiin` `otal` `daro` |
+| skok ven | **`v`** na konci třetího prstence, **`v`** na začátku prvního |
+| první prstenec, od čáry dokola | `sa` **`l`** **`y`** `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`g`** `sos` `okey` `defo` **`f`** **`o`** `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
+| návrat dovnitř | `saiin` na konci prvního prstence, `daiin` na začátku třetího |
+
+Je to kruh, takže se do něj dá vstoupit i prvním prstencem: pak je `saiin`, `daiin` skok dovnitř a `v`, `v` návrat ven. `dairal` vně kruhu stojí u začátku prvního prstence, hned nad jeho `v`. Třetí prstenec má 31 položek, první 53; dohromady 84.
+
 ![Kolo na f57v: co mají prstence 1 a 3 společného, spojeno čarou; fialově saiin a daiin, oranžově v a v, žlutě volné místo na konci třetího prstence](images/teorie/f57v_kolo_prstence_1_3.jpg)
 
 - **Prstence jsou svázané do smyčky:** z konce třetího přes `v` a `v` do prvního, z konce prvního přes `saiin` a `daiin` zpátky do třetího. Na obrázku je to kříž vlevo nahoře.
