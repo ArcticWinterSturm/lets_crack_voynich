@@ -3899,3 +3899,10 @@ Noc po dni nad kolem f57v. RemoteFox: přes noc držet frontu pokusů, nepushova
 - I45 doměřeno (`data/glyph_gaps_run.txt`, poslední blok): jen obě mezery jisté: osamělé znaky 107, zvlášť z obou stran 21 %, užší mezera medián 0,75 (dolní čtvrtina 0,62, pod polovinou 6 %), širší 1,16; slova 7 171, 29 %, 0,82 (0,65, 9 %), 1,22.
 - I51 kontrola síly (`data/state_line_cycle_power_run.txt`), pravé číslování / nejvyšší ze 16 náhodných / stejně vysoko: cyklus sám bez nul +13,3 / +1,7 / 0, +11,3 / +1,3 / 0, +13,4 / +3,0 / 0; čtvrtina nul +7,7 / +3,1 / 0, +5,3 / +1,4 / 0, +3,0 / +2,0 / 0; cyklus a šev bez nul +4,5 / +2,0 / 0, +3,2 / +1,4 / 0, +2,8 / +1,3 / 0; čtvrtina nul +0,4 / +2,0 / 7, +5,7 / +1,3 / 0, +2,0 / +2,4 / 2.
 - I50 druhá kontrola síly (`data/state_groups_power2_run.txt`), pravé dělení / rozsah 16 náhodných / stejně vysoko: líc a rub bez nul +9,1 / +2,8 až +6,6 / 0 a +7,6 / +2,1 až +6,2 / 0; čtvrtina nul +6,8 / +2,6 až +6,6 / 0 a +1,6 / +0,5 až +3,8 / 9; druh stránky +5,3 / −0,2 až +3,7 / 0 a +3,6 / −0,6 až +1,9 / 0; čtvrtina +2,5 / −0,6 až +2,2 / 0 a +1,6 / −0,4 až +2,0 / 2; složka +7,8 / +0,5 až +4,1 / 0 a +7,4 / +1,3 až +3,7 / 0; čtvrtina +0,9 / −0,6 až +2,5 / 11 a +1,2 / −0,9 až +1,9 / 2. Rukopis proti náhodným dělením stránek, jak je psán: stránka po dvou −0,1 (13 stejně vysoko), líc a rub +1,0 (2), stránka po čtyřech +0,2 (9), druh stránky +0,4 (12).
+
+### Začátek slova podle zbytku a konce předchozího slova (`scripts/start_given_state.py`, `data/start_given_state_run.txt`; FAKTA I55; hlavní relace)
+
+- ruce 2 a 3, jak je psán (19 548 dvojic): (a) 47,5 %, (c) 62,7 %, (d) 68,7 %, viděno 83,3 %; rozdané znovu (c) 62,7, (d) 61,2; pravidlo ve všech 78,0 / 94,0; v polovině 66,7 / 72,7.
+- ruka 1 (8 574 dvojic): 53,5 / 68,5 / 68,8, viděno 73,7 %; rozdané znovu 68,3 / 67,3; pravidlo ve všech 75,7 / 90,5; v polovině 72,0 / 75,5.
+- samostatná slova, ruce 2 a 3: 49,7 / 63,1 / 70,3; pravidlo 75,8 / 96,6; polovina 68,3 / 76,2.
+- → začátek není plně daný; ruka 1 skoro vůbec.

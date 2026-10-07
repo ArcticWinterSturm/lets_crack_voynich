@@ -54,6 +54,7 @@ Krátce, co si RemoteFox myslí (stav k 6. 10. 2026), a co to v měřeních podp
 | znak na začátku řádku sám nic nenastavuje | u rukou 2 a 3 −1,4 až +0,8 odchylky, tabulka by dala 8 až 10 | I42 |
 | kolo stránky jako jednoduché dělení stránek do pár skupin vidět není | stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech, druh stránky, složka: u rukou 2 a 3 −0,2 až +1,7 odchylky, náhodná dělení −1,6 až +1,9; kolo o čtyřech polohách by dalo +5,4 až +8,1 bez nulových slov a +2,0 až +5,5 se čtvrtinou (dvakrát ze šesti nerozeznatelné od náhodného dělení). Kolo o dvou, pěti a devíti polohách (líc a rub, druh stránky, složka) by test bez nulových slov poznal taky, se čtvrtinou jen někdy | I50 |
 | vymyšlený znak není „znak navíc“ | vyhýbání patří prvnímu znaku řádku jako takovému, i u řádků bez znaku navíc; znak navíc sám se vyhýbá jen slabě a nejde v pořadí řady | I46, A23 |
+| začátek slova není jen ozdoba podle stavu z předchozího slova | ze zbytku slova a konce předchozího slova jde u rukou 2 a 3 uhodnout 69 % začátků, plné pravidlo by dalo 94 %, zbytek slova sám 63 %; u ruky 1 konec předchozího slova nepřidá nic (68,5 → 68,8 %) | I55 |
 | zdvojení nevysvětlí celý šev | pro `y` platí jen u ruky 1, pro `d` nestále; stejně silná vyhýbání jsou i bez zdvojení (`d` po `-r`) | I47 |
 | šev není pootočení jednoho kola | po různých koncích jsou začátky různě nerovné (2,2 až 3,2 bitu) | I43 |
 | pomůcka nepíše text jako rukopis | 10 až 25 měr z 36, kus rukopisu má 34 až 36 | I39, I40 |

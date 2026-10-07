@@ -1,0 +1,49 @@
+the start of a word guessed on lines not learned from: share right | (a) the commonest start, (b) by the last glyph before, (c) by the rest, (d) by the rest and the last glyph before | the share of words whose rest with that last glyph was seen in the learned lines
+
+##### written, hands 23: 19548 pairs of neighbouring words, with a start 52.5%
+  manuscript                                                                   (a) 47.5%  (b) 47.5%  (c) 62.7%  (d) 68.7% | seen 83.3%
+  planted: starts dealt anew (nothing to find)                                 (a) 47.5%  (b) 47.5%  (c) 62.7%  (d) 61.2% | seen 83.3%
+  planted: the start set by the rest and the last glyph before, in all words   (a) 49.1%  (b) 49.1%  (c) 78.0%  (d) 94.0% | seen 83.3%
+  planted: the same rule in half of the words                                  (a) 49.8%  (b) 49.8%  (c) 66.7%  (d) 72.7% | seen 83.3%
+
+##### written, hands 1: 8574 pairs of neighbouring words, with a start 46.5%
+  manuscript                                                                   (a) 53.5%  (b) 53.5%  (c) 68.5%  (d) 68.8% | seen 73.7%
+  planted: starts dealt anew (nothing to find)                                 (a) 53.5%  (b) 53.5%  (c) 68.3%  (d) 67.3% | seen 73.7%
+  planted: the start set by the rest and the last glyph before, in all words   (a) 55.4%  (b) 55.4%  (c) 75.7%  (d) 90.5% | seen 73.7%
+  planted: the same rule in half of the words                                  (a) 52.6%  (b) 52.6%  (c) 72.0%  (d) 75.5% | seen 73.7%
+
+##### clean, hands 23: 19338 pairs of neighbouring words, with a start 52.7%
+  manuscript                                                                   (a) 47.3%  (b) 47.3%  (c) 62.6%  (d) 68.6% | seen 83.9%
+
+##### clean, hands 1: 8344 pairs of neighbouring words, with a start 46.8%
+  manuscript                                                                   (a) 53.2%  (b) 53.2%  (c) 68.3%  (d) 68.5% | seen 74.9%
+
+##### careful, hands 23: 22338 pairs of neighbouring words, with a start 48.1%
+  manuscript                                                                   (a) 51.9%  (b) 51.9%  (c) 62.6%  (d) 72.2% | seen 92.1%
+
+##### careful, hands 1: 9474 pairs of neighbouring words, with a start 45.0%
+  manuscript                                                                   (a) 55.0%  (b) 55.0%  (c) 69.8%  (d) 72.1% | seen 85.3%
+
+##### loose, hands 23: 22984 pairs of neighbouring words, with a start 48.6%
+  manuscript                                                                   (a) 51.4%  (b) 51.4%  (c) 60.4%  (d) 71.4% | seen 94.3%
+
+##### loose, hands 1: 9468 pairs of neighbouring words, with a start 46.5%
+  manuscript                                                                   (a) 53.5%  (b) 53.5%  (c) 69.2%  (d) 70.0% | seen 88.6%
+
+##### standing, hands 23: 21233 pairs of neighbouring words, with a start 50.3%
+  manuscript                                                                   (a) 49.7%  (b) 49.7%  (c) 63.1%  (d) 70.3% | seen 92.1%
+  planted: starts dealt anew (nothing to find)                                 (a) 49.7%  (b) 49.7%  (c) 63.2%  (d) 61.7% | seen 92.1%
+  planted: the start set by the rest and the last glyph before, in all words   (a) 48.2%  (b) 49.5%  (c) 75.8%  (d) 96.6% | seen 92.1%
+  planted: the same rule in half of the words                                  (a) 49.0%  (b) 49.0%  (c) 68.3%  (d) 76.2% | seen 92.1%
+
+##### standing, hands 1: 9121 pairs of neighbouring words, with a start 45.7%
+  manuscript                                                                   (a) 54.3%  (b) 54.3%  (c) 70.8%  (d) 70.7% | seen 85.5%
+  planted: starts dealt anew (nothing to find)                                 (a) 54.3%  (b) 54.3%  (c) 70.5%  (d) 69.6% | seen 85.5%
+  planted: the start set by the rest and the last glyph before, in all words   (a) 55.1%  (b) 55.1%  (c) 76.6%  (d) 95.1% | seen 85.5%
+  planted: the same rule in half of the words                                  (a) 57.7%  (b) 57.7%  (c) 72.6%  (d) 77.9% | seen 85.5%
+
+##### bucket, hands 23: 19927 pairs of neighbouring words, with a start 53.4%
+  manuscript                                                                   (a) 46.6%  (b) 46.6%  (c) 64.0%  (d) 69.7% | seen 86.7%
+
+##### bucket, hands 1: 8702 pairs of neighbouring words, with a start 50.9%
+  manuscript                                                                   (a) 49.1%  (b) 49.1%  (c) 67.5%  (d) 67.0% | seen 78.3%

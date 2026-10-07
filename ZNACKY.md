@@ -40,6 +40,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 - Kolo stránky jako jednoduché dělení stránek do skupin (stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech, složka, druh stránky) u rukou 2 a 3 nevyčnívá nad náhodná dělení (I50); padá slabě, u ruky 1 test nestačí. Test pozná kolo o dvou až devíti polohách, když mění tabulku všech slov; se čtvrtinou nulových slov jen někdy.
 - Rozvrh, při kterém místo řádku v cyklu dvou až sedmi samo mění celou tabulku, u rukou 2 a 3 není (I51); cyklus složený se švem padá slabě a se čtvrtinou nulových slov ho test nerozliší. U ruky 1 test nestačí; cyklus tří tam vychází nad náhodná číslování a došetření ho nepotvrdilo ani nevyvrátilo.
 - Hledat dělení archů do skupin bez hádání se nepovedlo (I52): zkouška na půlce textu nepotvrdí ani pravé dělení zasazeného kola a hledání ho najde nanejvýš zčásti. Nerozhodnuto; ověřit jde dělení řečené předem.
+- Začátek slova není plně daný koncem předchozího slova a zbytkem slova: u rukou 2 a 3 jde tak uhodnout 69 % začátků (plné pravidlo by dalo 94 %, zbytek slova sám dá 63 %), u ruky 1 konec předchozího slova nepřidá nic (I55).
 - Šev není jedno rozdělení začátků posunuté po kruhu (I43).
 - „Znak, který si písař vymyslí proti řádku nad sebou“ není znak, který korpus odděluje jako přidaný navíc: vyhýbání znaku nad sebou patří prvnímu znaku řádku jako takovému (I46).
 - Dvě třetiny osamělých znaků běžného textu visí na skenech na sousedním slově (nejistá mezera je úzká jako mezera uvnitř slova). Třetina stojí zvlášť, ale jen tak jako obyčejné slovo (užší z obou mezer 0,75 střední mezery řádku, u slov 0,82); zvláštní odstup jako značky na kole nemá žádná (I45, po recenzi zúženo a doměřeno).
@@ -395,6 +396,7 @@ Znak přidaný navíc před první slovo řádku je vlastní téma. Popsaný je 
 | Je znak navíc „konec slova, které tam není“, tedy šev? | Ne. Uvnitř řádku končí slovo před `ch` na `y`, `n`, `l` nebo `r`; `n`, `l`, `r` jako znak navíc nestojí nikdy. Po `-y` začíná další slovo na `q` ve 28 %, po znaku navíc `y` nikdy. | A23 | tamtéž |
 | Jsou klíče dva, znak řádku a stránka? | Ne. Uvnitř stránky si řádky se stejným znakem nejsou podobnější (−0,6 až +2,4 odchylky); zasazený klíč nad pětinou slov test vidí s +11 až +55. Malý signál u prvního znaku všech řádků dělají první řádky odstavců. | A24 | [zápis](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky) |
 | Vyhýbá se začátek řádku řádku nad sebou i na korpusu, a která jeho část? | Ano, silně a u všech rukou: stejný první znak pod sebou 230krát místo 434 (−11,4 odchylky). Patří to prvnímu znaku řádku jako takovému: řádky bez znaku navíc −10,5, znak navíc sám jen −2,1, a to, jestli řádek znak navíc má, se nestřídá. | I46 | [zápis](#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast) |
+| Je začátek slova plně daný koncem předchozího slova a zbytkem slova (krok 2 teorie)? | Ne. Ruce 2 a 3: podle zbytku 62,7 %, se koncem předchozího slova 68,7 % správně uhodnutých začátků (po řezech až 72,2 %); ruka 1: 68,5 → 68,8 % | zasazené pravidlo ve všech slovech 94,0 %, v polovině slov 72,7 %, začátky rozdané znovu 61,2 %; hádá se nejčastější začátek; stav jen poslední znak; bez recenze | I55 | [zápis](#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova) |
 | Střídá se první znak řádku pod sebou? | Ano, a se směrem: stejný znak pod sebou 267krát místo čekaných 492, `q` nad `ch` 37krát a obráceně 12krát, `y` nad `d` 58krát a obráceně 33krát; nesouměrnost 130 proti 77 ± 10 (0 z 1 000 zamíchání). Pevný cyklus to není. U oddělených znaků navíc tohle střídání není, patří tedy začátkům slov, ne značce. | E20 | [zápis](#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky) |
 | Čím řádek začíná? | První slovo řádku má začátek nebo vysoký znak v 84 % případů, uvnitř řádku v 60 %, u všech rukou stejně. Nový jev to není: celý přebytek dělají `d`, `y`, `s`, tedy tatáž čtvrtina řádků se znakem navíc spočítaná jinak (`q` a `o` je na začátku řádku míň než uvnitř). Řádek skoro nezačíná holým `ch`, `sh` nebo `a`; taková slova dostanou znak před sebe. | A25 | [zápis](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym) |
 | Začíná se za kresbou znovu jako na začátku řádku? | Skoro. Na `d`, `y`, `s` začíná 47,9 % prvních slov řádku, 41,7 % prvních slov za kresbou uprostřed řádku (750 slov), 15,9 % slov uvnitř týchž přerušených řádků a 12,1 % slov uvnitř všech řádků. Kresba přeruší na stránkách bylin třetinu řádků. Čísla po rukou jsou v zápisu. | A35 | [zápis](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku) |
@@ -835,7 +837,7 @@ Každý test musí umět dvě věci: dívat se na to, co následuje při daném 
 2. **K2 uvnitř archu:** zkouška z I36 znovu, ale po arších.
 3. **z₀:** mění první znak řádku, co znamenají slova za ním? Stejná zkouška se stavem „první znak řádku“.
 4. **K3:** totéž se stavem „místo slova v řádku“.
-5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek. Po upřesnění RemoteFox (nahrazené kusy nebo přidané koncovky) totéž pro koncovku: je plně daná stavem a zbytkem slova?
+5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek. Po upřesnění RemoteFox (nahrazené kusy nebo přidané koncovky) totéž pro koncovku: je plně daná stavem a zbytkem slova? *Začátek změřen 7. 10. v noci ([zápis](#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova), I55): plně daný není; u rukou 2 a 3 rozhoduje konec předchozího slova zčásti, u ruky 1 skoro vůbec.*
 6. Teprve když 1 až 5 něco nechají: lamač s oběma koly naráz (jedna tabulka, posun podle archu a podle posledního znaku).
 7. **Zdvojení začátku:** chybí začátek slova právě tam, kde by opakoval znak před sebou? Uvnitř řádku je to poslední znak předchozího slova, na začátku řádku znak navíc. Počet zdvojení proti nule, která drží šev (prostá nezávislost konce a začátku nestačí), a se zasazenou kontrolou: pravidlo „vynech začátek, když by zdvojil“ zasazené do textu, který ho nemá. K tomu přeměřit vyhýbání prvního znaku řádku znaku nad ním (E20) na normalizovaném korpusu.
 8. **Popisky jako výstup se stavem:** je první znak popisku klíčem ke zbytku slova? Jsou si zbytky popisků pod stejným prvním znakem na téže stránce podobnější než pod různým, a dá táž věc nakreslená dvakrát (páry rostlin) pod stejným prvním znakem stejný zbytek? Test odtrháváním znaků (I34) tohle nevidí. Síla bude malá: popisků je 1 037 a dvojic „táž věc dvakrát“ určených lidmi pět.
@@ -1221,6 +1223,32 @@ Meze: jen začátky podle dělení slova v projektu a jen zbytky, které se pí�
 Počty v četnostech (28 z 227 a další) jsou z přepočtu při recenzi 7. 10. (`docs/pozorovani/recenze_2026-10-07.md`, nález 2), ověřeného znovu; skript je netiskne.
 
 **Soubory:** `scripts/doubled_start.py`, `data/doubled_start_run.txt`, FAKTA I47
+
+#### Je začátek slova plně daný koncem předchozího slova a zbytkem slova?
+
+Bod 5 z [Co by rozhodlo](#co-by-rozhodlo), tedy krok 2 teorie: jednotka textu dá zbytek slova a začátek se na něj nasadí podle stavu, který se čte z konce právě napsaného slova. Pak začátek sám nic nenese: kdo zná zbytek slova a poslední znak slova před ním, začátek určí. Šev je známý (D6); neznámé bylo, kolik ze začátku rozhoduje. Míra je prostá: sousední slova uvnitř řádku, každé slovo je začátek (`qo`, `o`, `q`, `d`, `y`, `s`, nebo nic) a zbytek. Začátek se hádá na řádcích, ze kterých se neučilo (ob řádek, oběma směry), jako nejčastější začátek viděný v naučených řádcích: (a) vůbec, (c) u toho zbytku, (d) u toho zbytku po tom posledním znaku předchozího slova. Kontroly: začátky každého zbytku rozdané znovu mezi jeho slova (po vazbě na předchozí slovo nezbyde nic; (d) nesmí být nad (c)), a zasazené pravidlo, kde každý zbytek po každém posledním znaku dostane jeden začátek, ve všech slovech (strop, kam hádání při tomhle množství textu dosáhne) a v polovině slov. Šest podob textu, ruce 2 a 3 dohromady a ruka 1.
+
+**Výsledek:** **ne. U rukou 2 a 3 rozhoduje konec předchozího slova o začátku jen zčásti, zhruba jako pravidlo, které platí ve třetině až polovině slov; u ruky 1 nepřidá nic. Víc o začátku říká zbytek slova sám.** Podíl správně uhodnutých začátků:
+
+| | jen nejčastější začátek | podle zbytku slova | podle zbytku a konce předchozího slova |
+|---|---|---|---|
+| **rukopis, ruce 2 a 3,** jak je psán | 47,5 % | 62,7 % | 68,7 % |
+| začátky rozdané znovu (nic k nalezení) | 47,5 % | 62,7 % | 61,2 % |
+| zasazené pravidlo ve všech slovech (strop) | 49,1 % | 78,0 % | 94,0 % |
+| zasazené pravidlo v polovině slov | 49,8 % | 66,7 % | 72,7 % |
+| **rukopis, ruka 1,** jak je psán | 53,5 % | 68,5 % | 68,8 % |
+| ruka 1, začátky rozdané znovu | 53,5 % | 68,3 % | 67,3 % |
+| ruka 1, zasazené pravidlo ve všech slovech | 55,4 % | 75,7 % | 90,5 % |
+
+Ostatní podoby textu, podle zbytku → podle zbytku a konce (očištěný / opatrný řez / volný řez / samostatná slova / bucket): ruce 2 a 3 62,6 → 68,6 / 62,6 → 72,2 / 60,4 → 71,4 / 63,1 → 70,3 / 64,0 → 69,7 %; ruka 1 68,3 → 68,5 / 69,8 → 72,1 / 69,2 → 70,0 / 70,8 → 70,7 / 67,5 → 67,0 %.
+
+- **Ruce 2 a 3: konec předchozího slova přidá 6 až 11 bodů** k tomu, co říká zbytek slova (15 bodů nad prosté hádání). Plné pravidlo by přidalo 16 bodů a dostalo se na 94 %; rukopis končí na 69 až 72 %. Proti textu bez vazby (61,2 %) je rukopis o 7,5 bodu výš, pravidlo v polovině slov o 11,5, plné o 33.
+- **Ruka 1: konec předchozího slova o začátku neříká skoro nic** (68,5 → 68,8 %; nejvíc +2,3 bodu po opatrném řezu). Šev u ruky 1 je, ale začátek slova podle `word_parts` neřídí. Krok 2 teorie v téhle podobě u ruky, která psala kolo, nemá oporu.
+- **Co to pro teorii znamená:** začátek slova není jen ozdoba nasazená podle stavu z předchozího slova. Z větší části patří ke slovu (zbytek ho určuje víc než soused), a kde soused rozhoduje, je to u menší části slov. Zůstává možnost, že stav je širší než poslední znak (nastavení řádku, stránky), a tu tenhle test nevidí.
+
+Meze: hádá se nejčastější začátek, takže míra je hrubá (správně nebo špatně, ne pravděpodobnost); stav je jen poslední znak předchozího slova (šest nejčastějších a „ostatní“); začátek je přihrádka podle `word_parts`, ne první glyf; zasazené pravidlo losuje ze začátků, které zbytek skutečně má; první slova řádků se neměří. Bez recenze.
+
+**Soubory:** `scripts/start_given_state.py`, `data/start_given_state_run.txt`, FAKTA I55
 
 #### Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku
 
@@ -1769,6 +1797,7 @@ Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddíl
 - **6. 10. 2026, večer. Pomůcka podle teorie kola na krátkém textu.** Zadání RemoteFox: zašifrovat latinu a italštinu pomůckou, jak je popsaná. Pořadí řeči schová a jde přečíst zpět; šev nedělá (I39). Viz [zápis](#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus).
 - **6. 10. 2026, večer. Stránka učesána.** Na přání RemoteFox: co ukázal sken, je v popisu listu f57v; dvě měření nad skupinami značek (I37, I38) jsou mezi pokusy; v teorii zůstaly hypotézy a čtení; tučné úvody v teorii jsou podkapitoly, na které jde odkázat.
 - **7. 10. 2026, v noci. Krátké řádky a zbytky popisků.** Řádek o jednom slově znak navíc má jako ostatní (10 z 29; první „1 z 29“ byl artefakt korpusu, opraveno po recenzi). První znak popisku klíčem ke konci slova není; podobnost zbytků pod stejným prvním znakem dávají obyčejná slova taky (I48). Viz [zápis](#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku).
+- **7. 10. 2026, ve čtyři ráno. Začátek slova podle stavu.** Bod 5: začátek slova plně daný koncem předchozího slova a zbytkem není (69 % proti 94 % u plného pravidla); u ruky 1 konec předchozího slova nepřidá nic. I55. K I50 a I51 doplněny kontroly síly, k I45 doměření znaků s oběma jistými mezerami.
 - **7. 10. 2026, ve dvě ráno. Devátá recenze, délka textu, druhý lamač.** Recenze nočních výsledků: čtrnáct nálezů, jeden vážný (I48: „řádek o jednom slově znak navíc nemá“ byla chyba měření, korpus jednoslovným řádkům znak nepřiděluje; staženo). Zúženo I45 (osamělé znaky), I44 (sloupce nad jiné seznamy nevyčnívají), I47 (čtyřikrát, ne desetkrát), I50 až I52. Nově: zkouška obou kol naráz by potřebovala dvakrát až čtyřikrát víc textu (I53); druhý lamač vlastní pomůcku zčásti rozlouskne z návaznosti (I54).
 - **7. 10. 2026, v půl druhé ráno. Došetření ruky 1 a hledání dělení.** Cyklus tří u ruky 1 se nepotvrdil (na půlkách stránek +0,1 až +1,6, náhodná číslování až +3,1). Dělení archů se hledáním najít nedá, hledání nenajde ani zasazené kolo; ověřit jde jen dělení řečené předem. I52.
 - **7. 10. 2026, po půlnoci. Rozvrh po řádcích.** Číslo řádku v cyklu dvou až sedmi jako stav: u rukou 2 a 3 nic (zasazený cyklus +13,4), u ruky 1 cyklus tří +2,5 až +3,8 tam, kde test sílu nemá. I51. K I50 doplněna kontrola síly proti náhodným dělením zasazeného textu.
