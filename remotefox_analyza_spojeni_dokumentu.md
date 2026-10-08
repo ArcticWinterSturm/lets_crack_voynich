@@ -66,7 +66,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Jednadvacet teorií
 | 17 | **Znaky skupiny jsou glyfy slova.** | Poslední a první glyf slova mezi jeho znaky, proti rozdání skupin. | **poslední ano u slov se šablonou:** 5 ze 7 (0,4 %; viděno předem); první ne |
 | 18 | **Slova sloupce jsou vyhláskovaná položkami kola** („v kruhu máme totiž taky `sa l y`“). | Slova, která jsou položky jednoho prstence vedle sebe, proti četnosti takových slov v knize. | **ne víc, než dá četnost:** `saiin`, `sa` `l` `y`, `dar` `y`; 3 proti 2,5 |
 | 19 | **Řádky vedle slova jsou varianty jedné věty** a mají stejný počet slov z nějakého důvodu („napravo od něj dvě nebo tři varianty. pak jsou tam věty o stejném počtu slov?“). | Podoba slov na stejném místě dvou řádků proti přeházeným řádkům a proti 90 stránkám knihy; rozptyl počtu slov proti naplnění stejně širokých řádků; řádky téhož slova sloupce proti sousedům. | **ne:** f66r je v podobě řádků 27. až 70. z 90 stránek, počet slov dává šířka řádku, řádky téhož slova si podobnější nejsou. [Zápis](ZNACKY.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov), I78 |
-| 20 | **Znak je počet** („možná jsou tam nějaké indexy, ala odpočítej stejné počty od začátku“): místo znaku v řadě sedmnácti se odpočítá po prstenci nebo po řádku. | Položka, na kterou počet padne, proti slovu sloupce a prvnímu slovu řádku; tři prstence, oba směry; proti počtům rozdaným znovu. | **stopa na hraně:** od konce prvního prstence padne `o` na `saiin`, `r` na `qokar` (slovo `qokal`), `x` na `shkeal` (slovo `ykeol`); 1 %, přes všechna zkoušená čísla 3,6 %; na f49v ne. [Zápis](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole), I83 |
+| 20 | **Znak je počet** („možná jsou tam nějaké indexy, ala odpočítej stejné počty od začátku“): místo znaku v řadě sedmnácti se odpočítá po prstenci nebo po řádku. | Položka, na kterou počet padne, proti slovu sloupce a prvnímu slovu řádku; tři prstence, oba směry; proti počtům rozdaným znovu. | **stopa na hraně:** od konce prvního prstence padne `o` na `saiin`, `r` na `qokar` (slovo `qokal`), `x` na `shkeal` (slovo `ykeol`); 1 %, přes všechna zkoušená čísla 3,6 %; na f49v ne; [níž](#teorie-20-znak-jako-pocet) |
 | 21 | **Znak je úhel:** slovo sloupce stojí na kole na úhlu, kde jeho znak stojí v řadě. | Položky prstenců 1, 3 a 4 do 5° od čtyř úhlů znaku proti slovu; proti skupinám rozdaným znovu. | **ne** (23 až 92 %); zůstává jedno pozorování: `saiin` stojí nad švem řady a ve sloupci u `o` 195 `l` (I83) |
 
 ## Teorie 1: co znak dělá s řádky
@@ -228,6 +228,27 @@ Sloupec slov a sloupec znaků proti sobě, bez řádků textu ([zápis](ZNACKY.m
 - **Zbylý znak jde se středem:** `o` u dvou slov na `-ary`, `sh` u dvou slov na `sal-`. Na pěti případech se to změřit nedá; 169 u `dary` má smyčku jako `o`, pokud se počítá, jsou to tři ze tří.
 - **Varianty, běžící text, slova z kola: nic.** `saiin` a `sa` `l` `y` stojí v prvním prstenci hned za sebou (298° a 312°), ale slov sloupce psaných položkami kola je tolik, kolik dá četnost.
 
+## Teorie 20: znak jako počet
+
+Tvůj nápad s indexy, doslova: znak sloupce má v řadě sedmnácti své místo, a to místo se odpočítá po prstenci. Vyšel jeden směr, od konce prvního prstence ([zápis](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole), I83):
+
+```
+místo v řadě          1      2     3       4  5      6       7  8  9     10    11    12     13     14     15    16     17
+znak řady             o      l     d       r  v      x       k  m  f     169   t     r      170    171    y     c      172
+1. prstenec od konce  saiin  sher  k       o  dydas  shkeal  l  o  d     okal  okal  qokar  daram  okeey  r     v      karody
+slova sloupce         saiin        qotesy            ykeol         dary              qokal                rary  ykaly
+                      qolsa        raral             doly          salf                                   qor
+                                                                                                          fary
+```
+
+Čte se to po sloupcích. Znak `o` je v řadě první; první položka prvního prstence od konce je `saiin`; a slovo, které na listu stojí u znaku `o`, je `saiin`.
+
+- **Tři slova sedí celá nebo skoro:** `saiin` u `o` (místo 1, položka `saiin`), `qokal` u `r` (místo 12, položka `qokar`), `ykeol` u `x` (místo 6, položka `shkeal`).
+- **Tři další aspoň písmenem:** `rary` a `qor` u `y` (místo 15, položka `r`), `dary` u `f` (místo 9, položka `d`).
+- **Sedm nesedí vůbec,** a u téhož znaku stojí různá slova: u `o` taky `qolsa`, u `x` taky `doly`. Samotný počet tedy slovo neurčuje.
+- **Kolik to váží:** když se počty rozdají mezi znaky znovu, tři takhle podobná slova vyjdou v 1 % případů; přes všechno, co jsem v téhle teorii zkoušela (tři prstence, oba směry, odpočítání po řádku), má aspoň jedno stejně vzácné číslo 3,6 % rozdání. Na f49v, kde je taky sloupec znaků, se to nezopakovalo.
+- **`r` je v řadě dvakrát** (místa 4 a 12); beru to, které sedí líp. `s`, `sh` a `air` v řadě nejsou, takže `sals` a `saly` v tabulce chybí.
+
 ## Teorie 9 a 10: odstavce listu
 
 List má pět odstavců. Každý začíná slovem s vysokým znakem vpředu a má před sebou svůj kus sloupce znaků:
@@ -270,3 +291,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **07:22** Poslední agent je zpět (teorie 2, zúžený test): řada a čtvrtý prstenec pootočené proti sobě šev nedělají, a test to tentokrát vidí od desetiny až pětiny slov místo od třetiny. Zapsáno jako I80. Nahoře na stránce je souhrn, kde to stojí. Na pozadí už nic neběží.
 - **07:32** Stopa „krok o dvě místa po čtvrtém prstenci a šev ruky 1“ dopočítaná ve čtyřech čteních a s kontrolou na deseti kolech: drží se jen s pravidlem „slovo prstence dává první glyf“ (0,75 %; s háčky jako `r` 2,25 %), bez něj nic, u rukou 2 a 3 nic. Zapsáno jako I81. První běh měl chybu v nule (falešných 0,00 %), opraveno před zápisem.
 - **07:44** Dvě věci, zatímco běží druhá recenze. Teorie 9 a 10 přepočítané skriptem (I82): rychlý počet nebral třetí číslovaný znak 195, a ten u druhého řádku odstavce nestojí; „číslované znaky jsou druhé znaky odstavců“ je tím slabší. Teorie 20 a 21 (I83), tvůj nápad s indexy: znak jako počet odpočítaný od konce prvního prstence dává stopu na hraně (`saiin`, `qokar`, `shkeal`; 3,6 %), znak jako úhel nic. Souhrn nahoře má novou skupinu „stopy na hraně“.
+- **07:47** K teorii 20 přidaný oddíl s tabulkou, kde je to vidět po sloupcích. K stopě u ruky 1 (I81) rychlý počet celých slov: `-r aiin` je silné u všech tří rukou (25 proti 12, 79 proti 21, 110 proti 34), není to tedy věc ruky 1; `teodar` stojí v textu ruky 1 dvakrát a obakrát po slově na `-y`.
