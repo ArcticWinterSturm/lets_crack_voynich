@@ -22,6 +22,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 5 | **Čtvrtiny a přechodový graf středu:** odstavce nebo bloky listu odpovídají čtvrtinám kola a nápisy středu říkají, kam se jde dál. | Kde na kole leží položky jednotlivých slov sloupce proti hranicím čtvrtin a nápisům středu. | **zčásti:** sloupec je první čtvrtina čtvrtého prstence a k ní čtyři položky pod nápisem `otodaram`; odstavce listu s ničím na kole nesedí; [níž](#teorie-5-kde-na-kole-sloupec-lezi) |
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: podoba slov, stejná jádra, stejné začátky a konce; proti paprskům rozdaným znovu mezi slova sloupce. | **ne:** podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75, stejný začátek 12 proti 14,0, stejný konec 18 proti 21,6 (všude 72 až 88 %). Rychlý počet. |
 | 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet. |
+| 8 | **Řádky nesou části slova sloupce, u kterého stojí:** jeho prostředek (`ar`, `al`, `ol`, `or`), první nebo poslední glyf, nebo kus slova. | Šest měr přes všech 266 slov řádků; proti slovům sloupce rozdaným znovu mezi bloky. Nestojí na zarovnání s kolem. | **ne:** prostředek 25 proti 25,5, stejný začátek 24 proti 19,9 (24 %), kus tří glyfů 10 proti 9,5; stejný konec je spíš vzácnější (70 proti 82,2; 7 %). Rychlý počet. |
 
 ## Teorie 3: je shoda se čtvrtým prstencem náhoda?
 
@@ -114,3 +115,4 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **04:58** Teorie 4 a 5 mají první výsledek, teorie 7 (jedno pootočení) nevyšla. Agenti na teoriích 1 až 3 běží.
 - **05:00** Teorie 6 (řádek jako rozvinutí slov na paprsku) nevyšla. Čekám na agenty.
 - **05:25** Kalibrace je zpět: shoda sloupce slov se čtvrtým prstencem je na úrovni náhody (4,3 % náhodných listů; dvě shody stojí na dvojím čtení jednoho háčku). Opraveno ve spisu, v tabulkách měření i na stránce analýzy. Teorie 4 a 5 na ní stojí; šablona sedmi slov na ní nestojí.
+- **05:28** Teorie 8 (řádky nesou části slova sloupce) nevyšla. Čekám na agenty u teorií 1 a 2.
