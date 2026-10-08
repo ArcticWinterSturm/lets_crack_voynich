@@ -311,6 +311,8 @@ Pět míst řady sedmnácti nejsou písmena běžného textu. Pro čtyři z nich
 
 f57v je tenhle list s kolem, f66r je sloupec jednotlivých značek na druhém listu téhož archu. Znak 169 stojí v řadě vždy těsně se znakem `v` (v přepisu `169v`). **V běžném textu knihy čtyři číslované znaky nestojí ani jednou:** jsou jen v řadě na kole (každý čtyřikrát, v každé čtvrtině na stejném místě), jednou navíc ve vnitřních prstencích kola (170 a 171 ve čtvrtém, 172 ve třetím), a dva z nich ještě jednou ve sloupci na f66r. **Znak `v` stojí v běžném textu jednou,** ve slově `vor` na f3r, a na skenu není jisté, že je to tentýž znak; na kole stojí čtrnáctkrát, v řadě i jako značka před slovy ve všech třech ostatních prstencích. Ve sloupci na f66r není.
 
+Od 8. 10. čteme `169v` jako dva znaky a jedno další 169 ve třetím prstenci (přepis tam má `vo`); počty v tabulce jsou podle přepisu. Obrázek a důvody jsou u [listu f66r](#cislovane-znaky-na-listu-a-na-kole).
+
 > ?? **RemoteFox, hypotéza:** Možná to nejsou znaky abecedy, ale oddělovače, nebo zvláštní značky s pokyny, co s kolem dělat. Do textu se nepíšou, protože nejsou jeho součástí; jsou součástí pomůcky.
 
 Co se k tomu dá říct z poloh, bez výkladu: v řadě nestojí pravidelně (místa 5, 10, 13, 14 a 17), takže ji na stejně dlouhé úseky nedělí. Sedmnácté místo, znak 172, je poslední znak řady před tím, než začne další opakování; jako oddělovač čtvrtin by se choval právě on. Čtvrtý prstenec je v první polovině kruhu skoro samý jednotlivý znak, ve třetí a čtvrté čtvrtině přechází do slov (`dar`, `teodar`, `otodal`, `sheky`, `oteeody`).
@@ -918,6 +920,43 @@ raral   d    lchey lkeedy chety shekaly shckhar
 6. V textu na f66 stojí i `dairal`, to osamělé slovo vně kola. V celé knize je jen pětkrát.
 
 Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá jako místo, kde se znaky z kola používají.
+
+### Sloupec slov jde po čtvrtém prstenci
+
+> ?? **RemoteFox, hypotéza:** Nalevo je nějaké slovo, napravo od něj dvě nebo tři varianty. Nějak se to na kolo musí matchovat. Možná je to „nastav jedno kolo tak, že je na něm `y` a `o` srovnaný“; co je pak `rary`, nevím, možná střídání kvadrantů. Možná jsou to části těch slov.
+
+Všechno, co stojí v řadě na kole, jsem posouvala proti všemu, co stojí v řadě na listu. Nejlíp sedí tohle: patnáct slov sloupce proti patnácti položkám čtvrtého prstence za sebou, čteným proti směru hodin.
+
+![Slova sloupce f66r vyříznutá ze skenu vedle položek čtvrtého prstence kola, na které vycházejí](images/teorie/f66r_slova_proti_prstenci4.jpg)
+
+![Kolo na f57v s patnácti položkami čtvrtého prstence, na které vychází sloupec slov f66r](images/teorie/f57v_kolo_sloupec_slov.jpg)
+
+- **Osm slov z patnácti začíná nebo končí položkou, na kterou vyšlo** (zeleně), a `saiin` leží na jediném slově toho úseku, `aiin`. Popředu nesedí nic.
+- **Je to úsek hned za začátkem čtvrtého prstence,** čtený pozpátku: první slovo sloupce leží nejdál od začátku.
+- **Je to stopa, ne důkaz.** Při přeházení slov to vyjde ve 3 případech z 10 000, ale zkoušela jsem 388 dvojic polí, a při tolika pokusech něco takhle dobrého vypadne asi jednou z deseti.
+- **Tři slova jsou složená jako příklady ve třetím prstenci:** znak čtvrtého prstence vpředu, střed, a vzadu znak, který stojí vedle slova na listu.
+
+| slovo | znak 4. prstence | střed | znak vedle slova |
+|---|---|---|---|
+| `rary` | `r` | `ar` | `y` |
+| `fary` | `f` | `ar` | `y` |
+| `salf` | `s` | `al` | `f` |
+
+- **Co nevyšlo:** znaky vedle slova nejsou to, co na kole stojí u jeho položky na stejném paprsku, pořadí znaků ve sloupci není pořadí žádného prstence a pootočení řady, při kterém by znak stál nad položkou, je pro každý znak jiné.
+
+Čísla a meze: [zápis](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola), I70.
+
+### Číslované znaky na listu a na kole
+
+![Znak 169 se svým v ve čtyřech čtvrtinách řady, dva drobné znaky třetího prstence, znak ze sloupce f66r a znak 170](images/teorie/f57v_f66r_znak_169.jpg)
+
+- **`169v` jsou dva znaky vedle sebe** (RemoteFox). V řadě je to pokaždé čárka s patkou, smyčka a zprava stříška `v`. Na listu stojí 169 bez `v`, ve třetím prstenci stojí oba díly v obráceném pořadí.
+- **Ve třetím prstenci je 169 taky:** místo, které přepis čte `vo`, je `v` a smyčka ze 169, zrcadlově proti řadě a přímo pod jejím `169v`.
+- **Sloupec znaků na listu má tytéž zvláštní znaky jako prstence 1 a 3:** 169 a 172 jsou mimo řadu jen ve třetím prstenci a tady; `sh` jako samostatný znak je na kole jen v prvním a třetím prstenci a tady stojí dvakrát, u `sals` a `saly`. 170 a 171 jsou ve čtvrtém prstenci a tady nejsou.
+- **Znak 195 ve sloupci je podle RemoteFox 172** (tatáž vidlička, bledší). Znak vedený jako 169 má tečku jako 170; otevřené.
+- **Oba číslované znaky mají ve sloupci za sebou `x`:** `f 169 x` a `f c 172 x`. `v` sloupec nemá ani jednou.
+
+Podrobně: [zápis](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je), I71.
 
 ### Co není ověřené
 

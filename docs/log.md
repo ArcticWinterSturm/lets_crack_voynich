@@ -4052,3 +4052,18 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - kontrola řádku f66r.58 proti holému skenu: slova stojí na 390–675, 720–875, 905–1010, 1040–1170, 1230–1400, 1440–1580, 1615–1710, 1740–1865, 1900–2010, 2030–2145; popisky po opravě nad nimi.
 - sloupec slov čteme `sals` a `qor` (přepis `[r:s]als`, `qo[r:n]`).
 - → obrázek je v kapitole o f66r; slovo po slovu ho neprošel druhý čtenář.
+
+### List f66r proti kolu: hledání v polích (`scripts/f66r_wheel_match.py`, `data/f66r_wheel_match_run.txt`; FAKTA I70, I71; hlavní relace)
+
+- noc na 8. 10. od půl čtvrté: RemoteFox nad obrázkem a přepisem f66r; „nalevo slovo, napravo dvě nebo tři varianty“, „najebat všechno do polí a posouvat“.
+- 388 porovnání (14 polí z kola × 7 polí z listu × kroky +1, −1, +2, −2, bez prázdných): pod 5 % je 12 (čekáno 19), pod 1 % jsou 3 (čekáno 4).
+- nejvzácnější: 4. prstenec (35 položek) × slova sloupce (15), krok −1, od položky 16: 8 shod (přeházení 4,4); všechny prstence za sebou × slova sloupce 8 (4,6; totéž místo); 4. prstenec jen znaky (28) × znaky sloupce (34), krok −1, od 0: 8 (5,1; 0,5 %).
+- slova sloupce proti 4. prstenci s 50 000 přeházeními: 8 z 15, 4,5, 0,026 %; po směru 5 z 15 (43,5 %).
+- položky proti slovům: `r` 70° `rary`, `l` 62° `sals`, `x` 55° `qor`, `k` 47° `dary`, `l` 38° `ykeol`, `y` 32° `saly`, `s` 24° `salf`, `f` 17° `fary`, `c` 10° `qotesy`, 170 2° `ykaly`, `d` 355° `doly`, `aiin` 343° `saiin`, `m` 330° `qokal`, `r` 323° `qolsa`, `l` 315° `raral`.
+- jiná čtení: `r`≡`s` 8 (5,2; 0,26 %); `l` 315° jako `x` 7 (0,52 %); druhá čtení přepisu 7 (0,20 %); `rals` 8 (0,05 %); `qon` 8 (0,01 %).
+- znak prstence + střed + znak ze sloupce: `rary` r·ar·y, `salf` s·al·f, `fary` f·ar·y; 3 ze 4 slov, která svou položkou začínají (rozdání 1,00; 4,04 %).
+- znaky vedle slova proti kolu u položky: 1. prstenec 0 (1,9), 3. prstenec 1 (1,5), řada 3 (2,4).
+- sloupec znaků × 4. prstenec proti směru: 8 z 34 (5,0; 0,8 %); nejdelší společný kus `s f c` (14,1 %), s číslovanými znaky jako jedním `s f c 172` (1,1 %).
+- rychlé počty bez skriptu: nejdelší společná podposloupnost sloupce znaků s prstenci 13 až 98 %; 15 skupin značek × 15 slov nejlíp 5 %; první glyfy položek na paprsku 9 z 33 (8,9); pootočení řady −47° až +40° bez řádu; řádky se stejným znakem 0,469 proti 0,494; šablona podle místa v řádku 0,237 proti 0,226 ± 0,003; slova na řádek 8,81 ± 0,98, náhodné naplnění 0,98, f66r 43. ze 71 stránek; slova v řádku pod znakem jím začínají 10,0 % proti 5,3 %.
+- tvary na skenech: `169v` jsou dva znaky (RemoteFox); 3. prstenec na 173° až 179° je `v` a smyčka ze 169, zrcadlově a bez patky; 169 na f66r bez `v`, s tečkou jako 170; 195 na f66r je vidlička jako 172; `sh` samostatně jen 1. prstenec 55° a 3. prstenec 199°.
+- → první vazba listu na kolo, která má tvar: sloupec slov po čtvrtém prstenci pozpátku; stopa, ne důkaz.

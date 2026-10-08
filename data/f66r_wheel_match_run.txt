@@ -1,0 +1,80 @@
+### Hrubé hledání: každé pole z kola proti každému poli z listu
+
+Porovnání: 388. Vzácnějších než 5 % je 12 (náhodou by jich bylo asi 19), vzácnějších než 1 % je 3 (náhodou asi 4).
+
+| pole z kola | pole z listu | krok | od místa | sedí | při přeházení listu | stejně nebo víc |
+|---|---|---|---|---|---|---|
+| 4. prstenec, položky (35) | slova sloupce (15) | -1 | 16 | 8 | 4,4 | pod 0,25 % |
+| všechny prstence za sebou (195) | slova sloupce (15) | -1 | 176 | 8 | 4,6 | 0,2 % |
+| 4. prstenec, znaky (28) | znaky sloupce (34) | -1 | 0 | 8 | 5,1 | 0,5 % |
+| všechny prstence za sebou (195) | text slovo po slovu (266) | +2 | 50 | 40 | 34,3 | 1,2 % |
+| prstence 3 a 1 za sebou, položky (88) | druhá slova řádků (32) | -2 | 84 | 9 | 6,6 | 1,8 % |
+| 3. prstenec, slova (18) | řádky (32) | -1 | 8 | 13 | 10,0 | 2,2 % |
+| 3. prstenec, značky (15) | druhá slova řádků (32) | +1 | 3 | 10 | 7,4 | 2,2 % |
+| prstence 3 a 1 za sebou, značky (40) | poslední slova řádků (32) | +2 | 0 | 12 | 9,0 | 2,2 % |
+
+### Sloupec slov proti čtvrtému prstenci
+
+Slovo sedí, když začíná nebo končí položkou prstence, na kterou vyšlo.
+
+| směr | nejlepší začátek | sedí | při přeházení slov | stejně nebo víc | po vynásobení počtem porovnání hledání |
+|---|---|---|---|---|---|
+| proti směru hodin | položka na 70° | 8 z 15 | 4,5 | 0,026 % | 10 % |
+| po směru hodin | položka na 323° | 5 z 15 | 4,5 | 43,534 % | 100 % |
+
+| slovo sloupce | znaky vedle něj | položka 4. prstence | kde | jak sedí |
+|---|---|---|---|---|
+| `rary` | `y` `o` | `r` | 70° | začíná |
+| `sals` | `s` `sh` | `l` | 62° | obsahuje |
+| `qor` | `y` `d` `o` | `x` | 55° | – |
+| `dary` | `f` `169` | `k` | 47° | – |
+| `ykeol` | `x` `air` `d` | `l` | 38° | končí |
+| `saly` | `sh` `y` | `y` | 32° | končí |
+| `salf` | `f` `f` | `s` | 24° | začíná |
+| `fary` | `y` `o` | `f` | 17° | začíná |
+| `qotesy` | `d` `s` `f` | `c` | 10° | – |
+| `ykaly` | `c` `172` | `170` | 2° | – |
+| `doly` | `x` `t` | `d` | 355° | začíná |
+| `saiin` | `o` `195` `l` | `aiin` | 343° | končí |
+| `qokal` | `r` `t` | `m` | 330° | – |
+| `qolsa` | `o` `x` `p` | `r` | 323° | – |
+| `raral` | `d` | `l` | 315° | končí |
+
+### Jak moc zarovnání stojí na čtení
+
+| čtení | sedí proti směru hodin | při přeházení slov | stejně nebo víc |
+|---|---|---|---|
+| naše čtení | 8 z 15 | 4,5 | 0,06 % |
+| `r` a `s` jako jeden znak | 8 z 15 | 5,2 | 0,26 % |
+| vybledlé `l` na 315° jako `x` | 7 z 15 | 4,4 | 0,52 % |
+| druhá čtení přepisu v prstenci (`a`, `r`, `r`, `r` místo `v`, `s`, `s`, `s`) | 7 z 15 | 4,2 | 0,20 % |
+| druhé slovo sloupce `rals` místo `sals` | 8 z 15 | 4,6 | 0,05 % |
+| třetí slovo sloupce `qon` místo `qor` | 8 z 15 | 4,3 | 0,01 % |
+
+### Slovo jako znak čtvrtého prstence, střed a znak ze sloupce znaků
+
+Slov, která začínají svou položkou čtvrtého prstence, je 4; z nich končí jedním ze znaků, které stojí vedle nich na listu, 3. Při novém rozdání skupin znaků mezi slova v průměru 1,00; tolik nebo víc v 4,04 %.
+
+| slovo | znak 4. prstence vpředu | střed | znak ze sloupce vzadu |
+|---|---|---|---|
+| `rary` | `r` | `ar` | `y` |
+| `salf` | `s` | `al` | `f` |
+| `fary` | `f` | `ar` | `y` |
+
+### Znaky vedle slova proti tomu, co stojí na kole u jeho položky
+
+U položky stojí to, co má střed mezi středy jejích sousedů ve čtvrtém prstenci.
+
+| odkud z kola | společných znaků | při novém rozdání skupin znaků | stejně nebo víc |
+|---|---|---|---|
+| 1. prstenec | 0 | 1,9 | 100,0 % |
+| 3. prstenec | 1 | 1,5 | 83,6 % |
+| řada | 3 | 2,4 | 43,2 % |
+
+### Sloupec znaků proti čtvrtému prstenci
+
+Znak proti znaku, čtvrtý prstenec (jen jednotlivé znaky, 28) proti směru hodin: nejvíc 8 shod z 34, při přeházení sloupce 5,0, stejně nebo víc v 0,8 %.
+
+- Nejdelší společný kus sloupce a prstence čteného proti směru hodin (znak přesně): `s` `f` `c`; stejně dlouhý nebo delší při přeházení sloupce v 14,1 %.
+- Nejdelší společný kus sloupce a prstence čteného proti směru hodin (číslované znaky jako jeden): `s` `f` `c` `172`; stejně dlouhý nebo delší při přeházení sloupce v 1,1 %.
+

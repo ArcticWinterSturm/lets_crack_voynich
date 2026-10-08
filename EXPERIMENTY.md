@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 46) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 48) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -574,6 +574,8 @@ Všechny zápisy (k 8. 10. je jich 46) o kole na f57v, o sloupcích jednotlivýc
 - [Jsou prstence 1 a 3 jeden text, který se čte od třetího?](ZNACKY.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho): spoj drží (`v` a `v`, `saiin` a `daiin`), pořadí nerozhodnuto, „nevešel se“ ne.
 - [Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?](ZNACKY.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady): dva příklady drží a v knize mají dvojčata; jinde na kole ani v textu pravidlo není.
 - [Čtou se prstence 1 a 3 zprava doleva?](ZNACKY.md#ctou-se-prstence-1-a-3-zprava-doleva): ne, ani písmena ve slovech, ani položky za sebou; kontrola směr pozná.
+- [Jdou sloupce listu f66r po některém prstenci kola?](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola): sloupec slov po čtvrtém prstenci pozpátku, 8 z 15; stopa, nejlepší z 388 porovnání.
+- [Co stojí ve sloupci znaků f66r a odkud z kola to je?](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je): značky prstenců 1 a 3; `169v` jsou dva znaky.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.
