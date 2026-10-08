@@ -4033,3 +4033,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - první běh neměl srovnání středů mezi dvojicemi rámů ani sloučení `k`/`t`; přidáno po tom, co výpis ukázal `oteeod` vedle `lkeeol`.
 - předpověď: rám jen u dvou položek ano; pod 1 % ano (0,51 %); v knize ne víc než náhodou ano; „nesdílejí skoro žádný střed“ ne.
 - → dva příklady nejsou náhoda a jsou jediné; v knize mají dvojčata kolem středů s vysokým znakem; obecné pravidlo to není.
+
+### Hypotéza 3: čtení prstenců 1 a 3 zprava doleva (`scripts/f57v_reading_direction.py`, `data/f57v_reading_direction_run.txt`; FAKTA I69; agent, zapsala hlavní relace)
+
+- písmena pozpátku, 48 slov, text, jak je psán, popředu / pozpátku: stojí v odstavcích 35 / 4, koncovka 36 / 3, platný tvar 31 / 1, slovo vzorce 30 / 6; pravděpodobnější popředu 43 ze 48, +18,36 bitu na slovo; prstenec 1 25 z 30 (+15,95), prstenec 3 18 z 18 (+22,38).
+- kontrola čtení 1: 2 000 vzorků stejně dlouhých slov z kruhů, paprsků a popisků jiných stránek; směr poznán ve 100,0 % ve všech šesti podobách; nejpřísnější párování (délka a jestli slovo stojí v textu): medián +18,44 bitu (+16,06 až +20,93), kolo má tolik nebo méně než 47,6 % vzorků.
+- položky proti směru, oba prstence, šest podob, po směru / proti směru / rozdíl / při novém rozdání: slova vedle sebe (26 švů) −0,20 až −0,02 / −0,37 až −0,27 / +0,17 až +0,26 / 27,0 až 55,1 %; všechny dvojice slov (45 až 46) −0,07 až +0,06 / −0,55 až −0,34 / +0,37 až +0,48 / 1,4 až 3,5 %.
+- kontrola čtení 2: směr poznán v 86,5 až 99,2 % vzorků; text čtený pozpátku s rozdílem jako kolo nebo větším 0,0 až 1,6 %; na zamíchaném textu „poznáno“ 45,1 až 58,3 %.
+- předpověď agenta: čtení 1 vyšlo; u čtení 2 čekal nerozhodnuto a kontrolu na 60 až 80 %, vyšla silnější.
+- po prvním běhu přidáno: dělení švů na vedle sebe a přes značky, kontrola na zamíchaném textu, tabulka, jestli rozdíl nese pár švů.
+- → zprava doleva ne; pořadí po směru samo je slabé, nesou ho dvojice slov přes skupinu značek.

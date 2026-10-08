@@ -44,6 +44,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 
 **Co se nepotvrdilo**
 
+- **Prstence 1 a 3 se zprava doleva nečtou:** slova pozpátku nedávají tvary písma (platný tvar 31 slov ze 48 popředu, 1 pozpátku; kontrola pozná směr vždy) a pořadí položek proti směru nemá šev textu (I69, [zápis](#ctou-se-prstence-1-a-3-zprava-doleva)).
 - Sloupec na f49v nejde v pořadí kruhu (E22).
 - Jednotlivé vrstvy teorie kola jako tabulka u rukou 2 a 3 nejsou: znak na začátku řádku spolehlivě, místo v řádku a arch slabě (I42). Obě kola naráz test nerozhodne: každý arch by musel nést dvakrát až čtyřikrát víc slov, a to další text nepřinese (I53).
 - Kolo stránky jako jednoduché dělení stránek do skupin (stránka po dvou a po čtyřech, líc a rub, arch po dvou a po čtyřech, složka, druh stránky) u rukou 2 a 3 nevyčnívá nad náhodná dělení (I50); padá slabě, u ruky 1 test nestačí. Test většinou pozná kolo o čtyřech až devíti polohách, když mění tabulku všech slov (u dvou poloh pozná jen, že nějaké kolo je); se čtvrtinou nulových slov jen někdy.
@@ -358,6 +359,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Co leží pod znaky řady a kam míří nápisy středu? | Stejné místo řady nedá ve dvou čtvrtinách stejnou položku ani jednou. Čtyři čáry od `d` skrz nápisy se sejdou na 1 až 2 body. | bez nuly a kontroly; shoda na znak asi jedna ku pěti (odhad) | I63 | [zápis](#co-lezi-na-jedne-loukoti-se-znaky-rady-a-kam-miri-napisy-stredu) |
 | Která slova kola stojí i jinde, a kde stojí `dairal`? | 24 z 60 jen na kole, 11 jinde nejvýš pětkrát. `dairal`: 5 výskytů, řádek otvírá dvakrát ze tří, odstavec nikdy; `air` řádek nezačíná nikdy. Vzácná slova kola na stránkách s kruhy. | bez zasazené kontroly; správná nula (jiný kruhový text) neměřena | I64 až I66 | [zápis](#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal) |
 | Je první čtvrtina třetího prstence zápis pravidla se dvěma příklady? | Dva příklady drží: celý rám u 2 skupin z 15 (rozdání 0,51 %), u ostatních 13 nic. V knize rám obecně není (o 1,9 až 4,1 odchylky míň než náhoda), ale `o…od` a `l…ol` sdílejí po sloučení `k`/`t` 6 středů z 12 a 18. | jeden list; sloučení přidáno po prvním běhu; v podobách s řezem dvojče není | I68 | [zápis](#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady) |
+| Čtou se prstence 1 a 3 zprava doleva? | Ne. Slova pozpátku: platný tvar 1 ze 48 (popředu 31). Položky proti směru: šev záporný, po směru kolem nuly; text čtený pozpátku dá takový rozdíl nejvýš v 1,6 % vzorků. | pořadí po směru samo je slabé (slova vedle sebe 27 až 55 % při rozdání); jeden list | I69 | [zápis](#ctou-se-prstence-1-a-3-zprava-doleva) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -1925,6 +1927,56 @@ Meze: jeden list a dva příklady. Nula na kole bere slova, jak na kole jsou, ta
 
 **Soubory:** `scripts/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`, `images/znacky/f57v_dvojice_tvary.jpg`, FAKTA I68
 
+#### Čtou se prstence 1 a 3 zprava doleva?
+
+Hypotéza 3 RemoteFox ze [stránky analýzy](remotefox_analyza_kola.md#hypotezy-k-overeni): „Text prstenců 1 a 3 se možná čte zprava doleva.“ Změřil agent (8. 10. 2026), výpis jsem prošla a čísla jsou z něj. „Zprava doleva“ může znamenat dvě věci a měří se zvlášť: písmena uvnitř slov jdou pozpátku, nebo jdou pozpátku položky za sebou (proti směru hodinových ručiček) a slova zůstávají, jak jsou. Text knihy se bere v šesti podobách, jen odstavce, se sloučenými volnými tvary. Vztah značek k okrajům slov sem nepatří (I68).
+
+**Výsledek:** **ne. Písmena ve slovech pozpátku nejdou (platí). Pořadí položek proti směru hodinových ručiček šev textu nemá; že prstence nejsou text čtený pozpátku, platí, že mají pořadí po směru, je slabé.**
+
+**Písmena pozpátku.** 48 slov obou prstenců, každé popředu a s glyfy v obráceném pořadí; buňky „popředu / pozpátku“, text, jak je psán:
+
+| prstenec | slov | stojí v textu odstavců | má koncovku | platný tvar | pravděpodobnější popředu | bitů na slovo, popředu − pozpátku |
+|---|---|---|---|---|---|---|
+| 1 | 30 | 22 / 4 | 22 / 2 | 19 / 1 | 25 z 30 | +15,95 |
+| 3 | 18 | 13 / 0 | 14 / 1 | 12 / 0 | 18 z 18 | +22,38 |
+| 1 a 3 | 48 | 35 / 4 | 36 / 3 | 31 / 1 | 43 z 48 | +18,36 |
+
+- **Pozpátku z nich nezbyde skoro nic:** v textu odstavců stojí 35 slov popředu a 4 pozpátku, koncovku má 36 a 3, platný tvar 31 a 1. Přes šest podob 29 až 35 / 4 až 5 a 30 až 31 / 1.
+- **Model sousedních glyfů dává přednost čtení popředu u 42 až 43 slov ze 48,** o +18,36 až +20,56 bitu na slovo. Slova, která popředu nevyhrají, jsou tři palindromy (`soeos`, `sos`, `yty`) a `sa` a `defo`.
+- **Kontrola se známou odpovědí:** za každé slovo kola stejně dlouhé slovo z kruhů a paprsků jiných stránek nebo z popisků, 2 000 vzorků, popředu a pozpátku. Všechny míry poznaly směr ve 100,0 % vzorků ve všech podobách, i při 18 slovech třetího prstence. Kolo leží uvnitř vzorků čtených popředu; mezi vzorky psanými pozpátku na ně nedosáhne žádný.
+
+**Položky proti směru.** Šev mezi slovy (poslední glyf dřívějšího slova proti prvnímu glyfu pozdějšího, jak moc častěji než obvykle to tak text má; stroj z I38), po směru a proti směru. Oba prstence, rozsah přes šest podob:
+
+| co se počítá | švů | po směru | proti směru | rozdíl | rozdíl aspoň tak velký při novém rozdání slov |
+|---|---|---|---|---|---|
+| slova vedle sebe | 26 | −0,20 až −0,02 | −0,37 až −0,27 | +0,17 až +0,26 | 27,0 až 55,1 % |
+| slova oddělená značkami | 19 až 20 | +0,01 až +0,18 | −0,79 až −0,41 | +0,57 až +0,88 | 2,0 až 5,0 % |
+| obojí dohromady | 45 až 46 | −0,07 až +0,06 | −0,55 až −0,34 | +0,37 až +0,48 | 1,4 až 3,5 % |
+
+- **Po směru je šev kolem nuly, proti směru záporný;** rozdíl je kladný ve všech podobách a ve všech třech počítáních.
+- **Nenese to pár švů:** v textu, jak je psán, je šev po směru vyšší u 26 švů ze 45, proti směru u 15, a bez kteréhokoli jednoho švu zůstává rozdíl +0,33 až +0,44.
+- **U slov, která stojí hned vedle sebe, se kolo od slov rozdaných znovu neliší;** rozdíl dělají dvojice slov přes skupinu značek. To je sousedství I31 a I38, ne nezávislý důkaz pořadí.
+
+Kontrola se stejným počtem švů: úseky jiného textu čtené popředu a pozpátku, 2 000 vzorků, a tatáž kontrola na textu se zamíchanými slovy:
+
+| co se počítá | odkud | rozdíl pozná směr | kolo leží mezi vzorky čtenými popředu (podíl s rozdílem jako kolo nebo menším) | vzorek čtený pozpátku dá rozdíl jako kolo nebo větší | zamíchaný text „pozná směr“ |
+|---|---|---|---|---|---|
+| slova vedle sebe | kruhy jiných stránek | 90,2 až 91,5 % | 28,9 až 47,1 % | 0,4 až 1,6 % | 45,5 až 51,0 % |
+| slova vedle sebe | řádky odstavců | 95,0 až 96,2 % | 17,8 až 32,4 % | 0,1 až 0,7 % | 51,9 až 54,0 % |
+| slova oddělená značkami | kruhy jiných stránek | 86,5 až 88,9 % | 85,1 až 96,8 % | 0,0 až 0,1 % | 47,5 až 52,0 % |
+| slova oddělená značkami | řádky odstavců | 92,0 až 93,6 % | 78,0 až 95,7 % | 0,0 % | 48,4 až 53,0 % |
+| obojí dohromady | kruhy jiných stránek | 95,5 až 96,8 % | 68,2 až 80,6 % | 0,0 % | 45,1 až 49,4 % |
+| obojí dohromady | řádky odstavců | 98,9 až 99,2 % | 47,0 až 69,1 % | 0,0 % | 51,6 až 58,3 % |
+
+- **Kontrola prošla:** při tolika švech pozná směr v 86 až 99 % vzorků a na zamíchaném textu nepozná nic (45 až 58 %).
+- **Text čtený pozpátku dá rozdíl jako kolo nejvýš v 1,6 % vzorků.** Prstence tedy nejsou text psaný proti směru.
+
+**Okraje prstenců** (pozorování): první prstenec končí po směru slovem `saiin`, které v řádcích stojí první ve 38 až 49 % výskytů; to sedí na čtení proti směru stejně jako na smyčku se třetím prstencem (I67). Směr z okrajů neplyne.
+
+Meze: jeden list, 48 slov, 26 a 20 švů. Obrácení je po glyfech, zrcadlení tahů se nezkouší. Šev se učí na odstavcích, kolo je jiný druh textu a jeho šev po směru je v absolutní hodnotě kolem nuly, pod mediánem kontroly. Třetí prstenec má málo míst, mezi která jde slova rozdat. O značkách to neříká nic. Předpověď agenta zapsaná před během: čtení 1 vyšlo; u čtení 2 čekal „nerozhodnuto“ a kontrolu na 60 až 80 %, kontrola vyšla silnější. Dělení švů na „vedle sebe“ a „přes značky“ a kontrolu na zamíchaném textu přidal po prvním běhu. Bez nezávislé recenze.
+
+**Soubory:** `scripts/f57v_reading_direction.py`, `data/f57v_reading_direction_run.txt`, FAKTA I69
+
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
@@ -2473,6 +2525,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **8. 10. 2026 v noci. Hypotéza 3: čtení zprava doleva.** Agent: písmena ve slovech pozpátku nejdou a položky proti směru hodinových ručiček šev textu nemají; kontrola se známou odpovědí směr pozná (I69).
 - **8. 10. 2026 v noci. Hypotéza 4: dva příklady pravidla.** `o d` `okeeod` a `l o` `lkeeol` jsou jediné dvě skupiny na kole, které slovo za sebou oblékají, a náhoda to není (0,51 %). V knize mají dvojčata kolem středů s vysokým znakem (`okeod` a `lkeol`, `oteeod` a `lkeeol`); jako obecné pravidlo písma rám vidět není (I68). Hypotézu 3 souběžně měří agent.
 - **8. 10. 2026 v noci. Hypotéza 1: prstence 1 a 3 jako jeden text.** Na začátku stojí do kříže `saiin ‖ v` nad `v ‖ daiin`; RemoteFox: „to `v` je, že to skočilo seshora, nebo naopak, a spojuje to `saiin` a `daiin`.“ Třetí prstenec má na konci volné místo, takže „nevešel se“ nesedí (I67).
 - **7. 10. 2026 večer a noc na 8. 10. Grafické vztahy v kole, znak `v`, slova kola.** S RemoteFox nad obrázky: stejná slova a slova v delších slovech, čtvrtiny a čára na začátku (tři tahy na jedné přímce mimo střed, I62), loukotě a čáry skrz nápisy středu (I63), `v` jako znak, který je jen na kole (I61), slova kola v ostatní knize a `dairal` (I64 až I66). Jeho čtení středu jako přechodového grafu a dvě hypotézy o `v` jsou na stránce analýzy. Bez kontrol a recenze.

@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 45) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 46) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -573,6 +573,7 @@ Všechny zápisy (k 8. 10. je jich 45) o kole na f57v, o sloupcích jednotlivýc
 - [Která slova kola stojí i jinde v knize, a kde stojí `dairal`?](ZNACKY.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal): 24 z 60 jen na kole; `dairal` nerozhodnuto; vzácná slova na stránkách s kruhy, bez kontroly.
 - [Jsou prstence 1 a 3 jeden text, který se čte od třetího?](ZNACKY.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho): spoj drží (`v` a `v`, `saiin` a `daiin`), pořadí nerozhodnuto, „nevešel se“ ne.
 - [Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?](ZNACKY.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady): dva příklady drží a v knize mají dvojčata; jinde na kole ani v textu pravidlo není.
+- [Čtou se prstence 1 a 3 zprava doleva?](ZNACKY.md#ctou-se-prstence-1-a-3-zprava-doleva): ne, ani písmena ve slovech, ani položky za sebou; kontrola směr pozná.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.

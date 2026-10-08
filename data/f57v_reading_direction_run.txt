@@ -1,0 +1,386 @@
+## Čtení 1: písmena uvnitř slov jdou pozpátku
+
+Každé slovo prstenců 1 a 3 popředu a s glyfy v obráceném pořadí, proti textu odstavců v každé podobě korpusu. Buňky jsou „popředu / pozpátku“.
+
+| podoba textu | prstenec | slov | stojí v textu odstavců | má koncovku | platný tvar | slovo vzorce | podle sousedních glyfů pravděpodobnější popředu | bitů na slovo, popředu − pozpátku |
+|---|---|---|---|---|---|---|---|---|
+| Jak je psán | 1 | 30 | 22 / 4 | 22 / 2 | 19 / 1 | 20 / 5 | 25 z 30 | +15,95 |
+| Jak je psán | 3 | 18 | 13 / 0 | 14 / 1 | 12 / 0 | 10 / 1 | 18 z 18 | +22,38 |
+| Jak je psán | 1 a 3 | 48 | 35 / 4 | 36 / 3 | 31 / 1 | 30 / 6 | 43 z 48 | +18,36 |
+| Očištěný | 1 | 30 | 22 / 4 | 22 / 2 | 19 / 1 | 20 / 5 | 25 z 30 | +16,05 |
+| Očištěný | 3 | 18 | 13 / 0 | 14 / 1 | 12 / 0 | 10 / 1 | 18 z 18 | +22,50 |
+| Očištěný | 1 a 3 | 48 | 35 / 4 | 36 / 3 | 31 / 1 | 30 / 6 | 43 z 48 | +18,47 |
+| Opatrně rozdělený | 1 | 30 | 20 / 4 | 22 / 2 | 19 / 1 | 20 / 5 | 25 z 30 | +16,70 |
+| Opatrně rozdělený | 3 | 18 | 12 / 0 | 14 / 1 | 12 / 0 | 10 / 1 | 17 z 18 | +23,24 |
+| Opatrně rozdělený | 1 a 3 | 48 | 32 / 4 | 36 / 3 | 31 / 1 | 30 / 6 | 42 z 48 | +19,15 |
+| Volně rozdělený | 1 | 30 | 19 / 4 | 22 / 2 | 19 / 1 | 20 / 5 | 25 z 30 | +18,31 |
+| Volně rozdělený | 3 | 18 | 10 / 0 | 14 / 1 | 11 / 0 | 10 / 1 | 17 z 18 | +24,29 |
+| Volně rozdělený | 1 a 3 | 48 | 29 / 4 | 36 / 3 | 30 / 1 | 30 / 6 | 42 z 48 | +20,56 |
+| Rozdělený na samostatná slova | 1 | 30 | 20 / 4 | 22 / 2 | 19 / 1 | 20 / 5 | 25 z 30 | +16,29 |
+| Rozdělený na samostatná slova | 3 | 18 | 12 / 0 | 14 / 1 | 12 / 0 | 10 / 1 | 17 z 18 | +22,56 |
+| Rozdělený na samostatná slova | 1 a 3 | 48 | 32 / 4 | 36 / 3 | 31 / 1 | 30 / 6 | 42 z 48 | +18,64 |
+| Bucket korpus | 1 | 30 | 20 / 5 | 22 / 2 | 19 / 1 | 20 / 5 | 25 z 30 | +16,12 |
+| Bucket korpus | 3 | 18 | 13 / 0 | 14 / 1 | 12 / 0 | 10 / 1 | 17 z 18 | +22,32 |
+| Bucket korpus | 1 a 3 | 48 | 33 / 5 | 36 / 3 | 31 / 1 | 30 / 6 | 42 z 48 | +18,44 |
+
+### Slovo po slovu
+
+Počty a rozklad v podobě „jak je psán“ (varianty sloučené, proto `sh` jako `ch`, `t` jako `k`, `ii` jako `i`); rozklad je začátek, jádro, koncovka podle `word_parts`. Bity jsou rozsah přes všechny podoby korpusu.
+
+| prstenec | slovo | pozpátku | kolikrát v textu odstavců | rozklad popředu | rozklad pozpátku | slovo vzorce | bitů popředu − pozpátku |
+|---|---|---|---|---|---|---|---|
+| 1 | `sa` | `as` | 3 / 11 | s a - | - as - | ano / ano | −3,0 až −1,4 |
+| 1 | `soeos` | `soeos` | 0 / 0 | s oeos - | s oeos - | ne / ne | +0,0 až +0,0 |
+| 1 | `okees` | `seeko` | 13 / 0 | o kees - | s eeko - | ano / ne | +11,3 až +14,6 |
+| 1 | `soefchees` | `seechpeos` | 0 / 0 | s oepchees - | s eechpeos - | ne / ne | +13,0 až +14,2 |
+| 1 | `sos` | `sos` | 3 / 3 | s os - | s os - | ano / ano | +0,0 až +0,0 |
+| 1 | `okey` | `yeko` | 98 / 0 | o k ey | y eko - | ano / ne | +21,0 až +24,2 |
+| 1 | `defo` | `oped` | 0 / 0 | d epo - | o ped - | ne / ano | −5,0 až −2,3 |
+| 1 | `rkedam` | `madekr` | 0 / 0 | - rked am | - madek r | ne / ne | +25,1 až +33,9 |
+| 1 | `ofol` | `lopo` | 2 / 0 | o p ol | - lopo - | ano / ne | +7,7 až +10,9 |
+| 1 | `sar` | `ras` | 69 / 0 | s - ar | - ras - | ano / ne | +8,6 až +11,4 |
+| 1 | `ddal` | `ladd` | 0 / 0 | d d al | - ladd - | ne / ne | +14,0 až +17,5 |
+| 1 | `yty` | `yky` | 33 / 33 | y k y | y k y | ano / ano | +0,0 až +0,0 |
+| 1 | `daiir` | `riad` | 110 / 0 | d ai r | - riad - | ano / ne | +29,0 až +34,3 |
+| 1 | `otey` | `yeko` | 98 / 0 | o k ey | y eko - | ano / ne | +21,0 až +24,2 |
+| 1 | `dshdy` | `ydchd` | 10 / 0 | d ch dy | y dchd - | ano / ne | +10,9 až +12,6 |
+| 1 | `dkals` | `slakd` | 0 / 0 | d kals - | s lakd - | ne / ne | +17,4 až +21,2 |
+| 1 | `oty` | `yko` | 194 / 5 | o k y | y ko - | ano / ano | +8,3 až +9,0 |
+| 1 | `pchchy` | `ychchp` | 1 / 0 | - pchch y | y chchp - | ne / ne | +13,5 až +15,3 |
+| 1 | `opaiin` | `niapo` | 13 / 0 | o p ain | - niapo - | ano / ne | +45,1 až +48,6 |
+| 1 | `dal` | `lad` | 214 / 0 | d - al | - lad - | ano / ne | +14,0 až +17,5 |
+| 1 | `karody` | `ydorak` | 1 / 0 | - karo dy | y dorak - | ne / ne | +19,3 až +25,0 |
+| 1 | `okeey` | `yeeko` | 267 / 0 | o k eey | y eeko - | ano / ne | +21,0 až +24,2 |
+| 1 | `daram` | `marad` | 7 / 0 | d ar am | - marad - | ne / ne | +22,1 až +26,2 |
+| 1 | `qokar` | `rakoq` | 220 / 0 | qo k ar | - rakoq - | ano / ne | +36,6 až +42,5 |
+| 1 | `okal` | `lako` | 259 / 0 | o k al | - lako - | ano / ne | +17,1 až +23,2 |
+| 1 | `shkeal` | `laekch` | 0 / 0 | - chke al | - laekch - | ano / ne | +18,0 až +23,2 |
+| 1 | `dydas` | `sadyd` | 0 / 0 | d ydas - | s adyd - | ne / ne | +5,1 až +6,3 |
+| 1 | `sher` | `rech` | 2 / 0 | - che r | - rech - | ano / ne | +14,9 až +17,8 |
+| 1 | `saiin` | `nias` | 188 / 0 | s - ain | - nias - | ano / ne | +38,9 až +40,4 |
+| 3 | `daiin` | `niad` | 1048 / 0 | d - ain | - niad - | ano / ne | +44,0 až +46,6 |
+| 3 | `otey` | `yeko` | 98 / 0 | o k ey | y eko - | ano / ne | +21,0 až +24,2 |
+| 3 | `ofchey` | `yechpo` | 32 / 0 | o pch ey | y echpo - | ano / ne | +26,3 až +28,5 |
+| 3 | `shes` | `sech` | 37 / 0 | - ches - | s ech - | ano / ne | +13,5 až +15,6 |
+| 3 | `okeeod` | `doeeko` | 2 / 0 | o keeod - | d oeeko - | ano / ne | +11,4 až +14,6 |
+| 3 | `lkeeol` | `loeekl` | 2 / 0 | - lkee ol | - loeek l | ne / ne | +14,3 až +16,7 |
+| 3 | `dkedar` | `radekd` | 0 / 0 | d ked ar | - radekd - | ne / ne | +24,0 až +30,8 |
+| 3 | `aros` | `sora` | 0 / 0 | - aros - | s ora - | ne / ne | +4,4 až +6,6 |
+| 3 | `chedaiin` | `niadech` | 75 / 0 | - ched ain | - niadech - | ne / ne | +59,3 až +61,0 |
+| 3 | `eeety` | `ykeee` | 0 / 0 | - eeek y | y keee - | ne / ano | −6,8 až +0,3 |
+| 3 | `deeodal` | `ladoeed` | 0 / 0 | d eeod al | - ladoeed - | ne / ne | +13,8 až +16,8 |
+| 3 | `tchor` | `rochk` | 47 / 0 | - kch or | - rochk - | ano / ne | +16,2 až +19,2 |
+| 3 | `kedar` | `radek` | 4 / 0 | - ked ar | - radek - | ne / ne | +24,2 až +31,2 |
+| 3 | `dal` | `lad` | 214 / 0 | d - al | - lad - | ano / ne | +14,0 až +17,5 |
+| 3 | `aiin` | `nia` | 612 / 0 | - - ain | - nia - | ano / ne | +41,1 až +42,0 |
+| 3 | `otal` | `lako` | 259 / 0 | o k al | - lako - | ano / ne | +17,1 až +23,2 |
+| 3 | `daro` | `orad` | 0 / 0 | d aro - | o rad - | ne / ne | +5,2 až +6,8 |
+
+### Kontrola se známou odpovědí: stejně dlouhá slova z jiných stránek
+
+Za každé slovo kola jedno slovo stejné délky z jiných stránek, 2000 vzorků. U počtů je medián „popředu / pozpátku“ a v závorce, v kolika procentech vzorků je popředu víc než pozpátku (míra pozná směr). Poslední dva sloupce říkají, kde leží kolo: mezi vzorky čtenými popředu a mezi týmiž vzorky, kdyby byly psané pozpátku.
+
+**Oba prstence, 48 slov**
+
+| podoba textu | odkud | párováno podle | stojí v textu odstavců | má koncovku | platný tvar | slovo vzorce | bitů na slovo: medián (5 až 95 %) | bity poznají směr | vzorků čtených popředu s tolika bity co kolo nebo méně | vzorků psaných pozpátku s tolika bity co kolo nebo víc |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Jak je psán | kruhy a paprsky | délky | 41 / 2 (100,0 %) | 40 / 2 (100,0 %) | 38 / 0 (100,0 %) | 34 / 2 (100,0 %) | +19,61 (+17,08 až +22,40) | 100,0 % | 20,0 % | 0,0 % |
+| Jak je psán | kruhy a paprsky | délky a toho, jestli stojí v textu | 35 / 2 (100,0 %) | 39 / 3 (100,0 %) | 35 / 0 (100,0 %) | 32 / 2 (100,0 %) | +18,44 (+16,06 až +20,93) | 100,0 % | 47,6 % | 0,0 % |
+| Jak je psán | popisky | délky | 38 / 3 (100,0 %) | 41 / 4 (100,0 %) | 37 / 2 (100,0 %) | 30 / 5 (100,0 %) | +16,32 (+14,20 až +18,69) | 100,0 % | 92,8 % | 0,0 % |
+| Jak je psán | popisky | délky a toho, jestli stojí v textu | 35 / 3 (100,0 %) | 40 / 5 (100,0 %) | 35 / 2 (100,0 %) | 28 / 4 (100,0 %) | +15,84 (+13,73 až +18,16) | 100,0 % | 96,3 % | 0,0 % |
+| Očištěný | kruhy a paprsky | délky | 41 / 2 (100,0 %) | 40 / 2 (100,0 %) | 38 / 0 (100,0 %) | 34 / 2 (100,0 %) | +19,83 (+17,45 až +22,65) | 100,0 % | 17,8 % | 0,0 % |
+| Očištěný | kruhy a paprsky | délky a toho, jestli stojí v textu | 35 / 2 (100,0 %) | 39 / 3 (100,0 %) | 35 / 0 (100,0 %) | 32 / 2 (100,0 %) | +18,69 (+16,37 až +21,13) | 100,0 % | 42,8 % | 0,0 % |
+| Očištěný | popisky | délky | 38 / 3 (100,0 %) | 41 / 4 (100,0 %) | 37 / 2 (100,0 %) | 30 / 4 (100,0 %) | +16,58 (+14,35 až +18,98) | 100,0 % | 90,0 % | 0,0 % |
+| Očištěný | popisky | délky a toho, jestli stojí v textu | 35 / 3 (100,0 %) | 40 / 5 (100,0 %) | 35 / 2 (100,0 %) | 28 / 4 (100,0 %) | +16,12 (+14,00 až +18,26) | 100,0 % | 96,5 % | 0,0 % |
+| Opatrně rozdělený | kruhy a paprsky | délky | 38 / 2 (100,0 %) | 40 / 2 (100,0 %) | 37 / 0 (100,0 %) | 34 / 2 (100,0 %) | +21,22 (+18,88 až +23,80) | 100,0 % | 7,5 % | 0,0 % |
+| Opatrně rozdělený | kruhy a paprsky | délky a toho, jestli stojí v textu | 32 / 2 (100,0 %) | 39 / 2 (100,0 %) | 35 / 0 (100,0 %) | 30 / 2 (100,0 %) | +20,38 (+18,02 až +22,86) | 100,0 % | 20,2 % | 0,0 % |
+| Opatrně rozdělený | popisky | délky | 32 / 3 (100,0 %) | 41 / 4 (100,0 %) | 34 / 2 (100,0 %) | 29 / 5 (100,0 %) | +18,12 (+15,92 až +20,56) | 100,0 % | 75,9 % | 0,0 % |
+| Opatrně rozdělený | popisky | délky a toho, jestli stojí v textu | 32 / 3 (100,0 %) | 41 / 4 (100,0 %) | 34 / 2 (100,0 %) | 29 / 4 (100,0 %) | +18,04 (+15,93 až +20,27) | 100,0 % | 79,1 % | 0,0 % |
+| Volně rozdělený | kruhy a paprsky | délky | 33 / 1 (100,0 %) | 40 / 2 (100,0 %) | 33 / 0 (100,0 %) | 34 / 2 (100,0 %) | +21,58 (+18,86 až +24,27) | 100,0 % | 26,0 % | 0,0 % |
+| Volně rozdělený | kruhy a paprsky | délky a toho, jestli stojí v textu | 29 / 1 (100,0 %) | 40 / 2 (100,0 %) | 31 / 0 (100,0 %) | 30 / 2 (100,0 %) | +21,44 (+18,96 až +24,10) | 100,0 % | 29,5 % | 0,0 % |
+| Volně rozdělený | popisky | délky | 28 / 3 (100,0 %) | 41 / 4 (100,0 %) | 32 / 1 (100,0 %) | 29 / 4 (100,0 %) | +18,38 (+16,02 až +20,86) | 100,0 % | 92,3 % | 0,0 % |
+| Volně rozdělený | popisky | délky a toho, jestli stojí v textu | 29 / 3 (100,0 %) | 42 / 4 (100,0 %) | 33 / 1 (100,0 %) | 30 / 5 (100,0 %) | +18,57 (+16,25 až +21,14) | 100,0 % | 89,8 % | 0,0 % |
+| Rozdělený na samostatná slova | kruhy a paprsky | délky | 38 / 1 (100,0 %) | 40 / 2 (100,0 %) | 36 / 0 (100,0 %) | 34 / 2 (100,0 %) | +20,16 (+17,66 až +22,90) | 100,0 % | 15,6 % | 0,0 % |
+| Rozdělený na samostatná slova | kruhy a paprsky | délky a toho, jestli stojí v textu | 32 / 1 (100,0 %) | 39 / 2 (100,0 %) | 34 / 0 (100,0 %) | 30 / 2 (100,0 %) | +19,46 (+17,07 až +22,10) | 100,0 % | 27,1 % | 0,0 % |
+| Rozdělený na samostatná slova | popisky | délky | 32 / 2 (100,0 %) | 41 / 4 (100,0 %) | 34 / 2 (100,0 %) | 30 / 4 (100,0 %) | +17,45 (+15,19 až +19,78) | 100,0 % | 79,8 % | 0,0 % |
+| Rozdělený na samostatná slova | popisky | délky a toho, jestli stojí v textu | 32 / 3 (100,0 %) | 41 / 4 (100,0 %) | 34 / 1 (100,0 %) | 30 / 4 (100,0 %) | +17,37 (+15,26 až +19,61) | 100,0 % | 82,8 % | 0,0 % |
+| Bucket korpus | kruhy a paprsky | délky | 39 / 2 (100,0 %) | 40 / 2 (100,0 %) | 37 / 0 (100,0 %) | 34 / 2 (100,0 %) | +19,63 (+17,09 až +22,27) | 100,0 % | 22,9 % | 0,0 % |
+| Bucket korpus | kruhy a paprsky | délky a toho, jestli stojí v textu | 33 / 2 (100,0 %) | 39 / 2 (100,0 %) | 35 / 0 (100,0 %) | 31 / 2 (100,0 %) | +18,73 (+16,30 až +21,33) | 100,0 % | 42,0 % | 0,0 % |
+| Bucket korpus | popisky | délky | 34 / 3 (100,0 %) | 41 / 4 (100,0 %) | 35 / 2 (100,0 %) | 30 / 5 (100,0 %) | +16,57 (+14,33 až +19,12) | 100,0 % | 89,5 % | 0,0 % |
+| Bucket korpus | popisky | délky a toho, jestli stojí v textu | 33 / 3 (100,0 %) | 41 / 4 (100,0 %) | 34 / 2 (100,0 %) | 28 / 4 (100,0 %) | +16,16 (+13,93 až +18,49) | 100,0 % | 94,8 % | 0,0 % |
+
+Slov kola, pro která v zásobě nebylo slovo jejich délky a vzalo se nejbližší délkou (nejvíc přes podoby): kruhy a paprsky, podle délky: 0; kruhy a paprsky, podle délky a toho, jestli stojí v textu: 0; popisky, podle délky: 0; popisky, podle délky a toho, jestli stojí v textu: 0.
+
+**Jen prstenec 3, 18 slov (nejmenší vzorek)**
+
+| podoba textu | odkud | párováno podle | stojí v textu odstavců | má koncovku | platný tvar | slovo vzorce | bitů na slovo: medián (5 až 95 %) | bity poznají směr | vzorků čtených popředu s tolika bity co kolo nebo méně | vzorků psaných pozpátku s tolika bity co kolo nebo víc |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Jak je psán | kruhy a paprsky | délky a toho, jestli stojí v textu | 13 / 0 (100,0 %) | 15 / 1 (100,0 %) | 13 / 0 (100,0 %) | 11 / 1 (100,0 %) | +18,83 (+15,20 až +23,23) | 100,0 % | 91,4 % | 0,0 % |
+| Očištěný | kruhy a paprsky | délky a toho, jestli stojí v textu | 13 / 0 (100,0 %) | 15 / 1 (100,0 %) | 13 / 0 (100,0 %) | 11 / 1 (100,0 %) | +19,14 (+15,36 až +23,52) | 100,0 % | 90,3 % | 0,0 % |
+| Opatrně rozdělený | kruhy a paprsky | délky a toho, jestli stojí v textu | 12 / 0 (100,0 %) | 15 / 1 (100,0 %) | 13 / 0 (100,0 %) | 11 / 1 (100,0 %) | +20,90 (+16,89 až +25,23) | 100,0 % | 81,8 % | 0,0 % |
+| Volně rozdělený | kruhy a paprsky | délky a toho, jestli stojí v textu | 10 / 0 (100,0 %) | 15 / 1 (100,0 %) | 11 / 0 (100,0 %) | 10 / 1 (100,0 %) | +21,94 (+17,68 až +26,54) | 100,0 % | 80,5 % | 0,0 % |
+| Rozdělený na samostatná slova | kruhy a paprsky | délky a toho, jestli stojí v textu | 12 / 0 (100,0 %) | 15 / 1 (100,0 %) | 13 / 0 (100,0 %) | 11 / 1 (100,0 %) | +20,07 (+16,26 až +24,52) | 100,0 % | 83,5 % | 0,0 % |
+| Bucket korpus | kruhy a paprsky | délky a toho, jestli stojí v textu | 13 / 0 (100,0 %) | 15 / 1 (100,0 %) | 13 / 0 (100,0 %) | 12 / 1 (100,0 %) | +19,64 (+15,67 až +24,11) | 100,0 % | 84,9 % | 0,0 % |
+
+Slov kola, pro která v zásobě nebylo slovo jejich délky a vzalo se nejbližší délkou (nejvíc přes podoby): kruhy a paprsky, podle délky a toho, jestli stojí v textu: 0.
+
+## Čtení 2: položky jdou za sebou pozpátku, písmena ve slovech zůstávají
+
+Šev mezi sousedními slovy prstence: poslední glyf dřívějšího slova a první glyf pozdějšího, po směru hodinových ručiček a proti směru. Číslo je průměr log2 toho, kolikrát častěji než obvykle text odstavců po takovém konci slova takový začátek má; nad nulou znamená „jako šev textu“.
+
+### Šev po švu, podoba „jak je psán“
+
+Pomlčka: text takový konec nebo začátek skoro nemá a šev se nepočítá.
+
+| prstenec | dřívější slovo | pozdější slovo | stojí vedle sebe | po směru: konec → začátek | bitů | proti směru: konec → začátek | bitů |
+|---|---|---|---|---|---|---|---|
+| 1 | `sa` | `soeos` | ne | `a` → `s` | – | `s` → `s` | −0,65 |
+| 1 | `soeos` | `okees` | ne | `s` → `o` | +0,19 | `s` → `s` | −0,65 |
+| 1 | `okees` | `soepchees` | ne | `s` → `s` | −0,65 | `s` → `o` | +0,19 |
+| 1 | `soepchees` | `sos` | ne | `s` → `s` | −0,65 | `s` → `s` | −0,65 |
+| 1 | `sos` | `okey` | ano | `s` → `o` | +0,19 | `y` → `s` | +0,46 |
+| 1 | `okey` | `depo` | ano | `y` → `d` | +0,17 | `o` → `o` | −1,42 |
+| 1 | `depo` | `rkedam` | ne | `o` → `r` | +2,19 | `m` → `d` | −0,02 |
+| 1 | `rkedam` | `opol` | ne | `m` → `o` | +0,33 | `l` → `r` | −0,19 |
+| 1 | `opol` | `sar` | ano | `l` → `s` | +0,05 | `r` → `o` | +0,27 |
+| 1 | `sar` | `ddal` | ano | `r` → `d` | −0,98 | `l` → `s` | +0,05 |
+| 1 | `ddal` | `yky` | ano | `l` → `y` | −0,53 | `y` → `d` | +0,17 |
+| 1 | `yky` | `dair` | ne | `y` → `d` | +0,17 | `r` → `y` | +0,19 |
+| 1 | `dair` | `okey` | ano | `r` → `o` | +0,27 | `y` → `d` | +0,17 |
+| 1 | `okey` | `dchdy` | ano | `y` → `d` | +0,17 | `y` → `o` | −0,21 |
+| 1 | `dchdy` | `dkals` | ano | `y` → `d` | +0,17 | `s` → `d` | −1,54 |
+| 1 | `dkals` | `oky` | ano | `s` → `o` | +0,19 | `y` → `d` | +0,17 |
+| 1 | `oky` | `pchchy` | ano | `y` → `p` | +0,55 | `y` → `o` | −0,21 |
+| 1 | `pchchy` | `opain` | ne | `y` → `o` | −0,21 | `n` → `p` | −1,46 |
+| 1 | `opain` | `dal` | ano | `n` → `d` | −0,29 | `l` → `o` | −0,17 |
+| 1 | `dal` | `karody` | ano | `l` → `k` | +0,73 | `y` → `d` | +0,17 |
+| 1 | `karody` | `okeey` | ne | `y` → `o` | −0,21 | `y` → `k` | +0,34 |
+| 1 | `okeey` | `daram` | ano | `y` → `d` | +0,17 | `m` → `o` | +0,33 |
+| 1 | `daram` | `qokar` | ano | `m` → `q` | −0,66 | `r` → `d` | −0,98 |
+| 1 | `qokar` | `okal` | ano | `r` → `o` | +0,27 | `l` → `q` | −0,92 |
+| 1 | `okal` | `okal` | ano | `l` → `o` | −0,17 | `l` → `o` | −0,17 |
+| 1 | `okal` | `chkeal` | ne | `l` → `ch` | +0,33 | `l` → `o` | −0,17 |
+| 1 | `chkeal` | `dydas` | ano | `l` → `d` | +0,54 | `s` → `ch` | −0,05 |
+| 1 | `dydas` | `cher` | ne | `s` → `ch` | −0,05 | `r` → `d` | −0,98 |
+| 1 | `cher` | `sain` | ano | `r` → `s` | −1,14 | `n` → `ch` | +0,49 |
+| 3 | `dain` | `okey` | ano | `n` → `o` | +0,43 | `y` → `d` | +0,17 |
+| 3 | `okey` | `opchey` | ano | `y` → `o` | −0,21 | `y` → `o` | −0,21 |
+| 3 | `opchey` | `ches` | ano | `y` → `ch` | −0,56 | `s` → `o` | +0,19 |
+| 3 | `ches` | `okeeod` | ne | `s` → `o` | +0,19 | `d` → `ch` | −0,25 |
+| 3 | `okeeod` | `lkeeol` | ne | `d` → `l` | +0,63 | `l` → `o` | −0,17 |
+| 3 | `lkeeol` | `dkedar` | ano | `l` → `d` | +0,54 | `r` → `l` | −1,93 |
+| 3 | `dkedar` | `aros` | ne | `r` → `a` | +1,63 | `s` → `d` | −1,54 |
+| 3 | `aros` | `chedain` | ne | `s` → `ch` | −0,05 | `n` → `a` | −0,32 |
+| 3 | `chedain` | `eeeky` | ne | `n` → `e` | −1,28 | `y` → `ch` | −0,56 |
+| 3 | `eeeky` | `deeodal` | ne | `y` → `d` | +0,17 | `l` → `e` | +0,55 |
+| 3 | `deeodal` | `kchor` | ne | `l` → `k` | +0,73 | `r` → `d` | −0,98 |
+| 3 | `kchor` | `kedar` | ne | `r` → `k` | −1,77 | `r` → `k` | −1,77 |
+| 3 | `kedar` | `dal` | ano | `r` → `d` | −0,98 | `l` → `k` | +0,73 |
+| 3 | `dal` | `dain` | ne | `l` → `d` | +0,54 | `n` → `d` | −0,29 |
+| 3 | `dain` | `ain` | ano | `n` → `a` | −0,32 | `n` → `d` | −0,29 |
+| 3 | `ain` | `okal` | ano | `n` → `o` | +0,43 | `l` → `a` | −0,97 |
+| 3 | `okal` | `daro` | ano | `l` → `d` | +0,54 | `o` → `o` | −1,42 |
+
+### Kolo proti slovům rozdaným znovu
+
+Slova prstence rozdaná znovu mezi místa se stejným druhem sousedů, 5000krát. Švy, kde text konec nebo začátek skoro nemá, se nepočítají (proto se počet po směru a proti směru liší).
+
+| podoba textu | co se počítá | prstenec | švů po směru / proti | po směru | po směru při novém rozdání: průměr (tolik nebo víc) | proti směru | proti směru při novém rozdání: průměr (tolik nebo víc) | po směru − proti směru | rozdíl aspoň tak velký při novém rozdání |
+|---|---|---|---|---|---|---|---|---|---|
+| Jak je psán | slova vedle sebe | 1 | 18 / 18 | −0,02 | −0,19 (9,1 %) | −0,19 | −0,09 (76,7 %) | +0,17 | 38,1 % |
+| Jak je psán | slova vedle sebe | 3 | 8 / 8 | −0,02 | −0,08 (42,4 %) | −0,47 | −0,27 (62,7 %) | +0,45 | 54,5 % |
+| Jak je psán | slova vedle sebe | 1 a 3 | 26 / 26 | −0,02 | −0,15 (12,2 %) | −0,27 | −0,15 (75,7 %) | +0,26 | 27,3 % |
+| Jak je psán | slova oddělená značkami | 1 | 10 / 11 | +0,14 | −0,27 (2,6 %) | −0,37 | −0,51 (23,8 %) | +0,51 | 20,6 % |
+| Jak je psán | slova oddělená značkami | 3 | 9 / 9 | +0,09 | −0,36 (10,4 %) | −0,59 | −0,27 (87,3 %) | +0,68 | 16,2 % |
+| Jak je psán | slova oddělená značkami | 1 a 3 | 19 / 20 | +0,12 | −0,31 (1,5 %) | −0,47 | −0,40 (65,9 %) | +0,58 | 4,4 % |
+| Jak je psán | obojí dohromady | 1 | 28 / 29 | +0,04 | −0,21 (1,2 %) | −0,26 | −0,25 (53,0 %) | +0,30 | 7,0 % |
+| Jak je psán | obojí dohromady | 3 | 17 / 17 | +0,04 | −0,22 (11,0 %) | −0,53 | −0,27 (84,0 %) | +0,57 | 12,5 % |
+| Jak je psán | obojí dohromady | 1 a 3 | 45 / 46 | +0,04 | −0,22 (0,8 %) | −0,36 | −0,25 (80,4 %) | +0,40 | 2,2 % |
+| Očištěný | slova vedle sebe | 1 | 18 / 18 | −0,02 | −0,18 (11,1 %) | −0,18 | −0,09 (77,0 %) | +0,16 | 41,0 % |
+| Očištěný | slova vedle sebe | 3 | 8 / 8 | −0,02 | −0,08 (42,0 %) | −0,46 | −0,26 (62,7 %) | +0,44 | 54,6 % |
+| Očištěný | slova vedle sebe | 1 a 3 | 26 / 26 | −0,02 | −0,15 (12,7 %) | −0,27 | −0,14 (76,1 %) | +0,25 | 28,2 % |
+| Očištěný | slova oddělená značkami | 1 | 10 / 11 | +0,15 | −0,26 (1,9 %) | −0,35 | −0,50 (23,2 %) | +0,50 | 22,3 % |
+| Očištěný | slova oddělená značkami | 3 | 9 / 9 | +0,09 | −0,34 (10,5 %) | −0,57 | −0,25 (88,4 %) | +0,67 | 16,9 % |
+| Očištěný | slova oddělená značkami | 1 a 3 | 19 / 20 | +0,12 | −0,29 (1,5 %) | −0,45 | −0,38 (65,8 %) | +0,57 | 4,6 % |
+| Očištěný | obojí dohromady | 1 | 28 / 29 | +0,04 | −0,21 (1,3 %) | −0,25 | −0,24 (52,0 %) | +0,29 | 8,2 % |
+| Očištěný | obojí dohromady | 3 | 17 / 17 | +0,04 | −0,22 (10,6 %) | −0,52 | −0,25 (83,9 %) | +0,56 | 13,5 % |
+| Očištěný | obojí dohromady | 1 a 3 | 45 / 46 | +0,04 | −0,21 (0,8 %) | −0,35 | −0,25 (79,6 %) | +0,39 | 2,5 % |
+| Opatrně rozdělený | slova vedle sebe | 1 | 18 / 18 | −0,03 | −0,22 (10,3 %) | −0,23 | −0,07 (85,5 %) | +0,20 | 44,6 % |
+| Opatrně rozdělený | slova vedle sebe | 3 | 8 / 8 | −0,13 | −0,15 (49,4 %) | −0,35 | −0,33 (53,0 %) | +0,23 | 79,1 % |
+| Opatrně rozdělený | slova vedle sebe | 1 a 3 | 26 / 26 | −0,06 | −0,20 (13,9 %) | −0,27 | −0,15 (72,4 %) | +0,21 | 44,9 % |
+| Opatrně rozdělený | slova oddělená značkami | 1 | 10 / 11 | +0,11 | −0,11 (12,2 %) | −0,56 | −0,39 (75,5 %) | +0,67 | 10,5 % |
+| Opatrně rozdělený | slova oddělená značkami | 3 | 9 / 9 | −0,12 | −0,55 (14,6 %) | −0,89 | −0,47 (90,7 %) | +0,78 | 16,8 % |
+| Opatrně rozdělený | slova oddělená značkami | 1 a 3 | 19 / 20 | +0,01 | −0,32 (7,0 %) | −0,71 | −0,43 (92,7 %) | +0,71 | 2,4 % |
+| Opatrně rozdělený | obojí dohromady | 1 | 28 / 29 | +0,02 | −0,18 (4,1 %) | −0,35 | −0,19 (90,6 %) | +0,37 | 2,8 % |
+| Opatrně rozdělený | obojí dohromady | 3 | 17 / 17 | −0,12 | −0,37 (16,3 %) | −0,64 | −0,39 (78,5 %) | +0,52 | 23,2 % |
+| Opatrně rozdělený | obojí dohromady | 1 a 3 | 45 / 46 | −0,03 | −0,25 (2,8 %) | −0,46 | −0,27 (92,7 %) | +0,43 | 1,9 % |
+| Volně rozdělený | slova vedle sebe | 1 | 18 / 18 | −0,19 | −0,37 (11,8 %) | −0,34 | −0,17 (85,0 %) | +0,15 | 65,1 % |
+| Volně rozdělený | slova vedle sebe | 3 | 8 / 8 | −0,20 | −0,23 (49,5 %) | −0,42 | −0,37 (53,6 %) | +0,22 | 76,9 % |
+| Volně rozdělený | slova vedle sebe | 1 a 3 | 26 / 26 | −0,20 | −0,33 (15,2 %) | −0,37 | −0,23 (75,2 %) | +0,17 | 55,1 % |
+| Volně rozdělený | slova oddělená značkami | 1 | 11 / 11 | +0,30 | −0,08 (8,7 %) | −0,68 | −0,40 (85,3 %) | +0,98 | 5,7 % |
+| Volně rozdělený | slova oddělená značkami | 3 | 9 / 9 | −0,15 | −0,52 (18,8 %) | −0,92 | −0,48 (89,5 %) | +0,77 | 20,4 % |
+| Volně rozdělený | slova oddělená značkami | 1 a 3 | 20 / 20 | +0,09 | −0,28 (5,7 %) | −0,79 | −0,44 (95,3 %) | +0,88 | 2,0 % |
+| Volně rozdělený | obojí dohromady | 1 | 29 / 29 | −0,01 | −0,26 (3,0 %) | −0,47 | −0,25 (93,5 %) | +0,46 | 2,0 % |
+| Volně rozdělený | obojí dohromady | 3 | 17 / 17 | −0,17 | −0,38 (20,6 %) | −0,68 | −0,43 (79,4 %) | +0,51 | 24,6 % |
+| Volně rozdělený | obojí dohromady | 1 a 3 | 46 / 46 | −0,07 | −0,31 (3,0 %) | −0,55 | −0,32 (94,3 %) | +0,48 | 1,9 % |
+| Rozdělený na samostatná slova | slova vedle sebe | 1 | 18 / 18 | −0,06 | −0,23 (11,6 %) | −0,23 | −0,11 (81,4 %) | +0,16 | 47,6 % |
+| Rozdělený na samostatná slova | slova vedle sebe | 3 | 8 / 8 | −0,10 | −0,13 (43,0 %) | −0,39 | −0,28 (57,8 %) | +0,30 | 70,2 % |
+| Rozdělený na samostatná slova | slova vedle sebe | 1 a 3 | 26 / 26 | −0,07 | −0,20 (14,9 %) | −0,28 | −0,16 (74,6 %) | +0,20 | 43,3 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | 1 | 10 / 11 | +0,04 | −0,27 (6,8 %) | −0,45 | −0,55 (30,9 %) | +0,49 | 25,4 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | 3 | 9 / 9 | +0,04 | −0,35 (12,5 %) | −0,66 | −0,29 (90,9 %) | +0,71 | 14,0 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | 1 a 3 | 19 / 20 | +0,04 | −0,31 (3,4 %) | −0,54 | −0,43 (75,6 %) | +0,59 | 5,0 % |
+| Rozdělený na samostatná slova | obojí dohromady | 1 | 28 / 29 | −0,03 | −0,24 (2,9 %) | −0,31 | −0,27 (64,7 %) | +0,29 | 8,3 % |
+| Rozdělený na samostatná slova | obojí dohromady | 3 | 17 / 17 | −0,02 | −0,25 (14,6 %) | −0,54 | −0,28 (81,7 %) | +0,51 | 18,8 % |
+| Rozdělený na samostatná slova | obojí dohromady | 1 a 3 | 45 / 46 | −0,02 | −0,25 (1,8 %) | −0,39 | −0,27 (83,3 %) | +0,37 | 3,5 % |
+| Bucket korpus | slova vedle sebe | 1 | 18 / 18 | −0,01 | −0,16 (13,0 %) | −0,20 | −0,08 (81,9 %) | +0,19 | 33,6 % |
+| Bucket korpus | slova vedle sebe | 3 | 8 / 8 | −0,04 | −0,11 (38,6 %) | −0,47 | −0,24 (67,2 %) | +0,43 | 55,1 % |
+| Bucket korpus | slova vedle sebe | 1 a 3 | 26 / 26 | −0,02 | −0,14 (14,7 %) | −0,29 | −0,13 (81,0 %) | +0,26 | 27,0 % |
+| Bucket korpus | slova oddělená značkami | 1 | 10 / 11 | +0,26 | −0,13 (2,5 %) | −0,25 | −0,33 (32,3 %) | +0,51 | 16,1 % |
+| Bucket korpus | slova oddělená značkami | 3 | 9 / 9 | +0,09 | −0,28 (13,8 %) | −0,60 | −0,21 (92,2 %) | +0,69 | 15,1 % |
+| Bucket korpus | slova oddělená značkami | 1 a 3 | 19 / 20 | +0,18 | −0,20 (1,7 %) | −0,41 | −0,28 (78,8 %) | +0,59 | 3,5 % |
+| Bucket korpus | obojí dohromady | 1 | 28 / 29 | +0,09 | −0,15 (1,6 %) | −0,22 | −0,17 (69,5 %) | +0,31 | 5,1 % |
+| Bucket korpus | obojí dohromady | 3 | 17 / 17 | +0,03 | −0,20 (13,4 %) | −0,54 | −0,23 (87,4 %) | +0,57 | 13,1 % |
+| Bucket korpus | obojí dohromady | 1 a 3 | 45 / 46 | +0,06 | −0,17 (1,1 %) | −0,34 | −0,19 (89,6 %) | +0,40 | 1,4 % |
+
+### Nese rozdíl pár švů?
+
+Oba prstence dohromady, jen švy, které jdou spočítat v obou směrech.
+
+| podoba textu | co se počítá | švů | po směru víc | proti směru víc | stejně | rozdíl bez kteréhokoli jednoho švu |
+|---|---|---|---|---|---|---|
+| Jak je psán | slova vedle sebe | 26 | 14 | 10 | 2 | +0,17 až +0,34 |
+| Jak je psán | slova oddělená značkami | 19 | 12 | 5 | 2 | +0,43 až +0,65 |
+| Jak je psán | obojí dohromady | 45 | 26 | 15 | 4 | +0,33 až +0,44 |
+| Očištěný | slova vedle sebe | 26 | 14 | 10 | 2 | +0,16 až +0,33 |
+| Očištěný | slova oddělená značkami | 19 | 12 | 5 | 2 | +0,42 až +0,64 |
+| Očištěný | obojí dohromady | 45 | 26 | 15 | 4 | +0,32 až +0,43 |
+| Opatrně rozdělený | slova vedle sebe | 26 | 14 | 10 | 2 | +0,14 až +0,31 |
+| Opatrně rozdělený | slova oddělená značkami | 19 | 12 | 5 | 2 | +0,59 až +0,81 |
+| Opatrně rozdělený | obojí dohromady | 45 | 26 | 15 | 4 | +0,36 až +0,48 |
+| Volně rozdělený | slova vedle sebe | 26 | 14 | 10 | 2 | +0,10 až +0,28 |
+| Volně rozdělený | slova oddělená značkami | 20 | 14 | 4 | 2 | +0,75 až +1,00 |
+| Volně rozdělený | obojí dohromady | 46 | 28 | 14 | 4 | +0,42 až +0,55 |
+| Rozdělený na samostatná slova | slova vedle sebe | 26 | 14 | 10 | 2 | +0,12 až +0,29 |
+| Rozdělený na samostatná slova | slova oddělená značkami | 19 | 12 | 5 | 2 | +0,44 až +0,66 |
+| Rozdělený na samostatná slova | obojí dohromady | 45 | 26 | 15 | 4 | +0,30 až +0,41 |
+| Bucket korpus | slova vedle sebe | 26 | 15 | 9 | 2 | +0,18 až +0,35 |
+| Bucket korpus | slova oddělená značkami | 19 | 12 | 5 | 2 | +0,49 až +0,67 |
+| Bucket korpus | obojí dohromady | 45 | 27 | 14 | 4 | +0,36 až +0,46 |
+
+### Kontrola se známou odpovědí a ve stejné síle
+
+Stejný počet švů ve stejně dlouhých úsecích jiného textu (oba prstence dohromady), čtených popředu a pozpátku, 2000 vzorků. Švy řádků odstavců se učí na každé druhé stránce a úseky jsou ze stránek mezi nimi.
+
+| podoba textu | co se počítá | odkud | švů | popředu (medián) | pozpátku (medián) | popředu − pozpátku: medián (5 až 95 %) | rozdíl pozná směr | vzorků čtených popředu s rozdílem jako kolo nebo menším | vzorků čtených pozpátku s rozdílem jako kolo nebo větším |
+|---|---|---|---|---|---|---|---|---|---|
+| Jak je psán | slova vedle sebe | kruhy jiných stránek | 26 | +0,10 | −0,21 | +0,30 (−0,07 až +0,69) | 90,2 % | 42,4 % | 0,5 % |
+| Jak je psán | slova vedle sebe | řádky odstavců | 26 | +0,21 | −0,16 | +0,37 (+0,01 až +0,78) | 95,0 % | 30,2 % | 0,2 % |
+| Jak je psán | slova oddělená značkami | kruhy jiných stránek | 20 | +0,10 | −0,19 | +0,30 (−0,12 až +0,75) | 88,0 % | 85,8 % | 0,0 % |
+| Jak je psán | slova oddělená značkami | řádky odstavců | 20 | +0,20 | −0,17 | +0,37 (−0,04 až +0,81) | 93,6 % | 78,0 % | 0,0 % |
+| Jak je psán | obojí dohromady | kruhy jiných stránek | 46 | +0,09 | −0,20 | +0,29 (+0,03 až +0,62) | 96,2 % | 72,7 % | 0,0 % |
+| Jak je psán | obojí dohromady | řádky odstavců | 46 | +0,21 | −0,18 | +0,39 (+0,12 až +0,70) | 99,0 % | 51,7 % | 0,0 % |
+| Očištěný | slova vedle sebe | kruhy jiných stránek | 26 | +0,10 | −0,19 | +0,29 (−0,07 až +0,70) | 91,1 % | 42,8 % | 0,4 % |
+| Očištěný | slova vedle sebe | řádky odstavců | 26 | +0,21 | −0,17 | +0,37 (+0,03 až +0,79) | 96,2 % | 28,5 % | 0,1 % |
+| Očištěný | slova oddělená značkami | kruhy jiných stránek | 20 | +0,11 | −0,18 | +0,29 (−0,13 až +0,74) | 86,5 % | 85,1 % | 0,1 % |
+| Očištěný | slova oddělená značkami | řádky odstavců | 20 | +0,22 | −0,15 | +0,37 (−0,03 až +0,81) | 93,3 % | 78,2 % | 0,0 % |
+| Očištěný | obojí dohromady | kruhy jiných stránek | 46 | +0,09 | −0,19 | +0,29 (+0,01 až +0,61) | 95,5 % | 72,8 % | 0,0 % |
+| Očištěný | obojí dohromady | řádky odstavců | 46 | +0,21 | −0,17 | +0,38 (+0,12 až +0,68) | 99,1 % | 50,9 % | 0,0 % |
+| Opatrně rozdělený | slova vedle sebe | kruhy jiných stránek | 26 | +0,07 | −0,24 | +0,30 (−0,06 až +0,72) | 91,5 % | 34,8 % | 0,6 % |
+| Opatrně rozdělený | slova vedle sebe | řádky odstavců | 26 | +0,22 | −0,17 | +0,39 (+0,01 až +0,78) | 95,3 % | 20,5 % | 0,2 % |
+| Opatrně rozdělený | slova oddělená značkami | kruhy jiných stránek | 20 | +0,08 | −0,23 | +0,32 (−0,11 až +0,78) | 88,7 % | 92,0 % | 0,0 % |
+| Opatrně rozdělený | slova oddělená značkami | řádky odstavců | 20 | +0,22 | −0,16 | +0,36 (−0,05 až +0,82) | 92,7 % | 89,4 % | 0,0 % |
+| Opatrně rozdělený | obojí dohromady | kruhy jiných stránek | 46 | +0,08 | −0,24 | +0,31 (+0,03 až +0,65) | 96,6 % | 71,4 % | 0,0 % |
+| Opatrně rozdělený | obojí dohromady | řádky odstavců | 46 | +0,22 | −0,18 | +0,39 (+0,11 až +0,70) | 99,2 % | 57,8 % | 0,0 % |
+| Volně rozdělený | slova vedle sebe | kruhy jiných stránek | 26 | +0,05 | −0,27 | +0,31 (−0,07 až +0,76) | 90,2 % | 28,9 % | 1,6 % |
+| Volně rozdělený | slova vedle sebe | řádky odstavců | 26 | +0,23 | −0,17 | +0,38 (+0,02 až +0,78) | 95,7 % | 17,8 % | 0,7 % |
+| Volně rozdělený | slova oddělená značkami | kruhy jiných stránek | 20 | +0,06 | −0,26 | +0,31 (−0,14 až +0,81) | 86,8 % | 96,8 % | 0,0 % |
+| Volně rozdělený | slova oddělená značkami | řádky odstavců | 20 | +0,21 | −0,17 | +0,37 (−0,05 až +0,86) | 92,0 % | 95,7 % | 0,0 % |
+| Volně rozdělený | obojí dohromady | kruhy jiných stránek | 46 | +0,05 | −0,27 | +0,31 (+0,02 až +0,63) | 96,8 % | 80,6 % | 0,0 % |
+| Volně rozdělený | obojí dohromady | řádky odstavců | 46 | +0,23 | −0,16 | +0,39 (+0,11 až +0,69) | 98,9 % | 69,1 % | 0,0 % |
+| Rozdělený na samostatná slova | slova vedle sebe | kruhy jiných stránek | 26 | +0,08 | −0,20 | +0,28 (−0,07 až +0,70) | 91,0 % | 36,4 % | 0,7 % |
+| Rozdělený na samostatná slova | slova vedle sebe | řádky odstavců | 26 | +0,21 | −0,17 | +0,37 (+0,01 až +0,77) | 95,3 % | 22,8 % | 0,2 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | kruhy jiných stránek | 20 | +0,09 | −0,20 | +0,29 (−0,11 až +0,75) | 88,9 % | 87,6 % | 0,0 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | řádky odstavců | 20 | +0,21 | −0,16 | +0,38 (−0,05 až +0,82) | 92,7 % | 78,8 % | 0,0 % |
+| Rozdělený na samostatná slova | obojí dohromady | kruhy jiných stránek | 46 | +0,07 | −0,22 | +0,28 (+0,02 až +0,61) | 95,8 % | 68,2 % | 0,0 % |
+| Rozdělený na samostatná slova | obojí dohromady | řádky odstavců | 46 | +0,21 | −0,17 | +0,38 (+0,10 až +0,70) | 99,0 % | 47,0 % | 0,0 % |
+| Bucket korpus | slova vedle sebe | kruhy jiných stránek | 26 | +0,08 | −0,21 | +0,28 (−0,06 až +0,67) | 91,2 % | 47,1 % | 0,6 % |
+| Bucket korpus | slova vedle sebe | řádky odstavců | 26 | +0,20 | −0,16 | +0,37 (+0,01 až +0,75) | 95,5 % | 32,4 % | 0,1 % |
+| Bucket korpus | slova oddělená značkami | kruhy jiných stránek | 20 | +0,08 | −0,20 | +0,28 (−0,12 až +0,70) | 87,8 % | 88,3 % | 0,0 % |
+| Bucket korpus | slova oddělená značkami | řádky odstavců | 20 | +0,22 | −0,16 | +0,36 (−0,03 až +0,79) | 93,1 % | 80,8 % | 0,0 % |
+| Bucket korpus | obojí dohromady | kruhy jiných stránek | 46 | +0,07 | −0,21 | +0,27 (+0,02 až +0,59) | 96,0 % | 75,1 % | 0,0 % |
+| Bucket korpus | obojí dohromady | řádky odstavců | 46 | +0,20 | −0,17 | +0,37 (+0,12 až +0,66) | 99,2 % | 56,4 % | 0,0 % |
+
+### Táž kontrola na zamíchaném textu: nesmí poznat nic
+
+Slova každého kruhu a řádku zamíchaná; „pozná směr“ má vyjít kolem 50 %.
+
+| podoba textu | co se počítá | odkud | švů | popředu (medián) | pozpátku (medián) | popředu − pozpátku: medián (5 až 95 %) | rozdíl pozná směr | vzorků čtených popředu s rozdílem jako kolo nebo menším | vzorků čtených pozpátku s rozdílem jako kolo nebo větším |
+|---|---|---|---|---|---|---|---|---|---|
+| Jak je psán | slova vedle sebe | kruhy jiných stránek | 26 | −0,18 | −0,16 | −0,02 (−0,41 až +0,37) | 46,0 % | 88,7 % | 14,4 % |
+| Jak je psán | slova vedle sebe | řádky odstavců | 26 | −0,13 | −0,15 | +0,02 (−0,38 až +0,40) | 54,0 % | 84,5 % | 11,5 % |
+| Jak je psán | slova oddělená značkami | kruhy jiných stránek | 20 | −0,17 | −0,16 | −0,02 (−0,45 až +0,47) | 47,5 % | 97,9 % | 1,9 % |
+| Jak je psán | slova oddělená značkami | řádky odstavců | 20 | −0,12 | −0,13 | −0,00 (−0,44 až +0,47) | 49,4 % | 97,3 % | 1,9 % |
+| Jak je psán | obojí dohromady | kruhy jiných stránek | 46 | −0,17 | −0,17 | −0,01 (−0,29 až +0,28) | 48,0 % | 99,1 % | 1,5 % |
+| Jak je psán | obojí dohromady | řádky odstavců | 46 | −0,14 | −0,17 | +0,02 (−0,27 až +0,32) | 54,1 % | 98,3 % | 1,0 % |
+| Očištěný | slova vedle sebe | kruhy jiných stránek | 26 | −0,17 | −0,16 | −0,01 (−0,38 až +0,38) | 48,3 % | 86,7 % | 15,2 % |
+| Očištěný | slova vedle sebe | řádky odstavců | 26 | −0,13 | −0,15 | +0,02 (−0,38 až +0,42) | 53,3 % | 83,2 % | 12,5 % |
+| Očištěný | slova oddělená značkami | kruhy jiných stránek | 20 | −0,17 | −0,16 | −0,00 (−0,44 až +0,46) | 49,5 % | 98,0 % | 1,9 % |
+| Očištěný | slova oddělená značkami | řádky odstavců | 20 | −0,12 | −0,13 | +0,01 (−0,45 až +0,48) | 51,6 % | 97,7 % | 1,8 % |
+| Očištěný | obojí dohromady | kruhy jiných stránek | 46 | −0,17 | −0,16 | −0,00 (−0,30 až +0,26) | 49,2 % | 98,8 % | 1,6 % |
+| Očištěný | obojí dohromady | řádky odstavců | 46 | −0,15 | −0,17 | +0,02 (−0,26 až +0,31) | 54,0 % | 98,2 % | 0,9 % |
+| Opatrně rozdělený | slova vedle sebe | kruhy jiných stránek | 26 | −0,20 | −0,19 | −0,02 (−0,44 až +0,42) | 47,1 % | 79,9 % | 22,6 % |
+| Opatrně rozdělený | slova vedle sebe | řádky odstavců | 26 | −0,14 | −0,15 | +0,01 (−0,38 až +0,44) | 51,9 % | 79,5 % | 18,2 % |
+| Opatrně rozdělený | slova oddělená značkami | kruhy jiných stránek | 20 | −0,20 | −0,20 | −0,01 (−0,53 až +0,52) | 49,0 % | 98,9 % | 1,3 % |
+| Opatrně rozdělený | slova oddělená značkami | řádky odstavců | 20 | −0,12 | −0,14 | +0,02 (−0,48 až +0,50) | 53,0 % | 99,1 % | 0,9 % |
+| Opatrně rozdělený | obojí dohromady | kruhy jiných stránek | 46 | −0,21 | −0,19 | −0,01 (−0,33 až +0,28) | 47,0 % | 99,2 % | 1,5 % |
+| Opatrně rozdělený | obojí dohromady | řádky odstavců | 46 | −0,15 | −0,18 | +0,04 (−0,27 až +0,34) | 58,3 % | 98,2 % | 0,9 % |
+| Volně rozdělený | slova vedle sebe | kruhy jiných stránek | 26 | −0,23 | −0,23 | +0,01 (−0,44 až +0,44) | 51,0 % | 75,2 % | 25,7 % |
+| Volně rozdělený | slova vedle sebe | řádky odstavců | 26 | −0,13 | −0,15 | +0,01 (−0,40 až +0,43) | 52,1 % | 72,2 % | 24,2 % |
+| Volně rozdělený | slova oddělená značkami | kruhy jiných stránek | 20 | −0,22 | −0,23 | +0,01 (−0,56 až +0,55) | 52,0 % | 99,8 % | 0,3 % |
+| Volně rozdělený | slova oddělená značkami | řádky odstavců | 20 | −0,13 | −0,13 | −0,01 (−0,48 až +0,49) | 48,4 % | 99,8 % | 0,2 % |
+| Volně rozdělený | obojí dohromady | kruhy jiných stránek | 46 | −0,23 | −0,22 | −0,01 (−0,33 až +0,30) | 47,7 % | 99,4 % | 0,9 % |
+| Volně rozdělený | obojí dohromady | řádky odstavců | 46 | −0,15 | −0,16 | +0,01 (−0,29 až +0,33) | 51,6 % | 99,2 % | 0,5 % |
+| Rozdělený na samostatná slova | slova vedle sebe | kruhy jiných stránek | 26 | −0,18 | −0,16 | −0,01 (−0,39 až +0,38) | 47,5 % | 82,4 % | 23,2 % |
+| Rozdělený na samostatná slova | slova vedle sebe | řádky odstavců | 26 | −0,14 | −0,16 | +0,01 (−0,38 až +0,40) | 52,1 % | 78,5 % | 19,4 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | kruhy jiných stránek | 20 | −0,17 | −0,16 | −0,00 (−0,48 až +0,46) | 49,9 % | 98,4 % | 1,8 % |
+| Rozdělený na samostatná slova | slova oddělená značkami | řádky odstavců | 20 | −0,14 | −0,13 | +0,01 (−0,46 až +0,47) | 51,2 % | 97,7 % | 2,5 % |
+| Rozdělený na samostatná slova | obojí dohromady | kruhy jiných stránek | 46 | −0,17 | −0,17 | −0,00 (−0,29 až +0,28) | 49,4 % | 98,7 % | 1,5 % |
+| Rozdělený na samostatná slova | obojí dohromady | řádky odstavců | 46 | −0,14 | −0,17 | +0,02 (−0,27 až +0,32) | 55,6 % | 97,5 % | 1,5 % |
+| Bucket korpus | slova vedle sebe | kruhy jiných stránek | 26 | −0,18 | −0,15 | −0,02 (−0,41 až +0,38) | 45,5 % | 89,1 % | 14,6 % |
+| Bucket korpus | slova vedle sebe | řádky odstavců | 26 | −0,13 | −0,15 | +0,01 (−0,37 až +0,41) | 52,6 % | 85,0 % | 12,1 % |
+| Bucket korpus | slova oddělená značkami | kruhy jiných stránek | 20 | −0,18 | −0,16 | −0,02 (−0,48 až +0,47) | 47,9 % | 97,7 % | 2,1 % |
+| Bucket korpus | slova oddělená značkami | řádky odstavců | 20 | −0,12 | −0,14 | +0,01 (−0,44 až +0,47) | 51,5 % | 97,9 % | 1,5 % |
+| Bucket korpus | obojí dohromady | kruhy jiných stránek | 46 | −0,18 | −0,16 | −0,02 (−0,29 až +0,26) | 45,1 % | 99,3 % | 1,4 % |
+| Bucket korpus | obojí dohromady | řádky odstavců | 46 | −0,14 | −0,17 | +0,02 (−0,27 až +0,32) | 55,4 % | 98,6 % | 0,7 % |
+
+## Pozorování: podoby slov z okraje řádku na začátku a na konci prstence
+
+Začátek a konec jsou po směru hodinových ručiček; při čtení proti směru se prohodí. Není to důkaz, jen popis.
+
+### Slovo samo: jak často stojí v řádcích odstavců první / poslední (kolikrát v textu)
+
+| prstenec | místo | slovo | Jak je psán | Očištěný | Opatrně rozdělený | Volně rozdělený | Rozdělený na samostatná slova | Bucket korpus |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1. od začátku | `sa` | 33 % / 0 % (3) | 33 % / 0 % (3) | 33 % / 0 % (3) | 33 % / 0 % (6) | 33 % / 0 % (3) | 33 % / 0 % (3) |
+| 1 | 2. od začátku | `soeos` | nestojí | nestojí | nestojí | nestojí | nestojí | nestojí |
+| 1 | 2. od konce | `sher` | 0 % / 0 % (2) | 0 % / 0 % (2) | 0 % / 0 % (2) | 0 % / 0 % (2) | 0 % / 0 % (2) | 0 % / 0 % (2) |
+| 1 | 1. od konce | `saiin` | 48 % / 9 % (188) | 49 % / 8 % (190) | 47 % / 10 % (203) | 43 % / 10 % (223) | 45 % / 10 % (209) | 38 % / 10 % (248) |
+| 3 | 1. od začátku | `daiin` | 20 % / 16 % (1048) | 21 % / 16 % (1060) | 18 % / 16 % (1232) | 14 % / 15 % (1635) | 19 % / 16 % (1171) | 21 % / 16 % (1101) |
+| 3 | 2. od začátku | `otey` | 3 % / 5 % (98) | 3 % / 5 % (98) | 3 % / 5 % (100) | 2 % / 6 % (124) | 3 % / 5 % (108) | 3 % / 5 % (104) |
+| 3 | 2. od konce | `otal` | 2 % / 9 % (259) | 2 % / 9 % (259) | 1 % / 7 % (321) | 1 % / 7 % (346) | 1 % / 8 % (320) | 1 % / 7 % (302) |
+| 3 | 1. od konce | `daro` | nestojí | nestojí | nestojí | nestojí | nestojí | nestojí |
+| | | každé slovo textu | 12 % / 12 % | 12 % / 12 % | 10 % / 10 % | 10 % / 10 % | 11 % / 11 % | 12 % / 12 % |
+
+### Okrajové glyfy slova: jak často stojí první v řádku slovo s tímhle prvním glyfem a poslední slovo s tímhle posledním (rozsah přes podoby)
+
+| prstenec | místo | slovo | první glyf | slovo s ním stojí první v řádku | poslední glyf | slovo s ním stojí poslední v řádku |
+|---|---|---|---|---|---|---|
+| 1 | 1. od začátku | `sa` | `s` | 22 až 36 % | `a` | 7 až 16 % |
+| 1 | 2. od začátku | `soeos` | `s` | 22 až 36 % | `s` | 12 až 16 % |
+| 1 | 2. od konce | `sher` | `ch` | 4 až 12 % | `r` | 6 až 7 % |
+| 1 | 1. od konce | `saiin` | `s` | 22 až 36 % | `n` | 11 až 12 % |
+| 3 | 1. od začátku | `daiin` | `d` | 10 až 19 % | `n` | 11 až 12 % |
+| 3 | 2. od začátku | `otey` | `o` | 8 až 12 % | `y` | 11 až 12 % |
+| 3 | 2. od konce | `otal` | `o` | 8 až 12 % | `l` | 6 až 10 % |
+| 3 | 1. od konce | `daro` | `d` | 10 až 19 % | `o` | 3 až 5 % |
+
