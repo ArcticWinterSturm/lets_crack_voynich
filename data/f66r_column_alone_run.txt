@@ -117,6 +117,10 @@ Slov se šablonou je 7 a právě dva znaky má 7 z nich; dva znaky má 9 slov z 
 | `saiin` | 1. prstenec, `saiin` od 298° | 1 |
 
 Jednou položkou kola je psáno 1 slov sloupce z 15, dvěma až 4 položkami vedle sebe 2. Ze slov knihy (běžící text, 38480 slov) je jednou položkou psáno 12,6 % a dvěma až 4 položkami 4,3 %; z 8261 různých slov knihy 0,6 % a 0,5 %.
-- jednou položkou: 1 slov, čekáno 1,9; tolik nebo víc v 86,7 %.
-- dvěma až 4 položkami: 2 slov, čekáno 0,6; tolik nebo víc v 13,4 %.
-- jakkoli: 3 slov, čekáno 2,5; tolik nebo víc v 47,8 %.
+To je podíl, který nesou běžná slova; slova sloupce běžná nejsou. Proti různým slovům knihy stejně častým jako slovo sloupce (polovina až dvojnásobek výskytů; u slova, které v knize není, slova s jedním výskytem):
+
+| jak je slovo psáno | slov sloupce | čekáno | tolik nebo víc |
+|---|---|---|---|
+| jednou položkou | 1 | 0,51 | 42,86 % |
+| dvěma až 4 položkami | 2 | 0,17 | 1,10 % |
+| jakkoli | 3 | 0,68 | 1,76 % |

@@ -47,3 +47,13 @@ V políčku: největší skóre přes kroky, krok, při kterém vyšlo, a podíl
 | první glyf slova | jako `r` | 7127 | 1313 | 922,5 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `y`→`t` 126 / 61,3, `r`→`o` 310 / 248,0 |
 | žádný | jako v přepisu | 7563 | 838 | 565,9 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `o`→`l` 45 / 4,8, `s`→`o` 103 / 69,5 |
 | žádný | jako `r` | 7127 | 1105 | 806,2 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `r`→`o` 310 / 248,0, `o`→`l` 45 / 4,8 |
+
+Všech švů ruky 1 v textu, jak je psán, je 9004; pravidlo s krokem +2 jich říká o 364 víc, než dají četnosti, tedy 4,0 % švů.
+
+### Další čtení, přidaná po recenzi
+
+| výstup ze slova prstence | háčky | průměr největšího skóre přes podoby | zamíchané prstence s průměrem stejným nebo větším | krok v textu, jak je psán |
+|---|---|---|---|---|
+| první glyf slova | všechny samostatné `r` i háčky jako `s` | 15,45 | 0,30 % | +2 |
+| první glyf slova, jen `teodar` nedává nic | jako v přepisu | 12,51 | 7,35 % | +2 |
+| první glyf slova, jen `teodar` nedává nic | tři `s` jako `r` | 11,48 | 14,15 % | +2 |

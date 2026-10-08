@@ -1,0 +1,248 @@
+Čtvrtý prstenec s háčky čtenými jako `r`: změněno 3 položek.
+
+# Je šev dva prstence kola pootočené proti sobě? Zúžený test
+
+## Kolo a rodina pravidel
+
+- **řada** (17 míst, čtyřikrát dokola, 68 míst prstence): `o` `l` `d` `r` `v` `x` `k` `m` `p` `169` `t` `r` `170` `171` `y` `c` `172`
+- **4. prstenec** (35 míst): `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `p` `r` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `r` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `r` `l`
+
+`f` a `p` jsou jeden znak (`p`). Znaky, které pravidlo čte a dává: `a` `c` `d` `k` `l` `m` `o` `p` `r` `t` `v` `x` `y`.
+
+| část rodiny | pravidel | nula |
+|---|---|---|
+| stálé φ pro celý text | 720 (2 směry × 2 zdroje úhlu × 180 pootočení; různých tabulek na skutečném kole 450) | zamíchané kolo |
+| φ volné pro každou stránku | 4 × 180 pootočení pro každou stránku | zamíchané kolo |
+| φ volné pro každý řádek | 4 × 90 pootočení pro každý řádek | výstupy rozdané znovu; zamíchané kolo |
+| φ jako stav: krok po každém slově | 8640 (× 2 počítání × 6 kroků) | zamíchané kolo; výstupy rozdané znovu |
+| φ nastavené prvním znakem řádku | 1440 (× 2 prstence, na kterých se znak řádku hledá) | zamíchané kolo; výstupy rozdané znovu |
+
+## Na kolika místech textu se pravidlo dá uplatnit
+
+Švy uvnitř řádku. Podíl švů, kde poslední znak stojí na prstenci, který se čte, a první znak na prstenci, který říká.
+
+| ruka | podoba textu | švů | řada → 4. prstenec | 4. prstenec → řada |
+|---|---|---|---|---|
+| 1 | jak je psán | 7396 | 38 % | 37 % |
+| 1 | očištěný | 7213 | 38 % | 37 % |
+| 1 | opatrný řez | 8248 | 42 % | 39 % |
+| 1 | volný řez | 8647 | 40 % | 37 % |
+| 1 | samostatná slova | 8179 | 41 % | 39 % |
+| 1 | bucket | 7220 | 40 % | 38 % |
+| 2 | jak je psán | 8218 | 41 % | 37 % |
+| 2 | očištěný | 8144 | 41 % | 37 % |
+| 2 | opatrný řez | 9799 | 45 % | 39 % |
+| 2 | volný řez | 10133 | 43 % | 38 % |
+| 2 | samostatná slova | 9055 | 43 % | 38 % |
+| 2 | bucket | 7986 | 42 % | 37 % |
+| 3 | jak je psán | 7721 | 42 % | 35 % |
+| 3 | očištěný | 7642 | 42 % | 35 % |
+| 3 | opatrný řez | 9497 | 49 % | 37 % |
+| 3 | volný řez | 9863 | 45 % | 36 % |
+| 3 | samostatná slova | 8805 | 44 % | 36 % |
+| 3 | bucket | 7728 | 42 % | 35 % |
+
+## Kontrola se známou odpovědí
+
+Text ruky 1 (jak je psán), do kterého je pravidlo rodiny na skutečném kole vepsané: slovo je vyměněné za slovo téže stránky, které začíná tak, jak pravidlo říká (80 % vyměněných), nebo znakem sousedního místa prstence (přepsání). „Vidí“ znamená: zamíchaných kol se stejnou nebo větší statistikou je nejvýš 5 % a nejlepší nalezené pravidlo je to zasazené (kde pravidlo má parametr).
+
+| zasazené pravidlo | cíl: podíl slov | vyměněných slov (podle pravidla; použitelných míst) | nejlepší nalezené pravidlo | trefa | statistika | zamíchaná kola stejně nebo líp | výstupy rozdané znovu stejně nebo líp | vidí |
+|---|---|---|---|---|---|---|---|---|
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 5 % | 5,0 % (3,9 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 214° | ne | 25,00 | 0,4 % | – | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 10 % | 10,0 % (8,4 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | ano | 30,17 | 0,4 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 20 % | 20,5 % (16,4 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | ano | 48,89 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 40 % | 38,8 % (30,9 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | ano | 60,92 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 5 % | 5,3 % (4,3 %; 32 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | ano | 20,11 | 5,9 % | – | ne |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 10 % | 10,3 % (8,5 %; 32 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | ano | 20,67 | 2,8 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 20 % | 20,5 % (16,4 %; 32 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | ano | 24,23 | 0,2 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 40 % | 36,6 % (30,2 %; 32 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | ano | 22,09 | 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 5 % | 5,0 % (4,2 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 170° | ne | 18,57 | 4,2 % | – | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 10 % | 10,3 % (8,4 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 170° | ne | 25,98 | 0,9 % | – | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 20 % | 19,2 % (15,3 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, pořadí, 20° | ano | 41,48 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 40 % | 38,6 % (30,9 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, pořadí, 20° | ano | 50,18 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 5 % | 5,1 % (3,9 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 116° | ne | 15,29 | 13,9 % | – | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 10 % | 9,8 % (7,5 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° | ano | 18,48 | 39,8 % | – | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 20 % | 20,2 % (15,8 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° | ano | 39,32 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 40 % | 42,2 % (34,0 %; 77 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° | ano | 54,70 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 5 % | 4,8 % (4,0 %; 41 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 118° | ne | 13,49 | 35,4 % | – | ne |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 10 % | 10,5 % (8,4 %; 41 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° | ano | 26,69 | 0,2 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 20 % | 19,3 % (15,7 %; 41 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° | ano | 29,31 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 40 % | 42,8 % (34,5 %; 41 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° | ano | 32,90 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 5 % | 5,3 % (4,2 %; 39 %) | stálé φ pro celý text: 4. prstenec → řada, pořadí, 70° | ano | 24,29 | 0,6 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 10 % | 10,3 % (8,2 %; 39 %) | stálé φ pro celý text: 4. prstenec → řada, pořadí, 70° | ano | 30,74 | 0,1 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 20 % | 20,1 % (16,3 %; 39 %) | stálé φ pro celý text: 4. prstenec → řada, pořadí, 70° | ano | 31,88 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 40 % | 39,5 % (31,7 %; 39 %) | stálé φ pro celý text: 4. prstenec → řada, pořadí, 70° | ano | 34,62 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 5 % | 4,4 % (3,6 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, geometrie, 116° | ne | 16,96 | 6,1 % | – | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 10 % | 10,4 % (8,4 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° | ano | 27,22 | 0,7 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 20 % | 20,7 % (16,7 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° | ano | 57,75 | pod 0,1 % | – | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 40 % | 39,6 % (32,0 %; 78 %) | stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° | ano | 66,41 | pod 0,1 % | – | ano |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 5 % | 5,4 % (4,6 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 439,13 | 44,4 % | – | ne |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 10 % | 10,1 % (8,0 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 460,31 | 55,8 % | – | ne |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 20 % | 20,3 % (16,3 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 555,78 | pod 0,2 % | – | ano |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 40 % | 40,0 % (32,1 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 699,28 | pod 0,2 % | – | ano |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, psané jsou celé stránky | 5 % | 2,7 % (2,2 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 434,35 | 24,2 % | – | ne |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, psané jsou celé stránky | 10 % | 9,9 % (8,1 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 475,21 | 0,6 % | – | ano |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, psané jsou celé stránky | 20 % | 18,5 % (14,9 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 545,64 | pod 0,2 % | – | ano |
+| φ volné pro každou stránku: řada → 4. prstenec, geometrie, psané jsou celé stránky | 40 % | 39,8 % (31,7 %; 77 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 710,55 | pod 0,2 % | – | ano |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 5 % | 4,9 % (4,0 %; 77 %) | φ volné pro každý řádek: 4. prstenec → řada, pořadí | – | 16,40 | 61,3 % | 26,0 % | ne |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 10 % | 10,6 % (8,4 %; 77 %) | φ volné pro každý řádek: řada → 4. prstenec, geometrie | – | 18,91 | 56,2 % | 28,0 % | ne |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 20 % | 19,4 % (16,0 %; 77 %) | φ volné pro každý řádek: 4. prstenec → řada, pořadí | – | 40,59 | 3,8 % | 3,0 % | ano |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, místa rozptýlená po textu | 40 % | 38,6 % (30,7 %; 77 %) | φ volné pro každý řádek: řada → 4. prstenec, geometrie | – | 69,69 | 6,2 % | pod 1,0 % | ne |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, psané jsou celé řádky | 5 % | 5,2 % (4,1 %; 77 %) | φ volné pro každý řádek: řada → 4. prstenec, geometrie | – | 29,11 | 51,2 % | 3,0 % | ne |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, psané jsou celé řádky | 10 % | 10,9 % (8,5 %; 77 %) | φ volné pro každý řádek: 4. prstenec → řada, pořadí | – | 37,84 | 60,0 % | pod 1,0 % | ne |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, psané jsou celé řádky | 20 % | 19,7 % (15,5 %; 77 %) | φ volné pro každý řádek: řada → 4. prstenec, geometrie | – | 85,32 | 1,2 % | pod 1,0 % | ano |
+| φ volné pro každý řádek: řada → 4. prstenec, geometrie, psané jsou celé řádky | 40 % | 40,0 % (32,2 %; 77 %) | φ volné pro každý řádek: řada → 4. prstenec, geometrie | – | 169,61 | pod 1,2 % | pod 1,0 % | ano |
+| φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | 5 % | 6,0 % (4,6 %; 76 %) | φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | ano | 3,72 | 28,0 % | pod 1,0 % | ne |
+| φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | 10 % | 9,6 % (7,7 %; 76 %) | φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | ano | 6,98 | pod 0,3 % | pod 1,0 % | ano |
+| φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | 20 % | 20,0 % (15,9 %; 76 %) | φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | ano | 12,70 | pod 0,3 % | pod 1,0 % | ano |
+| φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | 40 % | 39,2 % (31,8 %; 76 %) | φ jako stav: krok po každém slově: řada → 4. prstenec, geometrie, +1 míst od začátku řádku, na začátku 40° | ano | 22,33 | pod 0,3 % | pod 1,0 % | ano |
+| φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | 5 % | 4,9 % (3,9 %; 51 %) | φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 38° | ano | 3,55 | 6,0 % | pod 1,0 % | ne |
+| φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | 10 % | 10,5 % (8,4 %; 51 %) | φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | ano | 6,14 | pod 0,2 % | pod 1,0 % | ano |
+| φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | 20 % | 20,2 % (16,3 %; 51 %) | φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | ano | 9,71 | pod 0,2 % | pod 1,0 % | ano |
+| φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | 40 % | 39,5 % (32,0 %; 51 %) | φ nastavené prvním znakem řádku: řada → 4. prstenec, geometrie, znak řádku na: řada, ukazatel na 40° | ano | 15,94 | pod 0,2 % | pod 1,0 % | ano |
+| žádné (zamíchaný text): stálé φ pro celý text | 0 % | 0,0 % (0,0 %; 0 %) | stálé φ pro celý text: 4. prstenec → řada, geometrie, 164° | – | 7,67 | 17,5 % | – | – |
+| žádné (zamíchaný text): φ volné pro každou stránku | 0 % | 0,0 % (0,0 %; 0 %) | φ volné pro každou stránku: řada → 4. prstenec, geometrie | – | 408,71 | 51,0 % | – | – |
+| žádné (zamíchaný text): φ volné pro každý řádek | 0 % | 0,0 % (0,0 %; 0 %) | φ volné pro každý řádek: 4. prstenec → řada, pořadí | – | 3,71 | 78,8 % | 47,0 % | – |
+| žádné (zamíchaný text): φ jako stav: krok po každém slově | 0 % | 0,0 % (0,0 %; 0 %) | φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +3 míst od začátku řádku, na začátku 118° | – | 2,34 | 96,3 % | 96,0 % | – |
+| žádné (zamíchaný text): φ nastavené prvním znakem řádku | 0 % | 0,0 % (0,0 %; 0 %) | φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 284° | – | 2,33 | 10,8 % | 12,0 % | – |
+
+### stálé φ pro celý text: oříznuté odchylky políček proti součtu odchylek
+
+Totéž hledání dvěma mírami. „z“ je míra širokého hledání (zásahy mínus čekané, děleno rozptylem); „oříznuté“ je míra tohoto testu (odchylka každého políčka tabulky švu oříznutá na ±3, součet přes políčka pravidla). Odložená pravidla nebyla u výběru míry.
+
+| zasazené pravidlo | vyměněných slov | oříznuté: zamíchaná kola stejně nebo líp | oříznuté: trefa | z: zamíchaná kola stejně nebo líp | z: trefa |
+|---|---|---|---|---|---|
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 5,0 % | 0,4 % | ne | 60,0 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 10,0 % | 0,4 % | ano | 60,8 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 20,5 % | pod 0,1 % | ano | 1,1 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 40° | 38,8 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 5,3 % | 5,9 % | ano | 11,1 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 10,3 % | 2,8 % | ano | 0,2 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 20,5 % | 0,2 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 130° | 36,6 % | 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 5,0 % | 4,2 % | ne | 48,2 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 10,3 % | 0,9 % | ne | 26,0 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 19,2 % | pod 0,1 % | ano | 0,9 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 200° | 38,6 % | pod 0,1 % | ano | 0,1 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 5,1 % | 13,9 % | ne | 76,1 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 9,8 % | 39,8 % | ano | 48,9 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 20,2 % | pod 0,1 % | ano | 2,3 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, geometrie, 100° (odložené pravidlo) | 42,2 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 4,8 % | 35,4 % | ne | 25,9 % | ne |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 10,5 % | 0,2 % | ano | 0,7 % | ne |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 19,3 % | pod 0,1 % | ano | pod 0,1 % | ne |
+| stálé φ pro celý text: 4. prstenec → řada, geometrie, 310° (odložené pravidlo) | 42,8 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 5,3 % | 0,6 % | ano | 23,2 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 10,3 % | 0,1 % | ano | 0,5 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 20,1 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: 4. prstenec → řada, pořadí, 250° (odložené pravidlo) | 39,5 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 4,4 % | 6,1 % | ne | 29,6 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 10,4 % | 0,7 % | ano | 73,8 % | ne |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 20,7 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| stálé φ pro celý text: řada → 4. prstenec, pořadí, 70° (odložené pravidlo) | 39,6 % | pod 0,1 % | ano | pod 0,1 % | ano |
+| žádné (zamíchaný text) | 0,0 % | 17,5 % | – | 36,6 % | – |
+
+## Rukopis
+
+V každém políčku: kolik procent kol se znaky rozdanými znovu má statistiku stejnou nebo větší než skutečné kolo (malé číslo = skutečné pořadí je zvláštní). Šest čísel je šest podob textu: jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket. „Průměr šesti podob“ je vedle podílu zamíchaných kol, která mají týž průměr stejný nebo menší.
+
+| část rodiny | kol | ruka 1 | ruka 2 | ruka 3 | průměr šesti podob: ruka 1 | ruka 2 | ruka 3 |
+|---|---|---|---|---|---|---|---|
+| stálé φ pro celý text | 2000 | 16,7 / 16,2 / 8,5 / 18,5 / 4,5 / 3,5 | 54,1 / 58,4 / 91,5 / 79,0 / 52,9 / 34,4 | 90,5 / 77,6 / 57,5 / 56,2 / 7,5 / 4,8 | 11 % (5,4 %) | 62 % (63,8 %) | 49 % (48,4 %) |
+| φ volné pro každou stránku | 500 | 49 / 49 / 34 / 31 / 32 / 40 | 58 / 61 / 34 / 38 / 53 / 51 | 33 / 33 / 16 / 17 / 12 / 22 | 39 % (38,0 %) | 49 % (47,0 %) | 22 % (20,4 %) |
+| φ volné pro každý řádek | 80 | 92 / 99 / 44 / 88 / 85 / 98 | 57 / 48 / 25 / 52 / 50 / 25 | 5 / 21 / 75 / 8 / 66 / 65 | 84 % (97,5 %) | 43 % (32,5 %) | 40 % (30,0 %) |
+| φ jako stav: krok po každém slově | 300 | 72 / 61 / 77 / 78 / 59 / 19 | 22 / 27 / 1 / 25 / 6 / 67 | 8 / 4 / 54 / 19 / 46 / 66 | 61 % (68,0 %) | 25 % (8,0 %) | 33 % (12,3 %) |
+| φ nastavené prvním znakem řádku | 500 | 73 / 57 / 75 / 72 / 81 / 65 | 10 / 7 / 18 / 17 / 5 / 4 | 61 / 69 / 95 / 70 / 76 / 73 | 70 % (81,8 %) | 10 % (2,0 %) | 74 % (82,6 %) |
+
+### Geometrie proti pořadí
+
+Totéž, ale jen pravidla s úhlem ze skutečné geometrie, a jen pravidla s úhlem z pořadí míst (průměr šesti podob každé ruky; ruka 1 / 2 / 3).
+
+| část rodiny | geometrie | pořadí |
+|---|---|---|
+| stálé φ pro celý text | 9 / 66 / 79 % | 17 / 30 / 21 % |
+| φ volné pro každou stránku | 39 / 49 / 22 % | 24 / 40 / 30 % |
+| φ volné pro každý řádek | 95 / 50 / 24 % | 74 / 32 / 51 % |
+| φ jako stav: krok po každém slově | 55 / 21 / 28 % | 60 / 52 / 27 % |
+| φ nastavené prvním znakem řádku | 57 / 6 / 63 % | 76 / 61 / 70 % |
+
+### Druhá nula: první znaky rozdané znovu uvnitř stránky a posledního znaku před nimi
+
+Skutečné kolo, 100 rozdání. Procento rozdání se statistikou stejnou nebo větší; u částí „stálé φ pro celý text“ a „φ volné pro každou stránku“ tahle nula statistiku nemění.
+
+| část rodiny | ruka 1 | ruka 2 | ruka 3 |
+|---|---|---|---|
+| φ volné pro každý řádek | 60 / 47 / 72 / 78 / 87 / 39 | 50 / 37 / 43 / 41 / 76 / 58 | 18 / 14 / 44 / 41 / 31 / 15 |
+| φ jako stav: krok po každém slově | 3 / 10 / 11 / 6 / 0 / 0 | 7 / 4 / 0 / 4 / 0 / 17 | 5 / 1 / 31 / 4 / 25 / 43 |
+| φ nastavené prvním znakem řádku | 17 / 32 / 15 / 21 / 29 / 37 | 4 / 1 / 5 / 1 / 5 / 3 | 24 / 73 / 89 / 74 / 56 / 55 |
+
+### Nejlepší pravidlo skutečného kola
+
+**stálé φ pro celý text** (statistika v závorce):
+
+- ruka 1, jak je psán: stálé φ pro celý text: řada → 4. prstenec, geometrie, 170° (11,78)
+- ruka 1, očištěný: stálé φ pro celý text: řada → 4. prstenec, geometrie, 170° (12,16)
+- ruka 1, opatrný řez: stálé φ pro celý text: řada → 4. prstenec, geometrie, 116° (15,09)
+- ruka 1, volný řez: stálé φ pro celý text: řada → 4. prstenec, pořadí, 30° (11,68)
+- ruka 1, samostatná slova: stálé φ pro celý text: řada → 4. prstenec, geometrie, 338° (16,91)
+- ruka 1, bucket: stálé φ pro celý text: řada → 4. prstenec, geometrie, 338° (17,25)
+- ruka 2, jak je psán: stálé φ pro celý text: řada → 4. prstenec, geometrie, 116° (15,97)
+- ruka 2, očištěný: stálé φ pro celý text: řada → 4. prstenec, geometrie, 116° (15,85)
+- ruka 2, opatrný řez: stálé φ pro celý text: 4. prstenec → řada, geometrie, 250° (11,23)
+- ruka 2, volný řez: stálé φ pro celý text: řada → 4. prstenec, pořadí, 6° (10,13)
+- ruka 2, samostatná slova: stálé φ pro celý text: řada → 4. prstenec, pořadí, 6° (17,94)
+- ruka 2, bucket: stálé φ pro celý text: řada → 4. prstenec, pořadí, 6° (20,25)
+- ruka 3, jak je psán: stálé φ pro celý text: řada → 4. prstenec, pořadí, 8° (14,08)
+- ruka 3, očištěný: stálé φ pro celý text: řada → 4. prstenec, pořadí, 8° (14,64)
+- ruka 3, opatrný řez: stálé φ pro celý text: řada → 4. prstenec, pořadí, 50° (11,68)
+- ruka 3, volný řez: stálé φ pro celý text: řada → 4. prstenec, geometrie, 168° (10,54)
+- ruka 3, samostatná slova: stálé φ pro celý text: řada → 4. prstenec, pořadí, 50° (18,02)
+- ruka 3, bucket: stálé φ pro celý text: řada → 4. prstenec, pořadí, 50° (19,18)
+
+**φ jako stav: krok po každém slově** (statistika v závorce):
+
+- ruka 1, jak je psán: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +1 míst od začátku řádku, na začátku 206° (3,27)
+- ruka 1, očištěný: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +1 míst od začátku řádku, na začátku 32° (3,14)
+- ruka 1, opatrný řez: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +1 míst od začátku řádku, na začátku 32° (3,08)
+- ruka 1, volný řez: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -1 míst od začátku řádku, na začátku 130° (3,21)
+- ruka 1, samostatná slova: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -1 míst od začátku řádku, na začátku 32° (3,39)
+- ruka 1, bucket: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -2 míst od začátku řádku, na začátku 154° (3,84)
+- ruka 2, jak je psán: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -2 míst od začátku řádku, na začátku 140° (3,30)
+- ruka 2, očištěný: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -2 míst od začátku řádku, na začátku 140° (3,32)
+- ruka 2, opatrný řez: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +2 míst od začátku řádku, na začátku 190° (4,21)
+- ruka 2, volný řez: φ jako stav: krok po každém slově: 4. prstenec → řada, pořadí, -2 míst od začátku řádku, na začátku 4° (3,36)
+- ruka 2, samostatná slova: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +1 míst od začátku řádku, na začátku 32° (4,05)
+- ruka 2, bucket: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -1 míst od začátku řádku, na začátku 52° (3,21)
+- ruka 3, jak je psán: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -3 míst od začátku řádku, na začátku 284° (3,40)
+- ruka 3, očištěný: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -3 míst od začátku řádku, na začátku 284° (3,51)
+- ruka 3, opatrný řez: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +2 míst od začátku řádku, na začátku 190° (2,96)
+- ruka 3, volný řez: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +2 míst od začátku řádku, na začátku 42° (3,31)
+- ruka 3, samostatná slova: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, -1 míst od začátku řádku, na začátku 136° (2,99)
+- ruka 3, bucket: φ jako stav: krok po každém slově: 4. prstenec → řada, geometrie, +3 míst od začátku řádku, na začátku 182° (2,81)
+
+**φ nastavené prvním znakem řádku** (statistika v závorce):
+
+- ruka 1, jak je psán: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: řada, ukazatel na 110° (1,93)
+- ruka 1, očištěný: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 346° (1,93)
+- ruka 1, opatrný řez: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 346° (2,08)
+- ruka 1, volný řez: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 306° (2,05)
+- ruka 1, samostatná slova: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 346° (1,94)
+- ruka 1, bucket: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 346° (1,81)
+- ruka 2, jak je psán: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 26° (2,49)
+- ruka 2, očištěný: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 26° (2,67)
+- ruka 2, opatrný řez: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 212° (2,60)
+- ruka 2, volný řez: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 212° (2,61)
+- ruka 2, samostatná slova: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 26° (2,51)
+- ruka 2, bucket: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 212° (2,68)
+- ruka 3, jak je psán: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 350° (2,04)
+- ruka 3, očištěný: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 350° (1,70)
+- ruka 3, opatrný řez: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 350° (1,41)
+- ruka 3, volný řez: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 350° (1,61)
+- ruka 3, samostatná slova: φ nastavené prvním znakem řádku: 4. prstenec → řada, geometrie, znak řádku na: 4. prstenec, ukazatel na 350° (1,78)
+- ruka 3, bucket: φ nastavené prvním znakem řádku: 4. prstenec → řada, pořadí, znak řádku na: 4. prstenec, ukazatel na 14° (1,88)
+
+### Kolik se zkoušelo
+
+- **Hlavní nula (kolo se znaky rozdanými znovu):** políček (část rodiny × ruka × podoba textu) 90; pod 5 % jich je 7 (náhodou by jich bylo asi 4,5). Nejmenší krát počet políček: 120 % (tedy nic). Pět nejmenších: 1,33 % (φ jako stav: krok po každém slově; ruka 2, opatrný řez; 300 rozdání); 3,55 % (stálé φ pro celý text; ruka 1, bucket; 2000 rozdání); 3,60 % (φ nastavené prvním znakem řádku; ruka 2, bucket; 500 rozdání); 4,33 % (φ jako stav: krok po každém slově; ruka 3, očištěný; 300 rozdání); 4,55 % (stálé φ pro celý text; ruka 1, samostatná slova; 2000 rozdání).
+- **Druhá nula (první znaky textu rozdané znovu, skutečné kolo):** políček (část rodiny × ruka × podoba textu) 54; pod 5 % jich je 13 (náhodou by jich bylo asi 2,7). Nejmenší krát počet políček: méně než 54 % (víc počet rozdání nerozliší). Pět nejmenších: méně než 1,00 % (φ jako stav: krok po každém slově; ruka 1, bucket; 100 rozdání); méně než 1,00 % (φ jako stav: krok po každém slově; ruka 1, samostatná slova; 100 rozdání); méně než 1,00 % (φ jako stav: krok po každém slově; ruka 2, opatrný řez; 100 rozdání); méně než 1,00 % (φ jako stav: krok po každém slově; ruka 2, samostatná slova; 100 rozdání); 1,00 % (φ jako stav: krok po každém slově; ruka 3, očištěný; 100 rozdání).
+

@@ -22,12 +22,15 @@ Signs     (17) Are the signs of the group glyphs of the word: its last glyph, it
           And for the words of the shape, the middle of the word beside the sign of the group that is not
           its last glyph.
 Wheel     (18) RemoteFox: "in the circle we have 'sa l y' too". Words of the column that are spelled by
-          items of one ring of the wheel standing side by side (one to RUN items, either direction),
-          against the share of the words of the book spelled so.
+          items of one ring of the wheel standing side by side (one to RUN items, either direction).
+          Null: for every word of the column the share spelled so among the different words of the book
+          that are as frequent as it (from half its count to double; for a word the book does not have,
+          the words standing once). The first version took the share of the running words of the book,
+          which common words carry and the words of the column are not (the review of 8. 10. 2026; that
+          run is kept as _run_first).
 
 Null for 14, 16 and 17: the groups dealt anew among the fifteen words (DEALS times); for 15 the order of the
-column dealt anew. For 18 the share of the running words of the book. There is no control with a known
-answer: fifteen words and thirty-four signs.
+column dealt anew. There is no control with a known answer: fifteen words and thirty-four signs.
 
 Seen on the table of the leaf before this script was written, so not predictions: all seven words of the
 shape have two signs; five of the seven have their last glyph among their signs; saiin and sa l y stand in
@@ -352,9 +355,30 @@ def on_the_wheel(written: list[str], words: list[Word], book: list[list[Word]]) 
     more = sum(1 for word in running if word in spelled and all(length > 1 for length, _ in spelled[word])) / len(running)
     types = set(running)
     print(f"Jednou položkou kola je psáno {found_one} slov sloupce z {len(words)}, dvěma až {RUN} položkami vedle sebe {found_more}. Ze slov knihy (běžící text, {len(running)} slov) je jednou položkou psáno {czech(one * 100, 1)} % a dvěma až {RUN} položkami {czech(more * 100, 1)} %; z {len(types)} různých slov knihy {czech(sum(1 for word in types if any(length == 1 for length, _ in spelled.get(word, []))) / len(types) * 100, 1)} % a {czech(sum(1 for word in types if word in spelled and all(length > 1 for length, _ in spelled[word])) / len(types) * 100, 1)} %.")
-    for said, count, chance in (("jednou položkou", found_one, one), (f"dvěma až {RUN} položkami", found_more, more), ("jakkoli", found_one + found_more, one + more)):
-        tail = sum(math.comb(len(words), hit) * chance**hit * (1 - chance) ** (len(words) - hit) for hit in range(count, len(words) + 1))
-        print(f"- {said}: {count} slov, čekáno {czech(len(words) * chance, 1)}; tolik nebo víc v {czech(tail * 100, 1)} %.")
+    print("To je podíl, který nesou běžná slova; slova sloupce běžná nejsou. Proti různým slovům knihy stejně častým jako slovo sloupce (polovina až dvojnásobek výskytů; u slova, které v knize není, slova s jedním výskytem):\n")
+    counts = Counter(running)
+    chances: dict[str, list[float]] = {"jednou položkou": [], f"dvěma až {RUN} položkami": [], "jakkoli": []}
+    for word in words:
+        own = counts[word]
+        alike = [other for other, count in counts.items() if other != word and (count == 1 if not own else own / 2 <= count <= own * 2)]
+        single = sum(1 for other in alike if any(length == 1 for length, _ in spelled.get(other, []))) / len(alike)
+        several = sum(1 for other in alike if other in spelled and all(length > 1 for length, _ in spelled[other])) / len(alike)
+        for said, chance in zip(chances, (single, several, single + several)):
+            chances[said].append(chance)
+    print("| jak je slovo psáno | slov sloupce | čekáno | tolik nebo víc |")
+    print("|---|---|---|---|")
+    for (said, own), count in zip(chances.items(), (found_one, found_more, found_one + found_more)):
+        print(f"| {said} | {count} | {czech(sum(own), 2)} | {czech(at_least(own, count) * 100, 2)} % |")
+
+
+def at_least(chances: list[float], count: int) -> float:
+    """
+    The chance that at least `count` of independent things with these chances come true.
+    """
+    ways = [1.0]
+    for chance in chances:
+        ways = [(ways[hits] if hits < len(ways) else 0.0) * (1 - chance) + (ways[hits - 1] * chance if hits else 0.0) for hits in range(len(ways) + 1)]
+    return sum(ways[count:])
 
 
 def shaped(word: Word) -> bool:

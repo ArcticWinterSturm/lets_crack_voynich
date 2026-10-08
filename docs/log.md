@@ -4218,3 +4218,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - f49v, 17 znaků s počtem z 26: 1 (1,5; 85,9 %).
 - úhel do 5°: znak slova 0,368 / 0,345 (23,4 %), 3 slova / 2,00 (31,6 %); všechny znaky 0,442 / 0,447 (56,5 %); bez `saiin` a `dary` 69,2 a 92,2 %.
 - → stopa na hraně u počtu od konce 1. prstence; úhel nic.
+
+### Druhá nezávislá recenze, zápisy I77 až I81 a ranní souhrn (`docs/pozorovani/spojeni_recenze_2.md`; agent, opravy zapsala hlavní relace)
+
+- I77, teorie 18: nula z podílu běžícího textu (čekáno 2,5; 47,8 %) nahrazena slovy knihy stejně častými jako slovo sloupce: jakkoli 3 proti 0,68 (1,76 %), jednou položkou 1 proti 0,51 (42,86 %), dvěma až čtyřmi 2 proti 0,17 (1,10 %); recenze měla vlastním počtem 0,51 až 0,69 (0,82 až 1,84 %).
+- I77, teorie 15: síla podle recenze 51 % (patnáct slov knihy za sebou), 33 % (osm slov jednoho řádku).
+- I77, teorie 16 a 17: znaků 34, řádků 32; řádky podle slova sloupce 2, 2, 3, 2, 3, 2, 2, 1, 3, 2, 1, 3, 2, 3, 1; čtyři z pěti slov s posledním glyfem mezi znaky jsou I25.
+- I79: samostatně stojící `s` se známým čtením dvě (C miska, A ocásek); I70 při jednotném čtení 7 z 15: háčky jako `r` 0,280 %, jako `s` 0,760 %, jako v přepisu 8 z 15 a 0,035 % (vlastní počet recenze, 20 000 přeházení).
+- I81, čtení přidaná do skriptu po recenzi: všechny háčky jako `s` 15,45 a 0,30 %; bez výstupu `teodar` 12,51 a 7,35 %, s háčky jako `r` 11,48 a 14,15 % (recenze měla 0,10 / 6,70 / 12,20 % při jiném semínku); přebytek kroku +2 u ruky 1 je 364 švů z 9 004 (4,0 %).
+- I80: z odložených pravidel vidí test při 10 % slov 3 ze 4, při 20 % všechna 4; zopakováno s háčky jako `r` (`scripts/wheel_two_rings_hooks.py`, `data/wheel_two_rings_hooks_run.txt`): 7 políček z 90 pod 5 % (náhodou 4,5), nejmenší 1,33 %; stálé φ u ruky 1 16,7 / 16,2 / 8,5 / 18,5 / 4,5 / 3,5.
+- → opraveno ve FAKTA (I77 až I81), ve spisu, v seznamu pokusů, na obou stránkách, v TODO a ve změnách; souhrn na pracovní stránce přepsán.

@@ -1,0 +1,122 @@
+### Slova sloupce a jejich znaky
+
+| slovo | znaky | znaků | začátek, jádro, koncovka | neprázdných částí | glyfů | šablona |
+|---|---|---|---|---|---|---|
+| `rary` | `y` `o` | 2 | - + rar + y | 2 | 4 | ano |
+| `sals` | `s` `sh` | 2 | s + als + - | 2 | 4 | ano |
+| `qor` | `y` `d` `o` | 3 | qo + - + r | 2 | 3 |  |
+| `dary` | `f` `169` | 2 | d + ar + y | 3 | 4 | ano |
+| `ykeol` | `x` `air` `d` | 3 | y + ke + ol | 3 | 5 |  |
+| `saly` | `sh` `y` | 2 | s + al + y | 3 | 4 | ano |
+| `salf` | `f` `f` | 2 | s + alf + - | 2 | 4 | ano |
+| `fary` | `y` `o` | 2 | - + far + y | 2 | 4 | ano |
+| `qotesy` | `d` `s` `f` | 3 | qo + tes + y | 3 | 6 |  |
+| `ykaly` | `c` `172` | 2 | y + kal + y | 3 | 5 |  |
+| `doly` | `x` `t` | 2 | d + ol + y | 3 | 4 | ano |
+| `saiin` | `o` `195` `l` | 3 | s + - + aiin | 2 | 4 |  |
+| `qokal` | `r` `t` | 2 | qo + k + al | 3 | 5 |  |
+| `qolsa` | `o` `x` `p` | 3 | qo + lsa + - | 2 | 5 |  |
+| `raral` | `d` | 1 | - + rar + al | 2 | 5 |  |
+
+### Teorie 14: znaky skupiny jako varianty slova
+
+| slovo | znak | jak | tvar | v knize |
+|---|---|---|---|---|
+| `rary` | `o` | znak před slovem | `orary` | 3× |
+| `qor` | `y` | znak místo prvního glyfu | `yor` | 3× |
+| `qor` | `y` | znak místo posledního glyfu | `qoy` | 8× |
+| `qor` | `d` | znak místo prvního glyfu | `dor` | 64× |
+| `qor` | `d` | znak místo posledního glyfu | `qod` | 8× |
+| `qor` | `o` | znak místo prvního glyfu | `oor` | 2× |
+| `ykeol` | `d` | znak místo posledního glyfu | `ykeod` | 2× |
+| `saly` | `sh` | znak místo prvního glyfu | `shaly` | 2× |
+| `saly` | `y` | znak místo prvního glyfu | `yaly` | 1× |
+| `fary` | `y` | znak před slovem | `yfary` | 1× |
+| `fary` | `o` | znak před slovem | `ofary` | 1× |
+| `qotesy` | `d` | znak místo glyfu, který je sám znakem skupiny | `qotedy` | 88× |
+| `doly` | `t` | znak místo prvního glyfu | `toly` | 2× |
+| `saiin` | `o` | znak před slovem | `osaiin` | 7× |
+| `saiin` | `o` | znak za slovem | `saiino` | 1× |
+| `saiin` | `o` | znak místo prvního glyfu | `oaiin` | 25× |
+| `saiin` | `l` | znak místo prvního glyfu | `laiin` | 14× |
+| `qokal` | `r` | znak místo posledního glyfu | `qokar` | 157× |
+| `raral` | `d` | znak místo prvního glyfu | `daral` | 4× |
+
+| jak | tvarů, které jsou slovo knihy | při rozdání skupin | tolik nebo víc | slov sloupce s takovým tvarem | při rozdání | tolik nebo víc |
+|---|---|---|---|---|---|---|
+| znak před slovem | 4 | 2,3 | 19,1 % | 3 | 1,9 | 28,6 % |
+| znak za slovem | 1 | 1,1 | 69,7 % | 1 | 0,9 | 69,7 % |
+| znak místo prvního glyfu | 9 | 8,5 | 48,5 % | 5 | 6,1 | 89,2 % |
+| znak místo posledního glyfu | 4 | 5,1 | 83,5 % | 3 | 4,3 | 92,7 % |
+| znak místo glyfu, který je sám znakem skupiny | 1 | 1,9 | 89,1 % | 1 | 1,7 | 89,1 % |
+| cokoli z toho | 19 | 17,1 | 31,9 % | 10 | 9,0 | 33,8 % |
+
+### Teorie 15: je sloupec běžící text?
+
+| co | skóre v pořadí listu | při přeházení pořadí v průměru | tolik nebo víc | tolik nebo míň |
+|---|---|---|---|---|
+| sloupec slov: šev mezi slovy pod sebou | -2,27 | -1,02 | 71,8 % | 28,2 % |
+| sloupec znaků: dva znaky pod sebou jako dva glyfy vedle sebe ve slově | -14,40 | -20,60 | 24,9 % | 75,1 % |
+| sloupec znaků: dva znaky pod sebou jako šev | -1,78 | -1,09 | 60,1 % | 39,9 % |
+
+| co | skóre na listu | při rozdání skupin mezi slova | tolik nebo víc | tolik nebo míň |
+|---|---|---|---|---|
+| znak, u kterého slovo stojí, a první glyf slova jako šev | -0,61 | -0,57 | 49,1 % | 50,9 % |
+| poslední glyf slova a znak pod ním jako šev | -0,50 | -0,78 | 45,3 % | 54,7 % |
+
+| slovo | poslední glyf | znak pod znakem slova | kolikrát je to v knize šev | čekáno z četností | skóre |
+|---|---|---|---|---|---|
+| `rary` | `y` | `o` | 2684 | 3041,7 | -0,18 |
+| `sals` | `s` | `sh` | 102 | 109,9 | -0,10 |
+| `qor` | `r` | `d` | 237 | 454,0 | -0,92 |
+| `saly` | `y` | `y` | 374 | 500,6 | -0,42 |
+| `salf` | `f` | `f` | 0 | 0,0 | -0,01 |
+| `fary` | `y` | `o` | 2684 | 3041,7 | -0,18 |
+| `qotesy` | `y` | `s` | 414 | 342,1 | 0,27 |
+| `doly` | `y` | `t` | 379 | 245,7 | 0,62 |
+| `qokal` | `l` | `t` | 110 | 97,5 | 0,17 |
+| `qolsa` | `a` | `x` | 1 | 0,0 | 0,26 |
+
+### Teorie 16: jde počet znaků u slova se slovem?
+
+| rys slova | průměr znaků u slov s rysem (nebo nad průměrem) | u ostatních | rozdíl | při rozdání skupin stejně velký nebo větší rozdíl |
+|---|---|---|---|---|
+| šablona (souhláska, `a` nebo `o`, `r` nebo `l`, souhláska) | 2,00 (7 slov) | 2,50 (8 slov) | -0,50 | 19,02 % |
+| začátek `qo` | 2,75 (4 slov) | 2,09 (11 slov) | 0,66 | 13,25 % |
+| počet glyfů | 2,33 (6 slov) | 2,22 (9 slov) | 0,11 | 100,00 % |
+| počet neprázdných částí | 2,29 (7 slov) | 2,25 (8 slov) | 0,04 | 100,00 % |
+
+Slov se šablonou je 7 a právě dva znaky má 7 z nich; dva znaky má 9 slov z 15. Že všechna slova se šablonou padnou mezi slova se dvěma znaky, vyjde při rozdání v 0,56 % (přesně). Zkoušené rysy jsou čtyři; šablona byla vidět před měřením.
+
+### Teorie 17: jsou znaky skupiny glyfy slova?
+
+| co | slov z 15 | při rozdání skupin | tolik nebo víc | slov se šablonou ze 7 | při rozdání | tolik nebo víc |
+|---|---|---|---|---|---|---|
+| poslední glyf slova je mezi jeho znaky | 5 | 2,5 | 5,2 % | 5 | 1,7 | 0,4 % |
+| první glyf slova je mezi jeho znaky | 1 | 2,0 | 90,1 % | 1 | 1,2 | 77,0 % |
+| některý glyf slova je mezi jeho znaky | 8 | 5,9 | 14,0 % | 5 | 3,0 | 10,5 % |
+| první znak skupiny je glyf slova | 5 | 3,7 | 27,2 % | 4 | 2,1 | 9,7 % |
+| každý znak skupiny, který je glyf, je glyf slova | 1 | 1,1 | 73,0 % | 1 | 0,7 | 53,2 % |
+
+| slovo se šablonou | 1. souhláska | střed | 2. souhláska | znaky | 2. souhláska mezi znaky | zbylý znak |
+|---|---|---|---|---|---|---|
+| `rary` | `r` | `ar` | `y` | `y` `o` | ano | `o` |
+| `sals` | `s` | `al` | `s` | `s` `sh` | ano | `sh` |
+| `dary` | `d` | `ar` | `y` | `f` `169` | ne | `f` `169` |
+| `saly` | `s` | `al` | `y` | `sh` `y` | ano | `sh` |
+| `salf` | `s` | `al` | `f` | `f` `f` | ano | `f` |
+| `fary` | `f` | `ar` | `y` | `y` `o` | ano | `o` |
+| `doly` | `d` | `ol` | `y` | `x` `t` | ne | `x` `t` |
+
+### Teorie 18: slova sloupce vyhláskovaná položkami kola
+
+| slovo | kde na kole | položek |
+|---|---|---|
+| `dary` | 4. prstenec, `dar` `y` od 161°, proti směru zápisu | 2 |
+| `saly` | 1. prstenec, `sa` `l` `y` od 312° | 3 |
+| `saiin` | 1. prstenec, `saiin` od 298° | 1 |
+
+Jednou položkou kola je psáno 1 slov sloupce z 15, dvěma až 4 položkami vedle sebe 2. Ze slov knihy (běžící text, 38480 slov) je jednou položkou psáno 12,6 % a dvěma až 4 položkami 4,3 %; z 8261 různých slov knihy 0,6 % a 0,5 %.
+- jednou položkou: 1 slov, čekáno 1,9; tolik nebo víc v 86,7 %.
+- dvěma až 4 položkami: 2 slov, čekáno 0,6; tolik nebo víc v 13,4 %.
+- jakkoli: 3 slov, čekáno 2,5; tolik nebo víc v 47,8 %.
