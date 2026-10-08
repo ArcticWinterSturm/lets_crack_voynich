@@ -1195,6 +1195,8 @@ class Site:
             )
         if any(not locus.is_label for locus in located):
             notes[0] += " Rámeček ukazuje řádek jako celek, ne hranice slov, a jeho konce jsou jen přibližné."
+        if any(search.get("by_hand") and search["status"] == "ok" for search in self.line_searches.get(scan, [])):
+            notes[0] += " Na tomhle listu hledání řádků opravila ruka (co řádek není, který chybí); kontrolou délek a rozestupů proti přepisu pak prošlo."
 
         reasons = []
         for search in self.line_searches.get(scan, []):

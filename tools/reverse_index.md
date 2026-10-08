@@ -63,7 +63,6 @@ Kontrola: s prvním čtením každé závorky, s čárkou čtenou jako mezera a 
 ## Meze
 
 - **Počet stránek u slova zahrnuje i „jen možná“.** `dairal` má v nástroji devět stránek, jistě stojí na pěti; na f58v, f106r, f108v a f111r vzniká jen spojením přes nejistou mezeru (`dair,al`; na f108v navíc s nejistým čtením, `da[ir:is],al`).
-- **Sedm stránek nemá přiřazený sken** a jejich čtvereček se neotevře: f69v, f85r1, f85r2 a f86v3 až f86v6. Jsou to části rozkládacích listů.
 - **Nástroj nezná naše čtení ani podoby textu:** žádné rozdělení slitých slov, žádné sloučení volných tvarů. Je to přepis.
 
 **Soubory:** `scripts/reverse_index.py`, `data/reverse_index.json`, `tools/reverse_index/index.html`, `tools/reverse_index/data.js`

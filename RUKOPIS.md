@@ -134,7 +134,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 - `P` znamená řádek odstavce; popisky u obrázků mají `L`, texty v kruzích `C`.
 - Tečka je mezera, kterou přepisovatel považuje za jistou, čárka mezera nejistá. My bereme obojí jako hranici slova a u hlavních výsledků kontrolujeme, že platí i jen s jistými mezerami.
 - U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
-- Jak řádky přepisu sedí na písmo, jde vidět na stránce skenu v galerii: přepis listu je pod obrázkem a na 68 listech se ukáže po najetí myší na řádek ([jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout)).
+- Jak řádky přepisu sedí na písmo, jde vidět na stránce skenu v galerii: přepis listu je pod obrázkem a na 167 listech se ukáže po najetí myší na řádek ([jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout)).
 
 **Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
 
@@ -210,10 +210,10 @@ To sedí na zvyk, který se měnil: buď časem (jedna dílna, která psala nejd
 
 Všechny skeny, které v projektu jsou, má [galerie skenů](data/scans/). Každý sken má vlastní stránku; odkaz na sken odkudkoli z těchhle dokumentů vede na ni, ne na soubor obrázku. Příklad: [f76r](data/scans/f76r.jpg), [f79r](data/scans/f79r.jpg).
 
-- **Přepis pod obrázkem.** Pod skenem je oddíl „Přepis“: řádky písma tak, jak je má přepis ZL3b, s označením řádku. Text má 197 skenů z 215; zbytek jsou desky a strany bez textu. U rozkládacích listů je pod jedním skenem víc listů za sebou. Bez skenu zůstává sedm listů přepisu (f69v a skládačka 85/86).
-- **Přepis přímo nad písmem.** Na 68 listech (1 550 řádků) se po najetí myší nebo klepnutí na řádek písma ukáže jeho přepis a tentýž řádek se zvýrazní v oddílu „Přepis“; funguje to i obráceně. Popisky u kreseb to mají na 48 listech (878 popisků).
-- **Kde to nejde.** U ostatních listů se řádky na skenu spolehlivě najít nepodařilo nebo se nehledaly (víc listů na jednom snímku, text v kruhu, sloupce, listy bez odstavců); stránka to u nich říká a přepis je jen pod obrázkem.
-- **Na co si dát pozor.** Pásy řádků jsou na koncích přibližné: může chybět první nebo poslední slovo a pás může zasáhnout do kresby. Polohy jednotlivých slov vyznačené nejsou. Očima je prohlédnuto 11 z 68 listů, bez nálezu; kontrola se zasazenou chybou chytí 91 % řádků spárovaných o jeden vedle, asi desetinu takových chyb tedy nevidí.
+- **Přepis pod obrázkem.** Pod skenem je oddíl „Přepis“: řádky písma tak, jak je má přepis ZL3b, s označením řádku. Text má 200 skenů z 215; zbytek jsou desky a strany bez textu. U rozkládacích listů je pod jedním skenem víc listů za sebou.
+- **Přepis přímo nad písmem.** Na 167 listech (3 424 z 4 130 řádků odstavcového textu) se po najetí myší nebo klepnutí na řádek písma ukáže jeho přepis a tentýž řádek se zvýrazní v oddílu „Přepis“; funguje to i obráceně. Na 64 listech našel řádky hledač sám, na 103 po něm hledání opravila ruka; stránka to u nich říká. Popisky u kreseb to mají na 48 listech (878 popisků).
+- **Kde to nejde.** Na 59 listech se řádky nehledaly: 31 leží na snímku s více listy, 20 nemá odstavcový text, 6 má text ve sloupcích a 2 v kruhu. Jeden list neprošel (f75r, dva sloupce kolem kresby). Stránka to u nich říká a přepis je jen pod obrázkem.
+- **Na co si dát pozor.** Pásy řádků jsou na koncích přibližné: může chybět první nebo poslední slovo a pás může zasáhnout do kresby. Kde řádek přerušuje kresba, může jeho část za ní chybět: 8. 10. jsem takových řádků našla a doplnila jedenáct, zkouška ale vidí jen řádek, kterému chybí aspoň pětina. Polohy jednotlivých slov vyznačené nejsou. Z listů, kde řádky našel hledač sám, bylo očima prohlédnuto 11 z 68, bez nálezu; kontrola se zasazenou chybou chytí 91 % řádků spárovaných o jeden vedle, asi desetinu takových chyb tedy nevidí. Ruční opravy dělali subagenti podle obrázku a soudily je tytéž kontroly; celý výsledný list jsem po opravě viděla u deseti ze 103.
 - **Odkud obrázek je.** Stránka každého obrázku říká nahoře, co to je a čím vznikl, a pod tím, ve kterých dokumentech je použit a zmíněn. Výřez odkazuje na svůj sken a sken má seznam obrázků, které z něj vznikly.
 
 ## Co si přečíst dál
