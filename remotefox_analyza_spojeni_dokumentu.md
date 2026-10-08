@@ -27,7 +27,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií
 **Stopy na hraně** (každá někde mezi jednou ku dvaceti a jednou ku dvěma stům, a každá je jedna z mnoha zkoušených věcí, takže dohromady je jich asi tolik, kolik dá náhoda):
 
 - **Krok o dvě místa po čtvrtém prstenci a šev ruky 1:** jediná, která se týká písaře kola. Stojí na jednom slově prstence: `teodar` je dvě místa za `y`, a v textu ruky 1 jde po `-y` často `t`. S ním 1 až 2 %, bez něj 7 až 14 %; u rukou 2 a 3 nic ([zápis](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81).
-- **`sa` `l` `y` a pořadí na kole:** čteme-li začátek prvního prstence jako tři položky, dá přesně `saly` 6 přeházení pořadí z tisíce (po započtení patnácti slov asi 3 %). Přepis to místo čte `sal,y`; je-li to jedno slovo, zkouška nic neříká. Mezery na skenu (17 a 21 bodů; mezi položkami prstence obvykle 37, uvnitř slov odhadem do 10) to nerozhodly ([obrázek a čísla níž](#teorie-22-slova-sloupce-a-kolo), I85).
+- **`sa` `l` `y` a pořadí na kole:** čteme-li začátek prvního prstence jako tři položky, dá přesně `saly` 6 přeházení pořadí z tisíce (po započtení patnácti slov asi 3 %). Přepis to místo čte `sal,y`; je-li to jedno slovo, zkouška nic neříká. Mezery změřené v inkoustu říkají, že `sal` je jeden kus (9 bodů, jako uvnitř slov) a `y` stojí za mezerou na hraně (22; uvnitř slov obvykle 7, mezi položkami 32), tedy tak, jak to čte přepis ([obrázek a čísla níž](#teorie-22-slova-sloupce-a-kolo), I85).
 - **Znak jako počet:** místo znaku v řadě odpočítané od konce prvního prstence padne u `o` na `saiin` (slovo vedle je `saiin`), u `r` na `qokar` (slovo `qokal`), u `x` na `shkeal` (slovo `ykeol`). Přes všechno zkoušené 3,6 %; na f49v ne; a stojí to na tom, že konec prstence čteme `saiin` a `dydas` jako celé položky ([tabulka níž](#teorie-20-znak-jako-pocet), I83).
 - **Číslované znaky 169 a 172 stojí u druhých řádků odstavců;** třetí číslovaný znak, 195, tam nestojí (dva ze tří: 5,65 %; u odstavců začínajících na `t` 0,60 %, ale ta podmínka je vybraná po prohlédnutí). **Tři řádky na `sair` jsou druhé řádky odstavců** (0,20 %, taky vybráno po prohlédnutí); jinde v knize to tak není ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu), I82).
 
@@ -259,7 +259,11 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 
 ![Spoj prvního prstence: saiin, čára začátku, značka v, saly a soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
 
-- **Sken nerozhodne, jestli je to slovo, nebo tři značky:** mezery uvnitř `sa l y` jsou 17 a 21 bodů, mezi položkami prstence bývá 37, uvnitř slov odhadem do 10. Přepis to místo čte `sal,y`, slovo s nejistou mezerou; tři položky jsou naše dělení.
+- **Mezery změřené v inkoustu říkají `sal` a `y`:** mezi písmeny uvnitř slov prvního prstence bývá 7 bodů (devět z deseti do 12), mezi položkami 32. Mezi `sa` a `l` je 9, stejně jako uvnitř `saiin`, takže `sal` je jeden kus. Mezi `l` a `y` je 22, na hraně mezi obojím. Přepis to místo čte přesně tak, `sal,y`; dělení na tři položky bylo naše.
+
+![Začátek prvního prstence rozvinutý do pásu, jen inkoust; červeně mezery bez inkoustu](images/teorie/f57v_prstenec1_mezery.jpg)
+
+- **Jak to do sebe zapadá:** kolo píše `sal` a za mezerou `y`; sloupec má `saly`, `sals` a `salf`, tedy `sal` a jedno písmeno, a právě to písmeno stojí u každého z nich ve sloupci znaků (`y`, `s`, `f`). Není to nový doklad, jen totéž pozorování položené vedle kola.
 - **Čteno jako slova, první prstenec končí `saiin`, pak stojí čára začátku a značka `v`, a za ní `saly`;** obě jsou slova sloupce f66r. Pak ale zkouška pořadí výš o `saly` nic neříká (přeházení položek slovo zachová): platí buď jedno, nebo druhé, ne obojí.
 
 ## Teorie 20: znak jako počet
@@ -334,3 +338,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **08:37** K `sa l y` obrázek spoje prvního prstence a změřené mezery: uvnitř 17 a 21 bodů, mezi položkami prstence obvykle 37. Vypadá to na slovo `saly` psané volněji; první prstenec pak začíná slovem `saly` a končí slovem `saiin`, obě ze sloupce.
 - **08:42** Teorie 23, při dívání, kde jinde v knize stojí `saly`: slova sloupce jsou slova z okrajů řádků. Tvar sedmi šablonových slov stojí v knize z poloviny na konci řádku (51 % proti 12 %; známé obecně jako A28), `saiin`, `qor`, `ykeol` často na začátku. Zapsáno jako I86, bez recenze. Na pozadí nic neběží; končím.
 - **08:55** Čtvrtá nezávislá recenze (I85, I86 a souhrn; [soubor](docs/pozorovani/spojeni_recenze_4.md)). Teorie 23 není nález, je to známé A28 jinak: na konci řádku stojí každé slovo na `-ry`/`-ly`. U `sa l y` platí zkouška pořadí jen při našem čtení tří položek; přepis má `sal,y`. Souhrn počítal jedno pozorování pětkrát; přepsán. Tím končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.
+- **09:00** Mezery na začátku prvního prstence změřené v inkoustu: `sal` je jeden kus, `y` stojí za mezerou na hraně, jak to má přepis (`sal,y`). Dělení na `sa` `l` `y` bylo naše; jestli ho ve čtení kola vrátit, je na tobě.
