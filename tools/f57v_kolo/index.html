@@ -6,12 +6,28 @@
 <title>f57v: kolo k otáčení</title>
 <style>
   body { font-family: sans-serif; margin: 12px; background: #f4efe6; color: #222; }
-  #wheel { position: relative; width: min(92vmin, 1240px); aspect-ratio: 1; margin: 0 auto; touch-action: none; user-select: none; }
+  #bench { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: flex-start; }
+  #stage { position: relative; width: min(97vmin, 1350px); aspect-ratio: 1; touch-action: none; user-select: none; cursor: grab; }
+  #stage.draws { cursor: crosshair; }
+  #wheel { position: absolute; inset: 4.5%; }
   #wheel div.ring { position: absolute; inset: 0; pointer-events: none; }
   #wheel img { position: absolute; inset: 0; width: 100%; height: 100%; }
   #wheel.text img.scan, #wheel:not(.text) img.drawn { display: none; }
   #wheel:not(.labelled) div.labels { display: none; }
-  #pointer { position: absolute; left: 50%; top: 0; width: 2px; height: 50%; background: rgba(200, 0, 0, 0.75); transform-origin: 50% 100%; pointer-events: none; }
+  #sheet { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  #sheet polyline { fill: none; stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+  .ray { position: absolute; left: 50%; top: -3.6%; width: 2px; margin-left: -1px; height: 53.6%; opacity: 0.8; transform-origin: 50% 100%; pointer-events: none; }
+  .ray::before { content: ""; position: absolute; left: -6px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: inherit; }
+  #side { flex: 1 1 26em; min-width: 22em; max-width: 54em; max-height: min(97vmin, 1350px); overflow: auto; }
+  #side p { margin: 6px 0; }
+  #notes { width: 100%; box-sizing: border-box; font-family: monospace; font-size: 1.1em; }
+  #leaf { margin: 6px 0; font-family: monospace; font-size: 13px; white-space: nowrap; }
+  #leaf td { padding: 1px 8px 1px 0; border: 0; }
+  #leaf tr.opens td { padding-top: 12px; }
+  #leaf td.word { color: #0a2f9c; }
+  #leaf td.sign { color: #c00000; }
+  #leaf td.numbered { color: #7b1fa2; }
+  #leafPicture { width: 100%; }
   table { border-collapse: collapse; margin: 12px auto; }
   td, th { padding: 4px 8px; border-bottom: 1px solid #ccc; text-align: left; }
   button { margin: 0 2px; }
@@ -24,12 +40,25 @@
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Čar může být víc, chytí se ta, která je myši nejblíž; tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
 <p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
-<div id="wheel" class="labelled"><div class="ring" id="stred"><img class="scan" src="stred.webp" alt=""><img class="drawn" src="stred.svg" alt=""></div><div class="ring" id="prstenec4"><img class="scan" src="prstenec4.webp" alt=""><img class="drawn" src="prstenec4.svg" alt=""></div><div class="ring" id="prstenec3"><img class="scan" src="prstenec3.webp" alt=""><img class="drawn" src="prstenec3.svg" alt=""></div><div class="ring" id="prstenec2"><img class="scan" src="prstenec2.webp" alt=""><img class="drawn" src="prstenec2.svg" alt=""></div><div class="ring" id="prstenec1"><img class="scan" src="prstenec1.webp" alt=""><img class="drawn" src="prstenec1.svg" alt=""></div><div class="ring labels" id="stred-labels"><img src="stred_popisky.svg" alt=""></div><div class="ring labels" id="prstenec4-labels"><img src="prstenec4_popisky.svg" alt=""></div><div class="ring labels" id="prstenec3-labels"><img src="prstenec3_popisky.svg" alt=""></div><div class="ring labels" id="prstenec2-labels"><img src="prstenec2_popisky.svg" alt=""></div><div class="ring labels" id="prstenec1-labels"><img src="prstenec1_popisky.svg" alt=""></div><div id="pointer"></div></div>
+<p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
+ barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
+ &nbsp; čáry: <button id="addRay">přidat</button> <button id="dropRay">ubrat</button></p>
+<div id="bench">
+<div>
+<div id="stage"><div id="wheel" class="labelled"><div class="ring" id="stred"><img class="scan" src="stred.webp" alt=""><img class="drawn" src="stred.svg" alt=""></div><div class="ring" id="prstenec4"><img class="scan" src="prstenec4.webp" alt=""><img class="drawn" src="prstenec4.svg" alt=""></div><div class="ring" id="prstenec3"><img class="scan" src="prstenec3.webp" alt=""><img class="drawn" src="prstenec3.svg" alt=""></div><div class="ring" id="prstenec2"><img class="scan" src="prstenec2.webp" alt=""><img class="drawn" src="prstenec2.svg" alt=""></div><div class="ring" id="prstenec1"><img class="scan" src="prstenec1.webp" alt=""><img class="drawn" src="prstenec1.svg" alt=""></div><div class="ring labels" id="stred-labels"><img src="stred_popisky.svg" alt=""></div><div class="ring labels" id="prstenec4-labels"><img src="prstenec4_popisky.svg" alt=""></div><div class="ring labels" id="prstenec3-labels"><img src="prstenec3_popisky.svg" alt=""></div><div class="ring labels" id="prstenec2-labels"><img src="prstenec2_popisky.svg" alt=""></div><div class="ring labels" id="prstenec1-labels"><img src="prstenec1_popisky.svg" alt=""></div><svg id="sheet" viewBox="-1340 -1340 2680 2680"><g id="on-stred"></g><g id="on-prstenec4"></g><g id="on-prstenec3"></g><g id="on-prstenec2"></g><g id="on-prstenec1"></g><g id="on-sheet"></g></svg><div id="rays"></div></div></div>
 <table id="controls"></table>
-<p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
+<p><button id="reset">prstence zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
+</div>
+<div id="side">
+<p><textarea id="notes" rows="3" placeholder="poznámky: co zrovna čtu"></textarea></p>
+<p><b>List f66r</b>, naproti kolu (<a href="../../site/g/i/images/teorie/f66r_sken_s_prepisem.jpg.html">v galerii</a>): slovo sloupce, znak sloupce, řádek textu. <label><input id="leafScan" type="checkbox"> ukázat i sken</label></p>
+<table id="leaf"><tr><td class="word">rary</td><td class="sign">y</td><td>pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals</td></tr><tr><td class="word"></td><td class="sign">o</td><td>sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd</td></tr><tr><td class="word">sals</td><td class="sign">s</td><td>ykshedy chady cthdy qokees cheeo okcho,dy chekeey chedy chckhy</td></tr><tr><td class="word"></td><td class="sign">sh</td><td>shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey,kol,ar</td></tr><tr><td class="word">qor</td><td class="sign">y</td><td>qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary</td></tr><tr><td class="word"></td><td class="sign">d</td><td>ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin</td></tr><tr><td class="word"></td><td class="sign">o</td><td>dsheol okaiin sheodaiin</td></tr><tr class="opens"><td class="word">dary</td><td class="sign">f</td><td>tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd</td></tr><tr><td class="word"></td><td class="numbered">169</td><td>dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol</td></tr><tr><td class="word">ykeol</td><td class="sign">x</td><td>qo,cheky shcthy dalalshedy cheta,r,sheod shokaiir chckhhy dard</td></tr><tr><td class="word"></td><td class="sign">air</td><td>shor sheodal sholdy qokchedy qopchy qoty,chedaiir chees,kardy</td></tr><tr><td class="word"></td><td class="sign">d</td><td>qokchey qokaiir cheky daly daiin dal,shedy chedy lkar ol okedy</td></tr><tr><td class="word">saly</td><td class="sign">sh</td><td>ol cheeky daiir chky axor akar,i'h,y daiin</td></tr><tr class="opens"><td class="word"></td><td class="sign">y</td><td>pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram</td></tr><tr><td class="word">salf</td><td class="sign">f</td><td>dalcheeeky sheol dairody chekchy shed ykesho l lor sheor,cheal</td></tr><tr><td class="word"></td><td class="sign">f</td><td>dor shedy okar shedy kcheody chxar daly fchdar cheor,aly ry</td></tr><tr><td class="word">fary</td><td class="sign">y</td><td>shor shckheody dal,shedy qokor,al,shes</td></tr><tr class="opens"><td class="word"></td><td class="sign">o</td><td></td></tr><tr><td class="word">qotesy</td><td class="sign">d</td><td>psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair</td></tr><tr><td class="word"></td><td class="sign">s</td><td>sair,ol daiin daiin dal dol cheody dair,aly dairal dolarshy,dor</td></tr><tr><td class="word"></td><td class="sign">f</td><td>tosheo qokaldy oky ol kcheeky qoky dary okees oly</td></tr><tr class="opens"><td class="word">ykaly</td><td class="sign">c</td><td>todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly</td></tr><tr><td class="word"></td><td class="numbered">172</td><td>saiir cheol kal sheody chcthedy dal shol qokeody chody kechody</td></tr><tr><td class="word">doly</td><td class="sign">x</td><td>sshedy oteedy ykeeody sheocthy ol,ld,lshedy chokeey chekey chey</td></tr><tr><td class="word"></td><td class="sign">t</td><td></td></tr><tr><td class="word">saiin</td><td class="sign">o</td><td>ysheeod qoteeod qotol,qoky chckhedy shey dcheol cheky cheo,dor</td></tr><tr><td class="word"></td><td class="numbered">195</td><td>ydaiin shedy otchedy oteochey tolchedy lsheody qoky,daiin otam</td></tr><tr><td class="word"></td><td class="sign">l</td><td>tcheo sheor oteody lpchees,ol,ar alkey otey ltsholy shecthy r,ol</td></tr><tr><td class="word">qokal</td><td class="sign">r</td><td>daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy</td></tr><tr><td class="word"></td><td class="sign">t</td><td>qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy</td></tr><tr><td class="word">qolsa</td><td class="sign">o</td><td>dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin</td></tr><tr><td class="word"></td><td class="sign">x</td><td>sheol oteey,ldaiin okalchedy pchedy kody qotchedy cphedy</td></tr><tr><td class="word"></td><td class="sign">p</td><td>daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar</td></tr><tr><td class="word">raral</td><td class="sign">d</td><td>lchey lkeedy chety shekaly shckhar</td></tr><tr class="opens"><td class="word"></td><td class="sign"></td><td>otcheo,daiin chty ykees,cheg</td></tr></table>
+<img id="leafPicture" alt="" hidden>
+</div>
+</div>
 
 <h2>Čti rukopis kolem</h2>
 <p>Vstup je text rukopisu (EVA), výstup to, co z nakresleného kola vypadne. Každý znak vstupu se najde na zvoleném prstenci (z jeho čtyř výskytů ten první od paprsku po směru hodin) a vypíše se, co na tom místě stojí v ostatních prstencích, tak jak jsou právě natočené. <b>Nastavení je otáčení:</b> toč prstenci nebo paprskem a výstup se mění. „·“ znamená mezeru mezi kusy, „–“ znak, který na prstenci není.</p>
@@ -68,6 +97,16 @@ function standing(key, angle, turned, gap) {
   const next = ring.map(([text, from]) => [norm(from - at), text]).sort((a, b) => a[0] - b[0])[0];
   const last = ring.map(([text, from, to]) => [norm(at - to), text]).sort((a, b) => a[0] - b[0])[0];
   return `(mezi ${last[1]} a ${next[1]})`;
+}
+
+function nearest(angles, angle) {
+  const apart = angles.map(other => Math.min(norm(other - angle), norm(angle - other)));
+  return apart.indexOf(Math.min(...apart));
+}
+
+function spot(radius, angle) {
+  const turned = angle * Math.PI / 180;
+  return [Math.round(radius * Math.sin(turned)), Math.round(-radius * Math.cos(turned))];
 }
 
 function reading(text, mode, from, turns, ray) {
@@ -153,16 +192,29 @@ function encode(text, options) {
 const names = {"prstenec1": "1. prstenec (vnější)", "prstenec2": "2. prstenec (řada sedmnácti)", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec", "stred": "střed"};
 const cuts = {"stred": [0, 505], "prstenec4": [505, 639], "prstenec3": [639, 827], "prstenec2": [827, 1020], "prstenec1": [1020, 1340]};
 const turn = Object.fromEntries(Object.keys(names).map(key => [key, 0]));
+const inks = ["#c80000", "#0a7a2f", "#d07a00", "#00808a", "#8a2be2", "#444444"];
+const kept = JSON.parse(localStorage.getItem("f57v_kolo") || "{}");
+Object.assign(turn, kept.turn);
+const rays = kept.rays || [305];
+const strokes = kept.strokes || [];
+const stage = document.getElementById("stage");
 const wheel = document.getElementById("wheel");
 const ray = document.getElementById("ray");
 const controls = document.getElementById("controls");
+const notes = document.getElementById("notes");
 const out = document.getElementById("out");
 let rows = [];
+notes.value = kept.notes || "";
 
-controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th><th>na paprsku</th></tr>" + Object.keys(names).map(key =>
-  `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
-  [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
-  `</td><td class="read" id="read-${key}"></td></tr>`).join("");
+function layOut() {
+  document.getElementById("rays").innerHTML = rays.map((angle, index) => `<div class="ray" id="ray-${index}" style="background: ${inks[index % inks.length]}"></div>`).join("");
+  controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th>" + rays.map((angle, index) => `<th style="color: ${inks[index % inks.length]}">čára ${index + 1}: <span id="at-${index}"></span></th>`).join("") + "</tr>" + Object.keys(names).map(key =>
+    `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
+    [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
+    "</td>" + rays.map((angle, index) => `<td class="read" id="read-${key}-${index}"></td>`).join("") + "</tr>").join("");
+  draw();
+}
+
 document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
 document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
 
@@ -175,16 +227,29 @@ function draw() {
   for (const key of Object.keys(names)) {
     for (const id of [key, `${key}-labels`]) document.getElementById(id).style.transform = `rotate(${turn[key]}deg)`;
     document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${(turn[key] / step).toFixed(1)} místa)`;
-    document.getElementById(`read-${key}`).textContent = standing(key, Number(ray.value), turn[key]);
+    rays.forEach((angle, index) => { document.getElementById(`read-${key}-${index}`).textContent = standing(key, angle, turn[key]); });
   }
-  document.getElementById("pointer").style.transform = `rotate(${ray.value}deg)`;
-  document.getElementById("rayAngle").textContent = `${Number(ray.value).toFixed(1)}°`;
+  rays.forEach((angle, index) => {
+    document.getElementById(`ray-${index}`).style.transform = `rotate(${angle}deg)`;
+    document.getElementById(`at-${index}`).textContent = `${angle.toFixed(1)}°`;
+  });
+  ray.value = rays[0];
+  for (const key of ["sheet", ...Object.keys(names)]) {
+    const layer = document.getElementById(`on-${key}`);
+    layer.setAttribute("transform", `rotate(${turn[key] || 0})`);
+    layer.innerHTML = strokes.filter(stroke => stroke.key === key).map(stroke =>
+      `<polyline stroke="${stroke.ink}" points="${(stroke.points.length > 1 ? stroke.points : [stroke.points[0], stroke.points[0]]).map(point => point.join(",")).join(" ")}"/>`).join("");
+  }
   readOut();
+}
+
+function keep() {
+  localStorage.setItem("f57v_kolo", JSON.stringify({turn, rays, strokes, notes: notes.value}));
 }
 
 function readOut() {
   const from = document.getElementById("from").value;
-  const read = reading(document.getElementById("voynich").value, document.getElementById("mode").value, from, turn, Number(ray.value));
+  const read = reading(document.getElementById("voynich").value, document.getElementById("mode").value, from, turn, rays[0]);
   const others = Object.keys(data.items).filter(key => key !== from);
   const cell = (row, key) => row.angle === null ? "–" : row.read[key];
   const line = key => read.map(row => (row.opens && row.index ? "&nbsp;| " : "") + cell(row, key)).join(" ");
@@ -212,20 +277,44 @@ function place(event) {
   return [Math.hypot(x, y) / (box.width / 2) * 1340, Math.atan2(x, -y) * 180 / Math.PI];
 }
 
-let held = null;
-wheel.addEventListener("pointerdown", event => {
-  const [radius, angle] = place(event);
+function turning(key, from) {
+  const before = Object.assign({}, turn);
+  return (radius, angle) => { for (const name of carried(key)) turn[name] = before[name] + angle - from; };
+}
+
+function swinging(index, from) {
+  const before = rays[index];
+  return (radius, angle) => { rays[index] = norm(before + angle - from); };
+}
+
+function drawing(key, radius, angle) {
+  const stroke = {key, ink: document.getElementById("ink").value, points: []};
+  const longer = (radius, angle) => { stroke.points.push(spot(radius, angle - (turn[key] || 0))); };
+  strokes.push(stroke);
+  longer(radius, angle);
+  return longer;
+}
+
+function taken(radius, angle) {
+  const mouse = document.getElementById("mouse").value;
   const key = Object.keys(cuts).find(name => radius >= cuts[name][0] && radius < cuts[name][1]);
-  if (!key) return;
-  held = [key, angle, Object.assign({}, turn)];
-  wheel.setPointerCapture(event.pointerId);
-});
-wheel.addEventListener("pointermove", event => {
-  if (!held) return;
-  for (const key of carried(held[0])) turn[key] = held[2][key] + place(event)[1] - held[1];
+  if (mouse !== "turn") return drawing(mouse === "ring" && key ? key : "sheet", radius, angle);
+  return key ? turning(key, angle) : swinging(nearest(rays, angle), angle);
+}
+
+let held = null;
+stage.addEventListener("pointerdown", event => {
+  held = taken(...place(event));
+  stage.setPointerCapture(event.pointerId);
   draw();
 });
-wheel.addEventListener("pointerup", () => { held = null; });
+stage.addEventListener("pointermove", event => {
+  if (!held) return;
+  held(...place(event));
+  draw();
+});
+stage.addEventListener("pointerup", () => { held = null; });
+stage.addEventListener("pointercancel", () => { held = null; });
 controls.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
@@ -237,20 +326,31 @@ out.addEventListener("click", event => {
   if (!line) return;
   const row = rows[Number(line.dataset.index)];
   const sign = data.items.prstenec2[row.quarter * data.row.length + row.place];
-  turn.prstenec2 = Number(ray.value) - (sign[1] + norm(sign[2] - sign[1]) / 2);
+  turn.prstenec2 = rays[0] - (sign[1] + norm(sign[2] - sign[1]) / 2);
   draw();
   wheel.scrollIntoView({behavior: "smooth"});
 });
 document.getElementById("reset").addEventListener("click", () => { for (const key in turn) turn[key] = 0; draw(); });
 document.getElementById("view").addEventListener("change", event => { wheel.className = event.target.value; });
-ray.addEventListener("input", draw);
+document.getElementById("mouse").addEventListener("change", event => { stage.className = event.target.value === "turn" ? "" : "draws"; });
+document.getElementById("undo").addEventListener("click", () => { strokes.pop(); draw(); });
+document.getElementById("wipe").addEventListener("click", () => { strokes.length = 0; draw(); });
+document.getElementById("addRay").addEventListener("click", () => { rays.push(norm(rays[rays.length - 1] + 90)); layOut(); });
+document.getElementById("dropRay").addEventListener("click", () => { if (rays.length > 1) rays.pop(); layOut(); });
+document.getElementById("leafScan").addEventListener("change", event => {
+  const picture = document.getElementById("leafPicture");
+  picture.src = "../../images/teorie/f66r_sken_s_prepisem.jpg";
+  picture.hidden = !event.target.checked;
+});
+ray.addEventListener("input", () => { rays[0] = Number(ray.value); draw(); });
+window.addEventListener("pagehide", keep);
 for (const id of ["voynich", "mode", "from"]) document.getElementById(id).addEventListener("input", readOut);
 document.getElementById("sample").addEventListener("change", event => {
   if (event.target.value) document.getElementById("voynich").value = data.samples[event.target.value];
   readOut();
 });
 for (const id of ["sentence", "quarter", "madeUp", "turning", "second"]) document.getElementById(id).addEventListener("input", write);
-draw();
+layOut();
 write();
 </script>
 </body>

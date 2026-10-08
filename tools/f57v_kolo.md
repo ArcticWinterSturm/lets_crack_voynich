@@ -6,9 +6,12 @@ Kolo z listu f57v rozřezané na střed a čtyři prstence, kterými jde v prohl
 
 ## Co umí
 
-- **Točit prstenci.** Prstenec se chytí myší a točí, nebo se krokuje tlačítky: „místo“ je jedno místo řady sedmnácti (360/68°), „čtvrt“ je čtvrt kruhu. Tlačítko „všechno zpět“ vrátí výchozí polohu.
+- **Točit prstenci.** Prstenec se chytí myší a točí, nebo se krokuje tlačítky: „místo“ je jedno místo řady sedmnácti (360/68°), „čtvrt“ je čtvrt kruhu. Tlačítko „prstence zpět“ vrátí výchozí polohu prstenců.
 - **Tři pohledy.** Výchozí je sken s latinkou nad každým slovem: popisek stojí v prázdném pásu hned vně svého prstence a točí se s ním; slova jsou modře, značky červeně, znaky psané číslem fialově. Výběrem „na kole“ se dá přepnout na samotný sken nebo na přepis do latinky psaný podél prstenců místo skenu (tam jsou slova černě).
-- **Paprsek.** Červená čára se nastavuje posuvníkem a tabulka pod kolem říká, co na ní v kterém prstenci stojí. Úhly mají nulu nahoře a běží po směru hodin.
+- **Čáry.** Červená čára je paprsek. Chytí se myší kdekoli vně kola (kolem kola je na to volný okraj, čára v něm končí kolečkem) a točí se jí stejně jako prstencem; jde to i posuvníkem. Tlačítkem „přidat“ přibude další čára jiné barvy, o čtvrt kruhu dál; myš vně kola chytí tu čáru, která je jí nejblíž. Tabulka pod kolem má za každou čáru sloupec a říká, co na ní v kterém prstenci stojí. Úhly mají nulu nahoře a běží po směru hodin. Čtení rukopisu kolem (níž) vychází vždy od první, červené čáry.
+- **Kreslení.** Výběr „myš“ přepne myš z točení na kreslení zvolenou barvou. Kresba buď stojí (jako průsvitná fólie přes kolo), nebo patří prstenci, na kterém tah začal, a točí se s ním; tak se dá označit znak a sledovat, kam při otáčení dojde. Poslední tah jde vzít zpět, kresba jde smazat celá.
+- **Poznámky a list f66r vedle kola.** Na širokém monitoru stojí vpravo od kola malé pole na poznámky (pár slov, která se zrovna čtou) a pod ním list f66r jako text: slovo sloupce, znak sloupce, řádek textu, tak jak stojí na skenu ([list v galerii](../images/teorie/f66r_sken_s_prepisem.jpg)). Zaškrtnutím se pod text přidá i sken listu s přepisem. Na úzkém okně se obojí přesune pod kolo.
+- **Stav se pamatuje.** Pootočení prstenců, čáry, kresba a poznámky se ukládají v prohlížeči (na tom počítači, kde se s kolem pracuje) a po novém otevření stránky jsou zpátky.
 - **Disky na sobě.** S přepínačem veze pootočený prstenec všechny vnitřní, jako by na něm ležely.
 - Slovo `dairal` vně kruhu se točí s prvním prstencem.
 
@@ -44,4 +47,6 @@ První prstenec má tím 51 položek místo 54. Hledání celého slova na prvn�
 - **Polohy jsou měření inkoustu na skenu** (`data/f57v_prstence.tsv`). Slovo spojené ze dvou položek přepisu sahá od začátku první po konec druhé.
 - **Hledání po znacích najde jen znak, který stojí sám.** Znak uvnitř slova prstence se nehledá.
 
-**Soubory:** `scripts/f57v_turntable.py`, `scripts/f57v_reading.py`, `tools/f57v_kolo/index.html`, `data/f57v_prstence.tsv`
+- **List f66r je na stránce opsaný z výpisu `data/f66r_figure_run.txt`.** Když se změní čtení listu, je třeba pustit `scripts/f66r_figure.py` a potom `scripts/f57v_turntable.py`.
+
+**Soubory:** `scripts/f57v_turntable.py`, `scripts/f57v_reading.py`, `tools/f57v_kolo/index.html`, `data/f57v_prstence.tsv`, `data/f66r_figure_run.txt`

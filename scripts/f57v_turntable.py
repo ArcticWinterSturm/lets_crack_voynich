@@ -30,6 +30,16 @@ not the drawn wheel read literally: the ring of words is the rests of language B
 has the place of its rank in Caesar (an unknown syllable gets a place behind them), and only the order of the
 row of seventeen is taken from the leaf.
 
+The pointer is a line that can be taken by the mouse anywhere outside the wheel (the page leaves a margin
+round the wheel for that) and swung as a ring is turned. There can be more lines, each of its own colour and
+with its own column in the table under the wheel; the one nearest to the mouse is taken, and the first is the
+one the reading of the manuscript starts from. The mouse can draw instead: on a sheet that stays still over
+the wheel, or on the ring the stroke starts on, and then the stroke turns with that ring. Beside the wheel,
+where the window is wide enough, stand a small field for notes and the leaf f66r as text (the word of its
+first column, the sign of the second, the line of the text), with its scan on demand. The leaf is read from
+the print of f66r_figure.py: that script cannot be imported here, it draws by theory_page_figures, which
+imports this one. The turns, the lines, the drawing and the notes are kept in the browser (localStorage).
+
 A switch makes the rings behave as discs lying on one another (turning a ring carries every ring inside it,
 as a lower disc of parchment carries those on top of it). The rings are cut in the middle of the empty bands
 between them; the outermost cut reaches past the outer
@@ -71,6 +81,8 @@ RING_WORDS = 2400
 SENTENCE = "gallia est omnis divisa in partes tres quarum unam incolunt belgae"
 SAMPLE_PAGES = ("f1r", "f49v", "f57r", "f58r", "f66r", "f75r", "f78r", "f103r", "f108v")
 SAMPLE_LINES = 3
+LEAF_PRINT = Path("f66r_figure_run.txt")
+LEAF_PICTURE = "../../images/teorie/f66r_sken_s_prepisem.jpg"
 LABELS = {"prstenec4": 618, "prstenec3": 798, "prstenec2": 1000, "prstenec1": 1168}
 OUTSIDE_LABEL = 1300
 OUTSIDE_ANGLE = 312.5
@@ -110,6 +122,16 @@ function standing(key, angle, turned, gap) {
   const next = ring.map(([text, from]) => [norm(from - at), text]).sort((a, b) => a[0] - b[0])[0];
   const last = ring.map(([text, from, to]) => [norm(at - to), text]).sort((a, b) => a[0] - b[0])[0];
   return `(mezi ${last[1]} a ${next[1]})`;
+}
+
+function nearest(angles, angle) {
+  const apart = angles.map(other => Math.min(norm(other - angle), norm(angle - other)));
+  return apart.indexOf(Math.min(...apart));
+}
+
+function spot(radius, angle) {
+  const turned = angle * Math.PI / 180;
+  return [Math.round(radius * Math.sin(turned)), Math.round(-radius * Math.cos(turned))];
 }
 
 function reading(text, mode, from, turns, ray) {
@@ -200,12 +222,28 @@ PAGE = """<!doctype html>
 <title>f57v: kolo k otáčení</title>
 <style>
   body { font-family: sans-serif; margin: 12px; background: #f4efe6; color: #222; }
-  #wheel { position: relative; width: min(92vmin, 1240px); aspect-ratio: 1; margin: 0 auto; touch-action: none; user-select: none; }
+  #bench { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: flex-start; }
+  #stage { position: relative; width: min(97vmin, 1350px); aspect-ratio: 1; touch-action: none; user-select: none; cursor: grab; }
+  #stage.draws { cursor: crosshair; }
+  #wheel { position: absolute; inset: 4.5%; }
   #wheel div.ring { position: absolute; inset: 0; pointer-events: none; }
   #wheel img { position: absolute; inset: 0; width: 100%; height: 100%; }
   #wheel.text img.scan, #wheel:not(.text) img.drawn { display: none; }
   #wheel:not(.labelled) div.labels { display: none; }
-  #pointer { position: absolute; left: 50%; top: 0; width: 2px; height: 50%; background: rgba(200, 0, 0, 0.75); transform-origin: 50% 100%; pointer-events: none; }
+  #sheet { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  #sheet polyline { fill: none; stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+  .ray { position: absolute; left: 50%; top: -3.6%; width: 2px; margin-left: -1px; height: 53.6%; opacity: 0.8; transform-origin: 50% 100%; pointer-events: none; }
+  .ray::before { content: ""; position: absolute; left: -6px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: inherit; }
+  #side { flex: 1 1 26em; min-width: 22em; max-width: 54em; max-height: min(97vmin, 1350px); overflow: auto; }
+  #side p { margin: 6px 0; }
+  #notes { width: 100%; box-sizing: border-box; font-family: monospace; font-size: 1.1em; }
+  #leaf { margin: 6px 0; font-family: monospace; font-size: 13px; white-space: nowrap; }
+  #leaf td { padding: 1px 8px 1px 0; border: 0; }
+  #leaf tr.opens td { padding-top: 12px; }
+  #leaf td.word { color: __WORD_INK__; }
+  #leaf td.sign { color: __MARKED_INK__; }
+  #leaf td.numbered { color: __NUMBERED__; }
+  #leafPicture { width: 100%; }
   table { border-collapse: collapse; margin: 12px auto; }
   td, th { padding: 4px 8px; border-bottom: 1px solid #ccc; text-align: left; }
   button { margin: 0 2px; }
@@ -218,12 +256,25 @@ PAGE = """<!doctype html>
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Čar může být víc, chytí se ta, která je myši nejblíž; tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
 <p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
-<div id="wheel" class="labelled">__LAYERS__<div id="pointer"></div></div>
+<p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
+ barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
+ &nbsp; čáry: <button id="addRay">přidat</button> <button id="dropRay">ubrat</button></p>
+<div id="bench">
+<div>
+<div id="stage"><div id="wheel" class="labelled">__LAYERS__<svg id="sheet" viewBox="-__OUTER__ -__OUTER__ __WIDTH__ __WIDTH__">__SHEETS__</svg><div id="rays"></div></div></div>
 <table id="controls"></table>
-<p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
+<p><button id="reset">prstence zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
+</div>
+<div id="side">
+<p><textarea id="notes" rows="3" placeholder="poznámky: co zrovna čtu"></textarea></p>
+<p><b>List f66r</b>, naproti kolu (<a href="../../site/g/i/images/teorie/f66r_sken_s_prepisem.jpg.html">v galerii</a>): slovo sloupce, znak sloupce, řádek textu. <label><input id="leafScan" type="checkbox"> ukázat i sken</label></p>
+<table id="leaf">__LEAF__</table>
+<img id="leafPicture" alt="" hidden>
+</div>
+</div>
 
 <h2>Čti rukopis kolem</h2>
 <p>Vstup je text rukopisu (EVA), výstup to, co z nakresleného kola vypadne. Každý znak vstupu se najde na zvoleném prstenci (z jeho čtyř výskytů ten první od paprsku po směru hodin) a vypíše se, co na tom místě stojí v ostatních prstencích, tak jak jsou právě natočené. <b>Nastavení je otáčení:</b> toč prstenci nebo paprskem a výstup se mění. „·“ znamená mezeru mezi kusy, „–“ znak, který na prstenci není.</p>
@@ -249,16 +300,29 @@ PAGE = """<!doctype html>
 const names = __NAMES__;
 const cuts = __CUTS__;
 const turn = Object.fromEntries(Object.keys(names).map(key => [key, 0]));
+const inks = ["#c80000", "#0a7a2f", "#d07a00", "#00808a", "#8a2be2", "#444444"];
+const kept = JSON.parse(localStorage.getItem("f57v_kolo") || "{}");
+Object.assign(turn, kept.turn);
+const rays = kept.rays || [305];
+const strokes = kept.strokes || [];
+const stage = document.getElementById("stage");
 const wheel = document.getElementById("wheel");
 const ray = document.getElementById("ray");
 const controls = document.getElementById("controls");
+const notes = document.getElementById("notes");
 const out = document.getElementById("out");
 let rows = [];
+notes.value = kept.notes || "";
 
-controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th><th>na paprsku</th></tr>" + Object.keys(names).map(key =>
-  `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
-  [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
-  `</td><td class="read" id="read-${key}"></td></tr>`).join("");
+function layOut() {
+  document.getElementById("rays").innerHTML = rays.map((angle, index) => `<div class="ray" id="ray-${index}" style="background: ${inks[index % inks.length]}"></div>`).join("");
+  controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th>" + rays.map((angle, index) => `<th style="color: ${inks[index % inks.length]}">čára ${index + 1}: <span id="at-${index}"></span></th>`).join("") + "</tr>" + Object.keys(names).map(key =>
+    `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
+    [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
+    "</td>" + rays.map((angle, index) => `<td class="read" id="read-${key}-${index}"></td>`).join("") + "</tr>").join("");
+  draw();
+}
+
 document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>${glyph}</option>`).join("");
 document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
 
@@ -271,16 +335,29 @@ function draw() {
   for (const key of Object.keys(names)) {
     for (const id of [key, `${key}-labels`]) document.getElementById(id).style.transform = `rotate(${turn[key]}deg)`;
     document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${(turn[key] / step).toFixed(1)} místa)`;
-    document.getElementById(`read-${key}`).textContent = standing(key, Number(ray.value), turn[key]);
+    rays.forEach((angle, index) => { document.getElementById(`read-${key}-${index}`).textContent = standing(key, angle, turn[key]); });
   }
-  document.getElementById("pointer").style.transform = `rotate(${ray.value}deg)`;
-  document.getElementById("rayAngle").textContent = `${Number(ray.value).toFixed(1)}°`;
+  rays.forEach((angle, index) => {
+    document.getElementById(`ray-${index}`).style.transform = `rotate(${angle}deg)`;
+    document.getElementById(`at-${index}`).textContent = `${angle.toFixed(1)}°`;
+  });
+  ray.value = rays[0];
+  for (const key of ["sheet", ...Object.keys(names)]) {
+    const layer = document.getElementById(`on-${key}`);
+    layer.setAttribute("transform", `rotate(${turn[key] || 0})`);
+    layer.innerHTML = strokes.filter(stroke => stroke.key === key).map(stroke =>
+      `<polyline stroke="${stroke.ink}" points="${(stroke.points.length > 1 ? stroke.points : [stroke.points[0], stroke.points[0]]).map(point => point.join(",")).join(" ")}"/>`).join("");
+  }
   readOut();
+}
+
+function keep() {
+  localStorage.setItem("f57v_kolo", JSON.stringify({turn, rays, strokes, notes: notes.value}));
 }
 
 function readOut() {
   const from = document.getElementById("from").value;
-  const read = reading(document.getElementById("voynich").value, document.getElementById("mode").value, from, turn, Number(ray.value));
+  const read = reading(document.getElementById("voynich").value, document.getElementById("mode").value, from, turn, rays[0]);
   const others = Object.keys(data.items).filter(key => key !== from);
   const cell = (row, key) => row.angle === null ? "–" : row.read[key];
   const line = key => read.map(row => (row.opens && row.index ? "&nbsp;| " : "") + cell(row, key)).join(" ");
@@ -308,20 +385,44 @@ function place(event) {
   return [Math.hypot(x, y) / (box.width / 2) * __OUTER__, Math.atan2(x, -y) * 180 / Math.PI];
 }
 
-let held = null;
-wheel.addEventListener("pointerdown", event => {
-  const [radius, angle] = place(event);
+function turning(key, from) {
+  const before = Object.assign({}, turn);
+  return (radius, angle) => { for (const name of carried(key)) turn[name] = before[name] + angle - from; };
+}
+
+function swinging(index, from) {
+  const before = rays[index];
+  return (radius, angle) => { rays[index] = norm(before + angle - from); };
+}
+
+function drawing(key, radius, angle) {
+  const stroke = {key, ink: document.getElementById("ink").value, points: []};
+  const longer = (radius, angle) => { stroke.points.push(spot(radius, angle - (turn[key] || 0))); };
+  strokes.push(stroke);
+  longer(radius, angle);
+  return longer;
+}
+
+function taken(radius, angle) {
+  const mouse = document.getElementById("mouse").value;
   const key = Object.keys(cuts).find(name => radius >= cuts[name][0] && radius < cuts[name][1]);
-  if (!key) return;
-  held = [key, angle, Object.assign({}, turn)];
-  wheel.setPointerCapture(event.pointerId);
-});
-wheel.addEventListener("pointermove", event => {
-  if (!held) return;
-  for (const key of carried(held[0])) turn[key] = held[2][key] + place(event)[1] - held[1];
+  if (mouse !== "turn") return drawing(mouse === "ring" && key ? key : "sheet", radius, angle);
+  return key ? turning(key, angle) : swinging(nearest(rays, angle), angle);
+}
+
+let held = null;
+stage.addEventListener("pointerdown", event => {
+  held = taken(...place(event));
+  stage.setPointerCapture(event.pointerId);
   draw();
 });
-wheel.addEventListener("pointerup", () => { held = null; });
+stage.addEventListener("pointermove", event => {
+  if (!held) return;
+  held(...place(event));
+  draw();
+});
+stage.addEventListener("pointerup", () => { held = null; });
+stage.addEventListener("pointercancel", () => { held = null; });
 controls.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
@@ -333,20 +434,31 @@ out.addEventListener("click", event => {
   if (!line) return;
   const row = rows[Number(line.dataset.index)];
   const sign = data.items.prstenec2[row.quarter * data.row.length + row.place];
-  turn.prstenec2 = Number(ray.value) - (sign[1] + norm(sign[2] - sign[1]) / 2);
+  turn.prstenec2 = rays[0] - (sign[1] + norm(sign[2] - sign[1]) / 2);
   draw();
   wheel.scrollIntoView({behavior: "smooth"});
 });
 document.getElementById("reset").addEventListener("click", () => { for (const key in turn) turn[key] = 0; draw(); });
 document.getElementById("view").addEventListener("change", event => { wheel.className = event.target.value; });
-ray.addEventListener("input", draw);
+document.getElementById("mouse").addEventListener("change", event => { stage.className = event.target.value === "turn" ? "" : "draws"; });
+document.getElementById("undo").addEventListener("click", () => { strokes.pop(); draw(); });
+document.getElementById("wipe").addEventListener("click", () => { strokes.length = 0; draw(); });
+document.getElementById("addRay").addEventListener("click", () => { rays.push(norm(rays[rays.length - 1] + 90)); layOut(); });
+document.getElementById("dropRay").addEventListener("click", () => { if (rays.length > 1) rays.pop(); layOut(); });
+document.getElementById("leafScan").addEventListener("change", event => {
+  const picture = document.getElementById("leafPicture");
+  picture.src = "__LEAF_PICTURE__";
+  picture.hidden = !event.target.checked;
+});
+ray.addEventListener("input", () => { rays[0] = Number(ray.value); draw(); });
+window.addEventListener("pagehide", keep);
 for (const id of ["voynich", "mode", "from"]) document.getElementById(id).addEventListener("input", readOut);
 document.getElementById("sample").addEventListener("change", event => {
   if (event.target.value) document.getElementById("voynich").value = data.samples[event.target.value];
   readOut();
 });
 for (const id of ["sentence", "quarter", "madeUp", "turning", "second"]) document.getElementById(id).addEventListener("input", write);
-draw();
+layOut();
 write();
 </script>
 </body>
@@ -370,6 +482,9 @@ def main() -> None:
     page = PAGE.replace("__LAYERS__", layers).replace("__CORE__", core).replace("__NAMES__", json.dumps(NAMES, ensure_ascii=False))
     page = page.replace("__CUTS__", json.dumps(CUTS)).replace("__OUTER__", str(OUTER)).replace("__SENTENCE__", SENTENCE)
     page = page.replace("__VOYNICH__", next(iter(samples().values())))
+    page = page.replace("__WIDTH__", str(2 * OUTER)).replace("__SHEETS__", "".join(f'<g id="on-{name}"></g>' for name in (*CUTS, "sheet")))
+    page = page.replace("__LEAF__", leaf_rows()).replace("__LEAF_PICTURE__", LEAF_PICTURE)
+    page = page.replace("__WORD_INK__", WORD_INK).replace("__MARKED_INK__", MARKED_INK).replace("__NUMBERED__", reading.NUMBERED)
     (FOLDER / "index.html").write_text(page)
     try_core(core)
     print(f"written: {FOLDER / 'index.html'}, {len(CUTS)} cuts of the scan and {len(CUTS)} drawings")
@@ -579,6 +694,23 @@ def samples() -> dict[str, str]:
     return {line.locus: " ".join("".join(word) for word in line.words) for name in SAMPLE_PAGES for line in [line for line in pages[name].lines if line.kind.startswith("P")][:SAMPLE_LINES]}
 
 
+def leaf_rows() -> str:
+    """
+    The leaf f66r as the rows of a table, from the print of f66r_figure.py: the word of the first column in
+    the first eight places of a printed row, the sign of the second column in the next five, then the line
+    of the text. An empty printed row parts two paragraphs.
+    """
+    printed = LEAF_PRINT.read_text().split("### Přepis listu")[1].split("```")[1].strip("\n").splitlines()
+    rows = []
+    for place, row in enumerate(printed):
+        if row:
+            word, sign, line = row[:8].strip(), row[8:13].strip(), row[13:]
+            opens = ' class="opens"' if place and not printed[place - 1] else ""
+            rows.append(f'<tr{opens}><td class="word">{word}</td><td class="{"numbered" if sign.isdigit() else "sign"}">{sign}</td><td>{line}</td></tr>')
+
+    return "".join(rows)
+
+
 def try_core(core: str) -> None:
     engine = quickjs.Context()
     engine.eval(core)
@@ -588,6 +720,10 @@ def try_core(core: str) -> None:
     assert engine.eval('standing("prstenec1", 316, 0)') == "saly"
     assert engine.eval('standing("prstenec1", 276, 0)') == "dydas"
     assert engine.eval('data.items.prstenec2.filter(item => item[0] === "c").length') == 4
+    assert engine.eval("nearest([305, 35, 125], 350)") == 0
+    assert engine.eval("nearest([305, 35, 125], 5)") == 1
+    assert engine.eval('spot(1000, 90).join(" ")') == "1000 0"
+    assert engine.eval('spot(1000, 180).join(" ")') == "0 1000"
     for second in ("dealt", "rule", "none"):
         written = engine.eval(f'encode({json.dumps(SENTENCE)}, {{quarter: 1, madeUp: "y", turning: "full", second: "{second}"}}).map(row => row.word).join(" ")')
         print(f"  {second}: {written}")
