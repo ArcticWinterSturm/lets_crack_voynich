@@ -4269,3 +4269,11 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - tvar šablony, poslední v řádku: 93 ze 182 (51,1 %), 90 ze 177, 74 ze 148, 81 ze 164, 76 ze 154, 105 ze 193; první 1,2 až 2,8 %; čtyřglyfová slova 9,9 až 12,0 %.
 - rychlý počet vedle: nejčastější slova tvaru `daly` 12 z 22, `dary` 10 ze 14, `choly` 3 ze 13, `chory` 7 z 11; po rukou 42 z 89, 30 ze 47, 14 z 37; slova na `-ary`, `-aly`, `-ory`, `-oly` jakékoli délky 232 ze 488 poslední.
 - → šablona sloupce je tvar slova z konce řádku (známé A28 z jiné strany).
+
+### Čtvrtá nezávislá recenze, I85, I86 a souhrn (`docs/pozorovani/spojeni_recenze_4.md`; agent, opravy zapsala hlavní relace)
+
+- I86, vlastní počty recenze: slova na `-ry`/`-ly` jakékoli délky poslední v řádku 266 z 546 (48,7 %), bez slov šablony 192 ze 408 (47,1 %); šablona na `-y` 74 ze 138 (53,6 %); šablona proti slovům mimo ni se stejnými dvěma posledními glyfy 51,4 % proti 51,7 % (stejně nebo víc 53 %); samotný poslední glyf 14,3 %.
+- sloupec: bez `dary` 5 ze 46 poslední (10,9 %; průměr knihy 11,7 %); deset slov sloupce v odstavcích 366 výskytů, poslední 36, první 79, uprostřed 251 (69 %); oba okraje naráz 45,0 proti 28,4 % (10,2 %); slova na `s` první v řádku 34,8 %, `sain` 35 z 64, `sor` 31 z 50; slova na `y` 34,3 %; `qor` 6 z 20 proti 10 %.
+- I85: přepis `v.sal,y` a `s,aiin` (`data/ZL3b-n.txt`, ř. 2519), naše čtení `SPLIT` a `JOINED` v `scripts/f57v_reading.py`; se `saly` jako položkou stoupne varianta „jen celé položky“ z 0,612 na 0,672; 0,6 % po započtení patnácti slov 2,7 %; jen po směru zápisu průměr 0,705 proti 0,654 (1,6 %), přesně psaná slova 2 proti 1,07 (7,3 %), `saly` 0,4 % (1,7 %), `dary` nejde.
+- čísla FAKTA I85 a I86 a obou zápisů sedí s výpisy; chyba v kódu žádná.
+- → I86 přepsáno na „A28 jinak“; u I85 dopsána závislost na čtení; souhrn zbaven opakování.
