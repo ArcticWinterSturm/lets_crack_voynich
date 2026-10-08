@@ -4258,3 +4258,4 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - pořadí položek, 1 000 přeházení: 0,757 skutečné; 0,683 průměr, 0,758 nejvíc; stejně nebo víc 0,2 %; přesně psaných slov 3 / 1,17 (0,5 %).
 - po slovech (podoba skutečná / při přeházení / přeházení stejně nebo víc): `saly` 1,00 / 0,65 / 0,6 %; `dary` 1,00 / 0,79 / 12,9 %; `salf` 0,75 / 0,60 / 30,5 %; `doly` 0,75 / 0,63 / 37,5 %; `sals` 0,75 / 0,67 / 41,4 %; `fary` 0,75 / 0,64 / 44,5 %; `saiin`, `qokal`, `ykeol`, `qotesy`, `ykaly`, `raral` 100 %.
 - → z I84 zbývá `sa` `l` `y` na začátku prvního prstence proti `saly` ve sloupci.
+- začátek prvního prstence (`scripts/f57v_ring1_start.py`, `data/f57v_ring1_start_run.txt`): mezer mezi položkami 53, medián 37,3 bodu; `saiin`–`v` 42,2 (31.), `v`–`sa` 30,4 (17.), `sa`–`l` 16,7 (4.), `l`–`y` 20,6 (6.), `y`–`soeos` 49,1 (44.); nejmenší `f`–`o` 5,9 a `l`–`g` 9,8.

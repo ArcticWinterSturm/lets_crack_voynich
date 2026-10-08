@@ -10,7 +10,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: dvaadvacet teorií,
 
 **Co drží:**
 
-- **Tři slova sloupce jsou na kole psaná celá:** `saiin` jako poslední položka prvního prstence, `saly` hned za ní jako `sa` `l` `y`, a `dary` ve čtvrtém prstenci jako `y` `dar`, tedy dvě položky v opačném pořadí. `saly` i `dary` mají ve sloupci po dvou sourozencích o písmeno vedle (`sals`, `salf`; `rary`, `fary`). Tolik přesných shod má 0,6 % náhodně tažených sloupců, bez `y` `dar` 6 %. Ostatních osm slov sloupce kolu blíž není. Proti kolu s přeházeným pořadím položek z toho drží jen `sa` `l` `y` (0,6 %); a žádný jiný kruhový text knihy sloupci tak blízko není, ovšem jen díky značkám psaným vedle sebe ([tabulka níž](#teorie-22-slova-sloupce-a-kolo), I84, [I85](ZNACKY.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole)).
+- **Tři slova sloupce jsou na kole psaná celá:** `saiin` jako poslední položka prvního prstence, `saly` hned za ní jako `sa` `l` `y`, a `dary` ve čtvrtém prstenci jako `y` `dar`, tedy dvě položky v opačném pořadí. `saly` i `dary` mají ve sloupci po dvou sourozencích o písmeno vedle (`sals`, `salf`; `rary`, `fary`). Tolik přesných shod má 0,6 % náhodně tažených sloupců, bez `y` `dar` 6 %. Ostatních osm slov sloupce kolu blíž není. Proti kolu s přeházeným pořadím položek z toho drží jen `sa` `l` `y` (0,6 %), a na skenu je to spíš slovo `saly` psané volněji: první prstenec začíná slovem `saly` a končí slovem `saiin`; a žádný jiný kruhový text knihy sloupci tak blízko není, ovšem jen díky značkám psaným vedle sebe ([tabulka níž](#teorie-22-slova-sloupce-a-kolo), I84, [I85](ZNACKY.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole)).
 - **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě a ve třetím prstenci) a `sh` jako samostatný znak (na kole jen v prstencích 1 a 3). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `c 172`.
 - **Sedm slov sloupce je jedna šablona** (`rary`, `fary`, `dary`, `sals`, `saly`, `salf`, `doly`). Na patnáct slov je to nezvyklé i proti jiným patnácticím slov z knihy.
 - **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov.
@@ -255,6 +255,11 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 - **A o pořadí na něm, v jednom místě:** když položky každého prstence přeházím, sloupec vyjde na 0,683 místo 0,757. Přesně `saly` dá 6 přeházení z tisíce; `dary` 129, `saiin` každé.
 - **Co z toho plyne:** je to tvůj postřeh doslova. První prstenec začíná `sa` `l` `y`, `saly` je slovo sloupce a ve sloupci stojí i jeho sourozenci `sals` a `salf`. Jak by slovo sloupce z kola vzniklo, to neříká.
 
+![Spoj prvního prstence: saiin, čára začátku, značka v, saly a soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
+
+- **Na skenu je to spíš jedno slovo psané volněji než tři značky:** mezery uvnitř `sa l y` jsou 17 a 21 bodů, mezi položkami prstence bývá 37, za `y` je 49.
+- **První prstenec tedy začíná slovem `saly` a končí slovem `saiin`,** a obě jsou slova sloupce f66r. Mezi nimi stojí nakreslená čára začátku a značka `v`.
+
 ## Teorie 20: znak jako počet
 
 Tvůj nápad s indexy, doslova: znak sloupce má v řadě sedmnácti své místo, a to místo se odpočítá po prstenci. Vyšel jeden směr, od konce prvního prstence ([zápis](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole), I83):
@@ -324,3 +329,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **08:05** Teorie 22: po tom, co druhá recenze opravila moji nulu u slov psaných položkami kola, jsem totéž pustila pro podobu místo přesné shody. Vyšlo to: sloupec je kolu blíž než stejně vzácná slova knihy (0,02 %; s jedním slovem z každé rodiny 2,9 %, první prstenec 0,9 %), a mezi seznamy popisků je f66r druhý z 55. Zapsáno jako I84 a nahoře v souhrnu jako první věc, která drží. Recenzí to neprošlo.
 - **08:33** Třetí nezávislá recenze (I82 až I84; [soubor](docs/pozorovani/spojeni_recenze_3.md)). Teorii 22 jsem přečetla silněji, než čísla nesou: není to „slovník téhož druhu“, jsou to tři slova psaná na kole celá a jejich čtyři sourozenci; osm zbylých slov kolu blíž není, a `dary` tam stojí jen jako `y` `dar`. Síla 1 : 15 až 1 : 170. Souhrn nahoře a oddíl teorie 22 jsou přepsané. U teorie 20 (znak jako počet) recenze ukázala, že jmenované dvojice stojí na tom, jak čteme konec prvního prstence.
 - **08:35** Poslední výpočet (I85): sloupec proti všem 26 kruhovým textům knihy a proti kolu s přeházeným pořadím položek. f57v je první, ale jen díky značkám psaným vedle sebe; proti přeházenému pořadí drží jediné místo, `sa` `l` `y` na začátku prvního prstence. Tím končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.
+- **08:37** K `sa l y` obrázek spoje prvního prstence a změřené mezery: uvnitř 17 a 21 bodů, mezi položkami prstence obvykle 37. Vypadá to na slovo `saly` psané volněji; první prstenec pak začíná slovem `saly` a končí slovem `saiin`, obě ze sloupce.

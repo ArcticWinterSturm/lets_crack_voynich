@@ -2542,11 +2542,16 @@ Dvě otázky, které [předchozí zápis](#jsou-slova-sloupce-f66r-bliz-tomu-co-
 - **Slov psaných přesně** je na skutečném kole 3, při přeházení položek v průměru 1,17 (tři nebo víc v 0,5 %).
 - **Rozklad:** stejně vzácná slova knihy 0,634; sloupec na kole s přeházenými položkami 0,683; sloupec na skutečném kole 0,757. První krok je abeceda (sloupec píše písmeny, která kolo má jako značky, a `saiin` je položka při každém pořadí), druhý pořadí, a ten nese `sa` `l` `y`.
 
-Jak to číst: z ranního „sloupec je slovník kola“ zbývá jedna tvrdá věc, a je to postřeh RemoteFox doslova: první prstenec začíná třemi položkami `sa` `l` `y` (mezery 7, 17 a 20 bodů, I71) a `saly` je slovo sloupce f66r, které má ve sloupci dva sourozence (`sals`, `salf`) a v knize stojí jinak třikrát. Jestli je to na kole jedno slovo psané zeširoka, nebo tři značky, tohle měření neříká.
+Jak to číst: z ranního „sloupec je slovník kola“ zbývá jedna tvrdá věc, a je to postřeh RemoteFox doslova: první prstenec začíná třemi položkami `sa` `l` `y` (mezery 7, 17 a 20 bodů, I71) a `saly` je slovo sloupce f66r, které má ve sloupci dva sourozence (`sals`, `salf`) a v knize stojí jinak třikrát. Jestli je to na kole jedno slovo psané zeširoka, nebo tři značky, říká sken spíš to první:
+
+![Spoj prvního prstence: saiin, čára začátku, značka v, saly a soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
+
+- **Mezery:** mezi `sa` a `l` je 16,7 bodu skenu a mezi `l` a `y` 20,6; to je čtvrtá a šestá nejmenší z 53 mezer mezi položkami prvního prstence (medián 37,3). Před `sa` je 30,4 (za značkou `v`), za `y` 49,1 (před `soeos`). Uvnitř slov vedle je to odhadem z výřezu 7 až 10 bodů; změřené to není.
+- **První a poslední slovo prvního prstence jsou slova sloupce:** prstenec začíná za značkou `v` slovem `saly` a končí slovem `saiin`. Vybráno po prohlédnutí; jestli je `saly` na kole slovo, nebo tři značky, se tím nerozhoduje, jen posouvá.
 
 Meze: jedno místo kola a jedno slovo; ostatní kruhové texty nemají samostatné značky, takže první místo f57v z 26 je zčásti dané tím, čím se f57v liší od všech (značky), a s celými položkami mizí; přísnější varianty a pořadí jsou přidané po prvním běhu; 150 slov k porovnání na slovo je vzorek; [třetí recenze](docs/pozorovani/spojeni_recenze_3.md) viděla první běh (f57v první i jen po směru zápisu, 0,085 proti 0,079 u f73v; pro osm slov mimo rodiny čtvrté), konečný ne.
 
-**Soubory:** `scripts/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `data/f66r_words_from_circles_run_first.txt` (první běh, jen pořadí kruhových textů), FAKTA I85
+**Soubory:** `scripts/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `data/f66r_words_from_circles_run_first.txt` (první běh, jen pořadí kruhových textů), `scripts/f57v_ring1_start.py`, `data/f57v_ring1_start_run.txt`, `images/teorie/f57v_zacatek_prvniho_prstence.jpg`, FAKTA I85
 
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
