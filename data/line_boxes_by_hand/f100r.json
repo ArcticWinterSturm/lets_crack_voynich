@@ -1,0 +1,19 @@
+{
+ "extend": [
+  [
+   1,
+   860,
+   1392,
+   960,
+   1390
+  ],
+  [
+   3,
+   1120,
+   1541,
+   1272,
+   1535
+  ]
+ ],
+ "note": "Gap words of loci 12 and 14 (between two pieces) were unboxed; added as extensions."
+}

@@ -178,7 +178,7 @@ LINE_BOXES = "data/line_boxes"
 LABEL_BOXES = "data/labels"
 LINES_NOT_FOUND = "U tohoto listu se řádky nepodařilo spolehlivě najít ({why}), proto je jejich přepis jen pod obrázkem."
 LINES_NOT_SOUGHT = {
-    "several pages on one scan": "Na snímku je několik stránek vedle sebe; na takových se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
+    "several pages on one scan": "Na snímku je několik stránek vedle sebe. Řádky písma se na takovém snímku hledají jen u stránek, kterým někdo ručně vymezil jejich část snímku; stránka {page} mezi nimi není (její text je otočený nebo psaný do výsečí kruhu), proto je její přepis jen pod obrázkem.",
     "circular or radial text": "Text je tu psaný do kruhů a paprsků; na takových stránkách se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
     "text in several columns": "Text tu stojí ve více sloupcích; na takových stránkách se řádky písma nehledaly, proto je jejich přepis jen pod obrázkem.",
 }
@@ -1205,7 +1205,7 @@ class Site:
             elif search["status"] == "failed":
                 reasons.append(LINES_NOT_FOUND.format(why="počet sedí, ale délky nebo rozestupy řádků neodpovídají přepisu"))
             elif search["reason"] in LINES_NOT_SOUGHT:
-                reasons.append(LINES_NOT_SOUGHT[search["reason"]])
+                reasons.append(LINES_NOT_SOUGHT[search["reason"]].format(page=search["page"]))
 
         return notes + list(dict.fromkeys(reasons))
 

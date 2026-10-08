@@ -1,22 +1,23 @@
-200 scans with pages of the transliteration, 200 done before
+202 scans with pages of the transliteration, 202 done before
 
-227 pages on 200 scans
+227 pages on 202 scans
 
-ok: 167 pages, 3424 loci of paragraph text
+ok: 194 pages, 3761 loci of paragraph text
 
 failed: 1 pages, 53 loci of paragraph text
   count: 1  f75r
 
-left out: 59 pages, 653 loci of paragraph text
-  several pages on one scan: 31  f100v f101r f102r1 f102r2 f85r2 f86v4 f86v6 f86v5 f86v3 f88v f89r1 f89r2 f89v2 f89v1 f90v2 f90v1 f94v f95r1 f95r2 f67r1 f67r2 f67v2 f68r1 f68r2 f68v3 f68v2 f70r2 f90r1 f90r2 f95v2 f95v1
+left out: 32 pages, 316 loci of paragraph text
   no paragraph text: 20  f70v2 f70v1 f71v f72r1 f72r2 f72r3 f72v3 f72v2 f72v1 f116v f57v f65r f67v1 f68r3 f68v1 f69v f70r1 f71r f73r f73v
   text in several columns: 6  f36v f46v f75v f83r f84r f84v
+  several pages on one scan: 4  f85r2 f86v3 f67r2 f67v2
   circular or radial text: 2  fRos f69r
 
-ok after a correction by hand: 103 pages; corrected and still failed: none
-hand 1: ok 98 of 98 tried
-hand 2: ok 35 of 36 tried
-hand 3: ok 26 of 26 tried
+ok after a correction by hand: 153 pages; corrected and still failed: none
+hand 1: ok 111 of 111 tried
+hand 2: ok 38 of 39 tried
+hand 3: ok 31 of 31 tried
+hand 4: ok 6 of 6 tried
 hand 5: ok 7 of 7 tried
 hand ?: ok 1 of 1 tried
 

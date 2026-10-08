@@ -34,8 +34,9 @@ check 3    Between two neighbouring lines of one paragraph there is no room for 
            opens, so a room is allowed only there.
 
 Left out without trying: scans with several pages (foldouts), pages with circular or radial text, pages whose
-text stands in several columns (loci P1), pages without paragraph text. Where a check fails the page gets its
-status and the reason and NO line; nothing is tuned page by page.
+text stands in several columns (loci P1), pages without paragraph text. A page a reader has taken in hand (it
+has a file in line_boxes_by_hand, see below) is tried whatever it is, except one without paragraph text. Where
+a check fails the page gets its status and the reason and NO line; nothing is tuned page by page.
 
 by hand    Where the finder fails, a reader may correct it on the picture: line_boxes_by_hand/<page>.json
            names the found lines that are no lines of the text ("drop": their numbers on the picture, from
@@ -50,11 +51,18 @@ by hand    Where the finder fails, a reader may correct it on the picture: line_
            correction that pairs the lines wrongly still fails; a page that passes this way carries
            "by_hand" in its file, and the site says so. A piece drawn by hand has no ink measured: its
            inked length is its reach times the share the found lines have inked.
+           "region" (x0, y0, x1, y1 in pixels of the scan) says where on a scan with several pages the page
+           lies: the finder then works on that part alone, brought to WORK_WIDTH as a whole scan is, so
+           the region is to be the whole leaf and not its text alone. It is no correction of lines: a
+           page with a region and nothing else is the finder's own. Two pages that share one leaf (the
+           text left and right of a plant written as two pages) need no region: each drops and trims
+           what belongs to the other.
            Two checks measure differently on a page corrected by hand, because there their yardstick is
            known to break. Check 3 takes for the height of a line the larger of the pitch and the median
            distance of the corrected lines: where drawings fill the page the pitch comes out near half
            the distance of the lines (f15v 22.5 against 50; on the 68 pages that passed by themselves the
-           two agree within 0.97 to 1.16), and every ordinary gap then looks like a missing line. And the
+           two agree within 0.97 to 1.16), and every ordinary gap then looks like a missing line. The
+           boxes of such a page are as high as that same height and not as the pitch. And the
            correlation of check 2 is not asked for where the loci differ by less than OFF of the longest:
            no line is then shorter than the tolerance of one line, and the correlation is noise.
 
@@ -71,7 +79,9 @@ skipped unless --again is given, so an interrupted run goes on where it stopped.
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/line_boxes.py > line_boxes_run.txt
                ... line_boxes.py --pictures DIR f76r f2r     (draws the found lines for the eye, writes no data;
                                                               with a correction by hand a second picture
-                                                              <scan>_by_hand.jpg with the lines as corrected)
+                                                              <scan>_by_hand.jpg with the lines as corrected;
+                                                              scans or pages by name, the pictures of a
+                                                              scan with several pages are named by the page)
                ... line_boxes.py --control > line_boxes_control_run.txt
 """
 
@@ -97,7 +107,8 @@ from concurrent.futures import ProcessPoolExecutor
 OUTPUT = Path("line_boxes")
 LABELS = Path("labels")
 BY_HAND = Path("line_boxes_by_hand")
-CORRECTIONS = {"drop", "join", "trim", "extend", "add", "note"}
+LINE_CORRECTIONS = {"drop", "join", "trim", "extend", "add"}
+CORRECTIONS = LINE_CORRECTIONS | {"region", "note"}
 TRANSLITERATION = Path("ZL3b-n.txt")
 WORKERS = 3
 WORK_WIDTH = 1500
@@ -148,7 +159,7 @@ def main() -> None:
     arguments = parser.parse_args()
 
     pages = pages_by_scan()
-    wanted = [name for name in sorted(pages) if not arguments.scans or name in arguments.scans]
+    wanted = [name for name in sorted(pages) if not arguments.scans or name in arguments.scans or any(page.name in arguments.scans for page in pages[name])]
     if arguments.control:
         run_control(wanted, pages)
         return
@@ -156,7 +167,7 @@ def main() -> None:
     if arguments.pictures:
         arguments.pictures.mkdir(parents=True, exist_ok=True)
         for name in wanted:
-            draw_found_lines(name, pages[name], arguments.pictures)
+            draw_found_lines(name, pages[name], arguments.pictures, arguments.scans)
         return
 
     OUTPUT.mkdir(exist_ok=True)
@@ -220,25 +231,45 @@ def examine(image: np.ndarray, page: TextPage, on_scan: list[TextPage]) -> Exami
     if reason:
         return Examined("left out", reason)
 
-    found, pitch, scale = find_lines(image, label_boxes(page.name))
-    lines = corrected_by_hand(found, page.name, pitch, scale)
+    told = told_by_hand(page.name)
+    left, top, right, bottom = told.get("region", [0, 0, image.shape[1], image.shape[0]])
+    found, pitch, scale = find_lines(image[top:bottom, left:right], boxes_inside(label_boxes(page.name), left, top, right, bottom))
+    lines = corrected_by_hand(found, told, (left, top), pitch, scale)
     by_hand = lines is not found
     reason = failed_check(lines, page.loci, pitch, by_hand)
-    return Examined("failed" if reason else "ok", reason, lines, pitch, scale, found, by_hand)
+    return Examined("failed" if reason else "ok", reason, lines, pitch, scale, found, by_hand, [left, top, right, bottom], height_of_a_line(lines, pitch, by_hand) if lines else pitch)
 
 
-def corrected_by_hand(found: list[ScanLine], page: str, pitch: float, scale: float) -> list[ScanLine]:
+def told_by_hand(page: str) -> dict:
     """
-    The lines of the finder as a reader corrected them on the picture (BY_HAND/<page>.json), in the order of
-    reading; the same list when nobody did.
+    What a reader told about a page (BY_HAND/<page>.json); nothing when nobody did.
     """
     file = BY_HAND / f"{page}.json"
     if not file.exists():
-        return found
+        return {}
 
     told = json.loads(file.read_text())
     if set(told) - CORRECTIONS:
         raise ValueError(f"{file}: unknown {sorted(set(told) - CORRECTIONS)}")
+
+    return told
+
+
+def boxes_inside(boxes: list[list[int]], left: int, top: int, right: int, bottom: int) -> list[list[int]]:
+    """
+    The boxes that reach into a region of the scan, cut to it and counted from its corner.
+    """
+    inside = [box for box in boxes if box[0] < right and box[2] >= left and box[1] < bottom and box[3] >= top]
+    return [[max(x0 - left, 0), max(y0 - top, 0), x1 - left, y1 - top] for x0, y0, x1, y1 in inside]
+
+
+def corrected_by_hand(found: list[ScanLine], told: dict, corner: tuple[int, int], pitch: float, scale: float) -> list[ScanLine]:
+    """
+    The lines of the finder as a reader corrected them on the picture, in the order of reading; the same
+    list when nobody did. `corner` is where on the scan the picture the finder worked on begins.
+    """
+    if not set(told) & LINE_CORRECTIONS:
+        return found
 
     inked_share = float(np.median([line.inked / (line.pieces[-1].right - line.pieces[0].left + 1) for line in found])) if found else 1.0
     kept = {number: ScanLine(list(line.pieces)) for number, line in enumerate(found, 1)}
@@ -247,15 +278,15 @@ def corrected_by_hand(found: list[ScanLine], page: str, pitch: float, scale: flo
     for first, second in told.get("join", []):
         kept[first] = ScanLine(from_the_left(kept[first].pieces + kept.pop(second).pieces))
     for number, *ends in told.get("extend", []):
-        kept[number] = ScanLine(from_the_left([*kept[number].pieces, drawn_piece(ends, scale, inked_share)]))
+        kept[number] = ScanLine(from_the_left([*kept[number].pieces, drawn_piece(ends, corner, scale, inked_share)]))
     for number in told.get("drop", []):
         del kept[number]
 
     emptied = [number for number, line in kept.items() if not line.pieces]
     if emptied:
-        raise ValueError(f"{file}: every piece of the lines {emptied} is trimmed; drop them")
+        raise ValueError(f"every piece of the lines {emptied} is trimmed; drop them")
 
-    added = [ScanLine(from_the_left([drawn_piece(ends, scale, inked_share) for ends in pieces_told(entry)])) for entry in told.get("add", [])]
+    added = [ScanLine(from_the_left([drawn_piece(ends, corner, scale, inked_share) for ends in pieces_told(entry)])) for entry in told.get("add", [])]
     return sorted([*kept.values(), *added], key=cmp_to_key(lambda first, second: order_of(first, second, pitch)))
 
 
@@ -270,12 +301,12 @@ def from_the_left(pieces: list[Piece]) -> list[Piece]:
     return sorted(pieces, key=lambda piece: piece.left)
 
 
-def drawn_piece(ends: list[float], scale: float, inked_share: float) -> Piece:
+def drawn_piece(ends: list[float], corner: tuple[int, int], scale: float, inked_share: float) -> Piece:
     """
     A piece of a line a reader drew, from the two ends of its middle in pixels of the scan; of its reach
     `inked_share` counts as inked, in two runs that keep its ends.
     """
-    x0, y0, x1, y1 = (value * scale for value in ends)
+    x0, y0, x1, y1 = ((value - corner[k % 2]) * scale for k, value in enumerate(ends))
     half = round((x1 - x0 + 1) * inked_share / 2)
     return Piece([x0, x1], [y0, y1], [InkRun(round(x0), round(x0) + half - 1, 0), InkRun(round(x1) - half + 1, round(x1), 0)])
 
@@ -299,6 +330,8 @@ def order_of(first: ScanLine, second: ScanLine, pitch: float) -> float:
 def reason_to_leave_out(page: TextPage, on_scan: list[TextPage]) -> str:
     if not page.loci:
         return "no paragraph text"
+    if (BY_HAND / f"{page.name}.json").exists():
+        return ""
     if len(on_scan) > 1:
         return "several pages on one scan"
     if any(kind[0] in "CR" for kind in page.kinds):
@@ -731,20 +764,28 @@ def length_disagrees(lines: list[ScanLine], loci: list[Locus], by_hand: bool = F
 
 
 def room_inside_paragraph(lines: list[ScanLine], loci: list[Locus], pitch: float, by_hand: bool = False) -> str:
-    centre = np.mean([piece.xs[0] for line in lines for piece in line.pieces])
-    rooms = []
-    for upper, lower in zip(lines, lines[1:]):
-        x = shared_place(upper, lower, centre)
-        rooms.append(lower.height_at(x, 0.0) - upper.height_at(x, 0.0))
-
-    height = pitch
-    if by_hand and len(rooms) >= ENOUGH_GAPS:
-        height = max(pitch, float(np.median(rooms)))
-
-    for room, locus in zip(rooms, loci[1:]):
+    height = height_of_a_line(lines, pitch, by_hand)
+    for room, locus in zip(rooms_between(lines), loci[1:]):
         if room > GAP * height and not locus.opens:
             return f"room: {room / height:.1f} line heights above {locus.name} inside a paragraph"
     return ""
+
+
+def height_of_a_line(lines: list[ScanLine], pitch: float, by_hand: bool) -> float:
+    """
+    The height of a line that check 3 and the boxes go by: the pitch; on a page corrected by hand the larger
+    of the pitch and the median distance of the corrected lines, when there are ENOUGH_GAPS of them.
+    """
+    rooms = rooms_between(lines)
+    if by_hand and len(rooms) >= ENOUGH_GAPS:
+        return max(pitch, float(np.median(rooms)))
+
+    return pitch
+
+
+def rooms_between(lines: list[ScanLine]) -> list[float]:
+    centre = np.mean([piece.xs[0] for line in lines for piece in line.pieces])
+    return [lower.height_at(shared_place(upper, lower, centre), 0.0) - upper.height_at(shared_place(upper, lower, centre), 0.0) for upper, lower in zip(lines, lines[1:])]
 
 
 def shared_place(upper: ScanLine, lower: ScanLine, fallback: float) -> float:
@@ -759,9 +800,10 @@ def polygon_of(piece: Piece, result: Examined) -> list[list[int]]:
     """
     xs = [float(piece.left)] + [x for x in piece.xs if piece.left < x < piece.right] + [float(piece.right)]
     ys = np.interp(xs, piece.xs, piece.ys)
-    half = HALF_BAND * result.pitch
-    upper = [[round(x / result.scale), round((y - half) / result.scale)] for x, y in zip(xs, ys)]
-    lower = [[round(x / result.scale), round((y + half) / result.scale)] for x, y in zip(xs, ys)]
+    half = HALF_BAND * result.height
+    left, top = result.region[:2]
+    upper = [[round(x / result.scale) + left, round((y - half) / result.scale) + top] for x, y in zip(xs, ys)]
+    lower = [[round(x / result.scale) + left, round((y + half) / result.scale) + top] for x, y in zip(xs, ys)]
     return upper + lower[::-1]
 
 
@@ -827,20 +869,34 @@ def run_control(names: list[str], pages: dict[str, list[TextPage]]) -> None:
     print(f"  {'all':<17} planted {sum(planted.values()):>5}  caught {sum(caught.values()):>5}  ({sum(caught.values()) / max(sum(planted.values()), 1):.0%})")
 
 
-def draw_found_lines(name: str, pages: list[TextPage], folder: Path) -> None:
+def draw_found_lines(name: str, pages: list[TextPage], folder: Path, asked: list[str]) -> None:
+    """
+    The pictures of the pages of a scan for the reader who corrects by hand. Of a scan with several pages only
+    the pages a reader has taken in hand are drawn, and only the asked ones when pages are asked for by name;
+    their pictures carry the name of the page, not of the scan.
+    """
+    image = cv2.imread(f"../{SCAN_DIRECTORY}/{name}.jpg")
+    if len(pages) == 1:
+        draw_page(image, name, pages[0], pages, folder / name)
+        return
+
+    for page in pages:
+        if not reason_to_leave_out(page, pages) and (name in asked or page.name in asked or not asked):
+            draw_page(image, name, page, pages, folder / page.name)
+
+
+def draw_page(image: np.ndarray, name: str, page: TextPage, on_scan: list[TextPage], file: Path) -> None:
     """
     The picture of what the finder found, the lines numbered from the top (the numbers a correction by hand
     names), with rulers in pixels of the scan; with a correction a second picture of the lines as corrected.
-    The loci of the page and the found lines are printed for the reader who corrects.
+    The loci of the page, the found lines and the lines as they stand are printed for the reader who corrects.
     """
-    image = cv2.imread(f"../{SCAN_DIRECTORY}/{name}.jpg")
-    page = pages[0]
-    result = examine(image, page, pages)
+    result = examine(image, page, on_scan)
     numbers = [f"?{k + 1}" for k in range(len(result.found))]
     names = [locus.name.split(".")[1] for locus in page.loci] if result.status == "ok" else [f"#{k + 1}" for k in range(len(result.lines))]
-    drawn_picture(image.copy(), result.found, numbers, f"{page.name}: found by the finder", result, folder / f"{name}.jpg")
+    drawn_picture(image.copy(), result.found, numbers, f"{page.name}: found by the finder", result, file.with_name(f"{file.name}.jpg"))
     if result.by_hand:
-        drawn_picture(image.copy(), result.lines, names, f"{page.name} by hand: {result.status} {result.reason}", result, folder / f"{name}_by_hand.jpg")
+        drawn_picture(image.copy(), result.lines, names, f"{page.name} by hand: {result.status} {result.reason}", result, file.with_name(f"{file.name}_by_hand.jpg"))
 
     print(f"{name}: {page.name} {result.status} {result.reason}; found {len(result.found)}, {'by hand ' + str(len(result.lines)) + ', ' if result.by_hand else ''}loci {len(page.loci)}", flush=True)
     print("  loci (glyphs; * opens a paragraph): " + "  ".join(f"{locus.name.split('.')[1]}:{locus.glyphs}{'*' if locus.opens else ''}" for locus in page.loci), flush=True)
@@ -848,10 +904,29 @@ def draw_found_lines(name: str, pages: list[TextPage], folder: Path) -> None:
     for written in written_loci(page.name):
         print(f"    {written}", flush=True)
     for number, line in zip(numbers, result.found):
-        left, right = line.pieces[0].left / result.scale, line.pieces[-1].right / result.scale
-        height = float(np.mean([y for piece in line.pieces for y in piece.ys])) / result.scale
-        pieces = "  ".join(f"[{k}] x {piece.left / result.scale:.0f} to {piece.right / result.scale:.0f} y {np.mean(piece.ys) / result.scale:.0f}" for k, piece in enumerate(line.pieces, 1))
-        print(f"  {number:<4} y {height:5.0f}  x {left:5.0f} to {right:5.0f}  inked {line.inked / result.scale:5.0f}  pieces {len(line.pieces)}: {pieces}", flush=True)
+        left, right = line.pieces[0].left / result.scale + result.region[0], line.pieces[-1].right / result.scale + result.region[0]
+        height = float(np.mean([y for piece in line.pieces for y in piece.ys])) / result.scale + result.region[1]
+        print(f"  {number:<4} y {height:5.0f}  x {left:5.0f} to {right:5.0f}  inked {line.inked / result.scale:5.0f}  pieces {len(line.pieces)}: {printed_pieces(line, result)}", flush=True)
+
+    print("  the lines as they stand now (the locus, where the line comes from, its pieces):", flush=True)
+    for written, line in zip(names, result.lines):
+        print(f"  {written:<4} {origin_of(line, result.found):<14} {printed_pieces(line, result)}", flush=True)
+
+
+def printed_pieces(line: ScanLine, result: Examined) -> str:
+    left, top = result.region[:2]
+    return "  ".join(
+        f"[{k}] x {piece.left / result.scale + left:.0f} to {piece.right / result.scale + left:.0f} y {np.mean(piece.ys) / result.scale + top:.0f}" for k, piece in enumerate(line.pieces, 1)
+    )
+
+
+def origin_of(line: ScanLine, found: list[ScanLine]) -> str:
+    """
+    The lines of the finder a line has a piece of, as a correction by hand names them; a line with none was
+    added by hand.
+    """
+    numbers = [f"?{number}" for number, other in enumerate(found, 1) if any(piece is mine for piece in other.pieces for mine in line.pieces)]
+    return "+".join(numbers) or "added by hand"
 
 
 def written_loci(page: str) -> list[str]:
@@ -875,17 +950,18 @@ def drawn_picture(image: np.ndarray, lines: list[ScanLine], names: list[str], ti
         x, y = polygon_of(line.pieces[0], result)[0]
         cv2.putText(image, written, (max(x - 110, 5), y + round(0.8 * result.pitch / result.scale)), cv2.FONT_HERSHEY_SIMPLEX, 1.3, colours[k % len(colours)], 4)
 
-    height, width = image.shape[:2]
-    for at in range(RULER, max(height, width), RULER):
-        if at < height:
-            cv2.line(image, (0, at), (34, at), (0, 0, 0), 4)
-            cv2.putText(image, str(at), (40, at + 12), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 0), 3)
-        if at < width:
-            cv2.line(image, (at, 0), (at, 34), (0, 0, 0), 4)
-            cv2.putText(image, str(at), (at - 40, 70), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 0), 3)
+    left, top, right, bottom = result.region if result.region[2] else [0, 0, image.shape[1], image.shape[0]]
+    image = np.ascontiguousarray(image[top:bottom, left:right])
+    for at in range(RULER, max(bottom, right), RULER):
+        if top < at < bottom:
+            cv2.line(image, (0, at - top), (34, at - top), (0, 0, 0), 4)
+            cv2.putText(image, str(at), (40, at - top + 12), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 0), 3)
+        if left < at < right:
+            cv2.line(image, (at - left, 0), (at - left, 34), (0, 0, 0), 4)
+            cv2.putText(image, str(at), (at - left - 40, 70), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 0), 3)
 
     cv2.putText(image, title, (120, 120), cv2.FONT_HERSHEY_SIMPLEX, 1.4, (0, 0, 255), 4)
-    shrink = PICTURE / max(height, width)
+    shrink = PICTURE / max(image.shape[:2])
     cv2.imwrite(str(file), cv2.resize(image, None, fx=shrink, fy=shrink, interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 82])
 
 
@@ -976,6 +1052,8 @@ class Examined:
     scale: float = 0.0
     found: list[ScanLine] = field(default_factory=list)
     by_hand: bool = False
+    region: list[int] = field(default_factory=lambda: [0, 0, 0, 0])
+    height: float = 0.0
 
 
 if __name__ == "__main__":

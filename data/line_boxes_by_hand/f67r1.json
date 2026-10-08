@@ -1,0 +1,18 @@
+{
+ "region": [
+  150,
+  300,
+  2490,
+  800
+ ],
+ "extend": [
+  [
+   1,
+   423,
+   466,
+   495,
+   465
+  ]
+ ],
+ "note": "Line 1 lacked its first word at the left (the tall initial letter and the word beside it)."
+}

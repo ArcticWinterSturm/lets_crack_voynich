@@ -1,0 +1,524 @@
+pages 194, lines 3761, ends 7522
+reported ends: 320 on 306 lines of 96 pages
+  left: 203
+  right: 112
+  between: 5
+control: boxes shortened by 2.5 line heights at an end that was not reported: planted 7203, caught 6751 (94%)
+
+page      lines  reported  planted  caught
+f100v         9         0       18      18
+f101r        10         0       20      19
+f101v        10         0       20      18
+f102r1       13         3       23      22
+f102r2       15         4       26      26
+f102v1       14         6       22      21
+f102v2       17         3       31      21
+f86v4         5         3        7       7
+f86v6        45         1       89      86
+f85r1        35         0       70      70
+f86v5        39         0       78      77
+f88v         17         4       30      26
+f89r1        14         1       27      24
+f89r2        14         3       26      17
+f89v2        12         2       19       7
+f89v1        16         0       32      24
+f90r1         9         0       18      18
+f90r2         6         0       12      11
+f90v1        11         1       21      21
+f94v         12         0       24      24
+f95r1        11         0       22      22
+f95r2         9         0       18      15
+f95v2         7         0       14      14
+f100r        10         0       20      20
+f103r        54         6      102      96
+f103v        46         1       91      84
+f104r        45         4       86      84
+f104v        44         0       88      84
+f105r        37         0       74      72
+f105v        38         3       73      69
+f106r        47         1       93      91
+f106v        47         5       88      86
+f107r        51         9       93      90
+f107v        49        10       88      86
+f108r        50         2       98      97
+f108v        53         0      106     102
+f10r         12         0       24      23
+f10v          7         0       14      14
+f111r        54         1      107     106
+f111v        51         8       94      83
+f112r        45         3       87      82
+f112v        47         5       89      82
+f113r        51         6       96      95
+f113v        49         3       95      91
+f114r        45         5       85      80
+f114v        41        12       70      58
+f115r        45         2       88      82
+f115v        45         5       85      76
+f116r        50         9       91      83
+f11r          7         1       13      13
+f11v          6         0       12      12
+f13r         10         4       16      14
+f13v         10         2       18      18
+f14r         13         6       20      18
+f14v          9         0       18      17
+f15r         15         2       28      28
+f15v         12         2       22      22
+f16r         13         1       25      23
+f16v         13         0       26      21
+f17r         12         0       24      21
+f17v         23         0       46      41
+f18r         14         0       28      27
+f18v         10         3       17      17
+f19r         13         1       25      23
+f19v         14         2       26      23
+f1r          28         1       55      42
+f1v          10         0       20      20
+f20r         13         0       26      26
+f20v         11         0       22      22
+f21r         12         0       24      23
+f21v          8         0       16      16
+f22r         13         1       25      25
+f22v         16         6       26      26
+f23r         11         1       22      21
+f23v         12         0       24      24
+f24r         20         0       40      39
+f24v         16         0       32      29
+f25r          7         0       14      13
+f25v          7         0       14      14
+f26r         10         0       20      20
+f26v          9         0       18      17
+f27r         13         0       26      26
+f27v          8         1       15      15
+f28r          9         0       18      17
+f28v          9         0       18      16
+f29r          9         0       18      17
+f29v         12         0       24      24
+f2r          13         2       24      21
+f2v           8         0       16      14
+f30r         13         2       24      22
+f30v         11         3       19      17
+f31r         16         0       32      30
+f31v         11         0       22      21
+f32r         19         0       38      38
+f32v         11         0       22      21
+f33r          7         0       14      13
+f33v         11         0       22      22
+f34r         15         3       28      26
+f34v         11         0       22      20
+f35r         15         2       28      28
+f35v         21         0       42      38
+f36r          9         0       18      18
+f37r         11         0       22      18
+f37v         23         0       46      45
+f38r          6         3        9       9
+f38v          8         0       16      16
+f39r         16         0       32      32
+f39v         14         0       28      28
+f3r          20         0       40      38
+f3v          14         0       28      22
+f40r         11         1       21      21
+f40v         19         3       35      33
+f41r         11         0       22      20
+f41v          7         0       14      14
+f42r         23         0       46      46
+f42v         16         1       31      28
+f43r         14         1       27      27
+f43v         16         0       32      32
+f44r         11         0       22      20
+f44v         13         3       23      23
+f45r         11         1       21      16
+f45v         11         1       21      17
+f46r         15         0       30      28
+f47r         11         1       21      19
+f47v         14         2       26      26
+f48r          9         0       18      16
+f48v         11         0       22      22
+f49r         21         2       40      39
+f49v         26         1       51      47
+f4r          13         0       26      26
+f4v          14         0       28      24
+f50r         10         0       20      20
+f50v         11         0       22      21
+f51r         15         0       30      30
+f51v         13         0       26      23
+f52r          8         1       16      16
+f52v         14         1       27      27
+f53r          9         2       16      15
+f53v         13         0       26      24
+f54r         12         2       22      22
+f54v         16         0       32      27
+f55r         13         1       25      23
+f55v         12         0       24      24
+f56r         19         4       34      32
+f56v         16         1       31      29
+f57r         11         0       22      21
+f58r         41         0       82      80
+f58v         39         0       78      62
+f5r           7         0       14      12
+f5v           6         0       12      11
+f65v          6         0       12      12
+f66r         32         9       55      51
+f66v         13         5       21      21
+f67r1         4         0        8       8
+f68r1         7         3       11      11
+f68r2         5         0       10      10
+f68v3         7         5        9       9
+f68v2         5         0       10      10
+f6r          14         0       28      27
+f6v          21         0       42      39
+f70r2        14         8       20      20
+f76r         47         0       94      90
+f76v         41         6       76      68
+f77r         40         7       73      70
+f77v         37         4       70      60
+f78r         41         2       80      71
+f78v         32         0       64      63
+f79r         44         7       81      78
+f79v         42         5       79      77
+f7r          10         0       20      20
+f7v           9         0       18      18
+f80r         43         5       81      66
+f80v         44         8       80      70
+f81r         31         1       61      59
+f81v         27         0       54      51
+f82r         32         4       60      52
+f82v         34         1       67      61
+f83v         31         2       60      60
+f87r         16         2       30      30
+f87v         16         7       25      22
+f88r         16         0       32      28
+f8r          21         0       42      42
+f8v          17         0       34      31
+f90v2         8         1       15      15
+f93r         32         7       58      54
+f93v         10         0       20      20
+f94r          9         0       18      16
+f95v1        13         4       22      22
+f96r         13         0       26      20
+f96v         13         0       26      25
+f99r         18         1       35      30
+f99v         19         2       36      34
+f9r          10         4       16      14
+f9v          12         1       23      22
+
+reported ends (inked in line heights; from, to, y in pixels of the scan)
+f102r1.6     left   inked  1.2  x  1579 to  1628  y   599
+f102r1.6     right  inked  1.3  x  2271 to  2417  y   613
+f102r1.13    left   inked  1.9  x  1606 to  1693  y  1070
+f102r2.4     right  inked  3.7  x  3725 to  3965  y   628
+f102r2.8     left   inked  1.1  x  2960 to  3025  y   948
+f102r2.8     right  inked  3.4  x  3985 to  4225  y   962
+f102r2.12    right  inked  1.3  x  3875 to  4061  y  1115
+f102v1.7     left   inked  1.4  x   110 to   285  y   713
+f102v1.8     left   inked  1.6  x   192 to   365  y   752
+f102v1.12    left   inked  2.9  x   145 to   382  y   920
+f102v1.13    left   inked  2.2  x   255 to   369  y   948
+f102v1.23    left   inked  1.6  x   287 to   399  y  1519
+f102v1.24    left   inked  1.5  x   107 to   285  y  1571
+f102v2.19    right  inked  4.2  x  2250 to  2651  y  1332
+f102v2.21    left   inked  2.2  x   320 to   549  y  1421
+f102v2.30    left   inked  2.8  x   368 to   731  y  2391
+f86v4.5      right  inked  2.4  x  5160 to  5473  y  2845
+f86v4.7      right  inked  2.4  x  4850 to  5193  y  2965
+f86v4.8      right  inked  2.1  x  4975 to  5225  y  3030
+f86v6.13     left   inked  0.9  x  5521 to  5573  y  1204
+f88v.8       left   inked  2.8  x   212 to   440  y   587
+f88v.15      left   inked  1.2  x   288 to   440  y  1062
+f88v.15      right  inked  1.7  x  1370 to  1448  y  1062
+f88v.26      left   inked  3.2  x   223 to   451  y  1513
+f89r1.20     left   inked  1.3  x  1635 to  1781  y  1306
+f89r2.13     between inked  2.4  x  3492 to  3628  y  1007
+f89r2.22     left   inked  1.0  x  3169 to  3270  y  1353
+f89r2.26     right  inked  1.1  x  4720 to  4794  y  1528
+f89v2.7      left   inked  1.7  x   103 to   252  y   411
+f89v2.15     right  inked  4.7  x  1052 to  1208  y   745
+f90v1.11     right  inked  1.5  x   950 to  1071  y  1462
+f103r.7      left   inked  1.4  x   222 to   375  y   566
+f103r.27     left   inked  1.5  x   306 to   435  y  1624
+f103r.35     left   inked  1.3  x   344 to   484  y  2072
+f103r.39     left   inked  1.4  x   332 to   466  y  2308
+f103r.40     left   inked  2.9  x   328 to   521  y  2356
+f103r.51     left   inked  2.0  x   296 to   495  y  3012
+f103v.43     left   inked  1.8  x   580 to   757  y  2854
+f104r.4      left   inked  1.1  x   236 to   457  y   459
+f104r.5      left   inked  2.1  x   212 to   412  y   530
+f104r.18     right  inked  0.9  x  1795 to  1902  y  1417
+f104r.30     left   inked  1.0  x   298 to   421  y  2165
+f105v.3      left   inked  1.6  x   236 to   444  y   407
+f105v.4      left   inked  1.7  x   288 to   433  y   465
+f105v.25     left   inked  1.8  x   305 to   453  y  1885
+f106r.21     left   inked  1.2  x   246 to   376  y  1544
+f106v.1      left   inked  1.7  x   370 to   534  y   283
+f106v.34     left   inked  1.2  x   422 to   586  y  2419
+f106v.37     left   inked  1.4  x   441 to   571  y  2618
+f106v.40     left   inked  1.7  x   422 to   578  y  2798
+f106v.42     left   inked  1.5  x   425 to   571  y  2939
+f107r.1      right  inked  0.9  x  2333 to  2393  y   187
+f107r.8      left   inked  2.0  x   178 to   387  y   658
+f107r.12     left   inked  1.4  x   213 to   398  y   859
+f107r.13     left   inked  2.3  x   188 to   389  y   930
+f107r.14     left   inked  1.4  x   363 to   451  y   997
+f107r.16     left   inked  1.7  x   211 to   368  y  1100
+f107r.20     right  inked  1.0  x   986 to  1136  y  1359
+f107r.27     left   inked  1.6  x   245 to   408  y  1798
+f107r.49     right  inked  1.1  x  2243 to  2326  y  3009
+f107v.1      left   inked  1.8  x   375 to   568  y   176
+f107v.11     left   inked  1.4  x   418 to   561  y   760
+f107v.22     left   inked  1.0  x   419 to   523  y  1443
+f107v.23     left   inked  1.4  x   414 to   523  y  1486
+f107v.25     left   inked  1.4  x   414 to   543  y  1603
+f107v.31     left   inked  1.4  x   391 to   516  y  1995
+f107v.32     left   inked  1.5  x   387 to   547  y  2040
+f107v.40     left   inked  1.8  x   529 to   839  y  2610
+f107v.42     left   inked  1.7  x   380 to   540  y  2716
+f107v.45     left   inked  1.2  x   158 to   523  y  2899
+f108r.4      left   inked  1.3  x   264 to   424  y   416
+f108r.24     left   inked  1.6  x   208 to   370  y  1574
+f111r.39     left   inked  0.9  x   218 to   360  y  2260
+f111v.8      left   inked  1.5  x   482 to   610  y   592
+f111v.15     left   inked  1.6  x   480 to   572  y   974
+f111v.16     left   inked  1.3  x   491 to   611  y  1015
+f111v.23     left   inked  1.3  x   519 to   638  y  1374
+f111v.24     left   inked  1.5  x   512 to   645  y  1427
+f111v.30     left   inked  1.4  x   499 to   611  y  1806
+f111v.33     left   inked  1.1  x   499 to   615  y  1957
+f111v.44     left   inked  1.6  x   485 to   572  y  2654
+f112r.23     left   inked  1.4  x   167 to   321  y  1620
+f112r.27     left   inked  2.8  x     0 to   321  y  1868
+f112r.36     left   inked  1.1  x   203 to   281  y  2442
+f112v.15     left   inked  1.1  x   567 to   797  y  1089
+f112v.30     left   inked  1.0  x   531 to   677  y  2032
+f112v.36     left   inked  1.6  x   474 to   639  y  2428
+f112v.42     left   inked  0.9  x   476 to   623  y  2813
+f112v.44     left   inked  1.0  x   465 to   620  y  2918
+f113r.1      left   inked  1.8  x     0 to   239  y   250
+f113r.2      left   inked  1.0  x     3 to   219  y   320
+f113r.4      left   inked  1.2  x     0 to   225  y   435
+f113r.26     left   inked  1.5  x     3 to   248  y  1690
+f113r.26     right  inked  1.1  x  1842 to  1942  y  1735
+f113r.41     right  inked  1.0  x  1887 to  1974  y  2610
+f113v.12     right  inked  1.0  x  1943 to  2106  y   846
+f113v.17     left   inked  0.9  x   435 to   512  y  1184
+f113v.33     left   inked  1.6  x   345 to   485  y  2142
+f114r.5      left   inked  1.3  x     0 to   234  y   518
+f114r.7      right  inked  1.4  x  1698 to  1788  y   622
+f114r.10     right  inked  2.4  x  1528 to  1708  y   787
+f114r.11     left   inked  1.6  x     0 to   234  y   868
+f114r.38     left   inked  1.9  x     3 to   236  y  2538
+f114v.1      left   inked  1.8  x   379 to   545  y   326
+f114v.10     right  inked  2.3  x  2213 to  2489  y   785
+f114v.26     left   inked  1.6  x   394 to   570  y  1928
+f114v.29     left   inked  1.6  x   340 to   552  y  2158
+f114v.30     right  inked  1.0  x  2591 to  2659  y  2212
+f114v.33     left   inked  2.8  x   335 to   652  y  2413
+f114v.33     right  inked  1.2  x  2591 to  2669  y  2372
+f114v.34     right  inked  1.0  x  2591 to  2669  y  2448
+f114v.36     left   inked  1.2  x   434 to   666  y  2650
+f114v.36     right  inked  1.0  x  2550 to  2669  y  2582
+f114v.38     right  inked  1.2  x  2591 to  2669  y  2717
+f114v.39     right  inked  1.1  x  2591 to  2669  y  2792
+f115r.9      left   inked  1.1  x   146 to   272  y   744
+f115r.10     left   inked  1.2  x   270 to   357  y   810
+f115v.1      left   inked  2.1  x   166 to   494  y   278
+f115v.5      left   inked  1.2  x   303 to   467  y   510
+f115v.25     right  inked  1.1  x  2589 to  2662  y  1666
+f115v.34     left   inked  1.2  x   425 to   635  y  2335
+f115v.40     right  inked  1.0  x  2039 to  2141  y  2724
+f116r.4      left   inked  1.5  x     0 to   203  y   408
+f116r.6      left   inked  1.1  x     0 to   206  y   522
+f116r.7      left   inked  1.3  x     0 to   222  y   592
+f116r.10     left   inked  2.3  x    22 to   235  y   780
+f116r.11     left   inked  1.0  x    85 to   246  y   841
+f116r.12     left   inked  1.6  x    14 to   246  y   873
+f116r.13     left   inked  1.3  x   113 to   242  y   938
+f116r.17     right  inked  1.0  x  1651 to  1774  y  1140
+f116r.26     left   inked  1.4  x     5 to   280  y  1668
+f11r.7       right  inked  3.4  x   640 to   862  y   542
+f13r.4       left   inked  1.9  x   156 to   250  y   431
+f13r.4       right  inked  2.2  x   613 to   889  y   431
+f13r.5       left   inked  1.2  x   149 to   253  y   485
+f13r.8       right  inked  1.8  x  1152 to  1324  y   590
+f13v.2       left   inked  1.0  x   303 to   406  y   327
+f13v.6       left   inked  1.5  x   153 to   348  y  1248
+f14r.3       right  inked  1.9  x   883 to  1146  y   371
+f14r.8       right  inked  1.2  x   801 to  1061  y  1380
+f14r.9       right  inked  1.9  x  1207 to  1394  y  1431
+f14r.10      right  inked  1.0  x  1205 to  1282  y  1477
+f14r.11      right  inked  2.7  x  1205 to  1405  y  1514
+f14r.12      right  inked  2.8  x  1197 to  1405  y  1558
+f15r.2       right  inked  2.8  x   887 to  1038  y   391
+f15r.3       right  inked  1.7  x   914 to  1001  y   434
+f15v.1       right  inked  2.6  x  1044 to  1195  y   347
+f15v.2       right  inked  1.8  x  1019 to  1289  y   401
+f16r.5       right  inked  3.5  x  1627 to  2029  y   861
+f18v.1       left   inked  1.8  x  1025 to  1459  y   516
+f18v.2       left   inked  1.4  x   994 to  1450  y   590
+f18v.3       left   inked  0.9  x  1212 to  1467  y   660
+f19r.11      right  inked  2.4  x  1264 to  1482  y  1240
+f19v.10      right  inked  1.7  x  2027 to  2211  y  1204
+f19v.11      right  inked  1.2  x  2357 to  2634  y  1280
+f1r.11       left   inked  1.1  x   487 to   664  y  1526
+f22r.13      right  inked  1.0  x   917 to   975  y  1130
+f22v.8       right  inked  3.0  x  1630 to  2097  y  1140
+f22v.9       right  inked  1.3  x  1844 to  2036  y  1242
+f22v.10      right  inked  1.2  x  1890 to  2053  y  1312
+f22v.13      right  inked  1.6  x  1480 to  1664  y  1537
+f22v.14      right  inked  2.0  x  1500 to  1852  y  1609
+f22v.15      right  inked  1.7  x  1763 to  2030  y  1692
+f23r.8       between inked  1.4  x   939 to   996  y   536
+f27v.8       left   inked  1.2  x   299 to   458  y   583
+f2r.1        right  inked  2.5  x  1104 to  1233  y   305
+f2r.2        right  inked  1.7  x  1055 to  1193  y   347
+f30r.5       right  inked  3.3  x  1130 to  1390  y   512
+f30r.13      left   inked  1.1  x   144 to   217  y  1362
+f30v.3       left   inked  1.3  x    93 to   314  y   416
+f30v.6       left   inked  1.4  x    93 to   369  y   535
+f30v.10      right  inked  2.6  x   925 to  1114  y   690
+f34r.2       right  inked  1.4  x  1193 to  1326  y   236
+f34r.3       right  inked  1.1  x  1213 to  1334  y   263
+f34r.7       between inked  1.1  x   409 to   471  y   382
+f35r.3       left   inked  1.4  x   127 to   268  y   431
+f35r.5       right  inked  1.0  x   917 to  1029  y   515
+f38r.2       right  inked  2.1  x  1034 to  1248  y  1309
+f38r.3       right  inked  2.7  x   989 to  1180  y  1343
+f38r.5       right  inked  1.5  x  1034 to  1243  y  1433
+f40r.11      right  inked  2.2  x   480 to   666  y   791
+f40v.3       right  inked  2.7  x   878 to  1070  y   300
+f40v.6       right  inked  4.7  x   704 to   908  y   428
+f40v.10      left   inked  1.6  x    79 to   282  y   592
+f42v.2       left   inked  1.1  x   322 to   384  y   408
+f43r.6       left   inked  1.2  x   152 to   194  y   402
+f44v.10      right  inked  1.1  x  1223 to  1276  y   584
+f44v.11      left   inked  2.7  x   291 to   436  y   622
+f44v.13      left   inked  4.0  x   269 to   457  y   695
+f45r.11      right  inked  1.2  x   727 to   816  y   672
+f45v.11      left   inked  0.9  x   138 to   305  y   709
+f47r.5       right  inked  1.1  x   553 to   718  y   516
+f47v.1       left   inked  2.1  x   161 to   430  y   290
+f47v.2       left   inked  1.6  x   266 to   406  y   344
+f49r.6       right  inked  1.1  x   859 to   994  y   866
+f49r.9       right  inked  1.0  x   794 to   907  y   993
+f49v.18      left   inked  1.6  x   351 to   434  y   627
+f52r.5       between inked  2.6  x   836 to  1015  y   408
+f52v.14      right  inked  1.0  x   812 to   879  y   826
+f53r.4       right  inked  1.5  x   719 to   805  y  1364
+f53r.6       right  inked  1.1  x  1139 to  1319  y  1447
+f54r.5       right  inked  1.3  x   566 to   668  y   401
+f54r.12      right  inked  1.2  x   793 to   867  y  1503
+f55r.2       right  inked  1.1  x  1112 to  1307  y   315
+f56r.9       left   inked  1.0  x    44 to   191  y   652
+f56r.10      left   inked  1.2  x    44 to   161  y   696
+f56r.11      left   inked  1.4  x    47 to   185  y   736
+f56r.15      left   inked  1.4  x    35 to   195  y   918
+f56v.2       right  inked  0.9  x  1176 to  1360  y   276
+f66r.52      left   inked  1.7  x    97 to   376  y   486
+f66r.54      left   inked  1.6  x    54 to   372  y   618
+f66r.56      left   inked  1.2  x   290 to   417  y   741
+f66r.57      left   inked  2.5  x    17 to   417  y   814
+f66r.64      left   inked  1.4  x    86 to   313  y  1320
+f66r.66      left   inked  1.6  x   102 to   298  y  1449
+f66r.67      left   inked  1.2  x   169 to   313  y  1586
+f66r.70      left   inked  1.6  x    80 to   326  y  1795
+f66r.74      left   inked  1.0  x   155 to   344  y  2119
+f66v.5       right  inked  1.1  x  2448 to  2657  y   807
+f66v.8       left   inked  1.0  x   747 to   893  y   979
+f66v.9       left   inked  1.0  x   755 to   931  y  1083
+f66v.12      left   inked  1.1  x   685 to   891  y  1301
+f66v.13      left   inked  1.0  x   661 to   901  y  1365
+f68r1.5      left   inked  1.5  x  1023 to  1328  y   754
+f68r1.5      right  inked  1.4  x  1406 to  1648  y   753
+f68r1.6      left   inked  1.8  x  1023 to  1345  y   817
+f68v3.17     left   inked  2.6  x  1492 to  1871  y  1820
+f68v3.17     right  inked  2.0  x  2379 to  2722  y  1805
+f68v3.18     right  inked  3.2  x  2371 to  2768  y  1867
+f68v3.19     left   inked  1.8  x  1528 to  1914  y  1911
+f68v3.19     right  inked  3.5  x  2340 to  2737  y  1913
+f70r2.6      left   inked  3.0  x  6739 to  7183  y   965
+f70r2.7      left   inked  3.2  x  6833 to  7277  y  1052
+f70r2.8      left   inked  3.5  x  6889 to  7329  y  1157
+f70r2.10     left   inked  2.3  x  7051 to  7406  y  1332
+f70r2.11     left   inked  3.1  x  6974 to  7419  y  1405
+f70r2.12     left   inked  2.5  x  7116 to  7419  y  1465
+f70r2.13     left   inked  1.7  x  7135 to  7419  y  1543
+f70r2.14     left   inked  3.2  x  7023 to  7458  y  1597
+f76v.6       left   inked  1.1  x   502 to   644  y   696
+f76v.7       left   inked  2.1  x   341 to   676  y   755
+f76v.8       left   inked  2.4  x   463 to   674  y   815
+f76v.10      right  inked  1.0  x  2616 to  2821  y   892
+f76v.11      right  inked  0.9  x  2618 to  2793  y   945
+f76v.40      left   inked  1.9  x   644 to   903  y  3009
+f77r.12      left   inked  1.6  x   242 to   410  y   767
+f77r.13      left   inked  2.0  x   179 to   404  y   817
+f77r.14      left   inked  1.4  x   266 to   423  y   886
+f77r.15      left   inked  1.6  x   188 to   492  y   940
+f77r.16      left   inked  1.2  x   322 to   473  y  1007
+f77r.31      left   inked  2.3  x   462 to   804  y  1950
+f77r.44      left   inked  1.6  x   518 to   715  y  2793
+f77v.16      left   inked  2.2  x   490 to   845  y  1507
+f77v.32      left   inked  1.0  x   671 to   885  y  2420
+f77v.33      right  inked  1.6  x  2457 to  2729  y  2481
+f77v.37      left   inked  0.9  x   727 to   839  y  2731
+f78r.38      right  inked  2.3  x  1300 to  1696  y  2769
+f78r.39      right  inked  1.2  x  1672 to  2069  y  2823
+f79r.6       left   inked  2.1  x   329 to   512  y   635
+f79r.7       left   inked  3.3  x   148 to   512  y   698
+f79r.19      left   inked  1.1  x   243 to   466  y  1416
+f79r.20      left   inked  1.8  x   122 to   342  y  1476
+f79r.24      left   inked  1.8  x    71 to   342  y  1750
+f79r.28      left   inked  2.3  x     0 to   347  y  1997
+f79r.31      left   inked  1.4  x   161 to   380  y  2233
+f79v.1       left   inked  4.2  x   598 to   958  y   373
+f79v.9       left   inked  1.3  x   862 to  1021  y   888
+f79v.25      left   inked  1.0  x   787 to   901  y  1859
+f79v.26      left   inked  1.2  x   697 to   997  y  1925
+f79v.40      left   inked  0.9  x   892 to   995  y  2908
+f80r.28      left   inked  1.4  x   115 to   290  y  1475
+f80r.30      left   inked  3.7  x     0 to   335  y  1579
+f80r.33      left   inked  2.2  x   106 to   447  y  1747
+f80r.33      right  inked  0.9  x  2093 to  2277  y  1713
+f80r.47      left   inked  1.1  x   112 to   331  y  2780
+f80v.3       left   inked  2.7  x   603 to   870  y   545
+f80v.3       right  inked  1.9  x  2436 to  2729  y   552
+f80v.4       left   inked  3.1  x   626 to   870  y   600
+f80v.12      left   inked  1.3  x   774 to   870  y  1122
+f80v.14      left   inked  1.5  x   751 to   870  y  1256
+f80v.27      left   inked  1.5  x   679 to   808  y  2107
+f80v.30      right  inked  1.3  x  2523 to  2776  y  2300
+f80v.34      right  inked  1.6  x  2436 to  2773  y  2521
+f81r.6       left   inked  1.4  x   346 to   465  y  1083
+f82r.3       left   inked  1.6  x     0 to   295  y   551
+f82r.4       left   inked  2.0  x     0 to   297  y   613
+f82r.5       left   inked  1.1  x    95 to   283  y   668
+f82r.14      right  inked  1.6  x  2024 to  2162  y  1457
+f82v.10      right  inked  1.1  x  2007 to  2093  y   916
+f83v.7       left   inked  1.1  x   587 to   789  y   705
+f83v.8       left   inked  2.6  x   526 to   762  y   756
+f87r.1       right  inked  1.4  x  1079 to  1306  y   257
+f87r.4       right  inked  0.9  x  1139 to  1243  y   386
+f87v.2       left   inked  2.5  x   115 to   342  y   316
+f87v.5       left   inked  1.4  x    88 to   314  y   428
+f87v.6       left   inked  1.6  x    84 to   291  y   463
+f87v.7       left   inked  2.8  x   151 to   406  y   501
+f87v.8       left   inked  3.0  x   203 to   435  y   548
+f87v.16      left   inked  1.0  x   502 to   580  y  1463
+f87v.16      right  inked  1.3  x  1102 to  1208  y  1498
+f90v2.8      right  inked  1.9  x   928 to  1050  y  1599
+f93r.4       between inked  3.9  x  1406 to  1924  y   593
+f93r.6       right  inked  3.2  x  1174 to  1605  y   750
+f93r.7       right  inked  3.4  x  1087 to  1517  y   817
+f93r.8       right  inked  3.3  x  1125 to  1557  y   882
+f93r.9       right  inked  2.4  x  1138 to  1564  y   959
+f93r.10      right  inked  3.1  x  1189 to  1607  y  1042
+f93r.11      right  inked  1.4  x  1629 to  1865  y  1169
+f95v1.5      left   inked  2.0  x   150 to   312  y   411
+f95v1.8      left   inked  0.9  x   149 to   264  y   518
+f95v1.9      left   inked  1.9  x    84 to   240  y   540
+f95v1.10     right  inked  1.7  x  1103 to  1212  y   569
+f99r.31      left   inked  2.1  x   315 to   546  y  1735
+f99v.43      left   inked  3.2  x   148 to   370  y  1616
+f99v.43      right  inked  2.3  x   630 to   839  y  1618
+f9r.4        right  inked  1.5  x  1300 to  1387  y   446
+f9r.5        right  inked  1.7  x  1300 to  1405  y   487
+f9r.6        right  inked  0.9  x  1300 to  1409  y   566
+f9r.9        right  inked  1.1  x  1240 to  1398  y   690
+f9v.9        left   inked  1.2  x   251 to   328  y   637

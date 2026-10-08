@@ -48,13 +48,15 @@ SCANS = {
     "f86v6": ["c_85r_part_86v_part_part_of_85_86_foldout"],
     "f86v5": ["c_86v_part_part_of_85_86_foldout"], "f86v3": ["c_86v_part_part_of_85_86_foldout"],
     "f88v": ["c_88v_and_89r"], "f89r1": ["c_88v_and_89r"], "f89r2": ["c_88v_and_89r"],
-    "f89v1": ["c_89v_part", "c_89v_part_and_90r"], "f89v2": ["c_89v_part", "c_89v_part_and_90r"],
+    "f89v1": ["c_89v_part_and_90r", "c_89v_part"], "f89v2": ["c_89v_part", "c_89v_part_and_90r"],
+    "f90r1": ["c_89v_part_and_90r"], "f90r2": ["c_89v_part_and_90r"],
     "f100v": ["c_100v_and_101r"], "f101r": ["c_100v_and_101r"],
     "f101v": ["c_101v_part", "c_101v_part_and_102r"],
     "f102r1": ["c_101v_part_and_102r"], "f102r2": ["c_101v_part_and_102r"], "f102v1": ["c_102v_part"],
     "f102v2": ["c_102v_part_2"],
-    "f90v1": ["c_90v_part"], "f90v2": ["c_90v_part"],
+    "f90v1": ["c_90v_part"], "f90v2": ["f90r"],
     "f94v": ["c_94v_and_95r"], "f95r1": ["c_94v_and_95r"], "f95r2": ["c_94v_and_95r"],
+    "f95v2": ["c_95v_part"],
 }
 SHOWN = 8
 MINIMUM = 3
