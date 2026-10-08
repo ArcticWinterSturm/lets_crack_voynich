@@ -4,6 +4,89 @@ Pracovní stránka. Kolo na f57v a list f66r jsou jeden kus pergamenu a list pou
 
 Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen a koncovku, hledat jejich písmena na kole, dívat se, co se stane, když se prstence pootočí tak, aby se srovnaly různé věci (třeba současný znak a poslední znak předchozího slova), a hledat pravidlo, které řádky listu dělá. „Bude to možná souviset s tím přechodovým grafem a buď se nějak vybere souhláska, nebo tak.“
 
+## Kolo je dešifrovací pomůcka: jak ji použít
+
+Od noci na 9. 10. 2026 (relace voynich-f0). Tady stojí zadání slovy RemoteFox, pracovní hypotéza a pokusy, jak šly za sebou. Nic se tu neměří: hraje se s kolem a u každého pokusu stojí, co se udělalo a co vyšlo.
+
+> !! **RemoteFox, 9. 10. 2026 v noci:** „Vycházej z předpokladu, že tohle je dešifrovací pomůcka, to je axiom. Ty se máš snažit přijít na to, jak ji použít. Možná k tomu musíš použít jiná kola? Asi těžko, ty znaky nikde jinde v dokumentu nejsou. Asi musíš nějak geometricky na ní něco udělat. Možná s ní točit? Spíš ne, protože pak by tam ta abeceda nebyla 4×? Nevím. Máš generovat hypotézy a ověřovat je a hrát si s tím. Alberti je fakt jen část.“
+>
+> „Zamysli se nad tím, že to funguje určitě, určitě úplně debilně graficky, vizuálně. Jakože `v` není znak `v` skoro určitě. Je to ^, zobáček, co někam ukazuje, nebo separátor švu nebo tak něco.“ A hned k tomu: „Já neříkám, že to `v` je zobáček, snažím se ti vysvětlit, co máme použít, na co se koukat, jak to asi bude fungovat. Protože ty jinak pořád honíš statistiky a hledáš debility.“
+>
+> „Stoprocentně hraje roli: 4× abeceda, 4 kvadranty, přechodový graf mezi nimi se slovy, kterým nerozumíme. Dvě kola mají instrukce a páry písmen. Dvě kola mají abecedy a místy slova.“ „Hlavně zas nemedituj nad statistikama a co je kde v dokumentu.“
+>
+> K [Albertiho šifře](https://en.wikipedia.org/wiki/Alberti_cipher): „To mi sedí na půlku, druhá část bude nějaká ta transpozice nebo tak, co dělá ty švy.“ „Tu doslova máme něco velmi, velmi podobného; neexistuje jiný důvod 4× opakovat abecedu.“
+
+> ?? **Pracovní hypotéza (9. 10. 2026 v noci): stroj o dvou vrstvách.**
+>
+> **1. Čtvrt otočky písmena nezmění.** Řada se opakuje, takže po čtvrt otočce stojí pod každým jejím znakem zase tentýž znak čtvrtého prstence. Čtyři kopie abecedy tedy nejsou kvůli písmenům. Jsou kvůli tomu, co se neopakuje: text prstenců 1 a 3 a postavy. Táž dvojice písmen může stát pod čtyřmi různými instrukcemi. Čtvrtina vybírá pravidlo, ne písmeno.
+>
+> **2. Páry písmen jsou Albertiho nastavení: znak vnitřního kotouče a znak řady nad ním.** V poloze o čtyři místa po směru hodin (ta z `y o` na listu) stojí naráz `o` pod `d`, `l` pod `o`, `y` pod `f`/`p` a `v` pod `v`. To jsou značky `o d`, `l o`, `yf` a `v` z prstenců 1 a 3, ve stejném pořadí. `s y`, `o k` a `a r` v té poloze nestojí. Prstence s instrukcemi tedy aspoň zčásti popisují jednu polohu kotouče a za párem stojí, co se pro něj napíše.
+>
+> **3. Slova ve středu nejsou slova, jsou sešitá ze sousedů.** Pod obloukem `otardaly` stojí ve třetím prstenci `otal` `daro`: táž písmena, jen `l` a `r` prohozená a na konci `y` místo `o`. `okeely` míří na paprsek, kde stojí `dkals` a `eeety`: `k` a `l` z jednoho, `ee` a `y` z druhého. `okear` míří na `qokar`. Přechodový graf tedy nekreslí jména přechodů, ale co se stane se dvěma kusy, když se přechází. To je transpozice, o které mluví RemoteFox, a je to místo, kde čekám šev.
+>
+> **4. Čtvrtý prstenec je napůl abeceda, napůl ukázka balení.** Kde má řada `f`, jsou pod ní skoro jen znaky; kde má `p`, hlavně slova. Ta slova mají v sobě znak řady, pod kterým stojí: pod `t` je `teodar` a `oteeody`, pod `o l` je `otodal`. `oteeody` pod `t` a `okeeod` z příkladu `o d` jsou stejně stavěné, jednou s `t`, jednou s `k`.
+>
+> **Stroj:** písmena dělá kotouč (řada a čtvrtý prstenec, dvě polohy: nakreslená a o čtyři místa). Holé písmeno se nepíše, balí se do slova podle čtvrtiny. Když se čtvrtina změní, spoj dvou slov se přepíše podle středu.
+>
+> Body 2 až 4 jsou viděné okem v přepisu, na skenu ověřené nejsou.
+
+### Co z Albertiho sedí
+
+Albertiho pomůcka jsou dva kotouče: pevný s abecedou po pořádku a čísly 1 až 4, a pohyblivý s toutéž abecedou přeházenou. Jeho druhá metoda je skoro doslova postup, který RemoteFox popisuje od začátku.
+
+| Alberti | kolo a list |
+|---|---|
+| pevný kotouč: abeceda po pořádku a čísla 1 až 4 | řada: sedmnáct znaků po pořádku, čtyři z nich číslované (169 až 172) |
+| pohyblivý kotouč: táž abeceda přeházená | čtvrtý prstenec |
+| „první písmeno zprávy je malé, jaké chci; otočím ho pod domluvený index“ | znak na začátku řádku, na f66r ve sloupci |
+| „nastavení změním tak, že napíšu písmeno stojící pod číslem a to otočím pod index“ | poslední znak slova přestaví kolo pro další slovo |
+| písmena pod čísly sama nic neznamenají | konec slova nic nenese, jen říká „otoč“; čísla sama se nepíšou nikdy |
+
+Co nesedí: Alberti je písmeno za písmeno, políčko pod políčkem. Na čtvrtém prstenci stojí `l` pětkrát a `y` třikrát a `ch`, `sh`, `e`, `a`, `q` na prstencích znaků nejsou vůbec. Vnitřek slova tedy z kotouče být nemůže; to je místo pro druhou část, přepisovací pravidla.
+
+### Pokusy
+
+**1. První řádek listu proti začátku třetího prstence.**
+
+```
+3. prstenec kola, od začátku:   daiin     otey       ofchey      shes  o d  okeeod …
+list f66r, 1. řádek (znak y):   p·daiin   ote·ed·y   op·che·d·y  chap  chefchy  shddy …
+```
+
+List začíná tam, kde začíná třetí prstenec: první tři slova jsou tatáž. Mezi kolem a listem se změnily tři věci: přibylo `p` vpředu, `f` je `p`, a před koncové `y` přišlo `d`. Po třech slovech se rozejdou a dál list kolo nesleduje; jinde v knize ta tři slova za sebou nestojí.
+
+**2. Kolo srovnané na `o` a `y`** (RemoteFox: „srovnej kola na ‚o y‘ a transformuj to, budou to ty buckety s předložkama a tak, co se musí nějak odstranit“). Čtvrtý prstenec o čtyři místa po směru hodin: jeho `o` (to hned za `ar`) stojí pod `y` řady a jeho `y` zároveň pod `o` řady. Slovům prvních dvou řádků listu jsem sundala začátek, zbytek hledala na čtvrtém prstenci a četla znak řady nad ním; co na prstenci není, je v závorce.
+
+```
+slovo      sundáno   zbytek          přes kolo
+pdaiin     p, d      aiin            t
+oteedy     o         t e e d y       l (e e) k o
+opchedy    o         p ch e d y      (p ch e) k o
+chap       –         ch a p          (ch a p)
+chefchy    –         ch e f ch y     (ch e) 172 (ch) o
+shddy      –         sh d d y        (sh) k k o
+ypches     y         p ch e s        (p ch e) x
+cholpchd   –         ch o l p ch d   (ch) y r (p ch) k
+okedals    o         k e d a l s     x (e) k (a) r x
+```
+
+Vyšlo přepsání do jiných znaků, nic čitelného. Při tom jsou vidět dvě věci. Otočení o čtyři místa je přesně vzdálenost `k` a `t` v řadě: jak je kolo nakreslené, stojí `aiin` i `dar` pod `k`, v téhle poloze pod `t`. A druhý řádek listu je bez začátků sedmkrát týž kořen `k`, liší se jen konce (`eed·ar`, `al`, `edy`, `eedy`, `al`, `edy`, `sh·d`).
+
+**3. Jen konce slov přes čtvrtý prstenec.** Z devíti slov řádku zbude devět značek pěti druhů. To text neunese.
+
+**4. Albertiho druhá metoda krok za krokem na listu** (znak řádku pod `o` řady, po každém slově jeho poslední znak pod `o`). Neukáže nic: `y` je na čtvrtém prstenci třikrát a `l` pětkrát, takže není jasné, které místo otočit, a pod číslovaný znak padne skoro cokoli.
+
+**5. Zvláštní znaky jako značky, podle kterých se prstenec nastavuje.** Znaky, kterými kniha nepíše (`v`, 169 až 172), stojí v řadě i na ostatních prstencích. Otáčela jsem každým prstencem, dokud jeho zvláštní znaky nepadly na tytéž znaky řady.
+
+- **Čtvrtý prstenec:** čtyři místa po směru hodin, jeho `v` stojí pod `v` řady. Je to poloha z pokusu 2.
+- **První prstenec:** taky čtyři místa. Jeho `v` padne pod `v` řady a jeho `vs` zároveň pod `169v`; jeho `y` z páru `s y` stojí pod `y`.
+- **Třetí prstenec:** asi jedenáct míst. Padnou všechny tři jeho zvláštní znaky naráz: `vo` pod `v`, `172` pod `172` a `v` pod `169v`. V té poloze stojí `k` řady nad `okeeod`, `f` a `169` nad značkami `l` `o` a `t` nad značkou `k`.
+- **Jak je kolo nakreslené:** `172` třetího prstence stojí přesně pod `v` řady, a na paprscích `169v` stojí v první čtvrtině obě `o d` a ve druhé obě `s y`.
+
+Jak často by takhle padly znaky rozdané po prstenci jinak, jsem nezkoušela.
+
+**6. Pozorování RemoteFox na [otočném kole](tools/f57v_kolo.md):** „Když točím kruhem 3 tak, že zobáček `v` ukazuje na `y` v kruhu 2, tak zobáček na kruhu 1 je na kruhu 3 `o`.“ Sedí to pro `y` třetí čtvrtiny, tedy třetí prstenec o čtvrt kola zpět: zobáček prvního i čtvrtého prstence pak stojí na začátku `lkeeol`, hned za značkou `o` z páru `l o`, a `vo` třetího prstence padne přesně pod `169v` řady. U ostatních tří `y` řady to tak nevyjde.
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.
@@ -759,3 +842,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **22:35** RemoteFox k dvanáctému místu řady: „to není `r`“. Souhlasí to s výřezem; nejblíž má k `s` třetího a čtvrtého prstence. Odstavec v [Geometrii kola](#geometrie-kola) přepsán, do obrázku přidáno srovnání. Čtení ve zdroji neměněno.
 - **22:46** RemoteFox na skenu: dvanácté místo řady není `r` ani `s` („orotovaná 2“), ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a znak čtený `a` vedle vypadá jako `y`. Obrázky a místa, kde se dívat dál, jsou v [Geometrii kola](#geometrie-kola); do zadání přibylo deváté podezření. Hledání toho tvaru strojem po všech skenech nevyšlo.
 - **22:59** Oprava čtení kola na pokyn RemoteFox: znak čtvrtého prstence na 111° až 115° je `y`, ne `a`; pět znaků čtených `r`, které za `r` nemá, zůstává `r` se zeleným otazníkem (dvanácté místo řady čtyřikrát, čtvrtý prstenec na 104° až 108°). Přegenerovány obrázky se skenem, narovnané čtvrtiny, otočné kolo a moje výpisy. V oddílu o švu tím padla dvojice `r` `a`: na kole stojí tři ze čtyř nejsilnějších švů, ne čtyři.
+- **9. 10., 01:32** Nahoře nová kapitola [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) (relace voynich-f0): zadání RemoteFox z noci (kolo je dešifrovací pomůcka, dívat se na ni graficky, Albertiho kotouč je jen část), pracovní hypotéza v zeleném rámečku (stroj o dvou vrstvách) a šest pokusů. Nic se v ní neměří.
