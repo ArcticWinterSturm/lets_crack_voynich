@@ -316,15 +316,9 @@ def drawing(items: dict[str, list[Item]]) -> str:
     shapes = [f'<rect width="{wheel.SIDE}" height="{wheel.SIDE}" fill="#ffffff"/>']
     for name in RINGS:
         ring = wheel.drawn_ring(name, items[name])
-        for number, (text, _, _) in enumerate(items[name]):
-            if (name, text) in RED:
-                ring = re.sub(rf'font-size="\d+" fill="#111111"(><textPath href="#a{number}")', r'font-size="21" fill="#b00000"\1', ring)
         shapes.append(inside(ring).replace('id="a', f'id="{name}a').replace('href="#a', f'href="#{name}a'))
     shapes.append(inside(wheel.drawn_centre()))
-    drawn = wheel.svg(shapes).replace(PAPER, "#ffffff")
-    for old, new in CENTRE.items():
-        drawn = drawn.replace(f">{old}<", f">{new}<")
-    return re.sub(r'fill="#b00000"(><textPath [^>]*>\d{3})', rf'fill="{NUMBERED}"\1', drawn)
+    return wheel.svg(shapes).replace(PAPER, "#ffffff")
 
 
 def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str]) -> Image.Image:

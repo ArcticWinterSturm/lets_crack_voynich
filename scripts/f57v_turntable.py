@@ -8,6 +8,12 @@ page switches between the scan and the transliteration. A pointer shows one radi
 stands what each ring has on that radius, read from the table of the rings measured on the scan
 (data/f57v_prstence.tsv).
 
+The page shows the wheel as RemoteFox reads it (f57v_reading.py: joined, RED, CENTRE), in the drawings, in the
+table of the radius and in the reading of the manuscript below: `saly`, `dydas` and `saiin` are one item
+each, `ch'` is `sh`, `I` is `c`, the centre has `aralarar`, the items of two glyphs read as marks are red as
+the single marks are, the signs written by a number have a colour of their own. ring_items() keeps the items
+of the transliteration, for the scripts that lay the reading over it themselves.
+
 Under the wheel the manuscript is read by the drawn wheel: a line of the manuscript is typed in or chosen,
 every glyph (or word, or the last glyph of a word) is looked up on one ring, and what the other rings have
 on that radius is written out, with the rings as they are turned. Turning is the only setting.
@@ -37,6 +43,7 @@ import metrics
 import quickjs
 import label_pages
 import f57v_drawing
+import f57v_reading as reading
 import wheel_device_trial as trial
 import wheel_device_step2 as device
 from PIL import Image
@@ -185,7 +192,8 @@ PAGE = """<!doctype html>
 </head>
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
-<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (jednotlivé znaky červeně) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
+<p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
+<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
 <div id="wheel">__LAYERS__<div id="pointer"></div></div>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
@@ -321,7 +329,7 @@ write();
 
 def main() -> None:
     FOLDER.mkdir(parents=True, exist_ok=True)
-    items = ring_items()
+    items = reading.joined(ring_items())
     cut_scan()
     for ring in (1, 2, 3, 4):
         (FOLDER / f"prstenec{ring}.svg").write_text(drawn_ring(f"prstenec{ring}", items[f"prstenec{ring}"]))
@@ -363,9 +371,11 @@ def drawn_ring(name: str, items: list[tuple[str, float, float]]) -> str:
     for number, (text, start, end) in enumerate(items):
         span = (end - start) % 360
         shapes.append(f'<path id="a{number}" d="{arc(middle - 12, start - 6, start + span + 6)}" fill="none"/>')
-        colour = "#b00000" if len(text) == 1 or text.startswith("@") else "#111111"
+        numbered = text.startswith("@")
+        marked = len(corpus.glyphs_of(text, False)) == 1 or (name, text) in reading.RED
+        colour = reading.NUMBERED if numbered else reading.MARKED if marked else "#111111"
         shown = text.replace("@", "").replace(";", "")
-        size = 14 if text.startswith("@") else 19 if colour == "#111111" else 21
+        size = 14 if numbered else 21 if marked else 19
         shapes.append(f'<text font-family="monospace" font-size="{size}" fill="{colour}"><textPath href="#a{number}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>')
     if name == "prstenec1":
         word, angle, radius = OUTSIDE
@@ -381,11 +391,11 @@ def drawn_centre() -> str:
         shapes.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="sans-serif" font-size="16" fill="#777" text-anchor="middle">{label}</text>')
     for number, (text, start, end, radius) in enumerate(f57v_drawing.ALONG):
         shapes.append(f'<path id="c{number}" d="{arc(radius, start - 8, end + 8)}" fill="none"/>')
-        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#c{number}" startOffset="50%" text-anchor="middle">{text}</textPath></text>')
+        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#c{number}" startOffset="50%" text-anchor="middle">{reading.CENTRE.get(text, text)}</textPath></text>')
     for number, (text, angle, start, end) in enumerate(f57v_drawing.RAYS):
         (x1, y1), (x2, y2) = point(start - 20, angle), point(end + 20, angle)
         shapes.append(f'<path id="r{number}" d="M {x1:.1f} {y1:.1f} L {x2:.1f} {y2:.1f}" fill="none"/>')
-        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#r{number}" startOffset="50%" text-anchor="middle">{text}</textPath></text>')
+        shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#r{number}" startOffset="50%" text-anchor="middle">{reading.CENTRE.get(text, text)}</textPath></text>')
     return svg(shapes)
 
 
@@ -438,6 +448,9 @@ def try_core(core: str) -> None:
     assert engine.eval('syllables("gallia").join("-")') == "gal-lia"
     assert engine.eval('standing("prstenec2", 310, 0)') == "o"
     assert engine.eval('standing("prstenec2", 310 + 90, 90)') == "o"
+    assert engine.eval('standing("prstenec1", 316, 0)') == "saly"
+    assert engine.eval('standing("prstenec1", 276, 0)') == "dydas"
+    assert engine.eval('data.items.prstenec2.filter(item => item[0] === "c").length') == 4
     for second in ("dealt", "rule", "none"):
         written = engine.eval(f'encode({json.dumps(SENTENCE)}, {{quarter: 1, madeUp: "y", turning: "full", second: "{second}"}}).map(row => row.word).join(" ")')
         print(f"  {second}: {written}")
@@ -446,6 +459,8 @@ def try_core(core: str) -> None:
     assert engine.eval(f'reading("daiin", "glyph", "prstenec2", {turns}, 305)[1].angle') is None
     assert engine.eval(f'reading("okal", "last", "prstenec2", {turns}, 305)[0].token') == "l"
     assert engine.eval(f'reading("daiin", "word", "prstenec3", {turns}, 305)[0].angle') is not None
+    assert engine.eval(f'reading("saly saiin", "word", "prstenec1", {turns}, 305).every(row => row.angle !== null)')
+    assert engine.eval(f'reading("sh", "glyph", "prstenec3", {turns}, 305)[0].angle') is not None
     still = engine.eval(f'reading("qokal dar", "glyph", "prstenec2", {turns}, 305).map(row => row.read.prstenec1).join("/")')
     turned = engine.eval('reading("qokal dar", "glyph", "prstenec2", {prstenec1: 40, prstenec2: 0, prstenec3: 0, prstenec4: 0}, 305).map(row => row.read.prstenec1).join("/")')
     assert still != turned
