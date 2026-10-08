@@ -4097,3 +4097,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - nápisy po kruhu, podoba: `otodaram`–`olkeedal` 0,25, `oparairdly`–`otardaly` 0,50 (součet protějších 0,75; jiná spárování 0,68 a 0,57); po paprsku protější 0,51 (jiná 0,60 a 0,11).
 - nápis proti slovům svých čtvrtin a zbylých dvou: svým podobnější 3 z 8.
 - → hypotéza 8 změřena, nic.
+
+### Přechody v textu jednoho písaře vedle kola (`scripts/scribe_transitions.py`, `data/scribe_transitions_run.txt`, `docs/pozorovani/spojeni_prechody.md`, `images/spojeni/`; FAKTA I74; agent, zapsala hlavní relace)
+
+- text: odstavce rukou 1 (8 646 slov), 2 (9 277), 3 (8 613) a 5 (476) bez f57v, f66r a bez prvního řádku odstavce; podoby „jak je psán“ a „samostatná slova“.
+- vazby: začátek a jádro 0,595 bitu; šev ruky 1 0,149, ruky 2 0,270; po řezu šev ruky 1 0,172; jader ruky 1 1 069, po řezu 503.
+- úhlopříčka, šev ruky 1: řada 20,5 % přebytku na nejlepší posunuté úhlopříčce, náhodné pořadí 21,7 % (54,6 %); čtvrtý prstenec 7,7 % proti 8,6 % (64,8 %); nejvzácnější ze 64 kombinací 11,8 %.
+- pás jednoho místa kolem úhlopříčky ve čtvrtém prstenci: ruka 2 14,7 % proti 7,2 % (3,5 %), ruka 3 5,1 %, ruka 5 2,4 %, ruka 1 45 %.
+- zasazené „o čtyři místa dál“: u řady odlišeno od pětiny dvojic (4,4 %), u čtvrtého prstence ani při polovině (9,5 až 14 %).
+- dvojice značek uvnitř slov ruky 1: `od` 712 / 231, `ol` 1 586 / 460, `ar` 400 / 146, `ok` 1 080 / 349; šev `o`→`l` 39 / 4,1, `o`→`k` 70 / 23,8.
+- → hypotéza 7: podklad k dívání hotový; posun po kole o stálý počet míst v přechodech vidět není (slabé).

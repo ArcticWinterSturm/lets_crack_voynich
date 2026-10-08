@@ -26,7 +26,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `c`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **sedí, na třech případech:** f66r 2 ze 2 (náhodou asi 2 %, s odstavci na `t` 0,2 %), na f49v je jedinečný znak 164 taky druhý znak odstavce; [níž](#teorie-9-a-10-odstavce-listu) |
 | 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** 0,485 proti 0,492 při rozdání řádků. Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,2 %); [níž](#teorie-9-a-10-odstavce-listu) |
 | 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | běží (agent) |
-| 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | běží (agent) |
+| 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | **podklad hotový**, úhlopříčka není; [níž](#teorie-12-prechody-pisare-vedle-kola) |
 | 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73 |
 
 ## Teorie 1: co znak dělá s řádky
@@ -124,6 +124,19 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **`v` sloupec vynechává i tady:** úsek začíná hned za ním.
 - **První odstavec listu (slova `rary`, `sals`, `qor`) jsou tři položky pod `otodaram`;** druhý odstavec začíná slovem `dary`, jehož položka `k` leží na hranici čtvrtin (44° až 49°, hranice 44,7°). Další zlomy odstavců (u 28°, 13° a 6°) s hranicemi položek třetího prstence nad nimi nesedí líp než náhodou (v průměru 3,3° vedle; rychlý počet).
 
+## Teorie 12: přechody písaře vedle kola
+
+Agent udělal to, co jsi chtěl mít před očima: všechny začátky, jádra a koncovky a co za čím následuje, pro každou ruku zvlášť, a totéž s osami v pořadí znaků na kole. **Stránka s obrázky: [přechody vedle kola](docs/pozorovani/spojeni_prechody.md).**
+
+![Ruka 1, šev a koncovka proti začátku dalšího slova](images/spojeni/mezi_r1_psan.png)
+
+- **Kdyby šev byl posun po kole o stálý počet míst, byl by v pořadí řady vidět jako šikmý pás. Není:** u ruky 1 leží na nejlepší úhlopříčce 20,5 % přebytku, při náhodném pořadí znaků 21,7 %. Test je ale slabý, zasazený posun by viděl až od pětiny dvojic.
+- **Polovina švu se na řadu vůbec nevejde:** nejsilnější dvojice mají znak, který na řadě není (`q`, `ch`, `n`, `s`, `a`).
+- **Dvojice značek z prstenců (`od`, `ol`, `ar`, `ok`) jsou uvnitř slov ruky 1 asi třikrát častější, než dá náhoda;** vypadají jako kusy běžného písma.
+- **Ze 65 slov kola má 22 jádro, které ruka 1 jinak nepíše ani jednou.**
+
+[Zápis](ZNACKY.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole), I74.
+
 ## Teorie 9 a 10: odstavce listu
 
 List má pět odstavců. Každý začíná slovem s vysokým znakem vpředu a má před sebou svůj kus sloupce znaků:
@@ -154,3 +167,4 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **05:38** Odstavce listu: číslované znaky jsou druhé znaky odstavců na `t`, řádky na `sair` jsou druhé řádky odstavců; „tatáž věta po odstavcích“ nevyšla. Teorie 9 a 10.
 - **05:40** Druhé kolo: dva další agenti (dvojice značek v textu téhož písaře; přechody písaře položené vedle kola), čtvrtiny a nápisy středu dělám sama. Agent na teorii 2 (šev jako pootočení) ještě běží.
 - **05:43** Čtvrtiny kola a nápisy středu (teorie 13, hypotéza 8): nic nad počet zkoušených rysů. Zapsáno jako I73.
+- **06:12** Přechody písaře vedle kola (teorie 12, hypotéza 7): podklad k dívání je hotový, 86 obrázků; úhlopříčka v pořadí řady ani čtvrtého prstence není. Zapsáno jako I74.

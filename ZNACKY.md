@@ -2223,6 +2223,25 @@ Meze: 32 a 26 řádků; jen sedm znaků na listu má aspoň dva řádky. Na f49v
 
 **Soubory:** `scripts/f66r_line_parts.py`, `data/f66r_line_parts_run.txt`, `data/f66r_line_parts_run_first.txt`, [poznámky](docs/pozorovani/spojeni_radky.md), FAKTA I72
 
+#### Jdou přechody v textu téhož písaře najít na kole?
+
+Hypotéza 7 RemoteFox ze [stránky analýzy](remotefox_analyza_kola.md#hypotezy-k-overeni): „sjet výstup stejného písaře a udělat statistiku přechodů, pak to zkusit najít v těch kolech … až uvidím všechny začátky slova, všechny kořeny, všechny koncovky.“ Agent udělal podklad k dívání: pro ruce 1, 2, 3 a 5 všechny začátky, jádra a koncovky s počty, přechody uvnitř slova a mezi slovy jako teplotní mapy (kolikrát častěji dvojice stojí, než dá součin četností), a tytéž mapy s osami v pořadí řady sedmnácti a v pořadí čtvrtého prstence. Stránka s obrázky: [přechody vedle kola](docs/pozorovani/spojeni_prechody.md) (86 obrázků v `images/spojeni/`).
+
+**Výsledek:** **podklad je hotový; úhlopříčka v pořadí řady ani čtvrtého prstence v přechodech není (slabé vyloučení, test je jen doprovod k obrázkům).**
+
+![Ruka 1, šev a koncovka proti začátku dalšího slova](images/spojeni/mezi_r1_psan.png)
+
+- **Kdyby šev byl „o stálý počet míst dál po kole“, ležel by přebytek na posunuté úhlopříčce.** U švu ruky 1 v pořadí řady leží na nejlepší úhlopříčce 20,5 % přebytku; tytéž znaky rozdané po řadě náhodně dají 21,7 % a tolik nebo víc v 54,6 % rozdání. V pořadí čtvrtého prstence 7,7 % proti 8,6 % (64,8 %). Ze 64 kombinací ruky, tabulky a podoby není žádná vzácnější než 11,8 %.
+- **Mezi znaky řady leží jen 46 % přebytku švu ruky 1** (u rukou 2 a 3 jen 22 a 28 %): nejsilnější dvojice švu mají znak, který na řadě není (`q`, `ch`, `n`, `s`, `a`).
+- **Mez testu:** zasazené pravidlo „o čtyři místa dál“ odliší číslo u řady od náhodného pořadí až od pětiny dvojic (4,4 %), u čtvrtého prstence ani při polovině.
+- **Sousedé na čtvrtém prstenci jsou zčásti sousedé v písmu, ale ne u ruky, která kolo psala:** nejvýš jedno místo od úhlopříčky leží u ruky 2 14,7 % přebytku švu proti 7,2 % při náhodném pořadí (3,5 %); nesou to `r`→`a`, `d`→`y`, `a`→`r`, `o`→`l` v úseku `o r a t l s d y`. U ruky 1 to není (45 %). Deset čísel pod 5 % z 64, nejsou nezávislá.
+- **Dvojice značek vypadají jako kusy běžného písma:** uvnitř slov ruky 1 jsou asi třikrát častější, než dá součin četností (`od` 712 proti 231, `ol` 1 586 proti 460, `ar` 400 proti 146, `ok` 1 080 proti 349); na švu vyčnívají jen `o`→`l` (39 proti 4,1) a `o`→`k` (70 proti 23,8).
+- **Ze 65 slov kola má 22 jádro, které ruka 1 v 8 646 slovech nepíše ani jednou** (sedm z devíti slov středu a patnáct slov prstenců 1 a 3); začátky a koncovky mají všechna běžné.
+
+Meze: text jsou odstavce bez f57v, f66r a bez prvního řádku odstavce; ruka 5 má jen 476 slov; číslo k úhlopříčce váží políčko jeho příspěvkem k vazbě (změněno po prvním běhu, výsledek stejný). Vazby sedí na známá čísla (začátek a jádro 0,595 bitu proti D19; šev ruky 1 0,149, ruky 2 0,270). Bez nezávislé recenze.
+
+**Soubory:** `scripts/scribe_transitions.py`, `data/scribe_transitions_run.txt`, `docs/pozorovani/spojeni_prechody.md`, `images/spojeni/`, FAKTA I74
+
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
