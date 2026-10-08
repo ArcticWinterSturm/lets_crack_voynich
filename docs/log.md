@@ -4043,3 +4043,12 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - předpověď agenta: čtení 1 vyšlo; u čtení 2 čekal nerozhodnuto a kontrolu na 60 až 80 %, vyšla silnější.
 - po prvním běhu přidáno: dělení švů na vedle sebe a přes značky, kontrola na zamíchaném textu, tabulka, jestli rozdíl nese pár švů.
 - → zprava doleva ne; pořadí po směru samo je slabé, nesou ho dvojice slov přes skupinu značek.
+
+### Obrázek f66r se čtením nad slovy (`scripts/f66r_figure.py`, `data/f66r_figure_run.txt`; hlavní relace)
+
+- sken 2793 × 3707 bodů; svislé polohy 15 slov, 34 znaků a 32 řádků z `data/f66r_sloupce.tsv`; vodorovné polohy slov z inkoustu.
+- první běh (pevný práh tmavosti 125, největší mezery jako hranice slov): nejužší vzatá mezera skoro stejná jako nejširší mezera uvnitř slova, popisky místy nad cizím slovem.
+- co bylo špatně a jak se to spravilo: řádky doprava klesají a prohýbají se (pás se středí na těžiště inkoustu); pravé konce řádků 9 až 15 jsou vybledlé (práh podle okolního pergamenu, pro sledování a mezery citlivější); krátké řádky se chytaly inkoustu sousedů (sklon jen z prvních 700 bodů, vyhlazený přes sousední řádky); nejisté mezery jsou stejně široké jako jisté (zarovnání podle očekávané šířky slov).
+- kontrola řádku f66r.58 proti holému skenu: slova stojí na 390–675, 720–875, 905–1010, 1040–1170, 1230–1400, 1440–1580, 1615–1710, 1740–1865, 1900–2010, 2030–2145; popisky po opravě nad nimi.
+- sloupec slov čteme `sals` a `qor` (přepis `[r:s]als`, `qo[r:n]`).
+- → obrázek je v kapitole o f66r; slovo po slovu ho neprošel druhý čtenář.

@@ -1,0 +1,35 @@
+| řádek | slov | mezer v inkoustu | nejužší mezera vzatá za mezeru | nejširší mezera uvnitř slova | čtení |
+|---|---|---|---|---|---|
+| f66r.50 | 9 | 45 | 26 | 23 | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals |
+| f66r.51 | 9 | 43 | 24 | 14 | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd |
+| f66r.52 | 9 | 47 | 16 | 27 | ykshedy chady cthdy qokees cheeo okcho,dy chekeey chedy chckhy |
+| f66r.53 | 9 | 36 | 6 | 95 | shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey,kol,ar |
+| f66r.54 | 8 | 44 | 19 | 16 | qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary |
+| f66r.55 | 8 | 42 | 27 | 19 | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin |
+| f66r.56 | 3 | 20 | 20 | 21 | dsheol okaiin sheodaiin |
+| f66r.57 | 8 | 41 | 27 | 18 | tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd |
+| f66r.58 | 10 | 49 | 25 | 21 | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol |
+| f66r.59 | 7 | 34 | 6 | 47 | qo,cheky shcthy dalalshedy cheta,r,sheod shokaiir chckhhy dard |
+| f66r.60 | 7 | 44 | 15 | 104 | shor sheodal sholdy qokchedy qopchy qoty,chedaiir chees,kardy |
+| f66r.61 | 10 | 39 | 16 | 24 | qokchey qokaiir cheky daly daiin dal,shedy chedy lkar ol okedy |
+| f66r.62 | 7 | 23 | 28 | 28 | ol cheeky daiir chky axor akar,i'h,y daiin |
+| f66r.63 | 9 | 38 | 14 | 30 | pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram |
+| f66r.64 | 9 | 33 | 26 | 31 | dalcheeeky sheol dairody chekchy shed ykesho l lor sheor,cheal |
+| f66r.65 | 10 | 40 | 18 | 93 | dor shedy okar shedy kcheody chxar daly fchdar cheor,aly ry |
+| f66r.66 | 4 | 24 | 37 | 47 | shor shckheody dal,shedy qokor,al,shes |
+| f66r.67 | 9 | 37 | 32 | 73 | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair |
+| f66r.68 | 9 | 38 | 22 | 80 | sair,ol daiin daiin dal dol cheody dair,aly dairal dolarshy,dor |
+| f66r.69 | 9 | 33 | 27 | 34 | tosheo qokaldy oky ol kcheeky qoky dary okees oly |
+| f66r.70 | 11 | 41 | 25 | 17 | todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly |
+| f66r.71 | 10 | 36 | 23 | 46 | saiir cheol kal sheody chcthedy dal shol qokeody chody kechody |
+| f66r.72 | 8 | 38 | 31 | 48 | sshedy oteedy ykeeody sheocthy ol,ld,lshedy chokeey chekey chey |
+| f66r.73 | 8 | 39 | 5 | 69 | ysheeod qoteeod qotol,qoky chckhedy shey dcheol cheky cheo,dor |
+| f66r.74 | 8 | 42 | 8 | 78 | ydaiin shedy otchedy oteochey tolchedy lsheody qoky,daiin otam |
+| f66r.75 | 9 | 40 | 18 | 19 | tcheo sheor oteody lpchees,ol,ar alkey otey ltsholy shecthy r,ol |
+| f66r.76 | 9 | 38 | 12 | 64 | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy |
+| f66r.77 | 10 | 36 | 5 | 47 | qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy |
+| f66r.78 | 9 | 30 | 25 | 13 | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin |
+| f66r.79 | 7 | 38 | 18 | 32 | sheol oteey,ldaiin okalchedy pchedy kody qotchedy cphedy |
+| f66r.80 | 9 | 37 | 7 | 52 | daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar |
+| f66r.81 | 5 | 22 | 33 | 57 | lchey lkeedy chety shekaly shckhar |
+| f66r.82 | 3 | 18 | 26 | 15 | otcheo,daiin chty ykees,cheg |
