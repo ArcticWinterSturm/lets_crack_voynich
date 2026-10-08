@@ -20,7 +20,7 @@ A reading with an unreadable glyph (?) is left out. Rare glyphs keep their code 
 Check: with the first alternative of every bracket, a comma read as a space and a rare glyph as ?, the words
 are word for word the column written of data/corpus/tokens.tsv.
 
-The same data goes to tools/reverse_index/data.js for the page there, which opens from a file and so cannot fetch JSON.
+The same data goes to tools/reverse_index/data.js for the page there, which opens from a file and so cannot fetch JSON, with the scan of every page (the page links to the scan).
 
 Run from the project root: uv run python scripts/reverse_index.py
 """
@@ -37,6 +37,7 @@ from q_marker import PAGE_HEADER
 from q_marker import INLINE_TAG
 from q_marker import RARE_GLYPH
 from q_marker import INLINE_COMMENT
+from label_pages import SCANS
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "data" / "ZL3b-n.txt"
@@ -47,6 +48,7 @@ FLAGS = {"MISSING": 0, "PRESENT": 1, "UNCERTAIN": 2}
 TYPES = {"P": "paragraph", "L": "label", "C": "circular", "R": "radial"}
 KINDS = ("page", "paragraph", "label", "circular", "radial", "line_start", "line_end", "paragraph_start")
 BRACKET = re.compile(r"\[([^\]]*)\]")
+SCAN_DIRECTORY = ROOT / "data" / "scans"
 
 
 def main() -> None:
@@ -61,7 +63,8 @@ def main() -> None:
     index = {word: {kind: index[word][kind] for kind in KINDS if kind in index[word]} for word in sorted(index)}
     written = json.dumps({"pages": pages, "flags": FLAGS, "index": index}, ensure_ascii=False, separators=(",", ":"))
     OUT.write_text(written, encoding="utf-8")
-    PAGE_DATA.write_text(f"window.REVERSE_INDEX = {written};\n", encoding="utf-8")
+    scans = json.dumps({page: scan_of(page) for page in pages}, separators=(",", ":"))
+    PAGE_DATA.write_text(f"window.REVERSE_INDEX = {written};\nwindow.REVERSE_INDEX_SCANS = {scans};\n", encoding="utf-8")
     sure = sum(any(value & FLAGS["PRESENT"] for value in vectors["page"]) for vectors in index.values())
     print(f"{len(pages)} pages, {len(index)} words ({sure} with at least one sure reading), {OUT.stat().st_size / 1e6:.1f} MB -> {OUT.relative_to(ROOT)}")
     for kind in KINDS:
@@ -116,6 +119,14 @@ def readings(stretch: str) -> set[tuple[str, ...]]:
             joined = parts[0] + "".join(join + part for join, part in zip(joins, parts[1:]))
             out.add(tuple(word for word in joined.split(",") if word))
     return out
+
+
+def scan_of(page: str) -> str | None:
+    """The scan that shows a page, chosen as scripts/build_site.py chooses it (parts of foldouts are on the scan of the whole leaf)."""
+    for name in [*SCANS.get(page, []), page, page.rstrip("0123456789")]:
+        if (SCAN_DIRECTORY / f"{name}.jpg").is_file():
+            return f"{name}.jpg"
+    return None
 
 
 def check(first_choice: list[str]) -> None:

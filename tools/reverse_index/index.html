@@ -19,6 +19,7 @@
   h2 span { font-weight: normal; color: #666; }
   .grid { display: flex; flex-wrap: wrap; gap: 3px; }
   .cell { width: 14px; height: 14px; border: 1px solid #000; box-sizing: border-box; }
+  a.cell { display: block; }
   .v0 { background: #fff; }
   .v1 { background: #2e9e44; }
   .v2 { background: #d62c2c; }
@@ -37,6 +38,7 @@
     <input id="filter" type="text" placeholder="hledat (část slova)" autocomplete="off">
     <p><label>řadit: <select id="order" style="width: auto"><option value="abc">abecedně</option><option value="pages">podle počtu stránek</option></select></label><br>
     <label><input id="sure" type="checkbox"> jen slova aspoň jednou jistě</label></p>
+    <p><label>klik na čtvereček otevře: <select id="opens" style="width: auto"><option value="scan">sken</option></select></label></p>
     <div id="nav"><button id="prev" title="předchozí slovo (šipka doleva)">◀</button><button id="next" title="další slovo (šipka doprava)">▶</button><span id="position"></span></div>
     <select id="words" size="20"></select>
   </div>
@@ -66,6 +68,8 @@ const KINDS = [
   ["line_end", "konec řádku"],
   ["paragraph_start", "začátek odstavce"],
 ];
+const scans = window.REVERSE_INDEX_SCANS;
+const SCAN = "../../data/scans/";
 const MEANING = ["není", "jistě", "jen možná", "jistě i možná"];
 const allWords = Object.keys(data.index);
 const pageCount = Object.fromEntries(allWords.map(word => [word, data.index[word].page.filter(value => value).length]));
@@ -84,7 +88,9 @@ for (const [kind, name] of KINDS) {
   const head = document.createElement("h2");
   const grid = document.createElement("div");
   grid.className = "grid";
-  grid.innerHTML = pages.map((page, i) => `<div class="cell v0" data-i="${i}"></div>`).join("");
+  grid.innerHTML = pages.map((page, i) => scans[page]
+    ? `<a class="cell v0" data-i="${i}" target="_blank" data-scan="${scans[page]}"></a>`
+    : `<div class="cell v0" data-i="${i}"></div>`).join("");
   kinds.append(head, grid);
   grids[kind] = {head, name, cells: [...grid.children]};
 }
@@ -140,6 +146,14 @@ kinds.addEventListener("mouseover", event => {
   hovered.textContent = `${pages[i]}: ${grids[kind].name}, ${MEANING[value ? value[i] : 0]}`;
   for (const key in grids) grids[key].cells[i].classList.add("hover");
 });
+const opens = document.getElementById("opens");
+function link() {
+  for (const cell of kinds.querySelectorAll("a.cell")) cell.href = SCAN + cell.dataset.scan;
+  try { localStorage.setItem("reverse_index_opens", opens.value); } catch (e) {}
+}
+opens.addEventListener("change", link);
+try { const last = localStorage.getItem("reverse_index_opens"); if ([...opens.options].some(option => option.value === last)) opens.value = last; } catch (e) {}
+link();
 kinds.addEventListener("mouseout", event => {
   const cell = event.target.closest(".cell");
   if (!cell) return;

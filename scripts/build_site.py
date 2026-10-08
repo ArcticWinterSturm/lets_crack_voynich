@@ -111,6 +111,7 @@ HOME_CARDS = [
     ("remotefox_teorie.md", "RemoteFoxova teorie", "krátce: co si myslí, co to podporuje a co ne"),
     ("remotefox_analyza_kola.md", "Analýza kola", "kolo na f57v znak po znaku: naše čtení, řada značek, střed a list naproti"),
     ("remotefox_analyza_spojeni_dokumentu.md", "Spojení kola a listu f66r", "jak k sobě kolo a list naproti patří: hra s písmenky, teorie a co z nich zbylo"),
+    ("tools/reverse_index/index.html", "Slova po stránkách", "kde které slovo stojí: na stránce, v odstavci, v popisku, v kruhu, na okraji řádku"),
     ("SYSTEM.md", "Jak měříme", "korpusy, míry, tabulky a stroje: jedna cesta měření"),
     ("TODO.md", "Co dál", "otevřené otázky a plány"),
     ("EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),
