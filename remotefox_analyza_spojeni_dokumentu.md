@@ -4,6 +4,78 @@ Pracovní stránka. Kolo na f57v a list f66r jsou jeden kus pergamenu a list pou
 
 Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen a koncovku, hledat jejich písmena na kole, dívat se, co se stane, když se prstence pootočí tak, aby se srovnaly různé věci (třeba současný znak a poslední znak předchozího slova), a hledat pravidlo, které řádky listu dělá. „Bude to možná souviset s tím přechodovým grafem a buď se nějak vybere souhláska, nebo tak.“
 
+## Zadání pro další model
+
+Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.
+
+### Co se hledá
+
+Jak se kolo na f57v používá **rukou jako pomůcka k šifrování a dešifrování**. List f66r naproti je nejspíš návod nebo ukázka. Nehledá se luštění knihy, generátor slov ani důkaz. Hledá se postup na tři až pět kroků prstem, který dá stejným způsobem pokaždé totéž.
+
+### Jak u toho myslet (slova RemoteFox)
+
+- „Nehledám generátor, hledám šifrovací/dešifrovací pomůcku. Nečekej, že z toho vypadne celé to slovo.“
+- „Minimálně čekám, že tam budou ty rewrite rules.“ Slovo se dělí na začátek, jádro a koncovku; hledá se, jestli dvojice částí nebo znak a část tvoří pravidlo, na které na kole něco míří.
+- „Do toho pořád někde leze cleantext, nebo z ciphertextu padá cleantext.“ Shoda znaku s písmenem slova není šum.
+- „Musíš přemýšlet v konceptech středověkého týpka, co si něco šušní na kole, jednoduché substituce a tak podobně. NEBUDE to nic chytrého, bude to překomplikovaná blbost, aniž by k tomu měl důvod, ala vyberu z prvního sloupečku a ze třetího, protože mám rád prvočísla.“
+- „Hlavně to bude všechno dané tou geometrií a grafikou.“ Střed definuje přechody stavu; ptát se, kde přechod něco ovlivní a proč řada opakuje tutéž abecedu čtyřikrát.
+- „To, co popisuješ [šev], je, že někde je nějaká ne úplně deterministická tabulka, a já říkám, že to kolo je ta tabulka.“
+- „Spousta těch tabulek a pravidel se dá vzít tak, že se podíváš na to, co vychází ve statistice, a pak to budeš hledat na kole.“
+- „Jen hledat, jestli někde něco sedí, protože strašně moc toho sedět nebude a korelaci mít nebude.“
+
+### Co nedělat (dělala jsem to já)
+
+1. **Nezačínat statistikou.** Noc měření (23 teorií, permutační nuly, pět recenzí) skončila větou „nevíme nic“. Chtěl, aby si někdo s kolem hrál rukou.
+2. **Nehledat, kde na kole leží celé slovo.** Body 1 až 10 níž jsou sbírané takhle a jsou k užitku jen jako materiál.
+3. **Nemyslet v informacích, entropii a elegantních postupech.** Pravidlo nemusí mít důvod. „Ob jedno“, „z prvního a třetího prstence“, „sedmnáctý“ jsou správný druh nápadu.
+4. **Nezahazovat stopu, protože byla vybraná až po prohlédnutí.** Svévolné pravidlo se jinak najít nedá. Zapsat ji jako kandidáta a zkusit na dalším materiálu.
+5. **Nepočítat za shodu cokoli.** Dva společné glyfy s dlouhým nápisem vysvětlí každé slovo. Shoda je celá položka kola, nebo pravidlo, které se opakuje.
+6. **Nevybírat dva hezké případy.** `dol` pod `f` a `dal` pod `169` jsem mu ukázala dřív, než jsem to prošla přes všech 32 řádků (7 ze 71, bez vlivu znaku asi 6). Vždy říct, z kolika.
+7. **Nevymýšlet postup, který se nedá udělat prstem,** a nepřevádět text do abecedy, která není abecedou textu (řada má číslované znaky).
+8. **Nemluvit o tom, co kde je nebo není v dokumentech.** Zajímá ho, co je na kole. Výsledek patří na tuhle stránku.
+9. **Obrázek, ne tabulka úhlů.** Každé pozorování nakreslit na kolo, na sken s přepisem (vzor `scripts/f57v_seam_figure.py`), a jeden příklad projít krok za krokem.
+10. **Na otázku odpovědět nejdřív jedním slovem.** Otázka není pokyn k práci. Když opraví směr, neobhajovat předchozí.
+
+### Metoda, kterou chce
+
+Vzít pravidelnost textu, která je změřená, napsat ji jako tabulku „co za čím“, a hledat tu tabulku na kole. Způsoby, jak kolo číst, zkoušet všechny: sousedé po směru hodin, ob jedno, na jednom paprsku přes prstence, protějšek přes osu čtvrtiny, totéž místo v sousední a protější čtvrtině, po paprsku středu ven a dovnitř, pozpátku.
+
+Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FAKTA.md`):
+
+- **Šev:** poslední znak slova → první znak dalšího (C16, D6). Tabulka i s kolem je [tady](#je-kolo-tabulka-svu); chybí v ní `y` → `q` a `n` → `ch`.
+- **Znak navíc na začátku řádku** (A21, A23): před `ch` stojí `y` ve 40 % a `d` ve 33 %, před `o` `s` v 58 %, před `sh` `d` v 51 %. To je hotová tabulka znak × začátek slova.
+- **První řádek odstavce:** znak navíc je `p` (182), `t` (94), `k` (34), `f` (14); `p` a `f` stojí tam, kde jinde `k` a `t`.
+- **Konec řádku** (A28): konce `am`, `m`, `ry`, `ly`; záměna `m` za `r` a `l`, sejmutí `oly` → `ol`, `ary` → `ar`.
+- **Vysoký znak po konci slova** (D18): po `-l` ho další slovo dostane méně často, po `-n` a `-y` častěji.
+- **Volné tvary:** `k`/`t`, `p`/`f`, `ch`/`sh`, `ain`/`aiin`.
+- **Které začátky jdou s kterými jádry a koncovkami** (přechody částí po rukách: `docs/pozorovani/spojeni_prechody.md`).
+
+### Podezření, která jsou na stole
+
+1. **Kolo jako tabulka švu.** Sousedé po směru hodin jsou silné švy textu, jinými směry ne ([oddíl a obrázek](#je-kolo-tabulka-svu)). Otevřené: odkud se bere `q-` a `ch-`, které na kole nejsou.
+2. **Osa čtvrtiny a protějšky.** `k` a `t` souměrně kolem devátého místa, na ose `f` nebo `p` podle půlky kola ([Geometrie kola](#geometrie-kola)). Otevřené: chová se v textu `k` proti `t` a `p` proti `f` jako přepínač?
+3. **Střed jako přechody.** Dva paprsky míří na `d`, proti sobě; paprsky jsou psané od středu ven, takže dovnitř se čtou pozpátku; `raral` je `aralarar` pozpátku ([bod 6](#kde-neco-sedi)).
+4. **Čtvrtý prstenec čtený ob jedno místo říká šev ruky 1,** která kolo psala ([teorie 2](#teorie-2-sev-jako-pootoceni-prstencu)). Je to svévolné pravidlo správného druhu a zůstalo nedotažené.
+5. **Kolo jako tabulka 17 × 4:** znak řady dá, co pod ním stojí, čtvrtina je stav. `doly` vyjde celé ze znaků `t` a `x`, `dary` až na koncovku ze `169` ([Přepisovací pravidla](#prepisovaci-pravidla)).
+6. **List f66r:** v osmi slovech z patnácti je znak přímo písmenem slova; `x` jde s `ol` ve všech třech svých slovech a jinde `ol` není; u `sals` a `saly` jsou znaky obě souhlásky kolem `al`. Nedá se `a` s `r` nebo `l` a `q`.
+7. **Rodiny slov bydlí ve výsecích:** `-ary` na 80° až 106°, `yk-` na 30° až 57°, `qo-` na 221° až 233° ([body 2, 6 a 10](#kde-neco-sedi)).
+8. **Kudy vstupuje text.** Nevím. Řada má 17 míst a latinská abeceda 17 souhlásek ([Geometrie kola](#geometrie-kola)); je to hádání.
+
+Co už nevyšlo a nemá smysl opakovat stejně: znaky jako nastavení kola a slovo na jednom paprsku; převod řádku písmeno po písmenu přes čtvrtý prstenec; znak řádku jako výběr položek kola v řádku ([Řádky listu přes kolo](#radky-listu-pres-kolo)); poloha, do které by kolo zapadlo ([Co ukázalo točení](#co-ukazalo-toceni)).
+
+### Čím pracovat
+
+- **Virtuální kolo** `scripts/f57v_virtual_wheel.py`: prstence a střed se otáčejí zvlášť; kroky `align`, `ray`, `same`, `word`, `clicks`, `settings`, `show` ([Tahák](#tahak)). Stejné natočení jde nastavit v [otočném kole v prohlížeči](tools/f57v_kolo.md).
+- **Narovnané čtvrtiny** `images/teorie/f57v_ctvrtina_1.jpg` až `4`: co je na kole na jednom paprsku, stojí tam nad sebou. Na nich je geometrie vidět nejlíp.
+- **Patnáct dvojic f66r** po částech: `scripts/f66r_rewrite_rules.py`; řádky listu: `scripts/f66r_line_decoding.py`; šev: `scripts/f57v_seam_on_wheel.py`.
+- Provoz (jak se skripty pouští, kam se co zapisuje, commit a push, souběh relací přes `RELACE.md`) je ve skillu `voynich`.
+
+### Jak odevzdávat
+
+Každý nález na tuhle stránku, do kapitoly [Hra s písmenky](#hra-s-pismenky): jedna věta, obrázek na kole s přepisem, jeden příklad krok za krokem, a hned pod tím, kde to nesedí a z kolika pokusů to je. Kandidáty na pravidla připisovat do tabulky v [Přepisovacích pravidlech](#prepisovaci-pravidla). Úspěch je postup, který sedí na dvou nezávislých věcech naráz, třeba na švu textu a na dvojicích listu f66r.
+
+Když se práce dělí mezi víc agentů: jeden agent jedna pravidelnost textu, každý má vlastní skript, výpis a poznámky v `docs/pozorovani/`; na tuhle stránku píše jen jeden.
+
 ## Kde to stojí (8. 10. ráno)
 
 Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií, osm měření od agentů, pět nezávislých recenzí. Recenze postupně srazily i to, co ráno vypadalo jako nález. Tohle je, co zbylo.
@@ -178,6 +250,26 @@ Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou d
 - Text napsaný do kruhu písařem, který píše se švem, ukáže šev po směru hodin sám, bez jakékoli tabulky. Rozhodly by značky, které nejsou slova, a právě u nich (`o` `l`, `o` `r`, `r` `a`, `l` `k`, `d` `y`) jsou to zároveň dvojice běžné uvnitř slov (I74).
 - Postup „najdi znak na prstenci a jdi o krok dál“ se na textu měřil v noci a u rukou 2, 3 a 5 vidět není (I75, I80); u ruky 1 je textu málo.
 - Proti stejně velkému kolu s položkami rozdanými znovu jsem to neporovnávala; je to pohled, ne test.
+
+### Geometrie kola
+
+> !! **RemoteFox, 8. 10. večer:** „Hlavně to bude všechno dané tou geometrií a grafikou. Ten prostředek definuje stav přechodu: kde tam používáme přechody ke stavu? Kde můžeš chtít přejít z jednoho stavu do druhého a bude to něco ovlivňovat? Asi někde v kořenech? Vyber písmeno z 2. sloupce, najdi protějšek na druhé straně v tomhle kvadrantu? Kde ty přechody dávají smysl? Proč tam vůbec jsou, když 2. kolo opakuje tu samou abecedu 4×? Něco se možná čte někdy pozpátku?“ A k tomu: „Někde tam musí vstupovat text. Dejme tomu `aqua`, jak to tam dostanu?“
+
+![Kolo f57v: hranice čtvrtin řady, osa na devátém místě, protějšky přes osu a paprsky středu](images/teorie/f57v_geometrie_ctvrtin.jpg)
+
+Co je na kole vidět (obrázek dělá `scripts/f57v_geometry_figure.py`, výpis `data/f57v_geometry_figure_run.txt`):
+
+- **Proč čtyřikrát stejná abeceda.** Řada je ve všech čtyřech čtvrtinách stejná, ale pod každým znakem stojí v každé čtvrtině něco jiného ([tabulka 17 × 4](#prepisovaci-pravidla)). Abeceda je jedna, výstupy čtyři, a čtvrtina říká, který platí. Přechod je změna tabulky.
+- **Kde se přechází.** Střed to kreslí dvojím způsobem. Nápisy psané obloukem leží na hranicích čtvrtin: k sousedovi se přechází na konci abecedy, mezi `172` a `o`. Nápisy psané paprskem míří na určité místo řady: `aralarar` na třetí místo druhé čtvrtiny, `d`, a `ocfhor okear` na totéž místo čtvrté čtvrtiny, naproti. `okeely` míří na první místo třetí čtvrtiny, hned za hranici, `arkaldy` mezi čtvrté a páté místo první čtvrtiny.
+- **Protějšek v kvadrantu.** Sedmnáct míst má prostředek, deváté místo, a kolem něj stojí znaky souměrně: `k` a `t` (sedmé a jedenácté místo), `d` a `y` (třetí a patnácté), `o` a `172` (první a sedmnácté), dál `l` a `c`, `r` a `171`, `v` a `170`, `x` a `r`, `m` a `169`.
+- **Na ose stojí `f` v první a druhé čtvrtině a `p` ve třetí a čtvrté.** Je to jediné místo řady, které se mezi čtvrtinami liší.
+- **`k` s `t` a `p` s `f` jsou v textu právě ty dvojice, které se střídají bez viditelného pravidla.** Na kole je první dvojice souměrná kolem osy a druhá stojí na ose a dělí kolo na půlky.
+- **Čtení pozpátku.** Všechny čtyři paprsky středu jsou psané od středu ven (ověřeno na skenu). Kdo jde po paprsku od okraje ke středu, čte je pozpátku, a `aralarar` pozpátku začíná `raral`, slovem sloupce se znakem `d`, na který ten paprsek míří ([bod 6](#kde-neco-sedi)).
+
+Moje hádání, ne pozorování:
+
+- První řádek odstavce píše `p` nebo `f` tam, kde ostatní řádky píšou `k` nebo `t`. Na kole by to bylo „vezmi znak z osy místo jednoho z jeho dvou protějšků“. To by bylo místo, kde přechod stavu dává smysl a je v textu vidět.
+- **Kudy vstupuje text.** Nevím. Převod jde jen směrem z řady dovnitř (jen na prstencích jsou písmena textu), takže vstup by byla řada. Latinská abeceda o 23 písmenech má 17 souhlásek (`b c d f g h k l m n p q r s t x z`) a řada má 17 míst; samohlásku by pak vybíralo něco, co má čtyři nebo pět hodnot, třeba čtvrtina. `aqua` by bylo `a`, pak `q` v té čtvrtině, která patří `u`, a `a`. Proti tomu: `r` stojí v řadě dvakrát, různých znaků je šestnáct.
 
 ### Tahák
 
@@ -635,3 +727,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **19:56** Řádky listu přes kolo ([oddíl](#radky-listu-pres-kolo)), zadání RemoteFox: znaky jako nastavení, slova řádku po částech. Tři pokusy, žádný nedal postup: převod písmeno po písmenu dává nečitelné znaky řady; kolo čtené zevnitř ven dá celý rám slova jen u `doly` (`x` → `d`, `t` → `y`, zbude `ol`) a `rary`; znak řádku nevybírá položky kola v řádku (7 ze 71, čekalo by se asi 6).
 - **20:07** [Je kolo tabulka švu?](#je-kolo-tabulka-svu) Tvrzení RemoteFox: šev je stopa ne úplně deterministické tabulky a tou tabulkou je kolo. Čtyři nejsilnější švy textu stojí na kole jako sousedé a jde to jen po obvodu po směru hodin (14 silných a 11 proti z 92; proti směru 6 a 24, po paprsku 4 a 23). Chybí `q-` a `ch-`: nejčastější šev `y` → `q` na kole není. Pohled, ne test.
 - **20:11** K oddílu o švu obrázek (chtěl RemoteFox: „ukaž to graficky na tom kole na examplech“): sousední položky kola, které jsou silný šev textu, barevně na skenu, s příkladem dvou slov z textu ke každému.
+- **22:24** Nahoře [Zadání pro další model](#zadani-pro-dalsi-model): co se hledá, jak u toho myslet slovy RemoteFox, co jsem dělala špatně, metoda (pravidelnost ze statistiky hledat na kole) a osm podezření. V kapitole nový oddíl [Geometrie kola](#geometrie-kola) s obrázkem: čtvrtiny, osa na devátém místě (`f` nebo `p`), protějšky `k` a `t`, `d` a `y`, paprsky středu psané od středu ven.

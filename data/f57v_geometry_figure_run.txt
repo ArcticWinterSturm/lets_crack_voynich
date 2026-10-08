@@ -1,0 +1,39 @@
+### Řada: místo, znak a jeho protějšek přes deváté místo
+
+| místo | znak | protějšek | místo protějšku |
+|---|---|---|---|
+| 1 | `o` | `172` | 17 |
+| 2 | `l` | `c` | 16 |
+| 3 | `d` | `y` | 15 |
+| 4 | `r` | `171` | 14 |
+| 5 | `v` | `170` | 13 |
+| 6 | `x` | `r` | 12 |
+| 7 | `k` | `t` | 11 |
+| 8 | `m` | `169v` | 10 |
+| 9 | `f` | osa |  |
+| 10 | `169v` | `m` | 8 |
+| 11 | `t` | `k` | 7 |
+| 12 | `r` | `x` | 6 |
+| 13 | `170` | `v` | 5 |
+| 14 | `171` | `r` | 4 |
+| 15 | `y` | `d` | 3 |
+| 16 | `c` | `l` | 2 |
+| 17 | `172` | `o` | 1 |
+
+### Deváté místo po čtvrtinách
+
+| čtvrtina | znak | úhel |
+|---|---|---|
+| 1 | `f` | 350° |
+| 2 | `f` | 85° |
+| 3 | `p` | 175° |
+| 4 | `p` | 255° |
+
+### Paprsky středu a místo řady, kam míří
+
+| nápis | směr | místo řady |
+|---|---|---|
+| `aralarar` | 57.2° | 3. místo 2. čtvrtiny, d |
+| `okeely` | 134.6° | 1. místo 3. čtvrtiny, o |
+| `ocfhor okear` | 225.5° | 2. místo 4. čtvrtiny, l, 3. místo 4. čtvrtiny, d |
+| `arkaldy` | 327.2° | 4. místo 1. čtvrtiny, r, 5. místo 1. čtvrtiny, v |

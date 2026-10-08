@@ -4388,3 +4388,12 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - konečný stav: 227 listů na 200 skenech; řádky má 167 listů a 3 424 lokusů z 4 130 (64 listů hledač sám, 103 s ruční opravou); neprošel `f75r` (53 lokusů); nehledáno 59 listů se 653 lokusy (31 víc listů na snímku, 20 bez odstavců, 6 sloupce, 2 kruh).
 - subagenti na levnějším modelu: asi 1,33 milionu tokenů (první průchod 1,03, druhý 0,30). Celé listy jsem po ruční opravě viděla u `f10r`, `f40r`, `f39v`, `f112r`, `f14r`, `f9r`, `f22v`, `f34r`, `f15r`, `f58v`.
 - → řádky nad skenem má 83 % odstavcového textu; párování s přepisem hlídají kontroly, úplnost rámečků kolem kreseb jen zkouška šířkou, která nevidí výpadek menší než pětina řádku.
+
+### Hra s písmenky: geometrie kola a zadání pro další model (`scripts/f57v_geometry_figure.py`, `data/f57v_geometry_figure_run.txt`; hlavní relace 8. 10. 2026 pozdě večer, na pokyn RemoteFox)
+
+- RemoteFox: „hlavně to bude všechno dané tou geometrií a grafikou. Ten prostředek definuje stav přechodu … vyber písmeno z 2. sloupce, najdi protějšek na druhé straně v tomhle kvadrantu? … proč tam vůbec jsou, když 2. kolo opakuje tu samou abecedu 4×? Něco se možná čte někdy pozpátku?“; „někde tam musí vstupovat text. Dejme tomu aqua, jak to tam dostanu?“; „napiš někam to zadání pro další model … sepiš ty podezření a celý to zadání, jak se má AI chovat, aby nedělala to, co jsi dělala ty“; „tohle sepisuj na tu stránku“
+- řada, místa 1 až 17: `o l d r v x k m f 169v t r 170 171 y c 172`; protějšky přes deváté místo: `o` a `172`, `l` a `c`, `d` a `y`, `r` a `171`, `v` a `170`, `x` a `r`, `k` a `t`, `m` a `169v`
+- deváté místo: 1. čtvrtina `f` (350°), 2. `f` (85°), 3. `p` (175°), 4. `p` (255°)
+- paprsky středu: `aralarar` 57,2°, 3. místo 2. čtvrtiny, `d`; `okeely` 134,6°, 1. místo 3. čtvrtiny, `o`; `ocfhor okear` 225,5°, 2. a 3. místo 4. čtvrtiny, `l` a `d`; `arkaldy` 327,2°, 4. a 5. místo 1. čtvrtiny, `r` a `v`
+- směr psaní paprsků: všechny čtyři od středu ven (prohlédnuto na výřezech skenu natočených paprskem doprava)
+- → oddíl „Geometrie kola“ s obrázkem `images/teorie/f57v_geometrie_ctvrtin.jpg` a nahoře na stránce „Zadání pro další model“; řádek FAKTA žádný
