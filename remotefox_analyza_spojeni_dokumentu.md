@@ -43,6 +43,79 @@ Jiný způsob práce než měření na téhle stránce. Zadání RemoteFox (8. 1
 
 Tady se nic neměří a nic nerozhoduje. Sbírají se místa, kde něco sedí, a hypotézy o tom, jak by se kolo používalo rukou. Že pravidlo neplatí pro všech patnáct slov sloupce, tu nevadí.
 
+### Přepisovací pravidla
+
+> !! **RemoteFox, 8. 10. večer, oprava směru:** „Nečekej, že z toho vypadne celé to slovo. Nehledám generátor, hledám šifrovací a dešifrovací pomůcku. Minimálně čekám, že tam budou ty rewrite rules, ne jen že někde na kole najdeš to slovo. Máš to dělit po částech slov, prefix, kořen, suffix, a kontrolovat, jestli třeba pár prefix a suffix neodpovídá nějakému rewrite rule, na který něco míří. Musíš počítat, že do toho pořád někde leze cleantext, nebo že z ciphertextu padá cleantext.“
+
+Patnáct dvojic listu f66r (slovo sloupce a znaky vedle něj) tu beru jako patnáct příkladů použití pomůcky: znaky jsou jedna strana, slovo druhá. Znaky jedné skupiny stojí na listu pod sebou, takže jejich pořadí proti písmenům slova nic neříká. Výpis je `data/f66r_rewrite_rules_run.txt`, dělá ho `scripts/f66r_rewrite_rules.py`. Body 1 až 10 níž jsem sbírala jako „kde slovo na kole leží“; odsud se z nich bere jen to, co jde říct jako pravidlo.
+
+**Co prosakuje.** V osmi slovech z patnácti je aspoň jeden znak přímo písmenem slova, v devátém jeho příbuzným:
+
+| znak | ve slově je jako | slova |
+|---|---|---|
+| `y` | koncovka `-y` | `rary`, `saly`, `fary` |
+| `s` a `sh` (jako `s`) | `s` na začátku a v jádru | `sals` (oba znaky), `saly` (`sh`) |
+| `f` | poslední písmeno | `salf` |
+| `o` | `o` v začátku `qo-` | `qor`, `qolsa` |
+| `s` | `s` v jádru | `qotesy` |
+| `t` (jako `k`) | `k` v jádru | `qokal` |
+
+U `sals` a `saly` jsou znaky právě obě souhlásky slova a mezi ně je vloženo `al`: (`s`, `sh`) dá `s` + `al` + `s`, (`sh`, `y`) dá `s` + `al` + `y`.
+
+**Pravidlo, které se opakuje: `x` a `ol`.** Znak `x` stojí u tří slov, `ykeol`, `doly` a `qolsa`. Všechna tři mají `ol` a žádné jiné slovo sloupce `ol` nemá. Na kole `x` a `ol` proti sobě nikde nestojí.
+
+**Kolo jako tabulka pravidel.** Řada má sedmnáct znaků čtyřikrát dokola a pod týmž znakem stojí v každé čtvrtině něco jiného. To je tvar tabulky se stavem: znak řady dá to, co je na jeho paprsku, a čtvrtina je stav. V tabulce jsou položky prvního, třetího a čtvrtého prstence a nápis středu, který tím směrem míří.
+
+| místo | znak řady | 1. čtvrtina | 2. čtvrtina | 3. čtvrtina | 4. čtvrtina |
+|---|---|---|---|---|---|
+| 1 | `o` | `v` `daiin` | `rkedam` `k` | `dkals` `eeety` `s` `okeely` | `otodal` |
+| 2 | `l` | `saly` `daiin` `l` | `rkedam` `dkedar` | `dkals` `eeety` | `qokar` `otodal` `ocfhor okear` |
+| 3 | `d` | `saly` `otey` | `sh` `dkedar` `x` `aralarar` | `oty` `x` `d` | `qokar` `dal` `ocfhor okear` |
+| 4 | `r` | `soeos` `otey` `r` `arkaldy` | `dkedar` `l` | `pchchy` `x` `y` | `qokar` `sheky` |
+| 5 | `v` | `soeos` `ofchey` `m` `arkaldy` | `ofol` | `pchchy` `deeodal` `y` | `okal` `172` `sheky` |
+| 6 | `x` | `vs` `ofchey` | `sar` `yf` `r` | `a` `deeodal` | `sheky` |
+| 7 | `k` | `ar` `ofchey` `aiin` | `171` | `r` `deeodal` `dar` | `okal` `daiin` |
+| 8 | `m` | `okees` `shes` `aiin` | `ddal` `aros` `171` | `opaiin` `dar` | `d` `daiin` |
+| 9 | `f` / `p` | `okees` `o` `shes` | `ddal` `aros` `171` | `vo` `teodar` | `o` `l` `oteeody` |
+| 10 | `169v` | `d` `o` | `yty` `s` `ar` | `dal` `teodar` | `shkeal` `aiin` `oteeody` |
+| 11 | `t` | `soefchees` `d` `170` | `s` `y` | `karody` `tchor` `teodar` | `shkeal` `oteeody` |
+| 12 | `r` | `l` `g` `okeeod` `c` | `s` `y` `o` | `karody` `tchor` `teodar` | `dydas` `otal` `x` |
+| 13 | `170` | `sos` `okeeod` `f` | `daiir` `chedaiin` `r` | `v` `tchor` `teodar` | `dydas` |
+| 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `a` | `r` `sh` | `o` `k` `daro` `s` `l` |
+| 15 | `y` | `o` `y` | `t` | `okeey` `otodal` | `sher` |
+| 16 | `c` | `defo` `lkeeol` `l` | `dshdy` `k` `l` | `kedar` `otodal` | `sher` `v` |
+| 17 | `172` | `o` `lkeeol` | `eeety` `l` | `daram` `kedar` `otodal` | `saiin` `o` |
+
+**Jeden příklad krok za krokem: `doly`, znaky `x` a `t`.**
+
+1. Slovo po částech: začátek `d`, jádro `ol`, koncovka `y`.
+2. Znak `t` je jedenácté místo řady. V první čtvrtině pod ním stojí `d`, ve druhé `y`.
+3. Znak `x` dává `ol` (pravidlo výš).
+4. `d` + `ol` + `y`. Začátek a koncovka jsou z jednoho znaku ve dvou čtvrtinách, jádro z druhého znaku, a nezbude nic.
+
+**Totéž u `dary`, znaky `f` a `169`.** `169` je desáté místo řady, hned před `t`. V první čtvrtině pod ním stojí `d`, ve druhé `ar`. To je začátek a jádro; zbude koncovka `y`, kterou `f` nedá. Stojí o místo dál, pod `t` druhé čtvrtiny, totéž `y` jako u `doly`.
+
+```
+          1. čtvrtina        2. čtvrtina
+řada      169     t          169     t
+pod tím   d       d          ar      y
+```
+
+**Kandidáti na pravidla.**
+
+| č. | pravidlo | kde sedí | kde ne |
+|---|---|---|---|
+| P1 | **Znak projde beze změny.** | `y`, `s`, `f`, `o`, `sh` jako `s`; osm slov | – |
+| P2 | **`x` dá `ol`.** | `ykeol`, `doly`, `qolsa`; jinde `ol` není | na kole proti sobě nestojí |
+| P3 | **`t` dá `d` v první čtvrtině a `y` ve druhé.** | `doly` | `qokal` (`r` `t`) nemá `d` ani `y` |
+| P4 | **`169` dá `d` v první čtvrtině a `ar` ve druhé.** | `dary` | jiné slovo se `169` není |
+| P5 | **`c` dá `k` a `l` (druhá čtvrtina).** | `ykaly` | jiné slovo s `c` není; `y` a `a` nedá nic |
+| P6 | **Dvě souhlásky dají souhlásku + `al` + souhlásku.** | `sals`, `saly` | `salf` (`f` `f`) jen napůl |
+
+**Co pravidla nedají.** Po odečtení toho, co prosáklo a co dá P2 až P5, zbude u `sals` a `saly` jen `al`, u `rary` a `fary` `rar` a `far`, u `salf` `s` a `a`, u slov na `qo-` vždy `q` a u `raral` všechno. Tedy hlavně `a` s `r` nebo `l` a `q`: to by v pomůcce byla část, kterou přidává pravidlo, ne znak. Odkud se bere, nevím.
+
+**Jak moc tomu věřit.** Patnáct dvojic je málo a P3 až P5 stojí každé na jednom slově. Položky o jednom písmeni (`o`, `l`, `s`, `y`, `a`) stojí pod kdejakým znakem, takže shodu jednoho písmene dá i náhoda; proto počítám jen `doly`, `dary` a `ykaly`, kde pravidlo dá víc. První verze, která brala jako shodu už dva společné glyfy s dlouhým nápisem, dala skoro každé slovo celé a neříkala nic.
+
 ### Tahák
 
 Pro každé slovo sloupce f66r a každý znak vedle něj: kde na kole ten znak stojí sám, co má na svém prstenci vlevo a vpravo, a co stojí na stejném paprsku na ostatních prstencích. Celý tahák je ve výpisu `data/f66r_letter_play_run.txt`, dělá ho `scripts/f66r_letter_play.py`. Úhly jsou středy položek, po směru hodin; „řada“ je druhý prstenec, řada sedmnácti znaků čtyřikrát dokola.
@@ -495,3 +568,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **09:16** Pátá nezávislá recenze (měření mezer; [soubor](docs/pozorovani/spojeni_recenze_5.md)). „`sal` je jeden kus“ neplatí: 9 bodů byla vzdálenost ke špičce tahu `l`, ve výšce těl písmen jsou obě mezery na stejné hraně. U značek ve skupinách neplatí výjimky `l g` a `f o`; hlavní věta je „mezi písmeny a položkami, blíž k položkám“. Opraveno. Končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.
 - **17:13** Nová kapitola [Hra s písmenky](#hra-s-pismenky) nahoře: místa, kde znaky vedle slova sloupce a kusy toho slova stojí na kole u sebe, a první tři hypotézy, jak by se to dělalo rukou. Nic se v ní neměří. Čtení začátku prvního prstence je od dneška `saly` (rozhodnutí RemoteFox, zapsala jiná relace).
 - **19:29** Hra s písmenky, druhé kolo: [virtuální kolo](#tahak) (`scripts/f57v_virtual_wheel.py`), se kterým se dá točit, a do hry vzatý střed kola. Dva nápisy středu míří na znak `d` řady a všechna čtyři slova sloupce se znakem `d` stojí u nich; `raral` je `aralarar` pozpátku; tři znaky slova `ykeol` jsou na jednom paprsku. Znaky jako nastavení kola nefungují. Body 6 až 10, hypotézy H4 a H5.
+- **19:40** Oprava směru od RemoteFox: nehledá se generátor ani místo, kde slovo na kole leží, ale šifrovací pomůcka a její přepisovací pravidla. Nový oddíl [Přepisovací pravidla](#prepisovaci-pravidla): co ze znaků prosakuje do slova (osm slov z patnácti), pravidlo `x` dá `ol` (tři slova ze tří a jinde ne), kolo jako tabulka 17 znaků krát 4 čtvrtiny, a `doly` složené celé ze znaků `t` (`d` v první čtvrtině, `y` ve druhé) a `x`.

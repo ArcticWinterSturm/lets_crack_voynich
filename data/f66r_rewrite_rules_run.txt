@@ -1,0 +1,99 @@
+### Slova po částech a znaky vedle nich
+
+| slovo | začátek | jádro | koncovka | znaky | znak je ve slově | znak má ve slově příbuzného | znaky, které ve slově nejsou | písmena slova bez znaku |
+|---|---|---|---|---|---|---|---|---|
+| `rary` | – | `rar` | `y` | `y` `o` | `y` (koncovka) | – | `o` | `r` `a` `r` |
+| `sals` | `s` | `als` | – | `s` `sh` | `s` (začátek, jádro) | `sh` jako `s` (začátek), `sh` jako `s` (jádro) | – | `a` `l` |
+| `qor` | `qo` | – | `r` | `y` `d` `o` | `o` (začátek) | – | `y` `d` | `q` `r` |
+| `dary` | `d` | `ar` | `y` | `f` `169` | – | – | `f` `169` | `d` `a` `r` `y` |
+| `ykeol` | `y` | `ke` | `ol` | `x` `air` `d` | – | – | `x` `air` `d` | `y` `k` `e` `o` `l` |
+| `saly` | `s` | `al` | `y` | `sh` `y` | `y` (koncovka) | `sh` jako `s` (začátek) | – | `a` `l` |
+| `salf` | `s` | `alf` | – | `f` `f` | `f` (jádro) | – | – | `s` `a` `l` |
+| `fary` | – | `far` | `y` | `y` `o` | `y` (koncovka) | – | `o` | `f` `a` `r` |
+| `qotesy` | `qo` | `tes` | `y` | `d` `s` `f` | `s` (jádro) | – | `d` `f` | `q` `o` `t` `e` `y` |
+| `ykaly` | `y` | `kal` | `y` | `c` `172` | – | – | `c` `172` | `y` `k` `a` `l` `y` |
+| `doly` | `d` | `ol` | `y` | `x` `t` | – | – | `x` `t` | `d` `o` `l` `y` |
+| `saiin` | `s` | – | `aiin` | `o` `195` `l` | – | – | `o` `195` `l` | `s` `a` `ii` `n` |
+| `qokal` | `qo` | `k` | `al` | `r` `t` | – | `t` jako `k` (jádro) | `r` | `q` `o` `a` `l` |
+| `qolsa` | `qo` | `lsa` | – | `o` `x` `p` | `o` (začátek) | – | `x` `p` | `q` `l` `s` `a` |
+| `raral` | – | `rar` | `al` | `d` | – | – | `d` | `r` `a` `r` `a` `l` |
+
+### Co mají společného slova, u kterých stojí stejný znak
+
+| znak | slova | kus, který mají všechna | v kolika z ostatních slov ten kus je |
+|---|---|---|---|
+| `y` | `rary` `qor` `saly` `fary` | – |  |
+| `o` | `rary` `qor` `fary` `saiin` `qolsa` | – |  |
+| `s` | `sals` `qotesy` | `s` | 4 z 13 |
+| `sh` | `sals` `saly` | `sal` | 1 z 13 |
+| `d` | `qor` `ykeol` `qotesy` `raral` | – |  |
+| `f` | `dary` `salf` `qotesy` | – |  |
+| `x` | `ykeol` `doly` `qolsa` | `ol` | 0 z 12 |
+| `t` | `doly` `qokal` | `o` | 4 z 13 |
+| `t` | `doly` `qokal` | `l` | 7 z 13 |
+
+### Co mají společného znaky u slov se stejnou částí
+
+| část | jaká | slova | znaky, které mají všechna | v kolika z ostatních slov ten znak je |
+|---|---|---|---|---|
+| začátek | žádná | `rary` `fary` `raral` | – |  |
+| začátek | `s` | `sals` `saly` `salf` `saiin` | – |  |
+| začátek | `qo` | `qor` `qotesy` `qokal` `qolsa` | – |  |
+| začátek | `d` | `dary` `doly` | – |  |
+| začátek | `y` | `ykeol` `ykaly` | – |  |
+| jádro | `rar` | `rary` `raral` | – |  |
+| jádro | žádná | `qor` `saiin` | `o` | 3 z 13 |
+| koncovka | `y` | `rary` `dary` `saly` `fary` `qotesy` `ykaly` `doly` | – |  |
+| koncovka | žádná | `sals` `salf` `qolsa` | – |  |
+| koncovka | `al` | `qokal` `raral` | – |  |
+
+### Kolo jako tabulka: co stojí na paprsku znaku řady, po čtvrtinách
+
+| místo | znak řady | 1. čtvrtina | 2. čtvrtina | 3. čtvrtina | 4. čtvrtina |
+|---|---|---|---|---|---|
+| 1 | `o` | `v` `daiin` | `rkedam` `k` | `dkals` `eeety` `s` `okeely` | `otodal` |
+| 2 | `l` | `saly` `daiin` `l` | `rkedam` `dkedar` | `dkals` `eeety` | `qokar` `otodal` `ocfhor okear` |
+| 3 | `d` | `saly` `otey` | `sh` `dkedar` `x` `aralarar` | `oty` `x` `d` | `qokar` `dal` `ocfhor okear` |
+| 4 | `r` | `soeos` `otey` `r` `arkaldy` | `dkedar` `l` | `pchchy` `x` `y` | `qokar` `sheky` |
+| 5 | `v` | `soeos` `ofchey` `m` `arkaldy` | `ofol` | `pchchy` `deeodal` `y` | `okal` `172` `sheky` |
+| 6 | `x` | `vs` `ofchey` | `sar` `yf` `r` | `a` `deeodal` | `sheky` |
+| 7 | `k` | `ar` `ofchey` `aiin` | `171` | `r` `deeodal` `dar` | `okal` `daiin` |
+| 8 | `m` | `okees` `shes` `aiin` | `ddal` `aros` `171` | `opaiin` `dar` | `d` `daiin` |
+| 9 | `f` / `p` | `okees` `o` `shes` | `ddal` `aros` `171` | `vo` `teodar` | `o` `l` `oteeody` |
+| 10 | `169v` | `d` `o` | `yty` `s` `ar` | `dal` `teodar` | `shkeal` `aiin` `oteeody` |
+| 11 | `t` | `soefchees` `d` `170` | `s` `y` | `karody` `tchor` `teodar` | `shkeal` `oteeody` |
+| 12 | `r` | `l` `g` `okeeod` `c` | `s` `y` `o` | `karody` `tchor` `teodar` | `dydas` `otal` `x` |
+| 13 | `170` | `sos` `okeeod` `f` | `daiir` `chedaiin` `r` | `v` `tchor` `teodar` | `dydas` |
+| 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `a` | `r` `sh` | `o` `k` `daro` `s` `l` |
+| 15 | `y` | `o` `y` | `t` | `okeey` `otodal` | `sher` |
+| 16 | `c` | `defo` `lkeeol` `l` | `dshdy` `k` `l` | `kedar` `otodal` | `sher` `v` |
+| 17 | `172` | `o` `lkeeol` | `eeety` `l` | `daram` `kedar` `otodal` | `saiin` `o` |
+
+### Kolo jako tabulka pravidel: znak řady dá, co pod ním stojí
+
+| slovo | znaky | co dá pravidlo znaku a ve slově to je (čtvrtina řady) | písmena slova, která nedá znak ani pravidlo |
+|---|---|---|---|
+| `rary` | `y` `o` | `y` → `y` (1.) | `r` `a` `r` |
+| `sals` | `s` `sh` | – | `a` `l` |
+| `qor` | `y` `d` `o` | `y` → `o` (1.) | `q` `r` |
+| `dary` | `f` `169` | `169` → `d` (1.); `169` → `ar` (2.) | `y` |
+| `ykeol` | `x` `air` `d` | – | `y` `k` `e` `o` `l` |
+| `saly` | `sh` `y` | `y` → `y` (1.) | `a` `l` |
+| `salf` | `f` `f` | `f` → `l` (4.) | `s` `a` |
+| `fary` | `y` `o` | `y` → `y` (1.) | `f` `a` `r` |
+| `qotesy` | `d` `s` `f` | `f` → `o` (1.); `f` → `o` (4.) | `q` `t` `e` `y` |
+| `ykaly` | `c` `172` | `c` → `l` (1.); `c` → `k` (2.); `c` → `l` (2.); `172` → `l` (2.) | `y` `a` `y` |
+| `doly` | `x` `t` | `t` → `d` (1.); `t` → `y` (2.) | `o` `l` |
+| `saiin` | `o` `195` `l` | `o` → `s` (3.); `195` → `saiin` (4.) | – |
+| `qokal` | `r` `t` | `r` → `l` (1.); `r` → `l` (2.); `r` → `o` (2.) | `q` `a` |
+| `qolsa` | `o` `x` `p` | `o` → `s` (3.); `x` → `a` (3.); `p` → `o` (1.); `p` → `o` (4.); `p` → `l` (4.) | `q` |
+| `raral` | `d` | – | `r` `a` `r` `a` `l` |
+
+### Kde na kole stojí znak a kus proti sobě
+
+Jen pravidla, kde znak jde s kusem ve všech svých slovech a kus není v žádném jiném slově.
+
+**`x` a `ol`**
+
+- nikde
+

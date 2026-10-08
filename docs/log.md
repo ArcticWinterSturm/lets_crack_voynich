@@ -4330,3 +4330,15 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - paprsek 146° (třetí `d` řady): první prstenec `oty`, třetí `x`, čtvrtý `d`, středem oblouk `oparairdly`; paprsek 319° (první `d`): `saly`, `otey`
 - ověřeno na skenu výřezem s čarami na 57°, 135° a 146°: čára 146° projde obloukem, `d`, `x`, `d`; čára 135° padne mezi `172` a `o`; `aralarar` je psané od středu ven
 - → pět nových míst v kapitole „Hra s písmenky“ (body 6 až 10) a hypotézy H4 (znak je místo řady, kam míří nápis středu) a H5 (znaky jako nastavení; nesedí); řádek FAKTA žádný, není to měření; `d` je v řadě čtyřikrát a `raral` v `aralarar` stojí na čtení `?` jako `l`
+
+### Hra s písmenky: přepisovací pravidla z patnácti dvojic f66r (`scripts/f66r_rewrite_rules.py`, `data/f66r_rewrite_rules_run.txt`; hlavní relace 8. 10. 2026 večer, oprava směru od RemoteFox)
+
+- RemoteFox: „nečekej, že z toho vypadne celé to slovo … nehledám generátor, hledám šifrovací/dešifrovací pomůcku“, „minimálně čekám, že tam budou ty rewrite rules“, „dělit po částech slov, prefix, kořen, suffix, a kontrolovat, jestli třeba pár prefix/suffix neodpovídá nějakému rewrite rule, na který něco míří“, „do toho pořád někde leze cleantext, nebo z ciphertextu padá cleantext“
+- nic se neměří; slova dělená `word_parts.split`, skupina znaků brána jako množina (na listu stojí pod sebou)
+- znak je přímo ve slově: `rary` `y`, `sals` `s` (a `sh` jako `s`), `qor` `o`, `saly` `y` (a `sh` jako `s`), `salf` `f`, `fary` `y`, `qotesy` `s`, `qolsa` `o`; příbuzný: `qokal` `t` jako `k`; nic: `dary`, `ykeol`, `ykaly`, `doly`, `saiin`, `raral`
+- kus společný všem slovům znaku a žádnému jinému: `x` → `ol` (`ykeol`, `doly`, `qolsa`; 0 z 12 ostatních); `sh` → `sal` (2 slova; 1 z 13 ostatních); `s` → `s` (4 z 13); `t` → `o`, `l` (4 a 7 z 13); `y`, `o`, `d`, `f` žádný společný kus
+- část slova → společný znak: žádná část (začátek `s`, `qo`, `d`, `y`; koncovka `y`, `al`) nemá znak společný všem svým slovům, kromě slov bez jádra (`qor`, `saiin`: `o`, 3 z 13 ostatních)
+- kolo jako tabulka (znak řady → celé položky na jeho paprsku, po čtvrtinách), co z toho je kusem slova: `dary` `169` → `d` (1.), `ar` (2.), zbude `y`; `doly` `t` → `d` (1.), `y` (2.), zbude `ol` (= `x`); `ykaly` `c` → `k`, `l` (2.), `l` (1.), `172` → `l`, zbude `y a y`; `saiin` `195` → `saiin` (4.); ostatní jen jednopísmenné položky nebo nic
+- `x` a `ol` na kole proti sobě: nikde (položka s `ol` na paprsku `x` ani vedle něj)
+- první verze oddílu (shoda = společný běh dvou glyfů s položkou, i s oblouky středu) vysvětlila skoro každé slovo celé; přepsáno na celé položky bez oblouků
+- → oddíl „Přepisovací pravidla“ v kapitole, kandidáti P1 až P6; řádek FAKTA žádný; P3 až P5 stojí každé na jednom slově
