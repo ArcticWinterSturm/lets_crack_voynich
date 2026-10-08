@@ -23,6 +23,8 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: podoba slov, stejná jádra, stejné začátky a konce; proti paprskům rozdaným znovu mezi slova sloupce. | **ne:** podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75, stejný začátek 12 proti 14,0, stejný konec 18 proti 21,6 (všude 72 až 88 %). Rychlý počet. |
 | 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet. |
 | 8 | **Řádky nesou části slova sloupce, u kterého stojí:** jeho prostředek (`ar`, `al`, `ol`, `or`), první nebo poslední glyf, nebo kus slova. | Šest měr přes všech 266 slov řádků; proti slovům sloupce rozdaným znovu mezi bloky. Nestojí na zarovnání s kolem. | **ne:** prostředek 25 proti 25,5, stejný začátek 24 proti 19,9 (24 %), kus tří glyfů 10 proti 9,5; stejný konec je spíš vzácnější (70 proti 82,2; 7 %). Rychlý počet. |
+| 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `c`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **sedí, na třech případech:** f66r 2 ze 2 (náhodou asi 2 %, s odstavci na `t` 0,2 %), na f49v je jedinečný znak 164 taky druhý znak odstavce; [níž](#teorie-9-a-10-odstavce-listu) |
+| 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** 0,485 proti 0,492 při rozdání řádků. Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,2 %); [níž](#teorie-9-a-10-odstavce-listu) |
 
 ## Teorie 1: co znak dělá s řádky
 
@@ -119,6 +121,25 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **`v` sloupec vynechává i tady:** úsek začíná hned za ním.
 - **První odstavec listu (slova `rary`, `sals`, `qor`) jsou tři položky pod `otodaram`;** druhý odstavec začíná slovem `dary`, jehož položka `k` leží na hranici čtvrtin (44° až 49°, hranice 44,7°). Další zlomy odstavců (u 28°, 13° a 6°) s hranicemi položek třetího prstence nad nimi nesedí líp než náhodou (v průměru 3,3° vedle; rychlý počet).
 
+## Teorie 9 a 10: odstavce listu
+
+List má pět odstavců. Každý začíná slovem s vysokým znakem vpředu a má před sebou svůj kus sloupce znaků:
+
+| odstavec | řádků | první slovo | druhý řádek začíná | znaky před řádky |
+|---|---|---|---|---|
+| 1 | 7 | `pdaiin` | `sair` | `y` `o` `s` `sh` `y` `d` `o` |
+| 2 | 6 | `tocpheey` | `dsholdaiir` | `f` `169` `x` `air` `d` `sh` |
+| 3 | 4 | `pchof` | `dalcheeeky` | `y` `f` `f` `y` |
+| 4 | 3 | `psheody` | `sair,ol` | `d` `s` `f` |
+| 5 | 12 | `todeeey` | `saiir` | `c` `172` `x` `o` `195` `l` `r` `t` `o` `x` `p` `d` |
+
+- **Oba odstavce na `t` mají stejnou hlavičku:** soused z řady, číslovaný znak, `x` (`f 169 x` a `c 172 x`). Odstavce na `p` ji nemají.
+- **Na f49v je to stejně:** jedinečný znak 164 je druhý znak druhého odstavce.
+- **Tři řádky listu začínají na `sair` nebo `saiir` a jsou to druhé řádky odstavců 1, 4 a 5.** Aby tři takové řádky z 32 padly právě na pět druhých řádků, vyjde náhodou ve 0,2 %. V celé knize takhle druhý řádek odstavce jinak začíná jednou z 665.
+- **Odstavce nejsou tatáž věta ve variantách:** stejnolehlé řádky dvou odstavců si nejsou podobnější než jiné dvojice řádků listu (0,485 proti 0,492). Podoba, kterou jsem viděla mezi odstavci 2 a 5 (`tocpheey` a `todeeey`, `shcthy` a `sheocthy`), je mezi dvojicemi řádků běžná (26 %).
+
+Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
+
 ## Deník
 
 - **04:51** Stránka založena. Tři agenti dostávají teorie 1, 2 a 3; každý píše vlastní skript, vlastní výpis a vlastní poznámky do `docs/pozorovani/`. Teorie 4 až 6 dělám sama.
@@ -127,3 +148,4 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **05:25** Kalibrace je zpět: shoda sloupce slov se čtvrtým prstencem je na úrovni náhody (4,3 % náhodných listů; dvě shody stojí na dvojím čtení jednoho háčku). Opraveno ve spisu, v tabulkách měření i na stránce analýzy. Teorie 4 a 5 na ní stojí; šablona sedmi slov na ní nestojí.
 - **05:28** Teorie 8 (řádky nesou části slova sloupce) nevyšla. Čekám na agenty u teorií 1 a 2.
 - **05:35** Teorie 1 je zpět: tabulka „znak → co se stane“ nevychází, řádky téhož znaku si jsou na f66r spíš méně podobné. Zapsáno jako I72. Běží už jen agent na teorii 2.
+- **05:38** Odstavce listu: číslované znaky jsou druhé znaky odstavců na `t`, řádky na `sair` jsou druhé řádky odstavců; „tatáž věta po odstavcích“ nevyšla. Teorie 9 a 10.
