@@ -4319,3 +4319,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - 13 čar do 9 míst kola: celé slovo 3 (`saly` 1. prstenec 316°, `saiin` 1. prstenec 302°, `dary` jako `y dar` 4. prstenec 162°), o písmeno vedle 6 (`rary` a `fary` k `y dar`, `sals` a `salf` k `saly`, `doly` k `d o l` 1. prstenec 252°, `qokal` ke `qokar` 1. prstenec 227°), ze dvou třetin 3 (`qor` k `o r` 4. prstenec 103°, `ykeol` k `lkeeol` 3. prstenec 39°, `qotesy` k `otey` 1. prstenec 117° a 3. prstenec 321°), nic blízkého 3 (`ykaly`, `qolsa`, `raral`).
 - obdélníky slov na listu podle bledšího prahu inkoustu (`PALE`): `rary` má při běžném prahu inkoust jen 96 až 136, při bledším 96 až 214.
 - → obrázek `images/teorie/f66r_slova_cary_na_kolo.jpg` je dole na stránce analýzy kola.
+
+### Hra s písmenky, druhé kolo: virtuální kolo a střed (`scripts/f57v_virtual_wheel.py`, `data/f57v_virtual_wheel_run.txt`; hlavní relace 8. 10. 2026 večer, zadání RemoteFox)
+
+- RemoteFox: „udělej si nějakou virtuální verzi toho kola, abys ho mohla používat a přemýšlet a dělat na něm věci ala srovnám `y` a `f` na 4. kruhu“. Modul drží čtyři prstence v našem čtení a nápisy středu (čtyři paprskem se směrem z `data/f57v_quarters_run.txt`, čtyři obloukem z `f57v_drawing.ALONG`), každý se otáčí zvlášť o stupně po směru hodin; kroky `show`, `find`, `ray`, `turn`, `step`, `align`, `same`, `word`, `clicks`, `settings`
+- nakreslené kolo, `same`: řada a čtvrtý prstenec nesou tentýž znak na `l` 314°, `r` 325°, `y` 30°, `d` 146°; první a čtvrtý prstenec `d` na 355°
+- `clicks`: čtvrtý prstenec proti řadě nejvýš 5 shod (o 13,5°, 105,0°, 118,5°, 122,5°, 185,0°), nakreslený 4; první prstenec nakreslený 0, nejvýš 4; třetí 0, nejvýš 2
+- `settings` (znaky jako nastavení, slovo na jednom paprsku z položek dvou a více prstenců): celé slovo `rary` 3 ze 140, `dary` 2 ze 16, `saiin` 26 z 386 (`s` + `aiin`), ostatních dvanáct slov 0; `raral` nemá dvojici znaků
+- paprsky středu: 57° `aralarar`, pod ním čtvrtý prstenec `x`, třetí `dkedar`, řada `d`, první `sh`; 135° `okeely`, `s`, `eeety`, řada `o` (šev za `172`), `dkals`; 226° `ocfhor okear`, mezera, `dal`, řada `l d`, `qokar`; 327° `arkaldy`, `m`, mezera, řada `r v`, `soeos`
+- paprsek 146° (třetí `d` řady): první prstenec `oty`, třetí `x`, čtvrtý `d`, středem oblouk `oparairdly`; paprsek 319° (první `d`): `saly`, `otey`
+- ověřeno na skenu výřezem s čarami na 57°, 135° a 146°: čára 146° projde obloukem, `d`, `x`, `d`; čára 135° padne mezi `172` a `o`; `aralarar` je psané od středu ven
+- → pět nových míst v kapitole „Hra s písmenky“ (body 6 až 10) a hypotézy H4 (znak je místo řady, kam míří nápis středu) a H5 (znaky jako nastavení; nesedí); řádek FAKTA žádný, není to měření; `d` je v řadě čtyřikrát a `raral` v `aralarar` stojí na čtení `?` jako `l`
