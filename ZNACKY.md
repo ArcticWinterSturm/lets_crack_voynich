@@ -2246,6 +2246,31 @@ Meze: text jsou odstavce bez f57v, f66r a bez prvního řádku odstavce; ruka 5 
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
+#### Je šev pootočení prstenců skutečného kola?
+
+Teorie 2 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md), slovy RemoteFox (8. 10. 2026): „koukej, co se stane, když najdeš ty písmena v tom kole … a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova.“ Změřil agent; výpis jsem prošla. Rodina pravidel: vstup (poslední glyf předchozího slova, první glyf řádku, znak sloupce na f66r nebo f49v, položka čtvrtého prstence) se najde na prstenci, výstup (první nebo poslední glyf slova, začátek, koncovka) je to, co stojí o pevný počet míst dál, nebo na druhém prstenci po pootočení; se stavem i bez. 22 594 pravidel krát vztahů na každém z 30 textů (ruce 1, 2, 3, 5 a dohromady × šest podob), 35 řádků tabulky a 1 050 políček; k tomu oba listy se sloupcem znaků. Proti starším zkouškám (I43, I36) je nové skutečné pořadí znaků na prstencích. Nula: kolo se znaky rozdanými znovu mezi místa, text se nemění.
+
+**Výsledek:** **šev na skutečném kole nevychází líp než na kole se znaky rozdanými znovu, ani jako krok po prstenci, ani jako dva prstence pootočené proti sobě: vzácných políček je 61 z 1 050, u zamíchaných kol průměrně 51,4 (25,5 %). Pro krok po prstenci platí do 7 až 13 % slov; pro dva prstence proti sobě slabé, zasazené pravidlo by hledání vidělo až od 37 % slov.**
+
+| zasazené pravidlo | hledání ho vidí od | parametr trefen |
+|---|---|---|
+| krok po řadě (+5) | 13 % vyměněných slov spolehlivě, 7 % na hraně | už při 3 % |
+| dva prstence proti sobě (40°) | až 37 % slov | od 26 % |
+| stav = první znak řádku | 1,4 % slov | ano |
+| zarovnání, které vydrží | 1,6 % slov | ano |
+
+Tři stopy, žádná po započtení hledání pevná:
+
+- **Začátek slova čtený z řady přes rozdíl míst posledních znaků dvou předchozích slov:** jediný řádek z 35, který vyčnívá (0,10 až 0,15 % zamíchaných kol, krát 35 řádků 3,5 až 5,3 %). Stálý posun ale vychází v každé ruce jiný, stojí hodně na krátkém textu ruky 5 (bez ní 1,6 až 1,9 %) a je hlavně v podobách po řezu.
+- **Čtvrtý prstenec čtený ob jedno místo a šev ruky 1** (ruky, která kolo psala): po `y` → `k` nebo `t`, po `l` → `d`, po `r` → `a`, po `o` → `l`, po `s` → `o`; 908 zásahů proti 582,8 čekaným na 7 396 švech, ve všech šesti podobách; zamíchaná kola stejně dobrá v 1,7 až 2,4 %. Vybráno po prohlédnutí. Na textu mimo hledání se to nepotvrdilo (rychlý počet hlavní relace): první prstenec kola po směru hodin 11 švů z 51 (při přeházení pořadí 7,2; 7 %), třetí 6 z 26 (21 %), řádky f66r 19 z 219 (19,3).
+- **„Nastav kolo tak, aby dva znaky vedle slova stály proti sobě“ na f66r** (znění RemoteFox): po takovém natočení řady stojí proti položce slova znak, kterým slovo začíná nebo končí, u 7 slov ze 14 (rozdání skupin znaků 4,2; 2,5 až 3,6 %). Jedna ze tří zkoušek toho druhu a stojí na zarovnání z I70, které je na úrovni náhody.
+
+Naprázdno: šev jako dva prstence proti sobě (průměr řádku 77 %), první znak řádku jako stav (12 až 65 %), znak sloupce na f66r a f49v jako vstup nebo stav (3 řádky z 56 pod 5 %, náhodou 2,8).
+
+Meze: kolo je jedno, takže půlení textu nepomáhá; `f` a `p` jako jeden znak; řada pokrývá asi polovinu znaků textu. Stopy jsou vybrané po prohlédnutí. Bez recenze.
+
+**Soubory:** `scripts/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt`, `data/wheel_rotation_search_within_run.txt`, [poznámky](docs/pozorovani/spojeni_otaceni.md), FAKTA I75
+
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
 

@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 51) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 52) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -579,6 +579,7 @@ Všechny zápisy (k 8. 10. je jich 51) o kole na f57v, o sloupcích jednotlivýc
 - [Co dělá znak před řádkem s textem řádku na f66r a f49v?](ZNACKY.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v): nic čitelného, 147 měr; kontrola by plné pravidlo viděla.
 - [Liší se čtvrtiny kola, a jdou nápisy středu se čtvrtinami, které spojují?](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji): ne víc, než unese počet rysů; bez kontroly.
 - [Jdou přechody v textu téhož písaře najít na kole?](ZNACKY.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole): podklad k dívání hotový; úhlopříčka v pořadí řady ani čtvrtého prstence není (slabé).
+- [Je šev pootočení prstenců skutečného kola?](ZNACKY.md#je-sev-pootoceni-prstencu-skutecneho-kola): ne jako krok po prstenci (do 7 až 13 % slov), jako dva prstence proti sobě slabé.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.

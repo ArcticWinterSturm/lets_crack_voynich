@@ -16,7 +16,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | č. | teorie | čím se zkouší | stav |
 |---|---|---|---|
 | 1 | **Znak z kola říká, co se v řádcích vedle slova nepíše.** V řádcích u slova sloupce chybí slova končící jeho položkou čtvrtého prstence (rychlý počet: 11 proti 23). | Rozložit slova řádků na začátek, jádro a koncovku a pro každý znak sloupce a každou položku prstence spočítat, které části v jeho řádcích chybějí a které přebývají; proti přeházeným řádkům; totéž na f49v. | **ne jako pravidlo:** úbytek se potvrdil (16 proti 27,7; 3,7 %), ale stojí na zarovnání z teorie 3; tabulka „znak → co se stane“ nevychází (147 měr); [níž](#teorie-1-co-znak-dela-s-radky) |
-| 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti přeházeným slovům; se zasazeným pravidlem jako kontrolou. | běží (agent) |
+| 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti kolu se znaky rozdanými znovu; se zasazeným pravidlem jako kontrolou. | **ne jako krok po prstenci** (do 7 až 13 % slov); dva prstence proti sobě test skoro nevidí; dvě stopy; [níž](#teorie-2-sev-jako-pootoceni-prstencu) |
 | 3 | **Shoda sloupce slov se čtvrtým prstencem není náhoda z hledání.** | Totéž hledání pustit na jiné sloupce patnácti slov (popisky jiných stránek, náhodná slova knihy) a podívat se, jak často najde stejně dobrou shodu. Nezávislá kontrola skriptu. | **ne:** stejně vzácnou shodu najde hledání na 4,3 % náhodných listů, a při jednom čtení dvou háčků stejného tvaru zbyde 7 slov z 15, což je běžné; [níž](#teorie-3-je-shoda-se-ctvrtym-prstencem-nahoda) |
 | 4 | **Slova sloupce jsou poskládaná z kola:** znak čtvrtého prstence, střed, znak ze sloupce znaků; u slov, kde položka prstence není písmeno, kterým slovo může začínat nebo končit, platí jiné pravidlo. | Rozklad všech patnácti slov a co mají společného ta, která nesedí. | **zčásti:** sedm slov má jednu šablonu o čtyřech místech a první místo plní znak z kola; [níž](#teorie-4-z-ceho-jsou-slova-sloupce) |
 | 5 | **Čtvrtiny a přechodový graf středu:** odstavce nebo bloky listu odpovídají čtvrtinám kola a nápisy středu říkají, kam se jde dál. | Kde na kole leží položky jednotlivých slov sloupce proti hranicím čtvrtin a nápisům středu. | **zčásti:** sloupec je první čtvrtina čtvrtého prstence a k ní čtyři položky pod nápisem `otodaram`; odstavce listu s ničím na kole nesedí; [níž](#teorie-5-kde-na-kole-sloupec-lezi) |
@@ -38,6 +38,16 @@ Agent rozložil slova všech řádků na f66r a f49v na části a hledal, co se 
 - **Řádky téhož znaku si na f66r nejsou podobnější, ale méně podobné než náhodné** (50 dvojic slov se stejným jádrem proti 79,4). Opakované znaky stojí u zvláštních řádků (`y` u řádků 1, 5, 14 a 17), jednorázové u běžných řádků posledního odstavce. Kdyby znak byl nastavení pomůcky, čekala bych opak.
 - **Stejné znaky nedělají na obou listech totéž:** slova v řádku pod znakem jím na f66r začínají častěji (25 proti 15,6), na f49v nikdy (0 proti 3,5).
 - **Úbytek slov končících položkou čtvrtého prstence se potvrdil** (16 proti 27,7; 3,7 %), ale zčásti stojí na jediné položce (`y`) a celý na zarovnání, které je na úrovni náhody.
+
+## Teorie 2: šev jako pootočení prstenců
+
+Agent prošel 22 594 pravidel („najdi znak na prstenci, výstup je o tolik míst dál“, „pootoč druhý prstenec tak, aby stálo tohle proti tomuhle“, se stavem i bez) na textu čtyř rukou v šesti podobách a na obou listech se sloupcem znaků ([poznámky](docs/pozorovani/spojeni_otaceni.md), [zápis](ZNACKY.md#je-sev-pootoceni-prstencu-skutecneho-kola), I75).
+
+- **Skutečné kolo nedopadá líp než kolo se znaky rozdanými znovu:** vzácných políček je 61 z 1 050, u zamíchaných kol 51.
+- **Krok po prstenci to není:** zasazený by hledání vidělo, kdyby řídil aspoň desetinu slov.
+- **Dva prstence pootočené proti sobě vyloučit neumím:** zasazené pravidlo toho druhu hledání vidí až od třetiny slov.
+- **Stopa, která je k věci:** čtvrtý prstenec čtený ob jedno místo říká šev ruky 1, která kolo psala (po `y` přijde `k` nebo `t`, po `l` `d`, po `o` `l`, po `r` `a`, po `s` `o`; 908 zásahů proti 583 čekaným). Zamíchané kolo to umí stejně ve 2 % případů, bylo to vybráno po prohlédnutí, a na prstencích kola samých ani na řádcích f66r se to nepotvrdilo.
+- **Tvoje „nastav kolo tak, aby dva znaky vedle slova stály proti sobě“:** po takovém natočení stojí proti položce slova znak z jeho kraje u 7 slov ze 14 (náhodou 4,2; asi 3 %). Stojí to ale na zarovnání sloupce slov s čtvrtým prstencem, které samo neobstálo.
 
 ## Teorie 3: je shoda se čtvrtým prstencem náhoda?
 
@@ -168,3 +178,4 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **05:40** Druhé kolo: dva další agenti (dvojice značek v textu téhož písaře; přechody písaře položené vedle kola), čtvrtiny a nápisy středu dělám sama. Agent na teorii 2 (šev jako pootočení) ještě běží.
 - **05:43** Čtvrtiny kola a nápisy středu (teorie 13, hypotéza 8): nic nad počet zkoušených rysů. Zapsáno jako I73.
 - **06:12** Přechody písaře vedle kola (teorie 12, hypotéza 7): podklad k dívání je hotový, 86 obrázků; úhlopříčka v pořadí řady ani čtvrtého prstence není. Zapsáno jako I74.
+- **06:31** Teorie 2 je zpět: šev jako krok po prstenci ne, dva prstence proti sobě test skoro nevidí; stopa „čtvrtý prstenec ob jedno místo a šev ruky 1“ se mimo text hledání nepotvrdila. Zapsáno jako I75. Běží už jen agent na dvojicích značek.

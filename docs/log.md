@@ -4107,3 +4107,15 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - zasazené „o čtyři místa dál“: u řady odlišeno od pětiny dvojic (4,4 %), u čtvrtého prstence ani při polovině (9,5 až 14 %).
 - dvojice značek uvnitř slov ruky 1: `od` 712 / 231, `ol` 1 586 / 460, `ar` 400 / 146, `ok` 1 080 / 349; šev `o`→`l` 39 / 4,1, `o`→`k` 70 / 23,8.
 - → hypotéza 7: podklad k dívání hotový; posun po kole o stálý počet míst v přechodech vidět není (slabé).
+
+### Šev jako pootočení prstenců skutečného kola (`scripts/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt`, `data/wheel_rotation_search_within_run.txt`, `docs/pozorovani/spojeni_otaceni.md`; FAKTA I75; agent, zapsala hlavní relace)
+
+- 22 594 pravidel krát vztahů, 30 textů (ruce 1+2+3, 1, 2, 3, 5 × šest podob), 35 řádků, 1 050 políček; nula 200 kol se znaky rozdanými znovu (2 000 na doměření dvou řádků); druhý výpis s rozdáním jen mezi místy téhož druhu.
+- pod 5 %: 61 políček z 1 050, u zamíchaných kol 51,4 (25,5 %).
+- kontrola na textu ruky 3: krok po řadě +5 od 13 % slov (1,0 / 2,5 %), při 7 % na hraně; dva prstence proti sobě o 40° až od 37 % (při 26 % 27 / 23,5 %); stav = první znak řádku od 1,4 %; zarovnání, které vydrží, od 1,6 %.
+- stopa 1: stav = poslední znak slova o dvě zpět, čtení po místech řady: 2 / 3 zamíchaná kola z 2 000 (0,10 / 0,15 %); bez ruky 5 1,55 / 1,85 %; posuny +2 dohromady, ruka 1 +13 až +15, ruka 2 +10 a +11, ruka 5 +8.
+- stopa 2: 4. prstenec, krok +2, ruka 1: 908 zásahů proti 582,8 na 7 396 švech (`l`→`d` 335 / 225,2; `y`→`k` 215 / 120,1; `y`→`t` 105 / 54,2; `o`→`l` 39 / 5,3; `r`→`a` 57 / 27,1; `s`→`o` 87 / 60,6); zamíchaná kola 1,65 / 2,40 %; ruka 3 krok +2 756 / 443,0 (`r`→`a` 355 / 121,0).
+- stopa 2 mimo text hledání (hlavní relace, rychlý počet): 1. prstenec kola všechny položky po směru 11 z 51 (přeházení 7,2; 7,0 %), proti směru 4 (95 %); 3. prstenec 6 z 26 oběma směry (4,1; 21 %); řádky f66r 19 z 219 (19,3; 59 %).
+- f66r „dva znaky vedle slova proti sobě“: 7 slov ze 14 (rozdání 4,2; 3,6 / 2,5 %); další dvě zkoušky 96 % a 94 %.
+- naprázdno: dva prstence proti sobě 77 %, první znak řádku jako stav 12 až 65 %, znak sloupce 3 řádky z 56 pod 5 %.
+- → šev není krok po prstenci skutečného kola (do 7 až 13 % slov); dva prstence proti sobě zůstávají otevřené pod 37 %.

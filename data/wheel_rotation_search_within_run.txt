@@ -1,0 +1,357 @@
+# Je šev pootočení prstenců kola proti sobě?
+
+## Kolo, jak ho hledání čte
+
+- **řada** (17 míst): `o` `l` `d` `r` `v` `x` `k` `m` `p` `169` `t` `r` `170` `171` `y` `c` `172`
+- **4. prstenec** (35 míst): `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `p` `s` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `s` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `s` `l`
+- **1. prstenec** (55 míst): `v` `sa` `l` `y` `soeos` `v` `s` `a` `r` `okees` `o` `d` `soepchees` `l` `g` `sos` `okey` `depo` `p` `o` `rkedam` `sh` `opol` `sar` `ddal` `yty` `s` `y` `daiir` `otey` `dshdy` `dkals` `oty` `pchchy` `a` `r` `opaiin` `dal` `karody` `v` `r` `okeey` `daram` `qokar` `okal` `okal` `d` `o` `l` `shkeal` `dydas` `o` `k` `sher` `saiin`
+- **3. prstenec** (33 míst): `daiin` `otey` `opchey` `shes` `o` `d` `okeeod` `l` `o` `lkeeol` `dkedar` `y` `p` `aros` `s` `y` `chedaiin` `k` `eeety` `x` `deeodal` `v` `169` `tchor` `sh` `kedar` `dal` `172` `daiin` `aiin` `otal` `daro` `v`
+
+`f` a `p` jsou jeden znak (`p`); `169` s `v` vedle sebe je jedno místo řady.
+
+## Kolik pravidel
+
+| rodina | část | pravidel na jeden vztah | vztahů |
+|---|---|---|---|
+| jeden vstup | krok po prstenci | 64 | 9 |
+| jeden vstup | dva prstence, jeden pootočený | 2160 | 9 |
+| jeden vstup | dva prstence, jak jsou nakreslené | 12 | 9 |
+| stav a vstup | po místech | 104 | 3 |
+| stav a vstup | po úhlech | 720 | 3 |
+| zarovnání, které vydrží | po místech | 104 | 1 |
+| zarovnání, které vydrží | po úhlech | 2 | 1 |
+
+Pravidel krát vztahů: 22594. Část „dva prstence, jak jsou nakreslené“ je podmnožina části „dva prstence, jeden pootočený“ (pootočení o 0°).
+
+## Kolo samo: stojí znak proti témuž znaku jiného prstence?
+
+Jednotlivé znaky jednoho prstence, které mají proti svému středu týž znak druhého prstence: jak jsou nakreslené, a při nejlepším pootočení (360 pootočení po stupni). Nula: položky prvního prstence rozdané znovu mezi svá místa (2000krát).
+
+| znaky prstence | proti znakům prstence | jednotlivých znaků | stejný znak proti sobě, jak je nakresleno | rozdané znovu | stejně nebo víc | nejlepší pootočení | stejných | rozdané znovu (nejlepší pootočení) | stejně nebo víc |
+|---|---|---|---|---|---|---|---|---|---|
+| 4. prstenec | řada | 28 | 4 | 1,5 | 5,4 % | 174° | 5 | 5,5 | 91,8 % |
+| 3. prstenec | řada | 15 | 0 | 0,7 | 100,0 % | 137° | 4 | 3,6 | 51,4 % |
+| 1. prstenec | řada | 25 | 0 | 1,1 | 100,0 % | 31° | 3 | 4,7 | 100,0 % |
+| 4. prstenec | 3. prstenec | 28 | 0 | 0,5 | 100,0 % | 292° | 3 | 2,7 | 60,7 % |
+| 4. prstenec | 1. prstenec | 28 | 1 | 0,4 | 33,3 % | 359° | 3 | 3,2 | 92,0 % |
+| 3. prstenec | 1. prstenec | 15 | 0 | 0,3 | 100,0 % | 35° | 2 | 2,4 | 99,8 % |
+
+Čtvrtý prstenec pod řadou, jak je nakresleno (položka čtvrtého prstence: znak řady nad jejím středem): `o`: `172`, `v`: `o`, `l`: `l`, `r`: `r`, `m`: `v`, `aiin`: `m`, `d`: `169`, `170`: `t`, `c`: `r`, `p`: `170`, `s`: `171`, `y`: `y`, `l`: `c`, `k`: `o`, `x`: `d`, `l`: `r`, `r`: `x`, `171`: `m`, `ar`: `169`, `o`: `r`, `r`: `170`, `a`: `171`, `t`: `y`, `l`: `c`, `s`: `o`, `d`: `d`, `y`: `v`, `dar`: `k`, `teodar`: `t`, `otodal`: `c`, `sheky`: `v`, `oteeody`: `169`, `x`: `r`, `s`: `171`, `l`: `171`.
+
+## Na kolika místech textu se pravidlo dá uplatnit
+
+Švy uvnitř řádku (bez prvních řádků odstavců). Podíl švů, kde stojí v řadě sedmnácti poslední znak slova, první znak dalšího slova, a oba; v závorce totéž pro řadu a čtvrtý prstenec dohromady.
+
+| ruce | podoba textu | švů | poslední znak | první znak | oba |
+|---|---|---|---|---|---|
+| 123 | jak je psán | 23335 | 78 % (82 %) | 46 % (54 %) | 36 % (45 %) |
+| 123 | očištěný | 22999 | 78 % (82 %) | 46 % (54 %) | 36 % (45 %) |
+| 123 | opatrný řez | 27544 | 81 % (84 %) | 46 % (58 %) | 38 % (50 %) |
+| 123 | volný řez | 28643 | 76 % (79 %) | 49 % (59 %) | 37 % (47 %) |
+| 123 | samostatná slova | 26039 | 79 % (82 %) | 47 % (56 %) | 38 % (47 %) |
+| 123 | bucket | 22934 | 78 % (81 %) | 47 % (55 %) | 37 % (45 %) |
+| 1 | jak je psán | 7396 | 79 % (84 %) | 46 % (52 %) | 37 % (45 %) |
+| 1 | očištěný | 7213 | 79 % (84 %) | 46 % (52 %) | 37 % (45 %) |
+| 1 | opatrný řez | 8248 | 81 % (86 %) | 46 % (55 %) | 38 % (49 %) |
+| 1 | volný řez | 8647 | 76 % (80 %) | 50 % (58 %) | 37 % (46 %) |
+| 1 | samostatná slova | 8179 | 80 % (85 %) | 48 % (55 %) | 39 % (47 %) |
+| 1 | bucket | 7220 | 79 % (83 %) | 48 % (53 %) | 38 % (45 %) |
+| 2 | jak je psán | 8218 | 81 % (83 %) | 46 % (54 %) | 37 % (45 %) |
+| 2 | očištěný | 8144 | 81 % (83 %) | 46 % (54 %) | 37 % (45 %) |
+| 2 | opatrný řez | 9799 | 84 % (86 %) | 46 % (56 %) | 39 % (49 %) |
+| 2 | volný řez | 10133 | 79 % (82 %) | 48 % (57 %) | 37 % (46 %) |
+| 2 | samostatná slova | 9055 | 82 % (84 %) | 47 % (56 %) | 38 % (47 %) |
+| 2 | bucket | 7986 | 81 % (82 %) | 47 % (54 %) | 37 % (45 %) |
+| 3 | jak je psán | 7721 | 75 % (78 %) | 45 % (56 %) | 35 % (45 %) |
+| 3 | očištěný | 7642 | 75 % (78 %) | 45 % (56 %) | 35 % (45 %) |
+| 3 | opatrný řez | 9497 | 79 % (82 %) | 45 % (61 %) | 37 % (52 %) |
+| 3 | volný řez | 9863 | 74 % (76 %) | 48 % (61 %) | 35 % (47 %) |
+| 3 | samostatná slova | 8805 | 76 % (79 %) | 46 % (59 %) | 36 % (47 %) |
+| 3 | bucket | 7728 | 74 % (76 %) | 46 % (57 %) | 34 % (45 %) |
+| 5 | jak je psán | 646 | 88 % (92 %) | 52 % (58 %) | 45 % (53 %) |
+| 5 | očištěný | 633 | 88 % (92 %) | 52 % (59 %) | 45 % (53 %) |
+| 5 | opatrný řez | 745 | 90 % (93 %) | 52 % (61 %) | 47 % (57 %) |
+| 5 | volný řez | 815 | 80 % (84 %) | 57 % (65 %) | 42 % (51 %) |
+| 5 | samostatná slova | 741 | 87 % (91 %) | 54 % (61 %) | 46 % (55 %) |
+| 5 | bucket | 662 | 87 % (90 %) | 54 % (60 %) | 45 % (53 %) |
+
+## Kontrola se známou odpovědí
+
+Text ruky 3 (jak je psán), do kterého je pravidlo vepsané: na daném podílu míst, kde se pravidlo dá uplatnit, je slovo vyměněné za slovo téže stránky, které začíná tak, jak pravidlo říká; zbytek textu i s jeho skutečným švem zůstává. „Nalezeno“ je nejlepší pravidlo té části rodiny; podíl je, kolik zamíchaných kol má nejlepší pravidlo stejně dobré nebo lepší.
+
+| zasazené pravidlo | zasazeno na podílu použitelných míst | vyměněných slov (použitelných míst) | nejlepší nalezené pravidlo | trefa | odchylek | zamíchaná kola stejně nebo líp |
+|---|---|---|---|---|---|---|
+| řada, krok +5 | 5 % | 3,3 % (64 %) | řada, krok +5 | ano | 19,9 | 23,0 % |
+| řada, krok +5 | 10 % | 6,6 % (64 %) | řada, krok +5 | ano | 27,8 | 5,5 % |
+| řada, krok +5 | 20 % | 12,8 % (63 %) | řada, krok +5 | ano | 39,0 | 2,5 % |
+| řada, krok +5 | 35 % | 22,2 % (61 %) | řada, krok +5 | ano | 56,7 | pod 0,5 % |
+| řada, krok +5 | 50 % | 31,2 % (61 %) | řada, krok +5 | ano | 67,7 | pod 0,5 % |
+| vstup řada, výstup 4. prstenec pootočený o 40° | 5 % | 3,5 % (75 %) | vstup 3. prstenec, výstup řada pootočený o 218° | ne | 18,6 | 44,0 % |
+| vstup řada, výstup 4. prstenec pootočený o 40° | 10 % | 7,4 % (75 %) | vstup 3. prstenec, výstup řada pootočený o 218° | ne | 17,5 | 48,5 % |
+| vstup řada, výstup 4. prstenec pootočený o 40° | 20 % | 15,6 % (74 %) | vstup 4. prstenec, výstup řada pootočený o 212° | ne | 18,1 | 43,5 % |
+| vstup řada, výstup 4. prstenec pootočený o 40° | 35 % | 25,9 % (74 %) | vstup řada, výstup 4. prstenec pootočený o 40° | ano | 24,5 | 23,5 % |
+| vstup řada, výstup 4. prstenec pootočený o 40° | 50 % | 36,9 % (74 %) | vstup řada, výstup 4. prstenec pootočený o 40° | ano | 36,7 | pod 0,5 % |
+| řada: místo výstupu = místo čteného znaku + místo stavu + 4 | 5 % | 1,4 % (27 %) | řada: místo výstupu = místo čteného znaku + místo stavu + 4 | ano | 7,1 | pod 0,5 % |
+| řada: místo výstupu = místo čteného znaku + místo stavu + 4 | 10 % | 2,8 % (27 %) | řada: místo výstupu = místo čteného znaku + místo stavu + 4 | ano | 11,9 | pod 0,5 % |
+| řada: místo výstupu = místo čteného znaku + místo stavu + 4 | 20 % | 5,3 % (27 %) | řada: místo výstupu = místo čteného znaku + místo stavu + 4 | ano | 19,0 | pod 0,5 % |
+| řada: místo výstupu = místo čteného znaku + místo stavu + 4 | 35 % | 9,9 % (27 %) | řada: místo výstupu = místo čteného znaku + místo stavu + 4 | ano | 30,1 | pod 0,5 % |
+| řada: místo výstupu = místo čteného znaku + místo stavu + 4 | 50 % | 13,8 % (27 %) | řada: místo výstupu = místo čteného znaku + místo stavu + 4 | ano | 38,8 | pod 0,5 % |
+| řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | 5 % | 0,7 % (17 %) | řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | ano | 4,1 | 10,0 % |
+| řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | 10 % | 1,6 % (17 %) | řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | ano | 8,8 | pod 0,5 % |
+| řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | 20 % | 3,3 % (17 %) | řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | ano | 17,3 | pod 0,5 % |
+| řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | 35 % | 6,7 % (18 %) | řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | ano | 33,2 | pod 0,5 % |
+| řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | 50 % | 9,6 % (20 %) | řada: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 0 | ano | 42,7 | pod 0,5 % |
+| žádné (zamíchaný text), část: krok po prstenci | 0 % | 0,0 % (0 %) | řada, krok +10 | – | 2,1 | 17,0 % |
+| žádné (zamíchaný text), část: dva prstence, jeden pootočený | 0 % | 0,0 % (0 %) | vstup 1. prstenec, výstup řada pootočený o 166° | – | 3,3 | 10,0 % |
+| žádné (zamíchaný text), část: po místech | 0 % | 0,0 % (0 %) | řada: místo výstupu = místo čteného znaku − místo stavu + 9 | – | 2,7 | 0,5 % |
+| žádné (zamíchaný text), část: po místech | 0 % | 0,0 % (0 %) | 4. prstenec: místo výstupu = místo konce slova + (místo jeho začátku − místo konce slova před ním) + 27 | – | 1,3 | 85,5 % |
+
+## Rukopis: skutečné pořadí znaků na kole proti zamíchanému
+
+**Přísnější nula:** znaky se rozdávají jen mezi místa znaků téhož druhu (písmena, která text píše: `a` `c` `d` `g` `k` `l` `m` `o` `p` `r` `s` `sh` `t` `y`; slova; ostatní znaky zůstávají stát).
+
+V každém políčku: kolik z 200 kol se znaky rozdanými znovu má nejlepší pravidlo aspoň tak dobré jako skutečné kolo (v procentech; malé číslo = skutečné pořadí je zvláštní). Šest čísel je šest podob textu: jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket. Poslední dva sloupce jsou řádek vcelku: průměr jeho políček a kolik zamíchaných kol (každé měřené proti ostatním stejně) má průměr stejný nebo menší.
+
+| vztah | část rodiny | ruce 123 | ruce 1 | ruce 2 | ruce 3 | ruce 5 | průměr řádku | zamíchaná kola s průměrem stejným nebo menším |
+|---|---|---|---|---|---|---|---|---|
+| šev: poslední znak předchozího slova → první znak slova | krok po prstenci | 17 / 17 / 46 / 86 / 48 / 18 | 2 / 2 / 12 / 32 / 2 / 0 | 50 / 50 / 71 / 78 / 68 / 52 | 50 / 48 / 66 / 78 / 64 / 48 | 16 / 25 / 84 / 47 / 92 / 75 | 45 % | 37,0 % |
+| šev: poslední znak předchozího slova → první znak slova | dva prstence, jeden pootočený | 92 / 95 / 94 / 60 / 100 / 100 | 79 / 49 / 43 / 34 / 92 / 84 | 67 / 68 / 95 / 83 / 98 / 94 | 52 / 39 / 72 / 45 / 50 / 95 | 100 / 100 / 18 / 4 / 99 / 100 | 73 % | 93,0 % |
+| šev: poslední znak předchozího slova → první znak slova | dva prstence, jak jsou nakreslené | 38 / 38 / 20 / 22 / 20 / 36 | 69 / 69 / 69 / 67 / 60 / 70 | 36 / 37 / 21 / 22 / 21 / 32 | 40 / 39 / 30 / 32 / 26 / 48 | 38 / 30 / 14 / 18 / 26 / 38 | 38 % | 34,0 % |
+| poslední znak předchozího slova → poslední znak slova | krok po prstenci | 28 / 20 / 18 / 1 / 18 / 57 | 100 / 100 / 80 / 73 / 31 / 100 | 2 / 2 / 26 / 5 / 0 / 74 | 34 / 29 / 38 / 10 / 0 / 56 | 56 / 55 / 69 / 59 / 100 / 77 | 44 % | 16,5 % |
+| poslední znak předchozího slova → poslední znak slova | dva prstence, jeden pootočený | 70 / 70 / 96 / 81 / 58 / 78 | 94 / 82 / 60 / 18 / 98 / 45 | 6 / 6 / 21 / 10 / 88 / 86 | 75 / 81 / 74 / 10 / 6 / 94 | 7 / 2 / 28 / 56 / 10 / 2 | 50 % | 49,5 % |
+| poslední znak předchozího slova → poslední znak slova | dva prstence, jak jsou nakreslené | 8 / 8 / 98 / 99 / 46 / 76 | 2 / 2 / 26 / 53 / 26 / 26 | 100 / 100 / 94 / 95 / 100 / 100 | 32 / 28 / 98 / 100 / 16 / 24 | 24 / 24 / 49 / 96 / 16 / 27 | 53 % | 60,0 % |
+| poslední znak předchozího slova → začátek slova | krok po prstenci | 78 / 76 / 86 / 39 / 67 / 66 | 71 / 80 / 80 / 52 / 82 / 82 | 30 / 30 / 48 / 49 / 32 / 47 | 45 / 46 / 28 / 29 / 37 / 34 | 99 / 96 / 68 / 90 / 62 / 52 | 59 % | 69,0 % |
+| poslední znak předchozího slova → začátek slova | dva prstence, jeden pootočený | 10 / 8 / 10 / 30 / 22 / 36 | 26 / 24 / 30 / 92 / 62 / 42 | 23 / 21 / 10 / 27 / 16 / 30 | 47 / 43 / 24 / 26 / 20 / 18 | 22 / 26 / 49 / 46 / 78 / 69 | 33 % | 22,0 % |
+| poslední znak předchozího slova → začátek slova | dva prstence, jak jsou nakreslené | 30 / 31 / 37 / 57 / 40 / 40 | 26 / 28 / 40 / 44 / 33 / 32 | 27 / 30 / 30 / 54 / 28 / 32 | 40 / 43 / 60 / 47 / 56 / 56 | 49 / 46 / 54 / 68 / 72 / 61 | 43 % | 42,5 % |
+| poslední znak předchozího slova → koncovka slova | krok po prstenci | 66 / 66 / 71 / 77 / 72 / 48 | 90 / 90 / 83 / 92 / 88 / 6 | 22 / 14 / 86 / 93 / 15 / 46 | 40 / 40 / 60 / 75 / 44 / 46 | 77 / 79 / 79 / 48 / 47 / 78 | 61 % | 82,0 % |
+| poslední znak předchozího slova → koncovka slova | dva prstence, jeden pootočený | 44 / 46 / 55 / 78 / 62 / 84 | 46 / 46 / 44 / 66 / 50 / 46 | 26 / 27 / 38 / 20 / 41 / 79 | 36 / 36 / 6 / 35 / 6 / 60 | 68 / 70 / 43 / 12 / 29 / 41 | 45 % | 26,5 % |
+| poslední znak předchozího slova → koncovka slova | dva prstence, jak jsou nakreslené | 80 / 81 / 99 / 98 / 78 / 78 | 55 / 56 / 84 / 76 / 60 / 22 | 55 / 60 / 98 / 98 / 90 / 82 | 22 / 22 / 80 / 72 / 19 / 10 | 57 / 56 / 84 / 64 / 88 / 68 | 66 % | 85,5 % |
+| první znak řádku → první znak slova | krok po prstenci | 11 / 2 / 2 / 4 / 1 / 2 | 70 / 92 / 64 / 91 / 97 / 76 | 40 / 12 / 2 / 4 / 8 / 13 | 91 / 86 / 81 / 90 / 74 / 86 | 90 / 46 / 66 / 78 / 14 / 16 | 47 % | 38,0 % |
+| první znak řádku → první znak slova | dva prstence, jeden pootočený | 78 / 9 / 10 / 2 / 10 / 27 | 24 / 76 / 64 / 87 / 26 / 85 | 28 / 45 / 64 / 92 / 78 / 81 | 26 / 62 / 22 / 24 / 36 / 52 | 14 / 62 / 28 / 18 / 44 / 34 | 44 % | 26,5 % |
+| první znak řádku → první znak slova | dva prstence, jak jsou nakreslené | 18 / 10 / 7 / 22 / 18 / 36 | 37 / 34 / 10 / 6 / 14 / 18 | 67 / 16 / 22 / 38 / 29 / 16 | 27 / 55 / 48 / 15 / 56 / 55 | 82 / 55 / 52 / 80 / 74 / 68 | 36 % | 14,5 % |
+| první znak řádku → poslední znak slova | krok po prstenci | 70 / 20 / 47 / 34 / 24 / 16 | 8 / 60 / 60 / 86 / 20 / 59 | 79 / 8 / 27 / 40 / 2 / 4 | 11 / 74 / 13 / 26 / 14 / 80 | 72 / 100 / 98 / 96 / 96 / 84 | 48 % | 42,5 % |
+| první znak řádku → poslední znak slova | dva prstence, jeden pootočený | 30 / 44 / 55 / 61 / 24 / 40 | 78 / 68 / 30 / 75 / 69 / 44 | 62 / 3 / 12 / 22 / 8 / 1 | 54 / 44 / 7 / 30 / 33 / 100 | 2 / 36 / 32 / 8 / 6 / 4 | 36 % | 7,5 % |
+| první znak řádku → poslední znak slova | dva prstence, jak jsou nakreslené | 32 / 90 / 66 / 76 / 70 / 74 | 93 / 87 / 69 / 86 / 82 / 86 | 2 / 14 / 24 / 26 / 4 / 9 | 28 / 48 / 40 / 40 / 51 / 22 | 29 / 4 / 2 / 10 / 2 / 3 | 42 % | 33,0 % |
+| první znak řádku → začátek slova | krok po prstenci | 100 / 98 / 48 / 50 / 96 / 96 | 100 / 100 / 72 / 71 / 100 / 92 | 82 / 100 / 80 / 54 / 100 / 98 | 83 / 84 / 86 / 38 / 76 / 20 | 92 / 58 / 76 / 72 / 80 / 70 | 79 % | 99,5 % |
+| první znak řádku → začátek slova | dva prstence, jeden pootočený | 35 / 62 / 51 / 42 / 44 / 42 | 62 / 17 / 24 / 20 / 12 / 21 | 84 / 25 / 30 / 15 / 42 / 80 | 40 / 80 / 64 / 77 / 87 / 58 | 10 / 41 / 29 / 34 / 33 / 36 | 43 % | 17,0 % |
+| první znak řádku → začátek slova | dva prstence, jak jsou nakreslené | 5 / 34 / 8 / 42 / 6 / 2 | 1 / 9 / 10 / 17 / 8 / 3 | 43 / 44 / 46 / 70 / 86 / 35 | 14 / 28 / 48 / 8 / 36 / 40 | 76 / 46 / 50 / 29 / 44 / 42 | 31 % | 3,0 % |
+| první znak řádku → koncovka slova | krok po prstenci | 50 / 78 / 69 / 57 / 76 / 69 | 82 / 90 / 66 / 42 / 92 / 78 | 70 / 93 / 53 / 46 / 76 / 90 | 86 / 100 / 28 / 29 / 31 / 92 | 88 / 97 / 98 / 94 / 100 / 90 | 74 % | 99,5 % |
+| první znak řádku → koncovka slova | dva prstence, jeden pootočený | 58 / 94 / 96 / 96 / 88 / 35 | 35 / 32 / 12 / 44 / 8 / 8 | 59 / 62 / 93 / 92 / 78 / 40 | 65 / 88 / 88 / 86 / 66 / 12 | 90 / 40 / 34 / 24 / 44 / 8 | 56 % | 74,0 % |
+| první znak řádku → koncovka slova | dva prstence, jak jsou nakreslené | 4 / 42 / 8 / 19 / 68 / 84 | 51 / 73 / 44 / 43 / 60 / 86 | 5 / 40 / 30 / 24 / 18 / 48 | 31 / 42 / 55 / 46 / 74 / 24 | 40 / 19 / 6 / 12 / 19 / 3 | 37 % | 16,0 % |
+| první znak slova → poslední znak téhož slova | krok po prstenci | 44 / 45 / 32 / 35 / 28 / 74 | 52 / 40 / 44 / 65 / 96 / 68 | 68 / 67 / 62 / 56 / 55 / 72 | 58 / 57 / 30 / 48 / 42 / 56 | 67 / 70 / 89 / 50 / 68 / 13 | 55 % | 60,0 % |
+| první znak slova → poslední znak téhož slova | dva prstence, jeden pootočený | 28 / 27 / 22 / 34 / 38 / 62 | 71 / 62 / 36 / 72 / 44 / 28 | 16 / 17 / 19 / 38 / 34 / 52 | 80 / 72 / 41 / 40 / 64 / 61 | 55 / 60 / 32 / 53 / 31 / 50 | 45 % | 33,0 % |
+| první znak slova → poslední znak téhož slova | dva prstence, jak jsou nakreslené | 96 / 95 / 87 / 92 / 95 / 80 | 76 / 70 / 86 / 77 / 38 / 28 | 96 / 98 / 86 / 82 / 98 / 86 | 92 / 92 / 86 / 96 / 100 / 96 | 91 / 90 / 98 / 90 / 96 / 96 | 86 % | 96,0 % |
+| stav první znak řádku; poslední znak předchozího slova → první znak slova | po místech | 55 / 16 / 34 / 42 / 19 / 12 | 56 / 26 / 76 / 40 / 61 / 33 | 68 / 74 / 18 / 24 / 87 / 35 | 16 / 6 / 7 / 8 / 4 / 5 | 69 / 32 / 31 / 26 / 41 / 49 | 36 % | 11,0 % |
+| stav první znak řádku; poslední znak předchozího slova → první znak slova | po úhlech | 66 / 94 / 42 / 74 / 30 / 1 | 74 / 63 / 87 / 74 / 84 / 72 | 31 / 24 / 7 / 6 / 12 / 6 | 76 / 62 / 16 / 50 / 55 / 71 | 48 / 70 / 52 / 34 / 40 / 46 | 49 % | 50,0 % |
+| stav první znak řádku; první znak slova → jeho poslední znak | po místech | 16 / 19 / 14 / 3 / 2 / 4 | 50 / 32 / 42 / 6 / 2 / 8 | 92 / 88 / 26 / 96 / 38 / 10 | 15 / 42 / 34 / 56 / 85 / 44 | 80 / 55 / 83 / 33 / 100 / 88 | 42 % | 23,0 % |
+| stav první znak řádku; první znak slova → jeho poslední znak | po úhlech | 67 / 68 / 56 / 78 / 61 / 83 | 84 / 86 / 39 / 24 / 91 / 25 | 0 / 88 / 16 / 90 / 92 / 44 | 54 / 19 / 34 / 34 / 15 / 36 | 82 / 78 / 77 / 7 / 30 / 30 | 53 % | 61,0 % |
+| stav poslední znak slova o dvě zpět; poslední znak předchozího slova → první znak slova | po místech | 60 / 75 / 12 / 4 / 0 / 6 | 26 / 35 / 11 / 21 / 4 / 2 | 54 / 18 / 93 / 48 / 83 / 6 | 29 / 32 / 0 / 0 / 0 / 28 | 8 / 6 / 2 / 17 / 4 / 4 | 23 % | 0,0 % |
+| stav poslední znak slova o dvě zpět; poslední znak předchozího slova → první znak slova | po úhlech | 39 / 36 / 80 / 57 / 88 / 72 | 19 / 18 / 8 / 21 / 10 / 30 | 38 / 46 / 88 / 66 / 70 / 66 | 6 / 23 / 69 / 86 / 92 / 93 | 7 / 1 / 7 / 34 / 7 / 44 | 44 % | 31,0 % |
+| konec slova před ním proti začátku slova; konec slova → první znak dalšího slova | po místech | 75 / 52 / 34 / 63 / 70 / 34 | 15 / 20 / 18 / 8 / 22 / 64 | 10 / 26 / 40 / 39 / 8 / 92 | 94 / 90 / 8 / 32 / 64 / 87 | 38 / 42 / 16 / 16 / 8 / 35 | 41 % | 21,0 % |
+| konec slova před ním proti začátku slova; konec slova → první znak dalšího slova | po úhlech | 24 / 31 / 1 / 10 / 21 / 82 | 49 / 55 / 50 / 52 / 34 / 82 | 31 / 42 / 9 / 18 / 58 / 84 | 31 / 28 / 3 / 8 / 10 / 40 | 38 / 52 / 11 / 20 / 6 / 60 | 35 % | 14,5 % |
+
+Políček: 1050. Pod 5 % jich má skutečné kolo 59; zamíchaná kola v průměru 50,8, nejvíc 97; stejně nebo víc než skutečné kolo jich má 25,5 % zamíchaných kol.
+Řádků: 35. Řádků, kde má průměr stejný nebo menší méně než 5 % zamíchaných kol: 2 (náhodou by jich bylo asi 1,8).
+
+### Nejlepší pravidlo švu v každém textu
+
+Vztah „šev: poslední znak předchozího slova → první znak slova“. V závorce odchylky a podíl zamíchaných kol.
+
+| ruce | podoba textu | krok po prstenci | dva prstence, jeden pootočený | dva prstence, jak jsou nakreslené |
+|---|---|---|---|---|
+| 123 | jak je psán | 4. prstenec, krok +2 (22,5; 17,0 %) | vstup 1. prstenec, výstup 3. prstenec pootočený o 80° (21,0; 91,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (12,7; 37,5 %) |
+| 123 | očištěný | 4. prstenec, krok +2 (22,2; 17,0 %) | vstup 1. prstenec, výstup 3. prstenec pootočený o 80° (20,6; 95,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (12,5; 38,0 %) |
+| 123 | opatrný řez | 4. prstenec, krok +15 (28,4; 45,5 %) | vstup 3. prstenec, výstup 4. prstenec pootočený o 16° (31,6; 93,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (21,3; 20,0 %) |
+| 123 | volný řez | 4. prstenec, krok +1 (22,8; 86,5 %) | vstup 1. prstenec, výstup řada pootočený o 126° (35,7; 60,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (20,6; 22,0 %) |
+| 123 | samostatná slova | 4. prstenec, krok +2 (21,8; 48,0 %) | vstup 3. prstenec, výstup řada pootočený o 44° (21,9; 99,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (16,9; 19,5 %) |
+| 123 | bucket | 4. prstenec, krok +2 (23,2; 18,5 %) | vstup 1. prstenec, výstup 4. prstenec pootočený o 184° (19,2; 100,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (13,5; 35,5 %) |
+| 1 | jak je psán | 4. prstenec, krok +2 (14,4; 2,0 %) | vstup 3. prstenec, výstup řada pootočený o 344° (14,2; 79,0 %) | vstup 3. prstenec, výstup řada pootočený o 0° (5,4; 69,0 %) |
+| 1 | očištěný | 4. prstenec, krok +2 (14,1; 2,5 %) | vstup 3. prstenec, výstup řada pootočený o 348° (15,9; 49,0 %) | vstup řada, výstup 3. prstenec pootočený o 0° (5,3; 69,0 %) |
+| 1 | opatrný řez | 4. prstenec, krok +2 (14,7; 12,5 %) | vstup 3. prstenec, výstup 4. prstenec pootočený o 26° (16,9; 43,0 %) | vstup řada, výstup 3. prstenec pootočený o 0° (6,4; 69,0 %) |
+| 1 | volný řez | 4. prstenec, krok +2 (13,8; 32,0 %) | vstup 3. prstenec, výstup řada pootočený o 256° (18,3; 33,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (6,3; 67,0 %) |
+| 1 | samostatná slova | 4. prstenec, krok +2 (16,0; 1,5 %) | vstup 3. prstenec, výstup řada pootočený o 64° (13,8; 92,5 %) | vstup 3. prstenec, výstup řada pootočený o 0° (6,8; 60,5 %) |
+| 1 | bucket | 4. prstenec, krok +2 (14,8; pod 0,5 %) | vstup 3. prstenec, výstup řada pootočený o 348° (13,1; 84,5 %) | vstup 3. prstenec, výstup řada pootočený o 0° (5,5; 70,5 %) |
+| 2 | jak je psán | 4. prstenec, krok +1 (12,9; 49,5 %) | vstup 1. prstenec, výstup 3. prstenec pootočený o 78° (15,9; 67,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (9,4; 36,5 %) |
+| 2 | očištěný | 4. prstenec, krok +1 (12,7; 50,0 %) | vstup 1. prstenec, výstup 3. prstenec pootočený o 78° (15,7; 68,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (9,2; 37,0 %) |
+| 2 | opatrný řez | 4. prstenec, krok +15 (17,5; 71,0 %) | vstup 3. prstenec, výstup řada pootočený o 44° (21,3; 95,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (15,1; 21,0 %) |
+| 2 | volný řez | 4. prstenec, krok +1 (16,7; 78,0 %) | vstup 1. prstenec, výstup řada pootočený o 126° (21,7; 83,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (14,5; 22,5 %) |
+| 2 | samostatná slova | 4. prstenec, krok +1 (13,6; 68,5 %) | vstup 1. prstenec, výstup 3. prstenec pootočený o 78° (15,4; 98,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (11,5; 21,0 %) |
+| 2 | bucket | 4. prstenec, krok +1 (13,0; 51,5 %) | vstup 1. prstenec, výstup 3. prstenec pootočený o 78° (14,1; 94,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (9,4; 31,5 %) |
+| 3 | jak je psán | 4. prstenec, krok +2 (15,9; 49,5 %) | vstup 3. prstenec, výstup řada pootočený o 218° (19,8; 51,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (9,6; 39,5 %) |
+| 3 | očištěný | 4. prstenec, krok +2 (15,7; 48,5 %) | vstup 3. prstenec, výstup řada pootočený o 218° (20,2; 39,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (9,4; 39,0 %) |
+| 3 | opatrný řez | řada, krok +5 (23,2; 66,5 %) | vstup 3. prstenec, výstup řada pootočený o 218° (30,0; 72,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (17,0; 30,5 %) |
+| 3 | volný řez | 4. prstenec, krok +1 (21,0; 77,5 %) | vstup 1. prstenec, výstup řada pootočený o 126° (31,8; 45,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (15,1; 32,5 %) |
+| 3 | samostatná slova | 4. prstenec, krok +1 (17,2; 64,5 %) | vstup 3. prstenec, výstup řada pootočený o 218° (23,3; 49,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (12,8; 25,5 %) |
+| 3 | bucket | 4. prstenec, krok +2 (16,1; 47,5 %) | vstup 1. prstenec, výstup 4. prstenec pootočený o 184° (16,9; 95,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (9,1; 48,5 %) |
+| 5 | jak je psán | 4. prstenec, krok +2 (4,1; 16,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 350° (3,4; 99,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (2,1; 38,5 %) |
+| 5 | očištěný | 4. prstenec, krok +2 (3,6; 25,0 %) | vstup 1. prstenec, výstup 4. prstenec pootočený o 322° (3,2; 99,5 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (2,3; 30,5 %) |
+| 5 | opatrný řez | 4. prstenec, krok +15 (3,8; 84,0 %) | vstup 3. prstenec, výstup 4. prstenec pootočený o 16° (6,6; 18,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (3,8; 14,0 %) |
+| 5 | volný řez | 4. prstenec, krok +15 (4,1; 47,0 %) | vstup 3. prstenec, výstup 4. prstenec pootočený o 18° (7,2; 4,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (3,2; 18,0 %) |
+| 5 | samostatná slova | 4. prstenec, krok +33 (3,0; 92,5 %) | vstup 1. prstenec, výstup řada pootočený o 30° (3,9; 99,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (2,9; 26,0 %) |
+| 5 | bucket | řada, krok +2 (3,2; 75,0 %) | vstup 1. prstenec, výstup řada pootočený o 126° (3,6; 100,0 %) | vstup 4. prstenec, výstup 3. prstenec pootočený o 0° (2,3; 38,0 %) |
+
+## Tři nejvzácnější řádky tabulky zblízka
+
+Vybrané z 35 řádků podle posledního sloupce; ten je tedy třeba násobit 35. U každého je vypsaný text, ve kterém je řádek nejvzácnější.
+
+**stav poslední znak slova o dvě zpět; poslední znak předchozího slova → první znak slova; po místech.** Průměr řádku 23 %, zamíchaná kola s průměrem stejným nebo menším méně než 0,5 %, krát 35 řádků méně než 17,5 %.
+
+- **Ruce 3, opatrný řez.** Pravidlo: řada: místo výstupu = místo čteného znaku − místo stavu + 2.
+- Zásahů 396, čekaných 315,6, odchylek 5,0; zamíchaná kola stejně nebo líp: pod 0,5 %.
+- Totéž pravidlo s výstupy rozdanými znovu v textu (2000krát): stejně nebo víc zásahů v méně než 0,05 %; krát 104 pravidel té části méně než 5,2 %.
+- Co pravidlo chytá (vstupy → výstup: viděno, čekáno): `y l` → `k`: 205, 166,5; `r l` → `o`: 62, 51,5; `y y` → `d`: 58, 48,0; `l l` → `d`: 28, 20,9; `d l` → `l`: 7, 3,2; `l o` → `l`: 14, 11,1; `d d` → `d`: 0, 0,4; `y r` → `p`: 0, 0,6.
+
+**první znak řádku → začátek slova; dva prstence, jak jsou nakreslené.** Průměr řádku 31 %, zamíchaná kola s průměrem stejným nebo menším 3,0 %, krát 35 řádků 100,0 %.
+
+- **Ruce 1, jak je psán.** Pravidlo: vstup řada, výstup 4. prstenec pootočený o 0°.
+- Zásahů 891, čekaných 823,8, odchylek 2,6; zamíchaná kola stejně nebo líp: 1,0 %.
+- Totéž pravidlo s výstupy rozdanými znovu v textu (2000krát): stejně nebo víc zásahů v méně než 0,05 %; krát 12 pravidel té části méně než 0,6 %.
+- Co pravidlo chytá (vstupy → výstup: viděno, čekáno): `y` → `o`: 233, 207,2; `d` → `d`: 232, 214,6; `o` → `o`: 242, 229,2; `y` → `y`: 61, 52,7; `t` → `o`: 74, 70,2; `p` → `o`: 4, 3,1; `k` → `d`: 11, 11,8; `r` → `o`: 1, 2,0.
+
+**první znak řádku → poslední znak slova; dva prstence, jeden pootočený.** Průměr řádku 36 %, zamíchaná kola s průměrem stejným nebo menším 7,5 %, krát 35 řádků 100,0 %.
+
+- **Ruce 2, bucket.** Pravidlo: vstup 1. prstenec, výstup 4. prstenec pootočený o 150°.
+- Zásahů 1890, čekaných 1782,5, odchylek 3,5; zamíchaná kola stejně nebo líp: 1,0 %.
+- Totéž pravidlo s výstupy rozdanými znovu v textu (2000krát): stejně nebo víc zásahů v méně než 0,05 %; krát 2160 pravidel té části méně než 100,0 %.
+- Co pravidlo chytá (vstupy → výstup: viděno, čekáno): `sh` → `y`: 451, 425,8; `y` → `r`: 156, 134,6; `o` → `y`: 679, 662,5; `l` → `r`: 64, 51,5; `o` → `l`: 194, 185,7; `s` → `r`: 87, 80,2; `r` → `k`: 0, 0,2; `o` → `o`: 8, 9,6.
+
+## Nejlepší krok po prstenci pro šev u rukou 1, 2 a 3
+
+- **Ruce 1, jak je psán.** Pravidlo: 4. prstenec, krok +2.
+- Zásahů 908, čekaných 582,8, odchylek 14,4; zamíchaná kola stejně nebo líp: 2,0 %.
+- Totéž pravidlo s výstupy rozdanými znovu v textu (2000krát): stejně nebo víc zásahů v méně než 0,05 %; krát 64 pravidel té části méně než 3,2 %.
+- Co pravidlo chytá (vstupy → výstup: viděno, čekáno): `l` → `d`: 335, 225,2; `y` → `k`: 215, 120,1; `y` → `t`: 105, 54,2; `o` → `l`: 39, 5,3; `r` → `a`: 57, 27,1; `s` → `o`: 87, 60,6; `m` → `d`: 10, 14,8; `r` → `t`: 5, 24,4.
+
+- **Ruce 2, jak je psán.** Pravidlo: 4. prstenec, krok +1.
+- Zásahů 1361, čekaných 994,5, odchylek 12,9; zamíchaná kola stejně nebo líp: 49,5 %.
+- Totéž pravidlo s výstupy rozdanými znovu v textu (2000krát): stejně nebo víc zásahů v méně než 0,05 %; krát 64 pravidel té části méně než 3,2 %.
+- Co pravidlo chytá (vstupy → výstup: viděno, čekáno): `r` → `a`: 244, 82,5; `y` → `l`: 298, 194,9; `y` → `d`: 369, 295,5; `l` → `k`: 94, 31,1; `d` → `y`: 12, 4,0; `o` → `r`: 7, 1,3; `s` → `d`: 4, 13,2; `l` → `o`: 270, 300,6.
+
+- **Ruce 3, jak je psán.** Pravidlo: 4. prstenec, krok +2.
+- Zásahů 756, čekaných 443,0, odchylek 15,9; zamíchaná kola stejně nebo líp: 49,5 %.
+- Totéž pravidlo s výstupy rozdanými znovu v textu (2000krát): stejně nebo víc zásahů v méně než 0,05 %; krát 64 pravidel té části méně než 3,2 %.
+- Co pravidlo chytá (vstupy → výstup: viděno, čekáno): `r` → `a`: 355, 121,0; `o` → `l`: 86, 21,0; `y` → `t`: 66, 45,5; `l` → `d`: 57, 41,3; `s` → `o`: 53, 43,3; `k` → `l`: 3, 1,6; `r` → `t`: 8, 18,8; `y` → `k`: 83, 97,1.
+
+## Doměření s více koly
+
+Jen jedna část rodiny a jeden vztah, 2000 kol se znaky rozdanými znovu: nejvzácnější řádek tabulky (vybraný po prohlédnutí, násobit 35) a krok po prstenci pro šev (řečený předem jako nejjednodušší pravidlo).
+
+**stav poslední znak slova o dvě zpět; poslední znak předchozího slova → první znak slova; po místech** (104 pravidel).
+
+| ruce | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket | průměr šesti podob | zamíchaná kola s průměrem stejným nebo menším |
+|---|---|---|---|---|---|---|---|---|
+| 123 | 53,65 % | 69,30 % | 10,85 % | 5,90 % | 0,45 % | 4,40 % | 24,1 % | 13,50 % |
+| 1 | 25,65 % | 33,65 % | 9,90 % | 21,50 % | 3,60 % | 1,90 % | 16,0 % | 5,00 % |
+| 2 | 53,55 % | 19,00 % | 91,45 % | 48,70 % | 83,90 % | 5,95 % | 50,4 % | 49,80 % |
+| 3 | 30,35 % | 39,00 % | 0,10 % | 0,75 % | 1,15 % | 27,90 % | 16,5 % | 4,10 % |
+| 5 | 7,80 % | 7,90 % | 1,45 % | 16,45 % | 2,95 % | 4,00 % | 6,8 % | 1,20 % |
+
+- Všech 30 textů: průměr 22,8 %; zamíchaná kola s průměrem stejným nebo menším: 0,15 % (3 z 2000).
+- Jen ruce 1, 2, 3 a 5, každá zvlášť (texty „123“ jsou sjednocení rukou 1 až 3): průměr 22,4 %; zamíchaná kola s průměrem stejným nebo menším: 0,10 % (2 z 2000).
+- Jen ruce 1, 2 a 3, každá zvlášť: průměr 27,7 %; zamíchaná kola s průměrem stejným nebo menším: 1,85 % (37 z 2000).
+
+Totéž na 12 zamíchaných textech (ruka 3, slova stránky v náhodném pořadí), kde není co najít: podíly 6 / 12 / 15 / 16 / 22 / 27 / 31 / 37 / 45 / 53 / 62 / 92 %; průměr 35 %, pod 5 % 0 z 12.
+
+Nejlepší pravidlo skutečného kola v každém textu (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket):
+
+- ruce 123: řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2
+- ruce 1: řada: místo výstupu = místo čteného znaku − místo stavu + 13 / řada: místo výstupu = místo čteného znaku − místo stavu + 13 / řada: místo výstupu = místo čteného znaku − místo stavu + 15 / řada: místo výstupu = místo čteného znaku + místo stavu + 4 / řada: místo výstupu = místo čteného znaku − místo stavu + 15 / řada: místo výstupu = místo čteného znaku − místo stavu + 7
+- ruce 2: řada: místo výstupu = místo čteného znaku − místo stavu + 11 / řada: místo výstupu = místo čteného znaku − místo stavu + 11 / řada: místo výstupu = místo čteného znaku − místo stavu + 10 / řada: místo výstupu = místo čteného znaku − místo stavu + 10 / řada: místo výstupu = místo čteného znaku − místo stavu + 10 / řada: místo výstupu = místo čteného znaku + místo stavu + 15
+- ruce 3: řada: místo výstupu = místo čteného znaku + místo stavu + 5 / řada: místo výstupu = místo čteného znaku + místo stavu + 5 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / řada: místo výstupu = místo čteného znaku − místo stavu + 2 / 4. prstenec: místo výstupu = místo čteného znaku − místo stavu + 9
+- ruce 5: 4. prstenec: místo výstupu = místo čteného znaku + místo stavu + 33 / 4. prstenec: místo výstupu = místo čteného znaku + místo stavu + 0 / řada: místo výstupu = místo čteného znaku − místo stavu + 8 / řada: místo výstupu = místo čteného znaku − místo stavu + 8 / řada: místo výstupu = místo čteného znaku − místo stavu + 8 / řada: místo výstupu = místo čteného znaku − místo stavu + 8
+
+**šev: poslední znak předchozího slova → první znak slova; krok po prstenci** (64 pravidel).
+
+| ruce | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket | průměr šesti podob | zamíchaná kola s průměrem stejným nebo menším |
+|---|---|---|---|---|---|---|---|---|
+| 123 | 18,50 % | 18,85 % | 51,35 % | 88,80 % | 50,90 % | 19,35 % | 41,3 % | 35,85 % |
+| 1 | 1,60 % | 2,45 % | 11,25 % | 25,45 % | 1,00 % | 0,30 % | 7,0 % | 2,40 % |
+| 2 | 54,30 % | 55,65 % | 75,35 % | 80,35 % | 69,90 % | 56,45 % | 65,3 % | 71,10 % |
+| 3 | 53,15 % | 52,25 % | 74,20 % | 82,45 % | 66,50 % | 55,55 % | 64,0 % | 68,30 % |
+| 5 | 14,15 % | 22,90 % | 81,75 % | 45,85 % | 88,65 % | 69,25 % | 53,8 % | 53,55 % |
+
+- Všech 30 textů: průměr 46,3 %; zamíchaná kola s průměrem stejným nebo menším: 41,05 % (821 z 2000).
+- Jen ruce 1, 2, 3 a 5, každá zvlášť (texty „123“ jsou sjednocení rukou 1 až 3): průměr 47,5 %; zamíchaná kola s průměrem stejným nebo menším: 43,00 % (860 z 2000).
+- Jen ruce 1, 2 a 3, každá zvlášť: průměr 45,5 %; zamíchaná kola s průměrem stejným nebo menším: 39,00 % (780 z 2000).
+
+Totéž na 12 zamíchaných textech (ruka 3, slova stránky v náhodném pořadí), kde není co najít: podíly 34 / 37 / 37 / 40 / 64 / 70 / 74 / 76 / 76 / 82 / 84 / 90 %; průměr 64 %, pod 5 % 0 z 12.
+
+Nejlepší pravidlo skutečného kola v každém textu (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket):
+
+- ruce 123: 4. prstenec, krok +2 / 4. prstenec, krok +2 / 4. prstenec, krok +15 / 4. prstenec, krok +1 / 4. prstenec, krok +2 / 4. prstenec, krok +2
+- ruce 1: 4. prstenec, krok +2 / 4. prstenec, krok +2 / 4. prstenec, krok +2 / 4. prstenec, krok +2 / 4. prstenec, krok +2 / 4. prstenec, krok +2
+- ruce 2: 4. prstenec, krok +1 / 4. prstenec, krok +1 / 4. prstenec, krok +15 / 4. prstenec, krok +1 / 4. prstenec, krok +1 / 4. prstenec, krok +1
+- ruce 3: 4. prstenec, krok +2 / 4. prstenec, krok +2 / řada, krok +5 / 4. prstenec, krok +1 / 4. prstenec, krok +1 / 4. prstenec, krok +2
+- ruce 5: 4. prstenec, krok +2 / 4. prstenec, krok +2 / 4. prstenec, krok +15 / 4. prstenec, krok +15 / 4. prstenec, krok +33 / řada, krok +2
+
+## Listy se sloupcem znaků: f66r a f49v
+
+Znak před řádkem jako vstup nebo jako stav. Dvě nuly: kola se znaky rozdanými znovu, a znaky sloupce rozdané znovu mezi řádky (300krát, na každém rozdání celé hledání).
+
+| list a co se čte | vztah | část rodiny | míst | nejlepší pravidlo | odchylek | zamíchaná kola stejně nebo líp | znaky rozdané znovu stejně nebo líp |
+|---|---|---|---|---|---|---|---|
+| f66r: znak sloupce a slova řádku | znak sloupce → první znak slova | krok po prstenci | 234 | 4. prstenec, krok +17 | 2,4 | 74,5 % | 71,0 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → první znak slova | dva prstence, jeden pootočený | 234 | vstup 4. prstenec, výstup řada pootočený o 82° | 3,8 | 15,5 % | 40,3 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → první znak slova | dva prstence, jak jsou nakreslené | 234 | vstup 1. prstenec, výstup 3. prstenec pootočený o 0° | 1,3 | 76,5 % | 69,0 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → poslední znak slova | krok po prstenci | 234 | 3. prstenec, krok -1 | 2,5 | 29,0 % | 40,0 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → poslední znak slova | dva prstence, jeden pootočený | 234 | vstup 4. prstenec, výstup 3. prstenec pootočený o 298° | 3,8 | 4,0 % | 8,0 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → poslední znak slova | dva prstence, jak jsou nakreslené | 234 | vstup řada, výstup 3. prstenec pootočený o 0° | 1,2 | 77,0 % | 77,3 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → začátek slova | krok po prstenci | 234 | 4. prstenec, krok +8 | 2,3 | 78,0 % | 66,3 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → začátek slova | dva prstence, jeden pootočený | 234 | vstup 4. prstenec, výstup řada pootočený o 82° | 3,4 | 27,0 % | 55,0 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → začátek slova | dva prstence, jak jsou nakreslené | 234 | vstup řada, výstup 4. prstenec pootočený o 0° | 0,7 | 93,0 % | 89,3 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → koncovka slova | krok po prstenci | 234 | řada, krok +6 | 2,1 | 31,0 % | 64,0 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → koncovka slova | dva prstence, jeden pootočený | 234 | vstup 4. prstenec, výstup 1. prstenec pootočený o 288° | 2,9 | 44,0 % | 74,7 % |
+| f66r: znak sloupce a slova řádku | znak sloupce → koncovka slova | dva prstence, jak jsou nakreslené | 234 | vstup 1. prstenec, výstup 3. prstenec pootočený o 0° | 1,5 | 38,0 % | 56,0 % |
+| f66r: znak sloupce a slova řádku | stav znak sloupce; poslední znak předchozího slova → první znak slova | po místech | 234 | 4. prstenec: místo výstupu = místo čteného znaku − místo stavu + 14 | 2,4 | 54,5 % | 44,3 % |
+| f66r: znak sloupce a slova řádku | stav znak sloupce; poslední znak předchozího slova → první znak slova | po úhlech | 234 | stav na: řada, čtený znak na: řada, výstup na: 4. prstenec, ukazatel na 346° | 2,6 | 68,0 % | 56,3 % |
+| f66r: znak sloupce a slova řádku | stav znak sloupce; první znak slova → jeho poslední znak | po místech | 233 | řada: místo výstupu = místo čteného znaku + místo stavu + 12 | 1,8 | 77,0 % | 79,0 % |
+| f66r: znak sloupce a slova řádku | stav znak sloupce; první znak slova → jeho poslední znak | po úhlech | 233 | stav na: 4. prstenec, čtený znak na: 4. prstenec, výstup na: řada, ukazatel na 18° | 2,5 | 19,0 % | 46,7 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → první znak slova | krok po prstenci | 32 | řada, krok +11 | 2,2 | 38,0 % | 22,0 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → první znak slova | dva prstence, jeden pootočený | 32 | vstup 1. prstenec, výstup řada pootočený o 130° | 2,8 | 74,5 % | 36,3 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → první znak slova | dva prstence, jak jsou nakreslené | 32 | vstup 3. prstenec, výstup 4. prstenec pootočený o 0° | 1,0 | 74,0 % | 70,0 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → poslední znak slova | krok po prstenci | 32 | 4. prstenec, krok +1 | 2,4 | 17,5 % | 16,3 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → poslední znak slova | dva prstence, jeden pootočený | 32 | vstup 3. prstenec, výstup 1. prstenec pootočený o 32° | 2,6 | 83,0 % | 46,7 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → poslední znak slova | dva prstence, jak jsou nakreslené | 32 | vstup 4. prstenec, výstup 1. prstenec pootočený o 0° | 0,5 | 94,0 % | 94,3 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → začátek slova | krok po prstenci | 32 | 1. prstenec, krok -1 | 1,5 | 75,5 % | 58,7 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → začátek slova | dva prstence, jeden pootočený | 32 | vstup 3. prstenec, výstup 1. prstenec pootočený o 140° | 2,4 | 72,0 % | 44,0 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → začátek slova | dva prstence, jak jsou nakreslené | 32 | vstup řada, výstup 1. prstenec pootočený o 0° | 1,2 | 54,0 % | 46,3 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → koncovka slova | krok po prstenci | 32 | 3. prstenec, krok -1 | 0,8 | 92,5 % | 99,3 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → koncovka slova | dva prstence, jeden pootočený | 32 | vstup 4. prstenec, výstup 1. prstenec pootočený o 168° | 2,3 | 70,5 % | 71,0 % |
+| f66r: znak sloupce a první slovo řádku | znak sloupce → koncovka slova | dva prstence, jak jsou nakreslené | 32 | vstup řada, výstup 3. prstenec pootočený o 0° | 0,7 | 84,5 % | 92,0 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → první znak slova | krok po prstenci | 116 | 1. prstenec, krok -2 | 1,9 | 48,5 % | 39,0 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → první znak slova | dva prstence, jeden pootočený | 116 | vstup 3. prstenec, výstup 1. prstenec pootočený o 330° | 2,8 | 31,5 % | 9,0 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → první znak slova | dva prstence, jak jsou nakreslené | 116 | vstup 1. prstenec, výstup řada pootočený o 0° | 1,0 | 62,5 % | 59,7 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → poslední znak slova | krok po prstenci | 116 | 4. prstenec, krok +27 | 2,3 | 13,5 % | 16,7 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → poslední znak slova | dva prstence, jeden pootočený | 116 | vstup řada, výstup 1. prstenec pootočený o 12° | 2,6 | 40,5 % | 38,3 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → poslední znak slova | dva prstence, jak jsou nakreslené | 116 | vstup 3. prstenec, výstup řada pootočený o 0° | 0,7 | 89,0 % | 86,3 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → začátek slova | krok po prstenci | 116 | řada, krok +0 | 1,6 | 100,0 % | 40,7 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → začátek slova | dva prstence, jeden pootočený | 116 | vstup 3. prstenec, výstup 1. prstenec pootočený o 330° | 2,3 | 53,5 % | 27,0 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → začátek slova | dva prstence, jak jsou nakreslené | 116 | vstup 4. prstenec, výstup řada pootočený o 0° | 1,0 | 73,0 % | 57,7 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → koncovka slova | krok po prstenci | 116 | 4. prstenec, krok +28 | 1,4 | 69,0 % | 76,7 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → koncovka slova | dva prstence, jeden pootočený | 116 | vstup 4. prstenec, výstup 1. prstenec pootočený o 42° | 2,1 | 76,5 % | 82,7 % |
+| f49v: znak sloupce a slova řádku | znak sloupce → koncovka slova | dva prstence, jak jsou nakreslené | 116 | vstup řada, výstup 1. prstenec pootočený o 0° | 1,0 | 50,0 % | 74,0 % |
+| f49v: znak sloupce a slova řádku | stav znak sloupce; poslední znak předchozího slova → první znak slova | po místech | 116 | 4. prstenec: místo výstupu = místo čteného znaku + místo stavu + 19 | 1,8 | 60,0 % | 54,3 % |
+| f49v: znak sloupce a slova řádku | stav znak sloupce; poslední znak předchozího slova → první znak slova | po úhlech | 116 | stav na: 4. prstenec, čtený znak na: 4. prstenec, výstup na: řada, ukazatel na 104° | 2,3 | 13,5 % | 28,0 % |
+| f49v: znak sloupce a slova řádku | stav znak sloupce; první znak slova → jeho poslední znak | po místech | 110 | řada: místo výstupu = místo čteného znaku − místo stavu + 2 | 2,9 | 3,5 % | 0,3 % |
+| f49v: znak sloupce a slova řádku | stav znak sloupce; první znak slova → jeho poslední znak | po úhlech | 110 | stav na: řada, čtený znak na: 4. prstenec, výstup na: řada, ukazatel na 204° | 2,7 | 19,5 % | 13,3 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → první znak slova | krok po prstenci | 26 | 4. prstenec, krok +20 | 2,0 | 38,5 % | 17,3 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → první znak slova | dva prstence, jeden pootočený | 26 | vstup 4. prstenec, výstup řada pootočený o 108° | 2,3 | 58,0 % | 37,7 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → první znak slova | dva prstence, jak jsou nakreslené | 26 | vstup 3. prstenec, výstup 4. prstenec pootočený o 0° | 1,3 | 46,0 % | 29,0 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → poslední znak slova | krok po prstenci | 26 | řada, krok +3 | 1,8 | 36,5 % | 45,0 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → poslední znak slova | dva prstence, jeden pootočený | 26 | vstup řada, výstup 1. prstenec pootočený o 106° | 2,4 | 64,0 % | 46,7 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → poslední znak slova | dva prstence, jak jsou nakreslené | 26 | vstup 3. prstenec, výstup 4. prstenec pootočený o 0° | 1,8 | 10,5 % | 16,7 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → začátek slova | krok po prstenci | 26 | 4. prstenec, krok +20 | 2,1 | 4,5 % | 4,7 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → začátek slova | dva prstence, jeden pootočený | 26 | vstup 1. prstenec, výstup 4. prstenec pootočený o 166° | 2,3 | 25,5 % | 17,3 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → začátek slova | dva prstence, jak jsou nakreslené | 26 | vstup 3. prstenec, výstup 4. prstenec pootočený o 0° | 1,3 | 48,5 % | 28,0 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → koncovka slova | krok po prstenci | 26 | 4. prstenec, krok +26 | 0,8 | 97,0 % | 90,7 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → koncovka slova | dva prstence, jeden pootočený | 26 | vstup 4. prstenec, výstup 3. prstenec pootočený o 34° | 1,6 | 96,5 % | 89,7 % |
+| f49v: znak sloupce a první slovo řádku | znak sloupce → koncovka slova | dva prstence, jak jsou nakreslené | 26 | vstup 3. prstenec, výstup řada pootočený o 0° | 0,5 | 93,0 % | 95,3 % |
+
+## Sloupec slov f66r na čtvrtém prstenci (I70) a znaky vedle slov
+
+Slovo sloupce leží na položce čtvrtého prstence, na kterou vyšlo v I70 (od místa 16 proti směru hodin); znaky sloupce patří ke slovu, vedle kterého stojí.
+
+- **Jedno pootočení řady, při kterém znaky sloupce stojí proti položkám svých slov** (360 pootočení po stupni): nejlíp 5 z 34 znaků při 208°; se znaky rozdanými znovu v průměru 5,7, stejně nebo víc v 96,0 %.
+- **Řada natočená tak, aby znak sloupce stál proti položce svého slova; výstup je znak řady pod pevným ukazatelem** (180 poloh ukazatele, tři výstupy, 32 řádků): nejlíp 9 zásahů (poslední znak prvního slova řádku, ukazatel na 82°); s řádky rozdanými znovu mezi znaky (2000krát, celé hledání) v průměru 9,9, stejně nebo víc v 93,8 %.
+- **„Nastav kolo tak, aby dva znaky vedle slova stály proti sobě“** (první znak skupiny na řadě, druhý ve čtvrtém prstenci, nebo obráceně; pak se čte znak řady proti položce slova): slovo tím znakem začíná nebo končí u 7 slov z 14 se dvěma a více znaky (`rary` se znaky `y o`, `dary` se znaky `p 169`, `pary` se znaky `y o`, `qotesy` se znaky `d s p`, `ykaly` se znaky `c 172`, `doly` se znaky `x t`, `qokal` se znaky `r t`); se skupinami znaků rozdanými znovu mezi slova v průměru 4,17, stejně nebo víc v 2,5 %.
+
