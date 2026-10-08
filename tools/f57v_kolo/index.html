@@ -22,6 +22,10 @@
   #sheet polyline { fill: none; stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
   .ray { position: absolute; left: 50%; top: -3.6%; width: 2px; margin-left: -1px; height: 53.6%; opacity: 0.8; transform-origin: 50% 100%; pointer-events: none; }
   .ray::before { content: ""; position: absolute; left: -6px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: inherit; }
+  .ray.across { height: 107.2%; transform-origin: 50% 50%; }
+  .ray.across::after { content: ""; position: absolute; left: -6px; bottom: -7px; width: 14px; height: 14px; border-radius: 50%; background: inherit; }
+  .through { position: absolute; left: 12px; top: -10px; padding: 0 3px; font-size: 16px; line-height: 1.1; background: #fff; border: 1px solid currentColor; border-radius: 4px; pointer-events: auto; cursor: pointer; }
+  .ray.across .through { background: #ffe680; font-weight: bold; }
   #side { flex: 1 1 26em; min-width: 22em; max-width: 54em; max-height: min(97vmin, 1350px); overflow: auto; }
   #side p { margin: 6px 0; }
   #notes { width: 100%; box-sizing: border-box; font-family: monospace; font-size: 1.1em; }
@@ -44,7 +48,7 @@
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Čar může být víc, chytí se ta, která je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Značka „↕“ u kolečka na konci čáry ji protáhne přes střed na druhou stranu (a zase zkrátí). Čar může být víc, chytí se ta, jejíž konec je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
 <p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label> &nbsp; <label><input id="quartered" type="checkbox" checked> čtvrtiny řady (čárkovaně)</label></p>
 <p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
@@ -208,6 +212,7 @@ const inks = ["#c80000", "#0a7a2f", "#d07a00", "#00808a", "#8a2be2", "#444444"];
 const kept = JSON.parse(localStorage.getItem("f57v_kolo") || "{}");
 Object.assign(turn, kept.turn);
 const rays = kept.rays || [305];
+const across = kept.across || rays.map(() => false);
 const strokes = kept.strokes || [];
 const stage = document.getElementById("stage");
 const wheel = document.getElementById("wheel");
@@ -223,7 +228,8 @@ quartered.checked = kept.quartered !== false;
 quarters.innerHTML = bounds().map(bound => `<line x1="${spot(130, bound)[0]}" y1="${spot(130, bound)[1]}" x2="${spot(1340, bound)[0]}" y2="${spot(1340, bound)[1]}"/>`).join("");
 
 function layOut() {
-  document.getElementById("rays").innerHTML = rays.map((angle, index) => `<div class="ray" id="ray-${index}" style="background: ${inks[index % inks.length]}"></div>`).join("");
+  document.getElementById("rays").innerHTML = rays.map((angle, index) => `<div class="ray${across[index] ? " across" : ""}" id="ray-${index}" style="background: ${inks[index % inks.length]}">` +
+    `<span class="through" data-index="${index}" style="color: ${inks[index % inks.length]}" title="protáhnout čáru přes střed na druhou stranu">↕</span></div>`).join("");
   controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th>" + rays.map((angle, index) => `<th style="color: ${inks[index % inks.length]}">čára ${index + 1}: <span id="at-${index}"></span></th>`).join("") + "</tr>" + Object.keys(names).map(key =>
     `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
     [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
@@ -243,11 +249,11 @@ function draw() {
   for (const key of Object.keys(names)) {
     for (const id of [key, `${key}-labels`]) document.getElementById(id).style.transform = `rotate(${turn[key]}deg)`;
     document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${(turn[key] / step).toFixed(1)} místa)`;
-    rays.forEach((angle, index) => { document.getElementById(`read-${key}-${index}`).textContent = standing(key, angle, turn[key]); });
+    rays.forEach((angle, index) => { document.getElementById(`read-${key}-${index}`).textContent = standing(key, angle, turn[key]) + (across[index] ? " ↔ " + standing(key, angle + 180, turn[key]) : ""); });
   }
   rays.forEach((angle, index) => {
     document.getElementById(`ray-${index}`).style.transform = `rotate(${angle}deg)`;
-    document.getElementById(`at-${index}`).textContent = `${angle.toFixed(1)}°`;
+    document.getElementById(`at-${index}`).textContent = `${angle.toFixed(1)}°` + (across[index] ? ` a ${norm(angle + 180).toFixed(1)}°` : "");
   });
   ray.value = rays[0];
   quarters.style.display = quartered.checked ? "" : "none";
@@ -261,7 +267,7 @@ function draw() {
 }
 
 function keep() {
-  localStorage.setItem("f57v_kolo", JSON.stringify({turn, rays, strokes, notes: notes.value, quartered: quartered.checked}));
+  localStorage.setItem("f57v_kolo", JSON.stringify({turn, rays, across, strokes, notes: notes.value, quartered: quartered.checked}));
 }
 
 function readOut() {
@@ -316,11 +322,18 @@ function taken(radius, angle) {
   const mouse = document.getElementById("mouse").value;
   const key = Object.keys(cuts).find(name => radius >= cuts[name][0] && radius < cuts[name][1]);
   if (mouse !== "turn") return drawing(mouse === "ring" && key ? key : "sheet", radius, angle);
-  return key ? turning(key, angle) : swinging(nearest(rays, angle), angle);
+  const ends = rays.flatMap((end, index) => across[index] ? [[end, index], [end + 180, index]] : [[end, index]]);
+  return key ? turning(key, angle) : swinging(ends[nearest(ends.map(end => end[0]), angle)][1], angle);
 }
 
 let held = null;
 stage.addEventListener("pointerdown", event => {
+  const switched = event.target.closest(".through");
+  if (switched) {
+    across[switched.dataset.index] = !across[switched.dataset.index];
+    layOut();
+    return;
+  }
   held = taken(...place(event));
   stage.setPointerCapture(event.pointerId);
   draw();
@@ -352,8 +365,8 @@ document.getElementById("view").addEventListener("change", event => { wheel.clas
 document.getElementById("mouse").addEventListener("change", event => { stage.className = event.target.value === "turn" ? "" : "draws"; });
 document.getElementById("undo").addEventListener("click", () => { strokes.pop(); draw(); });
 document.getElementById("wipe").addEventListener("click", () => { strokes.length = 0; draw(); });
-document.getElementById("addRay").addEventListener("click", () => { rays.push(norm(rays[rays.length - 1] + 90)); layOut(); });
-document.getElementById("dropRay").addEventListener("click", () => { if (rays.length > 1) rays.pop(); layOut(); });
+document.getElementById("addRay").addEventListener("click", () => { rays.push(norm(rays[rays.length - 1] + 90)); across.push(false); layOut(); });
+document.getElementById("dropRay").addEventListener("click", () => { if (rays.length > 1) { rays.pop(); across.pop(); } layOut(); });
 document.getElementById("leafScan").addEventListener("change", event => {
   const picture = document.getElementById("leafPicture");
   picture.src = "../../images/teorie/f66r_sken_s_prepisem.jpg";
