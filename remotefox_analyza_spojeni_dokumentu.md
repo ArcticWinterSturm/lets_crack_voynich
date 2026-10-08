@@ -28,6 +28,11 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | **slabé:** jsou to sousedé uvnitř slov, u všech rukou stejně; záměnu test nevidí; stopa u skupin z f66r; [níž](#teorie-11-dvojice-znacek-v-textu) |
 | 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | **podklad hotový**, úhlopříčka není; [níž](#teorie-12-prechody-pisare-vedle-kola) |
 | 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73 |
+| 14 | **Znaky vedle slova jsou jeho varianty** („nalevo je nějaké slovo, napravo od něj dvě nebo tři varianty“): znak dosazený před slovo, za něj nebo místo jeho kraje dá jiné slovo knihy. | Počet takových tvarů, které v knize jsou, proti skupinám znaků rozdaným mezi slova znovu. | **ne:** 19 tvarů proti 17 při rozdání; [níž](#teorie-14-az-18-sloupce-samy) |
+| 15 | **Sloupec je běžící text:** slova pod sebou na sebe navazují švem jako slova v řádku, znaky pod sebou dávají slovo. | Skóre švu knihy v pořadí listu proti přeházenému sloupci. | **ne** (pět skóre, 25 až 72 %) |
+| 16 | **Počet znaků u slova jde se slovem.** | Počet znaků proti šabloně, začátku `qo`, délce a počtu částí. | **šablona ano, na sedmi slovech:** všech sedm má právě dva znaky (0,56 %; viděno předem; může to být rozvržení listu) |
+| 17 | **Znaky skupiny jsou glyfy slova.** | Poslední a první glyf slova mezi jeho znaky, proti rozdání skupin. | **poslední ano u slov se šablonou:** 5 ze 7 (0,4 %; viděno předem); první ne |
+| 18 | **Slova sloupce jsou vyhláskovaná položkami kola** („v kruhu máme totiž taky `sa l y`“). | Slova, která jsou položky jednoho prstence vedle sebe, proti četnosti takových slov v knize. | **ne víc, než dá četnost:** `saiin`, `sa` `l` `y`, `dar` `y`; 3 proti 2,5 |
 
 ## Teorie 1: co znak dělá s řádky
 
@@ -157,6 +162,25 @@ Agent udělal to, co jsi chtěl mít před očima: všechny začátky, jádra a 
 
 [Zápis](ZNACKY.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole), I74.
 
+## Teorie 14 až 18: sloupce samy
+
+Sloupec slov a sloupec znaků proti sobě, bez řádků textu ([zápis](ZNACKY.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu), I77). Z pěti zkoušek zbyla tahle tabulka sedmi slov se šablonou:
+
+| slovo | střed | poslední souhláska | znaky vedle slova | poslední souhláska mezi znaky | zbylý znak |
+|---|---|---|---|---|---|
+| `rary` | `ar` | `y` | `y` `o` | ano | `o` |
+| `fary` | `ar` | `y` | `y` `o` | ano | `o` |
+| `dary` | `ar` | `y` | `f` 169 | ne | `f`, 169 |
+| `sals` | `al` | `s` | `s` `sh` | ano | `sh` |
+| `saly` | `al` | `y` | `sh` `y` | ano | `sh` |
+| `salf` | `al` | `f` | `f` `f` | ano | `f` |
+| `doly` | `ol` | `y` | `x` `t` | ne | `x`, `t` |
+
+- **Všech sedm má právě dva znaky;** slova se třemi znaky jsou `qor`, `ykeol`, `qotesy`, `saiin`, `qolsa`.
+- **Pět ze sedmi má poslední souhlásku mezi svými znaky,** čtyři z nich jako znak, u kterého slovo stojí.
+- **Zbylý znak jde se středem:** `o` u dvou slov na `-ary`, `sh` u dvou slov na `sal-`. Na pěti případech se to změřit nedá; 169 u `dary` má smyčku jako `o`, pokud se počítá, jsou to tři ze tří.
+- **Varianty, běžící text, slova z kola: nic.** `saiin` a `sa` `l` `y` stojí v prvním prstenci hned za sebou (298° a 312°), ale slov sloupce psaných položkami kola je tolik, kolik dá četnost.
+
 ## Teorie 9 a 10: odstavce listu
 
 List má pět odstavců. Každý začíná slovem s vysokým znakem vpředu a má před sebou svůj kus sloupce znaků:
@@ -190,3 +214,5 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **06:12** Přechody písaře vedle kola (teorie 12, hypotéza 7): podklad k dívání je hotový, 86 obrázků; úhlopříčka v pořadí řady ani čtvrtého prstence není. Zapsáno jako I74.
 - **06:31** Teorie 2 je zpět: šev jako krok po prstenci ne, dva prstence proti sobě test skoro nevidí; stopa „čtvrtý prstenec ob jedno místo a šev ruky 1“ se mimo text hledání nepotvrdila. Zapsáno jako I75. Běží už jen agent na dvojicích značek.
 - **06:36** Teorie 11 je zpět: dvojice značek z kola jsou v textu sousedé uvnitř slov u všech rukou stejně, jinak nic; záměnu test nevidí. Zapsáno jako I76. Všichni agenti doběhli. Stopa: znaky sousedních skupin sloupce f66r se ve slovech zastupují; jdu ji ověřit s předpovědí předem (teorie 14).
+- **06:42** Třetí kolo: agent na nezávislou recenzi zápisů I67 až I76 a agent na zúžený test „dva prstence pootočené proti sobě“ (díra z I75: široké hledání to vidí až od třetiny slov). Sama jdu po sloupcích listu: skupiny znaků jako varianty slova, sloupec slov jako běžící text, počet znaků u slova, druhý znak skupiny.
+- **06:47** Teorie 14 až 18 (sloupce listu samy): varianty ne, běžící text ne, slova z kola ne. Drží šablona: sedm slov, každé právě dva znaky, pět má poslední souhlásku mezi nimi. Zapsáno jako I77. Jeden řádek první verze (0,5 %) byl artefakt vyhlazení a po opravě zmizel.

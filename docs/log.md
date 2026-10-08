@@ -4131,3 +4131,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - f66r, záměna kdekoli: ruka 1 0,64 až 0,69, ruka 2 0,66 až 0,76, ruka 3 0,68 až 0,74 (medián p 0,025), celý text 0,68 až 0,77 (0,009 až 0,088); `d s` 279 / 88,0 společných rámů, `r t` 124 / 86,4, `y o` 512 / 710,8 (3. z 15).
 - kontrola: falešná kola 4,7 % (libovolné znaky) a 6,4 % (podobné) políček pod 0,05; zasazené „koncové a piš b“ v pětině řádků: kolo 0,36 → 0,55, všude 0,42; „a piš b kdekoli“ všude 0,78 (0,005); oblek v každém řádku 0,73 (0,042).
 - → dvojice kola jsou v textu sousedé uvnitř slov u všech rukou; nic nepřežije násobení; záporné výsledky u záměny, obleku a měr podle místa jsou slabé.
+
+### Sloupce f66r mezi sebou, bez řádků textu (`scripts/f66r_column_alone.py`, `data/f66r_column_alone_run.txt`; FAKTA I77)
+
+- nula: skupiny znaků rozdané znovu mezi 15 slov, 20 000krát; u pořadí sloupec přeházený.
+- varianty: znak před slovem 4 tvary (2,3; 19,1 %), za slovem 1 (1,1; 69,7 %), místo prvního glyfu 9 (8,5; 48,5 %), místo posledního 4 (5,1; 83,5 %), místo glyfu, který je znakem skupiny, 1 (1,9; 89,1 %); cokoli 19 (17,1; 31,9 %), slov 10 (9,0; 33,8 %). Nejčastější tvary: `qokar` 157×, `qotedy` 88×, `dor` 64×.
+- běžící text: šev slov pod sebou −2,27 / −1,02 (71,8 %); znaky jako glyfy ve slově −14,40 / −20,60 (24,9 %); znaky jako šev −1,78 / −1,09 (60,1 %); znak slova a první glyf −0,61 / −0,57 (49,1 %); poslední glyf a znak pod ním −0,50 / −0,78 (45,3 %). První verze vyhlazení (jedna ke každému počtu) dala u posledního 10,59 / 0,93 (0,5 %): artefakt.
+- počet znaků: šablona 2,00 / 2,50 (19,02 %), přesně „všech 7 mezi 9 slovy se dvěma znaky“ 0,56 %; `qo` 2,75 / 2,09 (13,25 %); glyfy a části 100 %.
+- znaky jako glyfy slova: poslední glyf 5 z 15 (2,5; 5,2 %), se šablonou 5 ze 7 (1,7; 0,4 %); první glyf 1 (2,0; 90,1 %); některý glyf 8 (5,9; 14,0 %); první znak skupiny glyfem slova 5 (3,7; 27,2 %).
+- slova z kola: `saiin` (1. prstenec, 298°), `sa` `l` `y` (1. prstenec, 312°), `dar` `y` (4. prstenec, 161°, proti směru); jednou položkou 1 slovo (čekáno 1,9), dvěma až čtyřmi 2 (0,6; 13,4 %), jakkoli 3 (2,5; 47,8 %); z běžících slov knihy je jednou položkou psáno 12,6 %, více položkami 4,3 %.
+- → ze sloupců samých nic nad I25; šablona ↔ dva znaky a poslední souhláska mezi znaky jsou viděné předem.
