@@ -38,7 +38,7 @@
     <input id="filter" type="text" placeholder="hledat (část slova)" autocomplete="off">
     <p><label>řadit: <select id="order" style="width: auto"><option value="abc">abecedně</option><option value="pages">podle počtu stránek</option></select></label><br>
     <label><input id="sure" type="checkbox"> jen slova aspoň jednou jistě</label></p>
-    <p><label>klik na čtvereček otevře: <select id="opens" style="width: auto"><option value="scan">sken</option></select></label></p>
+    <p><label>klik na čtvereček otevře: <select id="opens" style="width: auto"><option value="page">stránku</option><option value="scan">sken</option></select></label></p>
     <div id="nav"><button id="prev" title="předchozí slovo (šipka doleva)">◀</button><button id="next" title="další slovo (šipka doprava)">▶</button><span id="position"></span></div>
     <select id="words" size="20"></select>
   </div>
@@ -70,6 +70,7 @@ const KINDS = [
 ];
 const scans = window.REVERSE_INDEX_SCANS;
 const SCAN = "../../data/scans/";
+const PAGE = "../../site/g/i/data/scans/";
 const MEANING = ["není", "jistě", "jen možná", "jistě i možná"];
 const allWords = Object.keys(data.index);
 const pageCount = Object.fromEntries(allWords.map(word => [word, data.index[word].page.filter(value => value).length]));
@@ -148,7 +149,7 @@ kinds.addEventListener("mouseover", event => {
 });
 const opens = document.getElementById("opens");
 function link() {
-  for (const cell of kinds.querySelectorAll("a.cell")) cell.href = SCAN + cell.dataset.scan;
+  for (const cell of kinds.querySelectorAll("a.cell")) cell.href = opens.value === "page" ? `${PAGE}${cell.dataset.scan}.html` : SCAN + cell.dataset.scan;
   try { localStorage.setItem("reverse_index_opens", opens.value); } catch (e) {}
 }
 opens.addEventListener("change", link);
