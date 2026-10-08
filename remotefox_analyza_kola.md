@@ -933,14 +933,18 @@ Všechno, co stojí v řadě na kole, jsem posouvala proti všemu, co stojí v �
 
 - **Osm slov z patnácti začíná nebo končí položkou, na kterou vyšlo** (zeleně), a `saiin` leží na jediném slově toho úseku, `aiin`. Popředu nesedí nic.
 - **Je to úsek hned za začátkem čtvrtého prstence,** čtený pozpátku: první slovo sloupce leží nejdál od začátku.
-- **Je to stopa, ne důkaz.** Při přeházení slov to vyjde ve 3 případech z 10 000, ale zkoušela jsem 388 dvojic polí, a při tolika pokusech něco takhle dobrého vypadne asi jednou z deseti.
-- **Tři slova jsou složená jako příklady ve třetím prstenci:** znak čtvrtého prstence vpředu, střed, a vzadu znak, který stojí vedle slova na listu.
+- **Po kontrole je to na úrovni náhody.** Totéž hledání najde stejně dobrou shodu na 4 náhodných listech ze sta. A dvě z osmi shod (`rary` na `r`, `salf` na `s`) stojí na tom, že se týž háček čte jednou `r` a jednou `s`; na kole je to jeden tvar (obrázek níž). Při jednom čtení sedí sedm slov a tolik hledání najde na náhodném listu běžně.
+- **Tři slova vypadají složená jako příklady ve třetím prstenci** (znak čtvrtého prstence vpředu, střed, vzadu znak vedle slova na listu), ale je to vybráno po prohlédnutí, náhodou to vyjde ve 4 % a `rary` a `salf` sdílejí ten sporný háček.
 
 | slovo | znak 4. prstence | střed | znak vedle slova |
 |---|---|---|---|
 | `rary` | `r` | `ar` | `y` |
 | `fary` | `f` | `ar` | `y` |
 | `salf` | `s` | `al` | `f` |
+
+![Znaky kola, které přepis čte r nebo s: čtvrtý prstenec, řada a značky prstenců 1 a 3](images/teorie/f57v_hacky_r_s.jpg)
+
+Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tvar, ať je přepis čte `r` nebo `s`, a stejný mají `r` v řadě.
 
 - **Co nevyšlo:** znaky vedle slova nejsou to, co na kole stojí u jeho položky na stejném paprsku, pořadí znaků ve sloupci není pořadí žádného prstence a pootočení řady, při kterém by znak stál nad položkou, je pro každý znak jiné.
 

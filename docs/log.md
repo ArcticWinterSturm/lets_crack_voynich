@@ -4067,3 +4067,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - rychlé počty bez skriptu: nejdelší společná podposloupnost sloupce znaků s prstenci 13 až 98 %; 15 skupin značek × 15 slov nejlíp 5 %; první glyfy položek na paprsku 9 z 33 (8,9); pootočení řady −47° až +40° bez řádu; řádky se stejným znakem 0,469 proti 0,494; šablona podle místa v řádku 0,237 proti 0,226 ± 0,003; slova na řádek 8,81 ± 0,98, náhodné naplnění 0,98, f66r 43. ze 71 stránek; slova v řádku pod znakem jím začínají 10,0 % proti 5,3 %.
 - tvary na skenech: `169v` jsou dva znaky (RemoteFox); 3. prstenec na 173° až 179° je `v` a smyčka ze 169, zrcadlově a bez patky; 169 na f66r bez `v`, s tečkou jako 170; 195 na f66r je vidlička jako 172; `sh` samostatně jen 1. prstenec 55° a 3. prstenec 199°.
 - → první vazba listu na kolo, která má tvar: sloupec slov po čtvrtém prstenci pozpátku; stopa, ne důkaz.
+
+### Kalibrace a recenze shody sloupce slov se čtvrtým prstencem (`scripts/f66r_match_calibration.py`, `data/f66r_match_calibration_run.txt`, `docs/pozorovani/spojeni_kalibrace.md`; FAKTA I70; agent, zapsala hlavní relace)
+
+- laťka: nejvzácnější porovnání skutečného listu 0,0307 % (123 ze 400 000 přeházení); krát 388 by bylo 11,9 %.
+- náhodný list proti kolu, 300 běhů: nejvzácnější aspoň jako u f66r 13 (4,3 %; 2,5 až 7,3 %), medián nejvzácnějšího 0,49 %, sloupec slov aspoň 8 z 15 v 17 (5,7 %).
+- skutečný sloupec slov v náhodném pořadí 13 ze 4000 (0,3 %); v jiné abecedě 15 ze 3000 (0,5 %); skutečný list proti čtvrtému prstenci v náhodném pořadí 3 ze 300 (1,0 %); proti kruhům jiných stránek 1 z 23.
+- zasazená shoda u 4 / 6 / 8 / 10 slov z 15: na prvním místě hledání v 5 / 34 / 94 / 100 % z 80 listů.
+- jiná čtení: oba háčky `s` 7 z 15 (0,770 %), oba `r` 7 z 15 (0,477 %), `r`≡`s` na kole i na listu 8 z 15 (0,228 %); jen začátky 4 z 15 (11,563 %), jen konce 4 z 15 (34,647 %).
+- hlavní relace nad výřezy: háčky čtvrtého prstence na 323°, 24°, 70°, 137° a 282° jsou jeden tvar, stejný jako `r` v řadě; `r` na 106° je čárka s tečkou; `s` v prvním prstenci (98°) má dole bříško.
+- recenze: chyba v kódu nenalezena; první dvě nejvzácnější porovnání jsou totéž zarovnání; společný kus sloupce znaků má na prstenci 170, ne 172.
+- → I70 z „stopa, asi 10 %“ na „na úrovni náhody“; opraveno ve spisu, ve FAKTA a na stránce analýzy.

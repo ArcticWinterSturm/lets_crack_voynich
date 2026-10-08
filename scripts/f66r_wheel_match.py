@@ -34,7 +34,7 @@ Reading   The wheel as RemoteFox reads it (f57v_reading.py), the item vo of ring
 Pictures  f66r_slova_proti_prstenci4.jpg: every word of the column cut from the scan beside its item of
           ring 4; f57v_kolo_sloupec_slov.jpg: the wheel with those fifteen items marked;
           f57v_f66r_znak_169.jpg: the sign 169 with its v in the row, in ring 3 and on the leaf, and the
-          sign 170 beside them.
+          sign 170 beside them; f57v_hacky_r_s.jpg: every sign of the wheel read r or s.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/f66r_wheel_match.py > f66r_wheel_match_run.txt
@@ -84,6 +84,7 @@ def main() -> None:
     signs_on_ring(ring, signs)
     pictures(items, rows, start, ring, column)
     numbered_signs(items, rows)
+    hooks(items)
 
 
 def search(items: dict, column: list[Token], signs: list[Token], lines: list[list[Token]]) -> int:
@@ -331,6 +332,36 @@ def numbered_signs(items: dict, rows: dict) -> None:
         sheet.paste(tile.resize((420, 360), Image.LANCZOS), (place * 430, 0))
         pen.text((place * 430 + 210, 380), said, font=letters, fill="#222222", anchor="mm")
     sheet.save(figures.FOLDER / "f57v_f66r_znak_169.jpg", quality=90)
+
+
+def hooks(items: dict) -> None:
+    """
+    The signs of the wheel that the transliteration writes r or s, cut upright at one scale: those of ring 4,
+    the eight r of the row and the marks s of rings 1 and 3, each with its ring, its reading and its angle.
+    Two of the fits of the column of words stand on reading the hook at 70 degrees as r and the one at 24
+    degrees as s.
+    """
+    scan = Image.open(wheel.SCAN).convert("RGB")
+    cx, cy = wheel.CENTRE
+    bands = {"prstenec4": (628, 502), "prstenec2": (985, 865), "prstenec1": (1180, 1070), "prstenec3": (790, 670)}
+    letters = ImageFont.truetype(figures.MONO, 20)
+    tiles = []
+    for name, wanted in (("prstenec4", ("r", "s")), ("prstenec2", ("r",)), ("prstenec1", ("s",)), ("prstenec3", ("s",))):
+        for item in items[name]:
+            if item[0] in wanted:
+                top, bottom = bands[name]
+                turned = scan.rotate(middle(item), center=(cx, cy), resample=Image.BICUBIC)
+                tiles.append((f"{NAMES[name]}", f"{item[0]} {middle(item):.0f}°", turned.crop((cx - 55, cy - top, cx + 55, cy - top + 110)).resize((220, 220), Image.LANCZOS)))
+
+    across = 8
+    sheet = Image.new("RGB", (across * 228, -(-len(tiles) // across) * 280), "#ffffff")
+    pen = ImageDraw.Draw(sheet)
+    for place, (ring, said, tile) in enumerate(tiles):
+        left, down = place % across * 228, place // across * 280
+        sheet.paste(tile, (left, down))
+        pen.text((left + 110, down + 236), ring, font=letters, fill="#222222", anchor="mm")
+        pen.text((left + 110, down + 260), said, font=letters, fill="#222222", anchor="mm")
+    sheet.save(figures.FOLDER / "f57v_hacky_r_s.jpg", quality=90)
 
 
 def slid(table: np.ndarray, stride: int, deals: int, dealer: np.random.Generator) -> tuple[float, int, np.ndarray]:

@@ -42,7 +42,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 
 - **Dva příklady pravidla na kole, `o d` `okeeod` a `l o` `lkeeol`, nejsou náhoda a jsou jediné:** celý rám sedí u 2 skupin z 15 (při novém rozdání slov 0,51 %), žádná jiná skupina slovo za sebou neobléká. V knize ty dva rámy sdílejí středy (`okeod` a `lkeol`, `oteeod` a `lkeeol`), ale obecně písmo slova s rámem nepěstuje (I68, [zápis](#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady)).
 
-- **Sloupec slov na f66r jde po čtvrtém prstenci kola proti směru hodin:** 8 slov z 15 začíná nebo končí položkou, na kterou vyšlo (`saiin` na `aiin`). Stopa, ne důkaz: nejlepší z 388 porovnání, po započtení hledání asi 10 % (I70, [zápis](#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola)).
+- **Sloupec slov na f66r položený na čtvrtý prstenec kola proti směru hodin:** 8 slov z 15 začíná nebo končí svou položkou, ale je to na úrovni náhody: stejně vzácnou shodu najde totéž hledání na 4,3 % náhodných listů a dvě shody stojí na dvojím čtení jednoho tvaru (I70, [zápis](#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola)).
 - **`169v` jsou dva znaky** a sloupec znaků na f66r bere ze značek prstenců 1 a 3: `sh`, 169 i 172 jsou na kole značky těch prstenců, 169 na listu stojí bez `v` (I71, [zápis](#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je)).
 
 **Co se nepotvrdilo**
@@ -342,7 +342,7 @@ Podle témat. U každého výsledku stojí kontrola nebo mez testu, kód řádku
 | Stojí znak `v` jinde než na kole? | Skoro ne: 15 výskytů v přepisu, 14 na f57v, jeden na f3r (`vor`). Pátý znak řady, kterým kniha nepíše. | počet z přepisu; tvar na f3r posouzen na jednom výřezu | I61 | [zápis](#stoji-znak-v-jinde-nez-na-kole) |
 | Je na začátku prstenců nakreslená čára? | Ano: tři tahy v prstencích 1, 2 a 3 na jedné přímce, která míjí střed o 179 bodů a běží směrem 135,9°. Na ostatních hranicích čtvrtin nic. | konce tahů odečtené okem na půl stupně; tři krátké tahy | I62 | [zápis](#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin) |
 | Jsou prstence 1 a 3 jeden text čtený od třetího? | Spoj drží (`v` a `v`, `saiin` a `daiin`; jediný z 1 643 začátků). Pořadí nerozhodnuto. „Nevešel se“ ne: třetí prstenec končí mezerou 10,1°, písmo se nezužuje. | jeden list, dvojice viděné před počítáním; bez recenze | I67 | [zápis](#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho) |
-| Jdou sloupce f66r po některém prstenci kola? | Sloupec slov po čtvrtém prstenci proti směru hodin: 8 z 15 slov začíná nebo končí svou položkou (0,026 %; nejlepší z 388 porovnání, po započtení asi 10 %). Sloupec znaků tamtéž slaběji (0,8 %). | jeden list; míra vybraná podle nálezu; bez zasazené kontroly | I70 | [zápis](#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola) |
+| Jdou sloupce f66r po některém prstenci kola? | Nejlíp sloupec slov po čtvrtém prstenci proti směru hodin: 8 z 15 (0,03 %). Kalibrace: stejně vzácné na 4,3 % náhodných listů; při jednom čtení dvou háčků stejného tvaru 7 z 15 (0,5 až 0,8 %). | na úrovni náhody; jeden list | I70 | [zápis](#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola) |
 | Co stojí ve sloupci znaků f66r? | Značky prstenců 1 a 3: `sh`, 169, 172. `169v` jsou dva znaky; ve 3. prstenci stojí `v` a smyčka ze 169 (přepis `vo`). | čtení drobných tvarů z výřezů; rychlé počty bez výpisu | I71 | [zápis](#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je) |
 
 Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [Je sloupec na f49v táž řada jako kruh](#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r).
@@ -1324,7 +1324,7 @@ Meze: jeden list a jeden spoj. Dvojic na spoji jsem si všimla na výpisu polož
 
 Zadání RemoteFox (8. 10. 2026 v noci): „prostě nějak se to musí na sebe matchovat … můžeme najebat všechno do polí a pak ty pole nějak posouvat mezi sebou?“ List f66r a kolo jsou jeden kus pergamenu a sloupec znaků na listu má znaky, které jinde než na kole nejsou. Všechno, co na kole stojí v řadě (položky, slova a jednotlivé znaky prstenců 1, 3 a 4, řada, prstence za sebou, slova středu), jsem posouvala proti všemu, co stojí v řadě na listu (znaky sloupce, slova sloupce, první, druhá a poslední slova řádků, řádky, text slovo po slovu): od každého místa prstence, po směru i proti směru hodin, po jednom i ob jedno. Dvojice sedí, když jsou dva znaky tentýž znak, když slovo znakem začíná nebo končí, nebo když se dvě slova liší jedním glyfem či sdílejí první nebo poslední tři. Nula: pole z listu v náhodném pořadí.
 
-**Výsledek:** **sloupec slov na listu jde po čtvrtém prstenci proti směru hodin, slovo za položkou: 8 slov z 15 začíná nebo končí položkou, na kterou vyšlo. Slabé: samo o sobě vzácné (0,026 %), ale je to nejlepší z 388 zkoušených porovnání, takže po započtení hledání asi 10 %.**
+**Výsledek:** **slabé, po kalibraci a po pohledu na tvary na úrovni náhody. Sloupec slov položený na čtvrtý prstenec proti směru hodin dá 8 slov z 15, která začínají nebo končí svou položkou (0,03 % při přeházení slov), ale totéž hledání najde stejně vzácnou shodu na 4,3 % náhodných listů, a dvě z osmi shod stojí na tom, že se týž tvar čte jednou `r` a jednou `s`. Při jednom čtení je to 7 z 15 a 0,5 až 0,8 %, tedy tolik, kolik hledání najde na náhodném listu běžně.**
 
 Porovnání: 388. Vzácnějších než 5 % je 12 (náhodou by jich bylo asi 19), vzácnějších než 1 % je 3 (náhodou asi 4).
 
@@ -1339,7 +1339,7 @@ Porovnání: 388. Vzácnějších než 5 % je 12 (náhodou by jich bylo asi 19),
 | 3. prstenec, značky (15) | druhá slova řádků (32) | +1 | 3 | 10 | 7,4 | 2,2 % |
 | prstence 3 a 1 za sebou, značky (40) | poslední slova řádků (32) | +2 | 0 | 12 | 9,0 | 2,2 % |
 
-- **Celé hledání nedalo vzácných shod víc, než dá náhoda** (12 pod 5 % proti čekaným 19). Stojí za pozornost jen to, že tři nejvzácnější říkají totéž: čtvrtý prstenec, proti směru hodin, a to pro slova sloupce i pro znaky sloupce.
+- **Celé hledání nedalo vzácných shod víc, než dá náhoda** (12 pod 5 %; strop při nezávislých porovnáních by byl 19). První dvě nejvzácnější jsou totéž zarovnání (místo 176 všech prstenců za sebou je položka 16 čtvrtého); třetí, sloupec znaků, je jiné zobrazení a se sloupcem slov se na prstenci a kroku shodne náhodou v 6,7 % listů (recenze).
 
 Sloupec slov sám, s padesáti tisíci přeházeními:
 
@@ -1372,7 +1372,7 @@ Sloupec slov sám, s padesáti tisíci přeházeními:
 
 - **Je to patnáct položek hned za začátkem čtvrtého prstence** (za `o` a `v`), od 315° do 70°, čtených pozpátku: první slovo sloupce leží na položce nejdál od začátku.
 - **`saiin` vychází na jediné slovo, které ten úsek prstence má, `aiin`.**
-- **Na čtení to nestojí:**
+- **Počet shod na čtení skoro nestojí, vzácnost ano:**
 
 | čtení | sedí proti směru hodin | při přeházení slov | stejně nebo víc |
 |---|---|---|---|
@@ -1383,7 +1383,9 @@ Sloupec slov sám, s padesáti tisíci přeházeními:
 | druhé slovo sloupce `rals` místo `sals` | 8 z 15 | 4,6 | 0,05 % |
 | třetí slovo sloupce `qon` místo `qor` | 8 z 15 | 4,3 | 0,01 % |
 
-- **Položka na 70° a položka na 22° mají na skenu týž tvar** (dvojka s obloučkem) a přepis u té druhé váhá mezi `s` a `r`; jedna z obou shod (`rary` na `r`, `salf` na `s`) proto stojí na tom, jak se ten tvar čte. `l` na 315° je vybledlé a vypadá spíš jako křížek.
+- **Položka na 70° a položka na 24° mají na skenu týž tvar** a přepis u té druhé váhá mezi `s` a `r`. Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tvar a stejný mají `r` v řadě; jiný je jen `r` na 106° (čárka s tečkou). Shody `rary` na `r` a `salf` na `s` tedy nemůžou platit obě, leda by `r` a `s` byl jeden znak i na listu. `l` na 315° je vybledlé a vypadá spíš jako křížek.
+
+![Znaky kola, které přepis čte r nebo s: čtvrtý prstenec, řada a značky prstenců 1 a 3](images/teorie/f57v_hacky_r_s.jpg)
 
 **Slovo jako znak prstence, střed a znak ze sloupce** (návrh RemoteFox: „možná jsou to části těch slov“):
 
@@ -1419,7 +1421,33 @@ Co nevyšlo (rychlé počty mimo skript, bez výpisu):
 - **Paprsky:** znaky vedle slova nejsou první ani poslední glyfy toho, co stojí v prstencích 1 a 3 na paprsku jeho položky (9 z 33, přeházení 8,9), a velikost skupiny znaků nejde s počtem věcí na paprsku (korelace −0,38 až 0,31).
 - **Pootočení řady:** o kolik by se řada musela pootočit, aby znak vedle slova stál nad jeho položkou, vychází pro každý znak jinak (−47° až +40°).
 
-Meze: jeden list a patnáct slov. Hledání mělo 388 porovnání a míru „začíná nebo končí“ jsem pro přepočet vybrala podle toho, co hledání našlo. Nula mění jen pořadí slov. Zasazená kontrola není: nevím, jak často takové hledání najde stejně dobrou shodu na jiném sloupci slov. Bez recenze.
+**Kalibrace a nezávislá recenze** (agent, 8. 10. 2026 k ránu; [poznámky](docs/pozorovani/spojeni_kalibrace.md)). Totéž hledání puštěné na kontrolní listy a kola; laťka je vzácnost nejlepšího porovnání skutečného listu, 0,0307 % (ze 400 000 přeházení).
+
+| kontrola | běhů | nejvzácnější aspoň jako u f66r | interval 95 % | sloupec slov aspoň 8 z 15 |
+| --- | --- | --- | --- | --- |
+| náhodný list (slova, znaky, řádky) proti kolu | 300 | 13 (4,3 %) | 2,5 až 7,3 % | 17 (5,7 %) |
+| skutečný sloupec slov v náhodném pořadí | 4000 | 13 (0,3 %) | 0,2 až 0,6 % | 48 (1,2 %) |
+| skutečný sloupec slov v jiné abecedě | 3000 | 15 (0,5 %) | 0,3 až 0,8 % | 256 (8,5 %) |
+| skutečný list proti čtvrtému prstenci v náhodném pořadí | 300 | 3 (1,0 %) | 0,3 až 2,9 % | 6 (2,0 %) |
+| skutečný list proti kruhům jiných stránek | 23 | 1 (4,3 %) | 0,8 až 21,0 % | 4 (17,4 %) |
+
+- **Odhad „asi 10 %“ nahrazuje první řádek: 4,3 % (2,5 až 7,3 %).** Jen tam se mění celý list, takže se započítá celé hledání.
+- **Zasazenou shodu hledání najde od osmi slov z patnácti:**
+
+| zasazeno slov z 15 | sedí pak na zasazeném místě, průměr | je nejvzácnější porovnání hledání | aspoň tak vzácné jako u f66r | medián podílu přeházení |
+|---|---|---|---|---|
+| 4 | 5,2 | 4 z 80 (5 %) | 2 z 80 (2 %) | 28,125 % |
+| 6 | 6,8 | 27 z 80 (34 %) | 7 z 80 (9 %) | 1,953 % |
+| 8 | 8,7 | 75 z 80 (94 %) | 49 z 80 (61 %) | 0,020 % |
+| 10 | 10,4 | 80 z 80 (100 %) | 80 z 80 (100 %) | 0,000 % |
+
+- **Při jednom čtení obou háčků** (oba `r`, nebo oba `s`) sedí 7 slov z 15 a vzácnost je 0,48 % a 0,77 %; s `r` a `s` jako jedním znakem na kole i na listu 8 z 15 a 0,23 %. Nejvzácnější porovnání náhodného listu má medián 0,49 %.
+- **Míra dává slovu dvě šance:** jen začátky dají 4 z 15 (11,6 %), jen konce 4 z 15 (34,6 %).
+- **Společný kus sloupce znaků a prstence má na prstenci 170, ne 172;** přesná shoda `s f c` je 14,1 %.
+- **Chybu v kódu recenze nenašla** (indexy, směr, znaky psané číslem, `vo`, dvouglyfové položky); její hledání dá na skutečném listu stejná čísla.
+- **Zkoušky mimo skript** (pořadí, skupiny, paprsky, pootočení) v 388 porovnáních nejsou, takže 4,3 % je dolní odhad pro celou noc.
+
+Meze: jeden list a patnáct slov. Hledání mělo 388 porovnání. Nula mění jen pořadí slov. Zasazená kontrola není: nevím, jak často takové hledání najde stejně dobrou shodu na jiném sloupci slov. Bez recenze.
 
 **Soubory:** `scripts/f66r_wheel_match.py`, `data/f66r_wheel_match_run.txt`, `images/teorie/f66r_slova_proti_prstenci4.jpg`, `images/teorie/f57v_kolo_sloupec_slov.jpg`, FAKTA I70
 

@@ -7,7 +7,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 ## Co je dané
 
 - **List:** vlevo sloupec 15 slov, vedle něj sloupec 34 znaků (jeden u každého řádku), vpravo 32 řádků textu. Obrázek se čtením a přepis jsou v [analýze kola](remotefox_analyza_kola.md#list-naproti-kolu-f66r).
-- **Sloupec slov jde po čtvrtém prstenci kola proti směru hodin:** 8 slov z 15 začíná nebo končí položkou, na kterou vyšlo ([obrázek a čísla](remotefox_analyza_kola.md#sloupec-slov-jde-po-ctvrtem-prstenci), I70). Stopa, asi jedna ku deseti, že je to náhoda z hledání.
+- **Sloupec slov položený na čtvrtý prstenec kola proti směru hodin dá 8 slov z 15, která začínají nebo končí svou položkou** ([obrázek a čísla](remotefox_analyza_kola.md#sloupec-slov-jde-po-ctvrtem-prstenci), I70). **Po kontrole je to na úrovni náhody** (teorie 3 níž), takže to dané není; teorie 4 a 5 na tom stojí a platí jen s tím.
 - **Sloupec znaků bere ze značek prstenců 1 a 3:** `sh`, 169 a 172 jsou na kole jen tam ([čísla](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole), I71).
 - **Tři slova sloupce jsou znak čtvrtého prstence, střed a znak stojící vedle slova:** `rary` = `r` `ar` `y`, `fary` = `f` `ar` `y`, `salf` = `s` `al` `f`.
 
@@ -17,11 +17,33 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 |---|---|---|---|
 | 1 | **Znak z kola říká, co se v řádcích vedle slova nepíše.** V řádcích u slova sloupce chybí slova končící jeho položkou čtvrtého prstence (rychlý počet: 11 proti 23). | Rozložit slova řádků na začátek, jádro a koncovku a pro každý znak sloupce a každou položku prstence spočítat, které části v jeho řádcích chybějí a které přebývají; proti přeházeným řádkům; totéž na f49v. | běží (agent) |
 | 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti přeházeným slovům; se zasazeným pravidlem jako kontrolou. | běží (agent) |
-| 3 | **Shoda sloupce slov se čtvrtým prstencem není náhoda z hledání.** | Totéž hledání pustit na jiné sloupce patnácti slov (popisky jiných stránek, náhodná slova knihy) a podívat se, jak často najde stejně dobrou shodu. Nezávislá kontrola skriptu. | běží (agent) |
+| 3 | **Shoda sloupce slov se čtvrtým prstencem není náhoda z hledání.** | Totéž hledání pustit na jiné sloupce patnácti slov (popisky jiných stránek, náhodná slova knihy) a podívat se, jak často najde stejně dobrou shodu. Nezávislá kontrola skriptu. | **ne:** stejně vzácnou shodu najde hledání na 4,3 % náhodných listů, a při jednom čtení dvou háčků stejného tvaru zbyde 7 slov z 15, což je běžné; [níž](#teorie-3-je-shoda-se-ctvrtym-prstencem-nahoda) |
 | 4 | **Slova sloupce jsou poskládaná z kola:** znak čtvrtého prstence, střed, znak ze sloupce znaků; u slov, kde položka prstence není písmeno, kterým slovo může začínat nebo končit, platí jiné pravidlo. | Rozklad všech patnácti slov a co mají společného ta, která nesedí. | **zčásti:** sedm slov má jednu šablonu o čtyřech místech a první místo plní znak z kola; [níž](#teorie-4-z-ceho-jsou-slova-sloupce) |
 | 5 | **Čtvrtiny a přechodový graf středu:** odstavce nebo bloky listu odpovídají čtvrtinám kola a nápisy středu říkají, kam se jde dál. | Kde na kole leží položky jednotlivých slov sloupce proti hranicím čtvrtin a nápisům středu. | **zčásti:** sloupec je první čtvrtina čtvrtého prstence a k ní čtyři položky pod nápisem `otodaram`; odstavce listu s ničím na kole nesedí; [níž](#teorie-5-kde-na-kole-sloupec-lezi) |
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: podoba slov, stejná jádra, stejné začátky a konce; proti paprskům rozdaným znovu mezi slova sloupce. | **ne:** podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75, stejný začátek 12 proti 14,0, stejný konec 18 proti 21,6 (všude 72 až 88 %). Rychlý počet. |
 | 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet. |
+
+## Teorie 3: je shoda se čtvrtým prstencem náhoda?
+
+Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poznámky](docs/pozorovani/spojeni_kalibrace.md)).
+
+| kontrola | běhů | nejvzácnější aspoň jako u f66r | interval 95 % | sloupec slov aspoň 8 z 15 |
+| --- | --- | --- | --- | --- |
+| náhodný list (slova, znaky, řádky) proti kolu | 300 | 13 (4,3 %) | 2,5 až 7,3 % | 17 (5,7 %) |
+| skutečný sloupec slov v náhodném pořadí | 4000 | 13 (0,3 %) | 0,2 až 0,6 % | 48 (1,2 %) |
+| skutečný sloupec slov v jiné abecedě | 3000 | 15 (0,5 %) | 0,3 až 0,8 % | 256 (8,5 %) |
+| skutečný list proti čtvrtému prstenci v náhodném pořadí | 300 | 3 (1,0 %) | 0,3 až 2,9 % | 6 (2,0 %) |
+| skutečný list proti kruhům jiných stránek | 23 | 1 (4,3 %) | 0,8 až 21,0 % | 4 (17,4 %) |
+
+- **Na náhodném listu najde hledání stejně vzácnou shodu ve 4,3 % případů** (2,5 až 7,3 %). To nahrazuje můj odhad „asi jedna ku deseti“.
+- **Dvě z osmi shod stojí na dvojím čtení jednoho tvaru.** Položky čtvrtého prstence na 70° (čtu `r`, sedí na `rary`) a na 24° (čtu `s`, sedí na `salf`) jsou na skenu týž háček. Při jednom čtení sedí 7 slov z 15 a vzácnost je 0,5 až 0,8 %; nejlepší shoda náhodného listu má medián 0,49 %.
+
+![Znaky kola, které přepis čte r nebo s: čtvrtý prstenec, řada a značky prstenců 1 a 3](images/teorie/f57v_hacky_r_s.jpg)
+
+- **Chyba v kódu není,** zasazenou shodu hledání najde od osmi slov z patnácti.
+- **Co pro nález mluví dál:** náhodné listy mají svou nejlepší shodu v řádcích nebo ve sloupci znaků, ve sloupci slov žádný. Kdyby sloupec slov byl řečen předem, bylo by to 0,3 až 0,5 %; řečen předem nebyl.
+
+Čísla: `scripts/f66r_match_calibration.py`, `data/f66r_match_calibration_run.txt`.
 
 ## Teorie 4: z čeho jsou slova sloupce
 
@@ -91,3 +113,4 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 - **04:51** Stránka založena. Tři agenti dostávají teorie 1, 2 a 3; každý píše vlastní skript, vlastní výpis a vlastní poznámky do `docs/pozorovani/`. Teorie 4 až 6 dělám sama.
 - **04:58** Teorie 4 a 5 mají první výsledek, teorie 7 (jedno pootočení) nevyšla. Agenti na teoriích 1 až 3 běží.
 - **05:00** Teorie 6 (řádek jako rozvinutí slov na paprsku) nevyšla. Čekám na agenty.
+- **05:25** Kalibrace je zpět: shoda sloupce slov se čtvrtým prstencem je na úrovni náhody (4,3 % náhodných listů; dvě shody stojí na dvojím čtení jednoho háčku). Opraveno ve spisu, v tabulkách měření i na stránce analýzy. Teorie 4 a 5 na ní stojí; šablona sedmi slov na ní nestojí.
