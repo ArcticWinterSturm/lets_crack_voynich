@@ -4351,3 +4351,12 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - jednotlivé znaky, kolikrát stojí na kole samy: `r` 5, `y` 4, `s` 5, `d` 5, `f` 2, `k` 3, `l` 8, `a` 2; čar by bylo 106, nekreslí se.
 - části, které na kole samy nestojí: `al`, `ke`, `far`, `tes`, `kal`.
 - → doslova stojí na kole dvě slova sloupce a tři části; obrázek je pod prvním na stránce analýzy kola.
+
+### Hra s písmenky: řádky f66r přes kolo, znaky jako nastavení (`scripts/f66r_line_decoding.py`, `data/f66r_line_decoding_run.txt`; hlavní relace 8. 10. 2026 večer, zadání RemoteFox)
+
+- RemoteFox: „předpokládejme, že `dary` a to písmeno vedle jsou nějaké nastavení, nebo možná ty dvě písmena … (srovnej dvě písmena na kruzích 2 a 4) … zkus dekódovat ty slova ve větě za tím, rozložená podle těch bucketů, třeba první tři slova, nebo prvních pět. Rewrite rules na koncovky, co z toho zbyde, nebo co zbyde podle tabulky, když se takhle nastaví?“
+- každý znak stojí u jednoho řádku (`paired_off`); 34 znaků, 32 řádků, `o` u `fary` a `t` u `doly` řádek nemají; slova řádku v bucket podobě, dělená `word_parts.split`
+- pokus „dva znaky srovnané“: jde nastavit u 7 slov (`rary` −9,7°, `dary` −20,3°, `salf` −26,9°, `fary` −9,7°, `ykaly` +31,6°, `doly` −8,1°, `qokal` −10,9°); výstup jsou znaky řady včetně číslovaných, nic čitelného ani opakovaného
+- kolo zevnitř ven: `doly` `x` (4., 55°) → `d`, `x` (3., 149°) → `d` `r`, `x` (4., 275°) → `r`, `t` (4., 122°) → `y`; `rary` a `fary` `o` (4., 99°) → `r`, `y` (4., 32°) → `y`; `qor` `o` → `r`; `saly` `y` → `y`; `qotesy` `d` (3., 3°) → `t`, `s` → `o`, `t`; ostatní nic
+- položky kola ve slovech řádků: 71; znak řádku nad položkou 7krát, znak bloku 15krát; bez vlivu znaku asi 6,1krát (podíl znaků řady nad položkou, sečtený)
+- → oddíl „Řádky listu přes kolo“ v kapitole; jako postup nevyšlo nic, souhlasí s I72; řádek FAKTA žádný

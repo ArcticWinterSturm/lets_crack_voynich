@@ -1,0 +1,172 @@
+### Řádky listu: znak a první slova po částech
+
+| slovo sloupce | znak | řádek | první slova řádku (začátek, jádro, koncovka) |
+|---|---|---|---|
+| `rary` | `y` | f66r.50 | `d·–·aiin  o·t·eedy  o·pch·edy  –·chap·–  –·chefch·y` |
+| `rary` | `o` | f66r.51 | `s·ai·r  –·shek·ey  qo·keed·–  –·–·ar  o·k·al` |
+| `sals` | `s` | f66r.52 | `y·ksh·edy  –·cha·dy  –·cth·dy  qo·kees·–  –·cheeo·–` |
+| `sals` | `sh` | f66r.53 | `–·sh·dy  qo·t·edy  –·ch·dy  –·ch·edy  qo·ted·–` |
+| `qor` | `y` | f66r.54 | `qo·keeo·dy  qo·keo·dy  qo·keo·dy  qo·k·ar  –·shek·y` |
+| `qor` | `d` | f66r.55 | `y·keeo·dy  –·choek·eey  o·keo·dy  –·che·–  –·keo·dy` |
+| `qor` | `o` | f66r.56 | `–·she·ol  o·k·aiin  –·sheod·aiin` |
+| `dary` | `f` | f66r.57 | `–·tocph·eey  d·–·ol  –·kcho·dy  qo·keo·dy  qo·ksh·y` |
+| `dary` | `169` | f66r.58 | `d·sh·ol  d·aii·r  d·–·al  –·k·y  –·shk·y` |
+| `ykeol` | `x` | f66r.59 | `qo·chek·y  –·shcth·y  d·–·al  –·alsh·edy  –·cheta·–` |
+| `ykeol` | `air` | f66r.60 | `–·sh·or  –·sheod·al  –·shol·dy  qo·kch·edy  qo·pch·y` |
+| `ykeol` | `d` | f66r.61 | `qo·kch·ey  qo·kaii·r  –·chek·y  d·al·y  d·–·aiin` |
+| `saly` | `sh` | f66r.62 | `o·lcheek·y  d·aii·r  –·chk·y  –·ak·ar  y·d·aiin` |
+| `saly` | `y` | f66r.63 | `–·pchof·–  –·sholford·aiin  qo·t·ar  o·t·al  o·–·r` |
+| `salf` | `f` | f66r.64 | `d·alcheeek·y  –·she·ol  d·ai·r  o·–·dy  –·che·–` |
+| `salf` | `f` | f66r.65 | `d·–·or  –·sh·edy  o·k·ar  –·sh·edy  –·kcheo·dy` |
+| `fary` | `y` | f66r.66 | `–·sh·or  –·shckheo·dy  d·–·al  –·sh·edy  qo·k·or` |
+| `fary` | `o` | bez řádku |  |
+| `qotesy` | `d` | f66r.67 | `–·sheo·dy  –·cfh·ol  –·shof·ol  o·keo·dy  qo·kal·dy` |
+| `qotesy` | `s` | f66r.68 | `s·ai·r  o·ld·aiin  d·–·aiin  d·–·al  d·–·ol` |
+| `qotesy` | `f` | f66r.69 | `–·t·–  o·sheo·–  qo·kal·dy  o·k·y  o·lk·–` |
+| `ykaly` | `c` | f66r.70 | `–·tode·eey  –·keo·dy  –·ch·dy  –·keo·dy  –·sh·edy` |
+| `ykaly` | `172` | f66r.71 | `–·aii·r  –·che·ol  –·k·al  –·sheo·dy  –·chcth·edy` |
+| `doly` | `x` | f66r.72 | `–·sh·edy  o·t·eedy  y·keeo·dy  –·sheocth·y  o·lldlsh·edy` |
+| `doly` | `t` | bez řádku |  |
+| `saiin` | `o` | f66r.73 | `y·sheeod·–  qo·teeod·–  qo·t·ol  qo·k·y  –·chckh·edy` |
+| `saiin` | `195` | f66r.74 | `d·–·aiin  –·sh·edy  o·tch·edy  o·teo·–  –·ch·ey` |
+| `saiin` | `l` | f66r.75 | `–·cheo·–  –·she·or  o·teo·dy  –·lpchees·–  o·l·ar` |
+| `qokal` | `r` | f66r.76 | `d·–·aiin  –·she·ol  qo·cth·edy  qo·k·edy  –·lch·ey` |
+| `qokal` | `t` | f66r.77 | `qo·k·ey  –·–·ar  o·lke·ol  qo·k·al  –·cheok·y` |
+| `qolsa` | `o` | f66r.78 | `d·–·or  –·–·aiin  –·shee·ol  –·lsh·edy  –·lch·edy` |
+| `qolsa` | `x` | f66r.79 | `–·she·ol  o·t·eey  –·ld·aiin  o·k·al  –·ch·edy` |
+| `qolsa` | `p` | f66r.80 | `d·–·aiin  –·sh·ey  qo·teol·y  –·r·aiin  –·sh·eedy` |
+| `raral` | `d` | f66r.81 | `–·lch·ey  –·lk·eedy  –·chet·y  –·shek·al  y·shckh·ar` |
+
+### Slova řádku, která jsou položkou kola
+
+| slovo sloupce | znak řádku | řádek | slovo řádku | kde je na kole | znaky řady nad tím | znak řádku mezi nimi | znak bloku mezi nimi |
+|---|---|---|---|---|---|---|---|
+| `rary` | `y` | f66r.50 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  | ano |
+| `rary` | `y` | f66r.50 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `rary` | `y` | f66r.50 | `dy` | 4. prstenec 144° až 154° | `d` `r` |  |  |
+| `rary` | `o` | f66r.51 | `okal` | 1. prstenec 233° až 239° | `v` |  |  |
+| `rary` | `o` | f66r.51 | `okal` | 1. prstenec 240° až 247° | `k` |  |  |
+| `rary` | `o` | f66r.51 | `ar` | 1. prstenec 338° až 341° | `k` |  |  |
+| `rary` | `o` | f66r.51 | `ar` | 1. prstenec 159° až 164° | `x` |  |  |
+| `rary` | `o` | f66r.51 | `ar` | 4. prstenec 86° až 93° | `169v` |  |  |
+| `sals` | `s` | f66r.52 | `dy` | 4. prstenec 144° až 154° | `d` `r` |  |  |
+| `sals` | `sh` | f66r.53 | `dar` | 4. prstenec 161° až 172° | `k` `m` |  |  |
+| `sals` | `sh` | f66r.53 | `ar` | 1. prstenec 338° až 341° | `k` |  |  |
+| `sals` | `sh` | f66r.53 | `ar` | 1. prstenec 159° až 164° | `x` |  |  |
+| `sals` | `sh` | f66r.53 | `ar` | 4. prstenec 86° až 93° | `169v` |  |  |
+| `qor` | `y` | f66r.54 | `qokar` | 1. prstenec 222° až 231° | `l` `d` `r` |  | ano |
+| `qor` | `y` | f66r.54 | `sheky` | 4. prstenec 229° až 244° | `r` `v` `x` |  |  |
+| `qor` | `d` | f66r.55 | `dy` | 4. prstenec 144° až 154° | `d` `r` | ano | ano |
+| `dary` | `f` | f66r.57 | `dol` | 1. prstenec 248° až 256° | `m` `p` | ano | ano |
+| `dary` | `169` | f66r.58 | `dar` | 4. prstenec 161° až 172° | `k` `m` |  |  |
+| `dary` | `169` | f66r.58 | `okeey` | 1. prstenec 202° až 209° | `y` |  |  |
+| `dary` | `169` | f66r.58 | `daiir` | 1. prstenec 105° až 112° | `170` |  |  |
+| `dary` | `169` | f66r.58 | `dal` | 1. prstenec 177° až 181° | `169v` | ano | ano |
+| `dary` | `169` | f66r.58 | `dal` | 3. prstenec 223° až 231° | `d` |  |  |
+| `ykeol` | `x` | f66r.59 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
+| `ykeol` | `x` | f66r.59 | `dal` | 3. prstenec 223° až 231° | `d` |  | ano |
+| `ykeol` | `air` | f66r.60 | `daiir` | 1. prstenec 105° až 112° | `170` |  |  |
+| `ykeol` | `air` | f66r.60 | `dy` | 4. prstenec 144° až 154° | `d` `r` |  | ano |
+| `ykeol` | `d` | f66r.61 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  |  |
+| `ykeol` | `d` | f66r.61 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `ykeol` | `d` | f66r.61 | `ol` | 1. prstenec 251° až 256° | `p` |  |  |
+| `ykeol` | `d` | f66r.61 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
+| `ykeol` | `d` | f66r.61 | `dal` | 3. prstenec 223° až 231° | `d` | ano | ano |
+| `saly` | `sh` | f66r.62 | `ol` | 1. prstenec 251° až 256° | `p` |  |  |
+| `saly` | `sh` | f66r.62 | `daiir` | 1. prstenec 105° až 112° | `170` |  |  |
+| `saly` | `sh` | f66r.62 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  |  |
+| `saly` | `sh` | f66r.62 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `saly` | `y` | f66r.63 | `dar` | 4. prstenec 161° až 172° | `k` `m` |  |  |
+| `saly` | `y` | f66r.63 | `otal` | 3. prstenec 268° až 278° | `r` |  |  |
+| `saly` | `y` | f66r.63 | `or` | 4. prstenec 98° až 108° | `r` `170` |  |  |
+| `fary` | `y` | f66r.66 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
+| `fary` | `y` | f66r.66 | `dal` | 3. prstenec 223° až 231° | `d` |  |  |
+| `qotesy` | `s` | f66r.68 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  |  |
+| `qotesy` | `s` | f66r.68 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `qotesy` | `s` | f66r.68 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
+| `qotesy` | `s` | f66r.68 | `dal` | 3. prstenec 223° až 231° | `d` |  | ano |
+| `qotesy` | `s` | f66r.68 | `dol` | 1. prstenec 248° až 256° | `m` `p` |  | ano |
+| `qotesy` | `s` | f66r.68 | `ar` | 1. prstenec 338° až 341° | `k` |  |  |
+| `qotesy` | `s` | f66r.68 | `ar` | 1. prstenec 159° až 164° | `x` |  |  |
+| `qotesy` | `s` | f66r.68 | `ar` | 4. prstenec 86° až 93° | `169v` |  |  |
+| `qotesy` | `f` | f66r.69 | `ol` | 1. prstenec 251° až 256° | `p` | ano | ano |
+| `qotesy` | `f` | f66r.69 | `okees` | 1. prstenec 344° až 350° | `m` `f` | ano | ano |
+| `ykaly` | `172` | f66r.71 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
+| `ykaly` | `172` | f66r.71 | `dal` | 3. prstenec 223° až 231° | `d` |  |  |
+| `saiin` | `195` | f66r.74 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  | ano |
+| `saiin` | `195` | f66r.74 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `saiin` | `l` | f66r.75 | `otey` | 1. prstenec 114° až 120° | `171` |  |  |
+| `saiin` | `l` | f66r.75 | `otey` | 3. prstenec 317° až 326° | `d` `r` |  |  |
+| `qokal` | `r` | f66r.76 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  |  |
+| `qokal` | `r` | f66r.76 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `qokal` | `t` | f66r.77 | `ar` | 1. prstenec 338° až 341° | `k` |  |  |
+| `qokal` | `t` | f66r.77 | `ar` | 1. prstenec 159° až 164° | `x` |  |  |
+| `qokal` | `t` | f66r.77 | `ar` | 4. prstenec 86° až 93° | `169v` |  |  |
+| `qolsa` | `o` | f66r.78 | `aiin` | 3. prstenec 256° až 265° | `169v` |  |  |
+| `qolsa` | `o` | f66r.78 | `aiin` | 4. prstenec 337° až 348° | `k` `m` |  |  |
+| `qolsa` | `o` | f66r.78 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
+| `qolsa` | `o` | f66r.78 | `dal` | 3. prstenec 223° až 231° | `d` |  |  |
+| `qolsa` | `o` | f66r.78 | `daiin` | 3. prstenec 306° až 315° | `o` `l` | ano | ano |
+| `qolsa` | `o` | f66r.78 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+| `qolsa` | `x` | f66r.79 | `okal` | 1. prstenec 233° až 239° | `v` |  |  |
+| `qolsa` | `x` | f66r.79 | `okal` | 1. prstenec 240° až 247° | `k` |  |  |
+| `qolsa` | `p` | f66r.80 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  | ano |
+| `qolsa` | `p` | f66r.80 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
+
+Položek kola ve slovech řádků: 71. Znak řádku stojí nad položkou 7krát, znak bloku 15krát; kdyby na znaku nezáleželo, vyšel by znak řádku asi 6,1krát (podíl znaků řady, které nad položkou stojí, sečtený přes položky).
+
+### Kolo zevnitř ven: znak vedle slova na čtvrtém nebo třetím prstenci, znak řady nad ním
+
+| slovo | po částech | znaky | znak na vnitřním prstenci → znaky řady nad ním | co z toho je písmeno slova | co ze slova zbude |
+|---|---|---|---|---|---|
+| `rary` | `–·rar·y` | `y` `o` | `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `o` → `y`, `y` → `r`, `y` → `y` | `a` |
+| `sals` | `s·als·–` | `s` `sh` | `s` (4., 24°) → `171`; `s` (4., 137°) → `o`; `s` (4., 282°) → `171`; `s` (3., 92°) → `169v` `t`; `sh` (3., 201°) → `171` | – |  |
+| `qor` | `qo·–·r` | `y` `d` `o` | `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `y` → `r` | `qo` |
+| `dary` | `d·ar·y` | `f` `169` | `f` (4., 17°) → `170` | – |  |
+| `ykeol` | `y·ke·ol` | `x` `air` `d` | `x` (4., 55°) → `d`; `x` (4., 275°) → `r`; `x` (3., 149°) → `d` `r`; `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t` | – |  |
+| `saly` | `s·al·y` | `sh` `y` | `sh` (3., 201°) → `171`; `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r` | `y` → `y` | `sal` |
+| `salf` | `s·alf·–` | `f` `f` | `f` (4., 17°) → `170` | – |  |
+| `fary` | `–·far·y` | `y` `o` | `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `o` → `y`, `y` → `r`, `y` → `y` | `fa` |
+| `qotesy` | `qo·tes·y` | `d` `s` `f` | `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t`; `s` (4., 24°) → `171`; `s` (4., 137°) → `o`; `s` (4., 282°) → `171`; `s` (3., 92°) → `169v` `t`; `f` (4., 17°) → `170` | `d` → `t`, `s` → `o`, `s` → `t` | `qesy` |
+| `ykaly` | `y·kal·y` | `c` `172` | `c` (4., 10°) → `r`; `172` (3., 235°) → `v` | – |  |
+| `doly` | `d·ol·y` | `x` `t` | `x` (4., 55°) → `d`; `x` (4., 275°) → `r`; `x` (3., 149°) → `d` `r`; `t` (4., 122°) → `y` | `t` → `y`, `x` → `d` | `ol` |
+| `saiin` | `s·–·aiin` | `o` `195` `l` | `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y`; `l` (4., 315°) → `l`; `l` (4., 38°) → `c`; `l` (4., 62°) → `r`; `l` (4., 128°) → `c` `172`; `l` (4., 286°) → `171`; `l` (3., 24°) → `171` | – |  |
+| `qokal` | `qo·k·al` | `r` `t` | `r` (4., 323°) → `r`; `r` (4., 70°) → `x`; `r` (4., 106°) → `170`; `t` (4., 122°) → `y` | – |  |
+| `qolsa` | `qo·lsa·–` | `o` `x` `p` | `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y`; `x` (4., 55°) → `d`; `x` (4., 275°) → `r`; `x` (3., 149°) → `d` `r` | – |  |
+| `raral` | `–·rar·al` | `d` | `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t` | – |  |
+
+### Pokus: dva znaky srovnané na řadě a čtvrtém prstenci, slova řádku písmeno po písmenu
+
+**`rary`**: `o` čtvrtého prstence pod `y` řady na 291°, čtvrtý prstenec o -9.7°
+
+- f66r.50, znak `y`: `daiin oteedy opchedy chap chefchy` → `[m][170]iin [y][171]ee[o][d] [y]pche[m][171] ch[170]p che[r]ch[171]`
+- f66r.51, znak `o`: `sair shekey qokeed ar okal` → `[170][170]i[l] she[c]e[d] q[y][c]ee[o] [170][l] [169v][c][170][y]`
+
+**`dary`**: `f` čtvrtého prstence pod `169` řady na 357°, čtvrtý prstenec o -20.3°
+
+- f66r.57, znak `f`: `tocpheey dol kchody qokeody qokshy` → `[r][170]cphee[r] [c][170][c] [171]ch[m][c][172] q[170][171]e[m][c][172] q[170][171]sh[172]`
+- f66r.58, znak `169`: `dshol daiir dal ky shky` → `[c]sh[170][c] [x][169v]ii[172] [x][169v][170] [171][172] sh[171][172]`
+
+**`salf`**: `f` čtvrtého prstence pod `f` řady na 350°, čtvrtý prstenec o -26.9°
+
+- f66r.64, znak `f`: `dalcheeeky sheol dair ody che` → `[y][f][r]cheee[170][c] she[r][y] [v][f]i[c] [x][y][c] che`
+- f66r.65, znak `f`: `dor shedy okar shedy kcheody` → `[y][r][c] she[v][t] [x][170][f][c] she[v][t] [170]che[x][y][c]`
+
+**`fary`**: `o` čtvrtého prstence pod `y` řady na 291°, čtvrtý prstenec o -9.7°
+
+- f66r.66, znak `y`: `shor shckheody dal shedy qokor` → `sh[y][l] shckhe[169v][o][d] [m][170][y] she[o][d] q[y][c][169v][t]`
+
+**`ykaly`**: `c` čtvrtého prstence pod `172` řady na 42°, čtvrtý prstenec o +31.6°
+
+- f66r.70, znak `c`: `todeeey keody chdy keody shedy` → `[v][v][171]eee[v] [m]e[172][p][t] ch[171][v] [m]e[172][p][t] she[171][v]`
+- f66r.71, znak `172`: `aiir cheol kal sheody chcthedy` → `[d]ii[169v] che[172][x] [m][d][x] she[v][171][v] chcthe[p][t]`
+
+**`doly`**: `x` čtvrtého prstence pod `t` řady na 267°, čtvrtý prstenec o -8.1°
+
+- f66r.72, znak `x`: `shedy oteedy ykeeody sheocthy olldlshedy` → `she[m][171] [169v][171]ee[o][d] [d][c]ee[169v][o][d] she[y]cth[171] [169v][y][y][o][170]she[m][171]`
+
+**`qokal`**: `r` čtvrtého prstence pod `t` řady na 95°, čtvrtý prstenec o -10.9°
+
+- f66r.76, znak `r`: `daiin sheol qocthedy qokedy lchey` → `[o][r]iin she[y][o] q[169v]cthe[o][l] q[y][c]e[o][l] [r]che[171]`
+- f66r.77, znak `t`: `qokey ar olkeol qokal cheoky` → `q[y][c]e[l] [r][l] [169v][171][c]e[169v][171] q[y][c][r][171] che[y][c][l]`
+

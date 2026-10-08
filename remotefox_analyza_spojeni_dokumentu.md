@@ -116,6 +116,32 @@ pod tím   d       d          ar      y
 
 **Jak moc tomu věřit.** Patnáct dvojic je málo a P3 až P5 stojí každé na jednom slově. Položky o jednom písmeni (`o`, `l`, `s`, `y`, `a`) stojí pod kdejakým znakem, takže shodu jednoho písmene dá i náhoda; proto počítám jen `doly`, `dary` a `ykaly`, kde pravidlo dá víc. První verze, která brala jako shodu už dva společné glyfy s dlouhým nápisem, dala skoro každé slovo celé a neříkala nic.
 
+### Řádky listu přes kolo
+
+> ?? **RemoteFox, 8. 10. večer:** „Předpokládejme, že `dary` a to písmeno vedle jsou nějaké nastavení, nebo možná ty dvě písmena jsou nastavení zároveň (srovnej dvě písmena na kruzích 2 a 4, tak něco). Zkus dekódovat ty slova ve větě za tím, rozložená podle těch bucketů, třeba první tři slova, nebo prvních pět. Rewrite rules na koncovky, co z toho zbyde, nebo co zbyde podle tabulky, když se takhle nastaví?“
+
+Každý znak druhého sloupce stojí u jednoho řádku textu, takže „věta za tím“ je řádek toho znaku: `dary` má řádky 57 (znak `f`) a 58 (znak `169`). Výpis je `data/f66r_line_decoding_run.txt`, dělá ho `scripts/f66r_line_decoding.py`; první tabulka v něm má všech 32 řádků po částech. Zkusila jsem tři věci a jako postup nevyšla žádná.
+
+**1. Dva znaky srovnané na řadě a čtvrtém prstenci, slova řádku písmeno po písmenu.** U slova se dvěma znaky otočím čtvrtý prstenec tak, aby jeden znak stál pod druhým (nejmenším možným otočením). Pak jdu prstem po čtvrtém prstenci po směru hodin: písmeno, které tam stojí samo, nahradím znakem řady nad ním; písmeno, které čtvrtý prstenec nemá, nechám.
+
+```
+dary        f čtvrtého prstence pod 169 řady, čtvrtý prstenec o −20,3°
+řádek 57    tocpheey dol kchody qokeody qokshy
+vyjde       [r][170]cphee[r] [c][170][c] [171]ch[m][c][172] q[170][171]e[m][c][172] q[170][171]sh[172]
+řádek 58    dshol daiir dal ky shky
+vyjde       [c]sh[170][c] [x][169v]ii[172] [x][169v][170] [171][172] sh[171][172]
+```
+
+Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jde nastavit. Je vidět proč: řada není abeceda textu (má čtyři číslované znaky a `v`, `x`, `c`, které se v textu skoro nepíšou), takže převod do řady text dát nemůže; čtvrtý prstenec nemá `e`, `i`, `n`, `ch`, `sh` ani `q`, takže půlka slova zůstane; a které z několika míst téhož písmene vzít, určuje pravidlo „nejbližší po směru hodin“, které jsem si vymyslela.
+
+**2. Kolo zevnitř ven.** Znak vedle slova hledám na čtvrtém nebo třetím prstenci a čtu znak řady nad ním. U `doly` (`x` `t`) to dá `x` → `d` (čtvrtý prstenec na 55°, třetí na 149°) a `t` → `y` (čtvrtý prstenec na 122°): ze slova `d`·`ol`·`y` zbude jádro `ol`. U `rary` (`y` `o`) dá `o` → `r` (99°) a `y` → `y` (32°), zbude `ar`. `fary` má tytéž znaky a začíná `f`, tam to nesedí. U ostatních dvanácti slov nevyjde nic.
+
+`doly` má tím dvě vysvětlení, která neplatí naráz: buď `x` dá `ol` a `t` dá `d` a `y` (P2 a P3), nebo `x` dá `d`, `t` dá `y` a `ol` zbude. Pro první mluví, že `ol` mají všechna tři slova se znakem `x`.
+
+**3. Jsou slova řádku položky kola, které stojí pod znakem toho řádku?** V bloku `dary` to tak vypadalo: řádek 57 (znak `f`) má slovo `dol` a `d o l` stojí na kole pod devátým místem řady (`f` nebo `p`); řádek 58 (znak `169`) má `dal` a `dal` stojí pod `169`. Přes všech 32 řádků je položek kola ve slovech řádků 71 a znak řádku nad nimi stojí 7krát; kdyby na znaku nezáleželo, vyšlo by to asi 6krát. Znak řádku tedy nevybírá, které položky kola v řádku budou. Ty dva případy byly vybrané.
+
+**Co s tím.** Noční měření I72 ([teorie 1](#teorie-1-co-znak-dela-s-radky)) říká totéž z druhé strany: tabulka „znak → co se stane se slovy řádku“ nevychází. Znak tedy nejspíš není nastavení, kterým se řádek vedle něj převádí přes kolo, aspoň ne žádným z postupů, které jsem zkusila. Co drží dál, je vztah znaků ke slovu sloupce (prosakování a `x` s `ol`), ne k řádku.
+
 ### Tahák
 
 Pro každé slovo sloupce f66r a každý znak vedle něj: kde na kole ten znak stojí sám, co má na svém prstenci vlevo a vpravo, a co stojí na stejném paprsku na ostatních prstencích. Celý tahák je ve výpisu `data/f66r_letter_play_run.txt`, dělá ho `scripts/f66r_letter_play.py`. Úhly jsou středy položek, po směru hodin; „řada“ je druhý prstenec, řada sedmnácti znaků čtyřikrát dokola.
@@ -569,3 +595,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **17:13** Nová kapitola [Hra s písmenky](#hra-s-pismenky) nahoře: místa, kde znaky vedle slova sloupce a kusy toho slova stojí na kole u sebe, a první tři hypotézy, jak by se to dělalo rukou. Nic se v ní neměří. Čtení začátku prvního prstence je od dneška `saly` (rozhodnutí RemoteFox, zapsala jiná relace).
 - **19:29** Hra s písmenky, druhé kolo: [virtuální kolo](#tahak) (`scripts/f57v_virtual_wheel.py`), se kterým se dá točit, a do hry vzatý střed kola. Dva nápisy středu míří na znak `d` řady a všechna čtyři slova sloupce se znakem `d` stojí u nich; `raral` je `aralarar` pozpátku; tři znaky slova `ykeol` jsou na jednom paprsku. Znaky jako nastavení kola nefungují. Body 6 až 10, hypotézy H4 a H5.
 - **19:40** Oprava směru od RemoteFox: nehledá se generátor ani místo, kde slovo na kole leží, ale šifrovací pomůcka a její přepisovací pravidla. Nový oddíl [Přepisovací pravidla](#prepisovaci-pravidla): co ze znaků prosakuje do slova (osm slov z patnácti), pravidlo `x` dá `ol` (tři slova ze tří a jinde ne), kolo jako tabulka 17 znaků krát 4 čtvrtiny, a `doly` složené celé ze znaků `t` (`d` v první čtvrtině, `y` ve druhé) a `x`.
+- **19:56** Řádky listu přes kolo ([oddíl](#radky-listu-pres-kolo)), zadání RemoteFox: znaky jako nastavení, slova řádku po částech. Tři pokusy, žádný nedal postup: převod písmeno po písmenu dává nečitelné znaky řady; kolo čtené zevnitř ven dá celý rám slova jen u `doly` (`x` → `d`, `t` → `y`, zbude `ol`) a `rary`; znak řádku nevybírá položky kola v řádku (7 ze 71, čekalo by se asi 6).
