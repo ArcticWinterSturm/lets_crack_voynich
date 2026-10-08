@@ -61,6 +61,7 @@ LAST_SECTION = "Náměty na články"
 SECTION_TITLES = {
     ".": "Čtení",
     "docs": "Podklady",
+    "tools": "Nástroje",
     "docs/pozorovani": "Pozorování",
     "docs/gramatika": "Gramatika",
     "docs/hypotezy_agenti": "Hypotézy agentů",
