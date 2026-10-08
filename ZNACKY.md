@@ -2472,6 +2472,48 @@ Meze: kontrola se známou odpovědí není; druhá tabulka a celá teorie 21 jso
 
 **Soubory:** `scripts/f66r_counting.py`, `data/f66r_counting_run.txt`, FAKTA I83
 
+#### Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?
+
+Teorie 22 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md); postřeh RemoteFox (8. 10. 2026) „v kruhu máme totiž taky `sa l y`“ a „mi neříkej, že to tam není, když je to stejný list pergamenu“. Teorie 18 počítala slova psaná položkami kola přesně (tři z patnácti proti 0,68); tady totéž pro podobu. Tvary kola jsou položky prstenců 1, 3 a 4 a každý běh dvou až čtyř položek jednoho prstence vedle sebe, po směru zápisu i proti němu. Skóre slova je podoba s nejpodobnějším tvarem (jedna minus editační vzdálenost v glyfech přes delší délku), skóre sloupce průměr přes patnáct slov. Nula: za každé slovo sloupce jiné slovo knihy stejně časté (polovina až dvojnásobek výskytů; u slova, které v knize není, slova s jedním výskytem) a nejvýš o glyf delší nebo kratší, 20 000 takových sloupců. Kalibrace: totéž pro každou patnáctici popisků jdoucích za sebou na jiné stránce. Předpověď v docstringu před prvním během.
+
+**Výsledek:** **ano, slova sloupce jsou kolu blíž: průměrná podoba 0,757 proti 0,634 u sloupců ze stejně vzácných a stejně dlouhých slov knihy (tak vysoko 0,02 % tažených sloupců). Nese to první prstenec (0,01 %) a čtvrtý (0,24 %), třetí nic. Číslo je ale přestřelené dvěma rodinami skoro stejných slov ve sloupci: s jedním slovem z každé rodiny je to 2,93 %, pro první prstenec 0,92 %. A seznamy popisků z jiných stránek jsou kolu blízko taky; f66r je mezi nimi druhý z 55.**
+
+| slovo sloupce | výskytů v knize | nejpodobnější tvar na kole | podoba | průměr u slov k porovnání |
+|---|---|---|---|---|
+| `saiin` | 126 | `saiin` | 1,00 | 0,73 |
+| `saly` | 3 | `saly` (`sa` `l` `y`) | 1,00 | 0,61 |
+| `dary` | 21 | `dary` (`dar` `y` pozpátku) | 1,00 | 0,66 |
+| `qokal` | 194 | `qokar` | 0,80 | 0,77 |
+| `rary`, `fary` | 4, 0 | `dary` | 0,75 | 0,62, 0,59 |
+| `sals`, `salf` | 1, 0 | `sal` (`sa` `l`) | 0,75 | 0,59 |
+| `doly` | 5 | `dol` (`d` `o` `l`) | 0,75 | 0,63 |
+| `qor` | 20 | `or` | 0,67 | 0,66 |
+| `ykeol` | 14 | `lkeeol` | 0,67 | 0,66 |
+| `qotesy` | 0 | `otey` | 0,67 | 0,59 |
+| `ykaly` | 6 | `vsaly` | 0,60 | 0,64 |
+| `qolsa` | 0 | `lsa` | 0,60 | 0,59 |
+| `raral` | 0 | `daram` | 0,60 | 0,59 |
+
+| prstenec | průměrná podoba | u tažených sloupců | tolik nebo víc | s jedním slovem z každé rodiny (11 slov) | u tažených | tolik nebo víc |
+|---|---|---|---|---|---|---|
+| všechny tři | 0,757 | 0,634 | 0,02 % | 0,714 | 0,642 | 2,93 % |
+| první | 0,714 | 0,586 | 0,01 % | 0,688 | 0,594 | 0,92 % |
+| třetí | 0,556 | 0,539 | 29,98 % | 0,553 | 0,545 | 41,28 % |
+| čtvrtý | 0,608 | 0,512 | 0,24 % | 0,579 | 0,517 | 5,90 % |
+
+- **Slov podobných tvaru kola aspoň ze 75 %** je 9 z 15, u tažených sloupců 4,15 (0,53 %).
+- **Bez tří slov psaných přesně** (`saiin`, `saly`, `dary`) je průměrná podoba zbylých dvanácti 0,696 proti 0,625 (2,19 %).
+- **Rodiny:** sloupec má `rary` `dary` `fary` a `sals` `saly` `salf`; když je jedno z rodiny na kole, druhá dvě jsou mu blízko, kdežto tažená slova jsou nezávislá. Proto druhý sloupec tabulky: z každé rodiny jen první slovo sloupce, které samo na kole není (`rary`, `sals`).
+- **Kalibrace na popiscích:** sloupec f66r leží 0,122 nad svými slovy k porovnání; 54 patnáctic popisků z 30 jiných stránek leží v průměru 0,036 nad svými a výš než f66r je jedna (f75v, 0,135; pět nejvyšších f75v 0,135, f75v 0,105, f69r 0,100, fRos 0,098, f73r 0,095). S jedním slovem z každé rodiny leží f66r na 0,072 a stejně vysoko nebo výš je 11 patnáctic z 54; to srovnání je k listu přísné, protože popiskům jejich rodiny zůstaly.
+
+Předpověď: že první prstenec to ponese a třetí nic, vyšlo; čekala jsem 1 až 10 % pro všechny tři prstence (vyšlo 0,02 %, po opravě na rodiny 2,93 %) a nic u čtvrtého (vyšlo 0,24 %, po opravě 5,90 %).
+
+Jak to číst: slova sloupce nejsou náhodný výběr vzácných slov knihy; jsou to slova druhu, který stojí na kole (krátká, se středem `ar`, `al`, `ol`, tedy z týchž dvojic, které kolo píše jako samostatné značky: `sa l y`, `d o l`, `a r`, `dar y`). Totéž platí pro seznamy popisků z lázní a z kosmologie, i když míň. Pravidlo, kterým by slovo sloupce z kola vzniklo, to nedává; říká to, že postřeh „je to tam“ platí pro slovník.
+
+Meze: kontrola se známou odpovědí není; tvarů kola je kolem tisíce a krátké se najdou skoro v čemkoli (průměr u slov k porovnání je 0,59 až 0,77); které slovo z rodiny nechat, jsem zvolila po první tabulce; 54 patnáctic dává rozlišení jen po dvou procentech; běhy čtené proti směru zápisu jsou volba (`dary`). Bez recenze.
+
+**Soubory:** `scripts/f66r_words_from_wheel.py`, `data/f66r_words_from_wheel_run.txt`, `data/f66r_words_from_wheel_run_first.txt` (první běh, bez kalibrace a bez řádku s rodinami), FAKTA I84
+
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
 

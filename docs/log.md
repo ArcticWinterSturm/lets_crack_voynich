@@ -4228,3 +4228,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - I81, čtení přidaná do skriptu po recenzi: všechny háčky jako `s` 15,45 a 0,30 %; bez výstupu `teodar` 12,51 a 7,35 %, s háčky jako `r` 11,48 a 14,15 % (recenze měla 0,10 / 6,70 / 12,20 % při jiném semínku); přebytek kroku +2 u ruky 1 je 364 švů z 9 004 (4,0 %).
 - I80: z odložených pravidel vidí test při 10 % slov 3 ze 4, při 20 % všechna 4; zopakováno s háčky jako `r` (`scripts/wheel_two_rings_hooks.py`, `data/wheel_two_rings_hooks_run.txt`): 7 políček z 90 pod 5 % (náhodou 4,5), nejmenší 1,33 %; stálé φ u ruky 1 16,7 / 16,2 / 8,5 / 18,5 / 4,5 / 3,5.
 - → opraveno ve FAKTA (I77 až I81), ve spisu, v seznamu pokusů, na obou stránkách, v TODO a ve změnách; souhrn na pracovní stránce přepsán.
+
+### Slova sloupce f66r proti tomu, co je psáno na kole (`scripts/f66r_words_from_wheel.py`, `data/f66r_words_from_wheel_run.txt`, `data/f66r_words_from_wheel_run_first.txt`; FAKTA I84)
+
+- tvary: položky a běhy 2 až 4 položek prstenců 1, 3 a 4, oba směry; nula: 20 000 sloupců ze slov stejně častých a o nejvýš glyf jinak dlouhých (slov k porovnání 29 až 3 877 na slovo).
+- všechny tři prstence 0,757 / 0,634 (0,02 %), podobných aspoň ze 75 % 9 / 4,15 (0,53 %); 1. prstenec 0,714 / 0,586 (0,01 %), 7 / 2,65 (0,58 %); 3. prstenec 0,556 / 0,539 (29,98 %); 4. prstenec 0,608 / 0,512 (0,24 %), 4 / 1,38 (3,79 %).
+- bez `saiin`, `saly`, `dary`: 0,696 / 0,625 (2,19 %).
+- jedno slovo z každé rodiny (bez `dary`, `fary`, `saly`, `salf`; 11 slov): 0,714 / 0,642 (2,93 %); 1. prstenec 0,688 / 0,594 (0,92 %); 3. prstenec 41,28 %; 4. prstenec 0,579 / 0,517 (5,90 %).
+- kalibrace: f66r 0,122 nad slovy k porovnání; 54 patnáctic popisků z 30 stránek, průměr 0,036; výš 1 (f75v 0,135); pět nejvyšších f75v 0,135, f75v 0,105, f69r 0,100, fRos 0,098, f73r 0,095; s jedním slovem z rodiny f66r 0,072, stejně nebo výš 11 z 54.
+- nejpodobnější tvary: `saiin`, `saly`, `dary` 1,00; `qokal`–`qokar` 0,80; `rary`, `fary`–`dary`, `sals`, `salf`–`sal`, `doly`–`dol` 0,75.
+- → slovník sloupce je slovník druhu, který stojí na kole; pravidlo to nedává.

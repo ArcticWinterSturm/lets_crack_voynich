@@ -1,0 +1,30 @@
+### Slova sloupce a co je jim na kole nejpodobnější
+
+| slovo | výskytů v knize | slov k porovnání | nejpodobnější na kole | podoba | průměr u slov k porovnání |
+|---|---|---|---|---|---|
+| `rary` | 4 | 1121 | `dary` | 0,75 | 0,62 |
+| `sals` | 1 | 2627 | `sal` | 0,75 | 0,59 |
+| `qor` | 20 | 202 | `or` | 0,67 | 0,66 |
+| `dary` | 21 | 262 | `dary` | 1,00 | 0,66 |
+| `ykeol` | 14 | 388 | `lkeeol` | 0,67 | 0,66 |
+| `saly` | 3 | 1012 | `saly` | 1,00 | 0,61 |
+| `salf` | 0 | 2153 | `sal` | 0,75 | 0,59 |
+| `fary` | 0 | 2153 | `dary` | 0,75 | 0,59 |
+| `qotesy` | 0 | 3877 | `otey` | 0,67 | 0,59 |
+| `ykaly` | 6 | 896 | `vsaly` | 0,60 | 0,64 |
+| `doly` | 5 | 708 | `dol` | 0,75 | 0,63 |
+| `saiin` | 126 | 59 | `saiin` | 1,00 | 0,73 |
+| `qokal` | 194 | 29 | `qokar` | 0,80 | 0,77 |
+| `qolsa` | 0 | 3434 | `lsa` | 0,60 | 0,59 |
+| `raral` | 0 | 3434 | `daram` | 0,60 | 0,59 |
+
+### Sloupec proti sloupcům ze stejně vzácných a stejně dlouhých slov knihy
+
+| prstenec | průměrná podoba | u tažených sloupců | tolik nebo víc | slov podobných aspoň z 75 % | u tažených | tolik nebo víc |
+|---|---|---|---|---|---|---|
+| všechny tři | 0,757 | 0,634 | 0,02 % | 9 | 4,15 | 0,53 % |
+| 1. | 0,714 | 0,586 | 0,01 % | 7 | 2,65 | 0,58 % |
+| 3. | 0,556 | 0,539 | 29,98 % | 2 | 1,55 | 46,78 % |
+| 4. | 0,608 | 0,512 | 0,24 % | 4 | 1,38 | 3,79 % |
+
+Bez tří slov psaných přesně (`saiin`, `saly`, `dary`): průměrná podoba zbylých 12 slov 0,696, u tažených 0,625, tolik nebo víc v 2,19 %.
