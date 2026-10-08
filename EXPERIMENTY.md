@@ -588,7 +588,7 @@ Všechny zápisy (k 8. 10. je jich 61) o kole na f57v, o sloupcích jednotlivýc
 - [Říká krok po čtvrtém prstenci šev ruky 1, a stojí to na tom, jak se prstenec čte?](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte): slabá stopa, která stojí na jednom slově prstence (`teodar`; s ním 0,75 a 2,25 %, bez něj 7 a 14 %); ruce 2 a 3 nic.
 - [Kde v odstavcích f66r a f49v stojí číslované znaky a co stojí u druhých řádků?](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku): 169 a 172 u druhých řádků odstavců na `t`, 195 ne; `sair` u druhých řádků jen na tomhle listu (slabé).
 - [Je znak sloupce f66r počet nebo úhel na kole?](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole): počet od konce prvního prstence je stopa na hraně (3,6 %), na f49v nezopakováno; úhel nic.
-- [Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy): ano (první prstenec; drží i s rodinami slov postavenými v tažených sloupcích); seznamy popisků jsou kolu blízko taky, f66r je mezi nimi 2. z 55.
+- [Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy): tři slova jsou na kole celá (`saiin`, `sa` `l` `y`, `y` `dar`) a mají ve sloupci sourozence, ostatních osm blíž není; táž věc jako teorie 18, síla 1 : 15 až 1 : 170.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.

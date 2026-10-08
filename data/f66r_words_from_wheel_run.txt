@@ -36,6 +36,15 @@ Bez tří slov psaných přesně (`saiin`, `saly`, `dary`): průměrná podoba z
 | 3. | 11 | 0,553 | 0,545 | 41,28 % |
 | 4. | 11 | 0,579 | 0,517 | 5,90 % |
 
+| tvary kola | tvarů | slova | průměrná podoba | u tažených | tolik nebo víc |
+|---|---|---|---|---|---|
+| položky a běhy, pořadí položek oběma směry (jako výš) | 704 | všech 15 | 0,757 | 0,634 | 0,02 % |
+| položky a běhy, pořadí položek oběma směry (jako výš) | 704 | 8 mimo rodiny a `saiin` | 0,669 | 0,640 | 25,40 % |
+| položky a běhy jen po směru zápisu | 393 | všech 15 | 0,705 | 0,624 | 0,63 % |
+| položky a běhy jen po směru zápisu | 393 | 8 mimo rodiny a `saiin` | 0,665 | 0,630 | 21,47 % |
+| jen celé položky, bez běhů | 69 | všech 15 | 0,612 | 0,595 | 31,43 % |
+| jen celé položky, bez běhů | 69 | 8 mimo rodiny a `saiin` | 0,604 | 0,604 | 50,30 % |
+
 | rodiny držené i v tažených sloupcích | slov | průměrná podoba | u tažených | tolik nebo víc |
 |---|---|---|---|---|
 | všechny tři | 15 | 0,757 | 0,626 | 0,00 % |

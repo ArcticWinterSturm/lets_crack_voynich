@@ -4238,3 +4238,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - kalibrace: f66r 0,122 nad slovy k porovnání; 54 patnáctic popisků z 30 stránek, průměr 0,036; výš 1 (f75v 0,135); pět nejvyšších f75v 0,135, f75v 0,105, f69r 0,100, fRos 0,098, f73r 0,095; s jedním slovem z rodiny f66r 0,072, stejně nebo výš 11 z 54.
 - nejpodobnější tvary: `saiin`, `saly`, `dary` 1,00; `qokal`–`qokar` 0,80; `rary`, `fary`–`dary`, `sals`, `salf`–`sal`, `doly`–`dol` 0,75.
 - → slovník sloupce je slovník druhu, který stojí na kole; pravidlo to nedává.
+
+### Třetí nezávislá recenze, zápisy I82 až I84 (`docs/pozorovani/spojeni_recenze_3.md`; agent, opravy zapsala hlavní relace)
+
+- I84 reprodukováno (0,757 / 0,634; 2,93 %; 2,2 %; 0 z 3 000; 0,122; 1 z 54); chyba v kódu žádná; jiné nuly (přesná délka, jen popisky, stejný první nebo poslední glyf) 0,01 až 0,05 %.
+- řádky přidané do skriptu po recenzi: jen po směru zápisu 0,705 / 0,624 (0,63 %; recenze 0,76 %); jen celé položky 0,612 / 0,595 (31,43 %); 8 slov mimo rodiny a `saiin` 0,669 / 0,640 (25,40 %), po směru 0,665 / 0,630 (21,47 %), celé položky 0,604 / 0,604 (50,30 %); různých tvarů 704 / 393 / 69.
+- vlastní počty recenze: nula ze slov se stejnou dvojicí `ar`/`al`/`ol`/`or` 0,677 (0,28 %); rodiny při férovějších stavbách 0,07 až 0,33 %; po jednotkách tři přesné shody 0,58 %, jen po směru dvě a 6,4 %; mezi popisky jen po směru 8 z 54 stejně nebo výš, s celými položkami 30 z 54; pro 8 slov mimo rodiny je f57v mezi kruhovými texty čtvrté.
+- `forms_of`: krok −1 obrací pořadí položek běhu, každou čte po směru; `y` `dar` dává `dary`, čtení pozpátku by dalo `rady`.
+- I83: nula mezi 11 různých znaků 0,1 % / 3,1 % / 2,13 % / 0,6 %; náhodné pořadí řady 0,3 % / 8,3 % / 2,04 % / 4,2 % (5 ze 13 / 5 z 27 / tři podobná slova / všech 27 čísel); položky konce prstence podle přepisu: 2 ze 13, průměrná podoba 0,294 (0,22 %), všech 27 čísel 2,5 %; s jedinou spojenou položkou 37,4 a 38,0 %.
+- I82: tři hypergeometrická čísla přepočítána ručně, sedí.
+- → I84 přepsáno z „slovník téhož druhu“ na „tři slova celá a jejich sourozenci“, síla 1 : 15 až 1 : 170.

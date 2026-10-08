@@ -6,11 +6,11 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 
 ## Kde to stojí (8. 10. ráno)
 
-Pravidlo, které by list f66r dělalo z kola, jsem nenašla: dvaadvacet teorií, osm měření od agentů, dvě nezávislé recenze. Jedna věc ale vyšla, a je to tvůj postřeh: slova sloupce jsou slovník, který stojí na kole.
+Pravidlo, které by list f66r dělalo z kola, jsem nenašla: dvaadvacet teorií, osm měření od agentů, tři nezávislé recenze. Co vyšlo nejvíc, je tvůj postřeh se `sa l y`: tři slova sloupce jsou na kole psaná celá.
 
 **Co drží:**
 
-- **Slova sloupce jsou blízko tomu, co je psáno na kole,** hlavně v prvním prstenci: `saiin`, `sa l y` a `dar y` tam jsou celá, `qokal` má `qokar`, `rary` a `fary` mají `dary`, `sals` a `salf` mají `sa l`, `doly` má `d o l`. Stejně vzácná a stejně dlouhá slova knihy to nedělají (4 tažené sloupce z 20 000; a žádný z 3 000, když se v nich postaví stejné rodiny slov, jaké má sloupec). Seznamy popisků z jiných stránek jsou kolu blízko taky, f66r je mezi nimi druhý z 55 ([tabulka níž](#teorie-22-slova-sloupce-a-kolo), I84; bez recenze).
+- **Tři slova sloupce jsou na kole psaná celá:** `saiin` jako poslední položka prvního prstence, `saly` hned za ní jako `sa` `l` `y`, a `dary` ve čtvrtém prstenci jako `y` `dar`, tedy dvě položky v opačném pořadí. `saly` i `dary` mají ve sloupci po dvou sourozencích o písmeno vedle (`sals`, `salf`; `rary`, `fary`). Tolik přesných shod má 0,6 % náhodně tažených sloupců, bez `y` `dar` 6 %. Ostatních osm slov sloupce kolu blíž není ([tabulka níž](#teorie-22-slova-sloupce-a-kolo), I84).
 - **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě a ve třetím prstenci) a `sh` jako samostatný znak (na kole jen v prstencích 1 a 3). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `c 172`.
 - **Sedm slov sloupce je jedna šablona** (`rary`, `fary`, `dary`, `sals`, `saly`, `salf`, `doly`). Na patnáct slov je to nezvyklé i proti jiným patnácticím slov z knihy.
 - **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov.
@@ -26,7 +26,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: dvaadvacet teorií,
 **Stopy na hraně** (každá kolem jedné ku třiceti až sto, a každá je jedna z mnoha zkoušených věcí, takže dohromady je jich asi tolik, kolik dá náhoda):
 
 - **Krok o dvě místa po čtvrtém prstenci a šev ruky 1:** jediná, která se týká písaře kola. Stojí na jednom slově prstence: `teodar` je dvě místa za `y`, a v textu ruky 1 jde po `-y` často `t`. S ním 1 až 2 %, bez něj 7 až 14 %; u rukou 2 a 3 nic ([zápis](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81).
-- **Znak jako počet:** místo znaku v řadě odpočítané od konce prvního prstence padne u `o` na `saiin` (slovo vedle je `saiin`), u `r` na `qokar` (slovo `qokal`), u `x` na `shkeal` (slovo `ykeol`). Přes všechno zkoušené 3,6 %; na f49v ne ([tabulka níž](#teorie-20-znak-jako-pocet), I83).
+- **Znak jako počet:** místo znaku v řadě odpočítané od konce prvního prstence padne u `o` na `saiin` (slovo vedle je `saiin`), u `r` na `qokar` (slovo `qokal`), u `x` na `shkeal` (slovo `ykeol`). Přes všechno zkoušené 3,6 %; na f49v ne; a stojí to na tom, že konec prstence čteme `saiin` a `dydas` jako celé položky ([tabulka níž](#teorie-20-znak-jako-pocet), I83).
 - **Sedm slov se šablonou stojí každé právě u dvou znaků a pět z nich končí jedním ze svých znaků.** Čtyři z těch pěti končí přímo znakem, u kterého stojí, což je známé od 6. 10. ([tabulka níž](#teorie-14-az-18-sloupce-samy)).
 - **Číslované znaky 169 a 172 stojí u druhých řádků odstavců, které začínají na `t`;** třetí číslovaný znak, 195, tam nestojí (0,60 %). **Tři řádky na `sair` jsou druhé řádky odstavců** (0,20 %); jinde v knize to tak není ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu), I82).
 
@@ -69,7 +69,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: dvaadvacet teorií,
 | 19 | **Řádky vedle slova jsou varianty jedné věty** a mají stejný počet slov z nějakého důvodu („napravo od něj dvě nebo tři varianty. pak jsou tam věty o stejném počtu slov?“). | Podoba slov na stejném místě dvou řádků proti přeházeným řádkům a proti 90 stránkám knihy; rozptyl počtu slov proti naplnění stejně širokých řádků; řádky téhož slova sloupce proti sousedům. | **ne:** f66r je v podobě řádků 27. až 70. z 90 stránek, počet slov dává šířka řádku, řádky téhož slova si podobnější nejsou. [Zápis](ZNACKY.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov), I78 |
 | 20 | **Znak je počet** („možná jsou tam nějaké indexy, ala odpočítej stejné počty od začátku“): místo znaku v řadě sedmnácti se odpočítá po prstenci nebo po řádku. | Položka, na kterou počet padne, proti slovu sloupce a prvnímu slovu řádku; tři prstence, oba směry; proti počtům rozdaným znovu. | **stopa na hraně:** od konce prvního prstence padne `o` na `saiin`, `r` na `qokar` (slovo `qokal`), `x` na `shkeal` (slovo `ykeol`); 1 %, přes všechna zkoušená čísla 3,6 %; na f49v ne; [níž](#teorie-20-znak-jako-pocet) |
 | 21 | **Znak je úhel:** slovo sloupce stojí na kole na úhlu, kde jeho znak stojí v řadě. | Položky prstenců 1, 3 a 4 do 5° od čtyř úhlů znaku proti slovu; proti skupinám rozdaným znovu. | **ne** (23 až 92 %); zůstává jedno pozorování: `saiin` stojí nad švem řady a ve sloupci u `o` 195 `l` (I83) |
-| 22 | **Slova sloupce jsou z kola** („v kruhu máme totiž taky `sa l y`“, „mi neříkej, že to tam není“): každé slovo sloupce je blízko něčemu, co je na kole psáno, jako položka nebo jako pár položek vedle sebe. | Podoba slova s nejpodobnější položkou nebo během položek prstence, proti sloupcům ze stejně vzácných a stejně dlouhých slov knihy; a proti patnácticím popisků z jiných stránek. | **ano pro slovník, ne jako pravidlo:** 0,757 proti 0,634 (4 tažené sloupce z 20 000); drží, i když se v tažených sloupcích postaví stejné rodiny slov, jaké má sloupec (žádný z 3 000); mezi seznamy popisků je f66r 2. z 55; [níž](#teorie-22-slova-sloupce-a-kolo) |
+| 22 | **Slova sloupce jsou z kola** („v kruhu máme totiž taky `sa l y`“, „mi neříkej, že to tam není“): každé slovo sloupce je blízko něčemu, co je na kole psáno, jako položka nebo jako pár položek vedle sebe. | Podoba slova s nejpodobnější položkou nebo během položek prstence, proti sloupcům ze stejně vzácných a stejně dlouhých slov knihy; a proti patnácticím popisků z jiných stránek. | **tři slova celá a jejich sourozenci, jinak nic:** `saiin`, `sa` `l` `y` a `y` `dar` se sourozenci (po jednotkách 0,6 % tažených sloupců, bez `y` `dar` 6 %); osm slov mimo ně kolu blíž není (25 %); je to táž věc jako teorie 18, ne nová; [níž](#teorie-22-slova-sloupce-a-kolo) |
 
 ## Teorie 1: co znak dělá s řádky
 
@@ -239,7 +239,7 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 |---|---|---|
 | `saiin` | `saiin` | poslední položka prvního prstence |
 | `saly` | `sa` `l` `y` | hned za ní, začátek prvního prstence |
-| `dary` | `dar` `y` | čtvrtý prstenec, čteno pozpátku |
+| `dary` | `y` `dar` | čtvrtý prstenec, dvě položky v opačném pořadí (čteno pozpátku by to bylo `rady`) |
 | `qokal` | `qokar` | první prstenec |
 | `rary`, `fary` | `dary` | o jedno písmeno vedle |
 | `sals`, `salf` | `sa` `l` | o jedno písmeno vedle |
@@ -247,11 +247,11 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 | `qor`, `ykeol`, `qotesy` | `or`, `lkeeol`, `otey` | ze dvou třetin |
 | `ykaly`, `qolsa`, `raral` | | nic blízkého |
 
-- **Sloupec je kolu blíž než stejně vzácná a stejně dlouhá slova knihy:** průměrná podoba 0,757 proti 0,634. Tak vysoko vyjdou 4 náhodně tažené sloupce z 20 000.
-- **Nese to první prstenec,** trochu čtvrtý, třetí vůbec.
-- **Rodiny to nevysvětlí:** `rary` `dary` `fary` a `sals` `saly` `salf` jsou dvě rodiny, a když sedí jedno slovo z rodiny, sedí všechna tři. Když ale stejné rodiny postavím i v náhodných sloupcích (jedno tažené slovo a k němu dvě s vyměněným písmenem), nevyjde tak vysoko žádný z 3 000.
-- **Popisky to dělají taky:** seznamy popisků z jiných stránek jsou kolu blíž než slova odstavců. f66r je mezi nimi druhý z 55; výš je jedna patnáctice popisků z f75v.
-- **Co z toho plyne:** sloupec je slovník téhož druhu jako kolo, krátká slova se středem `ar`, `al`, `ol`, a přesně tyhle dvojice kolo píše i jako samostatné značky (`sa l y`, `d o l`, `a r`, `dar y`). Jak by slovo sloupce z kola vzniklo, to neříká.
+- **Tři slova jsou na kole celá** (`saiin`, `saly`, `dary`) **a čtyři další jsou jejich sourozenci** o písmeno vedle. To nese celý výsledek: průměrná podoba sloupce s kolem je 0,757, u stejně vzácných a stejně dlouhých slov knihy 0,634.
+- **Osm slov mimo ty dvě rodiny a `saiin` kolu blíž není** (0,669 proti 0,640; 25 %). „Sloupec je slovník téhož druhu jako kolo“, jak jsem to napsala poprvé, tedy neplatí.
+- **`dary` na kole není v žádném směru čtení:** stojí tam `y` a za ním `dar`. Bez téhle volby je to 0,6 % místo 0,02 %; jen s celými položkami, bez značek vedle sebe, nic (31 %).
+- **Kolik to váží:** dvě rodiny a devět slov je jedenáct jednotek; přesnou shodu na kole mají tři. Tolik má 0,6 % náhodně tažených sloupců, a když se `y` `dar` nepočítá, 6 %. Třetí recenze to shrnula jako 1 : 15 až 1 : 170.
+- **Co z toho plyne:** je to tvůj postřeh doslova. `sa` `l` `y` na začátku prvního prstence je slovo sloupce a ve sloupci stojí i jeho sourozenci. Jak by slovo sloupce z kola vzniklo, to neříká.
 
 ## Teorie 20: znak jako počet
 
@@ -271,7 +271,8 @@ slova sloupce         saiin        qotesy            ykeol         dary         
 - **Tři slova sedí celá nebo skoro:** `saiin` u `o` (místo 1, položka `saiin`), `qokal` u `r` (místo 12, položka `qokar`), `ykeol` u `x` (místo 6, položka `shkeal`).
 - **Tři další aspoň písmenem:** `rary` a `qor` u `y` (místo 15, položka `r`), `dary` u `f` (místo 9, položka `d`).
 - **Sedm nesedí vůbec,** a u téhož znaku stojí různá slova: u `o` taky `qolsa`, u `x` taky `doly`. Samotný počet tedy slovo neurčuje.
-- **Kolik to váží:** když se počty rozdají mezi znaky znovu, tři takhle podobná slova vyjdou v 1 % případů; přes všechno, co jsem v téhle teorii zkoušela (tři prstence, oba směry, odpočítání po řádku), má aspoň jedno stejně vzácné číslo 3,6 % rozdání. Na f49v, kde je taky sloupec znaků, se to nezopakovalo.
+- **Na čem to stojí:** na tom, že konec prvního prstence čteme `saiin` a `dydas` jako dvě položky; přepis tam má čtyři (`s` `aiin`, `dy` `das`). S položkami podle přepisu ty tři dvojice zmizí a nastoupí jiné (`o` s `aiin`, `r` s `okal`). „Něco u konce prvního prstence“ zůstává, jmenovaná slova ne (třetí recenze).
+- **Kolik to váží:** když se počty rozdají mezi znaky znovu, tři takhle podobná slova vyjdou v 1 až 2 % případů; přes všechno, co jsem v téhle teorii zkoušela (tři prstence, oba směry, odpočítání po řádku), má aspoň jedno stejně vzácné číslo 3,6 % rozdání. Na f49v, kde je taky sloupec znaků, se to nezopakovalo.
 - **`r` je v řadě dvakrát** (místa 4 a 12); beru to, které sedí líp. `s`, `sh` a `air` v řadě nejsou, takže `sals` a `saly` v tabulce chybí.
 
 ## Teorie 9 a 10: odstavce listu
@@ -319,3 +320,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **07:47** K teorii 20 přidaný oddíl s tabulkou, kde je to vidět po sloupcích. K stopě u ruky 1 (I81) rychlý počet celých slov: `-r aiin` je silné u všech tří rukou (25 proti 12, 79 proti 21, 110 proti 34), není to tedy věc ruky 1; `teodar` stojí v textu ruky 1 dvakrát a obakrát po slově na `-y`.
 - **07:58** Druhá nezávislá recenze (zápisy I77 až I81 a souhrn; [soubor](docs/pozorovani/spojeni_recenze_2.md)). Našla jednu špatnou nulu: slova sloupce psaná položkami kola jsem srovnala s běžícím textem; proti stejně vzácným slovům knihy jsou to 3 proti 0,7 (1,8 %), tedy stopa, ne „nic“. Dál: háčky čtvrtého prstence jsou „jeden tvar“, ale že je to `r`, arch neunese; stopa u ruky 1 stojí na jediném slově prstence (`teodar`); „právě dva znaky“ není rozvržení řádků. Souhrn nahoře je podle toho přepsaný. Zúžený test dvou prstenců zopakovaný s háčky jako `r`: totéž, nic.
 - **08:05** Teorie 22: po tom, co druhá recenze opravila moji nulu u slov psaných položkami kola, jsem totéž pustila pro podobu místo přesné shody. Vyšlo to: sloupec je kolu blíž než stejně vzácná slova knihy (0,02 %; s jedním slovem z každé rodiny 2,9 %, první prstenec 0,9 %), a mezi seznamy popisků je f66r druhý z 55. Zapsáno jako I84 a nahoře v souhrnu jako první věc, která drží. Recenzí to neprošlo.
+- **08:33** Třetí nezávislá recenze (I82 až I84; [soubor](docs/pozorovani/spojeni_recenze_3.md)). Teorii 22 jsem přečetla silněji, než čísla nesou: není to „slovník téhož druhu“, jsou to tři slova psaná na kole celá a jejich čtyři sourozenci; osm zbylých slov kolu blíž není, a `dary` tam stojí jen jako `y` `dar`. Síla 1 : 15 až 1 : 170. Souhrn nahoře a oddíl teorie 22 jsou přepsané. U teorie 20 (znak jako počet) recenze ukázala, že jmenované dvojice stojí na tom, jak čteme konec prvního prstence.

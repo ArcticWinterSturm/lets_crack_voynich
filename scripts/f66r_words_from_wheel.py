@@ -30,6 +30,11 @@ Families  The column has two families of words that differ by one glyph (rary da
           its first word) and its two fellows are made from it by putting the same glyph in the same
           place as in the column (d and f for the first glyph; y and f for the last), DRAWS_KEPT times.
 
+Narrower  After the third review of 8. 10. 2026, which counted them first: the same with the forms read
+          with the writing only (a run "against it" here is the items in the opposite order, each read
+          forward: y dar gives dary, which the wheel has in neither direction of reading); with whole
+          items only; and for the eight words outside the two families and saiin (OUTSIDE).
+
 The book is every locus outside f57v and f66r, glyph by glyph, nothing merged. There is no control with a
 known answer; the null says what words of that kind do by themselves, and the labels what lists of labels
 do.
@@ -62,6 +67,7 @@ EVERY = "všechny tři"
 SIBLINGS = ("dary", "fary", "saly", "salf")
 FAMILIES = ((("rary", "dary", "fary"), 0), (("sals", "saly", "salf"), -1))
 DRAWS_KEPT = 3000
+OUTSIDE = ("qor", "ykeol", "qotesy", "ykaly", "doly", "qokal", "qolsa", "raral")
 
 Word = tuple[str, ...]
 
@@ -121,6 +127,22 @@ def main() -> None:
         print(f"| {name if name == EVERY else name[-1] + '.'} | {len(single)} | {czech(mean, 3)} | {czech(sum(means) / DRAWS, 3)} | {czech(sum(1 for other in means if other >= mean) / DRAWS * 100, 2)} % |")
     print()
 
+    print("| tvary kola | tvarů | slova | průměrná podoba | u tažených | tolik nebo víc |")
+    print("|---|---|---|---|---|---|")
+    outside = [place for place, text in enumerate(written) if text in OUTSIDE]
+    kinds_of_forms = (
+        ("položky a běhy, pořadí položek oběma směry (jako výš)", tuple({form for name in RINGS for form in forms[name]})),
+        ("položky a běhy jen po směru zápisu", tuple({form for name in RINGS for form in forms_of(items[name], (1,))})),
+        ("jen celé položky, bez běhů", tuple({match.glyphs(item[0]) for name in RINGS for item in items[name] if "@" not in item[0]})),
+    )
+    for said, every_form in kinds_of_forms:
+        score = {word: max(likeness(word, form) for form in every_form) for word in kinds}
+        for chosen, which in ((range(len(words)), "všech 15"), (outside, f"{len(outside)} mimo rodiny a `saiin`")):
+            mean = sum(score[words[place]] for place in chosen) / len(chosen)
+            means = [sum(score[draw[place]] for place in chosen) / len(chosen) for draw in draws]
+            print(f"| {said} | {len(every_form)} | {which} | {czech(mean, 3)} | {czech(sum(means) / DRAWS, 3)} | {czech(sum(1 for other in means if other >= mean) / DRAWS * 100, 2)} % |")
+    print()
+
     print("| rodiny držené i v tažených sloupcích | slov | průměrná podoba | u tažených | tolik nebo víc |")
     print("|---|---|---|---|---|")
     place_of = {text: place for place, text in enumerate(written)}
@@ -174,21 +196,21 @@ def comparable(word: Word, counts: Counter) -> list[Word]:
     return [other for other, count in counts.items() if other != word and abs(len(other) - len(word)) <= 1 and (count == 1 if not own else own / 2 <= count <= own * 2)]
 
 
-def forms_of(ring: list) -> dict[Word, str]:
+def forms_of(ring: list, steps: tuple[int, ...] = (1, -1)) -> dict[Word, str]:
     """
-    Every item of the ring and every run of two to RUN items side by side, either way round, as glyphs,
-    with where it stands.
+    Every item of the ring and every run of two to RUN items side by side, as glyphs, with where it stands.
+    A step of -1 takes the items of a run in the opposite order; every item is read forward.
     """
     found: dict[Word, str] = {}
     for start in range(len(ring)):
         for length in range(1, RUN + 1):
-            for step in (1, -1):
+            for step in steps:
                 run = [ring[(start + step * place) % len(ring)] for place in range(length)]
                 if any("@" in item[0] for item in run):
                     continue
 
                 form = tuple(glyph for item in run for glyph in match.glyphs(item[0]))
-                found.setdefault(form, f"{' '.join(code(item[0]) for item in run)} ({run[0][1]:.0f}°{', pozpátku' if step == -1 and length > 1 else ''})")
+                found.setdefault(form, f"{' '.join(code(item[0]) for item in run)} ({run[0][1]:.0f}°{', položky v obráceném pořadí' if step == -1 and length > 1 else ''})")
     return found
 
 
