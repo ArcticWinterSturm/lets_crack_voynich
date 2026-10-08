@@ -15,7 +15,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 
 | č. | teorie | čím se zkouší | stav |
 |---|---|---|---|
-| 1 | **Znak z kola říká, co se v řádcích vedle slova nepíše.** V řádcích u slova sloupce chybí slova končící jeho položkou čtvrtého prstence (rychlý počet: 11 proti 23). | Rozložit slova řádků na začátek, jádro a koncovku a pro každý znak sloupce a každou položku prstence spočítat, které části v jeho řádcích chybějí a které přebývají; proti přeházeným řádkům; totéž na f49v. | běží (agent) |
+| 1 | **Znak z kola říká, co se v řádcích vedle slova nepíše.** V řádcích u slova sloupce chybí slova končící jeho položkou čtvrtého prstence (rychlý počet: 11 proti 23). | Rozložit slova řádků na začátek, jádro a koncovku a pro každý znak sloupce a každou položku prstence spočítat, které části v jeho řádcích chybějí a které přebývají; proti přeházeným řádkům; totéž na f49v. | **ne jako pravidlo:** úbytek se potvrdil (16 proti 27,7; 3,7 %), ale stojí na zarovnání z teorie 3; tabulka „znak → co se stane“ nevychází (147 měr); [níž](#teorie-1-co-znak-dela-s-radky) |
 | 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti přeházeným slovům; se zasazeným pravidlem jako kontrolou. | běží (agent) |
 | 3 | **Shoda sloupce slov se čtvrtým prstencem není náhoda z hledání.** | Totéž hledání pustit na jiné sloupce patnácti slov (popisky jiných stránek, náhodná slova knihy) a podívat se, jak často najde stejně dobrou shodu. Nezávislá kontrola skriptu. | **ne:** stejně vzácnou shodu najde hledání na 4,3 % náhodných listů, a při jednom čtení dvou háčků stejného tvaru zbyde 7 slov z 15, což je běžné; [níž](#teorie-3-je-shoda-se-ctvrtym-prstencem-nahoda) |
 | 4 | **Slova sloupce jsou poskládaná z kola:** znak čtvrtého prstence, střed, znak ze sloupce znaků; u slov, kde položka prstence není písmeno, kterým slovo může začínat nebo končit, platí jiné pravidlo. | Rozklad všech patnácti slov a co mají společného ta, která nesedí. | **zčásti:** sedm slov má jednu šablonu o čtyřech místech a první místo plní znak z kola; [níž](#teorie-4-z-ceho-jsou-slova-sloupce) |
@@ -23,6 +23,16 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: podoba slov, stejná jádra, stejné začátky a konce; proti paprskům rozdaným znovu mezi slova sloupce. | **ne:** podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75, stejný začátek 12 proti 14,0, stejný konec 18 proti 21,6 (všude 72 až 88 %). Rychlý počet. |
 | 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet. |
 | 8 | **Řádky nesou části slova sloupce, u kterého stojí:** jeho prostředek (`ar`, `al`, `ol`, `or`), první nebo poslední glyf, nebo kus slova. | Šest měr přes všech 266 slov řádků; proti slovům sloupce rozdaným znovu mezi bloky. Nestojí na zarovnání s kolem. | **ne:** prostředek 25 proti 25,5, stejný začátek 24 proti 19,9 (24 %), kus tří glyfů 10 proti 9,5; stejný konec je spíš vzácnější (70 proti 82,2; 7 %). Rychlý počet. |
+
+## Teorie 1: co znak dělá s řádky
+
+Agent rozložil slova všech řádků na f66r a f49v na části a hledal, co se u kterého znaku mění ([poznámky](docs/pozorovani/spojeni_radky.md), [zápis](ZNACKY.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v), I72).
+
+- **Tabulka „znak → co se stane“ nevychází.** Ze 147 měr vyšlo pod 5 % dvanáct, náhodou by jich bylo asi sedm.
+- **Kdyby tam plné pravidlo bylo, vidět by bylo:** u znaku se čtyřmi řádky v 97 až 100 % kontrolních běhů. U znaku s jediným řádkem (devět ze šestnácti znaků f66r, všechny číslované) nejde poznat nic.
+- **Řádky téhož znaku si na f66r nejsou podobnější, ale méně podobné než náhodné** (50 dvojic slov se stejným jádrem proti 79,4). Opakované znaky stojí u zvláštních řádků (`y` u řádků 1, 5, 14 a 17), jednorázové u běžných řádků posledního odstavce. Kdyby znak byl nastavení pomůcky, čekala bych opak.
+- **Stejné znaky nedělají na obou listech totéž:** slova v řádku pod znakem jím na f66r začínají častěji (25 proti 15,6), na f49v nikdy (0 proti 3,5).
+- **Úbytek slov končících položkou čtvrtého prstence se potvrdil** (16 proti 27,7; 3,7 %), ale zčásti stojí na jediné položce (`y`) a celý na zarovnání, které je na úrovni náhody.
 
 ## Teorie 3: je shoda se čtvrtým prstencem náhoda?
 
@@ -116,3 +126,4 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **05:00** Teorie 6 (řádek jako rozvinutí slov na paprsku) nevyšla. Čekám na agenty.
 - **05:25** Kalibrace je zpět: shoda sloupce slov se čtvrtým prstencem je na úrovni náhody (4,3 % náhodných listů; dvě shody stojí na dvojím čtení jednoho háčku). Opraveno ve spisu, v tabulkách měření i na stránce analýzy. Teorie 4 a 5 na ní stojí; šablona sedmi slov na ní nestojí.
 - **05:28** Teorie 8 (řádky nesou části slova sloupce) nevyšla. Čekám na agenty u teorií 1 a 2.
+- **05:35** Teorie 1 je zpět: tabulka „znak → co se stane“ nevychází, řádky téhož znaku si jsou na f66r spíš méně podobné. Zapsáno jako I72. Běží už jen agent na teorii 2.

@@ -47,6 +47,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 
 **Co se nepotvrdilo**
 
+- **Znak před řádkem na f66r a f49v nedělá s textem řádku nic, co by šlo vyčíst:** 147 měr, pod 5 % dvanáct (náhodou asi 7); řádky téhož znaku si na f66r nejsou podobnější, spíš naopak (I72, [zápis](#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v)).
 - **Prstence 1 a 3 se zprava doleva nečtou:** slova pozpátku nedávají tvary písma (platný tvar 31 slov ze 48 popředu, 1 pozpátku; kontrola pozná směr vždy) a pořadí položek proti směru nemá šev textu (I69, [zápis](#ctou-se-prstence-1-a-3-zprava-doleva)).
 - Sloupec na f49v nejde v pořadí kruhu (E22).
 - Jednotlivé vrstvy teorie kola jako tabulka u rukou 2 a 3 nejsou: znak na začátku řádku spolehlivě, místo v řádku a arch slabě (I42). Obě kola naráz test nerozhodne: každý arch by musel nést dvakrát až čtyřikrát víc slov, a to další text nepřinese (I53).
@@ -365,6 +366,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Která slova kola stojí i jinde, a kde stojí `dairal`? | 24 z 60 jen na kole, 11 jinde nejvýš pětkrát. `dairal`: 5 výskytů, řádek otvírá dvakrát ze tří, odstavec nikdy; `air` řádek nezačíná nikdy. Vzácná slova kola na stránkách s kruhy. | bez zasazené kontroly; správná nula (jiný kruhový text) neměřena | I64 až I66 | [zápis](#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal) |
 | Je první čtvrtina třetího prstence zápis pravidla se dvěma příklady? | Dva příklady drží: celý rám u 2 skupin z 15 (rozdání 0,51 %), u ostatních 13 nic. V knize rám obecně není (o 1,9 až 4,1 odchylky míň než náhoda), ale `o…od` a `l…ol` sdílejí po sloučení `k`/`t` 6 středů z 12 a 18. | jeden list; sloučení přidáno po prvním běhu; v podobách s řezem dvojče není | I68 | [zápis](#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady) |
 | Čtou se prstence 1 a 3 zprava doleva? | Ne. Slova pozpátku: platný tvar 1 ze 48 (popředu 31). Položky proti směru: šev záporný, po směru kolem nuly; text čtený pozpátku dá takový rozdíl nejvýš v 1,6 % vzorků. | pořadí po směru samo je slabé (slova vedle sebe 27 až 55 % při rozdání); jeden list | I69 | [zápis](#ctou-se-prstence-1-a-3-zprava-doleva) |
+| Co dělá znak před řádkem s textem řádku (f66r, f49v)? | Nic čitelného: ze 147 měr pod 5 % dvanáct (náhodou asi 7,4). Řádky téhož znaku na f66r méně podobné než náhodné (50 proti 79,4 dvojic se stejným jádrem). | 32 a 26 řádků; pravidlo u znaku s jedním řádkem vidět nejde | I72 | [zápis](#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -2152,6 +2154,23 @@ Kontrola se stejným počtem švů: úseky jiného textu čtené popředu a pozp
 Meze: jeden list, 48 slov, 26 a 20 švů. Obrácení je po glyfech, zrcadlení tahů se nezkouší. Šev se učí na odstavcích, kolo je jiný druh textu a jeho šev po směru je v absolutní hodnotě kolem nuly, pod mediánem kontroly. Třetí prstenec má málo míst, mezi která jde slova rozdat. O značkách to neříká nic. Předpověď agenta zapsaná před během: čtení 1 vyšlo; u čtení 2 čekal „nerozhodnuto“ a kontrolu na 60 až 80 %, kontrola vyšla silnější. Dělení švů na „vedle sebe“ a „přes značky“ a kontrolu na zamíchaném textu přidal po prvním běhu. Bez nezávislé recenze.
 
 **Soubory:** `scripts/f57v_reading_direction.py`, `data/f57v_reading_direction_run.txt`, FAKTA I69
+
+#### Co dělá znak před řádkem s textem řádku na f66r a f49v?
+
+Teorie 1 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md) (zadání RemoteFox 8. 10. 2026: rozkládat slova na začátek, jádro a koncovku a hledat, co znak s řádkem dělá). Změřil agent; výpis jsem prošla. Listy f66r (32 řádků) a f49v (26 řádků) mají před každým řádkem samostatný znak. Hledalo se, které části slov v řádcích u daného znaku chybějí nebo přebývají, jestli se u některého znaku jedna hodnota nahrazuje jinou, jestli řádky téhož znaku sdílejí slova, co dělá znak sám ve slovech svého řádku a řádku pod sebou a nad sebou, a na f66r totéž pro položku čtvrtého prstence, která patří slovu sloupce (I70). Nula: znaky rozdané znovu mezi řádky listu, položky mezi bloky. Šest podob textu. Kandidáti z listů se zkoušeli i na řádcích knihy s prvním glyfem řádku místo znaku.
+
+**Výsledek:** **slabé. Tabulka „znak → co se stane“ z těch dvou listů nevychází: ze 147 měr vyšlo pod 5 % dvanáct (náhodou asi 7,4), pod 1 % jedna (náhodou asi 1,5), a nejvzácnější (0,96 %) po vynásobení počtem měr nezbyde.**
+
+- **Kontrola říká, co by vidět bylo:** pravidlo, které u znaku se čtyřmi řádky mění koncovku všech slov, postup najde v 97 až 100 % běhů, v polovině slov ve 24 až 74 %; znak přidaný před čtvrtinu slov ve 100 %. U znaku s jedním řádkem (devět ze šestnácti znaků f66r, včetně všech číslovaných) nenajde nic nikdy. Prázdné běhy dávají 1 až 8 %.
+- **Slov, která končí položkou čtvrtého prstence svého bloku, je 16 tam, kde rozdání položek mezi bloky dá 27,7** (tak málo ve 3,7 %; přes podoby 2,7 až 7,0 %). Zčásti to stojí na položce `y` u bloku `saly` (bez ní 12 proti 17,4; 15,5 %), a celé na zarovnání z I70, které je samo na úrovni náhody.
+- **Řádky téhož znaku si na f66r nejsou podobnější, ale méně podobné než náhodné:** dvojic slov se stejným jádrem ve dvou řádcích téhož znaku je 50 proti 79,4 (1,3 %). Opakované znaky stojí u zvláštních řádků (`y` u řádků 1, 5, 14, 17), jednorázové u běžných řádků posledního odstavce. Čtení „znak je stav šifry“ by čekalo opak. Na f49v je to obráceně (70 proti 42,8).
+- **Stejné znaky nedělají na obou listech totéž.** Slova v řádku pod znakem jím na f66r začínají častěji (25 proti 15,6; 3,4 %), na f49v nikdy (0 proti 3,5; 1,7 %). Slov končících znakem svého řádku je na f66r 18 proti 25,2 (6,6 %), na f49v 11 proti 11,7.
+- **Na řádcích knihy se žádný kandidát neukázal** (patnáct kandidátů, všechno do 2,3 rozptylu, největší odchylka opačným směrem než list).
+- **Stopa jen na f49v:** řádky u `r` končí na `y` všechny tři, řádky u `y` nikdy.
+
+Meze: 32 a 26 řádků; jen sedm znaků na listu má aspoň dva řádky. Na f49v je sloupec pevná řada, takže rozdání znaků tam není úplně fér nula. První běh měl chybu v jedné míře (prázdné běhy „viděly pravidlo“ v 65 %), chytila ji kontrola; výpis je uložen jako `_run_first.txt`. Bez nezávislé recenze.
+
+**Soubory:** `scripts/f66r_line_parts.py`, `data/f66r_line_parts_run.txt`, `data/f66r_line_parts_run_first.txt`, [poznámky](docs/pozorovani/spojeni_radky.md), FAKTA I72
 
 ### Pokusy se stroji a koly
 

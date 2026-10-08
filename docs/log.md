@@ -4078,3 +4078,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - hlavní relace nad výřezy: háčky čtvrtého prstence na 323°, 24°, 70°, 137° a 282° jsou jeden tvar, stejný jako `r` v řadě; `r` na 106° je čárka s tečkou; `s` v prvním prstenci (98°) má dole bříško.
 - recenze: chyba v kódu nenalezena; první dvě nejvzácnější porovnání jsou totéž zarovnání; společný kus sloupce znaků má na prstenci 170, ne 172.
 - → I70 z „stopa, asi 10 %“ na „na úrovni náhody“; opraveno ve spisu, ve FAKTA a na stránce analýzy.
+
+### Co dělá znak před řádkem s textem řádku: f66r a f49v (`scripts/f66r_line_parts.py`, `data/f66r_line_parts_run.txt`, `docs/pozorovani/spojeni_radky.md`; FAKTA I72; agent, zapsala hlavní relace)
+
+- 147 měr na textu, jak je psán: pod 5 % 12 (náhodou asi 7,4), pod 1 % 1 (asi 1,5); nejvzácnější 0,96 % (stejný posun jádra u společných znaků obou listů, táhne znak `s`).
+- slova končící položkou 4. prstence svého bloku: 16 proti 27,7 (3,7 %); přes podoby 16 / 27,3, 23 / 34,4, 22 / 34,1, 21 / 33,3, 16 / 27,8, 13 / 24,7; bez položky `y` 12 proti 17,4 (15,5 %).
+- dvojice slov se stejným jádrem ve dvou řádcích téhož znaku: f66r 50 proti 79,4 (1,3 % zdola), f49v 70 proti 42,8 (0,96 % shora).
+- slova končící znakem svého řádku: f66r 18 proti 25,2 (6,6 %); slova v řádku pod znakem jím začínají: f66r 25 proti 15,6 (3,4 %), f49v 0 proti 3,5 (1,7 % zdola).
+- kontrola: plné pravidlo u znaku se čtyřmi řádky 97 až 100 %, v polovině slov 24 až 74 %; znak přidaný před čtvrtinu slov 100 %; znak s jedním řádkem nikdy; prázdné běhy 1 až 8 %.
+- první běh: jedna míra řadila pozorovanou tabulku nefér, prázdné běhy „viděly pravidlo“ v 65 % a 38 %; opraveno, výpis uložen jako `_run_first.txt`.
+- → tabulka „znak → co se stane“ nevychází; rychlý počet „11 proti 23“ se potvrdil jako 16 proti 27,7, ale stojí na zarovnání z I70.
