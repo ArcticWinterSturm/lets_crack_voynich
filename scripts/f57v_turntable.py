@@ -223,6 +223,9 @@ PAGE = """<!doctype html>
 <style>
   body { font-family: sans-serif; margin: 12px; background: #f4efe6; color: #222; }
   #bench { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: flex-start; }
+  #left { width: min(97vmin, 1350px); }
+  #under { overflow-x: auto; }
+  #controls td.read { min-width: 12em; }
   #stage { position: relative; width: min(97vmin, 1350px); aspect-ratio: 1; touch-action: none; user-select: none; cursor: grab; }
   #stage.draws { cursor: crosshair; }
   #wheel { position: absolute; inset: 4.5%; }
@@ -256,16 +259,16 @@ PAGE = """<!doctype html>
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Čar může být víc, chytí se ta, která je myši nejblíž; tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Čar může být víc, chytí se ta, která je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
 <p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
 <p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
  barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
  &nbsp; čáry: <button id="addRay">přidat</button> <button id="dropRay">ubrat</button></p>
 <div id="bench">
-<div>
+<div id="left">
 <div id="stage"><div id="wheel" class="labelled">__LAYERS__<svg id="sheet" viewBox="-__OUTER__ -__OUTER__ __WIDTH__ __WIDTH__">__SHEETS__</svg><div id="rays"></div></div></div>
-<table id="controls"></table>
+<details><summary>co stojí na čarách a krokování prstenců</summary><div id="under"><table id="controls"></table></div></details>
 <p><button id="reset">prstence zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
 </div>
 <div id="side">
