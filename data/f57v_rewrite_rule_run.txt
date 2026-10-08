@@ -1,0 +1,109 @@
+### Skupiny značek a slova kolem nich
+
+| prstenec | slovo před | značky | slovo za | slovo za začíná první značkou | končí oběma |
+|---|---|---|---|---|---|
+| 1 | `saiin` | `v` | `sa` | ne | – |
+| 1 | `sa` | `l` `y` | `soeos` | ne | ne |
+| 1 | `soeos` | `v` `s` `a` `r` | `okees` | ne | ne |
+| 1 | `okees` | `o` `d` | `soefchees` | ne | ne |
+| 1 | `soefchees` | `l` `g` | `sos` | ne | ne |
+| 1 | `defo` | `f` `o` | `rkedam` | ne | ne |
+| 1 | `rkedam` | `sh` | `ofol` | ne | – |
+| 1 | `yty` | `s` `y` | `daiir` | ne | ne |
+| 1 | `pchchy` | `a` `r` | `opaiin` | ne | ne |
+| 1 | `karody` | `v` `r` | `okeey` | ne | ne |
+| 1 | `okal` | `d` `o` `l` | `shkeal` | ne | ne |
+| 1 | `dydas` | `o` `k` | `sher` | ne | ne |
+| 3 | `shes` | `o` `d` | `okeeod` | ano | v pořadí |
+| 3 | `okeeod` | `l` `o` | `lkeeol` | ano | obráceně |
+| 3 | `dkedar` | `y` `f` | `aros` | ne | ne |
+| 3 | `aros` | `s` `y` | `chedaiin` | ne | ne |
+| 3 | `chedaiin` | `k` | `eeety` | ne | – |
+| 3 | `eeety` | `x` | `deeodal` | ne | – |
+| 3 | `deeodal` | `v` `o` | `tchor` | ne | ne |
+| 3 | `tchor` | `sh` | `kedar` | ne | – |
+| 3 | `dal` | `172` | `daiin` | ne | – |
+| 3 | `daro` | `v` | `daiin` | ne | – |
+
+### Značky proti slovu za nimi
+
+| co | skupin | sedí | které | při novém rozdání slov v průměru | tolik nebo víc |
+|---|---|---|---|---|---|
+| slovo začíná první značkou | 22 | 2 | `o` `d` `okeeod`, `l` `o` `lkeeol` | 1,64 | 50,53 % |
+| slovo končí poslední značkou | 22 | 2 | `d` `o` `l` `shkeal`, `o` `d` `okeeod` | 1,09 | 30,09 % |
+| slovo končí oběma značkami v pořadí | 15 | 1 | `o` `d` `okeeod` | 0,28 | 25,17 % |
+| slovo končí oběma značkami obráceně | 15 | 1 | `l` `o` `lkeeol` | 0,09 | 9,29 % |
+| celý rám: začíná první a končí oběma | 15 | 2 | `o` `d` `okeeod`, `l` `o` `lkeeol` | 0,14 | 0,51 % |
+
+### Značky proti slovu před nimi
+
+| co | skupin | sedí | které | při novém rozdání slov v průměru | tolik nebo víc |
+|---|---|---|---|---|---|
+| slovo začíná první značkou | 22 | 1 | `o` `d` `okees` | 1,28 | 75,15 % |
+| slovo končí poslední značkou | 22 | 3 | `f` `o` `defo`, `s` `y` `yty`, `d` `o` `l` `okal` | 1,32 | 13,39 % |
+| slovo končí oběma značkami v pořadí | 15 | 1 | `f` `o` `defo` | 0,23 | 21,07 % |
+| slovo končí oběma značkami obráceně | 15 | 0 | – | 0,00 | 100,00 % |
+| celý rám: začíná první a končí oběma | 15 | 0 | – | 0,09 | 100,00 % |
+
+### Slova knihy, která začínají znakem, kterým končí
+
+Slova o 4 glyfech a víc v odstavcích. Nula: první glyfy rozdané znovu mezi slova se stejným středem, 200krát.
+
+| podoba textu | slov | první glyf je jeden z posledních dvou | při novém rozdání | odchylek | `o…od` / rozdání | `l…ol` / rozdání | středů, které nosí obojí |
+|---|---|---|---|---|---|---|---|
+| jak je psán | 24300 | 2090 (8,6 %) | 2204 | -4,1 (jedna je 27 slov) | 21 / 28,8 | 37 / 80,1 | 3 z 16 a 20 |
+| očištěný | 23613 | 1937 (8,2 %) | 1991 | -1,9 (jedna je 29 slov) | 21 / 29,1 | 37 / 74,5 | 3 z 16 a 20 |
+| opatrný řez | 20647 | 1485 (7,2 %) | 1560 | -3,1 (jedna je 24 slov) | 30 / 33,6 | 4 / 7,5 | 1 z 13 a 4 |
+| volný řez | 20416 | 1646 (8,1 %) | 1699 | -2,1 (jedna je 25 slov) | 58 / 71,2 | 10 / 11,7 | 0 z 18 a 10 |
+| samostatná slova | 22028 | 1631 (7,4 %) | 1706 | -3,3 (jedna je 23 slov) | 18 / 22,4 | 4 / 48,5 | 0 z 13 a 4 |
+| bucket | 23392 | 2141 (9,2 %) | 2202 | -2,2 (jedna je 28 slov) | 23 / 31,2 | 47 / 85,1 | 2 z 18 a 19 |
+
+- jak je psán: `k`, `kche`, `ke`
+- očištěný: `k`, `kche`, `ke`
+- opatrný řez: `ke`
+- volný řez: žádný
+- samostatná slova: žádný
+- bucket: `k`, `ke`
+
+### Sdílejí rámy kola středy víc než jiné dvojice rámů?
+
+Dvojice rámů, které mají aspoň 10 středů každý a liší se začátkem i koncem. Podíl je z menšího z obou rámů.
+
+| podoba textu | volné tvary | středů `o…od` | středů `l…ol` | společných | podíl | dvojic rámů | se stejným nebo větším podílem |
+|---|---|---|---|---|---|---|---|
+| jak je psán | jak jsou | 16 | 20 | 3 | 19 % | 9970 | 22 % |
+| jak je psán | sloučené | 12 | 18 | 6 | 50 % | 6620 | 2 % |
+| očištěný | jak jsou | 16 | 20 | 3 | 19 % | 8409 | 21 % |
+| očištěný | sloučené | 12 | 18 | 6 | 50 % | 6094 | 2 % |
+| opatrný řez | jak jsou | 13 | 4 | 1 | 25 % | 3628 | 15 % |
+| opatrný řez | sloučené | 9 | 4 | 1 | 25 % | 2530 | 17 % |
+| volný řez | jak jsou | 18 | 10 | 0 | 0 % | 1359 | 100 % |
+| volný řez | sloučené | 12 | 10 | 0 | 0 % | 1020 | 100 % |
+| samostatná slova | jak jsou | 13 | 4 | 0 | 0 % | 2535 | 100 % |
+| samostatná slova | sloučené | 9 | 4 | 1 | 25 % | 1478 | 21 % |
+| bucket | jak jsou | 18 | 19 | 2 | 11 % | 6282 | 35 % |
+| bucket | sloučené | 14 | 17 | 5 | 36 % | 4367 | 8 % |
+
+Text, jak je psán, volné tvary jak jsou:
+
+- `o…od`: `otod` 2, `oteod` 2, `oteeod` 2, `otchod` 2, `okod` 2, `otalod` 1, `opolkod` 1, `opod` 1, `opchod` 1, `olsheod` 1, `olchod` 1, `okeod` 1, `okechod` 1, `okchod` 1, `okcheod` 1, `ofshod` 1
+- `l…ol`: `lcheol` 8, `lkeol` 5, `lkol` 3, `lchol` 3, `lkeeol` 2, `ldol` 2, `lshol` 1, `lsheol` 1, `lpychol` 1, `lolol` 1, `lolkeol` 1, `lkodol` 1, `lklcheol` 1, `lkeopol` 1, `lkeedol` 1, `lkcheol` 1, `lkalol` 1, `lfol` 1, `lchdol` 1, `larorol` 1
+- společné středy: `k`, `kche`, `ke`
+
+Text, jak je psán, volné tvary sloučené:
+
+- `o…od`: `okod` 4, `okeod` 3, `okchod` 3, `opchod` 2, `okeeod` 2, `opolkod` 1, `opod` 1, `olchod` 1, `olcheod` 1, `okechod` 1, `okcheod` 1, `okalod` 1
+- `l…ol`: `lcheol` 9, `lkeol` 5, `lchol` 4, `lkol` 3, `lkeeol` 2, `ldol` 2, `lpychol` 1, `lpol` 1, `lolol` 1, `lolkeol` 1, `lkodol` 1, `lklcheol` 1, `lkeopol` 1, `lkeedol` 1, `lkcheol` 1, `lkalol` 1, `lchdol` 1, `larorol` 1
+- společné středy: `k`, `kal`, `kche`, `ke`, `kee`, `p`
+
+### Dva volné znaky před slovem v běžném textu
+
+| podoba textu | dvojic se slovem za nimi | slovo začíná prvním znakem / rozdání | slovo končí oběma / rozdání | celý rám / rozdání | celý rám tolik nebo víc |
+|---|---|---|---|---|---|
+| jak je psán | 64 | 8 / 6,3 | 2 / 2,0 | 0 / 0,7 | 100,0 % |
+| očištěný | 64 | 8 / 6,4 | 2 / 2,0 | 0 / 0,7 | 100,0 % |
+| opatrný řez | 187 | 18 / 13,4 | 7 / 5,3 | 1 / 2,2 | 90,9 % |
+| volný řez | 191 | 17 / 17,9 | 7 / 5,7 | 1 / 2,3 | 92,1 % |
+| samostatná slova | 251 | 29 / 21,5 | 5 / 5,8 | 0 / 1,1 | 100,0 % |
+| bucket | 12 | 2 / 1,8 | 0 / 0,0 | 0 / 0,0 | 100,0 % |
+

@@ -4020,3 +4020,16 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - první běh: práh „do 6°“ zvolený od oka padl těsně pod `o d` (6,4°) a dal 1 ze 6; nahrazeno řadou čtyř vzdáleností. Rovnoběžnost prstenců, kterou jsem čekala, nevyšla.
 - RemoteFox nad čísly: „to V je, že to skočilo seshora, nebo naopak, a spojuje to saiin a daiin“.
 - → spoj prstence váže, směr čtení nerozhodnut (`v` stojí těsně u konce třetího a začátku prvního), „nevešel se“ nesedí; jiné kruhové stránky neměřeny.
+
+### Hypotéza 4: dva příklady přepisovacího pravidla (`scripts/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`; FAKTA I68; hlavní relace)
+
+- kolo: 22 skupin značek v prstencích 1 a 3, z toho 15 o dvou a více značkách; slovo za skupinou začíná první značkou 2 (rozdání 1,64; 50,5 %), končí poslední 2 (1,09; 30,1 %), končí oběma v pořadí 1 (0,28), obráceně 1 (0,09), celý rám 2 (0,14; 0,51 %).
+- slovo před skupinou: začíná první značkou 1 (1,28), končí poslední 3 (1,32; 13,4 %): `defo` `f o`, `yty` `s y`, `okal` `d o l`; celý rám 0.
+- kniha, slova o 4+ glyfech, první glyf jeden z posledních dvou, vidět / rozdání / odchylek: jak je psán 2090 / 2204 / −4,1; očištěný 1937 / 1991 / −1,9; opatrný řez 1485 / 1560 / −3,1; volný řez 1646 / 1699 / −2,1; samostatná slova 1631 / 1706 / −3,3; bucket 2141 / 2202 / −2,2.
+- `o…od` / `l…ol` vidět (rozdání): jak je psán 21 (28,8) / 37 (80,1); opatrný řez 30 (33,6) / 4 (7,5); volný řez 58 (71,2) / 10 (11,7); samostatná slova 18 (22,4) / 4 (48,5); bucket 23 (31,2) / 47 (85,1).
+- společné středy obou rámů, jak jsou / sloučené volné tvary: jak je psán 3 z 16 a 20 (22 % dvojic rámů sdílí tolik) / 6 z 12 a 18 (2 %); očištěný stejně; bucket 2 (35 %) / 5 (8 %); opatrný řez 1 / 1; volný řez 0 / 0; samostatná slova 0 / 1.
+- slova v textu, jak je psán, sloučené tvary: `okod` 4, `okeod` 3, `okchod` 3, `okeeod` 2 (psáno `oteeod`); `lcheol` 9, `lkeol` 5, `lchol` 4, `lkol` 3, `lkeeol` 2.
+- dva volné znaky před slovem, dvojic / celý rám (rozdání): 64 / 0 (0,7), 64 / 0 (0,7), 187 / 1 (2,2), 191 / 1 (2,3), 251 / 0 (1,1), 12 / 0 (0,0).
+- první běh neměl srovnání středů mezi dvojicemi rámů ani sloučení `k`/`t`; přidáno po tom, co výpis ukázal `oteeod` vedle `lkeeol`.
+- předpověď: rám jen u dvou položek ano; pod 1 % ano (0,51 %); v knize ne víc než náhodou ano; „nesdílejí skoro žádný střed“ ne.
+- → dva příklady nejsou náhoda a jsou jediné; v knize mají dvojčata kolem středů s vysokým znakem; obecné pravidlo to není.

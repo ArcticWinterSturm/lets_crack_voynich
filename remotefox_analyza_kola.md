@@ -203,7 +203,7 @@ Plný přepis obou prstenců, rozdělený na stejné čtvrtiny jako řada znaků
 >
 > Proč mi na tom záleží: samotné kolo nedává statistiky, které by odpovídaly tomu, co dělá text rukopisu ([první](docs/pozorovani/lamac_kola_2.md) a [druhý lamač kola](docs/pozorovani/lamac_kola_3.md)). Co by to spravilo? Malá sada rewrite rules, která se na výstup kola použije potom. A tady stojí dvojice písmen s vysvětlujícím textem kolem, přesně tam, kde by návod k pomůcce taková pravidla měl. **Je extrémně podezřelé, že tohle je ono.**
 >
-> Změřené to není: je to čtení jednoho místa, ne výsledek pokusu ([hypotéza 4 a poznámka k ní](#hypotezy-k-overeni)).
+> Změřeno 8. 10.: [dva příklady pravidla](#dva-priklady-pravidla). Příklady drží a v knize mají dvojčata; jinde na kole pravidlo neplatí.
 
 ### Začátek, vně kruhu
 
@@ -262,6 +262,30 @@ Je to kruh, takže se do něj dá vstoupit i prvním prstencem: pak je `saiin`, 
 - **Rovnoběžné opisy téže věci to nejsou.** Na jednom paprsku stojí z toho, co prstence sdílejí, jen `s y` a skoro `o d` (krátké spojnice); to dá i náhoda.
 
 Jeden list a dvojice, kterých jsem si všimla dřív, než jsem je počítala. Čísla a meze: [zápis](ZNACKY.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho), I67.
+
+### Dva příklady pravidla
+
+Ověření [hypotézy 4](#hypotezy-k-overeni): jsou `o d` `okeeod` a `l o` `lkeeol` dva příklady pravidla, a platí to pravidlo i jinde?
+
+![Dvojice značek prvního a třetího prstence f57v se slovem za nimi, výřezy ze skenu](images/znacky/f57v_dvojice_tvary.jpg)
+
+- **Slovo oblečené do svých značek mají jen ty dvě skupiny.** Z 15 skupin o dvou a více značkách začíná slovo za nimi první značkou a končí oběma jen u `o d` a `l o`. Když se tatáž slova rozdají mezi skupiny znovu, vyjdou dva takové případy jednou ze dvou set.
+- **U ostatních třinácti skupin nesedí nic,** ani začátek slova.
+- **V knize mají obě slova dvojčata.** Tytéž středy tam nosí oba kraje, `o…od` i `l…ol` (počty v odstavcích, `k` a `t` brané jako jeden znak):
+
+| střed | `o` + střed + `od` | `l` + střed + `ol` |
+|---|---|---|
+| `k` | `okod` 4 | `lkol` 3 |
+| `ke` | `okeod` 3 | `lkeol` 5 |
+| `kee` | `okeeod` 2 (psáno `oteeod`) | `lkeeol` 2 |
+| `kche` | `okcheod` 1 | `lkcheol` 1 |
+| `kal` | `okalod` 1 | `lkalol` 1 |
+| `p` | `opod` 1 | `lpol` 1 |
+
+- **Dvojice z kola je tedy kus rodiny slov, kterou kniha má.** Tolik společných středů má jen každá padesátá dvojice podobných krajů.
+- **Obecné pravidlo písma to není.** Slov, která začínají znakem ze svého konce, je v knize o něco míň, než dá náhoda, a dva volné znaky před slovem v běžném textu to slovo neoblékají.
+
+Meze: `k` a `t` jsem sloučila až poté, co jsem viděla `oteeod` vedle `lkeeol`, a v podobách textu, které slova řežou, dvojče není. Čísla: [zápis](ZNACKY.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady), I68.
 
 ## Pět znaků, které jsou v celém rukopisu jen tady
 
@@ -473,7 +497,7 @@ Seznam věcí, které si RemoteFox o kole myslí a které zatím nikdo nezměři
 | 1 | **Prstence 1 a 3 jsou jeden text a čte se nejdřív třetí, potom první.** Do třetího se nevešel, tak pokračuje ve vnějším. | Šev mezi koncem třetího a začátkem prvního je jediné místo, z toho se rozhodnout nedá. Zbývá obsah: jestli se skupiny značek v prvním prstenci vztahují ke slovům třetího a naopak, a jestli se dvojice, které stojí v obou (`o d`, `s y`), v prvním chovají jako pokračování. | ověřeno: spoj drží, pořadí nerozhodnuto, „nevešel se“ nesedí: [spoj prstenců 1 a 3](#spoj-prstencu-1-a-3) |
 | 2 | **`dairal` vně kruhu znamená něco jako „start“.** | Kde stojí zbylé čtyři výskyty slova `dairal` v rukopisu: jestli na začátku řádku, odstavce nebo stránky častěji, než by vyšlo náhodou. Na f66r stojí v textu, ne ve sloupcích. | ověřeno, nerozhodnuto: [kde stojí `dairal`](#kde-stoji-dairal) |
 | 3 | **Text prstenců 1 a 3 se možná čte zprava doleva.** | Slova obou prstenců rozložit na začátek, jádro a koncovku jednou popředu a jednou pozpátku a porovnat, kolik jich dá platný tvar. A totéž u skupin značek: jestli pozpátku sedí na sousední slova líp než popředu. | neměřeno |
-| 4 | **První čtvrtina třetího prstence je zápis rewrite rule se dvěma příklady:** `o d` `okeeod` a `l o` `lkeeol`, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. | Projít všechny skupiny značek v obou prstencích a spočítat, kolikrát značky sedí na kraje slova za nimi; proti tomu tytéž značky rozházené mezi slova náhodně. Zatím známo: sedí to právě u těchhle dvou. Otevřené: `o d` jsou poslední dva znaky slova `okeeod` v tom pořadí, jak stojí, kdežto `l o` jsou poslední dva znaky slova `lkeeol` obráceně. | neměřeno; rámeček je u [prstenců 1 a 3](#prstence-1-a-3-rewrite-rules) |
+| 4 | **První čtvrtina třetího prstence je zápis rewrite rule se dvěma příklady:** `o d` `okeeod` a `l o` `lkeeol`, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. | Projít všechny skupiny značek v obou prstencích a spočítat, kolikrát značky sedí na kraje slova za nimi; proti tomu tytéž značky rozházené mezi slova náhodně. Zatím známo: sedí to právě u těchhle dvou. Otevřené: `o d` jsou poslední dva znaky slova `okeeod` v tom pořadí, jak stojí, kdežto `l o` jsou poslední dva znaky slova `lkeeol` obráceně. | ověřeno: dva příklady drží a v knize mají dvojčata, jinde na kole pravidlo neplatí: [dva příklady pravidla](#dva-priklady-pravidla) |
 | 5 | **Prstence 1 a 3 jsou návod, jak se staví šev,** tedy jak poslední znak slova určí začátek dalšího. | Dvojice značek vzít jako dvojici „poslední znak, první znak“ a podívat se do tabulky švu z textu rukopisu, jestli jsou to dvojice, které text u sebe má nápadně často nebo nápadně zřídka. Částečně zkoušeno jinou cestou ([zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)). | neměřeno v téhle podobě |
 | 6 | **Střed říká, kdy použít které pravidlo.** Je rozdělený na čtvrtiny stejně jako řada, která je čtyřikrát dokola. Postavy na sebe ukazují a říkají něco o čtvrtinách, něco jako „když jsi tady, použij tuhle část“ nebo „v dalším kroku tuhle“. Některé mají dvě ruce, jiné jednu. | Poloha se změřit dá a sedí zhruba: čtyři nápisy psané paprskem od středu leží na 57°, 135°, 224° a 334°, čtyři opakování řady začínají na 46°, 135°, 220° a 309° (rozdíl 11°, 0°, 4° a 25°). V každé výseči mezi paprsky je jedna postava. Ruce jsou popsané [u středu](#ruce-postav-a-hranice-ctvrtin): horní a dolní postava mají dvě, levá a pravá jednu, a všech šest rukou končí u hranic čtvrtin. Zbývá: jestli počet rukou určuje, který prstenec se použije (dvě ruce, druhý prstenec?), a podívat se, jestli se text prstenců 1 a 3 liší čtvrtinu od čtvrtiny tak, aby to dávalo čtyři sady pravidel. Řada sama se mezi čtvrtinami liší jen devátým místem (`f`, `f`, `p`, `p`). | poloha a ruce popsány; střed čtený jako přechodový graf je [u středu](#prechodovy-graf-stredu); zbytek ne |
 

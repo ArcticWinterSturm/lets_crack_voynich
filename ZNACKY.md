@@ -40,6 +40,8 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 
 - **Prstence 1 a 3 jsou na začátku svázané:** třetí končí znakem `v` a první jím začíná, první končí slovem `saiin` a třetí začíná slovem `daiin`; ze 1 643 možných začátků to vyjde při jediném. RemoteFox čte `v` jako značku skoku mezi prstenci. Že se text do třetího prstence nevešel, nesedí: končí volným místem a písmo se ke konci nezužuje (I67, [zápis](#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho)).
 
+- **Dva příklady pravidla na kole, `o d` `okeeod` a `l o` `lkeeol`, nejsou náhoda a jsou jediné:** celý rám sedí u 2 skupin z 15 (při novém rozdání slov 0,51 %), žádná jiná skupina slovo za sebou neobléká. V knize ty dva rámy sdílejí středy (`okeod` a `lkeol`, `oteeod` a `lkeeol`), ale obecně písmo slova s rámem nepěstuje (I68, [zápis](#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady)).
+
 **Co se nepotvrdilo**
 
 - Sloupec na f49v nejde v pořadí kruhu (E22).
@@ -355,6 +357,7 @@ Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [
 | Stojí značky na kole f57v dál od sousedů než slova na kole? | Ne. Mezera značka a slovo 2,07° proti 2,00° mezi slovy (prstenec 1) a 3,37° proti 2,83° (prstenec 3); značka a značka těsněji (1,40° a 2,25°). Užší mezera značky 0,68 a 0,90 střední mezery mezi slovy, krátká slova 0,70 a 0,88, dlouhá 0,95 a 0,88; v textu 0,75 | úhly z jednoho měření skenu; 21 a 11 značek; v prstenci 1 stojí značky těsněji než dlouhá slova; na kole stojí zvlášť skoro všechny značky, v textu třetina osamělých znaků; po recenzi 7. 10. | I60 | [zápis](#stoji-znacky-na-kole-f57v-dal-od-sousedu-nez-slova-na-kole) |
 | Co leží pod znaky řady a kam míří nápisy středu? | Stejné místo řady nedá ve dvou čtvrtinách stejnou položku ani jednou. Čtyři čáry od `d` skrz nápisy se sejdou na 1 až 2 body. | bez nuly a kontroly; shoda na znak asi jedna ku pěti (odhad) | I63 | [zápis](#co-lezi-na-jedne-loukoti-se-znaky-rady-a-kam-miri-napisy-stredu) |
 | Která slova kola stojí i jinde, a kde stojí `dairal`? | 24 z 60 jen na kole, 11 jinde nejvýš pětkrát. `dairal`: 5 výskytů, řádek otvírá dvakrát ze tří, odstavec nikdy; `air` řádek nezačíná nikdy. Vzácná slova kola na stránkách s kruhy. | bez zasazené kontroly; správná nula (jiný kruhový text) neměřena | I64 až I66 | [zápis](#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal) |
+| Je první čtvrtina třetího prstence zápis pravidla se dvěma příklady? | Dva příklady drží: celý rám u 2 skupin z 15 (rozdání 0,51 %), u ostatních 13 nic. V knize rám obecně není (o 1,9 až 4,1 odchylky míň než náhoda), ale `o…od` a `l…ol` sdílejí po sloučení `k`/`t` 6 středů z 12 a 18. | jeden list; sloučení přidáno po prvním běhu; v podobách s řezem dvojče není | I68 | [zápis](#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady) |
 
 **Co o položkách „značky a slovo“ vyšlo** (I31; vylučuje jen vztahy viditelné na znacích; celý seznam je v zápisu):
 
@@ -731,7 +734,7 @@ Ve třetím prstenci stojí nahoře hned za sebou dvě položky se stejným stř
 
 ![Dvojice značek prvního a třetího prstence f57v se slovem za nimi, výřezy ze skenu](images/znacky/f57v_dvojice_tvary.jpg)
 
-Co k tomu říkají čísla. Druhé a třetí jsou **rychlé počty z rozhovoru, mimo skripty projektu, bez výpisu**; než se o ně cokoli opře, patří přepočítat skriptem.
+Co k tomu říkají čísla. Druhé a třetí jsou **rychlé počty z rozhovoru, mimo skripty projektu, bez výpisu**; než se o ně cokoli opře, patří přepočítat skriptem. Rámy v textu a volné dvojice před slovem jsou od 8. 10. přepočítané ([zápis](#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady), I68).
 
 | půlka čtení | jak dopadla |
 |---|---|
@@ -1797,6 +1800,131 @@ Meze: bez zasazené kontroly a bez recenze. Stránky s kruhy nesou jiný druh te
 
 **Soubory:** `scripts/f57v_words.py`, `data/f57v_words_run.txt`, `scripts/theory_page_figures.py`, `data/theory_page_figures_run.txt`, `scripts/f57v_contained_words.py`, `data/f57v_contained_words_run.txt`, `images/teorie/f57v_kolo_stejna_slova.jpg`, `images/teorie/f57v_kolo_slova_v_slovech.jpg`, FAKTA I64, I65, I66
 
+#### Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?
+
+Hypotéza 4 RemoteFox ze [stránky analýzy](remotefox_analyza_kola.md#hypotezy-k-overeni): `o d` `okeeod` a `l o` `lkeeol` jsou dva příklady jednoho pravidla, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. Starší měření (I31, I37, I38 a [zápis o těch dvou slovech](#dvojice-a-slovo-jako-ukazka-prepisovaciho-pravidla-okeeod-a-lkeeol)) stála na starším čtení položek a zčásti na rychlých počtech bez skriptu. Tady je to celé znovu s dnešním čtením kola a skriptem, na třech místech: na kole, ve slovech knihy a u volných znaků před slovem v běžném textu. Kniha se bere v šesti podobách textu, jen odstavce.
+
+Předpověď zapsaná před prvním během: celý rám sedí jen u dvou známých položek a dva rámy vyjdou při rozdání hluboko pod 1 %; v knize takových slov není víc než náhodou; `o…od` a `l…ol` nesdílejí skoro žádný střed; volné dvojice své slovo neoblékají. **Vyšla ve třech bodech ze čtyř; středy sdílejí.**
+
+**Výsledek:** **dva příklady drží a v knize mají dvojčata; pravidlo „značky oblékají slovo za sebou“ ale neplatí u žádné jiné skupiny na kole a v textu knihy vidět není. Slabé: čtení jako zápis pravidla to nevyvrací ani nepotvrzuje, říká, že ty dva příklady nejsou náhoda a že jsou jediné.**
+
+**Na kole.** Každá skupina značek se slovem před sebou a za sebou (značka o dvou glyfech se počítá jako dvě značky):
+
+| prstenec | slovo před | značky | slovo za | slovo za začíná první značkou | končí oběma |
+|---|---|---|---|---|---|
+| 1 | `saiin` | `v` | `sa` | ne | – |
+| 1 | `sa` | `l` `y` | `soeos` | ne | ne |
+| 1 | `soeos` | `v` `s` `a` `r` | `okees` | ne | ne |
+| 1 | `okees` | `o` `d` | `soefchees` | ne | ne |
+| 1 | `soefchees` | `l` `g` | `sos` | ne | ne |
+| 1 | `defo` | `f` `o` | `rkedam` | ne | ne |
+| 1 | `rkedam` | `sh` | `ofol` | ne | – |
+| 1 | `yty` | `s` `y` | `daiir` | ne | ne |
+| 1 | `pchchy` | `a` `r` | `opaiin` | ne | ne |
+| 1 | `karody` | `v` `r` | `okeey` | ne | ne |
+| 1 | `okal` | `d` `o` `l` | `shkeal` | ne | ne |
+| 1 | `dydas` | `o` `k` | `sher` | ne | ne |
+| 3 | `shes` | `o` `d` | `okeeod` | ano | v pořadí |
+| 3 | `okeeod` | `l` `o` | `lkeeol` | ano | obráceně |
+| 3 | `dkedar` | `y` `f` | `aros` | ne | ne |
+| 3 | `aros` | `s` `y` | `chedaiin` | ne | ne |
+| 3 | `chedaiin` | `k` | `eeety` | ne | – |
+| 3 | `eeety` | `x` | `deeodal` | ne | – |
+| 3 | `deeodal` | `v` `o` | `tchor` | ne | ne |
+| 3 | `tchor` | `sh` | `kedar` | ne | – |
+| 3 | `dal` | `172` | `daiin` | ne | – |
+| 3 | `daro` | `v` | `daiin` | ne | – |
+
+Proti tomu tatáž slova rozdaná znovu mezi skupiny, stotisíckrát:
+
+| co | skupin | sedí | které | při novém rozdání slov v průměru | tolik nebo víc |
+|---|---|---|---|---|---|
+| slovo začíná první značkou | 22 | 2 | `o` `d` `okeeod`, `l` `o` `lkeeol` | 1,64 | 50,53 % |
+| slovo končí poslední značkou | 22 | 2 | `d` `o` `l` `shkeal`, `o` `d` `okeeod` | 1,09 | 30,09 % |
+| slovo končí oběma značkami v pořadí | 15 | 1 | `o` `d` `okeeod` | 0,28 | 25,17 % |
+| slovo končí oběma značkami obráceně | 15 | 1 | `l` `o` `lkeeol` | 0,09 | 9,29 % |
+| celý rám: začíná první a končí oběma | 15 | 2 | `o` `d` `okeeod`, `l` `o` `lkeeol` | 0,14 | 0,51 % |
+
+- **Celý rám (slovo začíná první značkou a končí oběma) sedí u 2 skupin z 15 a jsou to ty dvě známé.** Při novém rozdání vyjdou dva rámy v 0,51 % případů. K tomu stojí hned za sebou a mají týž střed, což rozdání nepočítá.
+- **Žádná z ostatních 13 skupin slovo za sebou neobléká,** ani zčásti: první značkou začínají jen ta dvě slova (2 z 22, rozdání dá 1,64).
+- **Pořadí na konci slova dělá písmo, ne značky:** `o d` končí `-od` v pořadí, `l o` končí `-ol` obráceně; `-lo` rukopis skoro nepíše (zápis I38).
+
+Slovo před skupinou:
+
+| co | skupin | sedí | které | při novém rozdání slov v průměru | tolik nebo víc |
+|---|---|---|---|---|---|
+| slovo začíná první značkou | 22 | 1 | `o` `d` `okees` | 1,28 | 75,15 % |
+| slovo končí poslední značkou | 22 | 3 | `f` `o` `defo`, `s` `y` `yty`, `d` `o` `l` `okal` | 1,32 | 13,39 % |
+| slovo končí oběma značkami v pořadí | 15 | 1 | `f` `o` `defo` | 0,23 | 21,07 % |
+| slovo končí oběma značkami obráceně | 15 | 0 | – | 0,00 | 100,00 % |
+| celý rám: začíná první a končí oběma | 15 | 0 | – | 0,09 | 100,00 % |
+
+- **Slovo před skupinou končí její poslední značkou třikrát** (`defo` `f o`, `yty` `s y`, `okal` `d o l`); rozdání dá tolik ve 13 %. Totéž našlo I31.
+
+**V knize.** Kdyby rám byl pravidlo písma, mělo by slov, která začínají glyfem ze svého konce, být víc, než dá náhoda:
+
+| podoba textu | slov | první glyf je jeden z posledních dvou | při novém rozdání | odchylek | `o…od` / rozdání | `l…ol` / rozdání | středů, které nosí obojí |
+|---|---|---|---|---|---|---|---|
+| jak je psán | 24300 | 2090 (8,6 %) | 2204 | -4,1 (jedna je 27 slov) | 21 / 28,8 | 37 / 80,1 | 3 z 16 a 20 |
+| očištěný | 23613 | 1937 (8,2 %) | 1991 | -1,9 (jedna je 29 slov) | 21 / 29,1 | 37 / 74,5 | 3 z 16 a 20 |
+| opatrný řez | 20647 | 1485 (7,2 %) | 1560 | -3,1 (jedna je 24 slov) | 30 / 33,6 | 4 / 7,5 | 1 z 13 a 4 |
+| volný řez | 20416 | 1646 (8,1 %) | 1699 | -2,1 (jedna je 25 slov) | 58 / 71,2 | 10 / 11,7 | 0 z 18 a 10 |
+| samostatná slova | 22028 | 1631 (7,4 %) | 1706 | -3,3 (jedna je 23 slov) | 18 / 22,4 | 4 / 48,5 | 0 z 13 a 4 |
+| bucket | 23392 | 2141 (9,2 %) | 2202 | -2,2 (jedna je 28 slov) | 23 / 31,2 | 47 / 85,1 | 2 z 18 a 19 |
+
+- **Je jich o něco míň, ve všech šesti podobách** (o 1,9 až 4,1 odchylky). Rám tedy písmo obecně nepěstuje, spíš se mu vyhýbá. Jedna odchylka je 23 až 29 slov, takže zasazených asi 80 slov s rámem (0,35 % textu) by vidět bylo.
+- **Oba rámy z kola jsou v textu vzácnější, než dá rozdání** (`o…od` 21 proti 28,8, `l…ol` 37 proti 80,1 v textu, jak je psán).
+
+Sdílejí ty dva rámy středy víc než jiné dvojice rámů?
+
+| podoba textu | volné tvary | středů `o…od` | středů `l…ol` | společných | podíl | dvojic rámů | se stejným nebo větším podílem |
+|---|---|---|---|---|---|---|---|
+| jak je psán | jak jsou | 16 | 20 | 3 | 19 % | 9970 | 22 % |
+| jak je psán | sloučené | 12 | 18 | 6 | 50 % | 6620 | 2 % |
+| očištěný | jak jsou | 16 | 20 | 3 | 19 % | 8409 | 21 % |
+| očištěný | sloučené | 12 | 18 | 6 | 50 % | 6094 | 2 % |
+| opatrný řez | jak jsou | 13 | 4 | 1 | 25 % | 3628 | 15 % |
+| opatrný řez | sloučené | 9 | 4 | 1 | 25 % | 2530 | 17 % |
+| volný řez | jak jsou | 18 | 10 | 0 | 0 % | 1359 | 100 % |
+| volný řez | sloučené | 12 | 10 | 0 | 0 % | 1020 | 100 % |
+| samostatná slova | jak jsou | 13 | 4 | 0 | 0 % | 2535 | 100 % |
+| samostatná slova | sloučené | 9 | 4 | 1 | 25 % | 1478 | 21 % |
+| bucket | jak jsou | 18 | 19 | 2 | 11 % | 6282 | 35 % |
+| bucket | sloučené | 14 | 17 | 5 | 36 % | 4367 | 8 % |
+
+Text, jak je psán, volné tvary jak jsou:
+
+- `o…od`: `otod` 2, `oteod` 2, `oteeod` 2, `otchod` 2, `okod` 2, `otalod` 1, `opolkod` 1, `opod` 1, `opchod` 1, `olsheod` 1, `olchod` 1, `okeod` 1, `okechod` 1, `okchod` 1, `okcheod` 1, `ofshod` 1
+- `l…ol`: `lcheol` 8, `lkeol` 5, `lkol` 3, `lchol` 3, `lkeeol` 2, `ldol` 2, `lshol` 1, `lsheol` 1, `lpychol` 1, `lolol` 1, `lolkeol` 1, `lkodol` 1, `lklcheol` 1, `lkeopol` 1, `lkeedol` 1, `lkcheol` 1, `lkalol` 1, `lfol` 1, `lchdol` 1, `larorol` 1
+- společné středy: `k`, `kche`, `ke`
+
+Text, jak je psán, volné tvary sloučené:
+
+- `o…od`: `okod` 4, `okeod` 3, `okchod` 3, `opchod` 2, `okeeod` 2, `opolkod` 1, `opod` 1, `olchod` 1, `olcheod` 1, `okechod` 1, `okcheod` 1, `okalod` 1
+- `l…ol`: `lcheol` 9, `lkeol` 5, `lchol` 4, `lkol` 3, `lkeeol` 2, `ldol` 2, `lpychol` 1, `lpol` 1, `lolol` 1, `lolkeol` 1, `lkodol` 1, `lklcheol` 1, `lkeopol` 1, `lkeedol` 1, `lkcheol` 1, `lkalol` 1, `lchdol` 1, `larorol` 1
+- společné středy: `k`, `kal`, `kche`, `ke`, `kee`, `p`
+
+- **V textu, jak je psán, a po sloučení volných tvarů mají oba rámy společných 6 středů z 12 a 18,** mezi nimi `kee` z kola: `okeeod` (psáno `oteeod`) stojí v odstavcích dvakrát a `lkeeol` dvakrát. Tolik sdílí jen 2 % srovnatelných dvojic rámů. Bez sloučení jsou společné 3 středy a je to běžné (22 %).
+- **V podobách, které slova řežou, rám `l…ol` skoro mizí** (4 druhy slov): řez bere `l` na začátku jako zvlášť stojící znak. Dvojče tedy stojí na tom, že `lkeol` je jedno slovo.
+- **Co to říká:** dvojice `okeeod`, `lkeeol` na kole je kus rodiny, kterou kniha má (`okod` a `lkol`, `okeod` a `lkeol`, `okcheod` a `lkcheol`), vždy kolem středu s vysokým znakem.
+
+**Volné znaky v textu.** Dva jednotlivé znaky před slovem v řádku, tak jak stojí značky na kole:
+
+| podoba textu | dvojic se slovem za nimi | slovo začíná prvním znakem / rozdání | slovo končí oběma / rozdání | celý rám / rozdání | celý rám tolik nebo víc |
+|---|---|---|---|---|---|
+| jak je psán | 64 | 8 / 6,3 | 2 / 2,0 | 0 / 0,7 | 100,0 % |
+| očištěný | 64 | 8 / 6,4 | 2 / 2,0 | 0 / 0,7 | 100,0 % |
+| opatrný řez | 187 | 18 / 13,4 | 7 / 5,3 | 1 / 2,2 | 90,9 % |
+| volný řez | 191 | 17 / 17,9 | 7 / 5,7 | 1 / 2,3 | 92,1 % |
+| samostatná slova | 251 | 29 / 21,5 | 5 / 5,8 | 0 / 1,1 | 100,0 % |
+| bucket | 12 | 2 / 1,8 | 0 / 0,0 | 0 / 0,0 | 100,0 % |
+
+- **Slovo za dvěma volnými znaky jimi oblečené není** v žádné podobě: celý rám 0 až 1krát, rozdání dá 0,7 až 2,3. Nahrazuje rychlý počet ze 6. 10. (57 dvojic); podle I45 navíc většina volných znaků přepisu na skenu visí na sousedním slově.
+
+Meze: jeden list a dva příklady. Nula na kole bere slova, jak na kole jsou, takže říká jen, jak vzácné je, že dvě slova s rámem stojí právě za svými značkami, ne jak vzácné je, že taková slova na kole vůbec jsou. Sloučení `k` a `t` u středů jsem přidala až poté, co jsem ve výpisu viděla `oteeod`; 2 % je podíl mezi dvojicemi rámů, ne zkouška s nulou, a řádků v té tabulce je dvanáct. V podobách s řezem dvojče není. Pravidlo, které slovo změní k nepoznání nebo platí jen v některém stavu, tyhle počty nevidí. Bez recenze.
+
+**Soubory:** `scripts/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`, `images/znacky/f57v_dvojice_tvary.jpg`, FAKTA I68
+
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
@@ -2345,6 +2473,7 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **8. 10. 2026 v noci. Hypotéza 4: dva příklady pravidla.** `o d` `okeeod` a `l o` `lkeeol` jsou jediné dvě skupiny na kole, které slovo za sebou oblékají, a náhoda to není (0,51 %). V knize mají dvojčata kolem středů s vysokým znakem (`okeod` a `lkeol`, `oteeod` a `lkeeol`); jako obecné pravidlo písma rám vidět není (I68). Hypotézu 3 souběžně měří agent.
 - **8. 10. 2026 v noci. Hypotéza 1: prstence 1 a 3 jako jeden text.** Na začátku stojí do kříže `saiin ‖ v` nad `v ‖ daiin`; RemoteFox: „to `v` je, že to skočilo seshora, nebo naopak, a spojuje to `saiin` a `daiin`.“ Třetí prstenec má na konci volné místo, takže „nevešel se“ nesedí (I67).
 - **7. 10. 2026 večer a noc na 8. 10. Grafické vztahy v kole, znak `v`, slova kola.** S RemoteFox nad obrázky: stejná slova a slova v delších slovech, čtvrtiny a čára na začátku (tři tahy na jedné přímce mimo střed, I62), loukotě a čáry skrz nápisy středu (I63), `v` jako znak, který je jen na kole (I61), slova kola v ostatní knize a `dairal` (I64 až I66). Jeho čtení středu jako přechodového grafu a dvě hypotézy o `v` jsou na stránce analýzy. Bez kontrol a recenze.
 - **6. 10. 2026, večer. `okeeod` a `lkeeol` jako ukázka přepisovacího pravidla.** Čtení RemoteFox: dvojice před slovem říká, jak se slovo skládá. Dvě sousední položky třetího prstence mají stejný střed `kee` a okraje ze svých značek. Polovina o začátku slova drží (I38), polovina o konci jen u těch dvou slov. Viz [oddíl](#dvojice-a-slovo-jako-ukazka-prepisovaciho-pravidla-okeeod-a-lkeeol).
