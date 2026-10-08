@@ -2422,6 +2422,55 @@ Meze: kolo je jedno, takže půlení textu nepomáhá; `f` a `p` jako jeden znak
 
 **Soubory:** `scripts/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt`, `data/wheel_rotation_search_within_run.txt`, [poznámky](docs/pozorovani/spojeni_otaceni.md), FAKTA I75
 
+#### Kde v odstavcích f66r a f49v stojí číslované znaky a co stojí u druhých řádků?
+
+Teorie 9 a 10 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md), do rána jen rychlé počty; tohle je jejich přepočet skriptem. Znak sloupce patří k řádku, se kterým se páruje výškou (`f66r_figure.paired_off`); řádek má odstavec a místo v něm. Číslované znaky na f66r jsou 169, 172 a 195 (ten čte RemoteFox jako 172); rychlý počet bral jen první dva. Nula je přesná: číslované znaky rozdané mezi 32 znaků, které mají řádek. Totéž pro sloupec f49v. Dál řádky, jejichž první slovo začíná na `sair` nebo `saiir`, na listu i v knize; a podoba stejnolehlých řádků dvou odstavců. Předpovědi nejsou: přepočet toho, co bylo viděno.
+
+**Výsledek:** **slabé, a slabší, než stálo: 169 a 172 stojí u druhých řádků odstavců, které začínají na `t`, ale 195 tam nestojí. Se všemi třemi číslovanými znaky jsou u druhých řádků dva ze tří (5,65 %; u odstavců na `t` 0,60 %); bez 195 dva ze dvou (2,02 % a 0,20 %). Řádky na `sair` jsou na listu všechny tři druhé řádky odstavců (0,20 %), v knize jinde ne. Odstavce nejsou tatáž věta ve variantách.**
+
+| odstavec | řádků | první slovo | znaky před řádky | druhý řádek začíná |
+|---|---|---|---|---|
+| 1 | 7 | `pdaiin` | `y` `o` `s` `sh` `y` `d` `o` | `sair` |
+| 2 | 6 | `tocpheey` | `f` 169 `x` `air` `d` `sh` | `dsholdaiir` |
+| 3 | 4 | `pchof` | `y` `f` `f` `y` | `dalcheeeky` |
+| 4 | 3 | `psheody` | `d` `s` `f` | `sair` |
+| 5 | 12 | `todeeey` | `c` 172 `x` `o` 195 `l` `r` `t` `o` `x` `p` `d` | `saiir` |
+
+- **Číslované znaky f66r:** 169 u druhého řádku druhého odstavce, 172 u druhého řádku pátého, 195 u pátého řádku pátého. Znaky bez řádku jsou dva (`o` mezi třetím a čtvrtým odstavcem, `t`).
+- **f49v:** číslované znaky jsou čtyři; 164 stojí u druhého řádku druhého odstavce, třikrát 140 u šestého, prvního a čtvrtého řádku. U druhého řádku tedy jeden ze čtyř (40,77 %); jen znak, který je ve sloupci jednou, jeden z jednoho (11,54 %).
+- **`sair`, `sair`, `saiir`:** druhé řádky odstavců 1, 4 a 5; druhých řádků je 5 z 32. V knize mimo f66r začíná takhle jeden druhý řádek ze 735 (0,14 %) a 13 jiných řádků z 3 363 (0,39 %): jinde to s druhým řádkem nejde.
+- **Odstavce jako varianty:** podoba stejnolehlých řádků dvou odstavců 0,223, při novém pořadí řádků uvnitř odstavců 0,214 (19,2 %).
+
+Meze: tři číslované znaky a pět odstavců; „druhý řádek odstavce na `t`“ i „začíná na `sair`“ jsou rysy vybrané po prohlédnutí listu, žádná rodina rysů se nezkoušela; jestli 195 mezi číslované patří, záleží na čtení (jako 172 ano). Bez recenze.
+
+**Soubory:** `scripts/f66r_paragraphs.py`, `data/f66r_paragraphs_run.txt`, FAKTA I82
+
+#### Je znak sloupce f66r počet nebo úhel na kole?
+
+Teorie 20 a 21 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md). Slovy RemoteFox (8. 10. 2026): „možná je to geometrické, možná jsou tam nějaké indexy, ala odpočítej stejné počty od začátku.“ Znak sloupce, který stojí v řadě sedmnácti, má v ní místo od jedné (`r` dvě, 4 a 12; `p` jako `f`, 195 jako 172); `s`, `sh` a `air` žádné nemají. (20) Počet se odpočítá po prstenci 1, 3 nebo 4 od jeho začátku po směru zápisu nebo proti němu a položka, na kterou padne, se položí vedle slova sloupce u toho znaku a vedle prvního slova jeho řádku; nebo se odpočítá po řádku. Patnáct měr, k nim dvanáct čísel přidaných po prvním běhu (podoba celého slova s položkou). (21) Znak má v řadě čtyři úhly, jeden ve čtvrtině; položky prstenců 1, 3 a 4 do 5° od nich jsou položky u slova. Nula: počty, u teorie 21 skupiny znaků, rozdané znovu (20 000krát a 2 000krát). Předpověď v docstringu: po započtení všech měr nic pod 5 %.
+
+**Výsledek:** **slabé: jedna stopa na hraně a jinak nic. Když se místo znaku v řadě odpočítá od konce prvního prstence, tři slova sloupce ze 13 padnou na položku, která je jim podobná aspoň ze 60 % (`saiin` na `saiin`, `qokal` na `qokar`, `ykeol` na `shkeal`; při rozdání počtů 0,54; 0,97 %). Přes všech 27 čísel naráz má aspoň jedno stejně vzácné 3,6 % rozdání. Na f49v se to nezopakovalo, a úhel nevyšel vůbec.**
+
+| slovo sloupce | znak, u kterého stojí | místo znaku v řadě | položka prvního prstence, tolikátá od konce | podoba |
+|---|---|---|---|---|
+| `saiin` | `o` | 1 | `saiin` (298°) | 1,00 |
+| `qokal` | `r` | 12 | `qokar` (222°) | 0,80 |
+| `ykeol` | `x` | 6 | `shkeal` (259°) | 0,60 |
+| `qor` | `y` | 15 | `r` (198°) | 0,33 |
+| `rary`, `fary` | `y` | 15 | `r` (198°) | 0,25 |
+| `dary` | `f` | 9 | `d` (248°) | 0,25 |
+| `salf`, `qotesy`, `ykaly`, `doly`, `qolsa`, `raral` | | | | 0,00 |
+
+- **Míra z prvního běhu:** slovo sloupce začíná nebo končí prvním glyfem položky u 5 slov ze 13 (při rozdání 1,2; 0,3 %); první slovo řádku začíná prvním glyfem položky u 5 řádků z 27 (2,1; 4,1 %). Ostatní prstence a směry 23,7 až 100 %; odpočítání po řádku nic (0 a 1 zásah).
+- **Tentýž znak nedává totéž slovo:** u `o` (místo 1) stojí `saiin` i `qolsa`, u `y` (15) `rary`, `qor` i `fary`. Funkce „znak → slovo“ to tedy být nemůže, nanejvýš s něčím dalším.
+- **f49v** (sloupec znaků bez sloupce slov; předpověď „nevyjde“ zapsaná před během): první slovo řádku začíná prvním glyfem položky u 1 řádku ze 17, při rozdání 1,5 (85,9 %).
+- **Úhel (21):** průměrná podoba slova a nejpodobnější položky u znaku, u kterého slovo stojí, 0,368 proti 0,345 při rozdání skupin (23,4 %); u všech znaků slova 0,442 proti 0,447 (56,5 %); bez dvou slov viděných předem 69,2 a 92,2 %. Každý znak má čtyři úhly a slovo si něco podobného najde vždycky.
+- **Co z toho zůstává jako pozorování:** `saiin` stojí ve sloupci u skupiny `o` 195 `l`, a čte-li se 195 jako 172, je to šev řady (konec 172, začátek `o l`); na kole stojí `saiin` jako poslední položka prvního prstence přesně nad tím švem (298°; řada má 172 na 297° a `o` na 309°). Je to jedno slovo, a běžné (126krát v knize).
+
+Meze: kontrola se známou odpovědí není; druhá tabulka a celá teorie 21 jsou přidané po prohlédnutí první; třináct slov; `r` má dva počty a bere se lepší; je to dvacátá a jednadvacátá teorie nad týmiž patnácti slovy, takže 3,6 % je horní odhad toho, co to váží. Bez recenze.
+
+**Soubory:** `scripts/f66r_counting.py`, `data/f66r_counting_run.txt`, FAKTA I83
+
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
 

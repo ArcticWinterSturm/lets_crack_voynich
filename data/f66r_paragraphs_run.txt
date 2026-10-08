@@ -1,0 +1,45 @@
+### Sloupec znaků f66r po odstavcích
+
+| odstavec | řádků | první slovo | znaky před řádky | druhý řádek začíná |
+|---|---|---|---|---|
+| 1 | 7 | `pdaiin` | `y` `o` `s` `sh` `y` `d` `o` | `sair` |
+| 2 | 6 | `tocpheey` | `f` `169` `x` `air` `d` `sh` | `dsholdaiir` |
+| 3 | 4 | `pchof` | `y` `f` `f` `y` | `dalcheeeky` |
+| 4 | 3 | `psheody` | `d` `s` `f` | `sair` |
+| 5 | 12 | `todeeey` | `c` `172` `x` `o` `195` `l` `r` `t` `o` `x` `p` `d` | `saiir` |
+
+Znaky bez řádku: `o`, `t`.
+
+### Číslované znaky a místo řádku v odstavci
+
+| list | znak | pořadí ve sloupci | odstavec | řádek odstavce | první slovo odstavce |
+|---|---|---|---|---|---|
+| f66r | `169` | 9. | 2 | 2. | `tocpheey` |
+| f66r | `172` | 23. | 5 | 2. | `todeeey` |
+| f66r | `195` | 27. | 5 | 5. | `todeeey` |
+| f49v | `140` | 6. | 1 | 6. | `kshor` |
+| f49v | `140` | 14. | 2 | 1. | `fchochor` |
+| f49v | `164` | 15. | 2 | 2. | `fchochor` |
+| f49v | `140` | 21. | 3 | 4. | `qotcho` |
+
+| list | co se počítá | číslovaných znaků | z nich tam | míst toho druhu ze všech | při rozdání tolik nebo víc |
+|---|---|---|---|---|---|
+| f66r | u druhého řádku odstavce | 3 | 2 | 5 z 32 | 5,65 % |
+| f66r | u druhého řádku odstavce na `t` | 3 | 2 | 2 z 32 | 0,60 % |
+| f66r | totéž bez 195: u druhého řádku odstavce | 2 | 2 | 5 z 32 | 2,02 % |
+| f66r | totéž bez 195: u druhého řádku odstavce na `t` | 2 | 2 | 2 z 32 | 0,20 % |
+| f49v | u druhého řádku odstavce | 4 | 1 | 3 z 26 | 40,77 % |
+| f49v | totéž jen pro znaky, které jsou ve sloupci jednou | 1 | 1 | 3 z 26 | 11,54 % |
+
+### Řádky, které začínají na `sair` nebo `saiir`
+
+Na f66r je jich 3 (`sair`, `sair`, `saiir`; řádky odstavců: 1/2, 4/2, 5/2); u druhých řádků odstavců 3. Druhých řádků je 5 z 32; při rozdání tolik nebo víc v 0,20 %.
+
+| kniha bez f66r | řádků | začíná na `sair` nebo `saiir` |
+|---|---|---|
+| druhý řádek odstavce | 735 | 1 (0,14 %) |
+| jiný řádek | 3363 | 13 (0,39 %) |
+
+### Jsou odstavce listu tatáž věta ve variantách?
+
+Podoba stejnolehlých řádků dvou odstavců: 0,223; všech dvojic řádků z různých odstavců: 0,217; při novém pořadí řádků uvnitř odstavců v průměru 0,214, tolik nebo víc v 19,2 %.

@@ -4200,3 +4200,21 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - ruce 2 a 3: 15,7 až 63,0 %.
 - první běh: pro každou podobu jiné rozdání prstence, průměr přes podoby pak falešně 0,00 % ve dvou řádcích; opraveno.
 - → stopa stojí na pravidle „slovo prstence dává první glyf“; s ním u ruky 1 kolem 1 až 2 %, bez něj nic.
+
+### Číslované znaky a druhé řádky odstavců na f66r a f49v (`scripts/f66r_paragraphs.py`, `data/f66r_paragraphs_run.txt`; FAKTA I82)
+
+- f66r: 169 (9. znak) odstavec 2, řádek 2; 172 (23.) odstavec 5, řádek 2; 195 (27.) odstavec 5, řádek 5; znaky bez řádku `o`, `t`.
+- u druhého řádku: 2 ze 3, míst 5 z 32, 5,65 %; u druhého řádku odstavce na `t`: 2 ze 3, míst 2 z 32, 0,60 %; bez 195: 2 ze 2, 2,02 % a 0,20 %.
+- f49v: 140 (6., 14., 21. znak) odstavec 1 řádek 6, odstavec 2 řádek 1, odstavec 3 řádek 4; 164 (15.) odstavec 2 řádek 2; u druhého řádku 1 ze 4, míst 3 z 26, 40,77 %; jen jedinečný znak 1 z 1, 11,54 %.
+- `sair`, `sair`, `saiir`: řádky 1/2, 4/2, 5/2; 3 ze 3 u druhých řádků, 0,20 %; kniha bez f66r: druhý řádek 1 ze 735 (0,14 %), jiný 13 z 3 363 (0,39 %).
+- odstavce jako varianty: 0,223; různé odstavce 0,217; přeházené 0,214; 19,2 %.
+
+### Znak sloupce f66r jako počet a jako úhel (`scripts/f66r_counting.py`, `data/f66r_counting_run.txt`; FAKTA I83)
+
+- znaků s počtem 29 z 34 (bez `s`, `sh`, `air`, `sh`, `s`); slov sloupce u nich 13.
+- první tabulka, 15 měr: 1. prstenec proti směru, slovo sloupce 5 ze 13 (1,2; 0,3 %), první slovo řádku 5 z 27 (2,1; 4,1 %); 1. prstenec po směru 2 (1,1; 29,6 %) a 2 (1,2; 34,5 %); 3. prstenec 88,3 / 30,9 / 32,9 / 100 %; 4. prstenec 40,9 / 78,4 / 75,6 / 23,7 %; po řádku 0, 0 a 1 zásah.
+- druhá tabulka (po prvním běhu): 1. prstenec proti směru podoba 0,268 proti 0,132 (1,06 %), slov podobných aspoň z 60 % 3 proti 0,54 (0,97 %); ostatní 17,16 až 81,77 %.
+- všech 27 čísel naráz: nejvzácnější 0,34 %; aspoň jedno stejně vzácné v 3,6 % rozdání.
+- f49v, 17 znaků s počtem z 26: 1 (1,5; 85,9 %).
+- úhel do 5°: znak slova 0,368 / 0,345 (23,4 %), 3 slova / 2,00 (31,6 %); všechny znaky 0,442 / 0,447 (56,5 %); bez `saiin` a `dary` 69,2 a 92,2 %.
+- → stopa na hraně u počtu od konce 1. prstence; úhel nic.

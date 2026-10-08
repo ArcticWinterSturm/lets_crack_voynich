@@ -6,13 +6,13 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 
 ## Kde to stojí (8. 10. ráno)
 
-Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Dvacet teorií, osm měření od agentů, nezávislá recenze; neprošla žádná.
+Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Jednadvacet teorií, osm měření od agentů, nezávislá recenze; neprošla žádná.
 
 **Co drží:**
 
 - **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě a ve třetím prstenci) a `sh` jako samostatný znak (na kole jen v prstencích 1 a 3). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `c 172`.
 - **Sedm slov sloupce je jedna šablona** (`rary`, `fary`, `dary`, `sals`, `saly`, `salf`, `doly`): každé stojí právě u dvou znaků a pět z nich má svou poslední souhlásku mezi nimi. Tabulka je u [teorií 14 až 18](#teorie-14-az-18-sloupce-samy).
-- **Číslované znaky jsou na listu druhé znaky odstavců, které začínají na `t`;** tři řádky na `sair` jsou druhé řádky odstavců ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu)).
+- **Tři řádky listu, které začínají na `sair`, jsou druhé řádky odstavců** ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu)); jinde v knize to tak není.
 - **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov, u každé ruky.
 - **Háčky čtvrtého prstence, které přepis čte `r` a `s`, jsou jeden znak, `r`** (čtyři slepí čtenáři; [arch](images/teorie/f57v_hacky_naslepo.jpg)).
 
@@ -23,10 +23,15 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Dvacet teorií, osm
 - **Šev jako krok po prstenci nebo jako řada a čtvrtý prstenec pootočené proti sobě:** rukopis nedopadá líp než kolo se znaky rozdanými znovu.
 - **Řádky jako varianty jedné věty, znaky jako varianty slova, sloupec jako běžící text, čtvrtiny kola, nápisy středu, paprsky:** nic.
 
+**Stopy na hraně** (každá kolem jedné ku třiceti až sto, a každá je jedna z mnoha zkoušených věcí, takže dohromady je jich asi tolik, kolik dá náhoda):
+
+- **Krok o dvě místa po čtvrtém prstenci a šev ruky 1:** jediná, která se týká písaře kola. Vychází na 1 až 2 %, ale jen když se slovo prstence čte svým prvním glyfem; jen mezi samostatnými znaky nic, u rukou 2 a 3 nic ([zápis](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81).
+- **Znak jako počet:** místo znaku v řadě odpočítané od konce prvního prstence padne u `o` na `saiin` (slovo vedle je `saiin`), u `r` na `qokar` (slovo `qokal`), u `x` na `shkeal` (slovo `ykeol`). Přes všechno zkoušené 3,6 %; na f49v ne ([zápis](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole), I83).
+- **Číslované znaky 169 a 172 stojí u druhých řádků odstavců, které začínají na `t`;** třetí číslovaný znak, 195, tam nestojí (0,60 %; I82).
+
 **Co testy nevidí, a je tedy otevřené:**
 
 - **Pootočení, které by řídilo míň než desetinu slov.**
-- **Krok o dvě místa po čtvrtém prstenci u ruky 1:** jediná stopa noci, která se týká písaře kola. Vychází na 1 až 2 %, ale jen když se slovo prstence čte svým prvním glyfem; jen mezi samostatnými znaky nic, u rukou 2 a 3 nic ([zápis](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81). Jedno políčko z mnoha zkoušených, kolo je jedno; rozhodl by důvod pro to čtení řečený předem.
 - **Záměna jednoho znaku druhým podle stavu:** test zasazenou záměnu u dvojic kola neviděl.
 - **Cokoli, co má stav jinde než v řádku, stránce a prvním znaku řádku.**
 
@@ -50,8 +55,8 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Dvacet teorií, osm
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: podoba slov, stejná jádra, stejné začátky a konce; proti paprskům rozdaným znovu mezi slova sloupce. | **ne:** podoba 7,92 proti 8,32, stejné jádro 1 proti 2,75, stejný začátek 12 proti 14,0, stejný konec 18 proti 21,6 (všude 72 až 88 %). Rychlý počet bez skriptu; stojí na zarovnání z teorie 3. |
 | 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet bez skriptu; stojí na zarovnání z teorie 3. |
 | 8 | **Řádky nesou části slova sloupce, u kterého stojí:** jeho prostředek (`ar`, `al`, `ol`, `or`), první nebo poslední glyf, nebo kus slova. | Šest měr přes všech 266 slov řádků; proti slovům sloupce rozdaným znovu mezi bloky. Nestojí na zarovnání s kolem. | **ne:** prostředek 25 proti 25,5, stejný začátek 24 proti 19,9 (24 %), kus tří glyfů 10 proti 9,5; stejný konec je spíš vzácnější (70 proti 82,2; 7 %). Rychlý počet; skriptem to pak změřil agent k teorii 1 (stejný poslední glyf 72 proti 86,6; stejný začátek 40 proti 50,6; I72). |
-| 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `c`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **sedí, na třech případech:** f66r 2 ze 2 (náhodou asi 2 %, s odstavci na `t` 0,2 %), na f49v je jedinečný znak 164 taky druhý znak odstavce; [níž](#teorie-9-a-10-odstavce-listu) |
-| 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** 0,485 proti 0,492 při rozdání řádků. Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,2 %); [níž](#teorie-9-a-10-odstavce-listu) |
+| 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `c`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **slabé, po přepočtu slabší:** 169 a 172 ano, třetí číslovaný znak 195 ne; se všemi třemi u odstavců na `t` 0,60 % (bez 195 0,20 %), bez podmínky na `t` 5,65 %; na f49v u druhého řádku jen 164, třikrát 140 jinde ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku), I82); [níž](#teorie-9-a-10-odstavce-listu) |
+| 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** podoba stejnolehlých řádků 0,223 proti 0,214 (19 %). Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,20 %; v knize jinde ne, 1 ze 735) (I82); [níž](#teorie-9-a-10-odstavce-listu) |
 | 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | **slabé:** jsou to sousedé uvnitř slov, v obou pořadích; jestli víc u ruky 1, test nerozliší; záměnu test nevidí; stopa u skupin z f66r; [níž](#teorie-11-dvojice-znacek-v-textu) |
 | 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | **podklad hotový**, úhlopříčka v pořadí řady není; u čtvrtého prstence test nevidí; [níž](#teorie-12-prechody-pisare-vedle-kola) |
 | 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73 |
@@ -61,6 +66,8 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Dvacet teorií, osm
 | 17 | **Znaky skupiny jsou glyfy slova.** | Poslední a první glyf slova mezi jeho znaky, proti rozdání skupin. | **poslední ano u slov se šablonou:** 5 ze 7 (0,4 %; viděno předem); první ne |
 | 18 | **Slova sloupce jsou vyhláskovaná položkami kola** („v kruhu máme totiž taky `sa l y`“). | Slova, která jsou položky jednoho prstence vedle sebe, proti četnosti takových slov v knize. | **ne víc, než dá četnost:** `saiin`, `sa` `l` `y`, `dar` `y`; 3 proti 2,5 |
 | 19 | **Řádky vedle slova jsou varianty jedné věty** a mají stejný počet slov z nějakého důvodu („napravo od něj dvě nebo tři varianty. pak jsou tam věty o stejném počtu slov?“). | Podoba slov na stejném místě dvou řádků proti přeházeným řádkům a proti 90 stránkám knihy; rozptyl počtu slov proti naplnění stejně širokých řádků; řádky téhož slova sloupce proti sousedům. | **ne:** f66r je v podobě řádků 27. až 70. z 90 stránek, počet slov dává šířka řádku, řádky téhož slova si podobnější nejsou. [Zápis](ZNACKY.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov), I78 |
+| 20 | **Znak je počet** („možná jsou tam nějaké indexy, ala odpočítej stejné počty od začátku“): místo znaku v řadě sedmnácti se odpočítá po prstenci nebo po řádku. | Položka, na kterou počet padne, proti slovu sloupce a prvnímu slovu řádku; tři prstence, oba směry; proti počtům rozdaným znovu. | **stopa na hraně:** od konce prvního prstence padne `o` na `saiin`, `r` na `qokar` (slovo `qokal`), `x` na `shkeal` (slovo `ykeol`); 1 %, přes všechna zkoušená čísla 3,6 %; na f49v ne. [Zápis](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole), I83 |
+| 21 | **Znak je úhel:** slovo sloupce stojí na kole na úhlu, kde jeho znak stojí v řadě. | Položky prstenců 1, 3 a 4 do 5° od čtyř úhlů znaku proti slovu; proti skupinám rozdaným znovu. | **ne** (23 až 92 %); zůstává jedno pozorování: `saiin` stojí nad švem řady a ve sloupci u `o` 195 `l` (I83) |
 
 ## Teorie 1: co znak dělá s řádky
 
@@ -234,11 +241,12 @@ List má pět odstavců. Každý začíná slovem s vysokým znakem vpředu a m�
 | 5 | 12 | `todeeey` | `saiir` | `c` `172` `x` `o` `195` `l` `r` `t` `o` `x` `p` `d` |
 
 - **Oba odstavce na `t` mají stejnou hlavičku:** soused z řady, číslovaný znak, `x` (`f 169 x` a `c 172 x`). Odstavce na `p` ji nemají.
-- **Na f49v je to stejně:** jedinečný znak 164 je druhý znak druhého odstavce.
-- **Tři řádky listu začínají na `sair` nebo `saiir` a jsou to druhé řádky odstavců 1, 4 a 5.** Aby tři takové řádky z 32 padly právě na pět druhých řádků, vyjde náhodou ve 0,2 %. V celé knize takhle druhý řádek odstavce jinak začíná jednou z 665.
-- **Odstavce nejsou tatáž věta ve variantách:** stejnolehlé řádky dvou odstavců si nejsou podobnější než jiné dvojice řádků listu (0,485 proti 0,492). Podoba, kterou jsem viděla mezi odstavci 2 a 5 (`tocpheey` a `todeeey`, `shcthy` a `sheocthy`), je mezi dvojicemi řádků běžná (26 %).
+- **Třetí číslovaný znak sloupce, 195, hlavičku nemá:** stojí u pátého řádku pátého odstavce. Se všemi třemi číslovanými znaky jsou u druhých řádků odstavců na `t` dva ze tří (0,60 %).
+- **Na f49v jen zčásti:** jedinečný znak 164 je druhý znak druhého odstavce, ale třikrát 140 stojí jinde.
+- **Tři řádky listu začínají na `sair` nebo `saiir` a jsou to druhé řádky odstavců 1, 4 a 5.** Aby tři takové řádky z 32 padly právě na pět druhých řádků, vyjde náhodou ve 0,20 %. V celé knize takhle druhý řádek odstavce jinak začíná jednou ze 735, jiné řádky 13krát z 3 363: jinde to s druhým řádkem nejde.
+- **Odstavce nejsou tatáž věta ve variantách:** stejnolehlé řádky dvou odstavců si nejsou podobnější, než když se řádky uvnitř odstavců přehází (0,223 proti 0,214; 19 %). Podoba, kterou jsem viděla mezi odstavci 2 a 5 (`tocpheey` a `todeeey`, `shcthy` a `sheocthy`), je mezi dvojicemi řádků běžná (26 %).
 
-Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
+Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku), I82); jedna věta výš o podobě odstavců 2 a 5 zůstává rychlý počet.
 
 ## Deník
 
@@ -261,3 +269,4 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **07:18** Tvar háčků čtvrtého prstence změřený naslepo (recenze řekla, že to rozhodne shodu sloupce slov): čtyři čtenáři, 24 znaků, shoda na všech; šest háčků čtvrtého prstence je jeden tvar, `r`. Shoda sloupce slov se čtvrtým prstencem tedy není nález (7 z 15, běžné). Zapsáno jako I79. Můj dojem těsně před tím (u 24° očko jako `s`) čtenáři nepotvrdili.
 - **07:22** Poslední agent je zpět (teorie 2, zúžený test): řada a čtvrtý prstenec pootočené proti sobě šev nedělají, a test to tentokrát vidí od desetiny až pětiny slov místo od třetiny. Zapsáno jako I80. Nahoře na stránce je souhrn, kde to stojí. Na pozadí už nic neběží.
 - **07:32** Stopa „krok o dvě místa po čtvrtém prstenci a šev ruky 1“ dopočítaná ve čtyřech čteních a s kontrolou na deseti kolech: drží se jen s pravidlem „slovo prstence dává první glyf“ (0,75 %; s háčky jako `r` 2,25 %), bez něj nic, u rukou 2 a 3 nic. Zapsáno jako I81. První běh měl chybu v nule (falešných 0,00 %), opraveno před zápisem.
+- **07:44** Dvě věci, zatímco běží druhá recenze. Teorie 9 a 10 přepočítané skriptem (I82): rychlý počet nebral třetí číslovaný znak 195, a ten u druhého řádku odstavce nestojí; „číslované znaky jsou druhé znaky odstavců“ je tím slabší. Teorie 20 a 21 (I83), tvůj nápad s indexy: znak jako počet odpočítaný od konce prvního prstence dává stopu na hraně (`saiin`, `qokar`, `shkeal`; 3,6 %), znak jako úhel nic. Souhrn nahoře má novou skupinu „stopy na hraně“.
