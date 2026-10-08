@@ -130,9 +130,31 @@ def transcript(rows: dict[str, list[Row]], readings: list[tuple[str, list[str]]]
     """
     The leaf as plain text in three columns, the word of the first column, the sign of the second and the
     line of the text, as they stand on the scan. A sign and a line go on one row when they pair off in
-    height (the pairing of the two columns in their order with the least sum of distances, a sign or a line
-    left alone costing ALONE points); a word of the first column goes on the row of the sign nearest to it.
-    An empty row parts the paragraphs; the label by the drawing at the foot of the leaf comes last.
+    height (paired_off); a word of the first column goes on the row of the sign nearest to it. An empty row
+    parts the paragraphs; the label by the drawing at the foot of the leaf comes last.
+    """
+    signs = rows["znak"]
+    beside = {min(range(len(signs)), key=lambda place: abs(signs[place].middle - word.middle)): word.text for word in rows["slovo"]}
+    ends = paragraph_ends()
+    print("### Přepis listu\n")
+    print("```")
+    for sign, line in paired_off(rows):
+        word = beside.get(sign, "") if sign is not None else ""
+        shown = signs[sign].text.replace("@", "").replace(";", "") if sign is not None else ""
+        written = " ".join(readings[line][1]) if line is not None else ""
+        print(f"{word:<8}{shown:<5}{written}".rstrip())
+        if line is not None and readings[line][0] in ends:
+            print()
+    print(f"{'':<13}{foot}")
+    print("```\n")
+
+
+def paired_off(rows: dict[str, list[Row]]) -> list[tuple[int | None, int | None]]:
+    """
+    The signs of the second column and the lines of the text paired off in height, from the top of the leaf
+    down: the pairing of the two columns in their order with the least sum of distances, a sign or a line
+    left alone costing ALONE points. A pair is the place of the sign and the place of the line, None for the
+    one that is missing.
     """
     signs, lines = rows["znak"], rows["radek"]
     cost = [[0.0] * (len(lines) + 1) for _ in range(len(signs) + 1)]
@@ -160,19 +182,7 @@ def transcript(rows: dict[str, list[Row]], readings: list[tuple[str, list[str]]]
             line -= 1
             paired.append((None, line))
 
-    beside = {min(range(len(signs)), key=lambda place: abs(signs[place].middle - word.middle)): word.text for word in rows["slovo"]}
-    ends = paragraph_ends()
-    print("### Přepis listu\n")
-    print("```")
-    for sign, line in reversed(paired):
-        word = beside.get(sign, "") if sign is not None else ""
-        shown = signs[sign].text.replace("@", "").replace(";", "") if sign is not None else ""
-        written = " ".join(readings[line][1]) if line is not None else ""
-        print(f"{word:<8}{shown:<5}{written}".rstrip())
-        if line is not None and readings[line][0] in ends:
-            print()
-    print(f"{'':<13}{foot}")
-    print("```\n")
+    return paired[::-1]
 
 
 def paragraph_ends() -> set[str]:

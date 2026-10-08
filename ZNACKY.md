@@ -1481,16 +1481,15 @@ Co jsme s RemoteFox v noci na 8. 10. 2026 vyčetli ze sloupce 34 znaků na f66r 
 - **Stavba „slovo a dva až tři samostatné znaky“ je na listu i na kole:** v prstencích 1 a 3 stojí značky před slovem (`o d` `okeeod`), na listu vedle slova pod sebou a každý znak má svůj řádek textu. Skupiny znaků u slov sloupce: `rary` `y o`, `sals` `s sh`, `qor` `y d o`, `dary` `f 169`, `ykeol` `x air d`, `saly` `sh y`, `salf` `f f`, `fary` `y o`, `qotesy` `d s f`, `ykaly` `c 172`, `doly` `x t`, `saiin` `o 195 l`, `qokal` `r t`, `qolsa` `o x p`, `raral` `d`. Obě slova na `-ary` s `r` a `f` vpředu mají tutéž dvojici `y o`.
 - **`saly` ve sloupci je totéž, co kolo píše na začátku prvního prstence rozepsaně** (`sa l y`, mezery 7, 17 a 20 bodů); na listu jsou ta čtyři písmena psaná těsně jako slovo. Jako samostatné slovo stojí `saly` v knize čtyřikrát (f66r, f73v.22, f80v.7, f116r.3) a na f88r.18 stojí `salsaly`, druhé a šesté slovo sloupce za sebou.
 
-Rychlé počty mimo skript, bez výpisu (patří přepočítat, než se o ně cokoli opře):
+Rychlé počty, které tu stály bez výpisu, jsou přepočítané skripty:
 
-- **Řádky nejsou varianty jedné věty.** Slova na stejném místě řádku jsou si napříč všemi dvojicemi řádků podobná 0,237 proti 0,226 ± 0,003 při přeházení pořadí v řádcích (0,2 %), u sousedních řádků 0,248 proti 0,237 (16,5 %); slabá šablona tam je (druhé slovo začíná na `sh` v 11 řádcích z 32). Řádky se stejným znakem vpředu si podobnější nejsou (0,469 proti 0,494 ± 0,016).
-- **Stejný počet slov v řádku dělá šířka řádku.** Plné řádky mají 7 až 11 slov (dvanáctkrát devět) a 47 až 56 písmen; rozptyl počtu slov je přesně takový, jaký dá naplnění stejně širokých řádků týmiž slovy v náhodném pořadí (0,98 proti 0,98; mezi 71 stránkami je f66r 43.).
-- **Znak a jeho řádek:** znak se ve svém řádku nevyskytuje častěji než v jiných a první slovo jím nezačíná. Jedna stopa z osmnácti měr: slova v řádku pod znakem jím začínají v 10,0 % proti 5,3 % (0,2 %), hlavně u `d` a `o`.
-- **Dosazení:** když se znak vedle slova dosadí na jeho konec nebo začátek, vznikne existující slovo jen tam, kde je to to slovo samo.
+- **Řádky nejsou varianty jedné věty** a **stejný počet slov v řádku dělá šířka řádku:** [zápis](#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov) (I78). Směr rychlých počtů se potvrdil; f66r v tom mezi stránkami nevybočuje.
+- **Znak a jeho řádek:** [zápis](#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v) (I72). Slova v řádku pod znakem jím začínají 25krát proti 15,6 při rozdání (3,4 %, ne 0,2 % jako v rychlém počtu); na f49v je tam opak.
+- **Dosazení:** [zápis](#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu) (I77). Rychlý počet („existující slovo vznikne jen tam, kde je to slovo samo“) nebyl přesný: `orary` je v knize třikrát, `osaiin` sedmkrát; proti rozdání skupin znaků to ale nevybočuje (19 tvarů proti 17,1).
 
 Fyzicky (z hlaviček přepisu): f57 a f66 jsou vnější arch složky H; f49, kde je třetí sloupec znaků, je s f56 vnější arch složky G, která leží hned před ní; f49v i f57v jsou rub prvního listu své složky.
 
-Meze: čtení tvarů je z výřezů skenu a u 169 na listu a u smyčky ve třetím prstenci jde o znaky velké pár bodů. Rychlé počty nemají výpis.
+Meze: čtení tvarů je z výřezů skenu a u 169 na listu a u smyčky ve třetím prstenci jde o znaky velké pár bodů.
 
 **Soubory:** `images/teorie/f57v_f66r_znak_169.jpg` (`scripts/f66r_wheel_match.py`), `images/teorie/f66r_sken_s_prepisem.jpg`, `data/f66r_sloupce.tsv`, FAKTA I71
 
@@ -2245,6 +2244,31 @@ Meze: text jsou odstavce bez f57v, f66r a bez prvního řádku odstavce; ruka 5 
 ### Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
+
+#### Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?
+
+Otázka RemoteFox (8. 10. 2026): „přijde mi, že nalevo je nějaké slovo, napravo od něj dvě nebo tři varianty. pak jsou tam věty o stejném počtu slov?“ Rychlé počty z [I71](#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je) přepočítané skriptem. Tři míry: (místo) jak podobná jsou si slova na stejném místě dvou řádků stránky (jedna minus editační vzdálenost v glyfech přes delší délku), proti řádkům se slovy v novém pořadí; (počet) rozptyl počtu slov v plných řádcích proti týmž řádkům naplněným znovu týmiž slovy v novém pořadí do stejné šířky; (blok) řádky pod sebou u téhož slova sloupce proti řádkům pod sebou u různých slov. f66r mezi 90 stránkami s aspoň 15 řádky odstavců, všech šest podob textu. Předpověď v docstringu před prvním během.
+
+**Výsledek:** **slabé: řádky f66r nejsou varianty jedné věty víc než řádky kterékoli jiné stránky, stejný počet slov dává šířka řádku, a řádky u téhož slova sloupce si nejsou podobnější než sousedé u různých slov.**
+
+| podoba | slova na stejném místě | přeházené řádky | tolik nebo víc | pořadí f66r mezi 90 stránkami |
+|---|---|---|---|---|
+| jak je psán | 0,221 | 0,214 | 0,9 % | 51. |
+| očištěný | 0,225 | 0,218 | 1,2 % | 42. |
+| opatrný řez | 0,198 | 0,194 | 11,0 % | 70. |
+| volný řez | 0,185 | 0,176 | 0,4 % | 28. |
+| samostatná slova | 0,202 | 0,193 | 0,2 % | 27. |
+| bucket | 0,217 | 0,207 | 0,3 % | 32. |
+
+- **Místo v řádku něco nese, ale na f66r ne víc než jinde:** slova na stejném místě jsou si podobnější než v přeházených řádcích (0,2 až 1,2 % v pěti podobách, 11,0 % v opatrném řezu), a f66r je v tom mezi stránkami 27. až 70. z 90. Řádky pod sebou: 7,4 až 18,2 %.
+- **Počet slov:** plných řádků je 27, v textu, jak je psán, mají 8 až 12 slov. Rozptyl počtu slov je 0,73 až 1,00 toho, co dá nové naplnění stejně širokých řádků (jak je psán 1,26 proti 1,43; tolik nebo míň v 16,5 až 55,7 % naplnění); mezi stránkami je f66r 20. až 56. z 90.
+- **Blok:** dvojic řádků pod sebou u téhož slova sloupce je 17, u různých slov 14; rozdíl podoby −0,052 až +0,011, při rozdání tolik nebo víc v 38,8 až 91,6 %.
+
+Předpověď vyšla až na jedno: čekala jsem poměr rozptylů mezi 0,8 a 1,2 a ve třech podobách je pod tím (0,73 až 0,77), tedy řádky jsou o něco vyrovnanější, než dá naplnění, ale nikde vzácněji než v 16,5 %.
+
+Meze: kontrola se známou odpovědí není, stránka se měří proti vlastním přeházením a klade mezi ostatní; „varianta věty“ je tu podoba slov na stejném místě, ne třeba stejná slova v jiném pořadí; rychlý počet z I71 měl u prvního řádku tabulky 0,237 proti 0,226 (slova řezaná jen na jistých mezerách), směr je stejný.
+
+**Soubory:** `scripts/f66r_lines_alike.py`, `data/f66r_lines_alike_run.txt`, FAKTA I78
 
 #### Co říkají sloupce f66r o sobě navzájem, bez řádků textu?
 

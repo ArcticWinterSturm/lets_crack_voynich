@@ -4141,3 +4141,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - znaky jako glyfy slova: poslední glyf 5 z 15 (2,5; 5,2 %), se šablonou 5 ze 7 (1,7; 0,4 %); první glyf 1 (2,0; 90,1 %); některý glyf 8 (5,9; 14,0 %); první znak skupiny glyfem slova 5 (3,7; 27,2 %).
 - slova z kola: `saiin` (1. prstenec, 298°), `sa` `l` `y` (1. prstenec, 312°), `dar` `y` (4. prstenec, 161°, proti směru); jednou položkou 1 slovo (čekáno 1,9), dvěma až čtyřmi 2 (0,6; 13,4 %), jakkoli 3 (2,5; 47,8 %); z běžících slov knihy je jednou položkou psáno 12,6 %, více položkami 4,3 %.
 - → ze sloupců samých nic nad I25; šablona ↔ dva znaky a poslední souhláska mezi znaky jsou viděné předem.
+
+### Řádky f66r jako varianty jedné věty; počet slov v řádku (`scripts/f66r_lines_alike.py`, `data/f66r_lines_alike_run.txt`; FAKTA I78)
+
+- 90 stránek s aspoň 15 řádky odstavců; f66r 5 000 přeházení, ostatní stránky 200; šest podob.
+- slova na stejném místě, všechny dvojice řádků (skóre / přeházené / tolik nebo víc / pořadí): written 0,221 / 0,214 / 0,9 % / 51.; clean 0,225 / 0,218 / 1,2 % / 42.; careful 0,198 / 0,194 / 11,0 % / 70.; loose 0,185 / 0,176 / 0,4 % / 28.; standing 0,202 / 0,193 / 0,2 % / 27.; bucket 0,217 / 0,207 / 0,3 % / 32.
+- řádky pod sebou: 9,5 / 11,9 / 9,4 / 7,4 / 18,2 / 10,4 %; pořadí 26. až 46.
+- počet slov, 27 plných řádků (rozptyl / po naplnění / poměr / tolik nebo míň / pořadí): written 1,26 / 1,43 / 0,88 / 40,9 % / 28.; clean 1,20 / 1,57 / 0,77 / 23,3 % / 47.; careful 2,58 / 2,66 / 0,97 / 51,0 % / 20.; loose 2,45 / 3,33 / 0,73 / 16,5 % / 54.; standing 2,52 / 2,52 / 1,00 / 55,7 % / 26.; bucket 1,26 / 1,71 / 0,74 / 18,6 % / 56.
+- blok (17 dvojic téhož slova, 14 různých): rozdíl −0,012 / −0,008 / −0,003 / −0,003 / +0,011 / −0,052; tolik nebo víc 65,8 / 60,5 / 53,2 / 55,0 / 38,8 / 91,6 %. Řádků podle slova sloupce: 2, 2, 3, 2, 3, 2, 2, 1, 3, 2, 1, 3, 2, 3, 1.
+- první dva běhy měly řádky přiřazené ke slovům podle výšky a bloky neseděly se skupinami znaků (řádky třetího odstavce leží asi 28 bodů nad svými znaky); opraveno párováním `f66r_figure.paired_off` (vytaženo z tisku přepisu, výpis obrázku beze změny).
+- vedle toho rychlý počet: vzácná slova sloupce (do 30 výskytů v knize) stojí mimo odstavcový text 12krát ze 74 (čekáno 7,0; binomicky 4 %, výskyty nejsou nezávislé), u ruky 4 12krát (6,8). Bez skriptu.
+- → list není „jedna věta ve variantách“; nic nad to, co dělá každá stránka.
