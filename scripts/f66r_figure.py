@@ -17,6 +17,9 @@ Colours   Words blue, single signs red, signs written by a number violet, as on 
 Ink       A point of the scan is ink when it is darker by DARKER than the parchment around it. A line is
           followed and its gaps are looked for in a paler ink (darker by PALE), because parts of some lines
           have faded.
+Text      Behind the table of checks the leaf is printed as plain text in three columns (the word of the
+          first column, the sign of the second, the line of the text), a row of the print a height of the
+          scan; it stands under the picture on the page.
 Checks    For every line the narrowest gap taken for a space and the widest gap left inside a word are
           printed; where the two are close the line may be cut wrongly and has to be looked at on the picture.
 
@@ -77,6 +80,7 @@ SPOT = 6
 LETTER = 26
 WIDE = 0.602
 FOOT = (150, 3040, 1100, 3220)
+ALONE = 45
 
 
 def main() -> None:
@@ -119,6 +123,69 @@ def main() -> None:
     written(pen, ink, pale, locus, words, left, right, height, slope_of(pale, left, height))
 
     sheet.crop(SHOWN).save(PICTURE, quality=88)
+    transcript(rows, readings, " ".join(words))
+
+
+def transcript(rows: dict[str, list[Row]], readings: list[tuple[str, list[str]]], foot: str) -> None:
+    """
+    The leaf as plain text in three columns, the word of the first column, the sign of the second and the
+    line of the text, as they stand on the scan. A sign and a line go on one row when they pair off in
+    height (the pairing of the two columns in their order with the least sum of distances, a sign or a line
+    left alone costing ALONE points); a word of the first column goes on the row of the sign nearest to it.
+    An empty row parts the paragraphs; the label by the drawing at the foot of the leaf comes last.
+    """
+    signs, lines = rows["znak"], rows["radek"]
+    cost = [[0.0] * (len(lines) + 1) for _ in range(len(signs) + 1)]
+    for sign in range(len(signs) + 1):
+        for line in range(len(lines) + 1):
+            if sign or line:
+                ways = []
+                if sign:
+                    ways.append(cost[sign - 1][line] + ALONE)
+                if line:
+                    ways.append(cost[sign][line - 1] + ALONE)
+                if sign and line:
+                    ways.append(cost[sign - 1][line - 1] + abs(signs[sign - 1].middle - lines[line - 1].middle))
+                cost[sign][line] = min(ways)
+
+    paired, sign, line = [], len(signs), len(lines)
+    while sign or line:
+        if sign and line and cost[sign][line] == cost[sign - 1][line - 1] + abs(signs[sign - 1].middle - lines[line - 1].middle):
+            sign, line = sign - 1, line - 1
+            paired.append((sign, line))
+        elif sign and cost[sign][line] == cost[sign - 1][line] + ALONE:
+            sign -= 1
+            paired.append((sign, None))
+        else:
+            line -= 1
+            paired.append((None, line))
+
+    beside = {min(range(len(signs)), key=lambda place: abs(signs[place].middle - word.middle)): word.text for word in rows["slovo"]}
+    ends = paragraph_ends()
+    print("### Přepis listu\n")
+    print("```")
+    for sign, line in reversed(paired):
+        word = beside.get(sign, "") if sign is not None else ""
+        shown = signs[sign].text.replace("@", "").replace(";", "") if sign is not None else ""
+        written = " ".join(readings[line][1]) if line is not None else ""
+        print(f"{word:<8}{shown:<5}{written}".rstrip())
+        if line is not None and readings[line][0] in ends:
+            print()
+    print(f"{'':<13}{foot}")
+    print("```\n")
+
+
+def paragraph_ends() -> set[str]:
+    """
+    The loci of the leaf whose line ends a paragraph.
+    """
+    ends = set()
+    for raw in TRANSLITERATION.read_text(encoding="latin-1").splitlines():
+        locus = re.match(rf"<({LEAF}\.\d+),", raw)
+        if locus and "<$>" in raw:
+            ends.add(locus[1])
+
+    return ends
 
 
 def inked(scan: Image.Image, darker: int) -> np.ndarray:

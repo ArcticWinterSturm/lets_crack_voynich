@@ -863,6 +863,51 @@ Tentýž list se čtením v latince: slova modře, jednotlivé znaky červeně, 
 
 **List, který je s kolem z jednoho kusu pergamenu, má po okraji sloupec jednotlivých znaků, a ten sloupec používá znaky z kola, včetně dvou, které jinak v celé knize nejsou.**
 
+Přepis listu jako čistý text, ve třech sloupcích tak, jak stojí na skenu: slovo sloupce, znak sloupce, řádek textu. Znak a řádek jsou na jednom řádku přepisu, když stojí ve stejné výšce; kde znak vlastní řádek textu nemá (jeden mezi třetím a čtvrtým odstavcem a jeden dole, kde jsou znaky hustší než řádky), stojí sám. Prázdný řádek dělí odstavce, poslední řádek je popisek u kresby dole.
+
+```
+rary    y    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+        o    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+sals    s    ykshedy chady cthdy qokees cheeo okcho,dy chekeey chedy chckhy
+        sh   shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey,kol,ar
+qor     y    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+        d    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+        o    dsheol okaiin sheodaiin
+
+dary    f    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+        169  dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+ykeol   x    qo,cheky shcthy dalalshedy cheta,r,sheod shokaiir chckhhy dard
+        air  shor sheodal sholdy qokchedy qopchy qoty,chedaiir chees,kardy
+        d    qokchey qokaiir cheky daly daiin dal,shedy chedy lkar ol okedy
+saly    sh   ol cheeky daiir chky axor akar,i'h,y daiin
+
+        y    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+salf    f    dalcheeeky sheol dairody chekchy shed ykesho l lor sheor,cheal
+        f    dor shedy okar shedy kcheody chxar daly fchdar cheor,aly ry
+fary    y    shor shckheody dal,shedy qokor,al,shes
+
+        o
+qotesy  d    psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+        s    sair,ol daiin daiin dal dol cheody dair,aly dairal dolarshy,dor
+        f    tosheo qokaldy oky ol kcheeky qoky dary okees oly
+
+ykaly   c    todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+        172  saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+doly    x    sshedy oteedy ykeeody sheocthy ol,ld,lshedy chokeey chekey chey
+        t
+saiin   o    ysheeod qoteeod qotol,qoky chckhedy shey dcheol cheky cheo,dor
+        195  ydaiin shedy otchedy oteochey tolchedy lsheody qoky,daiin otam
+        l    tcheo sheor oteody lpchees,ol,ar alkey otey ltsholy shecthy r,ol
+qokal   r    daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+        t    qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+qolsa   o    dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+        x    sheol oteey,ldaiin okalchedy pchedy kody qotchedy cphedy
+        p    daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+raral   d    lchey lkeedy chety shekaly shckhar
+
+             otcheo,daiin chty ykees,cheg
+```
+
 ### Co na něm stojí
 
 1. Kolo je na listu f57. Ten list je jedna půlka přeloženého archu. Druhá půlka téhož archu je list f66.
