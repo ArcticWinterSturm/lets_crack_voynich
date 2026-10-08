@@ -142,6 +142,43 @@ Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jd
 
 **Co s tím.** Noční měření I72 ([teorie 1](#teorie-1-co-znak-dela-s-radky)) říká totéž z druhé strany: tabulka „znak → co se stane se slovy řádku“ nevychází. Znak tedy nejspíš není nastavení, kterým se řádek vedle něj převádí přes kolo, aspoň ne žádným z postupů, které jsem zkusila. Co drží dál, je vztah znaků ke slovu sloupce (prosakování a `x` s `ol`), ne k řádku.
 
+### Je kolo tabulka švu?
+
+> !! **RemoteFox, 8. 10. večer**, poté co jsem mu šev ukázala na třech slovech za sebou: „Dobře, a teď se podívej na ten kruh a viď tam ty pravidla. To, co popisuješ, je, že někde je nějaká ne úplně deterministická tabulka, a já říkám, že to kolo je ta tabulka.“
+
+Šev je jediná vazba mezi sousedními slovy na řádku: poslední znak slova ovlivňuje, kterým znakem začne další. Tady beru kolo jako tabulku, která to říká: položka kola a položka vedle ní jsou „konec“ a „začátek dalšího“. Výpis je `data/f57v_seam_on_wheel_run.txt`, dělá ho `scripts/f57v_seam_on_wheel.py`.
+
+**Čtyři nejsilnější švy textu stojí na kole jako sousedé.** V textu podoby B (20 606 dvojic slov vedle sebe) jsou to `s` → `a` (6,1krát častěji než náhodou), `o` → `l` (5,0krát), `r` → `a` (3,4krát) a `l` → `k` (3,0krát). Na kole po směru hodin: `vs` `ar`, `o` `l` (šestkrát, i jako `o` `lkeeol`), `r` `a`, `l` `k` a `dal` `karody`.
+
+![Kolo f57v s vyznačenými sousedními položkami, které jsou silný šev textu](images/teorie/f57v_svy_na_kole.jpg)
+
+Barevný pás jsou dvě položky vedle sebe, šipka ukazuje směr čtení, vpravo je k té barvě šev s příkladem dvou slov z textu. Tři slova, na kterých jsem šev ukazovala (`dol kchody qokeody`, řádek 57 listu f66r): první šev, `l` → `k`, je na kole fialově dvakrát; druhý, `y` → `q`, na kole není.
+
+**Čte se to po obvodu po směru hodin, ne jinak.** Ze 92 dvojic sousedních položek po směru hodin je 14 silných švů (aspoň dvakrát častějších než náhodou) a 11 jde proti (nejvýš polovina). Proti směru hodin je to 6 silných a 24 proti, po paprsku ven 4 a 23, po paprsku dovnitř 3 a 20. Stejně to vyjde ve všech šesti podobách textu a i proti textu ruky 1, která kolo psala (6 silných a 7 proti po směru hodin, 2 a 19 proti směru). Kdyby kolo byla tabulka, jezdilo by se po ní prstem po směru hodin.
+
+**Kolo čtené jako tabulka, po směru hodin, všechny prstence:**
+
+| konec | na kole začíná další položka na | v textu začíná další slovo na (podíl, %) | švů textu s tím koncem, jejichž dvojice na kole stojí |
+|---|---|---|---|
+| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 56,7 % |
+| `n` | `d` 2×, `o` 2×, `v` 1×, `k` 1×, `a` 1× | `o` 34, `ch` 27, `sh` 14, `q` 7, `a` 6, `y` 5 | 43,6 % |
+| `r` | `o` 7×, `v` 4×, `d` 2×, `s` 1×, `y` 1×, `sh` 1×, `m` 1×, `a` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 73,3 % |
+| `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `g` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,8 % |
+| `o` | `l` 6×, `d` 2×, `r` 2×, `v` 2×, `f` 1×, `k` 1×, `t` 1× | `l` 31, `r` 10, `d` 9, `q` 8, `o` 8, `k` 8 | 61,0 % |
+| `s` | `o` 5×, `y` 3×, `l` 2×, `v` 1×, `a` 1×, `s` 1×, `d` 1× | `a` 43, `o` 24, `ch` 11, `sh` 8, `q` 4, `y` 3 | 75,4 % |
+| `d` | `r` 4×, `o` 2×, `s` 1×, `l` 1×, `y` 1× | `q` 25, `o` 21, `ch` 11, `a` 10, `l` 9, `y` 9 | 41,8 % |
+
+- Po `o`, `r` a `s` říká kolo totéž co text: po `o` přijde `l`, `d` nebo `r`, po `r` hlavně `o` a taky `a`, po `s` `o` a `a`. Tři čtvrtiny švů s těmi konci mají svou dvojici na kole.
+- Tabulka není deterministická stejným způsobem jako šev: `l` stojí na čtvrtém prstenci pětkrát a pokaždé má za sebou něco jiného. Co přijde, by pak určovalo místo, kde zrovna prst je.
+
+**Co na kole chybí.** Nejčastější šev vůbec, `y` → `q` (2 999 dvojic), na kole není, a `n` → `ch` taky ne. Kolo má jediné `q` (`qokar`, za `daram`) a jediné slovo na `ch` (`chedaiin`), kdežto v textu začíná na `q` 18,6 % slov a na `ch` 16,1 %. Ze všech švů textu má dvojici na kole 56,5 %. Kolo tedy může být nejvýš ta část tabulky, která nedává `q-` a `ch-`.
+
+**Co proti tomu.**
+
+- Text napsaný do kruhu písařem, který píše se švem, ukáže šev po směru hodin sám, bez jakékoli tabulky. Rozhodly by značky, které nejsou slova, a právě u nich (`o` `l`, `o` `r`, `r` `a`, `l` `k`, `d` `y`) jsou to zároveň dvojice běžné uvnitř slov (I74).
+- Postup „najdi znak na prstenci a jdi o krok dál“ se na textu měřil v noci a u rukou 2, 3 a 5 vidět není (I75, I80); u ruky 1 je textu málo.
+- Proti stejně velkému kolu s položkami rozdanými znovu jsem to neporovnávala; je to pohled, ne test.
+
 ### Tahák
 
 Pro každé slovo sloupce f66r a každý znak vedle něj: kde na kole ten znak stojí sám, co má na svém prstenci vlevo a vpravo, a co stojí na stejném paprsku na ostatních prstencích. Celý tahák je ve výpisu `data/f66r_letter_play_run.txt`, dělá ho `scripts/f66r_letter_play.py`. Úhly jsou středy položek, po směru hodin; „řada“ je druhý prstenec, řada sedmnácti znaků čtyřikrát dokola.
@@ -596,3 +633,5 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **19:29** Hra s písmenky, druhé kolo: [virtuální kolo](#tahak) (`scripts/f57v_virtual_wheel.py`), se kterým se dá točit, a do hry vzatý střed kola. Dva nápisy středu míří na znak `d` řady a všechna čtyři slova sloupce se znakem `d` stojí u nich; `raral` je `aralarar` pozpátku; tři znaky slova `ykeol` jsou na jednom paprsku. Znaky jako nastavení kola nefungují. Body 6 až 10, hypotézy H4 a H5.
 - **19:40** Oprava směru od RemoteFox: nehledá se generátor ani místo, kde slovo na kole leží, ale šifrovací pomůcka a její přepisovací pravidla. Nový oddíl [Přepisovací pravidla](#prepisovaci-pravidla): co ze znaků prosakuje do slova (osm slov z patnácti), pravidlo `x` dá `ol` (tři slova ze tří a jinde ne), kolo jako tabulka 17 znaků krát 4 čtvrtiny, a `doly` složené celé ze znaků `t` (`d` v první čtvrtině, `y` ve druhé) a `x`.
 - **19:56** Řádky listu přes kolo ([oddíl](#radky-listu-pres-kolo)), zadání RemoteFox: znaky jako nastavení, slova řádku po částech. Tři pokusy, žádný nedal postup: převod písmeno po písmenu dává nečitelné znaky řady; kolo čtené zevnitř ven dá celý rám slova jen u `doly` (`x` → `d`, `t` → `y`, zbude `ol`) a `rary`; znak řádku nevybírá položky kola v řádku (7 ze 71, čekalo by se asi 6).
+- **20:07** [Je kolo tabulka švu?](#je-kolo-tabulka-svu) Tvrzení RemoteFox: šev je stopa ne úplně deterministické tabulky a tou tabulkou je kolo. Čtyři nejsilnější švy textu stojí na kole jako sousedé a jde to jen po obvodu po směru hodin (14 silných a 11 proti z 92; proti směru 6 a 24, po paprsku 4 a 23). Chybí `q-` a `ch-`: nejčastější šev `y` → `q` na kole není. Pohled, ne test.
+- **20:11** K oddílu o švu obrázek (chtěl RemoteFox: „ukaž to graficky na tom kole na examplech“): sousední položky kola, které jsou silný šev textu, barevně na skenu, s příkladem dvou slov z textu ke každému.

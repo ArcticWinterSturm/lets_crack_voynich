@@ -4360,3 +4360,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - kolo zevnitř ven: `doly` `x` (4., 55°) → `d`, `x` (3., 149°) → `d` `r`, `x` (4., 275°) → `r`, `t` (4., 122°) → `y`; `rary` a `fary` `o` (4., 99°) → `r`, `y` (4., 32°) → `y`; `qor` `o` → `r`; `saly` `y` → `y`; `qotesy` `d` (3., 3°) → `t`, `s` → `o`, `t`; ostatní nic
 - položky kola ve slovech řádků: 71; znak řádku nad položkou 7krát, znak bloku 15krát; bez vlivu znaku asi 6,1krát (podíl znaků řady nad položkou, sečtený)
 - → oddíl „Řádky listu přes kolo“ v kapitole; jako postup nevyšlo nic, souhlasí s I72; řádek FAKTA žádný
+
+### Hra s písmenky: je kolo tabulka švu? (`scripts/f57v_seam_on_wheel.py`, `data/f57v_seam_on_wheel_run.txt`; hlavní relace 8. 10. 2026 večer, tvrzení RemoteFox)
+
+- RemoteFox po výkladu švu na třech slovech (`dol kchody qokeody`, f66r.57): „a teď se podívej na ten kruh a viď tam ty pravidla“, „to, co popisuješ, je, že někde je nějaká ne úplně deterministická tabulka, a já říkám, že to kolo je ta tabulka“
+- šev textu (odstavce, podoba B, jak je psán): 20 606 dvojic; nejsilnější s aspoň 150 dvojicemi: `s` → `a` 208× (6,1), `o` → `l` 151× (5,0), `r` → `a` 738× (3,4), `l` → `k` 291× (3,0), `y` → `q` 2 999× (1,7), `n` → `ch` 973× (1,7)
+- na kole po směru hodin vedle sebe: `vs` `ar`; `o` `l`, `o` `lkeeol`; `r` `a`; `l` `k`, `dal` `karody`; `y` → `q` a `n` → `ch` nikde
+- čtyři směry, podoba B psaná: po směru hodin 14 silných (aspoň 2,0×) a 11 proti (nejvýš 0,5×) z 92; proti směru 6 a 24 z 96; po paprsku ven 4 a 23 z 64; dovnitř 3 a 20 z 63. Ostatních pět podob: po směru 14 až 16 silných a 9 až 15 proti. Ruka 1 psaná: 6 a 7 z 82; 2 a 19 z 91; 2 a 17 z 62; 3 a 18 z 56
+- švů textu s dvojicí na kole: po `y` 56,7 %, `n` 43,6 %, `r` 73,3 %, `l` 56,8 %, `o` 61,0 %, `s` 75,4 %, `d` 41,8 %; celkem 11 634 z 20 606, 56,5 %
+- začátky: `q` 18,6 % slov textu a 1 položka kola ze 166; `ch` 16,1 % a 1; `o` 23,9 % a 27; `d` 5,6 % a 24
+- obrázek `images/teorie/f57v_svy_na_kole.jpg` (`scripts/f57v_seam_figure.py`, `data/f57v_seam_figure_run.txt`): 14 dvojic sedmi druhů (`s` → `a`, `o` → `r`, `o` → `l`, `r` → `a`, `l` → `k`, `d` → `y`, `o` → `k`) na skenu, s příklady z textu
+- → oddíl „Je kolo tabulka švu?“ v kapitole; pohled bez nuly (kolo rozdané znovu neporovnáno); měřená strana téže otázky je I74, I75, I80
