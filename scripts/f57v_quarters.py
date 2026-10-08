@@ -67,8 +67,10 @@ from PIL import ImageDraw
 from PIL import ImageFont
 from f57v_reading import RED
 from f57v_reading import Item
+from f57v_reading import DOUBT
 from f57v_reading import CENTRE
 from f57v_reading import joined
+from f57v_reading import doubted
 from f57v_reading import NUMBERED
 from theory_page_figures import at
 from theory_page_figures import ROW
@@ -392,7 +394,8 @@ def straightened_quarter(scan: Image.Image, items: dict[str, list[Item]], bounds
 def sheet_with_readings(scan: Image.Image, items: dict[str, list[Item]], first: float, span: float, zoom: float) -> tuple[Image.Image, ImageDraw.ImageDraw]:
     """
     The straightened band on a white sheet with a scale of degrees over it and the reading of every item
-    written just above its ink: single marks red, words blue, numbered signs in their own colour.
+    written just above its ink: single marks red, words blue, numbered signs in their own colour, a green
+    question mark after a reading that is doubted.
     """
     band = straightened(scan, first, span, zoom)
     sheet = Image.new("RGB", (band.width, SCALE_ROOM + band.height), "#ffffff")
@@ -415,7 +418,10 @@ def sheet_with_readings(scan: Image.Image, items: dict[str, list[Item]], first: 
         shown = code(text).strip("`")
         size = min(LETTER * zoom, (ink * PER_DEGREE * zoom + 14) / (WIDE * len(shown)))
         colour = NUMBERED if "@" in text else MARKED_INK if is_mark(name, text) else WORD_INK
-        pen.text((across(first + where, first, zoom), down(radius, zoom)), shown, fill=colour, font=ImageFont.truetype(MONO, round(size)), anchor="ms", stroke_width=3, stroke_fill="#ffffff")
+        font = ImageFont.truetype(MONO, round(size))
+        pen.text((across(first + where, first, zoom), down(radius, zoom)), shown, fill=colour, font=font, anchor="ms", stroke_width=3, stroke_fill="#ffffff")
+        if name != "outside" and doubted(name, (text, start, end)):
+            pen.text((across(first + where, first, zoom) + font.getlength(shown) / 2 + 3, down(radius, zoom)), "?", fill=DOUBT, font=font, anchor="ls", stroke_width=3, stroke_fill="#ffffff")
 
     return sheet, pen
 

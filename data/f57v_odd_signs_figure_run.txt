@@ -1,11 +1,11 @@
 | položka čtvrtého prstence | čtení | úhel |
 |---|---|---|
-| `ar` | čtení přepisu | 86° až 93° |
-| `o` | čtení přepisu | 98° až 101° |
-| `r` | čtení přepisu | 104° až 108° |
-| `a` | čtení přepisu | 111° až 115° |
-| `t` | čtení přepisu | 118° až 126° |
-| `l` | čtení přepisu | 127° až 130° |
+| `ar` | naše čtení | 86° až 93° |
+| `o` | naše čtení | 98° až 101° |
+| `r?` | naše čtení | 104° až 108° |
+| `y` | naše čtení | 111° až 115° |
+| `t` | naše čtení | 118° až 126° |
+| `l` | naše čtení | 127° až 130° |
 
 | znak sloupce f66r | čtení |
 |---|---|

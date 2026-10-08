@@ -42,8 +42,10 @@ Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle strá
 | třetí prstenec | `{ch'}` | `sh` |
 | střed | `ara?arar` | `aralarar` |
 | řada, šestnácté místo první čtvrtiny | `I` | `c`, ujetá ruka ([výřez](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)) |
+| čtvrtý prstenec, druhá čtvrtina (111° až 115°) | `[a:?]` | `y` ([výřez](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
+| řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
 
-Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`.
+Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 2026 pozdě večer; řada má tím sedmnáct různých znaků. Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`.
 
 ### Šestnáctý znak řady ve všech čtyřech čtvrtinách
 

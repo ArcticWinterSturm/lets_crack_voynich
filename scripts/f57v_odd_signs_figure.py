@@ -7,7 +7,8 @@ y ... you see 171 ar there, there is a beautiful r, then o, and then something t
 is r, and it is not s either")
 
 Strip     Ring 4 between FIRST and LAST degrees unrolled (the outer edge at the top, the angle running to
-          the right) and enlarged ZOOM times, with the reading of every item written over it.
+          the right) and enlarged ZOOM times, with our reading of every item written over it (a reading
+          that is doubted in green with a question mark).
 Leaf      The signs of the second column of f66r read s, r or sh, cut from the scan of the leaf and
           enlarged, each with its place in the column and its reading.
 
@@ -72,8 +73,8 @@ def main() -> None:
     print("|---|---|---|")
     for item in virtual.Wheel(reading.joined(turntable.ring_items())).standing(RING):
         if FIRST <= item.middle <= LAST:
-            pen.text(((item.middle - FIRST) * per_degree, HEAD // 2), item.text, font=letters, fill="#b00000", anchor="mm")
-            print(f"| {figures.code(item.text)} | čtení přepisu | {item.start:.0f}° až {item.end:.0f}° |")
+            pen.text(((item.middle - FIRST) * per_degree, HEAD // 2), item.shown, font=letters, fill=reading.DOUBT if item.doubted else "#b00000", anchor="mm")
+            print(f"| {figures.code(item.shown)} | naše čtení | {item.start:.0f}° až {item.end:.0f}° |")
     strip.save(figures.FOLDER / "f57v_prstenec4_ar_o_r_a_t_l.jpg", quality=92)
 
     rows = leaf.read_rows()["znak"]

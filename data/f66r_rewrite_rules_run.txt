@@ -64,7 +64,7 @@
 | 11 | `t` | `soefchees` `d` `170` | `s` `y` | `karody` `tchor` `teodar` | `shkeal` `oteeody` |
 | 12 | `r` | `l` `g` `okeeod` `c` | `s` `y` `o` | `karody` `tchor` `teodar` | `dydas` `otal` `x` |
 | 13 | `170` | `sos` `okeeod` `f` | `daiir` `chedaiin` `r` | `v` `tchor` `teodar` | `dydas` |
-| 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `a` | `r` `sh` | `o` `k` `daro` `s` `l` |
+| 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `y` | `r` `sh` | `o` `k` `daro` `s` `l` |
 | 15 | `y` | `o` `y` | `t` | `okeey` `otodal` | `sher` |
 | 16 | `c` | `defo` `lkeeol` `l` | `dshdy` `k` `l` | `kedar` `otodal` | `sher` `v` |
 | 17 | `172` | `o` `lkeeol` | `eeety` `l` | `daram` `kedar` `otodal` | `saiin` `o` |

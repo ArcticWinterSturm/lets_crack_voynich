@@ -17,6 +17,12 @@ Read      READ: `I` on the sixteenth place of the first quarter of the row is re
           in the whole manuscript, is read as a `sh` whose hook came out as a short stroke.
           CENTRE: the same for the centre: `ara?arar` of the transliteration, read `aralarar`; the fourth
           sign is whole on the scan, and after `ar` the script writes `al` twice as often as `ar`.
+          `a` of ring 4 (111.40 to 114.55 degrees; the transliteration has `[a:?]`) is read `y` (RemoteFox,
+          8 Oct 2026, on the scan: "the one beside it, that a, looks like y").
+Doubted   DOUBTED: single signs the transliteration reads r that RemoteFox does not ("neither s nor r,
+          something like a 2 turned round"): the twelfth place of the row in each quarter and the sign of
+          ring 4 after `ar` and `o`. The reading r is kept for now (his decision, 8 Oct 2026) and a green
+          question mark is drawn beside it (DOUBT); doubted() tells them, by ring and angle of start.
 Marks     RED: items of two glyphs read as marks, not words (`vs` and `ar` at the start of ring 1, `yf` and
           `vo` in ring 3); they are drawn as the single marks are, in MARKED.
 Signs     A rare sign of the transliteration with no letter of its own is shown by its number (169v, 170,
@@ -29,7 +35,9 @@ MARKED = "#b00000"
 NUMBERED = "#7b1fa2"
 JOINED = {"prstenec1": [("sal", "y"), ("dy", "das"), ("s", "aiin")]}
 PIECES = {("prstenec1", "saly"): (("sa", 311.60, 315.35), ("l", 316.20, 318.20), ("y", 319.25, 321.00))}
-READ = {("prstenec3", "ch'"): "sh", ("prstenec2", "I"): "c"}
+READ = {("prstenec3", "ch'"): "sh", ("prstenec2", "I"): "c", ("prstenec4", "a"): "y"}
+DOUBT = "#00a651"
+DOUBTED = {("prstenec2", 8.85), ("prstenec2", 98.70), ("prstenec2", 189.50), ("prstenec2", 272.20), ("prstenec4", 103.95)}
 CENTRE = {"ara?arar": "aralarar"}
 RED = {("prstenec1", "vs"), ("prstenec1", "ar"), ("prstenec3", "yf"), ("prstenec3", "vo")}
 
@@ -51,6 +59,13 @@ def joined(items: dict[str, list[Item]]) -> dict[str, list[Item]]:
                 made.append((READ.get((name, item[0]), item[0]), item[1], item[2]))
         out[name] = made
     return out
+
+
+def doubted(name: str, item: Item) -> bool:
+    """
+    Whether the reading of the item is kept for now but doubted (DOUBTED).
+    """
+    return (name, item[1]) in DOUBTED
 
 
 def in_pieces(items: dict[str, list[Item]]) -> dict[str, list[Item]]:

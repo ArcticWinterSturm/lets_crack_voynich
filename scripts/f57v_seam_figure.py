@@ -84,7 +84,7 @@ def main() -> None:
     print("| šev | kolikrát častěji než náhodou | na kole | příklad z textu |")
     print("|---|---|---|---|")
     for kind in kinds:
-        places = list(dict.fromkeys(f"{one.text} {other.text}" for _, one, other in found[kind]))
+        places = list(dict.fromkeys(f"{one.shown} {other.shown}" for _, one, other in found[kind]))
         locus, words = example(kind)
         pen.rectangle((left, top + 4, left + 40, top + 36), fill=inks[kind])
         pen.text((left + 58, top), f"{kind[0]} → {kind[1]}   {czech(seam.times(*kind))}×", font=letters, fill="black")

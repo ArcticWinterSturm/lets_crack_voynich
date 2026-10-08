@@ -79,6 +79,7 @@
 | `saly` | `y` | f66r.63 | `dar` | 4. prstenec 161° až 172° | `k` `m` |  |  |
 | `saly` | `y` | f66r.63 | `otal` | 3. prstenec 268° až 278° | `r` |  |  |
 | `saly` | `y` | f66r.63 | `or` | 4. prstenec 98° až 108° | `r` `170` |  |  |
+| `salf` | `f` | f66r.65 | `ry` | 4. prstenec 104° až 115° | `170` `171` |  |  |
 | `fary` | `y` | f66r.66 | `dal` | 1. prstenec 177° až 181° | `169v` |  |  |
 | `fary` | `y` | f66r.66 | `dal` | 3. prstenec 223° až 231° | `d` |  |  |
 | `qotesy` | `s` | f66r.68 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  |  |
@@ -113,20 +114,20 @@
 | `qolsa` | `p` | f66r.80 | `daiin` | 3. prstenec 306° až 315° | `o` `l` |  | ano |
 | `qolsa` | `p` | f66r.80 | `daiin` | 3. prstenec 242° až 253° | `k` `m` |  |  |
 
-Položek kola ve slovech řádků: 71. Znak řádku stojí nad položkou 7krát, znak bloku 15krát; kdyby na znaku nezáleželo, vyšel by znak řádku asi 6,1krát (podíl znaků řady, které nad položkou stojí, sečtený přes položky).
+Položek kola ve slovech řádků: 72. Znak řádku stojí nad položkou 7krát, znak bloku 15krát; kdyby na znaku nezáleželo, vyšel by znak řádku asi 6,2krát (podíl znaků řady, které nad položkou stojí, sečtený přes položky).
 
 ### Kolo zevnitř ven: znak vedle slova na čtvrtém nebo třetím prstenci, znak řady nad ním
 
 | slovo | po částech | znaky | znak na vnitřním prstenci → znaky řady nad ním | co z toho je písmeno slova | co ze slova zbude |
 |---|---|---|---|---|---|
-| `rary` | `–·rar·y` | `y` `o` | `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `o` → `y`, `y` → `r`, `y` → `y` | `a` |
+| `rary` | `–·rar·y` | `y` `o` | `y` (4., 32°) → `y`; `y` (4., 113°) → `171`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `o` → `y`, `y` → `r`, `y` → `y` | `a` |
 | `sals` | `s·als·–` | `s` `sh` | `s` (4., 24°) → `171`; `s` (4., 137°) → `o`; `s` (4., 282°) → `171`; `s` (3., 92°) → `169v` `t`; `sh` (3., 201°) → `171` | – |  |
-| `qor` | `qo·–·r` | `y` `d` `o` | `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `y` → `r` | `qo` |
+| `qor` | `qo·–·r` | `y` `d` `o` | `y` (4., 32°) → `y`; `y` (4., 113°) → `171`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `y` → `r` | `qo` |
 | `dary` | `d·ar·y` | `f` `169` | `f` (4., 17°) → `170` | – |  |
 | `ykeol` | `y·ke·ol` | `x` `air` `d` | `x` (4., 55°) → `d`; `x` (4., 275°) → `r`; `x` (3., 149°) → `d` `r`; `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t` | – |  |
-| `saly` | `s·al·y` | `sh` `y` | `sh` (3., 201°) → `171`; `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r` | `y` → `y` | `sal` |
+| `saly` | `s·al·y` | `sh` `y` | `sh` (3., 201°) → `171`; `y` (4., 32°) → `y`; `y` (4., 113°) → `171`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r` | `y` → `y` | `sal` |
 | `salf` | `s·alf·–` | `f` `f` | `f` (4., 17°) → `170` | – |  |
-| `fary` | `–·far·y` | `y` `o` | `y` (4., 32°) → `y`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `o` → `y`, `y` → `r`, `y` → `y` | `fa` |
+| `fary` | `–·far·y` | `y` `o` | `y` (4., 32°) → `y`; `y` (4., 113°) → `171`; `y` (4., 153°) → `r` `v`; `y` (3., 98°) → `t` `r`; `o` (4., 301°) → `172`; `o` (4., 99°) → `r`; `o` (3., 357°) → `169v`; `o` (3., 28°) → `y` | `o` → `r`, `o` → `y`, `y` → `r`, `y` → `y` | `fa` |
 | `qotesy` | `qo·tes·y` | `d` `s` `f` | `d` (4., 355°) → `169v`; `d` (4., 146°) → `d`; `d` (3., 3°) → `t`; `s` (4., 24°) → `171`; `s` (4., 137°) → `o`; `s` (4., 282°) → `171`; `s` (3., 92°) → `169v` `t`; `f` (4., 17°) → `170` | `d` → `t`, `s` → `o`, `s` → `t` | `qesy` |
 | `ykaly` | `y·kal·y` | `c` `172` | `c` (4., 10°) → `r`; `172` (3., 235°) → `v` | – |  |
 | `doly` | `d·ol·y` | `x` `t` | `x` (4., 55°) → `d`; `x` (4., 275°) → `r`; `x` (3., 149°) → `d` `r`; `t` (4., 122°) → `y` | `t` → `y`, `x` → `d` | `ol` |
@@ -139,27 +140,27 @@ Položek kola ve slovech řádků: 71. Znak řádku stojí nad položkou 7krát,
 
 **`rary`**: `o` čtvrtého prstence pod `y` řady na 291°, čtvrtý prstenec o -9.7°
 
-- f66r.50, znak `y`: `daiin oteedy opchedy chap chefchy` → `[m][170]iin [y][171]ee[o][d] [y]pche[m][171] ch[170]p che[r]ch[171]`
-- f66r.51, znak `o`: `sair shekey qokeed ar okal` → `[170][170]i[l] she[c]e[d] q[y][c]ee[o] [170][l] [169v][c][170][y]`
+- f66r.50, znak `y`: `daiin oteedy opchedy chap chefchy` → `[m]aiin [169v][171]ee[o][d] [y]pche[m][171] chap che[r]ch[171]`
+- f66r.51, znak `o`: `sair shekey qokeed ar okal` → `[170]ai[r] she[c]e[170] q[y][c]ee[o] a[l] [169v][c]a[l]`
 
 **`dary`**: `f` čtvrtého prstence pod `169` řady na 357°, čtvrtý prstenec o -20.3°
 
-- f66r.57, znak `f`: `tocpheey dol kchody qokeody qokshy` → `[r][170]cphee[r] [c][170][c] [171]ch[m][c][172] q[170][171]e[m][c][172] q[170][171]sh[172]`
-- f66r.58, znak `169`: `dshol daiir dal ky shky` → `[c]sh[170][c] [x][169v]ii[172] [x][169v][170] [171][172] sh[171][172]`
+- f66r.57, znak `f`: `tocpheey dol kchody qokeody qokshy` → `[r][170]cphee[r] [c][170][c] [171]ch[m][c][172] q[170][171]e[m][c][172] q[170][171]sh[169v]`
+- f66r.58, znak `169`: `dshol daiir dal ky shky` → `[c]sh[170][c] [x]aii[o] [c]a[t] [171][169v] sh[171][169v]`
 
 **`salf`**: `f` čtvrtého prstence pod `f` řady na 350°, čtvrtý prstenec o -26.9°
 
-- f66r.64, znak `f`: `dalcheeeky sheol dair ody che` → `[y][f][r]cheee[170][c] she[r][y] [v][f]i[c] [x][y][c] che`
-- f66r.65, znak `f`: `dor shedy okar shedy kcheody` → `[y][r][c] she[v][t] [x][170][f][c] she[v][t] [170]che[x][y][c]`
+- f66r.64, znak `f`: `dalcheeeky sheol dair ody che` → `[y]a[169v]cheee[170][f] she[r][y] [v]ai[172] [x][y][c] che`
+- f66r.65, znak `f`: `dor shedy okar shedy kcheody` → `[y][r][c] she[v][t] [x][170]a[172] she[y][c] [170]che[x][y][c]`
 
 **`fary`**: `o` čtvrtého prstence pod `y` řady na 291°, čtvrtý prstenec o -9.7°
 
-- f66r.66, znak `y`: `shor shckheody dal shedy qokor` → `sh[y][l] shckhe[169v][o][d] [m][170][y] she[o][d] q[y][c][169v][t]`
+- f66r.66, znak `y`: `shor shckheody dal shedy qokor` → `sh[y][l] shckhe[169v][o][d] [m]a[y] she[o][d] q[y][c][169v][t]`
 
 **`ykaly`**: `c` čtvrtého prstence pod `172` řady na 42°, čtvrtý prstenec o +31.6°
 
 - f66r.70, znak `c`: `todeeey keody chdy keody shedy` → `[v][v][171]eee[v] [m]e[172][p][t] ch[171][v] [m]e[172][p][t] she[171][v]`
-- f66r.71, znak `172`: `aiir cheol kal sheody chcthedy` → `[d]ii[169v] che[172][x] [m][d][x] she[v][171][v] chcthe[p][t]`
+- f66r.71, znak `172`: `aiir cheol kal sheody chcthedy` → `aii[r] che[172][x] [m]a[t] she[172][p][t] chcthe[171][v]`
 
 **`doly`**: `x` čtvrtého prstence pod `t` řady na 267°, čtvrtý prstenec o -8.1°
 
@@ -167,6 +168,6 @@ Položek kola ve slovech řádků: 71. Znak řádku stojí nad položkou 7krát,
 
 **`qokal`**: `r` čtvrtého prstence pod `t` řady na 95°, čtvrtý prstenec o -10.9°
 
-- f66r.76, znak `r`: `daiin sheol qocthedy qokedy lchey` → `[o][r]iin she[y][o] q[169v]cthe[o][l] q[y][c]e[o][l] [r]che[171]`
-- f66r.77, znak `t`: `qokey ar olkeol qokal cheoky` → `q[y][c]e[l] [r][l] [169v][171][c]e[169v][171] q[y][c][r][171] che[y][c][l]`
+- f66r.76, znak `r`: `daiin sheol qocthedy qokedy lchey` → `[o]aiin she[y][o] q[169v]cthe[o][l] q[y][c]e[o][l] [r]che[171]`
+- f66r.77, znak `t`: `qokey ar olkeol qokal cheoky` → `q[y][c]e[r] a[l] [169v][171][c]e[169v][171] q[y][c]a[l] che[169v][c][r]`
 

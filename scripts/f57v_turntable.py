@@ -438,19 +438,19 @@ def labels_layer(name: str, items: dict[str, list[reading.Item]]) -> str:
     if name == "stred":
         return svg_over_scan(centre_labels())
 
-    shapes = [shape for number, (text, start, end) in enumerate(items[name]) for shape in label_shapes(f"{name}{number}", text, start, end, LABELS[name], is_mark(name, text))]
+    shapes = [shape for number, (text, start, end) in enumerate(items[name]) for shape in label_shapes(f"{name}{number}", text, start, end, LABELS[name], is_mark(name, text), reading.doubted(name, (text, start, end)))]
     if name == "prstenec1":
         shapes += label_shapes("outside", OUTSIDE[0], OUTSIDE_ANGLE - 5, OUTSIDE_ANGLE + 5, OUTSIDE_LABEL, False)
 
     return svg_over_scan(shapes)
 
 
-def label_shapes(key: str, text: str, start: float, end: float, radius: float, marked: bool) -> list[str]:
+def label_shapes(key: str, text: str, start: float, end: float, radius: float, marked: bool, doubted: bool = False) -> list[str]:
     """
     The reading of one item written along the circle of `radius` on the ray of the item, in points of the scan:
     marks red, words blue, signs written by a number in a colour of their own, all with a white edge. A label
     wider than the ink of its item (a letter of the fixed-width face is WIDE of its size) is set smaller, so
-    that it does not run into the label next to it.
+    that it does not run into the label next to it. A doubted reading has a green question mark after it.
     """
     span = (end - start) % 360
     (x1, y1), (x2, y2) = at(radius, start - 8), at(radius, start + span + 8)
@@ -460,10 +460,20 @@ def label_shapes(key: str, text: str, start: float, end: float, radius: float, m
     room = math.radians(span) * radius + ROOM
     size = min(LETTER * 0.72 if numbered else LETTER, room / (WIDE * len(shown)))
     path = f'<path id="{key}" d="M {x1:.1f} {y1:.1f} A {radius} {radius} 0 0 1 {x2:.1f} {y2:.1f}" fill="none"/>'
-    return [path] + [
+    shapes = [path] + [
         f'<text font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="{size:.0f}" {edge}><textPath href="#{key}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>'
         for edge in ('stroke="#ffffff" stroke-width="11" stroke-linejoin="round" fill="#ffffff"', f'fill="{colour}"')
     ]
+    if doubted:
+        beside = start + span / 2 + math.degrees((WIDE * size * (len(shown) + 1) / 2 + 4) / radius)
+        (x1, y1), (x2, y2) = at(radius, beside - 6), at(radius, beside + 6)
+        shapes.append(f'<path id="{key}q" d="M {x1:.1f} {y1:.1f} A {radius} {radius} 0 0 1 {x2:.1f} {y2:.1f}" fill="none"/>')
+        shapes += [
+            f'<text font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="{size:.0f}" {edge}><textPath href="#{key}q" startOffset="50%" text-anchor="middle">?</textPath></text>'
+            for edge in ('stroke="#ffffff" stroke-width="11" stroke-linejoin="round" fill="#ffffff"', f'fill="{reading.DOUBT}"')
+        ]
+
+    return shapes
 
 
 def centre_labels() -> list[str]:

@@ -9,6 +9,7 @@
 | `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
 | `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
 | `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 113° | `r` | `t` | · | `171` | `chedaiin` |  |
 | `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
 | `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
 | `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
@@ -46,6 +47,7 @@
 | `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
 | `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
 | `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 113° | `r` | `t` | · | `171` | `chedaiin` |  |
 | `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
 | `d` | 1. prstenec | 355° | `o` | `soefchees` |  | `169v` | `o` | `d` |
 | `d` | 1. prstenec | 249° | `okal` | `o` |  | `m` | `daiin` | `oteeody` |
@@ -116,6 +118,7 @@
 | `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
 | `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
 | `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 113° | `r` | `t` | · | `171` | `chedaiin` |  |
 | `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
 
 ### `salf`, znaky `f` `f`
@@ -138,6 +141,7 @@
 | `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
 | `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
 | `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 113° | `r` | `t` | · | `171` | `chedaiin` |  |
 | `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
 | `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
 | `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
@@ -205,7 +209,7 @@
 | `t` | řada | 95° | `169v` | `r` | `yty` `s` |  | `s` `y` | · |
 | `t` | řada | 186° | `169v` | `r` | `karody` |  | `tchor` | `teodar` |
 | `t` | řada | 267° | `169v` | `r` | `shkeal` |  | · | `oteeody` |
-| `t` | 4. prstenec | 122° | `a` | `l` | · | `y` | · |  |
+| `t` | 4. prstenec | 122° | `y` | `l` | · | `y` | · |  |
 
 ### `saiin`, znaky `o` `195` `l`
 
@@ -252,12 +256,12 @@
 | `r` | řada | 273° | `t` | `170` | `dydas` |  | `otal` | `x` |
 | `r` | 4. prstenec | 323° | `l` | `m` | `soeos` | `r` | `otey` |  |
 | `r` | 4. prstenec | 70° | `l` | `171` | `sar` | `x` | `yf` |  |
-| `r` | 4. prstenec | 106° | `o` | `a` | `daiir` | `170` | `chedaiin` |  |
+| `r` | 4. prstenec | 106° | `o` | `y` | `daiir` | `170` | `chedaiin` |  |
 | `t` | řada | 4° | `169v` | `r` | `soefchees` |  | `d` | `170` |
 | `t` | řada | 95° | `169v` | `r` | `yty` `s` |  | `s` `y` | · |
 | `t` | řada | 186° | `169v` | `r` | `karody` |  | `tchor` | `teodar` |
 | `t` | řada | 267° | `169v` | `r` | `shkeal` |  | · | `oteeody` |
-| `t` | 4. prstenec | 122° | `a` | `l` | · | `y` | · |  |
+| `t` | 4. prstenec | 122° | `y` | `l` | · | `y` | · |  |
 
 ### `qolsa`, znaky `o` `x` `p`
 

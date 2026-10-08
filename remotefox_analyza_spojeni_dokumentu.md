@@ -30,7 +30,7 @@ Jak se kolo na f57v používá **rukou jako pomůcka k šifrování a dešifrov�
 3. **Nemyslet v informacích, entropii a elegantních postupech.** Pravidlo nemusí mít důvod. „Ob jedno“, „z prvního a třetího prstence“, „sedmnáctý“ jsou správný druh nápadu.
 4. **Nezahazovat stopu, protože byla vybraná až po prohlédnutí.** Svévolné pravidlo se jinak najít nedá. Zapsat ji jako kandidáta a zkusit na dalším materiálu.
 5. **Nepočítat za shodu cokoli.** Dva společné glyfy s dlouhým nápisem vysvětlí každé slovo. Shoda je celá položka kola, nebo pravidlo, které se opakuje.
-6. **Nevybírat dva hezké případy.** `dol` pod `f` a `dal` pod `169` jsem mu ukázala dřív, než jsem to prošla přes všech 32 řádků (7 ze 71, bez vlivu znaku asi 6). Vždy říct, z kolika.
+6. **Nevybírat dva hezké případy.** `dol` pod `f` a `dal` pod `169` jsem mu ukázala dřív, než jsem to prošla přes všech 32 řádků (7 ze 72, bez vlivu znaku asi 6). Vždy říct, z kolika.
 7. **Nevymýšlet postup, který se nedá udělat prstem,** a nepřevádět text do abecedy, která není abecedou textu (řada má číslované znaky).
 8. **Nevěřit přepisu víc než skenu.** Že dvanácté místo řady není `r`, viděl RemoteFox za minutu; já jsem s tím `r` celý den počítala. Co se dá, ověřit na výřezu ze skenu.
 9. **Nemluvit o tom, co kde je nebo není v dokumentech.** Zajímá ho, co je na kole. Výsledek patří na tuhle stránku.
@@ -53,7 +53,7 @@ Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FAKTA.md`):
 
 ### Podezření, která jsou na stole
 
-1. **Kolo jako tabulka švu.** Sousedé po směru hodin jsou silné švy textu, jinými směry ne ([oddíl a obrázek](#je-kolo-tabulka-svu)). Otevřené: odkud se bere `q-` a `ch-`, které na kole nejsou.
+1. **Kolo jako tabulka švu.** Sousedé po směru hodin jsou silné švy textu, jinými směry ne ([oddíl a obrázek](#je-kolo-tabulka-svu)). Otevřené: odkud se bere `q-` a `ch-`, které na kole nejsou; po opravě čtení na kole není ani `r` → `a`.
 2. **Osa čtvrtiny a protějšky.** `k` a `t` souměrně kolem devátého místa, na ose `f` nebo `p` podle půlky kola ([Geometrie kola](#geometrie-kola)). Otevřené: chová se v textu `k` proti `t` a `p` proti `f` jako přepínač?
 3. **Střed jako přechody.** Dva paprsky míří na `d`, proti sobě; paprsky jsou psané od středu ven, takže dovnitř se čtou pozpátku; `raral` je `aralarar` pozpátku ([bod 6](#kde-neco-sedi)).
 4. **Čtvrtý prstenec čtený ob jedno místo říká šev ruky 1,** která kolo psala ([teorie 2](#teorie-2-sev-jako-pootoceni-prstencu)). Je to svévolné pravidlo správného druhu a zůstalo nedotažené.
@@ -61,7 +61,7 @@ Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FAKTA.md`):
 6. **List f66r:** v osmi slovech z patnácti je znak přímo písmenem slova; `x` jde s `ol` ve všech třech svých slovech a jinde `ol` není; u `sals` a `saly` jsou znaky obě souhlásky kolem `al`. Nedá se `a` s `r` nebo `l` a `q`.
 7. **Rodiny slov bydlí ve výsecích:** `-ary` na 80° až 106°, `yk-` na 30° až 57°, `qo-` na 221° až 233° ([body 2, 6 a 10](#kde-neco-sedi)).
 8. **Kudy vstupuje text.** Nevím. Řada má 17 míst a latinská abeceda 17 souhlásek ([Geometrie kola](#geometrie-kola)); je to hádání.
-9. **Přepis kola neplatí u samostatných znaků čtených `r`, `s` a `a`.** RemoteFox na skenu: dvanácté místo řady není `r` ani `s`, je to „otočená dvojka“; ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a další čtený `a` vypadá jako `y` ([obrázky](#geometrie-kola)). Úkol: projít okem všechny samostatné znaky kola a sloupce f66r, roztřídit je podle tvaru, ne podle přepisu, a najít ty tvary jinde v knize. Hledání tvarem strojem mi nevyšlo.
+9. **Přepis kola neplatí u samostatných znaků čtených `r`, `s` a `a`.** RemoteFox na skenu: dvanácté místo řady není `r` ani `s`, je to „otočená dvojka“; ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a další čtený `a` vypadá jako `y` ([obrázky](#geometrie-kola)). Od téhož večera se to `a` čte `y` a pět znaků čtených `r` nese na obrázcích zelený otazník (`r?` ve virtuálním kole). Úkol: projít okem všechny samostatné znaky kola a sloupce f66r, roztřídit je podle tvaru, ne podle přepisu, a najít ty tvary jinde v knize. Hledání tvarem strojem mi nevyšlo.
 
 Co už nevyšlo a nemá smysl opakovat stejně: znaky jako nastavení kola a slovo na jednom paprsku; převod řádku písmeno po písmenu přes čtvrtý prstenec; znak řádku jako výběr položek kola v řádku ([Řádky listu přes kolo](#radky-listu-pres-kolo)); poloha, do které by kolo zapadlo ([Co ukázalo točení](#co-ukazalo-toceni)).
 
@@ -155,7 +155,7 @@ U `sals` a `saly` jsou znaky právě obě souhlásky slova a mezi ně je vložen
 | 11 | `t` | `soefchees` `d` `170` | `s` `y` | `karody` `tchor` `teodar` | `shkeal` `oteeody` |
 | 12 | `r` | `l` `g` `okeeod` `c` | `s` `y` `o` | `karody` `tchor` `teodar` | `dydas` `otal` `x` |
 | 13 | `170` | `sos` `okeeod` `f` | `daiir` `chedaiin` `r` | `v` `tchor` `teodar` | `dydas` |
-| 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `a` | `r` `sh` | `o` `k` `daro` `s` `l` |
+| 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `y` | `r` `sh` | `o` `k` `daro` `s` `l` |
 | 15 | `y` | `o` `y` | `t` | `okeey` `otodal` | `sher` |
 | 16 | `c` | `defo` `lkeeol` `l` | `dshdy` `k` `l` | `kedar` `otodal` | `sher` `v` |
 | 17 | `172` | `o` `lkeeol` | `eeety` `l` | `daram` `kedar` `otodal` | `saiin` `o` |
@@ -212,7 +212,7 @@ Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jd
 
 `doly` má tím dvě vysvětlení, která neplatí naráz: buď `x` dá `ol` a `t` dá `d` a `y` (P2 a P3), nebo `x` dá `d`, `t` dá `y` a `ol` zbude. Pro první mluví, že `ol` mají všechna tři slova se znakem `x`.
 
-**3. Jsou slova řádku položky kola, které stojí pod znakem toho řádku?** V bloku `dary` to tak vypadalo: řádek 57 (znak `f`) má slovo `dol` a `d o l` stojí na kole pod devátým místem řady (`f` nebo `p`); řádek 58 (znak `169`) má `dal` a `dal` stojí pod `169`. Přes všech 32 řádků je položek kola ve slovech řádků 71 a znak řádku nad nimi stojí 7krát; kdyby na znaku nezáleželo, vyšlo by to asi 6krát. Znak řádku tedy nevybírá, které položky kola v řádku budou. Ty dva případy byly vybrané.
+**3. Jsou slova řádku položky kola, které stojí pod znakem toho řádku?** V bloku `dary` to tak vypadalo: řádek 57 (znak `f`) má slovo `dol` a `d o l` stojí na kole pod devátým místem řady (`f` nebo `p`); řádek 58 (znak `169`) má `dal` a `dal` stojí pod `169`. Přes všech 32 řádků je položek kola ve slovech řádků 72 a znak řádku nad nimi stojí 7krát; kdyby na znaku nezáleželo, vyšlo by to asi 6krát. Znak řádku tedy nevybírá, které položky kola v řádku budou. Ty dva případy byly vybrané.
 
 **Co s tím.** Noční měření I72 ([teorie 1](#teorie-1-co-znak-dela-s-radky)) říká totéž z druhé strany: tabulka „znak → co se stane se slovy řádku“ nevychází. Znak tedy nejspíš není nastavení, kterým se řádek vedle něj převádí přes kolo, aspoň ne žádným z postupů, které jsem zkusila. Co drží dál, je vztah znaků ke slovu sloupce (prosakování a `x` s `ol`), ne k řádku.
 
@@ -222,30 +222,30 @@ Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jd
 
 Šev je jediná vazba mezi sousedními slovy na řádku: poslední znak slova ovlivňuje, kterým znakem začne další. Tady beru kolo jako tabulku, která to říká: položka kola a položka vedle ní jsou „konec“ a „začátek dalšího“. Výpis je `data/f57v_seam_on_wheel_run.txt`, dělá ho `scripts/f57v_seam_on_wheel.py`.
 
-**Čtyři nejsilnější švy textu stojí na kole jako sousedé.** V textu podoby B (20 606 dvojic slov vedle sebe) jsou to `s` → `a` (6,1krát častěji než náhodou), `o` → `l` (5,0krát), `r` → `a` (3,4krát) a `l` → `k` (3,0krát). Na kole po směru hodin: `vs` `ar`, `o` `l` (šestkrát, i jako `o` `lkeeol`), `r` `a`, `l` `k` a `dal` `karody`.
+**Tři ze čtyř nejsilnějších švů textu stojí na kole jako sousedé.** V textu podoby B (20 606 dvojic slov vedle sebe) jsou nejsilnější `s` → `a` (6,1krát častěji než náhodou), `o` → `l` (5,0krát), `r` → `a` (3,4krát) a `l` → `k` (3,0krát). Na kole po směru hodin stojí `vs` `ar`, `o` `l` (šestkrát, i jako `o` `lkeeol`), `l` `k` a `dal` `karody`. `r` → `a` na kole nestojí: dvojice, kterou přepis čte ve čtvrtém prstenci `r` `a`, je znak s otazníkem a `y` ([Geometrie kola](#geometrie-kola)). Do opravy čtení večer 8. 10. jsem ji počítala a psala tu „čtyři“.
 
 ![Kolo f57v s vyznačenými sousedními položkami, které jsou silný šev textu](images/teorie/f57v_svy_na_kole.jpg)
 
-Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou dvě položky vedle sebe, šipka uvnitř prstence ukazuje směr čtení, vpravo je k té barvě šev s příkladem dvou slov z textu. Tři slova, na kterých jsem šev ukazovala (`dol kchody qokeody`, řádek 57 listu f66r): první šev, `l` → `k`, je na kole fialově dvakrát; druhý, `y` → `q`, na kole není.
+Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou dvě položky vedle sebe, šipka uvnitř prstence ukazuje směr čtení, vpravo je k té barvě šev s příkladem dvou slov z textu. Tři slova, na kterých jsem šev ukazovala (`dol kchody qokeody`, řádek 57 listu f66r): první šev, `l` → `k`, je na kole dvakrát; druhý, `y` → `q`, na kole není.
 
-**Čte se to po obvodu po směru hodin, ne jinak.** Ze 92 dvojic sousedních položek po směru hodin je 14 silných švů (aspoň dvakrát častějších než náhodou) a 11 jde proti (nejvýš polovina). Proti směru hodin je to 6 silných a 24 proti, po paprsku ven 4 a 23, po paprsku dovnitř 3 a 20. Stejně to vyjde ve všech šesti podobách textu a i proti textu ruky 1, která kolo psala (6 silných a 7 proti po směru hodin, 2 a 19 proti směru). Kdyby kolo byla tabulka, jezdilo by se po ní prstem po směru hodin.
+**Čte se to po obvodu po směru hodin, ne jinak.** Z 93 dvojic sousedních položek po směru hodin je 13 silných švů (aspoň dvakrát častějších než náhodou) a 11 jde proti (nejvýš polovina). Proti směru hodin je to 6 silných a 24 proti, po paprsku ven 4 a 23, po paprsku dovnitř 3 a 20. Stejně to vyjde ve všech šesti podobách textu a i proti textu ruky 1, která kolo psala (7 silných a 7 proti po směru hodin, 2 a 20 proti směru). Kdyby kolo byla tabulka, jezdilo by se po ní prstem po směru hodin.
 
 **Kolo čtené jako tabulka, po směru hodin, všechny prstence:**
 
 | konec | na kole začíná další položka na | v textu začíná další slovo na (podíl, %) | švů textu s tím koncem, jejichž dvojice na kole stojí |
 |---|---|---|---|
-| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 56,7 % |
+| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,0 % |
 | `n` | `d` 2×, `o` 2×, `v` 1×, `k` 1×, `a` 1× | `o` 34, `ch` 27, `sh` 14, `q` 7, `a` 6, `y` 5 | 43,6 % |
-| `r` | `o` 7×, `v` 4×, `d` 2×, `s` 1×, `y` 1×, `sh` 1×, `m` 1×, `a` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 73,3 % |
+| `r` | `o` 7×, `v` 4×, `d` 2×, `y` 2×, `s` 1×, `sh` 1×, `m` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 48,9 % |
 | `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `g` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,8 % |
 | `o` | `l` 6×, `d` 2×, `r` 2×, `v` 2×, `f` 1×, `k` 1×, `t` 1× | `l` 31, `r` 10, `d` 9, `q` 8, `o` 8, `k` 8 | 61,0 % |
 | `s` | `o` 5×, `y` 3×, `l` 2×, `v` 1×, `a` 1×, `s` 1×, `d` 1× | `a` 43, `o` 24, `ch` 11, `sh` 8, `q` 4, `y` 3 | 75,4 % |
 | `d` | `r` 4×, `o` 2×, `s` 1×, `l` 1×, `y` 1× | `q` 25, `o` 21, `ch` 11, `a` 10, `l` 9, `y` 9 | 41,8 % |
 
-- Po `o`, `r` a `s` říká kolo totéž co text: po `o` přijde `l`, `d` nebo `r`, po `r` hlavně `o` a taky `a`, po `s` `o` a `a`. Tři čtvrtiny švů s těmi konci mají svou dvojici na kole.
+- Po `o` a `s` říká kolo totéž co text: po `o` přijde `l`, `d` nebo `r`, po `s` `o` a `a` (dvojici na kole má 61 % a 75 % švů s těmi konci). Po `r` má kolo hlavně `o`; `a`, které v textu po `r` přijde ve čtvrtině případů, na kole po `r` není.
 - Tabulka není deterministická stejným způsobem jako šev: `l` stojí na čtvrtém prstenci pětkrát a pokaždé má za sebou něco jiného. Co přijde, by pak určovalo místo, kde zrovna prst je.
 
-**Co na kole chybí.** Nejčastější šev vůbec, `y` → `q` (2 999 dvojic), na kole není, a `n` → `ch` taky ne. Kolo má jediné `q` (`qokar`, za `daram`) a jediné slovo na `ch` (`chedaiin`), kdežto v textu začíná na `q` 18,6 % slov a na `ch` 16,1 %. Ze všech švů textu má dvojici na kole 56,5 %. Kolo tedy může být nejvýš ta část tabulky, která nedává `q-` a `ch-`.
+**Co na kole chybí.** Nejčastější šev vůbec, `y` → `q` (2 999 dvojic), na kole není, `n` → `ch` taky ne, a po opravě čtení ani `r` → `a` (738 dvojic). Kolo má jediné `q` (`qokar`, za `daram`) a jediné slovo na `ch` (`chedaiin`), kdežto v textu začíná na `q` 18,6 % slov a na `ch` 16,1 %. Ze všech švů textu má dvojici na kole 53,9 %. Kolo tedy může být nejvýš ta část tabulky, která nedává `q-` a `ch-`.
 
 **Co proti tomu.**
 
@@ -281,15 +281,16 @@ Dvanácté místo řady proti čtvrtému, obě čte přepis `r`; dole pro srovn�
 
 ![Čtvrté a dvanácté místo řady kola f57v ve všech čtyřech čtvrtinách, vyříznuté ze skenu](images/teorie/f57v_rada_dve_r.jpg)
 
-Čtvrtý prstenec ve druhé čtvrtině, narovnaný a zvětšený; červeně je čtení přepisu:
+Čtvrtý prstenec ve druhé čtvrtině, narovnaný a zvětšený; nad položkami je naše čtení, pochybné zeleně s otazníkem:
 
 ![Čtvrtý prstenec kola f57v mezi 84° a 133°, narovnaný a zvětšený, se čtením přepisu nad položkami](images/teorie/f57v_prstenec4_ar_o_r_a_t_l.jpg)
 
 - **`ar` má pořádné `r`** s velkým obloukem přes vrch. Znak čtený `r` o dvě položky dál (104° až 108°) je krátký hranatý tah s patkou a nad ním vpravo tlustá čárka.
-- **Znak čtený `a`** (111° až 115°) je oblouček otevřený dolů s ocáskem, tedy tvar `y`. Přepis u něj má otazník.
+- **Znak, který přepis čte `a`** (111° až 115°), je oblouček otevřený dolů s ocáskem, tedy tvar `y`. Přepis u něj má otazník. Od 8. 10. večer ho čteme `y`.
 - **Dvanácté místo řady** má pod háčkem dlouhý šikmý tah doleva, ve druhé a třetí čtvrtině s patkou: otočená dvojka. Čtvrté místo má háček na nožce.
 - **Řada má tedy sedmnáct různých znaků,** ne šestnáct, a protějšek `x` přes osu není `r`.
-- Přepis sám na čtvrtém prstenci třikrát váhá mezi `s` a `r`. Čtení `r`, `s` a `a` u samostatných znaků kola se nedá brát jako dané. Čtení ve zdroji jsem neměnila, to je rozhodnutí RemoteFox.
+- Přepis sám na čtvrtém prstenci třikrát váhá mezi `s` a `r`. Čtení `r`, `s` a `a` u samostatných znaků kola se nedá brát jako dané.
+- **Co se změnilo ve čtení** (RemoteFox, 8. 10. pozdě večer: „zatím to necháme jako `r`, ale do toho obrázku se skenem vedle toho dej `?` zeleně … to `y` rozhodně chceme fixnout“): znak čtvrtého prstence na 111° až 115° se čte `y`. Dvanácté místo řady ve všech čtyřech čtvrtinách a znak čtvrtého prstence na 104° až 108° zůstávají `r` a na všech obrázcích se skenem mají za sebou zelený otazník; virtuální kolo je vypisuje jako `r?`.
 
 **Kde je ten znak jinde, nevím.** Hledání tvarem po všech 215 skenech (`scripts/f57v_sign_search.py`) nevyšlo: znak je psaný dvěma třemi tahy, které se nedotýkají, a moje míra podobnosti nerozezná ani čtyři vzory z řady od obyčejného `r`; jako nálezy vrací háčky nad `sh` a běžná `r` a `s`. Zbývá dívat se okem. Nejdřív na list naproti, kde sloupec znaků má dvakrát `s` a jednou `r`:
 
@@ -330,14 +331,14 @@ Ze středu kolo zná čtyři nápisy psané paprskem a směr, kterým míří, a
 ```
 úhel           82°    90°    95°   99°    106°
 1. prstenec    ddal   yty          s y
-řada           f      169    t     r      170
+řada           f      169    t     r?     170
 3. prstenec    aros   s            y
-4. prstenec           ar           o      r
+4. prstenec           ar           o      r?
 ```
 
 - `dary` má znaky `f 169`: ty stojí v řadě přímo nad `ar`.
 - `rary` a `fary` mají znaky `y o`: `o` je ve čtvrtém prstenci hned vedle `ar`, a `y` stojí nad ním v prstencích 1 i 3.
-- Nad tím `o` je v řadě `r`, nad `ar` je v řadě `f`. Tedy `r` + `ar` + `y` a `f` + `ar` + `y`.
+- Nad tím `o` je v řadě `r`, nad `ar` je v řadě `f`. Tedy `r` + `ar` + `y` a `f` + `ar` + `y`. Obě `r` v tomhle výseku (dvanácté místo řady i čtvrtý prstenec za `o`) jsou znaky s otazníkem: RemoteFox je za `r` nemá.
 - Je to jediné `ar` čtvrtého prstence.
 
 **3. `dary` ještě jednou, o čtvrt kola vedle.** V první čtvrtině stojí pod `f 169` řady ve všech třech prstencích `d`, a těsně před ním v prvním prstenci `ar`.
@@ -417,8 +418,8 @@ střed                                             aralarar
 ### Co ukázalo točení
 
 - **Kolo nemá polohu, do které by zapadlo.** Jak je nakreslené, nese čtvrtý prstenec na čtyřech paprscích tentýž znak jako řada: `l` na 314°, `r` na 325°, `y` na 30° a `d` na 146°. Žádné natočení nedá výrazně víc, nejvýš pět shod (třeba o 13,5° nebo o 185°). První a třetí prstenec nemají s řadou nakreslené žádnou shodu a točením nejvýš čtyři a dvě.
-- **Znaky jako nastavení kola nefungují.** Každou dvojici znaků vedle slova jsem srovnala na jeden paprsek (všechny dvojice prstenců, všechna místa) a hledala slovo složené na jednom paprsku z položek různých prstenců. Celé slovo dá `dary` ve 2 nastaveních ze 16 a `rary` ve 3 ze 140, ostatní slova v žádném (`saiin` se složí z `s` a `aiin` skoro kdekoli, 26 z 386).
-- **Jedno z těch tří je malé pootočení.** Čtvrtý prstenec o 9° po směru hodin (jeho `y` pod `o` prvního prstence) postaví `ar` pod `r` řady a `y` třetího prstence: `r` + `ar` + `y` na 98°. Je to výsek z bodu 2 a necelá dvě místa řady.
+- **Znaky jako nastavení kola nefungují.** Každou dvojici znaků vedle slova jsem srovnala na jeden paprsek (všechny dvojice prstenců, všechna místa) a hledala slovo složené na jednom paprsku z položek různých prstenců. Celé slovo dá `dary` ve 2 nastaveních ze 16 a `rary` ve 4 ze 160, ostatní slova v žádném (`saiin` se složí z `s` a `aiin` skoro kdekoli, 26 z 386).
+- **Jedno z nich je malé pootočení.** Čtvrtý prstenec o 9° po směru hodin (jeho `y` pod `o` prvního prstence) postaví `ar` pod `r` řady a `y` třetího prstence: `r` + `ar` + `y` na 98°. Je to výsek z bodu 2 a necelá dvě místa řady. To `r` řady je ale dvanácté místo, znak s otazníkem.
 
 ### Kde nesedí nic
 
@@ -438,7 +439,7 @@ Jak by to středověký člověk dělal rukou. Každá je jen nápad k vyzkouše
 | H2 | **Čtvrt otočky mění, co pod znaky stojí.** Tytéž dva znaky řady dají v jiné čtvrtině jiný kus slova: pod `f 169` je v první čtvrtině `d`, ve druhé `ar`. Slovo `dary` by pak byly dvě polohy téhož místa řady. | `dary`; `qotesy` (pod `d` v první čtvrtině `otey`, ve čtvrté `qokar`) | u ostatních slov jsem to prošla ve výpisu a nic takového nevidím |
 | H3 | **Prstem po směru hodin.** Od kusu slova na kole k nejbližšímu samostatnému znaku řady a čtvrtého prstence: to jsou znaky vedle slova. | `doly` (`d o l`, pak `t` a `x`) | nezkoušeno jinde |
 | H4 | **Znak vedle slova je místo řady, kam míří nápis středu.** Jdi od znaku po paprsku ke středu; slovo je z toho, co na paprsku stojí, i s nápisem středu. | `raral` (celé, v `aralarar` pozpátku), `ykeol` (všechny tři znaky na 146°, vedle `okeely`), `qor` a `qotesy` (`d` nad jediným `q` kola), zčásti `saiin` a `ykaly` (`okeely` míří na šev řady) | slova na `-ary`, `doly`, `salf`, `qolsa`; `arkaldy` neukazuje na nic |
-| H5 | **Znaky jsou nastavení kola:** jeden znak srovnej s druhým a slovo čti na jednom paprsku. | `dary` (2 nastavení ze 16), `rary` (3 ze 140) | všechna ostatní slova; tudy asi ne |
+| H5 | **Znaky jsou nastavení kola:** jeden znak srovnej s druhým a slovo čti na jednom paprsku. | `dary` (2 nastavení ze 16), `rary` (4 ze 160) | všechna ostatní slova; tudy asi ne |
 
 K čemu to přihlíží: `ar`, `d`, `o` a `y` jsou na kole hojné, takže kus toho, co sedí, sedí náhodou. Plošně (přes všech patnáct slov naráz) jsem „znak je úhel“ měřila jako teorii 21 a nevyšlo nic; tahle kapitola se ptá jinak, kde to sedí a jestli z toho jde složit postup. U středu navíc: `d` stojí v řadě čtyřikrát a znak `d` nebo `o` má vedle sebe osm slov z patnácti, takže „slovo má znak, který stojí nad `qokar`“ samo mnoho neříká. Že `raral` leží v `aralarar` pozpátku, stojí na našem čtení čtvrtého znaku nápisu jako `l`; přepis tam má `ara?arar`.
 
@@ -757,3 +758,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **22:33** Otázka RemoteFox „kde stojí 2× `r`?“: na čtvrtém a dvanáctém místě řady, a na skenu to nevypadá jako stejný znak (rovná nožka proti tahu doleva s patkou). Výřez je v oddílu [Geometrie kola](#geometrie-kola).
 - **22:35** RemoteFox k dvanáctému místu řady: „to není `r`“. Souhlasí to s výřezem; nejblíž má k `s` třetího a čtvrtého prstence. Odstavec v [Geometrii kola](#geometrie-kola) přepsán, do obrázku přidáno srovnání. Čtení ve zdroji neměněno.
 - **22:46** RemoteFox na skenu: dvanácté místo řady není `r` ani `s` („orotovaná 2“), ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a znak čtený `a` vedle vypadá jako `y`. Obrázky a místa, kde se dívat dál, jsou v [Geometrii kola](#geometrie-kola); do zadání přibylo deváté podezření. Hledání toho tvaru strojem po všech skenech nevyšlo.
+- **22:59** Oprava čtení kola na pokyn RemoteFox: znak čtvrtého prstence na 111° až 115° je `y`, ne `a`; pět znaků čtených `r`, které za `r` nemá, zůstává `r` se zeleným otazníkem (dvanácté místo řady čtyřikrát, čtvrtý prstenec na 104° až 108°). Přegenerovány obrázky se skenem, narovnané čtvrtiny, otočné kolo a moje výpisy. V oddílu o švu tím padla dvojice `r` `a`: na kole stojí tři ze čtyř nejsilnějších švů, ne čtyři.

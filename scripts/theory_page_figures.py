@@ -63,6 +63,7 @@ from f57v_reading import Item
 from f57v_turntable import at
 from f57v_reading import CENTRE
 from f57v_reading import joined
+from f57v_reading import doubted
 from collections import Counter
 from f57v_turntable import WIDE
 from f57v_reading import NUMBERED
@@ -314,14 +315,15 @@ def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str]
     The scan with the transliteration of every item written in the blank band just outside its ring, on the
     ray of the item; single marks red, words blue, both with a white edge. A label wider than the ink of its
     item (a letter of the fixed-width face is WIDE of its size) is set smaller, so that it does not run into
-    the label next to it. The shapes of `beneath` are drawn over the scan and under the labels.
+    the label next to it. A reading that is doubted (f57v_reading.DOUBTED) has a green question mark after it.
+    The shapes of `beneath` are drawn over the scan and under the labels.
     """
     side = 2 * wheel.OUTER
     shapes = list(beneath)
     labels = [(name, number, text, start, end, LABELS[name]) for name in RINGS for number, (text, start, end) in enumerate(items[name])]
     labels.append(("outside", 0, wheel.OUTSIDE[0], OUTSIDE_ANGLE - 5, OUTSIDE_ANGLE + 5, OUTSIDE))
     for name, number, text, start, end, radius in labels:
-        shapes += wheel.label_shapes(f"{name}{number}", text, start, end, radius, single(text) or (name, text) in RED)
+        shapes += wheel.label_shapes(f"{name}{number}", text, start, end, radius, single(text) or (name, text) in RED, doubted(name, (text, start, end)))
 
     shapes += wheel.centre_labels()
     drawn = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {side} {side}">' + "".join(shapes).replace("href=", "xlink:href=") + "</svg>"

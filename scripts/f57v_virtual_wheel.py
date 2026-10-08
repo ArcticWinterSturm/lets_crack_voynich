@@ -33,6 +33,10 @@ RING is 1, 2, 3 or 4 (2 is the row of seventeen), or s for the centre in turn an
 the ring from its start as drawn (from 1). In the row 169 is 169v, and for word the sign 195 is looked for
 as 172 and f as f or p (guesses of the chapter, not readings).
 
+A single sign whose reading is kept but doubted (f57v_reading.DOUBTED: the twelfth place of the row and the
+sign of ring 4 after ar and o, both read r) is printed with a question mark, r?; it is still found and
+lined up as r.
+
 Nothing is counted and nothing is tested: a thing to play with.
 
 Run from data/:
@@ -117,11 +121,11 @@ def unrolled(wheel: Wheel) -> list[str]:
     for name in others:
         for item in wheel.standing(name):
             nearest = min(range(len(row)), key=lambda place: apart(row[place].middle, item.middle))
-            cells[nearest][name].append(item.text)
+            cells[nearest][name].append(item.shown)
 
     lines = [wheel.said(), "", f"{'#':>3} {'°':>4}  {'řada':<5} | " + " | ".join(f"{SAID[name]:<18}" for name in others)]
     for place, item in enumerate(row):
-        lines.append(f"{place:>3} {item.middle:>4.0f}  {item.text:<5} | " + " | ".join(f"{' '.join(cells[place][name]):<18}" for name in others))
+        lines.append(f"{place:>3} {item.middle:>4.0f}  {item.shown:<5} | " + " | ".join(f"{' '.join(cells[place][name]):<18}" for name in others))
     return lines
 
 
@@ -152,11 +156,11 @@ def on_ray(wheel: Wheel, angle: float) -> list[str]:
         ring = wheel.standing(name)
         here = [place for place, item in enumerate(ring) if item.covers(angle) or apart(item.middle, angle) <= REACH]
         if here:
-            before, after = ring[here[0] - 1].text, ring[(here[-1] + 1) % len(ring)].text
-            middle = " ".join(ring[place].text for place in here)
+            before, after = ring[here[0] - 1].shown, ring[(here[-1] + 1) % len(ring)].shown
+            middle = " ".join(ring[place].shown for place in here)
         else:
             following = min(range(len(ring)), key=lambda place: (ring[place].start - angle) % 360)
-            before, after, middle = ring[following - 1].text, ring[following].text, "·"
+            before, after, middle = ring[following - 1].shown, ring[following].shown, "·"
         lines.append(f"  {SAID[name]:<12} {before:>10}  [{middle}]  {after}")
     return lines + [f"  {SAID[CENTRE]:<12} " + ("; ".join(wheel.centre(angle)) or "·")]
 
@@ -166,7 +170,7 @@ def same(wheel: Wheel) -> list[str]:
     names = list(wheel.rings)
     for one, name in enumerate(names):
         for other in names[one + 1 :]:
-            lines += [f"{item.text:<8} {SAID[name]} {item.middle:.0f}° a {SAID[other]} {facing.middle:.0f}°" for item, facing in facing_same(wheel, name, other)]
+            lines += [f"{item.shown:<8} {SAID[name]} {item.middle:.0f}° a {SAID[other]} {facing.middle:.0f}°" for item, facing in facing_same(wheel, name, other)]
     return lines or ["na žádném paprsku nestojí na dvou prstencích totéž"]
 
 
@@ -288,7 +292,7 @@ class Wheel:
         The items of a ring where they stand now, in the order of the ring as drawn.
         """
         by = self.turned[name]
-        return [Standing(match.shown(text), (start + by) % 360, (end + by) % 360) for text, start, end in self.rings[name]]
+        return [Standing(match.shown(text), (start + by) % 360, (end + by) % 360, reading.doubted(name, (text, start, end))) for text, start, end in self.rings[name]]
 
     def centre(self, angle: float) -> list[str]:
         """
@@ -335,6 +339,11 @@ class Standing:
     text: str
     start: float
     end: float
+    doubted: bool = False
+
+    @property
+    def shown(self) -> str:
+        return self.text + "?" if self.doubted else self.text
 
     @property
     def middle(self) -> float:

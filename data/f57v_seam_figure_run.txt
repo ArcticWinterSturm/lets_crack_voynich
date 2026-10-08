@@ -1,9 +1,8 @@
 | šev | kolikrát častěji než náhodou | na kole | příklad z textu |
 |---|---|---|---|
 | `s` → `a` | 6,1 | `vs ar` (1×) | `s aiin` (f26r.3) |
-| `o` → `r` | 5,4 | `o rkedam`, `o r` (2×) | `chctho rotaiin` (f66r.55) |
+| `o` → `r` | 5,4 | `o rkedam`, `o r?` (2×) | `chctho rotaiin` (f66r.55) |
 | `o` → `l` | 5,0 | `o l`, `o lkeeol` (6×) | `ykesho l` (f66r.64) |
-| `r` → `a` | 3,4 | `r a` (1×) | `axor akar` (f66r.62) |
 | `l` → `k` | 3,0 | `dal karody`, `l k` (2×) | `dol kchody` (f66r.57) |
 | `d` → `y` | 2,9 | `d y` (1×) | `shed ykesho` (f66r.64) |
 | `o` → `k` | 2,5 | `o k` (1×) | `okeo kor` (f31v.10) |

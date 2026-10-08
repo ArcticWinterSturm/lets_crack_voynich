@@ -76,7 +76,7 @@ Slova středu a slovo vně kruhu, která stojí i v prstencích: žádné
 | čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
 |---|---|---|---|
 | 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`c`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
-| 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r`** **`a`** **`t`** **`l`** | 11 | 12 |
+| 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r`** **`y`** **`t`** **`l`** | 11 | 12 |
 | 3. | **`s`** **`d`** **`y`** `dar` `teodar` `otodal` | 6 | 18 |
 | 4. | `sheky` `oteeody` **`x`** **`s`** **`l`** **`o`** | 6 | 15 |
 

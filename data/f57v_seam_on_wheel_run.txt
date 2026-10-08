@@ -6,7 +6,7 @@ Text podoby B, jak je psán: 20606 dvojic slov vedle sebe na řádku. Švy, kter
 |---|---|---|---|
 | `s` → `a` | 208 | 6,1 | `vs` `ar` |
 | `o` → `l` | 151 | 5,0 | `o` `l`, `o` `lkeeol` |
-| `r` → `a` | 738 | 3,4 | `r` `a` |
+| `r` → `a` | 738 | 3,4 | – |
 | `l` → `k` | 291 | 3,0 | `dal` `karody`, `l` `k` |
 | `y` → `q` | 2999 | 1,7 | – |
 | `n` → `ch` | 973 | 1,7 | – |
@@ -17,7 +17,7 @@ Text podoby B, jak je psán: 20606 dvojic slov vedle sebe na řádku. Švy, kter
 | `n` → `o` | 1214 | 1,4 | `daiin` `otey`, `aiin` `otal` |
 | `r` → `sh` | 386 | 1,4 | `tchor` `sh` |
 | `y` → `l` | 784 | 1,4 | `y` `l` |
-| `y` → `t` | 220 | 1,4 | – |
+| `y` → `t` | 220 | 1,4 | `y` `t` |
 | `y` → `s` | 200 | 1,3 | `saly` `soeos`, `yty` `s` |
 | `y` → `d` | 691 | 1,3 | `okey` `defo`, `y` `daiir`, `otey` `dshdy`, `dshdy` `dkals`, `okeey` `daram`, `y` `dar` |
 
@@ -27,32 +27,32 @@ Kolik dvojic sousedních položek je šev aspoň 2,0krát častější než náh
 
 | text | podoba | po obvodu po směru hodin | po obvodu proti směru | po paprsku ven | po paprsku dovnitř |
 |---|---|---|---|---|---|
-| podoba B | written | 14 silných, 11 proti, z 92 | 6 silných, 24 proti, z 96 | 4 silných, 23 proti, z 64 | 3 silných, 20 proti, z 63 |
-| podoba B | clean | 14 silných, 11 proti, z 92 | 6 silných, 24 proti, z 96 | 4 silných, 23 proti, z 64 | 3 silných, 20 proti, z 63 |
-| podoba B | careful | 14 silných, 15 proti, z 93 | 11 silných, 30 proti, z 102 | 6 silných, 27 proti, z 66 | 6 silných, 22 proti, z 66 |
-| podoba B | loose | 16 silných, 13 proti, z 95 | 10 silných, 29 proti, z 100 | 5 silných, 26 proti, z 68 | 7 silných, 18 proti, z 67 |
-| podoba B | standing | 15 silných, 11 proti, z 95 | 12 silných, 28 proti, z 102 | 5 silných, 24 proti, z 67 | 7 silných, 21 proti, z 67 |
-| podoba B | bucket | 15 silných, 9 proti, z 95 | 12 silných, 22 proti, z 98 | 5 silných, 22 proti, z 66 | 7 silných, 20 proti, z 66 |
-| ruka 1 | written | 6 silných, 7 proti, z 82 | 2 silných, 19 proti, z 91 | 2 silných, 17 proti, z 62 | 3 silných, 18 proti, z 56 |
-| ruka 1 | clean | 6 silných, 7 proti, z 78 | 2 silných, 17 proti, z 91 | 2 silných, 17 proti, z 60 | 3 silných, 17 proti, z 54 |
-| ruka 1 | careful | 11 silných, 8 proti, z 86 | 6 silných, 23 proti, z 95 | 2 silných, 17 proti, z 63 | 4 silných, 20 proti, z 60 |
-| ruka 1 | loose | 15 silných, 7 proti, z 85 | 10 silných, 20 proti, z 95 | 3 silných, 14 proti, z 64 | 5 silných, 17 proti, z 60 |
-| ruka 1 | standing | 12 silných, 7 proti, z 86 | 6 silných, 21 proti, z 94 | 3 silných, 15 proti, z 62 | 4 silných, 17 proti, z 60 |
-| ruka 1 | bucket | 10 silných, 7 proti, z 79 | 6 silných, 14 proti, z 91 | 3 silných, 13 proti, z 61 | 3 silných, 15 proti, z 59 |
+| podoba B | written | 13 silných, 11 proti, z 93 | 6 silných, 24 proti, z 97 | 4 silných, 23 proti, z 65 | 3 silných, 20 proti, z 63 |
+| podoba B | clean | 13 silných, 11 proti, z 93 | 6 silných, 24 proti, z 97 | 4 silných, 23 proti, z 65 | 3 silných, 20 proti, z 63 |
+| podoba B | careful | 13 silných, 15 proti, z 94 | 10 silných, 30 proti, z 102 | 6 silných, 27 proti, z 67 | 6 silných, 22 proti, z 66 |
+| podoba B | loose | 15 silných, 13 proti, z 96 | 10 silných, 29 proti, z 101 | 5 silných, 25 proti, z 68 | 7 silných, 18 proti, z 67 |
+| podoba B | standing | 14 silných, 11 proti, z 96 | 12 silných, 28 proti, z 102 | 5 silných, 24 proti, z 68 | 7 silných, 21 proti, z 67 |
+| podoba B | bucket | 14 silných, 9 proti, z 96 | 12 silných, 22 proti, z 98 | 5 silných, 22 proti, z 67 | 7 silných, 20 proti, z 66 |
+| ruka 1 | written | 7 silných, 7 proti, z 83 | 2 silných, 20 proti, z 92 | 2 silných, 17 proti, z 63 | 3 silných, 17 proti, z 56 |
+| ruka 1 | clean | 7 silných, 7 proti, z 79 | 2 silných, 18 proti, z 92 | 2 silných, 17 proti, z 61 | 3 silných, 16 proti, z 54 |
+| ruka 1 | careful | 12 silných, 8 proti, z 87 | 6 silných, 23 proti, z 96 | 2 silných, 17 proti, z 64 | 4 silných, 19 proti, z 60 |
+| ruka 1 | loose | 14 silných, 7 proti, z 86 | 10 silných, 20 proti, z 96 | 3 silných, 14 proti, z 64 | 5 silných, 16 proti, z 60 |
+| ruka 1 | standing | 12 silných, 7 proti, z 87 | 6 silných, 21 proti, z 95 | 3 silných, 15 proti, z 63 | 4 silných, 16 proti, z 60 |
+| ruka 1 | bucket | 10 silných, 7 proti, z 80 | 6 silných, 14 proti, z 92 | 3 silných, 13 proti, z 62 | 3 silných, 14 proti, z 59 |
 
 ### Kolo čtené jako tabulka: co přijde po čem
 
 | konec | na kole začíná další položka na | v textu začíná další slovo na (podíl, %) | švů textu s tím koncem, jejichž dvojice na kole stojí |
 |---|---|---|---|
-| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 56,7 % |
+| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,0 % |
 | `n` | `d` 2×, `o` 2×, `v` 1×, `k` 1×, `a` 1× | `o` 34, `ch` 27, `sh` 14, `q` 7, `a` 6, `y` 5 | 43,6 % |
-| `r` | `o` 7×, `v` 4×, `d` 2×, `s` 1×, `y` 1×, `sh` 1×, `m` 1×, `a` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 73,3 % |
+| `r` | `o` 7×, `v` 4×, `d` 2×, `y` 2×, `s` 1×, `sh` 1×, `m` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 48,9 % |
 | `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `g` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,8 % |
 | `o` | `l` 6×, `d` 2×, `r` 2×, `v` 2×, `f` 1×, `k` 1×, `t` 1× | `l` 31, `r` 10, `d` 9, `q` 8, `o` 8, `k` 8 | 61,0 % |
 | `s` | `o` 5×, `y` 3×, `l` 2×, `v` 1×, `a` 1×, `s` 1×, `d` 1× | `a` 43, `o` 24, `ch` 11, `sh` 8, `q` 4, `y` 3 | 75,4 % |
 | `d` | `r` 4×, `o` 2×, `s` 1×, `l` 1×, `y` 1× | `q` 25, `o` 21, `ch` 11, `a` 10, `l` 9, `y` 9 | 41,8 % |
 
-Ze všech 20606 švů textu má dvojici na kole 11634, tedy 56,5 %.
+Ze všech 20606 švů textu má dvojici na kole 11115, tedy 53,9 %.
 
 | začátek | slov textu jím začíná | položek kola jím začíná |
 |---|---|---|
@@ -60,7 +60,7 @@ Ze všech 20606 švů textu má dvojici na kole 11634, tedy 56,5 %.
 | `ch` | 16,1 % | 1 z 166 |
 | `sh` | 9,3 % | 6 z 166 |
 | `o` | 23,9 % | 27 z 166 |
-| `a` | 7,1 % | 7 z 166 |
+| `a` | 7,1 % | 6 z 166 |
 | `d` | 5,6 % | 24 z 166 |
 | `l` | 6,1 % | 13 z 166 |
 | `k` | 3,3 % | 9 z 166 |
