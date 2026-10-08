@@ -4178,3 +4178,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - jistoty čtenářů: u háčků 4. prstence 2 až 3, kromě M (106°, 1 až 2); nejníž G (1) a P, Q (1 až 2).
 - první verze skriptu zaokrouhlovala úhel před otočením a arch se lišil od toho, který čtenáři viděli (střední rozdíl jasu 12,2); po opravě 0,7 (komprese).
 - → pro I70 platí řádek „při jednom čtení“: 7 z 15, 0,48 %; nález to není.
+
+### Řada a čtvrtý prstenec pootočené proti sobě, zúžený test (`scripts/wheel_two_rings.py`, `data/wheel_two_rings_run.txt`, `data/wheel_two_rings_run_first.txt`, `docs/pozorovani/spojeni_dva_prstence.md`; FAKTA I80; agent, zapsala hlavní relace)
+
+- pravidel s parametrem 720 + 8 640 + 1 440, volné pootočení na stránku (4 × 180) a na řádek (4 × 90); 18 textů (ruce 1, 2, 3 × šest podob).
+- hlavní nula (kolo se znaky rozdanými znovu): 90 políček, pod 5 % 2 (náhodou 4,5), nejmenší 3,00 %.
+- stálé φ, 2 000 kol: ruka 1 38,4 / 38,6 / 8,5 / 20,5 / 19,6 / 15,4; ruka 2 37,6 / 42,2 / 94,5 / 81,3 / 55,8 / 40,1; ruka 3 92,1 / 85,7 / 35,9 / 60,7 / 9,4 / 6,4.
+- krok po slově, 300 kol: ruka 1 85 / 93 / 45 / 93 / 89 / 19; ruka 2 23 / 36 / 3 / 48 / 4 / 54; ruka 3 65 / 46 / 27 / 24 / 30 / 13.
+- φ z prvního znaku řádku, 500 kol: ruka 1 59 / 81 / 95 / 63 / 91 / 57; ruka 2 19 / 30 / 17 / 17 / 20 / 7; ruka 3 70 / 97 / 79 / 88 / 96 / 97.
+- kontrola (ruka 1, jak je psán), stálé φ řada → 4. prstenec, geometrie, 40°: 4,9 % při 5 % slov (jiné pravidlo), 0,7 % při 10 %, pod 0,1 % při 20 %; odložené pravidlo 100°: 42,6 % při 10 %, 0,1 % při 20 %; krok +1: 45,0 % při 5 %, pod 0,3 % při 10 %; první znak řádku: 0,6 % při 5 %; zamíchaný text 14,4 / 35,4 / 85,0 / 27,0 / 8,8 %.
+- druhá nula (první znaky rozdané uvnitř stránky a posledního znaku před nimi, skutečné kolo): 54 políček, pod 5 % 7 (náhodou 2,7).
+- → díra I75 (37 % slov) zavřená do 10 až 20 %; rukopis nic.

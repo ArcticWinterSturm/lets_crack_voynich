@@ -4,6 +4,32 @@ Pracovní stránka. Kolo na f57v a list f66r jsou jeden kus pergamenu a list pou
 
 Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen a koncovku, hledat jejich písmena na kole, dívat se, co se stane, když se prstence pootočí tak, aby se srovnaly různé věci (třeba současný znak a poslední znak předchozího slova), a hledat pravidlo, které řádky listu dělá. „Bude to možná souviset s tím přechodovým grafem a buď se nějak vybere souhláska, nebo tak.“
 
+## Kde to stojí (8. 10. ráno)
+
+Pravidlo, které by list f66r dělalo z kola, jsem nenašla. Dvacet teorií, osm měření od agentů, nezávislá recenze; neprošla žádná.
+
+**Co drží:**
+
+- **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě a ve třetím prstenci) a `sh` jako samostatný znak (na kole jen v prstencích 1 a 3). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `c 172`.
+- **Sedm slov sloupce je jedna šablona** (`rary`, `fary`, `dary`, `sals`, `saly`, `salf`, `doly`): každé stojí právě u dvou znaků a pět z nich má svou poslední souhlásku mezi nimi. Tabulka je u [teorií 14 až 18](#teorie-14-az-18-sloupce-samy).
+- **Číslované znaky jsou na listu druhé znaky odstavců, které začínají na `t`;** tři řádky na `sair` jsou druhé řádky odstavců ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu)).
+- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov, u každé ruky.
+- **Háčky čtvrtého prstence, které přepis čte `r` a `s`, jsou jeden znak, `r`** (čtyři slepí čtenáři; [arch](images/teorie/f57v_hacky_naslepo.jpg)).
+
+**Co padlo:**
+
+- **Sloupec slov položený na čtvrtý prstenec** (to, co jsme procházely ve 4:30 na `rary`): stejně dobrou shodu najde hledání na 4 náhodných listech ze sta, a dvě shody stály na dvojím čtení jednoho háčku.
+- **Znak před řádkem jako nastavení:** 147 měr, nic; řádky téhož znaku si jsou spíš méně podobné.
+- **Šev jako krok po prstenci nebo jako řada a čtvrtý prstenec pootočené proti sobě:** rukopis nedopadá líp než kolo se znaky rozdanými znovu.
+- **Řádky jako varianty jedné věty, znaky jako varianty slova, sloupec jako běžící text, čtvrtiny kola, nápisy středu, paprsky:** nic.
+
+**Co testy nevidí, a je tedy otevřené:**
+
+- **Pootočení, které by řídilo míň než desetinu slov.**
+- **Krok po čtvrtém prstenci u ruky 1:** slabá stopa, která stojí na tom, že se slovo prstence čte svým prvním glyfem.
+- **Záměna jednoho znaku druhým podle stavu:** test zasazenou záměnu u dvojic kola neviděl.
+- **Cokoli, co má stav jinde než v řádku, stránce a prvním znaku řádku.**
+
 ## Co je dané
 
 - **List:** vlevo sloupec 15 slov, vedle něj sloupec 34 znaků (jeden u každého řádku), vpravo 32 řádků textu. Obrázek se čtením a přepis jsou v [analýze kola](remotefox_analyza_kola.md#list-naproti-kolu-f66r).
@@ -17,7 +43,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | č. | teorie | čím se zkouší | stav |
 |---|---|---|---|
 | 1 | **Znak z kola říká, co se v řádcích vedle slova nepíše.** V řádcích u slova sloupce chybí slova končící jeho položkou čtvrtého prstence (rychlý počet: 11 proti 23). | Rozložit slova řádků na začátek, jádro a koncovku a pro každý znak sloupce a každou položku prstence spočítat, které části v jeho řádcích chybějí a které přebývají; proti přeházeným řádkům; totéž na f49v. | **ne jako pravidlo:** úbytek zůstal, menší a slabší (16 proti 27,7; z obou stran 7 %), a stojí na zarovnání z teorie 3; tabulka „znak → co se stane“ nevychází (147 měr); [níž](#teorie-1-co-znak-dela-s-radky) |
-| 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti kolu se znaky rozdanými znovu; se zasazeným pravidlem jako kontrolou. | **u rukou 2, 3 a 5 ne jako krok po prstenci** (do 7 až 13 % slov); u ruky 1 slabá stopa na čtvrtém prstenci, která stojí na způsobu čtení; dva prstence proti sobě test skoro nevidí; [níž](#teorie-2-sev-jako-pootoceni-prstencu) |
+| 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti kolu se znaky rozdanými znovu; se zasazeným pravidlem jako kontrolou. | **u rukou 2, 3 a 5 ne jako krok po prstenci** (do 7 až 13 % slov); u ruky 1 slabá stopa na čtvrtém prstenci, která stojí na způsobu čtení; **řada a čtvrtý prstenec pootočené proti sobě ne** (zúžený test, od 10 až 20 % slov; I80); [níž](#teorie-2-sev-jako-pootoceni-prstencu) |
 | 3 | **Shoda sloupce slov se čtvrtým prstencem není náhoda z hledání.** | Totéž hledání pustit na jiné sloupce patnácti slov (popisky jiných stránek, náhodná slova knihy) a podívat se, jak často najde stejně dobrou shodu. Nezávislá kontrola skriptu. | **ne:** stejně vzácnou shodu najde hledání na 4,3 % náhodných listů; při jednom čtení dvou háčků zbyde 7 slov z 15, což je běžné, a čtyři slepí čtenáři čtou všech šest háčků čtvrtého prstence jako jeden tvar, `r` (I79); [níž](#teorie-3-je-shoda-se-ctvrtym-prstencem-nahoda) |
 | 4 | **Slova sloupce jsou poskládaná z kola:** znak čtvrtého prstence, střed, znak ze sloupce znaků; u slov, kde položka prstence není písmeno, kterým slovo může začínat nebo končit, platí jiné pravidlo. | Rozklad všech patnácti slov a co mají společného ta, která nesedí. | **zčásti:** sedm slov má jednu šablonu o čtyřech místech (drží i po recenzi); že první místo plní znak z kola, je jen jiný pohled na zarovnání z teorie 3 (4 slova z 15 svou položkou začínají; 11,6 %); [níž](#teorie-4-z-ceho-jsou-slova-sloupce) |
 | 5 | **Čtvrtiny a přechodový graf středu:** odstavce nebo bloky listu odpovídají čtvrtinám kola a nápisy středu říkají, kam se jde dál. | Kde na kole leží položky jednotlivých slov sloupce proti hranicím čtvrtin a nápisům středu. | **zčásti, a jen pokud platí zarovnání z teorie 3:** sloupec je první čtvrtina čtvrtého prstence a k ní čtyři položky pod nápisem `otodaram`; odstavce listu s ničím na kole nesedí; [níž](#teorie-5-kde-na-kole-sloupec-lezi) |
@@ -52,7 +78,7 @@ Agent prošel 22 594 pravidel („najdi znak na prstenci, výstup je o tolik mí
 
 - **Skutečné kolo nedopadá líp než kolo se znaky rozdanými znovu:** vzácných políček je 61 z 1 050, u zamíchaných kol 51.
 - **Krok po prstenci to u rukou 2, 3 a 5 není:** zasazený by hledání vidělo, kdyby řídil aspoň desetinu slov (měřeno jedním zasazeným textem).
-- **Dva prstence pootočené proti sobě vyloučit neumím:** zasazené pravidlo toho druhu hledání vidí až od třetiny slov.
+- **Dva prstence pootočené proti sobě tohle hledání vyloučit neumělo** (zasazené pravidlo vidělo až od třetiny slov). **Zúžený test to dotáhl** ([poznámky](docs/pozorovani/spojeni_dva_prstence.md), [zápis](ZNACKY.md#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe), I80): jen řada proti čtvrtému prstenci, pootočení stálé, po stránkách, po řádcích, krok po každém slově a pootočení nastavené prvním znakem řádku. Rukopis nic: z 90 políček jsou pod 5 % dvě, náhodou by jich bylo 4,5, a ruka 1 nevyčnívá nikde. Zasazené pootočení by test viděl, kdyby řídilo aspoň desetinu až pětinu slov; pod desetinou slov nevidí.
 - **Stopa, která je k věci:** čtvrtý prstenec čtený ob jedno místo říká šev ruky 1, která kolo psala (po `y` přijde `k` nebo `t`, po `l` `d`, po `o` `l`, po `r` `a`, po `s` `o`; 908 zásahů proti 583 čekaným). Zamíchané kolo to umí stejně ve 2 % případů, bylo to vybráno po prohlédnutí, a na prstencích kola samých ani na řádcích f66r se to nepotvrdilo. [Recenze](docs/pozorovani/spojeni_recenze.md) našla, na čem to stojí: skript bere u slova prstence jako výstup jeho první glyf (`y` → `t` přes `teodar`, `r` → `a` přes `aiin` a `ar`). Čteno jen z jednotlivých znaků to není (17 %). U ruky 1 je to tedy slabá stopa závislá na způsobu čtení; „ne“ to není.
 - **Tvoje „nastav kolo tak, aby dva znaky vedle slova stály proti sobě“:** po takovém natočení stojí proti položce slova znak z jeho kraje u 7 slov ze 14 (náhodou 4,2; asi 3 %). Stojí to ale na zarovnání sloupce slov s čtvrtým prstencem, které neobstálo (I79).
 
@@ -88,6 +114,8 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 
 ## Teorie 4: z čeho jsou slova sloupce
 
+> !! Sloupce „položka“ a „jak slovo sedí“ v tabulkách tohohle a dalšího oddílu stojí na zarovnání sloupce slov se čtvrtým prstencem, které neobstálo (teorie 3). Nechávám je jako záznam, co se zkoušelo. Šablona sedmi slov na zarovnání nestojí a drží.
+
 | slovo | začátek, jádro, koncovka | položka | slov knihy jí začíná | slov knihy jí končí | slova knihy jí začínají nebo končí | jak slovo sedí | znaky vedle slova |
 |---|---|---|---|---|---|---|---|
 | `rary` | - + rar + y | `r` | 1,3 % | 15,0 % | ano | začíná | `y` `o` |
@@ -120,12 +148,14 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 | `fary` | `f` | `a` | `r` | `y` | 1. souhláska | 2. souhláska |
 | `doly` | `d` | `o` | `l` | `y` | 1. souhláska | – |
 
-- **První místo šablony plní znak z kola** (čtyřikrát ze sedmi: `rary`, `salf`, `fary`, `doly`), **poslední znak stojící vedle slova na listu** (třikrát: `rary`, `salf`, `fary`). Odkud je prostředek (`ar`, `al`, `ol`), nevím.
+- **Poslední místo šablony plní znak stojící vedle slova na listu** (pětkrát ze sedmi, viz teorie 17). Že první místo plní znak z kola (`rary`, `salf`, `fary`, `doly`), stálo na zarovnání; po změření háčků `salf` na svém místě nesedí a zbylá tři slova jsou tolik, kolik dá náhoda. Odkud je prostředek (`ar`, `al`, `ol`), nevím.
 - **`dary` nesedí vůbec:** na jeho místě je na kole `k`, vedle něj `f` a 169.
 
 Čísla: `scripts/f66r_column_words.py`, `data/f66r_column_words_run.txt`.
 
 ## Teorie 5: kde na kole sloupec leží
+
+Platí jen tehdy, kdyby platilo zarovnání z teorie 3, a to neobstálo.
 
 | slovo | položka | od | do | čtvrtina řady | u nápisu středu |
 |---|---|---|---|---|---|
@@ -227,5 +257,6 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **06:42** Třetí kolo: agent na nezávislou recenzi zápisů I67 až I76 a agent na zúžený test „dva prstence pootočené proti sobě“ (díra z I75: široké hledání to vidí až od třetiny slov). Sama jdu po sloupcích listu: skupiny znaků jako varianty slova, sloupec slov jako běžící text, počet znaků u slova, druhý znak skupiny.
 - **06:47** Teorie 14 až 18 (sloupce listu samy): varianty ne, běžící text ne, slova z kola ne. Drží šablona: sedm slov, každé právě dva znaky, pět má poslední souhlásku mezi nimi. Zapsáno jako I77. Jeden řádek první verze (0,5 %) byl artefakt vyhlazení a po opravě zmizel.
 - **07:02** Teorie 19 (řádky jako varianty jedné věty, stejný počet slov): ne, list v tom mezi stránkami nevybočuje. Zapsáno jako I78; tím mají skript všechny rychlé počty ze zápisu o sloupci znaků. Vedle toho rychlý počet: vzácná slova sloupce nestojí v popiscích a u ruky 4 víc, než dá základ (12 proti 7,0). Devátý znak sloupce (169, nebo 170) a 27. znak (195 = 172) jsem znovu prošla na výřezech: 27. je tatáž vidlička jako 23., devátý se z výřezu rozhodnout nedá.
-- **07:10** Nezávislá recenze zápisů I67 až I76 je zpět ([soubor](docs/pozorovani/spojeni_recenze.md)). Chybu v kódu nenašla; našla devět míst, kde věty říkaly víc než čísla. Opraveno všude: sloupec znaků „nebere z prstenců 1 a 3, ne z řady“ (169 a 172 jsou i v řadě); shoda sloupce slov se čtvrtým prstencem je „nerozhodnuto“, ne „náhoda“; šev jako krok po prstenci je u ruky 1 slabá stopa závislá na způsobu čtení, ne „ne“; dvojice značek jsou sousedé v obou pořadích a rozdíl mezi rukama test nevidí; u čtvrtého prstence test přechodů nevidí. Dvě podezření recenze vyvrátila sama: nula u teorie 2 je vyvážená a šablona sedmi slov není artefakt výběru.
+- **07:10** Nezávislá recenze zápisů I67 až I76 je zpět ([soubor](docs/pozorovani/spojeni_recenze.md)). Chybu v kódu nenašla; našla devět míst, kde věty říkaly víc než čísla. Opraveno všude: že sloupec znaků bere z prstenců 1 a 3 a ne z řady, neplatí (169 a 172 jsou i v řadě); shoda sloupce slov se čtvrtým prstencem je „nerozhodnuto“, ne „náhoda“; šev jako krok po prstenci je u ruky 1 slabá stopa závislá na způsobu čtení, ne „ne“; dvojice značek jsou sousedé v obou pořadích a rozdíl mezi rukama test nevidí; u čtvrtého prstence test přechodů nevidí. Dvě podezření recenze vyvrátila sama: nula u teorie 2 je vyvážená a šablona sedmi slov není artefakt výběru.
 - **07:18** Tvar háčků čtvrtého prstence změřený naslepo (recenze řekla, že to rozhodne shodu sloupce slov): čtyři čtenáři, 24 znaků, shoda na všech; šest háčků čtvrtého prstence je jeden tvar, `r`. Shoda sloupce slov se čtvrtým prstencem tedy není nález (7 z 15, běžné). Zapsáno jako I79. Můj dojem těsně před tím (u 24° očko jako `s`) čtenáři nepotvrdili.
+- **07:22** Poslední agent je zpět (teorie 2, zúžený test): řada a čtvrtý prstenec pootočené proti sobě šev nedělají, a test to tentokrát vidí od desetiny až pětiny slov místo od třetiny. Zapsáno jako I80. Nahoře na stránce je souhrn, kde to stojí. Na pozadí už nic neběží.

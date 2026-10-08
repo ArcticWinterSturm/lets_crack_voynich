@@ -2343,11 +2343,39 @@ Meze: srovnávacích dvojic je 3 až 36, u dvojic se `s` tři až čtyři, takž
 
 **Soubory:** `scripts/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt`, `data/mark_pairs_in_text_run_first.txt` (první verze), [poznámky](docs/pozorovani/spojeni_dvojice.md), FAKTA I76
 
+#### Je šev řada a čtvrtý prstenec pootočené proti sobě?
+
+Zúžený test díry z [I75](#je-sev-pootoceni-prstencu-skutecneho-kola): široké hledání vidělo zasazené „dva prstence proti sobě“ až od 37 % slov, takže o hlavní podobě hypotézy RemoteFox („rotuješ tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova“) neříkalo skoro nic. Změřil agent; výpis jsem prošla. Rodina je malá: vstup (poslední glyf předchozího slova) se najde na jednom prstenci, výstup (první glyf slova) se čte na druhém na stejném úhlu po pootočení o φ; řada sedmnácti proti čtvrtému prstenci, oběma směry, úhel ze skutečných úhlů položek i z pořadí. Pět podob: φ stálé pro celý text, volné pro stránku, volné pro řádek, krok o jedno až tři místa po každém slově, φ nastavené prvním znakem řádku. Ruce 1, 2 a 3, šest podob textu, 90 políček. Nula: totéž kolo se znaky rozdanými znovu mezi místa. Kontrola: pravidlo zasazené do textu ruky 1 v 5, 10, 20 a 40 % slov, dodržené v 80 % příležitostí. Předpověď v docstringu před prvním během.
+
+**Výsledek:** **řada a čtvrtý prstenec pootočené proti sobě šev nedělají líp než kolo se znaky rozdanými znovu: z 90 políček jsou pod 5 % dvě (náhodou 4,5), nejmenší 3,0 %. Pro jedno stálé pootočení to platí od pětiny slov a s výhradou od desetiny (kontrola vidí 6 zasazených pravidel ze 7); pro pootočení nesené jako stav od 5 % (první znak řádku) a od 10 % slov (krok po slově). Pod desetinou slov zůstává otevřené.**
+
+| část rodiny | zamíchaných kol | ruka 1 | ruka 2 | ruka 3 |
+|---|---|---|---|---|
+| stálé φ pro celý text | 2 000 | 38,4 / 38,6 / 8,5 / 20,5 / 19,6 / 15,4 | 37,6 / 42,2 / 94,5 / 81,3 / 55,8 / 40,1 | 92,1 / 85,7 / 35,9 / 60,7 / 9,4 / 6,4 |
+| φ volné pro stránku | 500 | 23 / 33 / 58 / 67 / 42 / 51 | 83 / 85 / 50 / 57 / 75 / 82 | 55 / 48 / 39 / 38 / 29 / 36 |
+| φ volné pro řádek | 80 | 98 / 90 / 19 / 85 / 82 / 81 | 51 / 28 / 26 / 51 / 66 / 16 | 14 / 100 / 65 / 92 / 100 / 39 |
+| krok po každém slově | 300 | 85 / 93 / 45 / 93 / 89 / 19 | 23 / 36 / 3 / 48 / 4 / 54 | 65 / 46 / 27 / 24 / 30 / 13 |
+| φ z prvního znaku řádku | 500 | 59 / 81 / 95 / 63 / 91 / 57 | 19 / 30 / 17 / 17 / 20 / 7 | 70 / 97 / 79 / 88 / 96 / 97 |
+
+Čísla jsou podíl zamíchaných kol, která dopadla stejně nebo líp, v procentech, v šesti podobách textu (jak je psán / očištěný / opatrný řez / volný řez / samostatná slova / bucket).
+
+- **Ruka 1, která kolo psala, nevyčnívá v žádné části.**
+- **Skutečné úhly proti pořadí položek:** líp nevyšlo ani jedno.
+- **Kontrola:** od 10 % slov test zasazené stálé pootočení pojmenuje správně, včetně směru a úhlu, u šesti pravidel ze sedmi (jedno až od 20 %); při 5 % nevidí žádné. Krok po slově vidí od 10 %, stav z prvního znaku řádku od 5 %, φ volné pro stránku od 12 až 20 %, pro řádek od 9 % (psané celé řádky) nebo až od 40 % (slova rozptýlená). Zamíchaný text, kde není co najít: 14,4 / 35,4 / 85,0 / 27,0 / 8,8 %.
+- **Stopa, vybraná po prohlédnutí:** krok po slově u ruky 2, opatrný řez 3,0 % a samostatná slova 4,0 %; pravidlo je v každé podobě jiné a ruka 2 přes šest podob má 10,3 %.
+- **Vedlejší věc o textu, ne o kole:** proti prvním znakům rozdaným znovu uvnitř stránky je pod 5 % sedm políček z 54 (náhodou 2,7); tatáž políčka proti zamíchanému kolu mají 3 až 98 %. Vypadá to na závislost prvního znaku na místě slova v řádku, kterou zachytí jakékoli kolo; změřené jako fakt to není.
+
+Předpověď: že rukopis nic neukáže, vyšlo. Nevyšlo, že stálé pootočení bude vidět od 10 % mírou pořadí (sílu dala až jiná míra a menší rodina; první verze je ve výpisu `_run_first`), a že krok bude vidět od 5 % (až od 10 %).
+
+Meze: pod 10 % slov test stálé pootočení nevidí; kontrola je jen na ruce 1 v textu, jak je psán; pravidlo mluví nejvýš o 35 až 50 % švů (`q`, `ch`, `sh`, `n` na kole nejsou); krok jen o jedno až tři místa, stav jen první znak řádku; první prstenec proti čtvrtému se nezkoušel; kolo je čtené podle přepisu, tedy se třemi háčky čtvrtého prstence jako `s`, které jsou podle [I79](#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar) `r`; druhá nula ze zadání použít nešla (drží přesně to, co pravidlo čte). Bez recenze.
+
+**Soubory:** `scripts/wheel_two_rings.py`, `data/wheel_two_rings_run.txt`, `data/wheel_two_rings_run_first.txt` (první verze, jen kontroly), [poznámky](docs/pozorovani/spojeni_dva_prstence.md), FAKTA I80
+
 #### Je šev pootočení prstenců skutečného kola?
 
 Teorie 2 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md), slovy RemoteFox (8. 10. 2026): „koukej, co se stane, když najdeš ty písmena v tom kole … a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova.“ Změřil agent; výpis jsem prošla. Rodina pravidel: vstup (poslední glyf předchozího slova, první glyf řádku, znak sloupce na f66r nebo f49v, položka čtvrtého prstence) se najde na prstenci, výstup (první nebo poslední glyf slova, začátek, koncovka) je to, co stojí o pevný počet míst dál, nebo na druhém prstenci po pootočení; se stavem i bez. 22 594 pravidel krát vztahů na každém z 30 textů (ruce 1, 2, 3, 5 a dohromady × šest podob), 35 řádků tabulky a 1 050 políček; k tomu oba listy se sloupcem znaků. Proti starším zkouškám (I43, I36) je nové skutečné pořadí znaků na prstencích. Nula: kolo se znaky rozdanými znovu mezi místa, text se nemění.
 
-**Výsledek:** **jako celek šev na skutečném kole nevychází líp než na kole se znaky rozdanými znovu: vzácných políček je 61 z 1 050, u zamíchaných kol průměrně 51,4 (25,5 %). U rukou 2, 3 a 5 krok po prstenci ne (do 7 až 13 % slov, měřeno jedním zasazeným textem ruky 3). U ruky 1, která kolo psala, vyšel čtvrtý prstenec s krokem o dvě místa na úrovni, kterou kontrola dává zasazenému kroku v 7 až 13 % slov (1,7 až 2,4 %); stojí to ale na tom, že slovo prstence dává jako výstup svůj první glyf, a mezi jednotlivými znaky to není (17 %). Dva prstence proti sobě: slabé, zasazené pravidlo by hledání vidělo až od 37 % slov.**
+**Výsledek:** **jako celek šev na skutečném kole nevychází líp než na kole se znaky rozdanými znovu: vzácných políček je 61 z 1 050, u zamíchaných kol průměrně 51,4 (25,5 %). U rukou 2, 3 a 5 krok po prstenci ne (do 7 až 13 % slov, měřeno jedním zasazeným textem ruky 3). U ruky 1, která kolo psala, vyšel čtvrtý prstenec s krokem o dvě místa na úrovni, kterou kontrola dává zasazenému kroku v 7 až 13 % slov (1,7 až 2,4 %); stojí to ale na tom, že slovo prstence dává jako výstup svůj první glyf, a mezi jednotlivými znaky to není (17 %). Dva prstence proti sobě: slabé, zasazené pravidlo by hledání vidělo až od 37 % slov.** Tuhle díru zavřel zúžený test ([zápis](#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe), I80): řada a čtvrtý prstenec proti sobě šev nedělají, a test to vidí od 10 až 20 % slov.
 
 | zasazené pravidlo | hledání ho vidí od | parametr trefen |
 |---|---|---|

@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 56) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 57) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -584,6 +584,7 @@ Všechny zápisy (k 8. 10. je jich 56) o kole na f57v, o sloupcích jednotlivýc
 - [Co říkají sloupce f66r o sobě navzájem, bez řádků textu?](ZNACKY.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu): znaky nejsou varianty slova a sloupec není běžící text; slova se šablonou mají právě dva znaky a poslední souhlásku mezi nimi (slabé).
 - [Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?](ZNACKY.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov): ne víc než na jiných stránkách; počet slov dává šířka řádku (slabé).
 - [Jsou háčky čtvrtého prstence, které přepis čte r a s, jeden tvar?](ZNACKY.md#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar): ano, `r`; čtyři slepí čtenáři, shoda 24 z 24, kontrola na známých znacích prošla.
+- [Je šev řada a čtvrtý prstenec pootočené proti sobě?](ZNACKY.md#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe): ne, od 10 až 20 % slov; pod tím otevřené.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.
