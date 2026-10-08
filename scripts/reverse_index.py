@@ -20,6 +20,8 @@ A reading with an unreadable glyph (?) is left out. Rare glyphs keep their code 
 Check: with the first alternative of every bracket, a comma read as a space and a rare glyph as ?, the words
 are word for word the column written of data/corpus/tokens.tsv.
 
+The same data goes to tools/reverse_index/data.js for the page there, which opens from a file and so cannot fetch JSON.
+
 Run from the project root: uv run python scripts/reverse_index.py
 """
 
@@ -40,6 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "data" / "ZL3b-n.txt"
 TOKENS = ROOT / "data" / "corpus" / "tokens.tsv"
 OUT = ROOT / "data" / "reverse_index.json"
+PAGE_DATA = ROOT / "tools" / "reverse_index" / "data.js"
 FLAGS = {"MISSING": 0, "PRESENT": 1, "UNCERTAIN": 2}
 TYPES = {"P": "paragraph", "L": "label", "C": "circular", "R": "radial"}
 KINDS = ("page", "paragraph", "label", "circular", "radial", "line_start", "line_end", "paragraph_start")
@@ -56,8 +59,9 @@ def main() -> None:
         for kind in kinds:
             vectors.setdefault(kind, [0] * len(pages))[column[page]] |= flag
     index = {word: {kind: index[word][kind] for kind in KINDS if kind in index[word]} for word in sorted(index)}
-    with OUT.open("w", encoding="utf-8") as out:
-        json.dump({"pages": pages, "flags": FLAGS, "index": index}, out, ensure_ascii=False, separators=(",", ":"))
+    written = json.dumps({"pages": pages, "flags": FLAGS, "index": index}, ensure_ascii=False, separators=(",", ":"))
+    OUT.write_text(written, encoding="utf-8")
+    PAGE_DATA.write_text(f"window.REVERSE_INDEX = {written};\n", encoding="utf-8")
     sure = sum(any(value & FLAGS["PRESENT"] for value in vectors["page"]) for vectors in index.values())
     print(f"{len(pages)} pages, {len(index)} words ({sure} with at least one sure reading), {OUT.stat().st_size / 1e6:.1f} MB -> {OUT.relative_to(ROOT)}")
     for kind in KINDS:
