@@ -46,7 +46,7 @@ SKIPPED_DIRS = {
     ".git",
     SITE_DIR,
 }
-SKIPPED_FILES = {"index.html", "uv.lock", ".gitignore"}
+SKIPPED_FILES = {"index.html", "uv.lock", ".gitignore", "RELACE.md"}
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 TEXT_SUFFIXES = {".py", ".txt", ".tsv", ".csv", ".log", ".xml", ".toml", ".json"}
 TABLE_SUFFIXES = {".tsv": "\t", ".csv": ","}
@@ -77,6 +77,7 @@ PINNED_DOCUMENTS = [
     "ZNACKY.md",
     "remotefox_teorie.md",
     "remotefox_analyza_kola.md",
+    "remotefox_analyza_spojeni_dokumentu.md",
     "SYSTEM.md",
     "VLASTNOSTI.md",
     "HYPOTEZY.md",
@@ -109,6 +110,7 @@ HOME_CARDS = [
     ("ZNACKY.md", "Kolo a značky", "kolo na f57v, sloupce značek na f49v a f66r: co tam je, co je změřeno, všechny pokusy"),
     ("remotefox_teorie.md", "RemoteFoxova teorie", "krátce: co si myslí, co to podporuje a co ne"),
     ("remotefox_analyza_kola.md", "Analýza kola", "kolo na f57v znak po znaku: naše čtení, řada značek, střed a list naproti"),
+    ("remotefox_analyza_spojeni_dokumentu.md", "Spojení kola a listu f66r", "jak k sobě kolo a list naproti patří: hra s písmenky, teorie a co z nich zbylo"),
     ("SYSTEM.md", "Jak měříme", "korpusy, míry, tabulky a stroje: jedna cesta měření"),
     ("TODO.md", "Co dál", "otevřené otázky a plány"),
     ("EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),
@@ -135,6 +137,7 @@ CODED_SOURCES = (
     "ZNACKY.md",
     "remotefox_teorie.md",
     "remotefox_analyza_kola.md",
+    "remotefox_analyza_spojeni_dokumentu.md",
     "ZMENY.md",
     "VLASTNOSTI.md",
     "HYPOTEZY.md",

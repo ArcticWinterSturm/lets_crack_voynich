@@ -1,0 +1,301 @@
+### `rary`, znaky `y` `o`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `y` | 1. prstenec | 101° | `s` | `daiir` |  | `r` | `y` | `o` |
+| `y` | řada | 30° | `171` | `c` | `defo` |  | `o` | `y` |
+| `y` | řada | 121° | `171` | `c` | `otey` |  | · | `t` |
+| `y` | řada | 207° | `171` | `c` | `okeey` |  | · | `otodal` |
+| `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
+| `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
+| `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
+| `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
+| `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
+| `o` | 1. prstenec | 252° | `d` | `l` |  | `m` `p` | `daiin` | `oteeody` |
+| `o` | 1. prstenec | 282° | `dydas` | `k` |  | `170` `171` | `daro` | `s` `l` |
+| `o` | řada | 309° | `172` | `l` | `v` |  | `daiin` | `v` |
+| `o` | řada | 47° | `172` | `l` | `rkedam` |  | · | `k` |
+| `o` | řada | 136° | `172` | `l` | `dkals` |  | `eeety` | `s` |
+| `o` | řada | 221° | `172` | `l` | · |  | · | `otodal` |
+| `o` | 3. prstenec | 357° | `shes` | `d` | `d` | `169v` |  | `d` |
+| `o` | 3. prstenec | 28° | `l` | `lkeeol` | `okey` | `y` |  | `s` |
+| `o` | 4. prstenec | 301° | `l` | `v` | `saiin` | `172` | · |  |
+| `o` | 4. prstenec | 99° | `ar` | `r` | `s` `y` | `r` | `y` |  |
+
+### `sals`, znaky `s` `sh`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `s` | 1. prstenec | 98° | `yty` | `y` |  | `t` `r` | `y` | `o` |
+| `s` | 3. prstenec | 92° | `aros` | `y` | `yty` | `169v` `t` |  | `ar` |
+| `s` | 4. prstenec | 24° | `f` | `y` | `okey` | `171` | `l` `o` |  |
+| `s` | 4. prstenec | 137° | `l` | `d` | `dkals` | `o` `l` | `eeety` |  |
+| `s` | 4. prstenec | 282° | `x` | `l` | `o` | `170` `171` | `daro` |  |
+| `sh` | 1. prstenec | 57° | `rkedam` | `ofol` |  | `d` | `dkedar` | `x` |
+| `sh` | 3. prstenec | 201° | `tchor` | `kedar` | `r` | `171` |  | · |
+
+### `qor`, znaky `y` `d` `o`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `y` | 1. prstenec | 101° | `s` | `daiir` |  | `r` | `y` | `o` |
+| `y` | řada | 30° | `171` | `c` | `defo` |  | `o` | `y` |
+| `y` | řada | 121° | `171` | `c` | `otey` |  | · | `t` |
+| `y` | řada | 207° | `171` | `c` | `okeey` |  | · | `otodal` |
+| `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
+| `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
+| `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
+| `d` | 1. prstenec | 355° | `o` | `soefchees` |  | `169v` | `o` | `d` |
+| `d` | 1. prstenec | 249° | `okal` | `o` |  | `m` | `daiin` | `oteeody` |
+| `d` | řada | 319° | `l` | `r` | `saly` |  | `otey` | `l` |
+| `d` | řada | 57° | `l` | `r` | `sh` |  | `dkedar` | `x` |
+| `d` | řada | 146° | `l` | `r` | `oty` |  | `x` | `d` |
+| `d` | řada | 227° | `l` | `r` | `qokar` |  | `dal` | · |
+| `d` | 3. prstenec | 3° | `o` | `okeeod` | `soefchees` | `t` |  | `170` |
+| `d` | 4. prstenec | 355° | `aiin` | `170` | `o` `d` | `169v` | `o` |  |
+| `d` | 4. prstenec | 146° | `s` | `y` | `oty` | `d` | `x` |  |
+| `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
+| `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
+| `o` | 1. prstenec | 252° | `d` | `l` |  | `m` `p` | `daiin` | `oteeody` |
+| `o` | 1. prstenec | 282° | `dydas` | `k` |  | `170` `171` | `daro` | `s` `l` |
+| `o` | řada | 309° | `172` | `l` | `v` |  | `daiin` | `v` |
+| `o` | řada | 47° | `172` | `l` | `rkedam` |  | · | `k` |
+| `o` | řada | 136° | `172` | `l` | `dkals` |  | `eeety` | `s` |
+| `o` | řada | 221° | `172` | `l` | · |  | · | `otodal` |
+| `o` | 3. prstenec | 357° | `shes` | `d` | `d` | `169v` |  | `d` |
+| `o` | 3. prstenec | 28° | `l` | `lkeeol` | `okey` | `y` |  | `s` |
+| `o` | 4. prstenec | 301° | `l` | `v` | `saiin` | `172` | · |  |
+| `o` | 4. prstenec | 99° | `ar` | `r` | `s` `y` | `r` | `y` |  |
+
+### `dary`, znaky `f` `169`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `f` | 1. prstenec | 39° | `defo` | `o` |  | `c` `172` | `lkeeol` | `l` |
+| `f` | řada | 350° | `m` | `169v` | `okees` `o` |  | `shes` | · |
+| `f` | řada | 85° | `m` | `169v` | `ddal` |  | `aros` | `171` |
+| `f` | 4. prstenec | 17° | `c` | `s` | `sos` | `170` | `okeeod` |  |
+| `169` | řada | 357° | `f` | `t` | `d` |  | `o` | `d` |
+| `169` | řada | 90° | `f` | `t` | `yty` |  | `s` | `ar` |
+| `169` | řada | 181° | `p` | `t` | `dal` |  | · | `teodar` |
+| `169` | řada | 261° | `p` | `t` | `shkeal` |  | `aiin` | `oteeody` |
+
+### `ykeol`, znaky `x` `air` `d`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `x` | řada | 336° | `v` | `k` | `vs` |  | `ofchey` | · |
+| `x` | řada | 71° | `v` | `k` | `sar` |  | `yf` | `r` |
+| `x` | řada | 160° | `v` | `k` | `a` `r` |  | `deeodal` | · |
+| `x` | řada | 239° | `v` | `k` | `okal` |  | · | `sheky` |
+| `x` | 3. prstenec | 149° | `eeety` | `deeodal` | `oty` `pchchy` | `d` `r` |  | `d` |
+| `x` | 4. prstenec | 55° | `k` | `l` | `sh` | `l` `d` | `dkedar` |  |
+| `x` | 4. prstenec | 275° | `oteeody` | `s` | `dydas` | `r` `170` | `otal` |  |
+| `d` | 1. prstenec | 355° | `o` | `soefchees` |  | `169v` | `o` | `d` |
+| `d` | 1. prstenec | 249° | `okal` | `o` |  | `m` | `daiin` | `oteeody` |
+| `d` | řada | 319° | `l` | `r` | `saly` |  | `otey` | `l` |
+| `d` | řada | 57° | `l` | `r` | `sh` |  | `dkedar` | `x` |
+| `d` | řada | 146° | `l` | `r` | `oty` |  | `x` | `d` |
+| `d` | řada | 227° | `l` | `r` | `qokar` |  | `dal` | · |
+| `d` | 3. prstenec | 3° | `o` | `okeeod` | `soefchees` | `t` |  | `170` |
+| `d` | 4. prstenec | 355° | `aiin` | `170` | `o` `d` | `169v` | `o` |  |
+| `d` | 4. prstenec | 146° | `s` | `y` | `oty` | `d` | `x` |  |
+
+### `saly`, znaky `sh` `y`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `sh` | 1. prstenec | 57° | `rkedam` | `ofol` |  | `d` | `dkedar` | `x` |
+| `sh` | 3. prstenec | 201° | `tchor` | `kedar` | `r` | `171` |  | · |
+| `y` | 1. prstenec | 101° | `s` | `daiir` |  | `r` | `y` | `o` |
+| `y` | řada | 30° | `171` | `c` | `defo` |  | `o` | `y` |
+| `y` | řada | 121° | `171` | `c` | `otey` |  | · | `t` |
+| `y` | řada | 207° | `171` | `c` | `okeey` |  | · | `otodal` |
+| `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
+| `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
+| `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
+
+### `salf`, znaky `f` `f`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `f` | 1. prstenec | 39° | `defo` | `o` |  | `c` `172` | `lkeeol` | `l` |
+| `f` | řada | 350° | `m` | `169v` | `okees` `o` |  | `shes` | · |
+| `f` | řada | 85° | `m` | `169v` | `ddal` |  | `aros` | `171` |
+| `f` | 4. prstenec | 17° | `c` | `s` | `sos` | `170` | `okeeod` |  |
+
+### `fary`, znaky `y` `o`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `y` | 1. prstenec | 101° | `s` | `daiir` |  | `r` | `y` | `o` |
+| `y` | řada | 30° | `171` | `c` | `defo` |  | `o` | `y` |
+| `y` | řada | 121° | `171` | `c` | `otey` |  | · | `t` |
+| `y` | řada | 207° | `171` | `c` | `okeey` |  | · | `otodal` |
+| `y` | řada | 291° | `171` | `c` | `sher` |  | `v` | · |
+| `y` | 3. prstenec | 98° | `s` | `chedaiin` | `s` `y` | `t` `r` |  | `o` |
+| `y` | 4. prstenec | 32° | `s` | `l` | `defo` | `y` `c` | · |  |
+| `y` | 4. prstenec | 153° | `d` | `dar` | `pchchy` | `r` `v` | · |  |
+| `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
+| `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
+| `o` | 1. prstenec | 252° | `d` | `l` |  | `m` `p` | `daiin` | `oteeody` |
+| `o` | 1. prstenec | 282° | `dydas` | `k` |  | `170` `171` | `daro` | `s` `l` |
+| `o` | řada | 309° | `172` | `l` | `v` |  | `daiin` | `v` |
+| `o` | řada | 47° | `172` | `l` | `rkedam` |  | · | `k` |
+| `o` | řada | 136° | `172` | `l` | `dkals` |  | `eeety` | `s` |
+| `o` | řada | 221° | `172` | `l` | · |  | · | `otodal` |
+| `o` | 3. prstenec | 357° | `shes` | `d` | `d` | `169v` |  | `d` |
+| `o` | 3. prstenec | 28° | `l` | `lkeeol` | `okey` | `y` |  | `s` |
+| `o` | 4. prstenec | 301° | `l` | `v` | `saiin` | `172` | · |  |
+| `o` | 4. prstenec | 99° | `ar` | `r` | `s` `y` | `r` | `y` |  |
+
+### `qotesy`, znaky `d` `s` `f`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `d` | 1. prstenec | 355° | `o` | `soefchees` |  | `169v` | `o` | `d` |
+| `d` | 1. prstenec | 249° | `okal` | `o` |  | `m` | `daiin` | `oteeody` |
+| `d` | řada | 319° | `l` | `r` | `saly` |  | `otey` | `l` |
+| `d` | řada | 57° | `l` | `r` | `sh` |  | `dkedar` | `x` |
+| `d` | řada | 146° | `l` | `r` | `oty` |  | `x` | `d` |
+| `d` | řada | 227° | `l` | `r` | `qokar` |  | `dal` | · |
+| `d` | 3. prstenec | 3° | `o` | `okeeod` | `soefchees` | `t` |  | `170` |
+| `d` | 4. prstenec | 355° | `aiin` | `170` | `o` `d` | `169v` | `o` |  |
+| `d` | 4. prstenec | 146° | `s` | `y` | `oty` | `d` | `x` |  |
+| `s` | 1. prstenec | 98° | `yty` | `y` |  | `t` `r` | `y` | `o` |
+| `s` | 3. prstenec | 92° | `aros` | `y` | `yty` | `169v` `t` |  | `ar` |
+| `s` | 4. prstenec | 24° | `f` | `y` | `okey` | `171` | `l` `o` |  |
+| `s` | 4. prstenec | 137° | `l` | `d` | `dkals` | `o` `l` | `eeety` |  |
+| `s` | 4. prstenec | 282° | `x` | `l` | `o` | `170` `171` | `daro` |  |
+| `f` | 1. prstenec | 39° | `defo` | `o` |  | `c` `172` | `lkeeol` | `l` |
+| `f` | řada | 350° | `m` | `169v` | `okees` `o` |  | `shes` | · |
+| `f` | řada | 85° | `m` | `169v` | `ddal` |  | `aros` | `171` |
+| `f` | 4. prstenec | 17° | `c` | `s` | `sos` | `170` | `okeeod` |  |
+
+### `ykaly`, znaky `c` `172`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `c` | řada | 35° | `y` | `172` | `defo` `f` |  | `lkeeol` | `y` `l` |
+| `c` | řada | 126° | `y` | `172` | `dshdy` |  | `k` | `l` |
+| `c` | řada | 211° | `y` | `172` | · |  | `kedar` | `otodal` |
+| `c` | řada | 294° | `y` | `172` | `sher` |  | `v` | · |
+| `c` | 4. prstenec | 10° | `170` | `f` | `l` `g` | `r` | `okeeod` |  |
+| `172` | řada | 42° | `c` | `o` | `f` `o` |  | `lkeeol` | `l` |
+| `172` | řada | 131° | `c` | `o` | · |  | `eeety` | `l` |
+| `172` | řada | 217° | `c` | `o` | `daram` |  | `kedar` | `otodal` |
+| `172` | řada | 299° | `c` | `o` | `saiin` |  | · | `o` |
+| `172` | 3. prstenec | 235° | `dal` | `daiin` | `okal` | `r` `v` |  | `sheky` |
+
+### `doly`, znaky `x` `t`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `x` | řada | 336° | `v` | `k` | `vs` |  | `ofchey` | · |
+| `x` | řada | 71° | `v` | `k` | `sar` |  | `yf` | `r` |
+| `x` | řada | 160° | `v` | `k` | `a` `r` |  | `deeodal` | · |
+| `x` | řada | 239° | `v` | `k` | `okal` |  | · | `sheky` |
+| `x` | 3. prstenec | 149° | `eeety` | `deeodal` | `oty` `pchchy` | `d` `r` |  | `d` |
+| `x` | 4. prstenec | 55° | `k` | `l` | `sh` | `l` `d` | `dkedar` |  |
+| `x` | 4. prstenec | 275° | `oteeody` | `s` | `dydas` | `r` `170` | `otal` |  |
+| `t` | řada | 4° | `169v` | `r` | `soefchees` |  | `d` | `170` |
+| `t` | řada | 95° | `169v` | `r` | `yty` `s` |  | `s` `y` | · |
+| `t` | řada | 186° | `169v` | `r` | `karody` |  | `tchor` | `teodar` |
+| `t` | řada | 267° | `169v` | `r` | `shkeal` |  | · | `oteeody` |
+| `t` | 4. prstenec | 122° | `a` | `l` | · | `y` | · |  |
+
+### `saiin`, znaky `o` `195` `l`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
+| `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
+| `o` | 1. prstenec | 252° | `d` | `l` |  | `m` `p` | `daiin` | `oteeody` |
+| `o` | 1. prstenec | 282° | `dydas` | `k` |  | `170` `171` | `daro` | `s` `l` |
+| `o` | řada | 309° | `172` | `l` | `v` |  | `daiin` | `v` |
+| `o` | řada | 47° | `172` | `l` | `rkedam` |  | · | `k` |
+| `o` | řada | 136° | `172` | `l` | `dkals` |  | `eeety` | `s` |
+| `o` | řada | 221° | `172` | `l` | · |  | · | `otodal` |
+| `o` | 3. prstenec | 357° | `shes` | `d` | `d` | `169v` |  | `d` |
+| `o` | 3. prstenec | 28° | `l` | `lkeeol` | `okey` | `y` |  | `s` |
+| `o` | 4. prstenec | 301° | `l` | `v` | `saiin` | `172` | · |  |
+| `o` | 4. prstenec | 99° | `ar` | `r` | `s` `y` | `r` | `y` |  |
+| `l` | 1. prstenec | 10° | `soefchees` | `g` |  | `r` | `okeeod` | `c` |
+| `l` | 1. prstenec | 256° | `o` | `shkeal` |  | `p` | · | `oteeody` |
+| `l` | řada | 314° | `o` | `d` | `saly` |  | `daiin` | `l` |
+| `l` | řada | 52° | `o` | `d` | `rkedam` |  | `dkedar` | `x` |
+| `l` | řada | 141° | `o` | `d` | `dkals` |  | `eeety` | `s` |
+| `l` | řada | 223° | `o` | `d` | `qokar` |  | `dal` | `otodal` |
+| `l` | 3. prstenec | 24° | `okeeod` | `o` | `okey` | `171` |  | `s` |
+| `l` | 4. prstenec | 315° | `v` | `r` | `saly` | `l` `d` | · |  |
+| `l` | 4. prstenec | 38° | `y` | `k` | `f` `o` | `c` `172` | `lkeeol` |  |
+| `l` | 4. prstenec | 62° | `x` | `r` | `ofol` | `r` `v` | `dkedar` |  |
+| `l` | 4. prstenec | 128° | `t` | `s` | `dshdy` | `c` `172` | `k` |  |
+| `l` | 4. prstenec | 286° | `s` | `o` | `o` `k` | `171` | `daro` |  |
+
+### `qokal`, znaky `r` `t`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `r` | 1. prstenec | 163° | `a` | `opaiin` |  | `x` `k` | `deeodal` | `dar` |
+| `r` | 1. prstenec | 199° | `v` | `okeey` |  | `170` `171` | `sh` | · |
+| `r` | řada | 325° | `d` | `v` | `soeos` |  | `otey` | `r` |
+| `r` | řada | 10° | `t` | `170` | `l` `g` |  | `okeeod` | `c` |
+| `r` | řada | 61° | `d` | `v` | `ofol` |  | `dkedar` | `l` |
+| `r` | řada | 100° | `t` | `170` | `s` `y` |  | `y` | `o` |
+| `r` | řada | 151° | `d` | `v` | `pchchy` |  | `x` | `y` |
+| `r` | řada | 191° | `t` | `170` | `karody` |  | `tchor` | `teodar` |
+| `r` | řada | 231° | `d` | `v` | `qokar` |  | `172` | `sheky` |
+| `r` | řada | 273° | `t` | `170` | `dydas` |  | `otal` | `x` |
+| `r` | 4. prstenec | 323° | `l` | `m` | `soeos` | `r` | `otey` |  |
+| `r` | 4. prstenec | 70° | `l` | `171` | `sar` | `x` | `yf` |  |
+| `r` | 4. prstenec | 106° | `o` | `a` | `daiir` | `170` | `chedaiin` |  |
+| `t` | řada | 4° | `169v` | `r` | `soefchees` |  | `d` | `170` |
+| `t` | řada | 95° | `169v` | `r` | `yty` `s` |  | `s` `y` | · |
+| `t` | řada | 186° | `169v` | `r` | `karody` |  | `tchor` | `teodar` |
+| `t` | řada | 267° | `169v` | `r` | `shkeal` |  | · | `oteeody` |
+| `t` | 4. prstenec | 122° | `a` | `l` | · | `y` | · |  |
+
+### `qolsa`, znaky `o` `x` `p`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `o` | 1. prstenec | 352° | `okees` | `d` |  | `f` | `shes` | `d` |
+| `o` | 1. prstenec | 41° | `f` | `rkedam` |  | `172` | `lkeeol` | `l` |
+| `o` | 1. prstenec | 252° | `d` | `l` |  | `m` `p` | `daiin` | `oteeody` |
+| `o` | 1. prstenec | 282° | `dydas` | `k` |  | `170` `171` | `daro` | `s` `l` |
+| `o` | řada | 309° | `172` | `l` | `v` |  | `daiin` | `v` |
+| `o` | řada | 47° | `172` | `l` | `rkedam` |  | · | `k` |
+| `o` | řada | 136° | `172` | `l` | `dkals` |  | `eeety` | `s` |
+| `o` | řada | 221° | `172` | `l` | · |  | · | `otodal` |
+| `o` | 3. prstenec | 357° | `shes` | `d` | `d` | `169v` |  | `d` |
+| `o` | 3. prstenec | 28° | `l` | `lkeeol` | `okey` | `y` |  | `s` |
+| `o` | 4. prstenec | 301° | `l` | `v` | `saiin` | `172` | · |  |
+| `o` | 4. prstenec | 99° | `ar` | `r` | `s` `y` | `r` | `y` |  |
+| `x` | řada | 336° | `v` | `k` | `vs` |  | `ofchey` | · |
+| `x` | řada | 71° | `v` | `k` | `sar` |  | `yf` | `r` |
+| `x` | řada | 160° | `v` | `k` | `a` `r` |  | `deeodal` | · |
+| `x` | řada | 239° | `v` | `k` | `okal` |  | · | `sheky` |
+| `x` | 3. prstenec | 149° | `eeety` | `deeodal` | `oty` `pchchy` | `d` `r` |  | `d` |
+| `x` | 4. prstenec | 55° | `k` | `l` | `sh` | `l` `d` | `dkedar` |  |
+| `x` | 4. prstenec | 275° | `oteeody` | `s` | `dydas` | `r` `170` | `otal` |  |
+| `p` | řada | 175° | `m` | `169v` | `dal` |  | `vo` | `teodar` |
+| `p` | řada | 255° | `m` | `169v` | `o` `l` |  | · | `oteeody` |
+
+### `raral`, znaky `d`
+
+| znak | kde | úhel | vlevo | vpravo | 1. prstenec | řada | 3. prstenec | 4. prstenec |
+|---|---|---|---|---|---|---|---|---|
+| `d` | 1. prstenec | 355° | `o` | `soefchees` |  | `169v` | `o` | `d` |
+| `d` | 1. prstenec | 249° | `okal` | `o` |  | `m` | `daiin` | `oteeody` |
+| `d` | řada | 319° | `l` | `r` | `saly` |  | `otey` | `l` |
+| `d` | řada | 57° | `l` | `r` | `sh` |  | `dkedar` | `x` |
+| `d` | řada | 146° | `l` | `r` | `oty` |  | `x` | `d` |
+| `d` | řada | 227° | `l` | `r` | `qokar` |  | `dal` | · |
+| `d` | 3. prstenec | 3° | `o` | `okeeod` | `soefchees` | `t` |  | `170` |
+| `d` | 4. prstenec | 355° | `aiin` | `170` | `o` `d` | `169v` | `o` |  |
+| `d` | 4. prstenec | 146° | `s` | `y` | `oty` | `d` | `x` |  |
+

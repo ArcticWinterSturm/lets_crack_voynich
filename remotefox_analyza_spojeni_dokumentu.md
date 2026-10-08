@@ -37,6 +37,89 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií
 - **Záměna jednoho znaku druhým podle stavu:** test zasazenou záměnu u dvojic kola neviděl.
 - **Cokoli, co má stav jinde než v řádku, stránce a prvním znaku řádku.**
 
+## Hra s písmenky
+
+Jiný způsob práce než měření na téhle stránce. Zadání RemoteFox (8. 10. 2026): „co si myslím, že fakt stačí, je zkoušet brát ty slova, ty písmena a tak, a enkódovat to, dekódovat to. Prostě si zkoušet říct: ok, když vezmu tohle tady, najdu teď tohle písmeno nebo něco příbuznýho tady na tomhle kole? Je u toho nějaký slovo s pravidlama? Jsou kolem stejný dva znaky? Co když ty kola orotuju o určitý počet znaků? Jen hledat, jestli někde něco sedí, protože strašně moc toho sedět nebude a korelaci mít nebude.“ A k tomu: „cílem je prostě přijít na to, jak to mechanicky použít. Budou to nějaký hrozný pičoviny, středověký člověk, ježdění prstem nebo rotování kolečkama o jedno doprava a tak.“
+
+Tady se nic neměří a nic nerozhoduje. Sbírají se místa, kde něco sedí, a hypotézy o tom, jak by se kolo používalo rukou. Že pravidlo neplatí pro všech patnáct slov sloupce, tu nevadí.
+
+### Tahák
+
+Pro každé slovo sloupce f66r a každý znak vedle něj: kde na kole ten znak stojí sám, co má na svém prstenci vlevo a vpravo, a co stojí na stejném paprsku na ostatních prstencích. Celý tahák je ve výpisu `data/f66r_letter_play_run.txt`, dělá ho `scripts/f66r_letter_play.py`. Úhly jsou středy položek, po směru hodin; „řada“ je druhý prstenec, řada sedmnácti znaků čtyřikrát dokola.
+
+### Kde něco sedí
+
+**1. `saiin`, znaky `o 195 l`.** Čte-li se 195 jako 172, je to šev řady: konec `172`, začátek `o l`. Přesně nad ním stojí v prvním prstenci `saiin`, a hned za čárou začátku `saly`, další slovo sloupce.
+
+```
+úhel           299°-302°   309°    314°-316°
+1. prstenec    saiin     |  v      saly
+řada           172       |  o      l
+4. prstenec    o            v      l
+```
+
+**2. Tři slova na `-ary` bydlí v jednom výseku kola, 80° až 106°.**
+
+```
+úhel           82°    90°    95°   99°    106°
+1. prstenec    ddal   yty          s y
+řada           f      169    t     r      170
+3. prstenec    aros   s            y
+4. prstenec           ar           o      r
+```
+
+- `dary` má znaky `f 169`: ty stojí v řadě přímo nad `ar`.
+- `rary` a `fary` mají znaky `y o`: `o` je ve čtvrtém prstenci hned vedle `ar`, a `y` stojí nad ním v prstencích 1 i 3.
+- Nad tím `o` je v řadě `r`, nad `ar` je v řadě `f`. Tedy `r` + `ar` + `y` a `f` + `ar` + `y`.
+- Je to jediné `ar` čtvrtého prstence.
+
+**3. `dary` ještě jednou, o čtvrt kola vedle.** V první čtvrtině stojí pod `f 169` řady ve všech třech prstencích `d`, a těsně před ním v prvním prstenci `ar`.
+
+```
+úhel           340°   347°-350°   355°-357°   3°
+1. prstenec    ar     okees       o d
+řada                  f           169
+3. prstenec           shes        o           d
+4. prstenec    aiin               d
+```
+
+Stejné dva znaky řady, o čtvrtinu otočené: jednou pod nimi `d`, jednou `ar`.
+
+**4. `ykaly`, znaky `c 172`.** Pod `y c 172` řady má čtvrtý prstenec `y l k`, tři z písmen slova.
+
+```
+úhel           30°   35°-38°   42°-47°
+řada           y     c         172
+4. prstenec    y     l         k
+```
+
+**5. `doly`, znaky `x t`.** Jediné `d o l` kola je v prvním prstenci; nejbližší znak řady po směru hodin je `t` a nejbližší znak čtvrtého prstence `x`.
+
+```
+úhel           249°-256°   261°   267°   275°
+1. prstenec    d o l
+řada                       169    t
+4. prstenec                              x
+```
+
+### Kde nesedí nic
+
+- **`qor`, `qotesy`, `qolsa`, `ykeol`, `raral`:** jejich znaky jsou na kole na mnoha místech a nikde u nich nevidím kus slova.
+- **Slova na `sal-`:** `saly` samo stojí na kole celé (bod 1), ale znak `sh`, který stojí u `sals` i `saly`, je na kole jinde, na 57° v prvním a na 201° ve třetím prstenci.
+- **`qokal`, znaky `r t`:** `t r` jsou v řadě sousedé, ale `qokar` a `okal` stojí v prvním prstenci nad jinou částí řady (`d r v x`, 222° až 240°).
+
+### Hypotézy
+
+Jak by to středověký člověk dělal rukou. Každá je jen nápad k vyzkoušení na dalších slovech; připisují se sem.
+
+| č. | hypotéza | kde sedí | kde ne |
+|---|---|---|---|
+| H1 | **Znaky vedle slova jsou adresa.** Najdi je vedle sebe v řadě (nebo jeden v řadě a druhý na stejném paprsku ve čtvrtém prstenci) a čti, co stojí pod nimi a nad nimi na ostatních prstencích; z toho je slovo. | `saiin`, `dary`, `rary`, `fary`; zčásti `ykaly` | slova na `qo-`, `sal-`, `ykeol`, `raral` |
+| H2 | **Čtvrt otočky mění, co pod znaky stojí.** Tytéž dva znaky řady dají v jiné čtvrtině jiný kus slova: pod `f 169` je v první čtvrtině `d`, ve druhé `ar`. Slovo `dary` by pak byly dvě polohy téhož místa řady. | `dary` | nezkoušeno jinde |
+| H3 | **Prstem po směru hodin.** Od kusu slova na kole k nejbližšímu samostatnému znaku řady a čtvrtého prstence: to jsou znaky vedle slova. | `doly` (`d o l`, pak `t` a `x`) | nezkoušeno jinde |
+
+K čemu to přihlíží: `ar`, `d`, `o` a `y` jsou na kole hojné, takže kus toho, co sedí, sedí náhodou. Plošně (přes všech patnáct slov naráz) jsem „znak je úhel“ měřila jako teorii 21 a nevyšlo nic; tahle kapitola se ptá jinak, kde to sedí a jestli z toho jde složit postup.
+
 ## Co je dané
 
 - **List:** vlevo sloupec 15 slov, vedle něj sloupec 34 znaků (jeden u každého řádku), vpravo 32 řádků textu. Obrázek se čtením a přepis jsou v [analýze kola](remotefox_analyza_kola.md#list-naproti-kolu-f66r).
@@ -342,3 +425,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **09:00** Mezery na začátku prvního prstence změřené v inkoustu: `sal` je jeden kus, `y` stojí za mezerou na hraně, jak to má přepis (`sal,y`). Dělení na `sa` `l` `y` bylo naše; jestli ho ve čtení kola vrátit, je na tobě.
 - **09:03** Mezery mezi značkami ve skupinách změřené v inkoustu (I87): stojí od sebe jako samostatné položky (27 bodů proti 7 uvnitř slov), kromě `l g` a `f o`. To je odpověď na otevřený bod od agenta k dvojicím značek. Bez recenze.
 - **09:16** Pátá nezávislá recenze (měření mezer; [soubor](docs/pozorovani/spojeni_recenze_5.md)). „`sal` je jeden kus“ neplatí: 9 bodů byla vzdálenost ke špičce tahu `l`, ve výšce těl písmen jsou obě mezery na stejné hraně. U značek ve skupinách neplatí výjimky `l g` a `f o`; hlavní věta je „mezi písmeny a položkami, blíž k položkám“. Opraveno. Končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.
+- **17:13** Nová kapitola [Hra s písmenky](#hra-s-pismenky) nahoře: místa, kde znaky vedle slova sloupce a kusy toho slova stojí na kole u sebe, a první tři hypotézy, jak by se to dělalo rukou. Nic se v ní neměří. Čtení začátku prvního prstence je od dneška `saly` (rozhodnutí RemoteFox, zapsala jiná relace).

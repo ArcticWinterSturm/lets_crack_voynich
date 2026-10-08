@@ -4,6 +4,7 @@ __pycache__/
 .ruff_cache/
 site/
 *.sync-conflict-*
+RELACE.md
 .syncthing.*
 data/metrics/texts/
 data/cut_cache/
