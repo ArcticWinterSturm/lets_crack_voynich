@@ -30,6 +30,11 @@ not the drawn wheel read literally: the ring of words is the rests of language B
 has the place of its rank in Caesar (an unknown syllable gets a place behind them), and only the order of the
 row of seventeen is taken from the leaf.
 
+The quarters of the row of seventeen can be shown: four black dashed lines from the hub to the edge, each in
+the middle of the gap between the last sign of one repetition of the row and the first sign of the next (the
+bounds of f57v_quarters.py, as on the page of the analysis of the wheel). They stand still: they show the
+quarters of the wheel as it is drawn, whatever is turned.
+
 The pointer is a line that can be taken by the mouse anywhere outside the wheel (the page leaves a margin
 round the wheel for that) and swung as a ring is turned. There can be more lines, each of its own colour and
 with its own column in the table under the wheel; the one nearest to the mouse is taken, and the first is the
@@ -75,6 +80,7 @@ CUTS = {"stred": (0, 505), "prstenec4": (505, 639), "prstenec3": (639, 827), "pr
 NAMES = {"prstenec1": "1. prstenec (vnější)", "prstenec2": "2. prstenec (řada sedmnácti)", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec", "stred": "střed"}
 OUTER = 1340
 OUTSIDE = f57v_drawing.OUTSIDE
+HUB = 130
 SIDE = 1240
 SCALE = SIDE / (2 * OUTER)
 RING_WORDS = 2400
@@ -127,6 +133,14 @@ function standing(key, angle, turned, gap) {
 function nearest(angles, angle) {
   const apart = angles.map(other => Math.min(norm(other - angle), norm(angle - other)));
   return apart.indexOf(Math.min(...apart));
+}
+
+function bounds() {
+  const row = data.items.prstenec2;
+  return row.filter((item, place) => place % data.row.length === 0).map((first, quarter) => {
+    const end = row[(quarter * data.row.length + row.length - 1) % row.length][2];
+    return norm(end + norm(first[1] - end) / 2);
+  });
 }
 
 function spot(radius, angle) {
@@ -234,6 +248,7 @@ PAGE = """<!doctype html>
   #wheel.text img.scan, #wheel:not(.text) img.drawn { display: none; }
   #wheel:not(.labelled) div.labels { display: none; }
   #sheet { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  #quarters line { stroke: #000; stroke-width: 2px; stroke-dasharray: 9 7; vector-effect: non-scaling-stroke; }
   #sheet polyline { fill: none; stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
   .ray { position: absolute; left: 50%; top: -3.6%; width: 2px; margin-left: -1px; height: 53.6%; opacity: 0.8; transform-origin: 50% 100%; pointer-events: none; }
   .ray::before { content: ""; position: absolute; left: -6px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: inherit; }
@@ -261,13 +276,13 @@ PAGE = """<!doctype html>
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Čar může být víc, chytí se ta, která je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
-<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
+<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label> &nbsp; <label><input id="quartered" type="checkbox" checked> čtvrtiny řady (čárkovaně)</label></p>
 <p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
  barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
  &nbsp; čáry: <button id="addRay">přidat</button> <button id="dropRay">ubrat</button></p>
 <div id="bench">
 <div id="left">
-<div id="stage"><div id="wheel" class="labelled">__LAYERS__<svg id="sheet" viewBox="-__OUTER__ -__OUTER__ __WIDTH__ __WIDTH__">__SHEETS__</svg><div id="rays"></div></div></div>
+<div id="stage"><div id="wheel" class="labelled">__LAYERS__<svg id="sheet" viewBox="-__OUTER__ -__OUTER__ __WIDTH__ __WIDTH__"><g id="quarters"></g>__SHEETS__</svg><div id="rays"></div></div></div>
 <details><summary>co stojí na čarách a krokování prstenců</summary><div id="under"><table id="controls"></table></div></details>
 <p><button id="reset">prstence zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
 </div>
@@ -314,8 +329,12 @@ const ray = document.getElementById("ray");
 const controls = document.getElementById("controls");
 const notes = document.getElementById("notes");
 const out = document.getElementById("out");
+const quarters = document.getElementById("quarters");
+const quartered = document.getElementById("quartered");
 let rows = [];
 notes.value = kept.notes || "";
+quartered.checked = kept.quartered !== false;
+quarters.innerHTML = bounds().map(bound => `<line x1="${spot(__HUB__, bound)[0]}" y1="${spot(__HUB__, bound)[1]}" x2="${spot(__OUTER__, bound)[0]}" y2="${spot(__OUTER__, bound)[1]}"/>`).join("");
 
 function layOut() {
   document.getElementById("rays").innerHTML = rays.map((angle, index) => `<div class="ray" id="ray-${index}" style="background: ${inks[index % inks.length]}"></div>`).join("");
@@ -345,6 +364,7 @@ function draw() {
     document.getElementById(`at-${index}`).textContent = `${angle.toFixed(1)}°`;
   });
   ray.value = rays[0];
+  quarters.style.display = quartered.checked ? "" : "none";
   for (const key of ["sheet", ...Object.keys(names)]) {
     const layer = document.getElementById(`on-${key}`);
     layer.setAttribute("transform", `rotate(${turn[key] || 0})`);
@@ -355,7 +375,7 @@ function draw() {
 }
 
 function keep() {
-  localStorage.setItem("f57v_kolo", JSON.stringify({turn, rays, strokes, notes: notes.value}));
+  localStorage.setItem("f57v_kolo", JSON.stringify({turn, rays, strokes, notes: notes.value, quartered: quartered.checked}));
 }
 
 function readOut() {
@@ -453,6 +473,7 @@ document.getElementById("leafScan").addEventListener("change", event => {
   picture.src = "__LEAF_PICTURE__";
   picture.hidden = !event.target.checked;
 });
+quartered.addEventListener("change", draw);
 ray.addEventListener("input", () => { rays[0] = Number(ray.value); draw(); });
 window.addEventListener("pagehide", keep);
 for (const id of ["voynich", "mode", "from"]) document.getElementById(id).addEventListener("input", readOut);
@@ -485,7 +506,7 @@ def main() -> None:
     page = PAGE.replace("__LAYERS__", layers).replace("__CORE__", core).replace("__NAMES__", json.dumps(NAMES, ensure_ascii=False))
     page = page.replace("__CUTS__", json.dumps(CUTS)).replace("__OUTER__", str(OUTER)).replace("__SENTENCE__", SENTENCE)
     page = page.replace("__VOYNICH__", next(iter(samples().values())))
-    page = page.replace("__WIDTH__", str(2 * OUTER)).replace("__SHEETS__", "".join(f'<g id="on-{name}"></g>' for name in (*CUTS, "sheet")))
+    page = page.replace("__WIDTH__", str(2 * OUTER)).replace("__HUB__", str(HUB)).replace("__SHEETS__", "".join(f'<g id="on-{name}"></g>' for name in (*CUTS, "sheet")))
     page = page.replace("__LEAF__", leaf_rows()).replace("__LEAF_PICTURE__", LEAF_PICTURE)
     page = page.replace("__WORD_INK__", WORD_INK).replace("__MARKED_INK__", MARKED_INK).replace("__NUMBERED__", reading.NUMBERED)
     (FOLDER / "index.html").write_text(page)
@@ -725,6 +746,7 @@ def try_core(core: str) -> None:
     assert engine.eval('data.items.prstenec2.filter(item => item[0] === "c").length') == 4
     assert engine.eval("nearest([305, 35, 125], 350)") == 0
     assert engine.eval("nearest([305, 35, 125], 5)") == 1
+    assert engine.eval('bounds().map(bound => bound.toFixed(1)).join(" ")') == "304.3 44.7 134.1 219.1"
     assert engine.eval('spot(1000, 90).join(" ")') == "1000 0"
     assert engine.eval('spot(1000, 180).join(" ")') == "0 1000"
     for second in ("dealt", "rule", "none"):
