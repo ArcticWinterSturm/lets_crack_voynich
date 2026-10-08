@@ -59,7 +59,7 @@ Pravidelnosti k vyzkoušení (kódy jsou řádky `docs/FAKTA.md`):
 5. **Kolo jako tabulka 17 × 4:** znak řady dá, co pod ním stojí, čtvrtina je stav. `doly` vyjde celé ze znaků `t` a `x`, `dary` až na koncovku ze `169` ([Přepisovací pravidla](#prepisovaci-pravidla)).
 6. **List f66r:** v osmi slovech z patnácti je znak přímo písmenem slova; `x` jde s `ol` ve všech třech svých slovech a jinde `ol` není; u `sals` a `saly` jsou znaky obě souhlásky kolem `al`. Nedá se `a` s `r` nebo `l` a `q`.
 7. **Rodiny slov bydlí ve výsecích:** `-ary` na 80° až 106°, `yk-` na 30° až 57°, `qo-` na 221° až 233° ([body 2, 6 a 10](#kde-neco-sedi)).
-8. **Kudy vstupuje text.** Nevím. Řada má 17 míst a latinská abeceda 17 souhlásek ([Geometrie kola](#geometrie-kola)); je to hádání.
+8. **Kudy vstupuje text.** Nevím. Řada má 17 míst a latinská abeceda 17 souhlásek ([Geometrie kola](#geometrie-kola)); je to hádání. Dvanácté místo řady není `r` (RemoteFox); podle tvaru nejspíš `s`, a pak je různých znaků sedmnáct.
 
 Co už nevyšlo a nemá smysl opakovat stejně: znaky jako nastavení kola a slovo na jednom paprsku; převod řádku písmeno po písmenu přes čtvrtý prstenec; znak řádku jako výběr položek kola v řádku ([Řádky listu přes kolo](#radky-listu-pres-kolo)); poloha, do které by kolo zapadlo ([Co ukázalo točení](#co-ukazalo-toceni)).
 
@@ -269,7 +269,11 @@ Co je na kole vidět (obrázek dělá `scripts/f57v_geometry_figure.py`, výpis 
 Moje hádání, ne pozorování:
 
 - První řádek odstavce píše `p` nebo `f` tam, kde ostatní řádky píšou `k` nebo `t`. Na kole by to bylo „vezmi znak z osy místo jednoho z jeho dvou protějšků“. To by bylo místo, kde přechod stavu dává smysl a je v textu vidět.
-- **Kudy vstupuje text.** Nevím. Převod jde jen směrem z řady dovnitř (jen na prstencích jsou písmena textu), takže vstup by byla řada. Latinská abeceda o 23 písmenech má 17 souhlásek (`b c d f g h k l m n p q r s t x z`) a řada má 17 míst; samohlásku by pak vybíralo něco, co má čtyři nebo pět hodnot, třeba čtvrtina. `aqua` by bylo `a`, pak `q` v té čtvrtině, která patří `u`, a `a`. Proti tomu: `r` stojí v řadě dvakrát, různých znaků je šestnáct.
+- **Kudy vstupuje text.** Nevím. Převod jde jen směrem z řady dovnitř (jen na prstencích jsou písmena textu), takže vstup by byla řada. Latinská abeceda o 23 písmenech má 17 souhlásek (`b c d f g h k l m n p q r s t x z`) a řada má 17 míst; samohlásku by pak vybíralo něco, co má čtyři nebo pět hodnot, třeba čtvrtina. `aqua` by bylo `a`, pak `q` v té čtvrtině, která patří `u`, a `a`. Proti tomu: samohlásek je pět a čtvrtiny čtyři.
+
+**Dvanácté místo řady není `r`.** Přepis čte `r` na čtvrtém i na dvanáctém místě řady, obojí bez pochybnosti. RemoteFox k dvanáctému místu (hned za `t`): „to není `r` … rozhodně ne `r`“. Na skenu má čtvrté místo háček na nožce, která jde rovně dolů nebo mírně doleva. Dvanácté má pod háčkem dlouhý šikmý tah doleva, ve druhé a třetí čtvrtině se zřetelnou patkou, takže vypadá jako `2`. Podle mě má nejblíž k tomu, co se na čtvrtém a třetím prstenci čte `s` (spodní řada obrázku); jisté to není, přepis sám na čtvrtém prstenci třikrát váhá mezi `s` a `r`. Ať je to `s` nebo jiný znak, řada má sedmnáct různých znaků; čteno jako `s` je protějšek `x` přes osu `s`, ne `r`, a znak `s` z listu f66r (u `sals` a `qotesy`) je znak řady. Čtení ve zdroji jsem neměnila, to je rozhodnutí RemoteFox.
+
+![Čtvrté a dvanácté místo řady kola f57v ve všech čtyřech čtvrtinách, vyříznuté ze skenu](images/teorie/f57v_rada_dve_r.jpg)
 
 ### Tahák
 
@@ -728,3 +732,5 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **20:07** [Je kolo tabulka švu?](#je-kolo-tabulka-svu) Tvrzení RemoteFox: šev je stopa ne úplně deterministické tabulky a tou tabulkou je kolo. Čtyři nejsilnější švy textu stojí na kole jako sousedé a jde to jen po obvodu po směru hodin (14 silných a 11 proti z 92; proti směru 6 a 24, po paprsku 4 a 23). Chybí `q-` a `ch-`: nejčastější šev `y` → `q` na kole není. Pohled, ne test.
 - **20:11** K oddílu o švu obrázek (chtěl RemoteFox: „ukaž to graficky na tom kole na examplech“): sousední položky kola, které jsou silný šev textu, barevně na skenu, s příkladem dvou slov z textu ke každému.
 - **22:24** Nahoře [Zadání pro další model](#zadani-pro-dalsi-model): co se hledá, jak u toho myslet slovy RemoteFox, co jsem dělala špatně, metoda (pravidelnost ze statistiky hledat na kole) a osm podezření. V kapitole nový oddíl [Geometrie kola](#geometrie-kola) s obrázkem: čtvrtiny, osa na devátém místě (`f` nebo `p`), protějšky `k` a `t`, `d` a `y`, paprsky středu psané od středu ven.
+- **22:33** Otázka RemoteFox „kde stojí 2× `r`?“: na čtvrtém a dvanáctém místě řady, a na skenu to nevypadá jako stejný znak (rovná nožka proti tahu doleva s patkou). Výřez je v oddílu [Geometrie kola](#geometrie-kola).
+- **22:35** RemoteFox k dvanáctému místu řady: „to není `r`“. Souhlasí to s výřezem; nejblíž má k `s` třetího a čtvrtého prstence. Odstavec v [Geometrii kola](#geometrie-kola) přepsán, do obrázku přidáno srovnání. Čtení ve zdroji neměněno.
