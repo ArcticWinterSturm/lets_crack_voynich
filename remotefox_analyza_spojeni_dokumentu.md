@@ -27,7 +27,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** 0,485 proti 0,492 při rozdání řádků. Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,2 %); [níž](#teorie-9-a-10-odstavce-listu) |
 | 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | běží (agent) |
 | 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | běží (agent) |
-| 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | dělám |
+| 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73 |
 
 ## Teorie 1: co znak dělá s řádky
 
@@ -153,3 +153,4 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **05:35** Teorie 1 je zpět: tabulka „znak → co se stane“ nevychází, řádky téhož znaku si jsou na f66r spíš méně podobné. Zapsáno jako I72. Běží už jen agent na teorii 2.
 - **05:38** Odstavce listu: číslované znaky jsou druhé znaky odstavců na `t`, řádky na `sair` jsou druhé řádky odstavců; „tatáž věta po odstavcích“ nevyšla. Teorie 9 a 10.
 - **05:40** Druhé kolo: dva další agenti (dvojice značek v textu téhož písaře; přechody písaře položené vedle kola), čtvrtiny a nápisy středu dělám sama. Agent na teorii 2 (šev jako pootočení) ještě běží.
+- **05:43** Čtvrtiny kola a nápisy středu (teorie 13, hypotéza 8): nic nad počet zkoušených rysů. Zapsáno jako I73.

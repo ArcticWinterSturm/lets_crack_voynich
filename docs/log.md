@@ -4088,3 +4088,12 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - kontrola: plné pravidlo u znaku se čtyřmi řádky 97 až 100 %, v polovině slov 24 až 74 %; znak přidaný před čtvrtinu slov 100 %; znak s jedním řádkem nikdy; prázdné běhy 1 až 8 %.
 - první běh: jedna míra řadila pozorovanou tabulku nefér, prázdné běhy „viděly pravidlo“ v 65 % a 38 %; opraveno, výpis uložen jako `_run_first.txt`.
 - → tabulka „znak → co se stane“ nevychází; rychlý počet „11 proti 23“ se potvrdil jako 16 proti 27,7, ale stojí na zarovnání z I70.
+
+### Čtvrtiny kola a nápisy středu (`scripts/f57v_quarter_words.py`, `data/f57v_quarter_words_run.txt`; FAKTA I73; hlavní relace)
+
+- 119 položek prstenců 1, 3 a 4 po čtvrtinách (55 slov, 64 značek); sedm rysů, nerovnost tabulky proti 5 000 rozdáním uvnitř prstenců.
+- slovo nebo značka 5,2 (rozdání 3,0; 15,6 %); první glyf 48,5 (40,8; 8,4 %); poslední glyf 28,5 (26,7; 34,8 %); začátek 15,3 (15,7; 48,8 %); koncovka 50,8 (38,1; 3,7 %); délka 3,0 (6,7; 84,4 %); znak značky 66,1 (70,8; 73,1 %).
+- nejvíc vybočuje první čtvrtina: slova bez koncovky 8 z 12 (čekáno 3,1), začíná na `s` 4 ze 6, končí na `s` 5 z 8.
+- nápisy po kruhu, podoba: `otodaram`–`olkeedal` 0,25, `oparairdly`–`otardaly` 0,50 (součet protějších 0,75; jiná spárování 0,68 a 0,57); po paprsku protější 0,51 (jiná 0,60 a 0,11).
+- nápis proti slovům svých čtvrtin a zbylých dvou: svým podobnější 3 z 8.
+- → hypotéza 8 změřena, nic.

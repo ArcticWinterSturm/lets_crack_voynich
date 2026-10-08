@@ -344,6 +344,7 @@ Podle témat. U každého výsledku stojí kontrola nebo mez testu, kód řádku
 | Je na začátku prstenců nakreslená čára? | Ano: tři tahy v prstencích 1, 2 a 3 na jedné přímce, která míjí střed o 179 bodů a běží směrem 135,9°. Na ostatních hranicích čtvrtin nic. | konce tahů odečtené okem na půl stupně; tři krátké tahy | I62 | [zápis](#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin) |
 | Jsou prstence 1 a 3 jeden text čtený od třetího? | Spoj drží (`v` a `v`, `saiin` a `daiin`; jediný z 1 643 začátků). Pořadí nerozhodnuto. „Nevešel se“ ne: třetí prstenec končí mezerou 10,1°, písmo se nezužuje. | jeden list, dvojice viděné před počítáním; bez recenze | I67 | [zápis](#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho) |
 | Jdou sloupce f66r po některém prstenci kola? | Nejlíp sloupec slov po čtvrtém prstenci proti směru hodin: 8 z 15 (0,03 %). Kalibrace: stejně vzácné na 4,3 % náhodných listů; při jednom čtení dvou háčků stejného tvaru 7 z 15 (0,5 až 0,8 %). | na úrovni náhody; jeden list | I70 | [zápis](#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola) |
+| Liší se čtvrtiny kola a jdou nápisy středu se čtvrtinami? | Ne víc, než unese počet rysů: nejvzácnější koncovka slova (3,7 % ze sedmi rysů; první čtvrtina, slova na `s`). Nápisy svým čtvrtinám podobnější 3 z 8. | 55 slov, 8 nápisů; bez kontroly | I73 | [zápis](#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji) |
 | Co stojí ve sloupci znaků f66r? | Značky prstenců 1 a 3: `sh`, 169, 172. `169v` jsou dva znaky; ve 3. prstenci stojí `v` a smyčka ze 169 (přepis `vo`). | čtení drobných tvarů z výřezů; rychlé počty bez výpisu | I71 | [zápis](#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je) |
 
 Obrázek, který staví znaky sloupce vedle téhož místa kruhu, je u zápisu [Je sloupec na f49v táž řada jako kruh](#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r).
@@ -1492,6 +1493,56 @@ Fyzicky (z hlaviček přepisu): f57 a f66 jsou vnější arch složky H; f49, kd
 Meze: čtení tvarů je z výřezů skenu a u 169 na listu a u smyčky ve třetím prstenci jde o znaky velké pár bodů. Rychlé počty nemají výpis.
 
 **Soubory:** `images/teorie/f57v_f66r_znak_169.jpg` (`scripts/f66r_wheel_match.py`), `images/teorie/f66r_sken_s_prepisem.jpg`, `data/f66r_sloupce.tsv`, FAKTA I71
+
+#### Liší se čtvrtiny kola, a jdou nápisy středu se čtvrtinami, které spojují?
+
+Hypotéza 8 RemoteFox ze [stránky analýzy](remotefox_analyza_kola.md#hypotezy-k-overeni): „zkusit podrtit nějakou statistikou ty slova v grafu přechodů uprostřed nebo celkově ty kvadranty ideálně.“ Čtvrtina je jedno opakování řady; každá položka prstenců 1, 3 a 4 patří do čtvrtiny, ve které má střed. Sedm rysů položek proti čtvrtinám (nula: položky každého prstence rozdané znovu mezi jeho místa), a osm nápisů středu, jak je RemoteFox čte v přechodovém grafu.
+
+**Výsledek:** **slabé: čtvrtiny se v ničem neliší víc, než unese sedm zkoušených rysů, a nápisy středu se slovům svých čtvrtin nepodobají víc než slovům cizích. Bez kontroly se známou odpovědí; na 55 slovech a osmi nápisech by slabší pravidlo vidět nebylo.**
+
+| prstenec | čtvrtina | slova | značky |
+|---|---|---|---|
+| 1 | 1 | `sa` `soeos` `okees` `soefchees` `sos` `okey` `defo` | `v` `l` `y` `vs` `ar` `o` `d` `l` `g` `f` `o` |
+| 1 | 2 | `rkedam` `ofol` `sar` `ddal` `yty` `daiir` `otey` `dshdy` | `sh` `s` `y` |
+| 1 | 3 | `dkals` `oty` `pchchy` `opaiin` `dal` `karody` `okeey` `daram` | `a` `r` `v` `r` |
+| 1 | 4 | `qokar` `okal` `okal` `shkeal` `dydas` `sher` `saiin` | `d` `o` `l` `o` `k` |
+| 3 | 1 | `daiin` `otey` `ofchey` `shes` `okeeod` `lkeeol` | `o` `d` `l` `o` |
+| 3 | 2 | `dkedar` `aros` `chedaiin` | `yf` `s` `y` `k` |
+| 3 | 3 | `eeety` `deeodal` `tchor` `kedar` | `x` `vo` `sh` |
+| 3 | 4 | `dal` `daiin` `aiin` `otal` `daro` | `172` `v` |
+| 4 | 1 | `aiin` | `v` `l` `r` `m` `d` `170` `c` `f` `s` `y` `l` |
+| 4 | 2 | `ar` | `k` `x` `l` `r` `171` `o` `r` `a` `t` `l` |
+| 4 | 3 | `dar` `teodar` `otodal` | `s` `d` `y` |
+| 4 | 4 | `sheky` `oteeody` | `o` `x` `s` `l` |
+
+| rys | položek | nerovnost tabulky | při novém rozdání v průměru | stejně nebo víc | nejvíc vybočuje |
+|---|---|---|---|---|---|
+| slovo, nebo značka | 119 | 5,2 | 3,0 | 15,6 % | `značka` ve 1. čtvrtině: 26 z 64 (čekáno 21,5) |
+| první glyf slova | 55 | 48,5 | 40,8 | 8,4 % | `s` ve 1. čtvrtině: 4 z 6 (čekáno 1,5) |
+| poslední glyf slova | 55 | 28,5 | 26,7 | 34,8 % | `s` ve 1. čtvrtině: 5 z 8 (čekáno 2,0) |
+| začátek slova | 55 | 15,3 | 15,7 | 48,8 % | `s` ve 1. čtvrtině: 4 z 6 (čekáno 1,5) |
+| koncovka slova | 55 | 50,8 | 38,1 | 3,7 % | `-` ve 1. čtvrtině: 8 z 12 (čekáno 3,1) |
+| délka slova | 55 | 3,0 | 6,7 | 84,4 % | `4 až 5` ve 4. čtvrtině: 10 z 31 (čekáno 7,9) |
+| který znak je značka | 64 | 66,1 | 70,8 | 73,1 % | `o` ve 4. čtvrtině: 3 z 8 (čekáno 1,4) |
+
+- **Vybočuje jen první čtvrtina:** slova bez koncovky (8 z 12) a slova na `s` (začíná 4 ze 6, končí 5 z 8): `soeos`, `okees`, `soefchees`, `sos`, `shes`. Koncovka vyjde ve 3,7 %, po vynásobení sedmi rysy 26 %. Potvrzuje to rychlý počet ze 6. 10. (22 až 32 %).
+- **Protější nápisy psané po kruhu jsou si ze tří možných spárování nejpodobnější** (`otodaram` s `olkeedal`, `oparairdly` s `otardaly`; 0,75 proti 0,68 a 0,57), u nápisů po paprsku je protější spárování prostřední. Tři možnosti, takže to neříká skoro nic.
+- **Svým čtvrtinám je podobnější 3 nápisů z 8** (86 %).
+
+| nápis | spojuje čtvrtiny | podoba se slovy těch dvou čtvrtin | podoba se slovy zbylých dvou |
+|---|---|---|---|
+| `otodaram` | 1 a 2 | 0,31 | 0,50 |
+| `oparairdly` | 2 a 3 | 0,30 | 0,25 |
+| `olkeedal` | 3 a 4 | 0,50 | 0,56 |
+| `otardaly` | 4 a 1 | 0,44 | 0,50 |
+| `arkaldy` | 1 a 3 | 0,36 | 0,36 |
+| `aralarar` | 2 a 4 | 0,25 | 0,25 |
+| `okeely` | 3 a 1 | 0,75 | 0,54 |
+| `ocfhorokear` | 4 a 2 | 0,39 | 0,33 |
+
+Meze: 55 slov, 64 značek a osm nápisů na jednom listu; které čtvrtiny nápis spojuje, je čtení RemoteFox, ne měření. Bez recenze.
+
+**Soubory:** `scripts/f57v_quarter_words.py`, `data/f57v_quarter_words_run.txt`, FAKTA I73
 
 ### Pokusy o textu vedle značek
 
