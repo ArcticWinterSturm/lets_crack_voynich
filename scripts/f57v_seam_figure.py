@@ -3,12 +3,13 @@ A picture of the seams of the text that stand on the wheel of f57v side by side 
 písmenky" of remotefox_analyza_spojeni_dokumentu.md, section "Je kolo tabulka švu?"; RemoteFox, 8. 10.
 2026: "then make it as an illustration, just show it graphically on that wheel on examples")
 
-Drawn     The scan of the wheel; over it every two items standing side by side on a ring, read clockwise,
+Drawn     The scan of the wheel with our reading written over every item (theory_page_figures.overlaid,
+          the picture RemoteFox asked to be used: "use the picture that has the transliterations in it");
+          on it, under the readings, every two items standing side by side on a ring, read clockwise,
           whose last and first glyph are a seam of the text at least STRONG times as common as chance gives
           (f57v_seam_on_wheel.Seam, the text of language B as written). A kind of seam has one colour; the
-          band of the ring is coloured from the start of the first item to the end of the second, an
-          arrow points clockwise over the gap between them, and the two items are written beside it in
-          Latin letters.
+          ink of the ring is coloured from the start of the first item to the end of the second and an
+          arrow inside the ring points clockwise over the gap between them.
 Beside    For every kind of seam: how many times more common than chance it is in the text, the items of the
           wheel, and an example of two words side by side on a line (from f66r where there is one, else the
           first in the text of language B). Under it the two commonest seams that do not stand on the wheel.
@@ -34,20 +35,17 @@ from PIL import Image
 from PIL import ImageDraw
 from PIL import ImageFont
 
-REACH = 1300
-SIDE = 1500
-PANEL = 760
-BANDS = {"prstenec4": (522, 632), "prstenec3": (662, 815), "prstenec2": (852, 1008), "prstenec1": (1068, 1188)}
+PANEL = 900
+MARGIN = 20
+HEAD = 22
 INKS = ("#d81b60", "#1e88e5", "#43a047", "#fb8c00", "#8e24aa", "#00897b", "#6d4c41", "#c0ca33")
-FILL = 95
-TAG_OUT = 62
-HEAD = 17
 MISSING = (("y", "q"), ("n", "ch"))
 LEAF = "f66r"
 
 
 def main() -> None:
-    wheel = virtual.Wheel(reading.joined(turntable.ring_items()))
+    items = reading.joined(turntable.ring_items())
+    wheel = virtual.Wheel(items)
     seam = on_wheel.Seam(metrics.STACKS["written"], on_wheel.TEXTS["podoba B"])
 
     found: dict[tuple[str, str], list[tuple[str, virtual.Standing, virtual.Standing]]] = {}
@@ -63,84 +61,73 @@ def main() -> None:
     kinds = sorted(found, key=lambda kind: -seam.times(*kind))
     inks = {kind: INKS[place % len(INKS)] for place, kind in enumerate(kinds)}
 
+    shapes = []
+    for kind in kinds:
+        for name, one, other in found[kind]:
+            inner, outer = figures.RING_INK[name]
+            shapes.append(f'<polygon points="{said(band(one.start, other.end, inner - MARGIN, outer + MARGIN))}" fill="{inks[kind]}" fill-opacity="0.4" stroke="{inks[kind]}" stroke-width="4"/>')
+            shapes.append(f'<polygon points="{said(arrow((one.end + (other.start - one.end) % 360 / 2) % 360, inner - MARGIN - HEAD))}" fill="{inks[kind]}"/>')
+
     scan = Image.open(turntable.SCAN).convert("RGB")
     cx, cy = turntable.CENTRE
-    square = scan.crop((cx - REACH, cy - REACH, cx + REACH, cy + REACH)).resize((SIDE, SIDE), Image.LANCZOS).convert("RGBA")
-    veil = Image.new("RGBA", square.size, (0, 0, 0, 0))
-    pen = ImageDraw.Draw(veil)
-    scale = SIDE / (2 * REACH)
-    for kind in kinds:
-        for name, one, other in found[kind]:
-            inner, outer = BANDS[name]
-            pen.polygon(band(one.start, other.end, inner * scale, outer * scale), fill=tint(inks[kind], FILL), outline=tint(inks[kind], 255))
-            arrow(pen, (one.end + (other.start - one.end) % 360 / 2) % 360, (outer + 26) * scale, inks[kind])
-    square = Image.alpha_composite(square, veil).convert("RGB")
-    pen = ImageDraw.Draw(square)
-    tags = ImageFont.truetype(figures.MONO, 21)
-    for kind in kinds:
-        for name, one, other in found[kind]:
-            said = f"{one.text} → {other.text}"
-            x, y = point((one.end + (other.start - one.end) % 360 / 2) % 360, (BANDS[name][1] + TAG_OUT) * scale)
-            box = pen.textbbox((x, y), said, font=tags, anchor="mm")
-            pen.rectangle((box[0] - 5, box[1] - 4, box[2] + 5, box[3] + 4), fill="white", outline=inks[kind], width=2)
-            pen.text((x, y), said, font=tags, fill=inks[kind], anchor="mm")
+    square = figures.overlaid(scan.crop((cx - turntable.OUTER, cy - turntable.OUTER, cx + turntable.OUTER, cy + turntable.OUTER)), items, shapes).convert("RGB")
 
-    sheet = Image.new("RGB", (SIDE + PANEL, SIDE), "white")
+    side = square.width
+    sheet = Image.new("RGB", (side + PANEL, side), "white")
     sheet.paste(square, (0, 0))
     pen = ImageDraw.Draw(sheet)
-    title, letters, small = ImageFont.truetype(figures.MONO, 25), ImageFont.truetype(figures.MONO, 23), ImageFont.truetype(figures.MONO, 18)
-    left, top = SIDE + 30, 40
+    title, letters, small = ImageFont.truetype(figures.MONO, 30), ImageFont.truetype(figures.MONO, 27), ImageFont.truetype(figures.MONO, 21)
+    left, top = side + 36, 48
     pen.text((left, top), "Švy textu, které na kole stojí", font=title, fill="black")
-    pen.text((left, top + 32), "vedle sebe po směru hodin", font=title, fill="black")
-    top += 100
+    pen.text((left, top + 38), "vedle sebe po směru hodin", font=title, fill="black")
+    top += 124
     print("| šev | kolikrát častěji než náhodou | na kole | příklad z textu |")
     print("|---|---|---|---|")
     for kind in kinds:
         places = list(dict.fromkeys(f"{one.text} {other.text}" for _, one, other in found[kind]))
         locus, words = example(kind)
-        pen.rectangle((left, top + 4, left + 34, top + 30), fill=inks[kind])
-        pen.text((left + 50, top), f"{kind[0]} → {kind[1]}   {czech(seam.times(*kind))}×", font=letters, fill="black")
-        pen.text((left + 50, top + 32), f"kolo: {', '.join(places)}" + (f" ({len(found[kind])}×)" if len(found[kind]) > len(places) else ""), font=small, fill="#333333")
-        pen.text((left + 50, top + 56), f"text: {words}  ({locus})", font=small, fill="#333333")
-        top += 104
+        pen.rectangle((left, top + 4, left + 40, top + 36), fill=inks[kind])
+        pen.text((left + 58, top), f"{kind[0]} → {kind[1]}   {czech(seam.times(*kind))}×", font=letters, fill="black")
+        pen.text((left + 58, top + 38), f"kolo: {', '.join(places)}" + (f" ({len(found[kind])}×)" if len(found[kind]) > len(places) else ""), font=small, fill="#333333")
+        pen.text((left + 58, top + 66), f"text: {words}  ({locus})", font=small, fill="#333333")
+        top += 124
         print(f"| {figures.code(kind[0])} → {figures.code(kind[1])} | {czech(seam.times(*kind))} | {', '.join(figures.code(place) for place in places)} ({len(found[kind])}×) | {figures.code(words)} ({locus}) |")
 
-    top += 20
+    top += 24
     pen.text((left, top), "Na kole nestojí:", font=letters, fill="black")
-    top += 36
+    top += 44
     for kind in MISSING:
         locus, words = example(kind)
         pen.text((left, top), f"{kind[0]} → {kind[1]}   {czech(seam.times(*kind))}×, {seam.pairs[kind]} dvojic", font=letters, fill="#b00000")
-        pen.text((left + 50, top + 30), f"text: {words}  ({locus})", font=small, fill="#333333")
-        top += 70
+        pen.text((left + 58, top + 36), f"text: {words}  ({locus})", font=small, fill="#333333")
+        top += 84
         print(f"| {figures.code(kind[0])} → {figures.code(kind[1])} | {czech(seam.times(*kind))} | – | {figures.code(words)} ({locus}) |")
-    sheet.save(figures.FOLDER / "f57v_svy_na_kole.jpg", quality=90)
+    sheet.save(figures.FOLDER / "f57v_svy_na_kole.jpg", quality=88)
 
 
 def band(start: float, end: float, inner: float, outer: float) -> list[tuple[float, float]]:
     """
-    The outline of the piece of a ring between two angles, in the points of the picture.
+    The outline of the piece of a ring between two angles, in the points of the scan cut round the wheel.
     """
     span = (end - start) % 360
     angles = [start + span * step / 24 for step in range(25)]
     return [point(angle, outer) for angle in angles] + [point(angle, inner) for angle in reversed(angles)]
 
 
-def arrow(pen: ImageDraw.ImageDraw, angle: float, radius: float, ink: str) -> None:
+def arrow(angle: float, radius: float) -> list[tuple[float, float]]:
     """
-    A head of an arrow pointing clockwise, outside the ring over the gap between two items.
+    The head of an arrow pointing clockwise, inside the ring under the gap between two items.
     """
-    tip = point(angle + 1.4 * 1000 / radius, radius)
-    back = [point(angle - 1.4 * 1000 / radius, radius + side) for side in (-HEAD, HEAD)]
-    pen.polygon([tip, *back], fill=tint(ink, 255))
+    reach = math.degrees(HEAD / radius)
+    return [point(angle + reach, radius), point(angle - reach, radius - HEAD), point(angle - reach, radius + HEAD)]
 
 
 def point(angle: float, radius: float) -> tuple[float, float]:
-    return SIDE / 2 + radius * math.sin(math.radians(angle)), SIDE / 2 - radius * math.cos(math.radians(angle))
+    return turntable.OUTER + radius * math.sin(math.radians(angle)), turntable.OUTER - radius * math.cos(math.radians(angle))
 
 
-def tint(ink: str, alpha: int) -> tuple[int, int, int, int]:
-    return int(ink[1:3], 16), int(ink[3:5], 16), int(ink[5:7], 16), alpha
+def said(points: list[tuple[float, float]]) -> str:
+    return " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
 
 
 def example(kind: tuple[str, str]) -> tuple[str, str]:

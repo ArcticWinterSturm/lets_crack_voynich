@@ -152,7 +152,7 @@ Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jd
 
 ![Kolo f57v s vyznačenými sousedními položkami, které jsou silný šev textu](images/teorie/f57v_svy_na_kole.jpg)
 
-Barevný pás jsou dvě položky vedle sebe, šipka ukazuje směr čtení, vpravo je k té barvě šev s příkladem dvou slov z textu. Tři slova, na kterých jsem šev ukazovala (`dol kchody qokeody`, řádek 57 listu f66r): první šev, `l` → `k`, je na kole fialově dvakrát; druhý, `y` → `q`, na kole není.
+Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou dvě položky vedle sebe, šipka uvnitř prstence ukazuje směr čtení, vpravo je k té barvě šev s příkladem dvou slov z textu. Tři slova, na kterých jsem šev ukazovala (`dol kchody qokeody`, řádek 57 listu f66r): první šev, `l` → `k`, je na kole fialově dvakrát; druhý, `y` → `q`, na kole není.
 
 **Čte se to po obvodu po směru hodin, ne jinak.** Ze 92 dvojic sousedních položek po směru hodin je 14 silných švů (aspoň dvakrát častějších než náhodou) a 11 jde proti (nejvýš polovina). Proti směru hodin je to 6 silných a 24 proti, po paprsku ven 4 a 23, po paprsku dovnitř 3 a 20. Stejně to vyjde ve všech šesti podobách textu a i proti textu ruky 1, která kolo psala (6 silných a 7 proti po směru hodin, 2 a 19 proti směru). Kdyby kolo byla tabulka, jezdilo by se po ní prstem po směru hodin.
 
