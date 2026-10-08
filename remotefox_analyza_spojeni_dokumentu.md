@@ -25,7 +25,7 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 8 | **Řádky nesou části slova sloupce, u kterého stojí:** jeho prostředek (`ar`, `al`, `ol`, `or`), první nebo poslední glyf, nebo kus slova. | Šest měr přes všech 266 slov řádků; proti slovům sloupce rozdaným znovu mezi bloky. Nestojí na zarovnání s kolem. | **ne:** prostředek 25 proti 25,5, stejný začátek 24 proti 19,9 (24 %), kus tří glyfů 10 proti 9,5; stejný konec je spíš vzácnější (70 proti 82,2; 7 %). Rychlý počet. |
 | 9 | **Číslovaný znak je druhý znak odstavce.** Na f66r stojí 169 i 172 u druhého řádku odstavce, a to u těch dvou odstavců, které začínají na `t` (`tocpheey`, `todeeey`); zbylé tři začínají na `p`. Před oběma stojí soused z řady (`f`, `c`), za oběma `x`. | Polohy v odstavcích na f66r a na f49v. | **sedí, na třech případech:** f66r 2 ze 2 (náhodou asi 2 %, s odstavci na `t` 0,2 %), na f49v je jedinečný znak 164 taky druhý znak odstavce; [níž](#teorie-9-a-10-odstavce-listu) |
 | 10 | **Odstavce listu jsou tatáž věta v různých podobách** (první řádek proti prvnímu, druhý proti druhému). | Podoba stejnolehlých řádků dvou odstavců proti všem dvojicím řádků listu. | **ne:** 0,485 proti 0,492 při rozdání řádků. Drží jen jedno: tři řádky začínající na `sair` nebo `saiir` jsou druhé řádky odstavců (0,2 %); [níž](#teorie-9-a-10-odstavce-listu) |
-| 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | běží (agent) |
+| 11 | **S dvojicemi značek z prstenců se v textu téhož písaře něco děje** (hypotéza 9 ze stránky analýzy): dvojice vedle sebe, na švu, na krajích slova, jako záměna, jako oblékání středu. | Text ruky 1 a zvlášť rukou 2, 3 a 5, šest podob; každá dvojice proti všem dvojicím stejně častých znaků; zasazené pravidlo jako kontrola. | **slabé:** jsou to sousedé uvnitř slov, u všech rukou stejně; záměnu test nevidí; stopa u skupin z f66r; [níž](#teorie-11-dvojice-znacek-v-textu) |
 | 12 | **Přechody v textu téhož písaře jdou najít na kole** (hypotéza 7): začátky, kořeny a koncovky a co za čím následuje, položené vedle prstenců. | Tabulky a obrázky přechodů pro ruku 1 a ostatní, s osami v pořadí řady a čtvrtého prstence. Podklad k dívání. | **podklad hotový**, úhlopříčka není; [níž](#teorie-12-prechody-pisare-vedle-kola) |
 | 13 | **Čtvrtiny kola a nápisy středu se od sebe liší tak, že to dává pravidla** (hypotéza 8). | Položky prstenců 1, 3 a 4 po čtvrtinách: začátky, jádra, koncovky, značky; nápisy středu proti čtvrtinám, které spojují. | **ne:** sedm rysů, nejvzácnější 3,7 % (první čtvrtina má slova na `s` a bez koncovky); nápisy středu jsou svým čtvrtinám podobnější u 3 z 8. [Zápis](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73 |
 
@@ -134,6 +134,16 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **`v` sloupec vynechává i tady:** úsek začíná hned za ním.
 - **První odstavec listu (slova `rary`, `sals`, `qor`) jsou tři položky pod `otodaram`;** druhý odstavec začíná slovem `dary`, jehož položka `k` leží na hranici čtvrtin (44° až 49°, hranice 44,7°). Další zlomy odstavců (u 28°, 13° a 6°) s hranicemi položek třetího prstence nad nimi nesedí líp než náhodou (v průměru 3,3° vedle; rychlý počet).
 
+## Teorie 11: dvojice značek v textu
+
+Agent vzal dvojice značek z prstenců 1 a 3 a sousední dvojice skupin znaků ze sloupce f66r a změřil 56 věcí, které by s nimi text mohl dělat, u každé ruky zvlášť ([poznámky](docs/pozorovani/spojeni_dvojice.md), [zápis](ZNACKY.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare), I76).
+
+- **Dvojice z kola jsou kusy slov:** `ol`, `ok`, `od`, `ar`, `ly`, `sy` stojí ve slovech vedle sebe, v pořadí, v jakém jsou na kole psané, víc než jiné dvojice podobných znaků.
+- **Není to věc písaře kola:** ruka 1 to dělá stejně jako ruce 2 a 3.
+- **Šev to není:** „první značka končí slovo, druhá začíná další“ nevybočuje, a zasazené pravidlo toho druhu by test viděl.
+- **O záměně to neříká nic:** zasazené „piš druhý znak místo prvního“ test u kola neuvidí, protože kolo má `o d` i `d o`, `l o` i `o l`.
+- **Stopa k listu:** znaky sousedních skupin ze sloupce f66r (`d` a `s`, `r` a `t`, `y` a `o`) se ve slovech střídají na jednom místě před stejným zbytkem. Sloupec znaků by pak byl výčet znaků, které se zastupují. To je další teorie k ověření (14).
+
 ## Teorie 12: přechody písaře vedle kola
 
 Agent udělal to, co jsi chtěl mít před očima: všechny začátky, jádra a koncovky a co za čím následuje, pro každou ruku zvlášť, a totéž s osami v pořadí znaků na kole. **Stránka s obrázky: [přechody vedle kola](docs/pozorovani/spojeni_prechody.md).**
@@ -179,3 +189,4 @@ Všechno jsou rychlé počty z jednoho listu, bez skriptu a výpisu.
 - **05:43** Čtvrtiny kola a nápisy středu (teorie 13, hypotéza 8): nic nad počet zkoušených rysů. Zapsáno jako I73.
 - **06:12** Přechody písaře vedle kola (teorie 12, hypotéza 7): podklad k dívání je hotový, 86 obrázků; úhlopříčka v pořadí řady ani čtvrtého prstence není. Zapsáno jako I74.
 - **06:31** Teorie 2 je zpět: šev jako krok po prstenci ne, dva prstence proti sobě test skoro nevidí; stopa „čtvrtý prstenec ob jedno místo a šev ruky 1“ se mimo text hledání nepotvrdila. Zapsáno jako I75. Běží už jen agent na dvojicích značek.
+- **06:36** Teorie 11 je zpět: dvojice značek z kola jsou v textu sousedé uvnitř slov u všech rukou stejně, jinak nic; záměnu test nevidí. Zapsáno jako I76. Všichni agenti doběhli. Stopa: znaky sousedních skupin sloupce f66r se ve slovech zastupují; jdu ji ověřit s předpovědí předem (teorie 14).

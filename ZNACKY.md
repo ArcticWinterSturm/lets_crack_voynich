@@ -2246,6 +2246,37 @@ Meze: text jsou odstavce bez f57v, f66r a bez prvního řádku odstavce; ruka 5 
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
+#### Děje se s dvojicemi značek z kola něco v textu téhož písaře?
+
+Hypotéza 9 ze [stránky analýzy](remotefox_analyza_kola.md), slovy RemoteFox (8. 10. 2026): „zkusit podrtit u stejného písaře statistiku těch párů písmen z potenciálních rewrite rules, vidíme nad textem, že by se něco dělo s těmi páry?“ Změřil agent; výpis jsem prošla. Dvojice z kola (`o d`, `l o`, `s y`, `f o`, `a r`, `o k`, `l y`, `y f`, z trojice `d o l` sousední `d o` a `o l`; `l g` jen v textu, jak je psán) a sousední dvojice skupin znaků z f66r (`y o`, `s sh`, `y d`, `d o`, `sh y`, `d s`, `s f`, `r t`). Text rukou 1, 2, 3, 5 a celý, bez f57v a f66r, šest podob, nic se neslučuje. 56 měr na dvojici: oba znaky vedle sebe ve slově, na konci a na začátku slova, na švu, na krajích slova, v sousedních slovech a řádcích; záměna (kolik slov s jedním znakem vyndaným nosí oba znaky); dvojčata; oblek (první znak + střed + oba znaky); totéž podle místa v řádku, odstavci a mezi stránkami. Každá dvojice se řadí mezi dvojice podobně častých znaků na podobných místech slova; skupina jako celek (hladina 0 až 1, střed 0,5) proti téže sadě přesazené na jiné znaky. K tomu ruka 1 minus ruka 2 a 3. Předpověď v docstringu před prvním během: nic nepřežije násobení, nejblíž bude sousedství v psaném pořadí, u všech rukou stejně.
+
+**Výsledek:** **slabé: text s dvojicemi z kola nedělá nic, co by nedělal s jinými dvojicemi podobných znaků, až na jedno, a to není přepisování: oba znaky dvojice stojí ve slovech vedle sebe v pořadí, v jakém jsou na kole psané (`ol`, `ok`, `od`, `ar`, `ly`, `sy`). Dělají to všechny ruce stejně a po vynásobení počtem zkoušených rodin nevybočuje ani to. O záměně a oblékání měření skoro nic neříká: kontrola je u kola v realistické síle neviděla.**
+
+| vedle sebe ve slově, psané pořadí | hladina v šesti podobách | p |
+|---|---|---|
+| ruka 1 | 0,74 až 0,79 | 0,004 až 0,036 |
+| ruka 2 | 0,74 až 0,77 | 0,011 až 0,031 |
+| ruka 3 | 0,70 až 0,75 | 0,018 až 0,068 |
+| ruka 5 | 0,66 až 0,80 | |
+| celý text | 0,68 až 0,76 | 0,017 až 0,091 |
+
+- **Jediná míra z 56, která drží ve všech šesti podobách** (ruka 1, ruka 2, celý text; medián p 0,015 až 0,021); násobeno 1 288 rodinami je to 1. Políček s výsledkem je 5 951, nejmenší p 0,001.
+- Ruka 1, text, jak je psán, viděno proti čekanému ze součinu okrajů: `ol` 1 970 proti 572,1; `ok` 1 169 proti 384,5; `od` 886 proti 300,8; `ar` 504 proti 177,4. Nad středem je u ruky 1 devět dvojic z deseti; nejníž `d o`, tedy trojice `d o l` čtená pozpátku.
+- **Ruka 1, která kolo psala, se od rukou 2 a 3 neliší:** rozdíl hladiny −0,02 až +0,05 proti ruce 2 (p 0,598 až 0,814), +0,04 až +0,10 proti ruce 3 (p 0,279 až 0,786); ze 168 rodin „dvě ruce × míra“ nedrží žádná.
+- Šev (první značka jako konec slova, druhá jako začátek dalšího): 0,66 až 0,73 u ruky 1, p 0,077 až 0,183; kontrola by pravidlo dodržované v pětině řádků viděla. Kraje slova, sousední slova a řádky: kolem středu.
+- Záměna u kola pod středem (0,39 až 0,45 u ruky 1), oblek kolem středu; `o…od` je u ruky 1 14 slov proti 14,0 čekaným, `l…ol` 5 proti 4,9 (shodně s I68).
+- **Stopa u f66r, opačná:** znaky sousedních skupin sloupce se ve slovech zastupují na jednom místě. Záměna kdekoli ve slově 0,64 až 0,69 (ruka 1), 0,66 až 0,76 (ruka 2), 0,68 až 0,74 (ruka 3, medián p 0,025), 0,68 až 0,77 (celý text); nejvýš `d s`, `r t`, `y o`. V sousedství jsou skupiny f66r uprostřed (0,49 až 0,54 u ruky 1). Nepředpovězeno, násobeno rodinami 1.
+
+Kontrola: falešná kola (sada přesazená na jiné znaky) na nezměněném textu dají p pod 0,05 ve 4,7 % políček (libovolné znaky) a v 6,4 % (podobné znaky). Zasazené pravidlo dodržované v 80 % příležitostí v pětině řádků test vidí u sousedství, švu, začátků a konců sousedních slov a u dvojčat psaných vedle sebe nebo pod sebou. Nevidí ho u záměny (pravidlo „koncové a piš b“ v pětině řádků posune hladinu kola z 0,36 na 0,55; záměnu kdekoli vidí až při pravidle platném všude, 0,78), u obleku (jedno oblečené slovo v každém řádku: 0,73, p 0,042 proti prahu 0,025) a u měr podle místa a mezi stránkami. Důvod u záměny: sada kola má obě pořadí (`o d` i `d o`, `l o` i `o l`), takže se pravidla ruší.
+
+Předpověď vyšla v hlavním (sousedství jediné, u všech rukou); nevyšla ve dvou věcech: sousedství je silnější, než bylo čekáno (p 0,05 až 0,2), a kontrola záměnu a oblek v pětině řádků nenašla.
+
+Jak to číst: skupiny značek na kole vypadají v textu jako kusy obyčejných slov psané s mezerami (`ar` a `ol` jsou samy běžná slova, I37; `d o l` je `dol`), ne jako zápis „piš jedno místo druhého“. Sedí to s I38. Čtení „první znak se nahrazuje druhým“ tohle měření nepodporuje ani nevyvrací.
+
+Meze: srovnávacích dvojic je 3 až 36, u dvojic se `s` tři až čtyři, takže váhu má jen skupina; měřitelných dvojic kola je deset a `o` je v šesti z nich; neměřitelné jsou `v r`, `v` se 169 a z f66r skupiny s číslovanými znaky, s `x` a `f f`; ruka 5 má bez f66r 569 až 723 slov; přístroj má tři verze, upravovaný podle kontroly (hlavní výsledek je v první i poslední stejný; první běh 0,77 až 0,80 u ruky 1); dvě míry (první a poslední dva znaky slova) přibyly po prvním běhu; kontrola běžela na třech podobách. Bez recenze.
+
+**Soubory:** `scripts/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt`, `data/mark_pairs_in_text_run_first.txt` (první verze), [poznámky](docs/pozorovani/spojeni_dvojice.md), FAKTA I76
+
 #### Je šev pootočení prstenců skutečného kola?
 
 Teorie 2 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md), slovy RemoteFox (8. 10. 2026): „koukej, co se stane, když najdeš ty písmena v tom kole … a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova.“ Změřil agent; výpis jsem prošla. Rodina pravidel: vstup (poslední glyf předchozího slova, první glyf řádku, znak sloupce na f66r nebo f49v, položka čtvrtého prstence) se najde na prstenci, výstup (první nebo poslední glyf slova, začátek, koncovka) je to, co stojí o pevný počet míst dál, nebo na druhém prstenci po pootočení; se stavem i bez. 22 594 pravidel krát vztahů na každém z 30 textů (ruce 1, 2, 3, 5 a dohromady × šest podob), 35 řádků tabulky a 1 050 políček; k tomu oba listy se sloupcem znaků. Proti starším zkouškám (I43, I36) je nové skutečné pořadí znaků na prstencích. Nula: kolo se znaky rozdanými znovu mezi místa, text se nemění.

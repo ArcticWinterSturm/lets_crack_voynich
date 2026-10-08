@@ -4119,3 +4119,15 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - f66r „dva znaky vedle slova proti sobě“: 7 slov ze 14 (rozdání 4,2; 3,6 / 2,5 %); další dvě zkoušky 96 % a 94 %.
 - naprázdno: dva prstence proti sobě 77 %, první znak řádku jako stav 12 až 65 %, znak sloupce 3 řádky z 56 pod 5 %.
 - → šev není krok po prstenci skutečného kola (do 7 až 13 % slov); dva prstence proti sobě zůstávají otevřené pod 37 %.
+
+### Dvojice značek z kola a skupiny znaků z f66r v textu po rukou (`scripts/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt`, `data/mark_pairs_in_text_run_first.txt`, `docs/pozorovani/spojeni_dvojice.md`; FAKTA I76; agent, zapsala hlavní relace)
+
+- text bez f57v a f66r, šest podob: ruka 1 10 246 až 12 153 slov, ruka 2 10 633 až 13 126, ruka 3 11 591 až 14 774, ruka 5 569 až 723, celý 34 100 až 42 031; dvojic kola k měření 10 až 11 z 12, f66r 8 z 8.
+- 56 měr, 5 951 políček, 1 288 rodin (1 120 „skupina × míra × ruka × (hladina, rozptyl)“ a 168 „dvě ruce × míra“); nejmenší p 0,001.
+- vedle sebe ve slově, psané pořadí: ruka 1 0,74 až 0,79 (p 0,004 až 0,036), ruka 2 0,74 až 0,77 (0,011 až 0,031), ruka 3 0,70 až 0,75 (0,018 až 0,068), ruka 5 0,66 až 0,80, celý text 0,68 až 0,76 (0,017 až 0,091); rodiny, které drží v aspoň pěti podobách: 3 z 560, všechny tahle míra (medián p 0,017 / 0,015 / 0,021).
+- ruka 1, jak je psán: `ol` 1 970 / 572,1; `ok` 1 169 / 384,5; `od` 886 / 300,8; `ar` 504 / 177,4; `ly` 89 / 67,6; `sy` 54 / 45,0; `do` 243 / 538,5; `lo` 97 / 122,4.
+- poslední dva znaky slova 0,63 až 0,79, první dva 0,73 až 0,81 (ruka 1; přidáno po prvním běhu); šev 0,66 až 0,73 (0,077 až 0,183); záměna kdekoli 0,39 až 0,45; oblek 0,32 až 0,51; `o…od` 14 / 14,0, `l…ol` 5 / 4,9.
+- ruka proti ruce: 1 − 2 −0,02 až +0,05 (0,598 až 0,814), 1 − 3 +0,04 až +0,10 (0,279 až 0,786); políček pod 0,05: 2, 7 a 1 (ruka 2 − ruka 3).
+- f66r, záměna kdekoli: ruka 1 0,64 až 0,69, ruka 2 0,66 až 0,76, ruka 3 0,68 až 0,74 (medián p 0,025), celý text 0,68 až 0,77 (0,009 až 0,088); `d s` 279 / 88,0 společných rámů, `r t` 124 / 86,4, `y o` 512 / 710,8 (3. z 15).
+- kontrola: falešná kola 4,7 % (libovolné znaky) a 6,4 % (podobné) políček pod 0,05; zasazené „koncové a piš b“ v pětině řádků: kolo 0,36 → 0,55, všude 0,42; „a piš b kdekoli“ všude 0,78 (0,005); oblek v každém řádku 0,73 (0,042).
+- → dvojice kola jsou v textu sousedé uvnitř slov u všech rukou; nic nepřežije násobení; záporné výsledky u záměny, obleku a měr podle místa jsou slabé.

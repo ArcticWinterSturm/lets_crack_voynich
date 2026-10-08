@@ -1,0 +1,1759 @@
+# Dvojice značek z kola f57v a skupiny znaků z f66r v běžném textu
+
+Odstavcový text bez f57v a f66r, šest podob, ruce zvlášť. Měr na dvojici je 52; nic se neslučuje.
+
+## Texty
+
+| ruka | podoba | řádků | slov | častých znaků | dvojic kola k měření | dvojic f66r k měření |
+|---|---|---|---|---|---|---|
+| ruka 1 | jak je psán | 1477 | 10481 | 25 | 11 z 12 | 8 z 8 |
+| ruka 1 | očištěný | 1476 | 10246 | 22 | 10 z 12 | 8 z 8 |
+| ruka 1 | opatrný řez | 1476 | 11630 | 22 | 10 z 12 | 8 z 8 |
+| ruka 1 | volný řez | 1476 | 12153 | 22 | 10 z 12 | 8 z 8 |
+| ruka 1 | samostatná slova | 1476 | 11497 | 22 | 10 z 12 | 8 z 8 |
+| ruka 1 | bucket | 1476 | 10330 | 22 | 10 z 12 | 8 z 8 |
+| ruka 2 | jak je psán | 1228 | 10806 | 23 | 10 z 12 | 8 z 8 |
+| ruka 2 | očištěný | 1228 | 10711 | 22 | 10 z 12 | 8 z 8 |
+| ruka 2 | opatrný řez | 1228 | 12693 | 22 | 10 z 12 | 8 z 8 |
+| ruka 2 | volný řez | 1228 | 13126 | 22 | 10 z 12 | 8 z 8 |
+| ruka 2 | samostatná slova | 1228 | 11849 | 22 | 10 z 12 | 8 z 8 |
+| ruka 2 | bucket | 1228 | 10633 | 22 | 10 z 12 | 8 z 8 |
+| ruka 3 | jak je psán | 1186 | 11703 | 23 | 10 z 12 | 8 z 8 |
+| ruka 3 | očištěný | 1186 | 11591 | 22 | 10 z 12 | 8 z 8 |
+| ruka 3 | opatrný řez | 1186 | 14160 | 22 | 10 z 12 | 8 z 8 |
+| ruka 3 | volný řez | 1186 | 14774 | 22 | 10 z 12 | 8 z 8 |
+| ruka 3 | samostatná slova | 1186 | 13236 | 22 | 10 z 12 | 8 z 8 |
+| ruka 3 | bucket | 1186 | 11856 | 22 | 10 z 12 | 8 z 8 |
+| ruka 5 | jak je psán | 62 | 579 | 12 | 7 z 12 | 5 z 8 |
+| ruka 5 | očištěný | 62 | 569 | 12 | 7 z 12 | 5 z 8 |
+| ruka 5 | opatrný řez | 62 | 649 | 12 | 7 z 12 | 5 z 8 |
+| ruka 5 | volný řez | 62 | 723 | 12 | 7 z 12 | 5 z 8 |
+| ruka 5 | samostatná slova | 62 | 646 | 12 | 7 z 12 | 5 z 8 |
+| ruka 5 | bucket | 62 | 595 | 12 | 7 z 12 | 5 z 8 |
+| celý text | jak je psán | 4098 | 34569 | 27 | 11 z 12 | 8 z 8 |
+| celý text | očištěný | 4097 | 34100 | 24 | 10 z 12 | 8 z 8 |
+| celý text | opatrný řez | 4097 | 40316 | 24 | 10 z 12 | 8 z 8 |
+| celý text | volný řez | 4097 | 42031 | 24 | 10 z 12 | 8 z 8 |
+| celý text | samostatná slova | 4097 | 38376 | 24 | 10 z 12 | 8 z 8 |
+| celý text | bucket | 4097 | 34426 | 24 | 10 z 12 | 8 z 8 |
+
+- kolo f57v, ruka 1: v některé podobě nejdou měřit `l g`, `v r`
+- kolo f57v, ruka 2: v některé podobě nejdou měřit `l g`, `v r`
+- kolo f57v, ruka 3: v některé podobě nejdou měřit `l g`, `v r`
+- kolo f57v, ruka 5: v některé podobě nejdou měřit `f o`, `l g`, `s y`, `v r`, `y f`
+- kolo f57v, celý text: v některé podobě nejdou měřit `l g`, `v r`
+- list f66r, ruka 1: v některé podobě nejdou měřit žádné
+- list f66r, ruka 2: v některé podobě nejdou měřit žádné
+- list f66r, ruka 3: v některé podobě nejdou měřit žádné
+- list f66r, ruka 5: v některé podobě nejdou měřit `d s`, `s f`, `s sh`
+- list f66r, celý text: v některé podobě nejdou měřit žádné
+
+## Které znaky se berou za podobné
+
+Podobně častý: nejvýš 4krát víc nebo míň. Podobné místo: podíly začátek / uvnitř / konec / samostatně se liší nejvýš o 0,3.
+
+ruka 1, jak je psán:
+
+| znak | kolikrát | srovnávací znaky |
+|---|---|---|
+| `o` | 7938 | `e` `a` `k` |
+| `y` | 4090 | `l` `r` `n` |
+| `ch` | 3668 | `d` `sh` |
+| `e` | 3427 | `o` `a` `k` `t` `ii` |
+| `a` | 2911 | `o` `e` `k` `t` `ii` |
+| `d` | 2891 | `ch` `sh` |
+| `l` | 2518 | `y` `r` `n` |
+| `k` | 2093 | `o` `e` `a` `t` `ii` |
+| `r` | 2008 | `y` `l` `n` |
+| `n` | 1696 | `y` `l` `r` |
+| `t` | 1459 | `e` `a` `k` `ii` `i` |
+| `ii` | 1422 | `e` `a` `k` `t` `i` |
+| `sh` | 1271 | `ch` `d` `q` `cth` |
+| `q` | 1023 | `sh` `cth` |
+| `s` | 915 | – |
+| `cth` | 545 | `sh` `q` `ckh` |
+| `i` | 397 | `t` `ii` |
+| `ckh` | 305 | `cth` `p` `cph` `f` `c` |
+| `m` | 293 | – |
+| `p` | 274 | `ckh` `f` `c` |
+| `cph` | 110 | `ckh` `c` |
+| `f` | 89 | `ckh` `p` `c` |
+| `c` | 78 | `ckh` `p` `cph` `f` |
+| `h` | 77 | – |
+| `g` | 64 | – |
+
+ruka 1, samostatná slova:
+
+| znak | kolikrát | srovnávací znaky |
+|---|---|---|
+| `o` | 7779 | `a` `k` |
+| `y` | 3873 | `l` `r` `n` |
+| `ch` | 3600 | `d` `sh` |
+| `e` | 3339 | `a` `k` `ii` `t` |
+| `a` | 2848 | `o` `e` `k` `ii` `t` |
+| `d` | 2758 | `ch` `sh` |
+| `l` | 2489 | `y` `r` `n` |
+| `k` | 2010 | `o` `e` `a` `ii` `t` |
+| `r` | 1978 | `y` `l` `n` |
+| `n` | 1687 | `y` `l` `r` |
+| `ii` | 1409 | `e` `a` `k` `t` `i` |
+| `t` | 1324 | `e` `a` `k` `ii` `i` |
+| `sh` | 1257 | `ch` `d` `q` `cth` |
+| `q` | 1006 | `sh` `cth` |
+| `s` | 856 | – |
+| `cth` | 526 | `sh` `q` `ckh` |
+| `i` | 364 | `ii` `t` |
+| `ckh` | 297 | `cth` `p` `f` |
+| `m` | 288 | – |
+| `p` | 224 | `ckh` `f` |
+| `cph` | 109 | – |
+| `f` | 77 | `ckh` `p` |
+
+## Skupina jako celek: kolo f57v
+
+Hladina je průměrné pořadí dvojic skupiny mezi srovnávacími dvojicemi (0 nejníž, 1 nejvýš; 0,5 střed). V závorce p z obou stran proti téže skupině přesazené na jiné znaky. `–` = méně než čtyři dvojice s číslem.
+
+### kolo f57v, ruka 1
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,80 (0,008) | 0,80 (0,007) | 0,77 (0,024) | 0,79 (0,012) | 0,77 (0,018) | 0,80 (0,003) |
+| vedle sebe ve slově, ba | 0,72 (0,059) | 0,72 (0,051) | 0,63 (0,308) | 0,65 (0,255) | 0,61 (0,381) | 0,67 (0,133) |
+| šev: konec slova, začátek dalšího, ab | 0,68 (0,154) | 0,69 (0,128) | 0,69 (0,134) | 0,72 (0,072) | 0,73 (0,076) | 0,72 (0,077) |
+| šev: konec slova, začátek dalšího, ba | 0,66 (0,201) | 0,66 (0,198) | 0,64 (0,255) | 0,75 (0,050) | 0,72 (0,089) | 0,73 (0,068) |
+| kraje slova: první a poslední znak, ab | 0,60 (0,468) | 0,63 (0,342) | 0,47 (0,789) | 0,66 (0,237) | 0,59 (0,507) | 0,56 (0,651) |
+| kraje slova: první a poslední znak, ba | 0,59 (0,542) | 0,56 (0,659) | 0,47 (0,793) | 0,53 (0,862) | 0,54 (0,766) | 0,53 (0,823) |
+| začátky dvou slov za sebou, ab | 0,65 (0,239) | 0,69 (0,136) | 0,63 (0,243) | 0,60 (0,441) | 0,67 (0,151) | 0,42 (0,527) |
+| začátky dvou slov za sebou, ba | 0,64 (0,287) | 0,67 (0,179) | 0,61 (0,336) | 0,66 (0,215) | 0,68 (0,144) | 0,50 (0,973) |
+| konce dvou slov za sebou, ab | 0,44 (0,636) | 0,38 (0,300) | 0,45 (0,650) | 0,46 (0,754) | 0,51 (0,948) | 0,33 (0,170) |
+| konce dvou slov za sebou, ba | 0,41 (0,446) | 0,41 (0,448) | 0,60 (0,391) | 0,53 (0,842) | 0,53 (0,864) | 0,43 (0,564) |
+| začátky dvou řádků pod sebou, ab | 0,41 (0,457) | 0,46 (0,710) | 0,46 (0,688) | 0,46 (0,713) | 0,46 (0,724) | 0,46 (0,700) |
+| začátky dvou řádků pod sebou, ba | 0,35 (0,168) | 0,44 (0,589) | 0,44 (0,621) | 0,44 (0,611) | 0,44 (0,629) | 0,44 (0,619) |
+| kraje řádku: první a poslední znak, ab | 0,47 (0,720) | 0,43 (0,567) | 0,43 (0,537) | 0,43 (0,534) | 0,43 (0,568) | 0,43 (0,567) |
+| kraje řádku: první a poslední znak, ba | 0,63 (0,273) | 0,57 (0,574) | 0,57 (0,616) | 0,57 (0,547) | 0,57 (0,589) | 0,57 (0,543) |
+| záměna na začátku slova | 0,34 (0,344) | 0,34 (0,339) | 0,50 (0,907) | 0,29 (0,287) | 0,49 (0,976) | 0,35 (0,371) |
+| záměna na konci slova | 0,56 (0,687) | 0,51 (0,926) | 0,34 (0,324) | 0,34 (0,271) | 0,34 (0,333) | 0,36 (0,383) |
+| záměna kdekoli ve slově | 0,43 (0,543) | 0,42 (0,562) | 0,39 (0,441) | 0,45 (0,703) | 0,41 (0,564) | 0,39 (0,481) |
+| dvojčata na téže stránce | 0,45 (0,667) | 0,34 (0,225) | 0,45 (0,734) | 0,52 (0,829) | 0,46 (0,841) | 0,47 (0,826) |
+| dvojčata v témže řádku (proti stránce) | 0,31 (0,232) | 0,26 (0,115) | 0,64 (0,333) | 0,55 (0,689) | 0,36 (0,348) | 0,39 (0,467) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,42 (0,653) | 0,29 (0,177) | 0,19 (0,026) | 0,28 (0,143) | 0,38 (0,398) | 0,62 (0,399) |
+| oblek: a + střed + a a b, ab | 0,32 (0,271) | 0,35 (0,384) | 0,32 (0,287) | – | – | 0,51 (0,826) |
+| oblek: a + střed + a a b, ba | 0,42 (0,642) | 0,43 (0,713) | 0,45 (0,792) | 0,50 (0,957) | 0,45 (0,763) | 0,59 (0,413) |
+| oblek při stejném středu, ab | 0,44 (0,706) | 0,45 (0,710) | 0,47 (0,793) | – | – | 0,50 (0,953) |
+| oblek při stejném středu, ba | 0,42 (0,496) | 0,41 (0,434) | 0,47 (0,861) | 0,50 (1,000) | 0,64 (0,221) | 0,58 (0,503) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,28 (0,084) | 0,32 (0,136) | 0,29 (0,083) | 0,33 (0,164) | 0,33 (0,150) | 0,29 (0,077) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,37 (0,294) | 0,40 (0,410) | 0,37 (0,254) | 0,48 (0,905) | 0,55 (0,678) | 0,44 (0,584) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,32 (0,171) | 0,34 (0,233) | 0,35 (0,249) | 0,35 (0,240) | 0,40 (0,443) | 0,29 (0,099) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,38 (0,409) | 0,36 (0,292) | 0,41 (0,504) | 0,46 (0,767) | 0,52 (0,823) | 0,45 (0,748) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,28 (0,097) | 0,28 (0,074) | 0,30 (0,120) | 0,24 (0,041) | 0,26 (0,063) | 0,27 (0,060) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,22 (0,030) | 0,23 (0,030) | 0,37 (0,290) | 0,33 (0,193) | 0,34 (0,223) | 0,35 (0,246) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 0,49 (0,976) | 0,48 (0,987) | 0,46 (0,903) | 0,41 (0,593) | 0,43 (0,723) | 0,51 (0,818) |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 0,64 (0,214) | 0,61 (0,336) | 0,54 (0,596) | 0,48 (0,963) | 0,57 (0,465) | 0,57 (0,490) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,55 (0,706) | 0,55 (0,658) | 0,61 (0,411) | 0,41 (0,452) | 0,47 (0,828) | 0,51 (0,903) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 0,52 (0,838) | 0,54 (0,749) | 0,41 (0,482) | 0,44 (0,678) | 0,54 (0,732) | 0,46 (0,762) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,46 (0,854) | 0,54 (0,707) | 0,53 (0,769) | 0,45 (0,735) | 0,49 (0,940) | 0,48 (0,918) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 0,54 (0,638) | 0,61 (0,396) | 0,64 (0,254) | 0,59 (0,394) | 0,48 (0,877) | 0,63 (0,297) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,38 (0,310) | 0,40 (0,406) | 0,42 (0,509) | 0,40 (0,455) | 0,42 (0,502) | 0,47 (0,797) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 0,40 (0,370) | 0,39 (0,348) | 0,39 (0,352) | 0,43 (0,609) | 0,45 (0,715) | 0,47 (0,777) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 0,58 (0,430) | 0,58 (0,503) | 0,49 (0,968) | 0,65 (0,144) | 0,55 (0,578) | 0,59 (0,351) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 0,62 (0,305) | 0,52 (0,823) | 0,61 (0,333) | 0,55 (0,600) | 0,42 (0,652) | 0,39 (0,492) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | 0,43 (0,588) | 0,34 (0,184) | 0,39 (0,402) | 0,41 (0,534) | 0,23 (0,037) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,49 (0,930) | 0,37 (0,347) | 0,37 (0,284) | 0,49 (0,995) | 0,38 (0,398) | 0,45 (0,729) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 0,67 (0,159) | 0,59 (0,452) | 0,66 (0,207) | 0,60 (0,416) | 0,62 (0,322) | 0,63 (0,283) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 0,47 (0,791) | 0,46 (0,685) | 0,51 (0,964) | 0,49 (0,901) | 0,52 (0,910) | 0,53 (0,862) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 0,37 (0,244) | 0,37 (0,268) | 0,61 (0,386) | 0,54 (0,736) | 0,51 (0,886) | 0,35 (0,183) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,45 (0,654) | 0,34 (0,179) | 0,38 (0,308) | 0,42 (0,526) | 0,48 (0,890) | 0,45 (0,702) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 0,42 (0,545) | 0,52 (0,828) | 0,35 (0,253) | 0,45 (0,839) | – | 0,42 (0,680) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 0,68 (0,190) | 0,58 (0,446) | 0,52 (0,807) | 0,50 (0,901) | – | 0,52 (0,776) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,39 (0,210) | 0,34 (0,055) | 0,33 (0,042) | 0,36 (0,075) | 0,33 (0,048) | 0,36 (0,087) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,61 (0,217) | 0,62 (0,129) | 0,63 (0,122) | 0,63 (0,105) | 0,63 (0,112) | 0,64 (0,103) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,48 (0,834) | 0,46 (0,560) | 0,44 (0,443) | 0,43 (0,319) | 0,41 (0,232) | 0,40 (0,176) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,22 (0,041) | 0,26 (0,099) | 0,45 (0,770) | 0,59 (0,497) | 0,37 (0,352) | 0,34 (0,261) |
+
+### kolo f57v, ruka 2
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,72 (0,027) | 0,72 (0,035) | 0,75 (0,026) | 0,78 (0,010) | 0,75 (0,016) | 0,76 (0,008) |
+| vedle sebe ve slově, ba | 0,66 (0,121) | 0,66 (0,114) | 0,67 (0,153) | 0,67 (0,114) | 0,61 (0,292) | 0,68 (0,061) |
+| šev: konec slova, začátek dalšího, ab | 0,61 (0,436) | 0,61 (0,458) | 0,65 (0,272) | 0,60 (0,422) | 0,64 (0,312) | 0,67 (0,191) |
+| šev: konec slova, začátek dalšího, ba | 0,71 (0,116) | 0,71 (0,130) | 0,69 (0,157) | 0,75 (0,056) | 0,75 (0,051) | 0,71 (0,100) |
+| kraje slova: první a poslední znak, ab | 0,51 (0,848) | 0,51 (0,826) | 0,56 (0,614) | 0,59 (0,453) | 0,59 (0,492) | 0,55 (0,703) |
+| kraje slova: první a poslední znak, ba | 0,46 (0,866) | 0,48 (0,965) | 0,60 (0,448) | 0,49 (0,994) | 0,60 (0,387) | 0,47 (0,856) |
+| začátky dvou slov za sebou, ab | 0,38 (0,297) | 0,39 (0,351) | 0,42 (0,542) | 0,48 (0,868) | 0,33 (0,162) | 0,39 (0,343) |
+| začátky dvou slov za sebou, ba | 0,51 (0,968) | 0,51 (0,959) | 0,59 (0,447) | 0,65 (0,206) | 0,53 (0,822) | 0,40 (0,407) |
+| konce dvou slov za sebou, ab | 0,52 (0,845) | 0,52 (0,879) | 0,53 (0,807) | 0,65 (0,273) | 0,55 (0,796) | 0,48 (0,889) |
+| konce dvou slov za sebou, ba | 0,52 (0,865) | 0,60 (0,473) | 0,59 (0,501) | 0,73 (0,090) | 0,55 (0,784) | 0,42 (0,526) |
+| začátky dvou řádků pod sebou, ab | 0,48 (0,763) | 0,50 (0,980) | 0,42 (0,466) | 0,42 (0,466) | 0,42 (0,448) | 0,50 (0,971) |
+| začátky dvou řádků pod sebou, ba | 0,48 (0,760) | 0,50 (0,974) | 0,50 (0,967) | 0,50 (0,960) | 0,50 (0,967) | 0,50 (0,968) |
+| kraje řádku: první a poslední znak, ab | – | 0,54 (0,726) | 0,61 (0,371) | 0,61 (0,314) | 0,61 (0,346) | 0,57 (0,567) |
+| kraje řádku: první a poslední znak, ba | – | 0,45 (0,792) | 0,43 (0,627) | 0,43 (0,706) | 0,43 (0,628) | 0,53 (0,791) |
+| záměna na začátku slova | 0,42 (0,636) | 0,35 (0,354) | 0,44 (0,759) | 0,48 (0,903) | 0,53 (0,817) | 0,35 (0,333) |
+| záměna na konci slova | 0,51 (0,996) | 0,59 (0,563) | 0,44 (0,759) | 0,40 (0,554) | 0,40 (0,467) | 0,53 (0,853) |
+| záměna kdekoli ve slově | 0,47 (0,876) | 0,44 (0,717) | 0,38 (0,362) | 0,39 (0,382) | 0,45 (0,810) | 0,46 (0,820) |
+| dvojčata na téže stránce | 0,64 (0,377) | 0,57 (0,652) | 0,39 (0,408) | 0,35 (0,287) | 0,46 (0,757) | 0,51 (0,943) |
+| dvojčata v témže řádku (proti stránce) | 0,54 (0,757) | 0,47 (0,874) | 0,55 (0,711) | 0,49 (0,999) | 0,29 (0,167) | 0,42 (0,579) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,63 (0,367) | 0,63 (0,351) | 0,44 (0,717) | 0,47 (0,868) | 0,60 (0,474) | 0,59 (0,521) |
+| oblek: a + střed + a a b, ab | 0,55 (0,561) | 0,54 (0,673) | – | – | 0,42 (0,368) | 0,53 (0,792) |
+| oblek: a + střed + a a b, ba | 0,50 (0,878) | 0,50 (1,000) | – | 0,68 (0,047) | 0,51 (0,855) | 0,42 (0,401) |
+| oblek při stejném středu, ab | 0,61 (0,163) | 0,61 (0,278) | – | – | 0,29 (0,031) | 0,68 (0,077) |
+| oblek při stejném středu, ba | 0,59 (0,336) | 0,54 (0,730) | – | 0,45 (0,578) | 0,40 (0,088) | 0,58 (0,376) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,27 (0,061) | 0,30 (0,100) | 0,29 (0,081) | 0,27 (0,053) | 0,32 (0,123) | 0,35 (0,194) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,35 (0,241) | 0,37 (0,267) | 0,35 (0,203) | 0,28 (0,073) | 0,46 (0,736) | 0,43 (0,573) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,49 (0,911) | 0,43 (0,546) | 0,41 (0,486) | 0,38 (0,339) | 0,45 (0,721) | 0,39 (0,376) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,43 (0,528) | 0,41 (0,450) | 0,37 (0,315) | 0,41 (0,438) | 0,34 (0,211) | 0,43 (0,576) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,38 (0,330) | 0,38 (0,313) | 0,37 (0,310) | 0,38 (0,318) | 0,40 (0,400) | 0,39 (0,358) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,54 (0,736) | 0,51 (0,881) | 0,50 (0,956) | 0,43 (0,553) | 0,52 (0,887) | 0,53 (0,763) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 0,53 (0,756) | 0,53 (0,744) | 0,57 (0,587) | 0,49 (0,962) | 0,56 (0,619) | 0,50 (0,994) |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 0,44 (0,693) | 0,49 (0,987) | 0,52 (0,827) | 0,57 (0,586) | 0,46 (0,840) | 0,45 (0,709) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | – | – | – | 0,43 (0,623) | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 0,46 (0,719) | 0,47 (0,749) | 0,51 (0,916) | 0,67 (0,206) | 0,51 (0,860) | 0,37 (0,316) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,46 (0,709) | 0,43 (0,531) | – | 0,46 (0,851) | 0,49 (0,986) | 0,47 (0,832) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 0,54 (0,817) | 0,56 (0,737) | 0,58 (0,523) | 0,56 (0,643) | 0,52 (0,787) | 0,51 (0,852) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,65 (0,240) | 0,69 (0,151) | 0,55 (0,731) | 0,45 (0,714) | 0,42 (0,570) | 0,56 (0,627) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 0,61 (0,377) | 0,62 (0,337) | 0,56 (0,641) | 0,55 (0,691) | 0,62 (0,338) | 0,59 (0,467) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 0,47 (0,939) | 0,47 (0,920) | 0,49 (0,955) | 0,44 (0,702) | 0,48 (0,977) | 0,39 (0,280) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 0,40 (0,512) | 0,40 (0,518) | 0,40 (0,499) | 0,38 (0,406) | 0,32 (0,165) | 0,42 (0,506) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 0,43 (0,586) | 0,53 (0,770) | 0,44 (0,797) | 0,55 (0,656) | 0,50 (0,977) | 0,39 (0,438) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,38 (0,331) | 0,52 (0,845) | – | 0,62 (0,307) | – | 0,38 (0,357) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 0,55 (0,906) | 0,55 (0,782) | 0,53 (0,991) | 0,53 (0,963) | 0,45 (0,656) | 0,50 (0,900) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 0,63 (0,472) | 0,69 (0,184) | – | 0,50 (0,863) | – | 0,66 (0,225) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 0,42 (0,586) | 0,52 (0,823) | 0,59 (0,535) | 0,53 (0,881) | 0,54 (0,781) | 0,50 (0,974) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,47 (0,897) | 0,51 (0,926) | 0,53 (0,900) | 0,45 (0,659) | 0,52 (0,881) | 0,43 (0,596) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 0,41 (0,635) | 0,47 (0,947) | 0,66 (0,235) | 0,63 (0,359) | 0,50 (0,892) | 0,52 (0,791) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | – | 0,46 (0,771) | 0,52 (0,830) | – | 0,48 (0,843) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,47 (0,721) | 0,44 (0,483) | 0,49 (0,891) | 0,40 (0,231) | 0,46 (0,652) | 0,42 (0,350) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,44 (0,464) | 0,50 (0,971) | 0,61 (0,216) | 0,59 (0,265) | 0,48 (0,770) | 0,53 (0,733) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,52 (0,813) | 0,51 (0,906) | 0,44 (0,470) | 0,49 (0,905) | 0,50 (0,955) | 0,53 (0,734) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,50 (0,988) | 0,49 (0,934) | 0,42 (0,569) | 0,57 (0,694) | 0,54 (0,836) | 0,42 (0,560) |
+
+### kolo f57v, ruka 3
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,74 (0,028) | 0,70 (0,062) | 0,71 (0,059) | 0,75 (0,019) | 0,70 (0,068) | 0,73 (0,030) |
+| vedle sebe ve slově, ba | 0,74 (0,028) | 0,70 (0,057) | 0,62 (0,277) | 0,64 (0,173) | 0,66 (0,154) | 0,68 (0,082) |
+| šev: konec slova, začátek dalšího, ab | 0,64 (0,313) | 0,61 (0,400) | 0,63 (0,334) | 0,65 (0,209) | 0,59 (0,477) | 0,61 (0,361) |
+| šev: konec slova, začátek dalšího, ba | 0,66 (0,264) | 0,64 (0,306) | 0,65 (0,279) | 0,72 (0,068) | 0,66 (0,198) | 0,69 (0,129) |
+| kraje slova: první a poslední znak, ab | 0,48 (0,869) | 0,48 (0,920) | 0,53 (0,786) | 0,54 (0,728) | 0,61 (0,330) | 0,59 (0,426) |
+| kraje slova: první a poslední znak, ba | 0,51 (0,921) | 0,49 (0,988) | 0,61 (0,412) | 0,49 (0,982) | 0,58 (0,449) | 0,55 (0,619) |
+| začátky dvou slov za sebou, ab | 0,55 (0,730) | 0,52 (0,912) | 0,50 (0,953) | 0,54 (0,705) | 0,55 (0,721) | 0,50 (0,963) |
+| začátky dvou slov za sebou, ba | 0,54 (0,786) | 0,48 (0,841) | 0,55 (0,660) | 0,57 (0,527) | 0,51 (0,923) | 0,56 (0,627) |
+| konce dvou slov za sebou, ab | 0,50 (0,990) | 0,49 (0,987) | 0,53 (0,840) | 0,57 (0,613) | 0,58 (0,477) | 0,40 (0,435) |
+| konce dvou slov za sebou, ba | 0,41 (0,480) | 0,40 (0,426) | 0,62 (0,353) | 0,65 (0,237) | 0,57 (0,544) | 0,51 (0,905) |
+| začátky dvou řádků pod sebou, ab | 0,48 (0,841) | 0,53 (0,785) | 0,39 (0,391) | 0,39 (0,367) | 0,53 (0,786) | 0,53 (0,794) |
+| začátky dvou řádků pod sebou, ba | 0,51 (0,990) | 0,58 (0,500) | 0,43 (0,602) | 0,43 (0,570) | 0,58 (0,513) | 0,58 (0,487) |
+| kraje řádku: první a poslední znak, ab | 0,46 (0,674) | 0,36 (0,124) | 0,28 (0,042) | 0,28 (0,052) | 0,36 (0,151) | 0,34 (0,127) |
+| kraje řádku: první a poslední znak, ba | 0,57 (0,541) | 0,47 (0,623) | 0,46 (0,658) | 0,46 (0,667) | 0,47 (0,607) | 0,41 (0,367) |
+| záměna na začátku slova | 0,32 (0,339) | 0,39 (0,597) | 0,40 (0,596) | 0,47 (0,874) | 0,50 (0,847) | 0,44 (0,793) |
+| záměna na konci slova | 0,42 (0,633) | 0,42 (0,600) | 0,39 (0,512) | 0,39 (0,484) | 0,42 (0,614) | 0,36 (0,438) |
+| záměna kdekoli ve slově | 0,47 (0,966) | 0,50 (0,845) | 0,42 (0,742) | 0,48 (0,984) | 0,50 (0,796) | 0,48 (0,960) |
+| dvojčata na téže stránce | 0,54 (0,749) | 0,58 (0,541) | 0,65 (0,258) | 0,56 (0,583) | 0,56 (0,618) | 0,51 (0,913) |
+| dvojčata v témže řádku (proti stránce) | 0,44 (0,659) | 0,48 (0,879) | 0,45 (0,750) | 0,42 (0,560) | 0,50 (0,938) | 0,43 (0,624) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,43 (0,640) | 0,45 (0,710) | 0,56 (0,651) | 0,69 (0,174) | 0,48 (0,846) | 0,31 (0,156) |
+| oblek: a + střed + a a b, ab | 0,56 (0,510) | 0,54 (0,686) | 0,54 (0,815) | 0,54 (0,336) | 0,40 (0,468) | 0,61 (0,312) |
+| oblek: a + střed + a a b, ba | 0,50 (0,996) | 0,45 (0,545) | 0,58 (0,697) | 0,45 (0,932) | 0,38 (0,452) | 0,54 (0,564) |
+| oblek při stejném středu, ab | 0,49 (0,820) | 0,49 (0,841) | 0,33 (0,143) | 0,50 (0,763) | 0,42 (0,701) | 0,53 (0,730) |
+| oblek při stejném středu, ba | 0,53 (0,958) | 0,53 (0,888) | 0,40 (0,303) | 0,43 (0,579) | 0,50 (0,822) | 0,46 (0,808) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,44 (0,666) | 0,45 (0,644) | 0,42 (0,511) | 0,44 (0,577) | 0,45 (0,677) | 0,46 (0,755) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,42 (0,539) | 0,41 (0,415) | 0,44 (0,634) | 0,42 (0,439) | 0,39 (0,328) | 0,52 (0,867) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,34 (0,192) | 0,33 (0,154) | 0,43 (0,517) | 0,32 (0,131) | 0,34 (0,202) | 0,35 (0,230) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,34 (0,208) | 0,34 (0,175) | 0,39 (0,303) | 0,40 (0,404) | 0,28 (0,072) | 0,35 (0,218) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,32 (0,106) | 0,32 (0,124) | 0,31 (0,094) | 0,31 (0,116) | 0,40 (0,376) | 0,39 (0,354) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,46 (0,740) | 0,46 (0,772) | 0,52 (0,897) | 0,50 (0,998) | 0,47 (0,798) | 0,49 (0,995) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 0,76 (0,054) | 0,75 (0,058) | 0,76 (0,062) | 0,73 (0,109) | 0,74 (0,066) | 0,77 (0,026) |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 0,68 (0,211) | 0,64 (0,286) | 0,75 (0,071) | 0,69 (0,176) | 0,65 (0,250) | 0,68 (0,132) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,38 (0,325) | 0,36 (0,299) | 0,45 (0,732) | 0,37 (0,364) | 0,36 (0,249) | 0,58 (0,536) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 0,42 (0,587) | 0,38 (0,379) | 0,61 (0,401) | 0,58 (0,486) | 0,42 (0,479) | 0,57 (0,647) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,56 (0,541) | 0,55 (0,579) | 0,53 (0,824) | 0,56 (0,706) | 0,57 (0,527) | 0,57 (0,574) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 0,49 (0,991) | 0,50 (0,944) | 0,44 (0,609) | 0,53 (0,847) | 0,52 (0,843) | 0,58 (0,538) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,47 (0,849) | 0,48 (0,954) | 0,38 (0,415) | 0,41 (0,559) | 0,47 (0,842) | 0,51 (0,959) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 0,51 (0,810) | 0,49 (0,989) | 0,48 (0,908) | 0,48 (0,956) | 0,48 (0,901) | 0,48 (0,860) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 0,47 (0,881) | 0,47 (0,965) | 0,55 (0,722) | 0,57 (0,600) | 0,35 (0,329) | 0,38 (0,414) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 0,56 (0,470) | 0,52 (0,732) | 0,64 (0,374) | 0,63 (0,331) | 0,56 (0,534) | 0,40 (0,534) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 0,51 (0,849) | 0,52 (0,935) | 0,59 (0,483) | 0,51 (0,842) | 0,54 (0,859) | 0,49 (0,928) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,55 (0,877) | 0,59 (0,476) | 0,58 (0,499) | 0,53 (0,791) | 0,61 (0,411) | 0,53 (0,786) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 0,46 (0,696) | 0,48 (0,850) | 0,44 (0,670) | 0,33 (0,219) | 0,39 (0,344) | 0,37 (0,309) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 0,49 (0,891) | 0,55 (0,712) | 0,57 (0,586) | 0,60 (0,491) | 0,49 (0,975) | 0,54 (0,740) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,56 (0,682) | 0,61 (0,419) | 0,40 (0,458) | 0,56 (0,665) | 0,50 (0,950) | 0,51 (0,938) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 0,33 (0,181) | 0,36 (0,302) | 0,52 (0,959) | 0,47 (0,803) | 0,40 (0,446) | 0,55 (0,638) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 0,55 (0,672) | 0,56 (0,624) | 0,56 (0,775) | 0,67 (0,238) | 0,62 (0,443) | 0,69 (0,095) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,53 (0,745) | 0,53 (0,723) | 0,43 (0,414) | 0,34 (0,078) | 0,47 (0,686) | 0,52 (0,825) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,48 (0,796) | 0,48 (0,791) | 0,57 (0,390) | 0,67 (0,036) | 0,54 (0,631) | 0,57 (0,422) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,49 (0,857) | 0,48 (0,801) | 0,47 (0,723) | 0,48 (0,782) | 0,50 (0,962) | 0,38 (0,142) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,68 (0,220) | 0,67 (0,221) | 0,49 (0,962) | 0,55 (0,776) | 0,61 (0,413) | 0,70 (0,095) |
+
+### kolo f57v, ruka 5
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,66 (0,165) | 0,66 (0,163) | 0,80 (0,014) | 0,80 (0,010) | 0,71 (0,081) | 0,68 (0,124) |
+| vedle sebe ve slově, ba | 0,54 (0,687) | 0,54 (0,680) | 0,58 (0,504) | 0,57 (0,549) | 0,54 (0,713) | 0,58 (0,499) |
+| šev: konec slova, začátek dalšího, ab | – | – | 0,42 (0,478) | 0,49 (0,872) | 0,43 (0,610) | 0,46 (0,822) |
+| šev: konec slova, začátek dalšího, ba | 0,57 (0,566) | – | 0,64 (0,283) | 0,66 (0,252) | 0,63 (0,324) | 0,46 (0,817) |
+| kraje slova: první a poslední znak, ab | 0,64 (0,166) | 0,70 (0,059) | 0,66 (0,144) | 0,61 (0,290) | 0,65 (0,151) | 0,56 (0,432) |
+| kraje slova: první a poslední znak, ba | – | – | 0,65 (0,182) | 0,57 (0,506) | 0,51 (0,859) | 0,49 (0,986) |
+| začátky dvou slov za sebou, ab | 0,49 (0,906) | 0,54 (0,799) | 0,59 (0,421) | 0,48 (0,852) | 0,61 (0,373) | 0,47 (0,817) |
+| začátky dvou slov za sebou, ba | 0,56 (0,649) | 0,61 (0,427) | 0,60 (0,386) | 0,53 (0,763) | 0,67 (0,175) | 0,52 (0,879) |
+| konce dvou slov za sebou, ab | – | – | – | – | – | – |
+| konce dvou slov za sebou, ba | – | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ab | – | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ba | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ba | – | – | – | – | – | – |
+| záměna na začátku slova | – | – | – | – | – | – |
+| záměna na konci slova | – | – | – | – | – | – |
+| záměna kdekoli ve slově | 0,36 (0,336) | 0,36 (0,331) | 0,31 (0,200) | 0,30 (0,148) | 0,35 (0,401) | 0,28 (0,141) |
+| dvojčata na téže stránce | 0,43 (0,604) | 0,43 (0,594) | – | – | 0,46 (0,751) | 0,43 (0,642) |
+| dvojčata v témže řádku (proti stránce) | – | – | – | – | – | – |
+| dvojčata v řádcích pod sebou (proti stránce) | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ab | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | – | – | – | – | – | – |
+| oblek při stejném středu, ab | – | – | – | – | – | – |
+| oblek při stejném středu, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | – | 0,30 (0,086) | – | – | – | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 0,59 (0,647) | 0,59 (0,568) | 0,54 (0,829) | 0,56 (0,559) | 0,65 (0,190) | 0,65 (0,171) |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | – | – | – | – | – | – |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | – | – | – | – | – | – |
+
+### kolo f57v, celý text
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,71 (0,056) | 0,73 (0,030) | 0,76 (0,017) | 0,76 (0,018) | 0,76 (0,017) | 0,74 (0,021) |
+| vedle sebe ve slově, ba | 0,71 (0,056) | 0,71 (0,049) | 0,67 (0,136) | 0,67 (0,120) | 0,65 (0,174) | 0,69 (0,077) |
+| šev: konec slova, začátek dalšího, ab | 0,57 (0,600) | 0,56 (0,682) | 0,60 (0,419) | 0,60 (0,421) | 0,61 (0,402) | 0,64 (0,257) |
+| šev: konec slova, začátek dalšího, ba | 0,72 (0,080) | 0,73 (0,085) | 0,70 (0,123) | 0,79 (0,016) | 0,74 (0,059) | 0,75 (0,043) |
+| kraje slova: první a poslední znak, ab | 0,56 (0,588) | 0,53 (0,796) | 0,58 (0,559) | 0,54 (0,762) | 0,56 (0,588) | 0,51 (0,954) |
+| kraje slova: první a poslední znak, ba | 0,57 (0,522) | 0,50 (0,956) | 0,64 (0,290) | 0,50 (0,997) | 0,60 (0,385) | 0,45 (0,684) |
+| začátky dvou slov za sebou, ab | 0,47 (0,819) | 0,58 (0,476) | 0,57 (0,526) | 0,50 (0,994) | 0,53 (0,806) | 0,45 (0,728) |
+| začátky dvou slov za sebou, ba | 0,54 (0,738) | 0,54 (0,682) | 0,69 (0,113) | 0,62 (0,307) | 0,59 (0,433) | 0,59 (0,459) |
+| konce dvou slov za sebou, ab | 0,51 (0,818) | 0,42 (0,612) | 0,54 (0,775) | 0,55 (0,704) | 0,49 (0,948) | 0,39 (0,342) |
+| konce dvou slov za sebou, ba | 0,55 (0,640) | 0,58 (0,481) | 0,68 (0,143) | 0,59 (0,489) | 0,56 (0,591) | 0,49 (0,934) |
+| začátky dvou řádků pod sebou, ab | 0,49 (0,918) | 0,46 (0,758) | 0,42 (0,569) | 0,44 (0,681) | 0,44 (0,652) | 0,50 (0,963) |
+| začátky dvou řádků pod sebou, ba | 0,42 (0,521) | 0,50 (0,997) | 0,39 (0,428) | 0,42 (0,551) | 0,41 (0,505) | 0,54 (0,740) |
+| kraje řádku: první a poslední znak, ab | 0,48 (0,873) | 0,59 (0,450) | 0,65 (0,260) | 0,65 (0,217) | 0,64 (0,240) | 0,59 (0,444) |
+| kraje řádku: první a poslední znak, ba | 0,54 (0,792) | 0,55 (0,710) | 0,61 (0,403) | 0,59 (0,477) | 0,59 (0,480) | 0,60 (0,355) |
+| záměna na začátku slova | 0,34 (0,312) | 0,33 (0,285) | 0,38 (0,472) | 0,44 (0,706) | 0,32 (0,248) | 0,30 (0,165) |
+| záměna na konci slova | 0,42 (0,599) | 0,42 (0,567) | 0,44 (0,723) | 0,42 (0,662) | 0,38 (0,468) | 0,26 (0,114) |
+| záměna kdekoli ve slově | 0,40 (0,402) | 0,42 (0,562) | 0,47 (0,942) | 0,40 (0,436) | 0,40 (0,494) | 0,41 (0,515) |
+| dvojčata na téže stránce | 0,56 (0,557) | 0,52 (0,791) | 0,38 (0,380) | 0,42 (0,562) | 0,41 (0,501) | 0,50 (0,973) |
+| dvojčata v témže řádku (proti stránce) | 0,46 (0,749) | 0,38 (0,428) | 0,45 (0,753) | 0,41 (0,556) | 0,27 (0,107) | 0,29 (0,114) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,50 (0,954) | 0,43 (0,559) | 0,41 (0,552) | 0,51 (0,911) | 0,36 (0,338) | 0,41 (0,526) |
+| oblek: a + střed + a a b, ab | 0,48 (0,781) | 0,46 (0,727) | 0,52 (0,875) | 0,66 (0,249) | 0,46 (0,521) | 0,52 (0,818) |
+| oblek: a + střed + a a b, ba | 0,50 (0,932) | 0,50 (0,944) | 0,62 (0,350) | 0,64 (0,300) | 0,52 (0,973) | 0,48 (0,849) |
+| oblek při stejném středu, ab | 0,43 (0,455) | 0,42 (0,339) | 0,44 (0,575) | 0,54 (0,732) | 0,42 (0,248) | 0,53 (0,696) |
+| oblek při stejném středu, ba | 0,53 (0,925) | 0,52 (0,940) | 0,53 (0,603) | 0,58 (0,442) | 0,54 (0,803) | 0,53 (0,712) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,32 (0,151) | 0,31 (0,108) | 0,29 (0,078) | 0,37 (0,271) | 0,37 (0,254) | 0,35 (0,223) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,37 (0,279) | 0,34 (0,192) | 0,35 (0,188) | 0,40 (0,388) | 0,47 (0,762) | 0,42 (0,518) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,37 (0,275) | 0,38 (0,290) | 0,39 (0,363) | 0,37 (0,276) | 0,41 (0,464) | 0,40 (0,375) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,40 (0,389) | 0,40 (0,384) | 0,38 (0,347) | 0,40 (0,442) | 0,35 (0,194) | 0,45 (0,641) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,36 (0,258) | 0,35 (0,196) | 0,28 (0,076) | 0,32 (0,128) | 0,31 (0,120) | 0,35 (0,191) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,42 (0,471) | 0,39 (0,364) | 0,46 (0,774) | 0,46 (0,730) | 0,43 (0,576) | 0,47 (0,809) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 0,55 (0,697) | 0,53 (0,809) | 0,60 (0,534) | 0,57 (0,647) | 0,58 (0,577) | 0,58 (0,597) |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 0,49 (0,965) | 0,47 (0,825) | 0,60 (0,495) | 0,55 (0,714) | 0,53 (0,877) | 0,54 (0,805) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,46 (0,645) | 0,45 (0,616) | 0,39 (0,375) | 0,35 (0,242) | 0,33 (0,157) | 0,55 (0,791) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 0,62 (0,401) | 0,61 (0,462) | 0,61 (0,420) | 0,55 (0,746) | 0,53 (0,903) | 0,56 (0,723) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,50 (0,920) | 0,55 (0,620) | 0,41 (0,488) | 0,36 (0,297) | 0,52 (0,832) | 0,57 (0,564) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 0,58 (0,391) | 0,52 (0,771) | 0,48 (0,912) | 0,39 (0,395) | 0,55 (0,661) | 0,63 (0,286) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,45 (0,644) | 0,48 (0,829) | 0,45 (0,696) | 0,32 (0,160) | 0,44 (0,639) | 0,51 (0,915) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 0,51 (0,972) | 0,46 (0,753) | 0,49 (0,959) | 0,45 (0,708) | 0,44 (0,688) | 0,50 (0,976) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 0,47 (0,890) | 0,47 (1,000) | 0,54 (0,609) | 0,49 (0,910) | 0,46 (0,907) | 0,40 (0,480) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 0,52 (0,810) | 0,46 (0,915) | 0,51 (0,860) | 0,46 (0,911) | 0,48 (0,997) | 0,48 (0,977) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 0,55 (0,730) | 0,45 (0,834) | 0,43 (0,712) | 0,40 (0,487) | 0,41 (0,585) | 0,40 (0,439) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,47 (0,795) | 0,41 (0,568) | 0,38 (0,452) | 0,40 (0,510) | 0,29 (0,128) | 0,41 (0,453) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 0,58 (0,639) | 0,60 (0,502) | 0,55 (0,753) | 0,49 (0,920) | 0,52 (0,870) | 0,49 (0,845) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 0,56 (0,742) | 0,57 (0,661) | 0,44 (0,600) | 0,49 (0,886) | 0,40 (0,397) | 0,50 (0,932) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 0,36 (0,285) | 0,39 (0,393) | 0,42 (0,600) | 0,49 (0,961) | 0,53 (0,840) | 0,55 (0,676) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,47 (0,784) | 0,45 (0,668) | 0,34 (0,268) | 0,53 (0,791) | 0,44 (0,609) | 0,50 (0,994) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 0,44 (0,685) | 0,36 (0,351) | 0,49 (0,977) | 0,55 (0,651) | 0,45 (0,715) | 0,53 (0,682) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 0,49 (0,949) | 0,46 (0,924) | 0,47 (0,897) | 0,63 (0,318) | 0,49 (0,932) | 0,49 (0,962) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,45 (0,538) | 0,51 (0,874) | 0,37 (0,102) | 0,39 (0,152) | 0,41 (0,269) | 0,42 (0,333) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,55 (0,580) | 0,59 (0,260) | 0,62 (0,135) | 0,63 (0,099) | 0,62 (0,120) | 0,59 (0,252) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,54 (0,638) | 0,51 (0,930) | 0,45 (0,468) | 0,46 (0,544) | 0,42 (0,305) | 0,43 (0,352) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,47 (0,774) | 0,53 (0,920) | 0,48 (0,881) | 0,63 (0,336) | 0,56 (0,753) | 0,53 (0,903) |
+
+### kolo f57v: souhrn
+
+| ruka | políček s výsledkem | hladina p < 0,05 | hladina p < 0,01 | rozptyl p < 0,05 | rozptyl p < 0,01 |
+|---|---|---|---|---|---|
+| ruka 1 | 305 | 14 (4,6 %) | 3 (1,0 %) | 8 (2,6 %) | 2 (0,7 %) |
+| ruka 2 | 291 | 8 (2,7 %) | 1 (0,3 %) | 2 (0,7 %) | 0 (0,0 %) |
+| ruka 3 | 306 | 7 (2,3 %) | 0 (0,0 %) | 2 (0,7 %) | 0 (0,0 %) |
+| ruka 5 | 60 | 2 (3,3 %) | 1 (1,7 %) | 1 (1,7 %) | 0 (0,0 %) |
+| celý text | 312 | 8 (2,6 %) | 0 (0,0 %) | 4 (1,3 %) | 0 (0,0 %) |
+
+Políčka s p < 0,01 (hladina nebo rozptyl), od nejmenšího:
+
+| ruka | podoba | míra | co | dvojic | hodnota | střed při přesazení | p |
+|---|---|---|---|---|---|---|---|
+| ruka 1 | bucket | vedle sebe ve slově, ab | hladina | 9 | 0,80 | 0,51 | 0,003 |
+| ruka 1 | opatrný řez | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | rozptyl | 7 | 0,81 | – | 0,004 |
+| ruka 1 | očištěný | vedle sebe ve slově, ab | hladina | 9 | 0,80 | 0,51 | 0,007 |
+| ruka 1 | očištěný | dvojčata v témže řádku (proti stránce) | rozptyl | 4 | 0,82 | – | 0,007 |
+| ruka 1 | jak je psán | vedle sebe ve slově, ab | hladina | 9 | 0,80 | 0,51 | 0,008 |
+| ruka 2 | bucket | vedle sebe ve slově, ab | hladina | 9 | 0,76 | 0,50 | 0,008 |
+| ruka 5 | volný řez | vedle sebe ve slově, ab | hladina | 6 | 0,80 | 0,50 | 0,010 |
+
+Rodiny (míra × ruka přes šest podob), kde je hladina v aspoň pěti podobách na téže straně s p < 0,05, a rodiny, kde je v aspoň pěti podobách rozptyl s p < 0,05. Medián p se násobí 1040 rodinami.
+
+| ruka | míra | co | hladiny v šesti podobách | medián p | × rodin |
+|---|---|---|---|---|---|
+| ruka 1 | vedle sebe ve slově, ab | hladina | 0,80 / 0,80 / 0,77 / 0,79 / 0,77 / 0,80 | 0,010 | 1,000 |
+| ruka 2 | vedle sebe ve slově, ab | hladina | 0,72 / 0,72 / 0,75 / 0,78 / 0,75 / 0,76 | 0,021 | 1,000 |
+| celý text | vedle sebe ve slově, ab | hladina | 0,71 / 0,73 / 0,76 / 0,76 / 0,76 / 0,74 | 0,019 | 1,000 |
+
+kolo f57v: takových rodin je 3 z 520.
+
+## Jednotlivé dvojice: kolo f57v
+
+Číslo je pořadí dvojice mezi srovnávacími dvojicemi v procentech (0 nejníž, 100 nejvýš), medián přes podoby textu, kde dvojice číslo má; `–` = číslo má v méně než třech podobách.
+
+### kolo f57v, ruka 1
+
+| míra | `o d` | `l o` | `s y` | `l g` | `f o` | `a r` | `v r` | `o k` | `l y` | `y f` | `d o` | `o l` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 76 | 63 | 88 | – | 91 | 85 | – | 88 | 83 | – | 42 | 96 |
+| vedle sebe ve slově, ba | 42 | 96 | 50 | – | 95 | 86 | – | 63 | 22 | 79 | 76 | 63 |
+| šev: konec slova, začátek dalšího, ab | 88 | 61 | 83 | – | – | – | – | 81 | 61 | 88 | 40 | 62 |
+| šev: konec slova, začátek dalšího, ba | 40 | 62 | 62 | – | – | 95 | – | 81 | 72 | – | 88 | 61 |
+| kraje slova: první a poslední znak, ab | 50 | 75 | 38 | – | – | 80 | – | 79 | 77 | – | 19 | 84 |
+| kraje slova: první a poslední znak, ba | 19 | 84 | 50 | – | – | – | – | 87 | 47 | 38 | 50 | 75 |
+| začátky dvou slov za sebou, ab | 29 | 72 | 83 | – | 86 | – | – | 50 | 50 | – | 62 | 93 |
+| začátky dvou slov za sebou, ba | 62 | 93 | 67 | – | 70 | 96 | – | 33 | 62 | – | 29 | 72 |
+| konce dvou slov za sebou, ab | 50 | 46 | 38 | – | – | 66 | – | 35 | 12 | – | 50 | 46 |
+| konce dvou slov za sebou, ba | 50 | 46 | 12 | – | – | 72 | – | 90 | 38 | – | 50 | 46 |
+| začátky dvou řádků pod sebou, ab | 64 | 75 | 50 | – | 75 | – | – | 30 | – | – | 8 | 17 |
+| začátky dvou řádků pod sebou, ba | 8 | 17 | 50 | – | – | – | – | 50 | – | – | 64 | 75 |
+| kraje řádku: první a poslední znak, ab | 50 | – | 38 | – | – | – | – | – | 30 | – | 83 | 15 |
+| kraje řádku: první a poslední znak, ba | 83 | 15 | 50 | – | – | – | – | – | 70 | 75 | 50 | – |
+| záměna na začátku slova | 33 | 46 | 33 | – | 47 | 17 | – | 32 | 50 | 29 | 33 | 46 |
+| záměna na konci slova | 50 | 28 | 38 | – | – | – | – | – | 42 | – | 50 | 28 |
+| záměna kdekoli ve slově | 34 | 49 | 38 | – | 38 | 21 | – | 66 | 42 | 46 | 34 | 49 |
+| dvojčata na téže stránce | 33 | 47 | 88 | – | 44 | – | – | 13 | 90 | 18 | 33 | 47 |
+| dvojčata v témže řádku (proti stránce) | 11 | 43 | 83 | – | – | – | – | 74 | 38 | – | 11 | 43 |
+| dvojčata v řádcích pod sebou (proti stránce) | 11 | 48 | 17 | – | – | – | – | 23 | 70 | – | 11 | 48 |
+| oblek: a + střed + a a b, ab | 17 | 50 | – | – | – | – | – | – | – | – | 25 | 56 |
+| oblek: a + střed + a a b, ba | 25 | 56 | – | – | – | – | – | – | 75 | – | 17 | 50 |
+| oblek při stejném středu, ab | 17 | 17 | – | – | – | – | – | – | – | – | 75 | 77 |
+| oblek při stejném středu, ba | 75 | 77 | – | – | – | – | – | – | 25 | – | 17 | 17 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 24 | 38 | 12 | – | 36 | 23 | – | 14 | 24 | – | 72 | 26 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 72 | 26 | – | – | – | – | – | 40 | 50 | – | 24 | 38 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 40 | 77 | 12 | – | – | 27 | – | 35 | 22 | – | 28 | 21 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 28 | 21 | – | – | – | 14 | – | 50 | 67 | – | 40 | 77 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 34 | 14 | 12 | – | 50 | 42 | – | 17 | 41 | – | 5 | 33 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 5 | 33 | – | – | – | 22 | – | 52 | 38 | – | 34 | 14 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 12 | 88 | 50 | – | – | 55 | – | 12 | 75 | – | 88 | 13 |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 88 | 13 | – | – | 83 | 70 | – | 67 | – | – | 12 | 88 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 83 | 62 | 50 | – | – | – | – | 33 | 34 | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | 12 | – | – | 38 | – | 50 | – | – | 83 | 62 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 50 | 60 | 50 | – | – | – | – | 75 | 19 | – | 50 | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 50 | – | 62 | – | – | 77 | – | – | 39 | – | 50 | 60 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 50 | 21 | 50 | – | – | – | – | 21 | 36 | – | 75 | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 75 | – | 38 | – | – | 34 | – | 70 | 21 | – | 50 | 21 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 62 | 74 | 50 | – | – | – | – | 79 | 17 | – | – | 75 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | 75 | 38 | – | – | 36 | – | 12 | – | – | 62 | 74 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 50 | – | 12 | – | – | 63 | – | – | – | – | 17 | 64 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 17 | 64 | 50 | – | – | – | – | 38 | 50 | 8 | 50 | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 50 | – | 62 | – | – | 64 | – | – | 50 | – | 75 | 67 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 75 | 67 | 50 | – | – | – | – | – | 10 | – | 50 | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 50 | – | 62 | – | – | 53 | – | – | 16 | – | 17 | 32 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 17 | 32 | 50 | – | – | – | – | 38 | 50 | – | 50 | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 50 | – | 25 | – | – | 33 | – | – | – | – | – | 50 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | 50 | – | – | – | – | – | 50 | 77 | – | 50 | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 7 | 77 | 12 | – | – | – | – | 6 | 15 | – | 93 | 23 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 89 | 20 | 62 | – | – | – | – | 82 | 95 | – | 11 | 80 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 35 | 50 | 38 | – | – | – | – | 9 | 50 | – | 65 | 50 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 40 | 16 | 12 | – | – | – | – | 9 | 75 | – | 40 | 16 |
+
+### kolo f57v, ruka 2
+
+| míra | `o d` | `l o` | `s y` | `l g` | `f o` | `a r` | `v r` | `o k` | `l y` | `y f` | `d o` | `o l` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 69 | 52 | 85 | – | 71 | 95 | – | 89 | 83 | – | 45 | 84 |
+| vedle sebe ve slově, ba | 45 | 84 | 62 | – | 80 | 87 | – | 61 | 50 | 74 | 69 | 52 |
+| šev: konec slova, začátek dalšího, ab | 80 | 42 | 79 | – | – | – | – | 72 | 32 | 61 | 58 | 79 |
+| šev: konec slova, začátek dalšího, ba | 58 | 79 | 85 | – | – | 98 | – | 50 | 87 | – | 80 | 42 |
+| kraje slova: první a poslední znak, ab | 54 | 75 | 15 | – | – | 94 | – | 51 | 71 | – | 21 | 70 |
+| kraje slova: první a poslední znak, ba | 21 | 70 | 38 | – | – | – | – | 75 | 17 | 82 | 54 | 75 |
+| začátky dvou slov za sebou, ab | 45 | 19 | 50 | – | 52 | 10 | – | 84 | 21 | – | 37 | 51 |
+| začátky dvou slov za sebou, ba | 37 | 51 | 75 | – | 33 | 97 | – | 62 | 54 | – | 45 | 19 |
+| konce dvou slov za sebou, ab | 75 | 51 | 15 | – | – | – | – | – | 78 | 75 | 25 | 62 |
+| konce dvou slov za sebou, ba | 25 | 62 | 33 | – | – | – | – | – | 87 | – | 75 | 51 |
+| začátky dvou řádků pod sebou, ab | 38 | 70 | 38 | – | – | – | – | – | 38 | – | 62 | 30 |
+| začátky dvou řádků pod sebou, ba | 62 | 30 | 38 | – | – | – | – | – | 62 | – | 38 | 70 |
+| kraje řádku: první a poslední znak, ab | 25 | – | 85 | – | – | 68 | – | – | 26 | – | – | 88 |
+| kraje řádku: první a poslední znak, ba | – | 88 | 50 | – | – | – | – | – | 18 | – | 25 | – |
+| záměna na začátku slova | 43 | 49 | 25 | – | – | 3 | – | 51 | 50 | – | 43 | 49 |
+| záměna na konci slova | 50 | 59 | 31 | – | – | – | – | – | 36 | – | 50 | 59 |
+| záměna kdekoli ve slově | 33 | 52 | 44 | – | 49 | 16 | – | 52 | 43 | 58 | 33 | 52 |
+| dvojčata na téže stránce | 54 | 82 | 83 | – | 13 | – | – | 26 | 30 | 42 | 54 | 82 |
+| dvojčata v témže řádku (proti stránce) | 57 | 43 | 17 | – | – | – | – | 49 | 17 | – | 57 | 43 |
+| dvojčata v řádcích pod sebou (proti stránce) | 66 | 73 | 44 | – | – | – | – | 78 | 23 | – | 66 | 73 |
+| oblek: a + střed + a a b, ab | 50 | 75 | – | – | – | 79 | – | – | 50 | – | – | 50 |
+| oblek: a + střed + a a b, ba | – | 50 | – | – | – | 46 | – | – | 50 | – | 50 | 75 |
+| oblek při stejném středu, ab | 50 | 62 | – | – | – | 81 | – | – | 50 | – | – | 66 |
+| oblek při stejném středu, ba | – | 66 | – | – | – | 43 | – | – | 50 | – | 50 | 62 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 53 | 14 | 27 | – | – | 20 | – | 20 | 11 | – | 24 | 61 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 24 | 61 | – | – | – | 45 | – | 16 | 38 | – | 53 | 14 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 40 | 62 | 62 | – | – | 2 | – | 30 | 87 | – | 40 | 31 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 40 | 31 | – | – | 18 | 12 | – | 19 | 56 | 62 | 40 | 62 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 12 | 31 | 38 | – | 93 | 20 | – | 18 | 43 | – | 64 | 31 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 64 | 31 | – | – | 61 | 33 | – | 61 | 79 | 91 | 12 | 31 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 96 | 46 | – | – | – | 61 | – | 45 | 75 | – | 32 | 10 |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 32 | 10 | – | – | 44 | 35 | – | 58 | – | – | 96 | 46 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | – | 76 | – | – | – | – | – | – | 18 | – | 17 | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 17 | – | 56 | – | – | 28 | – | – | 50 | – | – | 76 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | – | 82 | – | – | – | – | – | – | 17 | 25 | 57 | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 57 | – | 44 | – | – | 28 | – | – | 65 | – | – | 82 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 25 | 79 | – | – | – | – | – | – | 79 | 31 | 63 | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 63 | – | 85 | – | – | 32 | – | – | 61 | – | 25 | 79 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 87 | 6 | – | – | – | – | – | – | 87 | – | 15 | 50 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 15 | 50 | 50 | – | – | 56 | – | – | 17 | – | 87 | 6 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 38 | – | 15 | – | – | 81 | – | – | 44 | – | – | 59 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | – | 59 | 50 | – | – | – | – | – | 40 | – | 38 | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 50 | – | 85 | – | – | 6 | – | – | 70 | – | – | 55 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | 55 | – | – | – | – | – | – | 83 | 50 | 50 | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 47 | – | 83 | – | – | 60 | – | – | 24 | – | 81 | 21 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 81 | 21 | – | – | – | – | – | – | 83 | 34 | 47 | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 50 | – | 85 | – | – | 87 | – | – | 17 | – | – | 9 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | 9 | – | – | – | – | – | – | 17 | 88 | 50 | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 76 | 38 | 75 | – | – | – | – | 4 | 23 | – | 24 | 62 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 58 | 52 | 69 | – | – | – | – | 26 | 82 | – | 42 | 48 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 77 | 79 | 25 | – | – | – | – | 55 | 75 | – | 23 | 21 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 47 | 79 | 31 | – | – | – | – | 13 | 68 | – | 43 | 79 |
+
+### kolo f57v, ruka 3
+
+| míra | `o d` | `l o` | `s y` | `l g` | `f o` | `a r` | `v r` | `o k` | `l y` | `y f` | `d o` | `o l` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 71 | 47 | 83 | – | 62 | 91 | – | 88 | 77 | – | 53 | 72 |
+| vedle sebe ve slově, ba | 53 | 72 | 75 | – | 81 | 90 | – | 64 | 58 | 74 | 71 | 47 |
+| šev: konec slova, začátek dalšího, ab | 92 | 33 | 75 | – | – | – | – | 64 | 21 | 90 | 37 | 88 |
+| šev: konec slova, začátek dalšího, ba | 37 | 88 | 83 | – | – | 94 | – | 45 | 71 | – | 92 | 33 |
+| kraje slova: první a poslední znak, ab | 53 | 81 | 17 | – | – | 94 | – | 42 | 70 | – | 20 | 56 |
+| kraje slova: první a poslední znak, ba | 20 | 56 | 38 | – | – | – | – | 79 | 17 | 74 | 53 | 81 |
+| začátky dvou slov za sebou, ab | 35 | 49 | 75 | – | 94 | 30 | – | 42 | 38 | – | 37 | 66 |
+| začátky dvou slov za sebou, ba | 37 | 66 | 50 | – | 67 | 96 | – | 27 | 54 | – | 35 | 49 |
+| konce dvou slov za sebou, ab | 33 | 34 | 17 | – | – | 93 | – | 12 | 50 | – | 72 | 57 |
+| konce dvou slov za sebou, ba | 72 | 57 | 50 | – | – | 48 | – | 75 | 40 | – | 33 | 34 |
+| začátky dvou řádků pod sebou, ab | 50 | 50 | 50 | – | – | – | – | 68 | – | – | 30 | 75 |
+| začátky dvou řádků pod sebou, ba | 30 | 75 | 50 | – | – | – | – | 96 | – | – | 50 | 50 |
+| kraje řádku: první a poslední znak, ab | 17 | – | 44 | – | – | 18 | – | – | 50 | – | – | 35 |
+| kraje řádku: první a poslední znak, ba | – | 35 | 50 | – | – | – | – | – | 75 | 50 | 17 | – |
+| záměna na začátku slova | 42 | 51 | 25 | – | 44 | 4 | – | 33 | 50 | 25 | 42 | 51 |
+| záměna na konci slova | 50 | 31 | 50 | – | – | – | – | – | 30 | – | 50 | 31 |
+| záměna kdekoli ve slově | 60 | 51 | 50 | – | 27 | 20 | – | 56 | 47 | 61 | 60 | 51 |
+| dvojčata na téže stránce | 52 | 90 | 50 | – | 6 | – | – | 38 | 74 | 56 | 52 | 90 |
+| dvojčata v témže řádku (proti stránce) | 20 | 42 | 17 | – | – | – | – | 87 | 79 | – | 20 | 42 |
+| dvojčata v řádcích pod sebou (proti stránce) | 63 | 28 | 50 | – | – | – | – | 38 | 47 | – | 63 | 28 |
+| oblek: a + střed + a a b, ab | 62 | 62 | – | – | – | 81 | – | – | 50 | – | – | 31 |
+| oblek: a + střed + a a b, ba | – | 31 | – | – | – | 40 | – | – | 50 | – | 62 | 62 |
+| oblek při stejném středu, ab | 38 | 34 | – | – | – | 31 | – | – | 50 | – | – | 69 |
+| oblek při stejném středu, ba | – | 69 | – | – | – | 53 | – | – | 50 | – | 38 | 34 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 55 | 40 | 50 | – | – | 23 | – | 17 | 30 | – | 47 | 86 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 47 | 86 | – | – | – | 27 | – | 19 | 17 | – | 55 | 40 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 52 | 70 | 50 | – | – | 9 | – | 23 | 31 | – | 6 | 22 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 6 | 22 | – | – | – | 18 | – | 12 | 62 | – | 52 | 70 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 19 | 46 | 25 | – | – | 42 | – | 29 | 17 | – | 48 | 40 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 48 | 40 | – | – | – | 43 | – | 56 | 83 | – | 19 | 46 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 97 | 67 | – | – | – | 89 | – | 47 | 75 | – | 77 | 75 |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 77 | 75 | – | – | 30 | 55 | – | 68 | – | – | 97 | 67 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 72 | 18 | – | – | – | – | – | 23 | 25 | – | 50 | 50 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 50 | 50 | 25 | – | – | 33 | – | – | 71 | – | 72 | 18 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 74 | 82 | – | – | – | – | – | 75 | 21 | – | 42 | 50 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 42 | 50 | 50 | – | – | 28 | – | – | 20 | – | 74 | 82 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 9 | 19 | – | – | – | – | – | 64 | 17 | 75 | 90 | 43 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 90 | 43 | 83 | – | – | 30 | – | 58 | 50 | – | 9 | 19 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 62 | 34 | – | – | – | – | – | 60 | 17 | – | 12 | 75 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 12 | 75 | 50 | – | – | 97 | – | – | 50 | – | 62 | 34 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 11 | – | 27 | – | – | 83 | – | – | 50 | – | 75 | 75 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 75 | 75 | 50 | – | – | – | – | – | 75 | 75 | 11 | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 44 | – | 75 | – | – | 19 | – | – | 30 | – | – | 41 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | 41 | – | – | – | – | – | – | 75 | – | 44 | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 62 | 75 | 83 | – | – | 49 | – | 75 | 30 | – | 7 | 56 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 7 | 56 | – | – | – | – | – | 46 | 38 | 79 | 62 | 75 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 87 | 50 | – | – | – | 32 | – | – | 15 | – | – | 38 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | 38 | – | – | – | – | – | 75 | 83 | 50 | 87 | 50 |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 68 | 63 | 75 | – | – | – | – | 3 | 67 | – | 32 | 37 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 92 | 56 | 25 | – | – | – | – | 87 | 77 | – | 8 | 44 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 69 | 63 | 25 | – | – | – | – | 49 | 62 | – | 31 | 37 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 64 | 83 | 75 | – | – | – | – | 41 | 50 | – | 65 | 83 |
+
+### kolo f57v, ruka 5
+
+| míra | `o d` | `l o` | `s y` | `l g` | `f o` | `a r` | `v r` | `o k` | `l y` | `y f` | `d o` | `o l` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 73 | 28 | – | – | – | 92 | – | 95 | 62 | – | 52 | 81 |
+| vedle sebe ve slově, ba | 52 | 81 | – | – | – | – | – | 53 | 38 | – | 73 | 28 |
+| šev: konec slova, začátek dalšího, ab | 72 | 40 | – | – | – | – | – | – | 33 | – | 50 | – |
+| šev: konec slova, začátek dalšího, ba | 50 | – | – | – | – | 94 | – | – | 62 | – | 72 | 40 |
+| kraje slova: první a poslední znak, ab | 72 | – | – | – | – | 90 | – | – | 50 | – | 25 | 60 |
+| kraje slova: první a poslední znak, ba | 25 | 60 | – | – | – | – | – | – | 50 | – | 72 | – |
+| začátky dvou slov za sebou, ab | 72 | 72 | – | – | – | – | – | 3 | – | – | 66 | 70 |
+| začátky dvou slov za sebou, ba | 66 | 70 | – | – | – | – | – | 34 | – | – | 72 | 72 |
+| konce dvou slov za sebou, ab | – | 77 | – | – | – | – | – | – | 50 | – | – | 86 |
+| konce dvou slov za sebou, ba | – | 86 | – | – | – | – | – | – | 50 | – | – | 77 |
+| začátky dvou řádků pod sebou, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| záměna na začátku slova | 25 | – | – | – | – | – | – | 10 | – | – | 25 | – |
+| záměna na konci slova | – | – | – | – | – | – | – | – | 38 | – | – | – |
+| záměna kdekoli ve slově | 50 | 19 | – | – | – | 42 | – | 5 | 38 | – | 50 | 19 |
+| dvojčata na téže stránce | 7 | 75 | – | – | – | – | – | – | 50 | – | 7 | 75 |
+| dvojčata v témže řádku (proti stránce) | – | – | – | – | – | – | – | – | – | – | – | – |
+| dvojčata v řádcích pod sebou (proti stránce) | – | – | – | – | – | – | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ab | – | – | – | – | – | – | – | – | – | – | – | 62 |
+| oblek: a + střed + a a b, ba | – | 62 | – | – | – | – | – | – | – | – | – | – |
+| oblek při stejném středu, ab | – | – | – | – | – | – | – | – | – | – | – | 50 |
+| oblek při stejném středu, ba | – | 50 | – | – | – | – | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 59 | – | – | – | – | – | – | 23 | – | – | 23 | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 23 | – | – | – | – | – | – | – | – | – | 59 | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 36 | – | – | – | – | – | – | – | – | – | 32 | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 32 | – | – | – | – | – | – | – | – | – | 36 | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 44 | – | – | – | – | – | – | – | – | – | 62 | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 62 | – | – | – | – | – | – | – | – | – | 44 | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 95 | – | – | – | – | 38 | – | 65 | – | – | – | 56 |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | 56 | – | – | – | – | – | – | – | – | 95 | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | – | 12 | – | – | – | – | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – | – | – | – | – | – | 12 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | – | – | – | – | – | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | – | – | – | – | – | – | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | – | – | – | – | – | – | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | – | – | – | – | – | – | – | – | – | – | – | – |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | – | – | – | – | – | – | – | – | – | – | – | – |
+
+### kolo f57v, celý text
+
+| míra | `o d` | `l o` | `s y` | `l g` | `f o` | `a r` | `v r` | `o k` | `l y` | `y f` | `d o` | `o l` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 74 | 39 | 85 | – | 72 | 91 | – | 90 | 75 | 81 | 50 | 85 |
+| vedle sebe ve slově, ba | 50 | 85 | 62 | – | 82 | 89 | – | 70 | 57 | 81 | 74 | 39 |
+| šev: konec slova, začátek dalšího, ab | 83 | 39 | 79 | – | 12 | – | – | 83 | 32 | 71 | 51 | 82 |
+| šev: konec slova, začátek dalšího, ba | 51 | 82 | 73 | – | 88 | 98 | – | 62 | 92 | – | 83 | 39 |
+| kraje slova: první a poslední znak, ab | 54 | 69 | 15 | – | 33 | 90 | – | 59 | 71 | – | 27 | 83 |
+| kraje slova: první a poslední znak, ba | 27 | 83 | 25 | – | 50 | – | – | 85 | 21 | 67 | 54 | 69 |
+| začátky dvou slov za sebou, ab | 41 | 45 | 79 | – | 82 | 32 | – | 60 | 25 | 67 | 37 | 60 |
+| začátky dvou slov za sebou, ba | 37 | 60 | 79 | – | 59 | 97 | – | 42 | 50 | 91 | 41 | 45 |
+| konce dvou slov za sebou, ab | 46 | 41 | 15 | – | – | 89 | – | 18 | 44 | 44 | 62 | 58 |
+| konce dvou slov za sebou, ba | 62 | 58 | 17 | – | – | 89 | – | 87 | 65 | 70 | 46 | 41 |
+| začátky dvou řádků pod sebou, ab | 50 | 42 | 38 | – | 44 | – | – | 29 | 75 | – | 45 | 45 |
+| začátky dvou řádků pod sebou, ba | 45 | 45 | 38 | – | 21 | – | – | 81 | 38 | – | 50 | 42 |
+| kraje řádku: první a poslední znak, ab | 12 | – | 85 | – | – | 42 | – | – | 59 | – | 83 | 86 |
+| kraje řádku: první a poslední znak, ba | 83 | 86 | 62 | – | – | – | – | – | 18 | 81 | 12 | – |
+| záměna na začátku slova | 30 | 44 | 25 | – | 35 | 3 | – | 35 | 50 | 44 | 30 | 44 |
+| záměna na konci slova | 50 | 34 | 44 | – | – | 31 | – | – | 36 | – | 50 | 34 |
+| záměna kdekoli ve slově | 46 | 35 | 44 | – | 27 | 20 | – | 50 | 47 | 58 | 46 | 35 |
+| dvojčata na téže stránce | 12 | 92 | 83 | – | 16 | 45 | – | 46 | 31 | 51 | 12 | 92 |
+| dvojčata v témže řádku (proti stránce) | 24 | 25 | 15 | – | – | – | – | 67 | 42 | – | 24 | 25 |
+| dvojčata v řádcích pod sebou (proti stránce) | 61 | 25 | 44 | – | – | – | – | 19 | 75 | – | 61 | 25 |
+| oblek: a + střed + a a b, ab | 90 | 38 | – | – | – | 75 | – | 34 | 50 | – | 43 | 49 |
+| oblek: a + střed + a a b, ba | 43 | 49 | 50 | – | – | 28 | – | – | 75 | – | 90 | 38 |
+| oblek při stejném středu, ab | 58 | 28 | – | – | – | 28 | – | 43 | 50 | – | 70 | 56 |
+| oblek při stejném středu, ba | 70 | 56 | 50 | – | – | 50 | – | – | 75 | – | 58 | 28 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 57 | 30 | 17 | – | 62 | 18 | – | 18 | 13 | – | 37 | 44 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 37 | 44 | 50 | – | – | 45 | – | 39 | 17 | 31 | 57 | 30 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 46 | 72 | 50 | – | 34 | 5 | – | 28 | 50 | – | 40 | 20 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 40 | 20 | 75 | – | 18 | 11 | – | 56 | 61 | 13 | 46 | 72 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 21 | 28 | 17 | – | 76 | 41 | – | 19 | 44 | – | 26 | 29 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 26 | 29 | 62 | – | 52 | 40 | – | 51 | 68 | 64 | 21 | 28 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | 96 | 44 | 50 | – | – | 58 | – | 40 | 75 | – | 61 | 29 |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 61 | 29 | – | – | 25 | 42 | – | 65 | – | – | 96 | 44 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 77 | 62 | 38 | – | – | – | – | 31 | 17 | 22 | 52 | 28 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 52 | 28 | 50 | – | – | 22 | – | 81 | 92 | – | 77 | 62 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 39 | 76 | 75 | – | – | – | – | 61 | 17 | 14 | 53 | 75 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 53 | 75 | 44 | – | – | 38 | – | 82 | 40 | – | 39 | 76 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 22 | 35 | 75 | – | – | – | – | 19 | 17 | 72 | 67 | 50 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 67 | 50 | 44 | – | – | 38 | – | 71 | 50 | – | 22 | 35 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 93 | 24 | 50 | – | – | – | – | 58 | 34 | 28 | 31 | 62 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | 31 | 62 | 44 | – | – | 72 | – | 29 | 31 | – | 93 | 24 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 30 | 50 | 15 | – | – | 85 | – | 32 | 50 | – | 8 | 77 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 8 | 77 | 50 | – | – | – | – | 57 | 50 | 6 | 30 | 50 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 33 | 83 | 85 | – | – | 12 | – | – | 50 | – | 74 | 52 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 74 | 52 | 25 | – | – | – | – | – | 30 | 52 | 33 | 83 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 56 | 50 | 85 | – | – | 53 | – | 45 | 17 | – | 20 | 28 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 20 | 28 | 62 | – | – | – | – | 36 | 50 | 62 | 56 | 50 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 54 | 62 | 85 | – | – | 41 | – | – | 11 | – | – | 27 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | 27 | – | – | – | – | – | 38 | 77 | 31 | 54 | 62 |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 45 | 76 | 44 | – | 84 | 3 | – | 2 | 24 | 65 | 55 | 24 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 79 | 36 | 56 | – | 23 | 92 | – | 65 | 83 | 94 | 21 | 64 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 54 | 52 | 44 | – | 43 | 5 | – | 51 | 52 | 68 | 46 | 48 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 71 | 75 | 62 | – | 9 | – | – | 26 | 70 | 49 | 71 | 75 |
+
+### kolo f57v: počty
+
+V buňce: viděno / čekáno ze součinu okrajů, pořadí shora mezi srovnávacími dvojicemi. U míry se dvěma pořadími nejdřív pořadí ab, za středníkem ba.
+
+ruka 1, jak je psán:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `o d` | 886 / 300,8, 3. z 12; 243 / 538,5, 8. z 12 | 74 / 90,4, 5. z 12; 22 / 22,8, 3. z 4 | 27 / 26,5, 2. z 3; 39 / 85,9, 10. z 12 | 70 / 247,4, 9. z 12 | 14 / 14,0, 3. z 3; 6 / 11,7, 2. z 2 |
+| `l o` | 97 / 122,4, 5. z 13; 1970 / 572,1, 1. z 16 | 282 / 281,6, 7. z 16; 45 / 4,8, 2. z 3 | 4 / 3,1, 1. z 2; 407 / 307,6, 3. z 16 | 30 / 208,4, 6. z 16 | 5 / 4,9, 3. z 4; 228 / 162,7, 3. z 5 |
+| `s y` | 54 / 45,0, 1. z 4; 10 / 10,2, 2. z 3 | 36 / 20,9, 1. z 3; 149 / 122,7, 1. z 4 | 79 / 96,2, 3. z 4; 11 / 17,8, 1. z 1 | 93 / 52,6, 3. z 4 | 2 / 0,7, bez pořadí; 0 / 2,1, 1. z 1 |
+| `l g` | 9 / 1,1, bez pořadí; 0 / 0,2, bez pořadí | 2 / 1,6, bez pořadí; 0 / 0,1, bez pořadí | 0 / 0,3, bez pořadí; 0 / 0,0, bez pořadí | 14 / 3,8, 3. z 4 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+| `f o` | 26 / 16,6, 3. z 16; 34 / 12,2, 1. z 16 | 0 / 1,0, bez pořadí; 3 / 1,2, bez pořadí | 2 / 2,0, 2. z 4; 0 / 1,0, bez pořadí | 8 / 19,4, 10. z 16 | 0 / 0,0, bez pořadí; 0 / 0,2, bez pořadí |
+| `a r` | 504 / 177,4, 3. z 24; 87 / 27,9, 3. z 19 | 3 / 0,2, bez pořadí; 66 / 33,0, 2. z 20 | 32 / 31,4, 9. z 20; 0 / 0,1, bez pořadí | 3 / 57,1, 20. z 24 | 0 / 1,1, bez pořadí; 0 / 0,7, bez pořadí |
+| `v r` | nelze | nelze | nelze | nelze | nelze |
+| `o k` | 1169 / 384,5, 2. z 20; 400 / 413,7, 8. z 20 | 76 / 25,8, 1. z 7; 6 / 3,8, 2. z 7 | 4 / 3,8, 2. z 7; 30 / 24,8, 1. z 7 | 64 / 200,0, 10. z 20 | 0 / 1,7, bez pořadí; 0 / 0,4, bez pořadí |
+| `l y` | 89 / 67,6, 2. z 9; 7 / 57,8, 4. z 9 | 63 / 84,6, 3. z 9; 14 / 23,4, 4. z 9 | 20 / 18,3, 3. z 9; 86 / 106,0, 5. z 9 | 62 / 105,6, 7. z 12 | 1 / 0,5, bez pořadí; 6 / 6,5, 1. z 2 |
+| `y f` | 5 / 1,2, bez pořadí; 8 / 9,2, 3. z 16 | 9 / 6,0, 3. z 16; 1 / 0,3, bez pořadí | 0 / 0,3, bez pořadí; 10 / 12,1, 9. z 16 | 11 / 9,8, 9. z 16 | 1 / 0,3, bez pořadí; 0 / 0,0, bez pořadí |
+| `d o` | 243 / 538,5, 8. z 12; 886 / 300,8, 3. z 12 | 22 / 22,8, 3. z 4; 74 / 90,4, 5. z 12 | 39 / 85,9, 10. z 12; 27 / 26,5, 2. z 3 | 70 / 247,4, 9. z 12 | 6 / 11,7, 2. z 2; 14 / 14,0, 3. z 3 |
+| `o l` | 1970 / 572,1, 1. z 16; 97 / 122,4, 5. z 13 | 45 / 4,8, 2. z 3; 282 / 281,6, 7. z 16 | 407 / 307,6, 3. z 16; 4 / 3,1, 1. z 2 | 30 / 208,4, 6. z 16 | 228 / 162,7, 3. z 5; 5 / 4,9, 3. z 4 |
+
+ruka 1, samostatná slova:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `o d` | 732 / 224,7, 3. z 9; 223 / 498,1, 5. z 9 | 209 / 141,6, 1. z 8; 36 / 32,8, 4. z 6 | 18 / 23,0, 2. z 3; 30 / 112,3, 8. z 9 | 52 / 114,6, 6. z 9 | 12 / 13,9, 3. z 3; 1 / 10,1, 2. z 2 |
+| `l o` | 28 / 54,1, 6. z 9; 1950 / 576,3, 1. z 12 | 349 / 359,6, 5. z 12; 45 / 7,2, 2. z 4 | 3 / 2,2, 1. z 2; 520 / 392,8, 3. z 12 | 13 / 95,6, 7. z 12 | 2 / 1,8, bez pořadí; 247 / 183,3, 2. z 4 |
+| `s y` | 51 / 36,1, 1. z 4; 2 / 5,4, 2. z 2 | 38 / 20,7, 1. z 3; 151 / 131,1, 2. z 4 | 57 / 79,7, 4. z 4; 6 / 11,3, 1. z 1 | 63 / 32,3, 3. z 4 | 2 / 0,3, bez pořadí; 0 / 1,0, bez pořadí |
+| `l g` | nelze | nelze | nelze | nelze | nelze |
+| `f o` | 24 / 14,3, 1. z 9; 33 / 11,6, 1. z 9 | 0 / 0,9, bez pořadí; 3 / 1,6, bez pořadí | 0 / 1,9, bez pořadí; 0 / 0,9, bez pořadí | 4 / 17,0, 7. z 9 | 0 / 0,0, bez pořadí; 0 / 0,2, bez pořadí |
+| `a r` | 490 / 185,3, 4. z 24; 46 / 13,8, 3. z 18 | 2 / 0,2, bez pořadí; 101 / 42,7, 1. z 20 | 60 / 44,1, 4. z 20; 0 / 0,1, bez pořadí | 2 / 30,0, 19. z 24 | 0 / 0,5, bez pořadí; 0 / 0,2, bez pořadí |
+| `v r` | nelze | nelze | nelze | nelze | nelze |
+| `o k` | 1147 / 361,5, 3. z 15; 350 / 382,0, 6. z 15 | 84 / 39,8, 2. z 8; 43 / 14,3, 2. z 11 | 13 / 8,6, 3. z 9; 52 / 31,1, 2. z 6 | 56 / 117,1, 6. z 15 | 0 / 1,3, bez pořadí; 0 / 0,3, bez pořadí |
+| `l y` | 84 / 31,6, 2. z 9; 0 / 37,5, 9. z 9 | 66 / 91,4, 4. z 9; 20 / 24,7, 3. z 9 | 15 / 10,6, 2. z 9; 79 / 84,0, 5. z 9 | 39 / 49,4, 7. z 12 | 0 / 0,1, bez pořadí; 5 / 4,0, 1. z 2 |
+| `y f` | 5 / 0,8, bez pořadí; 7 / 8,3, 3. z 12 | 9 / 5,5, 1. z 12; 0 / 0,2, bez pořadí | 0 / 0,2, bez pořadí; 8 / 9,1, 8. z 12 | 5 / 8,8, 7. z 12 | 0 / 0,2, bez pořadí; 0 / 0,0, bez pořadí |
+| `d o` | 223 / 498,1, 5. z 9; 732 / 224,7, 3. z 9 | 36 / 32,8, 4. z 6; 209 / 141,6, 1. z 8 | 30 / 112,3, 8. z 9; 18 / 23,0, 2. z 3 | 52 / 114,6, 6. z 9 | 1 / 10,1, 2. z 2; 12 / 13,9, 3. z 3 |
+| `o l` | 1950 / 576,3, 1. z 12; 28 / 54,1, 6. z 9 | 45 / 7,2, 2. z 4; 349 / 359,6, 5. z 12 | 520 / 392,8, 3. z 12; 3 / 2,2, 1. z 2 | 13 / 95,6, 7. z 12 | 247 / 183,3, 2. z 4; 2 / 1,8, bez pořadí |
+
+ruka 1, bucket:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `o d` | 791 / 265,8, 3. z 12; 236 / 508,0, 7. z 12 | 150 / 104,9, 1. z 11; 23 / 20,9, 4. z 6 | 30 / 32,5, 3. z 4; 33 / 104,2, 11. z 12 | 64 / 176,3, 9. z 12 | 15 / 17,0, 3. z 3; 3 / 10,5, 1. z 2 |
+| `l o` | 86 / 121,7, 6. z 16; 1964 / 576,5, 1. z 16 | 291 / 302,8, 7. z 16; 31 / 4,7, 2. z 5 | 8 / 4,9, 2. z 5; 374 / 350,8, 7. z 16 | 32 / 192,6, 8. z 16 | 8 / 7,1, 1. z 4; 290 / 215,1, 3. z 5 |
+| `s y` | 61 / 55,7, 1. z 4; 36 / 10,1, 2. z 3 | 28 / 12,6, 1. z 3; 117 / 98,1, 2. z 4 | 104 / 119,2, 3. z 4; 12 / 17,8, 2. z 3 | 88 / 59,9, 3. z 4 | 2 / 1,6, bez pořadí; 1 / 2,7, 1. z 1 |
+| `l g` | nelze | nelze | nelze | nelze | nelze |
+| `f o` | 24 / 14,2, 2. z 12; 34 / 11,7, 1. z 12 | 0 / 0,9, bez pořadí; 2 / 1,3, bez pořadí | 0 / 1,8, bez pořadí; 0 / 0,9, bez pořadí | 5 / 17,1, 8. z 12 | 0 / 0,0, bez pořadí; 0 / 0,2, bez pořadí |
+| `a r` | 490 / 179,5, 4. z 24; 58 / 23,4, 3. z 23 | 2 / 0,2, bez pořadí; 89 / 30,3, 1. z 20 | 47 / 30,3, 3. z 20; 0 / 0,2, bez pořadí | 2 / 43,3, 20. z 24 | 0 / 0,9, bez pořadí; 4 / 1,9, bez pořadí |
+| `v r` | nelze | nelze | nelze | nelze | nelze |
+| `o k` | 1170 / 376,9, 3. z 20; 350 / 379,0, 8. z 20 | 61 / 27,6, 3. z 8; 43 / 14,5, 2. z 9 | 12 / 9,6, 2. z 9; 38 / 25,4, 1. z 8 | 62 / 143,1, 8. z 20 | 1 / 2,2, 2. z 2; 0 / 0,3, bez pořadí |
+| `l y` | 93 / 69,9, 2. z 12; 0 / 50,8, 12. z 12 | 57 / 75,6, 4. z 9; 20 / 20,4, 3. z 9 | 24 / 24,5, 4. z 9; 91 / 92,4, 3. z 9 | 61 / 94,6, 10. z 12 | 0 / 0,5, bez pořadí; 6 / 4,9, 1. z 2 |
+| `y f` | 5 / 1,0, bez pořadí; 7 / 8,1, 3. z 12 | 9 / 5,6, 1. z 12; 0 / 0,2, bez pořadí | 0 / 0,2, bez pořadí; 7 / 8,9, 9. z 12 | 6 / 8,4, 7. z 12 | 0 / 0,2, bez pořadí; 0 / 0,0, bez pořadí |
+| `d o` | 236 / 508,0, 7. z 12; 791 / 265,8, 3. z 12 | 23 / 20,9, 4. z 6; 150 / 104,9, 1. z 11 | 33 / 104,2, 11. z 12; 30 / 32,5, 3. z 4 | 64 / 176,3, 9. z 12 | 3 / 10,5, 1. z 2; 15 / 17,0, 3. z 3 |
+| `o l` | 1964 / 576,5, 1. z 16; 86 / 121,7, 6. z 16 | 31 / 4,7, 2. z 5; 291 / 302,8, 7. z 16 | 374 / 350,8, 7. z 16; 8 / 4,9, 2. z 5 | 32 / 192,6, 8. z 16 | 290 / 215,1, 3. z 5; 8 / 7,1, 1. z 4 |
+
+celý text, jak je psán:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `o d` | 1949 / 1543,1, 7. z 25; 438 / 1453,2, 14. z 25 | 118 / 93,9, 6. z 18; 87 / 99,1, 11. z 21 | 90 / 108,2, 10. z 20; 49 / 95,9, 15. z 19 | 261 / 573,6, 15. z 25 | 22 / 33,0, 3. z 8; 7 / 12,3, 5. z 7 |
+| `l o` | 494 / 522,8, 7. z 10; 5092 / 1458,9, 2. z 10 | 939 / 1061,8, 7. z 10; 196 / 47,5, 2. z 6 | 46 / 36,7, 2. z 5; 1358 / 1089,6, 2. z 10 | 218 / 533,2, 7. z 10 | 36 / 65,3, 2. z 4; 397 / 371,3, 4. z 5 |
+| `s y` | 95 / 139,3, 1. z 3; 25 / 17,3, 1. z 2 | 56 / 36,1, 1. z 2; 372 / 311,2, 1. z 3 | 194 / 360,7, 3. z 3; 39 / 35,5, 1. z 2 | 228 / 109,0, 2. z 3 | 2 / 1,4, bez pořadí; 2 / 3,4, 1. z 1 |
+| `l g` | 12 / 3,7, 1. z 1; 0 / 0,5, bez pořadí | 4 / 2,3, 1. z 2; 0 / 1,0, bez pořadí | 6 / 3,7, 1. z 1; 0 / 0,3, bez pořadí | 35 / 8,8, 2. z 2 | 0 / 0,4, bez pořadí; 0 / 0,0, bez pořadí |
+| `f o` | 52 / 42,8, 8. z 25; 125 / 43,6, 4. z 25 | 0 / 2,8, 5. z 5; 7 / 2,6, 1. z 7 | 3 / 3,1, 3. z 7; 4 / 3,3, 3. z 5 | 37 / 52,1, 20. z 25 | 0 / 0,0, bez pořadí; 2 / 1,1, bez pořadí |
+| `a r` | 2829 / 661,9, 3. z 28; 566 / 128,8, 3. z 28 | 9 / 0,8, bez pořadí; 867 / 279,4, 1. z 25 | 467 / 267,4, 3. z 25; 0 / 0,5, bez pořadí | 10 / 197,4, 23. z 28 | 24 / 22,1, 3. z 10; 5 / 13,6, 7. z 9 |
+| `v r` | nelze | nelze | nelze | nelze | nelze |
+| `o k` | 5508 / 1441,5, 4. z 36; 653 / 1175,9, 12. z 36 | 118 / 39,0, 1. z 15; 17 / 16,8, 11. z 25 | 8 / 15,5, 16. z 24; 52 / 35,5, 3. z 16 | 154 / 411,0, 18. z 36 | 0 / 3,9, 8. z 8; 0 / 0,6, bez pořadí |
+| `l y` | 372 / 494,3, 2. z 5; 26 / 130,6, 2. z 5 | 134 / 181,9, 3. z 3; 788 / 539,6, 1. z 5 | 631 / 505,5, 2. z 5; 158 / 229,5, 3. z 3 | 245 / 328,0, 3. z 5 | 10 / 11,4, 1. z 1; 15 / 16,2, 1. z 2 |
+| `y f` | 21 / 3,9, 2. z 8; 24 / 40,5, 4. z 15 | 37 / 29,4, 5. z 15; 2 / 0,5, bez pořadí | 0 / 0,7, bez pořadí; 44 / 43,3, 7. z 15 | 34 / 32,0, 6. z 15 | 1 / 0,9, bez pořadí; 0 / 0,1, bez pořadí |
+| `d o` | 438 / 1453,2, 14. z 25; 1949 / 1543,1, 7. z 25 | 87 / 99,1, 11. z 21; 118 / 93,9, 6. z 18 | 49 / 95,9, 15. z 19; 90 / 108,2, 10. z 20 | 261 / 573,6, 15. z 25 | 7 / 12,3, 5. z 7; 22 / 33,0, 3. z 8 |
+| `o l` | 5092 / 1458,9, 2. z 10; 494 / 522,8, 7. z 10 | 196 / 47,5, 2. z 6; 939 / 1061,8, 7. z 10 | 1358 / 1089,6, 2. z 10; 46 / 36,7, 2. z 5 | 218 / 533,2, 7. z 10 | 397 / 371,3, 4. z 5; 36 / 65,3, 2. z 4 |
+
+celý text, samostatná slova:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `o d` | 1666 / 1436,2, 6. z 21; 399 / 1344,9, 11. z 21 | 379 / 157,1, 2. z 20; 118 / 134,5, 12. z 21 | 67 / 114,7, 12. z 21; 40 / 128,4, 11. z 16 | 155 / 262,3, 12. z 21 | 19 / 29,2, 1. z 6; 1 / 9,0, 4. z 5 |
+| `l o` | 210 / 294,8, 9. z 15; 5064 / 1472,3, 3. z 15 | 1218 / 1412,9, 9. z 15; 196 / 66,8, 2. z 12 | 34 / 32,4, 3. z 8; 1842 / 1420,7, 3. z 15 | 92 / 188,0, 9. z 15 | 4 / 46,2, 6. z 8; 425 / 388,0, 3. z 8 |
+| `s y` | 89 / 110,2, 1. z 4; 4 / 10,1, 2. z 3 | 59 / 36,2, 1. z 3; 381 / 326,1, 2. z 4 | 106 / 278,7, 4. z 4; 22 / 24,2, 2. z 3 | 140 / 59,6, 3. z 4 | 2 / 0,6, bez pořadí; 2 / 1,7, bez pořadí |
+| `l g` | nelze | nelze | nelze | nelze | nelze |
+| `f o` | 46 / 38,0, 6. z 20; 122 / 39,3, 4. z 20 | 0 / 2,4, 4. z 4; 7 / 4,2, 3. z 9 | 1 / 3,9, 7. z 7; 3 / 3,1, 3. z 5 | 22 / 43,7, 16. z 20 | 0 / 0,0, bez pořadí; 2 / 1,3, bez pořadí |
+| `a r` | 2799 / 686,2, 3. z 28; 337 / 65,9, 3. z 23 | 8 / 0,7, bez pořadí; 1060 / 356,1, 1. z 24 | 681 / 360,2, 3. z 24; 0 / 0,4, bez pořadí | 6 / 73,2, 23. z 28 | 2 / 8,3, 6. z 9; 0 / 7,0, 9. z 9 |
+| `v r` | nelze | nelze | nelze | nelze | nelze |
+| `o k` | 5463 / 1355,2, 4. z 36; 576 / 1097,2, 11. z 36 | 134 / 77,4, 4. z 21; 73 / 48,2, 9. z 26 | 37 / 25,5, 5. z 26; 110 / 57,7, 3. z 17 | 104 / 202,4, 18. z 36 | 0 / 2,8, 5. z 8; 0 / 0,5, bez pořadí |
+| `l y` | 354 / 301,3, 2. z 9; 2 / 87,7, 6. z 7 | 149 / 222,3, 5. z 6; 802 / 512,6, 1. z 9 | 535 / 343,4, 2. z 9; 145 / 202,6, 4. z 6 | 121 / 119,7, 6. z 9 | 1 / 6,6, 3. z 3; 12 / 10,7, 1. z 3 |
+| `y f` | 20 / 2,3, 2. z 11; 22 / 38,9, 3. z 16 | 37 / 32,4, 5. z 16; 0 / 0,4, bez pořadí | 0 / 0,4, bez pořadí; 54 / 41,1, 3. z 16 | 17 / 27,8, 10. z 16 | 0 / 0,6, bez pořadí; 0 / 0,1, bez pořadí |
+| `d o` | 399 / 1344,9, 11. z 21; 1666 / 1436,2, 6. z 21 | 118 / 134,5, 12. z 21; 379 / 157,1, 2. z 20 | 40 / 128,4, 11. z 16; 67 / 114,7, 12. z 21 | 155 / 262,3, 12. z 21 | 1 / 9,0, 4. z 5; 19 / 29,2, 1. z 6 |
+| `o l` | 5064 / 1472,3, 3. z 15; 210 / 294,8, 9. z 15 | 196 / 66,8, 2. z 12; 1218 / 1412,9, 9. z 15 | 1842 / 1420,7, 3. z 15; 34 / 32,4, 3. z 8 | 92 / 188,0, 9. z 15 | 425 / 388,0, 3. z 8; 4 / 46,2, 6. z 8 |
+
+### kolo f57v: dvojice na kraji pořadí ve všech podobách
+
+Dvojice, která je v míře a ruce v nejnižší nebo nejvyšší desetině pořadí v každé podobě, kde má číslo (aspoň v pěti), mezi aspoň 6 srovnávacími dvojicemi. Vedle: jak často totéž splní libovolná dvojice častých znaků.
+
+| ruka | míra | dvojice | pořadí v podobách (%) |
+|---|---|---|---|
+| ruka 1 | vedle sebe ve slově, ab | `o l` | 97 / 97 / 96 / 96 / 96 / 97 |
+| ruka 1 | vedle sebe ve slově, ba | `l o` | 97 / 97 / 96 / 96 / 96 / 97 |
+| ruka 1 | vedle sebe ve slově; první řádek odstavce proti ostatním, ab | `d o` | 4 / 4 / 6 / 6 / 6 / 4 |
+| ruka 1 | vedle sebe ve slově; první řádek odstavce proti ostatním, ba | `o d` | 4 / 4 / 6 / 6 / 6 / 4 |
+| ruka 1 | dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | `l y` | 95 / 95 / 95 / 95 / 95 / 96 |
+| ruka 2 | vedle sebe ve slově, ab | `a r` | 95 / 95 / 95 / 95 / 95 / 93 |
+| ruka 2 | šev: konec slova, začátek dalšího, ba | `a r` | 98 / 98 / 98 / 98 / 98 / 97 |
+| ruka 2 | kraje slova: první a poslední znak, ab | `a r` | 94 / 94 / 94 / 94 / 94 / 92 |
+| ruka 2 | vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | `a r` | 5 / 5 / 2 / 2 / 2 / 2 |
+| ruka 2 | vedle sebe ve slově; první řádek odstavce proti ostatním, ab | `f o` | 94 / 92 / 94 / 94 / 92 / 92 |
+| ruka 2 | vedle sebe ve slově; kolísání mezi stránkami, ab | `o d` | 96 / 96 / 97 / 96 / 95 / 95 |
+| ruka 2 | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 96 / 96 / 97 / 96 / 95 / 95 |
+| ruka 2 | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | `o k` | 4 / 4 / 2 / 2 / 4 / 4 |
+| ruka 3 | šev: konec slova, začátek dalšího, ba | `a r` | 94 / 94 / 92 / 94 / 94 / 97 |
+| ruka 3 | začátky dvou slov za sebou, ba | `a r` | 97 / 97 / 90 / 91 / 97 / 95 |
+| ruka 3 | začátky dvou řádků pod sebou, ba | `o k` | 94 / 96 / 97 / 97 / 96 / 96 |
+| ruka 3 | vedle sebe ve slově; kolísání mezi stránkami, ab | `o d` | 98 / 97 / 96 / 96 / 97 / 97 |
+| ruka 3 | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 98 / 97 / 96 / 96 / 97 / 97 |
+| ruka 3 | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | `o k` | 3 / 4 / 2 / 2 / 4 / 4 |
+| ruka 5 | vedle sebe ve slově, ab | `o k` | 95 / 95 / 95 / 98 / 94 / 94 |
+| ruka 5 | dvojčata na téže stránce | `o d` | 7 / 7 / 8 / 6 / 7 / 7 |
+| ruka 5 | dvojčata na téže stránce | `d o` | 7 / 7 / 8 / 6 / 7 / 7 |
+| ruka 5 | vedle sebe ve slově; kolísání mezi stránkami, ab | `o d` | 95 / 95 / 93 / 95 / 95 / 95 |
+| ruka 5 | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 95 / 95 / 93 / 95 / 95 / 95 |
+| celý text | šev: konec slova, začátek dalšího, ba | `a r` | 98 / 98 / 94 / 98 / 98 / 97 |
+| celý text | začátky dvou slov za sebou, ba | `a r` | 97 / 97 / 91 / 97 / 97 / 95 |
+| celý text | vedle sebe ve slově; kolísání mezi stránkami, ab | `o d` | 97 / 96 / 94 / 97 / 96 / 96 |
+| celý text | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 97 / 96 / 94 / 97 / 96 / 96 |
+| celý text | kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | `y f` | 6 / 6 / 6 / 5 / 5 / 6 |
+| celý text | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | `o k` | 5 / 2 / 2 / 2 / 2 / 2 |
+
+kolo f57v: 30 z 650 posuzovaných políček „dvojice × míra × ruka“ (4,6 %). Libovolná dvojice častých znaků: 1263 z 18180 (6,9 %).
+
+## Skupina jako celek: list f66r
+
+Hladina je průměrné pořadí dvojic skupiny mezi srovnávacími dvojicemi (0 nejníž, 1 nejvýš; 0,5 střed). V závorce p z obou stran proti téže skupině přesazené na jiné znaky. `–` = méně než čtyři dvojice s číslem.
+
+### list f66r, ruka 1
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,50 (0,942) | 0,50 (0,927) | 0,49 (0,819) | 0,49 (0,806) | 0,55 (0,738) | 0,53 (0,830) |
+| vedle sebe ve slově, ba | 0,52 (0,932) | 0,48 (0,794) | 0,44 (0,490) | 0,49 (0,775) | 0,46 (0,621) | 0,47 (0,709) |
+| šev: konec slova, začátek dalšího, ab | 0,49 (0,976) | 0,50 (0,948) | 0,48 (0,883) | 0,52 (0,852) | 0,53 (0,870) | 0,45 (0,698) |
+| šev: konec slova, začátek dalšího, ba | 0,32 (0,171) | 0,33 (0,209) | 0,43 (0,643) | 0,43 (0,585) | 0,47 (0,797) | 0,46 (0,795) |
+| kraje slova: první a poslední znak, ab | 0,35 (0,211) | 0,35 (0,232) | 0,36 (0,298) | 0,38 (0,295) | 0,36 (0,261) | 0,37 (0,311) |
+| kraje slova: první a poslední znak, ba | 0,44 (0,593) | 0,39 (0,354) | 0,38 (0,331) | 0,47 (0,742) | 0,42 (0,515) | 0,39 (0,372) |
+| začátky dvou slov za sebou, ab | 0,51 (0,942) | 0,54 (0,789) | 0,58 (0,481) | 0,56 (0,693) | 0,48 (0,860) | 0,59 (0,530) |
+| začátky dvou slov za sebou, ba | 0,32 (0,177) | 0,36 (0,272) | 0,31 (0,160) | 0,42 (0,484) | 0,33 (0,159) | 0,47 (0,762) |
+| konce dvou slov za sebou, ab | 0,54 (0,740) | 0,55 (0,679) | 0,56 (0,650) | 0,67 (0,188) | 0,53 (0,863) | 0,53 (0,763) |
+| konce dvou slov za sebou, ba | 0,60 (0,392) | 0,57 (0,555) | 0,47 (0,773) | 0,36 (0,291) | 0,59 (0,511) | 0,58 (0,534) |
+| začátky dvou řádků pod sebou, ab | 0,49 (0,860) | 0,46 (0,734) | 0,46 (0,740) | 0,46 (0,723) | 0,46 (0,707) | 0,46 (0,720) |
+| začátky dvou řádků pod sebou, ba | 0,46 (0,737) | 0,44 (0,589) | 0,44 (0,630) | 0,44 (0,585) | 0,44 (0,614) | 0,44 (0,582) |
+| kraje řádku: první a poslední znak, ab | 0,44 (0,548) | 0,63 (0,312) | 0,63 (0,377) | 0,63 (0,331) | 0,63 (0,338) | 0,63 (0,342) |
+| kraje řádku: první a poslední znak, ba | 0,44 (0,527) | 0,49 (0,907) | 0,49 (0,922) | 0,49 (0,905) | 0,49 (0,909) | 0,49 (0,862) |
+| záměna na začátku slova | 0,54 (0,729) | 0,51 (0,852) | 0,59 (0,489) | 0,51 (0,736) | 0,51 (0,832) | 0,52 (0,825) |
+| záměna na konci slova | 0,56 (0,678) | 0,56 (0,614) | 0,56 (0,651) | 0,56 (0,652) | 0,56 (0,632) | 0,52 (0,935) |
+| záměna kdekoli ve slově | 0,66 (0,132) | 0,65 (0,186) | 0,69 (0,088) | 0,66 (0,111) | 0,65 (0,172) | 0,64 (0,205) |
+| dvojčata na téže stránce | 0,50 (0,994) | 0,57 (0,571) | 0,59 (0,455) | 0,55 (0,667) | 0,62 (0,294) | 0,55 (0,690) |
+| dvojčata v témže řádku (proti stránce) | 0,48 (0,927) | 0,55 (0,707) | 0,58 (0,568) | 0,56 (0,563) | 0,55 (0,686) | 0,56 (0,601) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,35 (0,275) | 0,34 (0,232) | 0,26 (0,061) | 0,37 (0,330) | 0,30 (0,114) | 0,32 (0,134) |
+| oblek: a + střed + a a b, ab | 0,54 (0,939) | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | 0,40 (0,306) | 0,40 (0,400) | 0,45 (0,821) | 0,35 (0,320) | 0,46 (0,500) | 0,40 (0,370) |
+| oblek při stejném středu, ab | 0,69 (0,167) | – | – | – | – | – |
+| oblek při stejném středu, ba | 0,18 (0,056) | 0,24 (0,075) | 0,32 (0,286) | 0,19 (0,040) | 0,27 (0,053) | 0,30 (0,192) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,45 (0,689) | 0,36 (0,284) | 0,42 (0,547) | 0,43 (0,611) | 0,40 (0,402) | 0,42 (0,551) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,61 (0,411) | 0,60 (0,419) | 0,49 (0,926) | 0,57 (0,575) | 0,48 (0,863) | 0,62 (0,358) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,54 (0,722) | 0,57 (0,536) | 0,58 (0,468) | 0,56 (0,593) | 0,54 (0,686) | 0,59 (0,434) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,43 (0,676) | 0,44 (0,741) | 0,43 (0,652) | 0,46 (0,812) | 0,45 (0,727) | 0,43 (0,694) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,45 (0,793) | 0,49 (0,989) | 0,51 (0,869) | 0,40 (0,492) | 0,38 (0,401) | 0,40 (0,460) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,52 (0,835) | 0,61 (0,350) | 0,62 (0,303) | 0,64 (0,243) | 0,66 (0,198) | 0,56 (0,576) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,50 (0,875) | 0,46 (0,712) | 0,43 (0,599) | 0,36 (0,253) | 0,44 (0,550) | 0,46 (0,721) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 0,59 (0,611) | 0,59 (0,540) | 0,58 (0,540) | 0,59 (0,492) | 0,59 (0,491) | 0,48 (0,901) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,28 (0,128) | 0,35 (0,234) | 0,40 (0,437) | 0,41 (0,525) | 0,36 (0,273) | 0,35 (0,263) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 0,57 (0,622) | 0,63 (0,291) | 0,55 (0,737) | 0,46 (0,740) | 0,52 (0,887) | 0,64 (0,312) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,51 (0,981) | 0,56 (0,584) | 0,58 (0,474) | 0,60 (0,400) | 0,60 (0,443) | 0,62 (0,341) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 0,68 (0,146) | 0,59 (0,448) | 0,58 (0,460) | 0,55 (0,676) | 0,64 (0,244) | 0,62 (0,326) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | – | – | 0,47 (0,911) | 0,63 (0,241) | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 0,57 (0,483) | 0,46 (0,753) | 0,44 (0,595) | 0,45 (0,699) | 0,46 (0,786) | 0,36 (0,267) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,74 (0,055) | 0,36 (0,296) | 0,39 (0,388) | 0,26 (0,045) | 0,39 (0,442) | 0,43 (0,638) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 0,63 (0,300) | 0,63 (0,260) | – | – | – | 0,66 (0,176) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 0,57 (0,687) | 0,65 (0,232) | 0,63 (0,373) | 0,64 (0,240) | 0,71 (0,127) | 0,67 (0,221) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 0,30 (0,069) | 0,29 (0,064) | 0,40 (0,418) | 0,40 (0,418) | 0,36 (0,244) | 0,27 (0,064) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,64 (0,260) | 0,54 (0,812) | 0,56 (0,621) | 0,56 (0,605) | 0,55 (0,694) | 0,53 (0,782) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,53 (0,817) | 0,54 (0,722) | 0,61 (0,367) | 0,59 (0,426) | 0,60 (0,426) | 0,62 (0,279) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,39 (0,359) | 0,40 (0,385) | 0,38 (0,308) | 0,47 (0,802) | 0,43 (0,527) | 0,38 (0,307) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,55 (0,658) | 0,55 (0,644) | 0,51 (0,931) | 0,55 (0,687) | 0,54 (0,730) | 0,51 (0,919) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,63 (0,263) | 0,53 (0,758) | 0,54 (0,741) | 0,54 (0,736) | 0,59 (0,493) | 0,62 (0,312) |
+
+### list f66r, ruka 2
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,50 (0,982) | 0,50 (0,953) | 0,43 (0,511) | 0,41 (0,425) | 0,49 (0,906) | 0,44 (0,549) |
+| vedle sebe ve slově, ba | 0,58 (0,496) | 0,54 (0,734) | 0,53 (0,873) | 0,49 (0,894) | 0,45 (0,662) | 0,53 (0,811) |
+| šev: konec slova, začátek dalšího, ab | 0,56 (0,691) | 0,61 (0,482) | 0,50 (0,995) | 0,55 (0,675) | 0,49 (0,891) | 0,51 (0,909) |
+| šev: konec slova, začátek dalšího, ba | 0,52 (0,916) | 0,52 (0,923) | 0,48 (0,864) | 0,62 (0,388) | 0,57 (0,598) | 0,58 (0,530) |
+| kraje slova: první a poslední znak, ab | 0,44 (0,703) | 0,45 (0,752) | 0,49 (0,927) | 0,52 (0,910) | 0,51 (0,910) | 0,35 (0,245) |
+| kraje slova: první a poslední znak, ba | 0,39 (0,436) | 0,34 (0,261) | 0,39 (0,401) | 0,41 (0,533) | 0,33 (0,227) | 0,39 (0,389) |
+| začátky dvou slov za sebou, ab | 0,49 (0,918) | 0,51 (0,972) | 0,57 (0,614) | 0,54 (0,784) | 0,52 (0,853) | 0,45 (0,700) |
+| začátky dvou slov za sebou, ba | 0,36 (0,281) | 0,42 (0,526) | 0,44 (0,680) | 0,47 (0,811) | 0,42 (0,555) | 0,41 (0,489) |
+| konce dvou slov za sebou, ab | – | – | 0,41 (0,528) | 0,43 (0,575) | 0,35 (0,259) | 0,41 (0,486) |
+| konce dvou slov za sebou, ba | – | – | 0,49 (0,966) | 0,47 (0,841) | 0,43 (0,514) | 0,46 (0,781) |
+| začátky dvou řádků pod sebou, ab | 0,60 (0,405) | 0,53 (0,865) | 0,57 (0,622) | 0,57 (0,613) | 0,57 (0,627) | 0,53 (0,828) |
+| začátky dvou řádků pod sebou, ba | 0,48 (0,825) | 0,42 (0,486) | 0,43 (0,545) | 0,43 (0,534) | 0,43 (0,533) | 0,42 (0,450) |
+| kraje řádku: první a poslední znak, ab | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ba | 0,44 (0,620) | 0,37 (0,359) | 0,39 (0,410) | 0,39 (0,449) | 0,40 (0,495) | 0,38 (0,328) |
+| záměna na začátku slova | 0,50 (1,000) | 0,48 (0,942) | 0,63 (0,399) | 0,77 (0,078) | 0,59 (0,471) | 0,63 (0,354) |
+| záměna na konci slova | 0,73 (0,065) | 0,73 (0,037) | 0,53 (0,840) | 0,72 (0,074) | 0,72 (0,076) | 0,74 (0,020) |
+| záměna kdekoli ve slově | 0,66 (0,111) | 0,68 (0,071) | 0,76 (0,035) | 0,75 (0,025) | 0,69 (0,056) | 0,73 (0,024) |
+| dvojčata na téže stránce | 0,68 (0,200) | 0,58 (0,559) | 0,52 (0,926) | 0,53 (0,834) | 0,56 (0,654) | 0,58 (0,515) |
+| dvojčata v témže řádku (proti stránce) | 0,41 (0,459) | 0,34 (0,221) | 0,38 (0,392) | 0,57 (0,556) | 0,54 (0,640) | 0,44 (0,619) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,38 (0,366) | 0,54 (0,713) | 0,53 (0,801) | 0,60 (0,448) | 0,59 (0,462) | 0,52 (0,820) |
+| oblek: a + střed + a a b, ab | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | – | – | – | – | – | – |
+| oblek při stejném středu, ab | – | – | – | – | – | – |
+| oblek při stejném středu, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,35 (0,252) | 0,30 (0,112) | 0,49 (0,925) | 0,35 (0,225) | 0,39 (0,389) | 0,34 (0,187) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,61 (0,386) | 0,54 (0,770) | 0,63 (0,293) | 0,62 (0,393) | 0,62 (0,371) | 0,60 (0,411) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,43 (0,582) | 0,45 (0,662) | 0,59 (0,472) | 0,64 (0,333) | 0,58 (0,542) | 0,48 (0,864) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,33 (0,173) | 0,31 (0,134) | 0,39 (0,406) | 0,39 (0,410) | 0,43 (0,648) | 0,47 (0,815) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,58 (0,525) | 0,55 (0,636) | 0,62 (0,332) | 0,69 (0,147) | 0,67 (0,168) | 0,55 (0,678) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,53 (0,774) | 0,53 (0,756) | 0,54 (0,715) | 0,57 (0,580) | 0,49 (0,956) | 0,37 (0,329) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,43 (0,603) | 0,44 (0,637) | 0,51 (0,908) | 0,45 (0,756) | 0,46 (0,788) | 0,47 (0,864) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,44 (0,689) | 0,47 (0,816) | 0,52 (0,852) | 0,62 (0,481) | – | 0,52 (0,851) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,52 (0,876) | 0,40 (0,481) | 0,42 (0,606) | 0,38 (0,399) | 0,39 (0,416) | 0,39 (0,434) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | 0,46 (0,818) | 0,49 (0,984) | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,67 (0,135) | 0,57 (0,490) | 0,42 (0,672) | 0,36 (0,304) | 0,41 (0,463) | 0,52 (0,897) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | – | 0,52 (0,908) | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,54 (0,765) | 0,63 (0,384) | 0,50 (0,976) | 0,37 (0,297) | 0,45 (0,749) | 0,45 (0,675) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 0,30 (0,182) | 0,43 (0,830) | 0,58 (0,555) | 0,76 (0,061) | – | 0,30 (0,127) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,61 (0,372) | 0,41 (0,489) | 0,63 (0,299) | 0,53 (0,826) | 0,45 (0,687) | 0,44 (0,590) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,42 (0,537) | 0,48 (0,863) | 0,32 (0,141) | 0,42 (0,550) | 0,37 (0,281) | 0,55 (0,693) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,41 (0,431) | 0,40 (0,395) | 0,49 (0,974) | 0,53 (0,782) | 0,52 (0,849) | 0,37 (0,276) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,50 (0,925) | 0,57 (0,589) | 0,58 (0,565) | 0,51 (0,943) | 0,59 (0,539) | 0,62 (0,368) |
+
+### list f66r, ruka 3
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,52 (0,883) | 0,46 (0,723) | 0,43 (0,499) | 0,45 (0,665) | 0,50 (0,938) | 0,50 (0,999) |
+| vedle sebe ve slově, ba | 0,62 (0,314) | 0,62 (0,328) | 0,54 (0,770) | 0,51 (0,966) | 0,57 (0,542) | 0,63 (0,267) |
+| šev: konec slova, začátek dalšího, ab | 0,52 (0,947) | 0,51 (0,961) | 0,50 (0,991) | 0,51 (0,953) | 0,50 (0,996) | 0,57 (0,588) |
+| šev: konec slova, začátek dalšího, ba | 0,40 (0,405) | 0,39 (0,388) | 0,45 (0,644) | 0,55 (0,677) | 0,52 (0,878) | 0,48 (0,875) |
+| kraje slova: první a poslední znak, ab | 0,66 (0,247) | 0,46 (0,813) | 0,44 (0,676) | 0,60 (0,433) | 0,57 (0,548) | 0,57 (0,560) |
+| kraje slova: první a poslední znak, ba | 0,51 (0,938) | 0,49 (0,964) | 0,42 (0,539) | 0,53 (0,795) | 0,51 (0,931) | 0,53 (0,783) |
+| začátky dvou slov za sebou, ab | 0,48 (0,860) | 0,49 (0,877) | 0,46 (0,776) | 0,51 (0,921) | 0,45 (0,641) | 0,45 (0,693) |
+| začátky dvou slov za sebou, ba | 0,48 (0,864) | 0,47 (0,770) | 0,53 (0,792) | 0,53 (0,812) | 0,52 (0,874) | 0,46 (0,771) |
+| konce dvou slov za sebou, ab | 0,48 (0,868) | 0,49 (0,977) | 0,47 (0,786) | 0,61 (0,412) | 0,43 (0,626) | 0,48 (0,868) |
+| konce dvou slov za sebou, ba | 0,40 (0,450) | 0,42 (0,607) | 0,36 (0,262) | 0,30 (0,092) | 0,60 (0,418) | 0,49 (0,983) |
+| začátky dvou řádků pod sebou, ab | 0,44 (0,667) | 0,52 (0,919) | 0,55 (0,672) | 0,55 (0,720) | 0,52 (0,915) | 0,52 (0,930) |
+| začátky dvou řádků pod sebou, ba | 0,54 (0,785) | 0,59 (0,471) | 0,64 (0,304) | 0,64 (0,316) | 0,59 (0,508) | 0,59 (0,455) |
+| kraje řádku: první a poslední znak, ab | 0,57 (0,620) | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ba | 0,61 (0,342) | 0,38 (0,197) | 0,37 (0,234) | 0,37 (0,226) | 0,38 (0,257) | 0,38 (0,262) |
+| záměna na začátku slova | 0,62 (0,320) | 0,62 (0,289) | 0,69 (0,180) | 0,78 (0,042) | 0,69 (0,112) | 0,66 (0,232) |
+| záměna na konci slova | 0,60 (0,381) | 0,60 (0,333) | 0,69 (0,125) | 0,66 (0,181) | 0,73 (0,069) | 0,74 (0,035) |
+| záměna kdekoli ve slově | 0,68 (0,072) | 0,71 (0,029) | 0,71 (0,020) | 0,71 (0,044) | 0,74 (0,014) | 0,74 (0,016) |
+| dvojčata na téže stránce | 0,55 (0,684) | 0,53 (0,800) | 0,44 (0,720) | 0,63 (0,267) | 0,46 (0,769) | 0,47 (0,821) |
+| dvojčata v témže řádku (proti stránce) | 0,47 (0,798) | 0,48 (0,850) | 0,37 (0,311) | 0,43 (0,594) | 0,39 (0,307) | 0,47 (0,793) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,38 (0,414) | 0,52 (0,953) | 0,38 (0,307) | 0,53 (0,839) | 0,47 (0,785) | 0,59 (0,510) |
+| oblek: a + střed + a a b, ab | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | – | – | – | – | – | – |
+| oblek při stejném středu, ab | – | – | – | – | – | – |
+| oblek při stejném středu, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,34 (0,225) | 0,46 (0,766) | 0,51 (0,919) | 0,35 (0,216) | 0,52 (0,906) | 0,38 (0,340) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,48 (0,964) | 0,52 (0,941) | 0,53 (0,864) | 0,53 (0,842) | 0,48 (0,813) | 0,53 (0,881) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,58 (0,543) | 0,59 (0,486) | 0,42 (0,517) | 0,54 (0,773) | 0,32 (0,172) | 0,43 (0,613) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,39 (0,426) | 0,40 (0,440) | 0,51 (0,963) | 0,52 (0,922) | 0,48 (0,919) | 0,43 (0,601) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,48 (0,856) | 0,44 (0,648) | 0,61 (0,371) | 0,50 (0,964) | 0,57 (0,552) | 0,55 (0,627) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,38 (0,346) | 0,33 (0,199) | 0,39 (0,364) | 0,37 (0,306) | 0,37 (0,335) | 0,39 (0,373) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 0,56 (0,734) | – | – | – | – | 0,48 (0,931) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,46 (0,746) | 0,47 (0,838) | 0,52 (0,833) | 0,43 (0,692) | 0,43 (0,510) | 0,45 (0,729) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,28 (0,113) | 0,33 (0,138) | 0,40 (0,458) | 0,38 (0,352) | 0,39 (0,436) | 0,33 (0,140) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,48 (0,972) | 0,47 (0,901) | 0,45 (0,751) | 0,44 (0,733) | 0,47 (0,882) | 0,46 (0,734) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | 0,31 (0,168) | 0,42 (0,597) | 0,36 (0,325) | 0,36 (0,299) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 0,60 (0,558) | 0,56 (0,705) | 0,64 (0,289) | 0,60 (0,405) | 0,65 (0,304) | 0,55 (0,761) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,53 (0,950) | 0,51 (0,962) | 0,50 (0,961) | 0,49 (0,982) | 0,44 (0,680) | 0,44 (0,618) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | 0,28 (0,096) | 0,39 (0,405) | – | 0,31 (0,105) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,43 (0,562) | 0,47 (0,785) | 0,38 (0,403) | 0,44 (0,616) | 0,43 (0,658) | 0,41 (0,515) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 0,57 (0,645) | 0,56 (0,728) | 0,40 (0,463) | 0,33 (0,237) | 0,45 (0,724) | 0,49 (0,921) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,48 (0,894) | 0,48 (0,871) | 0,54 (0,744) | 0,54 (0,727) | 0,48 (0,841) | 0,51 (0,947) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,43 (0,615) | 0,41 (0,461) | 0,43 (0,571) | 0,43 (0,548) | 0,43 (0,584) | 0,47 (0,813) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,51 (0,923) | 0,51 (0,909) | 0,56 (0,608) | 0,58 (0,464) | 0,52 (0,823) | 0,43 (0,540) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,72 (0,093) | 0,60 (0,443) | 0,63 (0,269) | 0,67 (0,182) | 0,67 (0,173) | 0,61 (0,296) |
+
+### list f66r, ruka 5
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,46 (0,798) | 0,46 (0,794) | 0,45 (0,719) | 0,44 (0,646) | 0,41 (0,553) | 0,39 (0,452) |
+| vedle sebe ve slově, ba | 0,54 (0,758) | 0,54 (0,758) | 0,57 (0,552) | 0,57 (0,626) | 0,58 (0,522) | 0,53 (0,812) |
+| šev: konec slova, začátek dalšího, ab | – | – | – | 0,46 (0,724) | – | – |
+| šev: konec slova, začátek dalšího, ba | – | – | 0,49 (0,913) | – | 0,52 (0,952) | – |
+| kraje slova: první a poslední znak, ab | – | – | 0,56 (0,693) | – | – | 0,44 (0,677) |
+| kraje slova: první a poslední znak, ba | 0,58 (0,377) | 0,46 (0,640) | 0,40 (0,426) | 0,42 (0,502) | – | – |
+| začátky dvou slov za sebou, ab | 0,37 (0,317) | 0,34 (0,188) | 0,44 (0,631) | 0,41 (0,517) | 0,45 (0,716) | 0,52 (0,858) |
+| začátky dvou slov za sebou, ba | 0,39 (0,417) | 0,40 (0,412) | 0,47 (0,813) | 0,53 (0,811) | 0,53 (0,843) | 0,50 (0,991) |
+| konce dvou slov za sebou, ab | – | – | – | – | – | – |
+| konce dvou slov za sebou, ba | – | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ab | – | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ba | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ba | – | – | – | – | – | – |
+| záměna na začátku slova | 0,33 (0,175) | 0,33 (0,146) | 0,54 (0,765) | – | – | 0,39 (0,306) |
+| záměna na konci slova | – | – | – | – | – | – |
+| záměna kdekoli ve slově | 0,72 (0,076) | 0,72 (0,074) | 0,63 (0,270) | 0,69 (0,123) | 0,57 (0,438) | 0,67 (0,154) |
+| dvojčata na téže stránce | – | – | – | – | – | – |
+| dvojčata v témže řádku (proti stránce) | – | – | – | – | – | – |
+| dvojčata v řádcích pod sebou (proti stránce) | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ab | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | – | – | – | – | – | – |
+| oblek při stejném středu, ab | – | – | – | – | – | – |
+| oblek při stejném středu, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | – | – | – | – | – | – |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | – | – | – | – | – | – |
+
+### list f66r, celý text
+
+| míra | jak je psán | očištěný | opatrný řez | volný řez | samostatná slova | bucket |
+|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 0,52 (0,909) | 0,51 (0,983) | 0,49 (0,867) | 0,46 (0,709) | 0,48 (0,869) | 0,56 (0,634) |
+| vedle sebe ve slově, ba | 0,58 (0,557) | 0,56 (0,632) | 0,51 (0,988) | 0,54 (0,744) | 0,51 (0,911) | 0,56 (0,646) |
+| šev: konec slova, začátek dalšího, ab | 0,45 (0,653) | 0,48 (0,800) | 0,50 (0,972) | 0,51 (0,920) | 0,51 (0,935) | 0,50 (0,978) |
+| šev: konec slova, začátek dalšího, ba | 0,49 (0,863) | 0,50 (0,982) | 0,54 (0,732) | 0,52 (0,897) | 0,52 (0,899) | 0,52 (0,863) |
+| kraje slova: první a poslední znak, ab | 0,56 (0,610) | 0,43 (0,632) | 0,41 (0,465) | 0,49 (0,935) | 0,56 (0,654) | 0,46 (0,703) |
+| kraje slova: první a poslední znak, ba | 0,49 (0,964) | 0,55 (0,639) | 0,49 (0,897) | 0,50 (0,990) | 0,48 (0,897) | 0,47 (0,782) |
+| začátky dvou slov za sebou, ab | 0,52 (0,834) | 0,55 (0,646) | 0,57 (0,580) | 0,49 (0,978) | 0,57 (0,566) | 0,53 (0,812) |
+| začátky dvou slov za sebou, ba | 0,43 (0,594) | 0,45 (0,695) | 0,50 (0,973) | 0,42 (0,509) | 0,51 (0,901) | 0,49 (0,982) |
+| konce dvou slov za sebou, ab | 0,44 (0,771) | 0,39 (0,454) | 0,44 (0,641) | 0,57 (0,612) | 0,48 (0,880) | 0,35 (0,241) |
+| konce dvou slov za sebou, ba | 0,55 (0,645) | 0,53 (0,750) | 0,43 (0,563) | 0,39 (0,389) | 0,39 (0,351) | 0,53 (0,759) |
+| začátky dvou řádků pod sebou, ab | 0,52 (0,867) | 0,48 (0,921) | 0,49 (0,996) | 0,51 (0,855) | 0,51 (0,964) | 0,48 (0,890) |
+| začátky dvou řádků pod sebou, ba | 0,52 (0,846) | 0,48 (0,896) | 0,47 (0,906) | 0,50 (0,929) | 0,48 (0,882) | 0,48 (0,881) |
+| kraje řádku: první a poslední znak, ab | 0,48 (0,866) | 0,62 (0,330) | 0,62 (0,408) | 0,60 (0,427) | 0,62 (0,398) | 0,62 (0,365) |
+| kraje řádku: první a poslední znak, ba | 0,37 (0,293) | 0,29 (0,107) | 0,34 (0,197) | 0,30 (0,127) | 0,30 (0,128) | 0,29 (0,066) |
+| záměna na začátku slova | 0,58 (0,625) | 0,61 (0,486) | 0,66 (0,248) | 0,70 (0,199) | 0,62 (0,484) | 0,66 (0,340) |
+| záměna na konci slova | 0,61 (0,322) | 0,69 (0,122) | 0,65 (0,249) | 0,62 (0,335) | 0,67 (0,159) | 0,61 (0,326) |
+| záměna kdekoli ve slově | 0,69 (0,064) | 0,68 (0,088) | 0,77 (0,009) | 0,70 (0,058) | 0,72 (0,051) | 0,76 (0,020) |
+| dvojčata na téže stránce | 0,45 (0,737) | 0,38 (0,342) | 0,52 (0,838) | 0,59 (0,422) | 0,42 (0,566) | 0,39 (0,367) |
+| dvojčata v témže řádku (proti stránce) | 0,43 (0,540) | 0,44 (0,673) | 0,54 (0,718) | 0,50 (0,955) | 0,55 (0,670) | 0,60 (0,434) |
+| dvojčata v řádcích pod sebou (proti stránce) | 0,51 (0,970) | 0,55 (0,711) | 0,56 (0,533) | 0,57 (0,528) | 0,55 (0,658) | 0,60 (0,409) |
+| oblek: a + střed + a a b, ab | 0,62 (0,331) | 0,51 (0,847) | 0,63 (0,353) | 0,62 (0,374) | 0,54 (0,953) | 0,56 (0,715) |
+| oblek: a + střed + a a b, ba | 0,55 (0,701) | 0,67 (0,231) | 0,58 (0,548) | 0,55 (0,752) | 0,64 (0,267) | 0,67 (0,128) |
+| oblek při stejném středu, ab | 0,62 (0,427) | 0,57 (0,847) | 0,42 (0,581) | 0,55 (0,846) | 0,68 (0,219) | 0,58 (0,401) |
+| oblek při stejném středu, ba | 0,44 (0,529) | 0,50 (0,850) | 0,51 (0,860) | 0,39 (0,495) | 0,43 (0,524) | 0,42 (0,604) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 0,50 (0,979) | 0,39 (0,407) | 0,39 (0,360) | 0,33 (0,154) | 0,56 (0,636) | 0,47 (0,819) |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 0,61 (0,390) | 0,60 (0,437) | 0,68 (0,164) | 0,64 (0,277) | 0,61 (0,390) | 0,64 (0,243) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 0,62 (0,379) | 0,63 (0,327) | 0,55 (0,675) | 0,62 (0,332) | 0,53 (0,803) | 0,46 (0,741) |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 0,30 (0,133) | 0,29 (0,085) | 0,34 (0,211) | 0,35 (0,242) | 0,33 (0,178) | 0,36 (0,234) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 0,51 (0,984) | 0,54 (0,766) | 0,56 (0,578) | 0,62 (0,372) | 0,55 (0,717) | 0,53 (0,788) |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 0,56 (0,696) | 0,60 (0,456) | 0,49 (0,996) | 0,63 (0,337) | 0,57 (0,608) | 0,48 (0,863) |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 0,56 (0,660) | – | – | 0,68 (0,175) | – | 0,71 (0,141) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 0,44 (0,582) | 0,43 (0,543) | 0,43 (0,526) | 0,27 (0,072) | 0,38 (0,412) | 0,42 (0,495) |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 0,59 (0,558) | 0,61 (0,472) | 0,54 (0,870) | 0,56 (0,743) | 0,48 (0,757) | 0,48 (0,801) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 0,26 (0,073) | 0,25 (0,049) | 0,24 (0,044) | 0,36 (0,262) | 0,39 (0,422) | 0,34 (0,231) |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 0,63 (0,197) | 0,66 (0,196) | 0,57 (0,545) | 0,60 (0,481) | 0,68 (0,125) | 0,66 (0,221) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 0,58 (0,541) | 0,59 (0,538) | 0,55 (0,680) | 0,46 (0,805) | 0,57 (0,586) | 0,52 (0,846) |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 0,55 (0,699) | 0,58 (0,604) | 0,50 (0,985) | 0,51 (0,879) | 0,64 (0,313) | 0,59 (0,504) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 0,34 (0,235) | 0,22 (0,036) | 0,28 (0,141) | 0,31 (0,202) | 0,20 (0,025) | 0,33 (0,205) |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 0,52 (0,962) | 0,46 (0,908) | 0,38 (0,449) | 0,43 (0,646) | 0,50 (0,923) | 0,34 (0,181) |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 0,67 (0,158) | 0,51 (0,788) | 0,52 (0,823) | 0,46 (0,812) | 0,49 (0,912) | 0,51 (0,978) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | 0,71 (0,123) | 0,76 (0,043) | – | 0,54 (0,749) | – | 0,67 (0,193) |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 0,58 (0,626) | 0,66 (0,298) | 0,63 (0,329) | 0,66 (0,210) | 0,71 (0,114) | 0,69 (0,110) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 0,17 (0,010) | 0,23 (0,044) | 0,30 (0,170) | 0,41 (0,530) | 0,22 (0,033) | 0,33 (0,204) |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 0,53 (0,894) | 0,52 (0,902) | 0,44 (0,701) | 0,50 (0,985) | 0,48 (0,883) | 0,41 (0,473) |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 0,57 (0,595) | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 0,41 (0,661) | 0,45 (0,881) | 0,46 (0,807) | 0,48 (0,952) | 0,46 (0,727) | 0,41 (0,545) |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 0,60 (0,413) | 0,59 (0,472) | 0,56 (0,614) | 0,51 (0,948) | 0,57 (0,529) | 0,59 (0,447) |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 0,56 (0,586) | 0,52 (0,852) | 0,42 (0,467) | 0,44 (0,604) | 0,47 (0,778) | 0,61 (0,297) |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 0,47 (0,828) | 0,49 (0,905) | 0,49 (0,910) | 0,52 (0,855) | 0,55 (0,704) | 0,50 (0,970) |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 0,47 (0,723) | 0,49 (0,823) | 0,52 (0,915) | 0,59 (0,502) | 0,44 (0,558) | 0,51 (0,979) |
+
+### list f66r: souhrn
+
+| ruka | políček s výsledkem | hladina p < 0,05 | hladina p < 0,01 | rozptyl p < 0,05 | rozptyl p < 0,01 |
+|---|---|---|---|---|---|
+| ruka 1 | 265 | 2 (0,8 %) | 0 (0,0 %) | 6 (2,3 %) | 0 (0,0 %) |
+| ruka 2 | 207 | 5 (2,4 %) | 0 (0,0 %) | 2 (1,0 %) | 1 (0,5 %) |
+| ruka 3 | 226 | 7 (3,1 %) | 0 (0,0 %) | 6 (2,7 %) | 2 (0,9 %) |
+| ruka 5 | 43 | 0 (0,0 %) | 0 (0,0 %) | 2 (4,7 %) | 0 (0,0 %) |
+| celý text | 290 | 10 (3,4 %) | 2 (0,7 %) | 6 (2,1 %) | 2 (0,7 %) |
+
+Políčka s p < 0,01 (hladina nebo rozptyl), od nejmenšího:
+
+| ruka | podoba | míra | co | dvojic | hodnota | střed při přesazení | p |
+|---|---|---|---|---|---|---|---|
+| celý text | bucket | vedle sebe ve slově; kolísání mezi stránkami, ba | rozptyl | 4 | 0,85 | – | 0,001 |
+| celý text | volný řez | vedle sebe ve slově; kolísání mezi stránkami, ba | rozptyl | 4 | 0,81 | – | 0,003 |
+| ruka 3 | bucket | kraje slova: první a poslední znak; kolísání mezi stránkami, ba | rozptyl | 4 | 0,83 | – | 0,004 |
+| celý text | opatrný řez | záměna kdekoli ve slově | hladina | 8 | 0,77 | 0,48 | 0,009 |
+| ruka 3 | volný řez | kraje slova: první a poslední znak; kolísání mezi stránkami, ba | rozptyl | 4 | 0,82 | – | 0,010 |
+| celý text | jak je psán | kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | hladina | 5 | 0,17 | 0,49 | 0,010 |
+| ruka 2 | jak je psán | začátky dvou řádků pod sebou, ba | rozptyl | 6 | 0,70 | – | 0,010 |
+
+Rodiny (míra × ruka přes šest podob), kde je hladina v aspoň pěti podobách na téže straně s p < 0,05, a rodiny, kde je v aspoň pěti podobách rozptyl s p < 0,05. Medián p se násobí 1040 rodinami.
+
+| ruka | míra | co | hladiny v šesti podobách | medián p | × rodin |
+|---|---|---|---|---|---|
+| ruka 3 | záměna kdekoli ve slově | hladina | 0,68 / 0,71 / 0,71 / 0,71 / 0,74 / 0,74 | 0,025 | 1,000 |
+
+list f66r: takových rodin je 1 z 520.
+
+## Jednotlivé dvojice: list f66r
+
+Číslo je pořadí dvojice mezi srovnávacími dvojicemi v procentech (0 nejníž, 100 nejvýš), medián přes podoby textu, kde dvojice číslo má; `–` = číslo má v méně než třech podobách.
+
+### list f66r, ruka 1
+
+| míra | `y o` | `s sh` | `y d` | `d o` | `sh y` | `d s` | `s f` | `r t` |
+|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 16 | 50 | 75 | 42 | 82 | 50 | – | 32 |
+| vedle sebe ve slově, ba | 49 | 30 | 96 | 76 | 38 | 17 | – | 23 |
+| šev: konec slova, začátek dalšího, ab | 54 | 90 | 54 | 40 | – | 50 | – | 9 |
+| šev: konec slova, začátek dalšího, ba | 17 | – | 75 | 88 | 12 | 17 | – | – |
+| kraje slova: první a poslední znak, ab | 25 | – | 50 | 19 | 68 | 17 | – | – |
+| kraje slova: první a poslední znak, ba | 46 | 40 | 21 | 50 | – | 50 | – | 38 |
+| začátky dvou slov za sebou, ab | 41 | 80 | 67 | 62 | 50 | 33 | – | – |
+| začátky dvou slov za sebou, ba | 44 | 20 | 83 | 29 | 30 | 17 | – | 7 |
+| konce dvou slov za sebou, ab | 54 | – | 88 | 50 | 67 | 62 | – | 18 |
+| konce dvou slov za sebou, ba | 50 | – | 73 | 50 | 39 | 50 | – | 50 |
+| začátky dvou řádků pod sebou, ab | 25 | 38 | 83 | 8 | 38 | 83 | – | – |
+| začátky dvou řádků pod sebou, ba | 50 | 12 | 17 | 64 | 38 | 83 | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | 50 | 83 | 68 | 50 | – | – |
+| kraje řádku: první a poslední znak, ba | 75 | 12 | 21 | 50 | – | 50 | – | 85 |
+| záměna na začátku slova | 69 | 50 | 17 | 33 | 53 | 83 | 50 | 96 |
+| záměna na konci slova | 88 | – | 38 | 50 | – | 50 | – | – |
+| záměna kdekoli ve slově | 84 | 50 | 54 | 34 | 68 | 83 | 50 | 94 |
+| dvojčata na téže stránce | 67 | 70 | 75 | 33 | 96 | 83 | 17 | 46 |
+| dvojčata v témže řádku (proti stránce) | 61 | 88 | 94 | 11 | – | 50 | – | 36 |
+| dvojčata v řádcích pod sebou (proti stránce) | 72 | 12 | 25 | 11 | – | 50 | – | 20 |
+| oblek: a + střed + a a b, ab | – | – | 17 | 25 | 85 | – | – | – |
+| oblek: a + střed + a a b, ba | 70 | – | 15 | 17 | 62 | – | – | – |
+| oblek při stejném středu, ab | – | – | 50 | 75 | 88 | – | – | – |
+| oblek při stejném středu, ba | 30 | – | 15 | 17 | 27 | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 55 | – | 36 | 72 | 30 | 17 | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 66 | 88 | 17 | 24 | 75 | 75 | – | 71 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 67 | – | 75 | 28 | 32 | 75 | – | 66 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 7 | – | 21 | 40 | – | 75 | – | 73 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 53 | – | 89 | 5 | 22 | 50 | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 49 | 88 | 54 | 34 | – | 75 | – | 73 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | 38 | 88 | 38 | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 14 | – | 50 | 12 | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 21 | 70 | 88 | – | – | – | – | 8 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 50 | – | – | 83 | 50 | 50 | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 38 | 30 | 21 | 50 | – | 50 | – | 18 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 50 | – | – | 50 | 52 | 83 | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 48 | 88 | 88 | 75 | – | – | – | 4 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 50 | – | – | 50 | 95 | 50 | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 44 | 75 | 46 | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | 62 | 75 | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 50 | – | – | 17 | 28 | 83 | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 48 | 62 | 4 | 50 | – | – | – | 27 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | 50 | 75 | 80 | 50 | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 65 | 70 | 62 | 50 | – | 50 | – | 75 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 50 | – | – | 17 | 32 | 17 | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 62 | 62 | 79 | 50 | – | – | – | 16 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | 34 | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 10 | – | 52 | 50 | – | – | – | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 77 | 70 | 45 | 93 | 17 | 67 | – | 28 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 43 | 30 | 75 | 11 | 55 | 17 | – | 67 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 68 | 90 | 55 | 65 | 4 | 50 | – | 50 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 94 | 12 | 21 | 40 | 68 | 83 | – | 70 |
+
+### list f66r, ruka 2
+
+| míra | `y o` | `s sh` | `y d` | `d o` | `sh y` | `d s` | `s f` | `r t` |
+|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 11 | 75 | 49 | 45 | 85 | 33 | – | 36 |
+| vedle sebe ve slově, ba | 42 | 50 | 93 | 69 | 44 | 33 | – | 29 |
+| šev: konec slova, začátek dalšího, ab | 46 | 83 | 69 | 58 | – | 38 | – | 25 |
+| šev: konec slova, začátek dalšího, ba | 50 | – | 83 | 80 | 28 | 30 | – | – |
+| kraje slova: první a poslední znak, ab | 75 | – | 25 | 21 | 94 | 10 | – | – |
+| kraje slova: první a poslední znak, ba | 36 | 50 | 14 | 54 | – | 25 | – | 34 |
+| začátky dvou slov za sebou, ab | 31 | 83 | 62 | 37 | 35 | 60 | – | 51 |
+| začátky dvou slov za sebou, ba | 56 | 17 | 76 | 45 | 33 | 10 | – | 58 |
+| konce dvou slov za sebou, ab | 28 | – | 61 | 25 | 38 | 25 | – | 44 |
+| konce dvou slov za sebou, ba | 21 | – | 57 | 75 | 25 | 38 | – | 52 |
+| začátky dvou řádků pod sebou, ab | 50 | 17 | 90 | 62 | 54 | 62 | – | – |
+| začátky dvou řádků pod sebou, ba | 64 | 17 | 10 | 38 | 88 | 38 | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | – | – | 46 | 25 | – | – |
+| kraje řádku: první a poslední znak, ba | 42 | 17 | 36 | 25 | – | – | – | 73 |
+| záměna na začátku slova | 78 | 67 | 35 | 43 | 42 | 80 | – | 88 |
+| záměna na konci slova | 93 | – | 70 | 50 | – | 75 | – | – |
+| záměna kdekoli ve slově | 88 | 67 | 75 | 33 | 72 | 92 | 46 | 94 |
+| dvojčata na téže stránce | 78 | 50 | 95 | 54 | 11 | 90 | 12 | 77 |
+| dvojčata v témže řádku (proti stránce) | 63 | 33 | 40 | 57 | – | 20 | – | 26 |
+| dvojčata v řádcích pod sebou (proti stránce) | 70 | 25 | 50 | 66 | – | 50 | – | 40 |
+| oblek: a + střed + a a b, ab | – | – | 75 | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | – | – | 34 | 50 | – | – | – | – |
+| oblek při stejném středu, ab | – | – | 25 | – | – | – | – | – |
+| oblek při stejném středu, ba | – | – | 90 | 50 | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 64 | – | 5 | 24 | 17 | 70 | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 54 | – | 26 | 53 | 25 | 92 | – | 81 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 87 | – | 88 | 40 | 5 | 50 | – | 17 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 24 | – | 8 | 40 | – | 40 | – | 78 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 55 | – | 78 | 64 | 33 | 90 | – | 44 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 54 | 83 | 9 | 12 | – | 88 | – | 73 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | 32 | 75 | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | – | 28 | 96 | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 47 | 17 | 53 | 17 | – | – | – | 84 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | 15 | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 12 | – | 28 | 57 | – | – | – | 97 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | 79 | 67 | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 67 | 17 | 55 | 63 | – | – | – | 3 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | – | 25 | 50 | 62 | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 72 | – | 25 | 15 | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | 87 | 62 | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | – | – | – | 38 | 75 | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 60 | 83 | 10 | 38 | – | 50 | – | 61 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | 62 | 79 | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 70 | – | 88 | 50 | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | – | 81 | 28 | 25 | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 79 | 17 | 83 | 47 | – | – | – | 12 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | 14 | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 11 | – | 59 | 50 | – | – | – | 30 |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 34 | 83 | 70 | 24 | 66 | 30 | 17 | 36 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 38 | 17 | 91 | 42 | 54 | 10 | – | 30 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 50 | 83 | 90 | 23 | 14 | 20 | 88 | 15 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 78 | 83 | 70 | 43 | 34 | 30 | – | 49 |
+
+### list f66r, ruka 3
+
+| míra | `y o` | `s sh` | `y d` | `d o` | `sh y` | `d s` | `s f` | `r t` |
+|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 25 | – | 64 | 53 | 83 | 31 | – | 27 |
+| vedle sebe ve slově, ba | 46 | 50 | 90 | 71 | 88 | 69 | – | 20 |
+| šev: konec slova, začátek dalšího, ab | 50 | 83 | 69 | 37 | – | 25 | – | 32 |
+| šev: konec slova, začátek dalšího, ba | 12 | – | 66 | 92 | 28 | 40 | – | – |
+| kraje slova: první a poslední znak, ab | 62 | – | 62 | 20 | 94 | 30 | – | – |
+| kraje slova: první a poslední znak, ba | 38 | 50 | 8 | 53 | – | 75 | – | 75 |
+| začátky dvou slov za sebou, ab | 49 | 83 | 84 | 37 | 42 | 10 | – | 32 |
+| začátky dvou slov za sebou, ba | 56 | 17 | 95 | 35 | 83 | 50 | – | 27 |
+| konce dvou slov za sebou, ab | 32 | – | 72 | 72 | 67 | 25 | – | 11 |
+| konce dvou slov za sebou, ba | 21 | – | 47 | 33 | 81 | 25 | – | 44 |
+| začátky dvou řádků pod sebou, ab | 88 | 17 | 62 | 30 | 50 | 62 | – | – |
+| začátky dvou řádků pod sebou, ba | 38 | 83 | 62 | 50 | 83 | 38 | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | 50 | – | 58 | 75 | – | – |
+| kraje řádku: první a poslední znak, ba | 57 | 50 | 49 | 17 | – | – | – | 13 |
+| záměna na začátku slova | 77 | 83 | 57 | 42 | 67 | 90 | 50 | 82 |
+| záměna na konci slova | 92 | – | 74 | 50 | – | 75 | – | – |
+| záměna kdekoli ve slově | 85 | 83 | 81 | 60 | 78 | 90 | 21 | 88 |
+| dvojčata na téže stránce | 52 | 83 | 64 | 52 | 10 | 70 | 38 | 41 |
+| dvojčata v témže řádku (proti stránce) | 42 | 33 | 32 | 20 | – | 50 | – | 67 |
+| dvojčata v řádcích pod sebou (proti stránce) | 64 | 33 | 27 | 63 | – | 50 | – | 43 |
+| oblek: a + střed + a a b, ab | – | – | 62 | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | 59 | – | 23 | 62 | – | – | – | – |
+| oblek při stejném středu, ab | – | – | 63 | – | – | – | – | – |
+| oblek při stejném středu, ba | 62 | – | 92 | 38 | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 46 | – | 10 | 47 | 28 | 75 | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 62 | 75 | 27 | 55 | – | 7 | – | 84 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 81 | – | 96 | 6 | 15 | 66 | – | 46 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 46 | – | 19 | 52 | – | 12 | – | 77 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 61 | – | 84 | 48 | 17 | 69 | – | 26 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 43 | 17 | 21 | 19 | – | 60 | – | 63 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | 77 | 25 | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 8 | – | 38 | 97 | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 78 | 83 | 17 | 50 | – | – | – | 10 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | 72 | 28 | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 23 | – | 40 | 42 | – | – | – | 45 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | 74 | 94 | 17 | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 26 | 17 | 45 | 90 | – | – | – | 49 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 70 | – | – | 9 | 38 | 50 | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 29 | – | 25 | 12 | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | 62 | 38 | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 38 | – | 62 | 75 | 66 | 75 | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 75 | 83 | 20 | 11 | – | – | – | 45 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | 38 | 17 | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 71 | – | 91 | 44 | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 25 | – | – | 7 | 11 | 30 | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 58 | 17 | 74 | 62 | – | – | – | 3 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | 19 | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 4 | – | 83 | 87 | – | – | – | 22 |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 36 | 83 | 83 | 32 | 70 | 11 | – | 35 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 52 | 50 | 90 | 8 | 44 | 10 | – | 42 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 69 | 79 | 77 | 31 | 10 | 66 | – | 35 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 81 | 50 | 95 | 65 | 70 | 50 | – | 40 |
+
+### list f66r, ruka 5
+
+| míra | `y o` | `s sh` | `y d` | `d o` | `sh y` | `d s` | `s f` | `r t` |
+|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 28 | – | 37 | 52 | 62 | – | – | – |
+| vedle sebe ve slově, ba | 15 | – | 90 | 73 | – | – | – | 44 |
+| šev: konec slova, začátek dalšího, ab | 25 | – | 65 | 50 | – | – | – | – |
+| šev: konec slova, začátek dalšího, ba | 25 | – | 75 | 72 | 21 | – | – | – |
+| kraje slova: první a poslední znak, ab | 50 | – | 75 | 25 | 50 | – | – | – |
+| kraje slova: první a poslední znak, ba | 38 | – | 28 | 72 | – | – | – | 32 |
+| začátky dvou slov za sebou, ab | 36 | – | 9 | 66 | 50 | – | – | – |
+| začátky dvou slov za sebou, ba | 46 | – | 30 | 72 | 33 | – | – | – |
+| konce dvou slov za sebou, ab | 11 | – | 67 | – | 50 | – | – | – |
+| konce dvou slov za sebou, ba | 25 | – | 50 | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ab | – | – | – | – | – | – | – | – |
+| začátky dvou řádků pod sebou, ba | – | – | – | – | – | – | – | – |
+| kraje řádku: první a poslední znak, ab | – | – | – | – | 50 | – | – | – |
+| kraje řádku: první a poslední znak, ba | 38 | – | 83 | – | – | – | – | – |
+| záměna na začátku slova | 88 | – | 17 | 25 | 17 | – | – | – |
+| záměna na konci slova | – | – | – | – | – | – | – | – |
+| záměna kdekoli ve slově | 89 | – | 73 | 50 | 79 | – | – | 58 |
+| dvojčata na téže stránce | 38 | – | 52 | 7 | – | – | – | – |
+| dvojčata v témže řádku (proti stránce) | 50 | – | – | – | – | – | – | – |
+| dvojčata v řádcích pod sebou (proti stránce) | 50 | – | – | – | – | – | – | – |
+| oblek: a + střed + a a b, ab | – | – | 75 | – | – | – | – | – |
+| oblek: a + střed + a a b, ba | – | – | 38 | – | – | – | – | – |
+| oblek při stejném středu, ab | – | – | 62 | – | – | – | – | – |
+| oblek při stejném středu, ba | – | – | 50 | – | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | – | – | – | 23 | – | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 62 | – | 12 | 59 | – | – | – | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | – | – | – | 32 | – | – | – | – |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 88 | – | 10 | 36 | – | – | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | – | – | – | 62 | 25 | – | – | – |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 50 | – | 30 | 44 | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | – | – | – | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | – | – | 21 | 95 | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 66 | – | 12 | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | – | – | – | – | 50 | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 50 | – | 28 | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | – | – | – | – | 75 | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 66 | – | 17 | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | – | – | – | – | 83 | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 67 | – | 21 | – | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | – | – | – | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | – | – | – | – | 83 | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 83 | – | 38 | – | – | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | – | – | 50 | – | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 50 | – | 38 | – | – | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | – | – | – | – | 50 | – | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 25 | – | 77 | – | – | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | – | – | – | – | 50 | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 44 | – | 79 | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | – | – | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | – | – | – | – | – | – | – | – |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 50 | – | – | – | – | – | – | – |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 50 | – | – | – | – | – | – | – |
+
+### list f66r, celý text
+
+| míra | `y o` | `s sh` | `y d` | `d o` | `sh y` | `d s` | `s f` | `r t` |
+|---|---|---|---|---|---|---|---|---|
+| vedle sebe ve slově, ab | 16 | 75 | 40 | 50 | 85 | 50 | – | 29 |
+| vedle sebe ve slově, ba | 52 | 50 | 97 | 74 | 64 | 30 | 62 | 9 |
+| šev: konec slova, začátek dalšího, ab | 50 | 83 | 62 | 51 | 50 | 31 | 38 | 22 |
+| šev: konec slova, začátek dalšího, ba | 35 | – | 76 | 83 | 28 | 50 | – | – |
+| kraje slova: první a poslední znak, ab | 50 | – | 68 | 27 | 95 | 10 | – | – |
+| kraje slova: první a poslední znak, ba | 37 | 50 | 11 | 54 | – | 38 | 88 | 55 |
+| začátky dvou slov za sebou, ab | 44 | 83 | 72 | 37 | 54 | 64 | 62 | 20 |
+| začátky dvou slov za sebou, ba | 48 | 17 | 92 | 41 | 40 | 50 | 38 | 43 |
+| konce dvou slov za sebou, ab | 19 | – | 71 | 62 | 58 | 31 | – | 16 |
+| konce dvou slov za sebou, ba | 17 | – | 48 | 46 | 64 | 50 | – | 59 |
+| začátky dvou řádků pod sebou, ab | 79 | 17 | 68 | 45 | 37 | 50 | – | – |
+| začátky dvou řádků pod sebou, ba | 52 | 50 | 21 | 50 | 63 | 50 | – | – |
+| kraje řádku: první a poslední znak, ab | 25 | – | 75 | 83 | 38 | 90 | – | – |
+| kraje řádku: první a poslední znak, ba | 41 | 17 | 11 | 12 | – | 25 | – | 72 |
+| záměna na začátku slova | 65 | 83 | 55 | 30 | 60 | 82 | 50 | 90 |
+| záměna na konci slova | 71 | – | 58 | 50 | – | 83 | – | – |
+| záměna kdekoli ve slově | 83 | 67 | 74 | 46 | 85 | 90 | 44 | 90 |
+| dvojčata na téže stránce | 65 | 50 | 91 | 12 | 40 | 28 | 15 | 55 |
+| dvojčata v témže řádku (proti stránce) | 69 | 83 | 45 | 24 | 92 | 30 | – | 25 |
+| dvojčata v řádcích pod sebou (proti stránce) | 83 | 50 | 32 | 61 | 92 | 54 | – | 21 |
+| oblek: a + střed + a a b, ab | 75 | – | 70 | 43 | 50 | – | – | – |
+| oblek: a + střed + a a b, ba | 53 | – | 33 | 90 | 75 | – | – | – |
+| oblek při stejném středu, ab | 54 | – | 30 | 70 | 75 | – | – | – |
+| oblek při stejném středu, ba | 42 | – | 50 | 58 | 25 | – | – | – |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ab | 25 | 75 | 28 | 37 | 39 | 30 | – | 81 |
+| vedle sebe ve slově; první slovo řádku proti ostatním, ba | 75 | 83 | 31 | 57 | 73 | 36 | – | 88 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | 82 | – | 96 | 40 | 28 | 50 | – | 56 |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | 15 | 17 | 8 | 46 | – | 10 | – | 89 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ab | 68 | 75 | 72 | 26 | 42 | 72 | – | 50 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním, ba | 52 | 83 | 26 | 21 | 48 | 70 | – | 88 |
+| vedle sebe ve slově; kolísání mezi stránkami, ab | – | – | 90 | 61 | 25 | – | – | – |
+| vedle sebe ve slově; kolísání mezi stránkami, ba | 6 | – | 93 | 96 | 83 | – | – | – |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ab | 42 | 50 | 66 | 52 | – | – | – | 3 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním, ba | 77 | – | – | 77 | 20 | 44 | – | – |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | 14 | 17 | 22 | 53 | – | 38 | – | 23 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | 50 | – | 79 | 39 | 91 | 60 | – | – |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | 57 | 83 | 64 | 67 | – | 25 | – | 45 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ba | 76 | – | 48 | 22 | 76 | 70 | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ab | 21 | 25 | 14 | 31 | – | – | – | – |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami, ba | – | – | 50 | 93 | 71 | – | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ab | 75 | – | 25 | 8 | 50 | 56 | – | – |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním, ba | 57 | 83 | 7 | 30 | – | 75 | – | 53 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ab | – | – | 75 | 74 | 66 | 88 | – | – |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním, ba | 77 | 83 | 90 | 33 | – | 50 | – | 58 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | 27 | – | 50 | 20 | 5 | 20 | – | – |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | 78 | 17 | 97 | 56 | – | 25 | – | 12 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ab | 50 | – | – | – | 5 | – | – | – |
+| kraje slova: první a poslední znak; kolísání mezi stránkami, ba | 10 | 17 | 62 | 54 | – | – | – | 61 |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 59 | 83 | 80 | 55 | 58 | 40 | 79 | 12 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 58 | 17 | 96 | 21 | 58 | 10 | 88 | 61 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 56 | 83 | 60 | 46 | 8 | 50 | 62 | 29 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 85 | 17 | 82 | 71 | 17 | 50 | 12 | 56 |
+
+### list f66r: počty
+
+V buňce: viděno / čekáno ze součinu okrajů, pořadí shora mezi srovnávacími dvojicemi. U míry se dvěma pořadími nejdřív pořadí ab, za středníkem ba.
+
+ruka 1, jak je psán:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `y o` | 22 / 148,0, 9. z 13; 74 / 809,2, 8. z 16 | 383 / 453,7, 8. z 16; 18 / 28,1, 3. z 3 | 29 / 30,8, 2. z 2; 474 / 535,1, 9. z 16 | 272 / 361,4, 3. z 16 | 4 / 2,4, 1. z 4; 9 / 5,9, 2. z 5 |
+| `s sh` | 5 / 4,4, 2. z 3; 2 / 17,3, 4. z 5 | 54 / 40,7, 1. z 5; 1 / 0,8, bez pořadí | 0 / 0,3, bez pořadí; 19 / 29,4, 4. z 5 | 44 / 16,5, 3. z 5 | 0 / 0,0, bez pořadí; 0 / 0,1, bez pořadí |
+| `y d` | 94 / 30,4, 3. z 9; 722 / 297,2, 1. z 12 | 486 / 437,9, 6. z 12; 17 / 6,8, 1. z 1 | 14 / 9,1, 1. z 1; 300 / 514,8, 10. z 12 | 76 / 125,4, 6. z 12 | 44 / 44,4, 3. z 3; 41 / 90,2, 4. z 4 |
+| `d o` | 243 / 538,5, 8. z 12; 886 / 300,8, 3. z 12 | 22 / 22,8, 3. z 4; 74 / 90,4, 5. z 12 | 39 / 85,9, 10. z 12; 27 / 26,5, 2. z 3 | 70 / 247,4, 9. z 12 | 6 / 11,7, 2. z 2; 14 / 14,0, 3. z 3 |
+| `sh y` | 146 / 138,2, 4. z 20; 22 / 7,9, 4. z 11 | 0 / 0,9, bez pořadí; 181 / 265,6, 18. z 20 | 329 / 303,5, 8. z 20; 2 / 0,5, bez pořadí | 41 / 57,5, 7. z 20 | 6 / 3,8, 1. z 4; 6 / 4,5, 2. z 4 |
+| `d s` | 10 / 37,1, 2. z 3; 0 / 16,7, 3. z 3 | 5 / 6,2, 1. z 1; 24 / 67,1, 3. z 3 | 25 / 49,8, 3. z 3; 3 / 4,8, 1. z 1 | 113 / 36,0, 1. z 3 | 2 / 1,0, bez pořadí; 0 / 0,2, bez pořadí |
+| `s f` | 1 / 0,7, bez pořadí; 0 / 1,1, bez pořadí | 0 / 0,9, bez pořadí; 0 / 0,3, bez pořadí | 0 / 0,2, bez pořadí; 3 / 1,2, bez pořadí | 11 / 2,8, 2. z 4 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+| `r t` | 0 / 11,8, 14. z 18; 0 / 87,9, 19. z 24 | 5 / 33,5, 15. z 16; 0 / 0,3, bez pořadí | 0 / 0,1, bez pořadí; 52 / 49,9, 6. z 16 | 50 / 33,5, 1. z 24 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+
+ruka 1, samostatná slova:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `y o` | 4 / 89,0, 9. z 9; 53 / 798,6, 7. z 12 | 383 / 508,5, 6. z 12; 35 / 37,9, 3. z 4 | 15 / 26,9, 2. z 2; 516 / 597,3, 7. z 12 | 174 / 203,8, 3. z 12 | 3 / 1,6, bez pořadí; 9 / 5,6, 1. z 4 |
+| `s sh` | 4 / 2,2, 1. z 3; 2 / 14,8, 4. z 5 | 53 / 41,6, 1. z 5; 1 / 1,4, bez pořadí | 0 / 0,1, bez pořadí; 22 / 28,5, 3. z 5 | 26 / 10,8, 3. z 5 | 0 / 0,0, bez pořadí; 0 / 0,1, bez pořadí |
+| `y d` | 34 / 14,6, 2. z 7; 710 / 290,6, 1. z 12 | 517 / 483,3, 7. z 12; 16 / 8,3, 1. z 2 | 7 / 4,9, 1. z 1; 324 / 533,0, 10. z 12 | 42 / 59,2, 6. z 12 | 29 / 30,3, 3. z 3; 21 / 75,7, 3. z 3 |
+| `d o` | 223 / 498,1, 5. z 9; 732 / 224,7, 3. z 9 | 36 / 32,8, 4. z 6; 209 / 141,6, 1. z 8 | 30 / 112,3, 8. z 9; 18 / 23,0, 2. z 3 | 52 / 114,6, 6. z 9 | 1 / 10,1, 2. z 2; 12 / 13,9, 3. z 3 |
+| `sh y` | 146 / 141,8, 4. z 20; 3 / 3,2, 5. z 7 | 0 / 1,4, bez pořadí; 182 / 259,5, 18. z 20 | 350 / 321,5, 6. z 20; 1 / 0,2, bez pořadí | 27 / 35,1, 7. z 20 | 5 / 2,7, 1. z 3; 5 / 2,5, 2. z 4 |
+| `d s` | 6 / 30,4, 2. z 3; 0 / 10,2, 3. z 3 | 9 / 8,5, 1. z 2; 24 / 77,5, 3. z 3 | 7 / 47,2, 3. z 3; 2 / 3,1, 1. z 1 | 72 / 18,2, 1. z 3 | 0 / 0,5, bez pořadí; 0 / 0,1, bez pořadí |
+| `s f` | 1 / 0,5, bez pořadí; 0 / 0,9, bez pořadí | 0 / 0,9, bez pořadí; 0 / 0,2, bez pořadí | 0 / 0,1, bez pořadí; 3 / 0,8, bez pořadí | 8 / 2,7, 2. z 3 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+| `r t` | 0 / 5,5, 11. z 17; 0 / 81,5, 19. z 24 | 6 / 41,6, 15. z 16; 0 / 0,7, bez pořadí | 0 / 0,1, bez pořadí; 25 / 42,4, 11. z 16 | 24 / 16,9, 2. z 24 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+
+ruka 1, bucket:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `y o` | 16 / 123,7, 12. z 16; 70 / 805,5, 8. z 16 | 371 / 482,9, 8. z 16; 18 / 27,6, 4. z 5 | 33 / 31,9, 3. z 5; 557 / 608,6, 8. z 16 | 228 / 277,6, 3. z 16 | 3 / 1,9, bez pořadí; 11 / 6,4, 2. z 5 |
+| `s sh` | 22 / 4,9, 1. z 4; 2 / 19,7, 4. z 5 | 35 / 25,8, 1. z 5; 1 / 1,1, bez pořadí | 1 / 0,3, bez pořadí; 23 / 33,3, 4. z 5 | 34 / 18,9, 3. z 5 | 0 / 0,0, bez pořadí; 0 / 0,1, bez pořadí |
+| `y d` | 67 / 23,4, 5. z 10; 713 / 291,7, 1. z 12 | 484 / 457,9, 6. z 12; 13 / 5,2, 1. z 2 | 10 / 8,6, 1. z 1; 331 / 524,1, 10. z 12 | 61 / 86,6, 6. z 12 | 31 / 34,8, 3. z 3; 24 / 73,0, 4. z 4 |
+| `d o` | 236 / 508,0, 7. z 12; 791 / 265,8, 3. z 12 | 23 / 20,9, 4. z 6; 150 / 104,9, 1. z 11 | 33 / 104,2, 11. z 12; 30 / 32,5, 3. z 4 | 64 / 176,3, 9. z 12 | 3 / 10,5, 1. z 2; 15 / 17,0, 3. z 3 |
+| `sh y` | 146 / 138,4, 4. z 20; 7 / 6,2, 9. z 12 | 0 / 1,4, bez pořadí; 178 / 246,5, 18. z 20 | 314 / 299,1, 9. z 20; 2 / 0,4, bez pořadí | 32 / 43,0, 7. z 20 | 5 / 2,7, 2. z 4; 6 / 3,3, 2. z 4 |
+| `d s` | 12 / 41,5, 2. z 3; 1 / 18,4, 3. z 3 | 3 / 4,2, 2. z 2; 23 / 47,9, 3. z 3 | 23 / 58,3, 3. z 3; 5 / 6,4, 1. z 1 | 112 / 38,0, 1. z 3 | 2 / 0,9, bez pořadí; 0 / 0,3, bez pořadí |
+| `s f` | 1 / 0,8, bez pořadí; 0 / 1,2, bez pořadí | 0 / 0,6, bez pořadí; 0 / 0,2, bez pořadí | 0 / 0,2, bez pořadí; 3 / 1,0, bez pořadí | 12 / 3,7, 2. z 3 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+| `r t` | 0 / 9,5, 17. z 22; 0 / 79,1, 19. z 24 | 6 / 36,0, 16. z 16; 0 / 0,7, bez pořadí | 0 / 0,4, bez pořadí; 25 / 36,9, 10. z 16 | 38 / 21,2, 2. z 24 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+
+celý text, jak je psán:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `y o` | 38 / 245,2, 13. z 15; 112 / 2590,7, 7. z 15 | 2329 / 2682,3, 8. z 15; 30 / 40,5, 4. z 5 | 61 / 44,1, 2. z 6; 2617 / 2881,8, 10. z 15 | 512 / 710,8, 3. z 15 | 5 / 3,0, 2. z 6; 12 / 12,2, 4. z 6 |
+| `s sh` | 29 / 11,6, 1. z 2; 13 / 38,3, 2. z 3 | 93 / 90,5, 1. z 3; 3 / 0,8, bez pořadí | 0 / 0,4, bez pořadí; 53 / 72,0, 2. z 3 | 92 / 36,1, 2. z 3 | 0 / 0,0, bez pořadí; 0 / 0,2, bez pořadí |
+| `y d` | 151 / 138,1, 11. z 18; 6317 / 1374,1, 1. z 18 | 1204 / 1066,1, 8. z 18; 45 / 17,0, 2. z 6 | 31 / 22,8, 3. z 7; 738 / 1319,3, 16. z 18 | 240 / 352,9, 5. z 18 | 282 / 327,3, 3. z 7; 223 / 489,5, 5. z 7 |
+| `d o` | 438 / 1453,2, 14. z 25; 1949 / 1543,1, 7. z 25 | 87 / 99,1, 11. z 21; 118 / 93,9, 6. z 18 | 49 / 95,9, 15. z 19; 90 / 108,2, 10. z 20 | 261 / 573,6, 15. z 25 | 7 / 12,3, 5. z 7; 22 / 33,0, 3. z 8 |
+| `sh y` | 255 / 512,4, 2. z 9; 91 / 19,3, 1. z 5 | 0 / 1,1, bez pořadí; 715 / 1150,2, 7. z 9 | 1703 / 1233,1, 1. z 9; 2 / 0,6, bez pořadí | 92 / 144,6, 3. z 9 | 10 / 9,6, 1. z 2; 13 / 7,2, 1. z 2 |
+| `d s` | 17 / 102,6, 4. z 6; 17 / 82,9, 5. z 6 | 11 / 11,5, 2. z 2; 29 / 83,9, 4. z 6 | 52 / 77,1, 5. z 6; 8 / 13,5, 2. z 2 | 279 / 88,0, 1. z 6 | 2 / 1,5, bez pořadí; 0 / 0,4, bez pořadí |
+| `s f` | 1 / 2,3, 1. z 4; 1 / 3,0, 2. z 4 | 1 / 2,3, 3. z 4; 0 / 0,3, bez pořadí | 0 / 0,4, bez pořadí; 5 / 2,5, 1. z 4 | 40 / 8,0, 3. z 5 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+| `r t` | 2 / 48,7, 23. z 30; 0 / 262,9, 30. z 32 | 25 / 89,2, 23. z 26; 0 / 0,9, bez pořadí | 0 / 0,6, bez pořadí; 173 / 141,9, 6. z 26 | 124 / 86,4, 4. z 32 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+
+celý text, samostatná slova:
+
+| dvojice | vedle sebe ve slově | na švu | na krajích slova | společných rámů (záměna kdekoli) | oblečených slov |
+|---|---|---|---|---|---|
+| `y o` | 7 / 151,6, 14. z 16; 82 / 2600,3, 11. z 20 | 2315 / 2736,2, 12. z 20; 56 / 56,1, 7. z 12 | 30 / 41,1, 4. z 8; 2704 / 3060,6, 14. z 20 | 300 / 357,3, 6. z 20 | 4 / 2,1, 2. z 8; 11 / 11,1, 4. z 8 |
+| `s sh` | 8 / 5,4, 1. z 2; 12 / 34,2, 2. z 3 | 98 / 94,2, 1. z 3; 4 / 1,6, bez pořadí | 0 / 0,2, bez pořadí; 63 / 73,4, 2. z 3 | 43 / 19,5, 1. z 3 | 0 / 0,0, bez pořadí; 0 / 0,2, bez pořadí |
+| `y d` | 48 / 85,5, 11. z 16; 6286 / 1374,4, 1. z 20 | 1260 / 1206,3, 8. z 20; 44 / 21,2, 4. z 12 | 18 / 16,4, 2. z 10; 704 / 1362,3, 19. z 20 | 141 / 167,0, 7. z 20 | 235 / 262,9, 2. z 8; 89 / 427,0, 6. z 8 |
+| `d o` | 399 / 1344,9, 11. z 21; 1666 / 1436,2, 6. z 21 | 118 / 134,5, 12. z 21; 379 / 157,1, 2. z 20 | 40 / 128,4, 11. z 16; 67 / 114,7, 12. z 21 | 155 / 262,3, 12. z 21 | 1 / 9,0, 4. z 5; 19 / 29,2, 1. z 6 |
+| `sh y` | 255 / 525,7, 2. z 12; 14 / 7,6, 4. z 6 | 1 / 2,2, 3. z 5; 723 / 1119,5, 9. z 12 | 1844 / 1321,6, 1. z 12; 1 / 0,3, bez pořadí | 57 / 74,4, 2. z 12 | 5 / 6,5, 2. z 2; 11 / 3,7, 1. z 2 |
+| `d s` | 13 / 89,5, 3. z 5; 7 / 60,9, 4. z 5 | 15 / 16,0, 2. z 4; 39 / 101,6, 3. z 5 | 13 / 75,7, 5. z 5; 3 / 10,4, 2. z 4 | 155 / 43,7, 1. z 5 | 0 / 1,1, bez pořadí; 0 / 0,2, bez pořadí |
+| `s f` | 1 / 1,7, bez pořadí; 1 / 2,5, 2. z 4 | 1 / 2,7, 3. z 4; 0 / 0,3, bez pořadí | 0 / 0,3, bez pořadí; 5 / 2,3, 1. z 4 | 23 / 7,3, 3. z 4 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+| `r t` | 0 / 25,1, 17. z 22; 0 / 249,4, 26. z 28 | 28 / 113,6, 16. z 20; 0 / 2,9, 10. z 12 | 0 / 0,8, bez pořadí; 117 / 119,2, 10. z 20 | 40 / 33,3, 4. z 28 | 0 / 0,0, bez pořadí; 0 / 0,0, bez pořadí |
+
+### list f66r: dvojice na kraji pořadí ve všech podobách
+
+Dvojice, která je v míře a ruce v nejnižší nebo nejvyšší desetině pořadí v každé podobě, kde má číslo (aspoň v pěti), mezi aspoň 6 srovnávacími dvojicemi. Vedle: jak často totéž splní libovolná dvojice častých znaků.
+
+| ruka | míra | dvojice | pořadí v podobách (%) |
+|---|---|---|---|
+| ruka 1 | vedle sebe ve slově, ba | `y d` | 96 / 96 / 96 / 96 / 96 / 96 |
+| ruka 1 | šev: konec slova, začátek dalšího, ab | `r t` | 9 / 9 / 9 / 9 / 9 / 3 |
+| ruka 1 | dvojčata v témže řádku (proti stránce) | `y d` | 94 / 94 / 93 / 92 / 94 / 94 |
+| ruka 1 | vedle sebe ve slově; první řádek odstavce proti ostatním, ab | `d o` | 4 / 4 / 6 / 6 / 6 / 4 |
+| ruka 1 | šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | `r t` | 4 / 4 / 4 / 4 / 4 / 4 |
+| ruka 2 | vedle sebe ve slově, ba | `y d` | 92 / 92 / 94 / 94 / 94 / 92 |
+| ruka 2 | záměna na konci slova | `y o` | 92 / 92 / 94 / 94 / 94 / 92 |
+| ruka 2 | vedle sebe ve slově; poslední slovo řádku proti ostatním, ab | `sh y` | 6 / 6 / 4 / 4 / 4 / 6 |
+| ruka 2 | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 96 / 96 / 97 / 96 / 95 / 95 |
+| ruka 2 | šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ab | `r t` | 97 / 97 / 97 / 97 / 96 |
+| ruka 2 | šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním, ab | `r t` | 3 / 3 / 3 / 3 / 3 / 4 |
+| ruka 3 | kraje slova: první a poslední znak, ab | `sh y` | 94 / 94 / 96 / 96 / 94 / 94 |
+| ruka 3 | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 98 / 97 / 96 / 96 / 97 / 97 |
+| ruka 3 | šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním, ba | `sh y` | 94 / 94 / 96 / 96 / 94 / 94 |
+| ruka 3 | kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ba | `r t` | 2 / 3 / 2 / 2 / 8 / 4 |
+| ruka 3 | kraje slova: první a poslední znak; kolísání mezi stránkami, ba | `y o` | 3 / 4 / 8 / 2 / 4 / 4 |
+| ruka 3 | dvojčata: podíl tvarů; kolísání mezi stránkami | `y d` | 95 / 95 / 96 / 96 / 95 / 95 |
+| ruka 5 | dvojčata na téže stránce | `d o` | 7 / 7 / 8 / 6 / 7 / 7 |
+| ruka 5 | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 95 / 95 / 93 / 95 / 95 / 95 |
+| celý text | vedle sebe ve slově, ba | `y d` | 97 / 97 / 98 / 98 / 98 / 97 |
+| celý text | vedle sebe ve slově, ba | `r t` | 8 / 9 / 9 / 9 / 9 / 7 |
+| celý text | kraje slova: první a poslední znak, ab | `sh y` | 94 / 94 / 96 / 96 / 96 / 94 |
+| celý text | vedle sebe ve slově; poslední slovo řádku proti ostatním, ba | `y d` | 8 / 10 / 2 / 2 / 8 / 10 |
+| celý text | vedle sebe ve slově; kolísání mezi stránkami, ba | `y o` | 7 / 7 / 6 / 5 / 5 / 7 |
+| celý text | vedle sebe ve slově; kolísání mezi stránkami, ba | `d o` | 97 / 96 / 94 / 97 / 96 / 96 |
+| celý text | kraje slova: první a poslední znak; první řádek odstavce proti ostatním, ab | `sh y` | 6 / 6 / 4 / 4 / 4 / 6 |
+
+list f66r: 26 z 606 posuzovaných políček „dvojice × míra × ruka“ (4,3 %). Libovolná dvojice častých znaků: 1263 z 18180 (6,9 %).
+
+## Kolik se zkoušelo
+
+- Políček „skupina × míra × ruka × podoba × (hladina, rozptyl)“ s výsledkem: 4610.
+- Nejmenší p mezi nimi: 0,001; vynásobeno počtem políček: 1,000.
+- Rodin „skupina × míra × ruka × (hladina, rozptyl)“ (šest podob je jeden text šestkrát): 1040.
+
+## Kontrola testu: falešná kola na nezměněném textu
+
+Dvojice kola přesazené na jiné znaky (10 přesazení každého druhu), ruka 1, šest podob, všechny míry; p z 2000 dalších přesazení. Má vyjít kolem 5 % a 1 %.
+
+| přesazení | co | políček | p < 0,05 | p < 0,01 |
+|---|---|---|---|---|
+| na libovolné znaky | hladina | 1129 | 5,0 % | 0,7 % |
+| na libovolné znaky | rozptyl | 1129 | 5,4 % | 1,1 % |
+| na podobné znaky | hladina | 1773 | 6,3 % | 1,4 % |
+| na podobné znaky | rozptyl | 1773 | 6,4 % | 1,9 % |
+
+## Kontrola se známou odpovědí: zasazené pravidlo
+
+Ruka 1, podoby jak je psán, samostatná slova, bucket. Falešné kolo (dvojice kola přesazené na podobné znaky) dostane svá pravidla zasazená do textu každé podoby: v daném podílu řádků (stránek, prvních řádků odstavců) se pravidlo dodrží v 80 % příležitostí. Nejdřív podíl 0,20; když ho míra vidí (medián p pod 0,05), zkusí se slabší, jinak silnější. V buňce: hladina, medián přes podoby, v závorce medián p a v kolika podobách je p < 0,05. „Zamíchané“ = zasazený text se slovy rozdanými znovu mezi místa, při nejslabším podílu, který míra viděla; `–` = míra na pořadí slov nezávisí, nebo zásah neviděla.
+
+Falešné kolo 1: `a sh`, `n a`, `s l`, `ckh a`, `ii r`, `a k`, `n l`, `l ckh`, `sh a`, `a n`
+
+Falešné kolo 2: `a d`, `r a`, `s n`, `ckh a`, `ii l`, `a o`, `r n`, `n ckh`, `d a`, `a r`
+
+| zasazené pravidlo | míra | falešné kolo | podíl | bez zásahu | se zásahem | zamíchané | zásahů (medián) |
+|---|---|---|---|---|---|---|---|
+| za a uvnitř slova piš b; v podílu řádků | vedle sebe ve slově | 1 | 0,05 | 0,44 (0,541; 0 z 3) | 0,72 (0,057; 0 z 3) | – | 295 |
+| za a uvnitř slova piš b; v podílu řádků | vedle sebe ve slově | 1 | 0,20 | 0,44 (0,541; 0 z 3) | 0,86 (0,002; 3 z 3) | – | 1338 |
+| za a uvnitř slova piš b; v podílu řádků | vedle sebe ve slově | 2 | 0,05 | 0,62 (0,293; 0 z 3) | 0,74 (0,038; 2 z 3) | – | 391 |
+| za a uvnitř slova piš b; v podílu řádků | vedle sebe ve slově | 2 | 0,20 | 0,62 (0,293; 0 z 3) | 0,82 (0,005; 3 z 3) | – | 1328 |
+| po slově na -a začni další slovo b-; v podílu řádků | šev: konec slova, začátek dalšího | 1 | 0,05 | 0,29 (0,082; 0 z 3) | 0,86 (0,004; 3 z 3) | 0,58 (0,172; 0 z 3) | 157 |
+| po slově na -a začni další slovo b-; v podílu řádků | šev: konec slova, začátek dalšího | 1 | 0,20 | 0,29 (0,082; 0 z 3) | 0,90 (0,002; 3 z 3) | – | 521 |
+| po slově na -a začni další slovo b-; v podílu řádků | šev: konec slova, začátek dalšího | 2 | 0,05 | 0,70 (0,116; 1 z 3) | 0,81 (0,011; 3 z 3) | 0,40 (0,426; 1 z 3) | 120 |
+| po slově na -a začni další slovo b-; v podílu řádků | šev: konec slova, začátek dalšího | 2 | 0,20 | 0,70 (0,116; 1 z 3) | 0,84 (0,003; 3 z 3) | – | 559 |
+| slovo na a- ukonči -b; v podílu řádků | kraje slova: první a poslední znak | 1 | 0,05 | bez čísla | bez čísla | – | 72 |
+| slovo na a- ukonči -b; v podílu řádků | kraje slova: první a poslední znak | 1 | 0,20 | bez čísla | 0,88 (0,004; 3 z 3) | – | 277 |
+| slovo na a- ukonči -b; v podílu řádků | kraje slova: první a poslední znak | 2 | 0,05 | 0,60 (0,455; 0 z 3) | 0,71 (0,108; 0 z 3) | – | 96 |
+| slovo na a- ukonči -b; v podílu řádků | kraje slova: první a poslední znak | 2 | 0,20 | 0,60 (0,455; 0 z 3) | 0,87 (0,004; 3 z 3) | – | 397 |
+| po slově na a- začni další b-; v podílu řádků | začátky dvou slov za sebou | 1 | 0,05 | 0,27 (0,082; 1 z 3) | 0,85 (0,004; 3 z 3) | 0,53 (0,792; 0 z 3) | 121 |
+| po slově na a- začni další b-; v podílu řádků | začátky dvou slov za sebou | 1 | 0,20 | 0,27 (0,082; 1 z 3) | 0,95 (4,3e-05; 3 z 3) | – | 454 |
+| po slově na a- začni další b-; v podílu řádků | začátky dvou slov za sebou | 2 | 0,05 | 0,60 (0,421; 0 z 3) | 0,89 (0,004; 3 z 3) | 0,45 (0,408; 0 z 3) | 108 |
+| po slově na a- začni další b-; v podílu řádků | začátky dvou slov za sebou | 2 | 0,20 | 0,60 (0,421; 0 z 3) | 0,94 (1,6e-04; 3 z 3) | – | 505 |
+| po slově na -a ukonči další -b; v podílu řádků | konce dvou slov za sebou | 1 | 0,05 | 0,20 (0,008; 3 z 3) | 0,80 (0,021; 2 z 3) | 0,31 (0,105; 0 z 3) | 227 |
+| po slově na -a ukonči další -b; v podílu řádků | konce dvou slov za sebou | 1 | 0,20 | 0,20 (0,008; 3 z 3) | 0,94 (0,001; 3 z 3) | – | 883 |
+| po slově na -a ukonči další -b; v podílu řádků | konce dvou slov za sebou | 2 | 0,05 | 0,80 (0,014; 2 z 3) | 0,87 (0,005; 3 z 3) | 0,56 (0,404; 0 z 3) | 242 |
+| po slově na -a ukonči další -b; v podílu řádků | konce dvou slov za sebou | 2 | 0,20 | 0,80 (0,014; 2 z 3) | 0,92 (0,003; 3 z 3) | – | 907 |
+| pod řádkem na a- začni řádek b-; v podílu řádků | začátky dvou řádků pod sebou | 1 | 0,20 | bez čísla | bez čísla | – | 33 |
+| pod řádkem na a- začni řádek b-; v podílu řádků | začátky dvou řádků pod sebou | 1 | 1,00 | bez čísla | 0,93 (0,003; 3 z 3) | bez čísla | 351 |
+| pod řádkem na a- začni řádek b-; v podílu řádků | začátky dvou řádků pod sebou | 2 | 0,20 | bez čísla | bez čísla | – | 41 |
+| pod řádkem na a- začni řádek b-; v podílu řádků | začátky dvou řádků pod sebou | 2 | 1,00 | bez čísla | 0,91 (0,002; 3 z 3) | bez čísla | 371 |
+| řádek na a- ukonči -b; v podílu řádků | kraje řádku: první a poslední znak | 1 | 0,20 | bez čísla | bez čísla | – | 39 |
+| řádek na a- ukonči -b; v podílu řádků | kraje řádku: první a poslední znak | 1 | 1,00 | bez čísla | bez čísla | – | 183 |
+| řádek na a- ukonči -b; v podílu řádků | kraje řádku: první a poslední znak | 2 | 0,20 | bez čísla | bez čísla | – | 39 |
+| řádek na a- ukonči -b; v podílu řádků | kraje řádku: první a poslední znak | 2 | 1,00 | bez čísla | bez čísla | – | 188 |
+| za a uvnitř slova piš b; jen u prvního slova, v podílu řádků | vedle sebe ve slově; první slovo řádku proti ostatním | 1 | 0,05 | 0,43 (0,542; 0 z 3) | 0,68 (0,117; 1 z 3) | – | 47 |
+| za a uvnitř slova piš b; jen u prvního slova, v podílu řádků | vedle sebe ve slově; první slovo řádku proti ostatním | 1 | 0,20 | 0,43 (0,542; 0 z 3) | 0,83 (0,005; 3 z 3) | 0,39 (0,406; 0 z 3) | 220 |
+| za a uvnitř slova piš b; jen u prvního slova, v podílu řádků | vedle sebe ve slově; první slovo řádku proti ostatním | 2 | 0,05 | 0,47 (0,745; 0 z 3) | 0,70 (0,097; 0 z 3) | – | 43 |
+| za a uvnitř slova piš b; jen u prvního slova, v podílu řádků | vedle sebe ve slově; první slovo řádku proti ostatním | 2 | 0,20 | 0,47 (0,745; 0 z 3) | 0,77 (0,028; 3 z 3) | 0,39 (0,412; 0 z 3) | 179 |
+| za a uvnitř slova piš b; jen u posledního slova, v podílu řádků | vedle sebe ve slově; poslední slovo řádku proti ostatním | 1 | 0,05 | 0,44 (0,652; 0 z 3) | 0,71 (0,089; 1 z 3) | – | 80 |
+| za a uvnitř slova piš b; jen u posledního slova, v podílu řádků | vedle sebe ve slově; poslední slovo řádku proti ostatním | 1 | 0,20 | 0,44 (0,652; 0 z 3) | 0,80 (0,018; 3 z 3) | 0,27 (0,075; 1 z 3) | 277 |
+| za a uvnitř slova piš b; jen u posledního slova, v podílu řádků | vedle sebe ve slově; poslední slovo řádku proti ostatním | 2 | 0,20 | 0,37 (0,318; 0 z 3) | 0,68 (0,117; 0 z 3) | – | 276 |
+| za a uvnitř slova piš b; jen u posledního slova, v podílu řádků | vedle sebe ve slově; poslední slovo řádku proti ostatním | 2 | 1,00 | 0,37 (0,318; 0 z 3) | 0,71 (0,089; 0 z 3) | – | 1661 |
+| za a uvnitř slova piš b; v podílu prvních řádků odstavců | vedle sebe ve slově; první řádek odstavce proti ostatním | 1 | 0,05 | 0,44 (0,657; 0 z 3) | 0,76 (0,019; 3 z 3) | 0,31 (0,146; 1 z 3) | 73 |
+| za a uvnitř slova piš b; v podílu prvních řádků odstavců | vedle sebe ve slově; první řádek odstavce proti ostatním | 1 | 0,20 | 0,44 (0,657; 0 z 3) | 0,86 (0,003; 3 z 3) | – | 278 |
+| za a uvnitř slova piš b; v podílu prvních řádků odstavců | vedle sebe ve slově; první řádek odstavce proti ostatním | 2 | 0,05 | 0,38 (0,352; 0 z 3) | 0,68 (0,144; 0 z 3) | – | 50 |
+| za a uvnitř slova piš b; v podílu prvních řádků odstavců | vedle sebe ve slově; první řádek odstavce proti ostatním | 2 | 0,20 | 0,38 (0,352; 0 z 3) | 0,74 (0,047; 3 z 3) | 0,38 (0,337; 0 z 3) | 280 |
+| za a uvnitř slova piš b; v podílu stránek | vedle sebe ve slově; kolísání mezi stránkami | 1 | 0,05 | bez čísla | 0,93 (0,003; 1 z 3) | 0,73 (0,048; 1 z 3) | 187 |
+| za a uvnitř slova piš b; v podílu stránek | vedle sebe ve slově; kolísání mezi stránkami | 1 | 0,20 | bez čísla | 0,75 (0,033; 2 z 3) | – | 1568 |
+| za a uvnitř slova piš b; v podílu stránek | vedle sebe ve slově; kolísání mezi stránkami | 2 | 0,20 | bez čísla | 0,68 (0,205; 0 z 3) | – | 1354 |
+| za a uvnitř slova piš b; v podílu stránek | vedle sebe ve slově; kolísání mezi stránkami | 2 | 0,50 | bez čísla | 0,64 (0,303; 0 z 3) | – | 3961 |
+| po slově na -a začni další slovo b-; jen u prvního slova, v podílu řádků | šev: konec slova, začátek dalšího; první slovo řádku proti ostatním | 1 | 0,20 | bez čísla | bez čísla | – | 82 |
+| po slově na -a začni další slovo b-; jen u prvního slova, v podílu řádků | šev: konec slova, začátek dalšího; první slovo řádku proti ostatním | 1 | 1,00 | bez čísla | 0,84 (0,012; 2 z 3) | bez čísla | 431 |
+| po slově na -a začni další slovo b-; jen u prvního slova, v podílu řádků | šev: konec slova, začátek dalšího; první slovo řádku proti ostatním | 2 | 0,20 | bez čísla | bez čísla | – | 126 |
+| po slově na -a začni další slovo b-; jen u prvního slova, v podílu řádků | šev: konec slova, začátek dalšího; první slovo řádku proti ostatním | 2 | 1,00 | bez čísla | bez čísla | – | 544 |
+| po slově na -a začni další slovo b-; jen u posledního slova, v podílu řádků | šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním | 1 | 0,20 | bez čísla | bez čísla | – | 94 |
+| po slově na -a začni další slovo b-; jen u posledního slova, v podílu řádků | šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním | 1 | 1,00 | bez čísla | 0,87 (0,009; 2 z 3) | 0,47 (0,857; 0 z 3) | 502 |
+| po slově na -a začni další slovo b-; jen u posledního slova, v podílu řádků | šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním | 2 | 0,20 | bez čísla | bez čísla | – | 102 |
+| po slově na -a začni další slovo b-; jen u posledního slova, v podílu řádků | šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním | 2 | 1,00 | bez čísla | bez čísla | – | 485 |
+| po slově na -a začni další slovo b-; v podílu prvních řádků odstavců | šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním | 1 | 0,20 | bez čísla | bez čísla | – | 80 |
+| po slově na -a začni další slovo b-; v podílu prvních řádků odstavců | šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním | 1 | 1,00 | bez čísla | 0,87 (0,007; 2 z 3) | bez čísla | 485 |
+| po slově na -a začni další slovo b-; v podílu prvních řádků odstavců | šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním | 2 | 0,20 | bez čísla | bez čísla | – | 107 |
+| po slově na -a začni další slovo b-; v podílu prvních řádků odstavců | šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním | 2 | 1,00 | bez čísla | bez čísla | – | 492 |
+| po slově na -a začni další slovo b-; v podílu stránek | šev: konec slova, začátek dalšího; kolísání mezi stránkami | 1 | 0,05 | bez čísla | bez čísla | – | 109 |
+| po slově na -a začni další slovo b-; v podílu stránek | šev: konec slova, začátek dalšího; kolísání mezi stránkami | 1 | 0,20 | bez čísla | 0,82 (0,026; 2 z 3) | bez čísla | 544 |
+| po slově na -a začni další slovo b-; v podílu stránek | šev: konec slova, začátek dalšího; kolísání mezi stránkami | 2 | 0,20 | bez čísla | 0,59 (0,323; 0 z 3) | – | 391 |
+| po slově na -a začni další slovo b-; v podílu stránek | šev: konec slova, začátek dalšího; kolísání mezi stránkami | 2 | 0,50 | bez čísla | 0,48 (0,757; 0 z 3) | – | 1353 |
+| slovo na a- ukonči -b; jen u prvního slova, v podílu řádků | kraje slova: první a poslední znak; první slovo řádku proti ostatním | 1 | 0,20 | bez čísla | bez čísla | – | 42 |
+| slovo na a- ukonči -b; jen u prvního slova, v podílu řádků | kraje slova: první a poslední znak; první slovo řádku proti ostatním | 1 | 1,00 | bez čísla | bez čísla | – | 175 |
+| slovo na a- ukonči -b; jen u prvního slova, v podílu řádků | kraje slova: první a poslední znak; první slovo řádku proti ostatním | 2 | 0,20 | bez čísla | bez čísla | – | 39 |
+| slovo na a- ukonči -b; jen u prvního slova, v podílu řádků | kraje slova: první a poslední znak; první slovo řádku proti ostatním | 2 | 1,00 | bez čísla | bez čísla | – | 192 |
+| slovo na a- ukonči -b; jen u posledního slova, v podílu řádků | kraje slova: první a poslední znak; poslední slovo řádku proti ostatním | 1 | 0,20 | bez čísla | bez čísla | – | 37 |
+| slovo na a- ukonči -b; jen u posledního slova, v podílu řádků | kraje slova: první a poslední znak; poslední slovo řádku proti ostatním | 1 | 1,00 | bez čísla | bez čísla | – | 178 |
+| slovo na a- ukonči -b; jen u posledního slova, v podílu řádků | kraje slova: první a poslední znak; poslední slovo řádku proti ostatním | 2 | 0,20 | 0,41 (0,451; 0 z 3) | 0,69 (0,175; 0 z 3) | – | 86 |
+| slovo na a- ukonči -b; jen u posledního slova, v podílu řádků | kraje slova: první a poslední znak; poslední slovo řádku proti ostatním | 2 | 1,00 | 0,41 (0,451; 0 z 3) | 0,89 (0,009; 2 z 3) | bez čísla | 457 |
+| slovo na a- ukonči -b; v podílu prvních řádků odstavců | kraje slova: první a poslední znak; první řádek odstavce proti ostatním | 1 | 0,20 | bez čísla | bez čísla | – | 56 |
+| slovo na a- ukonči -b; v podílu prvních řádků odstavců | kraje slova: první a poslední znak; první řádek odstavce proti ostatním | 1 | 1,00 | bez čísla | bez čísla | – | 312 |
+| slovo na a- ukonči -b; v podílu prvních řádků odstavců | kraje slova: první a poslední znak; první řádek odstavce proti ostatním | 2 | 0,20 | 0,40 (0,422; 0 z 3) | 0,77 (0,133; 1 z 3) | – | 51 |
+| slovo na a- ukonči -b; v podílu prvních řádků odstavců | kraje slova: první a poslední znak; první řádek odstavce proti ostatním | 2 | 1,00 | 0,40 (0,422; 0 z 3) | 0,88 (0,011; 2 z 3) | 0,34 (0,223; 0 z 3) | 282 |
+| slovo na a- ukonči -b; v podílu stránek | kraje slova: první a poslední znak; kolísání mezi stránkami | 1 | 0,20 | bez čísla | 0,68 (0,184; 0 z 3) | – | 256 |
+| slovo na a- ukonči -b; v podílu stránek | kraje slova: první a poslední znak; kolísání mezi stránkami | 1 | 0,50 | bez čísla | 0,53 (0,658; 0 z 3) | – | 775 |
+| slovo na a- ukonči -b; v podílu stránek | kraje slova: první a poslední znak; kolísání mezi stránkami | 2 | 0,20 | bez čísla | 0,56 (0,857; 0 z 3) | – | 443 |
+| slovo na a- ukonči -b; v podílu stránek | kraje slova: první a poslední znak; kolísání mezi stránkami | 2 | 0,50 | bez čísla | 0,58 (0,451; 0 z 3) | – | 884 |
+| koncové a piš b; v podílu řádků | záměna na konci slova | 1 | 0,20 | bez čísla | 0,77 (0,108; 1 z 3) | – | 631 |
+| koncové a piš b; v podílu řádků | záměna kdekoli ve slově | 1 | 0,20 | 0,39 (0,464; 0 z 3) | 0,52 (0,899; 0 z 3) | – | 631 |
+| koncové a piš b; v podílu řádků | záměna na konci slova | 1 | 1,00 | bez čísla | 0,74 (0,147; 0 z 3) | – | 3161 |
+| koncové a piš b; v podílu řádků | záměna kdekoli ve slově | 1 | 1,00 | 0,39 (0,464; 0 z 3) | 0,52 (0,855; 0 z 3) | – | 3161 |
+| koncové a piš b; v podílu řádků | záměna na konci slova | 2 | 0,20 | bez čísla | 0,74 (0,130; 0 z 3) | – | 617 |
+| koncové a piš b; v podílu řádků | záměna kdekoli ve slově | 2 | 0,20 | 0,37 (0,390; 0 z 3) | 0,65 (0,241; 0 z 3) | – | 617 |
+| koncové a piš b; v podílu řádků | záměna na konci slova | 2 | 1,00 | bez čísla | 0,75 (0,124; 0 z 3) | – | 3110 |
+| koncové a piš b; v podílu řádků | záměna kdekoli ve slově | 2 | 1,00 | 0,37 (0,390; 0 z 3) | 0,66 (0,171; 0 z 3) | – | 3110 |
+| počáteční a piš b; v podílu řádků | záměna na začátku slova | 1 | 0,05 | 0,28 (0,183; 1 z 3) | 0,71 (0,120; 1 z 3) | – | 73 |
+| počáteční a piš b; v podílu řádků | záměna kdekoli ve slově | 1 | 0,05 | 0,39 (0,464; 0 z 3) | 0,49 (0,934; 0 z 3) | – | 73 |
+| počáteční a piš b; v podílu řádků | záměna na začátku slova | 1 | 0,20 | 0,28 (0,183; 1 z 3) | 0,76 (0,036; 2 z 3) | – | 278 |
+| počáteční a piš b; v podílu řádků | záměna kdekoli ve slově | 1 | 0,20 | 0,39 (0,464; 0 z 3) | 0,56 (0,494; 0 z 3) | – | 278 |
+| počáteční a piš b; v podílu řádků | záměna na začátku slova | 2 | 0,20 | 0,17 (0,024; 2 z 3) | 0,76 (0,061; 1 z 3) | – | 407 |
+| počáteční a piš b; v podílu řádků | záměna kdekoli ve slově | 2 | 0,20 | 0,37 (0,390; 0 z 3) | 0,54 (0,712; 0 z 3) | – | 407 |
+| počáteční a piš b; v podílu řádků | záměna na začátku slova | 2 | 1,00 | 0,17 (0,024; 2 z 3) | 0,51 (0,711; 0 z 3) | – | 1922 |
+| počáteční a piš b; v podílu řádků | záměna kdekoli ve slově | 2 | 1,00 | 0,37 (0,390; 0 z 3) | 0,44 (0,716; 0 z 3) | – | 1922 |
+| počáteční a piš b; jen první slovo, v podílu řádků | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 1 | 0,20 | bez čísla | 0,50 (0,869; 0 z 3) | – | 30 |
+| počáteční a piš b; jen první slovo, v podílu řádků | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 1 | 1,00 | bez čísla | 0,49 (0,901; 0 z 3) | – | 174 |
+| počáteční a piš b; jen první slovo, v podílu řádků | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 2 | 0,20 | bez čísla | 0,55 (0,473; 0 z 3) | – | 37 |
+| počáteční a piš b; jen první slovo, v podílu řádků | dvojčata: tvar s b místo a; první slovo řádku proti ostatním | 2 | 1,00 | bez čísla | 0,57 (0,312; 0 z 3) | – | 186 |
+| koncové a piš b; jen poslední slovo, v podílu řádků | dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 1 | 0,20 | bez čísla | 0,44 (0,453; 0 z 3) | – | 75 |
+| koncové a piš b; jen poslední slovo, v podílu řádků | dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 1 | 1,00 | bez čísla | 0,54 (0,610; 0 z 3) | – | 448 |
+| koncové a piš b; jen poslední slovo, v podílu řádků | dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 2 | 0,20 | bez čísla | 0,58 (0,323; 0 z 3) | – | 85 |
+| koncové a piš b; jen poslední slovo, v podílu řádků | dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním | 2 | 1,00 | bez čísla | 0,60 (0,219; 0 z 3) | – | 452 |
+| a piš b kdekoli; v podílu prvních řádků odstavců | dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 1 | 0,20 | bez čísla | 0,49 (0,836; 0 z 3) | – | 263 |
+| a piš b kdekoli; v podílu prvních řádků odstavců | dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 1 | 1,00 | bez čísla | 0,60 (0,180; 0 z 3) | – | 1646 |
+| a piš b kdekoli; v podílu prvních řádků odstavců | dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 2 | 0,20 | bez čísla | 0,59 (0,253; 0 z 3) | – | 305 |
+| a piš b kdekoli; v podílu prvních řádků odstavců | dvojčata: tvar s b místo a; první řádek odstavce proti ostatním | 2 | 1,00 | bez čísla | 0,68 (0,024; 3 z 3) | 0,52 (0,800; 0 z 3) | 1635 |
+| koncové a piš b; v podílu stránek | dvojčata: podíl tvarů; kolísání mezi stránkami | 1 | 0,05 | bez čísla | 0,86 (0,005; 3 z 3) | 0,42 (0,350; 0 z 3) | 168 |
+| koncové a piš b; v podílu stránek | dvojčata: podíl tvarů; kolísání mezi stránkami | 1 | 0,20 | bez čísla | 0,83 (0,009; 3 z 3) | – | 593 |
+| koncové a piš b; v podílu stránek | dvojčata: podíl tvarů; kolísání mezi stránkami | 2 | 0,05 | bez čísla | 0,79 (0,021; 3 z 3) | 0,63 (0,432; 0 z 3) | 201 |
+| koncové a piš b; v podílu stránek | dvojčata: podíl tvarů; kolísání mezi stránkami | 2 | 0,20 | bez čísla | 0,79 (0,016; 2 z 3) | – | 546 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v témže řádku (proti stránce) | 1 | 0,05 | bez čísla | 0,88 (0,005; 3 z 3) | 0,46 (0,555; 0 z 3) | 64 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 1 | 0,05 | 0,52 (0,813; 1 z 3) | 0,78 (0,030; 2 z 3) | 0,68 (0,174; 0 z 3) | 64 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v témže řádku (proti stránce) | 1 | 0,20 | bez čísla | 0,90 (0,002; 3 z 3) | – | 248 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 1 | 0,20 | 0,52 (0,813; 1 z 3) | 0,84 (0,002; 3 z 3) | – | 248 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v témže řádku (proti stránce) | 2 | 0,05 | bez čísla | 0,81 (0,019; 3 z 3) | 0,53 (0,603; 0 z 3) | 53 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 2 | 0,05 | 0,28 (0,079; 0 z 3) | 0,76 (0,050; 2 z 3) | 0,52 (0,811; 0 z 3) | 53 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v témže řádku (proti stránce) | 2 | 0,20 | bez čísla | 0,86 (0,011; 3 z 3) | – | 248 |
+| za slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 2 | 0,20 | 0,28 (0,079; 0 z 3) | 0,84 (0,004; 3 z 3) | – | 248 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v řádcích pod sebou (proti stránce) | 1 | 0,05 | bez čísla | 0,87 (0,007; 3 z 3) | 0,43 (0,430; 0 z 3) | 55 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 1 | 0,05 | 0,52 (0,813; 1 z 3) | 0,79 (0,018; 2 z 3) | 0,54 (0,400; 0 z 3) | 55 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v řádcích pod sebou (proti stránce) | 1 | 0,20 | bez čísla | 0,90 (0,002; 3 z 3) | – | 201 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 1 | 0,20 | 0,52 (0,813; 1 z 3) | 0,84 (0,003; 3 z 3) | – | 201 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v řádcích pod sebou (proti stránce) | 2 | 0,05 | bez čísla | 0,81 (0,017; 2 z 3) | 0,48 (0,415; 0 z 3) | 55 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 2 | 0,05 | 0,28 (0,079; 0 z 3) | 0,77 (0,038; 2 z 3) | 0,40 (0,403; 0 z 3) | 55 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata v řádcích pod sebou (proti stránce) | 2 | 0,20 | bez čísla | 0,82 (0,008; 3 z 3) | – | 214 |
+| pod slovo s a napiš jeho dvojče s b; v podílu řádků | dvojčata na téže stránce | 2 | 0,20 | 0,28 (0,079; 0 z 3) | 0,79 (0,010; 3 z 3) | – | 214 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek: a + střed + a a b | 1 | 0,20 | bez čísla | bez čísla | – | 215 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek při stejném středu | 1 | 0,20 | bez čísla | bez čísla | – | 215 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek: a + střed + a a b | 1 | 1,00 | bez čísla | 0,86 (0,029; 3 z 3) | – | 1174 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek při stejném středu | 1 | 1,00 | bez čísla | 0,86 (0,029; 3 z 3) | – | 1174 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek: a + střed + a a b | 2 | 0,20 | bez čísla | bez čísla | – | 237 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek při stejném středu | 2 | 0,20 | bez čísla | bez čísla | – | 237 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek: a + střed + a a b | 2 | 1,00 | bez čísla | 0,84 (0,016; 3 z 3) | – | 1184 |
+| slovo oblékni: a + střed + a a b; jedno v podílu řádků | oblek při stejném středu | 2 | 1,00 | bez čísla | 0,84 (0,016; 3 z 3) | – | 1184 |
+
+Nejslabší podíl, při kterém míra zasazené pravidlo viděla (u kolika falešných kol ze dvou):
+
+| míra | 0,05 | 0,20 | 0,50 | 1,00 | neviděla |
+|---|---|---|---|---|---|
+| vedle sebe ve slově | 1 | 1 |  |  |  |
+| šev: konec slova, začátek dalšího | 2 |  |  |  |  |
+| kraje slova: první a poslední znak |  | 2 |  |  |  |
+| začátky dvou slov za sebou | 2 |  |  |  |  |
+| konce dvou slov za sebou | 2 |  |  |  |  |
+| začátky dvou řádků pod sebou |  |  |  | 2 |  |
+| kraje řádku: první a poslední znak |  |  |  |  | 2 |
+| vedle sebe ve slově; první slovo řádku proti ostatním |  | 2 |  |  |  |
+| vedle sebe ve slově; poslední slovo řádku proti ostatním |  | 1 |  |  | 1 |
+| vedle sebe ve slově; první řádek odstavce proti ostatním | 1 | 1 |  |  |  |
+| vedle sebe ve slově; kolísání mezi stránkami | 1 |  |  |  | 1 |
+| šev: konec slova, začátek dalšího; první slovo řádku proti ostatním |  |  |  | 1 | 1 |
+| šev: konec slova, začátek dalšího; poslední slovo řádku proti ostatním |  |  |  | 1 | 1 |
+| šev: konec slova, začátek dalšího; první řádek odstavce proti ostatním |  |  |  | 1 | 1 |
+| šev: konec slova, začátek dalšího; kolísání mezi stránkami |  | 1 |  |  | 1 |
+| kraje slova: první a poslední znak; první slovo řádku proti ostatním |  |  |  |  | 2 |
+| kraje slova: první a poslední znak; poslední slovo řádku proti ostatním |  |  |  | 1 | 1 |
+| kraje slova: první a poslední znak; první řádek odstavce proti ostatním |  |  |  | 1 | 1 |
+| kraje slova: první a poslední znak; kolísání mezi stránkami |  |  |  |  | 2 |
+| záměna na konci slova |  |  |  |  | 2 |
+| záměna kdekoli ve slově |  |  |  |  | 4 |
+| záměna na začátku slova |  | 1 |  |  | 1 |
+| dvojčata: tvar s b místo a; první slovo řádku proti ostatním |  |  |  |  | 2 |
+| dvojčata: tvar s b místo a; poslední slovo řádku proti ostatním |  |  |  |  | 2 |
+| dvojčata: tvar s b místo a; první řádek odstavce proti ostatním |  |  |  | 1 | 1 |
+| dvojčata: podíl tvarů; kolísání mezi stránkami | 2 |  |  |  |  |
+| dvojčata v témže řádku (proti stránce) | 2 |  |  |  |  |
+| dvojčata na téže stránce | 4 |  |  |  |  |
+| dvojčata v řádcích pod sebou (proti stránce) | 2 |  |  |  |  |
+| oblek: a + střed + a a b |  |  |  | 2 |  |
+| oblek při stejném středu |  |  |  | 2 |  |
+
+
+Běh trval 218 s.
