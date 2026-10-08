@@ -4152,3 +4152,18 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - první dva běhy měly řádky přiřazené ke slovům podle výšky a bloky neseděly se skupinami znaků (řádky třetího odstavce leží asi 28 bodů nad svými znaky); opraveno párováním `f66r_figure.paired_off` (vytaženo z tisku přepisu, výpis obrázku beze změny).
 - vedle toho rychlý počet: vzácná slova sloupce (do 30 výskytů v knize) stojí mimo odstavcový text 12krát ze 74 (čekáno 7,0; binomicky 4 %, výskyty nejsou nezávislé), u ruky 4 12krát (6,8). Bez skriptu.
 - → list není „jedna věta ve variantách“; nic nad to, co dělá každá stránka.
+
+### Nezávislá recenze zápisů I67 až I76 (`docs/pozorovani/spojeni_recenze.md`; agent, opravy zapsala hlavní relace)
+
+- chyba v kódu, která by měnila výsledek: žádná v deseti zápisech.
+- I71: 169 a 172 stojí v řadě čtyřikrát každý; znaků sloupce jako jednotlivý znak v řadě 28 z 34 (12 druhů z 16), značky 3. prstence 27 (10), 4. prstenec 27 (10), značky 1. prstence 23 (8); sousední dvojice sloupce shodné s řadou 2 z 33 (přeházení 0,9; 22 %), s 1. a 3. prstencem 2 a 2 (3,4 a 2,7). Nadpis „bere ze značek prstenců 1 a 3“ stažen.
+- I75: ruka 1, krok po prstenci 1,20 / 2,25 / 11,50 / 27,95 / 0,95 / 0,50 %, řádek 1,65 %; kontrola hlásí nález při 1,0 % (12,8 % vyměněných slov) a hranu při 5,0 % (6,6 %). Vlastní počet recenze (1 000 kol): se čtením prvního glyfu slova prstence 1,6 / 2,8 / 12,1 / 28,1 / 1,5 / 1,0 % (řádek 2,4 %), jen z jednotlivých znaků 17,7 / 20,5 / 35,7 / 31,9 / 18,7 / 31,2 % (řádek 17,0 %). Nula vyvážená: 60 zamíchaných textů ruky 3, průměr 0,51 / 0,46 / 0,46.
+- I76: psané minus obrácené pořadí p 0,17 až 0,85; proti falešným kolům z podobných znaků 0,0 / 0,5 % (ruka 1), 0,7 / 0,4 % (ruka 2), 5,8 / 0,5 % (celý text); rozdíl rukou bez síly (+0,10, p 0,231 při zasazení do pětiny řádků).
+- I70: zasazených 8 z 15 dá medián 0,020 % (list 0,03 %); „jen začíná položkou“ 4 z 15, 11,563 %. Slovo „na úrovni náhody“ nahrazeno „nerozhodnuto“.
+- I74: 4. prstenec, zasazené „o čtyři místa dál“: 9,5 % při pětině dvojic, 14,3 % při polovině; pás u ruky 2 nesou `r`→`a` 37,9 %, `y`→`l` 16,3 %, `l`→`k` 10,8 %.
+- I68: rám s jedním pořadím 1 z 15 (25,17 % v pořadí, 9,29 % obráceně); společné středy 22 % bez sloučení, 2 % po sloučení `k`/`t`.
+- I67: `v` u spoje a spoj jsou jedno pozorování; součin 0,06 % nahrazen 0,11 až 0,22 %; „obojí naráz“ v rodině 3 z 1 643 (0,18 %).
+- I72: 16 proti 27,7 je 3,7 % z jedné strany, 7,4 % z obou; 25 proti 15,6 je 3,4 % a 6,8 %.
+- šablona sedmi slov sloupce: nejlepší stejně volná šablona pokryje 7 a víc slov u 0 ze 116 patnáctic po sobě jdoucích popisků, u 2 z 3 000 náhodných patnáctic popisků (0,07 %), u 0 z 3 000 patnáctic vzácných slov odstavců; šablonu má 0,6 % slov odstavců, 2,3 % čtyřglyfových slov odstavců, 1,3 % popisků, 7,5 % čtyřglyfových popisků.
+- vlastní počty recenze jsou mimo repozitář (dočasný adresář úlohy), bez výpisu.
+- → opraveno ve FAKTA (I67, I68, I70, I71, I72, I74, I75, I76), ve spisu, v seznamu pokusů, na obou stránkách, v TODO a ve změnách.
