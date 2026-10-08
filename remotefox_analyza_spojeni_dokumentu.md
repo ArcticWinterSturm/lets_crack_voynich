@@ -6,14 +6,14 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 
 ## Kde to stojí (8. 10. ráno)
 
-Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií, osm měření od agentů, čtyři nezávislé recenze. Recenze postupně srazily i to, co ráno vypadalo jako nález. Tohle je, co zbylo.
+Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií, osm měření od agentů, pět nezávislých recenzí. Recenze postupně srazily i to, co ráno vypadalo jako nález. Tohle je, co zbylo.
 
 **Co drží:**
 
 - **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě; ve třetím prstenci podle našeho čtení z téhle noci) a `sh` jako samostatný znak (na kole v prstencích 1 a 3, taky podle našeho čtení). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `c 172`.
 - **Ve sloupci slov jsou dvě trojice slov o písmeno vedle** (`rary` `dary` `fary`; `sals` `saly` `salf`) **a k nim `doly`:** sedm slov jedné šablony. Na patnáct slov je to nezvyklé i proti jiným patnácticím slov z knihy. Všechno další, co o těch sedmi slovech stojí níž (právě dva znaky, konec svým znakem, konec na `-ry`/`-ly` jako slova z konců řádků, sourozenci u kola), je totéž pozorování viděné z jiné strany, ne další doklady.
 - **`saly` a `saiin` má sloupec i kolo, a stojí tam u sebe:** první prstenec končí `saiin`, pak je nakreslená čára začátku, značka `v` a `saly` (tvůj postřeh „v kruhu máme totiž taky `sa l y`“). `saly` je v knize vzácné slovo, jinak stojí třikrát. `dary` je na kole jen jako `y` a `dar` za sebou.
-- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov. **Na kole ale stojí od sebe jako samostatné značky:** mezi dvěma značkami je 27 bodů, uvnitř slov 7; jen `l g` a `f o` jsou psané těsně jako jedno slovo ([zápis](ZNACKY.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova), I87; bez recenze).
+- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov. **Na kole jsou značky skupiny od sebe odsazené:** mezi nimi je 27 bodů, uvnitř slov 7, mezi jinými položkami kolem 40; tedy mezi obojím, blíž k položkám ([zápis](ZNACKY.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova), I87).
 - **Háčky čtvrtého prstence, které přepis čte třikrát `r` a třikrát `s`, jsou jeden tvar** ([arch](images/teorie/f57v_hacky_naslepo.jpg)). Jestli je to `r`, nebo `s`, arch nerozhodl.
 
 **Co padlo:**
@@ -27,7 +27,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií
 **Stopy na hraně** (každá někde mezi jednou ku dvaceti a jednou ku dvěma stům, a každá je jedna z mnoha zkoušených věcí, takže dohromady je jich asi tolik, kolik dá náhoda):
 
 - **Krok o dvě místa po čtvrtém prstenci a šev ruky 1:** jediná, která se týká písaře kola. Stojí na jednom slově prstence: `teodar` je dvě místa za `y`, a v textu ruky 1 jde po `-y` často `t`. S ním 1 až 2 %, bez něj 7 až 14 %; u rukou 2 a 3 nic ([zápis](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte), I81).
-- **`sa` `l` `y` a pořadí na kole:** čteme-li začátek prvního prstence jako tři položky, dá přesně `saly` 6 přeházení pořadí z tisíce (po započtení patnácti slov asi 3 %). Přepis to místo čte `sal,y`; je-li to jedno slovo, zkouška nic neříká. Mezery změřené v inkoustu říkají, že `sal` je jeden kus (9 bodů, jako uvnitř slov) a `y` stojí za mezerou na hraně (22; uvnitř slov obvykle 7, mezi položkami 32), tedy tak, jak to čte přepis ([obrázek a čísla níž](#teorie-22-slova-sloupce-a-kolo), I85).
+- **`sa` `l` `y` a pořadí na kole:** čteme-li začátek prvního prstence jako tři položky, dá přesně `saly` 6 přeházení pořadí z tisíce (po započtení patnácti slov asi 3 %). Přepis to místo čte `sal,y`; je-li to jedno slovo, zkouška nic neříká. Mezery na skenu to nerozhodly: ve výšce těl písmen je mezi `sa` a `l` asi 18 bodů a mezi `l` a `y` 25, obojí na hraně (uvnitř slov bývá 7, mezi položkami kolem 38) ([obrázek a čísla níž](#teorie-22-slova-sloupce-a-kolo), I85).
 - **Znak jako počet:** místo znaku v řadě odpočítané od konce prvního prstence padne u `o` na `saiin` (slovo vedle je `saiin`), u `r` na `qokar` (slovo `qokal`), u `x` na `shkeal` (slovo `ykeol`). Přes všechno zkoušené 3,6 %; na f49v ne; a stojí to na tom, že konec prstence čteme `saiin` a `dydas` jako celé položky ([tabulka níž](#teorie-20-znak-jako-pocet), I83).
 - **Číslované znaky 169 a 172 stojí u druhých řádků odstavců;** třetí číslovaný znak, 195, tam nestojí (dva ze tří: 5,65 %; u odstavců začínajících na `t` 0,60 %, ale ta podmínka je vybraná po prohlédnutí). **Tři řádky na `sair` jsou druhé řádky odstavců** (0,20 %, taky vybráno po prohlédnutí); jinde v knize to tak není ([teorie 9 a 10](#teorie-9-a-10-odstavce-listu), I82).
 
@@ -198,7 +198,7 @@ Agent vzal dvojice značek z prstenců 1 a 3 a sousední dvojice skupin znaků z
 - **Jestli je to věc písaře kola, test nerozliší:** rozdíl mezi rukou 1 a rukama 2 a 3 vidět není, ale pravidlo zasazené do pětiny řádků ruky 1 by v tom rozdílu vidět taky nebylo.
 - **Šev to není:** „první značka končí slovo, druhá začíná další“ nevybočuje, a zasazené pravidlo toho druhu by test viděl.
 - **O záměně to neříká nic:** zasazené „piš druhý znak místo prvního“ test u kola neuvidí, protože kolo má `o d` i `d o`, `l o` i `o l`.
-- **Na skenu jsou to oddělené značky** (I87): mezera mezi dvěma značkami skupiny má v prvním prstenci medián 27 bodů, uvnitř slov 7, mezi běžnými položkami kolem 40. Těsně jako jedno slovo jsou psané jen `l g` (4) a `f o` (6); `d o` (13) je na hraně.
+- **Na skenu jsou značky skupin od sebe odsazené** (I87): mezera mezi dvěma značkami skupiny má v prvním prstenci medián 27 bodů, uvnitř slov 7, mezi běžnými položkami kolem 40. Je to mezi obojím, blíž k položkám: skupiny jsou na skenu skupiny. Malá čísla u `l g` a `f o` dělají tahy zabíhající pod souseda; mezi těly znaků je i tam 19 a 37 bodů.
 - **Stopa k listu:** znaky sousedních skupin ze sloupce f66r (`d` a `s`, `r` a `t`, `y` a `o`) se ve slovech střídají na jednom místě před stejným zbytkem. Sloupec znaků by pak byl výčet znaků, které se zastupují. To je další teorie k ověření (14).
 
 ## Teorie 12: přechody písaře vedle kola
@@ -260,11 +260,11 @@ Tvůj postřeh, že `saly` je na kole psané jako `sa l y`, vzatý pro všech pa
 
 ![Spoj prvního prstence: saiin, čára začátku, značka v, saly a soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
 
-- **Mezery změřené v inkoustu říkají `sal` a `y`:** mezi písmeny uvnitř slov prvního prstence bývá 7 bodů (devět z deseti do 12), mezi položkami 32. Mezi `sa` a `l` je 9, stejně jako uvnitř `saiin`, takže `sal` je jeden kus. Mezi `l` a `y` je 22, na hraně mezi obojím. Přepis to místo čte přesně tak, `sal,y`; dělení na tři položky bylo naše.
+- **Mezery to nerozhodnou:** přes celou výšku řádku vyjde mezi `sa` a `l` 9 bodů, ale to je vzdálenost od `a` ke špičce dlouhého tahu `l`, který pod `a` zabíhá (na obrázku je vidět). Ve výšce těl písmen je to asi 18 a mezi `l` a `y` 25; uvnitř slov bývá 7, mezi položkami kolem 38. Obě mezery jsou na stejné hraně. Napsala jsem nejdřív, že `sal` je jeden kus; pátá recenze to srazila.
 
 ![Začátek prvního prstence rozvinutý do pásu, jen inkoust; červeně mezery bez inkoustu](images/teorie/f57v_prstenec1_mezery.jpg)
 
-- **Jak to do sebe zapadá:** kolo píše `sal` a za mezerou `y`; sloupec má `saly`, `sals` a `salf`, tedy `sal` a jedno písmeno, a právě to písmeno stojí u každého z nich ve sloupci znaků (`y`, `s`, `f`). Není to nový doklad, jen totéž pozorování položené vedle kola.
+- **Jak to do sebe zapadá:** kolo píše `s` `a` `l` `y` (přepis `sal,y`, naše čtení `sa` `l` `y`); sloupec má `saly`, `sals` a `salf`, tedy `sal` a jedno písmeno, a právě to písmeno stojí u každého z nich ve sloupci znaků (`y`, `s`, `f`). Není to nový doklad, jen totéž pozorování položené vedle kola.
 - **Čteno jako slova, první prstenec končí `saiin`, pak stojí čára začátku a značka `v`, a za ní `saly`;** obě jsou slova sloupce f66r. Pak ale zkouška pořadí výš o `saly` nic neříká (přeházení položek slovo zachová): platí buď jedno, nebo druhé, ne obojí.
 
 ## Teorie 20: znak jako počet
@@ -341,3 +341,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **08:55** Čtvrtá nezávislá recenze (I85, I86 a souhrn; [soubor](docs/pozorovani/spojeni_recenze_4.md)). Teorie 23 není nález, je to známé A28 jinak: na konci řádku stojí každé slovo na `-ry`/`-ly`. U `sa l y` platí zkouška pořadí jen při našem čtení tří položek; přepis má `sal,y`. Souhrn počítal jedno pozorování pětkrát; přepsán. Tím končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.
 - **09:00** Mezery na začátku prvního prstence změřené v inkoustu: `sal` je jeden kus, `y` stojí za mezerou na hraně, jak to má přepis (`sal,y`). Dělení na `sa` `l` `y` bylo naše; jestli ho ve čtení kola vrátit, je na tobě.
 - **09:03** Mezery mezi značkami ve skupinách změřené v inkoustu (I87): stojí od sebe jako samostatné položky (27 bodů proti 7 uvnitř slov), kromě `l g` a `f o`. To je odpověď na otevřený bod od agenta k dvojicím značek. Bez recenze.
+- **09:16** Pátá nezávislá recenze (měření mezer; [soubor](docs/pozorovani/spojeni_recenze_5.md)). „`sal` je jeden kus“ neplatí: 9 bodů byla vzdálenost ke špičce tahu `l`, ve výšce těl písmen jsou obě mezery na stejné hraně. U značek ve skupinách neplatí výjimky `l g` a `f o`; hlavní věta je „mezi písmeny a položkami, blíž k položkám“. Opraveno. Končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.

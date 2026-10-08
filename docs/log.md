@@ -4286,3 +4286,11 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - dvojice 1. prstence: `l g` 3,9, `f o` 6,3, `s y` 29,1, `a r` 45,2, `v r` 26,3, `d o` 13,4, `o l` 30,6, `o k` 31,4, `l y` 21,6, `o d` 27,5; 3. prstence: `l o` 15,8, `s y` 29,0, `o d` 25,2.
 - 4. prstenec první verzí vyšel špatně (medián 7,1 mezi značkami, pětkrát žádná mezera): v pásu jsou kusy kružnice a rozpadlé vybledlé znaky; vynechán.
 - → značky stojí jako položky; `l g`, `f o` těsně.
+
+### Pátá nezávislá recenze, měření mezer v inkoustu (`docs/pozorovani/spojeni_recenze_5.md`; agent, opravy zapsala hlavní relace)
+
+- pás jen ve výšce těl písmen (poloměry 1092 až 1122): `sa`–`l` 18,5, `l`–`y` 25,5; mezistupeň 1085 až 1160: 13,0 a 21,6; ve výšce těl je `sa`–`l` nejmenší z 53 dvojic položek a větší než 114 ze 124 mezer uvnitř slov; `dal` má ve výšce těl mezery 4,7 a 5,9.
+- prahy masky závěr nemění (`sa`–`l` 6,3 až 11,0, `l`–`y` 20,8 až 22,4), citlivá je jen výška pásu.
+- I87: mezi těly znaků `l g` 19,2, `f o` 36,5, `d o` 28,3; všech deset dvojic 19 až 48; devět z deseti pod mediánem dvojic slov (Mann–Whitney 0,3 až 0,9 %); 3. prstenec 27 %; nejširší mezera na slovo medián 9,0 a 7,1; slov o třech a víc glyfech je v 1. prstenci 29 s 98 spoji; `daram` a `okeey` mají inkoust jen v 65 a 67 % sloupců.
+- „mezi položkami medián 32,2“ je 62 mezer na 53 dvojic; nejširší úsek na dvojici dá 37,7; míra skoro opakuje tabulku úhlů (26,9 / 27,0; 41,4 / 42,2; 38,9 / 39,3).
+- → „`sal` je jeden kus“ staženo; I87 zúženo na „mezi obojím, blíž k položkám“, výjimky `l g` a `f o` staženy. Oprava se napoprvé nezapsala (skript spadl na jednom řetězci, commit `c9d0202` nese jen recenzi); zapsána druhým během.
