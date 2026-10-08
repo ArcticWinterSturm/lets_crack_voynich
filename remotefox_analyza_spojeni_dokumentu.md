@@ -18,10 +18,75 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 | 1 | **Znak z kola říká, co se v řádcích vedle slova nepíše.** V řádcích u slova sloupce chybí slova končící jeho položkou čtvrtého prstence (rychlý počet: 11 proti 23). | Rozložit slova řádků na začátek, jádro a koncovku a pro každý znak sloupce a každou položku prstence spočítat, které části v jeho řádcích chybějí a které přebývají; proti přeházeným řádkům; totéž na f49v. | běží (agent) |
 | 2 | **Šev je pootočení prstence.** Začátek slova se najde tak, že se prstence pootočí podle posledního znaku předchozího slova (a možná podle znaku řádku). | Hrubou silou: všechny dvojice prstenců, všechny dvojice „co s čím srovnat“, na řádcích listu i na textu téže ruky; proti přeházeným slovům; se zasazeným pravidlem jako kontrolou. | běží (agent) |
 | 3 | **Shoda sloupce slov se čtvrtým prstencem není náhoda z hledání.** | Totéž hledání pustit na jiné sloupce patnácti slov (popisky jiných stránek, náhodná slova knihy) a podívat se, jak často najde stejně dobrou shodu. Nezávislá kontrola skriptu. | běží (agent) |
-| 4 | **Slova sloupce jsou poskládaná z kola:** znak čtvrtého prstence, střed, znak ze sloupce znaků; u slov, kde položka prstence není písmeno, kterým slovo může začínat nebo končit (`x`, `k`, `c`, 170, `m`), platí jiné pravidlo. | Rozklad všech patnácti slov, co mají společného ta, která nesedí, a jestli středy (`ar`, `al`) jsou slova z kola. | dělám |
-| 5 | **Čtvrtiny a přechodový graf středu:** odstavce nebo bloky listu odpovídají čtvrtinám kola a nápisy středu říkají, kam se jde dál. | Kde na kole leží položky jednotlivých bloků, kolik bloků padne do které čtvrtiny, a jestli se text listu po blocích liší tak, jak se liší čtvrtiny kola. | čeká |
+| 4 | **Slova sloupce jsou poskládaná z kola:** znak čtvrtého prstence, střed, znak ze sloupce znaků; u slov, kde položka prstence není písmeno, kterým slovo může začínat nebo končit, platí jiné pravidlo. | Rozklad všech patnácti slov a co mají společného ta, která nesedí. | **zčásti:** sedm slov má jednu šablonu o čtyřech místech a první místo plní znak z kola; [níž](#teorie-4-z-ceho-jsou-slova-sloupce) |
+| 5 | **Čtvrtiny a přechodový graf středu:** odstavce nebo bloky listu odpovídají čtvrtinám kola a nápisy středu říkají, kam se jde dál. | Kde na kole leží položky jednotlivých slov sloupce proti hranicím čtvrtin a nápisům středu. | **zčásti:** sloupec je první čtvrtina čtvrtého prstence a k ní čtyři položky pod nápisem `otodaram`; odstavce listu s ničím na kole nesedí; [níž](#teorie-5-kde-na-kole-sloupec-lezi) |
 | 6 | **Řádek je rozvinutí toho, co stojí na kole na paprsku jeho slova.** | Slova řádků proti slovům prstenců 1 a 3 na stejném paprsku: stejná jádra, stejné začátky. | čeká |
+| 7 | **Znaky vedle slova jsou to, co stojí nad jeho položkou po jednom pootočení.** Řada (nebo značky prstenců 1 a 3) se pootočí o jeden úhel proti čtvrtému prstenci a znaky vedle slova jsou ty, které pak stojí nad jeho položkou. | Všechna pootočení po půl stupni, pro řadu a pro značky prstenců 1 a 3; proti skupinám znaků rozdaným znovu mezi slova. | **ne:** řada nejvýš 6 znaků z 34 (při rozdání 7,0), prstence 1 a 3 nejvýš 6 a 5 (rozdání 4,7 a 3,8; 12 a 13 %). Rychlý počet. |
+
+## Teorie 4: z čeho jsou slova sloupce
+
+| slovo | začátek, jádro, koncovka | položka | slov knihy jí začíná | slov knihy jí končí | slova knihy jí začínají nebo končí | jak slovo sedí | znaky vedle slova |
+|---|---|---|---|---|---|---|---|
+| `rary` | - + rar + y | `r` | 1,3 % | 15,0 % | ano | začíná | `y` `o` |
+| `sals` | s + als + - | `l` | 3,7 % | 15,4 % | ano | obsahuje | `s` `sh` |
+| `qor` | qo + - + r | `x` | 0,0 % | 0,0 % | ne | – | `y` `d` `o` |
+| `dary` | d + ar + y | `k` | 3,3 % | 0,2 % | ano | – | `f` `169` |
+| `ykeol` | y + ke + ol | `l` | 3,7 % | 15,4 % | ano | končí | `x` `air` `d` |
+| `saly` | s + al + y | `y` | 5,1 % | 40,3 % | ano | končí | `sh` `y` |
+| `salf` | s + alf + - | `s` | 3,5 % | 3,7 % | ano | začíná | `f` `f` |
+| `fary` | - + far + y | `f` | 0,3 % | 0,0 % | ano | začíná | `y` `o` |
+| `qotesy` | qo + tes + y | `c` | 0,0 % | 0,0 % | ne | – | `d` `s` `f` |
+| `ykaly` | y + kal + y | `170` | 0,0 % | 0,0 % | ne | – | `c` `172` |
+| `doly` | d + ol + y | `d` | 9,3 % | 1,7 % | ano | začíná | `x` `t` |
+| `saiin` | s + - + aiin | `aiin` | 1,3 % | 10,1 % | ano | končí | `o` `195` `l` |
+| `qokal` | qo + k + al | `m` | 0,0 % | 2,7 % | ano | – | `r` `t` |
+| `qolsa` | qo + lsa + - | `r` | 1,3 % | 15,0 % | ano | – | `o` `x` `p` |
+| `raral` | - + rar + al | `l` | 3,7 % | 15,4 % | ano | končí | `d` |
+
+- **Tři položky prstence nejsou písmena z kraje slov:** `x`, `c` a 170 slova knihy nezačínají ani nekončí, a všechna tři slova na nich nesedí. Z dvanácti míst, kde položka písmeno je, ji slovo nese na kraji osmkrát.
+- **Že na místech bez písmene stojí slova na `qo-`, neplatí:** dvě ze čtyř, to dá náhoda v 15 %.
+- **Sedm slov z patnácti má jednu šablonu:** souhláska, `a` nebo `o`, `r` nebo `l`, souhláska. V knize ji má 0,6 % slov.
+
+| slovo | 1. souhláska | samohláska | `r` nebo `l` | 2. souhláska | položka 4. prstence je | první znak vedle slova je |
+|---|---|---|---|---|---|---|
+| `rary` | `r` | `a` | `r` | `y` | 1. souhláska, `r` nebo `l` | 2. souhláska |
+| `sals` | `s` | `a` | `l` | `s` | `r` nebo `l` | 1. souhláska, 2. souhláska |
+| `dary` | `d` | `a` | `r` | `y` | – | – |
+| `saly` | `s` | `a` | `l` | `y` | 2. souhláska | – |
+| `salf` | `s` | `a` | `l` | `f` | 1. souhláska | 2. souhláska |
+| `fary` | `f` | `a` | `r` | `y` | 1. souhláska | 2. souhláska |
+| `doly` | `d` | `o` | `l` | `y` | 1. souhláska | – |
+
+- **První místo šablony plní znak z kola** (čtyřikrát ze sedmi: `rary`, `salf`, `fary`, `doly`), **poslední znak stojící vedle slova na listu** (třikrát: `rary`, `salf`, `fary`). Odkud je prostředek (`ar`, `al`, `ol`), nevím.
+- **`dary` nesedí vůbec:** na jeho místě je na kole `k`, vedle něj `f` a 169.
+
+Čísla: `scripts/f66r_column_words.py`, `data/f66r_column_words_run.txt`.
+
+## Teorie 5: kde na kole sloupec leží
+
+| slovo | položka | od | do | čtvrtina řady | u nápisu středu |
+|---|---|---|---|---|---|
+| `rary` | `r` | 67,3° | 71,8° | 2. | `otodaram` |
+| `sals` | `l` | 60,4° | 63,8° | 2. | `otodaram` |
+| `qor` | `x` | 52,4° | 57,4° | 2. | `otodaram` |
+| `dary` | `k` | 44,0° | 49,2° | 2. | `otodaram` |
+| `ykeol` | `l` | 35,2° | 41,1° | 1. | – |
+| `saly` | `y` | 30,2° | 33,3° | 1. | – |
+| `salf` | `s` | 22,4° | 26,0° | 1. | – |
+| `fary` | `f` | 13,5° | 20,5° | 1. | – |
+| `qotesy` | `c` | 7,7° | 12,3° | 1. | – |
+| `ykaly` | `170` | 359,6° | 4,4° | 1. | – |
+| `doly` | `d` | 352,9° | 356,8° | 1. | – |
+| `saiin` | `aiin` | 337,1° | 348,4° | 1. | – |
+| `qokal` | `m` | 326,0° | 334,6° | 1. | – |
+| `qolsa` | `r` | 321,1° | 325,3° | 1. | – |
+| `raral` | `l` | 313,8° | 316,6° | 1. | – |
+
+- **Sloupec je první čtvrtina čtvrtého prstence bez prvních dvou znaků (`o`, `v`) a k ní čtyři položky za hranicí čtvrtin.** Ty čtyři leží přesně pod nápisem středu `otodaram` (43° až 71°), který v přechodovém grafu spojuje první a druhou čtvrtinu; poslední položka končí na 71,8°.
+- **`v` sloupec vynechává i tady:** úsek začíná hned za ním.
+- **První odstavec listu (slova `rary`, `sals`, `qor`) jsou tři položky pod `otodaram`;** druhý odstavec začíná slovem `dary`, jehož položka `k` leží na hranici čtvrtin (44° až 49°, hranice 44,7°). Další zlomy odstavců (u 28°, 13° a 6°) s hranicemi položek třetího prstence nad nimi nesedí líp než náhodou (v průměru 3,3° vedle; rychlý počet).
 
 ## Deník
 
 - **04:51** Stránka založena. Tři agenti dostávají teorie 1, 2 a 3; každý píše vlastní skript, vlastní výpis a vlastní poznámky do `docs/pozorovani/`. Teorie 4 až 6 dělám sama.
+- **04:58** Teorie 4 a 5 mají první výsledek, teorie 7 (jedno pootočení) nevyšla. Agenti na teoriích 1 až 3 běží.
