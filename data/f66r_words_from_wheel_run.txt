@@ -36,6 +36,13 @@ Bez tří slov psaných přesně (`saiin`, `saly`, `dary`): průměrná podoba z
 | 3. | 11 | 0,553 | 0,545 | 41,28 % |
 | 4. | 11 | 0,579 | 0,517 | 5,90 % |
 
+| rodiny držené i v tažených sloupcích | slov | průměrná podoba | u tažených | tolik nebo víc |
+|---|---|---|---|---|
+| všechny tři | 15 | 0,757 | 0,626 | 0,00 % |
+| 1. | 15 | 0,714 | 0,580 | 0,00 % |
+| 3. | 15 | 0,556 | 0,533 | 27,33 % |
+| 4. | 15 | 0,608 | 0,505 | 0,77 % |
+
 ### Kalibrace: patnáctice popisků z jiných stránek
 
 Sloupec f66r leží průměrnou podobou 0,122 nad tím, co dají stejně vzácná a stejně dlouhá slova. Patnáctic popisků z jiných stránek je 54 (z 30 stránek); jejich průměr je 0,036 a stejně vysoko nebo výš než f66r jich leží 1 (1,9 %): f75v 0,135. Pět nejvyšších: f75v 0,135, f75v 0,105, f69r 0,100, fRos 0,098, f73r 0,095.

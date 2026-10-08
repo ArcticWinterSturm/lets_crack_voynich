@@ -25,7 +25,10 @@ Labels    The words of the column look like labels, and so do the words of the w
 Families  The column has two families of words that differ by one glyph (rary dary fary; sals saly
           salf); when one of a family is on the wheel the other two are near it, and the drawn words are
           independent. So the same once more with one word of each family, the one least like the wheel
-          and first in the column (rary, sals). Added on seeing the first table.
+          and first in the column (rary, sals). Added on seeing the first table. And, after that, with
+          the families kept in the drawn columns: for a family one word is drawn (as rare and as long as
+          its first word) and its two fellows are made from it by putting the same glyph in the same
+          place as in the column (d and f for the first glyph; y and f for the last), DRAWS_KEPT times.
 
 The book is every locus outside f57v and f66r, glyph by glyph, nothing merged. There is no control with a
 known answer; the null says what words of that kind do by themselves, and the labels what lists of labels
@@ -57,6 +60,8 @@ NEAR = 0.75
 DRAWS = 20000
 EVERY = "všechny tři"
 SIBLINGS = ("dary", "fary", "saly", "salf")
+FAMILIES = ((("rary", "dary", "fary"), 0), (("sals", "saly", "salf"), -1))
+DRAWS_KEPT = 3000
 
 Word = tuple[str, ...]
 
@@ -114,6 +119,28 @@ def main() -> None:
         mean = sum(seen) / len(seen)
         means = [sum(best[name][draw[place]][0] for place in single) / len(single) for draw in draws]
         print(f"| {name if name == EVERY else name[-1] + '.'} | {len(single)} | {czech(mean, 3)} | {czech(sum(means) / DRAWS, 3)} | {czech(sum(1 for other in means if other >= mean) / DRAWS * 100, 2)} % |")
+    print()
+
+    print("| rodiny držené i v tažených sloupcích | slov | průměrná podoba | u tažených | tolik nebo víc |")
+    print("|---|---|---|---|---|")
+    place_of = {text: place for place, text in enumerate(written)}
+    kept = []
+    for _ in range(DRAWS_KEPT):
+        column = [dealer.choice(group) for group in drawn_from]
+        for members, at in FAMILIES:
+            base = column[place_of[members[0]]]
+            for member in members[1:]:
+                glyph = match.glyphs(member)[at]
+                fellow = list(base)
+                fellow[at] = glyph if base[at] != glyph else match.glyphs(members[0])[at]
+                column[place_of[member]] = tuple(fellow)
+        kept.append(column)
+    for name in (EVERY,) + RINGS:
+        every_form = tuple(form for ring in RINGS for form in forms[ring]) if name == EVERY else tuple(forms[name])
+        score = functools.lru_cache(maxsize=None)(lambda word, every_form=every_form: max(likeness(word, form) for form in every_form))
+        mean = sum(best[name][word][0] for word in words) / len(words)
+        means = [sum(score(word) for word in column) / len(column) for column in kept]
+        print(f"| {name if name == EVERY else name[-1] + '.'} | {len(words)} | {czech(mean, 3)} | {czech(sum(means) / len(means), 3)} | {czech(sum(1 for other in means if other >= mean) / len(means) * 100, 2)} % |")
     print()
 
     print("### Kalibrace: patnáctice popisků z jiných stránek\n")
