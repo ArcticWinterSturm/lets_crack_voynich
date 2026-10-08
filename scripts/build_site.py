@@ -46,7 +46,7 @@ SKIPPED_DIRS = {
     ".git",
     SITE_DIR,
 }
-SKIPPED_FILES = {"index.html", "uv.lock", ".gitignore", "RELACE.md"}
+SKIPPED_FILES = {"index.html", "uv.lock", ".gitignore", "RELACE.md", "README.md"}
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 TEXT_SUFFIXES = {".py", ".txt", ".tsv", ".csv", ".log", ".xml", ".toml", ".json"}
 TABLE_SUFFIXES = {".tsv": "\t", ".csv": ","}
