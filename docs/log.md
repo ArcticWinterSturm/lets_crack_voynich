@@ -4167,3 +4167,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - šablona sedmi slov sloupce: nejlepší stejně volná šablona pokryje 7 a víc slov u 0 ze 116 patnáctic po sobě jdoucích popisků, u 2 z 3 000 náhodných patnáctic popisků (0,07 %), u 0 z 3 000 patnáctic vzácných slov odstavců; šablonu má 0,6 % slov odstavců, 2,3 % čtyřglyfových slov odstavců, 1,3 % popisků, 7,5 % čtyřglyfových popisků.
 - vlastní počty recenze jsou mimo repozitář (dočasný adresář úlohy), bez výpisu.
 - → opraveno ve FAKTA (I67, I68, I70, I71, I72, I74, I75, I76), ve spisu, v seznamu pokusů, na obou stránkách, v TODO a ve změnách.
+
+### Tvar háčků čtvrtého prstence naslepo (`scripts/f57v_hook_shapes.py`, `data/f57v_hook_shapes_raters.tsv`, `data/f57v_hook_shapes_run.txt`, `images/teorie/f57v_hacky_naslepo.jpg`; FAKTA I79)
+
+- arch 24 dlaždic (110 bodů skenu, zvětšeno dvakrát), náhodné pořadí se semínkem 8; čtyři čtenáři, každý jeden běh modelu, jen arch a otázka na spodek znaku.
+- shoda čtenářů 24 z 24.
+- háčky 4. prstence: J 323° (`r`), S 24° (`s`), R 70° (`r`), M 106° (`r`), U 137° (`s`), E 282° (`s`): 6 ze 6 ocásek, hlasy 4 : 0 u každého.
+- `r` se známým čtením (řada 325°, 10°, 61°, 100°, 151°, 191°, 231°, 273°; 1. prstenec 163°, 199°): 9 ocásek, 1 nejde říct (G, 163°, vybledlé).
+- `s` se známým čtením (1. prstenec 98°; 3. prstenec 92°; první glyf `sa`, `soeos`, `soefchees`, `sos`, `sar`, `saiin`): 7 miska, 1 ocásek (A, 3. prstenec 92°).
+- jistoty čtenářů: u háčků 4. prstence 2 až 3, kromě M (106°, 1 až 2); nejníž G (1) a P, Q (1 až 2).
+- první verze skriptu zaokrouhlovala úhel před otočením a arch se lišil od toho, který čtenáři viděli (střední rozdíl jasu 12,2); po opravě 0,7 (komprese).
+- → pro I70 platí řádek „při jednom čtení“: 7 z 15, 0,48 %; nález to není.

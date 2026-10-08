@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 55) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 56) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -574,7 +574,7 @@ Všechny zápisy (k 8. 10. je jich 55) o kole na f57v, o sloupcích jednotlivýc
 - [Jsou prstence 1 a 3 jeden text, který se čte od třetího?](ZNACKY.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho): spoj drží (`v` a `v`, `saiin` a `daiin`), pořadí nerozhodnuto, „nevešel se“ ne.
 - [Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?](ZNACKY.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady): dva příklady jsou na kole jediné, dvojčata v knize mají jen po sloučení `k`/`t`; jinde na kole ani v textu pravidlo není.
 - [Čtou se prstence 1 a 3 zprava doleva?](ZNACKY.md#ctou-se-prstence-1-a-3-zprava-doleva): ne, ani písmena ve slovech, ani položky za sebou; kontrola směr pozná.
-- [Jdou sloupce listu f66r po některém prstenci kola?](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola): sloupec slov po čtvrtém prstenci pozpátku, 8 z 15; po kalibraci nerozhodnuto (4,3 % náhodných listů; stojí na čtení dvou háčků).
+- [Jdou sloupce listu f66r po některém prstenci kola?](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola): sloupec slov po čtvrtém prstenci pozpátku, 8 z 15; není nález: po kalibraci 4,3 % náhodných listů, a háčky, na kterých stojí dvě shody, jsou jeden tvar (I79).
 - [Co stojí ve sloupci znaků f66r a odkud z kola to je?](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je): `sh`, 169 a 172; odkud z kola sloupec bere, nejde rozhodnout; `169v` jsou dva znaky.
 - [Co dělá znak před řádkem s textem řádku na f66r a f49v?](ZNACKY.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v): nic čitelného, 147 měr; kontrola by plné pravidlo viděla.
 - [Liší se čtvrtiny kola, a jdou nápisy středu se čtvrtinami, které spojují?](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji): ne víc, než unese počet rysů; bez kontroly.
@@ -583,6 +583,7 @@ Všechny zápisy (k 8. 10. je jich 55) o kole na f57v, o sloupcích jednotlivýc
 - [Děje se s dvojicemi značek z kola něco v textu téhož písaře?](ZNACKY.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare): jsou to sousedé uvnitř slov, v obou pořadích; rozdíl mezi rukama, záměnu a oblek test nevidí (slabé).
 - [Co říkají sloupce f66r o sobě navzájem, bez řádků textu?](ZNACKY.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu): znaky nejsou varianty slova a sloupec není běžící text; slova se šablonou mají právě dva znaky a poslední souhlásku mezi nimi (slabé).
 - [Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?](ZNACKY.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov): ne víc než na jiných stránkách; počet slov dává šířka řádku (slabé).
+- [Jsou háčky čtvrtého prstence, které přepis čte r a s, jeden tvar?](ZNACKY.md#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar): ano, `r`; čtyři slepí čtenáři, shoda 24 z 24, kontrola na známých znacích prošla.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.

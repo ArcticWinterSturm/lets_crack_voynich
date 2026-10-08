@@ -1,0 +1,51 @@
+### Arch a co o něm řekli čtenáři
+
+| dlaždice | co to je | prstenec | čtení přepisu | úhel | čtenář 1 | čtenář 2 | čtenář 3 | čtenář 4 |
+|---|---|---|---|---|---|---|---|---|
+| A | `s` se známým čtením | 3. | `s` | 92° | ocásek | ocásek | ocásek | ocásek |
+| B | `r` se známým čtením | 2. | `r` | 100° | ocásek | ocásek | ocásek | ocásek |
+| C | `s` se známým čtením | 1. | `s` | 98° | miska | miska | miska | miska |
+| D | `s` se známým čtením | 1. | `sa (první glyf)` | 312° | miska | miska | miska | miska |
+| E | háček 4. prstence | 4. | `s` | 282° | ocásek | ocásek | ocásek | ocásek |
+| F | `s` se známým čtením | 1. | `sar (první glyf)` | 70° | miska | miska | miska | miska |
+| G | `r` se známým čtením | 1. | `r` | 163° | nejde říct | nejde říct | nejde říct | nejde říct |
+| H | `r` se známým čtením | 2. | `r` | 273° | ocásek | ocásek | ocásek | ocásek |
+| I | `r` se známým čtením | 1. | `r` | 199° | ocásek | ocásek | ocásek | ocásek |
+| J | háček 4. prstence | 4. | `r` | 323° | ocásek | ocásek | ocásek | ocásek |
+| K | `r` se známým čtením | 2. | `r` | 151° | ocásek | ocásek | ocásek | ocásek |
+| L | `s` se známým čtením | 1. | `soeos (první glyf)` | 324° | miska | miska | miska | miska |
+| M | háček 4. prstence | 4. | `r` | 106° | ocásek | ocásek | ocásek | ocásek |
+| N | `r` se známým čtením | 2. | `r` | 61° | ocásek | ocásek | ocásek | ocásek |
+| O | `s` se známým čtením | 1. | `sos (první glyf)` | 17° | miska | miska | miska | miska |
+| P | `s` se známým čtením | 1. | `saiin (první glyf)` | 298° | miska | miska | miska | miska |
+| Q | `s` se známým čtením | 1. | `soefchees (první glyf)` | 359° | miska | miska | miska | miska |
+| R | háček 4. prstence | 4. | `r` | 70° | ocásek | ocásek | ocásek | ocásek |
+| S | háček 4. prstence | 4. | `s` | 24° | ocásek | ocásek | ocásek | ocásek |
+| T | `r` se známým čtením | 2. | `r` | 325° | ocásek | ocásek | ocásek | ocásek |
+| U | háček 4. prstence | 4. | `s` | 137° | ocásek | ocásek | ocásek | ocásek |
+| V | `r` se známým čtením | 2. | `r` | 231° | ocásek | ocásek | ocásek | ocásek |
+| W | `r` se známým čtením | 2. | `r` | 191° | ocásek | ocásek | ocásek | ocásek |
+| X | `r` se známým čtením | 2. | `r` | 10° | ocásek | ocásek | ocásek | ocásek |
+
+Čtenářů je 4; všichni řekli totéž u 24 dlaždic z 24.
+
+### Znaky se známým čtením a háčky čtvrtého prstence
+
+| co to je | dlaždic | ocásek | miska | nejde říct | jiné |
+|---|---|---|---|---|---|
+| háček 4. prstence | 6 | 6 | 0 | 0 | 0 |
+| `r` se známým čtením | 10 | 9 | 0 | 1 | 0 |
+| `s` se známým čtením | 8 | 1 | 7 | 0 | 0 |
+
+### Háčky čtvrtého prstence jednotlivě
+
+| úhel | čtení přepisu | většina čtenářů | hlasy |
+|---|---|---|---|
+| 24° | `s` | ocásek | ocásek 4 |
+| 70° | `r` | ocásek | ocásek 4 |
+| 106° | `r` | ocásek | ocásek 4 |
+| 137° | `s` | ocásek | ocásek 4 |
+| 282° | `s` | ocásek | ocásek 4 |
+| 323° | `r` | ocásek | ocásek 4 |
+
+Znaky se známým čtením, které čtenáři neřekli podle čtení: A (`s`, 3. prstenec, 92°): ocásek; G (`r`, 1. prstenec, 163°): nejde říct.
