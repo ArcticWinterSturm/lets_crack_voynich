@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 8. 10. 2026, 04:28. Hlavní relace dělá s RemoteFox [analýzu kola f57v](remotefox_analyza_kola.md): obrázky, čtení středu jako přechodového grafu, znak `v`, slova kola v ostatní knize. Teď je na řadě list naproti kolu, f66r. Nálezy jsou zapsané jako I61 až I71 (níž); z hypotéz na stránce jsou prověřené 1 až 4 (I67, I65, I69, I68). Kontrolu se známou odpovědí má jen I69 (I70 je nejlepší shoda z hledání přes 388 porovnání a zasazenou kontrolu nemá), nezávislou recenzi žádný; co k nim zbývá, je první bod v `TODO.md`. Výpočty neběží. Luštění žádné.
+Stav k 8. 10. 2026, 04:51. Hlavní relace dělá s RemoteFox [analýzu kola f57v](remotefox_analyza_kola.md): obrázky, čtení středu jako přechodového grafu, znak `v`, slova kola v ostatní knize. Teď je na řadě list naproti kolu, f66r. Nálezy jsou zapsané jako I61 až I71 (níž); z hypotéz na stránce jsou prověřené 1 až 4 (I67, I65, I69, I68). Kontrolu se známou odpovědí má jen I69 (I70 je nejlepší shoda z hledání přes 388 porovnání a zasazenou kontrolu nemá), nezávislou recenzi žádný; co k nim zbývá, je první bod v `TODO.md`. Od 04:51 běží noční práce na spojení kola a listu f66r ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md)): tři agenti (co znak z kola dělá s řádky; šev jako pootočení prstenců; kalibrace shody sloupce slov se čtvrtým prstencem) a hlavní relace na zbylých teoriích. Plán do 10:00. Luštění žádné.
 
 Hotové věci jsou hned níž.
 
