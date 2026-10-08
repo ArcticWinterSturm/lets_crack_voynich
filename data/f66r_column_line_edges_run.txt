@@ -1,0 +1,44 @@
+### Slova sloupce v odstavcích knihy (text, jak je psán)
+
+| slovo | výskytů | poslední v řádku | první v řádku |
+|---|---|---|---|
+| `rary` | 2 | 1 (50 %) | 0 (0 %) |
+| `sals` | 1 | 0 (0 %) | 0 (0 %) |
+| `qor` | 20 | 1 (5 %) | 6 (30 %) |
+| `dary` | 14 | 10 (71 %) | 0 (0 %) |
+| `ykeol` | 14 | 0 (0 %) | 5 (36 %) |
+| `saly` | 2 | 1 (50 %) | 0 (0 %) |
+| `ykaly` | 4 | 0 (0 %) | 1 (25 %) |
+| `doly` | 3 | 2 (67 %) | 0 (0 %) |
+| `saiin` | 118 | 7 (6 %) | 54 (46 %) |
+| `qokal` | 188 | 14 (7 %) | 13 (7 %) |
+
+V odstavcích knihy nestojí: `salf`, `fary`, `qotesy`, `qolsa`, `raral`.
+
+### Vzácná slova (do 30 výskytů) dohromady, proti stejně vzácným a stejně dlouhým slovům
+
+| podoba | čí slova | slov | výskytů | poslední v řádku | u tažených slov | tolik nebo víc | první v řádku | u tažených slov | tolik nebo víc |
+|---|---|---|---|---|---|---|---|---|---|
+| written | slova sloupce | 8 | 60 | 15 (25,0 %) | 13,8 % | 14,51 % | 12 (20,0 %) | 14,5 % | 26,16 % |
+| written | slova kola | 18 | 143 | 13 (9,1 %) | 12,8 % | 68,55 % | 25 (17,5 %) | 14,2 % | 27,95 % |
+| clean | slova sloupce | 8 | 60 | 15 (25,0 %) | 15,0 % | 16,18 % | 12 (20,0 %) | 11,1 % | 11,60 % |
+| clean | slova kola | 17 | 100 | 12 (12,0 %) | 14,6 % | 59,29 % | 12 (12,0 %) | 11,0 % | 38,08 % |
+| careful | slova sloupce | 6 | 70 | 16 (22,9 %) | 10,8 % | 12,23 % | 14 (20,0 %) | 10,8 % | 10,32 % |
+| careful | slova kola | 14 | 102 | 10 (9,8 %) | 11,2 % | 46,52 % | 17 (16,7 %) | 11,3 % | 16,04 % |
+| loose | slova sloupce | 6 | 77 | 18 (23,4 %) | 11,0 % | 11,52 % | 15 (19,5 %) | 10,6 % | 10,08 % |
+| loose | slova kola | 12 | 88 | 7 (8,0 %) | 10,3 % | 56,27 % | 15 (17,0 %) | 11,5 % | 15,34 % |
+| standing | slova sloupce | 5 | 43 | 15 (34,9 %) | 11,8 % | 4,77 % | 6 (14,0 %) | 11,1 % | 31,34 % |
+| standing | slova kola | 12 | 103 | 9 (8,7 %) | 12,8 % | 66,80 % | 15 (14,6 %) | 10,4 % | 19,19 % |
+| bucket | slova sloupce | 8 | 75 | 16 (21,3 %) | 13,5 % | 18,43 % | 15 (20,0 %) | 11,1 % | 10,12 % |
+| bucket | slova kola | 13 | 105 | 10 (9,5 %) | 13,4 % | 66,10 % | 15 (14,3 %) | 11,4 % | 26,71 % |
+
+### Slova tvaru souhláska, `a` nebo `o`, `r` nebo `l`, souhláska (čtyři glyfy)
+
+| podoba | různých slov | výskytů | poslední v řádku | první v řádku | všechna slova o čtyřech glyfech: poslední | první | jakékoli slovo |
+|---|---|---|---|---|---|---|---|
+| written | 64 | 182 | 93 (51,1 %) | 5 (2,7 %) | 12,0 % | 11,8 % | 11,7 % |
+| clean | 58 | 177 | 90 (50,8 %) | 5 (2,8 %) | 12,0 % | 12,6 % | 11,8 % |
+| careful | 32 | 148 | 74 (50,0 %) | 2 (1,4 %) | 9,9 % | 11,2 % | 10,0 % |
+| loose | 30 | 164 | 81 (49,4 %) | 2 (1,2 %) | 9,9 % | 10,6 % | 9,6 % |
+| standing | 31 | 154 | 76 (49,4 %) | 2 (1,3 %) | 10,6 % | 11,7 % | 10,5 % |
+| bucket | 59 | 193 | 105 (54,4 %) | 3 (1,6 %) | 11,8 % | 12,9 % | 11,7 % |

@@ -4259,3 +4259,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - po slovech (podoba skutečná / při přeházení / přeházení stejně nebo víc): `saly` 1,00 / 0,65 / 0,6 %; `dary` 1,00 / 0,79 / 12,9 %; `salf` 0,75 / 0,60 / 30,5 %; `doly` 0,75 / 0,63 / 37,5 %; `sals` 0,75 / 0,67 / 41,4 %; `fary` 0,75 / 0,64 / 44,5 %; `saiin`, `qokal`, `ykeol`, `qotesy`, `ykaly`, `raral` 100 %.
 - → z I84 zbývá `sa` `l` `y` na začátku prvního prstence proti `saly` ve sloupci.
 - začátek prvního prstence (`scripts/f57v_ring1_start.py`, `data/f57v_ring1_start_run.txt`): mezer mezi položkami 53, medián 37,3 bodu; `saiin`–`v` 42,2 (31.), `v`–`sa` 30,4 (17.), `sa`–`l` 16,7 (4.), `l`–`y` 20,6 (6.), `y`–`soeos` 49,1 (44.); nejmenší `f`–`o` 5,9 a `l`–`g` 9,8.
+
+### Slova sloupce f66r na okrajích řádků (`scripts/f66r_column_line_edges.py`, `data/f66r_column_line_edges_run.txt`; FAKTA I86)
+
+- odstavce bez f57v a f66r, řádky o aspoň třech slovech; šest podob.
+- jak je psán: `dary` 14 výskytů, 10 poslední; `doly` 3 / 2; `rary` 2 / 1; `saly` 2 / 1; `saiin` 118, 7 poslední, 54 první; `ykeol` 14, 5 první; `qor` 20, 6 první; `qokal` 188, 14 a 13.
+- vzácná slova sloupce dohromady (poslední / tažená / tolik nebo víc): written 25,0 / 13,8 / 14,51 %; clean 25,0 / 15,0 / 16,18 %; careful 22,9 / 10,8 / 12,23 %; loose 23,4 / 11,0 / 11,52 %; standing 34,9 / 11,8 / 4,77 %; bucket 21,3 / 13,5 / 18,43 %.
+- slova kola: poslední 9,1 / 12,8 (68,55 %), první 17,5 / 14,2 (27,95 %) v textu, jak je psán.
+- tvar šablony, poslední v řádku: 93 ze 182 (51,1 %), 90 ze 177, 74 ze 148, 81 ze 164, 76 ze 154, 105 ze 193; první 1,2 až 2,8 %; čtyřglyfová slova 9,9 až 12,0 %.
+- rychlý počet vedle: nejčastější slova tvaru `daly` 12 z 22, `dary` 10 ze 14, `choly` 3 ze 13, `chory` 7 z 11; po rukou 42 z 89, 30 ze 47, 14 z 37; slova na `-ary`, `-aly`, `-ory`, `-oly` jakékoli délky 232 ze 488 poslední.
+- → šablona sloupce je tvar slova z konce řádku (známé A28 z jiné strany).

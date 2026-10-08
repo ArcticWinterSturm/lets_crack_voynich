@@ -2553,6 +2553,38 @@ Meze: jedno místo kola a jedno slovo; ostatní kruhové texty nemají samostatn
 
 **Soubory:** `scripts/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `data/f66r_words_from_circles_run_first.txt` (první běh, jen pořadí kruhových textů), `scripts/f57v_ring1_start.py`, `data/f57v_ring1_start_run.txt`, `images/teorie/f57v_zacatek_prvniho_prstence.jpg`, FAKTA I85
 
+#### Jsou slova sloupce f66r slova z okrajů řádků?
+
+Teorie 23 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md). Vzniklo při dívání, kde jinde v knize stojí `saly` a jeho sousedé ze sloupce: `rary` je poslední slovo prstence na f72v2.33 a konec popisku na f71r.10, `saly` stojí skoro na konci prstence f73v.22 (`saly ar daly`) a na konci odstavce f116r.3, `salsaly` na konci řádku f88r.18. Změřeno: každé slovo sloupce v odstavcích knihy (bez f57v a f66r), jak často je poslední a jak často první slovo řádku o aspoň třech slovech; vzácná slova sloupce (do 30 výskytů) dohromady proti slovům téhož textu stejně častým a stejně dlouhým (20 000 tažených sad); slova tvaru šablony sedmi slov sloupce (čtyři glyfy: souhláska, `a` nebo `o`, `r` nebo `l`, souhláska) proti všem čtyřglyfovým slovům; totéž pro slova kola. Všech šest podob textu. První čísla jsem viděla v rychlém počtu před skriptem; předpověď pro zbytek je v docstringu.
+
+**Výsledek:** **tvar sedmi šablonových slov sloupce je v knize tvar slova z konce řádku: taková slova stojí poslední v řádku v 51,1 % výskytů (93 ze 182; v šesti podobách 49,4 až 54,4 %), čtyřglyfová slova obecně ve 12,0 %. Ze slov sloupce samých to nese hlavně `dary` (10 ze 14). `saiin`, `qor` a `ykeol` stojí naopak často první v řádku (54 ze 118, 6 z 20, 5 ze 14). Sloupec je tedy složený ze slov z obou okrajů řádku; jako celek proti stejně vzácným slovům to ale vidět není (14,5 %), a slova kola na okrajích řádků nestojí.**
+
+| slovo sloupce | výskytů v odstavcích | poslední v řádku | první v řádku |
+|---|---|---|---|
+| `dary` | 14 | 10 (71 %) | 0 |
+| `doly` | 3 | 2 | 0 |
+| `rary` | 2 | 1 | 0 |
+| `saly` | 2 | 1 | 0 |
+| `sals` | 1 | 0 | 0 |
+| `saiin` | 118 | 7 (6 %) | 54 (46 %) |
+| `ykeol` | 14 | 0 | 5 (36 %) |
+| `qor` | 20 | 1 | 6 (30 %) |
+| `ykaly` | 4 | 0 | 1 |
+| `qokal` | 188 | 14 (7 %) | 13 (7 %) |
+
+`salf`, `fary`, `qotesy`, `qolsa` a `raral` v odstavcích knihy nestojí.
+
+- **Tvar šablony po podobách** (poslední v řádku): 51,1 / 50,8 / 50,0 / 49,4 / 49,4 / 54,4 %; první v řádku 1,2 až 2,8 %; jakékoli slovo 9,6 až 11,8 %. Různých slov toho tvaru je 64 (jak je psán), nejčastější `daly` (12 z 22 na konci), `dary` (10 ze 14), `chory` (7 z 11), `qoly` (5 ze 7), `sary` (4 ze 6); u ruky 1 je to 42 z 89, u ruky 2 30 ze 47, u ruky 3 14 z 37 (rychlý počet).
+- **Je to známá věc z jiné strany:** konce `ry` a `ly` jsou v projektu vedené jako znak konce řádku (FAKTA A28, A33). Nové je, že šablona slov sloupce je právě tenhle tvar.
+- **Vzácná slova sloupce dohromady** (8 slov, 60 výskytů): poslední v řádku 25,0 % proti 13,8 % u tažených slov (tolik nebo víc 14,51 %; v šesti podobách 4,77 až 18,43 %), první 20,0 % proti 14,5 % (26,16 %). Slabé, protože sloupec míchá slova z konce se slovy ze začátku a slov je osm. Předpověď (pod 1 %) nevyšla.
+- **Slova kola** (18 vzácných slov, 143 výskytů): poslední v řádku 9,1 % proti 12,8 % (68,55 %), první 17,5 % proti 14,2 % (27,95 %). Nic; odhad v předpovědi nevyšel.
+
+Jak to číst: levý sloupec listu f66r nese slova, která v běžném textu stojí na okrajích řádku, ne uprostřed: sedm tvarem z konce a tři častá ze začátku. S kolem to přímo nesouvisí (slova kola taková nejsou); souvisí to s tím, co je o kole a o sloupcích známé jinak: sada znaků kola jsou znaky z okrajů slov (I44) a sloupec znaků stojí u začátků řádků.
+
+Meze: kontrola se známou odpovědí není; šablona je vybraná po prohlédnutí sloupce (I77) a „poslední v řádku“ jsem viděla v rychlém počtu před skriptem; pět slov sloupce v odstavcích není; jen odstavcový text. Bez recenze.
+
+**Soubory:** `scripts/f66r_column_line_edges.py`, `data/f66r_column_line_edges_run.txt`, FAKTA I86
+
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
 
