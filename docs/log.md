@@ -4342,3 +4342,12 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - `x` a `ol` na kole proti sobě: nikde (položka s `ol` na paprsku `x` ani vedle něj)
 - první verze oddílu (shoda = společný běh dvou glyfů s položkou, i s oblouky středu) vysvětlila skoro každé slovo celé; přepsáno na celé položky bez oblouků
 - → oddíl „Přepisovací pravidla“ v kapitole, kandidáti P1 až P6; řádek FAKTA žádný; P3 až P5 stojí každé na jednom slově
+
+### Obrázek: slova sloupce f66r po částech a kde části stojí na kole (`scripts/f66r_wheel_parts.py`, `data/f66r_wheel_parts_run.txt`; hlavní relace 8. 10. 2026 na pokyn RemoteFox)
+
+- části podle pravidel, bez ruční tabulky: řez korpusu (opatrný, kde nedělí, volný) dělí `rary` (`r` + `ary`), `sals` (v přepisu `rals`; `sal` + `s`), `salf` (`sal` + `f`), `qolsa` (`qol` + `sa`), `raral` (`rar` + `al`); každý kus pak `word_parts` na začátek, jádro a koncovku.
+- část stojí na kole sama, když ji čte položka prstenců 1, 3, 4 nebo dva až čtyři jednotlivé znaky vedle sebe (tvary z I84); řada sedmnácti se nepočítá.
+- čar 19: celé slovo 2 (`saly` 1. prstenec 316°, `saiin` 302°); část sama 13 (`ar`: 1. prstenec 340°, `a r` 1. prstenec 161°, 4. prstenec 90°, od `rary`, `dary`, `raral`; `ol`: `o l` 1. prstenec 254°, od `ykeol`, `doly`; `aiin`: 3. prstenec 260°, 4. prstenec 343°, od `saiin`); část uvnitř jediné položky 4 (`qo` v `qokar`, 1. prstenec 224°, od `qor`, `qotesy`, `qokal`, `qolsa`).
+- jednotlivé znaky, kolikrát stojí na kole samy: `r` 5, `y` 4, `s` 5, `d` 5, `f` 2, `k` 3, `l` 8, `a` 2; čar by bylo 106, nekreslí se.
+- části, které na kole samy nestojí: `al`, `ke`, `far`, `tes`, `kal`.
+- → doslova stojí na kole dvě slova sloupce a tři části; obrázek je pod prvním na stránce analýzy kola.

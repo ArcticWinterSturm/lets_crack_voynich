@@ -1,0 +1,23 @@
+### Slova sloupce f66r po částech a kde části stojí na kole
+
+| slovo | řez korpusu | části | celé slovo na kole | části na kole |
+|---|---|---|---|---|
+| `rary` | `r` + `ary` | `r` + `ar` + `y` | – | `r`: `r` (prstenec 1, 163°), `r` (prstenec 1, 199°), `r` (prstenec 4, 323°), `r` (prstenec 4, 70°), `r` (prstenec 4, 106°); `ar`: `ar` (prstenec 1, 340°), `a r` (prstenec 1, 161°), `ar` (prstenec 4, 90°); `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `sals` | `sal` + `s` | `s` + `al` + `s` | – | `s`: `s` (prstenec 1, 98°), `s` (prstenec 3, 92°), `s` (prstenec 4, 24°), `s` (prstenec 4, 137°), `s` (prstenec 4, 282°); `al`: –; `s`: `s` (prstenec 1, 98°), `s` (prstenec 3, 92°), `s` (prstenec 4, 24°), `s` (prstenec 4, 137°), `s` (prstenec 4, 282°) |
+| `qor` | – | `qo` + `r` | – | `qo`: uvnitř `qokar` (prstenec 1, 224°); `r`: `r` (prstenec 1, 163°), `r` (prstenec 1, 199°), `r` (prstenec 4, 323°), `r` (prstenec 4, 70°), `r` (prstenec 4, 106°) |
+| `dary` | – | `d` + `ar` + `y` | – | `d`: `d` (prstenec 1, 355°), `d` (prstenec 1, 249°), `d` (prstenec 3, 3°), `d` (prstenec 4, 355°), `d` (prstenec 4, 146°); `ar`: `ar` (prstenec 1, 340°), `a r` (prstenec 1, 161°), `ar` (prstenec 4, 90°); `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `ykeol` | – | `y` + `ke` + `ol` | – | `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°); `ke`: –; `ol`: `o l` (prstenec 1, 254°) |
+| `saly` | – | `s` + `al` + `y` | `saly` (prstenec 1, 316°) | `s`: `s` (prstenec 1, 98°), `s` (prstenec 3, 92°), `s` (prstenec 4, 24°), `s` (prstenec 4, 137°), `s` (prstenec 4, 282°); `al`: –; `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `salf` | `sal` + `f` | `s` + `al` + `f` | – | `s`: `s` (prstenec 1, 98°), `s` (prstenec 3, 92°), `s` (prstenec 4, 24°), `s` (prstenec 4, 137°), `s` (prstenec 4, 282°); `al`: –; `f`: `f` (prstenec 1, 39°), `f` (prstenec 4, 17°) |
+| `fary` | – | `far` + `y` | – | `far`: –; `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `qotesy` | – | `qo` + `tes` + `y` | – | `qo`: uvnitř `qokar` (prstenec 1, 224°); `tes`: –; `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `ykaly` | – | `y` + `kal` + `y` | – | `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°); `kal`: –; `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `doly` | – | `d` + `ol` + `y` | – | `d`: `d` (prstenec 1, 355°), `d` (prstenec 1, 249°), `d` (prstenec 3, 3°), `d` (prstenec 4, 355°), `d` (prstenec 4, 146°); `ol`: `o l` (prstenec 1, 254°); `y`: `y` (prstenec 1, 101°), `y` (prstenec 3, 98°), `y` (prstenec 4, 32°), `y` (prstenec 4, 153°) |
+| `saiin` | – | `s` + `aiin` | `saiin` (prstenec 1, 302°) | `s`: `s` (prstenec 1, 98°), `s` (prstenec 3, 92°), `s` (prstenec 4, 24°), `s` (prstenec 4, 137°), `s` (prstenec 4, 282°); `aiin`: `aiin` (prstenec 3, 260°), `aiin` (prstenec 4, 343°) |
+| `qokal` | – | `qo` + `k` + `al` | – | `qo`: uvnitř `qokar` (prstenec 1, 224°); `k`: `k` (prstenec 1, 286°), `k` (prstenec 3, 126°), `k` (prstenec 4, 47°); `al`: – |
+| `qolsa` | `qol` + `sa` | `qo` + `l` + `s` + `a` | – | `qo`: uvnitř `qokar` (prstenec 1, 224°); `l`: `l` (prstenec 1, 10°), `l` (prstenec 1, 256°), `l` (prstenec 3, 24°), `l` (prstenec 4, 315°), `l` (prstenec 4, 38°), `l` (prstenec 4, 62°), `l` (prstenec 4, 128°), `l` (prstenec 4, 286°); `s`: `s` (prstenec 1, 98°), `s` (prstenec 3, 92°), `s` (prstenec 4, 24°), `s` (prstenec 4, 137°), `s` (prstenec 4, 282°); `a`: `a` (prstenec 1, 159°), `a` (prstenec 4, 113°) |
+| `raral` | `rar` + `al` | `r` + `ar` + `al` | – | `r`: `r` (prstenec 1, 163°), `r` (prstenec 1, 199°), `r` (prstenec 4, 323°), `r` (prstenec 4, 70°), `r` (prstenec 4, 106°); `ar`: `ar` (prstenec 1, 340°), `a r` (prstenec 1, 161°), `ar` (prstenec 4, 90°); `al`: – |
+
+Čar: celé slovo stojí na kole 2, část slova stojí na kole sama 13, část je jen uvnitř jednoho slova kola 4; celkem 19.
+Jednotlivé znaky (bez čar), kolikrát stojí na kole samy: `r` 5, `y` 4, `s` 5, `d` 5, `f` 2, `k` 3, `l` 8, `a` 2; čar by bylo 106.
+Části, které na kole samy nestojí: `al`, `ke`, `far`, `tes`, `kal`.

@@ -975,6 +975,21 @@ Kolo vlevo, list vpravo, tak jak leží obě půlky archu. Od každého slova le
 - **Bez čáry zůstala `ykaly`, `qolsa` a `raral`.**
 - **Čáry jsou tabulka ve skriptu, ne měření.** Dá se ručně přepsat (`LINKS` v `scripts/f66r_wheel_lines.py`) a obrázek se překreslí. Co je kterému slovu nejblíž a kolik to váží proti náhodě, je změřené zvlášť ([zápis](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84): mimo ty dvě trojice a `saiin` sloupec kolu blíž není.
 
+### Slova sloupce po částech
+
+![Kolo f57v vlevo a list f66r vpravo; slova levého sloupce rozdělená na části a každá část spojená čarou s místem kola, kde stojí](images/teorie/f66r_casti_slov_cary_na_kolo.jpg)
+
+Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára vede od části k místu, kde ta část na kole doslova stojí. Nejdřív řez slitých slov z korpusu (`rary` = `r` + `ary`, `sals` = `sal` + `s`, `salf` = `sal` + `f`, `qolsa` = `qol` + `sa`, `raral` = `rar` + `al`; ostatních deset slov korpus nedělí), potom každý kus na začátek, jádro a koncovku. Části jsou napsané pod slovem.
+
+- **Celá stojí na kole dvě slova:** `saly` a `saiin` (černě).
+- **Z částí o dvou a více znacích stojí na kole samy tři:** `ar` (z `rary`, `dary` a `raral`) na třech místech, `ol` (z `ykeol` a `doly`) jako `o` `l` v prvním prstenci, `aiin` (ze `saiin`) ve třetím a čtvrtém.
+- **`qo` je na kole jen uvnitř `qokar`,** jediného slova kola s `q`; vedou k němu všechna čtyři slova na `qo-` (čárkovaně).
+- **`al`, `ke`, `kal`, `far` a `tes` na kole samy nestojí** (šedě). `al` a `ke` jsou uvnitř patnácti a dvanácti slov kola, `kal` ve čtyřech, `far` a `tes` nikde.
+- **Jednotlivé znaky jsou bez čar** (modře): každý je na kole značkou na dvou až osmi místech, čar by bylo 106 a nic by neříkaly.
+- **Proti obrázku výš zmizely čáry „o písmeno vedle“ a `dary` jako `y` `dar`:** tady se bere jen slovo nebo část, která na kole stojí doslova.
+
+Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/f66r_wheel_parts_run.txt`.
+
 ### Co není ověřené
 
 Je to první čtení přepisu, nic z toho není změřené proti náhodě a sken jsem znak po znaku neprocházela. Podle hlavičky přepisu psala stranu s kolem ruka 1 a celý list f66 ruka 5; i to je jen z přepisu. Rozbor dopodrobna je v plánu ([Co dál](TODO.md), bod 11).

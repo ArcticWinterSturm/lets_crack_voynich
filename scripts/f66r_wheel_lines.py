@@ -86,19 +86,8 @@ def main() -> None:
     joins = [(word, kind, [(ring, place_of(items[ring], texts)) for ring, texts in places]) for word, kind, places in LINKS]
     colours = colours_of(joins)
 
-    scan = Image.open(wheel.SCAN).convert("RGB")
-    cx, cy = wheel.CENTRE
     marks = [figures.marked_over(ring, item, colour) for (ring, _), (item, colour) in colours.items()]
-    drawn = figures.overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items, marks)
-
-    written = Image.open(leaf.PICTURE).convert("RGB")
-    shrunk = LEAF_HEIGHT / written.height
-    sheet = Image.new("RGB", (drawn.width + GAP + round(written.width * shrunk), LEAF_HEIGHT), PAPER)
-    wheel_at = (0, (LEAF_HEIGHT - drawn.height) // 2)
-    leaf_at = (drawn.width + GAP, 0)
-    sheet.paste(drawn, wheel_at)
-    sheet.paste(written.resize((round(written.width * shrunk), LEAF_HEIGHT), Image.LANCZOS), leaf_at)
-
+    sheet, wheel_at, leaf_at, shrunk = laid_out(items, marks)
     ink = leaf.inked(Image.open(leaf.SCAN).convert("RGB"), leaf.PALE)
     over = Image.new("RGBA", sheet.size, (0, 0, 0, 0))
     pen = ImageDraw.Draw(over)
@@ -109,11 +98,29 @@ def main() -> None:
         pen.rectangle(box, fill=tinted(colour, MARK))
         for ring, item in places:
             _, width, dashes = KINDS[kind]
-            line(pen, on_wheel(ring, item, drawn.width, wheel_at), on_leaf(left - 8, row.middle, shrunk, leaf_at), colour, width, dashes)
+            line(pen, on_wheel(ring, item, wheel_at), on_leaf(left - 8, row.middle, shrunk, leaf_at), colour, width, dashes)
 
     legend(pen, sheet.height)
     Image.alpha_composite(sheet.convert("RGBA"), over).convert("RGB").save(PICTURE, quality=88)
     report(joins)
+
+
+def laid_out(items: dict[str, list[Item]], marks: list[str]) -> tuple[Image.Image, tuple[int, int], tuple[int, int], float]:
+    """
+    The sheet with the wheel on the left (the scan with the reading, `marks` under the labels) and the picture
+    of the leaf on the right, the corners of the two on it and how much the leaf was shrunk.
+    """
+    scan = Image.open(wheel.SCAN).convert("RGB")
+    cx, cy = wheel.CENTRE
+    drawn = figures.overlaid(scan.crop((cx - wheel.OUTER, cy - wheel.OUTER, cx + wheel.OUTER, cy + wheel.OUTER)), items, marks)
+    written = Image.open(leaf.PICTURE).convert("RGB")
+    shrunk = LEAF_HEIGHT / written.height
+    sheet = Image.new("RGB", (drawn.width + GAP + round(written.width * shrunk), LEAF_HEIGHT), PAPER)
+    wheel_at = (0, (LEAF_HEIGHT - drawn.height) // 2)
+    leaf_at = (drawn.width + GAP, 0)
+    sheet.paste(drawn, wheel_at)
+    sheet.paste(written.resize((round(written.width * shrunk), LEAF_HEIGHT), Image.LANCZOS), leaf_at)
+    return sheet, wheel_at, leaf_at, shrunk
 
 
 def place_of(ring: list[Item], texts: tuple[str, ...]) -> Item:
@@ -151,19 +158,24 @@ def colours_of(joins: list[tuple[str, str | None, list[Place]]]) -> dict[tuple[s
     return places
 
 
-def on_wheel(ring: str, item: Item, side: int, corner: tuple[int, int]) -> tuple[float, float]:
+def on_wheel(ring: str, item: Item, corner: tuple[int, int]) -> tuple[float, float]:
     inner, outer = figures.RING_INK[ring]
-    x, y = figures.at((inner + outer) / 2, figures.middle(item))
-    return corner[0] + x * side / (2 * wheel.OUTER), corner[1] + y * side / (2 * wheel.OUTER)
+    return wheel_point((inner + outer) / 2, figures.middle(item), corner)
+
+
+def wheel_point(radius: float, angle: float, corner: tuple[int, int]) -> tuple[float, float]:
+    x, y = figures.at(radius, angle)
+    return corner[0] + x * figures.OVERLAID / (2 * wheel.OUTER), corner[1] + y * figures.OVERLAID / (2 * wheel.OUTER)
 
 
 def on_leaf(across: float, down: float, shrunk: float, corner: tuple[int, int]) -> tuple[float, float]:
     return corner[0] + (across - leaf.SHOWN[0]) * shrunk, corner[1] + (down - leaf.SHOWN[1]) * shrunk
 
 
-def line(pen: ImageDraw.ImageDraw, start: tuple[float, float], end: tuple[float, float], colour: str, width: int, dashes: tuple[int, int] | None) -> None:
+def line(pen: ImageDraw.ImageDraw, start: tuple[float, float], end: tuple[float, float], colour: str, width: int, dashes: tuple[int, int] | None, solid: int = SOLID) -> None:
     """
-    A line with a white edge; with `dashes` (the length of a dash and of a gap) it is cut into dashes.
+    A line with a white edge; with `dashes` (the length of a dash and of a gap) it is cut into dashes. `solid`
+    is how much of what lies under it the line covers, of 255.
     """
     length = math.dist(start, end)
     dash, gap = dashes or (length, 0)
@@ -173,7 +185,7 @@ def line(pen: ImageDraw.ImageDraw, start: tuple[float, float], end: tuple[float,
         pieces.append((done / length, min(done + dash, length) / length))
         done += dash + gap
 
-    for wider, fill in ((2 * EDGE, tinted("#ffffff", SOLID)), (0, tinted(colour, SOLID))):
+    for wider, fill in ((2 * EDGE, tinted("#ffffff", solid)), (0, tinted(colour, solid))):
         for first, last in pieces:
             pen.line([between(start, end, first), between(start, end, last)], fill=fill, width=width + wider)
 
