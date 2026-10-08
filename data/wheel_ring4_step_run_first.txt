@@ -1,0 +1,26 @@
+### Čtvrtý prstenec, jak se čte
+
+| čtení háčků | položky |
+|---|---|
+| jako v přepisu | `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `f` `s` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `s` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `s` `l` |
+| háčky na 24°, 137° a 282° jako `r` | `o` `v` `l` `r` `m` `aiin` `d` `170` `c` `f` `r` `y` `l` `k` `x` `l` `r` `171` `ar` `o` `r` `a` `t` `l` `r` `d` `y` `dar` `teodar` `otodal` `sheky` `oteeody` `x` `r` `l` |
+
+### Krok po čtvrtém prstenci a šev ruky 1
+
+| výstup ze slova prstence | háčky | written | clean | careful | loose | standing | bucket | průměr přes podoby | zamíchané prstence s průměrem stejným nebo větším |
+|---|---|---|---|---|---|---|---|---|---|
+| první glyf slova | jako v přepisu | 13,93 (krok +2; 0,5 %) | 13,69 (krok +2; 0,7 %) | 14,56 (krok +2; 9,4 %) | 13,58 (krok +2; 12,6 %) | 15,95 (krok +2; 1,0 %) | 15,05 (krok +2; 0,5 %) | 14,46 | 0,00 % |
+| první glyf slova | jako `r` | 12,86 (krok +2; 1,1 %) | 12,78 (krok +2; 0,4 %) | 14,00 (krok +2; 9,9 %) | 11,30 (krok +2; 30,7 %) | 14,68 (krok +2; 0,9 %) | 13,88 (krok +2; 1,5 %) | 13,25 | 0,00 % |
+| žádný | jako v přepisu | 11,44 (krok +2; 8,5 %) | 11,27 (krok +2; 8,1 %) | 12,74 (krok +2; 26,6 %) | 11,17 (krok -17; 48,4 %) | 12,55 (krok +2; 13,9 %) | 11,21 (krok +2; 18,4 %) | 11,73 | 2,65 % |
+| žádný | jako `r` | 10,52 (krok +2; 16,6 %) | 10,52 (krok +2; 15,4 %) | 12,18 (krok +2; 32,0 %) | 11,18 (krok -17; 41,6 %) | 11,52 (krok +2; 20,3 %) | 10,48 (krok +2; 30,9 %) | 11,07 | 7,65 % |
+
+V políčku: největší skóre přes kroky, krok, při kterém vyšlo, a podíl zamíchaných prstenců se stejným nebo větším největším skóre.
+
+### Krok +2 v textu, jak je psán: co pravidlo říká a kolikrát to sedí
+
+| výstup ze slova prstence | háčky | švů, o kterých pravidlo mluví | sedí | čekáno z četností | co nese nejvíc |
+|---|---|---|---|---|---|
+| první glyf slova | jako v přepisu | 7563 | 1046 | 682,2 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `y`→`t` 126 / 61,3, `o`→`l` 45 / 4,8 |
+| první glyf slova | jako `r` | 7127 | 1313 | 922,5 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `y`→`t` 126 / 61,3, `r`→`o` 310 / 248,0 |
+| žádný | jako v přepisu | 7563 | 838 | 565,9 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `o`→`l` 45 / 4,8, `s`→`o` 103 / 69,5 |
+| žádný | jako `r` | 7127 | 1105 | 806,2 | `l`→`d` 388 / 271,8, `y`→`k` 233 / 124,9, `r`→`o` 310 / 248,0, `o`→`l` 45 / 4,8 |

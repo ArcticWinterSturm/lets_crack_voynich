@@ -4189,3 +4189,14 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - kontrola (ruka 1, jak je psán), stálé φ řada → 4. prstenec, geometrie, 40°: 4,9 % při 5 % slov (jiné pravidlo), 0,7 % při 10 %, pod 0,1 % při 20 %; odložené pravidlo 100°: 42,6 % při 10 %, 0,1 % při 20 %; krok +1: 45,0 % při 5 %, pod 0,3 % při 10 %; první znak řádku: 0,6 % při 5 %; zamíchaný text 14,4 / 35,4 / 85,0 / 27,0 / 8,8 %.
 - druhá nula (první znaky rozdané uvnitř stránky a posledního znaku před nimi, skutečné kolo): 54 políček, pod 5 % 7 (náhodou 2,7).
 - → díra I75 (37 % slov) zavřená do 10 až 20 %; rukopis nic.
+
+### Krok po čtvrtém prstenci a šev ruky 1 ve čtyřech čteních (`scripts/wheel_ring4_step.py`, `data/wheel_ring4_step_run.txt`, `data/wheel_ring4_step_run_first.txt`; FAKTA I81)
+
+- skóre: (švy, které pravidlo říká, − čekané z četností) / odmocnina čekaných; největší přes kroky ±1 až ±17; 2 000 prstenců s položkami rozdanými znovu, stejná rozdání pro šest podob.
+- ruka 1, slovo čtené prvním glyfem, háčky jako v přepisu: 13,93 / 13,69 / 14,56 / 13,58 / 15,95 / 15,05 (0,5 / 0,5 / 9,2 / 12,2 / 0,4 / 0,1 %), průměr 14,46, 0,75 %; háčky jako `r`: průměr 13,25, 2,25 %.
+- ruka 1, výstup jen ze znaků: 11,73 (15,30 %) a 11,07 (22,45 %).
+- krok +2, jak je psán: slovo prvním glyfem 1 046 zásahů proti 682,2 na 7 563 švech (agent měl jiným počtem 908 proti 582,8 na 7 396); s háčky jako `r` 1 313 proti 922,5 na 7 127.
+- kontrola (deset zamíchaných kol, krok +2, 500 rozdání): podíl všech švů 0 / 1,7 / 4,2 / 8,4 / 16,8 %; medián 56,2 / 50,6 / 40,7 / 2,1 / 0,0 %; vidět u 0 / 0 / 1 / 6 / 10 kol z 10.
+- ruce 2 a 3: 15,7 až 63,0 %.
+- první běh: pro každou podobu jiné rozdání prstence, průměr přes podoby pak falešně 0,00 % ve dvou řádcích; opraveno.
+- → stopa stojí na pravidle „slovo prstence dává první glyf“; s ním u ruky 1 kolem 1 až 2 %, bez něj nic.
