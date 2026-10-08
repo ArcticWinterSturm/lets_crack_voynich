@@ -1,31 +1,26 @@
-gaps between neighbouring items of the rings of f57v: degrees | in widths of a glyph of the ring
+### 1. prstenec
 
-##### ring 1: 54 items, 33 of two glyphs and more, 21 marks; mean width of a glyph 1.64 degrees
-  word and word   21 gaps  median  2.00 degrees (1.22 glyphs)  from  0.65 to  4.45; without the widest  2.07 in the mean
-  mark and word   24 gaps  median  2.07 degrees (1.26 glyphs)  from  0.15 to  3.35; without the widest  1.91 in the mean
-  mark and mark    9 gaps  median  1.40 degrees (0.85 glyphs)  from  0.30 to  2.30; without the widest  1.16 in the mean
-  the narrower of the two gaps of the marks, over the median gap between words: 21 items, median 0.68, lower quarter 0.53, at least as wide as it 10%
-  the narrower of the two gaps of the words, over the median gap between words: 33 items, median 0.90, lower quarter 0.55, at least as wide as it 30%
-  the narrower of the two gaps of the words of two and three glyphs, over the median gap between words: 12 items, median 0.70, lower quarter 0.38, at least as wide as it 8%
-  the narrower of the two gaps of the words of four glyphs and more, over the median gap between words: 21 items, median 0.95, lower quarter 0.67, at least as wide as it 43%
+| mezery | počet | medián v bodech | nejmenší až největší |
+|---|---|---|---|
+| uvnitř slov | 63 | 7,1 | 3,1 až 30,2 |
+| mezi položkami: dvě značky | 10 | 26,9 | 3,9 až 45,2 |
+| mezi položkami: značka a slovo | 22 | 41,4 | 7,5 až 68,7 |
+| mezi položkami: dvě slova | 21 | 38,9 | 14,1 až 87,2 |
 
-##### ring 2: 68 items, 0 of two glyphs and more, 68 marks; mean width of a glyph 3.21 degrees
-  mark and mark   68 gaps  median  2.10 degrees (0.65 glyphs)  from  0.00 to  8.55; without the widest  1.99 in the mean
+Dvě značky vedle sebe, v pořadí zápisu: `l` `g` 3,9, `f` `o` 6,3, `s` `y` 29,1, `a` `r` 45,2, `v` `r` 26,3, `d` `o` 13,4, `o` `l` 30,6, `o` `k` 31,4, `l` `y` 21,6, `o` `d` 27,5.
 
-##### ring 3: 31 items, 20 of two glyphs and more, 11 marks; mean width of a glyph 2.65 degrees
-  word and word   12 gaps  median  2.83 degrees (1.07 glyphs)  from  1.85 to  4.10; without the widest  2.67 in the mean
-  mark and word   16 gaps  median  3.37 degrees (1.27 glyphs)  from  1.55 to 10.10; without the widest  3.40 in the mean
-  mark and mark    3 gaps  median  2.25 degrees (0.85 glyphs)  from  1.15 to  3.35; without the widest  1.70 in the mean
-  the narrower of the two gaps of the marks, over the median gap between words: 11 items, median 0.90, lower quarter 0.80, at least as wide as it 27%
-  the narrower of the two gaps of the words, over the median gap between words: 20 items, median 0.88, lower quarter 0.80, at least as wide as it 25%
-  the narrower of the two gaps of the words of two and three glyphs, over the median gap between words: 5 items, median 0.88, lower quarter 0.87, at least as wide as it 0%
-  the narrower of the two gaps of the words of four glyphs and more, over the median gap between words: 15 items, median 0.88, lower quarter 0.80, at least as wide as it 33%
+Značka a slovo, v pořadí zápisu: `soefchees` `l` 25,1, `g` `sos` 42,8, `defo` `f` 37,3, `o` `rkedam` 40,8, `rkedam` `sh` 58,9, `sh` `ofol` 67,5, `yty` `s` 38,1, `y` `daiir` 54,2, `pchchy` `a` 68,7, `r` `opaiin` 37,7, `karody` `v` 68,3, `r` `okeey` 42,0, `okal` `d` 7,5, `l` `shkeal` 22,8, `dydas` `o` 45,6, `k` `sher` 33,8, `saiin` `v` 42,8, `v` `sa` 31,0, `sa` `l` 9,0, `y` `soeos` 49,5, `okees` `o` 21,2, `d` `soefchees` 45,9.
 
-##### ring 4: 35 items, 7 of two glyphs and more, 28 marks; mean width of a glyph 3.62 degrees
-  word and word    4 gaps  median  4.85 degrees (1.34 glyphs)  from  2.80 to  5.00; without the widest  4.17 in the mean
-  mark and word    6 gaps  median  3.68 degrees (1.01 glyphs)  from  0.95 to  6.35; without the widest  3.08 in the mean
-  mark and mark   25 gaps  median  2.95 degrees (0.81 glyphs)  from  0.05 to 10.45; without the widest  2.90 in the mean
-  the narrower of the two gaps of the marks, over the median gap between words: 28 items, median 0.55, lower quarter 0.27, at least as wide as it 4%
-  the narrower of the two gaps of the words, over the median gap between words: 7 items, median 0.58, lower quarter 0.53, at least as wide as it 0%
-  the narrower of the two gaps of the words of two and three glyphs, over the median gap between words: 3 items, median 0.53, lower quarter 0.20, at least as wide as it 0%
-  the narrower of the two gaps of the words of four glyphs and more, over the median gap between words: 4 items, median 0.81, lower quarter 0.64, at least as wide as it 0%
+### 3. prstenec
+
+| mezery | počet | medián v bodech | nejmenší až největší |
+|---|---|---|---|
+| uvnitř slov | 30 | 7,1 | 3,1 až 14,3 |
+| mezi položkami: dvě značky | 3 | 25,2 | 15,8 až 29,0 |
+| mezi položkami: značka a slovo | 16 | 32,5 | 4,3 až 52,7 |
+| mezi položkami: dvě slova | 12 | 30,7 | 12,2 až 45,4 |
+
+Dvě značky vedle sebe, v pořadí zápisu: `l` `o` 15,8, `s` `y` 29,0, `o` `d` 25,2.
+
+Značka a slovo, v pořadí zápisu: `d` `okeeod` 52,7, `okeeod` `l` 21,9, `o` `lkeeol` 30,8, `aros` `s` 38,2, `y` `chedaiin` 32,6, `chedaiin` `k` 32,4, `k` `eeety` 17,1, `eeety` `x` 43,8, `x` `deeodal` 13,0, `tchor` `sh` 35,7, `sh` `kedar` 13,0, `dal` `172` 4,3, `172` `daiin` 18,6, `daro` `v` 42,8, `v` `daiin` 45,6, `shes` `o` 33,6.
+

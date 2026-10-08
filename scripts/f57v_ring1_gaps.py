@@ -101,27 +101,27 @@ def main() -> None:
     picture(ink, gaps)
 
 
-def unrolled() -> np.ndarray:
+def unrolled(inner: int = INNER, outer: int = OUTER, radius: int = RADIUS) -> np.ndarray:
     """
-    The ink of the band of ring 1 as a strip: a row a radius (the outer at the top), a column a direction.
+    The ink of the band of a ring as a strip: a row a radius (the outer at the top), a column a direction.
     """
     scan = Image.open(wheel.SCAN).convert("L")
     dark = np.asarray(scan, dtype=float) < np.asarray(scan.filter(ImageFilter.GaussianBlur(AROUND)), dtype=float) - DARKER
     dark = np.asarray(Image.fromarray(dark.astype(np.uint8) * 255).filter(ImageFilter.MedianFilter(SPECK))) > 127
     cx, cy = wheel.CENTRE
     angles = np.deg2rad(np.arange(0, 360, STEP))
-    radii = np.arange(OUTER, INNER, -1)
+    radii = np.arange(outer, inner, -1)
     across = np.rint(cx + radii[:, None] * np.sin(angles)[None, :]).astype(int)
     down = np.rint(cy - radii[:, None] * np.cos(angles)[None, :]).astype(int)
     strip = dark[down.clip(0, dark.shape[0] - 1), across.clip(0, dark.shape[1] - 1)]
-    return without_lines(strip)
+    return without_lines(strip, radius)
 
 
-def without_lines(strip: np.ndarray) -> np.ndarray:
+def without_lines(strip: np.ndarray, radius: int = RADIUS) -> np.ndarray:
     """
     The strip without the rows where ink runs on for more than LINE points: the drawn circles.
     """
-    point = STEP * np.pi / 180 * RADIUS
+    point = STEP * np.pi / 180 * radius
     out = strip.copy()
     for row in range(strip.shape[0]):
         filled = strip[row]

@@ -13,7 +13,7 @@ Pravidlo, které by list f66r dělalo z kola, jsem nenašla: třiadvacet teorií
 - **List a kolo sdílejí zvláštní znaky:** 169 a 172 (na kole v řadě; ve třetím prstenci podle našeho čtení z téhle noci) a `sh` jako samostatný znak (na kole v prstencích 1 a 3, taky podle našeho čtení). Oba číslované stojí ve sloupci hned za svým sousedem z řady, `f 169` a `c 172`.
 - **Ve sloupci slov jsou dvě trojice slov o písmeno vedle** (`rary` `dary` `fary`; `sals` `saly` `salf`) **a k nim `doly`:** sedm slov jedné šablony. Na patnáct slov je to nezvyklé i proti jiným patnácticím slov z knihy. Všechno další, co o těch sedmi slovech stojí níž (právě dva znaky, konec svým znakem, konec na `-ry`/`-ly` jako slova z konců řádků, sourozenci u kola), je totéž pozorování viděné z jiné strany, ne další doklady.
 - **`saly` a `saiin` má sloupec i kolo, a stojí tam u sebe:** první prstenec končí `saiin`, pak je nakreslená čára začátku, značka `v` a `saly` (tvůj postřeh „v kruhu máme totiž taky `sa l y`“). `saly` je v knize vzácné slovo, jinak stojí třikrát. `dary` je na kole jen jako `y` a `dar` za sebou.
-- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov.
+- **Dvojice značek z prstenců** (`o d`, `o l`, `a r`, `o k`) **jsou běžné sousední dvojice písma** uvnitř slov. **Na kole ale stojí od sebe jako samostatné značky:** mezi dvěma značkami je 27 bodů, uvnitř slov 7; jen `l g` a `f o` jsou psané těsně jako jedno slovo ([zápis](ZNACKY.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova), I87; bez recenze).
 - **Háčky čtvrtého prstence, které přepis čte třikrát `r` a třikrát `s`, jsou jeden tvar** ([arch](images/teorie/f57v_hacky_naslepo.jpg)). Jestli je to `r`, nebo `s`, arch nerozhodl.
 
 **Co padlo:**
@@ -198,6 +198,7 @@ Agent vzal dvojice značek z prstenců 1 a 3 a sousední dvojice skupin znaků z
 - **Jestli je to věc písaře kola, test nerozliší:** rozdíl mezi rukou 1 a rukama 2 a 3 vidět není, ale pravidlo zasazené do pětiny řádků ruky 1 by v tom rozdílu vidět taky nebylo.
 - **Šev to není:** „první značka končí slovo, druhá začíná další“ nevybočuje, a zasazené pravidlo toho druhu by test viděl.
 - **O záměně to neříká nic:** zasazené „piš druhý znak místo prvního“ test u kola neuvidí, protože kolo má `o d` i `d o`, `l o` i `o l`.
+- **Na skenu jsou to oddělené značky** (I87): mezera mezi dvěma značkami skupiny má v prvním prstenci medián 27 bodů, uvnitř slov 7, mezi běžnými položkami kolem 40. Těsně jako jedno slovo jsou psané jen `l g` (4) a `f o` (6); `d o` (13) je na hraně.
 - **Stopa k listu:** znaky sousedních skupin ze sloupce f66r (`d` a `s`, `r` a `t`, `y` a `o`) se ve slovech střídají na jednom místě před stejným zbytkem. Sloupec znaků by pak byl výčet znaků, které se zastupují. To je další teorie k ověření (14).
 
 ## Teorie 12: přechody písaře vedle kola
@@ -339,3 +340,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **08:42** Teorie 23, při dívání, kde jinde v knize stojí `saly`: slova sloupce jsou slova z okrajů řádků. Tvar sedmi šablonových slov stojí v knize z poloviny na konci řádku (51 % proti 12 %; známé obecně jako A28), `saiin`, `qor`, `ykeol` často na začátku. Zapsáno jako I86, bez recenze. Na pozadí nic neběží; končím.
 - **08:55** Čtvrtá nezávislá recenze (I85, I86 a souhrn; [soubor](docs/pozorovani/spojeni_recenze_4.md)). Teorie 23 není nález, je to známé A28 jinak: na konci řádku stojí každé slovo na `-ry`/`-ly`. U `sa l y` platí zkouška pořadí jen při našem čtení tří položek; přepis má `sal,y`. Souhrn počítal jedno pozorování pětkrát; přepsán. Tím končím: na pozadí nic neběží, všechno je zapsané a commitnuté, nic není pushnuté.
 - **09:00** Mezery na začátku prvního prstence změřené v inkoustu: `sal` je jeden kus, `y` stojí za mezerou na hraně, jak to má přepis (`sal,y`). Dělení na `sa` `l` `y` bylo naše; jestli ho ve čtení kola vrátit, je na tobě.
+- **09:03** Mezery mezi značkami ve skupinách změřené v inkoustu (I87): stojí od sebe jako samostatné položky (27 bodů proti 7 uvnitř slov), kromě `l g` a `f o`. To je odpověď na otevřený bod od agenta k dvojicím značek. Bez recenze.

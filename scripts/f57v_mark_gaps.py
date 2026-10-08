@@ -1,82 +1,80 @@
 """
-Do the single marks on the wheel of f57v stand further from their neighbours than the words there do?
+Do the marks of the wheel of f57v that stand in groups stand apart like items, or like the letters of a
+word? (TODO of 8. 10. 2026, from the notes to FAKTA I76: "measure on the scans whether the gaps between the
+marks of the wheel are those between words, or smaller")
 
-The question left open at FAKTA I45 (review of 7 Oct 2026). In the running text a single glyph between two
-sure spaces stands a little closer to its neighbours than a word does (the narrower of its two gaps 0.75 of
-the median sure gap of the line, a word 0.82). Whether that is "as the marks on the wheel" depends on how the
-marks on the wheel stand against the words on the wheel, and that was never measured: the file says only that
-the marks stand three to six times as far apart as glyphs inside a word.
+Rings 1 and 3 unrolled from the scan as f57v_ring1_gaps.py does it (ring 4 is left out: its band takes in
+pieces of the drawn circle, and its pale signs break up into specks, so its gaps came out wrong). For every two items of the reading
+standing side by side, the widest run of the strip between them with no ink, in points of the scan along
+the ring. By kind: both items marks (one glyph or a numbered sign), a mark and a word, both words. Beside
+them the gaps inside items that are words of WORD glyphs or more (every gap of LEAST points or more).
 
-Measure   The gaps between neighbouring items of a ring, from the angles of data/f57v_prstence.tsv (start and
-          end of the ink of every item, measured on the scan): the start of the next item minus the end of
-          this one, in degrees and as arc in the units of the mean width of one glyph of the ring (the width
-          of the items of two glyphs and more over their number of glyphs). By what stands on the two sides:
-          word and word, mark and word, mark and mark; a mark is an item of one glyph (an item with a rare
-          sign of the transliteration, as `@169;v`, is one sign of the row and counts as a mark, and so does
-          `ch'`; the first run counted these as words of two glyphs). Rings 1 and 3 hold
-          words and marks side by side; rings 2 and 4 hold marks (ring 4 with a few words).
-Compared  For every mark with a word or a mark on both sides: the narrower of its two gaps over the median
-          gap between two words of its ring, the measure of glyph_gaps.py in the text; and the same for the
-          words of the ring.
+No test: a measure of the scan. A gap is ink against no ink along the direction from the centre; a glyph
+leaning over its neighbour hides the gap between them, so a pair with no gap is shown as none.
+
+Predicted before the first run: the gaps between two marks are between the two, with a median of 10 to 25
+points in ring 1, more than inside words and less than between words.
 
 Run from data/:
-PYTHONPATH=../scripts uv run --project .. python ../scripts/f57v_mark_gaps.py > f57v_mark_gaps_run.txt
+PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/f57v_mark_gaps.py > f57v_mark_gaps_run.txt
 """
 
 from __future__ import annotations
 
-import csv
-import corpus
 import statistics
-from pathlib import Path
-from dataclasses import dataclass
+import numpy as np
+import f57v_ring1_gaps as strip
+import f57v_turntable as wheel
+import f66r_wheel_match as match
+from f57v_reading import joined
+from theory_page_figures import code
 
-TABLE = Path("f57v_prstence.tsv")
+BANDS = {"prstenec1": (1078, 1172, 1125), "prstenec3": (678, 782, 730)}
+KINDS = ("dvě značky", "značka a slovo", "dvě slova")
 
-
-@dataclass
-class Item:
-    text: str
-    glyphs: int
-    start: float
-    end: float
+Item = tuple[str, float, float]
 
 
 def main() -> None:
-    rings: dict[str, list[Item]] = {}
-    for row in csv.DictReader(TABLE.open(encoding="utf-8"), delimiter="\t"):
-        glyphs = 1 if "@" in row["text"] else len(corpus.glyphs_of(row["text"].replace("'", ""), False))
-        rings.setdefault(row["prstenec"], []).append(Item(row["text"], max(glyphs, 1), float(row["uhel_zacatku"]), float(row["uhel_konce"])))
+    items = joined(wheel.ring_items())
+    for name, (inner, outer, radius) in BANDS.items():
+        ring = items[name]
+        ink = strip.unrolled(inner, outer, radius)
+        point = strip.STEP * np.pi / 180 * radius
+        found = strip.gaps_of(ink.sum(axis=0) >= strip.FILLED, point)
+        middles = [((start + end) / 2 * strip.STEP, (end - start) * point) for start, end in found]
 
-    print("gaps between neighbouring items of the rings of f57v: degrees | in widths of a glyph of the ring")
-    for ring, items in rings.items():
-        words = [item for item in items if item.glyphs > 1]
-        glyph = statistics.mean(width(item) / item.glyphs for item in words) if words else statistics.mean(width(item) for item in items)
-        kinds: dict[str, list[float]] = {"word and word": [], "mark and word": [], "mark and mark": []}
-        gaps = []
-        for item, after in zip(items, items[1:] + items[:1]):
-            gap = (after.start - item.end) % 360
-            gaps.append(gap)
-            marks = (item.glyphs == 1) + (after.glyphs == 1)
-            kinds[("word and word", "mark and word", "mark and mark")[marks]].append(gap)
+        inside = [wide for middle, wide in middles for item in ring if len(match.glyphs(item[0])) >= strip.WORD and "@" not in item[0] and (middle - item[1]) % 360 <= (item[2] - item[1]) % 360]
+        pairs: dict[str, list[tuple[float, str, str, float]]] = {kind: [] for kind in KINDS}
+        for first, second in zip(ring, ring[1:] + ring[:1]):
+            span = (second[1] - first[2]) % 360
+            between = [wide for middle, wide in middles if (middle - first[2]) % 360 <= span]
+            kind = KINDS[is_word(first) + is_word(second)]
+            pairs[kind].append((max(between, default=0.0), first[0], second[0], first[2]))
 
-        print(f"\n##### ring {ring}: {len(items)} items, {len(words)} of two glyphs and more, {len(items) - len(words)} marks; mean width of a glyph {glyph:.2f} degrees")
-        for kind, found in kinds.items():
-            if found:
-                found = sorted(found)
-                print(f"  {kind:14} {len(found):3} gaps  median {statistics.median(found):5.2f} degrees ({statistics.median(found) / glyph:4.2f} glyphs)  from {found[0]:5.2f} to {found[-1]:5.2f}; without the widest {statistics.mean(found[:-1]) if len(found) > 1 else found[0]:5.2f} in the mean")
-        if kinds["word and word"]:
-            middle = statistics.median(kinds["word and word"])
-            for label, sizes in (("marks", (1, 1)), ("words", (2, 99)), ("words of two and three glyphs", (2, 3)), ("words of four glyphs and more", (4, 99))):
-                narrower = sorted(min(gaps[k - 1], gaps[k]) / middle for k, item in enumerate(items) if sizes[0] <= item.glyphs <= sizes[1])
-                if not narrower:
-                    continue
-
-                print(f"  the narrower of the two gaps of the {label}, over the median gap between words: {len(narrower)} items, median {statistics.median(narrower):.2f}, lower quarter {narrower[len(narrower) // 4]:.2f}, at least as wide as it {sum(1 for value in narrower if value >= 1) / len(narrower):.0%}")
+        print(f"### {name[-1]}. prstenec\n")
+        print("| mezery | počet | medián v bodech | nejmenší až největší |")
+        print("|---|---|---|---|")
+        print(f"| uvnitř slov | {len(inside)} | {czech(statistics.median(inside))} | {czech(min(inside))} až {czech(max(inside))} |")
+        for kind in KINDS:
+            wide = [gap for gap, *_ in pairs[kind]]
+            if wide:
+                print(f"| mezi položkami: {kind} | {len(wide)} | {czech(statistics.median(wide))} | {czech(min(wide))} až {czech(max(wide))} |")
+        print()
+        print("Dvě značky vedle sebe, v pořadí zápisu: " + ", ".join(f"{code(shown(one))} {code(shown(other))} {czech(gap) if gap else 'žádná'}" for gap, one, other, _ in sorted(pairs[KINDS[0]], key=lambda pair: pair[3])) + ".\n")
+        print("Značka a slovo, v pořadí zápisu: " + ", ".join(f"{code(shown(one))} {code(shown(other))} {czech(gap) if gap else 'žádná'}" for gap, one, other, _ in sorted(pairs[KINDS[1]], key=lambda pair: pair[3])) + ".\n")
 
 
-def width(item: Item) -> float:
-    return (item.end - item.start) % 360
+def is_word(item: Item) -> int:
+    return int("@" not in item[0] and len(match.glyphs(item[0])) > 1)
+
+
+def shown(text: str) -> str:
+    return match.shown(text)
+
+
+def czech(number: float) -> str:
+    return f"{number:.1f}".replace(".", ",")
 
 
 if __name__ == "__main__":

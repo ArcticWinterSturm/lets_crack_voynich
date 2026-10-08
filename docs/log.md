@@ -4278,3 +4278,11 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - čísla FAKTA I85 a I86 a obou zápisů sedí s výpisy; chyba v kódu žádná.
 - → I86 přepsáno na „A28 jinak“; u I85 dopsána závislost na čtení; souhrn zbaven opakování.
 - mezery v inkoustu prvního prstence (`scripts/f57v_ring1_gaps.py`, `data/f57v_ring1_gaps_run.txt`): pás 18 000 sloupců po 0,39 bodu, maska s odstraněným zrnem; uvnitř slov 63 mezer, medián 7,1, 90 % do 12,2, největší `daram` 30,2, `okeey` 21,6, `sher` 19,6; mezi položkami 62 mezer, medián 32,2; u začátku: `sher`–`saiin` 33,8, uvnitř `saiin` 4,7 / 4,7 / 9,8 / 5,1 / 3,5, `saiin`–`v` 42,8, `v`–`sa` 31,0, `sa`–`l` 9,0, `l`–`y` 21,6, `y`–`soeos` 49,5; nejmenší mezi položkami `l`–`shkeal` 3,1, `l`–`g` 3,9, `okal`–`d` 4,7, `f`–`o` 6,3. První pokus bez odstranění zrna dal nesmysl (111 mezer „mezi položkami“ s mediánem 5,1).
+
+### Mezery mezi značkami ve skupinách na kole (`scripts/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`; FAKTA I87)
+
+- 1. prstenec (pás 1078 až 1172 bodů od středu): uvnitř slov 63 mezer, medián 7,1; dvě značky 10, medián 26,9 (3,9 až 45,2); značka a slovo 22, medián 41,4; dvě slova 21, medián 38,9.
+- 3. prstenec (678 až 782): uvnitř slov 30, medián 7,1; dvě značky 3, medián 25,2; značka a slovo 16, medián 32,5; dvě slova 12, medián 30,7.
+- dvojice 1. prstence: `l g` 3,9, `f o` 6,3, `s y` 29,1, `a r` 45,2, `v r` 26,3, `d o` 13,4, `o l` 30,6, `o k` 31,4, `l y` 21,6, `o d` 27,5; 3. prstence: `l o` 15,8, `s y` 29,0, `o d` 25,2.
+- 4. prstenec první verzí vyšel špatně (medián 7,1 mezi značkami, pětkrát žádná mezera): v pásu jsou kusy kružnice a rozpadlé vybledlé znaky; vynechán.
+- → značky stojí jako položky; `l g`, `f o` těsně.

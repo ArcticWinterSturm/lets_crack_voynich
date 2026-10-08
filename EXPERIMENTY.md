@@ -525,7 +525,7 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 63) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
 
 - [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
 - [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
@@ -591,6 +591,7 @@ Všechny zápisy (k 8. 10. je jich 63) o kole na f57v, o sloupcích jednotlivýc
 - [Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy): tři slova jsou na kole celá (`saiin`, `sa` `l` `y`, `y` `dar`) a mají ve sloupci sourozence, ostatních osm blíž není; táž věc jako teorie 18, síla 1 : 15 až 1 : 170.
 - [Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?](ZNACKY.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole): první z 26 kruhových textů, ale jen díky značkám vedle sebe; na pořadí záleží a nese to `sa` `l` `y` (0,6 %; po započtení patnácti slov asi 3 %), pokud se to místo čte jako tři položky; přepis má `sal,y`, a mezery v inkoustu říkají totéž (`sal` jeden kus, `y` za mezerou na hraně).
 - [Jsou slova sloupce f66r slova z okrajů řádků?](ZNACKY.md#jsou-slova-sloupce-f66r-slova-z-okraju-radku): šablona sedmi slov končí hlavně na `-ry`/`-ly`, a to je známý konec slova z konce řádku (A28); šablona k tomu nic nepřidává, sloupec jako celek ne, slova kola ne.
+- [Stojí značky ve skupinách od sebe jako položky, nebo jako písmena slova?](ZNACKY.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova): jako položky (medián 27 a 25 bodů proti 7 uvnitř slov); `l g` a `f o` těsně jako slovo.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.

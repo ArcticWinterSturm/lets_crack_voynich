@@ -2589,6 +2589,30 @@ Meze: kontrola se známou odpovědí není; šablona je vybraná po prohlédnut�
 
 **Soubory:** `scripts/f66r_column_line_edges.py`, `data/f66r_column_line_edges_run.txt`, FAKTA I86
 
+#### Stojí značky ve skupinách od sebe jako položky, nebo jako písmena slova?
+
+Otevřený bod z poznámek k [I76](#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare): dvojice značek z kola jsou v textu sousedé uvnitř slov, takže skupiny značek můžou být kusy slov psané s mezerami; „změřit na skenech, jestli jsou mezery mezi značkami na kole stejné jako mezi slovy, nebo menší“. Prstence 1 a 3 rozvinuté ze skenu do pásu (jako u [začátku prvního prstence](#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole)); pro každé dvě položky vedle sebe nejširší úsek mezi nimi bez inkoustu, v bodech skenu po prstenci, podle druhu: dvě značky, značka a slovo, dvě slova; vedle toho mezery uvnitř slov o třech a více glyfech. Čtení položek je naše (`f57v_reading.joined`). Předpověď v docstringu: mezery mezi dvěma značkami leží mezi obojím, medián 10 až 25 bodů.
+
+**Výsledek:** **značky ve skupinách stojí od sebe jako samostatné položky, ne jako písmena slova: mezi dvěma značkami je v prvním prstenci medián 26,9 bodu a ve třetím 25,2, uvnitř slov 7,1; mezi značkou a slovem 41,4 a 32,5, mezi dvěma slovy 38,9 a 30,7. Dvě dvojice jsou výjimka a jsou psané těsně jako jedno slovo: `l g` (3,9) a `f o` (6,3).**
+
+| mezery | 1. prstenec: počet | medián | od do | 3. prstenec: počet | medián | od do |
+|---|---|---|---|---|---|---|
+| uvnitř slov | 63 | 7,1 | 3,1 až 30,2 | 30 | 7,1 | 3,1 až 14,3 |
+| mezi dvěma značkami | 10 | 26,9 | 3,9 až 45,2 | 3 | 25,2 | 15,8 až 29,0 |
+| mezi značkou a slovem | 22 | 41,4 | 7,5 až 68,7 | 16 | 32,5 | 4,3 až 52,7 |
+| mezi dvěma slovy | 21 | 38,9 | 14,1 až 87,2 | 12 | 30,7 | 12,2 až 45,4 |
+
+- **Dvojice značek prvního prstence, v pořadí zápisu:** `l g` 3,9; `f o` 6,3; `s y` 29,1; `a r` 45,2; `v r` 26,3; `d o` 13,4; `o l` 30,6; `o k` 31,4; `l y` 21,6 (to je `sal,y`); `o d` 27,5.
+- **Třetího prstence:** `l o` 15,8; `s y` 29,0; `o d` 25,2.
+- **Značka těsně u slova:** `okal` `d` 7,5 a `sa` `l` 9,0 v prvním prstenci (`sal` je podle přepisu jedno slovo); `dal` 172 4,3, `x` `deeodal` 13,0 a `sh` `kedar` 13,0 ve třetím.
+- **Proti I76:** značky dvojic jsou v běžném textu sousedé uvnitř slov, ale na kole jako slovo psané nejsou; jsou odsazené skoro jako jiné položky. Čtení „skupina značek je kus slova psaný s mezerami“ platí nanejvýš pro `l g`, `f o` a možná `d o`.
+
+Předpověď vyšla směrem (mezi obojím), medián je o kousek výš, než jsem čekala (26,9 místo 10 až 25).
+
+Meze: čtvrtý prstenec je vynechaný (do jeho pásu padají kusy nakreslené kružnice a vybledlé znaky se rozpadají, mezery vyšly špatně); mezera je inkoust proti prázdnu ve směru od středu, takže znak nakloněný přes souseda mezeru schová; ke konci prvního prstence je text stěsnaný; dvojic značek je deset a tři; druh položky (značka, slovo) je podle našeho čtení. Bez recenze.
+
+**Soubory:** `scripts/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`, `scripts/f57v_ring1_gaps.py` (rozvinutí pásu), FAKTA I87
+
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
 
