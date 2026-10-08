@@ -4312,3 +4312,10 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - kde nesedí nic: `qor`, `qotesy`, `qolsa`, `ykeol`, `raral`; `sh` u `sals` a `saly` je na kole na 57° a 201°, daleko od `saly`; `qokal` (`r t`): `qokar` a `okal` stojí nad `d r v x` řady, 222° až 240°
 - hypotézy H1 (znaky jsou adresa v řadě), H2 (čtvrt otočky mění, co pod znaky stojí), H3 (prstem po směru hodin k nejbližším znakům); žádná nezkoušená na víc než pár slovech
 - → kapitola „Hra s písmenky“ v `remotefox_analyza_spojeni_dokumentu.md`, stránka je nově v levém menu; řádek FAKTA žádný, není to měření; `ar`, `d`, `o`, `y` jsou na kole hojné a plošný test téže myšlenky (teorie 21) nevyšel
+
+### Obrázek: slova sloupce f66r spojená čarami s kolem (`scripts/f66r_wheel_lines.py`, `data/f66r_wheel_lines_run.txt`; hlavní relace 8. 10. 2026 na pokyn RemoteFox)
+
+- kolo se čtením vlevo, list se čtením vpravo; čáry podle tabulky `LINKS` ve skriptu, převzaté z teorie 22 (I84) se začátkem prvního prstence čteným `saly`. Nic se neměří.
+- 13 čar do 9 míst kola: celé slovo 3 (`saly` 1. prstenec 316°, `saiin` 1. prstenec 302°, `dary` jako `y dar` 4. prstenec 162°), o písmeno vedle 6 (`rary` a `fary` k `y dar`, `sals` a `salf` k `saly`, `doly` k `d o l` 1. prstenec 252°, `qokal` ke `qokar` 1. prstenec 227°), ze dvou třetin 3 (`qor` k `o r` 4. prstenec 103°, `ykeol` k `lkeeol` 3. prstenec 39°, `qotesy` k `otey` 1. prstenec 117° a 3. prstenec 321°), nic blízkého 3 (`ykaly`, `qolsa`, `raral`).
+- obdélníky slov na listu podle bledšího prahu inkoustu (`PALE`): `rary` má při běžném prahu inkoust jen 96 až 136, při bledším 96 až 214.
+- → obrázek `images/teorie/f66r_slova_cary_na_kolo.jpg` je dole na stránce analýzy kola.

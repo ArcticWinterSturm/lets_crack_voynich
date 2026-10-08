@@ -963,6 +963,18 @@ Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tva
 
 Podrobně: [zápis](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je), I71.
 
+### Slova sloupce spojená s kolem
+
+![Kolo f57v vlevo a list f66r vpravo; každé slovo levého sloupce listu je spojené čarou s místem kola, které je mu nejblíž](images/teorie/f66r_slova_cary_na_kolo.jpg)
+
+Kolo vlevo, list vpravo, tak jak leží obě půlky archu. Od každého slova levého sloupce listu vede čára k místu kola, které je mu nejblíž ([teorie 22](remotefox_analyza_spojeni_dokumentu.md#teorie-22-slova-sloupce-a-kolo)); slova se stejným místem mají stejnou barvu. Silná čára: slovo je na kole celé. Tenká: liší se o písmeno. Čárkovaná: sedí ze dvou třetin. Šedě podložená slova nemají na kole nic blízkého.
+
+- **Dvě trojice slov o písmeno vedle vedou každá do jednoho místa:** `sals`, `saly` a `salf` k `saly` na začátku prvního prstence, `rary`, `dary` a `fary` k `y` `dar` ve čtvrtém.
+- **Celá jsou na kole tři slova:** `saly` a `saiin` stojí v prvním prstenci hned vedle sebe, z obou stran čáry začátku; `dary` jen jako dvě položky v opačném pořadí.
+- **`qotesy` má dvě čáry,** protože `otey` stojí v prvním i ve třetím prstenci.
+- **Bez čáry zůstala `ykaly`, `qolsa` a `raral`.**
+- **Čáry jsou tabulka ve skriptu, ne měření.** Dá se ručně přepsat (`LINKS` v `scripts/f66r_wheel_lines.py`) a obrázek se překreslí. Co je kterému slovu nejblíž a kolik to váží proti náhodě, je změřené zvlášť ([zápis](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84): mimo ty dvě trojice a `saiin` sloupec kolu blíž není.
+
 ### Co není ověřené
 
 Je to první čtení přepisu, nic z toho není změřené proti náhodě a sken jsem znak po znaku neprocházela. Podle hlavičky přepisu psala stranu s kolem ruka 1 a celý list f66 ruka 5; i to je jen z přepisu. Rozbor dopodrobna je v plánu ([Co dál](TODO.md), bod 11).

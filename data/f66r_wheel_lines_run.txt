@@ -1,0 +1,22 @@
+### Slova sloupce f66r a místa kola, se kterými jsou spojená
+
+| slovo | jak blízko | na kole | kde |
+|---|---|---|---|
+| `rary` | o písmeno vedle | `y dar` | prstenec 4, 162° |
+| `sals` | o písmeno vedle | `saly` | prstenec 1, 316° |
+| `qor` | ze dvou třetin | `o r` | prstenec 4, 103° |
+| `dary` | celé slovo | `y dar` | prstenec 4, 162° |
+| `ykeol` | ze dvou třetin | `lkeeol` | prstenec 3, 39° |
+| `saly` | celé slovo | `saly` | prstenec 1, 316° |
+| `salf` | o písmeno vedle | `saly` | prstenec 1, 316° |
+| `fary` | o písmeno vedle | `y dar` | prstenec 4, 162° |
+| `qotesy` | ze dvou třetin | `otey`; `otey` | prstenec 1, 117°; prstenec 3, 321° |
+| `ykaly` | nic blízkého | – | – |
+| `doly` | o písmeno vedle | `d o l` | prstenec 1, 252° |
+| `saiin` | celé slovo | `saiin` | prstenec 1, 302° |
+| `qokal` | o písmeno vedle | `qokar` | prstenec 1, 227° |
+| `qolsa` | nic blízkého | – | – |
+| `raral` | nic blízkého | – | – |
+
+celé slovo: 3, o písmeno vedle: 6, ze dvou třetin: 3, nic blízkého: 3.
+Čar: 13, míst na kole: 9.
