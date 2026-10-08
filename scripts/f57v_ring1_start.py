@@ -23,6 +23,7 @@ import f57v_turntable as wheel
 import theory_page_figures as figures
 from PIL import Image
 from f57v_reading import joined
+from f57v_reading import in_pieces
 from theory_page_figures import code
 
 RING = "prstenec1"
@@ -34,7 +35,7 @@ HALF = 400
 
 
 def main() -> None:
-    ring = joined(wheel.ring_items())[RING]
+    ring = in_pieces(joined(wheel.ring_items()))[RING]
     gaps = [((second[1] - first[2]) % 360 * math.pi / 180 * RADIUS, first[0], second[0]) for first, second in zip(ring, ring[1:] + ring[:1])]
     ordered = sorted(gaps)
     print("### Mezery mezi položkami prvního prstence\n")

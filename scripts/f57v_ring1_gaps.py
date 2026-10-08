@@ -9,9 +9,9 @@ Strip     Ring 1 unrolled from the scan: a column of the strip is one direction 
           across taken off; runs of ink longer than LINE points along a radius are the drawn circles and
           are left out. A column has ink when FILLED points or more of it are ink.
 Gaps      A gap is a run of columns of the strip with no ink, at least LEAST points wide along the ring. A
-          gap whose middle lies inside an item of the reading (f57v_reading.joined, which reads sal,y as
-          sa, l, y and s,aiin as saiin) is a gap inside an item; one whose middle lies between two items
-          is a gap between items.
+          gap whose middle lies inside an item of the reading (f57v_reading.joined with saly written out
+          as its pieces sa, l, y by in_pieces; s,aiin is read saiin) is a gap inside an item; one whose
+          middle lies between two items is a gap between items.
 Asked     Where the two gaps inside sal,y stand among the gaps inside items that are words (three glyphs or
           more) and among the gaps between items.
 
@@ -34,6 +34,7 @@ from PIL import Image
 from PIL import ImageDraw
 from PIL import ImageFilter
 from f57v_reading import joined
+from f57v_reading import in_pieces
 from theory_page_figures import code
 
 RING = "prstenec1"
@@ -52,7 +53,7 @@ SHOWN = (300.0, 330.0)
 
 
 def main() -> None:
-    ring = joined(wheel.ring_items())[RING]
+    ring = in_pieces(joined(wheel.ring_items()))[RING]
     ink = unrolled()
     point = STEP * np.pi / 180 * RADIUS
     filled = ink.sum(axis=0) >= FILLED

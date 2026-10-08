@@ -30,7 +30,7 @@ Směr jednotlivých tahů (od vnějšího konce k vnitřnímu): prstenec 1 132°
 | `ocfhor okear` | ze středu skrz střed slova | 225.5° | 225.5° | 0 | 3. místo 4. čtvrtiny, `d` | `qokar` | `dal` | mezera |
 | `ocfhor okear` | osa slova | 226.3° | 236.2° | 45 | 5. místo 4. čtvrtiny, `v` | `okal` | `172` | `sheky` |
 | `arkaldy` | ze středu skrz střed slova | 327.2° | 327.2° | 0 | mezera | `soeos` | mezera | `m` |
-| `arkaldy` | osa slova | 326.8° | 316.6° | 45 | mezera | `l` | `otey` | mezera |
+| `arkaldy` | osa slova | 326.8° | 316.6° | 45 | mezera | `saly` | `otey` | mezera |
 
 ### Čáry od stejného místa řady skrz nápisy
 
@@ -175,8 +175,8 @@ Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
 | místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
 |---|---|---|---|---|---|
 | 1 | `o` | 309° | `v` | `daiin` | · |
-| 2 | `l` | 314° | `sa` | `daiin` | `l` |
-| 3 | `d` | 319° | · | `otey` | · |
+| 2 | `l` | 314° | `saly` | `daiin` | `l` |
+| 3 | `d` | 319° | `saly` | `otey` | · |
 | 4 | `r` | 325° | `soeos` | `otey` | `r` |
 | 5 | `v` | 330° | `soeos` | `ofchey` | `m` |
 | 6 | `x` | 336° | `vs` | `ofchey` | · |
@@ -262,7 +262,7 @@ Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
 
 | prstenec | na značku | z toho na tentýž znak, jaký má řada | na slovo | do mezery |
 |---|---|---|---|---|
-| 1 | 9 | 0 (žádný) | 40 | 19 |
+| 1 | 9 | 0 (žádný) | 41 | 18 |
 | 3 | 9 | 0 (žádný) | 37 | 22 |
 | 4 | 24 | 3 (`l`, `r`, `d`) | 21 | 23 |
 
