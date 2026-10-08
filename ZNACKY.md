@@ -2521,6 +2521,33 @@ Meze: kontrola se známou odpovědí není; různých tvarů kola je 704 a krát
 
 **Soubory:** `scripts/f66r_words_from_wheel.py`, `data/f66r_words_from_wheel_run.txt`, `data/f66r_words_from_wheel_run_first.txt` (první běh, bez kalibrace a bez řádku s rodinami), FAKTA I84
 
+#### Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?
+
+Dvě otázky, které [předchozí zápis](#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy) (I84) nechal: seznamy popisků z jiných stránek jsou kolu blízko taky, takže může jít o vlastnost kruhových textů a popisků obecně; a sloupec může být kolu blízko jen tím, že píše písmeny, která kolo má jako značky. (1) Stejná míra jako v I84 proti každému kruhovému textu knihy: 25 stránek s aspoň 48 slovy v lokusech kruhů a paprsků, jejich položky jsou slova, tvary položky a běhy dvou až čtyř vedle sebe; u každého, o kolik sloupec leží nad svými slovy k porovnání (150 na slovo, stejný vzorek pro všechna kola). (2) Přísněji: všechna kola jen s celými položkami; a f57v jen ze slov, bez samostatných značek. (3) Pořadí: položky každého prstence f57v přeházené mezi místa, 1 000krát. Předpověď v docstringu před prvním během: f57v bude mezi třemi nejvyššími. Přísnější varianty a pořadí jsem přidala po prvním běhu.
+
+**Výsledek:** **kolo f57v je první z 26 kruhových textů (sloupec leží 0,122 nad slovy k porovnání; druhý f73v 0,074; ostatní mají průměr 0,004), ale jen díky značkám psaným vedle sebe: s celými položkami je deváté z 26 a z vlastních slov kola není nic (0,019; 29,72 %). Na pořadí položek záleží (přeházené prstence dají 0,683 proti 0,757; tolik nebo víc 0,2 % přeházení), a nese to jediné místo: `sa` `l` `y` na začátku prvního prstence. Přesně `saly` dá 0,6 % přeházení; `dary` 12,9 %, `saiin` každé.**
+
+| slovo sloupce | nejpodobnější tvar skutečného kola | podoba | při přeházení položek v průměru | přeházení se stejnou nebo větší |
+|---|---|---|---|---|
+| `saly` | `saly` | 1,00 | 0,65 | 0,6 % |
+| `dary` | `dary` | 1,00 | 0,79 | 12,9 % |
+| `salf` | `saly` | 0,75 | 0,60 | 30,5 % |
+| `doly` | `dol` | 0,75 | 0,63 | 37,5 % |
+| `sals` | `saly` | 0,75 | 0,67 | 41,4 % |
+| `fary` | `dary` | 0,75 | 0,64 | 44,5 % |
+| `qolsa`, `qor`, `rary` | `ylsa`, `or`, `dary` | 0,60 až 0,75 | 0,55 až 0,67 | 50,1 až 54,8 % |
+| `saiin`, `qokal`, `ykeol`, `qotesy`, `ykaly`, `raral` | | | | 100 % |
+
+- **Proti kruhovým textům:** f57v 0,122, f73v 0,074, f69r 0,057, f67r1 0,054, f68v2 0,050; nejníž f86v4 −0,086. f57v leží 2,9 rozptylu nad ostatními 25. Jen s celými položkami vede f73v (0,064) a f57v je deváté (0,017; 0,6 rozptylu).
+- **Slov psaných přesně** je na skutečném kole 3, při přeházení položek v průměru 1,17 (tři nebo víc v 0,5 %).
+- **Rozklad:** stejně vzácná slova knihy 0,634; sloupec na kole s přeházenými položkami 0,683; sloupec na skutečném kole 0,757. První krok je abeceda (sloupec píše písmeny, která kolo má jako značky, a `saiin` je položka při každém pořadí), druhý pořadí, a ten nese `sa` `l` `y`.
+
+Jak to číst: z ranního „sloupec je slovník kola“ zbývá jedna tvrdá věc, a je to postřeh RemoteFox doslova: první prstenec začíná třemi položkami `sa` `l` `y` (mezery 7, 17 a 20 bodů, I71) a `saly` je slovo sloupce f66r, které má ve sloupci dva sourozence (`sals`, `salf`) a v knize stojí jinak třikrát. Jestli je to na kole jedno slovo psané zeširoka, nebo tři značky, tohle měření neříká.
+
+Meze: jedno místo kola a jedno slovo; ostatní kruhové texty nemají samostatné značky, takže první místo f57v z 26 je zčásti dané tím, čím se f57v liší od všech (značky), a s celými položkami mizí; přísnější varianty a pořadí jsou přidané po prvním běhu; 150 slov k porovnání na slovo je vzorek; [třetí recenze](docs/pozorovani/spojeni_recenze_3.md) viděla první běh (f57v první i jen po směru zápisu, 0,085 proti 0,079 u f73v; pro osm slov mimo rodiny čtvrté), konečný ne.
+
+**Soubory:** `scripts/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `data/f66r_words_from_circles_run_first.txt` (první běh, jen pořadí kruhových textů), FAKTA I85
+
 #### Šifry nad řadou sedmnácti značek (M8 až M11)
 Čtyři šifry postavené na řadě z f57v a sloupcích z f49v a f66r: kolo se čtyřmi zastávkami, posuvný pásek (značka řádku = posun), kolo s ukazatelem, list s tabulkou 17 × 17 a sloupcem hesel.
 

@@ -4248,3 +4248,13 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 - I83: nula mezi 11 různých znaků 0,1 % / 3,1 % / 2,13 % / 0,6 %; náhodné pořadí řady 0,3 % / 8,3 % / 2,04 % / 4,2 % (5 ze 13 / 5 z 27 / tři podobná slova / všech 27 čísel); položky konce prstence podle přepisu: 2 ze 13, průměrná podoba 0,294 (0,22 %), všech 27 čísel 2,5 %; s jedinou spojenou položkou 37,4 a 38,0 %.
 - I82: tři hypergeometrická čísla přepočítána ručně, sedí.
 - → I84 přepsáno z „slovník téhož druhu“ na „tři slova celá a jejich sourozenci“, síla 1 : 15 až 1 : 170.
+
+### Sloupec slov f66r proti kruhovým textům knihy a proti kolu s přeházeným pořadím (`scripts/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `data/f66r_words_from_circles_run_first.txt`; FAKTA I85)
+
+- 26 kol (f57v a 25 stránek s aspoň 48 slovy v kruzích a paprscích), 150 slov k porovnání na slovo, 5 000 tažených sloupců.
+- položky a běhy: f57v 0,757 / 0,634, +0,122 (0,00 %); f73v +0,074 (1,56 %); f69r +0,057 (4,48 %); f67r1 +0,054 (4,88 %); f68v2 +0,050; …; f86v4 −0,086; ostatních 25 průměr 0,004, rozptyl 0,041.
+- jen celé položky: f73v +0,064 (3,04 %), f69r +0,059, f67r1 +0,052, …, f57v 9. s +0,017 (32,32 %); ostatní průměr −0,006, rozptyl 0,040.
+- f57v jen ze slov (59 slov, 370 tvarů): 0,624 / 0,605, +0,019 (29,72 %).
+- pořadí položek, 1 000 přeházení: 0,757 skutečné; 0,683 průměr, 0,758 nejvíc; stejně nebo víc 0,2 %; přesně psaných slov 3 / 1,17 (0,5 %).
+- po slovech (podoba skutečná / při přeházení / přeházení stejně nebo víc): `saly` 1,00 / 0,65 / 0,6 %; `dary` 1,00 / 0,79 / 12,9 %; `salf` 0,75 / 0,60 / 30,5 %; `doly` 0,75 / 0,63 / 37,5 %; `sals` 0,75 / 0,67 / 41,4 %; `fary` 0,75 / 0,64 / 44,5 %; `saiin`, `qokal`, `ykeol`, `qotesy`, `ykaly`, `raral` 100 %.
+- → z I84 zbývá `sa` `l` `y` na začátku prvního prstence proti `saly` ve sloupci.
