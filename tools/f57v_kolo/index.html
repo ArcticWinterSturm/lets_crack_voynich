@@ -10,6 +10,7 @@
   #wheel div.ring { position: absolute; inset: 0; pointer-events: none; }
   #wheel img { position: absolute; inset: 0; width: 100%; height: 100%; }
   #wheel.text img.scan, #wheel:not(.text) img.drawn { display: none; }
+  #wheel:not(.labelled) div.labels { display: none; }
   #pointer { position: absolute; left: 50%; top: 0; width: 2px; height: 50%; background: rgba(200, 0, 0, 0.75); transform-origin: 50% 100%; pointer-events: none; }
   table { border-collapse: collapse; margin: 12px auto; }
   td, th { padding: 4px 8px; border-bottom: 1px solid #ccc; text-align: left; }
@@ -25,8 +26,8 @@
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
-<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
-<div id="wheel"><div class="ring" id="stred"><img class="scan" src="stred.webp" alt=""><img class="drawn" src="stred.svg" alt=""></div><div class="ring" id="prstenec4"><img class="scan" src="prstenec4.webp" alt=""><img class="drawn" src="prstenec4.svg" alt=""></div><div class="ring" id="prstenec3"><img class="scan" src="prstenec3.webp" alt=""><img class="drawn" src="prstenec3.svg" alt=""></div><div class="ring" id="prstenec2"><img class="scan" src="prstenec2.webp" alt=""><img class="drawn" src="prstenec2.svg" alt=""></div><div class="ring" id="prstenec1"><img class="scan" src="prstenec1.webp" alt=""><img class="drawn" src="prstenec1.svg" alt=""></div><div id="pointer"></div></div>
+<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
+<div id="wheel" class="labelled"><div class="ring" id="stred"><img class="scan" src="stred.webp" alt=""><img class="drawn" src="stred.svg" alt=""></div><div class="ring" id="prstenec4"><img class="scan" src="prstenec4.webp" alt=""><img class="drawn" src="prstenec4.svg" alt=""></div><div class="ring" id="prstenec3"><img class="scan" src="prstenec3.webp" alt=""><img class="drawn" src="prstenec3.svg" alt=""></div><div class="ring" id="prstenec2"><img class="scan" src="prstenec2.webp" alt=""><img class="drawn" src="prstenec2.svg" alt=""></div><div class="ring" id="prstenec1"><img class="scan" src="prstenec1.webp" alt=""><img class="drawn" src="prstenec1.svg" alt=""></div><div class="ring labels" id="stred-labels"><img src="stred_popisky.svg" alt=""></div><div class="ring labels" id="prstenec4-labels"><img src="prstenec4_popisky.svg" alt=""></div><div class="ring labels" id="prstenec3-labels"><img src="prstenec3_popisky.svg" alt=""></div><div class="ring labels" id="prstenec2-labels"><img src="prstenec2_popisky.svg" alt=""></div><div class="ring labels" id="prstenec1-labels"><img src="prstenec1_popisky.svg" alt=""></div><div id="pointer"></div></div>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
 
@@ -172,7 +173,7 @@ function carried(key) {
 
 function draw() {
   for (const key of Object.keys(names)) {
-    document.getElementById(key).style.transform = `rotate(${turn[key]}deg)`;
+    for (const id of [key, `${key}-labels`]) document.getElementById(id).style.transform = `rotate(${turn[key]}deg)`;
     document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${(turn[key] / step).toFixed(1)} místa)`;
     document.getElementById(`read-${key}`).textContent = standing(key, Number(ray.value), turn[key]);
   }
@@ -241,7 +242,7 @@ out.addEventListener("click", event => {
   wheel.scrollIntoView({behavior: "smooth"});
 });
 document.getElementById("reset").addEventListener("click", () => { for (const key in turn) turn[key] = 0; draw(); });
-document.getElementById("drawn").addEventListener("change", event => wheel.classList.toggle("text", event.target.checked));
+document.getElementById("view").addEventListener("change", event => { wheel.className = event.target.value; });
 ray.addEventListener("input", draw);
 for (const id of ["voynich", "mode", "from"]) document.getElementById(id).addEventListener("input", readOut);
 document.getElementById("sample").addEventListener("change", event => {

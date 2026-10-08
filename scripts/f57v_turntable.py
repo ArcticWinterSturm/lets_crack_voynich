@@ -14,6 +14,12 @@ each, `ch'` is `sh`, `I` is `c`, the centre has `aralarar`, the items of two gly
 the single marks are, the signs written by a number have a colour of their own. ring_items() keeps the items
 of the transliteration, for the scripts that lay the reading over it themselves.
 
+The page opens with the scan and the reading written over it: every layer has a third picture, clear but for
+the reading of every item in the blank band just outside the ink of its ring (LABELS; the centre beside its
+inscriptions, CENTRE_INK: three points of every inscription read off the scan), and these lie over all the
+cuts of the scan and turn with their layers. A label cut with the scan would lose its top at the cut between
+two rings. The same labels are drawn into the pictures of the pages by theory_page_figures.overlaid.
+
 Under the wheel the manuscript is read by the drawn wheel: a line of the manuscript is typed in or chosen,
 every glyph (or word, or the last glyph of a word) is looked up on one ring, and what the other rings have
 on that radius is written out, with the rings as they are turned. Turning is the only setting.
@@ -65,6 +71,26 @@ RING_WORDS = 2400
 SENTENCE = "gallia est omnis divisa in partes tres quarum unam incolunt belgae"
 SAMPLE_PAGES = ("f1r", "f49v", "f57r", "f58r", "f66r", "f75r", "f78r", "f103r", "f108v")
 SAMPLE_LINES = 3
+LABELS = {"prstenec4": 618, "prstenec3": 798, "prstenec2": 1000, "prstenec1": 1168}
+OUTSIDE_LABEL = 1300
+OUTSIDE_ANGLE = 312.5
+LETTER = 40
+INNER = 34
+LONGER = 26
+WIDE = 0.602
+ROOM = 14
+MARKED_INK = "#c00000"
+WORD_INK = "#0a2f9c"
+CENTRE_INK = (
+    ("otodaram", ((43, 447), (57, 455), (70.6, 466)), "in", 60),
+    ("oparairdly", ((126, 472), (141, 468), (155, 463)), "in", 42),
+    ("olkeedal", ((197.5, 398), (212, 392), (225.5, 385)), "in", 60),
+    ("otardaly", ((252, 273), (280, 242), (307, 214)), "in", 66),
+    ("ara?arar", ((57, 122), (58, 230), (58.6, 336)), "cw", 42),
+    ("okeely", ((133, 117), (135.5, 175), (137.6, 230)), "cw", 42),
+    ("ocfhor okear", ((219, 84), (223.5, 211), (227, 338)), "cw", 66),
+    ("arkaldy", ((332, 118), (329, 190), (325.7, 266)), "cw", 42),
+)
 
 CORE = """
 const data = __DATA__;
@@ -178,6 +204,7 @@ PAGE = """<!doctype html>
   #wheel div.ring { position: absolute; inset: 0; pointer-events: none; }
   #wheel img { position: absolute; inset: 0; width: 100%; height: 100%; }
   #wheel.text img.scan, #wheel:not(.text) img.drawn { display: none; }
+  #wheel:not(.labelled) div.labels { display: none; }
   #pointer { position: absolute; left: 50%; top: 0; width: 2px; height: 50%; background: rgba(200, 0, 0, 0.75); transform-origin: 50% 100%; pointer-events: none; }
   table { border-collapse: collapse; margin: 12px auto; }
   td, th { padding: 4px 8px; border-bottom: 1px solid #ccc; text-align: left; }
@@ -193,8 +220,8 @@ PAGE = """<!doctype html>
 <body>
 <p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek; tabulka říká, co na něm v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
-<p><label><input id="drawn" type="checkbox"> přepis do latinky místo skenu</label> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
-<div id="wheel">__LAYERS__<div id="pointer"></div></div>
+<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label></p>
+<div id="wheel" class="labelled">__LAYERS__<div id="pointer"></div></div>
 <table id="controls"></table>
 <p><button id="reset">všechno zpět</button> paprsek: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"> <span id="rayAngle"></span></p>
 
@@ -242,7 +269,7 @@ function carried(key) {
 
 function draw() {
   for (const key of Object.keys(names)) {
-    document.getElementById(key).style.transform = `rotate(${turn[key]}deg)`;
+    for (const id of [key, `${key}-labels`]) document.getElementById(id).style.transform = `rotate(${turn[key]}deg)`;
     document.getElementById(`angle-${key}`).textContent = `${norm(turn[key]).toFixed(1)}° (${(turn[key] / step).toFixed(1)} místa)`;
     document.getElementById(`read-${key}`).textContent = standing(key, Number(ray.value), turn[key]);
   }
@@ -311,7 +338,7 @@ out.addEventListener("click", event => {
   wheel.scrollIntoView({behavior: "smooth"});
 });
 document.getElementById("reset").addEventListener("click", () => { for (const key in turn) turn[key] = 0; draw(); });
-document.getElementById("drawn").addEventListener("change", event => wheel.classList.toggle("text", event.target.checked));
+document.getElementById("view").addEventListener("change", event => { wheel.className = event.target.value; });
 ray.addEventListener("input", draw);
 for (const id of ["voynich", "mode", "from"]) document.getElementById(id).addEventListener("input", readOut);
 document.getElementById("sample").addEventListener("change", event => {
@@ -334,9 +361,12 @@ def main() -> None:
     for ring in (1, 2, 3, 4):
         (FOLDER / f"prstenec{ring}.svg").write_text(drawn_ring(f"prstenec{ring}", items[f"prstenec{ring}"]))
     (FOLDER / "stred.svg").write_text(drawn_centre())
+    for name in CUTS:
+        (FOLDER / f"{name}_popisky.svg").write_text(labels_layer(name, items))
 
     core = CORE.replace("__DATA__", json.dumps({"items": items, **device_data()}, ensure_ascii=False))
     layers = "".join(f'<div class="ring" id="{name}"><img class="scan" src="{name}.webp" alt=""><img class="drawn" src="{name}.svg" alt=""></div>' for name in CUTS)
+    layers += "".join(f'<div class="ring labels" id="{name}-labels"><img src="{name}_popisky.svg" alt=""></div>' for name in CUTS)
     page = PAGE.replace("__LAYERS__", layers).replace("__CORE__", core).replace("__NAMES__", json.dumps(NAMES, ensure_ascii=False))
     page = page.replace("__CUTS__", json.dumps(CUTS)).replace("__OUTER__", str(OUTER)).replace("__SENTENCE__", SENTENCE)
     page = page.replace("__VOYNICH__", next(iter(samples().values())))
@@ -372,7 +402,7 @@ def drawn_ring(name: str, items: list[tuple[str, float, float]]) -> str:
         span = (end - start) % 360
         shapes.append(f'<path id="a{number}" d="{arc(middle - 12, start - 6, start + span + 6)}" fill="none"/>')
         numbered = text.startswith("@")
-        marked = len(corpus.glyphs_of(text, False)) == 1 or (name, text) in reading.RED
+        marked = is_mark(name, text)
         colour = reading.NUMBERED if numbered else reading.MARKED if marked else "#111111"
         shown = text.replace("@", "").replace(";", "")
         size = 14 if numbered else 21 if marked else 19
@@ -397,6 +427,103 @@ def drawn_centre() -> str:
         shapes.append(f'<path id="r{number}" d="M {x1:.1f} {y1:.1f} L {x2:.1f} {y2:.1f}" fill="none"/>')
         shapes.append(f'<text font-family="monospace" font-size="19" fill="#111"><textPath href="#r{number}" startOffset="50%" text-anchor="middle">{reading.CENTRE.get(text, text)}</textPath></text>')
     return svg(shapes)
+
+
+def labels_layer(name: str, items: dict[str, list[reading.Item]]) -> str:
+    """
+    The readings of one layer of the wheel on a clear ground, to lie over the scan and turn with the layer:
+    the labels of a ring stand in the blank band just outside its ink, those of the centre beside its
+    inscriptions, and the word outside the circle goes with the first ring.
+    """
+    if name == "stred":
+        return svg_over_scan(centre_labels())
+
+    shapes = [shape for number, (text, start, end) in enumerate(items[name]) for shape in label_shapes(f"{name}{number}", text, start, end, LABELS[name], is_mark(name, text))]
+    if name == "prstenec1":
+        shapes += label_shapes("outside", OUTSIDE[0], OUTSIDE_ANGLE - 5, OUTSIDE_ANGLE + 5, OUTSIDE_LABEL, False)
+
+    return svg_over_scan(shapes)
+
+
+def label_shapes(key: str, text: str, start: float, end: float, radius: float, marked: bool) -> list[str]:
+    """
+    The reading of one item written along the circle of `radius` on the ray of the item, in points of the scan:
+    marks red, words blue, signs written by a number in a colour of their own, all with a white edge. A label
+    wider than the ink of its item (a letter of the fixed-width face is WIDE of its size) is set smaller, so
+    that it does not run into the label next to it.
+    """
+    span = (end - start) % 360
+    (x1, y1), (x2, y2) = at(radius, start - 8), at(radius, start + span + 8)
+    numbered = "@" in text
+    colour = reading.NUMBERED if numbered else MARKED_INK if marked else WORD_INK
+    shown = text.replace("@", "").replace(";", "")
+    room = math.radians(span) * radius + ROOM
+    size = min(LETTER * 0.72 if numbered else LETTER, room / (WIDE * len(shown)))
+    path = f'<path id="{key}" d="M {x1:.1f} {y1:.1f} A {radius} {radius} 0 0 1 {x2:.1f} {y2:.1f}" fill="none"/>'
+    return [path] + [
+        f'<text font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="{size:.0f}" {edge}><textPath href="#{key}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>'
+        for edge in ('stroke="#ffffff" stroke-width="11" stroke-linejoin="round" fill="#ffffff"', f'fill="{colour}"')
+    ]
+
+
+def centre_labels() -> list[str]:
+    shapes = []
+    for number, (text, ink, where, apart) in enumerate(CENTRE_INK):
+        shapes.append(f'<path id="centre{number}" d="{beside(ink, where, apart)}" fill="none"/>')
+        shapes += lettered(f"centre{number}", reading.CENTRE.get(text, text))
+
+    return shapes
+
+
+def beside(ink: tuple[tuple[float, float], ...], side: str, apart: float) -> str:
+    """
+    A path beside an inscription of the centre: through three points of its ink (angle and distance from the
+    centre, read off the scan in the order of reading), moved `apart` points to the side named (toward the
+    centre, away from it, clockwise or anticlockwise) and made a little longer at both ends.
+    """
+    points = [at(radius, angle) for angle, radius in ink]
+    (x1, y1), (x3, y3) = points[0], points[-1]
+    length = math.hypot(x3 - x1, y3 - y1)
+    along = ((x3 - x1) / length, (y3 - y1) / length)
+    best = None
+    for sign in (1, -1):
+        normal = (-along[1] * sign, along[0] * sign)
+        mx, my = points[1][0] + normal[0] * apart, points[1][1] + normal[1] * apart
+        radius = math.hypot(mx - OUTER, my - OUTER)
+        angle = (math.degrees(math.atan2(mx - OUTER, OUTER - my)) - ink[1][0] + 180) % 360 - 180
+        score = {"in": -radius, "out": radius, "cw": angle, "ccw": -angle}[side]
+        if best is None or score > best[0]:
+            best = (score, normal)
+
+    normal = best[1]
+    moved = [(x + normal[0] * apart, y + normal[1] * apart) for x, y in points]
+    (sx, sy), (mx, my), (ex, ey) = moved
+    sx, sy, ex, ey = sx - along[0] * LONGER, sy - along[1] * LONGER, ex + along[0] * LONGER, ey + along[1] * LONGER
+    cx, cy = 2 * mx - (sx + ex) / 2, 2 * my - (sy + ey) / 2
+    return f"M {sx:.1f} {sy:.1f} Q {cx:.1f} {cy:.1f} {ex:.1f} {ey:.1f}"
+
+
+def lettered(path: str, text: str) -> list[str]:
+    """
+    A word of the centre of the wheel written along a path, blue with a white edge.
+    """
+    return [
+        f'<text font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="{INNER}" {edge}><textPath href="#{path}" startOffset="50%" text-anchor="middle">{text}</textPath></text>'
+        for edge in ('stroke="#ffffff" stroke-width="11" stroke-linejoin="round" fill="#ffffff"', f'fill="{WORD_INK}"')
+    ]
+
+
+def at(radius: float, angle: float) -> tuple[float, float]:
+    turn = math.radians(angle)
+    return OUTER + radius * math.sin(turn), OUTER - radius * math.cos(turn)
+
+
+def svg_over_scan(shapes: list[str]) -> str:
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {2 * OUTER} {2 * OUTER}">' + "".join(shapes) + "</svg>"
+
+
+def is_mark(name: str, text: str) -> bool:
+    return len(corpus.glyphs_of(text, False)) == 1 or (name, text) in reading.RED
 
 
 def band(inner: float, outer: float) -> str:

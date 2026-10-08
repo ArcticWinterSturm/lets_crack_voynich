@@ -7,7 +7,7 @@ written over it, every item in the blank band just outside its ring (the ink of 
 700 to 750, 890 to 960 and 1090 to 1160 points from the centre, measured on the scan); and the sixteenth
 sign of the row of seventeen from all four quarters side by side; and the scan of f66r, the other leaf of
 the sheet of the wheel, made smaller. The eight inscriptions of the centre are written into the scan too, each
-beside its ink (CENTRE_INK: three points of every inscription read off the scan against a grid of angles and
+beside its ink (CENTRE_INK of f57v_turntable.py: three points of every inscription read off the scan against a grid of angles and
 distances) and listed in a table. Rings 2 and 4 (the rings of single signs) are shown straightened: for
 every quarter of the row of seventeen one picture, the strip of ring 2 over the strip of ring 4 at one scale
 of angle, with the readings under them (f57v_pasy_N.jpg). And the tables, printed as markdown: the row of
@@ -60,10 +60,17 @@ from PIL import ImageFont
 from pathlib import Path
 from f57v_reading import RED
 from f57v_reading import Item
+from f57v_turntable import at
 from f57v_reading import CENTRE
 from f57v_reading import joined
 from collections import Counter
+from f57v_turntable import WIDE
 from f57v_reading import NUMBERED
+from f57v_turntable import LABELS
+from f57v_turntable import WORD_INK
+from f57v_turntable import CENTRE_INK
+from f57v_turntable import MARKED_INK
+from f57v_turntable import OUTSIDE_ANGLE
 
 FOLDER = Path("../images/teorie")
 SHOWN = 1100
@@ -79,29 +86,12 @@ EDGE = 8
 GUTTER = 18
 RINGS = ("prstenec1", "prstenec2", "prstenec3", "prstenec4")
 PAPER = "#fbf7ee"
-CENTRE_INK = (
-    ("otodaram", ((43, 447), (57, 455), (70.6, 466)), "in", 60),
-    ("oparairdly", ((126, 472), (141, 468), (155, 463)), "in", 42),
-    ("olkeedal", ((197.5, 398), (212, 392), (225.5, 385)), "in", 60),
-    ("otardaly", ((252, 273), (280, 242), (307, 214)), "in", 66),
-    ("ara?arar", ((57, 122), (58, 230), (58.6, 336)), "cw", 42),
-    ("okeely", ((133, 117), (135.5, 175), (137.6, 230)), "cw", 42),
-    ("ocfhor okear", ((219, 84), (223.5, 211), (227, 338)), "cw", 66),
-    ("arkaldy", ((332, 118), (329, 190), (325.7, 266)), "cw", 42),
-)
 COMPARED = (("prstenec3", "ch'", 725), ("prstenec1", "sh", 1125), ("prstenec3", "shes", 725), ("prstenec3", "chedaiin", 725), ("prstenec1", "sher", 1125))
 NUMBERS = ("169", "170", "171", "172")
 TRANSLITERATION = Path("ZL3b-n.txt")
 OPPOSITE = Path("scans/f66r.jpg")
 LEAF = 1500
-LABELS = {"prstenec4": 618, "prstenec3": 798, "prstenec2": 1000, "prstenec1": 1168}
-OUTSIDE = 1300
-OUTSIDE_ANGLE = 312.5
-LETTER = 40
-INNER = 34
-LONGER = 26
-WIDE = 0.602
-ROOM = 14
+OUTSIDE = wheel.OUTSIDE_LABEL
 OVERLAID = 1800
 LEEWAY = 4.0
 STRIPS = (("prstenec2", 982, 866), ("prstenec4", 620, 510))
@@ -111,8 +101,6 @@ BRIM = 24
 PLACES = 28
 WRITTEN = 46
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
-MARKED_INK = "#c00000"
-WORD_INK = "#0a2f9c"
 RING_INK = {"prstenec1": (1090, 1160), "prstenec2": (890, 960), "prstenec3": (700, 750), "prstenec4": (530, 600)}
 LINK_COLOURS = ("#e6007e", "#00a651", "#ff8c00", "#00a0c6", "#ffd400", "#111111")
 BOW = 0.2
@@ -333,20 +321,9 @@ def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str]
     labels = [(name, number, text, start, end, LABELS[name]) for name in RINGS for number, (text, start, end) in enumerate(items[name])]
     labels.append(("outside", 0, wheel.OUTSIDE[0], OUTSIDE_ANGLE - 5, OUTSIDE_ANGLE + 5, OUTSIDE))
     for name, number, text, start, end, radius in labels:
-        span = (end - start) % 360
-        (x1, y1), (x2, y2) = at(radius, start - 8), at(radius, start + span + 8)
-        shapes.append(f'<path id="{name}{number}" d="M {x1:.1f} {y1:.1f} A {radius} {radius} 0 0 1 {x2:.1f} {y2:.1f}" fill="none"/>')
-        colour = NUMBERED if "@" in text else "#c00000" if single(text) or (name, text) in RED else "#0a2f9c"
-        shown = text.replace("@", "").replace(";", "")
-        room = math.radians(span) * radius + ROOM
-        size = min(LETTER * 0.72 if "@" in text else LETTER, room / (WIDE * len(shown)))
-        for edge in (f'stroke="#ffffff" stroke-width="11" stroke-linejoin="round" fill="#ffffff"', f'fill="{colour}"'):
-            shapes.append(f'<text font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="{size:.0f}" {edge}><textPath href="#{name}{number}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>')
+        shapes += wheel.label_shapes(f"{name}{number}", text, start, end, radius, single(text) or (name, text) in RED)
 
-    for number, (text, ink, where, apart) in enumerate(CENTRE_INK):
-        shapes.append(f'<path id="centre{number}" d="{beside(ink, where, apart)}" fill="none"/>')
-        shapes += lettered(f"centre{number}", CENTRE.get(text, text))
-
+    shapes += wheel.centre_labels()
     drawn = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {side} {side}">' + "".join(shapes).replace("href=", "xlink:href=") + "</svg>"
     layer = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=drawn.encode(), output_width=OVERLAID, output_height=OVERLAID))).convert("RGBA")
     under = scan.resize((OVERLAID, OVERLAID), Image.LANCZOS).convert("RGBA")
@@ -540,49 +517,6 @@ def loci_of_letter(letter: str) -> list[str]:
         if locus:
             out += [locus[1]] * re.sub(r"<[^>]*>|@\d+;", " ", locus[2]).count(letter)
     return out
-
-
-def beside(ink: tuple[tuple[float, float], ...], side: str, apart: float) -> str:
-    """
-    A path beside an inscription of the centre: through three points of its ink (angle and distance from the
-    centre, read off the scan in the order of reading), moved `apart` points to the side named (toward the
-    centre, away from it, clockwise or anticlockwise) and made a little longer at both ends.
-    """
-    points = [at(radius, angle) for angle, radius in ink]
-    (x1, y1), (x3, y3) = points[0], points[-1]
-    length = math.hypot(x3 - x1, y3 - y1)
-    along = ((x3 - x1) / length, (y3 - y1) / length)
-    best = None
-    for sign in (1, -1):
-        normal = (-along[1] * sign, along[0] * sign)
-        mx, my = points[1][0] + normal[0] * apart, points[1][1] + normal[1] * apart
-        radius = math.hypot(mx - wheel.OUTER, my - wheel.OUTER)
-        angle = (math.degrees(math.atan2(mx - wheel.OUTER, wheel.OUTER - my)) - ink[1][0] + 180) % 360 - 180
-        score = {"in": -radius, "out": radius, "cw": angle, "ccw": -angle}[side]
-        if best is None or score > best[0]:
-            best = (score, normal)
-
-    normal = best[1]
-    moved = [(x + normal[0] * apart, y + normal[1] * apart) for x, y in points]
-    (sx, sy), (mx, my), (ex, ey) = moved
-    sx, sy, ex, ey = sx - along[0] * LONGER, sy - along[1] * LONGER, ex + along[0] * LONGER, ey + along[1] * LONGER
-    cx, cy = 2 * mx - (sx + ex) / 2, 2 * my - (sy + ey) / 2
-    return f"M {sx:.1f} {sy:.1f} Q {cx:.1f} {cy:.1f} {ex:.1f} {ey:.1f}"
-
-
-def lettered(path: str, text: str) -> list[str]:
-    """
-    A word of the centre of the wheel written along a path, blue with a white edge.
-    """
-    return [
-        f'<text font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="{INNER}" {edge}><textPath href="#{path}" startOffset="50%" text-anchor="middle">{text}</textPath></text>'
-        for edge in ('stroke="#ffffff" stroke-width="11" stroke-linejoin="round" fill="#ffffff"', 'fill="#0a2f9c"')
-    ]
-
-
-def at(radius: float, angle: float) -> tuple[float, float]:
-    turn = math.radians(angle)
-    return wheel.OUTER + radius * math.sin(turn), wheel.OUTER - radius * math.cos(turn)
 
 
 def inside(drawn: str) -> str:

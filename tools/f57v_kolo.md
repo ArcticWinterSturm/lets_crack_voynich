@@ -7,7 +7,7 @@ Kolo z listu f57v rozřezané na střed a čtyři prstence, kterými jde v prohl
 ## Co umí
 
 - **Točit prstenci.** Prstenec se chytí myší a točí, nebo se krokuje tlačítky: „místo“ je jedno místo řady sedmnácti (360/68°), „čtvrt“ je čtvrt kruhu. Tlačítko „všechno zpět“ vrátí výchozí polohu.
-- **Sken, nebo přepis.** Přepínač vymění sken za přepis do latinky psaný podél prstenců: slova černě, značky červeně, znaky psané číslem fialově.
+- **Tři pohledy.** Výchozí je sken s latinkou nad každým slovem: popisek stojí v prázdném pásu hned vně svého prstence a točí se s ním; slova jsou modře, značky červeně, znaky psané číslem fialově. Výběrem „na kole“ se dá přepnout na samotný sken nebo na přepis do latinky psaný podél prstenců místo skenu (tam jsou slova černě).
 - **Paprsek.** Červená čára se nastavuje posuvníkem a tabulka pod kolem říká, co na ní v kterém prstenci stojí. Úhly mají nulu nahoře a běží po směru hodin.
 - **Disky na sobě.** S přepínačem veze pootočený prstenec všechny vnitřní, jako by na něm ležely.
 - Slovo `dairal` vně kruhu se točí s prvním prstencem.
