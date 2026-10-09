@@ -2072,8 +2072,10 @@ article img { display: block; max-width: 100%; height: auto; margin: 1rem auto;
   box-shadow: 0 2px 10px rgba(0,0,0,.35); white-space: pre-wrap; overflow-wrap: anywhere;
   font: .8rem/1.4 "DejaVu Sans Mono", Menlo, Consolas, monospace; }
 .tip b { margin-right: 1em; color: var(--accent); }
-.tip mark, .loci .word.on, .loci .word:target { background: #ffd03c; color: #000; border-radius: 2px; }
-.loci .locus.placed .word:hover { text-decoration: underline; }
+.tip.pinned { pointer-events: auto; }
+.tip.pinned .word { cursor: pointer; }
+.tip .word.on, .loci .word.on, .loci .word:target { background: #ffd03c; color: #000; border-radius: 2px; }
+.tip.pinned .word:hover, .loci .locus.placed .word:hover { text-decoration: underline; }
 .loci { background: var(--code); padding: .9rem 1rem; border-radius: 6px; overflow-x: auto;
   font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: .86em; line-height: 1.45; }
 .loci .locus { white-space: pre; width: max-content; min-width: 100%; }
@@ -2304,7 +2306,7 @@ SCRIPT = """
       return text.split(/(<[^>]*>|[.,\\s]+)/).map((piece) => {
         if (!piece || /^(<[^>]*>|[.,\\s]+)$/.test(piece)) return esc(piece);
         number += 1;
-        return number === wanted ? "<mark>" + esc(piece) + "</mark>" : esc(piece);
+        return '<span class="word' + (number === wanted ? " on" : "") + '" data-word="' + number + '">' + esc(piece) + "</span>";
       }).join("");
     }
 
@@ -2318,6 +2320,8 @@ SCRIPT = """
       if (!shape) return null;
       shape.classList.add("on");
       tip.innerHTML = "<b>" + esc(name) + "</b>" + withWord(shape.dataset.text, word);
+      tip.dataset.locus = name;
+      tip.classList.toggle("pinned", pinned !== null);
       tip.hidden = false;
       const frame = scan.getBoundingClientRect();
       const at = shape.getBoundingClientRect();
@@ -2346,7 +2350,7 @@ SCRIPT = """
         event.stopPropagation();
         const written = event.target.closest(".word");
         const address = written ? written.id : name;
-        pinned = pinned === address ? null : address;
+        pinned = pinned === address || (!written && pinned && pinned.startsWith(name + ".")) ? null : address;
         history.replaceState(null, "", pinned ? "#" + pinned : window.location.pathname + window.location.search);
         const shape = mark(name, written && pinned ? Number(written.id.slice(name.length + 1)) : 0);
         if (shape && area !== scan) shape.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -2356,6 +2360,14 @@ SCRIPT = """
       if (event.target.closest(".located > input, .located > label")) return;
       pinned = null;
       unmark();
+    });
+    tip.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const written = event.target.closest(".word");
+      if (!written) return;
+      pinned = tip.dataset.locus + "." + written.dataset.word;
+      history.replaceState(null, "", "#" + pinned);
+      mark(tip.dataset.locus, Number(written.dataset.word));
     });
 
     function markAddressed() {
