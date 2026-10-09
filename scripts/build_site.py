@@ -174,6 +174,8 @@ SCAN_DIRECTORY = "data/scans"
 TRANSLITERATION = "data/ZL3b-n.txt"
 TRANSLITERATION_GUIDE = "RUKOPIS.md"
 TRANSLITERATION_LOCUS = re.compile(r"<((f\w+)\.\d+),[^>]*>\s*(.*)")
+WORD_BREAK = re.compile(r"(<[^>]*>|[.,\s]+)")
+SCAN_HEIGHT = "130vh"
 LINE_BOXES = "data/line_boxes"
 LABEL_BOXES = "data/labels"
 LINES_NOT_FOUND = "U tohoto listu se řádky nepodařilo spolehlivě najít ({why}), proto je jejich přepis jen pod obrázkem."
@@ -1161,7 +1163,7 @@ class Site:
         one shape for every line and label, unseen until the reader points at it; the script of the site
         then shows the transliteration of that locus beside it and marks it in the transliteration below.
         """
-        image = f'<img src="{relative_href(page_out, self.preview_of(path))}" alt="{name}">'
+        image = f'<img src="{relative_href(page_out, self.preview_of(path))}" data-full="{relative_href(page_out, path)}" alt="{name}">'
         located = self.located_loci.get(path, [])
         notes = "".join(f'<p class="note">{note}</p>' for note in self.describe_text_layer(path))
         if not located:
@@ -1172,7 +1174,8 @@ class Site:
         return (
             f'{notes}<div class="located"><input type="checkbox" id="ui-all-loci">'
             f'<label for="ui-all-loci">ukázat všechny {name_located(located, "řádky", "popisky")}</label>'
-            f'<div class="scan" style="aspect-ratio: {width} / {height}; max-width: min(100%, calc(88vh * {width / height:.4f}))">'
+            '<input type="checkbox" id="ui-full-size"><label for="ui-full-size">skutečná velikost skenu</label>'
+            f'<div class="scan" style="aspect-ratio: {width} / {height}; --full: {width}px; max-width: min(100%, calc({SCAN_HEIGHT} * {width / height:.4f}))">'
             f'{image}<svg viewBox="0 0 {width} {height}" preserveAspectRatio="none">{shapes}</svg>'
             '<div class="tip" hidden></div></div></div>'
         )
@@ -1572,9 +1575,24 @@ def read_transliteration() -> dict[str, list[str]]:
 
 
 def render_locus_line(line: str, located: set[str]) -> str:
-    name = html.escape(TRANSLITERATION_LOCUS.match(line).group(1))
+    """
+    A line of the transliteration as the file has it. Every word is an element of its own, named by the locus
+    and the number of the word in the line (f4v.8.1), so that a word can be linked; a word is what stands
+    between spaces, certain or not (a dot, a comma), and marks in angle brackets.
+    """
+    locus = TRANSLITERATION_LOCUS.match(line)
+    name = html.escape(locus.group(1))
     placed = " placed" if name in located else ""
-    return f'<div class="locus{placed}" id="{name}" data-locus="{name}">{html.escape(line)}</div>'
+    pieces, number = [], 0
+    for piece in WORD_BREAK.split(locus.group(3)):
+        if piece and not WORD_BREAK.fullmatch(piece):
+            number += 1
+            pieces.append(f'<span class="word" id="{name}.{number}">{html.escape(piece)}</span>')
+        else:
+            pieces.append(html.escape(piece))
+
+    head = html.escape(line[: locus.start(3)])
+    return f'<div class="locus{placed}" id="{name}" data-locus="{name}">{head}{"".join(pieces)}</div>'
 
 
 def render_located_locus(locus: LocatedLocus, text: str) -> str:
@@ -2034,23 +2052,28 @@ article img { display: block; max-width: 100%; height: auto; margin: 1rem auto;
   border: 1px solid var(--line); border-radius: 4px; }
 .caption { display: block; margin: -.5rem 0 1rem; text-align: center; color: var(--muted);
   font: .8rem/1.45 system-ui, "DejaVu Sans", sans-serif; }
-.shown img { max-height: 88vh; width: auto; }
+.shown img { max-height: 130vh; width: auto; }
 .note { max-width: 50rem; margin: .5rem 0; font: .9rem/1.5 system-ui, "DejaVu Sans", sans-serif; }
 .located { margin: .8rem 0 1rem; font: .85rem system-ui, "DejaVu Sans", sans-serif; }
+.located { overflow-x: auto; }
 .located > input { margin: 0 .4rem 0 0; }
+.located > label { margin-right: 1.5rem; }
 .scan { position: relative; margin: .6rem auto 0; outline: 1px solid var(--line); }
+.located > #ui-full-size:checked ~ .scan { width: var(--full); max-width: none !important; }
 .scan img { width: 100%; height: 100%; max-height: none; margin: 0; border: 0; border-radius: 0; }
 .scan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .scan .locus polygon { fill: transparent; stroke: none; stroke-width: 2px; stroke-linejoin: round;
   vector-effect: non-scaling-stroke; pointer-events: all; cursor: pointer; }
-.located > input:checked ~ .scan .locus polygon { stroke: #1565c0; stroke-width: 1px; }
-.located > input:checked ~ .scan .locus.label polygon { stroke: #2e7d32; }
+.located > #ui-all-loci:checked ~ .scan .locus polygon { stroke: #1565c0; stroke-width: 1px; }
+.located > #ui-all-loci:checked ~ .scan .locus.label polygon { stroke: #2e7d32; }
 .scan .locus:hover polygon, .scan .locus.on polygon { fill: rgba(255,208,60,.2); stroke: #c62828; stroke-width: 2px; }
 .tip { position: absolute; z-index: 2; max-width: min(100%, 46rem); padding: .35rem .6rem; pointer-events: none;
   background: var(--bg); color: var(--text); border: 1px solid var(--accent); border-radius: 6px;
   box-shadow: 0 2px 10px rgba(0,0,0,.35); white-space: pre-wrap; overflow-wrap: anywhere;
   font: .8rem/1.4 "DejaVu Sans Mono", Menlo, Consolas, monospace; }
 .tip b { margin-right: 1em; color: var(--accent); }
+.tip mark, .loci .word.on, .loci .word:target { background: #ffd03c; color: #000; border-radius: 2px; }
+.loci .locus.placed .word:hover { text-decoration: underline; }
 .loci { background: var(--code); padding: .9rem 1rem; border-radius: 6px; overflow-x: auto;
   font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: .86em; line-height: 1.45; }
 .loci .locus { white-space: pre; width: max-content; min-width: 100%; }
@@ -2272,18 +2295,29 @@ SCRIPT = """
     let pinned = null;
 
     function unmark() {
-      for (const marked of document.querySelectorAll(".locus.on")) marked.classList.remove("on");
+      for (const marked of document.querySelectorAll(".locus.on, .word.on")) marked.classList.remove("on");
       tip.hidden = true;
     }
 
-    function mark(name) {
+    function withWord(text, wanted) {
+      let number = 0;
+      return text.split(/(<[^>]*>|[.,\\s]+)/).map((piece) => {
+        if (!piece || /^(<[^>]*>|[.,\\s]+)$/.test(piece)) return esc(piece);
+        number += 1;
+        return number === wanted ? "<mark>" + esc(piece) + "</mark>" : esc(piece);
+      }).join("");
+    }
+
+    function mark(name, word) {
       unmark();
       const line = document.getElementById(name);
       if (line) line.classList.add("on");
+      const written = word && document.getElementById(name + "." + word);
+      if (written) written.classList.add("on");
       const shape = scan.querySelector('.locus[data-locus="' + name + '"]');
       if (!shape) return null;
       shape.classList.add("on");
-      tip.innerHTML = "<b>" + esc(name) + "</b>" + esc(shape.dataset.text);
+      tip.innerHTML = "<b>" + esc(name) + "</b>" + withWord(shape.dataset.text, word);
       tip.hidden = false;
       const frame = scan.getBoundingClientRect();
       const at = shape.getBoundingClientRect();
@@ -2310,8 +2344,11 @@ SCRIPT = """
         const name = named(event);
         if (!name) return;
         event.stopPropagation();
-        pinned = pinned === name ? null : name;
-        const shape = mark(name);
+        const written = event.target.closest(".word");
+        const address = written ? written.id : name;
+        pinned = pinned === address ? null : address;
+        history.replaceState(null, "", pinned ? "#" + pinned : window.location.pathname + window.location.search);
+        const shape = mark(name, written && pinned ? Number(written.id.slice(name.length + 1)) : 0);
         if (shape && area !== scan) shape.scrollIntoView({ block: "center", behavior: "smooth" });
       });
     }
@@ -2319,6 +2356,25 @@ SCRIPT = """
       if (event.target.closest(".located > input, .located > label")) return;
       pinned = null;
       unmark();
+    });
+
+    function markAddressed() {
+      const address = decodeURIComponent(window.location.hash.slice(1));
+      const word = /^(.+\\.\\d+)\\.(\\d+)$/.exec(address);
+      const name = word && document.getElementById(word[1]) ? word[1] : address;
+      if (!scan.querySelector('.locus[data-locus="' + name + '"]')) return;
+      pinned = address;
+      mark(name, name === address ? 0 : Number(word[2])).scrollIntoView({ block: "center" });
+    }
+    window.addEventListener("hashchange", markAddressed);
+    window.addEventListener("load", markAddressed);
+    markAddressed();
+
+    const fullSize = document.getElementById("ui-full-size");
+    fullSize.addEventListener("change", () => {
+      const picture = scan.querySelector("img");
+      if (fullSize.checked) picture.src = picture.dataset.full;
+      if (pinned) markAddressed();
     });
   }
 
