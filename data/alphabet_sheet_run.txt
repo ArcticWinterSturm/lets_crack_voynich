@@ -1,0 +1,40 @@
+scale: 0.184 mm to a point of the scan, the same for every sign
+sign   samples  written  the samples in points of the scan
+o            3    25661  30x29 28x30 26x33
+a            3    14829  33x26 28x29 31x27
+y            3    17919  34x56 30x53 35x60
+d            3    13215  27x45 24x42 30x39
+l            3    10659  29x44 44x47 25x52
+r            3     7599  31x50 28x63 29x47
+s            3     2825  27x56 36x61 34x52
+i            3     2617  16x23 16x22 17x24
+n            3     6186  28x43 31x39 32x38
+m            3     1071  39x80 37x72 33x62
+e            3    20430  26x26 23x24 23x29
+q            3     5436  33x64 42x65 37x52
+g            3      154  40x62 34x61 32x59
+k            3    10197  39x65 42x61 45x62
+t            3     6084  55x70 56x63 67x67
+p            3     1465  56x62 36x53 52x64
+f            3      429  49x63 56x63 63x89
+ch           3    11094  54x28 53x29 55x29
+sh           3     4534  56x58 59x66 50x58
+ckh          3      898  81x59 78x67 91x54
+cth          3      923  79x59 87x55 78x58
+cph          2      211  98x66 78x90
+cfh          1       74  96x75
+ii           3     4398  34x25 30x28 40x23
+iii          3      184  52x28 47x29 52x45
+c            2      179  46x44 44x36
+h            1      278  19x20
+x            3       41  54x52 47x56 32x26
+v            3       15  41x30 42x39 46x34
+b            1       15  27x39
+j            1       14  34x42
+u            1        9  56x52
+z            1        9  65x52
+169          2        5  70x52 79x48
+170          2        5  86x45 39x36
+171          2        5  94x74 99x79
+172          2        6  55x58 55x50
+written: ../images/pismo/abeceda_k_tisku.pdf and .png

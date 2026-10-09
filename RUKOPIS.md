@@ -62,6 +62,10 @@ Znaků, které se běžně opakují, je asi dvacet až pětadvacet. Nepodobají 
 
 ![všechny znaky rukopisu a jejich písmena v přepisu](images/pismo/abeceda_uplna.png)
 
+Totéž k tisku na jednu stránku A4: [tabulka písma jako PDF](images/pismo/abeceda_k_tisku.pdf). U každého znaku stojí jeho písmeno, černá kresba (obtažená první ukázka, aby tabulka šla tisknout černobíle), dvě až tři ukázky ze skenů a kolikrát je znak v celém přepisu. Měřítko je v celé tabulce jedno, takže je vidět, jak jsou znaky proti sobě vysoké. Kresby bledých vzácných znaků (`cfh`, `b`, `u`, `z`) jsou hrubé; u nich platí ukázka vedle.
+
+![tabulka písma k tisku](images/pismo/abeceda_k_tisku.png)
+
 ### Kolikrát který znak v přepisu stojí
 
 Počítáno přes celý přepis (všechny druhy textu, u nejistých míst první čtení). Běh čárek je jeden znak: `ii` jsou dvě čárky, `iii` tři.
