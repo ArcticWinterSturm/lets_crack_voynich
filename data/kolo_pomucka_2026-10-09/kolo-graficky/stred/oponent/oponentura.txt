@@ -1,0 +1,88 @@
+# Oponentura směru „střed jako sešívání“ (druhé kolo)
+
+Z pěti kandidátů přežil jeden, a jen zúžený: **K4**. Tři oblouky středu ze čtyř stojí pod čtvrtým prstencem znak pod znakem, týmž znakem nebo jeho dvojčetem (`k` a `t`, `l` a `r`); dva těsně, třetí o půl znaku vedle. Sešívání dvou sousedů (K1, K2) drží na jediném místě: `otal` `daro` pod `otardaly`. K3 stojí na řádcích, u kterých je jiný znak než `d`. K5 je rozvržení, ne postup.
+
+Všechno jsem zopakovala vlastním kódem na virtuálním kole a na vlastních výřezech skenu (`v_*.jpg`), na pásech narovnaných ze skenu (`pas_*.jpg`) a na všech vrstvách kola pod sebou (`vrstvy_*.jpg`). Čtení položek, na kterých kandidáti stojí, na skenu drží: `otal` (jasné `l`), `daro` (jasné `r`, na konci `o`), `otardaly`, `okeey`, `daram`, `otodaram`, `rkedam`, `otodal`, `olkeedal`, `dal`, `karody`. Slabé je jen čtení `arkaldy`.
+
+## K1. Sešij dva sousedy u hranice a přepiš dvojčaty: nepřežil
+
+- **Stojí věci tam, kde říká?** Ano: `otal` `daro` pod středem oblouku `otardaly`, `okeey` `daram` a `o` `rkedam` zrcadlově proti obloukům `otodaram` a `olkeedal`. „U hranice čtvrtin“ ale platí jen u dvou dvojic ze čtyř. `otal` `daro` stojí 15° až 37° před hranicí a je mezi nimi a hranicí ještě `v`. `dal` `karody` stojí uprostřed třetí čtvrtiny (177° až 192°) a `arkaldy` (327°) není nad nimi ani naproti.
+- **Dopředu, prstem.** U osmi hranic (první a třetí prstenec) jsem vzala dvojici před hranicí, přes ni a za ní, sešila ji a slila dvojčata stejně jako hledající. Nápis do jednoho znaku dají **2 dvojice z 24** (`o` + `rkedam`, `okeey` + `daram`). Hledající šel obráceně: ke každému nápisu našel nejbližší dvojici na celém kole.
+- **Přeházené kolo** (200 kol, položky rozdané znovu uvnitř svého prstence). Dvojici sousedů do jednoho znaku od nápisu, která stojí pod ním nebo zrcadlově naproti, mají na skutečném kole **3 nápisy**, na přeházených obvykle žádný (tři dalo 0 až 1 kolo z 200). To náhoda nedává. Jenže:
+  - Stojí to na slití, které bylo zvoleno podle těch případů (`e`, `ee` a `o` jeden znak; `l` a `r` jeden znak). Bez slití jsou ty tři dvojice o 3, 4 a 3 znaky vedle. Se slitím, jaké projekt používá jinde (`k`/`t`, `p`/`f`, počet `e`), nestojí do jednoho znaku nic a do dvou znaků 3 nápisy; tolik dá 16 přeházených kol z 200.
+  - Totéž dají samotná slova, bez sešívání: slovo do dvou znaků od nápisu (se slitím projektu), pod ním nebo naproti, mají 4 nápisy z 9 (`otodal` pod `olkeedal`, `qokar` na paprsku pod `ocfhor` i `okear`, `otey` naproti `okeely`); přeházená kola obvykle 1 a čtyři nedalo žádné z 200.
+  - Oba nápisy „naproti“ mají těsnější vysvětlení přímo nad sebou, ve čtvrtém prstenci (K4). Vlastní doklad sešívání je tak jen `otardaly`.
+- **Dá se tím dešifrovat?** Ne. Krok 3 neříká, která dvojčata se mění, a u každého nápisu jsou jiná: `otal daro` → výměna `l` a `r`, `o` → `y`; `okeey daram` → `k` → `t`, `ee` → `o`, `y` pryč; `o rkedam` → `r` → `l`, `e` → `ee`, `m` → `l`. Z dvojice nejde říct, co vyjde, a ze slova nejde říct, z čeho je.
+- **Na listu (T1).** Doslovný slepenec dvou sousedů kola je mezi 233 různými slovy listu jeden: `shofol` = `sh` + `ofol` (řádek 67). Přeházená kola dají obvykle taky jeden.
+- **Co zbylo.** Nápisy středu se podobají tomu, co stojí na jejich paprsku nebo zrcadlově naproti; to kontrolou prošlo, ale sešívání k tomu není potřeba. A rodina `kedar` / `daram` / `otodal` stojí u obou protilehlých hranic 1|2 a 3|4 ve všech vrstvách ve stejných sloupcích: `vrstvy_hranice_3_4.jpg`, `vrstvy_hranice_1_2.jpg`.
+
+## K2. Prohoď `l` a `r` mezi dvěma sešitými slovy: nepřežil
+
+- **Dvě položky, ne víc než dvě, a druhá je slabá.**
+- **Všechny dvojice toho tvaru.** Sousedů „první má `l`, druhé `r`“ je na kole 4. Po výměně: `otal daro` → `otardalo`, od `otardaly` 1 znak; `dal karody` → `darkalody`, od `arkaldy` 2 znaky (vypadne `d` a `o`); `ofol sar` 4 znaky od čehokoli; `lkeeol dkedar` 6. V opačném pořadí (`r`, pak `l`) jsou další 4 dvojice a žádná nikam nevede. Sedí tedy u 1 z 8 přesně, u 2 z 8 s vypouštěním.
+- **Přeházené kolo** (200 kol, bez jakéhokoli slití, jen výměna jednoho `l` za jedno `r`). Aspoň jeden nápis do jednoho znaku: 10 kol z 200. Dva nápisy do dvou znaků jako na skutečném kole: 1 kolo z 200.
+- **Stojí na jednom znaku?** Druhý případ ano. `arkaldy` má druhý znak drobný a bledý (`v_arkaldy_a.jpg`) a čtvrtý vede přepis jako `a` nebo `o`. A nestojí nad svou dvojicí ani naproti ní.
+- **První případ na skenu drží celý.** `otal` má jasné `l`, `daro` jasné `r`, oblouk má `r` a `l` v opačném pořadí, a spoj `r|d` oblouku stojí do stupně nad mezerou `otal|daro` (`v_otardaly_sektor.jpg`, `v_l_nebo_r_1.jpg`, `v_l_nebo_r_2.jpg`).
+- **Na listu:** 0 z 1 (hledající, `chxar daly`).
+- **Co zbylo.** Jedno místo, přesné: `otal` + `daro` s prohozeným `l` a `r` a s `y` za `o` je `otardaly`, a stojí to nad sebou. Přeházené kolo dá dvojici, která dá některý nápis celý, asi v jednom případě z deseti až dvaceti.
+
+## K3. Kříž na `d`: nepřežil
+
+- **Řádky, o které se opírá, mají jiný znak.** Znak `d` stojí u řádků 55, 61, 67 a 81 (na skenu ověřeno u 55, 61 a 67: `v_f66r_a.jpg`, `v_f66r_b.jpg`). `qokar` je v řádku 54 se znakem `y`, `qopchy qoty` v řádku 60 se znakem `air`, `dairal` v řádku 68 se znakem `s`. Po řádcích: slovo kola na paprsku `d` má **1 řádek ze 4** se znakem `d` (řádek 61, `dal`) a 7 řádků z 28 s jiným znakem. Stejný podíl.
+- **Po blocích** (jak to bral hledající) mají slovo na paprsku `d` 3 bloky ze 4 se znakem `d` a 4 z 11 ostatních. Když se `d` rozdá čtyřem slovům sloupce jinak, vyjdou tři a víc asi v jednom případě ze čtyř.
+- **„Všechna čtyři ramena míří na `d`“ neplatí ze středu kola.** Na `d` míří 2 paprsky ze 4 (`aralarar`, `ocfhor okear`). `okeely` míří na hranici čtvrtin, `d` je o dvě místa dál; `arkaldy` mezi `r` a `v`. Všechny čtyři se na `d` sejdou jen z bodu 40 bodů mimo střed, a to je konstrukce, která už na stránce stojí i s výhradou.
+- **Čtyři slova, čtyři druhy dokladu:** `raral` je kus nápisu pozpátku, `ykeol` přesmyčka jiného nápisu, `qor` má slovo v sousedním řádku, `qotesy` má `dairal` v sousedním řádku. Takhle se „4 ze 4“ najde skoro vždy.
+- **Je to adresa, ne převod,** a polovina je H4 ze stránky (říká to i hledající).
+- **Co zbylo.** `raral` jako začátek `aralarar` pozpátku a `ykeol` jako přesmyčka `okeely`, obě slova se znakem `d`; jiné slovo sloupce se žádnému paprsku nepodobá (2 z 2 podobných mají `d`; náhodou asi jednou z osmnácti; už na stránce). A řádek 67, který znak `d` opravdu má a je první v odstavci: `cfhol`, `shofol`, `qokaldy`, `ytarody` jsou čtyři slova z devíti blízká vzácným slovům kola (`ocfhor`, `sh` `ofol`, `arkaldy`, `karody`). Jeden řádek.
+
+## K4. Oblouk je úsek čtvrtého prstence zabalený do slova: přežil, zúžený
+
+Hledající ho dal jako „jedno místo“. Na skenu toho drží víc, než napsal, ale jinak, než napsal.
+
+- **Polohy změřené z inkoustu** (`ink_profile_run.txt`, obrázek `obr_rejstrik_stred_prstenec4.jpg`):
+  - `otodaram`: všechny 4 souhlásky stojí do půldruhého stupně pod 4 znaky čtvrtého prstence: `t` pod `k`, `d` pod `x`, `r` pod `l`, `m` pod háčkem. Samohlásky padnou do mezer.
+  - `olkeedal`: pod slovem `otodal` písmeno pod písmenem, do půldruhého stupně: `k` pod `t`, `ee` pod `o`, `d` pod `d`, `a` pod `a`, `l` pod `l`.
+  - `oparairdly`: `r` u háčku, `d` u `d`, `y` u `y`, ale o půl znaku (asi dva stupně) vedle; `l` čtvrtého prstence má pod sebou `p`.
+  - `otardaly`: nic (ten sedí na třetí prstenec, K2).
+  - Tedy **3 oblouky ze 4**; u čtyř paprsků se to zkoušet nedá.
+- **Otáčení** (střed otáčen proti čtvrtému prstenci po půl stupni, 720 poloh; počítají se souhlásky oblouků, které stojí do 1,5° / 2° / 2,5° od téhož znaku nebo dvojčete: vysoké znaky spolu, `l`, `r` a háček spolu). Nakreslená poloha **6 / 7 / 8**, nejlepší jiná 5 / 6 / 6, obvykle 1 až 2. Nakreslená poloha je nejlepší, o jednu až dvě shody.
+- **Jen týž znak, bez dvojčat:** 3 / 3 / 4 proti 3 / 4 / 4. Tady nakreslená poloha nevyčnívá.
+- **Přeházené položky čtvrtého prstence** (300 kol, střed jak je): s dvojčaty tolik co skutečné 0, 1 a 2 kola; jen týž znak 9, 31 a 4 kola.
+- **Proti třetímu prstenci a proti řadě** střed takhle srovnaný není (měřeno hruběji). `otodaram` má `d` a `r` do dvou stupňů i pod `d` a `r` řady.
+- **Co nepřežilo:** tabulka „znak → slabika“. Háček dá jednou `m`, jednou `r`; samotné `l` dá jednou `r`, podruhé má pod sebou `p`; `x` dá `d`; `t` dá `k` ve slově a `p` v pořadí. Funkce to není. Pořadí znaků ale sedí i u `oparairdly`: `t l` háček `d y` proti `op ar air d (l) y`.
+- **Mimo kolo nic.** T2: značka nebo její dvojče jako první souhláska slova za ní u 2 až 3 položek z 20 (`k` → `eeety`, `l o` → `lkeeol`, a `x` → `deeodal`, když se `x` bere za `d`). Použít to na text by znamenalo převod přes čtvrtý prstenec znak po znaku, a ten už nevyšel.
+- **Meze.** Dvojčata `k`/`t` a `l`/`r` jsem brala podle toho, co hledající viděl u `otodaram`; bez nich vztah není vidět. Náskok nakreslené polohy je malý. Moje první verze kontroly (znaky v oblouku rozložené rovnoměrně) dala 8 proti 5 a přeháněla; výpisy `k4_turn_run.txt`, `k4_turn_tail_run.txt` a `register_layers_run.txt` jsou z ní.
+- **Co zbylo, a je to nejvíc z celého směru.** Střed je nakreslený proti čtvrtému prstenci, ne proti jiné vrstvě: oblouk opakuje to, co stojí hned nad ním, týmž znakem nebo dvojčetem. U protilehlých hranic je to obráceně: u 1|2 stojí `k` nad `t`, u 3|4 `t` nad `k`. Jestli se něčím otáčí, střed a čtvrtý prstenec jdou spolu.
+
+## K5. Čára čtvrtiny odřízne krajní znak slova: nepřežil
+
+- **Není to postup,** neříká, co se má udělat (píše to i hledající).
+- **Podmínka nic neváží.** „Čára na prvním znaku nebo na posledních dvou“ splní 63 % položek, které čára kříží, ať leží kdekoli (hranice posouvané po půl stupni). 10 z 12 je v tom.
+- **Položky nejsou odříznuté, končí tam.** 8 z těch 10 začíná nebo končí v mezeře mezi `172` a `o` nebo do půl stupně od ní; čára je střed té mezery.
+- **Co zbylo.** Slabý rys rozvržení: slovo prvního nebo třetího prstence začíná nebo končí do 1,5° od hranice u 6 míst z 8; hranice posunuté jinam dají obvykle 3 a šest nebo víc u 20 posunů ze 179. A čtvrtý prstenec končí tři čtvrtiny znakem `l`, čtvrtou `l` `o`.
+
+## Chyby (kód, čtení, počítání)
+
+1. K3 bere řádky 54, 60 a 68 jako doklad pro znak `d`; ty řádky mají znaky `y`, `air` a `s`.
+2. K3: ze středu kola míří na `d` dva paprsky ze čtyř, ne všechny.
+3. K1: „u hranice čtvrtin“ platí u dvou dvojic ze čtyř; `arkaldy` nestojí nad svou dvojicí ani naproti.
+4. K1: vzdálenosti 0, 1, 1, 2 stojí na slití `e`/`ee`/`o` a `l`/`r`, zvoleném podle těch případů. Bez něj 3, 4, 3 a 4.
+5. Ve skriptech jsou dvě různá „slití dvojčat“: `twin_rank.py` (`t`, `p`, `f` → `k`; běh `e` → `o`) a `trials.py` (`t` → `k`, `f` → `p`, `ee` → `e`, `e` před `d` → `o`). „4 z 15 slov sloupce“ a „4 z 9 nápisů“ nejsou měřené týmž pravidlem.
+6. K4: polohy bral okem. Z inkoustu stojí `otodaram` a `olkeedal` těsně, `oparairdly` o půl znaku vedle; `olkeedal` nad `otodal` patří k témuž vztahu a v K4 ho nepočítal.
+7. K5: 8 z 10 „odříznutých“ položek končí nebo začíná v mezeře, kterou čára půlí, nebo těsně u ní; podmínku splní 63 % položek u kterékoli čáry.
+8. Zadání směru: „každý z osmi nápisů je v knize jen jednou“ neplatí pro `olkeedal` (ještě f77v.3) a `okear` (osmkrát jinde); `okeedal`, `qokeedal`, `ykeedal` jsou běžné tvary.
+9. Čtení: `arkaldy` má druhý znak drobný a bledý a čtvrtý `a`/`o`. Poslední znak `otodaram` vede přepis jako `g`/`m`; tvarem je to týž znak jako poslední znak `daram`, čtení `m` drží. Poslední znaky `otodal` a `olkeedal` jsou bledé, ale velký oblouk jistého `r` nemají; čtení `l` drží.
+10. Chyba v kódu, která by měnila jeho počty, tam není; vzdálenosti z `twin_rank_run.txt` mi vyšly stejně.
+
+## Soubory
+
+Složka `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/stred/oponent/`.
+
+- Obrázek: `obr_rejstrik_stred_prstenec4.jpg` (K4: tři oblouky narovnané pod čtvrtým prstencem, se čtením a rámečky).
+- Vrstvy kola pod sebou: `vrstvy_hranice_3_4.jpg`, `vrstvy_hranice_1_2.jpg`. Pásy oblouk a čtvrtý prstenec: `pas_otodaram.jpg`, `pas_oparairdly.jpg`, `pas_olkeedal.jpg`, `pas_otardaly.jpg`.
+- Výřezy skenu: `v_*.jpg` (nápisy, dvojice, sektory s paprsky po pěti stupních, list f66r, arch `v_l_nebo_r_*.jpg`).
+- K1: `k1_control.py`, `k1_control_run.txt`, `k1_robust.py`, `k1_robust_run.txt`, `sewn_literal.py`, `sewn_literal_run.txt`.
+- K1 dopředu a K2: `k2_forward.py`, `k2_forward_run.txt`.
+- K4: `ink_profile.py`, `ink_profile_run.txt`, `k4_turn_measured.py`, `k4_turn_measured_run.txt`, `k4_shuffle_measured_run.txt`; první, přehánějící verze `k4_turn.py`, `k4_turn_tail.py`, `register_layers.py` s výpisy, a `k4_own_spans_run.txt`, kde se to ukázalo.
+- K5: `k5_shift.py`, `k5_shift_run.txt`.
+- Kolo, jak ho čte virtuální kolo: `dump_wheel.py`, `dump_wheel_run.txt`. Výřezy a pásy: `cut.py`, `strips.py`, `stack.py`, `figure_register.py`.

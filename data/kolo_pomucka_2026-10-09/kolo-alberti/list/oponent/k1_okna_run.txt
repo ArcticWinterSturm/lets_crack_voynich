@@ -1,0 +1,59 @@
+ring 4 as read: o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y dar teodar otodal sheky oteeody x s l
+
+== windows, the reading as it stands (the doubted hook counts as r) ==
+  rary    pieces r ar y     window 4  TIGHT ar o r? y
+  sals    pieces s l s      window 2  TIGHT l s
+  qor     pieces o r        window 2  TIGHT o r?
+  dary    pieces dar y      window 2  TIGHT y dar
+  ykeol   pieces y k o l    window 9        y l k x l r 171 ar o
+  saly    pieces s l y      window 3  TIGHT s y l
+  salf    pieces s l f      window 4  TIGHT f s y l
+  fary    pieces f ar y     window 10       f s y l k x l r 171 ar
+  qotesy  pieces o t s y    window 6        o r? y t l s
+  ykaly   pieces y k l y    window 3  TIGHT y l k
+  doly    pieces d o l y    window 7        o r? y t l s d
+  saiin   pieces s aiin     window 6        aiin d 170 c f s
+  qokal   pieces o k l      window 7        k x l r 171 ar o
+  qolsa   pieces o l s      window 3  TIGHT s l o
+  raral   pieces r ar l     window 4  TIGHT l r 171 ar
+
+== the same count under other readings; beside it the ring in a random order ==
+  as read (hook at 104-108 = r)          tight  9 of 15 (rary sals qor dary saly salf ykaly qolsa raral); three pieces 6 of 8
+                                         random order, 300 times: from 0 to 8, middle 4; as many or more 0 times; three pieces middle 2, most 5, as many or more 0 times
+  hook at 104-108 is not r               tight  7 of 15 (sals dary saly salf ykaly qolsa raral); three pieces 5 of 8
+                                         random order, 300 times: from 0 to 9, middle 4; as many or more 12 times; three pieces middle 1, most 5, as many or more 1 times
+  all six hooks read r                   tight  5 of 15 (rary qor dary ykaly raral); three pieces 3 of 8
+                                         random order, 300 times: from 0 to 6, middle 2; as many or more 8 times; three pieces middle 1, most 3, as many or more 12 times
+  all six hooks read s                   tight  8 of 15 (sals dary saly salf qotesy ykaly saiin qolsa); three pieces 4 of 8
+                                         random order, 300 times: from 0 to 8, middle 4; as many or more 2 times; three pieces middle 2, most 5, as many or more 22 times
+  five hooks one sign r, 106 its own     tight  4 of 15 (qor dary ykaly raral); three pieces 2 of 8
+                                         random order, 300 times: from 0 to 5, middle 2; as many or more 28 times; three pieces middle 1, most 3, as many or more 63 times
+  five hooks one sign s, 106 its own     tight  7 of 15 (sals dary saly salf ykaly saiin qolsa); three pieces 4 of 8
+                                         random order, 300 times: from 0 to 9, middle 3; as many or more 12 times; three pieces middle 2, most 5, as many or more 13 times
+  dary cut d + ar + y like rary, fary    tight  8 of 15 (rary sals qor saly salf ykaly qolsa raral); three pieces 6 of 9
+                                         random order, 300 times: from 0 to 9, middle 4; as many or more 6 times; three pieces middle 2, most 6, as many or more 1 times
+  no item of slack (window = pieces)     tight  6 of 15 (sals qor dary saly ykaly qolsa); three pieces 3 of 8
+                                         random order, 300 times: from 0 to 6, middle 2; as many or more 3 times; three pieces middle 1, most 3, as many or more 4 times
+
+== signs beside the words ==
+  rary    window 4  letter of the word: y      other item of the window: o    over it in the row: -     neither: -
+  sals    window 2  letter of the word: s      other item of the window: -    over it in the row: -     neither: sh
+  qor     window 2  letter of the word: o      other item of the window: -    over it in the row: -     neither: y d
+  dary    window 2  letter of the word: -      other item of the window: -    over it in the row: -     neither: f 169
+  ykeol   window 9  letter of the word: -      other item of the window: x    over it in the row: d     neither: air
+  saly    window 3  letter of the word: y      other item of the window: -    over it in the row: -     neither: sh
+  salf    window 4  letter of the word: f f    other item of the window: -    over it in the row: -     neither: -
+  fary    window 10 letter of the word: y      other item of the window: -    over it in the row: o     neither: -
+  qotesy  window 6  letter of the word: s      other item of the window: -    over it in the row: -     neither: d f
+  ykaly   window 3  letter of the word: -      other item of the window: -    over it in the row: c     neither: 172
+  doly    window 7  letter of the word: -      other item of the window: t    over it in the row: -     neither: x
+  saiin   window 6  letter of the word: -      other item of the window: -    over it in the row: -     neither: o 172 l
+  qokal   window 7  letter of the word: -      other item of the window: r    over it in the row: -     neither: t
+  qolsa   window 3  letter of the word: o      other item of the window: -    over it in the row: -     neither: x p
+  raral   window 4  letter of the word: -      other item of the window: -    over it in the row: -     neither: d
+  all words: letter of the word 9, other item of the window 4, over it 3, neither 18
+  tight windows only: other item 1, over it 1
+  groups of signs dealt anew among the words, 300 times:
+    signs that are not a letter of the word, in the window or over it: real 7; dealt from 2 to 14, middle 7; as many or more 189 times
+    the same in tight windows only: real 2; dealt from 0 to 7, middle 2; as many or more 236 times
+    signs that are a letter of the word: real 9; dealt from 2 to 12, middle 7; as many or more 60 times

@@ -24,11 +24,11 @@ def at(angle: float, radius: float) -> tuple[float, float]:
     return CENTRE[0] + radius * math.sin(turn), CENTRE[1] - radius * math.cos(turn)
 
 
-def upright(scan: Image.Image, angle: float, radius: float, half_width: float, half_height: float, zoom: float = 3.0, flip: bool = False) -> Image.Image:
+def upright(scan: Image.Image, angle: float, radius: float, half_width: float, half_height: float, zoom: float = 3.0, flip: bool = False, extra: float = 0.0) -> Image.Image:
     x, y = at(angle, radius)
     side = int(math.hypot(half_width, half_height)) + 6
     box = scan.crop((int(x - side), int(y - side), int(x + side), int(y + side)))
-    level = box.rotate(angle + (180 if flip else 0), resample=Image.BICUBIC, expand=False)
+    level = box.rotate(angle + (180 if flip else 0) + extra, resample=Image.BICUBIC, expand=False)
     cut = level.crop((int(side - half_width), int(side - half_height), int(side + half_width), int(side + half_height)))
     return cut.resize((int(cut.width * zoom), int(cut.height * zoom)), Image.LANCZOS)
 
@@ -61,10 +61,11 @@ def ticked(cut: Image.Image, angle: float, radius: float, half_width: float, hal
 def main() -> None:
     name, angle, radius, half_width, half_height = sys.argv[1], *(float(given) for given in sys.argv[2:6])
     rest = sys.argv[6:]
-    zoom = float(rest[0]) if rest and rest[0] not in ("flip", "ticks") else 3.0
+    zoom = float(rest[0]) if rest and rest[0] not in ("flip", "ticks", "ray", "yar") else 3.0
     flip = "flip" in rest
+    extra = -90.0 if "ray" in rest else 90.0 if "yar" in rest else 0.0
     scan = Image.open(SCAN).convert("RGB")
-    cut = upright(scan, angle, radius, half_width, half_height, zoom, flip)
+    cut = upright(scan, angle, radius, half_width, half_height, zoom, flip, extra)
     if "ticks" in rest:
         cut = ticked(cut, angle, radius, half_width, half_height, zoom, flip)
     cut.save(HERE / f"{name}.jpg", quality=92)

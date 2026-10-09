@@ -1,0 +1,78 @@
+# Oponentura směru „reálná slova dovnitř“ (latina), 9. 10. 2026
+
+**Jednou větou:** nepřežil žádný ze šesti kandidátů. Pět variant shodil už hledající a jeho počty sedí. Šev přes střed, jediné místo, které nabízel, není čára přes střed (od `y` pod `171` končí čára 61,5° od `qokar`), ze šesti dvojic švu ze zadání rozliší kroky jediná, a na všech švech listu f66r je krok „táž čtvrtina“ stejně dobrý jako „naproti“ (149 proti 145 ze 191).
+
+Všechno jsem počítala vlastním kódem nad virtuálním kolem (`opwheel.py`, vlastní tabulka 17 × 4, „pod znakem“ řečeno třemi způsoby), ne opsáním výpisů. Do repozitáře ani do složky hledajícího jsem nezapsala nic.
+
+## Co sedí
+
+- **Čtení kola pod `171`** mám stejné: čtvrtý prstenec `s` (1. a 4. čtvrtina), `y` (2.), `l` (4.); třetí prstenec `l` (1.), `sh` (3.); první prstenec `r` (3.), `o` a `k` (4.).
+- **Všechny počty „k z n“ hledajícího vyšly stejně:** šev 8 z 9 proti 6, 6 a 5 (i s rukou 1), se značkami 13 z 15 proti 10, 11, 10; sloupce f66r 12 ze 14 a f49v 7 ze 14; pokrytí sady variantami (2, 5, 3, 6 z 15; 20, 4, 6, 20 z 20; 32, 59, 35, 63 z 294).
+- **Příklady `aqua`** u variant 1, 2, 4 a 5 jsem prošla rukou na své tabulce a sedí znak po znaku.
+
+## Šev přes střed: nepřežil
+
+Kroky kandidáta: poslední znak slova najdi pod `171`, jdi do čtvrtiny naproti, další slovo začni tím, čím tam začíná některá položka.
+
+**1. `y` → `q` není čára přes střed.** Čára od `y` (113,0°) přes střed končí na 293,0°, na `sher` prvního prstence a na zobáčku třetího. `qokar` leží na 222° až 231°, tedy 61,5° vedle (11,6 místa řady; čtvrtina má sedmnáct). Blíž je mu bod o čtvrt kola dál od `y` (19,3°). „Naproti“ tu platí jen jako jméno čtvrtiny. Na obrázku hledajícího (`../b2_sev_pres_stred.jpg`) je to vidět: modrá čára od `y` končí vlevo nahoře, zelené `qokar` je vlevo dole. Jediné `q` a jediné `ch` kola taky proti sobě nestojí: mezi středy `qokar` a `chedaiin` je 115,7°, ne 180°.
+
+**2. Z dvojic, které kroky rozlišují, vede doslova přes střed jen `l` → `ch`.** Čára od `l` čtvrté čtvrtiny (286,1°) padne na 106,1°, dovnitř `chedaiin`; od háčku vedle něj (`s`, 282,0°) těsně před jeho začátek. Když se krok vezme doslova (co paprsek naproti znaku na prstencích 1, 3 a 4 opravdu kříží), dá „naproti“ 4 z 12, vlastní paprsek znaku taky 4 a čtvrt kola dál 5.
+
+**3. Ze šesti dvojic zadání rozliší kroky jediná.** `s` → `a` sedí při každém kroku (položka na `a` je v každé čtvrtině) a `n` pod `171` nestojí. Se značkami prstenců 1 a 3 přibude `r` → `a`, které taky sedí vždy, a `o` → `l`, které nesedí jen při kroku zpět. Zbývá `y` → `q`. Náskok „naproti“ (8 proti 6 z 9) dělají tři dvojice: `y` → `q`, `l` → `ch`, `s` → `ch`. Poslední dvě jsou táž věc (`l` a `s` stojí pod `171` čtvrté čtvrtiny vedle sebe a `chedaiin` je naproti) a šev to není: `ch` je třetí nejčastější začátek slova vůbec, takže stojí mezi třemi nejčastějšími skoro po každém konci (po `-s` je ho míň než jinde, 11 % proti 16 %). Proti začátkům, které po tom konci opravdu přibývají (výpis směru „sev“), dá „naproti“ 8 z 12, „táž čtvrtina“ 8 a „předchozí“ 9; pro ruku 1 je to 7 z 10 proti 7, 8 a 6.
+
+**4. Přes všechny švy listu f66r pravidlo nevede.** Hledající ukázal řádek 5 (`qokeeody qokeody qokeody qokar …`: po `-y` čtyřikrát `q`, ani jednou `ch`). Hned řádek 3 je obráceně: `ykshedy chady cthdy qokees cheeo …`, po `-y` čtyřikrát `ch` a jednou `q`. List má 262 švů (slova dělená i na nejistých mezerách, stejně jako u hledajícího); po `-s`, `-y`, `-l` jich je 191 a začátek dalšího slova začíná některou položku dosažené čtvrtiny u 145 („naproti“), 149 („táž čtvrtina“), 106 a 106. Po `-y` (144 švů) jde `q` 30krát a `ch` 27krát: „naproti“ chytí `q` a mine `ch`, „táž čtvrtina“ naopak, protože `chedaiin` stojí na paprsku `y`. Jeden krok obojí dát neumí. Se všemi znaky pod `171` (i `r`, `o`): 180 proti 182 z 238.
+
+**5. Znak před řádkem (vlastnost c) táhne `y` na druhou stranu.** Před `ch` se na začátku řádku píše nejčastěji `y`; to je táž čtvrtina a týž paprsek, ne naproti. Na sloupcích znaků krok „naproti“ nevede ani tak: f66r 12 ze 14, ale „další čtvrtina“ 13 (hledající 12; rozdíl je `l` třetího prstence); f49v 7 ze 14, „táž čtvrtina“ 10.
+
+**6. Přeházená kola.** Skutečné kolo: „naproti“ 8 z 9, nejlepší jiný krok 6. Čtvrtý prstenec, jak je, a slova prstenců 1 a 3 rozdaná znovu mezi jejich místa: některý krok vyhraje stejně jasně u 7 kol ze 40 (v pěti dalších bězích 12, 8, 14, 10, 6) a `q` po `y` i `ch` po `l` jedním krokem dá 13 kol ze 40. Když se rozdá i čtvrtý prstenec, jsou to 2 ze 40 (dál 1, 0, 3, 2, 3), ale to je tím, že pod `171` pak obvykle nestojí čtyři psané znaky (počítá se 6 dvojic místo 9). Zvláštní je tedy hlouček znaků pod `171`, a ten je nález pokusu 7, ne tohoto kandidáta; co kandidát přidal (`qokar` a `chedaiin`), vyjde zhruba na každém čtvrtém kole.
+
+**7. Volba v kódu, která pomohla.** Skript bere `l` jen ze čtvrtého prstence (4. čtvrtina) a `l` třetího prstence pod `171` první čtvrtiny vynechá. S ním dá „další čtvrtina“ 12 z 15 proti 13 (hledající uvádí 11 proti 13).
+
+**8. Čtení znaku.** Kandidát stojí na `y` pod `171` druhé čtvrtiny (přepis `[a:?]`). Vyřízla jsem ho vedle všech `y` a `a` kola (`op_y_pod_171.jpg`, `op_pod_171_pasy.jpg`): má smyčku a ocas dolů doleva jako ostatních osm samostatných `y`, ne dva krátké tahy `a`. Čtení `y` drží, tudy kandidát nepadá. Háčky pod `171` první a čtvrté čtvrtiny jsou týž tvar jako `r` na 321° a 67° (`op_s_l_pod_171.jpg`, známo); počet se tím nemění, po `-r` jsou tři nejčastější začátky stejné.
+
+**9. Není to postup.** Třetí krok vybírá z osmi až jedenácti psaných začátků, které v jedné čtvrtině stojí, takže písaři neřekne, co napsat, a zpět se z něj nedá číst nic. `s` i `l` stojí pod `171` ve dvou čtvrtinách, `n`, `d` a `m` tam nestojí vůbec. Jiné místo řady jako index zkusit nejde: pod žádným jiným nemá čtvrtý prstenec víc než dva znaky, kterými slova končí.
+
+**10. Totéž co dřív?** Zčásti. Stojí na hypotéze pokusu 7 („znak pod `171` říká čtvrtinu“), kterou oponenti hlavní relace nechali bez opory, a na kroku pokusu 13; už oni napsali, že čára od `y` přes střed končí na `sher` a zobáčku.
+
+**Co zbylo (materiál):**
+
+- **`chedaiin`, jediné slovo kola na `ch`, je se znaky pod `171` spojené dvěma doslovnými čarami:** `y` čtvrtého prstence stojí na jeho paprsku a čára přes střed od `l` (a háčku vedle) ze čtvrté čtvrtiny končí v něm.
+- **`qokar` žádnou takovou čáru nemá.** Stojí pod `l d r` řady na začátku čtvrté čtvrtiny, 19° od bodu čtvrt kola za `y`.
+- **Na listu jde po `-y` skoro stejně často `q` (30) jako `ch` (27).** Pravidlo po čtvrtinách dá vždy jen jedno z nich.
+
+## Varianta 3, rám a výplň: nepřežila
+
+- **Pravidlo nenapíše svůj druhý příklad.** „Znak prvního písmene dopředu, výplň, `o` a znak druhého“ dá z `o d` `okeeod`, ale z `l o` `lkeeo` (jeho vlastní funkce `wrapped` taky); `lkeeol` vyjde, jen když se značky otočí nebo zdvojí. Jako pravidlo (značky dovnitř, slovo ven) tedy sedí u 1 z 20 položek T2, ne u 2. Že jeden příklad sedí popředu a druhý pozpátku, je na stránce kola známé.
+- **„Tvar rámu má 35 slov z 294“ počítá i prázdnou výplň** (`dy`, `dar`, `kol`, `ar` …). Rám se skutečnou výplní (`ke`, `kee`, `keee`) mají na listu 2 slova z 294 (`okeey`, `lkeol`), v T1 1 z 15 (`ykeol`, a jeho znaky `x air d` nedají `y` ani `l`), v T2 3 z 20.
+- **Postup:** pět kroků prstem udělat jde, zpět se čte 80 až 127 písmen z 325 (jeho číslo, strop).
+- **Co zbylo:** dvě položky `o d okeeod` a `l o lkeeol`, jak je četl RemoteFox, i s tím, že se neřídí jedním pravidlem. `X` + `ke`/`kee` + `ol` je jinak běžná stavba slova knihy, ne věc kola.
+
+## Varianty 1, 2, 4 a 5: nepřežily (shodil je hledající, počty sedí)
+
+- **Počty pokrytí neříkají nic o kole.** Na třiceti kolech s položkami rozdanými znovu vyjdou všechny úplně stejně (30 z 30): závisejí jen na zásobě slov a znaků, ne na tom, kde co stojí.
+- **Varianta 1 (slabikář):** výstup jsou položky kola. Ze třetího prstence se zpět čte 7 buněk z 68 (hledající má 8, ale jedna z nich je buňka, pod kterou nestojí nic); když se bere jen to, co paprsek opravdu kříží, je to 13 buněk a pod 22 nestojí nic, takže ty slabiky nejdou napsat vůbec. Se třemi prstenci naráz 47 z 68 (čistým paprskem 62): to dělá poloha hranic položek, ne obsah, a jsou to tři slova za slabiku. Zbylo: `saly` a `saiin` jsou položky kola (známo).
+- **Varianta 2 (Alberti doslova):** výstup jsou řetězy znaků čtvrtého prstence, zpět 115 z 325 (strop: čtenář by musel znát i řez na položky). Zbylo: proč se nakreslený čtvrtý prstenec jako kotouč číst nedá (35 položek na 68 míst, `teodar` pod pěti místy, `l` pětkrát), a že `p`, nejčastější znak před odstavcem, na něm není.
+- **Varianta 4 (tělo a konec):** knižní vzhled je zděděný, jak hledající říká. Jeho „kniha zná 72 ze 110“ počítá i slova samotného kola (f57v je v přepisu): bez něj 63 ze 110 (u varianty 1 ze třetího prstence 18 z 27, ne 26). Zbylo: trojice `sals`, `saly`, `salf` (tělo `sal` a konec mezi znaky vedle slova). Poslední znak slova je mezi znaky vedle něj u 5 slov sloupce z 15 (`rary`, `sals`, `saly`, `salf`, `fary`; k `saly` počítám i `y` z řádku pod ním, bez něj 4); skupiny znaků rozdané mezi slova znovu dají obvykle 2 a pět jen jednou ze 40. Je to známé a patří směru „list“.
+- **Varianta 5 (prst bez točení):** zpět 8, 21 a 1 písmeno z 325. Zbylo pro pokus 11: písmeno jako celé slovo kola dá nejvýš tři desítky slov.
+
+## Chyby (kód, čtení kola, počítání)
+
+1. **Čtení kola:** `qokar` a `chedaiin` nestojí „proti sobě přes střed“ (115,7°) a čára od `y` pod `171` míjí `qokar` o 61,5°; poznámky to mají jako „o kus vedle“.
+2. **Počítání:** zásah se měří na třech nejčastějších začátcích, ne na švu; `l` → `ch` a `s` → `ch` šev nejsou a v dvojicích zadání nejsou.
+3. **Volba v `b2_sev_pres_stred.py` (`merged`):** `l` třetího prstence pod `171` první čtvrtiny vynecháno; s ním 12 proti 13 z 15, ne 11 proti 13.
+4. **Výběr příkladu:** řádek 5 listu je řádek s nejvíc `y` → `q` a bez `y` → `ch`; řádek 3 má poměr obrácený.
+5. **Varianta 3:** rám, jak je v kódu, píše `lkeeo` místo `lkeeol`; „T2: 2 z 20“ je podle pravidla 1 z 20. „35 z 294“ je s prázdnou výplní, se skutečnou 2 z 294. V poznámkách stojí pro T1 jednou 1 z 15 a v tabulce 3.
+6. **`vlastnosti.py`:** mezi „slova, která kniha zná“ patří i slova kola samého (72 → 63 ze 110; 26 → 18 z 27).
+7. **`znacky_nastaveni.py`:** pro položku (`172`) `daiin` bere první `daiin` třetího prstence (305,6°), ne to za `172` (242,2°). Počet 5 z 20 se nemění, čtvrtý prstenec `172` nemá.
+8. **`v1_slabikar.py`:** mezi buňky „čtené zpět samy“ počítá i jedinou buňku, pod kterou nestojí nic (`zo`): třetí prstenec 7 z 68, ne 8; čtvrtý 6, ne 7.
+9. **Poznámky:** „`u` po `q` se nepíše“ platí jen pro slabikář; varianty 2, 3 a 5 píšou `acua`.
+
+## Soubory (všechny v téhle složce)
+
+- `opwheel.py`: kolo jako tabulka, tři způsoby „pod znakem“, kola s položkami rozdanými znovu.
+- `op_dump.py`, `op_dump_run.txt`: všechny položky s úhly a tabulka 17 × 4.
+- `op_sev.py`, `op_sev_run.txt`; `op_sev2.py`, `op_sev2_run.txt`: šev přes střed (přepočet, doslovná čára, švy listu, sloupce, rozdaná kola, jiné místo řady jako index).
+- `op_varianty.py`, `op_varianty_run.txt`: pokrytí sady variantami, varianta 3 jako pravidlo, dvě kontroly kódu hledajícího.
+- `op_drobnosti.py`, `op_drobnosti_run.txt`: „kniha zná“ bez f57v, konce slov sloupce mezi znaky.
+- `op_v1_zpet_run.txt`: čtení zpět u slabikáře dvojím čtením „pod znakem“.
+- `op_cut_signs.py`, `op_y_pod_171.jpg`, `op_pod_171_pasy.jpg`, `op_s_l_pod_171.jpg`: výřezy ze skenu.

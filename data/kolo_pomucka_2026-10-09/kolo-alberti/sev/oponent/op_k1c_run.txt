@@ -1,0 +1,29 @@
+# f76r, seam of language B: 9 signs before lines
+  s   qokedy       s > q    0.2x  -
+  d   qoaiin       d > q    1.4x  +
+  q   qotedshedy   - > q          ?
+  s   chorshedy    s > ch   0.7x  -
+  o   dcheedy      o > d    1.6x  +
+  l   sheedy       l > sh   1.5x  +
+  k   soin         - > s          ?
+  r   cheo         r > ch   1.0x  =
+  s   oteey        s > o    1.0x  =
+  liked 3, avoided 2, chance 2, not said 2; signs dealt anew: 0 to 3, middle 1; at least 3: 8 of 400
+# f76r, seam of hand 2: 9 signs before lines
+  s   qokedy       s > q    0.2x  -
+  d   qoaiin       d > q    1.3x  +
+  q   qotedshedy   - > q          ?
+  s   chorshedy    s > ch   0.7x  =
+  o   dcheedy      o > d    1.6x  +
+  l   sheedy       l > sh   1.6x  +
+  k   soin         - > s          ?
+  r   cheo         r > ch   1.2x  =
+  s   oteey        s > o    1.0x  =
+  liked 3, avoided 1, chance 3, not said 2; signs dealt anew: 0 to 3, middle 1; at least 3: 19 of 400
+
+# the sign s before a line on the three leaves (the text: after -s the next word opens with a in 43 %)
+  after -s the next word opens with: a 43 % o 24 % ch 11 % sh 8 % q 4 % y 3 % s 1 %
+  f66r: s | ykshedy, s | sair
+  f76r: s | qokedy, s | chorshedy, s | oteey
+  f49v: s | qoteees
+  lines of language B opening with a: 9 of 2459

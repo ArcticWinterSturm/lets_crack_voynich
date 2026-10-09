@@ -1,0 +1,88 @@
+# A the sign as the end of a word before (seam) or as the first glyph of the same word written apart (inside)
+   1 y    pdaiin       seam  1.5x +   inside a word yp:  3.6x +  (41 words open so)
+   2 o    sair         seam  1.8x +   inside a word os:  1.0x =  (17 words open so)
+   3 s    ykshedy      seam  1.0x =   inside a word sy:  1.4x +  (10 words open so)
+   4 sh   shdy         seam       ?   inside a word shsh:  0.0x -  (1 words open so)
+   5 y    qokeeody     seam  1.7x +   inside a word yq:       ?  (2 words open so)
+   6 d    ykeeody      seam  2.9x +   inside a word dy:  7.1x +  (147 words open so)
+   7 o    dsheol       seam  1.6x +   inside a word od:  1.0x =  (123 words open so)
+   8 f    tocpheey     seam       ?   inside a word ft:  0.0x -  (0 words open so)
+   9 169  dsholdaiir   seam       ?   inside a word 169d:       ?  (0 words open so)
+  10 x    qo           seam       ?   inside a word xq:       ?  (0 words open so)
+  11 air  shor         seam  1.4x +   inside a word rsh:  2.9x +  (17 words open so)
+  12 d    qokchey      seam  1.4x +   inside a word dq:       ?  (0 words open so)
+  13 sh   ol           seam       ?   inside a word sho:  0.5x -  (226 words open so)
+  14 y    pchof        seam  1.5x +   inside a word yp:  3.6x +  (41 words open so)
+  15 f    dalcheeeky   seam       ?   inside a word fd:       ?  (2 words open so)
+  16 f    dor          seam       ?   inside a word fd:       ?  (2 words open so)
+  17 y    shor         seam  0.6x -   inside a word ysh:  3.9x +  (59 words open so)
+  18 d    psheody      seam       ?   inside a word dp:  0.0x -  (1 words open so)
+  19 s    sair         seam  0.8x =   inside a word ss:       ?  (0 words open so)
+  20 f    tosheo       seam       ?   inside a word ft:  0.0x -  (0 words open so)
+  21 c    todeeey      seam       ?   inside a word ct:       ?  (1 words open so)
+  22 172  saiir        seam       ?   inside a word 172s:       ?  (0 words open so)
+  23 x    sshedy       seam       ?   inside a word xs:       ?  (0 words open so)
+  24 o    ysheeod      seam  0.5x -   inside a word oy:  0.1x -  (6 words open so)
+  25 195  ydaiin       seam       ?   inside a word 195y:       ?  (0 words open so)
+  26 l    tcheo        seam  1.6x +   inside a word lt:  0.3x -  (32 words open so)
+  27 r    daiin        seam  0.3x -   inside a word rd:  0.0x -  (0 words open so)
+  28 t    qokey        seam       ?   inside a word tq:       ?  (0 words open so)
+  29 o    dor          seam  1.6x +   inside a word od:  1.0x =  (123 words open so)
+  30 x    sheol        seam       ?   inside a word xsh:       ?  (0 words open so)
+  31 p    daiin        seam       ?   inside a word pd:  1.4x +  (13 words open so)
+  32 d    lchey        seam  1.5x +   inside a word dl:  0.2x -  (25 words open so)
+  on the 17 lines whose sign ends words: inside +: 6, inside -: 5, inside =: 3, inside ?: 3, seam +: 11, seam -: 3, seam =: 2, seam ?: 1
+
+# B the items 'marks and a word' of the wheel (T2): last mark -> first glyph of the word
+  language B ring 3 (o d) okeeod     d > o    0.9x  =
+  language B ring 3 (l o) lkeeol     o > l    5.0x  +
+  language B ring 3 (yf) aros       - > a          ?
+  language B ring 3 (s y) chedaiin   y > ch   0.7x  =
+  language B ring 3 (k) eeety      - > e          ?
+  language B ring 3 (x) deeodal    - > d          ?
+  language B ring 3 (vo) tchor      o > t    1.3x  +
+  language B ring 3 (sh) kedar      - > k          ?
+  language B ring 3 (172) daiin      - > d          ?
+  language B ring 1 (v) saly       - > s          ?
+  language B ring 1 (vs ar) okees      r > o    1.2x  =
+  language B ring 1 (o d) soefchees  d > s    1.2x  =
+  language B ring 1 (l g) sos        - > s          ?
+  language B ring 1 (f o) rkedam     o > r    5.4x  +
+  language B ring 1 (sh) ofol       - > o          ?
+  language B ring 1 (s y) daiir      y > d    1.3x  +
+  language B ring 1 (a r) opaiin     r > o    1.2x  =
+  language B ring 1 (v r) okeey      r > o    1.2x  =
+  language B ring 1 (d o l) shkeal     l > sh   1.5x  +
+  language B ring 1 (o k) sher       - > sh         ?
+  language B: liked 5, avoided 0, chance 6, not said 9 (of 20); marks dealt anew: 0 to 7, middle 3; at least 5: 91 of 400
+  hand 1     ring 3 (o d) okeeod     d > o    1.0x  =
+  hand 1     ring 3 (l o) lkeeol     o > l          ?
+  hand 1     ring 3 (yf) aros       - > a          ?
+  hand 1     ring 3 (s y) chedaiin   y > ch   0.8x  =
+  hand 1     ring 3 (k) eeety      - > e          ?
+  hand 1     ring 3 (x) deeodal    - > d          ?
+  hand 1     ring 3 (vo) tchor      o > t    2.6x  +
+  hand 1     ring 3 (sh) kedar      - > k          ?
+  hand 1     ring 3 (172) daiin      - > d          ?
+  hand 1     ring 1 (v) saly       - > s          ?
+  hand 1     ring 1 (vs ar) okees      r > o    1.3x  =
+  hand 1     ring 1 (o d) soefchees  d > s    0.8x  =
+  hand 1     ring 1 (l g) sos        - > s          ?
+  hand 1     ring 1 (f o) rkedam     o > r   10.1x  +
+  hand 1     ring 1 (sh) ofol       - > o          ?
+  hand 1     ring 1 (s y) daiir      y > d    1.1x  =
+  hand 1     ring 1 (a r) opaiin     r > o    1.3x  =
+  hand 1     ring 1 (v r) okeey      r > o    1.3x  =
+  hand 1     ring 1 (d o l) shkeal     l > sh   1.1x  =
+  hand 1     ring 1 (o k) sher       - > sh         ?
+  hand 1: liked 2, avoided 0, chance 8, not said 10 (of 20); marks dealt anew: 0 to 5, middle 1; at least 2: 175 of 400
+
+# C the break of a line on f66r: last glyph of the line above -> first glyph (not across a paragraph)
+  liked 8, avoided 9, chance 9, not said 1 (of 27)
+
+# D do the first words of the lines of f66r carry the letter of the line (as first words do in the book)?
+  f66r: 7 of 32 first words have a letter taken off by the corpus: pdaiin[P:p] dsheol[L:d] psheody[P:p] saiir[L:s] sshedy[L:s] ydaiin[L:y] tcheo[L:t]
+  language B: 714 of 2478 first words of lines have one
+  language B, words inside a line: 0 of 20710
+  first glyphs of the 32 lines of f66r: d 7 s 4 y 4 sh 4 q 4 t 4 p 3 o 1 l 1
+  first glyphs of the other words of f66r (%): sh 18 ch 17 q 15 o 14 d 13 l 6 k 5 a 4 y 3 r 2

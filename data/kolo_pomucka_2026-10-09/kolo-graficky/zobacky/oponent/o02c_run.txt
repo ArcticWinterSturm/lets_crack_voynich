@@ -1,0 +1,4 @@
+real ring 3, first marks of groups (yf split): drawn 6, best 6 at turns [np.float64(0.0), np.float64(0.5), np.float64(62.5), np.float64(63.0), np.float64(108.5)]
+real ring 3, all mark signs (14): drawn 6, best 9 at turns [np.float64(62.5), np.float64(63.0)]; turns with 7 or more: [np.float64(62.5), np.float64(63.0), np.float64(63.5), np.float64(108.5)]
+dealt rings, best turn of each, first marks: {3: 20, 4: 140, 5: 121, 6: 16, 7: 3}; as good as the real best (6) or better: 19 of 300
+dealt rings, best turn of each, all mark signs: {5: 1, 6: 73, 7: 161, 8: 59, 9: 5, 10: 1}; as good as the real best (9) or better: 6 of 300

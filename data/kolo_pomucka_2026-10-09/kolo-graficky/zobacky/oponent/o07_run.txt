@@ -1,0 +1,41 @@
+drawn start: daiin otey ofchey shes okeeod lkeeol dkedar   skeletons: daiin oKey oKchey shes oKeod lKeol dKedar
+second start: daiin aiin otal daro daiin otey ofchey   skeletons: daiin aiin oKal daro daiin oKey oKchey
+
+signs of the column: 34; lines: 32
+line  sign  | drawn: bag, in order | second: bag, in order | words of the line that are words of the ring
+   1  y     | 3, 3              | 3, 3               | pdaiin=+daiin oteedy=otey opchedy=ofchey
+   2  o     | 1, 1              | 2, 2               | okal=otal okedy=otey okedy=otey
+   3  s     | 0, 0              | 0, 0               | 
+   4  sh    | 0, 0              | 0, 0               | 
+   5  y     | 1, 1              | 1, 1               | okedy=otey
+   6  d     | 0, 0              | 0, 0               | 
+   7  o     | 0, 0              | 0, 0               | 
+   8  f     | 0, 0              | 0, 0               | 
+   9  169   | 1, 1              | 1, 1               | okeey=otey
+  10  x     | 0, 0              | 0, 0               | 
+  11  air   | 0, 0              | 0, 0               | 
+  12  d     | 3, 2              | 3, 2               | qokchey=+ofchey daiin=daiin dal=dal okedy=otey
+  13  sh    | 1, 1              | 1, 1               | daiin=daiin
+  14  y     | 0, 0              | 0, 0               | 
+  15  f     | 0, 0              | 0, 0               | 
+  16  f     | 0, 0              | 0, 0               | 
+  17  y     | 1, 1              | 0, 0               | dal=dal shes=shes
+  18  d     | 0, 0              | 0, 0               | 
+  19  s     | 1, 1              | 1, 2               | daiin=daiin daiin=daiin dal=dal
+  20  f     | 0, 0              | 0, 0               | 
+  21  c     | 0, 0              | 0, 0               | 
+  22  172   | 0, 0              | 0, 0               | dal=dal
+  23  x     | 1, 1              | 1, 1               | oteedy=otey
+  24  o     | 0, 0              | 0, 0               | 
+  25  195   | 2, 2              | 3, 2               | ydaiin=+daiin otchedy=ofchey daiin=daiin otam=otal
+  26  l     | 1, 1              | 1, 1               | otey=otey
+  27  r     | 1, 1              | 1, 1               | daiin=daiin
+  28  t     | 1, 1              | 1, 1               | qokey=+otey
+  29  o     | 0, 0              | 1, 1               | aiin=aiin
+  30  x     | 1, 1              | 1, 1               | oteey=otey
+  31  p     | 2, 2              | 1, 1               | daiin=daiin lkeol=lkeeol
+  32  d     | 0, 0              | 0, 0               | 
+
+best lines for the drawn start (in order, bag): line 1 (y): 3, 3; line 12 (d): 2, 3; line 25 (195): 2, 2; line 31 (p): 2, 2; line 2 (o): 1, 1; line 5 (y): 1, 1
+
+best lines for the second start (in order, bag): line 1 (y): 3, 3; line 12 (d): 2, 3; line 25 (195): 2, 3; line 2 (o): 2, 2; line 19 (s): 2, 1; line 5 (y): 1, 1

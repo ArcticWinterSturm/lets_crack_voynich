@@ -1,0 +1,9 @@
+## 1 known words: 8291 with f57v, 8262 without it
+  variant 4, body and end: 222 words, 110 different; the book knows 72 with f57v and 63 without it; of those of three signs and more 58 and 49 of 94
+    known only from the wheel itself: aros daro deeodal defo dkedar eeety okeeod pchchy sher
+  variant 1, ring 3 alone: 222 words, 27 different; the book knows 26 with f57v and 18 without it; of those of three signs and more 16 and 10 of 17
+    known only from the wheel itself: aros daro deeodal dkedar eeety okeeod v yf
+
+## 2 the column of f66r: the last glyph of the word among the signs beside it
+  as the leaf stands: 5 of 15: rary sals saly salf fary
+  the groups of signs dealt anew among the words, 40 deals: the middle deal 2, the lowest 0, the highest 5; as many as the leaf or more on 1

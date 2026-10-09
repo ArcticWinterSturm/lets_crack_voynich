@@ -239,6 +239,8 @@ První dva odstavce jsou psané s `p`, třetí a čtvrtý s `f`, pátý začne `
 
 V knize to tak ale není. Sousední `f` a `p` uvnitř odstavce jsou stejná v 64,3 % případů; když `f` a `p` každé stránky rozdám mezi jejich místa znovu, vyjde 64,9 %. Odstavců se čtyřmi a více takovými znaky, které mají jen jeden z nich, je 48 ze 148, po rozdání průměrně 46. Zasazený stav (odstavec si drží jedno z nich na 80 %) táž míra vidí. Co je vidět na listu, není pravidlo knihy.
 
+Oponent nočního hledače, který šel po téže věci, k tomu přidal tři výhrady. Že `f` a `p` na prstencích sedí s půlkami řady, neříká nic o tom, jak prstence proti řadě stojí: sedí to stejně, když se prstence 1, 3 a 4 otočí společně kamkoli mezi −18° a +62° (161 poloh ze 719); `f` prostě stojí u začátku kola a `p` naproti. Jediný řádek, u kterého víme, odkud z kola je, jde proti: první řádek listu bere slova z půlky s `f` a píše `opchedy`. A deváté místo řady nemá dva tvary, ale čtyři, které se mění postupně.
+
 **Soubory:** `scripts/f66r_f_and_p.py`, `data/f66r_f_and_p_run.txt`, `scripts/f_and_p_paragraphs.py`, `data/f_and_p_paragraphs_run.txt`
 
 **10. Znak před řádkem jako adresa, od které se čte dál.** První řádek listu má znak `y` a začíná prvními třemi slovy třetího prstence; pod `y` čtvrté čtvrtiny stojí zobáček třetího prstence a ta tři slova jdou hned za ním. Zkusila jsem to jako postup pro všech 32 řádků: znak je místo řady a řádek se čte z prstenců od paprsku toho místa dál po směru hodin. U žádného řádku nedá místo jeho vlastního znaku víc podobných slov než místa ostatních znaků řady. První řádek zůstává jediný.
@@ -282,7 +284,11 @@ Na obrázku je první a třetí prstenec po čtvrtinách pod sebou, každé mís
 
 Totéž dělá střed. Tři ze čtyř nápisů psaných obloukem jsou slova, která stojí pod nimi v prstencích, napsaná jinou podobou. `otardaly` je `otal` `daro` třetího prstence s prohozeným `l` a `r` a s `y` za `o`. `olkeedal` je `otodal` čtvrtého prstence, písmeno nad písmenem, s `k` za `t` a `ee` za `o`. `otodaram` má pod sebou `dkedar` a `rkedam` (`t` za `k`, `o` za `e`, tedy obráceně než u `olkeedal`); nejblíž mu je ale `okeey` `daram`, které stojí v prvním prstenci naproti. Pod `oparairdly` nic takového nestojí. K tomu, co se střídá, tedy patří i dvojice `ke` a `to`, `l` a `r`, a koncové `o` a `y`.
 
-Třetí hledač (zobáčky a značky; oponenta neměl) k tomu přidal, kde ty věci visí. Značky třetího prstence stojí pod znaky řady, kterými kniha nepíše: `o d` a `s y` pod 169, `l o` a `sh` pod 171, `yf` pod `x`, `k` pod `c`; je to sedm skupin z deseti na jeden stupeň přesně. Když třetím prstencem otáčí po půl stupni, dá šest a víc jen nakreslená poloha a jedna další ze 720. Kolo se podle toho má číst, jak stojí. Jeho čtení: znak řady, kterým se nepíše, má pod sebou a nad sebou to, co se píše místo něj, a v každé čtvrtině v jiné podobě.
+Třetí hledač (zobáčky a značky; oponenta neměl) k tomu přidal, kde ty věci visí. Značky třetího prstence stojí pod znaky řady, kterými kniha nepíše: `o d` a `s y` pod 169, `l o` a `sh` pod 171, `yf` pod `x`, `k` pod `c`; je to sedm skupin z deseti na jeden stupeň přesně. Když třetím prstencem otáčí po půl stupni, dá šest a víc jen nakreslená poloha a jedna další ze 720. Jeho čtení bylo: kolo se má číst, jak stojí, a znak řady, kterým se nepíše, má pod sebou a nad sebou to, co se píše místo něj.
+
+Oponent, který doběhl později, z toho nechal jen geometrii, a tu obrátil. Čistě pod nepsaným znakem stojí šest značek, ne sedm, a přeházené prstence dají obvykle jednu až dvě. Nakreslená poloha ale není jediná ani nejlepší: **třetí prstenec má proti řadě dvě polohy, nakreslenou a o necelých dvanáct míst po směru hodin (+63°), kdy jeho 172 stojí pod posledním 172 řady.** Počítáno po jednotlivých značkách jich ve druhé poloze visí pod nepsaným znakem devět ze čtrnácti, v nakreslené šest, a v jedné z těch dvou poloh třináct ze čtrnácti. Že se kolem netočí, z toho tedy neplyne, spíš opak. Tutéž polohu jsem našla v pokusu 5 (tam jako +60,5°).
+
+U středu oponent nechal podobnost: nápisy středu se podobají tomu, co stojí na jejich paprsku nebo zrcadlově naproti, a přeházené kolo to nedá. Sešívání dvou slov k tomu ale potřeba není a přesně drží na jediném místě (`otal` `daro` pod `otardaly`, na skenu ověřeno). Tři oblouky ze čtyř stojí pod čtvrtým prstencem znak pod znakem, týmž znakem nebo jeho dvojčetem (`k` a `t`, `l` a `r`).
 
 Co nesedí: cesta prstu je čistá jen u řádků 2, 5 a 6. V řádcích 3 a 4 ji nevidím a znak před řádkem neříká, kde začíná (pokus 12). A jeden z hledačů zkoušel totéž z druhé strany na kole samém: počet `e`, `k` nebo `t`, lavice ani jádro neřeknou, ve které čtvrtině slovo stojí (sedí u 18 až 22 slov z 55). Podoby se tedy mezi čtvrtinami střídají, ale žádná čtvrtina nemá svou vlastní.
 
@@ -312,6 +318,19 @@ Hledač k tomu našel ještě tři věci, žádnou z nich na dvou místech nará
 - **Půlka kola podle znaku sedí s `f` a `p` textu od třetího odstavce dál:** kde text píše `f`, stojí před řádky jen znaky první půlky kola (`y`, `f`, `f`, `y`, `d`, `s`, `f`, `c`), kde `p`, znaky druhé (172, `o`, `l`, `r`, `o`, `p`). V prvních dvou odstavcích to neplatí.
 
 **Soubory:** `scripts/f66r_across_the_centre.py`, `data/f66r_across_the_centre_run.txt`; hledač: `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/across_figure.py`
+
+**14. Co po oponentech zbylo z nočních kol.** První kolo má všech pět směrů i s oponenty, druhé zatím dva z pěti. Jako postup použití nepřežil žádný kandidát. Zbyla pozorování:
+
+- **Znak před řádkem a první znak řádku se k sobě mají jako konec slova a začátek dalšího.** Na f66r u 11 řádků ze 16, u kterých se to dá říct; se znaky rozdanými mezi řádky znovu obvykle u 6. Na f76r, kde před řádky stojí devět znaků, u 3 ze 7; na f49v ne. (Směr šev.)
+- **Třetí prstenec má proti řadě dvě polohy,** nakreslenou a o necelých dvanáct míst po směru hodin (výš u pokusu 11). (Směr zobáčky.)
+- **Nad `171` stojí v prvním prstenci ve všech čtyřech čtvrtinách `o` a vysoký znak** (`okey`, `otey`, `okeey`, `o k`); přeházené prstence to dají jednou ze 300. (Směr zobáčky.)
+- **Oblouky středu stojí pod čtvrtým prstencem znak pod znakem,** a `otardaly` je `otal` `daro` (výš u pokusu 11). (Směr střed.)
+- **Pět `l` a pět háčků čtvrtého prstence stojí po dvojicích** a dělí prstenec na pět kusů: `m aiin d 170 c f`, `k x`, `171 ar o ? y t`, `d y dar teodar otodal sheky oteeody x`, `o v`. Při přeházeném pořadí stojí vedle `l` obvykle jeden háček z pěti. (Směr list.)
+- **Hlouček pod `171`,** pod kterým se scházejí znaky obou listů se sloupcem (pokus 7), a čára od `y` přes střed (pokus 13).
+
+Co padlo a nemá se zkoušet znovu stejně: značka čtvrtiny uvnitř slova (počet `e`, první znak, `k` nebo `t`); `e` jako krok po řadě; rám ze značek a výplň; slovo sloupce jako běh sousedních znaků čtvrtého prstence (dělá ho zásoba písmen); šev jako krok po prstenci nebo přes střed; a postupy, které kolem jako tabulkou ženou latinu (slabikář, Alberti doslova a další): žádný nedá text s vlastnostmi knihy a zpátky se přečte nejvýš třetina až polovina.
+
+**Soubory:** `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ram/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/sev/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/list/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/latina/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/zobacky/oponent/oponentura.txt`
 
 ## Zadání pro další model
 

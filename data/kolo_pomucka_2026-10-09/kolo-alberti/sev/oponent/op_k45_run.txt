@@ -1,0 +1,25 @@
+pairs the text avoids (37): d>d d>k d>r d>sh d>t l>a l>l l>r l>y m>a m>d m>k m>l n>a n>f n>k n>l n>r n>s n>t o>o o>sh o>y r>d r>k r>l r>r r>s r>t s>d s>k s>l s>r s>s s>t y>a y>sh
+
+# K4 a finger along ring 4: targets given (of 15) and avoided pairs given
+  written sign number 1: clockwise 7 of 15, avoided 5; against 6 of 15, avoided 6; items dealt anew (clockwise): 1 to 8, middle 4; at least 7: 11 of 200; at least 6: 38 of 200
+  written sign number 2: clockwise 6 of 15, avoided 9; against 6 of 15, avoided 9; items dealt anew (clockwise): 2 to 8, middle 4; at least 6: 44 of 200; at least 6: 44 of 200
+  written sign number 3: clockwise 3 of 15, avoided 11; against 3 of 15, avoided 12; items dealt anew (clockwise): 1 to 8, middle 4; at least 3: 181 of 200; at least 3: 181 of 200
+  every other, clockwise, after -y: k l s t
+
+# K5 a fixed piece of K places clockwise of the last glyph on ring 4
+  K =  1: liked 3, avoided 2   y>lt n>. r>my s>l o>r l>r d>y m>.
+  K =  2: liked 2, avoided 3   y>dt n>d r>mot s>d o>. l>ks d>. m>a
+  K =  3: liked 6, avoided 5   y>dkl n>. r>art s>ly o>l l>dmo d>d m>a
+  K =  4: liked 3, avoided 4   y>. n>. r>alt s>k o>rt l>. d>df m>.
+  K =  5: liked 1, avoided 4   y>t n>. r>t s>d o>m l>ay d>. m>.
+  K =  6: liked 2, avoided 9   y>dlt n>f r>dst s>dl o>m l>ar d>t m>.
+  K =  7: liked 4, avoided 6   y>rt n>f r>lor s>l o>as l>dor d>ty m>.
+  K =  8: liked 3, avoided 5   y>t n>s r>oy s>rt o>a l>dmr d>lt m>.
+  K =  9: liked 3, avoided 3   y>d n>y r>osy s>mt o>ad l>mt d>t m>f
+  K = 10: liked 3, avoided 6   y>do n>l r>fot s>t o>dy l>at d>k m>s
+  K = 11: liked 2, avoided 6   y>ado n>l r>dl s>at o>. l>at d>o m>.
+  K = 12: liked 4, avoided 2   y>ot n>k r>dshy s>a o>d l>ft d>o m>.
+  K = 13: liked 7, avoided 3   y>ot n>. r>sshy s>ao o>d l>drst d>lo m>l
+  K = 14: liked 3, avoided 7   y>rt n>. r>dlsht s>do o>f l>sy d>or m>k
+  K = 15: liked 3, avoided 4   y>shty n>l r>dt s>o o>ft l>o d>. m>.
+  K = 16: liked 5, avoided 6   y>sht n>r r>koty s>o o>st l>dlot d>sh m>.

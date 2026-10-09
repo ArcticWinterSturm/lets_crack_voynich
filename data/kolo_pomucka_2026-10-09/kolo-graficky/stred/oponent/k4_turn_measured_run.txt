@@ -1,0 +1,6 @@
+same         reach 1.5: drawn 3 (oparairdly:y olkeedal:d olkeedal:l); best elsewhere 3 (at 307.5 deg); median 1; turns with as many as drawn or more: 21 of 720
+same         reach 2.0: drawn 3 (oparairdly:y olkeedal:d olkeedal:l); best elsewhere 4 (at 197.0 deg); median 1; turns with as many as drawn or more: 44 of 720
+same         reach 2.5: drawn 4 (oparairdly:d oparairdly:y olkeedal:d olkeedal:l); best elsewhere 4 (at 197.5 deg); median 1; turns with as many as drawn or more: 14 of 720
+same or twin reach 1.5: drawn 6 (otodaram:t otodaram:r oparairdly:y olkeedal:k olkeedal:d olkeedal:l); best elsewhere 5 (at 354.0 deg); median 1; turns with as many as drawn or more: 3 of 720
+same or twin reach 2.0: drawn 7 (otodaram:t otodaram:r oparairdly:r oparairdly:y olkeedal:k olkeedal:d olkeedal:l); best elsewhere 6 (at 353.0 deg); median 2; turns with as many as drawn or more: 3 of 720
+same or twin reach 2.5: drawn 8 (otodaram:t otodaram:r oparairdly:r oparairdly:d oparairdly:y olkeedal:k olkeedal:d olkeedal:l); best elsewhere 6 (at 353.5 deg); median 2; turns with as many as drawn or more: 2 of 720

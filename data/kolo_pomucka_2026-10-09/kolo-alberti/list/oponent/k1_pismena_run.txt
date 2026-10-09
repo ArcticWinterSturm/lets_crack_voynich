@@ -1,0 +1,33 @@
+as it stands: tight 9 of 15 (rary sals qor dary saly salf ykaly qolsa raral); of the eight with three pieces 6
+
+ring as read: tight 9 of 15, three pieces 6 of 8
+  all pieces dealt anew among the words: 300 deals, tight from 2 to 11, middle 7; 9 or more 34 times
+      three pieces: from 0 to 7, middle 3; 6 or more 14 times
+  l, ar, dar, aiin stay in their word: 300 deals, tight from 3 to 11, middle 7; 9 or more 41 times
+      three pieces: from 1 to 7, middle 4; 6 or more 26 times
+
+hook at 104-108 is not r: tight 7 of 15, three pieces 5 of 8
+  all pieces dealt anew among the words: 300 deals, tight from 1 to 11, middle 6; 7 or more 96 times
+      three pieces: from 0 to 6, middle 3; 5 or more 28 times
+  l, ar, dar, aiin stay in their word: 300 deals, tight from 2 to 10, middle 6; 7 or more 97 times
+      three pieces: from 0 to 7, middle 3; 5 or more 52 times
+
+five hooks one sign s, 106 its own: tight 7 of 15, three pieces 4 of 8
+  all pieces dealt anew among the words: 300 deals, tight from 3 to 9, middle 6; 7 or more 87 times
+      three pieces: from 0 to 6, middle 3; 4 or more 67 times
+  l, ar, dar, aiin stay in their word: 300 deals, tight from 1 to 10, middle 6; 7 or more 100 times
+      three pieces: from 1 to 6, middle 3; 4 or more 140 times
+
+five hooks one sign r, 106 its own: tight 4 of 15, three pieces 2 of 8
+  all pieces dealt anew among the words: 300 deals, tight from 1 to 7, middle 4; 4 or more 171 times
+      three pieces: from 0 to 5, middle 2; 2 or more 151 times
+  l, ar, dar, aiin stay in their word: 300 deals, tight from 1 to 8, middle 4; 4 or more 180 times
+      three pieces: from 0 to 6, middle 2; 2 or more 184 times
+
+what stands within a window of four items of each l and of ar (ring as drawn):
+  l  at   315: l o v [l] r m aiin
+  l  at    38: f s y [l] k x l
+  l  at    62: l k x [l] r 171 ar
+  ar at    90: l r 171 [ar] o r? y
+  l  at   128: r? y t [l] s d y
+  l  at   286: oteeody x s [l] o v l

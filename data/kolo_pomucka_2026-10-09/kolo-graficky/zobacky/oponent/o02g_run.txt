@@ -1,0 +1,6 @@
+real ring 3: as drawn 6 of 14; as drawn or at the best other turn (+62.5) 13 of 14
+   as drawn:   o l k sh 172 v
+   at +62.5:   d o y s y x vo 172 v
+   in neither: f
+gaps dealt again: as drawn or at the ring's own best other turn: {6: 8, 7: 39, 8: 115, 9: 93, 10: 35, 11: 10}; as many as the real ring or more 0 of 300
+blocks dealt again: as drawn or at the ring's own best other turn: {6: 9, 7: 56, 8: 96, 9: 98, 10: 34, 11: 7}; as many as the real ring or more 0 of 300

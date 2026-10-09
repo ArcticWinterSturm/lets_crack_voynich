@@ -1,0 +1,49 @@
+
+== pairs: inscriptions (of 9) with a candidate within the limit standing under or facing
+   raw       within 1: real 0; shuffled median 0, from 0 to 1; as many as real or more in 200 of 200
+   raw       within 2: real 1; shuffled median 0, from 0 to 3; as many as real or more in 70 of 200
+             olkeedal < olkeeol
+   raw       within 3: real 4; shuffled median 3, from 0 to 6; as many as real or more in 43 of 200
+             olkeedal < orkedam / olkeeol; otardaly < otaldaro; okeely < keeety; okear < orkedam
+   standard  within 1: real 0; shuffled median 0, from 0 to 1; as many as real or more in 200 of 200
+   standard  within 2: real 3; shuffled median 1, from 0 to 4; as many as real or more in 16 of 200
+             otodaram < okeeydaram; olkeedal < orkedam / olkeeol; okeely < keeety
+   standard  within 3: real 5; shuffled median 4, from 0 to 7; as many as real or more in 49 of 200
+             otodaram < okeeydaram; olkeedal < orkedam / olkeeol / shkedar; otardaly < otaldaro; okeely < vsaly / keeety; okear < orkedam / olkeeol
+   liquids   within 1: real 2; shuffled median 0, from 0 to 2; as many as real or more in 6 of 200
+             olkeedal < orkedam; otardaly < otaldaro
+   liquids   within 2: real 5; shuffled median 2, from 0 to 5; as many as real or more in 2 of 200
+             otodaram < okeeydaram; olkeedal < orkedam / olkeeol / shkedar; otardaly < otaldaro; okeely < keeety; okear < olkeeol
+   liquids   within 3: real 6; shuffled median 4, from 1 to 7; as many as real or more in 37 of 200
+             otodaram < okeeydaram; olkeedal < orkedam / rkedamsh / olkeeol / shkedar / darteodar; otardaly < otaldaro; okeely < vsaly / keeety; ocfhor < olkeeol; okear < orkedam / olkeeol
+   searcher  within 1: real 3; shuffled median 0, from 0 to 2; as many as real or more in 0 of 200
+             otodaram < okeeydaram; olkeedal < orkedam; otardaly < otaldaro
+   searcher  within 2: real 5; shuffled median 2, from 0 to 5; as many as real or more in 11 of 200
+             otodaram < okeeydaram; olkeedal < orkedam / olkeeol / shkedar; otardaly < otaldaro; okeely < keeety; okear < olkeeol
+   searcher  within 3: real 6; shuffled median 5, from 2 to 7; as many as real or more in 93 of 200
+             otodaram < orkedam / okeeydaram / dkedaryf / shkedar / kedardal; olkeedal < orkedam / rkedamsh / ofolsar / olkeeol / shkedar / darteodar; otardaly < otaldaro; okeely < vsaly / keeety / eeetyx; ocfhor < olkeeol; okear < orkedam / qokarokal / olkeeol
+
+== words: inscriptions (of 9) with a candidate within the limit standing under or facing
+   raw       within 1: real 0; shuffled median 0, from 0 to 1; as many as real or more in 200 of 200
+   raw       within 2: real 1; shuffled median 1, from 0 to 3; as many as real or more in 118 of 200
+             okear < qokar
+   raw       within 3: real 5; shuffled median 3, from 0 to 5; as many as real or more in 7 of 200
+             otodaram < daram / otodal; olkeedal < lkeeol; okeely < otey / eeety; ocfhor < qokar; okear < rkedam / qokar
+   standard  within 1: real 2; shuffled median 0, from 0 to 2; as many as real or more in 2 of 200
+             okeely < otey; okear < qokar
+   standard  within 2: real 4; shuffled median 1, from 0 to 3; as many as real or more in 0 of 200
+             olkeedal < otodal; okeely < otey; ocfhor < qokar; okear < qokar
+   standard  within 3: real 5; shuffled median 4, from 0 to 6; as many as real or more in 48 of 200
+             otodaram < daram / otodal; olkeedal < rkedam / lkeeol / dkedar / kedar / otodal; okeely < saly / dkals / otey / eeety; ocfhor < qokar; okear < rkedam / qokar / lkeeol / otodal
+   liquids   within 1: real 2; shuffled median 0, from 0 to 2; as many as real or more in 13 of 200
+             okeely < otey; okear < qokar
+   liquids   within 2: real 5; shuffled median 2, from 0 to 5; as many as real or more in 3 of 200
+             otodaram < otodal; olkeedal < rkedam / dkedar / kedar / otodal; okeely < otey; ocfhor < qokar; okear < qokar / lkeeol / otodal
+   liquids   within 3: real 5; shuffled median 4, from 1 to 6; as many as real or more in 69 of 200
+             otodaram < daram / otodal; olkeedal < rkedam / qokar / lkeeol / dkedar / kedar / teodar / otodal; okeely < saly / dkals / otey / eeety; ocfhor < qokar / lkeeol / dal / otodal; okear < rkedam / qokar / lkeeol / dal / otodal
+   searcher  within 1: real 3; shuffled median 1, from 0 to 3; as many as real or more in 7 of 200
+             olkeedal < otodal; okeely < otey; okear < qokar / otodal
+   searcher  within 2: real 5; shuffled median 3, from 0 to 5; as many as real or more in 7 of 200
+             otodaram < otodal; olkeedal < rkedam / dkedar / kedar / otodal; okeely < otey / eeety; ocfhor < qokar; okear < qokar / lkeeol / otodal
+   searcher  within 3: real 5; shuffled median 5, from 1 to 7; as many as real or more in 121 of 200
+             otodaram < rkedam / daram / dkedar / kedar / otodal; olkeedal < rkedam / ofol / qokar / lkeeol / dkedar / kedar / teodar / otodal; okeely < saly / dkals / otey / eeety; ocfhor < qokar / lkeeol / dal / otodal; okear < rkedam / qokar / lkeeol / dal / otodal

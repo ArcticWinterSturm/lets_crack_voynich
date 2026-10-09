@@ -1,0 +1,6 @@
+same  reach 1.5 real 3 shuffled median 1 max 4 as many as real or more in 9 of 300
+same  reach 2.0 real 3 shuffled median 1 max 5 as many as real or more in 31 of 300
+same  reach 2.5 real 4 shuffled median 1 max 4 as many as real or more in 4 of 300
+twins reach 1.5 real 6 shuffled median 2 max 5 as many as real or more in 0 of 300
+twins reach 2.0 real 7 shuffled median 3 max 7 as many as real or more in 1 of 300
+twins reach 2.5 real 8 shuffled median 3 max 8 as many as real or more in 2 of 300

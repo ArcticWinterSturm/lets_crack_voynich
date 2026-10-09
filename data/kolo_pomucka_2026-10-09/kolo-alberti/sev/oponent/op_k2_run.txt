@@ -1,0 +1,42 @@
+ring 4 from its first item: o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y dar teodar otodal sheky oteeody x s l
+
+# 1 the two runs, place by place (shift 13 items)
+  1  v     under Q1.1 o     x     under Q2.3 d     same item no  seeker's kind yes plain kind yes
+  2  l     under Q1.2 l     l     under Q2.4 r     same item yes seeker's kind yes plain kind yes
+  3  r     under Q1.4 r     r     under Q2.6 x     same item yes seeker's kind yes plain kind yes
+  4  m     under Q1.5 v     171   under Q2.8 m     same item no  seeker's kind no  plain kind no
+  5  aiin  under Q1.7 k     ar    under Q2.10 169v same item no  seeker's kind yes plain kind yes
+  6  d     under Q1.10 169v o     under Q2.12 r?   same item no  seeker's kind yes plain kind no
+  7  170   under Q1.11 t    r?    under Q2.13 170  same item no  seeker's kind no  plain kind no
+  8  c     under Q1.12 r?   y     under Q2.14 171  same item no  seeker's kind no  plain kind no
+  9  f     under Q1.13 170  t     under Q2.15 y    same item no  seeker's kind yes plain kind yes
+  same item: 2 of 9, kind of the seeker: 6 of 9, plain kind: 5 of 9
+  before the runs: o against k; after them: s y l against l s d
+
+# 2 the best pair of runs of nine anywhere on the ring (shifts 9 to 26 items)
+  same item: 3 of 9 at shift 13, runs starting at sheky (30) and c
+  kind of the seeker: 6 of 9 at shift 13, runs starting at v (1) and x
+  plain kind: 5 of 9 at shift 13, runs starting at v (1) and x
+  the doubted sign read 170, same item: 4 of 9 at shift 13, start 34
+  the doubted sign read 170, kind of the seeker: 7 of 9 at shift 13, start 1
+  the doubted sign read 170, plain kind: 6 of 9 at shift 13, start 1
+
+# 3 the items of ring 4 dealt anew among its places, 400 times: places the best pair of runs shares
+  same item: own 3; dealt anew 1: 33, 2: 287, 3: 75, 4: 5; at least 3: 80 of 400
+  kind of the seeker: own 6; dealt anew 2: 5, 3: 147, 4: 200, 5: 44, 6: 4; at least 6: 4 of 400
+  plain kind: own 5; dealt anew 2: 5, 3: 170, 4: 183, 5: 40, 6: 2; at least 5: 42 of 400
+
+# 4 ring 4 turned by half degrees: items under the same sign of the row (the nearest sign of the row within 3 degrees)
+  as drawn: 4: l@314 r@325 y@30 d@146
+  by  13.5: 5: m@345 170@17 l@52 x@71 l@141
+  by  15.0: 5: m@345 170@17 l@52 x@71 l@141
+  by  23.0: 1: c@35
+  by  30.0: 4: k@76 r@100 171@114 l@314
+  by 105.0: 5: o@47 m@79 170@106 l@141 x@160
+  by 105.5: 4: o@47 m@79 170@106 x@160
+  how many of the 720 turns give how many: 0: 72, 1: 238, 2: 227, 3: 97, 4: 61, 5: 23, 6: 2
+
+# 5 ordered pairs of neighbours standing twice
+  own: 1 (l r)
+  dealt anew: 0: 181, 1: 156, 2: 56, 3: 7
+  l r itself at least twice: 103 of 2000

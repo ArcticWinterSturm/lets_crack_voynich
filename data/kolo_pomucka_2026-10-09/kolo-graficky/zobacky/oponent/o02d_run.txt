@@ -1,0 +1,18 @@
+== yf split, vo one item, 1.0 deg (14 mark signs)
+   first marks: drawn 6, best 6 at [0.0, 0.5, 62.5, 63.0, 108.5]; dealt rings with a turn as good as the best: 13 of 200
+   all marks:   drawn 6, best 9 at [62.5, 63.0]; dealt rings with a turn as good as the best: 4 of 200; dealt rings as good as the drawn count without turning: 4 of 200
+== yf and vo split, 1.0 deg (15 mark signs)
+   first marks: drawn 6, best 6 at [0.0, 0.5, 108.5]; dealt rings with a turn as good as the best: 15 of 200
+   all marks:   drawn 6, best 8 at [62.5, 63.0]; dealt rings with a turn as good as the best: 72 of 200; dealt rings as good as the drawn count without turning: 5 of 200
+== nothing split, 1.0 deg (13 mark signs)
+   first marks: drawn 7, best 7 at [0.0, 0.5]; dealt rings with a turn as good as the best: 2 of 200
+   all marks:   drawn 7, best 8 at [62.5, 63.0]; dealt rings with a turn as good as the best: 26 of 200; dealt rings as good as the drawn count without turning: 1 of 200
+== yf split, vo one item, 0.75 deg (14 mark signs)
+   first marks: drawn 6, best 6 at [0.0, 0.5, 63.0]; dealt rings with a turn as good as the best: 6 of 200
+   all marks:   drawn 6, best 9 at [63.0]; dealt rings with a turn as good as the best: 0 of 200; dealt rings as good as the drawn count without turning: 1 of 200
+== yf split, vo one item, 1.5 deg (14 mark signs)
+   first marks: drawn 6, best 6 at [0.0, 0.5, 1.0, 62.0, 62.5, 63.0, 63.5, 92.0, 108.0, 108.5, 109.0, 135.5, 338.5, 339.0, 359.0, 359.5]; dealt rings with a turn as good as the best: 67 of 200
+   all marks:   drawn 6, best 9 at [62.0, 62.5, 63.0, 63.5]; dealt rings with a turn as good as the best: 67 of 200; dealt rings as good as the drawn count without turning: 17 of 200
+== yf and vo split, 0.75 deg (15 mark signs)
+   first marks: drawn 6, best 6 at [0.0, 0.5]; dealt rings with a turn as good as the best: 10 of 200
+   all marks:   drawn 6, best 8 at [63.0]; dealt rings with a turn as good as the best: 12 of 200; dealt rings as good as the drawn count without turning: 2 of 200

@@ -1,0 +1,404 @@
+## quarters begin at 304.27, 44.67, 134.10, 219.12
+
+## ring 1: 51 items
+   0  v           308.25 to  310.05  middle  309.15  Q1
+   1  saly        311.60 to  321.00  middle  316.30  Q1
+   2  soeos       323.50 to  330.75  middle  327.12  Q1
+   3  vs          332.35 to  336.45  middle  334.40  Q1
+   4  ar          338.00 to  341.15  middle  339.57  Q1
+   5  okees       343.55 to  350.15  middle  346.85  Q1
+   6  o           351.25 to  352.50  middle  351.88  Q1
+   7  d           353.90 to  355.45  middle  354.67  Q1
+   8  soefchees   357.75 to    8.40  middle    3.07  Q1
+   9  l             9.45 to   11.10  middle   10.27  Q1
+  10  g            11.60 to   13.90  middle   12.75  Q1
+  11  sos          16.05 to   20.50  middle   18.27  Q1
+  12  okey         21.75 to   26.85  middle   24.30  Q1
+  13  defo         30.20 to   35.15  middle   32.67  Q1
+  14  f            37.05 to   40.10  middle   38.58  Q1
+  15  o            40.40 to   41.80  middle   41.10  Q1
+  16  rkedam       43.80 to   52.45  middle   48.12  Q2  spans a boundary
+  17  sh           55.40 to   58.45  middle   56.92  Q2
+  18  ofol         61.80 to   67.20  middle   64.50  Q2
+  19  sar          69.55 to   74.70  middle   72.12  Q2
+  20  ddal         78.20 to   85.10  middle   81.65  Q2
+  21  yty          89.55 to   94.35  middle   91.95  Q2
+  22  s            96.25 to   98.80  middle   97.53  Q2
+  23  y           100.25 to  101.90  middle  101.08  Q2
+  24  daiir       104.55 to  111.60  middle  108.07  Q2
+  25  otey        114.10 to  119.90  middle  117.00  Q2
+  26  dshdy       123.00 to  130.30  middle  126.65  Q2
+  27  dkals       133.35 to  141.90  middle  137.62  Q3  spans a boundary
+  28  oty         143.80 to  147.70  middle  145.75  Q3
+  29  pchchy      148.35 to  156.25  middle  152.30  Q3
+  30  a           158.55 to  160.35  middle  159.45  Q3
+  31  r           162.65 to  164.20  middle  163.43  Q3
+  32  opaiin      166.10 to  174.70  middle  170.40  Q3
+  33  dal         176.60 to  180.70  middle  178.65  Q3
+  34  karody      182.70 to  192.20  middle  187.45  Q3
+  35  v           195.50 to  197.15  middle  196.32  Q3
+  36  r           198.45 to  200.15  middle  199.30  Q3
+  37  okeey       202.30 to  209.30  middle  205.80  Q3
+  38  daram       211.55 to  220.10  middle  215.82  Q3  spans a boundary
+  39  qokar       222.30 to  231.45  middle  226.88  Q4
+  40  okal        233.35 to  239.10  middle  236.22  Q4
+  41  okal        240.45 to  247.10  middle  243.77  Q4
+  42  d           248.20 to  249.95  middle  249.07  Q4
+  43  o           251.35 to  253.20  middle  252.27  Q4
+  44  l           254.55 to  256.45  middle  255.50  Q4
+  45  shkeal      258.70 to  268.10  middle  263.40  Q4
+  46  dydas       269.90 to  279.35  middle  274.62  Q4
+  47  o           281.60 to  283.05  middle  282.33  Q4
+  48  k           284.60 to  287.40  middle  286.00  Q4
+  49  sher        289.00 to  295.85  middle  292.43  Q4
+  50  saiin       297.55 to  306.10  middle  301.83  Q4  spans a boundary
+
+## ring 2: 68 items
+   0  o           308.55 to  310.10  middle  309.33  Q1
+   1  l           312.95 to  314.70  middle  313.82  Q1
+   2  d           318.15 to  320.20  middle  319.17  Q1
+   3  r           323.80 to  325.75  middle  324.77  Q1
+   4  v           328.55 to  331.00  middle  329.77  Q1
+   5  x           333.95 to  337.05  middle  335.50  Q1
+   6  k           339.60 to  341.60  middle  340.60  Q1
+   7  m           342.95 to  347.05  middle  345.00  Q1
+   8  f           348.00 to  352.15  middle  350.07  Q1
+   9  169v        354.10 to  359.30  middle  356.70  Q1
+  10  t             1.70 to    5.70  middle    3.70  Q1
+  11  r?            8.85 to   11.60  middle   10.22  Q1
+  12  170          15.80 to   17.80  middle   16.80  Q1
+  13  171          20.85 to   26.45  middle   23.65  Q1
+  14  y            28.45 to   30.70  middle   29.57  Q1
+  15  c            33.65 to   37.10  middle   35.38  Q1
+  16  172          40.20 to   43.10  middle   41.65  Q1
+  17  o            46.25 to   48.10  middle   47.17  Q2
+  18  l            50.50 to   52.50  middle   51.50  Q2
+  19  d            55.85 to   57.80  middle   56.83  Q2
+  20  r            60.05 to   62.20  middle   61.12  Q2
+  21  v            64.00 to   66.35  middle   65.17  Q2
+  22  x            69.65 to   72.30  middle   70.97  Q2
+  23  k            74.75 to   77.40  middle   76.08  Q2
+  24  m            77.40 to   81.55  middle   79.47  Q2
+  25  f            82.25 to   87.65  middle   84.95  Q2
+  26  169v         88.25 to   92.40  middle   90.33  Q2
+  27  t            93.50 to   97.05  middle   95.28  Q2
+  28  r?           98.70 to  101.55  middle  100.12  Q2
+  29  170         103.65 to  108.85  middle  106.25  Q2
+  30  171         110.75 to  117.70  middle  114.22  Q2
+  31  y           119.90 to  122.00  middle  120.95  Q2
+  32  c           125.10 to  127.70  middle  126.40  Q2
+  33  172         129.85 to  133.00  middle  131.43  Q2
+  34  o           135.20 to  137.35  middle  136.27  Q3
+  35  l           139.20 to  141.90  middle  140.55  Q3
+  36  d           145.25 to  147.10  middle  146.18  Q3
+  37  r           149.65 to  151.95  middle  150.80  Q3
+  38  v           153.70 to  156.35  middle  155.02  Q3
+  39  x           158.60 to  162.05  middle  160.32  Q3
+  40  k           164.35 to  167.45  middle  165.90  Q3
+  41  m           167.50 to  171.95  middle  169.72  Q3
+  42  p           172.70 to  177.75  middle  175.22  Q3
+  43  169v        178.35 to  183.10  middle  180.72  Q3
+  44  t           184.25 to  188.45  middle  186.35  Q3
+  45  r?          189.50 to  191.85  middle  190.68  Q3
+  46  170         194.15 to  196.60  middle  195.38  Q3
+  47  171         197.75 to  204.15  middle  200.95  Q3
+  48  y           206.25 to  208.00  middle  207.12  Q3
+  49  c           209.60 to  212.40  middle  211.00  Q3
+  50  172         215.20 to  218.40  middle  216.80  Q3
+  51  o           219.85 to  221.65  middle  220.75  Q4
+  52  l           222.30 to  224.15  middle  223.23  Q4
+  53  d           225.30 to  228.00  middle  226.65  Q4
+  54  r           229.95 to  232.55  middle  231.25  Q4
+  55  v           234.35 to  236.65  middle  235.50  Q4
+  56  x           237.75 to  241.05  middle  239.40  Q4
+  57  k           242.70 to  246.00  middle  244.35  Q4
+  58  m           247.20 to  249.70  middle  248.45  Q4
+  59  p           251.85 to  257.95  middle  254.90  Q4
+  60  169v        258.20 to  263.05  middle  260.62  Q4
+  61  t           264.45 to  269.20  middle  266.82  Q4
+  62  r?          272.20 to  274.55  middle  273.38  Q4
+  63  170         277.00 to  280.10  middle  278.55  Q4
+  64  171         281.25 to  287.85  middle  284.55  Q4
+  65  y           289.95 to  291.95  middle  290.95  Q4
+  66  c           293.00 to  296.00  middle  294.50  Q4
+  67  172         297.30 to  300.00  middle  298.65  Q4
+
+## ring 3: 31 items
+   0  daiin       305.65 to  314.75  middle  310.20  Q1
+   1  otey        316.60 to  325.90  middle  321.25  Q1
+   2  ofchey      329.30 to  341.90  middle  335.60  Q1
+   3  shes        344.15 to  353.05  middle  348.60  Q1
+   4  o           355.60 to  358.10  middle  356.85  Q1
+   5  d             1.45 to    4.00  middle    2.72  Q1
+   6  okeeod        8.05 to   20.15  middle   14.10  Q1
+   7  l            21.70 to   25.30  middle   23.50  Q1
+   8  o            26.45 to   28.95  middle   27.70  Q1
+   9  lkeeol       32.10 to   45.85  middle   38.98  Q1  spans a boundary
+  10  dkedar       48.95 to   63.80  middle   56.38  Q2
+  11  yf           66.70 to   75.05  middle   70.88  Q2
+  12  aros         77.50 to   87.95  middle   82.72  Q2
+  13  s            90.85 to   94.10  middle   92.47  Q2
+  14  y            96.35 to   98.95  middle   97.65  Q2
+  15  chedaiin    102.40 to  119.95  middle  111.18  Q2
+  16  k           124.20 to  128.40  middle  126.30  Q2
+  17  eeety       130.95 to  141.60  middle  136.27  Q3  spans a boundary
+  18  x           146.75 to  150.50  middle  148.62  Q3
+  19  deeodal     154.35 to  169.10  middle  161.72  Q3
+  20  vo          173.20 to  179.45  middle  176.32  Q3
+  21  tchor       181.95 to  196.15  middle  189.05  Q3
+  22  sh          198.90 to  203.45  middle  201.18  Q3
+  23  kedar       207.20 to  220.35  middle  213.77  Q3  spans a boundary
+  24  dal         223.30 to  230.75  middle  227.03  Q4
+  25  172         233.25 to  237.05  middle  235.15  Q4
+  26  daiin       242.25 to  253.35  middle  247.80  Q4
+  27  aiin        256.10 to  264.70  middle  260.40  Q4
+  28  otal        267.70 to  278.00  middle  272.85  Q4
+  29  daro        280.25 to  289.10  middle  284.68  Q4
+  30  v           292.40 to  295.55  middle  293.98  Q4
+
+## ring 4: 35 items
+   0  o           298.85 to  302.35  middle  300.60  Q4
+   1  v           305.20 to  309.05  middle  307.12  Q1
+   2  l           313.80 to  316.60  middle  315.20  Q1
+   3  r           321.15 to  325.30  middle  323.23  Q1
+   4  m           326.00 to  334.60  middle  330.30  Q1
+   5  aiin        337.15 to  348.35  middle  342.75  Q1
+   6  d           352.90 to  356.75  middle  354.82  Q1
+   7  170         359.60 to    4.40  middle    2.00  Q1
+   8  c             7.70 to   12.35  middle   10.03  Q1
+   9  f            13.50 to   20.50  middle   17.00  Q1
+  10  s            22.45 to   26.00  middle   24.23  Q1
+  11  y            30.20 to   33.30  middle   31.75  Q1
+  12  l            35.25 to   41.15  middle   38.20  Q1
+  13  k            44.00 to   49.20  middle   46.60  Q2  spans a boundary
+  14  x            52.35 to   57.35  middle   54.85  Q2
+  15  l            60.40 to   63.75  middle   62.08  Q2
+  16  r            67.30 to   71.80  middle   69.55  Q2
+  17  171          74.35 to   84.95  middle   79.65  Q2
+  18  ar           85.90 to   93.35  middle   89.62  Q2
+  19  o            97.60 to  101.20  middle   99.40  Q2
+  20  r?          103.95 to  108.45  middle  106.20  Q2
+  21  y           111.40 to  114.55  middle  112.97  Q2
+  22  t           117.65 to  125.65  middle  121.65  Q2
+  23  l           126.95 to  129.95  middle  128.45  Q2
+  24  s           135.30 to  139.40  middle  137.35  Q3
+  25  d           144.25 to  148.25  middle  146.25  Q3
+  26  y           151.90 to  154.25  middle  153.07  Q3
+  27  dar         160.60 to  172.40  middle  166.50  Q3
+  28  teodar      175.20 to  197.75  middle  186.47  Q3
+  29  otodal      202.65 to  224.05  middle  213.35  Q3  spans a boundary
+  30  sheky       228.85 to  243.85  middle  236.35  Q4
+  31  oteeody     248.85 to  269.00  middle  258.93  Q4
+  32  x           272.10 to  277.80  middle  274.95  Q4
+  33  s           280.05 to  283.85  middle  281.95  Q4
+  34  l           283.90 to  288.40  middle  286.15  Q4
+
+## table 17 x 4, under = ray
+  Q1  1 o      308.55- 310.10  1: v | 3: daiin | 4: -
+  Q1  2 l      312.95- 314.70  1: saly | 3: daiin | 4: l
+  Q1  3 d      318.15- 320.20  1: saly | 3: otey | 4: -
+  Q1  4 r      323.80- 325.75  1: soeos | 3: otey | 4: r
+  Q1  5 v      328.55- 331.00  1: soeos | 3: ofchey | 4: m
+  Q1  6 x      333.95- 337.05  1: vs | 3: ofchey | 4: -
+  Q1  7 k      339.60- 341.60  1: ar | 3: ofchey | 4: aiin
+  Q1  8 m      342.95- 347.05  1: okees | 3: shes | 4: aiin
+  Q1  9 f      348.00- 352.15  1: okees | 3: shes | 4: -
+  Q1 10 169v   354.10- 359.30  1: - | 3: o | 4: d
+  Q1 11 t        1.70-   5.70  1: soefchees | 3: d | 4: 170
+  Q1 12 r?       8.85-  11.60  1: l | 3: okeeod | 4: c
+  Q1 13 170     15.80-  17.80  1: sos | 3: okeeod | 4: f
+  Q1 14 171     20.85-  26.45  1: okey | 3: l | 4: s
+  Q1 15 y       28.45-  30.70  1: - | 3: - | 4: -
+  Q1 16 c       33.65-  37.10  1: - | 3: lkeeol | 4: l
+  Q1 17 172     40.20-  43.10  1: o | 3: lkeeol | 4: -
+  Q2  1 o       46.25-  48.10  1: rkedam | 3: - | 4: k
+  Q2  2 l       50.50-  52.50  1: rkedam | 3: dkedar | 4: -
+  Q2  3 d       55.85-  57.80  1: sh | 3: dkedar | 4: x
+  Q2  4 r       60.05-  62.20  1: - | 3: dkedar | 4: l
+  Q2  5 v       64.00-  66.35  1: ofol | 3: - | 4: -
+  Q2  6 x       69.65-  72.30  1: sar | 3: yf | 4: r
+  Q2  7 k       74.75-  77.40  1: - | 3: - | 4: 171
+  Q2  8 m       77.40-  81.55  1: ddal | 3: aros | 4: 171
+  Q2  9 f       82.25-  87.65  1: ddal | 3: aros | 4: 171
+  Q2 10 169v    88.25-  92.40  1: yty | 3: - | 4: ar
+  Q2 11 t       93.50-  97.05  1: - | 3: - | 4: -
+  Q2 12 r?      98.70- 101.55  1: - | 3: - | 4: o
+  Q2 13 170    103.65- 108.85  1: daiir | 3: chedaiin | 4: r?
+  Q2 14 171    110.75- 117.70  1: otey | 3: chedaiin | 4: y
+  Q2 15 y      119.90- 122.00  1: - | 3: - | 4: t
+  Q2 16 c      125.10- 127.70  1: dshdy | 3: k | 4: -
+  Q2 17 172    129.85- 133.00  1: - | 3: eeety | 4: -
+  Q3  1 o      135.20- 137.35  1: dkals | 3: eeety | 4: s
+  Q3  2 l      139.20- 141.90  1: dkals | 3: eeety | 4: -
+  Q3  3 d      145.25- 147.10  1: oty | 3: - | 4: d
+  Q3  4 r      149.65- 151.95  1: pchchy | 3: - | 4: -
+  Q3  5 v      153.70- 156.35  1: pchchy | 3: deeodal | 4: -
+  Q3  6 x      158.60- 162.05  1: a | 3: deeodal | 4: -
+  Q3  7 k      164.35- 167.45  1: - | 3: deeodal | 4: dar
+  Q3  8 m      167.50- 171.95  1: opaiin | 3: - | 4: dar
+  Q3  9 p      172.70- 177.75  1: - | 3: vo | 4: teodar
+  Q3 10 169v   178.35- 183.10  1: - | 3: - | 4: teodar
+  Q3 11 t      184.25- 188.45  1: karody | 3: tchor | 4: teodar
+  Q3 12 r?     189.50- 191.85  1: karody | 3: tchor | 4: teodar
+  Q3 13 170    194.15- 196.60  1: - | 3: tchor | 4: teodar
+  Q3 14 171    197.75- 204.15  1: - | 3: sh | 4: -
+  Q3 15 y      206.25- 208.00  1: okeey | 3: - | 4: otodal
+  Q3 16 c      209.60- 212.40  1: - | 3: kedar | 4: otodal
+  Q3 17 172    215.20- 218.40  1: daram | 3: kedar | 4: otodal
+  Q4  1 o      219.85- 221.65  1: - | 3: - | 4: otodal
+  Q4  2 l      222.30- 224.15  1: qokar | 3: - | 4: otodal
+  Q4  3 d      225.30- 228.00  1: qokar | 3: dal | 4: -
+  Q4  4 r      229.95- 232.55  1: qokar | 3: - | 4: sheky
+  Q4  5 v      234.35- 236.65  1: okal | 3: 172 | 4: sheky
+  Q4  6 x      237.75- 241.05  1: - | 3: - | 4: sheky
+  Q4  7 k      242.70- 246.00  1: okal | 3: daiin | 4: -
+  Q4  8 m      247.20- 249.70  1: d | 3: daiin | 4: -
+  Q4  9 p      251.85- 257.95  1: l | 3: - | 4: oteeody
+  Q4 10 169v   258.20- 263.05  1: shkeal | 3: aiin | 4: oteeody
+  Q4 11 t      264.45- 269.20  1: shkeal | 3: - | 4: oteeody
+  Q4 12 r?     272.20- 274.55  1: dydas | 3: otal | 4: x
+  Q4 13 170    277.00- 280.10  1: dydas | 3: - | 4: -
+  Q4 14 171    281.25- 287.85  1: - | 3: daro | 4: l
+  Q4 15 y      289.95- 291.95  1: sher | 3: - | 4: -
+  Q4 16 c      293.00- 296.00  1: sher | 3: v | 4: -
+  Q4 17 172    297.30- 300.00  1: saiin | 3: - | 4: -
+
+## table 17 x 4, under = ink
+  Q1  1 o      308.55- 310.10  1: v | 3: daiin | 4: v
+  Q1  2 l      312.95- 314.70  1: saly | 3: daiin | 4: l
+  Q1  3 d      318.15- 320.20  1: saly | 3: otey | 4: -
+  Q1  4 r      323.80- 325.75  1: soeos | 3: otey | 4: r
+  Q1  5 v      328.55- 331.00  1: soeos | 3: ofchey | 4: m
+  Q1  6 x      333.95- 337.05  1: vs | 3: ofchey | 4: m
+  Q1  7 k      339.60- 341.60  1: ar | 3: ofchey | 4: aiin
+  Q1  8 m      342.95- 347.05  1: okees | 3: shes | 4: aiin
+  Q1  9 f      348.00- 352.15  1: okees o | 3: shes | 4: aiin
+  Q1 10 169v   354.10- 359.30  1: d soefchees | 3: o | 4: d
+  Q1 11 t        1.70-   5.70  1: soefchees | 3: d | 4: 170
+  Q1 12 r?       8.85-  11.60  1: l g | 3: okeeod | 4: c
+  Q1 13 170     15.80-  17.80  1: sos | 3: okeeod | 4: f
+  Q1 14 171     20.85-  26.45  1: okey | 3: l o | 4: s
+  Q1 15 y       28.45-  30.70  1: defo | 3: o | 4: y
+  Q1 16 c       33.65-  37.10  1: defo f | 3: lkeeol | 4: l
+  Q1 17 172     40.20-  43.10  1: o | 3: lkeeol | 4: l
+  Q2  1 o       46.25-  48.10  1: rkedam | 3: - | 4: k
+  Q2  2 l       50.50-  52.50  1: rkedam | 3: dkedar | 4: x
+  Q2  3 d       55.85-  57.80  1: sh | 3: dkedar | 4: x
+  Q2  4 r       60.05-  62.20  1: ofol | 3: dkedar | 4: l
+  Q2  5 v       64.00-  66.35  1: ofol | 3: - | 4: -
+  Q2  6 x       69.65-  72.30  1: sar | 3: yf | 4: r
+  Q2  7 k       74.75-  77.40  1: - | 3: yf | 4: 171
+  Q2  8 m       77.40-  81.55  1: ddal | 3: aros | 4: 171
+  Q2  9 f       82.25-  87.65  1: ddal | 3: aros | 4: 171 ar
+  Q2 10 169v    88.25-  92.40  1: yty | 3: s | 4: ar
+  Q2 11 t       93.50-  97.05  1: yty s | 3: s y | 4: -
+  Q2 12 r?      98.70- 101.55  1: s y | 3: y | 4: o
+  Q2 13 170    103.65- 108.85  1: daiir | 3: chedaiin | 4: r?
+  Q2 14 171    110.75- 117.70  1: daiir otey | 3: chedaiin | 4: y t
+  Q2 15 y      119.90- 122.00  1: otey | 3: chedaiin | 4: t
+  Q2 16 c      125.10- 127.70  1: dshdy | 3: k | 4: t l
+  Q2 17 172    129.85- 133.00  1: dshdy | 3: eeety | 4: l
+  Q3  1 o      135.20- 137.35  1: dkals | 3: eeety | 4: s
+  Q3  2 l      139.20- 141.90  1: dkals | 3: eeety | 4: s
+  Q3  3 d      145.25- 147.10  1: oty | 3: x | 4: d
+  Q3  4 r      149.65- 151.95  1: pchchy | 3: x | 4: y
+  Q3  5 v      153.70- 156.35  1: pchchy | 3: deeodal | 4: y
+  Q3  6 x      158.60- 162.05  1: a | 3: deeodal | 4: dar
+  Q3  7 k      164.35- 167.45  1: opaiin | 3: deeodal | 4: dar
+  Q3  8 m      167.50- 171.95  1: opaiin | 3: deeodal | 4: dar
+  Q3  9 p      172.70- 177.75  1: opaiin dal | 3: vo | 4: teodar
+  Q3 10 169v   178.35- 183.10  1: dal karody | 3: vo tchor | 4: teodar
+  Q3 11 t      184.25- 188.45  1: karody | 3: tchor | 4: teodar
+  Q3 12 r?     189.50- 191.85  1: karody | 3: tchor | 4: teodar
+  Q3 13 170    194.15- 196.60  1: v | 3: tchor | 4: teodar
+  Q3 14 171    197.75- 204.15  1: r okeey | 3: sh | 4: teodar otodal
+  Q3 15 y      206.25- 208.00  1: okeey | 3: kedar | 4: otodal
+  Q3 16 c      209.60- 212.40  1: daram | 3: kedar | 4: otodal
+  Q3 17 172    215.20- 218.40  1: daram | 3: kedar | 4: otodal
+  Q4  1 o      219.85- 221.65  1: daram | 3: kedar | 4: otodal
+  Q4  2 l      222.30- 224.15  1: qokar | 3: dal | 4: otodal
+  Q4  3 d      225.30- 228.00  1: qokar | 3: dal | 4: -
+  Q4  4 r      229.95- 232.55  1: qokar | 3: dal | 4: sheky
+  Q4  5 v      234.35- 236.65  1: okal | 3: 172 | 4: sheky
+  Q4  6 x      237.75- 241.05  1: okal okal | 3: - | 4: sheky
+  Q4  7 k      242.70- 246.00  1: okal | 3: daiin | 4: sheky
+  Q4  8 m      247.20- 249.70  1: d | 3: daiin | 4: oteeody
+  Q4  9 p      251.85- 257.95  1: o l | 3: daiin aiin | 4: oteeody
+  Q4 10 169v   258.20- 263.05  1: shkeal | 3: aiin | 4: oteeody
+  Q4 11 t      264.45- 269.20  1: shkeal | 3: aiin otal | 4: oteeody
+  Q4 12 r?     272.20- 274.55  1: dydas | 3: otal | 4: x
+  Q4 13 170    277.00- 280.10  1: dydas | 3: otal | 4: x s
+  Q4 14 171    281.25- 287.85  1: o k | 3: daro | 4: s l
+  Q4 15 y      289.95- 291.95  1: sher | 3: - | 4: -
+  Q4 16 c      293.00- 296.00  1: sher | 3: v | 4: -
+  Q4 17 172    297.30- 300.00  1: saiin | 3: - | 4: o
+
+## table 17 x 4, under = near
+  Q1  1 o      308.55- 310.10  1: v | 3: daiin | 4: v
+  Q1  2 l      312.95- 314.70  1: saly | 3: - | 4: l
+  Q1  3 d      318.15- 320.20  1: - | 3: otey | 4: -
+  Q1  4 r      323.80- 325.75  1: soeos | 3: - | 4: r
+  Q1  5 v      328.55- 331.00  1: - | 3: - | 4: m
+  Q1  6 x      333.95- 337.05  1: vs | 3: ofchey | 4: -
+  Q1  7 k      339.60- 341.60  1: ar | 3: - | 4: aiin
+  Q1  8 m      342.95- 347.05  1: okees | 3: - | 4: aiin
+  Q1  9 f      348.00- 352.15  1: o | 3: shes | 4: -
+  Q1 10 169v   354.10- 359.30  1: d | 3: o | 4: d
+  Q1 11 t        1.70-   5.70  1: soefchees | 3: d | 4: 170
+  Q1 12 r?       8.85-  11.60  1: l | 3: - | 4: c
+  Q1 13 170     15.80-  17.80  1: sos | 3: - | 4: f
+  Q1 14 171     20.85-  26.45  1: okey | 3: l | 4: s
+  Q1 15 y       28.45-  30.70  1: - | 3: o | 4: y
+  Q1 16 c       33.65-  37.10  1: - | 3: - | 4: -
+  Q1 17 172     40.20-  43.10  1: o | 3: - | 4: -
+  Q2  1 o       46.25-  48.10  1: rkedam | 3: - | 4: k
+  Q2  2 l       50.50-  52.50  1: - | 3: - | 4: -
+  Q2  3 d       55.85-  57.80  1: sh | 3: dkedar | 4: x
+  Q2  4 r       60.05-  62.20  1: - | 3: - | 4: l
+  Q2  5 v       64.00-  66.35  1: ofol | 3: - | 4: -
+  Q2  6 x       69.65-  72.30  1: sar | 3: yf | 4: r
+  Q2  7 k       74.75-  77.40  1: - | 3: - | 4: -
+  Q2  8 m       77.40-  81.55  1: ddal | 3: - | 4: 171
+  Q2  9 f       82.25-  87.65  1: - | 3: aros | 4: -
+  Q2 10 169v    88.25-  92.40  1: yty | 3: s | 4: ar
+  Q2 11 t       93.50-  97.05  1: s | 3: y | 4: -
+  Q2 12 r?      98.70- 101.55  1: y | 3: y | 4: o
+  Q2 13 170    103.65- 108.85  1: daiir | 3: - | 4: r?
+  Q2 14 171    110.75- 117.70  1: - | 3: - | 4: y
+  Q2 15 y      119.90- 122.00  1: - | 3: - | 4: t
+  Q2 16 c      125.10- 127.70  1: dshdy | 3: k | 4: l
+  Q2 17 172    129.85- 133.00  1: - | 3: - | 4: -
+  Q3  1 o      135.20- 137.35  1: dkals | 3: eeety | 4: s
+  Q3  2 l      139.20- 141.90  1: - | 3: - | 4: -
+  Q3  3 d      145.25- 147.10  1: oty | 3: x | 4: d
+  Q3  4 r      149.65- 151.95  1: pchchy | 3: x | 4: y
+  Q3  5 v      153.70- 156.35  1: - | 3: - | 4: y
+  Q3  6 x      158.60- 162.05  1: a | 3: deeodal | 4: -
+  Q3  7 k      164.35- 167.45  1: r | 3: - | 4: dar
+  Q3  8 m      167.50- 171.95  1: opaiin | 3: - | 4: -
+  Q3  9 p      172.70- 177.75  1: - | 3: vo | 4: -
+  Q3 10 169v   178.35- 183.10  1: dal | 3: - | 4: -
+  Q3 11 t      184.25- 188.45  1: karody | 3: - | 4: teodar
+  Q3 12 r?     189.50- 191.85  1: - | 3: tchor | 4: -
+  Q3 13 170    194.15- 196.60  1: v | 3: - | 4: -
+  Q3 14 171    197.75- 204.15  1: r | 3: sh | 4: -
+  Q3 15 y      206.25- 208.00  1: okeey | 3: - | 4: -
+  Q3 16 c      209.60- 212.40  1: - | 3: - | 4: otodal
+  Q3 17 172    215.20- 218.40  1: daram | 3: - | 4: -
+  Q4  1 o      219.85- 221.65  1: - | 3: - | 4: -
+  Q4  2 l      222.30- 224.15  1: - | 3: - | 4: -
+  Q4  3 d      225.30- 228.00  1: qokar | 3: dal | 4: -
+  Q4  4 r      229.95- 232.55  1: - | 3: - | 4: -
+  Q4  5 v      234.35- 236.65  1: okal | 3: 172 | 4: sheky
+  Q4  6 x      237.75- 241.05  1: - | 3: - | 4: -
+  Q4  7 k      242.70- 246.00  1: okal | 3: - | 4: -
+  Q4  8 m      247.20- 249.70  1: d | 3: daiin | 4: -
+  Q4  9 p      251.85- 257.95  1: l | 3: - | 4: -
+  Q4 10 169v   258.20- 263.05  1: - | 3: aiin | 4: oteeody
+  Q4 11 t      264.45- 269.20  1: - | 3: - | 4: -
+  Q4 12 r?     272.20- 274.55  1: dydas | 3: otal | 4: x
+  Q4 13 170    277.00- 280.10  1: - | 3: - | 4: -
+  Q4 14 171    281.25- 287.85  1: k | 3: daro | 4: l
+  Q4 15 y      289.95- 291.95  1: sher | 3: - | 4: -
+  Q4 16 c      293.00- 296.00  1: sher | 3: v | 4: -
+  Q4 17 172    297.30- 300.00  1: - | 3: - | 4: o

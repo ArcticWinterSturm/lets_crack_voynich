@@ -1,0 +1,58 @@
+## A what each variant could write, counted anew
+  T1 column: 15 words
+      1 an item of the wheel                     2   saly saiin
+      2 spelled from ring 4                      5   rary dary fary doly saiin
+      3 the shape of a frame, any fill           3   dary ykeol saiin
+      3 a frame with a fill that is not empty    1   ykeol
+      4 a body and an end                        6   sals dary saly salf saiin qokal
+  T2 after marks: 20 words
+      1 an item of the wheel                    20   okeeod lkeeol aros chedaiin eeety deeodal tchor kedar daiin saly okees soefchees sos rkedam ofol daiir opaiin 
+      2 spelled from ring 4                      4   aros daiin sos ofol
+      3 the shape of a frame, any fill           6   okeeod lkeeol aros daiin sos okeey
+      3 a frame with a fill that is not empty    3   okeeod lkeeol okeey
+      4 a body and an end                       20   okeeod lkeeol aros chedaiin eeety deeodal tchor kedar daiin saly okees soefchees sos rkedam ofol daiir opaiin 
+  T3 first line: 3 words
+      1 an item of the wheel                     1   pdaiin
+      2 spelled from ring 4                      1   pdaiin
+      3 the shape of a frame, any fill           1   pdaiin
+      3 a frame with a fill that is not empty    0   
+      4 a body and an end                        1   pdaiin
+  lines of f66r (32): 294 words
+      1 an item of the wheel                    32   pdaiin okal dar ar qokar sheky okeey r daiin dal daiir y l shes okees ydaiin otey aiin
+      2 spelled from ring 4                     59   pdaiin dy dar kol ar sheky kodary dyky rotaiin okaiin dol okyd ykol r dard kardy daiin lkar ol y l lor dor oka
+      3 the shape of a frame, any fill          35   pdaiin dy dar kol ar sheky dol okeey r daiin y l lor dor ry dary ydaiin aiin raiin lkeol
+      3 a frame with a fill that is not empty    2   okeey lkeol
+      4 a body and an end                       63   pdaiin okal qokal dy chedy dar ar qokar okaiin qoky okeey r dard daiin dal shedy daiir y shed l okar al shes o
+
+## B the same on 30 wheels with the items of rings 1, 3, 4 dealt anew among the places of their ring
+  the counts differ from those of the drawn wheel on 0 wheels of 30
+
+## C variant 3 as a rule on T2: the first mark in front, a fill, then o and the second mark (a mark that is an ending by itself goes without the o)
+  (o d) okeeod     the rule gives okeeeod okeeod okeod ood:  the rule
+  (l o) lkeeol     the rule gives lkeeeo lkeeo lkeo lo:  only with the marks turned or doubled
+  (yf) aros       the rule gives ykeeeof ykeeof ykeof yof:  no
+  (s y) chedaiin   the rule gives skeeey skeey skey sy:  no
+  (k) eeety      the rule gives k kke kkee kkeee:  no
+  (x) deeodal    the rule gives x xke xkee xkeee:  no
+  (vo) tchor      the rule gives vkeeeo vkeeo vkeo vo:  no
+  (sh) kedar      the rule gives sh shke shkee shkeee:  no
+  (172) daiin      the rule gives 172 172ke 172kee 172keee:  no
+  (v) saly       the rule gives v vke vkee vkeee:  no
+  (vs ar) okees      the rule gives vkeeeos vkeeos vkeos vos:  no
+  (o d) soefchees  the rule gives okeeeod okeeod okeod ood:  no
+  (l g) sos        the rule gives lkeeeog lkeeog lkeog log:  no
+  (f o) rkedam     the rule gives fkeeeo fkeeo fkeo fo:  no
+  (sh) ofol       the rule gives sh shke shkee shkeee:  no
+  (s y) daiir      the rule gives skeeey skeey skey sy:  no
+  (a r) opaiin     the rule gives akeeeor akeeor akeor aor:  no
+  (v r) okeey      the rule gives vkeeeor vkeeor vkeor vor:  no
+  (d o l) shkeal     the rule gives dkeeeo dkeeo dkeo do:  no
+  (o k) sher       the rule gives okeeeok okeeok okeok ook:  no
+  the rule gives the word that stands there on 1 of 20
+
+## D the finder's own frame (v3_ram.wrapped) on his two examples
+  marks o d, first quarter: his frame writes okeeod; on the wheel stands okeeod: the same
+  marks l o, first quarter: his frame writes lkeeo; on the wheel stands lkeeol: not the same
+
+## E 'marks as a setting': which daiin of ring 3 the finder's script takes for the item (172) daiin
+  ring 3 has daiin at 305.6 to 314.8 (after v) and 242.2 to 253.3 (after 172); next(...) takes the first, the item of T2 is the one after 172

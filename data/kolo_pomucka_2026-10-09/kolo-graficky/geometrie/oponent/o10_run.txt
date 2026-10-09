@@ -1,0 +1,102 @@
+A  THREADS
+opponent's places, gutter as seen (2912 | 94)
+   rary      48.7  place  1 o     off the ink 0.62, next nearest sign 1.78
+   sals      52.0  place  2 l     off the ink 0.00, next nearest sign 3.86
+   qor       56.6  place  3 d     off the ink 0.00, next nearest sign 3.42
+   dary      62.1  place  4 r     off the ink 0.00, next nearest sign 1.92
+   ykeol     67.5  place  5 v     off the ink 1.15, next nearest sign 2.15
+   saly      74.8  place  7 k     off the ink 0.00, next nearest sign 2.47
+   salf      82.3  place  9 f     off the ink 0.00, next nearest sign 0.72   <- the next sign is only 0.72 deg further
+   fary      90.4  place 10 169v  off the ink 0.00, next nearest sign 2.76
+   qotesy    97.7  place 11 t     off the ink 0.69, next nearest sign 0.96   <- the next sign is only 0.27 deg further
+   ykaly    104.4  place 13 170   off the ink 0.00, next nearest sign 2.84
+   doly     111.4  place 14 171   off the ink 0.00, next nearest sign 2.56
+   saiin    115.4  place 14 171   off the ink 0.00, next nearest sign 4.47
+   qokal    121.0  place 15 y     off the ink 0.00, next nearest sign 3.34
+   qolsa    126.1  place 16 c     off the ink 0.00, next nearest sign 3.76
+   raral    130.0  place 17 172   off the ink 0.00, next nearest sign 2.34
+   twin pairs on mirrored places: 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   threads in the ink of a sign or within 0.4 deg: 12 of 15
+seeker's places and gutter (2930 | 100)
+   rary      48.9  place  1 o     off the ink 0.75, next nearest sign 1.65   <- the next sign is only 0.89 deg further
+   sals      52.3  place  2 l     off the ink 0.00, next nearest sign 3.53
+   qor       56.7  place  3 d     off the ink 0.00, next nearest sign 3.35
+   dary      62.4  place  4 r     off the ink 0.18, next nearest sign 1.62
+   ykeol     67.8  place  5 v     off the ink 1.50, next nearest sign 1.80   <- the next sign is only 0.31 deg further
+   saly      75.0  place  7 k     off the ink 0.00, next nearest sign 2.36
+   salf      82.3  place  9 f     off the ink 0.00, next nearest sign 0.76   <- the next sign is only 0.76 deg further
+   fary      89.8  place 10 169v  off the ink 0.00, next nearest sign 2.17
+   qotesy    97.5  place 11 t     off the ink 0.40, next nearest sign 1.25   <- the next sign is only 0.84 deg further
+   ykaly    104.4  place 13 170   off the ink 0.00, next nearest sign 2.82
+   doly     111.4  place 14 171   off the ink 0.00, next nearest sign 2.53
+   saiin    115.4  place 14 171   off the ink 0.00, next nearest sign 4.46
+   qokal    121.0  place 15 y     off the ink 0.00, next nearest sign 3.32
+   qolsa    126.0  place 16 c     off the ink 0.00, next nearest sign 3.85
+   raral    129.7  place 17 172   off the ink 0.13, next nearest sign 2.02
+   twin pairs on mirrored places: 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   threads in the ink of a sign or within 0.4 deg: 12 of 15
+   (any angle of the quarter is in the ink of a sign or within 0.4 deg with chance 0.77: 11.6 of 15 expected)
+
+B  MORE OF THE SHEET HIDDEN IN THE BINDING (columns: points hidden) AND THE LEAF HIGHER OR LOWER (rows)
+lift   -20  -10    0   10   20   30   40   50   60   70   80   90  100  110  120  130  140  150
+ -40     4    4    4    2    1    1    1    0    0    1    2    2    2    2    2    2    4    4
+ -30     4    4    4    4    4    2    2    2    1    1    1    2    2    3    4    4    4    4
+ -20     4    4    4    4    4    4    3    4    3    3    3    1    4    4    4    4    4    4
+ -10     4    4    4    4    4    4    3    4    3    3    2    3    3    2    3    3    3    4
+  +0     4    4    4    4    4    3    2    2    2    2    2    2    2    2    2    3    3    3
+ +10     4    4    4    3    2    2    1    1    1    1    2    2    1    1    1    1    1    3
+ +20     4    3    3    2    1    1    1    1    1    1    1    1    1    1    1    1    1    1
+ +30     3    3    1    1    1    1    1    1    1    0    0    0    1    1    1    1    1    1
+ +40     1    1    1    1    1    1    1    0    0    0    0    0    0    1    1    1    1    1
+which pairs hold, leaf as registered, by points hidden:
+   hidden   0: 4 of 6  rary|raral qor|qokal dary|doly ykeol|ykaly        places: rary=o sals=l qor=d dary=r ykeol=v saly=k salf=f fary=169v qotesy=t ykaly=170 doly=171 saiin=171 qokal=y qolsa=c raral=172
+   hidden  20: 4 of 6  rary|raral qor|qokal dary|doly ykeol|ykaly        places: rary=o sals=l qor=d dary=r ykeol=v saly=k salf=f fary=169v qotesy=t ykaly=170 doly=171 saiin=171 qokal=y qolsa=c raral=172
+   hidden  40: 2 of 4  qor|qokal dary|doly                               places: rary=l sals=l qor=d dary=r ykeol=x saly=k salf=f fary=169v qotesy=t ykaly=170 doly=171 saiin=171 qokal=y qolsa=c raral=172
+   hidden  60: 2 of 4  rary|raral qor|qokal                              places: rary=l sals=l qor=d dary=v ykeol=x saly=k salf=f fary=169v qotesy=t ykaly=170 doly=171 saiin=171 qokal=y qolsa=c raral=c
+   hidden  80: 2 of 4  rary|raral qor|qokal                              places: rary=l sals=l qor=d dary=v ykeol=x saly=k salf=f fary=169v qotesy=t ykaly=170 doly=171 saiin=171 qokal=y qolsa=c raral=c
+   hidden 100: 2 of 4  rary|raral qor|qokal                              places: rary=l sals=l qor=d dary=v ykeol=x saly=k salf=f fary=169v qotesy=t ykaly=170 doly=171 saiin=171 qokal=y qolsa=c raral=c
+   hidden 150: 3 of 5  rary|raral qor|qokal dary|doly                    places: rary=l sals=d qor=r dary=v ykeol=x saly=k salf=f fary=169v qotesy=t ykaly=170 doly=170 saiin=171 qokal=171 qolsa=y raral=c
+
+C  THE MIRROR OF THE GEOMETRY (threads mirrored over the horizontal axis of the wheel, 90 deg)
+   rary      48.7 <-> raral    130.0  (mirror image of the first:  131.3)  twins: yes
+   sals      52.0 <-> qolsa    126.1  (mirror image of the first:  128.0)  twins: no
+   qor       56.6 <-> qokal    121.0  (mirror image of the first:  123.4)  twins: yes
+   dary      62.1 <-> saiin    115.4  (mirror image of the first:  117.9)  twins: no
+   ykeol     67.5 <-> doly     111.4  (mirror image of the first:  112.5)  twins: no
+   saly      74.8 <-> ykaly    104.4  (mirror image of the first:  105.2)  twins: no
+   salf      82.3 <-> qotesy    97.7  (mirror image of the first:   97.7)  twins: no
+
+D  THE WORDS DEALT ANEW AMONG THE FIFTEEN PLACES OF THE COLUMN (2000 deals, geometry kept)
+   twin pairs: 0: 667  1: 806  2: 434  3: 78  4: 12  5: 3   (as written: 4)
+
+E  OTHER QUARTERS OF THE ROW TURNED TO THE LEAF
+   quarter 1, ninth place on the ninth place of quarter 2     : 4 of 6   rary|raral qor|qolsa dary|doly ykeol|ykaly
+   quarter 1, 169v on 169v of quarter 2                       : 4 of 5   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 1, middle of the quarter on the middle of quarter 2: 4 of 5   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 2, ninth place on the ninth place of quarter 2     : 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 2, 169v on 169v of quarter 2                       : 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 2, middle of the quarter on the middle of quarter 2: 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 3, ninth place on the ninth place of quarter 2     : 1 of 4   dary|doly
+   quarter 3, 169v on 169v of quarter 2                       : 1 of 4   dary|doly
+   quarter 3, middle of the quarter on the middle of quarter 2: 3 of 5   rary|raral qor|qokal dary|doly
+   quarter 4, ninth place on the ninth place of quarter 2     : 4 of 5   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 4, 169v on 169v of quarter 2                       : 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   quarter 4, middle of the quarter on the middle of quarter 2: 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+
+F  A ROW OF SEVENTEEN EVEN PLACES OVER THE SPAN OF THE SECOND QUARTER
+   2 of 6   rary|raral qor|qokal
+
+G  THE AXIS MOVED
+   axis at place  8.0: 2 of 5   sals|saiin saly|salf
+   axis at place  8.5: 0 of 5   
+   axis at place  9.0: 4 of 6   rary|raral qor|qokal dary|doly ykeol|ykaly
+   axis at place  9.5: 1 of 5   qor|qolsa
+   axis at place 10.0: 0 of 5   
+
+H  OTHER PLAIN RULES FOR A TWIN (as written | dealt anew, mean of 2000)
+   seeker: first two glyphs, or first and last   : 4 of 6  rary|raral qor|qokal dary|doly ykeol|ykaly   | 0.98   (twins among all 105 pairs of words: 15)
+   same first glyph                              : 4 of 6  rary|raral qor|qokal dary|doly ykeol|ykaly   | 0.98   (twins among all 105 pairs of words: 15)
+   same first two glyphs                         : 3 of 6  rary|raral qor|qokal ykeol|ykaly             | 0.88   (twins among all 105 pairs of words: 14)
+   same last glyph                               : 2 of 6  dary|doly saly|qotesy                        | 1.54   (twins among all 105 pairs of words: 24)
+   same first and last glyph                     : 1 of 6  dary|doly                                    | 0.07   (twins among all 105 pairs of words: 1)
+   same last two glyphs                          : 0 of 6                                               | 0.46   (twins among all 105 pairs of words: 7)

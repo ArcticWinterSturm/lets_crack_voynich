@@ -1,0 +1,123 @@
+# Oponentura směru „list f66r jako ukázka“ (9. 10. 2026)
+
+Sedm kandidátů hledajícího agenta (`../poznamky.md`) přepočítaných vlastním kódem, projetých přes všechny položky sady, zkoušených proti přeházenému kolu a znovu rozdaným znakům a prohlédnutých na výřezech ze skenů `f57v`, `f66r`, `f49v` a `f76r`. Do repozitáře ani do složky hledajícího jsem nezapsala nic.
+
+**Jednou větou:** nepřežil žádný. Počty hledajícího sedí, ale K1 dělá zásoba písmen a čtení jednoho znaku, K3 je známá věc o druhých řádcích odstavců a jeden řádek k tomu, K4 a K5 jsou každý jedno místo, a K2 padl na listu, o kterém hledající psal, že v knize není: `f76r` má před řádky devět znaků a u `r` tam stojí dvě `k` a žádné `cth`.
+
+Žádný z kandidátů není postup: nikam nevstupuje písmeno otevřeného textu a nevzniká slovo. To hledající říká sám; tady jde o to, co z pravidelností drží.
+
+## K1. Slovo sloupce je běh sousedních znaků čtvrtého prstence
+
+**Verdikt: nepřežil.**
+
+- **Počet sedí:** těsné okno má 9 slov z 15 (`rary`, `sals`, `qor`, `dary`, `saly`, `salf`, `ykaly`, `qolsa`, `raral`), ze slov o třech kusech 6 z 8.
+- **Přeházený prstenec to dává zřídka:** 300 náhodných pořadí, obvykle 4 slova, rozpětí 0 až 9; devět a víc nejvýš třikrát ze 300, ať se hýbe všechno, nebo jen položky, které slovo sloupce může použít. Šest schválně špatných pořadí hledajícího (3 až 7) rozpětí podcenilo, ale směr měl správně.
+- **Znovu rozdaná písmena to dávají často, a to rozhoduje.** Prstenec nechám, jak je nakreslený, a kusy všech patnácti slov rozdám mezi slova znovu: těsné okno má obvykle 7 slov, devět a víc 34krát ze 300 (41krát, když si každé slovo nechá své `l`, `ar`, `dar`, `aiin`). Slova složená náhodně z týchž písmen sedí skoro stejně dobře jako slova sloupce.
+- **Proč to tak je:** prstenec je k téhle šabloně vstřícný sám. Z 81 dvojic souhlásek s `l` nebo `ar` mezi nimi jich má těsné okno 24 (přeházený prstenec obvykle 12 až 13, čtyřiadvacet nejvýš dvakrát ze 300). Pět `l` a pět háčků prstence stojí po dvojicích (viz „Co zbylo“), takže `s` + `l` + cokoli sedí u 7 souhlásek z 8. Vzácné je pořadí prstence, ne to, která slova si sloupec vybral.
+- **Stojí na čtení jednoho znaku.** `rary` (`ar` `o` `r?` `y`) a `qor` (`o` `r?`) berou za `r` znak na 104° až 108°. Na výřezu (`kolo_p4_084_118.jpg`) je to krátká vodorovná čárka s nožkou a nad ní odtržená kapka; `r` v `ar` hned vedle vypadá jinak. Bez něj sedí 7 slov z 15 a znovu rozdaná písmena dají sedm a víc 96krát ze 300.
+- **Pět háčků prstence je jeden tvar** (323°, 24°, 70°, 137°, 282°; `kolo_p4_012_050.jpg`, `kolo_p4_058_076.jpg`, `kolo_p4_124_150.jpg`, `kolo_p4_268_304.jpg`, `kolo_p4_310_330.jpg`), přepis z nich dva čte `r` a tři `s`. K1 potřebuje obojí: `s` pro `sals`, `saly`, `salf`, `qolsa` a `r` pro `raral`. Čteno jednotně jako `s` sedí 7 z 15 (rozdaná písmena obvykle 6), jednotně jako `r` 4 z 15 (obvykle 4).
+- **Čtvrtý krok (znaky vedle slova jsou zbytek místa) nedrží.** Ze 13 znaků „v okně“ je 9 písmenem slova, takže v okně stojí z definice. Zbylé čtyři a tři „nad oknem“ je 7 znaků; skupiny znaků rozdané mezi slova znovu dají obvykle taky 7. V těsných oknech jsou takové znaky 2, rozdané obvykle 2.
+- **Na dalším materiálu nic:** slova prstenců 1 a 3 ze stejné zásoby mají těsné okno u 4 ze 17 (o třech kusech; přeházený prstenec obvykle 2, čtyři a víc 73krát ze 300), slova textu listu u 8 ze 46.
+- **Je to stará věc.** Jádro je běh `f` `s` `y` `l` `k` na konci první čtvrtiny proti `salf`, `saly`, `ykaly`: totéž místo neslo zarovnání sloupce slov se čtvrtým prstencem (teorie 3 na stránce), které padlo na stejných háčcích. A je to hledání, kde na kole leží slovo, jen s volným pořadím písmen.
+- **Prstem a zpět:** nejde. Nic nevstupuje, pořadí kusů je volné, a z místa `f` `s` `y` `l` jde stejným pravidlem složit `saly`, `salf`, `sals` i jiná slova.
+
+**Co zbylo:**
+
+- **Pět `l` a pět háčků čtvrtého prstence stojí po dvojicích.** Třikrát `l` háček (314° a 321°, 60° a 67°, 127° a 135°), jednou háček `l` (280° a 284°), jednou háček `y` `l` (22° a 35°). Mezi dvojicemi stojí zbytek prstence v pěti kusech: `m aiin d 170 c f`, `k x`, `171 ar o ? y t`, `d y dar teodar otodal sheky oteeody x`, `o v`. Při přeházeném pořadí stojí hned vedle `l` obvykle jeden háček z pěti, čtyři a víc 4krát ze 300 (`k1_hacky_u_l_run.txt`). Na čtení háčku jako `r` nebo `s` to nestojí, jen na tvaru. Tohle dělalo K1 vzácným.
+- **Slova sloupce jsou psaná jen souhláskami, které čtvrtý prstenec nese jako samostatné znaky** (`r`, `s`, `y`, `l`, `d`, `k`, `f`, `t`), k tomu `a`, `o`, `e`, `i`, `n`, `q`; bez `ch`, `sh`, `p`.
+- Dvě místa, která už na stránce jsou: `y` `l` `k` pod `y` `c` 172 u `ykaly`; `ar` `o` u slov na `-ary`.
+
+## K2. Znak `r` (a jeho dvojka) jde s `t` a `cth`, znak `o` s `k` a `ckh`
+
+**Verdikt: nepřežil.** Na sadě drží jen polovina o `cth` a jen na f49v; na listu mimo sadu pravidlo selhalo.
+
+- **f49v sedí a počet je správně:** řádky třetího místa šestice (3, 11, 18) mají `cth` ve 3 ze 3 a nesou 4 z 5 `cth` stránky; `cth` má na stránce jen ještě řádek 23. Řádky druhého místa (2, 10, 17) mají `ckh` ve 2 ze 3.
+- **Kontrola:** řádky rozdané mezi znaky znovu, 2000 rozdání: některé místo šestice má `cth` ve všech třech řádcích 21krát, `ckh` 6krát. Na f49v to tedy samo nevychází.
+- **„Jde s `t`“ neplatí, jde jen `cth`.** Ze 7 „`t` z 9“ jsou čtyři ta `cth` sama; holé `t` má třetí místo ve 3 z 5 holých vysokých znaků, stránka ve 20 z 58.
+- **Polovina o znaku `o` neplatí.** Na f66r hledající počítá `o` u řádků 2, 7 a 29 (`k` v 10 z 10) a řádek 24, který stránka dává znaku `o`, přesunul k dvojici `t` `o`. S ním je to `k` ve 13 z 15, což je obyčejná převaha `k` na listu (102 ze 142), a `ckh` má 1 řádek ze 4.
+- **f66r je jeden řádek.** Znak u řádku 27 je háček s uzavřeným obloukem, šikmým tahem a patkou (`f66r_znak_r27.jpg`), jak ho čte přepis; znaky u řádků 3 a 19 čtené `s` mají delší náběh a otevřenější oblouk (`f66r_znak_r19.jpg`, `f66r_znaky_r2_r4.jpg`), na listu se tedy od `r` rozeznat dají. Jen `r`: `cth` v 1 řádku z 1; `cth` má na listu 8 řádků z 32. Háčky dohromady: ve 2 ze 3, `t` v 5 z 12.
+- **Ten jeden řádek si bere i K5.** Řádek 27 leží uvnitř úseku 24 až 27, který K5 vysvětluje dvěma znaky `t`. Obojí naráz počítat nejde.
+- **f76r: tady pravidlo selhalo.** Hledající píše, že jiný list se znaky před řádky v knize není. Je: f76r má v levém okraji prvního odstavce devět znaků, `s` `d` `q` `s` `o` `l` `k` `r` `s`, přepis je vede jako lokusy `L0` a na skenu stojí každý u svého řádku (`f76r_okraj_a.jpg`, `_b`, `_c`). Řádek se znakem `r` (`cheo,r ain okaiin dain chey dalshedy qokaiin…`) má dva vysoké znaky, oba `k`, a žádné `cth`. Všechny čtyři řádky s háčkem (`s`, `s`, `r`, `s`): `cth` v 0 ze 4, `t` ve 2 z 15. Řádek se znakem `o`: `k` ve 3 ze 4, bez `ckh`. V odstavci má `cth` 8 řádků z 29.
+- **Na kole (T2) taky ne:** za značkami s `r` stojí `opaiin` (`a` `r`) a `okeey` (`v` `r`), tedy `p` a `k`.
+- **Čtení `cth` na f49v jsem nevyvrátila.** U řádků 11, 18 a 23 jsou na výřezech vidět obě kličky (`f49v_r10_r12.jpg`, `f49v_r18_cth.jpg`, `f49v_r23_cth.jpg`), `ckh` řádků 2, 10 a 12 má jednu. Dvě slova třetího řádku jsou na skenu o 1 500 bodech příliš bledá (`f49v_r3_kontrast.jpg`); druhé z nich kličky nejspíš má.
+- **Kolo v tom nehraje.** Pravidlo se neptá, kde co na kole stojí, a prst nepotřebuje. Je to „znak vybírá podobu“, ne krok šifry.
+
+**Co zbylo:** jedna věc na jednom listu, a je to nejpevnější zbytek z celého směru. Na f49v jdou vysoké znaky v lavici s místem v šestici: `ckh` u druhého místa (2 ze 3), `cth` u třetího (3 ze 3). Řádky 2 a 3 a řádky 10 a 11 vypadají jako tatáž dvojice řádků napsaná dvakrát (`qokchy qokchod sho ckhy` / `chotchy chcthy cthey koddy` proti `qoksho daiin shckhy dar` / `dchol cthol daiin choky`). Jako pravidlo o znaku `r` to na f66r a f76r neplatí.
+
+## K3. Číslovaný znak, řádek začne slovem na `-aiin` nebo `-aiir`
+
+**Verdikt: nepřežil.**
+
+- **Počet sedí:** řádky 9 (169, `dsholdaiir`), 22 (172, `saiir`) a 25 (195, `ydaiin`), 3 ze 3. Slovem na `-aiin` nebo `-aiir` začíná 6 řádků z 32; hledající píše 8, protože počítá i `sair`, které pravidlo, jak je napsané, nezahrnuje.
+- **Dva ze tří jsou známá věc.** Řádky 9 a 22 jsou druhé řádky odstavců. Že číslované znaky stojí u druhých řádků a že druhé řádky začínají na `sair`/`saiir`, je na stránce jako teorie 9 a 10. Nový je jen řádek 25, a mezi 22 řádky, které nejsou první ani druhé v odstavci, začínají takhle tři (25, 27, 31).
+- **Stojí na řezu jednoho slova.** Korpus v podobách s řezem slitých slov dělí `dsholdaiir` na `dshol` a `daiir`; pak sedí 2 ze 3. Na výřezu (`f66r_r9_zacatek.jpg`) je `dshol` bledé a `daiir` tmavší, mezera vidět není.
+- **Jinde v sadě nesedí:** f49v, znak 164, řádek `dcho d chol…`, 0 z 1. Na kole 172 → `daiin` ano, 169 ve značce `vo` → `tchor` ne; ve čtvrtém prstenci 170 → `c` a 171 → `ar`.
+- **Třetí krok (čtenář první slovo přeskočí)** se nedá zkusit ničím.
+
+**Co zbylo:** drobnost k druhým řádkům odstavců. Z pěti druhých řádků listu mají dva číslovaný znak a začínají slovem na `-aiir` (`dsholdaiir`, `saiir`), dva mají obyčejný znak (`o`, `s`) a začínají `sair`, pátý má `f` a `dalcheeeky`. A na třetím prstenci stojí `172` `daiin`.
+
+## K4. Dva znaky u jednoho řádku jsou značková dvojice
+
+**Verdikt: nepřežil, jedno místo** (tak ho hodnotí i hledající).
+
+- **Počet sedí:** slovo tvaru `o…od(y)` má 7 řádků z 32 a oba řádky s dvojicí ho mají (18 `okeody`, 24 `qoteeod`). Dva řádky vybrané jakkoli ho mají oba ve 21 dvojicích ze 496.
+- **Stojí na přiřazení dvou znaků.** Ve čtvrtém odstavci jsou 4 znaky na 3 řádky, v pátém 13 na 12 (`f66r_odst3_4.jpg`, `f66r_odst5_horni.jpg`). `o` stojí nad `d` vlevo od iniciály řádku 18; `t` stojí patou na účaří řádku 24 a `o` mezi řádky 24 a 25. Čtení „dvojice u jednoho řádku“ je možné, stejně jako „znak navíc“ ze stránky nebo `o` u řádku 25. Rozhodnout to nejde.
+- **Pravidlo se mezi dvěma případy ohýbá.** Na kole dává dvojice kraje slova (`o` `d` → `o`…`od`, `l` `o` → `l`…`ol`) a vysoký znak je pokaždé `k`. U řádku 24 bere hledající z dvojice `t` `o` vysoký znak a `d` na konci nemá odkud.
+
+**Co zbylo:** řádek 24 nese obě slova listu na `-eeod` (`ysheeod`, `qoteeod`) hned za sebou; kolo má `-eeod` jen v `okeeod` za značkami `o` `d`.
+
+## K5. `t` před řádkem přepíná mezi `k` a `t`
+
+**Verdikt: nepřežil, jedno místo** (tak ho hodnotí i hledající).
+
+- **Počet sedí:** mezi oběma `t` (řádky 24 až 27) je `t` v 15 z 22 vysokých znaků, na zbytku listu ve 25 ze 120. Řádek 28 u druhého `t` má šest `k` ze šesti.
+- **Na skenu obě `t` stojí, kde říká:** patou na účaří řádků 24 a 28 (`f66r_odst5_horni.jpg`).
+- **Kontrola:** každá dvojice míst sloupce jako „zapni“ a „vypni“, 559 dvojic; úsek aspoň tak bohatší na `t` (s deseti a více vysokými znaky) dá 5 z nich, všechny kolem řádků 25 až 27. Samo to tedy nevychází.
+- **Je to jeden úsek a dva znaky, pravidlo se neopakuje.** Stejný přepínač zkoušený s ostatními opakovanými znaky listu nedá nic. Na f49v mezi oběma znaky `k` (řádky 7 a 25) je `t` v 19 ze 45 a mimo ně v 6 z 21, tedy obráceně. Na f76r znak `t` není.
+- **Pátý odstavec je na `t` bohatší celý** (24 z 56, ostatní odstavce 16 z 86); úsek 25 až 27 je jeho vrchol.
+
+**Co zbylo:** na listu je jediný úsek, kde převažuje `t` (řádky 25 až 27, 13 ze 17), začíná řádek po prvním znaku `t` a končí přesně u druhého. Materiál pro stav, který drží přes několik řádků; jedno místo.
+
+## K6. Albertiho první a druhá metoda doslova
+
+**Verdikt: mrtvý, potvrzeno.** První znak řádku padne pod číslovaný znak u 8 z 18 řádků; s prstencem otočeným podle znaku jiného řádku vyjde 9,3 z 18. Skript hledajícího má v popisu „všechna čtyři místa znaku v řadě“, ale bere jen první; zbylá tři dají 12, 7 a 7 z 18 proti 9,0, 6,9 a 6,3.
+
+## K7. Znak řádku jako adresa na řadě
+
+**Verdikt: mrtvý, potvrzeno.** Vlastním kódem 14 řádků z 27, bez vlivu znaku asi 14,8. I `q` před `o` po slově na `-y` sedí: 17 z 24 proti 5 ze 14.
+
+## Chyby v práci hledajícího
+
+- **„Jiný list se znaky před řádky v knize není.“** Je, f76r (`s` `d` `q` `s` `o` `l` `k` `r` `s`); stránka ho mezi listy se samostatným `r` a `s` jmenuje. K2 na něm selhal.
+- **K1, „13 znaků z 34 v okně slova“:** 9 z nich je písmeno slova a v okně stojí z definice.
+- **K1, příklad `qolsa`:** text bere `x` za zbylý kus běhu, vlastní výpis hledajícího má okno `s` `l` `o` a `x` vede jako „ani jedno“.
+- **K1, čtení:** položka na 104° až 108° vstupuje do počtu jako `r`, i když na všech obrázcích nese otazník a na skenu je to jiný znak než háčky.
+- **K2, znak `o` na f66r:** „`k` v 10 z 10“ vynechává řádek 24.
+- **K2, „`t` v 7 z 9“ na f49v:** čtyři ze sedmi jsou ta `cth`, o která jde.
+- **K3, základ „8 řádků z 32“:** počítá i `sair`; podle pravidla je to 6 z 32.
+- **`hra1_index_v.py`:** popis říká čtyři místa znaku, kód bere první.
+- **`hra8`:** šest pevných pořadí je málo; rozpětí náhodných je 0 až 9, ne 3 až 7.
+
+Moje vlastní dva přehmaty v kódu (porovnání seznamu s číslem; prstenec míchaný pro každou trojici zvlášť) jsem opravila dřív, než vznikla čísla výš.
+
+## Co zbylo jako materiál
+
+1. **f76r je třetí list se znaky před řádky** a nikdo ho zatím nepoužil. Devět znaků u řádků 4, 6, 8, 11, 14, 17, 21, 24 a 29 prvního odstavce; je mezi nimi `q`, které v řadě kola není, a žádný číslovaný. Každé pravidlo „znak → řádek“ se na něm dá zkusit.
+2. **f49v:** `cth` u třetího místa šestice (3 ze 3), `ckh` u druhého (2 ze 3); řádky 2 a 3 se opakují v řádcích 10 a 11.
+3. **f66r:** úsek s `t` (řádky 25 až 27) mezi dvěma znaky `t`; druhé řádky odstavců s `-aiir` u čísla a `sair` u obyčejného znaku; obě `-eeod` v řádku 24.
+4. **Čtvrtý prstenec:** pět háčků je jeden znak, znak u 106° jiný; pět `l` a pět háčků stojí po dvojicích a dělí prstenec na pět kusů.
+
+## Soubory
+
+Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+- `oplib.py`: kolo, listy f66r a f49v ze syrového přepisu, znaky u řádků.
+- `k0_co_mam.py`, `k0_co_mam_run.txt`: prstence s úhly a oba listy po řádcích.
+- `k1_okna.py`, `k1_okna_run.txt`: okna, čtení háčků, přeházený prstenec, znaky vedle slov.
+- `k1_nuly.py`, `k1_nuly_run.txt`: tři způsoby přeházení, jiná slova, šablona.
+- `k1_pismena.py`, `k1_pismena_run.txt`: písmena slov rozdaná znovu.
+- `k1_hacky_u_l.py`, `k1_hacky_u_l_run.txt`: háčky čtvrtého prstence vedle `l`.
+- `k2_k5_znaky.py`, `k2_k5_znaky_run.txt`: K2 až K5 s kontrolami.
+- `k2_f76r.py`, `k2_f76r_run.txt`: K2 na f76r.
+- `k6_k7_alberti.py`, `k6_k7_alberti_run.txt`: K6, K7 a `q` před `o`.
+- `vyrez.py`, `vyrez_kolo.py` a výřezy `kolo_p4_*.jpg`, `f66r_*.jpg`, `f49v_*.jpg`, `f76r_*.jpg`.

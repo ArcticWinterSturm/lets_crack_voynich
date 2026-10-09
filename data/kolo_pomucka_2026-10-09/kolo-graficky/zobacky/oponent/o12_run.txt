@@ -1,0 +1,18 @@
+the half with f in the row: 304.3 to 134.1 degrees clockwise
+   ring 1 soefchees     3.1  written with f, lies in the half with f
+   ring 1 defo         32.7  written with f, lies in the half with f
+   ring 1 f            38.6  written with f, lies in the half with f
+   ring 1 ofol         64.5  written with f, lies in the half with f
+   ring 1 pchchy      152.3  written with p, lies in the half with p
+   ring 1 opaiin      170.4  written with p, lies in the half with p
+   ring 3 ofchey      335.6  written with f, lies in the half with f
+   ring 3 yf           70.9  written with f, lies in the half with f
+   ring 4 f            17.0  written with f, lies in the half with f
+pchchy read p: real 9 of 9 in the right half; dealt rings {1: 9, 2: 34, 3: 57, 4: 94, 5: 105, 6: 60, 7: 32, 8: 8, 9: 1}; as many or more 1 of 400
+pchchy read f: real 8 of 9 in the right half; dealt rings {1: 4, 2: 21, 3: 52, 4: 101, 5: 99, 6: 76, 7: 35, 8: 11, 9: 1}; as many or more 12 of 400
+
+== K4: ring 3 a quarter back, its end beak under each y of the row; where its first three words then lie and what stands on the axis
+   y of Q1: ring 3 by +95.6; its start (daiin) under Q2, where the row has f on the axis; its vo under r of Q4 (-1.5)
+   y of Q2: ring 3 by -173.0; its start (daiin) under Q3, where the row has p on the axis; its vo under t of Q1 (-0.4)
+   y of Q3: ring 3 by -86.9; its start (daiin) under Q4, where the row has p on the axis; its vo under 169v of Q2 (-0.9)
+   y of Q4: ring 3 by -3.0; its start (daiin) under Q1, where the row has f on the axis; its vo under p of Q3 (-1.9)

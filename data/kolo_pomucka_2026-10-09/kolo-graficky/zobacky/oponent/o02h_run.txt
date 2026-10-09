@@ -1,0 +1,5 @@
+yf and vo split, 1.0 deg (15 marks): drawn 6, drawn or best other turn (+33.0) 12; gaps: median 9, most 12, as many or more 2 of 200; blocks: median 9, most 12, as many or more 6 of 200
+yf split, 0.75 deg (14 marks): drawn 6, drawn or best other turn (+62.5) 13; gaps: median 7, most 11, as many or more 0 of 200; blocks: median 7, most 10, as many or more 0 of 200
+yf and vo split, 0.75 deg (15 marks): drawn 6, drawn or best other turn (+62.5) 12; gaps: median 7, most 11, as many or more 0 of 200; blocks: median 8, most 10, as many or more 0 of 200
+nothing split, 1.0 deg (13 marks): drawn 7, drawn or best other turn (+62.5) 13; gaps: median 8, most 11, as many or more 0 of 200; blocks: median 8, most 11, as many or more 0 of 200
+yf split, 1.25 deg (14 marks): drawn 6, drawn or best other turn (+62.0) 13; gaps: median 9, most 12, as many or more 0 of 200; blocks: median 9, most 12, as many or more 0 of 200

@@ -1,0 +1,6 @@
+words: 34863; with a tall sign (k, t, p, f): 15654
+  k: followed by 0, 1, 2, 3, 4+ e: 5595 1570 1861 162 3   three or more: qokeeey 28 okeeey 24 olkeeey 11 keeey 10 okeeedy 7 lkeeey 7
+  t: followed by 0, 1, 2, 3, 4+ e: 3706 800 591 41 0   three or more: oteeey 7 yteeey 4 teeedy 4 qoteeey 3 qoteeedy 3 qoteees 2
+  p: followed by 0, 1, 2, 3, 4+ e: 1290 2 0 1 0   three or more: qopeeedar 1
+  f: followed by 0, 1, 2, 3, 4+ e: 352 0 1 0 0   three or more: 
+runs of e by what stands before them: after a bench 7684  after a tall sign 5032  elsewhere 719

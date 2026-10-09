@@ -1,0 +1,12 @@
+prstenec4 same drawn 2 best elsewhere 3 median 1 turns as many or more 130
+    olkeedal:d/otodal:d olkeedal:l/otodal:l
+prstenec4 twins drawn 4 best elsewhere 6 median 2 turns as many or more 56
+    otodaram:t/k:k otodaram:r/l:l olkeedal:d/otodal:d olkeedal:l/otodal:l
+prstenec2 same drawn 4 best elsewhere 5 median 1 turns as many or more 8
+    otodaram:d/d:d otodaram:r/r:r olkeedal:l/l:l otardaly:r/r:r
+prstenec2 twins drawn 5 best elsewhere 7 median 1 turns as many or more 31
+    otodaram:d/d:d otodaram:r/r:r oparairdly:l/r:r olkeedal:l/l:l otardaly:r/r:r
+prstenec3 same drawn 2 best elsewhere 5 median 1 turns as many or more 251
+    otodaram:r/dkedar:r otardaly:d/daro:d
+prstenec3 twins drawn 2 best elsewhere 5 median 2 turns as many or more 434
+    otodaram:r/dkedar:r otardaly:d/daro:d

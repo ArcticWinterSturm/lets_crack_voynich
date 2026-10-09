@@ -1,0 +1,31 @@
+== the column on ring 4 in another order ==
+  as drawn: tight 9 of 15
+  every item anywhere      300 orders: from 0 to 9, middle 4; 9 or more 1 times
+  long words stay          300 orders: from 0 to 9, middle 4; 9 or more 2 times
+  only usable items move   300 orders: from 0 to 9, middle 5; 9 or more 3 times
+
+== the same rule on other words, ring as drawn against the ring with only usable items moved ==
+  column of f66r             2 pieces: tight  3 of  4; other order from 0 to 4, middle 2; as many or more 90 of 300
+                             tight: sals qor dary
+  column of f66r             3 pieces: tight  6 of  8; other order from 0 to 6, middle 2; as many or more 1 of 300
+                             tight: rary saly salf ykaly qolsa raral
+  column of f66r             4 pieces: tight  0 of  3; other order from 0 to 2, middle 0; as many or more 300 of 300
+                             tight: -
+  words of rings 1 and 3     2 pieces: tight  8 of 14; other order from 0 to 10, middle 6; as many or more 52 of 300
+                             tight: daiin dal ddal eeety soeos sos yf yty
+  words of rings 1 and 3     3 pieces: tight  4 of 17; other order from 0 to 9, middle 2; as many or more 73 of 300
+                             tight: dydas otey oty saly
+  words of rings 1 and 3     4 pieces: tight  0 of  2; other order from 0 to 1, middle 0; as many or more 300 of 300
+                             tight: -
+  words of the text of f66r  2 pieces: tight 11 of 16; other order from 2 to 13, middle 9; as many or more 63 of 300
+                             tight: aly daiin dal dard dary dy kal ld ol raiin ry
+  words of the text of f66r  3 pieces: tight  8 of 46; other order from 0 to 22, middle 6; as many or more 119 of 300
+                             tight: alkey daly ldy lor oteey otey qotey qoty
+  words of the text of f66r  4 pieces: tight  2 of 27; other order from 0 to 17, middle 0; as many or more 82 of 300
+                             tight: otalor qoteoly
+
+== what the rule would let a scribe make: consonant + a + (l | r as ar) + consonant ==
+  sets of two consonants and l or ar: 81; tight on the ring as drawn: 24
+  r+l+y  r+ar+y  r+ar+l  r+l+k  r+l+t  r+l+x  r+l+o  r+ar+o  s+l+d  s+l+f  s+l+y  s+l+k  s+l+t  s+l+x  s+l+o  d+l+y  d+l+t  f+l+y  y+l+k  y+l+t  y+l+x  y+ar+o  k+l+x  x+l+o
+  ring in another order (every item anywhere): from 4 to 21, middle 12; 24 or more 0 of 300
+  ring in another order (only usable items move): from 3 to 24, middle 13; 24 or more 2 of 300

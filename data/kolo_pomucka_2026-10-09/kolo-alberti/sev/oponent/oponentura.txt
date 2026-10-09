@@ -1,0 +1,119 @@
+# Oponentura směru „šev z kotouče“ (9. 10. 2026 ráno)
+
+Oponovala jsem pět kandidátů z `../poznamky.md`. Počty jsem přepočítala vlastním čtenářem přepisu a vlastní tabulkou švu (`op_lib.py`), kolo beru z virtuálního kola, tvary jsem si vyřízla ze skenů. Do repozitáře ani do souborů hledající jsem nezapsala nic.
+
+**Jednou větou:** postup čtený z kola nepřežil žádný; drží jediná věc, a to jako pozorování na listu, ne jako postup: znak napsaný před řádkem se k prvnímu glyfu řádku má jako konec slova k začátku dalšího (f66r 11 z 16, se znaky rozdanými znovu obvykle 6; na f76r 3 ze 7, rozdané obvykle 1; na f49v ne).
+
+| kandidát | verdikt | proč jednou větou |
+|---|---|---|
+| K1 klíč před slovem | **přežil zúžený:** pozorování ano, postup v krocích ne | 11 z 16 drží proti přeházení i na třetím listu; kroky kandidáta doslova dají 4 z 8 a z kola čtené nejsou |
+| K2 dvakrát tentýž běh | nepřežil | sporný znak není 170; shoda stojí na druzích střižených podle té dvojice (bez nich 5 z 9, to dá každé desáté přeházení) |
+| K3 zrcadlo řady | nepřežil | jedna shoda na jedné řadě; sloupce znaků před řádky nesou `o`, `l`, `r`, které pravidlo zakazuje |
+| K4 ob jedno po prstenci | nepřežil | 6 z 15 po směru i proti; přeházený prstenec dá aspoň tolik ve 44 případech z 200 |
+| K5 stálý kus K | nepřežil | nic nevyčnívá a „nejlepší K“ se mění podle toho, jak se místo měří |
+
+## K1. Klíč před slovem: znak sloupce dělá totéž co poslední znak předchozího slova
+
+**Co jsem čekala, že ho shodí, a neshodilo.**
+
+- **Přepočet sedí.** Dvojici (znak sloupce, první glyf prvního slova řádku) má šev textu podoby B rád u 11 řádků, vyhýbá se jí u 3, u 2 neříká nic. Řádků se znakem, kterým slova končí, je 17, ne 16; sedmnáctý (`d` před `psheody`) se posoudit nedá.
+- **Všechny položky.** Prošla jsem všech 32 řádků; u 15 znak slova nekončí (`f`, `x`, `sh`, 169, 172, 195, `c`, `t`, `p`) a míra o nich mlčí.
+- **Přeházení.** Skutečný list 11; znaky rozdané mezi řádky znovu obvykle 6 (2 až 11), aspoň 11 dá asi jedno rozdání ze sta. Rozdané jen uvnitř odstavců: aspoň 11 nedalo žádné ze 400. Bez prvních řádků odstavců (jejich `p` a `t` je věc odstavce, ne švu): 9 ze 14, rozdané obvykle 5.
+- **Práh.** Od 1,2 do 1,5násobku náhody totéž (při 1,5 je to 9 a žádné rozdání ze 400 nedá 9). Při prahu 1,1 už to dá 28 rozdání ze 400.
+- **Jiný text pro tabulku švu.** Ruka 2 sama 9, ruka 3 sama 9 (rozdané obvykle 4). Ruka 1 a podoba A 6 (to dá 32 rozdání ze 400); list je psán podobou B.
+- **Šest podob korpusu.** Jak je psán 11, očištěný 11, samostatná slova 9, bucket 9 (rozdané obvykle 4 až 7, aspoň tolik 2 až 5 ze 400). Slabší po řezech: volný 7 (8 ze 400), opatrný 7 rád a 7 vyhýbaných (24 ze 400).
+- **Rozvržení znaků proti řádkům.** Na skenu leží odstavce 1 až 3 znak proti řádku. Dole je znaků víc než řádků a dá se to položit čtyřmi způsoby (sám stojí `o` před čtvrtým odstavcem, nebo `d` pod ním; sám stojí `t` pod `doly`, nebo `o` pod ním, nebo 195): všechny čtyři dají 11. Háček u řádku 27 je `r` nebo `s`; obojí je před `daiin` vyhýbaná dvojice.
+- **Znak jako první glyf téhož slova psaný zvlášť** (zabiják, kterého jmenovala hledající): nesedí líp. Jako šev přes mezeru 11 rád a 3 vyhýbané, jako dva glyfy na začátku jednoho slova 6 rád a 5 vyhýbaných (`yq`, `dq` slovo nezačínají, `lt` a `dl` skoro ne).
+- **Třetí list se znaky před řádky,** který v sadě není: f76r (ruka 2, devět znaků na okraji, na skenu stojí u řádků tak, jak je vede přepis). `d` před `qoaiin`, `o` před `dcheedy`, `l` před `sheedy` má šev rád; 3 ze 7, rozdané obvykle 1 (aspoň 3 dá 8 až 19 rozdání ze 400). Jiné takové listy přepis nemá (na f11v jeden znak).
+
+**Co z kandidáta nedrží.**
+
+- **Kroky, jak jsou napsané, na listu nesedí.** Kroky 2 až 4 vzaté doslova (znak sloupce jako klíč, co se má napsat před kmen): tam, kde na klíči záleží, 4 z 8 (`pdaiin`, `qokeeody`, `qokchey`, `lchey` ano; `ykshedy`, `ykeeody`, `sair,ol`, `daiin` ne). Uvnitř řádků téhož listu tytéž kroky sedí u 87 ze 130. Se znaky rozdanými znovu vyjdou obvykle 2 ze 7 a aspoň 4 dá každé sedmé rozdání. Příklad v poznámkách (řádek 6, znak `d`, slovo `ykeeody`) jde proti kroku 3, který po `d` před vysokým znakem chce `qo`. Číslo „11 z 16“ je tedy měřené volnější mírou (dvojice, kterou šev má rád), ne kroky kandidáta.
+- **Kroky 2 až 4 nejsou nové.** Je to tabulka „začátek slova podle posledního znaku předchozího slova a prvního znaku jádra“ z `docs/gramatika/navod_pisare.md` řečená slovy. V textu podoby B sedí u 7 605 dvojic z 11 865 tam, kde na klíči záleží; „před `ch` a `sh` nic“ u 5 179 z 5 298.
+- **T2 (značky a slovo na kole): ne.** Poslední značka proti prvnímu glyfu slova: 5 z 11, značky rozdané znovu obvykle 3, aspoň 5 dá 91 rozdání ze 400. Sedí jen značka `o` (7 ze 7), a `od`, `ok`, `ol`, `or` jsou zároveň běžné dvojice uvnitř slov. Je to FAKTA I38 ze 6. 10.; s dnešním čtením `saiin` jako jednoho slova o jednu položku slabší.
+- **T5 (f49v): ne, spíš naopak.** 0 ze 13, rozdané obvykle 3. (Hledající má 2 z 15, protože počítá i `k` jako konec slova.)
+- **T4 je kruh** (pravidlo je ze švu opsané), **T6 nemá kudy** (postup nebere otevřený text) a **z kola čtené není nic.**
+- **Znak sloupce nenahrazuje znak navíc.** První slova řádků f66r mají vlastní znak navíc stejně často jako jinde v knize (7 z 32; v podobě B 714 z 2 478) a žádné nezačíná holým `ch` (uvnitř řádků listu jím začíná 17 % slov). U tří z jedenácti „rád“ je první glyf řádku znak navíc podle korpusu (`y` před `p`·`daiin`, `o` před `d`·`sheol`, `l` před `t`·`cheo`); u `pchof` a `ykeeody` je to nejspíš totéž, korpus tam ale znak navíc nevede. Řetěz je tedy znak sloupce, pak znak navíc, pak slovo; znak sloupce je třetí věc, ne znak navíc přestěhovaný do sloupce.
+- **`s` nesedí nikdy:** pět řádků se znakem `s` na obou listech začíná `y`, `s`, `q`, `ch`, `o`. Nejsilnější šev textu je přitom `s` → `a`; řádek ale na `a` skoro nezačíná (v podobě B 9 z 2 459).
+
+**Táž věc jako něco známého?** V seznamu „co už nevyšlo“ není. Je to I38 (poslední značka skupiny na kole a první znak slova za ní k sobě patří) na listu místo na kole. I38 nerozlišilo, jestli jde o šev, nebo o první glyf psaný zvlášť; na listu vychází šev. I72 (147 měr znaku před řádkem) se na tuhle dvojici bez tabulky švu dívalo a nevidělo nic.
+
+**Prstem a zpět?** Postup je tabulka z hlavy, na kole se při něm neukazuje. Zpět číst jde jen zhruba (výplň sejmout), protože pravidlo platí ve dvou případech ze tří.
+
+**Na čem to visí.** Přebytek nad rozdáním je asi pět řádků a nesou ho znaky `d` (tři ze čtyř řádků), `o`, `l` a `air` čtené jako `r`. Je to jedna z mnoha věcí, které se té noci na témže listu zkoušely.
+
+**Co by to zabilo teď.** Jiné čtení dvou tří znaků `d` a `o` ve sloupci (na výřezech jsou to čistá `8` a `o`, takže to nečekám). Zkusit to znovu není na čem: další list se znaky před řádky přepis nemá.
+
+**Co zbylo.** Na dvou listech podoby B (ruka 5 a ruka 2) se písař ke znaku před řádkem chová, jako by to bylo právě napsané slovo: co napíše hned potom, se řídí jeho posledním znakem. Materiál „znak → čím řádek začne“:
+
+| znak | f66r | f76r |
+|---|---|---|
+| `y` | `p` (`pdaiin`), `q` (`qokeeody`), `p` (`pchof`), `sh` (`shor`) | |
+| `o` | `s` (`sair`), `d` (`dsheol`), `y` (`ysheeod`), `d` (`dor`) | `d` (`dcheedy`) |
+| `d` | `y` (`ykeeody`), `q` (`qokchey`), `p` (`psheody`), `l` (`lchey`) | `q` (`qoaiin`) |
+| `l` | `t` (`tcheo`) | `sh` (`sheedy`) |
+| `r` | `sh` (`shor`, znak `air`), `d` (`daiin`) | `ch` (`cheo,r`) |
+| `s` | `y` (`ykshedy`), `s` (`sair,ol`) | `q` (`qokedy`), `ch` (`chorshedy`), `o` (`oteey`) |
+
+## K2. Kotouč nakreslený ve dvou nastaveních: běh devíti míst dvakrát
+
+- **Přepočet.** `v l r m aiin d 170 c f` proti `x l r 171 ar o` sporný znak `y t`: stejný znak na 2 místech z 9 (`l`, `r`); stejný druh podle druhů hledající na 6; podle druhů, které se o tu dvojici neopírají (písmeno je písmeno, žádné „kulaté“), na 5.
+- **Sporný znak není 170.** Na mém výřezu (`op_sporny_znak_velky.jpg`) má stavbu dvanáctého místa řady: hlavička vpravo nahoře, od ní slabá čára šikmo doleva dolů do rohu a z rohu patka doprava dolů. U sporného znaku je hlavička zalitá, u dvanáctého místa je to očko nebo oblouček. Znak 170 je klikatá čára klesající zleva doprava a nad jejím pravým koncem samostatná tečka; tak vypadá v řadě ve všech čtyřech čtvrtinách i ve čtvrtém prstenci. „7 z 9“ a „170 pod 170 řady“ tím padá. Stojí pod 170 řady, tedy o jedno místo za svým místem v řadě.
+- **Přeházení.** Položky čtvrtého prstence rozdané znovu, nejlepší dvojice běhů devíti položek kdekoli na prstenci: podle druhů hledající skutečný 6, přeházené obvykle 4, aspoň 6 dají 4 ze 400. Podle druhů bez třídy „kulaté“ skutečný 5, přeházené obvykle 3 až 4, aspoň 5 dá 42 ze 400. Jen stejné znaky: nejlepší dvojice běhů má 3 a leží jinde; tolik dá 80 přeházení ze 400. Druhy byly řečené až po prohlédnutí té dvojice, takže i první číslo je k ní přikloněné.
+- **`l r` dvakrát za sebou** dá 103 přeházení z 2 000.
+- **Všechny položky.** Sady se netýká žádná (jen kolo).
+- **Prstem?** Krok 4 („šifra písmene je znak pod jeho znakem v řadě“) je převod písmeno po písmenu přes čtvrtý prstenec, který je v seznamu „co už nevyšlo“; `ch`, `sh`, `e`, `a`, `i`, `n`, `q` z něj nevyjdou.
+- **Co zbylo.** (a) Za značkou stojí dvakrát `l r` (`v l r`, `x l r`) a na stejném kroku dál `aiin` proti `ar` a `f` proti `t`. (b) Znak čtvrtého prstence za `ar o` je znak dvanáctého místa řady („otočená dvojka“), ne `r` a ne 170; čtvrtý prstenec tím nese jako samostatné znaky všechna místa řady kromě 169 a 172 (a `p`), tedy kromě těch dvou číslovaných, které má sloupec f66r. (c) Nakreslená čára začátku protíná čtvrtý prstenec asi na 292° až 297°, před jeho `o`; prstenec začíná `o v l r`.
+
+## K3. Zrcadlo řady: kdo smí před řádek
+
+- **Přepočet.** Zrcadlo sedí: `d`↔`y`, `k`↔`t`, `o`↔172, `l`↔`c`, `r`↔171, `m`↔169. Znaky, které korpus snímá ze začátku řádku, jsou `y` 237, `d` 214, `t` 157, `s` 156, `p` 37, ze začátku odstavce `p` 182, `t` 94, `k` 34, `f` 14; `o`, `l`, `r`, `m` ani jednou. 9 z 9 tedy platí, s tímhle vymezením znaku navíc.
+- **U ruky, která kolo psala, to tak čisté není.** Prostým počtem (podíl znaku mezi prvními glyfy řádků proti podílu uvnitř řádku) je u ruky 1 na začátku řádku `o` častější 1,3krát a `d` 1,2krát.
+- **Všechny položky.** Pravidlo puštěné přes to, co v sadě opravdu stojí před řádky: sloupec f66r 15 znaků z 34 dovolených, 7 zakázaných (`o` pětkrát, `l`, `r`), 12 mimo pravidlo; sloupec f49v 11 z 26 dovolených, 4 zakázané (`o` třikrát, `r`). f49v psala ruka 1. To je zabiják, kterého jmenovala hledající sama.
+- **Krok 3** (další řádky znakem `d` nebo `y`): z 801 znaků před řádkem je `d` nebo `y` 451; `s` (156) v řadě není a `t` (157) patří podle pravidla k odstavci.
+- **Krok 4** (`qo` po `d` a `y`): v podobě B ano (po `y` 1,7krát, po `d` 1,4krát častěji než náhodou, po ostatních koncích nejvýš 0,5krát). U ruky 1 jen po `y` (po `d` 0,9krát).
+- **Přeházení.** Osm písmen řady rozdaných znovu mezi jejich osm míst dá totéž rozdělení (naproti písmenu právě `d`, `y`, `k`, `t`) jednou ze 71, mezi všech šestnáct míst vedle osy jednou ze 117. Vlastnost byla vybraná po prohlédnutí a řada je jedna.
+- **Čtení jednoho znaku.** Je-li dvanácté místo řady `s`, má naproti `x` a pravidlo padá. Na výřezu to `s` není.
+- **Prstem?** Není to postup: neříká, který znak před které slovo, nebere otevřený text a nedá se číst zpět.
+- **Táž věc jako něco známého?** Zčásti: protějšky přes deváté místo i „z osy místo protějšku“ jsou na stránce v oddílu Geometrie kola. Nové je jen, že dělení na písmena s písmenem naproti a bez něj je totéž jako dělení na snímaná a nesnímaná.
+- **Co zbylo.** Ta jedna shoda (9 z 9 podle sloupce korpusu, jednou ze 70 až 120) a to, že `qo` jde v podobě B po obou členech páru `d`, `y`.
+
+## K4. Prst po čtvrtém prstenci, ob jedno
+
+- **Přepočet sedí:** druhý psaný znak dál dá 6 cílových dvojic z 15 po směru i proti směru hodin, vyhýbaných 9 a 9. První psaný znak 7 a 6.
+- **Přeházení.** Položky rozdané znovu dají obvykle 4 (2 až 8); aspoň 6 dá 44 přeházení z 200. U prvního psaného znaku aspoň 7 dá 11 z 200.
+- **Táž věc** jako „šev jako krok po prstenci“ ze seznamu a stopa I81.
+- **Co zbylo.** Sousedé na čtvrtém prstenci jsou znaky, které k sobě v písmu jdou oběma směry (`o`, `l`, `r`); směr čtení z toho neplyne.
+
+## K5. Albertiho druhá metoda doslova, stálý kus K
+
+- **Přepočet:** nic nevyčnívá ani u mě (16 kusů, 1 až 7 dvojic, které text má rád, 2 až 9 vyhýbaných).
+- **„Nejlepší K“ je věc měření.** U hledající K = 4 (8 a 5), s místem interpolovaným mezi znaky řady. U mě, s místem 360/68°, dá K = 4 jen 3 a 4 a nejlíp vyjde K = 13 (7 a 3).
+- **Táž věc** jako pokus 4 stránky („Albertiho druhá metoda krok za krokem na nakresleném čtvrtém prstenci“).
+- **Co zbylo.** Důvod, proč to nejde, ať je kotouč jakýkoli: po pěti různých koncích začíná další slovo stejně (`o`), a stálý kus dá po každém konci něco jiného.
+
+## Chyby v kódu, ve čtení kola a v počítání
+
+1. **Sporný znak čtvrtého prstence (104° až 108,5°) není 170.** Má stavbu dvanáctého místa řady. Padá „7 z 9“ a „170 pod 170 řady“ u K2 i věta o něm v souhrnu.
+2. **„11 z 16“ u K1 není měřené kroky kandidáta.** Je to počet dvojic, které šev má rád; kroky 2 až 4 doslova dají 4 z 8. Příklad s řádkem 6 jde proti kroku 3.
+3. **U K1 je řádků se znakem, kterým slova končí, 17,** ne 16 (jeden se nedá posoudit).
+4. **Druhy u K2 jsou střižené podle dvojice běhů** (třída „kulaté“ pro `d` a `o`); bez ní 5 z 9 a každé desáté přeházení.
+5. **„9 z 9“ u K3 platí pro znaky, které snímá korpus;** u ruky 1 je prostým počtem `o` na začátku řádku častější než `d`. „`qo` po `y` a `d`, 2 ze 2“ platí pro podobu B, u ruky 1 jen po `y`.
+6. **K3 má svého zabijáka v sadě:** sloupce znaků před řádky na f49v (ruka 1) i f66r nesou `o`, `l`, `r`.
+7. **„Nejlepší kus K = 4“ u K5** závisí na tom, jak se měří místo.
+
+Chybu v kódu hledající jsem nenašla; její čísla u K1, K4 a u posunutých znaků mi vyšla stejně.
+
+## Soubory
+
+Všechno v téhle složce; skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+- `op_lib.py`: vlastní čtenář přepisu a tabulka švu.
+- `op_kolo.py`, `op_kolo_run.txt`: všechny položky kola s úhly a znakem řady nad nimi.
+- `op_k1.py`, `op_k1_run.txt`: K1 znovu, prahy, těla textu, šest podob, přeházení, rozvržení znaků, kroky doslova, f49v.
+- `op_k1b.py`, `op_k1b_run.txt`: dvě čtení dvojice, T2, zlom řádku, znak navíc na prvních slovech.
+- `op_k1c.py`, `op_k1c_run.txt`: f76r a znak `s`.
+- `op_k2.py`, `op_k2_run.txt`: běhy devíti míst, přeházený prstenec, otočení o 15°.
+- `op_k3.py`, `op_k3_run.txt`: zrcadlo řady, znaky před řádkem, sloupce obou listů.
+- `op_k45.py`, `op_k45_run.txt`: K4 a K5.
+- `op_vyrezy.py`; výřezy `op_sporny_znak_velky.jpg` (sporný znak vedle 170 a dvanáctého místa řady), `op_sporny_znak.jpg` (arch osmnácti znaků), `op_zacatek.jpg` (začátek prstenců s nakreslenou čárou), `f66r_sken_levy_0.jpg` až `4`, `f66r_znaky_dole_a.jpg`, `f66r_znaky_dole_b.jpg` (sloupec znaků proti řádkům), `f76r_sken_levy_0.jpg` (znaky na okraji f76r).

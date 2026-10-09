@@ -1,0 +1,22 @@
+same    reach 1.5: drawn 3 (oparairdly 2 olkeedal 1); median 1; turns with as many or more: 16 of 720; peaks: 359.5 deg 4; 307.0 deg 3; 208.5 deg 3; 134.5 deg 3; 73.0 deg 3
+same    reach 1.8: drawn 4 (oparairdly 2 olkeedal 2); median 1; turns with as many or more: 5 of 720; peaks: 359.5 deg 4; 307.0 deg 3; 208.5 deg 3; 135.0 deg 3; 90.0 deg 3
+same    reach 2.2: drawn 4 (oparairdly 2 olkeedal 2); median 1; turns with as many or more: 9 of 720; peaks: 359.5 deg 4; 90.0 deg 4; 307.5 deg 3; 287.5 deg 3; 263.5 deg 3
+tall    reach 1.5: drawn 3 (oparairdly 2 olkeedal 1); median 1; turns with as many or more: 32 of 720; peaks: 359.5 deg 5; 350.5 deg 3; 307.0 deg 3; 276.0 deg 3; 208.5 deg 3
+tall    reach 1.8: drawn 6 (otodaram 1 oparairdly 2 olkeedal 3); median 1; turns with as many or more: 1 of 720; peaks: 0.0 deg 6; 351.0 deg 3; 330.5 deg 3; 307.0 deg 3; 276.5 deg 3
+tall    reach 2.2: drawn 6 (otodaram 1 oparairdly 2 olkeedal 3); median 1; turns with as many or more: 2 of 720; peaks: 0.5 deg 6; 90.0 deg 4; 351.5 deg 3; 331.0 deg 3; 307.5 deg 3
+liquid  reach 1.5: drawn 4 (otodaram 1 oparairdly 2 olkeedal 1); median 1; turns with as many or more: 13 of 720; peaks: 359.5 deg 6; 307.0 deg 5; 352.0 deg 4; 276.0 deg 4; 46.5 deg 4
+liquid  reach 1.8: drawn 7 (otodaram 2 oparairdly 2 olkeedal 3); median 1; turns with as many or more: 1 of 720; peaks: 0.0 deg 7; 307.0 deg 5; 352.5 deg 4; 330.5 deg 4; 276.5 deg 4
+liquid  reach 2.2: drawn 7 (otodaram 2 oparairdly 2 olkeedal 3); median 1; turns with as many or more: 2 of 720; peaks: 0.5 deg 7; 351.5 deg 5; 307.5 deg 5; 331.0 deg 4; 287.5 deg 4
+hook    reach 1.5: drawn 5 (otodaram 1 oparairdly 3 olkeedal 1); median 1; turns with as many or more: 10 of 720; peaks: 359.5 deg 6; 352.0 deg 5; 307.0 deg 5; 46.5 deg 5; 331.5 deg 4
+hook    reach 1.8: drawn 8 (otodaram 2 oparairdly 3 olkeedal 3); median 2; turns with as many or more: 1 of 720; peaks: 0.0 deg 8; 352.5 deg 5; 330.5 deg 5; 307.0 deg 5; 263.0 deg 5
+hook    reach 2.2: drawn 8 (otodaram 2 oparairdly 3 olkeedal 3); median 2; turns with as many or more: 2 of 720; peaks: 0.5 deg 8; 351.5 deg 6; 46.0 deg 6; 331.0 deg 5; 307.5 deg 5
+all     reach 1.5: drawn 6 (otodaram 2 oparairdly 3 olkeedal 1); median 2; turns with as many or more: 4 of 720; peaks: 359.5 deg 7; 352.0 deg 6; 307.0 deg 5; 247.5 deg 5; 108.0 deg 5
+all     reach 1.8: drawn 9 (otodaram 3 oparairdly 3 olkeedal 3); median 2; turns with as many or more: 1 of 720; peaks: 0.0 deg 9; 352.5 deg 6; 330.5 deg 6; 307.0 deg 5; 263.0 deg 5
+all     reach 2.2: drawn 9 (otodaram 3 oparairdly 3 olkeedal 3); median 2; turns with as many or more: 2 of 720; peaks: 0.5 deg 9; 351.5 deg 7; 331.0 deg 6; 46.0 deg 6; 307.5 deg 5
+
+the items of ring 4 dealt anew among its places (200 wheels), the centre as drawn, reach 1.8
+   same    real 4; shuffled median 1, from 0 to 4; as many as real or more in 2 of 200
+   tall    real 6; shuffled median 1, from 0 to 5; as many as real or more in 0 of 200
+   liquid  real 7; shuffled median 2, from 0 to 5; as many as real or more in 0 of 200
+   hook    real 8; shuffled median 2, from 0 to 6; as many as real or more in 0 of 200
+   all     real 9; shuffled median 3, from 0 to 8; as many as real or more in 0 of 200

@@ -4507,3 +4507,14 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - naproti písmenům pod čísly stojí: `d` (169) → `vo` (3. prstenec), `f` (170) → `v` (1. prstenec) a `sh` (3.), `s` (171) → `sh` a `kedar`, `y` (171) → `v` (3. prstenec)
 - dvě noční workflow se po obnovení limitu samy rozběhly (oponenti); věta v „Právě se dělá“ vrácena
 - → krok přes střed dává místo textu u znaku `y`, jinde ne
+
+### Oponentury nočních kol, ráno 9. 10. 2026 (pokus 14; relace voynich-f0)
+
+- `kolo-alberti` doběhlo celé (5 hledačů, 5 oponentů), z `kolo-graficky` mají oponenta směry střed a zobáčky; jako postup použití nepřežil žádný kandidát
+- značka čtvrtiny (oponent): `f`/`p` na prstencích 9 z 9, ale stejně při 161 z 719 společných pootočení prstenců 1, 3 a 4 proti řadě; první řádek f66r jde proti; jinde v knize se `f` a `p` po úsecích nedrží (3 listy z 26); deváté místo řady má čtyři tvary; počet `e` jako čtvrtina 18 z 55, přeházené obvykle 19
+- šev (oponent): přežil zúžený K1: (znak před řádkem, první glyf řádku) má šev textu rád u 11 řádků ze 16, rozdané obvykle 6 (aspoň 11 asi jednou ze sta, uvnitř odstavců žádné ze 400); f76r 3 ze 7, rozdané obvykle 1; f49v ne
+- zobáčky (oponent): pod nepsaným znakem řady stojí 6 značek třetího prstence z 10 skupin (přeházené 1 až 2); nakreslená poloha není nejlepší: při +62,5° až +63° visí 9 značek ze 14 (nakreslená 6), v jedné z obou poloh 13 ze 14; sloupec nad 171 v prvním prstenci 4 ze 4 (přeházené 1 z 300)
+- střed (oponent): přežil zúžený K4: tři oblouky ze čtyř stojí pod čtvrtým prstencem znak pod znakem (týž znak nebo dvojče `k`/`t`, `l`/`r`); sešívání dvou sousedů jen `otal` + `daro` → `otardaly`
+- list (oponent): nepřežil nic; zbylo, že pět `l` a pět háčků čtvrtého prstence stojí po dvojicích (čtyři a víc 4krát ze 300 přeházení)
+- rám, latina (oponenti): nepřežil nic
+- → na stránce pokus 14 a opravy u pokusů 9 a 11

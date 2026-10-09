@@ -1,0 +1,45 @@
+== 1. the four repetitions of the row
+  quarter 1: from 308.55 to  43.10, 94.55 degrees for 17 signs (5.56 a place), gap to the next quarter 3.15
+  quarter 2: from  46.25 to 133.00, 86.75 degrees for 17 signs (5.10 a place), gap to the next quarter 2.20
+  quarter 3: from 135.20 to 218.40, 83.20 degrees for 17 signs (4.89 a place), gap to the next quarter 1.45
+  quarter 4: from 219.85 to 300.00, 80.15 degrees for 17 signs (4.71 a place), gap to the next quarter 8.55
+  the row turned a quarter back over itself: at most 21 of 68 signs within 1.5 degrees of the same sign (turn -90.0); at -90.0: 21, at -87.0: 2
+  quarter 1 laid on quarter 4 with their first signs together (turn -88.58): the last sign is +14.4 degrees off, the ninth +6.6
+  quarter 2 laid on quarter 1 with their first signs together (turn -97.85): the last sign is -8.1 degrees off, the ninth -3.0
+  quarter 3 laid on quarter 2 with their first signs together (turn -89.10): the last sign is -3.7 degrees off, the ninth +1.2
+  quarter 4 laid on quarter 3 with their first signs together (turn -84.48): the last sign is -2.6 degrees off, the ninth -4.8
+
+== 2. the first quarter of ring 3 after the turn of K1
+  daiin    as drawn under place  1.8 of Q1, after the turn under place  2.5 of Q4
+  otey     as drawn under place  3.9 of Q1, after the turn under place  5.3 of Q4
+  ofchey   as drawn under place  6.5 of Q1, after the turn under place  8.5 of Q4
+  shes     as drawn under place  9.2 of Q1, after the turn under place 10.6 of Q4
+  o        as drawn under place 10.5 of Q1, after the turn under place 11.9 of Q4
+  d        as drawn under place 11.3 of Q1, after the turn under place 13.0 of Q4
+  okeeod   as drawn under place 13.1 of Q1, after the turn under place 14.8 of Q4
+  l        as drawn under place 14.5 of Q1, after the turn under place 17.0 of Q4
+  o        as drawn under place 15.1 of Q1, after the turn under place 17.6 of Q4
+  lkeeol   as drawn under place 17.1 of Q1, after the turn under place  2.1 of Q1
+
+== 3. marks of ring 3 under signs of the row the book does not write
+  marks of ring 3: o d l o yf s y k x vo sh 172 v (13)
+  as drawn: 7  ['o under 169v', 'l under 171', 'yf under x', 'k under c', 'sh under 171', '172 under v', 'v under c']
+  after the turn of K1 (-86.85): 2  ['vo under 169v', 'sh under 171']
+  turns of 720 by the count: {0: 5, 1: 40, 2: 121, 3: 178, 4: 158, 5: 113, 6: 64, 7: 29, 8: 11, 9: 1}
+  turns with most: [(61.5, 9)]
+
+== 4. the observation of RemoteFox word for word
+  the last v of ring 3 under the y of Q1 (turn  +95.60); under ring 1, the first v: d of kedar (0.2 off); the v of vs: d of daiin (5.9 off); the v of v r: y of y (3.1 off)
+  the last v of ring 3 under the y of Q2 (turn -173.03); under ring 1, the first v: n of chedaiin (3.7 off); the v of vs: x of x (2.2 off); the v of v r: o of okeeod (0.3 off)
+  the last v of ring 3 under the y of Q3 (turn  -86.85); under ring 1, the first v: k of lkeeol (0.5 off); the v of vs: a of dkedar (0.1 off); the v of v r: a of daro (0.4 off)
+  the last v of ring 3 under the y of Q4 (turn   -3.03); under ring 1, the first v: ii of daiin (0.8 off); the v of vs: ch of ofchey (0.8 off); the v of v r: sh of sh (1.8 off)
+  the v of vo of ring 3 under the y of Q1 (turn -145.19); under ring 1, the first v: s of s (1.9 off); the v of vs: n of chedaiin (0.1 off); the v of v r: y of ofchey (0.9 off)
+  the v of vo of ring 3 under the y of Q2 (turn  -53.81); under ring 1, the first v: d of d (0.2 off); the v of vs: o of o (0.5 off); the v of v r: ii of daiin (0.9 off)
+  the v of vo of ring 3 under the y of Q3 (turn  +32.36); under ring 1, the first v: l of otal (0.1 off); the v of vs: d of daiin (5.8 off); the v of v r: d of deeodal (0.1 off)
+  the v of vo of ring 3 under the y of Q4 (turn +116.19); under ring 1, the first v: r of tchor (1.4 off); the v of vs: a of kedar (0.8 off); the v of v r: r of aros (1.3 off)
+
+== 5. the columns of K2 with the place let looser (1.25 places)
+  ring 1 as drawn: 3  ['vs ar (Q1, 6.7) / sar (Q2, 6.7) / a r (Q3, 6.7)', 'okey (Q1, 14.6) / otey (Q2, 14.8) / okeey (Q3, 15.2) / o k (Q4, 14.5)', 'ddal (Q2, 8.9) / dal (Q3, 10.1) / d o l (Q4, 9.2)']
+  ring 1 dealt again: {0: 32, 1: 7, 2: 1}
+  ring 3 as drawn: 0  []
+  ring 3 dealt again: {0: 38, 1: 2}

@@ -1,0 +1,55 @@
+== K2: f49v by the place in the six ==
+  lines with cth: [3, 11, 18, 23] (5 cth on the page); lines with ckh: [2, 10, 12] (3 ckh)
+  place f/p  lines (1, 9, 16): cth in 0 of 3 lines, ckh in 0 of 3 lines, plain t 3 of 7 plain gallows
+  place o    lines (2, 10, 17): cth in 0 of 3 lines, ckh in 2 of 3 lines, plain t 1 of 4 plain gallows
+  place r/2  lines (3, 11, 18): cth in 3 of 3 lines, ckh in 0 of 3 lines, plain t 3 of 5 plain gallows
+  place y    lines (4, 12, 19): cth in 0 of 3 lines, ckh in 1 of 3 lines, plain t 2 of 8 plain gallows
+  place e    lines (5, 13, 20): cth in 0 of 3 lines, ckh in 0 of 3 lines, plain t 2 of 7 plain gallows
+  place ɔ    lines (6, 14, 21): cth in 0 of 3 lines, ckh in 0 of 3 lines, plain t 4 of 8 plain gallows
+  whole page: plain t 20 of 58
+  lines dealt anew among the signs, 2000 deals: some place of the six has cth in all three lines 21 times, ckh 6 times, either 27 times
+
+== K2: f66r by sign ==
+  lines with cth: [3, 6, 10, 22, 23, 26, 27, 31]; lines with ckh: [3, 10, 17, 24, 32]
+  sign r                        lines [27]: cth in 1 of 1 lines, ckh in 0, t 4 of 6 gallows
+  sign s                        lines [3, 19]: cth in 1 of 2 lines, ckh in 1, t 1 of 6 gallows
+  sign hooks r and s together   lines [3, 19, 27]: cth in 2 of 3 lines, ckh in 1, t 5 of 12 gallows
+  sign o as the page puts it    lines [2, 7, 24, 29]: cth in 0 of 4 lines, ckh in 1, t 2 of 15 gallows
+  whole leaf: t 40 of 142 gallows; cth in 8 of 32 lines
+
+== K3: numbered sign and the first word of the line ==
+  f66r: lines whose first word ends in aiin or aiir: [1, 9, 22, 25, 27, 31]; with air as well: [1, 2, 9, 19, 22, 25, 27, 31]
+    line  9 sign 169  paragraph 2 line 2  first word dsholdaiir  YES
+    line 22 sign 172  paragraph 5 line 2  first word saiir       YES
+    line 25 sign 195  paragraph 5 line 5  first word ydaiin      YES
+  f49v: lines whose first word ends in aiin or aiir: [20, 21, 22, 23]; with air as well: [20, 21, 22, 23]
+    line 15 sign 164  paragraph 2 line 2  first word dcho        no
+  second lines of the paragraphs of f66r: line 2 sign o sair; line 9 sign 169 dsholdaiir; line 15 sign f dalcheeeky; line 19 sign s sair; line 22 sign 172 saiir
+  lines of f66r that are neither first nor second in their paragraph: 22; first word ends in aiin or aiir: [25, 27, 31]
+
+== K4: two signs at one line and a word o...od(y) ==
+  lines with a word o...od(y): [5, 6, 8, 18, 22, 24, 26] (7 of 32)
+    line 17: -
+    line 18: okeody
+    line 23: -
+    line 24: qoteeod
+    line 25: -
+  two lines picked anyhow both carry such a word in 21 of 496 pairs
+  words ending in eeod: ysheeod (line 24), qoteeod (line 24)
+
+== K5: the two signs t as a switch between k and t ==
+  between the two t (lines 24 to 27): t 15 of 22; the rest of the leaf: t 25 of 120
+  every pair of places of the column as on and off: 559 pairs; a stretch at least as much richer in t (ten gallows or more inside): 5 pairs, lines [(24, 27), (25, 26), (25, 27), (26, 27)]
+  the same switch with the other signs of f66r that stand twice or more (on, off, on, ...):
+    y    at lines [1, 5, 14, 17]: inside the stretches t 7 of 28
+    o    at lines [2, 7, 18, 24, 29]: inside the stretches t 12 of 59
+    s    at lines [3, 19]: inside the stretches t 14 of 69
+    sh   at lines [4, 13]: inside the stretches t 10 of 48
+    d    at lines [6, 12, 18, 32]: inside the stretches t 32 of 92
+    f    at lines [8, 15, 16, 20]: inside the stretches t 8 of 38
+    x    at lines [10, 23, 30]: inside the stretches t 9 of 44
+    172  at lines [22, 25]: inside the stretches t 5 of 14
+    t    at lines [24, 28]: inside the stretches t 15 of 22
+  f49v, the sign k as a switch (lines 7 and 25):
+    between them t 19 of 45; the rest t 6 of 21
+  t among the gallows by paragraph of f66r: P1 7 of 38; P2 5 of 29; P3 2 of 9; P4 2 of 10; P5 24 of 56

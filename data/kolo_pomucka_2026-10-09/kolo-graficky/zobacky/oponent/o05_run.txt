@@ -1,0 +1,33 @@
+pool of x: vs ofchey sar yf r a deeodal sheky
+pool of 169: d o d yty s ar dal teodar shkeal aiin oteeody
+pool of c: defo lkeeol l dshdy k l kedar otodal sher v
+pool of 172: o lkeeol eeety l daram kedar otodal saiin o
+
+== every word of the column against every one of the four signs (W whole, R run, C class, T two)
+   rary    y o        | x:.RCT  169:.RC.  c:.RC.  172:.RC.
+   sals    s sh       | x:.RC.  169:.RC.  c:.RC.  172:.RC.
+   qor     y d o      | x:..C.  169:..C.  c:..C.  172:..C.
+   dary    f 169      | x:.RCT  169:.RC.  c:.RC.  172:.RC.
+   ykeol   x air d    | x:.RC.  169:.RC.  c:.RCT  172:.RCT
+   saly    sh y       | x:.RC.  169:.RC.  c:.RC.  172:.RC.
+   salf    f f        | x:.RC.  169:.RC.  c:.RC.  172:.RC.
+   fary    y o        | x:.RCT  169:.RC.  c:.RC.  172:.RC.
+   qotesy  d s f      | x:....  169:.RCT  c:.RC.  172:.RC.
+   ykaly   c 172      | x:.RC.  169:.RC.  c:.RCT  172:.RC.
+   doly    x t        | x:..C.  169:..CT  c:.RC.  172:.RCT
+   saiin   o 195 l    | x:.RC.  169:.RC.  c:....  172:WRC.
+   qokal   r t        | x:.RC.  169:.RC.  c:.RCT  172:.RCT
+   qolsa   o x p      | x:.RC.  169:..CT  c:.RC.  172:.RCT
+   raral   d          | x:.RCT  169:.RC.  c:.RC.  172:.RC.
+   words of 15 that fit by whole: x 0, 169 0, c 0, 172 1
+   words of 15 that fit by run  : x 12, 169 12, c 13, 172 14
+   words of 15 that fit by class: x 14, 169 15, c 14, 172 15
+   words of 15 that fit by two  : x 4, 169 3, c 3, 172 4
+   words of 15 that fit by any  : x 14, 169 15, c 14, 172 15
+
+== as the leaf stands: {'whole': 1, 'run': 5, 'class': 6, 'two': 1, 'any': 6, 'with a sign': 6}
+   whole real 1 of 6; groups of signs dealt again among the words: median 0, 5th to 95th percentile 0 to 1, as many or more 256 of 2000
+   run   real 5 of 6; groups of signs dealt again among the words: median 5, 5th to 95th percentile 4 to 6, as many or more 1595 of 2000
+   class real 6 of 6; groups of signs dealt again among the words: median 6, 5th to 95th percentile 5 to 6, as many or more 1613 of 2000
+   two   real 1 of 6; groups of signs dealt again among the words: median 2, 5th to 95th percentile 0 to 3, as many or more 1702 of 2000
+   any   real 6 of 6; groups of signs dealt again among the words: median 6, 5th to 95th percentile 5 to 6, as many or more 1613 of 2000

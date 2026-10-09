@@ -1,0 +1,43 @@
+1. K1 FORWARDS: the pairs at the bounds of the quarters, rings 1 and 3
+   ring 1 bound 4|1 before: sher saiin     -> nearest okear at 5
+   ring 1 bound 4|1 across: saiin v         -> nearest ocfhor at 5
+   ring 1 bound 4|1 after : v saly      -> nearest okeely at 3
+   ring 1 bound 1|2 before: f o         -> nearest ocfhor at 3
+   ring 1 bound 1|2 across: o rkedam    -> nearest olkeedal at 1   <--
+   ring 1 bound 1|2 after : rkedam sh        -> nearest olkeedal at 3
+   ring 1 bound 2|3 before: otey dshdy     -> nearest okeely at 4
+   ring 1 bound 2|3 across: dshdy dkals     -> nearest olkeedal at 6
+   ring 1 bound 2|3 after : dkals oty       -> nearest otardaly at 4
+   ring 1 bound 3|4 before: okeey daram     -> nearest otodaram at 1   <--
+   ring 1 bound 3|4 across: daram qokar     -> nearest aralarar at 5
+   ring 1 bound 3|4 after : qokar okal      -> nearest okear at 3
+   ring 3 bound 4|1 before: daro v         -> nearest ocfhor at 4
+   ring 3 bound 4|1 across: v daiin     -> nearest ocfhor at 5
+   ring 3 bound 4|1 after : daiin otey      -> nearest okeely at 5
+   ring 3 bound 1|2 before: o lkeeol    -> nearest okear at 2
+   ring 3 bound 1|2 across: lkeeol dkedar    -> nearest olkeedal at 4
+   ring 3 bound 1|2 after : dkedar yf        -> nearest otodaram at 3
+   ring 3 bound 2|3 before: chedaiin k         -> nearest otodaram at 5
+   ring 3 bound 2|3 across: k eeety     -> nearest okeely at 2
+   ring 3 bound 2|3 after : eeety x         -> nearest ocfhor at 3
+   ring 3 bound 3|4 before: sh kedar     -> nearest okear at 2
+   ring 3 bound 3|4 across: kedar dal       -> nearest otardaly at 3
+   ring 3 bound 3|4 after : dal 172       -> nearest aralarar at 6
+   pairs at the bounds that give an inscription within one glyph: 2 of 24
+
+2. K2 ON THE REAL WHEEL: every pair of neighbours with l in one word and r in the other, exchanged
+   otal daro        (l then r): otardalo       nearest otardaly at 1
+   dal karody       (l then r): darkalody      nearest arkaldy at 2
+   ofol sar         (l then r): oforsal        nearest ocfhor at 4
+   lkeeol dkedar    (l then r): rkeeoldkedal   nearest olkeedal at 6
+   sar ddal         (r then l): salddar        nearest aralarar at 4
+   qokar okal       (r then l): qokalokar      nearest aralarar at 5
+   kedar dal        (r then l): kedaldar       nearest aralarar at 5
+   teodar otodal    (r then l): teodalotodar   nearest aralarar at 8
+   inscriptions with an exchanged pair within 1: 1 of 9
+   inscriptions with an exchanged pair within 2: 2 of 9
+
+3. K2 ON SHUFFLED WHEELS (200)
+   pairs of the shape on a wheel: real 8; shuffled median 4, from 0 to 8
+   inscriptions with an exchanged pair within 1: real 1; shuffled median 0, from 0 to 1; as many as real or more in 10 of 200
+   inscriptions with an exchanged pair within 2: real 2; shuffled median 0, from 0 to 2; as many as real or more in 1 of 200

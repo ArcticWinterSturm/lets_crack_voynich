@@ -1,0 +1,161 @@
+# Oponentura směru „značka čtvrtiny“ (9. 10. 2026)
+
+Přepočítala jsem všechny čtyři kandidáty vlastním kódem na virtuálním kole, tvary, na kterých stojí, jsem si vyřízla ze skenu, a každé pravidlo jsem pustila přes celou sadu, ne jen přes příklady z poznámek. Do repozitáře jsem nezapsala nic; skripty, výpisy a výřezy jsou v téhle složce.
+
+**Žádný ze čtyř kandidátů nepřežil, ani jako postup, ani jako značka čtvrtiny.** Počty hledajícího agenta až na drobnosti sedí. Padá výklad: pravidla, která na kole sedí, chytají to, že podobné tvary stojí na kole ve stejném výseku, a hranice čtvrtin řady k tomu nepotřebují.
+
+## Verdikty
+
+1. **`f` a `p` jako značka půlky: nepřežil.** Pozorování samo drží (na kole 9 z 9, na listu f66r 25 z 27), ale je to pokus 9 ze stránky spojení dokumentů. To, co z něj dělá značku, neplatí: jediné místo, kde známe půlku kola i tvar na listu, jde proti (první řádek f66r).
+2. **`e` jako krok od vysokého znaku k ose: nepřežil.** Krok sám stojí na jediném slově (`lkeeol`); mimo kolo pravidlo nesedí nikde.
+3. **První znak slova jako značka čtvrtiny: nepřežil.** Se čtvrtinami posunutými jinam sedí stejně dobře při 159 z 719 registrací; 38 slov kola z 55 neříká nic.
+4. **Počet `e` jako čtvrtina: nepřežil.** 18 z 55, kolo s položkami rozdanými znovu obvykle 19.
+
+Šev, znak navíc na začátku řádku (T4) a `aqua` (T6) nepokrývá žádný z nich.
+
+## Tři kontroly a co která vidí
+
+- **Rozdané kolo:** texty každého prstence rozdané znovu mezi místa téhož prstence, 300krát. Zruší sousedy.
+- **Prstence otočené zvlášť:** každý o vlastní úhel, 300krát. Sousedé v prstenci zůstanou, zruší se to, co stojí nad sebou.
+- **Prstence otočené společně:** prstence 1, 3 a 4 naráz o stejný úhel proti řadě, po půl stupni dokola, 719 jiných registrací. Zůstane všechno, co je na prstencích vedle sebe i nad sebou. Změní se jen to, kam padnou čtvrtiny a místa řady.
+
+**Kontrolu ze zadání (rozdané kolo) první tři kandidáti porazí.** Ta ale zkouší jen, jestli podobné tvary stojí na kole u sebe. Jestli záleží na čtvrtině řady, zkouší až třetí kontrola: pravidlo, které říká „čtvrtina řady“, „půlka řady“ nebo „místo řady“, má sedět líp tak, jak je kolo nakreslené, než při jiných registracích. Hledající agent ji nedělal; u druhého kandidáta posouval místo o 1 až 8, u prvního a třetího nedělal na kole žádnou.
+
+Druhý kandidát třetí kontrolu porazí taky (19 z 719). Po noci, kdy se zkoušel tucet pravidel, se jedno takové čeká; shazuje ho to, že mimo kolo nesedí nikde a že krok `e` potřebuje jediné slovo.
+
+**Jeden příklad.** Otočím prstence 1, 3 a 4 společně o 30° po směru hodin. `ofchey` teď stojí na 359° až 12°, `ofol` na 92° až 97°, `opaiin` na 196° až 205°. Všech sedm položek s `f` je pořád v první nebo druhé čtvrtině řady a obě s `p` ve třetí: pravidlo prvního kandidáta sedí 9 z 9 jako předtím. Vyjde to tak pro každé otočení od −18° do +62°.
+
+## 1. `f` a `p` jako značka půlky kola
+
+**Přepočet.** Kolo: 9 z 9 položek prstenců 1, 3 a 4 (sedí). Se středem 9 z 11. List f66r: 25 z 27 pro blok řádků 14 až 21 (sedí; se dvěma `p`, která uvnitř bloku otvírají odstavec, 26 z 30). Sloupec f49v: tvary čtu stejně, ale není to počet pravidla (níž).
+
+**Vybral si případy?**
+
+- **První řádek f66r je počítaný jako shoda a je to neshoda.** Krok za krokem: třetí prstenec začíná `daiin` (306° až 315°), `otey`, `ofchey` (329° až 342°). To je první čtvrtina, kde má řada na devátém místě `f` (348° až 352°). Krok 1 kandidáta: prst je v první půlce. Krok 2: deváté místo té půlky je `f`. Krok 3: napíšu `ofchey` s `f`. List má `opchedy`, a v témže řádku `chap`, `ypches`, `cholpchd` s `p` a `chefchy` s `f`. Je to jediné místo, kde víme, odkud z kola řádek je, a jde proti pravidlu.
+- **Vysoký znak, který otvírá odstavec, je vynechaný.** Uvnitř bloku `f` jsou to dvě `p` (`pchof`, `psheody`). Kroky kandidáta výjimku pro ně nemají.
+- **Sloupec f49v pravidlo nezkouší.** Na f49v žádné půlky nejsou. Že první skupina má `f` a `r` a další dvě `p` a „dvojku“, je jedna změna dvou tvarů naráz; `r` i „dvojka“ stojí v řadě v každé čtvrtině. „3 ze 3“ je počet skupin, ne počet shod.
+
+**Přeházené.**
+
+- Kolo: skutečné 9 z 9; rozdané obvykle 5 (9 z 9 třikrát z 300); prstence otočené zvlášť obvykle 5 (9 z 9 devětkrát z 300). `f` a `p` tedy na kole opravdu stojí každé zvlášť.
+- **Prstence otočené společně proti řadě: 9 z 9 při 161 z 719 registrací.** Že hranice leží zrovna tam, kde řada mění `f` za `p`, tedy nedokládá nic; prstence samy neříkají, kde hranice je. Žádná položka s `f` nebo `p` nestojí ve čtvrté čtvrtině ani ve druhé půlce druhé.
+- Obyčejný výsek sedí líp než půlky řady: „`f` od 329° přes vršek do 88°, jinde `p`“ dá 14 z 15 (řada, prstence, střed dohromady), půlky řady 13 z 15.
+- List: skutečný 25 z 27; `f` a `p` rozdané znovu mezi svá místa obvykle 18, nejvýš 22. S řádkem jako jednotkou (čtyři `f` jednoho řádku nejsou čtyři věci) sedí 10 řádků z 10 a stejně dobře vyjde 7 z 210 rozdání.
+- Jiné listy: z 26 dalších listů s aspoň 15 znaky `f` a `p` v textu porazí devět z deseti vlastních rozdání 3, tolik dá náhoda; f66r porazí všech 300. Jinde v knize se `f` a `p` po úsecích nedrží. To je zkouška (a), kterou si kandidát sám napsal jako smrtící.
+
+**Stojí to na čtení jednoho znaku?** Zčásti ano (`arch_pchchy.jpg`, `vyrez_rada_9.jpg`, `vyrez_stred.jpg`).
+
+- **`pchchy` je psané bledě a druhou smyčku má jen jako stopu.** Pravá smyčka je jasná, vlevo je příčka a nad ní bledý kroužek viditelný až na modrém kanálu. Tvarem se řadí k `f` prvního prstence (`soefchees`, `ofol`), ne k `opaiin`. Přepis tam čte `p`. Strana `p` na prstencích tedy stojí na jednom jasném slově (`opaiin`) a jednom bledém, a ta stojí vedle sebe.
+- **Deváté místo řady má čtyři různé tvary, ne dva.** V první čtvrtině kříž s praporkem a bez smyčky vlevo, ve druhé smyčka vpravo a tah s háčkem dolů doleva, ve třetí k tomu malá smyčka vlevo, ve čtvrté velká. `f f p p` je dvojí čtení tvaru, který se mění postupně.
+- **Střed jde proti a čtení je tam jisté.** `p` v `oparairdly` má dvě velké smyčky a stojí na 124° až 131°, ve druhé čtvrtině. `cfh` v `ocfhor` má jednu a míří do čtvrté.
+
+**Je to už zkoušené?** Ano, je to pokus 9 stránky: půlky na kole, odstavce na listu i to, že v knize pravidlo není. Nové je čtení sloupce f49v a slovo „značka“.
+
+**Dá se to udělat prstem a přečíst zpět?** Postup na slovo to není. Jako značka nese jeden bit a jen tam, kde slovo má `p` nebo `f`: v textu listu je takových znaků 20 na 10 řádcích z 32.
+
+**Co zbylo.**
+
+- **Na kole stojí jednosmyčkový tvar od 329° přes vršek do 88° a dvousmyčkový od 124° do 258°,** v řadě, v prstencích i ve středu; jediná výjimka je `cfh` ve středu.
+- **Na listu f66r píšou řádky 14 až 21 `f` a ostatní `p`.** Ze 20 znaků textu jich 14 stojí v prvních řádcích odstavců a ty jdou `p`, `p`, `f`, `f`, `f`.
+- Obojí už na stránce je; teď k tomu jsou kontroly a výhrada ke čtení `pchchy`.
+
+## 2. `e` jako krok po řadě od vysokého znaku k ose
+
+**Přepočet.** 6 z 31 slov kola s vysokým znakem (`ofol`, `lkeeol`, `qokar`, `karody`, `dkedar`, `kedar`), stejně jako u hledajícího. Přesně podle jeho kroku 4 („zbytek slova je položka“) je to 5 z 31: u `karody` je zbytek `arody` a `ar` je jen jeho začátek.
+
+**Všechny položky sady.**
+
+- Sloupec f66r: 0 ze 6 slov s vysokým znakem. Hledající počítal 4, vynechal `fary` a `salf`.
+- První řádek f66r: 0 z 8.
+- Nápisy středu (neprojel je): 0 z 8.
+- Čtyřicet nejčastějších slov knihy s vysokým znakem: 7 ze 40, a to jen `qokaiin`, `okaiin`, `kaiin`, `qokar`, `okar` a jedním znakem `oty`, `qoty`. Ze 13 slov mezi nimi, kde za vysokým znakem stojí `e` (`qokeedy`, `qokeey`, `qokedy`…), nesedí žádné. To je zkouška, kterou si kandidát sám napsal jako smrtící: `y` ani `dy` pod osmým a devátým místem nestojí v žádné čtvrtině.
+
+**Přeházené.** Skutečné kolo 6; rozdané obvykle žádné, nejvýš 4; prstence otočené zvlášť obvykle žádné, 6 a víc třikrát z 300; prstence otočené společně: 6 a víc při 19 z 719 registrací, z toho 10 je nakreslená poloha posunutá o půl až pět stupňů. Na kole to tedy laciné není.
+
+**Krok `e` ale stojí na jednom slově.**
+
+- **Bez kroků sedí 5 z 31.** `dar` čtvrtého prstence stojí pod `k` i pod `m` třetí čtvrtiny, takže `kedar` a `dkedar` sedí i bez kroku. Krok potřebuje jen `lkeeol`.
+- Ze 13 slov kola, kde za vysokým znakem stojí `e`, krok pomůže jednomu. Druhý příklad téhož pravidla, `okeeod`, nesedí: `o` stojí na devátém místě, `d` až na desátém.
+- Ve středu jde `okear` proti kroku: `ar` stojí nad `k`, ne nad osmým místem.
+- Šest shod jsou tři buňky, každá dvakrát; `kedar` a `dkedar` je totéž slovo.
+
+**„Tři vlastnosti textu“ z něj nepadají.** Kniha má 206 slov, kde za `k` nebo `t` stojí tři `e` nebo víc (`qokeeey`, `okeeey`); krok by tam osu přešel. A víc `e` knihy stojí za lavicí (`chedy`) než za vysokým znakem, a těm kandidát význam nedává.
+
+**Stojí to na čtení jednoho znaku?** Ne. Tři buňky jsem na skenu prošla (`vyrez_bunky_kandidat2.jpg`, `vyrez_dar.jpg`): `o` `l` nad `p`, `ar` nad `k`, `dar` pod `k` a `m`. První znak `dar` je otevřené `d`, stejné jako samostatné `d` téhož prstence na 353°.
+
+**Je to už zkoušené?** Je to kolo jako tabulka 17 × 4 čtená po paprsku, jen se do ní vstupuje vysokým znakem slova místo značkou; a hledá se, kde na kole leží zbytek slova.
+
+**Dá se to udělat prstem a přečíst zpět?** Kroky 1 a 2 ano. Krok 3 a 4 je prohlédnout dvanáct buněk a poznat mezi nimi zbytek slova; zpět vyjde buňka kola, ne písmeno. Krok 5 (dopředu) nemá vstup.
+
+**Co zbylo.** Tři buňky, kde nad nebo pod vysokým znakem řady stojí to, čím slova kola s tím znakem pokračují:
+
+- nad `k` první čtvrtiny `ar` (`qokar`, `karody`, ve středu `okear`), pod ním `aiin`;
+- pod `k` třetí čtvrtiny `dar` (`kedar`, `dkedar`);
+- nad `p` čtvrté čtvrtiny `o` `l` (`ofol`; se dvěma kroky `lkeeol`).
+
+## 3. První znak slova jako značka čtvrtiny
+
+**Přepočet.** 14 ze 17 (sedí): `s` 4 ze 6, `sh` 3 ze 4, vysoký znak vpředu 5 z 5, `r` 1 z 1, `q` 1 z 1.
+
+**Vybral si případy?**
+
+- `r` a `q` jsou třídy o jednom slově; sedí vždy, když se přiřazení vybírá po prohlédnutí. Vážit se dá 12 z 15.
+- Nic neříká 38 slov kola z 55, ne 30: kromě `o` a `d` ještě slova na `a`, `y`, `l`, `ch` a `e`.
+- **Sloupec f66r: „4 z 15 pevně“ má u každého slova jiné měřítko** (celé slovo, nápis středu, znak vedle slova, značky nad `p`). Jedním měřítkem (zbytek slova stojí ve jmenované čtvrtině jako položka, uvnitř položky nebo přes dvě sousední) je to 4 z 11, a z těch `aiin` stojí ve všech čtyřech čtvrtinách a `ary` jen přes hranu dvou položek (`dkedar` `yf`). Pevné jsou `saly` (celé slovo) a `qokal` (`okal` dvakrát hned za `qokar`), a obojí na stránce už je.
+
+**Přeházené.** Skutečné kolo 14 ze 17. Rozdané, s přiřazením hledaným pokaždé znovu: obvykle 9, nejvýš 13; slova se stejným začátkem tedy na kole u sebe opravdu stojí. **Prstence otočené společně, přiřazení hledané znovu: obvykle 12, 14 a víc při 159 z 719 registrací.** Čtvrtina řady k té shodě není potřeba.
+
+**Stojí to na čtení jednoho znaku?** Ne.
+
+**Je to už zkoušené?** Je to „rodiny slov bydlí ve výsecích“ ze stránky, a krok 3 („zbytek slova hledám v té čtvrtině“) je hledání, kde na kole leží slovo.
+
+**Dá se to udělat prstem a přečíst zpět?** Prstem ano; zpět neříká nic u 38 slov kola z 55.
+
+**Co zbylo.**
+
+- **Tři slova, která začínají rovnou vysokým znakem, stojí na jednom paprsku ve třech prstencích,** 183° až 192°, pod `t` třetí čtvrtiny: `karody`, `tchor`, `teodar`. Prstence otočené zvlášť takový paprsek dají 43krát z 2000. Zbylá dvě taková slova kola jsou `kedar` a `pchchy`.
+- Slova na `s` stojí v běhu na začátku prvního prstence (`saly`, `soeos`, `soefchees`, `sos`), slova na `sh` mezi 229° a 296°.
+
+## 4. Počet `e` jako čtvrtina
+
+Mrtvý, jak hledající sám píše. Nejlepší z 24 přiřazení dá 18 z 55 (on 20: dvě slova přes hranici čtvrtin počítá do obou); rozdané kolo obvykle 19. Zbylo jediné místo: čtvrtá čtvrtina třetího prstence nemá `e` v žádném z pěti slov.
+
+## Chyby v kódu, ve čtení kola a v počítání
+
+1. **První řádek f66r je vedený jako „v souladu“ a ve hře 9 jako správná půlka.** Hra 9 bere půlku podle místa znaku `y` (291°, čtvrtá čtvrtina); slova, která se od něj čtou, stojí v první čtvrtině (306° až 342°), kde má řada `f`, a list je píše s `p`.
+2. **„3 ze 3“ na f49v není počet shod pravidla.** Půlky tam nejsou a obě místa řady, se kterými `f` a `p` jdou, stojí v každé čtvrtině.
+3. **„Obě `p` mají dvě smyčky“ neplatí pro `pchchy`:** levá smyčka je jen bledá stopa.
+4. **Hra 2 počítá jako pevnou shodu i začátek zbytku** (`karody` na `ar`), kdežto krok 4 říká „zbytek je položka“.
+5. **Sloupec f66r u druhého kandidáta má 6 slov s vysokým znakem, ne 4** (`fary`, `salf`); výsledek se nemění.
+6. **Kontrola druhého kandidáta posouvá místo jen o 1 až 8** a nesděluje, že krok `e` je potřeba u jediného slova. U prvního a třetího kandidáta kontrola na kole chybí.
+7. **U třetího kandidáta dvě ze 14 shod sedí z definice** (třídy o jednom slově) a slov bez značky je 38, ne 30.
+8. **„20 z 55“ u čtvrtého** počítá dvě slova přes hranici do obou čtvrtin; podle středu slova 18.
+
+Chybu ve virtuálním kole ani v úhlech jsem nenašla; výpis `dump_run.txt` souhlasí s mým.
+
+## Co zbylo jako materiál
+
+- **Podobné tvary stojí na kole ve stejném výseku napříč prstenci:** `f` nahoře a `p` dole, tři slova s vysokým znakem vpředu na paprsku `t`, slova na `s` u začátku. Je to jedna věc viděná třikrát, ne tři nálezy.
+- **Laciná příčina k vyzkoušení: písař psal prstence 1, 3 a 4 po výsecích, ne jeden po druhém.** Jeden pohled tomu nahrává: prstence 1 a 3 mají ve stejném výseku inkoust naráz silnější nebo slabší v 17 výsecích z 24, 3 a 4 v 15 z 22, 1 a 4 ve 14 z 22; řada s nimi nejde (12, 11 a 10). Je to pohled, ne zkouška (`o8_inkoust_run.txt`).
+- **Pod `k` řady stojí `ar`, `aiin`, `dar` a nad `p` čtvrté čtvrtiny `o` `l`.** To je řádek tabulky 17 × 4, ne postup.
+- **Značka čtvrtiny uvnitř slova na kole není.** Slova kola svou čtvrtinu nenesou žádným z rysů, které hledající zkoušel.
+
+## Meze
+
+- Kontrola registrací neodliší pravou značku čtvrtiny, jejíž slova by náhodou stála uprostřed čtvrtin, od shluku podobných slov. Říká jen, že hranice řady ke shodě nejsou potřeba. Verdikty proto nestojí jen na ní: u prvního kandidáta na prvním řádku listu a na středu kola, u třetího na 38 slovech bez značky a na sloupci.
+- Čtení `pchchy` je můj pohled na bledý znak; rozhodl by lepší sken.
+- Sken f49v je hrubý (1500 bodů na šířku).
+- Jiné listy jsem u prvního kandidáta brala jen ty s aspoň 15 znaky `f` a `p` v textu.
+
+## Soubory
+
+Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+- `o1_f_p_kolo.py`, `o1_f_p_kolo_run.txt`: první kandidát na kole, rozdané a zvlášť otočené prstence, obyčejný výsek.
+- `o3_f66r_f_p.py`, `o3_f66r_f_p_run.txt`: `f` a `p` na f66r, rozdané znovu, jiné listy, první řádek proti kolu. `o3b_f66r_radky.py`, `o3b_f66r_radky_run.txt`: totéž po řádcích.
+- `o4_kroky_e.py`, `o4_kroky_e_run.txt`: druhý kandidát přes kolo, sloupec, první řádek a nejčastější slova. `o4b_stred.py`, `o4b_stred_run.txt`: nápisy středu. `o4c_tri_e.py`, `o4c_tri_e_run.txt`: kolik `e` stojí za vysokým znakem.
+- `o5_prvni_znak_a_e.py`, `o5_prvni_znak_a_e_run.txt`: třetí a čtvrtý kandidát.
+- `o6_registrace.py`, `o6_registrace_run.txt`: prstence otočené společně proti řadě, všichni tři kandidáti.
+- `o7_paprsek_vysokych.py`, `o7_paprsek_vysokych_run.txt`: paprsek se třemi slovy s vysokým znakem vpředu.
+- `o8_inkoust.py`, `o8_inkoust_run.txt`: síla inkoustu po výsecích.
+- Výřezy: `arch_pchchy.jpg` (jedna a dvě smyčky vedle sebe), `vyrez_rada_9.jpg` (deváté místo řady), `vyrez_f_p_prstence.jpg`, `vyrez_stred.jpg`, `vyrez_bunky_kandidat2.jpg`, `vyrez_dar.jpg`, `kanaly_pchchy_opaiin.jpg`, `f49v_sloupec_1.jpg` až `4`, `f66r_cely.jpg`. Dělají je `o2_vyrezy.py` a skripty `o2b` až `o2g`, `o3_f49v_vyrez.py`, `o3c_f66r_pohled.py`.

@@ -1,0 +1,33 @@
+## 1 ring 4 signs under 171 (s Q1+4, y Q2, l Q4) against four tables, the four steps
+  text B top 3   same 6/9  next 6/9  across 8/9  before 5/9
+  text B strong  same 8/12  next 7/12  across 8/12  before 9/12
+  hand 1 top 3   same 6/9  next 6/9  across 8/9  before 5/9
+  hand 1 strong  same 7/10  next 8/10  across 7/10  before 6/10
+
+## 2 dealt wheels, 5 seeds of 40 wheels; the drawn wheel: across 8/9, the next best step 6/9
+  rings 1, 3, 4 dealt: a step wins as clearly on [1, 0, 3, 2, 3] wheels of 40; one step reaches q after y and ch after l on [0, 1, 2, 0, 0]; pairs counted on the middle wheel [6, 6, 6, 6, 6]
+  rings 1 and 3 dealt, ring 4 as drawn: a step wins as clearly on [12, 8, 14, 10, 6] wheels of 40; one step reaches q after y and ch after l on [14, 10, 15, 12, 9]; pairs counted on the middle wheel [9, 9, 9, 9, 9]
+
+## 3 every place of the row as the index (single signs of ring 4 under that place in the four quarters)
+  place  1 o     signs s3             best before 3/3, the second 2/3
+  place  2 l     signs l1             best next 3/3, the second 2/3
+  place  3 d     signs d3             best next 2/3, the second 2/3
+  place  4 r     signs r1 l2          best same 5/6, the second 5/6
+  place  5 v     signs none           nothing to count
+  place  6 x     signs r2             best same 3/3, the second 2/3
+  place  7 k     signs none           nothing to count
+  place  8 m     signs none           nothing to count
+  place  9 f     signs none           nothing to count
+  place 10 169v  signs d1             best next 2/3, the second 2/3
+  place 11 t     signs none           nothing to count
+  place 12 r?    signs o2             best same 3/3, the second 3/3
+  place 13 170   signs r2             best same 3/3, the second 2/3
+  place 14 171   signs s14 y2 l4      best across 8/9, the second 6/9
+  place 15 y     signs none           nothing to count
+  place 16 c     signs l1             best next 3/3, the second 2/3
+  place 17 172   signs none           nothing to count
+
+## 4 the finder's play 'marks as a setting' for (172) daiin, with the first daiin (as his script takes it) and with the one after 172
+  the first daiin (305.6) (daiin): ring 4 carries the mark 172 on 0 places; a hit on 0
+  the daiin after 172 (242.2) (daiin): ring 4 carries the mark 172 on 0 places; a hit on 0
+  ring 4 carries 172 0 times: the item cannot be set either way and the count of the finder does not move

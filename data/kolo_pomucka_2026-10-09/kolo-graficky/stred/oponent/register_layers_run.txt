@@ -1,0 +1,48 @@
+
+== arcs turned against prstenec4
+   same        : drawn 4 (best within one degree of drawn 4); median 1; other peaks: 307.0 deg 3; 208.5 deg 3; 135.0 deg 3; 90.0 deg 3; turns with as many as drawn or more: 5 of 720
+                 oparairdly:d/d:d oparairdly:y/y:y olkeedal:d/otodal:d olkeedal:l/otodal:l
+   same or twin: drawn 8 (best within one degree of drawn 8); median 2; other peaks: 352.5 deg 5; 330.5 deg 5; 307.0 deg 5; 263.0 deg 5; turns with as many as drawn or more: 1 of 720
+                 otodaram:t/k:k otodaram:r/l:l oparairdly:r/s:2 oparairdly:d/d:d oparairdly:y/y:y olkeedal:k/otodal:t olkeedal:d/otodal:d olkeedal:l/otodal:l
+
+== arcs turned against prstenec3
+   same        : drawn 2 (best within one degree of drawn 3); median 1; other peaks: 306.0 deg 4; 233.0 deg 4; 188.5 deg 4; 158.5 deg 4; turns with as many as drawn or more: 251 of 720
+                 otodaram:r/dkedar:r otardaly:d/daro:d
+   same or twin: drawn 3 (best within one degree of drawn 4); median 2; other peaks: 134.0 deg 6; 127.0 deg 6; 306.0 deg 5; 225.0 deg 5; turns with as many as drawn or more: 216 of 720
+                 otodaram:r/dkedar:r otardaly:r/otal:l otardaly:d/daro:d
+
+== arcs turned against prstenec2
+   same        : drawn 4 (best within one degree of drawn 4); median 1; other peaks: 276.0 deg 4; 262.5 deg 4; 316.5 deg 3; 285.5 deg 3; turns with as many as drawn or more: 7 of 720
+                 otodaram:d/d:d otodaram:r/r:r oparairdly:d/d:d olkeedal:l/l:l
+   same or twin: drawn 5 (best within one degree of drawn 5); median 1; other peaks: 37.0 deg 6; 276.0 deg 5; 262.5 deg 5; 235.0 deg 5; turns with as many as drawn or more: 21 of 720
+                 otodaram:d/d:d otodaram:r/r:r oparairdly:d/d:d oparairdly:l/r:r olkeedal:l/l:l
+
+== prstenec4 turned against prstenec3
+   same        : drawn 3 (best within one degree of drawn 3); median 2; other peaks: 8.0 deg 6; 330.0 deg 5; 323.0 deg 5; 307.5 deg 5; turns with as many as drawn or more: 224 of 720
+                 dar:d/deeodal:d teodar:r/tchor:r otodal:d/kedar:d
+   same or twin: drawn 7 (best within one degree of drawn 7); median 3; other peaks: 161.0 deg 8; 81.5 deg 8; 332.0 deg 7; 323.0 deg 7; turns with as many as drawn or more: 32 of 720
+                 s:2/l:l l:l/dkedar:r dar:d/deeodal:d teodar:r/tchor:r otodal:t/kedar:k otodal:d/kedar:d l:l/daro:r
+
+== prstenec3 turned against prstenec2
+   same        : drawn 2 (best within one degree of drawn 3); median 2; other peaks: 37.5 deg 9; 225.5 deg 8; 306.5 deg 7; 341.5 deg 6; turns with as many as drawn or more: 395 of 720
+                 dkedar:d/d:d dkedar:r/r:r
+   same or twin: drawn 3 (best within one degree of drawn 4); median 3; other peaks: 37.5 deg 11; 306.5 deg 9; 225.5 deg 9; 342.0 deg 8; turns with as many as drawn or more: 497 of 720
+                 dkedar:d/d:d dkedar:r/r:r dal:l/r:r
+
+== prstenec4 turned against prstenec2
+   same        : drawn 3 (best within one degree of drawn 4); median 1; other peaks: 277.0 deg 7; 104.0 deg 6; 201.0 deg 5; 186.0 deg 5; turns with as many as drawn or more: 107 of 720
+                 l:l/l:l d:d/d:d otodal:l/l:l
+   same or twin: drawn 6 (best within one degree of drawn 6); median 3; other peaks: 277.0 deg 8; 104.0 deg 8; 60.5 deg 8; 323.5 deg 7; turns with as many as drawn or more: 55 of 720
+                 l:l/l:l r:2/r:r l:l/r:r d:d/d:d otodal:l/l:l oteeody:t/p:p
+
+== prstenec1 turned against prstenec2
+   same        : drawn 5 (best within one degree of drawn 5); median 3; other peaks: 295.0 deg 9; 29.0 deg 9; 230.5 deg 8; 317.5 deg 7; turns with as many as drawn or more: 137 of 720
+                 otey:y/y:y dkals:l/l:l okeey:y/y:y qokar:r/r:r okal:k/k:k
+   same or twin: drawn 7 (best within one degree of drawn 7); median 6; other peaks: 182.0 deg 13; 51.0 deg 12; 29.0 deg 12; 337.5 deg 11; turns with as many as drawn or more: 300 of 720
+                 soefchees:f/t:t l:l/r:r otey:y/y:y dkals:l/l:l okeey:y/y:y qokar:r/r:r okal:k/k:k
+
+== prstenec1 turned against prstenec3
+   same        : drawn 2 (best within one degree of drawn 3); median 5; other peaks: 139.0 deg 12; 8.0 deg 12; 337.0 deg 11; 310.5 deg 11; turns with as many as drawn or more: 684 of 720
+                 rkedam:d/dkedar:d daram:d/kedar:d
+   same or twin: drawn 5 (best within one degree of drawn 7); median 7; other peaks: 184.5 deg 16; 310.5 deg 15; 145.5 deg 15; 339.5 deg 14; turns with as many as drawn or more: 648 of 720
+                 rkedam:r/lkeeol:l rkedam:d/dkedar:d karody:k/tchor:t daram:d/kedar:d qokar:r/dal:l

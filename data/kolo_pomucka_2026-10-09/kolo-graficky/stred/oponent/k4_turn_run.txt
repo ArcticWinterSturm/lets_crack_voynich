@@ -1,0 +1,11 @@
+glyphs of ring 4: 59; glyphs of the four arcs: 34
+
+same: as drawn 5: oparairdly:d/d oparairdly:y/y olkeedal:d/d olkeedal:a/a olkeedal:l/l
+   all 720 turns: median 1, most 6; turns with as many as drawn or more: 25
+   without o, a, e: as drawn 4: oparairdly:d/d oparairdly:y/y olkeedal:d/d olkeedal:l/l; all turns median 1, most 4; as many as drawn or more: 5
+   best turns: 159.5 deg 6; 159.0 deg 6; 158.5 deg 6; 134.5 deg 6; 134.0 deg 6; 49.5 deg 6
+
+twins: as drawn 10: otodaram:t/k otodaram:r/l otodaram:m/2 oparairdly:r/2 oparairdly:d/d oparairdly:y/y olkeedal:k/t olkeedal:d/d olkeedal:a/a olkeedal:l/l
+   all 720 turns: median 3, most 10; turns with as many as drawn or more: 1
+   without o, a, e: as drawn 9: otodaram:t/k otodaram:r/l otodaram:m/2 oparairdly:r/2 oparairdly:d/d oparairdly:y/y olkeedal:k/t olkeedal:d/d olkeedal:l/l; all turns median 2, most 9; as many as drawn or more: 1
+   best turns: 0.0 deg 10; 359.5 deg 9; 330.5 deg 9; 46.5 deg 9; 46.0 deg 9; 359.0 deg 8

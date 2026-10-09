@@ -1,0 +1,39 @@
+1. THE REAL WHEEL: the nearest pairs of neighbours of every inscription (my own code)
+   pairs of neighbours: 76
+   otodaram    okodalam   okeey daram [1: 202-220]* 1;  dkedar yf [3: 49-75]* 3;  kedar dal [3: 207-231]* 3;  o rkedam [1: 40-52]* 3;  sh kedar [3: 199-220]* 3
+   oparairdly  okalaildlo otal daro [3: 268-289] 4;  okal d [1: 240-250] 5;  okal okal [1: 233-247] 5;  qokar okal [1: 222-239] 5;  dal karody [1: 177-192] 6
+   olkeedal    olkodal    o rkedam [1: 40-52]* 1;  o lkeeol [3: 26-46]* 2;  sh kedar [3: 199-220]* 2;  dar teodar [4: 161-198]* 3;  l shkeal [1: 255-268] 3
+   otardaly    okaldalo   otal daro [3: 268-289]* 0;  kedar dal [3: 207-231] 3;  ofol sar [1: 62-75] 3;  okal d [1: 240-250] 3;  okal okal [1: 233-247] 3
+   aralarar    alalalal   okal okal [1: 233-247]* 4;  qokar okal [1: 222-239]* 4;  sar ddal [1: 70-85] 4;  aiin otal [3: 256-278] 5;  dar teodar [4: 161-198] 5
+   okeely      okolo      okees o [1: 344-352] 1;  k eeety [3: 124-142]* 2;  okal d [1: 240-250] 2;  r okeey [1: 198-209] 2;  sh ofol [1: 55-67] 2
+   ocfhor      ockhol     k sher [1: 285-296] 2;  sh ofol [1: 55-67] 2;  defo f [1: 30-40] 3;  eeety x [3: 131-150] 3;  g sos [1: 12-20] 3
+   okear       okoal      l shkeal [1: 255-268] 2;  o lkeeol [3: 26-46]* 2;  ofol sar [1: 62-75] 2;  okal d [1: 240-250] 2;  okeeod l [3: 8-25] 2
+   arkaldy     alkaldo    dal karody [1: 177-192] 2;  okal d [1: 240-250] 3;  otal daro [3: 268-289] 4;  v saly [1: 308-321] 4;  yf aros [3: 67-88] 4
+   (* = stands under the inscription or under its mirror picture / on the ray opposite)
+   inscriptions with a pair within 1: 4 of 9; with one standing under or facing: 3 of 9
+   inscriptions with a pair within 2: 7 of 9; with one standing under or facing: 5 of 9
+
+2. SHUFFLED WHEELS (200; the items of a ring dealt anew among its places)
+   within 1, anywhere:           real 4; shuffled median 2, from 0 to 4; as many as real or more in 12 of 200
+   within 1, under or facing:    real 3; shuffled median 0, from 0 to 3; as many as real or more in 1 of 200
+   within 2, anywhere:           real 7; shuffled median 6, from 3 to 7; as many as real or more in 21 of 200
+   within 2, under or facing:    real 5; shuffled median 2, from 0 to 6; as many as real or more in 16 of 200
+   a pair at distance 0 from some inscription: real 1 (otal daro); shuffled wheels with one: 21 of 200
+
+3. FORWARDS, BY FINGER: the pair across every bound and the pair before it, rings 1 and 3
+   ring 1, bound 4|1 (304), across: sher saiin      -> nearest inscription okear at 5
+   ring 1, bound 4|1 (304), before: k sher       -> nearest inscription ocfhor at 2
+   ring 1, bound 1|2 (45), across: o rkedam     -> nearest inscription olkeedal at 1
+   ring 1, bound 1|2 (45), before: f o          -> nearest inscription ocfhor at 3
+   ring 1, bound 2|3 (134), across: dshdy dkals      -> nearest inscription olkeedal at 6
+   ring 1, bound 2|3 (134), before: otey dshdy      -> nearest inscription okeely at 4
+   ring 1, bound 3|4 (219), across: okeey daram      -> nearest inscription otodaram at 1
+   ring 1, bound 3|4 (219), before: r okeey      -> nearest inscription okeely at 2
+   ring 3, bound 4|1 (304), across: v daiin      -> nearest inscription ocfhor at 5
+   ring 3, bound 4|1 (304), before: daro v          -> nearest inscription ocfhor at 4
+   ring 3, bound 1|2 (45), across: o lkeeol     -> nearest inscription okear at 2
+   ring 3, bound 1|2 (45), before: l o          -> nearest inscription ocfhor at 3
+   ring 3, bound 2|3 (134), across: k eeety      -> nearest inscription okeely at 2
+   ring 3, bound 2|3 (134), before: chedaiin k          -> nearest inscription otodaram at 5
+   ring 3, bound 3|4 (219), across: sh kedar      -> nearest inscription okear at 2
+   ring 3, bound 3|4 (219), before: tchor sh         -> nearest inscription ocfhor at 3

@@ -1,0 +1,35 @@
+   1    t 1/2  k1 t1 p5 f1 cph2 cfh1  | potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y
+   2    t 2/5  k3 t1 p1 cth1          | dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+   3    t 3/8  k5 t3                  | yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+   4 s  t 1/8  k7 t1                  | qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+   5    t 0/4  k4 p1                  | solchedy qokeedy qopchedy qokeeo rol shedy qokedy sheey okees al al chedain dar
+   6 d  t 0/6  k6                     | qoaiin ches okeedal qoked qokeey shedy chey lkeedy okey dar aiin chekain oldy
+   7    t 1/5  k3 t1 ckh1 cph1        | shed al shckhy r ain chcphedy ain olkeey lkar ain otchy lkain chedy dar daly
+   8 q  t 3/5  k1 t3 ckh1             | qotedshedy qorain oteedy chedy ol chdy raiiin chekain dain chckhy sal oty
+   9    t 1/4  k3 cth1                | solshedy qool qctheed shdy qa ol keey dain saiin s ar shedy qokeor okeedy
+  10    t 2/9  k5 t1 ckh2 cth1        | qokeedy checthy chckhey okal okaiin sheckhey okeedy otey dal y kal chedy sar
+  11 s  t 0/3  k2 ckh1                | chorshedy qoked okees al ar aiin ar ain chckheed lchedy shedy qolair chedy
+  12    t 3/10 k5 t3 ckh2             | qotes chedy shckhy qokeey okeey kain checkhy qokeedy qotey qotain chekair
+  13    t 0/6  k5 ckh1                | chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro
+  14 o  t 1/4  k3 t1                  | dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl
+  15    t 1/5  k2 t1 ckh2             | dshedy qo chedy lchedy qokey qolchey qotain chckhy shckhy lchar okar alchdy
+  16    t 2/4  k2 t2                  | qokchsdy okeey lchedy qo olain ot shedy qotaly dar sain shedy oleeed
+  17 l  t 0/4  k3 ckh1                | sheedy qokedy chedy chedy qokain chckhy olchy l ain shedy olaiin chedy qokey
+  18    t 1/3  k2 p1 cth1             | dalshedy qol sheedy qokaldy chepy dain alolor olain chedy shecthy qokey lor
+  19    t 0/4  k3 ckh1                | qoloin chey qokeey lchedy chckhy chey ky chey qolal lklchey lchedy chey llaiir y
+  20    t 0/3  k3                     | shedal shey qokey qolchedy qolain ain chey qokaiin okain cheedy lchey l oly dy
+  21 k  t 1/3  k2 t1                  | soin sheey chear ol aiin chodaiin qokaiin chey qokalchey dal chdy dal ytal
+  22    t 1/6  k5 cth1                | qokar shedy shedy qokar shedy qokain dar shey lshcthy okar okain y laiin y
+  23    t 1/5  k4 cth1                | darchey cheolchey shcthy chedy qo qokey dalaiin sheeky qokain olky sain chy
+  24 r  t 0/2  k2                     | cheo r ain okaiin dain chey dalshedy qokaiin cheol shy chedy rain chedy shy
+  25    t 0/5  k4 p2 ckh1             | qokedy lkey kal shedy qopchey qo l pchedy okchy chckhy shey lol r ol sheey dar
+  26    t 1/2  k1 cth1                | cheor shey qoolkal shedy shedy shey shedy ollchy shlches shcthy sain oly
+  27    t 3/6  k2 t1 ckh1 cth2        | sain shedy lshey qokal chcthy okeolor cheol otar chedy qol chcthy chckhy
+  28    t 1/3  k2 t1                  | qokal shedy sheol cheol alshy chol chdy talor ol alor chol okeor ar o oly
+  29 s  t 1/2  k1 t1                  | oteey lchey chey olsheol qokal chal
+
+first paragraph of f76r: 29 lines; cth in 8 lines, ckh in 11 lines; t 31 of 136 gallows
+  sign r              1 lines: cth in 0, ckh in 0, t 0 of 2 gallows
+  sign hooks r and s  4 lines: cth in 0, ckh in 1, t 2 of 15 gallows
+  sign o              1 lines: cth in 0, ckh in 0, t 1 of 4 gallows
+  sign k              1 lines: cth in 0, ckh in 0, t 1 of 3 gallows

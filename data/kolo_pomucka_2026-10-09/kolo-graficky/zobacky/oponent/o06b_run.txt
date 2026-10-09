@@ -1,0 +1,6 @@
+ring 1: soeos [vs] ar   s -> a   (across a beak)
+ring 1: o l   o -> l
+ring 3: daiin otey   n -> o
+ring 3: o lkeeol   o -> l
+ring 3: aiin otal   n -> o
+ring 4: o [v] l   o -> l   (across a beak)

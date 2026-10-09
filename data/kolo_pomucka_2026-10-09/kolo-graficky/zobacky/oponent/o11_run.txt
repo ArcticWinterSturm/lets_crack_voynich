@@ -1,0 +1,12 @@
+== the finder's columns, quarters of four (strictly: ink over ink)
+   ring 1 over 171: o + gallows: real 4; dealt rings {0: 39, 1: 112, 2: 114, 3: 34, 4: 1}; as many or more 1 of 300
+   ring 1 over x: has ar, or the marks a, ar: real 2; dealt rings {0: 139, 1: 128, 2: 31, 3: 2}; as many or more 33 of 300
+   ring 1 over x or k: the same: real 3; dealt rings {0: 94, 1: 140, 2: 57, 3: 9}; as many or more 9 of 300
+   ring 3 under c or 172: gallows + e, or k and e-: real 3; dealt rings {0: 86, 1: 134, 2: 68, 3: 12}; as many or more 12 of 300
+   ring 3 under 169v: a mark: real 3; dealt rings {0: 75, 1: 142, 2: 68, 3: 14, 4: 1}; as many or more 15 of 300
+
+== free search: columns (place of 17 x kind of 8) with the kind in all four quarters / in three or more
+   ring 1: real 0 full columns and 3 with three or more; dealt rings: full median 0 (5th to 95th percentile 0 to 1), three or more median 2 (0 to 5); rings with at least one full column 34 of 300; as many full columns as real or more 300, as many with three or more 134
+      real columns with three or more: 14 171: o + gallows (3); 14 171: gallows + e (3); 16 c: starts with d (3)
+   ring 3: real 0 full columns and 2 with three or more; dealt rings: full median 0 (5th to 95th percentile 0 to 0), three or more median 2 (0 to 5); rings with at least one full column 14 of 300; as many full columns as real or more 300, as many with three or more 161
+      real columns with three or more: 2 l: starts with d (3); 10 169v: a mark (3)
