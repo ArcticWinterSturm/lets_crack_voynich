@@ -44,10 +44,8 @@ AS_ON_WHEEL = {"169": ("169v",), "195": ("172",), "air": ("a", "r")}
 def main() -> None:
     rows = leaf.read_rows()
     signs, words = rows["znak"], rows["slovo"]
-    with_line = {sign for sign, line in leaf.paired_off(rows) if sign is not None and line is not None}
-    kept = [place for place in range(len(signs)) if place in with_line and place not in SQUEEZED]
+    kept, pairs = column_pairs(rows)
     left_out = [f"{place + 1}. {match.shown(signs[place].text)}" for place in range(len(signs)) if place not in kept]
-    pairs = [(kept[at], kept[at + 1]) for at in range(0, len(kept) - 1, 2)]
     print(f"{len(signs)} signs, left out: {', '.join(left_out)}; {len(pairs)} pairs and {len(kept) % 2} sign over\n")
 
     print("== the pairs and the word of the column that stands between their heights ==")
@@ -73,6 +71,17 @@ def main() -> None:
         counts.append(sum(bool(touching(dealt[at], dealt[at + 1], places)) for at in range(0, len(dealt), 2)))
     print(f"== the same with the signs dealt again into pairs, {DEALS} times ==")
     print(f"  as written {real}; dealt again {sum(counts) / DEALS:.2f} on average, as many or more in {sum(count >= real for count in counts)} of {DEALS}")
+
+
+def column_pairs(rows: dict[str, list[leaf.Row]]) -> tuple[list[int], list[tuple[int, int]]]:
+    """
+    The places of the column of signs that are read (a sign without a line of its own and the squeezed one
+    are left out), and those places taken two by two.
+    """
+    signs = rows["znak"]
+    with_line = {sign for sign, line in leaf.paired_off(rows) if sign is not None and line is not None}
+    kept = [place for place in range(len(signs)) if place in with_line and place not in SQUEEZED]
+    return kept, [(kept[at], kept[at + 1]) for at in range(0, len(kept) - 1, 2)]
 
 
 def places_on_wheel(wheel: virtual.Wheel) -> list[Place]:

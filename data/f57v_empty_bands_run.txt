@@ -1,0 +1,38 @@
+== the eight circles, each fitted on its own ==
+  centre  1727.9  1460.3   radius   514.1   the line found in 506 of 720 directions
+  centre  1727.9  1459.2   radius   600.5   the line found in 424 of 720 directions
+  centre  1726.4  1460.1   radius   678.4   the line found in 387 of 720 directions
+  centre  1728.1  1456.9   radius   781.6   the line found in 312 of 720 directions
+  centre  1725.0  1458.8   radius   871.8   the line found in 340 of 720 directions
+  centre  1725.5  1457.9   radius   972.0   the line found in 187 of 720 directions
+  centre  1728.9  1456.9   radius  1068.9   the line found in 162 of 720 directions
+  centre  1730.4  1455.5   radius  1181.1   the line found in 133 of 720 directions
+  the centres lie within 6.4 points of each other
+
+== the seven bands, from the centre outwards ==
+  ring 4, writing     514.1 to   600.5   width   86.5   dark points 12.47%
+  empty               600.5 to   678.4   width   77.9   dark points  0.69%
+  ring 3, writing     678.4 to   781.6   width  103.2   dark points 10.61%
+  empty               781.6 to   871.8   width   90.2   dark points  0.49%
+  ring 2, the row     871.8 to   972.0   width  100.2   dark points  9.28%
+  empty               972.0 to  1068.9   width   96.9   dark points  0.87%
+  ring 1, writing    1068.9 to  1181.1   width  112.2   dark points  9.49%
+  empty bands 78 to 97 points wide, written ones 86 to 112; an empty band is 0.88 of a written one on average
+
+== the column of signs of f66r as a strip that would lie in a band ==
+  the leaf f57v is 3633 points tall on its scan
+  the leaf f66r is 3551 points tall on its scan
+  34 signs, 2207 points from the first to the last; step between signs 68 in the middle, 38 to 101
+  closed into a ring it is 2275 points long, a circle of radius 362
+  ring 4, writing   middle radius    557   circumference   3502   a 68th of it  51.5
+  empty             middle radius    639   circumference   4018   a 68th of it  59.1
+  ring 3, writing   middle radius    730   circumference   4587   a 68th of it  67.5
+  empty             middle radius    827   circumference   5195   a 68th of it  76.4
+  ring 2, the row   middle radius    922   circumference   5793   a 68th of it  85.2
+  empty             middle radius   1020   circumference   6412   a 68th of it  94.3
+  ring 1, writing   middle radius   1125   circumference   7069   a 68th of it 103.9
+  the row: 68 signs, 5.34 degrees apart in the middle, 2.48 to 10.68
+
+== is there a second row on the wheel to stand against the row ==
+  ring 4 has 35 items against the 68 of the row; 28 of them are single signs: o v l r m d 170 c f s y l k x l r 171 o r? y t l s d y x s l
+  places of the row whose sign is among them: 15 of 17; missing: 169 172

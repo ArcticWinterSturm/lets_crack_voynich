@@ -1,0 +1,33 @@
+1. prstenec, písmo	1068.9	1181.1	112.2	9.49%
+prázdný pás	972.0	1068.9	96.9	0.87%
+řada sedmnácti	871.8	972.0	100.2	9.28%
+prázdný pás	781.6	871.8	90.2	0.49%
+3. prstenec, písmo	678.4	781.6	103.2	10.61%
+prázdný pás	600.5	678.4	77.9	0.69%
+4. prstenec, znaky	514.1	600.5	86.5	12.47%
+f57v	hand 1	centre by eye (1728, 1459)	centre used (1728, 1459)	rim 1240	sector towards 20
+f67r1	hand 4	centre by eye (1267, 1836)	centre used (1275, 1864)	rim 1130	sector towards 90
+f67r2	hand 4	centre by eye (3721, 1454)	centre used (3673, 1486)	rim 1200	sector towards 90
+f67v2	hand 4	centre by eye (3670, 1645)	centre used (3686, 1645)	rim 1150	sector towards 180
+f68r3	hand 4	centre by eye (5825, 1815)	centre used (5861, 1763)	rim 1330	sector towards 180
+f68v3	hand 4	centre by eye (2073, 1900)	centre used (2057, 1884)	rim 1250	sector towards 90
+f68v2	hand 4	centre by eye (4559, 1675)	centre used (4543, 1675)	rim 1050	sector towards 90
+f68v1	hand 4	centre by eye (6818, 1635)	centre used (6818, 1619)	rim 1150	sector towards 180
+f69r	hand 4	centre by eye (1328, 1802)	centre used (1312, 1754)	rim 1050	sector towards 180
+f69v	hand 4	centre by eye (1902, 1684)	centre used (1886, 1732)	rim 1180	sector towards 180
+f70r1	hand 4	centre by eye (4124, 1684)	centre used (4080, 1688)	rim 1130	sector towards 180
+f70r2	hand 4	centre by eye (6447, 1568)	centre used (6451, 1588)	rim 1250	sector towards 180
+f70v2	hand 4	centre by eye (1699, 1626)	centre used (1671, 1674)	rim 1300	sector towards 180
+f70v1	hand 4	centre by eye (2005, 1702)	centre used (2005, 1734)	rim 1500	sector towards 180
+f71r	hand 4	centre by eye (1297, 1838)	centre used (1265, 1886)	rim 1330	sector towards 180
+f71v	hand 4	centre by eye (1391, 1347)	centre used (1439, 1395)	rim 1050	sector towards 180
+f72r1	hand 4	centre by eye (3202, 1420)	centre used (3230, 1396)	rim 1050	sector towards 180
+f72r2	hand 4	centre by eye (5086, 1420)	centre used (5146, 1416)	rim 1050	sector towards 180
+f72r3	hand 4	centre by eye (7013, 1420)	centre used (7033, 1460)	rim 1050	sector towards 180
+f72v3	hand 4	centre by eye (1601, 1807)	centre used (1657, 1755)	rim 1280	sector towards 180
+f72v2	hand 4	centre by eye (2256, 1885)	centre used (2288, 1845)	rim 1330	sector towards 180
+f72v1	hand 4	centre by eye (4668, 1738)	centre used (4616, 1782)	rim 1330	sector towards 180
+f73r	hand 4	centre by eye (1266, 1807)	centre used (1278, 1747)	rim 1230	sector towards 180
+f73v	hand 4	centre by eye (1619, 1728)	centre used (1667, 1688)	rim 1200	sector towards 180
+f85r2	hand 2	centre by eye (1723, 1812)	centre used (1691, 1764)	rim 1250	sector towards 180
+f86v4	hand 2	centre by eye (4194, 1723)	centre used (4170, 1735)	rim 1200	sector towards 180

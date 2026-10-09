@@ -4665,3 +4665,17 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - je to zelené `v` na 307,1°, jedno ze tří samostatných značek u začátku prstenců
 - výřez `images/teorie/f57v_v_ctvrty_prstenec.jpg` (začátek čtvrtého prstence od `o` po `aiin`, třikrát zvětšeno): znak je oblouček otevřený dolů bez smyčky, `a` v `aiin` smyčku má; čteno od oka
 - → zmínka v oddílech „`v` jako šipka“ a „`v` jako proměnná“
+
+### Prázdné pásy kola f57v a dvě doložené pomůcky bez druhého kola (`scripts/f57v_empty_bands.py`, `scripts/f57v_empty_bands_figure.py`, `scripts/f57v_row_folded_figure.py`; relace voynich-f0, 10. 10. 2026; otázka RemoteFox „je možné, že nám jedno dešifrovací kolo chybí? proč jsou mezi těma kruhama se znaky na kole mezery?“)
+
+- osm kružnic proložených zvlášť: středy do 6,4 bodu od sebe, poloměry 514,1 / 600,5 / 678,4 / 781,6 / 871,8 / 972,0 / 1068,9 / 1181,1
+- sedm pásů od středu: 4. prstenec 86,5 (inkoust 12,47 % plochy), prázdný 77,9 (0,69 %), 3. prstenec 103,2 (10,61 %), prázdný 90,2 (0,49 %), řada 100,2 (9,28 %), prázdný 96,9 (0,87 %), 1. prstenec 112,2 (9,49 %)
+- prázdné pásy narovnané dokola se zvednutým kontrastem: jen prosvítající rostlina z f57r a smyčky vysokých znaků z pásu pod nimi; žádné písmo, tečky ani čárky
+- 25 dalších kruhových kreseb s psanými prstenci (ruce 4 a 2), jedna výseč 26° z každé: mezi psanými prstenci postavy, hvězdy a popisky, nebo prstence těsně na sobě; f68v3 má prázdná pole mezi rameny spirály
+- sloupec znaků f66r jako proužek: 34 znaků, rozteč 68 bodů, stočený 2 275 bodů; obvody prázdných pásů 4 018 / 5 195 / 6 412, pásu řady 5 793; listy jsou na skenech vysoké 3 633 a 3 551 bodů
+- čtvrtý prstenec: 35 položek proti 68 řady; mezi 28 samostatnými znaky má znak 15 ze 17 míst řady, chybí 169 a 172
+- přeložená řada (místo proti místu přes deváté): `o` 172, `l` `c`, `d` `y`, `r` 171, `v` 170, `x` `r?`, `k` `t`, `m` 169v; podobné tvary jen `d` `y` a `k` `t`
+- protějšky spolu jinde: dvojice znaků před řádky f66r 2 z 15 (`y d`, `o 172`; rozdané znovu 0,66, dvě a víc 263krát z 2000); sousedé čtvrtého prstence 2 z 29 (`r 171`, `d y`; 656krát z 2000); značky prvního a třetího prstence 0 z 12 a 0 z 5
+- prameny z rešerše agentů (workflow `kolo-cim-je-psane`), obě místa čtena v OCR tisku: Meister 1906, s. 18, kuriální návod 15. století, sedmnáct písmen pozpátku pod sebe a vlastní znak za prostřední; s. 40 až 42, kotouč kurie za Pavla III. podle G. B. Argentiho, čísla 2 až 9 třikrát dokola rozlišená tečkami, číslo nastavení psané před text („3 Ettnidgh…“)
+- → pokusy 18 a 19 v kapitole „Kolo je dešifrovací pomůcka“ pracovní stránky; obrázky `images/teorie/f57v_prazdne_pasy.jpg`, `f57v_prazdne_pasy_dokola.jpg`, `kruhy_knihy_vysece.jpg`, `f57v_rada_prelozena.jpg`, `kotouc_kurie_meister1906.jpg`
+- `scripts/f66r_sign_pairs.py`: párování sloupce vytažené do funkce `column_pairs`, výpis beze změny

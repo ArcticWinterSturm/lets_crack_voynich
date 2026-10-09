@@ -1,0 +1,27 @@
+== the row folded at its ninth place ==
+   1 o     17 172
+   2 l     16 c
+   3 d     15 y
+   4 r     14 171
+   5 v     13 170
+   6 x     12 r?
+   7 k     11 t
+   8 m     10 169v
+   9 f (p in the third and the fourth quarter) stands alone
+
+== the pairs of signs before the lines of f66r ==
+  15 pairs; mirror pairs among them 2: y d, o 172
+  dealt again 0.66 on average, as many or more in 263 of 2000
+
+== neighbouring signs of prstenec4 ==
+  29 pairs; mirror pairs among them 2: r 171, d y
+  dealt again 1.14 on average, as many or more in 656 of 2000
+
+== neighbouring signs of prstenec1 ==
+  12 pairs; mirror pairs among them 0: -
+  dealt again 0.09 on average, as many or more in 2000 of 2000
+
+== neighbouring signs of prstenec3 ==
+  5 pairs; mirror pairs among them 0: -
+  dealt again 0.24 on average, as many or more in 2000 of 2000
+

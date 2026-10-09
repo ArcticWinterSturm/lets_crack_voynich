@@ -376,6 +376,103 @@ Vlastní optický přepis listu od RemoteFox je v `papir_prepis.txt` (zatím prv
 
 **Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, `scripts/f66r_compound_signs_figure.py`, `data/f66r_compound_signs_figure_run.txt`
 
+**18. Prázdné pásy mezi prstenci.** RemoteFox, 10. 10. 2026: „Je možné, že nám jedno dešifrovací kolo chybí? Proč jsou mezi těma kruhama se znaky na kole mezery?“
+
+> ?? **RemoteFox, hypotéza (10. 10. 2026):** Jedno kolo pomůcky nám chybí. Mezery mezi prstenci se znaky jsou místo, kam patřilo.
+
+![Kolo f57v se třemi prázdnými pásy podbarvenými žlutě; vedle něj šířky sedmi pásů od okraje ke středu](images/teorie/f57v_prazdne_pasy.jpg)
+
+Co je na skenu:
+
+- **Kolo je sedm pásů skoro stejné šířky a psaný je každý druhý.** Osm kružnic má jeden střed (na šest bodů skenu). Prázdné pásy jsou široké 78, 90 a 97 bodů, psané 86, 100, 103 a 112: do každého prázdného by se vešel další řádek písma.
+- **Řada sedmnácti má prázdný pás z obou stran.** Třetí prázdný pás leží mezi třetím a čtvrtým prstencem.
+- **Každý psaný pás je uzavřený sám pro sebe.** Má vlastní dvě kružnice a vlastní čáru začátku; čáry začátku přes prázdné pásy nepokračují ([výřez](remotefox_analyza_kola.md#ctyri-ctvrtiny-a-cara-na-zacatku)).
+- **V prázdných pásech není nic.** Písmo do nich nesahá shora ani zdola: inkoust v nich leží na necelém procentu plochy, v psaných pásech na 9 až 12 %.
+
+![Tři prázdné pásy kola f57v narovnané dokola po čtvrtinách, se zvednutým kontrastem](images/teorie/f57v_prazdne_pasy_dokola.jpg)
+
+Tytéž tři pásy narovnané dokola a se zvednutým kontrastem. Je vidět jen rostlina, která prosvítá z druhé strany listu, a smyčky vysokých znaků z pásu pod nimi. Žádné vyškrabané písmo, tečky ani dělicí čárky.
+
+![Jedna narovnaná výseč kola f57v a každé další kruhové kresby knihy s psanými prstenci](images/teorie/kruhy_knihy_vysece.jpg)
+
+Z kola (vlevo nahoře) a z každé z 25 dalších kruhových kreseb knihy s psanými prstenci jedna narovnaná výseč: okraj kresby nahoře, střed dole, u jména stránky ruka podle hlavičky přepisu.
+
+- **V jiných kruzích knihy takové pásy nejsou.** Kde je mezi dvěma psanými prstenci místo, stojí v něm postavy, hvězdy a popisky; jinde leží psané prstence těsně na sobě (f67r1, f69v, f70r2). Jen spirála na f68v3 má mezi psanými rameny prázdná pole, a to nejsou pásy mezi kružnicemi.
+- **Meze toho srovnání.** Ostatní kruhy psaly ruce 4 a 2, kolo ruka 1, a jiný kruh od ruky 1 v knize není: nejde říct, jestli je to zvyk písaře, nebo vlastnost téhle kresby. Dívala jsem se na jednu výseč z každé kresby, ne na celý obvod.
+
+Co by ty pásy mohly být:
+
+- **Dráhy pro prstence, které se nedochovaly.** To je hypotéza z rámečku.
+- **Mezery mezi díly pomůcky.** Čtyři psané prstence jsou čtyři samostatná kola a kreslíř je od sebe oddělil, protože se proti sobě hýbou. Sedí k tomu, že každý má své kružnice a svou čáru začátku.
+- **Místo na to, co se do knihy nepsalo,** třeba na klíč.
+- **Jen rozestup.** Kvůli čitelnosti ale potřeba nejsou: písmo se do svého pásu vejde celé.
+
+Co jsem zkusila:
+
+- **Sloupec znaků z listu f66r jako proužek stočený do pásu: nesedí.** Sloupec má 34 znaků po 68 bodech a stočený do kruhu měří 2 275 bodů. Nejkratší prázdný pás má obvod 4 018 bodů, pás řady 5 793. Oba listy jsou na skenech ve stejném měřítku (vysoké 3 633 a 3 551 bodů).
+- **Stopa po něčem připevněném: nevidím ji.** Ve středu je růžice, v ní malý kroužek a tečka po kružítku; dírka ani odřený kruh na skenu nejsou. Kolo navíc sahá do hřbetu knihy, takže na téhle stránce se ničím točit nedalo. Je to nákres pomůcky, ne pomůcka.
+
+Co mluví pro chybějící kolo:
+
+- **Druhá řada, políčko proti políčku, na kole není.** Kotouč Albertiho druhu ji potřebuje. Čtvrtý prstenec nese zásobu znaků řady (z jejích 17 míst má mezi svými 28 samostatnými znaky znak patnácti, chybí jen 169 a 172), ale má 35 položek proti 68 a jdou v jiném pořadí ([jak leží proti sobě](remotefox_analyza_kola.md#jak-lezi-proti-sobe)).
+- **Samostatné znaky kola dělají 60 % znaků textu** (pokus 17). Zbytek by musel přijít odjinud.
+- **Ze složky s kolem se ztratilo šest listů.** Arch s kolem je vnější arch osmé složky a tři archy, které ležely uvnitř něj (listy f59 až f64), chybějí. Druhé kolo nebo tabulka mohly být na nich.
+
+Co mluví proti:
+
+- **Na listu k chybějícímu dílu nic neukazuje:** v pásech nic není a stopa po připevnění taky ne.
+- **Dvě doložené pomůcky té doby druhé kolo nepotřebují** (pokus 19), a kolo má všechno, co mají ony.
+
+Vyloučit chybějící kolo tedy nejde. Kolo si o něj ale samo neříká.
+
+**Soubory:** `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`, `data/f57v_empty_bands_figure_run.txt`
+
+**19. Dvě doložené pomůcky, které druhé kolo nepotřebují.** Obě našla rešerše k otázce RemoteFox, čím je psaná sama pomůcka (hledač a oponent, noc na 10. 10.); obě místa v Meisterově knize jsem pak četla sama a kresbu viděla.
+
+**Klíč psaný pozpátku pod sebe.** Návod papežské kanceláře z 15. století: pět samohlásek se napíše pozpátku pod sebe a místo prostřední se píše ypsilon. Ostatní písmena stejně, „poslední za první a naopak“, a protože je jich lichý počet, dostane prostřední, „m“, vlastní znak (*quia numerus ipsarum aliarum litterarum est dispar, loco medie littere, que est m, ponatur* …):
+
+```
+z x t s r q p n (znak) l k h g f d c b
+b c d f g h k l   m    n p q r s t x z
+```
+
+Těch ostatních písmen je sedmnáct a prostřední je deváté. Takový klíč má obě strany v témž písmu a vystačí s jedinou řadou: čte se proti sobě samé.
+
+![Řada sedmnácti kola f57v přeložená v devátém místě: každé místo vedle místa naproti, ve všech čtyřech čtvrtinách](images/teorie/f57v_rada_prelozena.jpg)
+
+- **Řada kola má taky sedmnáct míst a deváté je jediné, které se mezi čtvrtinami mění** (`f`, `f`, `p`, `p`). Že kolem něj stojí znaky souměrně, je na stránce od 8. 10. ([Geometrie kola](#geometrie-kola)); nové je, že právě taková stavba je doložená.
+- **Podobné si jsou dvě dvojice protějšků:** `d` a `y` (osmička a devítka) a `k` a `t` (dva vysoké znaky); uprostřed stojí třetí vysoký znak. `k` s `t` a `f` s `p` jsou zároveň dvojice, které se v textu střídají bez pravidla.
+- **Zbylých šest dvojic si podobných není.** Čtyři dávají k běžnému písmenu textu znak, kterým kniha nepíše: `o` a 172, `l` a `c`, `r` a 171, `m` a 169. `v` a 170 nepíše kniha ani jeden, `x` a „dvojku“ skoro ne.
+- **Jinde spolu protějšky nestojí častěji, než dá náhoda.** Z patnácti dvojic znaků před řádky listu jsou to dvě (`y` `d` u slova `qor`, `o` 172 u `saiin`; znaky rozdané znovu dají dvě a víc 263krát z 2000), mezi sousedy čtvrtého prstence dvě (`r` 171 a `d` `y`; 656krát z 2000), mezi značkami prstenců 1 a 3 žádná.
+- **Jako latinské souhlásky po pořádku řada nevychází** (oponent rešerše): znaky, kterými kniha nepíše, by připadly na g, n, r, s a z, tedy na nejčastější souhlásky.
+- **Co z návodu může být naše.** Dělí písmena na dvě skupiny a každou překládá zvlášť. Řada kola nemá právě ty znaky textu, které se nepíšou před řádek a stojí uvnitř slov: `e`, `a`, `ch`, `sh`, `q`, `n` a čárky. Jestli je řada jedna skupina, tohle je druhá, a pro tu kolo řadu nemá. *Nezkoušeno.*
+
+**Kotouč se stupnicí nastavení.** Kotouč, kterým se šifrovalo u papežské kurie za Pavla III.; návod k němu zapsal šifrový sekretář G. B. Argenti a kresba je Meisterova, z roku 1906:
+
+![Šifrovací kotouč papežské kurie: vnější pás čísel 2 až 9 třikrát dokola, pás jmen, abeceda a uvnitř otočné kolo s hrotem (Meister 1906, s. 40)](images/teorie/kotouc_kurie_meister1906.jpg)
+
+- **Vnější pás jsou čísla 2 až 9 třikrát dokola:** jednou holá, jednou s tečkou, jednou se dvěma tečkami. Není to abeceda, je to stupnice nastavení.
+- **Druhý pás jsou slova** (jména: Papa, Venetiani, Imperatore), třetí malá abeceda po pořádku. To celé je velké kolo, pevné.
+- **Uvnitř je malé kolo, otočné,** s malou abecedou a s velkými písmeny u středu. Trčí z něj hrot až ke stupnici.
+- **Obsluha.** Hrot se postaví pod číslo. Píšou se písmena malého kola a znamenají to, co proti nim stojí na velkém: pod číslem 2 znamená „a“ samo sebe, pod číslem 4 se „a“ píše za „c“ a „b“ za „d“. Velké písmeno znamená jméno, které stojí proti němu (pod čtyřkou „D“ papeže, „E“ Benátčany).
+- **Číslo se píše do textu, před to, co pod ním vzniklo.** Příklady v návodu začínají číslem: „3 Ettnidgh…“, „4 Dssmbepg…“. Mění se „po třech čtyřech slovech nebo po každé větě“, aby se nepsalo dlouho pod jednou abecedou.
+
+Co z toho je na kole a na listu:
+
+- **Krátká řada opakovaná dokola.** Tam osm čísel třikrát, tady sedmnáct znaků čtyřikrát. Tam opakování rozlišují tečky; tady se čtvrtiny liší jen devátým znakem, a ten má čtyři postupně se měnící tvary.
+- **Pás slov vedle řady:** první a třetí prstenec. Na kotouči kurie znamená jedno písmeno celé slovo, podle toho, co proti němu právě stojí.
+- **Vnitřní kolo se zásobou znaků řady:** čtvrtý prstenec. Hned na jeho začátku stojí `v`, znak, kterým kniha nepíše a který RemoteFox čte jako šipku.
+- **Náboj ve středu:** tam prázdný kroužek, tady růžice s kroužkem a tečkou.
+- **Znak nastavení před textem:** na listu f66r stojí před každým řádkem jeden znak a většina z nich jsou znaky řady, i se 169 a 172.
+
+Meze: kotouč je zapsaný po polovině 16. století a nakreslený roku 1906, je tedy nejmíň o sto let mladší než pergamen knihy a kresba není fotografie rukopisu. Je to obdoba stavby, ne pramen. Pořadí znaků na čtvrtém prstenci a v řadě se navíc neshoduje, takže „písmeno pod písmenem“ jako na kotouči kurie tu nevyjde (pokusy 2 až 4).
+
+**Co z obojího plyne.** Dosud jsme řadu brali jako abecedu a hledali, co stojí pod kterým jejím písmenem. Obě doložené stavby ji čtou jinak. V první stojí řada proti sobě samé a druhé kolo není potřeba. Ve druhé řada není abeceda, ale stupnice: její znak říká jen nastavení, píše se před text, a písmena se berou z vnitřního kola.
+
+Zdroj: Aloys Meister, *Die Geheimschrift im Dienste der päpstlichen Kurie von ihren Anfängen bis zum Ende des XVI. Jahrhunderts*, Paderborn 1906, s. 18 (návod se sedmnácti písmeny) a s. 40 až 42 (kotouč a jeho návod); [sken knihy](https://archive.org/details/diegeheimschrift00meis).
+
+**Soubory:** `scripts/f57v_row_folded_figure.py`, `data/f57v_row_folded_figure_run.txt`
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.
@@ -1149,3 +1246,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **9. 10., 02:12** V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) přibyl axiom stránky (kolo je šifrovací stroj), popis Albertiho šifry podle jeho spisu (jak se kotouč obsluhuje, písmena pod čísly a tabulka vět, co píše o jiných způsobech šifrování, starší otočná kola) s obrázkem, seznam [co z Albertiho může být naše](#co-z-albertiho-muze-byt-nase) a u pokusů 1 až 6 cesty k pracovním skriptům a výpisům.
 - **9. 10., 16:56** (Statistiky a gramatika, kopie na pozadí) Pozorování z téhle stránky a z analýzy kola promítnutá do námětů na články (nový stav námětu 21, nové náměty 23 a 24), do `TODO.md` a do deníku spisu `ZNACKY.md`. Při tom vyšlo, že „orotovaná 2“ z dvanáctého místa řady je ve spisu od dřívějška jako „dvojka“ (E22) a jinde stojí: přepis ji ve sloupci na f49v píše `@192`, a `@192` má ještě f1r (řádek 19) a f72r3. Věta „Kde je ten znak jinde, nevím“ v oddílu Geometrie kola tím neplatí.
 - **9. 10., 17:01** „Orotovaná 2“ z dvanáctého místa řady je jinde: přepis ji píše číslem `192` na f49v (před řádky 22 a 36), na f1r (řádek 19, začátek pátého slova) a na f72r3 (popisek). Výřezy jsou v [Geometrii kola](#geometrie-kola). E22 ty dva tvary řady rozlišuje od dřívějška; našla to kopie na pozadí při čtení, já to večer hledala strojem a nenašla.
+- **10. 10., 00:35** (voynich-f0) V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) pokusy 18 a 19: prázdné pásy mezi prstenci kola (otázka RemoteFox, jestli nám jedno kolo nechybí) a dvě doložené pomůcky, které druhé kolo nepotřebují (klíč ze sedmnácti písmen psaných pozpátku pod sebe; kotouč se stupnicí nastavení a hrotem).
