@@ -4555,3 +4555,11 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - změněno: `docs/clanky/NAMETY.md` (stav námětu 21, bod v námětu 22, nové náměty 23 a 24, bod v poznámce k metodě), `TODO.md` (bod „Kolo jako pomůcka: co zbylo po hře 8. a 9. 10.“ s osmi kroky, věta u bodu 11), `ZNACKY.md` (odkaz nahoře, bod v „Co je otevřené“, otevřené otázky 10 až 12, dva zápisy v deníku, poznámka k počtu znaků řady), `SIFRA.md` a `HYPOTEZY.md` (po jedné větě s odkazem v řádku o řadě značek), `remotefox_analyza_kola.md` (jen čtení: `r?` na dvanáctém místě ve třech tabulkách, odkaz na E22, věta k háčkům)
 - nezměněno: `KARTA.md` a `RUKOPIS.md` (žádná věta, kterou by nové pozorování měnilo; neověřené věci do karty nepatří); datované poznámky v `docs/pozorovani/` se starým čtením čtvrtého prstence (`o r a t l`, „16 různých znaků“) jsou záznam a zůstaly
 - → řádek FAKTA žádný; nic se neměřilo
+
+### Znak dvanáctého místa řady kola jinde v knize: znak `192` přepisu (`scripts/f57v_sign_192_figure.py`, `data/f57v_sign_192_figure_run.txt`; hlavní relace 9. 10. 2026; našla kopie na pozadí při čtení dokumentů)
+
+- přepis má `@192;` čtyřikrát: `f49v.21` a `f49v.35` (popisky, sloupec znaků), `f1r.19` (`@192;chy`, páté slovo), `f72r3.6` (`oto@192;aiin`, popisek)
+- výřezy: f49v z většího skenu u řádků 22 a 36 (rámečky řádků 728, 1364 až 1784, 1487 a 785, 2035 až 2624, 2164), f1r řádek 19 (567, 2147 až 2481, 2258) a páté slovo zvětšené (rámeček slova odhadem od oka); f72r3 nemá rámečky řádků, nekresleno
+- na f49v je před oběma řádky tvar dvojky jako na dvanáctém místě řady; na f1r začíná slovo znakem se smyčkou nahoře, tahem šikmo doleva dolů a patkou
+- FAKTA E22 už má „otazník“ (4. místo) a „dvojku“ (12. místo) jako dva tvary, které kruh i sloupec f49v rozlišují
+- → odstavec a obrázek v oddílu „Geometrie kola“; hledání strojem z 8. 10. (`f57v_sign_search.py`) bylo zbytečné, odpověď byla v E22 a v přepisu
