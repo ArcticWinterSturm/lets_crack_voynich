@@ -559,16 +559,16 @@ Námět RemoteFox z 9. 10. 2026: „to chce předělat přepisy, protože jsou o
 **Co jsme viděli.**
 
 - **Kolo f57v.** V deseti řádcích [tabulky](../../remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) je šestnáct položek, které čteme jinak než přepis: slova rozdělená na dvě položky (`saly`, `dydas`, `saiin`), značky čtené jako slova (`vs`, `ar`, `yf`, `vo`), `sh` místo `ch'`, `c` místo `I`, `y` místo `a`, `aralarar` místo `ara?arar` a pět znaků čtených `r`, které `r` nejsou. Většinu našel RemoteFox očima na skenu.
-- **Znak `b`.** Patnáct výskytů, všechny na konci slova za během `e`; `n` stojí za během `i` 4 260krát a za během `e` jednou. Na f4v je koncový tah `b` stejný jako `n` o dva řádky níž ([RUKOPIS.md](../../RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e), `docs/FAKTA.md` P50). Přepisovatel zapsal odchylku tvaru jako samostatné písmeno.
+- **Konce slova na čárce a na obloučku.** Znak `b` má patnáct výskytů, všechny na konci slova za během `e`; na f4v je jeho koncový tah stejný jako `n` o dva řádky níž. Není to ale ojedinělá chyba: stejně se míjejí `s` s `r` a `g` s `m`. Tři koncové tahy sedí buď na čárce (`n`, `r`, `m`), nebo na obloučku (`b`, `s`, `g`), a kterou podobu konec má, určuje znak před ním; běžně stojí obojí jen za `o` ([RUKOPIS.md](../../RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e), `docs/FAKTA.md` P50 a P51). Přepis tu nečte špatně, jen dělá ze šesti tvarů šest písmen, ať je jich doopravdy šest, nebo tři.
 - **Přepisy se liší mezi sebou.** U středu kola čte Takahashi `oralaror`, tři jiné přepisy `aralarar` a ZL má na tom místě otazník ([rešerše](../reserse/f57v_stred_literatura.md)).
 
-**Tři druhy chyb, které se chovají jinak.** Jednotlivý úlet (jedno špatně přečtené místo) statistiku souvislého textu jen ředí. Varianta tvaru zapsaná jako písmeno (`b`) vyrábí vzácný znak, který neexistuje. Soustavné rozhodnutí přepisu (kolik `e` je v běhu, kde je mezera) výsledek posouvá všude stejně a žádná gramatika naučená na tomtéž přepisu ho neuvidí. Nejhůř dopadají místa, kde je každý znak jediný: kolo, sloupce značek, popisky.
+**Tři druhy chyb, které se chovají jinak.** Jednotlivý úlet (jedno špatně přečtené místo) statistiku souvislého textu jen ředí. Rozhodnutí, co je písmeno (patka koncového znaku: `b` proti `n`, `s` proti `r`, `g` proti `m`), z přepisu samého rozsoudit nejde, jen z míst, kde stojí obojí. Soustavné rozhodnutí přepisu (kolik `e` je v běhu, kde je mezera) výsledek posouvá všude stejně a žádná gramatika naučená na tomtéž přepisu ho neuvidí. Nejhůř dopadají místa, kde je každý znak jediný: kolo, sloupce značek, popisky.
 
-**Co je publikované.** Že existuje víc přepisů a že se liší, je známé; přepis ZL má sám značky pro nejisté čtení. Rešerši, jestli někdo spočítal, kolik se přepisy liší a co to dělá s měřeními, jsme nedělaly.
+**Co je publikované.** Že existuje víc přepisů a že se liší, je známé; přepis ZL má sám značky pro nejisté čtení. Rešerši, jestli někdo spočítal, kolik se přepisy liší a co to dělá s měřeními, jsme nedělaly. Dělení znaků na ty z čárek a ty z obloučků se v literatuře myslím objevuje pod jménem „curve-line system“ (Brian Cham); říkám to z hlavy, ověřené to není.
 
 **Co by bylo nové, kdyby to vyšlo.** Soupis doložených míst s výřezy; pravidlo, které varianty tvaru pozná z rozložení (znak, který stojí jen tam, kde jeho běžný dvojník nestojí); a hlavně odpověď, které naše výsledky přežijí druhý přepis.
 
-**Co chybí.** Skoro všechno. Všechna naše měření stojí na jediném přepisu a na jiném je nikdo nezkoušel. Z patnácti `b` je na skenu prohlédnuté jedno. Pokus, který hledal podezřelá slova podle vzácných dvojic znaků, není zapsaný. Kroky jsou v `TODO.md` (oddíl „Teď“).
+**Co chybí.** Skoro všechno. Všechna naše měření stojí na jediném přepisu a na jiném je nikdo nezkoušel. Z patnácti `b` je na skenu prohlédnuté jedno a jestli volba `r` nebo `s` za `o` s něčím souvisí, není změřené. Pokus, který hledal podezřelá slova podle vzácných dvojic znaků, není zapsaný. Kroky jsou v `TODO.md` (oddíl „Teď“).
 
 ## Co se 5. 10. 2026 stáhlo nebo zeslabilo
 

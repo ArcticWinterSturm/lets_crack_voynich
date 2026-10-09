@@ -74,7 +74,22 @@ Přepis má patnáct slov se znakem `b` (`oleeeb`, `cheeb`, `qokeeeb` a další)
 
 Liší se jen to, co stojí před zdvihem: rovné čárky (`i`), nebo obloučky (`e`). A v celém přepisu se ty dva znaky ve stejném okolí nepotkají. Slov, která končí během `i` a jedním dalším znakem, je 4 445: `n` je tím znakem 4 260krát, `b` ani jednou. Slov, která končí během `e` a jedním dalším znakem, je 2 450: `b` patnáctkrát, `n` jednou. Dva tvary, z nichž každý stojí jen tam, kde druhý nestojí, jsou nejspíš jeden znak ve dvou okolích.
 
-Je to čtení tvaru a rozložení v přepisu, ne měření s kontrolou. Tabulka písma nahoře nechává `b` tak, jak ho má přepis; co s tím, je v `TODO.md`. → `scripts/sign_b.py`, `data/sign_b_run.txt`, `docs/FAKTA.md` P50
+**Stejně se míjejí dvě další dvojice, `r` se `s` a `m` s `g`.** Koncový tah slova sedí buď na rovné čárce (`n`, `r`, `m`), nebo na obloučku (`b`, `s`, `g`); RemoteFox k tomu: `g` a `m` jsou si velmi podobné, u `r` a `s` si často není jistý.
+
+![šest koncových znaků ve dvou řadách: n, r, m na čárce a b, s, g na obloučku](images/pismo/konce_na_carce_a_obloucku.png)
+
+Kolikrát který z nich stojí na konci slova, podle znaku před ním:
+
+| znak před koncem | `n` | `r` | `m` | `b` | `s` | `g` |
+|---|---|---|---|---|---|---|
+| `i` nebo běh `i` | 5 957 | 627 | 54 | 0 | 28 | 7 |
+| `a` | 118 | 2 806 | 781 | 0 | 66 | 19 |
+| `e` nebo běh `e` | 3 | 16 | 5 | 15 | 351 | 29 |
+| `o` | 9 | 2 185 | 169 | 0 | 409 | 19 |
+
+Za `i` a za `a` stojí skoro vždy znak na čárce, za `e` skoro vždy znak na obloučku: patku koncového znaku určuje znak před ním. `b` je v té tabulce nejvzácnější políčko (zdvih `n` na obloučku), ne chyba čtení; přepis rozlišuje čárku a oblouček u všech tří konců stejně důsledně. Sloučit `b` s `n` by znamenalo rozhodnout totéž o `s` s `r` a o `g` s `m`. Jediné místo, kde běžně stojí obojí, je za `o` (`r` 2 185krát, `s` 409krát); jen tam může patka nést něco, co neplyne ze znaku před ní.
+
+Je to čtení tvaru a rozložení v přepisu, ne měření s kontrolou; součty u `i` a `e` jsou ze dvou řádků výpisu (jeden znak a běh). Tabulka písma nahoře nechává znaky tak, jak je má přepis; co s tím, je v `TODO.md`. → `scripts/sign_b.py`, `data/sign_b_run.txt`, `docs/FAKTA.md` P50 a P51
 
 ### Kolikrát který znak v přepisu stojí
 

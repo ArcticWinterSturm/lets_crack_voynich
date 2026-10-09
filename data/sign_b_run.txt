@@ -23,4 +23,22 @@ words that end in a run of two or more e and one more sign, by that sign: [('y',
 
 words that end in a run of two or more i and one more sign, by that sign: [('n', 4260), ('r', 145), ('m', 11), ('l', 9), ('s', 9), ('@175;', 3), ('y', 2), ('g', 2), ('o', 1), ('@208;', 1), ('@197;', 1), ('p', 1)]
 
-written: ../images/pismo/znak_b_f4v.png
+the six closing signs at the end of a word, by the sign before them
+before          n      r      m      b      s      g
+run of i     4260    145     11      0      9      2
+one i        1697    482     43      0     19      5
+a             118   2806    781      0     66     19
+run of e        1      4      2     15    233     16
+one e           2     12      3      0    118     13
+o               9   2185    169      0    409     19
+y               0     10      3      0     28      0
+d               1      8      2      0     16     14
+l               0     19      3      0    122     17
+ch              0     13      0      0     48      7
+sh              0      2      0      0      9      0
+other           1      9      3      0     17     16
+anywhere     6186   7599   1071     15   2825    154
+word end     6092   5864   1031     15   1447    142
+alone           3    169     11      0    353     14
+
+written: ../images/pismo/znak_b_f4v.png, ../images/pismo/konce_na_carce_a_obloucku.png
