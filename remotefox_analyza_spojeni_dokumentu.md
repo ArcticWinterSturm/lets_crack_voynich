@@ -417,13 +417,14 @@ Co mluví pro chybějící kolo:
 - **Druhá řada, políčko proti políčku, na kole není.** Kotouč Albertiho druhu ji potřebuje. Čtvrtý prstenec nese zásobu znaků řady (z jejích 17 míst má mezi svými 28 samostatnými znaky znak patnácti, chybí jen 169 a 172), ale má 35 položek proti 68 a jdou v jiném pořadí ([jak leží proti sobě](remotefox_analyza_kola.md#jak-lezi-proti-sobe)).
 - **Samostatné znaky kola dělají 60 % znaků textu** (pokus 17). Zbytek by musel přijít odjinud.
 - **Ze složky s kolem se ztratilo šest listů.** Arch s kolem je vnější arch osmé složky a tři archy, které ležely uvnitř něj (listy f59 až f64), chybějí. Druhé kolo nebo tabulka mohly být na nich.
+- **Kresba na listu naproti ukazuje kruhy dva** (RemoteFox; pokus 20).
 
 Co mluví proti:
 
 - **Na listu k chybějícímu dílu nic neukazuje:** v pásech nic není a stopa po připevnění taky ne.
 - **Dvě doložené pomůcky té doby druhé kolo nepotřebují** (pokus 19), a kolo má všechno, co mají ony.
 
-Vyloučit chybějící kolo tedy nejde. Kolo si o něj ale samo neříká.
+Vyloučit chybějící kolo tedy nejde. Na straně s kolem k němu nic neukazuje; na straně naproti jsou u ležící postavy nakreslené kruhy dva. RemoteFox je hned nato přečetl jinak: ne jako kolo, které chybí, ale jako pokyn, že se kolo má rozložit na dvě (pokus 20).
 
 **Soubory:** `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`, `data/f57v_empty_bands_figure_run.txt`
 
@@ -472,6 +473,84 @@ Meze: kotouč je zapsaný po polovině 16. století a nakreslený roku 1906, je 
 Zdroj: Aloys Meister, *Die Geheimschrift im Dienste der päpstlichen Kurie von ihren Anfängen bis zum Ende des XVI. Jahrhunderts*, Paderborn 1906, s. 18 (návod se sedmnácti písmeny) a s. 40 až 42 (kotouč a jeho návod); [sken knihy](https://archive.org/details/diegeheimschrift00meis).
 
 **Soubory:** `scripts/f57v_row_folded_figure.py`, `data/f57v_row_folded_figure_run.txt`
+
+**20. Dvě kola po dvou pásech.** RemoteFox, 10. 10. 2026, nad kresbou dole na listu f66r. Nejdřív: „Pro chybějící kolo mluví ten obrázek dole naproti. Je to ležící člověk a u něj dvě kola a nějaký hrnec nebo něco.“ A hned potom:
+
+> ?? **RemoteFox, hypotéza (10. 10. 2026):** „To jsou dvě kola. Říkají, že kolo, které analyzujeme, se má rozložit na dvě kola, dva pásy po dvou. Ne na pět nebo čtyři, jak jsem to dělal já do teď. Dává to i smysl, abeceda je tam dvakrát: čtyřikrát v kruhu 2 a jednou v kruhu 4. Nemá smysl posouvat cokoliv dalšího. A jeden ten kruh je menší než druhý.“
+
+![Kolo f57v rozdělené na dvě kola: vnější s prvním prstencem a řadou, vnitřní se třetím a čtvrtým prstencem a středem; vedle kresba z listu f66r](images/teorie/f57v_dve_kola.jpg)
+
+![Levý dolní roh listu f66r: ležící postava, vlevo od ní menší a větší kruh a válcová nádoba, nad ní čtyři slova písmem knihy a vlevo slova jiným písmem](images/teorie/f66r_kresba_dole.jpg)
+
+Kresba:
+
+- **Je to jediná kresba na straně, která znaky kola používá.** Ležící postava, vlevo od ní dva kruhy a pod nimi válcová nádoba. Stejně ji popisuje poznámka v přepisu: „two circles and a cylinder“.
+- **Kruhy jsou dva a nejsou stejné.** Menší má tenký obrys a uvnitř tečky, větší silný obrys a uvnitř čárky. Nádoba je široká jako větší kruh a hrdlo má vybarvené okrově.
+- **Nad postavou stojí čtyři slova písmem knihy** (`otcheo,daiin chty ykees,cheg`) **a vlevo pár slov jiným písmem.** Co říkají, nevím. Poznámka v přepisu má u postavy „dead?“ a nápis vede jako jinou ruku a jinou abecedu. Z literatury si pamatuju, že se ten nápis čte německy a kresba se vykládá jako nemocná nebo mrtvá žena s jídlem; to jsem neověřovala.
+
+Co na kole sedí:
+
+- **Velikost.** Menší kruh kresby má 0,71 průměru většího. Když se kolo rozdělí v prázdném pásu mezi třetím prstencem a řadou, má vnitřní kolo 0,66 až 0,74 vnějšího, středem pásu 0,70. Řez v pásu blíž ke středu by dal 0,51 až 0,57, řez u okraje 0,82 až 0,90. Kresba je malá (kruhy měří 51 a 72 bodů skenu), takže jeden bod dělá skoro dvě setiny.
+- **Každé kolo má jeden pás znaků a jeden pás slov.** Vnější: řada sedmnácti čtyřikrát (68 znaků) a první prstenec (51 položek). Vnitřní: čtvrtý prstenec, kde stojí znaky řady jednou (35 položek; z 17 míst řady má znak patnácti), a třetí prstenec (31 položek).
+- **Řez vede prostředním ze tří prázdných pásů.** Zbylé dva leží uvnitř kol, mezi jejich pásem znaků a pásem slov (pokus 18).
+- **Stejně je stavěný Albertiho kotouč i kotouč kurie:** velké kolo pevné, malé otočné (pokus 19).
+
+Co z toho plyne:
+
+- **Točí se jedním kusem, ne čtyřmi.** Třetí a čtvrtý prstenec drží pohromadě. V pokusech 5, 6 a 15 se točilo každým prstencem zvlášť; tak, jak jsou zapsané, ty polohy neplatí.
+- **Dvě polohy z těch pokusů se navzájem vylučují.** Zobáček čtvrtého prstence stojí pod `v` řady při pootočení o 21° až 24,5° a pak vždy o čtvrt kola dál. Oba zobáčky třetího prstence stojí pod `v` a 169 řady při 61° a zase o čtvrt kola dál. Nejblíž jsou si ty polohy na 34,5°, takže jedno kolo nemůže stát v obou.
+- **Rozhraní kol je řada a třetí prstenec.** Leží hned vedle sebe přes řez. Točením se mění jen to, které slovo nebo která dvojice značek třetího prstence stojí pod kterým znakem řady, a s tím i to, co je nad ním v prvním prstenci a pod ním ve čtvrtém.
+- **Co stojí nad čím uvnitř jednoho kola, se točením nemění.** Vnitřní kolo je tedy pevná tabulka: položka čtvrtého prstence a to, co nad ní má třetí prstenec (tečka je mezera):
+
+```
+4. prstenec   nad ním ve 3. prstenci
+o             .
+v             daiin
+l             .
+r             otey
+m             ofchey
+aiin          .
+d             .
+170           d
+c             okeeod
+f             okeeod
+s             l
+y             .
+l             lkeeol
+k             .
+x             dkedar
+l             dkedar
+r             yf
+171           aros
+ar            s
+o             y
+r?            chedaiin
+y             chedaiin
+t             .
+l             .
+s             eeety
+d             .
+y             .
+dar           deeodal
+teodar        vo tchor
+otodal        kedar
+sheky         172
+oteeody       aiin
+x             otal
+s             daro
+l             daro
+```
+
+- **V té tabulce stojí třikrát pod slovem položka se stejným začátkem:** `dar` pod `deeodal`, `teodar` pod `tchor`, `l` pod `lkeeol`. Dvojice značek `s` `y` třetího prstence stojí nad `ar` a `o`. Viděno okem, proti náhodě neměřeno.
+
+Co jsem zkusila:
+
+- **Vnitřní kolo otáčené vcelku po půl stupni dokola,** a u každé polohy počet položek, které stojí na jednom paprsku proti stejné položce vnějšího kola. Jak je kolo nakreslené, je jich pět: `l`, `r`, `y` a `d` čtvrtého prstence pod týmiž znaky řady a `d` pod `d` prvního prstence. Obvyklá poloha má tři, jedna z dvaceti šest a víc, nejlepší osm.
+- **Žádná poloha nevyskočí a nakreslená není zvláštní.** Osm položek dají dvě polohy: o 253,5° a o 309° až 310,5°. Ve druhé stojí obě `dal` na jednom paprsku a `o` a `k` třetího prstence pod `o` a `k` řady.
+
+Meze: je to pohled, bez zasazené kontroly. Co se má při točení srovnat, nevím; počítala jsem jen stejné proti stejnému, a to u dvou abeced, z nichž jedna je přeházená, nemusí být to pravé.
+
+**Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`
 
 ## Zadání pro další model
 
@@ -1247,3 +1326,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **9. 10., 16:56** (Statistiky a gramatika, kopie na pozadí) Pozorování z téhle stránky a z analýzy kola promítnutá do námětů na články (nový stav námětu 21, nové náměty 23 a 24), do `TODO.md` a do deníku spisu `ZNACKY.md`. Při tom vyšlo, že „orotovaná 2“ z dvanáctého místa řady je ve spisu od dřívějška jako „dvojka“ (E22) a jinde stojí: přepis ji ve sloupci na f49v píše `@192`, a `@192` má ještě f1r (řádek 19) a f72r3. Věta „Kde je ten znak jinde, nevím“ v oddílu Geometrie kola tím neplatí.
 - **9. 10., 17:01** „Orotovaná 2“ z dvanáctého místa řady je jinde: přepis ji píše číslem `192` na f49v (před řádky 22 a 36), na f1r (řádek 19, začátek pátého slova) a na f72r3 (popisek). Výřezy jsou v [Geometrii kola](#geometrie-kola). E22 ty dva tvary řady rozlišuje od dřívějška; našla to kopie na pozadí při čtení, já to večer hledala strojem a nenašla.
 - **10. 10., 00:24** (voynich-f0) V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) pokusy 18 a 19: prázdné pásy mezi prstenci kola (otázka RemoteFox, jestli nám jedno kolo nechybí) a dvě doložené pomůcky, které druhé kolo nepotřebují (klíč ze sedmnácti písmen psaných pozpátku pod sebe; kotouč se stupnicí nastavení a hrotem).
+- **10. 10., 01:01** (voynich-f0) Pokus 20 v kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit): kresba dole na listu f66r (ležící postava, dva kruhy různé velikosti a válcová nádoba) a hypotéza RemoteFox, že kolo jsou dvě kola po dvou pásech; řez prostředním prázdným pásem sedí s velikostí kruhů v kresbě, vnitřní kolo otáčené vcelku žádnou polohu nevydá.

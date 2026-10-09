@@ -1,0 +1,4 @@
+the smaller circle: 51 points wide, 55 tall (from 218, 3379 to 269, 3434)
+the larger circle: 72 points wide, 62 tall (from 272, 3341 to 344, 3403)
+the cylinder: 77 points wide, 82 tall (from 118, 3441 to 195, 3523)
+the smaller circle is 0.71 of the larger one across; the cylinder is 1.07 of the larger circle

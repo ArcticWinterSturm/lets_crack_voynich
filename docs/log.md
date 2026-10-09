@@ -4697,3 +4697,21 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - archiv `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/`: 133 souborů, 5,6 MB (skripty, výpisy, poznámky, `vysledek.json`, tři obrázky z dat projektu); nevzato: `stazene/` a texty vytažené z cizích článků, obrázky z článků a ze skenů knihoven, mezipaměti, 42 prázdných souborů, 23 kopií výpisů do bajtu stejných s původními
 - → oddíl „Čím je psané kolo samo“ na stránce analýzy kola přepsaný podle měření (teorie v rámečku, oprava prvního pohledu, co platí, co je slabé, co padlo, co testy nevidí, prameny); obrázky `images/teorie/f57v_slova_kola_a_neslova.png` a `f57v_vlastni_slova_u_znacek.jpg`; `ZNACKY.md` dva zápisy a deník; `docs/FAKTA.md` I88, I89 a dvě odrážky v oddílu J; `TODO.md` dva body
 - obrázek hledačky `druh/kolo_druh.png` na stránku nešel: nemá třídu odstavců ruky 4, která závěr změnila
+
+### Kresba v levém dolním rohu f66r: ležící postava, dva kruhy a válec (`scripts/f66r_corner_drawing_figure.py`; relace voynich-f0, 10. 10. 2026; RemoteFox: „pro chybějící kolo mluví ten obrázek dole naproti. je to ležící člověk, a u něj dvě kola a nějaký hrnec nebo něco“)
+
+- poznámka v přepisu (ZL3b-n, hlavička f66r): „a picture of a woman lying down (dead?). To the left of the woman are two circles and a cylinder. Above her are four words in Voynich text. To the far left are four words in a different hand and a different alphabet.“
+- rozsah inkoustu na skenu: menší kruh 51 × 55 bodů, větší 72 × 62, válec 77 × 82; menší kruh 0,71 většího, válec 1,07 většího kruhu
+- menší kruh: tenký obrys, uvnitř tečky; větší: silný obrys, uvnitř čárky; hrdlo válce vybarvené okrově
+- popisek nad postavou: `otcheo,daiin chty ykees,cheg` (lokus f66r.82)
+- znak „jako dvojka na boku“ vpravo dole, o kterém přepis taky píše: na skenu leží na listu pod ustřiženým rohem f66, ne na f66r; neřešeno
+- → obrázek `images/teorie/f66r_kresba_dole.jpg` a odrážky v pokusu 20
+
+### Kolo f57v jako dvě kola po dvou pásech (`scripts/f57v_two_wheels.py`; relace voynich-f0, 10. 10. 2026; RemoteFox nad kresbou f66r: „to jsou dvě kola… dva pásy po dvou, nikoliv pět nebo čtyři… abeceda je tam 2x, 4x v kruhu 2 a 1x v kruhu 4… nemá smysl posouvat cokoliv dalšího… jeden ten kruh je menší než druhý“)
+
+- řez v prázdném pásu: mezi 4. a 3. prstencem dá vnitřní kolo 0,51 až 0,57 vnějšího (středem 0,54), mezi 3. prstencem a řadou 0,66 až 0,74 (0,70), mezi řadou a 1. prstencem 0,82 až 0,90 (0,86); kresba f66r: kruhy 51 a 72 bodů, menší 0,71 většího
+- vnější kolo: 1. prstenec 51 položek, řada 68; vnitřní: 3. prstenec 31, 4. prstenec 35
+- vnitřní kolo jako pevná tabulka (položka 4. prstence a co má nad sebou 3. prstenec): ve výpisu; okem `dar` pod `deeodal`, `teodar` pod `tchor`, `l` pod `lkeeol`, `s` `y` nad `ar` `o`
+- vnitřní kolo (3. a 4. prstenec a střed) otáčené vcelku po 0,5°, stejná položka proti stejné na jednom paprsku přes obě kola: medián 3, 95 % 6, nejvíc 8; nakreslená poloha 5 (`l`, `r`, `y`, `d` 4. prstence pod řadou, `d` pod `d` 1. prstence); osm při 253,5° a při 309,0° až 310,5°
+- zobáčky: `v` 4. prstence pod `v` řady při 21,0° až 24,5°, 116,5° až 120,0°, 206,0° až 209,5°, 286,5° až 290,0°; `vo` a `v` 3. prstence pod `v` a 169v řady naráz při 61,0°, 154,5° až 155,0°, 247,0° až 248,5°; nejblíž jsou si na 34,5°
+- → pokus 20 v kapitole „Kolo je dešifrovací pomůcka“; obrázek `images/teorie/f57v_dve_kola.jpg`; polohy z pokusů 5, 6 a 15 (prstence točené zvlášť) pod touhle hypotézou neplatí tak, jak jsou zapsané

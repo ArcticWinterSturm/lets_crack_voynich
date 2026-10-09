@@ -1,0 +1,63 @@
+== where the wheel could part in two: the inner wheel as a share of the outer one ==
+  cut between rings 4 and 3: 0.51 to 0.57, in the middle of the band 0.54
+  cut between ring 3 and the row: 0.66 to 0.74, in the middle of the band 0.70
+  cut between the row and ring 1: 0.82 to 0.90, in the middle of the band 0.86
+  the drawing of f66r: the smaller circle 51 points, the larger 72, the smaller is 0.71 of the larger
+
+== what each wheel carries ==
+  the outer wheel: 1. prstenec 51 items, řada 68 items
+  the inner wheel: 3. prstenec 31 items, 4. prstenec 35 items
+
+== the inner wheel as drawn: every item of ring 4 and what ring 3 has over it ==
+  o        .
+  v        daiin
+  l        .
+  r        otey
+  m        ofchey
+  aiin     .
+  d        .
+  170      d
+  c        okeeod
+  f        okeeod
+  s        l
+  y        .
+  l        lkeeol
+  k        .
+  x        dkedar
+  l        dkedar
+  r        yf
+  171      aros
+  ar       s
+  o        y
+  r?       chedaiin
+  y        chedaiin
+  t        .
+  l        .
+  s        eeety
+  d        .
+  y        .
+  dar      deeodal
+  teodar   vo tchor
+  otodal   kedar
+  sheky    172
+  oteeody  aiin
+  x        otal
+  s        daro
+  l        daro
+
+== the inner wheel turned as one piece: equal items facing each other across the two wheels ==
+  over 720 turns: 3 in the middle, 6 at 95 %, 8 at most
+  as drawn 5: d (4. prstenec and 1. prstenec) l (4. prstenec and řada) r (4. prstenec and řada) y (4. prstenec and řada) d (4. prstenec and řada)
+  turn 253.5: 8: o (3. prstenec and 1. prstenec) o (3. prstenec and 1. prstenec) 172 (3. prstenec and řada) d (4. prstenec and 1. prstenec) ar (4. prstenec and 1. prstenec) o (4. prstenec and 1. prstenec) l (4. prstenec and řada) r (4. prstenec and řada)
+  turn 309.0: 8: dal (3. prstenec and 1. prstenec) k (3. prstenec and řada) o (4. prstenec and 1. prstenec) l (4. prstenec and 1. prstenec) y (4. prstenec and 1. prstenec) r (4. prstenec and řada) 171 (4. prstenec and řada) o (4. prstenec and řada)
+  turn 309.5: 8: dal (3. prstenec and 1. prstenec) o (3. prstenec and řada) k (3. prstenec and řada) o (4. prstenec and 1. prstenec) l (4. prstenec and 1. prstenec) y (4. prstenec and 1. prstenec) r (4. prstenec and řada) o (4. prstenec and řada)
+  turn 310.0: 8: dal (3. prstenec and 1. prstenec) o (3. prstenec and řada) k (3. prstenec and řada) o (4. prstenec and 1. prstenec) l (4. prstenec and 1. prstenec) y (4. prstenec and 1. prstenec) r (4. prstenec and řada) o (4. prstenec and řada)
+  turn 310.5: 8: dal (3. prstenec and 1. prstenec) o (3. prstenec and řada) k (3. prstenec and řada) o (4. prstenec and 1. prstenec) l (4. prstenec and 1. prstenec) y (4. prstenec and 1. prstenec) r (4. prstenec and řada) o (4. prstenec and řada)
+  turn  10.5: 7: o (3. prstenec and 1. prstenec) x (3. prstenec and řada) o (4. prstenec and řada) m (4. prstenec and řada) l (4. prstenec and řada) y (4. prstenec and řada) l (4. prstenec and řada)
+  turn  13.5: 7: o (3. prstenec and 1. prstenec) x (3. prstenec and řada) m (4. prstenec and řada) 170 (4. prstenec and řada) l (4. prstenec and řada) x (4. prstenec and řada) l (4. prstenec and řada)
+  turn  14.0: 7: o (3. prstenec and 1. prstenec) x (3. prstenec and řada) m (4. prstenec and řada) 170 (4. prstenec and řada) l (4. prstenec and řada) x (4. prstenec and řada) l (4. prstenec and řada)
+
+== the beaks of the inner wheel under the row ==
+  v of ring 4 under a v of the row at turns: 21.0 to 24.5, 116.5 to 120.0, 206.0 to 209.5, 286.5 to 290.0
+  vo and v of ring 3 under v and 169v of the row at once at turns: 61.0, 154.5 to 155.0, 247.0 to 248.5
+  the nearest two such turns lie 34.5 degrees apart
