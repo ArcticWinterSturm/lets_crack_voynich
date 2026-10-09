@@ -28,4 +28,4 @@ vs -> `as`: a word alone 11 times, ends a word 65 times; on the wheel as an item
 v r -> `ar`: a word alone 403 times, ends a word 2790 times; on the wheel as an item: ring 1, ring 4
 vo -> `ao`: a word alone 0 times, ends a word 1 times; on the wheel as an item: nowhere
 
-written: ../images/teorie/f57v_v_sipky.jpg, ../images/teorie/f57v_dairal_vsuvka.jpg, ../images/teorie/f57v_v_sousede.jpg
+written: ../images/teorie/f57v_v_sipky.jpg, ../images/teorie/f57v_dairal_vsuvka.jpg, ../images/teorie/f57v_v_sousede.jpg, ../images/teorie/f57v_v_ctvrty_prstenec.jpg

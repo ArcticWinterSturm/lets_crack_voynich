@@ -4658,3 +4658,10 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - na kole jako položka: `ar` v prvním a čtvrtém prstenci, `as` a `ao` nikde
 - → druhý rámeček v oddílu „`v` jako proměnná“ s tabulkou; tvar jen od oka z výřezu
 - týž commit: v oddílu „Dvě hypotézy o znacích textu“ stránky analýzy kola mají obě hypotézy a společná část vlastní nadpisy (RemoteFox: rámečku o `ain` / `air` / `aiin` / `aiir` dát nadpis); odkaz ze stránky rodiny `a` míří na ten nadpis
+
+### Přepis u `v` čtvrtého prstence váhá: `[v:a]` (`scripts/f57v_v_arrows_figure.py`; hlavní relace 9. 10. 2026, upozornění pomocného agenta, pokyn RemoteFox „tohle asi zmínit“)
+
+- `f57v.5` v přepisu začíná `o.[v:a].l.r.m.aiin`; projekt bere první čtení, `v`; jiné `v` kola druhé čtení nemá
+- je to zelené `v` na 307,1°, jedno ze tří samostatných značek u začátku prstenců
+- výřez `images/teorie/f57v_v_ctvrty_prstenec.jpg` (začátek čtvrtého prstence od `o` po `aiin`, třikrát zvětšeno): znak je oblouček otevřený dolů bez smyčky, `a` v `aiin` smyčku má; čteno od oka
+- → zmínka v oddílech „`v` jako šipka“ a „`v` jako proměnná“

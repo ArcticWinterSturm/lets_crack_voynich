@@ -25,6 +25,9 @@ As `a`     The same pairs with the `v` read as an `a` that came out wrong (Remot
           would rather be `as ar`): what each pair then spells, how often the book writes that as a word
           alone and at the end of a word (the text as written, every kind of locus), and where the wheel
           has it already.
+Doubted   The `v` of ring 4 is the one `v` of the wheel for which the transliteration offers another reading:
+          it writes `[v:a]`. The start of ring 4 cut from the scan with our reading over it, wide enough to
+          hold the `a` of `aiin` four items on, for the two to be compared by eye.
 Reading   f57v_reading.joined (ours, not the transliteration); the angle of a `v` inside an item of two signs
           is its share of the item, not measured ink (f57v_quarters.places_of_sign).
 
@@ -70,6 +73,10 @@ LONGEST = 78
 SHAFT = 11
 HEAD = 34
 INSERTION = FOLDER / "f57v_dairal_vsuvka.jpg"
+RING_FOUR = FOLDER / "f57v_v_ctvrty_prstenec.jpg"
+FOUR_AT = 322.0
+FOUR_ZOOM = 3
+FOUR_BELOW = 64
 DAIRAL_INK = (309.5, 316.9, 1198, 1272)
 UPRIGHT = 313.0
 SHOWN_HALF = 330
@@ -108,6 +115,7 @@ def main() -> None:
 
     whole = overlaid(scan, items, [], 2 * wheel.OUTER)
     sheet_of(whole, [(place, *neighbours(items, place)) for place in paired]).save(BESIDE, quality=90)
+    start_of_ring_four(whole).save(RING_FOUR, quality=92)
     print("\n| prstenec | úhel | před | položka s `v` | za |")
     print("|---|---|---|---|---|")
     for place in paired:
@@ -130,7 +138,7 @@ def main() -> None:
         standing = [f"ring {name[-1]}" for name, text in on_wheel if text == spelled]
         print(f"{place.item}{'' if len(place.item) > 1 else ' ' + sign_after(items, place)} -> `{spelled}`: a word alone {book[spelled]} times, ends a word {ending} times; on the wheel as an item: {', '.join(standing) or 'nowhere'}")
 
-    print(f"\nwritten: {ARROWS}, {INSERTION}, {BESIDE}")
+    print(f"\nwritten: {ARROWS}, {INSERTION}, {BESIDE}, {RING_FOUR}")
 
 
 def arrow_through(place: Place) -> list[str]:
@@ -276,6 +284,16 @@ def sheet_of(whole: Image.Image, shown: list[tuple[Place, str, str]]) -> Image.I
         sheet.paste(tile, (left, down + CAPTION))
 
     return sheet
+
+
+def start_of_ring_four(whole: Image.Image) -> Image.Image:
+    """
+    The start of ring 4 set upright, from its first sign to `aiin`, with our reading over it.
+    """
+    upright = whole.rotate(FOUR_AT, resample=Image.BICUBIC, center=(wheel.OUTER, wheel.OUTER))
+    top = wheel.OUTER - wheel.LABELS["prstenec4"] - ABOVE
+    cut = upright.crop((wheel.OUTER - HALF, top, wheel.OUTER + HALF, wheel.OUTER - RING_INK["prstenec4"][0] + FOUR_BELOW))
+    return cut.resize((cut.width * FOUR_ZOOM, cut.height * FOUR_ZOOM), Image.LANCZOS)
 
 
 def plain(text: str) -> str:

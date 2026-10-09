@@ -882,6 +882,11 @@ Každé `v`, které na kole stojí samo, je v kroužku. Ze středu jím vede č�
   - `v` ve čtvrtém prstenci (mezi `o` a `l`) jde přes `daiin`, první slovo třetího prstence, a dál mezerou, kterou řada i první prstenec začínají.
   - `v` na konci třetího prstence jde přes `c` řady a slovo `sher` prvního prstence.
 - **Čáry z `v` řady** jdou přes slova `soeos`, `ofol`, `pchchy` a `okal` prvního prstence. Nic společného na nich nevidím.
+- **U `v` čtvrtého prstence přepis váhá:** zapisuje ho `[v:a]`, tedy „`v`, možná `a`“. Je to jediné `v` kola, u kterého přepis jiné čtení nabízí. Jedna ze tří značek ve svazku u začátku prstenců tedy může být `a`.
+
+![Začátek čtvrtého prstence f57v s naším čtením nad znaky: o, v, l, r, m, aiin](images/teorie/f57v_v_ctvrty_prstenec.jpg)
+
+Na výřezu je to druhý znak zleva: oblouček otevřený dolů, bez smyčky, kulatější než stříška pod `dairal`. `a` ve slově `aiin` vpravo smyčku má. Od oka (moje čtení) je to tedy `v`, ne `a`; měřené to není.
 
 Teorie, které se k šipce vážou:
 
@@ -929,6 +934,7 @@ Tři `v`, která stojí v páru se znakem, vyříznutá ze skenu se sousedy, pos
 - **U `v` `r` to dá běžné slovo,** které kolo jako položku už má. První prstenec by pak měl `ar` třikrát: `ar` za `vs`, `a` `r` před `opaiin` a tohle před `okeey`.
 - **`as` `ar` by byl týž konec ve dvou podobách vedle sebe.** `s` a `r` jsou jeden koncový tah, na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)), a za `a` stojí skoro vždy `r`: `as` je v knize samo 11krát, `ar` 403krát.
 - **U `vo` to nesedí:** `ao` kniha nepíše.
+- **Stejnou záměnu připouští autor přepisu:** `v` čtvrtého prstence zapisuje `[v:a]` ([výřez výš](#v-jako-sipka)). To `v` ale v páru nestojí, je mezi `o` a `l`.
 - **Tvar od oka, z výřezu výš:** `v` ve `vs` je otevřená stříška s háčkem u levé nožky, `a` v `ar` hned vedle má smyčku zavřenou. Neměřeno, z jednoho výřezu to rozhodnout nejde.
 
 Počty jsou jen z kola a bez srovnání s náhodou; na `r` a `s` končí v celé knize slov hodně. `?` a `*` od sebe na kole odlišit nejde. Vzorec potřebuje text, na který se pouští, a ten neznáme: co by `vs` a `v` `r` vybíraly na listu f66r, zkoušeno není.
