@@ -859,7 +859,7 @@ Jen v řadě, čtyřikrát, pokaždé těsně u `v`.
 
 ## Sémantické teorie
 
-Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky znamenají. Zatím jen o znaku `v`. Nic z toho není změřené proti náhodě: jsou to hypotézy, obrázky a výčty k nim.
+Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky a slova kola znamenají: dvě o znaku `v` a jedna o tom, čím je psané kolo samo. Jsou to hypotézy, obrázky a výčty k nim; u `v` není proti náhodě změřeno nic, u třetí je první srovnání s jinými kusy knihy bez kontroly.
 
 ### `v` jako šipka
 
@@ -921,6 +921,27 @@ Všech čtrnáct `v` kola vyříznutých ze skenu se sousedy, postavených svisl
 Tvar `v` od oka, z výřezů (moje čtení, neměřeno): `v` pod `dairal` a `v` na konci třetího prstence jsou čisté stříšky s mezerou po obou stranách. `v` ve `vs` má u levé nožky háček a stojí těsně u `s`. `v` před `r` je bledší a plošší. Jestli jsou to dva různé znaky, z jednoho výřezu od každého říct nejde.
 
 **Meze.** Počty jsou jen z kola a bez srovnání s náhodou; na `r`, `l` a `s` končí v celé knize slov hodně. `?` a `*` od sebe na kole odlišit nejde. Vzorec potřebuje text, na který se pouští, a ten neznáme: co by `vs` a `v` `r` vybíraly na listu f66r, zkoušeno není.
+
+### Čím je psané kolo samo
+
+> ?? **RemoteFox, otázka:** Pokud je celý text šifrovaný, čím je šifrovaná šifrovací pomůcka? Možná slova na ní šifrovaná nejsou. Nebo jsou šifrovaná stejně jako popisky?
+>
+> **Teorie:** Slova na kole jsou psaná stejně jako popisky u kreseb jinde v knize: ne jako běžný text a ne otevřeně. Nápisy středu jsou něco třetího, nejspíš několik krátkých slov psaných dohromady.
+
+![Kolo na f57v se slovy podbarvenými podle toho, kolikrát stojí jinde v knize: modře víc než pětkrát, oranžově nejvýš pětkrát, červeně nikde](images/teorie/f57v_slova_jinde.jpg)
+
+Modře slova, která kniha píše i jinde víc než pětkrát, oranžově nejvýš pětkrát, červeně slova, která stojí jen na kole. Jednotlivé znaky a značky jsou bez barvy.
+
+- **Otevřeně psané kolo není.** 41 z 65 slov kola stojí i jinde v knize, mezi nimi nejčastější slova textu: `daiin`, `aiin`, `ar`, `dar`, `dal` ([tabulka](#bezna-slova)). Jestli je šifrovaný text, jsou šifrovaná i tahle slova.
+- **Jako celek se chová jako popisky.** Nikde jinde nestojí 24 slov z 65, tedy 37 %. Stejně velká sada popisků má obvykle taky 37 % (devět sad z deseti mezi 15 a 49 %), kus běžného textu 5 až 23 %, kus textu psaného do kruhu 11 až 31 %.
+- **Na `q` začíná jediné slovo kola** (`qokar`), jako u popisků a kruhů. V běžném textu ruky 1, která kolo psala, začíná na `q` obvykle 9 % slov, u ostatních rukou 15 %.
+- **Do vzorce slova sedí 57 % slov kola.** Běžný text má 60 až 91 %, popisky 32 až 80 %, kruhy 51 až 78 %.
+- **Střed je zvlášť.** 7 z 9 nápisů nestojí nikde jinde a mají průměrně 7,1 znaku; devět popisků za sebou má v 95 případech ze sta nejvýš 6,2. Pravidlo, kterým projekt dělí slitá slova, je řeže na běžné kusy: `oparairdly` na `opar` `air` `dly`.
+- **Čtvrtý prstenec nemá jediné slovo, které by nestálo jinde;** má jich ale jen sedm a sedm slov za sebou to má běžně i v textu.
+
+Je to první pohled, ne měření: bez zasazené kontroly, jen nad textem, jak je psán, a míry jsem vybrala já. Rozsahy jsou z dvou tisíc kusů o stejném počtu slov za sebou, mezi 5 a 95 %. Totéž s kontrolami a ve všech podobách korpusu právě měří šest agentů; výsledek přijde sem.
+
+**Soubory:** `scripts/f57v_words_among_kinds.py`, `data/f57v_words_among_kinds_run.txt`, obrázek `scripts/f57v_words_elsewhere_figure.py`
 
 ## List naproti kolu: f66r
 

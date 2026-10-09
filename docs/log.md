@@ -4611,3 +4611,14 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - všechny prstence jsou psané hlavami písmen od středu, takže špičkou ven míří každé `v`
 - `theory_page_figures.overlaid` má nepovinnou velikost obrázku (výřezy jsou z plného rozlišení skenu)
 - → hypotézy a obrázky, žádná nula; tvar `v` porovnán jen od oka
+
+### Čím je psané kolo samo: první pohled, večer 9. 10. 2026 (relace voynich-f0)
+
+- otázka RemoteFox: pokud je celý text šifrovaný, čím je šifrovaná šifrovací pomůcka; nejsou slova na ní nešifrovaná, nebo šifrovaná stejně jako popisky
+- `scripts/f57v_words_among_kinds.py`: 65 slov kola (prstenec 1 30, prstenec 3 18, prstenec 4 7, střed 9, vně 1) proti 2000 kusům o stejném počtu slov za sebou z každého druhu; druhy mimo f57v, jak je psán, bez slov se vzácným znakem: text ruky 1 10 246 slov, text ostatních rukou 24 144, popisky 1 115 (ruka 1 260), kruhy a paprsky 2 470; slovo kusu se jinde počítá bez kusu samého
+- celé kolo: nikde jinde 0,37 (text ruky 1 0,06 / 0,14 / 0,23 při 5 %, středu a 95 %; ostatní ruce 0,05 / 0,11 / 0,22; popisky 0,15 / 0,37 / 0,49; popisky ruky 1 0,35 / 0,46 / 0,55; kruhy 0,11 / 0,18 / 0,31); jinde víc než pětkrát 0,46 (text 0,58 až 0,83 a 0,60 až 0,89; popisky 0,29 až 0,66; kruhy 0,49 až 0,77); jedno slovo vzorce 0,57 (text 0,66 až 0,91 a 0,60 až 0,83; popisky 0,32 až 0,80; kruhy 0,51 až 0,78); začíná na `q` 0,02 (text ruky 1 střed 0,09, ostatní 0,15; popisky a kruhy 0,00 až 0,08); začíná na `o` 0,34; znaků na slovo 4,85
+- střed (9 slov): nikde jinde 0,78; znaků na slovo 7,11 (popisky 2,78 / 5,11 / 6,22, popisky ruky 1 do 6,56, text do 5,56); jedno slovo vzorce 0,33
+- čtvrtý prstenec (7 slov): nikde jinde 0,00, ale kus sedmi slov textu má při 5 % taky 0,00: sedm slov nic nerozliší
+- obrázek `images/teorie/f57v_slova_jinde.jpg` (`scripts/f57v_words_elsewhere_figure.py`): 30 slov jinde víc než pětkrát, 11 nejvýš pětkrát, 24 nikde; počítáno jako tabulky stránky (`f57v_words.lines_elsewhere`)
+- meze: bez zasazené kontroly, jedna podoba textu, míry vybrané mnou; měření s kontrolami a ve všech podobách dělá workflow `kolo-cim-je-psane`
+- → oddíl „Čím je psané kolo samo“ v kapitole „Sémantické teorie“ stránky analýzy kola (kapitolu založila relace voynich-13)
