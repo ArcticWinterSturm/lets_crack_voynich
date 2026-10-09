@@ -1,0 +1,11 @@
+prstenec 1: 30 words; stojí jinde víc než 5krát 15; stojí jinde nejvýš 5krát 4; nestojí nikde jinde 11
+  nowhere else: soeos soefchees defo rkedam ofol ddal dkals pchchy shkeal dydas sher
+prstenec 3: 18 words; stojí jinde víc než 5krát 9; stojí jinde nejvýš 5krát 3; nestojí nikde jinde 6
+  nowhere else: okeeod dkedar aros eeety deeodal daro
+prstenec 4: 7 words; stojí jinde víc než 5krát 5; stojí jinde nejvýš 5krát 2; nestojí nikde jinde 0
+  nowhere else: -
+střed: 9 words; stojí jinde víc než 5krát 1; stojí jinde nejvýš 5krát 1; nestojí nikde jinde 7
+  nowhere else: otodaram oparairdly otardaly aralarar okeely ocfhor arkaldy
+vně kruhu: 1 words; stojí jinde víc než 5krát 0; stojí jinde nejvýš 5krát 1; nestojí nikde jinde 0
+  nowhere else: -
+the whole wheel: 65 words; stojí jinde víc než 5krát 30; stojí jinde nejvýš 5krát 11; nestojí nikde jinde 24

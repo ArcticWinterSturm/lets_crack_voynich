@@ -1,0 +1,119 @@
+== the words of the wheel ==
+  prstenec 1: 30 words
+    saly         elsewhere    4   one word of the pattern
+    soeos        elsewhere    0   outside the pattern
+    okees        elsewhere   18   one word of the pattern
+    soefchees    elsewhere    0   outside the pattern
+    sos          elsewhere    4   one word of the pattern
+    okey         elsewhere   64   one word of the pattern
+    defo         elsewhere    0   outside the pattern
+    rkedam       elsewhere    0   outside the pattern
+    ofol         elsewhere    0   one word of the pattern
+    sar          elsewhere   80   one word of the pattern
+    ddal         elsewhere    0   outside the pattern
+    yty          elsewhere   22   one word of the pattern
+    daiir        elsewhere   24   one word of the pattern
+    otey         elsewhere   58   one word of the pattern
+    dshdy        elsewhere    3   one word of the pattern
+    dkals        elsewhere    0   outside the pattern
+    oty          elsewhere  117   one word of the pattern
+    pchchy       elsewhere    0   outside the pattern
+    opaiin       elsewhere   15   one word of the pattern
+    dal          elsewhere  240   one word of the pattern
+    karody       elsewhere    1   outside the pattern
+    okeey        elsewhere  183   one word of the pattern
+    daram        elsewhere    8   outside the pattern
+    qokar        elsewhere  158   one word of the pattern
+    okal         elsewhere  154   one word of the pattern
+    okal         elsewhere  154   one word of the pattern
+    shkeal       elsewhere    0   one word of the pattern
+    dydas        elsewhere    0   outside the pattern
+    sher         elsewhere    0   one word of the pattern
+    saiin        elsewhere  127   one word of the pattern
+  prstenec 3: 18 words
+    otey         elsewhere   58   one word of the pattern
+    dal          elsewhere  240   one word of the pattern
+    daiin        elsewhere  847   one word of the pattern
+    daiin        elsewhere  847   one word of the pattern
+    ofchey       elsewhere    3   one word of the pattern
+    shes         elsewhere   13   one word of the pattern
+    okeeod       elsewhere    0   one word of the pattern
+    lkeeol       elsewhere    2   outside the pattern
+    dkedar       elsewhere    0   outside the pattern
+    aros         elsewhere    0   outside the pattern
+    chedaiin     elsewhere   38   outside the pattern
+    eeety        elsewhere    0   outside the pattern
+    deeodal      elsewhere    0   outside the pattern
+    tchor        elsewhere   21   one word of the pattern
+    kedar        elsewhere    3   outside the pattern
+    aiin         elsewhere  501   one word of the pattern
+    otal         elsewhere  136   one word of the pattern
+    daro         elsewhere    0   outside the pattern
+  prstenec 4: 7 words
+    aiin         elsewhere  501   one word of the pattern
+    ar           elsewhere  401   one word of the pattern
+    dar          elsewhere  322   one word of the pattern
+    teodar       elsewhere    2   outside the pattern
+    otodal       elsewhere    2   outside the pattern
+    sheky        elsewhere   33   outside the pattern
+    oteeody      elsewhere   12   one word of the pattern
+  střed: 9 words
+    otodaram     elsewhere    0   outside the pattern
+    oparairdly   elsewhere    0   outside the pattern
+    olkeedal     elsewhere    1   outside the pattern
+    otardaly     elsewhere    0   outside the pattern
+    aralarar     elsewhere    0   outside the pattern
+    okeely       elsewhere    0   one word of the pattern
+    ocfhor       elsewhere    0   one word of the pattern
+    okear        elsewhere    8   one word of the pattern
+    arkaldy      elsewhere    0   outside the pattern
+  vně kruhu: 1 words
+    dairal       elsewhere    4   outside the pattern
+
+== the kinds: text, hand 1 10246 words, text, other hands 24144 words, labels 1115 words, labels, hand 1 260 words, circles and rays 2470 words ==
+
+== the whole wheel: 65 words; under every measure the run at 5 %, the middle run, the run at 95 % and the share of runs under the wheel ==
+                                 stands nowhere else        elsewhere over 5 times       one word of the pattern                 starts with o                 starts with q                 glyphs a word
+  the wheel                                     0.37                          0.46                          0.57                          0.34                          0.02                          4.85
+  text, hand 1                 0.06 0.14 0.23 (100%)         0.58 0.72 0.83 (  0%)         0.66 0.80 0.91 (  0%)         0.05 0.15 0.32 ( 95%)         0.02 0.09 0.20 (  2%)         3.46 3.91 4.57 ( 98%)
+  text, other hands            0.05 0.11 0.22 (100%)         0.60 0.77 0.89 (  0%)         0.60 0.72 0.83 (  2%)         0.08 0.23 0.37 ( 88%)         0.06 0.15 0.34 (  0%)         3.92 4.48 5.03 ( 85%)
+  labels                       0.15 0.37 0.49 ( 46%)         0.29 0.40 0.66 ( 69%)         0.32 0.46 0.80 ( 70%)         0.22 0.60 0.74 ( 10%)         0.00 0.00 0.06 ( 69%)         3.40 5.17 5.57 ( 27%)
+  labels, hand 1               0.35 0.46 0.55 (  5%)         0.26 0.32 0.43 (100%)         0.26 0.34 0.51 ( 98%)         0.42 0.48 0.54 (  0%)         0.00 0.00 0.02 ( 68%)         4.08 5.31 5.65 ( 11%)
+  circles and rays             0.11 0.18 0.31 (100%)         0.49 0.66 0.77 (  2%)         0.51 0.66 0.78 ( 14%)         0.23 0.40 0.65 ( 25%)         0.00 0.02 0.08 ( 39%)         3.88 4.51 5.02 ( 83%)
+
+== prstenec 1: 30 words; under every measure the run at 5 %, the middle run, the run at 95 % and the share of runs under the wheel ==
+                                 stands nowhere else        elsewhere over 5 times       one word of the pattern                 starts with o                 starts with q                 glyphs a word
+  the wheel                                     0.37                          0.50                          0.67                          0.30                          0.03                          4.37
+  text, hand 1                 0.03 0.13 0.27 ( 99%)         0.53 0.73 0.87 (  2%)         0.63 0.80 0.93 (  6%)         0.03 0.13 0.33 ( 89%)         0.00 0.10 0.23 ( 10%)         3.33 3.90 4.67 ( 84%)
+  text, other hands            0.00 0.10 0.27 (100%)         0.57 0.77 0.93 (  1%)         0.57 0.73 0.87 ( 20%)         0.07 0.23 0.40 ( 68%)         0.03 0.17 0.37 (  3%)         3.77 4.50 5.17 ( 37%)
+  labels                       0.13 0.37 0.57 ( 45%)         0.23 0.40 0.70 ( 68%)         0.27 0.47 0.83 ( 75%)         0.17 0.60 0.80 ( 12%)         0.00 0.00 0.07 ( 81%)         3.03 5.20 5.80 ( 18%)
+  labels, hand 1               0.20 0.47 0.60 ( 16%)         0.23 0.33 0.53 ( 91%)         0.20 0.33 0.70 ( 94%)         0.33 0.47 0.63 (  1%)         0.00 0.00 0.03 ( 86%)         2.63 5.37 5.80 ( 11%)
+  circles and rays             0.07 0.20 0.33 ( 96%)         0.47 0.67 0.80 (  6%)         0.47 0.67 0.83 ( 48%)         0.17 0.40 0.67 ( 15%)         0.00 0.00 0.10 ( 58%)         3.70 4.50 5.20 ( 36%)
+
+== prstenec 3: 18 words; under every measure the run at 5 %, the middle run, the run at 95 % and the share of runs under the wheel ==
+                                 stands nowhere else        elsewhere over 5 times       one word of the pattern                 starts with o                 starts with q                 glyphs a word
+  the wheel                                     0.33                          0.50                          0.56                          0.22                          0.00                          4.61
+  text, hand 1                 0.00 0.11 0.28 ( 96%)         0.50 0.72 0.94 (  4%)         0.61 0.78 0.94 (  2%)         0.00 0.17 0.39 ( 63%)         0.00 0.06 0.28 (  0%)         3.17 3.89 4.83 ( 89%)
+  text, other hands            0.00 0.11 0.28 ( 96%)         0.56 0.78 0.94 (  2%)         0.50 0.72 0.89 (  6%)         0.06 0.22 0.44 ( 42%)         0.00 0.17 0.39 (  0%)         3.67 4.50 5.33 ( 56%)
+  labels                       0.06 0.33 0.56 ( 38%)         0.22 0.44 0.78 ( 60%)         0.22 0.50 0.89 ( 57%)         0.17 0.56 0.83 (  8%)         0.00 0.00 0.06 (  0%)         3.00 5.11 5.89 ( 27%)
+  labels, hand 1               0.11 0.44 0.61 ( 14%)         0.17 0.33 0.56 ( 81%)         0.17 0.33 0.89 ( 90%)         0.28 0.50 0.67 (  2%)         0.00 0.00 0.06 (  0%)         1.78 5.28 5.94 ( 14%)
+  circles and rays             0.06 0.17 0.39 ( 85%)         0.39 0.67 0.83 ( 10%)         0.44 0.67 0.83 ( 15%)         0.17 0.39 0.67 (  9%)         0.00 0.00 0.11 (  0%)         3.61 4.50 5.39 ( 56%)
+
+== prstenec 4: 7 words; under every measure the run at 5 %, the middle run, the run at 95 % and the share of runs under the wheel ==
+                                 stands nowhere else        elsewhere over 5 times       one word of the pattern                 starts with o                 starts with q                 glyphs a word
+  the wheel                                     0.00                          0.71                          0.57                          0.29                          0.00                          4.43
+  text, hand 1                 0.00 0.14 0.43 (  0%)         0.43 0.71 1.00 ( 31%)         0.43 0.86 1.00 (  6%)         0.00 0.14 0.43 ( 69%)         0.00 0.00 0.29 (  0%)         2.86 3.86 5.14 ( 74%)
+  text, other hands            0.00 0.14 0.43 (  0%)         0.43 0.71 1.00 ( 25%)         0.43 0.71 1.00 ( 12%)         0.00 0.14 0.57 ( 51%)         0.00 0.14 0.43 (  0%)         3.29 4.43 5.57 ( 43%)
+  labels                       0.00 0.29 0.71 (  0%)         0.14 0.43 0.86 ( 78%)         0.14 0.57 1.00 ( 47%)         0.14 0.57 0.86 ( 14%)         0.00 0.00 0.14 (  0%)         2.14 5.00 6.29 ( 25%)
+  labels, hand 1               0.00 0.43 0.86 (  0%)         0.00 0.29 0.71 ( 90%)         0.00 0.29 1.00 ( 72%)         0.14 0.57 0.71 ( 15%)         0.00 0.00 0.00 (  0%)         1.00 5.29 6.57 ( 21%)
+  circles and rays             0.00 0.14 0.43 (  0%)         0.29 0.71 1.00 ( 48%)         0.29 0.71 1.00 ( 22%)         0.14 0.43 0.71 ( 19%)         0.00 0.00 0.14 (  0%)         3.29 4.57 5.71 ( 42%)
+
+== střed: 9 words; under every measure the run at 5 %, the middle run, the run at 95 % and the share of runs under the wheel ==
+                                 stands nowhere else        elsewhere over 5 times       one word of the pattern                 starts with o                 starts with q                 glyphs a word
+  the wheel                                     0.78                          0.11                          0.33                          0.78                          0.00                          7.11
+  text, hand 1                 0.00 0.11 0.44 (100%)         0.44 0.78 1.00 (  0%)         0.56 0.78 1.00 (  0%)         0.00 0.11 0.44 (100%)         0.00 0.11 0.33 (  0%)         3.00 4.00 5.11 (100%)
+  text, other hands            0.00 0.11 0.33 (100%)         0.44 0.78 1.00 (  0%)         0.44 0.78 1.00 (  1%)         0.00 0.22 0.56 (100%)         0.00 0.11 0.44 (  0%)         3.44 4.44 5.56 (100%)
+  labels                       0.00 0.33 0.67 ( 98%)         0.11 0.44 0.78 (  1%)         0.11 0.44 0.89 ( 16%)         0.11 0.56 0.89 ( 75%)         0.00 0.00 0.11 (  0%)         2.78 5.11 6.22 (100%)
+  labels, hand 1               0.00 0.44 0.78 ( 93%)         0.11 0.33 0.67 (  3%)         0.11 0.33 1.00 ( 34%)         0.11 0.56 0.78 ( 92%)         0.00 0.00 0.00 (  0%)         1.78 5.22 6.56 ( 99%)
+  circles and rays             0.00 0.22 0.44 (100%)         0.33 0.67 0.89 (  0%)         0.33 0.67 0.89 (  2%)         0.11 0.44 0.78 ( 94%)         0.00 0.00 0.11 (  0%)         3.33 4.44 5.67 (100%)
+
