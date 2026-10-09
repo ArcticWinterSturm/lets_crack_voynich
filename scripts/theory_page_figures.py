@@ -310,13 +310,13 @@ def drawing(items: dict[str, list[Item]]) -> str:
     return wheel.svg(shapes).replace(PAPER, "#ffffff")
 
 
-def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str]) -> Image.Image:
+def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str], size: int = OVERLAID) -> Image.Image:
     """
     The scan with the transliteration of every item written in the blank band just outside its ring, on the
     ray of the item; single marks red, words blue, both with a white edge. A label wider than the ink of its
     item (a letter of the fixed-width face is WIDE of its size) is set smaller, so that it does not run into
     the label next to it. A reading that is doubted (f57v_reading.DOUBTED) has a green question mark after it.
-    The shapes of `beneath` are drawn over the scan and under the labels.
+    The shapes of `beneath` are drawn over the scan and under the labels. The picture is `size` points wide.
     """
     side = 2 * wheel.OUTER
     shapes = list(beneath)
@@ -327,8 +327,8 @@ def overlaid(scan: Image.Image, items: dict[str, list[Item]], beneath: list[str]
 
     shapes += wheel.centre_labels()
     drawn = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {side} {side}">' + "".join(shapes).replace("href=", "xlink:href=") + "</svg>"
-    layer = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=drawn.encode(), output_width=OVERLAID, output_height=OVERLAID))).convert("RGBA")
-    under = scan.resize((OVERLAID, OVERLAID), Image.LANCZOS).convert("RGBA")
+    layer = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=drawn.encode(), output_width=size, output_height=size))).convert("RGBA")
+    under = scan.resize((size, size), Image.LANCZOS).convert("RGBA")
     return Image.alpha_composite(under, layer).convert("RGB")
 
 

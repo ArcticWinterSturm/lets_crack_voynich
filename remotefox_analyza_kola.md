@@ -857,6 +857,71 @@ Jen v řadě, čtyřikrát, pokaždé těsně u `v`.
 
 Čtyřikrát v řadě a popáté ve třetím prstenci, kde leží přesně pod znakem `v` řady: jeden znak, který je jen na kole, pod druhým.
 
+## Sémantické teorie
+
+Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky znamenají. Zatím jen o znaku `v`. Nic z toho není změřené proti náhodě: jsou to hypotézy, obrázky a výčty k nim.
+
+### `v` jako šipka
+
+> ?? **RemoteFox, hypotéza:** `v` není písmeno. Je to šipka: stříška, která ukazuje z kola ven.
+
+Každé `v`, které na kole stojí samo, je v kroužku. Ze středu jím vede čára až k okraji a za jeho popiskem je šipka směrem ven. Zeleně čtyři `v`, která stojí jako značka mezi slovy, růžově `v` na pátém místě řady v každé čtvrtině.
+
+![Kolo na f57v: každé samostatně stojící v v kroužku, ze středu jím vede čára k okraji a za ním je šipka směrem z kola ven](images/teorie/f57v_v_sipky.jpg)
+
+- **Samostatných `v` je osm ze čtrnácti.** Zbylých šest je částí položky o dvou znacích a v kroužku nejsou: `vs` v prvním prstenci, `vo` ve třetím a čtyřikrát `169v` v řadě ([všech čtrnáct](#cary-ze-stredu-do-kazdeho-v)).
+- **Špičkou ven míří každé `v`,** protože všechny prstence jsou psané hlavami písmen od středu. Směr sám tedy jedno `v` od druhého neodliší; liší se tím, co na jeho čáře leží dál.
+- **Tři ze čtyř značek `v` stojí u začátku prstenců, do patnácti stupňů od sebe,** a jejich čáry jdou ven jedním svazkem:
+  - `v` na začátku prvního prstence míří do začátku slova `dairal`, které stojí vně kola hned nad ním; šipka na obrázku končí v jeho inkoustu.
+  - `v` ve čtvrtém prstenci (mezi `o` a `l`) jde přes `daiin`, první slovo třetího prstence, a dál mezerou, kterou řada i první prstenec začínají.
+  - `v` na konci třetího prstence jde přes `c` řady a slovo `sher` prvního prstence.
+- **Čtvrtá značka `v`** (dole, před `r` a `okeey`) nemá na čáře dál nic, jen okraj listu.
+- **Čáry z `v` řady** jdou přes slova `soeos`, `ofol`, `pchchy` a `okal` prvního prstence. Nic společného na nich nevidím.
+
+Teorie, které se k šipce vážou:
+
+- **`dairal` je vsuvka** (RemoteFox, 9. 10. 2026). Slovo vně kruhu není začátek ani slovo „venku“: písaři se do prstence nevešlo, napsal ho nad prstenec a ukázal na něj stříškou „^“, kterou přepisujeme `v`. Sedí k tomu, že `v` stojí přímo pod začátkem `dairal`. Prstenec by se pak četl `saiin`, `dairal`, `saly`. Neověřeno: jestli v prstenci místo opravdu chybí.
+- **`v` pod `dairal` nemusí být tentýž znak jako `v` ve `vs` a ve `v` `r`** (RemoteFox): je špičatější. Výřezy všech `v` ve stejném měřítku jsou [o oddíl níž](#v-jako-promenna).
+- **Skok mezi prstenci** (RemoteFox; [spoj prstenců 1 a 3](#spoj-prstencu-1-a-3)). Třetí prstenec končí `v` a první jím začíná: `v` říká, že se čte dál v jiném prstenci.
+- **Index jako ukazatel** ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit)). U Albertiho je index znak jednoho kotouče, který se staví pod znak druhého. Na kole stojí `v` na začátku prvního a čtvrtého prstence a na konci třetího, tedy u nakreslené čáry začátku. Zkoušeno zčásti (pokusy 5 a 6 tamtéž).
+
+Co je o `v` známo mimo teorie: kniha ho v textu nepoužívá, jediné podobné místo je `vor` na f3r ([zápis](ZNACKY.md#stoji-znak-v-jinde-nez-na-kole)).
+
+**Meze.** Proti náhodě nic měřeno. „Míří do `dairal`“ je čtení obrázku: čára jde 7,9° vedle středu toho slova. Úhly jsou středy inkoustu položek.
+
+Skript `scripts/f57v_v_arrows_figure.py`, výpis `data/f57v_v_arrows_figure_run.txt`.
+
+### `v` jako proměnná
+
+> ?? **RemoteFox, hypotéza:** `v` je proměnná, něco jako `?` nebo `*` v regexu. `v` `r` by pak znamenalo „cokoliv a potom `r`“.
+
+Všech čtrnáct `v` kola vyříznutých ze skenu se sousedy, postavených svisle a ve stejném měřítku. Nad výřezem je prstenec, úhel a co stojí před `v`, s ním a za ním.
+
+![Čtrnáct výřezů skenu f57v: každé v se svými sousedy, s naším čtením nad znaky](images/teorie/f57v_v_sousede.jpg)
+
+| kde | před | s `v` | za |
+|---|---|---|---|
+| první prstenec, začátek | `saiin` | `v` | `saly` |
+| první prstenec | `soeos` | `vs` | `ar`, `okees` |
+| první prstenec, dole | `karody` | `v` `r` | `okeey` |
+| řada, páté místo, čtyřikrát | `r` | `v` | `x` |
+| řada, desáté místo, čtyřikrát | `f` nebo `p` | `169v` | `t` |
+| třetí prstenec | `deeodal` | `vo` | `tchor` |
+| třetí prstenec, konec | `daro` | `v` | nakreslená čára, `daiin` |
+| čtvrtý prstenec | `o` | `v` | `l` |
+
+- **Znak hned za `v` je čtyřikrát jiný:** `s`, `r`, `o` a `l`. Čtené jako vzorec jsou to čtyři různé vzorce, ne jeden opakovaný.
+- **Jako „cokoliv končící tím znakem“ mají tři z nich na kole z čeho vybírat.** Z 55 slov prstenců 1, 3 a 4 končí na `s` 8 slov, na `r` 10 a na `l` 11; začíná na `r` jedno a na `l` jedno. Na `s` jich začíná 6.
+- **`vo` jde opačně:** na `o` končí 2 slova, začíná jím 15. To místo navíc nemusí být `v` a `o`: stříška a malá smyčka tam vypadají jako díly znaku 169 v obráceném pořadí ([číslované znaky](#cislovane-znaky-na-listu-a-na-kole)).
+- **Slova s tím koncem má vedle sebe jen `vs`:** před ním stojí `soeos`, dvě položky za ním `okees`. U `v` `r` je nejbližší slovo na `r` až `qokar`, o tři položky dál.
+- **Dvě `v` nemají za sebou žádný jednotlivý znak** (začátek prvního prstence, konec třetího). Jako vzorec by to bylo holé „cokoliv“; jsou to zároveň ta dvě, o která se opírá čtení šipkou a skokem.
+- **Ve čtvrtém prstenci stojí `v` mezi `o` a `l`.** To jsou první dva znaky řady sedmnácti a v řadě stojí hned vedle sebe.
+- **V řadě je `v` jedním ze sedmnácti míst.** Kdyby to byla proměnná, řada by měla šestnáct znaků a jeden zástupný.
+
+Tvar `v` od oka, z výřezů (moje čtení, neměřeno): `v` pod `dairal` a `v` na konci třetího prstence jsou čisté stříšky s mezerou po obou stranách. `v` ve `vs` má u levé nožky háček a stojí těsně u `s`. `v` před `r` je bledší a plošší. Jestli jsou to dva různé znaky, z jednoho výřezu od každého říct nejde.
+
+**Meze.** Počty jsou jen z kola a bez srovnání s náhodou; na `r`, `l` a `s` končí v celé knize slov hodně. `?` a `*` od sebe na kole odlišit nejde. Vzorec potřebuje text, na který se pouští, a ten neznáme: co by `vs` a `v` `r` vybíraly na listu f66r, zkoušeno není.
+
 ## List naproti kolu: f66r
 
 ![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)

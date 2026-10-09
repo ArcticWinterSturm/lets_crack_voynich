@@ -4600,3 +4600,14 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - obrázky `images/teorie/f66r_slozene_znaky.jpg` (všech 18 slov listu, `c` a vysoké znaky řady, `tchor`, `ofchey`, `pchchy`, `soefchees`, `ocfhor okear`) a `f66r_aiin_jeden_znak.jpg` (`aiin` a `ar` ve 4. prstenci, `aiin` ve 3., `air` ve sloupci listu): `scripts/f66r_compound_signs_figure.py`
 - po změně čtení `g` → `m` (voynich-13, `f660bd9`): moje výpisy stejné; tři obrázky od nočních agentů přegenerované z kopií jejich skriptů ve scratchpadu, liší se jen popiskem `l m` (`f57v_ctyri_radky_jedne_tabulky.jpg`, `f57v_stred_dvojcata.jpg`, `f57v_y_pres_stred.jpg`); archiv `data/kolo_pomucka_2026-10-09` zůstal, jak byl
 - → rámečky v `remotefox_analyza_kola.md` (list f66r), pokus 17 na pracovní stránce
+
+### Kapitola „Sémantické teorie“ v analýze kola: `v` jako šipka a jako proměnná (`scripts/f57v_v_arrows_figure.py`, `data/f57v_v_arrows_figure_run.txt`; hlavní relace 9. 10. 2026 na pokyn RemoteFox)
+
+- RemoteFox: podkapitola semantické teorie, pod ní „v jako šipka“ s relevantními teoriemi a obrázkem (zakroužkovat všechna samostatně stojící `v`, nad ně šipku z kola ven, skrz ně čáru ze středu); další: „v jako proměnná“, všechny páry `v` `r` a podobné, hypotéza „něco jako `?` nebo `*` v regexu“; na konci části o kole
+- `v` na kole 14; samostatně 8 (4 značky, 4 místa řady); v položce o dvou znacích 6 (`vs`, `vo`, 4× `169v`)
+- co čára protne dál od středu: `v` 1. prstence 309,1°: `dairal` (7,9° vedle jeho středu na 317°); 1. prstenec 196,3°: nic; 3. prstenec 294,0°: `c` řady, `sher`; 4. prstenec 307,1°: `daiin`, mezera řady, mezera 1. prstence; řada 329,8° / 65,2° / 155,0° / 235,5°: `soeos`, `ofol`, `pchchy`, `okal`
+- sousedé: `saiin` `v` `saly`; `soeos` `vs` `ar`; `karody` `v` `r`; řada `r` `v` `x`; `f` nebo `p`, `169v`, `t`; `deeodal` `vo` `tchor`; `daro` `v` `daiin` (přes nakreslenou čáru); `o` `v` `l`
+- slov prstenců 1, 3 a 4: 55; končí na `s` 8, na `r` 10, na `o` 2, na `l` 11; začíná na `s` 6, na `r` 1, na `o` 15, na `l` 1
+- všechny prstence jsou psané hlavami písmen od středu, takže špičkou ven míří každé `v`
+- `theory_page_figures.overlaid` má nepovinnou velikost obrázku (výřezy jsou z plného rozlišení skenu)
+- → hypotézy a obrázky, žádná nula; tvar `v` porovnán jen od oka

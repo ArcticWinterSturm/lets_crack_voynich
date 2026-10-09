@@ -1,0 +1,212 @@
+"""
+The sign `v` of the wheel of f57v read as an arrow and as a variable: two pictures and two lists for the chapter
+"Sémantické teorie" of remotefox_analyza_kola.md. (RemoteFox, 9 Oct 2026: `v` is not a letter; it may be an
+arrow out of the wheel, or something like `?` or `*` of a regular expression: `v` `r` = "anything, then r".)
+
+Arrows    Every `v` that stands by itself (an item that is `v` and nothing more: the marks of rings 1, 3 and 4
+          and the fifth place of the row in each quarter) with a ring round it, an arrow beyond its label
+          pointing out of the wheel, and a line from the centre through it to the rim. Printed: what the line
+          crosses further out (the item of every outer ring whose ink holds the angle of the `v`, and
+          `dairal` outside the wheel when the line passes within NEAR degrees of it).
+Beside    Every `v` of the wheel, the three that are part of an item of two signs (`vs`, `vo`, `169v`) as
+          well, cut from the scan with its neighbours and set upright, all at one scale. Printed: the item
+          before and after each, and for a `v` with a single sign after it the words of rings 1, 3 and 4
+          that end in that sign and that begin with it (what "anything, then the sign" would pick on the
+          wheel itself).
+Reading   f57v_reading.joined (ours, not the transliteration); the angle of a `v` inside an item of two signs
+          is its share of the item, not measured ink (f57v_quarters.places_of_sign).
+
+Nothing is measured against a null: pictures and lists for two hypotheses.
+
+Run from data/:
+PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/f57v_v_arrows_figure.py > f57v_v_arrows_figure_run.txt
+"""
+
+from __future__ import annotations
+
+import math
+import corpus
+import f57v_quarters as quarters
+import f57v_turntable as wheel
+from PIL import Image
+from PIL import ImageDraw
+from PIL import ImageFont
+from f57v_reading import Item
+from f57v_reading import joined
+from dataclasses import dataclass
+from theory_page_figures import at
+from theory_page_figures import code
+from theory_page_figures import MONO
+from theory_page_figures import RINGS
+from theory_page_figures import FOLDER
+from theory_page_figures import single
+from theory_page_figures import overlaid
+from theory_page_figures import RING_INK
+
+ARROWS = FOLDER / "f57v_v_sipky.jpg"
+BESIDE = FOLDER / "f57v_v_sousede.jpg"
+INKS = {"značka": "#00a651", "řada sedmnácti": "#e6007e"}
+ROUND = 44
+RIM = 1330
+BEYOND_LABEL = 34
+LONGEST = 78
+SHAFT = 11
+HEAD = 34
+NEAR = 8
+TEXT_RINGS = ("prstenec1", "prstenec3", "prstenec4")
+HALF = 270
+ABOVE = 50
+BELOW = 28
+ENLARGED = 1.5
+COLUMNS = 2
+CAPTION = 40
+
+
+def main() -> None:
+    items = joined(wheel.ring_items())
+    scan = quarters.wheel_square(Image.open(wheel.SCAN).convert("RGB"))
+    places = [Place(*found) for found in quarters.places_of_sign(items, "v")]
+    alone = [place for place in places if place.item == "v"]
+
+    overlaid(scan, items, [shape for place in alone for shape in arrow_through(place)]).save(ARROWS, quality=88)
+    print(f"`v` on the wheel: {len(places)}; standing by itself: {len(alone)} ({sum(place.kind == 'značka' for place in alone)} marks, {sum(place.kind == 'řada sedmnácti' for place in alone)} places of the row)")
+    print("\n| prstenec | úhel | co to je | co čára protne dál od středu |")
+    print("|---|---|---|---|")
+    for place in alone:
+        print(f"| {place.ring[-1]} | {place.angle:.1f}° | {place.kind} | {', '.join(crossed_further(items, place)) or '–'} |")
+
+    whole = overlaid(scan, items, [], 2 * wheel.OUTER)
+    sheet_of(whole, [(place, *neighbours(items, place)) for place in places]).save(BESIDE, quality=90)
+    print("\n| prstenec | úhel | před | položka s `v` | za |")
+    print("|---|---|---|---|---|")
+    for place in places:
+        before, after = neighbours(items, place)
+        print(f"| {place.ring[-1]} | {place.angle:.1f}° | {code(before)} | {code(place.item)} | {code(after)} |")
+
+    words = [text for name in TEXT_RINGS for text, _, _ in items[name] if not single(text) and not quarters.is_mark(name, text)]
+    print(f"\nwords of rings 1, 3 and 4: {len(words)}")
+    for sign in signs_after(items, places):
+        ending = [word for word in words if corpus.glyphs_of(word, False)[-1] == sign]
+        beginning = [word for word in words if corpus.glyphs_of(word, False)[0] == sign]
+        print(f"`v` + `{sign}`: words ending in `{sign}`: {len(ending)} ({' '.join(ending)}); beginning with `{sign}`: {len(beginning)} ({' '.join(beginning)})")
+
+    print(f"\nwritten: {ARROWS}, {BESIDE}")
+
+
+def arrow_through(place: Place) -> list[str]:
+    """
+    The ring round a `v`, the line from the centre through it to the rim and the arrow beyond its label.
+    """
+    ink = INKS[place.kind]
+    radius = sum(RING_INK[place.ring]) / 2
+    rings = list(RINGS)
+    outer = RING_INK[rings[rings.index(place.ring) - 1]][0] - 6 if rings.index(place.ring) else RIM
+    start = wheel.LABELS[place.ring] + BEYOND_LABEL
+    tip = min(outer, start + LONGEST)
+    shapes = [line(0, radius - ROUND, place.angle, "#ffffff", 11, ""), line(0, radius - ROUND, place.angle, ink, 5, "")]
+    shapes.append(line(radius + ROUND, RIM, place.angle, ink, 3, ' stroke-dasharray="14 10"'))
+    (x, y) = at(radius, place.angle)
+    shapes.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ROUND}" fill="none" stroke="{ink}" stroke-width="7"/>')
+    for colour, wide, edge in (("#ffffff", SHAFT + 9, 9), (ink, SHAFT, 0)):
+        shapes.append(line(start, tip - HEAD, place.angle, colour, wide, ""))
+        shapes.append(head(tip, place.angle, colour, edge))
+
+    return shapes
+
+
+def line(first: float, last: float, angle: float, colour: str, wide: float, more: str) -> str:
+    (x1, y1), (x2, y2) = at(first, angle), at(last, angle)
+    return f'<path d="M {x1:.1f} {y1:.1f} L {x2:.1f} {y2:.1f}" fill="none" stroke="{colour}" stroke-width="{wide}" stroke-linecap="round"{more}/>'
+
+
+def head(tip: float, angle: float, colour: str, edge: float) -> str:
+    """
+    The head of an arrow that points out of the wheel along a ray: its tip at `tip` from the centre, with an
+    edge of the same colour `edge` wide (the white one under the coloured one).
+    """
+    back = tip - HEAD
+    aside = math.degrees(0.6 * HEAD / back)
+    points = " ".join(f"{x:.1f},{y:.1f}" for x, y in (at(tip, angle), at(back, angle - aside), at(back, angle + aside)))
+    return f'<polygon points="{points}" fill="{colour}" stroke="{colour}" stroke-width="{edge}" stroke-linejoin="round"/>'
+
+
+def crossed_further(items: dict[str, list[Item]], place: Place) -> list[str]:
+    rings = list(RINGS)
+    found = []
+    for name in reversed(rings[: rings.index(place.ring)]):
+        crossed = quarters.crossed_item(items[name], place.angle)
+        found.append(f"prstenec {name[-1]}: {code(crossed[0]) if crossed else 'mezera'}")
+
+    text, angle, _ = wheel.OUTSIDE
+    apart = min((place.angle - angle) % 360, (angle - place.angle) % 360)
+    if apart <= NEAR:
+        found.append(f"vně kola: {code(text)} ({apart:.1f}° vedle)")
+
+    return found
+
+
+def neighbours(items: dict[str, list[Item]], place: Place) -> tuple[str, str]:
+    ring = items[place.ring]
+    at_place = next(number for number, (_, start, end) in enumerate(ring) if (place.angle - start) % 360 <= (end - start) % 360)
+    return ring[at_place - 1][0], ring[(at_place + 1) % len(ring)][0]
+
+
+def signs_after(items: dict[str, list[Item]], places: list[Place]) -> list[str]:
+    """
+    The single signs that stand right after a `v`: the second sign of an item of two that begins with `v`, or
+    the item after a `v` when that item is one sign. The row is left out (there `v` is a place among places).
+    """
+    found = []
+    for place in places:
+        if place.ring == "prstenec2":
+            continue
+
+        after = place.item[1:] if place.item.startswith("v") and len(place.item) > 1 else neighbours(items, place)[1]
+        if single(after) and "@" not in after and after not in found:
+            found.append(after)
+
+    return found
+
+
+def sheet_of(whole: Image.Image, shown: list[tuple[Place, str, str]]) -> Image.Image:
+    """
+    Every `v` cut from the scan with our reading over it, the ray of the `v` set upright, one tile for each,
+    all at one scale; above a tile its ring, angle and the items before, at and after the `v`.
+    """
+    font = ImageFont.truetype(MONO, 24)
+    tiles = []
+    for place, before, after in shown:
+        upright = whole.rotate(place.angle, resample=Image.BICUBIC, center=(wheel.OUTER, wheel.OUTER))
+        top = wheel.OUTER - wheel.LABELS[place.ring] - ABOVE
+        bottom = wheel.OUTER - RING_INK[place.ring][0] + BELOW
+        cut = upright.crop((wheel.OUTER - HALF, top, wheel.OUTER + HALF, bottom))
+        tiles.append((f"prstenec {place.ring[-1]}, {place.angle:.0f}°: {plain(before)}  {plain(place.item)}  {plain(after)}", cut.resize((int(cut.width * ENLARGED), int(cut.height * ENLARGED)), Image.LANCZOS)))
+
+    wide = max(tile.width for _, tile in tiles)
+    tall = max(tile.height for _, tile in tiles) + CAPTION
+    rows = -(-len(tiles) // COLUMNS)
+    sheet = Image.new("RGB", (COLUMNS * (wide + 20) + 20, rows * (tall + 16) + 16), "white")
+    pen = ImageDraw.Draw(sheet)
+    for number, (caption, tile) in enumerate(tiles):
+        left = 20 + (number // rows) * (wide + 20)
+        down = 16 + (number % rows) * (tall + 16)
+        pen.text((left, down + 6), caption, fill="black", font=font)
+        sheet.paste(tile, (left, down + CAPTION))
+
+    return sheet
+
+
+def plain(text: str) -> str:
+    return text.replace("@", "").replace(";", "")
+
+
+@dataclass
+class Place:
+    ring: str
+    item: str
+    kind: str
+    angle: float
+
+
+if __name__ == "__main__":
+    main()
