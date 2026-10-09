@@ -147,12 +147,12 @@ Zleva první až čtvrtá čtvrtina, znak otočený, aby stál rovně. V první 
 
 ### Čtvrtý prstenec: celý text
 
-Po směru hodinových ručiček, od začátku prstence, rozdělený na stejné čtvrtiny jako řada nad ním. Jednotlivé znaky tučně, slova obyčejně.
+Po směru hodinových ručiček, od začátku prstence, rozdělený na stejné čtvrtiny jako řada nad ním. Jednotlivé znaky tučně, slova obyčejně. `r?` je znak, který přepis čte `r` a RemoteFox ne ([Kde čteme kolo jinak než přepis](#kde-cteme-kolo-jinak-nez-prepis)).
 
 | čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
 |---|---|---|---|
 | 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`c`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
-| 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r`** **`a`** **`t`** **`l`** | 11 | 12 |
+| 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r?`** **`y`** **`t`** **`l`** | 11 | 12 |
 | 3. | **`s`** **`d`** **`y`** `dar` `teodar` `otodal` | 6 | 18 |
 | 4. | `sheky` `oteeody` **`x`** **`s`** **`l`** **`o`** | 6 | 15 |
 
@@ -755,7 +755,7 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 9 | `f` | 350° | `okees` | `shes` | · |
 | 10 | `169v` | 357° | · | `o` | `d` |
 | 11 | `t` | 4° | `soefchees` | `d` | `170` |
-| 12 | `r` | 10° | `l` | `okeeod` | `c` |
+| 12 | `r?` | 10° | `l` | `okeeod` | `c` |
 | 13 | `170` | 17° | `sos` | `okeeod` | `f` |
 | 14 | `171` | 24° | `okey` | `l` | `s` |
 | 15 | `y` | 30° | · | · | · |
@@ -777,9 +777,9 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 9 | `f` | 85° | `ddal` | `aros` | `171` |
 | 10 | `169v` | 90° | `yty` | · | `ar` |
 | 11 | `t` | 95° | · | · | · |
-| 12 | `r` | 100° | · | · | `o` |
-| 13 | `170` | 106° | `daiir` | `chedaiin` | `r` |
-| 14 | `171` | 114° | `otey` | `chedaiin` | `a` |
+| 12 | `r?` | 100° | · | · | `o` |
+| 13 | `170` | 106° | `daiir` | `chedaiin` | `r?` |
+| 14 | `171` | 114° | `otey` | `chedaiin` | `y` |
 | 15 | `y` | 121° | · | · | `t` |
 | 16 | `c` | 126° | `dshdy` | `k` | · |
 | 17 | `172` | 131° | · | `eeety` | · |
@@ -799,7 +799,7 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 9 | `p` | 175° | · | `vo` | `teodar` |
 | 10 | `169v` | 181° | · | · | `teodar` |
 | 11 | `t` | 186° | `karody` | `tchor` | `teodar` |
-| 12 | `r` | 191° | `karody` | `tchor` | `teodar` |
+| 12 | `r?` | 191° | `karody` | `tchor` | `teodar` |
 | 13 | `170` | 195° | · | `tchor` | `teodar` |
 | 14 | `171` | 201° | · | `sh` | · |
 | 15 | `y` | 207° | `okeey` | · | `otodal` |
@@ -821,7 +821,7 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 9 | `p` | 255° | `l` | · | `oteeody` |
 | 10 | `169v` | 261° | `shkeal` | `aiin` | `oteeody` |
 | 11 | `t` | 267° | `shkeal` | · | `oteeody` |
-| 12 | `r` | 273° | `dydas` | `otal` | `x` |
+| 12 | `r?` | 273° | `dydas` | `otal` | `x` |
 | 13 | `170` | 279° | `dydas` | · | · |
 | 14 | `171` | 285° | · | `daro` | `l` |
 | 15 | `y` | 291° | `sher` | · | · |
