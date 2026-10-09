@@ -1,0 +1,98 @@
+===== rary: signs y o =====
+  turns at which y and o face each other both ways: 21.0 to 24.0, 105.5 to 110.0, 189.5 to 191.5, 194.0, 292.0 to 292.5
+  the inner wheel turned by 22.5: under every place of the row, quarter by quarter, ring 3 / ring 4
+    o    daro / l              l / s                 chedaiin / y          . / .                 
+    l    . / .                 o / .                 chedaiin / t          sh / .                
+    d    . / .                 lkeeol / .            . / t                 . / otodal            
+    r    . / o                 lkeeol / l            k / l                 kedar / otodal        
+    v    daiin / v             lkeeol / .            eeety / .             kedar / otodal        
+    x    daiin / l             . / k                 eeety / s             kedar / otodal        
+    k    otey / .              dkedar / x            . / .                 . / otodal            
+    m    otey / r              dkedar / x            x / d                 dal / .               
+    f    . / m                 dkedar / l            . / y                 . / sheky             
+    169  ofchey / m            yf / r                deeodal / .           . / sheky             
+    t    ofchey / aiin         yf / .                deeodal / dar         daiin / .             
+    r?   shes / aiin           aros / 171            deeodal / dar         daiin / oteeody       
+    170  . / d                 aros / 171            . / .                 . / oteeody           
+    171  d / 170               s / ar                vo / teodar           aiin / oteeody        
+    y    . / .                 y / o                 tchor / teodar        otal / oteeody        
+    c    okeeod / .            chedaiin / r?         tchor / teodar        otal / .              
+    172  okeeod / f            chedaiin / .          tchor / teodar        otal / x              
+  line y:
+    pdaiin         p > m l y sheky;  d > . . t otodal
+    oteedy         o > l s y .;  t > aiin . dar .;  d > . . t otodal;  y > . o teodar oteeody
+    opchedy        o > l s y .;  p > m l y sheky;  d > . . t otodal;  y > . o teodar oteeody
+    chap           p > m l y sheky
+    chefchy        f > m l y sheky;  y > . o teodar oteeody
+    shddy          d > . . t otodal;  y > . o teodar oteeody
+    ypches         y > . o teodar oteeody;  p > m l y sheky
+    cholpchd       o > l s y .;  l > . . t .;  p > m l y sheky;  d > . . t otodal
+    okedals        o > l s y .;  k > . x . otodal;  d > . . t otodal;  l > . . t .
+  line o:
+    sair           r > o l l otodal
+    shekey         k > . x . otodal;  y > . o teodar oteeody
+    qokeedar       o > l s y .;  k > . x . otodal;  d > . . t otodal;  r > o l l otodal
+    okal           o > l s y .;  k > . x . otodal;  l > . . t .
+    okedy          o > l s y .;  k > . x . otodal;  d > . . t otodal;  y > . o teodar oteeody
+    qokeedy        o > l s y .;  k > . x . otodal;  d > . . t otodal;  y > . o teodar oteeody
+    qokal          o > l s y .;  k > . x . otodal;  l > . . t .
+    okedy          o > l s y .;  k > . x . otodal;  d > . . t otodal;  y > . o teodar oteeody
+    qokshd         o > l s y .;  k > . x . otodal;  d > . . t otodal
+  places of the row with a whole word of ring 4 under them: 14 at this turn; over all turns 15 in the middle, 12 to 17
+
+===== sals: signs s sh =====
+  turns at which s and sh face each other both ways: none
+
+===== qor: signs y d o =====
+  turns at which y and d face each other both ways: 32.5 to 35.5
+  the inner wheel turned by 34.0: under every place of the row, quarter by quarter, ring 3 / ring 4
+    o    otal / x              okeeod / .            . / .                 tchor / teodar        
+    l    . / s                 okeeod / f            chedaiin / r?         tchor / teodar        
+    d    daro / l              l / s                 chedaiin / y          tchor / teodar        
+    r    . / .                 o / .                 chedaiin / .          . / teodar            
+    v    v / .                 . / y                 . / t                 sh / .                
+    x    . / o                 lkeeol / l            k / l                 . / otodal            
+    k    daiin / v             lkeeol / .            eeety / .             kedar / otodal        
+    m    daiin / .             lkeeol / k            eeety / s             kedar / otodal        
+    f    . / l                 dkedar / .            eeety / .             . / otodal            
+    169  otey / r              dkedar / x            x / d                 dal / .               
+    t    ofchey / m            dkedar / l            . / y                 172 / sheky           
+    r?   ofchey / .            . / .                 deeodal / .           . / sheky             
+    170  . / aiin              yf / .                deeodal / dar         daiin / .             
+    171  shes / .              aros / 171            deeodal / dar         daiin / oteeody       
+    y    o / d                 aros / ar             . / .                 aiin / oteeody        
+    c    d / 170               s / ar                vo / teodar           aiin / oteeody        
+    172  . / c                 y / o                 tchor / teodar        aiin / oteeody        
+  line y:
+    qokeody        o > x . . teodar;  k > v . . otodal;  d > l s y teodar;  y > d ar . oteeody
+    qokeody        o > x . . teodar;  k > v . . otodal;  d > l s y teodar;  y > d ar . oteeody
+    qokeody        o > x . . teodar;  k > v . . otodal;  d > l s y teodar;  y > d ar . oteeody
+    qokar          o > x . . teodar;  k > v . . otodal;  r > . . . teodar
+    sheky          k > v . . otodal;  y > d ar . oteeody
+    qokeeody       o > x . . teodar;  k > v . . otodal;  d > l s y teodar;  y > d ar . oteeody
+    okedy          o > x . . teodar;  k > v . . otodal;  d > l s y teodar;  y > d ar . oteeody
+    kodary         k > v . . otodal;  o > x . . teodar;  d > l s y teodar;  r > . . . teodar;  y > d ar . oteeody
+  line d:
+    ykeeody        y > d ar . oteeody;  k > v . . otodal;  o > x . . teodar;  d > l s y teodar
+    choekeey       o > x . . teodar;  k > v . . otodal;  y > d ar . oteeody
+    okeody         o > x . . teodar;  k > v . . otodal;  d > l s y teodar;  y > d ar . oteeody
+    chekeody       k > v . . otodal;  o > x . . teodar;  d > l s y teodar;  y > d ar . oteeody
+    qokeey         o > x . . teodar;  k > v . . otodal;  y > d ar . oteeody
+    dyky           d > l s y teodar;  y > d ar . oteeody;  k > v . . otodal
+    chctho         o > x . . teodar
+    rotaiin        r > . . . teodar;  o > x . . teodar;  t > m l y sheky
+  line o:
+    dsheol         d > l s y teodar;  o > x . . teodar;  l > s f r? teodar
+    okaiin         o > x . . teodar;  k > v . . otodal
+    sheodaiin      o > x . . teodar;  d > l s y teodar
+  places of the row with a whole word of ring 4 under them: 15 at this turn; over all turns 15 in the middle, 12 to 17
+
+===== dary: signs f 169 =====
+  turns at which f and 169 face each other both ways: none
+
+===== ykeol: signs x air =====
+  turns at which x and air face each other both ways: none
+
+===== saly: signs d sh =====
+  turns at which d and sh face each other both ways: none
+

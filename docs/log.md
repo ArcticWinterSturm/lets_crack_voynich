@@ -4716,3 +4716,12 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - zobáčky: `v` 4. prstence pod `v` řady při 21,0° až 24,5°, 116,5° až 120,0°, 206,0° až 209,5°, 286,5° až 290,0°; `vo` a `v` 3. prstence pod `v` a 169v řady naráz při 61,0°, 154,5° až 155,0°, 247,0° až 248,5°; nejblíž jsou si na 34,5°
 - → pokus 20 v kapitole „Kolo je dešifrovací pomůcka“; obrázek `images/teorie/f57v_dve_kola.jpg`; polohy z pokusů 5, 6 a 15 (prstence točené zvlášť) pod touhle hypotézou neplatí tak, jak jsou zapsané
 - → táž hypotéza s třemi obrázky i jako oddíl „Kolo jako dvě kola po dvou pásech“ v kapitole Sémantické teorie stránky analýzy kola (RemoteFox: „dala jsi do analýzy? kapitola sémantická analýza co tam už je“)
+
+### Hra na dvou kolech: srovnané `y` a `o` a co stojí pod znaky řady (`scripts/f57v_aligned_pair.py`; relace voynich-f0, 10. 10. 2026; RemoteFox: „hackni to teď… srovnáš písmena, dekonstruuješ slova a skáčeš po segmentech“, „xmy dar lvk mi vypadlo z prvních 3 slov u rary/y“)
+
+- `y` 4. prstence pod `o` řady a `o` pod `y` naráz: vnitřní kolo o 21,0° až 24,0°, 105,5° až 110,0°, 189,5° až 191,5° a 194,0°, 292,0° až 292,5°
+- při 22,5° pod `f`/`p` řady ve 4. prstenci `m`, `l`, `y`, `sheky`; pod `t` `aiin`, mezera, `dar`, mezera; pod `d` mezera, mezera, `t`, `otodal`, ve 3. prstenci `lkeeol` (a do 3° `v` a `k`); celá tabulka 17 × 4 ve výpisu
+- míst řady s celým slovem 4. prstence pod sebou: 14 při tomhle natočení; přes všechna natočení medián 15, rozsah 12 až 17
+- `y` a `d` (`qor`) naráz při 32,5° až 35,5°; `s` `sh`, `f` 169, `x` `air`, `d` `sh` žádná poloha (`sh`, 169 a `air` nejsou samostatné znaky 4. prstence)
+- předtím ve scratchpadu (bez skriptu v repozitáři): psané dvojice jako znak řady nad znakem 4. prstence přes 720 poloh: dvojice sloupce medián 2, 95 % 5, nejvíc 6 ze 14 (192,5°, 243,5° až 245,5°, 294,0°), zobáček pod zobáčkem 5; podobná slova obou kol proti sobě: nejvíc 15 společných znaků, slova 1. prstence rozdaná znovu medián 15, 95 % 19
+- → pokus 21 v kapitole „Kolo je dešifrovací pomůcka“; obrázek `images/teorie/f57v_srovnane_y_o.jpg`

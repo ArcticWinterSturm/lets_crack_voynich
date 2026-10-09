@@ -552,6 +552,65 @@ Meze: je to pohled, bez zasazené kontroly. Co se má při točení srovnat, nev
 
 **Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`
 
+**21. Srovnat písmena, rozložit slova, skákat po segmentech.** RemoteFox, 10. 10. 2026: „Hackni to teď, by to mělo být easy: srovnáš písmena, dekonstruuješ slova a skáčeš po segmentech.“ A z vlastního zkoušení na otočném kole, se slovy listu podle svého přepisu: „Když srovnáš třeba `y` a `o` a pak hledáš znaky z těch slov, spousta z nich nedává žádný výsledek, ale vždy je tam něco, co z toho leze. `xmy` `dar` `lvk` mi vypadlo z prvních tří slov u `rary`/`y`.“
+
+![Kolo f57v se třetím a čtvrtým prstencem pootočeným tak, že y a o stojí proti sobě; paprsky znaků f nebo p, t a d řady](images/teorie/f57v_srovnane_y_o.jpg)
+
+Kolo se třetím a čtvrtým prstencem pootočeným o 22,5° po směru hodin; střed je ponechaný, jak je nakreslený. Oranžově paprsky znaku `f` nebo `p` řady, modře `t`, zeleně `d`.
+
+- **Srovnání.** `y` čtvrtého prstence stojí pod `o` řady a zároveň `o` čtvrtého prstence pod `y` řady při pootočení o 21° až 24°, a pak ještě ve třech polohách zhruba po čtvrt kola. V té první stojí i zobáček čtvrtého prstence pod `v` řady (pokus 20).
+- **Co vypadlo, je to, co stojí pod znakem řady ve čtyřech čtvrtinách.** Pod `f` nebo `p` má čtvrtý prstenec `m`, `l`, `y` a `sheky`, a hned vedle stojí `x`: `xmy`. Pod `t` stojí `aiin` a `dar`: `dar`. Na paprscích `d` leží ve třetím prstenci `lkeeol` a těsně vedle nich zobáček `v`, značka `k` a `kedar`: `lvk`.
+- **Proč spousta znaků nedá nic.** `e`, `a`, `ch`, `sh`, `q`, `n` a čárky v řadě nejsou (pokus 17).
+- **Proč něco vyleze vždy.** Pod každým znakem řady stojí v každé čtvrtině něco. Celé slovo čtvrtého prstence má pod sebou 14 míst řady ze 17, a při jiných natočeních je to 12 až 17, obvykle 15. Že vypadne slovo jako `dar`, tedy o natočení samo nic neříká.
+
+Celá tabulka pro tohle srovnání: pod každým místem řady, čtvrtina po čtvrtině, položka třetího a čtvrtého prstence (tečka je mezera):
+
+```
+řada 1. čtvrtina           2. čtvrtina           3. čtvrtina           4. čtvrtina
+o    daro / l              l / s                 chedaiin / y          . / .
+l    . / .                 o / .                 chedaiin / t          sh / .
+d    . / .                 lkeeol / .            . / t                 . / otodal
+r    . / o                 lkeeol / l            k / l                 kedar / otodal
+v    daiin / v             lkeeol / .            eeety / .             kedar / otodal
+x    daiin / l             . / k                 eeety / s             kedar / otodal
+k    otey / .              dkedar / x            . / .                 . / otodal
+m    otey / r              dkedar / x            x / d                 dal / .
+f    . / m                 dkedar / l            . / y                 . / sheky
+169  ofchey / m            yf / r                deeodal / .           . / sheky
+t    ofchey / aiin         yf / .                deeodal / dar         daiin / .
+r?   shes / aiin           aros / 171            deeodal / dar         daiin / oteeody
+170  . / d                 aros / 171            . / .                 . / oteeody
+171  d / 170               s / ar                vo / teodar           aiin / oteeody
+y    . / .                 y / o                 tchor / teodar        otal / oteeody
+c    okeeod / .            chedaiin / r?         tchor / teodar        otal / .
+172  okeeod / f            chedaiin / .          tchor / teodar        otal / x
+```
+
+První slova obou řádků u `rary` přes tabulku. Ze slova jen znaky, které v řadě stojí; u každého čtyři položky čtvrtého prstence, čtvrtina po čtvrtině:
+
+```
+řádek y
+  pdaiin         p > m l y sheky;  d > . . t otodal
+  oteedy         o > l s y .;  t > aiin . dar .;  d > . . t otodal;  y > . o teodar oteeody
+  opchedy        o > l s y .;  p > m l y sheky;  d > . . t otodal;  y > . o teodar oteeody
+řádek o
+  sair           r > o l l otodal
+  shekey         k > . x . otodal;  y > . o teodar oteeody
+  qokeedar       o > l s y .;  k > . x . otodal;  d > . . t otodal;  r > o l l otodal
+  okal           o > l s y .;  k > . x . otodal;  l > . . t .
+```
+
+- **Tabulka dává ke každému znaku čtyři možnosti a neříká, kterou vzít.** Bez toho je to přepis znaku za čtveřici, stejný v každém slově: `o` dá vždy `l` `s` `y`, `d` vždy `t` a `otodal`. Sem patří „skákání po segmentech“: něco musí vybrat čtvrtinu.
+- **Co by ji mohlo vybírat** a dá se zkusit: pořadí znaku ve slově, počet `e` za vysokým znakem (pokus 11), znak před řádkem (při tomhle srovnání stojí `o` pod `y` řady ve druhé čtvrtině a `y` pod `o` ve třetí), nebo poslední znak předchozího slova.
+- **Ostatní slova sloupce.** `y` a `d` (slovo `qor`) se srovnají při 32,5° až 35,5°. `s` a `sh`, `f` a 169, `x` a `air`, `d` a `sh` se takhle srovnat nedají: `sh` a 169 na čtvrtém prstenci samy nestojí (jsou to značky třetího), a `air` není na kole nikde; nejblíž mu jsou značky `a` `r` prvního prstence.
+
+Co jsem zkoušela předtím, než přišlo tohle pozorování, a nevyšlo:
+
+- **Jedno natočení, při kterém by proti sobě stály všechny psané dvojice.** U každé z 720 poloh vnitřního kola jsem spočítala, kolik dvojic znaků před řádky listu stojí jako znak řady nad znakem čtvrtého prstence. Nejlepší poloha jich má 6 ze 14, obvyklá 2, jedna z dvaceti 5 a víc; poloha „zobáček pod zobáčkem“ jich má 5. S dvojicemi značek z prstenců 1 a 3 je to stejné.
+- **Natočení, při kterém by proti sobě stála podobná slova obou kol.** Nejlepší poloha má 15 společných znaků; slova prvního prstence rozházená po jeho místech znovu dají v nejlepší poloze obvykle taky 15.
+
+**Soubory:** `scripts/f57v_aligned_pair.py`, `data/f57v_aligned_pair_run.txt` (skript čte přepis listu od RemoteFox, `papir_prepis.txt`, který v repozitáři není)
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.
@@ -1327,3 +1386,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **9. 10., 17:01** „Orotovaná 2“ z dvanáctého místa řady je jinde: přepis ji píše číslem `192` na f49v (před řádky 22 a 36), na f1r (řádek 19, začátek pátého slova) a na f72r3 (popisek). Výřezy jsou v [Geometrii kola](#geometrie-kola). E22 ty dva tvary řady rozlišuje od dřívějška; našla to kopie na pozadí při čtení, já to večer hledala strojem a nenašla.
 - **10. 10., 00:24** (voynich-f0) V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) pokusy 18 a 19: prázdné pásy mezi prstenci kola (otázka RemoteFox, jestli nám jedno kolo nechybí) a dvě doložené pomůcky, které druhé kolo nepotřebují (klíč ze sedmnácti písmen psaných pozpátku pod sebe; kotouč se stupnicí nastavení a hrotem).
 - **10. 10., 01:01** (voynich-f0) Pokus 20 v kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit): kresba dole na listu f66r (ležící postava, dva kruhy různé velikosti a válcová nádoba) a hypotéza RemoteFox, že kolo jsou dvě kola po dvou pásech; řez prostředním prázdným pásem sedí s velikostí kruhů v kresbě, vnitřní kolo otáčené vcelku žádnou polohu nevydá.
+- **10. 10., 01:40** (voynich-f0) Pokus 21: hra RemoteFox na dvou kolech (srovnat `y` a `o`, hledat znaky slov řádku; vypadlo mu `xmy`, `dar`, `lvk`). Jsou to položky pod znaky `f`/`p`, `t` a `d` řady ve čtyřech čtvrtinách; celá tabulka srovnání je v pokusu. Otevřené je, co vybírá čtvrtinu.
