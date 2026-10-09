@@ -7,15 +7,20 @@ Arrows    Every `v` that stands by itself (an item that is `v` and nothing more:
           and the fifth place of the row in each quarter) with a ring round it, an arrow beyond its label
           pointing out of the wheel, and a line from the centre through it to the rim. Printed: what the line
           crosses further out (the item of every outer ring whose ink holds the angle of the `v`, and
-          `dairal` outside the wheel when the line passes within NEAR degrees of it).
-Pairs     A `v` of ring 1 that stands in a pair with a sign is not taken as an arrow (RemoteFox, 9 Oct 2026:
-          "the v of a pair is not to be considered"): `vs`, and the `v` before `r` (PAIRED, the sign after
-          the `v`). It has a ring of another colour and a question mark beside it, no line and no arrow.
-Beside    Every `v` of the wheel, the three that are part of an item of two signs (`vs`, `vo`, `169v`) as
-          well, cut from the scan with its neighbours and set upright, all at one scale. Printed: the item
-          before and after each, and for a `v` with a single sign after it the words of rings 1, 3 and 4
-          that end in that sign and that begin with it (what "anything, then the sign" would pick on the
-          wheel itself).
+          `dairal` outside the wheel when the line of a `v` of ring 1 passes through its ink, DAIRAL_INK).
+Pairs     A `v` that stands in a pair with a sign is not taken as an arrow (RemoteFox, 9 Oct 2026: "the v
+          of a pair is not to be considered"): `vs` and the `v` before `r` in ring 1, `vo` in ring 3 (PAIRED,
+          the sign after the `v`). It has a ring of another colour and a question mark beside it, no line
+          and no arrow. The four `169v` of the row are left unmarked (his decision).
+Inserted  The start of ring 1 set upright, with nothing marked but `dairal` outside the wheel, the `v` under
+          it and an arrow from the word to the `v`: RemoteFox reads `dairal` as a word that did not fit into
+          the ring, written above it and pointed at by a caret, which is our `v`. DAIRAL_INK is where the ink
+          of the word lies, read from the scan by eye; f57v_drawing.OUTSIDE has one angle, the end of the word.
+Beside    The `v` that stand in a pair with a sign (PAIRED: `vs`, `v` `r`, `vo`), each cut from the scan with
+          its neighbours and set upright, all at one scale; the `v` that stand alone and the `169v` of the
+          row are left out (RemoteFox, 9 Oct 2026: "this only in pairs"). Printed: the item before and after
+          each pair, and the words of rings 1, 3 and 4 that end in the sign of the pair and that begin with
+          it (what "anything, then the sign" would pick on the wheel itself).
 Reading   f57v_reading.joined (ours, not the transliteration); the angle of a `v` inside an item of two signs
           is its share of the item, not measured ink (f57v_quarters.places_of_sign).
 
@@ -49,7 +54,7 @@ from theory_page_figures import RING_INK
 ARROWS = FOLDER / "f57v_v_sipky.jpg"
 BESIDE = FOLDER / "f57v_v_sousede.jpg"
 INKS = {"značka": "#00a651", "řada sedmnácti": "#e6007e"}
-PAIRED = {"prstenec1": ("s", "r")}
+PAIRED = {"prstenec1": ("s", "r"), "prstenec3": ("o",)}
 PAIRED_INK = "#ff8c00"
 QUESTION = 62
 ROUND = 44
@@ -58,13 +63,21 @@ BEYOND_LABEL = 34
 LONGEST = 78
 SHAFT = 11
 HEAD = 34
-NEAR = 8
+INSERTION = FOLDER / "f57v_dairal_vsuvka.jpg"
+DAIRAL_INK = (309.5, 316.9, 1198, 1272)
+UPRIGHT = 313.0
+SHOWN_HALF = 330
+SHOWN_RADII = (1022, 1322)
+UNDER_AT = 1108
+SHOWN_ZOOM = 2
+MARKED = "#00a651"
+PLAIN = "#555555"
 TEXT_RINGS = ("prstenec1", "prstenec3", "prstenec4")
 HALF = 270
 ABOVE = 50
 BELOW = 28
 ENLARGED = 1.5
-COLUMNS = 2
+COLUMNS = 1
 CAPTION = 40
 
 
@@ -83,22 +96,26 @@ def main() -> None:
     for place in alone:
         print(f"| {place.ring[-1]} | {place.angle:.1f}° | {place.kind} | {', '.join(crossed_further(items, place)) or '–'} |")
 
+    under = next(place for place in alone if place.ring == "prstenec1")
+    insertion(scan, items, under).save(INSERTION, quality=92)
+    print(f"\nthe ink of `dairal`: {DAIRAL_INK[0]:.1f} to {DAIRAL_INK[1]:.1f} degrees, {DAIRAL_INK[2]} to {DAIRAL_INK[3]} points from the centre (by eye); the `v` under it: {under.angle:.1f} degrees")
+
     whole = overlaid(scan, items, [], 2 * wheel.OUTER)
-    sheet_of(whole, [(place, *neighbours(items, place)) for place in places]).save(BESIDE, quality=90)
+    sheet_of(whole, [(place, *neighbours(items, place)) for place in paired]).save(BESIDE, quality=90)
     print("\n| prstenec | úhel | před | položka s `v` | za |")
     print("|---|---|---|---|---|")
-    for place in places:
+    for place in paired:
         before, after = neighbours(items, place)
         print(f"| {place.ring[-1]} | {place.angle:.1f}° | {code(before)} | {code(place.item)} | {code(after)} |")
 
     words = [text for name in TEXT_RINGS for text, _, _ in items[name] if not single(text) and not quarters.is_mark(name, text)]
     print(f"\nwords of rings 1, 3 and 4: {len(words)}")
-    for sign in signs_after(items, places):
+    for sign in [sign_after(items, place) for place in paired]:
         ending = [word for word in words if corpus.glyphs_of(word, False)[-1] == sign]
         beginning = [word for word in words if corpus.glyphs_of(word, False)[0] == sign]
         print(f"`v` + `{sign}`: words ending in `{sign}`: {len(ending)} ({' '.join(ending)}); beginning with `{sign}`: {len(beginning)} ({' '.join(beginning)})")
 
-    print(f"\nwritten: {ARROWS}, {BESIDE}")
+    print(f"\nwritten: {ARROWS}, {INSERTION}, {BESIDE}")
 
 
 def arrow_through(place: Place) -> list[str]:
@@ -167,12 +184,49 @@ def crossed_further(items: dict[str, list[Item]], place: Place) -> list[str]:
         crossed = quarters.crossed_item(items[name], place.angle)
         found.append(f"prstenec {name[-1]}: {code(crossed[0]) if crossed else 'mezera'}")
 
-    text, angle, _ = wheel.OUTSIDE
-    apart = min((place.angle - angle) % 360, (angle - place.angle) % 360)
-    if apart <= NEAR:
-        found.append(f"vně kola: {code(text)} ({apart:.1f}° vedle)")
+    first, last, _, _ = DAIRAL_INK
+    if not rings.index(place.ring) and first - 1 <= place.angle <= last + 1:
+        found.append(f"vně kola: {code(wheel.OUTSIDE[0])} (inkoust slova {first:.1f}° až {last:.1f}°)")
 
     return found
+
+
+def insertion(scan: Image.Image, items: dict[str, list[Item]], under: Place) -> Image.Image:
+    """
+    The start of ring 1 cut from the scan and set upright: a frame round `dairal`, a ring round the `v` under
+    it and an arrow from the word down to the `v`; the readings of the three items of the ring in small
+    letters under their ink.
+    """
+    upright = scan.rotate(UPRIGHT, resample=Image.BICUBIC, center=(wheel.OUTER, wheel.OUTER))
+    cut = upright.crop((wheel.OUTER - SHOWN_HALF, wheel.OUTER - SHOWN_RADII[1], wheel.OUTER + SHOWN_HALF, wheel.OUTER - SHOWN_RADII[0]))
+    cut = cut.resize((cut.width * SHOWN_ZOOM, cut.height * SHOWN_ZOOM), Image.LANCZOS)
+    pen = ImageDraw.Draw(cut)
+    first, last, inner, outer = DAIRAL_INK
+    left, right = shown(inner, first)[0] - 22, shown(inner, last)[0] + 22
+    top, bottom = (SHOWN_RADII[1] - outer) * SHOWN_ZOOM - 14, (SHOWN_RADII[1] - inner) * SHOWN_ZOOM + 14
+    pen.rounded_rectangle((left, top, right, bottom), radius=18, outline=MARKED, width=7)
+    x, y = shown(UNDER_AT, under.angle)
+    pen.ellipse((x - 56, y - 56, x + 56, y + 56), outline=MARKED, width=7)
+    for colour, edge in (("#ffffff", 7), (MARKED, 0)):
+        pen.line((x, bottom + 8 - edge, x, y - 100), fill=colour, width=12 + 2 * edge)
+        pen.polygon(((x, y - 62 + 2 * edge), (x - 26 - 1.5 * edge, y - 104 - edge), (x + 26 + 1.5 * edge, y - 104 - edge)), fill=colour)
+
+    font = ImageFont.truetype(MONO, 40)
+    pen.text(((left + right) / 2, top - 8), wheel.OUTSIDE[0], fill=MARKED, font=font, anchor="mb", stroke_width=5, stroke_fill="#ffffff")
+    for text, start, end in items[under.ring]:
+        middle = (start + ((end - start) % 360) / 2) % 360
+        if abs((middle - UPRIGHT + 180) % 360 - 180) < 12:
+            pen.text(shown(RING_INK[under.ring][0] - 38, middle), text, fill=MARKED if text == "v" else PLAIN, font=font, anchor="mm", stroke_width=5, stroke_fill="#ffffff")
+
+    return cut
+
+
+def shown(radius: float, angle: float) -> tuple[float, float]:
+    """
+    Where a point of the wheel lies in the upright cut of insertion().
+    """
+    turn = math.radians(angle - UPRIGHT)
+    return (radius * math.sin(turn) + SHOWN_HALF) * SHOWN_ZOOM, (SHOWN_RADII[1] - radius * math.cos(turn)) * SHOWN_ZOOM
 
 
 def neighbours(items: dict[str, list[Item]], place: Place) -> tuple[str, str]:
@@ -181,27 +235,10 @@ def neighbours(items: dict[str, list[Item]], place: Place) -> tuple[str, str]:
     return ring[at_place - 1][0], ring[(at_place + 1) % len(ring)][0]
 
 
-def signs_after(items: dict[str, list[Item]], places: list[Place]) -> list[str]:
-    """
-    The single signs that stand right after a `v`: the second sign of an item of two that begins with `v`, or
-    the item after a `v` when that item is one sign. The row is left out (there `v` is a place among places).
-    """
-    found = []
-    for place in places:
-        if place.ring == "prstenec2":
-            continue
-
-        after = sign_after(items, place)
-        if single(after) and "@" not in after and after not in found:
-            found.append(after)
-
-    return found
-
-
 def sheet_of(whole: Image.Image, shown: list[tuple[Place, str, str]]) -> Image.Image:
     """
-    Every `v` cut from the scan with our reading over it, the ray of the `v` set upright, one tile for each,
-    all at one scale; above a tile its ring, angle and the items before, at and after the `v`.
+    The shown `v` cut from the scan with our reading over it, the ray of the `v` set upright, one tile for
+    each, all at one scale; above a tile its ring, angle and the items before, at and after the `v`.
     """
     font = ImageFont.truetype(MONO, 24)
     tiles = []

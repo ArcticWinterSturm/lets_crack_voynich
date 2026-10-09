@@ -4627,3 +4627,12 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 
 - oprava téhož večera (RemoteFox: „říkal jsem ať ty párový r neuvažuješ“): `v` v páru se znakem není šipka; `vs` a `v` před `r` mají oranžový kroužek s otazníkem, bez čáry a šipky (`PAIRED`); samostatně stojících `v` je 7 (3 značky, 4 místa řady), všechny tři značky u začátku prstenců (294,0°, 307,1°, 309,1°)
 - důvod hypotézy připsán na začátek oddílu: `v` je v celém rukopisu použité jen na tomhle kole
+
+### Úpravy kapitoly „Sémantické teorie“ podle RemoteFox: `vo` s otazníkem, `dairal` jako vsuvka zvlášť, proměnná jen v párech (`scripts/f57v_v_arrows_figure.py`; hlavní relace 9. 10. 2026)
+
+- `vo` třetího prstence má oranžový kroužek s otazníkem jako `vs` a `v` před `r` (`PAIRED`); čtyřikrát `169v` označené není, je zmíněné pod obrázkem
+- `dairal` jako vsuvka: vlastní oddíl s rámečkem a obrázkem `images/teorie/f57v_dairal_vsuvka.jpg` (začátek prvního prstence postavený svisle, rámeček kolem `dairal`, kroužek kolem `v`, šipka od slova k `v`)
+- inkoust `dairal` leží mezi 309,5° a 316,9°, 1 198 až 1 272 bodů od středu (čteno ze skenu od oka); `v` pod ním na 309,1°, tedy pod prvním znakem slova
+- oprava mého údaje výš: `f57v_drawing.OUTSIDE` má 317°, to je konec slova, ne jeho střed; věta „čára jde 7,9° vedle středu toho slova“ byla špatně a ze stránky je pryč
+- „`v` jako proměnná“: jen tři páry (`soeos` `vs` `ar`; `karody` `v` `r` `okeey`; `deeodal` `vo` `tchor`), výřezy samostatných `v` a `169v` vynechány; za `v` znaky `s`, `r`, `o`
+- ze stránky pryč: bod o špičatějším `v` pod `dairal`, odstavec „Meze“ u šipky, odstavec o tvaru `v` od oka
