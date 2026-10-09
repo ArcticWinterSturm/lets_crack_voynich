@@ -1,0 +1,286 @@
+POZNÁMKY: STAVBA SLOV KOLA A JEJICH MÍSTO NA KOLE
+(část odpovědi na otázku RemoteFox z 9. 10. 2026 večer; psáno 9. 10. 2026)
+
+OTÁZKA RemoteFox, doslova
+„pokud je celý text šifrovaný; čím je šifrovaná šifrovací pomůcka? možná ty slova na ní nejsou šifrované?
+nebo jsou šifrované stejně jako popisky? zjisti“
+
+MOJE ČÁST
+(1) Z čeho jsou slova kola, která jinde nestojí nebo jsou vzácná: řetězy běžných slov a kusů bez mezery,
+    nebo tvary, které vzorec slova nezná? Jsou dál od vzorce než slova psaná v knize jednou (běžný text,
+    popisky, kruhy)?
+(2) Kde na kole stojí běžná slova a kde zvláštní: střídají se, shlukují se po prstencích nebo čtvrtinách,
+    stojí zvláštní slovo vedle skupiny značek?
+(3) Čtení „kolo nese dvojice otevřený tvar → zašifrovaný tvar“: co předpovídá a jestli to na kole je.
+
+CO JSEM PŘED MĚŘENÍM PŘEČETLA
+remotefox_analyza_kola.md (celé), SYSTEM.md, docs/system/korpusy.md, VLASTNOSTI.md (celé), EXPERIMENTY.md
+„Pasti při měření“, remotefox_analyza_spojeni_dokumentu.md kapitola „Kolo je dešifrovací pomůcka“ i s pokusy
+1 až 17, ZNACKY.md zápisy I67, I68, I69, I73 a oddíl o skupinách značek. Skripty: f57v_reading, f57v_words,
+f57v_virtual_wheel, f57v_ring_order, f57v_rewrite_rule, f57v_quarter_words, corpus, unglued, slot_rings.
+
+CO UŽ JE ZNÁMO A NEPOČÍTÁM ZNOVU (jen ověřím, že moje čtení dává totéž)
+60 různých slov kola: 24 jen na kole, 11 jinde nejvýš pětkrát, 25 běžných. Vzácná slova kola se scházejí na
+stránkách s kruhy. Ze 48 slov prstenců 1 a 3 má platný tvar 31. Dvojice značek „obléká“ slovo jen u
+o d okeeod a l o lkeeol (I68). Čtvrtiny se v sedmi rysech neliší (I73).
+
+JAK MĚŘÍM
+Kolo čtu naším čtením (f57v_reading.joined, f57v_words.words_of_wheel). Knihu z tabulky korpusu, list f57v
+ven. Pravidla řezu učím na rukopisu bez f57v: opatrný řez má v unglued.manuscript_cutter() i slova kola
+z přepisu, proto stavím Cutter znovu bez lokusů f57v; volný řez na počtech nestojí; řez na samostatná slova,
+do konce a bucket se učí jen z odstavců (kolo žádný odstavec nemá). Vzorec slova: unglued.fits na glyfech se
+sloučenými volnými tvary, jak to dělá corpus.build(). Podoby: jak je psán, očištěný, opatrný řez, volný řez,
+samostatná slova, bucket; každá jednou s tvary, jak jsou, a jednou se sloučenými volnými tvary.
+
+Míry vzdálenosti od vzorce pro jedno slovo (jednotku):
+  a) sedí do vzorce jako jedno slovo (ano / ne);
+  b) žebřík: A sedí; B nesedí, ale je celé řetízek slov stojících samostatně aspoň desetkrát; C není B, ale
+     jsou to dvě slova vzorce; D tři a víc slov vzorce; E obsahuje kus, který vzorec nezná;
+  c) překvapení modelu sousedních glyfů (bity na glyf), model učený na knize bez f57v a bez slova samého
+     (slovo psané jednou jinak hodnotí samo sebe; slovo kola v modelu není, proto se z modelu vyjme i hapax).
+Srovnávací vzorky: slova (jednotky) psaná v knize jednou, zvlášť z odstavců, z popisků a z kruhů a paprsků,
+a zvlášť z odstavců ruky 1; losovaná po stejném počtu a se stejnými délkami v glyfech, jako mají slova kola.
+
+Tři kroky u každé míry: (1) zasazený signál: do vzorku hapaxů knihy dám podíl slov, která stavbu nemají
+(glyfy slova v náhodném pořadí = silný signál; dva sousední glyfy prohozené = slabý), a dívám se, jak často
+to test pozná; (2) nula: čerstvé vzorky hapaxů knihy, kde test nesmí hlásit víc než asi 5 %; (3) kolo.
+
+PŘEDPOVĚDI, ZAPSANÉ PŘED PRVNÍM BĚHEM
+Přiznání: položky kola a řádky tabulky pro f57v jsem viděla (look_run.txt) a ručně jsem si proti regulárnímu
+výrazu vzorce prošla 24 slov, která jsou jen na kole: vyšlo mi 6 sedících (ofol, shkeal, sher, okeeod, okeely,
+ocfhor). Z tabulek na pracovní stránce jsem si taky spočítala, že hned za skupinou značek stojí zvláštní
+slovo 9krát z 21. Předpovědi v bodech 1a a 2d tedy nejsou slepé.
+
+Část 1
+ 1a. Slova, která jsou jen na kole, nejsou dál od vzorce než hapaxy knihy: podíl sedících do vzorce (čekám
+     6 z 24, 25 %) padne dovnitř 95% rozsahu stejně dlouhých hapaxů knihy u všech tří druhů textu. U hapaxů
+     odstavců čekám kolem 17 % (VLASTNOSTI: 83 % nesedí), u popisků víc.
+ 1b. Nápisy středu (7 slov jen tady) jsou řetězy běžných kusů (oto+dar+am, otar+daly, ar+kal+dy); slova
+     prstenců 1 a 3 jen tady (17) jsou krátké tvary, z nich asi třetina sedí, třetina jsou dvě slova vzorce
+     a třetina je divná (soeos, soefchees, defo, rkedam, pchchy, eeety). Čekám, že řez na samostatná slova
+     jich rozdělí míň než u hapaxů odstavců (tam dělí asi 43 % slov mimo vzorec).
+ 1c. Překvapení modelu glyfů: slova prstenců nahoře v rozsahu knihy, možná nad 90. percentilem; střed uvnitř.
+ 1d. Síla: 24 slov pozná vzorek ze samých slov bez stavby vždy, poloviční příměs ve víc než 80 % případů,
+     čtvrtinovou asi ve 40 %; slabý signál (prohozené sousední glyfy) při poloviční příměsi pod 50 %.
+ 1e. Slova kola jsou psaná písmem textu, ne abecedou řady: znaky řady v nich dělají zhruba tolik co v knize
+     (55 až 60 % glyfů) a znaky v, x, c a číslované uvnitř slov nestojí ani jednou.
+ 1f. Kontext: podíl slov, která jsou jen na své stránce, má kolo (24 z 60) vyšší než úsek odstavců a
+     podobný jako stránka popisků nebo kruhů.
+
+Část 2
+ 2a. Po místech: nerovné (střed 7 z 9 jen tady, čtvrtý prstenec 0 ze 7); čekám pod 1 % proti rozdání.
+ 2b. Po čtvrtinách uvnitř prstenců: nic nad náhodu.
+ 2c. Střídání podél prstence: počet úseků (runs) uvnitř rozsahu nuly; ani střídání, ani shluky.
+ 2d. Hned za skupinou značek: zvláštních slov o něco víc (9 z 21 proti 8 z 27 jinde), nad náhodu ne
+     (čekám 20 až 40 %).
+ 2e. Síla: 48 slov pozná přísné střídání a silnou vazbu na značky (80 % proti 20 %), mírnou ne.
+
+Část 3
+ Co čtení „otevřený tvar → zašifrovaný tvar“ předpovídá, kdyby kolo neslo příklady převodu:
+   - sousední slova tvoří dvojice běžné slovo knihy + slovo, které kniha nemá, častěji, než když se třídy
+     slov rozdají po prstenci znovu (víc smíšených dvojic, tedy víc úseků);
+   - obě slova takové dvojice jsou stejně dlouhá a mají stejné pořadí tříd znaků častěji než slova rozdaná;
+   - kostry ze znaků řady sedmnácti se v dvojici liší stálým posunem po řadě;
+   - skupina značek mezi dvěma slovy je klíč: slovo za ní je slovo před ní po záměně první značky za
+     druhou, nebo po posunu o vzdálenost obou značek v řadě.
+ 3a. Moje předpověď: nic z toho nad nulu nevyjde. Jediná dvojice se zjevným vztahem, okeeod a lkeeol, není
+     dvojice běžné + vzácné: okeeod je jen tady a lkeeol jinde dvakrát.
+ 3b. Značky jako klíč mezi slovem před a slovem za: nad nulu ne.
+ 3c. Síla: příklady převodu zasazené do poloviny dvojic test pozná ve většině běhů, do čtvrtiny zřídka.
+
+DOPLNĚK K ČÁSTI 2, ZAPSÁNO PO PRVNÍM BĚHU places.py A PŘED BĚHEM line_edges.py
+Nečekané: slovo hned PŘED skupinou značek je zvláštní 12krát z 21 (rozdání dá tolik nebo víc v 0,6 %), slovo
+hned ZA skupinou 9krát z 21 (25 %). Tuhle míru jsem měla mezi devíti předem, ale nic jsem od ní nečekala;
+je to tedy nález po prohlédnutí, jedna míra z devíti a dva konce.
+Čtení, které mě k tomu napadlo (moje, ne měření): úsek slov mezi dvěma skupinami značek se chová jako řádek
+knihy. V knize je poslední slovo řádku psané jednou dvakrát až třikrát častěji než slovo uvnitř a slité
+dvakrát častěji (VLASTNOSTI, A26, A27), a před prvním slovem řádku stojí znak navíc; značky by pak byly ten
+znak navíc, psaný zvlášť, protože kruh nemá levý okraj (čtení (b) ze spisu ZNACKY.md).
+Předpověď pro line_edges.py: v knize (ruka 1, odstavce, očištěný text) nesedí poslední slovo kusu psaní do
+vzorce o 10 až 15 procentních bodů častěji než ostatní slova a jednou je psané asi dvakrát častěji. Vzorek
+o velikosti kola (21 posledních slov a 27 ostatních) losovaný z knihy dá okraj v průměru kolem +0,10 až
++0,15; kolo má +0,43 (vzorec) a +0,39 (jen tady), takže čekám, že kolo vyjde v horních 5 % vzorků knihy:
+okraj na kole je silnější než okraj řádku v knize. Test sám okraj knihy při téhle velikosti pozná zřídka
+(čekám pod 30 % vzorků).
+
+PŘEDPOVĚĎ PRO endings_at_edges.py, ZAPSÁNO PŘED BĚHEM
+Všimla jsem si ve výpisu line_edges.py: slova hned před značkami končí šestkrát z 21 na -s (soeos, okees,
+soefchees, dydas, shes, aros), ostatní slova prstenců 1 a 3 dvakrát z 27 (sos, dkals). Jestli je úsek mezi
+značkami řádek knihy, má být koncové -s v odstavcích ruky 1 na konci kusu psaní častější než uvnitř. Čekám
+asi dvojnásobek; jistá si nejsem, o -s na konci řádku v dokumentech nic nestojí (stojí tam -m, -ly, -ry).
+Když v knize -s na konci řádku častější není, čtení „úsek je řádek“ tím ztrácí oporu, kterou by mít mělo.
+
+==========================================================================================================
+VÝSLEDKY (čísla opsaná z výpisů; u každého bodu stojí, ze kterého)
+==========================================================================================================
+
+KONTROLA MATERIÁLU (material_check_run.txt)
+- Moje čtení dává známých 24 / 11 / 25 (jen na kole / jinde nejvýš pětkrát / běžná), 65 slov: 30 v prvním
+  prstenci, 18 ve třetím, 7 ve čtvrtém, 9 ve středu, 1 vně.
+- Pravidla postavená znovu z tabulky řežou knihu na samostatná slova i do konce přesně jako sloupce tabulky
+  (0 rozdílů z 38 828 řádků); slov stojících samostatně 408, kusů bucket vrstvy 12.
+- Opatrný řez bez f57v ztratí jeden kus (koncové d) a 115 řádků knihy z 37 975 řeže jinak. Jednotlivé znaky
+  kola tedy opatrný řez celé knihy opravdu trochu ohýbaly; pro kolo samo se nemění nic (poslední sloupec
+  výpisu je stejný jako první).
+
+ČÁST 1: Z ČEHO JSOU SLOVA, KTERÁ JSOU JEN NA KOLE (structure_run.txt; první běh se 2 000 losy je
+structure_run_first.txt, čísla níž jsou z běhu se 4 000 losy)
+
+Slovo po slově, kniha jak je psána (oddíl 1 výpisu):
+- 24 slov jen na kole: 6 sedí do vzorce jako jedno slovo (ofol, shkeal, sher, okeeod, okeely, ocfhor), 10 je
+  řetízek slov stojících samostatně (ddal = d dal, dkals = d kal s, dydas = dy d as, aros = ar os, daro =
+  dar o, otodaram = ot odar am, oparairdly = opar air dl y, otardaly = otar daly, aralarar = aral ar ar,
+  arkaldy = ar kal dy), 1 je řetízek dvou jednotek knihy (dkedar = d kedar) a 7 není nic z toho: soeos,
+  soefchees, defo, rkedam, pchchy, eeety, deeodal.
+- Po místech: prstence 17 slov (4 sedí, 5 řetízek, 1 jednotky knihy, 7 nic; průměrně 5,0 glyfu), střed 7
+  slov (2 sedí, 5 řetízek, 0 nic; 7,3 glyfu). Předpověď 1b vyšla: střed jsou řetězy běžných kusů, prstence
+  krátké tvary.
+- 11 slov jinde nejvýš pětkrát: 4 sedí, 5 řetízek, 1 jednotky knihy, 1 nic (kedar). 25 běžných: 22 sedí.
+
+Znaky řady ve slovech (oddíl 2): slova kola mají 58,9 % glyfů z řady sedmnácti, slova jen na kole 61,0 %;
+odstavce knihy 55,3 %, popisky 66,6 %, kruhy 57,7 %. Znak, který kniha nepíše (v, x, c, číslované), není
+uvnitř žádného slova kola. Předpověď 1e vyšla: slova kola jsou psaná písmem textu, ne abecedou řady.
+
+Proti slovům psaným v knize jednou (oddíl 3 a souhrn 3b; vzorky stejného počtu a stejných délek):
+- Kolik sedí do vzorce: 6 z 24 (0,250). Hapaxy odstavců stejných délek mají medián 0,250 (2,5 % až 97,5 %:
+  0,125 až 0,417), popisky 0,167, kruhy 0,292, odstavce ruky 1 0,292. Kolo leží uprostřed. Předpověď 1a
+  vyšla. Tahle míra je ale slabá: poloviční příměs slov bez stavby pozná v 9 až 49 % případů.
+- Překvapení modelu sousedních glyfů (nejsilnější míra): kolo 3,390 bitu na krok; hapaxy odstavců 3,238
+  (3,005 až 3,507), popisků 3,454, kruhů 3,331, odstavců ruky 1 3,356. Stejně vysoko nebo výš leží 12,8 %
+  vzorků odstavců, 67,8 % popisků, 34,0 % kruhů, 39,6 % ruky 1. Ve všech dvanácti verzích (šest podob,
+  tvary jak jsou a sloučené) a proti všem čtyřem vzorkům je to 5 až 78 %; nejníž 5 % (samostatná slova,
+  sloučené, jen prstence, proti odstavcům). Kontrola: čtvrtinovou příměs slov s glyfy v náhodném pořadí ta
+  míra pozná v 91 až 95 % případů (text jak je psán), čtvrtinovou příměs slov se dvěma prohozenými sousedy
+  v 66 až 77 %, poloviční v 97 až 100 %; čerstvé vzorky hlásí ve 4 až 6 %. V řezaných podobách je jednotek
+  míň (9 až 18) a síla klesá na 61 až 92 % (náhodné pořadí, čtvrtina).
+  Předpověď 1c („prstence možná nad 90. percentilem“) nevyšla: prstence mají 3,507 a výš leží 26,6 %
+  vzorků odstavců. Předpověď 1d o síle nevyšla přesně ani jedním směrem: podíl sedících do vzorce je
+  slabší míra, než jsem čekala (poloviční příměs 9 až 49 % místo přes 80 %), model glyfů silnější
+  (čtvrtinová příměs 91 až 95 % místo asi 40 %).
+- Tvary, které nejsou ani slovo vzorce, ani řetízek (příčka D): celé kolo 7 z 24; stejně nebo víc má 7,9 %
+  vzorků odstavců, 10,9 % popisků, 19,0 % kruhů, 6,0 % ruky 1. Jen prstence 7 ze 17: 0,8 % / 2,8 % / 3,8 % /
+  0,3 %. V dalších podobách u prstenců: očištěný 1 / 2 / 3 / 0 %, opatrný řez 3 / 8 / 6 / 1 %, samostatná
+  slova 4 / 8 / 9 / 1 %, bucket 2 / 4 / 8 / 0 %; se sloučenými tvary v týchž podobách 2 až 12 %;
+  volný řez 20 / 42 / 26 / 30 % (volný řez rozdělí skoro cokoli). Síla téhle míry: poloviční příměs pozná
+  v 85 až 91 %, čtvrtinovou v 35 až 50 %.
+  Čtu to takhle: vzácná slova prstenců mají asi dvakrát víc tvarů, které se z knihy složit nedají, než
+  stejně dlouhé hapaxy knihy (41 % proti mediánu 18 %). Je to sedm slov, míru jsem zavedla sama, dělení na
+  prstence a střed jsem měla v předpovědi, strana je jedna. Slabé.
+- Střed: všech 7 slov je slovo vzorce nebo řetízek; tolik má 5,5 % vzorků odstavců, 5,2 % popisků, 3,2 %
+  kruhů. Na hraně.
+- „O jeden glyf od slova knihy“: kolo 15 z 24; tolik nebo míň má 6,9 % vzorků odstavců, 41,4 % popisků.
+  Nic; dlouhé nápisy středu sousedy nemají (2 ze 7).
+
+Kontext (oddíl 4): kolik různých slov nestojí nikde jinde, proti úsekům knihy o stejném počtu slov
+- Celé kolo 24 z 60 (40,0 %). Úseky odstavců: medián 14,8 %, stejně nebo víc 0,2 % z 536 úseků. Kruhy a
+  paprsky jiných stránek: medián 23,5 %, stejně nebo víc žádný z 38. Popisky: medián 40,0 %, stejně nebo
+  víc 52,9 % ze 17 úseků. Ve všech dvanácti verzích leží kolo uvnitř popisků (17,6 až 58,8 %), nad odstavci
+  (nejvýš 2,8 %) a nad kruhy nebo na jejich horním okraji (0 až 15,6 %).
+- Jen prstence (55 slov): 17 z 50 (34,0 %); odstavce 0,6 %, kruhy 8,9 %, popisky 66,7 %.
+- Jen střed a dairal (10 slov): 7 z 10; odstavce 0,1 %, kruhy 0,0 %, popisky 5,2 %. Po řezu na samostatná
+  slova a v bucket podobě zbydou středu 2 vlastní jednotky z 19 a ze 17 a je obyčejný (54,1 % a 71,8 %
+  proti popiskům): jeho slova jsou řetězy.
+  Předpověď 1f vyšla: kolo má vlastních slov jako popisky, víc než odstavce; proti kruhům jsem čekala
+  „podobně“, a kolo je nad nimi.
+  Meze: úseků popisků je jen 16 až 23, jdou za sebou přes stránky a jsou z několika málo oddílů.
+
+ČÁST 2: KDE NA KOLE ZVLÁŠTNÍ SLOVA STOJÍ (places_run.txt; obrázek kolo_vlastni_slova.jpg)
+Značení „kniha to slovo nemá“, text jak je psán: první prstenec 11 z 30, třetí 6 z 18, čtvrtý 0 ze 7,
+střed 7 z 9, vně 0 z 1.
+- Po místech nerovné: nerovnost tabulky 13,73, rozdání přes celé kolo dá průměrně 4,63, stejně nebo víc
+  0,9 %. Dělá to střed (7 z 9) a čtvrtý prstenec (0 ze 7). V podobě samostatných slov a bucket nerovnost
+  mizí (45,8 % a 26,7 %), protože slova středu jsou řetězy. Předpověď 2a vyšla.
+- Po čtvrtinách nic: 4 ze 14, 5 z 12, 4 z 15, 4 ze 14; nerovnost 0,82 proti 3,25, stejně nebo víc 88,7 %.
+  Předpověď 2b vyšla.
+- Střídání ani shluky: sousedních dvojic s různou třídou je 22, rozdání dá 22,88 (stejně nebo míň 51,2 %,
+  stejně nebo víc 72,8 %). Předpověď 2c vyšla.
+- Hned ZA skupinou značek: 9 z 21, jinde 8 z 27; rozdání dá 7,38, stejně nebo víc 25,0 %. Předpověď 2d
+  vyšla (čekala jsem 20 až 40 %).
+- Hned PŘED skupinou značek: 12 z 21, jinde 5 z 27; rozdání dá 7,40, stejně nebo víc 0,6 %. Nečekala jsem
+  to. Drží v obou prstencích (první 6 z 11 proti 5 z 19, třetí 6 z 10 proti 0 z 8; spočítáno z mapy ve
+  výpisu) a ve značeních: sloučené tvary 0,5 %, očištěný 0,5 %, samostatná slova 1,1 % a 1,0 %, bucket 2,3 %
+  a 2,9 %, opatrný řez 4,4 % a 4,6 %; volný řez nic (46,7 %; v něm zbývá v prstencích 6 vlastních slov).
+  Se značením „není jedno slovo vzorce“: 13 z 21 proti 5 z 27, rozdání dá 8,10, stejně nebo víc 0,3 %.
+  Se značením „příčka D“: 7 z 8 takových slov stojí před značkami (rozdání 3,50; 0,7 %).
+- Nad sebou ve dvou prstencích: 2, rozdání 1,11, 30,4 %. Nic, a test tu skoro nevidí (viz síla).
+- Síla (48 slov ve dvou prstencích): přísné střídání nebo jeden blok pozná vždy; když se 30 % zvláštních
+  slov přesune náhodně, střídání ve 24,9 % a blok v 52,7 % případů. Tah ke značkám s poměrem šancí 6
+  v 95,3 %, s poměrem 3 v 65,1 %. Tah do jedné čtvrtiny 83,2 % a 37,3 %. Nad sebou nejvýš 44,6 %.
+  Čerstvá rozdání hlásí ve 2,4 až 6,3 %. Předpověď 2e vyšla.
+
+DOPLNĚK: JE ÚSEK MEZI ZNAČKAMI ŘÁDEK KNIHY? (line_edges_run.txt, endings_at_edges_run.txt)
+- Kniha okraj řádku má (známá odpověď): poslední slovo kusu psaní nesedí do vzorce u ruky 1 ve 26,8 %,
+  slovo uvnitř v 17,1 % (všechny ruce 36,9 % proti 22,8 %); jednou je psané v 18,8 % proti 10,6 %.
+- Kolo: před značkami nesedí 13 z 21, první slovo úseku 2 z 12, uvnitř 3 z 15; okraj +0,434. Vzorky knihy
+  o velikosti kola mají okraj v mediánu +0,063 (ruka 1) a +0,111 (všechny ruce), 97,5 % vzorků pod +0,307
+  a +0,386; okraj jako kolo nebo větší má 0,2 % a 1,1 % vzorků. Pro „kniha to slovo nemá“: kolo +0,386,
+  kniha +0,042, stejně nebo víc 0,1 až 0,2 %. Předpověď vyšla: okraj kola je silnější než okraj řádku
+  knihy, a to víc, než jsem čekala (čekala jsem horních 5 %).
+- Test sám pozná okraj knihy při téhle velikosti v 15,0 až 28,1 % vzorků (čekala jsem pod 30 %); čerstvé
+  vzorky bez okraje hlásí ve 3,5 až 6,6 %.
+- Není to jen délka: slova před značkami mají 4,86 glyfu, ostatní 4,15 (rozdání 3,2 %). Uvnitř délek ale
+  okraj drží: do čtyř glyfů nesedí 4 z 10 před značkami a 1 z 18 jinde, od pěti glyfů 9 z 11 a 4 z 9;
+  rozdání jen mezi stejně dlouhými slovy dá 9,07 a 13 nebo víc v 0,9 % (pro „kniha nemá“ 7,89 a 1,0 %).
+- Koncovky čtení „úsek je řádek“ nepodpořily. Před značkami končí na -s 6 slov z 21, jinde 2 z 27 (rozdání
+  3,9 %, míra vybraná po prohlédnutí). V knize je u ruky 1 koncové -s na konci kusu psaní v 6,4 %, uvnitř
+  ve 4,7 % (1,36krát; čekala jsem dvojnásobek, nevyšlo). Známá odpověď -m vyšla: 8,5 % proti 1,7 % (5,15krát),
+  u rukou 2 a 3 17,7 % proti 0,6 %. Kolo má před značkami -m jednou z 21. Koncové -o se v knize konci řádku
+  vyhýbá (0,27krát), kolo ho má před značkami dvakrát (defo, daro) a jinde nikdy.
+  Závěr: slovo před značkami je zvláštní, ale jako konec řádku knihy se nechová; je to třikrát až čtyřikrát
+  silnější a nese to jiná koncovka.
+
+ČÁST 3: DVOJICE „OTEVŘENÝ TVAR → ZAŠIFROVANÝ TVAR“ (pairs_run.txt; pairs_run_first.txt je běh před tím,
+než jsem přidala směr přes značky, nulu uvnitř čtvrtiny a dvě míry „po prohlédnutí“)
+Dvojice: 31 slov vedle sebe (prstence 1, 3 a 4), 21 slov přes skupinu značek, 9 nad sebou (prstenec 1 nad 3).
+- Smíšených dvojic (jedno slovo kniha nemá, druhé má) není víc než po rozdání: vedle sebe 11 z 31 (rozdání
+  12,9; stejně nebo víc 83,2 %), přes značky 11 z 21 (10,0; 41,2 %), nad sebou 2 z 9 (4,1; 96,0 %). Stejně
+  ve všech značeních kromě volného řezu přes značky (8 z 21 proti 4,3; 1,5 %), kde zbylých pár vlastních
+  slov stojí u značek; to je nález z části 2, ne střídání.
+- Stálý vztah uvnitř dvojic není. Stejné pořadí tříd znaků má jediná dvojice, okal okal; u smíšených
+  žádná. Stejný počet glyfů vedle sebe 11 z 31 (rozdání 7,29; 8,1 %), u smíšených 3 ze 16 (3,49; 70,6 %).
+  Znaky řady ve stálém posunu: 0 dvojic ve všech třech druzích (rozdání 0,02 až 0,04). Nejčastější posun
+  mezi prvními znaky řady 5 (rozdání 6,78; 93,9 %).
+- Značky jako klíč mezi slovem před a slovem za (14 skupin o dvou a více glyfech): záměna první značky za
+  poslední slovo před značkami slovu za nimi nepřiblíží (součet −1, rozdání −0,39, 85,6 %), obráceně −2
+  (−0,56; 95,5 %), posun po řadě o vzdálenost značek −5 (−4,00; 74,0 %).
+- Síla: příklady zasazené do čtvrtiny dvojic vedle sebe (asi 7 dvojic) pozná míra „stejné třídy“ ve 100 %,
+  „o jeden glyf vedle“ v 92 %, stálý posun po řadě ve 100 % (4,6 dvojice). Klíč zasazený do čtvrtiny
+  skupin (3,4 skupiny) pozná záměna v 82 % a posun v 79 %, do poloviny ve 100 % a 98 %. Čerstvá rozdání
+  hlásí ve 2,8 až 6,2 %. Předpověď 3c („čtvrtinu zřídka“) nevyšla: test je silnější, než jsem čekala.
+- Co nad nulu vyšlo, a předpověď 3a tím neplatí celá: slova přes skupinu značek jsou si v glyfech
+  podobnější než slova rozdaná. Součet podob 5,54 proti 3,84 (2,9 %); proti slovům rozdaným jen uvnitř
+  čtvrtiny 4,10 (4,5 %). U dvanácti smíšených dvojic 3,54 proti 1,71 (0,5 %; uvnitř čtvrtiny 1,88 a 0,9 %).
+  Nesou to: okeeod | lkeeol 0,67, okal | shkeal 0,60, saiin | saly, okees | soefchees, dal | daiin, daro |
+  daiin po 0,50, soeos | okees 0,40, soefchees | sos 0,38. U slov hned vedle sebe to proti čtvrtinám není
+  (7,09 proti 6,74; 35,1 %). Je to jedna míra z osmi ve třech druzích dvojic a dvou výběrech; slabé.
+- Směr přes značky (přidáno po části 2): slovo mimo vzorec před značkami a slovo vzorce za nimi 8krát z 21,
+  obráceně 3krát; rozdání dá 5,2 a 8 nebo víc v 7,6 %. „Kniha nemá“ před a „má“ za: 7 proti 4 (17,6 %).
+  Stejným směrem, nad nulu ne.
+- Po prohlédnutí výpisu, proto bez váhy testu: osamělý znak, který kniha nepíše, stojí třikrát ze čtyř
+  mezi dvěma slovy se stejnými prvními dvěma glyfy: saiin v saly (spoj prvního prstence), daro v daiin
+  (spoj třetího), dal 172 daiin; čtvrtý je eeety x deeodal. Rozdání dá 0,18 a tři nebo víc ani jednou
+  z 5 000. Přes všech 21 skupin začínají stejně 4 dvojice (ještě soefchees | sos), rozdání 0,97 (0,8 %).
+  Míru jsem zvolila až podle toho, co jsem viděla, takže ta čísla říkají jen, že to není běžné.
+
+CO TESTY NEVIDÍ A NA ČEM TO CELÉ STOJÍ
+- Jeden list, 65 slov, 24 vlastních. Každé číslo výš je z desítek položek.
+- Kolo čtu naším čtením. Co je slovo a co značka, je čtení (vs, ar, yf, vo jako značky; saly, dydas, saiin
+  jako jedno slovo); s jiným dělením by se čísla o „před značkami“ pohnula.
+- „Slovo bez stavby“ v kontrole je slovo knihy s glyfy v jiném pořadí. Otevřený text psaný týmž písmem,
+  který by dodržoval tatáž pravidla sousedních glyfů, by test od šifrovaného nerozeznal. Test říká jen, že
+  vlastní slova kola nejsou z jiného písma ani z jiného pořadí znaků než vzácná slova knihy.
+- Vzorec slova je model projektu; „dál od vzorce“ je vždy vzhledem k němu.
+- Převod, který slovo změní k nepoznání (jiná délka, jiné třídy, žádný společný glyf), míry části 3 nevidí.
+- U nálezu „před značkami“ a u podobnosti přes značky jsem měla míru předem, ale ne předpověď; jsou to
+  nejmenší čísla z devíti a ze čtyřiceti osmi měr. Bez nezávislé recenze.
+- Do repozitáře jsem nic nepsala. Všechno je v téhle složce.
+
+SOUBORY
+material.py (sdílený materiál), material_check.py + material_check_run.txt, look.py + look_run.txt,
+structure.py + structure_run.txt (+ structure_run_first.txt), places.py + places_run.txt (+
+places_run_first.txt, stejný), line_edges.py + line_edges_run.txt (+ line_edges_run_first.txt, bez oddílu
+o délce), endings_at_edges.py + endings_at_edges_run.txt, pairs.py + pairs_run.txt (+ pairs_run_first.txt),
+figure.py + figure_run.txt + kolo_vlastni_slova.jpg.
+line_edges_check.txt je druhý běh line_edges.py po úklidu importů; je do znaku stejný jako line_edges_run.txt.
+Soubory *_err.txt jsou chybové výstupy běhů (prázdné, nebo jen s návratovým kódem), *_time.txt časy běhů:
+structure 46 s, places 37 s, pairs 21 až 25 s, line_edges 4 s; vše jedním procesem.

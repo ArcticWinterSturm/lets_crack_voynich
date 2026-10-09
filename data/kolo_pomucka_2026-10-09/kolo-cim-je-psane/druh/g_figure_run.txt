@@ -1,0 +1,17 @@
+wheel: pairs -2.636, elsewhere 0.631
+ring 1: pairs -2.821, elsewhere 0.633
+ring 3: pairs -2.375, elsewhere 0.667
+ring 4: pairs -2.172, elsewhere 1.000
+centre: pairs -2.863, elsewhere 0.222
+written /tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack4/druh/kolo_slovo_neslovo.png
+written wheel: told L4; R4 -0.075 out, C4 -0.146, L1 -0.708 out, P3 -1.058 out, P2 -1.519 out, P1 -1.529 out
+written ring 1: told R4; C4 -0.554 out, L4 -0.602, P1 -1.052 out, L1 -1.069, P3 -1.343 out, P2 -1.378 out
+written ring 3: told C4; R4 -0.474, L4 -0.534, P3 -0.641 out, P1 -1.055 out, P2 -1.179 out, L1 -1.478
+written ring 4: told C4; P3 -0.721, P2 -0.734, R4 -1.489, L4 -1.625, P1 -2.198 out, L1 -4.092
+written centre: told L1; L4 -0.311, R4 -3.141 out, C4 -3.761 out, P3 -5.793 out, P2 -7.906 out, P1 -8.149 out
+bucket wheel: told L4; C4 -0.209, L1 -0.295 out, R4 -0.323, P3 -1.262 out, P2 -1.425 out, P1 -1.437 out
+bucket ring 1: told R4; L1 -0.011 out, L4 -0.185, C4 -0.435 out, P1 -1.045 out, P2 -1.344 out, P3 -1.384 out
+bucket ring 3: told C4; L4 -0.203, R4 -0.442, P3 -0.564, L1 -0.871 out, P2 -0.994 out, P1 -1.108 out
+bucket ring 4: told C4; L4 -0.540, R4 -1.278 out, P3 -1.572 out, P2 -1.649 out, L1 -1.682 out, P1 -1.898 out
+bucket centre: told L4; L1 -0.384, C4 -0.853, R4 -1.118 out, P3 -2.379 out, P2 -2.654 out, P1 -3.017 out
+written /tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack4/druh/kolo_druh.png

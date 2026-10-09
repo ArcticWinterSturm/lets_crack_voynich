@@ -1,0 +1,153 @@
+the words of the wheel by place, runs between marks (| ends a run)
+  ring 1   30 words in 11 runs: saly soeos | okees | soefchees | sos okey defo | rkedam | ofol sar ddal yty | daiir otey dshdy dkals oty pchchy | opaiin dal karody | okeey daram qokar okal okal | shkeal dydas | sher saiin
+  ring 3   18 words in 10 runs: daiin otey ofchey shes | okeeod | lkeeol dkedar | aros | chedaiin | eeety | deeodal | tchor | kedar dal | daiin aiin otal daro
+  ring 4    7 words in  3 runs: aiin | ar | dar teodar otodal sheky oteeody
+  centre    9 words in  8 runs: otodaram | oparairdly | olkeedal | otardaly | aralarar | okeely | ocfhor okear | arkaldy
+  outside   1 words in  1 runs: dairal
+  wheel    65 words, 60 different
+
+the units of the wheel in every form
+
+  written
+    wheel    65 units, in the pattern  37: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dydas sher saiin daiin otey ofchey shes okeeod lkeeol dkedar aros chedaiin eeety deeodal tchor kedar dal daiin aiin otal daro aiin ar dar teodar otodal sheky oteeody otodaram oparairdly olkeedal otardaly aralarar okeely ocfhor okear arkaldy dairal
+    ring 1   30 units, in the pattern  20: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dydas sher saiin
+    ring 3   18 units, in the pattern  10: daiin otey ofchey shes okeeod lkeeol dkedar aros chedaiin eeety deeodal tchor kedar dal daiin aiin otal daro
+    ring 4    7 units, in the pattern   4: aiin ar dar teodar otodal sheky oteeody
+    centre    9 units, in the pattern   3: otodaram oparairdly olkeedal otardaly aralarar okeely ocfhor okear arkaldy
+    outside   1 units, in the pattern   0: dairal
+
+  careful
+    wheel    81 units, in the pattern  64: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy das sher saiin daiin otey ofchey shes okeeod l keeol dkedar ar os ched aiin eeety deeodal tchor kedar dal daiin aiin otal dar o aiin ar dar teo dar oto dal sheky oteeody otodar am oparairdly ol keedal otar daly aral ar ar okeely ocfhor okear ar kaldy dair al
+    ring 1   33 units, in the pattern  26: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy das sher saiin
+    ring 3   22 units, in the pattern  18: daiin otey ofchey shes okeeod l keeol dkedar ar os ched aiin eeety deeodal tchor kedar dal daiin aiin otal dar o
+    ring 4    9 units, in the pattern   8: aiin ar dar teo dar oto dal sheky oteeody
+    centre   15 units, in the pattern  10: otodar am oparairdly ol keedal otar daly aral ar ar okeely ocfhor okear ar kaldy
+    outside   2 units, in the pattern   2: dair al
+
+  loose
+    wheel    86 units, in the pattern  79: saly s oeos okees soefchees sos okey de fo rkedam ofol sar d dal yty daiir otey dshdy dkal s oty p chchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy das sher saiin daiin otey ofchey shes okeeod l keeol dked ar ar os che daiin eee ty deeod al tchor ke dar dal daiin aiin otal dar o aiin ar dar teod ar otod al she ky oteeody otodaram oparairdly olkeedal otar daly aralarar okeely ocfhor okear arkaldy dair al
+    ring 1   38 units, in the pattern  36: saly s oeos okees soefchees sos okey de fo rkedam ofol sar d dal yty daiir otey dshdy dkal s oty p chchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy das sher saiin
+    ring 3   26 units, in the pattern  26: daiin otey ofchey shes okeeod l keeol dked ar ar os che daiin eee ty deeod al tchor ke dar dal daiin aiin otal dar o
+    ring 4   10 units, in the pattern  10: aiin ar dar teod ar otod al she ky oteeody
+    centre   10 units, in the pattern   5: otodaram oparairdly olkeedal otar daly aralarar okeely ocfhor okear arkaldy
+    outside   2 units, in the pattern   2: dair al
+
+  standing
+    wheel    88 units, in the pattern  73: saly soeos okees soefchees sos okey defo rkedam ofol sar d dal yty daiir otey dshdy d kal s oty pchchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy d as sher saiin daiin otey ofchey shes okeeod l keeol dkedar ar os chedaiin eeety deeodal tchor kedar dal daiin aiin otal dar o aiin ar dar teo dar ot odal sheky oteeody ot odar am opar air dl y olkeedal otar daly aral ar ar okeely ocfhor okear ar kal dy dair al
+    ring 1   37 units, in the pattern  32: saly soeos okees soefchees sos okey defo rkedam ofol sar d dal yty daiir otey dshdy d kal s oty pchchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy d as sher saiin
+    ring 3   21 units, in the pattern  16: daiin otey ofchey shes okeeod l keeol dkedar ar os chedaiin eeety deeodal tchor kedar dal daiin aiin otal dar o
+    ring 4    9 units, in the pattern   7: aiin ar dar teo dar ot odal sheky oteeody
+    centre   19 units, in the pattern  16: ot odar am opar air dl y olkeedal otar daly aral ar ar okeely ocfhor okear ar kal dy
+    outside   2 units, in the pattern   2: dair al
+
+  bucket
+    wheel    80 units, in the pattern  60: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkal soty pchchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy das sher saiin daiin otey ofchey shes okeeod lkeeol dkedar ar os chedaiin eeety deeodal tchor kedar dal daiin aiin otal daro aiin ar dar teo dar ot odal sheky oteeody ot odar am opar air dly olkeedal otar daly aral ar ar okeely ocfhor okear ar kal dy dairal
+    ring 1   33 units, in the pattern  26: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkal soty pchchy opaiin dal kar ody okeey dar am qokar okal okal shkeal dy das sher saiin
+    ring 3   19 units, in the pattern  12: daiin otey ofchey shes okeeod lkeeol dkedar ar os chedaiin eeety deeodal tchor kedar dal daiin aiin otal daro
+    ring 4    9 units, in the pattern   7: aiin ar dar teo dar ot odal sheky oteeody
+    centre   18 units, in the pattern  15: ot odar am opar air dly olkeedal otar daly aral ar ar okeely ocfhor okear ar kal dy
+    outside   1 units, in the pattern   0: dairal
+
+control: the rules learned without f57v on the 38540 readable rows of the table outside f57v, against the stored columns
+  careful   rows that come out other than stored: 119 of 38540
+      f1r.7 oydar: stored 'oy d ar', here 'oydar'
+      f1r.17 dydyd: stored 'dydy d', here 'dydyd'
+      f1r.18 ckhyds: stored 'ckhy d s', here 'ckhyds'
+      f2r.8 kydain: stored 'ky d ain', here 'kydain'
+      f3r.9 vor: stored 'v o r', here 'vor'
+      f4v.1 dlod: stored 'dl o d', here 'dlod'
+      f7r.2 dold: stored 'dol d', here 'dold'
+      f7r.3 chald: stored 'chal d', here 'chald'
+      f8r.4 shesed: stored 'shese d', here 'shesed'
+      f8r.15 ctodaiin: stored 'cto d aiin', here 'ctodaiin'
+      f8v.1 opydaiin: stored 'opy d aiin', here 'opydaiin'
+      f9r.6 shydal: stored 'shy d al', here 'shydal'
+  loose     rows that come out other than stored: 0 of 38540
+  standing  rows that come out other than stored: 0 of 38540
+  bucket    pieces of writing that come out other than stored: 0 of 6052
+  pieces of the layer bucket (12): al d l o ol qo r s sal sol sor y
+  words standing alone 10 times and more: 408
+
+null: the words of the wheel cut by the rules learned with f57v and without it
+  written   65 units without f57v, 65 with it; the same: True
+  careful   81 units without f57v, 81 with it; the same: True
+  loose     86 units without f57v, 86 with it; the same: True
+  standing  88 units without f57v, 88 with it; the same: True
+  bucket    80 units without f57v, 80 with it; the same: True
+  pieces the same: True; words standing alone the same: True; pieces of the careful cut the same: False
+    piece of the careful cut only with f57v: tail d; glued / apart with f57v 89 / 9, without it 89 / 4 (taken from 5% apart)
+
+every written word of the wheel: in the pattern, and how often it stands elsewhere in the book as written (all loci / paragraphs / labels / circles and rays)
+  ring 1
+    saly        pattern       4     2     1     1
+    soeos       -             0     0     0     0
+    okees       pattern      18     9     1     8
+    soefchees   -             0     0     0     0
+    sos         pattern       4     3     0     1
+    okey        pattern      64    55     1     8
+    defo        -             0     0     0     0
+    rkedam      -             0     0     0     0
+    ofol        pattern       0     0     0     0
+    sar         pattern      80    69     1    10
+    ddal        -             0     0     0     0
+    yty         pattern      22    20     1     1
+    daiir       pattern      24    17     0     7
+    otey        pattern      58    43     1    14
+    dshdy       pattern       3     3     0     0
+    dkals       -             0     0     0     0
+    oty         pattern     117   103     3    11
+    pchchy      -             0     0     0     0
+    opaiin      pattern      15     9     2     4
+    dal         pattern     240   214     4    22
+    karody      -             1     1     0     0
+    okeey       pattern     183   159     6    18
+    daram       -             8     7     0     1
+    qokar       pattern     158   157     0     1
+    okal        pattern     154   134     7    13
+    okal        pattern     154   134     7    13
+    shkeal      pattern       0     0     0     0
+    dydas       -             0     0     0     0
+    sher        pattern       0     0     0     0
+    saiin       pattern     127   122     1     4
+  ring 3
+    daiin       pattern     847   817     5    25
+    otey        pattern      58    43     1    14
+    ofchey      pattern       3     3     0     0
+    shes        pattern      13     5     0     8
+    okeeod      pattern       0     0     0     0
+    lkeeol      -             2     2     0     0
+    dkedar      -             0     0     0     0
+    aros        -             0     0     0     0
+    chedaiin    -            38    33     0     5
+    eeety       -             0     0     0     0
+    deeodal     -             0     0     0     0
+    tchor       pattern      21    21     0     0
+    kedar       -             3     3     0     0
+    dal         pattern     240   214     4    22
+    daiin       pattern     847   817     5    25
+    aiin        pattern     501   459     0    42
+    otal        pattern     136   125     7     4
+    daro        -             0     0     0     0
+  ring 4
+    aiin        pattern     501   459     0    42
+    ar          pattern     401   331     8    62
+    dar         pattern     322   286     5    31
+    teodar      -             2     2     0     0
+    otodal      -             2     1     0     1
+    sheky       -            33    31     0     2
+    oteeody     pattern      12     7     0     5
+  centre
+    otodaram    -             0     0     0     0
+    oparairdly  -             0     0     0     0
+    olkeedal    -             1     0     1     0
+    otardaly    -             0     0     0     0
+    aralarar    -             0     0     0     0
+    okeely      pattern       0     0     0     0
+    ocfhor      pattern       0     0     0     0
+    okear       pattern       8     6     1     1
+    arkaldy     -             0     0     0     0
+  outside
+    dairal      -             4     3     0     1
+
+  different words 60: only on the wheel 24, elsewhere 1 to 5 times 11, more often 25
+  written words 65: stand elsewhere 41, in the pattern 37

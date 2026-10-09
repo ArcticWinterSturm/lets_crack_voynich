@@ -1,0 +1,873 @@
+
+
+=== form written ===
+rows of a place: inside 1 6761, first 1 1824, last 1 1824, inside 23 17442, first 23 2566, last 23 2566
+
+--- size 65 written words (the wheel), form written ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 100% / 94% / 100%; shape 98% / 93% / 100%; vocabulary 74% / 74% / 56%; glyph pairs 98% / 99% / 100%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 96% / 98% / 98%; shape 93% / 98% / 98%; vocabulary 88% / 76% / 36%; glyph pairs 60% / 92% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 94% P2 3% P3 2% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 100% R4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 84% R4 14% L1 2%
+    reference, pieces of L1 told: all last 64% first 36%; shape last 83% first 17%
+    reference, pieces of L4 told: all last 74% first 24% inside 2%; shape last 78% first 16% inside 6%
+    reference, pieces of C4 told: all inside 65% last 30% first 4%; shape inside 66% last 32% first 1%
+    reference, pieces of R4 told: all first 44% last 40% inside 15%; shape last 40% inside 38% first 21%
+    null, pieces with the glyphs shuffled inside the words told: all last 90% first 10%; shape last 93% first 7%; vocabulary first 100%; glyph pairs last 52% first 46% inside 2%
+    THE WHEEL, reader all        : last, lead 0.561 bits a unit, mixed pieces reach it in 4% (mixed told inside 63% first 20% last 18%); ahead of inside by 1.110 (true inside this far 0.0%, true last this near 49.0%); ahead of first by 0.561 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader shape      : last, lead 0.473 bits a unit, mixed pieces reach it in 6% (mixed told inside 74% first 16% last 10%); ahead of inside by 0.606 (true inside this far 0.0%, true last this near 13.5%); ahead of first by 0.473 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader vocabulary : last, lead 0.088 bits a unit, mixed pieces reach it in 30% (mixed told last 45% inside 29% first 26%); ahead of inside by 0.504 (true inside this far 0.0%, true last this near 91.5%); ahead of first by 0.088 (true first this far 10.0%, true last this near 41.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.666 bits a unit, mixed pieces reach it in 0% (mixed told inside 68% last 18% first 14%); ahead of inside by 0.666 (true inside this far 0.0%, true last this near 26.0%); ahead of first by 1.356 (true first this far 0.0%, true last this near 9.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 84% / 96% / 100%; shape 77% / 96% / 100%; vocabulary 74% / 62% / 74%; glyph pairs 78% / 100% / 98%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 99% / 98% / 98%; shape 96% / 98% / 99%; vocabulary 84% / 66% / 59%; glyph pairs 98% / 100% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 52% P3 46% P1 2% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 54% P2 36% R4 6% P1 4% C4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 44% P2 29% L4 16% P1 5% C4 4% R4 2% L1 1%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 94% inside 6%; shape last 87% inside 13%
+    reference, pieces of C4 told: all inside 70% last 30%; shape inside 80% last 20%
+    reference, pieces of R4 told: all last 56% first 24% inside 20%; shape inside 56% last 44%
+    null, pieces with the glyphs shuffled inside the words told: all last 97% first 3%; shape last 100%; vocabulary first 100%; glyph pairs last 67% inside 20% first 13%
+    THE WHEEL, reader all        : last, lead 0.567 bits a unit, mixed pieces reach it in 7% (mixed told inside 48% last 33% first 18%); ahead of inside by 1.079 (true inside this far 0.0%, true last this near 26.5%); ahead of first by 0.567 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader shape      : last, lead 0.405 bits a unit, mixed pieces reach it in 17% (mixed told inside 65% last 22% first 12%); ahead of inside by 0.405 (true inside this far 0.0%, true last this near 4.5%); ahead of first by 0.527 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader vocabulary : last, lead 0.040 bits a unit, mixed pieces reach it in 53% (mixed told last 56% inside 23% first 22%); ahead of inside by 0.674 (true inside this far 0.0%, true last this near 93.5%); ahead of first by 0.040 (true first this far 13.5%, true last this near 37.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.201 bits a unit, mixed pieces reach it in 52% (mixed told inside 46% last 40% first 15%); ahead of inside by 0.201 (true inside this far 1.0%, true last this near 0.0%); ahead of first by 1.240 (true first this far 0.0%, true last this near 0.0%)
+
+--- size 30 written words (the ring 1), form written ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 95% / 95% / 98%; shape 91% / 95% / 98%; vocabulary 80% / 74% / 42%; glyph pairs 94% / 99% / 97%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 92% / 92% / 92%; shape 88% / 91% / 92%; vocabulary 84% / 74% / 36%; glyph pairs 56% / 91% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 91% P2 4% P3 2% C4 2% R4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 92% R4 8% P3 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 84% L1 7% R4 7% L4 2% C4 1%
+    reference, pieces of L1 told: all last 66% first 34%; shape last 74% first 26%
+    reference, pieces of L4 told: all last 74% first 22% inside 3%; shape last 73% first 22% inside 6%
+    reference, pieces of C4 told: all inside 52% last 34% first 14%; shape inside 50% last 36% first 14%
+    reference, pieces of R4 told: all first 48% last 36% inside 17%; shape last 35% inside 34% first 32%
+    null, pieces with the glyphs shuffled inside the words told: all last 87% first 13%; shape last 94% first 6%; vocabulary first 99% last 1%; glyph pairs last 50% first 48% inside 2%
+    THE RING 1, reader all        : last, lead 0.371 bits a unit, mixed pieces reach it in 36% (mixed told inside 56% first 24% last 20%); ahead of inside by 0.872 (true inside this far 0.0%, true last this near 33.5%); ahead of first by 0.371 (true first this far 0.0%, true last this near 1.0%)
+    THE RING 1, reader shape      : last, lead 0.152 bits a unit, mixed pieces reach it in 66% (mixed told inside 64% last 18% first 18%); ahead of inside by 0.434 (true inside this far 0.0%, true last this near 13.0%); ahead of first by 0.152 (true first this far 0.0%, true last this near 0.5%)
+    THE RING 1, reader vocabulary : last, lead 0.219 bits a unit, mixed pieces reach it in 11% (mixed told inside 40% last 32% first 27%); ahead of inside by 0.438 (true inside this far 0.0%, true last this near 82.5%); ahead of first by 0.219 (true first this far 3.5%, true last this near 77.5%)
+    THE RING 1, reader glyph pairs: last, lead 0.635 bits a unit, mixed pieces reach it in 6% (mixed told inside 62% last 22% first 16%); ahead of inside by 0.635 (true inside this far 0.0%, true last this near 31.0%); ahead of first by 0.928 (true first this far 0.0%, true last this near 8.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 84% / 92% / 100%; shape 82% / 88% / 100%; vocabulary 73% / 63% / 60%; glyph pairs 79% / 100% / 86%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 96% / 96% / 98%; shape 96% / 96% / 98%; vocabulary 80% / 62% / 39%; glyph pairs 98% / 98% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 50% P3 47% C4 2% P1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 57% P2 32% L1 6% P1 2% C4 2% R4 1%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 42% P2 20% L4 18% P1 9% C4 5% L1 3% R4 2%
+    reference, pieces of L1 told: all last 100%; shape last 98% first 2%
+    reference, pieces of L4 told: all last 88% inside 8% first 4%; shape last 87% inside 12% first 1%
+    reference, pieces of C4 told: all inside 66% last 30% first 3%; shape inside 72% last 28%
+    reference, pieces of R4 told: all last 66% inside 20% first 14%; shape last 54% inside 46%
+    null, pieces with the glyphs shuffled inside the words told: all last 94% first 6%; shape last 97% inside 2% first 1%; vocabulary first 100%; glyph pairs last 61% inside 22% first 17%
+    THE RING 1, reader all        : last, lead 0.131 bits a unit, mixed pieces reach it in 74% (mixed told last 36% inside 34% first 30%); ahead of inside by 1.161 (true inside this far 0.5%, true last this near 28.0%); ahead of first by 0.131 (true first this far 0.5%, true last this near 0.0%)
+    THE RING 1, reader shape      : first, lead 0.016 bits a unit, mixed pieces reach it in 96% (mixed told inside 48% last 28% first 24%); ahead of inside by 0.603 (true inside this far 0.0%, true first this near 8.0%); ahead of last by 0.016 (true last this far 0.0%, true first this near 1.0%)
+    THE RING 1, reader vocabulary : last, lead 0.147 bits a unit, mixed pieces reach it in 15% (mixed told first 40% last 36% inside 24%); ahead of inside by 0.574 (true inside this far 0.5%, true last this near 76.5%); ahead of first by 0.147 (true first this far 3.0%, true last this near 72.0%)
+    THE RING 1, reader glyph pairs: last, lead 0.323 bits a unit, mixed pieces reach it in 42% (mixed told last 39% inside 37% first 24%); ahead of inside by 0.323 (true inside this far 1.5%, true last this near 2.5%); ahead of first by 0.872 (true first this far 0.0%, true last this near 0.0%)
+
+--- size 18 written words (the ring 3), form written ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 88% / 90% / 95%; shape 86% / 92% / 91%; vocabulary 67% / 65% / 41%; glyph pairs 88% / 94% / 92%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 88% / 91% / 90%; shape 86% / 90% / 92%; vocabulary 76% / 68% / 30%; glyph pairs 52% / 82% / 99%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 88% P2 4% C4 3% P3 3% R4 2%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 85% R4 8% L1 3% P3 2% C4 1% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 82% L1 6% R4 6% L4 2% P3 2% C4 0% P2 0%
+    reference, pieces of L1 told: all last 63% first 37%; shape last 70% first 30%
+    reference, pieces of L4 told: all last 70% first 26% inside 5%; shape last 68% first 24% inside 7%
+    reference, pieces of C4 told: all inside 50% last 35% first 15%; shape inside 45% last 38% first 17%
+    reference, pieces of R4 told: all first 40% last 38% inside 21%; shape last 36% inside 34% first 30%
+    null, pieces with the glyphs shuffled inside the words told: all last 78% first 22%; shape last 81% first 17% inside 2%; vocabulary first 99% last 1%; glyph pairs last 48% first 46% inside 7%
+    THE RING 3, reader all        : last, lead 0.298 bits a unit, mixed pieces reach it in 54% (mixed told inside 42% first 29% last 28%); ahead of inside by 0.575 (true inside this far 1.0%, true last this near 20.0%); ahead of first by 0.298 (true first this far 0.0%, true last this near 4.0%)
+    THE RING 3, reader shape      : last, lead 0.136 bits a unit, mixed pieces reach it in 67% (mixed told inside 50% last 26% first 24%); ahead of inside by 0.136 (true inside this far 5.5%, true last this near 11.0%); ahead of first by 0.284 (true first this far 0.0%, true last this near 4.5%)
+    THE RING 3, reader vocabulary : last, lead 0.014 bits a unit, mixed pieces reach it in 90% (mixed told inside 36% first 33% last 31%); ahead of inside by 0.439 (true inside this far 1.0%, true last this near 84.0%); ahead of first by 0.014 (true first this far 31.5%, true last this near 32.0%)
+    THE RING 3, reader glyph pairs: inside, lead 0.116 bits a unit, mixed pieces reach it in 78% (mixed told inside 57% last 22% first 20%); ahead of first by 0.946 (true first this far 0.5%, true inside this near 45.0%); ahead of last by 0.116 (true last this far 4.0%, true inside this near 9.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 76% / 86% / 98%; shape 74% / 82% / 95%; vocabulary 66% / 62% / 50%; glyph pairs 68% / 98% / 78%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 92% / 94% / 96%; shape 92% / 96% / 97%; vocabulary 74% / 58% / 42%; glyph pairs 96% / 98% / 98%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 54% P3 38% C4 5% P1 2% R4 1% L4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 50% P2 29% P1 8% L1 7% R4 3% C4 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 38% P2 22% L4 18% P1 8% C4 8% R4 5% L1 3%
+    reference, pieces of L1 told: all last 91% first 8% inside 1%; shape last 91% first 9%
+    reference, pieces of L4 told: all last 86% first 8% inside 6%; shape last 82% inside 14% first 4%
+    reference, pieces of C4 told: all inside 59% last 34% first 7%; shape inside 72% last 28% first 0%
+    reference, pieces of R4 told: all last 57% inside 27% first 16%; shape last 52% inside 41% first 8%
+    null, pieces with the glyphs shuffled inside the words told: all last 89% first 11%; shape last 96% first 3% inside 1%; vocabulary first 100%; glyph pairs last 60% first 20% inside 20%
+    THE RING 3, reader all        : first, lead 0.064 bits a unit, mixed pieces reach it in 90% (mixed told inside 39% last 38% first 24%); ahead of inside by 0.219 (true inside this far 2.5%, true first this near 8.0%); ahead of last by 0.064 (true last this far 0.0%, true first this near 1.5%)
+    THE RING 3, reader shape      : inside, lead 0.383 bits a unit, mixed pieces reach it in 52% (mixed told inside 46% last 34% first 20%); ahead of first by 0.383 (true first this far 3.5%, true inside this near 5.0%); ahead of last by 0.421 (true last this far 0.0%, true inside this near 16.0%)
+    THE RING 3, reader vocabulary : first, lead 0.026 bits a unit, mixed pieces reach it in 86% (mixed told first 39% inside 36% last 26%); ahead of inside by 0.602 (true inside this far 3.0%, true first this near 62.5%); ahead of last by 0.026 (true last this far 32.0%, true first this near 45.0%)
+    THE RING 3, reader glyph pairs: inside, lead 0.500 bits a unit, mixed pieces reach it in 36% (mixed told last 40% inside 38% first 22%); ahead of first by 0.500 (true first this far 0.5%, true inside this near 4.5%); ahead of last by 0.578 (true last this far 0.0%, true inside this near 17.0%)
+
+--- size 7 written words (the ring 4), form written ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 72% / 76% / 88%; shape 74% / 78% / 86%; vocabulary 60% / 55% / 28%; glyph pairs 78% / 82% / 84%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 78% / 80% / 77%; shape 69% / 78% / 80%; vocabulary 70% / 57% / 25%; glyph pairs 48% / 72% / 93%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 82% P2 5% C4 4% P3 4% R4 3% L4 2% L1 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 78% L1 8% P3 6% R4 5% C4 2% P2 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 74% L1 13% R4 6% C4 4% P2 2% P3 2% L4 0%
+    reference, pieces of L1 told: all last 62% first 37% inside 1%; shape last 65% first 32% inside 2%
+    reference, pieces of L4 told: all last 60% first 33% inside 7%; shape last 60% first 28% inside 12%
+    reference, pieces of C4 told: all inside 42% last 29% first 29%; shape inside 40% last 36% first 24%
+    reference, pieces of R4 told: all last 38% first 38% inside 25%; shape last 38% first 36% inside 26%
+    null, pieces with the glyphs shuffled inside the words told: all last 72% first 28%; shape last 76% first 20% inside 4%; vocabulary first 98% last 2%; glyph pairs last 48% first 42% inside 10%
+    THE RING 4, reader all        : last, lead 0.405 bits a unit, mixed pieces reach it in 64% (mixed told inside 46% first 33% last 21%); ahead of inside by 0.405 (true inside this far 9.5%, true last this near 20.5%); ahead of first by 1.070 (true first this far 1.5%, true last this near 24.0%)
+    THE RING 4, reader shape      : last, lead 0.867 bits a unit, mixed pieces reach it in 14% (mixed told inside 44% first 36% last 21%); ahead of inside by 0.867 (true inside this far 3.5%, true last this near 40.0%); ahead of first by 1.001 (true first this far 0.5%, true last this near 22.0%)
+    THE RING 4, reader vocabulary : inside, lead 0.462 bits a unit, mixed pieces reach it in 13% (mixed told inside 46% first 38% last 16%); ahead of first by 0.531 (true first this far 11.0%, true inside this near 61.0%); ahead of last by 0.462 (true last this far 6.0%, true inside this near 84.0%)
+    THE RING 4, reader glyph pairs: inside, lead 0.006 bits a unit, mixed pieces reach it in 100% (mixed told inside 48% first 31% last 20%); ahead of first by 1.022 (true first this far 1.5%, true inside this near 57.5%); ahead of last by 0.006 (true last this far 14.0%, true inside this near 13.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 68% / 74% / 85%; shape 63% / 74% / 87%; vocabulary 62% / 56% / 31%; glyph pairs 57% / 92% / 72%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 80% / 93% / 86%; shape 85% / 94% / 89%; vocabulary 69% / 57% / 32%; glyph pairs 89% / 92% / 90%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 44% P3 42% C4 6% P1 4% R4 2% L4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 38% P2 28% P1 13% L1 10% R4 7% L4 2% C4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 25% P2 25% L4 14% L1 12% P1 9% R4 8% C4 8%
+    reference, pieces of L1 told: all last 80% first 17% inside 4%; shape last 84% first 14% inside 2%
+    reference, pieces of L4 told: all last 74% first 20% inside 6%; shape last 68% inside 20% first 11%
+    reference, pieces of C4 told: all inside 52% last 36% first 12%; shape inside 60% last 36% first 5%
+    reference, pieces of R4 told: all last 52% inside 28% first 20%; shape last 44% inside 41% first 16%
+    null, pieces with the glyphs shuffled inside the words told: all last 86% first 14%; shape last 84% first 11% inside 4%; vocabulary first 100%; glyph pairs last 52% first 24% inside 23%
+    THE RING 4, reader all        : inside, lead 0.665 bits a unit, mixed pieces reach it in 51% (mixed told last 37% inside 35% first 28%); ahead of first by 2.122 (true first this far 0.0%, true inside this near 61.5%); ahead of last by 0.665 (true last this far 3.5%, true inside this near 25.5%)
+    THE RING 4, reader shape      : inside, lead 0.127 bits a unit, mixed pieces reach it in 90% (mixed told last 39% inside 36% first 26%); ahead of first by 1.389 (true first this far 0.5%, true inside this near 46.0%); ahead of last by 0.127 (true last this far 10.0%, true inside this near 14.0%)
+    THE RING 4, reader vocabulary : inside, lead 0.539 bits a unit, mixed pieces reach it in 12% (mixed told inside 46% first 32% last 22%); ahead of first by 0.733 (true first this far 4.5%, true inside this near 74.5%); ahead of last by 0.539 (true last this far 7.5%, true inside this near 75.5%)
+    THE RING 4, reader glyph pairs: inside, lead 0.746 bits a unit, mixed pieces reach it in 44% (mixed told inside 36% last 34% first 30%); ahead of first by 1.272 (true first this far 1.0%, true inside this near 29.0%); ahead of last by 0.746 (true last this far 1.0%, true inside this near 30.5%)
+
+--- size 9 written words (the centre), form written ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 78% / 81% / 89%; shape 79% / 86% / 90%; vocabulary 68% / 63% / 29%; glyph pairs 90% / 88% / 89%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 70% / 81% / 84%; shape 70% / 85% / 86%; vocabulary 70% / 60% / 30%; glyph pairs 49% / 84% / 92%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 81% P2 6% R4 6% C4 4% P3 2% L4 1% L1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 79% R4 9% L1 4% P3 3% P2 3% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 75% L1 10% R4 8% P2 2% P3 2% L4 2% C4 2%
+    reference, pieces of L1 told: all last 64% first 35% inside 1%; shape last 70% first 29% inside 1%
+    reference, pieces of L4 told: all last 62% first 30% inside 8%; shape last 66% first 26% inside 8%
+    reference, pieces of C4 told: all inside 40% last 37% first 22%; shape last 40% inside 39% first 20%
+    reference, pieces of R4 told: all first 39% last 38% inside 24%; shape last 42% inside 30% first 28%
+    null, pieces with the glyphs shuffled inside the words told: all last 72% first 28%; shape last 74% first 21% inside 4%; vocabulary first 99% last 1%; glyph pairs first 50% last 36% inside 14%
+    THE CENTRE, reader all        : last, lead 1.103 bits a unit, mixed pieces reach it in 16% (mixed told inside 42% last 32% first 26%); ahead of inside by 3.276 (true inside this far 0.0%, true last this near 100.0%); ahead of first by 1.103 (true first this far 1.0%, true last this near 29.0%)
+    THE CENTRE, reader shape      : last, lead 1.229 bits a unit, mixed pieces reach it in 6% (mixed told inside 40% last 34% first 27%); ahead of inside by 1.591 (true inside this far 0.0%, true last this near 81.0%); ahead of first by 1.229 (true first this far 0.0%, true last this near 35.0%)
+    THE CENTRE, reader vocabulary : first, lead 0.126 bits a unit, mixed pieces reach it in 55% (mixed told first 38% inside 38% last 24%); ahead of inside by 1.810 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.126 (true last this far 23.5%, true first this near 46.0%)
+    THE CENTRE, reader glyph pairs: last, lead 2.738 bits a unit, mixed pieces reach it in 0% (mixed told inside 41% last 31% first 28%); ahead of inside by 2.738 (true inside this far 0.0%, true last this near 95.0%); ahead of first by 4.109 (true first this far 0.0%, true last this near 98.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 67% / 82% / 87%; shape 64% / 82% / 88%; vocabulary 59% / 54% / 26%; glyph pairs 60% / 93% / 67%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 90% / 90% / 89%; shape 86% / 92% / 91%; vocabulary 76% / 49% / 30%; glyph pairs 94% / 94% / 93%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 48% P3 40% C4 7% P1 4% L4 1% R4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 45% P2 30% P1 8% L1 8% R4 6% C4 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 36% P2 26% L4 12% L1 10% P1 8% C4 6% R4 2%
+    reference, pieces of L1 told: all last 80% first 18% inside 2%; shape last 86% first 14% inside 0%
+    reference, pieces of L4 told: all last 75% first 15% inside 10%; shape last 77% inside 18% first 5%
+    reference, pieces of C4 told: all inside 48% last 42% first 9%; shape inside 62% last 30% first 8%
+    reference, pieces of R4 told: all last 55% inside 23% first 22%; shape last 50% inside 38% first 12%
+    null, pieces with the glyphs shuffled inside the words told: all last 87% first 13%; shape last 91% first 6% inside 3%; vocabulary first 100%; glyph pairs last 58% inside 23% first 19%
+    THE CENTRE, reader all        : last, lead 2.528 bits a unit, mixed pieces reach it in 0% (mixed told last 38% inside 35% first 26%); ahead of inside by 3.852 (true inside this far 0.0%, true last this near 98.0%); ahead of first by 2.528 (true first this far 0.0%, true last this near 45.0%)
+    THE CENTRE, reader shape      : last, lead 1.613 bits a unit, mixed pieces reach it in 4% (mixed told inside 39% last 38% first 23%); ahead of inside by 1.613 (true inside this far 0.0%, true last this near 59.5%); ahead of first by 2.820 (true first this far 0.0%, true last this near 57.0%)
+    THE CENTRE, reader vocabulary : first, lead 0.292 bits a unit, mixed pieces reach it in 19% (mixed told first 38% inside 38% last 24%); ahead of inside by 2.531 (true inside this far 0.0%, true first this near 99.5%); ahead of last by 0.292 (true last this far 3.5%, true first this near 92.0%)
+    THE CENTRE, reader glyph pairs: last, lead 1.879 bits a unit, mixed pieces reach it in 3% (mixed told last 36% inside 33% first 30%); ahead of inside by 1.879 (true inside this far 0.0%, true last this near 62.0%); ahead of first by 5.867 (true first this far 0.0%, true last this near 94.0%)
+
+
+=== form careful ===
+rows of a place: inside 1 6761, first 1 1824, last 1 1824, inside 23 17442, first 23 2566, last 23 2566
+
+--- size 65 written words (the wheel), form careful ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 90% / 92% / 96%; shape 90% / 91% / 96%; vocabulary 56% / 51% / 46%; glyph pairs 91% / 87% / 94%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 91% / 61% / 100%; shape 90% / 64% / 100%; vocabulary 82% / 38% / 62%; glyph pairs 48% / 55% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 96% P3 2% P2 1% C4 0% R4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 100% C4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 90% L1 6% R4 2% L4 0%
+    reference, pieces of L1 told: all last 99% first 1%; shape last 100%
+    reference, pieces of L4 told: all last 72% first 28% inside 0%; shape last 68% first 23% inside 9%
+    reference, pieces of C4 told: all first 37% inside 35% last 28%; shape first 38% last 32% inside 31%
+    reference, pieces of R4 told: all first 52% last 30% inside 18%; shape first 42% last 32% inside 26%
+    null, pieces with the glyphs shuffled inside the words told: all first 61% last 39%; shape first 51% last 46% inside 3%; vocabulary first 100%; glyph pairs first 63% last 37%
+    THE WHEEL, reader all        : last, lead 0.462 bits a unit, mixed pieces reach it in 1% (mixed told inside 70% first 18% last 13%); ahead of inside by 0.652 (true inside this far 0.0%, true last this near 32.0%); ahead of first by 0.462 (true first this far 0.0%, true last this near 8.0%)
+    THE WHEEL, reader shape      : last, lead 0.502 bits a unit, mixed pieces reach it in 0% (mixed told inside 72% first 16% last 12%); ahead of inside by 0.503 (true inside this far 0.0%, true last this near 21.5%); ahead of first by 0.502 (true first this far 0.0%, true last this near 8.5%)
+    THE WHEEL, reader vocabulary : first, lead 0.041 bits a unit, mixed pieces reach it in 8% (mixed told inside 46% first 33% last 22%); ahead of inside by 0.189 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.041 (true last this far 11.5%, true first this near 90.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.441 bits a unit, mixed pieces reach it in 1% (mixed told inside 80% last 10% first 10%); ahead of inside by 0.441 (true inside this far 0.0%, true last this near 31.5%); ahead of first by 0.766 (true first this far 0.0%, true last this near 14.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 35% / 100% / 89%; shape 39% / 100% / 90%; vocabulary 48% / 78% / 24%; glyph pairs 6% / 100% / 76%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 90% / 86% / 100%; shape 90% / 86% / 100%; vocabulary 70% / 62% / 69%; glyph pairs 93% / 90% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 48% P2 48% C4 4%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 45% P2 44% C4 8% P1 3% R4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 42% P2 39% L4 9% L1 8% P1 2%
+    reference, pieces of L1 told: all last 96% first 4%; shape last 100%
+    reference, pieces of L4 told: all last 68% first 22% inside 10%; shape last 68% inside 18% first 13%
+    reference, pieces of C4 told: all first 57% last 25% inside 18%; shape first 42% inside 35% last 24%
+    reference, pieces of R4 told: all first 49% last 30% inside 22%; shape first 38% inside 34% last 29%
+    null, pieces with the glyphs shuffled inside the words told: all first 53% last 47%; shape last 63% inside 19% first 18%; vocabulary first 100%; glyph pairs last 66% first 29% inside 6%
+    THE WHEEL, reader all        : first, lead 0.081 bits a unit, mixed pieces reach it in 64% (mixed told inside 54% last 28% first 18%); ahead of inside by 0.565 (true inside this far 0.0%, true first this near 54.0%); ahead of last by 0.081 (true last this far 0.0%, true first this near 0.0%)
+    THE WHEEL, reader shape      : last, lead 0.063 bits a unit, mixed pieces reach it in 74% (mixed told inside 56% last 27% first 18%); ahead of inside by 0.276 (true inside this far 3.5%, true last this near 0.0%); ahead of first by 0.063 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader vocabulary : first, lead 0.144 bits a unit, mixed pieces reach it in 0% (mixed told first 39% last 31% inside 30%); ahead of inside by 0.353 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.144 (true last this far 4.0%, true first this near 95.5%)
+    THE WHEEL, reader glyph pairs: last, lead 0.363 bits a unit, mixed pieces reach it in 6% (mixed told inside 46% last 41% first 13%); ahead of inside by 0.363 (true inside this far 2.5%, true last this near 1.5%); ahead of first by 0.640 (true first this far 0.0%, true last this near 0.5%)
+
+--- size 30 written words (the ring 1), form careful ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 80% / 86% / 92%; shape 78% / 86% / 92%; vocabulary 56% / 47% / 29%; glyph pairs 86% / 92% / 90%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 84% / 48% / 98%; shape 82% / 50% / 98%; vocabulary 76% / 34% / 56%; glyph pairs 48% / 54% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 93% R4 2% P2 2% P3 1% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 92% C4 4% R4 2% P3 2%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 74% L1 14% R4 11% P3 0% C4 0% L4 0%
+    reference, pieces of L1 told: all last 76% first 24%; shape last 78% first 22%
+    reference, pieces of L4 told: all last 64% first 32% inside 5%; shape last 64% first 29% inside 6%
+    reference, pieces of C4 told: all first 36% last 36% inside 27%; shape last 37% first 34% inside 29%
+    reference, pieces of R4 told: all first 48% last 28% inside 24%; shape first 41% inside 32% last 27%
+    null, pieces with the glyphs shuffled inside the words told: all first 67% last 33%; shape last 56% first 43% inside 1%; vocabulary first 100%; glyph pairs first 67% last 33%
+    THE RING 1, reader all        : last, lead 0.387 bits a unit, mixed pieces reach it in 12% (mixed told inside 54% first 24% last 22%); ahead of inside by 0.689 (true inside this far 0.5%, true last this near 41.0%); ahead of first by 0.387 (true first this far 0.5%, true last this near 8.5%)
+    THE RING 1, reader shape      : last, lead 0.463 bits a unit, mixed pieces reach it in 4% (mixed told inside 55% first 24% last 21%); ahead of inside by 0.463 (true inside this far 0.5%, true last this near 25.5%); ahead of first by 0.465 (true first this far 0.5%, true last this near 12.0%)
+    THE RING 1, reader vocabulary : first, lead 0.078 bits a unit, mixed pieces reach it in 7% (mixed told inside 41% first 38% last 22%); ahead of inside by 0.304 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.078 (true last this far 8.0%, true first this near 96.5%)
+    THE RING 1, reader glyph pairs: last, lead 0.649 bits a unit, mixed pieces reach it in 0% (mixed told inside 64% first 19% last 18%); ahead of inside by 0.649 (true inside this far 0.0%, true last this near 59.0%); ahead of first by 1.038 (true first this far 0.0%, true last this near 50.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 40% / 94% / 86%; shape 42% / 95% / 86%; vocabulary 44% / 64% / 20%; glyph pairs 14% / 100% / 79%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 84% / 78% / 96%; shape 83% / 80% / 96%; vocabulary 56% / 54% / 57%; glyph pairs 90% / 84% / 98%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 48% P2 48% C4 3% P1 1%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 42% P2 41% P1 6% C4 4% R4 4% L1 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 37% P2 34% L4 12% L1 12% P1 2% C4 2% R4 2%
+    reference, pieces of L1 told: all last 77% first 23%; shape last 88% first 12%
+    reference, pieces of L4 told: all last 72% first 18% inside 10%; shape last 72% inside 21% first 7%
+    reference, pieces of C4 told: all first 54% last 26% inside 20%; shape first 44% inside 31% last 24%
+    reference, pieces of R4 told: all first 48% inside 27% last 24%; shape first 44% inside 32% last 24%
+    null, pieces with the glyphs shuffled inside the words told: all first 53% last 47%; shape last 71% inside 14% first 14%; vocabulary first 100%; glyph pairs last 69% first 24% inside 7%
+    THE RING 1, reader all        : first, lead 0.338 bits a unit, mixed pieces reach it in 26% (mixed told inside 45% last 30% first 25%); ahead of inside by 1.099 (true inside this far 0.0%, true first this near 92.5%); ahead of last by 0.338 (true last this far 1.0%, true first this near 12.0%)
+    THE RING 1, reader shape      : first, lead 0.122 bits a unit, mixed pieces reach it in 61% (mixed told inside 45% last 30% first 24%); ahead of inside by 0.563 (true inside this far 0.0%, true first this near 67.0%); ahead of last by 0.122 (true last this far 1.5%, true first this near 5.5%)
+    THE RING 1, reader vocabulary : first, lead 0.216 bits a unit, mixed pieces reach it in 0% (mixed told inside 40% first 34% last 25%); ahead of inside by 0.535 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.216 (true last this far 2.5%, true first this near 95.5%)
+    THE RING 1, reader glyph pairs: last, lead 0.367 bits a unit, mixed pieces reach it in 14% (mixed told inside 48% last 32% first 19%); ahead of inside by 0.367 (true inside this far 2.0%, true last this near 9.5%); ahead of first by 0.683 (true first this far 0.0%, true last this near 6.0%)
+
+--- size 18 written words (the ring 3), form careful ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 73% / 82% / 93%; shape 73% / 80% / 92%; vocabulary 55% / 42% / 32%; glyph pairs 78% / 82% / 91%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 76% / 38% / 96%; shape 76% / 40% / 96%; vocabulary 68% / 35% / 55%; glyph pairs 42% / 46% / 98%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 90% P2 4% P3 3% R4 2% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 92% C4 2% R4 2% P3 2% L1 1% P2 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 76% L1 16% R4 3% C4 2% P2 2% L4 1%
+    reference, pieces of L1 told: all last 74% first 26%; shape last 74% first 26%
+    reference, pieces of L4 told: all last 60% first 32% inside 8%; shape last 67% first 24% inside 8%
+    reference, pieces of C4 told: all first 37% last 33% inside 30%; shape last 35% first 34% inside 31%
+    reference, pieces of R4 told: all first 46% last 30% inside 24%; shape first 48% last 28% inside 24%
+    null, pieces with the glyphs shuffled inside the words told: all first 57% last 43%; shape last 58% first 40% inside 2%; vocabulary first 100%; glyph pairs first 56% last 43% inside 1%
+    THE RING 3, reader all        : last, lead 0.178 bits a unit, mixed pieces reach it in 61% (mixed told inside 50% first 28% last 22%); ahead of inside by 0.190 (true inside this far 10.5%, true last this near 11.0%); ahead of first by 0.178 (true first this far 2.0%, true last this near 5.5%)
+    THE RING 3, reader shape      : last, lead 0.084 bits a unit, mixed pieces reach it in 77% (mixed told inside 53% first 26% last 22%); ahead of inside by 0.084 (true inside this far 13.0%, true last this near 10.0%); ahead of first by 0.225 (true first this far 0.5%, true last this near 6.5%)
+    THE RING 3, reader vocabulary : first, lead 0.047 bits a unit, mixed pieces reach it in 32% (mixed told inside 42% first 37% last 22%); ahead of inside by 0.153 (true inside this far 5.0%, true first this near 89.5%); ahead of last by 0.047 (true last this far 19.0%, true first this near 75.5%)
+    THE RING 3, reader glyph pairs: inside, lead 0.065 bits a unit, mixed pieces reach it in 77% (mixed told inside 63% first 22% last 15%); ahead of first by 0.430 (true first this far 5.5%, true inside this near 49.5%); ahead of last by 0.065 (true last this far 7.5%, true inside this near 15.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 44% / 90% / 78%; shape 43% / 92% / 78%; vocabulary 44% / 58% / 28%; glyph pairs 17% / 98% / 66%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 86% / 81% / 92%; shape 88% / 84% / 92%; vocabulary 58% / 50% / 56%; glyph pairs 90% / 88% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 46% P3 43% C4 6% P1 3% R4 2% L4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 42% P3 35% P1 8% C4 7% R4 4% L1 4% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 38% P3 29% L4 16% L1 14% P1 2% C4 2% R4 0%
+    reference, pieces of L1 told: all last 72% first 28%; shape last 79% first 21%
+    reference, pieces of L4 told: all last 65% first 25% inside 10%; shape last 64% inside 20% first 16%
+    reference, pieces of C4 told: all first 54% last 31% inside 16%; shape first 40% inside 31% last 28%
+    reference, pieces of R4 told: all first 44% last 33% inside 24%; shape first 46% inside 27% last 26%
+    null, pieces with the glyphs shuffled inside the words told: all first 56% last 44%; shape last 60% inside 24% first 16%; vocabulary first 100%; glyph pairs last 72% first 21% inside 7%
+    THE RING 3, reader all        : first, lead 0.272 bits a unit, mixed pieces reach it in 40% (mixed told last 42% inside 32% first 26%); ahead of inside by 0.272 (true inside this far 4.5%, true first this near 33.5%); ahead of last by 0.714 (true last this far 1.0%, true first this near 20.0%)
+    THE RING 3, reader shape      : first, lead 0.002 bits a unit, mixed pieces reach it in 100% (mixed told last 44% inside 36% first 20%); ahead of inside by 0.002 (true inside this far 10.0%, true first this near 15.5%); ahead of last by 0.546 (true last this far 1.0%, true first this near 16.0%)
+    THE RING 3, reader vocabulary : first, lead 0.168 bits a unit, mixed pieces reach it in 6% (mixed told first 40% last 32% inside 28%); ahead of inside by 0.270 (true inside this far 3.0%, true first this near 93.0%); ahead of last by 0.168 (true last this far 6.0%, true first this near 88.0%)
+    THE RING 3, reader glyph pairs: first, lead 0.135 bits a unit, mixed pieces reach it in 66% (mixed told last 47% inside 35% first 18%); ahead of inside by 0.135 (true inside this far 3.5%, true first this near 18.0%); ahead of last by 0.314 (true last this far 0.5%, true first this near 5.5%)
+
+--- size 7 written words (the ring 4), form careful ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 64% / 67% / 80%; shape 64% / 70% / 80%; vocabulary 58% / 41% / 28%; glyph pairs 66% / 74% / 76%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 60% / 38% / 84%; shape 59% / 42% / 85%; vocabulary 60% / 33% / 34%; glyph pairs 50% / 43% / 92%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 78% P3 6% C4 6% R4 5% P2 2% L4 2% L1 2%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 72% R4 11% L1 8% C4 2% P3 2% P2 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 64% L1 20% R4 8% L4 2% P2 2% C4 2% P3 2%
+    reference, pieces of L1 told: all last 62% first 34% inside 3%; shape last 64% first 31% inside 4%
+    reference, pieces of L4 told: all last 56% first 33% inside 12%; shape last 54% first 30% inside 16%
+    reference, pieces of C4 told: all last 37% first 34% inside 28%; shape last 43% first 32% inside 24%
+    reference, pieces of R4 told: all first 39% last 34% inside 27%; shape first 44% last 31% inside 26%
+    null, pieces with the glyphs shuffled inside the words told: all first 50% last 50%; shape last 58% first 32% inside 10%; vocabulary first 100%; glyph pairs first 60% last 34% inside 6%
+    THE RING 4, reader all        : last, lead 0.324 bits a unit, mixed pieces reach it in 52% (mixed told first 36% last 32% inside 31%); ahead of inside by 0.324 (true inside this far 15.0%, true last this near 29.0%); ahead of first by 0.356 (true first this far 6.0%, true last this near 22.5%)
+    THE RING 4, reader shape      : last, lead 0.289 bits a unit, mixed pieces reach it in 50% (mixed told first 36% last 32% inside 32%); ahead of inside by 0.457 (true inside this far 14.0%, true last this near 37.0%); ahead of first by 0.289 (true first this far 5.5%, true last this near 21.0%)
+    THE RING 4, reader vocabulary : inside, lead 0.133 bits a unit, mixed pieces reach it in 10% (mixed told inside 46% first 30% last 24%); ahead of first by 0.200 (true first this far 0.0%, true inside this near 99.5%); ahead of last by 0.133 (true last this far 9.0%, true inside this near 84.5%)
+    THE RING 4, reader glyph pairs: last, lead 0.173 bits a unit, mixed pieces reach it in 62% (mixed told inside 44% first 28% last 27%); ahead of inside by 0.173 (true inside this far 11.0%, true last this near 33.5%); ahead of first by 0.314 (true first this far 3.0%, true last this near 20.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 36% / 78% / 74%; shape 37% / 78% / 74%; vocabulary 46% / 46% / 31%; glyph pairs 24% / 90% / 54%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 72% / 68% / 87%; shape 74% / 72% / 89%; vocabulary 48% / 45% / 44%; glyph pairs 80% / 78% / 89%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 43% P2 39% C4 8% P1 5% L4 2% R4 2% L1 2%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 41% P3 26% P1 10% R4 9% L1 6% C4 6% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 34% P3 30% L1 16% L4 11% P1 4% R4 3% C4 2%
+    reference, pieces of L1 told: all last 68% first 30% inside 2%; shape last 72% first 26% inside 2%
+    reference, pieces of L4 told: all last 56% first 30% inside 15%; shape last 61% first 21% inside 18%
+    reference, pieces of C4 told: all first 44% last 34% inside 22%; shape last 35% inside 34% first 31%
+    reference, pieces of R4 told: all first 44% last 30% inside 26%; shape first 43% inside 30% last 28%
+    null, pieces with the glyphs shuffled inside the words told: all first 60% last 40%; shape last 59% first 21% inside 20%; vocabulary first 100%; glyph pairs last 60% first 29% inside 11%
+    THE RING 4, reader all        : first, lead 0.181 bits a unit, mixed pieces reach it in 72% (mixed told inside 40% last 34% first 26%); ahead of inside by 0.181 (true inside this far 7.5%, true first this near 34.5%); ahead of last by 0.195 (true last this far 7.0%, true first this near 15.0%)
+    THE RING 4, reader shape      : first, lead 0.310 bits a unit, mixed pieces reach it in 53% (mixed told inside 40% last 33% first 26%); ahead of inside by 0.374 (true inside this far 3.0%, true first this near 43.0%); ahead of last by 0.310 (true last this far 4.0%, true first this near 16.5%)
+    THE RING 4, reader vocabulary : inside, lead 0.078 bits a unit, mixed pieces reach it in 53% (mixed told inside 38% first 34% last 28%); ahead of first by 0.193 (true first this far 1.5%, true inside this near 97.0%); ahead of last by 0.078 (true last this far 15.5%, true inside this near 60.0%)
+    THE RING 4, reader glyph pairs: first, lead 0.372 bits a unit, mixed pieces reach it in 50% (mixed told inside 46% last 30% first 23%); ahead of inside by 0.372 (true inside this far 7.0%, true first this near 32.0%); ahead of last by 0.424 (true last this far 2.0%, true first this near 18.0%)
+
+--- size 9 written words (the centre), form careful ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 66% / 66% / 87%; shape 64% / 68% / 87%; vocabulary 52% / 40% / 24%; glyph pairs 72% / 70% / 86%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 70% / 44% / 88%; shape 66% / 48% / 90%; vocabulary 63% / 39% / 42%; glyph pairs 50% / 45% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 82% P2 7% R4 4% P3 2% C4 2% L1 1% L4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 78% R4 6% P2 5% L1 4% P3 3% C4 3% L4 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 70% L1 20% R4 6% C4 2% L4 2% P3 0%
+    reference, pieces of L1 told: all last 62% first 34% inside 4%; shape last 64% first 33% inside 2%
+    reference, pieces of L4 told: all last 56% first 36% inside 9%; shape last 58% first 28% inside 14%
+    reference, pieces of C4 told: all first 39% last 31% inside 30%; shape first 37% last 36% inside 27%
+    reference, pieces of R4 told: all first 44% last 28% inside 28%; shape first 38% last 35% inside 26%
+    null, pieces with the glyphs shuffled inside the words told: all first 66% last 34%; shape last 48% first 43% inside 9%; vocabulary first 100%; glyph pairs first 60% last 39% inside 1%
+    THE CENTRE, reader all        : last, lead 0.816 bits a unit, mixed pieces reach it in 7% (mixed told inside 38% first 32% last 30%); ahead of inside by 1.236 (true inside this far 1.0%, true last this near 72.0%); ahead of first by 0.816 (true first this far 2.0%, true last this near 31.5%)
+    THE CENTRE, reader shape      : last, lead 0.860 bits a unit, mixed pieces reach it in 5% (mixed told inside 38% first 31% last 30%); ahead of inside by 1.012 (true inside this far 2.5%, true last this near 59.0%); ahead of first by 0.860 (true first this far 2.0%, true last this near 34.0%)
+    THE CENTRE, reader vocabulary : first, lead 0.044 bits a unit, mixed pieces reach it in 51% (mixed told inside 39% first 36% last 25%); ahead of inside by 0.268 (true inside this far 2.5%, true first this near 94.5%); ahead of last by 0.044 (true last this far 28.0%, true first this near 72.5%)
+    THE CENTRE, reader glyph pairs: last, lead 0.890 bits a unit, mixed pieces reach it in 2% (mixed told inside 46% first 28% last 26%); ahead of inside by 0.890 (true inside this far 0.0%, true last this near 71.5%); ahead of first by 1.059 (true first this far 0.5%, true last this near 44.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 37% / 78% / 72%; shape 38% / 80% / 72%; vocabulary 36% / 52% / 26%; glyph pairs 24% / 94% / 58%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 74% / 68% / 92%; shape 74% / 72% / 91%; vocabulary 50% / 46% / 48%; glyph pairs 83% / 78% / 91%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 42% P2 41% P1 8% C4 7% R4 2%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 40% P3 26% R4 12% P1 10% C4 6% L1 6% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 39% P3 32% L1 11% P1 8% L4 8% R4 2% C4 0%
+    reference, pieces of L1 told: all last 69% first 30% inside 0%; shape last 74% first 24% inside 2%
+    reference, pieces of L4 told: all last 58% first 30% inside 12%; shape last 54% inside 26% first 20%
+    reference, pieces of C4 told: all first 47% last 29% inside 24%; shape inside 35% first 35% last 30%
+    reference, pieces of R4 told: all first 50% last 28% inside 21%; shape first 42% last 30% inside 28%
+    null, pieces with the glyphs shuffled inside the words told: all first 53% last 47%; shape last 62% first 24% inside 13%; vocabulary first 100%; glyph pairs last 60% first 27% inside 13%
+    THE CENTRE, reader all        : last, lead 1.168 bits a unit, mixed pieces reach it in 5% (mixed told last 38% first 32% inside 31%); ahead of inside by 1.245 (true inside this far 0.0%, true last this near 45.0%); ahead of first by 1.168 (true first this far 1.0%, true last this near 28.5%)
+    THE CENTRE, reader shape      : last, lead 0.948 bits a unit, mixed pieces reach it in 8% (mixed told last 39% inside 32% first 28%); ahead of inside by 0.948 (true inside this far 1.0%, true last this near 38.0%); ahead of first by 1.340 (true first this far 0.0%, true last this near 35.5%)
+    THE CENTRE, reader vocabulary : first, lead 0.172 bits a unit, mixed pieces reach it in 12% (mixed told first 42% inside 30% last 28%); ahead of inside by 0.469 (true inside this far 1.5%, true first this near 96.0%); ahead of last by 0.172 (true last this far 10.5%, true first this near 83.0%)
+    THE CENTRE, reader glyph pairs: last, lead 1.349 bits a unit, mixed pieces reach it in 4% (mixed told last 38% inside 36% first 25%); ahead of inside by 1.349 (true inside this far 0.0%, true last this near 65.0%); ahead of first by 2.683 (true first this far 0.0%, true last this near 84.5%)
+
+
+=== form loose ===
+rows of a place: inside 1 6761, first 1 1824, last 1 1824, inside 23 17442, first 23 2566, last 23 2566
+
+--- size 65 written words (the wheel), form loose ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 92% / 94% / 98%; shape 91% / 93% / 98%; vocabulary 56% / 46% / 50%; glyph pairs 92% / 94% / 99%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 88% / 37% / 100%; shape 89% / 41% / 100%; vocabulary 79% / 20% / 80%; glyph pairs 49% / 39% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 95% P3 4% C4 1% R4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 100% R4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 88% L1 7% R4 6%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 74% first 18% inside 8%; shape last 72% inside 20% first 9%
+    reference, pieces of C4 told: all inside 59% last 30% first 12%; shape inside 62% last 30% first 8%
+    reference, pieces of R4 told: all last 46% inside 36% first 18%; shape inside 43% last 42% first 16%
+    null, pieces with the glyphs shuffled inside the words told: all last 73% first 27%; shape last 79% first 20% inside 1%; vocabulary first 99% last 1%; glyph pairs last 79% first 21%
+    THE WHEEL, reader all        : last, lead 0.820 bits a unit, mixed pieces reach it in 0% (mixed told inside 70% first 18% last 13%); ahead of inside by 0.907 (true inside this far 0.0%, true last this near 66.0%); ahead of first by 0.820 (true first this far 0.0%, true last this near 18.5%)
+    THE WHEEL, reader shape      : last, lead 0.774 bits a unit, mixed pieces reach it in 0% (mixed told inside 70% first 18% last 12%); ahead of inside by 0.774 (true inside this far 0.0%, true last this near 53.0%); ahead of first by 0.787 (true first this far 0.0%, true last this near 16.5%)
+    THE WHEEL, reader vocabulary : last, lead 0.033 bits a unit, mixed pieces reach it in 16% (mixed told inside 38% first 34% last 28%); ahead of inside by 0.134 (true inside this far 0.0%, true last this near 100.0%); ahead of first by 0.033 (true first this far 12.0%, true last this near 74.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.389 bits a unit, mixed pieces reach it in 2% (mixed told inside 78% last 11% first 10%); ahead of inside by 0.389 (true inside this far 0.0%, true last this near 23.5%); ahead of first by 0.708 (true first this far 0.0%, true last this near 3.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 23% / 100% / 82%; shape 28% / 100% / 84%; vocabulary 24% / 88% / 16%; glyph pairs 6% / 100% / 71%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 90% / 84% / 100%; shape 89% / 84% / 100%; vocabulary 66% / 49% / 74%; glyph pairs 95% / 86% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 50% P2 48% C4 2% P1 0% R4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 47% P3 40% C4 6% P1 6%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 40% P2 36% L4 18% L1 4% P1 2%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 77% first 15% inside 8%; shape last 73% inside 19% first 8%
+    reference, pieces of C4 told: all first 46% last 27% inside 27%; shape inside 54% first 30% last 17%
+    reference, pieces of R4 told: all first 43% last 32% inside 26%; shape last 36% first 32% inside 32%
+    null, pieces with the glyphs shuffled inside the words told: all last 77% first 23%; shape last 80% first 20%; vocabulary first 90% last 10%; glyph pairs last 93% first 6% inside 1%
+    THE WHEEL, reader all        : last, lead 0.267 bits a unit, mixed pieces reach it in 20% (mixed told inside 50% last 31% first 20%); ahead of inside by 0.832 (true inside this far 0.0%, true last this near 18.0%); ahead of first by 0.267 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader shape      : last, lead 0.277 bits a unit, mixed pieces reach it in 16% (mixed told inside 60% last 28% first 12%); ahead of inside by 0.589 (true inside this far 0.5%, true last this near 10.0%); ahead of first by 0.277 (true first this far 0.0%, true last this near 0.0%)
+    THE WHEEL, reader vocabulary : first, lead 0.010 bits a unit, mixed pieces reach it in 79% (mixed told first 43% last 29% inside 28%); ahead of inside by 0.253 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.010 (true last this far 16.0%, true first this near 41.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.169 bits a unit, mixed pieces reach it in 35% (mixed told inside 53% last 40% first 6%); ahead of inside by 0.169 (true inside this far 1.5%, true last this near 0.5%); ahead of first by 0.377 (true first this far 0.0%, true last this near 0.5%)
+
+--- size 30 written words (the ring 1), form loose ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 84% / 80% / 94%; shape 82% / 80% / 94%; vocabulary 51% / 42% / 47%; glyph pairs 88% / 88% / 94%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 86% / 42% / 98%; shape 84% / 45% / 98%; vocabulary 76% / 19% / 76%; glyph pairs 49% / 45% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 90% P3 6% P2 2% R4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 92% P3 4% C4 3%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 76% L1 18% R4 4% C4 1% L4 0%
+    reference, pieces of L1 told: all last 88% first 12%; shape last 88% first 12%
+    reference, pieces of L4 told: all last 78% first 16% inside 6%; shape last 72% inside 16% first 13%
+    reference, pieces of C4 told: all inside 48% last 34% first 18%; shape inside 44% last 36% first 20%
+    reference, pieces of R4 told: all last 40% inside 36% first 24%; shape inside 40% last 40% first 20%
+    null, pieces with the glyphs shuffled inside the words told: all last 77% first 23%; shape last 78% first 21% inside 1%; vocabulary first 99% last 1%; glyph pairs last 73% first 24% inside 2%
+    THE RING 1, reader all        : last, lead 0.660 bits a unit, mixed pieces reach it in 2% (mixed told inside 57% first 26% last 16%); ahead of inside by 0.756 (true inside this far 0.0%, true last this near 53.0%); ahead of first by 0.660 (true first this far 0.0%, true last this near 16.0%)
+    THE RING 1, reader shape      : last, lead 0.627 bits a unit, mixed pieces reach it in 2% (mixed told inside 58% first 24% last 18%); ahead of inside by 0.627 (true inside this far 1.0%, true last this near 44.5%); ahead of first by 0.658 (true first this far 0.0%, true last this near 14.5%)
+    THE RING 1, reader vocabulary : last, lead 0.003 bits a unit, mixed pieces reach it in 94% (mixed told first 44% inside 30% last 25%); ahead of inside by 0.129 (true inside this far 0.0%, true last this near 97.0%); ahead of first by 0.003 (true first this far 43.5%, true last this near 42.0%)
+    THE RING 1, reader glyph pairs: last, lead 0.161 bits a unit, mixed pieces reach it in 44% (mixed told inside 63% first 18% last 18%); ahead of inside by 0.161 (true inside this far 1.0%, true last this near 14.0%); ahead of first by 0.379 (true first this far 0.0%, true last this near 4.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 26% / 96% / 84%; shape 31% / 96% / 86%; vocabulary 33% / 78% / 28%; glyph pairs 9% / 100% / 73%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 88% / 85% / 98%; shape 88% / 87% / 98%; vocabulary 56% / 48% / 58%; glyph pairs 92% / 89% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 52% P3 44% C4 4% R4 0% P1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 46% P3 38% P1 6% C4 5% L1 2% R4 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 36% P3 35% L4 16% L1 8% P1 4% C4 1%
+    reference, pieces of L1 told: all last 86% first 14%; shape last 90% first 10%
+    reference, pieces of L4 told: all last 76% first 13% inside 11%; shape last 78% inside 17% first 6%
+    reference, pieces of C4 told: all first 50% inside 27% last 24%; shape inside 42% first 32% last 27%
+    reference, pieces of R4 told: all first 44% last 28% inside 28%; shape first 36% inside 36% last 29%
+    null, pieces with the glyphs shuffled inside the words told: all last 74% first 26%; shape last 76% first 23% inside 1%; vocabulary first 83% last 17%; glyph pairs last 83% first 12% inside 4%
+    THE RING 1, reader all        : last, lead 0.098 bits a unit, mixed pieces reach it in 70% (mixed told inside 45% last 30% first 24%); ahead of inside by 0.925 (true inside this far 0.0%, true last this near 30.5%); ahead of first by 0.098 (true first this far 3.0%, true last this near 1.0%)
+    THE RING 1, reader shape      : last, lead 0.154 bits a unit, mixed pieces reach it in 50% (mixed told inside 46% last 32% first 22%); ahead of inside by 0.708 (true inside this far 0.0%, true last this near 20.5%); ahead of first by 0.154 (true first this far 1.0%, true last this near 1.5%)
+    THE RING 1, reader vocabulary : first, lead 0.056 bits a unit, mixed pieces reach it in 21% (mixed told inside 35% last 34% first 32%); ahead of inside by 0.273 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.056 (true last this far 7.5%, true first this near 67.0%)
+    THE RING 1, reader glyph pairs: last, lead 0.035 bits a unit, mixed pieces reach it in 90% (mixed told last 40% inside 37% first 24%); ahead of inside by 0.035 (true inside this far 2.0%, true last this near 0.5%); ahead of first by 0.143 (true first this far 0.0%, true last this near 0.5%)
+
+--- size 18 written words (the ring 3), form loose ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 74% / 76% / 92%; shape 72% / 80% / 92%; vocabulary 48% / 44% / 37%; glyph pairs 84% / 80% / 88%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 82% / 30% / 94%; shape 80% / 32% / 94%; vocabulary 71% / 22% / 63%; glyph pairs 52% / 32% / 98%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 88% P3 4% R4 4% C4 3% P2 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 93% P3 2% R4 2% C4 2% L1 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 76% L1 14% R4 7% C4 2% L4 1% P2 0%
+    reference, pieces of L1 told: all last 83% first 17%; shape last 83% first 17%
+    reference, pieces of L4 told: all last 74% first 20% inside 6%; shape last 70% first 20% inside 10%
+    reference, pieces of C4 told: all last 39% inside 38% first 23%; shape inside 43% last 31% first 26%
+    reference, pieces of R4 told: all last 45% inside 31% first 24%; shape last 41% inside 36% first 22%
+    null, pieces with the glyphs shuffled inside the words told: all last 70% first 29% inside 1%; shape last 71% first 26% inside 3%; vocabulary first 94% last 6%; glyph pairs last 63% first 30% inside 7%
+    THE RING 3, reader all        : last, lead 0.410 bits a unit, mixed pieces reach it in 22% (mixed told inside 54% last 24% first 22%); ahead of inside by 0.410 (true inside this far 3.5%, true last this near 22.5%); ahead of first by 0.647 (true first this far 0.0%, true last this near 24.5%)
+    THE RING 3, reader shape      : last, lead 0.372 bits a unit, mixed pieces reach it in 27% (mixed told inside 56% first 22% last 22%); ahead of inside by 0.372 (true inside this far 4.5%, true last this near 20.5%); ahead of first by 0.578 (true first this far 0.0%, true last this near 23.0%)
+    THE RING 3, reader vocabulary : last, lead 0.038 bits a unit, mixed pieces reach it in 38% (mixed told first 34% inside 34% last 31%); ahead of inside by 0.038 (true inside this far 18.0%, true last this near 67.5%); ahead of first by 0.069 (true first this far 9.5%, true last this near 88.5%)
+    THE RING 3, reader glyph pairs: inside, lead 0.120 bits a unit, mixed pieces reach it in 71% (mixed told inside 64% last 22% first 15%); ahead of first by 0.370 (true first this far 4.5%, true inside this near 41.0%); ahead of last by 0.120 (true last this far 6.5%, true inside this near 11.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 30% / 96% / 70%; shape 30% / 96% / 72%; vocabulary 38% / 67% / 34%; glyph pairs 15% / 100% / 58%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 81% / 85% / 96%; shape 80% / 86% / 96%; vocabulary 62% / 40% / 48%; glyph pairs 88% / 86% / 98%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 46% P3 42% C4 8% R4 2% P1 1% L4 1% L1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 44% P3 36% P1 10% C4 5% R4 3% L4 2% L1 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 38% P2 30% L4 13% L1 10% C4 4% R4 2% P1 2%
+    reference, pieces of L1 told: all last 82% first 18%; shape last 80% first 20%
+    reference, pieces of L4 told: all last 76% first 16% inside 8%; shape last 73% inside 19% first 8%
+    reference, pieces of C4 told: all first 36% last 36% inside 28%; shape first 36% inside 35% last 28%
+    reference, pieces of R4 told: all first 38% inside 33% last 30%; shape first 34% inside 33% last 32%
+    null, pieces with the glyphs shuffled inside the words told: all last 71% first 29%; shape last 76% first 24%; vocabulary first 77% last 23%; glyph pairs last 81% first 16% inside 3%
+    THE RING 3, reader all        : first, lead 0.138 bits a unit, mixed pieces reach it in 67% (mixed told inside 44% last 32% first 24%); ahead of inside by 0.138 (true inside this far 8.0%, true first this near 21.0%); ahead of last by 0.165 (true last this far 2.0%, true first this near 7.0%)
+    THE RING 3, reader shape      : first, lead 0.086 bits a unit, mixed pieces reach it in 78% (mixed told inside 44% last 30% first 25%); ahead of inside by 0.086 (true inside this far 8.5%, true first this near 16.0%); ahead of last by 0.184 (true last this far 1.5%, true first this near 6.5%)
+    THE RING 3, reader vocabulary : last, lead 0.019 bits a unit, mixed pieces reach it in 82% (mixed told inside 39% first 32% last 29%); ahead of inside by 0.070 (true inside this far 10.5%, true last this near 51.0%); ahead of first by 0.019 (true first this far 32.5%, true last this near 46.5%)
+    THE RING 3, reader glyph pairs: first, lead 0.152 bits a unit, mixed pieces reach it in 62% (mixed told inside 41% last 38% first 21%); ahead of inside by 0.152 (true inside this far 3.5%, true first this near 20.0%); ahead of last by 0.328 (true last this far 0.5%, true first this near 8.0%)
+
+--- size 7 written words (the ring 4), form loose ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 66% / 64% / 84%; shape 65% / 64% / 84%; vocabulary 52% / 34% / 32%; glyph pairs 70% / 68% / 82%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 65% / 34% / 86%; shape 60% / 40% / 84%; vocabulary 63% / 18% / 42%; glyph pairs 43% / 38% / 93%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 82% C4 6% R4 5% L1 2% P3 2% P2 2% L4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 78% R4 6% P3 4% C4 4% L1 4% P2 3% L4 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 61% L1 20% R4 8% C4 6% L4 2% P3 2% P2 1%
+    reference, pieces of L1 told: all last 72% first 23% inside 4%; shape last 72% first 26% inside 3%
+    reference, pieces of L4 told: all last 63% first 21% inside 16%; shape last 62% first 20% inside 19%
+    reference, pieces of C4 told: all inside 44% last 40% first 16%; shape inside 36% last 36% first 29%
+    reference, pieces of R4 told: all last 44% first 29% inside 27%; shape last 40% inside 32% first 28%
+    null, pieces with the glyphs shuffled inside the words told: all last 61% first 37% inside 2%; shape last 66% first 28% inside 7%; vocabulary first 78% last 22%; glyph pairs last 66% first 28% inside 7%
+    THE RING 4, reader all        : last, lead 1.030 bits a unit, mixed pieces reach it in 6% (mixed told inside 37% last 34% first 28%); ahead of inside by 1.030 (true inside this far 1.5%, true last this near 63.5%); ahead of first by 1.301 (true first this far 0.0%, true last this near 56.5%)
+    THE RING 4, reader shape      : last, lead 1.058 bits a unit, mixed pieces reach it in 5% (mixed told inside 38% last 34% first 27%); ahead of inside by 1.058 (true inside this far 1.5%, true last this near 65.0%); ahead of first by 1.205 (true first this far 0.0%, true last this near 52.5%)
+    THE RING 4, reader vocabulary : inside, lead 0.028 bits a unit, mixed pieces reach it in 63% (mixed told inside 46% first 34% last 20%); ahead of first by 0.124 (true first this far 11.5%, true inside this near 84.0%); ahead of last by 0.028 (true last this far 34.0%, true inside this near 42.5%)
+    THE RING 4, reader glyph pairs: last, lead 0.287 bits a unit, mixed pieces reach it in 44% (mixed told inside 46% last 30% first 23%); ahead of inside by 0.287 (true inside this far 4.5%, true last this near 33.0%); ahead of first by 0.810 (true first this far 1.5%, true last this near 37.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 34% / 78% / 62%; shape 34% / 78% / 62%; vocabulary 49% / 50% / 30%; glyph pairs 24% / 90% / 55%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 76% / 70% / 89%; shape 74% / 74% / 88%; vocabulary 70% / 28% / 48%; glyph pairs 85% / 78% / 87%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 46% P3 36% C4 9% P1 6% R4 2% L4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 40% P3 24% P1 14% C4 8% L4 5% R4 5% L1 4%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 32% P2 28% L1 16% L4 14% P1 5% C4 4% R4 2%
+    reference, pieces of L1 told: all last 74% first 24% inside 2%; shape last 70% first 27% inside 3%
+    reference, pieces of L4 told: all last 64% first 22% inside 14%; shape last 66% inside 18% first 16%
+    reference, pieces of C4 told: all inside 34% last 34% first 32%; shape inside 34% last 34% first 32%
+    reference, pieces of R4 told: all last 38% first 36% inside 26%; shape last 36% first 33% inside 32%
+    null, pieces with the glyphs shuffled inside the words told: all last 66% first 34%; shape last 68% first 31% inside 1%; vocabulary first 64% last 36%; glyph pairs last 76% first 21% inside 3%
+    THE RING 4, reader all        : last, lead 0.386 bits a unit, mixed pieces reach it in 54% (mixed told last 39% inside 35% first 26%); ahead of inside by 0.386 (true inside this far 7.5%, true last this near 19.5%); ahead of first by 0.644 (true first this far 2.0%, true last this near 18.0%)
+    THE RING 4, reader shape      : last, lead 0.390 bits a unit, mixed pieces reach it in 48% (mixed told last 38% inside 33% first 28%); ahead of inside by 0.390 (true inside this far 7.5%, true last this near 20.0%); ahead of first by 0.593 (true first this far 1.5%, true last this near 16.0%)
+    THE RING 4, reader vocabulary : inside, lead 0.004 bits a unit, mixed pieces reach it in 96% (mixed told inside 48% last 30% first 22%); ahead of first by 0.055 (true first this far 44.0%, true inside this near 36.0%); ahead of last by 0.004 (true last this far 33.5%, true inside this near 23.0%)
+    THE RING 4, reader glyph pairs: inside, lead 0.103 bits a unit, mixed pieces reach it in 82% (mixed told last 40% inside 34% first 26%); ahead of first by 0.184 (true first this far 16.0%, true inside this near 18.0%); ahead of last by 0.103 (true last this far 8.0%, true inside this near 11.5%)
+
+--- size 9 written words (the centre), form loose ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 65% / 73% / 88%; shape 65% / 74% / 88%; vocabulary 46% / 42% / 36%; glyph pairs 71% / 76% / 87%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 67% / 32% / 89%; shape 66% / 33% / 89%; vocabulary 65% / 21% / 52%; glyph pairs 40% / 38% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 84% P3 5% R4 4% C4 3% P2 3%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 79% C4 6% L1 4% R4 4% P3 4% P2 2% L4 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 64% L1 20% R4 7% C4 4% L4 3% P3 2% P2 0%
+    reference, pieces of L1 told: all last 76% first 21% inside 3%; shape last 75% first 23% inside 2%
+    reference, pieces of L4 told: all last 70% first 20% inside 11%; shape last 68% first 18% inside 14%
+    reference, pieces of C4 told: all last 42% inside 38% first 20%; shape inside 40% last 36% first 24%
+    reference, pieces of R4 told: all last 40% inside 31% first 29%; shape last 44% first 28% inside 28%
+    null, pieces with the glyphs shuffled inside the words told: all last 68% first 32%; shape last 73% first 26% inside 1%; vocabulary first 84% last 16%; glyph pairs last 61% first 28% inside 11%
+    THE CENTRE, reader all        : last, lead 1.036 bits a unit, mixed pieces reach it in 2% (mixed told inside 35% last 34% first 31%); ahead of inside by 2.409 (true inside this far 0.0%, true last this near 98.5%); ahead of first by 1.036 (true first this far 0.5%, true last this near 46.5%)
+    THE CENTRE, reader shape      : last, lead 1.085 bits a unit, mixed pieces reach it in 2% (mixed told first 34% inside 34% last 32%); ahead of inside by 1.826 (true inside this far 0.0%, true last this near 92.5%); ahead of first by 1.085 (true first this far 0.0%, true last this near 49.5%)
+    THE CENTRE, reader vocabulary : first, lead 0.050 bits a unit, mixed pieces reach it in 36% (mixed told inside 37% first 36% last 27%); ahead of inside by 0.632 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.050 (true last this far 25.5%, true first this near 61.0%)
+    THE CENTRE, reader glyph pairs: last, lead 2.687 bits a unit, mixed pieces reach it in 0% (mixed told inside 41% first 34% last 25%); ahead of inside by 2.687 (true inside this far 0.0%, true last this near 100.0%); ahead of first by 3.087 (true first this far 0.0%, true last this near 99.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 35% / 82% / 69%; shape 37% / 82% / 70%; vocabulary 38% / 52% / 25%; glyph pairs 20% / 95% / 59%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 72% / 74% / 92%; shape 74% / 74% / 92%; vocabulary 60% / 31% / 48%; glyph pairs 78% / 82% / 86%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 50% P3 36% C4 9% P1 3% L4 1% R4 1% L1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 46% P3 25% P1 11% C4 8% L1 5% R4 3% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 32% P2 25% L1 16% L4 14% C4 6% P1 5% R4 3%
+    reference, pieces of L1 told: all last 74% first 24% inside 1%; shape last 72% first 26% inside 2%
+    reference, pieces of L4 told: all last 66% first 22% inside 12%; shape last 66% inside 18% first 16%
+    reference, pieces of C4 told: all last 34% first 34% inside 32%; shape inside 42% last 30% first 28%
+    reference, pieces of R4 told: all last 37% first 33% inside 30%; shape last 40% inside 32% first 28%
+    null, pieces with the glyphs shuffled inside the words told: all last 70% first 30%; shape last 68% first 27% inside 6%; vocabulary first 66% last 34%; glyph pairs last 69% first 16% inside 16%
+    THE CENTRE, reader all        : last, lead 1.297 bits a unit, mixed pieces reach it in 3% (mixed told inside 38% last 32% first 30%); ahead of inside by 2.863 (true inside this far 0.0%, true last this near 99.5%); ahead of first by 1.297 (true first this far 0.0%, true last this near 44.5%)
+    THE CENTRE, reader shape      : last, lead 1.314 bits a unit, mixed pieces reach it in 3% (mixed told inside 38% last 32% first 30%); ahead of inside by 1.789 (true inside this far 0.0%, true last this near 77.5%); ahead of first by 1.314 (true first this far 0.0%, true last this near 45.0%)
+    THE CENTRE, reader vocabulary : first, lead 0.017 bits a unit, mixed pieces reach it in 84% (mixed told inside 42% last 34% first 24%); ahead of inside by 1.090 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.017 (true last this far 29.5%, true first this near 43.0%)
+    THE CENTRE, reader glyph pairs: last, lead 1.780 bits a unit, mixed pieces reach it in 0% (mixed told inside 42% last 30% first 28%); ahead of inside by 1.780 (true inside this far 0.0%, true last this near 88.0%); ahead of first by 3.505 (true first this far 0.0%, true last this near 97.0%)
+
+
+=== form standing ===
+rows of a place: inside 1 6761, first 1 1824, last 1 1824, inside 23 17442, first 23 2566, last 23 2566
+
+--- size 65 written words (the wheel), form standing ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 90% / 99% / 98%; shape 91% / 96% / 98%; vocabulary 40% / 50% / 72%; glyph pairs 91% / 94% / 96%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 88% / 58% / 100%; shape 89% / 59% / 100%; vocabulary 64% / 48% / 64%; glyph pairs 42% / 54% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 91% P3 4% R4 2% P2 2% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 100%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 83% L1 12% R4 4%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 68% first 25% inside 6%; shape last 76% first 16% inside 8%
+    reference, pieces of C4 told: all inside 54% last 31% first 16%; shape inside 71% last 22% first 8%
+    reference, pieces of R4 told: all inside 40% last 39% first 21%; shape inside 43% last 38% first 18%
+    null, pieces with the glyphs shuffled inside the words told: all first 52% last 48%; shape last 69% first 23% inside 8%; vocabulary first 97% last 3%; glyph pairs last 60% first 31% inside 9%
+    THE WHEEL, reader all        : last, lead 0.812 bits a unit, mixed pieces reach it in 0% (mixed told inside 70% first 18% last 12%); ahead of inside by 0.812 (true inside this far 0.0%, true last this near 43.5%); ahead of first by 0.836 (true first this far 0.0%, true last this near 18.0%)
+    THE WHEEL, reader shape      : last, lead 0.732 bits a unit, mixed pieces reach it in 0% (mixed told inside 67% first 20% last 12%); ahead of inside by 0.732 (true inside this far 0.0%, true last this near 37.0%); ahead of first by 0.831 (true first this far 0.0%, true last this near 16.0%)
+    THE WHEEL, reader vocabulary : last, lead 0.006 bits a unit, mixed pieces reach it in 78% (mixed told first 41% last 30% inside 28%); ahead of inside by 0.080 (true inside this far 0.0%, true last this near 96.5%); ahead of first by 0.006 (true first this far 28.5%, true last this near 29.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.389 bits a unit, mixed pieces reach it in 6% (mixed told inside 82% last 10% first 8%); ahead of inside by 0.389 (true inside this far 0.0%, true last this near 21.5%); ahead of first by 0.812 (true first this far 0.0%, true last this near 14.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 28% / 100% / 94%; shape 26% / 100% / 94%; vocabulary 38% / 50% / 59%; glyph pairs 5% / 100% / 68%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 92% / 89% / 100%; shape 94% / 91% / 100%; vocabulary 66% / 54% / 63%; glyph pairs 94% / 90% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 47% P2 46% C4 6% R4 0% L4 0% P1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 52% P3 42% P1 4% C4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 32% P3 31% L4 26% L1 12%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 74% inside 14% first 12%; shape last 78% inside 20% first 1%
+    reference, pieces of C4 told: all last 39% first 38% inside 24%; shape inside 50% first 28% last 22%
+    reference, pieces of R4 told: all last 38% first 36% inside 26%; shape first 40% last 36% inside 23%
+    null, pieces with the glyphs shuffled inside the words told: all first 62% last 38%; shape last 70% first 28% inside 2%; vocabulary first 100%; glyph pairs last 50% first 39% inside 11%
+    THE WHEEL, reader all        : last, lead 0.491 bits a unit, mixed pieces reach it in 4% (mixed told inside 53% last 27% first 20%); ahead of inside by 0.898 (true inside this far 0.0%, true last this near 15.0%); ahead of first by 0.491 (true first this far 0.0%, true last this near 2.0%)
+    THE WHEEL, reader shape      : last, lead 0.563 bits a unit, mixed pieces reach it in 2% (mixed told inside 56% last 26% first 18%); ahead of inside by 0.721 (true inside this far 0.5%, true last this near 8.0%); ahead of first by 0.563 (true first this far 0.0%, true last this near 3.0%)
+    THE WHEEL, reader vocabulary : first, lead 0.072 bits a unit, mixed pieces reach it in 16% (mixed told last 34% first 34% inside 32%); ahead of inside by 0.249 (true inside this far 0.0%, true first this near 98.0%); ahead of last by 0.072 (true last this far 7.0%, true first this near 69.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.076 bits a unit, mixed pieces reach it in 66% (mixed told inside 52% last 39% first 9%); ahead of inside by 0.076 (true inside this far 1.5%, true last this near 0.0%); ahead of first by 0.426 (true first this far 0.0%, true last this near 0.0%)
+
+--- size 30 written words (the ring 1), form standing ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 79% / 92% / 94%; shape 79% / 92% / 94%; vocabulary 40% / 42% / 64%; glyph pairs 86% / 92% / 89%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 84% / 48% / 96%; shape 81% / 48% / 96%; vocabulary 57% / 44% / 61%; glyph pairs 46% / 53% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 93% P2 2% R4 2% P3 2% C4 1% L1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 96% C4 3% L1 1% P3 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 80% L1 11% R4 8% L4 2%
+    reference, pieces of L1 told: all last 86% first 14%; shape last 87% first 13%
+    reference, pieces of L4 told: all last 69% first 26% inside 4%; shape last 70% first 20% inside 10%
+    reference, pieces of C4 told: all inside 41% last 36% first 22%; shape inside 50% last 30% first 20%
+    reference, pieces of R4 told: all last 38% inside 34% first 28%; shape inside 38% last 36% first 26%
+    null, pieces with the glyphs shuffled inside the words told: all last 57% first 43%; shape last 73% first 23% inside 3%; vocabulary first 99% last 1%; glyph pairs last 61% first 29% inside 10%
+    THE RING 1, reader all        : last, lead 0.839 bits a unit, mixed pieces reach it in 0% (mixed told inside 54% last 24% first 22%); ahead of inside by 0.860 (true inside this far 0.5%, true last this near 55.5%); ahead of first by 0.839 (true first this far 0.0%, true last this near 27.0%)
+    THE RING 1, reader shape      : last, lead 0.757 bits a unit, mixed pieces reach it in 1% (mixed told inside 53% last 24% first 22%); ahead of inside by 0.757 (true inside this far 0.5%, true last this near 46.5%); ahead of first by 0.867 (true first this far 0.0%, true last this near 28.5%)
+    THE RING 1, reader vocabulary : first, lead 0.028 bits a unit, mixed pieces reach it in 50% (mixed told first 40% last 38% inside 22%); ahead of inside by 0.131 (true inside this far 3.0%, true first this near 98.5%); ahead of last by 0.028 (true last this far 20.5%, true first this near 58.5%)
+    THE RING 1, reader glyph pairs: last, lead 0.629 bits a unit, mixed pieces reach it in 2% (mixed told inside 62% last 20% first 18%); ahead of inside by 0.629 (true inside this far 0.0%, true last this near 61.5%); ahead of first by 0.958 (true first this far 0.0%, true last this near 37.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 24% / 95% / 90%; shape 22% / 96% / 91%; vocabulary 39% / 47% / 54%; glyph pairs 11% / 100% / 68%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 86% / 84% / 98%; shape 88% / 88% / 98%; vocabulary 60% / 51% / 58%; glyph pairs 94% / 84% / 98%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 50% P2 45% C4 2% P1 1% L1 0% L4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P3 46% P2 41% P1 6% C4 4% R4 2% L1 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 34% P3 30% L4 22% L1 12% P1 2% R4 0%
+    reference, pieces of L1 told: all last 99% first 1%; shape last 100%
+    reference, pieces of L4 told: all last 74% first 16% inside 10%; shape last 78% inside 18% first 4%
+    reference, pieces of C4 told: all last 38% first 34% inside 28%; shape last 40% inside 36% first 25%
+    reference, pieces of R4 told: all last 48% first 36% inside 16%; shape last 45% inside 28% first 26%
+    null, pieces with the glyphs shuffled inside the words told: all first 69% last 31%; shape last 58% first 37% inside 6%; vocabulary first 100%; glyph pairs last 43% first 40% inside 17%
+    THE RING 1, reader all        : last, lead 0.198 bits a unit, mixed pieces reach it in 54% (mixed told inside 38% last 35% first 26%); ahead of inside by 1.084 (true inside this far 0.0%, true last this near 32.5%); ahead of first by 0.198 (true first this far 0.5%, true last this near 1.5%)
+    THE RING 1, reader shape      : last, lead 0.347 bits a unit, mixed pieces reach it in 26% (mixed told inside 43% last 34% first 22%); ahead of inside by 0.885 (true inside this far 0.0%, true last this near 24.0%); ahead of first by 0.347 (true first this far 0.0%, true last this near 2.0%)
+    THE RING 1, reader vocabulary : first, lead 0.149 bits a unit, mixed pieces reach it in 6% (mixed told first 38% last 37% inside 26%); ahead of inside by 0.348 (true inside this far 0.0%, true first this near 100.0%); ahead of last by 0.149 (true last this far 2.0%, true first this near 82.0%)
+    THE RING 1, reader glyph pairs: last, lead 0.363 bits a unit, mixed pieces reach it in 22% (mixed told inside 42% last 40% first 18%); ahead of inside by 0.363 (true inside this far 1.0%, true last this near 7.0%); ahead of first by 0.573 (true first this far 0.0%, true last this near 1.5%)
+
+--- size 18 written words (the ring 3), form standing ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 72% / 84% / 90%; shape 72% / 85% / 90%; vocabulary 32% / 40% / 54%; glyph pairs 80% / 88% / 89%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 78% / 43% / 95%; shape 76% / 43% / 96%; vocabulary 46% / 42% / 54%; glyph pairs 40% / 56% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 87% P2 5% R4 4% L1 2% P3 2% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 90% L1 4% C4 2% R4 2% P3 2% P2 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 75% L1 16% R4 4% L4 2% P3 2% C4 0% P2 0%
+    reference, pieces of L1 told: all last 84% first 16%; shape last 76% first 22% inside 2%
+    reference, pieces of L4 told: all last 60% first 31% inside 8%; shape last 62% first 27% inside 12%
+    reference, pieces of C4 told: all last 39% inside 34% first 26%; shape inside 40% last 34% first 26%
+    reference, pieces of R4 told: all last 42% first 32% inside 26%; shape last 38% first 34% inside 29%
+    null, pieces with the glyphs shuffled inside the words told: all last 58% first 41% inside 1%; shape last 68% first 29% inside 3%; vocabulary first 97% last 3%; glyph pairs last 48% first 39% inside 13%
+    THE RING 3, reader all        : inside, lead 0.020 bits a unit, mixed pieces reach it in 93% (mixed told inside 44% first 31% last 24%); ahead of first by 0.024 (true first this far 10.0%, true inside this near 19.5%); ahead of last by 0.020 (true last this far 10.0%, true inside this near 16.0%)
+    THE RING 3, reader shape      : inside, lead 0.013 bits a unit, mixed pieces reach it in 97% (mixed told inside 44% first 30% last 26%); ahead of first by 0.148 (true first this far 3.0%, true inside this near 35.0%); ahead of last by 0.013 (true last this far 9.5%, true inside this near 15.0%)
+    THE RING 3, reader vocabulary : first, lead 0.124 bits a unit, mixed pieces reach it in 3% (mixed told last 37% first 37% inside 26%); ahead of inside by 0.124 (true inside this far 11.0%, true first this near 94.5%); ahead of last by 0.132 (true last this far 10.5%, true first this near 82.0%)
+    THE RING 3, reader glyph pairs: inside, lead 0.108 bits a unit, mixed pieces reach it in 70% (mixed told inside 52% first 24% last 24%); ahead of first by 0.640 (true first this far 0.0%, true inside this near 71.5%); ahead of last by 0.108 (true last this far 6.5%, true inside this near 13.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 29% / 89% / 82%; shape 28% / 92% / 83%; vocabulary 38% / 42% / 47%; glyph pairs 12% / 99% / 60%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 80% / 82% / 96%; shape 81% / 82% / 95%; vocabulary 54% / 46% / 52%; glyph pairs 89% / 82% / 97%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 52% P2 44% C4 2% P1 1% L4 1% R4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 44% P3 39% P1 9% C4 4% R4 2% L1 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 30% P3 26% L4 20% L1 18% P1 4% C4 2%
+    reference, pieces of L1 told: all last 87% first 13%; shape last 90% first 10%
+    reference, pieces of L4 told: all last 74% first 18% inside 8%; shape last 74% inside 17% first 10%
+    reference, pieces of C4 told: all last 42% first 30% inside 28%; shape last 46% inside 33% first 22%
+    reference, pieces of R4 told: all last 41% first 36% inside 23%; shape last 43% first 34% inside 22%
+    null, pieces with the glyphs shuffled inside the words told: all first 71% last 29%; shape last 58% first 33% inside 9%; vocabulary first 100%; glyph pairs last 40% first 36% inside 24%
+    THE RING 3, reader all        : first, lead 0.141 bits a unit, mixed pieces reach it in 73% (mixed told inside 38% last 33% first 28%); ahead of inside by 0.141 (true inside this far 8.0%, true first this near 25.0%); ahead of last by 0.638 (true last this far 0.5%, true first this near 20.5%)
+    THE RING 3, reader shape      : inside, lead 0.095 bits a unit, mixed pieces reach it in 74% (mixed told inside 39% last 32% first 30%); ahead of first by 0.095 (true first this far 8.5%, true inside this near 18.5%); ahead of last by 0.507 (true last this far 0.5%, true inside this near 22.0%)
+    THE RING 3, reader vocabulary : first, lead 0.226 bits a unit, mixed pieces reach it in 2% (mixed told last 36% inside 34% first 30%); ahead of inside by 0.236 (true inside this far 1.0%, true first this near 91.0%); ahead of last by 0.226 (true last this far 3.5%, true first this near 90.5%)
+    THE RING 3, reader glyph pairs: first, lead 0.040 bits a unit, mixed pieces reach it in 90% (mixed told inside 41% last 35% first 24%); ahead of inside by 0.040 (true inside this far 5.0%, true first this near 19.5%); ahead of last by 0.540 (true last this far 0.5%, true first this near 13.5%)
+
+--- size 7 written words (the ring 4), form standing ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 57% / 66% / 78%; shape 57% / 68% / 80%; vocabulary 31% / 41% / 50%; glyph pairs 68% / 70% / 77%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 63% / 46% / 84%; shape 62% / 45% / 83%; vocabulary 44% / 40% / 49%; glyph pairs 38% / 48% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 80% P3 5% R4 4% L1 4% P2 3% C4 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 75% L1 10% C4 6% P3 4% R4 3% P2 2%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 55% L1 26% R4 7% L4 4% P3 2% P2 2% C4 2%
+    reference, pieces of L1 told: all last 68% first 28% inside 3%; shape last 70% first 26% inside 4%
+    reference, pieces of L4 told: all last 60% first 27% inside 13%; shape last 60% first 26% inside 13%
+    reference, pieces of C4 told: all last 36% inside 35% first 28%; shape last 42% first 30% inside 28%
+    reference, pieces of R4 told: all last 38% first 34% inside 28%; shape last 40% first 32% inside 28%
+    null, pieces with the glyphs shuffled inside the words told: all last 58% first 40% inside 2%; shape last 68% first 26% inside 7%; vocabulary first 87% last 13%; glyph pairs last 51% first 36% inside 13%
+    THE RING 4, reader all        : last, lead 0.647 bits a unit, mixed pieces reach it in 26% (mixed told inside 38% first 34% last 27%); ahead of inside by 0.649 (true inside this far 10.5%, true last this near 43.5%); ahead of first by 0.647 (true first this far 3.0%, true last this near 34.0%)
+    THE RING 4, reader shape      : last, lead 0.532 bits a unit, mixed pieces reach it in 30% (mixed told inside 42% first 32% last 26%); ahead of inside by 0.675 (true inside this far 8.0%, true last this near 45.0%); ahead of first by 0.532 (true first this far 3.0%, true last this near 31.5%)
+    THE RING 4, reader vocabulary : inside, lead 0.026 bits a unit, mixed pieces reach it in 76% (mixed told first 40% inside 33% last 26%); ahead of first by 0.141 (true first this far 1.0%, true inside this near 99.0%); ahead of last by 0.026 (true last this far 29.5%, true inside this near 62.5%)
+    THE RING 4, reader glyph pairs: last, lead 0.213 bits a unit, mixed pieces reach it in 60% (mixed told inside 48% first 31% last 21%); ahead of inside by 0.213 (true inside this far 7.5%, true last this near 33.0%); ahead of first by 0.353 (true first this far 5.0%, true last this near 19.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 34% / 74% / 79%; shape 33% / 78% / 79%; vocabulary 35% / 40% / 42%; glyph pairs 24% / 90% / 52%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 66% / 70% / 85%; shape 68% / 70% / 83%; vocabulary 43% / 40% / 57%; glyph pairs 78% / 81% / 84%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 40% P2 38% C4 8% P1 7% L4 4% R4 2% L1 2%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 37% P3 30% P1 16% L4 5% L1 4% R4 4% C4 4%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: L1 24% P2 24% P3 21% L4 19% P1 6% C4 4% R4 2%
+    reference, pieces of L1 told: all last 72% first 26% inside 2%; shape last 76% first 22% inside 2%
+    reference, pieces of L4 told: all last 61% first 28% inside 12%; shape last 68% inside 16% first 16%
+    reference, pieces of C4 told: all last 38% inside 32% first 30%; shape last 37% inside 35% first 28%
+    reference, pieces of R4 told: all last 43% first 32% inside 26%; shape last 40% first 34% inside 26%
+    null, pieces with the glyphs shuffled inside the words told: all first 54% last 46%; shape last 62% first 33% inside 4%; vocabulary first 100%; glyph pairs last 38% first 36% inside 27%
+    THE RING 4, reader all        : last, lead 0.661 bits a unit, mixed pieces reach it in 34% (mixed told inside 36% last 34% first 31%); ahead of inside by 0.661 (true inside this far 9.0%, true last this near 27.5%); ahead of first by 0.670 (true first this far 4.0%, true last this near 21.5%)
+    THE RING 4, reader shape      : last, lead 0.468 bits a unit, mixed pieces reach it in 44% (mixed told inside 36% last 35% first 28%); ahead of inside by 0.527 (true inside this far 10.5%, true last this near 24.5%); ahead of first by 0.468 (true first this far 4.5%, true last this near 17.0%)
+    THE RING 4, reader vocabulary : last, lead 0.134 bits a unit, mixed pieces reach it in 40% (mixed told first 39% last 32% inside 28%); ahead of inside by 0.134 (true inside this far 17.5%, true last this near 60.0%); ahead of first by 0.202 (true first this far 10.5%, true last this near 79.5%)
+    THE RING 4, reader glyph pairs: first, lead 0.143 bits a unit, mixed pieces reach it in 80% (mixed told inside 34% last 34% first 33%); ahead of inside by 0.143 (true inside this far 10.5%, true first this near 21.0%); ahead of last by 0.252 (true last this far 3.0%, true first this near 9.5%)
+
+--- size 9 written words (the centre), form standing ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 60% / 76% / 84%; shape 62% / 80% / 84%; vocabulary 36% / 48% / 52%; glyph pairs 70% / 81% / 84%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 72% / 40% / 86%; shape 72% / 38% / 88%; vocabulary 47% / 38% / 52%; glyph pairs 40% / 40% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 82% P3 6% C4 4% R4 3% P2 2% L1 2%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 76% L1 8% R4 6% P3 5% C4 3% P2 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 63% L1 25% R4 4% L4 4% P3 2% C4 2% P2 2%
+    reference, pieces of L1 told: all last 74% first 24% inside 2%; shape last 74% first 24% inside 2%
+    reference, pieces of L4 told: all last 60% first 28% inside 12%; shape last 57% first 29% inside 14%
+    reference, pieces of C4 told: all last 36% inside 36% first 28%; shape inside 39% last 36% first 24%
+    reference, pieces of R4 told: all last 38% first 33% inside 29%; shape last 44% first 35% inside 21%
+    null, pieces with the glyphs shuffled inside the words told: all first 49% last 49% inside 2%; shape last 66% first 27% inside 8%; vocabulary first 94% last 6%; glyph pairs last 52% first 34% inside 13%
+    THE CENTRE, reader all        : last, lead 1.541 bits a unit, mixed pieces reach it in 0% (mixed told inside 46% last 28% first 26%); ahead of inside by 1.541 (true inside this far 1.0%, true last this near 82.5%); ahead of first by 1.587 (true first this far 0.0%, true last this near 66.5%)
+    THE CENTRE, reader shape      : last, lead 1.375 bits a unit, mixed pieces reach it in 0% (mixed told inside 44% last 30% first 26%); ahead of inside by 1.375 (true inside this far 1.0%, true last this near 77.5%); ahead of first by 1.450 (true first this far 0.0%, true last this near 63.5%)
+    THE CENTRE, reader vocabulary : last, lead 0.136 bits a unit, mixed pieces reach it in 12% (mixed told last 40% first 34% inside 26%); ahead of inside by 0.166 (true inside this far 0.5%, true last this near 98.5%); ahead of first by 0.136 (true first this far 14.0%, true last this near 75.0%)
+    THE CENTRE, reader glyph pairs: last, lead 0.552 bits a unit, mixed pieces reach it in 14% (mixed told inside 44% first 30% last 26%); ahead of inside by 0.552 (true inside this far 2.5%, true last this near 49.0%); ahead of first by 1.060 (true first this far 0.0%, true last this near 49.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 36% / 78% / 80%; shape 36% / 80% / 80%; vocabulary 30% / 42% / 47%; glyph pairs 26% / 96% / 50%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 76% / 72% / 90%; shape 74% / 74% / 92%; vocabulary 50% / 46% / 52%; glyph pairs 84% / 77% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 44% P2 41% C4 6% L4 3% P1 2% R4 2% L1 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 41% P3 28% P1 15% C4 7% L1 4% R4 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 24% P3 24% L4 23% L1 20% P1 4% C4 4% R4 2%
+    reference, pieces of L1 told: all last 74% first 26%; shape last 80% first 20% inside 1%
+    reference, pieces of L4 told: all last 68% first 21% inside 11%; shape last 70% inside 17% first 14%
+    reference, pieces of C4 told: all last 42% first 35% inside 23%; shape inside 41% last 36% first 23%
+    reference, pieces of R4 told: all last 44% first 34% inside 22%; shape last 47% first 28% inside 25%
+    null, pieces with the glyphs shuffled inside the words told: all first 56% last 44%; shape last 68% first 23% inside 9%; vocabulary first 97% last 3%; glyph pairs last 53% first 26% inside 21%
+    THE CENTRE, reader all        : last, lead 1.985 bits a unit, mixed pieces reach it in 0% (mixed told last 38% inside 36% first 25%); ahead of inside by 1.985 (true inside this far 0.5%, true last this near 68.0%); ahead of first by 2.001 (true first this far 0.0%, true last this near 59.5%)
+    THE CENTRE, reader shape      : last, lead 1.659 bits a unit, mixed pieces reach it in 0% (mixed told last 38% inside 35% first 27%); ahead of inside by 1.659 (true inside this far 0.5%, true last this near 62.5%); ahead of first by 1.922 (true first this far 0.0%, true last this near 59.0%)
+    THE CENTRE, reader vocabulary : last, lead 0.080 bits a unit, mixed pieces reach it in 54% (mixed told first 40% last 34% inside 25%); ahead of inside by 0.326 (true inside this far 0.0%, true last this near 97.0%); ahead of first by 0.080 (true first this far 27.5%, true last this near 55.5%)
+    THE CENTRE, reader glyph pairs: last, lead 0.187 bits a unit, mixed pieces reach it in 66% (mixed told inside 40% last 34% first 26%); ahead of inside by 0.187 (true inside this far 6.0%, true last this near 9.0%); ahead of first by 1.559 (true first this far 0.0%, true last this near 39.0%)
+
+
+=== form bucket ===
+rows of a place: inside 1 6761, first 1 1824, last 1 1824, inside 23 17442, first 23 2566, last 23 2566
+
+--- size 65 written words (the wheel), form bucket ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 90% / 94% / 94%; shape 88% / 94% / 92%; vocabulary 73% / 14% / 58%; glyph pairs 94% / 91% / 93%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 89% / 58% / 100%; shape 88% / 56% / 100%; vocabulary 69% / 36% / 36%; glyph pairs 36% / 51% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 95% P3 2% R4 2% P2 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 100%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 83% L1 9% R4 8%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 80% inside 12% first 8%; shape last 73% inside 19% first 8%
+    reference, pieces of C4 told: all inside 54% first 24% last 22%; shape inside 61% last 20% first 18%
+    reference, pieces of R4 told: all inside 47% last 38% first 14%; shape inside 52% last 41% first 6%
+    null, pieces with the glyphs shuffled inside the words told: all last 97% first 3%; shape last 87% first 12% inside 1%; vocabulary last 100%; glyph pairs last 90% first 9% inside 1%
+    THE WHEEL, reader all        : last, lead 0.893 bits a unit, mixed pieces reach it in 0% (mixed told inside 66% first 22% last 12%); ahead of inside by 0.893 (true inside this far 0.0%, true last this near 52.0%); ahead of first by 0.979 (true first this far 0.0%, true last this near 23.5%)
+    THE WHEEL, reader shape      : last, lead 0.741 bits a unit, mixed pieces reach it in 0% (mixed told inside 68% first 20% last 12%); ahead of inside by 0.741 (true inside this far 0.0%, true last this near 36.0%); ahead of first by 0.895 (true first this far 0.0%, true last this near 18.0%)
+    THE WHEEL, reader vocabulary : last, lead 0.084 bits a unit, mixed pieces reach it in 0% (mixed told last 42% inside 34% first 24%); ahead of inside by 0.151 (true inside this far 0.0%, true last this near 96.0%); ahead of first by 0.084 (true first this far 0.0%, true last this near 99.0%)
+    THE WHEEL, reader glyph pairs: last, lead 0.307 bits a unit, mixed pieces reach it in 24% (mixed told inside 84% first 10% last 6%); ahead of inside by 0.307 (true inside this far 0.0%, true last this near 17.5%); ahead of first by 0.778 (true first this far 0.0%, true last this near 7.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 30% / 100% / 100%; shape 29% / 98% / 98%; vocabulary 32% / 38% / 60%; glyph pairs 4% / 100% / 75%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 90% / 88% / 98%; shape 92% / 86% / 99%; vocabulary 63% / 52% / 62%; glyph pairs 94% / 84% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 52% P2 43% C4 4% P1 0% L4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 58% P3 34% P1 4% C4 4%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 36% L4 30% P2 28% L1 4% P1 2%
+    reference, pieces of L1 told: all last 100%; shape last 100%
+    reference, pieces of L4 told: all last 88% inside 12%; shape last 80% inside 20%
+    reference, pieces of C4 told: all first 38% last 32% inside 31%; shape inside 54% first 24% last 22%
+    reference, pieces of R4 told: all last 50% inside 44% first 6%; shape inside 51% last 44% first 5%
+    null, pieces with the glyphs shuffled inside the words told: all last 97% first 3%; shape last 76% first 16% inside 9%; vocabulary last 100%; glyph pairs inside 52% last 43% first 4%
+    THE WHEEL, reader all        : last, lead 0.730 bits a unit, mixed pieces reach it in 0% (mixed told inside 62% last 22% first 16%); ahead of inside by 0.998 (true inside this far 0.5%, true last this near 20.5%); ahead of first by 0.730 (true first this far 0.0%, true last this near 2.5%)
+    THE WHEEL, reader shape      : last, lead 0.671 bits a unit, mixed pieces reach it in 0% (mixed told inside 62% last 22% first 15%); ahead of inside by 0.762 (true inside this far 0.5%, true last this near 12.0%); ahead of first by 0.671 (true first this far 0.0%, true last this near 2.5%)
+    THE WHEEL, reader vocabulary : last, lead 0.059 bits a unit, mixed pieces reach it in 10% (mixed told last 42% first 30% inside 28%); ahead of inside by 0.235 (true inside this far 0.0%, true last this near 99.5%); ahead of first by 0.059 (true first this far 5.5%, true last this near 73.0%)
+    THE WHEEL, reader glyph pairs: inside, lead 0.066 bits a unit, mixed pieces reach it in 77% (mixed told inside 62% last 29% first 9%); ahead of first by 0.512 (true first this far 0.0%, true inside this near 19.5%); ahead of last by 0.066 (true last this far 0.0%, true inside this near 2.5%)
+
+--- size 30 written words (the ring 1), form bucket ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 84% / 86% / 97%; shape 82% / 88% / 96%; vocabulary 56% / 20% / 51%; glyph pairs 86% / 92% / 94%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 83% / 46% / 97%; shape 82% / 45% / 97%; vocabulary 74% / 30% / 40%; glyph pairs 28% / 44% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 87% P3 8% R4 2% P2 2% C4 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 94% C4 4% P3 2% R4 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 75% L1 13% R4 10% L4 2% P3 1%
+    reference, pieces of L1 told: all last 97% first 3%; shape last 91% first 9%
+    reference, pieces of L4 told: all last 78% inside 14% first 8%; shape last 76% inside 18% first 6%
+    reference, pieces of C4 told: all inside 39% first 32% last 29%; shape inside 46% last 28% first 26%
+    reference, pieces of R4 told: all inside 39% last 36% first 25%; shape inside 47% last 34% first 18%
+    null, pieces with the glyphs shuffled inside the words told: all last 88% first 12%; shape last 76% first 22% inside 2%; vocabulary last 100%; glyph pairs last 73% first 19% inside 8%
+    THE RING 1, reader all        : last, lead 0.808 bits a unit, mixed pieces reach it in 1% (mixed told inside 62% last 19% first 18%); ahead of inside by 0.808 (true inside this far 0.0%, true last this near 50.0%); ahead of first by 0.892 (true first this far 0.0%, true last this near 27.0%)
+    THE RING 1, reader shape      : last, lead 0.558 bits a unit, mixed pieces reach it in 6% (mixed told inside 62% last 20% first 18%); ahead of inside by 0.558 (true inside this far 0.5%, true last this near 28.0%); ahead of first by 0.754 (true first this far 0.0%, true last this near 18.0%)
+    THE RING 1, reader vocabulary : last, lead 0.138 bits a unit, mixed pieces reach it in 0% (mixed told inside 46% last 30% first 24%); ahead of inside by 0.250 (true inside this far 0.0%, true last this near 99.0%); ahead of first by 0.138 (true first this far 0.0%, true last this near 100.0%)
+    THE RING 1, reader glyph pairs: last, lead 0.327 bits a unit, mixed pieces reach it in 29% (mixed told inside 76% last 14% first 10%); ahead of inside by 0.327 (true inside this far 0.5%, true last this near 25.0%); ahead of first by 0.821 (true first this far 0.0%, true last this near 16.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 32% / 96% / 97%; shape 32% / 96% / 94%; vocabulary 36% / 40% / 56%; glyph pairs 7% / 100% / 71%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 89% / 80% / 98%; shape 88% / 79% / 98%; vocabulary 55% / 44% / 55%; glyph pairs 94% / 84% / 99%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 49% P2 42% C4 4% P1 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 51% P3 40% C4 5% P1 3% R4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 30% P3 30% L4 30% L1 10% P1 2%
+    reference, pieces of L1 told: all last 100%; shape last 98% first 2%
+    reference, pieces of L4 told: all last 85% inside 12% first 2%; shape last 79% inside 20% first 1%
+    reference, pieces of C4 told: all inside 36% first 34% last 29%; shape inside 42% last 32% first 26%
+    reference, pieces of R4 told: all last 56% inside 28% first 16%; shape last 49% inside 34% first 16%
+    null, pieces with the glyphs shuffled inside the words told: all last 83% first 17%; shape last 73% first 20% inside 7%; vocabulary last 100%; glyph pairs last 50% inside 42% first 8%
+    THE RING 1, reader all        : last, lead 0.455 bits a unit, mixed pieces reach it in 18% (mixed told inside 46% last 30% first 24%); ahead of inside by 1.160 (true inside this far 0.0%, true last this near 36.0%); ahead of first by 0.455 (true first this far 0.0%, true last this near 2.5%)
+    THE RING 1, reader shape      : last, lead 0.352 bits a unit, mixed pieces reach it in 26% (mixed told inside 47% last 31% first 22%); ahead of inside by 0.833 (true inside this far 0.0%, true last this near 22.5%); ahead of first by 0.352 (true first this far 0.5%, true last this near 0.5%)
+    THE RING 1, reader vocabulary : last, lead 0.103 bits a unit, mixed pieces reach it in 6% (mixed told first 41% inside 30% last 28%); ahead of inside by 0.327 (true inside this far 0.5%, true last this near 99.0%); ahead of first by 0.103 (true first this far 2.5%, true last this near 88.0%)
+    THE RING 1, reader glyph pairs: inside, lead 0.016 bits a unit, mixed pieces reach it in 95% (mixed told inside 57% last 32% first 11%); ahead of first by 0.627 (true first this far 0.5%, true inside this near 31.0%); ahead of last by 0.016 (true last this far 1.0%, true inside this near 1.0%)
+
+--- size 18 written words (the ring 3), form bucket ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 68% / 85% / 89%; shape 68% / 85% / 86%; vocabulary 60% / 16% / 52%; glyph pairs 81% / 84% / 84%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 74% / 45% / 92%; shape 76% / 45% / 94%; vocabulary 64% / 29% / 46%; glyph pairs 35% / 46% / 100%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 93% R4 4% P3 2% P2 1%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 91% C4 5% R4 2% P2 1% P3 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 74% L1 14% R4 6% P3 2% P2 1% L4 1% C4 0%
+    reference, pieces of L1 told: all last 88% first 12%; shape last 80% first 19% inside 0%
+    reference, pieces of L4 told: all last 71% inside 18% first 10%; shape last 64% inside 22% first 13%
+    reference, pieces of C4 told: all inside 36% last 34% first 30%; shape inside 38% first 35% last 28%
+    reference, pieces of R4 told: all last 44% inside 32% first 23%; shape last 38% inside 32% first 30%
+    null, pieces with the glyphs shuffled inside the words told: all last 93% first 6% inside 1%; shape last 82% first 11% inside 7%; vocabulary last 100%; glyph pairs last 74% first 17% inside 9%
+    THE RING 3, reader all        : last, lead 0.290 bits a unit, mixed pieces reach it in 37% (mixed told inside 44% first 33% last 24%); ahead of inside by 0.290 (true inside this far 7.0%, true last this near 22.0%); ahead of first by 0.443 (true first this far 1.0%, true last this near 13.0%)
+    THE RING 3, reader shape      : last, lead 0.121 bits a unit, mixed pieces reach it in 70% (mixed told inside 44% first 34% last 22%); ahead of inside by 0.121 (true inside this far 11.5%, true last this near 15.5%); ahead of first by 0.350 (true first this far 1.0%, true last this near 10.5%)
+    THE RING 3, reader vocabulary : last, lead 0.093 bits a unit, mixed pieces reach it in 5% (mixed told inside 44% last 42% first 14%); ahead of inside by 0.169 (true inside this far 3.5%, true last this near 86.0%); ahead of first by 0.093 (true first this far 4.5%, true last this near 91.5%)
+    THE RING 3, reader glyph pairs: last, lead 0.009 bits a unit, mixed pieces reach it in 96% (mixed told inside 54% first 25% last 21%); ahead of inside by 0.009 (true inside this far 5.5%, true last this near 15.5%); ahead of first by 0.642 (true first this far 0.0%, true last this near 13.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 33% / 84% / 93%; shape 34% / 84% / 93%; vocabulary 34% / 29% / 45%; glyph pairs 12% / 98% / 66%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 85% / 82% / 96%; shape 86% / 83% / 94%; vocabulary 60% / 46% / 54%; glyph pairs 91% / 80% / 96%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P3 47% P2 47% C4 2% R4 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 47% P3 30% C4 10% P1 8% L1 2% R4 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P2 33% L4 28% P3 26% L1 10% P1 2% R4 1%
+    reference, pieces of L1 told: all last 96% first 4%; shape last 92% first 8%
+    reference, pieces of L4 told: all last 80% inside 17% first 3%; shape last 74% inside 23% first 4%
+    reference, pieces of C4 told: all last 36% first 35% inside 28%; shape inside 36% last 36% first 29%
+    reference, pieces of R4 told: all last 52% inside 28% first 20%; shape last 43% inside 32% first 26%
+    null, pieces with the glyphs shuffled inside the words told: all last 88% first 12%; shape last 79% first 13% inside 8%; vocabulary last 100%; glyph pairs inside 46% last 40% first 14%
+    THE RING 3, reader all        : first, lead 0.032 bits a unit, mixed pieces reach it in 94% (mixed told inside 48% last 32% first 20%); ahead of inside by 0.032 (true inside this far 9.0%, true first this near 19.0%); ahead of last by 0.262 (true last this far 1.5%, true first this near 4.5%)
+    THE RING 3, reader shape      : inside, lead 0.055 bits a unit, mixed pieces reach it in 86% (mixed told inside 50% last 31% first 20%); ahead of first by 0.055 (true first this far 15.5%, true inside this near 13.0%); ahead of last by 0.423 (true last this far 1.0%, true inside this near 20.5%)
+    THE RING 3, reader vocabulary : last, lead 0.106 bits a unit, mixed pieces reach it in 10% (mixed told inside 37% first 32% last 30%); ahead of inside by 0.193 (true inside this far 2.0%, true last this near 83.5%); ahead of first by 0.106 (true first this far 5.0%, true last this near 80.0%)
+    THE RING 3, reader glyph pairs: first, lead 0.170 bits a unit, mixed pieces reach it in 69% (mixed told inside 55% last 29% first 16%); ahead of inside by 0.170 (true inside this far 2.5%, true first this near 26.5%); ahead of last by 0.672 (true last this far 0.0%, true first this near 13.5%)
+
+--- size 7 written words (the ring 4), form bucket ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 64% / 74% / 82%; shape 60% / 72% / 81%; vocabulary 50% / 17% / 48%; glyph pairs 70% / 74% / 78%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 62% / 42% / 87%; shape 62% / 43% / 90%; vocabulary 55% / 20% / 42%; glyph pairs 38% / 40% / 94%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 75% P3 6% C4 6% R4 6% P2 5% L1 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 74% C4 8% R4 6% P3 6% L1 4% P2 2%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 69% L1 16% R4 6% P3 2% L4 2% P2 2% C4 1%
+    reference, pieces of L1 told: all last 76% first 21% inside 4%; shape last 72% first 22% inside 6%
+    reference, pieces of L4 told: all last 61% inside 20% first 20%; shape last 63% inside 20% first 18%
+    reference, pieces of C4 told: all inside 35% last 32% first 32%; shape inside 42% last 31% first 27%
+    reference, pieces of R4 told: all last 41% inside 30% first 30%; shape inside 38% last 36% first 26%
+    null, pieces with the glyphs shuffled inside the words told: all last 84% first 16%; shape last 72% first 21% inside 7%; vocabulary last 99% inside 1%; glyph pairs last 57% first 23% inside 20%
+    THE RING 4, reader all        : last, lead 0.604 bits a unit, mixed pieces reach it in 22% (mixed told inside 34% first 33% last 32%); ahead of inside by 0.710 (true inside this far 3.0%, true last this near 42.0%); ahead of first by 0.604 (true first this far 4.5%, true last this near 21.5%)
+    THE RING 4, reader shape      : last, lead 0.708 bits a unit, mixed pieces reach it in 14% (mixed told inside 36% first 34% last 31%); ahead of inside by 0.871 (true inside this far 2.5%, true last this near 52.0%); ahead of first by 0.708 (true first this far 4.0%, true last this near 27.0%)
+    THE RING 4, reader vocabulary : inside, lead 0.055 bits a unit, mixed pieces reach it in 43% (mixed told inside 45% last 44% first 11%); ahead of first by 0.055 (true first this far 23.0%, true inside this near 73.0%); ahead of last by 0.160 (true last this far 7.5%, true inside this near 82.0%)
+    THE RING 4, reader glyph pairs: last, lead 0.148 bits a unit, mixed pieces reach it in 68% (mixed told inside 46% last 28% first 27%); ahead of inside by 0.148 (true inside this far 11.5%, true last this near 27.0%); ahead of first by 0.159 (true first this far 7.0%, true last this near 8.5%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 35% / 76% / 81%; shape 32% / 74% / 82%; vocabulary 44% / 36% / 40%; glyph pairs 26% / 96% / 51%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 70% / 70% / 88%; shape 70% / 72% / 87%; vocabulary 43% / 36% / 46%; glyph pairs 78% / 78% / 90%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 46% P3 38% P1 6% C4 4% L4 4% R4 3%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 42% P3 23% P1 16% C4 8% R4 6% L4 3% L1 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 26% L4 22% P2 22% L1 15% P1 11% C4 3% R4 2%
+    reference, pieces of L1 told: all last 83% first 14% inside 2%; shape last 82% first 16% inside 2%
+    reference, pieces of L4 told: all last 78% inside 18% first 4%; shape last 70% inside 20% first 10%
+    reference, pieces of C4 told: all last 40% first 34% inside 26%; shape inside 36% last 33% first 31%
+    reference, pieces of R4 told: all last 50% inside 27% first 24%; shape last 44% inside 34% first 22%
+    null, pieces with the glyphs shuffled inside the words told: all last 76% first 19% inside 6%; shape last 59% first 24% inside 17%; vocabulary last 100%; glyph pairs inside 46% last 38% first 17%
+    THE RING 4, reader all        : last, lead 0.470 bits a unit, mixed pieces reach it in 50% (mixed told inside 41% last 30% first 29%); ahead of inside by 0.686 (true inside this far 6.5%, true last this near 24.5%); ahead of first by 0.470 (true first this far 4.0%, true last this near 13.5%)
+    THE RING 4, reader shape      : last, lead 0.654 bits a unit, mixed pieces reach it in 29% (mixed told inside 42% last 30% first 28%); ahead of inside by 0.757 (true inside this far 5.0%, true last this near 30.0%); ahead of first by 0.654 (true first this far 2.0%, true last this near 15.5%)
+    THE RING 4, reader vocabulary : first, lead 0.114 bits a unit, mixed pieces reach it in 32% (mixed told last 34% inside 34% first 32%); ahead of inside by 0.114 (true inside this far 15.5%, true first this near 76.0%); ahead of last by 0.185 (true last this far 5.5%, true first this near 86.5%)
+    THE RING 4, reader glyph pairs: first, lead 0.248 bits a unit, mixed pieces reach it in 66% (mixed told inside 42% last 30% first 28%); ahead of inside by 0.248 (true inside this far 6.5%, true first this near 33.5%); ahead of last by 0.408 (true last this far 0.5%, true first this near 12.0%)
+
+--- size 9 written words (the centre), form bucket ---
+  learned in hand 1
+    known answer, the place told right on the pieces of hand 1: all 56% / 74% / 86%; shape 58% / 73% / 85%; vocabulary 56% / 14% / 52%; glyph pairs 72% / 74% / 83%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 70% / 38% / 88%; shape 68% / 41% / 90%; vocabulary 62% / 15% / 43%; glyph pairs 39% / 41% / 95%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hand 1 as: P1 82% C4 8% P3 3% P2 2% R4 2% L1 2% L4 0%
+    reference, the seven classes (reader all) tell the pieces of first of hand 1 as: P1 82% C4 6% R4 5% L1 4% P3 3% P2 1%
+    reference, the seven classes (reader all) tell the pieces of last of hand 1 as: P1 62% L1 24% R4 6% L4 2% P3 2% C4 2% P2 1%
+    reference, pieces of L1 told: all last 78% first 20% inside 2%; shape last 77% first 20% inside 3%
+    reference, pieces of L4 told: all last 70% first 16% inside 14%; shape last 61% inside 22% first 18%
+    reference, pieces of C4 told: all last 36% inside 33% first 31%; shape last 36% first 34% inside 30%
+    reference, pieces of R4 told: all last 41% inside 36% first 22%; shape last 38% inside 36% first 26%
+    null, pieces with the glyphs shuffled inside the words told: all last 83% first 14% inside 2%; shape last 70% first 24% inside 6%; vocabulary last 100%; glyph pairs last 67% first 20% inside 13%
+    THE CENTRE, reader all        : last, lead 1.645 bits a unit, mixed pieces reach it in 0% (mixed told inside 39% last 30% first 30%); ahead of inside by 1.645 (true inside this far 0.0%, true last this near 86.5%); ahead of first by 1.756 (true first this far 0.0%, true last this near 69.5%)
+    THE CENTRE, reader shape      : last, lead 1.550 bits a unit, mixed pieces reach it in 0% (mixed told inside 36% last 33% first 32%); ahead of inside by 1.550 (true inside this far 0.0%, true last this near 84.5%); ahead of first by 1.703 (true first this far 0.0%, true last this near 66.5%)
+    THE CENTRE, reader vocabulary : last, lead 0.053 bits a unit, mixed pieces reach it in 36% (mixed told inside 46% last 39% first 16%); ahead of inside by 0.095 (true inside this far 18.5%, true last this near 67.0%); ahead of first by 0.053 (true first this far 19.0%, true last this near 69.0%)
+    THE CENTRE, reader glyph pairs: last, lead 0.583 bits a unit, mixed pieces reach it in 14% (mixed told inside 41% last 31% first 28%); ahead of inside by 0.583 (true inside this far 1.5%, true last this near 48.0%); ahead of first by 1.103 (true first this far 0.5%, true last this near 38.0%)
+  learned in hands 2 and 3
+    known answer, the place told right on the pieces of hand 1: all 36% / 76% / 85%; shape 35% / 78% / 82%; vocabulary 36% / 28% / 45%; glyph pairs 18% / 95% / 56%   (inside / first / last)
+    known answer, the place told right on the pieces of hands 2 and 3: all 76% / 74% / 92%; shape 74% / 75% / 92%; vocabulary 48% / 38% / 42%; glyph pairs 79% / 79% / 91%   (inside / first / last)
+    reference, the seven classes (reader all) tell the pieces of inside of hands 2 and 3 as: P2 46% P3 42% C4 4% P1 3% R4 2% L4 2%
+    reference, the seven classes (reader all) tell the pieces of first of hands 2 and 3 as: P2 42% P3 31% P1 14% C4 6% R4 3% L1 3% L4 2%
+    reference, the seven classes (reader all) tell the pieces of last of hands 2 and 3 as: P3 27% P2 26% L4 20% L1 18% P1 6% R4 2% C4 2%
+    reference, pieces of L1 told: all last 88% first 10% inside 1%; shape last 84% first 15% inside 1%
+    reference, pieces of L4 told: all last 78% inside 18% first 4%; shape last 74% inside 22% first 4%
+    reference, pieces of C4 told: all first 40% last 34% inside 26%; shape inside 35% first 32% last 32%
+    reference, pieces of R4 told: all last 48% inside 30% first 22%; shape last 43% inside 28% first 28%
+    null, pieces with the glyphs shuffled inside the words told: all last 73% first 23% inside 3%; shape last 61% first 26% inside 13%; vocabulary last 100%; glyph pairs inside 49% last 33% first 18%
+    THE CENTRE, reader all        : last, lead 2.061 bits a unit, mixed pieces reach it in 0% (mixed told inside 44% last 31% first 24%); ahead of inside by 2.061 (true inside this far 0.5%, true last this near 71.5%); ahead of first by 2.323 (true first this far 0.0%, true last this near 63.5%)
+    THE CENTRE, reader shape      : last, lead 1.808 bits a unit, mixed pieces reach it in 0% (mixed told inside 44% last 30% first 25%); ahead of inside by 1.808 (true inside this far 0.5%, true last this near 59.5%); ahead of first by 2.295 (true first this far 0.0%, true last this near 62.5%)
+    THE CENTRE, reader vocabulary : last, lead 0.028 bits a unit, mixed pieces reach it in 74% (mixed told inside 38% last 34% first 28%); ahead of inside by 0.252 (true inside this far 7.0%, true last this near 89.0%); ahead of first by 0.028 (true first this far 28.5%, true last this near 48.5%)
+    THE CENTRE, reader glyph pairs: last, lead 0.253 bits a unit, mixed pieces reach it in 62% (mixed told inside 41% last 33% first 26%); ahead of inside by 0.253 (true inside this far 3.5%, true last this near 15.5%); ahead of first by 1.781 (true first this far 0.0%, true last this near 39.0%)
+
+
+=== summary: the place every reader tells of the wheel, and the places not shut out ===
+written  wheel   learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+written  wheel   learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+written  ring 1  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+written  ring 1  learned in hands 2 and 3 : all last (not shut out: last);  shape first (not shut out: first);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+written  ring 3  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last inside);  vocabulary last (not shut out: last first);  glyph pairs inside (not shut out: inside last)
+written  ring 3  learned in hands 2 and 3 : all first (not shut out: first inside);  shape inside (not shut out: inside first);  vocabulary first (not shut out: first inside last);  glyph pairs inside (not shut out: inside)
+written  ring 4  learned in hand 1        : all last (not shut out: last inside);  shape last (not shut out: last inside);  vocabulary inside (not shut out: inside first last);  glyph pairs inside (not shut out: inside last)
+written  ring 4  learned in hands 2 and 3 : all inside (not shut out: inside last);  shape inside (not shut out: inside last);  vocabulary inside (not shut out: inside first last);  glyph pairs inside (not shut out: inside)
+written  centre  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+written  centre  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+careful  wheel   learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+careful  wheel   learned in hands 2 and 3 : all first (not shut out: first);  shape last (not shut out: last inside);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last inside)
+careful  ring 1  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+careful  ring 1  learned in hands 2 and 3 : all first (not shut out: first);  shape first (not shut out: first);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+careful  ring 3  learned in hand 1        : all last (not shut out: last inside);  shape last (not shut out: last inside);  vocabulary first (not shut out: first inside last);  glyph pairs inside (not shut out: inside first last)
+careful  ring 3  learned in hands 2 and 3 : all first (not shut out: first inside);  shape first (not shut out: first inside);  vocabulary first (not shut out: first inside last);  glyph pairs first (not shut out: first inside)
+careful  ring 4  learned in hand 1        : all last (not shut out: last inside first);  shape last (not shut out: last inside first);  vocabulary inside (not shut out: inside last);  glyph pairs last (not shut out: last inside first)
+careful  ring 4  learned in hands 2 and 3 : all first (not shut out: first inside last);  shape first (not shut out: first inside last);  vocabulary inside (not shut out: inside last);  glyph pairs first (not shut out: first inside)
+careful  centre  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last inside);  vocabulary first (not shut out: first inside last);  glyph pairs last (not shut out: last)
+careful  centre  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+loose    wheel   learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+loose    wheel   learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+loose    ring 1  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+loose    ring 1  learned in hands 2 and 3 : all last (not shut out: last first);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+loose    ring 3  learned in hand 1        : all last (not shut out: last inside);  shape last (not shut out: last inside);  vocabulary last (not shut out: last inside first);  glyph pairs inside (not shut out: inside first last)
+loose    ring 3  learned in hands 2 and 3 : all first (not shut out: first inside);  shape first (not shut out: first inside);  vocabulary last (not shut out: last inside first);  glyph pairs first (not shut out: first inside)
+loose    ring 4  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary inside (not shut out: inside first last);  glyph pairs last (not shut out: last inside)
+loose    ring 4  learned in hands 2 and 3 : all last (not shut out: last inside);  shape last (not shut out: last inside);  vocabulary inside (not shut out: inside first last);  glyph pairs inside (not shut out: inside first last)
+loose    centre  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+loose    centre  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+standing wheel   learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last)
+standing wheel   learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first last);  glyph pairs last (not shut out: last)
+standing ring 1  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first inside last);  glyph pairs last (not shut out: last)
+standing ring 1  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary first (not shut out: first);  glyph pairs last (not shut out: last)
+standing ring 3  learned in hand 1        : all inside (not shut out: inside first last);  shape inside (not shut out: inside first last);  vocabulary first (not shut out: first inside last);  glyph pairs inside (not shut out: inside last)
+standing ring 3  learned in hands 2 and 3 : all first (not shut out: first inside);  shape inside (not shut out: inside first);  vocabulary first (not shut out: first last);  glyph pairs first (not shut out: first inside)
+standing ring 4  learned in hand 1        : all last (not shut out: last inside first);  shape last (not shut out: last inside first);  vocabulary inside (not shut out: inside last);  glyph pairs last (not shut out: last inside first)
+standing ring 4  learned in hands 2 and 3 : all last (not shut out: last inside first);  shape last (not shut out: last inside first);  vocabulary last (not shut out: last inside first);  glyph pairs first (not shut out: first inside last)
+standing centre  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last inside)
+standing centre  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs last (not shut out: last inside)
+bucket   wheel   learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last);  glyph pairs last (not shut out: last)
+bucket   wheel   learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs inside (not shut out: inside)
+bucket   ring 1  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last);  glyph pairs last (not shut out: last)
+bucket   ring 1  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last first);  glyph pairs inside (not shut out: inside)
+bucket   ring 3  learned in hand 1        : all last (not shut out: last inside);  shape last (not shut out: last inside);  vocabulary last (not shut out: last inside first);  glyph pairs last (not shut out: last inside)
+bucket   ring 3  learned in hands 2 and 3 : all first (not shut out: first inside);  shape inside (not shut out: inside first);  vocabulary last (not shut out: last first);  glyph pairs first (not shut out: first inside)
+bucket   ring 4  learned in hand 1        : all last (not shut out: last inside first);  shape last (not shut out: last inside first);  vocabulary inside (not shut out: inside first last);  glyph pairs last (not shut out: last inside first)
+bucket   ring 4  learned in hands 2 and 3 : all last (not shut out: last inside first);  shape last (not shut out: last inside);  vocabulary first (not shut out: first inside last);  glyph pairs first (not shut out: first inside)
+bucket   centre  learned in hand 1        : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last inside first);  glyph pairs last (not shut out: last)
+bucket   centre  learned in hands 2 and 3 : all last (not shut out: last);  shape last (not shut out: last);  vocabulary last (not shut out: last inside first);  glyph pairs last (not shut out: last inside)

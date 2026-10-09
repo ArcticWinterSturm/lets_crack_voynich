@@ -1,0 +1,402 @@
+DRUH TEXTU: jako co se chovají slova kola f57v
+==============================================
+
+Otázka RemoteFox (9. 10. 2026 večer): „pokud je celý text šifrovaný; čím je šifrovaná šifrovací
+pomůcka? možná ty slova na ní nejsou šifrované? nebo jsou šifrované stejně jako popisky? zjisti“
+
+Moje část: chovají se slova kola (celek 65 slov; prstenec 1 30 slov; prstenec 3 18 slov; prstenec 4
+7 slov; nápisy středu 9 slov; vně kruhu 1 slovo) jako
+  (a) běžný text odstavců, zvlášť text ruky 1, která kolo psala,
+  (b) popisky u kreseb,
+  (c) text psaný do kruhu a po paprscích jinde v knize,
+  (d) nic z toho (slova, která slovy rukopisu nejsou)?
+
+Co jsem přečetla, než jsem měřila (9. 10. 2026, 21:35 až 21:45)
+----------------------------------------------------------------
+remotefox_analyza_kola.md celé; SYSTEM.md; docs/system/korpusy.md; VLASTNOSTI.md (Znaky až Popisky a
+obrázky); EXPERIMENTY.md „Pasti při měření“ a zápisy D9, D16, D17, P10, I1, I2, I5, I34;
+remotefox_analyza_spojeni_dokumentu.md od začátku po „Kde to stojí“; moduly f57v_reading, f57v_words,
+corpus, unglued (Cutter, fits, manuscript_cutter). V logu grep „slova kola“: druh textu kola proti
+stejně velkým kusům knihy nikdo neměřil; změřeno je jen, kde slova kola stojí jinde (I64 až I66).
+
+Co z přečteného beru jako hotové rysy druhu (neměřím znovu, jen je používám jako míry):
+- popisek: jádro na k má začátek ok v 92 %, qok ve 2 % (D9); koncovka -y 19,6 %, -ey 0,4 % (uprostřed
+  řádku 9,5 % a 6,2 %; D16); 47 % popisků se v textu nevyskytuje (I2); popisky jsou delší (P10);
+- první slovo řádku: znak navíc d, y, s (A21); poslední slovo řádku: -m, -ry, -ly (A28);
+- ruka 1 = podoba A (chol, daiin, málo -edy), ruce 2 a 3 = podoba B.
+
+Past, na kterou si dávám pozor: kruhový text jinde v knize psala ruka 4 (2 020 slov) a ruka 2 (190),
+popisky ruka 4 (715), ruka 1 (283), ruka 2 (136). Kolo psala podle hlavičky přepisu ruka 1, která jiný
+kruhový text nemá. „Druh“ a „ruka“ se tedy pletou. Proto: (1) třídy jsou druh × ruka (P1, P2, P3, L1,
+L4, C4, R4), (2) tři malé kusy nechám úplně mimo učení a zeptám se, jestli je test zařadí podle druhu,
+nebo podle ruky: popisky ruky 2 (L2), odstavce ruky 4 (P4), kruhový text ruky 2 (C2). To je přesně
+situace kola (ruka píše druh, který od ní jinde není).
+
+Plán měření (zapsaný před měřením)
+----------------------------------
+Všechno v pěti podobách: jak je psán (), opatrný řez, volný řez, samostatná slova, bucket. Slova kola
+beru z našeho čtení (f57v_reading.joined, značky pryč) a řežu pravidly naučenými na rukopisu bez f57v.
+Kus knihy = tolik řádků tabulky jedné třídy jdoucích za sebou, kolik má kolo nebo jeho část psaných
+slov, přečtených v téže podobě. Všechny počty „stojí slovo jinde“ jsou bez vlastní stránky a bez f57v.
+
+1. Stupnice „slovo knihy – neslovo“ (pro odpověď „nešifrované“):
+   míry: podíl slov ve vzorci (unglued.fits), průměrná věrohodnost znaku podle dvojic znaků knihy
+   (bez vlastní stránky), podíl slov, která stojí i jinde.
+   neslova: (i) slova knihy se znaky zamíchanými uvnitř slova, (ii) slova jiných jazyků (latina,
+   italština, němčina, čeština, kastilština…) přepsaná do znaků rukopisu podle pořadí četnosti,
+   (iii) slova losovaná znak po znaku podle jednoho a dvou předchozích znaků (řetěz) jako mezistupeň.
+   kontrola se známou odpovědí: kus knihy, kde je 10 / 25 / 50 / 100 % slov nahrazeno neslovy; jak
+   často to míra pozná při 65, 30, 18, 9, 7 slovech.
+   nula: skutečné kusy knihy; poplach smí být nejvýš ve 2,5 %.
+2. Druh: naivní Bayes nad rysy slova (první znak, koncovka, vysoký znak, lavice, počet e, délka, ve
+   vzorci, kolikrát jinde, jestli jinde stojí jako popisek / v kruhu / v odstavci), učený bez stránek
+   zkoušeného kusu. Vedle něj: jen tvar, jen slovník, a nezávislý model dvojic znaků pro každou třídu.
+   kontrola se známou odpovědí: kusy knihy známé třídy (jak často je pozná, po velikostech), a kusy
+   mimo učení (L2, P4, C2).
+   nula: třída rozdělená napůl po stránkách (přesnost musí být 50 %); kus namíchaný ze všech tříd (kam
+   ho test dá a s jakým odstupem: pásmo „nelze rozhodnout“); kus se zamíchanými znaky.
+3. Tvar podle místa v kusu psaní: slovo uvnitř / první / poslední.
+4. Kolo a jeho části.
+
+PŘEDPOVĚĎ (zapsaná 9. 10. 2026 ve 21:50, před prvním měřením)
+--------------------------------------------------------------
+P1. Neslova. Kolo jako celek leží na všech třech mírách uvnitř rozsahu slov knihy a daleko od
+    zamíchaných i cizích slov. Čekám ve vzorci 60 až 70 % slov kola (odstavce ruky 1 kolem 75 až 80 %,
+    popisky a kruhy 60 až 70 %, zamíchaná slova pod 25 %, cizí pod 15 %). Stojí jinde: kolo 63 % slov
+    (41 z 65, to je známé), odstavce ruky 1 kolem 80 až 85 %, popisky 55 až 65 %, kruhy 70 až 75 %,
+    zamíchaná 10 až 20 %, cizí pod 5 %. Tedy „nešifrované“ pro celek a pro prstence 1 a 3 padne.
+    U středu (9 slov) a čtvrtého prstence (7 slov) test nepozná ani kus, kde je polovina slov neslov;
+    tam čekám „slabé“.
+P2. Druh, celek. Nejblíž kruhovému textu ruky 4 (C4) nebo jejím popiskům (L4), ne odstavcům ruky 1:
+    kolo má ok-/ot- s koncovkami ar, al, y, ey a jen deset slov s lavicí ze 65, kdežto ruka 1 píše
+    chol, chor, shol. Na úrovni druhu (odstavec / popisek / kruh) čekám u M = 65 správně aspoň 85 %
+    kusů; rozlišení popisek proti kruhu téže ruky čekám slabé (65 až 75 %).
+P3. Proti „jako popisky“ mluví koncovka: kolo má -ey/-eey u 5 slov ze 65 (okey, otey 2×, okeey,
+    ofchey), popisky skoro nikdy (0,4 %). Čekám proto kruh spíš než popisek.
+P4. Části. Prstenec 1 (30 slov): kruh nebo první slovo řádku (hodně slov na d- a s-: soeos, sos, sar,
+    saly, saiin, dkals, ddal, dshdy, daiir, dydas, defo, daram). Prstenec 3 (18): nerozhodne mezi
+    kruhem a odstavcem. Prstenec 4 (7; aiin, ar, dar, teodar, otodal, sheky, oteeody): běžná slova,
+    odstavec nebo kruh, bez jistoty. Střed (9; 7 z 9 jen tady, dlouhá slepená slova): popisek, pokud
+    vůbec něco.
+P5. Tři kusy mimo učení: čekám, že vyhraje druh u L2 (popisky ruky 2 půjdou k popiskům), a že u P4
+    a C2 to bude půl na půl. Jestli u nich vyhraje ruka, je verdikt o kole „druh nelze oddělit od ruky“.
+P6. Odpověď RemoteFox, jak ji čekám: „nešifrované“ ne (pro celek a prstence 1 a 3 spolehlivě, pro
+    střed a čtvrtý prstenec slabě); mezi „jako text“ a „jako popisky“ vyjde třetí možnost, „jako
+    kruhový text“, tedy tvary, jakými ruka 4 píše do kruhů a k nim.
+
+
+CO JSEM ZMĚŘILA (9. 10. 2026, 21:50 až 22:45)
+=============================================
+Skripty a výpisy jsou v téhle složce (seznam na konci). Čísla níž jsou opsaná z výpisů; kde neříkám
+jinak, jde o podobu „jak je psán“ a o čtenáře nad všemi rysy slova („all“).
+
+Slovník pro čtení čísel:
+- třída = druh lokusu a ruka: P1, P2, P3 odstavce rukou 1, 2, 3; L1, L4 popisky rukou 1 a 4; C4 kruhy
+  ruky 4; R4 paprsky ruky 4. Mimo učení: L2, P4, C2, P5, L5.
+- kus = tolik řádků tabulky jedné třídy za sebou, kolik má část kola psaných slov; čte se vždy bez
+  svých stránek (ty jsou vynechané ze všech tříd i z počtů knihy).
+- „vyloučeno“ = tak daleko směrem k nejbližší třídě jako kolo leží méně než 2,5 % pravých kusů té třídy.
+- kusů, které se nepřekrývají, je u 65 slov: P1 162, P2 166, P3 181, L1 4, L4 11, C4 31, R4 5, L2 2,
+  P4 8, C2 2. Vyloučení malé třídy (L1, R4, L2, C2) je proto vždycky jen slabé.
+
+0. Slova kola v pěti podobách a kontrola pravidel řezu (a_forms.py)
+-------------------------------------------------------------------
+- Kolo v našem čtení: 65 psaných slov, 60 různých; prstenec 1 30 slov v 11 bězích mezi značkami,
+  prstenec 3 18 v 10, prstenec 4 7 ve 3, střed 9 v 8 nápisech, vně kruhu 1.
+- Jednotek po řezu pravidly rukopisu: jak je psán 65 (ve vzorci 37), opatrný řez 81 (64), volný 86
+  (79), samostatná slova 88 (73), bucket 80 (60).
+- Různých slov 60: jen na kole 24, jinde 1 až 5× 11, častěji 25 (sedí s I64). Psaných slov 65: jinde
+  stojí 41, ve vzorci 37.
+- Kontrola pravidel: tatáž pravidla (naučená bez f57v) na 38 540 čitelných řádcích tabulky mimo f57v
+  dají volný řez i řez na samostatná slova stejně jako uložené sloupce (0 rozdílů), buckety stejně
+  (0 z 6 052 kusů psaní). Opatrný řez se liší u 119 řádků.
+- Nula: slova kola vyjdou ve všech pěti podobách stejně, ať se pravidla učí s f57v, nebo bez něj.
+- VEDLEJŠÍ NÁLEZ: kus „d“ opatrného řezu (odříznuté d na konci slova) existuje jen díky značkám kola.
+  S f57v se s ním slovo potká slitě 89× a zvlášť 9× (9 % ≥ práh 5 %), bez f57v zvlášť jen 4× (4,3 %,
+  pod prahem). Kvůli samostatným „d“ z prstenců kola je tedy 119 řádků knihy v opatrně rozděleném
+  korpusu řezáno jinak (oydar → oy d ar, chald → chal d, shydal → shy d al …). Na moje srovnání to
+  nemá vliv (0,3 % řádků), ale je to závislost korpusu na listu, který se čte jako značky.
+
+1. Slovo knihy, nebo neslovo? (b_not_words.py)
+-----------------------------------------------
+Míry (kus 65 slov, jak je psán; 2,5 % / medián / 97,5 % kusů):
+                 ve vzorci              dvojice znaků (bity)        stojí jinde
+  P1          0,615 0,785 0,908     −2,823 −2,514 −2,240      0,703 0,860 0,938
+  P2          0,615 0,750 0,875     −2,394 −2,120 −1,862      0,800 0,908 0,969
+  P3          0,554 0,708 0,807     −2,535 −2,190 −1,905      0,723 0,875 0,954
+  L1          0,242 0,333 0,552     −3,170 −2,943 −2,775      0,413 0,523 0,672
+  L4          0,354 0,477 0,758     −2,958 −2,743 −2,475      0,524 0,623 0,805
+  C4          0,484 0,656 0,772     −2,637 −2,443 −2,210      0,667 0,785 0,883
+  R4          0,484 0,635 0,768     −2,823 −2,566 −2,422      0,656 0,781 0,862
+  zamíchaná   0,015 0,092 0,275     −6,630 −5,829 −5,230      0,015 0,092 0,231
+  cizí jazyk  0,092 0,215 0,446     −7,635 −6,835 −6,254      0,000 0,123 0,377
+  řetěz 1     0,569 0,692 0,785     −2,378 −2,246 −2,083      0,650 0,769 0,862
+  řetěz 2     0,634 0,762 0,858     −2,465 −2,266 −2,088      0,757 0,846 0,923
+  KOLO        0,569                 −2,636                    0,631
+- Poplach „neslova“ = míra pod nejnižšími 2,5 % každé třídy: ve vzorci pod 0,242, dvojice pod −3,170,
+  jinde pod 0,413. Kolo: žádný.
+- Nula: pravé kusy kterékoli třídy nazvané neslovy nejvýš ve 2,8 % (práh je z konstrukce 2,5 %), ve
+  všech podobách a velikostech; odstavce nikdy víc než v 1,7 %.
+- Známá odpověď, celé kusy neslov: zamíchaná 95 / 100 / 100 % (vzorec / dvojice / jinde), cizí 59 / 100 /
+  99 %. Mírou dvojic znaků ve všech pěti podobách a všech velikostech 85 až 100 % zamíchaných a 99 až
+  100 % cizích (nejslabší místo: samostatná slova, 9 slov, 85 %; 7 slov 87 %).
+- Známá odpověď, zasazený podíl neslov do kusu 65 slov (míra dvojic): 10 % pozná v 64 až 92 %, 25 %
+  ve 100 %, u L4, C4 i P1. U 30 slov: 10 % ve 44 až 85 %, 25 % v 97 až 100 %. U 18 slov: 25 % v 77 až
+  98 %, 50 % ve 100 %. U 9 slov (střed): 25 % ve 34 až 79 %, 50 % v 92 až 99 %. U 7 slov (prstenec 4):
+  25 % v 53 až 93 %, 50 % v 92 až 100 %.
+- Kolo a jeho části (ve vzorci / dvojice / jinde): celek 0,569 / −2,636 / 0,631; prstenec 1 0,667 /
+  −2,821 / 0,633; prstenec 3 0,556 / −2,375 / 0,667; prstenec 4 0,571 / −2,172 / 1,000; střed 0,333 /
+  −2,863 / 0,222. Žádný poplach.
+- Kolik neslov by kolo uneslo: kus L4 s 10 % zamíchaných slov dosáhne hodnoty dvojic celého kola v 0 %,
+  kus C4 s 10 % ve 22 % (cizí 13 %), s 25 % v 0 %; P1 s 10 % v 7 % (3 %), s 25 % v 0 %. Celé kolo tedy
+  neunese čtvrtinu neslov, ať je zbytek čímkoli; desetinu (6 slov) nevylučuji, je-li zbytek jako kruhy.
+  Prstenec 1: 25 % dosáhne v 0 až 1 %, 10 % ve 14 až 73 %. Prstenec 3: už 10 % v 0 až 4 %. Prstenec 4:
+  10 % v 0 až 3 %. Střed: 25 % v 5 až 21 %, 50 % v 0 až 1 %. (Rozsahy jsou přes tři základy L4, C4, P1
+  a oba druhy neslov.)
+- Ostatní podoby: kolo jako celek bez poplachu ve všech; hodnota dvojic −2,537 (opatrný), −2,607
+  (volný), −2,490 (samostatná slova), −2,548 (bucket), zamíchaná slova mají medián −5,376 až −5,829.
+  JEDINÝ poplach z 5 × 5 × 3: střed ve volném řezu, míra „ve vzorci“ 0,500 (práh 0,539). Volný řez
+  dělí slovo nejvýš ve dví a nápisy středu jsou řetízky tří a čtyř kusů (bod 6).
+- Kde kolo leží mezi třídami (pravých kusů na úrovni kola nebo pod ní): ve vzorci P1 0,0 %, P2 0,3 %,
+  P3 7,0 %, L1 98,6 %, L4 77,7 %, C4 12,3 %, R4 32,6 %; dvojice P1 21,3 %, P2 0,0 %, P3 0,3 %, L1
+  100 %, L4 82,7 %, C4 3,0 %, R4 33,0 %; jinde P1 0,7 %, P2 0,0 %, P3 0,0 %, L1 94,1 %, L4 56,0 %,
+  C4 0,0 %, R4 0,0 %. Tedy uprostřed popisků ruky 4, pod kruhy v tom, kolik slov stojí jinde.
+- Řetěz (slova losovaná po znacích) projde všemi třemi mírami: poplach 0 až 3 %. A stojí jinde
+  častěji než slova kola (0,846 a 0,769 proti 0,631).
+
+2. Druh mezi sedmi třídami (c_kind.py)
+---------------------------------------
+- Známá odpověď, druh (odstavec / popisek / kruh) poznán správně, průměr tříd, čtenář „all“:
+                   65 slov   30     18     7      9
+  jak je psán       95 %    91 %   88 %   78 %   80 %
+  opatrný řez       90 %    88 %   84 %   75 %   77 %
+  volný řez         93 %    90 %   85 %   75 %   78 %
+  samostatná slova  91 %    88 %   84 %   73 %   76 %
+  bucket            93 %    89 %   85 %   75 %   78 %
+  (náhoda kolem 35 %). U 65 slov, jak je psán, po třídách: P1 99 %, P2 100 %, P3 97 %, L1 100 %, L4
+  83 %, C4 95 %, R4 91 %. Třída sama: 76 %, ruka 93 %. Ostatní čtenáři u 65 slov (třída / druh /
+  ruka): tvar 77 / 94 / 94 %, slovník 49 / 84 / 72 %, dvojice znaků 76 / 95 / 91 %.
+- Známá odpověď, třídy mimo učení (65 slov, čtenář „all“, pět podob): popisky ruky 2 (L2) řečeny
+  jako popisky v 71 / 57 / 64 / 86 / 100 %, jako své ruce v 0 až 3 %: vyhrává druh. Odstavce ruky 4
+  (P4) řečeny jako odstavce jen ve 37 / 22 / 32 / 29 / 41 %, jako ruka 4 v 63 / 65 / 57 / 57 / 48 %:
+  vyhrává ruka (jdou hlavně ke kruhům C4, 39 až 52 %). Kruhy ruky 2 (C2) řečeny jako kruhy v 63 / 92 /
+  96 / 60 / 91 %. Odstavce ruky 5 jako odstavce v 94 / 74 / 91 / 92 / 93 %.
+- Nula 1, třída rozdělená napůl po stránkách: čtenář pozná polovinu v 34 až 62 % (náhoda 50 %).
+- Nula 2, kus namíchaný ze všech sedmi tříd: jde hlavně ke kruhům (C4 43 až 59 %), k L4 jen ve 3 až
+  8 %; náskok první třídy medián 0,09 až 0,12, 95. percentil 0,28 až 0,40 bitu na slovo.
+- Nula 3, kus se zamíchanými znaky: jde k popiskům ruky 1 (L1 89 až 100 %; v podobě samostatných slov
+  L1 49 %, L4 36 %). L1 je tedy místo, kam padá, co slovem není.
+- KOLO JAKO CELEK: ve všech pěti podobách řečeno L4 (popisky ruky 4), náskok 0,075 / 0,260 / 0,308 /
+  0,250 / 0,209 bitu na slovo; namíchaný kus takový náskok má v 67 / 12 / 3 / 12 / 15 %.
+  Odstup od odstavců 1,06 až 1,72 bitu na slovo; tak daleko jako kolo neleží ŽÁDNÝ z 300 kusů P1, P2
+  ani P3 v žádné z pěti podob (0,0 %). L1: 0,0 / 0,0 / 0,0 / 3,2 / 0,0 % (slabé, 4 kusy). C4: 2,7 / 5,7 /
+  0,0 / 12,3 / 11,7 %; R4: 0,7 / 14,7 / 0,0 / 5,6 / 3,5 %. Kruhy a paprsky ruky 4 tedy vyloučené nejsou
+  (jen ve volném řezu).
+  Ostatní čtenáři: tvar C4 (jak je psán), jinak L4; slovník L4 nebo L1; dvojice znaků L4 (jak je psán,
+  opatrný, volný), C4 (samostatná slova, bucket). Odstavce jsou vyloučené u všech.
+- Co dělá odstup L4 od P1 (bity na slovo): koncovka +0,328, lavice +0,226, „stojí v odstavci“ +0,216,
+  vysoký znak +0,211, kolikrát jinde +0,174, vzorec +0,145, první znak +0,101, počet e +0,074, délka
+  +0,072. L4 proti C4: vysoký znak +0,147, koncovka −0,093, první znak −0,084: různá znaménka.
+- ČÁSTI (jak je psán; čtenář „all“; v závorce nevyloučené třídy):
+  prstenec 1: R4 (R4, L4, L1), náskok 0,554, namíchaný kus ho má ve 2 %; vyloučeno C4 0,7 %, P1 0,7 %,
+              P2 0,0 %, P3 0,0 %. Rozhoduje první znak (R4 před L4 +0,632, před C4 +0,584).
+  prstenec 3: C4 (C4, R4, L4, L1), náskok 0,474 (namíchaný 12 %); P3 2,3 %, P1 0,3 %, P2 0,3 %.
+  prstenec 4: C4 (C4, P3, P2, R4, L4, L1), náskok 0,721 (namíchaný 14 %); vyloučeno jen P1 0,7 %.
+  střed:      L1 (L1, L4), L4 je 0,311 za ním; C4 0,0 %, R4 0,3 %, P1, P2, P3 0,0 %.
+  V ostatních podobách totéž: prstenec 1 R4 (volný řez L4), prstenec 3 C4, prstenec 4 C4, střed L4
+  nebo L1 (souhrn na konci c_kind_run.txt).
+- Tři prstence dohromady bez středu (55 slov, j_rings.py): řečeno C4 / L4 / L4 / L4 / C4 s náskokem
+  0,042 / 0,095 / 0,063 / 0,111 / 0,007 (namíchaný kus ho má ve 47 až 97 %); P1 a P2 0,0 % ve všech
+  podobách, P3 0,0 až 0,7 %. „Popisky“ u celku tedy dělá střed; prstence leží mezi kruhy, popisky a
+  paprsky ruky 4 a odstavce jsou vyloučené i bez středu.
+- Slova kola dělená podle přepisu, ne podle nás (69 slov, i_transliteration.py): totéž. L4, odstavce
+  0,0 %, C4 5,7 %; ve vzorci 0,594, dvojice −2,725, jinde 0,638.
+
+3. Druh proti druhu uvnitř jedné ruky, ruka proti ruce uvnitř druhu (d_contrasts.py)
+------------------------------------------------------------------------------------
+- Popisek × odstavec se PŘENÁŠÍ mezi rukama (65 slov, jak je psán, čtenář „all“; strana správně na
+  kusech ruky 1 / 2 / 4): naučeno na ruce 1 100 / 96 / 97 %, na ruce 2 100 / 91 / 97 %, na ruce 4 100 /
+  94 / 96 %. Je to tedy vlastnost druhu, ne zvyk ruky. Drží i u menších kusů (30 slov 82 až 100 %,
+  18 slov 82 až 98 %, 9 slov 80 až 97 %) a v řezaných podobách (65 slov: samostatná slova 72 až
+  100 %, bucket 86 až 100 %).
+- Ruka × ruka se mezi druhy NEPŘENÁŠÍ: naučeno na popiscích (L1 | L4) pozná ruku na odstavcích (P1 |
+  P4) v 54 %; naučeno na odstavcích pozná ruku na popiscích v 50 %. „Vypadá jako ruka 4“ tedy není
+  podpis písaře; říká jen „jako texty kruhových stránek“.
+- Kruh × odstavec uvnitř ruky 4 (C4 R4 | P4) se pozná jen v 63 %: odstavce ruky 4 jsou skoro jako
+  její kruhy. Popisek × kruh uvnitř ruky 4 v 86 %.
+- KOLO JAKO CELEK, popisek × odstavec (v závorce: kolik pravých kusů druhé strany leží tak daleko /
+  kolik pravých kusů řečené strany leží tak blízko druhé), pět podob:
+    naučeno na ruce 1: popisek [0,0 %, 2 %] [0,0 %, 52 %] [0,0 %, 65 %] [0,0 %, 69 %] [0,0 %, 42 %]
+    naučeno na ruce 2: popisek [0,0 %, 61 %] [0,0 %, 8 %] [0,0 %, 28 %] [0,0 %, 0 %] [0,0 %, 28 %]
+    naučeno na ruce 4: popisek [0,0 %, 9 %] [8,5 %, 9 %] [0,0 %, 16 %] [12,5 %, 13 %] [14,0 %, 6 %]
+  Odstavce rukou 1 a 2 jsou vyloučené ve všech pěti podobách; odstavce ruky 4 ve dvou z pěti.
+  Zamíchané znaky jdou na stranu popisku (100 %): „strana popisku“ je i strana neobvyklého, a že kolo
+  neobvyklé neslovo není, stojí na měření 1.
+- Kruh × odstavec: uvnitř ruky 4 nerozhodnuto (kruh [45,0 %, 25 %], v ostatních podobách 33,5 až
+  44,5 %).
+- Popisek × kruh: uvnitř ruky 4 popisek [3,8 %, 23 %], v ostatních podobách 0,2 až 12 %: nerozhodnuto
+  (vyloučeno jen ve volném řezu).
+- Ruka 1 × ruka 4: na popiscích ruka 4 [0,0 %, 74 %] (slabé, L1 má 4 kusy), na odstavcích ruka 4
+  [0,0 %, 100 %], tedy dál než všechny pravé kusy P4. Ruka 1 × ruce 2 a 3 na odstavcích: [0,5 %, 4 %],
+  mezi oběma.
+- ČÁSTI, jak je psán, čtenář „all“:
+  střed: popisek u všech tří rukou [0,0 %, 100 %], [0,0 %, 96 %], [0,0 %, 100 %]; kruh × odstavec kruh
+         [0,0 %, 100 %]; popisek × kruh (ruka 4) popisek [0,0 %, 98 %]. V bucket podobě popisek [0,0 %,
+         92 %], [0,0 %, 42 %], [5,0 %, 76 %]; popisek × kruh [6,5 %, 72 %].
+  prstenec 1: ruka 1 odstavec [7,5 %, 0 %] (mezi), ruka 2 popisek [0,0 %, 36 %], ruka 4 odstavec
+         [8,0 %, 27 %]; kruh × odstavec (ruka 4): odstavec [1,8 %, 74 %], kruh vyloučen. V bucket
+         podobě: popisek [0,0 %, 36 %], popisek [0,0 %, 38 %], odstavec [0,0 %, 34 %]; kruh × odstavec
+         odstavec [1,0 %, 88 %]. Prstenec 1 je tedy blíž odstavcům RUKY 4 než jejím kruhům.
+  prstenec 3: popisek × odstavec odstavec [8,5 %, 1 %], [18,5 %, 2 %], [6,0 %, 24 %]; kruh × odstavec
+         kruh [40,5 %, 30 %]; popisek × kruh kruh [11,0 %, 39 %]: nic vyloučeno.
+  prstenec 4: všude nerozhodnuto (4,6 až 18,5 %).
+
+4. Obyčejné podíly (e_rates.py), kolo 65 slov proti kusům 65 slov (medián a rozsah 2,5 až 97,5 %)
+--------------------------------------------------------------------------------------------------
+                            kolo    P1               L1               L4               C4
+  začíná na o               0,34   0,15 (0,04-0,33)* 0,48 (0,39-0,55)* 0,65 (0,31-0,74) 0,40 (0,22-0,62)
+  začíná na d, s, y         0,35   0,26 (0,12-0,41)  0,26 (0,19-0,39)  0,16 (0,05-0,43) 0,17 (0,04-0,35)
+  začíná lavicí             0,08   0,29 (0,12-0,50)* 0,12 (0,05-0,19)  0,08 (0,00-0,20) 0,25 (0,05-0,36)
+  má lavici                 0,15   0,45 (0,23-0,69)* 0,27 (0,11-0,37)  0,23 (0,12-0,48) 0,33 (0,14-0,44)
+  má e                      0,40   0,22 (0,03-0,58)  0,19 (0,14-0,23)* 0,26 (0,09-0,68) 0,46 (0,24-0,66)
+  končí -edy, -eedy         0,00   0,00 (0,00-0,02)  0,00 (0,00-0,00)  0,02 (0,00-0,12) 0,03 (0,00-0,11)
+  končí -ey, -eey           0,08   0,08 (0,00-0,24)  0,02 (0,00-0,03)* 0,05 (0,02-0,11) 0,13 (0,00-0,23)
+  končí -y, -dy             0,20   0,20 (0,08-0,48)  0,35 (0,26-0,48)* 0,34 (0,25-0,45)* 0,19 (0,05-0,40)
+  končí -ar, -or, -al, -ol  0,37   0,30 (0,16-0,49)  0,25 (0,18-0,38)  0,25 (0,13-0,38) 0,28 (0,10-0,45)
+  ve vzorci                 0,57   0,78 (0,63-0,90)* 0,33 (0,24-0,55)* 0,49 (0,36-0,77) 0,66 (0,48-0,78)
+  stojí jinde               0,63   0,85 (0,70-0,94)* 0,52 (0,41-0,67)  0,62 (0,52-0,80) 0,79 (0,66-0,89)*
+  různých jednotek v kusu   0,92   0,85 (0,73-0,95)  0,98 (0,81-1,00)  0,94 (0,85-0,98) 0,89 (0,78-0,95)
+  (* = kolo mimo rozsah třídy)
+- Podílů kola v rozsahu třídy, z 24: P1 18, P2 13, P3 18, L1 17, L4 22, C4 22, R4 19, L2 11, P4 21,
+  C2 11. Reference: pravý kus má v rozsahu vlastní třídy 23,0 až 23,5; kus L4 v rozsahu C4 16,3, kus
+  C4 v rozsahu L4 18,6, kus P1 v rozsahu L4 13,3. Kolo leží v průniku L4 a C4.
+- U malých částí tenhle počet nerozliší nic (prstenec 4: 23 až 24 u všech tříd).
+- CO Z TOHO: tvarem je kolo jako kruhový text (začátek na o 34 % a koncovka -y 20 % leží v rozsahu
+  C4; u popisků je kolo na spodním okraji nebo pod rozsahem: L4 65 % a 34 %, L1 48 % a 35 %). Slovníkem
+  je jako popisky (jinde stojí 63 %: v rozsahu L1 a L4, pod rozsahem C4, R4, P4 i všech odstavců).
+  Žádné -edy je u ruky 1 i u ruky 4 obvyklé (medián 0,00 až 0,03), nic to neříká.
+
+5. Tvar podle místa v kusu psaní (f_position.py)
+-------------------------------------------------
+- Známá odpověď (65 slov): místo (uvnitř / první / poslední) poznáno ve 100 / 94 / 100 % na ruce 1 a
+  přenáší se na ruce 2 a 3 (96 / 98 / 98 %); naučeno na rukou 2 a 3: 99 / 98 / 98 % a na ruce 1 84 / 96 /
+  100 %.
+- Kam padnou druhy: popisky L1 poslední 64 % (první 36 %), L4 poslední 74 %; kruhy C4 uvnitř 65 %,
+  poslední 30 %; paprsky R4 první 44 %, poslední 40 %. (Čtenář rukou 2 a 3: L1 poslední 100 %, L4 94 %,
+  C4 uvnitř 70 %.)
+- Kolo: „poslední“, náskok 0,561 bitu na slovo (namíchaný kus ho má ve 4 %); tak daleko od „uvnitř“
+  neleží žádný pravý kus slov zevnitř řádků (0,0 %) a kolo je tam, kde medián pravých posledních slov
+  (49 %); od „první“ 0,561 (pravých prvních tak daleko 0,0 %), ale blíž k „první“ než všechny pravé
+  kusy posledních slov (0,0 %). Čtenář dvojic znaků: poslední, 0,666. Čtenář naučený na ruce 1 říká
+  „poslední“ ve všech pěti podobách, u celku, prstence 1 i středu; čtenář naučený na rukou 2 a 3 ve
+  čtyřech podobách (v opatrném řezu čte celek a prstenec 1 jako „první“). Prstence 3 a 4 nerozhodnuté.
+- NULA, která závěr oslabuje: i kusy se zamíchanými znaky čte čtenář „all“ jako „poslední“ v 90 až
+  97 %, čtenář tvaru v 93 až 100 %. „Poslední“ je třída nejbohatší na slova psaná jednou, takže tam
+  padá i neobvyklé. Čtenář dvojic znaků je posílá napůl (poslední 52 %, první 46 %).
+- Opačným směrem: sedm tříd čte kus 65 posledních slov řádků ruky 1 jako P1 v 84 % (R4 14 %, L1 2 %),
+  prvních slov jako P1 ve 100 %; u rukou 2 a 3 poslední jako odstavce v 78 %, jako L4 v 16 %. Že kolo
+  není odstavec, tedy nevysvětlí to, že jeho slova stojí sama: i slova z okraje řádku jsou odstavec.
+
+6. Pojistky (h_check.py)
+-------------------------
+- „Stojí jinde“ počítané přísně (bez všech stránek kusu): beze změny (L4 medián 0,615 místo 0,623;
+  kusů L4 na úrovni kola nebo pod ní 57,3 % místo 54,3 %).
+- Pravidlo korpusu pro znak navíc před prvním slovem řádku (znaky d p s t y): zabere u 24,1 % prvních
+  slov řádků (v kusech 65 slov 13,8 až 40,8 %), u 2,1 % druhých slov, 2,5 % slov uvnitř, 2,3 %
+  posledních, 2,7 % popisků, 1,9 % slov kruhů, 5,3 % slov paprsků. Kolo: takovým znakem začíná 26 slov
+  z 65 (40 %; první slova řádků 56,3 %, paprsky 32,6 %, popisky 24,0 %, slova uvnitř 15,8 %), pravidlo
+  zabere u 4 (6,2 %): sos → os, ddal → dal, dshdy → shdy, tchor → chor. Prstenec 1: znakem začíná 16
+  z 30 (53 %), pravidlo zabere u 3. Slova kola na d- a s- tedy NEJSOU běžná slova se znakem navíc, jako
+  jsou první slova řádků; zbytek po sejmutí znaku většinou nikde nestojí (soeos, soefchees, defo,
+  dkals, dydas, daro, deeodal: 0).
+- Řetízky (psané slovo, které řez rozdělí na tři a víc samostatných slov): v knize P1 1,8 %, P2 1,2 %,
+  P3 1,7 %, C4 2,7 %, R4 4,2 %, popisky L1 10,8 %, L2 6,7 %, L4 7,8 %. Kolo 6 z 65 (9,2 %): d kal s,
+  dy d as, ot odar am, opar air dl y, aral ar ar, ar kal dy. Tolik nebo víc má 0,0 % kusů odstavců,
+  0,7 % kusů C4, 6,3 % R4, 34 % L4, 71 % L1. Čtyři z těch šesti jsou ve středu: střed 4 z 9; tolik má
+  2,7 % devític L1, 3,0 % devític L4 a žádná devítice odstavců, kruhů ani paprsků.
+
+
+PŘEDPOVĚĎ: CO VYŠLO
+===================
+P1 vyšla v hlavní věci, v číslech zčásti a v jedné věci ne. Kolo leží na všech třech mírách v rozsahu
+   slov knihy a daleko od neslov (vyšlo). Ve vzorci 57 % (čekala jsem 60 až 70), odstavce ruky 1 78 %
+   (vyšlo), kruhy 66 % (vyšlo), popisky jen 33 a 48 % (čekala jsem 60 až 70), zamíchaná 9 % (vyšlo),
+   cizí 22 % (čekala jsem pod 15). Stojí jinde: P1 86 %, popisky 52 a 62 %, kruhy 79 % (o něco víc,
+   než jsem čekala), zamíchaná 9 %, cizí 12 % (čekala jsem pod 5). NEVYŠLO: že u 7 a 9 slov test
+   nepozná kus z poloviny z neslov. Míra dvojic ho pozná v 92 až 100 %.
+P2 vyšla: nejblíž L4 (C4 hned za ním), odstavce ruky 1 vyloučené; druh u 65 slov správně v 95 %.
+   Popisek proti kruhu téže ruky jde poznat líp, než jsem čekala (L4 83 %, C4 95 %; uvnitř ruky 4 86 %).
+P3 nevyšla tak, jak byla řečená: -ey má kolo v 8 %, a to leží v rozsahu popisků ruky 4 (2 až 11 %);
+   vylučuje to jen popisky ruky 1 (0 až 3 %). Proti popiskům mluví jiné dvě věci: málo začátků na o
+   a málo koncovek -y.
+P4: prstenec 1 jako „první slovo řádku“ NEVYŠEL (tvar je „poslední“, pravidlo znaku navíc zabere u 3
+   slov z 30; nejbližší třída jsou paprsky). Prstenec 3 vyšel (kruh nejblíž, odstavec P3 na hraně
+   2,3 %), prstenec 4 vyšel (kruh nebo odstavec, bez jistoty), střed vyšel (popisek).
+P5 vyšla: L2 jde za druhem (71 až 100 %), P4 za rukou (odstavec jen ve 22 až 41 %), C2 spíš za druhem
+   (60 až 96 %). Proto přibylo měření 3 (druh uvnitř ruky).
+P6 vyšla, s opravou: „třetí možnost“ není jen kruhový text, ale texty kruhových stránek vůbec;
+   prstence jako její kruhy a paprsky, střed jako popisky.
+
+
+MEZE A CO TEST NEVIDÍ
+=====================
+1. „Nešifrované“ tu znamená „psané bez pravidel stavby slova knihy“ (zamíchané znaky, cizí jazyk
+   přepsaný znak za znak). Slova losovaná po znacích podle dvojic projdou všemi mírami: test nerozliší
+   skutečné slovo knihy od čehokoli, co se staví týmiž pravidly. Otevřený text psaný soustavou, která
+   ta pravidla dodržuje, by prošel taky.
+2. Test vidí tvar, ne úlohu. Jestli jsou slova kola zašifrovaná zpráva, nebo výstupní zásoba pomůcky
+   (tabulka, příklady), z toho neplyne. Že je text knihy šifra, je axiom stránky, ne můj výsledek.
+3. Druh a ruka jdou oddělit jen pro popisek × odstavec. Kruhy a paprsky psala skoro jen ruka 4 a její
+   odstavce (P4, 544 slov) se od jejích kruhů poznají jen v 63 %; že kolo není „odstavec ruky 4“,
+   neplatí ve třech podobách z pěti. Co je „ruka 4“ a co „kruhová stránka“, oddělit nejde.
+4. Malé třídy: L1 má u 65 slov 4 kusy, které se nepřekrývají, R4 5, L4 11. „0,0 %“ u nich znamená
+   málo. Vyloučení odstavců stojí na 160 a více kusech v každé třídě a na dvou obyčejných podílech
+   (lavice, stojí jinde), kde kolo leží mimo rozsah všech tří.
+5. Čtyři čtenáři a pět podob nejsou dvacet nezávislých potvrzení; čtou tatáž slova.
+6. „Strana popisku“ i „poslední slovo“ jsou zároveň místa, kam padá neobvyklé (zamíchané znaky 100 %
+   a 90 až 97 %). Samy o sobě by nic neřekly; drží je až měření 1 a řetízky.
+7. Části o 7 a 9 slovech: druh se pozná v 73 až 80 %, tedy každý čtvrtý až pátý kus špatně. U
+   prstence 4 není vyloučeno skoro nic.
+8. Slova kola jsou naše čtení (značky nejsou slova). Kdyby značky patřily ke slovům (jak to čte bucket
+   vrstva korpusu: odsoefchees, lsos, sydaiir), bylo by to jiné měření; nedělala jsem ho. S dělením
+   podle přepisu vyšlo totéž.
+9. Hlavička přepisu dává kolo ruce 1; neověřovala jsem ji. Měření říká jen, že slova kola nejsou jako
+   odstavce ani popisky, které ruka 1 píše jinde.
+10. Šev mezi sousedy na kole jsem neměřila (podle I69 slabé a u 65 slov bez síly).
+11. Bez nezávislé recenze; kód jsem prošla sama, ruff nenašel nic a opakovaný běh dal stejné výpisy.
+    To říká, že čísla jdou zopakovat, ne že je míra dobře zvolená.
+
+
+ODPOVĚĎ NA OTÁZKU REMOTEFOX
+===========================
+- „Slova na pomůcce nejsou šifrovaná“: NE, v tom smyslu, že jsou postavená stejně jako slova knihy.
+  Celek ani prstenec 1 neunesou čtvrtinu neslov, prstenec 3 a 4 skoro žádné (už desetina se ukáže
+  v 96 až 100 %); u středu test nevyloučí dvě neslova z devíti, polovinu ano. Výhrada 1 a 2.
+- „Šifrovaná jako text“: jako běžný odstavcový text NE. Odstavce rukou 1, 2 a 3 jsou vyloučené pro
+  celek i pro tři prstence dohromady, ve všech podobách.
+- „Šifrovaná jako popisky“: nejblíž, ale přesně to není. Celek vychází jako popisky ruky 4, jenže to
+  dělá střed. Prstence leží mezi kruhy, paprsky a popisky kruhových stránek a rozhodnout mezi nimi
+  nejde: tvarem (začátky, koncovky) jsou jako kruhový text, slovníkem (kolik slov stojí jinde) jako
+  popisky. Střed se chová jako popisky, a to jako jejich krajní případ: 7 z 9 slov jen tady a 4 z 9
+  jsou řetízky tří a čtyř běžných kusů.
+- Jednou větou: kolo je psané tím, čím se v knize píše na kruhové stránky, ne tím, čím se píšou
+  odstavce; text kola se chová tak, jak je rozvržený (prstence jako prstence, nápisy u postav jako
+  popisky).
+
+
+SOUBORY (všechny v /tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack4/druh/)
+=======
+wheel_kind.py                  sdílený modul: slova kola, pravidla řezu bez f57v, třídy, rysy, čtenáři
+a_forms.py, a_forms_run.txt    slova kola v pěti podobách, kontrola pravidel, kus „d“
+b_not_words.py, …_run.txt      slovo knihy nebo neslovo (měření 1)
+c_kind.py, …_run.txt           sedm tříd (měření 2); souhrn na konci výpisu
+d_contrasts.py, …_run.txt      druh uvnitř ruky, ruka uvnitř druhu (měření 3); souhrn na konci
+e_rates.py, …_run.txt          obyčejné podíly (měření 4)
+f_position.py, …_run.txt       místo v kusu psaní (měření 5)
+h_check.py, …_run.txt          pojistky: přísné „jinde“, pravidlo znaku navíc, řetízky
+i_transliteration.py, …_run.txt  totéž se slovy kola podle přepisu
+j_rings.py, …_run.txt          tři prstence dohromady bez středu
+g_figure.py, g_figure_run.txt  obrázky kolo_slovo_neslovo.png a kolo_druh.png
+again/run_all.py, again/run_all_run.txt  všech devět měřicích skriptů puštěných znovu z konečné podoby
+                               kódu: každý výpis vyšel do znaku stejně jako uložený (22:31 až 22:41)
+Do repozitáře jsem nic nezapsala a nic jsem necommitovala.

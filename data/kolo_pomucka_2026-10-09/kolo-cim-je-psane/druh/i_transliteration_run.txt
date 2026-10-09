@@ -1,0 +1,20 @@
+words of the wheel as the transliteration divides them: 69 (62 different): dairal sal soeos vs ar okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dy das sher aiin daiin otey ofchey shes okeeod lkeeol dkedar yf aros chedaiin eeety deeodal vo tchor kedar dal daiin aiin otal daro aiin ar dar teodar otodal sheky oteeody otodarag oparairdly olkeedal otardaly arkaldy okeely ocfhor okear
+not in our reading: das dy otodarag sal vo vs yf; only in our reading: aralarar dydas otodaram saiin saly
+
+the wheel as the transliteration divides them: 69 units
+  pattern   0.594; true pieces of 69 words at or under it: P1 1.0%, P2 1.7%, P3 8.7%, L1 100.0%, L4 74.3%, C4 21.7%, R4 38.1%
+  pairs     -2.725; true pieces of 69 words at or under it: P1 11.3%, P2 0.0%, P3 0.0%, L1 100.0%, L4 51.3%, C4 0.0%, R4 17.8%
+  elsewhere 0.638; true pieces of 69 words at or under it: P1 1.0%, P2 0.0%, P3 0.0%, L1 95.8%, L4 55.3%, C4 0.0%, R4 0.0%
+  reader all        : told L4; ahead of every other class in bits a unit (true pieces of that class this far or farther): C4 0.051 (5.7%), R4 0.104 (0.4%), L1 0.822 (0.0%), P3 1.088 (0.0%), P1 1.295 (0.0%), P2 1.482 (0.0%)
+  reader shape      : told C4; ahead of every other class in bits a unit (true pieces of that class this far or farther): L4 0.099 (9.0%), R4 0.174 (21.7%), L1 0.774 (0.0%), P3 0.814 (0.0%), P2 0.840 (0.0%), P1 1.065 (0.0%)
+  reader vocabulary : told L4; ahead of every other class in bits a unit (true pieces of that class this far or farther): R4 0.029 (30.2%), L1 0.146 (7.4%), C4 0.150 (1.3%), P1 0.328 (1.3%), P3 0.372 (0.7%), P2 0.740 (0.0%)
+  reader glyph pairs: told L4; ahead of every other class in bits a unit (true pieces of that class this far or farther): R4 0.045 (1.1%), C4 0.079 (12.7%), L1 0.411 (6.5%), P3 0.537 (0.0%), P2 0.856 (0.0%), P1 1.041 (0.0%)
+
+the wheel as we read them: 65 units
+  pattern   0.569; true pieces of 69 words at or under it: P1 0.0%, P2 1.0%, P3 6.0%, L1 99.5%, L4 72.7%, C4 14.0%, R4 32.0%
+  pairs     -2.636; true pieces of 69 words at or under it: P1 21.3%, P2 0.0%, P3 0.0%, L1 100.0%, L4 77.3%, C4 1.0%, R4 31.7%
+  elsewhere 0.631; true pieces of 69 words at or under it: P1 1.0%, P2 0.0%, P3 0.0%, L1 95.8%, L4 52.3%, C4 0.0%, R4 0.0%
+  reader all        : told L4; ahead of every other class in bits a unit (true pieces of that class this far or farther): R4 0.075 (0.7%), C4 0.146 (4.7%), L1 0.708 (0.0%), P3 1.058 (0.0%), P2 1.519 (0.0%), P1 1.529 (0.0%)
+  reader shape      : told C4; ahead of every other class in bits a unit (true pieces of that class this far or farther): L4 0.035 (10.3%), R4 0.061 (31.3%), L1 0.603 (0.0%), P3 0.671 (0.0%), P2 0.750 (0.0%), P1 1.191 (0.0%)
+  reader vocabulary : told L4; ahead of every other class in bits a unit (true pieces of that class this far or farther): R4 0.049 (29.2%), L1 0.139 (7.9%), C4 0.181 (1.3%), P1 0.373 (1.0%), P3 0.421 (0.0%), P2 0.804 (0.0%)
+  reader glyph pairs: told L4; ahead of every other class in bits a unit (true pieces of that class this far or farther): C4 0.054 (13.3%), R4 0.172 (0.0%), L1 0.488 (6.0%), P3 0.600 (0.0%), P2 0.990 (0.0%), P1 1.606 (0.0%)

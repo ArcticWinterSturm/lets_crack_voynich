@@ -1,0 +1,41 @@
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00088
+  -> stazene/bsb_42r/bsb_42r.jpg  285666 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00102
+  -> stazene/bsb_49r/bsb_49r.jpg  187691 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00087
+  -> stazene/bsb_41v/bsb_41v.jpg  264375 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00089
+  -> stazene/bsb_42v/bsb_42v.jpg  230777 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00006
+  -> stazene/bsb_1r/bsb_1r.jpg  211594 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00145
+  -> stazene/bsb_70v/bsb_70v.jpg  227456 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00005
+  -> stazene/bsb_Iv/bsb_Iv.jpg  216628 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00003
+  -> stazene/bsb_VSa/bsb_VSa.jpg  408757 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00006/pct:5,36,62,10/1800,/0/default.jpg
+  -> stazene/bsb_1r_rada/bsb_1r_rada.jpg  78922 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00006/pct:5,0,75,40/1900,/0/default.jpg
+  -> stazene/bsb_1r_horni/bsb_1r_horni.jpg  285994 bytes
+size of leaf 1r picture: 3822 x 4240
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00006/pct:8,36.5,32,8/full/0/default.jpg
+  -> stazene/bsb_1r_rada_leva/bsb_1r_rada_leva.jpg  53759 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00006/pct:38,36.5,32,8/full/0/default.jpg
+  -> stazene/bsb_1r_rada_prava/bsb_1r_rada_prava.jpg  48717 bytes
+images of the article In Lebor Ogaim: ['File:All Ogham letters including Forfeda - Übersicht aller Ogham-Zeichen einschließlich Forfeda.jpg', 'File:Book of Ballymote 170r.jpg', 'File:Edit-clear.svg', 'File:Fege find.png', 'File:Ogham airenach.png', 'File:Ogham futhark ballymote.png', 'File:Runogam.png', 'File:Text document with red question mark.svg', 'File:Wheel ogham.png']
+File:Book of Ballymote 170r.jpg
+  https://upload.wikimedia.org/wikipedia/commons/f/ff/Book_of_Ballymote_170r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  -> stazene/ballymote_0/ballymote_0.jpg  257566 bytes
+File:Fege find.png
+  https://upload.wikimedia.org/wikipedia/commons/7/7a/Fege_find.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  -> stazene/ballymote_1/ballymote_1.jpg  163536 bytes
+File:Ogham futhark ballymote.png
+  https://upload.wikimedia.org/wikipedia/commons/e/e3/Ogham_futhark_ballymote.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  -> stazene/ballymote_2/ballymote_2.jpg  76041 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00144/pct:28,76.6,27,2.4/full/0/default.jpg
+  -> stazene/bsb_70r_radek1_levy/bsb_70r_radek1_levy.jpg  13782 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00144/pct:54,76.6,27,2.4/full/0/default.jpg
+  -> stazene/bsb_70r_radek1_pravy/bsb_70r_radek1_pravy.jpg  13956 bytes
+https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013084_00144/pct:28,78.6,53,4.2/1900,/0/default.jpg
+  -> stazene/bsb_70r_radky23/bsb_70r_radky23.jpg  55950 bytes

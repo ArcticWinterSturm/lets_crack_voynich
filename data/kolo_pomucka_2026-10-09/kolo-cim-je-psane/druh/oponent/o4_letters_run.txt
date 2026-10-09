@@ -1,0 +1,39 @@
+glyphs of the start of a line: d p s t y; the rule takes one off when the rest stands inside lines 5 times and more and 10 times as often as the whole word
+the rule by rarity of the written word (stands elsewhere 0 / 1-5 / 6-50 / 51+), on the words that begin with such a glyph: share the rule fires on (words)
+  first words of lines (not of paragraphs)  29.3% (338)   70.0% (343)   67.2% (635)   6.3% (552)   all words of the group: begin 56.3%, fires 24.1%
+  second words of lines                     18.5% (54)   40.3% (62)   36.9% (130)   0.9% (214)   all words of the group: begin 11.4%, fires 2.1%
+  words inside lines                        18.9% (488)   36.7% (499)   30.4% (1143)   1.3% (2032)   all words of the group: begin 15.8%, fires 2.5%
+  last words of lines                       15.1% (179)   29.5% (129)   11.8% (212)   0.4% (516)   all words of the group: begin 26.5%, fires 2.3%
+  labels                                    7.5% (106)   24.5% (49)   19.2% (52)   0.0% (61)   all words of the group: begin 24.0%, fires 2.7%
+  words of circles                          11.4% (79)   28.9% (45)   18.6% (86)   1.2% (168)   all words of the group: begin 17.7%, fires 1.9%
+  words of rays                             16.0% (25)   45.5% (22)   9.7% (31)   3.1% (32)   all words of the group: begin 32.6%, fires 5.3%
+
+--- the wheel: 65 written words; begin with such a glyph 26; the rule fires on 4 (6.2%): sos ddal dshdy tchor ---
+  words of the part by (rarity, begins with such a glyph): 0 other 14, 0 begins 10, 1-5 other 6, 1-5 begins 5, 6-50 other 7, 6-50 begins 4, 51+ other 12, 51+ begins 7
+  first words of lines (not of paragraphs)  consecutive 0.231 (0.138 - 0.377), at or under the wheel 0.0%; matched 0.138 (0.062 - 0.215), at or under the wheel 3.3% (the longest walk of a pair, median 225 of 3319 rows)
+  second words of lines                     consecutive 0.015 (0.000 - 0.062), at or under the wheel 98.0%; matched 0.077 (0.031 - 0.123), at or under the wheel 30.7% (the longest walk of a pair, median 672 of 4037 rows)
+  words inside lines                        consecutive 0.015 (0.000 - 0.077), at or under the wheel 93.7%; matched 0.077 (0.015 - 0.169), at or under the wheel 35.3% (the longest walk of a pair, median 532 of 26419 rows)
+  last words of lines                       consecutive 0.015 (0.000 - 0.077), at or under the wheel 96.7%; matched 0.046 (0.000 - 0.123), at or under the wheel 76.7% (the longest walk of a pair, median 256 of 3915 rows)
+  labels                                    consecutive 0.031 (0.000 - 0.077), at or under the wheel 97.0%; matched 0.031 (0.000 - 0.092), at or under the wheel 87.3% (the longest walk of a pair, median 208 of 1115 rows)
+  words of circles                          consecutive 0.015 (0.000 - 0.062), at or under the wheel 97.7%; matched 0.046 (0.015 - 0.092), at or under the wheel 71.0% (the longest walk of a pair, median 297 of 2133 rows)
+  words of rays                             consecutive 0.046 (0.031 - 0.123), at or under the wheel 72.0%; matched 0.062 (0.031 - 0.123), at or under the wheel 73.3% (the longest walk of a pair, median 137 of 337 rows)
+
+--- the ring 1: 30 written words; begin with such a glyph 16; the rule fires on 3 (10.0%): sos ddal dshdy ---
+  words of the part by (rarity, begins with such a glyph): 0 other 4, 0 begins 7, 1-5 other 1, 1-5 begins 3, 6-50 other 2, 6-50 begins 3, 51+ other 7, 51+ begins 3
+  first words of lines (not of paragraphs)  consecutive 0.233 (0.100 - 0.400), at or under the ring 1 5.3%; matched 0.200 (0.100 - 0.300), at or under the ring 1 8.7% (the longest walk of a pair, median 82 of 3319 rows)
+  second words of lines                     consecutive 0.000 (0.000 - 0.100), at or under the ring 1 97.7%; matched 0.133 (0.067 - 0.200), at or under the ring 1 47.3% (the longest walk of a pair, median 542 of 4037 rows)
+  words inside lines                        consecutive 0.000 (0.000 - 0.100), at or under the ring 1 98.7%; matched 0.100 (0.033 - 0.284), at or under the ring 1 50.7% (the longest walk of a pair, median 408 of 26419 rows)
+  last words of lines                       consecutive 0.000 (0.000 - 0.100), at or under the ring 1 99.3%; matched 0.067 (0.000 - 0.167), at or under the ring 1 79.3% (the longest walk of a pair, median 156 of 3915 rows)
+  labels                                    consecutive 0.033 (0.000 - 0.100), at or under the ring 1 98.3%; matched 0.067 (0.000 - 0.133), at or under the ring 1 93.7% (the longest walk of a pair, median 135 of 1115 rows)
+  words of circles                          consecutive 0.000 (0.000 - 0.100), at or under the ring 1 100.0%; matched 0.067 (0.000 - 0.167), at or under the ring 1 82.0% (the longest walk of a pair, median 211 of 2133 rows)
+  words of rays                             consecutive 0.033 (0.000 - 0.200), at or under the ring 1 90.7%; matched 0.067 (0.033 - 0.200), at or under the ring 1 89.3% (the longest walk of a pair, median 87 of 337 rows)
+
+--- the rings: 55 written words; begin with such a glyph 25; the rule fires on 4 (7.3%): sos ddal dshdy tchor ---
+  words of the part by (rarity, begins with such a glyph): 0 other 7, 0 begins 10, 1-5 other 5, 1-5 begins 4, 6-50 other 6, 6-50 begins 4, 51+ other 12, 51+ begins 7
+  first words of lines (not of paragraphs)  consecutive 0.236 (0.109 - 0.400), at or under the rings 0.0%; matched 0.164 (0.073 - 0.236), at or under the rings 4.0% (the longest walk of a pair, median 134 of 3319 rows)
+  second words of lines                     consecutive 0.018 (0.000 - 0.073), at or under the rings 98.0%; matched 0.091 (0.036 - 0.145), at or under the rings 32.0% (the longest walk of a pair, median 692 of 4037 rows)
+  words inside lines                        consecutive 0.018 (0.000 - 0.073), at or under the rings 97.7%; matched 0.091 (0.018 - 0.200), at or under the rings 41.7% (the longest walk of a pair, median 561 of 26419 rows)
+  last words of lines                       consecutive 0.018 (0.000 - 0.073), at or under the rings 98.3%; matched 0.055 (0.000 - 0.127), at or under the rings 82.3% (the longest walk of a pair, median 236 of 3915 rows)
+  labels                                    consecutive 0.018 (0.000 - 0.073), at or under the rings 98.7%; matched 0.036 (0.000 - 0.091), at or under the rings 92.0% (the longest walk of a pair, median 198 of 1115 rows)
+  words of circles                          consecutive 0.018 (0.000 - 0.073), at or under the rings 98.3%; matched 0.055 (0.018 - 0.109), at or under the rings 81.0% (the longest walk of a pair, median 292 of 2133 rows)
+  words of rays                             consecutive 0.055 (0.018 - 0.127), at or under the rings 80.7%; matched 0.055 (0.036 - 0.145), at or under the rings 80.0% (the longest walk of a pair, median 134 of 337 rows)

@@ -1,0 +1,42 @@
+# 1. Across marks or simply neighbours? Likeness of the glyphs
+
+  across marks, summed (21 pairs)                      wheel  5.537; dealt mean  3.818; as much or more   2.7%; as little or less  97.3%
+  side by side, rings 1, 3 and 4, summed (31 pairs)    wheel  7.086; dealt mean  5.700; as much or more   9.7%; as little or less  90.3%
+  side by side, rings 1 and 3, summed                  wheel  5.800; dealt mean  4.907; as much or more  17.8%; as little or less  82.3%
+  all neighbours of rings 1 and 3, summed              wheel 11.337; dealt mean  8.725; as much or more   2.0%; as little or less  98.0%
+  mean across marks minus mean side by side (1, 3)     wheel  0.049; dealt mean  0.000; as much or more  19.8%; as little or less  80.2%
+
+# 2. How many looks: the finder's measures in three kinds of pairs and two choices of pairs, upper tail
+
+  the eight measures she had before the run: 48 looks; the smallest tail share of the wheel 0.23% (across marks, mixed pairs, likeness of the glyphs, summed); wheels dealt anew with a tail share as small somewhere: 4.3%
+  all ten measures: 60 looks; the smallest tail share of the wheel 0.23% (across marks, mixed pairs, likeness of the glyphs, summed); wheels dealt anew with a tail share as small somewhere: 4.9%
+
+# 3. The echo of neighbours in the book (units of two glyphs and more, next to each other in a locus)
+
+  circles and rays: 2152 neighbouring pairs, mean likeness 0.238; dealt anew inside the locus 0.228; ratio 1.04
+    21 neighbouring pairs of the book: 3.12 / 4.97 / 7.01 (2.5 %, median, 97.5 %), as much as the wheel (5.54) or more 28.5%
+    31 neighbouring pairs of the book: 5.08 / 7.32 / 9.90 (2.5 %, median, 97.5 %), as much as the wheel (7.09) or more 57.4%
+  paragraphs of hand 1: 8286 neighbouring pairs, mean likeness 0.232; dealt anew inside the locus 0.222; ratio 1.04
+    21 neighbouring pairs of the book: 2.92 / 4.81 / 7.05 (2.5 %, median, 97.5 %), as much as the wheel (5.54) or more 24.2%
+    31 neighbouring pairs of the book: 4.79 / 7.13 / 9.85 (2.5 %, median, 97.5 %), as much as the wheel (7.09) or more 51.2%
+  wheel: mean likeness across marks 0.264, side by side 0.229; the finder's deal gives 3.84 / 21 = 0.183 and 5.70 / 31 = 0.184
+
+# 4. A lone sign the book does not write between two words that begin alike
+
+  our reading: saiin [v] saly *; eeety [x] deeodal; dal [172] daiin *; daro [v] daiin *
+    same first two glyphs 3 of 4; dealt in the ring: mean 0.19, as many or more 0.03%; dealt inside ring and quarter: mean 0.55, as many or more 0.33%
+    every group of one mark (7): rkedam [sh] ofol; saiin [v] saly *; chedaiin [k] eeety; eeety [x] deeodal; tchor [sh] kedar; dal [172] daiin *; daro [v] daiin *
+    same first two glyphs 3 of 7; dealt in the ring: mean 0.33, as many or more 0.10%
+
+  as the transliteration splits the rings (a unit of two glyphs and more is a word; ? is the sign 172): aiin [v] sal; eeety [x] deeodal; dal [?] daiin *; daro [v] daiin *
+    same first two glyphs 2 of 4; words dealt in the ring: mean 0.15, as many or more 0.77%
+
+# 5. The same order of classes of signs, with the finder's classes and with coarser ones (d a closing glyph, y with a and o)
+
+  side by side  the finder's classes  1 pairs (okal okal); dealt mean 0.25, as many or more 22.8%
+  side by side  coarser classes       1 pairs (okal okal); dealt mean 0.47, as many or more 38.1%
+  across marks  the finder's classes  0 pairs (-); dealt mean 0.19, as many or more 100.0%
+  across marks  coarser classes       0 pairs (-); dealt mean 0.32, as many or more 100.0%
+  on one ray    the finder's classes  0 pairs (-); dealt mean 0.15, as many or more 100.0%
+  on one ray    coarser classes       0 pairs (-); dealt mean 0.25, as many or more 100.0%
+

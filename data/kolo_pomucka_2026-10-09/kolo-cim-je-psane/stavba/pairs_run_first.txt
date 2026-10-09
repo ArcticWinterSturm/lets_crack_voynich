@@ -1,0 +1,219 @@
+# 1. The pairs one by one
+
+C a word that stands elsewhere more than five times, - any other; length in glyphs; classes of signs; signs of the row as places of the row
+
+## side by side
+
+  saly      -  soeos     -         4:5  CVCY     CVEVC     row 2 15         | 1 1          likeness 0.20  
+  sos       -  okey      C  mixed  3:4  CVC      VTEY      row 1            | 1 7 15       likeness 0.00  
+  okey      C  defo      -  mixed  4:4  VTEY     DETV      row 1 7 15       | 3 9 1        likeness 0.00  same length
+  ofol      -  sar       C  mixed  4:3  VTVC     CVC       row 1 9 1 2      | 4            likeness 0.00  
+  sar       C  ddal      -  mixed  3:4  CVC      DDVC      row 4            | 3 3 2        likeness 0.25  
+  ddal      -  yty       C  mixed  4:3  DDVC     YTY       row 3 3 2        | 15 11 15     likeness 0.00  
+  daiir     C  otey      C         4:4  DVIC     VTEY      row 3 4          | 1 11 15      likeness 0.00  same length
+  otey      C  dshdy     -  mixed  4:4  VTEY     DBDY      row 1 11 15      | 3 3 15       likeness 0.25  same length
+  dshdy     -  dkals     -         4:5  DBDY     DTVCC     row 3 3 15       | 3 7 2        likeness 0.20  
+  dkals     -  oty       C  mixed  5:3  DTVCC    VTY       row 3 7 2        | 1 11 15      likeness 0.00  
+  oty       C  pchchy    -  mixed  3:4  VTY      TBBY      row 1 11 15      | 9 15         likeness 0.25  
+  opaiin    C  dal       C         5:3  VTVIC    DVC       row 1 9          | 3 2          likeness 0.20  
+  dal       C  karody    -  mixed  3:6  DVC      TVCVDY    row 3 2          | 7 4 1 3 15   likeness 0.17  
+  okeey     C  daram     C         5:5  VTEEY    DVCVC     row 1 7 15       | 3 4 8        likeness 0.00  same length
+  daram     C  qokar     C         5:5  DVCVC    QVTVC     row 3 4 8        | 1 7 4        likeness 0.20  same length
+  qokar     C  okal      C         5:4  QVTVC    VTVC      row 1 7 4        | 1 7 2        likeness 0.60  
+  okal      C  okal      C         4:4  VTVC     VTVC      row 1 7 2        | 1 7 2        likeness 1.00  same length, same classes, signs of the row in a steady shift of 0
+  shkeal    -  dydas     -         5:5  BTEVC    DYDVC     row 7 2          | 3 15 3       likeness 0.20  same length
+  sher      -  saiin     C  mixed  3:4  BEC      CVIC      row 4            | -            likeness 0.00  
+  daiin     C  otey      C         4:4  DVIC     VTEY      row 3            | 1 11 15      likeness 0.00  same length
+  otey      C  ofchey    -  mixed  4:5  VTEY     VTBEY     row 1 11 15      | 1 9 15       likeness 0.60  
+  ofchey    -  shes      C  mixed  5:3  VTBEY    BEC       row 1 9 15       | -            likeness 0.20  
+  lkeeol    -  dkedar    -         6:6  CTEEVC   DTEDVC    row 2 7 1 2      | 3 7 3 4      likeness 0.33  same length
+  kedar     -  dal       C  mixed  5:3  TEDVC    DVC       row 7 3 4        | 3 2          likeness 0.40  
+  daiin     C  aiin      C         4:3  DVIC     VIC       row 3            | -            likeness 0.75  
+  aiin      C  otal      C         3:4  VIC      VTVC      row -            | 1 11 2       likeness 0.00  
+  otal      C  daro      -  mixed  4:4  VTVC     DVCV      row 1 11 2       | 3 4 1        likeness 0.00  same length
+  dar       C  teodar    -  mixed  3:6  DVC      TEVDVC    row 3 4          | 11 1 3 4     likeness 0.50  
+  teodar    -  otodal    -         6:6  TEVDVC   VTVDVC    row 11 1 3 4     | 1 11 1 3 2   likeness 0.50  same length
+  otodal    -  sheky     C  mixed  6:4  VTVDVC   BETY      row 1 11 1 3 2   | 7 15         likeness 0.00  
+  sheky     C  oteeody   C         4:7  BETY     VTEEVDY   row 7 15         | 1 11 1 3 15  likeness 0.29  
+
+## across marks
+
+  soeos     -  okees     C  mixed  5:5  CVEVC    VTEEC     row 1 1          | 1 7          likeness 0.40  same length
+  okees     C  soefchees -  mixed  5:8  VTEEC    CVETBEEC  row 1 7          | 1 9          likeness 0.50  
+  soefchees -  sos       -         8:3  CVETBEEC CVC       row 1 9          | 1            likeness 0.38  
+  defo      -  rkedam    -         4:6  DETV     CTEDVC    row 3 9 1        | 4 7 3 8      likeness 0.17  
+  rkedam    -  ofol      -         6:4  CTEDVC   VTVC      row 4 7 3 8      | 1 9 1 2      likeness 0.00  
+  yty       C  daiir     C         3:4  YTY      DVIC      row 15 11 15     | 3 4          likeness 0.00  
+  pchchy    -  opaiin    C  mixed  4:5  TBBY     VTVIC     row 9 15         | 1 9          likeness 0.20  
+  karody    -  okeey     C  mixed  6:5  TVCVDY   VTEEY     row 7 4 1 3 15   | 1 7 15       likeness 0.17  
+  okal      C  shkeal    -  mixed  4:5  VTVC     BTEVC     row 1 7 2        | 7 2          likeness 0.60  
+  dydas     -  sher      -         5:3  DYDVC    BEC       row 3 15 3       | 4            likeness 0.00  
+  saiin     C  saly      -  mixed  4:4  CVIC     CVCY      row -            | 2 15         likeness 0.50  same length
+  shes      C  okeeod    -  mixed  3:6  BEC      VTEEVD    row -            | 1 7 1 3      likeness 0.17  
+  okeeod    -  lkeeol    -         6:6  VTEEVD   CTEEVC    row 1 7 1 3      | 2 7 1 2      likeness 0.67  same length
+  dkedar    -  aros      -         6:4  DTEDVC   VCVC      row 3 7 3 4      | 4 1          likeness 0.00  
+  aros      -  chedaiin  C  mixed  4:6  VCVC     BEDVIC    row 4 1          | 3            likeness 0.00  
+  chedaiin  C  eeety     -  mixed  6:5  BEDVIC   EEETY     row 3            | 11 15        likeness 0.17  
+  eeety     -  deeodal   -         5:7  EEETY    DEEVDVC   row 11 15        | 3 1 3 2      likeness 0.29  
+  deeodal   -  tchor     C  mixed  7:4  DEEVDVC  TBVC      row 3 1 3 2      | 11 1 4       likeness 0.14  
+  tchor     C  kedar     -  mixed  4:5  TBVC     TEDVC     row 11 1 4       | 7 3 4        likeness 0.20  
+  dal       C  daiin     C         3:4  DVC      DVIC      row 3 2          | 3            likeness 0.50  
+  daro      -  daiin     C  mixed  4:4  DVCV     DVIC      row 3 4 1        | 3            likeness 0.50  same length
+
+## on one ray
+
+  okees     C  shes      C         5:3  VTEEC    BEC       row 1 7          | -            likeness 0.40  
+  ddal      -  aros      -         4:4  DDVC     VCVC      row 3 3 2        | 4 1          likeness 0.00  same length
+  daiir     C  chedaiin  C         4:6  DVIC     BEDVIC    row 3 4          | 3            likeness 0.50  
+  dkals     -  eeety     -         5:5  DTVCC    EEETY     row 3 7 2        | 11 15        likeness 0.00  same length
+  karody    -  tchor     C  mixed  6:4  TVCVDY   TBVC      row 7 4 1 3 15   | 11 1 4       likeness 0.17  
+  daram     C  kedar     -  mixed  5:5  DVCVC    TEDVC     row 3 4 8        | 7 3 4        likeness 0.20  same length
+  qokar     C  dal       C         5:3  QVTVC    DVC       row 1 7 4        | 3 2          likeness 0.20  
+  shkeal    -  aiin      C  mixed  5:3  BTEVC    VIC       row 7 2          | -            likeness 0.00  
+  dydas     -  otal      C  mixed  5:4  DYDVC    VTVC      row 3 15 3       | 1 11 2       likeness 0.20  
+
+## across marks, with the marks
+
+  soeos      [v s a r]      okees      first for last: soeos      last for first: soeos      moved along the row: s172e172s    distance to the word behind 3 / 3 / 3 / 3
+  okees      [o d]          soefchees  first for last: dkees      last for first: okees      moved along the row: dfees        distance to the word behind 4 / 5 / 4 / 4
+  soefchees  [l m]          sos        first for last: soefchees  last for first: soefchees  moved along the row: skeychees    distance to the word behind 5 / 5 / 5 / 6
+  defo       [f o]          rkedam     first for last: deoo       last for first: deff       moved along the row: reo169v      distance to the word behind 5 / 5 / 5 / 4
+  rkedam     [sh]           ofol       first for last: rkedam     last for first: rkedam     moved along the row: rkedam       distance to the word behind 6 / 6 / 6 / 6
+  yty        [s y]          daiir      first for last: yty        last for first: sts        moved along the row: yty          distance to the word behind 4 / 4 / 4 / 4
+  pchchy     [a r]          opaiin     first for last: pchchy     last for first: pchchy     moved along the row: pchchy       distance to the word behind 4 / 4 / 4 / 4
+  karody     [v r]          okeey      first for last: karody     last for first: kavody     moved along the row: xad172l171   distance to the word behind 5 / 5 / 5 / 6
+  okal       [d o l]        shkeal     first for last: okal       last for first: okad       moved along the row: 172xao       distance to the word behind 2 / 2 / 3 / 4
+  dydas      [o k]          sher       first for last: dydas      last for first: dydas      moved along the row: frfas        distance to the word behind 5 / 5 / 5 / 5
+  saiin      [v]            saly       first for last: saiin      last for first: saiin      moved along the row: saiin        distance to the word behind 2 / 2 / 2 / 2
+  shes       [o d]          okeeod     first for last: shes       last for first: shes       moved along the row: shes         distance to the word behind 5 / 5 / 5 / 5
+  okeeod     [l o]          lkeeol     first for last: okeeod     last for first: lkeeld     moved along the row: 172xee172l   distance to the word behind 2 / 2 / 2 / 3
+  dkedar     [y f]          aros       first for last: dkedar     last for first: dkedar     moved along the row: 171oe171ay   distance to the word behind 6 / 6 / 6 / 6
+  aros       [s y]          chedaiin   first for last: aroy       last for first: aros       moved along the row: aros         distance to the word behind 6 / 6 / 6 / 6
+  chedaiin   [k]            eeety      first for last: chedaiin   last for first: chedaiin   moved along the row: chedaiin     distance to the word behind 5 / 5 / 5 / 5
+  eeety      [x]            deeodal    first for last: eeety      last for first: eeety      moved along the row: eeety        distance to the word behind 5 / 5 / 5 / 5
+  deeodal    [v o]          tchor      first for last: deeodal    last for first: deevdal    moved along the row: cee171cay    distance to the word behind 6 / 6 / 7 / 7
+  tchor      [sh]           kedar      first for last: tchor      last for first: tchor      moved along the row: tchor        distance to the word behind 4 / 4 / 4 / 4
+  dal        [172]          daiin      first for last: dal        last for first: dal        moved along the row: dal          distance to the word behind 2 / 2 / 2 / 2
+  daro       [v]            daiin      first for last: daro       last for first: daro       moved along the row: daro         distance to the word behind 2 / 2 / 2 / 2
+
+# 2. Pairs of one own word and one that is not
+
+a reading with examples of a conversion asks for more mixed pairs than a wheel dealt anew has
+
+  labelling                                                         side by side: wheel / dealt / as many or more       across marks: wheel / dealt / as many or more       on one ray: wheel / dealt / as many or more         
+  written, as is: the book does not have it                         11 of 31 / 12.9 / 83.2%                             11 of 21 / 10.0 / 41.2%                             2 of 9 / 4.1 / 96.0%                                
+  written, merged: the book does not have it                        8 of 31 / 11.1 / 94.0%                              10 of 21 / 8.7 / 36.7%                              2 of 9 / 3.5 / 93.3%                                
+  clean, as is: the book does not have it                           11 of 31 / 12.9 / 83.2%                             11 of 21 / 10.0 / 41.2%                             2 of 9 / 4.1 / 96.0%                                
+  clean, merged: the book does not have it                          8 of 31 / 11.1 / 94.0%                              10 of 21 / 8.7 / 36.7%                              2 of 9 / 3.5 / 93.3%                                
+  careful, as is: the book does not have it                         11 of 31 / 11.7 / 68.7%                             11 of 21 / 8.7 / 19.2%                              2 of 9 / 3.6 / 94.3%                                
+  careful, merged: the book does not have it                        8 of 31 / 9.4 / 81.3%                               8 of 21 / 7.0 / 39.8%                               2 of 9 / 2.9 / 86.3%                                
+  loose, as is: the book does not have it                           4 of 31 / 6.3 / 95.9%                               8 of 21 / 4.3 / 1.5%                                2 of 9 / 1.8 / 60.3%                                
+  loose, merged: the book does not have it                          1 of 31 / 4.4 / 99.9%                               7 of 21 / 3.2 / 0.2%                                1 of 9 / 1.3 / 79.7%                                
+  standing, as is: the book does not have it                        7 of 31 / 10.6 / 97.1%                              11 of 21 / 8.1 / 11.3%                              2 of 9 / 3.3 / 91.3%                                
+  standing, merged: the book does not have it                       4 of 31 / 7.8 / 98.9%                               8 of 21 / 6.1 / 21.5%                               2 of 9 / 2.5 / 78.8%                                
+  bucket, as is: the book does not have it                          12 of 31 / 12.1 / 60.3%                             12 of 21 / 9.3 / 14.9%                              2 of 9 / 3.8 / 94.9%                                
+  bucket, merged: the book does not have it                         9 of 31 / 9.9 / 74.8%                               9 of 21 / 7.8 / 35.5%                               2 of 9 / 3.1 / 89.9%                                
+  written, as is: elsewhere five times at most                      16 of 31 / 15.9 / 56.1%                             12 of 21 / 11.0 / 41.0%                             4 of 9 / 4.5 / 73.7%                                
+  not one word of the pattern                                       15 of 31 / 15.2 / 60.0%                             11 of 21 / 10.3 / 46.3%                             3 of 9 / 4.3 / 89.8%                                
+  rung D: neither of the pattern nor a chain of units of the book   4 of 31 / 7.8 / 99.1%                               8 of 21 / 6.1 / 20.7%                               2 of 9 / 2.5 / 79.7%                                
+
+# 3. Is there a steady relation inside the pairs?
+
+## side by side, all pairs: 31 pairs on the wheel, 31.0 when dealt
+
+  measure                                                wheel  dealt, mean  as much or more
+  same number of glyphs                                  11.00         7.29             8.1%
+  same order of classes of signs                          1.00         0.28            24.9%
+  likeness of the glyphs, summed                          7.09         5.70             9.1%
+  likeness of the classes, summed                        11.50        10.21            12.3%
+  signs of the row in a steady shift (not 0)              0.00         0.04           100.0%
+  the same signs of the row (two and more)                1.00         0.18            16.6%
+  commonest shift between first signs of the row          5.00         6.78            93.9%
+  commonest shift between last signs of the row           6.00         5.28            36.2%
+
+## side by side, mixed pairs (one word common in the book, the other not): 16 pairs on the wheel, 15.9 when dealt
+
+  measure                                                wheel  dealt, mean  as much or more
+  same number of glyphs                                   3.00         3.49            70.6%
+  same order of classes of signs                          0.00         0.14           100.0%
+  likeness of the glyphs, summed                          2.62         2.67            50.6%
+  likeness of the classes, summed                         4.83         5.03            55.6%
+  signs of the row in a steady shift (not 0)              0.00         0.04           100.0%
+  the same signs of the row (two and more)                0.00         0.04           100.0%
+  commonest shift between first signs of the row          3.00         3.85            88.1%
+  commonest shift between last signs of the row           4.00         3.25            33.1%
+
+## across marks, all pairs: 21 pairs on the wheel, 21.0 when dealt
+
+  measure                                                wheel  dealt, mean  as much or more
+  same number of glyphs                                   4.00         5.13            81.0%
+  same order of classes of signs                          0.00         0.20           100.0%
+  likeness of the glyphs, summed                          5.54         3.84             2.9%
+  likeness of the classes, summed                         8.15         7.01            11.3%
+  signs of the row in a steady shift (not 0)              0.00         0.02           100.0%
+  the same signs of the row (two and more)                0.00         0.11           100.0%
+  commonest shift between first signs of the row          5.00         5.02            59.7%
+  commonest shift between last signs of the row           4.00         3.82            55.8%
+
+## across marks, mixed pairs (one word common in the book, the other not): 12 pairs on the wheel, 11.0 when dealt
+
+  measure                                                wheel  dealt, mean  as much or more
+  same number of glyphs                                   3.00         2.46            45.5%
+  same order of classes of signs                          0.00         0.08           100.0%
+  likeness of the glyphs, summed                          3.54         1.71             0.5%
+  likeness of the classes, summed                         4.71         3.41             9.8%
+  signs of the row in a steady shift (not 0)              0.00         0.02           100.0%
+  the same signs of the row (two and more)                0.00         0.02           100.0%
+  commonest shift between first signs of the row          3.00         2.93            59.6%
+  commonest shift between last signs of the row           4.00         2.47            10.7%
+
+## on one ray, all pairs: 9 pairs on the wheel, 9.0 when dealt
+
+  measure                                                wheel  dealt, mean  as much or more
+  same number of glyphs                                   3.00         2.30            41.1%
+  same order of classes of signs                          0.00         0.15           100.0%
+  likeness of the glyphs, summed                          1.67         1.62            44.7%
+  likeness of the classes, summed                         3.30         3.02            32.8%
+  signs of the row in a steady shift (not 0)              0.00         0.00           100.0%
+  the same signs of the row (two and more)                0.00         0.05           100.0%
+  commonest shift between first signs of the row          2.00         2.55            94.4%
+  commonest shift between last signs of the row           3.00         2.10            19.7%
+
+## on one ray, mixed pairs (one word common in the book, the other not): 4 pairs on the wheel, 4.5 when dealt
+
+  measure                                                wheel  dealt, mean  as much or more
+  same number of glyphs                                   1.00         1.09            70.5%
+  same order of classes of signs                          0.00         0.03           100.0%
+  likeness of the glyphs, summed                          0.57         0.73            61.2%
+  likeness of the classes, summed                         1.33         1.45            54.8%
+  signs of the row in a steady shift (not 0)              0.00         0.00           100.0%
+  the same signs of the row (two and more)                0.00         0.00           100.0%
+  commonest shift between first signs of the row          2.00         1.51            43.2%
+  commonest shift between last signs of the row           1.00         1.38            99.3%
+
+# 4. The marks between two words as the key that turns the word before into the word behind
+
+groups of two glyphs of marks and more: 14
+
+  measure                                                                      wheel  dealt, mean  as much or more
+  nearer after the first mark is put for the last (glyphs, summed)             -1.00        -0.39            85.6%
+  nearer after the last mark is put for the first (glyphs, summed)             -2.00        -0.56            95.5%
+  nearer after the signs of the row are moved by the distance of the marks     -5.00        -4.00            74.0%
+  first mark only in the word behind and last mark only in the word before      1.00         0.50            40.9%
+  last mark only in the word behind and first mark only in the word before      0.00         0.51           100.0%
+
+# 5. What a wheel of this size can show
+
+examples planted in a wheel dealt anew; how often the measure flags the planted wheel at one case in twenty
+
+  pairs side by side (31); the second word of a share of them made from the first
+    same classes, other glyphs                  same order of classes of signs                25% of the pairs (6.7 made): 100%   50% of the pairs (11.7 made): 100%   100% of the pairs (18.4 made): 100%
+    same classes, other glyphs                  likeness of the classes, summed               25% of the pairs (6.7 made): 93%   50% of the pairs (11.7 made): 100%   100% of the pairs (18.5 made): 100%
+    one glyph changed                           likeness of the glyphs, summed                25% of the pairs (6.7 made): 92%   50% of the pairs (11.6 made): 100%   100% of the pairs (18.5 made): 100%
+    signs of the row moved by a steady shift    signs of the row in a steady shift (not 0)    25% of the pairs (4.6 made): 100%   50% of the pairs (8.6 made): 100%   100% of the pairs (14.3 made): 100%
+
+  groups of two marks and more (14); the marks and the word behind made from the word before in a share of them
+    a glyph of the word and another as marks, one put for the other   25% of the groups (3.4 made): 82%   50% of the groups (7.0 made): 100%   100% of the groups (14.0 made): 100%
+    two signs of the row as marks, the word moved by their distance   25% of the groups (3.1 made): 79%   50% of the groups (5.8 made): 98%   100% of the groups (11.6 made): 100%
+
+  fresh deals flagged: same order of classes of signs 2.8%, likeness of the classes, summed 5.3%, likeness of the glyphs, summed 6.2%, signs of the row in a steady shift (not 0) 4.7%

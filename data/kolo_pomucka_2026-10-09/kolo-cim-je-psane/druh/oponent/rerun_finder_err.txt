@@ -1,0 +1,9 @@
+a_forms done
+h_check done
+i_transliteration done
+j_rings done
+b_not_words done
+c_kind done
+d_contrasts done
+e_rates done
+f_position done

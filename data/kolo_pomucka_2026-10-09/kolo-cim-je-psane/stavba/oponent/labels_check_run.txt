@@ -1,0 +1,50 @@
+units of two glyphs and more, without noise, f57v left out: labels 1034, labels, hand 1 238, labels, hand 2 117, labels, hand 4 653, circles and rays 2370, paragraphs of hand 1 9762
+
+# the whole wheel: 65 words
+
+  shape                               wheel   labels                            labels, hand 1                    labels, hand 2                    labels, hand 4                    circles and rays                  paragraphs of hand 1              
+  begins with o and a tall glyph      32.3%   32% / 45% / 55%;  99% as high     28% / 38% / 48%;  90% as high     37% / 45% / 54%; 100% as high     37% / 48% / 60%; 100% as high     22% / 32% / 43%;  53% as high     5% / 11% / 18%;   0% as high      
+  begins with q                        1.5%   0% / 2% / 5%;  53% as high        0% / 0% / 2%;  27% as high        0% / 3% / 5%;  91% as high        0% / 0% / 3%;  27% as high        0% / 2% / 6%;  82% as high        3% / 11% / 17%; 100% as high      
+  ends in y                           27.7%   32% / 43% / 55%; 100% as high     28% / 38% / 48%;  99% as high     40% / 49% / 57%; 100% as high     32% / 45% / 55%; 100% as high     26% / 38% / 49%;  97% as high     22% / 32% / 43%;  83% as high     
+  ends in ey or eey                    7.7%   0% / 3% / 9%;  11% as high        0% / 2% / 5%;   0% as high        0% / 2% / 3%;   0% as high        2% / 5% / 11%;  25% as high       5% / 12% / 20%;  91% as high      3% / 9% / 17%;  71% as high       
+  glyphs of the row of seventeen      58.9%   62% / 66% / 71%; 100% as high     63% / 68% / 72%; 100% as high     72% / 74% / 77%; 100% as high     60% / 65% / 69%; 100% as high     53% / 58% / 62%;  30% as high     52% / 58% / 64%;  38% as high     
+
+  known answer: how often a draw of one kind lies outside the middle 95 % of the draws of the other
+    begins with o and a tall glyph    labels against circles and rays: 55%; circles and rays against labels: 45%; labels against paragraphs of hand 1: 100%
+    begins with q                     labels against circles and rays: 0%; circles and rays against labels: 7%; labels against paragraphs of hand 1: 85%
+    ends in y                         labels against circles and rays: 11%; circles and rays against labels: 14%; labels against paragraphs of hand 1: 41%
+    ends in ey or eey                 labels against circles and rays: 51%; circles and rays against labels: 70%; labels against paragraphs of hand 1: 28%
+    glyphs of the row of seventeen    labels against circles and rays: 96%; circles and rays against labels: 96%; labels against paragraphs of hand 1: 89%
+
+# rings 1 and 3: 48 words
+
+  shape                               wheel   labels                            labels, hand 1                    labels, hand 2                    labels, hand 4                    circles and rays                  paragraphs of hand 1              
+  begins with o and a tall glyph      27.1%   31% / 44% / 58%; 100% as high     25% / 38% / 50%;  97% as high     35% / 46% / 56%; 100% as high     35% / 48% / 62%; 100% as high     19% / 31% / 46%;  82% as high     2% / 10% / 19%;   0% as high      
+  begins with q                        2.1%   0% / 0% / 4%;  40% as high        0% / 0% / 2%;  20% as high        0% / 2% / 6%;  79% as high        0% / 0% / 2%;  20% as high        0% / 2% / 8%;  71% as high        2% / 10% / 19%;  99% as high      
+  ends in y                           25.0%   29% / 44% / 56%; 100% as high     27% / 38% / 50%;  99% as high     38% / 48% / 60%; 100% as high     31% / 44% / 58%; 100% as high     25% / 38% / 52%;  98% as high     21% / 33% / 46%;  89% as high     
+  ends in ey or eey                   10.4%   0% / 4% / 10%;   4% as high       0% / 2% / 6%;   0% as high        0% / 2% / 4%;   0% as high        0% / 4% / 12%;  11% as high       4% / 12% / 21%;  69% as high      2% / 8% / 17%;  45% as high       
+  glyphs of the row of seventeen      55.3%   61% / 67% / 72%; 100% as high     62% / 68% / 73%; 100% as high     71% / 74% / 78%; 100% as high     60% / 65% / 70%; 100% as high     52% / 58% / 63%;  79% as high     51% / 58% / 64%;  77% as high     
+
+  known answer: how often a draw of one kind lies outside the middle 95 % of the draws of the other
+    begins with o and a tall glyph    labels against circles and rays: 37%; circles and rays against labels: 39%; labels against paragraphs of hand 1: 100%
+    begins with q                     labels against circles and rays: 0%; circles and rays against labels: 10%; labels against paragraphs of hand 1: 58%
+    ends in y                         labels against circles and rays: 8%; circles and rays against labels: 9%; labels against paragraphs of hand 1: 32%
+    ends in ey or eey                 labels against circles and rays: 44%; circles and rays against labels: 53%; labels against paragraphs of hand 1: 11%
+    glyphs of the row of seventeen    labels against circles and rays: 88%; circles and rays against labels: 90%; labels against paragraphs of hand 1: 78%
+
+# centre and the word outside: 10 words
+
+  shape                               wheel   labels                            labels, hand 1                    labels, hand 2                    labels, hand 4                    circles and rays                  paragraphs of hand 1              
+  begins with o and a tall glyph      60.0%   10% / 45% / 70%;  26% as high     10% / 40% / 70%;  13% as high     20% / 40% / 70%;  26% as high     20% / 50% / 80%;  35% as high     10% / 30% / 60%;   7% as high     0% / 10% / 30%;   0% as high      
+  begins with q                        0.0%   0% / 0% / 10%; 100% as high       0% / 0% / 10%; 100% as high       0% / 0% / 10%; 100% as high       0% / 0% / 10%; 100% as high       0% / 0% / 10%; 100% as high       0% / 10% / 30%; 100% as high      
+  ends in y                           40.0%   10% / 40% / 70%;  68% as high     10% / 40% / 70%;  59% as high     20% / 50% / 80%;  82% as high     20% / 40% / 70%;  72% as high     10% / 40% / 70%;  58% as high     10% / 30% / 60%;  41% as high     
+  ends in ey or eey                    0.0%   0% / 0% / 20%; 100% as high       0% / 0% / 10%; 100% as high       0% / 0% / 10%; 100% as high       0% / 0% / 20%; 100% as high       0% / 10% / 30%; 100% as high      0% / 10% / 30%; 100% as high      
+  glyphs of the row of seventeen      65.7%   54% / 67% / 77%;  56% as high     55% / 68% / 80%;  64% as high     64% / 75% / 85%;  95% as high     53% / 65% / 76%;  45% as high     44% / 57% / 70%;  11% as high     42% / 57% / 71%;  13% as high     
+
+  known answer: how often a draw of one kind lies outside the middle 95 % of the draws of the other
+    begins with o and a tall glyph    labels against circles and rays: 9%; circles and rays against labels: 2%; labels against paragraphs of hand 1: 74%
+    begins with q                     labels against circles and rays: 0%; circles and rays against labels: 2%; labels against paragraphs of hand 1: 0%
+    ends in y                         labels against circles and rays: 2%; circles and rays against labels: 2%; labels against paragraphs of hand 1: 7%
+    ends in ey or eey                 labels against circles and rays: 0%; circles and rays against labels: 11%; labels against paragraphs of hand 1: 0%
+    glyphs of the row of seventeen    labels against circles and rays: 28%; circles and rays against labels: 29%; labels against paragraphs of hand 1: 22%
+

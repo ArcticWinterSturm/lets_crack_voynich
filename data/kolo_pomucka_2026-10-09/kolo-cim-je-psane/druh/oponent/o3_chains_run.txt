@@ -1,0 +1,52 @@
+(1) the share of written words cut into 3 standing words and more, by the number of glyphs of the word (rows without noise outside f57v; shuffled = the same rows with the glyphs shuffled; drawn = words drawn glyph by glyph after two glyphs)
+  glyphs            all rows  shuffled      stand nowhere else  shuffled          labels           drawn    drawn, outside the pattern
+  4             0.3% of 9400     12.8%             4.3% of 600     18.5%     0.0% of 189   0.3% of 14236                  2.3% of 1932
+  5             1.5% of 8108     12.0%            9.0% of 1190     20.7%     5.4% of 280   1.3% of 10757                  4.6% of 2952
+  6             3.4% of 5831      7.7%           13.1% of 1415     16.0%    11.9% of 218    3.4% of 7067                  8.2% of 2980
+  7             6.8% of 2312      4.7%           14.9% of 1010      8.7%    15.9% of 132   10.6% of 3353                 15.0% of 2362
+  8             16.7% of 665      3.5%            22.2% of 492      3.9%     37.5% of 48   20.2% of 1631                 21.6% of 1531
+  9             26.3% of 171      1.2%            26.7% of 161      3.1%     28.6% of 14    28.3% of 905                  28.4% of 900
+  10             36.4% of 55      1.8%             38.5% of 52      1.9%      66.7% of 6    36.3% of 502                  36.3% of 502
+  11             56.2% of 16      0.0%             56.2% of 16      0.0%               -    46.2% of 225                  46.2% of 225
+
+(2) sets of words of the book of the lengths of the words of a part of the wheel (2000 sets a class)
+
+  the centre: 9 written words of 8 10 8 8 8 6 4 5 7 glyphs; chains 4: ot odar am, opar air dl y, aral ar ar, ar kal dy
+    P1          the same lengths            : chains in a set, median 2, 2.5% to 97.5% 0 to 4; sets with 4 and more 4.0%; the same words shuffled: median 1, with 4 and more 0.5%
+    P1          the same lengths and rarity : chains in a set, median 2, 2.5% to 97.5% 0 to 4; sets with 4 and more 5.5%; the same words shuffled: median 1, with 4 and more 0.9%
+    P2          the same lengths            : chains in a set, median 1, 2.5% to 97.5% 0 to 3; sets with 4 and more 0.9%; the same words shuffled: median 0, with 4 and more 0.1%
+    P2          the same lengths and rarity : chains in a set, median 1, 2.5% to 97.5% 0 to 4; sets with 4 and more 2.6%; the same words shuffled: median 1, with 4 and more 0.4%
+    P3          the same lengths            : chains in a set, median 0, 2.5% to 97.5% 0 to 2; sets with 4 and more 0.1%; the same words shuffled: median 0, with 4 and more 0.0%
+    P3          the same lengths and rarity : chains in a set, median 1, 2.5% to 97.5% 0 to 3; sets with 4 and more 0.8%; the same words shuffled: median 0, with 4 and more 0.1%
+    L1          the same lengths            : chains in a set, median 3, 2.5% to 97.5% 1 to 5; sets with 4 and more 30.8%; the same words shuffled: median 2, with 4 and more 9.4%
+    L1          the same lengths and rarity : chains in a set, median 2, 2.5% to 97.5% 0 to 5; sets with 4 and more 16.5%; the same words shuffled: median 1, with 4 and more 3.2%
+    L4          the same lengths            : chains in a set, median 2, 2.5% to 97.5% 0 to 5; sets with 4 and more 17.2%; the same words shuffled: median 1, with 4 and more 0.5%
+    L4          the same lengths and rarity : chains in a set, median 2, 2.5% to 97.5% 1 to 5; sets with 4 and more 20.2%; the same words shuffled: median 1, with 4 and more 0.7%
+    C4          the same lengths            : chains in a set, median 1, 2.5% to 97.5% 0 to 4; sets with 4 and more 3.5%; the same words shuffled: median 0, with 4 and more 0.0%
+    C4          the same lengths and rarity : chains in a set, median 1, 2.5% to 97.5% 0 to 4; sets with 4 and more 4.2%; the same words shuffled: median 0, with 4 and more 0.0%
+    R4          the same lengths            : no row of 10 glyphs
+    R4          the same lengths and rarity : no row of 10 glyphs and rarity 0
+    all classes the same lengths            : chains in a set, median 1, 2.5% to 97.5% 0 to 3; sets with 4 and more 1.6%; the same words shuffled: median 0, with 4 and more 0.1%
+    all classes the same lengths and rarity : chains in a set, median 1, 2.5% to 97.5% 0 to 3; sets with 4 and more 2.4%; the same words shuffled: median 1, with 4 and more 0.2%
+    words drawn glyph by glyph, the same lengths: chains in a set, median 1, 2.5% to 97.5% 0 to 3; sets with 4 and more 1.8%
+
+  the wheel: 65 written words of 4 5 5 8 3 4 4 6 4 3 4 3 4 4 4 5 3 4 5 3 6 5 5 5 4 4 5 5 3 4 4 4 5 3 6 6 6 4 6 5 7 4 5 3 4 3 4 4 3 2 3 6 6 4 7 8 10 8 8 8 6 4 5 7 6 glyphs; chains 6: d kal s, dy d as, ot odar am, opar air dl y, aral ar ar, ar kal dy
+    P1          the same lengths            : chains in a set, median 3, 2.5% to 97.5% 0 to 6; sets with 6 and more 5.7%; the same words shuffled: median 10, with 6 and more 95.4%
+    P1          the same lengths and rarity : chains in a set, median 3, 2.5% to 97.5% 1 to 7; sets with 6 and more 10.5%; the same words shuffled: median 10, with 6 and more 96.2%
+    P2          the same lengths            : chains in a set, median 1, 2.5% to 97.5% 0 to 4; sets with 6 and more 0.2%; the same words shuffled: median 4, with 6 and more 31.4%
+    P2          the same lengths and rarity : chains in a set, median 3, 2.5% to 97.5% 0 to 6; sets with 6 and more 4.3%; the same words shuffled: median 6, with 6 and more 56.1%
+    P3          the same lengths            : chains in a set, median 1, 2.5% to 97.5% 0 to 4; sets with 6 and more 0.1%; the same words shuffled: median 4, with 6 and more 21.8%
+    P3          the same lengths and rarity : chains in a set, median 2, 2.5% to 97.5% 0 to 6; sets with 6 and more 2.7%; the same words shuffled: median 5, with 6 and more 40.6%
+    L1          the same lengths            : chains in a set, median 5, 2.5% to 97.5% 2 to 9; sets with 6 and more 48.0%; the same words shuffled: median 16, with 6 and more 100.0%
+    L1          the same lengths and rarity : no row of 3 glyphs and rarity 1-5, 7 glyphs and rarity 6-50
+    L4          the same lengths            : chains in a set, median 5, 2.5% to 97.5% 2 to 9; sets with 6 and more 37.3%; the same words shuffled: median 9, with 6 and more 91.0%
+    L4          the same lengths and rarity : chains in a set, median 5, 2.5% to 97.5% 2 to 9; sets with 6 and more 42.9%; the same words shuffled: median 9, with 6 and more 90.2%
+    C4          the same lengths            : chains in a set, median 2, 2.5% to 97.5% 0 to 5; sets with 6 and more 1.4%; the same words shuffled: median 6, with 6 and more 59.0%
+    C4          the same lengths and rarity : chains in a set, median 3, 2.5% to 97.5% 0 to 6; sets with 6 and more 6.8%; the same words shuffled: median 6, with 6 and more 65.5%
+    R4          the same lengths            : no row of 10 glyphs
+    R4          the same lengths and rarity : no row of 10 glyphs and rarity 0
+    all classes the same lengths            : chains in a set, median 2, 2.5% to 97.5% 0 to 5; sets with 6 and more 0.9%; the same words shuffled: median 6, with 6 and more 58.0%
+    all classes the same lengths and rarity : chains in a set, median 3, 2.5% to 97.5% 0 to 6; sets with 6 and more 6.5%; the same words shuffled: median 7, with 6 and more 75.8%
+    words drawn glyph by glyph, the same lengths: chains in a set, median 2, 2.5% to 97.5% 0 to 5; sets with 6 and more 2.5%
+
+(3) the pieces of the chains of the centre and how often each stands alone in the paragraphs (the cut takes only pieces that stand alone 10 times and more): ot 12, odar 20, am 73, opar 7, air 64, dl 18, y 258, aral 16, ar 331, kal 25, dy 245

@@ -1,0 +1,116 @@
+every class cut down to 283 rows drawn at random (30 draws); the smallest class, L1, has 283 rows
+
+=== form written ===
+  the rings  reader all        : told P4 30/30
+  the rings  reader shape      : told P4 30/30
+  the rings  reader glyph pairs: told P4 25/30 C4 2/30 R4 2/30 L4 1/30
+  the wheel  reader all        : told L4 14/30 R4 9/30 C4 5/30 P4 2/30
+  the wheel  reader shape      : told C4 10/30 P4 8/30 L4 6/30 R4 6/30
+  the wheel  reader glyph pairs: told L4 19/30 P4 5/30 R4 4/30 C4 2/30
+  known answer, pieces of 55 rows of P4, reader all        : told P4 26% C4 22% R4 16% P5 16% P1 15%; of its kind 62%
+  known answer, pieces of 55 rows of P4, reader shape      : told P4 32% C4 20% P5 17% P1 13% R4 10%; of its kind 67%
+  known answer, pieces of 55 rows of P4, reader glyph pairs: told P4 35% R4 18% L1 17% P1 14% P5 6%; of its kind 59%
+  known answer, pieces of 55 rows of P1, reader all        : told P1 82% P4 13% P5 2% P3 2% P2 1%; of its kind 100%
+  known answer, pieces of 55 rows of P1, reader shape      : told P1 82% P4 14% P5 2% P3 1% P2 1%; of its kind 100%
+  known answer, pieces of 55 rows of P1, reader glyph pairs: told P1 91% P4 8% R4 0% C4 0% P5 0%; of its kind 99%
+  known answer, pieces of 55 rows of C4, reader all        : told C4 76% P4 8% R4 8% L4 5% P3 1%; of its kind 84%
+  known answer, pieces of 55 rows of C4, reader shape      : told C4 70% L4 13% R4 9% P4 6% P5 1%; of its kind 79%
+  known answer, pieces of 55 rows of C4, reader glyph pairs: told C4 68% L4 15% R4 12% P4 3% P3 1%; of its kind 80%
+  known answer, pieces of 55 rows of L4, reader all        : told L4 60% L1 21% C4 10% R4 7% P4 2%; of its kind 81%
+  known answer, pieces of 55 rows of L4, reader shape      : told L4 64% L1 18% C4 9% R4 6% P4 2%; of its kind 82%
+  known answer, pieces of 55 rows of L4, reader glyph pairs: told L4 60% L1 32% R4 4% C4 3% P4 1%; of its kind 92%
+  null, shuffled pieces, reader all        : told L1 100%
+  null, shuffled pieces, reader shape      : told L1 97% P1 2% P4 1% R4 0%
+  null, shuffled pieces, reader glyph pairs: told L1 90% L4 6% P4 3% R4 1% P1 0% C4 0%
+
+=== form careful ===
+  the rings  reader all        : told L4 18/30 P4 6/30 C4 4/30 R4 2/30
+  the rings  reader shape      : told P4 15/30 C4 8/30 L4 7/30
+  the rings  reader glyph pairs: told P4 22/30 L4 3/30 C4 3/30 R4 2/30
+  the wheel  reader all        : told L4 28/30 P4 1/30 R4 1/30
+  the wheel  reader shape      : told L4 23/30 C4 4/30 P4 2/30 R4 1/30
+  the wheel  reader glyph pairs: told L4 23/30 L1 4/30 P4 3/30
+  known answer, pieces of 55 rows of P4, reader all        : told P4 33% P5 18% C4 16% L1 15% R4 8%; of its kind 58%
+  known answer, pieces of 55 rows of P4, reader shape      : told P4 34% P5 20% L1 15% C4 14% R4 7%; of its kind 61%
+  known answer, pieces of 55 rows of P4, reader glyph pairs: told P4 27% L1 24% R4 20% P1 13% C4 6%; of its kind 49%
+  known answer, pieces of 55 rows of P1, reader all        : told P1 84% P4 11% P3 1% P5 1% L1 0%; of its kind 99%
+  known answer, pieces of 55 rows of P1, reader shape      : told P1 84% P4 12% P5 1% P3 1% L1 1%; of its kind 99%
+  known answer, pieces of 55 rows of P1, reader glyph pairs: told P1 87% P4 10% L1 1% C4 1% R4 1%; of its kind 98%
+  known answer, pieces of 55 rows of C4, reader all        : told C4 61% L4 15% R4 11% P4 10% P5 2%; of its kind 72%
+  known answer, pieces of 55 rows of C4, reader shape      : told C4 61% L4 15% R4 12% P4 8% P5 2%; of its kind 72%
+  known answer, pieces of 55 rows of C4, reader glyph pairs: told C4 70% L4 16% R4 8% P4 4% L1 1%; of its kind 77%
+  known answer, pieces of 55 rows of L4, reader all        : told L4 54% L1 27% R4 8% C4 8% P4 2%; of its kind 80%
+  known answer, pieces of 55 rows of L4, reader shape      : told L4 57% L1 26% C4 9% R4 5% P5 2%; of its kind 84%
+  known answer, pieces of 55 rows of L4, reader glyph pairs: told L4 64% L1 29% R4 3% C4 2% P4 2%; of its kind 92%
+  null, shuffled pieces, reader all        : told L1 90% R4 5% L4 5% P5 0%
+  null, shuffled pieces, reader shape      : told L1 78% R4 14% C4 4% L4 2% P5 1% P1 0% P4 0%
+  null, shuffled pieces, reader glyph pairs: told L1 74% P4 13% L4 8% R4 4% P1 0% C4 0%
+
+=== form loose ===
+  the rings  reader all        : told L4 15/30 P4 8/30 C4 7/30
+  the rings  reader shape      : told L4 15/30 C4 9/30 P4 6/30
+  the rings  reader glyph pairs: told P4 22/30 C4 4/30 R4 4/30
+  the wheel  reader all        : told L4 30/30
+  the wheel  reader shape      : told L4 30/30
+  the wheel  reader glyph pairs: told L4 23/30 C4 4/30 R4 2/30 P4 1/30
+  known answer, pieces of 55 rows of P4, reader all        : told P4 24% P5 16% C4 15% R4 15% L1 13%; of its kind 56%
+  known answer, pieces of 55 rows of P4, reader shape      : told P4 25% L1 16% P5 15% R4 14% P1 13%; of its kind 57%
+  known answer, pieces of 55 rows of P4, reader glyph pairs: told L1 23% R4 21% P1 16% P4 16% C4 9%; of its kind 45%
+  known answer, pieces of 55 rows of P1, reader all        : told P1 81% P4 13% P5 2% R4 2% P2 1%; of its kind 98%
+  known answer, pieces of 55 rows of P1, reader shape      : told P1 83% P4 12% P2 2% P5 2% R4 1%; of its kind 98%
+  known answer, pieces of 55 rows of P1, reader glyph pairs: told P1 88% P4 10% R4 1% P5 1% L1 1%; of its kind 98%
+  known answer, pieces of 55 rows of C4, reader all        : told C4 68% R4 14% L4 8% P4 7% P3 2%; of its kind 82%
+  known answer, pieces of 55 rows of C4, reader shape      : told C4 66% R4 17% L4 11% P4 3% L1 2%; of its kind 82%
+  known answer, pieces of 55 rows of C4, reader glyph pairs: told C4 72% L4 12% R4 9% P4 4% P3 2%; of its kind 81%
+  known answer, pieces of 55 rows of L4, reader all        : told L4 59% L1 22% C4 14% R4 3% P4 2%; of its kind 81%
+  known answer, pieces of 55 rows of L4, reader shape      : told L4 60% L1 20% C4 16% P4 1% R4 1%; of its kind 80%
+  known answer, pieces of 55 rows of L4, reader glyph pairs: told L4 57% L1 33% C4 6% P4 2% R4 2%; of its kind 90%
+  null, shuffled pieces, reader all        : told L1 99% L4 1% P4 0%
+  null, shuffled pieces, reader shape      : told L1 84% C4 7% P4 4% R4 2% L4 2% P1 1%
+  null, shuffled pieces, reader glyph pairs: told L1 80% P4 16% L4 2% P1 1% R4 1% C4 1%
+
+=== form standing ===
+  the rings  reader all        : told P4 17/30 L4 11/30 C4 2/30
+  the rings  reader shape      : told P4 19/30 C4 5/30 L4 4/30 R4 2/30
+  the rings  reader glyph pairs: told P4 20/30 C4 7/30 L4 3/30
+  the wheel  reader all        : told L4 30/30
+  the wheel  reader shape      : told L4 30/30
+  the wheel  reader glyph pairs: told L4 20/30 C4 6/30 P4 4/30
+  known answer, pieces of 55 rows of P4, reader all        : told P4 28% P5 19% L1 14% C4 12% P1 10%; of its kind 63%
+  known answer, pieces of 55 rows of P4, reader shape      : told P4 32% P5 17% L1 14% P1 11% C4 10%; of its kind 65%
+  known answer, pieces of 55 rows of P4, reader glyph pairs: told P4 29% R4 22% L1 18% P1 15% P5 6%; of its kind 54%
+  known answer, pieces of 55 rows of P1, reader all        : told P1 84% P4 11% P2 2% R4 1% P5 1%; of its kind 98%
+  known answer, pieces of 55 rows of P1, reader shape      : told P1 85% P4 11% P2 2% R4 1% P5 1%; of its kind 98%
+  known answer, pieces of 55 rows of P1, reader glyph pairs: told P1 91% P4 6% L1 1% R4 1% C4 1%; of its kind 98%
+  known answer, pieces of 55 rows of C4, reader all        : told C4 59% L4 18% R4 13% P4 7% P5 2%; of its kind 72%
+  known answer, pieces of 55 rows of C4, reader shape      : told C4 58% L4 19% R4 14% P4 5% P5 2%; of its kind 73%
+  known answer, pieces of 55 rows of C4, reader glyph pairs: told C4 63% L4 18% R4 12% P4 3% P3 2%; of its kind 75%
+  known answer, pieces of 55 rows of L4, reader all        : told L4 48% L1 37% C4 8% R4 4% P5 3%; of its kind 85%
+  known answer, pieces of 55 rows of L4, reader shape      : told L4 55% L1 30% C4 11% P5 3% R4 1%; of its kind 85%
+  known answer, pieces of 55 rows of L4, reader glyph pairs: told L4 64% L1 24% C4 8% P4 2% R4 2%; of its kind 88%
+  null, shuffled pieces, reader all        : told L1 54% L4 31% R4 9% P5 4% P4 2% C4 1%
+  null, shuffled pieces, reader shape      : told L1 69% R4 11% L4 10% C4 6% P5 2% P4 1% P3 0% P1 0%
+  null, shuffled pieces, reader glyph pairs: told L1 82% P4 9% L4 6% R4 2% P1 0% C4 0% P5 0%
+
+=== form bucket ===
+  the rings  reader all        : told P4 21/30 C4 5/30 L4 3/30 R4 1/30
+  the rings  reader shape      : told P4 22/30 C4 7/30 L4 1/30
+  the rings  reader glyph pairs: told P4 22/30 L4 4/30 C4 2/30 R4 2/30
+  the wheel  reader all        : told L4 28/30 P4 1/30 C4 1/30
+  the wheel  reader shape      : told L4 26/30 P4 2/30 C4 2/30
+  the wheel  reader glyph pairs: told L4 18/30 C4 8/30 P4 3/30 R4 1/30
+  known answer, pieces of 55 rows of P4, reader all        : told P4 27% R4 15% P5 15% C4 12% L1 12%; of its kind 58%
+  known answer, pieces of 55 rows of P4, reader shape      : told P4 27% P5 16% L1 15% R4 13% P1 12%; of its kind 61%
+  known answer, pieces of 55 rows of P4, reader glyph pairs: told R4 26% P4 20% L1 19% P1 14% P5 9%; of its kind 46%
+  known answer, pieces of 55 rows of P1, reader all        : told P1 85% P4 13% R4 1% P5 0% P2 0%; of its kind 99%
+  known answer, pieces of 55 rows of P1, reader shape      : told P1 85% P4 13% R4 1% P5 0% P2 0%; of its kind 99%
+  known answer, pieces of 55 rows of P1, reader glyph pairs: told P1 91% P4 8% L1 1% R4 0% P5 0%; of its kind 99%
+  known answer, pieces of 55 rows of C4, reader all        : told C4 61% L4 19% R4 14% P4 5% P5 1%; of its kind 76%
+  known answer, pieces of 55 rows of C4, reader shape      : told C4 59% L4 19% R4 16% P4 5% P5 1%; of its kind 75%
+  known answer, pieces of 55 rows of C4, reader glyph pairs: told C4 64% L4 16% R4 11% P4 3% L1 3%; of its kind 76%
+  known answer, pieces of 55 rows of L4, reader all        : told L4 52% L1 32% R4 8% C4 8% P5 0%; of its kind 84%
+  known answer, pieces of 55 rows of L4, reader shape      : told L4 52% L1 31% C4 12% R4 4% P5 2%; of its kind 83%
+  known answer, pieces of 55 rows of L4, reader glyph pairs: told L4 66% L1 28% R4 4% C4 1% P1 0%; of its kind 94%
+  null, shuffled pieces, reader all        : told L1 96% R4 2% L4 2% C4 0%
+  null, shuffled pieces, reader shape      : told L1 72% C4 19% R4 7% L4 1% P5 0% P3 0% P1 0%
+  null, shuffled pieces, reader glyph pairs: told L1 86% C4 4% L4 3% P4 3% R4 2% P1 1%

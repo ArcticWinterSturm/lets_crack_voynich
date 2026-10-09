@@ -1,0 +1,77 @@
+words of the wheel: 65 standing, 60 different; by the book as written: {'rare': 11, 'only here': 24, 'common': 25}
+by ring: 1 30, 3 18, 4 7, centre 9, outside 1
+items of the rings: ring 1: 51 items, 30 words, 21 marks, ring 3: 31 items, 18 words, 13 marks, ring 4: 35 items, 7 words, 28 marks
+the row of seventeen: o l d r v x k m f 169v t r 170 171 y c 172
+
+rules built again: words standing alone 408, pieces of the bucket layer 12: al d l o ol qo r s sal sol sor y
+rows of the book cut otherwise than the table: into standing words 0, to the end 0 of 38828
+careful cut without f57v: pieces 101 (with f57v 102); lost ['tail:d'], gained none
+rows of the book the careful cut cuts otherwise without f57v: 115 of 37975: oydar: [oy d ar] -> [oydar], dydyd: [dydy d] -> [dydyd], ckhyds: [ckhy d s] -> [ckhyds], kydain: [ky d ain] -> [kydain], dlod: [dl o d] -> [dlod], dold: [dol d] -> [dold], chald: [chal d] -> [chald], shesed: [shese d] -> [shesed], opydaiin: [opy d aiin] -> [opydaiin], shydal: [shy d al] -> [shydal], etyd: [ety d] -> [etyd], cthyd: [cthy d] -> [cthyd], chold: [chol d] -> [chold], qotyd: [qoty d] -> [qotyd], dairod: [dair o d] -> [dairod], kald: [kal d] -> [kald], dchyd: [dchy d] -> [dchyd], odyd: [ody d] -> [odyd], dainod: [dain o d] -> [dainod], tchokyd: [tchoky d] -> [tchokyd]
+
+every word of the wheel in every form (a piece of writing of its own); the count is how often the word stands in the book as written
+word        ring    q   count  fits careful           loose             standing          bucket            pieces            careful with f57v
+saly        1       1       4  yes  saly              saly              saly              saly              saly              saly
+soeos       1       1       0  no   soeos             s oeos            soeos             soeos             s oeos            soeos
+okees       1       1      18  yes  okees             okees             okees             okees             okees             okees
+soefchees   1       1       0  no   soefchees         soefchees         soefchees         soefchees         s oe fchees       soefchees
+sos         1       1       4  yes  sos               sos               sos               sos               sos               sos
+okey        1       1      64  yes  okey              okey              okey              okey              okey              okey
+defo        1       1       0  no   defo              de fo             defo              defo              de fo             defo
+rkedam      1       2       0  no   rkedam            rkedam            rkedam            rkedam            r ke dam          rkedam
+ofol        1       2       0  yes  ofol              ofol              ofol              ofol              ofol              ofol
+sar         1       2      80  yes  sar               sar               sar               sar               sar               sar
+ddal        1       2       0  no   ddal              d dal             d dal             ddal              d dal             ddal
+yty         1       2      22  yes  yty               yty               yty               yty               yty               yty
+daiir       1       2      24  yes  daiir             daiir             daiir             daiir             daiir             daiir
+otey        1       2      58  yes  otey              otey              otey              otey              otey              otey
+dshdy       1       2       3  yes  dshdy             dshdy             dshdy             dshdy             dshdy             dshdy
+dkals       1       3       0  no   dkals             dkal s            d kal s           dkals             dkal s            dkals
+oty         1       3     117  yes  oty               oty               oty               oty               oty               oty
+pchchy      1       3       0  no   pchchy            p chchy           pchchy            pchchy            pch chy           pchchy
+opaiin      1       3      15  yes  opaiin            opaiin            opaiin            opaiin            opaiin            opaiin
+dal         1       3     240  yes  dal               dal               dal               dal               dal               dal
+karody      1       3       1  no   kar ody           kar ody           kar ody           kar ody           kar ody           kar ody
+okeey       1       3     183  yes  okeey             okeey             okeey             okeey             okeey             okeey
+daram       1       3       8  no   dar am            dar am            dar am            dar am            dar am            dar am
+qokar       1       4     158  yes  qokar             qokar             qokar             qokar             qokar             qokar
+okal        1       4     154  yes  okal              okal              okal              okal              okal              okal
+okal        1       4     154  yes  okal              okal              okal              okal              okal              okal
+shkeal      1       4       0  yes  shkeal            shkeal            shkeal            shkeal            shkeal            shkeal
+dydas       1       4       0  no   dy das            dy das            dy d as           dy das            dy das            dy das
+sher        1       4       0  yes  sher              sher              sher              sher              sher              sher
+saiin       1       4     127  yes  saiin             saiin             saiin             saiin             saiin             saiin
+daiin       3       1     847  yes  daiin             daiin             daiin             daiin             daiin             daiin
+otey        3       1      58  yes  otey              otey              otey              otey              otey              otey
+ofchey      3       1       3  yes  ofchey            ofchey            ofchey            ofchey            ofchey            ofchey
+shes        3       1      13  yes  shes              shes              shes              shes              shes              shes
+okeeod      3       1       0  yes  okeeod            okeeod            okeeod            okeeod            okeeod            okeeod
+lkeeol      3       1       2  no   l keeol           l keeol           l keeol           lkeeol            l keeol           l keeol
+dkedar      3       2       0  no   dkedar            dked ar           dkedar            dkedar            dked ar           dkedar
+aros        3       2       0  no   ar os             ar os             ar os             ar os             ar os             ar os
+chedaiin    3       2      38  no   ched aiin         che daiin         chedaiin          chedaiin          che daiin         ched aiin
+eeety       3       3       0  no   eeety             eee ty            eeety             eeety             eee ty            eeety
+deeodal     3       3       0  no   deeodal           deeod al          deeodal           deeodal           deeod al          deeodal
+tchor       3       3      21  yes  tchor             tchor             tchor             tchor             tchor             tchor
+kedar       3       3       3  no   kedar             ke dar            kedar             kedar             ke dar            kedar
+dal         3       4     240  yes  dal               dal               dal               dal               dal               dal
+daiin       3       4     847  yes  daiin             daiin             daiin             daiin             daiin             daiin
+aiin        3       4     501  yes  aiin              aiin              aiin              aiin              aiin              aiin
+otal        3       4     136  yes  otal              otal              otal              otal              otal              otal
+daro        3       4       0  no   dar o             dar o             dar o             daro              dar o             dar o
+aiin        4       1     501  yes  aiin              aiin              aiin              aiin              aiin              aiin
+ar          4       2     401  yes  ar                ar                ar                ar                ar                ar
+dar         4       3     322  yes  dar               dar               dar               dar               dar               dar
+teodar      4       3       2  no   teo dar           teod ar           teo dar           teo dar           teo dar           teo dar
+otodal      4       3       2  no   oto dal           otod al           ot odal           ot odal           oto dal           oto dal
+sheky       4       4      33  no   sheky             she ky            sheky             sheky             she ky            sheky
+oteeody     4       4      12  yes  oteeody           oteeody           oteeody           oteeody           oteeody           oteeody
+otodaram    centre  0       0  no   otodar am         otodaram          ot odar am        ot odar am        oto dar am        otodar am
+oparairdly  centre  0       0  no   oparairdly        oparairdly        opar air dl y     opar air dly      opar air dly      oparairdly
+olkeedal    centre  0       1  no   ol keedal         olkeedal          olkeedal          olkeedal          ol keed al        ol keedal
+otardaly    centre  0       0  no   otar daly         otar daly         otar daly         otar daly         otar daly         otar daly
+aralarar    centre  2       0  no   aral ar ar        aralarar          aral ar ar        aral ar ar        ar al ar ar       aral ar ar
+okeely      centre  3       0  yes  okeely            okeely            okeely            okeely            okeely            okeely
+ocfhor      centre  4       0  yes  ocfhor            ocfhor            ocfhor            ocfhor            ocfhor            ocfhor
+okear       centre  4       8  yes  okear             okear             okear             okear             okear             okear
+arkaldy     centre  1       0  no   ar kaldy          arkaldy           ar kal dy         ar kal dy         ar kal dy         ar kaldy
+dairal      outside 0       4  no   dair al           dair al           dair al           dairal            dair al           dair al

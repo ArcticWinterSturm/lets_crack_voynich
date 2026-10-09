@@ -1,0 +1,530 @@
+P4: 544 rows on 10 pages: f67r1 41 f67r2 126 f67v2 34 f68r1 31 f68r2 37 f68v3 55 f68v2 44 f69r 36 f70r2 101 fRos 39
+P5: 874 rows on 7 pages: f41r 97 f41v 65 f48r 89 f48v 128 f57r 87 f66r 294 f66v 114
+
+
+=== form written ===
+
+--- the ring 1: 30 written words, 30 units, form written ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (74 of 10584), P2 300 / 300 (112 of 10847), P3 300 / 300 (82 of 11765), L1 254 / 283 (58 of 283), L4 300 / 300 (57 of 715), C4 300 / 300 (52 of 2020), R4 300 / 300 (51 of 349), P4 300 / 300 (59 of 544), P5 300 / 300 (59 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 95%, P2 99% / 93%, P3 96% / 91%, L1 94% / 92%, L4 83% / 76%, C4 86% / 81%, R4 63% / 77%, P4 58% / 50%, P5 96% / 87%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 96%, P2 98% / 97%, P3 97% / 96%, L1 94% / 96%, L4 87% / 73%, C4 77% / 83%, R4 65% / 73%, P4 70% / 60%, P5 97% / 95%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 82% / 0%, P2 94% / 0%, P3 81% / 0%, L1 90% / 46%, L4 75% / 63%, C4 63% / 21%, R4 42% / 31%, P4 33% / 0%, P5 67% / 0%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 99%, P2 99% / 99%, P3 97% / 95%, L1 94% / 90%, L4 87% / 84%, C4 78% / 83%, R4 62% / 74%, P4 60% / 67%, P5 95% / 98%
+    matched pieces of P1, reader all, told: P1 63% P4 27% R4 5% P5 5% L1 0% P3 0%
+    matched pieces of P2, reader all, told: P5 51% P3 32% P4 10% L4 4% R4 2% C4 1% L1 0%
+    matched pieces of P3, reader all, told: P3 67% P5 16% P4 8% L4 5% C4 2% R4 2% L1 1%
+    matched pieces of L1, reader all, told: L4 75% L1 17% R4 6% P4 2% C4 0%
+    matched pieces of L4, reader all, told: L4 66% C4 16% L1 10% R4 7% P4 0%
+    matched pieces of C4, reader all, told: C4 63% R4 19% L4 16% P5 1% P4 1%
+    matched pieces of R4, reader all, told: R4 60% C4 17% L4 12% P4 7% P5 3% P3 0%
+    matched pieces of P4, reader all, told: P4 31% C4 22% P5 16% R4 16% L1 8% L4 4% P1 2%
+    matched pieces of P5, reader all, told: P5 70% P4 12% R4 8% P3 5% L4 3% C4 2%
+    matched pieces of P1, reader shape, told: P1 71% P4 21% P5 5% R4 4% P3 0%
+    matched pieces of P2, reader shape, told: P5 35% P3 33% P2 23% P4 7% C4 1% L4 1% L1 0% R4 0%
+    matched pieces of P3, reader shape, told: P3 76% P5 10% P4 8% P2 2% L4 2% C4 1% L1 1% R4 0%
+    matched pieces of L1, reader shape, told: L4 57% L1 39% P4 2% R4 2%
+    matched pieces of L4, reader shape, told: L4 60% C4 23% L1 12% R4 5%
+    matched pieces of C4, reader shape, told: C4 69% R4 14% L4 13% P4 2% P5 2% L1 0% P3 0%
+    matched pieces of R4, reader shape, told: R4 53% C4 20% P4 11% L4 11% P3 2% P5 2%
+    matched pieces of P4, reader shape, told: P4 27% P5 23% C4 22% L1 9% R4 7% P3 6% P1 4% L4 2%
+    matched pieces of P5, reader shape, told: P5 66% P3 12% P4 10% P2 7% R4 4% C4 1%
+    THE RING 1, reader all        : told P4, lead 0.040; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.092 (0.0% -> 0.3%), P2 1.418 (0.0% -> 0.3%), P3 1.383 (0.0% -> 0.0%), L1 1.110 (5.9% -> 0.0%), L4 0.642 (6.0% -> 0.0%), C4 0.595 (0.7% -> 0.0%), R4 0.040 (30.0% -> 15.7%), P5 0.814 (0.0% -> 0.3%)
+    THE RING 1, reader shape      : told P4, lead 0.119; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.902 (0.0% -> 0.3%), P2 0.843 (0.3% -> 0.3%), P3 1.121 (0.0% -> 0.0%), L1 0.939 (3.5% -> 0.0%), L4 0.671 (4.0% -> 1.7%), C4 0.640 (0.7% -> 0.0%), R4 0.119 (23.3% -> 14.7%), P5 0.711 (1.0% -> 0.7%)
+    THE RING 1, reader vocabulary : told R4, lead 0.032; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.268 (2.0% -> 72.0%), P2 0.654 (0.0% -> 73.3%), P3 0.341 (0.7% -> 5.0%), L1 0.249 (11.4% -> 42.0%), L4 0.050 (22.3% -> 5.3%), C4 0.032 (24.0% -> 96.0%), P4 0.078 (31.3% -> 70.3%), P5 0.181 (1.3% -> 34.0%)
+    THE RING 1, reader glyph pairs: told P4, lead 0.521; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.422 (0.0% -> 0.0%), P2 1.133 (0.3% -> 0.3%), P3 1.159 (0.0% -> 0.0%), L1 0.903 (1.6% -> 0.0%), L4 0.704 (1.3% -> 0.7%), C4 1.117 (0.0% -> 0.0%), R4 0.521 (1.3% -> 0.7%), P5 1.164 (0.0% -> 0.0%)
+
+--- the ring 3: 18 written words, 18 units, form written ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (40 of 10584), P2 300 / 300 (62 of 10847), P3 300 / 300 (43 of 11765), L1 266 / 283 (39 of 283), L4 300 / 300 (38 of 715), C4 300 / 300 (32 of 2020), R4 300 / 300 (31 of 349), P4 300 / 300 (33 of 544), P5 300 / 300 (34 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 97% / 91%, P2 98% / 91%, P3 93% / 89%, L1 91% / 80%, L4 82% / 69%, C4 78% / 74%, R4 57% / 70%, P4 59% / 57%, P5 90% / 84%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 92%, P2 97% / 94%, P3 95% / 94%, L1 88% / 87%, L4 83% / 66%, C4 73% / 73%, R4 62% / 68%, P4 67% / 64%, P5 92% / 92%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 76% / 0%, P2 89% / 0%, P3 79% / 0%, L1 85% / 13%, L4 68% / 29%, C4 52% / 62%, R4 40% / 57%, P4 35% / 1%, P5 63% / 0%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 96% / 98%, P2 96% / 98%, P3 96% / 96%, L1 90% / 87%, L4 78% / 76%, C4 76% / 75%, R4 56% / 61%, P4 58% / 55%, P5 93% / 92%
+    matched pieces of P1, reader all, told: P1 64% P4 22% R4 6% P5 4% C4 2% L1 1% P3 0% L4 0%
+    matched pieces of P2, reader all, told: P5 49% P3 31% P4 10% R4 4% L4 3% L1 1% C4 1% P2 1%
+    matched pieces of P3, reader all, told: P3 58% P5 22% P4 7% C4 5% L4 2% R4 2% P1 1% L1 1% P2 0%
+    matched pieces of L1, reader all, told: L4 62% L1 18% R4 10% C4 4% P1 3% P4 3%
+    matched pieces of L4, reader all, told: L4 60% C4 16% R4 14% L1 9% P5 0%
+    matched pieces of C4, reader all, told: C4 54% R4 20% L4 17% P4 6% P5 3% L1 0%
+    matched pieces of R4, reader all, told: R4 55% C4 15% P4 13% L4 12% P5 3% P1 1% L1 1%
+    matched pieces of P4, reader all, told: P4 33% P5 19% R4 18% C4 17% L1 6% P3 3% P1 2% L4 2%
+    matched pieces of P5, reader all, told: P5 63% R4 12% P4 11% P3 9% L4 4% P2 1% C4 0%
+    matched pieces of P1, reader shape, told: P1 73% P4 16% R4 5% P5 3% C4 2% L1 1% P3 1% L4 0% P2 0%
+    matched pieces of P2, reader shape, told: P5 37% P3 27% P2 23% P4 6% R4 2% L4 1% C4 1% L1 1% P1 1%
+    matched pieces of P3, reader shape, told: P3 67% P5 15% P4 6% C4 4% P2 4% P1 2% R4 1% L1 1% L4 0%
+    matched pieces of L1, reader shape, told: L4 47% L1 41% P1 5% R4 4% P4 2% C4 1%
+    matched pieces of L4, reader shape, told: L4 54% C4 22% L1 13% R4 11% P5 1%
+    matched pieces of C4, reader shape, told: C4 58% L4 15% R4 15% P5 5% P4 5% L1 1% P3 0%
+    matched pieces of R4, reader shape, told: R4 50% C4 18% P4 15% L4 10% P1 2% P5 2% L1 2% P3 0%
+    matched pieces of P4, reader shape, told: P4 29% C4 20% P5 19% P1 9% R4 8% P3 8% L1 7% L4 1%
+    matched pieces of P5, reader shape, told: P5 57% P3 15% P2 10% P4 9% R4 6% L4 1% C4 1% P1 0%
+    THE RING 3, reader all        : told C4, lead 0.063; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.055 (0.3% -> 1.3%), P2 1.179 (0.3% -> 2.3%), P3 0.641 (1.7% -> 1.3%), L1 1.478 (9.4% -> 1.1%), L4 0.534 (9.0% -> 9.0%), R4 0.474 (13.7% -> 3.0%), P4 0.063 (34.0% -> 41.0%), P5 0.458 (5.3% -> 1.7%)
+    THE RING 3, reader shape      : told C4, lead 0.112; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.975 (0.0% -> 1.0%), P2 0.744 (1.7% -> 2.3%), P3 0.548 (1.7% -> 1.0%), L1 1.495 (6.0% -> 0.4%), L4 0.685 (5.3% -> 8.0%), R4 0.618 (3.0% -> 0.0%), P4 0.112 (29.3% -> 37.0%), P5 0.474 (4.3% -> 2.0%)
+    THE RING 3, reader vocabulary : told L4, lead 0.006; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.231 (4.0% -> 68.7%), P2 0.586 (1.0% -> 84.7%), P3 0.244 (5.7% -> 77.7%), L1 0.134 (25.2% -> 95.8%), C4 0.151 (12.7% -> 19.3%), R4 0.006 (37.3% -> 41.3%), P4 0.102 (17.7% -> 39.3%), P5 0.136 (12.7% -> 62.7%)
+    THE RING 3, reader glyph pairs: told P5, lead 0.008; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.799 (0.3% -> 0.0%), P2 0.917 (0.7% -> 4.3%), P3 0.322 (4.0% -> 4.3%), L1 0.935 (4.1% -> 0.0%), L4 0.861 (0.0% -> 0.0%), C4 0.008 (5.3% -> 4.0%), R4 0.631 (0.0% -> 0.0%), P4 0.184 (16.7% -> 14.0%)
+
+--- the centre: 9 written words, 9 units, form written ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (47 of 10584), P2 300 / 300 (71 of 10847), P3 300 / 300 (48 of 11765), L1 275 / 283 (17 of 283), L4 300 / 300 (18 of 715), C4 300 / 300 (33 of 2020), R4 300 / 300 (29 of 349), P4 300 / 300 (33 of 544), P5 300 / 300 (36 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 92% / 3%, P2 94% / 17%, P3 89% / 8%, L1 83% / 100%, L4 72% / 100%, C4 59% / 4%, R4 50% / 1%, P4 62% / 1%, P5 84% / 9%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 94% / 59%, P2 93% / 74%, P3 88% / 67%, L1 79% / 98%, L4 75% / 92%, C4 59% / 51%, R4 54% / 38%, P4 69% / 30%, P5 87% / 69%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 68% / 0%, P2 83% / 0%, P3 69% / 0%, L1 78% / 100%, L4 65% / 100%, C4 43% / 0%, R4 34% / 0%, P4 38% / 0%, P5 62% / 0%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 94% / 87%, P2 94% / 88%, P3 89% / 86%, L1 83% / 88%, L4 73% / 88%, C4 66% / 58%, R4 56% / 41%, P4 60% / 44%, P5 87% / 78%
+    matched pieces of P1, reader all, told: L1 90% R4 5% P5 3% L4 2% P4 0%
+    matched pieces of P2, reader all, told: L1 64% L4 19% P5 16% P3 1%
+    matched pieces of P3, reader all, told: L1 67% L4 23% P5 7% P3 2% R4 1%
+    matched pieces of L1, reader all, told: L1 98% L4 2%
+    matched pieces of L4, reader all, told: L1 81% L4 19%
+    matched pieces of C4, reader all, told: L1 57% L4 39% R4 4%
+    matched pieces of R4, reader all, told: L1 88% L4 11% R4 1%
+    matched pieces of P4, reader all, told: L1 74% L4 13% R4 12% P5 1%
+    matched pieces of P5, reader all, told: L1 61% L4 24% P5 9% R4 6%
+    matched pieces of P1, reader shape, told: L1 30% P5 25% P1 22% R4 10% P4 8% P3 3% L4 1% C4 1% P2 0%
+    matched pieces of P2, reader shape, told: P5 52% P3 17% L1 13% L4 8% R4 5% P4 4% P2 1% P1 1% C4 0%
+    matched pieces of P3, reader shape, told: P3 40% P5 26% L1 12% L4 11% R4 6% C4 3% P4 1% P2 0%
+    matched pieces of L1, reader shape, told: L1 84% L4 13% R4 2% C4 0%
+    matched pieces of L4, reader shape, told: L4 50% L1 42% C4 4% R4 4% P3 0% P5 0%
+    matched pieces of C4, reader shape, told: C4 31% L4 30% R4 20% L1 15% P5 2% P4 2%
+    matched pieces of R4, reader shape, told: R4 36% L1 27% L4 26% P5 7% C4 2% P4 2% P1 0%
+    matched pieces of P4, reader shape, told: L1 33% R4 25% P5 21% C4 7% P4 7% L4 5% P3 1%
+    matched pieces of P5, reader shape, told: P5 63% R4 21% L4 7% P3 4% L1 3% P4 2% P2 1%
+    THE CENTRE, reader all        : told L1, lead 0.311; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 8.149 (0.0% -> 0.0%), P2 7.906 (0.0% -> 0.0%), P3 5.793 (0.0% -> 0.3%), L4 0.311 (16.7% -> 65.0%), C4 3.761 (0.0% -> 5.7%), R4 3.141 (0.3% -> 1.3%), P4 5.304 (0.0% -> 1.7%), P5 5.782 (0.0% -> 0.0%)
+    THE CENTRE, reader shape      : told L4, lead 0.307; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 5.363 (0.0% -> 0.0%), P2 3.952 (0.0% -> 0.0%), P3 2.925 (0.0% -> 0.0%), L1 0.307 (23.3% -> 4.6%), C4 1.554 (0.0% -> 2.7%), R4 1.658 (0.0% -> 0.0%), P4 3.110 (0.0% -> 0.0%), P5 3.468 (0.0% -> 0.0%)
+    THE CENTRE, reader vocabulary : told L1, lead 0.618; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 3.094 (0.0% -> 5.3%), P2 4.262 (0.0% -> 1.7%), P3 3.176 (0.0% -> 1.0%), L4 0.618 (1.7% -> 54.3%), C4 2.515 (0.0% -> 22.3%), R4 1.790 (0.3% -> 40.3%), P4 2.501 (0.0% -> 36.3%), P5 2.621 (0.0% -> 10.3%)
+    THE CENTRE, reader glyph pairs: told L4, lead 1.905; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 8.708 (0.0% -> 0.0%), P2 4.536 (0.0% -> 0.0%), P3 3.461 (0.0% -> 0.0%), L1 2.088 (3.3% -> 0.0%), C4 1.905 (0.0% -> 1.0%), R4 2.898 (0.0% -> 0.0%), P4 4.668 (0.0% -> 0.0%), P5 4.469 (0.0% -> 0.0%)
+
+
+=== form careful ===
+
+--- the ring 1: 30 written words, 33 units, form careful ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (72 of 10584), P2 300 / 300 (114 of 10847), P3 300 / 300 (78 of 11765), L1 254 / 283 (58 of 283), L4 300 / 300 (60 of 715), C4 300 / 300 (52 of 2020), R4 300 / 300 (52 of 349), P4 300 / 300 (59 of 544), P5 300 / 300 (58 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 97%, P2 98% / 95%, P3 97% / 95%, L1 99% / 97%, L4 78% / 68%, C4 68% / 69%, R4 48% / 54%, P4 58% / 57%, P5 95% / 92%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 98%, P2 97% / 97%, P3 97% / 97%, L1 98% / 100%, L4 79% / 68%, C4 69% / 73%, R4 53% / 55%, P4 58% / 54%, P5 96% / 95%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 81% / 37%, P2 95% / 60%, P3 92% / 53%, L1 73% / 47%, L4 48% / 62%, C4 63% / 33%, R4 41% / 16%, P4 37% / 10%, P5 47% / 14%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 98%, P2 98% / 99%, P3 98% / 96%, L1 93% / 92%, L4 87% / 80%, C4 72% / 73%, R4 55% / 61%, P4 54% / 49%, P5 96% / 93%
+    matched pieces of P1, reader all, told: P1 77% P4 13% P5 6% R4 3% P3 1% L1 1%
+    matched pieces of P2, reader all, told: P5 33% P2 29% P3 25% P4 8% C4 2% L4 1% L1 1%
+    matched pieces of P3, reader all, told: P3 58% P5 23% P4 12% P2 3% C4 3% R4 2% L4 0%
+    matched pieces of L1, reader all, told: L1 75% L4 22% P4 2% C4 0% P1 0%
+    matched pieces of L4, reader all, told: L4 47% C4 23% L1 21% R4 6% P4 3% P5 1%
+    matched pieces of C4, reader all, told: C4 48% R4 22% L4 18% P4 6% P5 3% L1 3%
+    matched pieces of R4, reader all, told: R4 45% L4 20% P5 10% P4 9% C4 8% P3 5% L1 4%
+    matched pieces of P4, reader all, told: P4 29% P5 27% L1 15% C4 12% R4 9% L4 6% P1 1%
+    matched pieces of P5, reader all, told: P5 79% P4 7% R4 5% P3 4% C4 3% P2 1% L4 0%
+    matched pieces of P1, reader shape, told: P1 82% P4 11% P5 3% R4 2% P2 1% P3 1% L1 0%
+    matched pieces of P2, reader shape, told: P2 48% P3 22% P5 20% P4 7% C4 2% L4 1%
+    matched pieces of P3, reader shape, told: P3 70% P5 10% P4 10% P2 7% C4 2% L4 0% R4 0%
+    matched pieces of L1, reader shape, told: L1 86% L4 14% P1 0%
+    matched pieces of L4, reader shape, told: L4 48% C4 24% L1 20% R4 4% P4 2% P5 1%
+    matched pieces of C4, reader shape, told: C4 58% L4 15% R4 15% P4 6% L1 3% P5 3%
+    matched pieces of R4, reader shape, told: R4 41% L4 14% C4 14% P4 12% P5 11% L1 5% P3 4%
+    matched pieces of P4, reader shape, told: P4 28% C4 23% P5 22% L1 13% L4 5% R4 4% P1 3% P3 1%
+    matched pieces of P5, reader shape, told: P5 69% P4 11% P2 8% P3 7% C4 3% R4 2% L4 0%
+    THE RING 1, reader all        : told R4, lead 0.028; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.386 (0.0% -> 0.7%), P2 2.058 (0.0% -> 0.0%), P3 1.864 (0.0% -> 0.0%), L1 0.213 (0.0% -> 0.0%), L4 0.028 (13.3% -> 16.3%), C4 0.631 (0.0% -> 3.7%), P4 0.237 (12.3% -> 22.0%), P5 0.831 (0.0% -> 0.0%)
+    THE RING 1, reader shape      : told R4, lead 0.047; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.010 (0.0% -> 0.7%), P2 1.145 (0.0% -> 0.0%), P3 1.311 (0.0% -> 0.0%), L1 0.335 (0.0% -> 0.0%), L4 0.083 (10.0% -> 15.0%), C4 0.395 (1.0% -> 3.7%), P4 0.047 (23.0% -> 29.3%), P5 0.692 (0.0% -> 0.0%)
+    THE RING 1, reader vocabulary : told L1, lead 0.068; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.497 (0.3% -> 0.7%), P2 1.035 (0.0% -> 0.0%), P3 0.676 (0.0% -> 0.3%), L4 0.068 (13.0% -> 13.7%), C4 0.357 (0.3% -> 7.7%), R4 0.122 (15.7% -> 14.3%), P4 0.312 (0.0% -> 5.0%), P5 0.261 (1.3% -> 6.3%)
+    THE RING 1, reader glyph pairs: told P4, lead 0.362; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.274 (0.0% -> 0.0%), P2 1.214 (0.0% -> 0.0%), P3 1.110 (0.0% -> 0.0%), L1 0.525 (4.7% -> 0.0%), L4 0.438 (1.3% -> 1.3%), C4 0.988 (0.0% -> 0.0%), R4 0.362 (3.7% -> 6.0%), P5 0.955 (0.0% -> 0.0%)
+
+--- the ring 3: 18 written words, 22 units, form careful ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (39 of 10584), P2 300 / 300 (60 of 10847), P3 300 / 300 (44 of 11765), L1 266 / 283 (39 of 283), L4 300 / 300 (38 of 715), C4 300 / 300 (32 of 2020), R4 300 / 300 (32 of 349), P4 300 / 300 (32 of 544), P5 300 / 300 (33 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 96% / 88%, P2 96% / 93%, P3 94% / 90%, L1 94% / 87%, L4 76% / 62%, C4 64% / 62%, R4 48% / 53%, P4 60% / 50%, P5 88% / 91%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 97% / 89%, P2 96% / 95%, P3 93% / 92%, L1 90% / 88%, L4 74% / 65%, C4 62% / 64%, R4 54% / 58%, P4 61% / 52%, P5 88% / 92%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 77% / 33%, P2 91% / 63%, P3 87% / 57%, L1 64% / 46%, L4 50% / 51%, C4 58% / 36%, R4 34% / 28%, P4 43% / 21%, P5 51% / 22%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 96%, P2 97% / 97%, P3 97% / 96%, L1 84% / 80%, L4 77% / 74%, C4 69% / 65%, R4 54% / 51%, P4 54% / 42%, P5 92% / 85%
+    matched pieces of P1, reader all, told: P1 69% P4 11% P5 7% R4 7% L1 5% C4 1% P3 0%
+    matched pieces of P2, reader all, told: P5 33% P2 29% P3 20% P4 10% R4 3% C4 2% L1 1% L4 1%
+    matched pieces of P3, reader all, told: P3 60% P5 19% P4 6% P2 5% C4 4% R4 4% L1 1% P1 1% L4 1%
+    matched pieces of L1, reader all, told: L1 65% L4 22% P1 8% C4 2% P4 2% R4 1%
+    matched pieces of L4, reader all, told: L4 47% C4 19% L1 15% R4 12% P5 4% P4 1% P2 1% P3 0% P1 0%
+    matched pieces of C4, reader all, told: C4 41% R4 21% L4 21% P4 9% P5 3% L1 3% P1 0%
+    matched pieces of R4, reader all, told: R4 41% L4 22% C4 13% P4 11% P5 7% L1 4% P2 1% P1 1% P3 1%
+    matched pieces of P4, reader all, told: P4 28% L1 19% C4 16% P5 16% R4 10% L4 5% P1 3% P3 3%
+    matched pieces of P5, reader all, told: P5 64% P4 14% P3 6% P2 5% C4 3% R4 3% P1 2% L1 2% L4 2%
+    matched pieces of P1, reader shape, told: P1 73% P4 11% L1 5% R4 5% P5 5% C4 1% P3 1%
+    matched pieces of P2, reader shape, told: P2 47% P5 23% P3 15% P4 10% C4 2% R4 2% L1 1% L4 1% P1 0%
+    matched pieces of P3, reader shape, told: P3 68% P5 10% P2 8% P4 6% C4 5% R4 2% L1 1% L4 0% P1 0%
+    matched pieces of L1, reader shape, told: L1 73% L4 16% P1 10% R4 1% C4 1%
+    matched pieces of L4, reader shape, told: L4 51% C4 19% L1 14% R4 11% P5 3% P2 2% P1 0%
+    matched pieces of C4, reader shape, told: C4 49% L4 18% R4 16% P4 10% L1 3% P5 3% P3 1% P1 0%
+    matched pieces of R4, reader shape, told: R4 41% C4 17% L4 15% P4 13% P5 8% L1 5% P1 1% P3 0%
+    matched pieces of P4, reader shape, told: P4 30% C4 18% L1 17% P5 14% R4 8% L4 5% P3 4% P1 4%
+    matched pieces of P5, reader shape, told: P5 62% P4 13% P3 9% P2 8% R4 3% C4 3% L4 1% P1 1% L1 1%
+    THE RING 3, reader all        : told C4, lead 0.287; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.036 (0.0% -> 0.0%), P2 1.174 (0.3% -> 1.0%), P3 0.668 (2.7% -> 2.3%), L1 0.807 (0.0% -> 0.0%), L4 0.320 (10.3% -> 7.3%), R4 0.566 (11.7% -> 2.0%), P4 0.287 (19.0% -> 25.7%), P5 0.560 (5.7% -> 1.3%)
+    THE RING 3, reader shape      : told C4, lead 0.363; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.076 (0.0% -> 0.0%), P2 0.932 (0.3% -> 1.0%), P3 0.626 (2.0% -> 1.3%), L1 0.973 (0.0% -> 0.0%), L4 0.439 (5.7% -> 7.3%), R4 0.694 (0.0% -> 0.0%), P4 0.363 (16.3% -> 23.7%), P5 0.697 (1.3% -> 0.3%)
+    THE RING 3, reader vocabulary : told L1, lead 0.029; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.126 (7.7% -> 44.3%), P2 0.407 (3.3% -> 22.3%), P3 0.208 (5.3% -> 30.0%), L4 0.046 (25.3% -> 26.3%), C4 0.166 (11.3% -> 29.3%), R4 0.038 (40.7% -> 47.3%), P4 0.090 (14.7% -> 34.3%), P5 0.029 (12.0% -> 61.7%)
+    THE RING 3, reader glyph pairs: told C4, lead 0.164; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.761 (0.0% -> 0.0%), P2 0.972 (0.3% -> 0.0%), P3 0.479 (2.0% -> 1.7%), L1 0.697 (7.1% -> 3.2%), L4 0.475 (5.3% -> 4.0%), R4 0.601 (4.0% -> 2.0%), P4 0.264 (22.0% -> 23.0%), P5 0.164 (5.3% -> 6.7%)
+
+--- the centre: 9 written words, 15 units, form careful ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (47 of 10584), P2 300 / 300 (72 of 10847), P3 300 / 300 (49 of 11765), L1 275 / 283 (17 of 283), L4 300 / 300 (18 of 715), C4 300 / 300 (32 of 2020), R4 300 / 300 (30 of 349), P4 300 / 300 (35 of 544), P5 300 / 300 (38 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 91% / 58%, P2 94% / 77%, P3 89% / 69%, L1 81% / 87%, L4 71% / 85%, C4 61% / 66%, R4 46% / 61%, P4 63% / 27%, P5 85% / 68%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 91% / 76%, P2 93% / 85%, P3 90% / 81%, L1 83% / 87%, L4 69% / 75%, C4 56% / 69%, R4 52% / 57%, P4 60% / 32%, P5 84% / 81%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 66% / 7%, P2 86% / 17%, P3 82% / 14%, L1 53% / 74%, L4 45% / 83%, C4 44% / 16%, R4 34% / 38%, P4 46% / 4%, P5 52% / 0%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 92% / 84%, P2 94% / 87%, P3 91% / 84%, L1 72% / 78%, L4 72% / 85%, C4 61% / 57%, R4 46% / 31%, P4 56% / 32%, P5 87% / 79%
+    matched pieces of P1, reader all, told: P1 35% L1 24% P5 18% R4 18% P4 5% L4 1% C4 0%
+    matched pieces of P2, reader all, told: P5 46% P3 14% L1 13% P2 8% R4 8% P4 7% C4 1% P1 1% L4 1%
+    matched pieces of P3, reader all, told: P5 33% P3 25% R4 16% L1 10% P4 7% C4 3% L4 3% P1 2% P2 1%
+    matched pieces of L1, reader all, told: L1 75% L4 12% R4 8% C4 4% P4 1% P1 1%
+    matched pieces of L4, reader all, told: L4 45% L1 40% R4 9% C4 4% P4 1% P5 1%
+    matched pieces of C4, reader all, told: R4 53% L4 15% C4 13% L1 7% P5 6% P4 6%
+    matched pieces of R4, reader all, told: R4 57% L1 19% P5 8% L4 8% C4 4% P2 2% P1 1% P3 1%
+    matched pieces of P4, reader all, told: R4 40% L1 22% P5 18% P4 9% L4 7% C4 5% P1 0%
+    matched pieces of P5, reader all, told: P5 63% R4 27% P4 4% L4 3% L1 2% P3 1% C4 0%
+    matched pieces of P1, reader shape, told: P1 49% L1 14% P5 14% P4 9% R4 8% P3 3% C4 2% P2 1% L4 1%
+    matched pieces of P2, reader shape, told: P5 39% P2 21% P3 17% L1 8% P4 7% R4 4% C4 3% P1 2% L4 0%
+    matched pieces of P3, reader shape, told: P3 42% P5 24% P4 10% R4 7% L1 6% C4 4% P2 3% P1 2% L4 1%
+    matched pieces of L1, reader shape, told: L1 73% L4 13% R4 7% P1 3% C4 2% P4 2%
+    matched pieces of L4, reader shape, told: L4 43% L1 32% C4 12% R4 9% P5 2% P4 2%
+    matched pieces of C4, reader shape, told: R4 37% C4 33% L4 10% P5 8% P4 8% L1 5%
+    matched pieces of R4, reader shape, told: R4 49% L1 12% P5 11% L4 10% C4 8% P4 4% P3 3% P2 3% P1 1%
+    matched pieces of P4, reader shape, told: R4 31% C4 18% P5 18% L1 17% P4 13% L4 3% P1 0% P3 0%
+    matched pieces of P5, reader shape, told: P5 68% R4 16% P4 8% P3 3% P2 2% L4 1% L1 1% C4 0% P1 0%
+    THE CENTRE, reader all        : told L4, lead 0.133; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 3.380 (0.0% -> 0.0%), P2 2.881 (0.0% -> 4.0%), P3 2.070 (0.3% -> 0.7%), L1 0.133 (21.1% -> 9.9%), C4 1.029 (0.7% -> 8.3%), R4 0.892 (5.0% -> 0.7%), P4 1.565 (1.0% -> 2.7%), P5 2.293 (0.7% -> 0.0%)
+    THE CENTRE, reader shape      : told L4, lead 0.209; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 2.983 (0.0% -> 0.0%), P2 1.917 (0.0% -> 0.3%), P3 1.477 (0.0% -> 0.3%), L1 0.209 (13.5% -> 2.1%), C4 0.718 (4.3% -> 1.7%), R4 0.834 (4.0% -> 0.0%), P4 1.320 (2.0% -> 1.7%), P5 2.076 (0.7% -> 0.0%)
+    THE CENTRE, reader vocabulary : told L1, lead 0.076; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.473 (3.0% -> 58.7%), P2 1.040 (0.7% -> 43.3%), P3 0.668 (1.3% -> 47.0%), L4 0.076 (22.7% -> 55.7%), C4 0.387 (6.0% -> 72.0%), R4 0.133 (22.3% -> 37.3%), P4 0.321 (6.3% -> 69.7%), P5 0.292 (5.3% -> 60.3%)
+    THE CENTRE, reader glyph pairs: told L4, lead 0.588; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 4.102 (0.0% -> 0.0%), P2 2.440 (0.0% -> 0.0%), P3 2.078 (0.0% -> 0.0%), L1 0.588 (13.5% -> 10.6%), C4 1.308 (0.3% -> 2.0%), R4 1.726 (3.3% -> 3.7%), P4 2.215 (0.0% -> 1.3%), P5 2.517 (0.0% -> 0.0%)
+
+
+=== form loose ===
+
+--- the ring 1: 30 written words, 38 units, form loose ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (72 of 10584), P2 300 / 300 (113 of 10847), P3 300 / 300 (78 of 11765), L1 254 / 283 (58 of 283), L4 300 / 300 (58 of 715), C4 300 / 300 (51 of 2020), R4 300 / 300 (51 of 349), P4 300 / 300 (57 of 544), P5 300 / 300 (59 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 95%, P2 96% / 97%, P3 98% / 96%, L1 100% / 100%, L4 87% / 72%, C4 78% / 78%, R4 57% / 61%, P4 52% / 52%, P5 94% / 94%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 97%, P2 96% / 98%, P3 97% / 95%, L1 99% / 100%, L4 85% / 70%, C4 75% / 81%, R4 62% / 64%, P4 56% / 56%, P5 95% / 93%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 77% / 40%, P2 93% / 59%, P3 90% / 63%, L1 64% / 38%, L4 66% / 60%, C4 72% / 45%, R4 44% / 27%, P4 46% / 15%, P5 70% / 52%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 98%, P2 98% / 99%, P3 97% / 95%, L1 96% / 93%, L4 85% / 75%, C4 78% / 82%, R4 56% / 47%, P4 56% / 47%, P5 95% / 92%
+    matched pieces of P1, reader all, told: P1 80% P4 11% R4 4% P5 3% L1 1% P3 1% L4 0%
+    matched pieces of P2, reader all, told: P2 36% P5 34% P3 18% P4 8% L4 2% C4 1% R4 1% P1 0%
+    matched pieces of P3, reader all, told: P3 70% P5 15% P4 8% P2 3% C4 1% L4 1% R4 1% L1 0% P1 0%
+    matched pieces of L1, reader all, told: L1 87% L4 13%
+    matched pieces of L4, reader all, told: L4 56% C4 23% L1 16% R4 4% P4 1%
+    matched pieces of C4, reader all, told: C4 61% R4 17% L4 14% P4 4% P5 2% L1 2% P3 0%
+    matched pieces of R4, reader all, told: R4 46% L4 17% C4 15% P4 14% P5 3% P3 2% L1 2% P1 1%
+    matched pieces of P4, reader all, told: P4 21% L1 18% P5 16% P1 15% C4 12% R4 12% L4 5%
+    matched pieces of P5, reader all, told: P5 66% P4 14% P3 11% C4 5% P2 3% R4 1% P1 0%
+    matched pieces of P1, reader shape, told: P1 79% P4 15% P5 3% R4 2% P3 1% L4 0% L1 0%
+    matched pieces of P2, reader shape, told: P2 52% P5 27% P3 11% P4 8% L4 1% C4 1% P1 0% R4 0%
+    matched pieces of P3, reader shape, told: P3 70% P5 12% P4 7% P2 7% C4 4% L4 1% L1 0%
+    matched pieces of L1, reader shape, told: L1 89% L4 11%
+    matched pieces of L4, reader shape, told: L4 56% C4 27% L1 14% R4 2% P4 1%
+    matched pieces of C4, reader shape, told: C4 68% R4 13% L4 10% P4 5% P5 2% L1 2% P3 0%
+    matched pieces of R4, reader shape, told: R4 43% C4 21% P4 17% L4 14% P5 2% P1 1% P3 1% L1 1%
+    matched pieces of P4, reader shape, told: P4 22% P5 20% L1 18% C4 17% P1 14% R4 7% L4 2% P3 0%
+    matched pieces of P5, reader shape, told: P5 61% P4 13% P3 11% P2 8% C4 4% R4 2% L4 1% P1 0%
+    THE RING 1, reader all        : told L4, lead 0.095; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.998 (0.0% -> 0.0%), P2 1.617 (0.0% -> 0.0%), P3 1.421 (0.0% -> 0.0%), L1 0.095 (7.9% -> 3.5%), C4 0.667 (0.0% -> 0.0%), R4 0.230 (5.3% -> 5.7%), P4 0.176 (13.7% -> 17.7%), P5 1.023 (0.0% -> 0.0%)
+    THE RING 1, reader shape      : told L4, lead 0.009; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.843 (0.0% -> 0.0%), P2 1.061 (0.0% -> 0.0%), P3 1.095 (0.0% -> 0.0%), L1 0.065 (9.1% -> 6.0%), C4 0.358 (3.0% -> 1.7%), R4 0.098 (20.3% -> 17.7%), P4 0.009 (22.0% -> 23.7%), P5 0.794 (0.0% -> 0.0%)
+    THE RING 1, reader vocabulary : told L4, lead 0.030; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.155 (2.0% -> 11.3%), P2 0.557 (0.3% -> 3.0%), P3 0.326 (0.0% -> 2.7%), L1 0.030 (50.4% -> 49.8%), C4 0.310 (0.3% -> 0.7%), R4 0.133 (6.3% -> 6.3%), P4 0.167 (4.0% -> 10.3%), P5 0.229 (1.0% -> 4.3%)
+    THE RING 1, reader glyph pairs: told P4, lead 0.300; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.942 (0.0% -> 0.0%), P2 1.088 (0.0% -> 0.3%), P3 0.692 (0.7% -> 0.0%), L1 0.575 (0.0% -> 0.0%), L4 0.401 (1.0% -> 2.0%), C4 0.726 (0.0% -> 0.0%), R4 0.300 (4.0% -> 6.7%), P5 0.760 (0.0% -> 0.0%)
+
+--- the ring 3: 18 written words, 26 units, form loose ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (39 of 10584), P2 300 / 300 (62 of 10847), P3 300 / 300 (45 of 11765), L1 266 / 283 (39 of 283), L4 300 / 300 (37 of 715), C4 300 / 300 (32 of 2020), R4 300 / 300 (31 of 349), P4 300 / 300 (33 of 544), P5 300 / 300 (33 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 93% / 92%, P2 97% / 93%, P3 93% / 94%, L1 87% / 85%, L4 78% / 74%, C4 73% / 73%, R4 53% / 55%, P4 54% / 52%, P5 87% / 88%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 93% / 93%, P2 97% / 93%, P3 93% / 93%, L1 88% / 92%, L4 72% / 69%, C4 70% / 76%, R4 56% / 57%, P4 57% / 56%, P5 87% / 87%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 70% / 43%, P2 90% / 60%, P3 84% / 55%, L1 58% / 43%, L4 56% / 48%, C4 60% / 46%, R4 43% / 38%, P4 43% / 25%, P5 63% / 50%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 93% / 93%, P2 98% / 96%, P3 96% / 92%, L1 88% / 86%, L4 75% / 76%, C4 76% / 76%, R4 53% / 49%, P4 54% / 48%, P5 89% / 88%
+    matched pieces of P1, reader all, told: P1 79% P4 11% R4 5% P5 2% L1 2% P3 1% C4 1%
+    matched pieces of P2, reader all, told: P5 31% P2 30% P3 22% P4 10% L4 3% C4 2% R4 2% P1 0%
+    matched pieces of P3, reader all, told: P3 62% P5 18% P4 11% C4 3% P2 2% R4 2% L4 1% L1 1%
+    matched pieces of L1, reader all, told: L1 67% L4 18% C4 5% P1 5% P4 3% R4 2%
+    matched pieces of L4, reader all, told: L4 58% L1 17% C4 13% R4 5% P5 4% P4 1% P2 1% P1 0%
+    matched pieces of C4, reader all, told: C4 51% R4 22% L4 13% P4 8% P5 3% L1 2% P3 1%
+    matched pieces of R4, reader all, told: R4 40% P4 18% C4 16% L4 13% P1 7% P5 4% L1 2% P3 1%
+    matched pieces of P4, reader all, told: P4 22% L1 18% P5 17% R4 15% C4 13% P1 10% L4 3% P3 2%
+    matched pieces of P5, reader all, told: P5 53% P4 16% P3 9% P2 8% R4 6% C4 4% L4 3% P1 1%
+    matched pieces of P1, reader shape, told: P1 78% P4 11% R4 4% P5 2% L1 2% P3 1% C4 1% P2 0%
+    matched pieces of P2, reader shape, told: P2 41% P5 26% P3 16% P4 10% C4 4% L4 1% R4 1% L1 0% P1 0%
+    matched pieces of P3, reader shape, told: P3 62% P5 14% P4 10% P2 7% C4 4% R4 1% L1 1% L4 0%
+    matched pieces of L1, reader shape, told: L1 76% L4 15% P1 5% R4 2% P4 2%
+    matched pieces of L4, reader shape, told: L4 54% C4 18% L1 15% R4 7% P5 5% P2 1% P1 1% P4 0%
+    matched pieces of C4, reader shape, told: C4 57% R4 19% L4 9% P4 6% P5 4% L1 3% P3 2%
+    matched pieces of R4, reader shape, told: R4 40% C4 17% P4 17% L4 13% P1 6% P5 5% L1 2%
+    matched pieces of P4, reader shape, told: P4 24% P5 17% L1 17% C4 13% P1 12% R4 9% L4 4% P3 2%
+    matched pieces of P5, reader shape, told: P5 51% P2 14% P4 13% P3 8% R4 6% C4 5% L4 2% P1 1%
+    THE RING 3, reader all        : told C4, lead 0.330; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.008 (0.3% -> 0.0%), P2 1.059 (0.7% -> 1.0%), P3 0.709 (0.7% -> 0.3%), L1 1.110 (0.0% -> 0.0%), L4 0.582 (7.3% -> 5.7%), R4 0.756 (0.7% -> 0.0%), P4 0.330 (16.7% -> 12.7%), P5 0.744 (3.7% -> 0.0%)
+    THE RING 3, reader shape      : told C4, lead 0.339; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.959 (0.3% -> 0.3%), P2 0.959 (0.3% -> 1.3%), P3 0.664 (0.3% -> 0.3%), L1 0.912 (0.0% -> 0.0%), L4 0.452 (7.7% -> 7.7%), R4 0.676 (0.0% -> 0.0%), P4 0.339 (15.3% -> 16.7%), P5 0.712 (3.3% -> 0.0%)
+    THE RING 3, reader vocabulary : told P4, lead 0.010; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.059 (13.3% -> 6.0%), P2 0.110 (11.0% -> 52.7%), P3 0.055 (12.3% -> 31.0%), L1 0.207 (10.9% -> 26.9%), L4 0.139 (14.3% -> 9.0%), C4 0.010 (33.0% -> 54.7%), R4 0.090 (22.7% -> 11.3%), P5 0.042 (16.0% -> 25.3%)
+    THE RING 3, reader glyph pairs: told C4, lead 0.102; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.474 (0.7% -> 0.7%), P2 1.007 (0.7% -> 0.3%), P3 0.419 (2.3% -> 2.3%), L1 0.651 (0.0% -> 0.0%), L4 0.496 (4.0% -> 5.0%), R4 0.383 (12.7% -> 6.3%), P4 0.130 (37.7% -> 38.7%), P5 0.102 (10.7% -> 12.3%)
+
+--- the centre: 9 written words, 10 units, form loose ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (45 of 10584), P2 300 / 300 (72 of 10847), P3 300 / 300 (52 of 11765), L1 275 / 283 (17 of 283), L4 300 / 300 (19 of 715), C4 300 / 300 (34 of 2020), R4 300 / 300 (29 of 349), P4 300 / 300 (34 of 544), P5 300 / 300 (38 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 91% / 58%, P2 95% / 77%, P3 90% / 74%, L1 75% / 93%, L4 70% / 87%, C4 60% / 56%, R4 46% / 39%, P4 58% / 19%, P5 85% / 66%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 92% / 75%, P2 93% / 88%, P3 92% / 85%, L1 77% / 90%, L4 68% / 77%, C4 57% / 69%, R4 49% / 44%, P4 57% / 31%, P5 85% / 75%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 65% / 9%, P2 86% / 20%, P3 78% / 19%, L1 50% / 77%, L4 51% / 94%, C4 52% / 18%, R4 40% / 19%, P4 46% / 4%, P5 61% / 16%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 93% / 81%, P2 94% / 88%, P3 90% / 86%, L1 79% / 84%, L4 63% / 81%, C4 65% / 64%, R4 52% / 40%, P4 57% / 31%, P5 87% / 74%
+    matched pieces of P1, reader all, told: P1 47% L1 20% R4 19% P5 5% P4 4% L4 3% P3 2% C4 0%
+    matched pieces of P2, reader all, told: P5 38% P3 16% P4 10% L4 9% L1 8% P2 7% R4 6% P1 5% C4 0%
+    matched pieces of P3, reader all, told: P5 30% P3 29% P4 10% L4 10% R4 8% L1 6% P1 4% C4 2% P2 1%
+    matched pieces of L1, reader all, told: L1 81% L4 12% R4 7% P4 0%
+    matched pieces of L4, reader all, told: L4 49% L1 38% R4 6% C4 4% P4 2% P5 2%
+    matched pieces of C4, reader all, told: R4 33% C4 22% L4 22% P4 10% L1 8% P5 4%
+    matched pieces of R4, reader all, told: R4 37% L1 27% L4 15% P4 8% P1 5% P5 5% C4 2%
+    matched pieces of P4, reader all, told: L1 36% R4 29% L4 13% P5 10% P4 9% C4 3%
+    matched pieces of P5, reader all, told: P5 47% R4 18% L4 13% P4 13% P1 5% C4 2% P3 1% L1 0%
+    matched pieces of P1, reader shape, told: P1 52% R4 15% P5 10% P4 8% L1 7% P3 4% C4 2% L4 1% P2 1%
+    matched pieces of P2, reader shape, told: P5 41% P2 17% P3 17% P4 10% R4 5% L4 4% P1 3% L1 3% C4 0%
+    matched pieces of P3, reader shape, told: P3 40% P5 27% P4 11% L1 4% C4 4% R4 4% P2 4% L4 3% P1 3%
+    matched pieces of L1, reader shape, told: L1 76% L4 15% R4 8% P4 1% C4 0%
+    matched pieces of L4, reader shape, told: L4 45% L1 32% C4 10% R4 8% P4 3% P5 2% P3 0%
+    matched pieces of C4, reader shape, told: C4 48% R4 21% P4 11% L4 9% P5 6% L1 5% P3 1%
+    matched pieces of R4, reader shape, told: R4 35% L1 18% L4 12% P5 10% P4 10% C4 8% P1 7%
+    matched pieces of P4, reader shape, told: R4 24% L1 23% P5 19% C4 18% P4 10% L4 4% P1 2%
+    matched pieces of P5, reader shape, told: P5 53% P4 17% R4 12% L4 7% C4 5% P3 2% P2 2% P1 2% L1 0%
+    THE CENTRE, reader all        : told L1, lead 0.221; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 6.252 (0.0% -> 0.0%), P2 6.763 (0.0% -> 0.0%), P3 5.284 (0.0% -> 0.0%), L4 0.221 (19.0% -> 32.7%), C4 3.853 (0.0% -> 0.0%), R4 2.227 (1.0% -> 0.0%), P4 4.289 (0.0% -> 0.0%), P5 5.031 (0.0% -> 0.0%)
+    THE CENTRE, reader shape      : told L4, lead 0.064; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 4.870 (0.0% -> 0.0%), P2 4.065 (0.0% -> 0.0%), P3 3.300 (0.0% -> 0.0%), L1 0.064 (22.2% -> 13.1%), C4 2.059 (0.0% -> 0.0%), R4 1.375 (0.0% -> 0.0%), P4 2.868 (0.0% -> 0.0%), P5 3.407 (0.0% -> 0.0%)
+    THE CENTRE, reader vocabulary : told L1, lead 0.285; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.446 (0.0% -> 1.0%), P2 2.762 (0.0% -> 0.3%), P3 2.048 (0.0% -> 0.3%), L4 0.285 (1.0% -> 7.7%), C4 1.859 (0.0% -> 0.7%), R4 0.916 (0.3% -> 1.0%), P4 1.485 (0.0% -> 0.0%), P5 1.688 (0.0% -> 0.0%)
+    THE CENTRE, reader glyph pairs: told L4, lead 1.016; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 7.494 (0.0% -> 0.0%), P2 4.762 (0.0% -> 0.0%), P3 2.790 (0.0% -> 0.0%), L1 1.016 (3.6% -> 1.4%), C4 2.876 (0.0% -> 0.0%), R4 3.071 (0.7% -> 0.0%), P4 4.307 (0.0% -> 0.0%), P5 4.670 (0.0% -> 0.0%)
+
+
+=== form standing ===
+
+--- the ring 1: 30 written words, 37 units, form standing ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (76 of 10584), P2 300 / 300 (109 of 10847), P3 300 / 300 (78 of 11765), L1 254 / 283 (58 of 283), L4 300 / 300 (60 of 715), C4 300 / 300 (51 of 2020), R4 300 / 300 (51 of 349), P4 300 / 300 (59 of 544), P5 300 / 300 (58 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 92%, P2 96% / 98%, P3 94% / 96%, L1 99% / 100%, L4 82% / 73%, C4 75% / 69%, R4 33% / 32%, P4 56% / 54%, P5 95% / 92%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 97% / 94%, P2 97% / 97%, P3 95% / 97%, L1 100% / 100%, L4 83% / 72%, C4 75% / 72%, R4 49% / 44%, P4 60% / 54%, P5 95% / 93%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 74% / 58%, P2 86% / 80%, P3 86% / 74%, L1 55% / 53%, L4 51% / 80%, C4 53% / 29%, R4 35% / 36%, P4 38% / 23%, P5 73% / 53%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 99%, P2 99% / 99%, P3 98% / 96%, L1 87% / 88%, L4 85% / 74%, C4 80% / 75%, R4 54% / 46%, P4 47% / 50%, P5 97% / 95%
+    matched pieces of P1, reader all, told: P1 75% P4 13% L1 6% P5 3% R4 2% P3 1% C4 0%
+    matched pieces of P2, reader all, told: P5 30% P3 29% P2 28% P4 11% L4 1% L1 0% R4 0% C4 0%
+    matched pieces of P3, reader all, told: P3 71% P5 12% P4 11% C4 2% P2 1% L4 1% L1 1% P1 0%
+    matched pieces of L1, reader all, told: L1 78% L4 22%
+    matched pieces of L4, reader all, told: L4 42% L1 31% C4 24% R4 1% P5 1% P4 1%
+    matched pieces of C4, reader all, told: C4 58% L4 17% R4 10% P4 8% P5 4% L1 2% P3 1%
+    matched pieces of R4, reader all, told: P4 21% L4 20% R4 17% C4 15% L1 12% P5 9% P1 4% P3 2%
+    matched pieces of P4, reader all, told: P4 24% P5 20% L1 14% L4 13% C4 11% R4 8% P1 7% P3 3%
+    matched pieces of P5, reader all, told: P5 64% P4 14% P3 10% P2 4% C4 4% R4 4% L4 1%
+    matched pieces of P1, reader shape, told: P1 80% P4 11% L1 4% P5 1% R4 1% P3 1% P2 1% C4 0%
+    matched pieces of P2, reader shape, told: P2 45% P5 23% P3 20% P4 9% L4 2% L1 1% R4 0%
+    matched pieces of P3, reader shape, told: P3 71% P4 11% P5 9% P2 5% C4 3% L1 1% P1 0%
+    matched pieces of L1, reader shape, told: L1 78% L4 22%
+    matched pieces of L4, reader shape, told: L4 49% C4 26% L1 23% P5 2% P4 0% R4 0%
+    matched pieces of C4, reader shape, told: C4 62% L4 16% R4 10% P4 6% P5 3% L1 2% P3 1%
+    matched pieces of R4, reader shape, told: R4 29% P4 22% C4 15% L4 11% L1 10% P5 7% P1 3% P3 2%
+    matched pieces of P4, reader shape, told: P4 23% P5 19% C4 18% L1 14% P1 9% L4 9% R4 4% P3 4%
+    matched pieces of P5, reader shape, told: P5 56% P2 15% P3 12% P4 10% C4 4% R4 3%
+    THE RING 1, reader all        : told R4, lead 0.017; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.040 (0.0% -> 0.0%), P2 1.532 (0.0% -> 0.0%), P3 1.423 (0.0% -> 0.0%), L1 0.017 (3.5% -> 0.0%), L4 0.098 (8.7% -> 12.0%), C4 0.504 (0.3% -> 0.0%), P4 0.051 (31.3% -> 40.7%), P5 0.919 (0.0% -> 0.0%)
+    THE RING 1, reader shape      : told R4, lead 0.043; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.883 (0.0% -> 0.0%), P2 1.036 (0.0% -> 0.0%), P3 1.176 (0.0% -> 0.0%), L1 0.101 (0.0% -> 0.0%), L4 0.223 (2.0% -> 9.0%), C4 0.454 (0.3% -> 0.0%), P4 0.043 (32.3% -> 43.0%), P5 0.804 (0.0% -> 0.0%)
+    THE RING 1, reader vocabulary : told L4, lead 0.042; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.282 (0.0% -> 0.3%), P2 0.622 (0.0% -> 0.0%), P3 0.372 (0.0% -> 0.0%), L1 0.042 (16.5% -> 17.3%), C4 0.175 (1.0% -> 9.0%), R4 0.126 (20.7% -> 37.7%), P4 0.134 (0.0% -> 9.0%), P5 0.241 (0.0% -> 3.0%)
+    THE RING 1, reader glyph pairs: told P4, lead 0.370; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.087 (0.0% -> 0.0%), P2 1.201 (0.0% -> 0.0%), P3 1.140 (0.0% -> 0.0%), L1 0.485 (1.6% -> 0.0%), L4 0.370 (2.3% -> 2.0%), C4 0.663 (0.0% -> 0.0%), R4 0.385 (2.7% -> 7.0%), P5 0.850 (0.0% -> 0.0%)
+
+--- the ring 3: 18 written words, 21 units, form standing ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (40 of 10584), P2 300 / 300 (64 of 10847), P3 300 / 300 (43 of 11765), L1 266 / 283 (39 of 283), L4 300 / 300 (36 of 715), C4 300 / 300 (32 of 2020), R4 300 / 300 (32 of 349), P4 300 / 300 (33 of 544), P5 300 / 300 (33 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 92%, P2 96% / 94%, P3 92% / 91%, L1 94% / 94%, L4 75% / 65%, C4 64% / 65%, R4 40% / 40%, P4 57% / 50%, P5 89% / 90%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 93%, P2 97% / 95%, P3 93% / 92%, L1 94% / 92%, L4 76% / 61%, C4 64% / 65%, R4 50% / 49%, P4 58% / 53%, P5 90% / 92%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 72% / 60%, P2 85% / 74%, P3 80% / 70%, L1 55% / 45%, L4 46% / 74%, C4 48% / 22%, R4 37% / 30%, P4 39% / 23%, P5 70% / 55%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 98% / 94%, P2 98% / 96%, P3 96% / 93%, L1 80% / 84%, L4 75% / 71%, C4 71% / 72%, R4 58% / 43%, P4 52% / 43%, P5 91% / 90%
+    matched pieces of P1, reader all, told: P1 78% P4 9% P5 4% L1 4% R4 2% P3 1% C4 1% L4 0%
+    matched pieces of P2, reader all, told: P2 36% P5 26% P3 21% P4 10% L4 3% L1 1% C4 1% P1 0% R4 0%
+    matched pieces of P3, reader all, told: P3 61% P5 14% P4 9% C4 6% P2 4% P1 2% L4 1% R4 1% L1 1%
+    matched pieces of L1, reader all, told: L1 72% L4 22% P1 3% R4 2% P4 1%
+    matched pieces of L4, reader all, told: L4 37% L1 29% C4 20% R4 9% P5 4% P4 1% P3 1% P2 0% P1 0%
+    matched pieces of C4, reader all, told: C4 50% L4 16% R4 15% P4 8% L1 5% P3 3% P5 3%
+    matched pieces of R4, reader all, told: R4 24% P4 20% C4 16% L4 16% P5 10% L1 7% P1 7% P2 1%
+    matched pieces of P4, reader all, told: P4 25% C4 17% L1 17% P5 12% L4 9% P1 8% R4 8% P3 4%
+    matched pieces of P5, reader all, told: P5 58% P4 18% P3 7% P2 6% R4 4% C4 3% L4 3% P1 1%
+    matched pieces of P1, reader shape, told: P1 80% P4 9% L1 4% R4 3% P5 2% P3 1% C4 0%
+    matched pieces of P2, reader shape, told: P2 49% P5 19% P3 18% P4 9% L4 2% L1 1% C4 1% P1 0% R4 0%
+    matched pieces of P3, reader shape, told: P3 64% P5 10% P4 9% P2 8% C4 6% P1 1% L1 1% R4 1% L4 0%
+    matched pieces of L1, reader shape, told: L1 68% L4 24% P1 6% R4 2%
+    matched pieces of L4, reader shape, told: L4 38% C4 25% L1 23% R4 7% P5 4% P3 2% P2 1% P1 0%
+    matched pieces of C4, reader shape, told: C4 51% L4 15% R4 15% P4 8% L1 5% P3 3% P5 3%
+    matched pieces of R4, reader shape, told: R4 31% P4 19% C4 18% L4 11% P5 9% P1 6% L1 6%
+    matched pieces of P4, reader shape, told: P4 28% C4 20% L1 16% P5 12% P1 8% R4 6% L4 5% P3 4%
+    matched pieces of P5, reader shape, told: P5 54% P4 16% P2 11% P3 9% R4 4% C4 3% L4 2% P1 1%
+    THE RING 3, reader all        : told C4, lead 0.191; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.027 (0.0% -> 0.7%), P2 0.926 (0.3% -> 0.0%), P3 0.478 (4.0% -> 4.3%), L1 1.102 (0.0% -> 0.0%), L4 0.223 (12.3% -> 15.0%), R4 0.511 (5.0% -> 4.3%), P4 0.191 (25.0% -> 29.3%), P5 0.472 (7.7% -> 2.0%)
+    THE RING 3, reader shape      : told C4, lead 0.315; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.127 (0.0% -> 0.7%), P2 0.748 (0.7% -> 0.3%), P3 0.547 (1.3% -> 3.0%), L1 1.122 (0.0% -> 0.0%), L4 0.390 (8.0% -> 10.7%), R4 0.649 (0.0% -> 0.0%), P4 0.315 (19.0% -> 21.3%), P5 0.644 (5.3% -> 0.3%)
+    THE RING 3, reader vocabulary : told P5, lead 0.005; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.072 (13.7% -> 25.0%), P2 0.349 (0.7% -> 14.3%), P3 0.102 (3.7% -> 15.7%), L1 0.152 (5.3% -> 0.4%), L4 0.005 (24.0% -> 4.7%), C4 0.171 (6.0% -> 7.3%), R4 0.033 (57.0% -> 49.0%), P4 0.047 (21.3% -> 21.0%)
+    THE RING 3, reader glyph pairs: told C4, lead 0.102; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.695 (0.0% -> 0.0%), P2 1.074 (0.0% -> 0.0%), P3 0.558 (2.0% -> 2.0%), L1 0.703 (2.3% -> 2.1%), L4 0.355 (3.7% -> 9.3%), R4 0.792 (0.3% -> 0.0%), P4 0.211 (24.0% -> 19.0%), P5 0.102 (7.0% -> 4.3%)
+
+--- the centre: 9 written words, 19 units, form standing ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (46 of 10584), P2 300 / 300 (74 of 10847), P3 300 / 300 (48 of 11765), L1 275 / 283 (17 of 283), L4 300 / 300 (18 of 715), C4 300 / 300 (33 of 2020), R4 300 / 300 (29 of 349), P4 300 / 300 (34 of 544), P5 300 / 300 (38 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 88% / 77%, P2 92% / 85%, P3 89% / 80%, L1 85% / 93%, L4 71% / 88%, C4 55% / 61%, R4 34% / 24%, P4 52% / 40%, P5 84% / 82%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 90% / 79%, P2 93% / 88%, P3 90% / 83%, L1 85% / 91%, L4 70% / 77%, C4 54% / 68%, R4 44% / 33%, P4 53% / 41%, P5 86% / 85%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 66% / 40%, P2 80% / 46%, P3 74% / 33%, L1 53% / 55%, L4 48% / 79%, C4 47% / 14%, R4 32% / 15%, P4 41% / 16%, P5 62% / 30%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 93% / 89%, P2 96% / 90%, P3 90% / 84%, L1 72% / 78%, L4 66% / 80%, C4 64% / 66%, R4 51% / 31%, P4 50% / 33%, P5 86% / 79%
+    matched pieces of P1, reader all, told: P1 50% P5 17% L1 12% P4 10% R4 8% L4 2% P3 1% C4 0%
+    matched pieces of P2, reader all, told: P5 46% P3 17% P2 10% P4 10% L4 8% L1 5% P1 2% R4 2% C4 0%
+    matched pieces of P3, reader all, told: P3 33% P5 28% P4 13% L4 7% R4 7% P1 3% C4 3% L1 3% P2 2%
+    matched pieces of L1, reader all, told: L1 61% L4 32% R4 6% P4 1%
+    matched pieces of L4, reader all, told: L4 59% L1 30% R4 6% P5 2% P4 2% C4 2%
+    matched pieces of C4, reader all, told: R4 33% C4 29% L4 15% P4 9% P5 9% L1 5% P3 0%
+    matched pieces of R4, reader all, told: L1 22% L4 19% R4 18% P5 18% P4 11% P1 6% C4 6% P3 0%
+    matched pieces of P4, reader all, told: R4 28% P5 24% L1 15% P4 12% L4 9% C4 7% P1 5%
+    matched pieces of P5, reader all, told: P5 67% R4 14% P4 11% P1 3% L4 2% P3 2% C4 1% L1 1%
+    matched pieces of P1, reader shape, told: P1 59% P5 10% L1 10% R4 8% P4 8% L4 2% C4 2% P3 1% P2 1%
+    matched pieces of P2, reader shape, told: P5 34% P3 20% P2 20% P4 10% L4 5% P1 4% L1 3% R4 3% C4 1%
+    matched pieces of P3, reader shape, told: P3 44% P5 17% P4 13% C4 5% P2 5% R4 5% P1 4% L4 3% L1 3%
+    matched pieces of L1, reader shape, told: L1 71% L4 20% R4 6% P4 1% C4 1% P1 1%
+    matched pieces of L4, reader shape, told: L4 49% L1 28% C4 8% R4 8% P3 3% P4 2% P5 2% P1 1%
+    matched pieces of C4, reader shape, told: C4 43% R4 25% P4 10% P5 8% L4 7% L1 6% P3 1%
+    matched pieces of R4, reader shape, told: R4 22% L1 22% P4 14% L4 13% P5 11% C4 11% P1 6% P3 1%
+    matched pieces of P4, reader shape, told: P5 25% R4 25% L1 18% C4 14% P4 9% P1 6% L4 2% P3 1%
+    matched pieces of P5, reader shape, told: P5 62% P4 14% R4 11% P1 4% P3 4% C4 3% P2 2% L4 1% L1 1%
+    THE CENTRE, reader all        : told L4, lead 0.015; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 2.974 (0.0% -> 0.0%), P2 2.500 (0.0% -> 1.0%), P3 2.169 (0.0% -> 0.7%), L1 0.015 (35.3% -> 35.7%), C4 0.796 (3.0% -> 3.3%), R4 1.131 (3.7% -> 0.3%), P4 1.249 (2.3% -> 1.3%), P5 2.827 (0.3% -> 0.0%)
+    THE CENTRE, reader shape      : told L4, lead 0.093; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 2.697 (0.0% -> 0.0%), P2 2.026 (0.0% -> 0.0%), P3 1.788 (0.0% -> 0.7%), L1 0.093 (26.9% -> 19.4%), C4 0.776 (3.7% -> 1.7%), R4 1.031 (1.3% -> 0.0%), P4 1.154 (3.0% -> 0.0%), P5 2.522 (0.3% -> 0.0%)
+    THE CENTRE, reader vocabulary : told L1, lead 0.078; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.355 (1.3% -> 2.0%), P2 0.552 (1.0% -> 19.3%), P3 0.460 (1.0% -> 1.3%), L4 0.078 (27.7% -> 9.3%), C4 0.098 (12.3% -> 43.3%), R4 0.179 (20.0% -> 13.3%), P4 0.173 (7.3% -> 4.3%), P5 0.383 (4.7% -> 0.0%)
+    THE CENTRE, reader glyph pairs: told L4, lead 0.068; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 2.734 (0.0% -> 0.0%), P2 1.190 (0.7% -> 2.7%), P3 0.603 (2.7% -> 4.0%), L1 0.641 (14.9% -> 16.6%), C4 0.068 (15.3% -> 26.7%), R4 0.734 (8.7% -> 10.3%), P4 1.171 (2.0% -> 4.7%), P5 1.600 (0.7% -> 1.0%)
+
+
+=== form bucket ===
+
+--- the ring 1: 30 written words, 33 units, form bucket ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (74 of 10584), P2 300 / 300 (115 of 10847), P3 300 / 300 (76 of 11765), L1 254 / 283 (58 of 283), L4 300 / 300 (61 of 715), C4 300 / 300 (52 of 2020), R4 300 / 300 (51 of 349), P4 300 / 300 (59 of 544), P5 300 / 300 (59 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 96%, P2 97% / 95%, P3 95% / 92%, L1 100% / 94%, L4 80% / 71%, C4 72% / 70%, R4 46% / 48%, P4 63% / 53%, P5 96% / 95%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 98%, P2 97% / 94%, P3 96% / 93%, L1 98% / 99%, L4 81% / 73%, C4 72% / 72%, R4 61% / 54%, P4 64% / 54%, P5 96% / 94%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 75% / 41%, P2 86% / 52%, P3 83% / 48%, L1 80% / 67%, L4 51% / 54%, C4 65% / 39%, R4 25% / 17%, P4 37% / 19%, P5 67% / 38%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 99% / 100%, P2 99% / 99%, P3 98% / 98%, L1 90% / 84%, L4 86% / 87%, C4 74% / 81%, R4 64% / 60%, P4 54% / 49%, P5 97% / 95%
+    matched pieces of P1, reader all, told: P1 79% P4 15% L1 2% P5 2% R4 2% P3 1%
+    matched pieces of P2, reader all, told: P2 34% P3 26% P5 24% P4 11% R4 2% L4 2% C4 1% P1 0%
+    matched pieces of P3, reader all, told: P3 69% P4 10% P5 8% P2 4% R4 3% C4 3% L4 2% L1 1% P1 1%
+    matched pieces of L1, reader all, told: L1 48% L4 46% P4 4% C4 2%
+    matched pieces of L4, reader all, told: L4 53% C4 23% L1 18% R4 5% P4 1%
+    matched pieces of C4, reader all, told: C4 62% L4 17% R4 9% P4 8% L1 3% P5 2%
+    matched pieces of R4, reader all, told: R4 32% P4 28% L4 17% C4 16% P1 3% L1 3% P3 1% P5 0%
+    matched pieces of P4, reader all, told: P4 28% P5 17% R4 15% C4 14% L1 11% P1 7% L4 7% P3 1%
+    matched pieces of P5, reader all, told: P5 68% P4 17% P3 8% C4 4% P2 1% R4 1%
+    matched pieces of P1, reader shape, told: P1 85% P4 10% P5 2% R4 1% L1 1% P3 1%
+    matched pieces of P2, reader shape, told: P2 49% P5 20% P3 17% P4 9% R4 3% L4 2% C4 1% P1 0%
+    matched pieces of P3, reader shape, told: P3 69% P2 9% P4 8% P5 7% C4 4% R4 1% L4 1% P1 1% L1 0%
+    matched pieces of L1, reader shape, told: L1 61% L4 38% P4 1%
+    matched pieces of L4, reader shape, told: L4 53% C4 25% L1 20% R4 2%
+    matched pieces of C4, reader shape, told: C4 63% L4 16% P4 9% R4 9% P5 1% L1 1%
+    matched pieces of R4, reader shape, told: R4 31% C4 23% P4 21% L4 15% L1 4% P1 3% P5 1% P3 1%
+    matched pieces of P4, reader shape, told: P4 25% C4 25% P5 19% L1 12% P1 8% R4 6% L4 4% P3 2%
+    matched pieces of P5, reader shape, told: P5 65% P4 10% P2 10% P3 9% C4 4% R4 1% L4 1%
+    THE RING 1, reader all        : told P4, lead 0.125; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.169 (0.0% -> 0.0%), P2 1.469 (0.0% -> 0.0%), P3 1.508 (0.0% -> 0.0%), L1 0.136 (0.0% -> 3.9%), L4 0.309 (0.0% -> 1.3%), C4 0.560 (0.0% -> 0.0%), R4 0.125 (23.7% -> 29.0%), P5 1.143 (0.0% -> 0.0%)
+    THE RING 1, reader shape      : told P4, lead 0.174; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.979 (0.0% -> 0.0%), P2 0.984 (0.3% -> 0.3%), P3 1.241 (0.0% -> 0.0%), L1 0.322 (0.0% -> 0.0%), L4 0.444 (0.0% -> 1.0%), C4 0.489 (0.3% -> 0.0%), R4 0.174 (15.3% -> 22.0%), P5 0.959 (0.0% -> 0.0%)
+    THE RING 1, reader vocabulary : told L1, lead 0.051; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.377 (1.3% -> 4.7%), P2 0.671 (0.0% -> 2.0%), P3 0.453 (0.0% -> 1.0%), L4 0.051 (36.0% -> 20.0%), C4 0.257 (3.0% -> 12.3%), R4 0.137 (13.7% -> 14.7%), P4 0.186 (1.7% -> 8.0%), P5 0.371 (0.0% -> 2.3%)
+    THE RING 1, reader glyph pairs: told P4, lead 0.677; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.236 (0.0% -> 0.0%), P2 1.263 (0.3% -> 0.3%), P3 1.118 (0.0% -> 0.0%), L1 0.677 (0.4% -> 0.0%), L4 0.725 (0.0% -> 0.0%), C4 0.950 (0.3% -> 0.0%), R4 0.696 (2.7% -> 2.0%), P5 1.155 (0.0% -> 0.0%)
+
+--- the ring 3: 18 written words, 19 units, form bucket ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (40 of 10584), P2 300 / 300 (62 of 10847), P3 300 / 300 (44 of 11765), L1 266 / 283 (39 of 283), L4 300 / 300 (38 of 715), C4 300 / 300 (32 of 2020), R4 300 / 300 (31 of 349), P4 300 / 300 (33 of 544), P5 300 / 300 (34 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 94% / 94%, P2 94% / 92%, P3 93% / 90%, L1 94% / 85%, L4 76% / 61%, C4 71% / 72%, R4 48% / 44%, P4 58% / 56%, P5 87% / 88%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 94% / 93%, P2 92% / 92%, P3 94% / 91%, L1 91% / 93%, L4 76% / 61%, C4 68% / 70%, R4 53% / 48%, P4 60% / 55%, P5 87% / 91%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 71% / 40%, P2 80% / 57%, P3 74% / 54%, L1 73% / 52%, L4 52% / 47%, C4 54% / 44%, R4 33% / 24%, P4 37% / 20%, P5 51% / 43%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 96% / 97%, P2 98% / 97%, P3 97% / 96%, L1 81% / 83%, L4 82% / 78%, C4 74% / 73%, R4 56% / 50%, P4 48% / 45%, P5 91% / 86%
+    matched pieces of P1, reader all, told: P1 69% P4 19% P5 4% R4 3% L1 3% P3 2%
+    matched pieces of P2, reader all, told: P2 36% P3 28% P5 18% P4 8% R4 3% L4 3% L1 1% C4 1% P1 1%
+    matched pieces of P3, reader all, told: P3 62% P5 11% P4 10% P2 6% C4 6% R4 2% L1 1% L4 1% P1 1%
+    matched pieces of L1, reader all, told: L1 48% L4 37% P1 7% C4 6% R4 2% P4 0%
+    matched pieces of L4, reader all, told: L4 47% C4 25% L1 13% R4 10% P4 2% P5 1% P3 1% P1 1%
+    matched pieces of C4, reader all, told: C4 59% L4 16% R4 13% P4 7% L1 3% P3 2% P5 1%
+    matched pieces of R4, reader all, told: R4 28% P4 25% L4 17% C4 16% P1 6% P5 4% L1 3% P3 0%
+    matched pieces of P4, reader all, told: P4 27% P5 17% L1 14% C4 14% P1 11% R4 9% L4 8% P3 2%
+    matched pieces of P5, reader all, told: P5 51% P4 16% P3 13% P2 7% R4 6% L4 3% C4 3% P1 1%
+    matched pieces of P1, reader shape, told: P1 72% P4 15% R4 4% P5 4% P3 3% L1 2% C4 1%
+    matched pieces of P2, reader shape, told: P2 51% P3 18% P5 15% P4 7% L4 3% R4 2% L1 2% C4 2% P1 1%
+    matched pieces of P3, reader shape, told: P3 61% P2 12% P5 9% P4 8% C4 6% R4 1% P1 1% L1 1% L4 1%
+    matched pieces of L1, reader shape, told: L1 56% L4 37% P1 5% R4 2%
+    matched pieces of L4, reader shape, told: L4 44% C4 29% L1 17% R4 5% P5 2% P3 2% P2 1% P1 0%
+    matched pieces of C4, reader shape, told: C4 58% L4 15% R4 12% P4 8% P5 3% L1 2% P3 1%
+    matched pieces of R4, reader shape, told: R4 27% P4 23% C4 21% L4 15% P5 6% P1 5% L1 3% P3 1%
+    matched pieces of P4, reader shape, told: P4 24% C4 19% P5 18% L1 14% P1 11% R4 6% L4 5% P3 2%
+    matched pieces of P5, reader shape, told: P5 52% P2 14% P3 12% P4 11% R4 4% L4 3% C4 2% P1 2%
+    THE RING 3, reader all        : told C4, lead 0.169; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.108 (1.0% -> 0.0%), P2 0.994 (0.7% -> 1.3%), P3 0.564 (2.3% -> 3.3%), L1 0.871 (0.0% -> 0.0%), L4 0.203 (12.0% -> 17.3%), R4 0.442 (6.3% -> 2.7%), P4 0.169 (32.3% -> 29.3%), P5 0.591 (6.3% -> 0.0%)
+    THE RING 3, reader shape      : told C4, lead 0.346; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 1.204 (1.0% -> 0.0%), P2 0.858 (0.7% -> 1.0%), P3 0.638 (1.7% -> 1.0%), L1 1.172 (0.0% -> 0.0%), L4 0.422 (4.7% -> 7.0%), R4 0.627 (0.7% -> 0.3%), P4 0.346 (22.3% -> 23.0%), P5 0.683 (3.7% -> 0.0%)
+    THE RING 3, reader vocabulary : told L1, lead 0.082; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.206 (5.0% -> 24.7%), P2 0.437 (1.7% -> 11.3%), P3 0.227 (3.7% -> 14.7%), L4 0.082 (31.3% -> 19.3%), C4 0.301 (3.7% -> 13.3%), R4 0.117 (16.7% -> 20.0%), P4 0.124 (8.0% -> 24.3%), P5 0.208 (4.3% -> 11.7%)
+    THE RING 3, reader glyph pairs: told C4, lead 0.006; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.812 (0.3% -> 0.7%), P2 1.044 (1.0% -> 0.0%), P3 0.437 (1.3% -> 1.7%), L1 0.611 (3.0% -> 4.6%), L4 0.348 (5.7% -> 6.3%), R4 0.560 (2.7% -> 1.7%), P4 0.306 (26.3% -> 27.0%), P5 0.006 (11.7% -> 11.3%)
+
+--- the centre: 9 written words, 18 units, form bucket ---
+  nine classes
+    pieces of a class, consecutive / matched (rows of the class a matched piece walks over, median, of the rows of the class): P1 300 / 300 (49 of 10584), P2 300 / 300 (71 of 10847), P3 300 / 300 (46 of 11765), L1 275 / 283 (17 of 283), L4 300 / 300 (19 of 715), C4 300 / 300 (33 of 2020), R4 300 / 300 (29 of 349), P4 300 / 300 (35 of 544), P5 300 / 300 (38 of 874)
+    known answer, reader all        : the side (of seven classes the kind) told right, consecutive / matched: P1 91% / 63%, P2 88% / 81%, P3 89% / 69%, L1 85% / 90%, L4 71% / 91%, C4 57% / 67%, R4 41% / 35%, P4 58% / 28%, P5 82% / 67%
+    known answer, reader shape      : the side (of seven classes the kind) told right, consecutive / matched: P1 89% / 81%, P2 87% / 88%, P3 90% / 81%, L1 85% / 86%, L4 70% / 80%, C4 54% / 70%, R4 48% / 31%, P4 56% / 32%, P5 81% / 80%
+    known answer, reader vocabulary : the side (of seven classes the kind) told right, consecutive / matched: P1 55% / 10%, P2 73% / 16%, P3 67% / 11%, L1 64% / 80%, L4 46% / 77%, C4 57% / 28%, R4 41% / 17%, P4 36% / 0%, P5 53% / 4%
+    known answer, reader glyph pairs: the side (of seven classes the kind) told right, consecutive / matched: P1 92% / 91%, P2 91% / 88%, P3 92% / 85%, L1 72% / 76%, L4 71% / 82%, C4 63% / 62%, R4 49% / 36%, P4 52% / 39%, P5 82% / 78%
+    matched pieces of P1, reader all, told: P1 45% L1 19% R4 16% P4 9% P5 8% L4 2% P3 1% C4 0%
+    matched pieces of P2, reader all, told: P5 33% P3 24% P4 12% L1 10% P2 9% R4 4% L4 3% P1 3% C4 1%
+    matched pieces of P3, reader all, told: P3 37% P5 19% P4 12% R4 9% L4 9% L1 8% C4 5% P1 2% P2 0%
+    matched pieces of L1, reader all, told: L1 71% L4 19% R4 7% P4 2% P1 0%
+    matched pieces of L4, reader all, told: L4 53% L1 38% R4 7% C4 1% P4 1% P3 1%
+    matched pieces of C4, reader all, told: C4 39% R4 28% L4 17% P4 7% L1 6% P5 2% P3 1% P1 0%
+    matched pieces of R4, reader all, told: R4 33% L1 23% L4 19% P4 16% P1 4% C4 2% P3 1% P5 1%
+    matched pieces of P4, reader all, told: R4 40% L1 21% P4 18% P5 8% L4 8% C4 4% P3 1% P1 0%
+    matched pieces of P5, reader all, told: P5 45% R4 26% P4 19% L4 7% P1 3% L1 1% P3 0%
+    matched pieces of P1, reader shape, told: P1 58% P5 11% L1 9% P4 8% R4 7% P3 3% C4 2% L4 1% P2 0%
+    matched pieces of P2, reader shape, told: P5 31% P3 21% P2 21% P4 11% L1 5% P1 4% R4 4% L4 2% C4 2%
+    matched pieces of P3, reader shape, told: P3 48% P5 18% P4 8% L4 6% C4 4% R4 4% L1 4% P1 3% P2 3%
+    matched pieces of L1, reader shape, told: L1 61% L4 25% R4 10% P4 4% P1 0%
+    matched pieces of L4, reader shape, told: L4 50% L1 30% C4 10% R4 6% P3 2% P4 1% P5 1%
+    matched pieces of C4, reader shape, told: C4 51% R4 19% L4 15% P4 7% L1 5% P5 3% P3 1% P1 0%
+    matched pieces of R4, reader shape, told: P4 21% L4 19% R4 17% L1 16% C4 14% P3 6% P1 5% P5 3%
+    matched pieces of P4, reader shape, told: R4 32% C4 20% P5 17% L1 13% P4 12% L4 3% P3 2% P1 1%
+    matched pieces of P5, reader shape, told: P5 55% P4 19% R4 14% L4 4% P1 4% C4 2% P3 1% L1 0% P2 0%
+    THE CENTRE, reader all        : told L4, lead 0.384; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 3.017 (0.0% -> 0.0%), P2 2.654 (0.0% -> 0.3%), P3 2.379 (0.3% -> 0.0%), L1 0.384 (11.3% -> 4.2%), C4 0.853 (5.3% -> 12.0%), R4 1.118 (0.7% -> 0.7%), P4 1.365 (3.3% -> 2.3%), P5 2.998 (0.3% -> 0.0%)
+    THE CENTRE, reader shape      : told L4, lead 0.233; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 2.802 (0.0% -> 0.0%), P2 2.285 (0.0% -> 0.0%), P3 2.045 (0.0% -> 0.0%), L1 0.233 (21.1% -> 9.5%), C4 0.954 (2.7% -> 2.0%), R4 1.080 (0.3% -> 0.3%), P4 1.291 (3.3% -> 0.0%), P5 2.803 (0.3% -> 0.0%)
+    THE CENTRE, reader vocabulary : told C4, lead 0.101; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 0.317 (1.0% -> 0.0%), P2 0.470 (1.0% -> 8.0%), P3 0.435 (0.7% -> 0.0%), L1 0.253 (18.9% -> 6.4%), L4 0.101 (33.7% -> 9.7%), R4 0.140 (25.3% -> 1.3%), P4 0.175 (13.3% -> 0.0%), P5 0.296 (7.0% -> 0.0%)
+    THE CENTRE, reader glyph pairs: told L4, lead 0.038; ahead of the class (its pieces this far or farther, consecutive -> matched): P1 3.009 (0.0% -> 0.0%), P2 1.396 (0.3% -> 2.0%), P3 0.737 (1.7% -> 3.0%), L1 0.331 (18.9% -> 14.5%), C4 0.038 (22.0% -> 31.0%), R4 0.769 (11.3% -> 11.3%), P4 1.257 (3.3% -> 9.7%), P5 1.678 (0.3% -> 0.0%)
+
+
+=== summary: the class told of the part among nine classes; for every other class how far the part is ahead (bits a unit) and the share of its pieces this far or farther: consecutive -> matched ===
+written  ring 1  all P4: P1 1.092 (0.0% -> 0.3%), P2 1.418 (0.0% -> 0.3%), P3 1.383 (0.0% -> 0.0%), L1 1.110 (5.9% -> 0.0%), L4 0.642 (6.0% -> 0.0%), C4 0.595 (0.7% -> 0.0%), R4 0.040 (30.0% -> 15.7%), P5 0.814 (0.0% -> 0.3%)
+written  ring 1  shape P4: P1 0.902 (0.0% -> 0.3%), P2 0.843 (0.3% -> 0.3%), P3 1.121 (0.0% -> 0.0%), L1 0.939 (3.5% -> 0.0%), L4 0.671 (4.0% -> 1.7%), C4 0.640 (0.7% -> 0.0%), R4 0.119 (23.3% -> 14.7%), P5 0.711 (1.0% -> 0.7%)
+written  ring 1  vocabulary R4: P1 0.268 (2.0% -> 72.0%), P2 0.654 (0.0% -> 73.3%), P3 0.341 (0.7% -> 5.0%), L1 0.249 (11.4% -> 42.0%), L4 0.050 (22.3% -> 5.3%), C4 0.032 (24.0% -> 96.0%), P4 0.078 (31.3% -> 70.3%), P5 0.181 (1.3% -> 34.0%)
+written  ring 1  glyph pairs P4: P1 1.422 (0.0% -> 0.0%), P2 1.133 (0.3% -> 0.3%), P3 1.159 (0.0% -> 0.0%), L1 0.903 (1.6% -> 0.0%), L4 0.704 (1.3% -> 0.7%), C4 1.117 (0.0% -> 0.0%), R4 0.521 (1.3% -> 0.7%), P5 1.164 (0.0% -> 0.0%)
+written  ring 3  all C4: P1 1.055 (0.3% -> 1.3%), P2 1.179 (0.3% -> 2.3%), P3 0.641 (1.7% -> 1.3%), L1 1.478 (9.4% -> 1.1%), L4 0.534 (9.0% -> 9.0%), R4 0.474 (13.7% -> 3.0%), P4 0.063 (34.0% -> 41.0%), P5 0.458 (5.3% -> 1.7%)
+written  ring 3  shape C4: P1 0.975 (0.0% -> 1.0%), P2 0.744 (1.7% -> 2.3%), P3 0.548 (1.7% -> 1.0%), L1 1.495 (6.0% -> 0.4%), L4 0.685 (5.3% -> 8.0%), R4 0.618 (3.0% -> 0.0%), P4 0.112 (29.3% -> 37.0%), P5 0.474 (4.3% -> 2.0%)
+written  ring 3  vocabulary L4: P1 0.231 (4.0% -> 68.7%), P2 0.586 (1.0% -> 84.7%), P3 0.244 (5.7% -> 77.7%), L1 0.134 (25.2% -> 95.8%), C4 0.151 (12.7% -> 19.3%), R4 0.006 (37.3% -> 41.3%), P4 0.102 (17.7% -> 39.3%), P5 0.136 (12.7% -> 62.7%)
+written  ring 3  glyph pairs P5: P1 0.799 (0.3% -> 0.0%), P2 0.917 (0.7% -> 4.3%), P3 0.322 (4.0% -> 4.3%), L1 0.935 (4.1% -> 0.0%), L4 0.861 (0.0% -> 0.0%), C4 0.008 (5.3% -> 4.0%), R4 0.631 (0.0% -> 0.0%), P4 0.184 (16.7% -> 14.0%)
+written  centre  all L1: P1 8.149 (0.0% -> 0.0%), P2 7.906 (0.0% -> 0.0%), P3 5.793 (0.0% -> 0.3%), L4 0.311 (16.7% -> 65.0%), C4 3.761 (0.0% -> 5.7%), R4 3.141 (0.3% -> 1.3%), P4 5.304 (0.0% -> 1.7%), P5 5.782 (0.0% -> 0.0%)
+written  centre  shape L4: P1 5.363 (0.0% -> 0.0%), P2 3.952 (0.0% -> 0.0%), P3 2.925 (0.0% -> 0.0%), L1 0.307 (23.3% -> 4.6%), C4 1.554 (0.0% -> 2.7%), R4 1.658 (0.0% -> 0.0%), P4 3.110 (0.0% -> 0.0%), P5 3.468 (0.0% -> 0.0%)
+written  centre  vocabulary L1: P1 3.094 (0.0% -> 5.3%), P2 4.262 (0.0% -> 1.7%), P3 3.176 (0.0% -> 1.0%), L4 0.618 (1.7% -> 54.3%), C4 2.515 (0.0% -> 22.3%), R4 1.790 (0.3% -> 40.3%), P4 2.501 (0.0% -> 36.3%), P5 2.621 (0.0% -> 10.3%)
+written  centre  glyph pairs L4: P1 8.708 (0.0% -> 0.0%), P2 4.536 (0.0% -> 0.0%), P3 3.461 (0.0% -> 0.0%), L1 2.088 (3.3% -> 0.0%), C4 1.905 (0.0% -> 1.0%), R4 2.898 (0.0% -> 0.0%), P4 4.668 (0.0% -> 0.0%), P5 4.469 (0.0% -> 0.0%)
+careful  ring 1  all R4: P1 1.386 (0.0% -> 0.7%), P2 2.058 (0.0% -> 0.0%), P3 1.864 (0.0% -> 0.0%), L1 0.213 (0.0% -> 0.0%), L4 0.028 (13.3% -> 16.3%), C4 0.631 (0.0% -> 3.7%), P4 0.237 (12.3% -> 22.0%), P5 0.831 (0.0% -> 0.0%)
+careful  ring 1  shape R4: P1 1.010 (0.0% -> 0.7%), P2 1.145 (0.0% -> 0.0%), P3 1.311 (0.0% -> 0.0%), L1 0.335 (0.0% -> 0.0%), L4 0.083 (10.0% -> 15.0%), C4 0.395 (1.0% -> 3.7%), P4 0.047 (23.0% -> 29.3%), P5 0.692 (0.0% -> 0.0%)
+careful  ring 1  vocabulary L1: P1 0.497 (0.3% -> 0.7%), P2 1.035 (0.0% -> 0.0%), P3 0.676 (0.0% -> 0.3%), L4 0.068 (13.0% -> 13.7%), C4 0.357 (0.3% -> 7.7%), R4 0.122 (15.7% -> 14.3%), P4 0.312 (0.0% -> 5.0%), P5 0.261 (1.3% -> 6.3%)
+careful  ring 1  glyph pairs P4: P1 1.274 (0.0% -> 0.0%), P2 1.214 (0.0% -> 0.0%), P3 1.110 (0.0% -> 0.0%), L1 0.525 (4.7% -> 0.0%), L4 0.438 (1.3% -> 1.3%), C4 0.988 (0.0% -> 0.0%), R4 0.362 (3.7% -> 6.0%), P5 0.955 (0.0% -> 0.0%)
+careful  ring 3  all C4: P1 1.036 (0.0% -> 0.0%), P2 1.174 (0.3% -> 1.0%), P3 0.668 (2.7% -> 2.3%), L1 0.807 (0.0% -> 0.0%), L4 0.320 (10.3% -> 7.3%), R4 0.566 (11.7% -> 2.0%), P4 0.287 (19.0% -> 25.7%), P5 0.560 (5.7% -> 1.3%)
+careful  ring 3  shape C4: P1 1.076 (0.0% -> 0.0%), P2 0.932 (0.3% -> 1.0%), P3 0.626 (2.0% -> 1.3%), L1 0.973 (0.0% -> 0.0%), L4 0.439 (5.7% -> 7.3%), R4 0.694 (0.0% -> 0.0%), P4 0.363 (16.3% -> 23.7%), P5 0.697 (1.3% -> 0.3%)
+careful  ring 3  vocabulary L1: P1 0.126 (7.7% -> 44.3%), P2 0.407 (3.3% -> 22.3%), P3 0.208 (5.3% -> 30.0%), L4 0.046 (25.3% -> 26.3%), C4 0.166 (11.3% -> 29.3%), R4 0.038 (40.7% -> 47.3%), P4 0.090 (14.7% -> 34.3%), P5 0.029 (12.0% -> 61.7%)
+careful  ring 3  glyph pairs C4: P1 0.761 (0.0% -> 0.0%), P2 0.972 (0.3% -> 0.0%), P3 0.479 (2.0% -> 1.7%), L1 0.697 (7.1% -> 3.2%), L4 0.475 (5.3% -> 4.0%), R4 0.601 (4.0% -> 2.0%), P4 0.264 (22.0% -> 23.0%), P5 0.164 (5.3% -> 6.7%)
+careful  centre  all L4: P1 3.380 (0.0% -> 0.0%), P2 2.881 (0.0% -> 4.0%), P3 2.070 (0.3% -> 0.7%), L1 0.133 (21.1% -> 9.9%), C4 1.029 (0.7% -> 8.3%), R4 0.892 (5.0% -> 0.7%), P4 1.565 (1.0% -> 2.7%), P5 2.293 (0.7% -> 0.0%)
+careful  centre  shape L4: P1 2.983 (0.0% -> 0.0%), P2 1.917 (0.0% -> 0.3%), P3 1.477 (0.0% -> 0.3%), L1 0.209 (13.5% -> 2.1%), C4 0.718 (4.3% -> 1.7%), R4 0.834 (4.0% -> 0.0%), P4 1.320 (2.0% -> 1.7%), P5 2.076 (0.7% -> 0.0%)
+careful  centre  vocabulary L1: P1 0.473 (3.0% -> 58.7%), P2 1.040 (0.7% -> 43.3%), P3 0.668 (1.3% -> 47.0%), L4 0.076 (22.7% -> 55.7%), C4 0.387 (6.0% -> 72.0%), R4 0.133 (22.3% -> 37.3%), P4 0.321 (6.3% -> 69.7%), P5 0.292 (5.3% -> 60.3%)
+careful  centre  glyph pairs L4: P1 4.102 (0.0% -> 0.0%), P2 2.440 (0.0% -> 0.0%), P3 2.078 (0.0% -> 0.0%), L1 0.588 (13.5% -> 10.6%), C4 1.308 (0.3% -> 2.0%), R4 1.726 (3.3% -> 3.7%), P4 2.215 (0.0% -> 1.3%), P5 2.517 (0.0% -> 0.0%)
+loose    ring 1  all L4: P1 0.998 (0.0% -> 0.0%), P2 1.617 (0.0% -> 0.0%), P3 1.421 (0.0% -> 0.0%), L1 0.095 (7.9% -> 3.5%), C4 0.667 (0.0% -> 0.0%), R4 0.230 (5.3% -> 5.7%), P4 0.176 (13.7% -> 17.7%), P5 1.023 (0.0% -> 0.0%)
+loose    ring 1  shape L4: P1 0.843 (0.0% -> 0.0%), P2 1.061 (0.0% -> 0.0%), P3 1.095 (0.0% -> 0.0%), L1 0.065 (9.1% -> 6.0%), C4 0.358 (3.0% -> 1.7%), R4 0.098 (20.3% -> 17.7%), P4 0.009 (22.0% -> 23.7%), P5 0.794 (0.0% -> 0.0%)
+loose    ring 1  vocabulary L4: P1 0.155 (2.0% -> 11.3%), P2 0.557 (0.3% -> 3.0%), P3 0.326 (0.0% -> 2.7%), L1 0.030 (50.4% -> 49.8%), C4 0.310 (0.3% -> 0.7%), R4 0.133 (6.3% -> 6.3%), P4 0.167 (4.0% -> 10.3%), P5 0.229 (1.0% -> 4.3%)
+loose    ring 1  glyph pairs P4: P1 0.942 (0.0% -> 0.0%), P2 1.088 (0.0% -> 0.3%), P3 0.692 (0.7% -> 0.0%), L1 0.575 (0.0% -> 0.0%), L4 0.401 (1.0% -> 2.0%), C4 0.726 (0.0% -> 0.0%), R4 0.300 (4.0% -> 6.7%), P5 0.760 (0.0% -> 0.0%)
+loose    ring 3  all C4: P1 1.008 (0.3% -> 0.0%), P2 1.059 (0.7% -> 1.0%), P3 0.709 (0.7% -> 0.3%), L1 1.110 (0.0% -> 0.0%), L4 0.582 (7.3% -> 5.7%), R4 0.756 (0.7% -> 0.0%), P4 0.330 (16.7% -> 12.7%), P5 0.744 (3.7% -> 0.0%)
+loose    ring 3  shape C4: P1 0.959 (0.3% -> 0.3%), P2 0.959 (0.3% -> 1.3%), P3 0.664 (0.3% -> 0.3%), L1 0.912 (0.0% -> 0.0%), L4 0.452 (7.7% -> 7.7%), R4 0.676 (0.0% -> 0.0%), P4 0.339 (15.3% -> 16.7%), P5 0.712 (3.3% -> 0.0%)
+loose    ring 3  vocabulary P4: P1 0.059 (13.3% -> 6.0%), P2 0.110 (11.0% -> 52.7%), P3 0.055 (12.3% -> 31.0%), L1 0.207 (10.9% -> 26.9%), L4 0.139 (14.3% -> 9.0%), C4 0.010 (33.0% -> 54.7%), R4 0.090 (22.7% -> 11.3%), P5 0.042 (16.0% -> 25.3%)
+loose    ring 3  glyph pairs C4: P1 0.474 (0.7% -> 0.7%), P2 1.007 (0.7% -> 0.3%), P3 0.419 (2.3% -> 2.3%), L1 0.651 (0.0% -> 0.0%), L4 0.496 (4.0% -> 5.0%), R4 0.383 (12.7% -> 6.3%), P4 0.130 (37.7% -> 38.7%), P5 0.102 (10.7% -> 12.3%)
+loose    centre  all L1: P1 6.252 (0.0% -> 0.0%), P2 6.763 (0.0% -> 0.0%), P3 5.284 (0.0% -> 0.0%), L4 0.221 (19.0% -> 32.7%), C4 3.853 (0.0% -> 0.0%), R4 2.227 (1.0% -> 0.0%), P4 4.289 (0.0% -> 0.0%), P5 5.031 (0.0% -> 0.0%)
+loose    centre  shape L4: P1 4.870 (0.0% -> 0.0%), P2 4.065 (0.0% -> 0.0%), P3 3.300 (0.0% -> 0.0%), L1 0.064 (22.2% -> 13.1%), C4 2.059 (0.0% -> 0.0%), R4 1.375 (0.0% -> 0.0%), P4 2.868 (0.0% -> 0.0%), P5 3.407 (0.0% -> 0.0%)
+loose    centre  vocabulary L1: P1 1.446 (0.0% -> 1.0%), P2 2.762 (0.0% -> 0.3%), P3 2.048 (0.0% -> 0.3%), L4 0.285 (1.0% -> 7.7%), C4 1.859 (0.0% -> 0.7%), R4 0.916 (0.3% -> 1.0%), P4 1.485 (0.0% -> 0.0%), P5 1.688 (0.0% -> 0.0%)
+loose    centre  glyph pairs L4: P1 7.494 (0.0% -> 0.0%), P2 4.762 (0.0% -> 0.0%), P3 2.790 (0.0% -> 0.0%), L1 1.016 (3.6% -> 1.4%), C4 2.876 (0.0% -> 0.0%), R4 3.071 (0.7% -> 0.0%), P4 4.307 (0.0% -> 0.0%), P5 4.670 (0.0% -> 0.0%)
+standing ring 1  all R4: P1 1.040 (0.0% -> 0.0%), P2 1.532 (0.0% -> 0.0%), P3 1.423 (0.0% -> 0.0%), L1 0.017 (3.5% -> 0.0%), L4 0.098 (8.7% -> 12.0%), C4 0.504 (0.3% -> 0.0%), P4 0.051 (31.3% -> 40.7%), P5 0.919 (0.0% -> 0.0%)
+standing ring 1  shape R4: P1 0.883 (0.0% -> 0.0%), P2 1.036 (0.0% -> 0.0%), P3 1.176 (0.0% -> 0.0%), L1 0.101 (0.0% -> 0.0%), L4 0.223 (2.0% -> 9.0%), C4 0.454 (0.3% -> 0.0%), P4 0.043 (32.3% -> 43.0%), P5 0.804 (0.0% -> 0.0%)
+standing ring 1  vocabulary L4: P1 0.282 (0.0% -> 0.3%), P2 0.622 (0.0% -> 0.0%), P3 0.372 (0.0% -> 0.0%), L1 0.042 (16.5% -> 17.3%), C4 0.175 (1.0% -> 9.0%), R4 0.126 (20.7% -> 37.7%), P4 0.134 (0.0% -> 9.0%), P5 0.241 (0.0% -> 3.0%)
+standing ring 1  glyph pairs P4: P1 1.087 (0.0% -> 0.0%), P2 1.201 (0.0% -> 0.0%), P3 1.140 (0.0% -> 0.0%), L1 0.485 (1.6% -> 0.0%), L4 0.370 (2.3% -> 2.0%), C4 0.663 (0.0% -> 0.0%), R4 0.385 (2.7% -> 7.0%), P5 0.850 (0.0% -> 0.0%)
+standing ring 3  all C4: P1 1.027 (0.0% -> 0.7%), P2 0.926 (0.3% -> 0.0%), P3 0.478 (4.0% -> 4.3%), L1 1.102 (0.0% -> 0.0%), L4 0.223 (12.3% -> 15.0%), R4 0.511 (5.0% -> 4.3%), P4 0.191 (25.0% -> 29.3%), P5 0.472 (7.7% -> 2.0%)
+standing ring 3  shape C4: P1 1.127 (0.0% -> 0.7%), P2 0.748 (0.7% -> 0.3%), P3 0.547 (1.3% -> 3.0%), L1 1.122 (0.0% -> 0.0%), L4 0.390 (8.0% -> 10.7%), R4 0.649 (0.0% -> 0.0%), P4 0.315 (19.0% -> 21.3%), P5 0.644 (5.3% -> 0.3%)
+standing ring 3  vocabulary P5: P1 0.072 (13.7% -> 25.0%), P2 0.349 (0.7% -> 14.3%), P3 0.102 (3.7% -> 15.7%), L1 0.152 (5.3% -> 0.4%), L4 0.005 (24.0% -> 4.7%), C4 0.171 (6.0% -> 7.3%), R4 0.033 (57.0% -> 49.0%), P4 0.047 (21.3% -> 21.0%)
+standing ring 3  glyph pairs C4: P1 0.695 (0.0% -> 0.0%), P2 1.074 (0.0% -> 0.0%), P3 0.558 (2.0% -> 2.0%), L1 0.703 (2.3% -> 2.1%), L4 0.355 (3.7% -> 9.3%), R4 0.792 (0.3% -> 0.0%), P4 0.211 (24.0% -> 19.0%), P5 0.102 (7.0% -> 4.3%)
+standing centre  all L4: P1 2.974 (0.0% -> 0.0%), P2 2.500 (0.0% -> 1.0%), P3 2.169 (0.0% -> 0.7%), L1 0.015 (35.3% -> 35.7%), C4 0.796 (3.0% -> 3.3%), R4 1.131 (3.7% -> 0.3%), P4 1.249 (2.3% -> 1.3%), P5 2.827 (0.3% -> 0.0%)
+standing centre  shape L4: P1 2.697 (0.0% -> 0.0%), P2 2.026 (0.0% -> 0.0%), P3 1.788 (0.0% -> 0.7%), L1 0.093 (26.9% -> 19.4%), C4 0.776 (3.7% -> 1.7%), R4 1.031 (1.3% -> 0.0%), P4 1.154 (3.0% -> 0.0%), P5 2.522 (0.3% -> 0.0%)
+standing centre  vocabulary L1: P1 0.355 (1.3% -> 2.0%), P2 0.552 (1.0% -> 19.3%), P3 0.460 (1.0% -> 1.3%), L4 0.078 (27.7% -> 9.3%), C4 0.098 (12.3% -> 43.3%), R4 0.179 (20.0% -> 13.3%), P4 0.173 (7.3% -> 4.3%), P5 0.383 (4.7% -> 0.0%)
+standing centre  glyph pairs L4: P1 2.734 (0.0% -> 0.0%), P2 1.190 (0.7% -> 2.7%), P3 0.603 (2.7% -> 4.0%), L1 0.641 (14.9% -> 16.6%), C4 0.068 (15.3% -> 26.7%), R4 0.734 (8.7% -> 10.3%), P4 1.171 (2.0% -> 4.7%), P5 1.600 (0.7% -> 1.0%)
+bucket   ring 1  all P4: P1 1.169 (0.0% -> 0.0%), P2 1.469 (0.0% -> 0.0%), P3 1.508 (0.0% -> 0.0%), L1 0.136 (0.0% -> 3.9%), L4 0.309 (0.0% -> 1.3%), C4 0.560 (0.0% -> 0.0%), R4 0.125 (23.7% -> 29.0%), P5 1.143 (0.0% -> 0.0%)
+bucket   ring 1  shape P4: P1 0.979 (0.0% -> 0.0%), P2 0.984 (0.3% -> 0.3%), P3 1.241 (0.0% -> 0.0%), L1 0.322 (0.0% -> 0.0%), L4 0.444 (0.0% -> 1.0%), C4 0.489 (0.3% -> 0.0%), R4 0.174 (15.3% -> 22.0%), P5 0.959 (0.0% -> 0.0%)
+bucket   ring 1  vocabulary L1: P1 0.377 (1.3% -> 4.7%), P2 0.671 (0.0% -> 2.0%), P3 0.453 (0.0% -> 1.0%), L4 0.051 (36.0% -> 20.0%), C4 0.257 (3.0% -> 12.3%), R4 0.137 (13.7% -> 14.7%), P4 0.186 (1.7% -> 8.0%), P5 0.371 (0.0% -> 2.3%)
+bucket   ring 1  glyph pairs P4: P1 1.236 (0.0% -> 0.0%), P2 1.263 (0.3% -> 0.3%), P3 1.118 (0.0% -> 0.0%), L1 0.677 (0.4% -> 0.0%), L4 0.725 (0.0% -> 0.0%), C4 0.950 (0.3% -> 0.0%), R4 0.696 (2.7% -> 2.0%), P5 1.155 (0.0% -> 0.0%)
+bucket   ring 3  all C4: P1 1.108 (1.0% -> 0.0%), P2 0.994 (0.7% -> 1.3%), P3 0.564 (2.3% -> 3.3%), L1 0.871 (0.0% -> 0.0%), L4 0.203 (12.0% -> 17.3%), R4 0.442 (6.3% -> 2.7%), P4 0.169 (32.3% -> 29.3%), P5 0.591 (6.3% -> 0.0%)
+bucket   ring 3  shape C4: P1 1.204 (1.0% -> 0.0%), P2 0.858 (0.7% -> 1.0%), P3 0.638 (1.7% -> 1.0%), L1 1.172 (0.0% -> 0.0%), L4 0.422 (4.7% -> 7.0%), R4 0.627 (0.7% -> 0.3%), P4 0.346 (22.3% -> 23.0%), P5 0.683 (3.7% -> 0.0%)
+bucket   ring 3  vocabulary L1: P1 0.206 (5.0% -> 24.7%), P2 0.437 (1.7% -> 11.3%), P3 0.227 (3.7% -> 14.7%), L4 0.082 (31.3% -> 19.3%), C4 0.301 (3.7% -> 13.3%), R4 0.117 (16.7% -> 20.0%), P4 0.124 (8.0% -> 24.3%), P5 0.208 (4.3% -> 11.7%)
+bucket   ring 3  glyph pairs C4: P1 0.812 (0.3% -> 0.7%), P2 1.044 (1.0% -> 0.0%), P3 0.437 (1.3% -> 1.7%), L1 0.611 (3.0% -> 4.6%), L4 0.348 (5.7% -> 6.3%), R4 0.560 (2.7% -> 1.7%), P4 0.306 (26.3% -> 27.0%), P5 0.006 (11.7% -> 11.3%)
+bucket   centre  all L4: P1 3.017 (0.0% -> 0.0%), P2 2.654 (0.0% -> 0.3%), P3 2.379 (0.3% -> 0.0%), L1 0.384 (11.3% -> 4.2%), C4 0.853 (5.3% -> 12.0%), R4 1.118 (0.7% -> 0.7%), P4 1.365 (3.3% -> 2.3%), P5 2.998 (0.3% -> 0.0%)
+bucket   centre  shape L4: P1 2.802 (0.0% -> 0.0%), P2 2.285 (0.0% -> 0.0%), P3 2.045 (0.0% -> 0.0%), L1 0.233 (21.1% -> 9.5%), C4 0.954 (2.7% -> 2.0%), R4 1.080 (0.3% -> 0.3%), P4 1.291 (3.3% -> 0.0%), P5 2.803 (0.3% -> 0.0%)
+bucket   centre  vocabulary C4: P1 0.317 (1.0% -> 0.0%), P2 0.470 (1.0% -> 8.0%), P3 0.435 (0.7% -> 0.0%), L1 0.253 (18.9% -> 6.4%), L4 0.101 (33.7% -> 9.7%), R4 0.140 (25.3% -> 1.3%), P4 0.175 (13.3% -> 0.0%), P5 0.296 (7.0% -> 0.0%)
+bucket   centre  glyph pairs L4: P1 3.009 (0.0% -> 0.0%), P2 1.396 (0.3% -> 2.0%), P3 0.737 (1.7% -> 3.0%), L1 0.331 (18.9% -> 14.5%), C4 0.038 (22.0% -> 31.0%), R4 0.769 (11.3% -> 11.3%), P4 1.257 (3.3% -> 9.7%), P5 1.678 (0.3% -> 0.0%)

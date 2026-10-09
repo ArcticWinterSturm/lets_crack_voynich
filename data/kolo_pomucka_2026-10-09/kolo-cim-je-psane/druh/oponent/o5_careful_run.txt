@@ -1,0 +1,24 @@
+loci of f57v: 13; pieces of the careful cut with f57v 102, without 101; only with: [('tail', ('d',))], only without: []
+the piece ('tail', ('d',)): glued / apart with f57v (89, 9), without (89, 4); taken from 5% apart
+A words and pieces without f57v: rows other than stored 119 of 38540
+B words and pieces with f57v: rows other than stored 0 of 38540
+C words with f57v, pieces without: rows other than stored 118 of 38540
+D words without f57v, pieces with: rows other than stored 1 of 38540
+
+of the 119 rows of A: other also in C (the piece alone does it) 118; other also in D (the counts of words alone do it) 1; in both 0; in neither 0
+rows of A whose stored cut holds a piece d standing alone: 118; without one: 1
+rows of A whose stored cut holds no piece d: f3r.9 vor: stored 'v o r', without f57v 'vor'
+rows of D (only the counts of words differ): f3r.9 vor: stored 'v o r', here 'vor'
+
+the piece d at the end: words outside the pattern that end in d with a rest that stands 2 times and more, and the neighbours (rest, d) that stand apart
+  ld (4 times as one word): l and d apart on f57v 4 times, elsewhere 0 times
+  cthyd (3 times as one word): cthy and d apart on f57v 0 times, elsewhere 1 times
+  otchyd (2 times as one word): otchy and d apart on f57v 0 times, elsewhere 1 times
+  cthold (1 times as one word): cthol and d apart on f57v 0 times, elsewhere 1 times
+  chyd (1 times as one word): chy and d apart on f57v 0 times, elsewhere 1 times
+  okald (1 times as one word): okal and d apart on f57v 1 times, elsewhere 0 times
+  glued 89; apart on f57v 5, elsewhere 4; share apart with f57v 9.2%, without it (the counts of words still with f57v) 4.3%
+  <f57v.2,@Cc>: d after o d, okal d
+  <f57v.3,+Cc>: d after l d, l d, l d, l d
+  <f57v.4,+Cc>: d after o d
+  <f57v.5,+Cc>: d after aiin d, s d

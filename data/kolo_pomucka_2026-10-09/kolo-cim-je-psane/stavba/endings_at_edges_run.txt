@@ -1,0 +1,47 @@
+# The wheel: the last glyph of a word of rings 1 and 3, right before marks and elsewhere
+
+  glyph    before marks  elsewhere  dealt, mean before marks  as many or more
+  y             4 of 21    8 of 27                      4.97            84.4%
+  l             3 of 21    7 of 27                      4.42            92.1%
+  s             6 of 21    2 of 27                      3.33             3.9%
+  r             2 of 21    5 of 27                      3.11            90.9%
+  n             2 of 21    4 of 27                      2.94            90.7%
+  o             2 of 21    0 of 27                      0.94            21.7%
+  m             1 of 21    1 of 27                      0.74            60.5%
+  d             1 of 21    0 of 27                      0.55            55.2%
+
+# The book: the last glyph of a word by its place in its piece of writing (text of paragraphs)
+
+  hand 1: last words 1715, words inside 6591
+    glyph      last   inside  last over inside
+    s          6.4%     4.7%              1.36
+    m          8.5%     1.7%              5.15
+    y         37.2%    32.5%              1.15
+    o          1.6%     5.8%              0.27
+    d          4.7%     1.4%              3.34
+    l         10.6%    21.2%              0.50
+    r          8.6%    16.7%              0.52
+    n         21.4%    14.5%              1.48
+
+  hands 2 and 3: last words 2479, words inside 17250
+    glyph      last   inside  last over inside
+    s          2.5%     2.2%              1.14
+    m         17.7%     0.6%             27.58
+    y         43.3%    45.5%              0.95
+    o          1.2%     2.1%              0.57
+    d          2.0%     1.4%              1.46
+    l         12.7%    15.1%              0.84
+    r          8.4%    14.7%              0.57
+    n         11.7%    17.4%              0.67
+
+  all hands: last words 4455, words inside 25146
+    glyph      last   inside  last over inside
+    s          4.0%     3.0%              1.36
+    m         14.1%     0.9%             15.19
+    y         41.0%    42.2%              0.97
+    o          1.4%     3.2%              0.44
+    d          3.1%     1.4%              2.25
+    l         11.8%    16.7%              0.70
+    r          8.6%    15.2%              0.56
+    n         15.3%    16.3%              0.94
+

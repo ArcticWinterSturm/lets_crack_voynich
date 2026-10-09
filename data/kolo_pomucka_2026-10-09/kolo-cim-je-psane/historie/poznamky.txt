@@ -1,0 +1,411 @@
+POZNÁMKY: HISTORIE A LOGIKA (část workflow kolo-cim-je-psane, 9. 10. 2026 večer)
+
+OTÁZKA
+RemoteFox, 9. 10. 2026 večer, doslova: „pokud je celý text šifrovaný; čím je šifrovaná šifrovací
+pomůcka? možná ty slova na ní nejsou šifrované? nebo jsou šifrované stejně jako popisky? zjisti“.
+Pomůcka je kolo na listu f57v (axiom pracovní stránky: kolo je šifrovací stroj).
+
+Moje část: (1) co nesou dochované šifrovací pomůcky a klíče 14. až 16. století, jestli je na nich
+něco zašifrovaného, nebo jsou psané otevřeně; jestli existuje pomůcka nebo klíč psaný celý znaky
+šifry, bez otevřené strany; jestli existují knihy psané šifrou včetně popisu vlastní pomůcky.
+(2) Logika: kolo f57v nemá ani jedno latinské písmeno; jaké druhy pomůcky to připouští a jaké
+vylučuje, co by na kole muselo být vidět a jestli to tam je. Text neměřím, statistiky nedělám.
+
+CO JSEM PŘEČETLA, NEŽ JSEM ZAČALA (9. 10. 2026)
+- remotefox_analyza_kola.md celé (1126 řádků), včetně oddílu „Čím je psané kolo samo“ (první pohled
+  hlavní relace: 41 z 65 slov kola stojí i jinde; 24 z 65 nikde jinde, 37 %, jako sada popisků).
+- remotefox_analyza_spojeni_dokumentu.md, kapitola „Kolo je dešifrovací pomůcka: jak ji použít“
+  (řádky 1 až 378): axiom, pracovní hypotéza, Albertiho formula z latinského textu spisu, starší kola
+  (Llull 1289, Trivia senatoria, Fontana kolem 1430: „celý ten spis je psaný šifrou“), „Co z Albertiho
+  může být naše“, pokusy 1 až 17.
+- SYSTEM.md, docs/system/korpusy.md, VLASTNOSTI.md (oddíl Popisky a obrázky), EXPERIMENTY.md
+  („Pasti při měření“), docs/reserse/f57v_literatura.md, docs/hypotezy_agenti/historik.md
+  (historické údaje tam jsou „z hlavy, na webu neověřené“), docs/clanky/NAMETY.md námět o Albertim
+  („Rešerše dobových kotoučů chybí“).
+- Co o Albertim na pracovní stránce už stojí a neopakuju: stavba formuly (dva kotouče, 24 políček,
+  pevný s velkými písmeny po pořádku a čísly 1 až 4, pohyblivý s malými přeházenými), index, dva
+  způsoby (kap. XIV, XV), numerales a tabulka 336 vět (kap. XVI), výčet jiných způsobů (kap. IX až XI),
+  starší kola podle Kahna.
+
+PŘEDPOVĚĎ (psáno před hledáním na webu a před výpisem položek prstenců)
+Historie:
+ P1. Dochované klíče kanceláří 15. století (milánské, papežské, nomenklátory) budou dvoustranné
+     tabulky: otevřená strana (latinská abeceda, slova a jména v běžném písmu) a strana znaků.
+     Otevřená strana bude psaná otevřeně; klíč sám šifrovaný nebude.
+ P2. Albertiho formula a Trithemiova tabula recta mají obě strany v témže (latinském) písmu;
+     „obě strany v jednom písmu“ je tedy u kotoučů a tabulek běžné, ale to písmo je písmo
+     otevřeného textu.
+ P3. Pomůcku nebo klíč 14. až 16. století psaný celý znaky šifry, bez otevřené strany, nenajdu.
+     Nejvýš najdu případy, kde otevřenou stranu dává jen pořadí (abeceda po pořádku bez popisků).
+ P4. Knihy psané šifrou: Fontana (popisky a celé spisy šifrou). Čekám, že klíč k jeho šifře v knize
+     psané šifrou není, a že jeho kotouče (jsou-li nakreslené) nesou latinská písmena. Tím si nejsem
+     jistá, je to odhad.
+ P5. Llullova kola nesou latinská písmena B až K a nic zašifrovaného.
+Logika (kolo f57v):
+ P6. Čistě z toho, že na kole není latinské písmeno, padne jen jeden druh: klíč s otevřenou stranou
+     psanou otevřeně (tabulka kanceláře). Ostatní druhy (obě strany v témže písmu; otevřená strana
+     daná pořadím; druhý krok; tabulka příkladů; žádná pomůcka) to nevyloučí.
+ P7. Pro „tabulku příkladů“ na kole najdu jen ty dva známé příklady (o d okeeod, l o lkeeol);
+     pro „obě strany v témže písmu“ řadu sedmnácti proti čtvrtému prstenci, ale bez pravidelného
+     zarovnání (to už je na stránce: loukotě). Pro „pořadí dává otevřenou stranu“ jen řadu sedmnácti
+     (pevné pořadí, čtyřikrát).
+Jak poznám, že předpověď nevyšla: najdu dochovaný klíč nebo kotouč z té doby, který nemá jedinou
+položku v otevřeném písmu ani pořadí, které by ji nahradilo; nebo knihu, která vlastní pomůcku
+popisuje šifrou.
+
+MEZE PŘEDEM
+- Nejsem v archivu; čtu, co je na webu (edice, katalogy, články, digitalizáty). „Nenašla jsem“
+  neznamená „neexistuje“.
+- Nic neměřím. Tři kroky (zasazený signál, zamíchaný text, kolo) se mé části netýkají; kde bych
+  z výpisu kola chtěla tvrdit „je tam / není tam“, říkám to jako pohled, ne jako měření.
+
+==========================================================================================
+ČÁST 1: HISTORIE. CO JSEM ČETLA A VIDĚLA (průběžně, 9. 10. 2026 večer)
+==========================================================================================
+Jak čtu: zdroj stáhnu do vlastní prázdné složky stazene/<jméno>/ (fetch.py nebo curl), text z něj
+vytáhnu skriptem puštěným s python -I (pdf_text.py, html_text.py, pdf_images.py, crop.py) a čtu ho
+celý sama. „Četla sama“ = četla jsem text zdroje nebo viděla obrázek. „Z druhé ruky“ = mám to jen
+z převyprávění nástroje WebFetch/WebSearch nebo z toho, co zdroj říká o jiném zdroji.
+
+Z1. Benedek Láng, Combinatorial Wheels and Movable Alphabets: from Ramon Llull to Leon Battista
+    Alberti, HistoCrypt 2026 (NEALT Proceedings 61), https://hdl.handle.net/10062/122066 ,
+    PDF https://dspace.ut.ee/bitstreams/36c2560a-c09a-41e2-9480-3eb89f0c9e92/download .
+    ČETLA SAMA celé (lang2026_text.txt), obrázky viděla (lang2026_obrazky/).
+    - odd. 6.2: Fontanovy texty jsou „written almost entirely in a simple substitution cipher using
+      graphic symbols“. Dvě figury: Speculum (Kranz 2016, 98–99), pět soustředných otočných kol,
+      „on each of which the letters of the alphabet are listed“; Columna (Kranz 2016, 109), válec
+      z otočných kol s abecedou. „Fontana does not refer to the possibility of using his machines
+      for encryption, and apart from the fact that the book is written in cipher, there is very
+      little reference to cryptology“.
+    - Obr. 10 (Columna, fotografie stránky mnichovského rukopisu, patka BSB): VIDĚLA SAMA, na válci
+      stojí latinská gotická písmena, ne znaky Fontanovy šifry; šest kol, v okně pět řádků; sloupce
+      jsou a b c d e / x y z a b / l m n o p / r s t u x / f g h i k / n o p q r, tedy na každém kole
+      latinská abeceda po pořádku (výřez vyrezy/columna_valec.png).
+    - Obr. 9 (Speculum, překreslená tištěná figura, uprostřed „Speculum“ frakturou): VIDĚLA SAMA,
+      pět prstenců latinských písmen, každý abeceda po pořádku, prstence proti sobě pootočené
+      (vyrezy/speculum_vlevo.png). Je to překreslení, ne fotografie rukopisu: že i rukopis má na
+      Speculu latinku, z toho jisté není.
+    - Obr. 1: Llullova tabulka (písmena B až K a jejich významy latinsky, otevřeně) a čtvrtá figura
+      (tři soustředné prstence s písmeny B až K). Nic zašifrovaného.
+    - Obr. 6: Rota runarum (BAV Pal. lat. 1439 f. 199r): kolo s tajnými znaky (runami) ve vnitřním
+      pásu a se jmény psanými latinkou ve vnějším (čtu „sol“, „tyr“, „ur“, „hagel“…). Znak má vedle
+      sebe otevřený popisek.
+    - Obr. 7: zrcadlo Floron (Drážďany, Mathematisch-Physikalischer Salon), dochovaný kovový kotouč:
+      vnější pás jména latinkou, vnitřní pás deset tajných znaků, uprostřed „Floron“. Zase znak
+      a vedle něj otevřené jméno.
+    - Obr. 4 a 5 (ÖNB 5327): věštebné volvely, popsané arabskými číslicemi.
+    - Závěr autora: přímé vazby Llull → Alberti → Fontana „are just speculations“.
+
+Z2. Corinne Bayerl, The Use of Volvelles in Two Early Modern Cryptography Manuals, HistoCrypt 2024
+    (NEALT Proceedings 53), PDF https://dspace.ut.ee/server/api/core/bitstreams/6815afb5-86c5-4bc6-8b53-dcd84e3422aa/content .
+    ČETLA SAMA celé (bayerl2024_text.txt), obrázky viděla (bayerl2024_obrazky/).
+    - Výstava Folger 2015 „did not include any actual handheld encryption device“; nejstarší
+      dochovaný NÁVOD na kotouč je Alberti (tisk 1568).
+    - Trithemius do Polygraphie (1518) kotouče nedal: knihy I až IV jsou seznamy slov, kniha V
+      tabula recta. Kotouče přidal až francouzský překlad Collange 1561 (13 volvel, 12 podle
+      tabulae rectae; pevný proužek nese abecedu „in their ordinary sequence (a to m, n to z)“).
+    - Obr. 2 (Porta, De furtivis literarum notis, vyd. 1593, s. 103): VIDĚLA SAMA: vnější pás
+      čísla 1 až 20, střední pás latinská písmena po pořádku, vnitřní otočný kotouč dvacet
+      vymyšlených znaků, uprostřed ruka jako ukazatel. Otevřená strana je otevřená.
+    - Obr. 4 (Polygraphia 1518, seznam slov): VIDĚLA SAMA: vlevo písmeno a až w, vedle něj latinské
+      slovo (a Deus, b Creator, c Conditor…; a clemens, b clementissimus…). Otevřená strana
+      (písmeno) je psaná otevřeně, strana šifry je obyčejné latinské slovo.
+    - Obr. 3 (Steganographia, tisk 1606, kniha I): kruh se jmény duchů a světových stran latinkou.
+
+Z3. Philip Neal, The enciphered manuscripts of Giovanni Fontana,
+    http://philipneal.net/voynichsources/fontana_cipher_manuscripts/ . ČETLA SAMA (neal_fontana_text.txt).
+    - „There are only two known manuscripts from the relevant period which were written mainly in
+      cipher“: Mnichov BSB Cod. icon. 242 (Bellicorum instrumentorum liber) a Paříž BN Lat. Nouv.
+      Acq. 635 (Secretum de thesauro experimentorum ymaginationis hominum).
+    - „The cipher is … a simple substitution cipher. The two manuscripts are copies, not autographs“;
+      „The chapter headings of the manuscripts are not in cipher“.
+    - První paměťový stroj Secreta: deska s dírami, „the holes bear numbers and the pegs bear letters“.
+
+Z4. Nick Pelling, Review of „Le Macchine Cifrate di Giovanni Fontana“, 6. 12. 2008,
+    https://ciphermysteries.com/2008/12/06/review-of-le-macchine-cifrate-di-giovanni-fontana .
+    ČETLA SAMA (pelling2008_text.txt, tělo článku).
+    - Bellicorum instrumentorum liber f. 70r: „the Latin plaintext says ‚Apparentia nocturna ad
+      terrorem videntium‘, while the Latin ciphertext reads ‚Habes modum cum lanterna quam propriis
+      oculis vidisti ex mea manu fabricatam et proprio ingenio‘“. Tedy: nadpis otevřeně, výklad šifrou.
+
+Z5. Jan Hogendijk, recenze Kranz a Oberschelp, Mechanisches Memorieren und Chiffrieren um 1430
+    (Steiner 2009), Mathematical Reviews MR2531390,
+    https://research-portal.uu.nl/en/publications/book-review-h-kranz-w-oberschelp-mechanisches-memorieren-und-chif/ .
+    Z DRUHÉ RUKY (PDF vrací 403; mám převyprávění abstraktu nástrojem WebFetch): jediný rukopis je
+    v Paříži, psaný kódem, „each Latin letter is represented by its own symbol“; dvanáct nástrojů;
+    Speculum: pět soustředných otočných prstenců, „the letters of the alphabet are inscribed in
+    order“; příklad pětice XROTA nastavené na jeden paprsek. Sedí s tím, co vidím na obr. 9 u Lánga.
+
+Z6. Nick Pelling, Fifteenth century cryptography, 6. 7. 2016,
+    https://ciphermysteries.com/2016/07/06/fifteenth-century-cryptography . ČETLA SAMA tělo článku
+    (pelling2016_text.txt, řádky 46 až 88) a VIDĚLA čtyři reprodukce klíčů (stazene/key_*/):
+    - milanese-cipher-part-1.jpg (Tranchedinův kodex, klíč „Cum Mco Petro Maria Rubeo, Comite
+      Berceti“, asi 1450–55): nadpis latinsky otevřeně, pod ním řádek otevřené abecedy
+      A b c d e f g h i k l m n o p q r s t u x y z a zkratky, pod každým písmenem jeden až tři znaky.
+    - milanese-cipher-part-3.jpg (nomenklátor téhož klíče): vlevo jméno otevřeně (Papa, Imperator,
+      Rex Aragonum, Co. Franciscus, Marchio Ferrarie, Marchio Mantue, Veneti, Mediolanenses, Parma,
+      Cremona…), čára, vpravo to, co se píše místo něj, a to jsou OBYČEJNÁ KRÁTKÁ LATINSKÁ SLOVA
+      (aut, vel, plus, flos, dot, ad, fac, aes, dic, quis, tum, tam…), teprve dole pár značek.
+    - mantua-cipher-part-3.jpg (mantovský klíč 1450 z téhož kodexu): tabulka slabik, nahoře slabika
+      otevřeně (Ab ac ad af ag al am an ap ar as at / Eb ec ed … / Ib … / ob … / Ub …), pod ní znak.
+    - crema-1401.gif (Mantova 1401, klíč pro Simeone de Crema): horní řádek abeceda otevřeně
+      A b c … z, pod ní TATÁŽ LATINSKÁ ABECEDA POZPÁTKU (z y x u t s r q p o n l m k i h g f e d c b a),
+      u samohlásek pod tím další znaky. Obě strany převodu jsou tedy v témž písmu a otevřená strana
+      se pozná jen podle toho, že je nahoře a po pořádku.
+    - text: Lavindovy klíče 1379 mají prázdné znaky a seznam asi tuctu znaků pro celá slova.
+
+Z7. Aloys Meister, Die Geheimschrift im Dienste der päpstlichen Kurie von ihren Anfängen bis zum
+    Ende des XVI. Jahrhunderts, Paderborn 1906; archive.org identifikátor diegeheimschrift00meis,
+    OCR https://archive.org/download/diegeheimschrift00meis/diegeheimschrift00meis_djvu.txt .
+    ČETLA SAMA tato místa (OCR německého tisku; čísla řádků jsou řádky OCR souboru):
+    - s. 21–22 (ř. 1531–1583): Lavindova příruční knížka z r. 1379 se dochovala ve vatikánském
+      archivu (Collect. 393 f. 166–181, „liber ziferarum Gabrielis de Lavinde de Parma“); zapisoval
+      si do ní abecedy dané odcházejícím poslům. Jeho abeceda bere „Zeichen, Buchstaben, Ziffern
+      bunt durcheinander“ a přidává „Trugzeichen“.
+    - s. 171–173 (ř. 18308–18416), edice klíčů: nadpis latinsky otevřeně („Infrascripte sunt
+      ziffere, quas ego Gabriel de Lavinde de Parma … habeo cum domino nostro papa Clemente et
+      multis aliis“), každý klíč má otevřeně jméno protějšku („Ziffera cum Bertholamo secretario
+      domini Raynalducii de Montevirdi“), řádek otevřené abecedy a b c d e f g h i l m n o p q r s
+      t u x se znaky pod ní a větu „Infrascripte ziffere posite cum aliis nichil habent importare“
+      nad prázdnými znaky. Klíč č. 4 nechává většinu písmen stát za sebe (a b c … k = a b c … k)
+      a mění jen pár. Klíč č. 12: „Ziffera nova … quia antiquam habuit dominus Galeatus de
+      Malatestis tempore captionis mee“, nový klíč, protože starý padl do cizích rukou při zajetí.
+    - s. 40–42 (ř. 2974–3079) a KRESBA na s. 40 (viděla sama, stazene/meister_p40_b/n55.jpg, výřez
+      obrazky/kurie_pavel3_kotouc_meister1906_s40.png): kotouč užívaný u kurie za Pavla III.
+      (1534–1549), podle zápisu šifrového sekretáře Gianbattisty Argentiho (Bibl. Chigi M II 49
+      p. 36: „Cifra usata in tempo della fel. et sancta memoria di papa Paulo III“). Kresba je
+      Meisterova, ne fotografie rukopisu. Má ČTYŘI PÁSY:
+        1. vnější, pevný: čísla 2 až 9 a táž čísla s tečkou a se dvěma tečkami;
+        2. pevný: SLOVA psaná otevřeně italsky: Re Philippo, Re di Francia, Papa, Venetiani, Duca di
+           Ferrara, Duca di Fiorenza, Duca d'Alba, Imperatore, Stato ecclesiastico, Italia,
+           Potentati d'Italia, Esercito, Regno di Napoli, Roma, Siena, Fiorenza…, pár políček prázdných;
+        3. pevný: malá latinská abeceda po pořádku;
+        4. otočné kolo: malá abeceda a u středu velká písmena A až Z; z kola trčí hrot („punta“).
+      Návod (italsky, četla sama): hrot se postaví pod číslo; pod 2 „la littera a significara
+      l'istessa a“, pod 4 „la littera a servira per c, il b per d“; velká písmena vnitřního kruhu
+      znamenají jména, která stojí proti nim („la littera D significara il papa, la littera E
+      venetiani“); číslo, pod kterým hrot stojí, se píše do textu a mění se „ogni tre o quattro
+      parole o vero ad ogni periodo“. K tomu seznam častých slov se značkami (et, per, che, quando…).
+    - s. 107–108 (ř. 12553–12631), Matteo Argenti: kotouče se pro státní kancelář nehodí, berou moc
+      času, ale na krátké důležité zprávy slouží skvěle. „Cifra a mente“: klíč se vůbec nezapisuje,
+      „ohne Kontrachiffre aus dem Gedächtnis“; domluví se heslo (Pietro) a počáteční číslo, za heslo
+      se doplní zbytek abecedy po pořádku a čísla běží od počátečního dál. Příklad: P i e t r o a b
+      c d f g h l m n q s u z = 10 až 29.
+    - s. 39 (viděla sama, n54.jpg): Trithemiova Polygraphia, kniha III má 132 řad, ale slova u
+      písmen „sind keine eigentlichen Worte, sondern nur fingierte“, aby zpráva vypadala jako dopis
+      v cizí řeči; kniha IV 118 řad, kde druhé písmeno smyšleného slova je písmeno zprávy.
+
+Z7 doplněk (kresba kotouče kurie, zvětšeniny vyrezy/kurie_kotouc_horni_pravy.png a kurie_kotouc_levy.png,
+    VIDĚLA SAMA): vnější pás nese čísla 2 až 9 TŘIKRÁT ZA SEBOU, jednou holá, jednou s jednou tečkou,
+    jednou se dvěma tečkami (8 × 3 = 24 políček). Krátká řada se tedy na doloženém šifrovacím kole
+    opakuje dokola a opakování rozlišují jen tečky; je to stupnice nastavení, ne abeceda. Návod mluví
+    o „4 non puntato“ a o čísle „puntato delli dui punti“.
+    Výhrada k datu: Argenti píše, že výklad následuje „con alcuni dittioni aggiuntovi“ (s několika
+    přidanými slovy), a mezi slovy je „Re Philippo“; slova tedy mohla přibýt později než za Pavla III.
+    (pontifikát 1534–1549 mám z hlavy, v Meisterovi letopočet u toho místa nestojí).
+
+Z8. Beáta Megyesi, Crina Tudor, Benedek Láng, Anna Lehofer, Key Design in the Early Modern Era in
+    Europe, HistoCrypt 2021, PDF https://ecp.ep.liu.se/index.php/histocrypt/article/download/165/121 .
+    ČETLA SAMA (keydesign2021_text.txt, strany 1 až 7 textu).
+    - databáze DECODE: „over 1 116 original cipher keys originating from the 15th to the 18th
+      centuries“, 41 % přepsaných; klíč je „a mapping between the plaintext entities and their
+      corresponding codes“.
+    - „72% of the keys contain over 100 different plaintext entities, of which all contained the
+      plaintext alphabet and an additional list of word-like elements“.
+    - jazyky otevřené strany: němčina, angličtina, španělština, francouzština, maďarština, italština,
+      latina; latina skoro v polovině klíčů.
+    - „5.1.4 Empty plaintext … sometimes we find a list of codes in some structural manner without any
+      corresponding plaintext. In fact, 19% of the keys contained some empty plaintext elements“:
+      předtištěná nebo předepsaná místa kódů, ke kterým se otevřená strana nedopsala. To je jediný
+      doložený případ „strana šifry bez otevřené strany“, a je to nedopsanost, ne záměr.
+    - znaky strany šifry: 98 % klíčů má číslice, 72 % jen číslice, grafické znaky „only in few keys“
+      (soubor je hlavně 16. až 18. století).
+    Megyesi, Tudor, Láng, Lehofer, Kopal, Waldispühl, What Was Encoded in Historical Cipher Keys in
+    the Early Modern Era?, HistoCrypt 2022, PDF https://ecp.ep.liu.se/index.php/histocrypt/article/download/404/362 .
+    ČETLA SAMA úvod a oddíly 2 až 4 (megyesi2022_text.txt): DECODE má „1665 original keys“, studie
+    bere 1610 klíčů z 26 archivů v 10 zemích, 1384 z nich má nomenklaturu; otevřené položky jsou
+    jména, čísla, slova, slabiky, koncovky, fráze. O klíči, jehož otevřená strana by sama byla
+    šifrou, ani jeden z článků nemluví (to je „nenašla jsem“, ne „autoři říkají, že není“).
+
+Z9. Jim Reeds, Solved: The Ciphers in Book III of Trithemius's Steganographia, Cryptologia 22 (1998),
+    preprint https://web.archive.org/web/20050129212947id_/http://www.dtc.umn.edu/~reedsj/trit.pdf .
+    ČETLA SAMA s. 2 až 5 (reeds1998_text.txt, ř. 40–190; text je z PDF vytažený s rozbitými mezerami).
+    - Steganographia (psaná kolem 1499, tisk 1606) se tváří jako kniha o posílání zpráv pomocí
+      duchů. Clavis (tisk 1606) vysvětluje knihy I a II: „The incantations were actually encrypted
+      instructions for concealing a secret message within the cover letters.“ Čte se „every other
+      letter of every other word“: padiel aPoRsY mesarpon oMeUaS peludyn mAlPrEaXo = primus apex…
+      Návod k postupu je tedy sám napsaný tím postupem; otevřený klíč (Clavis) je zvláštní spis.
+Z10. Wikipedie (wikitext stažen a ČTEN SAMA): Steganographia, Polygraphia (book), Enochian.
+    - Polygraphia: kniha I 384 abeced po 24 slovech, kniha III 132 abeced smyšlených slov, kniha IV
+      120 abeced (čte se druhé písmeno), kniha V tabulky, kniha VI staré abecedy.
+    - Enochian (Dee, 1583): jazyk „recorded primarily in Latin script“, slova andělským písmem jen
+      místy; abeceda 21 znaků má u Deea jména a anglické protějšky. Protipříklad to není.
+Z11. Bayerische Staatsbibliothek, Cod. icon. 242 (Johannes de Fontana, Bellicorum instrumentorum liber
+    cum figuris; manifest IIIF https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00013084/manifest ,
+    v něm navDate 1420). Skeny stažené a VIDĚNÉ SAMA (stazene/bsb_*/):
+    - f. 49r (obraz 102): válec ze šesti kol, na každém latinská abeceda po pořádku (sloupce a b c d e,
+      x y z a b, l m n o p, r s t u x, f g h i k, n o p q r); na listu žádný text.
+      Výřez obrazky/fontana_bsb_cod_icon_242_f49r_valec.png.
+    - f. 70r (obraz 144): nadpis latinsky otevřeně „Apparentia nocturna ad terrorem videntium“, pod
+      ním tři řádky šifrou (kroužky a čárky). Výřez obrazky/…f70r_nadpis_a_sifra.png.
+    - f. 48v (obraz 101): nadpis otevřeně „Fistularium aquaticum sonorosum“, za ním pět řádků šifrou;
+      uvnitř kresby popisek „aqua“ latinsky otevřeně. Výřez obrazky/…f48v_nadpis_sifra_aqua.png.
+    - f. 49v (obraz 103): šest řádků latinsky otevřeně („Luminarium nocturnum quo nemo …“), pod nimi
+      značka A a šest řádků šifrou.
+    - f. 44r: zámky a koule, bez písma (hledala jsem válec, je na 49r).
+    Pařížský rukopis Secreta (BnF NAL 635) jsem neviděla: Gallica vrací ochranu proti robotům.
+Z12. Sken f57v z repozitáře (data/scans/f57v.jpg), VIDĚLA SAMA zmenšený celek a výřez
+    vyrezy/f57v_znacka_vpravo_dole.png: mimo kolo stojí na listu jen `dairal` vlevo nahoře a jedna
+    značka vpravo dole, psaná širším perem a bledším inkoustem (o ní docs/reserse/f57v_literatura.md:
+    Pelling „ij“, Zandbergen „17th“, Worley znak pro odstavec). Latinský popisek kola to není.
+
+==========================================================================================
+ČÁST 2: LOGIKA. CO JSEM SI VYPSALA Z KOLA
+==========================================================================================
+Skript wheel_listed.py, výpis wheel_listed_run.txt (puštěno z data/; výpis k dívání, žádná nula,
+žádná kontrola, nic z toho není nález proti náhodě). Čísla opsaná z výpisu:
+- prstenec 1: 51 položek (30 slov, 19 samostatných znaků, 2 značky o dvou znacích)
+- prstenec 2: 68 položek (52 samostatných znaků, 16 číslovaných); čtvrtiny se liší jen na 9. místě
+  (f, f, p, p); různých znaků v řadě 17
+- prstenec 3: 31 položek (18 slov, 10 samostatných znaků, 2 značky o dvou znacích, 1 číslovaný)
+- prstenec 4: 35 položek (7 slov, 26 samostatných znaků, 2 číslované)
+  dohromady 185 položek, 55 slov; různých slov na kole i se středem a `dairal` 60 (sedí se stránkou).
+- znaky řady stojící samostatně jinde:
+  prstenec 1 (19 samostatných): o 4, l 2, d 2, r 2, v 2, k 1, m 1, f 1, y 1; mimo řadu a, s, sh
+  prstenec 3 (11): o 2, l 1, d 1, v 1, x 1, k 1, y 1, 172 1; mimo řadu s, sh
+  prstenec 4 (28): o 2, l 5, d 2, r 3, v 1, x 2, k 1, m 1, f 1, t 1, 170 1, 171 1, y 3, c 1;
+                   nikdy 169 a 172; mimo řadu s (třikrát)
+  Pozor: háčky, které přepis čte r nebo s, jsou ve čtvrtém prstenci jeden tvar (stránka, I79), takže
+  „s není v řadě“ stojí na čtení přepisu.
+- skupiny značek se slovem za sebou: prstenec 1 jich má 11, prstenec 3 má 10 (poslední `v` už slovo
+  za sebou nemá). Slovo, které první značkou začíná a jednou ze značek končí: `o d` `okeeod` a
+  `l o` `lkeeol`. (Výpis hlásí „končí jednou ze značek“ ještě u `vs ar` `okees` a `d o l` `shkeal`:
+  `okees` končí na `s`, `shkeal` na `l`.)
+- dvojice značek jako dvě místa řady, krok od prvního ke druhému (mod 17): `o d` 2 (v obou
+  prstencích), `l m` 6, `o k` 6, `f o` 9, `y f` 11, `l o` 16, `v r` 2 nebo 7 nebo 11 nebo 16,
+  `v o` 8 nebo 13; `s y` (dvakrát) a `a r` krok nemají, `s` a `a` v řadě nejsou. Jeden krok pro
+  všechny to není.
+- slova kola o jeden znak vedle: 20 dvojic z 60 různých slov: aiin/daiin, aiin/saiin, ar/dar,
+  ar/sar, daiin/daiir, daiin/saiin, daiir/dar, dal/dar, dal/ddal, dar/daro, dar/sar, dkedar/kedar,
+  okal/otal, okeely/okeey, okees/okeey, okeey/okey, okey/otey, otey/oty, oty/yty, sher/shes.
+  Liší se v tom, co se v knize střídá: `k`/`t` (2), jedno `e` navíc (2), `d`/`s` vpředu (2), znak
+  navíc vpředu (6), `l`/`r`, `n`/`r`, `s`/`y`, `r`/`s`, `o`/`y`. Inventář; kolik by jich dalo 60
+  jiných slov knihy, jsem neměřila a měřit neměla.
+
+DRUHY POMŮCKY: CO BY MUSELO BÝT VIDĚT A JESTLI TO TAM JE
+(u každého doložený vzor z části 1)
+
+0. Klíč s otevřenou stranou psanou otevřeně (Lavinde 1379, Tranchedinův kodex kolem 1450, Portova
+   volvela, Fontanův válec, kotouč kurie se jmény).
+   Muselo by být vidět: aspoň jedna řada položek v písmu, kterým se šifrovaný text nepíše (latinka,
+   číslice), spárovaná se znaky.
+   Na kole: 185 položek prstenců, osm nápisů středu a `dairal` jsou všechny psané znaky textu nebo
+   znaky, které přepis vede číslem. Latinské písmeno ani číslice žádná.
+   → VYLOUČENO, a je to jediný druh, který samo pozorování „žádná latinka“ vylučuje.
+
+1. Obě strany převodu v témž písmu (Mantova 1401: abeceda a pod ní táž abeceda pozpátku; Alberti:
+   velká a malá latinka; kotouč kurie: malá abeceda proti malé, pod číslem 4 je a = c).
+   Muselo by být vidět: tatáž zásoba znaků dvakrát, políčko proti políčku (stejný počet políček),
+   jedna řada v ustáleném pořadí; nebo jedna řada a způsob, jak ji postavit proti její kopii.
+   Na kole: řada sedmnácti má ustálené pořadí a stojí čtyřikrát (68 políček). Druhá řada téže zásoby
+   proti ní nestojí: čtvrtý prstenec má 35 položek, znaky řady v něm stojí nestejně často (`l` 5,
+   `r` 3, `y` 3, 169 a 172 nikdy) a třikrát `s`, které řada nemá; první má 51 položek, třetí 31.
+   Ze stránky: z 68 loukotí padne ve čtvrtém prstenci na samostatný znak 24 a na tentýž znak 3.
+   Dvojice značek čtené jako „znak pod znakem v jednom nastavení“ dávají kroky 2, 2, 6, 6, 9, 11, 16.
+   → NEVYLOUČENO latinkou, ale to, co by vidět být muselo, na kole není. Zbývá jen „řada proti
+   vlastní kopii“ (dvě kola na sobě), a k tomu kresba nic neříká.
+
+2. Otevřená strana daná jen pořadím míst (Argentiho cifra a mente: heslo a zbytek abecedy po
+   pořádku, klíč se nezapisuje; Mantova 1401: otevřená řada se pozná jen tím, že je po pořádku;
+   stupnice 2 až 9 na kotouči kurie).
+   Muselo by být vidět: řada s pevným pořadím, která má tolik míst, kolik má řada, kterou uživatel
+   umí zpaměti, a bez opakování uvnitř.
+   Na kole: pevné pořadí ano, čtyřikrát stejně. Délka 17 na abecedu nesedí: otevřená abeceda má
+   v klíčích, které jsem viděla, 20 písmen (Lavinde 1379, Porta) až 23 (Milán), Alberti 20 a čtyři
+   čísla. Pět ze sedmnácti míst jsou znaky, kterými kniha nepíše. Slova prstenců 1 a 3 jako seznam
+   „kolikáté slovo, tolikáté písmeno“ nejsou čistý seznam: `okal okal` stojí hned za sebou, `daiin`
+   je ve třetím dvakrát, `otey` a `dal` v obou.
+   → NEVYLOUČENO a z kola samotného nerozhodnutelné: otevřená strana by byla v hlavě. Vidět je
+   polovina toho, co by vidět být mělo (pořadí ano, délka ne).
+
+3. Pomůcka pro druhý krok, tvar na tvar (Alberti, kap. XVI: čísla vět z tabulky se píšou písmeny
+   kotouče, to mám z pracovní stránky; kotouč kurie: velké písmeno znamená jméno a s nastavením
+   jiné jméno).
+   Muselo by být vidět: obě strany jsou tvary písma textu; dvojice „co stálo, co se napíše“, které
+   se liší v téže části slova, v tom, co se v knize opravdu střídá; a víc dvojic podle jednoho
+   pravidla.
+   Na kole: dva příklady (`o d` `okeeod`, `l o` `lkeeol`) z 21 skupin značek; 20 dvojic slov o jeden
+   znak vedle, v `k`/`t`, v počtu `e`, v `d`/`s` vpředu (inventář); ze stránky čtyři čtvrtiny
+   prvního prstence s týmž slovem v jiné podobě nad 171 (`okey`, `otey`, `okeey`, `o k`; přeházené
+   prstence to dají jednou ze 300). Jedno pravidlo přes víc skupin vidět není: 13 skupin z 15
+   nesedí (stránka, I68).
+   → PŘIPOUŠTÍ, a je to jediný druh, pro který na kole něco z požadovaného je. Stojí na dvou
+   příkladech a jednom sloupci.
+
+4. Tabulka příkladů (kotouč kurie: „Exempli gratia … Il papa vuole ricuperare terra santa“ a pod
+   tím táž věta zašifrovaná pod čísly 3, 4 a 9; Fontanovo XROTA).
+   Muselo by být vidět: opakovaný tvar „nastavení, co vyšlo“; u příkladu z otevřeného textu vypsaná
+   otevřená věta.
+   Na kole: tvar „značky, slovo“ 20krát; vztah značek ke slovu u dvou. Otevřená věta žádná.
+   → Jako ukázka převodu otevřeného textu VYLOUČENO (týž důvod jako u 0). Jako ukázka kroku tvar na
+   tvar je to druh 3.
+
+5. Žádná pomůcka (kruhový text nebo diagram; kolo se znaky a jmény jako Rota runarum nebo zrcadlo
+   Floron; věštebná a kalendářní kola).
+   Muselo by být vidět: nic, co potřebuje druhou stranu; slova jako v jiných kruzích knihy.
+   Na kole: nic z toho, co jsem viděla, to nevylučuje. Proti mluví jen to, co už je na stránce:
+   řada opakovaná čtyřikrát, pět znaků, kterými kniha nepíše, a list f66r, který je používá.
+   → NEVYLOUČENO.
+
+Kruh v otázce RemoteFox, řečeno mechanicky: pomůcku, která převádí otevřený text na šifru, nejde
+napsat tou šifrou, protože k jejímu přečtení by byla potřeba ona sama. Buď má otevřenou stranu
+(druh 0, na kole není), nebo ji nahrazuje pořadí a paměť (druh 2), nebo obě strany leží uvnitř písma
+(druhy 1 a 3). Slova psaná písmem textu jsou na ní pak buď strana šifry, nebo vstup druhého kroku.
+
+==========================================================================================
+JAK DOPADLA PŘEDPOVĚĎ
+==========================================================================================
+P1 vyšla: Lavinde 1379, Tranchedinův kodex, mantovský klíč 1450, kotouč kurie: otevřená strana
+   (abeceda, slabiky, jména, nadpis se jménem protějšku) je psaná otevřeně latinsky nebo italsky.
+P2 vyšla a je silnější, než jsem čekala: klíč Mantova 1401 má pod abecedou tutéž abecedu pozpátku,
+   Lavindův klíč č. 4 nechává většinu písmen stát za sebe, kotouč kurie převádí malou abecedu na
+   malou. Co jsem nečekala: v milánském nomenklátoru jsou stranou šifry obyčejná latinská slova
+   (aut, vel, plus…).
+P3 vyšla v mezích hledání: klíč ani pomůcku psanou celou znaky šifry jsem nenašla. Nejblíž jsou
+   nedopsaná místa kódů bez otevřené strany (19 % klíčů v DECODE) a Argentiho klíč, který se
+   nezapisuje vůbec. V přepsaných klíčích databáze DECODE (studie 2021: 41 % z 1 116 klíčů) je
+   otevřená strana v sedmi běžných jazycích; studie 2022 třídí otevřené položky 1 384 klíčů
+   s nomenklaturou (z 1 610) jako jména, čísla, slova, slabiky, koncovky a fráze.
+P4 vyšla napůl: Fontanův válec nese latinku (viděla jsem na skenu BSB), Speculum podle překreslení
+   a recenze taky. Že klíč k jeho šifře v knize není, jsem neověřila; nevím to.
+P5 vyšla: Llullova tabulka a čtvrtá figura jsou latinkou a otevřené.
+P6 vyšla: pozorování „žádná latinka“ vylučuje jen druh 0 a s ním příklady z otevřeného textu.
+P7 vyšla: pro tabulku příkladů jen dva známé příklady; druhá řada proti řadě sedmnácti na kole není.
+Co jsem nepředpověděla: (a) doložený šifrovací kotouč se čtyřmi pásy, z nichž jeden nese slova
+(kurie); (b) na něm opakovaná krátká řada jako stupnice nastavení; (c) obyčejná slova jako strana
+šifry v milánském klíči; (d) kniha, která svůj návod skrývá vlastním postupem (Steganographia).
+
+MEZE
+- Čtu, co je na webu. „Nenašla jsem klíč psaný celý šifrou“ není „neexistuje“. Prošla jsem: jednu
+  edici papežských klíčů (Meister 1906, jen vybraná místa z 1,1 MB OCR), čtyři reprodukce klíčů
+  z Tranchedinova kodexu a Mantovy (z Pellingova blogu, ne z faksimile), dva souhrnné články
+  o 1610 klíčích, čtyři listy jednoho Fontanova rukopisu, čtyři články o kotoučích.
+- Kotouč kurie je o sto let mladší než pergamen rukopisu a znám ho z kresby z roku 1906, ne
+  z rukopisu. Fontana (kolem 1420 až 1430, Padova a Benátky) je dobou a krajem nejblíž.
+- Tranchedinův kodex jsem neviděla celý: že v něm není klíč bez otevřené strany, netvrdím.
+- Fontanovo Speculum v pařížském rukopisu jsem neviděla (Gallica nepustí); latinka na něm je
+  z překreslení u Lánga a z recenze, kterou mám převyprávěnou nástrojem.
+- Logická část stojí na našem čtení kola (co je slovo a co značka) a na čtení přepisu u `r` a `s`.
+  Počty v ní jsou inventář. Tři kroky měření (zasazený signál, zamíchaný text, kolo) jsem nedělala,
+  protože jsem neměřila; kde cituju „jednou ze 300“ nebo „13 z 15“, je to ze stránky, ne ode mě.
+- Všimla jsem si až ve výpisu, bez jakékoli váhy: prstenec 1 má 51 = 3 × 17 položek a prstence 1 a 3
+  mají dohromady 48 = 2 × 24 slov. Obojí závisí na tom, co čteme jako jedno slovo (do 8. 10. měl
+  první prstenec 53 položek), a položky pod políčky řady nestojí.
+
+SOUBORY (všechny v této složce)
+ skripty: fetch.py, html_text.py, pdf_text.py, pdf_images.py, crop.py, iiif_pages.py, wheel_listed.py
+ výpisy: wheel_listed_run.txt, bsb_pages_run.txt, lang2026_obrazky_run.txt, bayerl2024_obrazky_run.txt
+ texty zdrojů: lang2026_text.txt, bayerl2024_text.txt, keydesign2021_text.txt, megyesi2022_text.txt,
+   reeds1998_text.txt, neal_fontana_text.txt, pelling2008_text.txt, pelling2016_text.txt,
+   ninja3439_text.txt, liu389_text.txt (Bonavoglia, nečteno), stazene/meister1906/meister1906_djvu.txt
+ obrázky k ukázání: obrazky/ ; pracovní výřezy: vyrezy/ ; stažené soubory: stazene/<jméno>/

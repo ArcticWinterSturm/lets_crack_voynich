@@ -1,0 +1,277 @@
+# The rings as they run, quarter by quarter
+
+a word the book does not have is marked *, a word that stands elsewhere five times at most +, marks stand in brackets
+
+  ring 1, quarter 1: [v] saly+ soeos* [vs] [ar] okees [o] [d] soefchees* [l] [m] sos+ okey defo* [f] [o]
+  ring 1, quarter 2: rkedam* [sh] ofol* sar ddal* yty [s] [y] daiir otey dshdy+
+  ring 1, quarter 3: dkals* oty pchchy* [a] [r] opaiin dal karody+ [v] [r] okeey daram
+  ring 1, quarter 4: qokar okal okal [d] [o] [l] shkeal* dydas* [o] [k] sher* saiin
+  ring 3, quarter 1: daiin otey ofchey+ shes [o] [d] okeeod* [l] [o] lkeeol+
+  ring 3, quarter 2: dkedar* [yf] aros* [s] [y] chedaiin [k]
+  ring 3, quarter 3: eeety* [x] deeodal* [vo] tchor [sh] kedar+
+  ring 3, quarter 4: dal [172] daiin aiin otal daro* [v]
+  ring 4, quarter 1: [v] [l] [r] [m] aiin [d] [170] [c] [f] [s] [y] [l]
+  ring 4, quarter 2: [k] [x] [l] [r] [171] ar [o] [r] [y] [t] [l]
+  ring 4, quarter 3: [s] [d] [y] dar teodar+ otodal+
+  ring 4, quarter 4: [o] sheky oteeody [x] [s] [l]
+  centre and outside: otodaram* oparairdly* olkeedal+ otardaly* aralarar* okeely* ocfhor* okear arkaldy* dairal+
+
+# Labelling: written, as is: the book does not have it
+
+  own words: 1 11 of 30, 3 6 of 18, 4 0 of 7, centre 7 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 4 of 14, quarter 2: 5 of 12, quarter 3: 4 of 15, quarter 4: 4 of 14
+  rings 1 and 3: right behind marks 9 of 21 words are own, elsewhere 8 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                13.73         4.63            99.1%               0.9%
+  by quarter (unevenness)               0.82         3.25            13.2%              88.7%
+  changes, all neighbours              22.00        22.88            51.2%              72.8%
+  changes, words side by side          11.00        12.94            27.8%              83.9%
+  changes, words across marks          11.00        10.00            74.9%              40.9%
+  own right behind marks                9.00         7.38            90.2%              25.0%
+  own behind two marks and more         6.00         4.96            84.0%              35.5%
+  own right before marks               12.00         7.40            99.9%               0.6%
+  own over own on one ray (3, 1)        2.00         1.11            93.8%              30.4%
+
+# Labelling: written, merged: the book does not have it
+
+  own words: 1 8 of 30, 3 5 of 18, 4 0 of 7, centre 7 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 3 of 14, quarter 2: 4 of 12, quarter 3: 3 of 15, quarter 4: 3 of 14
+  rings 1 and 3: right behind marks 6 of 21 words are own, elsewhere 7 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                14.64         4.51            99.4%               0.6%
+  by quarter (unevenness)               0.77         3.21            15.0%              87.3%
+  changes, all neighbours              18.00        19.74            38.6%              84.9%
+  changes, words side by side           8.00        11.09            12.2%              94.5%
+  changes, words across marks          10.00         8.76            80.2%              36.1%
+  own right behind marks                6.00         5.73            70.1%              55.7%
+  own behind two marks and more         4.00         3.79            70.2%              57.2%
+  own right before marks               10.00         5.67           100.0%               0.5%
+  own over own on one ray (3, 1)        2.00         0.67            98.6%              12.0%
+
+# Labelling: clean, as is: the book does not have it
+
+  own words: 1 11 of 30, 3 6 of 18, 4 0 of 7, centre 7 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 4 of 14, quarter 2: 5 of 12, quarter 3: 4 of 15, quarter 4: 4 of 14
+  rings 1 and 3: right behind marks 9 of 21 words are own, elsewhere 8 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                13.73         4.54            98.9%               1.1%
+  by quarter (unevenness)               0.82         3.09            14.5%              87.4%
+  changes, all neighbours              22.00        22.89            50.6%              72.6%
+  changes, words side by side          11.00        12.89            29.0%              83.9%
+  changes, words across marks          11.00         9.97            75.9%              39.7%
+  own right behind marks                9.00         7.33            89.8%              24.2%
+  own behind two marks and more         6.00         5.01            83.3%              37.0%
+  own right before marks               12.00         7.38            99.8%               0.5%
+  own over own on one ray (3, 1)        2.00         1.09            94.2%              29.5%
+
+# Labelling: clean, merged: the book does not have it
+
+  own words: 1 8 of 30, 3 5 of 18, 4 0 of 7, centre 7 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 3 of 14, quarter 2: 4 of 12, quarter 3: 3 of 15, quarter 4: 3 of 14
+  rings 1 and 3: right behind marks 6 of 21 words are own, elsewhere 7 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                14.64         4.55            99.5%               0.6%
+  by quarter (unevenness)               0.77         3.28            14.8%              87.8%
+  changes, all neighbours              18.00        19.82            37.1%              85.9%
+  changes, words side by side           8.00        11.09            13.0%              94.0%
+  changes, words across marks          10.00         8.71            80.9%              34.6%
+  own right behind marks                6.00         5.69            70.6%              55.3%
+  own behind two marks and more         4.00         3.77            69.9%              56.3%
+  own right before marks               10.00         5.70           100.0%               0.5%
+  own over own on one ray (3, 1)        2.00         0.66            99.1%              12.4%
+
+# Labelling: careful, as is: the book does not have it
+
+  own words: 1 10 of 30, 3 4 of 18, 4 0 of 7, centre 4 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 4 of 14, quarter 2: 4 of 12, quarter 3: 4 of 15, quarter 4: 2 of 14
+  rings 1 and 3: right behind marks 8 of 21 words are own, elsewhere 6 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 7.08         4.52            82.6%              17.6%
+  by quarter (unevenness)               1.49         3.18            30.4%              72.5%
+  changes, all neighbours              22.00        20.39            82.5%              42.1%
+  changes, words side by side          11.00        11.69            47.2%              69.1%
+  changes, words across marks          11.00         8.69            91.4%              18.1%
+  own right behind marks                8.00         5.86            95.9%              14.6%
+  own behind two marks and more         5.00         4.14            83.0%              39.1%
+  own right before marks                9.00         5.91            99.0%               4.4%
+  own over own on one ray (3, 1)        1.00         0.67            87.2%              53.3%
+
+# Labelling: careful, merged: the book does not have it
+
+  own words: 1 7 of 30, 3 3 of 18, 4 0 of 7, centre 4 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 3 of 14, quarter 2: 3 of 12, quarter 3: 3 of 15, quarter 4: 1 of 14
+  rings 1 and 3: right behind marks 5 of 21 words are own, elsewhere 5 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 6.55         4.51            79.3%              21.1%
+  by quarter (unevenness)               1.89         3.31            35.4%              68.3%
+  changes, all neighbours              16.00        16.41            58.3%              76.1%
+  changes, words side by side           8.00         9.36            34.2%              81.1%
+  changes, words across marks           8.00         6.96            80.0%              38.4%
+  own right behind marks                5.00         4.28            81.3%              43.8%
+  own behind two marks and more         3.00         2.92            67.9%              61.0%
+  own right before marks                7.00         4.27            99.3%               4.6%
+  own over own on one ray (3, 1)        1.00         0.37            96.2%              33.1%
+
+# Labelling: loose, as is: the book does not have it
+
+  own words: 1 5 of 30, 3 1 of 18, 4 0 of 7, centre 5 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 1 of 14, quarter 2: 1 of 12, quarter 3: 2 of 15, quarter 4: 2 of 14
+  rings 1 and 3: right behind marks 5 of 21 words are own, elsewhere 1 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                11.98         4.33            98.9%               1.2%
+  by quarter (unevenness)               0.55         3.63            11.2%             100.0%
+  changes, all neighbours              12.00        10.64           100.0%              45.9%
+  changes, words side by side           4.00         6.34            13.3%              95.9%
+  changes, words across marks           8.00         4.30            99.9%               1.0%
+  own right behind marks                5.00         2.40            99.7%               2.9%
+  own behind two marks and more         4.00         1.73            99.5%               5.4%
+  own right before marks                3.00         2.41            84.5%              46.7%
+  own over own on one ray (3, 1)        0.00         0.08            91.6%             100.0%
+
+# Labelling: loose, merged: the book does not have it
+
+  own words: 1 3 of 30, 3 1 of 18, 4 0 of 7, centre 5 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 1 of 14, quarter 2: 1 of 12, quarter 3: 1 of 15, quarter 4: 1 of 14
+  rings 1 and 3: right behind marks 4 of 21 words are own, elsewhere 0 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                12.69         4.35            98.5%               1.5%
+  by quarter (unevenness)               0.03         3.86             9.8%             100.0%
+  changes, all neighbours               8.00         7.59           100.0%              80.3%
+  changes, words side by side           1.00         4.43             1.0%              99.9%
+  changes, words across marks           7.00         3.16           100.0%               0.1%
+  own right behind marks                4.00         1.63           100.0%               1.9%
+  own behind two marks and more         3.00         1.17            99.5%               7.4%
+  own right before marks                3.00         1.63            98.0%              17.9%
+  own over own on one ray (3, 1)        0.00         0.05            95.4%             100.0%
+
+# Labelling: standing, as is: the book does not have it
+
+  own words: 1 8 of 30, 3 4 of 18, 4 0 of 7, centre 2 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 4 of 14, quarter 2: 3 of 12, quarter 3: 3 of 15, quarter 4: 2 of 14
+  rings 1 and 3: right behind marks 8 of 21 words are own, elsewhere 4 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 4.33         4.46            55.4%              45.8%
+  by quarter (unevenness)               0.96         3.29            19.4%              84.5%
+  changes, all neighbours              18.00        18.76            52.3%              76.9%
+  changes, words side by side           7.00        10.64             8.0%              96.7%
+  changes, words across marks          11.00         8.09            95.5%              11.2%
+  own right behind marks                8.00         5.17            98.6%               6.2%
+  own behind two marks and more         5.00         3.49            92.6%              23.2%
+  own right before marks                9.00         5.14            99.9%               1.1%
+  own over own on one ray (3, 1)        0.00         0.54            54.5%             100.0%
+
+# Labelling: standing, merged: the book does not have it
+
+  own words: 1 5 of 30, 3 3 of 18, 4 0 of 7, centre 2 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 3 of 14, quarter 2: 2 of 12, quarter 3: 2 of 15, quarter 4: 1 of 14
+  rings 1 and 3: right behind marks 5 of 21 words are own, elsewhere 3 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 3.02         4.36            35.3%              67.0%
+  by quarter (unevenness)               1.27         3.53            27.1%              79.0%
+  changes, all neighbours              12.00        13.92            28.0%              94.1%
+  changes, words side by side           4.00         7.82             3.4%              99.3%
+  changes, words across marks           8.00         6.07            92.2%              21.1%
+  own right behind marks                5.00         3.48            94.7%              20.9%
+  own behind two marks and more         3.00         2.32            83.2%              42.9%
+  own right before marks                7.00         3.50           100.0%               1.0%
+  own over own on one ray (3, 1)        0.00         0.24            77.3%             100.0%
+
+# Labelling: bucket, as is: the book does not have it
+
+  own words: 1 10 of 30, 3 5 of 18, 4 0 of 7, centre 2 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 4 of 14, quarter 2: 4 of 12, quarter 3: 4 of 15, quarter 4: 3 of 14
+  rings 1 and 3: right behind marks 8 of 21 words are own, elsewhere 7 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 5.71         4.53            73.8%              26.7%
+  by quarter (unevenness)               0.48         3.15             7.3%              97.5%
+  changes, all neighbours              24.00        21.47            89.1%              30.5%
+  changes, words side by side          12.00        12.10            56.9%              59.5%
+  changes, words across marks          12.00         9.25            94.2%              14.1%
+  own right behind marks                8.00         6.48            90.9%              26.1%
+  own behind two marks and more         5.00         4.40            77.5%              45.8%
+  own right before marks               10.00         6.37            99.7%               2.3%
+  own over own on one ray (3, 1)        1.00         0.82            82.0%              61.0%
+
+# Labelling: bucket, merged: the book does not have it
+
+  own words: 1 7 of 30, 3 4 of 18, 4 0 of 7, centre 2 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 3 of 14, quarter 2: 3 of 12, quarter 3: 3 of 15, quarter 4: 2 of 14
+  rings 1 and 3: right behind marks 5 of 21 words are own, elsewhere 6 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 3.85         4.43            47.1%              54.0%
+  by quarter (unevenness)               0.50         3.28             9.1%              96.8%
+  changes, all neighbours              18.00        17.74            69.1%              64.0%
+  changes, words side by side           9.00         9.95            42.1%              75.3%
+  changes, words across marks           9.00         7.67            82.5%              33.0%
+  own right behind marks                5.00         4.84            67.2%              59.1%
+  own behind two marks and more         3.00         3.23            59.8%              69.7%
+  own right before marks                8.00         4.78            99.5%               2.9%
+  own over own on one ray (3, 1)        1.00         0.48            93.7%              41.0%
+
+# Labelling: written, as is: elsewhere five times at most
+
+  own words: 1 15 of 30, 3 9 of 18, 4 2 of 7, centre 8 of 9, outside 1 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 8 of 14, quarter 2: 6 of 12, quarter 3: 8 of 15, quarter 4: 4 of 14
+  rings 1 and 3: right behind marks 13 of 21 words are own, elsewhere 11 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 8.53         4.61            92.0%               8.1%
+  by quarter (unevenness)               2.85         3.17            54.6%              46.6%
+  changes, all neighbours              26.00        25.04            71.8%              50.3%
+  changes, words side by side          14.00        14.09            56.3%              59.1%
+  changes, words across marks          12.00        11.04            73.0%              42.3%
+  own right behind marks               13.00        10.48            96.3%              12.1%
+  own behind two marks and more         8.00         7.00            82.8%              37.6%
+  own right before marks               13.00        10.50            96.0%              12.0%
+  own over own on one ray (3, 1)        2.00         2.27            59.3%              73.9%
+
+# Labelling: not one word of the pattern
+
+  own words: 1 10 of 30, 3 8 of 18, 4 3 of 7, centre 6 of 9, outside 1 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 4 of 14, quarter 2: 5 of 12, quarter 3: 9 of 15, quarter 4: 3 of 14
+  rings 1 and 3: right behind marks 8 of 21 words are own, elsewhere 10 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 4.92         4.54            66.3%              33.8%
+  by quarter (unevenness)               5.35         3.24            81.4%              19.0%
+  changes, all neighbours              24.00        23.27            70.6%              53.7%
+  changes, words side by side          13.00        12.94            59.1%              57.3%
+  changes, words across marks          11.00        10.28            70.5%              45.6%
+  own right behind marks                8.00         8.08            59.9%              63.8%
+  own behind two marks and more         5.00         5.25            57.1%              68.4%
+  own right before marks               13.00         8.10           100.0%               0.3%
+  own over own on one ray (3, 1)        3.00         1.32            98.3%              11.2%
+
+# Labelling: rung D: neither of the pattern nor a chain of units of the book
+
+  own words: 1 5 of 30, 3 3 of 18, 4 0 of 7, centre 0 of 9, outside 0 of 1
+  by quarter (rings 1, 3, 4): quarter 1: 3 of 14, quarter 2: 1 of 12, quarter 3: 4 of 15, quarter 4: 0 of 14
+  rings 1 and 3: right behind marks 5 of 21 words are own, elsewhere 3 of 27
+  measure                              wheel  dealt, mean  as low or lower  as high or higher
+  by place (unevenness)                 5.24         4.30            68.5%              33.9%
+  by quarter (unevenness)               6.79         3.56            86.0%              14.8%
+  changes, all neighbours              12.00        13.95            27.5%              94.8%
+  changes, words side by side           4.00         7.77             3.5%              99.1%
+  changes, words across marks           8.00         6.09            91.7%              20.8%
+  own right behind marks                5.00         3.51            94.4%              21.7%
+  own behind two marks and more         2.00         2.34            56.8%              75.4%
+  own right before marks                7.00         3.50           100.0%               0.7%
+  own over own on one ray (3, 1)        0.00         0.25            77.3%             100.0%
+
+# What rings of this size can tell apart
+
+own words in rings 1 and 3 as on the wheel (11 of 30 and 6 of 18); how often the planted layout is flagged at one case in twenty on its side
+  own words never side by side, 0% of them moved at random       changes, all neighbours            flagged 100.0%   (planted mean 34.00, dealt mean 22.89)
+  own words in one block, 0% of them moved at random             changes, all neighbours            flagged 100.0%   (planted mean 4.00, dealt mean 22.89)
+  own words never side by side, 30% of them moved at random      changes, all neighbours            flagged 24.9%   (planted mean 26.72, dealt mean 22.89)
+  own words in one block, 30% of them moved at random            changes, all neighbours            flagged 52.7%   (planted mean 16.69, dealt mean 22.89)
+  own words never side by side, 50% of them moved at random      changes, all neighbours            flagged  6.5%   (planted mean 23.92, dealt mean 22.89)
+  own words in one block, 50% of them moved at random            changes, all neighbours            flagged 16.6%   (planted mean 20.59, dealt mean 22.89)
+  own words drawn behind marks, odds inf                         own right behind marks             flagged 100.0%   (planted mean 17.00, dealt mean 7.39)
+  own words drawn to one quarter, odds inf                       by quarter (unevenness)            flagged 100.0%   (planted mean 29.61, dealt mean 3.11)
+  own words of ring 3 drawn under own words of ring 1, odds inf  own over own on one ray (3, 1)     flagged 44.6%   (planted mean 3.32, dealt mean 1.11)
+  own words drawn behind marks, odds 6                           own right behind marks             flagged 95.3%   (planted mean 12.85, dealt mean 7.39)
+  own words drawn to one quarter, odds 6                         by quarter (unevenness)            flagged 83.2%   (planted mean 13.59, dealt mean 3.11)
+  own words of ring 3 drawn under own words of ring 1, odds 6    own over own on one ray (3, 1)     flagged 17.3%   (planted mean 2.52, dealt mean 1.11)
+  own words drawn behind marks, odds 3                           own right behind marks             flagged 65.1%   (planted mean 11.02, dealt mean 7.39)
+  own words drawn to one quarter, odds 3                         by quarter (unevenness)            flagged 37.3%   (planted mean 7.29, dealt mean 3.11)
+  own words of ring 3 drawn under own words of ring 1, odds 3    own over own on one ray (3, 1)     flagged  7.6%   (planted mean 2.01, dealt mean 1.11)
+  fresh deals flagged on the high side: by place (unevenness) 6.3%, by quarter (unevenness) 5.6%, changes, all neighbours 2.9%, changes, words side by side 2.9%, changes, words across marks 2.4%, own right behind marks 2.4%, own behind two marks and more 1.3%, own right before marks 3.2%, own over own on one ray (3, 1) 0.4%

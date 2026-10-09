@@ -1,0 +1,667 @@
+# Form written, free variants as they are
+
+  the whole wheel: 65 units, 24 of 60 different stand nowhere else (40.0%)
+    paragraphs             stretch way:  536 windows, median 14.8%, lowest 2.0%, highest 41.5%; as high as the wheel or higher 1 of 536 (0.2%)
+                           page way:     439 windows, median 14.8%, lowest 0.0%, highest 37.1%; as high as the wheel or higher 0 of 439 (0.0%)
+    paragraphs of hand 1   stretch way:  161 windows, median 17.5%, lowest 4.1%, highest 38.7%; as high as the wheel or higher 0 of 161 (0.0%)
+                           page way:     115 windows, median 17.0%, lowest 2.3%, highest 35.7%; as high as the wheel or higher 0 of 115 (0.0%)
+    labels                 stretch way:   17 windows, median 40.0%, lowest 20.3%, highest 52.5%; as high as the wheel or higher 9 of 17 (52.9%)
+                           page way:       2 windows, median 41.2%, lowest 36.5%, highest 45.9%; as high as the wheel or higher 1 of 2 (50.0%)
+    circles and rays       stretch way:   38 windows, median 23.5%, lowest 10.3%, highest 39.0%; as high as the wheel or higher 0 of 38 (0.0%)
+                           page way:      28 windows, median 24.3%, lowest 11.1%, highest 35.6%; as high as the wheel or higher 0 of 28 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (29.0%): 5 of 28
+
+  rings 1, 3 and 4: 55 units, 17 of 50 different stand nowhere else (34.0%)
+    paragraphs             stretch way:  633 windows, median 14.6%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 4 of 633 (0.6%)
+                           page way:     529 windows, median 14.3%, lowest 0.0%, highest 47.3%; as high as the wheel or higher 4 of 529 (0.8%)
+    paragraphs of hand 1   stretch way:  190 windows, median 17.0%, lowest 2.3%, highest 45.5%; as high as the wheel or higher 3 of 190 (1.6%)
+                           page way:     136 windows, median 17.2%, lowest 2.6%, highest 47.3%; as high as the wheel or higher 4 of 136 (2.9%)
+    labels                 stretch way:   21 windows, median 38.5%, lowest 18.0%, highest 58.5%; as high as the wheel or higher 14 of 21 (66.7%)
+                           page way:       3 windows, median 37.7%, lowest 37.7%, highest 41.5%; as high as the wheel or higher 3 of 3 (100.0%)
+    circles and rays       stretch way:   45 windows, median 24.0%, lowest 9.1%, highest 40.4%; as high as the wheel or higher 4 of 45 (8.9%)
+                           page way:      36 windows, median 25.5%, lowest 12.5%, highest 38.0%; as high as the wheel or higher 4 of 36 (11.1%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (30.6%): 5 of 36
+
+  rings 1 and 3: 48 units, 17 of 44 different stand nowhere else (38.6%)
+    paragraphs             stretch way:  726 windows, median 14.6%, lowest 0.0%, highest 41.7%; as high as the wheel or higher 2 of 726 (0.3%)
+                           page way:     622 windows, median 14.3%, lowest 0.0%, highest 45.8%; as high as the wheel or higher 1 of 622 (0.2%)
+    paragraphs of hand 1   stretch way:  218 windows, median 16.7%, lowest 0.0%, highest 52.1%; as high as the wheel or higher 2 of 218 (0.9%)
+                           page way:     158 windows, median 16.7%, lowest 2.6%, highest 45.8%; as high as the wheel or higher 1 of 158 (0.6%)
+    labels                 stretch way:   24 windows, median 39.1%, lowest 7.5%, highest 56.5%; as high as the wheel or higher 13 of 24 (54.2%)
+                           page way:       5 windows, median 36.2%, lowest 23.3%, highest 52.2%; as high as the wheel or higher 2 of 5 (40.0%)
+    circles and rays       stretch way:   52 windows, median 22.8%, lowest 9.8%, highest 41.3%; as high as the wheel or higher 2 of 52 (3.8%)
+                           page way:      40 windows, median 22.4%, lowest 9.5%, highest 35.7%; as high as the wheel or higher 0 of 40 (0.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (34.1%): 3 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of labels (52.2%): 0 of 40
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (31.2%): 3 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (31.2%): 6 of 40
+
+  centre and the word outside: 10 units, 7 of 10 different stand nowhere else (70.0%)
+    paragraphs             stretch way: 3486 windows, median 10.0%, lowest 0.0%, highest 77.8%; as high as the wheel or higher 2 of 3486 (0.1%)
+                           page way:    3385 windows, median 10.0%, lowest 0.0%, highest 77.8%; as high as the wheel or higher 3 of 3385 (0.1%)
+    paragraphs of hand 1   stretch way: 1048 windows, median 11.1%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 2 of 1048 (0.2%)
+                           page way:     990 windows, median 11.1%, lowest 0.0%, highest 77.8%; as high as the wheel or higher 3 of 990 (0.3%)
+    labels                 stretch way:  115 windows, median 40.0%, lowest 0.0%, highest 100.0%; as high as the wheel or higher 6 of 115 (5.2%)
+                           page way:      93 windows, median 30.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 3 of 93 (3.2%)
+    circles and rays       stretch way:  251 windows, median 20.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 251 (0.0%)
+                           page way:     239 windows, median 20.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 1 of 239 (0.4%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (50.0%): 10 of 93
+    known answer, page way: windows of circles and rays above the top twentieth of labels (60.0%): 1 of 239
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (40.0%): 26 of 93
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (40.0%): 15 of 239
+
+# The pages with text in circles and along rays, windows of 55 units, own share outside the page
+
+  page    hand  picture   units of the kind  windows   own shares
+  f67r1   4     A                       126        2   30.0% 24.0%
+  f67v1   4     A                        57        1   23.6%
+  f68r3   4     A                        88        1   32.1%
+  f68v3   4     C                       110        2   25.5% 28.8%
+  f68v2   4     A                        58        1   38.0%
+  f68v1   4     A                        96        1   19.1%
+  f69r    4     C                        75        1   17.8%
+  f69v    4     C                       136        2   16.7% 15.6%
+  f70r1   4     C                       111        2   18.9% 23.4%
+  f70r2   4     C                       145        2   25.5% 22.2%
+  f70v2   4     Z                        93        1   18.9%
+  f70v1   4     Z                        60        1   26.9%
+  f71r    4     Z                        73        1   28.9%
+  f71v    4     Z                        77        1   27.5%
+  f72r1   4     Z                        81        1   12.5%
+  f72r2   4     Z                        81        1   13.3%
+  f72r3   4     Z                       121        2   19.6% 26.9%
+  f72v3   4     Z                        81        1   34.6%
+  f72v2   4     Z                        75        1   21.2%
+  f72v1   4     Z                        72        1   34.0%
+  f73r    4     Z                        65        1   35.4%
+  f73v    4     Z                        68        1   25.5%
+  fRos    4     C                       341        6   26.2% 24.0% 25.5% 16.0% 26.1% 13.6%
+  f86v4   2     C                       139        2   25.5% 25.5%
+
+  pages 24; mean own share of a page: median 24.7%, lowest 12.5%, highest 38.0%
+
+# Control: the units of a kind dealt anew among its places (windows of 55 units, 200 deals)
+
+  paragraphs         as it stands: page way 14.3%, stretch way 14.6%; dealt anew: page way 14.0%, stretch way 13.9%
+  labels             as it stands: page way 37.7%, stretch way 38.5%; dealt anew: page way 37.9%, stretch way 37.3%
+  circles and rays   as it stands: page way 25.5%, stretch way 24.0%; dealt anew: page way 23.0%, stretch way 23.0%
+
+# The centre and the word outside against units of the book of the same lengths
+
+  words: otodaram oparairdly olkeedal otardaly aralarar okeely ocfhor okear arkaldy dairal; lengths in glyphs 8 10 8 8 8 6 4 5 7 6 (mean 7.0); 7 of 10 stand nowhere else
+  paragraphs             mean length of a unit 4.33; draws of the same lengths: median 50%, 2.5 % 30%, 97.5 % 70%; as high as the centre or higher 11.3%
+                         share of the units that stand on no other page, by length: 3: 3% of 6499, 4: 7% of 8797, 5: 15% of 7401, 6: 23% of 5318, 7: 42% of 2040, 8: 74% of 537, 9: 95% of 148, 10: 92% of 39
+  paragraphs of hand 1   mean length of a unit 3.98; draws of the same lengths: median 60%, 2.5 % 40%, 97.5 % 80%; as high as the centre or higher 35.2%
+                         share of the units that stand on no other page, by length: 3: 3% of 2454, 4: 9% of 2919, 5: 23% of 1884, 6: 38% of 1098, 7: 65% of 390, 8: 84% of 107, 9: 96% of 28, 10: 100% of 7
+  labels                 mean length of a unit 4.90; draws of the same lengths: median 70%, 2.5 % 40%, 97.5 % 90%; as high as the centre or higher 50.3%
+                         share of the units that stand on no other page, by length: 3: 10% of 109, 4: 13% of 195, 5: 28% of 288, 6: 55% of 225, 7: 79% of 141, 8: 82% of 50, 9: 94% of 16, 10: 100% of 8
+  circles and rays       mean length of a unit 4.51; draws of the same lengths: median 60%, 2.5 % 30%, 97.5 % 80%; as high as the centre or higher 26.0%
+                         share of the units that stand on no other page, by length: 3: 5% of 379, 4: 10% of 527, 5: 20% of 543, 6: 36% of 387, 7: 57% of 198, 8: 77% of 100, 9: 94% of 18, 10: 100% of 12
+
+# Rings 1 and 3 as the transliteration reads them (loci 2 and 4 of f57v in the corpus table)
+
+  units of two glyphs and more: 53 units, 19 of 48 different stand nowhere else (39.6%): aros daro ddal deeodal defo dkals dkedar eeety ofol okeeod pchchy rkedam sher shkeal soefchees soeos vo vs yf
+    paragraphs             page way:     530 windows, median 14.9%, lowest 0.0%, highest 49.1%; as high as the wheel or higher 1 of 530 (0.2%)
+    paragraphs of hand 1   page way:     132 windows, median 17.8%, lowest 2.6%, highest 49.1%; as high as the wheel or higher 1 of 132 (0.8%)
+    labels                 page way:       3 windows, median 40.4%, lowest 38.5%, highest 41.2%; as high as the wheel or higher 2 of 3 (66.7%)
+    circles and rays       page way:      36 windows, median 25.5%, lowest 13.0%, highest 36.7%; as high as the wheel or higher 0 of 36 (0.0%)
+  all units: 84 units, 20 of 62 different stand nowhere else (32.3%): aros daro ddal deeodal defo dkals dkedar eeety ofol okeeod pchchy rkedam sher shkeal soefchees soeos v vo vs yf
+    paragraphs             page way:     314 windows, median 15.3%, lowest 3.3%, highest 37.5%; as high as the wheel or higher 2 of 314 (0.6%)
+    paragraphs of hand 1   page way:      69 windows, median 18.5%, lowest 7.1%, highest 31.3%; as high as the wheel or higher 0 of 69 (0.0%)
+    labels                 page way:       1 windows, median 36.7%, lowest 36.7%, highest 36.7%; as high as the wheel or higher 1 of 1 (100.0%)
+    circles and rays       page way:      14 windows, median 25.5%, lowest 16.9%, highest 27.8%; as high as the wheel or higher 0 of 14 (0.0%)
+
+# Form written, free variants merged
+
+  the whole wheel: 65 units, 20 of 58 different stand nowhere else (34.5%)
+    paragraphs             stretch way:  536 windows, median 11.8%, lowest 0.0%, highest 34.6%; as high as the wheel or higher 1 of 536 (0.2%)
+                           page way:     439 windows, median 11.5%, lowest 0.0%, highest 32.7%; as high as the wheel or higher 0 of 439 (0.0%)
+    paragraphs of hand 1   stretch way:  161 windows, median 14.3%, lowest 2.4%, highest 33.9%; as high as the wheel or higher 0 of 161 (0.0%)
+                           page way:     115 windows, median 14.0%, lowest 2.6%, highest 32.7%; as high as the wheel or higher 0 of 115 (0.0%)
+    labels                 stretch way:   17 windows, median 37.1%, lowest 14.5%, highest 46.8%; as high as the wheel or higher 10 of 17 (58.8%)
+                           page way:       2 windows, median 37.0%, lowest 34.4%, highest 39.7%; as high as the wheel or higher 1 of 2 (50.0%)
+    circles and rays       stretch way:   38 windows, median 22.1%, lowest 7.5%, highest 32.2%; as high as the wheel or higher 0 of 38 (0.0%)
+                           page way:      28 windows, median 20.6%, lowest 10.2%, highest 31.6%; as high as the wheel or higher 0 of 28 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (23.6%): 9 of 28
+
+  rings 1, 3 and 4: 55 units, 13 of 48 different stand nowhere else (27.1%)
+    paragraphs             stretch way:  633 windows, median 11.1%, lowest 0.0%, highest 32.7%; as high as the wheel or higher 16 of 633 (2.5%)
+                           page way:     529 windows, median 11.1%, lowest 0.0%, highest 44.2%; as high as the wheel or higher 14 of 529 (2.6%)
+    paragraphs of hand 1   stretch way:  190 windows, median 13.3%, lowest 2.6%, highest 43.2%; as high as the wheel or higher 5 of 190 (2.6%)
+                           page way:     136 windows, median 12.6%, lowest 2.4%, highest 44.2%; as high as the wheel or higher 6 of 136 (4.4%)
+    labels                 stretch way:   21 windows, median 36.5%, lowest 16.7%, highest 53.8%; as high as the wheel or higher 16 of 21 (76.2%)
+                           page way:       3 windows, median 33.3%, lowest 27.5%, highest 39.2%; as high as the wheel or higher 3 of 3 (100.0%)
+    circles and rays       stretch way:   45 windows, median 21.2%, lowest 8.9%, highest 35.8%; as high as the wheel or higher 6 of 45 (13.3%)
+                           page way:      36 windows, median 21.2%, lowest 9.5%, highest 35.4%; as high as the wheel or higher 4 of 36 (11.1%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (26.8%): 4 of 36
+
+  rings 1 and 3: 48 units, 13 of 42 different stand nowhere else (31.0%)
+    paragraphs             stretch way:  726 windows, median 11.4%, lowest 0.0%, highest 39.5%; as high as the wheel or higher 5 of 726 (0.7%)
+                           page way:     622 windows, median 10.9%, lowest 0.0%, highest 41.3%; as high as the wheel or higher 7 of 622 (1.1%)
+    paragraphs of hand 1   stretch way:  218 windows, median 13.1%, lowest 0.0%, highest 41.7%; as high as the wheel or higher 2 of 218 (0.9%)
+                           page way:     158 windows, median 12.8%, lowest 2.6%, highest 41.3%; as high as the wheel or higher 3 of 158 (1.9%)
+    labels                 stretch way:   24 windows, median 35.0%, lowest 8.3%, highest 53.3%; as high as the wheel or higher 14 of 24 (58.3%)
+                           page way:       5 windows, median 26.7%, lowest 20.7%, highest 45.5%; as high as the wheel or higher 2 of 5 (40.0%)
+    circles and rays       stretch way:   52 windows, median 20.5%, lowest 7.7%, highest 40.9%; as high as the wheel or higher 2 of 52 (3.8%)
+                           page way:      40 windows, median 19.8%, lowest 10.0%, highest 35.7%; as high as the wheel or higher 2 of 40 (5.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (33.3%): 2 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of labels (45.5%): 0 of 40
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (26.2%): 3 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (26.2%): 7 of 40
+
+  centre and the word outside: 10 units, 7 of 10 different stand nowhere else (70.0%)
+    paragraphs             stretch way: 3486 windows, median 10.0%, lowest 0.0%, highest 66.7%; as high as the wheel or higher 0 of 3486 (0.0%)
+                           page way:    3385 windows, median 10.0%, lowest 0.0%, highest 66.7%; as high as the wheel or higher 0 of 3385 (0.0%)
+    paragraphs of hand 1   stretch way: 1048 windows, median 10.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 1048 (0.0%)
+                           page way:     990 windows, median 10.0%, lowest 0.0%, highest 66.7%; as high as the wheel or higher 0 of 990 (0.0%)
+    labels                 stretch way:  115 windows, median 30.0%, lowest 0.0%, highest 100.0%; as high as the wheel or higher 3 of 115 (2.6%)
+                           page way:      93 windows, median 30.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 93 (0.0%)
+    circles and rays       stretch way:  251 windows, median 20.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 251 (0.0%)
+                           page way:     239 windows, median 20.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 1 of 239 (0.4%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (40.0%): 21 of 93
+    known answer, page way: windows of circles and rays above the top twentieth of labels (50.0%): 1 of 239
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (33.3%): 37 of 93
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (33.3%): 25 of 239
+
+# Form clean, free variants as they are
+
+  the whole wheel: 65 units, 24 of 60 different stand nowhere else (40.0%)
+    paragraphs             stretch way:  529 windows, median 14.0%, lowest 0.0%, highest 39.1%; as high as the wheel or higher 0 of 529 (0.0%)
+                           page way:     433 windows, median 14.0%, lowest 0.0%, highest 35.1%; as high as the wheel or higher 0 of 433 (0.0%)
+    paragraphs of hand 1   stretch way:  157 windows, median 16.7%, lowest 4.3%, highest 32.8%; as high as the wheel or higher 0 of 157 (0.0%)
+                           page way:     111 windows, median 15.8%, lowest 2.3%, highest 33.3%; as high as the wheel or higher 0 of 111 (0.0%)
+    labels                 stretch way:   17 windows, median 39.1%, lowest 17.5%, highest 49.2%; as high as the wheel or higher 8 of 17 (47.1%)
+                           page way:       2 windows, median 36.2%, lowest 27.4%, highest 45.0%; as high as the wheel or higher 1 of 2 (50.0%)
+    circles and rays       stretch way:   38 windows, median 22.6%, lowest 13.0%, highest 37.3%; as high as the wheel or higher 0 of 38 (0.0%)
+                           page way:      27 windows, median 20.8%, lowest 11.1%, highest 33.9%; as high as the wheel or higher 0 of 27 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (28.8%): 2 of 27
+
+  rings 1, 3 and 4: 55 units, 17 of 50 different stand nowhere else (34.0%)
+    paragraphs             stretch way:  625 windows, median 13.7%, lowest 0.0%, highest 39.5%; as high as the wheel or higher 3 of 625 (0.5%)
+                           page way:     520 windows, median 13.3%, lowest 0.0%, highest 34.0%; as high as the wheel or higher 0 of 520 (0.0%)
+    paragraphs of hand 1   stretch way:  186 windows, median 15.6%, lowest 0.0%, highest 39.6%; as high as the wheel or higher 5 of 186 (2.7%)
+                           page way:     132 windows, median 16.3%, lowest 2.4%, highest 34.0%; as high as the wheel or higher 0 of 132 (0.0%)
+    labels                 stretch way:   20 windows, median 36.2%, lowest 14.0%, highest 52.8%; as high as the wheel or higher 13 of 20 (65.0%)
+                           page way:       3 windows, median 37.7%, lowest 30.2%, highest 39.2%; as high as the wheel or higher 2 of 3 (66.7%)
+    circles and rays       stretch way:   44 windows, median 23.0%, lowest 11.5%, highest 35.3%; as high as the wheel or higher 5 of 44 (11.4%)
+                           page way:      34 windows, median 23.4%, lowest 8.9%, highest 38.0%; as high as the wheel or higher 3 of 34 (8.8%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (29.2%): 6 of 34
+
+  rings 1 and 3: 48 units, 17 of 44 different stand nowhere else (38.6%)
+    paragraphs             stretch way:  716 windows, median 13.3%, lowest 0.0%, highest 37.5%; as high as the wheel or higher 0 of 716 (0.0%)
+                           page way:     611 windows, median 13.3%, lowest 0.0%, highest 39.6%; as high as the wheel or higher 1 of 611 (0.2%)
+    paragraphs of hand 1   stretch way:  213 windows, median 15.4%, lowest 0.0%, highest 37.5%; as high as the wheel or higher 0 of 213 (0.0%)
+                           page way:     153 windows, median 15.4%, lowest 0.0%, highest 39.6%; as high as the wheel or higher 1 of 153 (0.7%)
+    labels                 stretch way:   23 windows, median 39.1%, lowest 18.6%, highest 56.2%; as high as the wheel or higher 13 of 23 (56.5%)
+                           page way:       3 windows, median 32.6%, lowest 29.8%, highest 36.2%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   51 windows, median 21.3%, lowest 10.5%, highest 39.1%; as high as the wheel or higher 1 of 51 (2.0%)
+                           page way:      37 windows, median 20.8%, lowest 10.0%, highest 34.1%; as high as the wheel or higher 0 of 37 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (29.3%): 7 of 37
+
+  centre and the word outside: 10 units, 7 of 10 different stand nowhere else (70.0%)
+    paragraphs             stretch way: 3439 windows, median 10.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 1 of 3439 (0.0%)
+                           page way:    3348 windows, median 10.0%, lowest 0.0%, highest 66.7%; as high as the wheel or higher 0 of 3348 (0.0%)
+    paragraphs of hand 1   stretch way: 1024 windows, median 11.1%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 1 of 1024 (0.1%)
+                           page way:     973 windows, median 11.1%, lowest 0.0%, highest 66.7%; as high as the wheel or higher 0 of 973 (0.0%)
+    labels                 stretch way:  111 windows, median 30.0%, lowest 0.0%, highest 80.0%; as high as the wheel or higher 9 of 111 (8.1%)
+                           page way:      90 windows, median 30.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 2 of 90 (2.2%)
+    circles and rays       stretch way:  247 windows, median 20.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 247 (0.0%)
+                           page way:     233 windows, median 20.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 1 of 233 (0.4%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (50.0%): 9 of 90
+    known answer, page way: windows of circles and rays above the top twentieth of labels (60.0%): 1 of 233
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (40.0%): 23 of 90
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (40.0%): 14 of 233
+
+# Form clean, free variants merged
+
+  the whole wheel: 65 units, 20 of 58 different stand nowhere else (34.5%)
+    paragraphs             stretch way:  529 windows, median 10.6%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 0 of 529 (0.0%)
+                           page way:     433 windows, median 10.7%, lowest 0.0%, highest 31.6%; as high as the wheel or higher 0 of 433 (0.0%)
+    paragraphs of hand 1   stretch way:  157 windows, median 12.8%, lowest 2.3%, highest 27.7%; as high as the wheel or higher 0 of 157 (0.0%)
+                           page way:     111 windows, median 13.2%, lowest 2.4%, highest 31.6%; as high as the wheel or higher 0 of 111 (0.0%)
+    labels                 stretch way:   17 windows, median 35.1%, lowest 17.3%, highest 47.6%; as high as the wheel or higher 9 of 17 (52.9%)
+                           page way:       2 windows, median 30.6%, lowest 25.0%, highest 36.2%; as high as the wheel or higher 1 of 2 (50.0%)
+    circles and rays       stretch way:   38 windows, median 19.8%, lowest 10.4%, highest 32.7%; as high as the wheel or higher 0 of 38 (0.0%)
+                           page way:      27 windows, median 17.3%, lowest 10.2%, highest 28.1%; as high as the wheel or higher 0 of 27 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (23.6%): 8 of 27
+
+  rings 1, 3 and 4: 55 units, 13 of 48 different stand nowhere else (27.1%)
+    paragraphs             stretch way:  625 windows, median 10.6%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 8 of 625 (1.3%)
+                           page way:     520 windows, median 10.4%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 8 of 520 (1.5%)
+    paragraphs of hand 1   stretch way:  186 windows, median 11.8%, lowest 0.0%, highest 36.4%; as high as the wheel or higher 5 of 186 (2.7%)
+                           page way:     132 windows, median 12.2%, lowest 2.5%, highest 33.3%; as high as the wheel or higher 4 of 132 (3.0%)
+    labels                 stretch way:   20 windows, median 34.7%, lowest 14.6%, highest 50.0%; as high as the wheel or higher 13 of 20 (65.0%)
+                           page way:       3 windows, median 27.5%, lowest 27.5%, highest 33.3%; as high as the wheel or higher 3 of 3 (100.0%)
+    circles and rays       stretch way:   44 windows, median 19.8%, lowest 7.8%, highest 34.0%; as high as the wheel or higher 5 of 44 (11.4%)
+                           page way:      34 windows, median 19.6%, lowest 4.9%, highest 35.4%; as high as the wheel or higher 5 of 34 (14.7%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (25.0%): 5 of 34
+
+  rings 1 and 3: 48 units, 13 of 42 different stand nowhere else (31.0%)
+    paragraphs             stretch way:  716 windows, median 10.5%, lowest 0.0%, highest 35.6%; as high as the wheel or higher 5 of 716 (0.7%)
+                           page way:     611 windows, median 10.0%, lowest 0.0%, highest 37.8%; as high as the wheel or higher 6 of 611 (1.0%)
+    paragraphs of hand 1   stretch way:  213 windows, median 12.2%, lowest 0.0%, highest 36.4%; as high as the wheel or higher 2 of 213 (0.9%)
+                           page way:     153 windows, median 12.1%, lowest 0.0%, highest 37.8%; as high as the wheel or higher 4 of 153 (2.6%)
+    labels                 stretch way:   23 windows, median 35.7%, lowest 16.1%, highest 52.2%; as high as the wheel or higher 15 of 23 (65.2%)
+                           page way:       3 windows, median 24.4%, lowest 24.4%, highest 29.5%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   51 windows, median 18.2%, lowest 7.9%, highest 38.6%; as high as the wheel or higher 3 of 51 (5.9%)
+                           page way:      37 windows, median 18.2%, lowest 5.4%, highest 33.3%; as high as the wheel or higher 2 of 37 (5.4%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (23.7%): 10 of 37
+
+  centre and the word outside: 10 units, 7 of 10 different stand nowhere else (70.0%)
+    paragraphs             stretch way: 3439 windows, median 10.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 3439 (0.0%)
+                           page way:    3348 windows, median 10.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 3348 (0.0%)
+    paragraphs of hand 1   stretch way: 1024 windows, median 10.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 1024 (0.0%)
+                           page way:     973 windows, median 10.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 973 (0.0%)
+    labels                 stretch way:  111 windows, median 30.0%, lowest 0.0%, highest 80.0%; as high as the wheel or higher 7 of 111 (6.3%)
+                           page way:      90 windows, median 30.0%, lowest 0.0%, highest 60.0%; as high as the wheel or higher 0 of 90 (0.0%)
+    circles and rays       stretch way:  247 windows, median 20.0%, lowest 0.0%, highest 50.0%; as high as the wheel or higher 0 of 247 (0.0%)
+                           page way:     233 windows, median 20.0%, lowest 0.0%, highest 70.0%; as high as the wheel or higher 1 of 233 (0.4%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (40.0%): 20 of 90
+    known answer, page way: windows of circles and rays above the top twentieth of labels (50.0%): 2 of 233
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (30.0%): 34 of 90
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (30.0%): 25 of 233
+
+# Form careful, free variants as they are
+
+  the whole wheel: 81 units, 18 of 66 different stand nowhere else (27.3%)
+    paragraphs             stretch way:  500 windows, median 8.5%, lowest 0.0%, highest 25.4%; as high as the wheel or higher 0 of 500 (0.0%)
+                           page way:     401 windows, median 8.1%, lowest 0.0%, highest 23.5%; as high as the wheel or higher 0 of 401 (0.0%)
+    paragraphs of hand 1   stretch way:  142 windows, median 10.6%, lowest 0.0%, highest 26.9%; as high as the wheel or higher 0 of 142 (0.0%)
+                           page way:      91 windows, median 10.3%, lowest 1.6%, highest 22.9%; as high as the wheel or higher 0 of 91 (0.0%)
+    labels                 stretch way:   18 windows, median 21.9%, lowest 10.2%, highest 31.2%; as high as the wheel or higher 4 of 18 (22.2%)
+                           page way:       3 windows, median 21.7%, lowest 20.6%, highest 22.7%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   36 windows, median 15.7%, lowest 4.1%, highest 28.8%; as high as the wheel or higher 1 of 36 (2.8%)
+                           page way:      27 windows, median 15.1%, lowest 5.4%, highest 25.9%; as high as the wheel or higher 0 of 27 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (20.0%): 5 of 27
+
+  rings 1, 3 and 4: 64 units, 14 of 53 different stand nowhere else (26.4%)
+    paragraphs             stretch way:  633 windows, median 7.8%, lowest 0.0%, highest 29.1%; as high as the wheel or higher 1 of 633 (0.2%)
+                           page way:     525 windows, median 7.5%, lowest 0.0%, highest 29.6%; as high as the wheel or higher 1 of 525 (0.2%)
+    paragraphs of hand 1   stretch way:  180 windows, median 10.3%, lowest 0.0%, highest 29.1%; as high as the wheel or higher 1 of 180 (0.6%)
+                           page way:     126 windows, median 10.2%, lowest 0.0%, highest 29.6%; as high as the wheel or higher 1 of 126 (0.8%)
+    labels                 stretch way:   22 windows, median 20.0%, lowest 7.1%, highest 35.8%; as high as the wheel or higher 6 of 22 (27.3%)
+                           page way:       3 windows, median 22.4%, lowest 18.9%, highest 22.6%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   46 windows, median 15.1%, lowest 2.5%, highest 27.5%; as high as the wheel or higher 1 of 46 (2.2%)
+                           page way:      35 windows, median 14.8%, lowest 2.3%, highest 30.0%; as high as the wheel or higher 1 of 35 (2.9%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (20.3%): 5 of 35
+
+  rings 1 and 3: 55 units, 14 of 49 different stand nowhere else (28.6%)
+    paragraphs             stretch way:  736 windows, median 7.3%, lowest 0.0%, highest 32.7%; as high as the wheel or higher 1 of 736 (0.1%)
+                           page way:     630 windows, median 7.3%, lowest 0.0%, highest 31.2%; as high as the wheel or higher 1 of 630 (0.2%)
+    paragraphs of hand 1   stretch way:  210 windows, median 9.6%, lowest 0.0%, highest 25.6%; as high as the wheel or higher 0 of 210 (0.0%)
+                           page way:     153 windows, median 9.5%, lowest 0.0%, highest 31.2%; as high as the wheel or higher 1 of 153 (0.7%)
+    labels                 stretch way:   26 windows, median 19.3%, lowest 5.3%, highest 34.8%; as high as the wheel or higher 4 of 26 (15.4%)
+                           page way:       5 windows, median 22.7%, lowest 14.9%, highest 27.5%; as high as the wheel or higher 0 of 5 (0.0%)
+    circles and rays       stretch way:   53 windows, median 14.0%, lowest 2.6%, highest 28.6%; as high as the wheel or higher 1 of 53 (1.9%)
+                           page way:      40 windows, median 13.8%, lowest 2.6%, highest 27.8%; as high as the wheel or higher 0 of 40 (0.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (26.5%): 1 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of labels (27.5%): 1 of 40
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (20.0%): 4 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (20.0%): 7 of 40
+
+  centre and the word outside: 17 units, 4 of 15 different stand nowhere else (26.7%)
+    paragraphs             stretch way: 2384 windows, median 6.2%, lowest 0.0%, highest 41.2%; as high as the wheel or higher 55 of 2384 (2.3%)
+                           page way:    2279 windows, median 6.2%, lowest 0.0%, highest 41.2%; as high as the wheel or higher 39 of 2279 (1.7%)
+    paragraphs of hand 1   stretch way:  680 windows, median 6.7%, lowest 0.0%, highest 42.9%; as high as the wheel or higher 20 of 680 (2.9%)
+                           page way:     624 windows, median 6.7%, lowest 0.0%, highest 40.0%; as high as the wheel or higher 16 of 624 (2.6%)
+    labels                 stretch way:   86 windows, median 17.6%, lowest 0.0%, highest 43.8%; as high as the wheel or higher 16 of 86 (18.6%)
+                           page way:      63 windows, median 17.6%, lowest 0.0%, highest 50.0%; as high as the wheel or higher 12 of 63 (19.0%)
+    circles and rays       stretch way:  174 windows, median 12.5%, lowest 0.0%, highest 47.1%; as high as the wheel or higher 12 of 174 (6.9%)
+                           page way:     160 windows, median 12.5%, lowest 0.0%, highest 47.1%; as high as the wheel or higher 13 of 160 (8.1%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (31.2%): 4 of 63
+    known answer, page way: windows of circles and rays above the top twentieth of labels (35.3%): 4 of 160
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (25.0%): 12 of 63
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (25.0%): 13 of 160
+
+# Form careful, free variants merged
+
+  the whole wheel: 81 units, 14 of 63 different stand nowhere else (22.2%)
+    paragraphs             stretch way:  500 windows, median 7.0%, lowest 0.0%, highest 24.1%; as high as the wheel or higher 1 of 500 (0.2%)
+                           page way:     401 windows, median 6.2%, lowest 0.0%, highest 23.1%; as high as the wheel or higher 1 of 401 (0.2%)
+    paragraphs of hand 1   stretch way:  142 windows, median 8.5%, lowest 0.0%, highest 26.2%; as high as the wheel or higher 1 of 142 (0.7%)
+                           page way:      91 windows, median 8.3%, lowest 1.8%, highest 23.1%; as high as the wheel or higher 1 of 91 (1.1%)
+    labels                 stretch way:   18 windows, median 21.5%, lowest 10.0%, highest 30.6%; as high as the wheel or higher 8 of 18 (44.4%)
+                           page way:       3 windows, median 18.3%, lowest 17.9%, highest 23.0%; as high as the wheel or higher 1 of 3 (33.3%)
+    circles and rays       stretch way:   36 windows, median 13.7%, lowest 3.8%, highest 25.9%; as high as the wheel or higher 3 of 36 (8.3%)
+                           page way:      27 windows, median 14.0%, lowest 6.1%, highest 25.5%; as high as the wheel or higher 1 of 27 (3.7%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (16.4%): 8 of 27
+
+  rings 1, 3 and 4: 64 units, 10 of 51 different stand nowhere else (19.6%)
+    paragraphs             stretch way:  633 windows, median 6.2%, lowest 0.0%, highest 25.0%; as high as the wheel or higher 4 of 633 (0.6%)
+                           page way:     525 windows, median 6.1%, lowest 0.0%, highest 28.0%; as high as the wheel or higher 6 of 525 (1.1%)
+    paragraphs of hand 1   stretch way:  180 windows, median 8.4%, lowest 0.0%, highest 25.0%; as high as the wheel or higher 4 of 180 (2.2%)
+                           page way:     126 windows, median 7.7%, lowest 0.0%, highest 28.0%; as high as the wheel or higher 3 of 126 (2.4%)
+    labels                 stretch way:   22 windows, median 18.4%, lowest 7.7%, highest 35.3%; as high as the wheel or higher 10 of 22 (45.5%)
+                           page way:       3 windows, median 18.4%, lowest 17.8%, highest 20.0%; as high as the wheel or higher 1 of 3 (33.3%)
+    circles and rays       stretch way:   46 windows, median 13.6%, lowest 2.3%, highest 28.6%; as high as the wheel or higher 4 of 46 (8.7%)
+                           page way:      35 windows, median 12.8%, lowest 2.4%, highest 29.2%; as high as the wheel or higher 3 of 35 (8.6%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (18.0%): 4 of 35
+
+  rings 1 and 3: 55 units, 10 of 47 different stand nowhere else (21.3%)
+    paragraphs             stretch way:  736 windows, median 5.9%, lowest 0.0%, highest 27.1%; as high as the wheel or higher 7 of 736 (1.0%)
+                           page way:     630 windows, median 5.7%, lowest 0.0%, highest 28.9%; as high as the wheel or higher 7 of 630 (1.1%)
+    paragraphs of hand 1   stretch way:  210 windows, median 7.4%, lowest 0.0%, highest 23.3%; as high as the wheel or higher 3 of 210 (1.4%)
+                           page way:     153 windows, median 7.9%, lowest 0.0%, highest 28.9%; as high as the wheel or higher 3 of 153 (2.0%)
+    labels                 stretch way:   26 windows, median 18.3%, lowest 5.6%, highest 34.1%; as high as the wheel or higher 10 of 26 (38.5%)
+                           page way:       5 windows, median 18.2%, lowest 13.6%, highest 26.8%; as high as the wheel or higher 2 of 5 (40.0%)
+    circles and rays       stretch way:   53 windows, median 13.0%, lowest 2.6%, highest 27.7%; as high as the wheel or higher 4 of 53 (7.5%)
+                           page way:      40 windows, median 12.6%, lowest 2.6%, highest 25.7%; as high as the wheel or higher 4 of 40 (10.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (24.5%): 2 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of labels (26.8%): 0 of 40
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (17.5%): 3 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (17.5%): 7 of 40
+
+  centre and the word outside: 17 units, 4 of 15 different stand nowhere else (26.7%)
+    paragraphs             stretch way: 2384 windows, median 5.9%, lowest 0.0%, highest 35.7%; as high as the wheel or higher 31 of 2384 (1.3%)
+                           page way:    2279 windows, median 5.9%, lowest 0.0%, highest 40.0%; as high as the wheel or higher 28 of 2279 (1.2%)
+    paragraphs of hand 1   stretch way:  680 windows, median 6.7%, lowest 0.0%, highest 35.7%; as high as the wheel or higher 11 of 680 (1.6%)
+                           page way:     624 windows, median 6.2%, lowest 0.0%, highest 40.0%; as high as the wheel or higher 11 of 624 (1.8%)
+    labels                 stretch way:   86 windows, median 13.3%, lowest 0.0%, highest 46.7%; as high as the wheel or higher 14 of 86 (16.3%)
+                           page way:      63 windows, median 13.3%, lowest 0.0%, highest 50.0%; as high as the wheel or higher 9 of 63 (14.3%)
+    circles and rays       stretch way:  174 windows, median 10.0%, lowest 0.0%, highest 47.1%; as high as the wheel or higher 10 of 174 (5.7%)
+                           page way:     160 windows, median 10.4%, lowest 0.0%, highest 47.1%; as high as the wheel or higher 10 of 160 (6.2%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (28.6%): 6 of 63
+    known answer, page way: windows of circles and rays above the top twentieth of labels (35.3%): 3 of 160
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (20.0%): 19 of 63
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (20.0%): 20 of 160
+
+# Form loose, free variants as they are
+
+  the whole wheel: 86 units, 11 of 70 different stand nowhere else (15.7%)
+    paragraphs             stretch way:  493 windows, median 5.1%, lowest 0.0%, highest 18.5%; as high as the wheel or higher 5 of 493 (1.0%)
+                           page way:     396 windows, median 5.0%, lowest 0.0%, highest 15.9%; as high as the wheel or higher 1 of 396 (0.3%)
+    paragraphs of hand 1   stretch way:  141 windows, median 6.6%, lowest 0.0%, highest 17.6%; as high as the wheel or higher 2 of 141 (1.4%)
+                           page way:      90 windows, median 6.3%, lowest 0.0%, highest 15.9%; as high as the wheel or higher 1 of 90 (1.1%)
+    labels                 stretch way:   18 windows, median 15.0%, lowest 5.8%, highest 24.2%; as high as the wheel or higher 8 of 18 (44.4%)
+                           page way:       3 windows, median 10.8%, lowest 9.4%, highest 11.8%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   37 windows, median 8.8%, lowest 0.0%, highest 14.5%; as high as the wheel or higher 0 of 37 (0.0%)
+                           page way:      27 windows, median 7.9%, lowest 0.0%, highest 13.3%; as high as the wheel or higher 0 of 27 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (12.5%): 2 of 27
+
+  rings 1, 3 and 4: 74 units, 6 of 59 different stand nowhere else (10.2%)
+    paragraphs             stretch way:  572 windows, median 5.1%, lowest 0.0%, highest 19.4%; as high as the wheel or higher 47 of 572 (8.2%)
+                           page way:     473 windows, median 5.2%, lowest 0.0%, highest 16.1%; as high as the wheel or higher 41 of 473 (8.7%)
+    paragraphs of hand 1   stretch way:  164 windows, median 5.8%, lowest 0.0%, highest 19.4%; as high as the wheel or higher 31 of 164 (18.9%)
+                           page way:     112 windows, median 5.6%, lowest 0.0%, highest 16.1%; as high as the wheel or higher 21 of 112 (18.8%)
+    labels                 stretch way:   20 windows, median 14.5%, lowest 2.2%, highest 25.0%; as high as the wheel or higher 14 of 20 (70.0%)
+                           page way:       3 windows, median 10.5%, lowest 10.3%, highest 11.1%; as high as the wheel or higher 3 of 3 (100.0%)
+    circles and rays       stretch way:   43 windows, median 8.6%, lowest 0.0%, highest 15.4%; as high as the wheel or higher 14 of 43 (32.6%)
+                           page way:      33 windows, median 8.6%, lowest 0.0%, highest 14.9%; as high as the wheel or higher 11 of 33 (33.3%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (13.8%): 2 of 33
+
+  rings 1 and 3: 64 units, 6 of 54 different stand nowhere else (11.1%)
+    paragraphs             stretch way:  662 windows, median 4.5%, lowest 0.0%, highest 21.4%; as high as the wheel or higher 37 of 662 (5.6%)
+                           page way:     563 windows, median 4.5%, lowest 0.0%, highest 20.4%; as high as the wheel or higher 36 of 563 (6.4%)
+    paragraphs of hand 1   stretch way:  189 windows, median 6.0%, lowest 0.0%, highest 18.2%; as high as the wheel or higher 25 of 189 (13.2%)
+                           page way:     140 windows, median 5.9%, lowest 0.0%, highest 20.4%; as high as the wheel or higher 20 of 140 (14.3%)
+    labels                 stretch way:   24 windows, median 12.9%, lowest 4.1%, highest 25.5%; as high as the wheel or higher 15 of 24 (62.5%)
+                           page way:       3 windows, median 10.9%, lowest 9.4%, highest 13.2%; as high as the wheel or higher 1 of 3 (33.3%)
+    circles and rays       stretch way:   50 windows, median 7.9%, lowest 0.0%, highest 15.0%; as high as the wheel or higher 15 of 50 (30.0%)
+                           page way:      37 windows, median 8.2%, lowest 0.0%, highest 15.0%; as high as the wheel or higher 11 of 37 (29.7%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (14.0%): 2 of 37
+
+  centre and the word outside: 12 units, 5 of 12 different stand nowhere else (41.7%)
+    paragraphs             stretch way: 3533 windows, median 0.0%, lowest 0.0%, highest 36.4%; as high as the wheel or higher 0 of 3533 (0.0%)
+                           page way:    3443 windows, median 0.0%, lowest 0.0%, highest 36.4%; as high as the wheel or higher 0 of 3443 (0.0%)
+    paragraphs of hand 1   stretch way: 1012 windows, median 0.0%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 0 of 1012 (0.0%)
+                           page way:     962 windows, median 0.0%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 0 of 962 (0.0%)
+    labels                 stretch way:  129 windows, median 8.3%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 4 of 129 (3.1%)
+                           page way:     102 windows, median 8.3%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 1 of 102 (1.0%)
+    circles and rays       stretch way:  268 windows, median 8.3%, lowest 0.0%, highest 41.7%; as high as the wheel or higher 1 of 268 (0.4%)
+                           page way:     255 windows, median 8.3%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 1 of 255 (0.4%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (20.0%): 17 of 102
+    known answer, page way: windows of circles and rays above the top twentieth of labels (27.3%): 3 of 255
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (18.2%): 18 of 102
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (18.2%): 16 of 255
+
+# Form loose, free variants merged
+
+  the whole wheel: 86 units, 9 of 65 different stand nowhere else (13.8%)
+    paragraphs             stretch way:  493 windows, median 3.8%, lowest 0.0%, highest 17.5%; as high as the wheel or higher 1 of 493 (0.2%)
+                           page way:     396 windows, median 3.8%, lowest 0.0%, highest 14.3%; as high as the wheel or higher 1 of 396 (0.3%)
+    paragraphs of hand 1   stretch way:  141 windows, median 4.1%, lowest 0.0%, highest 16.1%; as high as the wheel or higher 2 of 141 (1.4%)
+                           page way:      90 windows, median 5.0%, lowest 0.0%, highest 14.3%; as high as the wheel or higher 1 of 90 (1.1%)
+    labels                 stretch way:   18 windows, median 13.9%, lowest 4.7%, highest 21.4%; as high as the wheel or higher 9 of 18 (50.0%)
+                           page way:       3 windows, median 9.4%, lowest 6.6%, highest 9.8%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   37 windows, median 6.8%, lowest 0.0%, highest 15.2%; as high as the wheel or higher 2 of 37 (5.4%)
+                           page way:      27 windows, median 7.1%, lowest 0.0%, highest 13.7%; as high as the wheel or higher 0 of 27 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (10.1%): 5 of 27
+
+  rings 1, 3 and 4: 74 units, 4 of 55 different stand nowhere else (7.3%)
+    paragraphs             stretch way:  572 windows, median 3.9%, lowest 0.0%, highest 16.7%; as high as the wheel or higher 77 of 572 (13.5%)
+                           page way:     473 windows, median 3.9%, lowest 0.0%, highest 16.0%; as high as the wheel or higher 59 of 473 (12.5%)
+    paragraphs of hand 1   stretch way:  164 windows, median 4.1%, lowest 0.0%, highest 18.0%; as high as the wheel or higher 33 of 164 (20.1%)
+                           page way:     112 windows, median 4.2%, lowest 0.0%, highest 16.0%; as high as the wheel or higher 22 of 112 (19.6%)
+    labels                 stretch way:   20 windows, median 13.0%, lowest 2.3%, highest 21.3%; as high as the wheel or higher 16 of 20 (80.0%)
+                           page way:       3 windows, median 8.5%, lowest 7.3%, highest 9.6%; as high as the wheel or higher 3 of 3 (100.0%)
+    circles and rays       stretch way:   43 windows, median 7.4%, lowest 0.0%, highest 14.3%; as high as the wheel or higher 22 of 43 (51.2%)
+                           page way:      33 windows, median 7.7%, lowest 0.0%, highest 15.6%; as high as the wheel or higher 19 of 33 (57.6%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (10.0%): 8 of 33
+
+  rings 1 and 3: 64 units, 4 of 52 different stand nowhere else (7.7%)
+    paragraphs             stretch way:  662 windows, median 3.5%, lowest 0.0%, highest 16.3%; as high as the wheel or higher 80 of 662 (12.1%)
+                           page way:     563 windows, median 2.9%, lowest 0.0%, highest 17.1%; as high as the wheel or higher 69 of 563 (12.3%)
+    paragraphs of hand 1   stretch way:  189 windows, median 4.3%, lowest 0.0%, highest 14.0%; as high as the wheel or higher 35 of 189 (18.5%)
+                           page way:     140 windows, median 4.2%, lowest 0.0%, highest 17.1%; as high as the wheel or higher 25 of 140 (17.9%)
+    labels                 stretch way:   24 windows, median 11.4%, lowest 2.2%, highest 22.5%; as high as the wheel or higher 17 of 24 (70.8%)
+                           page way:       3 windows, median 7.8%, lowest 6.0%, highest 11.8%; as high as the wheel or higher 2 of 3 (66.7%)
+    circles and rays       stretch way:   50 windows, median 6.5%, lowest 0.0%, highest 15.8%; as high as the wheel or higher 21 of 50 (42.0%)
+                           page way:      37 windows, median 7.1%, lowest 0.0%, highest 15.4%; as high as the wheel or higher 17 of 37 (45.9%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (11.4%): 5 of 37
+
+  centre and the word outside: 12 units, 5 of 12 different stand nowhere else (41.7%)
+    paragraphs             stretch way: 3533 windows, median 0.0%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 0 of 3533 (0.0%)
+                           page way:    3443 windows, median 0.0%, lowest 0.0%, highest 36.4%; as high as the wheel or higher 0 of 3443 (0.0%)
+    paragraphs of hand 1   stretch way: 1012 windows, median 0.0%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 0 of 1012 (0.0%)
+                           page way:     962 windows, median 0.0%, lowest 0.0%, highest 36.4%; as high as the wheel or higher 0 of 962 (0.0%)
+    labels                 stretch way:  129 windows, median 8.3%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 2 of 129 (1.6%)
+                           page way:     102 windows, median 8.3%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 1 of 102 (1.0%)
+    circles and rays       stretch way:  268 windows, median 0.0%, lowest 0.0%, highest 41.7%; as high as the wheel or higher 1 of 268 (0.4%)
+                           page way:     255 windows, median 0.0%, lowest 0.0%, highest 45.5%; as high as the wheel or higher 1 of 255 (0.4%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (20.0%): 10 of 102
+    known answer, page way: windows of circles and rays above the top twentieth of labels (25.0%): 4 of 255
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (16.7%): 18 of 102
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (16.7%): 23 of 255
+
+# Form standing, free variants as they are
+
+  the whole wheel: 88 units, 14 of 69 different stand nowhere else (20.3%)
+    paragraphs             stretch way:  439 windows, median 6.8%, lowest 0.0%, highest 23.5%; as high as the wheel or higher 3 of 439 (0.7%)
+                           page way:     338 windows, median 6.2%, lowest 0.0%, highest 20.0%; as high as the wheel or higher 0 of 338 (0.0%)
+    paragraphs of hand 1   stretch way:  130 windows, median 8.7%, lowest 0.0%, highest 23.9%; as high as the wheel or higher 1 of 130 (0.8%)
+                           page way:      73 windows, median 9.1%, lowest 0.0%, highest 19.7%; as high as the wheel or higher 0 of 73 (0.0%)
+    labels                 stretch way:   17 windows, median 13.9%, lowest 4.8%, highest 27.5%; as high as the wheel or higher 3 of 17 (17.6%)
+                           page way:       2 windows, median 20.3%, lowest 19.4%, highest 21.2%; as high as the wheel or higher 1 of 2 (50.0%)
+    circles and rays       stretch way:   34 windows, median 11.5%, lowest 3.4%, highest 24.3%; as high as the wheel or higher 1 of 34 (2.9%)
+                           page way:      22 windows, median 11.1%, lowest 3.4%, highest 17.6%; as high as the wheel or higher 0 of 22 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (16.2%): 1 of 22
+
+  rings 1, 3 and 4: 67 units, 12 of 55 different stand nowhere else (21.8%)
+    paragraphs             stretch way:  577 windows, median 6.2%, lowest 0.0%, highest 24.1%; as high as the wheel or higher 3 of 577 (0.5%)
+                           page way:     479 windows, median 6.0%, lowest 0.0%, highest 23.6%; as high as the wheel or higher 2 of 479 (0.4%)
+    paragraphs of hand 1   stretch way:  171 windows, median 8.2%, lowest 0.0%, highest 24.1%; as high as the wheel or higher 2 of 171 (1.2%)
+                           page way:     120 windows, median 7.7%, lowest 0.0%, highest 22.6%; as high as the wheel or higher 1 of 120 (0.8%)
+    labels                 stretch way:   23 windows, median 12.0%, lowest 3.9%, highest 28.9%; as high as the wheel or higher 4 of 23 (17.4%)
+                           page way:       3 windows, median 22.8%, lowest 17.0%, highest 23.6%; as high as the wheel or higher 2 of 3 (66.7%)
+    circles and rays       stretch way:   44 windows, median 11.3%, lowest 2.0%, highest 22.6%; as high as the wheel or higher 1 of 44 (2.3%)
+                           page way:      33 windows, median 11.1%, lowest 1.9%, highest 17.3%; as high as the wheel or higher 0 of 33 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (17.5%): 0 of 33
+
+  rings 1 and 3: 58 units, 12 of 50 different stand nowhere else (24.0%)
+    paragraphs             stretch way:  667 windows, median 6.2%, lowest 0.0%, highest 24.4%; as high as the wheel or higher 1 of 667 (0.1%)
+                           page way:     560 windows, median 6.2%, lowest 0.0%, highest 24.4%; as high as the wheel or higher 2 of 560 (0.4%)
+    paragraphs of hand 1   stretch way:  198 windows, median 7.4%, lowest 0.0%, highest 24.5%; as high as the wheel or higher 2 of 198 (1.0%)
+                           page way:     142 windows, median 8.2%, lowest 0.0%, highest 24.4%; as high as the wheel or higher 2 of 142 (1.4%)
+    labels                 stretch way:   26 windows, median 11.5%, lowest 4.3%, highest 28.9%; as high as the wheel or higher 3 of 26 (11.5%)
+                           page way:       4 windows, median 17.9%, lowest 17.4%, highest 20.8%; as high as the wheel or higher 0 of 4 (0.0%)
+    circles and rays       stretch way:   51 windows, median 10.3%, lowest 0.0%, highest 28.8%; as high as the wheel or higher 1 of 51 (2.0%)
+                           page way:      36 windows, median 10.0%, lowest 2.2%, highest 19.6%; as high as the wheel or higher 0 of 36 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (19.1%): 1 of 36
+
+  centre and the word outside: 21 units, 2 of 19 different stand nowhere else (10.5%)
+    paragraphs             stretch way: 1843 windows, median 5.3%, lowest 0.0%, highest 38.1%; as high as the wheel or higher 412 of 1843 (22.4%)
+                           page way:    1743 windows, median 5.3%, lowest 0.0%, highest 35.0%; as high as the wheel or higher 403 of 1743 (23.1%)
+    paragraphs of hand 1   stretch way:  547 windows, median 5.6%, lowest 0.0%, highest 36.8%; as high as the wheel or higher 161 of 547 (29.4%)
+                           page way:     492 windows, median 5.6%, lowest 0.0%, highest 35.0%; as high as the wheel or higher 160 of 492 (32.5%)
+    labels                 stretch way:   74 windows, median 10.5%, lowest 0.0%, highest 43.8%; as high as the wheel or higher 40 of 74 (54.1%)
+                           page way:      51 windows, median 10.0%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 25 of 51 (49.0%)
+    circles and rays       stretch way:  142 windows, median 10.0%, lowest 0.0%, highest 38.1%; as high as the wheel or higher 60 of 142 (42.3%)
+                           page way:     128 windows, median 10.0%, lowest 0.0%, highest 30.0%; as high as the wheel or higher 55 of 128 (43.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (21.1%): 7 of 51
+    known answer, page way: windows of circles and rays above the top twentieth of labels (26.3%): 1 of 128
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (21.1%): 7 of 51
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (21.1%): 5 of 128
+
+# Form standing, free variants merged
+
+  the whole wheel: 88 units, 10 of 66 different stand nowhere else (15.2%)
+    paragraphs             stretch way:  439 windows, median 5.3%, lowest 0.0%, highest 19.7%; as high as the wheel or higher 8 of 439 (1.8%)
+                           page way:     338 windows, median 5.1%, lowest 0.0%, highest 18.5%; as high as the wheel or higher 7 of 338 (2.1%)
+    paragraphs of hand 1   stretch way:  130 windows, median 6.9%, lowest 0.0%, highest 21.7%; as high as the wheel or higher 2 of 130 (1.5%)
+                           page way:      73 windows, median 7.0%, lowest 0.0%, highest 18.5%; as high as the wheel or higher 4 of 73 (5.5%)
+    labels                 stretch way:   17 windows, median 11.9%, lowest 5.4%, highest 26.8%; as high as the wheel or higher 3 of 17 (17.6%)
+                           page way:       2 windows, median 17.9%, lowest 17.7%, highest 18.0%; as high as the wheel or higher 2 of 2 (100.0%)
+    circles and rays       stretch way:   34 windows, median 9.4%, lowest 1.8%, highest 25.8%; as high as the wheel or higher 5 of 34 (14.7%)
+                           page way:      22 windows, median 10.1%, lowest 3.4%, highest 16.9%; as high as the wheel or higher 1 of 22 (4.5%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (15.2%): 1 of 22
+
+  rings 1, 3 and 4: 67 units, 8 of 53 different stand nowhere else (15.1%)
+    paragraphs             stretch way:  577 windows, median 4.8%, lowest 0.0%, highest 20.8%; as high as the wheel or higher 11 of 577 (1.9%)
+                           page way:     479 windows, median 4.4%, lowest 0.0%, highest 20.8%; as high as the wheel or higher 10 of 479 (2.1%)
+    paragraphs of hand 1   stretch way:  171 windows, median 6.2%, lowest 0.0%, highest 22.4%; as high as the wheel or higher 5 of 171 (2.9%)
+                           page way:     120 windows, median 6.2%, lowest 0.0%, highest 20.8%; as high as the wheel or higher 3 of 120 (2.5%)
+    labels                 stretch way:   23 windows, median 12.0%, lowest 4.3%, highest 29.7%; as high as the wheel or higher 8 of 23 (34.8%)
+                           page way:       3 windows, median 18.9%, lowest 10.4%, highest 21.6%; as high as the wheel or higher 2 of 3 (66.7%)
+    circles and rays       stretch way:   44 windows, median 10.0%, lowest 1.9%, highest 22.0%; as high as the wheel or higher 4 of 44 (9.1%)
+                           page way:      33 windows, median 8.3%, lowest 2.0%, highest 16.3%; as high as the wheel or higher 4 of 33 (12.1%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (14.3%): 6 of 33
+
+  rings 1 and 3: 58 units, 8 of 48 different stand nowhere else (16.7%)
+    paragraphs             stretch way:  667 windows, median 4.7%, lowest 0.0%, highest 18.2%; as high as the wheel or higher 9 of 667 (1.3%)
+                           page way:     560 windows, median 4.7%, lowest 0.0%, highest 21.3%; as high as the wheel or higher 11 of 560 (2.0%)
+    paragraphs of hand 1   stretch way:  198 windows, median 5.6%, lowest 0.0%, highest 22.2%; as high as the wheel or higher 2 of 198 (1.0%)
+                           page way:     142 windows, median 6.5%, lowest 0.0%, highest 21.3%; as high as the wheel or higher 3 of 142 (2.1%)
+    labels                 stretch way:   26 windows, median 11.1%, lowest 4.5%, highest 29.7%; as high as the wheel or higher 7 of 26 (26.9%)
+                           page way:       4 windows, median 15.6%, lowest 9.8%, highest 18.2%; as high as the wheel or higher 2 of 4 (50.0%)
+    circles and rays       stretch way:   51 windows, median 8.7%, lowest 0.0%, highest 31.2%; as high as the wheel or higher 1 of 51 (2.0%)
+                           page way:      36 windows, median 9.0%, lowest 2.2%, highest 16.3%; as high as the wheel or higher 0 of 36 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (14.3%): 7 of 36
+
+  centre and the word outside: 21 units, 2 of 19 different stand nowhere else (10.5%)
+    paragraphs             stretch way: 1843 windows, median 4.8%, lowest 0.0%, highest 37.5%; as high as the wheel or higher 309 of 1843 (16.8%)
+                           page way:    1743 windows, median 5.0%, lowest 0.0%, highest 31.6%; as high as the wheel or higher 290 of 1743 (16.6%)
+    paragraphs of hand 1   stretch way:  547 windows, median 5.3%, lowest 0.0%, highest 25.0%; as high as the wheel or higher 116 of 547 (21.2%)
+                           page way:     492 windows, median 5.3%, lowest 0.0%, highest 31.6%; as high as the wheel or higher 109 of 492 (22.2%)
+    labels                 stretch way:   74 windows, median 10.0%, lowest 0.0%, highest 46.7%; as high as the wheel or higher 35 of 74 (47.3%)
+                           page way:      51 windows, median 9.5%, lowest 0.0%, highest 26.3%; as high as the wheel or higher 24 of 51 (47.1%)
+    circles and rays       stretch way:  142 windows, median 5.9%, lowest 0.0%, highest 38.1%; as high as the wheel or higher 51 of 142 (35.9%)
+                           page way:     128 windows, median 5.9%, lowest 0.0%, highest 22.2%; as high as the wheel or higher 46 of 128 (35.9%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (20.0%): 6 of 51
+    known answer, page way: windows of circles and rays above the top twentieth of labels (25.0%): 0 of 128
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (15.8%): 12 of 51
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (15.8%): 11 of 128
+
+# Form bucket, free variants as they are
+
+  the whole wheel: 80 units, 17 of 66 different stand nowhere else (25.8%)
+    paragraphs             stretch way:  434 windows, median 11.5%, lowest 0.0%, highest 32.8%; as high as the wheel or higher 3 of 434 (0.7%)
+                           page way:     335 windows, median 11.1%, lowest 0.0%, highest 31.1%; as high as the wheel or higher 2 of 335 (0.6%)
+    paragraphs of hand 1   stretch way:  129 windows, median 13.6%, lowest 1.7%, highest 32.0%; as high as the wheel or higher 2 of 129 (1.6%)
+                           page way:      73 windows, median 13.4%, lowest 0.0%, highest 31.1%; as high as the wheel or higher 1 of 73 (1.4%)
+    labels                 stretch way:   16 windows, median 22.9%, lowest 13.0%, highest 35.2%; as high as the wheel or higher 5 of 16 (31.2%)
+                           page way:       1 windows, median 20.0%, lowest 20.0%, highest 20.0%; as high as the wheel or higher 0 of 1 (0.0%)
+    circles and rays       stretch way:   32 windows, median 16.8%, lowest 8.1%, highest 30.4%; as high as the wheel or higher 2 of 32 (6.2%)
+                           page way:      20 windows, median 16.3%, lowest 6.3%, highest 23.1%; as high as the wheel or higher 0 of 20 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (22.9%): 1 of 20
+
+  rings 1, 3 and 4: 61 units, 15 of 53 different stand nowhere else (28.3%)
+    paragraphs             stretch way:  569 windows, median 11.3%, lowest 0.0%, highest 34.6%; as high as the wheel or higher 4 of 569 (0.7%)
+                           page way:     469 windows, median 10.9%, lowest 0.0%, highest 34.5%; as high as the wheel or higher 1 of 469 (0.2%)
+    paragraphs of hand 1   stretch way:  169 windows, median 12.5%, lowest 0.0%, highest 30.4%; as high as the wheel or higher 4 of 169 (2.4%)
+                           page way:     119 windows, median 12.5%, lowest 0.0%, highest 34.5%; as high as the wheel or higher 1 of 119 (0.8%)
+    labels                 stretch way:   22 windows, median 21.5%, lowest 10.4%, highest 35.1%; as high as the wheel or higher 4 of 22 (18.2%)
+                           page way:       3 windows, median 24.5%, lowest 23.5%, highest 25.9%; as high as the wheel or higher 0 of 3 (0.0%)
+    circles and rays       stretch way:   43 windows, median 16.4%, lowest 3.8%, highest 28.8%; as high as the wheel or higher 2 of 43 (4.7%)
+                           page way:      32 windows, median 15.5%, lowest 4.0%, highest 26.5%; as high as the wheel or higher 0 of 32 (0.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (23.9%): 1 of 32
+
+  rings 1 and 3: 52 units, 15 of 48 different stand nowhere else (31.2%)
+    paragraphs             stretch way:  667 windows, median 10.6%, lowest 0.0%, highest 36.2%; as high as the wheel or higher 3 of 667 (0.4%)
+                           page way:     565 windows, median 10.6%, lowest 0.0%, highest 36.2%; as high as the wheel or higher 2 of 565 (0.4%)
+    paragraphs of hand 1   stretch way:  198 windows, median 12.6%, lowest 0.0%, highest 31.8%; as high as the wheel or higher 1 of 198 (0.5%)
+                           page way:     143 windows, median 12.5%, lowest 0.0%, highest 36.2%; as high as the wheel or higher 2 of 143 (1.4%)
+    labels                 stretch way:   26 windows, median 20.2%, lowest 4.9%, highest 36.2%; as high as the wheel or higher 3 of 26 (11.5%)
+                           page way:       5 windows, median 22.2%, lowest 11.4%, highest 23.9%; as high as the wheel or higher 0 of 5 (0.0%)
+    circles and rays       stretch way:   50 windows, median 16.1%, lowest 2.3%, highest 34.7%; as high as the wheel or higher 1 of 50 (2.0%)
+                           page way:      36 windows, median 14.9%, lowest 4.7%, highest 25.5%; as high as the wheel or higher 0 of 36 (0.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (24.4%): 0 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of labels (23.9%): 2 of 36
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (25.0%): 0 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (25.0%): 1 of 36
+
+  centre and the word outside: 19 units, 2 of 17 different stand nowhere else (11.8%)
+    paragraphs             stretch way: 1827 windows, median 10.5%, lowest 0.0%, highest 43.8%; as high as the wheel or higher 694 of 1827 (38.0%)
+                           page way:    1727 windows, median 10.5%, lowest 0.0%, highest 52.6%; as high as the wheel or higher 673 of 1727 (39.0%)
+    paragraphs of hand 1   stretch way:  543 windows, median 11.1%, lowest 0.0%, highest 43.8%; as high as the wheel or higher 255 of 543 (47.0%)
+                           page way:     488 windows, median 11.1%, lowest 0.0%, highest 52.6%; as high as the wheel or higher 227 of 488 (46.5%)
+    labels                 stretch way:   71 windows, median 17.6%, lowest 0.0%, highest 43.8%; as high as the wheel or higher 51 of 71 (71.8%)
+                           page way:      47 windows, median 15.8%, lowest 0.0%, highest 47.4%; as high as the wheel or higher 37 of 47 (78.7%)
+    circles and rays       stretch way:  138 windows, median 15.8%, lowest 0.0%, highest 52.6%; as high as the wheel or higher 85 of 138 (61.6%)
+                           page way:     126 windows, median 14.6%, lowest 0.0%, highest 38.9%; as high as the wheel or higher 74 of 126 (58.7%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (27.8%): 10 of 47
+    known answer, page way: windows of circles and rays above the top twentieth of labels (42.1%): 0 of 126
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (27.8%): 10 of 47
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (27.8%): 6 of 126
+
+# Form bucket, free variants merged
+
+  the whole wheel: 80 units, 13 of 64 different stand nowhere else (20.3%)
+    paragraphs             stretch way:  434 windows, median 9.7%, lowest 0.0%, highest 25.8%; as high as the wheel or higher 12 of 434 (2.8%)
+                           page way:     335 windows, median 9.2%, lowest 0.0%, highest 25.4%; as high as the wheel or higher 6 of 335 (1.8%)
+    paragraphs of hand 1   stretch way:  129 windows, median 11.1%, lowest 0.0%, highest 26.0%; as high as the wheel or higher 5 of 129 (3.9%)
+                           page way:      73 windows, median 11.1%, lowest 0.0%, highest 25.0%; as high as the wheel or higher 4 of 73 (5.5%)
+    labels                 stretch way:   16 windows, median 22.2%, lowest 10.9%, highest 34.3%; as high as the wheel or higher 9 of 16 (56.2%)
+                           page way:       1 windows, median 16.7%, lowest 16.7%, highest 16.7%; as high as the wheel or higher 0 of 1 (0.0%)
+    circles and rays       stretch way:   32 windows, median 15.1%, lowest 5.0%, highest 32.3%; as high as the wheel or higher 5 of 32 (15.6%)
+                           page way:      20 windows, median 14.8%, lowest 3.5%, highest 21.3%; as high as the wheel or higher 1 of 20 (5.0%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (20.3%): 1 of 20
+
+  rings 1, 3 and 4: 61 units, 11 of 51 different stand nowhere else (21.6%)
+    paragraphs             stretch way:  569 windows, median 8.9%, lowest 0.0%, highest 30.8%; as high as the wheel or higher 12 of 569 (2.1%)
+                           page way:     469 windows, median 9.3%, lowest 0.0%, highest 28.3%; as high as the wheel or higher 7 of 469 (1.5%)
+    paragraphs of hand 1   stretch way:  169 windows, median 10.6%, lowest 0.0%, highest 28.3%; as high as the wheel or higher 9 of 169 (5.3%)
+                           page way:     119 windows, median 10.0%, lowest 0.0%, highest 28.3%; as high as the wheel or higher 4 of 119 (3.4%)
+    labels                 stretch way:   22 windows, median 19.9%, lowest 6.2%, highest 36.1%; as high as the wheel or higher 10 of 22 (45.5%)
+                           page way:       3 windows, median 20.0%, lowest 14.6%, highest 22.0%; as high as the wheel or higher 1 of 3 (33.3%)
+    circles and rays       stretch way:   43 windows, median 13.6%, lowest 2.1%, highest 28.1%; as high as the wheel or higher 7 of 43 (16.3%)
+                           page way:      32 windows, median 13.6%, lowest 2.2%, highest 21.7%; as high as the wheel or higher 1 of 32 (3.1%)
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (20.8%): 1 of 32
+
+  rings 1 and 3: 52 units, 11 of 46 different stand nowhere else (23.9%)
+    paragraphs             stretch way:  667 windows, median 8.9%, lowest 0.0%, highest 26.8%; as high as the wheel or higher 5 of 667 (0.7%)
+                           page way:     565 windows, median 8.8%, lowest 0.0%, highest 29.8%; as high as the wheel or higher 3 of 565 (0.5%)
+    paragraphs of hand 1   stretch way:  198 windows, median 10.3%, lowest 0.0%, highest 29.3%; as high as the wheel or higher 2 of 198 (1.0%)
+                           page way:     143 windows, median 10.0%, lowest 0.0%, highest 29.8%; as high as the wheel or higher 3 of 143 (2.1%)
+    labels                 stretch way:   26 windows, median 19.8%, lowest 5.1%, highest 37.1%; as high as the wheel or higher 8 of 26 (30.8%)
+                           page way:       5 windows, median 16.7%, lowest 7.0%, highest 21.4%; as high as the wheel or higher 0 of 5 (0.0%)
+    circles and rays       stretch way:   50 windows, median 14.5%, lowest 0.0%, highest 37.0%; as high as the wheel or higher 2 of 50 (4.0%)
+                           page way:      36 windows, median 13.8%, lowest 2.6%, highest 21.1%; as high as the wheel or higher 0 of 36 (0.0%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (20.9%): 1 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of labels (21.4%): 0 of 36
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (21.6%): 0 of 5
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (21.6%): 0 of 36
+
+  centre and the word outside: 19 units, 2 of 17 different stand nowhere else (11.8%)
+    paragraphs             stretch way: 1827 windows, median 6.2%, lowest 0.0%, highest 42.1%; as high as the wheel or higher 535 of 1827 (29.3%)
+                           page way:    1727 windows, median 6.2%, lowest 0.0%, highest 47.4%; as high as the wheel or higher 516 of 1727 (29.9%)
+    paragraphs of hand 1   stretch way:  543 windows, median 6.7%, lowest 0.0%, highest 36.8%; as high as the wheel or higher 197 of 543 (36.3%)
+                           page way:     488 windows, median 7.1%, lowest 0.0%, highest 47.4%; as high as the wheel or higher 179 of 488 (36.7%)
+    labels                 stretch way:   71 windows, median 16.7%, lowest 0.0%, highest 46.7%; as high as the wheel or higher 46 of 71 (64.8%)
+                           page way:      47 windows, median 15.8%, lowest 0.0%, highest 42.1%; as high as the wheel or higher 31 of 47 (66.0%)
+    circles and rays       stretch way:  138 windows, median 11.8%, lowest 0.0%, highest 52.6%; as high as the wheel or higher 73 of 138 (52.9%)
+                           page way:     126 windows, median 11.8%, lowest 0.0%, highest 33.3%; as high as the wheel or higher 67 of 126 (53.2%)
+    known answer, page way: windows of labels above the top twentieth of circles and rays (26.7%): 13 of 47
+    known answer, page way: windows of circles and rays above the top twentieth of labels (38.9%): 0 of 126
+    known answer, page way: windows of labels above the top twentieth of paragraphs of hand 1 (23.5%): 13 of 47
+    known answer, page way: windows of circles and rays above the top twentieth of paragraphs of hand 1 (23.5%): 11 of 126
+

@@ -1,0 +1,355 @@
+POZNÁMKY OPONENTKY: ČÁST „HISTORIE“ (workflow kolo-cim-je-psane, 9. 10. 2026 v noci)
+
+OTÁZKA
+RemoteFox, 9. 10. 2026 večer, doslova: „pokud je celý text šifrovaný; čím je šifrovaná šifrovací
+pomůcka? možná ty slova na ní nejsou šifrované? nebo jsou šifrované stejně jako popisky? zjisti“.
+Pomůcka je kolo na listu f57v (axiom pracovní stránky: kolo je šifrovací stroj).
+
+Moje úloha: vyvracet čtrnáct tvrzení hledačky části „historie“ (zpráva v zadání, její složka
+../, poznámky ../poznamky.txt). U pramenů otevřít citovaná místa; hledat protipříklady (pomůcka
+nebo klíč psaný znaky šifry, kniha psaná šifrou i s popisem pomůcky); u logické části hledat druh
+pomůcky, který ve výčtu chybí, a na položkách kola zkontrolovat, jestli „je to tam vidět“ platí.
+
+CO JSEM PŘEČETLA, NEŽ JSEM ZAČALA
+- skilly voynich a python-style;
+- remotefox_analyza_kola.md celé (1150 řádků; hledačka četla verzi o 1126 řádcích);
+- SYSTEM.md, docs/system/korpusy.md, VLASTNOSTI.md (Popisky a obrázky), EXPERIMENTY.md
+  („Jak pokusy spustit“, „Pasti při měření“);
+- remotefox_analyza_spojeni_dokumentu.md, kapitola „Kolo je dešifrovací pomůcka: jak ji použít“
+  včetně pokusů 1 až 17 (řádky 1 až 378);
+- ../poznamky.txt hledačky celé.
+
+PŘEDPOVĚDI (psáno před měřením na kole a před hledáním na webu; prameny hledačky, které leží
+v její složce, jsem v té chvíli už četla: Meister ř. 700 až 1583 a 18295 až 18430, Reeds celý,
+Láng celý, obrázky Mantova 1401, milánský nomenklátor, Rota runarum, Floron, tři listy Fontany)
+
+Měření na kole:
+ O1. Přepočet položek: počty ve tvrzeních 10 až 12 (185 = 51 + 68 + 31 + 35, 55 slov, 21 skupin
+     značek, 20 dvojic slov o znak vedle) vyjdou z joined() stejně. Čekám shodu; rozejít se může
+     jen třídění „samostatný znak / číslovaný znak“.
+ O2. Dvacet dvojic slov o jeden znak vedle (tvrzení 13) není nic zvláštního: 60 různých slov
+     vzatých z knihy jako sada popisků, kus kruhového textu nebo kus běžného textu dá obvykle
+     10 až 25 takových dvojic a kolo padne mezi 5 a 95 % aspoň u popisků a kruhů, ve všech
+     podobách korpusu. Nevyšlo by to, kdyby kolo leželo nad 95 % u všech druhů textu.
+     Síla: sadu s deseti zasazenými dvojicemi navíc test pozná nejvýš v polovině případů (odhad
+     podle rozptylu, který čekám kolem ±8).
+ O3. Kroky dvojic značek po řadě (tvrzení 11): u šesti různých dvojic s jednoznačným krokem je
+     jedna shoda kroku (6 a 6) to, co dá náhoda asi ve dvou případech ze tří. Kroky tedy neříkají
+     nic pro ani proti.
+ O4. Slovo oblečené do značek při dnešním čtení (21 skupin): „začíná první značkou a končí
+     jednou ze značek“ u dvou skupin; slova rozdaná mezi skupiny znovu dají dvě a víc v méně než
+     5 % případů. Samotné „začíná první značkou“ (jméno znaku, jako u Rota runarum) nebude víc,
+     než dá náhoda.
+ O5. Zrcadlo řady kolem devátého místa (`k` na 7., `t` na 11., `f`/`p` na 9.): tohle jsem viděla
+     dřív, než jsem cokoli psala, takže to předpověď není. Spočítám jen, jak často to dá řada
+     v náhodném pořadí, a označím to jako pohled po faktu.
+
+Hledání:
+ O6. Válec na f. 49r mnichovského Fontany je v literatuře veden jako zámek na písmena, ne jako
+     šifrovací stroj (odhad 70 %).
+ O7. Najdu aspoň jeden doložený případ klíče poslaného nebo zapsaného šifrou (odhad 50 %).
+ O8. Řada 17 znaků, kterou písař uměl zpaměti, existuje: 17 souhlásek (Meister s. 18 už čteno;
+     Dionysios Thrax k ověření).
+ O9. Kruhový diagram tajné abecedy bez latinského výkladu na témže obrazci existuje (ogham,
+     „Fionnovo okno“ v Book of Ballymote; odhad 70 %, z hlavy, neověřeno).
+
+==========================================================================================
+ČÁST A: PRAMENY HLEDAČKY, OTEVŘENÁ ZNOVU (co sedí, co nesedí, co v nich stojí navíc)
+==========================================================================================
+Jak čtu: texty a obrázky ve složce hledačky (../), řádky jsou řádky jejích souborů. „Viděla sama“ =
+četla jsem text nebo se dívala na obrázek. Co mám jen z výsledku hledání, říkám.
+
+A1. Meister 1906 (../stazene/meister1906/meister1906_djvu.txt), čtené řádky 700 až 1583, 2866 až
+    3090, 4205 až 4265, 12548 až 12637, 18295 až 18430.
+    SEDÍ s hledačkou: Lavindova knížka (s. 22, ř. 1561 až 1569); klíče 1379 s latinským nadpisem,
+    jménem protějšku a větou „… nichil habent importare“ nad prázdnými znaky (ř. 18308 až 18416);
+    klíč č. 4 nechává a až k a q až y stát za sebe a mění l m n o p (ř. 18351 až 18356, OCR);
+    klíč č. 12 „quia antiquam habuit dominus Caleatus de Malatestis tempore captionis mee“ (OCR má
+    Caleatus, hledačka v poznámkách Galeatus); kotouč kurie (ř. 3003 až 3079); cifra a mente
+    (ř. 12594 až 12631: Pietro, 10 až 29); s. 39 o výtisku Polygraphie u obou stran (ř. 2938 až 2940).
+    DROBNÉ NEPŘESNOSTI: otevřená abeceda Lavindových klíčů nemá vždy 20 písmen: č. 3 má
+    a až u, x y z, et, con (ř. 18336 až 18341), č. 4 má 22 písmen s k a y (ř. 18355), č. 8 má 21
+    s y (ř. 18378). Polygraphia: Meister píše v knize I 382 a v knize II 306 abeced, ve IV 118
+    (ř. 2900 až 2926); Wikipedie, kterou hledačka cituje, 384, 308 a 120.
+    CO V NĚM STOJÍ NAVÍC (hledačka ta místa nečetla):
+    a) s. 13 až 17 (ř. 893 až 1200), „Vokalsystem“: papežská tajná písma do Lavinda a ještě v 15.
+       století mění jen samohlásky a souhlásky nechávají stát. Benedikt IX. (1033) se psal
+       Thfpfklbctxs; lístek Jana Rigaldiho ze 14. století (pozn. 1 na s. 15): za samohlásku nejbližší
+       souhláska a naopak (a/b, e/f, i/k, o/p, u/x), s příkladem ve dvou řádcích, otevřeně a šifrou
+       („Sanctissime pater nova sunt …“ / „Sbnctksskmf pbtfr npxb sxnt …“).
+       → obě strany převodu v témž písmu jsou starší než rok 1401 (tvrzení 3 je podhodnocené).
+    b) s. 17, pozn. 1 (ř. 1197 až 1202): lístek 15. století (Arm. C fasc. 78 nr. 8) s klíčem
+       a e i o u = h k l m n, s poznámkou „Scias quod quandoque litera loco vocalis posita suum locum
+       retinet“ a s řádkem psaným šifrou; Meister ho tiskne „dmmlnk hndlnl hndltn2 tnn2 kt tlmnl“
+       a řešení dává sám (domine audivi auditum tuum et timui, Abakuk 3,2). Jestli na lístku stojí
+       i otevřené znění, z tisku neplyne; Meister píše „Folgt die chiffrierte Zeile“.
+    c) s. 18 (ř. 1233 až 1253), kuriální instrukce 15. století (Arm. C fasc. 78 nr. 1, vydal Sickel,
+       MIÖG XV, 372): samohlásky se prohodí (u o y e a pod a e i o u) a „Alie autem littere cassatis
+       tribus ultimis … scribantur ultima prima et econverso …, et quia numerus ipsarum aliarum
+       litterarum est dispar, loco medie littere, que est m, ponatur [znak]“. Pod tím dvě řady:
+           z x t s r q p n [znak] l k h g f d c b
+           b c d f g h k l   m    n p q r s t x z
+       Spočítala jsem: SEDMNÁCT písmen (b c d f g h k l m n p q r s t x z), prostřední je DEVÁTÉ (m)
+       a jen ono má výjimku. Je to klíč, který má obě strany v témž písmu, potřebuje JEDINOU řadu
+       (čte se proti sobě pozpátku) a otevřenou stranu dává pořadí abecedy.
+    d) s. 19 (ř. 1289 až 1415), společný nomenklátor dvou kuriálních klíčů 15. století: za jména
+       obyčejná latinská slova (papa = cardinalis vel prior, rex Francie = gubernator, rex Boemie =
+       venator, Dominus Mediolani = patronus, Catalani = porci, v druhém klíči naute, Rex Aragonum =
+       dux). → tvrzení 4 má oporu i v Meisterovi, ne jen na jednom obrázku.
+    e) s. 20 (ř. 1469 až 1482), list 15. století (Arm. C fasc. 78 nr. 4) popisuje čtyři tajné způsoby
+       psaní a ukázky dává JEN ŠIFROU: „… ut hic: lncrlstq scntlsslmq pctrl gt dqmlnq syq gc“.
+       Rozluštila jsem sama podle pravidla z téhož listu (za samohlásku druhá souhláska za ní):
+       „In Cristo santissimo patri et domino suo etc“, tedy adresní formule, kterou každý klerik znal.
+       → ukázka převodu bez otevřené věty je doložená; otevřené znění je v hlavě.
+    f) s. 38 (ř. 2885 až 2897), o Steganographii: „selbst die Regeln für die Anwendung der
+       Geheimschriften sind in Beschwörungen verborgen“ (pravidla užití jsou sama schovaná šifrou).
+       Stojí stránku před místem, které hledačka cituje k tvrzení 2 („ničím“).
+    g) s. 13, pozn. 3 (ř. 935 až 954) a s. 59 (ř. 4235 až 4247): klíč se vkládá do listu jako cedula,
+       ručí pečeť a posel; nuncius si šifru přebírá osobně, s ústním poučením, a stvrzuje shodu obou
+       exemplářů. → pro kanceláře tvrzení 2 drží.
+
+A2. Reeds 1998 (../reeds1998_text.txt). Hledačka četla s. 2 až 5 (ř. 40 až 190). Četla jsem celé.
+    SEDÍ: s. 3 (ř. 105 až 115): zaklínadla knih I a II jsou „encrypted instructions“; každé druhé
+    písmeno každého druhého slova; 159 ze 180 stran; vznik ca. 1499 až 1500.
+    NAVÍC (s. 8 až 16, ř. 319 až 610; pozn. 29, ř. 993 až 997):
+    - Kniha III: tabulky čísel, které se tváří jako astronomická data, jsou kryptogramy. Předmluvová
+      tabulka („Mansiones spirituum cum planetis“) je klíč („a form of key“, „a primitive form of
+      Vigenère table“): 21 jmen duchů po třech pod planetami, u každého tři čísla; otevřená abeceda
+      v ní napsaná není, plyne z pořadí (abeceda pozpátku po blocích 25 čísel).
+    - Ve spodní části téže tabulky stojí čísla 631, 627, 626, 628 u jmen Wenasor, Schamaryo,
+      Thubrays, Tzatzraym: dávají W, Sch, Th, Tz, počáteční písmena těch jmen („a memory aid“), a ve
+      sloupcích 7 a 8 podpis IOANNES psaný šifrou. Klíč tedy nese položky psané šifrou samou
+      a otevřenou stranu má schovanou ve jménech.
+    - Tabulka A (Tabula punctualis): tentýž text ČTYŘIKRÁT za sebou ve čtyřech rozsazích čísel
+      (626 až 650, 651 až 675, 676 až 700, 701 až 725): „gaza frequens libicos duxit carthago
+      triumphos“. Pozn. 29: věta má každé písmeno latinské abecedy, je to dobový pangram. Tabulky F
+      a G ji mají znovu; tabulka E má „miserere mei deus secundu magnum donum tuum amen“ (Ž 50,3).
+      Otevřeně není v tabulkách nic z toho.
+    → kniha z doby kolem 1500, která má klíč i ukázky zapsané vlastní šifrou a ukázkou je abecední
+      věta opakovaná čtyřikrát. Druhá věta tvrzení 8 („nenašla“) a tvrzení 7 tím padají.
+
+A3. Láng 2026 (../lang2026_text.txt, četla jsem celé; obrázky 6 a 7 viděla).
+    - odd. 5.1: Liber runarum „explains how to write the names of the spiritual forces of certain
+      planets in a cryptic alphabet“; Rota runarum stojí „one hundred and fifty folios before the
+      main text“ (text f. 348, kolo f. 199r). Na obrázku: vnitřní pás velké znaky, u nich a ve
+      vnějším pásu jména latinkou (čtu sol, tyr, hagel). Je to tedy kolo TAJNÉ ABECEDY se jmény
+      znaků, ne „kolo, které nic nešifruje“ (tvrzení 14), a výklad nestojí vedle (tvrzení 9).
+    - odd. 2: Llullova čtvrtá figura nese jen písmena B až K; ta jsou kód („translate his question
+      into the language of the Ars“, BDTB = otázka); významy jsou v jiné figuře.
+    - odd. 6.2: Fontanovy texty „almost entirely in a simple substitution cipher“; „Fontana does not
+      refer to the possibility of using his machines for encryption“. Sedí s hledačkou.
+
+A4. Reprodukce klíčů (viděla sama): Mantova 1401 (abeceda a pod ní táž abeceda pozpátku; uprostřed
+    stojí n l m k, tedy l a m jsou prohozené, aby m nevyšlo samo na sebe; pod a, e, o, u znaky
+    navíc); milánský nomenklátor (čtu přes čtyřicet obyčejných latinských slov na straně šifry: aut,
+    vel, plus, flos, ad, fac, dic, quis, tum, tam, forsan, et, velut, gens, inde, quidem, stat, fert,
+    sunt, est, hic, hec, hoc, res, rex, cur, tot, sub, ab, dant, cor, quot, victor, trans, quem,
+    hanc, hunc, vir, ast, tres, pax, dos, ius, sors); milánská abeceda (pod písmeny stojí jako znaky
+    šifry i latinská písmena a číslice: pod A x, pod b 7, pod d 4, pod f a, pod g h, pod m 8, pod
+    o b, pod q 9, pod s k, pod u H); mantovský klíč 1450 (5 × 12 slabik). Kotouč kurie: čísla 2 až 9
+    třikrát (24 políček), na pásu slov čtu 21 jmen a 3 prázdná políčka (hledačka 15); Re Philippo,
+    Duca d'Alba a Duca Ottavio jsou jména 50. let 16. století.
+    → na dobových klíčích se otevřená strana pozná podle toho, že stojí nahoře a po pořádku, ne
+      podle písma; strana šifry bývá z latinských písmen a číslic.
+
+A5. Studie DECODE (../keydesign2021_text.txt, ../megyesi2022_text.txt): čísla sedí (1 116; 41 %
+    přepsaných; 72 %; 19 %; sedm jazyků; 1 665, 1 610, 1 384). Procenta jsou z přepsaných klíčů.
+    Navíc odd. 5.1.3: 32 % klíčů má prázdné znaky, tedy znaky šifry bez otevřeného protějšku, a to
+    záměrně.
+
+==========================================================================================
+ČÁST B: CO JSEM NAŠLA NAVÍC (skeny a web)
+==========================================================================================
+B1. Fontana, BSB Cod. icon. 242, listy, které hledačka neviděla (stažené do stazene/bsb_*/ skriptem
+    fetch_leaves.py, výpis fetch_leaves_run.txt; viděla sama):
+    - f. 1r: nad pozdějším titulem „Bellicorum instrumentorum liber, cum figuris et fictitijs
+      literis conscriptus“ a pod šesti vybledlými řádky textu stojí ŘADA 21 RŮZNÝCH ZNAKŮ FONTANOVY
+      ŠIFRY za sebou, nad dvěma z nich je připsaný další znak. Latinské písmeno u nich nestojí
+      žádné. Je to abeceda šifry po pořádku: kroužek s čárkou vlevo na 1. místě, s čárkou nahoru na
+      5., holý kroužek na 9., s čárkou dolů na 13., s čárkou vpravo na 19. (a e i o u v abecedě
+      a b c d e f g h i l m n o p q r s t u x y), křížek na 20. (x), osmička na 17. (s).
+      Ověřila jsem to na f. 70r, kde známe otevřené znění z Pellingovy recenze („Habes modum cum
+      lanterna …“): první slovo je znak, „–o“, dva znaky podobné d, osmička (h a b e s); druhé
+      a třetí slovo mají na svých místech o (kroužek s čárkou dolů), d (4. znak řady), u (kroužek
+      s čárkou vpravo) a c (3. znak řady). Popis samohlásek („i“ holý kroužek, ostatní s čárkou
+      vlevo, nahoru, dolů, vpravo) mám i z výsledku hledání (stephenbax.net, cituje Omonta; stránku
+      samu mi server nevydal).
+      Obrázek: obrazky/fontana_bsb_cod_icon_242_f1r_abeceda_sifry.png (skript
+      fontana_row_figure.py; tmavě písmena ověřená, šedě jen podle pořadí).
+      MEZE: kdo a kdy řadu napsal, nevím (dva znaky jsou jiným, světlejším inkoustem); pergamen pod
+      řadou je setřený, takže nevyloučím, že pod ní něco stálo. Edici (Battisti 1984, Kranz 2014)
+      jsem neviděla.
+      → kniha psaná šifrou, doba a kraj nejblíž (kolem 1420 až 1430, Benátsko), má klíč zapsaný jen
+        znaky šifry; otevřenou stranu dává pořadí abecedy. Řada sedmnácti na f57v je téhož druhu.
+    - f. 49r celý: válec se šesti prsteny písmen má nahoře závoru na dvou čepech a vpravo hřídel
+      s komorami; pod ním tři kotouče (prsten, kotouč s patnácti dírkami, kotouč s klíčovou dírkou
+      a třemi kolíky). Na listu není text. Podle stavby je to visací zámek na písmena. Dva druhotné
+      zdroje to říkají taky: vlákno voynich.ninja 2714 (MarcoP, 1. 4. 2019: německý pramen vede
+      zařízení na 42r a 49r jako „Kombinationsschloß“; pramen sám je za přihlášením) a aljazaribook.com
+      („the first alphabet lock in Europe is probably the work of Giovanni Fontana“, 1420 až 1430).
+      Předpověď O6 vyšla, na druhotných zdrojích.
+    - f. 41v („Speculum ingeniosum et admirabile“ a šifra), f. 42r („Regule speculorum de
+      incidentibus radiis“ a šifra): nadpis otevřeně, výklad šifrou, v kresbě nic. Sedí s hledačkou.
+    - f. 42v: čtyři odstavce šifrou bez latinského nadpisu, pod nimi dva řádky latinsky; v kresbě
+      (truhlice se závorou a stupňovitý kus) stojí otevřeně číslice 4, 3, 2. Popisky v kresbě jsou
+      tedy i tady otevřené; nadpis ale každý list nemá.
+    - f. 70v a list Iv jsou prázdné, VSa je exlibris; klíč s latinkou jsem na nich nenašla.
+B2. Chrysoloras, Erotemata (tisk 1484; sourcelibrary.org, s. 12, strojový překlad, četl nástroj):
+    24 písmen, 7 samohlásek, „How many consonants? Seventeen“, 8 polosamohlásek a 9 němých.
+    Chrysoloras učil řečtinu ve Florencii od roku 1397 (z hlavy). → řada o 17 členech, kterou
+    vzdělaný písař té doby uměl zpaměti, existuje dvakrát: 17 řeckých souhlásek a 17 „ostatních
+    písmen“ latinské abecedy (A1c). Předpověď O8 vyšla. Pracovní stránka má 17 latinských souhlásek
+    jako hádání od 8. 10. (remotefox_analyza_spojeni_dokumentu.md, ř. 647); hledačka četla jen
+    ř. 1 až 378.
+B3. Book of Ballymote, f. 170r (1390; sken z Wikimedia, stazene/ballymote_0/, malé rozlišení):
+    traktát o tajných podobách oghamu má dole tři obrazce, mezi nimi kruhový „fege finn“ (pět
+    soustředných kruhů, ogham na čtyřech ramenech) a „rothogam“ (kruh ve čtyřech čtvrtinách, písmeno
+    je počet opakování písmene c v dané čtvrtině). U kruhů jsou popisky; jestli jsou u jednotlivých
+    znaků drobné latinské glosy, v tomhle rozlišení nerozliším. Předpověď O9 tedy NEPOTVRZENA:
+    obrazec existuje, „bez latinského výkladu“ říct neumím.
+B4. Klíč poslaný nebo zapsaný šifrou v kanceláři (předpověď O7): cíleným hledáním jsem nenašla nic.
+    V užším smyslu („klíč zapsaný znaky šifry“) vyšla na Fontanovi a Trithemiovi, v diplomatické
+    praxi ne.
+
+==========================================================================================
+ČÁST C: MĚŘENÍ NA KOLE (čísla opsaná z výpisů)
+==========================================================================================
+Skripty: wheel_material.py (kolo podle joined(); kniha bez f57v v pěti podobách; řez slov kola
+pravidly naučenými na rukopisu bez f57v), wheel_counts.py → wheel_counts_run.txt (první běh
+wheel_counts_run_first.txt, bez nuly „z řady samé“ a bez přísné míry), near_pairs.py →
+near_pairs_run.txt (první běh near_pairs_run_first.txt, tatáž čísla, kratší výpis).
+
+C1. Přepočet položek (wheel_counts, oddíl 1 a 2). Sedí s hledačkou: 185 položek (51 + 68 + 31 + 35),
+    55 slov, 107 samostatných znaků, 4 značky o dvou znacích, 19 číslovaných; 65 psaných a 60
+    různých slov kola. Předpověď O1 vyšla.
+    Řada, jak ji čte přepis: 16 různých znaků na 17 místech, `r` stojí na 4. a 12. místě. Podmínku
+    „bez opakování uvnitř“, kterou si hledačka u druhu 2 sama dala, řada plní jen v našem čtení
+    (12. místo jako jiný znak); ve zprávě vyhodnocená není.
+C2. Znaky řady v knize bez f57v (oddíl 3): o 25 607, l 10 626, d 13 172, r 7 559, v 1, x 34,
+    k 10 171, m 1 064, f 420 a p 1 460, 169 1×, t 6 067, 170 0×, 171 0×, y 17 890, c 175, 172 1×.
+    „Pět míst jsou znaky, kterými kniha nepíše“ sedí; šesté, `x`, píše 34krát.
+C3. Je druhá řada téže zásoby opravdu pryč? (oddíl 4)
+    Míra: kolik ze 17 znaků řady (169 a v zvlášť, f a p jako dva) stojí mezi samostatnými znaky
+    prstence. Malý vzorek: prstenec 4 má 28 samostatných znaků; míra rozliší „zásobu textu“ (nejvýš
+    11) od „zásoby řady“ (medián 14), ale ne „náhodný výběr z řady“ od „skoro úplné řady“.
+    Kontrola se známou odpovědí: každý znak řady jednou a zbytek z textu dá 17 ze 17.
+    Nula: 28 znaků losovaných z textu odstavců ruky 1: pokrytých znaků řady 5 % 5, medián 6, 95 % 8,
+    nejvíc 11; ze značek prstenců 1 a 3: 7, 9, 10, nejvíc 11.
+    Kolo: prstenec 4 má 14 ze 17 (170 171 c d f k l m o r t v x y; chybí 169, 172, p; navíc s);
+    tolik nedalo žádné z 20 000 losování z textu ani ze značek. 28 znaků losovaných z řady samé dá
+    medián 14 (12 až 16), prstenec 4 je tedy to, co dá výběr z řady. Znaky 170, 171, c a t stojí
+    samostatně jen ve čtvrtém prstenci, mezi značkami prstenců 1 a 3 nikdy.
+    → zásoba řady ve čtvrtém prstenci je; úplná řada (každý znak jednou, políčko proti políčku) ne.
+    Co test nevidí: jestli je pořadí znaků čtvrtého prstence k něčemu; loukotě jsou na stránce.
+C4. Skupiny značek a slovo za nimi (oddíl 5). 21 skupin, 20 má za sebou slovo, 12 z nich má dvě
+    značky. Slovo začíná první značkou u 2, končí jednou ze značek u 4, obojí u 2 (`o d` `okeeod`,
+    `l o` `lkeeol`); obě tahle slova končí OBĚMA značkami.
+    Nula (20 slov rozdaných mezi skupiny znovu, 20 000krát): „začíná první značkou“ 2 a víc
+    v 0,4894; „končí jednou ze značek“ 4 a víc v 0,2073; „obojí“ (vymezení hledačky) 2 a víc
+    v 0,0944; „začíná první značkou a končí všemi značkami“ (vymezení stránky, I68) 2 a víc v 0,0050.
+    Kontrola se zasazeným signálem (slovo složené z vlastních značek kolem jádra): přísná míra pozná
+    2 zasazené vždy (1,000), 1 zasazené ve 0,140; míra hledačky pozná 2 zasazené jen ve 0,393 a až
+    3 vždy.
+    Předpověď O4: nevyšla pro vymezení hledačky (čekala jsem pod 5 %, je 9,4 %), vyšla pro přísné
+    (0,5 %); „začíná první značkou“ samo není víc než náhoda (vyšlo). Čtení „znak a jeho jméno“
+    (jako u Rota runarum) tím oporu nemá: slovo začíná svou značkou jen u těch dvou.
+C5. Kroky dvojic značek po řadě (oddíl 6). Šest různých dvojic má oba znaky v řadě jednou (f o,
+    l m, l o, o d, o k, y f); různých kroků je mezi nimi 5 (6 mají `l m` i `o k`). Znaky na
+    náhodných místech řady dají 5 nebo méně různých kroků v 0,610 případů. Předpověď O3 vyšla
+    (čekala jsem „asi dva ze tří“). Jedno nastavení (jeden krok) by test poznal, několik nastavení
+    od náhody nepozná: a nastavení měněné po třech čtyřech slovech je doložené (kotouč kurie,
+    Alberti). „Jedno nastavení to není“ tedy druh 1 neoslabuje.
+C6. Řada proti sobě pozpátku (oddíl 7). Proti sobě stojí o–172, l–c, d–y, r–171, v–170, x–r,
+    k–t, m–169v; deváté místo (f, f, p, p) stojí samo proti sobě a je to jediné místo, kde se
+    čtvrtiny liší. Žádná z deseti různých dvojic značek není dvojice protějšků. Dva dané znaky stojí
+    proti sobě náhodou v 8 ze 136 případů (0,0588); že jediné proměnlivé místo je prostřední, 1 ze 17.
+    Je to pohled po faktu, ne test, a na pracovní stránce to stojí od 8. 10. („Geometrie kola“).
+    Co k tomu přidávám z pramenů: klíč s abecedou pozpátku je přesně ten doložený druh, který
+    potřebuje jedinou řadu a má výjimku pro prostřední písmeno (A1c: řada 17, výjimka na 9. místě;
+    Mantova 1401: prohozené l a m uprostřed).
+    Proti prostému čtení „řada = 17 souhlásek po pořádku a text se jimi píše“ mluví C2: nepsané
+    znaky by vyšly na g, n, r, s a z (v řeckém pořadí na θ, ξ, σ, τ, ψ), tedy na nejčastější
+    souhlásky, a `k`, které kniha píše 10 171krát, na latinské k.
+C7. Dvojice slov o jeden znak vedle (near_pairs). Míra: počet dvojic různých jednotek o dvou a více
+    znacích, které se liší jedním znakem (záměna, přidání, vypuštění), mezi různými jednotkami sady.
+    Nula: úsek knihy bez f57v, jednotky jdoucí za sebou, tak dlouhý, aby měl stejně různých jednotek
+    jako kolo v té podobě; 2 000 úseků pro každý druh textu.
+    Jak je psán: kolo má 60 různých slov a 20 dvojic (týchž dvacet jako hledačka).
+      popisky:          5 % 10, medián 19, 95 % 41; 20 a víc v 0,486 úseků
+      kruhy a paprsky:  5 % 17, medián 31, 95 % 44; 20 a víc v 0,898
+      odstavce ruky 1:  5 % 25, medián 46, 95 % 67; 20 a víc v 0,991
+      odstavce všech:   5 % 23, medián 41, 95 % 63; 20 a víc v 0,981
+    Opatrný řez: kolo 64 jednotek, 39 dvojic; popisky medián 54 (0,918), kruhy 54 (0,942),
+      ruka 1 75 (0,998). Volný řez: kolo 65, 51 dvojic; popisky 66 (0,870), kruhy 69 (0,980), ruka 1
+      78 (0,982). Samostatná slova: kolo 64, 56 dvojic; popisky 60 (0,651), kruhy 58 (0,605), ruka 1
+      72 (0,853). Bucket: kolo 66, 49 dvojic; popisky 46 (0,433), kruhy 50 (0,559), ruka 1 61 (0,797).
+    Kontrola „nic k vidění“: (a) hranice 95 % z jedné půlky stránek, úseky z druhé: odstavce 0,035
+      až 0,057 (drží), popisky 0,000 a 0,137, kruhy 0,008 a 0,257 (nedrží: stránky popisků a kruhů
+      se mezi sebou liší, nula pro ně není jedna); (b) tytéž jednotky v náhodném pořadí: přes hranici
+      0,000 (popisky medián 14, kruhy 27, ruka 1 37); ani proti téhle nule kolo nevyčnívá (0,107
+      u popisků).
+    Kontrola se zasazeným signálem (v úseku nahrazeno k jednotek jednotkou o znak vedle od jiné
+      jednotky úseku), jak je psán: 20 zasazených zvedne medián popisků z 19 na 32 a přes hranici
+      projde 0,143 úseků (kruhy 0,284, ruka 1 0,075); 10 zasazených 0,079 (popisky).
+    → Předpověď O2 vyšla v hlavním (20 není nic zvláštního; kolo leží mezi 5 a 95 % u popisků
+      a kruhů ve všech podobách), můj odhad „10 až 25“ platil jen pro popisky, text dává dvakrát
+      tolik; síla je ještě menší, než jsem čekala.
+    Co test nevidí: sada 60 slov neunese ani 20 schválně udělaných dvojic. Neříkám tedy „na kole
+      nejsou příklady kroku tvar na tvar“; říkám, že počet 20 je medián sady popisků a jako doklad
+      neváží nic.
+
+==========================================================================================
+ČÁST D: DRUHY POMŮCKY, KTERÉ VE VÝČTU CHYBĚJÍ
+==========================================================================================
+D1. Klíč s abecedou pozpátku: jedna řada čtená proti sobě (Mantova 1401; Meister s. 18). Hledačka
+    má Mantovu jako příklad druhu 1, ale u kola pak žádá druhou řadu. Co by muselo být vidět: jedna
+    řada v pevném pořadí a zvláštní zacházení s prostředním místem. Na kole: je (C6), a nic víc.
+D2. Ukázka psaná jen šifrou, otevřené znění zpaměti (Meister s. 17 a 20; Trithemius: abecední věta
+    čtyřikrát, žalm). Co by muselo být vidět: krátký text opakovaný ve více nastaveních, nebo řada,
+    kde je každý znak jednou. Na kole: řada, kde je každý znak jednou, čtyřikrát; opakování se ale
+    neliší (jen 9. místo), kdežto u Trithemia jsou čtyři různé abecedy.
+D3. Abeceda šifry po pořádku bez otevřené strany (Fontana f. 1r). To je druh 2 hledačky, jen
+    s doloženým vzorem z doby a kraje rukopisu.
+D4. Kolo, které nepřevádí, ale skládá nebo losuje (Llullova čtvrtá figura, volvely losovacích knih):
+    pomůcka, která otevřenou stranu nemá z povahy věci. Hledačka je má pod „žádná pomůcka“. Co by
+    muselo být vidět: prstence s kusy, které se skládají. Neměřila jsem.
+D5. Zámek na písmena (Fontana f. 49r): zařízení s abecedami na prstencích, které nic nešifruje.
+D6. Otevřená strana kreslená, ne psaná (čtyři postavy středu jako označení čtvrtin): bez pramene,
+    jen moje poznámka.
+
+==========================================================================================
+JAK DOPADLY PŘEDPOVĚDI
+==========================================================================================
+O1 vyšla (počty sedí). O2 vyšla v hlavním, odhad rozsahu pro běžný text ne. O3 vyšla (0,610).
+O4 nevyšla pro vymezení hledačky (0,0944), vyšla pro přísné (0,0050). O5 nebyla předpověď.
+O6 vyšla na druhotných zdrojích a na stavbě kresby. O7 nevyšla pro kanceláře; pro knihy psané
+šifrou ano (Fontana f. 1r, Trithemius). O8 vyšla. O9 nepotvrzena.
+Co jsem nepředpověděla: abecedu Fontanovy šifry na prvním listu jeho rukopisu; řadu 17 souhlásek
+s výjimkou na 9. místě v Meisterovi; abecední větu čtyřikrát za sebou u Trithemia; že hledaččino
+volnější vymezení „oblečeného slova“ je slabší než to, co už stojí na stránce.
+
+MEZE
+- Fontanovu řadu čtu sama ze skenu, bez edice; ruku a dobu zápisu neznám.
+- Meistera čtu v OCR; u dvou lístků s příkladem nevím, jestli originál nese i otevřené znění.
+- Chrysoloras: strojový překlad stránky tisku 1484, přečtený nástrojem.
+- Měření jsou na jednom listu o 65 slovech; C4 až C6 jsou uvnitř kola a podoby korpusu se jich
+  netýkají; C7 je ve všech pěti podobách.
+- Nic z toho neříká, čím kolo je. Říká to jen, které věty zprávy unesou čísla a prameny.
+
+CHYBY V KÓDU HLEDAČKY (../wheel_listed.py)
+- Zásoba řady se bere jen z první čtvrtiny (rings[ROW][:QUARTER]), takže `p` z 9. místa třetí
+  a čtvrté čtvrtiny do ní v oddílu 3 nepatří; na vypsaná čísla to vliv nemá (samostatné `p`
+  v prstencích 1, 3 a 4 není).
+- Oddíl 3 vypisuje `r` mezi „never alone“ dvakrát (kosmetika).
+- Čísla skriptu jsem přepočítala nezávisle (jiný výpočet dvojic, vlastní třídění položek): sedí.
+- Skript nemá nulu ani kontrolu, jak sám říká; věty „jedno nastavení to není“ a „20 dvojic“ z něj
+  proto neplynou jako nálezy.
+
+SOUBORY (všechny v této složce)
+ skripty: wheel_material.py, wheel_counts.py, near_pairs.py, fetch_leaves.py, fontana_row_figure.py
+ výpisy: wheel_counts_run.txt (+ _run_first), near_pairs_run.txt (+ _run_first), fetch_leaves_run.txt,
+         fontana_row_figure_run.txt
+ obrázek k ukázání: obrazky/fontana_bsb_cod_icon_242_f1r_abeceda_sifry.png
+ stažené listy: stazene/bsb_1r, bsb_1r_rada, bsb_1r_rada_leva, bsb_1r_rada_prava, bsb_1r_horni, bsb_41v,
+         bsb_42r, bsb_42v, bsb_49r, bsb_70v, bsb_Iv, bsb_VSa, bsb_70r_radek1_levy, bsb_70r_radek1_pravy,
+         bsb_70r_radky23, ballymote_0 až 2

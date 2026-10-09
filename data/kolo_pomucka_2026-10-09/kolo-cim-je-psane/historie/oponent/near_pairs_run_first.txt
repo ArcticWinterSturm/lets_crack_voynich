@@ -1,0 +1,197 @@
+words of the wheel: 65 written, 60 different
+
+=== written ===
+wheel: 65 units, 60 different of 2 glyphs and more, pairs one glyph apart 20
+  aiin/daiin, aiin/saiin, ar/dar, ar/sar, daiin/daiir, daiin/saiin, daiir/dar, dal/dar, dal/ddal, dar/daro, dar/sar, dkedar/kedar, okal/otal, okeely/okeey, okees/okeey, okeey/okey, okey/otey, otey/oty, oty/yty, sher/shes
+
+  labels: 1159 units in the book
+    null, runs with 60 different units: pairs 5 % 10, median 19, 95 % 41, most 57; the wheel has 20; as many or more in 0.486 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.000 and 0.137 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.042 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.061 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.079 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.143 of the runs
+
+  circles and rays: 2518 units in the book
+    null, runs with 60 different units: pairs 5 % 17, median 31, 95 % 44, most 56; the wheel has 20; as many or more in 0.898 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.008 and 0.257 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.069 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.079 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.118 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.284 of the runs
+
+  paragraphs of hand 1: 10481 units in the book
+    null, runs with 60 different units: pairs 5 % 25, median 46, 95 % 67, most 85; the wheel has 20; as many or more in 0.991 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.035 and 0.052 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.038 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.042 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.048 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.075 of the runs
+
+  paragraphs of all hands: 34863 units in the book
+    null, runs with 60 different units: pairs 5 % 23, median 41, 95 % 63, most 83; the wheel has 20; as many or more in 0.981 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.057 and 0.047 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.038 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.043 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.038 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.064 of the runs
+
+=== careful ===
+wheel: 81 units, 64 different of 2 glyphs and more, pairs one glyph apart 39
+
+  labels: 1470 units in the book
+    null, runs with 64 different units: pairs 5 % 37, median 54, 95 % 82, most 93; the wheel has 39; as many or more in 0.918 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.000 and 0.195 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.033 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.022 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.019 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.026 of the runs
+
+  circles and rays: 2967 units in the book
+    null, runs with 64 different units: pairs 5 % 38, median 54, 95 % 73, most 86; the wheel has 39; as many or more in 0.942 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.042 and 0.063 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.018 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.039 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.045 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.039 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.067 of the runs
+
+  paragraphs of hand 1: 11562 units in the book
+    null, runs with 64 different units: pairs 5 % 52, median 75, 95 % 100, most 129; the wheel has 39; as many or more in 0.998 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.014 and 0.090 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.004 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.050 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.044 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.023 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.022 of the runs
+
+  paragraphs of all hands: 40530 units in the book
+    null, runs with 64 different units: pairs 5 % 47, median 70, 95 % 94, most 127; the wheel has 39; as many or more in 0.990 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.023 and 0.106 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.035 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.030 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.012 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.019 of the runs
+
+=== loose ===
+wheel: 86 units, 65 different of 2 glyphs and more, pairs one glyph apart 51
+
+  labels: 1548 units in the book
+    null, runs with 65 different units: pairs 5 % 45, median 66, 95 % 84, most 90; the wheel has 51; as many or more in 0.870 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.090 and 0.017 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.055 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.043 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.056 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.082 of the runs
+
+  circles and rays: 3225 units in the book
+    null, runs with 65 different units: pairs 5 % 55, median 69, 95 % 84, most 103; the wheel has 51; as many or more in 0.980 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.027 and 0.077 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.020 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.047 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.053 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.052 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.081 of the runs
+
+  paragraphs of hand 1: 12153 units in the book
+    null, runs with 65 different units: pairs 5 % 56, median 78, 95 % 106, most 133; the wheel has 51; as many or more in 0.982 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.041 and 0.050 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.047 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.033 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.038 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.025 of the runs
+
+  paragraphs of all hands: 42401 units in the book
+    null, runs with 65 different units: pairs 5 % 53, median 76, 95 % 100, most 133; the wheel has 51; as many or more in 0.975 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.032 and 0.066 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.037 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.032 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.019 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.021 of the runs
+
+=== standing ===
+wheel: 88 units, 64 different of 2 glyphs and more, pairs one glyph apart 56
+
+  labels: 1564 units in the book
+    null, runs with 64 different units: pairs 5 % 38, median 60, 95 % 84, most 97; the wheel has 56; as many or more in 0.651 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.000 and 0.141 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.055 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.065 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.045 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.055 of the runs
+
+  circles and rays: 2997 units in the book
+    null, runs with 64 different units: pairs 5 % 42, median 58, 95 % 74, most 94; the wheel has 56; as many or more in 0.605 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.011 and 0.078 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.053 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.046 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.046 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.067 of the runs
+
+  paragraphs of hand 1: 11497 units in the book
+    null, runs with 64 different units: pairs 5 % 48, median 72, 95 % 96, most 115; the wheel has 56; as many or more in 0.853 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.049 and 0.070 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.002 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.043 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.047 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.033 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.028 of the runs
+
+  paragraphs of all hands: 38717 units in the book
+    null, runs with 64 different units: pairs 5 % 43, median 65, 95 % 89, most 112; the wheel has 56; as many or more in 0.744 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.037 and 0.063 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.042 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.034 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.028 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.025 of the runs
+
+=== bucket ===
+wheel: 80 units, 66 different of 2 glyphs and more, pairs one glyph apart 49
+
+  labels: 1357 units in the book
+    null, runs with 66 different units: pairs 5 % 31, median 46, 95 % 70, most 81; the wheel has 49; as many or more in 0.433 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.003 and 0.234 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.044 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.050 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.047 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.051 of the runs
+
+  circles and rays: 2638 units in the book
+    null, runs with 66 different units: pairs 5 % 30, median 50, 95 % 63, most 69; the wheel has 49; as many or more in 0.559 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.006 and 0.133 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.022 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.052 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.059 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.086 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.162 of the runs
+
+  paragraphs of hand 1: 10330 units in the book
+    null, runs with 66 different units: pairs 5 % 38, median 61, 95 % 91, most 117; the wheel has 49; as many or more in 0.797 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.035 and 0.074 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.042 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.043 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.029 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.028 of the runs
+
+  paragraphs of all hands: 34730 units in the book
+    null, runs with 66 different units: pairs 5 % 35, median 54, 95 % 78, most 114; the wheel has 49; as many or more in 0.666 of the runs
+    nothing to see, halves of the pages: passes the 95 % point of the other half in 0.040 and 0.097 of the runs
+    nothing to see, the same units in random order: passes the 95 % point in 0.000 of the runs
+    planted, 3 units made one glyph apart from another unit of the run: passes the 95 % point in 0.046 of the runs
+    planted, 5 units made one glyph apart from another unit of the run: passes the 95 % point in 0.050 of the runs
+    planted, 10 units made one glyph apart from another unit of the run: passes the 95 % point in 0.046 of the runs
+    planted, 20 units made one glyph apart from another unit of the run: passes the 95 % point in 0.051 of the runs

@@ -1,0 +1,316 @@
+OPONENTURA ČÁSTI „DRUH“: jako co se chovají slova kola f57v
+==========================================================
+
+Otázka RemoteFox (9. 10. 2026 večer): „pokud je celý text šifrovaný; čím je šifrovaná šifrovací
+pomůcka? možná ty slova na ní nejsou šifrované? nebo jsou šifrované stejně jako popisky? zjisti“
+
+Moje úloha: devět tvrzení hledačky vyvrátit, ne potvrdit. Kde si nejsem jistá, beru tvrzení jako
+oslabené.
+
+Co jsem přečetla, než jsem měřila (9. 10. 2026, 22:50 až 23:00)
+---------------------------------------------------------------
+remotefox_analyza_kola.md (úvod, „Kde čteme kolo jinak než přepis“, „Prstence 1 a 3“, „Pět znaků“,
+„Slova kola“, „Střed“, „Sémantické teorie“ včetně „Čím je psané kolo samo“, „Dvě hypotézy o znacích
+textu“); SYSTEM.md; docs/system/korpusy.md; VLASTNOSTI.md (Slovník až Popisky a obrázky);
+EXPERIMENTY.md „Pasti při měření“; remotefox_analyza_spojeni_dokumentu.md kapitola „Kolo je
+dešifrovací pomůcka“ po „Pokusy“. Od hledačky: poznamky.txt, wheel_kind.py, všech devět měřicích
+skriptů a výpisy a_forms, h_check, i_transliteration, j_rings a tabulku podílů e_rates celé.
+Ze scripts/: unglued.py (Cutter, fits, read_source), corpus.py (build, letter_of, PatternCut,
+standing_alone, words_of, Token).
+
+Co ve zprávě napadám (zapsáno před vlastním měřením)
+----------------------------------------------------
+N1. NULA NEDRŽÍ ČETNOST SLOV. Všechny kusy knihy jsou řady slov jdoucích za sebou. Kolo má 24 slov
+    z 65, která nikde jinde nestojí (známo předem, I64). Čtenář „all“ má mezi rysy „kolikrát stojí
+    jinde“ a „stojí jinde v odstavci“; souvislý odstavec má slov psaných jednou kolem 14 %, takže ho
+    od kola odliší už jen tohle. Že kolo „není odstavcový text“ (tvrzení 2), „padá na stranu popisku“
+    (3), „je nejblíž popiskům“ (4), „střed se chová jako popisky“ (5) a „má tvar posledního slova“ (7)
+    může říkat jedinou věc, která se věděla: kolo má hodně vzácných slov. Správná nula: kus téže
+    třídy se stejným rozdělením vzácnosti, jaké má kolo (24 slov nikde jinde, 11 jinde 1 až 5×, 11
+    jinde 6 až 50×, 19 jinde 51× a víc), vzatý z jednoho místa knihy.
+N2. TVRZENÍ 1 JE Z DVOU TŘETIN TAUTOLOGIE. 41 slov kola z 65 jsou slova knihy, takže jsou „postavená
+    jako slova knihy“ z definice. O stavbě vypovídá jen 24 slov, která jinde nestojí; ta se mají
+    srovnat se slovy knihy psanými jednou, ne s kusy běžného textu.
+N3. PRÁH POPLACHU „NESLOVA“ JE NEJNIŽŠÍ Z TŘÍD, a nejnižší třída jsou popisky ruky 1 (283 slov, 4 kusy,
+    které se nepřekrývají), o kterých hledačka sama píše, že tam padá, co slovem není.
+N4. ŘETÍZKY STŘEDU (6): kontrola jsou devítice slov jdoucích za sebou, tedy slova všech délek. Nápisy
+    středu jsou dlouhé (známo: průměr 7,1 znaku). Dlouhé slovo mimo vzorec se na tři kusy rozpadne
+    snáz samo od sebe. A „po řezu jinde stojí 0,895 jednotek“ je z konstrukce: řez řeže jen na slova,
+    která stojí samostatně aspoň desetkrát.
+N5. ZNAČKY: z kola jsou vyhozené položky o jednom znaku (a vs, ar, yf, vo), z kusů knihy slova o jednom
+    znaku vyhozená nejsou. Srovnávají se tedy kusy, které nejsou stejně čtené.
+N6. VEDLEJŠÍ NÁLEZ (9): řezač opatrného řezu závisí na f57v i přes počty slov (práh „zbytek stojí
+    aspoň dvakrát“), ne jen přes kus „d“. Výpis sám ukazuje „vor: stored 'v o r'“, což kus „d“ není.
+N7. MÍRY VYBRANÉ PO PROHLÉDNUTÍ: kontrasty uvnitř ruky (d_contrasts) a tři prstence bez středu
+    (j_rings) přibyly po prvním běhu, řetízky po poplachu ve volném řezu; hledačka to píše. Ve tvrzení 4
+    stojí dva podíly z 24 (začátek na o, koncovka -y), vybrané po prohlédnutí tabulky.
+
+PŘEDPOVĚDI OPONENTKY (zapsané 9. 10. 2026 ve 23:00, před prvním vlastním měřením)
+---------------------------------------------------------------------------------
+O1. Kusy odstavců se vzácností kola (N1) přečte čtenář „all“ jako popisky (L1 nebo L4) ve víc než
+    70 % případů u všech tří rukou. „Jako popisky“ je tedy u čtenáře „all“ vzácnost.
+O2. Proti takovým kusům odstavců už kolo vyloučené nebude u rukou 2 a 3 (tak daleko jako kolo bude
+    ležet aspoň 2,5 % kusů); u ruky 1 vyloučené zůstane, kvůli lavici (ruka 1 píše ch i ve vzácných
+    slovech; kolo má lavici v 15 % slov).
+O3. V kontrastu popisek × odstavec (tvrzení 3) padnou kusy odstavců se vzácností kola na stranu
+    popisku ve víc než 90 % u všech tří rukou.
+O4. Slova zevnitř řádků se vzácností kola přečte čtenář místa (tvrzení 7) jako „poslední“ ve většině
+    případů (přes 50 %).
+O5. Devítice slov se vzácností středu (7 nikde, 1 jednou až pětkrát, 1 šestkrát až padesátkrát)
+    z odstavců a kruhů přečte čtenář „all“ jako popisky ve víc než 80 %; čtenář tvaru mezi takovými
+    devíticemi druh nepozná líp než v 60 % (náhoda 33 až 50 %).
+O6. 24 slov kola, která jinde nestojí, bude mít věrohodnost dvojic znaků pod mediánem slov knihy
+    psaných jednou (kolo má rkedam, defo, ddal, eeety, soefchees), ale daleko nad zamíchanými: čekám
+    5. až 30. percentil stejně velkých sad popisků psaných jednou a pod 5. percentilem sad
+    z odstavců. Jednotlivých slov pod prahem 2,5 % slov knihy psaných jednou čekám 3 až 6 (z náhody
+    by bylo 0,6).
+O7. Slova knihy stejně dlouhá jako čtyři řetízky středu (8 až 10 znaků), která nejsou ve vzorci, se
+    na tři a víc samostatných slov rozpadnou ve 30 až 50 %; táž slova se zamíchanými znaky v méně
+    než 10 %. Čtyři z devíti u středu pak nebudou víc, než dá délka (aspoň 5 % sad stejně dlouhých
+    slov knihy jich bude mít tolik).
+O8. Pravidlo znaku navíc (tvrzení 8) zabere u prvních slov řádků se vzácností kola ČASTĚJI než
+    u všech prvních slov (pravidlo chce zbytek desetkrát častější než celé slovo, to splní hlavně
+    vzácná slova): čekám 25 až 40 %. Tvrzení 8 tedy vzácností nepadne; čekám, že drží.
+O9. Ze 119 řádků, které opatrný řez dělí jinak, jich 5 až 20 nebude kvůli kusu „d“.
+O10. Bez slov o jednom znaku v kusech knihy se zařazení kola nezmění (L4 nebo C4, odstup od odstavců
+    přes 1 bit na slovo); slov o jednom znaku čekám v kruzích a paprscích 3 až 6 %, v odstavcích
+    pod 2 %.
+
+
+CO JSEM ZMĚŘILA (9. 10. 2026, 22:55 až 23:45)
+=============================================
+Čísla jsou opsaná z výpisů v téhle složce. Kde neříkám jinak, jde o podobu „jak je psán“ a čtenáře
+„all“; pět čísel za sebou jsou podoby jak je psán / opatrný řez / volný řez / samostatná slova /
+bucket. „Kus se stejnou vzácností“ = kus jedné třídy, který má v každé přihrádce vzácnosti tolik
+slov jako část kola (celé kolo 24 / 11 / 11 / 19: nikde jinde / 1 až 5× / 6 až 50× / 51× a víc),
+vzatý z jednoho místa třídy a čtený bez svých stránek (opp.py). Kontrola párování: podíl slov, která
+jinde nestojí, má každý takový kus 0,37 jako kolo.
+
+0. Opakování jejích skriptů (rerun_finder.py)
+---------------------------------------------
+Všech devět měřicích skriptů vyšlo do znaku stejně jako její uložené výpisy (a_forms 5 s, h_check
+2 s, i_transliteration 2 s, j_rings 16 s, b_not_words 187 s, c_kind 87 s, d_contrasts 108 s, e_rates
+9 s, f_position 81 s). Čísla ve zprávě jsem namátkou porovnala s výpisy: sedí, až na dvě místa.
+(a) „odstavce samy v 97 až 100 %“: v podobě samostatných slov je P2 93 %. (b) „naučená na
+popiscích pozná ruku na odstavcích v 54 %“ je jedno číslo z dvaceti, viz bod 5.
+
+1. Drží „není odstavcový text“ i proti kusům se stejnou vzácností? (o1_rarity.py)
+---------------------------------------------------------------------------------
+PŘEDPOVĚĎ O1 a O2 NEVYŠLA. Kusy odstavců se vzácností kola čte čtenář „all“ dál jako odstavce
+(druh správně P1 86 %, P2 86 %, P3 89 %; čtenář tvaru 95 / 96 / 95 %). Čtenář slovníku u nich
+nepozná nic (0 %), jak má být.
+- Celé kolo: kusů odstavců se stejnou vzácností leží tak daleko jako kolo 0,0 % u P1, P2 i P3 ve
+  všech pěti podobách (čtenáři all, tvar; dvojice znaků nejvýš 1,0 %). Tři prstence bez středu
+  (55 slov): nejvýš 1,0 %.
+- Co se pohnulo: popisky ruky 1 už vyloučené nejsou (0,0 % → 17,7 % / 11,0 / 0,0 / 2,1 / 5,7),
+  kruhy 4,3 → 19,7 %, paprsky 0,7 → 24,7 %. Na „nejde rozhodnout“ to nic nemění.
+- Prosté podíly proti kusům se stejnou vzácností: lavici má 15 % slov kola, odstavce 25 až 72 %
+  (P1), 28 až 58 % (P2), 26 až 62 % (P3), kruhy 16 až 46 %, paprsky 22 až 49 %, popisky ruky 4
+  13 až 45 %. Z 11 podílů leží kolo v rozsahu P1 u 10, L4 10, C4 9, P3 8, P2 7, R4 7, L1 6:
+  odstavce ruky 1 vylučuje z prostých podílů jen lavice.
+ZÁVĚR: tvrzení 2 pro ruce 1, 2 a 3 drží i proti tvrdší nule. Můj hlavní útok nevyšel.
+
+2. Odstavce, které se neučila: ruka 4 a ruka 5 (o7, o8, o9, o12)
+----------------------------------------------------------------
+Bez předpovědi; přidáno po bodu 1. P4 = 544 slov na 10 stránkách s kruhy (f67r1 41, f67r2 126,
+f67v2 34, f68r1 31, f68r2 37, f68v3 55, f68v2 44, f69r 36, f70r2 101, fRos 39). P5 = 874 slov na 7
+stránkách, z toho 495 na f57r, f66r a f66v, tedy na zbylých třech stranách archu s kolem.
+- Mezi devíti třídami (jejích sedm, P4, P5) jsou tři prstence bez středu řečeny (all / tvar /
+  dvojice znaků): P4 P4 P4 / L4 P4 P4 / L4 L4 P4 / P4 P4 P4 / P4 P4 P4. Celé kolo zůstává L4
+  (tvar v psané podobě P4); od P4 ho ale odlišit nejde: kusů P4 se stejnou vzácností leží tak daleko
+  22,3 / 12,0 / 0,0 / 20,0 / 21,3 %.
+- Prstenec 1 (30 slov): P4 P4 P4 / R4 R4 P4 / L4 L4 P4 / R4 R4 P4 / P4 P4 P4. Prstenec 3: C4 ve
+  všech podobách (jednou P5 u dvojic znaků), P4 nevyloučené (13 až 41 %). Střed: L1 nebo L4, P4
+  0,0 až 2,7 %.
+- P5: 0,0 % ve všech podobách u celku i prstenců, i se stejnou vzácností; druh P5 se pozná v 95 až
+  100 %. Kolo tedy není psané jako text zbytku svého archu.
+- Jak spolehlivé je „řečeno P4“ (o8, kusy 55 slov, třídy váží stejně): z kusů knihy řečených P4 je
+  odstavci ruky 4 jen 29 až 43 % (all), odstavci jakékoli ruky 51 až 69 %, rukou 4 v jakémkoli druhu
+  66 až 81 %; tvar 37 až 44 / 63 až 73 / 65 až 78 %; dvojice znaků 23 až 51 / 37 až 65 / 82 až 89 %.
+  Čte se tedy hlavně ruka 4, druh z toho jistý není.
+- Druhá cesta bez čtenáře (o8): z 11 prostých podílů prstenců leží v rozsahu P4 všech 11 (proti
+  kusům jdoucím za sebou i se stejnou vzácností), C4 10 / 10, P1 9 / 10, L4 8 / 9, R4 9 / 8, P5 7 / 6.
+  Přes podoby P4 11/11, 9/9, 11/11, 10/11, 9/10; L4 8/9, 10/11, 9/9, 8/9, 8/9.
+- Není to tím, že je P4 malá třída (o12): se všemi třídami zmenšenými na 283 slov (30 výběrů) jsou
+  prstence řečeny P4 v 30 / 6 / 8 / 17 / 21 výběrech ze 30 (all; jinak L4 18, 15 a 11), tvar 30 / 15 /
+  6 / 19 / 22, dvojice znaků 25 / 22 / 22 / 20 / 22. Kusy se zamíchanými znaky jdou k L1 (54 až
+  100 %), k P4 nejvýš v 16 %. Pravé kusy P4 jsou ale řečeny P4 jen v 16 až 35 %.
+ZÁVĚR: „jako odstavcový text ne“ platí pro ruce 1, 2, 3 a 5. Od souvislého textu ruky 4 kolo odlišit
+nejde a prstence se čtou nejčastěji jako on. Rozdíl nese ruka nebo oddíl, ne druh místa.
+
+3. Strana popisku (tvrzení 3): o1_rarity.py, o11_label_side_p4.py a její d_contrasts_run.txt
+--------------------------------------------------------------------------------------------
+PŘEDPOVĚĎ O3 NEVYŠLA: kusy odstavců se vzácností kola padají na stranu odstavce v 98 až 100 % (ruka
+1 a 2), v 64 až 90 % (ruka 4).
+- Celé kolo proti odstavcům se stejnou vzácností: ruka 1 a ruka 2 0,0 % ve všech podobách; ruka 4
+  24,3 / 12,7 / 0,0 / 21,0 / 20,7 % (ona 0,0 / 8,5 / 0,0 / 12,5 / 14,0 proti kusům jdoucím za sebou).
+- Stranu popisku dělá střed. V kontrastu ruky 1 je náskok celku 0,821 bitu × 65 slov = 53 bitů,
+  střed sám 8,149 × 9 = 73 bitů. Tři prstence bez středu (55 slov) padají v psané podobě na stranu
+  ODSTAVCE v kontrastu ruky 1 (all i tvar) a ruky 4 (všichni tři čtenáři); v kontrastu ruky 4 taky
+  v podobě samostatných slov a v bucket podobě, v kontrastu ruky 2 v podobě samostatných slov.
+- Kontrast naučený na ruce 1 řekne „popisek“ o kruzích ruky 4 se vzácností kola v 86 / 71 / 67 / 56 /
+  62 %, o jejích paprscích v 84 / 75 / 65 / 58 / 63 % a o jejích odstavcích ve 40 / 51 / 50 / 39 /
+  49 % (kusy jdoucí za sebou: 15 %, 18 % a 0 % v psané podobě). „Strana popisku“ tedy u textu ruky 4
+  s takovou vzácností neznamená popisek.
+- Kde prstence na straně popisku jsou (řezané podoby, kontrast ruky 1), leží tak daleko 11,0 / 6,7 /
+  13,3 / 13,0 % kusů odstavců ruky 4.
+- „Ruka se mezi druhy nepřenáší“: její výpis říká opak. Ruka 1 × ruka 4 naučená na popiscích pozná
+  ruku na odstavcích v 54 / 80 / 75 / 77 / 81 % (all) a v 72 / 81 / 75 / 78 / 81 % (tvar). Jen
+  opačným směrem (naučeno na odstavcích, čteno na popiscích) je to náhoda: 50 / 49 / 47 / 46 / 46 %.
+  Ve zprávě stojí jediné z těch čísel, 54 %.
+
+4. Místo v kusu psaní (tvrzení 7): o1_rarity.py, o10_place_p4.py
+----------------------------------------------------------------
+PŘEDPOVĚĎ O4 NEVYŠLA tak, jak byla řečená: slova zevnitř řádků ruky 1 se vzácností kola čte čtenář
+„all“ jako první 48 %, uvnitř 32 %, poslední 21 %; čtenář tvaru jako uvnitř v 88 %. Kolo leží dál
+než ony (0,0 %; ruce 2 a 3 nejvýš 2,0 %).
+- Co tvrzení bere: čtenář místa je naučený na rukou 1 až 3. Běžný souvislý text ruky 4 (kusy 65
+  slov odstavců, většina slov uvnitř řádků) čte jako „poslední“ ve 47 / 47 / 49 / 45 / 43 % kusů
+  (naučeno na ruce 1) a v 54 / 37 / 45 / 50 / 47 % (naučeno na rukou 2 a 3). Tak daleko od „uvnitř“
+  jako kolo leží 3,7 / 18,0 / 1,7 / 14,7 / 1,7 % těch kusů (ruka 1) a 12,7 / 23,7 / 14,7 / 25,3 /
+  13,3 % (ruce 2 a 3); pro prstence bez středu 13 až 31 %.
+- Přenos mezi rukama, o který se opírá, platí jen pro kusy složené ze slov jednoho místa. Běžný text
+  ruky 1 čte čtenář naučený na rukou 2 a 3 jako „první“ v 75 / 86 / 68 / 57 % kusů (čtyři řezané
+  podoby).
+ZÁVĚR: „poslední“ říká, že slova kola nejsou jako slova zevnitř řádků rukou 1 až 3; totéž vyjde pro
+běžný text ruky 4. O místě slova to neříká nic.
+
+5. Střed (tvrzení 5 a 6): o1_rarity.py, o3_chains.py
+----------------------------------------------------
+PŘEDPOVĚĎ O5 VYŠLA v první půlce: devítice se vzácností středu (7 / 1 / 1 / 0) čte čtenář „all“ jako
+popisky, ať jsou odkud chtějí: z P1 v 94 %, P2 93 %, P3 94 %, C4 94 %, R4 100 %. „Střed se chová
+jako popisky“ je u něj vzácnost. Druhá půlka zčásti: čtenář tvaru u takových devític pozná druh ve
+40 / 64 / 59 % (odstavce), 53 % (kruhy), 44 % (paprsky), 94 až 98 % (popisky); čtenář dvojic znaků
+v 78 až 87 % u odstavců, to jsem nečekala.
+- Odstavce proti středu zůstávají vyloučené i se stejnou vzácností (0,0 až 0,3 % v psané podobě;
+  přes podoby ruka 1 nejvýš 0,3 %, ruka 2 nejvýš 3,7 % (bucket), ruka 4 nejvýš 3,7 % (opatrný řez)).
+- Kruh vyloučený není: kruhů se stejnou vzácností leží tak daleko 5,0 / 8,0 / 0,0 / 4,3 / 9,7 %
+  (all); čtenář tvaru je vylučuje (1,7 / 1,3 / 0,0 / 1,0 / 2,0 %). V kontrastu popisek × kruh ruky 4:
+  kruhy 1,7 / 2,0 / 0,0 / 2,3 / 5,7 %, paprsky 4,0 / 12,7 / 0,0 / 9,3 / 15,7 %.
+- Co ze středu zbývá jako tvar: 7 slov z 9 začíná na `o` (devítice odstavců se stejnou vzácností
+  0 až 56 %, popisků 11 až 89 %) a žádné nemá lavici.
+PŘEDPOVĚĎ O7 VYŠLA zčásti. Řetízek (slovo rozřezané na tři a víc samostatných slov) podle délky
+slova, všechna slova knihy / jen ta, která jinde nestojí / slova losovaná znak po znaku / táž slova se
+zamíchanými znaky: 8 znaků 16,7 / 22,2 / 20,2 / 3,5 %; 9 znaků 26,3 / 26,7 / 28,3 / 1,2 %; 10 znaků
+36,4 / 38,5 / 36,3 / 1,8 %.
+- Slovo losované znak po znaku, ve kterém žádná slova nejsou, je řetízkem stejně často jako
+  skutečné slovo téže délky. Řez tedy „několik slov psaných dohromady“ nedokládá.
+- Devítice slov knihy stejně dlouhých jako slova středu (8 10 8 8 8 6 4 5 7 znaků): čtyři a víc
+  řetízků má 30,8 % devític z L1, 17,2 % z L4, 4,0 % z P1, 3,5 % z C4, 0,9 % z P2, 0,1 % z P3, 1,6 %
+  z celé knihy; se stejnou vzácností 16,5 / 20,2 / 5,5 / 4,2 / 2,6 / 0,8 / 2,4 %; losovaná slova
+  1,8 %. Její kontrola (devítice jdoucí za sebou): 2,7 % L1, 3,0 % L4, žádná jinde.
+- Celé kolo, 6 řetízků z 65: se stejnými délkami a vzácností jich tolik má 42,9 % sad z L4, 10,5 %
+  z P1, 6,8 % z C4, 6,5 % z celé knihy (ona: 34 % L4, 0,7 % C4, 0 % odstavce).
+- „Po řezu jinde stojí 0,895 jednotek“ je z konstrukce. Kusy řetízků středu stojí v odstavcích
+  samostatně: `ot` 12×, `odar` 20×, `am` 73×, `opar` 7×, `air` 64×, `dl` 18×, `y` 258×, `aral` 16×,
+  `ar` 331×, `kal` 25×, `dy` 245×; práh řezu je 10 (se sloučenými volnými tvary). Polovina z nich
+  je těsně nad prahem, „běžné kusy“ to nejsou.
+
+6. Slova, která jinde nestojí (tvrzení 1): o2_only_here.py
+----------------------------------------------------------
+PŘEDPOVĚĎ O6 NEVYŠLA. 24 slov kola, která jinde nestojí, má věrohodnost dvojic znaků −3,322; sady 24
+slov knihy psaných jednou: P1 −3,286 (−3,693 až −2,869), L1 −3,337, L4 −3,191, C4 −3,016, R4 −3,284,
+P2 −3,001, P3 −2,943. Na úrovni kola nebo pod ní leží 43,3 % sad P1, 57,1 % L1, 24,0 % L4, 40,3 %
+R4, 10,0 % C4, 3,7 % P3, 0,3 % P2. Táž slova se zamíchanými znaky −5,7 až −6,3, cizí −7,125.
+- Žádné z 24 slov není zvláštní (pod 2,5 % slov knihy téže délky psaných jednou): 0 z 24; nejníž
+  leží `defo` (5,9 %) a `soefchees` (8,4 %).
+- Kontrola: 6 zamíchaných slov z 24 test pozná v 61 až 100 % a taková sada dosáhne hodnoty kola
+  v 0,0 až 4,7 %; 2 zamíchaná z 24 v 5,7 až 68 %. Mezi 24 slovy tedy nejde vyloučit dvě až pět
+  neslov, šest skoro ano.
+- Po částech: prstence 17 slov −3,466 (P1 23,7 %, L4 16,2 %, P2 0,0 %); prstenec 1 11 slov −3,718
+  (P1 8,7 %, L4 11,0 %, R4 2,7 %, P2 0,0 %, P3 0,7 %; 3 zamíchaná z 11 dosáhnou v 11 až 39 %, 6 z 11
+  v 0 až 1 %); prstenec 3 6 slov −3,042 (36 až 81 %); střed 7 slov −3,069 (31 až 82 %; 2 zamíchaná
+  ze 7 dosáhnou v 0 až 4 %).
+ZÁVĚR: tvrzení 1 drží i druhou cestou. Vzácná slova kola jsou jako vzácná slova ruky 1 a popisků,
+ne jako vzácná slova rukou 2 a 3.
+
+7. Znak navíc (tvrzení 8): o4_letters.py
+----------------------------------------
+PŘEDPOVĚĎ O8 NEVYŠLA ve směru. Pravidlo podle vzácnosti slova, jen slova začínající na `d p s t y`:
+první slova řádků 29,3 / 70,0 / 67,2 / 6,3 % (nikde jinde / 1 až 5× / 6 až 50× / 51× a víc), slova
+uvnitř řádků 18,9 / 36,7 / 30,4 / 1,3 %, popisky 7,5 / 24,5 / 19,2 / 0,0 %.
+- Sady prvních slov řádků se vzácností kola a se stejným podílem takových začátků (26 z 65): pravidlo
+  zabere u 13,8 % (6,2 až 21,5 %), ne u 24,1 %; tak málo jako kolo (4 z 65) má 3,3 % sad. Slova
+  uvnitř řádků 7,7 % (1,5 až 16,9 %), kolo je u nich obyčejné (35 %). Tři prstence 4 z 55: 4,0 %
+  sad prvních slov. Prstenec 1, 3 z 30: 8,7 %.
+ZÁVĚR: kolo je blíž slovům zevnitř řádků, ale sbírku začátků řádků test na 65 slovech nevylučuje.
+
+8. Kus `d` (tvrzení 9): o5_careful.py
+-------------------------------------
+PŘEDPOVĚĎ O9 NEVYŠLA: ze 119 řádků je 118 kvůli kusu `d` a jeden (f3r.9 `vor` → `v o r`) kvůli tomu,
+že slovo `v` má počet jen z kola. Řezač s f57v dává uložený sloupec bez rozdílu (0 z 38 540).
+- Pět setkání „zvlášť“, která kus `d` přenesou přes práh (89 / 9 = 9,2 %; bez nich 89 / 4 = 4,3 %):
+  čtyřikrát `l d` v řadě sedmnácti (druhý prstenec, abeceda `o l d r …`), protože kniha píše slovo
+  `ld` čtyřikrát; jednou `okal d` v prvním prstenci. Značky `o d` to nejsou.
+
+9. Slova o jednom znaku (N5): o6_single.py
+------------------------------------------
+PŘEDPOVĚĎ O10 VYŠLA v hlavní věci. Slov o jednom znaku je P1 4,7 %, P2 2,5 %, P3 2,7 %, L1 7,8 %,
+L4 2,4 %, C4 4,6 %, R4 2,0 % (čekala jsem v odstavcích pod 2 %). Bez nich se zařazení kola nemění
+(L4; odstavce 0,0 %; C4 3,3 → 4,7 %).
+
+10. Chyba v jejím kódu (o13_first_page.py)
+------------------------------------------
+wheel_kind.Shelf.units_read vynechává z počtů jednu stránku; kontroly složené z řádků knihy (kusy se
+zasazenými neslovy a tytéž kusy bez zásahu v b_not_words.py) běží přes dvě až pět stránek a čtou se
+jen bez první. Slovo na další stránce pak počítá samo sebe. Míra „stojí jinde“ u takového kusu bez
+zásahu: L4 0,891 místo 0,631 (+0,219), L1 0,936 místo 0,520 (+0,410), C4 +0,062, P1 +0,031. Míra
+dvojic znaků se hne o +0,002 až +0,013 bitu, vzorec vůbec. Sloupec „elsewhere“ u zasazených kusů
+v b_not_words_run.txt je tedy špatně; tvrzení 1 stojí na dvojicích znaků a nemění se.
+
+
+PŘEDPOVĚDI: CO VYŠLO
+====================
+O1 ne, O2 ne, O3 ne, O4 ne (jen zčásti), O5 ano v první půlce, O6 ne, O7 zčásti, O8 ne, O9 ne,
+O10 ano. Šest z deseti nevyšlo, a to ty, které mířily na hlavní věc: že „není odstavec“ je jen
+vzácnost slov. Není. Co hledaččina tvrzení zeslabilo, nebyla nula se vzácností, ale třída, kterou
+neučila (odstavce ruky 4), a kontrola, která nedržela délku slova.
+
+
+VERDIKTY
+========
+1 drží. 2 oslabené (ruce 1, 2, 3 a 5 ano; odstavce ruky 4 jsou u prstenců nejbližší třída).
+3 vyvrácené (stranu popisku dělá střed; ruka se podle jejího výpisu přenáší). 4 oslabené (v nabídce
+chyběly odstavce ruky 4; řetízky jsou délka a vzácnost). 5 oslabené (prstenec 1 mezi odstavci
+a paprsky ruky 4; kruh u středu vyloučený není). 6 oslabené (počet sedí, „řetízek“ a „běžné kusy“ ne).
+7 vyvrácené (čte se ruka, ne místo). 8 oslabené (3,3 % sad prvních slov). 9 drží (118 + 1).
+
+
+MEZE OPONENTURY A CO NEVIDÍ
+===========================
+1. Čtenáři jsou její (tytéž rysy, totéž vyhlazení). Nezávislou druhou cestou jsou jen prosté podíly
+   (11 podílů) a u tvrzení 1 slova psaná jednou. Vlastní klasifikátor jsem nestavěla.
+2. P4 má 544 slov na 10 stránkách; „řečeno P4“ je spolehlivé jako „ruka 4“ (66 až 89 %), ne jako
+   „odstavec“ (37 až 73 %). Nález zní „nejde vyloučit a čte se tak nejčastěji“, ne „prstence jsou
+   odstavce“.
+3. Kus se stejnou vzácností jde přes 100 až 250 slov třídy; u malých tříd (L1 283, R4 349, P4 544)
+   pokryje třetinu třídy a kusy se hodně překrývají. Vzácnost držím ve čtyřech přihrádkách, délku
+   slova jen u řetízků.
+4. Měření 2 a body o ruce 4 v měřeních 3 a 4 (o7 až o12) přibyla po prvním běhu, bez předpovědi
+   zapsané předem.
+5. Všechno stojí na našem čtení kola (značky nejsou slova) a na rukou z hlavičky přepisu; sken jsem
+   neprocházela. Že kolo psala ruka 1, jsem neověřovala; měření říká jen, že jeho slova nejsou jako
+   odstavce ruky 1 ani ruky 5.
+6. Jestli slova kola něco znamenají, jestli jsou to příklady, tabulka výstupů nebo zpráva, z tvaru
+   slov neplyne. Šev mezi sousedy na kole jsem neměřila.
+7. Tahle oponentura nezávislou recenzí neprošla.
+
+
+SOUBORY (všechny v téhle složce)
+================================
+rerun_finder.py, rerun_finder_run.txt, rerun/   její skripty znovu, výpisy do znaku stejné
+opp.py                                          sdílené: vzácnost, kus se stejnou vzácností
+o1_rarity.py, …_run.txt                         sedm tříd, kontrasty, místo, podíly proti stejné vzácnosti
+o2_only_here.py, …_run.txt                      24 slov, která jinde nestojí
+o3_chains.py, …_run.txt                         řetízky podle délky slova
+o4_letters.py, …_run.txt                        znak navíc při stejné vzácnosti a začátcích
+o5_careful.py, …_run.txt                        kus `d` opatrného řezu
+o6_single.py, …_run.txt                         slova o jednom znaku
+o7_other_paragraphs.py, …_run.txt               devět tříd: s odstavci rukou 4 a 5 (celek, prstence)
+o8_p4.py, …_run.txt                             spolehlivost „řečeno P4“ a prosté podíly
+o9_parts_nine.py, …_run.txt                     devět tříd pro prstenec 1, prstenec 3 a střed
+o10_place_p4.py, …_run.txt                      čtenář místa nad textem ruky 4
+o11_label_side_p4.py, …_run.txt                 strana popisku nad textem ruky 4
+o12_equal_size.py, …_run.txt                    třídy zmenšené na stejný počet slov
+o13_first_page.py, …_run.txt                    chyba: kontroly bez první stránky kusu
+Do repozitáře jsem nic nezapsala a nic jsem necommitovala.

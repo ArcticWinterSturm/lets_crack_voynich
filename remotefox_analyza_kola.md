@@ -859,7 +859,7 @@ Jen v řadě, čtyřikrát, pokaždé těsně u `v`.
 
 ## Sémantické teorie
 
-Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky a slova kola znamenají: dvě o znaku `v` a jedna o tom, čím je psané kolo samo. Jsou to hypotézy, obrázky a výčty k nim; u `v` není proti náhodě změřeno nic, u třetí je první srovnání s jinými kusy knihy bez kontroly.
+Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky a slova kola znamenají: dvě o znaku `v` a jedna o tom, čím je psané kolo samo. Jsou to hypotézy, obrázky a výčty k nim; u `v` není proti náhodě změřeno nic, třetí je změřená s kontrolami a prošla oponenty.
 
 ### `v` jako šipka
 
@@ -943,22 +943,73 @@ Počty jsou jen z kola a bez srovnání s náhodou; na `r` a `s` končí v celé
 
 > ?? **RemoteFox, otázka:** Pokud je celý text šifrovaný, čím je šifrovaná šifrovací pomůcka? Možná slova na ní šifrovaná nejsou. Nebo jsou šifrovaná stejně jako popisky?
 >
-> **Teorie:** Slova na kole jsou psaná stejně jako popisky u kreseb jinde v knize: ne jako běžný text a ne otevřeně. Nápisy středu jsou něco třetího, nejspíš několik krátkých slov psaných dohromady.
+> **Teorie:** Otevřeně psaná slova kola nejsou a jako běžný text knihy taky ne. Slova tří prstenců jsou psaná tak, jak kniha píše na stránky s kruhy; nápisy středu jako dlouhé popisky. „Stejně jako popisky“ tedy platí jen pro střed.
 
 ![Kolo na f57v se slovy podbarvenými podle toho, kolikrát stojí jinde v knize: modře víc než pětkrát, oranžově nejvýš pětkrát, červeně nikde](images/teorie/f57v_slova_jinde.jpg)
 
-Modře slova, která kniha píše i jinde víc než pětkrát, oranžově nejvýš pětkrát, červeně slova, která stojí jen na kole. Jednotlivé znaky a značky jsou bez barvy.
+Modře slova, která kniha píše i jinde víc než pětkrát, oranžově nejvýš pětkrát, červeně slova, která stojí jen na kole. Jednotlivé znaky a značky jsou bez barvy. Z 65 slov kola stojí 41 i jinde v knize, mezi nimi nejčastější slova textu (`daiin`, `aiin`, `ar`, `dar`, `dal`; [tabulka](#bezna-slova)); na `q` začíná jediné, `qokar`.
 
-- **Otevřeně psané kolo není.** 41 z 65 slov kola stojí i jinde v knize, mezi nimi nejčastější slova textu: `daiin`, `aiin`, `ar`, `dar`, `dal` ([tabulka](#bezna-slova)). Jestli je šifrovaný text, jsou šifrovaná i tahle slova.
-- **Jako celek se chová jako popisky.** Nikde jinde nestojí 24 slov z 65, tedy 37 %. Stejně velká sada popisků má obvykle taky 37 % (devět sad z deseti mezi 15 a 49 %), kus běžného textu 5 až 23 %, kus textu psaného do kruhu 11 až 31 %.
-- **Na `q` začíná jediné slovo kola** (`qokar`), jako u popisků a kruhů. V běžném textu ruky 1, která kolo psala, začíná na `q` obvykle 9 % slov, u ostatních rukou 15 %.
-- **Do vzorce slova sedí 57 % slov kola.** Běžný text má 60 až 91 %, popisky 32 až 80 %, kruhy 51 až 78 %.
-- **Střed je zvlášť.** 7 z 9 nápisů nestojí nikde jinde a mají průměrně 7,1 znaku; devět popisků za sebou má v 95 případech ze sta nejvýš 6,2. Pravidlo, kterým projekt dělí slitá slova, je řeže na běžné kusy: `oparairdly` na `opar` `air` `dly`.
-- **Čtvrtý prstenec nemá jediné slovo, které by nestálo jinde;** má jich ale jen sedm a sedm slov za sebou to má běžně i v textu.
+Změřeno v noci na 10. 10. 2026 třemi měřeními; každé potom přepočítal oponent vlastním kódem a zkoušel ho shodit. Níž stojí znění, které po oponentech zbylo.
 
-Je to první pohled, ne měření: bez zasazené kontroly, jen nad textem, jak je psán, a míry jsem vybrala já. Rozsahy jsou z dvou tisíc kusů o stejném počtu slov za sebou, mezi 5 a 95 %. Totéž s kontrolami a ve všech podobách korpusu právě měří šest agentů; výsledek přijde sem.
+Co platí:
 
-**Soubory:** `scripts/f57v_words_among_kinds.py`, `data/f57v_words_among_kinds_run.txt`, obrázek `scripts/f57v_words_elsewhere_figure.py`
+- **Otevřeně psané kolo není: jeho slova jsou stavěná jako slova knihy.** 41 slov z 65 jsou přímo slova knihy. Zbylých 24, která jinde nestojí, je stavěných jako slova, která kniha píše jednou: znak po znaku jsou stejně čekaná (3,39 bitu na krok; stejně nebo výš leží 12 % stejně velkých losů z odstavců, 67 % z popisků a 32 % z kruhů).
+- **Kontrola to vidí.** Slova se zamíchanými znaky pozná test od čtvrtiny výš v 91 až 95 % případů. Latinu psanou znak za znak znaky rukopisu už při dvou třech slovech z 24 v 62 až 66 % případů a při šesti v 96 až 98 %. Mezi 24 slovy kola tedy nevyloučí dvě až pět slov bez stavby, šest skoro ano.
+
+![Pět grafů, celé kolo a jeho čtyři části: kusy knihy jako tečky, slova cizích jazyků a slova se zamíchanými znaky jako křížky, kolo jako hvězda](images/teorie/f57v_slova_kola_a_neslova.png)
+
+Každá tečka je kus knihy o stejném počtu slov, jako má kolo nebo jeho část; křížky jsou slova cizích jazyků psaná znaky rukopisu a slova se zamíchanými znaky; hvězda je kolo. Vodorovně je, jak čekaný je znak po znaku před ním, svisle podíl slov, která stojí i jinde v knize. Kolo leží mezi kusy knihy, daleko od křížků.
+
+- **Jako odstavce rukou 1, 2, 3 a 5 psané není.** Tak daleko od odstavců jako kolo neleží žádný jejich kus o stejném počtu slov, v žádné z pěti podob korpusu, ani když se vezmou kusy se stejně vzácnými slovy. Pro tři prstence bez středu to platí skoro stejně: tak daleko leží nejvýš jeden kus ze sta. Ruka 1 je ta, které přepis kolo připisuje; ruka 5 psala zbytek archu.
+- **Od souvislého textu stránek s kruhy ho odlišit nejde.** Jsou to odstavce ruky 4, 544 slov na deseti stránkách. Tři prstence (55 slov z 65) se čtou nejčastěji právě jako on.
+- **Mezi popiskem, kruhem, paprskem a odstavcem ruky 4 se u prstenců rozhodnout nedá.** Co mají texty ruky 4 společné a co je dělí od ostatních rukou, kolo má. Co je dělí mezi sebou, na 55 slovech vidět není. První prstenec leží mezi odstavci a paprsky ruky 4, třetí je nejblíž jejím kruhům, u čtvrtého (sedm slov) není vyloučeno skoro nic.
+- **Střed vychází jako dlouhé popisky.** Sedm slov z devíti začíná na `o`, žádné nemá lavici, a od odstavců se liší i při stejné vzácnosti slov. Kruh a paprsek u něj vyloučené nejsou.
+- **Slova kola jsou psaná písmem textu.** Z řady sedmnácti je 58,9 % jejich znaků, stejně jako u kruhů (57,6 %) a u odstavců ruky 1 (58,0 %) a míň než u popisků (66,4 %).
+
+Oprava prvního pohledu, který tu stál do 10. 10.:
+
+- **Napsala jsem, že se kolo jako celek chová jako popisky. Pro prstence to neplatí.** Na stranu popisků táhne celek devět nápisů středu; tři prstence samy padají v textu, jak je psán, na stranu odstavce.
+- **Podíl slov, která nestojí nikde jinde, prstence nerozhodne.** Mají jich 34 %: víc než odstavce (medián 14,6 %), a mezi kruhy jiných stránek (medián 24,0 až 25,5 %) a popisky (38,5 %).
+- **Tvarem slov jsou prstence text kruhů, ne popisky.** Na `o` a vysoký znak začíná 27 % jejich slov proti 44 % u popisků, na `-y` končí 25 % proti 44 %.
+
+Co je slabé:
+
+- **Slova, která kniha nemá, stojí na prstencích 1 a 3 u skupin značek.** Hned před skupinou značek stojí 12krát z 21; tatáž slova rozdaná po prstenci znovu dají průměrně 7,35 a dvanáct nebo víc v 0,5 % případů, po opravě na šestnáct zkoušených pohledů ve 3,5 %. Hned za skupinou stojí 9krát z 21, značky aspoň z jedné strany má 15 takových slov ze 17 (2,7 %). Jestli stojí před značkami, nebo za nimi, test nerozliší.
+- **Ten nález stojí na našem čtení.** Když se `vs`, `yf` a `vo` čtou jako slova, jak je vede přepis, je před značkami 9 slov z 18 a to dá rozdání v 17,4 % případů.
+
+![Kolo na f57v: slova, která kniha jinde nemá, růžově, jinde nejvýš pětkrát oranžově; černý oblouk u slova, které stojí hned před skupinou značek](images/teorie/f57v_vlastni_slova_u_znacek.jpg)
+
+- **Čtyři z devíti nápisů středu jdou rozřezat na tři a víc slov, která kniha píše i samostatně** (`ot odar am`, `opar air dl y`, `aral ar ar`, `ar kal dy`). Stejně dlouhé popisky to mají běžně (17 až 31 % devític), slova odstavců a kruhů zřídka. Že jsou nápisy opravdu složené z krátkých slov, z toho neplyne: stejně často jde rozřezat i slovo losované znak po znaku.
+- **Sousední slova prstenců 1 a 3 jsou si podobnější než táž slova rozdaná** (2,0 %, po opravě na počet pohledů 4,3 %), ať mezi nimi značky stojí, nebo ne. Stejně malého podílu dosáhnou 4 z 57 kruhových textů knihy.
+- **Sám znak, kterým kniha nepíše, stojí třikrát ze čtyř mezi dvěma slovy se stejným začátkem:** `saiin` `v` `saly`, `daro` `v` `daiin` a `dal` 172 `daiin`; u `x` ne. Dvě z těch míst jsou spoj prstenců přes čáru začátku a dvě leží v jednom hloučku slov na `da-`. Pravidlo to není.
+
+Co padlo:
+
+- **Dvojice „otevřený tvar a zašifrovaný tvar“ kolo vedle sebe nenese.** Mezi 31 dvojicemi slov vedle sebe, 21 přes značky a 9 nad sebou nemá žádná stejné pořadí tříd znaků (kromě `okal` `okal`) ani stálý posun po řadě sedmnácti, a značky jako záměna nebo posun slovo před nimi slovu za nimi nepřiblíží. Příklady zasazené do čtvrtiny dvojic by test viděl v 79 až 100 % případů. Dvě tři dvojice, jako `okeeod` a `lkeeol`, nevidí.
+- **Úsek mezi dvěma skupinami značek jako řádek knihy:** oporu to nemá, vyvrácené to není.
+- **Slova kola jako slova z kraje řádku:** neplatí. Stejně čte test polovinu běžného textu ruky 4.
+- **Kolo jako sbírka začátků řádků:** pravidlo znaku navíc zabere u 4 slov z 65, jako u slov zevnitř řádků. Vyloučit to test nedokáže.
+
+Co testy nevidí:
+
+- **Vidí stavbu slova, ne jeho úlohu.** Zašifrovaná zpráva a zásoba toho, co z pomůcky vychází, vypadají stejně. Otevřený text psaný soustavou, která drží pravidla sousedních znaků knihy, by od šifrovaného nerozeznaly.
+- **Ruku a druh textu tu nejde oddělit.** Kruhy, paprsky i jejich popisky psala skoro jen ruka 4. Že kolo psala ruka 1, je z hlavičky přepisu; měření říká jen, že se slova kola nepodobají tomu, co ruka 1 píše jinde.
+- **Slova kola jsou naše čtení:** `saly` a `saiin` čteme spojeně, `aralarar` místo nečitelného znaku, `vs`, `yf` a `vo` jako značky. S dělením přepisu hlavní výsledky drží, nález o značkách ne.
+- **Je to 65 slov,** z toho devět ve středu a sedm ve čtvrtém prstenci.
+
+Co k otázce říkají dochované pomůcky (čtení pramenů, ne měření; četli je agenti, většinou z reprodukcí a z OCR tisku):
+
+- **Klíče kanceláří 14. a 15. století se nešifrovaly.** Otevřená strana (nadpis, abeceda, slabiky, jména) je psaná otevřeně a klíč chránila úschova, osobní předání a výměna.
+- **V knihách psaných vlastní šifrou to tak není.** Fontanův mnichovský rukopis (kolem 1420 až 1430) má abecedu své šifry na prvním listu jako holou řadu 21 znaků po pořádku, bez jediného latinského písmene (kdo a kdy ji tam napsal, se zjistit nepodařilo). Trithemiova Steganographia (kolem 1500) má klíčovou tabulku i ukázky zapsané šifrou. Otevřenou stranu u obou dává jen pořadí abecedy, které má čtenář v hlavě.
+- **Obě strany převodu v témž písmu jsou doložené** (abeceda psaná pozpátku pod sebou samou, Mantova 1401) **a obyčejná slova jako strana šifry taky** (milánský klíč píše místo Papa „aut“ a místo Imperator „vel“). Slovo psané písmem textu tedy na pomůcce nemusí být otevřený text.
+- **Z toho, že na kole není jiné písmo než písmo textu a pět znaků kola, plyne jediné vyloučení:** klíč, jehož otevřená strana je psaná jiným písmem.
+- **Dvě doložené stavby mají s kolem společného víc:** klíč ze sedmnácti písmen psaných pozpátku pod sebe a kotouč se stupnicí nastavení. Jsou na pracovní stránce jako [pokus 19](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
+
+Vedlejší nález o korpusu: opatrný řez se učí ze všech lokusů přepisu včetně f57v. Koncové `d` je jeho kusem jen díky pěti místům kola (čtyřikrát `l` `d` v řadě sedmnácti, jednou `okal` `d` v prvním prstenci), a kvůli němu je jinak řezáno 118 řádků knihy z 38 540 ([co s tím](TODO.md)).
+
+Podrobně: [druh textu](ZNACKY.md#jsou-slova-kola-psana-jako-odstavce-jako-popisky-nebo-jako-texty-stranek-s-kruhy) (I88) a [stavba slov](ZNACKY.md#z-ceho-jsou-slova-ktera-stoji-jen-na-kole-a-kde-na-kole-stoji) (I89).
+
+**Soubory:** měření, poznámky a oponentury agentů `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/` (`vysledek.json`, `druh/`, `stavba/`, `historie/`, v každé složce `poznamky.txt` a `oponent/`); první pohled `scripts/f57v_words_among_kinds.py`, `data/f57v_words_among_kinds_run.txt`; první obrázek `scripts/f57v_words_elsewhere_figure.py`
 
 ## List naproti kolu: f66r
 

@@ -1,0 +1,311 @@
+rows of a class whose written word stands nowhere outside its page: P1 1589 of 10584, P2 1044 of 10847, P3 1656 of 11765, L1 128 of 283, L4 256 of 715, C4 416 of 2020, R4 85 of 349
+
+--- the wheel: 24 written words that stand nowhere else: soeos soefchees defo rkedam ofol ddal dkals pchchy shkeal dydas sher okeeod dkedar aros eeety deeodal daro otodaram oparairdly otardaly aralarar okeely ocfhor arkaldy ---
+  the wheel: pairs -3.322, in the pattern 0.250
+  P1: 300 sets (66 that do not overlap); pairs -3.286 (-3.693 to -2.869); in the pattern 0.292 (0.083 to 0.458); shuffled, pairs -6.148 (-7.014 to -5.437)
+      sets at or under the wheel: pairs 43.3%, in the pattern 48.3%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 22%; still reach the wheel 15.3%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 89%; still reach the wheel 0.0%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  P2: 300 sets (43 that do not overlap); pairs -3.001 (-3.246 to -2.715); in the pattern 0.167 (0.042 to 0.292); shuffled, pairs -6.237 (-7.106 to -5.615)
+      sets at or under the wheel: pairs 0.3%, in the pattern 91.7%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 55%; still reach the wheel 57.7%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 1.0%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  P3: 300 sets (69 that do not overlap); pairs -2.943 (-3.361 to -2.621); in the pattern 0.167 (0.042 to 0.333); shuffled, pairs -6.346 (-7.042 to -5.668)
+      sets at or under the wheel: pairs 3.7%, in the pattern 84.3%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 24%; still reach the wheel 68.3%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 98%; still reach the wheel 1.0%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  L1: 105 sets (5 that do not overlap); pairs -3.337 (-3.497 to -3.121); in the pattern 0.042 (0.000 to 0.142); shuffled, pairs -6.061 (-6.688 to -5.543)
+      sets at or under the wheel: pairs 57.1%, in the pattern 100.0%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 67%; still reach the wheel 5.7%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  L4: 233 sets (10 that do not overlap); pairs -3.191 (-3.862 to -2.929); in the pattern 0.125 (0.000 to 0.425); shuffled, pairs -6.161 (-6.893 to -5.484)
+      sets at or under the wheel: pairs 24.0%, in the pattern 84.5%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 14%; still reach the wheel 26.2%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 61%; still reach the wheel 0.0%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  C4: 300 sets (17 that do not overlap); pairs -3.016 (-3.549 to -2.623); in the pattern 0.167 (0.042 to 0.250); shuffled, pairs -5.860 (-6.485 to -5.273)
+      sets at or under the wheel: pairs 10.0%, in the pattern 100.0%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 12%; still reach the wheel 65.3%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 78%; still reach the wheel 4.7%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  R4: 62 sets (3 that do not overlap); pairs -3.284 (-3.552 to -2.978); in the pattern 0.125 (0.000 to 0.208); shuffled, pairs -5.749 (-6.220 to -5.284)
+      sets at or under the wheel: pairs 40.3%, in the pattern 100.0%; shuffled sets that reach the wheel: 0.0%
+      known answer, 2 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 32%; still reach the wheel 22.6%
+      known answer, 6 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 94%; still reach the wheel 0.0%
+      known answer, 12 of 24 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the wheel 0.0%
+  foreign words that stand nowhere in the book (171541): pairs -7.125 (-7.829 to -6.514); sets that reach the wheel: 0.0%
+  the wheel called no words of the book (under the lowest 2.5% of the sets of every class, -3.862): no; under the lowest 2.5% of the sets of: P2
+  one word at a time: mean bits a pair; the share of the words of the book of as many glyphs that stand nowhere else and lie at or under it
+    soeos         -3.818   19.8%  of 1201
+    soefchees     -3.692    8.4%  of 478
+    defo          -5.192    5.9%  of 624
+    rkedam        -3.489   19.6%  of 1383
+    ofol          -3.053   93.4%  of 624
+    ddal          -3.436   73.4%  of 624
+    dkals         -3.858   18.4%  of 1201
+    pchchy        -4.034   34.8%  of 624
+    shkeal        -3.321   44.8%  of 1201
+    dydas         -3.484   35.8%  of 1201
+    sher          -3.718   89.0%  of 210
+    okeeod        -2.544   78.0%  of 1383
+    dkedar        -2.812   57.3%  of 1383
+    aros          -3.440   72.9%  of 624
+    eeety         -3.742   22.5%  of 1201
+    deeodal       -2.841   39.0%  of 1004
+    daro          -3.144   89.6%  of 624
+    otodaram      -2.513   54.2%  of 478
+    oparairdly    -3.598   11.8%  of 51
+    otardaly      -2.724   38.5%  of 478
+    aralarar      -2.706   40.0%  of 478
+    okeely        -3.352   25.6%  of 1383
+    ocfhor        -3.764   51.4%  of 624
+    arkaldy       -3.084   26.3%  of 1004
+  odd words of the wheel (under the lowest 2.5% of the words of the book of their length): 0 of 24
+      sets of 24 such words of P1 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+      sets of 24 such words of P2 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 24 such words of P3 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 24 such words of L1 drawn at random: odd words median 2, 97.5% 4; sets with 0 or more 100.0%
+      sets of 24 such words of L4 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+      sets of 24 such words of C4 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+      sets of 24 such words of R4 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+
+--- the rings: 17 written words that stand nowhere else: soeos soefchees defo rkedam ofol ddal dkals pchchy shkeal dydas sher okeeod dkedar aros eeety deeodal daro ---
+  the rings: pairs -3.466, in the pattern 0.235
+  P1: 300 sets (93 that do not overlap); pairs -3.288 (-3.724 to -2.800); in the pattern 0.235 (0.059 to 0.501); shuffled, pairs -6.126 (-7.218 to -5.399)
+      sets at or under the rings: pairs 23.7%, in the pattern 51.7%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 36%; still reach the rings 27.7%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 78%; still reach the rings 4.7%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 99%; still reach the rings 0.0%
+  P2: 300 sets (61 that do not overlap); pairs -3.026 (-3.324 to -2.665); in the pattern 0.176 (0.000 to 0.353); shuffled, pairs -6.238 (-7.080 to -5.498)
+      sets at or under the rings: pairs 0.0%, in the pattern 87.7%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 62%; still reach the rings 63.7%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 97%; still reach the rings 14.3%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the rings 0.0%
+  P3: 300 sets (97 that do not overlap); pairs -2.941 (-3.342 to -2.559); in the pattern 0.176 (0.000 to 0.353); shuffled, pairs -6.334 (-7.183 to -5.548)
+      sets at or under the rings: pairs 1.3%, in the pattern 82.0%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 53%; still reach the rings 71.0%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 92%; still reach the rings 16.3%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the rings 0.3%
+  L1: 112 sets (7 that do not overlap); pairs -3.321 (-3.648 to -3.097); in the pattern 0.000 (0.000 to 0.190); shuffled, pairs -6.177 (-6.759 to -5.549)
+      sets at or under the rings: pairs 14.3%, in the pattern 100.0%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 48%; still reach the rings 14.3%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 96%; still reach the rings 1.8%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the rings 0.0%
+  L4: 240 sets (15 that do not overlap); pairs -3.207 (-3.915 to -2.899); in the pattern 0.118 (0.000 to 0.471); shuffled, pairs -6.154 (-7.007 to -5.350)
+      sets at or under the rings: pairs 16.2%, in the pattern 85.0%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 19%; still reach the rings 37.5%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 45%; still reach the rings 3.3%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the rings 0.0%
+  C4: 300 sets (24 that do not overlap); pairs -3.010 (-3.731 to -2.615); in the pattern 0.118 (0.000 to 0.294); shuffled, pairs -5.867 (-6.656 to -5.164)
+      sets at or under the rings: pairs 7.3%, in the pattern 92.7%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 12%; still reach the rings 66.3%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 41%; still reach the rings 24.0%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 98%; still reach the rings 0.0%
+  R4: 69 sets (5 that do not overlap); pairs -3.270 (-3.586 to -2.929); in the pattern 0.059 (0.000 to 0.235); shuffled, pairs -5.790 (-6.367 to -5.247)
+      sets at or under the rings: pairs 18.8%, in the pattern 100.0%; shuffled sets that reach the rings: 0.0%
+      known answer, 2 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 43%; still reach the rings 37.7%
+      known answer, 4 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 90%; still reach the rings 2.9%
+      known answer, 8 of 17 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the rings 0.0%
+  foreign words that stand nowhere in the book (171541): pairs -7.114 (-7.913 to -6.422); sets that reach the rings: 0.0%
+  the rings called no words of the book (under the lowest 2.5% of the sets of every class, -3.915): no; under the lowest 2.5% of the sets of: P2 P3
+  one word at a time: mean bits a pair; the share of the words of the book of as many glyphs that stand nowhere else and lie at or under it
+    soeos         -3.818   19.8%  of 1201
+    soefchees     -3.692    8.4%  of 478
+    defo          -5.192    5.9%  of 624
+    rkedam        -3.489   19.6%  of 1383
+    ofol          -3.053   93.4%  of 624
+    ddal          -3.436   73.4%  of 624
+    dkals         -3.858   18.4%  of 1201
+    pchchy        -4.034   34.8%  of 624
+    shkeal        -3.321   44.8%  of 1201
+    dydas         -3.484   35.8%  of 1201
+    sher          -3.718   89.0%  of 210
+    okeeod        -2.544   78.0%  of 1383
+    dkedar        -2.812   57.3%  of 1383
+    aros          -3.440   72.9%  of 624
+    eeety         -3.742   22.5%  of 1201
+    deeodal       -2.841   39.0%  of 1004
+    daro          -3.144   89.6%  of 624
+  odd words of the rings (under the lowest 2.5% of the words of the book of their length): 0 of 17
+      sets of 17 such words of P1 drawn at random: odd words median 0, 97.5% 3; sets with 0 or more 100.0%
+      sets of 17 such words of P2 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 17 such words of P3 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 17 such words of L1 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+      sets of 17 such words of L4 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+      sets of 17 such words of C4 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 17 such words of R4 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+
+--- the ring 1: 11 written words that stand nowhere else: soeos soefchees defo rkedam ofol ddal dkals pchchy shkeal dydas sher ---
+  the ring 1: pairs -3.718, in the pattern 0.273
+  P1: 300 sets (144 that do not overlap); pairs -3.311 (-3.884 to -2.788); in the pattern 0.273 (0.000 to 0.636); shuffled, pairs -6.199 (-7.324 to -5.222)
+      sets at or under the ring 1: pairs 8.7%, in the pattern 65.7%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 16%; still reach the ring 1 68.3%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 73%; still reach the ring 1 12.0%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 99%; still reach the ring 1 0.3%
+  P2: 300 sets (94 that do not overlap); pairs -3.018 (-3.409 to -2.603); in the pattern 0.182 (0.000 to 0.364); shuffled, pairs -6.172 (-7.250 to -5.312)
+      sets at or under the ring 1: pairs 0.0%, in the pattern 93.3%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 32%; still reach the ring 1 95.0%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 97%; still reach the ring 1 30.7%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the ring 1 0.3%
+  P3: 300 sets (150 that do not overlap); pairs -2.947 (-3.510 to -2.505); in the pattern 0.182 (0.000 to 0.455); shuffled, pairs -6.320 (-7.348 to -5.382)
+      sets at or under the ring 1: pairs 0.7%, in the pattern 84.7%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 22%; still reach the ring 1 91.7%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 84%; still reach the ring 1 33.7%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the ring 1 0.3%
+  L1: 118 sets (11 that do not overlap); pairs -3.269 (-3.778 to -2.993); in the pattern 0.000 (0.000 to 0.280); shuffled, pairs -6.071 (-7.041 to -5.415)
+      sets at or under the ring 1: pairs 4.2%, in the pattern 97.5%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 22%; still reach the ring 1 72.0%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 85%; still reach the ring 1 11.0%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the ring 1 0.0%
+  L4: 246 sets (23 that do not overlap); pairs -3.194 (-4.096 to -2.804); in the pattern 0.091 (0.000 to 0.534); shuffled, pairs -6.134 (-7.123 to -5.246)
+      sets at or under the ring 1: pairs 11.0%, in the pattern 88.2%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 10%; still reach the ring 1 74.0%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 38%; still reach the ring 1 17.1%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 96%; still reach the ring 1 0.4%
+  C4: 300 sets (37 that do not overlap); pairs -3.035 (-3.819 to -2.546); in the pattern 0.182 (0.000 to 0.364); shuffled, pairs -5.857 (-6.729 to -5.143)
+      sets at or under the ring 1: pairs 3.7%, in the pattern 94.0%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 5%; still reach the ring 1 90.3%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 49%; still reach the ring 1 39.0%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 98%; still reach the ring 1 1.0%
+  R4: 75 sets (7 that do not overlap); pairs -3.329 (-3.687 to -2.880); in the pattern 0.091 (0.000 to 0.364); shuffled, pairs -5.769 (-6.441 to -5.049)
+      sets at or under the ring 1: pairs 2.7%, in the pattern 92.0%; shuffled sets that reach the ring 1: 0.0%
+      known answer, 1 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 32%; still reach the ring 1 77.3%
+      known answer, 3 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 77%; still reach the ring 1 26.7%
+      known answer, 6 of 11 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the ring 1 0.0%
+  foreign words that stand nowhere in the book (171541): pairs -7.238 (-8.165 to -6.073); sets that reach the ring 1: 0.0%
+  the ring 1 called no words of the book (under the lowest 2.5% of the sets of every class, -4.096): no; under the lowest 2.5% of the sets of: P2 P3 R4
+  one word at a time: mean bits a pair; the share of the words of the book of as many glyphs that stand nowhere else and lie at or under it
+    soeos         -3.818   19.8%  of 1201
+    soefchees     -3.692    8.4%  of 478
+    defo          -5.192    5.9%  of 624
+    rkedam        -3.489   19.6%  of 1383
+    ofol          -3.053   93.4%  of 624
+    ddal          -3.436   73.4%  of 624
+    dkals         -3.858   18.4%  of 1201
+    pchchy        -4.034   34.8%  of 624
+    shkeal        -3.321   44.8%  of 1201
+    dydas         -3.484   35.8%  of 1201
+    sher          -3.718   89.0%  of 210
+  odd words of the ring 1 (under the lowest 2.5% of the words of the book of their length): 0 of 11
+      sets of 11 such words of P1 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 11 such words of P2 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 11 such words of P3 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 11 such words of L1 drawn at random: odd words median 1, 97.5% 3; sets with 0 or more 100.0%
+      sets of 11 such words of L4 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 11 such words of C4 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 11 such words of R4 drawn at random: odd words median 1, 97.5% 2; sets with 0 or more 100.0%
+
+--- the ring 3: 6 written words that stand nowhere else: okeeod dkedar aros eeety deeodal daro ---
+  the ring 3: pairs -3.042, in the pattern 0.167
+  P1: 300 sets (264 that do not overlap); pairs -3.313 (-4.098 to -2.696); in the pattern 0.333 (0.000 to 0.667); shuffled, pairs -6.223 (-7.656 to -5.001)
+      sets at or under the ring 3: pairs 75.0%, in the pattern 47.7%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 24%; still reach the ring 3 1.3%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 60%; still reach the ring 3 0.7%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 91%; still reach the ring 3 0.0%
+  P2: 300 sets (174 that do not overlap); pairs -3.011 (-3.653 to -2.523); in the pattern 0.167 (0.000 to 0.500); shuffled, pairs -6.226 (-7.584 to -5.104)
+      sets at or under the ring 3: pairs 47.7%, in the pattern 73.0%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 42%; still reach the ring 3 9.0%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 83%; still reach the ring 3 0.7%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 98%; still reach the ring 3 0.0%
+  P3: 300 sets (276 that do not overlap); pairs -2.950 (-3.650 to -2.428); in the pattern 0.167 (0.000 to 0.500); shuffled, pairs -6.275 (-7.686 to -5.211)
+      sets at or under the ring 3: pairs 36.3%, in the pattern 69.0%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 38%; still reach the ring 3 11.3%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 83%; still reach the ring 3 1.3%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 99%; still reach the ring 3 0.0%
+  L1: 123 sets (21 that do not overlap); pairs -3.281 (-3.978 to -2.749); in the pattern 0.000 (0.000 to 0.492); shuffled, pairs -6.188 (-7.411 to -5.144)
+      sets at or under the ring 3: pairs 81.3%, in the pattern 95.9%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 28%; still reach the ring 3 1.6%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 71%; still reach the ring 3 0.0%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 94%; still reach the ring 3 0.0%
+  L4: 251 sets (42 that do not overlap); pairs -3.206 (-4.272 to -2.638); in the pattern 0.167 (0.000 to 0.625); shuffled, pairs -6.200 (-7.344 to -5.050)
+      sets at or under the ring 3: pairs 69.7%, in the pattern 76.9%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 14%; still reach the ring 3 4.4%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 44%; still reach the ring 3 0.0%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 82%; still reach the ring 3 0.0%
+  C4: 300 sets (69 that do not overlap); pairs -2.985 (-4.135 to -2.440); in the pattern 0.167 (0.000 to 0.500); shuffled, pairs -5.863 (-7.212 to -4.616)
+      sets at or under the ring 3: pairs 43.0%, in the pattern 78.7%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 13%; still reach the ring 3 15.3%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 35%; still reach the ring 3 0.7%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 68%; still reach the ring 3 0.0%
+  R4: 80 sets (14 that do not overlap); pairs -3.226 (-3.818 to -2.749); in the pattern 0.000 (0.000 to 0.337); shuffled, pairs -5.731 (-6.768 to -4.709)
+      sets at or under the ring 3: pairs 73.8%, in the pattern 76.2%; shuffled sets that reach the ring 3: 0.0%
+      known answer, 1 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 38%; still reach the ring 3 5.0%
+      known answer, 2 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 72%; still reach the ring 3 0.0%
+      known answer, 3 of 6 words shuffled: seen (under the lowest 2.5% of the true sets) 95%; still reach the ring 3 0.0%
+  foreign words that stand nowhere in the book (171541): pairs -7.117 (-8.470 to -5.796); sets that reach the ring 3: 0.0%
+  the ring 3 called no words of the book (under the lowest 2.5% of the sets of every class, -4.272): no; under the lowest 2.5% of the sets of: no class
+  one word at a time: mean bits a pair; the share of the words of the book of as many glyphs that stand nowhere else and lie at or under it
+    okeeod        -2.544   78.0%  of 1383
+    dkedar        -2.812   57.3%  of 1383
+    aros          -3.440   72.9%  of 624
+    eeety         -3.742   22.5%  of 1201
+    deeodal       -2.841   39.0%  of 1004
+    daro          -3.144   89.6%  of 624
+  odd words of the ring 3 (under the lowest 2.5% of the words of the book of their length): 0 of 6
+      sets of 6 such words of P1 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 6 such words of P2 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 6 such words of P3 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 6 such words of L1 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 6 such words of L4 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 6 such words of C4 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 6 such words of R4 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+
+--- the centre: 7 written words that stand nowhere else: otodaram oparairdly otardaly aralarar okeely ocfhor arkaldy ---
+  the centre: pairs -3.069, in the pattern 0.286
+  P1: 300 sets (227 that do not overlap); pairs -3.215 (-4.212 to -2.670); in the pattern 0.286 (0.000 to 0.714); shuffled, pairs -6.194 (-7.517 to -5.101)
+      sets at or under the centre: pairs 69.7%, in the pattern 68.7%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 11%; still reach the centre 6.0%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 35%; still reach the centre 0.0%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 90%; still reach the centre 0.0%
+  P2: 300 sets (149 that do not overlap); pairs -3.026 (-3.560 to -2.520); in the pattern 0.143 (0.000 to 0.429); shuffled, pairs -6.120 (-7.402 to -5.136)
+      sets at or under the centre: pairs 43.0%, in the pattern 91.3%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 38%; still reach the centre 9.7%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 79%; still reach the centre 1.7%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the centre 0.0%
+  P3: 300 sets (236 that do not overlap); pairs -2.942 (-3.585 to -2.435); in the pattern 0.143 (0.000 to 0.429); shuffled, pairs -6.399 (-7.549 to -5.010)
+      sets at or under the centre: pairs 31.0%, in the pattern 90.3%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 30%; still reach the centre 19.3%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 73%; still reach the centre 4.0%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 99%; still reach the centre 0.0%
+  L1: 122 sets (18 that do not overlap); pairs -3.260 (-3.871 to -2.822); in the pattern 0.000 (0.000 to 0.425); shuffled, pairs -6.175 (-7.271 to -5.288)
+      sets at or under the centre: pairs 82.0%, in the pattern 96.7%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 28%; still reach the centre 3.3%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 71%; still reach the centre 0.0%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the centre 0.0%
+  L4: 250 sets (36 that do not overlap); pairs -3.226 (-4.220 to -2.691); in the pattern 0.143 (0.000 to 0.571); shuffled, pairs -6.124 (-7.361 to -5.123)
+      sets at or under the centre: pairs 68.0%, in the pattern 91.2%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 12%; still reach the centre 5.6%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 34%; still reach the centre 0.4%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 90%; still reach the centre 0.0%
+  C4: 300 sets (59 that do not overlap); pairs -3.002 (-3.873 to -2.471); in the pattern 0.143 (0.000 to 0.429); shuffled, pairs -5.796 (-7.198 to -4.765)
+      sets at or under the centre: pairs 42.3%, in the pattern 93.3%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 14%; still reach the centre 18.3%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 40%; still reach the centre 2.0%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 97%; still reach the centre 0.0%
+  R4: 79 sets (12 that do not overlap); pairs -3.318 (-3.770 to -2.759); in the pattern 0.000 (0.000 to 0.429); shuffled, pairs -5.758 (-6.706 to -4.604)
+      sets at or under the centre: pairs 75.9%, in the pattern 92.4%; shuffled sets that reach the centre: 0.0%
+      known answer, 1 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 34%; still reach the centre 6.3%
+      known answer, 2 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 72%; still reach the centre 0.0%
+      known answer, 4 of 7 words shuffled: seen (under the lowest 2.5% of the true sets) 100%; still reach the centre 0.0%
+  foreign words that stand nowhere in the book (171541): pairs -7.149 (-8.651 to -5.995); sets that reach the centre: 0.0%
+  the centre called no words of the book (under the lowest 2.5% of the sets of every class, -4.220): no; under the lowest 2.5% of the sets of: no class
+  one word at a time: mean bits a pair; the share of the words of the book of as many glyphs that stand nowhere else and lie at or under it
+    otodaram      -2.513   54.2%  of 478
+    oparairdly    -3.598   11.8%  of 51
+    otardaly      -2.724   38.5%  of 478
+    aralarar      -2.706   40.0%  of 478
+    okeely        -3.352   25.6%  of 1383
+    ocfhor        -3.764   51.4%  of 624
+    arkaldy       -3.084   26.3%  of 1004
+  odd words of the centre (under the lowest 2.5% of the words of the book of their length): 0 of 7
+      sets of 7 such words of P1 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 7 such words of P2 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 7 such words of P3 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 7 such words of L1 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 7 such words of L4 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%
+      sets of 7 such words of C4 drawn at random: odd words median 0, 97.5% 1; sets with 0 or more 100.0%
+      sets of 7 such words of R4 drawn at random: odd words median 0, 97.5% 2; sets with 0 or more 100.0%

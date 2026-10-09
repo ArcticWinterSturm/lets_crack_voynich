@@ -1,0 +1,114 @@
+1. ITEMS OF THE RINGS (claim 10: 185 = 51 + 68 + 31 + 35; 55 words, 107 single signs, 4 marks of two, 19 numbered)
+  prstenec1:  51 items  2 mark of two, 19 single sign, 30 word
+  prstenec2:  68 items  16 numbered sign, 52 single sign
+  prstenec3:  31 items  2 mark of two, 1 numbered sign, 10 single sign, 18 word
+  prstenec4:  35 items  2 numbered sign, 26 single sign, 7 word
+  all rings: 185 items  4 mark of two, 19 numbered sign, 107 single sign, 55 word
+  words of the wheel with the centre and the word outside: 65 written, 60 different
+  items with a capital letter or a digit in our reading, numbered signs aside: none
+
+2. THE ROW OF SEVENTEEN (claims 11 and 12)
+  quarter 1:     o     l     d     r     v     x     k     m     f  169v     t     r   170   171     y     c   172
+  quarter 2:     o     l     d     r     v     x     k     m     f  169v     t     r   170   171     y     c   172
+  quarter 3:     o     l     d     r     v     x     k     m     p  169v     t     r   170   171     y     c   172
+  quarter 4:     o     l     d     r     v     x     k     m     p  169v     t     r   170   171     y     c   172
+  places where the quarters differ: [9]
+  different signs in one quarter as transcribed: 16 of 17 places; a sign standing twice: {'r': [4, 12]}
+  (the twelfth place is transcribed r like the fourth; RemoteFox reads it as another sign, f57v_reading.DOUBTED)
+
+3. HOW OFTEN THE BOOK WITHOUT f57v WRITES EACH SIGN OF THE ROW (claim 12: five places are signs the book does not write)
+  place  1  o      o 25607
+  place  2  l      l 10626
+  place  3  d      d 13172
+  place  4  r      r 7559
+  place  5  v      v 1
+  place  6  x      x 34
+  place  7  k      k 10171
+  place  8  m      m 1064
+  place  9  f      f 420, p 1460
+  place 10  169v   169 1, v 1
+  place 11  t      t 6067
+  place 12  r      r 7559
+  place 13  170    170 0
+  place 14  171    171 0
+  place 15  y      y 17890
+  place 16  c      c 175
+  place 17  172    172 1
+  for comparison p 1460, s 2805, a 14777, e 20392, ch 11087, sh 4528, q 5435, n 6179
+
+4. IS A SECOND ROW OF THE SAME STOCK MISSING? SINGLE SIGNS OF THE OTHER RINGS AGAINST THE ROW (claim 11)
+  different signs of the row, 169 and v taken apart, f and p as two: 17: 169 170 171 172 c d f k l m o p r t v x y
+  prstenec1: 23 glyphs standing as marks; of the row 9: d f k l m o r v y; not of the row: a s sh
+  prstenec3: 15 glyphs standing as marks; of the row 9: 172 d f k l o v x y; not of the row: s sh
+  prstenec4: 28 glyphs standing as marks; of the row 14: 170 171 c d f k l m o r t v x y; not of the row: s
+  signs of the row that stand alone in ring 4 and never as a mark in rings 1 and 3: 170 171 c t
+  null, 28 glyphs drawn from the glyphs of the text of paragraphs of hand 1 (41668): signs of the row covered 5 % 5, median 6, 95 % 8, most 11; ring 4 has 14; as many or more in 0.0000 of the draws
+  null, 28 glyphs drawn from the marks of rings 1 and 3 pooled (38): signs of the row covered 5 % 7, median 9, 95 % 10, most 11; ring 4 has 14; as many or more in 0.0000 of the draws
+  null, 28 glyphs drawn from the signs of the row itself, each as likely as any other (17): signs of the row covered 5 % 12, median 14, 95 % 16, most 17; ring 4 has 14; as many or more in 0.6278 of the draws
+  planted, every sign of the row once and the rest from the text: covered 17 to 17 of 17
+
+5. GROUPS OF MARKS AND THE WORD AFTER THEM (claim 13: two groups of 21)
+  prstenec1  v        saly       
+  prstenec1  v s a r  okees      ends in one of the marks
+  prstenec1  o d      soefchees  
+  prstenec1  l m      sos        
+  prstenec1  f o      rkedam     
+  prstenec1  sh       ofol       
+  prstenec1  s y      daiir      
+  prstenec1  a r      opaiin     
+  prstenec1  v r      okeey      
+  prstenec1  d o l    shkeal     ends in one of the marks
+  prstenec1  o k      sher       
+  prstenec3  o d      okeeod     starts with the first mark, ends in one of the marks
+  prstenec3  l o      lkeeol     starts with the first mark, ends in one of the marks
+  prstenec3  y f      aros       
+  prstenec3  s y      chedaiin   
+  prstenec3  k        eeety      
+  prstenec3  x        deeodal    
+  prstenec3  v o      tchor      
+  prstenec3  sh       kedar      
+  prstenec3  172      daiin      
+  prstenec3  v        (end of ring) 
+  groups 21, with a word after them 20; starts with the first mark 2, ends in one of the marks 4, both 2, starts with the first mark and ends in all the marks of a group of two and more 2
+  null, the 20 words dealt again: starts with the first mark: 0: 0.176, 1: 0.335, 2: 0.287, 3: 0.144, 4: 0.046, 5: 0.010, 6: 0.002, 7: 0.000; as many as seen (2) or more 0.4894
+  null, the 20 words dealt again: ends in one of the marks: 0: 0.057, 1: 0.198, 2: 0.292, 3: 0.246, 4: 0.137, 5: 0.054, 6: 0.013, 7: 0.002, 8: 0.000; as many as seen (4) or more 0.2073
+  null, the 20 words dealt again: both: 0: 0.559, 1: 0.346, 2: 0.084, 3: 0.010, 4: 0.001; as many as seen (2) or more 0.0944
+  null, the 20 words dealt again: starts with the first mark and ends in all the marks (groups of two and more): 0: 0.856, 1: 0.139, 2: 0.005; as many as seen (2) or more 0.0050
+  what the test can tell: the 95 % point under the null is 2 for 'both' and 1 for 'ends in all the marks'
+  planted, 1 of the 12 words after a pair of marks made of the pair round a core (o d: o + core + od): passes the 95 % point of 'both' in 0.083 of the deals, of 'ends in all the marks' in 0.140
+  planted, 2 of the 12 words after a pair of marks made of the pair round a core (o d: o + core + od): passes the 95 % point of 'both' in 0.393 of the deals, of 'ends in all the marks' in 1.000
+  planted, 3 of the 12 words after a pair of marks made of the pair round a core (o d: o + core + od): passes the 95 % point of 'both' in 1.000 of the deals, of 'ends in all the marks' in 1.000
+  planted, 5 of the 12 words after a pair of marks made of the pair round a core (o d: o + core + od): passes the 95 % point of 'both' in 1.000 of the deals, of 'ends in all the marks' in 1.000
+
+6. PAIRS OF MARKS AS TWO PLACES OF THE ROW (claim 11: 'it is not one setting')
+  prstenec1  o d     steps [2]
+  prstenec1  l m     steps [6]
+  prstenec1  f o     steps [9]
+  prstenec1  s y     steps none: a sign is not in the row
+  prstenec1  a r     steps none: a sign is not in the row
+  prstenec1  v r     steps [2, 7, 11, 16]
+  prstenec1  o k     steps [6]
+  prstenec3  o d     steps [2]
+  prstenec3  l o     steps [16]
+  prstenec3  y f     steps [11]
+  prstenec3  s y     steps none: a sign is not in the row
+  prstenec3  v o     steps [8, 13]
+  different pairs whose two signs each stand once in the row: 6: f o, l m, l o, o d, o k, y f; different steps among them 5
+  null, the signs of the pairs at random places of the row: different steps 2: 0.000, 3: 0.010, 4: 0.136, 5: 0.463, 6: 0.390; as few as seen (5) or fewer 0.610
+  one setting for all pairs would give 1 step; the null gives 1 step in 0.00000 of the deals
+  what six pairs cannot tell: a setting changed every few words (Alberti's capital letter, the number of the curia's disc) gives a different step for every pair, as the null does
+
+7. THE ROW READ AGAINST ITSELF BACKWARDS (a reversed-alphabet key needs one row: Mantua 1401, Meister 1906 p. 18)
+  place  1 o     faces place 17 172  
+  place  2 l     faces place 16 c    
+  place  3 d     faces place 15 y    
+  place  4 r     faces place 14 171  
+  place  5 v     faces place 13 170  
+  place  6 x     faces place 12 r    
+  place  7 k     faces place 11 t    
+  place  8 m     faces place 10 169v 
+  place  9 f faces itself; the quarters differ at places [9]
+  pairs of marks of rings 1 and 3 that are two signs facing each other: none of 10 different pairs
+  null, two given signs at random places of the row: facing each other in 0.0595 of the deals (exactly 8 of 136 pairs of places = 0.0588)
+  the one place where the quarters differ is the middle one: chance 1 of 17 = 0.0588 for a place taken at random
+  seen before it was counted (k at 7, t at 11, f or p at 9): an observation after the fact, not a test

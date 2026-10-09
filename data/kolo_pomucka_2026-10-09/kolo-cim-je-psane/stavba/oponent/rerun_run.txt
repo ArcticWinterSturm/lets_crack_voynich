@@ -1,0 +1,21 @@
+material_check: 4 s, return code 0, lines 77 (finder 77), differing 0
+structure: 45 s, return code 0, lines 1235 (finder 1235), differing 5
+  line 17
+    finder: pchchy      1        0 / 1     D      4.03  pchchy          pchchy        -                     D -                         pchdy 10, pchey 8, dchchy 2
+    rerun:  pchchy      1        0 / 1     D      4.03  pchchy          pchchy        -                     D -                         pchdy 10, pchey 8, pchy 2
+  line 26
+    finder: daro        3        0 / 0     B      3.14  dar o           daro          -                     B -                         dar 322, dary 23, darol 3
+    rerun:  daro        3        0 / 0     B      3.14  dar o           daro          -                     B -                         dar 322, dary 23, darom 3
+  line 49
+    finder: teodar      4        2 / 4     B      2.44  teo dar         teo dar       -                     B -                         oteodar 7, cheodar 4, cpheodar 3
+    rerun:  teodar      4        2 / 4     B      2.44  teo dar         teo dar       -                     B -                         oteodar 7, cheodar 4, todar 3
+  line 52
+    finder: dairal      outside  4 / 6     B      2.31  dair al         dairal        -                     B -                         daral 4, airal 3, dairam 3
+    rerun:  dairal      outside  4 / 6     B      2.31  dair al         dairal        -                     B -                         daral 4, dairam 3, airal 3
+  line 62
+    finder: okees       1        18 / 30   A      2.33  okees           okees         -                     A -                         okeey 183, okeeo 20, oees 12
+    rerun:  okees       1        18 / 30   A      2.33  okees           okees         -                     A -                         okeey 183, okeeo 20, otees 12
+places: 36 s, return code 0, lines 277 (finder 277), differing 0
+pairs: 25 s, return code 0, lines 341 (finder 341), differing 0
+line_edges: 4 s, return code 0, lines 54 (finder 54), differing 0
+endings_at_edges: 2 s, return code 0, lines 47 (finder 47), differing 0

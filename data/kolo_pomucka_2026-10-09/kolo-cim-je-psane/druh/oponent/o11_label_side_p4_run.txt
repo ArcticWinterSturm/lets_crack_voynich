@@ -1,0 +1,115 @@
+
+
+=== form written ===
+
+--- the wheel (65 written words), label | paragraph learned in hand 1, form written ---
+    reader all        : the wheel is told label by 0.821 bits a unit; pieces of the class (consecutive / matched): P4 told label 0% / 40%, as far 0.0% / 2.0%; P5 told label 0% / 36%, as far 0.0% / 0.0%; C4 told label 15% / 86%, as far 6.3% / 45.7%; R4 told label 18% / 84%, as far 1.1% / 36.3%; L4 told label 92% / 100%, as far 87.3% / 92.0%
+    reader shape      : the wheel is told label by 0.587 bits a unit; pieces of the class (consecutive / matched): P4 told label 3% / 23%, as far 0.0% / 1.0%; P5 told label 0% / 15%, as far 0.0% / 0.0%; C4 told label 37% / 71%, as far 18.0% / 41.0%; R4 told label 36% / 73%, as far 6.3% / 34.3%; L4 told label 97% / 100%, as far 88.7% / 90.0%
+    reader glyph pairs: the wheel is told label by 1.117 bits a unit; pieces of the class (consecutive / matched): P4 told label 20% / 42%, as far 0.0% / 0.0%; P5 told label 48% / 63%, as far 6.0% / 0.0%; C4 told label 73% / 78%, as far 22.0% / 25.0%; R4 told label 63% / 74%, as far 0.0% / 1.0%; L4 told label 100% / 100%, as far 82.0% / 83.0%
+
+--- the wheel (65 written words), label | paragraph learned in hand 2, form written ---
+    reader all        : the wheel is told label by 0.799 bits a unit; pieces of the class (consecutive / matched): P4 told label 0% / 20%, as far 0.0% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 14% / 46%, as far 3.0% / 17.3%; R4 told label 12% / 55%, as far 2.8% / 19.7%; L4 told label 94% / 100%, as far 81.0% / 68.7%
+    reader shape      : the wheel is told label by 0.101 bits a unit; pieces of the class (consecutive / matched): P4 told label 0% / 0%, as far 0.0% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 8% / 19%, as far 6.0% / 16.7%; R4 told label 10% / 21%, as far 8.4% / 16.7%; L4 told label 86% / 74%, as far 80.7% / 64.7%
+    reader glyph pairs: the wheel is told label by 0.031 bits a unit; pieces of the class (consecutive / matched): P4 told label 1% / 0%, as far 0.0% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 17% / 18%, as far 16.0% / 16.0%; R4 told label 6% / 18%, as far 5.3% / 13.0%; L4 told label 74% / 77%, as far 72.3% / 75.0%
+
+--- the rings (55 written words), label | paragraph learned in hand 1, form written ---
+    reader all        : the rings is told paragraph by 0.389 bits a unit; pieces of the class (consecutive / matched): P4 told label 0% / 9%, as far 91.7% / 75.0%; P5 told label 0% / 3%, as far 100.0% / 71.7%; C4 told label 16% / 56%, as far 73.3% / 21.3%; R4 told label 28% / 43%, as far 62.7% / 40.0%; L4 told label 94% / 94%, as far 5.0% / 0.0%
+    reader shape      : the rings is told paragraph by 0.178 bits a unit; pieces of the class (consecutive / matched): P4 told label 6% / 15%, as far 87.7% / 78.7%; P5 told label 0% / 3%, as far 98.3% / 82.3%; C4 told label 37% / 62%, as far 55.7% / 27.0%; R4 told label 39% / 53%, as far 56.9% / 41.7%; L4 told label 97% / 95%, as far 2.7% / 1.7%
+    reader glyph pairs: the rings is told label by 0.227 bits a unit; pieces of the class (consecutive / matched): P4 told label 25% / 40%, as far 14.3% / 30.7%; P5 told label 50% / 60%, as far 34.7% / 40.7%; C4 told label 74% / 76%, as far 57.7% / 65.7%; R4 told label 60% / 61%, as far 50.2% / 42.7%; L4 told label 99% / 98%, as far 97.3% / 95.3%
+
+--- the rings (55 written words), label | paragraph learned in hand 2, form written ---
+    reader all        : the rings is told label by 0.172 bits a unit; pieces of the class (consecutive / matched): P4 told label 1% / 6%, as far 0.7% / 2.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 16% / 24%, as far 12.0% / 21.3%; R4 told label 18% / 35%, as far 16.6% / 30.7%; L4 told label 94% / 95%, as far 91.3% / 89.3%
+    reader shape      : the rings is told paragraph by 0.279 bits a unit; pieces of the class (consecutive / matched): P4 told label 0% / 0%, as far 100.0% / 98.7%; P5 told label 0% / 0%, as far 100.0% / 100.0%; C4 told label 12% / 15%, as far 83.3% / 81.3%; R4 told label 12% / 18%, as far 86.4% / 75.7%; L4 told label 83% / 67%, as far 8.3% / 16.7%
+    reader glyph pairs: the rings is told paragraph by 0.344 bits a unit; pieces of the class (consecutive / matched): P4 told label 1% / 2%, as far 89.7% / 92.3%; P5 told label 0% / 0%, as far 100.0% / 100.0%; C4 told label 18% / 17%, as far 61.3% / 55.3%; R4 told label 8% / 15%, as far 56.9% / 47.0%; L4 told label 72% / 71%, as far 11.3% / 10.3%
+
+
+=== form careful ===
+
+--- the wheel (65 written words), label | paragraph learned in hand 1, form careful ---
+    reader all        : the wheel is told label by 1.126 bits a unit; pieces of the class (consecutive / matched): P4 told label 20% / 51%, as far 0.3% / 2.0%; P5 told label 3% / 14%, as far 0.0% / 0.0%; C4 told label 43% / 71%, as far 6.0% / 16.0%; R4 told label 53% / 75%, as far 0.0% / 8.0%; L4 told label 100% / 100%, as far 71.7% / 67.7%
+    reader shape      : the wheel is told label by 0.867 bits a unit; pieces of the class (consecutive / matched): P4 told label 22% / 42%, as far 5.0% / 3.7%; P5 told label 9% / 1%, as far 0.0% / 0.0%; C4 told label 46% / 58%, as far 13.0% / 18.0%; R4 told label 48% / 61%, as far 0.4% / 19.0%; L4 told label 100% / 100%, as far 78.0% / 71.7%
+    reader glyph pairs: the wheel is told label by 1.010 bits a unit; pieces of the class (consecutive / matched): P4 told label 33% / 56%, as far 1.7% / 2.3%; P5 told label 52% / 51%, as far 9.0% / 0.0%; C4 told label 83% / 81%, as far 16.0% / 20.3%; R4 told label 62% / 77%, as far 0.0% / 0.0%; L4 told label 100% / 100%, as far 85.3% / 79.0%
+
+--- the wheel (65 written words), label | paragraph learned in hand 2, form careful ---
+    reader all        : the wheel is told label by 0.257 bits a unit; pieces of the class (consecutive / matched): P4 told label 17% / 13%, as far 11.0% / 2.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 20% / 18%, as far 15.7% / 11.7%; R4 told label 22% / 26%, as far 15.8% / 19.3%; L4 told label 79% / 79%, as far 65.3% / 63.0%
+    reader shape      : the wheel is told label by 0.286 bits a unit; pieces of the class (consecutive / matched): P4 told label 16% / 14%, as far 8.3% / 2.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 21% / 18%, as far 14.0% / 11.7%; R4 told label 22% / 28%, as far 10.5% / 17.3%; L4 told label 77% / 77%, as far 62.3% / 59.3%
+    reader glyph pairs: the wheel is told label by 0.308 bits a unit; pieces of the class (consecutive / matched): P4 told label 5% / 4%, as far 0.0% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 38% / 35%, as far 10.0% / 9.0%; R4 told label 36% / 54%, as far 0.0% / 10.7%; L4 told label 75% / 79%, as far 57.7% / 62.7%
+
+--- the rings (55 written words), label | paragraph learned in hand 1, form careful ---
+    reader all        : the rings is told label by 0.628 bits a unit; pieces of the class (consecutive / matched): P4 told label 22% / 40%, as far 11.0% / 9.3%; P5 told label 1% / 10%, as far 0.0% / 0.0%; C4 told label 45% / 63%, as far 23.0% / 31.3%; R4 told label 50% / 58%, as far 16.3% / 28.7%; L4 told label 100% / 100%, as far 97.0% / 90.0%
+    reader shape      : the rings is told label by 0.400 bits a unit; pieces of the class (consecutive / matched): P4 told label 23% / 37%, as far 16.7% / 14.7%; P5 told label 5% / 4%, as far 0.0% / 0.0%; C4 told label 47% / 59%, as far 29.0% / 36.0%; R4 told label 49% / 55%, as far 25.1% / 30.7%; L4 told label 100% / 100%, as far 98.3% / 96.7%
+    reader glyph pairs: the rings is told label by 0.450 bits a unit; pieces of the class (consecutive / matched): P4 told label 34% / 53%, as far 17.3% / 23.7%; P5 told label 49% / 57%, as far 21.7% / 18.3%; C4 told label 83% / 81%, as far 44.7% / 55.0%; R4 told label 62% / 68%, as far 39.0% / 31.3%; L4 told label 99% / 100%, as far 91.7% / 93.7%
+
+--- the rings (55 written words), label | paragraph learned in hand 2, form careful ---
+    reader all        : the rings is told label by 0.012 bits a unit; pieces of the class (consecutive / matched): P4 told label 20% / 19%, as far 19.0% / 19.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 18% / 22%, as far 17.3% / 21.7%; R4 told label 24% / 28%, as far 24.1% / 27.3%; L4 told label 75% / 72%, as far 75.3% / 71.7%
+    reader shape      : the rings is told label by 0.088 bits a unit; pieces of the class (consecutive / matched): P4 told label 17% / 19%, as far 13.3% / 14.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 17% / 21%, as far 13.3% / 19.0%; R4 told label 24% / 28%, as far 21.7% / 25.3%; L4 told label 77% / 71%, as far 72.7% / 66.0%
+    reader glyph pairs: the rings is told label by 0.053 bits a unit; pieces of the class (consecutive / matched): P4 told label 7% / 6%, as far 5.7% / 5.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 33% / 37%, as far 25.0% / 31.0%; R4 told label 40% / 54%, as far 31.9% / 42.7%; L4 told label 75% / 78%, as far 72.0% / 74.3%
+
+
+=== form loose ===
+
+--- the wheel (65 written words), label | paragraph learned in hand 1, form loose ---
+    reader all        : the wheel is told label by 1.213 bits a unit; pieces of the class (consecutive / matched): P4 told label 22% / 50%, as far 0.0% / 0.0%; P5 told label 1% / 0%, as far 0.0% / 0.0%; C4 told label 40% / 67%, as far 0.0% / 0.3%; R4 told label 51% / 65%, as far 0.0% / 2.0%; L4 told label 100% / 100%, as far 56.7% / 50.0%
+    reader shape      : the wheel is told label by 1.072 bits a unit; pieces of the class (consecutive / matched): P4 told label 24% / 45%, as far 0.0% / 0.0%; P5 told label 6% / 0%, as far 0.0% / 0.0%; C4 told label 44% / 64%, as far 1.0% / 1.0%; R4 told label 48% / 62%, as far 0.0% / 0.0%; L4 told label 100% / 100%, as far 56.3% / 49.3%
+    reader glyph pairs: the wheel is told label by 0.949 bits a unit; pieces of the class (consecutive / matched): P4 told label 29% / 59%, as far 0.0% / 0.0%; P5 told label 38% / 41%, as far 5.3% / 0.0%; C4 told label 82% / 86%, as far 13.3% / 8.7%; R4 told label 61% / 74%, as far 0.0% / 1.0%; L4 told label 100% / 100%, as far 79.0% / 77.0%
+
+--- the wheel (65 written words), label | paragraph learned in hand 2, form loose ---
+    reader all        : the wheel is told label by 0.605 bits a unit; pieces of the class (consecutive / matched): P4 told label 12% / 15%, as far 0.0% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 22% / 22%, as far 9.7% / 5.3%; R4 told label 27% / 40%, as far 9.1% / 15.3%; L4 told label 84% / 90%, as far 58.3% / 53.7%
+    reader shape      : the wheel is told label by 0.500 bits a unit; pieces of the class (consecutive / matched): P4 told label 12% / 16%, as far 0.3% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 18% / 16%, as far 10.3% / 5.7%; R4 told label 19% / 30%, as far 0.4% / 9.0%; L4 told label 80% / 84%, as far 56.0% / 48.7%
+    reader glyph pairs: the wheel is told label by 0.244 bits a unit; pieces of the class (consecutive / matched): P4 told label 6% / 10%, as far 1.7% / 0.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 33% / 35%, as far 16.7% / 13.3%; R4 told label 21% / 42%, as far 4.6% / 20.0%; L4 told label 76% / 82%, as far 63.7% / 69.0%
+
+--- the rings (55 written words), label | paragraph learned in hand 1, form loose ---
+    reader all        : the rings is told label by 0.531 bits a unit; pieces of the class (consecutive / matched): P4 told label 23% / 38%, as far 6.7% / 6.3%; P5 told label 2% / 1%, as far 0.0% / 0.0%; C4 told label 47% / 58%, as far 23.7% / 25.7%; R4 told label 52% / 56%, as far 24.4% / 30.3%; L4 told label 100% / 100%, as far 89.7% / 87.7%
+    reader shape      : the rings is told label by 0.556 bits a unit; pieces of the class (consecutive / matched): P4 told label 25% / 36%, as far 11.0% / 7.3%; P5 told label 7% / 5%, as far 0.0% / 0.0%; C4 told label 50% / 59%, as far 24.0% / 23.3%; R4 told label 49% / 55%, as far 14.9% / 20.7%; L4 told label 100% / 100%, as far 88.3% / 86.0%
+    reader glyph pairs: the rings is told label by 0.224 bits a unit; pieces of the class (consecutive / matched): P4 told label 29% / 49%, as far 21.7% / 32.3%; P5 told label 33% / 51%, as far 22.0% / 21.3%; C4 told label 86% / 90%, as far 71.7% / 72.0%; R4 told label 60% / 68%, as far 57.6% / 53.3%; L4 told label 99% / 98%, as far 98.7% / 94.7%
+
+--- the rings (55 written words), label | paragraph learned in hand 2, form loose ---
+    reader all        : the rings is told label by 0.194 bits a unit; pieces of the class (consecutive / matched): P4 told label 13% / 15%, as far 10.7% / 9.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 23% / 23%, as far 17.7% / 17.0%; R4 told label 27% / 38%, as far 16.3% / 27.0%; L4 told label 81% / 81%, as far 75.0% / 69.0%
+    reader shape      : the rings is told label by 0.177 bits a unit; pieces of the class (consecutive / matched): P4 told label 12% / 12%, as far 10.7% / 8.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 20% / 18%, as far 16.7% / 14.3%; R4 told label 19% / 27%, as far 13.6% / 19.7%; L4 told label 78% / 74%, as far 72.3% / 59.0%
+    reader glyph pairs: the rings is told paragraph by 0.117 bits a unit; pieces of the class (consecutive / matched): P4 told label 9% / 8%, as far 85.0% / 86.3%; P5 told label 0% / 0%, as far 100.0% / 100.0%; C4 told label 31% / 34%, as far 52.3% / 50.3%; R4 told label 24% / 43%, as far 51.9% / 44.7%; L4 told label 76% / 78%, as far 21.7% / 19.0%
+
+
+=== form standing ===
+
+--- the wheel (65 written words), label | paragraph learned in hand 1, form standing ---
+    reader all        : the wheel is told label by 1.191 bits a unit; pieces of the class (consecutive / matched): P4 told label 27% / 39%, as far 3.0% / 0.7%; P5 told label 4% / 0%, as far 0.0% / 0.0%; C4 told label 50% / 56%, as far 8.7% / 8.0%; R4 told label 41% / 58%, as far 0.0% / 6.0%; L4 told label 100% / 100%, as far 60.7% / 59.3%
+    reader shape      : the wheel is told label by 1.038 bits a unit; pieces of the class (consecutive / matched): P4 told label 31% / 38%, as far 4.7% / 1.0%; P5 told label 5% / 0%, as far 0.0% / 0.0%; C4 told label 47% / 52%, as far 12.3% / 14.0%; R4 told label 41% / 54%, as far 0.0% / 4.0%; L4 told label 100% / 100%, as far 61.7% / 58.7%
+    reader glyph pairs: the wheel is told label by 0.768 bits a unit; pieces of the class (consecutive / matched): P4 told label 38% / 60%, as far 11.7% / 9.3%; P5 told label 53% / 54%, as far 14.3% / 0.7%; C4 told label 92% / 92%, as far 34.7% / 33.3%; R4 told label 60% / 75%, as far 0.0% / 4.0%; L4 told label 100% / 100%, as far 84.3% / 83.0%
+
+--- the wheel (65 written words), label | paragraph learned in hand 2, form standing ---
+    reader all        : the wheel is told label by 0.335 bits a unit; pieces of the class (consecutive / matched): P4 told label 19% / 15%, as far 10.3% / 3.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 20% / 19%, as far 14.0% / 9.7%; R4 told label 25% / 31%, as far 22.1% / 24.7%; L4 told label 66% / 66%, as far 57.7% / 62.0%
+    reader shape      : the wheel is told label by 0.476 bits a unit; pieces of the class (consecutive / matched): P4 told label 16% / 18%, as far 8.3% / 3.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 18% / 22%, as far 14.3% / 11.7%; R4 told label 22% / 36%, as far 14.0% / 23.3%; L4 told label 79% / 76%, as far 61.0% / 55.3%
+    reader glyph pairs: the wheel is told label by 0.201 bits a unit; pieces of the class (consecutive / matched): P4 told label 17% / 20%, as far 3.3% / 2.7%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 56% / 64%, as far 23.0% / 25.3%; R4 told label 42% / 63%, as far 23.2% / 42.7%; L4 told label 74% / 76%, as far 64.0% / 66.7%
+
+--- the rings (55 written words), label | paragraph learned in hand 1, form standing ---
+    reader all        : the rings is told label by 0.653 bits a unit; pieces of the class (consecutive / matched): P4 told label 30% / 36%, as far 13.3% / 14.3%; P5 told label 5% / 0%, as far 0.0% / 0.0%; C4 told label 54% / 56%, as far 23.7% / 24.0%; R4 told label 44% / 47%, as far 17.3% / 26.7%; L4 told label 100% / 100%, as far 77.3% / 86.0%
+    reader shape      : the rings is told label by 0.566 bits a unit; pieces of the class (consecutive / matched): P4 told label 29% / 35%, as far 14.7% / 14.0%; P5 told label 8% / 0%, as far 0.0% / 0.0%; C4 told label 49% / 51%, as far 25.0% / 23.7%; R4 told label 45% / 47%, as far 17.6% / 26.7%; L4 told label 100% / 100%, as far 84.3% / 83.7%
+    reader glyph pairs: the rings is told label by 0.401 bits a unit; pieces of the class (consecutive / matched): P4 told label 39% / 56%, as far 21.0% / 25.0%; P5 told label 52% / 59%, as far 26.7% / 24.0%; C4 told label 88% / 89%, as far 63.0% / 66.7%; R4 told label 61% / 68%, as far 45.4% / 35.3%; L4 told label 100% / 100%, as far 87.0% / 91.0%
+
+--- the rings (55 written words), label | paragraph learned in hand 2, form standing ---
+    reader all        : the rings is told paragraph by 0.061 bits a unit; pieces of the class (consecutive / matched): P4 told label 21% / 15%, as far 77.3% / 83.3%; P5 told label 0% / 0%, as far 100.0% / 100.0%; C4 told label 26% / 27%, as far 69.7% / 72.0%; R4 told label 25% / 33%, as far 73.6% / 67.0%; L4 told label 63% / 68%, as far 35.7% / 31.0%
+    reader shape      : the rings is told label by 0.242 bits a unit; pieces of the class (consecutive / matched): P4 told label 20% / 17%, as far 12.0% / 10.7%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 21% / 27%, as far 11.7% / 18.0%; R4 told label 24% / 33%, as far 21.4% / 29.7%; L4 told label 75% / 71%, as far 65.0% / 64.7%
+    reader glyph pairs: the rings is told label by 0.068 bits a unit; pieces of the class (consecutive / matched): P4 told label 23% / 20%, as far 17.3% / 15.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 52% / 61%, as far 39.7% / 51.7%; R4 told label 45% / 59%, as far 39.0% / 53.3%; L4 told label 72% / 72%, as far 67.7% / 70.3%
+
+
+=== form bucket ===
+
+--- the wheel (65 written words), label | paragraph learned in hand 1, form bucket ---
+    reader all        : the wheel is told label by 1.142 bits a unit; pieces of the class (consecutive / matched): P4 told label 27% / 49%, as far 0.0% / 2.0%; P5 told label 3% / 0%, as far 0.0% / 0.0%; C4 told label 41% / 62%, as far 12.0% / 15.7%; R4 told label 45% / 63%, as far 0.7% / 21.7%; L4 told label 100% / 100%, as far 70.7% / 76.3%
+    reader shape      : the wheel is told label by 0.984 bits a unit; pieces of the class (consecutive / matched): P4 told label 28% / 37%, as far 3.0% / 2.0%; P5 told label 11% / 0%, as far 0.0% / 0.0%; C4 told label 49% / 59%, as far 17.7% / 17.7%; R4 told label 48% / 58%, as far 3.2% / 16.0%; L4 told label 100% / 100%, as far 74.3% / 71.7%
+    reader glyph pairs: the wheel is told label by 0.953 bits a unit; pieces of the class (consecutive / matched): P4 told label 40% / 63%, as far 10.3% / 12.3%; P5 told label 61% / 68%, as far 14.0% / 0.0%; C4 told label 85% / 89%, as far 31.3% / 34.0%; R4 told label 61% / 72%, as far 0.0% / 4.3%; L4 told label 100% / 100%, as far 84.0% / 81.7%
+
+--- the wheel (65 written words), label | paragraph learned in hand 2, form bucket ---
+    reader all        : the wheel is told label by 0.472 bits a unit; pieces of the class (consecutive / matched): P4 told label 11% / 13%, as far 0.3% / 1.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 16% / 23%, as far 12.3% / 11.0%; R4 told label 20% / 30%, as far 13.0% / 21.0%; L4 told label 88% / 80%, as far 66.3% / 48.7%
+    reader shape      : the wheel is told label by 0.214 bits a unit; pieces of the class (consecutive / matched): P4 told label 10% / 4%, as far 2.0% / 0.7%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 15% / 17%, as far 13.7% / 12.7%; R4 told label 19% / 25%, as far 12.6% / 18.7%; L4 told label 78% / 73%, as far 68.7% / 60.0%
+    reader glyph pairs: the wheel is told label by 0.118 bits a unit; pieces of the class (consecutive / matched): P4 told label 14% / 29%, as far 6.7% / 13.0%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 56% / 61%, as far 42.7% / 48.3%; R4 told label 42% / 56%, as far 38.2% / 47.3%; L4 told label 75% / 77%, as far 67.7% / 67.0%
+
+--- the rings (55 written words), label | paragraph learned in hand 1, form bucket ---
+    reader all        : the rings is told label by 0.665 bits a unit; pieces of the class (consecutive / matched): P4 told label 26% / 37%, as far 13.0% / 10.3%; P5 told label 3% / 2%, as far 0.0% / 0.0%; C4 told label 38% / 50%, as far 19.7% / 24.0%; R4 told label 43% / 48%, as far 13.6% / 29.0%; L4 told label 100% / 100%, as far 96.0% / 91.7%
+    reader shape      : the rings is told label by 0.493 bits a unit; pieces of the class (consecutive / matched): P4 told label 25% / 30%, as far 19.3% / 14.0%; P5 told label 10% / 4%, as far 1.0% / 0.0%; C4 told label 47% / 53%, as far 22.7% / 27.7%; R4 told label 48% / 50%, as far 20.3% / 32.0%; L4 told label 100% / 100%, as far 95.7% / 93.3%
+    reader glyph pairs: the rings is told label by 0.446 bits a unit; pieces of the class (consecutive / matched): P4 told label 42% / 63%, as far 21.0% / 27.3%; P5 told label 61% / 66%, as far 26.3% / 27.3%; C4 told label 90% / 91%, as far 60.7% / 67.3%; R4 told label 62% / 66%, as far 41.0% / 34.0%; L4 told label 100% / 100%, as far 90.3% / 91.3%
+
+--- the rings (55 written words), label | paragraph learned in hand 2, form bucket ---
+    reader all        : the rings is told label by 0.249 bits a unit; pieces of the class (consecutive / matched): P4 told label 13% / 10%, as far 9.0% / 9.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 26% / 25%, as far 17.0% / 18.7%; R4 told label 20% / 31%, as far 16.3% / 24.3%; L4 told label 85% / 75%, as far 77.3% / 63.0%
+    reader shape      : the rings is told label by 0.065 bits a unit; pieces of the class (consecutive / matched): P4 told label 11% / 10%, as far 10.3% / 9.3%; P5 told label 0% / 0%, as far 0.0% / 0.0%; C4 told label 20% / 23%, as far 19.3% / 20.0%; R4 told label 16% / 25%, as far 16.3% / 22.7%; L4 told label 75% / 68%, as far 74.0% / 65.3%
+    reader glyph pairs: the rings is told paragraph by 0.030 bits a unit; pieces of the class (consecutive / matched): P4 told label 16% / 17%, as far 83.0% / 80.7%; P5 told label 0% / 0%, as far 100.0% / 100.0%; C4 told label 58% / 62%, as far 38.3% / 35.7%; R4 told label 47% / 50%, as far 50.5% / 46.0%; L4 told label 74% / 72%, as far 23.3% / 27.0%

@@ -1,0 +1,54 @@
+# The runs of rings 1 and 3 between groups of marks
+
+  first   12 words: saly sos ofol daiir opaiin okeey shkeal sher daiin lkeeol kedar daiin
+  inside  15 words: okey sar ddal otey dshdy dkals oty dal daram qokar okal otey ofchey aiin otal
+  last    21 words: soeos okees soefchees defo rkedam yty pchchy karody okal dydas saiin shes okeeod dkedar aros chedaiin eeety deeodal tchor dal daro
+
+# Form written; odd: not of the pattern
+
+  wheel: first 2 of 12, inside 3 of 15, last 13 of 21; edge +0.434
+  book, hand 1: first 24.6% of 1778, inside 17.1% of 6591, last 26.8% of 1715
+    edge in samples of the book of the size of the wheel: 2.5 % -0.180, median +0.063, 97.5 % +0.307; samples with an edge as high as the wheel's or higher 0.2%
+    null (all words from inside): 2.5 % -0.212, median -0.005, 97.5 % +0.222; as high as the wheel's or higher 0.02%; fresh null samples flagged 4.7%; samples of the book flagged 18.4%
+  book, all hands: first 28.8% of 4585, inside 22.8% of 25146, last 36.9% of 4455
+    edge in samples of the book of the size of the wheel: 2.5 % -0.148, median +0.111, 97.5 % +0.386; samples with an edge as high as the wheel's or higher 1.1%
+    null (all words from inside): 2.5 % -0.238, median -0.005, 97.5 % +0.233; as high as the wheel's or higher 0.02%; fresh null samples flagged 5.2%; samples of the book flagged 26.6%
+
+# Form written; odd: the book does not have it
+
+  wheel: first 3 of 12, inside 2 of 15, last 12 of 21; edge +0.386
+  book, hand 1: first 19.0% of 1778, inside 10.6% of 6591, last 18.8% of 1715
+    edge in samples of the book of the size of the wheel: 2.5 % -0.164, median +0.042, 97.5 % +0.259; samples with an edge as high as the wheel's or higher 0.1%
+    null (all words from inside): 2.5 % -0.175, median -0.005, 97.5 % +0.190; as high as the wheel's or higher 0.00%; fresh null samples flagged 4.6%; samples of the book flagged 15.0%
+  book, all hands: first 20.4% of 4585, inside 9.4% of 25146, last 19.5% of 4455
+    edge in samples of the book of the size of the wheel: 2.5 % -0.153, median +0.042, 97.5 % +0.270; samples with an edge as high as the wheel's or higher 0.2%
+    null (all words from inside): 2.5 % -0.164, median +0.000, 97.5 % +0.164; as high as the wheel's or higher 0.00%; fresh null samples flagged 5.2%; samples of the book flagged 19.2%
+
+# Form clean; odd: not of the pattern
+
+  wheel: first 2 of 12, inside 3 of 15, last 13 of 21; edge +0.434
+  book, hand 1: first 22.6% of 1778, inside 17.1% of 6591, last 26.8% of 1715
+    edge in samples of the book of the size of the wheel: 2.5 % -0.153, median +0.074, 97.5 % +0.317; samples with an edge as high as the wheel's or higher 0.2%
+    null (all words from inside): 2.5 % -0.212, median -0.005, 97.5 % +0.222; as high as the wheel's or higher 0.00%; fresh null samples flagged 3.5%; samples of the book flagged 16.6%
+  book, all hands: first 27.1% of 4585, inside 22.8% of 25146, last 36.9% of 4455
+    edge in samples of the book of the size of the wheel: 2.5 % -0.132, median +0.122, 97.5 % +0.386; samples with an edge as high as the wheel's or higher 1.1%
+    null (all words from inside): 2.5 % -0.238, median +0.000, 97.5 % +0.243; as high as the wheel's or higher 0.00%; fresh null samples flagged 5.5%; samples of the book flagged 28.1%
+
+# Form clean; odd: the book does not have it
+
+  wheel: first 3 of 12, inside 2 of 15, last 12 of 21; edge +0.386
+  book, hand 1: first 16.2% of 1778, inside 11.0% of 6591, last 19.2% of 1715
+    edge in samples of the book of the size of the wheel: 2.5 % -0.143, median +0.053, 97.5 % +0.270; samples with an edge as high as the wheel's or higher 0.2%
+    null (all words from inside): 2.5 % -0.175, median -0.005, 97.5 % +0.185; as high as the wheel's or higher 0.00%; fresh null samples flagged 3.5%; samples of the book flagged 18.2%
+  book, all hands: first 16.9% of 4585, inside 9.7% of 25146, last 19.7% of 4455
+    edge in samples of the book of the size of the wheel: 2.5 % -0.148, median +0.069, 97.5 % +0.296; samples with an edge as high as the wheel's or higher 0.4%
+    null (all words from inside): 2.5 % -0.164, median -0.005, 97.5 % +0.164; as high as the wheel's or higher 0.00%; fresh null samples flagged 6.6%; samples of the book flagged 24.0%
+
+# Is it the length of the word?
+
+  glyphs in a word right before marks 4.86, in the other words 4.15; difference +0.71; the words dealt anew in their ring give as much or more in 3.2%
+  odd: not of the pattern; up to four glyphs: before marks 4 of 10, elsewhere 1 of 18; 5 glyphs and more: before marks 9 of 11, elsewhere 4 of 9
+    odd words right before marks 13; the words dealt anew among the places of words of their ring and of their length (short or long) 9.07, as many or more 0.9%
+  odd: the book does not have it; up to four glyphs: before marks 4 of 10, elsewhere 3 of 18; 5 glyphs and more: before marks 8 of 11, elsewhere 2 of 9
+    odd words right before marks 12; the words dealt anew among the places of words of their ring and of their length (short or long) 7.89, as many or more 1.0%
+

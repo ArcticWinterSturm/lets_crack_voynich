@@ -1,0 +1,143 @@
+words of the wheel 65, different 60, the book as written does not have 24: rings 17, centre 7
+
+# 1. The order of the glyphs: the model written anew, a second model, and what 24 words tell apart
+
+## 1 glyph back
+
+  set all (24 words): wheel 3.390 bits a step
+    paragraphs             draws 3.003 / 3.232 / 3.496 (2.5 %, median, 97.5 %); as high as the wheel or higher 11.9%; the wheel lies 0.158 from the median
+    labels                 draws 3.209 / 3.459 / 3.783 (2.5 %, median, 97.5 %); as high as the wheel or higher 66.9%; the wheel lies 0.069 from the median
+    circles and rays       draws 3.078 / 3.326 / 3.608 (2.5 %, median, 97.5 %); as high as the wheel or higher 32.2%; the wheel lies 0.064 from the median
+    paragraphs of hand 1   draws 3.115 / 3.357 / 3.651 (2.5 %, median, 97.5 %); as high as the wheel or higher 39.9%; the wheel lies 0.033 from the median
+    known answer A: draws of one kind against the null of another, flagged above its top twentieth / below its bottom twentieth
+      draws of P   against: P   5% /   6%   L   0% /  53%   K   1% /  14%   P1   1% /  28%
+      draws of L   against: P  46% /   0%   L   5% /   4%   K  24% /   0%   P1  22% /   1%
+      draws of K   against: P  19% /   1%   L   0% /  22%   K   6% /   6%   P1   3% /   9%
+      draws of P1  against: P  25% /   0%   L   1% /  17%   K   8% /   4%   P1   4% /   8%
+    known answer B: open text (latin_herbarium_egerton747, 5516 words written once, 25 letters on the 25 commonest glyphs); a share of the drawn words replaced, flagged above the top twentieth of the null of the same kind
+      commonest letter as commonest glyph    mean 7.26 bits a step; flagged at shares 10% / 25% / 50%: P 66% / 98% / 100%   L 62% / 96% / 100%   K 65% / 97% / 100%   P1 65% / 96% / 100%
+      random assignment 1                    mean 10.33 bits a step; flagged at shares 10% / 25% / 50%: P 86% / 100% / 100%   L 78% / 99% / 100%   K 82% / 100% / 100%   P1 84% / 100% / 100%
+      random assignment 2                    mean 10.43 bits a step; flagged at shares 10% / 25% / 50%: P 86% / 100% / 100%   L 82% / 100% / 100%   K 85% / 99% / 100%   P1 84% / 99% / 100%
+      random assignment 3                    mean 8.72 bits a step; flagged at shares 10% / 25% / 50%: P 77% / 99% / 100%   L 68% / 99% / 100%   K 76% / 98% / 100%   P1 76% / 100% / 100%
+      random assignment 4                    mean 10.04 bits a step; flagged at shares 10% / 25% / 50%: P 82% / 100% / 100%   L 78% / 98% / 100%   K 81% / 100% / 100%   P1 81% / 100% / 100%
+      random assignment 5                    mean 9.04 bits a step; flagged at shares 10% / 25% / 50%: P 80% / 99% / 100%   L 74% / 99% / 100%   K 80% / 99% / 100%   P1 77% / 100% / 100%
+      fresh draws flagged: P 5.2%, L 3.0%, K 4.5%, P1 4.3%
+  set rings (17 words): wheel 3.507 bits a step
+    paragraphs             draws 3.133 / 3.404 / 3.728 (2.5 %, median, 97.5 %); as high as the wheel or higher 25.8%; the wheel lies 0.103 from the median
+    labels                 draws 3.285 / 3.585 / 3.975 (2.5 %, median, 97.5 %); as high as the wheel or higher 67.5%; the wheel lies 0.078 from the median
+    circles and rays       draws 3.216 / 3.500 / 3.841 (2.5 %, median, 97.5 %); as high as the wheel or higher 48.0%; the wheel lies 0.007 from the median
+    paragraphs of hand 1   draws 3.186 / 3.478 / 3.837 (2.5 %, median, 97.5 %); as high as the wheel or higher 43.5%; the wheel lies 0.029 from the median
+  set centre (7 words): wheel 3.106 bits a step
+    paragraphs             draws 2.440 / 2.810 / 3.288 (2.5 %, median, 97.5 %); as high as the wheel or higher 10.5%; the wheel lies 0.296 from the median
+    labels                 draws 2.724 / 3.088 / 3.610 (2.5 %, median, 97.5 %); as high as the wheel or higher 46.9%; the wheel lies 0.017 from the median
+    circles and rays       draws 2.508 / 2.896 / 3.455 (2.5 %, median, 97.5 %); as high as the wheel or higher 20.9%; the wheel lies 0.210 from the median
+    paragraphs of hand 1   draws 2.635 / 3.047 / 3.531 (2.5 %, median, 97.5 %); as high as the wheel or higher 40.3%; the wheel lies 0.058 from the median
+
+## 2 glyphs back
+
+  set all (24 words): wheel 3.372 bits a step
+    paragraphs             draws 2.943 / 3.172 / 3.459 (2.5 %, median, 97.5 %); as high as the wheel or higher 7.2%; the wheel lies 0.199 from the median
+    labels                 draws 3.120 / 3.383 / 3.708 (2.5 %, median, 97.5 %); as high as the wheel or higher 52.9%; the wheel lies 0.011 from the median
+    circles and rays       draws 3.009 / 3.264 / 3.577 (2.5 %, median, 97.5 %); as high as the wheel or higher 23.4%; the wheel lies 0.108 from the median
+    paragraphs of hand 1   draws 3.024 / 3.281 / 3.561 (2.5 %, median, 97.5 %); as high as the wheel or higher 24.9%; the wheel lies 0.090 from the median
+    known answer A: draws of one kind against the null of another, flagged above its top twentieth / below its bottom twentieth
+      draws of P   against: P   5% /   6%   L   0% /  42%   K   0% /  17%   P1   0% /  19%
+      draws of L   against: P  48% /   0%   L   4% /   4%   K  18% /   0%   P1  19% /   1%
+      draws of K   against: P  17% /   1%   L   0% /  21%   K   4% /   5%   P1   4% /   5%
+      draws of P1  against: P  16% /   1%   L   1% /  16%   K   4% /   5%   P1   5% /   4%
+    known answer B: open text (latin_herbarium_egerton747, 5516 words written once, 25 letters on the 25 commonest glyphs); a share of the drawn words replaced, flagged above the top twentieth of the null of the same kind
+      commonest letter as commonest glyph    mean 6.49 bits a step; flagged at shares 10% / 25% / 50%: P 59% / 96% / 100%   L 55% / 92% / 100%   K 57% / 94% / 100%   P1 58% / 96% / 100%
+      random assignment 1                    mean 6.75 bits a step; flagged at shares 10% / 25% / 50%: P 71% / 98% / 100%   L 60% / 97% / 100%   K 65% / 98% / 100%   P1 63% / 98% / 100%
+      random assignment 2                    mean 6.45 bits a step; flagged at shares 10% / 25% / 50%: P 67% / 98% / 100%   L 58% / 97% / 100%   K 60% / 98% / 100%   P1 61% / 98% / 100%
+      random assignment 3                    mean 6.69 bits a step; flagged at shares 10% / 25% / 50%: P 69% / 98% / 100%   L 59% / 96% / 100%   K 63% / 97% / 100%   P1 65% / 98% / 100%
+      random assignment 4                    mean 6.62 bits a step; flagged at shares 10% / 25% / 50%: P 70% / 98% / 100%   L 60% / 96% / 100%   K 61% / 96% / 100%   P1 61% / 96% / 100%
+      random assignment 5                    mean 6.68 bits a step; flagged at shares 10% / 25% / 50%: P 70% / 98% / 100%   L 64% / 98% / 100%   K 62% / 98% / 100%   P1 67% / 98% / 100%
+      fresh draws flagged: P 3.8%, L 4.8%, K 4.8%, P1 4.0%
+  set rings (17 words): wheel 3.498 bits a step
+    paragraphs             draws 3.070 / 3.352 / 3.672 (2.5 %, median, 97.5 %); as high as the wheel or higher 18.1%; the wheel lies 0.146 from the median
+    labels                 draws 3.200 / 3.514 / 3.920 (2.5 %, median, 97.5 %); as high as the wheel or higher 54.0%; the wheel lies 0.016 from the median
+    circles and rays       draws 3.139 / 3.430 / 3.787 (2.5 %, median, 97.5 %); as high as the wheel or higher 34.7%; the wheel lies 0.069 from the median
+    paragraphs of hand 1   draws 3.117 / 3.404 / 3.764 (2.5 %, median, 97.5 %); as high as the wheel or higher 27.9%; the wheel lies 0.094 from the median
+  set centre (7 words): wheel 3.065 bits a step
+    paragraphs             draws 2.341 / 2.744 / 3.233 (2.5 %, median, 97.5 %); as high as the wheel or higher 10.1%; the wheel lies 0.321 from the median
+    labels                 draws 2.644 / 3.047 / 3.592 (2.5 %, median, 97.5 %); as high as the wheel or higher 47.6%; the wheel lies 0.018 from the median
+    circles and rays       draws 2.472 / 2.853 / 3.472 (2.5 %, median, 97.5 %); as high as the wheel or higher 22.7%; the wheel lies 0.212 from the median
+    paragraphs of hand 1   draws 2.536 / 2.961 / 3.459 (2.5 %, median, 97.5 %); as high as the wheel or higher 31.6%; the wheel lies 0.104 from the median
+
+# 2. Rung D under other thresholds (the book as written, variants as they are)
+
+known: a unit is a link when the book writes it that many times and more; chain: links at most; singles: which single glyphs may be links
+every cell: the words of the rings on rung D, then the share of the draws of words written once (same number, same lengths) with as many or more, pools P / L / K / P1
+
+  known  chain  singles                   rings on D  draws with as many or more        median of the draws       words of the rings on D
+  1      2      d l o r s y               5 of 17      4.0% /  7.5% /  9.0% /  3.3%     2 / 2 / 2 / 2             soefchees defo rkedam pchchy deeodal
+  1      2      any glyph standing alone  4 of 17      3.8% /  8.6% /  4.5% /  3.9%     1 / 2 / 1 / 1             soefchees defo rkedam deeodal
+  1      3      d l o r s y               3 of 17     27.8% / 36.3% / 40.4% / 21.9%     2 / 2 / 2 / 1             soefchees defo pchchy
+  1      3      any glyph standing alone  2 of 17      8.4% / 23.9% /  5.7% /  9.4%     0 / 1 / 0 / 0             soefchees defo
+  1      4      d l o r s y               3 of 17     26.9% / 36.6% / 39.5% / 21.8%     2 / 2 / 2 / 1             soefchees defo pchchy
+  1      4      any glyph standing alone  0 of 17     100.0% / 100.0% / 100.0% / 100.0% 0 / 1 / 0 / 0             
+  2      2      d l o r s y               7 of 17      1.3% /  4.4% /  4.6% /  0.5%     3 / 3 / 4 / 2             soeos soefchees defo rkedam pchchy eeety deeodal
+  2      2      any glyph standing alone  6 of 17      1.5% /  5.0% /  2.3% /  0.7%     2 / 3 / 2 / 2             soeos soefchees defo rkedam eeety deeodal
+  2      3      d l o r s y               7 of 17      0.7% /  2.2% /  3.8% /  0.0%     2 / 3 / 3 / 2             soeos soefchees defo rkedam pchchy eeety deeodal
+  2      3      any glyph standing alone  4 of 17      2.3% /  2.5% /  0.7% /  1.8%     1 / 1 / 1 / 1             soefchees defo rkedam deeodal
+  2      4      d l o r s y               7 of 17      0.9% /  2.8% /  3.4% /  0.2%     2 / 3 / 3 / 2             soeos soefchees defo rkedam pchchy eeety deeodal
+  2      4      any glyph standing alone  0 of 17     100.0% / 100.0% / 100.0% / 100.0% 1 / 1 / 0 / 1             
+  3      2      d l o r s y               7 of 17      2.5% /  9.7% / 12.2% /  1.3%     3 / 4 / 4 / 3             soeos soefchees defo rkedam pchchy eeety deeodal
+  3      2      any glyph standing alone  7 of 17      0.9% /  3.8% /  3.0% /  0.8%     3 / 3 / 3 / 2             soeos soefchees defo rkedam pchchy eeety deeodal
+  3      3      d l o r s y               7 of 17      2.1% /  7.4% / 10.4% /  0.8%     3 / 4 / 4 / 2             soeos soefchees defo rkedam pchchy eeety deeodal
+  3      3      any glyph standing alone  4 of 17      4.7% /  8.0% /  3.9% /  4.0%     1 / 2 / 1 / 1             soefchees defo rkedam deeodal
+  3      4      d l o r s y               7 of 17      2.1% /  6.1% /  9.1% /  0.7%     3 / 4 / 4 / 2             soeos soefchees defo rkedam pchchy eeety deeodal
+  3      4      any glyph standing alone  0 of 17     100.0% / 100.0% / 100.0% / 100.0% 1 / 1 / 1 / 1             
+  5      2      d l o r s y               8 of 17      1.5% /  5.0% /  6.0% /  0.6%     3 / 4 / 5 / 3             soeos soefchees defo rkedam pchchy dkedar eeety deeodal
+  5      2      any glyph standing alone  8 of 17      0.5% /  2.4% /  1.5% /  0.3%     3 / 4 / 4 / 3             soeos soefchees defo rkedam pchchy dkedar eeety deeodal
+  5      3      d l o r s y               8 of 17      1.5% /  3.9% /  4.9% /  0.5%     3 / 4 / 4 / 3             soeos soefchees defo rkedam pchchy dkedar eeety deeodal
+  5      3      any glyph standing alone  5 of 17      2.0% /  5.3% /  3.7% /  1.9%     2 / 2 / 2 / 2             soefchees defo rkedam dkedar deeodal
+  5      4      d l o r s y               8 of 17      1.0% /  3.6% /  5.4% /  0.5%     3 / 4 / 4 / 3             soeos soefchees defo rkedam pchchy dkedar eeety deeodal
+  5      4      any glyph standing alone  0 of 17     100.0% / 100.0% / 100.0% / 100.0% 1 / 1 / 1 / 1             
+
+# 3. The inscriptions of the centre as chains
+
+  how often a unit the book writes once is one word of the pattern or a chain of words standing alone, by its length in glyphs; and the same unit with its glyphs in random order
+  length  paragraphs: as written / shuffled (units)           labels: as written / shuffled (units)               circles and rays: as written / shuffled (units)     paragraphs of hand 1: as written / shuffled (units) 
+  4       81% / 40% (532)                                     62% / 33% (24)                                      77% / 30% (44)                                      85% / 45% (224)                                     
+  5       73% / 25% (1008)                                    78% / 36% (73)                                      68% / 24% (97)                                      77% / 31% (395)                                     
+  6       70% / 19% (1161)                                    67% / 21% (114)                                     62% / 12% (130)                                     75% / 26% (376)                                     
+  7       64% / 9% (790)                                      67% / 14% (103)                                     64% / 8% (109)                                      68% / 17% (227)                                     
+  8       59% / 5% (377)                                      64% / 15% (39)                                      61% / 1% (74)                                       62% / 9% (82)                                       
+  9       68% / 2% (129)                                      38% / 8% (13)                                       47% / 0% (17)                                       71% / 4% (24)                                       
+  10      69% / 0% (35)                                       67% / 0% (6)                                        45% / 0% (11)                                       50% / 0% (6)                                        
+
+  the words of the centre, our reading and the first reading of the transliteration (ara?arar is unreadable there and has no row)
+    otodaram     book has it 0 times, rung B, standing words: ot odar am; transliteration otodarag: book has it 0 times, rung C, standing words: otodarag
+    oparairdly   book has it 0 times, rung B, standing words: opar air dl y
+    olkeedal     book has it 1 times, rung C, standing words: olkeedal
+    otardaly     book has it 0 times, rung B, standing words: otar daly
+    aralarar     book has it 0 times, rung B, standing words: aral ar ar
+    okeely       book has it 0 times, rung A, standing words: okeely
+    ocfhor       book has it 0 times, rung A, standing words: ocfhor
+    okear        book has it 8 times, rung A, standing words: okear
+    arkaldy      book has it 0 times, rung B, standing words: ar kal dy; transliteration arkoldy: book has it 0 times, rung B, standing words: ar kol dy
+
+  the joints of the chains: does the book write the two neighbouring pieces as two neighbouring words (free variants merged on both sides)?
+    otodaram     ok    odar   as neighbours   0 times (the two stand alone 23 and 24 times; by their counts alone 0.01)
+    otodaram     odar  am     as neighbours   0 times (the two stand alone 24 and 86 times; by their counts alone 0.05)
+    oparairdly   opar  air    as neighbours   0 times (the two stand alone 19 and 113 times; by their counts alone 0.06)
+    oparairdly   air   dl     as neighbours   1 times (the two stand alone 113 and 21 times; by their counts alone 0.06)
+    oparairdly   dl    y      as neighbours   0 times (the two stand alone 21 and 297 times; by their counts alone 0.16)
+    otardaly     okar  daly   as neighbours   0 times (the two stand alone 292 and 31 times; by their counts alone 0.24)
+    aralarar     aral  ar     as neighbours   0 times (the two stand alone 20 and 401 times; by their counts alone 0.21)
+    aralarar     ar    ar     as neighbours   8 times (the two stand alone 401 and 401 times; by their counts alone 4.23)
+    arkaldy      ar    kal    as neighbours   0 times (the two stand alone 401 and 53 times; by their counts alone 0.56)
+    arkaldy      kal   dy     as neighbours   3 times (the two stand alone 53 and 274 times; by their counts alone 0.38)
+    joints the book writes as neighbouring words: 3 of 10
+    the same for the units of 7 glyphs and more the book writes once: 485 of 1396 joints (35%)
+
+# 4. Glyphs of the row of seventeen in the words: the wheel among as many words of each kind
+
+  wheel: 60 different words, 58.9% of their glyphs are of the row
+  paragraphs             65 units of two glyphs and more drawn, their different words: 50.6% / 55.7% / 60.7% (2.5 %, median, 97.5 %); as high as the wheel or higher 9.7%
+  paragraphs of hand 1   65 units of two glyphs and more drawn, their different words: 52.3% / 58.0% / 63.5% (2.5 %, median, 97.5 %); as high as the wheel or higher 37.6%
+  labels                 65 units of two glyphs and more drawn, their different words: 61.9% / 66.4% / 70.6% (2.5 %, median, 97.5 %); as high as the wheel or higher 99.9%
+  circles and rays       65 units of two glyphs and more drawn, their different words: 52.8% / 57.6% / 62.5% (2.5 %, median, 97.5 %); as high as the wheel or higher 29.7%
+  the wheel as the transliteration splits it (every locus but the row, units of two glyphs and more): 70 units, with a sign the book does not write or an unreadable one: ara?arar otodarag vo vs
+

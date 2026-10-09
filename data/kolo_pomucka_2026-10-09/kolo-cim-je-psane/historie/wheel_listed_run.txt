@@ -1,0 +1,291 @@
+1. THE RINGS AS WE READ THEM (clockwise from the start of each ring)
+
+prstenec1: 51 items (30 word, 19 single sign, 2 mark of two)
+   308.25   310.05  single sign    v
+   311.60   321.00  word           saly
+   323.50   330.75  word           soeos
+   332.35   336.45  mark of two    vs
+   338.00   341.15  mark of two    ar
+   343.55   350.15  word           okees
+   351.25   352.50  single sign    o
+   353.90   355.45  single sign    d
+   357.75     8.40  word           soefchees
+     9.45    11.10  single sign    l
+    11.60    13.90  single sign    m
+    16.05    20.50  word           sos
+    21.75    26.85  word           okey
+    30.20    35.15  word           defo
+    37.05    40.10  single sign    f
+    40.40    41.80  single sign    o
+    43.80    52.45  word           rkedam
+    55.40    58.45  single sign    sh
+    61.80    67.20  word           ofol
+    69.55    74.70  word           sar
+    78.20    85.10  word           ddal
+    89.55    94.35  word           yty
+    96.25    98.80  single sign    s
+   100.25   101.90  single sign    y
+   104.55   111.60  word           daiir
+   114.10   119.90  word           otey
+   123.00   130.30  word           dshdy
+   133.35   141.90  word           dkals
+   143.80   147.70  word           oty
+   148.35   156.25  word           pchchy
+   158.55   160.35  single sign    a
+   162.65   164.20  single sign    r
+   166.10   174.70  word           opaiin
+   176.60   180.70  word           dal
+   182.70   192.20  word           karody
+   195.50   197.15  single sign    v
+   198.45   200.15  single sign    r
+   202.30   209.30  word           okeey
+   211.55   220.10  word           daram
+   222.30   231.45  word           qokar
+   233.35   239.10  word           okal
+   240.45   247.10  word           okal
+   248.20   249.95  single sign    d
+   251.35   253.20  single sign    o
+   254.55   256.45  single sign    l
+   258.70   268.10  word           shkeal
+   269.90   279.35  word           dydas
+   281.60   283.05  single sign    o
+   284.60   287.40  single sign    k
+   289.00   295.85  word           sher
+   297.55   306.10  word           saiin
+
+prstenec2: 68 items (52 single sign, 16 numbered sign)
+   308.55   310.10  single sign    o
+   312.95   314.70  single sign    l
+   318.15   320.20  single sign    d
+   323.80   325.75  single sign    r
+   328.55   331.00  single sign    v
+   333.95   337.05  single sign    x
+   339.60   341.60  single sign    k
+   342.95   347.05  single sign    m
+   348.00   352.15  single sign    f
+   354.10   359.30  numbered sign  169v
+     1.70     5.70  single sign    t
+     8.85    11.60  single sign    r
+    15.80    17.80  numbered sign  170
+    20.85    26.45  numbered sign  171
+    28.45    30.70  single sign    y
+    33.65    37.10  single sign    c
+    40.20    43.10  numbered sign  172
+    46.25    48.10  single sign    o
+    50.50    52.50  single sign    l
+    55.85    57.80  single sign    d
+    60.05    62.20  single sign    r
+    64.00    66.35  single sign    v
+    69.65    72.30  single sign    x
+    74.75    77.40  single sign    k
+    77.40    81.55  single sign    m
+    82.25    87.65  single sign    f
+    88.25    92.40  numbered sign  169v
+    93.50    97.05  single sign    t
+    98.70   101.55  single sign    r
+   103.65   108.85  numbered sign  170
+   110.75   117.70  numbered sign  171
+   119.90   122.00  single sign    y
+   125.10   127.70  single sign    c
+   129.85   133.00  numbered sign  172
+   135.20   137.35  single sign    o
+   139.20   141.90  single sign    l
+   145.25   147.10  single sign    d
+   149.65   151.95  single sign    r
+   153.70   156.35  single sign    v
+   158.60   162.05  single sign    x
+   164.35   167.45  single sign    k
+   167.50   171.95  single sign    m
+   172.70   177.75  single sign    p
+   178.35   183.10  numbered sign  169v
+   184.25   188.45  single sign    t
+   189.50   191.85  single sign    r
+   194.15   196.60  numbered sign  170
+   197.75   204.15  numbered sign  171
+   206.25   208.00  single sign    y
+   209.60   212.40  single sign    c
+   215.20   218.40  numbered sign  172
+   219.85   221.65  single sign    o
+   222.30   224.15  single sign    l
+   225.30   228.00  single sign    d
+   229.95   232.55  single sign    r
+   234.35   236.65  single sign    v
+   237.75   241.05  single sign    x
+   242.70   246.00  single sign    k
+   247.20   249.70  single sign    m
+   251.85   257.95  single sign    p
+   258.20   263.05  numbered sign  169v
+   264.45   269.20  single sign    t
+   272.20   274.55  single sign    r
+   277.00   280.10  numbered sign  170
+   281.25   287.85  numbered sign  171
+   289.95   291.95  single sign    y
+   293.00   296.00  single sign    c
+   297.30   300.00  numbered sign  172
+
+prstenec3: 31 items (18 word, 10 single sign, 2 mark of two, 1 numbered sign)
+   305.65   314.75  word           daiin
+   316.60   325.90  word           otey
+   329.30   341.90  word           ofchey
+   344.15   353.05  word           shes
+   355.60   358.10  single sign    o
+     1.45     4.00  single sign    d
+     8.05    20.15  word           okeeod
+    21.70    25.30  single sign    l
+    26.45    28.95  single sign    o
+    32.10    45.85  word           lkeeol
+    48.95    63.80  word           dkedar
+    66.70    75.05  mark of two    yf
+    77.50    87.95  word           aros
+    90.85    94.10  single sign    s
+    96.35    98.95  single sign    y
+   102.40   119.95  word           chedaiin
+   124.20   128.40  single sign    k
+   130.95   141.60  word           eeety
+   146.75   150.50  single sign    x
+   154.35   169.10  word           deeodal
+   173.20   179.45  mark of two    vo
+   181.95   196.15  word           tchor
+   198.90   203.45  single sign    sh
+   207.20   220.35  word           kedar
+   223.30   230.75  word           dal
+   233.25   237.05  numbered sign  172
+   242.25   253.35  word           daiin
+   256.10   264.70  word           aiin
+   267.70   278.00  word           otal
+   280.25   289.10  word           daro
+   292.40   295.55  single sign    v
+
+prstenec4: 35 items (7 word, 26 single sign, 2 numbered sign)
+   298.85   302.35  single sign    o
+   305.20   309.05  single sign    v
+   313.80   316.60  single sign    l
+   321.15   325.30  single sign    r
+   326.00   334.60  single sign    m
+   337.15   348.35  word           aiin
+   352.90   356.75  single sign    d
+   359.60     4.40  numbered sign  170
+     7.70    12.35  single sign    c
+    13.50    20.50  single sign    f
+    22.45    26.00  single sign    s
+    30.20    33.30  single sign    y
+    35.25    41.15  single sign    l
+    44.00    49.20  single sign    k
+    52.35    57.35  single sign    x
+    60.40    63.75  single sign    l
+    67.30    71.80  single sign    r
+    74.35    84.95  numbered sign  171
+    85.90    93.35  word           ar
+    97.60   101.20  single sign    o
+   103.95   108.45  single sign    r
+   111.40   114.55  single sign    y
+   117.65   125.65  single sign    t
+   126.95   129.95  single sign    l
+   135.30   139.40  single sign    s
+   144.25   148.25  single sign    d
+   151.90   154.25  single sign    y
+   160.60   172.40  word           dar
+   175.20   197.75  word           teodar
+   202.65   224.05  word           otodal
+   228.85   243.85  word           sheky
+   248.85   269.00  word           oteeody
+   272.10   277.80  single sign    x
+   280.05   283.85  single sign    s
+   283.90   288.40  single sign    l
+
+2. THE ROW OF SEVENTEEN, QUARTER UNDER QUARTER
+  quarter 1:     o     l     d     r     v     x     k     m     f  169v     t     r   170   171     y     c   172
+  quarter 2:     o     l     d     r     v     x     k     m     f  169v     t     r   170   171     y     c   172
+  quarter 3:     o     l     d     r     v     x     k     m     p  169v     t     r   170   171     y     c   172
+  quarter 4:     o     l     d     r     v     x     k     m     p  169v     t     r   170   171     y     c   172
+  places where the four quarters differ: [9]
+  different signs in the row: 17
+
+3. SIGNS OF THE ROW THAT STAND ALONE IN THE OTHER RINGS
+
+  prstenec1: 19 single signs
+    of the row, how many times: o 4, l 2, d 2, r 2, v 2, k 1, m 1, f 1, y 1
+    of the row, never alone here: x 169v t 170 171 c 172
+    alone here, not in the row: a s sh
+
+  prstenec3: 11 single signs
+    of the row, how many times: o 2, l 1, d 1, v 1, x 1, k 1, y 1, 172 1
+    of the row, never alone here: r m f 169v t r 170 171 c
+    alone here, not in the row: s sh
+
+  prstenec4: 28 single signs
+    of the row, how many times: o 2, l 5, d 2, r 3, v 1, x 2, k 1, m 1, f 1, t 1, 170 1, 171 1, y 3, c 1
+    of the row, never alone here: 169v 172
+    alone here, not in the row: s
+
+4. GROUPS OF MARKS AND THE WORD AFTER THEM (a table of examples would be a list of these)
+
+  prstenec1
+       (start) | v          | saly       
+         soeos | vs ar      | okees      ends in one of the marks
+         okees | o d        | soefchees  
+     soefchees | l m        | sos        
+          defo | f o        | rkedam     
+        rkedam | sh         | ofol       
+           yty | s y        | daiir      
+        pchchy | a r        | opaiin     
+        karody | v r        | okeey      
+          okal | d o l      | shkeal     ends in one of the marks
+         dydas | o k        | sher       
+
+  prstenec3
+          shes | o d        | okeeod     starts with the first mark, ends in one of the marks
+        okeeod | l o        | lkeeol     starts with the first mark, ends in one of the marks
+        dkedar | yf         | aros       
+          aros | s y        | chedaiin   
+      chedaiin | k          | eeety      
+         eeety | x          | deeodal    
+       deeodal | vo         | tchor      
+         tchor | sh         | kedar      
+           dal | 172        | daiin      
+          daro | v          | (end)      
+
+  prstenec4
+       (start) | o v l r m  | aiin       
+          aiin | d 170 c f s y l k x l r 171 | ar         ends in one of the marks
+            ar | o r y t l s d y | dar        ends in one of the marks
+       oteeody | x s l      | (end)      
+
+5. WORDS OF THE WHEEL ONE GLYPH APART (a second step would turn one of these into the other)
+  different words on the wheel: 60
+    aiin       daiin       d more at place 1       prstenec 3, prstenec 4 / prstenec 3, prstenec 3
+    aiin       saiin       s more at place 1       prstenec 3, prstenec 4 / prstenec 1
+    ar         dar         d more at place 1       prstenec 4 / prstenec 4
+    ar         sar         s more at place 1       prstenec 4 / prstenec 1
+    daiin      daiir       n / r at place 4        prstenec 3, prstenec 3 / prstenec 1
+    daiin      saiin       d / s at place 1        prstenec 3, prstenec 3 / prstenec 1
+    daiir      dar         ii more at place 3      prstenec 1 / prstenec 4
+    dal        dar         l / r at place 3        prstenec 1, prstenec 3 / prstenec 4
+    dal        ddal        d more at place 1       prstenec 1, prstenec 3 / prstenec 1
+    dar        daro        o more at place 4       prstenec 4 / prstenec 3
+    dar        sar         d / s at place 1        prstenec 4 / prstenec 1
+    dkedar     kedar       d more at place 1       prstenec 3 / prstenec 3
+    okal       otal        k / t at place 2        prstenec 1, prstenec 1 / prstenec 3
+    okeely     okeey       l more at place 5       střed / prstenec 1
+    okees      okeey       s / y at place 5        prstenec 1 / prstenec 1
+    okeey      okey        e more at place 3       prstenec 1 / prstenec 1
+    okey       otey        k / t at place 2        prstenec 1 / prstenec 1, prstenec 3
+    otey       oty         e more at place 3       prstenec 1, prstenec 3 / prstenec 1
+    oty        yty         o / y at place 1        prstenec 1 / prstenec 1
+    sher       shes        r / s at place 3        prstenec 1 / prstenec 3
+  pairs: 20
+
+6. PAIRS OF MARKS AS TWO PLACES OF THE ROW (one setting of two rows would give one step for all)
+  places of the row: o 1, l 2, d 3, r 4/12, v 5/10, x 6, k 7, m 8, f 9, p 9, 169 10, t 11, 170 13, 171 14, y 15, c 16, 172 17
+    prstenec1  o d    before soefchees   steps 2
+    prstenec1  l m    before sos         steps 6
+    prstenec1  f o    before rkedam      steps 9
+    prstenec1  s y    before daiir       no step: a sign is not in the row
+    prstenec1  a r    before opaiin      no step: a sign is not in the row
+    prstenec1  v r    before okeey       steps 2 or 7 or 11 or 16
+    prstenec1  o k    before sher        steps 6
+    prstenec3  o d    before okeeod      steps 2
+    prstenec3  l o    before lkeeol      steps 16
+    prstenec3  y f    before aros        steps 11
+    prstenec3  s y    before chedaiin    no step: a sign is not in the row
+    prstenec3  v o    before tchor       steps 8 or 13

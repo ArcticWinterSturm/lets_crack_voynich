@@ -1,0 +1,307 @@
+prstenec1: 51 items
+  v@308.2-310.1 | saly@311.6-321.0 | soeos@323.5-330.8 | vs@332.4-336.4 | ar@338.0-341.1 | okees@343.6-350.1 | o@351.2-352.5 | d@353.9-355.4 | soefchees@357.8-8.4 | l@9.4-11.1 | m@11.6-13.9 | sos@16.1-20.5 | okey@21.8-26.9 | defo@30.2-35.1 | f@37.0-40.1 | o@40.4-41.8 | rkedam@43.8-52.5 | sh@55.4-58.5 | ofol@61.8-67.2 | sar@69.5-74.7 | ddal@78.2-85.1 | yty@89.5-94.3 | s@96.2-98.8 | y@100.2-101.9 | daiir@104.5-111.6 | otey@114.1-119.9 | dshdy@123.0-130.3 | dkals@133.3-141.9 | oty@143.8-147.7 | pchchy@148.3-156.2 | a@158.6-160.3 | r@162.7-164.2 | opaiin@166.1-174.7 | dal@176.6-180.7 | karody@182.7-192.2 | v@195.5-197.2 | r@198.4-200.2 | okeey@202.3-209.3 | daram@211.6-220.1 | qokar@222.3-231.4 | okal@233.3-239.1 | okal@240.4-247.1 | d@248.2-249.9 | o@251.3-253.2 | l@254.6-256.4 | shkeal@258.7-268.1 | dydas@269.9-279.4 | o@281.6-283.1 | k@284.6-287.4 | sher@289.0-295.9 | saiin@297.6-306.1
+prstenec2: 68 items
+  o@308.6-310.1 | l@312.9-314.7 | d@318.1-320.2 | r@323.8-325.8 | v@328.6-331.0 | x@333.9-337.1 | k@339.6-341.6 | m@342.9-347.1 | f@348.0-352.1 | @169;v@354.1-359.3 | t@1.7-5.7 | r@8.8-11.6 | @170;@15.8-17.8 | @171;@20.9-26.4 | y@28.4-30.7 | c@33.6-37.1 | @172;@40.2-43.1 | o@46.2-48.1 | l@50.5-52.5 | d@55.9-57.8 | r@60.0-62.2 | v@64.0-66.3 | x@69.7-72.3 | k@74.8-77.4 | m@77.4-81.5 | f@82.2-87.7 | @169;v@88.2-92.4 | t@93.5-97.0 | r@98.7-101.5 | @170;@103.7-108.8 | @171;@110.8-117.7 | y@119.9-122.0 | c@125.1-127.7 | @172;@129.8-133.0 | o@135.2-137.3 | l@139.2-141.9 | d@145.2-147.1 | r@149.7-151.9 | v@153.7-156.3 | x@158.6-162.1 | k@164.3-167.4 | m@167.5-171.9 | p@172.7-177.8 | @169;v@178.3-183.1 | t@184.2-188.4 | r@189.5-191.8 | @170;@194.2-196.6 | @171;@197.8-204.2 | y@206.2-208.0 | c@209.6-212.4 | @172;@215.2-218.4 | o@219.8-221.7 | l@222.3-224.2 | d@225.3-228.0 | r@229.9-232.6 | v@234.3-236.7 | x@237.8-241.1 | k@242.7-246.0 | m@247.2-249.7 | p@251.8-257.9 | @169;v@258.2-263.1 | t@264.4-269.2 | r@272.2-274.6 | @170;@277.0-280.1 | @171;@281.2-287.9 | y@289.9-291.9 | c@293.0-296.0 | @172;@297.3-300.0
+prstenec3: 31 items
+  daiin@305.6-314.8 | otey@316.6-325.9 | ofchey@329.3-341.9 | shes@344.1-353.1 | o@355.6-358.1 | d@1.4-4.0 | okeeod@8.1-20.1 | l@21.7-25.3 | o@26.4-28.9 | lkeeol@32.1-45.9 | dkedar@49.0-63.8 | yf@66.7-75.0 | aros@77.5-88.0 | s@90.8-94.1 | y@96.3-99.0 | chedaiin@102.4-120.0 | k@124.2-128.4 | eeety@130.9-141.6 | x@146.8-150.5 | deeodal@154.3-169.1 | vo@173.2-179.4 | tchor@181.9-196.2 | sh@198.9-203.4 | kedar@207.2-220.3 | dal@223.3-230.8 | @172;@233.2-237.1 | daiin@242.2-253.3 | aiin@256.1-264.7 | otal@267.7-278.0 | daro@280.2-289.1 | v@292.4-295.6
+prstenec4: 35 items
+  o@298.9-302.4 | v@305.2-309.1 | l@313.8-316.6 | r@321.1-325.3 | m@326.0-334.6 | aiin@337.1-348.4 | d@352.9-356.8 | @170;@359.6-4.4 | c@7.7-12.3 | f@13.5-20.5 | s@22.4-26.0 | y@30.2-33.3 | l@35.2-41.1 | k@44.0-49.2 | x@52.4-57.4 | l@60.4-63.8 | r@67.3-71.8 | @171;@74.3-85.0 | ar@85.9-93.3 | o@97.6-101.2 | r@104.0-108.5 | y@111.4-114.5 | t@117.7-125.7 | l@127.0-129.9 | s@135.3-139.4 | d@144.2-148.2 | y@151.9-154.2 | dar@160.6-172.4 | teodar@175.2-197.8 | otodal@202.7-224.1 | sheky@228.8-243.8 | oteeody@248.8-269.0 | x@272.1-277.8 | s@280.1-283.9 | l@283.9-288.4
+
+words of the wheel: 60 different
+  saly         prstenec 1
+  soeos        prstenec 1
+  okees        prstenec 1
+  soefchees    prstenec 1
+  sos          prstenec 1
+  okey         prstenec 1
+  defo         prstenec 1
+  rkedam       prstenec 1
+  ofol         prstenec 1
+  sar          prstenec 1
+  ddal         prstenec 1
+  yty          prstenec 1
+  daiir        prstenec 1
+  otey         prstenec 1, prstenec 3
+  dshdy        prstenec 1
+  dkals        prstenec 1
+  oty          prstenec 1
+  pchchy       prstenec 1
+  opaiin       prstenec 1
+  dal          prstenec 1, prstenec 3
+  karody       prstenec 1
+  okeey        prstenec 1
+  daram        prstenec 1
+  qokar        prstenec 1
+  okal         prstenec 1, prstenec 1
+  shkeal       prstenec 1
+  dydas        prstenec 1
+  sher         prstenec 1
+  saiin        prstenec 1
+  daiin        prstenec 3, prstenec 3
+  ofchey       prstenec 3
+  shes         prstenec 3
+  okeeod       prstenec 3
+  lkeeol       prstenec 3
+  dkedar       prstenec 3
+  aros         prstenec 3
+  chedaiin     prstenec 3
+  eeety        prstenec 3
+  deeodal      prstenec 3
+  tchor        prstenec 3
+  kedar        prstenec 3
+  aiin         prstenec 3, prstenec 4
+  otal         prstenec 3
+  daro         prstenec 3
+  ar           prstenec 4
+  dar          prstenec 4
+  teodar       prstenec 4
+  otodal       prstenec 4
+  sheky        prstenec 4
+  oteeody      prstenec 4
+  otodaram     střed
+  oparairdly   střed
+  olkeedal     střed
+  otardaly     střed
+  aralarar     střed
+  okeely       střed
+  ocfhor       střed
+  okear        střed
+  arkaldy      střed
+  dairal       vně kruhu
+
+tokens: 39026
+rows of f57v: 198
+     1 L hand 1 lang - pic C noise -          dairal       careful [dair al] loose [dair al] standing [dair al] bucket [dairal] pieces [dair al]
+     2 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     2 C hand 1 lang - pic C noise -          sal          careful [sal] loose [sal] standing [sal] bucket [] pieces [sal]
+     2 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     2 C hand 1 lang - pic C noise -          soeos        careful [soeos] loose [s oeos] standing [soeos] bucket [salysoeos] pieces [s oeos]
+     2 C hand 1 lang - pic C noise rare       vs           careful [v s] loose [vs] standing [vs] bucket [vs] pieces [v s]
+     2 C hand 1 lang - pic C noise -          ar           careful [ar] loose [ar] standing [ar] bucket [ar] pieces [ar]
+     2 C hand 1 lang - pic C noise -          okees        careful [okees] loose [okees] standing [okees] bucket [okees] pieces [okees]
+     2 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     2 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     2 C hand 1 lang - pic C noise -          soefchees    careful [soefchees] loose [soefchees] standing [soefchees] bucket [odsoefchees] pieces [s oe fchees]
+     2 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     2 C hand 1 lang - pic C noise rare       g            careful [g] loose [g] standing [g] bucket [g] pieces [g]
+     2 C hand 1 lang - pic C noise -          sos          careful [sos] loose [sos] standing [sos] bucket [lsos] pieces [sos]
+     2 C hand 1 lang - pic C noise -          okey         careful [okey] loose [okey] standing [okey] bucket [okey] pieces [okey]
+     2 C hand 1 lang - pic C noise -          defo         careful [defo] loose [de fo] standing [defo] bucket [defo] pieces [de fo]
+     2 C hand 1 lang - pic C noise -          f            careful [f] loose [f] standing [f] bucket [f] pieces [f]
+     2 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     2 C hand 1 lang - pic C noise -          rkedam       careful [rkedam] loose [rkedam] standing [rkedam] bucket [orkedam] pieces [r ke dam]
+     2 C hand 1 lang - pic C noise -          sh           careful [sh] loose [sh] standing [sh] bucket [sh] pieces [sh]
+     2 C hand 1 lang - pic C noise -          ofol         careful [ofol] loose [ofol] standing [ofol] bucket [ofol] pieces [ofol]
+     2 C hand 1 lang - pic C noise -          sar          careful [sar] loose [sar] standing [sar] bucket [sar] pieces [sar]
+     2 C hand 1 lang - pic C noise -          ddal         careful [ddal] loose [d dal] standing [d dal] bucket [ddal] pieces [d dal]
+     2 C hand 1 lang - pic C noise -          yty          careful [yty] loose [yty] standing [yty] bucket [yty] pieces [yty]
+     2 C hand 1 lang - pic C noise -          s            careful [s] loose [s] standing [s] bucket [] pieces [s]
+     2 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     2 C hand 1 lang - pic C noise -          daiir        careful [daiir] loose [daiir] standing [daiir] bucket [sydaiir] pieces [daiir]
+     2 C hand 1 lang - pic C noise -          otey         careful [otey] loose [otey] standing [otey] bucket [otey] pieces [otey]
+     2 C hand 1 lang - pic C noise -          dshdy        careful [dshdy] loose [dshdy] standing [dshdy] bucket [dshdy] pieces [dshdy]
+     2 C hand 1 lang - pic C noise -          dkals        careful [dkals] loose [dkal s] standing [d kal s] bucket [dkal] pieces [dkal s]
+     2 C hand 1 lang - pic C noise -          oty          careful [oty] loose [oty] standing [oty] bucket [soty] pieces [oty]
+     2 C hand 1 lang - pic C noise -          pchchy       careful [pchchy] loose [p chchy] standing [pchchy] bucket [pchchy] pieces [pch chy]
+     2 C hand 1 lang - pic C noise -          a            careful [a] loose [a] standing [a] bucket [a] pieces [a]
+     2 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     2 C hand 1 lang - pic C noise -          opaiin       careful [opaiin] loose [opaiin] standing [opaiin] bucket [ropaiin] pieces [opaiin]
+     2 C hand 1 lang - pic C noise -          dal          careful [dal] loose [dal] standing [dal] bucket [dal] pieces [dal]
+     2 C hand 1 lang - pic C noise -          karody       careful [kar ody] loose [kar ody] standing [kar ody] bucket [kar ody] pieces [kar ody]
+     2 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     2 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     2 C hand 1 lang - pic C noise -          okeey        careful [okeey] loose [okeey] standing [okeey] bucket [rokeey] pieces [okeey]
+     2 C hand 1 lang - pic C noise -          daram        careful [dar am] loose [dar am] standing [dar am] bucket [dar am] pieces [dar am]
+     2 C hand 1 lang - pic C noise -          qokar        careful [qokar] loose [qokar] standing [qokar] bucket [qokar] pieces [qokar]
+     2 C hand 1 lang - pic C noise -          okal         careful [okal] loose [okal] standing [okal] bucket [okal] pieces [okal]
+     2 C hand 1 lang - pic C noise -          okal         careful [okal] loose [okal] standing [okal] bucket [okal] pieces [okal]
+     2 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     2 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     2 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     2 C hand 1 lang - pic C noise -          shkeal       careful [shkeal] loose [shkeal] standing [shkeal] bucket [dolshkeal] pieces [shkeal]
+     2 C hand 1 lang - pic C noise -          dy           careful [dy] loose [dy] standing [dy] bucket [dy] pieces [dy]
+     2 C hand 1 lang - pic C noise -          das          careful [das] loose [das] standing [das] bucket [das] pieces [das]
+     2 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     2 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [ok] pieces [k]
+     2 C hand 1 lang - pic C noise -          sher         careful [sher] loose [sher] standing [sher] bucket [sher] pieces [sher]
+     2 C hand 1 lang - pic C noise -          s            careful [s] loose [s] standing [s] bucket [] pieces [s]
+     2 C hand 1 lang - pic C noise -          aiin         careful [aiin] loose [aiin] standing [aiin] bucket [saiin] pieces [aiin]
+     3 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     3 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     3 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     3 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     3 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [oldrk] pieces [k]
+     3 C hand 1 lang - pic C noise -          m            careful [m] loose [m] standing [m] bucket [m] pieces [m]
+     3 C hand 1 lang - pic C noise -          f            careful [f] loose [f] standing [f] bucket [f] pieces [f]
+     3 C hand 1 lang - pic C noise unreadable ?v           careful [?v] loose [?v] standing [?v] bucket [?v] pieces [?v]
+     3 C hand 1 lang - pic C noise -          t            careful [t] loose [t] standing [t] bucket [t] pieces [t]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     3 C hand 1 lang - pic C noise -          I            careful [I] loose [I] standing [I] bucket [ryI] pieces [I]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     3 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     3 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     3 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     3 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [oldrk] pieces [k]
+     3 C hand 1 lang - pic C noise -          m            careful [m] loose [m] standing [m] bucket [m] pieces [m]
+     3 C hand 1 lang - pic C noise -          f            careful [f] loose [f] standing [f] bucket [f] pieces [f]
+     3 C hand 1 lang - pic C noise unreadable ?v           careful [?v] loose [?v] standing [?v] bucket [?v] pieces [?v]
+     3 C hand 1 lang - pic C noise -          t            careful [t] loose [t] standing [t] bucket [t] pieces [t]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     3 C hand 1 lang - pic C noise rare       c            careful [c] loose [c] standing [c] bucket [c] pieces [c]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     3 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     3 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     3 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     3 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [ryoldrk] pieces [k]
+     3 C hand 1 lang - pic C noise -          m            careful [m] loose [m] standing [m] bucket [m] pieces [m]
+     3 C hand 1 lang - pic C noise -          p            careful [p] loose [p] standing [p] bucket [p] pieces [p]
+     3 C hand 1 lang - pic C noise unreadable ?v           careful [?v] loose [?v] standing [?v] bucket [?v] pieces [?v]
+     3 C hand 1 lang - pic C noise -          t            careful [t] loose [t] standing [t] bucket [t] pieces [t]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     3 C hand 1 lang - pic C noise rare       c            careful [c] loose [c] standing [c] bucket [c] pieces [c]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     3 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     3 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     3 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     3 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [ryoldrk] pieces [k]
+     3 C hand 1 lang - pic C noise -          m            careful [m] loose [m] standing [m] bucket [m] pieces [m]
+     3 C hand 1 lang - pic C noise -          p            careful [p] loose [p] standing [p] bucket [p] pieces [p]
+     3 C hand 1 lang - pic C noise unreadable ?v           careful [?v] loose [?v] standing [?v] bucket [?v] pieces [?v]
+     3 C hand 1 lang - pic C noise -          t            careful [t] loose [t] standing [t] bucket [try] pieces [t]
+     3 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     3 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     3 C hand 1 lang - pic C noise rare       c            careful [c] loose [c] standing [c] bucket [c] pieces [c]
+     3 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     4 C hand 1 lang - pic C noise -          daiin        careful [daiin] loose [daiin] standing [daiin] bucket [daiin] pieces [daiin]
+     4 C hand 1 lang - pic C noise -          otey         careful [otey] loose [otey] standing [otey] bucket [otey] pieces [otey]
+     4 C hand 1 lang - pic C noise -          ofchey       careful [ofchey] loose [ofchey] standing [ofchey] bucket [ofchey] pieces [ofchey]
+     4 C hand 1 lang - pic C noise -          shes         careful [shes] loose [shes] standing [shes] bucket [shes] pieces [shes]
+     4 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     4 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     4 C hand 1 lang - pic C noise -          okeeod       careful [okeeod] loose [okeeod] standing [okeeod] bucket [odokeeod] pieces [okeeod]
+     4 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     4 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     4 C hand 1 lang - pic C noise -          lkeeol       careful [l keeol] loose [l keeol] standing [l keeol] bucket [lolkeeol] pieces [l keeol]
+     4 C hand 1 lang - pic C noise -          dkedar       careful [dkedar] loose [dked ar] standing [dkedar] bucket [dkedar] pieces [dked ar]
+     4 C hand 1 lang - pic C noise -          yf           careful [yf] loose [yf] standing [yf] bucket [yf] pieces [yf]
+     4 C hand 1 lang - pic C noise -          aros         careful [ar os] loose [ar os] standing [ar os] bucket [ar os] pieces [ar os]
+     4 C hand 1 lang - pic C noise -          s            careful [s] loose [s] standing [s] bucket [] pieces [s]
+     4 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     4 C hand 1 lang - pic C noise -          chedaiin     careful [ched aiin] loose [che daiin] standing [chedaiin] bucket [sychedaiin] pieces [che daiin]
+     4 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [k] pieces [k]
+     4 C hand 1 lang - pic C noise -          eeety        careful [eeety] loose [eee ty] standing [eeety] bucket [eeety] pieces [eee ty]
+     4 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     4 C hand 1 lang - pic C noise -          deeodal      careful [deeodal] loose [deeod al] standing [deeodal] bucket [deeodal] pieces [deeod al]
+     4 C hand 1 lang - pic C noise rare       vo           careful [v o] loose [vo] standing [vo] bucket [vo] pieces [v o]
+     4 C hand 1 lang - pic C noise -          tchor        careful [tchor] loose [tchor] standing [tchor] bucket [tchor] pieces [tchor]
+     4 C hand 1 lang - pic C noise -          ch           careful [ch] loose [ch] standing [ch] bucket [ch] pieces [ch]
+     4 C hand 1 lang - pic C noise -          kedar        careful [kedar] loose [ke dar] standing [kedar] bucket [kedar] pieces [ke dar]
+     4 C hand 1 lang - pic C noise -          dal          careful [dal] loose [dal] standing [dal] bucket [dal] pieces [dal]
+     4 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     4 C hand 1 lang - pic C noise -          daiin        careful [daiin] loose [daiin] standing [daiin] bucket [daiin] pieces [daiin]
+     4 C hand 1 lang - pic C noise -          aiin         careful [aiin] loose [aiin] standing [aiin] bucket [aiin] pieces [aiin]
+     4 C hand 1 lang - pic C noise -          otal         careful [otal] loose [otal] standing [otal] bucket [otal] pieces [otal]
+     4 C hand 1 lang - pic C noise -          daro         careful [dar o] loose [dar o] standing [dar o] bucket [daro] pieces [dar o]
+     4 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     5 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     5 C hand 1 lang - pic C noise rare       v            careful [v] loose [v] standing [v] bucket [v] pieces [v]
+     5 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     5 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     5 C hand 1 lang - pic C noise -          m            careful [m] loose [m] standing [m] bucket [olrm] pieces [m]
+     5 C hand 1 lang - pic C noise -          aiin         careful [aiin] loose [aiin] standing [aiin] bucket [aiin] pieces [aiin]
+     5 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     5 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     5 C hand 1 lang - pic C noise rare       c            careful [c] loose [c] standing [c] bucket [c] pieces [c]
+     5 C hand 1 lang - pic C noise -          f            careful [f] loose [f] standing [f] bucket [df] pieces [f]
+     5 C hand 1 lang - pic C noise -          s            careful [s] loose [s] standing [s] bucket [] pieces [s]
+     5 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     5 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     5 C hand 1 lang - pic C noise -          k            careful [k] loose [k] standing [k] bucket [sylk] pieces [k]
+     5 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     5 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     5 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     5 C hand 1 lang - pic C noise unreadable ?            careful [?] loose [?] standing [?] bucket [?] pieces [?]
+     5 C hand 1 lang - pic C noise -          ar           careful [ar] loose [ar] standing [ar] bucket [lrar] pieces [ar]
+     5 C hand 1 lang - pic C noise -          o            careful [o] loose [o] standing [o] bucket [] pieces [o]
+     5 C hand 1 lang - pic C noise -          r            careful [r] loose [r] standing [r] bucket [] pieces [r]
+     5 C hand 1 lang - pic C noise -          a            careful [a] loose [a] standing [a] bucket [ora] pieces [a]
+     5 C hand 1 lang - pic C noise -          t            careful [t] loose [t] standing [t] bucket [t] pieces [t]
+     5 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     5 C hand 1 lang - pic C noise -          s            careful [s] loose [s] standing [s] bucket [] pieces [s]
+     5 C hand 1 lang - pic C noise -          d            careful [d] loose [d] standing [d] bucket [] pieces [d]
+     5 C hand 1 lang - pic C noise -          y            careful [y] loose [y] standing [y] bucket [] pieces [y]
+     5 C hand 1 lang - pic C noise -          dar          careful [dar] loose [dar] standing [dar] bucket [lsdydar] pieces [dar]
+     5 C hand 1 lang - pic C noise -          teodar       careful [teo dar] loose [teod ar] standing [teo dar] bucket [teo dar] pieces [teo dar]
+     5 C hand 1 lang - pic C noise -          otodal       careful [oto dal] loose [otod al] standing [ot odal] bucket [ot odal] pieces [oto dal]
+     5 C hand 1 lang - pic C noise -          sheky        careful [sheky] loose [she ky] standing [sheky] bucket [sheky] pieces [she ky]
+     5 C hand 1 lang - pic C noise -          oteeody      careful [oteeody] loose [oteeody] standing [oteeody] bucket [oteeodysl] pieces [oteeody]
+     5 C hand 1 lang - pic C noise rare       x            careful [x] loose [x] standing [x] bucket [x] pieces [x]
+     5 C hand 1 lang - pic C noise -          s            careful [s] loose [s] standing [s] bucket [] pieces [s]
+     5 C hand 1 lang - pic C noise -          l            careful [l] loose [l] standing [l] bucket [] pieces [l]
+     6 L hand 1 lang - pic C noise rare       otodarag     careful [otodarag] loose [otodarag] standing [otodarag] bucket [otodarag] pieces [oto dar a g]
+     7 L hand 1 lang - pic C noise -          oparairdly   careful [oparairdly] loose [oparairdly] standing [opar air dl y] bucket [opar air dly] pieces [opar air dly]
+     8 L hand 1 lang - pic C noise -          olkeedal     careful [ol keedal] loose [olkeedal] standing [olkeedal] bucket [olkeedal] pieces [ol keed al]
+     9 L hand 1 lang - pic C noise -          otardaly     careful [otar daly] loose [otar daly] standing [otar daly] bucket [otar daly] pieces [otar daly]
+    10 R hand 1 lang - pic C noise -          arkaldy      careful [ar kaldy] loose [arkaldy] standing [ar kal dy] bucket [ar kal dy] pieces [ar kal dy]
+    11 R hand 1 lang - pic C noise unreadable ara?arar     careful [ara?arar] loose [ara?arar] standing [ara?arar] bucket [ara?arar] pieces [ara?arar]
+    12 R hand 1 lang - pic C noise -          okeely       careful [okeely] loose [okeely] standing [okeely] bucket [okeely] pieces [okeely]
+    13 R hand 1 lang - pic C noise -          ocfhor       careful [ocfhor] loose [ocfhor] standing [ocfhor] bucket [ocfhor] pieces [ocfhor]
+    13 R hand 1 lang - pic C noise -          okear        careful [okear] loose [okear] standing [okear] bucket [okear] pieces [okear]
+
+rows by kind and hand outside f57v:
+  C hand 2: 190
+  C hand 4: 2020
+  L hand 1: 283
+  L hand 2: 136
+  L hand 3: 5
+  L hand 4: 715
+  L hand 5: 55
+  P hand -: 461
+  P hand 1: 10584
+  P hand 2: 10847
+  P hand 3: 11765
+  P hand 4: 544
+  P hand 5: 874
+  R hand 4: 349
+rows by kind and section outside f57v:
+  C section A: 294
+  C section C: 950
+  C section Z: 966
+  L section A: 150
+  L section B: 127
+  L section C: 215
+  L section H: 37
+  L section P: 250
+  L section T: 65
+  L section Z: 350
+  P section A: 279
+  P section B: 6260
+  P section C: 703
+  P section H: 11551
+  P section P: 2339
+  P section S: 11646
+  P section T: 2297
+  R section A: 160
+  R section C: 189

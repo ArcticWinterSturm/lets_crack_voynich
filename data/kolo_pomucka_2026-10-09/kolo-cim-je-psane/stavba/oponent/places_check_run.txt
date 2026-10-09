@@ -1,0 +1,100 @@
+# 1. Before marks, behind marks and the gap between them, by reading
+
+  ours: 48 words, 17 own; right before marks 21 words, right behind marks 21
+    own words before marks: soeos soefchees defo rkedam pchchy dydas okeeod dkedar aros eeety deeodal daro
+    own words behind marks: soefchees rkedam ofol shkeal sher okeeod aros eeety deeodal
+    before   wheel  12; dealt mean  7.35; as much or more   0.5%; as little or less  99.9%
+    behind   wheel   9; dealt mean  7.38; as much or more  24.6%; as little or less  90.6%
+    gap      wheel   3; dealt mean -0.03; as much or more  15.1%; as little or less  92.9%
+    beside   wheel  15; dealt mean 11.65; as much or more   2.7%; as little or less  99.7%
+
+  no seam: 48 words, 17 own; right before marks 20 words, right behind marks 20
+    own words before marks: soeos soefchees defo rkedam pchchy dydas okeeod dkedar aros eeety deeodal daro
+    own words behind marks: soefchees rkedam ofol shkeal sher okeeod aros eeety deeodal
+    before   wheel  12; dealt mean  6.97; as much or more   0.2%; as little or less 100.0%
+    behind   wheel   9; dealt mean  7.03; as much or more  18.4%; as little or less  93.2%
+    gap      wheel   3; dealt mean -0.07; as much or more  13.4%; as little or less  94.1%
+    beside   wheel  15; dealt mean 10.90; as much or more   1.0%; as little or less 100.0%
+
+  RED as words: 52 words, 20 own; right before marks 18 words, right behind marks 18
+    own words before marks: soefchees defo rkedam pchchy dydas okeeod aros eeety daro
+    own words behind marks: soefchees rkedam ofol shkeal sher okeeod eeety deeodal
+    before   wheel   9; dealt mean  6.93; as much or more  17.4%; as little or less  93.1%
+    behind   wheel   8; dealt mean  6.98; as much or more  37.6%; as little or less  81.3%
+    gap      wheel   1; dealt mean -0.05; as much or more  41.5%; as little or less  72.7%
+    beside   wheel  13; dealt mean 11.97; as much or more  37.8%; as little or less  81.2%
+
+  RED as words, no seam: 52 words, 20 own; right before marks 17 words, right behind marks 17
+    own words before marks: soefchees defo rkedam pchchy dydas okeeod aros eeety daro
+    own words behind marks: soefchees rkedam ofol shkeal sher okeeod eeety deeodal
+    before   wheel   9; dealt mean  6.56; as much or more  11.9%; as little or less  96.1%
+    behind   wheel   8; dealt mean  6.55; as much or more  28.1%; as little or less  87.5%
+    gap      wheel   1; dealt mean  0.01; as much or more  41.8%; as little or less  73.1%
+    beside   wheel  13; dealt mean 11.16; as much or more  22.8%; as little or less  91.0%
+
+  transliterated: 53 words, 19 own; right before marks 20 words, right behind marks 20
+    own words before marks: soefchees defo rkedam pchchy sher okeeod aros eeety daro
+    own words behind marks: soeos soefchees rkedam ofol shkeal sher okeeod eeety deeodal
+    before   wheel   9; dealt mean  7.19; as much or more  23.0%; as little or less  91.1%
+    behind   wheel   9; dealt mean  7.19; as much or more  21.9%; as little or less  91.6%
+    gap      wheel   0; dealt mean -0.00; as much or more  59.1%; as little or less  57.5%
+    beside   wheel  13; dealt mean 11.53; as much or more  28.8%; as little or less  87.3%
+
+  transliterated, no seam: 53 words, 19 own; right before marks 19 words, right behind marks 19
+    own words before marks: soefchees defo rkedam pchchy sher okeeod aros eeety daro
+    own words behind marks: soeos soefchees rkedam ofol shkeal sher okeeod eeety deeodal
+    before   wheel   9; dealt mean  6.87; as much or more  16.4%; as little or less  94.2%
+    behind   wheel   9; dealt mean  6.80; as much or more  15.7%; as little or less  94.2%
+    gap      wheel   0; dealt mean  0.07; as much or more  60.0%; as little or less  56.8%
+    beside   wheel  13; dealt mean 11.13; as much or more  21.4%; as little or less  91.8%
+
+  ours, labels dealt inside ring and quarter: 48 words, 17 own; right before marks 21 words, right behind marks 21
+    own words before marks: soeos soefchees defo rkedam pchchy dydas okeeod dkedar aros eeety deeodal daro
+    own words behind marks: soefchees rkedam ofol shkeal sher okeeod aros eeety deeodal
+    before   wheel  12; dealt mean  8.45; as much or more   2.4%; as little or less  99.6%
+    behind   wheel   9; dealt mean  8.24; as much or more  42.4%; as little or less  79.4%
+    gap      wheel   3; dealt mean  0.21; as much or more  16.6%; as little or less  91.8%
+    beside   wheel  15; dealt mean 12.47; as much or more   7.9%; as little or less  98.5%
+
+# 2. What the measures see on rings of this size (our reading; own words drawn to the places before marks)
+
+  odds inf: before flagged 100.0%, gap flagged 100.0% (planted means: before 17.00, behind 6.58)
+  odds 6: before flagged 94.2%, gap flagged 72.7% (planted means: before 12.73, behind 7.04)
+  odds 3: before flagged 59.8%, gap flagged 36.4% (planted means: before 10.91, behind 7.16)
+  fresh deals: before flagged 2.7%, gap flagged 3.3%
+
+# 3. How many looks: the finder's eight measures inside the rings, both tails
+
+  by quarter (unevenness)            wheel   0.82; as high or higher  87.7%; as low or lower  14.3%
+  changes, all neighbours            wheel  22.00; as high or higher  74.0%; as low or lower  50.2%
+  changes, words side by side        wheel  11.00; as high or higher  84.8%; as low or lower  27.7%
+  changes, words across marks        wheel  11.00; as high or higher  41.1%; as low or lower  74.9%
+  own right behind marks             wheel   9.00; as high or higher  24.6%; as low or lower  90.5%
+  own behind two marks and more      wheel   6.00; as high or higher  36.1%; as low or lower  84.5%
+  own right before marks             wheel  12.00; as high or higher   0.5%; as low or lower  99.9%
+  own over own on one ray (3, 1)     wheel   2.00; as high or higher  29.3%; as low or lower  94.1%
+
+  the smallest tail share of the wheel 0.52%; wheels dealt anew with a tail share as small somewhere among the sixteen: 3.5%
+
+# 4. By place with the length of the word held
+
+  place     1 to 4 glyphs     5 to 6 glyphs     7 and more        all
+  1         5 of 18           5 of 11           1 of 1            11 of 30
+  3         2 of 10           3 of 7            1 of 1            6 of 18
+  4         0 of 4            0 of 2            0 of 1            0 of 7
+  centre    1 of 1            1 of 2            5 of 6            7 of 9
+  outside   0 of 0            0 of 1            0 of 0            0 of 1
+  all       8 of 33           9 of 23           7 of 9            24 of 65
+
+  unevenness of the table place by label: wheel 13.73; labels dealt over the whole wheel: mean 4.63, as much or more 1.0%; dealt among words of the same length class: mean 7.01, as much or more 6.0%
+  own words of the centre 7 of 9; with the labels dealt among words of the same length class: mean 5.67, as many or more 20.3%
+
+# 5. Is the odd word made by where the word ends and the marks begin?
+
+  an own word right before marks without its last glyph, right behind marks without its first; the rest counts when the book writes it 2 times and more
+  before marks, last glyph off: 2 of 12: soeos -> soeo (0), soefchees -> soefchee (0), defo -> def (0), rkedam -> rkeda (0), pchchy -> pchch (0), dydas -> dyda (0), okeeod -> okeeo (20), dkedar -> dkeda (0), aros -> aro (1), eeety -> eeet (0), deeodal -> deeoda (0), daro -> dar (322)
+  behind marks, first glyph off: 2 of 9: soefchees -> oefchees (0), rkedam -> kedam (0), ofol -> fol (3), shkeal -> keal (0), sher -> er (0), okeeod -> keeod (3), aros -> ros (0), eeety -> eety (0), deeodal -> eeodal (0)
+  units the book writes once, paragraphs, 4 to 8 glyphs (3868): the rest stands 2 times and more without the last glyph 9%, without the first 35%
+  units the book writes once, labels, 4 to 8 glyphs (353): the rest stands 2 times and more without the last glyph 15%, without the first 14%
+  units the book writes once, circles and rays, 4 to 8 glyphs (454): the rest stands 2 times and more without the last glyph 9%, without the first 22%
+

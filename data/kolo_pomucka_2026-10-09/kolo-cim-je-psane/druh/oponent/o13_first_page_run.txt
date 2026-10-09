@@ -1,0 +1,21 @@
+pieces of 65 consecutive rows, text as written; the wheel: pattern 0.569, pairs -2.636, elsewhere 0.631
+
+L4: 200 pieces, pages of a piece median 3
+  pattern   read as a true piece 0.500, as her control with nothing replaced 0.500; difference median +0.000, largest +0.000; pieces that reach the wheel: true 30.5%, control 30.5%
+  pairs     read as a true piece -2.734, as her control with nothing replaced -2.725; difference median +0.007, largest +0.044; pieces that reach the wheel: true 24.5%, control 27.0%
+  elsewhere read as a true piece 0.631, as her control with nothing replaced 0.891; difference median +0.219, largest +0.460; pieces that reach the wheel: true 51.5%, control 92.0%
+
+C4: 200 pieces, pages of a piece median 2
+  pattern   read as a true piece 0.656, as her control with nothing replaced 0.656; difference median +0.000, largest +0.000; pieces that reach the wheel: true 86.0%, control 86.0%
+  pairs     read as a true piece -2.417, as her control with nothing replaced -2.413; difference median +0.002, largest +0.046; pieces that reach the wheel: true 96.5%, control 99.0%
+  elsewhere read as a true piece 0.795, as her control with nothing replaced 0.881; difference median +0.062, largest +0.333; pieces that reach the wheel: true 100.0%, control 100.0%
+
+L1: 200 pieces, pages of a piece median 5
+  pattern   read as a true piece 0.331, as her control with nothing replaced 0.331; difference median +0.000, largest +0.000; pieces that reach the wheel: true 1.5%, control 1.5%
+  pairs     read as a true piece -2.942, as her control with nothing replaced -2.922; difference median +0.013, largest +0.030; pieces that reach the wheel: true 0.0%, control 0.0%
+  elsewhere read as a true piece 0.520, as her control with nothing replaced 0.936; difference median +0.410, largest +0.562; pieces that reach the wheel: true 6.0%, control 100.0%
+
+P1: 200 pieces, pages of a piece median 2
+  pattern   read as a true piece 0.781, as her control with nothing replaced 0.781; difference median +0.000, largest +0.000; pieces that reach the wheel: true 99.5%, control 99.5%
+  pairs     read as a true piece -2.502, as her control with nothing replaced -2.501; difference median +0.002, largest +0.033; pieces that reach the wheel: true 77.5%, control 78.0%
+  elsewhere read as a true piece 0.859, as her control with nothing replaced 0.906; difference median +0.031, largest +0.292; pieces that reach the wheel: true 99.5%, control 100.0%
