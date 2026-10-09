@@ -38,6 +38,7 @@ Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle strá
 | vnější prstenec, začátek | `vs`, `ar` jako slova | značky |
 | vnější prstenec | `dy`, `das` | `dydas` |
 | vnější prstenec, konec | `s`, `aiin` | `saiin` |
+| vnější prstenec, značka za `soefchees` a `l` (11,6° až 13,9°) | `g` | `m`: `g` a `m` jsou tentýž koncový tah, na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)) |
 | třetí prstenec | `yf`, `vo` jako slova | značky |
 | třetí prstenec | `{ch'}` | `sh` |
 | střed | `ara?arar` | `aralarar` |
@@ -45,7 +46,7 @@ Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle strá
 | čtvrtý prstenec, druhá čtvrtina (111° až 115°) | `[a:?]` | `y` ([výřez](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
 | řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)). Dvanácté místo vedeme od dřívějška jako „dvojku“ proti „otazníku“ na čtvrtém, a týž tvar píše přepis ve sloupci na f49v jako `@192` ([sloupec f49v](ZNACKY.md#f49v-sloupec-pred-radky), E22) |
 
-Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 2026 pozdě večer; řada má tím sedmnáct různých znaků. Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`.
+Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 2026 pozdě večer; řada má tím sedmnáct různých znaků. Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`. Značku `g` vnějšího prstence čteme `m` od 9. 10. 2026 (RemoteFox: „není tam g, místo toho je m“); v citovaných měřeních a ve starších zápisech stojí táž dvojice značek ještě jako `l g`.
 
 ### Šestnáctý znak řady ve všech čtyřech čtvrtinách
 
@@ -190,7 +191,7 @@ Co je na pásech vidět: znaky čtvrtého prstence nestojí pod znaky řady prav
 
 > ?? **RemoteFox, hypotéza:** První a třetí prstenec jsou jedna a tatáž věc. Nejsou součást šifrování, je to sada rewrite rules, která se nevešla do jednoho prstence, tak přidali další. Možná mají i geometrické uplatnění, možná ne. A to jediné nenápadné slovo mimo kruh, `dairal`, je začátek.
 
-Plný přepis obou prstenců, rozdělený na stejné čtvrtiny jako řada znaků. Jednotlivé znaky (značky) jsou tučně, slova obyčejně. Tučně jsou i `vs` a `ar` na začátku prvního prstence a `yf` a `vo` ve třetím: čtu je jako značky, ne jako slova. `saly`, `dydas` a `saiin` v prvním prstenci čtu každé jako jedno slovo; přepis je dělí nejistou mezerou (`sal,y`, `dy,das` a `s,aiin`). Na skenu je mezi `dy` a `das` 0,75°, kdežto kolem nich 1,8° a 2,25°; mezi `s` a `aiin` jen 0,15°, tedy jsou psané u sebe. `saly` na začátku prstence je psané rozepsaně: mezi `sa` a `l` je 0,85° a mezi `l` a `y` 1,05° (16,7 a 20,6 bodu skenu), kolem slova 1,55° a 2,5°; těsně u sebe jsou jen `s` a `a` (7 bodů). Do 8. 10. jsem to místo proto četla jako `sa` a dvě značky `l` a `y`. Jako jedno slovo ho čteme, protože `saly` stojí jako slovo ve sloupci slov na f66r, na druhé půlce téhož archu ([list naproti](#co-na-nem-stoji)); `saiin` tam stojí taky.
+Plný přepis obou prstenců, rozdělený na stejné čtvrtiny jako řada znaků. Jednotlivé znaky (značky) jsou tučně, slova obyčejně. Tučně jsou i `vs` a `ar` na začátku prvního prstence a `yf` a `vo` ve třetím: čtu je jako značky, ne jako slova. `saly`, `dydas` a `saiin` v prvním prstenci čtu každé jako jedno slovo; přepis je dělí nejistou mezerou (`sal,y`, `dy,das` a `s,aiin`). Na skenu je mezi `dy` a `das` 0,75°, kdežto kolem nich 1,8° a 2,25°; mezi `s` a `aiin` jen 0,15°, tedy jsou psané u sebe. `saly` na začátku prstence je psané rozepsaně: mezi `sa` a `l` je 0,85° a mezi `l` a `y` 1,05° (16,7 a 20,6 bodu skenu), kolem slova 1,55° a 2,5°; těsně u sebe jsou jen `s` a `a` (7 bodů). Do 8. 10. jsem to místo proto četla jako `sa` a dvě značky `l` a `y`. Jako jedno slovo ho čteme, protože `saly` stojí jako slovo ve sloupci slov na f66r, na druhé půlce téhož archu ([list naproti](#co-na-nem-stoji)); `saiin` tam stojí taky. Značku za `soefchees` a `l` píše přepis `g`; čteme ji `m` (RemoteFox, 9. 10. 2026: na kole žádné `g` není). `g` a `m` jsou tentýž koncový tah, jednou na obloučku a jednou na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)), a `m` stojí v řadě sedmnácti na osmém místě, kdežto `g` v ní není.
 
 > ?? **RemoteFox, hypotéza:** První čtvrtina třetího prstence zní
 >
@@ -219,7 +220,7 @@ Jediné slovo vně kruhu. V celé knize stojí pětkrát: tady a čtyřikrát v 
 
 | čtvrtina | přepis po směru hodinových ručiček |
 |---|---|
-| 1. | **`v`** `saly` `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`g`** `sos` `okey` `defo` **`f`** **`o`** |
+| 1. | **`v`** `saly` `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`m`** `sos` `okey` `defo` **`f`** **`o`** |
 | 2. | `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` |
 | 3. | `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` |
 | 4. | `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
@@ -235,7 +236,7 @@ Jediné slovo vně kruhu. V celé knize stojí pětkrát: tady a čtyřikrát v 
 
 ### Co k tomu říká měření
 
-Bez výkladu: `dairal` stojí na 317°, přímo nad prvními položkami prvního prstence, a tři vnitřní prstence mají na témže místě (299° až 309°) největší mezeru, tedy svůj začátek. Skupiny značek stojí před slovem vždy po dvou nebo třech (`o d`, `l g`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k` v prvním prstenci; `o d`, `l o`, `s y` ve třetím; [zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)), a dvakrát je za nimi slovo, které jimi začíná a končí: `o d okeeod`, `l o lkeeol`. Dvojice `o d` a `s y` stojí v obou prstencích. Jestli jsou prstence 1 a 3 jeden text psaný za sebou, změřeno není.
+Bez výkladu: `dairal` stojí na 317°, přímo nad prvními položkami prvního prstence, a tři vnitřní prstence mají na témže místě (299° až 309°) největší mezeru, tedy svůj začátek. Skupiny značek stojí před slovem vždy po dvou nebo třech (`o d`, `l m`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k` v prvním prstenci; `o d`, `l o`, `s y` ve třetím; [zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)), a dvakrát je za nimi slovo, které jimi začíná a končí: `o d okeeod`, `l o lkeeol`. Dvojice `o d` a `s y` stojí v obou prstencích. Jestli jsou prstence 1 a 3 jeden text psaný za sebou, změřeno není.
 
 ### Spoj prstenců 1 a 3
 
@@ -253,7 +254,7 @@ V prvním prstenci stojí `saiin`, čára, `v`. Ve třetím `v`, čára, `daiin`
 |---|---|
 | třetí prstenec, od čáry dokola | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `eeety` **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` `dal` **`172`** `daiin` `aiin` `otal` `daro` |
 | skok ven | **`v`** na konci třetího prstence, **`v`** na začátku prvního |
-| první prstenec, od čáry dokola | `saly` `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`g`** `sos` `okey` `defo` **`f`** **`o`** `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
+| první prstenec, od čáry dokola | `saly` `soeos` **`vs`** **`ar`** `okees` **`o`** **`d`** `soefchees` **`l`** **`m`** `sos` `okey` `defo` **`f`** **`o`** `rkedam` **`sh`** `ofol` `sar` `ddal` `yty` **`s`** **`y`** `daiir` `otey` `dshdy` `dkals` `oty` `pchchy` **`a`** **`r`** `opaiin` `dal` `karody` **`v`** **`r`** `okeey` `daram` `qokar` `okal` `okal` **`d`** **`o`** **`l`** `shkeal` `dydas` **`o`** **`k`** `sher` `saiin` |
 | návrat dovnitř | `saiin` na konci prvního prstence, `daiin` na začátku třetího |
 
 Je to kruh, takže se do něj dá vstoupit i prvním prstencem: pak je `saiin`, `daiin` skok dovnitř a `v`, `v` návrat ven. `dairal` vně kruhu stojí u začátku prvního prstence, hned nad jeho `v`. Třetí prstenec má 31 položek, první 51; dohromady 82.
@@ -987,7 +988,7 @@ Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára
 - **Z částí o dvou a více znacích stojí na kole samy tři:** `ar` (z `rary`, `dary` a `raral`) na třech místech, `ol` (z `ykeol` a `doly`) jako `o` `l` v prvním prstenci, `aiin` (ze `saiin`) ve třetím a čtvrtém.
 - **`qo` je na kole jen uvnitř `qokar`,** jediného slova kola s `q`; vedou k němu všechna čtyři slova na `qo-` (čárkovaně).
 - **`al`, `ke`, `kal`, `far` a `tes` na kole samy nestojí** (šedě). `al` a `ke` jsou uvnitř patnácti a dvanácti slov kola, `kal` ve čtyřech, `far` a `tes` nikde.
-- **Jednotlivé znaky jsou bez čar** (modře): každý je na kole značkou na dvou až osmi místech, čar by bylo 106 a nic by neříkaly.
+- **Jednotlivé znaky jsou bez čar** (modře): každý je na kole značkou na jednom až osmi místech, čar by bylo 114 a nic by neříkaly.
 - **Proti obrázku výš zmizely čáry „o písmeno vedle“ a `dary` jako `y` `dar`:** tady se bere jen slovo nebo část, která na kole stojí doslova.
 
 Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/f66r_wheel_parts_run.txt`.

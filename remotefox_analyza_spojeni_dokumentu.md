@@ -518,7 +518,7 @@ U `sals` a `saly` jsou znaky právě obě souhlásky slova a mezi ně je vložen
 | 9 | `f` / `p` | `okees` `o` `shes` | `ddal` `aros` `171` | `vo` `teodar` | `o` `l` `oteeody` |
 | 10 | `169v` | `d` `o` | `yty` `s` `ar` | `dal` `teodar` | `shkeal` `aiin` `oteeody` |
 | 11 | `t` | `soefchees` `d` `170` | `s` `y` | `karody` `tchor` `teodar` | `shkeal` `oteeody` |
-| 12 | `r` | `l` `g` `okeeod` `c` | `s` `y` `o` | `karody` `tchor` `teodar` | `dydas` `otal` `x` |
+| 12 | `r` | `l` `m` `okeeod` `c` | `s` `y` `o` | `karody` `tchor` `teodar` | `dydas` `otal` `x` |
 | 13 | `170` | `sos` `okeeod` `f` | `daiir` `chedaiin` `r` | `v` `tchor` `teodar` | `dydas` |
 | 14 | `171` | `okey` `l` `s` | `otey` `chedaiin` `y` | `r` `sh` | `o` `k` `daro` `s` `l` |
 | 15 | `y` | `o` `y` | `t` | `okeey` `otodal` | `sher` |

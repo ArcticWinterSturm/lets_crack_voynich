@@ -4573,3 +4573,16 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - srovnání vlastního optického přepisu RemoteFox (`papir_prepis.txt`, 13 řádků) se ZL: tři místa, kde sken dává za pravdu ZL (chybějící `chedy` v řádku 4, opraveno; `qokeeody` na začátku řádku 5; slovo `saly` ve výšce znaku `sh`), u `saly` ale platí čtení po dvojicích (`d`, `sh`)
 - tabulka k tisku: `scripts/paper_transcript_pdf.py` → `papir_prepis.pdf` (A4 na šířku, komentáře tmavě šedě)
 - → sloupec se čte po dvou; co dvojice nastavuje, se neví
+
+### Čtení kola: značka `g` vnějšího prstence je `m` (`scripts/f57v_reading.py`; hlavní relace 9. 10. 2026 na pokyn RemoteFox)
+
+- RemoteFox: „oprav / přegeneruj ten kruh + všechny obrázky v analýze kruhu a přidružené; není tam g, místo toho je m + scripty“
+- `READ[("prstenec1", "g")] = "m"`: položka 12 vnějšího prstence, 11,60° až 13,90°, za `soefchees` a `l`; střed už četl `otodaram` (přepis `otodara[g:m]`)
+- jiné `g` na kole není; `m` stojí v řadě sedmnácti na osmém místě
+- znovu puštěno 48 skriptů, které čtou přes `joined()`, `in_pieces()` nebo kreslí přes `overlaid()`, a `f57v_drawing`; všechny doběhly, výpisy šly do pracovní složky a porovnaly se s uloženými
+- výpisy stejné: 23; liší se jen znakem `g` → `m`: 5 (`f57v_ring1_gaps`, `f57v_ring1_start`, `f66r_letter_play`, `f66r_rewrite_rules`, `theory_page_figures`); liší se víc: 19, protože uložené výpisy nesou ještě `sa` `l` `y` a `a` čtvrtého prstence
+- přepsáno šest výpisů: pět výše a `f66r_wheel_parts` (patří k překreslenému obrázku; `y` na kole 5krát místo 4, `a` jednou místo dvakrát, čar by bylo 114 místo 106)
+- obrázky: 22 v `images/teorie/` (19 se liší jen v rámečku 22 × 26 bodů kolem popisku, 240 až 289 bodů), `images/cisla/f57v_prepis.svg`, `images/teorie/f57v_kolo_prepis.svg`, `tools/f57v_kolo/` (stránka, `prstenec1.svg`, `prstenec1_popisky.svg`)
+- `scripts/scribe_transitions.py`: `MARK_PAIRS` má `l m` místo `l g`; jeho 29 tabulek v `images/spojeni/` a výpis jsem nechala ze starého čtení (liší se i čtením `y`, velikosti tabulek čtvrtého prstence se mění)
+- osm skriptů čte `data/f57v_prstence.tsv` přímo (`f57v_mark_pairs`, `f57v_marks_seam`, `f57v_items`, `f57v_device`, `f57v_wheel`, `wheel_alphabet`, `owed_tests`, `ring_strips`): `g` v nich zůstává
+- → kolo je bez `g`; měření nad dvojicí `l g` (I37, I76, I87) přeměřená nejsou

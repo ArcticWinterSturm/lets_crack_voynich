@@ -10,4 +10,4 @@ Mezer je 53; medián 37,3 bodu skenu, nejmenší 5,9 (`f` a `o`), největší 87
 | `l` a `y` | 20,6 | 6. z 53 |
 | `y` a `soeos` | 49,1 | 44. z 53 |
 
-Deset nejmenších: `f` a `o` 5,9, `l` a `g` 9,8, `oty` a `pchchy` 12,8, `sa` a `l` 16,7, `soefchees` a `l` 20,6, `l` a `y` 20,6, `okal` a `d` 21,6, `okees` a `o` 21,6, `sos` a `okey` 24,5, `v` a `r` 25,5.
+Deset nejmenších: `f` a `o` 5,9, `l` a `m` 9,8, `oty` a `pchchy` 12,8, `sa` a `l` 16,7, `soefchees` a `l` 20,6, `l` a `y` 20,6, `okal` a `d` 21,6, `okees` a `o` 21,6, `sos` a `okey` 24,5, `v` a `r` 25,5.

@@ -19,6 +19,9 @@ Read      READ: `I` on the sixteenth place of the first quarter of the row is re
           sign is whole on the scan, and after `ar` the script writes `al` twice as often as `ar`.
           `a` of ring 4 (111.40 to 114.55 degrees; the transliteration has `[a:?]`) is read `y` (RemoteFox,
           8 Oct 2026, on the scan: "the one beside it, that a, looks like y").
+          `g` of ring 1 (11.60 to 13.90 degrees, after `soefchees` and `l`) is read `m` (RemoteFox, 9 Oct
+          2026: "there is no g, it is m"): `g` and `m` are one closing stroke, on a curved and on a straight
+          stroke (sign_b.py). The centre already reads `otodaram` where the transliteration has `otodara[g:m]`.
 Doubted   DOUBTED: single signs the transliteration reads r that RemoteFox does not ("neither s nor r,
           something like a 2 turned round"): the twelfth place of the row in each quarter and the sign of
           ring 4 after `ar` and `o`. The reading r is kept for now (his decision, 8 Oct 2026) and a green
@@ -35,7 +38,7 @@ MARKED = "#b00000"
 NUMBERED = "#7b1fa2"
 JOINED = {"prstenec1": [("sal", "y"), ("dy", "das"), ("s", "aiin")]}
 PIECES = {("prstenec1", "saly"): (("sa", 311.60, 315.35), ("l", 316.20, 318.20), ("y", 319.25, 321.00))}
-READ = {("prstenec3", "ch'"): "sh", ("prstenec2", "I"): "c", ("prstenec4", "a"): "y"}
+READ = {("prstenec3", "ch'"): "sh", ("prstenec2", "I"): "c", ("prstenec4", "a"): "y", ("prstenec1", "g"): "m"}
 DOUBT = "#00a651"
 DOUBTED = {("prstenec2", 8.85), ("prstenec2", 98.70), ("prstenec2", 189.50), ("prstenec2", 272.20), ("prstenec4", 103.95)}
 CENTRE = {"ara?arar": "aralarar"}

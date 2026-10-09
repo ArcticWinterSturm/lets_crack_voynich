@@ -39,8 +39,8 @@ Planted   The seam table of hand 1 with a rule written into it: a share of the p
           sign that stands on several). The number must name the step and be rare among the dealt orders.
 Marks     The pairs of marks of rings 1 and 3 (MARK_PAIRS; the triple d o l as d o and o l): where each lies
           in the glyph tables, in both directions, and its rank among the cells of the table by
-          (seen - expected) / sqrt(expected).
-Signs     Where the signs of the row and of ring 4 stand in the words of the hand (alone, first, inside,
+          (seen - expected) / sqrt(expected). The pair `l m` was `l g` till 9 Oct 2026 (f57v_reading.READ).
+Signs    Where the signs of the row and of ring 4 stand in the words of the hand (alone, first, inside,
           last), and the words of the wheel cut into start, core and ending with how often hand 1 writes each.
 Merged    Nothing; k and t, ch and sh stay apart. In the tables in the order of the wheel f and p are one
           sign (the ninth place of the row has f twice and p twice).
@@ -94,7 +94,7 @@ SHARES = (0.05, 0.1, 0.2, 0.35, 0.5)
 PLANTED_STEP = 4
 ROW_PLACES = 17
 LIMIT = 3.0
-MARK_PAIRS = (("o", "d"), ("l", "o"), ("s", "y"), ("l", "g"), ("f", "o"), ("a", "r"), ("v", "r"), ("o", "k"), ("l", "y"), ("y", "f"), ("d", "o"), ("o", "l"))
+MARK_PAIRS = (("o", "d"), ("l", "o"), ("s", "y"), ("l", "m"), ("f", "o"), ("a", "r"), ("v", "r"), ("o", "k"), ("l", "y"), ("y", "f"), ("d", "o"), ("o", "l"))
 PARTS = ("prefix_core", "core_ending", "prefix_ending")
 GLYPHS = ("inside", "edges")
 BETWEEN = ("ending_prefix", "seam")

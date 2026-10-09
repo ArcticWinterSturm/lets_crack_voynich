@@ -13,7 +13,7 @@ Pás má 18000 sloupců po 0,39 bodu; mezera je aspoň 3 body bez inkoustu.
 | mezi `l` a `y` | 21,6 | 2 z 63 | 17 z 62 |
 
 Mezery uvnitř slov od největší: `daram` 30,2, `okeey` 21,6, `sher` 19,6, `otey` 15,3, `dshdy` 14,5, `okeey` 13,0, `shkeal` 12,2, `opaiin` 12,2, `daram` 12,2, `daiir` 11,0.
-Mezery mezi položkami od nejmenší: `l` a `shkeal` 3,1, `l` a `g` 3,9, `okal` a `d` 4,7, `shkeal` a `dydas` 4,7, `f` a `o` 6,3, `okal` a `d` 7,5, `okal` a `d` 7,5, `shkeal` a `dydas` 8,6, `sa` a `l` 9,0, `l` a `shkeal` 10,6, `d` a `o` 11,0, `d` a `o` 13,4, `qokar` a `okal` 13,7, `oty` a `pchchy` 14,1.
+Mezery mezi položkami od nejmenší: `l` a `shkeal` 3,1, `l` a `m` 3,9, `okal` a `d` 4,7, `shkeal` a `dydas` 4,7, `f` a `o` 6,3, `okal` a `d` 7,5, `okal` a `d` 7,5, `shkeal` a `dydas` 8,6, `sa` a `l` 9,0, `l` a `shkeal` 10,6, `d` a `o` 11,0, `d` a `o` 13,4, `qokar` a `okal` 13,7, `oty` a `pchchy` 14,1.
 
 U začátku prstence (296° až 326°), v pořadí zápisu:
 
