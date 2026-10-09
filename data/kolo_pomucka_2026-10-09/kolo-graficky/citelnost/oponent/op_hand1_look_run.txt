@@ -1,0 +1,3 @@
+hand 1, f49v f3r f2r f2v: 67 lines, 406 words; ends from the most written: [('y', 85), ('l', 76), ('aiin', 63), ('r', 56), ('o', 35), ('m', 23)]; longest run 4 at f49v.4 to f49v.6 (y)
+hand 1, f49v: 26 lines, 138 words; ends from the most written: [('y', 30), ('l', 27), ('aiin', 23), ('o', 21), ('r', 11), ('dy', 7)]; longest run 4 at f49v.4 to f49v.6 (y)
+hand 1, f3r: 20 lines, 109 words; ends from the most written: [('l', 25), ('r', 22), ('m', 22), ('y', 15), ('aiin', 9), ('s', 5)]; longest run 3 at f3r.1 to f3r.1 (l)

@@ -1,0 +1,64 @@
+pairs of marks tried: od lo yf sy vo lg fo ar vr ok vs do ol (13)
+
+four places: real ring 4 3 of 13 (od lo yf); dealt again usually 1 or 2; as many or more in 54 of 200
+beak under beak: real ring 4 2 of 13 (lo yf); dealt again usually 1 or 0; as many or more in 72 of 200
+the best of 68 turns by whole places: real ring 4 4 (at [38] places); dealt again usually 4 or 3; as many or more in 162 of 200
+beak under beak, the two signs of the leaf (o under y, y under o): real ring 4 2 of 2; dealt again {0: 155, 1: 43, 2: 2} (of 2 -> how many of 200)
+
+real ring 4, pairs holding at every turn by whole places:
+   0 places: vo
+   1 places: lo sy
+   2 places: lo sy ol
+   3 places: vr
+   4 places: od lo yf
+   6 places: fo
+   8 places: ok ol
+   9 places: od
+  10 places: yf do
+  12 places: yf vr
+  13 places: sy ok
+  14 places: lo do
+  17 places: lo
+  18 places: lo sy
+  19 places: lo yf vo
+  20 places: sy
+  21 places: ol
+  22 places: od fo vr
+  23 places: lo fo ol
+  24 places: od
+  26 places: ok
+  27 places: yf ok do
+  29 places: sy vr
+  30 places: lo
+  31 places: do
+  34 places: lo
+  35 places: lo sy
+  36 places: vo
+  37 places: yf
+  38 places: sy fo vr ol
+  39 places: od fo
+  40 places: lo
+  41 places: ol
+  42 places: od yf
+  43 places: ok do
+  45 places: yf
+  46 places: vr ok
+  47 places: lo
+  48 places: sy
+  49 places: do
+  50 places: lo sy
+  51 places: lo
+  52 places: vo
+  53 places: lo ol
+  54 places: od sy vr
+  55 places: yf fo
+  56 places: lo
+  57 places: ok
+  59 places: do ol
+  60 places: od yf
+  62 places: vr
+  63 places: yf
+  64 places: ok
+  65 places: lo sy
+  66 places: do
+  67 places: lo

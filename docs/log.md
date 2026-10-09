@@ -4518,3 +4518,9 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - list (oponent): nepřežil nic; zbylo, že pět `l` a pět háčků čtvrtého prstence stojí po dvojicích (čtyři a víc 4krát ze 300 přeházení)
 - rám, latina (oponenti): nepřežil nic
 - → na stránce pokus 14 a opravy u pokusů 9 a 11
+
+### Druhá poloha třetího prstence a konec nočních kol, ráno 9. 10. 2026 (pokus 15; relace voynich-f0)
+
+- `kolo-graficky` doběhlo; oponenti směrů čtvrtiny, geometrie a čitelnost: jako postup nepřežil nic; zbylo: vzor v prvním prstenci (stejné slovo na témže místě řady, přísně dva sloupce: nad 171 a nad `x`, `k`; přeházené prstence dva a víc ve 4 z 200), první prstenec nahoře a dole táž šablona souměrná kolem 169, odstavce listu proti položkám třetího prstence (předěly na mezerách 4 až 5 z 5, pootočený prstenec obvykle 2 až 3; nejlepší ze tří prstenců jednou z deseti až třiceti), kolo nepíše `-edy` ani jednou; žádné z 22 rozbalení slova se nečte v žádném z 9 jazyků
+- `scripts/f57v_ring3_second_place.py`: třetí prstenec o +63,5° (172 pod 172 čtvrté čtvrtiny): pod 171 stojí `otey` (1. čtvrtina, nad ním v 1. prstenci `okey`), `dkedar` (2., nad ním `otey`), `eeety` (3., nad ním `r` a `okeey`), ve 4. nic; koncový zobáček pod 169 první čtvrtiny, `vo` pod `x` čtvrté; tři a víc slov rodiny pod 171: 37 pootočení ze 720, nakreslená poloha 0
+- → dvě polohy třetího prstence: v nakreslené visí pod nepsanými znaky řady značky, ve druhé slova rodiny `okey` pod 171

@@ -319,18 +319,37 @@ Hledač k tomu našel ještě tři věci, žádnou z nich na dvou místech nará
 
 **Soubory:** `scripts/f66r_across_the_centre.py`, `data/f66r_across_the_centre_run.txt`; hledač: `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/across_figure.py`
 
-**14. Co po oponentech zbylo z nočních kol.** První kolo má všech pět směrů i s oponenty, druhé zatím dva z pěti. Jako postup použití nepřežil žádný kandidát. Zbyla pozorování:
+**14. Co po oponentech zbylo z nočních kol.** Obě kola mají všech pět směrů i s oponenty. Jako postup použití nepřežil žádný kandidát. Zbyla pozorování:
 
 - **Znak před řádkem a první znak řádku se k sobě mají jako konec slova a začátek dalšího.** Na f66r u 11 řádků ze 16, u kterých se to dá říct; se znaky rozdanými mezi řádky znovu obvykle u 6. Na f76r, kde před řádky stojí devět znaků, u 3 ze 7; na f49v ne. (Směr šev.)
 - **Třetí prstenec má proti řadě dvě polohy,** nakreslenou a o necelých dvanáct míst po směru hodin (výš u pokusu 11). (Směr zobáčky.)
-- **Nad `171` stojí v prvním prstenci ve všech čtyřech čtvrtinách `o` a vysoký znak** (`okey`, `otey`, `okeey`, `o k`); přeházené prstence to dají jednou ze 300. (Směr zobáčky.)
+- **Nad `171` stojí v prvním prstenci ve všech čtyřech čtvrtinách `o` a vysoký znak** (`okey`, `otey`, `okeey`, `o k`); přeházené prstence to dají jednou ze 300. Druhý takový sloupec je nad `x` a `k` (`vs ar`, `sar`, `a r`); dva sloupce dají přeházené prstence ve 4 případech z 200. Ve třetím prstenci přísně vzato žádný není. (Směry zobáčky a čtvrtiny.)
+- **První prstenec je nahoře a dole táž šablona, souměrná kolem 169.** Nahoře stojí kolem osy `soeos okees o | d soefchees sos`: čtyři slova na `-s`, vnější dvě se čtou stejně z obou konců. První a třetí čtvrtina mají položky na týchž místech řady. (Směr geometrie.)
+- **Odstavce listu a položky třetího prstence** ve čtvrtině obrácené k listu jsou dvě řady úseků podobných délek v témže pořadí. Předěly odstavců padnou na mezery prstence u čtyř až pěti z pěti, pootočený prstenec dá obvykle dva až tři. Je to jeden list a jeden prstenec ze tří zkoušených. (Směr geometrie.)
+- **Kolo nepíše `-edy` ani jednou, list u každého sedmého slova.** Ze změn mezi začátkem třetího prstence a prvním řádkem listu se opakuje jen `d` před koncovým `y`. (Směr čitelnost.)
 - **Oblouky středu stojí pod čtvrtým prstencem znak pod znakem,** a `otardaly` je `otal` `daro` (výš u pokusu 11). (Směr střed.)
 - **Pět `l` a pět háčků čtvrtého prstence stojí po dvojicích** a dělí prstenec na pět kusů: `m aiin d 170 c f`, `k x`, `171 ar o ? y t`, `d y dar teodar otodal sheky oteeody x`, `o v`. Při přeházeném pořadí stojí vedle `l` obvykle jeden háček z pěti. (Směr list.)
 - **Hlouček pod `171`,** pod kterým se scházejí znaky obou listů se sloupcem (pokus 7), a čára od `y` přes střed (pokus 13).
 
-Co padlo a nemá se zkoušet znovu stejně: značka čtvrtiny uvnitř slova (počet `e`, první znak, `k` nebo `t`); `e` jako krok po řadě; rám ze značek a výplň; slovo sloupce jako běh sousedních znaků čtvrtého prstence (dělá ho zásoba písmen); šev jako krok po prstenci nebo přes střed; a postupy, které kolem jako tabulkou ženou latinu (slabikář, Alberti doslova a další): žádný nedá text s vlastnostmi knihy a zpátky se přečte nejvýš třetina až polovina.
+Co padlo a nemá se zkoušet znovu stejně: značka čtvrtiny uvnitř slova (počet `e`, první znak, `k` nebo `t`); `e` jako krok po řadě; rám ze značek a výplň; slovo sloupce jako běh sousedních znaků čtvrtého prstence (dělá ho zásoba písmen); šev jako krok po prstenci nebo přes střed; a postupy, které kolem jako tabulkou ženou latinu (slabikář, Alberti doslova a další): žádný nedá text s vlastnostmi knihy a zpátky se přečte nejvýš třetina až polovina. A opačným směrem: žádné z dvaadvaceti rozbalení slova na „písmena z kotouče“ (rám, konec, vysoký znak a konec, počet `e`, kostra a další) se nečte v žádném z devíti jazyků, přitom latina zabalená týmž pravidlem se tímtéž postupem přečte celá.
 
-**Soubory:** `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ram/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/sev/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/list/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/latina/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/zobacky/oponent/oponentura.txt`
+**Soubory:** `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/geometrie/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/citelnost/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/citelnost/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ram/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/sev/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/list/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/latina/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/oponent/oponentura.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/zobacky/oponent/oponentura.txt`
+
+**15. Druhá poloha třetího prstence.** Třetí prstenec otočený po směru hodin o 63,5°, až jeho 172 stojí pod posledním 172 řady. Polohu jsem našla v pokusu 5 podle zvláštních znaků a oponent nočního kola ji našel znovu podle značek. Co v ní stojí pod čtyřmi `171` řady a co nad nimi má první prstenec:
+
+```
+                   1. prstenec   3. prstenec, jak je nakreslený   3. prstenec ve druhé poloze
+171, 1. čtvrtina   okey          l                                otey
+171, 2. čtvrtina   otey          chedaiin                         dkedar
+171, 3. čtvrtina   r, okeey      sh                               eeety
+171, 4. čtvrtina   o k           daro                             nic
+```
+
+Jak je kolo nakreslené, stojí pod `171` značky třetího prstence. Ve druhé poloze tam dojedou jeho slova z rodiny `okey`: `otey` pod to `171`, nad kterým má první prstenec `okey`, `dkedar` pod `otey` a `eeety` pod `okeey`. Zároveň stojí koncový zobáček třetího prstence pod horním 169 řady, `vo` pod `x` čtvrté čtvrtiny a 172 pod 172. Tři slova té rodiny pod `171` dá 37 pootočení ze 720; nakreslená poloha nedá žádné.
+
+Dvě polohy by tedy dělaly dvě různé věci: v nakreslené visí pod nepsanými znaky řady značky, ve druhé slova. Co se v které čte, nevím. Čára od `y` přes střed (pokus 13) patří k nakreslené poloze; ve druhé končí na `dal`.
+
+**Soubory:** `scripts/f57v_ring3_second_place.py`, `data/f57v_ring3_second_place_run.txt`
 
 ## Zadání pro další model
 

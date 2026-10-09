@@ -1,0 +1,20 @@
+hidden (points beyond edge to edge):   0   5  10  15  20  25  30  35  40  45  50  55  60  65  70  75  80  85  90  95 100 105 110 115 120
+K6 lift -30:                           4   4   4   4   4   4   4   4   3   2   2   2   2   2   2   1   2   1   1   1   2   2   2   2   2
+K6 lift -20:                           4   4   4   4   4   4   4   4   4   4   3   3   3   4   4   3   3   3   3   3   2   1   1   4   4
+K6 lift -10:                           4   4   4   4   4   4   4   4   4   4   4   3   3   4   4   3   3   3   3   2   2   3   3   3   2
+K6 lift  +0:                           4   4   4   4   4   4   4   4   4   3   2   2   2   2   2   2   2   2   2   2   2   2   2   2   2
+K6 lift +10:                           4   4   4   4   4   3   2   2   2   2   2   1   1   1   1   1   1   1   2   2   2   2   2   1   1
+K6 lift +20:                           3   3   3   3   2   2   2   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1   1
+K6 lift +30:                           3   3   2   1   1   1   1   1   1   1   1   1   1   1   1   1   1   0   0   0   0   0   0   1   1
+K7 lift -30:                           4   4   4   4   4   4   4   4   4   4   4   4   5   5   5   5   5   5   5   5   5   5   5   5   5
+K7 lift -20:                           4   4   4   4   4   4   4   4   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+K7 lift -10:                           4   4   4   4   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5
+K7 lift  +0:                           5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   5   4   4   4   4   4   4
+K7 lift +10:                           5   5   5   5   5   5   5   5   5   5   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+K7 lift +20:                           5   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+K7 lift +30:                           4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+sign 15 (f): thread 83.4 (edge to edge), 83.9 with 100 hidden, 84.2 with the leaf 20 lower, 82.6 with the leaf 20 higher
+sign 16 (f): thread 86.6 (edge to edge), 86.9 with 100 hidden, 87.5 with the leaf 20 lower, 85.8 with the leaf 20 higher
+sign 17 (y): thread 89.3 (edge to edge), 89.4 with 100 hidden, 90.2 with the leaf 20 lower, 88.5 with the leaf 20 higher
+sign 18 (o): thread 92.9 (edge to edge), 92.7 with 100 hidden, 93.8 with the leaf 20 lower, 92.1 with the leaf 20 higher
+f of the row: 82.25 87.65  169v: 88.25 92.4

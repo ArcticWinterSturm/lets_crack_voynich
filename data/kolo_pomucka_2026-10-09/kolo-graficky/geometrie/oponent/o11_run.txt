@@ -1,0 +1,100 @@
+A  BREAKS AGAINST THE GAPS OF RING 3 (gutter as seen)
+   P1|P2  threads   62.8..  64.1 (1.3 wide)   gap dkedar|yf overlap 0.26 deg
+   P2|P3  threads   76.8..  80.8 (4.0 wide)   gap yf|aros overlap 0.65 deg
+   P3|o   threads   89.3..  92.9 (3.6 wide)   gap aros|s overlap 1.50 deg
+   o|P4   threads   92.9..  96.0 (3.1 wide)   gap s|y overlap 1.87 deg
+   P4|P5  threads  101.0.. 103.5 (2.5 wide)   gap y|chedaiin overlap 1.44 deg
+   breaks that meet a gap: 5 of 5
+   with the seeker's gutter: P1|P2 0.46, P2|P3 0.55, P3|o 1.50, o|P4 1.82, P4|P5 1.53   (5 of 5)
+
+B  MORE HIDDEN IN THE BINDING (columns) AND THE LEAF HIGHER OR LOWER (rows): breaks that meet a gap of ring 3
+lift   -20  -10    0   10   20   30   40   50   60   70   80   90  100  110  120  130  140  150
+ -40     4    4    4    4    4    4    4    4    4    5    5    5    4    4    4    4    4    4
+ -30     4    4    4    4    4    4    4    5    5    5    5    5    5    5    5    5    5    5
+ -20     4    4    4    4    4    5    5    5    5    5    5    5    5    5    5    5    5    5
+ -10     4    4    4    5    5    5    5    5    5    5    5    5    5    5    5    4    4    4
+  +0     4    5    5    5    5    5    5    5    5    5    4    4    4    4    4    4    4    4
+ +10     5    5    5    5    5    5    4    4    4    4    4    4    4    4    4    4    4    4
+ +20     5    4    4    4    4    4    4    4    4    4    4    4    4    4    4    4    4    4
+ +30     4    4    4    4    4    4    4    4    4    4    4    4    4    4    4    4    4    4
+ +40     3    3    3    3    4    4    4    4    4    4    4    4    4    4    4    4    4    3
+
+C  RING 3 TURNED AND RING 3 IN A NEW ORDER
+   turned by every half degree: 0 of 5: 20  1 of 5: 72  2 of 5: 262  3 of 5: 214  4 of 5: 128  5 of 5: 24   mean 2.60
+   items and gaps laid in a new order: 0 of 5: 11  1 of 5: 68  2 of 5: 142  3 of 5: 175  4 of 5: 80  5 of 5: 24   mean 2.63
+
+D  THE OTHER RINGS AS THEY STAND
+   prstenec1: 4 of 5   (10 items between 50 and 130 deg)   P2|P3 sar|ddal 1.4, P3|o ddal|yty 0.2, o|P4 yty|s 1.6, P4|P5 y|daiir 1.6
+   prstenec2: 5 of 5   (15 items between 50 and 130 deg)   P1|P2 r|v 1.2, P2|P3 k|m 0.0, P3|o 169v|t 0.5, o|P4 169v|t 0.6, P4|P5 r?|170 1.9
+   prstenec3: 5 of 5   (7 items between 50 and 130 deg)   P1|P2 dkedar|yf 0.3, P2|P3 yf|aros 0.7, P3|o aros|s 1.5, o|P4 s|y 1.9, P4|P5 y|chedaiin 1.4
+   prstenec4: 3 of 5   (10 items between 50 and 130 deg)   P1|P2 l|r 0.3, o|P4 ar|o 2.6, P4|P5 o|r? 2.3
+
+E  THE ITEM AS THE PATTERN OF ITS PARAGRAPH, BY FIXED RULES
+   words: P1 58, P2 57, P3 37, P4 30, P5 112
+   rule: whole item
+      dkedar    (of P1)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      yf        (of P2)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      aros      (of P3)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      y         (of P4)  P1   60%  P2   54%  P3   38%  P4   50%  P5   62%   highest: P5
+      chedaiin  (of P5)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      k         (of P5)  P1   52%  P2   40%  P3   16%  P4   23%  P5   27%   highest: P1
+      items whose own paragraph has the highest share: 0 of 6; with the items dealt to the paragraphs otherwise (119 orders): 0: 77  1: 36  2: 6
+   rule: any pair of neighbours
+      dkedar    (of P1)  P1   53%  P2   39%  P3   51%  P4   43%  P5   41%   highest: P1  <- its own
+      yf        (of P2)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      aros      (of P3)  P1   10%  P2    9%  P3   19%  P4   10%  P5    4%   highest: P3  <- its own
+      y         (of P4)  P1   60%  P2   54%  P3   38%  P4   50%  P5   62%   highest: P5
+      chedaiin  (of P5)  P1   41%  P2   46%  P3   49%  P4   37%  P5   41%   highest: P3
+      k         (of P5)  P1   52%  P2   40%  P3   16%  P4   23%  P5   27%   highest: P1
+      items whose own paragraph has the highest share: 2 of 6; with the items dealt to the paragraphs otherwise (119 orders): 0: 36  1: 54  2: 23  3: 6
+   rule: first pair
+      dkedar    (of P1)  P1    0%  P2    0%  P3    0%  P4    0%  P5    1%   highest: P5
+      yf        (of P2)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      aros      (of P3)  P1    9%  P2    9%  P3   16%  P4   10%  P5    4%   highest: P3  <- its own
+      y         (of P4)  P1   60%  P2   54%  P3   38%  P4   50%  P5   62%   highest: P5
+      chedaiin  (of P5)  P1   14%  P2   16%  P3   19%  P4    7%  P5   18%   highest: P3
+      k         (of P5)  P1   52%  P2   40%  P3   16%  P4   23%  P5   27%   highest: P1
+      items whose own paragraph has the highest share: 1 of 6; with the items dealt to the paragraphs otherwise (119 orders): 0: 38  1: 47  2: 30  3: 4
+   rule: inner pairs (no first, no last)
+      dkedar    (of P1)  P1   50%  P2   33%  P3   41%  P4   37%  P5   38%   highest: P1  <- its own
+      yf        (of P2)  P1    0%  P2    0%  P3    0%  P4    0%  P5    0%   highest: none
+      aros      (of P3)  P1    2%  P2    0%  P3    3%  P4    3%  P5    0%   highest: P4
+      y         (of P4)  P1   60%  P2   54%  P3   38%  P4   50%  P5   62%   highest: P5
+      chedaiin  (of P5)  P1   33%  P2   35%  P3   38%  P4   30%  P5   29%   highest: P3
+      k         (of P5)  P1   52%  P2   40%  P3   16%  P4   23%  P5   27%   highest: P1
+      items whose own paragraph has the highest share: 1 of 6; with the items dealt to the paragraphs otherwise (119 orders): 0: 39  1: 49  2: 24  3: 6  4: 1
+
+   the seeker's three patterns, with the pattern of yf as written (y then a gallows) beside the one counted (a gallows then y)
+      ked (dkedar)                       P1 13/ 58  P2  2/ 57  P3  0/ 37  P4  1/ 30  P5  7/112
+      gallows then y (counted for yf)    P1  2/ 58  P2 10/ 57  P3  1/ 37  P4  3/ 30  P5  7/112
+      y then gallows (yf as written)     P1  5/ 58  P2  2/ 57  P3  1/ 37  P4  1/ 30  P5  2/112
+      ar or or (aros)                    P1  6/ 58  P2  7/ 57  P3 14/ 37  P4  4/ 30  P5  7/112
+      ar only (aros)                     P1  5/ 58  P2  5/ 57  P3  6/ 37  P4  3/ 30  P5  4/112
+      os (aros)                          P1  0/ 58  P2  0/ 57  P3  0/ 37  P4  1/ 30  P5  0/112
+
+F  EVERY WORD WITH f OR p: LINE, THREAD OF THE LINE, SIGN OF THE ROW ON THE THREAD
+   line  1 pdaiin         has p   thread   51.5   row: l
+   line  1 opchedy        has p   thread   51.5   row: l
+   line  1 chap           has p   thread   51.5   row: l
+   line  1 chefchy        has f   thread   51.5   row: l
+   line  1 ypches         has p   thread   51.5   row: l
+   line  1 cholpchd       has p   thread   51.5   row: l
+   line  4 chcpheor       has p   thread   56.9   row: d
+   line  8 tocpheey       has p   thread   64.1   row: v
+   line  8 qopaiin        has p   thread   64.1   row: v
+   line 11 qopchy         has p   thread   71.8   row: x
+   line 14 pchof          has f   thread   80.8   row: m
+   line 14 pchof          has p   thread   80.8   row: m
+   line 14 sholfordaiin   has f   thread   80.8   row: m
+   line 14 fchedyr        has f   thread   80.8   row: m
+   line 14 ofaram         has f   thread   80.8   row: m
+   line 16 fchdar         has f   thread   86.7   row: f
+   line 18 psheody        has p   thread   96.0   row: t
+   line 18 cfhol          has f   thread   96.0   row: t
+   line 18 shofol         has f   thread   96.0   row: t
+   line 21 shekeefy       has f   thread  103.5   row: (170, 0.2 off)
+   line 26 lpchees        has p   thread  116.3   row: 171
+   line 30 pchedy         has p   thread  124.0   row: (c, 1.1 off)
+   line 30 cphedy         has p   thread  124.0   row: (c, 1.1 off)
+   f: 1 words on lines whose thread stands at f or 169 of the row, 8 elsewhere
+   p: 0 words on lines whose thread stands at f or 169 of the row, 14 elsewhere

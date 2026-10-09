@@ -1,0 +1,69 @@
+A  THE DEPTH OF THE MIRROR ABOUT THE GAP BETWEEN THE NINTH AND TENTH SIGN OF THE ROW
+   prstenec1 quarter 1 axis  353.1: depth 5   middle: -   o 1.2 | d 1.5; okees 6.3 | soefchees 9.9; ar 13.6 | l 17.1; vs 18.7 | g 19.6; soeos 26.0 | sos 25.1; saly 36.8 | okey 31.2 (no); v 44.0 | defo 39.6 (no)
+   prstenec1 quarter 2 axis   88.0: depth 1   middle: -   ddal 6.3 | yty 4.0; sar 15.8 | s 9.6 (no); ofol 23.4 | y 13.1 (no)
+   prstenec1 quarter 3 axis  178.1: depth 4   middle: dal   opaiin 7.7 | karody 9.4; r 14.6 | v 18.3; a 18.6 | r 21.2; pchchy 25.8 | okeey 27.8; oty 32.3 | daram 37.8 (no)
+   prstenec1 quarter 4 axis  258.1: depth 0   middle: -   l 2.6 | shkeal 5.3 (no); o 5.8 | dydas 16.6 (no)
+   prstenec3 quarter 1 axis  353.1: depth 0   middle: -   shes 4.5 | o 3.7 (no); ofchey 17.5 | d 9.6 (no)
+   prstenec3 quarter 2 axis   88.0: depth 0   middle: aros   yf 17.1 | s 4.5 (no); dkedar 31.6 | y 9.7 (no)
+   prstenec3 quarter 3 axis  178.1: depth 0   middle: vo   deeodal 16.3 | tchor 11.0 (no); x 29.4 | sh 23.1 (no)
+   prstenec3 quarter 4 axis  258.1: depth 0   middle: aiin   daiin 10.3 | otal 14.8 (no); 172 22.9 | daro 26.6 (no)
+   prstenec4 quarter 1 axis  353.1: depth 0   middle: d   aiin 10.4 | 170 8.9 (no); m 22.8 | c 16.9 (no)
+   prstenec4 quarter 2 axis   88.0: depth 5   middle: ar   171 8.3 | o 11.4; r 18.4 | r? 18.2; l 25.9 | y 25.0; x 33.1 | t 33.7; k 41.3 | l 40.5
+   prstenec4 quarter 3 axis  178.1: depth 0   middle: teodar   dar 11.6 | otodal 35.3 (no)
+   prstenec4 quarter 4 axis  258.1: depth 0   middle: oteeody   sheky 21.7 | x 16.9 (no); otodal 44.7 | s 23.9 (no)
+
+B  THE AXIS SLID OVER THE WHOLE WHEEL (720 places): where ring 1 has depth 4 or more
+   places with depth 4 or more: 36 of 720; depth 3 or more: 59
+        24.0..  26.5 (best depth 5); the axis of quarter 1 is at 353.1
+        99.0.. 100.0 (best depth 5); the axis of quarter 2 is at 88.0
+       130.5.. 132.0 (best depth 6); the axis of quarter 2 is at 88.0
+       161.0.. 162.5 (best depth 4); the axis of quarter 3 is at 178.1
+       178.0.. 180.5 (best depth 6); the axis of quarter 3 is at 178.1
+       197.5.. 198.0 (best depth 4); the axis of quarter 3 is at 178.1
+       224.5.. 226.0 (best depth 4); the axis of quarter 4 is at 258.1
+       283.5.. 284.0 (best depth 4); the axis of quarter 4 is at 258.1
+       309.0.. 310.0 (best depth 5); the axis of quarter 1 is at 353.1
+       353.0.. 353.5 (best depth 5); the axis of quarter 1 is at 353.1
+   prstenec3: places with depth 4 or more: 1 of 720
+   prstenec4: places with depth 4 or more: 61 of 720
+
+C  THE ITEMS OF RING 1 OF A QUARTER LAID IN A NEW ORDER WITH THE SAME GAPS (1000 orders)
+   quarter 1: as drawn (items of the quarter only) 5; new orders: 0: 650  1: 234  2: 70  3: 28  4: 10  5: 6  6: 1  7: 1
+   quarter 2: as drawn (items of the quarter only) 1; new orders: 0: 566  1: 244  2: 118  3: 42  4: 16  5: 14
+   quarter 3: as drawn (items of the quarter only) 4; new orders: 0: 636  1: 211  2: 92  3: 40  4: 15  5: 2  6: 4
+   quarter 4: as drawn (items of the quarter only) 0; new orders: 0: 698  1: 188  2: 62  3: 26  4: 10  5: 16
+
+D  THE WORDS THAT STAND AGAINST EACH OTHER
+   same first two glyphs, or first and last (rule of K6) : 1 of 6  soeos|sos                                 (any two words of ring 1: 6 %)
+   same first glyph                                      : 1 of 6  soeos|sos                                 (any two words of ring 1: 18 %)
+   same last glyph                                       : 4 of 6  soeos|sos okees|soefchees saly|okey pchchy|okeey  (any two words of ring 1: 17 %)
+   same last two glyphs                                  : 2 of 6  soeos|sos okees|soefchees                 (any two words of ring 1: 5 %)
+
+E  WHERE THE MARKS OF RING 1 STAND UNDER THE ROW
+   v    309.1  quarter 1 place  1 o     (0.0 off the ink),  -44.0 from the axis
+   vs   334.4  quarter 1 place  6 x     (0.0 off the ink),  -18.7 from the axis
+   ar   339.6  quarter 1 place  7 k     (0.0 off the ink),  -13.6 from the axis
+   o    351.9  quarter 1 place  9 f     (0.0 off the ink),   -1.2 from the axis
+   d    354.7  quarter 1 place 10 169v  (0.0 off the ink),   +1.5 from the axis
+   l     10.3  quarter 1 place 12 r?    (0.0 off the ink),  +17.1 from the axis
+   g     12.8  quarter 1 place 12 r?    (1.2 off the ink),  +19.6 from the axis
+   f     38.6  quarter 1 place 16 c     (1.5 off the ink),  +45.4 from the axis
+   o     41.1  quarter 1 place 17 172   (0.0 off the ink),  +48.0 from the axis
+   sh    56.9  quarter 2 place  3 d     (0.0 off the ink),  -31.0 from the axis
+   s     97.5  quarter 2 place 11 t     (0.5 off the ink),   +9.6 from the axis
+   y    101.1  quarter 2 place 12 r?    (0.0 off the ink),  +13.1 from the axis
+   a    159.4  quarter 3 place  6 x     (0.0 off the ink),  -18.6 from the axis
+   r    163.4  quarter 3 place  7 k     (0.9 off the ink),  -14.6 from the axis
+   v    196.3  quarter 3 place 13 170   (0.0 off the ink),  +18.3 from the axis
+   r    199.3  quarter 3 place 14 171   (0.0 off the ink),  +21.2 from the axis
+   d    249.1  quarter 4 place  8 m     (0.0 off the ink),   -9.0 from the axis
+   o    252.3  quarter 4 place  9 p     (0.0 off the ink),   -5.8 from the axis
+   l    255.5  quarter 4 place  9 p     (0.0 off the ink),   -2.6 from the axis
+   o    282.3  quarter 4 place 14 171   (0.0 off the ink),  +24.3 from the axis
+   k    286.0  quarter 4 place 14 171   (0.0 off the ink),  +27.9 from the axis
+
+F  ITEMS THAT READ THE SAME FROM BOTH ENDS (two glyphs or more)
+   prstenec1 soeos     327.1    -26.0 from the axis of quarter 1
+   prstenec1 sos        18.3    +25.1 from the axis of quarter 1
+   prstenec1 yty        91.9     +4.0 from the axis of quarter 2
+   words of ring 1: saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dydas sher saiin

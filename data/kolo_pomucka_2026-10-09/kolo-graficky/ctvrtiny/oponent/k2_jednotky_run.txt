@@ -1,0 +1,9 @@
+K2, columns of three or four quarters; the ring dealt again with its groups of marks kept whole, 200 deals
+  place within 1.0, strict, ring 1: as drawn 2; dealt {0: 137, 1: 59, 2: 4}; as many or more in 4 of 200
+  place within 1.0, strict, ring 3: as drawn 0; dealt {0: 191, 1: 9}; as many or more in 200 of 200
+  place within 1.0, loose, ring 1: as drawn 2; dealt {0: 11, 1: 45, 2: 81, 3: 39, 4: 21, 5: 3}; as many or more in 144 of 200
+  place within 1.0, loose, ring 3: as drawn 2; dealt {0: 29, 1: 103, 2: 52, 3: 15, 4: 1}; as many or more in 68 of 200
+  place within 1.25, strict, ring 1: as drawn 3; dealt {0: 113, 1: 79, 2: 7, 3: 1}; as many or more in 1 of 200
+  place within 1.25, strict, ring 3: as drawn 0; dealt {0: 189, 1: 11}; as many or more in 200 of 200
+  place within 1.25, loose, ring 1: as drawn 4; dealt {0: 3, 1: 22, 2: 66, 3: 74, 4: 25, 5: 8, 6: 2}; as many or more in 35 of 200
+  place within 1.25, loose, ring 3: as drawn 2; dealt {0: 10, 1: 64, 2: 98, 3: 24, 4: 4}; as many or more in 126 of 200

@@ -1,0 +1,89 @@
+K9  SINGLE SIGNS ON THE THREAD OF EVERY WORD (ink within 0.5 deg)
+   thread moved by +0.0 deg
+      rary      48.7  4:k                          in the word: 0 of 1
+      sals      52.0  2:l 4:x                      in the word: 1 of 2
+      qor       56.6  1:sh 2:d 4:x                 in the word: 0 of 3
+      dary      62.1  2:r 4:l                      in the word: 1 of 2
+      ykeol     67.5  4:r                          in the word: 0 of 1
+      saly      74.8  2:k                          in the word: 0 of 1
+      salf      82.3  2:f                          in the word: 1 of 1
+      fary      90.4  3:s                          in the word: 0 of 1
+      qotesy    97.7  1:s 3:y 4:o                  in the word: 3 of 3
+      ykaly    104.4  4:r                          in the word: 0 of 1
+      doly     111.4  4:y                          in the word: 1 of 1
+      saiin    115.4                               in the word: 0 of 0
+      qokal    121.0  2:y 4:t                      in the word: 0 of 2
+      qolsa    126.1  2:c 3:k 4:t                  in the word: 0 of 3
+      raral    130.0  4:l                          in the word: 1 of 1
+   thread moved by -1.0 deg
+      rary      47.7  2:o 4:k                      in the word: 0 of 2
+      sals      51.0  2:l                          in the word: 1 of 1
+      qor       55.6  1:sh 2:d 4:x                 in the word: 0 of 3
+      dary      61.1  2:r 4:l                      in the word: 1 of 2
+      ykeol     66.5  2:v                          in the word: 0 of 1
+      saly      73.8                               in the word: 0 of 0
+      salf      81.3  2:m                          in the word: 0 of 1
+      fary      89.4                               in the word: 0 of 0
+      qotesy    96.7  1:s 2:t 3:y                  in the word: 3 of 3
+      ykaly    103.4                               in the word: 0 of 0
+      doly     110.4                               in the word: 0 of 0
+      saiin    114.4  4:y                          in the word: 0 of 1
+      qokal    120.0  2:y 4:t                      in the word: 0 of 2
+      qolsa    125.1  2:c 3:k 4:t                  in the word: 0 of 3
+      raral    129.0  4:l                          in the word: 1 of 1
+   thread moved by +1.0 deg
+      rary      49.7                               in the word: 0 of 0
+      sals      53.0  2:l 4:x                      in the word: 1 of 2
+      qor       57.6  1:sh 2:d 4:x                 in the word: 0 of 3
+      dary      63.1  4:l                          in the word: 0 of 1
+      ykeol     68.5  4:r                          in the word: 0 of 1
+      saly      75.8  2:k                          in the word: 0 of 1
+      salf      83.3  2:f                          in the word: 1 of 1
+      fary      91.4  3:s                          in the word: 0 of 1
+      qotesy    98.7  1:s 2:r 3:y 4:o              in the word: 3 of 4
+      ykaly    105.4  4:r                          in the word: 0 of 1
+      doly     112.4  4:y                          in the word: 1 of 1
+      saiin    116.4                               in the word: 0 of 0
+      qokal    122.0  2:y 4:t                      in the word: 0 of 2
+      qolsa    127.1  2:c 3:k 4:l                  in the word: 1 of 3
+      raral    131.0                               in the word: 0 of 0
+   words dealt anew: some word has all of three or more signs of its thread in 133 of 2000 deals
+   signs of the thread held by their word, summed over the column: as written 8; dealt anew mean 6.6, as many or more in 611 of 2000
+
+K9  THE SAME HEIGHT ACROSS THE GUTTER: ITEM OF RING 1 AT THE HEIGHT OF THE WORD
+      rary    g         shared run of glyphs: 0
+      sals    defo      shared run of glyphs: 0
+      qor     rkedam    shared run of glyphs: 1
+      dary    rkedam    shared run of glyphs: 2
+      ykeol   ofol      shared run of glyphs: 2
+      saly    sar       shared run of glyphs: 2
+      salf    ddal      shared run of glyphs: 2
+      fary    yty       shared run of glyphs: 1
+      qotesy  s         shared run of glyphs: 1
+      ykaly   daiir     shared run of glyphs: 1
+      doly    otey      shared run of glyphs: 1
+      saiin   dshdy     shared run of glyphs: 0
+      qokal   dkals     shared run of glyphs: 3
+      qolsa   oty       shared run of glyphs: 1
+      raral   opaiin    shared run of glyphs: 1
+   words that share a run of two glyphs or more with the item at their height: 5 of 15; dealt anew mean 2.3, as many or more in 71 of 2000
+
+K1  THE LINE THROUGH THE STROKES, BY THE ENDS TAKEN
+   seeker, six ends                       heading 135.9, passes  179 from the centre;  far side  1: 145.2 oty   2: 147.0 d   3: 150.0 x   4: 154.1 y
+   seeker, stroke of ring 1 alone         heading 132.4, passes  104 from the centre;  far side  1: 137.8 dkals   2: 138.8 [o|l]   3: 140.5 eeety   4: 142.9 [s|d]
+   seeker, stroke of the row alone        heading 124.0, passes    0 from the centre;  far side  1: 124.0 dshdy   2: 124.0 [y|c]   3: 124.0 [chedaiin|k]   4: 124.0 t
+   seeker, stroke of ring 3 alone         heading 134.5, passes  158 from the centre;  far side  1: 142.8 [dkals|oty]   2: 144.4 [l|d]   3: 147.0 x   4: 150.6 [d|y]
+   seeker, middles of strokes 1 and 3     heading 136.3, passes  180 from the centre;  far side  1: 145.7 oty   2: 147.5 [d|r]   3: 150.5 [x|deeodal]   4: 154.6 [y|dar]
+   opponent, six ends                     heading 137.1, passes  193 from the centre;  far side  1: 147.2 oty   2: 149.1 [d|r]   3: 152.3 [x|deeodal]   4: 156.8 [y|dar]
+   opponent, stroke of ring 1 alone       heading 134.0, passes  128 from the centre;  far side  1: 140.7 dkals   2: 142.0 [l|d]   3: 144.1 [eeety|x]   4: 147.0 d
+   opponent, stroke of the row alone      heading 129.7, passes   87 from the centre;  far side  1: 134.2 dkals   2: 135.1 [172|o]   3: 136.5 eeety   4: 138.4 s
+   opponent, stroke of ring 3 alone       heading 135.5, passes  169 from the centre;  far side  1: 144.4 oty   2: 146.1 d   3: 148.9 x   4: 152.8 y
+   opponent, middles of strokes 1 and 3   heading 137.0, passes  188 from the centre;  far side  1: 146.8 oty   2: 148.7 [d|r]   3: 151.9 [x|deeodal]   4: 156.2 [y|dar]
+   seeker's six ends off their own line (points): -4 -10 +20 +2 -3 -5
+   opponent's six ends off their own line (points): -3 -5 +13 +4 -3 -6
+
+K1  f AND p BY THE SIDE OF ANY LINE FROM THE START
+   items with f: 1:soefchees@3, 1:defo@33, 1:f@39, 1:ofol@64, 2:f@350, 2:f@85, 3:ofchey@336, 3:yf@71, 4:f@17
+   items with p: 1:pchchy@152, 1:opaiin@170, 2:p@175, 2:p@255
+   going clockwise from the start (304 deg): the last f stands 141 deg on, the first p 208, the last p 311
+   every line from the start whose far end lies between 85 and 152 deg puts all 9 f on one side and all 4 p on the other; the bound of the quarters (134 deg) is one of them

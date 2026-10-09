@@ -1,0 +1,140 @@
+# Oponentura směru „zkouška čitelnosti“
+
+Noc na 9. 10. 2026. Šest kandidátů z `../poznamky.md`. Každého jsem přepočítala vlastním kódem (`op_set.py`; z `cit.py` a `cit2.py` hledající se nic neimportuje), projela přes T1 až T3, pustila na něj kontrolu s přeházením a místa, kde závěr stojí na tvaru znaku, jsem si vyřízla přímo ze skenů (`op_scan.py`), ne z narovnaných obrázků. Lamač jsem znovu nepouštěla; četla jsem jeho kód a výpisy. Čísla jsou jen „sedí u k z n“ a „skutečné kolo tolik, přeházené obvykle tolik“.
+
+**Jednou větou:** nepřežil žádný. Pět ze šesti kandidátů jsou řezy slova, při kterých se na kolo nesáhne; jediný, který kolo používá (K4), je nejednoznačný a jeho shodu na T3 dá každé kolo. Odpověď směru „nečte se“ držím pro pevnou tabulku a podobu B: stojí na tom, co je vidět okem, a to sedí; u ruky 1, která psala kolo, to okem vidět není a stojí to jen na lamači. Zbyly dvě věci, obě jako materiál, ne jako postup: T3 ověřené na skenu s tím, že kolo nepíše `-edy` ani jednou a list u každého sedmého slova; a poloha čtvrtého prstence o čtyři místa, která drží na tom, podle čeho byla vybrána, ne na dvojicích značek.
+
+## Verdikty
+
+| kandidát | přežil | na čem padl | co zbylo |
+|---|---|---|---|
+| K1 kostra | ne | jedno místo (T3) a pravidlo je z něj opsané; druhé takové místo na listu není; na T2 a T1 tolik co přeházené značky; na kolo se nesahá | T3 drží na skenu; ze tří změn mezi kolem a listem se opakuje jen `d` před koncovým `y` (2 ze 2), a to kolo nemá nikde |
+| K2 konec nese písmeno | ne | zabil ho hledající sám a právem; je to pokus 3 ze stránky | `dy` u 160 slov ze 451 a sedmkrát za sebou sedí; platí pro pevnou tabulku |
+| K3 rám nese dvě písmena | ne | T2 1 z 20, T1 1 z 15; druhý příklad z kola (`l o` `lkeeol`) do jeho rámu ani nepatří | nic nad `o d` `okeeod` |
+| K4 rám přes kotouč o čtyři místa | ne | „T3 2 ze 3“ dá každé kolo; jednoznačně se přečte 366 z 866 znaků rámu; je to pokus 2 a značka čtvrtiny, která padla v prvním kole | poloha: `v` pod `v` a zároveň `o` pod `y` a `y` pod `o` dá přeházený prstenec ve 2 rozdáních z 200; dvojice značek v ní ne |
+| K5 konec a počet `e` | ne | značka čtvrtiny uvnitř slova, padla v prvním kole; „T3 2 ze 3“ je jen počet `e` | list při psaní dvou slov kola počet `e` jednou změní a jednou ne |
+| K6 vysoký znak a konec | ne | totéž co K2 s jedním dílem navíc; T3 jen se dvěma pravidly přidanými z T3 | nic |
+
+## K1: kostra
+
+1. **Přepočet a sken.** Kolo `daiin`, `otey`, `ofchey`; list `pdaiin`, `oteedy`, `opchedy`. Na výřezech přímo ze skenů (`obr_t3_oponent.jpg`) to čtu stejně: `otey` má jedno `e`, `oteedy` dvě a za nimi `d`; `opchedy` má `d` před `y`. Vysoký znak třetího slova má na kole levý tah bez smyčky (`f`), na listu zavřenou smyčku (`p`); stejně se liší deváté místo řady mezi půlkami kola (`rada_devate_misto.jpg`). Kostra dá 3 ze 3.
+2. **Všechny položky.** T2 2 z 20 (`o d` `okeeod`, `l o` `lkeeol`), T1 1 z 15 (`salf`), jak odevzdal. T5 nezkoušel; ve sloupci f49v stojí `e` čtyřikrát jako samostatný znak, a K1 všechna `e` škrtá.
+3. **Kontrola.** Značky rozdané mezi slova znovu: T2 skutečné 2, rozdané obvykle 1 nebo 2 (2 a víc v 91 rozdáních z 200); T1 skutečné 1, rozdané obvykle 0 nebo 1. Na T2 a T1 tedy K1 nesedí víc než náhoda. Druhé místo jsem hledala sama (`op_second_place.py`): každý běh dvou nebo tří slov jdoucích za sebou na prstenci 1, 3 nebo 4 proti všem 32 řádkům listu, slova čtená kostrou. Najde se jediné místo, T3. Přeházený prstenec dá tři slova za sebou ve 2 rozdáních z 200, takže T3 samo náhoda není; pravidlo se ale nikde neopakuje.
+4. **Čtení znaku.** Třetí slovo prstence má přepis jako `of[che:eee]y`. Na výřezu (`t3_kolo_ofchey_lavice.jpg`) má první oblouček dlouhý vodorovný tah, čtu `ch`; se čtením `ofeeey` dá kostra 2 ze 3. Hledající zvětšoval jen `otey` a `oteedy`.
+5. **Totéž co dřív?** Ano: T3 je pokus 1 ze stránky a „počet `e`, `k` nebo `t`, slovo celé nebo jen kostra“ je hypotéza pokusu 11. Nové je jen jméno.
+6. **Prstem a zpět.** Na kolo se nesahá. Škrtání je jednoznačné, ale čtenář dostane kratší slovo téhož písma (`qoky qoky shy`). Zpět jednoznačné není: `oty` může být `otey`, `oteey`, `otedy` i `oteedy`, a list sám píše `otey` jednou, `oteey` jednou a `oteedy` dvakrát.
+7. **Chyby.** Zkoušku, kterou si sám napsal jako „co by ho zabilo“, neudělal, i když materiál je na stránce (pokus 13): 25. řádek listu proti začátku třetího prstence dá kostrou 1 ze 3, 9. řádek proti konci druhé čtvrtiny prvního prstence 0 ze 3. Tři slova prvního prstence nad 171 (`okey`, `otey`, `okeey`) dá kostra stejně jen s pravidlem `k` = `t`, které v krocích K1 není; bez něj sedí jedna dvojice ze tří.
+
+**Nepřežil:** jedno místo, tři slova, a pravidlo o třech úpravách je z nich opsané.
+
+**Zbylo:**
+
+- **T3 drží na skenu,** nezávisle na obrázku hledajícího (`obr_t3_oponent.jpg`).
+- **Ze tří změn mezi kolem a listem se opakuje jen jedna:** před koncové `y` přišlo `d` (2 ze 2; druhé `e` 1 ze 2, `p` za `f` 1 z 1). A je to změna, kterou kolo nemá nikde: z 65 slov kola nekončí na `-edy` žádné (na `-ey` pět: `okey`, `otey`, `okeey`, `otey`, `ofchey`), sloupec slov listu taky žádné (0 z 15), text listu 42 z 294 (a na `-ey` 21). Kolo psala podle přepisu ruka 1, list ruka 5 v podobě B, pro kterou je `-edy` příznačné. T3 je tedy jediné místo, kde je vidět, jak ruka listu píše slovo kola: `otey` jako `oteedy`. Pevný zvyk ruky to není, `otey` napíše list jednou i sám (26. řádek).
+- **„Mez pro ostatní směry“ z toho neplyne.** Hledající čte ty tři změny jako obal, který nenese zprávu. Z jednoho místa stejně dobře plyne opak: že `d` před `y` je právě to, co postup se slovem kola udělá. T3 to nerozhodne.
+
+## K2: konec nese písmeno
+
+1. **Přepočet.** 2. řádek listu dá `r y dar l dy dy l dy d`, řádky 7 až 9 listu f78r `l dy dy dy l dy dy s | dy dy ar dy dy dy dy y | dy dy dy d aiin dy dy dy`. Ukázka má 58 řádků a 451 slov, `dy` 160. Sedí. Sedm `dy` za sebou jde přes konec řádku (konec 9. a začátek 10. řádku f78r); uvnitř jednoho řádku jsou nejvýš čtyři.
+2. **Všechny položky.** T3 1 ze 3; 3 ze 3 jen s pravidlem „`dy` čti jako `y`“, a to je T3 samo. T2 0 z 20, T1 1 z 15 (`salf`).
+3. **Kontrola.** Není co kontrolovat; `salf` s `f f` je znak, který je posledním písmenem slova.
+4. **Čtení znaku.** Ne.
+5. **Totéž co dřív?** Ano, pokus 3 ze stránky („jen konce slov přes čtvrtý prstenec; to text neunese“), teď s lamačem.
+6. **Prstem a zpět.** Na kolo se nesahá, čtvrtý prstenec slouží jen jako seznam konců. Čtenář dostane jeden znak za slovo.
+7. **Chyby.** Kontrola „latina zabalená týmž pravidlem pozpátku“ (W1 v `u5_forward.py`) nebalí podle konců K2, ale podle šestnácti koncovek projektu (`cit.ending_alone`; tabulka `i=edy e=y a=aiin r=ey n=eey m=eedy`). Těch 100 % patří jinému řezu konce. Verdikt to nemění.
+
+**Nepřežil.** Souhlasím s hledajícím.
+
+**Zbylo:** co je vidět okem, sedí, ale jen v podobě B: jeden konec má třetinu slov a jde v řadách. To tam vylučuje pevnou tabulku konec → písmeno a tabulku, která se střídá nezávisle na textu. U ruky 1 takový konec není (meze níž). Čte-li se `dy` jako `y`, jak říká T3, je to horší (241 ze 451, desetkrát za sebou).
+
+## K3: rám nese dvě písmena
+
+1. **Přepočet.** `okeeod` dá `o·d`, 5. řádek listu `q·dy q·dy q·dy q·ar sh·y q·dy o·dy k·y`. Sedí.
+2. **Všechny položky.** T2 1 z 20. Dvojice `o d` stojí na kole dvakrát a rám sedí u jedné (`okeeod`; v prvním prstenci za ní stojí `soefchees`). Druhý příklad třetího prstence, `l o` `lkeeol`, dá jeho rámem `l·l`: konec bere jako poslední znak, takže rám z K3 není rám těch dvou příkladů. T1 1 z 15.
+3. **Kontrola.** Značky rozdané znovu: T2 skutečné 1, rozdané obvykle 0 nebo 1; T1 stejně.
+4. **Čtení znaku.** Ne.
+5. **Totéž co dřív?** Ano, „rám ze značek a výplň“ z prvního kola.
+6. **Prstem a zpět.** Na kolo se nesahá.
+7. **Chyby.** Žádné.
+
+**Nepřežil. Zbylo:** nic nad `o d` `okeeod`.
+
+## K4: rám přečtený kotoučem o čtyři místa, čtvrtinu říká vnitřek
+
+1. **Přepočet a sken.** Polohu jsem přečetla vlastním kódem (`op_wheel.py`) a nakreslila ze skenu (`otoceni_*.jpg`: řada nahoře, čtvrtý prstenec pod ní posunutý). O čtyři místa stojí `o` pod `y`, `y` pod `o`, `y` pod `p`, `v` pod `v` a `l` pod `o`. **`o` pod `d` nestojí:** stojí v mezeře mezi `d` a `r` řady (`otoceni_zacatek_l_o_v.jpg`). Přesně o čtyři místa (+21,2°) je od středu `d` 2,6° a půl místa je 2,65°; v nastavení hlavní relace (`o` přesně pod `y`, +21,6°) je už blíž k `r`, a se zobáčkem přesně pod zobáčkem (+22,6°) stojí pod `r`. Příklad `otey` → `y·l` a `oteedy` → nic a `o` vyjde tak, jak ho počítá jeho kód.
+2. **Všechny položky.** T2 0 z 20, T1 0 z 15, jak odevzdal.
+3. **Kontrola.** „T3 2 ze 3“: čtvrtý prstenec s položkami rozdanými mezi svá místa znovu dá 2 ze 3 ve 197 rozdáních z 200 a 3 ze 3 ve zbylých třech. Ta dvě slova mají stejný rám i stejný počet `e`, takže vyjdou stejně na jakémkoli kole. Shoda to není. K větě „poloha sama sedí na zadání“ (`op_pairs_position.py`):
+   - dvojice značek jako (znak čtvrtého prstence, znak řady nad ním): skutečné kolo 3 ze 13 (`o d` na hraně, `l o`, `y f`), rozdané obvykle 1 nebo 2, tři a víc v 54 rozdáních z 200. Skutečný prstenec má tři a víc dvojic v osmi polohách z 68, z toho v jedné čtyři (o 38 míst: `s y`, `f o`, `v r`, `o l`);
+   - to, podle čeho se poloha vybrala: se zobáčkem pod zobáčkem stojí zároveň `o` pod `y` a `y` pod `o`. Rozdaný prstenec to dá ve 2 rozdáních z 200 (jedno z obou ve 43).
+4. **Čtení znaku.** Tabulka kotouče bere `s` a `r` čtvrtého prstence jako dva znaky; stránka o kole říká, že pět háčků čtvrtého prstence je jeden tvar. Dědí to ze čtení kola.
+5. **Totéž co dřív?** Ano: pokus 2 (kolo srovnané na `o` a `y`, zbytek přes čtvrtý prstenec) a značka čtvrtiny uvnitř slova, která padla v prvním kole.
+6. **Prstem a zpět.** Nejde jednoznačně. Z 866 znaků rámu ukázky čtvrtý prstenec 214 vůbec nenese; ze zbylých 652 jich 161 v udané čtvrtině není, 125 tam má dvě a víc kopií a jen 366 jednu. Kterou kopii vzít, kroky neříkají; kód bere první v pořadí prstence. `l` první čtvrtiny tak čte jako `x`, ne jako `o`, tedy ne tu dvojici, kvůli které se poloha vybrala; `y` třetí čtvrtiny čte jako `o` a druhou kopii (pod `p`) pomine.
+7. **Chyby.** Viz body 1, 3 a 6.
+
+**Nepřežil.** Souhlasím s hledajícím; jeho „T3 2 ze 3“ a „poloha sedí“ ale nejsou shody.
+
+**Zbylo** (k bodu 2 pracovní hypotézy, ne ke K4): poloha o čtyři místa drží na dvojici znaků listu a na zobáčku, ne na značkách prstenců. `v` pod `v` a zároveň `o` pod `y` a `y` pod `o` je vzácné (2 z 200); tři dvojice značek naráz dá každý čtvrtý rozdaný prstenec a `o` pod `d` v té poloze okem nestojí. Výhrady: dvojici `y o` ke srovnání vybral RemoteFox z patnácti skupin znaků listu, a čtvrtý prstenec má tři zvláštní znaky (`v`, 170, 171), podle kterých se dal zarovnat; kontrolovala jsem jen tu jednu kombinaci, která vyšla.
+
+## K5: konec a počet `e` jako slabika
+
+1. **Přepočet.** 4. řádek f78r dá `dy2 dy1 dy1 dy1 ar0 dy1 m0`; `dy` s jedním `e` 101 ze 451, žádné `e` 240 ze 451. Sedí.
+2. **Všechny položky.** T3 1 ze 3 (2 ze 3 s `dy` čteným `y`). To je jen počet `e`: `otey` a `oteedy` 1 a 2, `ofchey` a `opchedy` 1 a 1.
+3. **Kontrola.** Není co kontrolovat.
+4. **Čtení znaku.** Počet `e` v `otey` a `oteedy`; na skenu sedí.
+5. **Totéž co dřív?** Ano: značka čtvrtiny uvnitř slova (počet `e`) padla v prvním kole a slabikář taky.
+6. **Prstem a zpět.** Na kolo se nesahá.
+7. **Chyby.** Žádné.
+
+**Nepřežil. Zbylo:** na jediném místě, kde jsou tatáž slova psaná dvakrát, se počet `e` změní u jednoho ze dvou. Jako značka čtvrtiny celého řádku tedy nesedí; to hledající říká sám.
+
+## K6: vysoký znak a konec
+
+1. **Přepočet.** 2. řádek listu dá `r k·y k·dar k·l k·dy k·dy k·l k·dy k·d`. Sedí.
+2. **Všechny položky.** T3 1 ze 3; 3 ze 3 až se dvěma pravidly přidanými z T3 (`dy` jako `y`, `p` jako `f`). T2 0 z 20, T1 1 z 15.
+3. **Kontrola.** Není co kontrolovat.
+4. **Čtení znaku.** Ne.
+5. **Totéž co dřív?** K2 s jedním dílem navíc; že je 2. řádek listu bez začátků sedmkrát týž kořen `k`, stojí u pokusu 2.
+6. **Prstem a zpět.** Na kolo se nesahá.
+7. **Chyby.** „Žádný vysoký znak u 190 slov“ a v tabulce „184“: jsou to dvě definice (šest slov má vysoký znak až jako poslední znak); na `t`, `p` a `f` pak zbývá 73, nebo 79.
+
+**Nepřežil. Zbylo:** nic.
+
+## Odpověď směru „nečte se“: co drží a kde končí
+
+Drží: žádný z dvaadvaceti řezů slova nedal s pevnou tabulkou čitelný proud, a v podobě B je to vidět i bez lamače. Kde končí:
+
+- **„Je to vidět okem“ je ukázáno jen na podobě B.** Ukázka je z rukou 5, 2 a 3. U ruky 1, která podle přepisu psala kolo, to tak není: na 67 řádcích (f49v, f3r, f2r, f2v; 406 slov) má nejčastější konec `y` 85 slov, další `l` 76, `aiin` 63, `r` 56, a nejdelší řada stejných je 4. Tam „nečte se“ stojí jen na lamači (čtyři řezy, jedna podoba textu).
+- **Tabulka přepínaná tím, co už je napsáno** (koncem předchozího slova), do toho nepatří. Úvaha o četnosti počítá se střídáním nezávislým na textu a lamač s jednou tabulkou. Je to formulace RemoteFox a tenhle směr se jí nedotkl; měřená je jinde (FAKTA I36: u rukou 2 a 3 není, u ruky 1 nerozhodnuto).
+- **Věta „žádné z dvaadvaceti nad žádnou ze tří podob textu ani u ruky 1“ je širší než běhy.** Nad všemi třemi podobami běželo 7 řezů, nad rukou 1 čtyři, ostatní jen nad jednou podobou rukou 2 a 3. Ruka listu (5) pod lamačem nebyla.
+- **Kontrola je zasazená čistě:** latina bez chyb, tabulka jedna ku jedné podle četnosti. Projekt chce signál v realistické síle a s chybami.
+- **Rozdíly do půl bitu v tabulkách lamače nic neznamenají.** V kontrole „text bez obsahu“ (`u6`) jsou kostra a slitá kostra nad sloučeným textem tentýž proud (85 678 jednotek, ověřeno) a lamač mu dal pod hebrejštinou 3,78 a 3,66 a pod latinou 4,39 a 4,03. „Čte se“ na takových rozdílech u hledajícího nestojí, takže verdikty se nemění.
+- **`aqua` a latinská věta (T6) jsou jen tvar:** tabulka písmeno → buňka je vymyšlená podle četnosti, z kola v ní není nic. Říká to sám.
+
+## Chyby
+
+Ve čtení a počítání hledajícího:
+
+- **K4:** `o` pod `d` v poloze o čtyři místa stojí v mezeře mezi `d` a `r`; „T3 2 ze 3“ dá každé kolo; výběr kopie znaku v čtvrtině (první v pořadí prstence) je v kódu a v krocích není.
+- **K2:** dopředná kontrola W1 balí podle koncovek projektu, ne podle konců K2.
+- **K1:** vlastní zkouška „co by ho zabilo“ neudělaná (1 ze 3 a 0 ze 3 na trojicích z pokusu 13); nejisté čtení `of[che:eee]y` neuvedeno; T2 „2 z 20“ a T1 „1 z 15“ jsou na úrovni rozdaných značek.
+- **K6:** 184 proti 190 slovům bez vysokého znaku.
+- **Shrnutí:** rozsah běhů lamače (7 řezů ze 22 nad třemi podobami); důvod „vidět okem“ je doložen jen ukázkou z podoby B, u ruky 1 (ruka kola) má nejčastější konec 85 slov ze 406 a řada nejvýš 4.
+- **Úvaha o četnosti:** podmínka „jedno písmeno vždy tentýž znak“ nestačí, musí platit i „různá písmena různé znaky“; čtvrtý prstenec má `l` pětkrát a o čtyři místa stojí ve třetí čtvrtině `y` dvakrát. Závěr o `dy` to nemění: dvě písmena pod jedním znakem v jedné čtvrtině ze čtyř třetinu slov nedají.
+- **T1 v `cit2.py`:** `saly` má znaky `sh`, `y` a `fary` `y`, `o` bez výhrady zadání (`y` stojí o řádek níž, `o` samo). Bez vlivu, T1 je všude 1 z 15.
+
+V kódu rozbalení jsem chybu nenašla; jeho počty na sadě a na ukázce sedí s mými.
+
+Moje vlastní: první běh `op_pairs_position.py` dal při rozdání jednotlivému znaku šířku místa, na které padl, takže mu „pod“ vycházelo snáz (tři a víc dvojic v 73 rozdáních z 200). Čísla výš jsou po opravě, kdy si každá položka nese vlastní šířku (54 z 200).
+
+## Soubory
+
+Všechno v téhle složce; skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+- `op_scan.py`: narovnání pásu prstence a rovný výřez přímo ze skenu f57v.
+- `op_wheel.py`, `op_wheel_run.txt`: čtvrtý prstenec, jak je nakreslen, o čtyři místa a se zobáčkem pod zobáčkem; co stojí pod čím.
+- `op_set.py`, `op_set_run.txt`: kandidáti znovu na T1 až T3, rozdané značky, K4 s rozdaným čtvrtým prstencem, kostra na dalších místech, příklady a počty na ukázce.
+- `op_second_place.py`, `op_second_place_run.txt`: hledání druhého místa, kde list nese slova prstence za sebou.
+- `op_pairs_position.py`, `op_pairs_position_run.txt`: dvojice značek a dvojice znaků listu v poloze o čtyři místa proti rozdanému prstenci.
+- `op_hand1_look.py`, `op_hand1_look_run.txt`: konce slov a nejdelší řada na čtyřech stránkách ruky 1.
+- `op_t3_cuts.py`, `op_t3_picture.py`, `obr_t3_oponent.jpg`: T3 z vlastních výřezů; jednotlivé výřezy `t3_kolo_*.jpg`, `t3_list_*.jpg`, `t3_prstenec3_zacatek.jpg`, `rada_devate_misto.jpg`.
+- `op_turned_picture.py`, `otoceni_zacatek_l_o_v.jpg`, `otoceni_o_pod_y_a_y_pod_o.jpg`, `otoceni_y_pod_p.jpg`, `otoceni_y_pod_l.jpg`: řada a čtvrtý prstenec ve třech polohách, ze skenu.

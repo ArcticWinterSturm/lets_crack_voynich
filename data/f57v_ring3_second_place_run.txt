@@ -1,0 +1,65 @@
+the second place: ring 3 turned by +63.5 degrees, its 172 under the last 172 of the row
+
+== as drawn: under the signs of the row the book does not write ==
+  quarter 1  v     ring 1: soeos        ring 3: ofchey
+  quarter 1  x     ring 1: vs           ring 3: ofchey
+  quarter 1  169v  ring 1: d            ring 3: o
+  quarter 1  170   ring 1: sos          ring 3: okeeod
+  quarter 1  171   ring 1: okey         ring 3: l
+  quarter 1  c     ring 1: -            ring 3: lkeeol
+  quarter 1  172   ring 1: o            ring 3: lkeeol
+  quarter 2  v     ring 1: ofol         ring 3: -
+  quarter 2  x     ring 1: sar          ring 3: yf
+  quarter 2  169v  ring 1: yty          ring 3: -
+  quarter 2  170   ring 1: daiir        ring 3: chedaiin
+  quarter 2  171   ring 1: otey         ring 3: chedaiin
+  quarter 2  c     ring 1: dshdy        ring 3: k
+  quarter 2  172   ring 1: -            ring 3: eeety
+  quarter 3  v     ring 1: pchchy       ring 3: deeodal
+  quarter 3  x     ring 1: a            ring 3: deeodal
+  quarter 3  169v  ring 1: dal          ring 3: -
+  quarter 3  170   ring 1: v            ring 3: tchor
+  quarter 3  171   ring 1: r            ring 3: sh
+  quarter 3  c     ring 1: -            ring 3: kedar
+  quarter 3  172   ring 1: daram        ring 3: kedar
+  quarter 4  v     ring 1: okal         ring 3: 172
+  quarter 4  x     ring 1: -            ring 3: -
+  quarter 4  169v  ring 1: shkeal       ring 3: aiin
+  quarter 4  170   ring 1: dydas        ring 3: -
+  quarter 4  171   ring 1: o k          ring 3: daro
+  quarter 4  c     ring 1: sher         ring 3: v
+  quarter 4  172   ring 1: saiin        ring 3: -
+
+== the second place: under the signs of the row the book does not write ==
+  quarter 1  v     ring 1: soeos        ring 3: -
+  quarter 1  x     ring 1: vs           ring 3: otal
+  quarter 1  169v  ring 1: d            ring 3: v
+  quarter 1  170   ring 1: sos          ring 3: daiin
+  quarter 1  171   ring 1: okey         ring 3: otey
+  quarter 1  c     ring 1: -            ring 3: ofchey
+  quarter 1  172   ring 1: o            ring 3: ofchey
+  quarter 2  v     ring 1: ofol         ring 3: d
+  quarter 2  x     ring 1: sar          ring 3: -
+  quarter 2  169v  ring 1: yty          ring 3: o
+  quarter 2  170   ring 1: daiir        ring 3: lkeeol
+  quarter 2  171   ring 1: otey         ring 3: dkedar
+  quarter 2  c     ring 1: dshdy        ring 3: dkedar
+  quarter 2  172   ring 1: -            ring 3: yf
+  quarter 3  v     ring 1: pchchy       ring 3: s
+  quarter 3  x     ring 1: a            ring 3: y
+  quarter 3  169v  ring 1: dal          ring 3: chedaiin
+  quarter 3  170   ring 1: v            ring 3: eeety
+  quarter 3  171   ring 1: r            ring 3: eeety
+  quarter 3  c     ring 1: -            ring 3: x
+  quarter 3  172   ring 1: daram        ring 3: -
+  quarter 4  v     ring 1: okal         ring 3: -
+  quarter 4  x     ring 1: -            ring 3: vo
+  quarter 4  169v  ring 1: shkeal       ring 3: -
+  quarter 4  170   ring 1: dydas        ring 3: kedar
+  quarter 4  171   ring 1: o k          ring 3: -
+  quarter 4  c     ring 1: sher         ring 3: -
+  quarter 4  172   ring 1: saiin        ring 3: 172
+
+== words of the family of okey under a 171 of the row, ring 3 turned by 0.5 degrees at a time ==
+  as drawn 0, the second place 3: otey dkedar eeety
+  turns with 3 or more: 37 of 720; with one: 236; with none: 325

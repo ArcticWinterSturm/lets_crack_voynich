@@ -1,0 +1,126 @@
+# Oponentura směru „geometrie a kresba“ (druhé kolo)
+
+9. 10. 2026. Kandidáti K6, K7, K8, K9 (druhý běh) a K1, K4 (první běh) z `../poznamky.md`. Polohy slov a znaků listu, čáru hřbetu na obou skenech, tahy čáry začátku i ruce postav jsem si odečetla sama z vlastních výřezů a všechno přepočítala vlastními skripty (`o01` až `o24` v téhle složce); výpisy hledající jsem neopisovala. Do repozitáře ani do její složky jsem nezapsala nic.
+
+**Jedna věta:** jako postup použití nepřežil žádný ze šesti, protože žádný nic nedešifruje (čtenář nedostane písmeno ani slovo čistého textu, jen jiné slovo téhož sloupce, předěl odstavce nebo popis kresby); K6 stojí na složení archu, které se z fotek svázané knihy nedá určit s potřebnou přesností, a jeho čtyři dvojice jsou nejlepší ze 43 možných přeložení sloupce, jaké má každý osmý sloupec s náhodným pořadím slov; jako věci k vidění, které přeházené kolo obvykle nedá, zbyly dvě: odstavce listu leží pod položkami třetího prstence (K7, kroky 1 až 3) a první prstenec je nahoře a dole táž šablona souměrná kolem 169 (K8).
+
+## Podklad, na kterém stojí K6, K7 a K9: jak leží list proti kolu
+
+Je to vidět na `p03_wheel_gutter_*.jpg`, `p02_leaf_strip_*.jpg`, `p06_*.jpg` a `o05_trace.py`.
+
+- **Polohy 15 slov a 34 znaků odečetla hledající dobře** (moje a její se liší nejvýš o 15 bodů; jen `fary` má těla písmen o 13 bodů níž, než píše).
+- **Hřbet na skenu kola neleží na 2 930, ale na 2 900 až 2 925** (ve výšce kola končí povrch stránky na 2 900 a do 2 925 jde pruh vazby; 2 930 platí jen nahoře u hrany listu). Na výsledek to samo vliv nemá.
+- **Kružnice kola jsou na fotce kružnice** (čtyři vnitřní do 4 bodů kolem dokola, až po poloměr 975), takže strana kola u hřbetu zkrácená není. Vnější kružnice je zmáčknutá na obou stranách stejně (1 160 až 1 165 vpravo i vlevo, 1 185 nahoře a dole) a u hřbetu se dotýká okraje stránky.
+- **Slova sloupce začínají přímo v ohybu** (`rary` a `sals` 3 až 13 bodů od hrany stránky) a vnější kružnice kola se ohybu dotýká z druhé strany. Kolik pergamenu je v ohybu schováno, z fotek svázané knihy nejde zjistit; každý milimetr (16 bodů) posune horní nitě o 0,3 až 0,4 stupně k ose.
+- **Výška listu podél hřbetu vychází na skenech různě:** 3 508 bodů u kola (hrany na 97 a 3 605), 3 467 u listu (98 a 3 565). Srovnání podle horní hrany tedy nechává dole nejistotu 20 až 40 bodů.
+- Drží: slova sloupce sahají 1 099 bodů nad střed kola a 1 088 pod něj, znaky 1 087 a 1 121; nitě přejedou 49° až 130°, tedy vnitřek druhé čtvrtiny. Kolo i blok textu ale prostě vyplňují stejný rám stránky (kolo zhruba 275 až 2 640, text 330 až 2 600); k tomu nit není potřeba.
+
+## K6. Přelož čtvrtinu přes osu: nepřežil
+
+Obrázek: `obr_k6_nite_na_rade.jpg`. Výpisy: `o10_run.txt`, `o18_run.txt`.
+
+1. **Příklad jsem zopakovala a při srovnání „jak je vidět na fotkách“ sedí:** `dary` 62,1° leží na `r`, `doly` 111,4° a `saiin` 115,4° na 171, `ykaly` 104,4° na 170. Dvojčata na zrcadlových místech 4 dvojice ze 6, stejně jako u ní.
+2. **Všech 15 slov:** nesedí `sals` a `qolsa`, `saly` a `qotesy`, `fary` je bez protějšku, `saiin` navíc. To přiznala.
+3. **Přeházení:** slova rozdaná znovu mezi patnáct míst sloupce dají obvykle 0 nebo 1 dvojici (čtyři a víc 15krát z 2 000). To ale neměří kolo, měří pořadí slov ve sloupci. Když sloupec přeložím bez kola všemi 43 způsoby (střed mezi sedmým a devátým slovem, od některého slova o půl slova jinde), nejlepší přeložení skutečného sloupce dá taky 4 a je to přesně to, které vybrala nit; náhodně seřazený sloupec má přeložení se čtyřmi a více dvojicemi 241krát z 2 000, tedy každý osmý. Zrcadlo samé geometrie (nitě souměrné kolem vodorovné osy kola) dá 2 dvojice ze 7, rovnoměrná řada sedmnácti míst taky 2.
+4. **Stojí na poloze, a to na hraně.** Tři horní slova leží mezi dvěma znaky: `rary` 0,6° za `o` a 1,8° před `l`, `ykeol` 1,2° za `v` a 2,2° před `x`, `dary` na samém konci `r`; uprostřed `salf` pět setin stupně za začátkem `f` a `qotesy` 0,7° za `t` a 1,0° před dvanáctým znakem. Měřeno od hrany stránky kola k hraně stránky listu (`o22_run.txt`): čtyři dvojice drží, dokud je v ohybu schováno nejvýš 40 bodů pergamenu (2,5 mm); od 50 bodů jsou 2. S listem o 10 bodů níž drží jen do 20 bodů, o 20 bodů níž jsou nejvýš 3 a s rostoucím ohybem 1. S nití vedenou na konec slova místo na střed jsou 2 (to má i ona v `s3_run.txt`).
+5. **Zčásti známá věc:** „slovo proti znaku na paprsku“ už nevyšlo a tady nevychází zas (znak řady na niti je mezi znaky vedle slova u 3 slov z 15). Nové je jen zrcadlo.
+6. **K dešifrování se použít nedá.** Pět kroků prstem udělat jde (na rozloženém archu), ale čtenář na konci dostane jiné slovo téhož sloupce. Kdy se které píše a co znamená, postup neříká.
+7. **Chyby:** viz konec. Hlavní: osa K6 (deváté místo) a osa K8 (mezera mezi devátým a desátým) nejsou táž osa; s osou K8 dá K6 jednu dvojici z pěti. „Druhá nezávislá věc“ (T4: `k` a `t`, `d` a `y` jsou protějšky) stála už v zadání a je to vlastnost řady: vysoké znaky stojí na 7., 9. a 11. místě. Z volných dvojic textu tím vyjde jedna ze tří (`k`/`t`; `p`/`f` jsou půlky kola, `ch`/`sh` na kole nejsou), ze znaků navíc před řádkem dva ze tří (`s` v řadě není).
+
+**Co zbylo:** sloupec slov má čtyři podobné dvojice rozložené zrcadlově kolem svého středu, dvě kolem osmého slova (`rary` a `raral`, `qor` a `qokal`) a dvě o půl slova výš (`dary` a `doly`, `ykeol` a `ykaly`); slovo navíc je `saiin`. Střed sloupce (`fary`) leží 9 bodů od vodorovné osy kola. Jediná věc na niti, která drží i při posunutém archu (jakákoli šířka ohybu, list o 20 bodů výš i níž): oba znaky `f f` sloupce (15. a 16.) leží na niti přes `f` řady a `y` pod nimi (17.) na niti přes 169; slovo `salf` stojí vedle nich. V ostatních čtvrtinách řady otočených k listu vyjdou tytéž 4 dvojice ve dvou ze tří (první a čtvrtá ano, třetí 1 až 3), takže to není vlastnost druhé čtvrtiny, ale toho, že 171 je všude nejširší znak a vejdou se na něj dvě slova.
+
+## K7. Nit na řádek, položka třetího prstence platí pro odstavec: nepřežil jako postup, rozvržení jsem neshodila
+
+Obrázek: `obr_k7_odstavce_na_prstenci.jpg`. Výpisy: `o11_run.txt`, `o20_run.txt`.
+
+1. **Příklad sedí:** nit řádku 15 (83,4°) kříží `ddal`, `f` řady, `aros` a 171 čtvrtého prstence. Pět předělů z pěti se kryje s mezerou třetího prstence i v mém odečtu.
+2. **Všechny předěly:** kryjí se o 0,26°, 0,65°, 1,50°, 1,87° a 1,44°. První dva drží na čtvrt a půl stupni, tedy na tom, kterým bodem vysokého znaku `f` u osmého řádku nit vedu. „Kryje se“ je nejměkčí možné čtení (úsek mezi dvěma nitěmi se mezery aspoň dotkne). Přísněji (`o23_run.txt`): střed předělu leží v mezeře u 2 z 5, poslední nit starého odstavce u 3 z 5, první nit nového u 2 z 5. Odstavce položky přesahují: druhý a čtvrtý na obě strany, třetí dozadu.
+   Podle jejího kroku 2 („dokud nit leží na položce, trvá odstavec“): na položce svého odstavce leží nití 24 řádků z 34 (`dkedar` 7 ze 7, `yf` 4 ze 6, `aros` 3 ze 4, `s` 1 z 1, `y` 1 ze 3, `chedaiin` 8 ze 13).
+3. **Přeházení:** třetí prstenec pootočený po půl stupni dá obvykle 2 až 3 předěly z 5 (pět z pěti 24krát ze 720, čtyři a víc 152krát); položky a mezery prstence v novém pořadí stejně (pět z pěti 24krát z 500). Z druhé strany: pět předělů rozdaných znovu mezi 33 míst mezi řádky dá obvykle 2 (pět z pěti 12krát z 2 000, čtyři a víc 167krát). Ostatní prstence, jak stojí: první 4 z 5, čtvrtý 3 z 5, řada sama 5 z 5 (má patnáct mezer). V jejím vlastním výpisu `s6_run.txt` dá pět z pěti i první prstenec, když se nit vede na sloupec slov; zkoušela tři prstence krát tři místa na listu a pět z pěti je ve dvou okénkách z devíti.
+   Řádky na položce svého odstavce (`o23_run.txt`, `o24_run.txt`): skutečný třetí prstenec 24 z 34, pootočený obvykle 18 (stejně nebo víc 9krát ze 720), předěly rozdané znovu obvykle 19 (26krát z 2 000); první prstenec 11 a čtvrtý 14, oba pod tím, co dají pootočené. Protože zkoušela tři prstence, patří k tomu i tahle cena: nejlepší ze tří prstenců pootočených naráz dá 24 a víc 75krát ze 720, tedy jednou z deseti, a s předěly rozdanými znovu 67krát z 2 000.
+4. **Stojí na poloze jen pátý předěl:** při srovnání podle horní hrany drží pět z pěti až do 90 bodů pergamenu v ohybu; s listem o 20 bodů níž, nebo o 10 až 30 bodů výš při úzkém ohybu, jsou to 4 (`o22_run.txt`). Čtyři z pěti dá každé páté pootočení prstence. Počet řádků na položce svého odstavce se složením archu skoro nehýbe (22 až 25 z 34); teprve s listem o 30 bodů níž je to 21 až 22 a pootočený prstenec dá totéž jednou ze sedmi až dvaceti.
+5. **Je to ústup od věci, která nevyšla:** „řádek nese položku své nitě“ (6 z 32, s posunutými nitěmi 0 až 7) zkusila sama; tohle je totéž o patro výš, na pěti položkách.
+6. **Dešifrovat se tím nedá** a kroky 4 a 5 neplatí:
+   - *Odstavec psaný tvarem své položky.* Podle pevných pravidel (slovo nese celou položku; kteroukoli dvojici sousedních znaků položky; první dvojici; vnitřní dvojice) má vlastní odstavec nejvyšší podíl u 0, 2, 1 a 1 položky ze 6; s položkami rozdanými odstavcům jinak vyjde obvykle 0 nebo 1, dvě a víc ve čtvrtině případů. Její tři vzory byly vybrané po pohledu a vzor pro `yf` je počítaný obráceně: „vysoký znak a hned `y`“ má druhý odstavec 10 z 57, ale `yf` je `y` a potom vysoký znak, a to má nejvíc první odstavec (5 z 58 proti 2 z 57).
+   - *`f` u osy, jinak `p`.* Podle pravidla, jak je napsané (nit u `f` a 169 řady), stojí na takovém řádku 1 slovo s `f` z 9 (`fchdar`). „10 řádků z 10“ vzniklo tak, že řádky 14 a 18 se počítají jen za `f`, ačkoli oba začínají slovem s `p` (`pchof`, `psheody`), a pásmo se natáhlo přes pět míst řady (od `m` po začátek 170). Poctivě: `f` v tom pásmu 8 slov z 9, `p` mimo ně 12 ze 14, s pásmem vybraným až po pohledu.
+7. **Chyby:** viz konec.
+
+**Co zbylo:** rozvržení samo jsem neshodila. Odstavce listu a položky třetího prstence čtvrtiny obrácené k listu jsou dvě řady úseků podobných délek v tomtéž pořadí (dlouhý, dlouhý, střední, krátký, krátký, dlouhý): předěly u mezer 4 až 5 z 5 proti obvykle 2 až 3, řádky na položce svého odstavce 24 z 34 proti obvykle 18 až 19, a první ani čtvrtý prstenec to nedělají. Je to jeden list a jeden prstenec ze tří zkoušených (přeházené kolo dá stejně dobrou shodu na nejlepším ze tří prstenců jednou z deseti až třiceti), takže to není pravidlo, ale je to věc k vidění na obrázku. Obsah k tomu nepřidal nic pevného: první odstavec leží celý pod `dkedar` a je to odstavec slov na `-kedy` a `-keody`, třetí leží pod `aros` a je to odstavec slov na `-or` a `-ar`; to jsou dvě jednotlivá místa.
+
+## K8. První prstenec je zrcadlová věta kolem osy: nepřežil jako postup, kresba je skutečná
+
+Výpisy: `o12_run.txt`, `o19_run.txt`. Výřez: `p13_palindromes.jpg`.
+
+1. **Příklad sedí:** kolem mezery mezi devátým a desátým znakem řady stojí proti sobě v první čtvrtině pět dvojic téhož druhu (`o` a `d`, `okees` a `soefchees`, `ar` a `l`, `vs` a `g`, `soeos` a `sos`) a ve třetí čtyři s `dal` uprostřed; vzdálenosti se liší nejvýš o 3,7°.
+2. **Všechny čtvrtiny:** hloubka zrcadla 5, 1, 4, 0. Ve druhé a čtvrté čtvrtině kolem osy nic.
+3. **Přeházení:** položky čtvrtiny v novém pořadí se stejnými mezerami dají obvykle hloubku 0 (pět a víc 8krát z 1 000 u první čtvrtiny, čtyři a víc 21krát u třetí). Když ale prstenec nechám a osu posouvám dokola, má hloubku 4 a víc 36 poloh ze 720 na deseti místech: první prstenec střídá slova a skupiny značek, takže je místně souměrný kolem pěti z jedenácti skupin značek a na pěti dalších místech. Dvě z těch deseti míst jsou osy horní a dolní čtvrtiny.
+4. **Čtení jsem ověřila na výřezu:** `soeos` (druhý a čtvrtý znak jsou stejné, ať je to `o` nebo `a`), `sos`, `yty`.
+5. **Z větší části známá věc jinak řečená.** První a třetí čtvrtina prvního prstence jsou jedna šablona napsaná dvakrát: položky stojí na týchž místech řady na půl místa přesně až po jedenácté místo (`soeos` a `pchchy` 4,5 a 4,4; `vs ar` a `a r` 5,8 a 6,8 proti 5,8 a 6,6; `okees` a `opaiin` 8,4 a 8,1; `o d` a `dal` 9,3 až 9,7 proti 9,6; `soefchees` a `karody` 10,9 a 11,3). Sloupec „nad `x` a `k`“ a sloupec nad 171 má už směr čtvrtiny. „Dvě čtvrtiny ze čtyř“ jsou tedy jedna věc, ne dvě: šablona je souměrná kolem 169.
+6. **Postup použití to není.** „Slova proti sobě jsou jedno slovo ve dvou podobách“ pevné pravidlo nepotvrdí: podle pravidla dvojčat z K6 je to 1 dvojice ze 6 (`soeos` a `sos`); stejný poslední znak mají 4 ze 6, ale to dělají čtyři slova na `-s` vedle sebe nahoře (známé ze stránky značek). Krok 4 (u jednoruké postavy střed o dvě místa vedle) je volný parametr: ve druhé čtvrtině leží hlubší střed dvě místa za osou, ne před ní.
+7. **Chyby:** „slova čtená stejně z obou konců 3 ze 3 na místech zrcadla“ míchá dvě měřítka: `yty` stojí 4° od osy druhé čtvrtiny, ale zrcadlo té čtvrtiny klade ona sama o 14° jinam.
+
+**Co zbylo:** nahoře na kole stojí kolem osy listu `soeos okees o | d soefchees sos`: čtyři slova na `-s`, vnější dvě se čtou stejně z obou konců, vnitřní dvě končí na `-ees`, a střed je mezera `f` | 169 řady. Dole je táž stavba bez podobnosti slov. Dvojice značek prvního prstence stojí před osou nahoře i dole pod `x k` řady, za osou nahoře pod dvanáctým místem a dole o místo dál (pod 170 a 171).
+
+## K9. Slovo sloupce stojí u svého kusu kola: nepřežil (jedno místo)
+
+Výpis: `o17_run.txt`.
+
+- **Příklad sedí a drží i s nití o stupeň vedle:** na niti slova `qotesy` leží samostatné `s` prvního prstence, `y` třetího a `o` čtvrtého, `t` řady končí 0,7° před ní; všechny jsou ve slově (3 ze 3, o stupeň vedle 3 ze 3 a 3 ze 4).
+- **Ostatních 14 slov:** nejvýš 1 znak. Slova rozdaná znovu: některé slovo má všechny tři a víc znaků své nitě 133krát z 2 000.
+- **Stejná výška přes hřbet:** společný kus dvou a více znaků s položkou prvního prstence 5 slov z 15, rozdaná znovu obvykle 2 (pět a víc 71krát z 2 000); které to jsou, se mění s poloměrem, na kterém se první prstenec bere.
+- Je to „číst slovo na paprsku“ ze seznamu věcí, které už nevyšly.
+
+**Co zbylo:** jedno místo, `qotesy`.
+
+## K1. Pravítko na čáru začátku: nepřežil
+
+Obrázek: `obr_k1_primky.jpg`. Výřezy: `p14_start_line_*.jpg`, `p15_stroke_*.jpg`. Výpis: `o17_run.txt`.
+
+- **Tři tahy leží zhruba v řadě, ale každý míří jinam.** Tah řady je podle jejích vlastních čísel přesně paprsek (304,05° na obou koncích) a míří do středu kola; tah prvního prstence dá vzdálený konec v řadě na 139°, tah třetího na 144°, všech šest konců na 147° (`d`). Z mého odečtu konců vyjde 149° (mezera mezi `d` a `r`; ve třetím prstenci mezera za `x`). Šest konců leží od společné přímky až 20 bodů. „Leží na `d` řady a na `x` třetího prstence“ tedy stojí na odečtu dvou konců tahu.
+- **`f` a `p` 13 ze 13 nedělá přímka:** všech 9 položek s `f` a 4 s `p` rozdělí každá čára od začátku, jejíž druhý konec padne mezi 85° a 152°, i obyčejná hranice čtvrtin na 134°. Je to známá věc (půlka s `f` a půlka s `p`, čtvrtý prstenec napůl znaky a napůl slova), jen s třemi znaky `s d y` připsanými k půlce znaků.
+- **T1:** jedno slovo z 15 (`saiin`), a to proto, že znaky `o 172 l` jsou konec a začátek řady. T3 je známá věc (třetí prstenec začíná u čáry).
+- Postup neříká, co se se znakem dělá. To přiznala.
+
+**Co zbylo:** `saiin` (poslední slovo prvního prstence, hned u čáry) má ve sloupci znaky `o 172 l`, tedy šev řady přes čáru začátku.
+
+## K4. Postavy podávají po směru hodin: nepřežil
+
+Výřezy: `p16_centre_*.jpg`.
+
+- **Ruce odečetla dobře** (moje polohy se liší nejvýš o 4°): čtyři ze šesti do 5° od hranice čtvrtin, dvě jednoruké 13° a 15°.
+- **Je to popis kresby, který stál už v zadání** (hlavy na osách, ruce u hranic, dvě postavy dvouruké). Postavy vyplňují svou čtvrtinu, takže rozpažené ruce u hranic skončí samy.
+- „Totéž gesto“ jsou 2 postavy ze 2; „konec `y` a začátek `o`“ je šev, který mají všechny čtyři oblouky (všechny začínají `o`).
+- Co se má udělat s textem, postup neříká.
+
+**Co zbylo:** oblouky středu jdou po směru hodin dovnitř (462, 450, 390, 245 bodů od středu) a horní postava drží levou rukou konec posledního a pravou začátek prvního.
+
+## Chyby
+
+1. **K7, `f` a `p`:** řádky 14 a 18 mají `f` i `p` (`pchof`, `psheody`); „10 řádků z 10“ neplatí. Podle pravidla z kroku 5 sedí 1 slovo s `f` z 9.
+2. **K7, vzor pro `yf`:** počítá se „vysoký znak a hned `y`“, položka je `y` a pak vysoký znak; v tom pořadí vede první odstavec, ne druhý.
+3. **K6 a K8 mají různé osy** (deváté místo proti mezeře mezi devátým a desátým), v jedné větě shrnutí vystupují jako totéž zrcadlo. S osou K8 dá K6 jednu dvojici z pěti.
+4. **`sheet.py`:** `SPINE_WHEEL = 2930` platí u horní hrany listu; ve výšce kola je hřbet na 2 900 až 2 925.
+5. **„Oba skeny mají stejné měřítko“:** podél hřbetu je list na jednom skenu vysoký 3 508 a na druhém 3 467 bodů.
+6. **K6, „13 slov z 15 má nit v inkoustu znaku nebo do 0,4°“:** inkoust se čtyřmi desetinami stupně kolem pokrývá 77 % čtvrtiny, náhodou vyjde 11 až 12 slov z 15.
+7. **K6, T5:** „hlavy skupin f49v 3 ze 3“ počítá jen tři dlouhé skupiny; skupin je šest a začínají `f`, `k`, `p`, 164, `p`, `d`.
+8. **K8:** „3 ze 3 na místech zrcadla“ (viz K8 bod 7); střed souměrnosti druhé čtvrtiny „dvě místa před osou“ není jediný, hlubší leží dvě místa za ní.
+9. **K1:** „tři tahy na jedné přímce“ platí pro polohu, ne pro směr; tah řady je paprsek do středu.
+
+## Co z toho zůstává jako materiál
+
+- Sloupec slov i blok textu listu stojí výškou na středu kola a `fary`, osmé slovo z patnácti, leží na jeho vodorovné ose.
+- Znaky `f f` sloupce leží na niti přes `f` řady a slovo `salf` stojí u nich; drží i při posunutém archu. Z 34 znaků je znakem řady na své niti jen tohle a jedno `x`.
+- Sloupec slov je kolem středu zrcadlový ve čtyřech dvojicích, ale o půl slova křivě; na jednu osu ho srovná až řada, a jen při jednom složení archu.
+- Předěly odstavců listu leží u mezer třetího prstence čtvrtiny obrácené k listu (4 až 5 z 5) a 24 řádků z 34 leží nití na položce svého odstavce; odstavec pod `dkedar` je odstavec slov s `k`, `e`, `d`, odstavec pod `aros` je odstavec slov na `-or` a `-ar`.
+- První prstenec nahoře: `soeos okees o | d soefchees sos` kolem mezery `f` | 169. První a třetí čtvrtina prvního prstence jsou jedna šablona na týchž místech řady.
+- Paprsek `aralarar` protažený na list padne 0,3° od niti čtvrtého znaku sloupce (`sh`) a cestou jde přes značku `sh` prvního prstence.
+- Co by rozhodlo K6 a K7: změřit na rozloženém archu (nebo na snímku rozevřené dvojstrany se složkou rozebranou), kolik pergamenu leží mezi vnější kružnicí kola a prvními písmeny sloupce. Do 2,5 mm K6 drží, nad to ne.
+
+## Soubory
+
+Složka `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/geometrie/oponent/`. Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>` a `--with numpy`.
+
+- Obrázky: `obr_k6_nite_na_rade.jpg`, `obr_k7_odstavce_na_prstenci.jpg`, `obr_k1_primky.jpg`.
+- Výřezy: `p02_leaf_strip_1.jpg` až `5` (levý pruh listu s mřížkou), `p03_wheel_gutter_1.jpg` až `4` (hřbet u kola), `p06_*.jpg` (rohy obou skenů u hřbetu), `p04_unrolled_a.jpg` (kolo rozvinuté podle úhlu a poloměru), `p13_palindromes.jpg`, `p14_start_line_*.jpg`, `p15_stroke_*.jpg`, `p16_centre_*.jpg`.
+- Sdílené: `arch.py` (moje polohy slov a znaků, nit, místo řady), `upright.py` (vzpřímený výřez z kola).
+- Skripty a výpisy: `o01_dump.py` (`o01_run.txt`, celé kolo s úhly), `o04_circles.py` a `o05_trace.py` (kružnice kola), `o07_leaf_text.py` (`o07_run.txt`, přepis listu), `o10_k6.py` (`o10_run.txt`), `o11_k7.py` (`o11_run.txt`), `o12_k8.py` (`o12_run.txt`), `o17_k9_k1.py` (`o17_run.txt`), `o18_fig_k6.py` (`o18_run.txt`, obrázek a přeložení sloupce), `o19_rest.py` (`o19_run.txt`, šablona prvního prstence, paprsky středu na list, obrázek ke K1), `o20_k7_breaks.py` (`o20_run.txt`), `o21_fig_k7.py`, `o22_limits.py` (`o22_run.txt`, meze K6 a K7 od hrany k hraně stránek), `o23_k7_lines.py` (`o23_run.txt`, řádky na položce svého odstavce), `o24_k7_robust.py` (`o24_run.txt`, totéž při jiném složení archu a s nejlepším ze tří prstenců).

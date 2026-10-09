@@ -1,0 +1,16 @@
+prstenec3: lines on the item of their paragraph: 24 of 34   (dkedar:7/7  yf:4/6  aros:3/4  s:1/1  y:1/3  chedaiin:8/13)
+   ring turned: mean 17.9, as many or more in 9 of 720
+   breaks dealt anew: mean 19.2, as many or more in 26 of 2000
+prstenec1: lines on the item of their paragraph: 10 of 34   (rkedam:1/7  ofol:2/6  ddal:2/4  yty:1/1  y:1/3  daiir:3/13)
+   ring turned: mean 14.5, as many or more in 719 of 720
+   breaks dealt anew: mean 11.5, as many or more in 1835 of 2000
+prstenec4: lines on the item of their paragraph: 14 of 34   (x:3/7  r:2/6  171:2/4  ar:1/1  o:2/3  t:4/13)
+   ring turned: mean 15.9, as many or more in 452 of 720
+   breaks dealt anew: mean 12.6, as many or more in 564 of 2000
+
+stricter readings of 'the break falls into a gap of ring 3':
+   the span between the two threads touches a gap: 5 of 5
+   the middle of the break lies in a gap: 2 of 5
+   the last thread of the old paragraph lies in a gap: 3 of 5
+   the first thread of the new paragraph lies in a gap: 2 of 5
+   neither of the two threads lies in a gap (the break jumps from item to item): 0 of 5

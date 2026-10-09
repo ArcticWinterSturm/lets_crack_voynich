@@ -1,0 +1,92 @@
+## 1 and 2. fits on the set; marks and signs dealt again among the words
+  unwrapping                     T3     T2 all (shuffled usual, as good or better)   T1 all (shuffled usual, as good or better)
+  K1 skeleton                    3 of 3   2 of 20 (usually 1 or 2, 91 of 200)                  1 of 15 (usually 0 or 1, 105 of 200)
+  K1 skeleton, k=t sh=ch         3 of 3   3 of 20 (usually 1 or 2, 37 of 200)                  1 of 15 (usually 0 or 1, 101 of 200)
+  K2 end                         1 of 3   0 of 20 (usually 0, 200 of 200)                  1 of 15 (usually 0 or 1, 13 of 200)
+  K2 end, dy as y                3 of 3   0 of 20 (usually 0, 200 of 200)                  1 of 15 (usually 0 or 1, 11 of 200)
+  K3 frame                       1 of 3   1 of 20 (usually 0 or 1, 79 of 200)                  1 of 15 (usually 0 or 1, 47 of 200)
+  K3 frame, dy as y              3 of 3   1 of 20 (usually 0 or 1, 80 of 200)                  1 of 15 (usually 0 or 1, 48 of 200)
+  K5 end and count of e          1 of 3   0 of 20 (usually 0, 200 of 200)                  1 of 15 (usually 0 or 1, 12 of 200)
+  K5 the same, dy as y           2 of 3   0 of 20 (usually 0, 200 of 200)                  1 of 15 (usually 0 or 1, 11 of 200)
+  K6 tall sign and end           1 of 3   0 of 20 (usually 0 or 1, 200 of 200)                  1 of 15 (usually 0 or 1, 24 of 200)
+  K6 the same, dy as y, p as f   3 of 3   0 of 20 (usually 0 or 1, 200 of 200)                  1 of 15 (usually 0 or 1, 33 of 200)
+
+  which items fit
+  K1 skeleton    T2: (o d) okeeod; (l o) lkeeol   T1: salf: f f
+  K2 end         T2: none   T1: salf: f f
+  K3 frame       T2: (o d) okeeod   T1: salf: f f
+
+## 3. K4 (frame through the disk four places on, quarter from the count of e) on T3
+  real ring 4: 2 of 3    daiin 170·t | daiin 170·t   otey y·l | oteedy ∅·o   ofchey y·l | opchedy y·l
+  ring 4 with its items dealt again among their places, 200 times: {2: 197, 3: 3} (of 3 -> how many shuffles)
+  every copy in the quarter instead of the first: otey (quarter 2) y · l, oteedy (quarter 3) ∅ · o/f, ofchey (quarter 2) y · l, opchedy (quarter 2) y · l
+
+## 4. the skeleton on other places said to write the same thing
+  leaf line 25 against the start of ring 3 (trial 13)
+    K1 skeleton              1 of 3   daiin d·a·ii·n | daiin d·a·ii·n   otey o·t·y | otchedy o·t·ch·y   ofchey o·f·ch·y | tolchedy t·o·l·ch·y
+  leaf line 25 against the start of ring 3 (trial 13)
+    K1 skeleton, k=t sh=ch   1 of 3   daiin d·a·i·n | daiin d·a·i·n   otey o·k·y | otchedy o·k·ch·y   ofchey o·f·ch·y | tolchedy k·o·l·ch·y
+  leaf line 9 against ring 1, end of quarter 2 (trial 13)
+    K1 skeleton              0 of 3   daiir d·a·ii·r | dar d·a·r   otey o·t·y | okeey o·k·y   dshdy d·sh·d·y | shdy sh·d·y
+  leaf line 9 against ring 1, end of quarter 2 (trial 13)
+    K1 skeleton, k=t sh=ch   1 of 3   daiir d·a·i·r | dar d·a·r   otey o·k·y | okeey o·k·y   dshdy d·ch·d·y | shdy ch·d·y
+  ring 1 above 171, quarter against quarter (trial 11)
+    K1 skeleton              1 of 3   okey o·k·y | otey o·t·y   okey o·k·y | okeey o·k·y   otey o·t·y | okeey o·k·y
+  ring 1 above 171, quarter against quarter (trial 11)
+    K1 skeleton, k=t sh=ch   3 of 3   okey o·k·y | otey o·k·y   okey o·k·y | okeey o·k·y   otey o·k·y | okeey o·k·y
+  ring 3 start read ofeeey as the transcription's second reading
+    K1 skeleton              2 of 3   daiin d·a·ii·n | daiin d·a·ii·n   otey o·t·y | oteedy o·t·y   ofeeey o·f·y | opchedy o·f·ch·y
+  ring 3 start read ofeeey as the transcription's second reading
+    K1 skeleton, k=t sh=ch   2 of 3   daiin d·a·i·n | daiin d·a·i·n   otey o·k·y | oteedy o·k·y   ofeeey o·f·y | opchedy o·f·ch·y
+
+## 5. the lines the notes show, unwrapped again
+  f66r.51  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+      K2 end                   r  y  dar  l  dy  dy  l  dy  d
+      K3 frame                 s·r  sh·y  q·dar  o·l  o·dy  q·dy  q·l  o·dy  q·d
+      K6 tall sign and end     r  k·y  k·dar  k·l  k·dy  k·dy  k·l  k·dy  k·d
+      K5 end and count of e    r0  y2  dar2  l0  dy1  dy2  l0  dy1  d0
+      K1 skeleton              s·a·i·r  sh·k·y  q·o·k·d·a·r  o·k·a·l  o·k·y  q·o·k·y  q·o·k·a·l  o·k·y  q·o·k·sh·d
+  f66r.54  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      K2 end                   dy  dy  dy  ar  y  dy  dy  y
+      K3 frame                 q·dy  q·dy  q·dy  q·ar  sh·y  q·dy  o·dy  k·y
+      K6 tall sign and end     k·dy  k·dy  k·dy  k·ar  k·y  k·dy  k·dy  k·y
+      K5 end and count of e    dy2  dy1  dy1  ar0  y1  dy2  dy1  y0
+      K1 skeleton              q·o·k·o·d·y  q·o·k·o·d·y  q·o·k·o·d·y  q·o·k·a·r  sh·k·y  q·o·k·o·d·y  o·k·y  k·o·d·a·r·y
+  f78r.4  qokeedy qokedy shedy tchedy otar olkedy dam
+      K2 end                   dy  dy  dy  dy  ar  dy  m
+      K3 frame                 q·dy  q·dy  sh·dy  t·dy  o·ar  o·dy  d·m
+      K6 tall sign and end     k·dy  k·dy  dy  t·dy  t·ar  k·dy  m
+      K5 end and count of e    dy2  dy1  dy1  dy1  ar0  dy1  m0
+      K1 skeleton              q·o·k·y  q·o·k·y  sh·y  t·ch·y  o·t·a·r  o·l·k·y  d·a·m
+  f78r.5  qckhedy cheky dol chedy qokedy qokain olkedy
+      K2 end                   dy  y  l  dy  dy  aiin  dy
+      K3 frame                 q·dy  ch·y  d·l  ch·dy  q·dy  q·aiin  o·dy
+      K6 tall sign and end     k·dy  k·y  l  dy  k·dy  k·aiin  k·dy
+      K5 end and count of e    dy1  y1  l0  dy1  dy1  aiin0  dy1
+      K1 skeleton              q·ckh·y  ch·k·y  d·o·l  ch·y  q·o·k·y  q·o·k·a·i·n  o·l·k·y
+  f78r.7  qokal otedy qokedy qokedy dal qokedy qokedy s
+      K2 end                   l  dy  dy  dy  l  dy  dy  s
+      K3 frame                 q·l  o·dy  q·dy  q·dy  d·l  q·dy  q·dy  s
+      K6 tall sign and end     k·l  t·dy  k·dy  k·dy  l  k·dy  k·dy  s
+      K5 end and count of e    l0  dy1  dy1  dy1  l0  dy1  dy1  s0
+      K1 skeleton              q·o·k·a·l  o·t·y  q·o·k·y  q·o·k·y  d·a·l  q·o·k·y  q·o·k·y  s
+  f78r.8  shedy qokedy okar qokedy shedy ykedy shedy qoky
+      K2 end                   dy  dy  ar  dy  dy  dy  dy  y
+      K3 frame                 sh·dy  q·dy  o·ar  q·dy  sh·dy  y·dy  sh·dy  q·y
+      K6 tall sign and end     dy  k·dy  k·ar  k·dy  dy  k·dy  dy  k·y
+      K5 end and count of e    dy1  dy1  ar0  dy1  dy1  dy1  dy1  y0
+      K1 skeleton              sh·y  q·o·k·y  o·k·a·r  q·o·k·y  sh·y  y·k·y  sh·y  q·o·k·y
+  f78r.9  chedy keedy qokedy chckhd qokain chedy qotedy dy
+      K2 end                   dy  dy  dy  d  aiin  dy  dy  dy
+      K3 frame                 ch·dy  k·dy  q·dy  ch·d  q·aiin  ch·dy  q·dy  dy
+      K6 tall sign and end     dy  k·dy  k·dy  k·d  k·aiin  dy  t·dy  dy
+      K5 end and count of e    dy1  dy2  dy1  d0  aiin0  dy1  dy1  dy0
+      K1 skeleton              ch·y  k·y  q·o·k·y  ch·ckh·d  q·o·k·a·i·n  ch·y  q·o·t·y  d·y
+
+  the sample: 58 lines, 451 words
+  K2 end                   451 units, 17 different, most written dy 160; longest run 7, at f78r.9 to f78r.10 (dy)
+  K2 end, dy as y          451 units, 16 different, most written y 241; longest run 10, at f66r.54 to f66r.55 (y)
+  K5 end and count of e    451 units, 36 different, most written dy1 101; longest run 4, at f78r.8 to f78r.8 (dy1)
+  K6 tall sign and end     712 units, 18 different, most written k 188; longest run 4, at f78r.9 to f78r.10 (dy)
+  tall sign of the words of the sample: {'k': 188, 'none': 184, 't': 60, 'p': 15, 'f': 4}
+  count of e of the words of the sample: {0: 240, 1: 148, 2: 61, 3: 2}

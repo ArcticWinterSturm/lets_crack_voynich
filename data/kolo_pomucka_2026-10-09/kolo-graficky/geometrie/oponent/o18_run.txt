@@ -1,0 +1,7 @@
+picture (2730, 762)
+
+FOLDINGS OF THE COLUMN: the first b words are paired about the middle c, the rest about c minus a half or c plus a half
+   different foldings: 43
+   column as written, twin pairs by folding (best five): 4 (middle 8.0, first 3 words, then -0.5); 3 (middle 8.0, first 4 words, then -0.5); 3 (middle 8.0, first 2 words, then -0.5); 3 (middle 8.0, first 1 words, then -0.5); 2 (middle 8.5, first 5 words, then +0.5)
+   column as written, twin pairs over all foldings: 4 3 3 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0
+   words dealt anew, the best folding of each deal: 0: 7  1: 201  2: 839  3: 712  4: 210  5: 26  6: 4  7: 1
