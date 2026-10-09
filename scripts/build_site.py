@@ -1175,6 +1175,7 @@ class Site:
             f'{notes}<div class="located"><input type="checkbox" id="ui-all-loci">'
             f'<label for="ui-all-loci">ukázat všechny {name_located(located, "řádky", "popisky")}</label>'
             '<input type="checkbox" id="ui-full-size"><label for="ui-full-size">skutečná velikost skenu</label>'
+            '<label for="ui-full-size" class="shrink">zmenšit sken</label>'
             f'<div class="scan" style="aspect-ratio: {width} / {height}; --full: {width}px; max-width: min(100%, calc({SCAN_HEIGHT} * {width / height:.4f}))">'
             f'{image}<svg viewBox="0 0 {width} {height}" preserveAspectRatio="none">{shapes}</svg>'
             '<div class="tip" hidden></div></div></div>'
@@ -2060,6 +2061,10 @@ article img { display: block; max-width: 100%; height: auto; margin: 1rem auto;
 .located > label { margin-right: 1.5rem; }
 .scan { position: relative; margin: .6rem auto 0; outline: 1px solid var(--line); }
 .located > #ui-full-size:checked ~ .scan { width: var(--full); max-width: none !important; }
+.located > .shrink { display: none; }
+.located > #ui-full-size:checked ~ .shrink { display: block; position: fixed; top: .6rem; right: .6rem; z-index: 10;
+  margin: 0; padding: .45rem .8rem; cursor: pointer; background: var(--bg); color: var(--text);
+  border: 1px solid var(--accent); border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
 .scan img { width: 100%; height: 100%; max-height: none; margin: 0; border: 0; border-radius: 0; }
 .scan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .scan .locus polygon { fill: transparent; stroke: none; stroke-width: 2px; stroke-linejoin: round;
@@ -2387,6 +2392,7 @@ SCRIPT = """
       const picture = scan.querySelector("img");
       if (fullSize.checked) picture.src = picture.dataset.full;
       if (pinned) markAddressed();
+      else scan.parentElement.scrollIntoView({ block: "start" });
     });
   }
 
