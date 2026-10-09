@@ -4563,3 +4563,13 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - na f49v je před oběma řádky tvar dvojky jako na dvanáctém místě řady; na f1r začíná slovo znakem se smyčkou nahoře, tahem šikmo doleva dolů a patkou
 - FAKTA E22 už má „otazník“ (4. místo) a „dvojku“ (12. místo) jako dva tvary, které kruh i sloupec f49v rozlišují
 - → odstavec a obrázek v oddílu „Geometrie kola“; hledání strojem z 8. 10. (`f57v_sign_search.py`) bylo zbytečné, odpověď byla v E22 a v přepisu
+
+### Znaky sloupce f66r po dvojicích, večer 9. 10. 2026 (pokus 16; relace voynich-f0)
+
+- RemoteFox: znaky před řádky jsou páry nastavení; trojice (`qor`: `y d o`, `ykeol`: `x air d`) vznikly přiřazením podle nejbližší výšky
+- `scripts/f66r_sign_pairs.py`: 34 znaků, stranou 7. (`o`, vmáčknuté před druhý odstavec), 18. (`o`) a 25. (`t`), oba bez řádku; 15 dvojic a jeden znak navíc; prvních 13 dvojic má slovo sloupce ve své výšce (vůle 30 bodů), `qolsa` leží mezi dvojicemi `t o` a `x p`, `raral` u posledního `d`
+- dva znaky dvojice spolu na kole (vedle sebe na prstenci, na jednom paprsku, naproti přes střed do 3°): 12 z 15; rozdané znovu průměrně 10,69, dvanáct a víc 618krát z 2000
+- `s` `sh` mezi dvanácti není a je na hraně míry: `s` čtvrtého prstence má střed na 24,2° (22,4° až 26,0°), `sh` třetího na 201,2° (198,9° až 203,4°), středy dělí 177,0°; čára ze středu `s` končí 0,8° za krajem `sh`, čára z počátku `s` (22,4° → 202,4°) ho trefí (pozorování RemoteFox z pokusu 7 platí)
+- srovnání vlastního optického přepisu RemoteFox (`papir_prepis.txt`, 13 řádků) se ZL: tři místa, kde sken dává za pravdu ZL (chybějící `chedy` v řádku 4, opraveno; `qokeeody` na začátku řádku 5; slovo `saly` ve výšce znaku `sh`), u `saly` ale platí čtení po dvojicích (`d`, `sh`)
+- tabulka k tisku: `scripts/paper_transcript_pdf.py` → `papir_prepis.pdf` (A4 na šířku, komentáře tmavě šedě)
+- → sloupec se čte po dvou; co dvojice nastavuje, se neví

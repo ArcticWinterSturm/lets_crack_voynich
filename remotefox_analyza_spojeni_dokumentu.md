@@ -351,6 +351,23 @@ Dvě polohy by tedy dělaly dvě různé věci: v nakreslené visí pod nepsaný
 
 **Soubory:** `scripts/f57v_ring3_second_place.py`, `data/f57v_ring3_second_place_run.txt`
 
+**16. Znaky sloupce po dvojicích.** RemoteFox nad barevným tiskem listu: „Imho jsou to páry nastavení šifrovacího stroje. A k tomu potřebuješ páry.“ A k trojicím: „Skoro všude, kde budou trojice, je to imho blbě přiřazené.“ Dosud jsme znak přiřazovali ke slovu sloupce podle nejbližší výšky, a tak vznikaly skupiny po třech (`qor`: `y` `d` `o`; `ykeol`: `x` `air` `d`). Čteno po dvou:
+
+```
+rary   y  o        dary   f  169      salf    y  f      doly   172  x
+sals   s  sh       ykeol  x  air      fary    f  y      saiin  o    195
+qor    y  d        saly   d  sh       qotesy  d  s      qokal  l    r
+                                      ykaly   f  c
+```
+
+Stranou zůstávají tři znaky: `o` vmáčknuté před druhý odstavec (sedmý znak sloupce; je menší, stojí pod účařím a skoro sedí na `f` dalšího řádku) a dva znaky bez vlastního řádku (`o` a `t`). U prvních třinácti slov sloupce leží slovo na skenu ve výšce své dvojice, nejvýš 25 bodů nad ní nebo pod ní. Dole to čisté není: po `qokal` zbývají znaky `t` `o` `x` `p` `d` a dvě slova (`qolsa`, `raral`).
+
+Stojí dva znaky dvojice na kole u sebe, tedy vedle sebe na prstenci, nad sebou na paprsku, nebo naproti přes střed? U 12 dvojic z 15 ano. Jenže znaky rozdané do dvojic znovu dají obvykle 11 a dvanáct a víc 618krát z 2000: samostatných znaků je kolo plné a skoro každé dva se někde potkají. Jako pravidlo to tedy nic neříká. Jednotlivě: `y` `f` a `f` `y` je značka `yf` třetího prstence; u `d` `sh` stojí `sh` prvního prstence přesně nad `d` řady; `f` a 169 jsou sousedé v řadě; `f` `c`, `d` `s`, `l` `r` a `y` `d` jsou sousedé na čtvrtém prstenci. Dvojice `s` `sh` je na hraně: je to čára přes střed z pokusu 7, jenže středy obou znaků dělí 177°, o chlup víc, než kolik tahle míra pouští (tři stupně od přímky). Čára vedená z kraje `s`, kterým znak začíná, na `sh` dosáhne; čára z jeho středu končí necelý stupeň za ním. Nepotkají se `t` `o` a `x` `p`.
+
+Vlastní optický přepis listu od RemoteFox je v `papir_prepis.txt` (zatím první dva odstavce) a tabulka k tisku z něj v `papir_prepis.pdf`.
+
+**Soubory:** `scripts/f66r_sign_pairs.py`, `data/f66r_sign_pairs_run.txt`, `scripts/paper_transcript_pdf.py`
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.

@@ -1,0 +1,39 @@
+34 signs, left out: 7. o, 18. o, 25. t; 15 pairs and 1 sign over
+
+== the pairs and the word of the column that stands between their heights ==
+  y    o      373 to   432   rary (349)
+  s    sh     490 to   551   sals (497)
+  y    d      626 to   677   qor (637)
+  f    169    780 to   865   dary (797)
+  x    air    915 to   987   ykeol (936)
+  d    sh    1066 to  1131   saly (1117)
+  y    f     1232 to  1305   salf (1284)
+  f    y     1380 to  1440   fary (1453)
+  d    s     1609 to  1676   qotesy (1630)
+  f    c     1732 to  1803   ykaly (1792)
+  172  x     1873 to  1942   doly (1960)
+  o    195   2070 to  2129   saiin (2093)
+  l    r     2178 to  2235   qokal (2245)
+  t    o     2305 to  2386   qolsa (2406)
+  x    p     2433 to  2512   qolsa (2406)
+
+== where the two signs of a pair stand together on the wheel ==
+  y    o    y and o on one ray, ring 1 and ring 4 (101°); y and o opposite, the row 121° and ring 4 301°; y and o opposite, the row 207° and ring 3 28°; y and o on one ray, ring 3 and ring 4 (98°)
+  s    sh   -
+  y    d    y and d opposite, ring 3 69° and ring 1 249°; y and d side by side on ring 4 (153°)
+  f    169  f and 169v side by side on the row (350°); f and 169v side by side on the row (85°)
+  x    air  x and a opposite, the row 160° and ring 1 339°; x and a on one ray, the row and ring 1 (160°); x and r on one ray, the row and ring 4 (71°); x and r opposite, the row 160° and ring 1 340°; x and r on one ray, ring 4 and the row (275°)
+  d    sh   d and sh on one ray, the row and ring 1 (57°)
+  y    f    y and f side by side on ring 3 (69°)
+  f    y    f and y side by side on ring 3 (73°)
+  d    s    d and s opposite, the row 319° and ring 4 137°; d and s side by side on ring 4 (146°)
+  f    c    f and c side by side on ring 4 (17°)
+  172  x    172 and x opposite, ring 3 235° and ring 4 55°
+  o    195  o and 172 on one ray, ring 1 and the row (41°); o and 172 side by side on the row (47°); o and 172 side by side on the row (136°); o and 172 side by side on the row (221°)
+  l    r    l and r on one ray, ring 1 and the row (10°); l and r opposite, ring 1 10° and the row 191°; l and r opposite, the row 141° and ring 4 323°; l and r side by side on ring 4 (315°); l and r on one ray, ring 4 and the row (62°); l and r side by side on ring 4 (62°)
+  t    o    -
+  x    p    -
+  pairs that touch somewhere: 12 of 15
+
+== the same with the signs dealt again into pairs, 2000 times ==
+  as written 12; dealt again 10.69 on average, as many or more in 618 of 2000
