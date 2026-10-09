@@ -1,0 +1,32 @@
+paragraph 1  f66r.50  p:pdaiin (first word of the paragraph)  p:opchedy  p:chap  f:chefchy  p:ypches  p:cholpchd
+paragraph 1  f66r.51  -
+paragraph 1  f66r.52  -
+paragraph 1  f66r.53  p:chcpheor
+paragraph 1  f66r.54  -
+paragraph 1  f66r.55  -
+paragraph 1  f66r.56  -
+paragraph 2  f66r.57  p:tocpheey (first word of the paragraph)  p:qopaiin
+paragraph 2  f66r.58  -
+paragraph 2  f66r.59  -
+paragraph 2  f66r.60  p:qopchy
+paragraph 2  f66r.61  -
+paragraph 2  f66r.62  -
+paragraph 3  f66r.63  pf:pchof (first word of the paragraph)  f:sholfordaiin  f:fchedyr  f:ofaram
+paragraph 3  f66r.64  -
+paragraph 3  f66r.65  f:fchdar
+paragraph 3  f66r.66  -
+paragraph 4  f66r.67  p:psheody (first word of the paragraph)  f:cfhol  f:shofol
+paragraph 4  f66r.68  -
+paragraph 4  f66r.69  -
+paragraph 5  f66r.70  f:shekeefy
+paragraph 5  f66r.71  -
+paragraph 5  f66r.72  -
+paragraph 5  f66r.73  -
+paragraph 5  f66r.74  -
+paragraph 5  f66r.75  p:lpchees,ol,ar
+paragraph 5  f66r.76  -
+paragraph 5  f66r.77  -
+paragraph 5  f66r.78  -
+paragraph 5  f66r.79  p:pchedy  p:cphedy
+paragraph 5  f66r.80  -
+paragraph 5  f66r.81  -

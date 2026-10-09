@@ -1,0 +1,351 @@
+32 lines of f66r with a sign; from every place of the sign the next 5 words of each ring
+
+line  1  sign y    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    y of quarter 1       1: defo rkedam ofol sar ddal | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> pdaiin~chedaiin  oteedy~oteeody  chefchy~sheky  okedals~otodal
+    y of quarter 2       1: dshdy dkals oty pchchy opaiin | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> pdaiin~opaiin  oteedy~oty  opchedy~pchchy  chefchy~sheky  okedals~otodal
+    y of quarter 3       1: okeey daram qokar okal okal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> pdaiin~daiin  oteedy~okeey  opchedy~okeey  chefchy~sheky  okedals~otodal
+    y of quarter 4       1: sher saiin saly soeos okees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> pdaiin~daiin  oteedy~otey  opchedy~ofchey  chefchy~sheky  ypches~shes  okedals~otodal
+
+line  2  sign o    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+    o of quarter 1       1: saly soeos okees soefchees sos | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> shekey~sheky  okal~otodal  okedy~otey  qokeedy~otey  okedy~otey
+    o of quarter 2       1: rkedam ofol sar ddal yty | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> sair~sar  shekey~sheky  qokeedar~dkedar  okal~otodal  okedy~oteeody  okedy~oteeody
+    o of quarter 3       1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> shekey~sheky  qokeedar~kedar  okal~otodal  okedy~oty  qokeedy~oty  okedy~oty
+    o of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: otodal sheky oteeody aiin dar
+                         -> shekey~sheky  qokeedar~qokar  okal~otal  okedy~oteeody  qokeedy~qokar  qokal~qokar  okedy~oteeody  qokshd~qokar
+
+line  3  sign s    ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+    s on ring 1          1: daiir otey dshdy dkals oty | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> ykshedy~otey  qokees~otey  okchody~oteeody  chekeey~sheky  chedy~sheky
+    s on ring 3          1: yty daiir otey dshdy dkals | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> ykshedy~yty  qokees~otey  okchody~oteeody  chekeey~sheky  chedy~sheky
+    s on ring 4          1: okey defo rkedam ofol sar | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> ykshedy~okey  qokees~okey  okchody~oteeody  chekeey~sheky  chedy~sheky
+    s on ring 4          1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> okchody~oteeody  chekeey~sheky  chedy~sheky
+    s on ring 4          1: sher saiin saly soeos okees | 3: daro daiin otey ofchey shes | 4: aiin dar teodar otodal sheky
+                         -> ykshedy~otey  qokees~okees  cheeo~shes  chekeey~sheky  chedy~sheky
+
+line  4  sign sh   shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+    sh on ring 1         1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> chedy~sheky  qotedal~otodal  ykady~yty  dar~dar
+    sh on ring 3         1: okeey daram qokar okal okal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> qotedy~okeey  chedy~sheky  qotedal~otodal  dar~dar
+
+line  5  sign y    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+    y of quarter 1       1: defo rkedam ofol sar ddal | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> qokeeody~oteeody  qokeody~oteeody  qokeody~oteeody  sheky~sheky  qokeeody~oteeody  okedy~oteeody  kodary~teodar
+    y of quarter 2       1: dshdy dkals oty pchchy opaiin | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> qokeeody~oteeody  qokeody~oteeody  qokeody~oteeody  sheky~sheky  qokeeody~oteeody  okedy~oty  kodary~teodar
+    y of quarter 3       1: okeey daram qokar okal okal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> qokeeody~oteeody  qokeody~oteeody  qokeody~oteeody  qokar~qokar  sheky~sheky  qokeeody~oteeody  okedy~okeey  kodary~kedar
+    y of quarter 4       1: sher saiin saly soeos okees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> qokeeody~okeeod  qokeody~okeeod  qokeody~okeeod  sheky~sheky  qokeeody~okeeod  okedy~otey  kodary~teodar
+
+line  6  sign d    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+    d of quarter 1       1: saly soeos okees soefchees sos | 3: otey ofchey shes okeeod lkeeol | 4: aiin dar teodar otodal sheky
+                         -> ykeeody~okeeod  choekeey~sheky  okeody~okeeod  qokeey~otey
+    d of quarter 2       1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> ykeeody~oteeody  choekeey~sheky  okeody~oteeody  chekeody~oteeody  dyky~yty
+    d of quarter 3       1: oty pchchy opaiin dal karody | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> ykeeody~oteeody  choekeey~sheky  okeody~oteeody  chekeody~oteeody  qokeey~oty  rotaiin~opaiin
+    d of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: sheky oteeody aiin dar teodar
+                         -> ykeeody~oteeody  choekeey~sheky  okeody~oteeody  chekeody~oteeody  qokeey~qokar
+
+line  7  sign o    dsheol okaiin sheodaiin
+    o of quarter 1       1: saly soeos okees soefchees sos | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> okaiin~daiin
+    o of quarter 2       1: rkedam ofol sar ddal yty | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> sheodaiin~chedaiin
+    o of quarter 3       1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> okaiin~opaiin
+    o of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: otodal sheky oteeody aiin dar
+                         -> okaiin~otal
+
+line  8  sign f    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+    f of quarter 1       1: okees soefchees sos okey defo | 3: shes okeeod lkeeol dkedar aros | 4: dar teodar otodal sheky oteeody
+                         -> tocpheey~okey  kchody~oteeody  qokeody~oteeody  qokshy~okey  okyd~okeeod
+    f of quarter 2       1: ddal yty daiir otey dshdy | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> tocpheey~otey  kchody~oteeody  qokeody~oteeody  qokshy~otey
+    p of quarter 3       1: dal karody okeey daram qokar | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> tocpheey~okeey  dol~dal  kchody~oteeody  qokeody~oteeody  qokshy~qokar
+    p of quarter 4       1: shkeal dydas sher saiin saly | 3: aiin otal daro daiin otey | 4: oteeody aiin dar teodar otodal
+                         -> tocpheey~otey  kchody~oteeody  qokeody~oteeody  qokshy~otey
+
+line  9  sign 169  dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+    169v of quarter 1    1: soefchees sos okey defo rkedam | 3: okeeod lkeeol dkedar aros chedaiin | 4: dar teodar otodal sheky oteeody
+                         -> shky~sheky  shekair~chedaiin  choty~sheky  dar~dar  okeey~okey  ykol~lkeeol
+    169v of quarter 2    1: yty daiir otey dshdy dkals | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> shky~sheky  shekair~chedaiin  choty~sheky  dar~dar  okeey~otey  shdy~dshdy
+    169v of quarter 3    1: karody okeey daram qokar okal | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> dalky~dal  shky~sheky  qoky~qokar  choty~sheky  dar~dal  okeey~okeey
+    169v of quarter 4    1: shkeal dydas sher saiin saly | 3: aiin otal daro daiin otey | 4: oteeody aiin dar teodar otodal
+                         -> dalky~saly  dar~dar  okeey~otey
+
+line 10  sign x    qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+    x of quarter 1       1: okees soefchees sos okey defo | 3: ofchey shes okeeod lkeeol dkedar | 4: aiin dar teodar otodal sheky
+                         -> qocheky~sheky  dard~dar
+    x of quarter 2       1: sar ddal yty daiir otey | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> qocheky~sheky  dard~dar
+    x of quarter 3       1: opaiin dal karody okeey daram | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> qocheky~sheky  dard~dar
+    x of quarter 4       1: okal shkeal dydas sher saiin | 3: daiin aiin otal daro daiin | 4: sheky oteeody aiin dar teodar
+                         -> qocheky~sheky  dard~daro
+
+line 11  sign air  shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+
+line 12  sign d    qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+    d of quarter 1       1: saly soeos okees soefchees sos | 3: otey ofchey shes okeeod lkeeol | 4: aiin dar teodar otodal sheky
+                         -> qokchey~otey  cheky~sheky  daly~saly  daiin~aiin  chedy~sheky  okedy~otey
+    d of quarter 2       1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> cheky~sheky  daiin~daiir  chedy~sheky  okedy~oteeody
+    d of quarter 3       1: oty pchchy opaiin dal karody | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> cheky~sheky  daly~dal  daiin~daiin  chedy~sheky  okedy~oty
+    d of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: sheky oteeody aiin dar teodar
+                         -> qokaiir~qokar  cheky~sheky  daly~dal  daiin~daiin  chedy~sheky  lkar~qokar  okedy~oteeody
+
+line 13  sign sh   ol cheeky daiir chky axor akarihy daiin
+    sh on ring 1         1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> cheeky~sheky  daiir~daiir  chky~sheky  daiin~daiir
+    sh on ring 3         1: okeey daram qokar okal okal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> cheeky~sheky  daiir~dar  chky~sheky  daiin~daiin
+
+line 14  sign y    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+    y of quarter 1       1: defo rkedam ofol sar ddal | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> fchedyr~sheky  chedy~sheky  dar~dar  odair~dar
+    y of quarter 2       1: dshdy dkals oty pchchy opaiin | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> fchedyr~sheky  chedy~sheky  dar~dar  odair~opaiin
+    y of quarter 3       1: okeey daram qokar okal okal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> qotar~qokar  otalor~otal  fchedyr~sheky  chedy~sheky  dar~dar  odair~dar  ofaram~daram
+    y of quarter 4       1: sher saiin saly soeos okees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> fchedyr~sher  chedy~sheky  dar~dar  odair~dar
+
+line 15  sign f    dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+    f of quarter 1       1: okees soefchees sos okey defo | 3: shes okeeod lkeeol dkedar aros | 4: dar teodar otodal sheky oteeody
+                         -> sheol~lkeeol  chekchy~sheky  shed~shes
+    f of quarter 2       1: ddal yty daiir otey dshdy | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> chekchy~sheky
+    p of quarter 3       1: dal karody okeey daram qokar | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> dairody~karody  chekchy~sheky
+    p of quarter 4       1: shkeal dydas sher saiin saly | 3: aiin otal daro daiin otey | 4: oteeody aiin dar teodar otodal
+                         -> sheol~shkeal  shed~sher
+
+line 16  sign f    dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+    f of quarter 1       1: okees soefchees sos okey defo | 3: shes okeeod lkeeol dkedar aros | 4: dar teodar otodal sheky oteeody
+                         -> dor~dar  shedy~sheky  shedy~sheky  kcheody~oteeody  fchdar~dar
+    f of quarter 2       1: ddal yty daiir otey dshdy | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> dor~dar  shedy~sheky  shedy~sheky  kcheody~oteeody  fchdar~dar
+    p of quarter 3       1: dal karody okeey daram qokar | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> shedy~sheky  okar~qokar  shedy~sheky  kcheody~oteeody  daly~dal  fchdar~kedar
+    p of quarter 4       1: shkeal dydas sher saiin saly | 3: aiin otal daro daiin otey | 4: oteeody aiin dar teodar otodal
+                         -> dor~dar  shedy~sher  okar~otal  shedy~sher  kcheody~oteeody  daly~saly  fchdar~dar
+
+line 17  sign y    shor shckheody dalshedy qokoralshes
+    y of quarter 1       1: defo rkedam ofol sar ddal | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> shckheody~oteeody
+    y of quarter 2       1: dshdy dkals oty pchchy opaiin | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> shor~tchor  shckheody~oteeody
+    y of quarter 3       1: okeey daram qokar okal okal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> shckheody~oteeody
+    y of quarter 4       1: sher saiin saly soeos okees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> shor~sher
+
+line 18  sign d    psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+    d of quarter 1       1: saly soeos okees soefchees sos | 3: otey ofchey shes okeeod lkeeol | 4: aiin dar teodar otodal sheky
+                         -> psheody~sheky  okeody~okeeod  shedy~sheky  shedy~sheky  dair~dar
+    d of quarter 2       1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> psheody~oteeody  shofol~ofol  okeody~oteeody  shedy~sheky  shedy~sheky  dair~daiir
+    d of quarter 3       1: oty pchchy opaiin dal karody | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> psheody~oteeody  okeody~oteeody  ytarody~karody  shedy~sheky  shedy~sheky  dair~dar
+    d of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: sheky oteeody aiin dar teodar
+                         -> psheody~oteeody  okeody~oteeody  shedy~sheky  shedy~sheky  dair~dar
+
+line 19  sign s    sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+    s on ring 1          1: daiir otey dshdy dkals oty | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> daiin~daiir  daiin~daiir  dal~dar  cheody~oteeody  dairal~daiir
+    s on ring 3          1: yty daiir otey dshdy dkals | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> daiin~daiir  daiin~daiir  dal~dar  cheody~oteeody  dairal~daiir
+    s on ring 4          1: okey defo rkedam ofol sar | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> daiin~chedaiin  daiin~chedaiin  dal~dar  cheody~oteeody
+    s on ring 4          1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> daiin~opaiin  daiin~opaiin  dal~dal  dol~dal  cheody~oteeody
+    s on ring 4          1: sher saiin saly soeos okees | 3: daro daiin otey ofchey shes | 4: aiin dar teodar otodal sheky
+                         -> daiin~daiin  daiin~daiin  dal~dar  cheody~sheky
+
+line 20  sign f    tosheo qokaldy oky ol kcheeky qoky dary okees oly
+    f of quarter 1       1: okees soefchees sos okey defo | 3: shes okeeod lkeeol dkedar aros | 4: dar teodar otodal sheky oteeody
+                         -> tosheo~okeeod  oky~okey  kcheeky~sheky  dary~dar  okees~okees
+    f of quarter 2       1: ddal yty daiir otey dshdy | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> oky~otey  kcheeky~sheky  dary~dar  okees~otey
+    p of quarter 3       1: dal karody okeey daram qokar | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> oky~okeey  kcheeky~sheky  qoky~qokar  dary~daram  okees~okeey
+    p of quarter 4       1: shkeal dydas sher saiin saly | 3: aiin otal daro daiin otey | 4: oteeody aiin dar teodar otodal
+                         -> oky~otey  dary~daro  okees~otey
+
+line 21  sign c    todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+    c of quarter 1       1: rkedam ofol sar ddal yty | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> keody~oteeody  keody~oteeody  shedy~sheky  shekeefy~sheky  sheol~lkeeol  kedy~eeety
+    c of quarter 2       1: dshdy dkals oty pchchy opaiin | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> keody~oteeody  chdy~dshdy  keody~oteeody  shedy~sheky  shekeefy~sheky  chdy~dshdy  kedy~eeety  daly~dal
+    c of quarter 3       1: daram qokar okal okal shkeal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> keody~oteeody  keody~oteeody  shedy~sheky  shekeefy~sheky  sheol~shkeal  daly~dal
+    c of quarter 4       1: sher saiin saly soeos okees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> todeeey~otey  keody~teodar  keody~teodar  shedy~sheky  shekeefy~sheky  kedy~otey  daly~saly
+
+line 22  sign 172  saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+    172 of quarter 1     1: rkedam ofol sar ddal yty | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> saiir~sar  cheol~lkeeol  sheody~oteeody  dal~ddal  qokeody~oteeody  kechody~oteeody
+    172 of quarter 2     1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> kal~dal  sheody~oteeody  dal~dal  qokeody~oteeody  kechody~oteeody
+    172 of quarter 3     1: daram qokar okal okal shkeal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> cheol~shkeal  kal~otal  sheody~oteeody  dal~dal  qokeody~oteeody  kechody~oteeody
+    172 of quarter 4     1: saiin saly soeos okees soefchees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> saiir~saiin  sheody~sheky  dal~dar  qokeody~okeeod
+
+line 23  sign x    sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+    x of quarter 1       1: okees soefchees sos okey defo | 3: ofchey shes okeeod lkeeol dkedar | 4: aiin dar teodar otodal sheky
+                         -> sshedy~ofchey  oteedy~okey  ykeeody~okeeod  sheocthy~sheky  chokeey~okey  chekey~sheky  chey~sheky
+    x of quarter 2       1: sar ddal yty daiir otey | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> oteedy~otey  ykeeody~oteeody  sheocthy~sheky  chokeey~otey  chekey~sheky  chey~sheky
+    x of quarter 3       1: opaiin dal karody okeey daram | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> oteedy~okeey  ykeeody~oteeody  sheocthy~sheky  chokeey~okeey  chekey~sheky  chey~sheky
+    x of quarter 4       1: okal shkeal dydas sher saiin | 3: daiin aiin otal daro daiin | 4: sheky oteeody aiin dar teodar
+                         -> oteedy~oteeody  ykeeody~oteeody  sheocthy~sheky  chokeey~sheky  chekey~sheky  chey~sheky
+
+line 24  sign o    ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+    o of quarter 1       1: saly soeos okees soefchees sos | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> ysheeod~okeeod  qoteeod~okeeod  shey~sheky  cheky~sheky  cheodor~teodar
+    o of quarter 2       1: rkedam ofol sar ddal yty | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> qoteeod~oteeody  shey~sheky  cheky~sheky  cheodor~teodar
+    o of quarter 3       1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> qoteeod~oteeody  shey~sheky  cheky~sheky  cheodor~teodar
+    o of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: otodal sheky oteeody aiin dar
+                         -> qoteeod~oteeody  shey~sheky  cheky~sheky
+
+line 25  sign 195  ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+    172 of quarter 1     1: rkedam ofol sar ddal yty | 3: lkeeol dkedar aros chedaiin eeety | 4: dar teodar otodal sheky oteeody
+                         -> ydaiin~chedaiin  shedy~sheky  oteochey~oteeody  lsheody~oteeody
+    172 of quarter 2     1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> ydaiin~opaiin  shedy~sheky  otchedy~oty  oteochey~oteeody  lsheody~oteeody
+    172 of quarter 3     1: daram qokar okal okal shkeal | 3: kedar dal daiin aiin otal | 4: otodal sheky oteeody aiin dar
+                         -> ydaiin~daiin  shedy~sheky  oteochey~oteeody  lsheody~oteeody  otam~otal
+    172 of quarter 4     1: saiin saly soeos okees soefchees | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> ydaiin~daiin  shedy~sheky  otchedy~otey  tolchedy~ofchey
+
+line 26  sign l    tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+    l of quarter 1       1: saly soeos okees soefchees sos | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> tcheo~shes  oteody~okeeod  alkey~otey  otey~otey  shecthy~sheky
+    l of quarter 2       1: rkedam ofol sar ddal yty | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> oteody~oteeody  otey~oteeody  shecthy~sheky
+    l of quarter 3       1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> oteody~oteeody  otey~oty  shecthy~sheky
+    l of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: otodal sheky oteeody aiin dar
+                         -> oteody~oteeody  otey~oteeody  shecthy~sheky
+
+line 27  sign r    daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+    r of quarter 1       1: soeos okees soefchees sos okey | 3: otey ofchey shes okeeod lkeeol | 4: aiin dar teodar otodal sheky
+                         -> daiin~aiin  sheol~lkeeol  qocthedy~otey  qokedy~otey  lchey~ofchey  otchdy~otey
+    r? of quarter 1      1: sos okey defo rkedam ofol | 3: okeeod lkeeol dkedar aros chedaiin | 4: dar teodar otodal sheky oteeody
+                         -> daiin~chedaiin  sheol~lkeeol  qocthedy~okey  qokedy~okey  otchdy~oteeody
+    r of quarter 2       1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> daiin~daiir  otchdy~oteeody
+    r? of quarter 2      1: daiir otey dshdy dkals oty | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> daiin~daiir  qocthedy~otey  qokedy~otey  otchdy~oteeody
+    r of quarter 3       1: pchchy opaiin dal karody okeey | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> daiin~daiin  qocthedy~okeey  qokedy~okeey  otchdy~oteeody
+    r? of quarter 3      1: karody okeey daram qokar okal | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> daiin~daiin  qocthedy~okeey  qokedy~okeey  qokaly~qokar  qotal~qokar  otchdy~oteeody
+    r of quarter 4       1: qokar okal okal shkeal dydas | 3: daiin aiin otal daro daiin | 4: sheky oteeody aiin dar teodar
+                         -> daiin~daiin  sheol~shkeal  qokedy~qokar  qokaly~qokar  qotal~qokar  otchdy~oteeody
+    r? of quarter 4      1: dydas sher saiin saly soeos | 3: otal daro daiin otey ofchey | 4: aiin dar teodar otodal sheky
+                         -> daiin~daiin  qocthedy~otey  qokedy~otey  lchey~ofchey  qokaly~otal  qotal~otal  otchdy~otey
+
+line 28  sign t    qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+    t of quarter 1       1: soefchees sos okey defo rkedam | 3: okeeod lkeeol dkedar aros chedaiin | 4: dar teodar otodal sheky oteeody
+                         -> qokey~okey  ar~dar  olkeol~lkeeol  cheoky~sheky  sheody~oteeody
+    t of quarter 2       1: daiir otey dshdy dkals oty | 3: chedaiin eeety deeodal tchor kedar | 4: dar teodar otodal sheky oteeody
+                         -> qokey~otey  ar~dar  cheoky~sheky  ykchdy~dshdy  sheody~oteeody  qoky~oty
+    t of quarter 3       1: karody okeey daram qokar okal | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> qokey~okeey  qokal~qokar  cheoky~sheky  sheody~oteeody  qoky~qokar
+    t of quarter 4       1: shkeal dydas sher saiin saly | 3: otal daro daiin otey ofchey | 4: oteeody aiin dar teodar otodal
+                         -> qokey~otey  ar~dar  qokal~otal  sheody~oteeody
+
+line 29  sign o    dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+    o of quarter 1       1: saly soeos okees soefchees sos | 3: daiin otey ofchey shes okeeod | 4: aiin dar teodar otodal sheky
+                         -> dor~dar  aiin~aiin  lshedy~ofchey  lchedy~ofchey  cheedy~sheky  shekol~sheky  lodaiin~daiin
+    o of quarter 2       1: rkedam ofol sar ddal yty | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> dor~dar  cheedy~sheky  shekol~sheky  lodaiin~chedaiin
+    o of quarter 3       1: dkals oty pchchy opaiin dal | 3: eeety deeodal tchor kedar dal | 4: dar teodar otodal sheky oteeody
+                         -> dor~dar  aiin~opaiin  cheedy~sheky  shekol~sheky  dalol~dal  lodaiin~opaiin
+    o of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: otodal sheky oteeody aiin dar
+                         -> dor~dar  aiin~aiin  sheeol~shkeal  cheedy~sheky  shekol~sheky  dalol~daro  lodaiin~daiin
+
+line 30  sign x    sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+    x of quarter 1       1: okees soefchees sos okey defo | 3: ofchey shes okeeod lkeeol dkedar | 4: aiin dar teodar otodal sheky
+                         -> sheol~lkeeol  pchedy~ofchey  qotchedy~okey
+    x of quarter 2       1: sar ddal yty daiir otey | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> pchedy~sheky  kody~oteeody  qotchedy~otey
+    x of quarter 3       1: opaiin dal karody okeey daram | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> pchedy~sheky  kody~oteeody  qotchedy~okeey
+    x of quarter 4       1: okal shkeal dydas sher saiin | 3: daiin aiin otal daro daiin | 4: sheky oteeody aiin dar teodar
+                         -> sheol~shkeal  pchedy~sheky  kody~oteeody
+
+line 31  sign p    daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+    f of quarter 1       1: okees soefchees sos okey defo | 3: shes okeeod lkeeol dkedar aros | 4: dar teodar otodal sheky oteeody
+                         -> shey~sheky  qoteoly~oteeody  sheedy~sheky  lkeol~lkeeol  dkar~dar
+    f of quarter 2       1: ddal yty daiir otey dshdy | 3: aros chedaiin eeety deeodal tchor | 4: dar teodar otodal sheky oteeody
+                         -> daiin~daiir  shey~sheky  qoteoly~oteeody  sheedy~sheky  dkar~dar
+    p of quarter 3       1: dal karody okeey daram qokar | 3: tchor kedar dal daiin aiin | 4: teodar otodal sheky oteeody aiin
+                         -> daiin~daiin  shey~sheky  qoteoly~oteeody  raiin~daiin  sheedy~sheky  qokol~qokar  dkar~qokar
+    p of quarter 4       1: shkeal dydas sher saiin saly | 3: aiin otal daro daiin otey | 4: oteeody aiin dar teodar otodal
+                         -> daiin~daiin  shey~sher  qoteoly~oteeody  raiin~saiin  sheedy~sher  lkeol~shkeal  qokol~otal  dkar~dar
+
+line 32  sign d    lchey lkeedy chety shekaly shckhar
+    d of quarter 1       1: saly soeos okees soefchees sos | 3: otey ofchey shes okeeod lkeeol | 4: aiin dar teodar otodal sheky
+                         -> lchey~ofchey  lkeedy~otey  chety~sheky  shekaly~sheky
+    d of quarter 2       1: ofol sar ddal yty daiir | 3: dkedar aros chedaiin eeety deeodal | 4: dar teodar otodal sheky oteeody
+                         -> chety~sheky  shekaly~sheky
+    d of quarter 3       1: oty pchchy opaiin dal karody | 3: deeodal tchor kedar dal daiin | 4: dar teodar otodal sheky oteeody
+                         -> chety~sheky  shekaly~sheky
+    d of quarter 4       1: qokar okal okal shkeal dydas | 3: dal daiin aiin otal daro | 4: sheky oteeody aiin dar teodar
+                         -> chety~sheky  shekaly~sheky
+
+== the most words a place of the line's own sign gives, and what the other signs of the row give ==
+  line  1  sign y    own 6   others 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6
+  line  2  sign o    own 8   others 6 6 6 6 8 8 8 8 8 8 8 8 8 8 8 8
+  line  3  sign s    own 5   others 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+  line  4  sign sh   own 4   others 4 4 4 4 4 5 6 6 6 6 6 6 6 7 7 7 7
+  line  5  sign y    own 8   others 7 7 8 8 8 8 8 8 8 8 8 8 8 8 8 8
+  line  6  sign d    own 6   others 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6
+  line  7  sign o    own 1   others 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+  line  8  sign f    own 5   others 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6
+  line  9  sign 169  own 6   others 5 5 6 6 6 6 6 6 6 6 7 7 7 7 7 7 7
+  line 10  sign x    own 2   others 2 2 2 3 3 3 3 3 3 3 3 3 3 3 3 3
+  line 11  sign air  own 0   others 3 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 4
+  line 12  sign d    own 7   others 6 6 6 6 7 7 7 7 8 8 8 8 8 8 8 8
+  line 13  sign sh   own 4   others 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+  line 14  sign y    own 7   others 6 6 6 6 6 6 6 6 7 7 7 7 7 7 7 7
+  line 15  sign f    own 3   others 2 2 2 2 2 2 2 2 2 3 3 3 3 3 3 3
+  line 16  sign f    own 7   others 6 6 6 6 7 7 7 7 7 7 7 7 7 7 7 7
+  line 17  sign y    own 2   others 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+  line 18  sign d    own 6   others 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+  line 19  sign s    own 5   others 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6
+  line 20  sign f    own 5   others 5 5 5 5 5 5 5 5 5 5 5 6 6 6 6 6
+  line 21  sign c    own 8   others 7 7 7 7 7 8 8 8 8 8 9 9 9 9 9 9
+  line 22  sign 172  own 6   others 6 6 6 6 6 6 6 6 6 6 7 7 7 7 7 7
+  line 23  sign x    own 7   others 6 6 6 6 6 6 7 7 7 7 7 7 7 7 7 7
+  line 24  sign o    own 5   others 5 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6
+  line 25  sign 195  own 5   others 5 5 5 5 6 6 6 6 7 7 7 7 7 7 7 7
+  line 26  sign l    own 5   others 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6
+  line 27  sign r    own 7   others 5 6 6 6 6 6 6 6 6 6 6 6 7 7 8
+  line 28  sign t    own 6   others 5 5 5 5 5 5 6 6 6 6 6 6 6 6 6 6
+  line 29  sign o    own 7   others 6 6 6 7 7 7 7 7 7 7 7 8 8 8 8 8
+  line 30  sign x    own 3   others 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 4
+  line 31  sign p    own 8   others 7 7 7 8 8 8 8 8 8 8 8 8 8 8 8 8
+  line 32  sign d    own 4   others 3 3 3 3 4 4 4 4 4 4 4 4 4 4 4 4

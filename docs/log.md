@@ -4465,3 +4465,12 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - obrázek kotouče: `scripts/alberti_formula_figure.py`, `data/alberti_formula_figure_run.txt`, `images/teorie/alberti_formula.png`
 - pracovní skripty a výpisy pokusů 1 až 6 a složky obou workflow jsou zkopírované do `data/kolo_pomucka_2026-10-09/` (snímek, agenti ještě píšou; 154 souborů, 30 MB); stažené texty (Kahn, kritické vydání spisu) v něm nejsou
 - → popis je na stránce; postup, který by vracel čitelný text, dál není
+
+### Písmena pod čísly, zobáčky na skenu, `f` a `p` na listu f66r, noc na 9. 10. 2026 (pokusy 7 až 9 kapitoly o kole jako šifrovacím stroji; relace voynich-f0)
+
+- pozorování RemoteFox na otočném kole: čára od `s` čtvrtého prstence přes střed končí na `sh`; obě stojí pod číslovaným znakem `171` řady, v první a ve třetí čtvrtině (`f57v_virtual_wheel.py`, krok `ray`)
+- kontrola (`scripts/f66r_signs_under_numbers.py`, `data/f66r_signs_under_numbers_run.txt`): slova sloupce listu, jejichž všechny znaky stojí přímo pod čísly jedné čtvrtiny, jsou se čtvrtým prstencem 4 z 15; z ostatních 67 poloh čtvrtého prstence dají 4 stejně nebo víc; znaky rozdané mezi řádky znovu dají stejně nebo víc 343krát z 2000 (průměr 2,45); se všemi třemi prstenci 5 z 15 a 1150krát z 2000
+- všech čtrnáct `v` kola vyříznutých ze skenu (`scripts/f57v_beaks_figure.py`, `images/teorie/f57v_zobacky.jpg`): stejný tvar, špička ven od středu, i ve složeném znaku 169; první a čtvrtý prstenec jím začínají na paprsku prvního znaku řady, třetí jím končí
+- `f` a `p` na listu (`scripts/f66r_f_and_p.py`, `data/f66r_f_and_p_run.txt`): odstavce 1 a 2 mají `p` (osmkrát) a jedno `f`, odstavce 3 a 4 mají `f` (sedmkrát) a žádné `p` mimo první znak odstavce, pátý začíná `f` a pokračuje `p`; na prstencích kola stojí `f` jen v půlce, kde má řada `f` (sedmkrát), a `p` jen v půlce, kde má `p` (dvakrát)
+- přepsaný skript k pokusu 1 (`scripts/f66r_along_rings.py`, `data/f66r_along_rings_run.txt`): tři slova za sebou jako začátek třetího prstence má v knize jen první řádek f66r
+- → písmena pod čísly jako pravidlo pro sloupec neobstála, zůstávají dvě jednotlivé shody; `f` a `p` po odstavcích je nové a přes knihu nezkoušené

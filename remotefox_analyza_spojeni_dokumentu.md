@@ -112,7 +112,7 @@ U každé věci stojí, kde ji na kole nebo na listu vidím a jestli je zkoušen
 
 - **Dva kotouče, jeden po pořádku a jeden přeházený.** Řada (druhý prstenec) má sedmnáct míst ve stálém pořadí; čtvrtý prstenec má v první půlce skoro tytéž znaky v jiném pořadí. *Zkoušeno:* písmeno za písmeno přes řadu a čtvrtý prstenec dá jen přepsání do jiných znaků (pokusy 2 až 4).
 - **Čtyři políčka čísel.** Albertiho pevný kotouč má mezi písmeny čtyři čísla. Řada má mezi znaky čtyři číslované (169 až 172), kterými kniha nepíše.
-- **Písmena pod čísly.** Jak je kolo nakreslené, stojí pod číslovanými znaky řady ve čtvrtém prstenci: v první čtvrtině `d` (pod 169), `f` (pod 170) a `s` (pod 171); ve druhé `ar`, `r?`, `y` a `l`; ve třetí slova (`teodar`, `otodal`) a ve třetím prstenci `sh` (pod 171); ve čtvrté `oteeody`, `s`, `l` a `o`. Na listu f66r stojí před řádky slova `qotesy` znaky `d` `s` `f`: to jsou všechna tři písmena pod čísly první čtvrtiny. `sals` má `s` a `sh`: obě stojí pod 171, jednou v první a jednou ve třetí čtvrtině (RemoteFox, 9. 10.: čára od `s` přes střed končí na `sh`). `saly` má `sh` a pod ním `y`: 171 třetí a druhé čtvrtiny. `saiin` má `o` 195 `l`: `o` stojí pod 172 a `l` pod 171 čtvrté čtvrtiny. Výhrada: `d`, `s`, `y`, `l` a `o` stojí na kole i jinde, takže kolik z toho je náhoda, zatím nevím.
+- **Písmena pod čísly.** Jak je kolo nakreslené, stojí pod číslovanými znaky řady ve čtvrtém prstenci: v první čtvrtině `d` (pod 169), `f` (pod 170) a `s` (pod 171); ve druhé `ar`, `r?`, `y` a `l`; ve třetí slova (`teodar`, `otodal`) a ve třetím prstenci `sh` (pod 171); ve čtvrté `oteeody`, `s`, `l` a `o`. Na listu f66r stojí před řádky slova `qotesy` znaky `d` `s` `f`: to jsou všechna tři písmena pod čísly první čtvrtiny. `sals` má `s` a `sh`: obě stojí pod 171, jednou v první a jednou ve třetí čtvrtině (RemoteFox, 9. 10.: čára od `s` přes střed končí na `sh`). `saly` má `sh` a pod ním `y`: 171 třetí a druhé čtvrtiny. `saiin` má `o` 195 `l`: `o` stojí hned u 172 a `l` pod 171 čtvrté čtvrtiny. *Zkoušeno* (pokus 7): jako pravidlo pro celý sloupec to z náhody nevyčnívá, protože `d`, `s`, `y`, `l` a `o` stojí na kole i jinde; zůstává trojice `qotesy` a dvojice `s`, `sh` pod 171.
 - **Tabulka.** Albertiho tabulka vět má na začátku každého řádku číslo zapsané písmeny pod čísly a za ním větu; spis končí dvěma kresbami, kotoučem a tabulkou. Arch má taky dvě věci: kolo a list, kde před každým řádkem stojí znak a vlevo sloupec slov, každé u dvou až tří řádků (u Albertiho titul, pod kterým věty stojí).
 - **Písmeno psané do textu, které říká nastavení.** Alberti ho píše na začátek a znovu po pár slovech. Na listu f66r stojí před každým řádkem jeden znak a v celé knize mívá řádek na začátku znak navíc (`y`, `d`, `s`). *Zkoušeno:* znak řádku jako nastavení čtvrtého prstence nevyšel (pokus 4 a [Řádky listu přes kolo](#radky-listu-pres-kolo)).
 - **Změna nastavení písmenem uvnitř textu.** U Albertiho ji dělá písmeno stojící pod číslem. Na kole by to mohl být poslední znak slova, který přestaví kotouč pro další slovo. *Zkoušeno:* pokus 4, neukázal nic.
@@ -183,6 +183,42 @@ Jak často by takhle padly znaky rozdané po prstenci jinak, jsem nezkoušela.
 **6. Pozorování RemoteFox na [otočném kole](tools/f57v_kolo.md):** „Když točím kruhem 3 tak, že zobáček `v` ukazuje na `y` v kruhu 2, tak zobáček na kruhu 1 je na kruhu 3 `o`.“ Sedí to pro `y` třetí čtvrtiny, tedy třetí prstenec o čtvrt kola zpět: zobáček prvního i čtvrtého prstence pak stojí na začátku `lkeeol`, hned za značkou `o` z páru `l o`, a `vo` třetího prstence padne přesně pod `169v` řady. U ostatních tří `y` řady to tak nevyjde.
 
 **Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/beaks.py`, `data/kolo_pomucka_2026-10-09/hlavni/beaks_run.txt`
+
+**7. Písmena pod čísly a znaky před řádky listu.** RemoteFox na otočném kole u slova `sals` (znaky `s` a `sh`): „Když na kole nakreslíš na kole 4 čáru od `s` skrz střed, sahá na `sh` v třetím kvadrantu.“ Sedí, a obě stojí pod týmž znakem řady, pod číslovaným `171`: `s` čtvrtého prstence v první čtvrtině, `sh` třetího prstence ve třetí. Čára přes střed je totéž místo řady naproti. Pod `171` stojí po čtvrtinách `s`, `y`, `sh` a `l`. Trojice `d` `s` `f` před řádky slova `qotesy` jsou přesně ta tři písmena, která má čtvrtý prstenec pod čísly první čtvrtiny.
+
+Kontrola: počítala jsem slova sloupce, jejichž všechny znaky stojí přímo pod čísly jedné čtvrtiny. Se čtvrtým prstencem jsou to čtyři z patnácti (`dary`, `salf`, `qotesy`, `raral`). Když čtvrtý prstenec pootočím do ostatních 67 poloh, čtyři z nich dají stejně nebo víc. Když znaky listu rozdám mezi řádky znovu, vyjde stejně nebo víc 343krát z 2000. Se všemi třemi prstenci je slov pět a rozdané znaky jich dají stejně nebo víc 1150krát z 2000. Jako pravidlo pro celý sloupec to tedy z náhody nevyčnívá. Zůstávají dvě jednotlivé věci: trojice u `qotesy` a dvojice `s`, `sh` pod `171` naproti sobě.
+
+Druhá čára z téhož pozorování (`sh` prvního prstence a druhé `s` čtvrtého) pravý úhel nesvírá, vychází 80°. Obě ale leží na paprscích, které střed kreslí nápisem: `aralarar` míří na `sh`, `okeely` na `s`.
+
+**Soubory:** `scripts/f66r_signs_under_numbers.py`, `data/f66r_signs_under_numbers_run.txt`
+
+**8. Zobáčky na skenu.** RemoteFox: „Ty `v` můžou být fakt zobáčky, co na něco ukazují. Možná proto jsou v různých kolech různě? Ten znak jinak nemá důvod existovat.“ A hned: „Zobáček dává smysl, jen když se tím točí. 4× opakovaná abeceda napovídá, že se tím možná netočí.“ Všech čtrnáct `v` kola vyříznutých ze skenu a narovnaných, vnější okraj nahoře:
+
+![Všechna v kola f57v vyříznutá ze skenu a narovnaná](images/teorie/f57v_zobacky.jpg)
+
+Všechna jsou nakreslená stejně: špičkou ven od středu, v každém prstenci, i jako pravá půlka složeného znaku 169 na osách. Tvarem se prstenec od prstence neliší. Liší se místem. První a čtvrtý prstenec jím začínají, oba na paprsku prvního znaku řady (`o`) u nakreslené čáry začátku; třetí prstenec jím končí, dvě místa před tou čárou. V řadě stojí na pátém místě každé čtvrtiny jako kterýkoli jiný znak.
+
+**Soubory:** `scripts/f57v_beaks_figure.py`, `data/f57v_beaks_figure_run.txt`
+
+**9. `f` a `p` na listu.** RemoteFox: „Může se dát možná odvodit z textu ty kvadranty podle toho, jak se to střídá kde.“ Řada má na devátém místě v první půlce kola `f` a ve druhé `p`. Slova prstenců se toho drží: `f` stojí jen v půlce, kde má řada `f` (`soefchees`, `defo`, `f` `o`, `ofol`, `ofchey`, `yf` a `f` čtvrtého prstence), a `p` jen v půlce, kde má řada `p` (`pchchy`, `opaiin`). Ve středu to neplatí: `ocfhor` míří do čtvrté čtvrtiny.
+
+Na listu se `f` a `p` nestřídají slovo od slova, drží se po odstavcích. Hvězdička je první slovo odstavce (jeho první znak je `p` nebo `t` ve všech pěti a nepočítám ho), tečka je přechod na další řádek, který `f` nebo `p` má:
+
+```
+odstavec 1   pdaiin* opchedy chap chefchy ypches cholpchd · chcpheor     p p f p p · p
+odstavec 2   tocpheey* qopaiin · qopchy                                  p p · p
+odstavec 3   pchof* sholfordaiin fchedyr ofaram · fchdar                 f f f f · f
+odstavec 4   psheody* cfhol shofol                                       f f
+odstavec 5   shekeefy · lpchees,ol,ar · pchedy cphedy                    f · p · p p
+```
+
+První dva odstavce jsou psané s `p`, třetí a čtvrtý s `f`, pátý začne `f` a pokračuje `p`. To je, co by dělal písař, který čte chvíli z jedné půlky kola a chvíli z druhé. Jestli to tak je i jinde v knize, jsem nezkoušela.
+
+**Soubory:** `scripts/f66r_f_and_p.py`, `data/f66r_f_and_p_run.txt`
+
+**10. Znak před řádkem jako adresa, od které se čte dál.** První řádek listu má znak `y` a začíná prvními třemi slovy třetího prstence; pod `y` čtvrté čtvrtiny stojí zobáček třetího prstence a ta tři slova jdou hned za ním. Zkusila jsem to jako postup pro všech 32 řádků: znak je místo řady a řádek se čte z prstenců od paprsku toho místa dál po směru hodin. U žádného řádku nedá místo jeho vlastního znaku víc podobných slov než místa ostatních znaků řady. První řádek zůstává jediný.
+
+**Soubory:** `scripts/f66r_sign_address.py`, `data/f66r_sign_address_run.txt`
 
 ## Zadání pro další model
 
