@@ -1,0 +1,24 @@
+paragraphs with f or p: 579 of 742
+
+== the manuscript ==
+  all hands: p 1164, f 389
+    neighbours the same: 626 of 974 (64.3%); dealt again 64.9%, as many or more in 698 of 1000
+    paragraphs of 4 and more with only one of the two: 48 of 148; dealt again 46.2, as many or more in 362 of 1000
+  hand 1: p 312, f 107
+    neighbours the same: 160 of 246 (65.0%); dealt again 63.6%, as many or more in 280 of 1000
+    paragraphs of 4 and more with only one of the two: 11 of 36; dealt again 11.3, as many or more in 702 of 1000
+  hand 2: p 312, f 126
+    neighbours the same: 191 of 304 (62.8%); dealt again 63.5%, as many or more in 664 of 1000
+    paragraphs of 4 and more with only one of the two: 10 of 44; dealt again 10.3, as many or more in 648 of 1000
+  hand 3: p 460, f 121
+    neighbours the same: 228 of 356 (64.0%); dealt again 67.5%, as many or more in 968 of 1000
+    paragraphs of 4 and more with only one of the two: 22 of 56; dealt again 20.5, as many or more in 361 of 1000
+  hand 4: too little (31 letters)
+  hand 5: p 40, f 25
+    neighbours the same: 32 of 49 (65.3%); dealt again 56.6%, as many or more in 111 of 1000
+    paragraphs of 4 and more with only one of the two: 4 of 11; dealt again 3.3, as many or more in 232 of 1000
+
+== planted: every paragraph has a state and its letters keep it with probability 0.8 ==
+  all hands: p 1042, f 511
+    neighbours the same: 672 of 974 (69.0%); dealt again 62.5%, as many or more in 0 of 1000
+    paragraphs of 4 and more with only one of the two: 57 of 148; dealt again 39.4, as many or more in 0 of 1000

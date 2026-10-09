@@ -1,8 +1,9 @@
 == the single signs under the numbered signs of the row, the wheel as drawn ==
   ring 4: quarter 1: d f s   quarter 2: r y   quarter 3: -   quarter 4: l s
   rings 1, 3 and 4: quarter 1: d f l o s   quarter 2: r y   quarter 3: r sh v   quarter 4: k l o s
+  by sign, rings 1, 3 and 4: d: 169v q1   f: 170 q1   k: 171 q4   l: 171 q1, 171 q4   o: 169v q1, 171 q4, 172 q1   r: 170 q2, 171 q3   s: 171 q1, 171 q4   sh: 171 q3   v: 170 q3   y: 171 q2
 
-== the words of the column, ring 4 ==
+== all signs of a word under the numbers of one quarter, ring 4 ==
   rary     y o          -
   sals     s sh         -
   qor      y d o        -
@@ -18,9 +19,9 @@
   qokal    r t          -
   qolsa    o x p        -
   raral    d            quarter 1
-  words with all their signs under the numbers of one quarter: 4 of 15
+  words: 4 of 15
 
-== the words of the column, rings 1, 3 and 4 ==
+== all signs of a word under the numbers of one quarter, rings 1, 3 and 4 ==
   rary     y o          -
   sals     s sh         -
   qor      y d o        -
@@ -36,12 +37,35 @@
   qokal    r t          -
   qolsa    o x p        -
   raral    d            quarter 1
-  words with all their signs under the numbers of one quarter: 5 of 15
+  words: 5 of 15
 
-== the same count with ring 4 turned by so many places of the row (0 is the wheel as drawn) ==
-  4 3 1 1 3 3 1 0 0 1 1 0 0 1 3 1 0 2 5 2 1 3 4 2 0 1 1 0 0 2 1 3 1 1 3 6 2 0 3 2 1 0 1 0 0 1 2 1 2 2 3 3 2 2 0 1 0 0 0 0 1 0 1 0 2 4 0 0
-  as drawn 4; of the other 67 places 4 give as many or more
+== two different signs of a word under the same numbered sign in different quarters, rings 1, 3 and 4 ==
+  rary     y o          opposite
+  sals     s sh         opposite
+  qor      y d o        opposite
+  dary     f 169        -
+  ykeol    x air d      -
+  saly     sh y         other quarter
+  salf     f f          -
+  fary     y o          opposite
+  qotesy   d s f        -
+  ykaly    c 172        -
+  doly     x t          -
+  saiin    o 195 l      other quarter
+  qokal    r t          -
+  qolsa    o x p        -
+  raral    d            -
+  words: 6 of 15, of them with the quarters opposite: 4
 
-== the same count with the signs of the leaf dealt again among its lines, 2000 times ==
-  ring 4: as written 4; dealt again 2.45 on average, as many or more in 343 of 2000
-  rings 1, 3 and 4: as written 5; dealt again 4.75 on average, as many or more in 1150 of 2000
+== the counts with ring 4 turned by so many places of the row (0 is the wheel as drawn) ==
+  all signs under the numbers of one quarter, ring 4: 4 3 1 1 3 3 1 0 0 1 1 0 0 1 3 1 0 2 5 2 1 3 4 2 0 1 1 0 0 2 1 3 1 1 3 6 2 0 3 2 1 0 1 0 0 1 2 1 2 2 3 3 2 2 0 1 0 0 0 0 1 0 1 0 2 4 0 0
+    as drawn 4; of the other 67 places 4 give as many or more
+  two signs under the same number in different quarters: 6 4 1 1 2 5 1 3 2 4 2 5 4 4 3 6 5 5 2 6 5 2 2 3 3 2 2 2 6 2 3 7 6 7 1 4 2 2 2 4 1 2 2 4 5 3 4 2 2 4 5 5 1 1 2 1 4 2 1 2 2 5 4 2 6 4 6 2
+    as drawn 6; of the other 67 places 8 give as many or more
+  two signs under the same number in opposite quarters: 4 1 0 0 0 3 0 0 1 0 1 1 3 3 1 5 3 0 0 2 0 0 2 1 2 0 0 1 3 1 2 5 0 3 1 4 1 1 1 0 0 0 1 1 1 1 1 1 1 3 3 1 0 0 1 1 0 1 0 0 0 3 1 0 1 1 1 0
+    as drawn 4; of the other 67 places 3 give as many or more
+
+== the counts with the signs of the leaf dealt again among its lines, 2000 times ==
+  all signs under the numbers of one quarter, ring 4: as written 4; dealt again 2.45 on average, as many or more in 343 of 2000
+  two signs under the same number in different quarters: as written 6; dealt again 3.23 on average, as many or more in 28 of 2000
+  two signs under the same number in opposite quarters: as written 4; dealt again 1.57 on average, as many or more in 64 of 2000

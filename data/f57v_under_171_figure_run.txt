@@ -1,0 +1,15 @@
+quarter 1	3. prstenec	l
+quarter 1	4. prstenec	s
+quarter 2	4. prstenec	y
+quarter 3	1. prstenec	r
+quarter 3	3. prstenec	sh
+quarter 4	1. prstenec	o
+quarter 4	1. prstenec	k
+quarter 4	4. prstenec	s
+quarter 4	4. prstenec	l
+rary	y o
+sals	s sh
+qor	y d o
+saly	sh y
+fary	y o
+saiin	o 195 l

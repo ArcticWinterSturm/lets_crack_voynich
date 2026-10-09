@@ -4474,3 +4474,12 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - `f` a `p` na listu (`scripts/f66r_f_and_p.py`, `data/f66r_f_and_p_run.txt`): odstavce 1 a 2 mají `p` (osmkrát) a jedno `f`, odstavce 3 a 4 mají `f` (sedmkrát) a žádné `p` mimo první znak odstavce, pátý začíná `f` a pokračuje `p`; na prstencích kola stojí `f` jen v půlce, kde má řada `f` (sedmkrát), a `p` jen v půlce, kde má `p` (dvakrát)
 - přepsaný skript k pokusu 1 (`scripts/f66r_along_rings.py`, `data/f66r_along_rings_run.txt`): tři slova za sebou jako začátek třetího prstence má v knize jen první řádek f66r
 - → písmena pod čísly jako pravidlo pro sloupec neobstála, zůstávají dvě jednotlivé shody; `f` a `p` po odstavcích je nové a přes knihu nezkoušené
+
+### Oprava kontroly u písmen pod čísly a `f` a `p` přes knihu, noc na 9. 10. 2026 (pokusy 7 a 9; relace voynich-f0)
+
+- první kontrola pokusu 7 měřila „všechny znaky slova pod čísly jedné čtvrtiny“ a pozorování RemoteFox (`s` a `sh` pod `171` ve dvou čtvrtinách) započítat nemohla; `scripts/f66r_signs_under_numbers.py` má teď i jeho pravidlo
+- dva různé znaky slova pod stejným číslem řady v různých čtvrtinách: 6 slov z 15 (`rary`, `sals`, `qor`, `saly`, `fary`, `saiin`), všech šest pod `171`; znaky rozdané mezi řádky znovu průměrně 3,23, šest a víc 28krát z 2000; čtvrtý prstenec pootočený do ostatních 67 poloh: šest a víc osmkrát
+- z nich čtvrtiny naproti sobě: 4 slova (`rary`, `sals`, `qor`, `fary`); rozdané průměrně 1,57, čtyři a víc 64krát z 2000; pootočený prstenec třikrát z 67
+- pod `171` stojí: 1. čtvrtina `l` (3. prstenec) a `s` (4.); 2. čtvrtina `y` (4.); 3. čtvrtina `r` (1.) a `sh` (3.); 4. čtvrtina `o` a `k` (1.), `s` a `l` (4.); obrázek `images/teorie/f57v_pod_171.jpg` (`scripts/f57v_under_171_figure.py`)
+- `f` a `p` po odstavcích přes knihu (`scripts/f_and_p_paragraphs.py`, `data/f_and_p_paragraphs_run.txt`): sousedé uvnitř odstavce stejní 626 z 974 (64,3 %), po rozdání na téže stránce 64,9 % (stejně nebo víc 698krát z 1000); čisté odstavce se čtyřmi a více znaky 48 ze 148, po rozdání 46,2; zasazený stav (80 %) míra vidí (0 z 1000)
+- → pravidlo „stejné číslo v jiné čtvrtině“ z náhody vyčnívá (míra volená po pohledu na list; tři ze čtyř slov naproti stojí na dvojici `y` a `o`); `f` a `p` po odstavcích je věc listu f66r, ne knihy
