@@ -1,0 +1,115 @@
+## written: 38718 words
+
+`a`: 14715; in the table: 14174 (96.3%)
+
+| konec | bez `i` | `i` | `ii` | `iii` |
+|---|---|---|---|---|
+| `n` | `an` 121 | `ain` 1689 | `aiin` 3937 | `aiiin` 121 |
+| `r` | `ar` 3447 | `air` 595 | `aiir` 131 | `aiiir` 2 |
+| `l` | `al` 3219 | `ail` 32 | `aiil` 13 | `aiiil` 4 |
+| `m` | `am` 806 | `aim` 47 | `aiim` 10 | `aiiim` 0 |
+
+outside the table: 541: s 89, end 82, d 53, k 38, ik 22, g 21, is 21, y 17
+
+| znak | celkem | končí slovo | slovo samo |
+|---|---|---|---|
+| `aiin` | 3937 | 3892 | 504 |
+| `ar` | 3447 | 2790 | 403 |
+| `al` | 3219 | 2109 | 261 |
+| `ain` | 1689 | 1661 | 113 |
+| `am` | 806 | 777 | 86 |
+| `air` | 595 | 473 | 84 |
+| `aiir` | 131 | 117 | 29 |
+| `an` | 121 | 117 | 5 |
+| `aiiin` | 121 | 119 | 47 |
+| `aim` | 47 | 43 | 7 |
+| `ail` | 32 | 21 | 5 |
+| `aiil` | 13 | 6 | 1 |
+| `aiim` | 10 | 10 | 1 |
+| `aiiil` | 4 | 2 | 1 |
+| `aiiir` | 2 | 0 | 0 |
+
+runs of `i`: 7147; after `a`: 6750 (94.4%)
+`n`: 6153; in the table: 5868 (95.4%); stands after: ii 4131, i 1718, iii 166, a 121, o 9, e 3
+`r`: 7558; in the table: 4175 (55.2%); stands after: a 3447, o 2706, i 607, start 529, ii 162, l 29
+`l`: 10609; in the table: 3268 (30.8%); stands after: o 5606, a 3219, start 1451, d 83, ch 56, i 35
+`m`: 1064; in the table: 863 (81.1%); stands after: a 806, o 173, i 47, start 12, ii 11, e 4
+
+`a`: 14715; after it: iin 3937, r 3447, l 3219, in 1689, m 806, ir 595, iir 131, n 121; the four commonest hold 83.5%; ends its word 82 times (0.6%)
+
+`o`: 25481; after it: k 6163, l 5606, t 3926, r 2706, d 2342, end 1342, p 614, s 505; the four commonest hold 72.2%; ends its word 1342 times (5.3%)
+
+## clean: 38130 words
+
+`a`: 14512; in the table: 14079 (97.0%)
+
+| konec | bez `i` | `i` | `ii` | `iii` |
+|---|---|---|---|---|
+| `n` | `an` 120 | `ain` 1686 | `aiin` 3924 | `aiiin` 120 |
+| `r` | `ar` 3408 | `air` 590 | `aiir` 131 | `aiiir` 1 |
+| `l` | `al` 3194 | `ail` 32 | `aiil` 13 | `aiiil` 4 |
+| `m` | `am` 800 | `aim` 46 | `aiim` 10 | `aiiim` 0 |
+
+outside the table: 433: s 87, end 79, d 50, k 36, is 20, y 16, iid 12, iis 11
+
+## careful: 45290 words
+
+`a`: 14512; in the table: 14079 (97.0%)
+
+| konec | bez `i` | `i` | `ii` | `iii` |
+|---|---|---|---|---|
+| `n` | `an` 120 | `ain` 1686 | `aiin` 3924 | `aiiin` 120 |
+| `r` | `ar` 3408 | `air` 590 | `aiir` 131 | `aiiir` 1 |
+| `l` | `al` 3194 | `ail` 32 | `aiil` 13 | `aiiil` 4 |
+| `m` | `am` 800 | `aim` 46 | `aiim` 10 | `aiiim` 0 |
+
+outside the table: 433: s 86, end 86, d 49, k 36, is 20, y 16, iid 12, iis 11
+
+## loose: 47349 words
+
+`a`: 14512; in the table: 14079 (97.0%)
+
+| konec | bez `i` | `i` | `ii` | `iii` |
+|---|---|---|---|---|
+| `n` | `an` 120 | `ain` 1686 | `aiin` 3924 | `aiiin` 120 |
+| `r` | `ar` 3408 | `air` 590 | `aiir` 131 | `aiiir` 1 |
+| `l` | `al` 3194 | `ail` 32 | `aiil` 13 | `aiiil` 4 |
+| `m` | `am` 800 | `aim` 46 | `aiim` 10 | `aiiim` 0 |
+
+outside the table: 433: end 164, s 81, d 36, iend 28, iiend 22, is 19, y 15, iis 10
+
+## standing: 43450 words
+
+`a`: 14512; in the table: 14079 (97.0%)
+
+| konec | bez `i` | `i` | `ii` | `iii` |
+|---|---|---|---|---|
+| `n` | `an` 120 | `ain` 1686 | `aiin` 3924 | `aiiin` 120 |
+| `r` | `ar` 3408 | `air` 590 | `aiir` 131 | `aiiir` 1 |
+| `l` | `al` 3194 | `ail` 32 | `aiil` 13 | `aiiil` 4 |
+| `m` | `am` 800 | `aim` 46 | `aiim` 10 | `aiiim` 0 |
+
+outside the table: 433: s 87, end 79, d 50, k 36, is 20, y 16, iid 12, iis 11
+
+## bucket: 38828 words
+
+`a`: 14512; in the table: 14080 (97.0%)
+
+| konec | bez `i` | `i` | `ii` | `iii` |
+|---|---|---|---|---|
+| `n` | `an` 120 | `ain` 1686 | `aiin` 3924 | `aiiin` 120 |
+| `r` | `ar` 3408 | `air` 590 | `aiir` 131 | `aiiir` 1 |
+| `l` | `al` 3195 | `ail` 32 | `aiil` 13 | `aiiil` 4 |
+| `m` | `am` 800 | `aim` 46 | `aiim` 10 | `aiiim` 0 |
+
+outside the table: 432: s 89, end 76, d 50, k 36, is 20, y 16, iid 12, iis 11
+
+## written, by hand
+
+| ruka | `a` | v tabulce | `ain` | `aiin` | `ar` | `al` | `am` | `air` | `aiir` |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 3119 | 94.6% | 238 | 1251 | 581 | 465 | 181 | 91 | 25 |
+| 2 | 3930 | 97.4% | 600 | 944 | 1021 | 868 | 188 | 109 | 20 |
+| 3 | 5498 | 97.3% | 774 | 1384 | 1221 | 1217 | 306 | 281 | 48 |
+| 4 | 1728 | 94.0% | 44 | 267 | 504 | 556 | 103 | 92 | 30 |
+| 5 | 288 | 94.1% | 12 | 53 | 59 | 101 | 23 | 16 | 7 |

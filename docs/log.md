@@ -4636,3 +4636,17 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - oprava mého údaje výš: `f57v_drawing.OUTSIDE` má 317°, to je konec slova, ne jeho střed; věta „čára jde 7,9° vedle středu toho slova“ byla špatně a ze stránky je pryč
 - „`v` jako proměnná“: jen tři páry (`soeos` `vs` `ar`; `karody` `v` `r` `okeey`; `deeodal` `vo` `tchor`), výřezy samostatných `v` a `169v` vynechány; za `v` znaky `s`, `r`, `o`
 - ze stránky pryč: bod o špičatějším `v` pod `dairal`, odstavec „Meze“ u šipky, odstavec o tvaru `v` od oka
+
+### Rodina znaku `a`: `a` s čárkami a koncem jako jeden znak (`scripts/a_family.py`, `data/a_family_run.txt`; hlavní relace 9. 10. 2026 na pokyn RemoteFox)
+
+- RemoteFox: „aiin a ain jsou s vysokou pravděpodobností taky samostatné znaky, to samé air a aiir“; `ar` na čtvrtém prstenci kola „skoro jak jeden znak“; „tohle dej někam jako teorii + tuhle tabulku, do gramatiky“
+- text, jak je psán, všechny druhy míst: 38 718 slov, `a` 14 715; v tabulce (0 až 3 čárky × `n`, `r`, `l`, `m`) 14 174, tedy 96,3 %
+- `n`: `an` 121, `ain` 1 689, `aiin` 3 937, `aiiin` 121; `r`: `ar` 3 447, `air` 595, `aiir` 131, `aiiir` 2; `l`: `al` 3 219, `ail` 32, `aiil` 13, `aiiil` 4; `m`: `am` 806, `aim` 47, `aiim` 10
+- mimo tabulku 541: `s` 89, konec slova 82, `d` 53, `k` 38, `ik` 22, `g` 21, `is` 21, `y` 17
+- ostatních pět podob (očištěný, opatrně a volně rozdělený, samostatná slova, bucket): `a` 14 512, v tabulce 14 079 až 14 080 (97,0 %)
+- končí slovo / slovo samo: `aiin` 3 892 / 504, `ar` 2 790 / 403, `al` 2 109 / 261, `ain` 1 661 / 113, `am` 777 / 86, `air` 473 / 84, `aiir` 117 / 29, `an` 117 / 5, `aiiin` 119 / 47
+- běhy `i`: 7 147, za `a` 6 750 (94,4 %); `n` 6 153: za `ii` 4 131, za `i` 1 718, za `iii` 166, za `a` 121; `r` 7 558, v tabulce 55,2 %; `l` 10 609, v tabulce 30,8 %; `m` 1 064, v tabulce 81,1 % (za `o` 173)
+- čtyři nejčastější pokračování: `a` 83,5 % (`iin`, `r`, `l`, `in`), `o` 72,2 % (`k`, `l`, `t`, `r`); slovo končí `a` 82krát (0,6 %), `o` 1 342krát (5,3 %)
+- po rukou v tabulce: 94,6 / 97,4 / 97,3 / 94,0 / 94,1 %; podíl `ain` z `ain` + `aiin`: 16 / 39 / 36 / 14 / 18 %
+- čísla z rozhovoru (14 829 `a`, 14 231 v tabulce) byla z jednorázového čtení přepisu včetně nečitelných slov; platí čísla výpisu
+- → teorie s tabulkou na `docs/gramatika/rodina_a.md`, FAKTA P52; počítání bez nuly a kontroly

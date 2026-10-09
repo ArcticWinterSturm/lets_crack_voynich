@@ -87,7 +87,7 @@ Kolikrát který z nich stojí na konci slova, podle znaku před ním:
 | `e` nebo běh `e` | 3 | 16 | 5 | 15 | 351 | 29 |
 | `o` | 9 | 2 185 | 169 | 0 | 409 | 19 |
 
-Za `i` a za `a` stojí skoro vždy znak na čárce, za `e` skoro vždy znak na obloučku: patku koncového znaku určuje znak před ním. `b` je v té tabulce nejvzácnější políčko (zdvih `n` na obloučku), ne chyba čtení; přepis rozlišuje čárku a oblouček u všech tří konců stejně důsledně. Sloučit `b` s `n` by znamenalo rozhodnout totéž o `s` s `r` a o `g` s `m`. Jediné místo, kde běžně stojí obojí, je za `o` (`r` 2 185krát, `s` 409krát); jen tam může patka nést něco, co neplyne ze znaku před ní.
+Za `i` a za `a` stojí skoro vždy znak na čárce, za `e` skoro vždy znak na obloučku: patku koncového znaku určuje znak před ním. `b` je v té tabulce nejvzácnější políčko (zdvih `n` na obloučku), ne chyba čtení; přepis rozlišuje čárku a oblouček u všech tří konců stejně důsledně. Sloučit `b` s `n` by znamenalo rozhodnout totéž o `s` s `r` a o `g` s `m`. Jediné místo, kde běžně stojí obojí, je za `o` (`r` 2 185krát, `s` 409krát); jen tam může patka nést něco, co neplyne ze znaku před ní. K témuž patří teorie, že `a` s čárkami a koncem (`aiin`, `ain`, `ar`, `al`, `am`, `air`, `aiir`) je pokaždé jeden znak: [rodina znaku `a`](docs/gramatika/rodina_a.md).
 
 Je to čtení tvaru a rozložení v přepisu, ne měření s kontrolou; součty u `i` a `e` jsou ze dvou řádků výpisu (jeden znak a běh). Tabulka písma nahoře nechává znaky tak, jak je má přepis; co s tím, je v `TODO.md`. → `scripts/sign_b.py`, `data/sign_b_run.txt`, `docs/FAKTA.md` P50 a P51
 
