@@ -368,6 +368,14 @@ Vlastní optický přepis listu od RemoteFox je v `papir_prepis.txt` (zatím prv
 
 **Soubory:** `scripts/f66r_sign_pairs.py`, `data/f66r_sign_pairs_run.txt`, `scripts/paper_transcript_pdf.py`
 
+**17. Co z písma textu kolo samostatně nemá.** RemoteFox, 9. 10.: znaky `cth`, `ckh`, `cph`, `cfh` na kole nejsou, takže jsou to složeniny; a `ain`, `air`, `aiin`, `aiir` je pokaždé jeden znak, proto je `aiin` na kole. Obě hypotézy stojí i s obrázky u [listu f66r](remotefox_analyza_kola.md#dve-hypotezy-o-znacich-textu-vysoky-znak-v-lavici-a-aiin). Pro kolo jako stroj z nich plyne tohle:
+
+- **Samostatné znaky kola dělají 60 % znaků textu.** Chybí `e`, `ch`, `n`, čárky `i`, `q` a složené znaky. Jestli kolo text vyrábí, nevycházejí z něj tyhle kusy po jednom, ale jako části něčeho většího: `aiin` a `ar` má čtvrtý prstenec mezi samotnými znaky, `e` má kolo jen ve slovech a čtvrtiny se liší jeho počtem (`o k`, `okey`, `okeey`).
+- **S `aiin` a `ar` jako jedním znakem je začátek čtvrtého prstence jedna řada znaků bez výjimky** (27 položek) a sloupec znaků listu taky (34 z 34, s `air`).
+- **Slova sloupce listu se zkrátí na dva tři znaky:** `rary`, `dary` a `fary` jsou znak, `ar`, `y`; `saiin` je `s` a `aiin`. `fary` má před řádky dvojici `f` `y`, tedy právě ty dva znaky, mezi kterými v něm `ar` stojí. U `rary` (dvojice `y` `o`) a `dary` (`f` 169) to tak není, je to jeden případ ze tří.
+
+**Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, `scripts/f66r_compound_signs_figure.py`, `data/f66r_compound_signs_figure_run.txt`
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.

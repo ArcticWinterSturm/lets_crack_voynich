@@ -993,6 +993,48 @@ Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára
 
 Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/f66r_wheel_parts_run.txt`.
 
+### Dvě hypotézy o znacích textu: vysoký znak v lavici a `aiin`
+
+> ?? **RemoteFox, hypotéza:** Ty úchylné znaky (`cth`, `cph`, `ckh`, `cfh`) nejsou na šifrovacím kolečku, takže to bude nějaká sloučenina, něco jako „ae“ psané jedním znakem.
+
+![Slova listu f66r s vysokým znakem vepsaným do lavice vyříznutá ze skenu, pod nimi znak c a vysoké znaky z řady kola, slova kola s vysokým znakem vedle lavice a nápis ze středu kola](images/teorie/f66r_slozene_znaky.jpg)
+
+Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, vyříznutá ze skenu a popsaná čtením přepisu. Pod nimi kolo: znak `c` ze šestnáctého místa řady ve všech čtyřech čtvrtinách, vysoké znaky řady, slova, ve kterých kolo píše vysoký znak a lavici vedle sebe, a nápis ze středu.
+
+- **Na prstencích kola není ani jeden.** Čtyři prstence mají 185 položek a `cth`, `ckh`, `cph` ani `cfh` není v žádné. Na celém listu s kolem stojí takový znak jednou: `ocfhor` na paprsku ve středu.
+- **Text hned vedle je píše běžně.** Řádky listu f66r jich mají osmnáct, celá kniha přes dva tisíce.
+- **Díly na kole jsou.** Řada sedmnácti má vysoké znaky `k`, `f`/`p` a `t` a na šestnáctém místě znak, který přepis čte `c`: levou půlku lavice psanou zvlášť. V běžném textu se sama skoro nepíše ([Šestnáctý znak řady](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)).
+- **Kde kolo píše vysoký znak s lavicí, píše je vedle sebe:** `tchor` a `ofchey` ve třetím prstenci, `pchchy` a `soefchees` v prvním. Kniha zná obojí: `cthor` stojí 43krát a `tchor` 22krát.
+- **Jak znak vypadá.** RemoteFox ho na barevném tisku čte jako `e`, vysoký znak, `e`: u `cthdy` má v přepisu poznámku „looks more like `etedy`“. Přepis na kole váhá stejně, u `ofchey` vede vedle `che` druhé čtení `eee`.
+- **Z čeho je složený, počítání neurčí.** Rozepsaný jako vysoký znak a lavice dá slovo, které kniha píše i jinde, u 71 % slov, jako `e`, vysoký znak, `e` u 34 %. Jenže s lavicí prostě vypuštěnou to vyjde u 74 %: krátký tvar je slovem skoro vždy. Čtení `e`, vysoký znak, `e` má jeden důsledek navíc: složeným znakem začíná 822 slov knihy, na `e` jich začíná 137.
+
+> ?? **RemoteFox, hypotéza:** Něco podezřelého je na `ain` / `air` / `aiin` / `aiir`. Podle mě je to jeden znak: píše se jako víc věcí, ale chová se jako jeden. Proto je `aiin` na šifrovacím kolečku.
+
+![Čtvrtý prstenec kola kolem aiin a kolem ar, třetí prstenec kolem aiin a sloupec znaků listu f66r kolem air](images/teorie/f66r_aiin_jeden_znak.jpg)
+
+- **`aiin` stojí na kole mezi jednotlivými znaky.** Čtvrtý prstenec začíná 27 položkami, z nichž 25 je jeden znak a zbylé dvě jsou `aiin` a `ar`: `o` `v` `l` `r` `m` `aiin` `d` 170 `c` `f` … `l` `r` 171 `ar` `o` `r?` `y` … S `aiin` a `ar` jako jedním znakem nemá ten úsek výjimku; první slovo (`dar`) přijde až po něm.
+- **Na listu f66r je to stejné s `air`.** Stojí ve sloupci jednotlivých znaků, jedenáctý shora, mezi `x` a `d`. Je to jediná položka toho sloupce, která podle přepisu není jeden znak; s `air` jako jedním znakem je jich 34 z 34.
+- **Ve třetím prstenci stojí `aiin` samo,** hned za `daiin`.
+- **V knize** stojí jako slovo samo `aiin` 504krát, `ar` 403krát, `ain` 113krát, `air` 84krát a `aiir` 29krát. Některý z tvarů `ain`, `air`, `aiin`, `aiir` má 6374 slov z 39 026, každé šesté.
+- **Rozklad slova, kterým projekt měří, to z poloviny už dělá:** `ain`, `aiin` a `ar` bere jako celou koncovku (`daiin` je `d` a `aiin`), kdežto `air` a `aiir` dělí na jádro s čárkami a koncovku `r` (`dair` je `d`, `ai`, `r`). Podle hypotézy by se dělit neměly.
+- **Otevřené:** jestli jsou to čtyři různé znaky, nebo jeden psaný čtyřmi způsoby. Na kole samostatně stojí jen `aiin` a `ar`, ve sloupci listu jen `air`.
+
+**Co stejný krok říká o zbytku písma.** Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to samostatný znak není. Vzala jsem tak všechny znaky, které kniha píše, a podívala se, které z nich má kolo jako položku samu pro sebe:
+
+| znaky textu | kolik znaků textu to je | samostatně na kole |
+|---|---|---|
+| `o` `y` `d` `l` `k` `r` `t` `sh` `s` `p` `m` `f` | 60 % | ano |
+| `a` | 8,7 % | jednou, v prvním prstenci, a hned za ním stojí samotné `r` |
+| `e` | 12,0 % | ne, jen uvnitř slov |
+| `n` a čárky `i` | 7,9 % | ne, jen v `aiin` a `aiir` |
+| `ch` | 6,5 % | ne; je tam `sh` a `c`, levá půlka lavice |
+| `q` | 3,2 % | ne, jen ve slově `qokar` |
+| `cth` `ckh` `cph` `cfh` | 1,2 % | ne, jen `ocfhor` ve středu |
+
+Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `e`, `ch` a `q`: `e` je druhý nejčastější znak textu a na kole samostatně nestojí ani jednou. Moje poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit)).
+
+**Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`
+
 ### Co není ověřené
 
 Je to první čtení přepisu, nic z toho není změřené proti náhodě a sken jsem znak po znaku neprocházela. Podle hlavičky přepisu psala stranu s kolem ruka 1 a celý list f66 ruka 5; i to je jen z přepisu. Rozbor dopodrobna je v plánu ([Co dál](TODO.md), bod 11).

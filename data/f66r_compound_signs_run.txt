@@ -1,0 +1,120 @@
+the book: 39026 words, 8291 kinds of word
+
+== the wheel of f57v ==
+  prstenec1: 51 items; a gallows written into a bench: none; a gallows beside a bench: soefchees (f ch), pchchy (p ch), shkeal (sh k); a with its closing sign alone: ar
+  prstenec2: 68 items; a gallows written into a bench: none; a gallows beside a bench: none; a with its closing sign alone: none
+  prstenec3: 31 items; a gallows written into a bench: none; a gallows beside a bench: ofchey (f ch), tchor (t ch); a with its closing sign alone: aiin
+  prstenec4: 35 items; a gallows written into a bench: none; a gallows beside a bench: none; a with its closing sign alone: aiin, ar
+  all four rings: 185 items
+  ring 4 from its start, as long as every item is one sign (a with its closing sign counted as one): 27 items, o v l r m aiin d @170; c f s y l k x l r @171; ar o r y t l s d y; then dar
+  of them a with its closing sign: aiin, ar
+  the transliteration of f57v, locus 13 (R): ocfhor okear
+
+== the lines of f66r ==
+  words with a gallows written into a bench: 18, 16 different
+  cthdy         7 in the book   tchdy (14)   chtdy (0)   etedy (1)
+  chckhy      141 in the book   chkchy (6)   chchky (2)   chekey (7)
+  chcpheor      1 in the book   chpcheor (1)   chchpeor (0)   chepeeor (0)
+  chctho        3 in the book   chtcho (0)   chchto (0)   cheteo (0)
+  tocpheey      1 in the book   topcheey (0)   tochpeey (0)   toepeeey (0)
+  shcthy       32 in the book   shtchy (3)   shchty (0)   shetey (2)
+  chckhhy       8 in the book   chkchhy (0)   chchkhy (0)   chekehy (0)
+  shckheody     1 in the book   shkcheody (0)   shchkeody (0)   shekeeody (0)
+  cfhol         4 in the book   fchol (2)   chfol (1)   efeol (0)
+  chcthedy      6 in the book   chtchedy (0)   chchtedy (0)   cheteedy (0)
+  sheocthy      3 in the book   sheotchy (0)   sheochty (0)   sheoetey (0)
+  chckhedy     11 in the book   chkchedy (0)   chchkedy (0)   chekeedy (4)
+  shecthy      20 in the book   shetchy (1)   shechty (0)   sheetey (2)
+  qocthedy      3 in the book   qotchedy (25)   qochtedy (0)   qoeteedy (0)
+  cphedy        8 in the book   pchedy (36)   chpedy (0)   epeedy (0)
+  shckhar       1 in the book   shkchar (0)   shchkar (0)   shekear (0)
+  the gallows, then the bench: the form is a word of the book for 8 of 16 different words
+  the bench, then the gallows: the form is a word of the book for 2 of 16 different words
+  e, the gallows, e: the form is a word of the book for 5 of 16 different words
+
+  the words of the left column with a and its closing sign as one sign (ar, al and aiin):
+  rary     r · ar · y
+  sals     s · al · s
+  qor      q · o · r
+  dary     d · ar · y
+  ykeol    y · k · e · o · l
+  saly     s · al · y
+  salf     s · al · f
+  fary     f · ar · y
+  qotesy   q · o · t · e · s · y
+  ykaly    y · k · al · y
+  doly     d · o · l · y
+  saiin    s · aiin
+  qokal    q · o · k · al
+  qolsa    q · o · l · s · a
+  raral    r · ar · al
+
+  the column of signs: 34 signs, of them longer than one sign of the transliteration: air (place 11)
+
+== the book ==
+  a gallows written into a bench: ckh 898, cth 923, cph 211, cfh 74; together 2106
+  words with one: 2095, 647 kinds of word
+  taken apart as                   words whose form the book writes    kinds of word
+  the gallows, then the bench                      1487 of 2095,  71%      219 of 647,  34%
+  the bench, then the gallows                       758 of 2095,  36%       54 of 647,   8%
+  e, the gallows, e                                 713 of 2095,  34%       52 of 647,   8%
+  the gallows, then sh                             1096 of 2095,  52%       99 of 647,  15%
+  the gallows alone                                1554 of 2095,  74%      257 of 647,  40%
+  o, the gallows, o                                 272 of 2095,  13%       29 of 647,   4%
+  the same word with the sign and taken apart:
+    cthor   43   tchor   22
+    cthy  103   tchy   28
+    cthey   51   tchey   22
+    cthol   56   tchol   18
+    ckhy   35   kchy   36
+    ckhey   28   kchey   22
+    chckhy  141   chkchy    6
+    ocfhor    1   ofchor    1
+  words that start with e: 137; words that start with a gallows written into a bench: 822
+
+== a with its closing sign ==
+  aiin   a word alone  504   anywhere in a word  3951
+  ar     a word alone  403   anywhere in a word  3470
+  ain    a word alone  113   anywhere in a word  1697
+  air    a word alone   84   anywhere in a word   598
+  aiir   a word alone   29   anywhere in a word   132
+  aiiin  a word alone   47   anywhere in a word   121
+  words of the book with at least one of ain, air, aiin, aiir: 6374 of 39026
+
+== the signs of the text and the single items of the wheel ==
+  o     25661  15.1%   a single item of rings 1 2 3 4
+  e     20430  12.0%   not a single item of the wheel
+  y     17919  10.5%   a single item of rings 1 2 3 4
+  a     14829   8.7%   a single item of rings 1
+  d     13215   7.8%   a single item of rings 1 2 3 4
+  ch    11094   6.5%   not a single item of the wheel
+  l     10659   6.3%   a single item of rings 1 2 3 4
+  k     10197   6.0%   a single item of rings 1 2 3 4
+  r      7599   4.5%   a single item of rings 1 2 4
+  n      6186   3.6%   not a single item of the wheel
+  t      6084   3.6%   a single item of rings 2 4
+  q      5436   3.2%   not a single item of the wheel
+  sh     4534   2.7%   a single item of rings 1 3
+  ii     4398   2.6%   not a single item of the wheel
+  s      2825   1.7%   a single item of rings 1 3 4
+  i      2617   1.5%   not a single item of the wheel
+  p      1465   0.9%   a single item of rings 2
+  m      1071   0.6%   a single item of rings 1 2 4
+  cth     923   0.5%   not a single item of the wheel
+  ckh     898   0.5%   not a single item of the wheel
+  f       429   0.3%   a single item of rings 1 2 4
+  ?       383   0.2%   not a single item of the wheel
+  h       278   0.2%   not a single item of the wheel
+  cph     211   0.1%   not a single item of the wheel
+  iii     184   0.1%   not a single item of the wheel
+  c       179   0.1%   a single item of rings 2 4
+  g       154   0.1%   not a single item of the wheel
+  a: 14829 of 170037, 8.7%
+  e: 20430 of 170037, 12.0%
+  n i ii iii iiii: 13386 of 170037, 7.9%
+  ch: 11094 of 170037, 6.5%
+  q: 5436 of 170037, 3.2%
+  ckh cth cph cfh: 2106 of 170037, 1.2%
+  single items of the wheel without a: 101893 of 170037, 59.9%
+  signs of the text that the wheel has as a single item: 116722 of 170037, 69%
+  single items of the wheel that the text writes under 100 times: v, x

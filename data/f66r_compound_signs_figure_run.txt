@@ -1,0 +1,36 @@
+== words of the lines of f66r with a gallows written into a bench: 18 ==
+  f66r.52   cthdy       across 803 to 937, height 486
+  f66r.52   chckhy      across 2045 to 2210, height 508
+  f66r.53   chcpheor    across 1245 to 1540, height 551
+  f66r.55   chctho      across 1703 to 1895, height 698
+  f66r.57   tocpheey    across 381 to 593, height 814
+  f66r.59   shcthy      across 632 to 785, height 941
+  f66r.59   chckhhy     across 1788 to 2037, height 969
+  f66r.66   shckheody   across 566 to 817, height 1464
+  f66r.67   cfhol       across 658 to 796, height 1586
+  f66r.71   chcthedy    across 1068 to 1299, height 1882
+  f66r.72   sheocthy    across 1093 to 1303, height 1946
+  f66r.73   chckhedy    across 1283 to 1488, height 2028
+  f66r.75   shecthy     across 1876 to 2084, height 2187
+  f66r.76   qocthedy    across 742 to 975, height 2271
+  f66r.76   shcthy      across 1619 to 1793, height 2252
+  f66r.79   cphedy      across 1970 to 2145, height 2467
+  f66r.80   shcthy      across 1443 to 1621, height 2539
+  f66r.81   shckhar     across 1240 to 1435, height 2598
+== cut from the wheel of f57v ==
+  the row, place 16, quarter 1: c at 35.4°
+  the row, place 16, quarter 2: c at 126.4°
+  the row, place 16, quarter 3: c at 211.0°
+  the row, place 16, quarter 4: c at 294.5°
+  the row, place 7, quarter 1: k at 340.6°
+  the row, place 9, quarter 1: f at 350.1°
+  the row, place 9, quarter 3: p at 175.2°
+  the row, place 11, quarter 1: t at 3.7°
+  prstenec3: tchor at 189.1°
+  prstenec3: ofchey at 335.6°
+  prstenec1: pchchy at 152.3°
+  prstenec1: soefchees at 3.1°
+  prstenec4: l r m aiin d @170; c from 312.8° over 60.6°
+  prstenec4: l r @171; ar o r y from 59.4° over 56.1°
+  prstenec3: dal @172; daiin aiin otal daro from 222.3° over 67.8°
+  the column of signs of f66r: f @169; x air d sh, cut (210, 736, 450, 1184)

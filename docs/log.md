@@ -4586,3 +4586,17 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - `scripts/scribe_transitions.py`: `MARK_PAIRS` má `l m` místo `l g`; jeho 29 tabulek v `images/spojeni/` a výpis jsem nechala ze starého čtení (liší se i čtením `y`, velikosti tabulek čtvrtého prstence se mění)
 - osm skriptů čte `data/f57v_prstence.tsv` přímo (`f57v_mark_pairs`, `f57v_marks_seam`, `f57v_items`, `f57v_device`, `f57v_wheel`, `wheel_alphabet`, `owed_tests`, `ring_strips`): `g` v nich zůstává
 - → kolo je bez `g`; měření nad dvojicí `l g` (I37, I76, I87) přeměřená nejsou
+
+### Dvě hypotézy RemoteFox o znacích textu a písmo textu proti kolu, večer 9. 10. 2026 (pokus 17; relace voynich-f0)
+
+- hypotéza 1: `cth`, `ckh`, `cph`, `cfh` nejsou na kole, takže jsou to složeniny; hypotéza 2: `ain`, `air`, `aiin`, `aiir` je jeden znak, proto je `aiin` na kole
+- `scripts/f66r_compound_signs.py`: čtyři prstence 185 položek, složený znak v žádné; na listu f57v jen `ocfhor` (lokus 13, paprsek); vysoký znak vedle lavice: `soefchees`, `pchchy`, `shkeal` (1. prstenec), `ofchey`, `tchor` (3.)
+- řádky f66r: 18 slov se složeným znakem, 16 různých; rozepsané jako vysoký znak a lavice je slovem knihy 8 ze 16, lavice a vysoký znak 2, `e`, vysoký znak, `e` 5
+- kniha: `ckh` 898, `cth` 923, `cph` 211, `cfh` 74 (2106); 2095 slov, 647 druhů; rozepsané tvary, které kniha píše jinde: vysoký znak a lavice 71 % slov (34 % druhů), lavice a vysoký znak 36 % (8 %), `e`, vysoký, `e` 34 % (8 %), vysoký a `sh` 52 % (15 %), vysoký znak sám 74 % (40 %), `o`, vysoký, `o` 13 % (4 %): míra odměňuje krátké tvary a díly neurčí
+- slova začínající `e` 137, složeným znakem 822; `cthor` 43 / `tchor` 22, `cthy` 103 / `tchy` 28, `ckhy` 35 / `kchy` 36, `chckhy` 141 / `chkchy` 6
+- čtvrtý prstenec od začátku: 27 položek, 25 jednotlivých znaků, `aiin` a `ar`, pak `dar`; sloupec znaků f66r: 34, jediná delší položka `air` (11.)
+- samotná slova v knize: `aiin` 504, `ar` 403, `ain` 113, `air` 84, `aiir` 29, `aiiin` 47; některý z `ain`/`air`/`aiin`/`aiir` má 6374 slov z 39 026
+- písmo textu (170 037 znaků) proti samostatným položkám kola: má je 69 % (bez `a` 59,9 %); nemá `e` 12,0 %, `n` a čárky 7,9 %, `ch` 6,5 %, `q` 3,2 %, složené 1,2 %; `a` (8,7 %) jen jednou v 1. prstenci před samotným `r`
+- obrázky `images/teorie/f66r_slozene_znaky.jpg` (všech 18 slov listu, `c` a vysoké znaky řady, `tchor`, `ofchey`, `pchchy`, `soefchees`, `ocfhor okear`) a `f66r_aiin_jeden_znak.jpg` (`aiin` a `ar` ve 4. prstenci, `aiin` ve 3., `air` ve sloupci listu): `scripts/f66r_compound_signs_figure.py`
+- po změně čtení `g` → `m` (voynich-13, `f660bd9`): moje výpisy stejné; tři obrázky od nočních agentů přegenerované z kopií jejich skriptů ve scratchpadu, liší se jen popiskem `l m` (`f57v_ctyri_radky_jedne_tabulky.jpg`, `f57v_stred_dvojcata.jpg`, `f57v_y_pres_stred.jpg`); archiv `data/kolo_pomucka_2026-10-09` zůstal, jak byl
+- → rámečky v `remotefox_analyza_kola.md` (list f66r), pokus 17 na pracovní stránce
