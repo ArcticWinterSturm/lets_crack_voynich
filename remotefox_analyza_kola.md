@@ -918,6 +918,19 @@ Tři `v`, která stojí v páru se znakem, vyříznutá ze skenu se sousedy, pos
 - **`vo` jde opačně:** na `o` končí 2 slova, začíná jím 15. To místo navíc nemusí být `v` a `o`: stříška a malá smyčka tam vypadají jako díly znaku 169 v obráceném pořadí ([číslované znaky](#cislovane-znaky-na-listu-a-na-kole)).
 - **Slova s tím koncem má vedle sebe jen `vs`:** před ním stojí `soeos`, dvě položky za ním `okees`. U `v` `r` je nejbližší slovo na `r` až `qokar`, o tři položky dál.
 
+> ?? **RemoteFox, hypotéza:** Nebo je `v` v páru nějak zkažené `a`. U `vs` `ar` by se nabízelo spíš `as` `ar`.
+
+| pár | čtený s `a` | v knize slovo samo | v knize končí slovo | na kole jako položka |
+|---|---|---|---|---|
+| `vs` | `as` | 11krát | 65krát | ne |
+| `v` `r` | `ar` | 403krát | 2 790krát | první a čtvrtý prstenec |
+| `vo` | `ao` | nikdy | jednou | ne |
+
+- **U `v` `r` to dá běžné slovo,** které kolo jako položku už má. První prstenec by pak měl `ar` třikrát: `ar` za `vs`, `a` `r` před `opaiin` a tohle před `okeey`.
+- **`as` `ar` by byl týž konec ve dvou podobách vedle sebe.** `s` a `r` jsou jeden koncový tah, na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)), a za `a` stojí skoro vždy `r`: `as` je v knize samo 11krát, `ar` 403krát.
+- **U `vo` to nesedí:** `ao` kniha nepíše.
+- **Tvar od oka, z výřezu výš:** `v` ve `vs` je otevřená stříška s háčkem u levé nožky, `a` v `ar` hned vedle má smyčku zavřenou. Neměřeno, z jednoho výřezu to rozhodnout nejde.
+
 Počty jsou jen z kola a bez srovnání s náhodou; na `r` a `s` končí v celé knize slov hodně. `?` a `*` od sebe na kole odlišit nejde. Vzorec potřebuje text, na který se pouští, a ten neznáme: co by `vs` a `v` `r` vybíraly na listu f66r, zkoušeno není.
 
 ### Čím je psané kolo samo
@@ -1079,6 +1092,8 @@ Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára
 
 ### Dvě hypotézy o znacích textu: vysoký znak v lavici a `aiin`
 
+#### Vysoký znak v lavici jako složenina
+
 > ?? **RemoteFox, hypotéza:** Ty úchylné znaky (`cth`, `cph`, `ckh`, `cfh`) nejsou na šifrovacím kolečku, takže to bude nějaká sloučenina, něco jako „ae“ psané jedním znakem.
 
 ![Slova listu f66r s vysokým znakem vepsaným do lavice vyříznutá ze skenu, pod nimi znak c a vysoké znaky z řady kola, slova kola s vysokým znakem vedle lavice a nápis ze středu kola](images/teorie/f66r_slozene_znaky.jpg)
@@ -1092,6 +1107,8 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 - **Jak znak vypadá.** RemoteFox ho na barevném tisku čte jako `e`, vysoký znak, `e`: u `cthdy` má v přepisu poznámku „looks more like `etedy`“. Přepis na kole váhá stejně, u `ofchey` vede vedle `che` druhé čtení `eee`.
 - **Z čeho je složený, počítání neurčí.** Rozepsaný jako vysoký znak a lavice dá slovo, které kniha píše i jinde, u 71 % slov, jako `e`, vysoký znak, `e` u 34 %. Jenže s lavicí prostě vypuštěnou to vyjde u 74 %: krátký tvar je slovem skoro vždy. Čtení `e`, vysoký znak, `e` má jeden důsledek navíc: složeným znakem začíná 822 slov knihy, na `e` jich začíná 137.
 
+#### `ain`, `air`, `aiin`, `aiir` jako jeden znak
+
 > ?? **RemoteFox, hypotéza:** Něco podezřelého je na `ain` / `air` / `aiin` / `aiir`. Podle mě je to jeden znak: píše se jako víc věcí, ale chová se jako jeden. Proto je `aiin` na šifrovacím kolečku.
 
 ![Čtvrtý prstenec kola kolem aiin a kolem ar, třetí prstenec kolem aiin a sloupec znaků listu f66r kolem air](images/teorie/f66r_aiin_jeden_znak.jpg)
@@ -1104,7 +1121,9 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 - **Otevřené:** jestli jsou to čtyři různé znaky, nebo jeden psaný čtyřmi způsoby. Na kole samostatně stojí jen `aiin` a `ar`, ve sloupci listu jen `air`.
 - **Celá rodina v jedné tabulce** (`a`, žádná až tři čárky, konec `n`, `r`, `l` nebo `m`; drží 96 % všech `a` knihy) je v gramatice: [rodina znaku `a`](docs/gramatika/rodina_a.md).
 
-**Co stejný krok říká o zbytku písma.** Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to samostatný znak není. Vzala jsem tak všechny znaky, které kniha píše, a podívala se, které z nich má kolo jako položku samu pro sebe:
+#### Co stejný krok říká o zbytku písma
+
+Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to samostatný znak není. Vzala jsem tak všechny znaky, které kniha píše, a podívala se, které z nich má kolo jako položku samu pro sebe:
 
 | znaky textu | kolik znaků textu to je | samostatně na kole |
 |---|---|---|

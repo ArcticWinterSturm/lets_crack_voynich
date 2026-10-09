@@ -44,7 +44,7 @@ Tvary s `n` a `m` slovo skoro vždy končí. `ar`, `al` a `air` stojí i uvnitř
 
 ![Čtvrtý prstenec kola kolem aiin a kolem ar, třetí prstenec kolem aiin a sloupec znaků listu f66r kolem air](../../images/teorie/f66r_aiin_jeden_znak.jpg)
 
-Ve čtvrtém prstenci kola na f57v stojí `aiin` a `ar` mezi jednotlivými znaky, ve třetím stojí `aiin` samo a ve sloupci znaků na listu f66r stojí `air` ([analýza kola](../../remotefox_analyza_kola.md#dve-hypotezy-o-znacich-textu-vysoky-znak-v-lavici-a-aiin)). Písař je tedy třikrát dal na místo, kde jinak stojí jeden znak. `al` a `am` na kole samy nestojí.
+Ve čtvrtém prstenci kola na f57v stojí `aiin` a `ar` mezi jednotlivými znaky, ve třetím stojí `aiin` samo a ve sloupci znaků na listu f66r stojí `air` ([analýza kola](../../remotefox_analyza_kola.md#ain-air-aiin-aiir-jako-jeden-znak)). Písař je tedy třikrát dal na místo, kde jinak stojí jeden znak. `al` a `am` na kole samy nestojí.
 
 ## Co je otevřené
 

@@ -21,6 +21,10 @@ Beside    The `v` that stand in a pair with a sign (PAIRED: `vs`, `v` `r`, `vo`)
           row are left out (RemoteFox, 9 Oct 2026: "this only in pairs"). Printed: the item before and after
           each pair, and the words of rings 1, 3 and 4 that end in the sign of the pair and that begin with
           it (what "anything, then the sign" would pick on the wheel itself).
+As `a`     The same pairs with the `v` read as an `a` that came out wrong (RemoteFox, 9 Oct 2026: `vs ar`
+          would rather be `as ar`): what each pair then spells, how often the book writes that as a word
+          alone and at the end of a word (the text as written, every kind of locus), and where the wheel
+          has it already.
 Reading   f57v_reading.joined (ours, not the transliteration); the angle of a `v` inside an item of two signs
           is its share of the item, not measured ink (f57v_quarters.places_of_sign).
 
@@ -34,12 +38,14 @@ from __future__ import annotations
 
 import math
 import corpus
+import metrics
 import f57v_quarters as quarters
 import f57v_turntable as wheel
 from PIL import Image
 from PIL import ImageDraw
 from PIL import ImageFont
 from f57v_reading import Item
+from collections import Counter
 from f57v_reading import joined
 from dataclasses import dataclass
 from theory_page_figures import at
@@ -114,6 +120,15 @@ def main() -> None:
         ending = [word for word in words if corpus.glyphs_of(word, False)[-1] == sign]
         beginning = [word for word in words if corpus.glyphs_of(word, False)[0] == sign]
         print(f"`v` + `{sign}`: words ending in `{sign}`: {len(ending)} ({' '.join(ending)}); beginning with `{sign}`: {len(beginning)} ({' '.join(beginning)})")
+
+    book = Counter("".join(word) for token in corpus.tokens() for word in corpus.words_of(token, metrics.STACKS["written"]))
+    on_wheel = [(name, text) for name in RINGS for text, _, _ in items[name]]
+    print(f"\nthe `v` of a pair read as `a`; the book: {sum(book.values())} words")
+    for place in paired:
+        spelled = "a" + sign_after(items, place)
+        ending = sum(count for word, count in book.items() if word.endswith(spelled))
+        standing = [f"ring {name[-1]}" for name, text in on_wheel if text == spelled]
+        print(f"{place.item}{'' if len(place.item) > 1 else ' ' + sign_after(items, place)} -> `{spelled}`: a word alone {book[spelled]} times, ends a word {ending} times; on the wheel as an item: {', '.join(standing) or 'nowhere'}")
 
     print(f"\nwritten: {ARROWS}, {INSERTION}, {BESIDE}")
 

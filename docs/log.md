@@ -4650,3 +4650,11 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - po rukou v tabulce: 94,6 / 97,4 / 97,3 / 94,0 / 94,1 %; podíl `ain` z `ain` + `aiin`: 16 / 39 / 36 / 14 / 18 %
 - čísla z rozhovoru (14 829 `a`, 14 231 v tabulce) byla z jednorázového čtení přepisu včetně nečitelných slov; platí čísla výpisu
 - → teorie s tabulkou na `docs/gramatika/rodina_a.md`, FAKTA P52; počítání bez nuly a kontroly
+
+### `v` v páru čtené jako zkažené `a` (`scripts/f57v_v_arrows_figure.py`, `data/f57v_v_arrows_figure_run.txt`; hlavní relace 9. 10. 2026 na pokyn RemoteFox)
+
+- RemoteFox: u „v jako proměnná“ přidat teorii, že to může být zmršené `a`; u `vs ar` by se nabízelo spíš `as ar`
+- kniha, jak je psána, všechny druhy míst, 38 718 slov: `as` samo 11krát, končí slovo 65krát; `ar` samo 403krát, končí slovo 2 790krát; `ao` samo 0krát, končí slovo jednou
+- na kole jako položka: `ar` v prvním a čtvrtém prstenci, `as` a `ao` nikde
+- → druhý rámeček v oddílu „`v` jako proměnná“ s tabulkou; tvar jen od oka z výřezu
+- týž commit: v oddílu „Dvě hypotézy o znacích textu“ stránky analýzy kola mají obě hypotézy a společná část vlastní nadpisy (RemoteFox: rámečku o `ain` / `air` / `aiin` / `aiir` dát nadpis); odkaz ze stránky rodiny `a` míří na ten nadpis
