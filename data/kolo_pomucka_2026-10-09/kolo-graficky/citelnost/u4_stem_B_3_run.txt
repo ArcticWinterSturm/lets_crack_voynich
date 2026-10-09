@@ -1,0 +1,55 @@
+# form stem, hands B: 2414 lines, 22302 words
+
+## g_vnitrek: 22302 units, 30 different
+  most written, in order: … - k kee che she t ke a ka tee te ch l
+  the stream starts: … … - … … pche - … che … … che te - … l - … … … kee lche a - shee - - - ke cheo te ke te … - … - … - she
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     6.25 / 5.31   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    5.68 / 5.54   (3.09)
+    oldczech_bible_kladrubska_pentateuch           6.57 / 6.01   (3.39)
+    enhg_rationale_divinorum_officiorum            5.25 / 5.51   (3.27)
+    castilian_barrientos_suenos_adivinanza         6.23 / 5.80   (2.93)
+    occitan_flamenca                               5.89 / 5.64   (3.12)
+    hebrew_yehuda_halevi_kuzari                    5.47 / 4.54   (3.70)
+    arabic_ibn_nafis_shamil                        5.33 / 5.08   (3.23)
+    greekvern_chronicle_of_morea                   6.48 / 6.38   (3.01)
+    reads, strict, hebrew_yehuda_halevi_kuzari: ההוההץוהאההאכוהחוהההלםרועווובגכבכהוהוהושההוצוהלבההבצבושהווזוההוושלתוווכלבהצב?וווהלההו?גןאהוהוסשץההזההבכווהבוהאצהוההכואכףהבהההוגפבההגתהככץהצוההשואאוהוא
+    reads, loose, hebrew_yehuda_halevi_kuzari: ההוההמוהרההרנוהאוהההבקמושווושםנשנהוהוהותההוחוהבשההשחשותהווזוההוותבמווונבשהחשדוווהבההויםארהוהוצתמההזההשנווהשוהרחהוההנורנגהשהההוםאשההםמהננמהחוההתוררוהור
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 5.42
+  (115 s)
+
+## h_vse_z_kotouce: 59514 units, 13 different
+  most written, in order: o y d k l aiin t ar r s p m f
+  the stream starts: o k y o d r o y o f o d y p y y p d y aiin o f o y d o d y y k t y d y y t d y d y
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     3.98 / 4.28   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.15 / 4.68   (3.09)
+    oldczech_bible_kladrubska_pentateuch           4.16 / 4.42   (3.39)
+    enhg_rationale_divinorum_officiorum            4.27 / 4.46   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.08 / 4.58   (2.93)
+    occitan_flamenca                               3.91 / 4.19   (3.12)
+    hebrew_yehuda_halevi_kuzari                    3.71 / 3.85   (3.70)
+    arabic_ibn_nafis_shamil                        4.28 / 4.30   (3.23)
+    greekvern_chronicle_of_morea                   4.15 / 4.13   (3.01)
+    reads, strict, hebrew_yehuda_halevi_kuzari: ותיוהאויוםוהיריירהימוםויהוהייתשיהיישהיהישהילעומשישהיולוייתהיולהיהלייעמעותהיועישהיותהיישהיתהיהמוהנעלהיעמהיהיהיעיהמשהיותהיותהישיאהיותהיוותהיהבוירעהעעמרה
+    reads, loose, hebrew_yehuda_halevi_kuzari: ואהויתוהועויהכההכיהמועוהיויההארהיההריהיהריהלשומרהריהולוההאיהוליהילההשמשואיהושהריהואיההריהאיהימוינשליהשמיהיהיהשהימריהואיהואיהרהתיהואיהוואיהיבוהכשיששמכי
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.22
+  (10 s)
+
+## i_kroky_po_rade: 54686 units, 13 different
+  most written, in order: o y d l r k f t m 169 v x 171
+  the stream starts: o k y o d r o y o f o d y f y y f d y o f o y v o d y y m 169 y d y y 169 d y d y 169
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.20 / 4.36   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.59 / 4.67   (3.09)
+    oldczech_bible_kladrubska_pentateuch           4.28 / 4.39   (3.39)
+    enhg_rationale_divinorum_officiorum            4.37 / 4.53   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.26 / 4.71   (2.93)
+    occitan_flamenca                               3.87 / 4.04   (3.12)
+    hebrew_yehuda_halevi_kuzari                    3.68 / 3.76   (3.70)
+    arabic_ibn_nafis_shamil                        4.19 / 4.28   (3.23)
+    greekvern_chronicle_of_morea                   4.35 / 4.49   (3.01)
+    reads, strict, hebrew_yehuda_halevi_kuzari: וליוהבויותוהיתייתהיותוימוהיישניהיינהיהינהיאורינהיואוייתהיואהיהאייושהיוינהיושהיינהישהיהוהשאהיהיהיהייהנהיותהיושהיניבהיושהיוושהיהבויתהתהיתיהאהיבההיותהיות
+    reads, loose, hebrew_yehuda_halevi_kuzari: ותיוהאויומוהימיימהיומוינוהיישריהיירהיהירהילובירהיולויימהיולהיהלייושהיוירהיושהיירהישהיהוהשלהיהיהיהייהרהיומהיושהיריאהיושהיוושהיהאוימהמהימיהלהיאההיומהיומ
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.14
+  (9 s)

@@ -1,0 +1,125 @@
+=== QUARTER 1: row 308.6..43.1; ninth f 350.1; tenth 169v 356.7
+  ring 1 axis at ninth sign  350.1  on it: -
+      before: okees(3)  ar(10)  vs(16)  soeos*(23)  saly(34)  v(41)  saiin(48)  sher(58)
+      after:  o(2)  d(5)  soefchees(13)  l(20)  g(23)  sos*(28)  okey(34)  defo(43)  f(48)  o(51)  rkedam(58)
+  ring 1 axis at gap 9|10    353.1  on it: -
+      before: o(1)  okees(6)  ar(14)  vs(19)  soeos*(26)  saly(37)  v(44)  saiin(51)
+      after:  d(2)  soefchees(10)  l(17)  g(20)  sos*(25)  okey(31)  defo(40)  f(45)  o(48)  rkedam(55)
+  ring 1 axis at tenth sign  356.7  on it: -
+      before: d(2)  o(5)  okees(10)  ar(17)  vs(22)  soeos*(30)  saly(40)  v(48)  saiin(55)
+      after:  soefchees(6)  l(14)  g(16)  sos*(22)  okey(28)  defo(36)  f(42)  o(44)  rkedam(51)
+  ring 3 axis at ninth sign  350.1  on it: -
+      before: shes(1)  ofchey(14)  otey(29)  daiin(40)  v(56)
+      after:  o(7)  d(13)  okeeod(24)  l(33)  o(38)  lkeeol(49)
+  ring 3 axis at gap 9|10    353.1  on it: -
+      before: shes(5)  ofchey(18)  otey(32)  daiin(43)
+      after:  o(4)  d(10)  okeeod(21)  l(30)  o(35)  lkeeol(46)
+  ring 3 axis at tenth sign  356.7  on it: o
+      before: shes(8)  ofchey(21)  otey(35)  daiin(47)
+      after:  d(6)  okeeod(17)  l(27)  o(31)  lkeeol(42)
+  ring 4 axis at ninth sign  350.1  on it: -
+      before: aiin(7)  m(20)  r(27)  l(35)  v(43)  o(49)
+      after:  d(5)  170(12)  c(20)  f(27)  s(34)  y(42)  l(48)  k(57)
+  ring 4 axis at gap 9|10    353.1  on it: -
+      before: aiin(10)  m(23)  r(30)  l(38)  v(46)  o(53)
+      after:  d(2)  170(9)  c(17)  f(24)  s(31)  y(39)  l(45)  k(53)
+  ring 4 axis at tenth sign  356.7  on it: -
+      before: d(2)  aiin(14)  m(26)  r(33)  l(42)  v(50)  o(56)
+      after:  170(5)  c(13)  f(20)  s(28)  y(35)  l(41)  k(50)  x(58)
+
+=== QUARTER 2: row 46.2..133.0; ninth f 85.0; tenth 169v 90.3
+  ring 1 axis at ninth sign   85.0  on it: -
+      before: ddal(3)  sar(13)  ofol(20)  sh(28)  rkedam(37)  o(44)  f(46)  defo(52)
+      after:  yty*(7)  s(13)  y(16)  daiir(23)  otey(32)  dshdy(42)  dkals(53)
+  ring 1 axis at gap 9|10     88.0  on it: -
+      before: ddal(6)  sar(16)  ofol(23)  sh(31)  rkedam(40)  o(47)  f(49)
+      after:  yty*(4)  s(10)  y(13)  daiir(20)  otey(29)  dshdy(39)  dkals(50)
+  ring 1 axis at tenth sign   90.3  on it: -
+      before: ddal(9)  sar(18)  ofol(26)  sh(33)  rkedam(42)  o(49)  f(52)
+      after:  yty*(2)  s(7)  y(11)  daiir(18)  otey(27)  dshdy(36)  dkals(47)
+  ring 3 axis at ninth sign   85.0  on it: -
+      before: aros(2)  yf(14)  dkedar(29)  lkeeol(46)
+      after:  s(8)  y(13)  chedaiin(26)  k(41)  eeety(51)
+  ring 3 axis at gap 9|10     88.0  on it: -
+      before: aros(5)  yf(17)  dkedar(32)  lkeeol(49)
+      after:  s(5)  y(10)  chedaiin(23)  k(38)  eeety(48)
+  ring 3 axis at tenth sign   90.3  on it: -
+      before: aros(8)  yf(19)  dkedar(34)  lkeeol(51)
+      after:  s(2)  y(7)  chedaiin(21)  k(36)  eeety(46)
+  ring 4 axis at ninth sign   85.0  on it: -
+      before: 171*(5)  r(15)  l(23)  x(30)  k(38)  l(47)  y(53)
+      after:  ar(5)  o(14)  r?(21)  y(28)  t(37)  l(44)  s(52)
+  ring 4 axis at gap 9|10     88.0  on it: -
+      before: 171*(8)  r(18)  l(26)  x(33)  k(41)  l(50)
+      after:  ar(2)  o(11)  r?(18)  y(25)  t(34)  l(40)  s(49)
+  ring 4 axis at tenth sign   90.3  on it: ar
+      before: 171*(11)  r(21)  l(28)  x(35)  k(44)  l(52)
+      after:  o(9)  r?(16)  y(23)  t(31)  l(38)  s(47)
+
+=== QUARTER 3: row 135.2..218.4; ninth p 175.2; tenth 169v 180.7
+  ring 1 axis at ninth sign  175.2  on it: -
+      before: opaiin(5)  r(12)  a(16)  pchchy(23)  oty(29)  dkals(38)  dshdy(49)
+      after:  dal(3)  karody(12)  v(21)  r(24)  okeey(31)  daram(41)
+  ring 1 axis at gap 9|10    178.1  on it: dal
+      before: opaiin(8)  r(15)  a(19)  pchchy(26)  oty(32)  dkals(40)
+      after:  karody(9)  v(18)  r(21)  okeey(28)  daram(38)  qokar(49)
+  ring 1 axis at tenth sign  180.7  on it: -
+      before: dal(2)  opaiin(10)  r(17)  a(21)  pchchy(28)  oty(35)  dkals(43)
+      after:  karody(7)  v(16)  r(19)  okeey(25)  daram(35)  qokar(46)
+  ring 3 axis at ninth sign  175.2  on it: -
+      before: deeodal(14)  x(27)  eeety(39)  k(49)
+      after:  vo(1)  tchor(14)  sh(26)  kedar(39)
+  ring 3 axis at gap 9|10    178.1  on it: -
+      before: vo(2)  deeodal(16)  x(29)  eeety(42)
+      after:  tchor(11)  sh(23)  kedar(36)  dal(49)
+  ring 3 axis at tenth sign  180.7  on it: -
+      before: vo(4)  deeodal(19)  x(32)  eeety(44)
+      after:  tchor(8)  sh(20)  kedar(33)  dal(46)
+  ring 4 axis at ninth sign  175.2  on it: -
+      before: dar(9)  y(22)  d(29)  s(38)  l(47)
+      after:  teodar(11)  otodal(38)
+  ring 4 axis at gap 9|10    178.1  on it: -
+      before: dar(12)  y(25)  d(32)  s(41)
+      after:  teodar(8)  otodal(35)
+  ring 4 axis at tenth sign  180.7  on it: -
+      before: dar(14)  y(28)  d(34)  s(43)
+      after:  teodar(6)  otodal(33)
+
+=== QUARTER 4: row 219.8..300.0; ninth p 254.9; tenth 169v 260.6
+  ring 1 axis at ninth sign  254.9  on it: l
+      before: o(3)  d(6)  okal(11)  okal(19)  qokar(28)  daram(39)  okeey(49)
+      after:  shkeal(8)  dydas(20)  o(27)  k(31)  sher(38)  saiin(47)
+  ring 1 axis at gap 9|10    258.1  on it: -
+      before: l(3)  o(6)  d(9)  okal(14)  okal(22)  qokar(31)  daram(42)
+      after:  shkeal(5)  dydas(17)  o(24)  k(28)  sher(34)  saiin(44)  v(51)
+  ring 1 axis at tenth sign  260.6  on it: -
+      before: l(5)  o(8)  d(12)  okal(17)  okal(24)  qokar(34)  daram(45)
+      after:  shkeal(3)  dydas(14)  o(22)  k(25)  sher(32)  saiin(41)  v(49)
+  ring 3 axis at ninth sign  254.9  on it: -
+      before: daiin(7)  172(20)  dal(28)  kedar(41)
+      after:  aiin(6)  otal(18)  daro(30)  v(39)
+  ring 3 axis at gap 9|10    258.1  on it: -
+      before: daiin(10)  172(23)  dal(31)  kedar(44)
+      after:  aiin(2)  otal(15)  daro(27)  v(36)
+  ring 3 axis at tenth sign  260.6  on it: aiin
+      before: daiin(13)  172(25)  dal(34)  kedar(47)
+      after:  otal(12)  daro(24)  v(33)  daiin(50)
+  ring 4 axis at ninth sign  254.9  on it: -
+      before: sheky(19)  otodal(42)
+      after:  oteeody(4)  x(20)  s(27)  l(31)  o(46)
+  ring 4 axis at gap 9|10    258.1  on it: oteeody
+      before: sheky(22)  otodal(45)
+      after:  x(17)  s(24)  l(28)  o(43)  v(49)
+  ring 4 axis at tenth sign  260.6  on it: -
+      before: oteeody(2)  sheky(24)  otodal(47)
+      after:  x(14)  s(21)  l(26)  o(40)  v(46)
+
+PALINDROMES ON THE WHEEL
+  ring 1 soeos 323.5..330.8 middle 327.1
+  ring 1 sos 16.1..20.5 middle 18.3
+  ring 1 yty 89.5..94.3 middle 91.9
+  ring R 171 20.9..26.4 middle 23.6
+  ring R 171 110.8..117.7 middle 114.2
+  ring R 171 197.8..204.2 middle 200.9
+  ring R 171 281.2..287.9 middle 284.6
+  ring 4 171 74.3..85.0 middle 79.7

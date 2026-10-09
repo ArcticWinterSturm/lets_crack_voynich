@@ -1,0 +1,22 @@
+## candidate 1: f and p in the half of the row (of 9)
+  real wheel 9; the other 719 registrations usually 5 (from 0 to 9); as high as the real wheel at 161 of 719
+  those registrations (turn in degrees): 0.5 to 62.5, 342.0 to 359.5
+
+## candidate 2: rest begins with an item under the place, with steps (of 31)
+  real wheel 6; the other 719 registrations usually 0 (from 0 to 8); as high as the real wheel at 19 of 719
+  those registrations (turn in degrees): 0.5 to 5.0, 95.5, 97.0 to 97.5, 181.0, 183.5, 267.5, 274.0 to 275.0
+
+## candidate 3: the searcher's assignment (of 17)
+  real wheel 14; the other 719 registrations usually 2 (from 0 to 15); as high as the real wheel at 30 of 719
+  those registrations (turn in degrees): 0.5 to 11.5, 356.5 to 359.5
+
+## candidate 3: assignment looked for anew (of 17)
+  real wheel 14; the other 719 registrations usually 12 (from 10 to 15); as high as the real wheel at 159 of 719
+  those registrations (turn in degrees): 0.5 to 11.5, 88.5 to 90.0, 103.0 to 111.5, 178.0 to 190.5, 192.5 to 200.5, 262.5 to 285.5, 348.0 to 359.5
+
+## candidate 2 with e ignored (the tall sign alone names the place; of 31)
+  real wheel 5; the other 719 registrations usually 0 (from 0 to 8); as high as the real wheel at 28 of 719
+  those registrations: 0.5 to 5.0, 82.0 to 83.5, 95.5, 186.5, 191.5 to 192.0, 267.0 to 267.5, 272.0 to 275.0, 358.5
+  the words that fit with e ignored: ofol, karody, qokar, dkedar, kedar
+  the words that fit with the steps: ofol, karody, qokar, lkeeol, dkedar, kedar
+  words of the wheel where an e follows the tall sign (where the step matters): 13: okees okey rkedam otey okeey shkeal otey okeeod lkeeol dkedar kedar teodar oteeody

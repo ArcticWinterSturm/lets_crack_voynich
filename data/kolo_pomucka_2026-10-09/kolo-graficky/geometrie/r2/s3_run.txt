@@ -1,0 +1,10 @@
+variant                            rary   sals   qor    dary   ykeol  saly   salf   fary   qotesy ykaly  doly   saiin  qokal  qolsa  raral 
+as measured                        o      l      d      r      v?     k      f      169v   t      170    171    171    y      c      172   
+spine -40                          o      l      d      r      v      k      f      169v   t      170    171    171    y      c      172   
+spine +40                          l      l      d      v      x?     k      f      169v   t      170    171    171    y      c      172   
+leaf -15 down                      o      l      d      r      v      k      m      169v   t      170    171    171    y      c      172   
+leaf +15 down                      o?     l      d      r      x?     k      f      169v   r?     170    171    171    y      c      172   
+start of the word                  o      l      d      r      v      k      f      169v   t      170    171    171    y      c      172   
+end of the word                    l      l      d      v      x?     k      f      169v   t      170    171    171    y      c      c     
+pivot in the eye of the rosette    o      l      d      r      v?     k      f      169v   t      170    171    171    y      c      172   
+sign column distance (x=310)       l      d      r      v      x      k      f      169v   t      170    170    171    y      c?     c     

@@ -1,0 +1,22 @@
+## the entry: place of the row, its sign, the letter put on it
+  1:o=b  2:l=c  3:d=d  4:r=f  5:v=g  6:x=h  7:k=l  8:m=m  9:f=n  10:169v=p  11:t=q  12:r?=r  13:170=s  14:171=t  15:y=u  16:c=x  17:172=z
+  vowel -> quarter: a 1, e 2, i 3, o 4
+
+## aqua step by step
+  ha (bare): place 6 (sign x), quarter 1: ring 3 ofchey, ring 1 vs, ring 4 m
+  qa (echo): place 11 (sign t), quarter 1: ring 3 d, ring 1 soefchees, ring 4 170
+  ua (own): place 15 (sign y), quarter 1: ring 3 o, ring 1 defo, ring 4 y
+
+## the nine words
+  aqua    ha qa ua       ring 3: ofchey d o                       ring 1: vs soefchees defo              ring 4: m 170 y
+  rosa    ro sa          ring 3: otal okeeod                      ring 1: dydas sos                      ring 4: x f
+  herba   he ra ba       ring 3: yf okeeod daiin                  ring 1: sar l v                        ring 4: r c v
+  radix   ra di xi       ring 3: okeeod x kedar                   ring 1: l oty daram                    ring 4: c d otodal
+  folia   fo li ha       ring 3: dal deeodal ofchey               ring 1: qokar opaiin vs                ring 4: sheky dar m
+  vinum   ui ni uo mi    ring 3: kedar vo v deeodal               ring 1: okeey opaiin sher opaiin       ring 4: otodal teodar l dar
+  oleum   ho le uo me    ring 3: 172 yf v aros                    ring 1: okal sar sher ddal             ring 4: sheky 171 l 171
+  calida  ca li da       ring 3: daiin deeodal otey               ring 1: saly opaiin saly               ring 4: l dar r
+  sicca   si ca ca       ring 3: tchor daiin daiin                ring 1: v saly saly                    ring 4: teodar l l
+
+## the paragraph of the herbal read from ring 3: 240 cells, 28 different things written
+  ofchey tchor tchor v deeodal okeeod vo vo v deeodal shes tchor eeety sh v tchor deeodal v lkeeol l ofchey d o okeeod yf chedaiin deeodal vo ofchey d o ofchey deeodal deeodal v daiin shes l ofchey tchor

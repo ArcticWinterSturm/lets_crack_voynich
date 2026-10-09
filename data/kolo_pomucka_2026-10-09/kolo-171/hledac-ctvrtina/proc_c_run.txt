@@ -1,0 +1,390 @@
+== the first and the last word of each quarter on rings 1, 3 and 4 ==
+  q1: starts saly daiin aiin   ends defo lkeeol aiin
+  q2: starts rkedam dkedar   ends dshdy chedaiin
+  q3: starts dkals eeety dar   ends daram kedar otodal
+  q4: starts qokar dal sheky   ends saiin daro oteeody
+
+== the first word of the line against the first words of the quarter ==
+  line  1 y   q2  pdaiin       1.00 0.17 0.50 0.50  
+  line  2 o   q4  sair         0.50 0.17 0.50 0.25  
+  line  3 s   q1  ykshedy      0.20 0.17 0.40 0.40  
+  line  4 sh  q3  shdy         0.25 0.17 0.33 0.50  
+  line  5 y   q2  qokeeody     0.14 0.29 0.29 0.43  
+  line  6 d   q1  ykeeody      0.17 0.33 0.33 0.33  
+  line  7 o   q4  dsheol       0.20 0.33 0.20 0.40  
+  line  8 f   q1  tocpheey     0.25 0.17 0.25 0.25  
+  line 12 d   q1  qokchey      0.17 0.00 0.33 0.50  
+  line 13 sh  q3  ol           0.25 0.00 0.20 0.33  
+  line 14 y   q2  pchof        0.00 0.00 0.00 0.25  
+  line 15 f   q1  dalcheeeky   0.43 0.14 0.43 0.57  
+  line 16 f   q1  dor          0.25 0.33 0.67 0.40  
+  line 17 y   q2  shor         0.00 0.17 0.33 0.40  
+  line 18 d   q1  psheody      0.20 0.17 0.40 0.60  
+  line 19 s   q1  sairol       0.33 0.00 0.33 0.33  
+  line 20 f   q1  tosheo       0.00 0.17 0.00 0.25  
+  line 24 o   q4  ysheeod      0.00 0.17 0.20 0.40  
+  line 26 l   q4  tcheo        0.00 0.17 0.20 0.50  
+  line 29 o   q4  dor          0.25 0.33 0.67 0.40  
+  line 32 d   q1  lchey        0.25 0.17 0.25 0.50  
+  fits at 0 of 21; quarters dealt again usually 1 (as many or more in 2000 of 2000); dealt inside paragraphs usually 0 (2000 of 2000)
+
+== the last word of the line against the last words of the quarter ==
+  line  1 y   q2  okedals      0.43 0.43 0.71 0.43  
+  line  2 o   q4  qokshd       0.00 0.20 0.33 0.33  
+  line  3 s   q1  chckhy       0.00 0.50 0.00 0.17  
+  line  4 sh  q3  qoteykolar   0.40 0.10 0.40 0.40  
+  line  5 y   q2  kodary       0.20 0.40 0.67 0.60  
+  line  6 d   q1  rotaiin      0.50 0.50 0.17 0.50  
+  line  7 o   q4  sheodaiin    0.43 0.86 0.43 0.43  
+  line  8 f   q1  okyd         0.20 0.00 0.50 0.50  
+  line 12 d   q1  okedy        0.40 0.25 0.33 0.67  
+  line 13 sh  q3  daiin        0.75 0.67 0.40 0.75  
+  line 14 y   q2  ofaram       0.17 0.00 0.67 0.33  
+  line 15 f   q1  sheorcheal   0.25 0.25 0.38 0.12  
+  line 16 f   q1  ry           0.00 0.25 0.20 0.25  
+  line 17 y   q2  qokoralshes  0.20 0.10 0.50 0.20  
+  line 18 d   q1  dair         0.50 0.50 0.40 0.50  
+  line 19 s   q1  dolarshydor  0.20 0.30 0.30 0.40  
+  line 20 f   q1  oly          0.20 0.25 0.17 0.33  
+  line 24 o   q4  cheodor      0.33 0.33 0.50 0.33  
+  line 26 l   q4  rol          0.40 0.00 0.33 0.25  
+  line 29 o   q4  lodaiin      0.50 0.67 0.33 0.50  
+  line 32 d   q1  shckhar      0.00 0.33 0.40 0.25  
+  fits at 0 of 21; quarters dealt again usually 2 (as many or more in 2000 of 2000); dealt inside paragraphs usually 1 (2000 of 2000)
+
+== the first word of the line against the last words of the quarter ==
+  line  1 y   q2  pdaiin       0.75 0.67 0.40 0.75  
+  line  2 o   q4  sair         0.50 0.33 0.20 0.75  fits saiin
+  line  3 s   q1  ykshedy      0.20 0.40 0.17 0.33  
+  line  4 sh  q3  shdy         0.00 0.75 0.20 0.33  
+  line  5 y   q2  qokeeody     0.43 0.29 0.43 0.86  
+  line  6 d   q1  ykeeody      0.50 0.33 0.33 0.83  
+  line  7 o   q4  dsheol       0.60 0.40 0.20 0.40  
+  line  8 f   q1  tocpheey     0.20 0.25 0.33 0.50  
+  line 12 d   q1  qokchey      0.17 0.33 0.17 0.33  
+  line 13 sh  q3  ol           0.40 0.00 0.33 0.17  
+  line 14 y   q2  pchof        0.25 0.25 0.17 0.17  
+  line 15 f   q1  dalcheeeky   0.29 0.43 0.29 0.29  
+  line 16 f   q1  dor          0.25 0.25 0.40 0.50  
+  line 17 y   q2  shor         0.20 0.25 0.20 0.25  
+  line 18 d   q1  psheody      0.33 0.50 0.33 0.67  
+  line 19 s   q1  sairol       0.33 0.00 0.33 0.50  
+  line 20 f   q1  tosheo       0.40 0.25 0.33 0.50  
+  line 24 o   q4  ysheeod      0.40 0.20 0.17 0.50  
+  line 26 l   q4  tcheo        0.50 0.33 0.20 0.33  
+  line 29 o   q4  dor          0.25 0.25 0.40 0.50  
+  line 32 d   q1  lchey        0.40 0.50 0.00 0.33  
+  fits at 1 of 21; quarters dealt again usually 2 (as many or more in 1934 of 2000); dealt inside paragraphs usually 2 (1875 of 2000)
+
+== the last word of the line against the first words of the quarter ==
+  line  1 y   q2  okedals      0.29 0.57 0.57 0.43  
+  line  2 o   q4  qokshd       0.00 0.17 0.20 0.60  fits qokar
+  line  3 s   q1  chckhy       0.25 0.00 0.33 0.50  
+  line  4 sh  q3  qoteykolar   0.10 0.40 0.20 0.50  
+  line  5 y   q2  kodary       0.40 0.50 0.60 0.50  
+  line  6 d   q1  rotaiin      0.50 0.17 0.33 0.50  
+  line  7 o   q4  sheodaiin    0.57 0.29 0.29 0.29  
+  line  8 f   q1  okyd         0.00 0.33 0.50 0.40  
+  line 12 d   q1  okedy        0.25 0.33 0.50 0.40  
+  line 13 sh  q3  daiin        1.00 0.17 0.50 0.50  
+  line 14 y   q2  ofaram       0.17 0.33 0.33 0.33  
+  line 15 f   q1  sheorcheal   0.12 0.25 0.12 0.25  
+  line 16 f   q1  ry           0.25 0.17 0.33 0.25  
+  line 17 y   q2  qokoralshes  0.20 0.20 0.40 0.40  
+  line 18 d   q1  dair         0.75 0.33 0.75 0.50  fits daiin
+  line 19 s   q1  dolarshydor  0.20 0.30 0.30 0.30  
+  line 20 f   q1  oly          0.50 0.00 0.33 0.25  
+  line 24 o   q4  cheodor      0.00 0.33 0.33 0.33  
+  line 26 l   q4  rol          0.25 0.17 0.20 0.33  
+  line 29 o   q4  lodaiin      0.67 0.17 0.33 0.33  
+  line 32 d   q1  shckhar      0.00 0.33 0.50 0.40  
+  fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1296 of 2000); dealt inside paragraphs usually 2 (1678 of 2000)
+
+== the line laid along ring 1 of the quarter, clockwise ==
+  line  1 y   q2  0.00 0.85 0.00 0.00  fits  daiir=pdaiin  otey=oteedy
+  line  2 o   q4  0.00 0.00 0.00 0.86  fits  qokar=qokeedar  okal=okal  okal=okedy
+  line  3 s   q1  0.00 0.20 0.00 0.00        
+  line  4 sh  q3  0.00 0.65 0.00 0.00        
+  line  5 y   q2  0.00 0.00 0.00 0.00        
+  line  6 d   q1  0.00 0.40 0.00 0.00        
+  line  7 o   q4  0.00 0.00 0.00 0.00        
+  line  8 f   q1  0.00 0.00 0.43 0.00        
+  line 12 d   q1  0.00 0.00 0.00 0.00        
+  line 13 sh  q3  0.00 0.60 0.00 0.00        
+  line 14 y   q2  0.00 0.00 0.00 0.77        
+  line 15 f   q1  0.00 0.00 0.00 0.00        
+  line 16 f   q1  0.00 0.00 0.00 0.00        
+  line 17 y   q2  0.00 0.00 0.00 0.00        
+  line 18 d   q1  0.00 0.00 0.00 0.27        
+  line 19 s   q1  0.00 0.00 0.70 0.00        
+  line 20 f   q1  0.00 0.35 0.00 0.22        
+  line 24 o   q4  0.00 0.10 0.00 0.00        
+  line 26 l   q4  0.00 0.00 0.00 0.00        
+  line 29 o   q4  0.00 0.10 0.00 0.00        
+  line 32 d   q1  0.00 0.00 0.00 0.00        
+  fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1525 of 2000); dealt inside paragraphs usually 2 (1189 of 2000)
+
+== the line laid along ring 1 of the quarter, against the clock ==
+  line  1 y   q2  0.00 0.00 0.00 0.00        
+  line  2 o   q4  0.00 0.00 0.56 0.75  fits  okal=okal  okal=okedy  qokar=qokeedy
+  line  3 s   q1  0.00 0.20 0.00 0.00        
+  line  4 sh  q3  0.00 0.65 0.00 0.00        
+  line  5 y   q2  0.00 0.00 0.00 0.00        
+  line  6 d   q1  0.00 0.00 0.00 0.00        
+  line  7 o   q4  0.00 0.00 0.00 0.00        
+  line  8 f   q1  0.00 0.00 0.00 0.00        
+  line 12 d   q1  0.00 0.00 0.00 0.00        
+  line 13 sh  q3  0.00 0.00 0.00 0.00        
+  line 14 y   q2  0.00 0.45 0.00 0.00  fits  dkals=otalor  dshdy=fchedyr  otey=chedy  daiir=dar
+  line 15 f   q1  0.00 0.00 0.00 0.00        
+  line 16 f   q1  0.00 0.00 0.00 0.00        
+  line 17 y   q2  0.00 0.00 0.10 0.00        
+  line 18 d   q1  0.00 0.65 0.00 0.00        
+  line 19 s   q1  0.00 0.00 0.00 0.00        
+  line 20 f   q1  0.00 0.35 0.60 0.30        
+  line 24 o   q4  0.00 0.00 0.00 0.00        
+  line 26 l   q4  0.00 0.00 0.00 0.00        
+  line 29 o   q4  0.00 0.10 0.37 0.35        saiin=aiin  sher=sheeol
+  line 32 d   q1  0.00 0.35 0.00 0.00        
+  fits at 2 of 21; quarters dealt again usually 1 (as many or more in 895 of 2000); dealt inside paragraphs usually 1 (848 of 2000)
+
+== the line laid along ring 3 of the quarter, clockwise ==
+  line  1 y   q2  1.65 0.00 0.00 0.00        
+  line  2 o   q4  0.00 0.00 0.31 0.00        
+  line  3 s   q1  0.30 0.00 0.00 0.00  fits  otey=chekeey  ofchey=chedy
+  line  4 sh  q3  0.52 0.00 0.00 0.00        
+  line  5 y   q2  0.00 0.00 0.00 0.00        
+  line  6 d   q1  0.00 0.00 0.00 0.00        
+  line  7 o   q4  0.00 0.00 0.00 0.00        
+  line  8 f   q1  0.00 0.00 0.00 0.00        
+  line 12 d   q1  0.58 0.00 0.00 0.00  fits  daiin=daiin  otey=dalshedy  ofchey=chedy
+  line 13 sh  q3  0.00 0.00 0.00 0.00        
+  line 14 y   q2  0.27 0.00 0.00 0.00        
+  line 15 f   q1  0.00 0.00 0.00 0.00        
+  line 16 f   q1  0.00 0.00 0.00 0.00        
+  line 17 y   q2  0.00 0.00 0.00 0.00        
+  line 18 d   q1  0.00 0.00 0.00 0.00        
+  line 19 s   q1  0.00 0.00 0.00 0.90        
+  line 20 f   q1  0.35 0.00 0.00 0.00  fits  daiin=dary  otey=okees
+  line 24 o   q4  0.00 0.00 0.00 0.00        
+  line 26 l   q4  0.00 0.00 0.00 0.00        
+  line 29 o   q4  0.42 0.00 0.00 0.00        
+  line 32 d   q1  0.00 0.00 0.00 0.00        
+  fits at 3 of 21; quarters dealt again usually 4 (as many or more in 1630 of 2000); dealt inside paragraphs usually 3 (1588 of 2000)
+
+== the line laid along ring 3 of the quarter, against the clock ==
+  line  1 y   q2  0.00 0.00 0.00 0.00        
+  line  2 o   q4  0.00 0.00 0.00 0.00        
+  line  3 s   q1  0.42 0.00 0.00 0.00  fits  shes=cheeo  ofchey=okchody  otey=chekeey
+  line  4 sh  q3  0.00 0.00 0.00 0.00        
+  line  5 y   q2  0.00 0.00 0.00 0.00        
+  line  6 d   q1  0.00 0.00 0.00 0.00        
+  line  7 o   q4  0.00 0.00 0.00 0.27  fits  aiin=okaiin  daiin=sheodaiin
+  line  8 f   q1  0.00 0.00 0.00 0.00        
+  line 12 d   q1  0.00 0.00 0.00 0.00        
+  line 13 sh  q3  0.00 0.00 0.00 0.00        
+  line 14 y   q2  0.00 0.00 0.00 0.00        
+  line 15 f   q1  0.00 0.00 0.00 0.00        
+  line 16 f   q1  0.00 0.00 0.45 0.45        
+  line 17 y   q2  0.00 0.00 0.00 0.00        
+  line 18 d   q1  0.50 0.00 0.00 0.00  fits  ofchey=shedy  otey=shedy  daiin=dair
+  line 19 s   q1  0.00 0.00 0.00 1.05        
+  line 20 f   q1  0.00 0.00 0.00 0.35        
+  line 24 o   q4  0.00 0.00 0.00 0.00        
+  line 26 l   q4  0.00 0.00 0.00 0.00        
+  line 29 o   q4  0.00 0.00 0.00 0.00        
+  line 32 d   q1  0.45 0.00 0.00 0.00  fits  ofchey=lchey  otey=lkeedy
+  fits at 4 of 21; quarters dealt again usually 2 (as many or more in 239 of 2000); dealt inside paragraphs usually 2 (43 of 2000)
+
+== the line laid along ring 4 of the quarter, clockwise ==
+  line  1 y   q2  0.00 0.00 0.00 0.00        
+  line  2 o   q4  0.00 0.00 0.00 0.00        
+  line  3 s   q1  0.00 0.00 0.40 0.43        
+  line  4 sh  q3  0.00 0.00 0.60 0.60        dar=dar  teodar=qoteykolar
+  line  5 y   q2  0.00 0.00 0.00 0.96        
+  line  6 d   q1  0.00 0.00 0.00 0.77        
+  line  7 o   q4  0.00 0.00 0.00 0.00        
+  line  8 f   q1  0.00 0.00 0.00 0.46        
+  line 12 d   q1  0.00 0.00 0.00 0.00        
+  line 13 sh  q3  0.00 0.00 0.00 0.00        
+  line 14 y   q2  0.00 0.00 0.60 0.60        
+  line 15 f   q1  0.00 0.00 0.00 0.00        
+  line 16 f   q1  0.00 0.00 0.35 0.57        
+  line 17 y   q2  0.00 0.00 0.00 0.00        
+  line 18 d   q1  0.00 0.00 0.00 0.00        
+  line 19 s   q1  0.00 0.00 0.00 0.00        
+  line 20 f   q1  0.00 0.00 0.00 0.00        
+  line 24 o   q4  0.00 0.00 0.00 0.00        
+  line 26 l   q4  0.00 0.00 0.00 0.60  fits  sheky=sheor  oteeody=oteody
+  line 29 o   q4  0.00 0.00 0.00 0.00        
+  line 32 d   q1  0.00 0.00 0.00 0.00        
+  fits at 1 of 21; quarters dealt again usually 1 (as many or more in 1680 of 2000); dealt inside paragraphs usually 2 (1865 of 2000)
+
+== the line laid along ring 4 of the quarter, against the clock ==
+  line  1 y   q2  0.00 0.00 0.00 0.00        
+  line  2 o   q4  0.00 0.00 0.47 0.47        sheky=shekey  otodal=qokeedar
+  line  3 s   q1  0.00 0.00 0.00 0.73        
+  line  4 sh  q3  0.00 0.00 0.65 0.65        sheky=chedy  otodal=qotedal  teodar=chcpheor  dar=dar
+  line  5 y   q2  0.00 0.00 0.00 0.61        
+  line  6 d   q1  0.00 0.00 0.27 0.67        
+  line  7 o   q4  0.00 0.00 0.00 0.00        
+  line  8 f   q1  0.00 0.00 0.00 0.00        
+  line 12 d   q1  0.00 0.00 0.00 0.00        
+  line 13 sh  q3  0.00 0.00 0.00 0.00        
+  line 14 y   q2  0.00 0.00 0.00 0.00        
+  line 15 f   q1  0.00 0.00 0.00 0.00        
+  line 16 f   q1  0.00 0.00 0.35 0.35        
+  line 17 y   q2  0.00 0.00 0.00 0.00        
+  line 18 d   q1  0.00 0.00 0.00 0.00        
+  line 19 s   q1  0.00 0.00 0.00 0.00        
+  line 20 f   q1  0.00 0.00 0.00 0.00        
+  line 24 o   q4  0.00 0.00 0.00 0.00        
+  line 26 l   q4  0.00 0.00 0.00 0.00        
+  line 29 o   q4  0.00 0.00 0.00 0.00        
+  line 32 d   q1  0.00 0.00 0.00 0.60        
+  fits at 0 of 21; quarters dealt again usually 1 (as many or more in 2000 of 2000); dealt inside paragraphs usually 2 (2000 of 2000)
+
+== the best run of the line along the whole of ring 1, clockwise ==
+  line  1 y   q2  0.85  in q2     fits  daiir=pdaiin  otey=oteedy
+  line  2 o   q4  0.86  in q4     fits  qokar=qokeedar  okal=okal  okal=okedy
+  line  3 s   q1  0.35  in q-           okees=qokees
+  line  4 sh  q3  0.65  in q2           otey=qotedy  dshdy=chdy
+  line  5 y   q2  0.55  in q-           okey=okedy
+  line  6 d   q1  0.40  in q2           otey=qokeey  dshdy=dyky
+  line  7 o   q4  0.35  in q-           opaiin=okaiin
+  line  8 f   q1  0.43  in q3           dal=dol  karody=kchody
+  line 12 d   q1  0.55  in q-           okey=okedy
+  line 13 sh  q3  0.60  in q2           daiir=daiir  otey=chky
+  line 14 y   q2  0.77  in q4           qokar=qotar  okal=otalor
+  line 15 f   q1  0.26  in q-           karody=dairody
+  line 16 f   q1  0.35  in q-           qokar=okar
+  line 17 y   q2  0.22  in q-           sher=shor
+  line 18 d   q1  0.55  in q-           daiir=dair
+  line 19 s   q1  0.70  in q3           opaiin=daiin  dal=dal
+  line 20 f   q1  0.55  in q-           okees=okees
+  line 24 o   q4  0.22  in q-           sher=shey
+  line 26 l   q4  0.55  in q-           okey=otey
+  line 29 o   q4  0.30  in q-           saiin=aiin
+  line 32 d   q1  0.30  in q-           okey=lkeedy
+  fits at 2 of 21; quarters dealt again usually 1 (as many or more in 876 of 2000); dealt inside paragraphs usually 1 (956 of 2000)
+
+== the best run of the line along the whole of ring 1, against the clock ==
+  line  1 y   q2  0.55  in q-           okeey=oteedy
+  line  2 o   q4  1.05  in q3,4   fits  okal=okal  okal=okedy  qokar=qokeedy  daram=qokal  okeey=okedy
+  line  3 s   q1  0.35  in q-           okees=qokees
+  line  4 sh  q3  0.65  in q2           dshdy=shdy  otey=qotedy
+  line  5 y   q2  0.55  in q-           qokar=qokar
+  line  6 d   q1  0.35  in q-           okeey=qokeey
+  line  7 o   q4  0.35  in q-           opaiin=okaiin
+  line  8 f   q1  0.38  in q-           opaiin=qopaiin
+  line 12 d   q1  0.55  in q-           okeey=okedy
+  line 13 sh  q3  0.55  in q-           daiir=daiir
+  line 14 y   q2  0.55  in q-           qokar=qotar
+  line 15 f   q1  0.26  in q-           karody=dairody
+  line 16 f   q1  0.35  in q-           qokar=okar
+  line 17 y   q2  0.22  in q-           sher=shor
+  line 18 d   q1  0.65  in q2           dshdy=shedy  otey=shedy  daiir=dair
+  line 19 s   q1  0.55  in q-           dal=dal
+  line 20 f   q1  0.60  in q3,4         qokar=qoky  daram=dary  okeey=okees
+  line 24 o   q4  0.22  in q-           sher=shey
+  line 26 l   q4  0.55  in q-           okeey=otey
+  line 29 o   q4  0.37  in q3           dal=dalol  opaiin=lodaiin
+  line 32 d   q1  0.35  in q2           dshdy=lchey  otey=lkeedy
+  fits at 1 of 21; quarters dealt again usually 1 (as many or more in 1596 of 2000); dealt inside paragraphs usually 1 (1167 of 2000)
+
+== the best run of the line along the whole of ring 3, clockwise ==
+  line  1 y   q2  1.65  in q1           daiin=pdaiin  otey=oteedy  ofchey=opchedy
+  line  2 o   q4  0.55  in q-           otey=okedy
+  line  3 s   q1  0.30  in q1     fits  otey=chekeey  ofchey=chedy
+  line  4 sh  q3  0.52  in q1           otey=qotedy  ofchey=chdy  shes=chedy
+  line  5 y   q2  0.55  in q-           otey=okedy
+  line  6 d   q1  0.38  in q-           okeeod=okeody
+  line  7 o   q4  0.41  in q-           chedaiin=sheodaiin
+  line  8 f   q1  0.30  in q-           otey=tocpheey
+  line 12 d   q1  0.58  in q1     fits  daiin=daiin  otey=dalshedy  ofchey=chedy
+  line 13 sh  q3  0.55  in q-           daiin=daiin
+  line 14 y   q2  0.30  in q-           daro=dar
+  line 15 f   q1  0.22  in q-           shes=shed
+  line 16 f   q1  0.30  in q-           dal=daly
+  line 17 y   q2  0.30  in q-           tchor=shor
+  line 18 d   q1  0.38  in q-           okeeod=okeody
+  line 19 s   q1  0.90  in q4           daiin=daiin  aiin=daiin  otal=dal
+  line 20 f   q1  0.35  in q1     fits  daiin=dary  otey=okees
+  line 24 o   q4  0.38  in q-           okeeod=qoteeod
+  line 26 l   q4  0.55  in q-           otey=otey
+  line 29 o   q4  0.55  in q-           aiin=aiin
+  line 32 d   q1  0.30  in q-           otey=lkeedy
+  fits at 3 of 21; quarters dealt again usually 3 (as many or more in 1062 of 2000); dealt inside paragraphs usually 3 (1037 of 2000)
+
+== the best run of the line along the whole of ring 3, against the clock ==
+  line  1 y   q2  0.55  in q-           daiin=pdaiin
+  line  2 o   q4  0.55  in q-           otal=okal
+  line  3 s   q1  0.42  in q1     fits  shes=cheeo  ofchey=okchody  otey=chekeey
+  line  4 sh  q3  0.35  in q-           otey=qotedy
+  line  5 y   q2  0.55  in q-           otey=okedy
+  line  6 d   q1  0.38  in q-           okeeod=okeody
+  line  7 o   q4  0.41  in q-           chedaiin=sheodaiin
+  line  8 f   q1  0.30  in q-           otey=tocpheey
+  line 12 d   q1  0.55  in q-           daiin=daiin
+  line 13 sh  q3  0.55  in q-           daiin=daiin
+  line 14 y   q2  0.30  in q-           daro=dar
+  line 15 f   q1  0.22  in q-           shes=shed
+  line 16 f   q1  0.45  in q3,4         dal=daly  kedar=fchdar
+  line 17 y   q2  0.30  in q-           tchor=shor
+  line 18 d   q1  0.50  in q1     fits  ofchey=shedy  otey=shedy  daiin=dair
+  line 19 s   q1  1.05  in q4           aiin=daiin  daiin=daiin  dal=dal
+  line 20 f   q1  0.35  in q4           daro=dary  otal=okees
+  line 24 o   q4  0.38  in q-           okeeod=qoteeod
+  line 26 l   q4  0.55  in q-           otey=otey
+  line 29 o   q4  0.55  in q-           aiin=aiin
+  line 32 d   q1  0.45  in q1     fits  ofchey=lchey  otey=lkeedy
+  fits at 3 of 21; quarters dealt again usually 2 (as many or more in 797 of 2000); dealt inside paragraphs usually 1 (129 of 2000)
+
+== the best run of the line along the whole of ring 4, clockwise ==
+  line  1 y   q2  0.30  in q-           aiin=pdaiin
+  line  2 o   q4  0.35  in q-           sheky=shekey
+  line  3 s   q1  0.43  in q4           sheky=cheeo  oteeody=okchody
+  line  4 sh  q3  0.60  in q3     fits  dar=dar  teodar=qoteykolar
+  line  5 y   q2  0.96  in q4           sheky=sheky  oteeody=qokeeody
+  line  6 d   q1  0.77  in q4           sheky=choekeey  oteeody=okeody
+  line  7 o   q4  0.15  in q-           aiin=okaiin
+  line  8 f   q1  0.46  in q4           sheky=kchody  oteeody=qokeody
+  line 12 d   q1  0.55  in q-           sheky=cheky
+  line 13 sh  q3  0.55  in q-           sheky=cheeky
+  line 14 y   q2  0.60  in q3           dar=dar  teodar=odair
+  line 15 f   q1  0.35  in q-           sheky=chekchy
+  line 16 f   q1  0.57  in q3,4         otodal=okar  sheky=shedy  oteeody=kcheody
+  line 17 y   q2  0.22  in q-           oteeody=shckheody
+  line 18 d   q1  0.55  in q-           oteeody=okeody
+  line 19 s   q1  0.30  in q-           aiin=daiin
+  line 20 f   q1  0.55  in q-           sheky=kcheeky
+  line 24 o   q4  0.55  in q-           sheky=cheky
+  line 26 l   q4  0.60  in q4     fits  sheky=sheor  oteeody=oteody
+  line 29 o   q4  0.55  in q-           aiin=aiin
+  line 32 d   q1  0.55  in q-           sheky=chety
+  fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1101 of 2000); dealt inside paragraphs usually 2 (1201 of 2000)
+
+== the best run of the line along the whole of ring 4, against the clock ==
+  line  1 y   q2  0.30  in q-           aiin=pdaiin
+  line  2 o   q4  0.47  in q3,4   fits  sheky=shekey  otodal=qokeedar
+  line  3 s   q1  0.73  in q4           oteeody=okchody  sheky=chekeey
+  line  4 sh  q3  0.65  in q3,4   fits  sheky=chedy  otodal=qotedal  teodar=chcpheor  dar=dar
+  line  5 y   q2  0.61  in q4           oteeody=qokeody  sheky=sheky
+  line  6 d   q1  0.67  in q4           oteeody=okeody  sheky=chekeody
+  line  7 o   q4  0.15  in q-           aiin=okaiin
+  line  8 f   q1  0.41  in q-           oteeody=qokeody
+  line 12 d   q1  0.55  in q-           sheky=cheky
+  line 13 sh  q3  0.55  in q-           sheky=cheeky
+  line 14 y   q2  0.55  in q-           dar=dar
+  line 15 f   q1  0.35  in q-           sheky=chekchy
+  line 16 f   q1  0.35  in q3,4         sheky=shedy  otodal=okar
+  line 17 y   q2  0.22  in q-           oteeody=shckheody
+  line 18 d   q1  0.55  in q-           oteeody=okeody
+  line 19 s   q1  0.30  in q-           aiin=daiin
+  line 20 f   q1  0.55  in q-           sheky=kcheeky
+  line 24 o   q4  0.55  in q-           sheky=cheky
+  line 26 l   q4  0.55  in q-           oteeody=oteody
+  line 29 o   q4  0.55  in q-           aiin=aiin
+  line 32 d   q1  0.60  in q4           oteeody=lkeedy  sheky=chety
+  fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1347 of 2000); dealt inside paragraphs usually 3 (1778 of 2000)
+

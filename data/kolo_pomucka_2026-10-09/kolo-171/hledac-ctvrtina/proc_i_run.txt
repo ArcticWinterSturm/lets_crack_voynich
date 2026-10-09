@@ -1,0 +1,99 @@
+==== the window 8 degrees to each side ====
+  s   at  24.2: sos okey defo okeeod lkeeol              across: okeey daram kedar teodar otodal
+  y   at 113.0: daiir otey chedaiin                      across: sher saiin daro
+  sh  at 201.2: okeey tchor kedar teodar otodal          across: sos okey okeeod
+  o   at 282.3: dydas sher otal daro                     across: yty daiir chedaiin
+  l   at 286.1: dydas sher daro                          across: daiir otey chedaiin
+  d   at 354.8: okees soefchees shes aiin                across: opaiin dal karody deeodal tchor dar teodar
+  f   at  17.0: sos okey okeeod                          across: karody okeey tchor teodar otodal
+  -- lines --
+  line  1 y   own 3 (fits)  s:2  y:3  sh:2  o:1  l:2  d:2  f:2   here: pdaiin=daiir oteedy=otey   across: pdaiin=saiin
+  line  2 o   own 3 (-   )  s:4  y:4  sh:4  o:3  l:3  d:1  f:4   here: okal=otal qokal=otal   across: sair=daiir
+  line  3 s   own 0 (-   )  s:0  y:0  sh:0  o:0  l:0  d:1  f:0   here: -   across: -
+  line  4 sh  own 2 (-   )  s:2  y:3  sh:2  o:2  l:3  d:1  f:2   here: qotedy=okeey   across: qotedy=okey
+  line  5 y   own 1 (-   )  s:2  y:1  sh:2  o:0  l:1  d:1  f:2   here: okedy=otey   across: -
+  line  6 d   own 0 (-   )  s:3  y:1  sh:3  o:1  l:1  d:0  f:3   here: -   across: -
+  line  7 o   own 1 (-   )  s:0  y:1  sh:0  o:1  l:1  d:1  f:0   here: -   across: sheodaiin=chedaiin
+  line  8 f   own 2 (fits)  s:2  y:1  sh:2  o:0  l:1  d:1  f:2   here: tocpheey=okey   across: tocpheey=okeey
+  line 12 d   own 3 (-   )  s:2  y:3  sh:2  o:1  l:2  d:3  f:2   here: daiin=aiin okedy=okees   across: daly=dal
+  line 13 sh  own 0 (-   )  s:0  y:3  sh:0  o:2  l:2  d:2  f:0   here: -   across: -
+  line 14 y   own 3 (fits)  s:0  y:3  sh:0  o:3  l:3  d:1  f:0   here: dar=daiir odair=daiir   across: dar=daro
+  line 15 f   own 0 (-   )  s:0  y:0  sh:0  o:0  l:0  d:0  f:0   here: -   across: -
+  line 16 f   own 0 (-   )  s:0  y:0  sh:0  o:1  l:0  d:2  f:0   here: -   across: -
+  line 17 y   own 0 (-   )  s:0  y:0  sh:1  o:0  l:0  d:1  f:1   here: -   across: -
+  line 18 d   own 2 (-   )  s:1  y:1  sh:1  o:1  l:1  d:2  f:2   here: -   across: ytarody=karody dair=dar
+  line 19 s   own 0 (-   )  s:0  y:2  sh:0  o:1  l:1  d:2  f:0   here: -   across: -
+  line 20 f   own 4 (fits)  s:4  y:3  sh:4  o:1  l:3  d:2  f:4   here: oky=okey okees=okey   across: oky=okeey okees=okeey
+  line 24 o   own 0 (-   )  s:1  y:0  sh:1  o:0  l:0  d:0  f:1   here: -   across: -
+  line 26 l   own 2 (-   )  s:3  y:2  sh:3  o:1  l:2  d:1  f:3   here: sheor=sher   across: otey=otey
+  line 29 o   own 0 (-   )  s:0  y:1  sh:0  o:0  l:0  d:1  f:0   here: -   across: -
+  line 32 d   own 0 (-   )  s:2  y:1  sh:2  o:0  l:1  d:0  f:2   here: -   across: -
+  own ruler gives more than every other line across the wheel: fits at 4 of 21; signs dealt again usually 4 (as many or more in 1262 of 2000)
+  a word from each end of the ruler: fits at 8 of 21; signs dealt again usually 7 (as many or more in 868 of 2000)
+
+==== the window 12 degrees to each side ====
+  s   at  24.2: sos okey defo okeeod lkeeol              across: okeey daram tchor kedar teodar otodal
+  y   at 113.0: daiir otey dshdy chedaiin                across: sher saiin daro
+  sh  at 201.2: karody okeey daram tchor kedar teodar otodal across: sos okey defo okeeod lkeeol
+  o   at 282.3: dydas sher otal daro                     across: yty daiir otey chedaiin
+  l   at 286.1: dydas sher saiin otal daro               across: yty daiir otey chedaiin
+  d   at 354.8: okees soefchees shes aiin                across: opaiin dal karody deeodal tchor dar teodar
+  f   at  17.0: soefchees sos okey okeeod                across: karody okeey tchor kedar teodar otodal
+  -- lines --
+  line  1 y   own 3 (fits)  s:2  y:3  sh:2  o:2  l:3  d:2  f:2   here: pdaiin=daiir oteedy=otey   across: pdaiin=saiin
+  line  2 o   own 5 (fits)  s:4  y:4  sh:4  o:5  l:6  d:1  f:4   here: okal=otal qokal=otal   across: sair=daiir okedy=otey qokeedy=otey
+  line  3 s   own 0 (-   )  s:0  y:0  sh:0  o:0  l:0  d:1  f:0   here: -   across: -
+  line  4 sh  own 2 (-   )  s:2  y:5  sh:2  o:3  l:3  d:1  f:2   here: qotedy=okeey   across: qotedy=okey
+  line  5 y   own 1 (-   )  s:2  y:1  sh:2  o:1  l:1  d:1  f:2   here: okedy=otey   across: -
+  line  6 d   own 0 (-   )  s:3  y:1  sh:3  o:2  l:2  d:0  f:3   here: -   across: -
+  line  7 o   own 1 (-   )  s:0  y:1  sh:0  o:1  l:1  d:1  f:0   here: -   across: sheodaiin=chedaiin
+  line  8 f   own 2 (fits)  s:2  y:1  sh:2  o:1  l:1  d:1  f:2   here: tocpheey=okey   across: tocpheey=okeey
+  line 12 d   own 3 (-   )  s:2  y:3  sh:2  o:2  l:3  d:3  f:2   here: daiin=aiin okedy=okees   across: daly=dal
+  line 13 sh  own 0 (-   )  s:0  y:3  sh:0  o:2  l:3  d:2  f:0   here: -   across: -
+  line 14 y   own 3 (fits)  s:0  y:3  sh:0  o:3  l:3  d:1  f:0   here: dar=daiir odair=daiir   across: dar=daro
+  line 15 f   own 0 (-   )  s:0  y:0  sh:0  o:0  l:0  d:0  f:0   here: -   across: -
+  line 16 f   own 0 (-   )  s:0  y:0  sh:0  o:1  l:1  d:2  f:0   here: -   across: -
+  line 17 y   own 0 (-   )  s:1  y:0  sh:1  o:0  l:0  d:1  f:1   here: -   across: -
+  line 18 d   own 2 (-   )  s:1  y:1  sh:2  o:1  l:1  d:2  f:2   here: -   across: ytarody=karody dair=dar
+  line 19 s   own 0 (-   )  s:0  y:2  sh:0  o:1  l:2  d:2  f:0   here: -   across: -
+  line 20 f   own 4 (fits)  s:4  y:3  sh:4  o:3  l:3  d:2  f:4   here: oky=okey okees=okey   across: oky=okeey okees=okeey
+  line 24 o   own 0 (-   )  s:1  y:0  sh:1  o:0  l:0  d:0  f:1   here: -   across: -
+  line 26 l   own 2 (-   )  s:3  y:2  sh:3  o:2  l:2  d:1  f:3   here: sheor=sher   across: otey=otey
+  line 29 o   own 0 (-   )  s:0  y:1  sh:0  o:0  l:1  d:1  f:0   here: -   across: -
+  line 32 d   own 0 (-   )  s:2  y:1  sh:2  o:1  l:1  d:0  f:2   here: -   across: -
+  own ruler gives more than every other line across the wheel: fits at 5 of 21; signs dealt again usually 5 (as many or more in 1046 of 2000)
+  a word from each end of the ruler: fits at 8 of 21; signs dealt again usually 8 (as many or more in 1251 of 2000)
+
+==== the window 18 degrees to each side ====
+  s   at  24.2: soefchees sos okey defo okeeod lkeeol    across: karody okeey daram tchor kedar teodar otodal
+  y   at 113.0: daiir otey dshdy chedaiin eeety          across: dydas sher saiin daiin otal daro
+  sh  at 201.2: karody okeey daram tchor kedar teodar otodal across: soefchees sos okey defo okeeod lkeeol
+  o   at 282.3: shkeal dydas sher saiin aiin otal daro oteeody across: ddal yty daiir otey aros chedaiin
+  l   at 286.1: dydas sher saiin otal daro oteeody       across: yty daiir otey dshdy chedaiin
+  d   at 354.8: okees soefchees ofchey shes okeeod aiin  across: opaiin dal karody deeodal tchor dar teodar
+  f   at  17.0: soefchees sos okey defo okeeod lkeeol    across: dal karody okeey daram tchor kedar teodar otodal
+  -- lines --
+  line  1 y   own 4 (fits)  s:2  y:4  sh:2  o:4  l:3  d:3  f:2   here: pdaiin=daiir oteedy=otey   across: pdaiin=saiin pdaiin=daiin
+  line  2 o   own 6 (fits)  s:4  y:6  sh:4  o:6  l:6  d:1  f:4   here: sair=saiin okal=otal qokal=otal   across: sair=daiir okedy=otey qokeedy=otey
+  line  3 s   own 0 (-   )  s:0  y:0  sh:0  o:1  l:1  d:1  f:0   here: -   across: -
+  line  4 sh  own 2 (-   )  s:2  y:5  sh:2  o:3  l:5  d:1  f:2   here: qotedy=okeey   across: qotedy=okey
+  line  5 y   own 2 (-   )  s:2  y:2  sh:2  o:3  l:3  d:1  f:2   here: sheky=eeety okedy=otey   across: -
+  line  6 d   own 1 (-   )  s:3  y:1  sh:3  o:4  l:4  d:1  f:3   here: okeody=okeeod   across: -
+  line  7 o   own 1 (-   )  s:0  y:1  sh:0  o:1  l:1  d:1  f:0   here: -   across: sheodaiin=chedaiin
+  line  8 f   own 2 (-   )  s:2  y:1  sh:2  o:2  l:2  d:1  f:2   here: tocpheey=okey   across: tocpheey=okeey
+  line 12 d   own 3 (-   )  s:2  y:5  sh:2  o:4  l:3  d:3  f:3   here: daiin=aiin okedy=okees   across: daly=dal
+  line 13 sh  own 0 (-   )  s:0  y:6  sh:0  o:4  l:3  d:2  f:0   here: -   across: -
+  line 14 y   own 3 (fits)  s:0  y:3  sh:0  o:3  l:3  d:1  f:0   here: dar=daiir odair=daiir   across: dar=daro
+  line 15 f   own 0 (-   )  s:0  y:0  sh:0  o:0  l:0  d:0  f:0   here: -   across: -
+  line 16 f   own 1 (-   )  s:0  y:1  sh:0  o:1  l:1  d:2  f:1   here: -   across: daly=dal
+  line 17 y   own 0 (-   )  s:1  y:0  sh:1  o:0  l:0  d:1  f:1   here: -   across: -
+  line 18 d   own 3 (fits)  s:2  y:2  sh:2  o:2  l:2  d:3  f:2   here: okeody=okeeod   across: ytarody=karody dair=dar
+  line 19 s   own 0 (-   )  s:0  y:3  sh:0  o:4  l:2  d:2  f:1   here: -   across: -
+  line 20 f   own 4 (-   )  s:4  y:4  sh:4  o:3  l:3  d:2  f:4   here: oky=okey okees=okey   across: oky=okeey okees=okeey
+  line 24 o   own 0 (-   )  s:1  y:1  sh:1  o:0  l:0  d:1  f:1   here: -   across: -
+  line 26 l   own 3 (-   )  s:3  y:2  sh:3  o:3  l:3  d:2  f:3   here: sheor=sher oteody=oteeody   across: otey=otey
+  line 29 o   own 2 (fits)  s:0  y:2  sh:0  o:2  l:1  d:1  f:0   here: aiin=saiin aiin=aiin   across: -
+  line 32 d   own 0 (-   )  s:2  y:2  sh:2  o:1  l:1  d:0  f:2   here: -   across: -
+  own ruler gives more than every other line across the wheel: fits at 5 of 21; signs dealt again usually 4 (as many or more in 741 of 2000)
+  a word from each end of the ruler: fits at 9 of 21; signs dealt again usually 10 (as many or more in 1750 of 2000)
+

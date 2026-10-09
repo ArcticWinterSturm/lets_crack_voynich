@@ -1,0 +1,19 @@
+# form stem, hands B: 2414 lines, 22302 words
+
+## c_konec: 22302 units, 25 different
+  most written, in order: dy y aiin l ar r m s o dar d n k e
+  the stream starts: y r y d y dy aiin o y dy y dy dy dy dy s aiin y dy y dy dy l y y s aiin s dy s dy dy dy dy aiin m s dy aiin dy
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.77 / 4.51   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.73 / 4.19   (3.09)
+    oldczech_bible_kladrubska_pentateuch           5.23 / 1.79   (3.39)
+    enhg_rationale_divinorum_officiorum            5.00 / 2.03   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.82 / 2.34   (2.93)
+    occitan_flamenca                               4.85 / 3.00   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.25 / 3.90   (3.70)
+    arabic_ibn_nafis_shamil                        4.92 / 4.06   (3.23)
+    greekvern_chronicle_of_morea                   4.77 / 4.70   (3.01)
+    reads, strict, hebrew_yehuda_halevi_kuzari: ואורוהלמוהוההההכלוהוההיווכלכהכההההלתכהלהההכולהההוההמהשמככלםגוהבלההשכעיהההוההוכההוהודלכהישולוכאהההוהאהההבוההאכהשבשיההשהההההוהאאכלמליההההההוכבהההשהכאושו
+    reads, loose, oldczech_bible_kladrubska_pent: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.17
+  (44 s)

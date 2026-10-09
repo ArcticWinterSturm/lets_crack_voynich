@@ -1,0 +1,130 @@
+f66r: 32 lines, 32 signs laid against them; paragraphs open at lines [1, 8, 14, 18, 21]
+
+# 1 the count again: seam of language B as written, 20606 pairs
+   1 y    pdaiin       y > p    1.5x  +  (77 pairs)  paragraph
+   2 o    sair         o > s    1.8x  +  (14 pairs)
+   3 s    ykshedy      s > y    1.0x  =  (15 pairs)
+   4 sh   shdy         - > sh         ?  (0 pairs)
+   5 y    qokeeody     y > q    1.7x  +  (2999 pairs)
+   6 d    ykeeody      d > y    2.9x  +  (28 pairs)
+   7 o    dsheol       o > d    1.6x  +  (45 pairs)
+   8 f    tocpheey     - > t          ?  (0 pairs)  paragraph
+   9 169  dsholdaiir   - > d          ?  (0 pairs)
+  10 x    qo           - > q          ?  (0 pairs)
+  11 air  shor         r > sh   1.4x  +  (386 pairs)
+  12 d    qokchey      d > q    1.4x  +  (81 pairs)
+  13 sh   ol           - > o          ?  (0 pairs)
+  14 y    pchof        y > p    1.5x  +  (77 pairs)  paragraph
+  15 f    dalcheeeky   - > d          ?  (0 pairs)
+  16 f    dor          - > d          ?  (0 pairs)
+  17 y    shor         y > sh   0.6x  -  (515 pairs)
+  18 d    psheody      d > p          ?  (1 pairs)  paragraph
+  19 s    sair         s > s    0.8x  =  (6 pairs)
+  20 f    tosheo       - > t          ?  (0 pairs)
+  21 c    todeeey      - > t          ?  (0 pairs)  paragraph
+  22 172  saiir        - > s          ?  (0 pairs)
+  23 x    sshedy       - > s          ?  (0 pairs)
+  24 o    ysheeod      o > y    0.5x  -  (8 pairs)
+  25 195  ydaiin       - > y          ?  (0 pairs)
+  26 l    tcheo        l > t    1.6x  +  (82 pairs)
+  27 r    daiin        r > d    0.3x  -  (52 pairs)
+  28 t    qokey        - > q          ?  (0 pairs)
+  29 o    dor          o > d    1.6x  +  (45 pairs)
+  30 x    sheol        - > sh         ?  (0 pairs)
+  31 p    daiin        - > d          ?  (0 pairs)
+  32 d    lchey        d > l    1.5x  +  (30 pairs)
+  liked 11, avoided 3, about chance 2, not said 16; signs that end words: 17
+
+# 2 other thresholds (liked at least, avoided at most)
+  1.0 / 1.0: liked 12, avoided 4, chance 0, not said 16   dealt anew: 3 to 15, middle 8, mean 7.9; at least 12: 15 of 400
+  1.1 / 0.9: liked 11, avoided 4, chance 1, not said 16   dealt anew: 3 to 14, middle 8, mean 7.8; at least 11: 28 of 400
+  1.2 / 0.8: liked 11, avoided 4, chance 1, not said 16   dealt anew: 2 to 12, middle 7, mean 6.8; at least 11: 4 of 400
+  1.3 / 0.7: liked 11, avoided 3, chance 2, not said 16   dealt anew: 2 to 13, middle 6, mean 6.5; at least 11: 4 of 400
+  1.5 / 0.7: liked 9, avoided 3, chance 4, not said 16   dealt anew: 0 to 8, middle 3, mean 3.0; at least 9: 0 of 400
+  2.0 / 0.5: liked 1, avoided 1, chance 14, not said 16   dealt anew: 0 to 3, middle 0, mean 0.6; at least 1: 197 of 400
+
+# 2 other bodies of text (threshold 1.3 / 0.7)
+  language B   20606 pairs: liked 11, avoided 3, chance 2, not said 16   dealt anew: 1 to 11, middle 6, mean 6.4; at least 11: 4 of 400
+  hand 2        9578 pairs: liked 9, avoided 3, chance 1, not said 19   dealt anew: 0 to 9, middle 4, mean 4.2; at least 9: 3 of 400
+  hand 3       10517 pairs: liked 9, avoided 3, chance 1, not said 19   dealt anew: 0 to 8, middle 4, mean 3.7; at least 9: 0 of 400
+  hand 5         779 pairs: liked 2, avoided 1, chance 1, not said 28   dealt anew: 0 to 5, middle 2, mean 1.7; at least 2: 216 of 400
+  language A    9674 pairs: liked 6, avoided 5, chance 4, not said 17   dealt anew: 0 to 9, middle 3, mean 3.3; at least 6: 32 of 400
+  hand 1        9004 pairs: liked 6, avoided 5, chance 4, not said 17   dealt anew: 0 to 9, middle 3, mean 3.4; at least 6: 32 of 400
+  whole book   30733 pairs: liked 8, avoided 2, chance 6, not said 16   dealt anew: 0 to 10, middle 4, mean 4.5; at least 8: 12 of 400
+  language B, uncertain spaces joined, 18973 pairs: liked 10, avoided 3, chance 2, not said 17
+
+# 2 the six forms of the corpus (corpus.lines, metrics.STACKS), language B
+  written    20606 pairs: liked 11, avoided 3, chance 2, not said 16   dealt anew: 2 to 11, middle 7, mean 6.5; at least 11: 2 of 400
+  clean      20395 pairs: liked 11, avoided 3, chance 2, not said 16   dealt anew: 2 to 11, middle 7, mean 6.6; at least 11: 5 of 400
+  careful    25007 pairs: liked 7, avoided 7, chance 3, not said 15   dealt anew: 0 to 8, middle 4, mean 4.3; at least 7: 24 of 400
+  loose      26143 pairs: liked 7, avoided 3, chance 6, not said 16   dealt anew: 0 to 8, middle 3, mean 3.6; at least 7: 8 of 400
+  standing   23217 pairs: liked 9, avoided 3, chance 4, not said 16   dealt anew: 1 to 10, middle 5, mean 4.6; at least 9: 2 of 400
+  bucket     20572 pairs: liked 9, avoided 3, chance 4, not said 16   dealt anew: 1 to 9, middle 4, mean 4.5; at least 9: 3 of 400
+
+# 3 the signs dealt anew (language B, 1.3 / 0.7)
+  whole leaf:        own 11; dealt anew: 2 to 11, middle 6, mean 6.3; at least 11: 5 of 400
+  inside paragraphs: own 11; dealt anew: 2 to 10, middle 6, mean 6.1; at least 11: 0 of 400
+  without the first lines of paragraphs: liked 9, avoided 3, chance 2, not said 13; dealt anew: 1 to 9, middle 5, mean 5.0; at least 9: 3 of 400
+  tall sign of the paragraph taken off: liked 10, avoided 4, chance 3, not said 15; dealt anew: 1 to 10, middle 6, mean 5.9; at least 10: 6 of 400
+  the 31 shifts of the seeker: [3, 4, 4, 4, 4, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 9]
+
+# 3 which signs carry it: liked of lines with that sign, and the share of all 32 first glyphs the seam likes after it
+  -y: 3 of 4 lines liked; the seam likes 23 of the 32 first glyphs after -y (expect 2.9)
+  -o: 3 of 4 lines liked; the seam likes 16 of the 32 first glyphs after -o (expect 2.0)
+  -d: 3 of 4 lines liked; the seam likes 9 of the 32 first glyphs after -d (expect 1.1)
+  -s: 0 of 2 lines liked; the seam likes 0 of the 32 first glyphs after -s (expect 0.0)
+  -r: 1 of 2 lines liked; the seam likes 4 of the 32 first glyphs after -r (expect 0.2)
+  -l: 1 of 1 lines liked; the seam likes 8 of the 32 first glyphs after -l (expect 0.2)
+
+# 4 other ways of laying 34 signs against 32 lines (which two have no line), language B
+  liked -> how many of the 561 ways: 2: 1, 3: 4, 4: 10, 5: 27, 6: 33, 7: 70, 8: 61, 9: 112, 10: 103, 11: 105, 12: 34, 13: 1
+  as the page has it (o before paragraph 4 and the t under doly alone): liked 11, avoided 3, chance 2, not said 16
+  d alone instead of o (o with psheody): liked 11, avoided 3, chance 2, not said 16
+  o alone instead of t (t with ysheeod): liked 11, avoided 2, chance 2, not said 17
+  195 alone (t with ysheeod, o with ydaiin): liked 11, avoided 3, chance 2, not said 16
+
+# 5 the steps of K1 by the letter, the sign of the column as the key
+   1 y    y   pdaiin         written 'd' before a: steps want 'd' (by key) fits
+   2 o    o   sair           written 's' before a: the steps say nothing
+   3 s    s   ykshedy        written 'y' before k: steps want 'o' (by key) FAILS
+   4 sh   -   shdy           no key
+   5 y    y   qokeeody       written 'qo' before k: steps want 'qo' (by key) fits
+   6 d    d   ykeeody        written 'y' before k: steps want 'qo' (by key) FAILS
+   7 o    o   dsheol         written 'd' before sh: steps want '' (any key) FAILS
+   8 f    -   tocpheey       no key
+   9 169  -   dsholdaiir     no key
+  10 x    -   qo             no key
+  11 air  r   shor           written '' before sh: steps want '' (any key) fits
+  12 d    d   qokchey        written 'qo' before k: steps want 'qo' (by key) fits
+  13 sh   -   ol             no key
+  14 y    y   pchof          written '' before ch: steps want '' (any key) fits
+  15 f    -   dalcheeeky     no key
+  16 f    -   dor            no key
+  17 y    y   shor           written '' before sh: steps want '' (any key) fits
+  18 d    d   psheody        written '' before sh: steps want '' (any key) fits
+  19 s    s   sair           written 's' before a: steps want '' (by key) FAILS
+  20 f    -   tosheo         no key
+  21 c    -   todeeey        no key
+  22 172  -   saiir          no key
+  23 x    -   sshedy         no key
+  24 o    o   ysheeod        written 'y' before sh: steps want '' (any key) FAILS
+  25 195  -   ydaiin         no key
+  26 l    l   tcheo          written '' before t: the steps say nothing
+  27 r    r   daiin          written 'd' before a: steps want '' (by key) FAILS
+  28 t    -   qokey          no key
+  29 o    o   dor            written 'd' before o: the steps say nothing
+  30 x    -   sheol          no key
+  31 p    -   daiin          no key
+  32 d    d   lchey          written '' before l: steps want '' (by key) fits
+  any key FAILS: 2, any key fits: 4, by key FAILS: 4, by key fits: 4, no key: 15, rule silent: 3
+  own: by key 4 fit of 8; whatever the key 4 fit of 6
+  signs dealt anew: by key fits 0 to 8, middle 2; share fitting middle 0.29; at least 4 fits: 55 of 400
+  the same steps inside the lines of f66r (262 pairs of words): any key FAILS: 1, any key fits: 89, by key FAILS: 43, by key fits: 87, no key: 4, rule silent: 38
+  the same steps inside the lines of language B (20606 pairs): any key FAILS: 119, any key fits: 5179, by key FAILS: 4260, by key fits: 7605, no key: 226, rule silent: 3217
+
+# 6 f49v the same way (seam of hand 1; the sign 192 tried as r and as s; 140 and 164 say nothing)
+  26 signs, 26 lines: f o r y e ? k s p o ? y e ? ? p o ? y e ? d y e k y
+  192 as r: liked 0, avoided 4, chance 9, not said 13   dealt anew: 0 to 8, middle 3, mean 2.9; at least 0: 400 of 400
+    steps by the letter: any key FAILS: 2, any key fits: 4, by key FAILS: 7, no key: 13
+  192 as s: liked 0, avoided 4, chance 9, not said 13   dealt anew: 0 to 8, middle 4, mean 3.5; at least 0: 400 of 400
+    steps by the letter: any key FAILS: 2, any key fits: 4, by key FAILS: 7, no key: 13

@@ -1,0 +1,107 @@
+# Oponentura směru „rám a výplň“
+
+Noc na 9. 10. 2026. Čtyři kandidáti z `../poznamky.md`. Každého jsem přepočítala vlastním kódem (`olib.py`; z `ramlib.py` hledajícího se nic neimportuje), projela přes celou sadu, pustila na něj jednu kontrolu a tam, kde stojí na tvaru znaku, jsem si místo vyřízla ze skenu. Čísla jsou jen „sedí u k z n“ a „skutečné kolo k, přeházená obvykle tolik“.
+
+**Jednou větou:** nepřežil žádný. K1 a K3 jsou tytéž dva příklady třetího prstence řečené dvakrát. K2 je nad přeházenými koly jen tehdy, když se sporný znak pod 170 čte `r`. K4 stojí ve druhé půlce kola na dvou slovech, z nichž jedno je tvarem `f`, a střed jde proti. Čísla hledajícího se dají zopakovat, chyba v kódu není; chyby jsou ve čtení a ve výběru toho, co se počítá.
+
+## Verdikty
+
+| kandidát | přežil | na čem padl | co zbylo |
+|---|---|---|---|
+| K1 oblékání dvojice | ne | dvě položky, víc nikde; táž dvojice `o d` dá v prvním prstenci jiné slovo | jedno pravidlo pro oba příklady; rám drží na dvou místech sady, pokaždé u dvou položek se stejnou výplní |
+| K2 kraje pod číslovanými znaky | ne | náskok nad přeházenými koly stojí na čtení jednoho sporného znaku (`r?`) a na tom, co znamená „pod“ | `x` jde s `ol` (známé, bez kola); pod 169, 170, 171 stojí `d f s` a `ar r? y` |
+| K3 značka `o` dá `k` | ne | jediné převedení, které není totožnost, sedí u 4 ze 7 a na listu u 0 z 5 | nic |
+| K4 `f` nebo `p` podle půlky | ne | střed nešel do počtu: s ním 9 z 11, a tolik dá každé šesté až sedmé rozdání; druhá půlka má na prstencích jedno jisté `p`; je to pokus 9 ze stránky | v řadách znaků stojí `f` vždy dřív než `p` (4 ze 4) |
+
+## K1: oblékání dvojice
+
+1. **Přepočet.** T2 2 z 20 (`okeeod`, `lkeeol`); ze šesti dvojic s `o` 2. T1 doslova 0 z 15, volněji (první znak vpředu, poslední na konci, `sh` jako `s`) 2 z 15 (`sals`, `saly`). Stejně jako odevzdal.
+2. **Všechny položky.** Dvojice `o d` stojí na kole dvakrát, skoro na jednom paprsku. Ve třetím prstenci za ní stojí `okeeod`, v prvním `soefchees`. Pravidlo sedí u 1 ze 2 svých vlastních vstupů. `s y` stojí taky dvakrát (`chedaiin`, `daiir`). Obráceně: tvar oblečené dvojice má na kole pět slov (`okeeod`, `lkeeol`, `soeos`, `sos`, `ofol`) a své značky před sebou mají 2 z 5. Před `sos` stojí `l g`, před `ofol` `sh`, před `soeos` nic.
+3. **Kontrola.** Slova rozdaná mezi skupiny značek znovu: skutečné kolo 2, rozdaná obvykle 0 (2 vyšly ve 2 rozdáních ze 400). Na listu volnější pravidlo: skutečný list 2, znaky rozdané mezi slova znovu obvykle 0 (2 v 1 rozdání ze 400). Dva příklady tedy náhoda nedává, ale jsou dva.
+4. **Čtení znaku.** Na kole ne. Na listu ano: `sals` má přepis jako `[r:s]als` (první čtení `rals`), `sh` se bere jako `s`, a `y` u `saly` stojí o řádek níž u dalšího odstavce.
+5. **Totéž co dřív?** Je to hypotéza 4 ze stránky o kole a její měření („dva příklady pravidla“), na listu pravidlo P6. Nové je jen to, jak je pravidlo řečené.
+6. **Prstem a zpět.** Jde, ale jen pro dvojici `o` + souhláska. Sedm skupin značek z čtrnácti `o` nemá (`s y`, `a r`, `v r`, `l g`, `yf`, …) a pravidlo o nich neříká nic. Zpět se z pěti slov toho tvaru přečte správná dvojice u dvou.
+7. **Chyby.** „`o…od` jsou hlavně popisky a kruhové texty“: jeho tvarem je v knize 30 slov a 19 z nich stojí v odstavcích. „`d…od` není ani jednou“ platí jen s vysokým znakem za `d`; s jinou výplní je jich 8 (`dlod`, `dairod`, `dainod`, `deeeod`, `dchod`, `dochod`, `daarod`, `dcheod`).
+
+**Nepřežil:** dvě položky z dvaceti a na listu žádná stejným pravidlem. To, že ho zabilo `aqua` → `kkeeod mkeeod`, bych nebrala: ten pokus stojí na pěti jeho vlastních hádáních o vstupu.
+
+**Zbylo:** (a) oba příklady jsou jedno pravidlo: první značka dopředu, na konec `o` + souhláska; pořadí značek rozhoduje jen o prvním písmenu. Stránka to vede jako nesrovnalost „jeden popředu, druhý pozpátku“. (b) Rám drží na dvou místech sady, pokaždé u dvou položek se stejnou výplní: na kole `o·kee·od` a `l·kee·ol`, na listu `s·al·s` a `s·al·y`. Jsou to dvě různá pravidla (na kole `o` + souhláska na konci, na listu poslední znak). (c) Slovo není funkce značek samotných: tytéž značky na témže paprsku dají ve dvou prstencích různá slova.
+
+## K2: kraje slov sloupce jsou písmena pod číslovanými znaky řady
+
+1. **Přepočet.** Jak kolo čte on: pod čtyřmi číslovanými znaky stojí jako samostatné znaky `d f l r s y`, první písmeno je mezi nimi u 11 z 11 slov, která nezačínají `q`. Sedí. „Celé slovo z jednoho čísla 3 z 15“ je jeho vlastním pravidlem 5 z 15: k `dary`, `fary`, `saly` patří i `rary` (ze 169 nebo 170) a `sals` (ze 171). `x` s `ol` 3 ze 3, `sh` s `al` 2 ze 2, `y` s `o` u `ar` 2 ze 3: sedí.
+2. **Všechny položky.** Totéž přes všech 17 míst řady: číslovaná dají celých slov 5, třináct ostatních 2 (`rary` a `raral`: pod čtvrtým místem, `r`, stojí `r` a `l`). Číslo, které slovo „dá“, stojí na listu vedle toho slova v 1 případě ze 6 (169 u `dary`); 170 a 171 sloupec nemá vůbec.
+3. **Kontrola.** Čtvrtý prstenec rozdaný znovu mezi svá místa, sporný znak rozdaný s ostatními:
+   - jak čte on: skutečné kolo 11, přeházená obvykle 5 až 8 (11 v 8 rozdáních ze 400); celých slov 5, přeházená obvykle 1 až 3 (5 a víc ve 13 ze 400);
+   - sporný znak `r?` vynechaný: skutečné kolo 9, přeházená obvykle 5 až 8 (9 a víc v 70 ze 400); celých slov 4 (4 a víc v 57 ze 400);
+   - „pod“ bráno volněji, do tří stupňů, jak to bere zadání u `y` pod `y`: i s `r?` čteným `r` vyjde 11 ve 32 rozdáních ze 400;
+   - háčky čtené všechny `r`: 7 z 11, chybí `sals`, `saly`, `salf`, `saiin`.
+
+   Čtyři číslovaná místa proti každé jiné čtveřici ze 17 míst (2 380 čtveřic): 11 prvních písmen dá 27 čtveřic; s `r?` vynechaným dá 9 a víc 102 čtveřic.
+   Znaky `y`, `d`, `s` všechny tři pod číslem: přeházená kola to dají v 83 rozdáních ze 400.
+   Strana listu (skupiny znaků rozdané mezi slova znovu): `x` s `ol` vyjde v 1 rozdání ze 455; `sh` s `al` v každém sedmém; `y` a `o` u `ar` asi v každém šestém.
+4. **Čtení znaku.** Stojí na třech, každé celé slovo na jednom:
+   - **znak vedle `dary`** (`dary_margin.png`, `dary_sign_row.png`): malý oblouček s tečkou vpravo nahoře. 169 v řadě má patku, smyčku a stříšku a tečku nemá; tečku má 170. Jediné místo, kde číslo stojí vedle slova, které dává, tedy 169 nejspíš není.
+   - **`s` pod 171 v první čtvrtině:** přepis ho má jako `[s:r]`, stejně jako obě další `s` čtvrtého prstence. Je to háček téhož tvaru jako dva háčky čtené `r` (`close_dot.png`). Na něm stojí `saly`, `sals` a první písmeno čtyř slov.
+   - **`r?` pod 170 ve druhé čtvrtině:** RemoteFox ho za `r` nemá. Na něm stojí `fary` a první písmeno `rary` a `raral`.
+5. **Totéž co dřív?** Ano. `dary` ze 169 je pravidlo P4 a hypotéza H2 ze stránky. `rary` = `r` + `ar` + `y` a `fary` = `f` + `ar` + `y` ze čtvrtého prstence je sloupec položený na čtvrtý prstenec, který padl na dvojím čtení téhož háčku. Je to „kde na kole leží celé slovo“, jen čtené pod jedním místem přes čtvrtiny. Krok 2 jsou P2 a P6 doslova.
+6. **Prstem a zpět.** Není to postup: nemá vstup. Potřebuje `a` nebo `o` odjinud, u dvou slov ze tří koncové `y` odjinud, a pořadí čtvrtin není dané (`saly` jde první, čtvrtá, druhá). Zpět dá slovo číslo (u `saly` 171, u `fary` 170), ale to číslo na listu nestojí.
+7. **Chyby.** T4 „3 ze 3“: zadání jmenuje na začátku řádku `y`, `d`, `s` a `t` před `a`. `t` pod číslem nestojí (stojí pod `y` řady), takže 3 ze 4; z vysokých znaků začátku odstavce (`p`, `t`, `k`, `f`) jen `f`. A „`y` s `o` u `ar` 2 ze 3“ stojí na tom, že se osamocené `o` pod `fary` počítá k němu; bez něj 1 ze 2.
+
+**Nepřežil:** nad přeházenými koly je jen s `r?` čteným jako `r` a s přísným „pod“. Bez toho znaku má skutečné kolo 9 z 11 a tolik dá každé šesté přeházené.
+
+**Zbylo:** (a) `x` jde s `ol` (3 ze 3, jinde `ol` není): jediná část K2, kterou rozdání nedává, a ta není o kole a je známá jako P2. (b) Pod 169, 170, 171 stojí v první čtvrtině `d f s`, ve druhé `ar r? y`; první trojice jsou znaky u `qotesy`, druhá složí `rary`. Na stránce to je jako „Písmena pod čísly“; přibylo jen, že těmi písmeny slova sloupce začínají. (c) Je-li znak u `dary` 170, stojí vedle `dary` dvojice `f` a 170, a to je na kole jeden paprsek první čtvrtiny (170 řady nad `f` čtvrtého prstence). (d) V první čtvrtině stojí pod místy 10 až 16 řady sedm znaků čtvrtého prstence za sebou, jeden pod každým (`d 170 c f s y l`; `y` o dva stupně vedle), ve druhé šest (`ar`, nic, `o r? y t l`). Je to úsek, kde kolo vypadá jako Albertiho: znak pod znakem. Ve třetí a čtvrté čtvrtině tam stojí slova.
+
+## K3: značka `o` dá vysoký znak `k`
+
+1. **Přepočet.** Všechny značky převedené a všechno ve slově: 2 z 20, zase jen `okeeod` a `lkeeol`. Po skupině s `o`: `k` ve 4 ze 7, vysoký znak v 6 ze 7; bez `o` `k` ve 3 ze 13, vysoký znak v 6 ze 13. T1: znak `o` má pět slov, `k` žádné (0 z 5). Stejně jako odevzdal.
+2. **Všechny položky.** `d` dá `d` a `l` dá `l`: to jsou značky samy. Jediné převedení, které něco převádí, je `o` → `k`. Aspoň jedno převedené písmeno je ve slově u 4 z 20 (k těm dvěma `rkedam` a `shkeal`), pokaždé je to `k` z `o`; u 16 z 20 převod nedá nic.
+3. **Kontrola.** Slova rozdaná mezi skupiny znovu: `k` po skupině s `o` skutečné kolo 4, rozdaná obvykle 2 až 3 (4 a víc v 52 rozdáních ze 400).
+4. **Čtení znaku.** Ne tvar, ale volba: pod `o` řady stojí po čtvrtinách `v`, `k`, `s`, `otodal`. Že se bere druhá čtvrtina, dělá pravidlo „první znak, který kniha píše“, a to je vymyšlené. Se třetí čtvrtinou (`s`) 1 ze 7.
+5. **Totéž co dřív?** Ano: znak přes řadu a čtvrtý prstenec, a které ze čtyř míst vzít, určuje vymyšlené pravidlo. Na tom padl převod přes čtvrtý prstenec i Albertiho druhá metoda krok za krokem.
+6. **Prstem a zpět.** Prstem ano. Zpět ne: `k` má 7 slov z 20 a tři z nich značku `o` před sebou nemají.
+7. **Chyby.** Žádné.
+
+**Nepřežil,** jak říká sám hledající. **Zbylo:** nic nad dva příklady.
+
+## K4: `f` nebo `p` podle půlky kola
+
+1. **Přepočet.** Prstence 1, 3 a 4 podle přepisu 9 z 9. Sedí.
+2. **Všechny položky.** Střed má dva jednonohé vysoké znaky a oba jdou proti: `ocfhor` s `f` hluboko ve druhé půlce (uvádí ho) a `oparairdly` s jasným `p` o šířku znaku před hranicí půlek, na straně první (neuvádí ho; `sheet_centre.png`). Se středem 9 z 11.
+3. **Kontrola.** Položky prstenců rozdané znovu mezi místa svého prstence: skutečné kolo 9, přeházená obvykle 4 až 6 (9 ve 2 rozdáních ze 400). Ta kontrola ale hýbe i tím, kde slova stojí, a slova s jednonohým znakem jsou na prstencích v první půlce (7 z 9). Pravidlo mluví o druhu znaku. Když slova nechám stát a rozdám jen druh (`o16_kinds_run.txt`): na prstencích dá 9 z 9 jeden způsob z 36. Se středem, který pravidlo nemá důvod vynechat (jedenáct znaků, tři `p`), má skutečné kolo 9 z 11 a stejně dobře nebo líp vyjde 25 způsobů ze 165. Písař, který tvar změní jednou cestou kolem prstence, dá 9 z 9 ve 48 rozdáních ze 400.
+4. **Čtení znaku.** Druhá půlka má na prstencích dvě slova. `opaiin` má vlevo zavřenou tmavou smyčku, je to `p`. `pchchy` ji nemá: co je z jeho znaku vidět (háček vpravo, dlouhá příčka), je tvar znaku v `soefchees` a `ofchey`, které se čtou `f`; vlevo jsou jen dvě bledé tečky (`gallows_very_close.png`, `close_pchchy.png`). Slovo je vybledlé, jisté to není. Čte-li se podle tvaru, je to na prstencích 8 z 9 (tolik dají 2 způsoby z 9) a se středem 8 z 11 (27 způsobů z 55).
+5. **Totéž co dřív?** Je to pokus 9 ze stránky, s týmž seznamem slov a toutéž výjimkou. Tam už je i zkouška na listu a v knize, a ta nevyšla.
+6. **Prstem a zpět.** Jde, ale slovo nedělá: říká jen, který ze dvou volných tvarů napsat. Na listu (T3) 0 z 1: kolo má `ofchey`, list totéž slovo jako `opchedy`, a první řádek listu má `p p p f p p`, takže by se půlka měnila uprostřed řádku. Po řádcích jde list `p` (1. až 13.), `f` (14. až 21., s `p` jen na začátku dvou odstavců), `p` (26. až 30.): `f` na něm první není.
+7. **Chyby.** Chybí `oparairdly` mezi výjimkami. „9 z 9“ je sedm `f` v první půlce a dvě slova ve druhé.
+
+**Nepřežil.** „9 z 9“ vzniklo tím, že střed nešel do počtu; se středem je to 9 z 11 a tolik dá každé šesté až sedmé rozdání druhu znaku. Jako postup slovo nedělá a na listu nesedí. Jako popis kola platí jedna půlka věci: v první půlce je na prstencích sedm `f` a žádné `p`.
+
+**Zbylo:** v každé řadě znaků sady, která má `f` i `p`, stojí všechna `f` před všemi `p`: řada kola (`f f p p`), první prstenec (`f f f f p p`, s `pchchy` podle tvaru `f f f f f p`), sloupec znaků f66r (`f f f f p`), sloupec f49v (`f p p`). 4 ze 4; znaky každé řady rozdané znovu daly nejvýš 3 ze 4, a to v 11 rozdáních ze 400. Řada a první prstenec jsou ale to, z čeho K4 vzniklo; nové jsou jen dva sloupce, a ty dva naráz dá 1 pořadí z 15. Střed jde opačně a řádky textu listu taky ne. Obě řady, které se opakují po blocích (řada kola čtyřikrát, sloupec f49v třikrát), mají `f` v prvních opakováních a `p` v pozdějších. Řady jsem vybírala já a tvary ve sloupcích jsem prošla okem (`columns_f_p.png`).
+
+## Chyby
+
+Ve čtení a počítání hledajícího:
+
+- **K2:** celé slovo z jednoho čísla je jeho pravidlem 5 z 15, ne 3; T4 je 3 ze 4, ne 3 ze 3; `s` pod 171 je v přepisu `[s:r]` a mezi sporná čtení ho neuvádí.
+- **K4:** ve středu chybí `oparairdly`; `pchchy` je tvarem znak ze `soefchees`.
+- **K1:** dvě věty o knize (viz bod 7).
+- **T1 v `ramlib.py`:** `saly` má znaky `sh`, `y` a `fary` `y`, `o` bez výhrady zadání, že `y` stojí o řádek níž a `o` samo.
+
+V kódu jsem chybu nenašla; jeho výpisy sedí s mými.
+
+Moje vlastní: první průchod (`o2_candidates.py`) nechal při rozdání čtvrtého prstence pochybnost na místě, takže každé přeházené kolo mělo pod 170 `r`. Čísla ke K2 odsud jsou z opraveného `o14_under_numbers.py`.
+
+## Soubory
+
+Všechno v téhle složce.
+
+- `olib.py`: kolo, čtvrtiny, T1 a T2, co stojí pod místem řady.
+- `o1_dump.py`, `o1_dump_run.txt`: vlastní čtení kola, tabulka „pod každým místem řady“.
+- `o2_candidates.py`, `o2_candidates_run.txt`: první přepočet čtyř kandidátů s kontrolami.
+- `o3_book.py`, `o3_book_run.txt`: tvary `o…od`, `l…ol`, `d…od` v knize.
+- `o4_switch.py`, `o4_switch_run.txt`: K4, jedna změna tvaru na prstenec; pořadí `f` a `p` v řadách znaků.
+- `o11_recheck.py`, `o11_recheck_run.txt`: táž dvojice dvakrát, čtení zpět, všech 17 míst řady, `f` a `p` v řádcích listu.
+- `o14_under_numbers.py`, `o14_under_numbers_run.txt`: K2 pro každé čtení sporných znaků a obojí „pod“.
+- `o15_leaf_controls.py`, `o15_leaf_controls_run.txt`: kontroly na straně listu.
+- `o16_kinds.py`, `o16_kinds_run.txt`: K4 s rozdaným druhem znaku, se středem i bez něj, `pchchy` čtené `p` i `f`.
+- Výřezy: `dary_margin.png`, `dary_sign_row.png`, `close_dot.png` (znak u `dary`, háčky, `r?`); `gallows_very_close.png`, `close_pchchy.png`, `close_tops.png`, `close_f_p_1.png`, `close_f_p_2.png` (všechna `f` a `p` kola); `sheet_centre.png`, `close_gallows.png` (střed); `columns_f_p.png` (jednonohé vysoké znaky sloupců f66r a f49v). Dělají je `o6_crops.py` až `o10_pchchy.py`, `o12_dary_sign.py`, `o13_gallows_close.py`, `o17_columns.py`.

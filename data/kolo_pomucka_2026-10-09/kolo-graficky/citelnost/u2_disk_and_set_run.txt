@@ -1,0 +1,658 @@
+## ring 4 turned 0 places clockwise: item of ring 4 -> sign of the row above it, by quarter
+  quarter 1: v -> o,  l -> l,  r -> r,  m -> v,  aiin -> k,  d -> 169,  170 -> t,  c -> r?,  f -> 170,  s -> 171,  y -> y
+  quarter 2: o -> r?,  l -> r,  l -> c,  r -> x,  r -> 170,  y -> 171,  k -> o,  x -> d,  171 -> m,  ar -> 169,  t -> y
+  quarter 3: d -> d,  s -> o,  y -> v,  dar -> k,  teodar -> t,  otodal -> c
+  quarter 4: o -> 172,  l -> 171,  s -> 171,  x -> r?,  sheky -> v,  oteeody -> 169
+
+## ring 4 turned 4 places clockwise: item of ring 4 -> sign of the row above it, by quarter
+  quarter 1: o -> d,  v -> v,  l -> x,  l -> o,  r -> m,  m -> f,  aiin -> t,  d -> 170,  170 -> 171,  c -> y
+  quarter 2: o -> y,  l -> r,  l -> f,  r -> 169,  r -> c,  s -> o,  y -> l,  k -> v,  x -> k,  171 -> r?,  ar -> 171
+  quarter 3: l -> r,  d -> k,  s -> x,  y -> o,  y -> f,  t -> l,  dar -> t,  teodar -> y
+  quarter 4: x -> c,  otodal -> v,  sheky -> f,  oteeody -> 170
+
+
+## d0_ram_kotoucem_prvni_kopie: d0_ram_kotoucem_prvni_kopie
+
+  f66r, lines 1 to 10
+     50 y   170·t  d·l  d·l  ∅  l  l  l·o  170  d·o
+     51 o   o·m  l  t  d·x  d·l  l  x  d·l  170
+     52 s   l·l  l  l·l  o  d  d·d  l  l  l  l
+     53 sh  l  l  l  l  x  m  l·l  t  l  v·x  171
+     54 y   l  l  l  171  l  l  d·l  v·l
+     55 d   l·l  l  d·l  l  l  170·l  d  m·t
+     56 o   x  d·t  t
+     57 f   l·l  170·x  v·l  l  l  t  170·o  d·170
+     58 169 170·m  170·l  l  l  m  l  t  d·l  l  l·x
+     59 x   d  l  l  170·l  ∅  m  170  m  170·170
+
+  baths f78r, first lines
+      3 l·m  l  l  l  l  x  d·l
+      4 l  l  l  l·l  d·171  d·l  170·f
+      5 l  l  170·x  l  l  t  d·l
+      6 l·l  x  170·x  l  t  l  d·m  170·m  d·m
+      7 x  d·l  l  l  170·x  l  l  o
+      8 l  l  d·171  l  l  l·l  l  l
+      9 l  v·l  l  170  t  l  l  l
+     10 l  170·l  l  d·l  d·x  l·l  d·l  d
+
+  recipes f103r, paragraph 1
+      1 x  l  l·l  d·l  l  x  l  l·x  170·t  d·x  170·l
+      2 170·t  v  170·l  d·l  x  ∅  171  d·l  o·x  x·l  o·171  t  l
+      3 l·t  v  l  x  l  l  d·m  d·x  d·t  x  d·l  v·171  d·171  x
+      4 l  l  d·l  l  d·l  t  d·x  x·l  l
+
+## d_ram_kotoucem_o4_ctvrtina_e: d_ram_kotoucem_o4_ctvrtina_e
+
+  f66r, lines 1 to 10
+     50 y   170·t  ∅·o  y·l  ∅  l  ∅  l·o  170  y·o
+     51 o   ∅·m  o  t  d·x  y·l  o  x  y·l  170
+     52 s   l·l  ∅  ∅·∅  x  ∅  d·d  ∅  ∅  l  ∅
+     53 sh  ∅  l  ∅  l  r  169  ∅·∅  ∅  l  ∅·x  ∅
+     54 y   o  l  l  ∅  l  o  y·l  ∅·∅
+     55 d   o·o  ∅  y·l  o  o  170·∅  d  m·t
+     56 o   r  d·t  ∅
+     57 f   l·o  170·x  ∅·∅  l  ∅  t  170·∅  d·170
+     58 169 170·m  170·∅  ∅  ∅  169  ∅  ∅  ∅·o  ∅  ∅·x
+     59 x   d  l  ∅  ∅·l  ∅  m  ∅  m  170·170
+
+  baths f78r, first lines
+      3 ∅·169  l  l  l  ∅  x  d·∅
+      4 o  l  l  ∅·l  d·∅  y·l  170·f
+      5 l  l  170·x  l  l  t  y·l
+      6 o·o  x  170·x  l  ∅  l  d·m  170·m  d·m
+      7 x  y·l  l  l  170·x  l  l  ∅
+      8 l  l  d·∅  l  l  l·l  l  ∅
+      9 l  ∅·o  l  170  t  l  l  ∅
+     10 l  k·o  o  y·l  d·x  ∅·l  y·l  d
+
+  recipes f103r, paragraph 1
+      1 r  ∅  l·l  y·l  o  x  l  ∅·x  170·t  d·x  170·∅
+      2 170·t  v  170·∅  y·l  r  ∅  ∅  d·∅  ∅·x  r·o  ∅·∅  t  l
+      3 ∅·t  ∅  l  r  l  ∅  d·m  d·x  d·t  r  d·∅  ∅·∅  d·∅  x
+      4 l  l  y·l  o  y·l  ∅  d·x  x·∅  l
+
+## d_ram_kotoucem_o4_ctvrtina_jadro: d_ram_kotoucem_o4_ctvrtina_jadro
+
+  f66r, lines 1 to 10
+     50 y   170·t  y·l  ∅·∅  ∅  ∅  o  ∅·∅  ∅  y·o
+     51 o   ∅·m  ∅  ∅  y·r  y·l  l  r  y·l  ∅
+     52 s   ∅·∅  o  ∅·∅  o  ∅  ∅·∅  ∅  ∅  o  ∅
+     53 sh  o  l  o  o  r  ∅  l·l  ∅  l  v·r  ∅
+     54 y   l  l  l  171  ∅  l  y·l  v·l
+     55 d   l·l  ∅  y·l  ∅  l  ∅·l  ∅  169·∅
+     56 o   r  y·∅  ∅
+     57 f   ∅·∅  170·x  ∅·∅  l  ∅  ∅  ∅·o  y·∅
+     58 169 k·∅  ∅·l  ∅  l  ∅  ∅  ∅  y·l  o  l·r
+     59 x   d  ∅  ∅  k·o  ∅  m  k  ∅  170·170
+
+  baths f78r, first lines
+      3 ∅·∅  o  ∅  l  ∅  r  y·l
+      4 l  l  o  ∅·∅  y·171  y·l  170·f
+      5 ∅  ∅  170·x  o  l  ∅  y·l
+      6 l·l  r  170·x  o  ∅  ∅  y·169  170·m  d·m
+      7 r  y·l  l  l  170·x  l  l  ∅
+      8 o  l  y·171  l  o  l·l  o  l
+      9 o  v·l  l  ∅  ∅  o  l  ∅
+     10 o  170·∅  l  y·l  y·r  ∅·l  y·l  d
+
+  recipes f103r, paragraph 1
+      1 r  o  ∅·∅  y·l  l  r  o  o·r  170·t  y·r  170·∅
+      2 170·t  ∅  ∅·l  ∅·∅  ∅  ∅  ∅  ∅·∅  ∅·x  r·l  ∅·∅  t  o
+      3 o·∅  ∅  ∅  r  o  ∅  d·m  d·x  y·∅  x  y·∅  v·171  y·171  r
+      4 o  l  y·l  l  y·l  t  d·x  r·l  o
+
+## d_ram_kotoucem_kresleny_ctvrtina_e: d_ram_kotoucem_kresleny_ctvrtina_e
+
+  f66r, lines 1 to 10
+     50 y   169·k  ∅·v  r?·171  170  171  y  171·∅  169  r?·∅
+     51 o   171·r  v  k  ∅·l  r?·171  v  l  r?·171  169
+     52 s   171·171  y  ∅·y  o  ∅  ∅·∅  y  ∅  171  y
+     53 sh  y  171  y  171  r  x  y·y  ∅  171  ∅·l  ∅
+     54 y   v  171  171  ∅  171  v  r?·171  ∅·y
+     55 d   v·v  ∅  r?·171  v  v  169·y  ∅  r·k
+     56 o   r  ∅·k  ∅
+     57 f   ∅·v  169·l  ∅·y  171  y  k  169·171  ∅·169
+     58 169 169·r  169·y  y  y  x  y  ∅  ∅·v  y  y·l
+     59 x   ∅  171  y  ∅·171  ∅  r  ∅  r  169·169
+
+  baths f78r, first lines
+      3 y·x  171  171  171  y  l  ∅·y
+      4 v  171  171  y·171  ∅·∅  r?·171  169·v
+      5 171  171  169·l  171  171  k  r?·171
+      6 v·v  l  169·l  171  ∅  171  ∅·r  169·r  ∅·r
+      7 l  r?·171  171  171  169·l  171  171  171
+      8 171  171  ∅·∅  171  171  171·171  171  y
+      9 171  ∅·v  171  169  k  171  171  y
+     10 171  d·v  v  r?·171  ∅·l  y·171  r?·171  ∅
+
+  recipes f103r, paragraph 1
+      1 r  y  171·171  r?·171  v  l  171  y·l  169·k  ∅·l  169·y
+      2 169·k  o  169·y  r?·171  ∅·r  ∅  ∅  ∅·y  171·l  ∅·v  171·∅  k  171
+      3 y·k  ∅  171  ∅  171  y  ∅·r  ∅·l  ∅·k  ∅  ∅·∅  ∅·∅  ∅·∅  l
+      4 171  171  r?·171  v  r?·171  ∅  ∅·l  l·y  171
+
+## i_kroky_po_rade: (i) Every sign of the word that the row carries and the book writes (o l d r k m p f t y) is a place of
+
+  f66r, lines 1 to 10
+     50 y   d  o·f·d·y  o·f·d·y  f  f·y  d·d·y  y·f  o·l·f·d  o·m·d·l
+     51 o   r  m·y  o·f·d·r  o·k·l  o·m·d·y  o·f·d·y  o·k·l  o·m·d·y  o·k·d
+     52 s   y·k·d·y  d·y  t·d·y  o·f  o  o·k·o  d·y  f·y  d·y  k·y
+     53 sh  d·y  o·169·d·y  d·y  d·y  o·169·d·l  f·o·r  y·k·d·y  d·r  o·169·y  k·o·l  r
+     54 y   o·f·o·d·y  o·m·o·d·y  o·m·o·d·y  o·k·r  k·y  o·f·o·d·y  o·m·d·y  k·o·d·r·y
+     55 d   y·f·o·d·y  l·f·y  o·m·o·d·y  m·o·d·y  o·f·y  d·y·k·y  t·o  r·o·t
+     56 o   o·l  o·k  o·d
+     57 f   t·o·f·y  d·o·l  k·o·d·y  o·m·o·d·y  o·k·y  o·f  d·r·y·k·o·d  o·k·y·d
+     58 169 d·o·l·d·r  d·l·k·y  k·y  o·k·y  k·r  o·t·y  d·r  o·f·y  d·y  y·k·o·l
+     59 x   o  k·y  t·y  d·l·l·d·y  t  r  o·d  o·k·r  d·r·d
+
+  baths f78r, first lines
+      3 t·d·o·r  d·y  o·f·d·y  o·m·d·y  d·y  o·k·o·l  o·k·y
+      4 o·f·d·y  o·m·d·y  d·y  t·d·y  o·t·r  o·l·m·d·y  d·m
+      5 m·d·y  k·y  d·o·l  d·y  o·m·d·y  o·k  o·l·m·d·y
+      6 y·f·d·y  o·t·l  d·o·l  d·y  o·m·d·r  169·y  o·t·o·r  d·o·r  o·r
+      7 o·k·l  o·169·d·y  o·m·d·y  o·m·d·y  d·l  o·m·d·y  o·m·d·y  ∅
+      8 d·y  o·m·d·y  o·k·r  o·m·d·y  d·y  y·m·d·y  d·y  o·k·y
+      9 d·y  f·d·y  o·m·d·y  k·d  o·k  d·y  o·169·d·y  d·y
+     10 d·y  v·d·y  o·f·d·y  o·169·d·y  o·t·l  169·d·y  o·169·y  o·l·o
+
+  recipes f103r, paragraph 1
+      1 d·l  d·y  y·169·y·f·y  o·169·y  o·f·y  o·t·l  d·y  y·d·l  d  o·k·l  d·l·d·y
+      2 d  k  d·l·o·k·y  o·f·d·y  f·o·l  f  r  o·t·y  l  l·f·y  r  ∅  d·y
+      3 y·d  k  o·t·y  o·k·l  d·y  k·y  o·r  o·r·o·l  o·k  l  o·t  k·r  o·t·r  l
+      4 d·y  o·m·d·y  o·m·d·y  o·f·y  o·m·y  d·r  o·l  l·o·t·y  d·r·l·y
+
+## k_kostra: (k) What the wheel and the leaf write alike in the three words they share (daiin otey ofchey against
+
+  f66r, lines 1 to 10
+     50 y   d·a·ii·n  o·t·y  o·f·ch·y  ch·a·f  ch·f·ch·y  sh·d·d·y  y·f·ch·s  ch·o·l·f·ch·d  o·k·d·a·l·s
+     51 o   s·a·i·r  sh·k·y  q·o·k·d·a·r  o·k·a·l  o·k·y  q·o·k·y  q·o·k·a·l  o·k·y  q·o·k·sh·d
+     52 s   y·k·sh·y  ch·a·d·y  cth·d·y  q·o·k·s  ch·o  o·k·ch·o  d·y  ch·k·y  ch·y  ch·ckh·y
+     53 sh  sh·d·y  q·o·t·y  ch·d·y  ch·y  q·o·t·d·a·l  ch·cfh·o·r  y·k·a·d·y  d·a·r  q·o·t·y  k·o·l  a·r
+     54 y   q·o·k·o·d·y  q·o·k·o·d·y  q·o·k·o·d·y  q·o·k·a·r  sh·k·y  q·o·k·o·d·y  o·k·y  k·o·d·a·r·y
+     55 d   y·k·o·d·y  ch·o·k·y  o·k·o·d·y  ch·k·o·d·y  q·o·k·y  d·y·k·y  ch·cth·o  r·o·t·a·ii·n
+     56 o   sh·o·l  o·k·a·ii·n  sh·o·d·a·ii·n
+     57 f   t·o·cfh·y  d·o·l  k·ch·o·d·y  q·o·k·o·d·y  q·o·k·sh·y  q·o·f·a·ii·n  d·a·i·r·y·k·o·d·a·s  o·k·y·d
+     58 169 d·sh·o·l·d·a·ii·r  d·a·l·k·y  sh·k·y  q·o·k·y  sh·k·a·i·r  ch·o·t·y  d·a·r  o·k·y  sh·d·y  y·k·o·l
+     59 x   q·o  ch·k·y  sh·cth·y  d·a·l·a·l·sh·y  ch·t·a  r  sh·o·d  sh·o·k·a·ii·r  d·a·r·d
+
+  baths f78r, first lines
+      3 t·sh·d·o·r  sh·y  q·o·f·ch·y  q·o·k·y  d·y  q·o·k·o·l  o·k·y
+      4 q·o·k·y  q·o·k·y  sh·y  t·ch·y  o·t·a·r  o·l·k·y  d·a·m
+      5 q·ckh·y  ch·k·y  d·o·l  ch·y  q·o·k·y  q·o·k·a·i·n  o·l·k·y
+      6 y·t·y  q·o·t·a·l  d·o·l  sh·y  q·o·k·d·a·r  ch·cth·y  o·t·o·r  d·o·r  o·r
+      7 q·o·k·a·l  o·t·y  q·o·k·y  q·o·k·y  d·a·l  q·o·k·y  q·o·k·y  s
+      8 sh·y  q·o·k·y  o·k·a·r  q·o·k·y  sh·y  y·k·y  sh·y  q·o·k·y
+      9 ch·y  k·y  q·o·k·y  ch·ckh·d  q·o·k·a·i·n  ch·y  q·o·t·y  d·y
+     10 sh·y  d·y  q·o·k·y  o·t·y  o·t·a·l  t·y  o·t·y  o·l·o·ii·n
+
+  recipes f103r, paragraph 1
+      1 ch·d·a·l  sh·d·y  y·t·ch·y·f·ch·y  o·t·y  q·o·t·y  q·o·t·a·l  sh·y  y·sh·d·a·l  d·a·i·n  o·k·a·l  d·a·l·d·y
+      2 d·a·i·n  sh·k  d·a·l·o·k·y  o·f·ch·y  f·sh·o·l  ch·f  a·r  o·t·ch·y  s·a·l  l·k·y  s·a·r  a·i·n  ch·y
+      3 y·sh·d·a·i·n  sh·k  ch·o·t·y  o·k·a·l  ch·y  ch·ckh·y  o·r  o·r·o·l  o·k·a·ii·n  a·l  o·t  k·a·r  o·t·a·r  ch·a·l
+      4 ch·y  q·o·k·y  o·k·y  q·o·k·y  o·k·y  ch·d·a·r  o·l  l·o·t·y  ch·d·a·r·a·l·y
+
+## k2_kostra_slita: (k2) The same with the free pairs of the book made one: t as k, sh as ch, a run of i as one i.
+
+  f66r, lines 1 to 10
+     50 y   d·a·i·n  o·k·y  o·f·ch·y  ch·a·f  ch·f·ch·y  ch·d·d·y  y·f·ch·s  ch·o·l·f·ch·d  o·k·d·a·l·s
+     51 o   s·a·i·r  ch·k·y  q·o·k·d·a·r  o·k·a·l  o·k·y  q·o·k·y  q·o·k·a·l  o·k·y  q·o·k·ch·d
+     52 s   y·k·ch·y  ch·a·d·y  ckh·d·y  q·o·k·s  ch·o  o·k·ch·o  d·y  ch·k·y  ch·y  ch·ckh·y
+     53 sh  ch·d·y  q·o·k·y  ch·d·y  ch·y  q·o·k·d·a·l  ch·cfh·o·r  y·k·a·d·y  d·a·r  q·o·k·y  k·o·l  a·r
+     54 y   q·o·k·o·d·y  q·o·k·o·d·y  q·o·k·o·d·y  q·o·k·a·r  ch·k·y  q·o·k·o·d·y  o·k·y  k·o·d·a·r·y
+     55 d   y·k·o·d·y  ch·o·k·y  o·k·o·d·y  ch·k·o·d·y  q·o·k·y  d·y·k·y  ch·ckh·o  r·o·k·a·i·n
+     56 o   ch·o·l  o·k·a·i·n  ch·o·d·a·i·n
+     57 f   k·o·cfh·y  d·o·l  k·ch·o·d·y  q·o·k·o·d·y  q·o·k·ch·y  q·o·f·a·i·n  d·a·i·r·y·k·o·d·a·s  o·k·y·d
+     58 169 d·ch·o·l·d·a·i·r  d·a·l·k·y  ch·k·y  q·o·k·y  ch·k·a·i·r  ch·o·k·y  d·a·r  o·k·y  ch·d·y  y·k·o·l
+     59 x   q·o  ch·k·y  ch·ckh·y  d·a·l·a·l·ch·y  ch·k·a  r  ch·o·d  ch·o·k·a·i·r  d·a·r·d
+
+  baths f78r, first lines
+      3 k·ch·d·o·r  ch·y  q·o·f·ch·y  q·o·k·y  d·y  q·o·k·o·l  o·k·y
+      4 q·o·k·y  q·o·k·y  ch·y  k·ch·y  o·k·a·r  o·l·k·y  d·a·m
+      5 q·ckh·y  ch·k·y  d·o·l  ch·y  q·o·k·y  q·o·k·a·i·n  o·l·k·y
+      6 y·k·y  q·o·k·a·l  d·o·l  ch·y  q·o·k·d·a·r  ch·ckh·y  o·k·o·r  d·o·r  o·r
+      7 q·o·k·a·l  o·k·y  q·o·k·y  q·o·k·y  d·a·l  q·o·k·y  q·o·k·y  s
+      8 ch·y  q·o·k·y  o·k·a·r  q·o·k·y  ch·y  y·k·y  ch·y  q·o·k·y
+      9 ch·y  k·y  q·o·k·y  ch·ckh·d  q·o·k·a·i·n  ch·y  q·o·k·y  d·y
+     10 ch·y  d·y  q·o·k·y  o·k·y  o·k·a·l  k·y  o·k·y  o·l·o·i·n
+
+  recipes f103r, paragraph 1
+      1 ch·d·a·l  ch·d·y  y·k·ch·y·f·ch·y  o·k·y  q·o·k·y  q·o·k·a·l  ch·y  y·ch·d·a·l  d·a·i·n  o·k·a·l  d·a·l·d·y
+      2 d·a·i·n  ch·k  d·a·l·o·k·y  o·f·ch·y  f·ch·o·l  ch·f  a·r  o·k·ch·y  s·a·l  l·k·y  s·a·r  a·i·n  ch·y
+      3 y·ch·d·a·i·n  ch·k  ch·o·k·y  o·k·a·l  ch·y  ch·ckh·y  o·r  o·r·o·l  o·k·a·i·n  a·l  o·k  k·a·r  o·k·a·r  ch·a·l
+      4 ch·y  q·o·k·y  o·k·y  q·o·k·y  o·k·y  ch·d·a·r  o·l  l·o·k·y  ch·d·a·r·a·l·y
+
+## a2_ram_dve_abecedy: (a as two) The frame as two units of two alphabets: the first sign, or nothing, and the end.
+
+  f66r, lines 1 to 10
+     50 y   S:d·E:aiin  S:o·E:dy  S:o·E:dy  S:ch·E:p  S:ch·E:y  S:sh·E:dy  S:y·E:s  S:ch·E:d  S:o·E:s
+     51 o   S:s·E:r  S:sh·E:y  S:q·E:dar  S:o·E:l  S:o·E:dy  S:q·E:dy  S:q·E:l  S:o·E:dy  S:q·E:d
+     52 s   S:y·E:dy  S:ch·E:dy  S:cth·E:dy  S:q·E:s  S:ch·E:o  S:o·E:o  S:∅·E:dy  S:ch·E:y  S:ch·E:dy  S:ch·E:y
+     53 sh  S:sh·E:dy  S:q·E:dy  S:ch·E:dy  S:ch·E:dy  S:q·E:l  S:ch·E:r  S:y·E:dy  S:∅·E:dar  S:q·E:y  S:k·E:l  S:∅·E:ar
+     54 y   S:q·E:dy  S:q·E:dy  S:q·E:dy  S:q·E:ar  S:sh·E:y  S:q·E:dy  S:o·E:dy  S:k·E:y
+     55 d   S:y·E:dy  S:ch·E:y  S:o·E:dy  S:ch·E:dy  S:q·E:y  S:d·E:y  S:ch·E:o  S:r·E:aiin
+     56 o   S:sh·E:l  S:o·E:aiin  S:sh·E:aiin
+     57 f   S:t·E:y  S:d·E:l  S:k·E:dy  S:q·E:dy  S:q·E:y  S:q·E:aiin  S:d·E:s  S:o·E:d
+     58 169 S:d·E:r  S:d·E:y  S:sh·E:y  S:q·E:y  S:sh·E:r  S:ch·E:y  S:∅·E:dar  S:o·E:y  S:sh·E:dy  S:y·E:l
+     59 x   S:q·E:o  S:ch·E:y  S:sh·E:y  S:d·E:dy  S:ch·E:a  S:∅·E:r  S:sh·E:d  S:sh·E:r  S:d·E:d
+
+  baths f78r, first lines
+      3 S:t·E:r  S:sh·E:dy  S:q·E:dy  S:q·E:dy  S:∅·E:dy  S:q·E:l  S:o·E:y
+      4 S:q·E:dy  S:q·E:dy  S:sh·E:dy  S:t·E:dy  S:o·E:ar  S:o·E:dy  S:d·E:m
+      5 S:q·E:dy  S:ch·E:y  S:d·E:l  S:ch·E:dy  S:q·E:dy  S:q·E:aiin  S:o·E:dy
+      6 S:y·E:dy  S:q·E:l  S:d·E:l  S:sh·E:dy  S:q·E:dar  S:ch·E:y  S:o·E:r  S:d·E:r  S:o·E:r
+      7 S:q·E:l  S:o·E:dy  S:q·E:dy  S:q·E:dy  S:d·E:l  S:q·E:dy  S:q·E:dy  S:∅·E:s
+      8 S:sh·E:dy  S:q·E:dy  S:o·E:ar  S:q·E:dy  S:sh·E:dy  S:y·E:dy  S:sh·E:dy  S:q·E:y
+      9 S:ch·E:dy  S:k·E:dy  S:q·E:dy  S:ch·E:d  S:q·E:aiin  S:ch·E:dy  S:q·E:dy  S:∅·E:dy
+     10 S:sh·E:dy  S:d·E:dy  S:q·E:dy  S:o·E:dy  S:o·E:l  S:t·E:dy  S:o·E:y  S:o·E:n
+
+  recipes f103r, paragraph 1
+      1 S:ch·E:l  S:sh·E:dy  S:y·E:y  S:o·E:y  S:q·E:y  S:q·E:l  S:sh·E:dy  S:y·E:l  S:d·E:aiin  S:o·E:l  S:d·E:dy
+      2 S:d·E:aiin  S:sh·E:k  S:d·E:y  S:o·E:dy  S:p·E:l  S:ch·E:p  S:∅·E:ar  S:o·E:y  S:s·E:l  S:l·E:y  S:s·E:ar  S:∅·E:aiin  S:ch·E:dy
+      3 S:y·E:aiin  S:sh·E:k  S:ch·E:y  S:e·E:l  S:ch·E:dy  S:ch·E:y  S:o·E:r  S:o·E:l  S:o·E:aiin  S:e·E:l  S:o·E:t  S:k·E:ar  S:o·E:ar  S:ch·E:l
+      4 S:ch·E:dy  S:q·E:dy  S:o·E:dy  S:q·E:y  S:o·E:y  S:ch·E:dar  S:o·E:l  S:l·E:y  S:ch·E:y
+
+## b2_vysoky_a_konec_dve_abecedy: (b as two) The tall sign, or nothing, and the end: two units of two alphabets for every word.
+
+  f66r, lines 1 to 10
+     50 y   T:∅·E:aiin  T:t·E:dy  T:p·E:dy  T:∅·E:p  T:f·E:y  T:∅·E:dy  T:p·E:s  T:p·E:d  T:k·E:s
+     51 o   T:∅·E:r  T:k·E:y  T:k·E:dar  T:k·E:l  T:k·E:dy  T:k·E:dy  T:k·E:l  T:k·E:dy  T:k·E:d
+     52 s   T:k·E:dy  T:∅·E:dy  T:t·E:dy  T:k·E:s  T:∅·E:o  T:k·E:o  T:∅·E:dy  T:k·E:y  T:∅·E:dy  T:k·E:y
+     53 sh  T:∅·E:dy  T:t·E:dy  T:∅·E:dy  T:∅·E:dy  T:t·E:l  T:p·E:r  T:k·E:dy  T:∅·E:dar  T:t·E:y  T:k·E:l  T:∅·E:ar
+     54 y   T:k·E:dy  T:k·E:dy  T:k·E:dy  T:k·E:ar  T:k·E:y  T:k·E:dy  T:k·E:dy  T:k·E:y
+     55 d   T:k·E:dy  T:k·E:y  T:k·E:dy  T:k·E:dy  T:k·E:y  T:k·E:y  T:t·E:o  T:t·E:aiin
+     56 o   T:∅·E:l  T:k·E:aiin  T:∅·E:aiin
+     57 f   T:t·E:y  T:∅·E:l  T:k·E:dy  T:k·E:dy  T:k·E:y  T:p·E:aiin  T:k·E:s  T:k·E:d
+     58 169 T:∅·E:r  T:k·E:y  T:k·E:y  T:k·E:y  T:k·E:r  T:t·E:y  T:∅·E:dar  T:k·E:y  T:∅·E:dy  T:k·E:l
+     59 x   T:∅·E:o  T:k·E:y  T:t·E:y  T:∅·E:dy  T:t·E:a  T:∅·E:r  T:∅·E:d  T:k·E:r  T:∅·E:d
+
+  baths f78r, first lines
+      3 T:t·E:r  T:∅·E:dy  T:p·E:dy  T:k·E:dy  T:∅·E:dy  T:k·E:l  T:k·E:y
+      4 T:k·E:dy  T:k·E:dy  T:∅·E:dy  T:t·E:dy  T:t·E:ar  T:k·E:dy  T:∅·E:m
+      5 T:k·E:dy  T:k·E:y  T:∅·E:l  T:∅·E:dy  T:k·E:dy  T:k·E:aiin  T:k·E:dy
+      6 T:t·E:dy  T:t·E:l  T:∅·E:l  T:∅·E:dy  T:k·E:dar  T:t·E:y  T:t·E:r  T:∅·E:r  T:∅·E:r
+      7 T:k·E:l  T:t·E:dy  T:k·E:dy  T:k·E:dy  T:∅·E:l  T:k·E:dy  T:k·E:dy  T:∅·E:s
+      8 T:∅·E:dy  T:k·E:dy  T:k·E:ar  T:k·E:dy  T:∅·E:dy  T:k·E:dy  T:∅·E:dy  T:k·E:y
+      9 T:∅·E:dy  T:k·E:dy  T:k·E:dy  T:k·E:d  T:k·E:aiin  T:∅·E:dy  T:t·E:dy  T:∅·E:dy
+     10 T:∅·E:dy  T:∅·E:dy  T:k·E:dy  T:t·E:dy  T:t·E:l  T:t·E:dy  T:t·E:y  T:∅·E:n
+
+  recipes f103r, paragraph 1
+      1 T:∅·E:l  T:∅·E:dy  T:t·E:y  T:t·E:y  T:t·E:y  T:t·E:l  T:∅·E:dy  T:∅·E:l  T:∅·E:aiin  T:k·E:l  T:∅·E:dy
+      2 T:∅·E:aiin  T:∅·E:k  T:k·E:y  T:p·E:dy  T:p·E:l  T:∅·E:p  T:∅·E:ar  T:t·E:y  T:∅·E:l  T:k·E:y  T:∅·E:ar  T:∅·E:aiin  T:∅·E:dy
+      3 T:∅·E:aiin  T:∅·E:k  T:t·E:y  T:k·E:l  T:∅·E:dy  T:k·E:y  T:∅·E:r  T:∅·E:l  T:k·E:aiin  T:∅·E:l  T:∅·E:t  T:k·E:ar  T:t·E:ar  T:∅·E:l
+      4 T:∅·E:dy  T:k·E:dy  T:k·E:dy  T:k·E:y  T:k·E:y  T:∅·E:dar  T:∅·E:l  T:t·E:y  T:∅·E:y
+
+## e4_konec_a_e_dve_abecedy: (e as two) The end as the sign of the disk and the count of e as the quarter: two units of two alphabets.
+
+  f66r, lines 1 to 10
+     50 y   E:aiin·Q:0  E:dy·Q:2  E:dy·Q:1  E:p·Q:0  E:y·Q:1  E:dy·Q:0  E:s·Q:1  E:d·Q:0  E:s·Q:1
+     51 o   E:r·Q:0  E:y·Q:2  E:dar·Q:2  E:l·Q:0  E:dy·Q:1  E:dy·Q:2  E:l·Q:0  E:dy·Q:1  E:d·Q:0
+     52 s   E:dy·Q:1  E:dy·Q:0  E:dy·Q:0  E:s·Q:2  E:o·Q:2  E:o·Q:0  E:dy·Q:0  E:y·Q:3  E:dy·Q:1  E:y·Q:0
+     53 sh  E:dy·Q:0  E:dy·Q:1  E:dy·Q:0  E:dy·Q:1  E:l·Q:1  E:r·Q:1  E:dy·Q:0  E:dar·Q:0  E:y·Q:1  E:l·Q:0  E:ar·Q:0
+     54 y   E:dy·Q:2  E:dy·Q:1  E:dy·Q:1  E:ar·Q:0  E:y·Q:1  E:dy·Q:2  E:dy·Q:1  E:y·Q:0
+     55 d   E:dy·Q:2  E:y·Q:3  E:dy·Q:1  E:dy·Q:2  E:y·Q:2  E:y·Q:0  E:o·Q:0  E:aiin·Q:0
+     56 o   E:l·Q:1  E:aiin·Q:0  E:aiin·Q:1
+     57 f   E:y·Q:2  E:l·Q:0  E:dy·Q:0  E:dy·Q:1  E:y·Q:0  E:aiin·Q:0  E:s·Q:0  E:d·Q:0
+     58 169 E:r·Q:0  E:y·Q:0  E:y·Q:0  E:y·Q:0  E:r·Q:1  E:y·Q:0  E:dar·Q:0  E:y·Q:2  E:dy·Q:0  E:l·Q:0
+     59 x   E:o·Q:0  E:y·Q:1  E:y·Q:0  E:dy·Q:1  E:a·Q:1  E:r·Q:0  E:d·Q:1  E:r·Q:0  E:d·Q:0
+
+  baths f78r, first lines
+      3 E:r·Q:1  E:dy·Q:1  E:dy·Q:1  E:dy·Q:1  E:dy·Q:0  E:l·Q:0  E:y·Q:0
+      4 E:dy·Q:2  E:dy·Q:1  E:dy·Q:1  E:dy·Q:1  E:ar·Q:0  E:dy·Q:1  E:m·Q:0
+      5 E:dy·Q:1  E:y·Q:1  E:l·Q:0  E:dy·Q:1  E:dy·Q:1  E:aiin·Q:0  E:dy·Q:1
+      6 E:dy·Q:2  E:l·Q:0  E:l·Q:0  E:dy·Q:1  E:dar·Q:1  E:y·Q:1  E:r·Q:0  E:r·Q:0  E:r·Q:0
+      7 E:l·Q:0  E:dy·Q:1  E:dy·Q:1  E:dy·Q:1  E:l·Q:0  E:dy·Q:1  E:dy·Q:1  E:s·Q:0
+      8 E:dy·Q:1  E:dy·Q:1  E:ar·Q:0  E:dy·Q:1  E:dy·Q:1  E:dy·Q:1  E:dy·Q:1  E:y·Q:0
+      9 E:dy·Q:1  E:dy·Q:2  E:dy·Q:1  E:d·Q:0  E:aiin·Q:0  E:dy·Q:1  E:dy·Q:1  E:dy·Q:0
+     10 E:dy·Q:1  E:dy·Q:2  E:dy·Q:2  E:dy·Q:1  E:l·Q:0  E:dy·Q:1  E:y·Q:1  E:n·Q:0
+
+  recipes f103r, paragraph 1
+      1 E:l·Q:1  E:dy·Q:0  E:y·Q:1  E:y·Q:1  E:y·Q:2  E:l·Q:0  E:dy·Q:1  E:l·Q:0  E:aiin·Q:0  E:l·Q:0  E:dy·Q:0
+      2 E:aiin·Q:0  E:k·Q:1  E:y·Q:0  E:dy·Q:1  E:l·Q:1  E:p·Q:1  E:ar·Q:0  E:y·Q:0  E:l·Q:0  E:y·Q:2  E:ar·Q:0  E:aiin·Q:0  E:dy·Q:1
+      3 E:aiin·Q:0  E:k·Q:2  E:y·Q:1  E:l·Q:2  E:dy·Q:1  E:y·Q:0  E:r·Q:0  E:l·Q:0  E:aiin·Q:0  E:l·Q:2  E:t·Q:0  E:ar·Q:0  E:ar·Q:0  E:l·Q:0
+      4 E:dy·Q:1  E:dy·Q:1  E:dy·Q:1  E:y·Q:2  E:y·Q:1  E:dar·Q:0  E:l·Q:0  E:y·Q:0  E:y·Q:1
+
+
+## every unwrapping against the set
+  unwrapping                           T3 same  T2 all / some   T1 all / some
+  a_ram                                1 of 3    1 /  4 of 20    1 /  5 of 15
+  b_vysoky_a_konec                     1 of 3    0 /  4 of 20    1 /  5 of 15
+  c_konec                              1 of 3    0 /  4 of 20    1 /  5 of 15
+  c2_koncovka                          1 of 3    0 /  2 of 20    1 /  5 of 15
+  e_konec_a_pocet_e                    1 of 3    0 /  4 of 20    1 /  5 of 15
+  e2_konec_a_jadro                     1 of 3    0 /  4 of 20    1 /  5 of 15
+  e3_vysoky_a_pocet_e                  1 of 3    0 /  0 of 20    1 /  1 of 15
+  f_kroky_k_ose                        2 of 3    0 /  0 of 20    1 /  1 of 15
+  g_vnitrek                            1 of 3    0 /  0 of 20    0 /  0 of 15
+  h_vse_z_kotouce                      1 of 3    2 /  6 of 20    1 /  8 of 15
+  d0_ram_kotoucem_prvni_kopie          3 of 3    1 /  4 of 20    0 /  2 of 15
+  d_ram_kotoucem_o4_ctvrtina_e         2 of 3    0 /  0 of 20    0 /  0 of 15
+  d_ram_kotoucem_o4_ctvrtina_jadro     3 of 3    1 /  1 of 20    0 /  1 of 15
+  d_ram_kotoucem_kresleny_ctvrtina_e   2 of 3    0 /  2 of 20    0 /  4 of 15
+  i_kroky_po_rade                      1 of 3    2 /  4 of 20    1 /  6 of 15
+  k_kostra                             3 of 3    2 /  7 of 20    1 /  8 of 15
+  k2_kostra_slita                      3 of 3    3 /  8 of 20    1 /  8 of 15
+  a2_ram_dve_abecedy                   1 of 3    1 /  4 of 20    1 /  5 of 15
+  b2_vysoky_a_konec_dve_abecedy        1 of 3    0 /  4 of 20    1 /  5 of 15
+  e4_konec_a_e_dve_abecedy             1 of 3    0 /  4 of 20    1 /  5 of 15
+
+## T3 word by word
+  a_ram                                daiin d·aiin | daiin d·aiin   otey o·y | oteedy o·dy   ofchey o·y | opchedy o·dy
+  b_vysoky_a_konec                     daiin aiin | daiin aiin   otey t·y | oteedy t·dy   ofchey f·y | opchedy p·dy
+  c_konec                              daiin aiin | daiin aiin   otey y | oteedy dy   ofchey y | opchedy dy
+  c2_koncovka                          daiin aiin | daiin aiin   otey ey | oteedy eedy   ofchey ey | opchedy edy
+  e_konec_a_pocet_e                    daiin aiin0 | daiin aiin0   otey y1 | oteedy dy2   ofchey y1 | opchedy dy1
+  e2_konec_a_jadro                     daiin aiin0 | daiin aiin0   otey y1 | oteedy dy1   ofchey y3 | opchedy dy3
+  e3_vysoky_a_pocet_e                  daiin - | daiin -   otey t1 | oteedy t2   ofchey f0 | opchedy p0
+  f_kroky_k_ose                        daiin ∅ | daiin ∅   otey 169 | oteedy f   ofchey f | opchedy f
+  g_vnitrek                            daiin - | daiin -   otey te | oteedy tee   ofchey fche | opchedy pche
+  h_vse_z_kotouce                      daiin d·aiin | daiin d·aiin   otey o·t·y | oteedy o·t·d·y   ofchey o·f·y | opchedy o·p·d·y
+  d0_ram_kotoucem_prvni_kopie          daiin 170·t | daiin 170·t   otey d·l | oteedy d·l   ofchey d·l | opchedy d·l
+  d_ram_kotoucem_o4_ctvrtina_e         daiin 170·t | daiin 170·t   otey y·l | oteedy ∅·o   ofchey y·l | opchedy y·l
+  d_ram_kotoucem_o4_ctvrtina_jadro     daiin 170·t | daiin 170·t   otey y·l | oteedy y·l   ofchey ∅·∅ | opchedy ∅·∅
+  d_ram_kotoucem_kresleny_ctvrtina_e   daiin 169·k | daiin 169·k   otey r?·171 | oteedy ∅·v   ofchey r?·171 | opchedy r?·171
+  i_kroky_po_rade                      daiin d | daiin d   otey o·169·y | oteedy o·f·d·y   ofchey o·f·y | opchedy o·f·d·y
+  k_kostra                             daiin d·a·ii·n | daiin d·a·ii·n   otey o·t·y | oteedy o·t·y   ofchey o·f·ch·y | opchedy o·f·ch·y
+  k2_kostra_slita                      daiin d·a·i·n | daiin d·a·i·n   otey o·k·y | oteedy o·k·y   ofchey o·f·ch·y | opchedy o·f·ch·y
+  a2_ram_dve_abecedy                   daiin S:d·E:aiin | daiin S:d·E:aiin   otey S:o·E:y | oteedy S:o·E:dy   ofchey S:o·E:y | opchedy S:o·E:dy
+  b2_vysoky_a_konec_dve_abecedy        daiin T:∅·E:aiin | daiin T:∅·E:aiin   otey T:t·E:y | oteedy T:t·E:dy   ofchey T:f·E:y | opchedy T:p·E:dy
+  e4_konec_a_e_dve_abecedy             daiin E:aiin·Q:0 | daiin E:aiin·Q:0   otey E:y·Q:1 | oteedy E:dy·Q:2   ofchey E:y·Q:1 | opchedy E:dy·Q:1
+
+## T1 word by word: signs beside the word | units of the word
+  a_ram
+    rary     y o        | r·y              some
+    sals     s sh       | s·s              some
+    qor      y d o      | q·r              
+    dary     f 169      | d·y              
+    ykeol    x air d    | y·l              
+    saly     sh y       | s·y              some
+    salf     f f        | s·f              all
+    fary     y o        | f·y              some
+    qotesy   d s f      | q·y              
+    ykaly    c 172      | y·y              
+    doly     x t        | d·y              
+    saiin    o 172 l    | s·aiin           
+    qokal    r t        | q·l              
+    qolsa    o x p      | q·a              
+    raral    d          | r·l              
+  b_vysoky_a_konec
+    rary     y o        | y                some
+    sals     s sh       | s                some
+    qor      y d o      | r                
+    dary     f 169      | y                
+    ykeol    x air d    | k·l              
+    saly     sh y       | y                some
+    salf     f f        | f                all
+    fary     y o        | f·y              some
+    qotesy   d s f      | t·y              
+    ykaly    c 172      | k·y              
+    doly     x t        | y                
+    saiin    o 172 l    | aiin             
+    qokal    r t        | k·l              
+    qolsa    o x p      | a                
+    raral    d          | l                
+  c_konec
+    rary     y o        | y                some
+    sals     s sh       | s                some
+    qor      y d o      | r                
+    dary     f 169      | y                
+    ykeol    x air d    | l                
+    saly     sh y       | y                some
+    salf     f f        | f                all
+    fary     y o        | y                some
+    qotesy   d s f      | y                
+    ykaly    c 172      | y                
+    doly     x t        | y                
+    saiin    o 172 l    | aiin             
+    qokal    r t        | l                
+    qolsa    o x p      | a                
+    raral    d          | l                
+  h_vse_z_kotouce
+    rary     y o        | r·ar·y           some
+    sals     s sh       | s·l·s            some
+    qor      y d o      | o·r              some
+    dary     f 169      | d·ar·y           
+    ykeol    x air d    | y·k·o·l          
+    saly     sh y       | s·l·y            some
+    salf     f f        | s·l·f            all
+    fary     y o        | f·ar·y           some
+    qotesy   d s f      | o·t·s·y          some
+    ykaly    c 172      | y·k·l·y          
+    doly     x t        | d·o·l·y          
+    saiin    o 172 l    | s·aiin           
+    qokal    r t        | o·k·l            
+    qolsa    o x p      | o·l·s            some
+    raral    d          | r·ar·l           
+  d0_ram_kotoucem_prvni_kopie
+    rary     y o        | m·l              
+    sals     s sh       | o·o              
+    qor      y d o      | m                
+    dary     f 169      | 170·l            
+    ykeol    x air d    | l·x              some
+    saly     sh y       | o·l              
+    salf     f f        | o                
+    fary     y o        | l                
+    qotesy   d s f      | l                
+    ykaly    c 172      | l·l              
+    doly     x t        | 170·l            
+    saiin    o 172 l    | o·t              some
+    qokal    r t        | x                
+    qolsa    o x p      | ∅                
+    raral    d          | m·x              
+  d_ram_kotoucem_o4_ctvrtina_e
+    rary     y o        | m·∅              
+    sals     s sh       | ∅·∅              
+    qor      y d o      | m                
+    dary     f 169      | 170·∅            
+    ykeol    x air d    | l·r              
+    saly     sh y       | ∅·∅              
+    salf     f f        | ∅                
+    fary     y o        | ∅                
+    qotesy   d s f      | l                
+    ykaly    c 172      | ∅·∅              
+    doly     x t        | 170·∅            
+    saiin    o 172 l    | ∅·t              
+    qokal    r t        | x                
+    qolsa    o x p      | ∅                
+    raral    d          | m·x              
+  i_kroky_po_rade
+    rary     y o        | r·r·y            some
+    sals     s sh       | l                
+    qor      y d o      | o·r              some
+    dary     f 169      | d·r·y            
+    ykeol    x air d    | y·m·o·l          
+    saly     sh y       | l·y              some
+    salf     f f        | l·f              all
+    fary     y o        | f·r·y            some
+    qotesy   d s f      | o·169·y          
+    ykaly    c 172      | y·k·l·y          
+    doly     x t        | d·o·l·y          
+    saiin    o 172 l    | ∅                
+    qokal    r t        | o·k·l            
+    qolsa    o x p      | o·l              some
+    raral    d          | r·r·l            
+  k_kostra
+    rary     y o        | r·a·r·y          some
+    sals     s sh       | s·a·l·s          some
+    qor      y d o      | q·o·r            some
+    dary     f 169      | d·a·r·y          
+    ykeol    x air d    | y·k·o·l          
+    saly     sh y       | s·a·l·y          some
+    salf     f f        | s·a·l·f          all
+    fary     y o        | f·a·r·y          some
+    qotesy   d s f      | q·o·t·s·y        some
+    ykaly    c 172      | y·k·a·l·y        
+    doly     x t        | d·o·l·y          
+    saiin    o 172 l    | s·a·ii·n         
+    qokal    r t        | q·o·k·a·l        
+    qolsa    o x p      | q·o·l·s·a        some
+    raral    d          | r·a·r·a·l        
+
+## T2 item by item: marks | units of the word
+  a_ram
+    ring 3 o d      okeeod     | o·d                all
+    ring 3 l o      lkeeol     | l·l                some
+    ring 3 y f      aros       | a·s                
+    ring 3 s y      chedaiin   | ch·aiin            
+    ring 3 k        eeety      | e·y                
+    ring 3 x        deeodal    | d·l                
+    ring 3 v o      tchor      | t·r                
+    ring 3 sh       kedar      | k·dar              
+    ring 3 172      daiin      | d·aiin             
+    ring 1 v        saly       | s·y                
+    ring 1 v s ar   okees      | o·s                some
+    ring 1 o d      soefchees  | s·s                
+    ring 1 l g      sos        | s·s                
+    ring 1 f o      rkedam     | r·m                
+    ring 1 sh       ofol       | o·l                
+    ring 1 s y      daiir      | d·r                
+    ring 1 a r      opaiin     | o·aiin             
+    ring 1 v r      okeey      | o·y                
+    ring 1 d o l    shkeal     | sh·l               some
+    ring 1 o k      sher       | sh·r               
+  b_vysoky_a_konec
+    ring 3 o d      okeeod     | k·d                some
+    ring 3 l o      lkeeol     | k·l                some
+    ring 3 y f      aros       | s                  
+    ring 3 s y      chedaiin   | aiin               
+    ring 3 k        eeety      | t·y                
+    ring 3 x        deeodal    | l                  
+    ring 3 v o      tchor      | t·r                
+    ring 3 sh       kedar      | k·dar              
+    ring 3 172      daiin      | aiin               
+    ring 1 v        saly       | y                  
+    ring 1 v s ar   okees      | k·s                some
+    ring 1 o d      soefchees  | f·s                
+    ring 1 l g      sos        | s                  
+    ring 1 f o      rkedam     | k·m                
+    ring 1 sh       ofol       | f·l                
+    ring 1 s y      daiir      | r                  
+    ring 1 a r      opaiin     | p·aiin             
+    ring 1 v r      okeey      | k·y                
+    ring 1 d o l    shkeal     | k·l                some
+    ring 1 o k      sher       | r                  
+  c_konec
+    ring 3 o d      okeeod     | d                  some
+    ring 3 l o      lkeeol     | l                  some
+    ring 3 y f      aros       | s                  
+    ring 3 s y      chedaiin   | aiin               
+    ring 3 k        eeety      | y                  
+    ring 3 x        deeodal    | l                  
+    ring 3 v o      tchor      | r                  
+    ring 3 sh       kedar      | dar                
+    ring 3 172      daiin      | aiin               
+    ring 1 v        saly       | y                  
+    ring 1 v s ar   okees      | s                  some
+    ring 1 o d      soefchees  | s                  
+    ring 1 l g      sos        | s                  
+    ring 1 f o      rkedam     | m                  
+    ring 1 sh       ofol       | l                  
+    ring 1 s y      daiir      | r                  
+    ring 1 a r      opaiin     | aiin               
+    ring 1 v r      okeey      | y                  
+    ring 1 d o l    shkeal     | l                  some
+    ring 1 o k      sher       | r                  
+  h_vse_z_kotouce
+    ring 3 o d      okeeod     | o·k·o·d            all
+    ring 3 l o      lkeeol     | l·k·o·l            all
+    ring 3 y f      aros       | ar·o·s             
+    ring 3 s y      chedaiin   | d·aiin             
+    ring 3 k        eeety      | t·y                
+    ring 3 x        deeodal    | d·o·d·l            
+    ring 3 v o      tchor      | t·o·r              some
+    ring 3 sh       kedar      | k·d·ar             
+    ring 3 172      daiin      | d·aiin             
+    ring 1 v        saly       | s·l·y              
+    ring 1 v s ar   okees      | o·k·s              some
+    ring 1 o d      soefchees  | s·o·f·s            some
+    ring 1 l g      sos        | s·o·s              
+    ring 1 f o      rkedam     | r·k·d·m            
+    ring 1 sh       ofol       | o·f·o·l            
+    ring 1 s y      daiir      | d·r                
+    ring 1 a r      opaiin     | o·p·aiin           
+    ring 1 v r      okeey      | o·k·y              
+    ring 1 d o l    shkeal     | k·l                some
+    ring 1 o k      sher       | r                  
+  d0_ram_kotoucem_prvni_kopie
+    ring 3 o d      okeeod     | d·170              some
+    ring 3 l o      lkeeol     | x·x                
+    ring 3 y f      aros       | o                  
+    ring 3 s y      chedaiin   | t                  
+    ring 3 k        eeety      | l                  
+    ring 3 x        deeodal    | 170·x              all
+    ring 3 v o      tchor      | l·m                
+    ring 3 sh       kedar      | v·t                
+    ring 3 172      daiin      | 170·t              
+    ring 1 v        saly       | o·l                
+    ring 1 v s ar   okees      | d·o                
+    ring 1 o d      soefchees  | o·o                some
+    ring 1 l g      sos        | o·o                
+    ring 1 f o      rkedam     | m·f                some
+    ring 1 sh       ofol       | d·x                
+    ring 1 s y      daiir      | 170·m              
+    ring 1 a r      opaiin     | d·t                
+    ring 1 v r      okeey      | d·l                
+    ring 1 d o l    shkeal     | x                  
+    ring 1 o k      sher       | m                  
+  d_ram_kotoucem_o4_ctvrtina_e
+    ring 3 o d      okeeod     | ∅·k                
+    ring 3 l o      lkeeol     | r·r                
+    ring 3 y f      aros       | ∅                  
+    ring 3 s y      chedaiin   | ∅                  
+    ring 3 k        eeety      | ∅                  
+    ring 3 x        deeodal    | k·r                
+    ring 3 v o      tchor      | ∅·m                
+    ring 3 sh       kedar      | v·∅                
+    ring 3 172      daiin      | 170·t              
+    ring 1 v        saly       | ∅·∅                
+    ring 1 v s ar   okees      | ∅·x                
+    ring 1 o d      soefchees  | ∅·∅                
+    ring 1 l g      sos        | ∅·∅                
+    ring 1 f o      rkedam     | 169·∅              
+    ring 1 sh       ofol       | d·x                
+    ring 1 s y      daiir      | 170·m              
+    ring 1 a r      opaiin     | d·t                
+    ring 1 v r      okeey      | ∅·o                
+    ring 1 d o l    shkeal     | r                  
+    ring 1 o k      sher       | 169                
+  i_kroky_po_rade
+    ring 3 o d      okeeod     | o·f·o·d            all
+    ring 3 l o      lkeeol     | l·f·o·l            all
+    ring 3 y f      aros       | r·o                
+    ring 3 s y      chedaiin   | d                  
+    ring 3 k        eeety      | t·y                
+    ring 3 x        deeodal    | v·o·d·l            
+    ring 3 v o      tchor      | t·o·r              some
+    ring 3 sh       kedar      | m·d·r              
+    ring 3 172      daiin      | d                  
+    ring 1 v        saly       | l·y                
+    ring 1 v s ar   okees      | o·f                
+    ring 1 o d      soefchees  | l·f                
+    ring 1 l g      sos        | o                  
+    ring 1 f o      rkedam     | r·m·d·m            
+    ring 1 sh       ofol       | o·f·o·l            
+    ring 1 s y      daiir      | d·r                
+    ring 1 a r      opaiin     | o·f                
+    ring 1 v r      okeey      | o·f·y              
+    ring 1 d o l    shkeal     | m·l                some
+    ring 1 o k      sher       | r                  
+  k_kostra
+    ring 3 o d      okeeod     | o·k·o·d            all
+    ring 3 l o      lkeeol     | l·k·o·l            all
+    ring 3 y f      aros       | a·r·o·s            
+    ring 3 s y      chedaiin   | ch·d·a·ii·n        
+    ring 3 k        eeety      | t·y                
+    ring 3 x        deeodal    | d·o·d·a·l          
+    ring 3 v o      tchor      | t·ch·o·r           some
+    ring 3 sh       kedar      | k·d·a·r            
+    ring 3 172      daiin      | d·a·ii·n           
+    ring 1 v        saly       | s·a·l·y            
+    ring 1 v s ar   okees      | o·k·s              some
+    ring 1 o d      soefchees  | s·o·f·ch·s         some
+    ring 1 l g      sos        | s·o·s              
+    ring 1 f o      rkedam     | r·k·d·a·m          
+    ring 1 sh       ofol       | o·f·o·l            
+    ring 1 s y      daiir      | d·a·ii·r           
+    ring 1 a r      opaiin     | o·f·a·ii·n         some
+    ring 1 v r      okeey      | o·k·y              
+    ring 1 d o l    shkeal     | sh·k·a·l           some
+    ring 1 o k      sher       | sh·r               

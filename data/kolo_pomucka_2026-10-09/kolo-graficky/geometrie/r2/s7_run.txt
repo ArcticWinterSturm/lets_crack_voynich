@@ -1,0 +1,13 @@
+PLACES OF THE ROW (threads)
+axis at place  8.0: 2 twin pairs of 5 pairs of places with words   sals|saiin saly|salf
+axis at place  8.5: 0 twin pairs of 5 pairs of places with words   
+axis at place  9.0: 4 twin pairs of 6 pairs of places with words   rary|raral qor|qokal dary|doly ykeol|ykaly
+axis at place  9.5: 1 twin pairs of 5 pairs of places with words   qor|qolsa
+axis at place 10.0: 0 twin pairs of 5 pairs of places with words   
+
+ORDER IN THE COLUMN (no geometry)
+middle at word  7.0: 1 twin pairs of 6   sals|saiin
+middle at word  7.5: 2 twin pairs of 7   dary|doly ykeol|ykaly
+middle at word  8.0: 2 twin pairs of 7   rary|raral qor|qokal
+middle at word  8.5: 1 twin pairs of 7   qor|qolsa
+middle at word  9.0: 1 twin pairs of 6   saly|saiin

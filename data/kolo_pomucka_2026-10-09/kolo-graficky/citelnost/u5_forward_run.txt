@@ -1,0 +1,75 @@
+# W1: the ending is the letter
+  made-up table, letters from the most written: i=edy  e=y  a=aiin  t=ar  u=al  s=ain  r=ey  n=eey  o=dy  m=eedy  c=ol  l=l  d=r  p=or  b=s  f=o  g=am  q=d  x=n  h=m  z=aiiin  k=k
+  aqua
+    -> olaiin shed aiin
+  aloen calide et sicce complexionis est in secundo gradu aloen ex suco herbe fit
+    -> oldaiin ol olshdy shckhy okeey chol chodaiin ol lchedy or chckhy oky kar shedain shedy lol cheol oty lol chdy qokeedy olor ol shckhy qokan chedy qody qokeey lchedy otain chckhy qokain chedar chedy okeey qokain shcthy olol okal keey or shdy qokam okey qokaiin chdalkair al keodaiin ol ksheody shy qokeey chckhy yken ckhain ytasal cheol shdy oteorom dy olshey qoteos chy lchedo qokedy qokar
+  three lines of the wrapped herbal, and their cells:
+    chdal otchedy olteey dlkal cheedy ral shckhy qol daiin
+        al  edy  eey  al  eedy  al  y  l  aiin
+    ched aiin chodalr yky dalol shdaldy dol ytar shedy
+        d  aiin  r  y  ol  dy  ol  ar  edy
+    pairody qokeey lkchedy qokain ckhain yky oteedy lchedy qoteey
+        dy  eey  edy  ain  ain  y  eedy  edy  eey
+  three lines of the book (f78r), and their cells:
+    shedy deedy qokeedy otedy otal tedy otey oloiin
+        edy  eedy  eedy  edy  al  edy  ey  n
+    qoky okeedy sheety qoteedy otey shckhedy sokol or
+        y  eedy  y  eedy  ey  edy  ol  r
+    dor shekedy qokol kechdy otedy ol tedy chckhedy
+        or  edy  ol  dy  edy  l  edy  edy
+  the solver (strict) over the cells of 21000 wrapped words: 3.02 bits a unit, 100% of units right
+    reads: uinumuelaqadecoctionisseminiseiuscitosanabiturcontrafrigiditatemcapitisexsenectuteuelexhumiditatetotaherbaipsi
+
+# W2: the frame is two letters
+  made-up table, first letter of a pair: i=o  e=q  a=ch  t=sh  u=∅  s=l  r=d  n=a  o=y  m=k  c=s  l=t  d=r  p=p  b=f  f=cth  g=e  q=ckh  x=cph  h=cfh  z=ii  k=ii
+  made-up table, second letter of a pair: i=dy  e=y  a=aiin  t=l  u=ar  s=r  r=m  n=s  o=o  m=dar  c=d  l=n  d=k  p=e  b=a  f=t  g=p  q=sh  x=ch  h=f  z=ii  k=ckh
+  aqua
+    -> chsh* chdaiin
+  aloen calide et sicce complexionis est in secundo gradu aloen ex suco herbe fit
+    -> chan yteey ashyteed charan olk qokchy shor otchod sokcheey saino kchee tchy cphedy ykeeos or qokeedair shedy alor qotchd s rcheo em* chek ain tcheo qops qch* lkar scheo cfhy da qot okal
+  words the book does not write (made up, starred): 540 of 10500
+  three lines of the wrapped herbal, and their cells:
+    dy arar kar qokoiin chsh* chek qotched ycheod shedy
+        S:∅·E:dy  S:a·E:ar  S:k·E:ar  S:q·E:n  S:ch·E:sh  S:ch·E:k  S:q·E:d  S:y·E:d  S:sh·E:dy
+    ytchos or llory keedy alkedy ltary okar lkedeed ol
+        S:y·E:s  S:o·E:r  S:l·E:y  S:k·E:dy  S:a·E:dy  S:l·E:y  S:o·E:ar  S:l·E:d  S:o·E:l
+    yshedair cheos cheeta ol m so al daiin cthm*
+        S:y·E:r  S:ch·E:s  S:ch·E:a  S:o·E:l  S:∅·E:m  S:s·E:o  S:a·E:l  S:d·E:aiin  S:cth·E:m
+  three lines of the book (f78r), and their cells:
+    shedy deedy qokeedy otedy otal tedy otey oloiin
+        S:sh·E:dy  S:d·E:dy  S:q·E:dy  S:o·E:dy  S:o·E:l  S:t·E:dy  S:o·E:y  S:o·E:n
+    qoky okeedy sheety qoteedy otey shckhedy sokol or
+        S:q·E:y  S:o·E:dy  S:sh·E:y  S:q·E:dy  S:o·E:y  S:sh·E:dy  S:s·E:l  S:o·E:r
+    dor shekedy qokol kechdy otedy ol tedy chckhedy
+        S:d·E:r  S:sh·E:dy  S:q·E:l  S:k·E:dy  S:o·E:dy  S:o·E:l  S:t·E:dy  S:ch·E:dy
+  the solver (loose) over the cells of 10500 wrapped words: 3.66 bits a unit, 4% of units right
+    reads: etareriniqicipapetalositetatitoripomasilimomedusamunidofocomimicunetetitasiliperetetatarecocomimimamiridunobit
+  the same against the letters of the language marked by their place in a pair:
+  the solver (strict) over the cells of 10500 wrapped words: 3.04 bits a unit, 100% of units right
+    reads: uinumuelaqadecoctionisseminiseiuscitosanabiturcontrafrigiditatemcapitisexsenectuteuelexhumiditatetotaherbaipsi
+
+# W3: the end is the consonant, the count of e the vowel
+  made-up table, consonants: h=dy  t=y  s=aiin  r=l  n=ar  m=r  c=m  l=s  d=o  p=dar  b=d  f=n  g=k  q=e  x=a  z=t  k=p
+  made-up table, vowels as the count of e: e=0  i=1  u=2  a=3  o=3
+  aqua
+    -> ykeeedy eee
+  aloen calide et sicce complexionis est in secundo gradu aloen ex suco herbe fit
+    -> dcheeokeody okeees ody qotar lkeeedam ches aiiiro pchdy lky qokedain am chokam lkeeedam okair odar ols cheda okeeedy cheokar cheoltain otody shoaiin shy olkedy chekar ain okeeam qoeeear qoeeeo chekeek keeeol okeeo keeedy ykeeeos salkchdy kar arody sa cheoltchedaiin lkeeedam shody kchol shd okeolan chekchy
+  words the book does not write (made up, starred): 66 of 21000
+  three lines of the wrapped herbal, and their cells:
+    salkeedy kchedy qeear cheeor ykeedy qotchdy ochos olkeeedy eee
+        E:dy·Q:2  E:dy·Q:1  E:ar·Q:2  E:r·Q:2  E:dy·Q:2  E:dy·Q:0  E:s·Q:0  E:dy·Q:3  E:e·Q:3
+    o lkeeedam cheam checthy okeeedy chear shekaiin okain cheor
+        E:o·Q:0  E:m·Q:3  E:m·Q:1  E:y·Q:1  E:dy·Q:3  E:ar·Q:1  E:aiin·Q:1  E:aiin·Q:0  E:r·Q:1
+    kcheoakar shedaiin oltchdy qokchedy chepchedy cheedain chedam qokeeey leeesain
+        E:ar·Q:1  E:aiin·Q:1  E:dy·Q:0  E:dy·Q:1  E:dy·Q:2  E:aiin·Q:2  E:m·Q:1  E:y·Q:3  E:aiin·Q:3
+  three lines of the book (f78r), and their cells:
+    shedy deedy qokeedy otedy otal tedy otey oloiin
+        E:dy·Q:1  E:dy·Q:2  E:dy·Q:2  E:dy·Q:1  E:l·Q:0  E:dy·Q:1  E:y·Q:1  E:n·Q:0
+    qoky okeedy sheety qoteedy otey shckhedy sokol or
+        E:y·Q:0  E:dy·Q:2  E:y·Q:2  E:dy·Q:2  E:y·Q:1  E:dy·Q:1  E:l·Q:0  E:r·Q:0
+    dor shekedy qokol kechdy otedy ol tedy chckhedy
+        E:r·Q:0  E:dy·Q:2  E:l·Q:0  E:dy·Q:1  E:dy·Q:1  E:l·Q:0  E:dy·Q:1  E:dy·Q:1
+  the solver (strict) over the cells of 21000 wrapped words: 2.45 bits a unit, 85% of units right
+    reads: huhinumuhuhelehaqadecacitihanisiseminisihehihusucitasanabiturucanatarafirigiditatemecapitisihexesenecututehuhe

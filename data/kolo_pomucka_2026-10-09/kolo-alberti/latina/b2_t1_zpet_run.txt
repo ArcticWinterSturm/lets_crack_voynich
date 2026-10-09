@@ -1,0 +1,84 @@
+## rary = r ar y; the signs beside it on the leaf: y o
+  setting y (ring 4 by  -82.4): [fir] [no] [afs]   18 readings: fna fnf fns foa fof fos ina inf ins ioa iof ios rna rnf rns roa rof ros
+  setting y (ring 4 by -163.6): [fn] [r] [acl]   6 readings: fra frc frl nra nrc nrl
+  setting y (ring 4 by +156.3): [cms] [gi] [an]   12 readings: cga cgn cia cin mga mgn mia min sga sgn sia sin
+  setting o (ring 4 by   +8.7): [egir] [no] [fsu]   24 readings: enf ens enu eof eos eou gnf gns gnu gof gos gou inf ins inu iof ios iou rnf rns rnu rof ros rou
+  setting o (ring 4 by -150.1): [blp] [u] [dfn]   9 readings: bud buf bun lud luf lun pud puf pun
+  wrong settings on purpose (signs of other words):
+    setting f (ring 4 by  -67.7): [ln] [r] [adl]
+    setting x (ring 4 by -105.5): [du] [gi] [ar]
+    setting t (ring 4 by -172.3): [dlt] [p] [agu]
+    setting l (ring 4 by   -5.9): [ceo] [l] [cpr]
+    setting s (ring 4 by  -74.9): [ims] [p] [ci]
+    setting d (ring 4 by  -45.5): [dpr] [au] [eip]
+    setting r (ring 4 by  -13.9): [acm] [g] [bop]
+    setting k (ring 4 by  -97.3): [ceo] [l] [cpt]
+    setting m (ring 4 by  -21.0): [al] [ef] [mou]
+
+## dary = d ar y; the signs beside it on the leaf: f 169v
+  setting f (ring 4 by  -67.7): [ir] [r] [adl]   6 readings: ira ird irl rra rrd rrl
+  setting 169v: ring 4 does not carry this sign
+  wrong settings on purpose (signs of other words):
+    setting y (ring 4 by  -82.4): [eo] [no] [afs]
+    setting o (ring 4 by   +8.7): [en] [no] [fsu]
+    setting x (ring 4 by -105.5): [iu] [gi] [ar]
+    setting t (ring 4 by -172.3): [fm] [p] [agu]
+    setting l (ring 4 by   -5.9): [bl] [l] [cpr]
+    setting s (ring 4 by  -74.9): [fp] [p] [ci]
+    setting d (ring 4 by  -45.5): [ao] [au] [eip]
+    setting r (ring 4 by  -13.9): [gu] [g] [bop]
+    setting k (ring 4 by  -97.3): [a] [l] [cpt]
+    setting m (ring 4 by  -21.0): [ft] [ef] [mou]
+
+## fary = f ar y; the signs beside it on the leaf: y o
+  setting y (ring 4 by  -82.4): [t] [no] [afs]   6 readings: tna tnf tns toa tof tos
+  setting y (ring 4 by -163.6): [tu] [r] [acl]   6 readings: tra trc trl ura urc url
+  setting y (ring 4 by +156.3): [l] [gi] [an]   4 readings: lga lgn lia lin
+  setting o (ring 4 by   +8.7): [r] [no] [fsu]   6 readings: rnf rns rnu rof ros rou
+  setting o (ring 4 by -150.1): [c] [u] [dfn]   3 readings: cud cuf cun
+  wrong settings on purpose (signs of other words):
+    setting f (ring 4 by  -67.7): [a] [r] [adl]
+    setting x (ring 4 by -105.5): [o] [gi] [ar]
+    setting t (ring 4 by -172.3): [s] [p] [agu]
+    setting l (ring 4 by   -5.9): [o] [l] [cpr]
+    setting s (ring 4 by  -74.9): [u] [p] [ci]
+    setting d (ring 4 by  -45.5): [e] [au] [eip]
+    setting r (ring 4 by  -13.9): [n] [g] [bop]
+    setting k (ring 4 by  -97.3): [p] [l] [cpt]
+    setting m (ring 4 by  -21.0): [m] [ef] [mou]
+
+## doly = d o l y; the signs beside it on the leaf: x t
+  setting x (ring 4 by -105.5): [iu] [p] [cmrst] [ar]   20 readings: ipca ipcr ipma ipmr ipra iprr ipsa ipsr ipta iptr upca upcr upma upmr upra uprr upsa upsr upta uptr
+  setting x (ring 4 by  +34.4): [ms] [fu] [cfln] [cen]   48 readings: mfcc mfce mfcn mffc mffe mffn mflc mfle mfln mfnc mfne mfnn mucc muce mucn mufc mufe mufn mulc mule muln munc mune munn sfcc sfce sfcn sffc sffe sffn sflc sfle sfln sfnc sfne sfnn ...
+  setting t (ring 4 by -172.3): [fm] [rt] [bcir] [agu]   48 readings: frba frbg frbu frca frcg frcu fria frig friu frra frrg frru ftba ftbg ftbu ftca ftcg ftcu ftia ftig ftiu ftra ftrg ftru mrba mrbg mrbu mrca mrcg mrcu mria mrig mriu mrra mrrg mrru ...
+  wrong settings on purpose (signs of other words):
+    setting y (ring 4 by  -82.4): [eo] [pu] [abdg] [afs]
+    setting o (ring 4 by   +8.7): [en] [ap] [adft] [fsu]
+    setting f (ring 4 by  -67.7): [ir] [ds] [deimu] [adl]
+    setting l (ring 4 by   -5.9): [bl] [nt] [acps] [cpr]
+    setting s (ring 4 by  -74.9): [fp] [cr] [bdfit] [ci]
+    setting d (ring 4 by  -45.5): [ao] [bl] [flp] [eip]
+    setting r (ring 4 by  -13.9): [gu] [lr] [aor] [bop]
+    setting k (ring 4 by  -97.3): [a] [nr] [dosu] [cpt]
+    setting m (ring 4 by  -21.0): [ft] [ip] [nptu] [mou]
+
+## saiin = s aiin; the signs beside it on the leaf: o 172 l
+  setting o (ring 4 by   +8.7): [cst] [lm]   6 readings: cl cm sl sm tl tm
+  setting o (ring 4 by -150.1): [eiu] [op]   6 readings: eo ep io ip uo up
+  setting 172: ring 4 does not carry this sign
+  setting l (ring 4 by   -5.9): [pu] [fg]   4 readings: pf pg uf ug
+  setting l (ring 4 by  -88.9): [at] [il]   4 readings: ai al ti tl
+  setting l (ring 4 by -112.7): [ior] [cde]   9 readings: ic id ie oc od oe rc rd re
+  setting l (ring 4 by -179.1): [cs] [fg]   4 readings: cf cg sf sg
+  setting l (ring 4 by  +23.2): [af] [no]   4 readings: an ao fn fo
+  wrong settings on purpose (signs of other words):
+    setting y (ring 4 by  -82.4): [cr] [lm]
+    setting f (ring 4 by  -67.7): [cf] [op]
+    setting x (ring 4 by -105.5): [lps] [ef]
+    setting t (ring 4 by -172.3): [dt] [gil]
+    setting s (ring 4 by  -74.9): [ads] [no]
+    setting d (ring 4 by  -45.5): [egm] [tu]
+    setting r (ring 4 by  -13.9): [nos] [de]
+    setting k (ring 4 by  -97.3): [nru] [gi]
+    setting m (ring 4 by  -21.0): [mnr] [cd]
+

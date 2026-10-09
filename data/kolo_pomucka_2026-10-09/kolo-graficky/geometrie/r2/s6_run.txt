@@ -1,0 +1,15 @@
+thread to the sign of the line  breaks: 63.0-64.3, 77.0-80.9, 89.4-92.9, 92.9-95.9, 100.9-103.4
+   ring 1 as drawn 4 of 5; of 720 turns  5 breaks: 59  4 breaks: 222  3 breaks: 261  2 breaks: 141  1 breaks: 35  0 breaks: 2
+   ring R as drawn 4 of 5; of 720 turns  5 breaks: 270  4 breaks: 318  3 breaks: 114  2 breaks: 18  1 breaks: 0  0 breaks: 0
+   ring 3 as drawn 5 of 5; of 720 turns  5 breaks: 25  4 breaks: 123  3 breaks: 215  2 breaks: 261  1 breaks: 77  0 breaks: 19
+   ring 4 as drawn 3 of 5; of 720 turns  5 breaks: 83  4 breaks: 213  3 breaks: 169  2 breaks: 161  1 breaks: 79  0 breaks: 15
+thread to the word column (x=180)  breaks: 60.8-62.2, 75.7-80.1, 89.3-93.2, 93.2-96.6, 102.1-105.0
+   ring 1 as drawn 5 of 5; of 720 turns  5 breaks: 80  4 breaks: 238  3 breaks: 247  2 breaks: 127  1 breaks: 27  0 breaks: 1
+   ring R as drawn 3 of 5; of 720 turns  5 breaks: 308  4 breaks: 326  3 breaks: 83  2 breaks: 3  1 breaks: 0  0 breaks: 0
+   ring 3 as drawn 4 of 5; of 720 turns  5 breaks: 12  4 breaks: 152  3 breaks: 265  2 breaks: 210  1 breaks: 73  0 breaks: 8
+   ring 4 as drawn 2 of 5; of 720 turns  5 breaks: 95  4 breaks: 221  3 breaks: 195  2 breaks: 126  1 breaks: 67  0 breaks: 16
+thread to the start of the text (x=370)  breaks: 64.1-65.3, 77.5-81.3, 89.4-92.8, 92.8-95.7, 100.5-103.1
+   ring 1 as drawn 4 of 5; of 720 turns  5 breaks: 68  4 breaks: 193  3 breaks: 284  2 breaks: 127  1 breaks: 47  0 breaks: 1
+   ring R as drawn 3 of 5; of 720 turns  5 breaks: 289  4 breaks: 284  3 breaks: 129  2 breaks: 17  1 breaks: 1  0 breaks: 0
+   ring 3 as drawn 4 of 5; of 720 turns  5 breaks: 31  4 breaks: 123  3 breaks: 200  2 breaks: 256  1 breaks: 95  0 breaks: 15
+   ring 4 as drawn 3 of 5; of 720 turns  5 breaks: 78  4 breaks: 204  3 breaks: 180  2 breaks: 156  1 breaks: 87  0 breaks: 15

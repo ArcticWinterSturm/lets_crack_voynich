@@ -1,0 +1,61 @@
+TRUE THREADS
+ 1   51.8  on the thread: rkedam dkedar                 carried: -
+ 2   53.4  on the thread: dkedar                        carried: dkedar~qokeedar
+ 3   55.1  on the thread: dkedar                        carried: -
+ 4   57.1  on the thread: dkedar                        carried: -
+ 5   59.0  on the thread: dkedar                        carried: -
+ 6   60.7  on the thread: dkedar                        carried: -
+ 7   63.0  on the thread: ofol dkedar                   carried: -
+ 8   64.3  on the thread: ofol dkedar                   carried: -
+ 9   67.2  on the thread: ofol                          carried: -
+10   69.0  on the thread:                               carried: -
+11   71.9  on the thread: sar                           carried: -
+12   74.4  on the thread: sar 171                       carried: -
+13   77.0  on the thread: 171                           carried: -
+14   80.9  on the thread: ddal aros 171                 carried: -
+15   83.5  on the thread: ddal aros 171                 carried: -
+16   86.7  on the thread: aros                          carried: -
+17   89.4  on the thread: yty                           carried: -
+18   95.9  on the thread:                               carried: -
+19   98.7  on the thread:                               carried: -
+20  100.9  on the thread:                               carried: -
+21  103.4  on the thread: chedaiin                      carried: -
+22  105.9  on the thread: daiir chedaiin                carried: daiir~saiir
+23  108.5  on the thread: daiir chedaiin                carried: -
+24  113.0  on the thread: chedaiin                      carried: -
+25  114.6  on the thread: otey chedaiin                 carried: otey~otchedy
+26  116.1  on the thread: otey chedaiin                 carried: otey=otey
+27  118.0  on the thread: otey chedaiin                 carried: otey~qocthedy
+28  120.3  on the thread: otey chedaiin                 carried: otey=qokey
+29  122.5  on the thread: dshdy                         carried: -
+30  123.8  on the thread: dshdy                         carried: -
+31  125.9  on the thread: dshdy                         carried: -
+32  127.8  on the thread: dshdy                         carried: -
+lines that carry an item of their thread: 6 of 32
+
+THREADS MOVED BY WHOLE LINES (line n read with the thread of line n + shift)
+shift -12:  0 of 20
+shift -11:  3 of 21
+shift -10:  2 of 22
+shift  -9:  2 of 23
+shift  -8:  4 of 24
+shift  -7:  4 of 25
+shift  -6:  1 of 26
+shift  -5:  4 of 27
+shift  -4:  4 of 28
+shift  -3:  6 of 29
+shift  -2:  6 of 30
+shift  -1:  4 of 31
+shift  +0:  6 of 32
+shift  +1:  6 of 31
+shift  +2:  7 of 30
+shift  +3:  7 of 29
+shift  +4:  7 of 28
+shift  +5:  5 of 27
+shift  +6:  4 of 26
+shift  +7:  3 of 25
+shift  +8:  5 of 24
+shift  +9:  4 of 23
+shift +10:  5 of 22
+shift +11:  4 of 21
+shift +12:  1 of 20

@@ -1,0 +1,53 @@
+== the cells: the words under every sign of the row the column uses, quarter by quarter ==
+  y    q1: defo   q2: otey chedaiin   q3: okeey kedar otodal   q4: sher
+  o    q1: daiin   q2: rkedam   q3: dkals eeety   q4: daram kedar otodal
+  d    q1: saly otey   q2: dkedar   q3: oty   q4: qokar dal
+  f    q1: okees shes aiin   q2: ddal aros   q3: opaiin dal teodar   q4: daiin aiin oteeody
+  169  q1: soefchees   q2: yty   q3: dal karody tchor teodar   q4: shkeal aiin oteeody
+  x    q1: ofchey   q2: sar   q3: deeodal dar   q4: okal okal sheky
+  c    q1: defo lkeeol   q2: dshdy   q3: daram kedar otodal   q4: sher
+  172  q1: lkeeol   q2: dshdy eeety   q3: daram kedar otodal   q4: saiin
+  l    q1: saly daiin   q2: rkedam dkedar   q3: dkals eeety   q4: qokar dal otodal
+  r    q1: soeos otey okeeod   q2: ofol dkedar   q3: pchchy karody tchor teodar   q4: qokar dydas dal otal sheky
+  t    q1: soefchees   q2: yty   q3: karody tchor teodar   q4: shkeal aiin otal oteeody
+  p    q1: okees shes aiin   q2: ddal aros   q3: opaiin dal teodar   q4: daiin aiin oteeody
+
+== every line whose sign is a sign of the row: the words of its cells it writes ==
+  line  1 rary    y    q1: -   q2: oteedy=otey   q3: oteedy=okeey   q4: -
+  line  2 rary    o    q1: -   q2: -   q3: -   q4: -
+  line  5 qor     y    q1: -   q2: okedy=otey   q3: okedy=okeey   q4: -
+  line  6 qor     d    q1: qokeey=otey   q2: -   q3: -   q4: -
+  line  7 qor     o    q1: sheodaiin=daiin   q2: -   q3: -   q4: -
+  line  8 dary    f    q1: qopaiin=aiin   q2: -   q3: qopaiin=opaiin   q4: qopaiin=aiin qokeody=oteeody
+  line  9 dary    169  q1: -   q2: -   q3: dalky=dal   q4: -
+  line 10 ykeol   x    q1: -   q2: -   q3: dard=dar   q4: -
+  line 12 ykeol   d    q1: okedy=otey   q2: -   q3: -   q4: qokaiir=qokar daly=dal dalshedy=dal
+  line 14 saly    y    q1: -   q2: -   q3: -   q4: -
+  line 15 salf    f    q1: -   q2: -   q3: dalcheeeky=dal   q4: -
+  line 16 salf    f    q1: -   q2: -   q3: daly=dal   q4: -
+  line 17 fary    y    q1: -   q2: -   q3: -   q4: -
+  line 18 qotesy  d    q1: -   q2: -   q3: -   q4: -
+  line 20 qotesy  f    q1: okees=okees   q2: -   q3: -   q4: -
+  line 21 ykaly   c    q1: -   q2: -   q3: -   q4: -
+  line 22 ykaly   172  q1: -   q2: -   q3: -   q4: -
+  line 23 doly    x    q1: -   q2: -   q3: -   q4: chekey=sheky
+  line 24 saiin   o    q1: -   q2: -   q3: -   q4: -
+  line 26 saiin   l    q1: -   q2: -   q3: -   q4: -
+  line 27 qokal   r    q1: qokedy=otey   q2: -   q3: -   q4: qotal=qokar qotal=otal
+  line 28 qokal   t    q1: -   q2: -   q3: -   q4: qokal=otal
+  line 29 qolsa   o    q1: lodaiin=daiin   q2: -   q3: -   q4: -
+  line 30 qolsa   x    q1: pchedy=ofchey   q2: -   q3: -   q4: okalchedy=okal
+  line 31 qolsa   p    q1: daiin=aiin raiin=aiin   q2: -   q3: -   q4: daiin=daiin daiin=aiin raiin=aiin
+  line 32 raral   d    q1: -   q2: -   q3: -   q4: -
+  lines that write a word of a cell of their sign in some quarter: 17 of 26; signs dealt again usually 15 (as many or more in 537 of 2000)
+
+== the quarter named by a sign under 171 of the same word of the column ==
+  line 18 qotesy  d    named q1   q1: -   q2: -   q3: -   q4: -   no
+  line 20 qotesy  f    named q1   q1: okees=okees   q2: -   q3: -   q4: -   fits
+  line 30 qolsa   x    named q4   q1: pchedy=ofchey   q2: -   q3: -   q4: okalchedy=okal   fits
+  line 31 qolsa   p    named q4   q1: daiin=aiin raiin=aiin   q2: -   q3: -   q4: daiin=daiin daiin=aiin raiin=aiin   fits
+  fits at 3 of 4
+    with the quarter 1 further round: 2 of 4
+    with the quarter 2 further round: 0 of 4
+    with the quarter 3 further round: 0 of 4
+    with every line put into one quarter: q1: 3 q2: 0 q3: 0 q4: 2

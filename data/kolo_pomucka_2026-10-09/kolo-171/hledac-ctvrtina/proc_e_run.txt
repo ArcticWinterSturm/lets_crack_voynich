@@ -1,0 +1,77 @@
+== where every sign of the column stands ==
+  y    4x  row place 15     by itself: ring 1 q2 under place 12 (100-102); ring 3 q2 under place 11 (96-99); ring 4 q1 under place 15 (30-33); ring 4 q2 under place 14 (111-115); ring 4 q3 under place 5 (152-154)
+  o    5x  row place 1      by itself: ring 1 q1 under place 9 (351-352); ring 1 q1 under place 17 (40-42); ring 1 q4 under place 9 (251-253); ring 1 q4 under place 14 (282-283); ring 3 q1 under place 10 (356-358); ring 3 q1 under place 15 (26-29); ring 4 q4 under place 17 (299-302); ring 4 q2 under place 12 (98-101)
+  s    2x  row place -      by itself: ring 1 q2 under place 11 (96-99); ring 3 q2 under place 10 (91-94); ring 4 q1 under place 14 (22-26); ring 4 q3 under place 1 (135-139); ring 4 q4 under place 14 (280-284)
+  sh   2x  row place -      by itself: ring 1 q2 under place 3 (55-58); ring 3 q3 under place 14 (199-203)
+  d    4x  row place 3      by itself: ring 1 q1 under place 10 (354-355); ring 1 q4 under place 8 (248-250); ring 3 q1 under place 11 (1-4); ring 4 q1 under place 10 (353-357); ring 4 q3 under place 3 (144-148)
+  f    4x  row place 9      by itself: ring 1 q1 under place 17 (37-40); ring 4 q1 under place 13 (14-20)
+  169  1x  row place 10     by itself: -
+  x    3x  row place 6      by itself: ring 3 q3 under place 4 (147-150); ring 4 q2 under place 3 (52-57); ring 4 q4 under place 12 (272-278)
+  air  1x  row place -      by itself: -
+  c    1x  row place 16     by itself: ring 4 q1 under place 12 (8-12)
+  172  1x  row place 17     by itself: ring 3 q4 under place 5 (233-237)
+  t    2x  row place 11     by itself: ring 4 q2 under place 15 (118-126)
+  195  1x  row place -      by itself: -
+  l    1x  row place 2      by itself: ring 1 q1 under place 12 (9-11); ring 1 q4 under place 9 (255-256); ring 3 q1 under place 14 (22-25); ring 4 q1 under place 2 (314-317); ring 4 q1 under place 16 (35-41); ring 4 q2 under place 4 (60-64); ring 4 q2 under place 16 (127-130); ring 4 q4 under place 14 (284-288)
+  r    1x  row place 4, 12  by itself: ring 1 q3 under place 7 (163-164); ring 1 q3 under place 14 (198-200); ring 4 q1 under place 4 (321-325); ring 4 q2 under place 6 (67-72); ring 4 q2 under place 13 (104-108)
+  p    1x  row place 9      by itself: -
+
+==== the hypothesis alone ====
+  down the leaf: y:2 o:4 s:1 sh:3 y:2 d:1 o:4 f:1 169:? x:? air:? d:1 sh:3 y:2 f:1 f:1 y:2 o:4 d:1 s:1 f:1 c:? 172:? x:? t:? o:4 195:? l:4 r:? t:? o:4 x:? p:? d:1
+  steps between two signs of one word of the column:
+    the same quarter      3   dealt again usually 2 (as many or more in 802 of 2000)
+    one on, clockwise     0   dealt again usually 2 (as many or more in 2000 of 2000)
+    one back              3   dealt again usually 2 (as many or more in 633 of 2000)
+    across                3   dealt again usually 1 (as many or more in 366 of 2000)
+  steps between every two signs running:
+    the same quarter      3   dealt again usually 4 (as many or more in 1617 of 2000)
+    one on, clockwise     4   dealt again usually 3 (as many or more in 952 of 2000)
+    one back              5   dealt again usually 3 (as many or more in 499 of 2000)
+    across                4   dealt again usually 3 (as many or more in 496 of 2000)
+
+  the half of the sign against the f or p the line writes:
+    y:f/p o:p - s:f - sh:p=p y:f - d:f - o:p - f:f/p d:f - sh:p - y:f=f f:f - f:f=f y:f - d:f=f s:f - f:f - o:p - l:p=p o:p - p:p - d:f -
+    fits at 5 of 7; dealt again usually 3 (as many or more in 374 of 2000); dealt inside paragraphs usually 5 (1428 of 2000)
+  the half of the sign against the f or p of the paragraph:
+    y:f/p o:p=p s:f/p sh:p=p y:f/p d:f/p o:p=p f:f/p d:f/p sh:p=p y:f=f f:f=f f:f=f y:f=f d:f=f s:f=f f:f=f o:p=p l:p=p o:p=p p:p=p d:f/p
+    fits at 15 of 22; dealt again usually 11 (as many or more in 43 of 2000); dealt inside paragraphs usually 15 (2000 of 2000)
+
+==== with the signs given a quarter otherwise ====
+  down the leaf: y:2 o:4 s:1 sh:3 y:2 d:1 o:4 f:1 169:? x:? air:? d:1 sh:3 y:2 f:1 f:1 y:2 o:4 d:1 s:1 f:1 c:1 172:4 x:? t:2 o:4 195:? l:4 r:3 t:2 o:4 x:? p:? d:1
+  steps between two signs of one word of the column:
+    the same quarter      3   dealt again usually 3 (as many or more in 1316 of 2000)
+    one on, clockwise     0   dealt again usually 3 (as many or more in 2000 of 2000)
+    one back              5   dealt again usually 3 (as many or more in 333 of 2000)
+    across                3   dealt again usually 3 (as many or more in 1024 of 2000)
+  steps between every two signs running:
+    the same quarter      4   dealt again usually 6 (as many or more in 1698 of 2000)
+    one on, clockwise     4   dealt again usually 5 (as many or more in 1644 of 2000)
+    one back              8   dealt again usually 5 (as many or more in 256 of 2000)
+    across                6   dealt again usually 4 (as many or more in 546 of 2000)
+
+  the half of the sign against the f or p the line writes:
+    y:f/p o:p - s:f - sh:p=p y:f - d:f - o:p - f:f/p d:f - sh:p - y:f=f f:f - f:f=f y:f - d:f=f s:f - f:f - c:f=f 172:p - o:p - l:p=p r:p - t:f - o:p - p:p - d:f -
+    fits at 6 of 8; dealt again usually 4 (as many or more in 281 of 2000); dealt inside paragraphs usually 5 (747 of 2000)
+  the half of the sign against the f or p of the paragraph:
+    y:f/p o:p=p s:f/p sh:p=p y:f/p d:f/p o:p=p f:f/p d:f/p sh:p=p y:f=f f:f=f f:f=f y:f=f d:f=f s:f=f f:f=f c:f=f 172:p=p o:p=p l:p=p r:p=p t:f/p o:p=p p:p=p d:f/p
+    fits at 18 of 26; dealt again usually 12 (as many or more in 12 of 2000); dealt inside paragraphs usually 16 (654 of 2000)
+
+== signs of one word of the column that are neighbours in the row ==
+  the row: o l d r v x k m f 169v t r 170 171 y c 172
+  rary     y o          
+  sals     s sh         
+  qor      y d o        
+  dary     f 169v       f 169v
+  ykeol    x air d      
+  saly     sh y         
+  salf     f f          
+  fary     y o          
+  qotesy   d s f        
+  ykaly    c 172        c 172
+  doly     x t          
+  saiin    o 195 l      o l
+  qokal    r t          r t
+  qolsa    o x f        
+  raral    d            
+  two signs running: 3 of 15 words; signs dealt again usually 1 (as many or more in 118 of 2000)
+  two signs running, signs the row does not have skipped: 4 of 15 words; signs dealt again usually 1 (as many or more in 17 of 2000)

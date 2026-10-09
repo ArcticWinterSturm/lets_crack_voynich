@@ -1,0 +1,12 @@
+## the words of the wheel: 44 words with two and more signs of the row
+  the row as drawn, r on places 4 and 12:   one pass 17
+  the row as drawn, r on place 4 only:      one pass 16
+  the build of the word (o k t f/p d l r m y): one pass 24
+  the best order found (d r m o fp t k l y): one pass 25
+
+## the lines of f66r: 260 words with two and more signs of the row
+  the row as drawn, r on places 4 and 12:   one pass 129
+  the row as drawn, r on place 4 only:      one pass 119
+  the build of the word (o k t f/p d l r m y): one pass 162
+  the best order found (o k l fp t d r y m): one pass 163
+

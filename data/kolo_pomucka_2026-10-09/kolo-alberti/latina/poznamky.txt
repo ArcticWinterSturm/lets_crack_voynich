@@ -1,17 +1,19 @@
-# Reálná slova: jak dostat `aqua` na kolo (směr „latina“, noc na 9. 10. 2026)
+# Reálná slova: jak dostat `aqua` na kolo (směr „latina“, 9. 10. 2026)
 
-Směr: postavit úplné šifrovací postupy Albertiho druhu, které jako tabulku berou nakreslené kolo f57v, a prohnat jimi latinu. Hrála jsem s kolem v kódu (`f57v_virtual_wheel`), tabulky jsou čtené z kola a neladila jsem je. Proti náhodě se neměřilo nic; čísla jsou „sedí u k z n“ a u jedné hry stejný počet pro schválně špatné párování. Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+Směr: postavit úplné šifrovací postupy Albertiho druhu, které jako tabulku berou nakreslené kolo f57v, a prohnat jimi latinu. Hrála jsem s kolem v kódu (`f57v_virtual_wheel`), tabulky jsou čtené z kola a neladila jsem je. Proti náhodě se neměřilo nic; čísla jsou „sedí u k z n“ a u her stojí vedle nich stejný počet pro schválně špatné pravidlo. Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
 
-**Jednou větou:** žádný ze čtyř postupů neudělá z latiny text s vlastnostmi knihy a žádný nesedí na dvou věcech sady naráz; z kola jako tabulky vyjde buď hrstka slov kola (slabikář: 27 různých na celý odstavec), nebo polévka znaků čtvrtého prstence (Alberti doslova), zpět se přečte nejvýš třetina až polovina, a jediné, co výstup knize přiblíží, je brát těla slov z prstenců 1 a 3, což je dědictví kusů kola, ne postup.
+Směr běžel dvakrát. První běh (v noci, do 03:29) postavil varianty 1 až 4; jeho poznámky jsou v `poznamky_beh1.md`. Druhý běh (ráno od 06:30) všechny jeho skripty pustil znovu (výpisy vyšly stejné, složka `kontrola/`), čísla v textu srovnal s výpisy a přidal variantu 5, jednoho kandidáta mimo varianty (šev přes střed), tři hry a výřezy ze skenu. Soubory druhého běhu mají předponu `b2_`.
+
+**Jednou větou:** žádný z pěti postupů neudělá z latiny text s vlastnostmi knihy a žádný nesedí na dvou věcech sady naráz; z kola jako tabulky vyjde buď hrstka slov kola (17 až 37 různých na celý odstavec), nebo řetězy znaků čtvrtého prstence, zpět se přečte nejvýš třetina až polovina a bez točení skoro nic, a knize se výstup podobá jen tam, kde se opisují těla slov z prstenců 1 a 3. Vedle toho jedno malé místo: znak pod `171` a čtvrtina naproti přes střed dají dva švy textu (`y` → `q`, `l` → `ch`), které jiný krok nedá.
 
 ## Co je všem variantám společné
 
-- **Latina:** `aqua`, devět slov (`aqua rosa herba radix folia vinum oleum calida sicca`) a odstavec z *Circa instans* (`data/period/latin_herbarium_egerton747.txt`, hesla APPIUM RANINUM a ALOEN, 64 slov, 325 písmen, 222 slabik).
+- **Latina:** `aqua`, devět slov (`aqua rosa herba radix folia vinum oleum calida sicca`) a odstavec z *Circa instans* (`data/period/latin_herbarium_egerton747.txt`, hesla APPIUM RANINUM a ALOEN, řádky 123 a 91 souboru; 64 slov, 325 písmen, 222 slabik).
 - **Jak latinu píšu:** `j` jako `i`, `v` jako `u`, `y` jako `i`; `u` po `q` se nepíše a `h` po souhlásce taky ne (obojí radí Alberti).
-- **Kolo jako tabulka:** buňka je místo řady v jedné čtvrtině (17 × 4 = 68). Pod buňkou stojí na každém prstenci položka, kterou paprsek znaku řady kříží; padne-li do mezery, nejbližší položka do půl místa. U otáčeného čtvrtého prstence patří položka mezi dvěma znaky řady jen tomu bližšímu.
+- **Kolo jako tabulka:** buňka je místo řady v jedné čtvrtině (17 × 4 = 68). Pod buňkou stojí na každém prstenci položka, kterou paprsek znaku řady kříží; padne-li do mezery, nejbližší položka do půl místa. U čtvrtého prstence patří položka mezi dvěma znaky řady jen tomu bližšímu.
 - **Co je moje rozhodnutí a ne kolo,** říkám u každé varianty zvlášť.
 
-Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na narovnané první čtvrtině).
+Obrázky: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na narovnané první čtvrtině), `b2_sev_pres_stred.jpg` (šev přes střed na skenu s přepisem).
 
 ## Varianta 1: slabikář
 
@@ -24,6 +26,8 @@ Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na n
 
 **Moje rozhodnutí:** `u` jde s `o` do čtvrté čtvrtiny (pět samohlásek na čtyři čtvrtiny jinak nejde); holá samohláska se píše s `h`, které se nevyslovuje (místo 6); souhláska bez samohlásky si půjčí další samohlásku slova, na konci slova tu před sebou.
 
+**Druhá odpověď na „co s `u`“ (druhý běh).** Abeceda o 21 písmenech má čtyři písmena, která jsou jen samohlásky (`a e i o`), a sedmnáct ostatních, když se `u`/`v` počítá k souhláskám, jak ho tehdejší písmo píše: `b c d f g h l m n p q r s t u x z`. Sedmnáct na sedmnáct míst, čtyři na čtyři čtvrtiny, bez nouzového pravidla. `aqua` je pak `h`+`a`, `q` (půjčí si `a`), `u`+`a`: z třetího prstence `ofchey d o`, z prvního `vs soefchees defo`. Na výsledku se nezmění nic (odstavec: 28 různých věcí na 240 buněk).
+
 **`aqua` krok za krokem.**
 
 - `a` je holá samohláska: `h` + `a`, místo 6 (znak `x`), první čtvrtina. Pod ní: 1. prstenec `vs`, 3. prstenec `ofchey`, 4. prstenec `m` (o kousek vedle).
@@ -34,13 +38,13 @@ Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na n
 
 **Co padá samo.**
 
-- **Nic z toho, co se hledá.** Výstup jsou položky kola, jak stojí: na 222 slabik odstavce 27 různých ve třetím prstenci, mezi nimi značky a číslované znaky (`172` 14krát, `yf` 17krát).
+- **Nic z toho, co se hledá.** Výstup jsou položky kola, jak stojí: na 222 slabik odstavce 27 různých ve třetím prstenci (37 v prvním, 22 ve čtvrtém), mezi nimi značky a číslované znaky (`172` 14krát, `yf` 17krát).
 - **Stavba slova, počet `e`:** zděděné, jsou to slova kola.
 - **Stejné slovo u různých věcí:** ano, a hned moc. Jedno slovo leží pod dvěma až pěti místy řady, takže `ofchey` je `ga`, `ha` i `ka`.
 - **Šev, znak na začátku řádku, `p`/`f` v prvním řádku, konce řádků:** nic. Žádná z pěti cílových dvojic švu není ve výstupu nejčastější.
 - **Vedlejší:** latinské `-um` a `-nu-` padne na `aiin`, takže `aiin` je spolu s `ofchey` (holé `a`) nejčastější slovo výstupu, 22 z 222. Je to důsledek mého přiřazení samohlásek, nic víc.
 
-**Čtení zpět: ne.** Třetí prstenec dá 30 různých výstupů na 68 buněk a jen 8 buněk se přečte jednoznačně; první a třetí prstenec dohromady 40 z 68, všechny tři 47 z 68, a to už jsou tři slova za slabiku. Čtvrtina se přitom pozná sama (v každé čtvrtině stojí jiná slova), neurčité je místo uvnitř čtvrtiny.
+**Čtení zpět: ne.** Třetí prstenec dá 30 různých výstupů na 68 buněk a jen 8 buněk se přečte jednoznačně (první prstenec 16, čtvrtý 7); první a třetí prstenec dohromady 40 z 68, všechny tři 47 z 68, a to už jsou tři slova za slabiku. Čtvrtina se přitom pozná sama (v každé čtvrtině stojí jiná slova), neurčité je místo uvnitř čtvrtiny.
 
 **Na sadě.** T6 a T2 z konstrukce. T3: čtení prstence od začátku je v každém tabulkovém čtení abeceda od začátku, takže to nic nedokládá. T1: položkou kola jsou 2 slova sloupce z 15 (`saly`, `saiin`); ze 294 slov řádků f66r je položkou kola 32.
 
@@ -55,7 +59,7 @@ Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na n
 3. Místo stojí na kole čtyřikrát. Jdi od indexu po směru hodin a napiš první znak čtvrtého prstence, který pod některou z těch čtyř kopií stojí a který kniha píše.
 4. Po každém slově otoč poslední napsaný znak pod index; kde je na prstenci víckrát, ten nejbližší po směru hodin od indexu.
 
-**Moje rozhodnutí:** abeceda je Albertiho dvacítka bez `q`, `x`, `z` (`q` a `k` jako `c`, `x` jako `cs`, `z` jako `s`), stejná jako u směru „ram“; pravidlo „první psatelná kopie“ v kroku 3 (zkusila jsem i „kopie dokola“, viz níž).
+**Moje rozhodnutí:** abeceda je Albertiho dvacítka bez `q`, `x`, `z` (`q` a `k` jako `c`, `x` jako `cs`, `z` jako `s`), stejná jako u směru „ram“; pravidlo „první psatelná kopie“ v kroku 3 (zkusila jsem i „kopie dokola“, viz níž). Písmena tím stojí i na čtyřech číslovaných místech řady; kdyby číslovaná místa měla být prázdná jako u Albertiho, zbylo by na písmena třináct míst a latina by se do řady po písmenech nevešla.
 
 **`aqua` krok za krokem** (znak řádku `y`; čtvrtý prstenec o −82,4°).
 
@@ -77,7 +81,7 @@ Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na n
 
 **Čtení zpět: ze třetiny.** Čtenář má stejné nastavení a stejnou tabulku; jednoznačně a správně přečte 115 písmen z 325, zbytek je jedno z několika (`aqua` čte jako `(a f s) c (t u) (a f s)`). Pravidlo „kopie dokola“ dá 116 z 325. Důvod je v prstenci: 35 položek na 68 míst, `teodar` leží pod pěti místy a `l` stojí pětkrát.
 
-**Na sadě.** Ze zásoby čtvrtého prstence jde napsat 5 slov sloupce z 15 (`rary`, `dary`, `fary`, `doly`, `saiin`), 4 slova za značkami z 20, 59 slov řádků f66r z 294. T3 ne.
+**Na sadě.** Ze zásoby čtvrtého prstence jde napsat 5 slov sloupce z 15 (`rary`, `dary`, `fary`, `doly`, `saiin`), 4 slova za značkami z 20, 59 slov řádků f66r z 294. T3 ne. Znak řádku jako nastavení: na čtvrtém prstenci stojí 27 z 34 znaků sloupce f66r a 16 z 26 znaků sloupce f49v (`e`, `ɔ`, `p` a 164 ne).
 
 **Co by ji zabilo:** už je. **Síla:** nic.
 
@@ -151,24 +155,96 @@ Obrázek k prvnímu příkladu: `obr_aqua_slabikar.jpg` (dvě buňky `aqua` na n
 
 **Co by ji zabilo:** kdyby to byl postup, musela by se slova listu dát rozložit na tělo z kola a konec z kotouče; jde to u pětiny. A ukázal by to jakýkoli nelatinský vstup, který dá stejně knižní výstup. **Síla:** nic (jako postup); trojice `sal-` je jedno místo a má ji směr „list“ jako okno čtvrtého prstence.
 
+## Varianta 5 (vlastní, druhý běh): prst obchází kolo, které se netočí
+
+Důvod pro čtyři kopie abecedy je tady jiný než u Albertiho: ať prst stojí kdekoli, další písmeno není dál než o čtvrtinu, a co se za ně napíše, záleží na čtvrtině, do které prst došel. Je to zároveň latinská zkouška pokusu 11 hlavní relace („čtvrtiny říkají totéž čtyřikrát; prst obchází kolo“).
+
+**Kroky.**
+
+1. Na začátku řádku napiš zvolený znak a polož prst na první místo po směru hodin od čáry začátku, pod kterým ho čtvrtý prstenec nese.
+2. Písmeno najdi v řadě (sedmnáct písmen jako ve variantě 2) a jdi prstem po směru hodin k jeho nejbližší kopii, pod kterou čtený prstenec nese něco, co se dá napsat.
+3. Napiš to: znak nebo slovo čtvrtého prstence (písmeno je znak), nebo slovo třetího či prvního prstence (písmeno je slovo, jak chce pokus 11).
+4. Prst nech stát. Mezeru udělej, kde končí latinské slovo.
+
+**Moje rozhodnutí:** abeceda varianty 2; značky prstenců 1 a 3 se nepíšou (jen slova); kam se prst položí na začátku řádku.
+
+**`aqua` krok za krokem** (znak řádku `y`: prst na 15. místě první čtvrtiny).
+
+- `a`, místo 1: o 3 místa dál, druhá čtvrtina, stojí tam `k`.
+- `c`, místo 3: pod třetím místem druhé čtvrtiny stojí `x`, které kniha nepíše; prst jde o 19 míst dál do třetí čtvrtiny, tam `d`.
+- `u`, místo 17: o 14 míst dál, pořád třetí čtvrtina, `otodal`.
+- `a`, místo 1: o 1 místo dál, čtvrtá čtvrtina, zase `otodal`.
+- `aqua` je `k d otodal otodal`. Z prvního prstence `rkedam oty daram rkedam`, ze třetího `eeety dal lkeeol eeety`.
+
+**Deset slov výstupu.** Čtvrtý prstenec (devět slov latiny): `kdotodalotodal lots yllk ysshekyaiindotodal shekyoteodaraiink otodalaiinteodarotodaloteeody oteodarshekyod dotodaloteeodyaiinls otodalaiinddotodal`. První prstenec: `rkedam oty daram rkedam otey karody okeey rkedam ofol otey`.
+
+**Co padá samo.**
+
+- **Totéž písmeno pokaždé jinak:** ano, podle čtvrtiny, kde prst zrovna je.
+- **Znak na začátku řádku:** jen napůl. `y`, `d` i `s` leží na čtvrtém prstenci všechny ve druhé půlce první čtvrtiny, takže řádek začne po všech třech stejně.
+- **Stavba slova:** ne. Ze čtvrtého prstence jsou to dlouhé řetězy (žádné pravidlo neporuší 6 slov ze 64; přes devět znaků 52, dva vysoké znaky 49; kniha zná 1 z 59 různých). Z prstenců 1 a 3 jsou to slova kola: 28 a 17 různých na 325 písmen, čtyři slova za `aqua`.
+- **Šev:** z cílových dvojic 0 z 5 (čtvrtý a první prstenec) a 1 z 5 (třetí: po `n` vede `o`).
+- **Čtyři jádra, počet `e`, `p`/`f` v prvním řádku, konce řádků:** nic.
+- Na třetím prstenci se nedá napsat `s` vůbec: pod žádnou kopií patnáctého místa nestojí slovo (22 písmen odstavce).
+
+**Čtení zpět: skoro nic.** Čtenář jde stejnou cestou a hledá napsanou věc na nejbližším místě před prstem. První široké slovo (`otodal` leží pod čtyřmi místy) ho svede a dál už čte jinde než písař: ze čtvrtého prstence správně 8 písmen z 325 (7 špatně, 310 ztraceno po špatném kroku), z prvního 21, ze třetího 1. Albertiho točení aspoň vrací oba na stejné místo po každém slově; cesta prstu ne.
+
+**Na sadě.** T6 z konstrukce. T1, T2, T3: jako varianta 2 (zásoba čtvrtého prstence), nebo jako varianta 1 (položky kola). T4: nic.
+
+**Co by ji zabilo:** už je. **Síla:** nic. Pro pokus 11 z toho plyne jen tohle: je-li jednotkou písmeno a podobou celé slovo kola, je text čtyřikrát delší než latina a má nejvýš tři desítky slov.
+
+## Kandidát mimo varianty: šev přes střed (druhý běh)
+
+Není to šifra, je to čtení jednoho kroku: jak by „poslední znak slova přestaví kolo“ vypadalo na kole, které se netočí. Obrázek `b2_sev_pres_stred.jpg`, výpis `b2_sev_pres_stred_run.txt`.
+
+**Kroky.**
+
+1. Poslední znak slova najdi pod `171` řady (index z pokusu 7). Na čtvrtém prstenci tam stojí `s` (první a čtvrtá čtvrtina), `y` (druhá) a `l` (čtvrtá); jako značky prstenců 1 a 3 ještě `r` a `sh` (třetí), `o` a `k` (čtvrtá), `l` (první).
+2. Jdi od něj přes střed do protější čtvrtiny (ve středu jsou to nápisy psané paprskem).
+3. Další slovo začni tím, čím v té čtvrtině začíná některá položka.
+4. Na začátku řádku by totéž dělal znak před řádkem (zkoušeno na sloupcích obou listů, nedrží; viz níž).
+
+**Příklad.** List f66r, řádek 28: `… olkeol qokal cheoky …`. `qokal` končí `l`; `l` stojí pod `171` čtvrté čtvrtiny (284° až 288°) a čára od něj přes střed padne na 106°, kde ve třetím prstenci stojí `chedaiin`, jediné slovo kola na `ch`. Řádek 5 má znak `y` a zní `qokeeody qokeody qokeody qokar sheky …`: `y` stojí pod `171` druhé čtvrtiny, naproti je čtvrtá, a v ní `qokar`, jediné `q` kola (čára sama padne o kus vedle, na `sher`).
+
+**Kde sedí.**
+
+- **T4, šev:** tři nejčastější začátky po `s`, `y` a `l` (tabulka repozitáře, text podoby B: po `y` `q`, `o`, `ch`; po `l` `o`, `ch`, `sh`; po `s` `a`, `o`, `ch`) začínají položku protější čtvrtiny v 8 případech z 9. Táž čtvrtina dá 6 z 9, další 6, předchozí 5. Se značkami prstenců 1 a 3 (`r`, `o`) je to 13 z 15 proti 10, 11 a 10. Z dvojic zadání, které mají znak pod `171`, sedí 2 ze 2 (`y` → `q`, `s` → `a`), s `r` a `o` 4 ze 4; ostatní kroky 1 ze 2 a 2 až 3 ze 4.
+- **Totéž se švem ruky 1,** která kolo psala (začátky opsané z výpisu směru „sev“: po `y` `ch`, `d`, `q`; po `l` `ch`, `d`, `o`; po `s` `o`, `ch`, `a`): naproti 8 z 9, ostatní kroky 6, 6 a 5; se značkami 13 z 15 proti 10, 9 a 10.
+- **T1:** vztah „pod `171` a naproti“ je vztah z pokusu 7 (u čtyř ze šesti slov sloupce leží jejich dva znaky pod `171` v protějších čtvrtinách). Ten není můj a oponenti ho oslabili: čárou přes střed je doslova jen `sals`.
+- **Souvisí:** znak prvního řádku listu je `y`, naproti je čtvrtá čtvrtina, kde má řada na ose `p` (`pdaiin`, `opchedy`); směry „zobáčky“ a „čtvrtiny“ tam kladou začátek třetího prstence po čtvrt otočce zpět.
+
+**Kde nesedí.**
+
+- **Rozdíl nesou dvě slova.** `a`, `o`, `d`, `s` a `sh` začínají položku ve všech čtyřech čtvrtinách, takže pravidla od sebe dělí jen `y` → `q` a `l` → `ch`: `qokar` a `chedaiin`.
+- **Na sloupcích znaků to nedrží** (krok 4; `b2_sev_sloupce_run.txt`). Znak před řádkem pod `171` a první znak řádku: na f66r sedí „naproti“ u 12 řádků ze 14, ale krok „další čtvrtina“ dá taky 12 (táž 9, předchozí 11); na f49v u 7 ze 14, kdežto táž čtvrtina dá 10. T1 a T5 tedy nic nepřidávají; zbývá šev uvnitř řádku.
+- **`n` a `d` pod `171` nestojí,** a jsou to konce s nejčistším švem (`n` → `o`, `ch`; `d` → `q`).
+- **`ch` po `y`** (11 % v textu) ve čtvrté čtvrtině není; `s` stojí pod `171` dvakrát, takže neříká jednu čtvrtinu.
+- **Krok „naproti“ jsem vybrala ze čtyř až po prohlédnutí.** Že některý ze čtyř kroků trefí `q` i `ch` naráz, vyjde samo asi jednou ze čtyř.
+- **U ruky 1 je `q` po `y` až třetí** (14 % proti 17 % u `ch` a `d`) a nejvíc proti očekávání po `y` vyčnívají `t` a `k`; `t` ve čtvrté čtvrtině žádnou položku nezačíná.
+- Co se v té čtvrtině čte dál než první znak, z toho neplyne. Slovo z toho nevznikne.
+
+**Co by ho zabilo:** znak pod `171` druhé čtvrtiny čtený zase `a` (přepis má `[a:?]`, `y` se čte od 8. 10. večer); kolo s položkami rozdanými znovu, které dá `q` i `ch` „naproti“ stejně často, jak čekám (jednou ze čtyř); jiný kruhový text téže ruky, kde by se totéž dalo najít.
+
+**Síla:** jedno místo (dvě slova kola).
+
 ## Co z variant padá samo
 
-| vlastnost textu | 1 slabikář | 2 Alberti doslova | 3 rám a výplň | 4 tělo a konec |
-|---|---|---|---|---|
-| stavba slova | zděděná (slova kola) | ne | zčásti, dva vysoké znaky | zděděná |
-| čtyři jádra | ne | ne | jen `k` | zděděná, půlka slov |
-| počet `e` 0 až 3, víc vzácněji | zděděný | ne | obráceně | zděděný |
-| šev (5 cílových dvojic) | 0 z 5 | 0 z 5 | 1 z 5 na čtyřech případech | 0 z 5 |
-| znak na začátku řádku | ne | ano, jako věc | ano, jako věc | ano, jako věc |
-| `p`/`f` v prvním řádku | ne | ne | ne | ne |
-| konce řádků | ne | ne | ne | ne |
-| totéž slovo pokaždé jinak | ne | ano | ano | jen konec |
-| stejné slovo u různých věcí | ano | ne | ne | ano |
-| čtení zpět | 8 z 68 buněk | 115 z 325 písmen | 80 až 127 z 325 | 114 z 222 slabik |
+| vlastnost textu | 1 slabikář | 2 Alberti doslova | 3 rám a výplň | 4 tělo a konec | 5 prst bez točení |
+|---|---|---|---|---|---|
+| stavba slova | zděděná (slova kola) | ne | zčásti, dva vysoké znaky | zděděná | ne (4. prstenec), zděděná (1. a 3.) |
+| čtyři jádra | ne | ne | jen `k` | zděděná, půlka slov | ne |
+| počet `e` 0 až 3, víc vzácněji | zděděný | ne | obráceně | zděděný | ne, nebo zděděný |
+| šev (5 cílových dvojic) | 0 z 5 | 0 z 5 | 1 z 5 na čtyřech případech | 0 z 5 | 0 z 5, 1 z 5 na třetím prstenci |
+| znak na začátku řádku | ne | ano, jako věc | ano, jako věc | ano, jako věc | napůl: `y`, `d`, `s` začnou stejně |
+| `p`/`f` v prvním řádku | ne | ne | ne | ne | ne |
+| konce řádků | ne | ne | ne | ne | ne |
+| totéž slovo pokaždé jinak | ne | ano | ano | jen konec | ano |
+| stejné slovo u různých věcí | ano | ne | ne | ano | ano (1. a 3. prstenec) |
+| čtení zpět | 8 z 68 buněk | 115 z 325 písmen | 80 až 127 z 325 | 114 z 222 slabik | 8, 1 a 21 z 325 písmen |
 
 ## Obrácená zkouška: dá se skutečný materiál sady napsat jazykem varianty?
 
-Neptám se, co slovo znamená, jen jestli by ho varianta vůbec uměla napsat (`pokryti_run.txt`).
+Neptám se, co slovo znamená, jen jestli by ho varianta vůbec uměla napsat (`pokryti_run.txt`). Varianta 5 píše totéž co varianta 2 (čtvrtý prstenec), nebo podmnožinu varianty 1 (slova prstenců).
 
 | materiál | 1 položka kola | 2 ze zásoby 4. prstence | 3 rám | 4 tělo a konec |
 |---|---|---|---|---|
@@ -181,21 +257,27 @@ U T3 je to pokaždé jen `pdaiin`. Řádky listu, který má být návodem ke ko
 
 ## K třem otázkám zadání
 
-- **Vnitřek slova.** Jediný zdroj `ch`, `sh`, `e` na kole jsou slova prstenců 1 a 3. Tabulkou se z nich dá dostat 34 těl; skutečný text jich potřebuje řádově víc (viz 63 z 294). Vnitřek tedy musí dělat pravidlo, které nakreslené není, nebo kolo není celá tabulka. Rám z dvou příkladů takové pravidlo není (varianta 3).
-- **Čtyři kopie.** Jako čtyři možnosti pro písmeno dají jednu až tři nesouvisející položky a čtenáři nepomůže ani značka čtvrtiny (80 → 127 z 325). Jako volba samohlásky fungují mechanicky a značku nepotřebují, protože v každé čtvrtině stojí jiná slova; pak ale chybí pátá samohláska a slova leží pod několika místy.
-- **Kudy vstupuje text.** Jinak než pořadím abecedy na řadu to rukou nejde, a sedmnáct míst unese buď sedmnáct písmen bez `q`, `x`, `z`, nebo sedmnáct souhlásek. Ani jedno na sadě nic nepodpírá.
+- **Vnitřek slova.** Jediný zdroj `ch`, `sh`, `e` na kole jsou slova prstenců 1 a 3. Tabulkou se z nich dá dostat 34 těl; skutečný text jich potřebuje řádově víc (viz 63 z 294). Vnitřek tedy musí dělat pravidlo, které nakreslené není, nebo kolo není celá tabulka. Rám z dvou příkladů takové pravidlo není (varianta 3). K tomu jedna věc ze skenu: šestnáctý znak řady a `c` čtvrtého prstence jsou obloučkové `c` s dlouhou příčkou doprava (`b2_arch_c_e.jpg`), tedy tah, ze kterého písmo staví `e`, `ch` a `sh`. Na prstencích znaků tak není úplně cizí; psát se jím ale nedá o nic líp (stojí jednou na 68 míst).
+- **Čtyři kopie.** Zkoušela jsem je čtyřmi způsoby: samohláska vybírá čtvrtinu (1, 4), první psatelná kopie po směru hodin a kopie dokola (2, 3), prst jde k nejbližší kopii a kolo stojí (5). Čtenáři nepomůže ani značka čtvrtiny ve slově (80 → 127 z 325). Potíž není v tom, jak čtvrtinu poznat, ale v tom, co pod místy stojí: 35 položek čtvrtého prstence na 68 míst, slova pod čtyřmi až pěti místy, `l` pětkrát. Jako volba samohlásky fungují kopie mechanicky a značku nepotřebují, protože v každé čtvrtině stojí jiná slova; pak ale leží jedno slovo pod několika místy.
+- **Kudy vstupuje text.** Jinak než pořadím abecedy na řadu to rukou nejde, a sedmnáct míst unese buď sedmnáct písmen bez `q`, `x`, `z`, nebo sedmnáct souhlásek (i s `u`). S Albertiho čísly jako prázdnými políčky zbyde třináct míst, a to je na latinu po písmenech málo. Každá cesta, kterou jsem zkusila, končí stejně: po písmenu vyjdou znaky čtvrtého prstence, po písmenu nebo slabice přes prstence 1 a 3 vyjdou slova kola (nejvýš 37 různých). Na sadě nic nepodpírá ani jedno přiřazení.
+- **Znak před řádkem v Albertiho dvou metodách.** Druhá metoda píše znak pohyblivého kotouče (čtvrtý prstenec): na něm není `p`, nejčastější znak před prvním slovem odstavce. První metoda píše znak pevného kotouče (řada): v té není `s`. Ani jedna nepokryje všechny znaky, které kniha před řádek píše.
 
 ## Slepé uličky
 
 - **Slabikář čtený z jednoho prstence:** 27 různých slov na odstavec, zpět 8 buněk z 68.
 - **Slabikář čtený ze tří prstenců naráz:** čte se zpět u 47 buněk z 68, ale jsou to tři slova za slabiku.
-- **Albertiho druhá metoda doslova se sedmnácti písmeny:** polévka znaků čtvrtého prstence, zpět 115 z 325.
+- **Slabikář s abecedou 21 písmen** (`u` na řadě, čtyři samohlásky na čtyři čtvrtiny): čistší vstup, stejný výstup (28 různých věcí na 240 buněk).
+- **Albertiho druhá metoda doslova se sedmnácti písmeny:** řetězy znaků čtvrtého prstence, zpět 115 z 325.
 - **Kopie brané dokola místo první psatelné:** 116 z 325, nic se nezmění.
 - **Rám s výplní z konce čtvrtiny třetího prstence:** dva vysoké znaky ve 108 slovech ze 178, zpět 80 z 325.
 - **Rám s výplní pro obě čtvrtiny** (výplň směru „ram“): zpět 127 z 325.
+- **Prst obchází stojící kolo, čte se čtvrtý prstenec:** zpět 8 písmen z 325, první široké slovo čtenáře svede.
+- **Prst obchází stojící kolo, písmeno je slovo prstence 1 nebo 3** (pokus 11 po písmenech): 28 a 17 různých slov, čtyři slova za `aqua`, zpět 21 a 1 z 325.
 - **Značky před slovem jako nastavení kotouče** (značka pod index, pod slovem pak na čtvrtém prstenci stojí jeho konec): 5 z 20; se značkami posunutými o jednu, dvě a tři položky 7, 2 a 3 z 20 (`znacky_nastaveni_run.txt`).
 - **Tělo a konec na první řádek f66r:** `oteedy` a `opchedy` složit nejde.
-- **Sloupec f49v jako pět znaků řádku pod index:** `e` a `ɔ` na čtvrtém prstenci nejsou; na výřezu jsou to drobné `c` a zrcadlové `c` (`f49v_okraj.jpg`).
+- **Sloupec f49v jako pět znaků řádku pod index:** `e` a `ɔ` na čtvrtém prstenci nejsou; na výřezu jsou to drobné `c` a zrcadlové `c` a číslice 1 až 5 vedle nich jsou jiným, bledým inkoustem (`f49v_okraj.jpg`).
+- **Pět slov sloupce čtených zpět Albertiho tabulkou** (`rary`, `dary`, `fary`, `doly`, `saiin` při nastavení, které říkají znaky vedle nich; `b2_t1_zpet_run.txt`): 3 až 48 čtení na slovo. Latinsky vypadající trojice se najde (`ros` u `rary` při znaku `y` i `o`, a u `fary` při `o`), ale stejně dobré vyjdou při cizím nastavení. Varianta 2 přitom z `rosa` dělá `r ar y y`; je to stejná laciná shoda z druhé strany.
+- **Řada jako pořadí znaků ve slově** (slovo je jeden průchod prstu čtvrtinou; `b2_pruchod_run.txt`, `b2_pruchod_nejlepsi_run.txt`): jedním průchodem řadou se dá napsat 129 slov řádků f66r z 260 (kolo 17 ze 44, sloupec 8 ze 13), řada pozpátku 14, tři sta pořadí rozdaných náhodně obvykle 61 a stejně nebo víc než řada jich dá 20. Pořadí opsané ze stavby slova (`o`, vysoký znak, `d l r m`, `y`) ale dá 162 a nejlepší nalezené 163. Řada má s pořadím ve slově společné jen `o` vpředu, vysoký znak uprostřed a `y` vzadu; `l d r` má před vysokým znakem, slova za ním.
 
 ## Viděno cestou
 
@@ -203,10 +285,14 @@ U T3 je to pokaždé jen `pdaiin`. Řádky listu, který má být návodem ke ko
 - **Značky z prvních tří míst řady.** Ze 12 skupin o dvou a více značkách jsou čtyři složené jen z `o`, `l`, `d` (`o d` dvakrát, `l o`, `d o l`); pořadím abecedy by to bylo „a c“, „b a“, „c a b“. `o` je v šesti skupinách z dvanácti.
 - **Trojice `sals`, `saly`, `salf`:** tělo `sal` je první slovo prvního prstence (`saly`) bez koncovky, a `f`, `s`, `y` stojí ve čtvrtém prstenci hned vedle sebe pod 170, 171 a `y` první čtvrtiny. Znaky vedle těch slov na listu jsem si vyřízla (`f66r_sloupce_horni.jpg`, `f66r_sloupce_stredni.jpg`): háček, `sh`, `y`, `f`. Je to totéž, co má směr „list“ jako K1.
 - **Proč se nakreslený čtvrtý prstenec nedá číst zpět:** 35 položek na 68 míst, slova pod čtyřmi až pěti místy, `l` pětkrát. Kotouč, který by se zpět četl, by měl jednu položku na místo.
+- **Jediné `q` a jediné `ch` kola stojí proti sobě přes střed:** `qokar` na začátku čtvrté čtvrtiny prvního prstence, `chedaiin` ve druhé čtvrtině třetího, pod `171`. Na tom stojí kandidát se švem.
+- **Krok zpět v řadě padá tam, kde ve slově stojí `e`:** ze slov řádků f66r, která potřebují dva průchody řadou a mají `e`, se jich 48 z 58 dá rozříznout na dva průchody právě u `e` (`qok|ee|dy`, `ot|ee|dy`; na kole 9 z 10). Je to z velké části známá stavba slova řečená jinak (`e` stojí za vysokým znakem a před `d`, `o`, `l`), ne nový doklad.
 
 ## Soubory
 
 Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+První běh:
 
 - `latlib.py`: kolo jako tabulka buněk, čtvrtý prstenec položený na místa řady, latina po písmenech a slabikách, odstavec herbáře.
 - `dump.py`, `dump_run.txt`: všechny položky kola s úhly a tabulka 17 × 4.
@@ -214,8 +300,21 @@ Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
 - `v2_alberti.py`, `v2_alberti_run.txt`: varianta 2, obě pravidla pro kopie, čtení zpět.
 - `v3_ram.py`, `v3_ram_run.txt`: varianta 3, obě výplně, čtení zpět.
 - `v4_telo_konec.py`, `v4_telo_konec_run.txt`: varianta 4.
-- `vlastnosti.py`, `vlastnosti_run.txt`: výstup všech variant proti vlastnostem textu.
+- `vlastnosti.py`, `vlastnosti_run.txt`: výstup variant 1 až 4 proti vlastnostem textu.
 - `pokryti.py`, `pokryti_run.txt`: obrácená zkouška a dvě věci viděné cestou.
 - `znacky_nastaveni.py`, `znacky_nastaveni_run.txt`: značky jako nastavení kotouče, i s posunutými značkami.
 - `obr_aqua.py`, `obr_aqua_slabikar.jpg`: `aqua` ve slabikáři na narovnané první čtvrtině.
 - `vyrez_f66r.py`, `f66r_sloupce_horni.jpg`, `f66r_sloupce_stredni.jpg`, `f66r_sloupce_dolni.jpg`; `vyrez_f49v.py`, `f49v_okraj.jpg`, `f49v_nahled.jpg`: výřezy ze skenů.
+- `poznamky_beh1.md`: poznámky prvního běhu, jak byly.
+
+Druhý běh:
+
+- `kontrola/`: výpisy skriptů prvního běhu puštěných znovu (shodné; u `pokryti` se liší jen pořadí jednoho výčtu).
+- `b2_v5_prst.py`, `b2_v5_prst_run.txt`: varianta 5, tři čtené prstence, čtení zpět.
+- `b2_vlastnosti.py`, `b2_vlastnosti_run.txt`: výstup varianty 5 proti vlastnostem textu.
+- `b2_v1b_abeceda21.py`, `b2_v1b_abeceda21_run.txt`: slabikář s abecedou 21 písmen.
+- `b2_sev_pres_stred.py`, `b2_sev_pres_stred_run.txt`; `b2_obr_sev_pres_stred.py`, `b2_obr_sev_pres_stred_run.txt`, `b2_sev_pres_stred.jpg`: šev přes střed (proti švu podoby B i ruky 1) a obrázek.
+- `b2_sev_sloupce.py`, `b2_sev_sloupce_run.txt`: totéž pravidlo na sloupcích znaků f66r a f49v.
+- `b2_t1_zpet.py`, `b2_t1_zpet_run.txt`: pět slov sloupce čtených zpět.
+- `b2_pruchod.py`, `b2_pruchod_run.txt`, `b2_pruchod_nejlepsi.py`, `b2_pruchod_nejlepsi_run.txt`: řada jako pořadí znaků ve slově a zkouška, která to shodila.
+- `b2_vyrez_c.py`, `b2_arch_c_e.jpg`: šestnáctý znak řady a `c` čtvrtého prstence vedle `e`, `ch`, `sh`, 170 a 172 kola.

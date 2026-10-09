@@ -1,0 +1,12 @@
+# check: the Latin herbal wrapped, bits a unit as wrapped / with the wrapped words shuffled
+
+## W2, the frame is two letters: 10500 words
+  Latin letters in pairs   3.04 / 5.14
+
+# the book, form stem, hands 2 and 3: bits a unit as written / with the words shuffled
+
+## a2_ram_dve_abecedy: 22302 words
+  Latin letters in pairs   4.73 / 4.72
+
+## b2_vysoky_a_konec_dve_abecedy: 22302 words
+  Latin letters in pairs   3.45 / 5.42

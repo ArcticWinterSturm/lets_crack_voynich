@@ -1,0 +1,158 @@
+== where the line through the centre lands, and the next 6 words from there ==
+  c   at    10°  lands at   190°  ring 1: on karody     then karody okeey daram qokar okal okal
+  c   at    10°  lands at   190°  ring 3: on tchor      then tchor kedar dal daiin aiin otal
+  d   at   355°  lands at   175°  ring 1: on dal        then dal karody okeey daram qokar okal
+  d   at   355°  lands at   175°  ring 3: on vo         then tchor kedar dal daiin aiin otal
+  d   at   146°  lands at   326°  ring 1: on soeos      then soeos okees soefchees sos okey defo
+  d   at   146°  lands at   326°  ring 3: on ofchey     then ofchey shes okeeod lkeeol dkedar aros
+  f   at    17°  lands at   197°  ring 1: on v          then okeey daram qokar okal okal shkeal
+  f   at    17°  lands at   197°  ring 3: on sh         then kedar dal daiin aiin otal daro
+  k   at    47°  lands at   227°  ring 1: on qokar      then qokar okal okal shkeal dydas sher
+  k   at    47°  lands at   227°  ring 3: on dal        then dal daiin aiin otal daro daiin
+  l   at   315°  lands at   135°  ring 1: on dkals      then dkals oty pchchy opaiin dal karody
+  l   at   315°  lands at   135°  ring 3: on eeety      then eeety deeodal tchor kedar dal daiin
+  l   at    38°  lands at   218°  ring 1: on daram      then daram qokar okal okal shkeal dydas
+  l   at    38°  lands at   218°  ring 3: on kedar      then kedar dal daiin aiin otal daro
+  l   at    62°  lands at   242°  ring 1: on okal       then okal shkeal dydas sher saiin saly
+  l   at    62°  lands at   242°  ring 3: on daiin      then daiin aiin otal daro daiin otey
+  l   at   128°  lands at   308°  ring 1: on v          then saly soeos okees soefchees sos okey
+  l   at   128°  lands at   308°  ring 3: on daiin      then daiin otey ofchey shes okeeod lkeeol
+  l   at   286°  lands at   106°  ring 1: on daiir      then daiir otey dshdy dkals oty pchchy
+  l   at   286°  lands at   106°  ring 3: on chedaiin   then chedaiin eeety deeodal tchor kedar dal
+  m   at   330°  lands at   150°  ring 1: on pchchy     then pchchy opaiin dal karody okeey daram
+  m   at   330°  lands at   150°  ring 3: on x          then deeodal tchor kedar dal daiin aiin
+  o   at   301°  lands at   121°  ring 1: on dshdy      then dshdy dkals oty pchchy opaiin dal
+  o   at   301°  lands at   121°  ring 3: on k          then eeety deeodal tchor kedar dal daiin
+  o   at    99°  lands at   279°  ring 1: on o          then sher saiin saly soeos okees soefchees
+  o   at    99°  lands at   279°  ring 3: on daro       then daro daiin otey ofchey shes okeeod
+  r   at   323°  lands at   143°  ring 1: on oty        then oty pchchy opaiin dal karody okeey
+  r   at   323°  lands at   143°  ring 3: on x          then deeodal tchor kedar dal daiin aiin
+  r   at    70°  lands at   250°  ring 1: on d          then shkeal dydas sher saiin saly soeos
+  r   at    70°  lands at   250°  ring 3: on daiin      then daiin aiin otal daro daiin otey
+  r   at   106°  lands at   286°  ring 1: on k          then sher saiin saly soeos okees soefchees
+  r   at   106°  lands at   286°  ring 3: on daro       then daro daiin otey ofchey shes okeeod
+  s   at    24°  lands at   204°  ring 1: on okeey      then okeey daram qokar okal okal shkeal
+  s   at    24°  lands at   204°  ring 3: on kedar      then kedar dal daiin aiin otal daro
+  s   at   137°  lands at   317°  ring 1: on saly       then saly soeos okees soefchees sos okey
+  s   at   137°  lands at   317°  ring 3: on otey       then otey ofchey shes okeeod lkeeol dkedar
+  s   at   282°  lands at   102°  ring 1: on daiir      then daiir otey dshdy dkals oty pchchy
+  s   at   282°  lands at   102°  ring 3: on chedaiin   then chedaiin eeety deeodal tchor kedar dal
+  t   at   122°  lands at   302°  ring 1: on saiin      then saiin saly soeos okees soefchees sos
+  t   at   122°  lands at   302°  ring 3: on daiin      then daiin otey ofchey shes okeeod lkeeol
+  v   at   307°  lands at   127°  ring 1: on dshdy      then dshdy dkals oty pchchy opaiin dal
+  v   at   307°  lands at   127°  ring 3: on k          then eeety deeodal tchor kedar dal daiin
+  x   at    55°  lands at   235°  ring 1: on okal       then okal okal shkeal dydas sher saiin
+  x   at    55°  lands at   235°  ring 3: on 172        then daiin aiin otal daro daiin otey
+  x   at   275°  lands at    95°  ring 1: on s          then daiir otey dshdy dkals oty pchchy
+  x   at   275°  lands at    95°  ring 3: on y          then chedaiin eeety deeodal tchor kedar dal
+  y   at    32°  lands at   212°  ring 1: on daram      then daram qokar okal okal shkeal dydas
+  y   at    32°  lands at   212°  ring 3: on kedar      then kedar dal daiin aiin otal daro
+  y   at   113°  lands at   293°  ring 1: on sher       then sher saiin saly soeos okees soefchees
+  y   at   113°  lands at   293°  ring 3: on v          then daiin otey ofchey shes okeeod lkeeol
+  y   at   153°  lands at   333°  ring 1: on vs         then okees soefchees sos okey defo rkedam
+  y   at   153°  lands at   333°  ring 3: on ofchey     then ofchey shes okeeod lkeeol dkedar aros
+
+== the lines and the words they share with what is read on from the landing of their sign ==
+line  1  sign y   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      from v on ring 3 (293°): daiin otey ofchey shes okeeod lkeeol
+      shared: pdaiin~daiin  oteedy~otey  opchedy~ofchey
+line  2  sign o   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+      from daro on ring 3 (279°): daro daiin otey ofchey shes okeeod
+      shared: okedy~otey  qokeedy~otey  okedy~otey
+line  3  sign s   ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+      from saly on ring 1 (317°): saly soeos okees soefchees sos okey
+      shared: qokees~okees
+line  5  sign y   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      from v on ring 3 (293°): daiin otey ofchey shes okeeod lkeeol
+      shared: qokeeody~okeeod  qokeody~okeeod  qokeody~okeeod  qokeeody~okeeod  okedy~otey
+line  6  sign d   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+      from dal on ring 1 (175°): dal karody okeey daram qokar okal
+      shared: qokeey~okeey
+line  7  sign o   dsheol okaiin sheodaiin
+      from k on ring 3 (121°): eeety deeodal tchor kedar dal daiin
+      shared: sheodaiin~daiin
+line  8  sign f   tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+      from v on ring 1 (197°): okeey daram qokar okal okal shkeal
+      shared: -
+line 10  sign x   qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+      from okal on ring 1 (235°): okal okal shkeal dydas sher saiin
+      shared: -
+line 12  sign d   qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+      from dal on ring 1 (175°): dal karody okeey daram qokar okal
+      shared: okedy~okeey
+line 14  sign y   pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+      from daram on ring 1 (212°): daram qokar okal okal shkeal dydas
+      shared: qotar~qokar  otalor~okal  otalor~okal
+line 15  sign f   dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+      from v on ring 1 (197°): okeey daram qokar okal okal shkeal
+      shared: -
+line 16  sign f   dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+      from v on ring 1 (197°): okeey daram qokar okal okal shkeal
+      shared: -
+line 17  sign y   shor shckheody dalshedy qokoralshes
+      from daram on ring 1 (212°): daram qokar okal okal shkeal dydas
+      shared: -
+line 18  sign d   psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+      from dal on ring 1 (175°): dal karody okeey daram qokar okal
+      shared: qokaldy~okal  ytarody~karody
+line 19  sign s   sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+      from kedar on ring 3 (204°): kedar dal daiin aiin otal daro
+      shared: daiin~daiin  daiin~aiin  daiin~daiin  daiin~aiin  dal~dal
+line 20  sign f   tosheo qokaldy oky ol kcheeky qoky dary okees oly
+      from v on ring 1 (197°): okeey daram qokar okal okal shkeal
+      shared: qokaldy~okal  qokaldy~okal
+line 21  sign c   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+      from karody on ring 1 (190°): karody okeey daram qokar okal okal
+      shared: -
+line 23  sign x   sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+      from 172 on ring 3 (235°): daiin aiin otal daro daiin otey
+      shared: oteedy~otey  chokeey~otey
+line 24  sign o   ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+      from daro on ring 3 (279°): daro daiin otey ofchey shes okeeod
+      shared: qoteeod~okeeod
+line 26  sign l   tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+      from daiin on ring 3 (308°): daiin otey ofchey shes okeeod lkeeol
+      shared: oteody~okeeod  otey~otey
+line 27  sign r   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+      from daiin on ring 3 (250°): daiin aiin otal daro daiin otey
+      shared: daiin~daiin  daiin~aiin  daiin~daiin  qokedy~otey  qokaly~otal  qotal~otal
+line 28  sign t   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+      from daiin on ring 3 (302°): daiin otey ofchey shes okeeod lkeeol
+      shared: qokey~otey  olkeol~lkeeol
+line 29  sign o   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+      from k on ring 3 (121°): eeety deeodal tchor kedar dal daiin
+      shared: lodaiin~daiin
+line 30  sign x   sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+      from 172 on ring 3 (235°): daiin aiin otal daro daiin otey
+      shared: oteeyldaiin~daiin  oteeyldaiin~daiin  oteeyldaiin~otey  okalchedy~otal
+line 32  sign d   lchey lkeedy chety shekaly shckhar
+      from dal on ring 1 (175°): dal karody okeey daram qokar okal
+      shared: -
+
+== words shared with the own sign's landing, and with the landing of every other sign of ring 4 ==
+  line  1  sign y   own 3   others 3 3 3 3 2 2 1 1 1 1 1 1
+  line  2  sign o   own 2   others 4 4 4 4 4 4 4 3 2 2 2 1
+  line  3  sign s   own 1   others 1 1 1 1 1 1 0 0 0 0 0 0
+  line  5  sign y   own 3   others 3 3 3 3 3 2 2 2 1 1 1 0
+  line  6  sign d   own 1   others 2 2 2 2 2 2 1 1 1 1 0 0
+  line  7  sign o   own 1   others 1 1 1 1 1 1 1 1 1 1 1 1
+  line  8  sign f   own 0   others 1 1 1 1 1 1 1 1 1 1 0 0
+  line 10  sign x   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0
+  line 12  sign d   own 1   others 2 2 2 2 2 2 1 1 1 1 1 1
+  line 14  sign y   own 2   others 2 2 2 2 2 2 2 2 1 1 1 1
+  line 15  sign f   own 0   others 1 1 1 0 0 0 0 0 0 0 0 0
+  line 16  sign f   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0
+  line 17  sign y   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0
+  line 18  sign d   own 2   others 2 1 1 1 1 1 1 1 1 1 1 0
+  line 19  sign s   own 2   others 2 2 2 2 2 2 2 2 2 2 2 1
+  line 20  sign f   own 1   others 2 2 2 2 2 2 1 1 1 1 1 0
+  line 21  sign c   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0
+  line 23  sign x   own 2   others 2 2 2 2 2 2 2 2 2 2 0 0
+  line 24  sign o   own 1   others 1 1 1 1 1 1 0 0 0 0 0 0
+  line 26  sign l   own 2   others 2 2 2 2 2 1 1 1 1 1 0 0
+  line 27  sign r   own 4   others 4 4 3 3 3 3 3 3 2 2 1 1
+  line 28  sign t   own 2   others 2 2 2 2 2 2 2 2 1 1 1 1
+  line 29  sign o   own 1   others 2 2 2 2 2 2 2 2 2 2 1 1
+  line 30  sign x   own 2   others 2 2 2 2 2 2 2 2 1 1 1 1
+  line 32  sign d   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0
+  the own sign alone the best: 0 of 25 lines; level with the best: 13

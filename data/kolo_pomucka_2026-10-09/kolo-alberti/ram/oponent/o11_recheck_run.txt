@@ -1,0 +1,142 @@
+== K1 ==
+the same group of marks standing twice, and the word after it:
+  (o d): okeeod (ring 3, Q1, 14°); soefchees (ring 1, Q1, 3°)
+  (s y): chedaiin (ring 3, Q2, 111°); daiir (ring 1, Q2, 108°)
+  (sh): kedar (ring 3, Q3, 214°); ofol (ring 1, Q2, 64°)
+
+words of rings 1, 3 and 4 shaped as a dressed pair (first glyph X, last two o + C, X is o or C), and what stands before them:
+  prstenec3 okeeod     reads back as the marks (o d); before it stand: o d
+  prstenec3 lkeeol     reads back as the marks (l o); before it stand: l o
+  prstenec1 soeos      reads back as the marks (s o); before it stand: no marks
+  prstenec1 sos        reads back as the marks (s o); before it stand: l g
+  prstenec1 ofol       reads back as the marks (o l); before it stand: sh
+
+the searcher's sentences about the book (words with ? dropped):
+  o + gallows … od (the searcher's shape)     30 words, in paragraphs 19; {'P A': 12, 'P B': 7, 'C ?': 4, 'R ?': 3, 'L ?': 2, 'C B': 1, 'L B': 1}
+  l + gallows … ol (the searcher's shape)     21 words, in paragraphs 18; {'P B': 16, 'C ?': 2, 'P A': 2, 'L B': 1}
+  d + gallows … od (the searcher's shape)      0 words, in paragraphs 0; {}
+                                             
+  d … od, any fill                             8 words, in paragraphs 7; {'P A': 6, 'L A': 1, 'P B': 1}
+                                             dlod dairod dainod deeeod dchod dochod daarod dcheod
+
+== K2 ==
+single signs and ar of ring 4 strictly under each place of the row, by quarter (r? is the doubted sign), and the words of the column whole from that place
+(whole: every glyph but a, o and a final y is among the glyphs under the place, at least two such glyphs)
+   1 o     ·   | k   | s   | ·     k s        
+   2 l     l   | ·   | ·   | ·     l          
+   3 d     ·   | x   | d   | ·     d x        
+   4 r     r   | l   | ·   | ·     l r        rary raral
+   5 v     m   | ·   | ·   | ·     m          
+   6 x     ·   | r   | ·   | ·     r          rary
+   7 k     ·   | 171 | ·   | ·     171        
+   8 m     ·   | 171 | ·   | ·     171        
+   9 f     ·   | 171 | ·   | ·     171        
+  10 169   d   | ar  | ·   | ·     a d r      rary dary
+  11 t     170 | ·   | ·   | ·     170        
+  12 r'    c   | o   | ·   | x     c o x      
+  13 170   f   | r?  | ·   | ·     f r        rary fary
+  14 171   s   | y   | ·   | l     l s y      sals saly
+  15 y     ·   | t   | ·   | ·     t          
+  16 c     l   | ·   | ·   | ·     l          
+  17 172   ·   | ·   | ·   | ·     -          
+
+as the searcher reads (r? is r, hooks as transliterated)
+  under the four numbered signs: d f l r s y; first glyph of the 11 words not on q among them: 11; missing: -
+  whole from one numbered place: 5 of 15: rary sals dary saly fary
+  whole from one of the thirteen other places: 2 of 15: rary raral
+  any four places of the row (2380 ways): first glyph among them -> ways {0: 210, 2: 570, 3: 220, 4: 341, 5: 144, 6: 365, 7: 66, 8: 286, 9: 103, 10: 48, 11: 27}; as many as the numbered or more: 27
+  any four places of the row: words whole from one of them -> ways {0: 495, 1: 220, 2: 1078, 3: 300, 4: 247, 5: 39, 6: 1}; as many as the numbered or more: 40
+
+r? left out
+  under the four numbered signs: d f l s y; first glyph of the 11 words not on q among them: 9; missing: rary raral
+  whole from one numbered place: 4 of 15: rary sals dary saly
+  whole from one of the thirteen other places: 2 of 15: rary raral
+  any four places of the row (2380 ways): first glyph among them -> ways {0: 210, 1: 120, 2: 570, 3: 200, 4: 341, 5: 89, 6: 365, 7: 97, 8: 286, 9: 50, 10: 48, 11: 4}; as many as the numbered or more: 102
+  any four places of the row: words whole from one of them -> ways {0: 715, 1: 286, 2: 1014, 3: 169, 4: 182, 5: 14}; as many as the numbered or more: 196
+
+r? left out, the five hooks all s
+  under the four numbered signs: d f l s y; first glyph of the 11 words not on q among them: 9; missing: rary raral
+  whole from one numbered place: 4 of 15: rary sals dary saly
+  whole from one of the thirteen other places: 2 of 15: sals saly
+  any four places of the row (2380 ways): first glyph among them -> ways {0: 210, 1: 120, 2: 285, 3: 100, 4: 505, 5: 166, 6: 651, 7: 147, 8: 169, 9: 27}; as many as the numbered or more: 27
+  any four places of the row: words whole from one of them -> ways {0: 1001, 2: 1183, 4: 196}; as many as the numbered or more: 196
+
+r? left out, the five hooks all r
+  under the four numbered signs: d f l r y; first glyph of the 11 words not on q among them: 7; missing: sals saly salf saiin
+  whole from one numbered place: 3 of 15: rary dary raral
+  whole from one of the thirteen other places: 2 of 15: rary raral
+  any four places of the row (2380 ways): first glyph among them -> ways {0: 210, 1: 120, 2: 790, 3: 266, 4: 651, 5: 147, 6: 169, 7: 27}; as many as the numbered or more: 27
+  any four places of the row: words whole from one of them -> ways {0: 495, 1: 506, 2: 1183, 3: 196}; as many as the numbered or more: 196
+
+the numbered sign that gives a word, and the signs that stand beside the word on the leaf:
+  169  gives rary   beside it on the leaf: y o      the number is not there
+  169  gives dary   beside it on the leaf: f 169    the number is there
+  170  gives rary   beside it on the leaf: y o      the number is not there
+  170  gives fary   beside it on the leaf: y o      the number is not there
+  171  gives sals   beside it on the leaf: s sh     the number is not there
+  171  gives saly   beside it on the leaf: sh y     the number is not there
+
+signs written extra before the first word of a line (y d s, and t p; at the head of a paragraph k f) that stand under a numbered sign: y:yes d:yes s:yes t:no p:no k:no f:yes
+
+ring 4 dealt anew among its places, the doubted sign dealt with the rest and read r (400 deals), count -> deals:
+  first             {0: 1, 1: 1, 2: 16, 3: 9, 4: 55, 5: 23, 6: 77, 7: 30, 8: 105, 9: 41, 10: 34, 11: 8}
+  whole, numbered   {0: 50, 1: 103, 2: 132, 3: 42, 4: 60, 5: 6, 6: 7}
+  whole, any place  {1: 13, 2: 52, 3: 69, 4: 103, 5: 102, 6: 52, 7: 8, 8: 1}
+  y d s             {0: 16, 1: 98, 2: 203, 3: 83}
+
+== K3 ==
+words after a group with the mark o: okeeod lkeeol tchor soefchees rkedam shkeal sher
+  under the o of the row in Q1: strictly ·, within 3 degrees v
+  under the o of the row in Q2: strictly k, within 3 degrees k
+  under the o of the row in Q3: strictly s, within 3 degrees s
+  under the o of the row in Q4: strictly otodal, within 3 degrees otodal
+  k: in 7 of the 20 words; after a group with o in 4 of 7; so many or more when the words are dealt anew: 15% of the deals
+  t: in 2 of the 20 words; after a group with o in 1 of 7; so many or more when the words are dealt anew: 59% of the deals
+  s: in 5 of the 20 words; after a group with o in 1 of 7; so many or more when the words are dealt anew: 92% of the deals
+  d: in 7 of the 20 words; after a group with o in 2 of 7; so many or more when the words are dealt anew: 82% of the deals
+  l: in 5 of the 20 words; after a group with o in 2 of 7; so many or more when the words are dealt anew: 59% of the deals
+  r: in 6 of the 20 words; after a group with o in 3 of 7; so many or more when the words are dealt anew: 34% of the deals
+  y: in 3 of the 20 words; after a group with o in 0 of 7; so many or more when the words are dealt anew: 100% of the deals
+  T1, sign o: rary qor fary saiin qolsa; with k: 0, with the glyph itself: 2
+  T1, sign d: qor ykeol qotesy raral; with k: 1, with the glyph itself: 0
+  T1, sign l: saiin; with k: 0, with the glyph itself: 0
+
+== K4 ==
+the centre as the virtual wheel has it: aralarar heads to 57.2° (Q2); okeely heads to 134.6° (Q3); ocfhor okear heads to 225.5° (Q4); arkaldy heads to 327.2° (Q1)
+                                        otodaram along 43.0°-72.0° (Q1 to Q2); oparairdly along 124.0°-156.0° (Q2 to Q3); olkeedal along 196.0°-226.0° (Q3 to Q4); otardaly along 255.0°-306.0° (Q4 to Q1)
+ring 1: soefchees Q1 defo Q1 f Q1 ofol Q2 pchchy Q3 opaiin Q3; the two p put on any two of the six: 15 ways, 1 of them agrees with the halves
+
+f and p in the lines of f66r (benched ones too), paragraph by paragraph; | is the end of a line:
+  line 50 P    p p p f p p  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  line 51 P    -            sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  line 52 P    -            ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+  line 53 P    p            shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+  line 54 P    -            qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  line 55 P    -            ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  line 56 P    -            dsheol okaiin sheodaiin
+  line 57 P    p p          tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+  line 58 P    -            dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  line 59 P    -            qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+  line 60 P    p            shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+  line 61 P    -            qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+  line 62 P    -            ol cheeky daiir chky axor akar ih y daiin
+  line 63 P    p f f f f    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  line 64 P    -            dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+  line 65 P    f            dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+  line 66 P    -            shor shckheody dal shedy qokor al shes
+  line 67 P    p f f        psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  line 68 P    -            sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+  line 69 P    -            tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  line 70 P    f            todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  line 71 P    -            saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  line 72 P    -            sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+  line 73 P    -            ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+  line 74 P    -            ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+  line 75 P    p            tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+  line 76 P    -            daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  line 77 P    -            qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  line 78 P    -            dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+  line 79 P    p p          sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+  line 80 P    -            daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  line 81 P    -            lchey lkeedy chety shekaly shckhar
+

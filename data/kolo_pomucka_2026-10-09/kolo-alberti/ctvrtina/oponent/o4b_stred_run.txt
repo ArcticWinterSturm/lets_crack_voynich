@@ -1,0 +1,24 @@
+## with the steps
+  otodaram    t    place 11  rest odaram    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oparairdly  p    place  9  rest arairdly  | ray: is [-] begins [-] | ink: is [-] begins [Q2 ring 4: ar]
+  olkeedal    kee  place  9  rest dal       | ray: is [-] begins [-] | ink: is [Q3 ring 1: dal] begins [Q3 ring 1: dal]
+  otardaly    t    place 11  rest ardaly    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  aralarar    no tall sign
+  okeely      kee  place  9  rest ly        | ray: is [-] begins [-] | ink: is [-] begins [-]
+  ocfhor      f    place  9  rest or        | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okear       ke   place  8  rest ar        | ray: is [-] begins [-] | ink: is [-] begins [-]
+  arkaldy     k    place  7  rest aldy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  -> the rest begins with an item under the place (by ray or by ink) at 2 of 8
+
+## e ignored
+  otodaram    t    place 11  rest odaram    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oparairdly  p    place  9  rest arairdly  | ray: is [-] begins [-] | ink: is [-] begins [Q2 ring 4: ar]
+  olkeedal    kee  place  7  rest dal       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otardaly    t    place 11  rest ardaly    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  aralarar    no tall sign
+  okeely      kee  place  7  rest ly        | ray: is [-] begins [-] | ink: is [-] begins [-]
+  ocfhor      f    place  9  rest or        | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okear       ke   place  7  rest ar        | ray: is [Q1 ring 1: ar] begins [Q1 ring 1: ar] | ink: is [Q1 ring 1: ar] begins [Q1 ring 1: ar]
+  arkaldy     k    place  7  rest aldy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  -> the rest begins with an item under the place (by ray or by ink) at 2 of 8
+

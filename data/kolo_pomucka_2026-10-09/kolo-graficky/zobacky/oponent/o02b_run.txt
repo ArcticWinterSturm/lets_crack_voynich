@@ -1,0 +1,105 @@
+== ring 3 turned by +0.0: {'first': 7, 'split': 6, 'under': 7, 'every': 6}
+   o     356.85  Q1 place 10 169v  off +0.15  special  HIT
+   d       2.72  Q1 place 11 t     off -0.97  letter
+   l      23.50  Q1 place 14 171   off -0.15  special  HIT
+   o      27.70  Q1 place 15 y     off -1.88  letter
+   y      68.35  Q2 place  6 x     off -2.62  special
+   f      72.88  Q2 place  6 x     off +1.91  special
+   s      92.47  Q2 place 10 169v  off +2.15  special
+   y      97.65  Q2 place 11 t     off +2.38  letter
+   k     126.30  Q2 place 16 c     off -0.10  special  HIT
+   x     148.62  Q3 place  4 r     off -2.18  letter
+   vo    176.32  Q3 place  9 p     off +1.10  letter
+   sh    201.18  Q3 place 14 171   off +0.23  special  HIT
+   172   235.15  Q4 place  5 v     off -0.35  special  HIT
+   v     293.98  Q4 place 16 c     off -0.52  special  HIT
+== ring 3 turned by +60.5: {'first': 1, 'split': 0, 'under': 4, 'every': 0}
+   o      57.35  Q2 place  3 d     off +0.53  letter
+   d      63.23  Q2 place  5 v     off -1.95  special
+   l      84.00  Q2 place  9 f     off -0.95  letter
+   o      88.20  Q2 place 10 169v  off -2.12  special
+   y     128.85  Q2 place 16 c     off +2.45  special
+   f     133.38  Q2 place 17 172   off +1.96  special
+   s     152.97  Q3 place  5 v     off -2.05  special
+   y     158.15  Q3 place  6 x     off -2.18  special
+   k     186.80  Q3 place 11 t     off +0.45  letter
+   x     209.12  Q3 place 16 c     off -1.88  special
+   vo    236.82  Q4 place  5 v     off +1.32  special
+   sh    261.67  Q4 place 10 169v  off +1.05  special
+   172   295.65  Q4 place 16 c     off +1.15  special
+   v     354.48  Q1 place 10 169v  off -2.23  special
+== ring 3 turned by +62.5: {'first': 5, 'split': 6, 'under': 5, 'every': 9}
+   o      59.35  Q2 place  4 r     off -1.77  letter
+   d      65.22  Q2 place  5 v     off +0.05  special  HIT
+   l      86.00  Q2 place  9 f     off +1.05  letter
+   o      90.20  Q2 place 10 169v  off -0.12  special  HIT
+   y     130.85  Q2 place 17 172   off -0.58  special  HIT
+   f     135.38  Q3 place  1 o     off -0.89  letter
+   s     154.97  Q3 place  5 v     off -0.05  special  HIT
+   y     160.15  Q3 place  6 x     off -0.18  special  HIT
+   k     188.80  Q3 place 12 r     off -1.88  letter
+   x     211.12  Q3 place 16 c     off +0.12  special  HIT
+   vo    238.82  Q4 place  6 x     off -0.58  special  HIT
+   sh    263.67  Q4 place 10 169v  off +3.05  special
+   172   297.65  Q4 place 17 172   off -1.00  special  HIT
+   v     356.48  Q1 place 10 169v  off -0.23  special  HIT
+== ring 3 turned by +63.0: {'first': 5, 'split': 6, 'under': 5, 'every': 9}
+   o      59.85  Q2 place  4 r     off -1.27  letter
+   d      65.72  Q2 place  5 v     off +0.55  special  HIT
+   l      86.50  Q2 place  9 f     off +1.55  letter
+   o      90.70  Q2 place 10 169v  off +0.38  special  HIT
+   y     131.35  Q2 place 17 172   off -0.08  special  HIT
+   f     135.88  Q3 place  1 o     off -0.39  letter
+   s     155.47  Q3 place  5 v     off +0.45  special  HIT
+   y     160.65  Q3 place  6 x     off +0.32  special  HIT
+   k     189.30  Q3 place 12 r     off -1.38  letter
+   x     211.62  Q3 place 16 c     off +0.62  special  HIT
+   vo    239.32  Q4 place  6 x     off -0.08  special  HIT
+   sh    264.17  Q4 place 11 t     off -2.65  letter
+   172   298.15  Q4 place 17 172   off -0.50  special  HIT
+   v     356.98  Q1 place 10 169v  off +0.27  special  HIT
+== ring 3 turned by +63.5: {'first': 4, 'split': 5, 'under': 5, 'every': 7}
+   o      60.35  Q2 place  4 r     off -0.77  letter
+   d      66.22  Q2 place  5 v     off +1.05  special
+   l      87.00  Q2 place  9 f     off +2.05  letter
+   o      91.20  Q2 place 10 169v  off +0.88  special  HIT
+   y     131.85  Q2 place 17 172   off +0.42  special  HIT
+   f     136.38  Q3 place  1 o     off +0.11  letter
+   s     155.97  Q3 place  5 v     off +0.95  special  HIT
+   y     161.15  Q3 place  6 x     off +0.82  special  HIT
+   k     189.80  Q3 place 12 r     off -0.88  letter
+   x     212.12  Q3 place 16 c     off +1.12  special
+   vo    239.82  Q4 place  6 x     off +0.42  special  HIT
+   sh    264.67  Q4 place 11 t     off -2.15  letter
+   172   298.65  Q4 place 17 172   off +0.00  special  HIT
+   v     357.48  Q1 place 10 169v  off +0.77  special  HIT
+== ring 3 turned by +108.5: {'first': 6, 'split': 6, 'under': 7, 'every': 7}
+   o     105.35  Q2 place 13 170   off -0.90  special  HIT
+   d     111.22  Q2 place 14 171   off -3.00  special
+   l     132.00  Q2 place 17 172   off +0.57  special  HIT
+   o     136.20  Q3 place  1 o     off -0.07  letter
+   y     176.85  Q3 place  9 p     off +1.62  letter
+   f     181.38  Q3 place 10 169v  off +0.66  special  HIT
+   s     200.97  Q3 place 14 171   off +0.03  special  HIT
+   y     206.15  Q3 place 15 y     off -0.98  letter
+   k     234.80  Q4 place  5 v     off -0.70  special  HIT
+   x     257.12  Q4 place  9 p     off +2.23  letter
+   vo    284.82  Q4 place 14 171   off +0.27  special  HIT
+   sh    309.67  Q1 place  1 o     off +0.35  letter
+   172   343.65  Q1 place  8 m     off -1.35  letter
+   v      42.47  Q1 place 17 172   off +0.82  special  HIT
+== ring 3 turned by -86.9: {'first': 2, 'split': 2, 'under': 2, 'every': 2}
+   o     269.95  Q4 place 11 t     off +3.13  letter
+   d     275.83  Q4 place 12 r     off +2.45  letter
+   l     296.60  Q4 place 17 172   off -2.05  special
+   o     300.80  Q4 place 17 172   off +2.15  special
+   y     341.45  Q1 place  7 k     off +0.85  letter
+   f     345.99  Q1 place  8 m     off +0.99  letter
+   s       5.57  Q1 place 11 t     off +1.88  letter
+   y      10.75  Q1 place 12 r     off +0.53  letter
+   k      39.40  Q1 place 17 172   off -2.25  special
+   x      61.72  Q2 place  4 r     off +0.60  letter
+   vo     89.42  Q2 place 10 169v  off -0.90  special  HIT
+   sh    114.27  Q2 place 14 171   off +0.05  special  HIT
+   172   148.25  Q3 place  3 d     off +2.07  letter
+   v     207.07  Q3 place 15 y     off -0.05  letter

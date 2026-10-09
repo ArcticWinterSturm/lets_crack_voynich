@@ -1,0 +1,40 @@
+## part 1: the 55 words of rings 1, 3 and 4
+  ring 1: saly[s,e0,Q1] soeos[s,e1,Q1] okees[o,e2,Q1] soefchees[s,e3,Q1] sos[s,e0,Q1] okey[o,e1,Q1] defo[d,e1,Q1] rkedam[r,e1,Q2] ofol[o,e0,Q2] sar[s,e0,Q2] ddal[d,e0,Q2] yty[y,e0,Q2] daiir[d,e0,Q2] otey[o,e1,Q2] dshdy[d,e0,Q2] dkals[d,e0,Q3] oty[o,e0,Q3] pchchy[tall,e0,Q3] opaiin[o,e0,Q3] dal[d,e0,Q3] karody[tall,e0,Q3] okeey[o,e2,Q3] daram[d,e0,Q3] qokar[q,e0,Q4] okal[o,e0,Q4] okal[o,e0,Q4] shkeal[sh,e1,Q4] dydas[d,e0,Q4] sher[sh,e1,Q4] saiin[s,e0,Q4]
+  ring 3: daiin[d,e0,Q1] otey[o,e1,Q1] ofchey[o,e1,Q1] shes[sh,e1,Q1] okeeod[o,e2,Q1] lkeeol[l,e2,Q1] dkedar[d,e1,Q2] aros[a,e0,Q2] chedaiin[ch,e1,Q2] eeety[e,e3,Q3*] deeodal[d,e2,Q3] tchor[tall,e0,Q3] kedar[tall,e1,Q3] dal[d,e0,Q4] daiin[d,e0,Q4] aiin[a,e0,Q4] otal[o,e0,Q4] daro[d,e0,Q4]
+  ring 4: aiin[a,e0,Q1] ar[a,e0,Q2] dar[d,e0,Q3] teodar[tall,e1,Q3] otodal[o,e0,Q3*] sheky[sh,e1,Q4] oteeody[o,e2,Q4]
+  (* lies across a boundary of quarters)
+
+## part 2: candidate 3 as given (s 1, r 2, tall sign in front 3, q and sh 4)
+  s     -> Q1: fits 4 of 6   saly:Q1 soeos:Q1 soefchees:Q1 sos:Q1 sar:Q2 saiin:Q4
+  r     -> Q2: fits 1 of 1   rkedam:Q2
+  tall  -> Q3: fits 5 of 5   pchchy:Q3 karody:Q3 tchor:Q3 kedar:Q3 teodar:Q3
+  q     -> Q4: fits 1 of 1   qokar:Q4
+  sh    -> Q4: fits 3 of 4   shkeal:Q4 sher:Q4 shes:Q1 sheky:Q4
+  -> fits 14 of 17; the other 38 words have a first sign that says nothing: o 15 d 15 a 4 y 1 l 1 ch 1 e 1
+  words with a tall sign in front, where they stand: pchchy ring 1 148-156; karody ring 1 183-192; tchor ring 3 182-196; kedar ring 3 207-220; teodar ring 4 175-198
+
+## part 3: the texts of each ring dealt again among its places
+  the searcher's assignment kept: real wheel 14 of 17; usually 4 (from 0 to 10); 14 or more came 0 times of 300  [0:2 1:9 2:27 3:57 4:77 5:54 6:39 7:28 8:5 9:1 10:1]
+  the assignment looked for anew on every wheel: real wheel 14 of 17; usually 9 (from 7 to 13); 14 or more came 0 times of 300  [7:1 8:60 9:112 10:76 11:37 12:9 13:5]
+
+## part 4: candidate 3 on the column of f66r
+  rary    r -> Q2; rest ary   there: across dkedar yf (ring 3)   elsewhere: -
+  sals    s -> Q1; rest als   there: NO   elsewhere: Q3
+  qor     q -> Q4; rest or    there: NO   elsewhere: Q1 Q2 Q3
+  dary    first sign d: says nothing
+  ykeol   first sign y: says nothing
+  saly    s -> Q1; rest aly   there: in saly (ring 1)   elsewhere: Q2
+  salf    s -> Q1; rest alf   there: NO   elsewhere: -
+  fary    tall -> Q3; rest ary   there: NO   elsewhere: Q2
+  qotesy  q -> Q4; rest otesy there: NO   elsewhere: -
+  ykaly   first sign y: says nothing
+  doly    first sign d: says nothing
+  saiin   s -> Q1; rest aiin  there: in daiin (ring 3); aiin (ring 4, whole item)   elsewhere: Q2 Q3 Q4
+  qokal   q -> Q4; rest okal  there: okal (ring 1, whole item); okal (ring 1, whole item)   elsewhere: -
+  qolsa   q -> Q4; rest olsa  there: NO   elsewhere: Q2
+  raral   r -> Q2; rest aral  there: NO   elsewhere: -
+  -> the rest stands in the named quarter at 4 of 11 words whose first sign names one (15 words in all)
+
+## part 5: candidate 4, the number of e as the quarter (best of 24 assignments)
+  real wheel 18 of 55; usually 19 (from 16 to 26); 18 or more came 268 times of 300  [16:6 17:26 18:54 19:71 20:60 21:40 22:21 23:10 24:8 25:3 26:1]
+  number of e by quarter: e0: 4 8 10 10  e1: 6 4 2 3  e2: 3 0 2 1  e3: 1 0 1 0

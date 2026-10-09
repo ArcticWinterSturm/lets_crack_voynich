@@ -4498,3 +4498,12 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - opravy `scripts/f66r_signs_under_numbers.py` po oponentech: znak bez řádku do odstavce řádku před ním (uvnitř odstavců šest a víc 10krát z 2000, čtyři naproti 93krát); pootočený čtvrtý prstenec pro samotné `171`: šest a víc v 1 z 67 poloh, čtyři naproti v 1 z 67
 - noční workflow zastavil limit ve 3:29: poznámky má 9 hledačů z 10 a oba oponenti `171`; oponenti prvních dvou kol a hledač třetího nedoběhli; všechno je v `data/kolo_pomucka_2026-10-09/`
 - → čtvrtiny a střed opakují tatáž slova v jiných podobách; co ta podoba říká, se zatím neví
+
+### Znak, čára přes střed a čtení dál, ráno 9. 10. 2026 (pokus 13; relace voynich-f0)
+
+- hledač třetího kola (`data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/`): třináct postupů pod hypotézou „znak říká čtvrtinu“, žádný nesedí na dvou věcech naráz; tři stopy: čára od `y` (4. prstenec, pod 171 druhé čtvrtiny) přes střed končí na `v`, kterým končí 3. prstenec, a za ním stojí `daiin otey ofchey` (první řádek listu, znak `y`); půlka kola podle znaku sedí s `f`/`p` textu od třetího odstavce dál; slova sloupce dělají krok na stejné místo řady v jiné čtvrtině nebo na sousední místo řady, do sousední čtvrtiny vždy zpět
+- trojice sousedních slov prstence v pořadí nesou řádky 1, 25 (začátek 3. prstence) a 9 (`dar okeey shdy` = `daiir otey dshdy`, 1. prstenec, konec druhé čtvrtiny)
+- `scripts/f66r_across_the_centre.py`: pro 25 řádků, jejichž znak stojí sám na 4. prstenci, šest slov od dopadu čáry přes střed; vlastní znak sám nejlepší u 0 řádků, stejný jako nejlepší cizí u 13; řádek 1: tři slova, řádek 5 (taky `y`): `okeeod` čtyřikrát
+- naproti písmenům pod čísly stojí: `d` (169) → `vo` (3. prstenec), `f` (170) → `v` (1. prstenec) a `sh` (3.), `s` (171) → `sh` a `kedar`, `y` (171) → `v` (3. prstenec)
+- dvě noční workflow se po obnovení limitu samy rozběhly (oponenti); věta v „Právě se dělá“ vrácena
+- → krok přes střed dává místo textu u znaku `y`, jinde ne

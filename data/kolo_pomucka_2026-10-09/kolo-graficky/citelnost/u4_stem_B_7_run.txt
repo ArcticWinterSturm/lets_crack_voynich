@@ -1,0 +1,20 @@
+# form stem, hands B: 2414 lines, 22302 words
+
+## c3_konec_bez_y: 12408 units, 23 different
+  most written, in order: aiin l ar r m s o dar d n k e a t
+  the stream starts: r d aiin o s aiin l s aiin s s aiin m s aiin s aiin o dar o s s aiin a p ar aiin dar s k l s e aiin s l dar aiin s r
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.76 / 4.95   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.73 / 5.57   (3.09)
+    oldczech_bible_kladrubska_pentateuch           5.15 / 5.51   (3.39)
+    enhg_rationale_divinorum_officiorum            4.87 / 5.08   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.78 / 5.53   (2.93)
+    occitan_flamenca                               4.82 / 5.13   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.15 / 4.18   (3.70)
+    arabic_ibn_nafis_shamil                        4.70 / 4.79   (3.23)
+    greekvern_chronicle_of_morea                   4.75 / 6.05   (3.01)
+    reads, strict, latin_herbarium_egerton747: qfkvzkjzkzzkgzkzkvhvzzkcuykhzxjzpkzjhkzqqyqzhyhjhqqzkvkjzyhzqhhdqzkzzkzkzzpzkvkzzkmkqzkyhvqyjkqzczkjhkjjfjqvjjvhjjkkzkhqzzqkqjgqqvzyyyzzvzkvkjvqzvqhfj
+    reads, strict, hebrew_yehuda_halevi_kuzari: ימובתוהתותתואתותובשבתתודצלושתכהתנותהשותייליתשלשהשייתובוהתלשתיששחיתותתותותתנתובותתוםויתולשבילהויתדתוהשוההמהיבההבשההוותושיתתיויהאייבתלללתתבתובוהביתבישמה
+    reads, loose, hebrew_yehuda_halevi_kuzari: לשהבמהומהממהאמהמהבתבממהכחיהתמםומנהמותהמללילמתיתותללמהבהומיתמלתתדלמהממהמהממנמהבהממהגהלמהיתבליוהלמכמהותהוושולבוובתווההמהתלממלהלואללבמיייממבמהבהובלמבלתשו
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.08
+  (144 s)

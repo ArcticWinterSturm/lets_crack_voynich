@@ -1,0 +1,36 @@
+26 lines of f49v; the wheel leans q1: 2 to 1  q2: 1 to 2  q3: 3 to 1  q4: 0 to 3
+
+== the hypothesis: 11 lines whose sign names a quarter ==
+  f   q1  line 2 to 2  quarter 2 to 1  -     kshor shol cphokchol chcfhhy
+  o   q4  line 2 to 1  quarter 0 to 3  no    qokchy qokchod sho ckhy
+  y   q2  line 1 to 2  quarter 1 to 2  fits  okeodsho chotshol dam
+  s   q1  line 1 to 0  quarter 2 to 1  fits  qoteees cheo daiin dol
+  o   q4  line 0 to 2  quarter 0 to 3  fits  qoksho daiin shckhy dar
+  y   q2  line 2 to 0  quarter 1 to 2  no    ochokeey ckhey daiin dain chokag
+  o   q4  line 2 to 2  quarter 0 to 3  -     shocho oaiin sheo choty
+  y   q2  line 5 to 1  quarter 1 to 2  no    chokeo sho cheor cheokchet chor daiin dy daiin qokg
+  d   q1  line 6 to 0  quarter 2 to 1  fits  chokaiin cho dls chariin daiin chain dy chetcho dy
+  y   q2  line 5 to 0  quarter 1 to 2  no    oaiin cheky 243 cho rchseesy kchor sol chctho s
+  y   q2  line 2 to 0  quarter 1 to 2  no    ykchokeo r cheey daiin
+  fits at 4 of 9 lines that lean; quarters dealt again usually 3 (as many or more in 961 of 2000)
+
+== with r third and k fourth: 14 lines whose sign names a quarter ==
+  f   q1  line 2 to 2  quarter 2 to 1  -     kshor shol cphokchol chcfhhy
+  o   q4  line 2 to 1  quarter 0 to 3  no    qokchy qokchod sho ckhy
+  r   q3  line 3 to 0  quarter 3 to 1  fits  chotchy chcthy cthey koddy
+  y   q2  line 1 to 2  quarter 1 to 2  fits  okeodsho chotshol dam
+  k   q4  line 3 to 0  quarter 0 to 3  no    chotchy chodaiin dan
+  s   q1  line 1 to 0  quarter 2 to 1  fits  qoteees cheo daiin dol
+  o   q4  line 0 to 2  quarter 0 to 3  fits  qoksho daiin shckhy dar
+  y   q2  line 2 to 0  quarter 1 to 2  no    ochokeey ckhey daiin dain chokag
+  o   q4  line 2 to 2  quarter 0 to 3  -     shocho oaiin sheo choty
+  y   q2  line 5 to 1  quarter 1 to 2  no    chokeo sho cheor cheokchet chor daiin dy daiin qokg
+  d   q1  line 6 to 0  quarter 2 to 1  fits  chokaiin cho dls chariin daiin chain dy chetcho dy
+  y   q2  line 5 to 0  quarter 1 to 2  no    oaiin cheky 243 cho rchseesy kchor sol chctho s
+  k   q4  line 7 to 0  quarter 0 to 3  no    chol chor ches chkalchy chokeeoky chokoran
+  y   q2  line 2 to 0  quarter 1 to 2  no    ykchokeo r cheey daiin
+  fits at 5 of 12 lines that lean; quarters dealt again usually 4 (as many or more in 903 of 2000)
+
+== the lines that write f or p ==
+  f     kshor shol cphokchol chcfhhy
+  140   fchochor shol tchol opcheodal dchsy chotchy

@@ -1,0 +1,221 @@
+quarter 1: saly soeos okees soefchees sos okey defo daiin otey ofchey shes okeeod lkeeol aiin
+quarter 2: rkedam ofol sar ddal yty daiir otey dshdy dkedar aros chedaiin
+quarter 3: dkals oty pchchy opaiin dal karody okeey daram eeety deeodal tchor kedar dar teodar otodal
+quarter 4: qokar okal okal shkeal dydas sher saiin dal daiin aiin otal daro sheky oteeody
+
+== same ==
+  line  1 y   q2   0  0  0  0        
+  line  2 o   q4   0  0  0  1  fits  okal~okal
+  line  3 s   q1   0  0  0  0        
+  line  4 sh  q3   0  0  1  0  fits  dar~dar
+  line  5 y   q2   0  0  0  2        
+  line  6 d   q1   0  0  0  0        
+  line  7 o   q4   0  0  0  0        
+  line  8 f   q1   0  0  0  0        
+  line 12 d   q1   1  0  0  1  fits  daiin~daiin
+  line 13 sh  q3   1  1  0  1        
+  line 14 y   q2   0  0  1  0        
+  line 15 f   q1   0  0  0  0        
+  line 16 f   q1   0  0  0  0        
+  line 17 y   q2   0  0  0  0        
+  line 18 d   q1   0  0  0  0        
+  line 19 s   q1   2  0  1  3        daiin~daiin
+  line 20 f   q1   1  0  0  0  fits  okees~okees
+  line 24 o   q4   0  0  0  0        
+  line 26 l   q4   1  1  0  0        
+  line 29 o   q4   1  0  0  1  fits  aiin~aiin
+  line 32 d   q1   0  0  0  0        
+  own quarter: fits at 5 of 21; quarters dealt again usually 4 (as many or more in 888 of 2000); dealt inside paragraphs usually 4 (781 of 2000)
+  the next quarter: fits at 4 of 21; quarters dealt again usually 3 (as many or more in 744 of 2000); dealt inside paragraphs usually 4 (1469 of 2000)
+  the quarter opposite: fits at 3 of 21; quarters dealt again usually 3 (as many or more in 1253 of 2000); dealt inside paragraphs usually 3 (1170 of 2000)
+  the quarter before: fits at 3 of 21; quarters dealt again usually 4 (as many or more in 1837 of 2000); dealt inside paragraphs usually 4 (1808 of 2000)
+
+== merged ==
+  line  1 y   q2   3  1  1  1        oteedy~otey
+  line  2 o   q4   2  2  2  1        okal~okal okal~otal
+  line  3 s   q1   0  0  0  0        
+  line  4 sh  q3   0  0  1  0  fits  dar~dar
+  line  5 y   q2   1  1  1  2        okedy~otey
+  line  6 d   q1   0  0  0  1        
+  line  7 o   q4   0  0  0  0        
+  line  8 f   q1   0  0  0  0        
+  line 12 d   q1   2  1  1  2  fits  daiin~daiin okedy~okey okedy~otey
+  line 13 sh  q3   1  1  0  2        
+  line 14 y   q2   0  0  1  1        
+  line 15 f   q1   0  0  0  0        
+  line 16 f   q1   0  0  0  0        
+  line 17 y   q2   0  0  0  0        
+  line 18 d   q1   0  1  0  1        
+  line 19 s   q1   2  0  1  3        daiin~daiin
+  line 20 f   q1   1  0  1  1  fits  okees~okees
+  line 24 o   q4   0  0  0  1  fits  cheky~sheky
+  line 26 l   q4   1  1  1  1  fits  oteody~oteeody
+  line 29 o   q4   1  0  0  1  fits  aiin~aiin
+  line 32 d   q1   0  0  0  1        
+  own quarter: fits at 6 of 21; quarters dealt again usually 7 (as many or more in 1594 of 2000); dealt inside paragraphs usually 7 (1719 of 2000)
+  the next quarter: fits at 6 of 21; quarters dealt again usually 5 (as many or more in 699 of 2000); dealt inside paragraphs usually 6 (1098 of 2000)
+  the quarter opposite: fits at 5 of 21; quarters dealt again usually 6 (as many or more in 1667 of 2000); dealt inside paragraphs usually 5 (1332 of 2000)
+  the quarter before: fits at 9 of 21; quarters dealt again usually 8 (as many or more in 911 of 2000); dealt inside paragraphs usually 8 (990 of 2000)
+
+== close ==
+  line  1 y   q2   3  2  1  1        pdaiin~daiir oteedy~otey
+  line  2 o   q4   3  4  3  4  fits  sair~saiin shekey~sheky okal~okal okal~otal qokal~qokar qokal~okal qokal~otal
+  line  3 s   q1   1  0  0  3        qokees~okees
+  line  4 sh  q3   1  4  2  2        qotedy~okeey dar~dar
+  line  5 y   q2   1  1  2  6        okedy~otey
+  line  6 d   q1   2  2  1  2  fits  okeody~okeeod qokeey~okey qokeey~otey
+  line  7 o   q4   0  1  1  0        
+  line  8 f   q1   1  1  3  1        tocpheey~okey tocpheey~otey
+  line 12 d   q1   3  2  3  5        daly~saly daiin~daiin daiin~aiin okedy~okees okedy~okey okedy~otey
+  line 13 sh  q3   2  2  2  4        cheeky~eeety daiir~dar
+  line 14 y   q2   0  2  1  3        dar~daiir odair~daiir
+  line 15 f   q1   0  0  0  1        
+  line 16 f   q1   1  0  2  4        daly~saly
+  line 17 y   q2   0  0  1  0        
+  line 18 d   q1   2  2  2  4        okeody~okeeod dair~daiin
+  line 19 s   q1   2  3  1  3        daiin~daiin daiin~aiin
+  line 20 f   q1   2  2  5  2        oky~okey oky~otey okees~okees okees~okey okees~otey
+  line 24 o   q4   1  0  1  2  fits  shey~sheky cheky~sheky
+  line 26 l   q4   2  1  1  3  fits  sheor~sher oteody~oteeody shecthy~sheky
+  line 29 o   q4   1  0  0  2  fits  aiin~saiin aiin~daiin aiin~aiin cheedy~sheky
+  line 32 d   q1   1  1  2  1        lkeedy~okey lkeedy~otey
+  own quarter: fits at 5 of 21; quarters dealt again usually 6 (as many or more in 1557 of 2000); dealt inside paragraphs usually 5 (1579 of 2000)
+  the next quarter: fits at 4 of 21; quarters dealt again usually 5 (as many or more in 1690 of 2000); dealt inside paragraphs usually 5 (1673 of 2000)
+  the quarter opposite: fits at 7 of 21; quarters dealt again usually 6 (as many or more in 973 of 2000); dealt inside paragraphs usually 7 (1112 of 2000)
+  the quarter before: fits at 10 of 21; quarters dealt again usually 9 (as many or more in 678 of 2000); dealt inside paragraphs usually 9 (698 of 2000)
+
+== like ==
+  line  1 y   q2   4  3  4  3        pdaiin~daiir pdaiin~chedaiin oteedy~otey opchedy~otey
+  line  2 o   q4   4  6  6  9  fits  sair~saiin shekey~sheky qokeedar~qokar okal~qokar okal~okal okal~shkeal okal~otal okedy~oteeody qokeedy~qokar qokal~qokar qokal~okal qokal~otal qokshd~qokar
+  line  3 s   q1   6  3  3  5  fits  ykshedy~okey ykshedy~otey ykshedy~ofchey qokees~okees qokees~okey qokees~otey cheeo~shes okchody~okeeod chekeey~okey chekeey~otey chedy~ofchey chedy~shes
+  line  4 sh  q3   2  5  3  4        qotedy~oty qotedy~okeey qotedal~otodal dar~dal dar~daram dar~kedar dar~dar
+  line  5 y   q2   5  1  3  8        okedy~otey
+  line  6 d   q1   4  4  4  5        ykeeody~okeeod choekeey~okey choekeey~otey okeody~okey okeody~otey okeody~okeeod qokeey~okees qokeey~okey qokeey~otey
+  line  7 o   q4   2  1  1  1        okaiin~okal okaiin~saiin okaiin~daiin okaiin~aiin okaiin~otal
+  line  8 f   q1   4  3  6  4        tocpheey~okey tocpheey~otey tocpheey~ofchey qokeody~okeeod qokshy~okey qokshy~otey okyd~okeeod
+  line 12 d   q1   5  3  5  7        qokchey~okey qokchey~otey qokchey~ofchey daly~saly daiin~daiin daiin~aiin chedy~ofchey chedy~shes okedy~okees okedy~okey okedy~otey okedy~ofchey okedy~okeeod
+  line 13 sh  q3   2  3  4  4  fits  cheeky~eeety daiir~dar chky~oty chky~eeety daiin~opaiin
+  line 14 y   q2   2  2  4  6        dar~sar dar~daiir odair~daiir
+  line 15 f   q1   2  0  2  3        sheol~lkeeol shed~shes
+  line 16 f   q1   3  0  4  5        shedy~ofchey shedy~shes daly~saly
+  line 17 y   q2   0  0  1  2        
+  line 18 d   q1   4  3  3  5        okeody~okey okeody~otey okeody~okeeod shedy~ofchey shedy~shes dair~daiin
+  line 19 s   q1   2  4  5  5        daiin~daiin daiin~aiin
+  line 20 f   q1   3  2  6  3        tosheo~ofchey tosheo~okeeod oky~okey oky~otey okees~okees okees~okey okees~otey okees~okeeod
+  line 24 o   q4   4  0  2  3        qoteeod~oteeody shey~sher shey~sheky cheky~sheky
+  line 26 l   q4   5  3  3  5  fits  tcheo~sher sheor~sher oteody~oteeody otey~oteeody shecthy~sheky
+  line 29 o   q4   6  1  4  6  fits  aiin~saiin aiin~daiin aiin~aiin sheeol~shkeal cheedy~sher cheedy~sheky shekol~sheky dalol~dal dalol~daro lodaiin~daiin
+  line 32 d   q1   2  1  2  2  fits  lchey~ofchey lkeedy~okey lkeedy~otey lkeedy~lkeeol
+  own quarter: fits at 6 of 21; quarters dealt again usually 7 (as many or more in 1719 of 2000); dealt inside paragraphs usually 6 (1273 of 2000)
+  the next quarter: fits at 6 of 21; quarters dealt again usually 5 (as many or more in 572 of 2000); dealt inside paragraphs usually 5 (972 of 2000)
+  the quarter opposite: fits at 7 of 21; quarters dealt again usually 6 (as many or more in 975 of 2000); dealt inside paragraphs usually 7 (1444 of 2000)
+  the quarter before: fits at 9 of 21; quarters dealt again usually 10 (as many or more in 1431 of 2000); dealt inside paragraphs usually 9 (1260 of 2000)
+
+== start ==
+  line  1 y   q2   2  1  1  1        oteedy~otey
+  line  2 o   q4   2  0  2  6  fits  shekey~sheky qokeedar~qokar okal~okal qokeedy~qokar qokal~qokar qokshd~qokar
+  line  3 s   q1   0  1  0  1        
+  line  4 sh  q3   0  1  1  1  fits  dar~daram dar~dar
+  line  5 y   q2   1  0  1  6        
+  line  6 d   q1   1  0  1  1  fits  okeody~okees okeody~okey okeody~okeeod
+  line  7 o   q4   0  0  0  1  fits  okaiin~okal
+  line  8 f   q1   0  0  0  2        
+  line 12 d   q1   2  2  3  5        daiin~daiin okedy~okees okedy~okey okedy~okeeod
+  line 13 sh  q3   2  2  0  2        
+  line 14 y   q2   0  1  1  2        chedy~chedaiin
+  line 15 f   q1   0  0  1  1        
+  line 16 f   q1   0  0  1  2        
+  line 17 y   q2   0  0  1  2        
+  line 18 d   q1   1  0  1  1  fits  okeody~okees okeody~okey okeody~okeeod
+  line 19 s   q1   2  2  1  3        daiin~daiin
+  line 20 f   q1   1  0  2  3        okees~okees okees~okey okees~okeeod
+  line 24 o   q4   0  0  0  0        
+  line 26 l   q4   2  2  0  2  fits  oteody~oteeody otey~oteeody
+  line 29 o   q4   1  0  1  3  fits  aiin~aiin shekol~sheky dalol~dal
+  line 32 d   q1   1  0  0  1  fits  lkeedy~lkeeol
+  own quarter: fits at 8 of 21; quarters dealt again usually 9 (as many or more in 1561 of 2000); dealt inside paragraphs usually 8 (1006 of 2000)
+  the next quarter: fits at 4 of 21; quarters dealt again usually 6 (as many or more in 1927 of 2000); dealt inside paragraphs usually 7 (1978 of 2000)
+  the quarter opposite: fits at 8 of 21; quarters dealt again usually 7 (as many or more in 724 of 2000); dealt inside paragraphs usually 8 (1085 of 2000)
+  the quarter before: fits at 13 of 21; quarters dealt again usually 11 (as many or more in 451 of 2000); dealt inside paragraphs usually 11 (294 of 2000)
+
+== end ==
+  line  1 y   q2   1  1  2  1        pdaiin~chedaiin
+  line  2 o   q4   1  1  1  2  fits  okal~okal qokal~okal
+  line  3 s   q1   1  0  2  1        qokees~okees qokees~soefchees
+  line  4 sh  q3   0  3  2  1        qotedal~dal qotedal~deeodal qotedal~otodal dar~kedar dar~dar dar~teodar
+  line  5 y   q2   0  0  4  6        
+  line  6 d   q1   1  1  6  4        rotaiin~daiin rotaiin~aiin
+  line  7 o   q4   3  2  2  2        okaiin~saiin okaiin~daiin okaiin~aiin sheodaiin~saiin sheodaiin~daiin sheodaiin~aiin
+  line  8 f   q1   1  1  4  4        qopaiin~daiin qopaiin~aiin
+  line 12 d   q1   3  2  1  3  fits  qokchey~ofchey daly~saly daiin~daiin daiin~aiin
+  line 13 sh  q3   1  2  1  2        daiin~opaiin
+  line 14 y   q2   1  2  3  1        sholfordaiin~chedaiin dar~dkedar
+  line 15 f   q1   1  0  1  3        sheol~lkeeol
+  line 16 f   q1   2  1  2  2  fits  daly~saly cheoraly~saly
+  line 17 y   q2   1  0  1  1        
+  line 18 d   q1   0  1  3  3        
+  line 19 s   q1   3  3  4  4        daiin~daiin daiin~aiin dairaly~saly
+  line 20 f   q1   1  0  0  1  fits  okees~okees okees~soefchees
+  line 24 o   q4   3  0  0  1        cheky~sheky
+  line 26 l   q4   2  1  1  1        oteody~oteeody
+  line 29 o   q4   3  2  2  2        aiin~saiin aiin~daiin aiin~aiin lodaiin~saiin lodaiin~daiin lodaiin~aiin
+  line 32 d   q1   2  0  1  0  fits  lchey~ofchey shekaly~saly
+  own quarter: fits at 5 of 21; quarters dealt again usually 8 (as many or more in 1956 of 2000); dealt inside paragraphs usually 6 (1485 of 2000)
+  the next quarter: fits at 8 of 21; quarters dealt again usually 6 (as many or more in 372 of 2000); dealt inside paragraphs usually 8 (1190 of 2000)
+  the quarter opposite: fits at 8 of 21; quarters dealt again usually 8 (as many or more in 1089 of 2000); dealt inside paragraphs usually 8 (1107 of 2000)
+  the quarter before: fits at 10 of 21; quarters dealt again usually 9 (as many or more in 944 of 2000); dealt inside paragraphs usually 10 (1096 of 2000)
+
+== core ==
+  line  1 y   q2   0  0  0  0        
+  line  2 o   q4   0  0  0  1  fits  shekey~sheky
+  line  3 s   q1   1  0  0  0  fits  qokees~okees
+  line  4 sh  q3   0  0  0  0        
+  line  5 y   q2   0  0  0  1        
+  line  6 d   q1   0  0  0  0        
+  line  7 o   q4   0  0  0  1  fits  dsheol~sher
+  line  8 f   q1   0  0  0  0        
+  line 12 d   q1   1  0  0  0  fits  daly~saly
+  line 13 sh  q3   0  1  0  0        
+  line 14 y   q2   0  0  0  0        
+  line 15 f   q1   0  0  0  1        
+  line 16 f   q1   1  0  0  0  fits  daly~saly
+  line 17 y   q2   0  0  0  0        
+  line 18 d   q1   0  0  0  0        
+  line 19 s   q1   0  0  0  0        
+  line 20 f   q1   1  0  1  0  fits  okees~okees
+  line 24 o   q4   0  0  0  0        
+  line 26 l   q4   0  0  0  1  fits  sheor~sher
+  line 29 o   q4   1  0  0  1  fits  shekol~sheky
+  line 32 d   q1   0  0  0  0        
+  own quarter: fits at 8 of 21; quarters dealt again usually 4 (as many or more in 22 of 2000); dealt inside paragraphs usually 5 (23 of 2000)
+  the next quarter: fits at 1 of 21; quarters dealt again usually 2 (as many or more in 1889 of 2000); dealt inside paragraphs usually 2 (1932 of 2000)
+  the quarter opposite: fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1491 of 2000); dealt inside paragraphs usually 3 (1820 of 2000)
+  the quarter before: fits at 2 of 21; quarters dealt again usually 4 (as many or more in 1931 of 2000); dealt inside paragraphs usually 3 (1737 of 2000)
+
+== inside ==
+  line  1 y   q2   1  2  1  3        pdaiin~chedaiin okedals~rkedam okedals~dkedar
+  line  2 o   q4   2  1  2  2  fits  okal~okal qokal~qokar qokal~okal
+  line  3 s   q1   1  0  2  0        qokees~okees qokees~okeeod
+  line  4 sh  q3   1  3  2  2        qotedal~dal dar~daram dar~kedar dar~dar dar~teodar
+  line  5 y   q2   2  0  3  6        
+  line  6 d   q1   3  0  3  4        ykeeody~okeeod ykeeody~lkeeol qokeey~okees qokeey~okeeod rotaiin~aiin
+  line  7 o   q4   2  1  1  2  fits  okaiin~aiin sheodaiin~daiin sheodaiin~aiin
+  line  8 f   q1   1  0  1  2        qopaiin~aiin
+  line 12 d   q1   1  1  2  4        daiin~daiin daiin~aiin
+  line 13 sh  q3   1  2  0  1        
+  line 14 y   q2   1  2  2  3        sholfordaiin~chedaiin dar~dkedar
+  line 15 f   q1   0  0  2  1        
+  line 16 f   q1   0  0  2  3        
+  line 17 y   q2   1  0  1  2        
+  line 18 d   q1   0  1  1  3        
+  line 19 s   q1   2  3  1  4        daiin~daiin daiin~aiin
+  line 20 f   q1   1  0  2  1        okees~okees okees~okeeod
+  line 24 o   q4   2  0  2  2  fits  ysheeod~oteeody qoteeod~oteeody
+  line 26 l   q4   2  1  1  1        oteody~oteeody
+  line 29 o   q4   3  2  2  3  fits  aiin~saiin aiin~daiin aiin~aiin dalol~dal lodaiin~daiin lodaiin~aiin
+  line 32 d   q1   1  0  0  0  fits  lkeedy~lkeeol
+  own quarter: fits at 5 of 21; quarters dealt again usually 7 (as many or more in 1877 of 2000); dealt inside paragraphs usually 5 (1328 of 2000)
+  the next quarter: fits at 5 of 21; quarters dealt again usually 5 (as many or more in 1059 of 2000); dealt inside paragraphs usually 7 (1882 of 2000)
+  the quarter opposite: fits at 7 of 21; quarters dealt again usually 6 (as many or more in 756 of 2000); dealt inside paragraphs usually 6 (672 of 2000)
+  the quarter before: fits at 10 of 21; quarters dealt again usually 9 (as many or more in 872 of 2000); dealt inside paragraphs usually 9 (807 of 2000)
+

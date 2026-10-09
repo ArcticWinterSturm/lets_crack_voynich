@@ -1,0 +1,33 @@
+# check: Latin with its vowels as one sign, 21000 letters, 20 signs; itself 2.41 bits
+  strict solver: 2.41 bits, 100% of letters right
+  reads: ctVVnVssVmVnVsvVlfVlVVrVmVVVspVtVVdVtVmVrVprVfVcVtcVntrVdVlVrVmstVmVchVVxfrVgVdVtVtVvVlvVntVsVtVtVsVmVlVtVrdVtVstVtVmsVn
+  the longest run of vowels in those 21000 letters: 5
+
+# the book, form stem, hands 2 and 3: bits a unit, as written / in a shuffled order (the language itself)
+
+## c_konec: 22302 units, 25 different
+  latin_herbarium_egerton747                 4.54 / 4.53   (2.41)
+    reads: jgjcjkzbjkjkkkkfzjkjkkqjjfzfkfkkkkzhfkzkkkfjzkkkjkkbkpbffzdmjkvzkkpflqkkkjkkjfkkjkjnzfkqpjzjfgkkkjkgkkkvjkkgfkpvpqkkpkkk
+  italianmed_aldobrandino_libro_cura_malat   4.47 / 4.45   (2.32)
+  oldczech_bible_kladrubska_pentateuch       5.47 / 5.32   (2.77)
+  enhg_rationale_divinorum_officiorum        4.87 / 4.86   (2.71)
+  castilian_barrientos_suenos_adivinanza     4.54 / 4.54   (2.35)
+  occitan_flamenca                           4.69 / 4.66   (2.52)
+
+## c2_koncovka: 22302 units, 30 different
+  latin_herbarium_egerton747                 6.07 / 6.10   (2.41)
+    reads: qdqrpjgVphpjjqjmkqjqxjvqbmkmjmjjjjklmhkjxxmqkjxjpjjVjzVmmk??qjzkjxzm?cjxjqhjqmqqqxq?kmhvzq?qmdjjhqhdjjjzqjjdmjzzzfhjzjjh
+  italianmed_aldobrandino_libro_cura_malat   5.25 / 5.21   (2.32)
+  oldczech_bible_kladrubska_pentateuch       6.83 / 6.91   (2.77)
+  enhg_rationale_divinorum_officiorum        5.12 / 5.11   (2.71)
+  castilian_barrientos_suenos_adivinanza     5.68 / 5.71   (2.35)
+  occitan_flamenca                           5.73 / 5.75   (2.52)
+
+## c3_konec_bez_y: 12408 units, 23 different
+  latin_herbarium_egerton747                 4.50 / 4.48   (2.41)
+    reads: qfkgbkjbkbbkvbkbkghgbbkdmzkhbxjbckbjhkbqqzqbhzhjhqqbkgkjbzhbqhhlqbkbbkbkbbcbkgkbbknkqbkzhgqzjkqbdbkjhkjjfjqgjjghjjkkbkhq
+  italianmed_aldobrandino_libro_cura_malat   4.45 / 4.44   (2.32)
+  oldczech_bible_kladrubska_pentateuch       4.77 / 4.75   (2.77)
+  enhg_rationale_divinorum_officiorum        4.76 / 4.74   (2.71)
+  castilian_barrientos_suenos_adivinanza     4.50 / 4.51   (2.35)
+  occitan_flamenca                           4.60 / 4.59   (2.52)

@@ -1,0 +1,29 @@
+## the words of rings 1, 3 and 4: 54 words, 44 with two and more signs of the row
+  the row as drawn:     one pass 17 of 44, two passes 24, three and more 3
+  the row backwards:    one pass 4 of 44, two passes 25, three and more 15
+  300 orders at random: one pass from 1 to 24 of 44, the middle one 10; as many as the row or more in 31 of 300
+  two passes at most: the row 41 of 44, backwards 29, at random from 24 to 44, the middle one 36; as many as the row or more in 28 of 300
+  words that need more than one pass along the row: soeos defo rkedam ofol ddal yty dshdy dkals dal karody okal shkeal dydas okeeod lkeeol dkedar aros deeodal tchor kedar otal daro teodar otodal oteeody
+  of the words of two passes that have e, the step back falls where the e stand (the last sign of the row before the e, the first after them) in 9 of 10: soeos rkedam shkeal okeeod lkeeol dkedar kedar teodar oteeody
+    not there: defo
+
+## the column of f66r: 15 words, 13 with two and more signs of the row
+  the row as drawn:     one pass 8 of 13, two passes 3, three and more 2
+  the row backwards:    one pass 1 of 13, two passes 9, three and more 3
+  300 orders at random: one pass from 0 to 10 of 13, the middle one 4; as many as the row or more in 15 of 300
+  two passes at most: the row 11 of 13, backwards 10, at random from 8 to 13, the middle one 11; as many as the row or more in 204 of 300
+  words that need more than one pass along the row: ykeol ykaly doly qokal raral
+  of the words of two passes that have e, the step back falls where the e stand (the last sign of the row before the e, the first after them) in 0 of 0: 
+    not there: 
+
+## the lines of f66r: 294 words, 260 with two and more signs of the row
+  the row as drawn:     one pass 129 of 260, two passes 114, three and more 17
+  the row backwards:    one pass 14 of 260, two passes 138, three and more 108
+  300 orders at random: one pass from 9 to 156 of 260, the middle one 61; as many as the row or more in 20 of 300
+  two passes at most: the row 243 of 260, backwards 152, at random from 134 to 249, the middle one 200; as many as the row or more in 16 of 300
+  words that need more than one pass along the row: pdaiin oteedy opchedy shddy ypches cholpchd okedals qokeedar okal okedy qokeedy qokal qokshd ykshedy cthdy okcho qotedy qotedal chcpheor ykady kol qokeeody qokeody kodary ykeeody okeody chekeody dyky chctho rotaiin dsheol tocpheey dol kchody dairykodas okyd dsholdaiir dalky ykol dalalshedy dard sheodal qokchedy kardy daly dal pchof sholfordaiin otalor fchedyr ofaram dalcheeeky dairody ykesho lor dor kcheody fchdar sh
+  of the words of two passes that have e, the step back falls where the e stand (the last sign of the row before the e, the first after them) in 48 of 58: oteedy opchedy qokeedar okedy qokeedy qotedy chcpheor qokeeody qokeody okeody dsheol qokchedy kcheody shckheody psheody kcheeky keody kedy chcthedy kechody ysheeod qoteeod chckhedy dcheol otchedy oteochey lsheody tcheo oteody qocthedy qokedy olkeol pchedy qotchedy cphedy qoteoly lkeol lkeedy
+    not there: ypches chekeody tocpheey sheodal dalcheeeky todeeey tolchedy shekol okalchedy shekaly
+
+## where the step back falls in the words of the wheel that need two passes (the sign before | the sign after)
+  k|l 4, k|d 3, r|o 3, t|o 3, f|o 2, d|l 2, k|o 2, y|t 1, y|d 1, t|l 1

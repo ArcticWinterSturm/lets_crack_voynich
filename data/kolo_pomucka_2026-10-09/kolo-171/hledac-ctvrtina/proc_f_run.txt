@@ -1,0 +1,141 @@
+== the sign under its numbered sign, and where a line from it through the centre ends ==
+  s   ring 4 q1 at 24   across: 204   there: ring 1 okeey, ring 3 sh, ring 3 kedar, ring 4 otodal
+  y   ring 4 q2 at 113   across: 293   there: ring 1 sher, ring 3 v
+  sh  ring 3 q3 at 201   across: 21   there: ring 1 sos, ring 1 okey, ring 3 okeeod, ring 3 l, ring 4 f, ring 4 s
+  o   ring 1 q4 at 282   across: 102   there: ring 1 y, ring 1 daiir, ring 3 chedaiin, ring 4 o, ring 4 r
+  l   ring 4 q4 at 286   across: 106   there: ring 1 daiir, ring 3 chedaiin, ring 4 r
+  d   ring 4 q1 at 355   across: 175   there: ring 1 opaiin, ring 1 dal, ring 3 vo, ring 4 dar, ring 4 teodar
+  f   ring 4 q1 at 17   across: 197   there: ring 1 v, ring 1 r, ring 3 tchor, ring 3 sh, ring 4 teodar
+
+== read on across the centre: the first 3 words of the line against the first 3 of a ring ==
+  line  1 y   own 3  the other signs 2 2 1 0 0 0   ring 3 clockwise: daiin otey ofchey   (pdaiin=daiin oteedy=otey opchedy=ofchey)
+  line  2 o   own 1  the other signs 1 1 1 0 0 0   ring 1 clockwise: daiir otey dshdy   (sair=daiir)
+  line  3 s   own 0  the other signs 0 0 0 0 0 0   
+  line  4 sh  own 0  the other signs 2 2 1 0 0 0   
+  line  5 y   own 1  the other signs 1 1 1 1 1 0   ring 4 against the clock: oteeody sheky otodal   (qokeeody=oteeody)
+  line  6 d   own 1  the other signs 1 1 0 0 0 0   ring 4 against the clock: dar aiin oteeody   (okeody=oteeody)
+  line  7 o   own 0  the other signs 1 0 0 0 0 0   
+  line  8 f   own 1  the other signs 1 1 0 0 0 0   ring 1 clockwise: okeey daram qokar   (tocpheey=okeey)
+  line 12 d   own 1  the other signs 1 1 1 1 1 0   ring 4 clockwise: teodar otodal sheky   (cheky=sheky)
+  line 13 sh  own 0  the other signs 1 1 1 1 1 1   
+  line 14 y   own 0  the other signs 1 1 0 0 0 0   
+  line 15 f   own 0  the other signs 0 0 0 0 0 0   
+  line 16 f   own 1  the other signs 1 1 0 0 0 0   ring 1 clockwise: okeey daram qokar   (okar=qokar)
+  line 17 y   own 0  the other signs 1 1 1 0 0 0   
+  line 18 d   own 0  the other signs 0 0 0 0 0 0   
+  line 19 s   own 1  the other signs 1 1 1 0 0 0   ring 3 clockwise: kedar dal daiin   (daiin=daiin)
+  line 20 f   own 0  the other signs 1 0 0 0 0 0   
+  line 24 o   own 0  the other signs 0 0 0 0 0 0   
+  line 26 l   own 0  the other signs 1 1 0 0 0 0   
+  line 29 o   own 0  the other signs 1 1 0 0 0 0   
+  line 32 d   own 1  the other signs 1 1 1 1 1 1   ring 4 clockwise: teodar otodal sheky   (chety=sheky)
+  fits at 1 of 21; signs dealt again usually 1 (as many or more in 1133 of 2000)
+
+== read on from the sign itself: the first 3 words of the line against the first 3 of a ring ==
+  line  1 y   own 1  the other signs 1 1 1 1 1 0   ring 1 against the clock: daiir yty ddal   (pdaiin=daiir)
+  line  2 o   own 1  the other signs 1 1 1 0 0 0   ring 4 against the clock: oteeody sheky otodal   (shekey=sheky)
+  line  3 s   own 0  the other signs 0 0 0 0 0 0   
+  line  4 sh  own 0  the other signs 1 0 0 0 0 0   
+  line  5 y   own 1  the other signs 1 1 1 1 1 1   ring 4 against the clock: aiin oteeody sheky   (qokeody=oteeody)
+  line  6 d   own 0  the other signs 1 1 1 0 0 0   
+  line  7 o   own 0  the other signs 0 0 0 0 0 0   
+  line  8 f   own 0  the other signs 1 1 1 0 0 0   
+  line 12 d   own 1  the other signs 1 1 1 1 0 0   ring 4 against the clock: aiin oteeody sheky   (cheky=sheky)
+  line 13 sh  own 1  the other signs 1 1 1 0 0 0   ring 3 clockwise: kedar dal daiin   (daiir=daiin)
+  line 14 y   own 0  the other signs 1 0 0 0 0 0   
+  line 15 f   own 0  the other signs 0 0 0 0 0 0   
+  line 16 f   own 0  the other signs 1 1 1 0 0 0   
+  line 17 y   own 0  the other signs 1 0 0 0 0 0   
+  line 18 d   own 0  the other signs 0 0 0 0 0 0   
+  line 19 s   own 0  the other signs 1 1 1 0 0 0   
+  line 20 f   own 0  the other signs 1 1 1 0 0 0   
+  line 24 o   own 0  the other signs 0 0 0 0 0 0   
+  line 26 l   own 0  the other signs 1 0 0 0 0 0   
+  line 29 o   own 1  the other signs 1 0 0 0 0 0   ring 1 clockwise: sher saiin saly   (aiin=saiin)
+  line 32 d   own 1  the other signs 1 1 1 1 0 0   ring 4 against the clock: aiin oteeody sheky   (chety=sheky)
+  fits at 0 of 21; signs dealt again usually 0 (as many or more in 2000 of 2000)
+
+== the first word of the line and the words on the rays of its sign ==
+  line  1 y    pdaiin       daiir (ring 1, q2, ring 4 q2)
+  line  2 o    sair         saiin (ring 1, q4, ring 4 q4)
+  line  3 s    ykshedy      -
+  line  4 sh   shdy         -
+  line  5 y    qokeeody     -
+  line  6 d    ykeeody      oteeody (ring 4, q4, ring 1 q4)
+  line  7 o    dsheol       -
+  line  8 f    tocpheey     -
+  line  9 169  dsholdaiir   -
+  line 10 x    qocheky      -
+  line 11 air  shor         -
+  line 12 d    qokchey      -
+  line 13 sh   ol           -
+  line 14 y    pchof        -
+  line 15 f    dalcheeeky   -
+  line 16 f    dor          -
+  line 17 y    shor         -
+  line 18 d    psheody      -
+  line 19 s    sairol       -
+  line 20 f    tosheo       -
+  line 21 c    todeeey      okeey (ring 1, q3, row q3)
+  line 22 172  saiir        saiin (ring 1, q4, row q4)
+  line 23 x    sshedy       -
+  line 24 o    ysheeod      -
+  line 25 195  ydaiin       -
+  line 26 l    tcheo        -
+  line 27 r    daiin        daiir (ring 1, q2, ring 4 q2)
+  line 28 t    qokey        otey (ring 1, q2, ring 4 q2)
+  line 29 o    dor          -
+  line 30 x    sheol        -
+  line 31 p    daiin        aiin (ring 3, q4, row q4); aiin (ring 4, q1, row q1); daiin (ring 3, q4, row q4)
+  line 32 d    lchey        -
+  fits at 8 of 32; signs dealt again usually 7 (as many or more in 838 of 2000)
+
+== two words of a line side by side that are two items of the wheel on one ray, in different rings ==
+  line  1 y   q2   1  0  0  0  pdaiin oteedy = aiin (ring 4) okees (ring 1) q1
+  line  2 o   q4   0  0  0  0  
+  line  3 s   q1   0  0  0  0  
+  line  4 sh  q3   0  0  0  0  
+  line  5 y   q2   0  0  0  1  qokar sheky = qokar (ring 1) sheky (ring 4) q4
+  line  6 d   q1   0  0  0  0  
+  line  7 o   q4   0  0  0  0  
+  line  8 f   q1   0  0  0  0  
+  line 12 d   q1   1  0  0  2  qokaiir cheky = qokar (ring 1) sheky (ring 4) q4; cheky daly = sheky (ring 4) dal (ring 3) q4; daly daiin = saly (ring 1) daiin (ring 3) q1
+  line 13 sh  q3   0  0  0  2  cheeky daiir = sheky (ring 4) daiin (ring 3) q4; daiir chky = daiin (ring 3) sheky (ring 4) q4
+  line 14 y   q2   0  0  0  0  
+  line 15 f   q1   0  0  0  0  
+  line 16 f   q1   0  0  0  6  shedy okar = sheky (ring 4) qokar (ring 1) q4; shedy okar = sheky (ring 4) okal (ring 1) q4; okar shedy = qokar (ring 1) sheky (ring 4) q4; okar shedy = okal (ring 1) sheky (ring 4) q4
+  line 17 y   q2   0  0  0  0  
+  line 18 d   q1   0  0  0  1  shedy dair = sheky (ring 4) daiin (ring 3) q4
+  line 19 s   q1   1  0  0  1  daiin daiin = saiin (ring 1) daiin (ring 3) q4; daiin daiin = daiin (ring 3) saiin (ring 1) q1
+  line 20 f   q1   0  0  0  0  
+  line 24 o   q4   0  0  0  0  
+  line 26 l   q4   0  0  0  0  
+  line 29 o   q4   0  0  0  0  
+  line 32 d   q1   0  0  0  0  
+  in the quarter of the line: fits at 2 of 21; quarters dealt again usually 3 (as many or more in 1794 of 2000); dealt inside paragraphs usually 2 (1641 of 2000)
+
+== the dress of the quarter: f or p by its half, ch or sh by what its rings write ==
+  line  1 y   q2  writes p (half f)  ch to sh 7 to 1 (quarter 1 to 2)   
+  line  2 o   q4  writes - (half p)  ch to sh 0 to 2 (quarter 0 to 3)   ch/sh
+  line  3 s   q1  writes - (half f)  ch to sh 6 to 1 (quarter 2 to 1)   ch/sh
+  line  4 sh  q3  writes p (half p)  ch to sh 3 to 1 (quarter 3 to 1)   f/p ch/sh
+  line  5 y   q2  writes - (half f)  ch to sh 0 to 1 (quarter 1 to 2)   ch/sh
+  line  6 d   q1  writes - (half f)  ch to sh 3 to 0 (quarter 2 to 1)   ch/sh
+  line  7 o   q4  writes - (half p)  ch to sh 0 to 2 (quarter 0 to 3)   ch/sh
+  line  8 f   q1  writes p (half f)  ch to sh 1 to 1 (quarter 2 to 1)   
+  line 12 d   q1  writes - (half f)  ch to sh 3 to 1 (quarter 2 to 1)   ch/sh
+  line 13 sh  q3  writes - (half p)  ch to sh 2 to 0 (quarter 3 to 1)   ch/sh
+  line 14 y   q2  writes f (half f)  ch to sh 3 to 1 (quarter 1 to 2)   f/p 
+  line 15 f   q1  writes - (half f)  ch to sh 4 to 4 (quarter 2 to 1)   
+  line 16 f   q1  writes f (half f)  ch to sh 4 to 2 (quarter 2 to 1)   f/p ch/sh
+  line 17 y   q2  writes - (half f)  ch to sh 0 to 4 (quarter 1 to 2)   ch/sh
+  line 18 d   q1  writes f (half f)  ch to sh 0 to 4 (quarter 2 to 1)   f/p 
+  line 19 s   q1  writes - (half f)  ch to sh 1 to 1 (quarter 2 to 1)   
+  line 20 f   q1  writes - (half f)  ch to sh 1 to 1 (quarter 2 to 1)   
+  line 24 o   q4  writes - (half p)  ch to sh 4 to 2 (quarter 0 to 3)   
+  line 26 l   q4  writes p (half p)  ch to sh 2 to 3 (quarter 0 to 3)   f/p ch/sh
+  line 29 o   q4  writes - (half p)  ch to sh 2 to 3 (quarter 0 to 3)   ch/sh
+  line 32 d   q1  writes - (half f)  ch to sh 2 to 2 (quarter 2 to 1)   
+  f or p: fits at 5 of 21; quarters dealt again usually 3 (as many or more in 349 of 2000); dealt inside paragraphs usually 5 (1408 of 2000)
+  ch or sh: fits at 12 of 21; quarters dealt again usually 8 (as many or more in 96 of 2000); dealt inside paragraphs usually 9 (117 of 2000)
+  the two together (a line counts once for each): fits at 17 of 21; quarters dealt again usually 11 (as many or more in 31 of 2000); dealt inside paragraphs usually 14 (156 of 2000)

@@ -1,0 +1,57 @@
+21 lines with text and a sign that names one quarter; 11 lines left aside
+
+== quarter 1 ==
+  ring 1: v saly soeos vs ar okees o d soefchees l g sos okey defo f o
+  ring 3: daiin otey ofchey shes o d okeeod l o lkeeol
+  ring 4: v l r m aiin d 170 c f s y l
+  line  3 f66r.52  p1 sals    s   ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+  line  6 f66r.55  p1 qor     d   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  line  8 f66r.57  p2 dary    f   tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+  line 12 f66r.61  p2 ykeol   d   qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+  line 15 f66r.64  p3 salf    f   dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+  line 16 f66r.65  p3 salf    f   dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+  line 18 f66r.67  p4 qotesy  d   psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  line 19 f66r.68  p4 qotesy  s   sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+  line 20 f66r.69  p4 qotesy  f   tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  line 32 f66r.81  p5 raral   d   lchey lkeedy chety shekaly shckhar
+
+== quarter 2 ==
+  ring 1: rkedam sh ofol sar ddal yty s y daiir otey dshdy
+  ring 3: dkedar yf aros s y chedaiin k
+  ring 4: k x l r 171 ar o r? y t l
+  line  1 f66r.50  p1 rary    y   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  line  5 f66r.54  p1 qor     y   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  line 14 f66r.63  p3 saly    y   pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  line 17 f66r.66  p3 fary    y   shor shckheody dalshedy qokoralshes
+
+== quarter 3 ==
+  ring 1: dkals oty pchchy a r opaiin dal karody v r okeey daram
+  ring 3: eeety x deeodal vo tchor sh kedar
+  ring 4: s d y dar teodar otodal
+  line  4 f66r.53  p1 sals    sh  shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+  line 13 f66r.62  p2 saly    sh  ol cheeky daiir chky axor akarihy daiin
+
+== quarter 4 ==
+  ring 1: qokar okal okal d o l shkeal dydas o k sher saiin
+  ring 3: dal 172 daiin aiin otal daro v
+  ring 4: o sheky oteeody x s l
+  line  2 f66r.51  p1 rary    o   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  line  7 f66r.56  p1 qor     o   dsheol okaiin sheodaiin
+  line 24 f66r.73  p5 saiin   o   ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+  line 26 f66r.75  p5 saiin   l   tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+  line 29 f66r.78  p5 qolsa   o   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+
+== left aside ==
+  line  9 f66r.58  p2 dary    169 dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  line 10 f66r.59  p2 ykeol   x   qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+  line 11 f66r.60  p2 ykeol   air shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+  line  0          p4 fary    o   (no line)
+  line 21 f66r.70  p5 ykaly   c   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  line 22 f66r.71  p5 ykaly   172 saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  line 23 f66r.72  p5 doly    x   sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+  line  0          p5 doly    t   (no line)
+  line 25 f66r.74  p5 saiin   195 ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+  line 27 f66r.76  p5 qokal   r   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  line 28 f66r.77  p5 qokal   t   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  line 30 f66r.79  p5 qolsa   x   sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+  line 31 f66r.80  p5 qolsa   p   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar

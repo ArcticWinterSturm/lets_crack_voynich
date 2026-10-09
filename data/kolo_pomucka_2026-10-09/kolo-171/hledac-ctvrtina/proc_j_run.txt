@@ -1,0 +1,6 @@
+== lines that carry a run of 3 words of a ring in order ==
+  line  9 169  ring 1 q2 from 105: daiir otey dshdy       dar=daiir  okeey=otey  shdy=dshdy                the row over its start: 170   
+  line  1 y    ring 3 q1 from 306: daiin otey ofchey      pdaiin=daiin  oteedy=otey  opchedy=ofchey        the row over its start: o l 172   
+  line 25 195  ring 3 q1 from 306: daiin otey ofchey      ydaiin=daiin  otchedy=otey  tolchedy=ofchey      the row over its start: o l 172   the sign of the line is there
+
+  lines with a run that starts under their own sign: 1 of 3 lines that carry a run; signs dealt again usually 0 (as many or more in 806 of 2000)

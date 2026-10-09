@@ -1,0 +1,43 @@
+== row: table against ink (start, end; middle of table, middle of ink span, centre of mass)
+   v     table  328.55  331.00 mid  329.77 | ink  328.53  332.08 mid  330.30 mass  330.01
+   x     table  333.95  337.05 mid  335.50 | ink  333.68  336.98 mid  335.33 mass  335.60
+   169v  table  354.10  359.30 mid  356.70 | ink  354.13  359.53 mid  356.83 mass  356.54
+   170   table   15.80   17.80 mid   16.80 | ink   14.63   17.73 mid   16.17 mass   16.48
+   171   table   20.85   26.45 mid   23.65 | ink   19.83   27.62 mid   23.73 mass   23.07
+   c     table   33.65   37.10 mid   35.38 | ink   33.72   37.07 mid   35.40 mass   35.42
+   172   table   40.20   43.10 mid   41.65 | ink   40.92   42.33 mid   41.62 mass   41.61
+   v     table   64.00   66.35 mid   65.17 | ink   64.02   65.17 mid   64.60 mass   64.64
+   x     table   69.65   72.30 mid   70.97 | ink   69.67   72.62 mid   71.15 mass   71.14
+   169v  table   88.25   92.40 mid   90.33 | ink   88.08   92.47 mid   90.27 mass   90.20
+   170   table  103.65  108.85 mid  106.25 | ink  105.42  106.53 mid  105.98 mass  106.01
+   171   table  110.75  117.70 mid  114.22 | ink  110.83  117.72 mid  114.27 mass  114.09
+   c     table  125.10  127.70 mid  126.40 | ink  124.27  127.67 mid  125.97 mass  126.12
+   172   table  129.85  133.00 mid  131.43 | ink  128.83  134.18 mid  131.50 mass  131.47
+   v     table  153.70  156.35 mid  155.02 | ink  153.72  156.32 mid  155.02 mass  155.10
+   x     table  158.60  162.05 mid  160.32 | ink  157.47  162.38 mid  159.93 mass  160.24
+   169v  table  178.35  183.10 mid  180.72 | ink  179.38  181.18 mid  180.28 mass  180.35
+   170   table  194.15  196.60 mid  195.38 | ink  195.38  196.48 mid  195.93 mass  195.86
+   171   table  197.75  204.15 mid  200.95 | ink  197.68  204.08 mid  200.88 mass  200.22
+   c     table  209.60  212.40 mid  211.00 | ink  210.83  211.22 mid  211.03 mass  211.06
+   172   table  215.20  218.40 mid  216.80 | ink  215.18  218.47 mid  216.82 mass  216.50
+   v     table  234.35  236.65 mid  235.50 | ink  235.33  235.62 mid  235.48 mass  235.44
+   x     table  237.75  241.05 mid  239.40 | ink  237.73  241.03 mid  239.38 mass  239.28
+   169v  table  258.20  263.05 mid  260.62 | ink  257.02  261.02 mid  259.02 mass  259.19
+   170   table  277.00  280.10 mid  278.55 | ink  276.98  281.28 mid  279.12 mass  279.17
+   171   table  281.25  287.85 mid  284.55 | ink  280.07  288.53 mid  284.30 mass  284.74
+   c     table  293.00  296.00 mid  294.50 | ink  293.68  294.62 mid  294.15 mass  294.15
+   172   table  297.30  300.00 mid  298.65 | ink  297.78  299.38 mid  298.58 mass  298.58
+== ring 3: every single mark, table and ink, and the sign of the row nearest to it by ink
+   o    table  355.60  358.10 mid  356.85 ~ 169v  +0.15 | ink  355.63  358.03 mid  356.83 mass  356.87 ~ 169v  mid +0.00 mass +0.34 under its ink
+   d    table    1.45    4.00 mid    2.72 ~ t     -0.97 | ink    0.68    3.98 mid    2.33 mass    2.76 ~ t     mid -1.60 mass -1.19 under its ink
+   l    table   21.70   25.30 mid   23.50 ~ 171   -0.15 | ink   21.73   25.48 mid   23.60 mass   23.77 ~ 171   mid -0.12 mass +0.70 under its ink
+   o    table   26.45   28.95 mid   27.70 ~ y     -1.88 | ink   26.18   28.93 mid   27.55 mass   27.64 ~ y     mid -2.03 mass -1.95 not under its ink
+   yf   table   66.70   75.05 mid   70.88 ~ x     -0.10 | ink   70.72   75.03 mid   72.88 mass   72.53 ~ x     mid +1.73 mass +1.39 not under its ink
+   s    table   90.85   94.10 mid   92.47 ~ 169v  +2.15 | ink   90.92   94.12 mid   92.52 mass   92.45 ~ 169v  mid +2.25 mass +2.24 not under its ink
+   y    table   96.35   98.95 mid   97.65 ~ t     +2.38 | ink   96.42   98.97 mid   97.70 mass   97.73 ~ t     mid +2.32 mass +2.30 not under its ink
+   k    table  124.20  128.40 mid  126.30 ~ c     -0.10 | ink  124.28  128.38 mid  126.33 mass  126.30 ~ c     mid +0.35 mass +0.18 under its ink
+   x    table  146.75  150.50 mid  148.62 ~ r     -2.18 | ink  146.83  150.38 mid  148.60 mass  148.50 ~ r     mid -2.15 mass -2.29 not under its ink
+   vo   table  173.20  179.45 mid  176.32 ~ p     +1.10 | ink  175.28  176.43 mid  175.85 mass  175.77 ~ p     mid +0.65 mass +0.61 under its ink
+   sh   table  198.90  203.45 mid  201.18 ~ 171   +0.23 | ink  198.88  204.63 mid  201.75 mass  201.36 ~ 171   mid +0.88 mass +1.14 under its ink
+   172  table  233.25  237.05 mid  235.15 ~ v     -0.35 | ink  232.08  238.23 mid  235.15 mass  234.92 ~ v     mid -0.32 mass -0.52 not under its ink
+   v    table  292.40  295.55 mid  293.98 ~ c     -0.52 | ink  291.97  294.07 mid  293.02 mass  293.14 ~ c     mid -1.12 mass -1.01 not under its ink

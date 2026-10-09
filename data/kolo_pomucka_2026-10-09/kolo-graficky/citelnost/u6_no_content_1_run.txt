@@ -1,0 +1,17 @@
+bits a unit, strict solver: hebrew (itself 3.70), latin (itself 3.01), occitan (itself 3.12)
+
+## h_vse_z_kotouce
+  the book, language B         23084 words, 62383 units, 11 different:  3.61   3.77   3.82
+  the recipe with no content   22861 words, 63404 units, 11 different:  3.53   4.01   3.62
+
+## i_kroky_po_rade
+  the book, language B         23084 words, 57364 units, 13 different:  3.65   3.96   3.86
+  the recipe with no content   22861 words, 59048 units, 13 different:  3.59   4.05   3.81
+
+## k_kostra
+  the book, language B         23084 words, 85678 units, 24 different:  3.78   4.39   3.60
+  the recipe with no content   22861 words, 85295 units, 17 different:  3.63   3.74   3.61
+
+## k2_kostra_slita
+  the book, language B         23084 words, 85678 units, 24 different:  3.66   4.03   3.76
+  the recipe with no content   22861 words, 85295 units, 17 different:  3.63   3.79   3.61

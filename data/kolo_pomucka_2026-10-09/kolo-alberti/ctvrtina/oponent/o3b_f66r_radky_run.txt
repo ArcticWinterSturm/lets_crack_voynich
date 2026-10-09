@@ -1,0 +1,3 @@
+lines of the text with f or p and the kind most of their signs have: 1:p  4:p  8:p  11:p  14:f  16:f  18:f  21:f  26:p  30:p
+real leaf: the best block fits 10 of 10 lines; of the 210 ways to deal 4 f-lines among 10 lines, as good in 7
+f and p of the text standing in the first line of a paragraph: 14 of 20 (the first lines are [1, 8, 14, 18, 21])

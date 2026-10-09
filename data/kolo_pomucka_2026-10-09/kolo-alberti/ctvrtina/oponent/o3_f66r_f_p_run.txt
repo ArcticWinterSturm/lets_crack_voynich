@@ -1,0 +1,52 @@
+## part 1: f and p of f66r
+  text: 1:p:opchedy  1:p:chap  1:f:chefchy  1:p:ypches  1:p:cholpchd  4:p:chcpheor  8:p:tocpheey  8:p:qopaiin  11:p:qopchy  14:f:pchof  14:f:sholfordaiin  14:f:fchedyr  14:f:ofaram  16:f:fchdar  18:f:cfhol  18:f:shofol  21:f:shekeefy  26:p:lpchees  30:p:pchedy  30:p:cphedy
+  gallows opening a paragraph (kept apart): 1:p:pdaiin  14:p:pchof  18:p:psheody
+  column of signs: 8:f:sign f  15:f:sign f  16:f:sign f  20:f:sign f  31:p:sign p
+  column of words: 15:f:word salf  17:f:word fary
+  without the gallows opening a paragraph: block 14 to 21 fits 25 of 27 (inside f 13 p 0, outside f 2 p 12); best block 12 to 21 fits 25 of 27
+  with them: block 14 to 21 fits 26 of 30 (inside f 13 p 2, outside f 2 p 13); best block 12 to 21 fits 26 of 30
+  text alone: block 14 to 21 fits 19 of 20 (inside f 8 p 0, outside f 1 p 11); best block 12 to 21 fits 19 of 20
+  lines that carry any: 1:ppfpp  4:p  8:ppf  11:p  14:ffff  15:ff  16:ff  17:f  18:ff  20:f  21:f  26:p  30:pp  31:p
+
+## part 2: the f and p of the leaf dealt again among their places
+  all three columns: real leaf 25 of 27; dealt again usually 18 (from 15 to 22); 25 or more came 0 times of 300
+  text alone: real leaf 19 of 20; dealt again usually 14 (from 12 to 18); 19 or more came 0 times of 300
+
+## part 3: other pages with 15 or more f and p in the text
+  f58r    f  6 p 15  best block fits 18 of 21; dealt again usually 16; as good or better 24 of 300  <- beats nine of ten
+  f58v    f  7 p 13  best block fits 16 of 20; dealt again usually 15; as good or better 64 of 300
+  f66r    f  9 p 11  best block fits 19 of 20; dealt again usually 14; as good or better 0 of 300  <- beats nine of ten
+  f76r    f  2 p 21  best block fits 21 of 23; dealt again usually 21; as good or better 300 of 300
+  f76v    f  3 p 13  best block fits 13 of 16; dealt again usually 13; as good or better 300 of 300
+  f85r1   f  8 p 22  best block fits 24 of 30; dealt again usually 23; as good or better 143 of 300
+  f86v6   f  9 p 33  best block fits 34 of 42; dealt again usually 34; as good or better 288 of 300
+  f86v5   f  6 p 18  best block fits 18 of 24; dealt again usually 19; as good or better 300 of 300
+  f103r   f  2 p 17  best block fits 18 of 19; dealt again usually 18; as good or better 150 of 300
+  f103v   f  3 p 17  best block fits 18 of 20; dealt again usually 18; as good or better 272 of 300
+  f104r   f  3 p 21  best block fits 22 of 24; dealt again usually 22; as good or better 197 of 300
+  f105r   f  7 p 27  best block fits 27 of 34; dealt again usually 28; as good or better 300 of 300
+  f105v   f  7 p 37  best block fits 40 of 44; dealt again usually 38; as good or better 9 of 300  <- beats nine of ten
+  f106r   f  4 p 22  best block fits 23 of 26; dealt again usually 23; as good or better 225 of 300
+  f106v   f  5 p 21  best block fits 22 of 26; dealt again usually 22; as good or better 277 of 300
+  f107r   f  8 p 16  best block fits 18 of 24; dealt again usually 18; as good or better 198 of 300
+  f107v   f  1 p 17  best block fits 17 of 18; dealt again usually 17; as good or better 300 of 300
+  f108r   f  6 p 15  best block fits 16 of 21; dealt again usually 16; as good or better 273 of 300
+  f111v   f  3 p 16  best block fits 18 of 19; dealt again usually 17; as good or better 20 of 300  <- beats nine of ten
+  f112v   f  4 p 15  best block fits 16 of 19; dealt again usually 16; as good or better 231 of 300
+  f113r   f  7 p 26  best block fits 26 of 33; dealt again usually 27; as good or better 300 of 300
+  f113v   f  6 p 19  best block fits 21 of 25; dealt again usually 20; as good or better 142 of 300
+  f114r   f  4 p 30  best block fits 30 of 34; dealt again usually 31; as good or better 300 of 300
+  f114v   f  3 p 21  best block fits 22 of 24; dealt again usually 22; as good or better 172 of 300
+  f115r   f  1 p 18  best block fits 18 of 19; dealt again usually 18; as good or better 300 of 300
+  f115v   f  1 p 23  best block fits 23 of 24; dealt again usually 23; as good or better 300 of 300
+  f116r   f  3 p 13  best block fits 14 of 16; dealt again usually 14; as good or better 285 of 300
+  -> pages where the real page beats nine of ten of its dealings: 4 of 27
+
+## part 4: the first line of f66r against the start of ring 3
+  ring 3  daiin     305.6 to  314.8  Q1, the half where the ninth place of the row is f
+  ring 3  otey      316.6 to  325.9  Q1, the half where the ninth place of the row is f
+  ring 3  ofchey    329.3 to  341.9  Q1, the half where the ninth place of the row is f
+  ring 3  shes      344.1 to  353.1  Q1, the half where the ninth place of the row is f
+  leaf, line 1: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  f and p of line 1: p:pdaiin p:opchedy p:chap f:chefchy p:ypches p:cholpchd
+  the sign before line 1 is y; the y of the row just before the start of ring 3 stands at 290.9 (Q4), the words read from there stand in Q1

@@ -1,0 +1,172 @@
+## the entry: place of the row, its sign, the Latin letter put on it
+  1:o=a  2:l=b  3:d=c  4:r=d  5:v=e  6:x=f  7:k=g  8:m=i  9:f=l  10:169v=m  11:t=n  12:r?=o  13:170=p  14:171=r  15:y=s  16:c=t  17:172=u
+
+## flavour 4: 42 of 68 places carry something that can be written; copies per letter: a3 b2 c1 d3 e3 f2 g2 i2 l2 m4 n2 o2 p3 r3 s3 t3 u2
+  letters that cannot be written at all: none
+## flavour 3: 37 of 68 places carry something that can be written; copies per letter: a2 b3 c3 d2 e2 f2 g3 i3 l2 m1 n1 o3 p3 r2 s0 t2 u3
+  letters that cannot be written at all: s
+## flavour 1: 41 of 68 places carry something that can be written; copies per letter: a2 b4 c3 d3 e4 f1 g1 i3 l1 m3 n3 o2 p3 r2 s2 t2 u2
+  letters that cannot be written at all: none
+
+## aqua step by step, flavour 4, line sign y
+  line sign y: the finger on place 15 of quarter 1
+    a: place 1; the finger goes 3 places on, to quarter 2; there stands k   (the reader finds k first on place 1 of quarter 2: reads a)
+    c: place 3; the finger goes 19 places on, to quarter 3; there stands d   (the reader finds d first on place 3 of quarter 3: reads c)
+    u: place 17; the finger goes 14 places on, to quarter 3; there stands otodal   (the reader finds otodal first on place 15 of quarter 3: reads s)
+    a: place 1; the finger goes 1 places on, to quarter 4; there stands otodal   (the reader finds otodal first on place 16 of quarter 3: reads t)
+  aqua -> k d otodal otodal   read back: acst
+
+## aqua step by step, flavour 3, line sign y
+  line sign y: the finger on place 15 of quarter 1
+    a: place 1; the finger goes 20 places on, to quarter 3; there stands eeety   (the reader finds eeety first on place 17 of quarter 2: reads u)
+    c: place 3; the finger goes 19 places on, to quarter 4; there stands dal   (the reader finds dal first on place 3 of quarter 4: reads c)
+    u: place 17; the finger goes 31 places on, to quarter 1; there stands lkeeol   (the reader finds lkeeol first on place 16 of quarter 1: reads t)
+    a: place 1; the finger goes 18 places on, to quarter 3; there stands eeety   (the reader finds eeety first on place 17 of quarter 2: reads u)
+  aqua -> eeety dal lkeeol eeety   read back: uctu
+
+## aqua step by step, flavour 1, line sign y
+  line sign y: the finger on place 15 of quarter 1
+    a: place 1; the finger goes 3 places on, to quarter 2; there stands rkedam   (the reader finds rkedam first on place 1 of quarter 2: reads a)
+    c: place 3; the finger goes 19 places on, to quarter 3; there stands oty   (the reader finds oty first on place 3 of quarter 3: reads c)
+    u: place 17; the finger goes 14 places on, to quarter 3; there stands daram   (the reader finds daram first on place 17 of quarter 3: reads u)
+    a: place 1; the finger goes 35 places on, to quarter 2; there stands rkedam   (the reader finds rkedam first on place 1 of quarter 2: reads a)
+  aqua -> rkedam oty daram rkedam   read back: acua
+
+## a few words, flavour 4, line sign y
+  aqua     acua     -> k d otodal otodal                        read back: acst
+  rosa     rosa     -> l o t s                                  read back: rusa
+  herba    erba     -> y l l k                                  read back: erba
+  radix    radics   -> y s sheky aiin d otodal                  read back: radgms
+  folia    folia    -> sheky o teodar aiin k                    read back: dulga
+  vinum    uinum    -> otodal aiin teodar otodal oteeody        read back: sglsl
+  oleum    oleum    -> o teodar sheky o d                       read back: uldum
+  calida   calida   -> d otodal oteeody aiin l s                read back: cslgta
+  sicca    sicca    -> otodal aiin d d otodal                   read back: sgmcs
+  as written: y | kdotodalotodal lots yllk ysshekyaiindotodal shekyoteodaraiink otodalaiinteodarotodaloteeody oteodarshekyod dotodaloteeodyaiinls otodalaiinddotodal
+
+## a few words, flavour 4, line sign d
+  aqua     acua     -> k d otodal otodal                        read back: acst
+  rosa     rosa     -> l o t s                                  read back: rusa
+  herba    erba     -> y l l k                                  read back: erba
+  radix    radics   -> y s sheky aiin d otodal                  read back: radgms
+  folia    folia    -> sheky o teodar aiin k                    read back: dulga
+  vinum    uinum    -> otodal aiin teodar otodal oteeody        read back: sglsl
+  oleum    oleum    -> o teodar sheky o d                       read back: uldum
+  calida   calida   -> d otodal oteeody aiin l s                read back: cslgta
+  sicca    sicca    -> otodal aiin d d otodal                   read back: sgmcs
+  as written: d | kdotodalotodal lots yllk ysshekyaiindotodal shekyoteodaraiink otodalaiinteodarotodaloteeody oteodarshekyod dotodaloteeodyaiinls otodalaiinddotodal
+
+## a few words, flavour 4, line sign s
+  aqua     acua     -> k d otodal otodal                        read back: acst
+  rosa     rosa     -> l o t s                                  read back: rusa
+  herba    erba     -> y l l k                                  read back: erba
+  radix    radics   -> y s sheky aiin d otodal                  read back: radgms
+  folia    folia    -> sheky o teodar aiin k                    read back: dulga
+  vinum    uinum    -> otodal aiin teodar otodal oteeody        read back: sglsl
+  oleum    oleum    -> o teodar sheky o d                       read back: uldum
+  calida   calida   -> d otodal oteeody aiin l s                read back: cslgta
+  sicca    sicca    -> otodal aiin d d otodal                   read back: sgmcs
+  as written: s | kdotodalotodal lots yllk ysshekyaiindotodal shekyoteodaraiink otodalaiinteodarotodaloteeody oteodarshekyod dotodaloteeodyaiinls otodalaiinddotodal
+
+## a few words, flavour 3, line sign y
+  aqua     acua     -> eeety dal lkeeol eeety                   read back: uctu
+  rosa     rosa     -> daro okeeod ? eeety                      read back: ro?u
+  herba    erba     -> deeodal daro daiin eeety                 read back: erau
+  radix    radics   -> daro daiin otey shes dkedar ?            read back: racib?
+  folia    folia    -> deeodal tchor shes aros eeety            read back: eniiu
+  vinum    uinum    -> kedar daiin tchor kedar aiin             read back: tgntm
+  oleum    oleum    -> otal shes deeodal kedar aiin             read back: oietm
+  calida   calida   -> otey eeety shes aros otey eeety          read back: cuiicu
+  sicca    sicca    -> ? daiin otey dkedar eeety                read back: ?gcbu
+  as written: y | eeety dal lkeeol eeety daro okeeod ? eeety deeodal daro daiin eeety daro daiin otey shes dkedar ? deeodal tchor shes aros eeety kedar daiin tchor kedar aiin otal shes deeodal kedar aiin otey eeety shes aros otey eeety ? daiin otey dkedar eeety
+
+## a few words, flavour 3, line sign d
+  aqua     acua     -> eeety dal lkeeol eeety                   read back: uctu
+  rosa     rosa     -> daro okeeod ? eeety                      read back: ro?u
+  herba    erba     -> deeodal daro daiin eeety                 read back: erau
+  radix    radics   -> daro daiin otey shes dkedar ?            read back: racib?
+  folia    folia    -> deeodal tchor shes aros eeety            read back: eniiu
+  vinum    uinum    -> kedar daiin tchor kedar aiin             read back: tgntm
+  oleum    oleum    -> otal shes deeodal kedar aiin             read back: oietm
+  calida   calida   -> otey eeety shes aros otey eeety          read back: cuiicu
+  sicca    sicca    -> ? daiin otey dkedar eeety                read back: ?gcbu
+  as written: d | eeety dal lkeeol eeety daro okeeod ? eeety deeodal daro daiin eeety daro daiin otey shes dkedar ? deeodal tchor shes aros eeety kedar daiin tchor kedar aiin otal shes deeodal kedar aiin otey eeety shes aros otey eeety ? daiin otey dkedar eeety
+
+## a few words, flavour 3, line sign s
+  aqua     acua     -> eeety dal lkeeol eeety                   read back: uctu
+  rosa     rosa     -> daro okeeod ? eeety                      read back: ro?u
+  herba    erba     -> deeodal daro daiin eeety                 read back: erau
+  radix    radics   -> daro daiin otey shes dkedar ?            read back: racib?
+  folia    folia    -> deeodal tchor shes aros eeety            read back: eniiu
+  vinum    uinum    -> kedar daiin tchor kedar aiin             read back: tgntm
+  oleum    oleum    -> otal shes deeodal kedar aiin             read back: oietm
+  calida   calida   -> otey eeety shes aros otey eeety          read back: cuiicu
+  sicca    sicca    -> ? daiin otey dkedar eeety                read back: ?gcbu
+  as written: s | eeety dal lkeeol eeety daro okeeod ? eeety deeodal daro daiin eeety daro daiin otey shes dkedar ? deeodal tchor shes aros eeety kedar daiin tchor kedar aiin otal shes deeodal kedar aiin otey eeety shes aros otey eeety ? daiin otey dkedar eeety
+
+## a few words, flavour 1, line sign y
+  aqua     acua     -> rkedam oty daram rkedam                  read back: acua
+  rosa     rosa     -> otey karody okeey rkedam                 read back: rnsa
+  herba    erba     -> ofol otey dkals rkedam                   read back: eraa
+  radix    radics   -> otey dkals pchchy opaiin qokar sher      read back: radibs
+  folia    folia    -> sar karody ddal opaiin rkedam            read back: fniia
+  vinum    uinum    -> daram okees soefchees daram shkeal       read back: uinum
+  oleum    oleum    -> dydas ddal pchchy daram shkeal           read back: oidum
+  calida   calida   -> saly rkedam ddal opaiin qokar rkedam     read back: baiiba
+  sicca    sicca    -> okeey okees oty qokar rkedam             read back: sicba
+  as written: y | rkedam oty daram rkedam otey karody okeey rkedam ofol otey dkals rkedam otey dkals pchchy opaiin qokar sher sar karody ddal opaiin rkedam daram okees soefchees daram shkeal dydas ddal pchchy daram shkeal saly rkedam ddal opaiin qokar rkedam okeey okees oty qokar rkedam
+
+## a few words, flavour 1, line sign d
+  aqua     acua     -> rkedam oty daram rkedam                  read back: acua
+  rosa     rosa     -> otey karody okeey rkedam                 read back: rnsa
+  herba    erba     -> ofol otey dkals rkedam                   read back: eraa
+  radix    radics   -> otey dkals pchchy opaiin qokar sher      read back: radibs
+  folia    folia    -> sar karody ddal opaiin rkedam            read back: fniia
+  vinum    uinum    -> daram okees soefchees daram shkeal       read back: uinum
+  oleum    oleum    -> dydas ddal pchchy daram shkeal           read back: oidum
+  calida   calida   -> saly rkedam ddal opaiin qokar rkedam     read back: baiiba
+  sicca    sicca    -> okeey okees oty qokar rkedam             read back: sicba
+  as written: d | rkedam oty daram rkedam otey karody okeey rkedam ofol otey dkals rkedam otey dkals pchchy opaiin qokar sher sar karody ddal opaiin rkedam daram okees soefchees daram shkeal dydas ddal pchchy daram shkeal saly rkedam ddal opaiin qokar rkedam okeey okees oty qokar rkedam
+
+## a few words, flavour 1, line sign s
+  aqua     acua     -> rkedam oty daram rkedam                  read back: acua
+  rosa     rosa     -> otey karody okeey rkedam                 read back: rnsa
+  herba    erba     -> ofol otey dkals rkedam                   read back: eraa
+  radix    radics   -> otey dkals pchchy opaiin qokar sher      read back: radibs
+  folia    folia    -> sar karody ddal opaiin rkedam            read back: fniia
+  vinum    uinum    -> daram okees soefchees daram shkeal       read back: uinum
+  oleum    oleum    -> dydas ddal pchchy daram shkeal           read back: oidum
+  calida   calida   -> saly rkedam ddal opaiin qokar rkedam     read back: baiiba
+  sicca    sicca    -> okeey okees oty qokar rkedam             read back: sicba
+  as written: s | rkedam oty daram rkedam otey karody okeey rkedam ofol otey dkals rkedam otey dkals pchchy opaiin qokar sher sar karody ddal opaiin rkedam daram okees soefchees daram shkeal dydas ddal pchchy daram shkeal saly rkedam ddal opaiin qokar rkedam okeey okees oty qokar rkedam
+
+## the paragraph of the herbal, flavour 4, a new line (sign y, d, s in turn) every ten words
+  y | krteodaraiinotodaloteeody lkteodaraiinteodarotodaloteeody oteeodyktddarotodalotodall aiinotodaldotodalotodalotodal kdotodalotodaly yotodal aiinteodar otodaldotodalotodal kteodaraiindar otodalodotodaloteeodyl
+  d | krdarotodaloteeody ydarteodarotodalshekyylyy shekysheky yotodalotodal oaiinslotodally shekyaiindotodalaiindotodaly dotodaloteeody krteodaraiino dteodaroteeodydotodaloteeodym kteodarteodarshekyoteeody
+  s | dotodaloteeodyaiinly shekyl tdarddy dteodaroteeodyfteodarshekydotodalaiinoteodaraiiny yotodalotodal aiinteodar otodalshekydotodaloteeodyro darlklotodal otodaloteeodyoyteodar shekydotodal
+  y | totodaldteodar shekyllm rdarotodal dotodalsheky oteeodyoshekyo yteodarshekyshekyoteeody krteodarshekyoteeodyteodarotodallotodall teodarteodarotodal otodalolyteodar otodalodotodaloteeodyoy
+  d | yotodaloteeody ydarteodarotodalkt yd otodalolyteodar shekyllk teodarteodaroteeody yoteodarotodaloteeody aiinteodar aiinteodarshekyaiink rylydarotodal
+  s | darlmddarotodal lmfylaiinlotodall omsotodaloteeody mldarotodaloteeody aiinteodar otodalfotodaloteeodyaiink steodarteodarsheky lydarotodal aiinyteodarshekylk totodaloteeodyl
+  y | ddardteodarotodallaiinteodarotodaloteeody mfkldardotodaloteeody ml dotodalotodalkteodaroteeodyaiinteodarotodaloteeody
+  read back: 8 letters right, 7 read as another letter, 310 lost after a wrong step, 0 could not be written (325 letters)
+
+## the paragraph of the herbal, flavour 3, a new line (sign y, d, s in turn) every ten words
+  y | eeety tchor okeeod aros eeety aiin daro daiin tchor daiin tchor kedar aiin tchor daiin ? otey shes lkeeol lkeeol chedaiin daiin lkeeol dkedar ? kedar daiin eeety dal lkeeol eeety ? deeodal kedar daiin tchor daiin otey lkeeol eeety daiin shes aros daiin lkeeol tchor dal daiin tchor kedar
+  d | eeety tchor daiin lkeeol aiin ? shes shes lkeeol deeodal ? kedar daro ofchey dkedar deeodal ? kedar daiin lkeeol aros chedaiin kedar kedar lkeeol deeodal otey shes dkedar ? aros aiin lkeeol ? dkedar eeety aiin daiin okeeod chedaiin daiin otal otey okeeod aiin aiin lkeeol tchor ofchey eeety shes okeeod deeodal tchor
+  s | dkedar eeety shes aros otey ofchey deeodal kedar ? daiin otey dkedar deeodal dal otal aiin okeeod aros deeodal dal ? daiin otal tchor daiin ? ofchey ? lkeeol aros tchor ? ofchey dkedar eeety tchor otey okeeod deeodal daro daiin otey lkeeol eeety shes okeeod deeodal tchor ofchey dkedar ?
+  y | ? lkeeol dkedar tchor ofchey chedaiin eeety deeodal deeodal daiin lkeeol dkedar eeety deeodal aiin otal otey okeeod deeodal tchor otey ofchey aiin daiin okeeod chedaiin deeodal shes aros eeety kedar kedar daro tchor tchor ? daiin lkeeol kedar ofchey aiin lkeeol tchor dal daiin aiin lkeeol ?
+  d | deeodal daiin aiin ? shes aiin daiin eeety ? deeodal dal daiin lkeeol kedar ofchey aiin ofchey chedaiin eeety daiin tchor tchor tchor ? tchor shes lkeeol aiin shes tchor daiin tchor otey shes eeety tchor ofchey chedaiin ? daiin daiin
+  s | deeodal daro ofchey dkedar aros eeety daro ofchey okeeod deeodal daro shes lkeeol lkeeol chedaiin eeety deeodal daro lkeeol aiin ofchey lkeeol aros eeety aiin shes tchor daiin okeeod lkeeol aros daiin daiin eeety shes okeeod deeodal kedar daro shes eeety deeodal ofchey tchor ofchey chedaiin eeety ? kedar tchor kedar
+  y | dkedar aros dal otal lkeeol chedaiin daiin tchor kedar aiin ofchey okeeod eeety kedar daiin otey lkeeol aiin ofchey lkeeol dkedar eeety eeety daiin shes aros daiin tchor kedar aiin
+  read back: 1 letters right, 7 read as another letter, 295 lost after a wrong step, 22 could not be written (325 letters)
+
+## the paragraph of the herbal, flavour 1, a new line (sign y, d, s in turn) every ten words
+  y | rkedam daiir dydas okees daram shkeal okey rkedam karody okees soefchees daram shkeal shkeal rkedam okeey qokar okees dshdy daram okey ddal daram qokar sher sher rkedam dkals oty daram rkedam okeey okal sher okees soefchees rkedam oty daram rkedam dkals ddal opaiin okees daram dydas saly rkedam karody sher
+  d | rkedam daiir opaiin daram shkeal sher okees ddal daram okal sher sher okey ofol pchchy pchchy okeey daram rkedam daram okees okey dshdy daram sher soeos pchchy opaiin qokar sher okees yty daram sher saly daram shkeal rkedam daiir dydas okees karody qokar dydas yty dal daram shkeal soeos rkedam ddal karody okal shkeal
+  s | oty rkedam ddal opaiin qokar okal soeos dshdy okeey okees oty qokar okal saly karody shkeal dydas ddal pchchy qokar sher okees karody shkeal okees okeey okal sher sher okees soefchees okeey okal saly daram shkeal soeos karody okal okey rkedam pchchy daram rkedam ddal karody okal shkeal soeos oty okeey
+  y | okeey daram qokar dydas soeos okey rkedam ofol sar ddal dshdy oty daram okal shkeal dydas soeos karody okal dydas soeos soeos yty dkals dydas sos ofol ddal ddal dkals sher saiin okey karody karody okeey rkedam daram sher soeos yty daram dydas saly rkedam yty daram sher
+  d | ofol dkals dal okeey okees yty dkals rkedam okeey okal saly rkedam daram sher soeos yty pchchy okey rkedam dkals karody karody shkeal sher karody ddal daram shkeal okees soefchees ddal karody qokar okees rkedam daiir pchchy okey okeey okees rkedam
+  s | okal okey ofol oty opaiin rkedam otey pchchy dydas soeos okey ddal dshdy daram okey daram okal okey daram shkeal soeos dshdy opaiin rkedam yty opaiin karody rkedam daiir daram ddal opaiin rkedam dkals ddal karody okal sher okey ddal dkals okal soeos soefchees ofol otey dkals okeey daram shkeal sher
+  y | oty opaiin qokar dydas sher okey ddal karody daram shkeal soeos sos rkedam dshdy opaiin qokar saiin yty pchchy sher saly rkedam rkedam dkals ddal ddal opaiin karody daram shkeal
+  read back: 21 letters right, 7 read as another letter, 297 lost after a wrong step, 0 could not be written (325 letters)
+

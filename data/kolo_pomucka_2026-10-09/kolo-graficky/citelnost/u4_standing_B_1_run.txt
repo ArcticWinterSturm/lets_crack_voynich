@@ -1,0 +1,58 @@
+# form standing, hands B: 2414 lines, 25085 words
+
+## a_ram: 47089 units, 28 different
+  most written, in order: o y l dy q ch aiin sh r d ar k s a
+  the stream starts: sh y o d r q y o d ch y y dy aiin ch o ch y a dy y y ch dy y dy dy ch e cth dy l s o aiin sh y cth dy o
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.67 / 5.03   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.74 / 4.53   (3.09)
+    oldczech_bible_kladrubska_pentateuch           4.51 / 4.57   (3.39)
+    enhg_rationale_divinorum_officiorum            5.05 / 4.67   (3.27)
+    castilian_barrientos_suenos_adivinanza         5.03 / 4.49   (2.93)
+    occitan_flamenca                               4.50 / 4.99   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.40 / 4.55   (3.70)
+    arabic_ibn_nafis_shamil                        4.87 / 4.18   (3.23)
+    greekvern_chronicle_of_morea                   4.89 / 5.38   (3.01)
+    reads, strict, latin_herbarium_egerton747: mitcunitcriiaortrilaiiraiaarkvaeptomivatetiiataceimipopnarpianaiaracotcjplapomakakapricovananaviuanartnafmtippomlbricerapscomanancsptdteiananagrtmicat
+    reads, strict, hebrew_yehuda_halevi_kuzari: רהלמשבהלמתההאותלתהנאההתאהאאתגךאידלורהךאלילההאלאמיהרהדודבאתדהאבאהאתאמולמקדנאדוראגאגאדתהמוךאבאבאךהשאבאתלבאחרלהדדורנצתהמיתאדעמוראבאבמעדלםליהאבאבאכתלרהמאל
+    reads, loose, hebrew_yehuda_halevi_kuzari: בהושתלהושמההארמומהכאההמאהאאמפזאיעורבהזאויוההאואשיהבהערעלאמעהאלאהאמאשרושחעכאערבאפאפאעמהשרזאלאלאזהתאלאמולאקבוהעערבכומהשימאעםשרבאלאלשםעונויהאלאלאדמובהשאו
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.79
+  (80 s)
+
+## b_vysoky_a_konec: 36304 units, 25 different
+  most written, in order: k dy y l aiin t r ar p o s m dar d
+  the stream starts: k y o r y f d p y p dy aiin f o y dy k y dy t dy dy e t dy s aiin t y t dy l o y k dy dy l y y
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.61 / 4.86   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.75 / 5.10   (3.09)
+    oldczech_bible_kladrubska_pentateuch           4.60 / 4.81   (3.39)
+    enhg_rationale_divinorum_officiorum            4.80 / 4.94   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.90 / 4.79   (2.93)
+    occitan_flamenca                               4.60 / 4.38   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.19 / 4.30   (3.70)
+    arabic_ibn_nafis_shamil                        4.62 / 4.36   (3.23)
+    greekvern_chronicle_of_morea                   4.91 / 5.38   (3.01)
+    reads, strict, latin_herbarium_egerton747: indonxmunutsxdntintattvatrsanatednittennrsritratitatitsdlrtstttrnsatititantitditpdurrshuxnetcstitamcrieatititadntitinrttinitinvsrtaepdnsunrotututuntco
+    reads, strict, hebrew_yehuda_halevi_kuzari: ותנשתכדעתעליכנתלותלאללחאלמיאתאלהנתוללהתתמימולמאלולאלולינרמלילללמתיאלולולאתלולנולםנעממיזעכתהלבילולאדבמוהאלולולאנתלולותמללותולותחימלאהםנתיעתמשלעלעלעתלבש
+    reads, loose, hebrew_yehuda_halevi_kuzari: וירביחעשישהאחריהויהמההדמהכאמימהלריוההלייכאכוהכמהוהמהוהארנכהאהההכיאמהוהוהמיהוהרוהםרשככאןשחילהתאהוהמעתכולמהוהוהמריהוהויכההויוהוידאכהמלםריאשיכבהשהשהשיהתב
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.41
+  (72 s)
+
+## c_konec: 25085 units, 25 different
+  most written, in order: dy y l aiin r ar o s m dar d e n k
+  the stream starts: y o r y d y dy aiin o y dy y dy dy dy e dy s aiin y dy l o y dy dy l y y s aiin s dy s dy dy dy dy aiin o
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.82 / 5.13   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.73 / 5.57   (3.09)
+    oldczech_bible_kladrubska_pentateuch           5.28 / 5.50   (3.39)
+    enhg_rationale_divinorum_officiorum            5.00 / 5.48   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.85 / 5.77   (2.93)
+    occitan_flamenca                               4.88 / 5.25   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.29 / 4.34   (3.70)
+    arabic_ibn_nafis_shamil                        4.95 / 5.20   (3.23)
+    greekvern_chronicle_of_morea                   4.81 / 6.08   (3.01)
+    reads, strict, latin_herbarium_egerton747: zgvzpzjqgzjzjjjxjhqzjkgzjjkzzhqhjhjjjjqgfhjqjjjhzqjjjzjjgjbghhqnmzkjyqjjpyhckjjjlgzjjzhjjzjzxqhjkbgzqzhvjjjzjyvjjjyzjjvzhjbybkjjbjjjjjzkjvvhqgqkjjjjjj
+    reads, strict, hebrew_yehuda_halevi_kuzari: ושאורוהלשוהוהההדהכלוהישוההיווכלכהכההההלשתכהלהההכולהההוההשהמשככלחגויהבלההרבכעיהההקשוההוכההוהודלכהימשולוכאהההוהבאהההבוההאוכהמבמיההמהההההויהאאכלשליהההההה
+    reads, loose, hebrew_yehuda_halevi_kuzari: ותאוםוהלתוהוהההעהשלוהיתוההיוושלשהשההההלתרשהלהההשולהההוההתהבתששלקפויהמלההםמשכיהההדתוההושההוהועלשהיבתולושאהההוהמאהההמוההאושהבמביההבהההההויהאאשלתליהההההה
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.25
+  (88 s)

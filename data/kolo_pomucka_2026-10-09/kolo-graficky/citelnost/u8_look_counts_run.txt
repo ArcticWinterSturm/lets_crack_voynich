@@ -1,0 +1,27 @@
+the sample: 58 lines, 451 words
+  unwrapping                           units  different  most written (how many)   longest run of one unit
+  a_ram                                  866         22        dy (160 of 866)       3
+  b_vysoky_a_konec                       712         18         k (188 of 712)       4
+  c_konec                                451         17        dy (160 of 451)       7
+  c2_koncovka                            451         24       edy (98 of 451)       4
+  e_konec_a_pocet_e                      451         36       dy1 (101 of 451)       4
+  e2_konec_a_jadro                       451         46       dy1 (78 of 451)       3
+  e3_vysoky_a_pocet_e                    451         10         - (184 of 451)       10
+  f_kroky_k_ose                          267          5         k (96 of 267)       6
+  g_vnitrek                              451        131         - (81 of 451)       3
+  h_vse_z_kotouce                       1273         13         y (263 of 1273)       2
+  d0_ram_kotoucem_prvni_kopie            652         10         l (270 of 652)       8
+  d_ram_kotoucem_o4_ctvrtina_e           652         14         ∅ (161 of 652)       6
+  d_ram_kotoucem_o4_ctvrtina_jadro       652         15         ∅ (196 of 652)       7
+  d_ram_kotoucem_kresleny_ctvrtina_e     658         13         ∅ (148 of 658)       7
+  c3_konec_bez_y                         210         15         l (63 of 210)       5
+  c4_konec_dy_jako_y                     451         16         y (241 of 451)       10
+  i_kroky_po_rade                       1197         11         y (263 of 1197)       2
+  k_kostra                              1606         20         y (263 of 1606)       2
+  k2_kostra_slita                       1606         16         y (263 of 1606)       2
+  a2_ram_dve_abecedy                     902         34      E:dy (160 of 902)       1
+  b2_vysoky_a_konec_dve_abecedy          902         22       T:∅ (190 of 902)       1
+  e4_konec_a_e_dve_abecedy               902         21       Q:0 (240 of 902)       1
+  Latin, a letter for a word             451         20         i (63 of 451)       2
+  Latin, a syllable for a word           451         64        he (32 of 451)       2
+  Latin, two letters for a word          902         20         i (123 of 902)       2

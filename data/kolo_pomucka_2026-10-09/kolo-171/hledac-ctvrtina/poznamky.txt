@@ -1,0 +1,187 @@
+# Hledač: co se s řádkem v jeho čtvrtině dělá
+
+Noc na 9. 10. 2026. Do repozitáře jsem nezapsala nic; skripty, výpisy a obrázky leží v téhle složce. Hypotézu z pokusu 7 beru jako danou: 171 je index, znak před řádkem říká čtvrtinu (`s` první, `y` druhou, `sh` třetí, `l` a `o` čtvrtou; `d` a `f` první, stojí tam pod 169 a 170).
+
+## Jednou větou
+
+Postup, který by seděl na dvou nezávislých věcech naráz, jsem nenašla. Zkusila jsem jich třináct a žádný neříká, co se s řádkem v jeho čtvrtině dělá. Zůstaly tři stopy, které stojí za pohled na kole, a jedna z nich obrací námitku oponenta proti hypotéze.
+
+## Řádky, u kterých je čtvrtina určená
+
+Je jich 21 z 32 (výpis s textem: `lines_by_quarter_run.txt`).
+
+- **1. čtvrtina, 10 řádků:** 3 a 19 (`s`), 6, 12, 18 a 32 (`d`), 8, 15, 16 a 20 (`f`).
+- **2. čtvrtina, 4 řádky:** 1, 5, 14 a 17 (`y`).
+- **3. čtvrtina, 2 řádky:** 4 a 13 (`sh`).
+- **4. čtvrtina, 5 řádků:** 2, 7, 24 a 29 (`o`), 26 (`l`).
+
+Stranou zůstalo 11 řádků (9 se znakem 169, 10, 23 a 30 s `x`, 11 s `air`, 21 s `c`, 22 se 172, 25 se 195, 27 s `r`, 28 s `t`, 31 s `p`) a dva znaky bez řádku (`o` u `fary`, `t` u `doly`). Co s nimi, je u postupu (e).
+
+Čtvrtiny jsou nevyvážené (deset řádků v první, dva ve třetí). Proto u každého postupu stojí vedle „sedí u k z n“ totéž se čtvrtinami rozdanými mezi tytéž řádky znovu.
+
+## Postupy
+
+### (a) Slova řádku proti slovům jeho čtvrtiny
+
+Slova čtvrtiny jsou položky prstenců 1, 3 a 4 o třech a více znacích. Řádek sedí, když jeho vlastní čtvrtina dá víc shod než kterákoli jiná.
+
+Příklad, řádek 2 (znak `o`, čtvrtá čtvrtina). Čtvrtina má `qokar okal okal shkeal dydas sher saiin`, `dal daiin aiin otal daro`, `sheky oteeody`. Řádek píše `sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd`. Do slova stejné je `okal`; blízko jsou `sair` (`saiin`), `shekey` (`sheky`) a `qokal` (`qokar`). To jsou čtyři slova z devíti, jenže druhá čtvrtina dá taky čtyři a první a třetí po třech.
+
+| jak se shoda bere | sedí u | přeházené obvykle |
+|---|---|---|
+| stejné slovo | 5 z 21 | 4 |
+| stejné po sloučení `k`/`t`, `p`/`f`, `ch`/`sh` | 6 | 7 |
+| blízké slovo | 5 | 6 |
+| podobné slovo (míra pokusu 10) | 6 | 7 |
+| stejný začátek (tři znaky) | 8 | 9 |
+| stejný konec (tři znaky) | 5 | 8 |
+| stejné jádro | 8 | 4 |
+| jedno slovo drží druhé | 5 | 7 |
+
+Nesedí: vlastní čtvrtina není lepší než jiná. Vyčnívá jen stejné jádro, a to stojí na třech jádrech: `she` a `shek` ve čtyřech řádcích čtvrté čtvrtiny (jako `sher` a `sheky`), `kees` ve dvou řádcích první (jako `okees`) a `al` ve dvou řádcích první (jako `saly`). U ostatních měr vychází čtvrtina o jednu, dvě a tři dál stejně jako vlastní.
+
+Soubory: `proc_a.py`, `proc_a_run.txt`.
+
+### (b) Co má čtvrtina vlastního
+
+Zkoušela jsem, jestli je to v řádcích té čtvrtiny častější.
+
+Příklad, `ch` nebo `sh`. Čtvrtá čtvrtina píše `sh` třikrát (`shkeal`, `sher`, `sheky`) a `ch` ani jednou. Řádek 7 (znak `o`) píše `dsheol okaiin sheodaiin`: `sh` dvakrát, `ch` ani jednou, sedí. Řádek 24 (taky `o`) má `ch` čtyřikrát a `sh` dvakrát, nesedí.
+
+| co | sedí u | přeházené obvykle |
+|---|---|---|
+| `ch` nebo `sh`, jak to píše čtvrtina | 12 z 16 řádků, které se k jednomu kloní | 8 |
+| `k` nebo `t` | 15 z 18 | 13 |
+| jedno `e` nebo víc | 17 z 19 | 15 |
+| `f` nebo `p` podle devátého místa řady, po řádcích | 5 ze 7 řádků, které `f` nebo `p` píšou | 3 |
+| totéž podle toho, co píše odstavec | 15 z 22 | 11 |
+| profil jednotlivých znaků čtvrtiny | 5 z 21 | 3 |
+| profil dvojic znaků | 8 z 21 | 6 |
+| slova čtvrtého prstence (`teodar`, `otodal`; `sheky`, `oteeody`; `dar`, `aiin`, `ar`) | 4 z 21 | 3 |
+| páry značek prstenců 1 a 3 uvnitř slov | 12 z 21 | 8 |
+| páry značek přes mezeru mezi slovy | 2 z 21 | 3 |
+| sousedé na čtvrtém prstenci proti švům řádku | 7 z 21 | 5 |
+| znak a první písmeno řádku jako sousedé na prstenci | 3 z 21 | 2 |
+
+Nesedí: nic z toho není pravidlo. Nad obvyklým jsou tři řádky tabulky a každý má vadu:
+
+- **`ch`/`sh`.** Na čtyřech řádcích, kterým jde čtvrtina přiřadit jinak (`c`, 172, `r`, `t`), sedí u 0 ze 3. Na druhém listu se sloupcem znaků (f49v) u 4 z 9, přeházené obvykle 3.
+- **Páry značek.** Táhnou je `ok`, `ol` a `do` v řádcích se znakem `o`; druhá čtvrtina (`s y`, `yf`) sedět nemůže nikdy.
+- **`f`/`p`.** Je to věc odstavců, ne řádků; uvnitř odstavců se rozdáním nic nezmění. Podrobně níž.
+
+Soubory: `proc_b.py`, `proc_b_run.txt`, `f49v_check.py`, `f49v_check_run.txt`.
+
+### (c) První a poslední slovo řádku proti začátku a konci čtvrtiny
+
+Příklad, řádek 2 (znak `o`, čtvrtá čtvrtina). První prstenec ve čtvrté čtvrtině začíná `qokar` a končí `saiin`. Řádek začíná `sair` a končí `qokshd`. Čtený proti směru hodin tedy sedí: začátek řádku na konci čtvrtiny, konec na jejím začátku. Je to jediný takový řádek.
+
+| co | sedí u | přeházené obvykle |
+|---|---|---|
+| první slovo proti začátku čtvrtiny | 0 z 21 | 1 |
+| poslední slovo proti konci čtvrtiny | 0 | 2 |
+| první slovo proti konci čtvrtiny | 1 | 2 |
+| poslední slovo proti začátku čtvrtiny | 2 | 2 |
+| řádek položený podél prstence své čtvrtiny, šest způsobů (prstence 1, 3 a 4, po směru a proti) | 0 až 4 | 1 až 4 |
+
+Nesedí: řádky nezačínají ani nekončí tam, kde jejich čtvrtina.
+
+Soubory: `proc_c.py`, `proc_c_run.txt`.
+
+### (d) Slovo sloupce a nápis středu na cestě mezi čtvrtinami
+
+Příklad, `saly` (znaky `sh` a `y`, třetí a druhá čtvrtina). Mezi nimi leží oblouk `oparairdly` a paprsek `okeely`. Se `saly` mají společné jen `ly`. Nejvíc se `saly` podobá `otardaly` (`aly`), a to leží mezi čtvrtou a první.
+
+Slov, jejichž znaky jmenují dvě různé čtvrtiny, je pět (`rary`, `sals`, `qor`, `saly`, `fary`). Sedí u 0 z 5; přeházené znaky obvykle 0.
+
+Která slova sloupce se některému nápisu podobají (tři znaky za sebou, nebo stejné znaky až na jeden): `raral` a `aralarar` pozpátku, `ykeol` a `okeely`, `ykaly` a `arkaldy`, `qokal` a `arkaldy`, `saly` a `otardaly`, `dary` a `otodaram`, `rary` a `aralarar` (`raral` má tři znaky společné i s `otodaram` a `oparairdly`). Ani jeden z těch nápisů neleží tam, kam ukazují znaky slova. `raral` má `d`, to je podle hypotézy první čtvrtina; `aralarar` míří do druhé, na `d` řady.
+
+Soubory: `proc_d.py`, `proc_d_run.txt`.
+
+### (e) Znaky, které pod 171 nestojí, a pořadí čtvrtin
+
+**Kde stojí.** `x`, `c`, `t`, `p`, 169 a 172 jsou místa řady sama (šesté, šestnácté, jedenácté, deváté, desáté a sedmnácté). Řada se opakuje, takže čtvrtinu neříkají; `p` říká půlku (deváté místo je `f` v první a druhé čtvrtině, `p` ve třetí a čtvrté). Samostatně na prstencích stojí `c` jen v první čtvrtině, `t` jen ve druhé (obojí čtvrtý prstenec), 172 jen ve čtvrté (třetí prstenec), `x` ve třech čtvrtinách, `r` pod 171 jen ve třetí (první prstenec). `air` samostatně nestojí nikde, jen uvnitř `oparairdly`. 195 na kole není; na skenu je to stopka s praporkem, bližší vidličce 172 než stříšce `v` (`znak_195.jpg`).
+
+**Sousedé v řadě.** Slova sloupce, jejichž dva znaky jsou sousedé v řadě: `dary` (`f` 169), `ykaly` (`c` 172), `qokal` (`r` `t`) a `saiin` (`o` a `l`, mezi nimi 195). Sedí u 4 z 15 slov; přeházené znaky obvykle u 1. Dvojice `f` 169 a `c` 172 stránka už zná. Dohromady s nálezem jsou to dva druhy slov: dva znaky pod stejným místem řady v různých čtvrtinách (šest slov), nebo dva znaky sousedních míst řady (čtyři slova).
+
+**Kroky mezi čtvrtinami uvnitř slova.** Zpět proti směru hodin 3 (`qor` dvakrát, `saly`), naproti 3 (`rary`, `sals`, `fary`), vpřed 0; přeházené obvykle 2, 1 a 2. Když dostanou čtvrtinu i `c`, `t`, 172 a `r`, je zpět 5 (`ykaly` a `qokal` navíc) a vpřed pořád 0; přeházené obvykle 3 a 3. Po řádcích listu za sebou žádný řád není.
+
+**Půlka kola a `f`/`p`.**
+
+![List f66r: půlka kola podle znaku a co řádek a odstavec píše](f66r_pulky_f_p.jpg)
+
+Kde text píše `f` (třetí a čtvrtý odstavec a první řádek pátého), stojí před řádky jen znaky první půlky kola: `y`, `f`, `f`, `y`, `d`, `s`, `f`, `c`. Kde píše `p` (zbytek pátého odstavce), stojí znaky druhé půlky: 172, `o`, `l`, `r`, `o`, `p`; výjimky jsou `t` a poslední `d`. V prvních dvou odstavcích to neplatí (4 z 10).
+
+Příklad, řádek 26 (znak `l`, čtvrtá čtvrtina, půlka s `p`): `lpcheesolar` má `p`. Řádek 14 (znak `y`, druhá čtvrtina, půlka s `f`): `sholfordaiin`, `fchedyr`, `ofaram` mají `f`.
+
+- Po řádcích sedí u 5 ze 7; přeházené obvykle 3.
+- Podle odstavce sedí u 15 z 22; přeházené obvykle 11.
+- Se znaky `c`, 172, `r`, `t` u 18 z 26; přeházené obvykle 12.
+- Bez `d` podle odstavce u 14 z 18; přeházené obvykle 8. Jen znaky pod 171 (`s`, `y`, `sh`, `o`, `l`) u 10 z 13; přeházené obvykle 6.
+- Samotné `d` sedí u 1 ze 4. Do půlky s `f` nepatří; na čtvrtém prstenci stojí i ve třetí čtvrtině, pod `d` řady.
+
+Nesedí: první řádek listu (`y`, čtyřikrát `p`) a osmý (`f`, dvakrát `p`). Je to pět odstavců, ne dvaadvacet nezávislých řádků, takže to váží míň, než čísla vypadají. Všech deset řádků, které `f` nebo `p` píšou, jsem si vyřízla ze skenu; přepis je čte správně (`list_radky_f_p_1.jpg` až `3.jpg`).
+
+Soubory: `proc_e.py`, `proc_e_run.txt`, `halves_figure.py`, `cut_leaf_lines.py`, `cut_195.py`.
+
+### (f) Vlastní nápady
+
+**Čára od znaku přes střed a čtení dál.**
+
+![Čára od y pod 171 přes střed končí na v, kterým končí třetí prstenec](f57v_y_pres_stred.jpg)
+
+Je to krok RemoteFox (`s` → `sh`) vzatý jako postup. Příklad, řádek 1 (znak `y`):
+
+1. `y` stojí ve čtvrtém prstenci pod 171 druhé čtvrtiny.
+2. Čára od něj přes střed končí ve třetím prstenci na `v`, kterým ten prstenec končí.
+3. Hned za tím `v` je nakreslená čára začátku a za ní `daiin otey ofchey`.
+4. Řádek začíná `pdaiin oteedy opchedy`.
+
+Na skenu se inkousty `y` a `v` přes střed překrývají líp než `s` a `sh`. Sedí u 1 z 21 (u jednoho ze čtyř řádků se znakem `y`); přeházené znaky obvykle 1. Totéž bez přechodu přes střed: 0 z 21.
+
+Co to mění: oponent namítá, že jediný řádek, jehož místo na kole známe, má podle hypotézy špatnou čtvrtinu (druhou místo první). S čárou přes střed sedí. Je to ale jedno místo.
+
+Vedle toho: z 26 samostatných značek čtvrtého prstence jich má naproti zobáček pět. Tři z nich jsou písmena pod čísly první a druhé čtvrtiny: `d` pod 169 (naproti `vo` třetího prstence), `f` pod 170 (naproti `v` prvního) a `y` pod 171.
+
+**První slovo řádku na paprsku jeho znaku.** Všechna místa znaku v řadě a na prstencích. Příklad: řádek 22 (znak 172) začíná `saiir`, a nad 172 čtvrté čtvrtiny stojí v prvním prstenci `saiin`. Sedí u 8 z 32; přeházené obvykle 7.
+
+**Dvě slova řádku vedle sebe jako dvě položky jednoho paprsku.** Příklad: řádek 5 má `qokar sheky`; na kole stojí `qokar` (první prstenec) a `sheky` (čtvrtý) na jednom paprsku na začátku čtvrté čtvrtiny. Řádek má ale `y`, tedy druhou čtvrtinu. Ve vlastní čtvrtině sedí u 2 z 21; přeházené obvykle 3.
+
+**Šat čtvrtiny** (`f`/`p` podle půlky a `ch`/`sh` podle čtvrtiny dohromady): 17 shod; přeházené obvykle 11, uvnitř odstavců 14. Jsou to dva řádky tabulky z (b) sečtené, nic nového.
+
+**Jeden znak slova říká čtvrtinu, ostatní místo řady.** Příklad, `qotesy` (`d` `s` `f`): `s` říká první čtvrtinu, `f` je deváté místo; pod `f` první čtvrtiny stojí `okees` a `shes`, a řádek 20 píše `okees`. Stejně `qolsa` (`o` `x` `p`): pod `x` čtvrté čtvrtiny `okal` (řádek 30 má `okalchedy`), pod `p` `daiin` a `aiin` (řádek 31 má `daiin` a `raiin`). Zkusit to jde jen na 4 řádcích: sedí u 3; se čtvrtinou o jednu dál u 2, o dvě a o tři u žádného. Čtyři řádky nerozhodnou, a `daiin` je nejběžnější slovo knihy.
+
+**Řádek jako průchod čtvrtinou přes všechny tři prstence.** Sedí u 3 z 21; přeházené obvykle 3.
+
+**Pravítko:** slova u obou konců čáry přes střed. Sedí u 4 až 5 z 21 podle šířky okna; přeházené stejně.
+
+**Trojice slov prstence nesená řádkem.** Na celém listu nesou tři sousední slova některého prstence v pořadí jen tři řádky:
+
+- řádek 1 (`y`): `pdaiin oteedy opchedy`, začátek třetího prstence;
+- řádek 25 (195): `ydaiin … otchedy … tolchedy`, tentýž začátek;
+- řádek 9 (169): `dar okeey shdy`, tedy `daiir otey dshdy` z prvního prstence nad 170, 171 a `c` druhé čtvrtiny.
+
+Znak řádku stojí v řadě nad začátkem trojice u 1 ze 3 (195 brané jako 172); přeházené znaky obvykle u žádného. Pokus 10 tohle vidět nemohl: s jeho mírou sedí každému řádku pět až osm slov u kteréhokoli místa.
+
+Soubory: `proc_f.py`, `proc_g.py`, `proc_h.py`, `proc_i.py`, `proc_j.py`, `opening_triple.py`, `across_figure.py` a jejich výpisy `_run.txt`.
+
+## Stopy, které stojí za pohled
+
+1. **Čára od `y` přes střed končí na zobáčku, za kterým stojí text prvního řádku.** Jedno místo, ale stejný krok jako u `sals`.
+2. **Půlka kola podle znaku sedí s `f`/`p` textu od třetího odstavce dál,** v prvních dvou ne.
+3. **Slova sloupce dělají se znaky jeden ze dvou kroků:** stejné místo řady v jiné čtvrtině, nebo sousední místo řady. Krok do sousední čtvrtiny jde vždy zpět.
+
+## Chyby a výhrady
+
+- **Hypotéza a první řádek.** Rámeček říká, že `y` jmenuje druhou čtvrtinu; první řádek se čte ze začátku třetího prstence v první. Sedí to až s čárou přes střed.
+- **Pokus 10.** Podobnost 0,6 na patnácti slovech dá každému řádku pět až osm shod u kteréhokoli místa. Závěr „první řádek zůstává jediný“ platí; přísnou mírou jsou takové řádky tři (1, 25 a 9).
+- **`d` jako první čtvrtina.** Proti `f`/`p` textu sedí u 1 ze 4 řádků; ostatní znaky hypotézy u 14 z 18.
+- **195.** Stránka ho hledá jako 172. Na skenu to není vidlička 172 ani stříška `v`, je to stopka s praporkem.
+- **`f` a `p` po odstavcích.** V prvním odstavci píšou `p` jen řádky 1 a 4, ve druhém 8 a 11; ostatní řádky těch odstavců nemají `f` ani `p` vůbec.
+- **Moje míry jsem volila po pohledu na list.** Zkusila jsem několik desítek počtů; pár z nich nad obvyklým je, kolik by se čekalo i bez pravidla.
+- Na čtvrté čtvrtině stojí skoro všechno, co vyšlo nad obvyklým v (a) a (b): pět řádků se znaky `o` a `l`.
+
+## Jak se to pouští
+
+Z adresáře `data` repozitáře: `PYTHONPATH=../scripts:SLOZKA uv run --project .. --with quickjs --with cairosvg python SLOZKA/proc_a.py`
+
+Společné kusy (kolo po čtvrtinách, řádky se čtvrtinou, rozdávání znovu) jsou v `common.py`.

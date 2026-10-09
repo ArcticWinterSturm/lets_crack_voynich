@@ -1,0 +1,65 @@
+quarter 1: saiin daiin saly otey soeos ofchey aiin okees shes soefchees okeeod sos okey defo lkeeol rkedam
+quarter 2: lkeeol rkedam dkedar ofol sar aros ddal yty chedaiin daiir otey dshdy eeety
+quarter 3: dshdy eeety dkals oty pchchy deeodal dar opaiin teodar dal tchor karody okeey otodal kedar daram qokar
+quarter 4: daram qokar dal sheky okal okal daiin oteeody aiin shkeal otal dydas daro sher saiin daiin
+
+== the best walk of every line through every quarter ==
+  line  1 y   q2  0.95 0.00 0.00 0.00                          
+  line  2 o   q4  0.00 0.00 1.03 0.88        clockwise         sheky=shekey  okal=qokeedar  okal=okal
+  line  3 s   q1  0.00 0.00 0.00 0.00                          
+  line  4 sh  q3  0.00 0.00 0.00 0.00                          
+  line  5 y   q2  0.00 0.69 0.00 0.00  fits  against the clock eeety=sheky  dshdy=qokeeody  otey=okedy
+  line  6 d   q1  0.43 0.00 0.00 0.00  fits  clockwise         okeeod=okeody  sos=chekeody  okey=qokeey
+  line  7 o   q4  0.00 0.00 0.00 0.00                          
+  line  8 f   q1  0.00 0.00 0.50 0.00                          
+  line 12 d   q1  0.65 0.00 0.00 0.90        clockwise         daiin=daiin  saly=dalshedy  otey=chedy
+  line 13 sh  q3  0.00 0.00 0.47 0.65        clockwise         eeety=cheeky  dkals=daiir  oty=chky
+  line 14 y   q2  0.00 0.45 0.00 0.70        against the clock dshdy=fchedyr  otey=chedy  daiir=dar  chedaiin=odair
+  line 15 f   q1  0.00 0.00 0.00 0.00                          
+  line 16 f   q1  0.00 0.00 0.47 0.00                          
+  line 17 y   q2  0.00 0.00 0.00 0.00                          
+  line 18 d   q1  0.00 0.65 0.44 0.00                          
+  line 19 s   q1  0.90 0.00 0.00 0.00  fits  clockwise         saiin=daiin  daiin=daiin  saly=dal
+  line 20 f   q1  0.00 0.40 0.60 0.65                          
+  line 24 o   q4  0.00 0.00 0.00 0.00                          
+  line 26 l   q4  0.00 0.00 0.00 0.00                          
+  line 29 o   q4  0.00 0.00 0.00 0.00                          
+  line 32 d   q1  0.00 0.00 0.00 0.00                          
+  own quarter: fits at 3 of 21; quarters dealt again usually 3 (as many or more in 1234 of 2000); dealt inside paragraphs usually 2 (779 of 2000)
+  the next quarter: fits at 2 of 21; quarters dealt again usually 3 (as many or more in 1579 of 2000); dealt inside paragraphs usually 3 (1925 of 2000)
+  the quarter opposite: fits at 3 of 21; quarters dealt again usually 3 (as many or more in 1220 of 2000); dealt inside paragraphs usually 2 (973 of 2000)
+  the quarter before: fits at 4 of 21; quarters dealt again usually 3 (as many or more in 885 of 2000); dealt inside paragraphs usually 4 (1199 of 2000)
+
+== the best quarter of every line, whatever its sign ==
+  line  1 y    0.95 0.00 0.00 0.00   best q1 clockwise         daiin=pdaiin  otey=oteedy  ofchey=opchedy
+  line  2 o    0.00 0.00 1.03 0.88   best q3 against the clock kedar=qokeedar  otodal=okal  okeey=okedy
+  line  3 s    0.00 0.00 0.00 0.00   best q1 clockwise         okees=qokees  shes=cheeo
+  line  4 sh   0.00 0.00 0.00 0.00   best q1 clockwise         otey=qotedy
+  line  5 y    0.00 0.69 0.00 0.00   best q2 against the clock eeety=sheky  dshdy=qokeeody  otey=okedy
+  line  6 d    0.43 0.00 0.00 0.00   best q1 clockwise         okeeod=okeody  sos=chekeody  okey=qokeey
+  line  7 o    0.00 0.00 0.00 0.00   best q1 clockwise         saiin=okaiin  daiin=sheodaiin
+  line  8 f    0.00 0.00 0.50 0.00   best q3 clockwise         dal=dol  tchor=kchody  karody=qokeody  okeey=qokshy
+  line  9 169  0.00 1.15 0.60 0.00   best q2 clockwise         daiir=dar  otey=okeey  dshdy=shdy
+  line 10 x    0.00 0.00 0.00 0.00   best q1 clockwise         daiin=dard
+  line 11 air  0.00 0.00 0.00 0.00   best q1 clockwise         otey=qokchedy
+  line 12 d    0.65 0.00 0.00 0.90   best q4 against the clock okal=qokaiir  sheky=cheky  dal=daly
+  line 13 sh   0.00 0.00 0.47 0.65   best q4 against the clock okal=ol  sheky=cheeky  dal=daiir
+  line 14 y    0.00 0.45 0.00 0.70   best q4 against the clock okal=qotar  okal=otalor  sheky=chedy  dal=dar  qokar=odair  daram=ofaram
+  line 15 f    0.00 0.00 0.00 0.00   best q1 clockwise         shes=shed
+  line 16 f    0.00 0.00 0.47 0.00   best q3 against the clock otodal=okar  okeey=shedy  karody=kcheody  tchor=chxar  dal=daly  teodar=fchdar
+  line 17 y    0.00 0.00 0.00 0.00   best q1 clockwise         saly=dalshedy
+  line 18 d    0.00 0.65 0.44 0.00   best q2 against the clock dshdy=shedy  otey=shedy  daiir=dair
+  line 19 s    0.90 0.00 0.00 0.00   best q1 clockwise         saiin=daiin  daiin=daiin  saly=dal
+  line 20 f    0.00 0.40 0.60 0.65   best q4 against the clock okal=oky  okal=ol  sheky=kcheeky
+  line 21 c    0.00 0.00 0.00 0.00   best q1 clockwise         saly=daly
+  line 22 172  0.00 0.00 0.00 0.65   best q4 against the clock okal=kal  sheky=sheody  dal=dal
+  line 23 x    0.00 0.00 0.00 0.00   best q1 clockwise         saly=sshedy  otey=oteedy
+  line 24 o    0.00 0.00 0.00 0.00   best q1 clockwise         okeeod=qoteeod
+  line 25 195  0.69 0.00 0.00 0.57   best q1 clockwise         daiin=ydaiin  saly=shedy  otey=otchedy  soeos=oteochey  ofchey=tolchedy
+  line 26 l    0.00 0.00 0.00 0.00   best q1 clockwise         otey=otey
+  line 27 r    0.00 0.00 0.00 0.00   best q1 clockwise         daiin=daiin
+  line 28 t    0.00 0.00 0.00 0.75   best q4 against the clock okal=olkeol  okal=qokal  sheky=cheoky
+  line 29 o    0.00 0.00 0.00 0.00   best q1 clockwise         aiin=aiin
+  line 30 x    0.00 0.00 0.00 0.00   best q1 clockwise         ofchey=pchedy
+  line 31 p    0.65 0.00 0.00 0.76   best q4 clockwise         daiin=daiin  oteeody=qoteoly  aiin=raiin
+  line 32 d    0.00 0.00 0.00 0.00   best q1 clockwise         otey=lkeedy

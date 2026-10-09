@@ -1,0 +1,71 @@
+special places of the quarter (from 1): [5, 6, 10, 13, 14, 16, 17] | numbered and v only: [5, 10, 13, 14, 17]
+
+== every mark of ring 3 (yf split) and the place of the row nearest to it
+   o     356.85  place 10 169v  Q1  off +0.15  special  under its ink
+   d       2.72  place 11 t     Q1  off -0.97  letter   under its ink
+   l      23.50  place 14 171   Q1  off -0.15  special  under its ink
+   o      27.70  place 15 y     Q1  off -1.88  letter   beside it
+   y      68.35  place  6 x     Q2  off -2.62  special  beside it
+   f      72.88  place  6 x     Q2  off +1.91  special  beside it
+   s      92.47  place 10 169v  Q2  off +2.15  special  beside it
+   y      97.65  place 11 t     Q2  off +2.38  letter   beside it
+   k     126.30  place 16 c     Q2  off -0.10  special  under its ink
+   x     148.62  place  4 r     Q3  off -2.18  letter   beside it
+   vo    176.32  place  9 p     Q3  off +1.10  letter   under its ink
+   sh    201.18  place 14 171   Q3  off +0.23  special  under its ink
+   172   235.15  place  5 v     Q4  off -0.35  special  under its ink
+   v     293.98  place 16 c     Q4  off -0.52  special  under its ink
+
+== as drawn: {'first': 7, 'split': 6, 'under': 7, 'every': 6} | numbered and v only: {'first': 4, 'split': 4, 'under': 4, 'every': 4} | groups 10, groups with yf split 10, mark signs 14
+
+== turns of ring 3 by half a degree (720)
+   first  drawn 7; turns by count {0: 119, 1: 266, 2: 198, 3: 96, 4: 27, 5: 10, 6: 2, 7: 2}; as good or better at 2 turns in 1 separate places: [0.0, 0.5]
+   split  drawn 6; turns by count {0: 121, 1: 255, 2: 214, 3: 84, 4: 38, 5: 3, 6: 5}; as good or better at 5 turns in 3 separate places: [0.0, 0.5, 62.5, 63.0, 108.5]
+   under  drawn 7; turns by count {0: 15, 1: 81, 2: 217, 3: 191, 4: 126, 5: 62, 6: 22, 7: 5, 8: 1}; as good or better at 6 turns in 3 separate places: [0.0, 0.5, 1.0, 108.5, 109.0, 359.5]
+   every  drawn 6; turns by count {0: 68, 1: 164, 2: 230, 3: 137, 4: 79, 5: 26, 6: 12, 7: 2, 9: 2}; as good or better at 16 turns in 9 separate places: [0.0, 0.5, 33.5, 34.0, 38.0, 62.0, 62.5, 63.0, 63.5, 87.5, 103.0, 108.5]
+
+== units of ring 3 and its gaps dealt again (400 wheels)
+   first  drawn 7; dealt wheels by count {0: 130, 1: 168, 2: 76, 3: 21, 4: 4, 5: 1}; as good or better 0 of 400
+   split  drawn 6; dealt wheels by count {0: 130, 1: 173, 2: 72, 3: 18, 4: 6, 5: 1}; as good or better 0 of 400
+   under  drawn 7; dealt wheels by count {0: 38, 1: 124, 2: 130, 3: 75, 4: 26, 5: 5, 6: 2}; as good or better 0 of 400
+   every  drawn 6; dealt wheels by count {0: 37, 1: 118, 2: 105, 3: 79, 4: 39, 5: 19, 6: 3}; as good or better 3 of 400
+
+== ring 3 as drawn, a random seven of the seventeen places called special (all 19 448)
+   first  drawn 7; sevens by count {0: 792, 1: 2772, 2: 4224, 3: 5247, 4: 3762, 5: 1925, 6: 660, 7: 66}; better 0, as good 66 of 19448
+   split  drawn 6; sevens by count {0: 1716, 1: 3432, 2: 4719, 3: 5148, 4: 2717, 5: 1430, 6: 286}; better 0, as good 286 of 19448
+   under  drawn 7; sevens by count {0: 330, 1: 1848, 2: 3696, 3: 5016, 4: 4587, 5: 2640, 6: 1100, 7: 220, 8: 11}; better 11, as good 220 of 19448
+   every  drawn 6; sevens by count {0: 792, 1: 2772, 2: 4224, 3: 5247, 4: 3762, 5: 1925, 6: 660, 7: 66}; better 66, as good 660 of 19448
+   numbered and v only, first  drawn 4; better 259, as good 616 of 6188 fives
+   numbered and v only, split  drawn 4; better 169, as good 442 of 6188 fives
+   numbered and v only, under  drawn 4; better 380, as good 836 of 6188 fives
+   numbered and v only, every  drawn 4; better 259, as good 616 of 6188 fives
+
+== the other way: every special sign of the row and what stands under it in ring 3 (middle of the sign)
+   Q1 place  5 v      329.77  word ofchey
+   Q1 place  6 x      335.50  word ofchey
+   Q1 place 10 169v   356.70  MARK o
+   Q1 place 13 170     16.80  word okeeod
+   Q1 place 14 171     23.65  MARK l
+   Q1 place 16 c       35.38  word lkeeol
+   Q1 place 17 172     41.65  word lkeeol
+   Q2 place  5 v       65.17  nothing (a gap)
+   Q2 place  6 x       70.97  MARK f
+   Q2 place 10 169v    90.33  nothing (a gap)
+   Q2 place 13 170    106.25  word chedaiin
+   Q2 place 14 171    114.22  word chedaiin
+   Q2 place 16 c      126.40  MARK k
+   Q2 place 17 172    131.43  word eeety
+   Q3 place  5 v      155.02  word deeodal
+   Q3 place  6 x      160.32  word deeodal
+   Q3 place 10 169v   180.72  nothing (a gap)
+   Q3 place 13 170    195.38  word tchor
+   Q3 place 14 171    200.95  MARK sh
+   Q3 place 16 c      211.00  word kedar
+   Q3 place 17 172    216.80  word kedar
+   Q4 place  5 v      235.50  MARK 172
+   Q4 place  6 x      239.40  nothing (a gap)
+   Q4 place 10 169v   260.62  word aiin
+   Q4 place 13 170    278.55  nothing (a gap)
+   Q4 place 14 171    284.55  word daro
+   Q4 place 16 c      294.50  MARK v
+   Q4 place 17 172    298.65  nothing (a gap)

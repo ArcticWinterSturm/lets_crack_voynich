@@ -1,0 +1,25 @@
+# check: the Latin herbal wrapped, bits a unit as wrapped / words shuffled, same key / words shuffled, solved anew
+
+## W2, the frame is two letters: 10500 words
+  Latin letters in pairs   3.04 / 5.09 / 5.14
+
+## W3, the end is the consonant and the count of e the vowel: 21000 words
+  Latin forced syllables   2.45 / 3.31 / 3.31
+  Latin letters            3.66 / 3.87 / 3.78
+
+# the book, form stem, hands 2 and 3: bits a unit as written / words shuffled, same key / words shuffled, solved anew
+
+## a2_ram_dve_abecedy: 22302 words
+  Latin letters            5.53 / 5.70 / 5.65
+  Latin forced syllables   5.37 / 5.52 / 5.45
+  Latin letters in pairs   4.67 / 4.86 / 4.71
+
+## b2_vysoky_a_konec_dve_abecedy: 22302 words
+  Latin letters            3.49 / 3.52 / 3.48
+  Latin forced syllables   2.90 / 2.98 / 2.96
+  Latin letters in pairs   3.48 / 3.47 / 5.41
+
+## e4_konec_a_e_dve_abecedy: 22302 words
+  Latin letters            3.38 / 3.38 / 3.37
+  Latin forced syllables   2.83 / 2.88 / 2.77
+  Latin letters in pairs   5.30 / 5.31 / 3.47

@@ -1,0 +1,50 @@
+BREAKS
+P1|P2  threads 63.0..64.3   1: no gap   R: r|v 62.2-64.0   3: dkedar|yf 63.8-66.7   4: l|r 63.8-67.3
+P2|P3  threads 77.0..80.9   1: sar|ddal 74.7-78.2   R: k|m 77.4-77.4   3: yf|aros 75.0-77.5   4: no gap
+P3|o  threads 89.4..92.9   1: ddal|yty 85.1-89.5   R: 169v|t 92.4-93.5   3: aros|s 88.0-90.8   4: no gap
+o|P4  threads 92.9..95.9   1: yty|s 94.3-96.2   R: 169v|t 92.4-93.5   3: s|y 94.1-96.3   4: ar|o 93.3-97.6
+P4|P5  threads 100.9..103.4   1: y|daiir 101.9-104.5   R: r?|170 101.5-103.7   3: y|chedaiin 99.0-102.4   4: o|r? 101.2-104.0
+
+PARAGRAPHS
+P1  signs  1- 7  threads  51.8.. 63.0  1: rkedam sh ofol   R: l d r   3: dkedar   4: x l
+P2  signs  8-13  threads  64.3.. 77.0  1: ofol sar   R: v x k   3: yf   4: r 171
+P3  signs 14-17  threads  80.9.. 89.4  1: ddal   R: m f 169v   3: aros   4: 171 ar
+o   signs 18-18  threads  92.9.. 92.9  1: yty   R:    3: s   4: ar
+P4  signs 19-21  threads  95.9..100.9  1: s y   R: t r?   3: y   4: o
+P5  signs 22-34  threads 103.4..127.8  1: daiir otey dshdy   R: 170 171 y c   3: chedaiin k   4: r? y t l
+
+PATTERNS
+32 lines of f66r
+ked (k, e.., o?, d)    P1 13/ 58   P2  2/ 57   P3  0/ 37   P4  1/ 30   P5  7/112   leaf 23
+gallows then y         P1  2/ 58   P2 10/ 57   P3  1/ 37   P4  3/ 30   P5  7/112   leaf 23
+ar or or               P1  6/ 58   P2  7/ 57   P3 14/ 37   P4  4/ 30   P5  7/112   leaf 38
+aiin or aiir           P1  4/ 58   P2  8/ 57   P3  1/ 37   P4  2/ 30   P5  9/112   leaf 24
+word starts ch or sh   P1 19/ 58   P2 20/ 57   P3 15/ 37   P4  4/ 30   P5 37/112   leaf 95
+{1: ('P1', 'pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals'), 2: ('P1', 'sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd'), 3: ('P1', 'ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy')}
+
+MIRROR
+rary      48.9  place  1 o     off 0.75
+sals      52.3  place  2 l     off 0.00
+qor       56.7  place  3 d     off 0.00
+dary      62.4  place  4 r     off 0.18
+ykeol     67.8  place  5 v     off 1.50
+saly      75.0  place  7 k     off 0.00
+salf      82.3  place  9 f     off 0.00
+fary      89.8  place 10 169v  off 0.00
+qotesy    97.5  place 11 t     off 0.40
+ykaly    104.4  place 13 170   off 0.00
+doly     111.4  place 14 171   off 0.00
+saiin    115.4  place 14 171   off 0.00
+qokal    121.0  place 15 y     off 0.00
+qolsa    126.0  place 16 c     off 0.00
+raral    129.7  place 17 172   off 0.13
+
+place  1 o     rary           | place 17 172   raral
+place  2 l     sals           | place 16 c     qolsa
+place  3 d     qor            | place 15 y     qokal
+place  4 r     dary           | place 14 171   doly saiin
+place  5 v     ykeol          | place 13 170   ykaly
+place  6 x     -              | place 12 r?    -
+place  7 k     saly           | place 11 t     qotesy
+place  8 m     -              | place 10 169v  fary
+place  9 f     salf           | place  9 f     salf

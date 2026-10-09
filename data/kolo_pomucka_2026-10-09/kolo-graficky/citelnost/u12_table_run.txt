@@ -1,0 +1,47 @@
+unwrapping                           form      hands  units diff  strict      nearest language, above it by      shuffled
+a_ram                                bucket    B      43518   28  4.44-5.13   hebrew +0.74                       4.78
+b_vysoky_a_konec                     bucket    B      33708   25  4.13-4.88   hebrew +0.43                       4.38
+c_konec                              bucket    B      22489   25  4.30-5.33   hebrew +0.60                       4.22
+e_konec_a_pocet_e                    bucket    B      22489   30  5.41-6.61   hebrew +1.74                       5.43
+h_vse_z_kotouce                      bucket    B      59514   13  3.71-4.28   hebrew +0.01                       4.22
+k2_kostra_slita                      bucket    B      82114   16  3.52-4.12   hebrew +-0.18                      4.52
+c3_konec_bez_y                       bucket    B      12626   23  4.23-5.18   hebrew +0.53                       4.15
+a_ram                                standing  B      47089   28  4.40-5.05   hebrew +0.70                       4.79
+b_vysoky_a_konec                     standing  B      36304   25  4.19-4.91   hebrew +0.49                       4.41
+c_konec                              standing  B      25085   25  4.29-5.28   hebrew +0.59                       4.25
+e_konec_a_pocet_e                    standing  B      25085   30  5.36-6.51   hebrew +1.66                       5.32
+h_vse_z_kotouce                      standing  B      59514   13  3.71-4.28   hebrew +0.01                       4.22
+k2_kostra_slita                      standing  B      82095   16  3.52-4.12   hebrew +-0.18                      4.52
+c3_konec_bez_y                       standing  B      14970   23  4.17-5.21   hebrew +0.47                       4.13
+a_ram                                stem      A      19669   27  4.49-5.17   hebrew +0.79                       4.82
+c_konec                              stem      A      10246   23  4.30-5.27   hebrew +0.60                       4.22
+h_vse_z_kotouce                      stem      A      26101   13  3.69-4.25   hebrew +-0.01                      4.23
+k2_kostra_slita                      stem      A      36818   16  3.67-4.08   hebrew +0.05                       4.46
+a_ram                                stem      B      42906   28  4.37-5.10   hebrew +0.67                       4.71
+b_vysoky_a_konec                     stem      B      33576   25  4.13-4.85   hebrew +0.43                       4.34
+c_konec                              stem      B      22302   25  4.25-5.23   hebrew +0.55                       4.17
+c2_koncovka                          stem      B      22302   30  5.09-6.03   hebrew +1.52                       5.15
+e_konec_a_pocet_e                    stem      B      22302   30  5.37-6.57   hebrew +1.67                       5.33
+e2_konec_a_jadro                     stem      B      22302   30  5.72-7.37   hebrew +2.44                       6.17
+e3_vysoky_a_pocet_e                  stem      B      22302   16  4.13-4.85   hebrew +0.43                       4.00
+f_kroky_k_ose                        stem      B      11368    5  4.30-5.09   hebrew +0.60                       3.94
+g_vnitrek                            stem      B      22302   30  5.25-6.57   hebrew +1.77                       5.42
+h_vse_z_kotouce                      stem      B      59514   13  3.71-4.28   hebrew +0.01                       4.22
+i_kroky_po_rade                      stem      B      54686   13  3.68-4.59   hebrew +-0.02                      4.14
+k_kostra                             stem      B      82122   22  3.96-4.86   hebrew +0.26                       4.75
+k2_kostra_slita                      stem      B      82122   16  3.52-4.12   hebrew +-0.18                      4.52
+d0_ram_kotoucem_prvni_kopie          stem      B      32002   10  3.91-4.81   hebrew +0.21                       4.07
+d_ram_kotoucem_o4_ctvrtina_e         stem      B      32002   15  4.13-5.01   hebrew +0.43                       4.28
+d_ram_kotoucem_o4_ctvrtina_jadro     stem      B      32002   15  4.22-4.93   hebrew +0.52                       4.34
+d_ram_kotoucem_kresleny_ctvrtina_e   stem      B      32338   14  4.09-4.82   hebrew +0.39                       4.21
+a2_ram_dve_abecedy                   stem      B      44604   30  4.79-5.19   hebrew +1.10                       5.28
+a2_ram_dve_abecedy [syllables]       stem      B      44604   30  5.11-6.10   italianmed +2.56                   5.99
+a2_ram_dve_abecedy [pairs]           stem      B      44604   30  4.55-5.51   italianmed +1.35                   5.50
+b2_vysoky_a_konec_dve_abecedy        stem      B      44604   30  3.44-4.09   hebrew +0.09                       4.34
+b2_vysoky_a_konec_dve_abecedy [syllables] stem      B      44604   30  2.87-2.90   italianmed +0.32                   4.53
+b2_vysoky_a_konec_dve_abecedy [pairs] stem      B      44604   30  3.50-4.02   italianmed +0.39                   5.49
+e4_konec_a_e_dve_abecedy             stem      B      44604   29  3.33-3.85   hebrew +-0.05                      4.30
+e4_konec_a_e_dve_abecedy [syllables] stem      B      44604   29  2.78-2.83   italianmed +0.23                   4.50
+e4_konec_a_e_dve_abecedy [pairs]     stem      B      44604   29  5.49-5.49   enhg +2.12                         5.51
+c3_konec_bez_y                       stem      B      12408   23  4.15-5.15   hebrew +0.45                       4.08
+c4_konec_dy_jako_y                   stem      B      22302   24  4.05-4.89   hebrew +0.35                       4.03

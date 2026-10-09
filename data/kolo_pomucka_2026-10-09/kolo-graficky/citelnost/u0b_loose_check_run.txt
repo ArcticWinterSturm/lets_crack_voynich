@@ -1,0 +1,11 @@
+## latin_herbarium_egerton747: 21000 letters held out; plain 3.01 bits a letter
+  one unit a letter, 25 units; loose solver: 3.00 bits, 100% of units right, 3 s
+    reads: ctionisseminisvelfoliorumeiuspotuidatomireproficitcontradoloremstomachiexfrigiditatevelven
+    strict solver: 3.01 bits; reads: ctionisseminisvelfoliorumeiuspotuidatomireproficitcontradolo
+  one to four units a letter, 48 units; loose solver: 3.00 bits, 100% of units right, 52 s
+    reads: ctionisseminisvelfoliorumeiuspotuidatomireproficitcontradoloremstomachiexfrigiditatevelven
+  one to four units a letter in a shuffled order; loose solver: 5.60 bits
+    reads: nemiiceittcitnttpbitseliuvnpnteaueueeasttauttertnsrpsermiadueeepsitsuuapeecaueehiaeineurae
+## the same text as forced syllables, 42000 letters; plain 2.44 bits
+  strict solver: 2.44 bits, 100% of letters right
+    reads: misenitihetebeneficihumuconataradoloremematiricisihexefirigiditateheteconataradoloremesepe

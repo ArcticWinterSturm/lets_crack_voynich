@@ -1,0 +1,14 @@
+K1 on the leaf, first sign in front and last sign at the end (sh as s): 2 of 15 (sals saly); groups dealt anew (400 deals): fits -> deals {0: 352, 1: 47, 2: 1}
+
+K2, the middle with the sign, signs as the task gives them:
+  x        with ol: 3 of 3 (ykeol doly qolsa); ol is in 3 of the 15 words; so many or more when the groups are dealt anew: 0.2% of the deals
+  sh       with al: 2 of 2 (sals saly); al is in 6 of the 15 words; so many or more when the groups are dealt anew: 14.3% of the deals
+  y and o  with ar: 2 of 3 (rary qor fary); ar is in 4 of the 15 words; so many or more when the groups are dealt anew: 15.4% of the deals
+
+K2, the middle with the sign, without the y under saly and the o alone under fary:
+  x        with ol: 3 of 3 (ykeol doly qolsa); ol is in 3 of the 15 words; so many or more when the groups are dealt anew: 0.2% of the deals
+  sh       with al: 2 of 2 (sals saly); al is in 6 of the 15 words; so many or more when the groups are dealt anew: 14.3% of the deals
+  y and o  with ar: 1 of 2 (rary qor); ar is in 4 of the 15 words; so many or more when the groups are dealt anew: 47.6% of the deals
+
+K4, the kinds dealt among the nine places, by the transliteration (seven f, two p): 36 ways; the most that can agree is 9 of 9, reached by 1 of them
+K4, the kinds dealt among the nine places, pchchy taken by its shape (eight f, one p): 9 ways; the most that can agree is 8 of 9, reached by 2 of them

@@ -1,0 +1,40 @@
+== under: strictly ==
+r? is r, hooks as transliterated
+  first glyph: 11 of 11 (missing -); four other places: usually 2 to 6, so many or more in 27 of 2380; ring 4 dealt anew: usually 5 to 8, so many or more in 8 of 400
+  whole words: 5 of 15 (rary sals dary saly fary); four other places: usually 1 to 2, so many or more in 40 of 2380; ring 4 dealt anew: usually 1 to 3, so many or more in 13 of 400
+r? is r, hooks all s
+  first glyph: 11 of 11 (missing -); four other places: usually 3 to 6, so many or more in 27 of 2380; ring 4 dealt anew: usually 6 to 8, so many or more in 5 of 400
+  whole words: 5 of 15 (rary sals dary saly fary); four other places: usually 0 to 2, so many or more in 27 of 2380; ring 4 dealt anew: usually 0 to 2, so many or more in 13 of 400
+r? is r, hooks all r
+  first glyph: 7 of 11 (missing sals saly salf saiin); four other places: usually 2 to 4, so many or more in 27 of 2380; ring 4 dealt anew: usually 4 to 6, so many or more in 22 of 400
+  whole words: 4 of 15 (rary dary fary raral); four other places: usually 1 to 2, so many or more in 27 of 2380; ring 4 dealt anew: usually 1 to 2, so many or more in 31 of 400
+r? left out, hooks as transliterated
+  first glyph: 9 of 11 (missing rary raral); four other places: usually 2 to 6, so many or more in 102 of 2380; ring 4 dealt anew: usually 5 to 8, so many or more in 70 of 400
+  whole words: 4 of 15 (rary sals dary saly); four other places: usually 0 to 2, so many or more in 196 of 2380; ring 4 dealt anew: usually 1 to 3, so many or more in 57 of 400
+r? left out, hooks all s
+  first glyph: 9 of 11 (missing rary raral); four other places: usually 2 to 6, so many or more in 27 of 2380; ring 4 dealt anew: usually 5 to 8, so many or more in 20 of 400
+  whole words: 4 of 15 (rary sals dary saly); four other places: usually 0 to 2, so many or more in 196 of 2380; ring 4 dealt anew: usually 0 to 2, so many or more in 32 of 400
+r? left out, hooks all r
+  first glyph: 7 of 11 (missing sals saly salf saiin); four other places: usually 2 to 4, so many or more in 27 of 2380; ring 4 dealt anew: usually 4 to 6, so many or more in 20 of 400
+  whole words: 3 of 15 (rary dary raral); four other places: usually 1 to 2, so many or more in 196 of 2380; ring 4 dealt anew: usually 1 to 2, so many or more in 82 of 400
+
+== under: within 3 degrees ==
+r? is r, hooks as transliterated
+  first glyph: 11 of 11 (missing -); four other places: usually 4 to 8, so many or more in 33 of 2380; ring 4 dealt anew: usually 7 to 9, so many or more in 32 of 400
+  whole words: 5 of 15 (rary sals dary saly fary); four other places: usually 1 to 2, so many or more in 40 of 2380; ring 4 dealt anew: usually 2 to 4, so many or more in 37 of 400
+r? is r, hooks all s
+  first glyph: 11 of 11 (missing -); four other places: usually 4 to 8, so many or more in 60 of 2380; ring 4 dealt anew: usually 6 to 9, so many or more in 15 of 400
+  whole words: 5 of 15 (rary sals dary saly fary); four other places: usually 0 to 2, so many or more in 27 of 2380; ring 4 dealt anew: usually 1 to 3, so many or more in 26 of 400
+r? is r, hooks all r
+  first glyph: 7 of 11 (missing sals saly salf saiin); four other places: usually 3 to 5, so many or more in 96 of 2380; ring 4 dealt anew: usually 4 to 6, so many or more in 54 of 400
+  whole words: 4 of 15 (rary dary fary raral); four other places: usually 1 to 2, so many or more in 27 of 2380; ring 4 dealt anew: usually 2 to 3, so many or more in 52 of 400
+r? left out, hooks as transliterated
+  first glyph: 9 of 11 (missing rary raral); four other places: usually 3 to 7, so many or more in 146 of 2380; ring 4 dealt anew: usually 6 to 9, so many or more in 140 of 400
+  whole words: 4 of 15 (rary sals dary saly); four other places: usually 0 to 2, so many or more in 196 of 2380; ring 4 dealt anew: usually 2 to 4, so many or more in 110 of 400
+r? left out, hooks all s
+  first glyph: 9 of 11 (missing rary raral); four other places: usually 4 to 7, so many or more in 60 of 2380; ring 4 dealt anew: usually 6 to 8, so many or more in 51 of 400
+  whole words: 4 of 15 (rary sals dary saly); four other places: usually 0 to 2, so many or more in 196 of 2380; ring 4 dealt anew: usually 1 to 3, so many or more in 61 of 400
+r? left out, hooks all r
+  first glyph: 7 of 11 (missing sals saly salf saiin); four other places: usually 3 to 5, so many or more in 60 of 2380; ring 4 dealt anew: usually 4 to 6, so many or more in 51 of 400
+  whole words: 3 of 15 (rary dary raral); four other places: usually 1 to 2, so many or more in 196 of 2380; ring 4 dealt anew: usually 2 to 3, so many or more in 146 of 400
+

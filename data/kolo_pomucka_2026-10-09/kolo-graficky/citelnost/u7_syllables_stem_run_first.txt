@@ -1,0 +1,11 @@
+# check: the Latin herbal wrapped by W3, 21000 words, 40 units; Latin syllables themselves 3.71 bits
+  strict solver: 6.61 bits a unit, 8% of units right (o and u share a count of e, so not all can be)
+  reads: hi hu ro di hi si ra he ho le co nu mu he tu su ma cu tu su si hu hi na nu te se ne ha ni ti co ne te re la ri ha mi te ci ca co ru mu su si ha ma ce no ni ci hi si ra si ha hi cu
+
+# the book, form stem, hands 2 and 3: 22302 words
+  bits a unit, strict solver, real order / shuffled order: latin (itself 3.71), italianmed (itself 4.41), occitan (itself 4.40)
+
+## the end and the count of e: 40 units kept apart
+  6.42 / 6.47   5.92 / 5.90   5.76 / 5.79
+  the stream starts: y1 r0 y0 d0 y1 dy1 aiin0 o0 y1 dy2 y2 dy1 dy1 dy0 dy2 s0 aiin0 y0 dy1 y0 dy2 dy1 l0 y0
+  reads, Latin syllables: se hu re ni se ha he le se li de ha ha ne li ci he re ha re li ha te re de ci he ci ha su ha ha ha li he si ci ne he ha li li ci re he ha li ha se ha ha le ha me mu su ci he la pe

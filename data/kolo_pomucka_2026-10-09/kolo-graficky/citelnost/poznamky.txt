@@ -1,0 +1,290 @@
+# Čitelnost: dá některé rozbalení čitelný text? (druhé kolo, směr „citelnost“, noc na 9. 10. 2026)
+
+Pracovní hypotéza říká, že psané slovo je zabalené: nese jedno nebo pár písmen z kotouče a zbytek je obal podle čtvrtiny a přepsaný spoj se sousedem. Postavila jsem dvaadvacet konkrétních rozbalení slova na „písmena z kotouče“ (tři z nich jsou táž rozbalení čtená jako dvě abecedy), každé vypsala na prvních deseti řádcích listu f66r a na dvou odstavcích lázní (f78r) a receptů (f103r), podívala se na ně a pustila nad nimi lamač záměny, který v projektu je. Navazuju na přerušený běh téhož směru z 3:21 až 3:28 (z něj je deset rozbalení v `cit.py`, `breaker.py`, kontrola `u0` a první výpis `u1`). Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+
+**Jednou větou:** nečte se žádné z dvaadvaceti rozbalení, v žádném z devíti jazyků, nad žádnou ze tří podob textu ani u ruky 1; kde lamač dá skóre na hladině jazyka, dá totéž textu bez obsahu nebo proudu s pořadím slov zamíchaným, a proč to nejde, je vidět okem: každá část slova, která by měla být písmeno, má jednu hodnotu u pětiny až třetiny slov a ta jde v řadách za sebou.
+
+## Odpověď na otázku RemoteFox („vrací to teda fungující data?“)
+
+Ne. Rozbalit slovo na konec, na rám, na vysoký znak s koncem, na konec s číslem čtvrtiny ani na rám přečtený kotoučem o čtyři místa nedá proud, který by se četl. Latina zabalená týmž pravidlem pozpátku se tímtéž postupem přečte celá (100 %, 100 % a 85 % jednotek), takže to není slepota nástroje.
+
+## Co je vidět okem
+
+Ukázka je 58 řádků, 451 slov: prvních deset řádků f66r, dva odstavce f78r, dva odstavce f103r (`u1_look_run.txt`, `u2_disk_and_set_run.txt`; počty `u8_look_counts_run.txt`). Bez znaku navíc před prvním slovem řádku.
+
+| rozbalení | jednotek | různých | nejčastější jednotka | nejdelší řada stejných za sebou |
+|---|---|---|---|---|
+| (a) rám: první znak a konec | 866 | 22 | `dy` 160 | 3 |
+| (b) vysoký znak a konec | 712 | 18 | `k` 188 | 4 |
+| (c) jen konec | 451 | 17 | `dy` 160 | 7 |
+| (c2) koncovka, jak ji řeže projekt | 451 | 24 | `edy` 98 | 4 |
+| (c3) konec, slova na `-y` a `-dy` jako výplň | 210 | 15 | `l` 63 | 5 |
+| (c4) konec, `dy` čteno jako `y` | 451 | 16 | `y` 241 | 10 |
+| (d0) rám přes kotouč o čtyři místa, první kopie znaku | 652 | 10 | `l` řady 270 | 8 |
+| (d) rám přes kotouč o čtyři místa, čtvrtina podle počtu `e` | 652 | 14 | znak v té čtvrtině není: 161 | 6 |
+| (d) totéž, čtvrtina podle jádra | 652 | 15 | znak v té čtvrtině není: 196 | 7 |
+| (d) kolo, jak je nakreslené, čtvrtina podle počtu `e` | 658 | 13 | znak v té čtvrtině není: 148 | 7 |
+| (e) konec a počet `e` | 451 | 36 | `dy` s jedním `e` 101 | 4 |
+| (e2) konec a jádro | 451 | 46 | `dy` s vysokým znakem 78 | 3 |
+| (e3) vysoký znak a počet `e` za ním | 451 | 10 | žádný vysoký znak 184 | 10 |
+| (f) kroky k ose | 267 | 5 | `k` 96 | 6 |
+| (g) jen vnitřek | 451 | 131 | prázdný 81 | 3 |
+| (h) všechny znaky, které kotouč nese | 1273 | 13 | `y` 263 | 2 |
+| (i) kroky po řadě | 1197 | 11 | `y` 263 | 2 |
+| (k) kostra | 1606 | 20 | `y` 263 | 2 |
+| (k2) kostra se slitými volnými tvary | 1606 | 16 | `y` 263 | 2 |
+| latina, písmeno za slovo | 451 | 20 | `i` 63 | 2 |
+| latina, slabika za slovo | 451 | 64 | `he` 32 | 2 |
+
+Jak to vypadá na řádcích:
+
+```
+(c) f78r, ř. 7 až 9     l dy dy dy l dy dy s | dy dy ar dy dy dy dy y | dy dy dy d aiin dy dy dy
+(a) f66r, 5. řádek      q·dy  q·dy  q·dy  q·ar  sh·y  q·dy  o·dy  k·y
+(b) f66r, 2. řádek      r  k·y  k·dar  k·l  k·dy  k·dy  k·l  k·dy  k·d
+(e) f78r, ř. 4          dy2 dy1 dy1 dy1 ar0 dy1 m0
+(h) f78r, ř. 4          o·k·d·y  o·k·d·y  d·y  t·d·y  o·t·ar  o·l·k·d·y  d·m
+(k) f78r, ř. 4          q·o·k·y  q·o·k·y  sh·y  t·ch·y  o·t·a·r  o·l·k·y  d·a·m
+(d) f78r, ř. 5          l  l  170·x  l  l  t  y·l
+```
+
+- **Opakují se skupiny?** Ano, a celé: tatáž jednotka nebo táž dvojice stojí třikrát až sedmkrát za sebou. V latině nejde stejné písmeno za sebou víc než dvakrát.
+- **Střídá se něco jako samohlásky a souhlásky?** U (h), (i) a (k) stojí `o` a `y` na krajích skoro každého slova (`o·k·d·y`), takže to tak vypadá; u (a), (b) a (e) se dvě abecedy střídají proto, že jsem slovo na dvě jednotky rozřízla já.
+- **Krátká častá slova?** Po (k) `ch·y`, `sh·y`, `d·y`, `o·l`, `o·r`, `a·r`. Jsou to krátká slova knihy, rozbalení k nim nic nepřidá.
+- **Rám přes kotouč (d):** čtvrtina, kterou říká vnitřek slova, na čtvrtém prstenci hledaný znak často nemá: 161 ze 652 rámových znaků ukázky (196 při čtvrtině podle jádra, 148 ze 658 na nakresleném kole). `aiin`, `ar`, `dar`, `m`, `k`, `t` a `f` stojí na čtvrtém prstenci každé jen jednou, a v textu stojí za každým vnitřkem.
+
+## Lamač: jak ho čtu a čemu z něj věřím
+
+Je to hledání projektu (`scripts/substitution_solver.py`, beze změny), jen model jazyka je postavený z textu bez mezer, protože proud jednotek mezery slov nemá. Devět jazyků: latina (herbář Egerton 747), italština (Aldobrandino), stará čeština, raná nová horní němčina, kastilština, okcitánština, hebrejština, arabština, řečtina. Text rukou 2 a 3 (22 302 slov), u čtyř rozbalení i ruky 1 (10 246 slov).
+
+Kontroly, bez kterých by čísla nic neříkala:
+
+- **Přísný lamač čte latinu bez mezer** (`u0_breaker_check_run.txt`): 21 000 písmen, 3,01 bitu na písmeno, tolik co jazyk sám (3,01), 100 % písmen správně; tatáž písmena zamíchaná 5,56.
+- **Volný lamač (víc jednotek jedno písmeno) se v první podobě zhroutil:** všechno přiřadil jednomu písmenu (`xxxx…`, římské číslice ve vzoru; 1,79 bitu; `u4_test_run.txt`). Přidala jsem podmínku, že písmena musí vycházet tak často jako v jazyce. Pak čte latinu s jedním až čtyřmi znaky na písmeno (48 znaků) na 100 % a zamíchanou ne (5,60; `u0b_loose_check_run.txt`).
+- **Dvě abecedy, které se střídají, volný lamač nečte** (4 % správně). Pro ně beru písmena jazyka označená místem v páru; to je pak obyčejná záměna a přísný lamač ji přečte na 100 % (`u5_forward_run.txt`). To hledání má dva konce: buď klíč najde (3,0 až 3,8), nebo uvízne kolem 5,3 až 5,6.
+- **Proud o 11 až 24 znacích dostane hladinu jazyka, ať říká cokoli.** Slitá kostra má pod hebrejštinou 3,52 bitu, hebrejština sama 3,70. Text návodu pro písaře, který má stavbu slov knihy a žádný obsah (`scripts/gen_e.py`), dostane stejným postupem 3,63 (kniha ve stejné abecedě 3,66; `u6_no_content_1_run.txt`). To skóre je stavba slova.
+- **Dvě jednotky na slovo:** souhlásky a samohlásky se střídají i v jazyce, takže rozříznuté slovo vyjde blízko jazyku samo. Co text má a stavba slova ne, je vazba slova na další slovo. Proto proud čtu ještě jednou s pořadím slov zamíchaným a týmž klíčem: latina zabalená po dvou písmenech tím ztratí 2,05 bitu (3,04 → 5,09), po slabikách 0,86 (2,45 → 3,31; `u10_word_shuffle_stem_run.txt`).
+- **Zkouška „slovo je slabika jako celek“ nemá sílu:** na latině zabalené po slabikách trefil lamač 8 % jednotek a s devětkrát delším hledáním 18 % (`u7_syllables_stem_run_first.txt`, `u7_syllables_check_run.txt`). Nic z ní nevyvozuju.
+
+„Čte se“ tedy znamená: skóre na hladině jazyka, ukázka je čitelná, a kontrola bez obsahu nebo se zamíchanými slovy dopadne výrazně hůř. To nesplnilo nic.
+
+## Lamač nad rozbaleními
+
+Text rukou 2 a 3, jak je psán bez znaku řádku (`u4_stem_B_*_run.txt`, tabulka `u12_table.py`). Bity na jednotku od nejlepšího jazyka po nejhorší; jazyky samy mají 2,93 až 3,70. Nejblíž jazyku vyjde pokaždé hebrejština, která má vlastní hladinu nejvýš (3,70). Kontrola je tentýž proud zamíchaný, není-li řečeno jinak.
+
+| rozbalení | jednotek, různých | přísný lamač | nejblíž jazyku | kontrola | čte se |
+|---|---|---|---|---|---|
+| (a) rám | 42 906, 28 | 4,37 až 5,10 | o 0,67 nad | 4,71 | ne |
+| (b) vysoký znak a konec | 33 576, 25 | 4,13 až 4,85 | o 0,43 nad | 4,34 | ne |
+| (c) konec | 22 302, 25 | 4,25 až 5,23 | o 0,55 nad | 4,17 | ne |
+| (c2) koncovka | 22 302, 30 | 5,09 až 6,03 | o 1,52 nad | 5,15 | ne |
+| (c3) konec bez slov na `-y` | 12 408, 23 | 4,15 až 5,15 | o 0,45 nad | 4,08 | ne |
+| (c4) konec, `dy` jako `y` | 22 302, 24 | 4,05 až 4,89 | o 0,35 nad | 4,03 | ne |
+| (e) konec a počet `e` | 22 302, 30 | 5,37 až 6,57 | o 1,67 nad | 5,33 | ne |
+| (e2) konec a jádro | 22 302, 30 | 5,72 až 7,37 | o 2,44 nad | 6,17 | ne |
+| (e3) vysoký znak a počet `e` | 22 302, 16 | 4,13 až 4,85 | o 0,43 nad | 4,00 | ne |
+| (f) kroky k ose | 11 368, 5 | 4,30 až 5,09 | o 0,60 nad | 3,94 | ne; pět jednotek abecedu nedá |
+| (g) vnitřek | 22 302, 30 nejčastějších | 5,25 až 6,57 | o 1,77 nad | 5,42 | ne |
+| (h) všechny znaky kotouče | 59 514, 13 | 3,71 až 4,28 | hebrejština, o 0,01 nad | text bez obsahu 3,53, kniha 3,61 | ne |
+| (i) kroky po řadě | 54 686, 13 | 3,68 až 4,59 | hebrejština, o 0,02 pod | text bez obsahu 3,59, kniha 3,65 | ne |
+| (k) kostra | 82 122, 22 | 3,96 až 4,86 | o 0,26 nad | text bez obsahu 3,63, kniha 3,78 | ne |
+| (k2) kostra slitá | 82 122, 16 | 3,52 až 4,12 | hebrejština, o 0,18 pod | text bez obsahu 3,63, kniha 3,66 | ne |
+| (d0) rám přes kotouč, první kopie | 32 002, 10 | 3,91 až 4,81 | o 0,21 nad | 4,07 | ne |
+| (d) o čtyři místa, čtvrtina podle `e` | 32 002, 15 | 4,13 až 5,01 | o 0,43 nad | 4,28 | ne |
+| (d) o čtyři místa, čtvrtina podle jádra | 32 002, 15 | 4,22 až 4,93 | o 0,52 nad | 4,34 | ne |
+| (d) nakreslené kolo, čtvrtina podle `e` | 32 338, 14 | 4,09 až 4,82 | o 0,39 nad | 4,21 | ne |
+
+Ukázky čtení pod latinou jsou všude téhož druhu: `iareauiiitainnniiienseateeiaenndiuseneteiniiiiinutameeetinnee…` ((d) o čtyři místa), `ietseoadlcesepieoispisspisadmiepeisaoeosstusisstsosiusnreadmi…` ((k2)).
+
+Rozbalení o dvou jednotkách na slovo jako dvě abecedy (`u4_stem_B_6_run.txt`, `u10_word_shuffle_stem_run.txt`, `u10_word_shuffle_stem_pairs_run_first.txt`); v závorce jazyk sám:
+
+| rozbalení, čteno jako | jak je psáno | slova zamíchaná, týž klíč | jazyk sám | zabalená latina: psáno, zamícháno |
+|---|---|---|---|---|
+| (a) rám, dvě písmena (písmena v páru) | 4,67 | 4,86 | 3,03 | 3,04 a 5,09 |
+| (a) rám, souhláska a samohláska | 5,37 | 5,52 | 2,41 | 2,45 a 3,31 |
+| (b) vysoký znak a konec, písmena v páru | 3,48 | 3,47 | 3,03 | 3,04 a 5,09 |
+| (b) vysoký znak a konec, souhláska a samohláska | 2,90 | 2,98 | 2,41 | 2,45 a 3,31 |
+| (e) konec a počet `e`, souhláska a samohláska | 2,83 | 2,88 | 2,41 | 2,45 a 3,31 |
+
+- **(a)** se nečte ani jedním způsobem.
+- **(b) a (e)** vyjdou blízko jazyku (o 0,4 až 0,5 bitu nad ním), ale se slovy zamíchanými vyjdou stejně (rozdíl do 0,08; skutečný text ztratí 0,86 až 2,05). Blízkost dělá to, že první abeceda má pět znaků (žádný, `k`, `t`, `p`, `f`) nebo čtyři (počet `e`) a lamač je položí na samohlásky. Ukázka (b) pod latinou po slabikách: `atinitolutuhicomitihatihehihehificetehitahihisititificifahifehahehahicidifi…`; (e): `hinehebehisitepehisahasisisesacetehesihesasirehehacetecesicisisisisatele…`. Nečte se.
+- Pět znaků vysokého znaku a čtyři počty `e` navíc nejsou rozdané jako samohlásky: žádný vysoký znak má v ukázce 190 slov ze 451, `k` 188 a `t`, `p` a `f` dohromady 73; žádné `e` má 240 slov ze 451.
+
+Další podoby textu a ruka 1 (přísný lamač, od nejlepšího jazyka po nejhorší):
+
+| rozbalení | slova rozdělená na samostatná (25 085 slov) | kusy bez jádra přilepené k dalšímu slovu (22 489) | ruka 1 (10 246) |
+|---|---|---|---|
+| (a) rám | 4,40 až 5,05 | 4,44 až 5,13 | 4,49 až 5,17 |
+| (b) vysoký znak a konec | 4,19 až 4,91 | 4,13 až 4,88 | nepuštěno |
+| (c) konec | 4,29 až 5,28 | 4,30 až 5,33 | 4,30 až 5,27 |
+| (c3) konec bez slov na `-y` | 4,17 až 5,21 | 4,23 až 5,18 | nepuštěno |
+| (e) konec a počet `e` | 5,36 až 6,51 | 5,41 až 6,61 | nepuštěno |
+| (h) všechny znaky kotouče | 3,71 až 4,28 | 3,71 až 4,28 | 3,69 až 4,25 |
+| (k2) kostra slitá | 3,52 až 4,12 | 3,52 až 4,12 | 3,67 až 4,08 |
+
+Nikde se nic nečte. U (h) a (k2) je proud ve všech třech podobách skoro týž, řez slov jejich znaky nemění. Ostatní rozbalení běžela jen nad první podobou; opatrný a volný řez korpusu jsem nepouštěla vůbec.
+
+Konec proti jednomu textu z každé jazykové skupiny (`u9_all_groups_c_run.txt`): 79 skupin. Nejblíž zůstal proud 0,31 bitu nad jazykem (amharština, slabičné písmo, kde třicet znaků modelu pokryje jen část písma), pak hebrejština (0,49), judeoarabština (0,57) a furlanština (0,72). Ukázky jsou řady jednoho znaku (`slscsiedsisiiiiresisiiassreririiiieorie…`). Nečte se v žádné.
+
+Konec proti jazykům, ve kterých jsou všechny samohlásky jeden znak (`u11_vowels_merged_run.txt`; kontrola na latině 100 %, jazyk sám 2,41): konec 4,47 až 5,47 bitu proti 2,32 až 2,77 u šesti jazyků psaných latinkou, zamíchaný 4,45 až 5,32; koncovka 5,12 až 6,83; konec bez slov na `-y` 4,45 až 4,77. Nečte se.
+
+## Proč to nejde číst
+
+1. **Jedna hodnota má třetinu slov.** V ukázce nese konec `dy` 160 slov ze 451 a jde až sedmkrát za sebou; nejčastější písmeno stejně dlouhého kusu latiny stojí 63krát a za sebou nejvýš dvakrát. Čtvrtina na tom nic nezmění: ať se střídá jakkoli, pokud ji nevybírá samo písmeno a v jedné čtvrtině znamená jedno písmeno vždy tentýž znak, nemůže být žádný znak častější než nejčastější písmeno jazyka. Totéž platí pro konec s číslem čtvrtiny (`dy` s jedním `e` 101 ze 451; nejčastější slabika latiny 32 ze 451). A když se `dy` čte jako `y`, jak říká první řádek listu, má `y` 241 slov ze 451 a jde až desetkrát za sebou.
+2. **Ani když jsou slova na `-y` výplň.** Bez nich zbude 210 jednotek, `l` z nich má 63 a jde pětkrát za sebou. Lamač nečte.
+3. **Ani když konec nerozlišuje samohlásky.** Všechny samohlásky latiny dohromady by tu třetinu daly, ale lamač proti takové latině nečte a pořadí konců je mu stejně dobré jako zamíchané.
+4. **Slovo má málo dílů a jdou spolu.** Vysoký znak je `k` u 188 slov ze 451 a žádný u 190; první znak je skoro vždy jeden ze šesti (`o`, `q`, `ch`, `sh`, `d`, `y`). Dvojice dílů vyjde blízko jazyku jen proto, že se dvě malé abecedy střídají; se slovy zamíchanými vyjde stejně.
+
+## Jediné místo, kde je totéž napsáno dvakrát (T3), říká, co je obal
+
+![Začátek třetího prstence nad prvním řádkem listu](obr_t3_kolo_a_list.jpg)
+
+Kolo má `daiin otey ofchey`, list `pdaiin oteedy opchedy`. Na listu je navíc znak před prvním slovem, druhé `e` a `d` před koncovým `y`; `f` je `p`. Stejný zůstává první znak, vysoký znak, lavice a konec. Počet `e` jsem si ověřila na zvětšeném výřezu (`t3_otey_oteedy_zoom.jpg`): kolo má v `otey` jedno, list v `oteedy` dvě a za nimi `d`.
+
+Co rozbalení dá pro tři slova kola a tři slova listu (`u2_disk_and_set_run.txt`):
+
+| rozbalení | `otey` proti `oteedy` | `ofchey` proti `opchedy` | stejně |
+|---|---|---|---|
+| (a) rám | `o·y`, `o·dy` | `o·y`, `o·dy` | 1 ze 3; 3 ze 3, když se `dy` čte jako `y` |
+| (b) vysoký znak a konec | `t·y`, `t·dy` | `f·y`, `p·dy` | 1 ze 3; 3 ze 3 s `dy` jako `y` a `p` jako `f` |
+| (c) konec | `y`, `dy` | `y`, `dy` | 1 ze 3; 3 ze 3 s `dy` jako `y` |
+| (e) konec a počet `e` | `y1`, `dy2` | `y1`, `dy1` | 1 ze 3; 2 ze 3 s `dy` jako `y` |
+| (g) vnitřek | `te`, `tee` | `fche`, `pche` | 1 ze 3 |
+| (h) znaky kotouče | `o·t·y`, `o·t·d·y` | `o·f·y`, `o·p·d·y` | 1 ze 3 |
+| (i) kroky po řadě | `o·169·y`, `o·f·d·y` | `o·f·y`, `o·f·d·y` | 1 ze 3 |
+| (d) o čtyři místa, čtvrtina podle `e` | `y·l`, `∅·o` | `y·l`, `y·l` | 2 ze 3 |
+| (k) kostra | `o·t·y`, `o·t·y` | `o·f·ch·y`, `o·f·ch·y` | 3 ze 3 (pravidlo je z těch tří slov opsané) |
+
+Počet `e` se mezi kolem a listem mění u jednoho slova ze tří a u dvou ne. Jako značka čtvrtiny celého řádku tedy nesedí; jako značka čtvrtiny slova by musel list psát druhé slovo v jiné čtvrtině než kolo.
+
+Značky před slovem (T2) a znaky vedle slova sloupce (T1) z žádného rozbalení nepadají. „Všechny značky jsou mezi jednotkami slova“: (a) 1 z 20 (`o d` a `okeeod`) a 1 z 15 (`f f` a `salf`), (c) 0 z 20 a 1 z 15, (h) 2 z 20 a 1 z 15, (k) 2 z 20 a 1 z 15, (k2) 3 z 20 a 1 z 15, rozbalení přes kotouč 0 až 1 z 20 a 0 z 15. „Aspoň jedna“: nejvýš 8 z 20 a 8 z 15, a jsou to známé prosakující znaky (`y`, `s`, `f`, `o`).
+
+## Dopředu: `aqua` a latinská věta
+
+Tři rozbalení puštěná pozpátku (`u5_forward_run.txt`). **Tabulky písmeno → buňka jsou vymyšlené** (nejčastější písmeno latiny dostane nejčastější buňku knihy a tak dál); z nakresleného kola je četly směry „latina“ a „ram“ prvního kola a text z toho nevyšel. Slova jsou slova knihy, která tu buňku mají, vybraná tak, aby držel šev (po slově se stejným posledním znakem). Jde jen o tvar a o to, jestli to lamač přečte zpět.
+
+- **W1, konec nese písmeno** (písmeno na slovo). `aqua` (píše se `aqa`, `u` po `q` ne) → `olaiin shed aiin`. Věta `aloen calide et sicce complexionis est in secundo gradu aloen ex suco herbe fit` → `oldaiin ol olshdy shckhy okeey chol chodaiin ol lchedy or chckhy oky kar shedain shedy lol cheol oty lol chdy qokeedy olor ol shckhy qokan chedy qody qokeey lchedy …` (66 slov za 66 písmen). Lamač čte zpět 100 % (3,02 bitu, jazyk 3,01): `uinumuelaqadecoctionisseminiseiuscitosanabitur…`.
+- **W2, rám nese dvě písmena.** `aqua` → `chsh* chdaiin` (hvězdička: takové slovo kniha nepíše). Věta → `chan yteey ashyteed charan olk qokchy shor otchod sokcheey saino kchee tchy cphedy ykeeos or …` (33 slov). Slov, která kniha nepíše, je 540 z 10 500. Zpět 100 % lamačem pro písmena v páru (3,04).
+- **W3, konec je souhláska a počet `e` samohláska** (slabika na slovo). `aqua` → `ykeeedy eee`. Věta → `dcheeokeody okeees ody qotar lkeeedam ches aiiiro pchdy lky qokedain am chokam …`. Slov, která kniha nepíše, je 66 z 21 000. Zpět 85 % (`o` a `u` sdílejí jeden počet `e`): `huhinumuhuhelehaqadecacitihanisiseminisihehihusucitasanabituru…`.
+
+Zabalená latina vedle knihy, jen buňky (W1 a tři řádky f78r):
+
+```
+latina    al edy eey al eedy al y l aiin | d aiin r y ol dy ol ar edy | dy eey edy ain ain y eedy edy eey
+kniha     edy eedy eedy edy al edy ey n | y eedy y eedy ey edy ol r | or edy ol dy edy l edy edy
+```
+
+Slova i šev jsou v zabalené latině zděděné z knihy, takže řádek vypadá jako kniha. Liší se jedním: v knize nese polovinu řádku jedna buňka.
+
+## Kandidáti
+
+Každý je postup čtení. „Sedí“ je počet na sadě; lamač říká jen čte, nebo nečte.
+
+### K1. Kostra: co kolo a list píšou stejně (jedno místo)
+
+1. Ze slova škrtni všechna `e`.
+2. Škrtni `d`, které stojí mezi `e` a koncovým `y`.
+3. `p` čti jako `f`; znak před prvním slovem řádku nech stranou.
+4. Co zbylo (první znak, vysoký znak, lavice, konec), ber jako písmena slova.
+
+**Příklad:** kolo `otey` → `o t y`; list `oteedy` → pryč `ee` a `d` → `o t y`. Kolo `ofchey` → `o f ch y`; list `opchedy` → `o f ch y`. Řádek f78r `qokeedy qokedy shedy tchedy otar olkedy dam` → `qoky qoky shy tchy otar olky dam`.
+
+**Sedí:** T3 3 ze 3, ale pravidlo je z těch tří slov opsané. T2 2 z 20 celé značky (`okeeod`, `lkeeol`), T1 1 z 15 (`salf`).
+
+**Nesedí:** lamač nečte (latina 3,96 až 4,11 proti 3,01; hebrejština 3,52 až 3,96 proti 3,70, a text bez obsahu dostane 3,63). Po škrtnutí je text ještě chudší: `qoky qoky`.
+
+**Co by ho zabilo:** druhé místo, kde kolo a list (nebo dvě čtvrtiny kola) píšou totéž, a po škrtnutí nevyjde totéž. Jako pravidlo o obalu by ho zabila dvě slova, která se liší jen počtem `e` a prokazatelně znamenají různé věci.
+
+**K čemu je:** ne jako čtení, ale jako mez pro ostatní směry: postup, který bere počet `e`, `d` před `y` nebo `f` proti `p` jako to, co nese zprávu, musí vysvětlit první řádek listu.
+
+### K2. Konec nese písmeno (nic)
+
+1. Najdi konec slova tak, jak ho čtvrtý prstenec nese vcelku: `aiin`, `ar`, `dar`, `y`, `l`, `r`, `m`, `s`, `o`, `d`; `dy` ber zvlášť, nebo jako `y` (zkoušela jsem obojí).
+2. Začátek (šev) a jádro (čtvrtinu) zahoď.
+3. Konce čti za sebou přes mezery, řádek po řádku.
+
+**Příklad:** f66r, 2. řádek `sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd` → `r y dar l dy dy l dy d`.
+
+**Sedí:** T3 3 ze 3 s `dy` jako `y`. T1 1 z 15, T2 0 z 20.
+
+**Nesedí:** lamač nečte v žádném z devíti jazyků ani v žádné ze 79 jazykových skupin, nad žádnou podobou textu, ani s `dy` jako `y`, ani bez slov na `-y`, ani se slitými samohláskami; pořadí konců je lamači stejně dobré jako zamíchané. `dy` u 160 slov ze 451, až sedmkrát za sebou.
+
+**Zabilo ho:** bod 1 oddílu „Proč to nejde číst“.
+
+### K3. Rám nese dvě písmena (nic)
+
+1. Vezmi první znak slova a jeho konec.
+2. Vnitřek zahoď.
+3. Dvojice čti za sebou.
+
+**Příklad:** značky `o d` → `okeeod` → `o·d`. f66r, 5. řádek `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` → `q·dy q·dy q·dy q·ar sh·y q·dy o·dy k·y`.
+
+**Sedí:** T2 1 z 20 (`o d`), T1 1 z 15 (`salf`), T3 3 ze 3 s `dy` jako `y`.
+
+**Nesedí:** lamač nečte ani jako jedna abeceda, ani jako dvě; tatáž dvojice třikrát za sebou.
+
+### K4. Rám přečtený kotoučem o čtyři místa, čtvrtinu říká vnitřek (nic)
+
+1. Čtvrtý prstenec otoč o čtyři místa po směru hodin (jeho `v` pod `v` řady).
+2. Spočítej `e` ve slově: žádné je první čtvrtina, jedno druhá, dvě třetí, tři čtvrtá.
+3. První znak a konec slova najdi na čtvrtém prstenci v té čtvrtině.
+4. Přečti znak řady nad ním.
+
+**Příklad:** `otey` (jedno `e`, druhá čtvrtina): `o` tam stojí pod `y` řady, `y` pod `l` → `y l`. `oteedy` (dvě `e`, třetí čtvrtina): `o` ve třetí čtvrtině na prstenci není, `y` stojí pod `o` → nic a `o`.
+
+**Sedí:** T3 2 ze 3, T2 0 z 20, T1 0 z 15.
+
+**Nesedí:** 161 ze 652 rámových znaků ukázky v udané čtvrtině na prstenci není; lamač nečte.
+
+**Zabilo ho:** `aiin`, `ar`, `dar`, `m`, `k`, `t`, `f` jsou na čtvrtém prstenci jednou, v textu za každým vnitřkem.
+
+### K5. Konec a počet `e` jako slabika (nic)
+
+1. Konec slova je souhláska (znak kotouče).
+2. Počet `e` je samohláska (čtvrtina).
+3. Slovo je slabika; čti je za sebou.
+
+**Příklad:** f78r, ř. 4 `qokeedy qokedy shedy tchedy otar olkedy dam` → `dy2 dy1 dy1 dy1 ar0 dy1 m0`.
+
+**Sedí:** T3 2 ze 3 (`otey` má jedno `e`, `oteedy` dvě).
+
+**Nesedí:** lamač nečte jako písmena, jako souhláska se samohláskou ani po zamíchání slov; `dy` s jedním `e` u 101 slov ze 451.
+
+## Slepé uličky
+
+- **Vysoký znak a konec:** vysoký znak je `k` u 188 slov ze 451; jako dvě abecedy vyjde blízko jazyku, se slovy zamíchanými stejně.
+- **Vnitřek slova jako jednotka:** 131 různých na 451 slov, lamač nečte.
+- **Všechny znaky kotouče za sebou** a **kroky po řadě** (každé `e` krok k ose): 13 jednotek, hladina hebrejštiny, kterou dostane i text bez obsahu.
+- **Kroky k ose od vysokého znaku:** pět různých jednotek.
+- **Konec a jádro jako jednotka:** lamač nejdál od jazyka ze všech.
+- **Rám přes kotouč první kopií znaku:** deset jednotek, `l` řady u 270 z 652.
+- **Slova na `-y` jako výplň:** `l` pak nese 63 z 210 a jde pětkrát za sebou.
+- **Konec v písmu, které nerozlišuje samohlásky:** nečte, zamíchané pořadí stejně.
+- **Slovo jako slabika vcelku:** zkouška nemá sílu, kontrola neprošla.
+- **Volný lamač bez podmínky na četnost písmen:** zhroutí se na jedno písmeno.
+
+## Co jsem viděla cestou
+
+- **Hladina jazyka u lamače nic neznamená, když má proud málo znaků nebo dvě střídající se abecedy.** Kdo v dalším kole pustí lamač nad čímkoli, co má pod 25 různých jednotek, potřebuje vedle text bez obsahu (`gen_e`) nebo proud se zamíchanými slovy.
+- **V poloze o čtyři místa** čte kód z virtuálního kola to, co stojí v zadání: `o` pod `d`, `l` pod `o`, `v` pod `v`, `y` pod `f`/`p`, `o` pod `y` a `y` pod `o` (`u2_disk_and_set_run.txt`, první dva odstavce).
+- **T5 (sloupec f49v) jsem nezkoušela.**
+
+## Soubory
+
+Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>` a `--with quickjs --with cairosvg`.
+
+- `cit.py`, `cit2.py`: rozbalení jako funkce slovo → jednotky, text ve třech podobách korpusu, kotouč jako tabulka, sada T1 až T3.
+- `breaker.py`: lamač projektu nad proudem bez mezer, volný lamač s podmínkou četnosti, písmena v páru, čtení daným klíčem.
+- `wrap.py`: latina po písmenech a vynucených slabikách, balení dopředu.
+- `u0_breaker_check.py`, `u0b_loose_check.py`: kontroly lamače.
+- `u1_look.py`, `u2_disk_and_set.py`: rozbalení na ukázkových řádcích, tabulka kotouče, sada.
+- `u4_breaker.py` a `u4_*_run.txt`: lamač nad rozbaleními (podoba, ruce, dávka); `u12_table.py` z nich skládá tabulku.
+- `u5_forward.py`: `aqua` a latinská věta dopředu a zpět.
+- `u6_no_content.py`: kontrola textem bez obsahu.
+- `u7_syllables.py`: slovo jako slabika vcelku (bez síly).
+- `u8_look_counts.py`: počty na ukázce.
+- `u4_test_run.txt`: první běh se zhrouceným volným lamačem, nechávám ho jako doklad.
+- `u9_all_groups.py`: konec proti každé jazykové skupině.
+- `u10_word_shuffle.py`: dvě jednotky na slovo, pořadí slov zamíchané.
+- `u11_vowels_merged.py`: konec proti jazykům se slitými samohláskami.
+- `obr_t3.py`, `obr_t3_kolo_a_list.jpg`, `t3_otey_oteedy_zoom.jpg`, `t3_kolo_vyrez.jpg`, `t3_list_vyrez.jpg`: obrázek k T3 a výřezy.

@@ -1,0 +1,147 @@
+## what stands under places 7 to 11 (ray | ink)
+  Q1 place  7 k     1: ar            / ar               | 3: ofchey        / ofchey           | 4: aiin          / aiin            
+  Q1 place  8 m     1: okees         / okees            | 3: shes          / shes             | 4: aiin          / aiin            
+  Q1 place  9 f     1: okees o       / okees o          | 3: shes          / shes             | 4: -             / aiin            
+  Q1 place 10 169v  1: d             / d soefchees      | 3: o             / o                | 4: d             / d               
+  Q1 place 11 t     1: soefchees     / soefchees        | 3: d             / d                | 4: 170           / 170             
+  Q2 place  7 k     1: -             / -                | 3: -             / yf               | 4: 171           / 171             
+  Q2 place  8 m     1: ddal          / ddal             | 3: aros          / aros             | 4: 171           / 171             
+  Q2 place  9 f     1: ddal          / ddal             | 3: aros          / aros             | 4: 171           / 171 ar          
+  Q2 place 10 169v  1: yty           / yty              | 3: s             / s                | 4: ar            / ar              
+  Q2 place 11 t     1: s             / yty s            | 3: s y           / s y              | 4: -             / -               
+  Q3 place  7 k     1: r             / r opaiin         | 3: deeodal       / deeodal          | 4: dar           / dar             
+  Q3 place  8 m     1: opaiin        / opaiin           | 3: -             / deeodal          | 4: dar           / dar             
+  Q3 place  9 p     1: -             / opaiin dal       | 3: vo            / vo               | 4: teodar        / teodar          
+  Q3 place 10 169v  1: dal           / dal karody       | 3: -             / vo tchor         | 4: teodar        / teodar          
+  Q3 place 11 t     1: karody        / karody           | 3: tchor         / tchor            | 4: teodar        / teodar          
+  Q4 place  7 k     1: okal          / okal             | 3: daiin         / daiin            | 4: -             / sheky           
+  Q4 place  8 m     1: d             / d                | 3: daiin         / daiin            | 4: -             / oteeody         
+  Q4 place  9 p     1: o l           / o l              | 3: -             / daiin aiin       | 4: oteeody       / oteeody         
+  Q4 place 10 169v  1: shkeal        / shkeal           | 3: aiin          / aiin             | 4: oteeody       / oteeody         
+  Q4 place 11 t     1: shkeal        / shkeal           | 3: -             / aiin otal        | 4: oteeody       / oteeody         
+
+## words of rings 1, 3 and 4 with a tall sign (31)
+  okees      kee  place  9  rest s       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  soefchees  f    place  9  rest chees   | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okey       ke   place  8  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  defo       f    place  9  rest o       | ray: is [Q1 ring 1: o; Q4 ring 1: o] begins [-] | ink: is [Q1 ring 1: o; Q4 ring 1: o] begins [-]
+  rkedam     ke   place  8  rest dam     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  ofol       f    place  9  rest ol      | ray: is [Q4 ring 1: o l] begins [Q4 ring 1: o l] | ink: is [Q4 ring 1: o l] begins [Q4 ring 1: o l]
+  yty        t    place 11  rest y       | ray: is [Q2 ring 3: y] begins [-] | ink: is [Q2 ring 3: y] begins [-]
+  otey       te   place 10  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  dkals      k    place  7  rest als     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oty        t    place 11  rest y       | ray: is [Q2 ring 3: y] begins [-] | ink: is [Q2 ring 3: y] begins [-]
+  pchchy     p    place  9  rest chchy   | ray: is [-] begins [-] | ink: is [-] begins [-]
+  opaiin     p    place  9  rest aiin    | ray: is [-] begins [-] | ink: is [Q1 ring 4: aiin; Q4 ring 3: aiin] begins [Q1 ring 4: aiin; Q4 ring 3: aiin]
+  karody     k    place  7  rest arody   | ray: is [-] begins [Q1 ring 1: ar] | ink: is [-] begins [Q1 ring 1: ar]
+  okeey      kee  place  9  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokar      k    place  7  rest ar      | ray: is [Q1 ring 1: ar] begins [Q1 ring 1: ar] | ink: is [Q1 ring 1: ar] begins [Q1 ring 1: ar]
+  okal       k    place  7  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okal       k    place  7  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  shkeal     ke   place  8  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otey       te   place 10  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  ofchey     f    place  9  rest chey    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okeeod     kee  place  9  rest od      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  lkeeol     kee  place  9  rest ol      | ray: is [Q4 ring 1: o l] begins [Q4 ring 1: o l] | ink: is [Q4 ring 1: o l] begins [Q4 ring 1: o l]
+  dkedar     ke   place  8  rest dar     | ray: is [Q3 ring 4: dar] begins [Q3 ring 4: dar] | ink: is [Q3 ring 4: dar] begins [Q3 ring 4: dar]
+  eeety      t    place 11  rest y       | ray: is [Q2 ring 3: y] begins [-] | ink: is [Q2 ring 3: y] begins [-]
+  tchor      t    place 11  rest chor    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  kedar      ke   place  8  rest dar     | ray: is [Q3 ring 4: dar] begins [Q3 ring 4: dar] | ink: is [Q3 ring 4: dar] begins [Q3 ring 4: dar]
+  otal       t    place 11  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  teodar     te   place 10  rest odar    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otodal     t    place 11  rest odal    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  sheky      k    place  7  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oteeody    tee  place  9  rest ody     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  -> ray: the rest IS an item at 9 of 31 words with a tall sign (31 words in all); BEGINS with one at 6 of 31
+  -> ink: the rest IS an item at 10 of 31 words with a tall sign (31 words in all); BEGINS with one at 7 of 31
+
+## controls on the words of the wheel
+  ray: real wheel is 9, begins 6 of 31
+    moved by 1 to 16 places: is 8 4 8 7 6 3 2 2 1 3 5 3 2 2 2 3 | begins 1 0 2 0 0 0 0 0 0 0 0 0 0 0 1 3
+    turned, is: usually 4 (from 0 to 10); 9 or more came 7 times of 300  [0:9 1:31 2:37 3:63 4:50 5:52 6:25 7:21 8:5 9:4 10:3]
+    turned, begins: usually 0 (from 0 to 7); 6 or more came 3 times of 300  [0:170 1:46 2:40 3:27 4:8 5:6 6:1 7:2]
+    dealt, is: usually 4 (from 0 to 10); 9 or more came 21 times of 300  [0:9 1:24 2:36 3:45 4:37 5:35 6:31 7:33 8:29 9:14 10:7]
+    dealt, begins: usually 0 (from 0 to 4); 6 or more came 0 times of 300  [0:186 1:46 2:54 3:12 4:2]
+  ink: real wheel is 10, begins 7 of 31
+    moved by 1 to 16 places: is 8 6 8 8 6 3 2 2 1 4 5 3 2 2 4 3 | begins 1 3 2 0 0 0 0 0 0 0 0 0 0 0 3 3
+    turned, is: usually 5 (from 0 to 11); 10 or more came 8 times of 300  [0:3 1:18 2:35 3:44 4:47 5:56 6:40 7:29 8:7 9:13 10:4 11:4]
+    turned, begins: usually 1 (from 0 to 8); 7 or more came 4 times of 300  [0:139 1:52 2:41 3:42 4:12 5:8 6:2 7:3 8:1]
+    dealt, is: usually 6 (from 0 to 13); 10 or more came 31 times of 300  [0:2 1:13 2:28 3:23 4:39 5:37 6:28 7:28 8:31 9:40 10:22 11:7 12:1 13:1]
+    dealt, begins: usually 1 (from 0 to 5); 7 or more came 0 times of 300  [0:138 1:72 2:59 3:21 4:8 5:2]
+
+## the fifteen words of the column of f66r
+  rary       no tall sign, no address
+  sals       no tall sign, no address
+  qor        no tall sign, no address
+  dary       no tall sign, no address
+  ykeol      ke   place  8  rest ol      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  saly       no tall sign, no address
+  salf       f    place  9  rest (none)  | ray: is [-] begins [-] | ink: is [-] begins [-]
+  fary       f    place  9  rest ary     | ray: is [-] begins [-] | ink: is [-] begins [Q2 ring 4: ar]
+  qotesy     te   place 10  rest sy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  ykaly      k    place  7  rest aly     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  doly       no tall sign, no address
+  saiin      no tall sign, no address
+  qokal      k    place  7  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qolsa      no tall sign, no address
+  raral      no tall sign, no address
+  -> ray: the rest IS an item at 0 of 6 words with a tall sign (15 words in all); BEGINS with one at 0 of 6
+  -> ink: the rest IS an item at 0 of 6 words with a tall sign (15 words in all); BEGINS with one at 1 of 6
+
+## the first line of f66r
+  pdaiin     p    place  9  rest daiin   | ray: is [-] begins [-] | ink: is [Q4 ring 3: daiin] begins [Q4 ring 3: daiin]
+  oteedy     tee  place  9  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  opchedy    p    place  9  rest chedy   | ray: is [-] begins [-] | ink: is [-] begins [-]
+  chap       p    place  9  rest (none)  | ray: is [-] begins [-] | ink: is [-] begins [-]
+  chefchy    f    place  9  rest chy     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  shddy      no tall sign, no address
+  ypches     p    place  9  rest ches    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  cholpchd   p    place  9  rest chd     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okedals    ke   place  8  rest dals    | ray: is [-] begins [-] | ink: is [-] begins [-]
+  -> ray: the rest IS an item at 0 of 8 words with a tall sign (9 words in all); BEGINS with one at 0 of 8
+  -> ink: the rest IS an item at 1 of 8 words with a tall sign (9 words in all); BEGINS with one at 1 of 8
+
+## the 40 commonest words of the book with a tall sign (paragraph text, as transliterated)
+  qokeedy    kee  place  9  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokeey     kee  place  9  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokain     k    place  7  rest ain     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokedy     ke   place  8  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokaiin    k    place  7  rest aiin    | ray: is [Q1 ring 4: aiin] begins [Q1 ring 4: aiin] | ink: is [Q1 ring 4: aiin] begins [Q1 ring 4: aiin]
+  okaiin     k    place  7  rest aiin    | ray: is [Q1 ring 4: aiin] begins [Q1 ring 4: aiin] | ink: is [Q1 ring 4: aiin] begins [Q1 ring 4: aiin]
+  qokal      k    place  7  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okeey      kee  place  9  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokar      k    place  7  rest ar      | ray: is [Q1 ring 1: ar] begins [Q1 ring 1: ar] | ink: is [Q1 ring 1: ar] begins [Q1 ring 1: ar]
+  qoky       k    place  7  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otaiin     t    place 11  rest aiin    | ray: is [-] begins [-] | ink: is [Q4 ring 3: aiin] begins [Q4 ring 3: aiin]
+  otedy      te   place 10  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okain      k    place  7  rest ain     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okal       k    place  7  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otar       t    place 11  rest ar      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otal       t    place 11  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okar       k    place  7  rest ar      | ray: is [Q1 ring 1: ar] begins [Q1 ring 1: ar] | ink: is [Q1 ring 1: ar] begins [Q1 ring 1: ar]
+  okedy      ke   place  8  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oteey      tee  place  9  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokey      ke   place  8  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okeedy     kee  place  9  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oty        t    place 11  rest y       | ray: is [Q2 ring 3: y] begins [-] | ink: is [Q2 ring 3: y] begins [-]
+  qokol      k    place  7  rest ol      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otain      t    place 11  rest ain     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oky        k    place  7  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  oteedy     tee  place  9  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qotedy     te   place 10  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qoty       t    place 11  rest y       | ray: is [Q2 ring 3: y] begins [-] | ink: is [Q2 ring 3: y] begins [-]
+  qotaiin    t    place 11  rest aiin    | ray: is [-] begins [-] | ink: is [Q4 ring 3: aiin] begins [Q4 ring 3: aiin]
+  kaiin      k    place  7  rest aiin    | ray: is [Q1 ring 4: aiin] begins [Q1 ring 4: aiin] | ink: is [Q1 ring 4: aiin] begins [Q1 ring 4: aiin]
+  qoteedy    tee  place  9  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qokchy     k    place  7  rest chy     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  otol       t    place 11  rest ol      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  okol       k    place  7  rest ol      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qotar      t    place 11  rest ar      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qotchy     t    place 11  rest chy     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  keedy      kee  place  9  rest dy      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qotain     t    place 11  rest ain     | ray: is [-] begins [-] | ink: is [-] begins [-]
+  cheky      k    place  7  rest y       | ray: is [-] begins [-] | ink: is [-] begins [-]
+  qotal      t    place 11  rest al      | ray: is [-] begins [-] | ink: is [-] begins [-]
+  -> ray: the rest IS an item at 7 of 40 words with a tall sign (40 words in all); BEGINS with one at 5 of 40
+  -> ink: the rest IS an item at 9 of 40 words with a tall sign (40 words in all); BEGINS with one at 7 of 40
+

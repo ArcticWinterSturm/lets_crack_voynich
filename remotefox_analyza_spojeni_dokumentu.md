@@ -292,6 +292,27 @@ Co nesedí: cesta prstu je čistá jen u řádků 2, 5 a 6. V řádcích 3 a 4 j
 
 **Soubory:** `scripts/f66r_lines_from_wheel.py`, `data/f66r_lines_from_wheel_run.txt`
 
+**13. Znak, čára přes střed a čtení dál.** Krok RemoteFox z pokusu 7 (`s` → přes střed → `sh`) vzatý jako postup. Hledač třetího kola ho udělal od `y`:
+
+![Čára od y pod 171 přes střed končí na zobáčku, kterým končí třetí prstenec](images/teorie/f57v_y_pres_stred.jpg)
+
+1. `y` stojí ve čtvrtém prstenci pod `171` druhé čtvrtiny.
+2. Čára od něj přes střed končí ve třetím prstenci na zobáčku, kterým ten prstenec končí.
+3. Hned za zobáčkem je nakreslená čára začátku a za ní `daiin otey ofchey`.
+4. První řádek listu má znak `y` a začíná `pdaiin oteedy opchedy`.
+
+Je to poprvé, co znak před řádkem vede k místu, odkud je text řádku. Stejně stojí zobáček nebo značka naproti dalším písmenům pod čísly: naproti `d` (pod 169) je `vo` třetího prstence, naproti `f` (pod 170) zobáček prvního prstence a `sh` třetího, naproti `s` (pod 171) `sh` a hned za ním `kedar`.
+
+Jako postup pro celý list to ale neplatí. Zkusila jsem to u všech 25 řádků, jejichž znak stojí ve čtvrtém prstenci sám: od místa, kam čára dopadne, šest slov dál po prstenci, a kolik z nich řádek nese. Vlastní znak není nikde sám nejlepší; u třinácti řádků je stejně dobrý jako nejlepší cizí, protože kterékoli místo kola dá pár běžných slov. Zůstává znak `y`: první řádek odtamtud má tři slova za sebou a pátý řádek (taky `y`) má čtyřikrát `okeeod`, které stojí v téže řadě slov o dvě dál (`qokeeody`, `qokeody`).
+
+Hledač k tomu našel ještě tři věci, žádnou z nich na dvou místech naráz:
+
+- **Trojice slov prstence za sebou** nesou na listu tři řádky: první (začátek třetího prstence), dvacátý pátý (tentýž začátek: `ydaiin`, `otchedy`, `tolchedy`) a devátý (`dar okeey shdy`, tedy `daiir otey dshdy` z konce druhé čtvrtiny prvního prstence).
+- **Slova sloupce dělají se svými znaky jeden ze dvou kroků:** stejné místo řady v jiné čtvrtině (šest slov z pokusu 7), nebo sousední místo řady (`dary`, `ykaly`, `qokal`, `saiin`). Krok do sousední čtvrtiny jde vždy zpět, proti směru hodin.
+- **Půlka kola podle znaku sedí s `f` a `p` textu od třetího odstavce dál:** kde text píše `f`, stojí před řádky jen znaky první půlky kola (`y`, `f`, `f`, `y`, `d`, `s`, `f`, `c`), kde `p`, znaky druhé (172, `o`, `l`, `r`, `o`, `p`). V prvních dvou odstavcích to neplatí.
+
+**Soubory:** `scripts/f66r_across_the_centre.py`, `data/f66r_across_the_centre_run.txt`; hledač: `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/hledac-ctvrtina/across_figure.py`
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.

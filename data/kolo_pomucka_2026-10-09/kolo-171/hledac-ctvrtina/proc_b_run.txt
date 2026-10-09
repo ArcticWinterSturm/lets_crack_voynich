@@ -1,0 +1,394 @@
+== ch or sh, the wheel read with its marks ==
+  the wheel: q1: 2 to 1   q2: 1 to 2   q3: 3 to 1   q4: 0 to 3
+  line  1 y   q2  line 7 to 1   quarter 1 to 2   no
+  line  2 o   q4  line 0 to 2   quarter 0 to 3   fits
+  line  3 s   q1  line 6 to 1   quarter 2 to 1   fits
+  line  4 sh  q3  line 3 to 1   quarter 3 to 1   fits
+  line  5 y   q2  line 0 to 1   quarter 1 to 2   fits
+  line  6 d   q1  line 3 to 0   quarter 2 to 1   fits
+  line  7 o   q4  line 0 to 2   quarter 0 to 3   fits
+  line  8 f   q1  line 1 to 1   quarter 2 to 1   -
+  line 12 d   q1  line 3 to 1   quarter 2 to 1   fits
+  line 13 sh  q3  line 2 to 0   quarter 3 to 1   fits
+  line 14 y   q2  line 3 to 1   quarter 1 to 2   no
+  line 15 f   q1  line 4 to 4   quarter 2 to 1   -
+  line 16 f   q1  line 4 to 2   quarter 2 to 1   fits
+  line 17 y   q2  line 0 to 4   quarter 1 to 2   fits
+  line 18 d   q1  line 0 to 4   quarter 2 to 1   no
+  line 19 s   q1  line 1 to 1   quarter 2 to 1   -
+  line 20 f   q1  line 1 to 1   quarter 2 to 1   -
+  line 24 o   q4  line 4 to 2   quarter 0 to 3   no
+  line 26 l   q4  line 2 to 3   quarter 0 to 3   fits
+  line 29 o   q4  line 2 to 3   quarter 0 to 3   fits
+  line 32 d   q1  line 2 to 2   quarter 2 to 1   -
+  lines that lean and whose quarter leans: 16; fits at 12 of 21; quarters dealt again usually 8 (as many or more in 96 of 2000); dealt inside paragraphs usually 9 (117 of 2000)
+
+== ch or sh, the wheel read by words alone ==
+  the wheel: q1: 2 to 1   q2: 1 to 1   q3: 3 to 0   q4: 0 to 3
+  line  1 y   q2  line 7 to 1   quarter 1 to 1   -
+  line  2 o   q4  line 0 to 2   quarter 0 to 3   fits
+  line  3 s   q1  line 6 to 1   quarter 2 to 1   fits
+  line  4 sh  q3  line 3 to 1   quarter 3 to 0   fits
+  line  5 y   q2  line 0 to 1   quarter 1 to 1   -
+  line  6 d   q1  line 3 to 0   quarter 2 to 1   fits
+  line  7 o   q4  line 0 to 2   quarter 0 to 3   fits
+  line  8 f   q1  line 1 to 1   quarter 2 to 1   -
+  line 12 d   q1  line 3 to 1   quarter 2 to 1   fits
+  line 13 sh  q3  line 2 to 0   quarter 3 to 0   fits
+  line 14 y   q2  line 3 to 1   quarter 1 to 1   -
+  line 15 f   q1  line 4 to 4   quarter 2 to 1   -
+  line 16 f   q1  line 4 to 2   quarter 2 to 1   fits
+  line 17 y   q2  line 0 to 4   quarter 1 to 1   -
+  line 18 d   q1  line 0 to 4   quarter 2 to 1   no
+  line 19 s   q1  line 1 to 1   quarter 2 to 1   -
+  line 20 f   q1  line 1 to 1   quarter 2 to 1   -
+  line 24 o   q4  line 4 to 2   quarter 0 to 3   no
+  line 26 l   q4  line 2 to 3   quarter 0 to 3   fits
+  line 29 o   q4  line 2 to 3   quarter 0 to 3   fits
+  line 32 d   q1  line 2 to 2   quarter 2 to 1   -
+  lines that lean and whose quarter leans: 12; fits at 10 of 21; quarters dealt again usually 7 (as many or more in 120 of 2000); dealt inside paragraphs usually 7 (145 of 2000)
+
+== k or t, the wheel read with its marks ==
+  the wheel: q1: 4 to 1   q2: 4 to 3   q3: 4 to 5   q4: 6 to 2
+  line  1 y   q2  line 1 to 1   quarter 4 to 3   -
+  line  2 o   q4  line 8 to 0   quarter 6 to 2   fits
+  line  3 s   q1  line 4 to 0   quarter 4 to 1   fits
+  line  4 sh  q3  line 2 to 3   quarter 4 to 5   fits
+  line  5 y   q2  line 8 to 0   quarter 4 to 3   fits
+  line  6 d   q1  line 6 to 1   quarter 4 to 1   fits
+  line  7 o   q4  line 1 to 0   quarter 6 to 2   fits
+  line  8 f   q1  line 5 to 1   quarter 4 to 1   fits
+  line 12 d   q1  line 5 to 0   quarter 4 to 1   fits
+  line 13 sh  q3  line 3 to 0   quarter 4 to 5   no
+  line 14 y   q2  line 0 to 2   quarter 4 to 3   no
+  line 15 f   q1  line 3 to 0   quarter 4 to 1   fits
+  line 16 f   q1  line 2 to 0   quarter 4 to 1   fits
+  line 17 y   q2  line 1 to 0   quarter 4 to 3   fits
+  line 18 d   q1  line 2 to 1   quarter 4 to 1   fits
+  line 19 s   q1  line 0 to 0   quarter 4 to 1   -
+  line 20 f   q1  line 6 to 1   quarter 4 to 1   fits
+  line 24 o   q4  line 2 to 2   quarter 6 to 2   -
+  line 26 l   q4  line 1 to 4   quarter 6 to 2   no
+  line 29 o   q4  line 1 to 0   quarter 6 to 2   fits
+  line 32 d   q1  line 2 to 1   quarter 4 to 1   fits
+  lines that lean and whose quarter leans: 18; fits at 15 of 21; quarters dealt again usually 13 (as many or more in 560 of 2000); dealt inside paragraphs usually 13 (289 of 2000)
+
+== k or t, the wheel read by words alone ==
+  the wheel: q1: 4 to 1   q2: 2 to 2   q3: 4 to 5   q4: 5 to 2
+  line  1 y   q2  line 1 to 1   quarter 2 to 2   -
+  line  2 o   q4  line 8 to 0   quarter 5 to 2   fits
+  line  3 s   q1  line 4 to 0   quarter 4 to 1   fits
+  line  4 sh  q3  line 2 to 3   quarter 4 to 5   fits
+  line  5 y   q2  line 8 to 0   quarter 2 to 2   -
+  line  6 d   q1  line 6 to 1   quarter 4 to 1   fits
+  line  7 o   q4  line 1 to 0   quarter 5 to 2   fits
+  line  8 f   q1  line 5 to 1   quarter 4 to 1   fits
+  line 12 d   q1  line 5 to 0   quarter 4 to 1   fits
+  line 13 sh  q3  line 3 to 0   quarter 4 to 5   no
+  line 14 y   q2  line 0 to 2   quarter 2 to 2   -
+  line 15 f   q1  line 3 to 0   quarter 4 to 1   fits
+  line 16 f   q1  line 2 to 0   quarter 4 to 1   fits
+  line 17 y   q2  line 1 to 0   quarter 2 to 2   -
+  line 18 d   q1  line 2 to 1   quarter 4 to 1   fits
+  line 19 s   q1  line 0 to 0   quarter 4 to 1   -
+  line 20 f   q1  line 6 to 1   quarter 4 to 1   fits
+  line 24 o   q4  line 2 to 2   quarter 5 to 2   -
+  line 26 l   q4  line 1 to 4   quarter 5 to 2   no
+  line 29 o   q4  line 1 to 0   quarter 5 to 2   fits
+  line 32 d   q1  line 2 to 1   quarter 4 to 1   fits
+  lines that lean and whose quarter leans: 15; fits at 13 of 21; quarters dealt again usually 11 (as many or more in 221 of 2000); dealt inside paragraphs usually 10 (56 of 2000)
+
+== p or f, the wheel read with its marks ==
+  the wheel: q1: 0 to 5   q2: 0 to 2   q3: 2 to 0   q4: 0 to 0
+  line  1 y   q2  line 5 to 1   quarter 0 to 2   no
+  line  2 o   q4  line 0 to 0   quarter 0 to 0   -
+  line  3 s   q1  line 0 to 0   quarter 0 to 5   -
+  line  4 sh  q3  line 0 to 0   quarter 2 to 0   -
+  line  5 y   q2  line 0 to 0   quarter 0 to 2   -
+  line  6 d   q1  line 0 to 0   quarter 0 to 5   -
+  line  7 o   q4  line 0 to 0   quarter 0 to 0   -
+  line  8 f   q1  line 1 to 0   quarter 0 to 5   no
+  line 12 d   q1  line 0 to 0   quarter 0 to 5   -
+  line 13 sh  q3  line 0 to 0   quarter 2 to 0   -
+  line 14 y   q2  line 1 to 4   quarter 0 to 2   fits
+  line 15 f   q1  line 0 to 0   quarter 0 to 5   -
+  line 16 f   q1  line 0 to 1   quarter 0 to 5   fits
+  line 17 y   q2  line 0 to 0   quarter 0 to 2   -
+  line 18 d   q1  line 1 to 1   quarter 0 to 5   -
+  line 19 s   q1  line 0 to 0   quarter 0 to 5   -
+  line 20 f   q1  line 0 to 0   quarter 0 to 5   -
+  line 24 o   q4  line 0 to 0   quarter 0 to 0   -
+  line 26 l   q4  line 1 to 0   quarter 0 to 0   -
+  line 29 o   q4  line 0 to 0   quarter 0 to 0   -
+  line 32 d   q1  line 0 to 0   quarter 0 to 5   -
+  lines that lean and whose quarter leans: 4; fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1126 of 2000); dealt inside paragraphs usually 2 (2000 of 2000)
+
+== p or f, the wheel read by words alone ==
+  the wheel: q1: 0 to 3   q2: 0 to 1   q3: 2 to 0   q4: 0 to 0
+  line  1 y   q2  line 5 to 1   quarter 0 to 1   no
+  line  2 o   q4  line 0 to 0   quarter 0 to 0   -
+  line  3 s   q1  line 0 to 0   quarter 0 to 3   -
+  line  4 sh  q3  line 0 to 0   quarter 2 to 0   -
+  line  5 y   q2  line 0 to 0   quarter 0 to 1   -
+  line  6 d   q1  line 0 to 0   quarter 0 to 3   -
+  line  7 o   q4  line 0 to 0   quarter 0 to 0   -
+  line  8 f   q1  line 1 to 0   quarter 0 to 3   no
+  line 12 d   q1  line 0 to 0   quarter 0 to 3   -
+  line 13 sh  q3  line 0 to 0   quarter 2 to 0   -
+  line 14 y   q2  line 1 to 4   quarter 0 to 1   fits
+  line 15 f   q1  line 0 to 0   quarter 0 to 3   -
+  line 16 f   q1  line 0 to 1   quarter 0 to 3   fits
+  line 17 y   q2  line 0 to 0   quarter 0 to 1   -
+  line 18 d   q1  line 1 to 1   quarter 0 to 3   -
+  line 19 s   q1  line 0 to 0   quarter 0 to 3   -
+  line 20 f   q1  line 0 to 0   quarter 0 to 3   -
+  line 24 o   q4  line 0 to 0   quarter 0 to 0   -
+  line 26 l   q4  line 1 to 0   quarter 0 to 0   -
+  line 29 o   q4  line 0 to 0   quarter 0 to 0   -
+  line 32 d   q1  line 0 to 0   quarter 0 to 3   -
+  lines that lean and whose quarter leans: 4; fits at 2 of 21; quarters dealt again usually 2 (as many or more in 1126 of 2000); dealt inside paragraphs usually 2 (2000 of 2000)
+
+== one e or more, the wheel read with its marks ==
+  the wheel: q1: 7 to 4   q2: 4 to 0   q3: 2 to 3   q4: 3 to 1
+  line  1 y   q2  line 4 to 1   quarter 4 to 0   fits
+  line  2 o   q4  line 4 to 2   quarter 3 to 1   fits
+  line  3 s   q1  line 3 to 3   quarter 7 to 4   -
+  line  4 sh  q3  line 5 to 0   quarter 2 to 3   no
+  line  5 y   q2  line 4 to 2   quarter 4 to 0   fits
+  line  6 d   q1  line 4 to 3   quarter 7 to 4   fits
+  line  7 o   q4  line 2 to 0   quarter 3 to 1   fits
+  line  8 f   q1  line 1 to 1   quarter 7 to 4   -
+  line 12 d   q1  line 5 to 0   quarter 7 to 4   fits
+  line 13 sh  q3  line 0 to 1   quarter 2 to 3   fits
+  line 14 y   q2  line 2 to 0   quarter 4 to 0   fits
+  line 15 f   q1  line 6 to 1   quarter 7 to 4   fits
+  line 16 f   q1  line 4 to 0   quarter 7 to 4   fits
+  line 17 y   q2  line 3 to 0   quarter 4 to 0   fits
+  line 18 d   q1  line 4 to 0   quarter 7 to 4   fits
+  line 19 s   q1  line 1 to 0   quarter 7 to 4   fits
+  line 20 f   q1  line 1 to 2   quarter 7 to 4   no
+  line 24 o   q4  line 5 to 2   quarter 3 to 1   fits
+  line 26 l   q4  line 6 to 1   quarter 3 to 1   fits
+  line 29 o   q4  line 3 to 2   quarter 3 to 1   fits
+  line 32 d   q1  line 3 to 1   quarter 7 to 4   fits
+  lines that lean and whose quarter leans: 19; fits at 17 of 21; quarters dealt again usually 15 (as many or more in 372 of 2000); dealt inside paragraphs usually 16 (775 of 2000)
+
+== one e or more, the wheel read by words alone ==
+  the wheel: q1: 7 to 4   q2: 4 to 0   q3: 2 to 3   q4: 3 to 1
+  line  1 y   q2  line 4 to 1   quarter 4 to 0   fits
+  line  2 o   q4  line 4 to 2   quarter 3 to 1   fits
+  line  3 s   q1  line 3 to 3   quarter 7 to 4   -
+  line  4 sh  q3  line 5 to 0   quarter 2 to 3   no
+  line  5 y   q2  line 4 to 2   quarter 4 to 0   fits
+  line  6 d   q1  line 4 to 3   quarter 7 to 4   fits
+  line  7 o   q4  line 2 to 0   quarter 3 to 1   fits
+  line  8 f   q1  line 1 to 1   quarter 7 to 4   -
+  line 12 d   q1  line 5 to 0   quarter 7 to 4   fits
+  line 13 sh  q3  line 0 to 1   quarter 2 to 3   fits
+  line 14 y   q2  line 2 to 0   quarter 4 to 0   fits
+  line 15 f   q1  line 6 to 1   quarter 7 to 4   fits
+  line 16 f   q1  line 4 to 0   quarter 7 to 4   fits
+  line 17 y   q2  line 3 to 0   quarter 4 to 0   fits
+  line 18 d   q1  line 4 to 0   quarter 7 to 4   fits
+  line 19 s   q1  line 1 to 0   quarter 7 to 4   fits
+  line 20 f   q1  line 1 to 2   quarter 7 to 4   no
+  line 24 o   q4  line 5 to 2   quarter 3 to 1   fits
+  line 26 l   q4  line 6 to 1   quarter 3 to 1   fits
+  line 29 o   q4  line 3 to 2   quarter 3 to 1   fits
+  line 32 d   q1  line 3 to 1   quarter 7 to 4   fits
+  lines that lean and whose quarter leans: 19; fits at 17 of 21; quarters dealt again usually 15 (as many or more in 372 of 2000); dealt inside paragraphs usually 16 (775 of 2000)
+
+== the profile of the quarter, single glyphs ==
+  line  1 y   q2  likeliest q3      -146.3  -146.5  -136.1  -156.3
+  line  2 o   q4  likeliest q4  fits    -141.0  -139.4  -137.7  -131.0
+  line  3 s   q1  likeliest q3      -122.0  -124.9  -120.0  -133.5
+  line  4 sh  q3  likeliest q3  fits    -143.0  -131.2  -128.2  -136.4
+  line  5 y   q2  likeliest q4      -142.0  -142.4  -138.8  -134.9
+  line  6 d   q1  likeliest q3      -127.2  -131.6  -125.8  -133.3
+  line  7 o   q4  likeliest q4  fits     -50.2   -50.3   -50.8   -44.3
+  line  8 f   q1  likeliest q4      -141.5  -137.1  -135.4  -133.1
+  line 12 d   q1  likeliest q3      -137.4  -130.0  -129.5  -129.9
+  line 13 sh  q3  likeliest q2       -95.2   -84.9   -85.2   -87.3
+  line 14 y   q2  likeliest q2  fits    -154.5  -142.2  -143.7  -152.8
+  line 15 f   q1  likeliest q3      -129.1  -128.7  -124.6  -130.4
+  line 16 f   q1  likeliest q3      -130.1  -115.4  -115.4  -127.2
+  line 17 y   q2  likeliest q4       -79.0   -75.0   -76.7   -72.6
+  line 18 d   q1  likeliest q2      -138.4  -130.5  -131.6  -131.6
+  line 19 s   q1  likeliest q4      -148.2  -131.8  -133.4  -131.7
+  line 20 f   q1  likeliest q4      -108.9  -110.2  -108.6  -106.5
+  line 24 o   q4  likeliest q3      -130.3  -135.6  -128.3  -134.9
+  line 26 l   q4  likeliest q3      -133.4  -133.6  -128.1  -134.0
+  line 29 o   q4  likeliest q4  fits    -117.4  -118.8  -117.3  -114.1
+  line 32 d   q1  likeliest q3       -73.5   -70.0   -69.6   -73.2
+  fits at 5 of 21; quarters dealt again usually 3 (as many or more in 439 of 2000); dealt inside paragraphs usually 3 (209 of 2000)
+
+== the profile of the quarter, pairs of glyphs inside a word ==
+  line  1 y   q2  likeliest q2  fits    -180.2  -173.6  -176.6  -181.5
+  line  2 o   q4  likeliest q4  fits    -174.2  -177.8  -172.1  -162.4
+  line  3 s   q1  likeliest q1  fits    -151.4  -158.2  -155.2  -153.6
+  line  4 sh  q3  likeliest q2      -182.2  -163.8  -168.0  -166.0
+  line  5 y   q2  likeliest q4      -183.3  -200.7  -178.0  -171.4
+  line  6 d   q1  likeliest q1  fits    -164.3  -181.1  -167.4  -166.1
+  line  7 o   q4  likeliest q4  fits     -58.2   -64.3   -61.5   -54.7
+  line  8 f   q1  likeliest q4      -182.4  -188.2  -177.7  -173.4
+  line 12 d   q1  likeliest q4      -164.8  -157.9  -163.3  -152.7
+  line 13 sh  q3  likeliest q4      -106.4  -102.2  -104.6   -99.9
+  line 14 y   q2  likeliest q2  fits    -193.7  -178.8  -183.1  -186.1
+  line 15 f   q1  likeliest q4      -170.3  -174.0  -169.5  -165.5
+  line 16 f   q1  likeliest q3      -155.3  -152.2  -146.9  -147.8
+  line 17 y   q2  likeliest q4      -107.0  -108.0  -102.0   -99.4
+  line 18 d   q1  likeliest q4      -176.6  -172.0  -170.4  -162.1
+  line 19 s   q1  likeliest q4      -185.3  -176.4  -177.5  -174.6
+  line 20 f   q1  likeliest q4      -135.3  -147.6  -141.3  -130.8
+  line 24 o   q4  likeliest q1      -169.0  -183.5  -174.5  -171.0
+  line 26 l   q4  likeliest q1      -164.3  -177.2  -174.2  -176.6
+  line 29 o   q4  likeliest q4  fits    -152.2  -149.2  -153.0  -147.4
+  line 32 d   q1  likeliest q1  fits     -88.1   -88.5   -88.1   -89.5
+  fits at 8 of 21; quarters dealt again usually 6 (as many or more in 382 of 2000); dealt inside paragraphs usually 4 (28 of 2000)
+
+== the words of ring 4 in the quarter ==
+  q1: aiin   q2: ar   q3: dar teodar otodal   q4: sheky oteeody
+  line  1 y   q2  q1: pdaiin~aiin   q2: -   q3: -   q4: -
+  line  2 o   q4  q1: -   q2: -   q3: -   q4: shekey~sheky
+  line  3 s   q1  q1: -   q2: -   q3: -   q4: okchody~oteeody chekeey~sheky chedy~sheky
+  line  4 sh  q3  q1: -   q2: -   q3: dar~dar   q4: chedy~sheky
+  line  5 y   q2  q1: -   q2: -   q3: -   q4: qokeeody~oteeody qokeody~oteeody qokeody~oteeody sheky~sheky qokeeody~oteeody
+  line  6 d   q1  q1: -   q2: -   q3: -   q4: ykeeody~oteeody okeody~oteeody
+  line  7 o   q4  q1: -   q2: -   q3: -   q4: -
+  line  8 f   q1  q1: -   q2: -   q3: -   q4: qokeody~oteeody
+  line 12 d   q1  q1: daiin~aiin   q2: -   q3: -   q4: cheky~sheky chedy~sheky
+  line 13 sh  q3  q1: daiin~aiin   q2: -   q3: daiir~dar   q4: cheeky~sheky chky~sheky
+  line 14 y   q2  q1: -   q2: -   q3: dar~dar   q4: chedy~sheky
+  line 15 f   q1  q1: -   q2: -   q3: -   q4: chekchy~sheky
+  line 16 f   q1  q1: -   q2: -   q3: fchdar~dar   q4: shedy~sheky shedy~sheky
+  line 17 y   q2  q1: -   q2: -   q3: -   q4: -
+  line 18 d   q1  q1: -   q2: -   q3: dair~dar   q4: okeody~oteeody shedy~sheky shedy~sheky
+  line 19 s   q1  q1: daiin~aiin daiin~aiin   q2: -   q3: -   q4: -
+  line 20 f   q1  q1: -   q2: -   q3: dary~dar   q4: kcheeky~sheky
+  line 24 o   q4  q1: -   q2: -   q3: -   q4: shey~sheky cheky~sheky
+  line 26 l   q4  q1: -   q2: -   q3: -   q4: oteody~oteeody shecthy~sheky
+  line 29 o   q4  q1: aiin~aiin   q2: -   q3: -   q4: cheedy~sheky
+  line 32 d   q1  q1: -   q2: -   q3: -   q4: chety~sheky
+  a word of its quarter and of no other: fits at 4 of 21; quarters dealt again usually 3 (as many or more in 761 of 2000); dealt inside paragraphs usually 5 (1821 of 2000)
+  a word of its quarter: fits at 8 of 21; quarters dealt again usually 7 (as many or more in 766 of 2000); dealt inside paragraphs usually 8 (1157 of 2000)
+
+== the pairs of marks of rings 1 and 3 in the quarter ==
+  q1: ar fo lg lo od sa vs   q2: sy yf   q3: ar vo vr   q4: do ok ol
+  -- written inside a word --
+  line  1 y   q2   0  0  0  2  
+  line  2 o   q4   2  0  1  7  fits
+  line  3 s   q1   1  0  0  2  
+  line  4 sh  q3   2  0  2  1  fits
+  line  5 y   q2   7  0  2  6  
+  line  6 d   q1   3  0  0  2  fits
+  line  7 o   q4   1  0  0  2  fits
+  line  8 f   q1   3  0  0  5  
+  line 12 d   q1   1  0  1  4  
+  line 13 sh  q3   1  0  1  1  fits
+  line 14 y   q2   6  0  3  1  
+  line 15 f   q1   2  0  0  1  fits
+  line 16 f   q1   4  0  3  2  fits
+  line 17 y   q2   1  0  0  1  
+  line 18 d   q1   5  0  1  4  fits
+  line 19 s   q1   3  0  1  6  
+  line 20 f   q1   1  0  1  6  
+  line 24 o   q4   3  0  0  4  fits
+  line 26 l   q4   2  0  1  3  fits
+  line 29 o   q4   3  0  0  4  fits
+  line 32 d   q1   1  0  1  0  fits
+  fits at 12 of 21; quarters dealt again usually 8 (as many or more in 55 of 2000); dealt inside paragraphs usually 8 (72 of 2000)
+  -- written across a gap between words --
+  line  1 y   q2   0  0  0  1  
+  line  2 o   q4   2  0  0  0  
+  line  3 s   q1   0  0  0  0  
+  line  4 sh  q3   0  0  0  0  
+  line  5 y   q2   0  0  0  0  
+  line  6 d   q1   0  0  0  0  
+  line  7 o   q4   1  0  0  0  
+  line  8 f   q1   0  0  0  0  
+  line 12 d   q1   1  0  0  0  fits
+  line 13 sh  q3   0  0  0  0  
+  line 14 y   q2   0  0  0  0  
+  line 15 f   q1   0  0  0  1  
+  line 16 f   q1   0  1  0  0  
+  line 17 y   q2   0  0  0  0  
+  line 18 d   q1   1  0  0  0  fits
+  line 19 s   q1   0  0  0  0  
+  line 20 f   q1   0  0  0  0  
+  line 24 o   q4   0  0  0  0  
+  line 26 l   q4   0  0  0  0  
+  line 29 o   q4   0  0  0  0  
+  line 32 d   q1   0  0  0  0  
+  fits at 2 of 21; quarters dealt again usually 3 (as many or more in 1604 of 2000); dealt inside paragraphs usually 3 (1886 of 2000)
+  -- written either --
+  line  1 y   q2   0  0  0  3  
+  line  2 o   q4   4  0  1  7  fits
+  line  3 s   q1   1  0  0  2  
+  line  4 sh  q3   2  0  2  1  fits
+  line  5 y   q2   7  0  2  6  
+  line  6 d   q1   3  0  0  2  fits
+  line  7 o   q4   2  0  0  2  fits
+  line  8 f   q1   3  0  0  5  
+  line 12 d   q1   2  0  1  4  
+  line 13 sh  q3   1  0  1  1  fits
+  line 14 y   q2   6  0  3  1  
+  line 15 f   q1   2  0  0  2  fits
+  line 16 f   q1   4  1  3  2  fits
+  line 17 y   q2   1  0  0  1  
+  line 18 d   q1   6  0  1  4  fits
+  line 19 s   q1   3  0  1  6  
+  line 20 f   q1   1  0  1  6  
+  line 24 o   q4   3  0  0  4  fits
+  line 26 l   q4   2  0  1  3  fits
+  line 29 o   q4   3  0  0  4  fits
+  line 32 d   q1   1  0  1  0  fits
+  fits at 12 of 21; quarters dealt again usually 9 (as many or more in 127 of 2000); dealt inside paragraphs usually 9 (97 of 2000)
+
+== the single signs of ring 4 in the quarter as pairs of neighbours, against the gaps of the line ==
+  q1: cf fs lk lr rm sy vl yl   q2: ar kx lr ls or ro ry tl xl yt   q3: dy sd   q4: lo ov sl xs
+  line  1 y   q2   0  0  0  0     gaps: no yo ych pch ysh yy sch do
+  line  2 o   q4   0  1  0  2  fits   gaps: rsh yq ro lo yq yq lo yq
+  line  3 s   q1   0  0  0  0     gaps: ych ycth yq sch oo ych ych ych
+  line  4 sh  q3   0  1  0  0     gaps: yq ych ych yq lch ry yd rq
+  line  5 y   q2   0  0  0  0     gaps: yq yq yq rsh yq yo yk
+  line  6 d   q1   0  1  0  0     gaps: ych yo ych yq yd ych or
+  line  7 o   q4   0  0  0  1  fits   gaps: lo nsh
+  line  8 f   q1   1  0  0  0  fits   gaps: yd lk yq yq yq nd so
+  line 12 d   q1   1  1  0  1  fits   gaps: yq rch yd yd nd ych yl ro lo
+  line 13 sh  q3   0  0  0  0     gaps: lch yd rch ya ra yd
+  line 14 y   q2   0  3  0  0  fits   gaps: fsh nq ro rf rch yd ro ro
+  line 15 f   q1   0  0  1  0     gaps: ysh ld ych ysh dy ol ll rsh
+  line 16 f   q1   0  0  0  0     gaps: rsh yo rsh yk ych rd yf rch yr
+  line 17 y   q2   0  0  0  0     gaps: rsh yd yq
+  line 18 d   q1   0  0  0  1     gaps: ycfh lsh lo yq yy ysh ysh yd
+  line 19 s   q1   0  0  0  0     gaps: ld nd nd ld lch yd yd ld
+  line 20 f   q1   1  0  0  0  fits   gaps: oq yo yo lk yq yd yo so
+  line 24 o   q4   0  0  0  0     gaps: dq dq ych ysh yd lch ych
+  line 26 l   q4   2  1  0  0     gaps: osh ro yl ra yo yl ysh yr
+  line 29 o   q4   1  0  0  0     gaps: ra nsh ll yl ych ysh ld ll
+  line 32 d   q1   1  0  0  0  fits   gaps: yl ych ysh ysh
+  fits at 7 of 21; quarters dealt again usually 5 (as many or more in 264 of 2000); dealt inside paragraphs usually 5 (117 of 2000)
+
+== the sign of the line and the first glyph of the line as neighbours on a ring of the quarter ==
+  line  1 y   q2  y p   stands in: -
+  line  2 o   q4  o s   stands in: -
+  line  3 s   q1  s y   stands in: q1 q2
+  line  4 sh  q3  sh sh   stands in: -
+  line  5 y   q2  y q   stands in: -
+  line  6 d   q1  d y   stands in: q3
+  line  7 o   q4  o d   stands in: q1 q4
+  line  8 f   q1  f t   stands in: -
+  line 12 d   q1  d q   stands in: -
+  line 13 sh  q3  sh o   stands in: -
+  line 14 y   q2  y p   stands in: -
+  line 15 f   q1  f d   stands in: -
+  line 16 f   q1  f d   stands in: -
+  line 17 y   q2  y sh   stands in: -
+  line 18 d   q1  d p   stands in: -
+  line 19 s   q1  s s   stands in: -
+  line 20 f   q1  f t   stands in: -
+  line 24 o   q4  o y   stands in: -
+  line 26 l   q4  l t   stands in: q2
+  line 29 o   q4  o d   stands in: q1 q4
+  line 32 d   q1  d l   stands in: -
+  fits at 3 of 21; quarters dealt again usually 2 (as many or more in 875 of 2000); dealt inside paragraphs usually 2 (791 of 2000)

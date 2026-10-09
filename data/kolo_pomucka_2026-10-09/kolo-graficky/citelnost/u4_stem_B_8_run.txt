@@ -1,0 +1,20 @@
+# form stem, hands B: 2414 lines, 22302 words
+
+## c4_konec_dy_jako_y: 22302 units, 24 different
+  most written, in order: y aiin l ar r m s o dar d n k e a
+  the stream starts: y r y d y y aiin o y y y y y y y s aiin y y y y y l y y s aiin s y s y y y y aiin m s y aiin y
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     4.74 / 4.91   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    4.72 / 5.29   (3.09)
+    oldczech_bible_kladrubska_pentateuch           4.89 / 5.29   (3.39)
+    enhg_rationale_divinorum_officiorum            4.58 / 4.89   (3.27)
+    castilian_barrientos_suenos_adivinanza         4.69 / 5.47   (2.93)
+    occitan_flamenca                               4.72 / 5.62   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.05 / 4.10   (3.70)
+    arabic_ibn_nafis_shamil                        4.45 / 4.54   (3.23)
+    greekvern_chronicle_of_morea                   4.73 / 6.19   (3.01)
+    reads, strict, latin_herbarium_egerton747: jzjfjjkbjjjjjjjgkjjjjjqjjgkgjgjjjjkvgjkjjjgjkjjjjjjbjhbggkcmjjykjjhgxqjjjjjjjgjjjjjdkgjqhjkjgzjjjjjzjjjyjjjzgjhyhqjjhjjjjjjjzzgkbkqjjjjjjjgyjjjhjgzjhj
+    reads, strict, hebrew_yehuda_halevi_kuzari: השהבההומהההההההתוהההההיההתותהתההההואתהוהההתהוההההההמהרמתתוכחההלוההרתקיהההההההתהההההםותהירהוהתשהההההשהההלהההשתהרלריההרהההההההששתומויהההההההתלהההרהתשהרה
+    reads, loose, hebrew_yehuda_halevi_kuzari: הלהתההיבהההההההשיהההההוההשישהשההההימשהיהההשהיההההההבהרבששיעחההאיההרשםוהההההההשהההההכישהורהיהשלהההההלהההאהההלשהרארוההרהההההההללשיביוהההההההשאהההרהשלהרה
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.03
+  (40 s)

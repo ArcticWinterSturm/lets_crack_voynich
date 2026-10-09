@@ -1,0 +1,106 @@
+WORDS: thread from the centre
+word     signs      angle               1               R               3               4
+rary     y o         48.9          rkedam             (o)        (dkedar)               k
+sals     s sh        52.3          rkedam               l          dkedar             (x)
+qor      y d o       56.7              sh               d          dkedar               x
+dary     f 169       62.4            ofol             (r)          dkedar               l
+ykeol    x air d     67.8          (ofol)           [v|x]              yf               r
+saly     sh y        75.0           (sar)               k              yf             171
+salf     f f         82.3            ddal               f            aros             171
+fary     y o         89.8             yty            169v        [aros|s]              ar
+qotesy   d s f       97.5               s             (t)               y             (o)
+ykaly    c 172      104.4         (daiir)             170        chedaiin              r?
+doly     x t        111.4           daiir             171        chedaiin             (y)
+saiin    o 172 l    115.4            otey             171        chedaiin             (y)
+qokal    r t        121.0    [otey|dshdy]               y    [chedaiin|k]               t
+qolsa    o x p      126.0           dshdy               c               k             (t)
+raral    d          129.7           dshdy           (172)       [k|eeety]               l
+
+SIGNS: thread from the centre
+ 1 y    line    1   51.8          rkedam               l          dkedar             (x)
+ 2 o    line    2   53.4        (rkedam)             (l)          dkedar               x
+ 3 s    line    3   55.1            (sh)             (d)          dkedar               x
+ 4 sh   line    4   57.1              sh               d          dkedar               x
+ 5 y    line    5   59.0            (sh)           [d|r]          dkedar           [x|l]
+ 6 d    line    6   60.7       [sh|ofol]               r          dkedar               l
+ 7 o    line    7   63.0            ofol             (r)          dkedar               l
+ 8 f    line    8   64.3            ofol               v        (dkedar)             (l)
+ 9 169  line    9   67.2            ofol             (v)              yf             (r)
+10 x    line   10   69.0           (sar)             (x)              yf               r
+11 air  line   11   71.9             sar               x              yf             (r)
+12 d    line   12   74.4             sar             (k)              yf             171
+13 sh   line   13   77.0      [sar|ddal]               k          (aros)             171
+14 y    line   14   80.9            ddal               m            aros             171
+15 f    line   15   83.5            ddal               f            aros             171
+16 f    line   16   86.7      [ddal|yty]               f            aros              ar
+17 y    line   17   89.4           (yty)            169v        [aros|s]              ar
+18 o    line None   92.9             yty          (169v)               s              ar
+19 d    line   18   95.9             (s)               t             (y)          [ar|o]
+20 s    line   19   98.7               s              r?               y               o
+21 f    line   20  100.9               y              r?    [y|chedaiin]               o
+22 c    line   21  103.4       [y|daiir]           (170)        chedaiin            (r?)
+23 172  line   22  105.9           daiir             170        chedaiin              r?
+24 x    line   23  108.5           daiir             170        chedaiin            (r?)
+25 t    line   24  110.6           daiir           (171)        chedaiin             (y)
+26 o    line   24  113.0    [daiir|otey]             171        chedaiin               y
+27 172  line   25  114.6            otey             171        chedaiin             (y)
+28 l    line   26  116.1            otey             171        chedaiin           [y|t]
+29 r    line   27  118.0            otey           (171)        chedaiin               t
+30 t    line   28  120.3          (otey)               y      (chedaiin)               t
+31 o    line   29  122.5         (dshdy)             (y)    [chedaiin|k]               t
+32 x    line   30  123.8           dshdy           [y|c]             (k)               t
+33 p    line   31  125.9           dshdy               c               k             (t)
+34 d    line   32  127.8           dshdy             (c)               k               l
+
+WORDS: same height (horizontal ruler / folded sheet)
+rary     y o        21.1          (sos)           above/below           above/below           above/below
+sals     s sh       35.0           defo           above/below           above/below           above/below
+qor      y d o      45.4         rkedam   26.1            171           above/below           above/below
+dary     f 169      55.8             sh   44.0          (172)   25.1              l           above/below
+ykeol    x air d    63.6           ofol   55.4            (d)   44.4         lkeeol   23.6              s
+saly     sh y       72.9            sar   67.9          [v|x]   61.7         dkedar   52.7              x
+salf     f f        81.7           ddal   79.3              m   76.5         (aros)   72.6            (r)
+fary     y o        89.8            yty   89.8           169v   89.7       [aros|s]   89.6             ar
+qotesy   d s f      98.3              s  100.7             r?  103.5       chedaiin  107.4             r?
+ykaly    c 172     106.3          daiir  111.0            171  116.8       chedaiin  125.4              t
+doly     x t       115.1           otey  122.9            (y)  133.1          eeety  151.1            (y)
+saiin    o 172 l   121.9   [otey|dshdy]  132.5            172  148.4              x           above/below
+qokal    r t       131.8  [dshdy|dkals]  148.4          [d|r]           above/below           above/below
+qolsa    o x p     143.3          (oty)           above/below           above/below           above/below
+raral    d         157.0       (pchchy)           above/below           above/below           above/below
+
+SIGNS: same height
+ 1 y     22.9           okey           above/below           above/below           above/below
+ 2 o     29.5         (defo)           above/below           above/below           above/below
+ 3 s     34.6           defo           above/below           above/below           above/below
+ 4 sh    40.0              f   11.6           (r?)           above/below           above/below
+ 5 y     45.0         rkedam   25.4            171           above/below           above/below
+ 6 d     48.6         rkedam   32.2          [y|c]           above/below           above/below
+ 7 o     52.6       (rkedam)   39.1        [c|172]   12.4         okeeod           above/below
+ 8 f     55.0           (sh)   42.9            172   22.7              l           above/below
+ 9 169   59.8      [sh|ofol]   49.9            (l)   35.9         lkeeol           above/below
+10 x     62.7           ofol   54.0          [l|d]   42.3         lkeeol   18.6              f
+11 air   66.7           ofol   59.6            (r)   50.4         dkedar   35.3              l
+12 d     70.6            sar   64.9              v   57.8         dkedar   46.9              k
+13 sh    74.0            sar   69.3            (x)   63.6         dkedar   55.3              x
+14 y     79.1           ddal   76.0              k   72.2             yf   66.9            (r)
+15 f     82.3           ddal   80.1              m   77.5         (aros)   73.9          (171)
+16 f     86.1         (ddal)   85.0              f   83.7           aros   81.9            171
+17 y     89.2          (yty)   89.0           169v   88.7         (aros)   88.4             ar
+18 o     93.4            yty   94.4              t   95.6            (y)   97.1            (o)
+19 d     97.2              s   99.2             r?  101.6     (chedaiin)  105.0             r?
+20 s    100.6              y  103.7            170  107.3       chedaiin  112.4              y
+21 f    103.4      [y|daiir]  107.3            170  112.0       chedaiin  118.6              t
+22 c    106.9          daiir  111.8            171  117.9       chedaiin  126.8            (l)
+23 172  110.5          daiir  116.6            171  124.3              k  136.2              s
+24 x    114.2           otey  121.6              y  131.3          eeety  147.8              d
+25 t    117.6           otey  126.3              c  138.1          eeety  162.7            dar
+26 o    121.4   [otey|dshdy]  131.7            172  146.9              x           above/below
+27 172  124.5          dshdy  136.5              o  155.9        deeodal           above/below
+28 l    127.5          dshdy  141.2              l  168.8        deeodal           above/below
+29 r    131.1        (dshdy)  147.2            (d)           above/below           above/below
+30 t    136.2          dkals  157.2            (v)           above/below           above/below
+31 o    141.8          dkals           above/below           above/below           above/below
+32 x    145.8            oty           above/below           above/below           above/below
+33 p    153.0         pchchy           above/below           above/below           above/below
+34 d    161.8            (r)           above/below           above/below           above/below

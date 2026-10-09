@@ -1,0 +1,14 @@
+## f66r: 32 lines, 14 with a sign that stands under 171
+  y|pdaiin  o|sair  s|ykshedy  sh|shdy  y|qokeeody  o|dsheol  sh|ol  y|pchof  y|shor  s|sair  o|ysheeod  l|tcheo  r|daiin  o|dor
+  the same quarter     9 of 14; the lines whose first glyph does not begin an item in every quarter: y|p no, s|y yes, y|q no, y|p no, o|y no, l|t no
+  the next quarter     12 of 14; the lines whose first glyph does not begin an item in every quarter: y|p yes, s|y yes, y|q no, y|p yes, o|y yes, l|t no
+  across the centre    12 of 14; the lines whose first glyph does not begin an item in every quarter: y|p no, s|y yes, y|q yes, y|p no, o|y yes, l|t yes
+  the quarter before   11 of 14; the lines whose first glyph does not begin an item in every quarter: y|p no, s|y yes, y|q no, y|p no, o|y yes, l|t yes
+
+## f49v: 26 lines, 14 with a sign that stands under 171
+  o|qokchy  r|chotchy  y|okeodsho  k|chotchy  s|qoteees  o|qoksho  r|dchol  y|ochokeey  o|shocho  r|qotcho  y|chokeo  y|oaiin  k|chol  y|ykchokeo
+  the same quarter     10 of 14; the lines whose first glyph does not begin an item in every quarter: o|q yes, r|ch no, k|ch no, s|q yes, o|q yes, r|q no, y|ch yes, k|ch no, y|y yes
+  the next quarter     7 of 14; the lines whose first glyph does not begin an item in every quarter: o|q no, r|ch no, k|ch no, s|q no, o|q no, r|q yes, y|ch no, k|ch no, y|y yes
+  across the centre    7 of 14; the lines whose first glyph does not begin an item in every quarter: o|q no, r|ch no, k|ch yes, s|q no, o|q no, r|q no, y|ch no, k|ch yes, y|y no
+  the quarter before   8 of 14; the lines whose first glyph does not begin an item in every quarter: o|q no, r|ch yes, k|ch no, s|q yes, o|q no, r|q no, y|ch no, k|ch no, y|y yes
+

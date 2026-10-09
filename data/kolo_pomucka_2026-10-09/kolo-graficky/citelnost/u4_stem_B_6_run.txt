@@ -1,0 +1,97 @@
+# form stem, hands B: 2414 lines, 22302 words
+
+## a2_ram_dve_abecedy: 44604 units, 30 different
+  most written, in order: S:o E:dy E:y S:q E:aiin S:ch E:l S:sh S:∅ E:ar E:r S:l S:d S:a
+  the stream starts: S:sh E:y S:o E:r S:q E:y S:o E:d S:ch E:y S:y E:dy S:∅ E:aiin S:ch E:o S:ch E:y S:a E:dy S:y E:y S:ch E:dy S:y E:dy S:∅ E:dy S:ch E:dy S:l E:s S:o E:aiin S:sh E:y S:cth E:dy S:o E:y
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     5.07 / 3.80   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    5.19 / 3.70   (3.09)
+    oldczech_bible_kladrubska_pentateuch           4.88 / 5.13   (3.39)
+    enhg_rationale_divinorum_officiorum            5.10 / 4.23   (3.27)
+    castilian_barrientos_suenos_adivinanza         5.15 / 3.64   (2.93)
+    occitan_flamenca                               4.79 / 3.94   (3.12)
+    hebrew_yehuda_halevi_kuzari                    4.80 / 4.41   (3.70)
+    arabic_ibn_nafis_shamil                        4.98 / 4.37   (3.23)
+    greekvern_chronicle_of_morea                   5.06 / 3.90   (3.01)
+    reads, strict, latin_herbarium_egerton747: macjtacknadesinynabedanedesenerzcima?ecadeceposamaszsisztenzdetedenepicqszbefimegegesznapi?etete?axetenyteshmydzszsimgsgnapefupimetethszc?codetetevape
+    reads, strict, hebrew_yehuda_halevi_kuzari: מיועשיוטליךהראלפלידהךילהךהרהלהנקואמי?הויךהוהםתרימירקרארקשהלקךהשהךהלהםאוכרקדהןאמהסהסהרקליםא?השהשה?יגהשהלפשהרצמפךקרקראמסרסליםהןבםאמהשהשצרקו?ותךהשהשהזיםה
+    reads, loose, italianmed_aldobrandino_libro_: edemodegadonicapadunodanoninanisecedhnedonenaridedisicisonasonononanacelisunacenvnvnisadachnononhdinonaponiseposisicevivadanatacenonosiseberonononedan
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 5.28
+  against the language as forced syllables, consonant + vowel: bits a unit, strict (the language itself)
+    latin_herbarium_egerton747                     6.10   (2.41)
+    italianmed_aldobrandino_libro_cura_malattie    5.11   (2.55)
+    reads, strict, latin_herbarium_egerton747: dczbqcz?gcflkpgugcxlfcglflklglnozpdc?lzcflzlrtkcdckokpkoqlgoflqlflglrpzhkoxlapdl?l?lkogcrp?lqlql?c?lqlguqlkedufokokpd?k?gcrlasrpdlqlqekoz?ztflqlqlicrl
+    reads, strict, italianmed_aldobrandino_libro_: catfsat?hamenihkhagemahemenehelztica?etameteronacanzninzsehzmesemeheritqnzgebice?e?enzhari?esese?a?esehksen?ckmznznic?n?hareburiceses?nzt?tomesesepare
+    the same units in a shuffled order, strict, italianmed_aldobrandino_libro_: 5.99
+  against the letters of the language marked by their place in a pair: bits a unit, strict (the language itself)
+    latin_herbarium_egerton747                     5.51   (3.03)
+    italianmed_aldobrandino_libro_cura_malattie    4.55   (3.20)
+    enhg_rationale_divinorum_officiorum            4.77   (3.37)
+    reads, strict, latin_herbarium_egerton747: rvnbsvnclvzqahlflvmqzvlqzqaqlqdxnhrvpqnvzqnqogavrvaxahaxsqlxzqsqzqlqohnpaxmqqhrqeqeqaxlvohpqsqsqpvvqsqlfsqaurfzxaxahreaelvoqqzohrqsqsuaxnhngzqsqsqtvoq
+    reads, strict, italianmed_aldobrandino_libro_: castnasnraloeercraiolaroloeorotrsecabosalosodieacaereeernorrlonolorodesueriovecofofoerradebononobagonorcnoelcclrereecfefradovsdecononlershsilononopado
+    the same units in a shuffled order, strict, italianmed_aldobrandino_libro_: 5.50
+  (136 s)
+
+## b2_vysoky_a_konec_dve_abecedy: 44604 units, 30 different
+  most written, in order: T:∅ T:k E:dy E:y E:aiin T:t E:l E:ar E:r T:p E:m E:s E:o E:dar
+  the stream starts: T:k E:y T:∅ E:r T:∅ E:y T:f E:d T:p E:y T:p E:dy T:∅ E:aiin T:f E:o T:∅ E:y T:∅ E:dy T:k E:y T:∅ E:dy T:t E:dy T:∅ E:dy T:t E:dy T:∅ E:s T:∅ E:aiin T:t E:y T:t E:dy T:∅ E:y
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     3.47 / 3.46   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    3.49 / 3.68   (3.09)
+    oldczech_bible_kladrubska_pentateuch           3.48 / 3.59   (3.39)
+    enhg_rationale_divinorum_officiorum            4.01 / 4.07   (3.27)
+    castilian_barrientos_suenos_adivinanza         3.53 / 3.61   (2.93)
+    occitan_flamenca                               3.44 / 3.55   (3.12)
+    hebrew_yehuda_halevi_kuzari                    3.79 / 3.85   (3.70)
+    arabic_ibn_nafis_shamil                        4.09 / 3.45   (3.23)
+    greekvern_chronicle_of_morea                   3.60 / 3.67   (3.01)
+    reads, strict, latin_herbarium_egerton747: esimisopusutinodisitesitatitativinasatisetiticisisivinivetivatetatetinilivitinitititivisinatetetasitetidetibiduviviniqikositirinitetabivificatetetasit
+    reads, strict, hebrew_yehuda_halevi_kuzari: היורויכםעיעלובכנויולהיולאלולאלוחובאיאלויהלולותויויוחובוחהלוחאלהלאלהלובושוחולובולולולוחויובאלהלהלאיולהלונהלודונעחוחובופוסכיולומובולהלאדוחוןותאלהלהלאיול
+    reads, loose, hebrew_yehuda_halevi_kuzari: היורויכםשישלובכתויולהיולאלולאלונובאיאלויהלולומויויונובונהלונאלהלאלהלובועונולובולולולונויובאלהלהלאיולהלותהלודותשנונובוןוסכיולותובולהלאדונוקומאלהלהלאיול
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.34
+  against the language as forced syllables, consonant + vowel: bits a unit, strict (the language itself)
+    latin_herbarium_egerton747                     2.90   (2.41)
+    italianmed_aldobrandino_libro_cura_malattie    2.87   (2.55)
+    reads, strict, latin_herbarium_egerton747: atinitolutuhicomitihatihehihehificetehitahihisititificifahifehahehahicidifihicihihihifiticehahahetihahimahipimufificixikotihiricihahepifigisehahahetih
+    reads, strict, italianmed_aldobrandino_libro_: ahenehuboholecumehelahelilelilesecihilehaleledehehesecesalesilalilalecereselecelelelesehecilalalihelalemalepemoseseceke?uheletecelalipeseqedilalalihel
+    the same units in a shuffled order, strict, italianmed_aldobrandino_libro_: 4.53
+  against the letters of the language marked by their place in a pair: bits a unit, strict (the language itself)
+    latin_herbarium_egerton747                     3.50   (3.03)
+    italianmed_aldobrandino_libro_cura_malattie    3.59   (3.20)
+    enhg_rationale_divinorum_officiorum            4.02   (3.37)
+    reads, strict, latin_herbarium_egerton747: icerecobucutesopeceticetatetatevesacatecitetedececevesevitevatitatitesemevetesetetetevecesatititacetitepitelepuvevesegeeocetenesetitalevexedatititacet
+    reads, strict, italianmed_aldobrandino_libro_: ocesecrviciderrbecedocedadedadeperacadecodedenececeperepodepadodadoderemepederedededepeceradododacedodebodetebipepereaejrcedeleredodatepeeenadododaced
+    the same units in a shuffled order, strict, italianmed_aldobrandino_libro_: 5.49
+  (166 s)
+
+## e4_konec_a_e_dve_abecedy: 44604 units, 29 different
+  most written, in order: Q:0 Q:1 E:dy E:y E:aiin E:l Q:2 E:ar E:r E:m E:s E:o E:dar Q:3
+  the stream starts: E:y Q:1 E:r Q:0 E:y Q:0 E:d Q:0 E:y Q:1 E:dy Q:1 E:aiin Q:0 E:o Q:0 E:y Q:1 E:dy Q:2 E:y Q:2 E:dy Q:1 E:dy Q:1 E:dy Q:0 E:dy Q:2 E:s Q:0 E:aiin Q:0 E:y Q:0 E:dy Q:1 E:y Q:0
+  against letters of the language: bits a unit, strict / loose (the language itself)
+    latin_herbarium_egerton747                     3.38 / 3.47   (3.01)
+    italianmed_aldobrandino_libro_cura_malattie    3.38 / 3.48   (3.09)
+    oldczech_bible_kladrubska_pentateuch           3.43 / 3.46   (3.39)
+    enhg_rationale_divinorum_officiorum            3.76 / 3.87   (3.27)
+    castilian_barrientos_suenos_adivinanza         3.33 / 3.44   (2.93)
+    occitan_flamenca                               3.39 / 3.44   (3.12)
+    hebrew_yehuda_halevi_kuzari                    3.65 / 3.79   (3.70)
+    arabic_ibn_nafis_shamil                        3.85 / 3.75   (3.23)
+    greekvern_chronicle_of_morea                   3.45 / 3.60   (3.01)
+    reads, strict, latin_herbarium_egerton747: nadinibinatasirinatenetatatitevisinitanitetacininevisivitavatatatatesilivitisitatetevinisitatetanatataritapiravavisiuijinatamisitatepevigicitatetanati
+    reads, strict, hebrew_yehuda_halevi_kuzari: איבואוכואיהירושואיהלאלהיהיהוהלעורואוהיאוהלהיתואואלעורועוהיעיהיהיהיהלרוחועוהורוהיהלהלעואורוהיהלהיאיהיהישוהידושיעיעורוקוךואיהינורוהיהלדלעוצותוהיהלהיאיהו
+    reads, loose, oldczech_bible_kladrubska_pent: tidetevetinisezetinatanininenajesetenitenaniletetajesejenijininininaserejeneseninanajeteseninanitininizenicezijijesebeuetinimeseninacajepeleninanitine
+    the same units in a shuffled order, strict, hebrew_yehuda_halevi_kuzari: 4.30
+  against the language as forced syllables, consonant + vowel: bits a unit, strict (the language itself)
+    latin_herbarium_egerton747                     2.83   (2.41)
+    italianmed_aldobrandino_libro_cura_malattie    2.78   (2.55)
+    reads, strict, latin_herbarium_egerton747: hinehebehisitepehisahasisisesacetehesihesasirehehacetecesicisisisisatelecesetesisasacehetesisasihisisipesidepicicetezeoehisimetesisadaceferesisasihise
+    reads, strict, italianmed_aldobrandino_libro_: hacehegehalanemehalihilalalelisenehelaheliladehehiseneselasalalalalinereselenelalilisehenelalilahalalamelafemasasenezeuehalatenelalifiseqedelalilahale
+    the same units in a shuffled order, strict, italianmed_aldobrandino_libro_: 4.50
+  against the letters of the language marked by their place in a pair: bits a unit, strict (the language itself)
+    latin_herbarium_egerton747                     5.49   (3.03)
+    italianmed_aldobrandino_libro_cura_malattie    5.49   (3.20)
+    enhg_rationale_divinorum_officiorum            5.49   (3.37)
+    reads, strict, latin_herbarium_egerton747: hqpzhzszhqfqozrzhqfghgfqfqfzfguzozhzfqhzfgfqizhzhguzozuzfquqfqfqfqfgozezuzfzozfqfgfguzhzozfqfgfqhqfqfqrzfqbzrququzozvzazhqfqnzozfqfgbguzmzizfqfgfqhqfz
+    reads, strict, enhg_rationale_divinorum_offic: mfzsmsnsmfrfwsusmfrpmprfrfrsrphswsmsrfmsrprfosmsmphswshsrfhfrfrfrfrpwsſshsrswsrfrprphsmswsrfrprfmfrfrfusrfisufhfhswscsdsmfrflswsrfrpiphsvsosrfrprfmfrs
+    the same units in a shuffled order, strict, enhg_rationale_divinorum_offic: 5.51
+  (155 s)

@@ -1,0 +1,36 @@
+## variant 5, ring 4: 64 words, 59 different
+  first ten: krteodaraiinotodaloteeody lkteodaraiinteodarotodaloteeody oteeodyktddarotodalotodall aiinotodaldotodalotodalotodal kdotodalotodaly yotodal aiinteodar otodaldotodalotodal kteodaraiindar otodalodotodaloteeodyl
+  most written: aiinteodar 4, yotodalotodal 2, otodalolyteodar 2, krteodaraiinotodaloteeody 1, lkteodaraiinteodarotodaloteeody 1, oteeodyktddarotodalotodall 1, aiinotodaldotodalotodalotodal 1, kdotodalotodaly 1
+  the book knows 1 of the 59 different words (1 of 64 written)
+  build of the word: 6 of 64 break none of the rules; broken: longer than nine signs 52, two gallows 49, n not at the end after i or a 19
+  cores: other 64
+  e in a word: 0: 16, 1: 16, 2: 17, 3: 6, 4 and more: 9
+  endings: dy 15, al 12, - 11, y 10, ar 9, l 7
+  seam, after the last sign the next word begins with: d -> o 1; k -> t 2, r 1, s 1; l -> a 4, o 4, k 2, t 2; m -> k 1, r 1; o -> d 2, y 1; r -> o 5, sh 3, a 1; t -> y 1; y -> y 6, sh 3, m 3, l 2
+  the pairs of the task that are the most frequent start after their end: 0 of 6  []
+  the last words of the lines: otodalodotodaloteeodyl kteodarteodarshekyoteeody shekydotodal otodalodotodaloteeodyoy rylydarotodal totodaloteeodyl dotodalotodalkteodaroteeodyaiinteodarotodaloteeody
+
+## variant 5, ring 3: 303 words, 17 different
+  first ten: eeety tchor okeeod aros eeety aiin daro daiin tchor daiin
+  most written: daiin 36, tchor 31, lkeeol 29, eeety 26, deeodal 22, aiin 21, kedar 19, ofchey 19
+  the book knows 17 of the 17 different words (303 of 303 written)
+  build of the word: 277 of 303 break none of the rules; broken: e or i on the edge 26
+  cores: other 191, none 64, kch 31, k 17
+  e in a word: 0: 122, 1: 91, 2: 64, 3: 26
+  endings: aiin 67, - 53, al 34, ar 32, or 31, ey 31, ol 29, y 26
+  seam, after the last sign the next word begins with: ? -> d 7, k 4, o 3, sh 2; d -> d 6, a 3, ch 2, l 1; l -> d 19, a 10, t 7, o 6; n -> o 15, l 11, d 10, t 9; o -> o 3, d 2, sh 2, t 1; r -> d 18, o 11, k 7, ? 7; s -> e 6, a 6, d 6, l 4; y -> d 15, sh 7, o 7, a 6
+  the pairs of the task that are the most frequent start after their end: 1 of 6  [('n', 'o')]
+  the last words of the lines: kedar tchor ? ? daiin kedar aiin
+
+## variant 5, ring 1: 325 words, 28 different
+  first ten: rkedam daiir dydas okees daram shkeal okey rkedam karody okees
+  most written: daram 31, rkedam 30, sher 22, karody 19, ddal 19, shkeal 18, okees 17, okal 16
+  the book knows 27 of the 28 different words (313 of 325 written)
+  build of the word: 325 of 325 break none of the rules; broken: nothing
+  cores: other 239, k 74, ch 7, none 5
+  e in a word: 0: 188, 1: 102, 2: 30, 3: 5
+  endings: - 62, am 61, al 55, y 33, r 27, dy 26, ey 17, eey 13, aiin 13, ar 12
+  seam, after the last sign the next word begins with: l -> d 15, o 13, sh 11, s 11; m -> d 20, sh 16, o 12, r 5; n -> q 4, r 3, o 2, k 2; r -> o 13, d 7, s 7, sh 6; s -> o 14, d 14, s 14, r 6; y -> d 30, o 29, r 11, q 5
+  the pairs of the task that are the most frequent start after their end: 0 of 6  []
+  the last words of the lines: sher shkeal okeey sher rkedam sher shkeal
+

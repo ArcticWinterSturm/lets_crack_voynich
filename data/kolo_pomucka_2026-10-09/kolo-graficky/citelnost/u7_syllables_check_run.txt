@@ -1,0 +1,3 @@
+# check: the Latin herbal wrapped by W3, 21000 words, 40 units; Latin syllables themselves 3.71 bits
+  strict solver: 6.52 bits a unit, 18% of units right (o and u share a count of e, so not all can be)
+  reads: hi hu mu si hi he le re mi pe de ra ta re tu ma se nu tu ma he hu hi ti ra ca la co ha ni di de co ca li ro sa ha da ca te me de ru ta ma he ha se ne ri ni te hi he le he ha hi nu
