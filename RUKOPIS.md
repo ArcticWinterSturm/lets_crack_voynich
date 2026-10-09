@@ -66,6 +66,16 @@ Totéž k tisku na jednu stránku A4: [tabulka písma jako PDF](images/pismo/abe
 
 ![tabulka písma k tisku](images/pismo/abeceda_k_tisku.png)
 
+### Znak `b` je nejspíš `n` za během `e`
+
+Přepis má patnáct slov se znakem `b` (`oleeeb`, `cheeb`, `qokeeeb` a další). Všech patnáct `b` stojí na konci slova, hned za během dvou nebo tří `e`; třináct jich napsala ruka 1 a dvě ruka 2. U dvou z nich přepis sám váhá mezi `eeb` a `een`. RemoteFox si 9. 10. 2026 na listu f4v všiml, že `b` v řádku 8 je tentýž tah, kterým o dva a tři řádky níž končí `otaiin` a `shtaiin`, tedy `n`: zdvih obloukem zpátky nahoru.
+
+![první slovo řádku f4v.8, které přepis čte oleeeb, a pod ním otaiin a shtaiin z téhož listu](images/pismo/znak_b_f4v.png)
+
+Liší se jen to, co stojí před zdvihem: rovné čárky (`i`), nebo obloučky (`e`). A v celém přepisu se ty dva znaky ve stejném okolí nepotkají. Slov, která končí během `i` a jedním dalším znakem, je 4 445: `n` je tím znakem 4 260krát, `b` ani jednou. Slov, která končí během `e` a jedním dalším znakem, je 2 450: `b` patnáctkrát, `n` jednou. Dva tvary, z nichž každý stojí jen tam, kde druhý nestojí, jsou nejspíš jeden znak ve dvou okolích.
+
+Je to čtení tvaru a rozložení v přepisu, ne měření s kontrolou. Tabulka písma nahoře nechává `b` tak, jak ho má přepis; co s tím, je v `TODO.md`. → `scripts/sign_b.py`, `data/sign_b_run.txt`, `docs/FAKTA.md` P50
+
 ### Kolikrát který znak v přepisu stojí
 
 Počítáno přes celý přepis (všechny druhy textu, u nejistých míst první čtení). Běh čárek je jeden znak: `ii` jsou dvě čárky, `iii` tři.

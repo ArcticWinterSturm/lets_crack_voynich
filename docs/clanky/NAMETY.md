@@ -9,6 +9,7 @@ Pozor na slovo „nové“. Znamená „při rešerši jsme to nenašli“, ne �
 - **Náměty 1 až 9** mají stejné nadpisy a pořadí jako dřív: podle toho, jak silný a hotový námět je. Kde pozdější výsledek námět doplnil nebo oslabil, stojí u něj odstavec „Stav k 5. 10. 2026“. Žádný z devíti nepadl celý. Oslabené jsou 2, 3, 4, 5 a 7; námět 1 drží s jedním dluhem v měření; z námětů 8 a 9 se část přesunula do nových námětů 12 a 10 a samy jsou teď spíš oddíly než články; námět 6 drží.
 - **Náměty 10 až 15** jsou nové, z posledních tří dnů. Žádný neprošel rešerší a jen část prošla recenzí, takže jsou všechny slabší než první čtyři. Pořadí je zhruba podle toho, jak pevně stojí.
 - **Náměty 16 až 18** jsou z přepočtu z večera 5. 10. ([krajní korpusy](../pozorovani/krajni_korpusy.md)): jazyky vedené stejným poškozením jako rukopis, kontrola, kterou musí projít podoba textu, a pravítko pro podoby A a B. Od té doby je prošla [pátá recenze](../pozorovani/recenze_2026-10-05_e.md): námět 16 drží a je pevnější, 17 a 18 jsou slabší. Týž přepočet změnil náměty 2, 3, 7, 10 a 13; u každého je odstavec „Po přepočtu z 5. 10.“.
+- **Námět 22** je z 9. 10.: přepis, na kterém všechno stojí, čte na doložených místech jinak, než co je na skenu. Je to námět RemoteFox a zatím soupis s jedním výpisem; měření, které by řeklo, kolik to dělá, hotové není.
 - **Námět 21** je z 6. 10.: kolo na f57v a sloupce značek. Stojí na rešerši literatury a na pozorování o archu; měření, které by z něj udělalo článek, hotové není.
 - **Čtyři další kandidáti na námět jsou posouzení.** Námitka z praxe ručního šifrování je východiskem námětu 15. Nástroje (přepis nad skenem, galerie), šest čtenářů z roku 1450 a konec řádku samostatný článek nenesou a jsou s důvodem v oddílu [Co na článek není](#co-na-clanek-neni).
 - **Co se 5. 10. stáhlo nebo zeslabilo,** je sepsané zvlášť v oddílu [pod náměty](#co-se-5-10-2026-stahlo-nebo-zeslabilo), aby se o to žádný článek neopřel.
@@ -550,6 +551,24 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 - **Sken f57v:** devátá značka řady (`f` ve dvou čtvrtinách, `p` ve dvou) a šestnáctá jsou čtené jen z přepisu.
 - **Recenze:** čtení položek „značky a slovo“ (I31), zkušební běh kol (I32) a prověření f49v nezávislou recenzí neprošly.
 - **Arch H1 jako celek** nikdo neprošel: co na něm píše ruka 5 kolem kola od ruky 1.
+
+## 22. Přepis je nejslabší článek: kde soubor čte jinak, než co je na skenu
+
+Námět RemoteFox z 9. 10. 2026: „to chce předělat přepisy, protože jsou očividně blbě a máme asi dvacátou ukázku, kde je to blbě“.
+
+**Co jsme viděli.**
+
+- **Kolo f57v.** V deseti řádcích [tabulky](../../remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) je šestnáct položek, které čteme jinak než přepis: slova rozdělená na dvě položky (`saly`, `dydas`, `saiin`), značky čtené jako slova (`vs`, `ar`, `yf`, `vo`), `sh` místo `ch'`, `c` místo `I`, `y` místo `a`, `aralarar` místo `ara?arar` a pět znaků čtených `r`, které `r` nejsou. Většinu našel RemoteFox očima na skenu.
+- **Znak `b`.** Patnáct výskytů, všechny na konci slova za během `e`; `n` stojí za během `i` 4 260krát a za během `e` jednou. Na f4v je koncový tah `b` stejný jako `n` o dva řádky níž ([RUKOPIS.md](../../RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e), `docs/FAKTA.md` P50). Přepisovatel zapsal odchylku tvaru jako samostatné písmeno.
+- **Přepisy se liší mezi sebou.** U středu kola čte Takahashi `oralaror`, tři jiné přepisy `aralarar` a ZL má na tom místě otazník ([rešerše](../reserse/f57v_stred_literatura.md)).
+
+**Tři druhy chyb, které se chovají jinak.** Jednotlivý úlet (jedno špatně přečtené místo) statistiku souvislého textu jen ředí. Varianta tvaru zapsaná jako písmeno (`b`) vyrábí vzácný znak, který neexistuje. Soustavné rozhodnutí přepisu (kolik `e` je v běhu, kde je mezera) výsledek posouvá všude stejně a žádná gramatika naučená na tomtéž přepisu ho neuvidí. Nejhůř dopadají místa, kde je každý znak jediný: kolo, sloupce značek, popisky.
+
+**Co je publikované.** Že existuje víc přepisů a že se liší, je známé; přepis ZL má sám značky pro nejisté čtení. Rešerši, jestli někdo spočítal, kolik se přepisy liší a co to dělá s měřeními, jsme nedělaly.
+
+**Co by bylo nové, kdyby to vyšlo.** Soupis doložených míst s výřezy; pravidlo, které varianty tvaru pozná z rozložení (znak, který stojí jen tam, kde jeho běžný dvojník nestojí); a hlavně odpověď, které naše výsledky přežijí druhý přepis.
+
+**Co chybí.** Skoro všechno. Všechna naše měření stojí na jediném přepisu a na jiném je nikdo nezkoušel. Z patnácti `b` je na skenu prohlédnuté jedno. Pokus, který hledal podezřelá slova podle vzácných dvojic znaků, není zapsaný. Kroky jsou v `TODO.md` (oddíl „Teď“).
 
 ## Co se 5. 10. 2026 stáhlo nebo zeslabilo
 

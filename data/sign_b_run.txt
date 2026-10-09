@@ -1,0 +1,26 @@
+words of the transliteration: 39018; with b: 15
+
+locus      word          place in line  hand  before b  after b  doubted
+f4v.8      oleeeb         1 of 6        1     eee       end      
+f5r.3      oteeeb         5 of 8        1     eee       end      
+f7v.4      choteeeb       1 of 9        1     eee       end      
+f7v.7      okshodeeeb     1 of 8        1     eee       end      
+f14r.12    oeeeb          1 of 6        1     eee       end      
+f20r.5     cheeeb         4 of 7        1     eee       end      
+f22r.6     ctheeb         3 of 3        1     ee        end      yes
+f23v.11    cheeb          7 of 8        1     ee        end      
+f29v.9     ykeeb          7 of 8        1     ee        end      
+f30r.11    soeeb          6 of 9        1     ee        end      yes
+f35v.18    qokeeeb        2 of 4        1     eee       end      
+f42v.10    tcheeb         8 of 9        1     ee        end      
+f83r.10    cheeb          3 of 13       2     ee        end      
+f86v6.6    sheeeb         7 of 12       2     eee       end      
+f88r.11    cheeb          4 of 7        1     ee        end      
+
+b by hand: {'1': 13, '2': 2}
+
+words that end in a run of two or more e and one more sign, by that sign: [('y', 1917), ('s', 233), ('o', 160), ('d', 78), ('g', 16), ('b', 15), ('a', 5), ('t', 5), ('k', 5), ('r', 4), ('l', 3), ('m', 2), ('f', 2), ('p', 2), ('n', 1), ('@149;', 1), ('u', 1)]
+
+words that end in a run of two or more i and one more sign, by that sign: [('n', 4260), ('r', 145), ('m', 11), ('l', 9), ('s', 9), ('@175;', 3), ('y', 2), ('g', 2), ('o', 1), ('@208;', 1), ('@197;', 1), ('p', 1)]
+
+written: ../images/pismo/znak_b_f4v.png
