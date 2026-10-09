@@ -4622,3 +4622,8 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - obrázek `images/teorie/f57v_slova_jinde.jpg` (`scripts/f57v_words_elsewhere_figure.py`): 30 slov jinde víc než pětkrát, 11 nejvýš pětkrát, 24 nikde; počítáno jako tabulky stránky (`f57v_words.lines_elsewhere`)
 - meze: bez zasazené kontroly, jedna podoba textu, míry vybrané mnou; měření s kontrolami a ve všech podobách dělá workflow `kolo-cim-je-psane`
 - → oddíl „Čím je psané kolo samo“ v kapitole „Sémantické teorie“ stránky analýzy kola (kapitolu založila relace voynich-13)
+
+### Oprava oddílu „`v` jako šipka“: `v` v páru se znakem šipka není (`scripts/f57v_v_arrows_figure.py`; hlavní relace 9. 10. 2026 na pokyn RemoteFox)
+
+- oprava téhož večera (RemoteFox: „říkal jsem ať ty párový r neuvažuješ“): `v` v páru se znakem není šipka; `vs` a `v` před `r` mají oranžový kroužek s otazníkem, bez čáry a šipky (`PAIRED`); samostatně stojících `v` je 7 (3 značky, 4 místa řady), všechny tři značky u začátku prstenců (294,0°, 307,1°, 309,1°)
+- důvod hypotézy připsán na začátek oddílu: `v` je v celém rukopisu použité jen na tomhle kole

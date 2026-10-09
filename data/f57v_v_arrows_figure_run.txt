@@ -1,9 +1,8 @@
-`v` on the wheel: 14; standing by itself: 8 (4 marks, 4 places of the row)
+`v` on the wheel: 14; standing by itself: 7 (3 marks, 4 places of the row); in a pair with a sign, not taken as an arrow: 2 (vs, v + r)
 
 | prstenec | úhel | co to je | co čára protne dál od středu |
 |---|---|---|---|
 | 1 | 309.1° | značka | vně kola: `dairal` (7.9° vedle) |
-| 1 | 196.3° | značka | – |
 | 2 | 329.8° | řada sedmnácti | prstenec 1: `soeos` |
 | 2 | 65.2° | řada sedmnácti | prstenec 1: `ofol` |
 | 2 | 155.0° | řada sedmnácti | prstenec 1: `pchchy` |

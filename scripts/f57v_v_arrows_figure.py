@@ -8,6 +8,9 @@ Arrows    Every `v` that stands by itself (an item that is `v` and nothing more:
           pointing out of the wheel, and a line from the centre through it to the rim. Printed: what the line
           crosses further out (the item of every outer ring whose ink holds the angle of the `v`, and
           `dairal` outside the wheel when the line passes within NEAR degrees of it).
+Pairs     A `v` of ring 1 that stands in a pair with a sign is not taken as an arrow (RemoteFox, 9 Oct 2026:
+          "the v of a pair is not to be considered"): `vs`, and the `v` before `r` (PAIRED, the sign after
+          the `v`). It has a ring of another colour and a question mark beside it, no line and no arrow.
 Beside    Every `v` of the wheel, the three that are part of an item of two signs (`vs`, `vo`, `169v`) as
           well, cut from the scan with its neighbours and set upright, all at one scale. Printed: the item
           before and after each, and for a `v` with a single sign after it the words of rings 1, 3 and 4
@@ -46,6 +49,9 @@ from theory_page_figures import RING_INK
 ARROWS = FOLDER / "f57v_v_sipky.jpg"
 BESIDE = FOLDER / "f57v_v_sousede.jpg"
 INKS = {"značka": "#00a651", "řada sedmnácti": "#e6007e"}
+PAIRED = {"prstenec1": ("s", "r")}
+PAIRED_INK = "#ff8c00"
+QUESTION = 62
 ROUND = 44
 RIM = 1330
 BEYOND_LABEL = 34
@@ -66,10 +72,12 @@ def main() -> None:
     items = joined(wheel.ring_items())
     scan = quarters.wheel_square(Image.open(wheel.SCAN).convert("RGB"))
     places = [Place(*found) for found in quarters.places_of_sign(items, "v")]
-    alone = [place for place in places if place.item == "v"]
+    paired = [place for place in places if sign_after(items, place) in PAIRED.get(place.ring, ())]
+    alone = [place for place in places if place.item == "v" and place not in paired]
 
-    overlaid(scan, items, [shape for place in alone for shape in arrow_through(place)]).save(ARROWS, quality=88)
-    print(f"`v` on the wheel: {len(places)}; standing by itself: {len(alone)} ({sum(place.kind == 'značka' for place in alone)} marks, {sum(place.kind == 'řada sedmnácti' for place in alone)} places of the row)")
+    shapes = [shape for place in alone for shape in arrow_through(place)] + [shape for place in paired for shape in questioned(place)]
+    overlaid(scan, items, shapes).save(ARROWS, quality=88)
+    print(f"`v` on the wheel: {len(places)}; standing by itself: {len(alone)} ({sum(place.kind == 'značka' for place in alone)} marks, {sum(place.kind == 'řada sedmnácti' for place in alone)} places of the row); in a pair with a sign, not taken as an arrow: {len(paired)} ({', '.join(f'{place.item} + {sign_after(items, place)}' if place.item == 'v' else place.item for place in paired)})")
     print("\n| prstenec | úhel | co to je | co čára protne dál od středu |")
     print("|---|---|---|---|")
     for place in alone:
@@ -112,6 +120,28 @@ def arrow_through(place: Place) -> list[str]:
         shapes.append(head(tip, place.angle, colour, edge))
 
     return shapes
+
+
+def questioned(place: Place) -> list[str]:
+    """
+    The ring round a `v` that stands in a pair with a sign, and a question mark beside it, further on round
+    its ring.
+    """
+    radius = sum(RING_INK[place.ring]) / 2
+    (x, y), (qx, qy) = at(radius, place.angle), at(radius - ROUND - 34, place.angle)
+    mark = f'<text x="{qx:.1f}" y="{qy:.1f}" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="{QUESTION}" text-anchor="middle" dominant-baseline="central" stroke-linejoin="round"'
+    return [
+        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{ROUND}" fill="none" stroke="{PAIRED_INK}" stroke-width="7"/>',
+        f'{mark} stroke="#ffffff" stroke-width="10" fill="#ffffff">?</text>',
+        f'{mark} fill="{PAIRED_INK}">?</text>',
+    ]
+
+
+def sign_after(items: dict[str, list[Item]], place: Place) -> str:
+    """
+    The sign that stands right after a `v`: the second sign of its item, or the item after it.
+    """
+    return place.item[1:] if place.item.startswith("v") and len(place.item) > 1 else neighbours(items, place)[1]
 
 
 def line(first: float, last: float, angle: float, colour: str, wide: float, more: str) -> str:
@@ -161,7 +191,7 @@ def signs_after(items: dict[str, list[Item]], places: list[Place]) -> list[str]:
         if place.ring == "prstenec2":
             continue
 
-        after = place.item[1:] if place.item.startswith("v") and len(place.item) > 1 else neighbours(items, place)[1]
+        after = sign_after(items, place)
         if single(after) and "@" not in after and after not in found:
             found.append(after)
 

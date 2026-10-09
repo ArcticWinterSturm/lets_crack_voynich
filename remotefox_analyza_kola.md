@@ -864,18 +864,21 @@ Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky
 ### `v` jako šipka
 
 > ?? **RemoteFox, hypotéza:** `v` není písmeno. Je to šipka: stříška, která ukazuje z kola ven.
+>
+> **Proč:** `v` je v celém rukopisu použité jen tady, na tomhle kole.
 
-Každé `v`, které na kole stojí samo, je v kroužku. Ze středu jím vede čára až k okraji a za jeho popiskem je šipka směrem ven. Zeleně čtyři `v`, která stojí jako značka mezi slovy, růžově `v` na pátém místě řady v každé čtvrtině.
+V běžném textu knihy je jediné podobné místo, `vor` na f3r; z jednoho výskytu nejde říct, jestli je to `v`, nebo nedotažený jiný znak ([zápis](ZNACKY.md#stoji-znak-v-jinde-nez-na-kole)).
 
-![Kolo na f57v: každé samostatně stojící v v kroužku, ze středu jím vede čára k okraji a za ním je šipka směrem z kola ven](images/teorie/f57v_v_sipky.jpg)
+Každé `v`, které na kole stojí samo, je v kroužku. Ze středu jím vede čára až k okraji a za jeho popiskem je šipka směrem ven. Zeleně tři `v`, která stojí jako značka mezi slovy, růžově `v` na pátém místě řady v každé čtvrtině. Oranžově s otazníkem dvě `v`, která stojí v páru se znakem (`vs` nahoře, `v` před `r` dole): ta se jako šipka neuvažují (RemoteFox) a čáru ani šipku nemají.
 
-- **Samostatných `v` je osm ze čtrnácti.** Zbylých šest je částí položky o dvou znacích a v kroužku nejsou: `vs` v prvním prstenci, `vo` ve třetím a čtyřikrát `169v` v řadě ([všech čtrnáct](#cary-ze-stredu-do-kazdeho-v)).
+![Kolo na f57v: každé samostatně stojící v v kroužku, ze středu jím vede čára k okraji a za ním je šipka směrem z kola ven; dvě v v páru se znakem jsou v oranžovém kroužku s otazníkem](images/teorie/f57v_v_sipky.jpg)
+
+- **Samostatných `v` je sedm ze čtrnácti.** Dvě stojí v páru se znakem a jsou s otazníkem (`vs`, `v` `r`). Zbylých pět je částí položky o dvou znacích a označených není: `vo` ve třetím prstenci a čtyřikrát `169v` v řadě ([všech čtrnáct](#cary-ze-stredu-do-kazdeho-v)).
 - **Špičkou ven míří každé `v`,** protože všechny prstence jsou psané hlavami písmen od středu. Směr sám tedy jedno `v` od druhého neodliší; liší se tím, co na jeho čáře leží dál.
-- **Tři ze čtyř značek `v` stojí u začátku prstenců, do patnácti stupňů od sebe,** a jejich čáry jdou ven jedním svazkem:
+- **Všechny tři značky `v`, které stojí samy, jsou u začátku prstenců, do patnácti stupňů od sebe,** a jejich čáry jdou ven jedním svazkem:
   - `v` na začátku prvního prstence míří do začátku slova `dairal`, které stojí vně kola hned nad ním; šipka na obrázku končí v jeho inkoustu.
   - `v` ve čtvrtém prstenci (mezi `o` a `l`) jde přes `daiin`, první slovo třetího prstence, a dál mezerou, kterou řada i první prstenec začínají.
   - `v` na konci třetího prstence jde přes `c` řady a slovo `sher` prvního prstence.
-- **Čtvrtá značka `v`** (dole, před `r` a `okeey`) nemá na čáře dál nic, jen okraj listu.
 - **Čáry z `v` řady** jdou přes slova `soeos`, `ofol`, `pchchy` a `okal` prvního prstence. Nic společného na nich nevidím.
 
 Teorie, které se k šipce vážou:
@@ -884,8 +887,6 @@ Teorie, které se k šipce vážou:
 - **`v` pod `dairal` nemusí být tentýž znak jako `v` ve `vs` a ve `v` `r`** (RemoteFox): je špičatější. Výřezy všech `v` ve stejném měřítku jsou [o oddíl níž](#v-jako-promenna).
 - **Skok mezi prstenci** (RemoteFox; [spoj prstenců 1 a 3](#spoj-prstencu-1-a-3)). Třetí prstenec končí `v` a první jím začíná: `v` říká, že se čte dál v jiném prstenci.
 - **Index jako ukazatel** ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit)). U Albertiho je index znak jednoho kotouče, který se staví pod znak druhého. Na kole stojí `v` na začátku prvního a čtvrtého prstence a na konci třetího, tedy u nakreslené čáry začátku. Zkoušeno zčásti (pokusy 5 a 6 tamtéž).
-
-Co je o `v` známo mimo teorie: kniha ho v textu nepoužívá, jediné podobné místo je `vor` na f3r ([zápis](ZNACKY.md#stoji-znak-v-jinde-nez-na-kole)).
 
 **Meze.** Proti náhodě nic měřeno. „Míří do `dairal`“ je čtení obrázku: čára jde 7,9° vedle středu toho slova. Úhly jsou středy inkoustu položek.
 
