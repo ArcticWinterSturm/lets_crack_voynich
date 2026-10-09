@@ -4,6 +4,8 @@
 
 > !! **[Kolo k otáčení](tools/f57v_kolo/index.html):** stránka, kde jde každým prstencem f57v točit myší, přepnout sken na čitelný přepis a číst, co stojí na jednom paprsku. Pod kolem je pomůcka z pokusů: napíšeš větu a vidíš po slabikách, co z ní pomůcka udělá a v jakém nastavení (`scripts/f57v_turntable.py`).
 
+> !! **Hra s kolem rukou (8. a 9. 10. 2026): [pracovní stránka o spojení kola a listu f66r](remotefox_analyza_spojeni_dokumentu.md).** Nahoře kapitola „Kolo je dešifrovací pomůcka: jak ji použít“ (Alberti, pokusy 1 až 15 s oponenty), pod ní zadání pro další model a „Hra s písmenky“ (přepisovací pravidla, šev na kole, geometrie čtvrtin). Postup použití se nenašel; zápisy těch pokusů ve spisu zatím nejsou.
+
 > !! **Teorie krátce, s tím, co ji podporuje a co ne: [RemoteFoxova teorie](remotefox_teorie.md).**
 
 > !! **Hypotéza, ke které tenhle spis patří, je v oddílu [RemoteFoxova teorie kola](#remotefoxova-teorie-kola), za popisem listů a měřeními.** Vnější kolo nastavené po stránkách, vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak posledním znakem každého slova, jedna jednotka textu na slovo, k tomu úprava napsaného slova (nahrazený kus, přidaná koncovka; střed f57v). Znak na začátku řádku a popisku je v ní nastavení šifrování, a popisky, kde totéž slovo stojí u různých věcí, jsou její hlavní opora. Jako celek zatím neměřená; měřily se jen jednotlivé vrstvy.
@@ -76,6 +78,7 @@ Stránka se čte odshora: nejdřív stav, popis listů a měření podle témat,
 
 **Co je otevřené**
 
+- **Co zbylo z hry s kolem rukou (8. a 9. 10.):** hlouček znaků pod `171`, na kterém se scházejí sloupce f66r i f49v; dvě polohy třetího prstence proti řadě; sousedé na prstencích jako šev po směru hodin; prostředek čtvrtiny na devátém místě. Všechno je pohled, nebo nález s oponentem téže noci, bez zápisu a bez řádku faktů ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md), [co zbývá](TODO.md)).
 - **[Teorie kola](#remotefoxova-teorie-kola) jako celek:** dvě kola a tabulka záměn naráz. Testy níž měřily vždy jednu vrstvu a průměrovaly přes ostatní.
 - Co řada sedmnácti znamená. Kde začíná, víme zhruba (největší mezera prstenců 2, 3 a 4 vlevo nahoře).
 - Co dělá první značka dvojice před slovem; nastavení nese ta poslední (I38).
@@ -200,7 +203,7 @@ Pozorování RemoteFox (6. 10. 2026): „Zvnějšku: kolo 1 jsou nějaké instru
 | 3 | 10 z 31 | slova, mezi nimi značky |
 | 4 (u středu) | 28 z 35 | skoro jen znaky; pět slov za sebou na 154° až 270° |
 
-- **Čtvrtý prstenec je táž zásoba znaků jako řada sedmnácti, v jiném pořadí a s opakováním.** Z 16 různých znaků řady jich používá 14, včetně vzácných, které rukopis jinde skoro nemá (`v`, `x`, `m`, `c`, `@170`, `@171`); chybí `@169` a `@172`, navíc má `s` a `a`. Pořadí: `o v l r m` (`aiin`) `d @170 c f s y l k x l r @171` (`ar`) `o r a t l s d y`, pět slov, `x s l`.
+- **Čtvrtý prstenec je táž zásoba znaků jako řada sedmnácti, v jiném pořadí a s opakováním.** Z 16 různých znaků řady podle přepisu (17, když se dva tvary `r`, „otazník“ na čtvrtém a „dvojka“ na dvanáctém místě, berou jako dva znaky; E22) jich používá 14, včetně vzácných, které rukopis jinde skoro nemá (`v`, `x`, `m`, `c`, `@170`, `@171`); chybí `@169` a `@172`, navíc má `s` a `a`. Pořadí: `o v l r m` (`aiin`) `d @170 c f s y l k x l r @171` (`ar`) `o r a t l s d y`, pět slov, `x s l`.
 - **Tak vypadá šifrovací kotouč:** venku abeceda v pořádku, uvnitř táž abeceda přeházená, a jedním se točí proti druhému. Je to čtení, ne měření.
 - **Co se ve čtvrtém prstenci opravdu opakuje** (výřezy ze skenu vedle sebe; čtení hlavní relace, RemoteFox ho na obrázku potvrdil: „ty znaky jsou totožné“). Přepis slévá tvary, které stejné nejsou, a dělí tvary, které stejné jsou: `l` je tentýž znak čtyřikrát (35°, 60°, 127°, 284°), pátý na 314° je vybledlý a vypadá spíš jako křížek; dvě `x` jsou dva různé znaky; tři `s` a dvě ze tří `r` jsou jeden tvar (dvojka s obloučkem), třetí `r` je jen čárka s tečkou.
 
@@ -900,6 +903,9 @@ Otevřené otázky a kroky v pořadí, v jakém je chceme dělat. Plán pro kola
 7. **Kdo a kdy psal číslice 1 až 5 na f49v.**
 8. **Jsou značky před slovem záznam stavu po slově před nimi?** Slabá stopa z položek (7 z 29), ve zkušebním běhu nepodpořená.
 9. **Je střed návod k přeskládání slov?** Čtení RemoteFox z 6. 10. Pevné trasy přes 17 poloh a 4 čtvrtiny padly (F26); volné přeházení uvnitř řádku je otevřené (F25). Rozhodlo by čtení, při kterém přeházení řídí něco, co je na řádku vidět (znak na jeho začátku), nebo záchytný bod zvenku.
+10. **Co je „dvojka“ na dvanáctém místě řady.** Přepis ji na kole čte `r`, ve sloupci na f49v ji píše `@192`; RemoteFox ji na skenu za `r` ani `s` nemá (8. 10. 2026). Možná týž znak stojí ve čtvrtém prstenci (104° až 108°). Zatím se čte `r` s otazníkem.
+11. **Točí se kolem, nebo se čte, jak stojí?** Čtyřikrát opakovaná řada mluví proti otáčení; třetí prstenec má ale proti řadě dvě polohy, ve kterých jeho značky nebo slova visí pod znaky, kterými kniha nepíše (9. 10., s oponentem).
+12. **Proč se znaky obou sloupců scházejí pod `171`** a co se tam dělá.
 
 ### Kroky
 
@@ -3157,6 +3163,8 @@ Meze. Stav je tu třída posledního znaku slova (čtyři nejčastější a osta
 
 Co se který den stalo, jednou dvěma větami. Výsledky a čísla jsou v oddílech výš; odtud se na ně jen odkazuje. Nejnovější nahoře.
 
+- **9. 10. 2026. Kolo jako dešifrovací pomůcka** (relace voynich-f0). Axiom RemoteFox: kolo je šifrovací stroj, hledá se obsluha. Albertiho *De componendis cifris* přečtené v latině a položené vedle kola; patnáct pokusů, noční hledači s oponenty. Jako postup nepřežil žádný kandidát. Zbylo: hlouček pod `171`, kde se scházejí znaky sloupců f66r i f49v; dvě polohy třetího prstence; první řádek listu začíná jako třetí prstenec a čára od `y` přes střed tam vede; čtvrtiny prvního prstence nesou totéž slovo v jiné podobě. Zápisy jsou zatím jen na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
+- **8. 10. 2026 odpoledne a večer. Hra s písmenky.** RemoteFox po noci měření: nechtěl rozhodovat, chtěl zkoušet rukou; hledá šifrovací pomůcku a její přepisovací pravidla, ne generátor. Virtuální kolo (`scripts/f57v_virtual_wheel.py`); patnáct dvojic f66r po částech (`x` jen u slov s `ol`, v osmi slovech je znak písmenem slova); sousedé na prstencích po směru hodin jsou silné švy textu, `q-` a `ch-` na kole chybí; prostředek čtvrtiny na devátém místě, `k` a `t` souměrně; paprsky středu psané od středu ven. Oprava čtení: `a` čtvrtého prstence je `y`; dvanácté místo řady není `r` (týž tvar jako „dvojka“ z f49v, E22) a zůstává `r` s otazníkem. Vše na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#hra-s-pismenky), bez řádků faktů.
 - **8. 10. 2026 nad ránem. List f66r proti kolu.** Obrázek listu se čtením a přepis. RemoteFox: `169v` jsou dva znaky, ve třetím prstenci stojí 169 s `v`, 195 na listu je 172, `sh` je jen v prstencích 1 a 3; „najebat všechno do polí a posouvat“. Hledání přes 388 porovnání: sloupec slov jde po čtvrtém prstenci pozpátku (8 z 15; I70). Tři slova jsou znak čtvrtého prstence, střed a znak ze sloupce (`rary`, `fary`, `salf`). Pořadí, paprsky, skupiny a pootočení nedaly nic (I71).
 - **8. 10. 2026 v noci. Hypotéza 3: čtení zprava doleva.** Agent: písmena ve slovech pozpátku nejdou a položky proti směru hodinových ručiček šev textu nemají; kontrola se známou odpovědí směr pozná (I69).
 - **8. 10. 2026 v noci. Hypotéza 4: dva příklady pravidla.** `o d` `okeeod` a `l o` `lkeeol` jsou jediné dvě skupiny na kole, které slovo za sebou oblékají, a náhoda to není (0,51 %). V knize mají dvojčata kolem středů s vysokým znakem (`okeod` a `lkeol`, `oteeod` a `lkeeol`); jako obecné pravidlo písma rám vidět není (I68). Hypotézu 3 souběžně měří agent.

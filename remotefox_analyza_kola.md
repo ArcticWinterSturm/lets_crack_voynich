@@ -43,7 +43,7 @@ Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle strá
 | střed | `ara?arar` | `aralarar` |
 | řada, šestnácté místo první čtvrtiny | `I` | `c`, ujetá ruka ([výřez](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)) |
 | čtvrtý prstenec, druhá čtvrtina (111° až 115°) | `[a:?]` | `y` ([výřez](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
-| řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
+| řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)). Dvanácté místo vedeme od dřívějška jako „dvojku“ proti „otazníku“ na čtvrtém, a týž tvar píše přepis ve sloupci na f49v jako `@192` ([sloupec f49v](ZNACKY.md#f49v-sloupec-pred-radky), E22) |
 
 Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 2026 pozdě večer; řada má tím sedmnáct různých znaků. Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`.
 
@@ -86,7 +86,7 @@ Druhý a čtvrtý prstenec (počítáno zvenku) jsou z jednotlivých znaků, ne 
 
 | místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `c` | `172` ![znak 172](images/teorie/znak_172.jpg) |
+| znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r?` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `c` | `172` ![znak 172](images/teorie/znak_172.jpg) |
 
 Čísla 169, 170, 171 a 172 jsou znaky, pro které přepis nemá písmeno ([níž](#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)). Znak 169 stojí vždy těsně se znakem `v`.
 
@@ -647,7 +647,7 @@ Pro každé místo řady jsem vedla čtyři čáry, v každé čtvrtině jednu: 
 | 9 | `f` | 23, 107° | 125, 134, 103, 121 | 96°, 90°, 80°, 93° |
 | 10 | `169v` | 17, 116° | 145, 152, 121, 143 | 95°, 90°, 81°, 95° |
 | 11 | `t` | 10, 131° | 161, 168, 138, 163 | 92°, 90°, 82°, 96° |
-| 12 | `r` | 3, 166° | 171, 179, 152, 182 | 90°, 89°, 85°, 96° |
+| 12 | `r?` | 3, 166° | 171, 179, 152, 182 | 90°, 89°, 85°, 96° |
 | 13 | `170` | 4, 24° | 184, 188, 159, 198 | 90°, 87°, 85°, 98° |
 | 14 | `171` | 9, 41° | 197, 197, 162, 212 | 91°, 84°, 86°, 99° |
 | 15 | `y` | 10, 43° | 204, 204, 166, 220 | 92°, 83°, 87°, 98° |
@@ -683,7 +683,7 @@ A řada sama je do kříže rozvržená, jen ne kolem středu kružnic. Přímka
 | 9 | `f` | 87.3° | 93, 199° |
 | 10 | `169v` | 86.8° | 86, 201° |
 | 11 | `t` | 86.0° | 73, 202° |
-| 12 | `r` | 86.3° | 55, 194° |
+| 12 | `r?` | 86.3° | 55, 194° |
 | 13 | `170` | 86.3° | 63, 185° |
 | 14 | `171` | 87.1° | 80, 186° |
 | 15 | `y` | 87.6° | 82, 194° |
@@ -947,7 +947,7 @@ Všechno, co stojí v řadě na kole, jsem posouvala proti všemu, co stojí v �
 
 ![Znaky kola, které přepis čte r nebo s: čtvrtý prstenec, řada a značky prstenců 1 a 3](images/teorie/f57v_hacky_r_s.jpg)
 
-Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tvar, ať je přepis čte `r` nebo `s`, a stejný mají `r` v řadě.
+Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tvar, ať je přepis čte `r` nebo `s`, a stejný mají `r` v řadě. Řada sama má ale tvary dva: „otazník“ na čtvrtém místě a „dvojku“ na dvanáctém (E22), a dvanácté RemoteFox za `r` nemá ([Kde čteme kolo jinak než přepis](#kde-cteme-kolo-jinak-nez-prepis)).
 
 - **Co nevyšlo:** znaky vedle slova nejsou to, co na kole stojí u jeho položky na stejném paprsku, pořadí znaků ve sloupci není pořadí žádného prstence a pootočení řady, při kterém by znak stál nad položkou, je pro každý znak jiné.
 
