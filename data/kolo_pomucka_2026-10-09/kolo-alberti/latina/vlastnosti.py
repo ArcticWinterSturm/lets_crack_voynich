@@ -52,6 +52,8 @@ def main() -> None:
         print("  first ten: " + " ".join(flat[:10]))
         print("  most written: " + ", ".join(f"{word} {count}" for word, count in kinds.most_common(8)))
         print(f"  the book knows {sum(1 for word in kinds if word in known)} of the {len(kinds)} different words ({sum(count for word, count in kinds.items() if word in known)} of {len(flat)} written)")
+        longer = [word for word in kinds if len(GLYPHS.findall(word)) >= 3]
+        print(f"  of the different words of three signs and more the book knows {sum(1 for word in longer if word in known)} of {len(longer)}; not known: " + " ".join(word for word in longer if word not in known)[:260])
 
         faults = Counter()
         sound = 0

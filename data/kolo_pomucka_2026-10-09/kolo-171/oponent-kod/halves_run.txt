@@ -1,0 +1,34 @@
+f66r.50  rary    sign y    quarters 2   half f    writes f 1 p 4   does not fit
+f66r.51  rary    sign o    quarters 4   half p    writes f 0 p 0   
+f66r.52  sals    sign s    quarters 14  half f/p  writes f 0 p 0   
+f66r.53  sals    sign sh   quarters 3   half p    writes f 0 p 1   fits
+f66r.54  qor     sign y    quarters 2   half f    writes f 0 p 0   
+f66r.55  qor     sign d    quarters -   half -    writes f 0 p 0   
+f66r.56  qor     sign o    quarters 4   half p    writes f 0 p 0   
+f66r.57  dary    sign f    quarters -   half -    writes f 0 p 2   
+f66r.58  dary    sign 169  quarters -   half -    writes f 0 p 0   
+f66r.59  ykeol   sign x    quarters -   half -    writes f 0 p 0   
+f66r.60  ykeol   sign air  quarters -   half -    writes f 0 p 1   
+f66r.61  ykeol   sign d    quarters -   half -    writes f 0 p 0   
+f66r.62  saly    sign sh   quarters 3   half p    writes f 0 p 0   
+f66r.63  saly    sign y    quarters 2   half f    writes f 4 p 0   fits
+f66r.64  salf    sign f    quarters -   half -    writes f 0 p 0   
+f66r.65  salf    sign f    quarters -   half -    writes f 1 p 0   
+f66r.66  fary    sign y    quarters 2   half f    writes f 0 p 0   
+f66r.67  qotesy  sign d    quarters -   half -    writes f 2 p 0   
+f66r.68  qotesy  sign s    quarters 14  half f/p  writes f 0 p 0   
+f66r.69  qotesy  sign f    quarters -   half -    writes f 0 p 0   
+f66r.70  ykaly   sign c    quarters -   half -    writes f 1 p 0   
+f66r.71  ykaly   sign 172  quarters -   half -    writes f 0 p 0   
+f66r.72  doly    sign x    quarters -   half -    writes f 0 p 0   
+f66r.73  saiin   sign o    quarters 4   half p    writes f 0 p 0   
+f66r.74  saiin   sign 195  quarters -   half -    writes f 0 p 0   
+f66r.75  saiin   sign l    quarters 14  half f/p  writes f 0 p 1   fits
+f66r.76  qokal   sign r    quarters 3   half p    writes f 0 p 0   
+f66r.77  qokal   sign t    quarters -   half -    writes f 0 p 0   
+f66r.78  qolsa   sign o    quarters 4   half p    writes f 0 p 0   
+f66r.79  qolsa   sign x    quarters -   half -    writes f 0 p 2   
+f66r.80  qolsa   sign p    quarters -   half -    writes f 0 p 0   
+f66r.81  raral   sign d    quarters -   half -    writes f 0 p 0   
+
+lines whose sign stands under 171 and that write f or p: 4; of them fit the half of the sign: 3

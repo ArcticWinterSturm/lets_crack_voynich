@@ -1,0 +1,48 @@
+## what each variant can write
+  1: 72 items of rings 1, 3 and 4
+  2: the items of ring 4 the book writes: oteeody teodar otodal sheky aiin dar ar l m y r f s o d k t
+  4: 34 bodies: - ar ched d daii dar dd deeod def dkal dked dsh dyda eeet karo ked lkee of ofch ok okee op ot pchch qok rked s sal she shke soe soefchee tch yt
+     ends from ring 4: aiin al ar d dy f k l m o r s t y
+
+## T1, the column of fifteen words of f66r: 15 words
+  1 item of the wheel      2 of 15   saly saiin
+  2 spelled from ring 4    5 of 15   rary dary fary doly saiin
+  3 frame, fill one        3 of 15   dary ykeol saiin
+  3 frame, fill both       3 of 15   dary ykeol saiin
+  4 body and end           6 of 15   sals dary saly salf saiin qokal
+
+## T2, the twenty words after marks on rings 3 and 1: 20 words
+  1 item of the wheel     20 of 20   okeeod lkeeol aros chedaiin eeety deeodal tchor kedar daiin saly okees soefchees sos rkedam ofol daiir opaiin okeey shkeal sher
+  2 spelled from ring 4    4 of 20   aros daiin sos ofol
+  3 frame, fill one        6 of 20   okeeod lkeeol aros daiin sos okeey
+  3 frame, fill both       8 of 20   okeeod lkeeol aros kedar daiin sos opaiin okeey
+  4 body and end          20 of 20   okeeod lkeeol aros chedaiin eeety deeodal tchor kedar daiin saly okees soefchees sos rkedam ofol daiir opaiin okeey shkeal sher
+
+## T3, the first three words of the first line of f66r: 3 words
+  1 item of the wheel      1 of 3   pdaiin
+  2 spelled from ring 4    1 of 3   pdaiin
+  3 frame, fill one        1 of 3   pdaiin
+  3 frame, fill both       1 of 3   pdaiin
+  4 body and end           1 of 3   pdaiin
+
+## the 32 lines of f66r: 294 words
+  1 item of the wheel     32 of 294   pdaiin okal dar ar qokar sheky okeey r daiin dal daiir y l shes okees ydaiin otey aiin
+  2 spelled from ring 4   59 of 294   pdaiin dy dar kol ar sheky kodary dyky rotaiin okaiin dol okyd ykol r dard kardy daiin lkar ol y l lor dor okar ry ytarody oky dary oly ld ydaiin ldy 
+  3 frame, fill one       35 of 294   pdaiin dy dar kol ar sheky dol okeey r daiin y l lor dor ry dary ydaiin aiin raiin lkeol
+  3 frame, fill both      43 of 294   pdaiin dy dar kol ar sheky okaiin dol okeey ykol r daiin lkar y l lor dor okar ry oky dary ydaiin otey aiin oteey raiin lkeol dkar
+  4 body and end          63 of 294   pdaiin okal qokal dy chedy dar ar qokar okaiin qoky okeey r dard daiin dal shedy daiir y shed l okar al shes oky dary okees kedy sshedy shey ydaiin ot
+
+## seen on the way 1: sals, saly, salf
+  ring 4 from its f: f s y (14 to 20, 22 to 26, 30 to 33 degrees), under the signs 170 171 y of the row
+  the first word of ring 1 is saly: body sal, ending y
+  the column has sals (signs s, sh), saly (signs sh, then y) and salf (signs f, f): the body of the first word of ring 1 with s, y and f
+
+## seen on the way 2: which of a, e, o the words of rings 1 and 3 carry, by quarter
+  prstenec1 quarter 1: 7 words; with a 1, with e 5, with o 6   saly soeos okees soefchees sos okey defo
+  prstenec1 quarter 2: 8 words; with a 4, with e 2, with o 2   rkedam ofol sar ddal yty daiir otey dshdy
+  prstenec1 quarter 3: 8 words; with a 5, with e 1, with o 4   dkals oty pchchy opaiin dal karody okeey daram
+  prstenec1 quarter 4: 7 words; with a 6, with e 2, with o 3   qokar okal okal shkeal dydas sher saiin
+  prstenec3 quarter 1: 6 words; with a 1, with e 5, with o 4   daiin otey ofchey shes okeeod lkeeol
+  prstenec3 quarter 2: 3 words; with a 3, with e 2, with o 1   dkedar aros chedaiin
+  prstenec3 quarter 3: 4 words; with a 2, with e 3, with o 2   eeety deeodal tchor kedar
+  prstenec3 quarter 4: 5 words; with a 5, with e 0, with o 2   dal daiin aiin otal daro

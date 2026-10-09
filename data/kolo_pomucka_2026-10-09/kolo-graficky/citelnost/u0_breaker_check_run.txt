@@ -1,0 +1,16 @@
+## latin_herbarium_egerton747, spaces dropped: 21000 letters held out, 25 letters
+  plain: 3.01 bits a letter
+  strict solver: 3.01 bits, 100% of letters right, 3 s
+    reads: ctionisseminisvelfoliorumeiuspotuidatomireproficitcontradoloremstomachiexfrigiditatevelven
+  loose solver:  2.99 bits, 99% of letters right, 2 s
+    reads: ctionisseminisvelfoliorumeiuspotuidatomireproficitcontradoloremstomachietfrigiditatevelven
+  the same letters in a shuffled order, strict solver: 5.56 bits
+    reads: bdovyjqkhpkgvkykbljjzpcpygpzzqdzkjdljvyzbkyrybsbyqryhqjzzhgzjpcbkxcbbgznpygkjrjjxhzvjqjyzj
+## latin_herbarium_egerton747, spaces kept as a letter: 21000 letters held out, 26 letters
+  plain: 2.68 bits a letter
+  strict solver: 2.68 bits, 100% of letters right, 3 s
+    reads: potui_dato_mire_proficit_contra_dolorem_stomachi_ex_frigiditate_vel_ventositate_similiter_
+  loose solver:  2.67 bits, 100% of letters right, 2 s
+    reads: potui_dato_mire_proficit_contra_dolorem_stomachi_ex_frigiditate_vel_ventositate_similiter_
+  the same letters in a shuffled order, strict solver: 5.23 bits
+    reads: pfkbjqhxgfykgkkdjdzbqqzykbnjcqjxydvzpkjjjjykqxjzfgmbmtzzvqxbyffpqkfvzxzfhjxkbqjcqvtzmcqyxz

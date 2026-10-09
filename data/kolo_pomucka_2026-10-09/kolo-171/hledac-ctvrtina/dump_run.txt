@@ -1,0 +1,107 @@
+== bounds of the quarters (degrees) ==
+  304.3  44.7  134.1  219.1
+
+== the row, quarter by quarter ==
+  q1: o@309 l@314 d@319 r@325 v@330 x@336 k@341 m@345 f@350 169v@357 t@4 r?@10 170@17 171@24 y@30 c@35 172@42
+  q2: o@47 l@52 d@57 r@61 v@65 x@71 k@76 m@79 f@85 169v@90 t@95 r?@100 170@106 171@114 y@121 c@126 172@131
+  q3: o@136 l@141 d@146 r@151 v@155 x@160 k@166 m@170 p@175 169v@181 t@186 r?@191 170@195 171@201 y@207 c@211 172@217
+  q4: o@221 l@223 d@227 r@231 v@236 x@239 k@244 m@248 p@255 169v@261 t@267 r?@273 170@279 171@285 y@291 c@294 172@299
+
+== the items of rings 1, 3 and 4 by quarter ==
+  q1 1: v[1|308-310]  saly[2|312-321]  soeos[4|324-331]  vs[6|332-336]  ar[7|338-341]  okees[8|344-350]  o[9|351-352]  d[10|354-355]  soefchees[11|358-8]  l[12|9-11]  g[12|12-14]  sos[13|16-20]  okey[14|22-27]  defo[16|30-35]  f[17|37-40]  o[17|40-42]
+  q1 3: daiin[1|306-315]  otey[3|317-326]  ofchey[6|329-342]  shes[9|344-353]  o[10|356-358]  d[11|1-4]  okeeod[13|8-20]  l[14|22-25]  o[15|26-29]  lkeeol[17|32-46]
+  q1 4: v[1|305-309]  l[2|314-317]  r[4|321-325]  m[5|326-335]  aiin[7|337-348]  d[10|353-357]  170[11|360-4]  c[12|8-12]  f[13|14-20]  s[14|22-26]  y[15|30-33]  l[16|35-41]
+
+  q2 1: rkedam[1|44-52]  sh[3|55-58]  ofol[5|62-67]  sar[6|70-75]  ddal[8|78-85]  yty[10|90-94]  s[11|96-99]  y[12|100-102]  daiir[13|105-112]  otey[14|114-120]  dshdy[16|123-130]
+  q2 3: dkedar[3|49-64]  yf[6|67-75]  aros[9|78-88]  s[10|91-94]  y[11|96-99]  chedaiin[14|102-120]  k[16|124-128]
+  q2 4: k[1|44-49]  x[3|52-57]  l[4|60-64]  r[6|67-72]  171[8|74-85]  ar[10|86-93]  o[12|98-101]  r?[13|104-108]  y[14|111-115]  t[15|118-126]  l[16|127-130]
+
+  q3 1: dkals[1|133-142]  oty[3|144-148]  pchchy[4|148-156]  a[6|159-160]  r[7|163-164]  opaiin[8|166-175]  dal[10|177-181]  karody[11|183-192]  v[13|196-197]  r[14|198-200]  okeey[15|202-209]  daram[17|212-220]
+  q3 3: eeety[1|131-142]  x[4|147-150]  deeodal[6|154-169]  vo[9|173-179]  tchor[12|182-196]  sh[14|199-203]  kedar[16|207-220]
+  q3 4: s[1|135-139]  d[3|144-148]  y[5|152-154]  dar[7|161-172]  teodar[11|175-198]  otodal[16|203-224]
+
+  q4 1: qokar[3|222-231]  okal[5|233-239]  okal[7|240-247]  d[8|248-250]  o[9|251-253]  l[9|255-256]  shkeal[10|259-268]  dydas[12|270-279]  o[14|282-283]  k[14|285-287]  sher[15|289-296]  saiin[17|298-306]
+  q4 3: dal[3|223-231]  172[5|233-237]  daiin[8|242-253]  aiin[10|256-265]  otal[12|268-278]  daro[14|280-289]  v[16|292-296]
+  q4 4: o[17|299-302]  sheky[5|229-244]  oteeody[10|249-269]  x[12|272-278]  s[14|280-284]  l[14|284-288]
+
+== the centre ==
+  ray  aralarar       heads to 57.2  quarter 2
+  ray  okeely         heads to 134.6  quarter 3
+  ray  ocfhor okear   heads to 225.5  quarter 4
+  ray  arkaldy        heads to 327.2  quarter 1
+  arc  otodaram       43 to 72  quarters 1 to 2
+  arc  oparairdly     124 to 156  quarters 2 to 3
+  arc  olkeedal       196 to 226  quarters 3 to 4
+  arc  otardaly       255 to 306  quarters 4 to 1
+
+== the leaf ==
+   1 f66r.50   p1.1  rary    y    q2   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   2 f66r.51   p1.2  rary    o    q4   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   3 f66r.52   p1.3  sals    s    q1   ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   4 f66r.53   p1.4  sals    sh   q3   shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+   5 f66r.54   p1.5  qor     y    q2   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   6 f66r.55   p1.6  qor     d    q1   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   7 f66r.56   p1.7  qor     o    q4   dsheol okaiin sheodaiin
+   8 f66r.57   p2.1  dary    f    q1   tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+   9 f66r.58   p2.2  dary    169  q-   dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  10 f66r.59   p2.3  ykeol   x    q-   qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+  11 f66r.60   p2.4  ykeol   air  q-   shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+  12 f66r.61   p2.5  ykeol   d    q1   qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+  13 f66r.62   p2.6  saly    sh   q3   ol cheeky daiir chky axor akarihy daiin
+  14 f66r.63   p3.1  saly    y    q2   pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  15 f66r.64   p3.2  salf    f    q1   dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+  16 f66r.65   p3.3  salf    f    q1   dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+  17 f66r.66   p3.4  fary    y    q2   shor shckheody dalshedy qokoralshes
+   0           p4.0  fary    o    q4   
+  18 f66r.67   p4.1  qotesy  d    q1   psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  19 f66r.68   p4.2  qotesy  s    q1   sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+  20 f66r.69   p4.3  qotesy  f    q1   tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  21 f66r.70   p5.1  ykaly   c    q-   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  22 f66r.71   p5.2  ykaly   172  q-   saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  23 f66r.72   p5.3  doly    x    q-   sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+   0           p5.0  doly    t    q-   
+  24 f66r.73   p5.4  saiin   o    q4   ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+  25 f66r.74   p5.5  saiin   195  q-   ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+  26 f66r.75   p5.6  saiin   l    q4   tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+  27 f66r.76   p5.7  qokal   r    q-   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  28 f66r.77   p5.8  qokal   t    q-   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  29 f66r.78   p5.9  qolsa   o    q4   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+  30 f66r.79   p5.10 qolsa   x    q-   sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+  31 f66r.80   p5.11 qolsa   p    q-   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  32 f66r.81   p5.12 raral   d    q1   lchey lkeedy chety shekaly shckhar
+
+== the leaf, bucket form ==
+   1 y    daiin oteedy opchedy chap chefchy shd dy ypches cholpchd okedals
+   2 o    sair shekey qokeed ar okal okedy qokeedy qokal okedy qokshd
+   3 s    ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+   4 sh   shdy qotedy chdy chedy qoted alchcpheor ykady dar qotey kol ar
+   5 y    qokeeody qokeody qokeody qokar sheky qokeeody okedy k odary
+   6 d    ykeeody choekeey okeody che keody qokeey dy ky chctho rotaiin
+   7 o    sheol okaiin sheodaiin
+   8 f    tocpheey dol kchody qokeody qokshy qopaiin dair yk odas okyd
+   9 169  dshol daiir dal ky shky qoky she kair choty dar okeey shdy ykol
+  10 x    qocheky shcthy dal alshedy cheta rsheod sh okaiir dard
+  11 air  shor sheodal sholdy qokchedy qopchy qoty che daiir chees kar dy
+  12 d    qokchey qokaiir cheky daly daiin dal shedy chedy lkar olokedy
+  13 sh   olcheeky daiir chky akar ydaiin
+  14 y    pchof sholfordaiin qotar otal or fchedy rchedy dar odair ofar am
+  15 f    dalcheeeky sheol dair ody che kchy shed ykesho llor sheor cheal
+  16 f    dor shedy okar shedy kcheody daly fchdar cheor aly ry
+  17 y    shor shckheody dal shedy qokor alshes
+   0 o    
+  18 d    sheody cfhol shofol okeody qokaldy ytar ody shedy shedy dair
+  19 s    sair oldaiin daiin dal dol cheody dair aly dair aldol ar shy dor
+  20 f    t osheo qokaldy oky olk cheeky qoky dary okees oly
+  21 c    todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  22 172  aiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  23 x    shedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+   0 t    
+  24 o    ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+  25 195  daiin shedy otchedy oteo chey tol chedy lsheody qoky daiin otam
+  26 l    cheo sheor oteody lpchees olar alkey otey ltshol yshecthyrol
+  27 r    daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  28 t    qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  29 o    dor aiin sheeol lshedy lchedy cheedy she kol dal ollo daiin
+  30 x    sheol oteey ldaiin okal chedy pchedy kody qotchedy cphedy
+  31 p    daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  32 d    lchey lkeedy chety shekal yshckhar

@@ -1,0 +1,58 @@
+## the bodies: every word of rings 3 and 1 cut into body and ending
+  prstenec3: daiin=d+aiin  otey=ot+ey  ofchey=ofch+ey  shes=she+s  okeeod=okee+od  lkeeol=lkee+ol  dkedar=dked+ar  aros=ar+os  chedaiin=ched+aiin  eeety=eeet+y  deeodal=deeod+al  tchor=tch+or  kedar=ked+ar  dal=d+al  aiin=-+aiin  otal=ot+al  daro=dar+o
+  prstenec1: saly=sal+y  soeos=soe+os  okees=okee+s  soefchees=soefchee+s  sos=s+os  okey=ok+ey  defo=def+o  rkedam=rked+am  ofol=of+ol  sar=s+ar  ddal=dd+al  yty=yt+y  daiir=daii+r  otey=ot+ey  dshdy=dsh+dy  dkals=dkal+s  oty=ot+y  pchchy=pchch+y  opaiin=op+aiin  dal=d+al  karody=karo+dy  okeey=ok+eey  daram=dar+am  qokar=qok+ar  okal=ok+al  shkeal=shke+al  dydas=dyda+s  sher=she+r  saiin=s+aiin
+  the endings of the words of ring 4: aiin->aiin  ar->ar  dar->ar  teodar->ar  otodal->al  sheky->y  oteeody->dy
+
+## aqua step by step, line sign y
+  line sign y: ring 4 turned by -82.4 so that its nearest y clockwise stands under the index o
+    ha (bare): place 6 of the row (sign x), quarter 1; the word under the cell is ofchey, body ofch; the end its own (nothing to write on ring 4 there): ey  ->  ofchey
+       then the nearest item ending in y clockwise under the index (ring 4 by +0.0)
+    qa (own): place 12 of the row (sign r?), quarter 1; the word under the cell is okeeod, body okee; the end from ring 4: ar  ->  okeear
+       then the nearest item ending in r clockwise under the index (ring 4 by -37.8)
+  as written: y | ofchey okeear
+
+## a few words, line sign y
+  aqua     ha qa          -> ofchey okeear                      read back: (ga ha) qa
+  rosa     ro sa          -> otl okal                           read back: ro (sa go ho)
+  herba    he ra ba       -> sdy okeeal dal                     read back: (he ke) (qa ra) (ba ca do)
+  radix    ra di xi       -> okees ott keds                     read back: ra di xi
+  folia    fo li ha       -> dal deeodal ofchy                  read back: (co do fo) (gi li) (ga ha)
+  vinum    hu hi nu mu    -> okar deeodal aiin l                read back: (go ho) hi (mo no) mo
+  oleum    ho le hu mu    -> okm aro oky aiin                   read back: ho le ho mo
+  calida   ca li da       -> daiin deeodal otk                  read back: (ba ca ko) (ki li) da
+  sicca    si ca ca       -> sho dr dy                          read back: si ca ca
+  as written: y | ofchey okeear otl okal sdy okeeal dal okees ott keds dal deeodal ofchy okar deeodal aiin l okm aro oky aiin daiin deeodal otk sho dr dy
+
+## a few words, line sign d
+  aqua     ha qa          -> ofchey okeear                      read back: ha qa
+  rosa     ro sa          -> otl okal                           read back: ro (sa go ho)
+  herba    he ra ba       -> sdy okeeal dal                     read back: (he ke) (qa ra) (ba ca do)
+  radix    ra di xi       -> okees ott keds                     read back: ra di xi
+  folia    fo li ha       -> dal deeodal ofchy                  read back: (co do fo) (gi li) (ga ha)
+  vinum    hu hi nu mu    -> okar deeodal aiin l                read back: (go ho) hi (mo no) mo
+  oleum    ho le hu mu    -> okm aro oky aiin                   read back: ho le ho mo
+  calida   ca li da       -> daiin deeodal otk                  read back: (ba ca ko) (ki li) da
+  sicca    si ca ca       -> sho dr dy                          read back: si ca ca
+  as written: d | ofchey okeear otl okal sdy okeeal dal okees ott keds dal deeodal ofchy okar deeodal aiin l okm aro oky aiin daiin deeodal otk sho dr dy
+
+## a few words, line sign s
+  aqua     ha qa          -> ofchey okeear                      read back: (ha ka) qa
+  rosa     ro sa          -> otl okal                           read back: ro (sa go ho)
+  herba    he ra ba       -> sdy okeeal dal                     read back: (he ke) (qa ra) (ba ca do)
+  radix    ra di xi       -> okees ott keds                     read back: ra di xi
+  folia    fo li ha       -> dal deeodal ofchy                  read back: (co do fo) (gi li) (ga ha)
+  vinum    hu hi nu mu    -> okar deeodal aiin l                read back: (go ho) hi (mo no) mo
+  oleum    ho le hu mu    -> okm aro oky aiin                   read back: ho le ho mo
+  calida   ca li da       -> daiin deeodal otk                  read back: (ba ca ko) (ki li) da
+  sicca    si ca ca       -> sho dr dy                          read back: si ca ca
+  as written: s | ofchey okeear otl okal sdy okeeal dal okees ott keds dal deeodal ofchy okar deeodal aiin l okm aro oky aiin daiin deeodal otk sho dr dy
+
+## the paragraph of the herbal, a new line (sign y, d, s in turn) every ten words
+  y | ofchey tchdy tchdy okr f okeeod tchf m aiin soefcheey shs eeetm sher otl deeodaiin okal lkeet defo ofchm okeey okr sar chedy deeodr tchl ofchy okeeod ofchey deeoddy deeody okr okal daiin soefcheey defy
+  d | ofchey tchdy okr f shdy dm sar chedy chedl chedl dkedy darl ofchy okar deeodal otal shef chedar otdy kedf r dark dal aiin ofchey tchdy tchdy okr daiin l aiin ytt ofchd daiin sr ytal
+  s | daiin deeodal dkedd sdy chedr sh dkeddy dkedaiin ddy arar ytal ardy kedar okal tchor shal sar chedy chedl deeodaiin tchal chedal dal aiin ddy ofchey okeeo df ofchey dm sar ytal sdy dshm
+  y | daro dal sdy chedaiin lkeeol pchchy kedar yl aiin ddy sy okr dkedar aral ofchy yto ytar shes shel shef otaiin aiin daro ofcht okal chedo aros okl okm daiin l daro
+  d | sar ofchey shey kedf shes ds oko sal dkedy ofchar okal cheds aros sar okeey dy aiin aiin daro dl aiin deeodar tcho deeodal tchor oty ofchdy yts tchar shal ofchl
+  s | dkedar chedaiin eeety ofchey chedar ytal tchf sher otl okal sdy ott r sl kedy ofchdy shes deeodal tchor ofchey otal deeoddy ofchs ofchar dr sl kedy tcht ofchd dkeddy yty okeeal darar aiin sher
+  y | eeetal dal kedar tchl aiin l sar soefcheet kedf dal aiin sr chedy daiin daiin deeodal deeoddy l aiin
+  read back: 114 syllables alone and right, 108 among several (222 syllables); 72 of them were written as the word is drawn, with no end from ring 4

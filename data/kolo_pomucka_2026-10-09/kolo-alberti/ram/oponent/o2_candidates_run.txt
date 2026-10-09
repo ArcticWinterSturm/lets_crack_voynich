@@ -12,7 +12,7 @@ as the searcher reads              under 169 {a d r} | 170 {f r} | 171 {l s y} |
                                    whole word from one number, a, o and a final y free: 5 of 15: rary (169); rary (170); sals (171); dary (169); saly (171); fary (170)
                                    whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
 without the doubted r under 170    under 169 {a d r} | 170 {f} | 171 {l s y} | 172 {}
-                                   first glyph among them: 11 of 11; missing: -
+                                   first glyph among them: 9 of 11; missing: rary raral
                                    whole word from one number, a, o and a final y free: 4 of 15: rary (169); sals (171); dary (169); saly (171)
                                    whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
 the five hooks all s               under 169 {a d r} | 170 {f r} | 171 {l s y} | 172 {}
@@ -24,7 +24,7 @@ the five hooks all r               under 169 {a d r} | 170 {f r} | 171 {l r y} |
                                    whole word from one number, a, o and a final y free: 4 of 15: rary (169); rary (170); rary (171); dary (169); fary (170); raral (171)
                                    whole word from one number, only a and o free: 2 of 15: rary (171); raral (171)
 hooks all s, doubted r out         under 169 {a d r} | 170 {f} | 171 {l s y} | 172 {}
-                                   first glyph among them: 11 of 11; missing: -
+                                   first glyph among them: 9 of 11; missing: rary raral
                                    whole word from one number, a, o and a final y free: 4 of 15: rary (169); sals (171); dary (169); saly (171)
                                    whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
 hooks all r, doubted r out         under 169 {a d r} | 170 {f} | 171 {l r y} | 172 {}
@@ -32,11 +32,11 @@ hooks all r, doubted r out         under 169 {a d r} | 170 {f} | 171 {l r y} | 1
                                    whole word from one number, a, o and a final y free: 3 of 15: rary (169); rary (171); dary (169); raral (171)
                                    whole word from one number, only a and o free: 2 of 15: rary (171); raral (171)
 
-single signs and ar anywhere in ring 4: {170 171 a c d f k l m o r s t v x y}: first glyph among them 11 of 11
+single signs and ar anywhere in ring 4: {170 171 c d f k l m o r s t v x y}: first glyph among them 11 of 11
 under the thirteen signs of the row that are not numbered: {170 171 c d k l m o r s t x}: first glyph among them 8 of 11; missing: ykeol fary ykaly
 
 control, the 35 items of ring 4 dealt anew among their places (400 deals), count -> deals:
-  first         {2: 13, 3: 7, 4: 51, 5: 24, 6: 76, 7: 20, 8: 112, 9: 38, 10: 42, 11: 17}
+  first         {1: 1, 2: 15, 3: 7, 4: 51, 5: 23, 6: 77, 7: 21, 8: 109, 9: 37, 10: 42, 11: 17}
   whole loose   {0: 9, 1: 107, 2: 140, 3: 60, 4: 63, 5: 16, 6: 4, 7: 1}
   whole strict  {0: 138, 1: 150, 2: 87, 3: 19, 4: 6}
   y d s         {0: 18, 1: 123, 2: 196, 3: 63}
@@ -54,7 +54,8 @@ the middle with the sign (known as P2 and P6, nothing of the wheel in it):
   control, the groups of signs dealt anew among the words (400 deals): {'no': 396, 'yes': 4}
 
 == K3: a mark taken as a sign of the row gives the first written sign of ring 4 under it, clockwise from the start ==
-what each sign of the row gives: o->k (Q2)  l->l (Q1)  d->d (Q3)  r->o (Q2)  v->m (Q1)  x->r (Q2)  k->aiin (Q1)  m->aiin (Q1)  169->d (Q1)  170->f (Q1)  171->s (Q1)  y->y (Q1)  c->l (Q1)  172->l (Q2)
+(the twelfth place of the row, the doubted r, is left out: a mark r is taken as the fourth place)
+what each sign of the row gives: o->k (Q2)  l->l (Q1)  d->d (Q3)  r->r (Q1)  v->m (Q1)  x->r (Q2)  k->aiin (Q1)  m->aiin (Q1)  169->d (Q1)  170->f (Q1)  171->s (Q1)  y->y (Q1)  c->l (Q1)  172->l (Q2)
   ring 3 Q1 (o d    ) okeeod     gives k d          in the word: k d
   ring 3 Q1 (l o    ) lkeeol     gives l k          in the word: l k
   ring 3 Q2 (y f    ) aros       gives y            in the word: -
@@ -65,14 +66,14 @@ what each sign of the row gives: o->k (Q2)  l->l (Q1)  d->d (Q3)  r->o (Q2)  v->
   ring 3 Q3 (sh     ) kedar      gives -            in the word: -
   ring 3 Q4 (172    ) daiin      gives l            in the word: -
   ring 1 Q1 (v      ) saly       gives m            in the word: -
-  ring 1 Q1 (v s a r) okees      gives m o          in the word: o
+  ring 1 Q1 (v s a r) okees      gives m r          in the word: -
   ring 1 Q1 (o d    ) soefchees  gives k d          in the word: -
   ring 1 Q1 (l g    ) sos        gives l            in the word: -
   ring 1 Q2 (f o    ) rkedam     gives k            in the word: k
   ring 1 Q2 (sh     ) ofol       gives -            in the word: -
   ring 1 Q2 (s y    ) daiir      gives y            in the word: -
-  ring 1 Q3 (a r    ) opaiin     gives o            in the word: o
-  ring 1 Q3 (v r    ) okeey      gives m o          in the word: o
+  ring 1 Q3 (a r    ) opaiin     gives r            in the word: -
+  ring 1 Q3 (v r    ) okeey      gives m r          in the word: -
   ring 1 Q4 (d o l  ) shkeal     gives d k l        in the word: k l
   ring 1 Q4 (o k    ) sher       gives k aiin       in the word: -
 T2, every mark is in the row and everything it gives is in the word: 2 of 20: okeeod lkeeol

@@ -1,0 +1,14 @@
+prstenec1, degrees from its start: soefchees 55 (first half)  defo 84 (first half)  f 90 (first half)  ofol 116 (first half)  pchchy 204 (second half)  opaiin 222 (second half)
+prstenec3, degrees from its start: ofchey 30 (first half)  yf 125 (first half)
+prstenec4, degrees from its start: f 78 (first half)
+one change of the gallows per ring at a place dealt at random (400 deals): fits -> deals {2: 2, 3: 10, 4: 23, 5: 64, 6: 92, 7: 107, 8: 54, 9: 48}
+
+sequences of the set with both f and p: are all f before all p?
+  row of the wheel (ninth place, four quarters)                  f f p p      yes (1 order of 6)
+  ring 1 of the wheel, by the transliteration                    f f f f p p  yes (1 order of 15)
+  ring 1 of the wheel, pchchy taken as the shape of soefchees    f f f f f p  yes (1 order of 6)
+  column of signs of f66r                                        f f f f p    yes (1 order of 5)
+  column of signs of f49v                                        f p p        yes (1 order of 3)
+  centre of the wheel clockwise (oparairdly, ocfhor)             p f          no (1 order of 2)
+  the four sequences outside the centre sorted this way together: 1 deal of 1350, when the places of the gallows in each are dealt anew
+  the gallows of each of the four dealt anew among their places (400 deals): sequences with all f before all p -> deals {0: 175, 1: 159, 2: 55, 3: 11}; real 4 of 4

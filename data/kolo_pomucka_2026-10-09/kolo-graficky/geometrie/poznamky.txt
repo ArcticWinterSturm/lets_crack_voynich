@@ -1,0 +1,134 @@
+# Geometrie a kresba (druhé kolo, směr „geometrie“)
+
+Kolo f57v brané jako kresba: co leží na jedné přímce, co stojí naproti, co je souměrné, kam sahají ruce. Proti náhodě jsem neměřila nic; čísla jsou „sedí u k z n“. Kde závěr stojí na poloze, je to odečtené ze skenu (`g02`, `g03`, `g07`, `g08`). Do repozitáře jsem nezapsala nic.
+
+**Jedna věta:** nakreslená čára začátku položená jako pravítko přes celé kolo vyjde na druhé straně na `d` řady, `x` třetího prstence a `y` čtvrtého a dělí kolo na stranu jednotlivých znaků (osa `f`) a stranu slov (osa `p`); znaky, které text střídá volně nebo dává před řádek (`k`/`t`, `d`/`y`, `f`/`p`), jsou právě osa čtvrtiny a její dvě psané zrcadlové dvojice. Postup, který by z toho dělal slova, nemám.
+
+## Co je na skenu vidět (bez výkladu)
+
+1. **Čára začátku protažená přes kolo** (`obr_cara_zacatku.jpg`). Přímka třemi nakreslenými tahy míjí střed o 179 bodů a na vzdálené straně protne první prstenec ve slově `oty`, řadu ve znaku `d` třetí čtvrtiny, třetí prstenec ve značce `x` a čtvrtý prstenec na konci znaku `y`, těsně před slovem `dar`. Je to sloupec, kde stojí nad sebou `d` řady, `x`, `d` čtvrtého prstence a `d` oblouku `oparairdly`. Nejistota vzdáleného konce je asi dva stupně (tahy jsou krátké; tah třetího prstence sám dá tutéž přímku).
+2. **Čtvrtý prstenec má dva úseky a dělí je právě ta přímka.** Od blízkého konce po směru hodin: `o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y` (27 položek, 25 jednotlivých znaků, začíná `o`, končí `y`). Od vzdáleného konce dál: `dar teodar otodal sheky oteeody x s l`. Hranice půlek podle řady (134°) by `s d y` nechala u slov.
+3. **Všechna `f` stojí na straně znaků, všechna `p` na straně slov:** 13 ze 13 položek prstenců a řady. První slovo prvního prstence za pravítkem je `pchchy`. Ve středu 1 ze 2: `ocfhor` leží na straně `f` (sedí), `oparairdly` se svým `p` taky (nesedí).
+4. **Kolmo na přímku jde přes střed nápis `ocfhor okear`** a přímka ho protíná mezi oběma slovy, v místě, kde je středu nejblíž. Na téže kolmici leží ve čtvrtém prstenci znak `k` (prostřední z 27 znaků, 13 před ním a 13 za ním) a naproti mezera mezi `otodal` a `sheky`; v řadě `o` druhé čtvrtiny a `d` čtvrté, v prvním prstenci `qokar`. Úsek slov je kolem ní rozložený souměrně: `otodal` proti `sheky`, `teodar` proti `oteeody`, `dar` proti `s l`.
+5. **Na blízkém konci dělí přímka `saiin | v saly` (první prstenec), `172 | o l` (řada), `v | daiin` (třetí) a `l | o v` (čtvrtý).** Stopu pravítka dál přes kolo na skenu nevidím (`g08_band_*.jpg`); slabá ryska pokračuje jen pásem čtvrtého prstence u začátku.
+6. **Ruce** (`obr_ruce.jpg`). Šest rukou, čtyři do pěti stupňů od hranice čtvrtin. Obě dvouruké postavy dělají totéž: jedna ruka uvnitř u konce nápisu na začátku své čtvrtiny (234 a 274 bodů od středu), druhá venku u čtvrtého prstence na jejím konci (455 a 472 bodů). Rozpětí paží je šířka čtvrtiny: horní 92° (čtvrtina 100°), dolní 84° (čtvrtina 85°). Jednoruké postavy sahají obě k dolní: pěst pravé ke konci `okeely`, ruka levé ke konci `okear` a `olkeedal`.
+7. **Oblouky středu jdou po směru hodin dovnitř:** `otodaram` 462 bodů od středu, `oparairdly` 450, `olkeedal` 390, `otardaly` 245. Horní postava drží oba konce té řady: levou rukou poslední znak `otardaly` (`y`), pravou první znak `otodaram` (`o`).
+8. **Zrcadlo přes deváté místo** (`obr_zrcadlo_rada.jpg`). Osm dvojic míst; oba členy psané knihou mají jen dvě: `d` a `y` (třetí a patnácté místo), `k` a `t` (sedmé a jedenácté). `o`, `l`, `r`, `m` mají naproti znak, kterým kniha nepíše (`172`, `c`, `171`, `169`).
+9. **`p` řady stojí nad `t` slova čtvrtého prstence** v obou čtvrtinách, které `p` mají (`teodar`, `oteeody`; `obr_osa_p_nad_t.jpg`). Pod `f` je v první čtvrtině mezera, ve druhé spoj `171` a `ar`.
+10. **Naproti přes střed** (`obr_naproti_trojice.jpg`). Proti začátku třetího prstence `daiin otey ofchey` stojí v prvním prstenci `dshdy`/`dkals`, `oty`, `pchchy`.
+
+## Kandidáti
+
+### K1. Pravítko na čáru začátku: strana znaků a strana slov
+
+Obrázek: `obr_cara_zacatku.jpg`. Výpisy: `g02_run.txt`, `g06_run.txt`.
+
+1. Přilož pravítko na tři tahy nakreslené na začátku prstenců a veď ho přes celé kolo.
+2. Strana s horní a pravou postavou: řada má na ose `f`, čtvrtý prstenec nese jednotlivé znaky od `o` hned za pravítkem po `y` těsně před ním.
+3. Strana s dolní a levou postavou: řada má na ose `p`, čtvrtý prstenec nese slova.
+4. Vzdálený konec pravítka je druhý začátek: leží na `d` řady a `x` třetího prstence; první slovo za ním je `pchchy`, `deeodal`, `dar`.
+5. Nápis `ocfhor okear` je kolmice; pravítko ho dělí na slovo strany `f` a slovo strany `p`.
+
+**Příklad.** Slovo `saiin` na listu má znaky `o 172 l`. Blízký konec pravítka: v řadě leží mezi `172` a `o l`, v prvním prstenci mezi `saiin` a `v saly`. Slovo `ykeol` má znaky `x air d`: vzdálený konec leží na `x` a na `d`, `air` je v oblouku `oparairdly` nad nimi.
+
+- **Sedí.** Kolo: `f` a `p` 13 ze 13 položek prstenců a řady; dlouhá slova čtvrtého prstence 5 z 5 na straně slov; 25 z 27 položek strany znaků jsou jednotlivé znaky. T1: celé 1 z 15 (`saiin`: slovo i všechny tři znaky u pravítka), `ykeol` 2 ze 3 znaků; skupin jen ze znaků, které stojí u konců pravítka (`o`, `l`, `172`, `d`, `x`, `y`), je 5 z 15 (`rary`, `qor`, `fary`, `saiin`, `raral`), ale `o`, `y`, `d` jsou nejčastější znaky sloupce, takže je to laciné. T3: řádek listu začíná třemi slovy hned za pravítkem.
+- **Nesedí.** Neříká, co se se znakem dělá, jen kde jsou dvě tabulky. T2 (značky a slovo) nic, T4 jen `f`/`p`, T5 a T6 nic. `oparairdly` má `p` na straně `f`. Pravítko je moje protažení: na skenu jsou jen tři krátké tahy.
+- **Zabilo by ho:** nové odečtení konců tahů, které vzdálený konec posune o víc než asi tři stupně (mezera mezi `y` a `dar` je šest stupňů, `d` řady necelé dva).
+- Síla: opakuje se (na kole na čtyřech prstencích; na listu jedno slovo).
+
+### K2. Osa a dvojčata: na ose se začíná, co je souměrné kolem osy, je volné
+
+Obrázky: `obr_zrcadlo_rada.jpg`, `obr_osa_p_nad_t.jpg`. Výpis: `g05_run.txt`.
+
+1. Ve čtvrtině řady najdi deváté místo, osu: na straně znaků `f`, na straně slov `p`.
+2. Novou jednotku (odstavec, skupinu sloupce) začni znakem z osy.
+3. Kolem osy stojí dvojčata: `k` a `t` dvě místa vlevo a vpravo, `d` a `y` šest míst. Dvojče smíš vzít místo druhého; `d` a `y` se dávají před řádek.
+4. `o`, `l`, `r`, `m` dvojče nemají (naproti stojí znak, který se nepíše): nezaměňují se a před řádek se nedávají.
+
+**Příklad.** Druhá čtvrtina řady: `d` 57°, `k` 76°, `f` 85°, `t` 95°, `y` 121°. První řádek listu f66r proti začátku třetího prstence: před `daiin` přišlo `p` (osa, začátek odstavce), `ofchey` se píše `opchedy` (osa strany slov). Sloupec f49v: skupiny `f o r y e ɔ`, `p o 2 y e ɔ`, `p o 2 y e ɔ` začínají znakem osy a číslice 1 až 5 jdou až od druhého znaku.
+
+- **Sedí.** T4: ze znaků řady se před řádek píše 6 ze 6 těch, které jsou osa nebo psané dvojče (`d`, `y`, `k`, `t`, `f`, `p`), a 0 ze 4 ostatních (`o`, `l`, `r`, `m`); volné dvojice `k`/`t` a `p`/`f` jsou dvojčata a osa; první řádek odstavce píše znak osy místo jejích nejbližších dvojčat. T5: hlavy skupin 3 ze 3; vsuvky `k s` a `d y e k y` jsou ze znaků začátku řádku (6 z 8). T3: 2 ze 3 změn (`p` vpředu, `f` je `p`). T1: první slova pěti odstavců listu začínají `p t p p t` (5 z 5), znaky sloupce u prvních řádků odstavců `y f y d c` (4 z 5). Kolo: `p` nad `t` ve čtvrtém prstenci 2 ze 2.
+- **Nesedí.** Říká, které znaky jsou volné, ne kdy se který píše. Jako přepínač podle znaku řádku to na listu nefunguje: řádky se znakem `d` mají víc `k` ve 4 ze 4, řádky se znakem `y` víc `t` v 1 ze 4, řádek se znakem `t` nemá `t` žádné. `s` před řádkem a `ch`/`sh` v řadě nejsou. Sloupec listu f66r se kostry nedrží (15 z 34 znaků). `d` před koncovým `y` (T3) nedá. Čísla o začátcích řádků beru ze stránky, sama jsem je nepočítala.
+- **Zabilo by ho:** `o`, `l`, `r` nebo `m` jako znak navíc před řádkem v knize; další sloupec znaků, jehož skupiny nezačínají znakem osy; čtení dvanáctého místa jako `s`.
+- Síla: dvě nezávislé věci (T4 a T5; T3 je s T4 táž věc), ale jen na úrovni „který znak smí kde stát“.
+
+### K3. Naproti přes střed stojí totéž slovo v pravopisu druhé strany
+
+Obrázek: `obr_naproti_trojice.jpg`. Výpis: `g01_run.txt`.
+
+1. Najdi slovo na straně `f`.
+2. Jdi prstem přes střed kola na druhou stranu, ze třetího prstence do prvního.
+3. Tam stojí totéž slovo, jak se píše na straně `p`.
+
+**Příklad.** `otey` (třetí prstenec, 317° až 326°) má naproti `oty` (první prstenec, 144° až 148°); `ofchey` (329° až 342°) má naproti `pchchy` (148° až 156°). List píše `oteedy` a `opchedy`.
+
+- **Sedí.** 2 ze 3 prvních slov třetího prstence (naproti `daiin` stojí jen slova na `d-`); T3: `p` ve slově `opchedy`. V prvním prstenci stojí naproti sobě `ofol` a `okal`, `sar` a `d o l`.
+- **Nesedí.** Z položek s `f` má dvojče s `p` naproti 1 ze 7. `okey` proti `okeey` a `ar` proti `a r` nejsou tohle: stojí na stejném místě řady ve všech čtyřech čtvrtinách (směr zobáčky). Přes střed neleží ani v řadě totéž místo (viz níž).
+- **Zabilo by ho:** jiné čtení vybledlého `pchchy` nebo `oty`.
+- Síla: jedno místo.
+
+### K4. Postavy podávají po směru hodin; horní spojuje konec `y` se začátkem `o`
+
+Obrázek: `obr_ruce.jpg`. Výpis: `g09_run.txt`.
+
+1. Čti oblouky po směru hodin od čtvrtého prstence dovnitř: `otodaram`, `oparairdly`, `olkeedal`, `otardaly`.
+2. Na konci posledního (`y`) stojí levá ruka horní postavy; pravou drží první znak prvního (`o`). Po konci přijde začátek.
+3. Dolní postava dělá totéž o půl kola dál: ruka uvnitř u `y` slova `okeely`, ruka venku na hranici třetí a čtvrté čtvrtiny.
+4. Jednoruké postavy drží konec nápisu vedle dolní postavy; mezi čtvrtou a první čtvrtinou, kde je nakreslený začátek, se nepodává nic.
+
+**Příklad.** Horní postava: levá ruka na 308°, 234 bodů od středu, prsty na `y` slova `otardaly`; pravá na 40°, 455 bodů, u `o` slova `otodaram`. Stejně končí úsek znaků čtvrtého prstence (`… s d y`, pravítko, `o v l …`) a čtvrtina řady (`y c 172`, hranice, `o`).
+
+- **Sedí.** Totéž gesto 2 ze 2 dvourukých postav; 4 ze 6 rukou do pěti stupňů od hranice; oblouky jdou dovnitř 4 ze 4. T4: ze čtyř švů jen `y` → `qo`. T1: první dva znaky sloupce jsou `y`, `o`; oba má skupina u 3 slov z 15.
+- **Nesedí.** Jednoruké postavy sahají 13° a 15° od hranice. `aralarar` nemá u konce ruku. Neříká, co se na hranici s textem udělá. Pořadí čtvrtin z rukou neplyne jinak než „po směru hodin“.
+- **Zabilo by ho:** bledá paže dolní postavy není paže; pěst patří jiné postavě.
+- Síla: opakuje se (jen v kresbě).
+
+### K5. Adresa čtvrtiny: strana čáry a počet rukou
+
+1. Strana nakreslené čáry říká půlku: znaky a `f`, nebo slova a `p`.
+2. Na každé straně je jedna dvouruká a jedna jednoruká postava: počet rukou říká, která čtvrtina půlky to je.
+
+**Příklad.** První čtvrtina: strana `f`, dvě ruce. Druhá: strana `f`, jedna ruka. Třetí: `p`, dvě. Čtvrtá: `p`, jedna.
+
+- **Sedí.** 4 ze 4 čtvrtin mají jinou dvojici.
+- **Nesedí.** V textu jsem nenašla nic, co by hrálo roli počtu rukou (první kolo hledalo druhý bit v `k`/`t`, `ch`/`sh` a počtu `e` a nenašlo).
+- **Zabilo by ho:** nic na kole; je to popis kresby.
+- Síla: jedno místo.
+
+## Zrcadlo doslova na textu (bod 2 zadání)
+
+Slova textu listu f66r (220 různých), každý znak nahrazený protějškem přes osu, jen psané dvojice (`g05_run.txt`):
+
+- `k` a `t`: slovo knihy vyjde u 77 ze 108 slov (`okedy` a `otedy`, `qokal` a `qotal`). To je známá volná dvojice.
+- `d` a `y`: 41 ze 155, a jen na kraji slova: první znak (`daiin` a `yaiin`, `dar` a `yar`, `dol` a `yol`) nebo poslední (`chey` a `ched`, `oly` a `old`, `qokey` a `qoked`). Uvnitř (`-dy` na `-yd`) ne.
+- Obojí naráz 58 ze 184; `f` a `p` 6 z 18.
+- Přepínač, který by určoval znak řádku, to není (viz K2).
+
+## Slepé uličky
+
+- **Zrcadlový protějšek značky nebo znaku jako písmeno slova:** T2 3 z 20, T1 4 z 15, vždy `d`/`y` nebo `k`/`t`, které jsou ve slovech skoro všude.
+- **Čáry z očka růžice místo ze středu kružnic:** očko leží 20 bodů od středu směrem 41°; čtyři čáry od `d` se scházejí 21 bodů od jeho tečky, takže z očka `d` netrefí.
+- **Znak ze strany znaků, slovo naproti na straně slov** (čtvrtý prstenec přes střed): `d 170 c f` proti `teodar`, `s y l` proti `otodal`, `r 171 ar` proti `oteeody`; celý kus slova sloupce tak vyjde u 1 z 15 (`dary`).
+- **Pravítko posouvané rovnoběžně s čárou začátku:** páruje první čtvrtinu s druhou; ve čtvrtém prstenci padne stejný znak na stejný jen jednou (háček na háček).
+- **Totéž místo řady naproti přes střed:** platí jen mezi první a třetí čtvrtinou a jen od jedenáctého místa dál; jinde je to o jedno až dvě místa vedle (naproti `k` druhé čtvrtiny stojí `p` čtvrté, naproti `f` stojí `t`).
+- **Kam ukazují ruce v řadě:** `o`, `172`, `y`, `o`, `o`, `r`; se znaky sloupce listu to nesouvisí víc, než dá jejich četnost.
+- **Pořadí čtvrtého prstence jako pořadí znaků ve slově** (cesta od `o` k `y`): `aiin` stojí před `k` i `t`.
+- **`e ɔ` sloupce f49v jako `c 172` řady:** sken f49v je na to malý; tvarem spíš ne (`g04_*.jpg`).
+- **Stopa pravítka přes celé kolo:** na skenu není.
+- **T6:** žádný z mých postupů nic nezapisuje, `aqua` jsem nezkoušela.
+
+## Co jsem viděla cestou
+
+- **Úsek znaků čtvrtého prstence má 17 různých položek,** když se háčky čtené `r` a `s` berou jako jeden tvar: patnáct znaků řady (chybí `169` a `172`) a k nim `aiin` a `ar`. Řada má taky 17.
+- **Sloupec f49v jde pořadím řady:** `o`, `r` nebo dvojka, `y` jsou první, čtvrté nebo dvanácté a patnácté místo. Čtvrtý prstenec má `f s y` na konci první čtvrtiny a `o r? y` ve druhé.
+- **Třetí prstenec začíná čtvrtiny slovem na `d-` pod `l d r` řady a končí je slovem s `k` pod `c 172`.**
+- **Pokus 7 hlavní relace** (dva znaky pod stejným číslem naproti sobě): čára přes střed vede na totéž místo řady jen mezi první a třetí čtvrtinou; naproti `171` druhé čtvrtiny stojí `c` čtvrté a naproti `171` čtvrté `170` druhé.
+- **Na přímce začátku leží hlava levé i dolní postavy.**
+
+## Soubory
+
+Složka `/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/geometrie/`. Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<složka zobacky>:<tahle složka>`.
+
+- Obrázky k postupům: `obr_cara_zacatku.jpg`, `obr_zrcadlo_rada.jpg`, `obr_osa_p_nad_t.jpg`, `obr_naproti_trojice.jpg`, `obr_ruce.jpg`.
+- Výřezy a pracovní obrázky: `g02_line_*.jpg` (přímka přes list, oba konce, střed), `g03_centre_*.jpg` (střed s mřížkou, očko růžice), `g04_f49v_column.jpg`, `g04_row_ends.jpg`, `g07_stroke_*.jpg` (tři tahy zvětšené), `g08_band_*.jpg` (pás skenu podél přímky).
+- Skripty a výpisy: `geo.py`; `g01_across.py` (`g01_run.txt`), `g02_start_line.py` (`g02_run.txt`), `g03_centre_grid.py`, `g04_f49v_against_row.py`, `g05_mirror.py` (`g05_run.txt`), `g06_chord_figure.py` (`g06_run.txt`), `g07_strokes_zoom.py`, `g08_trace_along_line.py`, `g09_hands_figure.py` (`g09_run.txt`), `g10_strip_figures.py`.

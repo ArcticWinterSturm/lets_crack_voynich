@@ -82,7 +82,7 @@ def under_numbers(wheel: virtual.Wheel, rng: random.Random) -> None:
     plain = [word for word, _ in olib.T1 if not word.startswith("q")]
     for said, kept in (("as the searcher reads", {}), ("without the doubted r under 170", {"doubted": None}), ("the five hooks all s", {"hooks": "s"}), ("the five hooks all r", {"hooks": "r"}), ("hooks all s, doubted r out", {"hooks": "s", "doubted": None}), ("hooks all r, doubted r out", {"hooks": "r", "doubted": None})):
         sets = letters_under(wheel, **kept)
-        single = set().union(*sets.values())
+        single = set().union(*letters_under(wheel, whole=False, **kept).values())
         first = [word for word in plain if olib.glyphs(word)[0] in single]
         print(f"{said:<34} under 169 {show(sets['169'])} | 170 {show(sets['170'])} | 171 {show(sets['171'])} | 172 {show(sets['172'])}")
         print(f"{'':<34} first glyph among them: {len(first)} of {len(plain)}; missing: {' '.join(word for word in plain if word not in first) or '-'}")
@@ -91,8 +91,8 @@ def under_numbers(wheel: virtual.Wheel, rng: random.Random) -> None:
             print(f"{'':<34} whole word from one number, {name}: {len({item.split()[0] for item in made})} of {len(olib.T1)}: {'; '.join(made) or '-'}")
     print()
 
-    everywhere = {glyph for item in wheel.standing(olib.INNER) if olib.is_mark(item.text) or item.text == "ar" for glyph in olib.glyphs(item.text)}
-    elsewhere = letters_under(wheel, places=[place for place in range(17) if not wheel.standing(olib.ROW)[place].text.startswith("1")])
+    everywhere = {item.text for item in wheel.standing(olib.INNER) if len(olib.glyphs(item.text)) == 1}
+    elsewhere = letters_under(wheel, whole=False, places=[place for place in range(17) if not wheel.standing(olib.ROW)[place].text.startswith("1")])
     not_numbered = set().union(*elsewhere.values())
     print(f"single signs and ar anywhere in ring 4: {show(everywhere)}: first glyph among them {sum(1 for word in plain if olib.glyphs(word)[0] in everywhere)} of {len(plain)}")
     print(f"under the thirteen signs of the row that are not numbered: {show(not_numbered)}: first glyph among them {sum(1 for word in plain if olib.glyphs(word)[0] in not_numbered)} of {len(plain)}; missing: {' '.join(word for word in plain if olib.glyphs(word)[0] not in not_numbered) or '-'}")
@@ -100,8 +100,9 @@ def under_numbers(wheel: virtual.Wheel, rng: random.Random) -> None:
 
     counts = {"first": Counter(), "whole loose": Counter(), "whole strict": Counter(), "y d s": Counter()}
     for _ in range(DEALS):
-        sets = letters_under(olib.shuffled_ring(wheel, olib.INNER, rng))
-        single = set().union(*sets.values())
+        dealt = olib.shuffled_ring(wheel, olib.INNER, rng)
+        sets = letters_under(dealt)
+        single = set().union(*letters_under(dealt, whole=False).values())
         counts["first"][sum(1 for word in plain if olib.glyphs(word)[0] in single)] += 1
         counts["whole loose"][len({word for word, _ in olib.T1 for number in NUMBERED if from_one_number(word, sets[number], True)})] += 1
         counts["whole strict"][len({word for word, _ in olib.T1 for number in NUMBERED if from_one_number(word, sets[number], False)})] += 1
@@ -126,7 +127,7 @@ def under_numbers(wheel: virtual.Wheel, rng: random.Random) -> None:
     print()
 
 
-def letters_under(wheel: virtual.Wheel, doubted: str | None = "r", hooks: str | None = None, places: list[int] | None = None) -> dict[str, set[str]]:
+def letters_under(wheel: virtual.Wheel, doubted: str | None = "r", hooks: str | None = None, places: list[int] | None = None, whole: bool = True) -> dict[str, set[str]]:
     """
     For each numbered sign of the row (or, with places, for each of those places of the row) the glyphs of
     the single signs and of ar that stand strictly under it in ring 4, over the four quarters.
@@ -136,6 +137,8 @@ def letters_under(wheel: virtual.Wheel, doubted: str | None = "r", hooks: str | 
         doubted: What the doubted sign of ring 4 is read as; None leaves it out.
         hooks: When given, every undoubted single r or s of ring 4 is read as this letter (they are one shape).
         places: Places of the row (0 to 16) to look under instead of the numbered ones.
+        whole: Whether the item ar gives its glyphs too; without it only single signs are taken (a word
+            cannot begin with the r of ar).
 
     Returns:
         The set of glyphs under each sign, by the name of the sign.
@@ -143,12 +146,12 @@ def letters_under(wheel: virtual.Wheel, doubted: str | None = "r", hooks: str | 
     row = wheel.standing(olib.ROW)
     inner = wheel.standing(olib.INNER)
     wanted = places if places is not None else [place for place in range(17) if row[place].text.startswith("1")]
-    found: dict[str, set[str]] = {olib.plain(row[place].text): set() for place in wanted}
+    found: dict[str, set[str]] = {olib.plain(row[place].text) + ("'" if place == 11 else ""): set() for place in wanted}
     for place in wanted:
         for quarter in range(4):
             sign = row[place + 17 * quarter]
             for item in inner:
-                if not item.covers(sign.middle) or not (olib.is_mark(item.text) or item.text == "ar"):
+                if not item.covers(sign.middle) or not (len(olib.glyphs(item.text)) == 1 or (whole and item.text == "ar")):
                     continue
 
                 text = item.text
@@ -157,7 +160,7 @@ def letters_under(wheel: virtual.Wheel, doubted: str | None = "r", hooks: str | 
                 elif hooks and text in ("r", "s"):
                     text = hooks
                 if text:
-                    found[olib.plain(row[place].text)].update(olib.glyphs(text))
+                    found[olib.plain(row[place].text) + ("'" if place == 11 else "")].update(olib.glyphs(text))
     return found
 
 
@@ -196,6 +199,10 @@ def mark_o(wheel: virtual.Wheel, rings: list[olib.MarkedWord], rng: random.Rando
     gives = {}
     for place in range(17):
         sign = olib.plain(row[place].text)
+        if sign in gives:
+            print("(the twelfth place of the row, the doubted r, is left out: a mark r is taken as the fourth place)")
+            continue
+
         for quarter in range(4):
             written = [text for text in olib.under(wheel, row[place + 17 * quarter].middle) if text in WRITTEN]
             if written:

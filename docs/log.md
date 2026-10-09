@@ -4486,3 +4486,15 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - dodatek: totéž pro každý znak řady zvlášť (oddíl Places výpisu): u `171` šest slov (čtyři naproti), u `r` (dvě místa řady) dvě, u `d` jedno, u ostatních čtrnácti žádné; pod `171` stojí sedm různých znaků (`k`, `l`, `o`, `r`, `s`, `sh`, `y`)
 - hypotéza zapsaná na stránce v zeleném rámečku: `171` je index (Albertiho druhý způsob) a znak před řádkem říká čtvrtinu (`s` první, `y` druhou, `sh` třetí, `l` nebo `o` čtvrtou); co se s řádkem ve čtvrtině dělá, neplyne
 - dodatek: znaky rozdané jen mezi řádky téhož odstavce (drží, jaké znaky který odstavec má): šest slov a víc 38krát z 2000 (průměr 3,58), čtyři naproti 67krát (průměr 1,72)
+
+### Čtvrtiny říkají totéž čtyřikrát, znak jako místo na kole a oponentura nálezu o `171`, ráno 9. 10. 2026 (pokusy 11 a 12, dodatek k pokusu 7; relace voynich-f0)
+
+- pokus 11 (jen očima): nad čtyřmi `171` stojí v prvním prstenci `okey`, `otey`, `okeey`, `o k`; na stejných místech řady se v prvním prstenci vrací i `vs ar` / `sar` / `a r` a `o d` / `ddal` / `dal` / `d o l`, ve třetím `lkeeol` / `k eeety` / `kedar` (hledač směru čtvrtiny, `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/`)
+- střed (hledač směru střed, `…/kolo-graficky/stred/`): `otal` + `daro` → `otardaly` (vzdálenost 0 po slití dvojčat), `otodal` → `olkeedal`, `okeey` + `daram` → `otodaram`, `dal` + `karody` → `arkaldy`; tvrdě u 4 nápisů z 9
+- list ohlodaný na vysoký znak a počet `e` (`scripts/f66r_gallows_and_e.py`): řádek 2 `k1 k2 k0 k1 k2 k0 k1 k0`, řádek 5 `k2 k1 k1 k0 k0 k2 k1 k0`, řádek 6 `k2 k2 k1 k1 k2 k0`; jinde cyklus vidět není
+- proti: značka čtvrtiny uvnitř slova na kole není (hledač směru značka čtvrtiny: 18 až 22 slov z 55)
+- pokus 12 (`scripts/f66r_lines_from_wheel.py`): slova kola, která řádek nese celá, do 15° od vlastního znaku proti cizím znakům: vlastní znak aspoň stejně dobrý jako každý jiný u 11 řádků z 25, většinou shodou; nevyšlo
+- oponentura pokusu 7 (`…/kolo-171/oponent-kod/`, `…/kolo-171/oponent-vysvetleni/`): oba „přežil oslabený“; pod čtyřmi `171` stojí devět samostatných znaků (jinde nejvýš pět), při zachovaných místech a znacích rozdaných znovu šest slov a víc 653krát ze 4939 a 534krát ze 4000; f49v: všech pět skupin sloupce se schází pod `171`, oba listy naráz na přeházeném kole 16, 4 a 10krát z 20 000; hypotéza „znak říká čtvrtinu“ sedí u 12 z 34 znaků a u prvního řádku ne
+- opravy `scripts/f66r_signs_under_numbers.py` po oponentech: znak bez řádku do odstavce řádku před ním (uvnitř odstavců šest a víc 10krát z 2000, čtyři naproti 93krát); pootočený čtvrtý prstenec pro samotné `171`: šest a víc v 1 z 67 poloh, čtyři naproti v 1 z 67
+- noční workflow zastavil limit ve 3:29: poznámky má 9 hledačů z 10 a oba oponenti `171`; oponenti prvních dvou kol a hledač třetího nedoběhli; všechno je v `data/kolo_pomucka_2026-10-09/`
+- → čtvrtiny a střed opakují tatáž slova v jiných podobách; co ta podoba říká, se zatím neví

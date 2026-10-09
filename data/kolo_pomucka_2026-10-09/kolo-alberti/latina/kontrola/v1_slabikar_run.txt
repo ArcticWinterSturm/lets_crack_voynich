@@ -1,0 +1,138 @@
+## the entry: place of the row, its sign, the consonant put on it
+  1:o=b  2:l=c  3:d=d  4:r=f  5:v=g  6:x=h  7:k=k  8:m=l  9:f=m  10:169v=n  11:t=p  12:r?=q  13:170=r  14:171=s  15:y=t  16:c=x  17:172=z
+  vowel -> quarter: a 1, e 2, i 3, o 4, u 4; a bare vowel is spelled with h (place 6), a consonant with no vowel borrows one
+
+## aqua, step by step
+  ha (bare): h is place 6 of the row (sign x), a is quarter 1
+      under it on ring 1: vs
+      under it on ring 3: ofchey
+      under it on ring 4: m~
+  qa (own): q is place 12 of the row (sign r?), a is quarter 1
+      under it on ring 1: l
+      under it on ring 3: okeeod
+      under it on ring 4: c
+
+## a few words
+  aqua          ha qa                      vs l | ofchey okeeod | m c
+  rosa          ro sa                      dydas okey | otal l | x s
+  herba         he r(a) ba                 sar sos v | yf okeeod daiin | r f v
+  radix         ra di x(i)                 sos oty daram | okeeod x kedar | f d otodal
+  folia         fo li ha                   qokar opaiin vs | dal deeodal ofchey | sheky dar m
+  vinum         hu hi nu m(u)              okal a shkeal l | 172 deeodal aiin aiin | sheky dar oteeody oteeody
+  oleum         ho le hu m(u)              okal ddal okal l | 172 aros 172 aiin | sheky 171 sheky oteeody
+  calida        ca li da                   saly opaiin saly | daiin deeodal otey | l dar r
+  sicca         si c(a) ca                 r saly saly | sh daiin daiin | otodal l l
+
+  ring 1 alone: vs l dydas okey sar sos v sos oty daram qokar opaiin vs okal a shkeal l okal ddal okal l saly opaiin saly r saly saly
+  ring 3 alone: ofchey okeeod otal l yf okeeod daiin okeeod x kedar dal deeodal ofchey 172 deeodal aiin aiin 172 aros 172 aiin daiin deeodal otey sh daiin daiin
+  ring 4 alone: m c x s r f v f d otodal sheky dar m sheky dar oteeody oteeody sheky 171 sheky oteeody l dar r otodal l l
+
+## a paragraph of the herbal (Circa instans, Egerton 747)
+  appium        ha p(i) pi hu m(u)         vs karody karody okal l | ofchey tchor tchor 172 aiin | m teodar teodar sheky oteeody
+  raninum       ra ni nu m(u)              sos dal shkeal l | okeeod tchor aiin aiin | f teodar oteeody oteeody
+  nascitur      na s(i) ci tu r(u)         soefchees r dkals sher dydas | o sh eeety v otal | d otodal s l x
+  iuxta         hi hu x(a) ta              a okal defo defo | deeodal 172 lkeeol o | dar sheky l y
+  aquas         ha qa s(a)                 vs l okey | ofchey okeeod l | m c s
+  et            he t(e)                    sar otey | yf chedaiin | r t
+  in            hi n(i)                    a dal | deeodal tchor | dar teodar
+  aqua          ha qa                      vs l | ofchey okeeod | m c
+  alii          ha li hi                   vs opaiin a | ofchey deeodal deeodal | m dar dar
+  vocant        hu ho ca n(a) t(a)         okal okal saly soefchees defo | 172 172 daiin o o | sheky sheky l d y
+  apium         ha pi hu m(u)              vs karody okal l | ofchey tchor 172 aiin | m teodar sheky oteeody
+  silvestre     si lu he s(e) t(e) re      r d sar otey otey daiir | sh daiin yf chedaiin chedaiin chedaiin | otodal oteeody r y t r
+  de            de                         sh | dkedar | x
+  sua           su ha                      k vs | daro ofchey | l m
+  virtute       hu hi r(u) tu te           okal a dydas sher otey | 172 deeodal otal v chedaiin | sheky dar x l t
+  diximus       di xi mu s(u)              oty daram l k | x kedar aiin daro | d otodal oteeody l
+  cum           cu m(u)                    qokar l | dal aiin | otodal oteeody
+  appio         ha p(i) pi ho              vs karody karody okal | ofchey tchor tchor 172 | m teodar teodar sheky
+  commune       co m(u) mu ne              qokar l l yty | dal aiin aiin s | otodal oteeody oteeody ar
+  aloen         ha lo he n(e)              vs d sar yty | ofchey daiin yf s | m oteeody r ar
+  calide        ca li de                   saly opaiin sh | daiin deeodal dkedar | l dar x
+  et            he t(e)                    sar otey | yf chedaiin | r t
+  sicce         si c(e) ce                 r rkedam rkedam | sh dkedar dkedar | otodal x x
+  complexionis  co m(e) p(e) le xi ho ni s(i) qokar ddal yty ddal daram okal dal r | dal aros y aros kedar 172 tchor sh | otodal 171 ar 171 otodal sheky teodar otodal
+  est           he s(e) t(e)               sar otey otey | yf chedaiin chedaiin | r y t
+  in            hi n(i)                    a dal | deeodal tchor | dar teodar
+  secundo       se cu n(o) do              otey qokar shkeal qokar | chedaiin dal aiin dal | y otodal oteeody sheky
+  gradu         g(a) ra du                 soeos sos qokar | ofchey okeeod dal | m f sheky
+  aloen         ha lo he n(e)              vs d sar yty | ofchey daiin yf s | m oteeody r ar
+  ex            he x(e)                    sar dshdy | yf k | r l
+  suco          su co                      k qokar | daro dal | l otodal
+  herbe         he r(e) be                 sar daiir rkedam | yf chedaiin lkeeol | r r k
+  fit           fi t(i)                    pchchy okeey | x kedar | y otodal
+  que           qe                         y | y | o
+  modo          mo do                      l qokar | aiin dal | oteeody sheky
+  eodem         he ho de m(e)              sar okal sh ddal | yf 172 dkedar aros | r sheky x 171
+  appellatur    ha p(e) pe l(a) la tu r(u) vs yty yty okees okees sher dydas | ofchey y y shes shes v otal | m ar ar aiin aiin l x
+  nos           no s(o)                    shkeal k | aiin daro | oteeody l
+  autem         ha hu te m(e)              vs okal otey ddal | ofchey 172 chedaiin aros | m sheky t 171
+  vocamus       hu ho ca mu s(u)           okal okal saly l k | 172 172 daiin aiin daro | sheky sheky l oteeody l
+  eam           he ha m(a)                 sar vs okees | yf ofchey shes | r m aiin
+  zimbas        zi m(a) ba s(a)            daram okees v okey | kedar shes daiin l | otodal aiin v s
+  hec           he c(e)                    sar rkedam | yf dkedar | r x
+  autem         ha hu te m(e)              vs okal otey ddal | ofchey 172 chedaiin aros | m sheky t 171
+  herba         he r(a) ba                 sar sos v | yf okeeod daiin | r f v
+  non           no n(o)                    shkeal shkeal | aiin aiin | oteeody oteeody
+  solum         so lu m(u)                 k d l | daro daiin aiin | l oteeody oteeody
+  in            hi n(i)                    a dal | deeodal tchor | dar teodar
+  india         hi n(i) di ha              a dal oty vs | deeodal tchor x ofchey | dar teodar d m
+  persia        pe r(i) si ha              yty v r vs | y tchor sh ofchey | ar teodar otodal m
+  grecia        g(e) re ci ha              ofol daiir dkals vs | dkedar chedaiin eeety ofchey | l r s m
+  reperitur     re pe ri tu r(u)           daiir yty v sher dydas | chedaiin y tchor v otal | r ar teodar l x
+  verum         hu he ru m(u)              okal sar dydas l | 172 yf otal aiin | sheky r x oteeody
+  etiam         he ti ha m(a)              sar okeey vs okees | yf kedar ofchey shes | r otodal m aiin
+  in            hi n(i)                    a dal | deeodal tchor | dar teodar
+  apulia        ha pu li ha                vs shkeal opaiin vs | ofchey otal deeodal ofchey | m oteeody dar m
+  aloe          ha lo he                   vs d sar | ofchey daiin yf | m oteeody r
+  tria          t(i) ri ha                 okeey v vs | kedar tchor ofchey | otodal teodar m
+  genera        ge ne ra                   ofol yty sos | dkedar s okeeod | l ar f
+  sunt          su n(u) t(u)               k shkeal sher | daro aiin v | l oteeody l
+  cicotrinum    ci co t(i) ri nu m(u)      dkals qokar okeey v shkeal l | eeety dal kedar tchor aiin aiin | s otodal otodal teodar oteeody oteeody
+  epaticum      he pa ti cu m(u)           sar soefchees okeey qokar l | yf d kedar dal aiin | r 170 otodal otodal oteeody
+  et            he t(e)                    sar otey | yf chedaiin | r t
+  caballinum    ca ba l(i) li nu m(u)      saly v opaiin opaiin shkeal l | daiin daiin deeodal deeodal aiin aiin | l v dar dar oteeody oteeody
+
+  ring 1 alone: vs karody karody okal l sos dal shkeal l soefchees r dkals sher dydas a okal defo defo vs l okey sar otey a dal vs l vs opaiin a okal okal saly soefchees defo vs karody okal l r d sar otey otey daiir sh k vs okal a dydas sher otey oty daram l k qokar l vs karody karody okal qokar l l yty vs d sar yty saly opaiin sh sar otey r rkedam rkedam qokar ddal yty ddal daram okal dal r sar otey otey a dal otey qokar shkeal qokar soeos sos qokar vs d sar yty sar dshdy k qokar sar daiir rkedam pchchy okeey y l qokar sar okal sh ddal vs yty yty okees okees sher dydas shkeal k vs okal otey ddal okal okal saly l k sar vs okees daram okees v okey sar rkedam vs okal otey ddal sar sos v shkeal shkeal k d l a dal a dal oty vs yty v r vs ofol daiir dkals vs daiir yty v sher dydas okal sar dydas l sar okeey vs okees a dal vs shkeal opaiin vs vs d sar okeey v vs ofol yty sos k shkeal sher dkals qokar okeey v shkeal l sar soefchees okeey qokar l sar otey saly v opaiin opaiin shkeal l
+  ring 3 alone: ofchey tchor tchor 172 aiin okeeod tchor aiin aiin o sh eeety v otal deeodal 172 lkeeol o ofchey okeeod l yf chedaiin deeodal tchor ofchey okeeod ofchey deeodal deeodal 172 172 daiin o o ofchey tchor 172 aiin sh daiin yf chedaiin chedaiin chedaiin dkedar daro ofchey 172 deeodal otal v chedaiin x kedar aiin daro dal aiin ofchey tchor tchor 172 dal aiin aiin s ofchey daiin yf s daiin deeodal dkedar yf chedaiin sh dkedar dkedar dal aros y aros kedar 172 tchor sh yf chedaiin chedaiin deeodal tchor chedaiin dal aiin dal ofchey okeeod dal ofchey daiin yf s yf k daro dal yf chedaiin lkeeol x kedar y aiin dal yf 172 dkedar aros ofchey y y shes shes v otal aiin daro ofchey 172 chedaiin aros 172 172 daiin aiin daro yf ofchey shes kedar shes daiin l yf dkedar ofchey 172 chedaiin aros yf okeeod daiin aiin aiin daro daiin aiin deeodal tchor deeodal tchor x ofchey y tchor sh ofchey dkedar chedaiin eeety ofchey chedaiin y tchor v otal 172 yf otal aiin yf kedar ofchey shes deeodal tchor ofchey otal deeodal ofchey ofchey daiin yf kedar tchor ofchey dkedar s okeeod daro aiin v eeety dal kedar tchor aiin aiin yf d kedar dal aiin yf chedaiin daiin daiin deeodal deeodal aiin aiin
+  ring 4 alone: m teodar teodar sheky oteeody f teodar oteeody oteeody d otodal s l x dar sheky l y m c s r t dar teodar m c m dar dar sheky sheky l d y m teodar sheky oteeody otodal oteeody r y t r x l m sheky dar x l t d otodal oteeody l otodal oteeody m teodar teodar sheky otodal oteeody oteeody ar m oteeody r ar l dar x r t otodal x x otodal 171 ar 171 otodal sheky teodar otodal r y t dar teodar y otodal oteeody sheky m f sheky m oteeody r ar r l l otodal r r k y otodal o oteeody sheky r sheky x 171 m ar ar aiin aiin l x oteeody l m sheky t 171 sheky sheky l oteeody l r m aiin otodal aiin v s r x m sheky t 171 r f v oteeody oteeody l oteeody oteeody dar teodar dar teodar d m ar teodar otodal m l r s m r ar teodar l x sheky r x oteeody r otodal m aiin dar teodar m oteeody dar m m oteeody r otodal teodar m l ar f l oteeody l s otodal otodal teodar oteeody oteeody r 170 otodal otodal oteeody r t l v dar dar oteeody oteeody
+
+## can it be read back? cells that give the same output
+  ring 1                       40 different outputs for 68 cells; 16 cells read back alone; 0 cells with nothing under them
+  ring 3                       30 different outputs for 68 cells; 8 cells read back alone; 1 cells with nothing under them
+  ring 4                       23 different outputs for 68 cells; 7 cells read back alone; 1 cells with nothing under them
+  ring 1 + ring 3              53 different outputs for 68 cells; 40 cells read back alone; 0 cells with nothing under them
+  ring 3 + ring 4              48 different outputs for 68 cells; 33 cells read back alone; 0 cells with nothing under them
+  ring 1 + ring 3 + ring 4     57 different outputs for 68 cells; 47 cells read back alone; 0 cells with nothing under them
+
+  ring 3 alone, the cells behind each output:
+    daiin     ba ca ko lo
+    otey      da fa
+    ofchey    ga ha ka
+    shes      la ma
+    o         na ta
+    d         pa
+    okeeod    qa ra
+    l         sa
+    lkeeol    xa za be
+    dkedar    ce de fe ge
+    yf        he ke
+    aros      le me
+    s         ne
+    y         pe qe
+    chedaiin  re se te
+    k         xe
+    eeety     ze bi ci
+    x         di fi
+    deeodal   gi hi ki li
+    vo        mi
+    tchor     ni pi qi ri
+    sh        si
+    kedar     ti xi zi bo
+    dal       co do fo
+    172       go ho
+    aiin      mo no
+    otal      po qo ro
+    daro      so
+    v         to xo
+    ·         zo

@@ -190,13 +190,26 @@ Jak často by takhle padly znaky rozdané po prstenci jinak, jsem nezkoušela.
 
 Kontrola. Nejdřív jsem změřila jinou věc, než pozorování říká: slova sloupce, jejichž všechny znaky stojí pod čísly jedné čtvrtiny. Těch je se čtvrtým prstencem čtyři z patnácti (`dary`, `salf`, `qotesy`, `raral`) a znaky rozdané mezi řádky znovu dají stejně nebo víc 343krát z 2000, tedy nic. `sals` má ale znaky ve dvou čtvrtinách, takže ho tahle míra započítat nemohla.
 
-Pozorování říká tohle: dva různé znaky slova stojí pod stejným číslem řady v různých čtvrtinách. Takových slov je šest z patnácti (`rary`, `sals`, `qor`, `saly`, `fary`, `saiin`) a u všech šesti je to číslo `171`. Když znaky listu rozdám mezi řádky znovu, vyjde šest a víc 28krát z 2000. U čtyř z nich (`rary`, `sals`, `qor`, `fary`) leží ty dvě čtvrtiny naproti sobě; rozdané znaky dají čtyři a víc 64krát z 2000. Znaky `y`, `o`, `s` a `sh` jsou na listu nahuštěné v prvním odstavci, proto jsem je rozdala ještě jednou, jen mezi řádky téhož odstavce: šest a víc vyjde 38krát z 2000, čtyři „naproti“ 67krát. Se čtvrtým prstencem pootočeným do ostatních 67 poloh vyjde šest a víc osmkrát a čtyři „naproti“ třikrát. Výhrady: míru jsem volila až po pohledu na list, a tři ze čtyř slov „naproti“ stojí na téže dvojici `y` a `o`.
+Pozorování říká tohle: dva různé znaky slova stojí pod stejným číslem řady v různých čtvrtinách. Takových slov je šest z patnácti (`rary`, `sals`, `qor`, `saly`, `fary`, `saiin`) a u všech šesti je to číslo `171`. Když znaky listu rozdám mezi řádky znovu, vyjde šest a víc 28krát z 2000. U čtyř z nich (`rary`, `sals`, `qor`, `fary`) leží ty dvě čtvrtiny naproti sobě; rozdané znaky dají čtyři a víc 64krát z 2000. Znaky `y`, `o`, `s` a `sh` jsou na listu nahuštěné v prvním odstavci, proto jsem je rozdala ještě jednou, jen mezi řádky téhož odstavce: šest a víc vyjde 10krát z 2000, čtyři „naproti“ 93krát. Se čtvrtým prstencem pootočeným do ostatních 67 poloh dá šest slov pod `171` jediná další. Výhrady: míru jsem volila až po pohledu na list, a tři ze čtyř slov „naproti“ stojí na téže dvojici `y` a `o`.
 
 Je `171` jediné takové místo řady? Je. Totéž spočítané pro každý znak řady zvlášť dá u `171` šest slov, u `r` (které v řadě stojí dvakrát) dvě, u `d` jedno a u všech ostatních žádné. Pod `171` stojí ve čtyřech čtvrtinách sedm různých znaků (`s`, `l`, `y`, `sh`, `r`, `o`, `k`).
 
 > ?? **Hypotéza z pokusu 7 (9. 10. 2026): `171` je index a znak před řádkem říká čtvrtinu.** V Albertiho druhém způsobu je index políčko pevného kotouče a pisatel napíše to písmeno, které pod ním právě stojí. Na kole, které se netočí, stojí pod `171` v každé čtvrtině jiný znak: `s` v první, `y` ve druhé, `sh` ve třetí, `l` nebo `o` ve čtvrté. Znak před řádkem by tak říkal, ze které čtvrtiny se řádek čte, a to je přesně to, co znak řady říct neumí, protože řada se opakuje. Slovo sloupce se dvěma takovými znaky spojuje dvě čtvrtiny: `rary` a `fary` druhou se čtvrtou, `sals` první se třetí, `saly` třetí s druhou.
 >
 > Co se s řádkem v jeho čtvrtině dělá, z toho neplyne. Dvě zkoušky v tom směru zatím nevyšly: znak jako místo, od kterého se z prstenců čte dál (pokus 10), a řádky se stejným znakem si nejsou podobnější než jiné ([teorie 1](#teorie-1-co-znak-dela-s-radky)).
+>
+> **Po oponentuře (9. 10. ráno) tahle hypotéza oporu nemá;** nález o `171` sám drží. Podrobnosti hned pod rámečkem.
+
+**Dva oponenti nálezu (9. 10. ráno), oba s verdiktem „přežil oslabený“.** Přepočítali ho vlastním kódem a na výřezech skenu: pod `171` stojí právě ty znaky, za které je čteme, a žádné jiné místo řady ani jiný úhel na kole to nedá. Váží ale méně a jinak, než jsem ho četla:
+
+- **Zvláštní je hlouček, ne list.** Pod čtyřmi `171` stojí devět samostatných znaků sedmi druhů; pod dalším nejplnějším místem řady pět. `171` je nejširší znak řady. Když se těch devět míst nechá a rozdají se do nich jiné samostatné znaky kola, vyjde šest slov a víc zhruba v jednom případě z osmi.
+- **Druhý list se sloupcem znaků se schází na tomtéž místě.** Všech pět skupin sloupce f49v, které mají aspoň dva znaky, má dva různé znaky pod `171` (`o`, `r`, `y`, `k`, `s`); pod žádným jiným místem víc než jedna. Kolo s prstenci rozmístěnými znovu to pro oba listy naráz dá 16krát, 4krát a 10krát z 20 000.
+- **Každé ze šesti slov bere své dva znaky ze dvou různých prstenců.** `o`, které nese čtyři z nich, je `o` prvního prstence nad levým okrajem `171` čtvrté čtvrtiny. V prvním prstenci přitom `o` stojí nad `171` ve všech čtyřech čtvrtinách (`okey`, `otey`, `okeey`, `o k`), takže čtvrtinu říct nemůže.
+- **„Naproti“ je čára přes střed jen u `sals`.** `171` druhé a čtvrté čtvrtiny proti sobě neleží.
+- **Znak čtvrtinu neříká.** Sedělo by to u 12 z 34 znaků sloupce. První čtvrtinu znak pojmenovat neumí (`s` i `l` stojí v první i ve čtvrté) a u jediného řádku, jehož místo na kole známe (první řádek: slova z první čtvrtiny, znak `y`), by řekl čtvrtinu druhou. U Albertiho by navíc `171` bylo jedno z čísel, ne index.
+- **Dvě chyby v mém skriptu,** obě opravené: znak bez řádku patřil do špatného odstavce a kontrola s pootočeným prstencem sčítala všechna čtyři čísla místo samotného `171`. Čísla výš jsou po opravě.
+
+**Soubory oponentů:** `data/kolo_pomucka_2026-10-09/kolo-171/oponent-kod/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-171/oponent-vysvetleni/poznamky.txt`
 
 Druhá čára z téhož pozorování (`sh` prvního prstence a druhé `s` čtvrtého) pravý úhel nesvírá, vychází 80°. Obě ale leží na paprscích, které střed kreslí nápisem: `aralarar` míří na `sh`, `okeely` na `s`.
 
@@ -259,7 +272,23 @@ e za k    1       2         0     1      2        0      1      0
 
 Na kole má `okey` jedno `e`, `okeey` dvě a `o k` žádné. Druhý řádek vypadá jako prst, který obchází kolo; podobu s `t` vynechává, a čtvrtý řádek je naopak skoro celý z ní (`qotedy`, `qotedal`, `qotey`).
 
-Co nesedí: čisté je to u řádků 2, 5 a 6. V řádcích 3 a 4 cestu po čtvrtinách nevidím a znak před řádkem podle všeho neříká, kde cesta začíná. Zbývá zkusit: projít tak všech 32 řádků a hledat v nich stejně `sar` a `dal`. Výpis listu v ohlodané podobě zatím není uložený jako skript.
+Dva hledači nočních kol viděli totéž nezávisle a přidali k tomu:
+
+![První a třetí prstenec jako čtyři řádky jedné tabulky](images/teorie/f57v_ctyri_radky_jedne_tabulky.jpg)
+
+Na obrázku je první a třetí prstenec po čtvrtinách pod sebou, každé místo řady má sloupec. První prstenec má v každé čtvrtině asi osm položek na stejných místech řady, třetí sedm. Ve třetím prstenci se pod `c` a 172 vrací `lkeeol`, `k eeety` a `kedar`, a pod 169 stojí třikrát dvojice značek (`o d`, `s y`, `vo`). V prvním si odpovídají i protější čtvrtiny: `okees` a `opaiin`, `ofol` a `okal`, `ddal` a `d o l`.
+
+![Oblouky středu a slova, která stojí pod nimi](images/teorie/f57v_stred_dvojcata.jpg)
+
+Totéž dělá střed. Tři ze čtyř nápisů psaných obloukem jsou slova, která stojí pod nimi v prstencích, napsaná jinou podobou. `otardaly` je `otal` `daro` třetího prstence s prohozeným `l` a `r` a s `y` za `o`. `olkeedal` je `otodal` čtvrtého prstence, písmeno nad písmenem, s `k` za `t` a `ee` za `o`. `otodaram` má pod sebou `dkedar` a `rkedam` (`t` za `k`, `o` za `e`, tedy obráceně než u `olkeedal`); nejblíž mu je ale `okeey` `daram`, které stojí v prvním prstenci naproti. Pod `oparairdly` nic takového nestojí. K tomu, co se střídá, tedy patří i dvojice `ke` a `to`, `l` a `r`, a koncové `o` a `y`.
+
+Co nesedí: cesta prstu je čistá jen u řádků 2, 5 a 6. V řádcích 3 a 4 ji nevidím a znak před řádkem neříká, kde začíná (pokus 12). A jeden z hledačů zkoušel totéž z druhé strany na kole samém: počet `e`, `k` nebo `t`, lavice ani jádro neřeknou, ve které čtvrtině slovo stojí (sedí u 18 až 22 slov z 55). Podoby se tedy mezi čtvrtinami střídají, ale žádná čtvrtina nemá svou vlastní.
+
+**Soubory:** `scripts/f66r_gallows_and_e.py`, `data/f66r_gallows_and_e_run.txt`; krok `show` ve `scripts/f57v_virtual_wheel.py`; obrázky a poznámky hledačů `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/obrazek_ctyri_radky.py`, `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/figures.py`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/poznamky.txt`
+
+**12. Znak před řádkem jako místo na kole, ostře.** Pokus 10 se ptal volně a utopil se v běžných slovech. Tady beru jen slova kola, která řádek nese celá, a znak hledám po celém kole: v řadě, mezi samostatnými znaky prstenců i mezi značkami. Okem to u pár řádků vypadalo dobře: řádek se znakem `air` má `qoty`, `qopchy` a `kardy`, a kolem značek `a r` prvního prstence stojí `oty`, `pchchy` a `karody`; řádek se znakem `f` má `dol` a `qopaiin`, a nad devátým místem řady stojí `d o l` a `opaiin`. Přes všech 32 řádků to ale nedrží: slov kola do patnácti stupňů od vlastního znaku není víc než do patnácti stupňů od cizích znaků (vlastní znak je aspoň stejně dobrý jako každý jiný u 11 řádků z 25, většinou shodou jedna ku jedné). Ty dva řádky stály na volném čtení, které přísné srovnání nespojí.
+
+**Soubory:** `scripts/f66r_lines_from_wheel.py`, `data/f66r_lines_from_wheel_run.txt`
 
 ## Zadání pro další model
 

@@ -1,0 +1,37 @@
+== the wheel as drawn, place by place ==
+   1 o       different 0  same 0  any 0   signs of the column of its kinds  2 of 31   k q2  s q3  v q1
+   2 l       different 0  same 0  any 0   signs of the column of its kinds  1 of 31   l q1
+   3 d       different 1  same 0  any 1   signs of the column of its kinds  9 of 31   d q3  sh q2  x q2
+       different: ykeol; same: -
+   4 r       different 0  same 0  any 0   signs of the column of its kinds  2 of 31   l q2  r q1
+   5 v       different 0  same 0  any 0   signs of the column of its kinds  0 of 31   m q1
+   6 x       different 0  same 0  any 0   signs of the column of its kinds  1 of 31   a q3  r q2
+   7 k       different 0  same 0  any 0   signs of the column of its kinds  0 of 31   
+   8 m       different 0  same 0  any 0   signs of the column of its kinds  4 of 31   d q4
+   9 f/p     different 1  same 1  any 1   signs of the column of its kinds  6 of 31   l q4  o q1,4
+       different: saiin; same: saiin
+  10 169v    different 0  same 1  any 1   signs of the column of its kinds  9 of 31   d q1  o q1
+       different: -; same: qor
+  11 t       different 0  same 0  any 0   signs of the column of its kinds  4 of 31   d q1
+  12 r       different 2  same 3  any 5   signs of the column of its kinds 14 of 31   c q1  l q1  o q2  x q4  y q2
+       different: saiin qolsa; same: rary qor fary
+  13 170     different 0  same 0  any 0   signs of the column of its kinds  5 of 31   f q1  r q2  v q3
+  14 171     different 6  same 1  any 6   signs of the column of its kinds 15 of 31   k q4  l q1,4  o q4  r q3  s q1,4  sh q3  y q2
+       different: rary sals qor saly fary saiin; same: saiin
+  15 y       different 0  same 0  any 0   signs of the column of its kinds  2 of 31   t q2
+  16 c       different 0  same 0  any 0   signs of the column of its kinds  1 of 31   k q2  l q1  v q4
+  17 172     different 0  same 0  any 0   signs of the column of its kinds  5 of 31   o q1
+  best place: different 6, same 3, any 6
+
+== angle, 4000 wheels ==
+  different quarters: some place with 6 or more words in 48
+  same quarter: some place with 3 or more words in 807
+  any quarter: some place with 6 or more words in 90
+  six or more words at some place under at least one of the three clauses: 90
+
+== order, 4000 wheels ==
+  different quarters: some place with 6 or more words in 59
+  same quarter: some place with 3 or more words in 788
+  any quarter: some place with 6 or more words in 114
+  six or more words at some place under at least one of the three clauses: 114
+

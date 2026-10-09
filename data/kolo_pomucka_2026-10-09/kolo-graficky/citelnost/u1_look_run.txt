@@ -1,0 +1,779 @@
+## the text as written
+
+  f66r, lines 1 to 10 (the sign of the column before the line)
+     50 y   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+     51 o   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+     52 s   ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+     53 sh  shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+     54 y   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+     55 d   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+     56 o   dsheol okaiin sheodaiin
+     57 f   tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+     58 169 dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+     59 x   qo cheky shcthy dalalshedy cheta r sheod shokaiir dard
+
+  baths f78r, paragraph 1
+      3 tshedor shedy qopchedy qokedy dy qokol oky
+      4 qokeedy qokedy shedy tchedy otar olkedy dam
+      5 qckhedy cheky dol chedy qokedy qokain olkedy
+      6 yteedy qotal dol shedy qokedar chcthey otor dor or
+      7 qokal otedy qokedy qokedy dal qokedy qokedy s
+      8 dshedy qokedy okar qokedy shedy ykedy shedy qoky
+      9 schedy keedy qokedy chckhd qokain chedy qotedy dy
+     10 dshedy deedy qokeedy otedy otal tedy otey oloiin
+     11 qoky okeedy sheety qoteedy otey shckhedy sokol or
+     12 dor shekedy qokol kechdy otedy ol tedy chckhedy
+     13 qokedy ol kedy qokain okedy kedy tol dy qoteedy dy
+     14 sor checkhy or chckhdy dol kedy qokededy qokan ol
+     15 dchckhedy qokchdy qokedy okedy dal or okeed olkain
+     16 qokol oted okain ched ar alory
+     17 soiin kar kedy pchey tchdoltdy
+     18 o l chedy qokain dar ar okain
+     19 y ches aiin okeedy qokain chl
+     20 sol shedy dalshdy qokychdy
+     21 lchedy qokain cheeky lokedy
+     22 yched qokain daiin chckhdy lr
+     23 sain sheor olkchdy roiin okeedy
+     24 qokeedy kedy qokeey qokedy olol
+     25 sokeedy keol lorain olkeey raiin
+     26 sol shey kary or shedy qeedar ain anl
+     27 daiin chckhal daiil aldy
+
+  baths f78r, paragraph 2
+     28 ol qokeedy kchol tchal olkee yfchey ofchedy taly
+     29 ssheky ol kedy chckhy dain oty qokor oky dain chy ol
+     30 qokeedy qokey daiin olkain dal chedy ololdal chchty tedy
+     31 solkeedy sheckhy qokedy otal shedy otar olchedy cthdy
+     32 qokedy ckhdy qokain chedy dalky lkain ykeedy okaly dy
+     33 ytedy daiin ykedy y olsheey qokeey okal ol keedy dyky
+     34 dshedy qokeedy qopchedy qokaly dar okaiin o keeal am
+     35 y sain checkhy qokain cheeky daiin daiin y tees ol y
+     36 qotchedy lchedy lchedykedy qol saiin ckhain or
+     37 osal ol s aiin shee aiin oly
+     38 sar aiin oteedy ol aiin chedy
+     39 qotaiin qokaiin otedy l keedy
+     40 shedy qol shedy qokaiin d
+     41 ykain chdar chedy qokain dy
+     42 dain chfaiin opaly kotaly
+     43 lchedy pchedy qokaiin dar
+
+  recipes f103r, paragraph 1
+      1 pchedal shdy ytechypchy otey qoteey qotal shedy yshdal dain okal daldy
+      2 dain shek daloky opchedy peshol chep ar otchy sal lkeey sar ain chedy
+      3 yshdain sheek cheoty eeokal chedy chckhy or orol okaiin eeal ot kar otar chal
+      4 ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+
+  recipes f103r, paragraph 2
+      5 pocharal okedar shedy oteey qokey lkar sheeky okalor shedy rkar okdy
+      6 ocheey dain shek okeedy okey shedy qokealdy shcthy qotedy ota san am
+      7 saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+
+
+## a_ram: (a) The frame alone: the first sign and the end, the inside thrown away.
+
+  f66r, lines 1 to 10
+     50 y   d·aiin  o·dy  o·dy  ch·p  ch·y  sh·dy  y·s  ch·d  o·s
+     51 o   s·r  sh·y  q·dar  o·l  o·dy  q·dy  q·l  o·dy  q·d
+     52 s   y·dy  ch·dy  cth·dy  q·s  ch·o  o·o  dy  ch·y  ch·dy  ch·y
+     53 sh  sh·dy  q·dy  ch·dy  ch·dy  q·l  ch·r  y·dy  dar  q·y  k·l  ar
+     54 y   q·dy  q·dy  q·dy  q·ar  sh·y  q·dy  o·dy  k·y
+     55 d   y·dy  ch·y  o·dy  ch·dy  q·y  d·y  ch·o  r·aiin
+     56 o   sh·l  o·aiin  sh·aiin
+     57 f   t·y  d·l  k·dy  q·dy  q·y  q·aiin  d·s  o·d
+     58 169 d·r  d·y  sh·y  q·y  sh·r  ch·y  dar  o·y  sh·dy  y·l
+     59 x   q·o  ch·y  sh·y  d·dy  ch·a  r  sh·d  sh·r  d·d
+
+  baths f78r, paragraph 1
+      3 t·r  sh·dy  q·dy  q·dy  dy  q·l  o·y
+      4 q·dy  q·dy  sh·dy  t·dy  o·ar  o·dy  d·m
+      5 q·dy  ch·y  d·l  ch·dy  q·dy  q·aiin  o·dy
+      6 y·dy  q·l  d·l  sh·dy  q·dar  ch·y  o·r  d·r  o·r
+      7 q·l  o·dy  q·dy  q·dy  d·l  q·dy  q·dy  s
+      8 sh·dy  q·dy  o·ar  q·dy  sh·dy  y·dy  sh·dy  q·y
+      9 ch·dy  k·dy  q·dy  ch·d  q·aiin  ch·dy  q·dy  dy
+     10 sh·dy  d·dy  q·dy  o·dy  o·l  t·dy  o·y  o·n
+     11 q·y  o·dy  sh·y  q·dy  o·y  sh·dy  s·l  o·r
+     12 d·r  sh·dy  q·l  k·dy  o·dy  o·l  t·dy  ch·dy
+     13 q·dy  o·l  k·dy  q·aiin  o·dy  k·dy  t·l  dy  q·dy  dy
+     14 o·r  ch·y  o·r  ch·dy  d·l  k·dy  q·dy  q·n  o·l
+     15 ch·dy  q·dy  q·dy  o·dy  d·l  o·r  o·d  o·aiin
+     16 q·l  o·d  o·aiin  ch·d  ar  a·y
+     17 s·n  k·ar  k·dy  p·y  t·dy
+     18 o  l  ch·dy  q·aiin  dar  ar  o·aiin
+     19 y  ch·s  aiin  o·dy  q·aiin  ch·l
+     20 o·l  sh·dy  d·dy  q·dy
+     21 l·dy  q·aiin  ch·y  l·dy
+     22 ch·d  q·aiin  d·aiin  ch·dy  l·r
+     23 s·aiin  sh·r  o·dy  r·n  o·dy
+     24 q·dy  k·dy  q·y  q·dy  o·l
+     25 o·dy  k·l  l·aiin  o·y  r·aiin
+     26 o·l  sh·y  k·y  o·r  sh·dy  q·dar  aiin  a·l
+     27 d·aiin  ch·l  d·l  a·dy
+
+  baths f78r, paragraph 2
+     28 o·l  q·dy  k·l  t·l  o·e  y·y  o·dy  t·y
+     29 sh·y  o·l  k·dy  ch·y  d·aiin  o·y  q·r  o·y  d·aiin  ch·y  o·l
+     30 q·dy  q·y  d·aiin  o·aiin  d·l  ch·dy  o·l  ch·y  t·dy
+     31 o·dy  sh·y  q·dy  o·l  sh·dy  o·ar  o·dy  cth·dy
+     32 q·dy  ckh·dy  q·aiin  ch·dy  d·y  l·aiin  y·dy  o·y  dy
+     33 y·dy  d·aiin  y·dy  y  o·y  q·y  o·l  o·l  k·dy  d·y
+     34 sh·dy  q·dy  q·dy  q·y  dar  o·aiin  o  k·l  a·m
+     35 y  s·aiin  ch·y  q·aiin  ch·y  d·aiin  d·aiin  y  t·s  o·l  y
+     36 q·dy  l·dy  l·dy  q·l  s·aiin  ckh·aiin  o·r
+     37 o·l  o·l  s  aiin  sh·e  aiin  o·y
+     38 s·ar  aiin  o·dy  o·l  aiin  ch·dy
+     39 q·aiin  q·aiin  o·dy  l  k·dy
+     40 sh·dy  q·l  sh·dy  q·aiin  d
+     41 y·aiin  ch·dar  ch·dy  q·aiin  dy
+     42 d·aiin  ch·aiin  o·y  k·y
+     43 l·dy  p·dy  q·aiin  dar
+
+  recipes f103r, paragraph 1
+      1 ch·l  sh·dy  y·y  o·y  q·y  q·l  sh·dy  y·l  d·aiin  o·l  d·dy
+      2 d·aiin  sh·k  d·y  o·dy  p·l  ch·p  ar  o·y  s·l  l·y  s·ar  aiin  ch·dy
+      3 y·aiin  sh·k  ch·y  e·l  ch·dy  ch·y  o·r  o·l  o·aiin  e·l  o·t  k·ar  o·ar  ch·l
+      4 ch·dy  q·dy  o·dy  q·y  o·y  ch·dar  o·l  l·y  ch·y
+
+  recipes f103r, paragraph 2
+      5 p·l  o·dar  sh·dy  o·y  q·y  l·ar  sh·y  o·r  sh·dy  r·ar  o·dy
+      6 o·y  d·aiin  sh·k  o·dy  o·y  sh·dy  q·dy  sh·y  q·dy  o·a  s·n  a·m
+      7 s·aiin  ch·y  sh·s  o·dy  q·y  o·dy  q·dy  o·l  sh·dy
+
+
+## b_vysoky_a_konec: (b) The tall sign and the end; the start is the seam and goes away.
+
+  f66r, lines 1 to 10
+     50 y   aiin  t·dy  p·dy  p  f·y  dy  p·s  p·d  k·s
+     51 o   r  k·y  k·dar  k·l  k·dy  k·dy  k·l  k·dy  k·d
+     52 s   k·dy  dy  t·dy  k·s  o  k·o  dy  k·y  dy  k·y
+     53 sh  dy  t·dy  dy  dy  t·l  p·r  k·dy  dar  t·y  k·l  ar
+     54 y   k·dy  k·dy  k·dy  k·ar  k·y  k·dy  k·dy  k·y
+     55 d   k·dy  k·y  k·dy  k·dy  k·y  k·y  t·o  t·aiin
+     56 o   l  k·aiin  aiin
+     57 f   t·y  l  k·dy  k·dy  k·y  p·aiin  k·s  k·d
+     58 169 r  k·y  k·y  k·y  k·r  t·y  dar  k·y  dy  k·l
+     59 x   o  k·y  t·y  dy  t·a  r  d  k·r  d
+
+  baths f78r, paragraph 1
+      3 t·r  dy  p·dy  k·dy  dy  k·l  k·y
+      4 k·dy  k·dy  dy  t·dy  t·ar  k·dy  m
+      5 k·dy  k·y  l  dy  k·dy  k·aiin  k·dy
+      6 t·dy  t·l  l  dy  k·dar  t·y  t·r  r  r
+      7 k·l  t·dy  k·dy  k·dy  l  k·dy  k·dy  s
+      8 dy  k·dy  k·ar  k·dy  dy  k·dy  dy  k·y
+      9 dy  k·dy  k·dy  k·d  k·aiin  dy  t·dy  dy
+     10 dy  dy  k·dy  t·dy  t·l  t·dy  t·y  n
+     11 k·y  k·dy  t·y  t·dy  t·y  k·dy  k·l  r
+     12 r  k·dy  k·l  k·dy  t·dy  l  t·dy  k·dy
+     13 k·dy  l  k·dy  k·aiin  k·dy  k·dy  t·l  dy  t·dy  dy
+     14 r  k·y  r  k·dy  l  k·dy  k·dy  k·n  l
+     15 k·dy  k·dy  k·dy  k·dy  l  r  k·d  k·aiin
+     16 k·l  t·d  k·aiin  d  ar  y
+     17 n  k·ar  k·dy  p·y  t·dy
+     18 o  l  dy  k·aiin  dar  ar  k·aiin
+     19 y  s  aiin  k·dy  k·aiin  l
+     20 l  dy  dy  k·dy
+     21 dy  k·aiin  k·y  k·dy
+     22 d  k·aiin  aiin  k·dy  r
+     23 aiin  r  k·dy  n  k·dy
+     24 k·dy  k·dy  k·y  k·dy  l
+     25 k·dy  k·l  aiin  k·y  aiin
+     26 l  y  k·y  r  dy  dar  aiin  l
+     27 aiin  k·l  l  dy
+
+  baths f78r, paragraph 2
+     28 l  k·dy  k·l  t·l  k·e  f·y  f·dy  t·y
+     29 k·y  l  k·dy  k·y  aiin  t·y  k·r  k·y  aiin  y  l
+     30 k·dy  k·y  aiin  k·aiin  l  dy  l  t·y  t·dy
+     31 k·dy  k·y  k·dy  t·l  dy  t·ar  dy  t·dy
+     32 k·dy  k·dy  k·aiin  dy  k·y  k·aiin  k·dy  k·y  dy
+     33 t·dy  aiin  k·dy  y  y  k·y  k·l  l  k·dy  k·y
+     34 dy  k·dy  p·dy  k·y  dar  k·aiin  o  k·l  m
+     35 y  aiin  k·y  k·aiin  k·y  aiin  aiin  y  t·s  l  y
+     36 t·dy  dy  k·dy  l  aiin  k·aiin  r
+     37 l  l  s  aiin  e  aiin  y
+     38 ar  aiin  t·dy  l  aiin  dy
+     39 t·aiin  k·aiin  t·dy  l  k·dy
+     40 dy  l  dy  k·aiin  d
+     41 k·aiin  dar  dy  k·aiin  dy
+     42 aiin  f·aiin  p·y  k·y
+     43 dy  p·dy  k·aiin  dar
+
+  recipes f103r, paragraph 1
+      1 l  dy  t·y  t·y  t·y  t·l  dy  l  aiin  k·l  dy
+      2 aiin  k  k·y  p·dy  p·l  p  ar  t·y  l  k·y  ar  aiin  dy
+      3 aiin  k  t·y  k·l  dy  k·y  r  l  k·aiin  l  t  k·ar  t·ar  l
+      4 dy  k·dy  k·dy  k·y  k·y  dar  l  t·y  y
+
+  recipes f103r, paragraph 2
+      5 p·l  k·dar  dy  t·y  k·y  k·ar  k·y  k·r  dy  k·ar  k·dy
+      6 y  aiin  k  k·dy  k·y  dy  k·dy  t·y  t·dy  t·a  n  m
+      7 aiin  y  s  dy  k·y  k·dy  dy  l  dy
+
+
+## c_konec: (c) The end alone, as ring 4 carries it whole.
+
+  f66r, lines 1 to 10
+     50 y   aiin  dy  dy  p  y  dy  s  d  s
+     51 o   r  y  dar  l  dy  dy  l  dy  d
+     52 s   dy  dy  dy  s  o  o  dy  y  dy  y
+     53 sh  dy  dy  dy  dy  l  r  dy  dar  y  l  ar
+     54 y   dy  dy  dy  ar  y  dy  dy  y
+     55 d   dy  y  dy  dy  y  y  o  aiin
+     56 o   l  aiin  aiin
+     57 f   y  l  dy  dy  y  aiin  s  d
+     58 169 r  y  y  y  r  y  dar  y  dy  l
+     59 x   o  y  y  dy  a  r  d  r  d
+
+  baths f78r, paragraph 1
+      3 r  dy  dy  dy  dy  l  y
+      4 dy  dy  dy  dy  ar  dy  m
+      5 dy  y  l  dy  dy  aiin  dy
+      6 dy  l  l  dy  dar  y  r  r  r
+      7 l  dy  dy  dy  l  dy  dy  s
+      8 dy  dy  ar  dy  dy  dy  dy  y
+      9 dy  dy  dy  d  aiin  dy  dy  dy
+     10 dy  dy  dy  dy  l  dy  y  n
+     11 y  dy  y  dy  y  dy  l  r
+     12 r  dy  l  dy  dy  l  dy  dy
+     13 dy  l  dy  aiin  dy  dy  l  dy  dy  dy
+     14 r  y  r  dy  l  dy  dy  n  l
+     15 dy  dy  dy  dy  l  r  d  aiin
+     16 l  d  aiin  d  ar  y
+     17 n  ar  dy  y  dy
+     18 o  l  dy  aiin  dar  ar  aiin
+     19 y  s  aiin  dy  aiin  l
+     20 l  dy  dy  dy
+     21 dy  aiin  y  dy
+     22 d  aiin  aiin  dy  r
+     23 aiin  r  dy  n  dy
+     24 dy  dy  y  dy  l
+     25 dy  l  aiin  y  aiin
+     26 l  y  y  r  dy  dar  aiin  l
+     27 aiin  l  l  dy
+
+  baths f78r, paragraph 2
+     28 l  dy  l  l  e  y  dy  y
+     29 y  l  dy  y  aiin  y  r  y  aiin  y  l
+     30 dy  y  aiin  aiin  l  dy  l  y  dy
+     31 dy  y  dy  l  dy  ar  dy  dy
+     32 dy  dy  aiin  dy  y  aiin  dy  y  dy
+     33 dy  aiin  dy  y  y  y  l  l  dy  y
+     34 dy  dy  dy  y  dar  aiin  o  l  m
+     35 y  aiin  y  aiin  y  aiin  aiin  y  s  l  y
+     36 dy  dy  dy  l  aiin  aiin  r
+     37 l  l  s  aiin  e  aiin  y
+     38 ar  aiin  dy  l  aiin  dy
+     39 aiin  aiin  dy  l  dy
+     40 dy  l  dy  aiin  d
+     41 aiin  dar  dy  aiin  dy
+     42 aiin  aiin  y  y
+     43 dy  dy  aiin  dar
+
+  recipes f103r, paragraph 1
+      1 l  dy  y  y  y  l  dy  l  aiin  l  dy
+      2 aiin  k  y  dy  l  p  ar  y  l  y  ar  aiin  dy
+      3 aiin  k  y  l  dy  y  r  l  aiin  l  t  ar  ar  l
+      4 dy  dy  dy  y  y  dar  l  y  y
+
+  recipes f103r, paragraph 2
+      5 l  dar  dy  y  y  ar  y  r  dy  ar  dy
+      6 y  aiin  k  dy  y  dy  dy  y  dy  a  n  m
+      7 aiin  y  s  dy  y  dy  dy  l  dy
+
+
+## c2_koncovka: (c2) The ending alone as the project cuts it (sixteen endings); a word with none gives its last sign.
+
+  f66r, lines 1 to 10
+     50 y   aiin  eedy  edy  p  y  dy  s  d  s
+     51 o   r  ey  ar  al  edy  eedy  al  edy  d
+     52 s   edy  dy  dy  s  o  o  y  eey  edy  y
+     53 sh  dy  edy  dy  edy  al  or  dy  ar  ey  ol  ar
+     54 y   dy  dy  dy  ar  y  dy  edy  y
+     55 d   dy  eey  dy  dy  eey  y  o  aiin
+     56 o   ol  aiin  aiin
+     57 f   eey  ol  dy  dy  y  aiin  s  d
+     58 169 r  y  y  y  r  y  ar  eey  dy  ol
+     59 x   o  y  y  edy  a  r  d  r  d
+
+  baths f78r, paragraph 1
+      3 or  edy  edy  edy  y  ol  y
+      4 eedy  edy  edy  edy  ar  edy  am
+      5 edy  y  ol  edy  edy  ain  edy
+      6 eedy  al  ol  edy  ar  ey  or  or  r
+      7 al  edy  edy  edy  al  edy  edy  s
+      8 edy  edy  ar  edy  edy  edy  edy  y
+      9 edy  eedy  edy  d  ain  edy  edy  y
+     10 edy  eedy  eedy  edy  al  edy  ey  n
+     11 y  eedy  y  eedy  ey  edy  ol  r
+     12 or  edy  ol  dy  edy  l  edy  edy
+     13 edy  l  edy  ain  edy  edy  ol  y  eedy  y
+     14 r  y  r  dy  ol  edy  edy  n  l
+     15 edy  dy  edy  edy  al  r  d  ain
+     16 ol  d  ain  d  ar  y
+     17 n  ar  edy  ey  dy
+     18 o  l  edy  ain  ar  ar  ain
+     19 y  s  aiin  eedy  ain  l
+     20 l  edy  dy  dy
+     21 edy  ain  y  edy
+     22 d  ain  aiin  dy  r
+     23 ain  or  dy  n  eedy
+     24 eedy  edy  eey  edy  ol
+     25 eedy  ol  ain  eey  aiin
+     26 l  ey  y  r  edy  ar  ain  l
+     27 aiin  al  l  dy
+
+  baths f78r, paragraph 2
+     28 l  eedy  ol  al  e  ey  edy  y
+     29 y  l  edy  y  ain  y  or  y  ain  y  l
+     30 eedy  ey  aiin  ain  al  edy  al  y  edy
+     31 eedy  y  edy  al  edy  ar  edy  dy
+     32 edy  dy  ain  edy  y  ain  eedy  y  y
+     33 edy  aiin  edy  y  eey  eey  al  l  eedy  y
+     34 edy  eedy  edy  y  ar  aiin  o  al  am
+     35 y  ain  y  ain  y  aiin  aiin  y  s  l  y
+     36 edy  edy  edy  l  aiin  ain  r
+     37 al  l  s  aiin  e  aiin  y
+     38 ar  aiin  eedy  l  aiin  edy
+     39 aiin  aiin  edy  l  eedy
+     40 edy  l  edy  aiin  d
+     41 ain  ar  edy  ain  y
+     42 ain  aiin  y  y
+     43 edy  edy  aiin  ar
+
+  recipes f103r, paragraph 1
+      1 al  dy  y  ey  eey  al  edy  al  ain  al  dy
+      2 ain  k  y  edy  ol  p  ar  y  al  eey  ar  ain  edy
+      3 ain  k  y  al  edy  y  r  ol  aiin  al  t  ar  ar  al
+      4 edy  edy  edy  eey  ey  ar  l  y  y
+
+  recipes f103r, paragraph 2
+      5 al  ar  edy  eey  ey  ar  y  or  edy  ar  dy
+      6 eey  ain  k  eedy  ey  edy  dy  y  edy  a  n  am
+      7 aiin  ey  s  edy  eey  dy  edy  l  edy
+
+
+## e_konec_a_pocet_e: (e) One sign of the disk (the end) and the count of e as the number of the quarter: one unit.
+
+  f66r, lines 1 to 10
+     50 y   aiin0  dy2  dy1  p0  y1  dy0  s1  d0  s1
+     51 o   r0  y2  dar2  l0  dy1  dy2  l0  dy1  d0
+     52 s   dy1  dy0  dy0  s2  o2  o0  dy0  y3  dy1  y0
+     53 sh  dy0  dy1  dy0  dy1  l1  r1  dy0  dar0  y1  l0  ar0
+     54 y   dy2  dy1  dy1  ar0  y1  dy2  dy1  y0
+     55 d   dy2  y3  dy1  dy2  y2  y0  o0  aiin0
+     56 o   l1  aiin0  aiin1
+     57 f   y2  l0  dy0  dy1  y0  aiin0  s0  d0
+     58 169 r0  y0  y0  y0  r1  y0  dar0  y2  dy0  l0
+     59 x   o0  y1  y0  dy1  a1  r0  d1  r0  d0
+
+  baths f78r, paragraph 1
+      3 r1  dy1  dy1  dy1  dy0  l0  y0
+      4 dy2  dy1  dy1  dy1  ar0  dy1  m0
+      5 dy1  y1  l0  dy1  dy1  aiin0  dy1
+      6 dy2  l0  l0  dy1  dar1  y1  r0  r0  r0
+      7 l0  dy1  dy1  dy1  l0  dy1  dy1  s0
+      8 dy1  dy1  ar0  dy1  dy1  dy1  dy1  y0
+      9 dy1  dy2  dy1  d0  aiin0  dy1  dy1  dy0
+     10 dy1  dy2  dy2  dy1  l0  dy1  y1  n0
+     11 y0  dy2  y2  dy2  y1  dy1  l0  r0
+     12 r0  dy2  l0  dy1  dy1  l0  dy1  dy1
+     13 dy1  l0  dy1  aiin0  dy1  dy1  l0  dy0  dy2  dy0
+     14 r0  y1  r0  dy0  l0  dy1  dy2  n0  l0
+     15 dy1  dy0  dy1  dy1  l0  r0  d2  aiin0
+     16 l0  d1  aiin0  d1  ar0  y0
+     17 n0  ar0  dy1  y1  dy0
+     18 o0  l0  dy1  aiin0  dar0  ar0  aiin0
+     19 y0  s1  aiin0  dy2  aiin0  l0
+     20 l0  dy1  dy0  dy0
+     21 dy1  aiin0  y2  dy1
+     22 d1  aiin0  aiin0  dy0  r0
+     23 aiin0  r1  dy0  n0  dy2
+     24 dy2  dy1  y2  dy1  l0
+     25 dy2  l1  aiin0  y2  aiin0
+     26 l0  y1  y0  r0  dy1  dar2  aiin0  l0
+     27 aiin0  l0  l0  dy0
+
+  baths f78r, paragraph 2
+     28 l0  dy2  l0  l0  e2  y1  dy1  y0
+     29 y1  l0  dy1  y0  aiin0  y0  r0  y0  aiin0  y0  l0
+     30 dy2  y1  aiin0  aiin0  l0  dy1  l0  y0  dy1
+     31 dy2  y1  dy1  l0  dy1  ar0  dy1  dy0
+     32 dy1  dy0  aiin0  dy1  y0  aiin0  dy2  y0  dy0
+     33 dy1  aiin0  dy1  y0  y2  y2  l0  l0  dy2  y0
+     34 dy1  dy2  dy1  y0  dar0  aiin0  o0  l2  m0
+     35 y0  aiin0  y1  aiin0  y2  aiin0  aiin0  y0  s2  l0  y0
+     36 dy1  dy1  dy2  l0  aiin0  aiin0  r0
+     37 l0  l0  s0  aiin0  e2  aiin0  y0
+     38 ar0  aiin0  dy2  l0  aiin0  dy1
+     39 aiin0  aiin0  dy1  l0  dy2
+     40 dy1  l0  dy1  aiin0  d0
+     41 aiin0  dar0  dy1  aiin0  dy0
+     42 aiin0  aiin0  y0  y0
+     43 dy1  dy1  aiin0  dar0
+
+  recipes f103r, paragraph 1
+      1 l1  dy0  y1  y1  y2  l0  dy1  l0  aiin0  l0  dy0
+      2 aiin0  k1  y0  dy1  l1  p1  ar0  y0  l0  y2  ar0  aiin0  dy1
+      3 aiin0  k2  y1  l2  dy1  y0  r0  l0  aiin0  l2  t0  ar0  ar0  l0
+      4 dy1  dy1  dy1  y2  y1  dar0  l0  y0  y1
+
+  recipes f103r, paragraph 2
+      5 l0  dar1  dy1  y2  y1  ar0  y2  r0  dy1  ar0  dy0
+      6 y2  aiin0  k1  dy2  y1  dy1  dy1  y0  dy1  a0  n0  m0
+      7 aiin0  y1  s0  dy1  y2  dy2  dy1  l0  dy1
+
+
+## e2_konec_a_jadro: (e2) The end and the core (nothing, tall sign, bench, both) as the number of the quarter: one unit.
+
+  f66r, lines 1 to 10
+     50 y   aiin0  dy1  dy3  p3  y3  dy2  s3  d3  s1
+     51 o   r0  y3  dar1  l1  dy1  dy1  l1  dy1  d3
+     52 s   dy3  dy2  dy3  s1  o2  o3  dy0  y3  dy2  y3
+     53 sh  dy2  dy1  dy2  dy2  l1  r3  dy1  dar0  y1  l1  ar0
+     54 y   dy1  dy1  dy1  ar1  y3  dy1  dy1  y1
+     55 d   dy1  y3  dy1  dy3  y1  y1  o3  aiin1
+     56 o   l2  aiin1  aiin2
+     57 f   y3  l0  dy3  dy1  y3  aiin1  s1  d1
+     58 169 r2  y1  y3  y1  r3  y3  dar0  y1  dy2  l1
+     59 x   o0  y3  y3  dy2  a3  r0  d2  r3  d0
+
+  baths f78r, paragraph 1
+      3 r3  dy2  dy3  dy1  dy0  l1  y1
+      4 dy1  dy1  dy2  dy3  ar1  dy1  m0
+      5 dy3  y3  l0  dy2  dy1  aiin1  dy1
+      6 dy1  l1  l0  dy2  dar1  y3  r1  r0  r0
+      7 l1  dy1  dy1  dy1  l0  dy1  dy1  s0
+      8 dy2  dy1  ar1  dy1  dy2  dy1  dy2  y1
+      9 dy2  dy1  dy1  d3  aiin1  dy2  dy1  dy0
+     10 dy2  dy0  dy1  dy1  l1  dy1  y1  n0
+     11 y1  dy1  y3  dy1  y1  dy3  l1  r0
+     12 r0  dy3  l1  dy3  dy1  l0  dy1  dy3
+     13 dy1  l0  dy1  aiin1  dy1  dy1  l1  dy0  dy1  dy0
+     14 r0  y3  r0  dy3  l0  dy1  dy1  n1  l0
+     15 dy3  dy3  dy1  dy1  l0  r0  d1  aiin1
+     16 l1  d1  aiin1  d2  ar0  y0
+     17 n0  ar1  dy1  y3  dy3
+     18 o0  l0  dy2  aiin1  dar0  ar0  aiin1
+     19 y0  s2  aiin0  dy1  aiin1  l2
+     20 l0  dy2  dy2  dy3
+     21 dy2  aiin1  y3  dy1
+     22 d2  aiin1  aiin0  dy3  r0
+     23 aiin0  r2  dy3  n0  dy1
+     24 dy1  dy1  y1  dy1  l0
+     25 dy1  l1  aiin0  y1  aiin0
+     26 l0  y2  y1  r0  dy2  dar0  aiin0  l0
+     27 aiin0  l3  l0  dy0
+
+  baths f78r, paragraph 2
+     28 l0  dy1  l3  l3  e1  y3  dy3  y1
+     29 y3  l0  dy1  y3  aiin0  y1  r1  y1  aiin0  y2  l0
+     30 dy1  y1  aiin0  aiin1  l0  dy2  l0  y3  dy1
+     31 dy1  y3  dy1  l1  dy2  ar1  dy2  dy3
+     32 dy1  dy3  aiin1  dy2  y1  aiin1  dy1  y1  dy0
+     33 dy1  aiin0  dy1  y0  y2  y1  l1  l0  dy1  y1
+     34 dy2  dy1  dy3  y1  dar0  aiin1  o0  l1  m0
+     35 y0  aiin0  y3  aiin1  y3  aiin0  aiin0  y0  s1  l0  y0
+     36 dy3  dy2  dy3  l0  aiin0  aiin3  r0
+     37 l0  l0  s0  aiin0  e2  aiin0  y0
+     38 ar0  aiin0  dy1  l0  aiin0  dy2
+     39 aiin1  aiin1  dy1  l0  dy1
+     40 dy2  l0  dy2  aiin1  d0
+     41 aiin1  dar2  dy2  aiin1  dy0
+     42 aiin0  aiin3  y1  y1
+     43 dy2  dy3  aiin1  dar0
+
+  recipes f103r, paragraph 1
+      1 l2  dy2  y3  y1  y1  l1  dy2  l2  aiin0  l1  dy0
+      2 aiin0  k3  y1  dy3  l3  p3  ar0  y3  l0  y1  ar0  aiin0  dy2
+      3 aiin2  k3  y3  l1  dy2  y3  r0  l0  aiin1  l0  t1  ar1  ar1  l2
+      4 dy2  dy1  dy1  y1  y1  dar2  l0  y1  y2
+
+  recipes f103r, paragraph 2
+      5 l3  dar1  dy2  y1  y1  ar1  y3  r1  dy2  ar1  dy1
+      6 y2  aiin0  k3  dy1  y1  dy2  dy1  y3  dy1  a1  n0  m0
+      7 aiin0  y2  s2  dy2  y1  dy1  dy0  l0  dy2
+
+
+## e3_vysoky_a_pocet_e: (e3) The tall sign and the count of e right after it: one unit; a word with no tall sign gives a dash.
+
+  f66r, lines 1 to 10
+     50 y   -  t2  p0  p0  f0  -  p0  p0  k1
+     51 o   -  k1  k2  k0  k1  k2  k0  k1  k0
+     52 s   k0  -  t0  k2  -  k0  -  k2  -  k0
+     53 sh  -  t1  -  -  t1  p1  k0  -  t1  k0  -
+     54 y   k2  k1  k1  k0  k0  k2  k1  k0
+     55 d   k2  k2  k1  k1  k2  k0  t0  t0
+     56 o   -  k0  -
+     57 f   t0  -  k0  k1  k0  p0  k0  k0
+     58 169 -  k0  k0  k0  k0  t0  -  k2  -  k0
+     59 x   -  k0  t0  -  t0  -  -  k0  -
+
+  baths f78r, paragraph 1
+      3 t0  -  p0  k1  -  k0  k0
+      4 k2  k1  -  t0  t0  k1  -
+      5 k1  k0  -  -  k1  k0  k1
+      6 t2  t0  -  -  k1  t1  t0  -  -
+      7 k0  t1  k1  k1  -  k1  k1  -
+      8 -  k1  k0  k1  -  k1  -  k0
+      9 -  k2  k1  k0  k0  -  t1  -
+     10 -  -  k2  t1  t0  t1  t1  -
+     11 k0  k2  t0  t2  t1  k1  k0  -
+     12 -  k1  k0  k1  t1  -  t1  k1
+     13 k1  -  k1  k0  k1  k1  t0  -  t2  -
+     14 -  k0  -  k0  -  k1  k1  k0  -
+     15 k1  k0  k1  k1  -  -  k2  k0
+     16 k0  t1  k0  -  -  -
+     17 -  k0  k1  p0  t0
+     18 -  -  -  k0  -  -  k0
+     19 -  -  -  k2  k0  -
+     20 -  -  -  k0
+     21 -  k0  k0  k1
+     22 -  k0  -  k0  -
+     23 -  -  k0  -  k2
+     24 k2  k1  k2  k1  -
+     25 k2  k1  -  k2  -
+     26 -  -  k0  -  -  -  -  -
+     27 -  k0  -  -
+
+  baths f78r, paragraph 2
+     28 -  k2  k0  t0  k2  f0  f0  t0
+     29 k0  -  k1  k0  -  t0  k0  k0  -  -  -
+     30 k2  k1  -  k0  -  -  -  t0  t1
+     31 k2  k0  k1  t0  -  t0  -  t0
+     32 k1  k0  k0  -  k0  k0  k2  k0  -
+     33 t1  -  k1  -  -  k2  k0  -  k2  k0
+     34 -  k2  p0  k0  -  k0  -  k2  -
+     35 -  -  k0  k0  k0  -  -  -  t2  -  -
+     36 t0  -  k1  -  -  k0  -
+     37 -  -  -  -  -  -  -
+     38 -  -  t2  -  -  -
+     39 t0  k0  t1  -  k2
+     40 -  -  -  k0  -
+     41 k0  -  -  k0  -
+     42 -  f0  p0  k0
+     43 -  p0  k0  -
+
+  recipes f103r, paragraph 1
+      1 -  -  t1  t1  t2  t0  -  -  -  k0  -
+      2 -  k0  k0  p0  p1  p0  -  t0  -  k2  -  -  -
+      3 -  k0  t0  k0  -  k0  -  -  k0  -  t0  k0  t0  -
+      4 -  k1  k1  k2  k1  -  -  t0  -
+
+  recipes f103r, paragraph 2
+      5 p0  k1  -  t2  k1  k0  k0  k0  -  k0  k0
+      6 -  -  k0  k2  k1  -  k1  t0  t1  t0  -  -
+      7 -  -  -  -  k2  k2  -  -  -
+
+
+## f_kroky_k_ose: (f) The tall sign is a place of the row (k 7, t 11, p and f 9) and every e right after it a step toward
+
+  f66r, lines 1 to 10
+     50 y   ∅  f  f  f  f  ∅  f  f  m
+     51 o   ∅  m  f  k  m  f  k  m  k
+     52 s   k  ∅  t  f  ∅  k  ∅  f  ∅  k
+     53 sh  ∅  169  ∅  ∅  169  f  k  ∅  169  k  ∅
+     54 y   f  m  m  k  k  f  m  k
+     55 d   f  f  m  m  f  k  t  t
+     56 o   ∅  k  ∅
+     57 f   t  ∅  k  m  k  f  k  k
+     58 169 ∅  k  k  k  k  t  ∅  f  ∅  k
+     59 x   ∅  k  t  ∅  t  ∅  ∅  k  ∅
+
+  baths f78r, paragraph 1
+      3 t  ∅  f  m  ∅  k  k
+      4 f  m  ∅  t  t  m  ∅
+      5 m  k  ∅  ∅  m  k  m
+      6 f  t  ∅  ∅  m  169  t  ∅  ∅
+      7 k  169  m  m  ∅  m  m  ∅
+      8 ∅  m  k  m  ∅  m  ∅  k
+      9 ∅  f  m  k  k  ∅  169  ∅
+     10 ∅  ∅  f  169  t  169  169  ∅
+     11 k  f  t  f  169  m  k  ∅
+     12 ∅  m  k  m  169  ∅  169  m
+     13 m  ∅  m  k  m  m  t  ∅  f  ∅
+     14 ∅  k  ∅  k  ∅  m  m  k  ∅
+     15 m  k  m  m  ∅  ∅  f  k
+     16 k  169  k  ∅  ∅  ∅
+     17 ∅  k  m  f  t
+     18 ∅  ∅  ∅  k  ∅  ∅  k
+     19 ∅  ∅  ∅  f  k  ∅
+     20 ∅  ∅  ∅  k
+     21 ∅  k  k  m
+     22 ∅  k  ∅  k  ∅
+     23 ∅  ∅  k  ∅  f
+     24 f  m  f  m  ∅
+     25 f  m  ∅  f  ∅
+     26 ∅  ∅  k  ∅  ∅  ∅  ∅  ∅
+     27 ∅  k  ∅  ∅
+
+  baths f78r, paragraph 2
+     28 ∅  f  k  t  f  f  f  t
+     29 k  ∅  m  k  ∅  t  k  k  ∅  ∅  ∅
+     30 f  m  ∅  k  ∅  ∅  ∅  t  169
+     31 f  k  m  t  ∅  t  ∅  t
+     32 m  k  k  ∅  k  k  f  k  ∅
+     33 169  ∅  m  ∅  ∅  f  k  ∅  f  k
+     34 ∅  f  f  k  ∅  k  ∅  f  ∅
+     35 ∅  ∅  k  k  k  ∅  ∅  ∅  f  ∅  ∅
+     36 t  ∅  m  ∅  ∅  k  ∅
+     37 ∅  ∅  ∅  ∅  ∅  ∅  ∅
+     38 ∅  ∅  f  ∅  ∅  ∅
+     39 t  k  169  ∅  f
+     40 ∅  ∅  ∅  k  ∅
+     41 k  ∅  ∅  k  ∅
+     42 ∅  f  f  k
+     43 ∅  f  k  ∅
+
+  recipes f103r, paragraph 1
+      1 ∅  ∅  169  169  f  t  ∅  ∅  ∅  k  ∅
+      2 ∅  k  k  f  f  f  ∅  t  ∅  f  ∅  ∅  ∅
+      3 ∅  k  t  k  ∅  k  ∅  ∅  k  ∅  t  k  t  ∅
+      4 ∅  m  m  f  m  ∅  ∅  t  ∅
+
+  recipes f103r, paragraph 2
+      5 f  m  ∅  f  m  k  k  k  ∅  k  k
+      6 ∅  ∅  k  f  m  ∅  m  t  169  t  ∅  ∅
+      7 ∅  ∅  ∅  ∅  f  f  ∅  ∅  ∅
+
+
+## g_vnitrek: (g) The opposite of the frame: the start (the seam) and the end go away, what is left inside is one unit.
+
+  f66r, lines 1 to 10
+     50 y   -  tee  pche  cha  chefch  shd  pche  cholpch  kedal
+     51 o   ai  sheke  kee  ka  ke  kee  ka  ke  ksh
+     52 s   kshe  cha  cth  kee  chee  kch  -  chekee  che  chckh
+     53 sh  sh  te  ch  che  teda  chcpheo  ka  -  te  ko  -
+     54 y   keeo  keo  keo  k  shek  keeo  ke  kodar
+     55 d   keeo  choekee  keo  chekeo  kee  yk  chcth  rot
+     56 o   sheo  k  sheod
+     57 f   tocphee  o  kcho  keo  ksh  p  airykoda  ky
+     58 169 sholdaii  alk  shk  k  shekai  chot  -  kee  sh  ko
+     59 x   -  chek  shcth  alalshe  chet  -  sheo  shokaii  ar
+
+  baths f78r, paragraph 1
+      3 tshedo  she  pche  ke  -  ko  k
+      4 kee  ke  she  tche  t  lke  a
+      5 ckhe  chek  o  che  ke  k  lke
+      6 tee  ta  o  she  ke  chcthe  to  o  -
+      7 ka  te  ke  ke  a  ke  ke  -
+      8 she  ke  k  ke  she  ke  she  k
+      9 che  kee  ke  chckh  k  che  te  -
+     10 she  ee  kee  te  ta  te  te  loii
+     11 k  kee  sheet  tee  te  shckhe  oko  -
+     12 o  sheke  ko  kech  te  -  te  chckhe
+     13 ke  -  ke  k  ke  ke  to  -  tee  -
+     14 -  checkh  -  chckh  o  ke  kede  ka  -
+     15 chckhe  kch  ke  ke  a  -  kee  lk
+     16 ko  te  k  che  -  alor
+     17 oii  k  ke  pche  tchdolt
+     18 -  -  che  k  -  -  k
+     19 -  che  -  kee  k  ch
+     20 -  she  alsh  kych
+     21 lche  k  cheek  loke
+     22 che  k  -  chckh  l
+     23 -  sheo  lkch  roii  kee
+     24 kee  ke  kee  ke  lo
+     25 kee  keo  lor  lkee  r
+     26 -  she  kar  -  she  ee  -  an
+     27 -  chckha  aii  al
+
+  baths f78r, paragraph 2
+     28 -  kee  kcho  tcha  lke  fche  fche  tal
+     29 shek  -  ke  chckh  -  t  ko  k  -  ch  -
+     30 kee  ke  -  lk  a  che  lolda  chcht  te
+     31 lkee  sheckh  ke  ta  she  t  lche  cth
+     32 ke  ckh  k  che  alk  lk  kee  kal  -
+     33 te  -  ke  -  lshee  kee  ka  -  kee  yk
+     34 she  kee  pche  kal  -  k  -  keea  a
+     35 -  -  checkh  k  cheek  -  -  -  tee  -  -
+     36 tche  lche  lchedyke  -  -  ckh  -
+     37 sa  -  -  -  she  -  l
+     38 -  -  tee  -  -  che
+     39 t  k  te  -  kee
+     40 she  -  she  k  -
+     41 k  ch  che  k  -
+     42 -  chf  pal  kotal
+     43 lche  pche  k  -
+
+  recipes f103r, paragraph 1
+      1 cheda  sh  techypch  te  tee  ta  she  shda  -  ka  al
+      2 -  she  alok  pche  pesho  che  -  tch  a  lkee  -  -  che
+      3 shd  shee  cheot  eeoka  che  chckh  -  ro  k  eea  -  k  t  cha
+      4 che  ke  ke  kee  ke  ch  -  lot  chedaral
+
+  recipes f103r, paragraph 2
+      5 pochara  ke  she  tee  ke  lk  sheek  kalo  she  rk  k
+      6 chee  -  she  kee  ke  she  keal  shcth  te  t  a  a
+      7 -  che  sh  lshe  kee  keeo  e  -  she
+
+
+## h_vse_z_kotouce: (h) Every sign of the word that ring 4 carries as a sign of its own (o l d r k m f p t y s, aiin, ar); what
+
+  f66r, lines 1 to 10
+     50 y   d·aiin  o·t·d·y  o·p·d·y  p  f·y  d·d·y  y·p·s  o·l·p·d  o·k·d·l·s
+     51 o   s·r  k·y  o·k·d·ar  o·k·l  o·k·d·y  o·k·d·y  o·k·l  o·k·d·y  o·k·d
+     52 s   y·k·d·y  d·y  t·d·y  o·k·s  o  o·k·o  d·y  k·y  d·y  k·y
+     53 sh  d·y  o·t·d·y  d·y  d·y  o·t·d·l  p·o·r  y·k·d·y  d·ar  o·t·y  k·o·l  ar
+     54 y   o·k·o·d·y  o·k·o·d·y  o·k·o·d·y  o·k·ar  k·y  o·k·o·d·y  o·k·d·y  k·o·d·ar·y
+     55 d   y·k·o·d·y  o·k·y  o·k·o·d·y  k·o·d·y  o·k·y  d·y·k·y  t·o  r·o·t·aiin
+     56 o   o·l  o·k·aiin  o·d·aiin
+     57 f   t·o·p·y  d·o·l  k·o·d·y  o·k·o·d·y  o·k·y  o·p·aiin  d·r·y·k·o·d·s  o·k·y·d
+     58 169 d·o·l·d·r  d·l·k·y  k·y  o·k·y  k·r  o·t·y  d·ar  o·k·y  d·y  y·k·o·l
+     59 x   o  k·y  t·y  d·l·l·d·y  t  r  o·d  o·k·r  d·ar·d
+
+  baths f78r, paragraph 1
+      3 t·d·o·r  d·y  o·p·d·y  o·k·d·y  d·y  o·k·o·l  o·k·y
+      4 o·k·d·y  o·k·d·y  d·y  t·d·y  o·t·ar  o·l·k·d·y  d·m
+      5 k·d·y  k·y  d·o·l  d·y  o·k·d·y  o·k·aiin  o·l·k·d·y
+      6 y·t·d·y  o·t·l  d·o·l  d·y  o·k·d·ar  t·y  o·t·o·r  d·o·r  o·r
+      7 o·k·l  o·t·d·y  o·k·d·y  o·k·d·y  d·l  o·k·d·y  o·k·d·y  s
+      8 d·y  o·k·d·y  o·k·ar  o·k·d·y  d·y  y·k·d·y  d·y  o·k·y
+      9 d·y  k·d·y  o·k·d·y  k·d  o·k·aiin  d·y  o·t·d·y  d·y
+     10 d·y  d·d·y  o·k·d·y  o·t·d·y  o·t·l  t·d·y  o·t·y  o·l·o
+     11 o·k·y  o·k·d·y  t·y  o·t·d·y  o·t·y  k·d·y  s·o·k·o·l  o·r
+     12 d·o·r  k·d·y  o·k·o·l  k·d·y  o·t·d·y  o·l  t·d·y  k·d·y
+     13 o·k·d·y  o·l  k·d·y  o·k·aiin  o·k·d·y  k·d·y  t·o·l  d·y  o·t·d·y  d·y
+     14 o·r  k·y  o·r  k·d·y  d·o·l  k·d·y  o·k·d·d·y  o·k  o·l
+     15 k·d·y  o·k·d·y  o·k·d·y  o·k·d·y  d·l  o·r  o·k·d  o·l·k·aiin
+     16 o·k·o·l  o·t·d  o·k·aiin  d  ar  l·o·r·y
+     17 s·o  k·ar  k·d·y  p·y  t·d·o·l·t·d·y
+     18 o  l  d·y  o·k·aiin  d·ar  ar  o·k·aiin
+     19 y  s  aiin  o·k·d·y  o·k·aiin  l
+     20 o·l  d·y  d·l·d·y  o·k·y·d·y
+     21 l·d·y  o·k·aiin  k·y  l·o·k·d·y
+     22 d  o·k·aiin  d·aiin  k·d·y  l·r
+     23 s·aiin  o·r  o·l·k·d·y  r·o  o·k·d·y
+     24 o·k·d·y  k·d·y  o·k·y  o·k·d·y  o·l·o·l
+     25 o·k·d·y  k·o·l  l·o·r·aiin  o·l·k·y  r·aiin
+     26 o·l  y  k·ar·y  o·r  d·y  d·ar  aiin  l
+     27 d·aiin  k·l  d·l  l·d·y
+
+  baths f78r, paragraph 2
+     28 o·l  o·k·d·y  k·o·l  t·l  o·l·k  y·f·y  o·f·d·y  t·l·y
+     29 k·y  o·l  k·d·y  k·y  d·aiin  o·t·y  o·k·o·r  o·k·y  d·aiin  y  o·l
+     30 o·k·d·y  o·k·y  d·aiin  o·l·k·aiin  d·l  d·y  o·l·o·l·d·l  t·y  t·d·y
+     31 o·l·k·d·y  k·y  o·k·d·y  o·t·l  d·y  o·t·ar  o·l·d·y  t·d·y
+     32 o·k·d·y  k·d·y  o·k·aiin  d·y  d·l·k·y  l·k·aiin  y·k·d·y  o·k·l·y  d·y
+     33 y·t·d·y  d·aiin  y·k·d·y  y  o·l·y  o·k·y  o·k·l  o·l  k·d·y  d·y·k·y
+     34 d·y  o·k·d·y  o·p·d·y  o·k·l·y  d·ar  o·k·aiin  o  k·l  m
+     35 y  s·aiin  k·y  o·k·aiin  k·y  d·aiin  d·aiin  y  t·s  o·l  y
+     36 o·t·d·y  l·d·y  l·d·y·k·d·y  o·l  s·aiin  k·aiin  o·r
+     37 o·s·l  o·l  s  aiin  ∅  aiin  o·l·y
+     38 s·ar  aiin  o·t·d·y  o·l  aiin  d·y
+     39 o·t·aiin  o·k·aiin  o·t·d·y  l  k·d·y
+     40 d·y  o·l  d·y  o·k·aiin  d
+     41 y·k·aiin  d·ar  d·y  o·k·aiin  d·y
+     42 d·aiin  f·aiin  o·p·l·y  k·o·t·l·y
+     43 l·d·y  p·d·y  o·k·aiin  d·ar
+
+  recipes f103r, paragraph 1
+      1 d·l  d·y  y·t·y·p·y  o·t·y  o·t·y  o·t·l  d·y  y·d·l  d·aiin  o·k·l  d·l·d·y
+      2 d·aiin  k  d·l·o·k·y  o·p·d·y  p·o·l  p  ar  o·t·y  s·l  l·k·y  s·ar  aiin  d·y
+      3 y·d·aiin  k  o·t·y  o·k·l  d·y  k·y  o·r  o·r·o·l  o·k·aiin  l  o·t  k·ar  o·t·ar  l
+      4 d·y  o·k·d·y  o·k·d·y  o·k·y  o·k·y  d·ar  o·l  l·o·t·y  d·ar·l·y
+
+  recipes f103r, paragraph 2
+      5 p·o·ar·l  o·k·d·ar  d·y  o·t·y  o·k·y  l·k·ar  k·y  o·k·l·o·r  d·y  r·k·ar  o·k·d·y
+      6 o·y  d·aiin  k  o·k·d·y  o·k·y  d·y  o·k·l·d·y  t·y  o·t·d·y  o·t  s  m
+      7 s·aiin  y  s  o·l·d·y  o·k·y  o·k·o·d·y  o·d·y  o·l  d·y

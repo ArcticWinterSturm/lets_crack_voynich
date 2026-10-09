@@ -50,6 +50,7 @@ ALL_RINGS = ("prstenec1", "prstenec3", "prstenec4")
 VARIANTS = (("ring 4", (INNER,)), ("rings 1, 3 and 4", ALL_RINGS))
 NUMBERED = ("169v", "170", "171", "172")
 NUMBERS_OF_LEAF = ("169", "172", "195")
+HUB = "171"
 QUARTER = 17
 QUARTERS = 4
 PLACES = 68
@@ -96,6 +97,8 @@ def main() -> None:
         ("all signs under the numbers of one quarter, ring 4", one_quarter),
         ("two signs under the same number in different quarters", another_quarter),
         ("two signs under the same number in opposite quarters", opposite_quarter),
+        (f"two signs under {HUB} in different quarters", another_quarter_of_hub),
+        (f"two signs under {HUB} in opposite quarters", opposite_quarter_of_hub),
     )
 
     print("== the counts with ring 4 turned by so many places of the row (0 is the wheel as drawn) ==")
@@ -135,6 +138,18 @@ def another_quarter(blocks: Blocks, inner: Cells, every: Cells) -> int:
 
 def opposite_quarter(blocks: Blocks, inner: Cells, every: Cells) -> int:
     return count_across(blocks, every, OPPOSITE)
+
+
+def another_quarter_of_hub(blocks: Blocks, inner: Cells, every: Cells) -> int:
+    return count_across(blocks, under_hub(every), None)
+
+
+def opposite_quarter_of_hub(blocks: Blocks, inner: Cells, every: Cells) -> int:
+    return count_across(blocks, under_hub(every), OPPOSITE)
+
+
+def under_hub(cells: Cells) -> Cells:
+    return {sign: {place for place in places if place[0] == HUB} for sign, places in cells.items()}
 
 
 def row_signs(wheel: virtual.Wheel) -> list[str]:
@@ -222,11 +237,14 @@ def paragraphs_of_signs() -> list[int]:
     line goes with the line before it.
     """
     ends = leaf.paragraph_ends()
-    paragraphs, paragraph = [], 0
+    paragraphs, paragraph, before = [], 0, 0
     for block in decoding.blocks_of_leaf():
         for line in block.lines:
-            paragraphs.append(paragraph)
-            paragraph += line.locus in ends
+            if line.locus:
+                before = paragraph
+                paragraph += line.locus in ends
+
+            paragraphs.append(before)
 
     return paragraphs
 

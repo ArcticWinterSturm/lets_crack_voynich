@@ -1,0 +1,10 @@
+== within 2.5 degrees ==
+  as drawn under 171: words of f66r 6; groups of f49v 5 (192 a sign of its own), 5 (192 read r)
+  angle, 10000 wheels: six or more words of f66r at some place 177; f49v 192 a sign of its own: all five groups 626, one place with both 18; f49v 192 read r: all five groups 1039, one place with both 18
+  order, 10000 wheels: six or more words of f66r at some place 253; f49v 192 a sign of its own: all five groups 237, one place with both 10; f49v 192 read r: all five groups 375, one place with both 10
+
+== within 3.0 degrees ==
+  as drawn under 171: words of f66r 6; groups of f49v 5 (192 a sign of its own), 5 (192 read r)
+  angle, 10000 wheels: six or more words of f66r at some place 473; f49v 192 a sign of its own: all five groups 1354, one place with both 53; f49v 192 read r: all five groups 2166, one place with both 53
+  order, 10000 wheels: six or more words of f66r at some place 595; f49v 192 a sign of its own: all five groups 475, one place with both 40; f49v 192 read r: all five groups 759, one place with both 40
+

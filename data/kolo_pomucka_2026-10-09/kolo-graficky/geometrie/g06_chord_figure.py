@@ -110,9 +110,10 @@ def main() -> None:
     canvas.text(296, 460, "l | o v l", (0, 0, 0), 28)
     canvas.text(bearing - 14, 150, "ocfhor", (0, 0, 0), 26)
     canvas.text(bearing + 6, 330, "okear", (0, 0, 0), 26)
-    canvas.text(46, 1290, "axis", AXIS, 26)
-    canvas.text(20, 700, "single signs: o … y", LETTERS, 30)
-    canvas.text(228, 700, "words", WORDS, 30)
+    canvas.text(46, 1290, "kolmice přes střed", AXIS, 26)
+    canvas.text(20, 700, "jednotlivé znaky: o … y", LETTERS, 30)
+    canvas.text(228, 700, "slova", WORDS, 30)
+    canvas.pen.text((20, 16), "Růžově: přímka třemi tahy nakreslenými na začátku prstenců. Zeleně kroužek: položka s f. Červeně: položka s p.", fill=(0, 0, 0), font=zob.font(24), stroke_width=4, stroke_fill="white")
     path = geo.HERE / "obr_cara_zacatku.jpg"
     canvas.image.convert("RGB").save(path, quality=88)
     print(path, canvas.image.size)

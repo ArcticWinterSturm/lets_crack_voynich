@@ -66,7 +66,7 @@ def main() -> None:
         x, y = spot(point)
         pen.rectangle([x - 9, y - 9, x + 9, y + 9], outline=(200, 0, 0, 255), width=4)
         print(f"  {name:18s} {angle:6.1f} deg, {radius:4.0f} points")
-    pen.text((16, 12), "modrý kroužek: ruka uvnitř, u konce nápisu; oranžový: ruka u čtvrtého prstence; fialový: jednoruké postavy", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
+    pen.text((16, 12), "modrý kroužek: ruka uvnitř, u konce nápisu (modrá kružnice); oranžový: ruka u čtvrtého prstence (oranžová kružnice); fialový: ruka levé postavy", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
     pen.text((16, 42), "červený čtvereček: konec (začátek) nápisu; černě hranice čtvrtin; číslo je vzdálenost ruky od středu", fill=(0, 0, 0), font=zob.font(22), stroke_width=4, stroke_fill="white")
     path = geo.HERE / "obr_ruce.jpg"
     cut.convert("RGB").save(path, quality=88)

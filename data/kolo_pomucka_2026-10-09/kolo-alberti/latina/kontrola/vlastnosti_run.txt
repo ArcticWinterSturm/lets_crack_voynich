@@ -1,0 +1,104 @@
+## variant 1, ring 1 alone: 222 words, 37 different
+  first ten: vs karody karody okal l sos dal shkeal l soefchees
+  most written: vs 21, sar 17, l 16, okal 14, otey 11, qokar 10, shkeal 9, yty 9
+  the book knows 36 of the 37 different words (217 of 222 written)
+  of the different words of three signs and more the book knows 27 of 28; not known: dydas
+  build of the word: 194 of 222 break none of the rules; broken: a sign the book does not write 28
+  cores: other 112, k 60, none 46, ch 4
+  endings: - 75, al 35, ar 27, y 17, l 16, r 14, ey 13, am 7, dy 6, aiin 5
+  starts: - 97, o 46, d 31, s 29, qo 10, y 9
+  e in a word: 0: 174, 1: 35, 2: 10, 3: 3
+  seam, after the last sign the next word begins with: y -> o 9, v 8, s 6, d 5; n -> sh 2, a 1, v 1, o 1; r -> d 10, o 10, s 6, l 3; s -> o 10, d 7, sh 5, k 4; o -> d 1, v 1; l -> s 9, o 9, l 6, v 5
+  the last words of the lines: defo yty dshdy k vs sher l
+
+## variant 1, ring 3 alone: 222 words, 27 different
+  first ten: ofchey tchor tchor 172 aiin okeeod tchor aiin aiin o
+  most written: ofchey 22, aiin 22, yf 17, tchor 16, chedaiin 15, 172 14, deeodal 13, daiin 12
+  the book knows 26 of the 27 different words (208 of 222 written)
+  of the different words of three signs and more the book knows 16 of 17; not known: 172
+  build of the word: 197 of 222 break none of the rules; broken: a sign the book does not write 22, e or i on the edge 3
+  cores: other 142, none 52, kch 16, k 7, ch 5
+  endings: - 77, aiin 49, al 29, ey 22, or 16, ar 16, y 9, ol 2, l 2
+  starts: - 121, d 50, o 34, y 17
+  e in a word: 0: 140, 1: 58, 2: 21, 3: 3
+  seam, after the last sign the next word begins with: y -> o 6, d 6, t 5, 1 3; n -> d 15, a 10, y 8, o 4; r -> o 5, d 5, t 4, 1 4; s -> o 3, y 3, k 2, d 2; o -> o 4, d 3, sh 1, a 1; l -> a 8, d 5, o 5, t 5
+  the last words of the lines: o s k daro ofchey v aiin
+
+## variant 1, ring 4 alone: 222 words, 22 different
+  first ten: m teodar teodar sheky oteeody f teodar oteeody oteeody d
+  most written: oteeody 28, m 22, r 21, otodal 20, l 20, sheky 17, teodar 16, dar 13
+  the book knows 20 of the 22 different words (216 of 222 written)
+  of the different words of three signs and more the book knows 6 of 8; not known: 171 170
+  build of the word: 200 of 222 break none of the rules; broken: a sign the book does not write 22
+  cores: other 139, none 74, k 9
+  endings: - 67, ar 38, dy 28, y 23, r 21, al 20, l 20, aiin 5
+  starts: - 161, o 48, d 13
+  e in a word: 0: 161, 1: 33, 2: 28
+  seam, after the last sign the next word begins with: y -> o 12, r 9, l 8, t 5; n -> a 1, l 1, o 1, v 1; r -> t 12, o 7, sh 6, m 6; s -> r 2, l 1, m 1, o 1; o -> o 1; l -> o 14, x 4, m 4, t 3
+  the last words of the lines: y ar l l m l oteeody
+
+## variant 2, rule first: 64 words, 62 different
+  first ten: yoortoteeody moteeodyltldarl aiinloyrteodarfar tteodarodarteodarar aroteodarardar teodaroteeody tl lyfl lmrr dsmrf?
+  most written: otodaloteeodyteodarshekyoteeody 2, otodalsheky 2, yoortoteeody 1, moteeodyltldarl 1, aiinloyrteodarfar 1, tteodarodarteodarar 1, aroteodarardar 1, teodaroteeody 1
+  the book knows 3 of the 62 different words (3 of 64 written)
+  of the different words of three signs and more the book knows 0 of 59; not known: yoortoteeody moteeodyltldarl aiinloyrteodarfar tteodarodarteodarar aroteodarardar teodaroteeody lyfl lmrr dsmrf? dlyars rloteeodyotodalkrlok shekydarr darrdydaryar rtodartsteodardar teodaroteeodyotodal otodalssoteeodyteodar teodaraiinshekyshekyteodarshekyotoda
+  build of the word: 16 of 64 break none of the rules; broken: longer than nine signs 44, two gallows 41, n not at the end after i or a 10, a sign the book does not write 1
+  cores: other 63, k 1
+  endings: - 18, ar 12, dy 9, y 7, r 6, l 5, al 5, aiin 2
+  starts: - 38, o 11, s 7, y 4, d 4
+  e in a word: 0: 21, 1: 14, 2: 10, 3: 7, 4 and more: 12
+  seam, after the last sign the next word begins with: y -> s 4, a 3, sh 2, m 1; n -> none; r -> t 7, r 3, o 3, a 2; s -> r 2, k 1, t 1, l 1; o -> k 1, t 1; l -> o 5, l 2, a 1, s 1
+  the last words of the lines: dsmrf? otodaloteeodyteodarshekyoteeody soteeodyaiin teodaraiinteodarteodarshekyteodaroteeody arkorls aiindarlaiin teodarteodarteodarteodarrrotodalshekyteodarsheky
+
+## variant 2, rule round: 64 words, 64 different
+  first ten: yteodaromtoteeody ydarltsdarl daryoteeodyydteodarfar otodaldodaroteeodyar arodarr ls oteeodyteodar teodarsteodaro odardarsheky mtydss
+  most written: yteodaromtoteeody 1, ydarltsdarl 1, daryoteeodyydteodarfar 1, otodaldodaroteeodyar 1, arodarr 1, ls 1, oteeodyteodar 1, teodarsteodaro 1
+  the book knows 1 of the 64 different words (1 of 64 written)
+  of the different words of three signs and more the book knows 0 of 63; not known: yteodaromtoteeody ydarltsdarl daryoteeodyydteodarfar otodaldodaroteeodyar arodarr oteeodyteodar teodarsteodaro odardarsheky mtydss dyotodalaiins teodarrmotodalshekyslosheky oteeodydar aiinoteeodyd aiinymoteeodyaiindary shekymsotodaloteeodyaiintotodal otodaloto
+  build of the word: 13 of 64 break none of the rules; broken: longer than nine signs 48, two gallows 38, n not at the end after i or a 15
+  cores: other 64
+  endings: - 17, ar 13, y 10, l 8, dy 7, al 5, r 4
+  starts: - 29, o 14, d 11, y 6, s 4
+  e in a word: 0: 19, 1: 10, 2: 14, 3: 17, 4 and more: 4
+  seam, after the last sign the next word begins with: y -> d 4, o 3, m 2, a 2; n -> none; r -> t 6, a 3, o 2, l 2; s -> o 2, t 1, r 1; o -> o 1, y 1, s 1; l -> o 4, d 3, s 1, a 1
+  the last words of the lines: mtydss mteodartoteeodys ydf rdarotodallrteodaroteeody otodaloteeodylotodalteodarsheky syarl teodarlforrkdteodarm
+
+## variant 3, fill one: 178 words, 158 different
+  first ten: ykeeteodar oteeodykeeot otodalkeeoteeody ykedar otodalkeeor sod skeee darkeeeotodal teodarotodal aiinkeeeo
+  most written: otodalkeo 3, otodalkeeteodar 3, darkeotodal 3, fke 3, tkeot 2, ykeeeoteeody 2, otodalkeeotodal 2, oteeodykee 2
+  the book knows 22 of the 158 different words (22 of 178 written)
+  of the different words of three signs and more the book knows 17 of 152; not known: ykeeteodar oteeodykeeot otodalkeeoteeody otodalkeeor sod skeee darkeeeotodal teodarotodal aiinkeeeo ykeeof dkeeeol lot oteeodykeeod darkeee teodarkeeaiin otodalkeo okeeotodal tkeot tkeeoteeody otodalkeeteodar skeo dkeeot oteeodykeot darkee aiinkeeeor oteeodyod
+  build of the word: 52 of 178 break none of the rules; broken: two gallows 108, longer than nine signs 71, e or i on the edge 24, n not at the end after i or a 5, a sign the book does not write 3
+  cores: other 170, k 5, none 3
+  endings: - 69, ar 31, al 22, dy 18, or 10, ol 10, y 6, aiin 5, ey 4, eey 3
+  starts: - 84, o 46, d 22, y 15, s 11
+  e in a word: 0: 19, 1: 34, 2: 48, 3: 53, 4 and more: 24
+  seam, after the last sign the next word begins with: y -> o 9, t 5, d 4, k 3; n -> o 2, t 1, d 1; r -> o 11, t 10, s 5, y 4; s -> y 2, o 2, l 1, k 1; o -> o 3, t 3, d 2, y 1; l -> o 10, t 8, d 3, a 2
+  the last words of the lines: dkeeot arke yke fke yotodal kkeeeaiin otodalkeeedar
+
+## variant 3, fill both: 178 words, 166 different
+  first ten: yeteodar oteeodyeeeot otodaleoteeody yteeedar otodaleeeor speod sk darkeeotodal teodarpotodal aiinko
+  most written: darteeeotodal 3, ft 3, ykeeoteeody 2, oteeody 2, ypotodal 2, otodaleeeteodar 2, shekypeos 2, teodar 2
+  the book knows 19 of the 166 different words (21 of 178 written)
+  of the different words of three signs and more the book knows 14 of 153; not known: yeteodar oteeodyeeeot otodaleoteeody yteeedar otodaleeeor speod darkeeotodal teodarpotodal aiinko yof dkeeol lpot oteeodyeeod dark teodareaiin otodalteeeo oeotodal tteeeot teoteeody tteeot otodalteodar steeeo deot oteeodytot aiinkeeeor oteeodypeod ykeeoteeody 
+  build of the word: 66 of 178 break none of the rules; broken: two gallows 93, longer than nine signs 61, p or f before e 16, n not at the end after i or a 5, a sign the book does not write 3
+  cores: other 170, k 5, none 3
+  endings: - 65, ar 32, al 22, dy 20, or 10, ol 10, y 7, eey 5, aiin 5, ey 1
+  starts: - 82, o 46, d 22, y 16, s 12
+  e in a word: 0: 43, 1: 30, 2: 46, 3: 31, 4 and more: 28
+  seam, after the last sign the next word begins with: y -> o 9, t 6, d 5, k 3; n -> o 2, t 1, d 1; r -> o 11, t 8, s 5, d 4; s -> y 2, o 2, l 1, sh 1; o -> o 3, t 3, d 2, y 1; l -> o 10, t 8, l 3, d 3
+  the last words of the lines: deot art yt ft ypotodal kkaiin otodalkedar
+
+## variant 4, body and end: 222 words, 110 different
+  first ten: ofchey tchdy tchdy okr f okeeod tchf m aiin soefcheey
+  most written: aiin 13, ofchey 9, sar 7, daiin 7, okr 6, okal 6, tchdy 5, deeodal 5
+  the book knows 72 of the 110 different words (170 of 222 written)
+  of the different words of three signs and more the book knows 58 of 94; not known: tchf soefcheey eeetm deeodaiin lkeet ofchm deeodr tchl deeoddy deeody defy darl kedf dark ytt ofchd dkedd sdy chedr dkeddy dkedaiin ardy dshm shel ofcht chedo okl okm deeodar yts ofchl ott ofchs tcht eeetal soefcheet
+  build of the word: 208 of 222 break none of the rules; broken: two gallows 11, e or i on the edge 3
+  cores: other 113, none 55, k 33, kch 12, ch 9
+  endings: - 50, al 30, aiin 26, dy 23, ar 22, l 19, r 16, ey 10, y 10, edy 8
+  starts: - 87, d 53, o 52, s 20, y 10
+  e in a word: 0: 143, 1: 52, 2: 21, 3: 6
+  seam, after the last sign the next word begins with: y -> o 18, d 11, t 6, ch 5; n -> d 9, s 4, l 4, o 2; r -> o 10, ch 5, d 5, y 5; s -> o 3, d 2, e 1, sh 1; o -> d 4, o 2, y 1, a 1; l -> d 12, a 9, o 7, s 5
+  the last words of the lines: defy ytal dshm daro ofchl sher aiin
+

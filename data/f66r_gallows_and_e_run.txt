@@ -1,0 +1,32 @@
+ 1 y    p0    t2    p0    p0    f0    ·     p0    p0    k1      | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+ 2 o    ·     k1    k2    k0    k1    k2    k0    k1    k0      | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+ 3 s    k0    ·     T0    k2    ·     k0    k2    ·     K0      | ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+ 4 sh   ·     t1    ·     ·     t1    P1    k0    ·     t1k0    | shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+ 5 y    k2    k1    k1    k0    k0    k2    k1    k0      | qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+ 6 d    k2    k2    k1    k1    k2    k0    T0    t0      | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+ 7 o    ·     k0    ·       | dsheol okaiin sheodaiin
+ 8 f    t0P2  ·     k0    k1    k0    p0    k0    k0      | tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+ 9 169  ·     k0    k0    k0    k0    t0    ·     k2    ·     k0      | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+10 x    k0    T0    ·     t0    k0    K0    ·       | qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+11 air  ·     ·     ·     k0    p0    t0    k0      | shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+12 d    k0    k0    k0    ·     ·     ·     ·     k0    ·     k1      | qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+13 sh   ·     k0    ·     k0    ·     k0    ·       | ol cheeky daiir chky axor akarihy daiin
+14 y    p0f0  f0    t0    t0    f0    ·     ·     ·     f0      | pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+15 f    k0    ·     ·     k0    ·     k1    ·     ·     ·       | dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+16 f    ·     ·     k0    ·     k0    ·     ·     f0    ·     ·       | dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+17 y    ·     K1    ·     k0      | shor shckheody dalshedy qokoralshes
+18 d    p0    F0    f0    k1    k0    t0    ·     ·     ·       | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+19 s    ·     ·     ·     ·     ·     ·     ·     ·     ·       | sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+20 f    t0    k0    k0    ·     k0k0  k0    ·     k2    ·       | tosheo qokaldy oky ol kcheeky qoky dary okees oly
+21 c    t0    k1    ·     k1    ·     k2f0  ·     ·     ·     k1    ·       | todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+22 172  ·     ·     k0    ·     T1    ·     ·     k1    ·     k1      | saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+23 x    ·     t2    k2    T0    ·     k2    k1    ·       | sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+24 o    ·     t2    t0k0  K1    ·     ·     k0    ·       | ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+25 195  ·     ·     t0    t1    t0    ·     k0    t0      | ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+26 l    t0    ·     t1    p0    k1    t1    t0    T0    ·       | tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+27 r    ·     ·     T1    k1    ·     k0    T0    t0    t0      | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+28 t    k1    ·     k1    k0    k0    k0    ·     ·     k0    ·       | qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+29 o    ·     ·     ·     ·     ·     ·     k0    ·     ·       | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+30 x    ·     t2    k0    p0    k0    t0    P1      | sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+31 p    ·     ·     t1    ·     ·     T0    k1    k0    k0      | daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+32 d    ·     k2    t0    k0    K0      | lchey lkeedy chety shekaly shckhar

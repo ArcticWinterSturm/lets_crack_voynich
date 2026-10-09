@@ -1,0 +1,219 @@
+== where the signs of the leaf stand on the wheel ==
+  y    row q1 30°  row q2 121°  row q3 207°  row q4 291°  ring 1 101°  ring 3 98°  ring 4 32°  ring 4 113°  ring 4 153°
+  o    row q1 309°  row q2 47°  row q3 136°  row q4 221°  ring 1 352°  ring 1 41°  ring 1 252°  ring 1 282°  ring 3 357°  ring 3 28°  ring 4 301°  ring 4 99°
+  s    ring 1 98°  ring 3 92°  ring 4 24°  ring 4 137°  ring 4 282°
+  sh   ring 1 57°  ring 3 201°
+  d    row q1 319°  row q2 57°  row q3 146°  row q4 227°  ring 1 355°  ring 1 249°  ring 3 3°  ring 4 355°  ring 4 146°
+  f    row q1 350°  row q2 85°  row q3 175°  row q4 255°  ring 1 39°  ring 4 17°
+  169  row q1 357°  row q2 90°  row q3 181°  row q4 261°
+  x    row q1 336°  row q2 71°  row q3 160°  row q4 239°  ring 3 149°  ring 4 55°  ring 4 275°
+  air  ring 1 340°  ring 1 159°  ring 4 90°
+  c    row q1 35°  row q2 126°  row q3 211°  row q4 294°  ring 4 10°
+  172  row q1 42°  row q2 131°  row q3 217°  row q4 299°  ring 3 235°
+  195  row q1 42°  row q2 131°  row q3 217°  row q4 299°  ring 3 235°
+  l    row q1 314°  row q2 52°  row q3 141°  row q4 223°  ring 1 10°  ring 1 256°  ring 3 24°  ring 4 315°  ring 4 38°  ring 4 62°  ring 4 128°  ring 4 286°
+  r    row q1 325°  row q1 10°  row q2 61°  row q2 100°  row q3 151°  row q3 191°  row q4 231°  row q4 273°  ring 1 163°  ring 1 199°  ring 4 323°  ring 4 70°  ring 4 106°
+  t    row q1 4°  row q2 95°  row q3 186°  row q4 267°  ring 4 122°
+  p    row q1 350°  row q2 85°  row q3 175°  row q4 255°  ring 1 39°  ring 4 17°
+
+== the words of the wheel each line holds whole, and how far each stands from the sign of the line ==
+line  1  sign y    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      oteedy         okey       ring 1, quarter 1,    24°      5° from the sign  *
+      oteedy         otey       ring 1, quarter 2,   117°      4° from the sign  *
+      oteedy         okeey      ring 1, quarter 3,   206°      1° from the sign  *
+      oteedy         otey       ring 3, quarter 1,   321°     30° from the sign
+      opchedy        ofchey     ring 3, quarter 1,   336°     45° from the sign
+line  2  sign o    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+      qokeedar       kedar      ring 3, quarter 3,   214°      7° from the sign  *
+      okal           okal       ring 1, quarter 4,   236°     15° from the sign
+      okal           okal       ring 1, quarter 4,   244°      8° from the sign  *
+      okal           otal       ring 3, quarter 4,   273°      9° from the sign  *
+      okedy          okey       ring 1, quarter 1,    24°      3° from the sign  *
+      okedy          otey       ring 1, quarter 2,   117°     18° from the sign
+      okedy          okeey      ring 1, quarter 3,   206°     15° from the sign  *
+      okedy          otey       ring 3, quarter 1,   321°     12° from the sign  *
+      qokeedy        okey       ring 1, quarter 1,    24°      3° from the sign  *
+      qokeedy        otey       ring 1, quarter 2,   117°     18° from the sign
+      qokeedy        okeey      ring 1, quarter 3,   206°     15° from the sign  *
+      qokeedy        otey       ring 3, quarter 1,   321°     12° from the sign  *
+      qokal          okal       ring 1, quarter 4,   236°     15° from the sign
+      qokal          okal       ring 1, quarter 4,   244°      8° from the sign  *
+      qokal          otal       ring 3, quarter 4,   273°      9° from the sign  *
+      okedy          okey       ring 1, quarter 1,    24°      3° from the sign  *
+      okedy          otey       ring 1, quarter 2,   117°     18° from the sign
+      okedy          okeey      ring 1, quarter 3,   206°     15° from the sign  *
+      okedy          otey       ring 3, quarter 1,   321°     12° from the sign  *
+line  3  sign s    ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+      qokees         okees      ring 1, quarter 1,   347°     37° from the sign
+line  4  sign sh   shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+      qotedy         okey       ring 1, quarter 1,    24°     33° from the sign
+      qotedy         otey       ring 1, quarter 2,   117°     60° from the sign
+      qotedy         okeey      ring 1, quarter 3,   206°      5° from the sign  *
+      qotedy         otey       ring 3, quarter 1,   321°     96° from the sign
+      dar            dar        ring 4, quarter 3,   166°     35° from the sign
+line  5  sign y    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      qokeeody       oteeody    ring 4, quarter 4,   259°     32° from the sign
+      qokeody        oteeody    ring 4, quarter 4,   259°     32° from the sign
+      qokeody        oteeody    ring 4, quarter 4,   259°     32° from the sign
+      qokar          qokar      ring 1, quarter 4,   227°     20° from the sign
+      sheky          sheky      ring 4, quarter 4,   236°     29° from the sign
+      qokeeody       oteeody    ring 4, quarter 4,   259°     32° from the sign
+      okedy          okey       ring 1, quarter 1,    24°      5° from the sign  *
+      okedy          otey       ring 1, quarter 2,   117°      4° from the sign  *
+      okedy          okeey      ring 1, quarter 3,   206°      1° from the sign  *
+      okedy          otey       ring 3, quarter 1,   321°     30° from the sign
+line  6  sign d    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+      okeody         oteeody    ring 4, quarter 4,   259°     10° from the sign  *
+      qokeey         okey       ring 1, quarter 1,    24°     22° from the sign
+      qokeey         otey       ring 1, quarter 2,   117°     29° from the sign
+      qokeey         okeey      ring 1, quarter 3,   206°     21° from the sign
+      qokeey         otey       ring 3, quarter 1,   321°      2° from the sign  *
+      dyky           yty        ring 1, quarter 2,    92°     35° from the sign
+line  7  sign o    dsheol okaiin sheodaiin
+line  8  sign f    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+      qokeody        oteeody    ring 4, quarter 4,   259°      4° from the sign  *
+      qopaiin        opaiin     ring 1, quarter 3,   170°      5° from the sign  *
+line  9  sign 169  dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+      qoky           oty        ring 1, quarter 3,   146°     35° from the sign
+      dar            dar        ring 4, quarter 3,   166°     14° from the sign  *
+      okeey          okey       ring 1, quarter 1,    24°     28° from the sign
+      okeey          otey       ring 1, quarter 2,   117°     27° from the sign
+      okeey          okeey      ring 1, quarter 3,   206°     25° from the sign
+      okeey          otey       ring 3, quarter 1,   321°     35° from the sign
+line 10  sign x    qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+      qocheky        sheky      ring 4, quarter 4,   236°      3° from the sign  *
+line 11  sign air  shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+line 12  sign d    qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+      cheky          sheky      ring 4, quarter 4,   236°     10° from the sign  *
+      daiin          daiin      ring 3, quarter 1,   310°      9° from the sign  *
+      daiin          daiin      ring 3, quarter 4,   248°      1° from the sign  *
+      daiin          aiin       ring 3, quarter 4,   260°     11° from the sign  *
+      daiin          aiin       ring 4, quarter 1,   343°     12° from the sign  *
+      okedy          okey       ring 1, quarter 1,    24°     22° from the sign
+      okedy          otey       ring 1, quarter 2,   117°     29° from the sign
+      okedy          okeey      ring 1, quarter 3,   206°     21° from the sign
+      okedy          otey       ring 3, quarter 1,   321°      2° from the sign  *
+line 13  sign sh   ol cheeky daiir chky axor akarihy daiin
+      cheeky         sheky      ring 4, quarter 4,   236°     35° from the sign
+      daiir          daiir      ring 1, quarter 2,   108°     51° from the sign
+      daiin          daiin      ring 3, quarter 1,   310°    107° from the sign
+      daiin          daiin      ring 3, quarter 4,   248°     47° from the sign
+      daiin          aiin       ring 3, quarter 4,   260°     59° from the sign
+      daiin          aiin       ring 4, quarter 1,   343°     74° from the sign
+line 14  sign y    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+      qotar          qokar      ring 1, quarter 4,   227°     20° from the sign
+      dar            dar        ring 4, quarter 3,   166°     13° from the sign  *
+      odair          daiir      ring 1, quarter 2,   108°      5° from the sign  *
+line 15  sign f    dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+line 16  sign f    dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+line 17  sign y    shor shckheody dalshedy qokoralshes
+line 18  sign d    psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+      okeody         oteeody    ring 4, quarter 4,   259°     10° from the sign  *
+      ytarody        karody     ring 1, quarter 3,   187°     39° from the sign
+      dair           daiir      ring 1, quarter 2,   108°     38° from the sign
+line 19  sign s    sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+      daiin          daiin      ring 3, quarter 1,   310°     28° from the sign
+      daiin          daiin      ring 3, quarter 4,   248°     34° from the sign
+      daiin          aiin       ring 3, quarter 4,   260°     22° from the sign
+      daiin          aiin       ring 4, quarter 1,   343°     41° from the sign
+      daiin          daiin      ring 3, quarter 1,   310°     28° from the sign
+      daiin          daiin      ring 3, quarter 4,   248°     34° from the sign
+      daiin          aiin       ring 3, quarter 4,   260°     22° from the sign
+      daiin          aiin       ring 4, quarter 1,   343°     41° from the sign
+      dal            dal        ring 1, quarter 3,   179°     41° from the sign
+      dal            dal        ring 3, quarter 4,   227°     55° from the sign
+line 20  sign f    tosheo qokaldy oky ol kcheeky qoky dary okees oly
+      oky            oty        ring 1, quarter 3,   146°     29° from the sign
+      qoky           oty        ring 1, quarter 3,   146°     29° from the sign
+      okees          okees      ring 1, quarter 1,   347°      3° from the sign  *
+line 21  sign c    todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+line 22  sign 172  saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+      dal            dal        ring 1, quarter 3,   179°     38° from the sign
+      dal            dal        ring 3, quarter 4,   227°      8° from the sign  *
+      qokeody        oteeody    ring 4, quarter 4,   259°     24° from the sign
+line 23  sign x    sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+      oteedy         okey       ring 1, quarter 1,    24°     31° from the sign
+      oteedy         otey       ring 1, quarter 2,   117°     32° from the sign
+      oteedy         okeey      ring 1, quarter 3,   206°     34° from the sign
+      oteedy         otey       ring 3, quarter 1,   321°     14° from the sign  *
+line 24  sign o    ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+      qoteeod        okeeod     ring 3, quarter 1,    14°     14° from the sign  *
+      cheky          sheky      ring 4, quarter 4,   236°     16° from the sign
+line 25  sign 195  ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+      ydaiin         daiin      ring 3, quarter 1,   310°     12° from the sign  *
+      ydaiin         daiin      ring 3, quarter 4,   248°     13° from the sign  *
+line 26  sign l    tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+      oteody         oteeody    ring 4, quarter 4,   259°      3° from the sign  *
+      otey           okey       ring 1, quarter 1,    24°      1° from the sign  *
+      otey           otey       ring 1, quarter 2,   117°     11° from the sign  *
+      otey           okeey      ring 1, quarter 3,   206°     17° from the sign
+      otey           otey       ring 3, quarter 1,   321°      6° from the sign  *
+line 27  sign r    daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+      daiin          daiin      ring 3, quarter 1,   310°     13° from the sign  *
+      daiin          daiin      ring 3, quarter 4,   248°     17° from the sign
+      daiin          aiin       ring 3, quarter 4,   260°     13° from the sign  *
+      daiin          aiin       ring 4, quarter 1,   343°     18° from the sign
+      qokedy         okey       ring 1, quarter 1,    24°     14° from the sign  *
+      qokedy         otey       ring 1, quarter 2,   117°     11° from the sign  *
+      qokedy         okeey      ring 1, quarter 3,   206°      6° from the sign  *
+      qokedy         otey       ring 3, quarter 1,   321°      2° from the sign  *
+      qotal          okal       ring 1, quarter 4,   236°      5° from the sign  *
+      qotal          okal       ring 1, quarter 4,   244°     13° from the sign  *
+      qotal          otal       ring 3, quarter 4,   273°      1° from the sign  *
+line 28  sign t    qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+      qokey          okey       ring 1, quarter 1,    24°     21° from the sign
+      qokey          otey       ring 1, quarter 2,   117°      5° from the sign  *
+      qokey          okeey      ring 1, quarter 3,   206°     19° from the sign
+      qokey          otey       ring 3, quarter 1,   321°     42° from the sign
+      olkeol         lkeeol     ring 3, quarter 1,    39°     35° from the sign
+      qokal          okal       ring 1, quarter 4,   236°     31° from the sign
+      qokal          okal       ring 1, quarter 4,   244°     23° from the sign
+      qokal          otal       ring 3, quarter 4,   273°      6° from the sign  *
+      qoky           oty        ring 1, quarter 3,   146°     24° from the sign
+line 29  sign o    dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+      aiin           aiin       ring 3, quarter 4,   260°      8° from the sign  *
+      aiin           aiin       ring 4, quarter 1,   343°      9° from the sign  *
+line 30  sign x    sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+line 31  sign p    daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+      daiin          daiin      ring 3, quarter 1,   310°     40° from the sign
+      daiin          daiin      ring 3, quarter 4,   248°      7° from the sign  *
+      daiin          aiin       ring 3, quarter 4,   260°      6° from the sign  *
+      daiin          aiin       ring 4, quarter 1,   343°      7° from the sign  *
+      lkeol          lkeeol     ring 3, quarter 1,    39°      0° from the sign  *
+line 32  sign d    lchey lkeedy chety shekaly shckhar
+      chety          sheky      ring 4, quarter 4,   236°     10° from the sign  *
+
+== wheel words within 15° of the line's own sign, and of every other sign of the leaf ==
+  line  1  sign y    words  4   own 1   others 2 2 2 2 1 1 1 1 1 1 1 1 1 1 0
+  line  2  sign o    words  6   own 5   others 5 5 5 5 5 4 4 4 4 4 3 3 3 2 0
+  line  3  sign s    words  1   own 0   others 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0
+  line  4  sign sh   words  4   own 1   others 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1
+  line  5  sign y    words  6   own 1   others 5 5 5 4 3 3 3 3 3 3 2 1 1 1 0
+  line  6  sign d    words  5   own 2   others 3 3 3 3 3 2 2 2 2 1 1 1 1 1 1
+  line  7  sign o    words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line  8  sign f    words  2   own 2   others 2 2 2 1 1 1 1 1 1 0 0 0 0 0 0
+  line  9  sign 169  words  5   own 1   others 3 3 3 2 2 2 2 2 2 2 2 2 1 1 1
+  line 10  sign x    words  1   own 1   others 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0
+  line 11  sign air  words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line 12  sign d    words  6   own 3   others 3 3 3 3 3 2 2 2 2 1 1 1 1 1 1
+  line 13  sign sh   words  4   own 0   others 3 2 2 2 2 2 2 2 1 1 1 1 1 1 0
+  line 14  sign y    words  3   own 2   others 3 2 2 1 1 1 1 1 1 1 1 1 1 0 0
+  line 15  sign f    words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line 16  sign f    words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line 17  sign y    words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line 18  sign d    words  3   own 1   others 3 3 2 2 2 2 1 1 1 1 0 0 0 0 0
+  line 19  sign s    words  3   own 0   others 2 2 2 2 2 2 2 2 2 2 2 1 0 0 0
+  line 20  sign f    words  2   own 1   others 3 3 3 3 2 2 2 2 2 2 1 1 0 0 0
+  line 21  sign c    words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line 22  sign 172  words  2   own 1   others 2 2 2 2 2 2 2 2 1 1 0 0 0 0 0
+  line 23  sign x    words  3   own 1   others 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0
+  line 24  sign o    words  2   own 1   others 2 2 2 1 1 1 1 1 1 1 1 0 0 0 0
+  line 25  sign 195  words  1   own 1   others 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+  line 26  sign l    words  4   own 2   others 2 2 2 2 2 2 1 1 1 1 1 1 1 1 0
+  line 27  sign r    words  7   own 3   others 3 3 3 3 3 3 3 3 3 2 2 1 1 1 1
+  line 28  sign t    words  7   own 2   others 4 4 4 4 4 3 3 3 3 3 3 2 1 1 1
+  line 29  sign o    words  1   own 1   others 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0
+  line 30  sign x    words  0   own 0   others 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  line 31  sign p    words  3   own 2   others 2 2 2 2 2 1 1 1 1 1 1 1 1 1 0
+  line 32  sign d    words  1   own 1   others 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0
+  lines whose own sign gives at least as many as any other sign (and at least one): 11 of 25 with a wheel word

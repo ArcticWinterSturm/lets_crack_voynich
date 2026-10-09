@@ -1,0 +1,74 @@
+## show
+
+otočeno: nic, kolo stojí, jak je nakreslené
+
+  #    °  řada  | 1. prstenec        | 3. prstenec        | 4. prstenec       
+  0  309  o     | v                  | daiin              | v                 
+  1  314  l     | saly               |                    | l                 
+  2  319  d     |                    | otey               |                   
+  3  325  r     | soeos              |                    | r                 
+  4  330  v     |                    |                    | m                 
+  5  336  x     | vs                 | ofchey             |                   
+  6  341  k     | ar                 |                    | aiin              
+  7  345  m     | okees              |                    |                   
+  8  350  f     | o                  | shes               |                   
+  9  357  169v  | d                  | o                  | d                 
+ 10    4  t     | soefchees          | d                  | 170               
+ 11   10  r?    | l g                |                    | c                 
+ 12   17  170   | sos                | okeeod             | f                 
+ 13   24  171   | okey               | l                  | s                 
+ 14   30  y     |                    | o                  | y                 
+ 15   35  c     | defo               |                    | l                 
+ 16   42  172   | f o                | lkeeol             |                   
+ 17   47  o     | rkedam             |                    | k                 
+ 18   52  l     |                    |                    |                   
+ 19   57  d     | sh                 | dkedar             | x                 
+ 20   61  r     |                    |                    | l                 
+ 21   65  v     | ofol               |                    |                   
+ 22   71  x     | sar                | yf                 | r                 
+ 23   76  k     |                    |                    |                   
+ 24   79  m     | ddal               |                    | 171               
+ 25   85  f     |                    | aros               |                   
+ 26   90  169v  | yty                | s                  | ar                
+ 27   95  t     | s                  | y                  |                   
+ 28  100  r?    | y                  |                    | o                 
+ 29  106  170   | daiir              |                    | r?                
+ 30  114  171   | otey               | chedaiin           | y                 
+ 31  121  y     |                    |                    | t                 
+ 32  126  c     | dshdy              | k                  | l                 
+ 33  131  172   |                    |                    |                   
+ 34  136  o     | dkals              | eeety              | s                 
+ 35  141  l     |                    |                    |                   
+ 36  146  d     | oty                |                    | d                 
+ 37  151  r     | pchchy             | x                  |                   
+ 38  155  v     |                    |                    | y                 
+ 39  160  x     | a                  | deeodal            |                   
+ 40  166  k     | r                  |                    | dar               
+ 41  170  m     | opaiin             |                    |                   
+ 42  175  p     |                    | vo                 |                   
+ 43  181  169v  | dal                |                    |                   
+ 44  186  t     | karody             |                    | teodar            
+ 45  191  r?    |                    | tchor              |                   
+ 46  195  170   | v                  |                    |                   
+ 47  201  171   | r                  | sh                 |                   
+ 48  207  y     | okeey              |                    |                   
+ 49  211  c     |                    | kedar              | otodal            
+ 50  217  172   | daram              |                    |                   
+ 51  221  o     |                    |                    |                   
+ 52  223  l     |                    |                    |                   
+ 53  227  d     | qokar              | dal                |                   
+ 54  231  r     |                    |                    |                   
+ 55  236  v     | okal               | 172                | sheky             
+ 56  239  x     |                    |                    |                   
+ 57  244  k     | okal               |                    |                   
+ 58  248  m     | d                  | daiin              |                   
+ 59  255  p     | o l                |                    |                   
+ 60  261  169v  | shkeal             | aiin               | oteeody           
+ 61  267  t     |                    |                    |                   
+ 62  273  r?    | dydas              | otal               | x                 
+ 63  279  170   |                    |                    |                   
+ 64  285  171   | o k                | daro               | s l               
+ 65  291  y     | sher               |                    |                   
+ 66  294  c     |                    | v                  |                   
+ 67  299  172   | saiin              |                    | o                 
+
