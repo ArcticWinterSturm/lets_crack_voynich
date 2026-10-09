@@ -1,0 +1,47 @@
+ring 4 turned by +21.6
+ring 4 item -> row sign above it: as drawn | set on o,y
+  o        172 r?           | r y
+  v        o                | v
+  l        l c r c 171      | x r f r o
+  r        r x 170          | m 169v c
+  m        v                | f
+  aiin     k                | t
+  d        169v d           | 170 k
+  170      t                | 171
+  c        r?               | y
+  f        170              | 172
+  s        171 o 171        | o x _
+  y        y 171 v          | l o p
+  k        o                | x
+  x        d r?             | k c
+  171      m                | r?
+  ar       169v             | 171
+  t        y                | l
+  dar      k                | t
+  teodar   t                | y
+  otodal   c                | v
+  sheky    v                | 169v
+  oteeody  169v             | 170
+
+line 1
+  pdaiin    off: p d   rest: aiin             -> t
+  oteedy    off: o     rest: t e e d y        -> l (e) (e) k o
+  opchedy   off: o     rest: p ch e d y       -> (p) (ch) (e) k o
+  chap      off: -     rest: ch a p           -> (ch) (a) (p)
+  chefchy   off: -     rest: ch e f ch y      -> (ch) (e) 172 (ch) o
+  shddy     off: -     rest: sh d d y         -> (sh) k k o
+  ypches    off: y     rest: p ch e s         -> (p) (ch) (e) x
+  cholpchd  off: -     rest: ch o l p ch d    -> (ch) r r (p) (ch) k
+  okedals   off: o     rest: k e d a l s      -> x (e) k (a) r x
+
+line 2
+  sair      off: s     rest: a i r            -> (a) (i) c
+  shekey    off: -     rest: sh e k e y       -> (sh) (e) x (e) o
+  qokeedar  off: qo    rest: k e e dar        -> x (e) (e) t
+  okal      off: o     rest: k a l            -> x (a) r
+  okedy     off: o     rest: k e d y          -> x (e) k o
+  qokeedy   off: qo    rest: k e e d y        -> x (e) (e) k o
+  qokal     off: qo    rest: k a l            -> x (a) r
+  okedy     off: o     rest: k e d y          -> x (e) k o
+  qokshd    off: qo    rest: k sh d           -> x (sh) k
+

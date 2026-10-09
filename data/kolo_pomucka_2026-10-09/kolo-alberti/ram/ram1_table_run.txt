@@ -1,0 +1,100 @@
+quarter bounds (degrees): 304.3 44.7 134.1 219.1
+
+prstenec1
+  Q1: v@309 saly@316 soeos@327 vs@334 ar@340 okees@347 o@352 d@355 soefchees@3 l@10 g@13 sos@18 okey@24 defo@33 f@39 o@41
+  Q2: rkedam@48 sh@57 ofol@64 sar@72 ddal@82 yty@92 s@98 y@101 daiir@108 otey@117 dshdy@127
+  Q3: dkals@138 oty@146 pchchy@152 a@159 r@163 opaiin@170 dal@179 karody@187 v@196 r@199 okeey@206 daram@216
+  Q4: qokar@227 okal@236 okal@244 d@249 o@252 l@256 shkeal@263 dydas@275 o@282 k@286 sher@292 saiin@302
+
+prstenec3
+  Q1: daiin@310 otey@321 ofchey@336 shes@349 o@357 d@3 okeeod@14 l@24 o@28 lkeeol@39
+  Q2: dkedar@56 yf@71 aros@83 s@92 y@98 chedaiin@111 k@126
+  Q3: eeety@136 x@149 deeodal@162 vo@176 tchor@189 sh@201 kedar@214
+  Q4: dal@227 172@235 daiin@248 aiin@260 otal@273 daro@285 v@294
+
+prstenec4
+  Q1: v@307 l@315 r@323 m@330 aiin@343 d@355 170@2 c@10 f@17 s@24 y@32 l@38
+  Q2: k@47 x@55 l@62 r@70 171@80 ar@90 o@99 r?@106 y@113 t@122 l@128
+  Q3: s@137 d@146 y@153 dar@166 teodar@186 otodal@213
+  Q4: o@301 sheky@236 oteeody@259 x@275 s@282 l@286
+
+T2: marks and word on rings 1 and 3
+ring Q  marks      word       glyphs             mark glyphs in word (place)        fill
+3    1  o d        okeeod     o k e e o d        o@1/6 o@5/6 d@6/6                  ·kee··
+       ray of the marks: 1: soefchees | 2: 169v t | 4: d 170 | centre: ·
+       ray of the word : 1: soefchees l g sos | 2: r? 170 | 4: c f | centre: ·
+3    1  l o        lkeeol     l k e e o l        l@1/6 o@5/6 l@6/6                  ·kee··
+       ray of the marks: 1: okey | 2: 171 | 4: s | centre: ·
+       ray of the word : 1: defo f o | 2: c 172 | 4: y l | centre: ·
+3    2  yf         aros       a r o s            -                                  aros
+       ray of the marks: 1: ofol sar | 2: x | 4: r | centre: otodaram (obloukem)
+       ray of the word : 1: ddal | 2: m f | 4: 171 | centre: ·
+3    2  s y        chedaiin   ch e d a ii n      -                                  chedaiin
+       ray of the marks: 1: yty s | 2: 169v t | 4: ar | centre: ·
+       ray of the word : 1: daiir otey | 2: 170 171 | 4: r? y | centre: ·
+3    3  k          eeety      e e e t y          -                                  eeety
+       ray of the marks: 1: dshdy | 2: c | 4: t | centre: oparairdly (obloukem)
+       ray of the word : 1: dkals | 2: 172 o l | 4: s | centre: okeely (paprskem, míří na 135°); oparairdly (obloukem)
+3    3  x          deeodal    d e e o d a l      -                                  deeodal
+       ray of the marks: 1: oty | 2: d | 4: d | centre: oparairdly (obloukem)
+       ray of the word : 1: pchchy a r | 2: v x k | 4: dar | centre: ·
+3    3  vo         tchor      t ch o r           o@3/4                              tch·r
+       ray of the marks: 1: opaiin dal | 2: p | 4: · | centre: ·
+       ray of the word : 1: karody | 2: 169v t r? 170 | 4: teodar | centre: ·
+3    3  sh         kedar      k e d a r          -                                  kedar
+       ray of the marks: 1: r | 2: 171 | 4: · | centre: olkeedal (obloukem)
+       ray of the word : 1: okeey daram | 2: y c 172 | 4: otodal | centre: olkeedal (obloukem)
+3    4  172        daiin      d a ii n           -                                  daiin
+       ray of the marks: 1: okal | 2: v | 4: sheky | centre: ·
+       ray of the word : 1: okal d o | 2: k m | 4: sheky | centre: ·
+1    1  v          saly       s a l y            -                                  saly
+       ray of the marks: 2: o | 3: daiin | 4: v | centre: ·
+       ray of the word : 2: l d | 3: daiin | 4: l | centre: ·
+1    1  vs ar      okees      o k e e s          s@5/5                              okee·
+       ray of the marks: 2: x k | 3: ofchey | 4: m | centre: ·
+       ray of the word : 2: m f | 3: shes | 4: aiin | centre: ·
+1    1  o d        soefchees  s o e f ch e e s   o@2/8                              s·efchees
+       ray of the marks: 2: f | 3: shes | 4: d | centre: ·
+       ray of the word : 2: 169v t | 3: o d | 4: 170 | centre: ·
+1    1  l g        sos        s o s              -                                  sos
+       ray of the marks: 2: r? | 3: okeeod | 4: c | centre: ·
+       ray of the word : 2: 170 | 3: okeeod | 4: f | centre: ·
+1    2  f o        rkedam     r k e d a m        -                                  rkedam
+       ray of the marks: 2: c 172 | 3: lkeeol | 4: l | centre: ·
+       ray of the word : 2: o l | 3: lkeeol | 4: k | centre: otodaram (obloukem)
+1    2  sh         ofol       o f o l            -                                  ofol
+       ray of the marks: 2: d | 3: dkedar | 4: x | centre: aralarar (paprskem, míří na 57°); otodaram (obloukem)
+       ray of the word : 2: r v | 3: dkedar | 4: l | centre: otodaram (obloukem)
+1    2  s y        daiir      d a ii r           -                                  daiir
+       ray of the marks: 2: t r? | 3: y | 4: o | centre: ·
+       ray of the word : 2: 170 | 3: chedaiin | 4: r? | centre: ·
+1    3  a r        opaiin     o p a ii n         a@3/5                              op·iin
+       ray of the marks: 2: x | 3: deeodal | 4: · | centre: ·
+       ray of the word : 2: k m | 3: deeodal | 4: dar | centre: ·
+1    3  v r        okeey      o k e e y          -                                  okeey
+       ray of the marks: 2: 170 | 3: tchor | 4: teodar | centre: olkeedal (obloukem)
+       ray of the word : 2: 171 y | 3: sh | 4: · | centre: olkeedal (obloukem)
+1    4  d o l      shkeal     sh k e a l         l@5/5                              shkea·
+       ray of the marks: 2: m p | 3: daiin | 4: · | centre: ·
+       ray of the word : 2: 169v t | 3: aiin | 4: oteeody | centre: otardaly (obloukem)
+1    4  o k        sher       sh e r             -                                  sher
+       ray of the marks: 2: 171 | 3: daro | 4: s l | centre: otardaly (obloukem)
+       ray of the word : 2: y c | 3: daro v | 4: · | centre: otardaly (obloukem)
+
+T1: column of f66r
+word     signs        glyphs         sign glyphs in word (place)        fill
+rary     y o          r a r y        y@4/4                              rar·
+sals     s sh         s a l s        s@1/4 s@4/4                        ·al·
+qor      y d o        q o r          o@2/3                              q·r
+dary     f 169        d a r y        -                                  dary
+ykeol    x air d      y k e o l      -                                  ykeol
+saly     sh (y)       s a l y        y@4/4                              sal·
+salf     f f          s a l f        f@4/4                              sal·
+fary     y (o)        f a r y        y@4/4                              far·
+qotesy   d s f        q o t e s y    s@5/6                              qote·y
+ykaly    c 172        y k a l y      -                                  ykaly
+doly     x t          d o l y        -                                  doly
+saiin    o 172 l      s a ii n       -                                  saiin
+qokal    r t          q o k a l      -                                  qokal
+qolsa    o x p        q o l s a      o@2/5                              q·lsa
+raral    d            r a r a l      -                                  raral

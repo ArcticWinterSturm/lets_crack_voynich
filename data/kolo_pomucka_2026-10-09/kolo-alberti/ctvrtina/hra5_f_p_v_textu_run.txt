@@ -1,0 +1,20 @@
+## f66r: 32 lines
+  line  1 [  y] p:pdaiin(first glyph of the line) p:opchedy p:chap f:chefchy p:ypches p:cholpchd
+  line  4 [ sh] p:chcpheor
+  line  8 [  f] p:tocpheey p:qopaiin
+  line 11 [air] p:qopchy
+  line 14 [  y] p:pchof(first glyph of the line) f:pchof f:sholfordaiin f:fchedyr f:ofaram
+  line 16 [  f] f:fchdar
+  line 18 [  d] p:psheody(first glyph of the line) f:cfhol f:shofol
+  line 21 [  c] f:shekeefy
+  line 26 [  l] p:lpchees
+  line 30 [  x] p:pchedy p:cphedy
+  in order (without the first glyph of a line): p p f p p p p p p f f f f f f f f p p p
+  20 signs, p 11, f 9, stretches of one kind: 5
+
+## f49v: 26 lines
+  line  1 [  -] p:cphokchol f:chcfhhy
+  line 14 [  -] f:fchochor(first glyph of the line) p:opcheodal
+  in order (without the first glyph of a line): p f p
+  3 signs, p 2, f 1, stretches of one kind: 3
+

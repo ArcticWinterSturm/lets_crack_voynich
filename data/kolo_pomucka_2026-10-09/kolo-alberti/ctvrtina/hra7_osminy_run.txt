@@ -1,0 +1,18 @@
+boundary of quarters   seams  6 of 12   1@44:start of rkedam; 1@134:start of dkals; 1@219:-; 1@304:-; 3@44:-; 3@134:-; 3@219:-; 3@304:gap v|daiin; 4@44:start of k; 4@134:gap l|s; 4@219:-; 4@304:gap o|v
+place  1 (o)           seams  6 of 12   1@309:end of v; 1@47:-; 1@136:-; 1@221:gap daram|qokar; 3@309:-; 3@47:gap lkeeol|dkedar; 3@136:-; 3@221:gap kedar|dal; 4@309:gap v|l; 4@47:-; 4@136:start of s; 4@221:-
+place  2 (l)           seams  8 of 12   1@314:-; 1@52:end of rkedam; 1@141:-; 1@223:start of qokar; 3@314:end of daiin; 3@52:-; 3@141:-; 3@223:gap kedar|dal; 4@314:start of l; 4@52:gap k|x; 4@141:gap s|d; 4@223:end of otodal
+place  3 (d)           seams  4 of 12   1@319:-; 1@57:-; 1@146:-; 1@227:-; 3@319:-; 3@57:-; 3@146:gap eeety|x; 3@227:-; 4@319:gap l|r; 4@57:end of x; 4@146:-; 4@227:gap otodal|sheky
+place  4 (r)           seams  7 of 12   1@325:-; 1@61:gap sh|ofol; 1@151:-; 1@231:end of qokar; 3@325:-; 3@61:-; 3@151:gap x|deeodal; 3@231:gap dal|172; 4@325:end of r; 4@61:start of l; 4@151:gap d|y; 4@231:-
+place  5 (v)           seams  6 of 12   1@330:end of soeos; 1@65:-; 1@155:-; 1@236:-; 3@330:start of ofchey; 3@65:gap dkedar|yf; 3@155:start of deeodal; 3@236:-; 4@330:-; 4@65:gap l|r; 4@155:gap y|dar; 4@236:-
+place  6 (x)           seams  7 of 12   1@336:end of vs; 1@71:-; 1@160:end of a; 1@239:gap okal|okal; 3@336:-; 3@71:-; 3@160:-; 3@239:gap 172|daiin; 4@336:gap m|aiin; 4@71:end of r; 4@160:gap y|dar; 4@239:-
+place  7 (k)           seams  5 of 12   1@341:end of ar; 1@76:gap sar|ddal; 1@166:gap r|opaiin; 1@244:-; 3@341:-; 3@76:gap yf|aros; 3@166:-; 3@244:-; 4@341:-; 4@76:-; 4@166:-; 4@244:gap sheky|oteeody
+place  8 (m)           seams  4 of 12   1@345:-; 1@79:-; 1@170:-; 1@248:start of d; 3@345:start of shes; 3@79:-; 3@170:gap deeodal|vo; 3@248:-; 4@345:-; 4@79:-; 4@170:-; 4@248:gap sheky|oteeody
+place  9 (f)           seams  8 of 12   1@350:end of okees; 1@85:end of ddal; 1@175:gap opaiin|dal; 1@255:start of l; 3@350:-; 3@85:-; 3@175:-; 3@255:gap daiin|aiin; 4@350:gap aiin|d; 4@85:end of 171; 4@175:start of teodar; 4@255:-
+place 10 (169v)        seams  6 of 12   1@357:gap d|soefchees; 1@90:start of yty; 1@181:gap dal|karody; 1@261:-; 3@357:-; 3@90:gap aros|s; 3@181:gap vo|tchor; 3@261:-; 4@357:end of d; 4@90:-; 4@181:-; 4@261:-
+place 11 (t)           seams  6 of 12   1@4:-; 1@95:gap yty|s; 1@186:-; 1@267:-; 3@4:end of d; 3@95:gap s|y; 3@186:-; 3@267:gap aiin|otal; 4@4:end of 170; 4@95:gap ar|o; 4@186:-; 4@267:-
+place 12 (r?)          seams  3 of 12   1@10:start of l; 1@100:gap s|y; 1@191:-; 1@273:-; 3@10:-; 3@100:gap y|chedaiin; 3@191:-; 3@273:-; 4@10:-; 4@100:-; 4@191:-; 4@273:-
+place 13 (170)         seams  6 of 12   1@17:start of sos; 1@106:-; 1@195:gap karody|v; 1@279:end of dydas; 3@17:-; 3@106:-; 3@195:end of tchor; 3@279:gap otal|daro; 4@17:-; 4@106:-; 4@195:-; 4@279:gap x|s
+place 14 (171)         seams  6 of 12   1@24:-; 1@114:start of otey; 1@201:gap r|okeey; 1@285:gap o|k; 3@24:-; 3@114:-; 3@201:-; 3@285:-; 4@24:-; 4@114:end of y; 4@201:gap teodar|otodal; 4@285:start of l
+place 15 (y)           seams  8 of 12   1@30:gap okey|defo; 1@121:gap otey|dshdy; 1@207:-; 1@291:-; 3@30:gap o|lkeeol; 3@121:gap chedaiin|k; 3@207:gap sh|kedar; 3@291:gap daro|v; 4@30:gap s|y; 4@121:-; 4@207:-; 4@291:gap l|o
+place 16 (c)           seams  5 of 12   1@35:gap defo|f; 1@126:-; 1@211:gap okeey|daram; 1@294:-; 3@35:-; 3@126:-; 3@211:-; 3@294:-; 4@35:start of l; 4@126:gap t|l; 4@211:-; 4@294:gap l|o
+place 17 (172)         seams  7 of 12   1@42:end of o; 1@131:gap dshdy|dkals; 1@217:-; 1@299:-; 3@42:-; 3@131:start of eeety; 3@217:-; 3@299:gap v|daiin; 4@42:gap l|k; 4@131:gap l|s; 4@217:-; 4@299:gap l|o

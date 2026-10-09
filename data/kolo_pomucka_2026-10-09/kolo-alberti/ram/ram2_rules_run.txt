@@ -1,0 +1,76 @@
+== direct rules: a glyph of the frame is a mark ==
+T2 rings
+  first glyph = first mark                        2 of 20: okeeod lkeeol
+  last glyph = last mark                          2 of 20: okeeod shkeal
+  first glyph = any mark                          2 of 20: okeeod lkeeol
+  last glyph = any mark                           4 of 20: okeeod lkeeol okees shkeal
+  first and last = two different marks            1 of 20: okeeod
+  first mark in front, o + other mark at the end  2 of 20: okeeod lkeeol
+T1 leaf
+  first glyph = first mark                        2 of 15: sals qolsa
+  last glyph = last mark                          2 of 15: saly salf
+  first glyph = any mark                          3 of 15: sals qor qolsa
+  last glyph = any mark                           5 of 15: rary sals saly salf fary
+  first and last = two different marks            0 of 15: 
+  first mark in front, o + other mark at the end  0 of 15: 
+
+== the marks on their own ray (T2 only): what stands under and over each mark ==
+  3 Q1 (o d    ) okeeod     ring 4 under marks: d | 170        row over marks: 169 | t      glyphs of the word from ring 4 under the marks: d
+  3 Q1 (l o    ) lkeeol     ring 4 under marks: s | ·          row over marks: 171 | y      glyphs of the word from ring 4 under the marks: -
+  3 Q2 (y f    ) aros       ring 4 under marks: r | r          row over marks: x | x        glyphs of the word from ring 4 under the marks: r
+  3 Q2 (s y    ) chedaiin   ring 4 under marks: ar | o         row over marks: 169 t | t r  glyphs of the word from ring 4 under the marks: -
+  3 Q3 (k      ) eeety      ring 4 under marks: l              row over marks: c            glyphs of the word from ring 4 under the marks: -
+  3 Q3 (x      ) deeodal    ring 4 under marks: d              row over marks: d r          glyphs of the word from ring 4 under the marks: d d
+  3 Q3 (v o    ) tchor      ring 4 under marks: teodar | teodar row over marks: p | p        glyphs of the word from ring 4 under the marks: r
+  3 Q3 (sh     ) kedar      ring 4 under marks: ·              row over marks: 171          glyphs of the word from ring 4 under the marks: -
+  3 Q4 (172    ) daiin      ring 4 under marks: sheky          row over marks: v            glyphs of the word from ring 4 under the marks: -
+  1 Q1 (v      ) saly       ring 4 under marks: v              row over marks: o            glyphs of the word from ring 4 under the marks: -
+  1 Q1 (v s a r) okees      ring 4 under marks: m | m | aiin | aiin row over marks: x | x | k | k glyphs of the word from ring 4 under the marks: -
+  1 Q1 (o d    ) soefchees  ring 4 under marks: d | d          row over marks: f | 169      glyphs of the word from ring 4 under the marks: -
+  1 Q1 (l g    ) sos        ring 4 under marks: c | c          row over marks: r | r        glyphs of the word from ring 4 under the marks: -
+  1 Q2 (f o    ) rkedam     ring 4 under marks: l | l          row over marks: · | 172      glyphs of the word from ring 4 under the marks: -
+  1 Q2 (sh     ) ofol       ring 4 under marks: x              row over marks: d            glyphs of the word from ring 4 under the marks: -
+  1 Q2 (s y    ) daiir      ring 4 under marks: o | o          row over marks: t r | r      glyphs of the word from ring 4 under the marks: -
+  1 Q3 (a r    ) opaiin     ring 4 under marks: · | dar        row over marks: x | k        glyphs of the word from ring 4 under the marks: -
+  1 Q3 (v r    ) okeey      ring 4 under marks: teodar | ·     row over marks: 170 | 171    glyphs of the word from ring 4 under the marks: -
+  1 Q4 (d o l  ) shkeal     ring 4 under marks: oteeody | oteeody | oteeody row over marks: m | p | p    glyphs of the word from ring 4 under the marks: -
+  1 Q4 (o k    ) sher       ring 4 under marks: s | l          row over marks: 171 | 171    glyphs of the word from ring 4 under the marks: -
+
+== through the disc, wheel as drawn ==
+  T2 rings out_to_in: 2 of 20
+      lkeeol (l o): l -> l (Q1) in front, o -> otodal (Q4) at the end
+      okeey (v r): r -> o (Q2) in front, v -> y (Q3) at the end
+  T2 rings in_to_out: 0 of 20
+  T1 leaf out_to_in: 1 of 15
+      dary (f 169): 169 -> d (Q1) in front, f -> oteeody (Q4) at the end
+  T1 leaf in_to_out: 2 of 15
+      rary (y o): o -> r (Q2) in front, y -> y (Q1) at the end
+      doly (x t): x -> d (Q2) in front, t -> y (Q2) at the end
+
+== through the disc, ring 4 turned by every half degree ==
+  T2 rings out_to_in: best 4 of 20 at 2 turns (211.5, 212.0); words moved by one: best 3
+      lkeeol (l o): l -> l (Q3) in front, o -> l (Q3) at the end
+      tchor (v o): v -> t (Q1) in front, o -> teodar (Q2) at the end
+      okees (v s a r): r -> o (Q3) in front, v -> s (Q4) at the end
+      okeey (v r): v -> o (Q3) in front, r -> y (Q1) at the end
+  T2 rings in_to_out: best 2 of 20 at 12 turns (122.5, 123.0, 284.5, 285.0, 285.5, 305.0, 305.5, 306.0); words moved by one: best 1
+      lkeeol (l o): l -> l (Q2) in front, o -> l (Q4) at the end
+      daiir (s y): s -> d (Q3) in front, y -> r (Q4) at the end
+  T1 leaf out_to_in: best 6 of 15 at 1 turns (16.0); words moved by one: best 6
+      rary (y o): y -> r (Q2) in front, o -> y (Q2) at the end
+      qor (y d o): d -> o (Q1) in front, y -> r (Q2) at the end
+      fary (y o): y -> f (Q1) in front, o -> y (Q2) at the end
+      qotesy (d s f): d -> o (Q1) in front, f -> sheky (Q4) at the end
+      ykaly (c 172): c -> y (Q2) in front, 172 -> y (Q2) at the end
+      doly (x t): x -> d (Q3) in front, t -> oteeody (Q4) at the end
+  T1 leaf in_to_out: best 4 of 15 at 4 turns (291.5, 292.0, 292.5, 293.0); words moved by one: best 3
+      rary (y o): y -> r (Q1) in front, o -> y (Q1) at the end
+      qor (y d o): y -> o (Q2) in front, o -> r (Q4) at the end
+      fary (y o): y -> f (Q2) in front, o -> y (Q1) at the end
+      doly (x t): t -> d (Q2) in front, x -> y (Q3) at the end
+
+== one glyph only through the disc as drawn: first glyph, last glyph (each alone) ==
+  T2 rings out_to_in: first 6 (lkeeol okees soefchees rkedam opaiin okeey); last 7 (okeeod lkeeol saly soefchees okeey shkeal sher)
+  T2 rings in_to_out: first 5 (lkeeol deeodal okees rkedam okeey); last 6 (okeeod lkeeol tchor daiir shkeal sher)
+  T1 leaf out_to_in: first 4 (dary ykeol saiin qokal); last 7 (rary dary saly fary qotesy doly qokal)
+  T1 leaf in_to_out: first 3 (rary qotesy doly); last 5 (rary qor saly fary doly)

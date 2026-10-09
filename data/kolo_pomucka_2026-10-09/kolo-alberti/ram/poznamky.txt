@@ -1,0 +1,222 @@
+# Rám a výplň: poznámky
+
+Směr: je psané slovo pár písmen z kotouče zabalený do výplně? Noc na 9. 10. 2026. Nic tu není měřené proti náhodě; čísla jsou jen „sedí u k z n“ na sadě příkladů.
+
+**Jednou větou:** rám ze značek drží jen u dvou příkladů třetího prstence a nikde jinde; když se z textu sundá výplň, zbyde míň než slovo, takže rám zprávu nést nemůže. Vedle toho jedna věc z geometrie: pod číslovanými znaky řady stojí ve čtvrtém prstenci právě ta písmena, kterými začínají slova sloupce f66r.
+
+## 1. Která písmena slova jsou písmena značek
+
+Výpis: `ram1_table_run.txt` (i s tím, co stojí na paprsku značek a slova v ostatních prstencích).
+
+**T2, dvacet položek prstenců 3 a 1**
+
+| prstenec, čtvrtina | značky | slovo | písmena značek ve slově (místo) | co zbyde |
+|---|---|---|---|---|
+| 3, 1. | `o d` | `okeeod` | `o` 1. a 5., `d` 6. ze 6 | `kee` |
+| 3, 1. | `l o` | `lkeeol` | `l` 1. a 6., `o` 5. ze 6 | `kee` |
+| 3, 2. | `yf` | `aros` | nic | `aros` |
+| 3, 2. | `s y` | `chedaiin` | nic | `chedaiin` |
+| 3, 3. | `k` | `eeety` | nic (`t` místo `k`) | `eeety` |
+| 3, 3. | `x` | `deeodal` | nic | `deeodal` |
+| 3, 3. | `vo` | `tchor` | `o` 3. ze 4 | `tch·r` |
+| 3, 3. | `sh` | `kedar` | nic | `kedar` |
+| 3, 4. | `172` | `daiin` | nic | `daiin` |
+| 1, 1. | `v` | `saly` | nic | `saly` |
+| 1, 1. | `vs ar` | `okees` | `s` 5. z 5 | `okee` |
+| 1, 1. | `o d` | `soefchees` | `o` 2. z 8 | `s·efchees` |
+| 1, 1. | `l g` | `sos` | nic | `sos` |
+| 1, 2. | `f o` | `rkedam` | nic | `rkedam` |
+| 1, 2. | `sh` | `ofol` | nic | `ofol` |
+| 1, 2. | `s y` | `daiir` | nic | `daiir` |
+| 1, 3. | `a r` | `opaiin` | `a` 3. z 5 | `op·iin` |
+| 1, 3. | `v r` | `okeey` | nic | `okeey` |
+| 1, 4. | `d o l` | `shkeal` | `l` 5. z 5 | `shkea` |
+| 1, 4. | `o k` | `sher` | nic | `sher` |
+
+**T1, patnáct dvojic f66r**
+
+| slovo | znaky | písmena znaků ve slově (místo) | co zbyde |
+|---|---|---|---|
+| `rary` | `y o` | `y` 4. ze 4 | `rar` |
+| `sals` | `s sh` | `s` 1. a 4. | `al` |
+| `qor` | `y d o` | `o` 2. ze 3 | `q·r` |
+| `dary` | `f 169` | nic | `dary` |
+| `ykeol` | `x air d` | nic | `ykeol` |
+| `saly` | `sh`, `y` | `y` 4.; `sh` jako `s` 1. | `al` |
+| `salf` | `f f` | `f` 4. | `sal` |
+| `fary` | `y`, `o` | `y` 4. | `far` |
+| `qotesy` | `d s f` | `s` 5. ze 6 | `qote·y` |
+| `ykaly` | `c 172` | nic | `ykaly` |
+| `doly` | `x t` | nic | `doly` |
+| `saiin` | `o 172 l` | nic | `saiin` |
+| `qokal` | `r t` | nic (`t` jako `k` 3.) | `qokal` |
+| `qolsa` | `o x p` | `o` 2. z 5 | `q·lsa` |
+| `raral` | `d` | nic | `raral` |
+
+**Proč `o d` popředu a `l o` pozpátku.** Obě slova jsou jedno pravidlo: první značka na začátek, výplň, a na konec `o` + souhláska z dvojice. Pořadí značek rozhoduje jen o prvním písmenu; konec je vždy `od`, `ol`, protože slovo na `lo` končit neumí. `o d` → `o` + `kee` + `od`, `l o` → `l` + `kee` + `ol`.
+
+**Pravidla „rám je ze značek“, napsaná předem** (`ram2_rules_run.txt`):
+
+| pravidlo | T2 | T1 |
+|---|---|---|
+| první písmeno slova je první značka | 2 z 20 (`okeeod`, `lkeeol`) | 2 z 15 (`sals`, `qolsa`) |
+| poslední písmeno je poslední značka | 2 z 20 (`okeeod`, `shkeal`) | 2 z 15 (`saly`, `salf`) |
+| poslední písmeno je některá značka | 4 z 20 | 5 z 15 |
+| první značka vpředu, `o` + druhá na konci | 2 z 20 | 0 z 15 |
+| oba kraje přes kotouč, kolo jak je nakreslené (značka = znak řady, čte se čtvrtý prstenec pod ním) | 2 z 20 (`lkeeol`, `okeey`) | 1 z 15 (`dary`) |
+| totéž opačně (značka = znak čtvrtého prstence, čte se řada nad ním) | 0 z 20 | 2 z 15 (`rary`, `doly`) |
+| oba kraje přes kotouč, čtvrtý prstenec otočený kamkoli (po půl stupni) | nejvýš 4 z 20 | nejvýš 6 z 15 |
+
+Poslední řádek neříká nic: když slova posunu proti značkám o jedno (pár, který nic neznamená), najde hledání 3 z 20 a 6 z 15.
+
+**Čím se řídí výplň.** Ze dvou příkladů se stejnou výplní to poznat nejde. Zkusila jsem:
+
+- **Čtvrtina:** `kee` stojí třikrát v první čtvrtině (`okeeod`, `lkeeol`, `okees`) a jednou ve třetí (`okeey`), `ked` dvakrát ve druhé (`rkedam`, `dkedar`) a jednou ve třetí (`kedar`). Pravidlo z toho není.
+- **Paprsek:** na paprsku `okeeod` stojí v prvním prstenci `l g sos`, ve čtvrtém `c f`; na paprsku `lkeeol` `defo f o` a `y l`. Výplň tam není. Střed na ty dva paprsky nemíří.
+- **Značka `o` přes kotouč:** pod `o` řady stojí ve druhé čtvrtině `k` (v první `v`, které kniha nepíše). Obě dvojice mají `o`, obě slova `k`. Dál v kandidátovi K3.
+
+## 2. Výplň sundaná
+
+Výpis: `ram3_strip_run.txt`. Výplň = co na čtvrtém prstenci jako samostatný znak nestojí (`q`, `ch`, `sh`, `e`, a `a`, `i`, `n` mimo `aiin`, `ar`, `dar`); v užším řezu i `d` před koncovým `y` po `e` (list píše `oteedy`, kde kolo má `otey`).
+
+**Dvacet nejčastějších slov podoby B:**
+
+| slovo | zbyde | slovo | zbyde |
+|---|---|---|---|
+| `chedy` | `y` | `or` | `o r` |
+| `ol` | `o l` | `chey` | `y` |
+| `shedy` | `y` | `qokaiin` | `o k aiin` |
+| `aiin` | `aiin` | `shey` | `y` |
+| `qokeedy` | `o k y` | `al` | `l` |
+| `daiin` | `d aiin` | `dar` | `dar` |
+| `qokedy` | `o k y` | `qokal` | `o k l` |
+| `qokain` | `o k aiin` | `okaiin` | `o k aiin` |
+| `ar` | `ar` | `y` | `y` |
+| `qokeey` | `o k y` | `qokar` | `o k ar` |
+
+Dvacet slov dá dvanáct různých zbytků; pět slov nese jen `y`, tři `o k y`, tři `o k aiin`.
+
+**První tři řádky f66r, jen písmena z kotouče:**
+
+```
+1 (znak y)  p d aiin | o t y | o p y | p | f y | d d y | y p s | o l p d | o k d l s
+2 (znak o)  s r | k y | o k dar | o k l | o k y | o k y | o k l | o k y | o k d
+3 (znak s)  y k y | d y | t d y | o k s | o | o k o | d y | k y | y | k y
+```
+
+Druhý řádek je sedmkrát `o k` a jedna položka (`dar`, `l`, `y`, `d`). **Rám sám nese míň než slovo:** rozdíly mezi slovy (`e` proti `ee`, `ch` proti `sh`, `q` nebo nic) jsou ve výplni. Kdyby zprávu nesla písmena z kotouče a výplň byl obal, byla by zpráva chudší než text.
+
+**T3 říká totéž z druhé strany:** kolo `daiin otey ofchey`, list `pdaiin oteedy opchedy`. Rám je stejný (`d…aiin`, `o…y`, `o…y`), mění se výplň, a jen o volné tvary (`f` → `p`, `e` → `ee`, `d` před `y`). Dál za třetí slovo to nejde: `okedals` proti `dkedar` a `chefchy` proti `soefchees` vypadaly jako pokračování, ale `keda` má v knize 77 slov a `efch`/`epch` 52.
+
+## 3. `aqua` přes kotouč a do obalu
+
+Výpis: `ram4_encrypt_run.txt`, každý krok vypsaný. Z kola je: řada je pevný kotouč, čtvrtý prstenec pohyblivý, po slově jde jeho poslední znak pod index. **Hádání:** (G1) vstup: sedmnáct latinských písmen `a b c d e f g i l m n o p r s t u` na sedmnáct míst řady po řadě; (G2) index je první místo řady u nakresleného začátku; (G3) ze čtyř míst písmene se bere první po směru hodin, pod kterým čtvrtý prstenec nese znak, který kniha píše; (G4) dvě písmena dělají jedno slovo; (G5) výplň: A vždy `kee`, B vysoký znak říká čtvrtinu prvního písmene (nic, `k`, `t`, `p`) a počet `e` čtvrtinu druhého.
+
+```
+aqua, kolo jak je nakreslené
+  a c   a je 1. místo řady, pod ním ve 2. čtvrtině k;  c je 3. místo, pod ním ve 3. čtvrtině d   →  kkeeod   (d pod index)
+  u a   u je 17. místo, pod ním m;  a je 1. místo, pod ním teď d                                  →  mkeeod
+aqua, znak řádku y pod indexem:   ykeeos kkeeos        (B: yeos ktos)
+aqua, znak řádku d pod indexem:   dkeeo skeeo          (B: deo sko)
+aqua rosacea et in vino, znak y:  ykeeos kkeeos okeeol okeeol ykeeo? lkee ?keeor mkeeaiin darkeeof rkeedar
+                             B:   yeos ktos okeol okol yko? l ?eor mteeaiin darkof redar
+```
+
+Co z vlastností textu padá samo a co ne:
+
+- **Tvar slova:** začátek + jádro + koncovka ano, ale začátky jsou `k`, `m`, `l`, `t`, `aiin`, `dar` (zásoba čtvrtého prstence) a nikdy `ch`, `sh`, `q`; konce `-od`, `-os`, `-ot`, `-ok`, `-of`. Kniha začíná polovinu slov na `ch`, `sh`, `qo`.
+- **Šev:** žádný. Naopak: po otočení posledního znaku pod index dá písmeno na prvním místě řady tentýž znak znovu (`…d` a další slovo `d…`), což kniha nedělá.
+- **Otazníky ve výpisu:** při některých nastaveních nestojí pod žádným ze čtyř míst písmene znak, který kniha píše. Čtvrtý prstenec má 35 položek na 68 míst řady.
+- Začátek řádku, konec řádku, volné dvojice: nic.
+
+Postup doslova je tedy mrtvý. K otázce „proč čtyřikrát“ z něj zbyde jedna věc: ze čtyř míst téhož znaku řady má znak, který se dá napsat, jen část (v první čtvrtině 10 míst ze 17, ve druhé 10), takže písař, který hledá pod písmenem něco psatelného, musí chodit po čtvrtinách.
+
+## Kandidáti
+
+### K1: Oblékání dvojice (jedno místo)
+
+1. Vezmi dvě značky, jak stojí za sebou (`o d`, `l o`).
+2. První napiš na začátek slova.
+3. Vlož výplň; v obou příkladech `kee`.
+4. Na konec napiš `o` a souhlásku z dvojice.
+
+**Příklad:** `l o` → `l`, `kee`, `o` + `l` = `lkeeol`; `o d` → `o` + `kee` + `od` = `okeeod`.
+
+**Sedí:** T2 2 z 20 (ze šesti skupin, které mají `o` a souhlásku, 2). T1 doslova 0 z 15; volněji (první znak dopředu, poslední na konec, mezi ně `al`) 2 z 15: `sals`, `saly`. V knize mají oba tvary dvojčata se stejnou výplní (`okod`/`lkol`, `okeod`/`lkeol`, …; známé jako I68).
+
+**Nesedí:** osmnáct položek T2, třináct T1; `d…od` v knize není ani jednou; `o…od` jsou v knize hlavně popisky, `l…ol` odstavce podoby B.
+
+**Zabilo ho:** krok 2 a krok 3 výš. Zůstává jako popis dvou položek, ne jako šifra.
+
+### K2: Na listu jde znak s prostředkem a kraje jsou písmena pod čísly (opakuje se, na jednom listu)
+
+Jak je kolo nakreslené, stojí ve čtvrtém prstenci pod číslovanými znaky řady (`ram5_numbered_run.txt`; na narovnaných čtvrtinách je to vidět okem):
+
+```
+        1. čtvrtina   2. čtvrtina   4. čtvrtina
+169     d             ar
+170     f             r?
+171     s             y             l
+```
+
+1. Slovo sloupce má tvar kraj + `a` nebo `o` + `r` nebo `l` + kraj.
+2. Prostředek jde se znakem vedle slova: `x` s `ol`, `sh` s `al`, `y` a `o` spolu s `ar` (`x` a `sh` jsou známé jako P2 a P6).
+3. Kraje se čtou pod jedním číslovaným znakem přes čtvrtiny: první čtvrtina dá začátek, druhá a čtvrtá konec.
+
+**Příklad:** pod 169 stojí `d` a `ar`: `d` + `ar` + `y` = `dary`, a přepis má vedle `dary` na listu právě 169 (tvar toho znaku viz níž). Pod 171 stojí `s`, `l`, `y`: `s` + `a` + `l` + `y` = `saly`. Pod 170 stojí `f` a `r?`: `f` + `a` + `r` + `y` = `fary`. `rary` je druhá čtvrtina všech tří čísel: `r?` + `ar` + `y`.
+
+**Sedí:** T1: první písmeno je jedno z `d f s r y` u 11 z 11 slov, která nezačínají `q`; celé slovo z jednoho čísla 3 z 15 (`dary`, `fary`, `saly`); prostředek se znakem `x` 3 ze 3, `sh` 2 ze 2, `y` s `o` 2 ze 3 (`qor` má `or`). T4: znaky navíc na začátku řádku `y`, `d`, `s` jsou tři z těch šesti písmen (3 ze 3), `f` stojí na začátku odstavců.
+
+**Nesedí:** vedle `fary` a `saly` 170 ani 171 nestojí (sloupec je nemá vůbec); `f` jde jednou s `ar` (`dary`) a jednou s `al` (`salf`); `d`, `s`, `y` jsou běžná písmena a ve čtvrtém prstenci stojí i jinde, takže přesah na T4 váží málo; T2 nic (0 z 20); slova na `qo-` nic.
+
+**Na čem stojí hlavní příklad:** znak vedle `dary` vede přepis jako 169. Na výřezu ze skenu (`f66r_sign_169.png`) je to malý oblouček s tečkou vpravo nahoře, bez patky, smyčky a stříšky, které má 169 v řadě; tvarem je blíž 170. `c` a 172 níž ve sloupci (`f66r_signs_c_172.png`) jsou jasné. Je-li to 170, stojí vedle `dary` číslo, pod kterým je `f` a `r?`, a nad ním na listu stojí právě `f`: dvojice `f` a 170 by pak byl jeden paprsek první čtvrtiny, ne klíč k `dary`.
+
+**Co by ho zabilo:** `fary` a `rary` stojí na sporném znaku pod 170 (`r?`); když to není `r`, padají. A slova sloupce vypadají jako slova z okraje řádku i bez kola (známé), takže stačí, aby `d s y f r` byla prostě písmena začátku řádku, a z kola zbyde jen `dary` u 169, které samo stojí na tvaru jednoho znaku.
+
+K rámci s Albertim (hádání, ne zkouška): písmena pod čísly by řekla, **kterou** kopii opakovaného znaku otáčet pod index. `y` je na čtvrtém prstenci třikrát, `s` třikrát, `d` dvakrát, ale přesně pod číslem stojí každé jednou.
+
+### K3: Značka `o` dá vysoký znak (jedno místo)
+
+1. Značku ber jako znak řady.
+2. Od začátku po směru hodin najdi první její místo, pod kterým čtvrtý prstenec nese znak, který kniha píše: pod `o` je to `k` (druhá čtvrtina), pod `l` `l` (první), pod `d` `d` (třetí).
+3. Ta písmena jsou ve slově.
+
+**Příklad:** `o d`: `o` → `k`, `d` → `d`; `okeeod` má `k` i `d`. `l o`: `l` → `l`, `o` → `k`; `lkeeol` má `l` i `k`.
+
+**Sedí:** T2: obě písmena ve slově 2 z 20 (zase jen ty dva příklady); slovo za skupinou se značkou `o` má vysoký znak v 6 ze 7 a `k` ve 4 ze 7, bez `o` v 6 ze 13 a `k` ve 3 ze 13.
+
+**Nesedí:** T1: znak `o` má pět slov, `k` nemá žádné (0 z 5) a vysoký znak jen `fary`. `k` je nejčastější vysoký znak vůbec.
+
+**Zabilo ho:** T1.
+
+### K4: `f` nebo `p` podle půlky kola (opakuje se, jen na kole)
+
+1. Když má slovo vysoký znak z devátého místa řady, podívej se, ve které půlce kola stojíš.
+2. V první a druhé čtvrtině napiš `f`, ve třetí a čtvrté `p`.
+
+**Příklad:** `ofchey` stojí ve třetím prstenci v první čtvrtině a má `f`; `opaiin` v prvním prstenci ve třetí čtvrtině má `p`; řada má na devátém místě `f f p p`.
+
+**Sedí:** 9 z 9 položek prstenců 1, 3 a 4, které mají `f` nebo `p`: `soefchees`, `defo`, značka `f`, `ofol`, `ofchey`, `yf`, `f` čtvrtého prstence (první a druhá čtvrtina), `pchchy`, `opaiin` (třetí). Tvary jsem prošla na výřezech (`pf_*.png`); `pchchy` je vybledlé.
+
+**Nesedí:** střed má `ocfhor` ve čtvrté čtvrtině; první řádek f66r má `p` i `f` (`opchedy`, `chefchy`), takže by se půlka musela měnit slovo od slova. Devátý znak řady se mění postupně, písař mohl tvar změnit cestou kolem kruhu. Směr „čtvrtina“ má k tomu vlastní arch (`../ctvrtina/arch_f_p.jpg`).
+
+**Co by ho zabilo:** slovo s `p` v první půlce kola, nebo jiný kruhový text téže ruky, kde `f` a `p` po půlkách nestojí.
+
+## Slepé uličky
+
+- **Rám přes kotouč v jednom nastavení** (značky jako znaky řady i jako znaky čtvrtého prstence, všechna natočení po půl stupni): nejvýš 6 z 15 a 4 z 20, a tolik najde hledání i na párech posunutých o jedno.
+- **Co stojí pod značkou na jejím vlastním paprsku:** písmeno slova dá u 4 z 20 (`d` u `okeeod`, `r` u `aros`, `d` u `deeodal`, `r` u `tchor`), nic se neopakuje.
+- **Výplň podle čtvrtiny, paprsku nebo nápisu středu:** nic, co by šlo říct jako pravidlo.
+- **Prodloužení T3 za třetí slovo:** sdílené kusy (`keda`, `efch`) jsou v knize běžné.
+- **Dvojčata `o…od` a `l…ol` v knize jako stopa nastavení:** `o…od` jsou popisky a kruhové texty, `l…ol` odstavce B; okolí neříká nic.
+- **Sundat výplň a číst jen rám:** z dvaceti nejčastějších slov B zbyde dvanáct zbytků, z druhého řádku f66r sedmkrát `o k` + jedna položka.
+- **Zašifrovat doslova:** `aqua` → `kkeeod mkeeod`; začátky a konce, které kniha nepíše, a písmena, která při daném nastavení napsat nejdou.
+
+## Co jsem viděla cestou a nepatří do mého směru
+
+- **Znak řady, který kniha nepíše, nestojí nikdy nad znakem čtvrtého prstence, který kniha nepíše.** Pod `v`, `x`, 169, 170, 171, `c`, 172 stojí jen psatelné položky (všude, kde pod nimi něco stojí: `m`, `r`, `d`, `ar`, `f`, `r?`, `s`, `y`, `l`, `l` a slova), a `v`, `x`, `c`, 170, 171 čtvrtého prstence stojí jen pod písmeny řady (6 ze 6, počítám-li `r?` za písmeno).
+- **Sloupec f49v má `o 2 y` a čtvrtý prstenec má ve druhé čtvrtině za sebou `o r? y`** (po opravě čtení z 8. 10. večer). Na výřezech (`q2_ring4_ar_o_r_y_t.png`, `f49v_column_top.png`) je sporný znak čtvrtého prstence menší a hranatější než dvojka z f49v; jestli je to týž tvar, jsem nerozhodla.
+
+## Soubory
+
+Všechno v téhle složce: `ramlib.py` (kolo, čtvrtiny, příklady), `ram1_table.py`, `ram2_rules.py`, `ram3_strip.py`, `ram4_encrypt.py`, `ram5_numbered.py` a jejich výpisy `*_run.txt`; `ram_twins.py`, `ram_t3_look.py` (pohledy do knihy); `ram_crops.py` a výřezy `pf_*.png`, `q2_*.png`, `f49v_*.png`, `f66r_sign_169.png`, `f66r_signs_c_172.png`.

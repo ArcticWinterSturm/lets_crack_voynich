@@ -1,0 +1,7 @@
+the setting: g under A
+  fixed    A B C D E F G I L M N O P Q R S T V X Z 1 2 3 4
+  movable  g k l n p r t u z & x y s o m q i h f d b a c e
+under the numbers: 1 b, 2 a, 3 c, 4 e
+LAGVER2RA enciphered: Azgthpmamg
+
+../images/teorie/alberti_formula.png: 1100 x 1280

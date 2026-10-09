@@ -1,0 +1,72 @@
+pair of the ring | times in the book | on f66r
+  ring 3: daiin otey | 100 | line 50: pdaiin oteedy
+  ring 3: otey ofchey | 20 | line 50: oteedy opchedy
+  ring 3: ofchey shes | 0 | 
+  ring 3: shes okeeod | 0 | 
+  ring 3: okeeod lkeeol | 0 | 
+  ring 3: lkeeol dkedar | 0 | 
+  ring 3: dkedar aros | 0 | 
+  ring 3: aros chedaiin | 0 | 
+  ring 3: chedaiin eeety | 0 | 
+  ring 3: eeety deeodal | 0 | 
+  ring 3: deeodal tchor | 0 | 
+  ring 3: tchor kedar | 0 | 
+  ring 3: kedar dal | 1 | 
+  ring 3: dal daiin | 24 | 
+  ring 3: daiin aiin | 63 | line 68: daiin daiin
+  ring 3: aiin otal | 30 | 
+  ring 3: otal daro | 0 | 
+  ring 3: daro daiin | 0 | 
+  ring 1: saly soeos | 0 | 
+  ring 1: soeos okees | 0 | 
+  ring 1: okees soefchees | 0 | 
+  ring 1: soefchees sos | 0 | 
+  ring 1: sos okey | 0 | 
+  ring 1: okey defo | 0 | 
+  ring 1: defo rkedam | 0 | 
+  ring 1: rkedam ofol | 0 | 
+  ring 1: ofol sar | 4 | 
+  ring 1: sar ddal | 2 | 
+  ring 1: ddal yty | 0 | 
+  ring 1: yty daiir | 2 | 
+  ring 1: daiir otey | 11 | 
+  ring 1: otey dshdy | 22 | line 53: qotedy chdy; line 58: okeey shdy
+  ring 1: dshdy dkals | 0 | 
+  ring 1: dkals oty | 0 | 
+  ring 1: oty pchchy | 0 | 
+  ring 1: pchchy opaiin | 0 | 
+  ring 1: opaiin dal | 0 | 
+  ring 1: dal karody | 0 | 
+  ring 1: karody okeey | 2 | 
+  ring 1: okeey daram | 0 | 
+  ring 1: daram qokar | 0 | 
+  ring 1: qokar okal | 10 | 
+  ring 1: okal okal | 20 | 
+  ring 1: okal shkeal | 0 | 
+  ring 1: shkeal dydas | 0 | 
+  ring 1: dydas sher | 0 | 
+  ring 1: sher saiin | 0 | 
+  ring 1: saiin saly | 3 | 
+  ring 4: aiin dar | 41 | 
+  ring 4: dar teodar | 0 | 
+  ring 4: teodar otodal | 0 | 
+  ring 4: otodal sheky | 0 | 
+  ring 4: sheky oteeody | 2 | line 54: sheky qokeeody
+  ring 4: oteeody aiin | 8 | 
+
+all pairs of the rings found in the book: 365 in 35075 words
+pages by the number of different ring pairs they carry (pairs, hits, page, words):
+   7  11 f86v6 490
+   7  11 f112v 420
+   7   9 f108v 581
+   7   7 f105v 399
+   6   9 f86v5 390
+   6   8 f111r 624
+   6   8 f105r 379
+   5   9 f108r 494
+   5   8 f84v 341
+   5   7 f58v 375
+   5   7 f107v 462
+   5   6 f66r 294
+f66r is number 12 of 187; its pairs: [('1', 'otey', 'dshdy'), ('3', 'daiin', 'aiin'), ('3', 'daiin', 'otey'), ('3', 'otey', 'ofchey'), ('4', 'sheky', 'oteeody')]
+ring pairs on f66r with their count in the whole book: [('3', 'daiin', 'otey', 100), ('3', 'otey', 'ofchey', 20), ('3', 'daiin', 'aiin', 63), ('1', 'otey', 'dshdy', 22), ('4', 'sheky', 'oteeody', 2)]

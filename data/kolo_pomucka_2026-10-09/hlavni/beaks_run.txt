@@ -1,0 +1,79 @@
+as drawn:
+   ring 1 v    at   309  ->  2: o  3: daiin  4: v
+   ring 1 vs   at   334  ->  2: x  3: ofchey  4: m
+   ring 1 v    at   196  ->  2: 170  3: (sh 5 deg off)  4: teodar
+   ring 2 v    at   330  ->  1: soeos  3: ofchey  4: m
+   ring 2 169v at   357  ->  1: d  3: o  4: d
+   ring 2 v    at    65  ->  1: ofol  3: (yf 6 deg off)  4: l
+   ring 2 169v at    90  ->  1: yty  3: s  4: ar
+   ring 2 v    at   155  ->  1: pchchy  3: deeodal  4: y
+   ring 2 169v at   181  ->  1: dal  3: (vo 4 deg off)  4: teodar
+   ring 2 v    at   236  ->  1: okal  3: 172  4: sheky
+   ring 2 169v at   261  ->  1: shkeal  3: aiin  4: oteeody
+   ring 3 vo   at   176  ->  1: dal  2: p  4: teodar
+   ring 3 v    at   294  ->  1: sher  2: c  4: (o 7 deg off)
+   ring 4 v    at   307  ->  1: v  2: o  3: daiin
+
+ring 3 turned by +95.6 so that its v points at the y of the row at 30 degrees:
+   ring 1 v    at   309  ->  2: o  3: kedar  4: v
+   ring 1 vs   at   334  ->  2: x  3: (172 4 deg off)  4: m
+   ring 1 v    at   196  ->  2: 170  3: y  4: teodar
+   ring 2 v    at   330  ->  1: soeos  3: 172  4: m
+   ring 2 169v at   357  ->  1: d  3: aiin  4: d
+   ring 2 v    at    65  ->  1: ofol  3: ofchey  4: l
+   ring 2 169v at    90  ->  1: yty  3: o  4: ar
+   ring 2 v    at   155  ->  1: pchchy  3: dkedar  4: y
+   ring 2 169v at   181  ->  1: dal  3: aros  4: teodar
+   ring 2 v    at   236  ->  1: okal  3: eeety  4: sheky
+   ring 2 169v at   261  ->  1: shkeal  3: deeodal  4: oteeody
+   ring 3 vo   at   272  ->  1: dydas  2: r?  4: x
+   ring 3 v    at    30  ->  1: defo  2: y  4: y
+   ring 4 v    at   307  ->  1: v  2: o  3: kedar
+
+ring 3 turned by -173.0 so that its v points at the y of the row at 121 degrees:
+   ring 1 v    at   309  ->  2: o  3: (k 4 deg off)  4: v
+   ring 1 vs   at   334  ->  2: x  3: x  4: m
+   ring 1 v    at   196  ->  2: 170  3: okeeod  4: teodar
+   ring 2 v    at   330  ->  1: soeos  3: (x 6 deg off)  4: m
+   ring 2 169v at   357  ->  1: d  3: (vo 7 deg off)  4: d
+   ring 2 v    at    65  ->  1: ofol  3: 172  4: l
+   ring 2 169v at    90  ->  1: yty  3: aiin  4: ar
+   ring 2 v    at   155  ->  1: pchchy  3: (otey 7 deg off)  4: y
+   ring 2 169v at   181  ->  1: dal  3: o  4: teodar
+   ring 2 v    at   236  ->  1: okal  3: (dkedar 8 deg off)  4: sheky
+   ring 2 169v at   261  ->  1: shkeal  3: yf  4: oteeody
+   ring 3 vo   at     3  ->  1: soefchees  2: t  4: 170
+   ring 3 v    at   121  ->  1: (otey 4 deg off)  2: y  4: t
+   ring 4 v    at   307  ->  1: v  2: o  3: (k 6 deg off)
+
+ring 3 turned by -86.9 so that its v points at the y of the row at 207 degrees:
+   ring 1 v    at   309  ->  2: o  3: lkeeol  4: v
+   ring 1 vs   at   334  ->  2: x  3: dkedar  4: m
+   ring 1 v    at   196  ->  2: 170  3: daro  4: teodar
+   ring 2 v    at   330  ->  1: soeos  3: dkedar  4: m
+   ring 2 169v at   357  ->  1: d  3: aros  4: d
+   ring 2 v    at    65  ->  1: ofol  3: x  4: l
+   ring 2 169v at    90  ->  1: yty  3: vo  4: ar
+   ring 2 v    at   155  ->  1: pchchy  3: (daiin 6 deg off)  4: y
+   ring 2 169v at   181  ->  1: dal  3: (otal 5 deg off)  4: teodar
+   ring 2 v    at   236  ->  1: okal  3: otey  4: sheky
+   ring 2 169v at   261  ->  1: shkeal  3: shes  4: oteeody
+   ring 3 vo   at    89  ->  1: yty  2: 169v  4: ar
+   ring 3 v    at   207  ->  1: okeey  2: y  4: otodal
+   ring 4 v    at   307  ->  1: v  2: o  3: lkeeol
+
+ring 3 turned by -3.0 so that its v points at the y of the row at 291 degrees:
+   ring 1 v    at   309  ->  2: o  3: daiin  4: v
+   ring 1 vs   at   334  ->  2: x  3: ofchey  4: m
+   ring 1 v    at   196  ->  2: 170  3: sh  4: teodar
+   ring 2 v    at   330  ->  1: soeos  3: ofchey  4: m
+   ring 2 169v at   357  ->  1: d  3: o  4: d
+   ring 2 v    at    65  ->  1: ofol  3: yf  4: l
+   ring 2 169v at    90  ->  1: yty  3: s  4: ar
+   ring 2 v    at   155  ->  1: pchchy  3: deeodal  4: y
+   ring 2 169v at   181  ->  1: dal  3: tchor  4: teodar
+   ring 2 v    at   236  ->  1: okal  3: 172  4: sheky
+   ring 2 169v at   261  ->  1: shkeal  3: aiin  4: oteeody
+   ring 3 vo   at   173  ->  1: opaiin  2: p  4: (dar 7 deg off)
+   ring 3 v    at   291  ->  1: sher  2: y  4: (l 5 deg off)
+   ring 4 v    at   307  ->  1: v  2: o  3: daiin

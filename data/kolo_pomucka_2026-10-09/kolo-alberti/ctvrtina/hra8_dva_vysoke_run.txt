@@ -1,0 +1,43 @@
+words read: 38718
+## 0 e between the two gallows
+   kk: 0   kt: 0   kp: 0   kf: 1
+   tk: 1   tt: 0   tp: 0   tf: 1
+   pk: 1   pt: 0   pp: 0   pf: 0
+   fk: 0   ft: 0   fp: 0   ff: 0
+## 1 e between the two gallows
+   kek: 1   ket: 1   kep: 0   kef: 1
+   tek: 0   tet: 0   tep: 0   tef: 0
+   pek: 1   pet: 1   pep: 0   pef: 0
+   fek: 1   fet: 0   fep: 0   fef: 0
+     fek: cfhekchdy(f41v)
+     kef: shckhefy(f46v)
+     kek: ckheckhy(f87r)
+     ket: ykecthey(f26r)
+     pek: cpheckhy(f87v)
+     pet: cphecthy(f87r)
+## 2 e between the two gallows
+   keek: 2   keet: 0   keep: 1   keef: 1
+   teek: 0   teet: 1   teep: 1   teef: 0
+   peek: 1   peet: 0   peep: 0   peef: 0
+   feek: 0   feet: 0   feep: 0   feef: 0
+     keef: shekeefy(f66r)
+     keek: skeekyd(f102r2) chekeek(f108v)
+     keep: cheolkeepchy(f43r)
+     peek: qocpheeckhy(f100r)
+     teep: ctheepoey(f68v3)
+     teet: ctheety(f48r)
+## 3 e between the two gallows
+   keeek: 0   keeet: 0   keeep: 1   keeef: 0
+   teeek: 0   teeet: 0   teeep: 0   teeef: 0
+   peeek: 0   peeet: 1   peeep: 0   peeef: 0
+   feeek: 0   feeet: 0   feeep: 0   feeef: 0
+     keeep: ykeeepol(f68v2)
+     peeet: apeeety(f68v1)
+## 4 e between the two gallows
+   keeeek: 0   keeeet: 0   keeeep: 0   keeeef: 0
+   teeeek: 0   teeeet: 0   teeeep: 0   teeeef: 0
+   peeeek: 0   peeeet: 0   peeeep: 0   peeeef: 0
+   feeeek: 0   feeeet: 0   feeeep: 0   feeeef: 0
+
+after kee or tee the next gallows is p or f: 3 of 6
+after ke or te the next gallows is p or f: 1 of 3

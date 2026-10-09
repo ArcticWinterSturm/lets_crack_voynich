@@ -1,0 +1,30 @@
+## prstenec1: 154 glyphs, 90 of them are signs of the row
+  as drawn: 3  l(dkals) r(qokar) k(okal)
+  turned by 294.5: 12  r(ar) k(rkedam) m(rkedam) r(sar) y(yty) d(dshdy) p(pchchy) o(okeey) d(daram) r(daram) y(dydas) r(sher)
+  turned by  28.0: 10  r(ar) o(sos) m(rkedam) r(sar) y(yty) k(dkals) p(pchchy) r(r) m(daram) o(o)
+  turned by 172.0: 9  o(soeos) r(ar) f(soefchees) t(yty) y(otey) r(r) o(okal) l(okal) k(shkeal)
+  turned by  75.5: 8  o(ofol) l(ofol) r(sar) o(oty) r(r) o(okal) l(okal) r(sher)
+  turned by 106.5: 8  r(rkedam) y(y) o(otey) k(dkals) p(pchchy) o(okeey) d(daram) k(okal)
+  turned by 119.5: 8  r(ar) o(sos) k(rkedam) m(rkedam) d(daiir) r(daiir) t(oty) o(karody)
+  the middle turn of all 720 has 4
+
+## prstenec3: 98 glyphs, 54 of them are signs of the row
+  as drawn: 3  d(dkedar) r(dkedar) t(tchor)
+  turned by 225.0: 10  t(otey) y(ofchey) o(o) d(d) o(aros) t(eeety) r(tchor) l(otal) d(daro) r(daro)
+  turned by  37.5: 9  o(okeeod) d(okeeod) r(dkedar) k(k) r(tchor) k(kedar) l(otal) d(daro) r(daro)
+  turned by 306.0: 8  t(otey) k(lkeeol) r(dkedar) d(chedaiin) o(tchor) l(otal) d(daro) r(daro)
+  turned by 109.0: 6  d(daiin) f(ofchey) o(o) l(lkeeol) r(aros) y(y)
+  turned by 118.0: 6  o(okeeod) l(l) d(chedaiin) k(k) o(tchor) o(daro)
+  turned by 280.5: 6  d(daiin) f(ofchey) o(o) l(lkeeol) x(x) d(dal)
+  the middle turn of all 720 has 2
+
+## prstenec4: 59 glyphs, 43 of them are signs of the row
+  as drawn: 4  l(l) r(r) d(d) l(otodal)
+  turned by 201.5: 7  m(m) c(c) 171(171) r(dar) o(otodal) d(otodal) t(oteeody)
+  turned by 277.0: 7  m(m) 170(170) l(l) r(ar) y(y) t(teodar) l(otodal)
+  turned by   7.5: 6  o(o) r(ar) y(y) t(teodar) o(otodal) k(sheky)
+  turned by  60.5: 6  d(d) r(ar) r(dar) t(otodal) o(oteeody) x(x)
+  turned by 103.5: 6  170(170) l(l) x(x) r(dar) d(otodal) k(sheky)
+  turned by 155.5: 6  f(f) d(dar) r(dar) t(otodal) o(oteeody) x(x)
+  the middle turn of all 720 has 2
+

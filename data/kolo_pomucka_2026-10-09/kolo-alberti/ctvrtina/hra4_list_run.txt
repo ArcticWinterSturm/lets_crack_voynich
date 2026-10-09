@@ -1,0 +1,80 @@
+## signs beside the word as places of the row: pieces of the word under them, by quarter
+rary (y o)
+   y: Q1: weak y (ring 4)
+   o: nothing
+sals (s sh)
+   s: not a sign of the row
+   sh: not a sign of the row
+qor (y d o)
+   y: Q1: weak o (ring 3)
+   d: nothing
+   o: nothing
+dary (f 169)
+   f: Q2: STRONG ar (ring 4)
+   169: Q1: weak d (ring 4), weak d (ring 1) | Q2: STRONG ar (ring 4)
+ykeol (x air d)
+   x: nothing
+   air: not a sign of the row
+   d: nothing
+saly (sh y)
+   sh: not a sign of the row
+   y: Q1: weak y (ring 4)
+salf (f f)
+   f: Q4: weak l (ring 1)
+fary (y o)
+   y: Q1: weak y (ring 4)
+   o: nothing
+qotesy (d s f)
+   d: nothing
+   s: not a sign of the row
+   f: Q1: weak o (ring 1) | Q4: weak o (ring 1)
+ykaly (c 172)
+   c: Q1: weak l (ring 4) | Q2: weak l (ring 4), weak k (ring 3)
+   172: Q1: weak l (ring 4) | Q2: weak l (ring 4)
+doly (x t)
+   x: nothing
+   t: Q1: weak d (ring 3) | Q2: weak y (ring 3)
+saiin (o 172 l)
+   o: Q3: weak s (ring 4)
+   172: Q4: STRONG WHOLE saiin (ring 1)
+   l: Q3: weak s (ring 4)
+qokal (r t)
+   r: Q1: weak l (ring 1) | Q2: weak o (ring 4), weak l (ring 4)
+   t: nothing
+qolsa (o x p)
+   o: Q3: weak s (ring 4)
+   x: Q3: weak a (ring 1)
+   p: Q1: weak o (ring 1) | Q4: STRONG o l (ring 1), weak l (ring 1)
+raral (d)
+   d: nothing
+
+words with a strong piece under a sign beside them: 3 of 15: dary Q2, saiin Q4, qolsa Q4
+
+## would a mark of the word name the quarter of its strong pieces?
+  e_count              0: dary:Q2 saiin:Q4 qolsa:Q4
+  core_class           --: dary:Q2 saiin:Q4 qolsa:Q4
+  bench                -: dary:Q2 saiin:Q4 qolsa:Q4
+  a_or_o_before_last   -: dary:Q2 qolsa:Q4 | a: saiin:Q4
+  q                    -: dary:Q2 saiin:Q4 | q: qolsa:Q4
+  gallows              -: dary:Q2 saiin:Q4 qolsa:Q4
+  first                d: dary:Q2 | s: saiin:Q4 | q: qolsa:Q4
+  last                 y: dary:Q2 | n: saiin:Q4 | a: qolsa:Q4
+
+## from inside out: the sign beside the word found alone on rings 1, 3, 4, the sign of the row over it
+rary    y -> r(Q2,r1), t(Q2,r3), y(Q1,r4), 171(Q2,r4), v(Q3,r4) ; o -> f(Q1,r1), 172(Q1,r1), p(Q4,r1), 171(Q4,r1), 169(Q1,r3), y(Q1,r3), 172(Q4,r4), r(Q2,r4)   => first, last
+sals    s -> t(Q2,r1), 169(Q2,r3), 171(Q1,r4), o(Q3,r4), 171(Q4,r4) ; sh -> d(Q2,r1), 171(Q3,r3)   => -
+qor     y -> r(Q2,r1), t(Q2,r3), y(Q1,r4), 171(Q2,r4), v(Q3,r4) ; d -> 169(Q1,r1), m(Q4,r1), t(Q1,r3), 169(Q1,r4), d(Q3,r4) ; o -> f(Q1,r1), 172(Q1,r1), p(Q4,r1), 171(Q4,r1), 169(Q1,r3), y(Q1,r3), 172(Q4,r4), r(Q2,r4)   => last
+dary    f -> 172(Q1,r1), 170(Q1,r4) ; 169 -> stands nowhere alone   => -
+ykeol   x -> r(Q3,r3), d(Q2,r4), r(Q4,r4) ; air -> stands nowhere alone ; d -> 169(Q1,r1), m(Q4,r1), t(Q1,r3), 169(Q1,r4), d(Q3,r4)   => -
+saly    sh -> d(Q2,r1), 171(Q3,r3) ; y -> r(Q2,r1), t(Q2,r3), y(Q1,r4), 171(Q2,r4), v(Q3,r4)   => last
+salf    f -> 172(Q1,r1), 170(Q1,r4)   => -
+fary    y -> r(Q2,r1), t(Q2,r3), y(Q1,r4), 171(Q2,r4), v(Q3,r4) ; o -> f(Q1,r1), 172(Q1,r1), p(Q4,r1), 171(Q4,r1), 169(Q1,r3), y(Q1,r3), 172(Q4,r4), r(Q2,r4)   => first, last
+qotesy  d -> 169(Q1,r1), m(Q4,r1), t(Q1,r3), 169(Q1,r4), d(Q3,r4) ; s -> t(Q2,r1), 169(Q2,r3), 171(Q1,r4), o(Q3,r4), 171(Q4,r4) ; f -> 172(Q1,r1), 170(Q1,r4)   => -
+ykaly   c -> r(Q1,r4) ; 172 -> v(Q4,r3)   => -
+doly    x -> r(Q3,r3), d(Q2,r4), r(Q4,r4) ; t -> y(Q2,r4)   => first, last
+saiin   o -> f(Q1,r1), 172(Q1,r1), p(Q4,r1), 171(Q4,r1), 169(Q1,r3), y(Q1,r3), 172(Q4,r4), r(Q2,r4) ; 172 -> v(Q4,r3) ; l -> r(Q1,r1), p(Q4,r1), 171(Q1,r3), l(Q1,r4), c(Q1,r4), r(Q2,r4), c(Q2,r4), 171(Q4,r4)   => -
+qokal   r -> k(Q3,r1), 171(Q3,r1), r(Q1,r4), x(Q2,r4), 170(Q2,r4) ; t -> y(Q2,r4)   => -
+qolsa   o -> f(Q1,r1), 172(Q1,r1), p(Q4,r1), 171(Q4,r1), 169(Q1,r3), y(Q1,r3), 172(Q4,r4), r(Q2,r4) ; x -> r(Q3,r3), d(Q2,r4), r(Q4,r4) ; p -> stands nowhere alone   => -
+raral   d -> 169(Q1,r1), m(Q4,r1), t(Q1,r3), 169(Q1,r4), d(Q3,r4)   => -
+
+words whose first and last glyph both come out: 3 of 15

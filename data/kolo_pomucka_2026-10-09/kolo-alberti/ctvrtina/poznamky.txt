@@ -1,0 +1,157 @@
+# Značka čtvrtiny: poznámky (noc na 9. 10. 2026)
+
+Směr: čím písař čtenáři říká, kterou ze čtyř kopií abecedy vzal. Hrála jsem s kolem v kódu a tvary si vyřezávala ze skenů. Proti náhodě se neměřilo nic; čísla jsou „sedí u k z n“ na sadě příkladů a u dvou her stejný počet pro schválně špatné pravidlo (posunuté místo), aby bylo vidět, jak je shoda laciná. Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+
+## Co vyšlo
+
+- **Značku se čtyřmi hodnotami uvnitř slova jsem nenašla.** Počet `e`, jádro, lavice, `a`/`o` ani `k`/`t` neřeknou, ve které čtvrtině slovo na kole stojí (18 až 22 z 55 slov prstenců 1, 3 a 4).
+- **Kolo samo rozlišuje jen půlky, a to znakem `f` proti `p`.** Všech sedm `f` na prstencích 1, 3 a 4 stojí v první půlce kola, obě slova s `p` ve druhé, stejně jako deváté místo řady. Na listu f66r stojí `f` v jednom bloku řádků (13 `f` a žádné `p` uvnitř, 2 `f` a 12 `p` vně). Je to přepínač o dvou polohách, tedy půlka toho, co se hledá.
+- **Počet `e` jde číst jinak než jako čtvrtinu:** jako kroky po řadě od vysokého znaku k ose (`kee` = `tee` = deváté místo = `p`/`f`). Na kole to sedí u 6 slov z 31 pevně, na listu ne.
+
+## Kandidáti
+
+### 1. `f` a `p` jsou jeden znak ve dvou polohách; poloha je půlka kola a drží po úsecích
+
+**Kroky.**
+
+1. Než napíšu slovo s jednonohým vysokým znakem, podívám se, ve které půlce kola mám prst.
+2. V té půlce se podívám na deváté místo řady: v první a druhé čtvrtině tam stojí `f` (jedna smyčka), ve třetí a čtvrté `p` (dvě smyčky).
+3. Vysoký znak napíšu v tom tvaru. Dokud prst půlku neopustí, píšu ho stejně.
+4. Čtenář podle `f` nebo `p` ví, ve které půlce číst. Ze čtyř kopií zbudou dvě.
+
+**Příklad na skutečných položkách.** První prstenec: `ofol` stojí na 62° až 67° (druhá čtvrtina) a má `f`; deváté místo řady té čtvrtiny je `f` (82° až 88°). `opaiin` stojí na 166° až 175° (třetí čtvrtina) a má `p`; deváté místo tam je `p` (173° až 178°). Třetí prstenec má v první čtvrtině `ofchey`; první řádek f66r nese totéž slovo jako `opchedy`, tedy v druhé poloze. Na listu f66r jsou v poloze `f` řádky 14 až 21: `sholfordaiin`, `fchedyr`, `ofaram`, `fchdar`, `cfhol`, `shofol`, `shekeefy`, ve sloupci znaků tři `f`, ve sloupci slov `salf` a `fary`. Mimo ně stojí `opchedy`, `chap`, `qopaiin`, `qopchy`, `lpchees`, `pchedy`, `cphedy`.
+
+**Kde sedí.**
+
+- **T2, kolo:** 9 z 9 položek prstenců 1, 3 a 4, které `f` nebo `p` nesou. `f`: `soefchees` (358° až 8°), `defo` (30° až 35°), značka `f` (37° až 40°), `ofol` (62° až 67°) v prvním prstenci; `ofchey` (329° až 342°) a `yf` (67° až 75°) ve třetím; `f` (14° až 20°) ve čtvrtém. `p`: `pchchy` (148° až 156°) a `opaiin` (166° až 175°) v prvním. Tvary jsem vyřízla ze skenu (`arch_f_p.jpg`): všechna `f` mají jednu smyčku, obě `p` dvě.
+- **T5, f49v:** 3 ze 3 skupin sloupce. První skupina začíná `f` a má `r` čtvrtého místa řady, druhá a třetí začínají `p` a mají „dvojku“ dvanáctého místa. `f`/`p` tam tedy jde s tvarem jiného znaku. Jednu a dvě smyčky jsem viděla sama (`f49v_gallows.jpg`); že třetí znak první skupiny je jiný než ve druhé a třetí, je na `f49v_sloupec.jpg` vidět taky, přiřazení ke čtvrtému a dvanáctému místu řady beru z dřívějšího čtení tvarů (E22).
+- **T1, f66r:** 25 z 27 znaků `f` a `p` celého listu (text, sloupec znaků, sloupec slov; bez vysokého znaku přidaného před první slovo odstavce) sedí na pravidlo „řádky 14 až 21 píšou `f`, ostatní `p`“. Uvnitř 13 `f` a žádné `p`, vně 2 `f` (`chefchy` v řádku 1, znak `f` u řádku 8) a 12 `p`. Řádky s `f` nebo `p` jdou za sebou p p p p f f f f p p; v textu je to 20 znaků v 5 úsecích. Tvary v řádcích 1, 14 a 18 jsem ověřila (`f66r_gallows.jpg`).
+- **T3:** kolo `ofchey`, list `opchedy`. Je to s pravidlem v souladu, samo nic nedokládá.
+
+**Kde nesedí.**
+
+- **Říká půlku, ne čtvrtinu.** Druhý bit jsem nenašla: `k`/`t`, `ch`/`sh` ani počet `e` ho nedají, dvojice `f`/`p` × `ch`/`sh` sedí u 1 slova ze 3.
+- **Střed kola 0 ze 2:** `oparairdly` má `p` na 126° až 131°, pár stupňů před hranicí půlek (134°), a `ocfhor` má `cfh` na hranici třetí a čtvrté čtvrtiny, tedy v půlce `p`.
+- **Na straně `p` jsou na kole jen dvě slova a stojí vedle sebe.** Všech sedm `f` navíc leží ve výseku 329° až 75°, takže „půlka“ je čtení podle řady; prstence samy říkají jen „`f` u začátku, `p` naproti“.
+- **Blok řádků 14 až 21 jsem vymezila až po prohlédnutí** (dvě volné hranice), a tři ze čtyř `f` sloupce znaků stojí u slov `salf` a `qotesy`, takže sloupce listu nejsou tři nezávislá svědectví.
+- **V jednom řádku se obě polohy potkají:** první řádek f66r (čtyři `p` a `chefchy`), první řádek f49v (`cphokchol` a `chcfhhy`).
+- **Na f49v jde `f` s `r` čtvrtého místa a `p` s „dvojkou“ dvanáctého,** ale na kole stojí obě ta místa v každé čtvrtině. Že je to tentýž přepínač jako půlka kola, z toho neplyne.
+- **Slovo z toho nevznikne.** Je to značka, ne postup. O švu, okrajích řádku a `aqua` neříká nic.
+
+**Co by ho zabilo.** (a) Další listy, kde se `f` a `p` střídají slovo od slova a úseky nedělají. (b) Kdyby `f` proti `p` předpovědělo to, co stojí hned za ním ve slově, a ne úsek. (c) Kdyby první a druhou půlku kola psaly dvě ruce s různým zvykem; pak je poloha na kole zvyk písaře, ne značka. (d) Nález `p` v první půlce nebo `f` ve druhé při novém čtení prstenců.
+
+**Síla:** dvě nezávislé věci (kolo a list f66r, k tomu sloupec f49v), ale jen pro značku o dvou polohách.
+
+**Co by znamenalo točit kolem málo.** Zůstat v jedné půlce: `f` a `p` pak jdou v úsecích, jak na f66r, a v knize převládne jedna poloha (`p`). Domácí půlka by byla ta s `p`, tedy třetí a čtvrtá čtvrtina, kde čtvrtý prstenec nese slova (`dar`, `teodar`, `otodal`, `sheky`, `oteeody`), ne ta, kterou kolo začíná.
+
+### 2. `e` je krok po řadě od vysokého znaku k ose; zbytek slova stojí pod tím místem a čtvrtinu říká on sám
+
+**Kroky.**
+
+1. Vysoký znak slova najdu v řadě: `k` je sedmé místo čtvrtiny, `t` jedenácté, `p` nebo `f` deváté (osa).
+2. Za každé `e` hned za ním posunu prst o místo k ose: `ke` osmé, `kee` deváté; `te` desáté, `tee` deváté.
+3. Pod tím místem se podívám do všech čtyř čtvrtin na prstence 1, 3 a 4.
+4. Zbytek slova je jedna z položek, které tam stojí. Která to je, říká čtvrtinu; značka čtvrtiny je tedy to, co je napsáno.
+5. Dopředu: buňku (místo × čtvrtina) zapíšu jako začátek + vysoký znak + počet `e` + to, co v buňce stojí.
+
+**Příklad.** `lkeeol` (třetí prstenec): `k` + `ee` je deváté místo. Na devátém místě čtvrté čtvrtiny stojí v prvním prstenci `o` `l` (252° a 255°, nad `p` na 255°): `l` + `kee` + `ol`. `ofol` (první prstenec): `f` je deváté místo samo, zbytek `ol`, totéž `o` `l`. `kedar`: `ke` je osmé místo (`m`); ve třetí čtvrtině pod ním stojí ve čtvrtém prstenci `dar` (161° až 172°). `qokar`: `k` bez `e` je sedmé místo; v první čtvrtině stojí přesně nad `k` řady v prvním prstenci `ar` (338° až 341°).
+
+**Kde sedí.**
+
+- **T2, kolo:** 6 z 31 slov s vysokým znakem pevně (`ofol` a `lkeeol` na `o` `l`, `qokar` a `karody` na `ar`, `dkedar` a `kedar` na `dar`), `opaiin` na hraně (`aiin` třetího prstence začíná na kraji devátého místa čtvrté čtvrtiny), dalších 8 jedním znakem. Když se místo schválně posune o 1 až 8 míst, sedí silně 0 až 3 slova.
+- **Samo dává tři vlastnosti textu:** `p` a `f` nikdy před `e` (na ose už stojí), nejvýš jeden vysoký znak ve slově (jedna adresa), `kee` a `tee` jako totéž (kniha píše `oteeod` za `okeeod`).
+
+**Kde nesedí.**
+
+- **T1:** 0 ze 4 slov sloupce s vysokým znakem (`ykeol`, `qotesy`, `ykaly`, `qokal`); `qotesy` vyjde, jen když `t` kráčí dopředu (`s` `y` na dvanáctém místě druhé čtvrtiny).
+- **T3:** 1 z 8 slov prvního řádku f66r, a to na hraně (`pdaiin`).
+- **`okeeod` samo jen slabě:** `o` stojí na devátém místě, `d` už na desátém.
+- **Nejčastější slova knihy s `ke` a `kee` končí `y` a `dy`,** a `y` pod osmým ani devátým místem nestojí v žádné čtvrtině.
+- **Slova bez vysokého znaku nemají adresu.** Šev a okraje řádku z toho nepadají.
+- **Přímá zkouška v knize nerozhodla.** Na listu stojí `shekeefy` (řádek 21): za `kee` hned `f`, tedy znak, na který kroky dojdou. Slov, kde za `kee` nebo `tee` stojí hned další vysoký znak, je ale v celém přepisu šest: `shekeefy`, `cheolkeepchy` a `ctheepoey` mají `p` nebo `f`, `skeekyd`, `chekeek` a `ctheety` mají `k` nebo `t` (`hra8_dva_vysoke_run.txt`).
+
+**Co by ho zabilo.** Stačí vzít koncové `y` vážně jako to, co má pod místem stát: tam není. Přežilo by jen, kdyby koncové `y` bylo prázdné; pak je to hádání. Druhá zkouška: jiný list s řadou, kde by adresa musela sedět líp než posunutá.
+
+**Síla:** opakuje se, jen na kole.
+
+**Co by znamenalo točit kolem málo.** Málo `e` je blízko vysokého znaku. `k` bez `e` je sedmé místo, a tam v první čtvrtině stojí `ar` a `aiin`.
+
+### 3. První znak slova jako značka čtvrtiny
+
+**Kroky.**
+
+1. Podívám se na první znak slova.
+2. `s` je první čtvrtina, `r` druhá, slovo začínající rovnou vysokým znakem třetí, `q` nebo `sh` čtvrtá. `o` a `d` neříkají nic.
+3. Zbytek slova hledám v té čtvrtině.
+
+**Příklad.** Slovo sloupce `qor` (řádky 5 až 7 listu): `q` je čtvrtá čtvrtina. Pátý řádek zní `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`; na kole stojí ve čtvrté čtvrtině vedle sebe `qokar` (222° až 231°), `sheky` (229° až 244°) a `oteeody` (249° až 269°) a řádek je má v témže pořadí (`qokeeody` má proti `oteeody` jiný začátek a `k` za `t`). `raral` (znak `d`): `r` je druhá čtvrtina, a nápis středu `aralarar` míří na `d` druhé čtvrtiny.
+
+**Kde sedí.** T2: 14 ze 17 slov kola s těmi začátky (`s` 4 ze 6, `sh` 3 ze 4, `r` 1 z 1, vysoký znak vpředu 5 z 5, `q` 1 z 1). T1: 4 slova z 15 pevně (`saly` stojí v první čtvrtině celé, `raral`, `rary` přes `o` čtvrtého prstence pod dvanáctým místem druhé čtvrtiny, `qolsa` přes `o` `l` pod `p` čtvrté); u `qor`, `qokal` a `qotesy` stojí jejich znaky `d`, `r`, `o` v řadě nad `qokar`, což stránka má jako bod 6.
+
+**Kde nesedí.** 30 z 55 slov kola začíná `o` nebo `d` a stojí ve všech čtvrtinách. `saiin` začíná `s` a stojí ve čtvrté. Slova listu na `d`, `y` a `f` nemají kam. Přiřazení jsem vybrala až po prohlédnutí kola.
+
+**Co by ho zabilo.** Jediné další slovo kola na `s`, `r`, `q` nebo `sh` mimo svou čtvrtinu to neshodí (tři už tam jsou), takže se to na kole shodit nedá; rozhodl by jiný materiál, a ten nemám.
+
+**Síla:** jedno místo.
+
+### 4. Počet `e` jako čtvrtina
+
+**Kroky.** 1. Spočítám `e` ve slově. 2. Žádné je domácí čtvrtina, jedno další po směru hodin, dvě protější, tři předchozí. 3. Písmena slova z kotouče čtu v té čtvrtině.
+
+**Příklad.** `okeeod` a `lkeeol` mají dvě `e` a stojí obě v první čtvrtině třetího prstence. `okeey` a `deeodal` mají taky dvě a stojí ve třetí, `oteeody` ve čtvrté, `okees` v první.
+
+**Kde sedí.** Nejlepší jedno přiřazení dá 20 z 55 slov. Jediné čisté místo: čtvrtá čtvrtina třetího prstence nemá `e` ani v jednom z pěti slov.
+
+**Kde nesedí.** Všude jinde; první čtvrtina prvního prstence má slova s žádným, jedním, dvěma i třemi `e`.
+
+**Síla:** nic.
+
+## `aqua` dopředu
+
+Neumím. Chybí, kudy písmeno vstupuje do řady, a žádný z mých kandidátů to neříká. Mechaniku druhého kandidáta ukážu s přiřazením, které jsem si vymyslela a které nic nedokládá: dvacet buněk (místa 7 až 11 krát čtyři čtvrtiny) nese dvacet písmen Albertiho kotouče po řadě, v první čtvrtině A až E.
+
+- **A** je sedmé místo první čtvrtiny: `k`, pod ním `ar` nebo `aiin`, tedy `okar` nebo `okaiin`.
+- **Q** je desáté místo třetí čtvrtiny: `te`, pod ním v prvním prstenci `dal`, tedy `otedal`.
+- **V** je deváté místo čtvrté čtvrtiny: `kee`, `tee` nebo `p`, pod ním `o` `l`, tedy `okeeol` nebo `opol`.
+- **A** znovu: `okar`.
+
+`aqua` by bylo `okaiin otedal okeeol okar`. Vypadá to jako kniha, protože je to z jejích kusů složené; a čtyři slova za čtyři písmena je moc dlouhé.
+
+## Slepé uličky
+
+- **Jádro (vysoký znak ano/ne krát lavice ano/ne) jako čtvrtina:** 19 z 55.
+- **Lavice `ch` proti `sh`:** 5 z 10 po čtvrtinách, 7 z 10 po půlkách; **`a` nebo `o` před posledním znakem:** 11 z 29; **`q`:** na kole jediné slovo.
+- **`k` proti `t` jako čtvrtina nebo strana osy:** slova s `t` stojí za osou 6krát z 8, slova s `k` před osou 7krát ze 14; počet smyček (`k`, `f` proti `t`, `p`) po půlkách 19 z 31.
+- **`f`/`p` krát `ch`/`sh` jako dva bity čtvrtiny:** 1 ze 3 slov, která nesou obojí.
+- **Znaky vedle slova listu jako místa řady, čtvrtina podle značky slova:** celý kus slova stojí pod svým znakem u 3 slov z 15 (`dary`, `saiin`, `qolsa`) a žádná značka je nedělí. Zevnitř ven vyjde první i poslední znak u 3 z 15 (`rary`, `fary`, `doly`), při dvou až osmi kopiích každého znaku na prstencích.
+- **Křížová zkouška s pokusem hlavní relace** (znak řádku je místo řady a řádek se čte z prstenců od toho místa dál, `scripts/f66r_sign_address.py`): nejlepší ze čtyř míst znaku padne do půlky, kterou říká `f` nebo `p` řádku, u 7 řádků, do opačné u 8, u 12 nerozhodně. První řádek vyjde (čtvrtá čtvrtina, řádek píše `p`), dál nic.
+- **Kolo nezapadne ani po glyfech:** při žádném otočení nestojí pod vlastním znakem řady víc než 12 z 90 glyfů prvního prstence (10 z 54 u třetího, 7 ze 43 u čtvrtého).
+- **Čtvrtiny jako čtyři varianty jednoho seznamu** (`okey` | `otey` | `okeey` na stejném místě tří čtvrtin): podobné položky na stejném místě dvou čtvrtin stojí jednou ve všech třech prstencích dohromady; když se čtvrtina posune o 2 až 15 míst, vyjde jich na prstenec 0 až 5. Byla to tři vybraná místa.
+- **Prstence rozvržené po osminách:** položka končí na ose čtvrtiny 8krát z 12, na jiných místech řady 3 až 8krát.
+- **Počet `e` ve stejném místě tří čtvrtin třetího prstence** (`lkeeol`, `k` `eeety`, `kedar`: dvě, tři, jedno) se v prvním prstenci neopakuje (`okey`, `otey`, `okeey`: jedno, jedno, dvě).
+
+## Co jsem viděla cestou
+
+- **Koncovky jdou po čtvrtinách víc než vnitřky.** Slova na `-s` stojí v první čtvrtině 5krát z 8, na `-al` ve čtvrté 6krát z 9, na `-ar` ve druhé a třetí 6krát ze 7 a v první nikdy.
+- **Třetí prstenec začíná každou čtvrtinu slovem na `d`:** `daiin`, `dkedar`, `deeodal` (za značkou `x`), `dal`. První prstenec začíná čtvrtiny slovy `saly`, `rkedam`, `dkals`, `qokar`; druhá čtvrtina tedy začíná v obou `rkedam` a `dkedar`.
+- **Dvanáct z patnácti slov sloupce f66r začíná `s`, `r`, `d` nebo `q`,** tedy znaky, kterými začínají čtvrtiny prvního prstence.
+- **`ar` stojí přesně nad `k` řady v první čtvrtině, `a` `r` nad `x` a `k` ve třetí, `sar` nad `x` ve druhé.**
+- **Směr „ram“ si `p` a `f` po čtvrtinách vyřezává taky** (`../ram/pf_q*.png`); jeho závěr neznám.
+
+## Soubory
+
+Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+- `kolo.py`: pomocné funkce (buňky řady, co stojí pod buňkou).
+- `dump.py`, `dump_run.txt`: celé kolo po položkách a buňkách.
+- `hra1_slova_kola.py`, `hra1_slova_kola_run.txt`: každá značka proti čtvrtině, kde slovo stojí.
+- `hra2_kroky_e.py`, `hra2_kroky_e_run.txt`: `e` jako kroky od vysokého znaku.
+- `hra3_glyfy_pod_radou.py`, `hra3_glyfy_pod_radou_run.txt`: zapadne kolo po glyfech?
+- `hra4_list.py`, `hra4_list_run.txt`: patnáct slov listu a jejich znaky.
+- `hra5_f_p_v_textu.py`, `hra5_f_p_v_textu_run.txt`: `f` a `p` na f66r a f49v v pořadí textu.
+- `hra6_varianty_ctvrtin.py`, `hra6_varianty_ctvrtin_run.txt`: čtvrtiny jako varianty jednoho seznamu.
+- `hra7_osminy.py`, `hra7_osminy_run.txt`: končí položky na ose čtvrtiny?
+- `hra8_dva_vysoke.py`, `hra8_dva_vysoke_run.txt`: slova knihy se dvěma vysokými znaky, které dělí jen `e`.
+- `hra9_adresa_a_pulka.py`, `hra9_adresa_a_pulka_run.txt`: adresa řádku (pokus hlavní relace) proti půlce podle `f` a `p`.
+- `vyrez.py`, `stred.py`: výřezy ze skenu f57v.
+- Výřezy: `arch_f_p.jpg` (všechna `f` a `p` kola), `arch_stred.jpg` (nápisy středu), `f49v_gallows.jpg` a `f49v_sloupec.jpg` (sloupec f49v), `f66r_gallows.jpg`, `f66r_blok_14_21_1.jpg`, `f66r_blok_14_21_2.jpg`, `f66r_blok_1_4_1.jpg`, `f66r_blok_1_4_2.jpg` (řádky f66r).

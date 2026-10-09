@@ -6,7 +6,9 @@ Zadání RemoteFox (8. 10. 2026, 4:50): rozkládat slova na předložku, kořen 
 
 ## Kolo je dešifrovací pomůcka: jak ji použít
 
-Od noci na 9. 10. 2026 (relace voynich-f0). Tady stojí zadání slovy RemoteFox, pracovní hypotéza a pokusy, jak šly za sebou. Nic se tu neměří: hraje se s kolem a u každého pokusu stojí, co se udělalo a co vyšlo.
+Od noci na 9. 10. 2026 (relace voynich-f0). Tady stojí zadání slovy RemoteFox, pracovní hypotéza, popis Albertiho šifry a pokusy, jak šly za sebou. Nic se tu neměří: hraje se s kolem a u každého pokusu stojí, co se udělalo a co vyšlo.
+
+> !! **Axiom téhle stránky: kolo je šifrovací stroj.** Neptáme se, jestli jím je. Hledáme, jak se obsluhuje: co se na něm nastaví, co se z něj čte a co se potom napíše. (RemoteFox, 9. 10. 2026: „axiom téhle stránky je ‚je to šifrovací stroj‘“.)
 
 > !! **RemoteFox, 9. 10. 2026 v noci:** „Vycházej z předpokladu, že tohle je dešifrovací pomůcka, to je axiom. Ty se máš snažit přijít na to, jak ji použít. Možná k tomu musíš použít jiná kola? Asi těžko, ty znaky nikde jinde v dokumentu nejsou. Asi musíš nějak geometricky na ní něco udělat. Možná s ní točit? Spíš ne, protože pak by tam ta abeceda nebyla 4×? Nevím. Máš generovat hypotézy a ověřovat je a hrát si s tím. Alberti je fakt jen část.“
 >
@@ -30,19 +32,104 @@ Od noci na 9. 10. 2026 (relace voynich-f0). Tady stojí zadání slovy RemoteFox
 >
 > Body 2 až 4 jsou viděné okem v přepisu, na skenu ověřené nejsou.
 
-### Co z Albertiho sedí
+### Albertiho šifra: jak pomůcka funguje a co o ní Alberti píše
 
-Albertiho pomůcka jsou dva kotouče: pevný s abecedou po pořádku a čísly 1 až 4, a pohyblivý s toutéž abecedou přeházenou. Jeho druhá metoda je skoro doslova postup, který RemoteFox popisuje od začátku.
+Leon Battista Alberti popsal svou pomůcku ve spisu *De componendis cifris* a říká jí *formula*. Četla jsem latinský text spisu (kapitoly II, III a IX až XIX, překlad je můj), anglické a italské heslo Wikipedie a článek Davida Kahna; odkazy jsou na konci oddílu [Co z Albertiho může být naše](#co-z-albertiho-muze-byt-nase).
 
-| Alberti | kolo a list |
-|---|---|
-| pevný kotouč: abeceda po pořádku a čísla 1 až 4 | řada: sedmnáct znaků po pořádku, čtyři z nich číslované (169 až 172) |
-| pohyblivý kotouč: táž abeceda přeházená | čtvrtý prstenec |
-| „první písmeno zprávy je malé, jaké chci; otočím ho pod domluvený index“ | znak na začátku řádku, na f66r ve sloupci |
-| „nastavení změním tak, že napíšu písmeno stojící pod číslem a to otočím pod index“ | poslední znak slova přestaví kolo pro další slovo |
-| písmena pod čísly sama nic neznamenají | konec slova nic nenese, jen říká „otoč“; čísla sama se nepíšou nikdy |
+Spis vznikl z rozhovoru ve vatikánských zahradách: papežský sekretář Dathus po Albertim chtěl, ať vymyslí, čím bezpečně psát a jak číst cizí zachycené šifry. Šifru Alberti vymezuje jako „způsob psaní znaky, které podle domluvy znamenají to, na čem se pisatelé mezi sebou dohodli, aby jim jiní nerozuměli“. Spis má tři díly: postřehy o písmenech latiny, které slouží k luštění, přehled způsobů, jak se šifry skládají, a nakonec vlastní vynález.
 
-Co nesedí: Alberti je písmeno za písmeno, políčko pod políčkem. Na čtvrtém prstenci stojí `l` pětkrát a `y` třikrát a `ch`, `sh`, `e`, `a`, `q` na prstencích znaků nejsou vůbec. Vnitřek slova tedy z kotouče být nemůže; to je místo pro druhou část, přepisovací pravidla.
+![Albertiho kotouč: pevný prstenec s velkými písmeny a čísly 1 až 4, pohyblivý s malými písmeny, index g nastavený pod A](images/teorie/alberti_formula.png)
+
+Kotouč nastavený tak, že `g` stojí pod `A`. Žlutě index a písmeno nad ním, modře čtyři políčka čísel a písmena pod nimi.
+
+#### Jak pomůcka vypadá a jak se obsluhuje
+
+- **Dva kotouče na jedné jehle.** Dva kroužky z měděného plechu, větší pevný (*stabilis*) a menší pohyblivý (*mobilis*); pevný je větší o devítinu svého průměru. Jehla jde středem obou a pohyblivý se kolem ní otáčí.
+- **Obvod každého je rozdělený na 24 stejných políček** (*domicilia*), políčko proti políčku.
+- **Pevný kotouč** nese dvacet velkých písmen po pořádku, psaných červeně (`H` a `K` vynechává, nejsou potřeba), a ve čtyřech zbylých políčkách čísla 1 až 4, malá a černá.
+- **Pohyblivý kotouč** nese dvacet čtyři malých písmen, černých, a ne po pořádku: rozházená, „jak dá ruka a náhoda“ (*ita uti manus et casus dabit*).
+- **Pomůcka musí být ve dvou stejných kusech.** Jeden má pisatel, druhý ten, komu píše.
+- **Index.** Oba se domluví na jednom písmenu, indexu: „je jako klíč“ (*veluti clavis quaedam*). Může to být malé písmeno pohyblivého kotouče, nebo velké písmeno pevného.
+- **Písař nemusí rozumět.** Alberti o své šifře říká, že ji pod diktátem napíše kdokoli, obyčejnými písmeny, a přitom neví, co napsal.
+
+**První způsob: index je malé písmeno** (kapitola XIV; Alberti bere `k`). Pohyblivý kotouč otočím, jak chci, třeba indexem pod `B`. Jako první napíšu velké `B`: tím říkám, jak kotouč stojí. Pak za každé písmeno zprávy napíšu to malé, které stojí pod ním. Po třech nebo čtyřech slovech kotouč přestavím, třeba indexem pod `R`, a do textu napíšu velké `R`. Velké písmeno v textu neznamená nic, jen že se nastavení změnilo.
+
+**Druhý způsob: index je velké písmeno** (kapitola XV; Alberti bere `B`). První písmeno zprávy je malé a zvolím si ho, třeba `q`; kdo čte, otočí ho pod `B`. Dál se píše stejně. Nastavení změním tak, že napíšu jedno písmeno, které právě stojí pod některým číslem, a to otočím pod index.
+
+Příklad z anglického hesla, první způsob, index `g` pod `A`:
+
+```
+pevný kotouč       A B C D E F G I L M N O P Q R S T V X Z 1 2 3 4
+pohyblivý kotouč   g k l n p r t u z & x y s o m q i h f d b a c e
+
+zpráva               L A G V E R 2 R A
+napíše se          A z g t h p m a m g
+```
+
+První `A` říká nastavení. Pod `L` stojí `z`, pod `A` stojí `g`, pod `G` stojí `t` a tak dál. Číslo 2 je do zprávy vložené schválně: písmeno `a`, které pod ním stojí, nic neznamená a čtenář ho zahodí. Potom pisatel napíše `Q`, otočí `g` pod `Q` a pokračuje jinou abecedou. Rukopisy spisu mají přeházenou abecedu každý jinou; tahle je z příkladu v hesle.
+
+#### Čísla
+
+Čtyři malá písmena, která právě stojí pod čísly 1 až 4, mají u Albertiho jméno (*numerales*) a dělají tři věci:
+
+- **Samotné jedno nic neznamená.** Dá se vkládat do textu jako prázdné písmeno (kapitola XIV).
+- **Samotným jedním se mění nastavení** ve druhém způsobu: napíšu ho a otočím pod index (kapitola XV).
+- **Ve skupině po dvou, třech nebo čtyřech je to číslo řádku v tabulce celých vět** (kapitola XVI). Dvojic je 16, trojic 64, čtveřic 256, dohromady 336. Alberti k tomu sestaví tabulku o 336 řádcích: na začátku řádku číslo (11, 12, 13, 14, 21 a dál), za ním věta. Jeho příklad: 12 znamená „Naves quas polliciti sumus milite frumentoque refertas paravimus“ (lodě, které jsme slíbili, máme připravené, plné vojáků a obilí). Kdo čte, najde v dopise písmena stojící pod čísly, přečte z nich číslo a větu vyhledá v tabulce.
+
+Tabulky jsou dvě. První má číslo na začátku každého řádku a za ním větu; je pro toho, kdo čte. Druhá je pro toho, kdo píše: věty jsou v ní srovnané podle věcí pod písmenem titulu (`A` zásobování, `B` válka, `N` lodě), na začátku řádku stojí písmeno titulu, pak věta a číslo až na konci.
+
+Na konci spisu stojí dvě kresby, formula a tabulka čísel od 11 do 4444; za nimi už jen dovětek, že se věty z tabulky dají posílat i světly nebo kouřem.
+
+#### Co píše o ostatních způsobech šifrování
+
+Než dojde ke kotouči, vyjmenuje Alberti, čím se šifry dělají a čím se dají zatemnit (kapitoly IX až XI):
+
+- **Víc různých znaků pro časté písmeno a střídat je:** „víc znaků, které říkají E, a víc, které říkají R“, a nepsat pořád týmž.
+- **Zanedbat pravopis:** nezdvojovat písmena (`arrogans` s jedním `r`), nepsat `u` po `q`, nikde nepsat `h`.
+- **Vkládat „něco jako slova“:** bez samohlásek mezi souhláskami, s vypuštěnými souhláskami, nebo taková, která neznamenají vůbec nic; „nejvíc na začátcích“ (*maxime principiis*) a i jinde v dopise.
+- **Znaky nemusí být naše písmena:** mohou být řecká, arabská, nebo vymyšlená z teček, čárek a jiných tvarů.
+- **Jeden znak může znamenat písmeno, slabiku, slovo nebo celou větu.** Jeho příklady: `A` je papež, `B` vojsko, `D` loďstvo, `R` „nepřítel hnul táborem“.
+- **Víc znaků spojených dohromady, po dvou, po třech i víc, může mít sílu jediného písmene.**
+- **Jeden znak za dvojici písmen,** hlavně za ty, kterým říká *combinales*: písmena, která se při psaní často pojí po dvou (většina souhlásek po `S` nebo před `L` a `R`).
+- **Přeházet pořadí písmen, s řádkem jako jednotkou:** první písmeno slova se napíše jako poslední v řádku, druhé jako předposlední; písmena se dají přenášet i z prvního řádku do druhého nebo do jiného. Totéž jde se slabikami a hlavně s celými slovy. Dodává, že je to skoro nekonečně proměnlivé a temné, ale protože pořádek zůstává stálý, bystrý hledač to nakonec rozplete.
+- **Slovo za slovo:** předložka za předložku (`pro` znamená `ad`), jméno za jméno (`liber` znamená loďstvo), a sloveso jako jméno, kde pády nesou časy: `pater` je `lego`, `patris` `legebam`, `patri` `legi`, `patre` `legam`.
+- **Krycí text s vyznačenými slovy:** vezme se kniha básníka nebo se vymyslí obyčejný dopis a slova, o která jde, jsou v něm rozházená. Vyznačí se nenápadně: tečkou, čárkou, čárkou mezi řádky nebo na okraji, kaňkou, výškrabem. Dá se domluvit, že neplatí označené slovo, ale sousední, protější, nebo slovo o domluvený počet slov či řádků dál.
+- **A pro toho, kdo luští:** latina píše dvaceti písmeny; má-li šifra různých znaků víc, jsou ty navíc prázdné (*otiosas et nihil importantes*) nebo zdvojené, tedy víc znaků pro totéž písmeno.
+
+#### Starší otočná kola
+
+Alberti neříká, odkud nápad má. Kahn a italské heslo jmenují tři starší pomůcky ze soustředných otočných kotoučů:
+
+- **Ramon Llull, 1289:** tři soustředné otočné kotouče různé velikosti s písmeny po obvodu; jak se točí, postaví se vedle sebe všechny trojice písmen. Písmena u něj zastupují pojmy a jdou po pořádku.
+- ***Trivia senatoria*:** tři kotouče, na každém šest slov; otáčením se skládají řetězy tří pojmů.
+- **Giovanni Fontana, *Secretum de thesauro*, kolem 1430** (studoval v Padově): řada soustředných kotoučů s abecedami po pořádku; krátké slovo se složí na společném paprsku a později se z kotoučů zase přečte. Celý ten spis je psaný šifrou.
+
+Rozdíl, který Kahn vyzdvihuje: Llullova písmena jdou po pořádku, Albertiho pohyblivá abeceda je rozházená.
+
+### Co z Albertiho může být naše
+
+U každé věci stojí, kde ji na kole nebo na listu vidím a jestli je zkoušená. Změřené z toho není nic.
+
+- **Dva kotouče, jeden po pořádku a jeden přeházený.** Řada (druhý prstenec) má sedmnáct míst ve stálém pořadí; čtvrtý prstenec má v první půlce skoro tytéž znaky v jiném pořadí. *Zkoušeno:* písmeno za písmeno přes řadu a čtvrtý prstenec dá jen přepsání do jiných znaků (pokusy 2 až 4).
+- **Čtyři políčka čísel.** Albertiho pevný kotouč má mezi písmeny čtyři čísla. Řada má mezi znaky čtyři číslované (169 až 172), kterými kniha nepíše.
+- **Písmena pod čísly.** Jak je kolo nakreslené, stojí pod číslovanými znaky řady ve čtvrtém prstenci: v první čtvrtině `d` (pod 169), `f` (pod 170) a `s` (pod 171); ve druhé `ar`, `r?`, `y` a `l`; ve třetí slova (`teodar`, `otodal`) a ve třetím prstenci `sh` (pod 171); ve čtvrté `oteeody`, `s`, `l` a `o`. Na listu f66r stojí před řádky slova `qotesy` znaky `d` `s` `f`: to jsou všechna tři písmena pod čísly první čtvrtiny. `sals` má `s` a `sh`: obě stojí pod 171, jednou v první a jednou ve třetí čtvrtině (RemoteFox, 9. 10.: čára od `s` přes střed končí na `sh`). `saly` má `sh` a pod ním `y`: 171 třetí a druhé čtvrtiny. `saiin` má `o` 195 `l`: `o` stojí pod 172 a `l` pod 171 čtvrté čtvrtiny. Výhrada: `d`, `s`, `y`, `l` a `o` stojí na kole i jinde, takže kolik z toho je náhoda, zatím nevím.
+- **Tabulka.** Albertiho tabulka vět má na začátku každého řádku číslo zapsané písmeny pod čísly a za ním větu; spis končí dvěma kresbami, kotoučem a tabulkou. Arch má taky dvě věci: kolo a list, kde před každým řádkem stojí znak a vlevo sloupec slov, každé u dvou až tří řádků (u Albertiho titul, pod kterým věty stojí).
+- **Písmeno psané do textu, které říká nastavení.** Alberti ho píše na začátek a znovu po pár slovech. Na listu f66r stojí před každým řádkem jeden znak a v celé knize mívá řádek na začátku znak navíc (`y`, `d`, `s`). *Zkoušeno:* znak řádku jako nastavení čtvrtého prstence nevyšel (pokus 4 a [Řádky listu přes kolo](#radky-listu-pres-kolo)).
+- **Změna nastavení písmenem uvnitř textu.** U Albertiho ji dělá písmeno stojící pod číslem. Na kole by to mohl být poslední znak slova, který přestaví kotouč pro další slovo. *Zkoušeno:* pokus 4, neukázal nic.
+- **Index jako ukazatel.** U Albertiho je to znak jednoho kotouče, který se staví pod znak druhého. Na kole stojí `v` na začátku prvního a čtvrtého prstence a na konci třetího, tedy u nakreslené čáry začátku. *Zkoušeno zčásti* (pokusy 5 a 6).
+- **Víc znaků pro jedno písmeno.** V knize se bez pravidla střídají `k` a `t`, `p` a `f`, `ch` a `sh`, `ain` a `aiin`. *Nezkoušeno.*
+- **Slova, která nic neznamenají, nejvíc na začátcích.** V knize má začátek řádku znak navíc a první řádek odstavce `p` nebo `f` tam, kde jinde stojí `k` nebo `t`. *Nezkoušeno.*
+- **Víc znaků za jedno písmeno.** To je bod 4 hypotézy: pod `t` řady stojí ve čtvrtém prstenci celá slova `teodar` a `oteeody`. *Jako postup nezkoušeno.*
+- **Jeden znak za dvojici písmen.** Čtvrtý prstenec má `aiin`, `ar` a `dar` jako jednu položku mezi samostatnými znaky; na prstencích 1 a 3 stojí před slovy páry značek (`o d`, `l o`, `s y`). *Zkoušeno zčásti* (bod 2 hypotézy).
+- **Přeházení v řádku.** V knize je jednotkou řádek a slova na sebe nenavazují. RemoteFox řekl: „druhá část bude nějaká ta transpozice nebo tak, co dělá ty švy.“ *Nezkoušeno.*
+- **Pády místo časů.** Slovo z tabulky dostane koncovku, která nese mluvnici. V knize se na jádra slov věší jedna z šestnácti koncovek. *Nezkoušeno.*
+- **Značka na okraji řádku,** která ukáže slovo o domluvený počet dál. List má před každým řádkem znak. *Zkoušeno:* znak jako počet ([teorie 20](#teorie-20-znak-jako-pocet)) sedí u tří slov sloupce, u sedmi vůbec ne.
+- **Čtení po paprsku přes víc kotoučů.** Tak se čte Llullovo a Fontanovo kolo; Alberti čte písmeno pod písmenem na dvou. Kolo má prstence čtyři. *Zkoušeno:* srovnat dva znaky na jeden paprsek a číst slovo složené na paprsku nevyšlo ([Co ukázalo točení](#co-ukazalo-toceni)).
+- **Písař nemusí rozumět.** Knihu psalo pět rukou.
+
+**Co nesedí.** Alberti je písmeno za písmeno, políčko pod políčkem, a z jeho kotouče vychází proud písmen bez tuhého slova; slova knihy jsou stavěná pořád stejně. Jeho kotouč má abecedu jednou, řada ji má čtyřikrát. Na čtvrtém prstenci stojí `l` pětkrát a `y` třikrát, a `ch`, `sh`, `e`, `a`, `q` na prstencích znaků nejsou vůbec: vnitřek slova z kotouče být nemůže.
+
+Zdroje: [Alberti cipher](https://en.wikipedia.org/wiki/Alberti_cipher) (anglická Wikipedie: kapitoly XIV a XV v překladu a příklad), [De componendis cifris](https://it.wikipedia.org/wiki/De_componendis_cifris) (italská Wikipedie: stavba spisu a starší kola), [latinský text spisu](http://www.apprendre-en-ligne.net/crypto/alberti/decifris.pdf), David Kahn, [On the Origin of Polyalphabetic Substitution](http://www.jstor.org/stable/230316), Isis 71 (1980).
 
 ### Pokusy
 
@@ -54,6 +141,8 @@ list f66r, 1. řádek (znak y):   p·daiin   ote·ed·y   op·che·d·y  chap  c
 ```
 
 List začíná tam, kde začíná třetí prstenec: první tři slova jsou tatáž. Mezi kolem a listem se změnily tři věci: přibylo `p` vpředu, `f` je `p`, a před koncové `y` přišlo `d`. Po třech slovech se rozejdou a dál list kolo nesleduje; jinde v knize ta tři slova za sebou nestojí.
+
+**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/ring_parallel.py`, `data/kolo_pomucka_2026-10-09/hlavni/ring_parallel_run.txt`, `data/kolo_pomucka_2026-10-09/hlavni/ring_pairs.py`, `data/kolo_pomucka_2026-10-09/hlavni/ring_pairs_run.txt`
 
 **2. Kolo srovnané na `o` a `y`** (RemoteFox: „srovnej kola na ‚o y‘ a transformuj to, budou to ty buckety s předložkama a tak, co se musí nějak odstranit“). Čtvrtý prstenec o čtyři místa po směru hodin: jeho `o` (to hned za `ar`) stojí pod `y` řady a jeho `y` zároveň pod `o` řady. Slovům prvních dvou řádků listu jsem sundala začátek, zbytek hledala na čtvrtém prstenci a četla znak řady nad ním; co na prstenci není, je v závorce.
 
@@ -74,7 +163,11 @@ Vyšlo přepsání do jiných znaků, nic čitelného. Při tom jsou vidět dvě
 
 **3. Jen konce slov přes čtvrtý prstenec.** Z devíti slov řádku zbude devět značek pěti druhů. To text neunese.
 
+**Soubory (pokusy 2 a 3):** `data/kolo_pomucka_2026-10-09/hlavni/wheel_play.py`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play_oy.txt`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play2.py`, `data/kolo_pomucka_2026-10-09/hlavni/wheel_play2_run.txt`
+
 **4. Albertiho druhá metoda krok za krokem na listu** (znak řádku pod `o` řady, po každém slově jeho poslední znak pod `o`). Neukáže nic: `y` je na čtvrtém prstenci třikrát a `l` pětkrát, takže není jasné, které místo otočit, a pod číslovaný znak padne skoro cokoli.
+
+**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/alberti_walk.py`, `data/kolo_pomucka_2026-10-09/hlavni/alberti_walk_run.txt`
 
 **5. Zvláštní znaky jako značky, podle kterých se prstenec nastavuje.** Znaky, kterými kniha nepíše (`v`, 169 až 172), stojí v řadě i na ostatních prstencích. Otáčela jsem každým prstencem, dokud jeho zvláštní znaky nepadly na tytéž znaky řady.
 
@@ -85,7 +178,11 @@ Vyšlo přepsání do jiných znaků, nic čitelného. Při tom jsou vidět dvě
 
 Jak často by takhle padly znaky rozdané po prstenci jinak, jsem nezkoušela.
 
+**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/registration.py`, `data/kolo_pomucka_2026-10-09/hlavni/registration_run.txt`
+
 **6. Pozorování RemoteFox na [otočném kole](tools/f57v_kolo.md):** „Když točím kruhem 3 tak, že zobáček `v` ukazuje na `y` v kruhu 2, tak zobáček na kruhu 1 je na kruhu 3 `o`.“ Sedí to pro `y` třetí čtvrtiny, tedy třetí prstenec o čtvrt kola zpět: zobáček prvního i čtvrtého prstence pak stojí na začátku `lkeeol`, hned za značkou `o` z páru `l o`, a `vo` třetího prstence padne přesně pod `169v` řady. U ostatních tří `y` řady to tak nevyjde.
+
+**Soubory:** `data/kolo_pomucka_2026-10-09/hlavni/beaks.py`, `data/kolo_pomucka_2026-10-09/hlavni/beaks_run.txt`
 
 ## Zadání pro další model
 
@@ -843,3 +940,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **22:46** RemoteFox na skenu: dvanácté místo řady není `r` ani `s` („orotovaná 2“), ve čtvrtém prstenci je za `ar o` znak, který není `r` ani `s`, a znak čtený `a` vedle vypadá jako `y`. Obrázky a místa, kde se dívat dál, jsou v [Geometrii kola](#geometrie-kola); do zadání přibylo deváté podezření. Hledání toho tvaru strojem po všech skenech nevyšlo.
 - **22:59** Oprava čtení kola na pokyn RemoteFox: znak čtvrtého prstence na 111° až 115° je `y`, ne `a`; pět znaků čtených `r`, které za `r` nemá, zůstává `r` se zeleným otazníkem (dvanácté místo řady čtyřikrát, čtvrtý prstenec na 104° až 108°). Přegenerovány obrázky se skenem, narovnané čtvrtiny, otočné kolo a moje výpisy. V oddílu o švu tím padla dvojice `r` `a`: na kole stojí tři ze čtyř nejsilnějších švů, ne čtyři.
 - **9. 10., 01:32** Nahoře nová kapitola [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) (relace voynich-f0): zadání RemoteFox z noci (kolo je dešifrovací pomůcka, dívat se na ni graficky, Albertiho kotouč je jen část), pracovní hypotéza v zeleném rámečku (stroj o dvou vrstvách) a šest pokusů. Nic se v ní neměří.
+- **9. 10., 02:12** V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) přibyl axiom stránky (kolo je šifrovací stroj), popis Albertiho šifry podle jeho spisu (jak se kotouč obsluhuje, písmena pod čísly a tabulka vět, co píše o jiných způsobech šifrování, starší otočná kola) s obrázkem, seznam [co z Albertiho může být naše](#co-z-albertiho-muze-byt-nase) a u pokusů 1 až 6 cesty k pracovním skriptům a výpisům.

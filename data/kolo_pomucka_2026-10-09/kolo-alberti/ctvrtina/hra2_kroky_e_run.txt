@@ -1,0 +1,134 @@
+places 7 to 11 of the row, what stands there in each quarter (ink overlapping or middles within 3 degrees):
+  Q1 place  7 k     | 1: ar               | 3: ofchey           | 4: aiin            
+  Q1 place  8 m     | 1: okees            | 3: shes             | 4: aiin            
+  Q1 place  9 f     | 1: okees o          | 3: shes             | 4: aiin            
+  Q1 place 10 169v  | 1: d soefchees      | 3: o                | 4: d               
+  Q1 place 11 t     | 1: soefchees        | 3: d                | 4: 170             
+  Q2 place  7 k     | 1:                  | 3: yf               | 4: 171             
+  Q2 place  8 m     | 1: ddal             | 3: aros             | 4: 171             
+  Q2 place  9 f     | 1: ddal             | 3: aros             | 4: 171 ar          
+  Q2 place 10 169v  | 1: yty              | 3: s                | 4: ar              
+  Q2 place 11 t     | 1: yty s            | 3: s y              | 4:                 
+  Q3 place  7 k     | 1: r opaiin         | 3: deeodal          | 4: dar             
+  Q3 place  8 m     | 1: opaiin           | 3: deeodal          | 4: dar             
+  Q3 place  9 p     | 1: opaiin dal       | 3: vo               | 4: teodar          
+  Q3 place 10 169v  | 1: dal karody       | 3: vo tchor         | 4: teodar          
+  Q3 place 11 t     | 1: karody           | 3: tchor            | 4: teodar          
+  Q4 place  7 k     | 1: okal             | 3: daiin            | 4: sheky           
+  Q4 place  8 m     | 1: d                | 3: daiin            | 4: oteeody         
+  Q4 place  9 p     | 1: o l              | 3: daiin aiin       | 4: oteeody         
+  Q4 place 10 169v  | 1: shkeal           | 3: aiin             | 4: oteeody         
+  Q4 place 11 t     | 1: shkeal           | 3: aiin otal        | 4: oteeody         
+
+## words of the wheel with a gallows; t steps back to the axis (tee = ninth place)
+ prstenec1
+  okees      kee  -> place  9  tail s       -      nothing
+  soefchees  f    -> place  9  tail chees   -      nothing
+  okey       ke   -> place  8  tail y       -      nothing
+  defo       f    -> place  9  tail o       weak   1: Q4 ring 1: o; 1: Q1 ring 1: o
+  rkedam     ke   -> place  8  tail dam     weak   1: Q4 ring 1: d
+  ofol       f    -> place  9  tail ol      STRONG 2: Q4 ring 1: o l; 1: Q1 ring 1: o
+  yty        t    -> place 11  tail y       weak   1: Q2 ring 3: y
+  otey       te   -> place 10  tail y       -      nothing
+  dkals      k    -> place  7  tail als     -      nothing
+  oty        t    -> place 11  tail y       weak   1: Q2 ring 3: y
+  pchchy     p    -> place  9  tail chchy   -      nothing
+  opaiin     p    -> place  9  tail aiin    STRONG 3: Q4 ring 3: aiin; 3: Q1 ring 4: aiin
+  karody     k    -> place  7  tail arody   STRONG 2: Q1 ring 1: ar
+  okeey      kee  -> place  9  tail y       -      nothing
+  qokar      k    -> place  7  tail ar      STRONG 2: Q1 ring 1: ar
+  okal       k    -> place  7  tail al      -      nothing
+  okal       k    -> place  7  tail al      -      nothing
+  shkeal     ke   -> place  8  tail al      -      nothing
+ prstenec3
+  otey       te   -> place 10  tail y       -      nothing
+  ofchey     f    -> place  9  tail chey    -      nothing
+  okeeod     kee  -> place  9  tail od      weak   1: Q4 ring 1: o; 1: Q1 ring 1: o
+  lkeeol     kee  -> place  9  tail ol      STRONG 2: Q4 ring 1: o l; 1: Q1 ring 1: o
+  dkedar     ke   -> place  8  tail dar     STRONG 3: Q3 ring 4: dar; 1: Q4 ring 1: d
+  eeety      t    -> place 11  tail y       weak   1: Q2 ring 3: y
+  tchor      t    -> place 11  tail chor    -      nothing
+  kedar      ke   -> place  8  tail dar     STRONG 3: Q3 ring 4: dar; 1: Q4 ring 1: d
+  otal       t    -> place 11  tail al      -      nothing
+ prstenec4
+  teodar     te   -> place 10  tail odar    weak   1: Q1 ring 3: o
+  otodal     t    -> place 11  tail odal    -      nothing
+  sheky      k    -> place  7  tail y       -      nothing
+  oteeody    tee  -> place  9  tail ody     weak   1: Q4 ring 1: o; 1: Q1 ring 1: o
+  -> strong 7 of 31, weak 8 of 31, nothing 16 of 31
+
+## words of the wheel with a gallows; t steps forward (te = twelfth place)
+ prstenec1
+  okees      kee  -> place  9  tail s       -      nothing
+  soefchees  f    -> place  9  tail chees   -      nothing
+  okey       ke   -> place  8  tail y       -      nothing
+  defo       f    -> place  9  tail o       weak   1: Q4 ring 1: o; 1: Q1 ring 1: o
+  rkedam     ke   -> place  8  tail dam     weak   1: Q4 ring 1: d
+  ofol       f    -> place  9  tail ol      STRONG 2: Q4 ring 1: o l; 1: Q1 ring 1: o
+  yty        t    -> place 11  tail y       weak   1: Q2 ring 3: y
+  otey       te   -> place 12  tail y       weak   1: Q2 ring 3: y; 1: Q2 ring 1: y
+  dkals      k    -> place  7  tail als     -      nothing
+  oty        t    -> place 11  tail y       weak   1: Q2 ring 3: y
+  pchchy     p    -> place  9  tail chchy   -      nothing
+  opaiin     p    -> place  9  tail aiin    STRONG 3: Q4 ring 3: aiin; 3: Q1 ring 4: aiin
+  karody     k    -> place  7  tail arody   STRONG 2: Q1 ring 1: ar
+  okeey      kee  -> place  9  tail y       -      nothing
+  qokar      k    -> place  7  tail ar      STRONG 2: Q1 ring 1: ar
+  okal       k    -> place  7  tail al      -      nothing
+  okal       k    -> place  7  tail al      -      nothing
+  shkeal     ke   -> place  8  tail al      -      nothing
+ prstenec3
+  otey       te   -> place 12  tail y       weak   1: Q2 ring 3: y; 1: Q2 ring 1: y
+  ofchey     f    -> place  9  tail chey    -      nothing
+  okeeod     kee  -> place  9  tail od      weak   1: Q4 ring 1: o; 1: Q1 ring 1: o
+  lkeeol     kee  -> place  9  tail ol      STRONG 2: Q4 ring 1: o l; 1: Q1 ring 1: o
+  dkedar     ke   -> place  8  tail dar     STRONG 3: Q3 ring 4: dar; 1: Q4 ring 1: d
+  eeety      t    -> place 11  tail y       weak   1: Q2 ring 3: y
+  tchor      t    -> place 11  tail chor    -      nothing
+  kedar      ke   -> place  8  tail dar     STRONG 3: Q3 ring 4: dar; 1: Q4 ring 1: d
+  otal       t    -> place 11  tail al      -      nothing
+ prstenec4
+  teodar     te   -> place 12  tail odar    weak   1: Q2 ring 4: o
+  otodal     t    -> place 11  tail odal    -      nothing
+  sheky      k    -> place  7  tail y       -      nothing
+  oteeody    tee  -> place 13  tail ody     -      nothing
+  -> strong 7 of 31, weak 9 of 31, nothing 15 of 31
+
+## the same count with the place moved (t stepping back); the rule itself is shift 0
+  shift -8: strong 0 of 31, weak 1 of 31
+  shift -7: strong 0 of 31, weak 4 of 31
+  shift -6: strong 0 of 31, weak 5 of 31
+  shift -5: strong 0 of 31, weak 7 of 31
+  shift -4: strong 0 of 31, weak 2 of 31
+  shift -3: strong 0 of 31, weak 3 of 31
+  shift -2: strong 3 of 31, weak 3 of 31
+  shift -1: strong 3 of 31, weak 7 of 31
+  shift +0: strong 7 of 31, weak 8 of 31
+  shift +1: strong 1 of 31, weak 12 of 31
+  shift +2: strong 3 of 31, weak 8 of 31
+  shift +3: strong 2 of 31, weak 15 of 31
+  shift +4: strong 0 of 31, weak 10 of 31
+  shift +5: strong 0 of 31, weak 11 of 31
+  shift +6: strong 0 of 31, weak 8 of 31
+  shift +7: strong 0 of 31, weak 3 of 31
+  shift +8: strong 0 of 31, weak 6 of 31
+
+## words of the column of f66r with a gallows (t stepping back, then forward)
+  ykeol      ke   -> place  8  tail ol      -      nothing
+  qotesy     te   -> place 10  tail sy      weak   1: Q2 ring 3: s
+  ykaly      k    -> place  7  tail aly     -      nothing
+  qokal      k    -> place  7  tail al      -      nothing
+  ykeol      ke   -> place  8  tail ol      -      nothing
+  qotesy     te   -> place 12  tail sy      STRONG 2: Q2 ring 1: s y
+  ykaly      k    -> place  7  tail aly     -      nothing
+  qokal      k    -> place  7  tail al      -      nothing
+
+## first line of f66r (t stepping back)
+  pdaiin     p    -> place  9  tail daiin   STRONG 4: Q4 ring 3: daiin
+  oteedy     tee  -> place  9  tail dy      -      nothing
+  opchedy    p    -> place  9  tail chedy   -      nothing
+  chap       p    -> place  9  tail (none)  -      nothing
+  chefchy    f    -> place  9  tail chy     -      nothing
+  ypches     p    -> place  9  tail ches    -      nothing
+  cholpchd   p    -> place  9  tail chd     -      nothing
+  okedals    ke   -> place  8  tail dals    weak   1: Q4 ring 1: d

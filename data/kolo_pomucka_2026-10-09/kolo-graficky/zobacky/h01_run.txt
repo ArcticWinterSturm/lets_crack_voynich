@@ -1,0 +1,32 @@
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_1_v_309.jpg: 612 x 1041
+ring 1 v     308.2- 310.1  v at  309.1  1: v              2: o          3: daiin            4: v
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_1_vs_334.jpg: 612 x 1041
+ring 1 vs    332.4- 336.4  v at  333.4  1: vs             2: x          3: ofchey           4: m
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_1_v_196.jpg: 612 x 1041
+ring 1 v     195.5- 197.2  v at  196.3  1: v              2: 170        3: (tchor|sh)       4: teodar
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_v_330.jpg: 612 x 1041
+ring 2 v     328.6- 331.0  v at  329.8  1: soeos          2: v          3: ofchey           4: m
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_169v_357.jpg: 612 x 1041
+ring 2 169v  354.1- 359.3  v at  358.4  1: soefchees      2: 169v       3: o                4: (d|170)
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_v_065.jpg: 612 x 1041
+ring 2 v      64.0-  66.3  v at   65.2  1: ofol           2: v          3: (dkedar|yf)      4: (l|r)
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_169v_090.jpg: 612 x 1041
+ring 2 169v   88.2-  92.4  v at   91.7  1: yty            2: 169v       3: s                4: ar
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_v_155.jpg: 612 x 1041
+ring 2 v     153.7- 156.3  v at  155.0  1: pchchy         2: v          3: deeodal          4: y
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_169v_181.jpg: 612 x 1041
+ring 2 169v  178.3- 183.1  v at  182.2  1: (dal|karody)   2: 169v       3: tchor            4: teodar
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_v_236.jpg: 612 x 1041
+ring 2 v     234.3- 236.7  v at  235.5  1: okal           2: v          3: 172              4: sheky
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_2_169v_261.jpg: 612 x 1041
+ring 2 169v  258.2- 263.1  v at  262.2  1: shkeal         2: 169v       3: aiin             4: oteeody
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_3_vo_176.jpg: 612 x 1041
+ring 3 vo    173.2- 179.4  v at  174.8  1: (opaiin|dal)   2: p          3: vo               4: (dar|teodar)
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_3_v_294.jpg: 612 x 1041
+ring 3 v     292.4- 295.6  v at  294.0  1: sher           2: c          3: v                4: (l|o)
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h01_beak_4_v_307.jpg: 612 x 1041
+ring 4 v     305.2- 309.1  v at  307.1  1: v              2: o          3: daiin            4: v
+sheet 1: 2498 x 1061
+sheet 2: 2498 x 1061
+sheet 3: 2498 x 1061
+sheet 4: 1254 x 1061

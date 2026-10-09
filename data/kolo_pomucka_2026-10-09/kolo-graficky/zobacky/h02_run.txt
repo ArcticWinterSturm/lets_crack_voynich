@@ -1,0 +1,675 @@
+== ring 4: its beak (307) under the o of the first quarter (309); turned +2.2 (+0.4 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:daiin 4:v; 1:vs@333 -> 1:vs 2:x 3:ofchey 4:m; 1:v@196 -> 1:v 2:170 3:(tchor|sh) 4:teodar; 3:vo@175 -> 1:(opaiin|dal) 2:p 3:vo 4:(dar|teodar); 3:v@294 -> 1:sher 2:c 3:v 4:(l|o); 4:v@309 -> 1:v 2:o 3:daiin 4:v
+   under the beaks of the row: Q1 v: m; Q1 169v: d; Q2 v: l; Q2 169v: ar; Q3 v: y; Q3 169v: teodar; Q4 v: sheky; Q4 169v: oteeody
+   marks of ring 3 standing as (ring 4, row): [v o] tchor: v at o@309
+   marks of ring 1 standing as (ring 4, row): [l g] sos: l at d@319; [d o l] shkeal: l at d@319; [o k] sher: k at o@47
+   signs of f66r standing as (ring 4, row): ykeol [x air d]: x at d@57; saiin [o 172 l]: l at 172@131, l at 172@42
+   Q1  1 o       309 | 1: v                  | 3: daiin              | 4: v               
+   Q1  2 l       314 | 1: saly               | 3: daiin              | 4: (v|l)           
+   Q1  3 d       319 | 1: saly               | 3: otey               | 4: l               
+   Q1  4 r       325 | 1: soeos              | 3: otey               | 4: r               
+   Q1  5 v       330 | 1: soeos              | 3: ofchey             | 4: m                <
+   Q1  6 x       336 | 1: vs                 | 3: ofchey             | 4: m               
+   Q1  7 k       341 | 1: ar                 | 3: ofchey             | 4: aiin            
+   Q1  8 m       345 | 1: okees              | 3: shes               | 4: aiin            
+   Q1  9 f       350 | 1: okees              | 3: shes               | 4: aiin            
+   Q1 10 169v    357 | 1: d                  | 3: o                  | 4: d                <
+   Q1 11 t         4 | 1: soefchees          | 3: d                  | 4: 170             
+   Q1 12 r?       10 | 1: l                  | 3: okeeod             | 4: c               
+   Q1 13 170      17 | 1: sos                | 3: okeeod             | 4: f               
+   Q1 14 171      24 | 1: okey               | 3: l                  | 4: s               
+   Q1 15 y        30 | 1: (okey|defo)        | 3: o                  | 4: (s|y)           
+   Q1 16 c        35 | 1: defo               | 3: lkeeol             | 4: y               
+   Q1 17 172      42 | 1: o                  | 3: lkeeol             | 4: l               
+   Q2  1 o        47 | 1: rkedam             | 3: (lkeeol|dkedar)    | 4: k               
+   Q2  2 l        52 | 1: rkedam             | 3: dkedar             | 4: k               
+   Q2  3 d        57 | 1: sh                 | 3: dkedar             | 4: x               
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: dkedar             | 4: (x|l)           
+   Q2  5 v        65 | 1: ofol               | 3: (dkedar|yf)        | 4: l                <
+   Q2  6 x        71 | 1: sar                | 3: yf                 | 4: r               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: (yf|aros)          | 4: (r|171)         
+   Q2  8 m        79 | 1: ddal               | 3: aros               | 4: 171             
+   Q2  9 f        85 | 1: ddal               | 3: aros               | 4: 171             
+   Q2 10 169v     90 | 1: yty                | 3: s                  | 4: ar               <
+   Q2 11 t        95 | 1: s                  | 3: y                  | 4: ar              
+   Q2 12 r?      100 | 1: y                  | 3: y                  | 4: o               
+   Q2 13 170     106 | 1: daiir              | 3: chedaiin           | 4: r?              
+   Q2 14 171     114 | 1: otey               | 3: chedaiin           | 4: y               
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: (chedaiin|k)       | 4: t               
+   Q2 16 c       126 | 1: dshdy              | 3: k                  | 4: t               
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: eeety              | 4: l               
+   Q3  1 o       136 | 1: dkals              | 3: eeety              | 4: (l|s)           
+   Q3  2 l       141 | 1: dkals              | 3: eeety              | 4: s               
+   Q3  3 d       146 | 1: oty                | 3: x                  | 4: d               
+   Q3  4 r       151 | 1: pchchy             | 3: x                  | 4: d               
+   Q3  5 v       155 | 1: pchchy             | 3: deeodal            | 4: y                <
+   Q3  6 x       160 | 1: a                  | 3: deeodal            | 4: (y|dar)         
+   Q3  7 k       166 | 1: r                  | 3: deeodal            | 4: dar             
+   Q3  8 m       170 | 1: opaiin             | 3: (deeodal|vo)       | 4: dar             
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: vo                 | 4: (dar|teodar)    
+   Q3 10 169v    181 | 1: dal                | 3: (vo|tchor)         | 4: teodar           <
+   Q3 11 t       186 | 1: karody             | 3: tchor              | 4: teodar          
+   Q3 12 r?      191 | 1: karody             | 3: tchor              | 4: teodar          
+   Q3 13 170     195 | 1: v                  | 3: tchor              | 4: teodar          
+   Q3 14 171     201 | 1: r                  | 3: sh                 | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: okeey              | 3: (sh|kedar)         | 4: otodal          
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: kedar              | 4: otodal          
+   Q3 17 172     217 | 1: daram              | 3: kedar              | 4: otodal          
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: (kedar|dal)        | 4: otodal          
+   Q4  2 l       223 | 1: qokar              | 3: (kedar|dal)        | 4: otodal          
+   Q4  3 d       227 | 1: qokar              | 3: dal                | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: qokar              | 3: (dal|172)          | 4: sheky           
+   Q4  5 v       236 | 1: okal               | 3: 172                | 4: sheky            <
+   Q4  6 x       239 | 1: (okal|okal)        | 3: (172|daiin)        | 4: sheky           
+   Q4  7 k       244 | 1: okal               | 3: daiin              | 4: sheky           
+   Q4  8 m       248 | 1: d                  | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: l                  | 3: (daiin|aiin)       | 4: oteeody         
+   Q4 10 169v    261 | 1: shkeal             | 3: aiin               | 4: oteeody          <
+   Q4 11 t       267 | 1: shkeal             | 3: (aiin|otal)        | 4: oteeody         
+   Q4 12 r?      273 | 1: dydas              | 3: otal               | 4: (oteeody|x)     
+   Q4 13 170     279 | 1: dydas              | 3: (otal|daro)        | 4: x               
+   Q4 14 171     285 | 1: k                  | 3: daro               | 4: s               
+   Q4 15 y       291 | 1: sher               | 3: (daro|v)           | 4: l               
+   Q4 16 c       294 | 1: sher               | 3: v                  | 4: (l|o)           
+   Q4 17 172     299 | 1: saiin              | 3: (v|daiin)          | 4: (l|o)           
+
+== ring 4: its beak (307) under the ^ of the first quarter (330); turned +22.6 (+4.3 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:daiin 4:l; 1:vs@333 -> 1:vs 2:x 3:ofchey 4:(v|l); 1:v@196 -> 1:v 2:170 3:(tchor|sh) 4:(dar|teodar); 3:vo@175 -> 1:(opaiin|dal) 2:p 3:vo 4:y; 3:v@294 -> 1:sher 2:c 3:v 4:(oteeody|x); 4:v@330 -> 1:soeos 2:v 3:ofchey 4:v
+   under the beaks of the row: Q1 v: v; Q1 169v: (m|aiin); Q2 v: (l|k); Q2 169v: r; Q3 v: (l|s); Q3 169v: (y|dar); Q4 v: otodal; Q4 169v: sheky
+   marks of ring 3 standing as (ring 4, row): [l o] lkeeol: l at o@309; [y f] aros: y at f@175
+   marks of ring 1 standing as (ring 4, row): [d o l] shkeal: l at o@309
+   signs of f66r standing as (ring 4, row): rary [y o]: o at y@121, y at o@136; qor [y d o]: o at y@121, y at d@57, y at o@136; fary [y o]: o at y@121, y at o@136; saiin [o 172 l]: l at o@309
+   Q1  1 o       309 | 1: v                  | 3: daiin              | 4: l               
+   Q1  2 l       314 | 1: saly               | 3: daiin              | 4: (l|o)           
+   Q1  3 d       319 | 1: saly               | 3: otey               | 4: (l|o)           
+   Q1  4 r       325 | 1: soeos              | 3: otey               | 4: o               
+   Q1  5 v       330 | 1: soeos              | 3: ofchey             | 4: v                <
+   Q1  6 x       336 | 1: vs                 | 3: ofchey             | 4: l               
+   Q1  7 k       341 | 1: ar                 | 3: ofchey             | 4: l               
+   Q1  8 m       345 | 1: okees              | 3: shes               | 4: r               
+   Q1  9 f       350 | 1: okees              | 3: shes               | 4: m               
+   Q1 10 169v    357 | 1: d                  | 3: o                  | 4: m                <
+   Q1 11 t         4 | 1: soefchees          | 3: d                  | 4: aiin            
+   Q1 12 r?       10 | 1: l                  | 3: okeeod             | 4: aiin            
+   Q1 13 170      17 | 1: sos                | 3: okeeod             | 4: d               
+   Q1 14 171      24 | 1: okey               | 3: l                  | 4: 170             
+   Q1 15 y        30 | 1: (okey|defo)        | 3: o                  | 4: (170|c)         
+   Q1 16 c        35 | 1: defo               | 3: lkeeol             | 4: c               
+   Q1 17 172      42 | 1: o                  | 3: lkeeol             | 4: f               
+   Q2  1 o        47 | 1: rkedam             | 3: (lkeeol|dkedar)    | 4: s               
+   Q2  2 l        52 | 1: rkedam             | 3: dkedar             | 4: y               
+   Q2  3 d        57 | 1: sh                 | 3: dkedar             | 4: y               
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: dkedar             | 4: l               
+   Q2  5 v        65 | 1: ofol               | 3: (dkedar|yf)        | 4: (l|k)            <
+   Q2  6 x        71 | 1: sar                | 3: yf                 | 4: k               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: (yf|aros)          | 4: x               
+   Q2  8 m        79 | 1: ddal               | 3: aros               | 4: x               
+   Q2  9 f        85 | 1: ddal               | 3: aros               | 4: l               
+   Q2 10 169v     90 | 1: yty                | 3: s                  | 4: r                <
+   Q2 11 t        95 | 1: s                  | 3: y                  | 4: (r|171)         
+   Q2 12 r?      100 | 1: y                  | 3: y                  | 4: 171             
+   Q2 13 170     106 | 1: daiir              | 3: chedaiin           | 4: 171             
+   Q2 14 171     114 | 1: otey               | 3: chedaiin           | 4: ar              
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: (chedaiin|k)       | 4: o               
+   Q2 16 c       126 | 1: dshdy              | 3: k                  | 4: r?              
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: eeety              | 4: r?              
+   Q3  1 o       136 | 1: dkals              | 3: eeety              | 4: y               
+   Q3  2 l       141 | 1: dkals              | 3: eeety              | 4: t               
+   Q3  3 d       146 | 1: oty                | 3: x                  | 4: t               
+   Q3  4 r       151 | 1: pchchy             | 3: x                  | 4: l               
+   Q3  5 v       155 | 1: pchchy             | 3: deeodal            | 4: (l|s)            <
+   Q3  6 x       160 | 1: a                  | 3: deeodal            | 4: s               
+   Q3  7 k       166 | 1: r                  | 3: deeodal            | 4: d               
+   Q3  8 m       170 | 1: opaiin             | 3: (deeodal|vo)       | 4: d               
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: vo                 | 4: y               
+   Q3 10 169v    181 | 1: dal                | 3: (vo|tchor)         | 4: (y|dar)          <
+   Q3 11 t       186 | 1: karody             | 3: tchor              | 4: dar             
+   Q3 12 r?      191 | 1: karody             | 3: tchor              | 4: dar             
+   Q3 13 170     195 | 1: v                  | 3: tchor              | 4: (dar|teodar)    
+   Q3 14 171     201 | 1: r                  | 3: sh                 | 4: teodar          
+   Q3 15 y       207 | 1: okeey              | 3: (sh|kedar)         | 4: teodar          
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: kedar              | 4: teodar          
+   Q3 17 172     217 | 1: daram              | 3: kedar              | 4: teodar          
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: (kedar|dal)        | 4: (teodar|otodal) 
+   Q4  2 l       223 | 1: qokar              | 3: (kedar|dal)        | 4: (teodar|otodal) 
+   Q4  3 d       227 | 1: qokar              | 3: dal                | 4: otodal          
+   Q4  4 r       231 | 1: qokar              | 3: (dal|172)          | 4: otodal          
+   Q4  5 v       236 | 1: okal               | 3: 172                | 4: otodal           <
+   Q4  6 x       239 | 1: (okal|okal)        | 3: (172|daiin)        | 4: otodal          
+   Q4  7 k       244 | 1: okal               | 3: daiin              | 4: otodal          
+   Q4  8 m       248 | 1: d                  | 3: daiin              | 4: (otodal|sheky)  
+   Q4  9 p       255 | 1: l                  | 3: (daiin|aiin)       | 4: sheky           
+   Q4 10 169v    261 | 1: shkeal             | 3: aiin               | 4: sheky            <
+   Q4 11 t       267 | 1: shkeal             | 3: (aiin|otal)        | 4: (sheky|oteeody) 
+   Q4 12 r?      273 | 1: dydas              | 3: otal               | 4: oteeody         
+   Q4 13 170     279 | 1: dydas              | 3: (otal|daro)        | 4: oteeody         
+   Q4 14 171     285 | 1: k                  | 3: daro               | 4: oteeody         
+   Q4 15 y       291 | 1: sher               | 3: (daro|v)           | 4: oteeody         
+   Q4 16 c       294 | 1: sher               | 3: v                  | 4: (oteeody|x)     
+   Q4 17 172     299 | 1: saiin              | 3: (v|daiin)          | 4: x               
+
+== ring 4: its beak (307) under the 169^ of the first quarter (358); turned +51.2 (+9.7 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:daiin 4:oteeody; 1:vs@333 -> 1:vs 2:x 3:ofchey 4:s; 1:v@196 -> 1:v 2:170 3:(tchor|sh) 4:d; 3:vo@175 -> 1:(opaiin|dal) 2:p 3:vo 4:t; 3:v@294 -> 1:sher 2:c 3:v 4:sheky; 4:v@358 -> 1:soefchees 2:169v 3:o 4:v
+   under the beaks of the row: Q1 v: (x|s); Q1 169v: v; Q2 v: f; Q2 169v: l; Q3 v: r?; Q3 169v: l; Q4 v: teodar; Q4 169v: otodal
+   marks of ring 3 standing as (ring 4, row): [o d] okeeod: d at o@47; [y f] aros: y at f@85
+   marks of ring 1 standing as (ring 4, row): [o d] soefchees: d at o@47; [f o] rkedam: o at f@350; [v r] okeey: r at v@155; [d o l] shkeal: d at o@47
+   signs of f66r standing as (ring 4, row): qor [y d o]: d at o@47; qolsa [o x p]: f at x@71, o at f@350
+   Q1  1 o       309 | 1: v                  | 3: daiin              | 4: oteeody         
+   Q1  2 l       314 | 1: saly               | 3: daiin              | 4: oteeody         
+   Q1  3 d       319 | 1: saly               | 3: otey               | 4: oteeody         
+   Q1  4 r       325 | 1: soeos              | 3: otey               | 4: x               
+   Q1  5 v       330 | 1: soeos              | 3: ofchey             | 4: (x|s)            <
+   Q1  6 x       336 | 1: vs                 | 3: ofchey             | 4: l               
+   Q1  7 k       341 | 1: ar                 | 3: ofchey             | 4: (l|o)           
+   Q1  8 m       345 | 1: okees              | 3: shes               | 4: (l|o)           
+   Q1  9 f       350 | 1: okees              | 3: shes               | 4: o               
+   Q1 10 169v    357 | 1: d                  | 3: o                  | 4: v                <
+   Q1 11 t         4 | 1: soefchees          | 3: d                  | 4: l               
+   Q1 12 r?       10 | 1: l                  | 3: okeeod             | 4: (l|r)           
+   Q1 13 170      17 | 1: sos                | 3: okeeod             | 4: r               
+   Q1 14 171      24 | 1: okey               | 3: l                  | 4: m               
+   Q1 15 y        30 | 1: (okey|defo)        | 3: o                  | 4: aiin            
+   Q1 16 c        35 | 1: defo               | 3: lkeeol             | 4: aiin            
+   Q1 17 172      42 | 1: o                  | 3: lkeeol             | 4: (aiin|d)        
+   Q2  1 o        47 | 1: rkedam             | 3: (lkeeol|dkedar)    | 4: d               
+   Q2  2 l        52 | 1: rkedam             | 3: dkedar             | 4: 170             
+   Q2  3 d        57 | 1: sh                 | 3: dkedar             | 4: (170|c)         
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: dkedar             | 4: c               
+   Q2  5 v        65 | 1: ofol               | 3: (dkedar|yf)        | 4: f                <
+   Q2  6 x        71 | 1: sar                | 3: yf                 | 4: f               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: (yf|aros)          | 4: s               
+   Q2  8 m        79 | 1: ddal               | 3: aros               | 4: (s|y)           
+   Q2  9 f        85 | 1: ddal               | 3: aros               | 4: y               
+   Q2 10 169v     90 | 1: yty                | 3: s                  | 4: l                <
+   Q2 11 t        95 | 1: s                  | 3: y                  | 4: k               
+   Q2 12 r?      100 | 1: y                  | 3: y                  | 4: k               
+   Q2 13 170     106 | 1: daiir              | 3: chedaiin           | 4: x               
+   Q2 14 171     114 | 1: otey               | 3: chedaiin           | 4: l               
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: (chedaiin|k)       | 4: r               
+   Q2 16 c       126 | 1: dshdy              | 3: k                  | 4: 171             
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: eeety              | 4: 171             
+   Q3  1 o       136 | 1: dkals              | 3: eeety              | 4: (171|ar)        
+   Q3  2 l       141 | 1: dkals              | 3: eeety              | 4: ar              
+   Q3  3 d       146 | 1: oty                | 3: x                  | 4: (ar|o)          
+   Q3  4 r       151 | 1: pchchy             | 3: x                  | 4: o               
+   Q3  5 v       155 | 1: pchchy             | 3: deeodal            | 4: r?               <
+   Q3  6 x       160 | 1: a                  | 3: deeodal            | 4: r?              
+   Q3  7 k       166 | 1: r                  | 3: deeodal            | 4: y               
+   Q3  8 m       170 | 1: opaiin             | 3: (deeodal|vo)       | 4: t               
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: vo                 | 4: t               
+   Q3 10 169v    181 | 1: dal                | 3: (vo|tchor)         | 4: l                <
+   Q3 11 t       186 | 1: karody             | 3: tchor              | 4: s               
+   Q3 12 r?      191 | 1: karody             | 3: tchor              | 4: s               
+   Q3 13 170     195 | 1: v                  | 3: tchor              | 4: d               
+   Q3 14 171     201 | 1: r                  | 3: sh                 | 4: (d|y)           
+   Q3 15 y       207 | 1: okeey              | 3: (sh|kedar)         | 4: y               
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: kedar              | 4: (y|dar)         
+   Q3 17 172     217 | 1: daram              | 3: kedar              | 4: dar             
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: (kedar|dal)        | 4: dar             
+   Q4  2 l       223 | 1: qokar              | 3: (kedar|dal)        | 4: dar             
+   Q4  3 d       227 | 1: qokar              | 3: dal                | 4: teodar          
+   Q4  4 r       231 | 1: qokar              | 3: (dal|172)          | 4: teodar          
+   Q4  5 v       236 | 1: okal               | 3: 172                | 4: teodar           <
+   Q4  6 x       239 | 1: (okal|okal)        | 3: (172|daiin)        | 4: teodar          
+   Q4  7 k       244 | 1: okal               | 3: daiin              | 4: teodar          
+   Q4  8 m       248 | 1: d                  | 3: daiin              | 4: teodar          
+   Q4  9 p       255 | 1: l                  | 3: (daiin|aiin)       | 4: otodal          
+   Q4 10 169v    261 | 1: shkeal             | 3: aiin               | 4: otodal           <
+   Q4 11 t       267 | 1: shkeal             | 3: (aiin|otal)        | 4: otodal          
+   Q4 12 r?      273 | 1: dydas              | 3: otal               | 4: otodal          
+   Q4 13 170     279 | 1: dydas              | 3: (otal|daro)        | 4: (otodal|sheky)  
+   Q4 14 171     285 | 1: k                  | 3: daro               | 4: sheky           
+   Q4 15 y       291 | 1: sher               | 3: (daro|v)           | 4: sheky           
+   Q4 16 c       294 | 1: sher               | 3: v                  | 4: sheky           
+   Q4 17 172     299 | 1: saiin              | 3: (v|daiin)          | 4: (sheky|oteeody) 
+
+== ring 3: its beak (294) under the o of the first quarter (309); turned +15.4 (+2.9 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:v 4:v; 1:vs@333 -> 1:vs 2:x 3:otey 4:m; 1:v@196 -> 1:v 2:170 3:(vo|tchor) 4:teodar; 3:vo@190 -> 1:karody 2:r? 3:vo 4:teodar; 3:v@309 -> 1:v 2:o 3:v 4:v; 4:v@307 -> 1:v 2:o 3:v 4:v
+   under the beaks of the row: Q1 v: daiin; Q1 169v: (ofchey|shes); Q2 v: dkedar; Q2 169v: (yf|aros); Q3 v: eeety; Q3 169v: deeodal; Q4 v: kedar; Q4 169v: daiin
+   marks of ring 3 standing as (ring 3, row): [v o] tchor: v at o@309
+   marks of ring 1 standing as (ring 3, row): -
+   signs of f66r standing as (ring 3, row): saiin [o 172 l]: l at 172@42, o at 172@42
+   Q1  1 o       309 | 1: v                  | 3: v                  | 4: v               
+   Q1  2 l       314 | 1: saly               | 3: (v|daiin)          | 4: l               
+   Q1  3 d       319 | 1: saly               | 3: (v|daiin)          | 4: (l|r)           
+   Q1  4 r       325 | 1: soeos              | 3: daiin              | 4: r               
+   Q1  5 v       330 | 1: soeos              | 3: daiin              | 4: m                <
+   Q1  6 x       336 | 1: vs                 | 3: otey               | 4: (m|aiin)        
+   Q1  7 k       341 | 1: ar                 | 3: otey               | 4: aiin            
+   Q1  8 m       345 | 1: okees              | 3: ofchey             | 4: aiin            
+   Q1  9 f       350 | 1: okees              | 3: ofchey             | 4: (aiin|d)        
+   Q1 10 169v    357 | 1: d                  | 3: ofchey             | 4: d                <
+   Q1 11 t         4 | 1: soefchees          | 3: shes               | 4: 170             
+   Q1 12 r?       10 | 1: l                  | 3: o                  | 4: c               
+   Q1 13 170      17 | 1: sos                | 3: d                  | 4: f               
+   Q1 14 171      24 | 1: okey               | 3: okeeod             | 4: s               
+   Q1 15 y        30 | 1: (okey|defo)        | 3: okeeod             | 4: y               
+   Q1 16 c        35 | 1: defo               | 3: okeeod             | 4: l               
+   Q1 17 172      42 | 1: o                  | 3: o                  | 4: (l|k)           
+   Q2  1 o        47 | 1: rkedam             | 3: (o|lkeeol)         | 4: k               
+   Q2  2 l        52 | 1: rkedam             | 3: lkeeol             | 4: (k|x)           
+   Q2  3 d        57 | 1: sh                 | 3: lkeeol             | 4: x               
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: lkeeol             | 4: l               
+   Q2  5 v        65 | 1: ofol               | 3: dkedar             | 4: (l|r)            <
+   Q2  6 x        71 | 1: sar                | 3: dkedar             | 4: r               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: dkedar             | 4: 171             
+   Q2  8 m        79 | 1: ddal               | 3: (dkedar|yf)        | 4: 171             
+   Q2  9 f        85 | 1: ddal               | 3: yf                 | 4: 171             
+   Q2 10 169v     90 | 1: yty                | 3: yf                 | 4: ar               <
+   Q2 11 t        95 | 1: s                  | 3: aros               | 4: (ar|o)          
+   Q2 12 r?      100 | 1: y                  | 3: aros               | 4: o               
+   Q2 13 170     106 | 1: daiir              | 3: s                  | 4: r?              
+   Q2 14 171     114 | 1: otey               | 3: y                  | 4: y               
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: chedaiin           | 4: t               
+   Q2 16 c       126 | 1: dshdy              | 3: chedaiin           | 4: l               
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: chedaiin           | 4: l               
+   Q3  1 o       136 | 1: dkals              | 3: (chedaiin|k)       | 4: s               
+   Q3  2 l       141 | 1: dkals              | 3: k                  | 4: (s|d)           
+   Q3  3 d       146 | 1: oty                | 3: (k|eeety)          | 4: d               
+   Q3  4 r       151 | 1: pchchy             | 3: eeety              | 4: y               
+   Q3  5 v       155 | 1: pchchy             | 3: eeety              | 4: y                <
+   Q3  6 x       160 | 1: a                  | 3: (eeety|x)          | 4: (y|dar)         
+   Q3  7 k       166 | 1: r                  | 3: x                  | 4: dar             
+   Q3  8 m       170 | 1: opaiin             | 3: deeodal            | 4: dar             
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: deeodal            | 4: teodar          
+   Q3 10 169v    181 | 1: dal                | 3: deeodal            | 4: teodar           <
+   Q3 11 t       186 | 1: karody             | 3: (deeodal|vo)       | 4: teodar          
+   Q3 12 r?      191 | 1: karody             | 3: vo                 | 4: teodar          
+   Q3 13 170     195 | 1: v                  | 3: (vo|tchor)         | 4: teodar          
+   Q3 14 171     201 | 1: r                  | 3: tchor              | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: okeey              | 3: tchor              | 4: otodal          
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: tchor              | 4: otodal          
+   Q3 17 172     217 | 1: daram              | 3: sh                 | 4: otodal          
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: (sh|kedar)         | 4: otodal          
+   Q4  2 l       223 | 1: qokar              | 3: kedar              | 4: otodal          
+   Q4  3 d       227 | 1: qokar              | 3: kedar              | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: qokar              | 3: kedar              | 4: sheky           
+   Q4  5 v       236 | 1: okal               | 3: kedar              | 4: sheky            <
+   Q4  6 x       239 | 1: (okal|okal)        | 3: dal                | 4: sheky           
+   Q4  7 k       244 | 1: okal               | 3: dal                | 4: (sheky|oteeody) 
+   Q4  8 m       248 | 1: d                  | 3: 172                | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: l                  | 3: (172|daiin)        | 4: oteeody         
+   Q4 10 169v    261 | 1: shkeal             | 3: daiin              | 4: oteeody          <
+   Q4 11 t       267 | 1: shkeal             | 3: daiin              | 4: oteeody         
+   Q4 12 r?      273 | 1: dydas              | 3: aiin               | 4: x               
+   Q4 13 170     279 | 1: dydas              | 3: aiin               | 4: (x|s)           
+   Q4 14 171     285 | 1: k                  | 3: otal               | 4: l               
+   Q4 15 y       291 | 1: sher               | 3: otal               | 4: (l|o)           
+   Q4 16 c       294 | 1: sher               | 3: (otal|daro)        | 4: (l|o)           
+   Q4 17 172     299 | 1: saiin              | 3: daro               | 4: o               
+
+== ring 3: its beak (294) under the ^ of the first quarter (330); turned +35.8 (+6.8 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:otal 4:v; 1:vs@333 -> 1:vs 2:x 3:(v|daiin) 4:m; 1:v@196 -> 1:v 2:170 3:deeodal 4:teodar; 3:vo@211 -> 1:(okeey|daram) 2:c 3:vo 4:otodal; 3:v@330 -> 1:soeos 2:v 3:v 4:m; 4:v@307 -> 1:v 2:o 3:otal 4:v
+   under the beaks of the row: Q1 v: v; Q1 169v: otey; Q2 v: o; Q2 169v: dkedar; Q3 v: chedaiin; Q3 169v: x; Q4 v: sh; Q4 169v: dal
+   marks of ring 3 standing as (ring 3, row): [v o] tchor: o at v@65
+   marks of ring 1 standing as (ring 3, row): -
+   signs of f66r standing as (ring 3, row): doly [x t]: x at t@186
+   Q1  1 o       309 | 1: v                  | 3: otal               | 4: v               
+   Q1  2 l       314 | 1: saly               | 3: (otal|daro)        | 4: l               
+   Q1  3 d       319 | 1: saly               | 3: daro               | 4: (l|r)           
+   Q1  4 r       325 | 1: soeos              | 3: daro               | 4: r               
+   Q1  5 v       330 | 1: soeos              | 3: v                  | 4: m                <
+   Q1  6 x       336 | 1: vs                 | 3: (v|daiin)          | 4: (m|aiin)        
+   Q1  7 k       341 | 1: ar                 | 3: (v|daiin)          | 4: aiin            
+   Q1  8 m       345 | 1: okees              | 3: daiin              | 4: aiin            
+   Q1  9 f       350 | 1: okees              | 3: daiin              | 4: (aiin|d)        
+   Q1 10 169v    357 | 1: d                  | 3: otey               | 4: d                <
+   Q1 11 t         4 | 1: soefchees          | 3: (otey|ofchey)      | 4: 170             
+   Q1 12 r?       10 | 1: l                  | 3: ofchey             | 4: c               
+   Q1 13 170      17 | 1: sos                | 3: ofchey             | 4: f               
+   Q1 14 171      24 | 1: okey               | 3: shes               | 4: s               
+   Q1 15 y        30 | 1: (okey|defo)        | 3: (shes|o)           | 4: y               
+   Q1 16 c        35 | 1: defo               | 3: o                  | 4: l               
+   Q1 17 172      42 | 1: o                  | 3: (d|okeeod)         | 4: (l|k)           
+   Q2  1 o        47 | 1: rkedam             | 3: okeeod             | 4: k               
+   Q2  2 l        52 | 1: rkedam             | 3: okeeod             | 4: (k|x)           
+   Q2  3 d        57 | 1: sh                 | 3: l                  | 4: x               
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: l                  | 4: l               
+   Q2  5 v        65 | 1: ofol               | 3: o                  | 4: (l|r)            <
+   Q2  6 x        71 | 1: sar                | 3: lkeeol             | 4: r               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: lkeeol             | 4: 171             
+   Q2  8 m        79 | 1: ddal               | 3: lkeeol             | 4: 171             
+   Q2  9 f        85 | 1: ddal               | 3: dkedar             | 4: 171             
+   Q2 10 169v     90 | 1: yty                | 3: dkedar             | 4: ar               <
+   Q2 11 t        95 | 1: s                  | 3: dkedar             | 4: (ar|o)          
+   Q2 12 r?      100 | 1: y                  | 3: (dkedar|yf)        | 4: o               
+   Q2 13 170     106 | 1: daiir              | 3: yf                 | 4: r?              
+   Q2 14 171     114 | 1: otey               | 3: aros               | 4: y               
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: aros               | 4: t               
+   Q2 16 c       126 | 1: dshdy              | 3: s                  | 4: l               
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: y                  | 4: l               
+   Q3  1 o       136 | 1: dkals              | 3: y                  | 4: s               
+   Q3  2 l       141 | 1: dkals              | 3: chedaiin           | 4: (s|d)           
+   Q3  3 d       146 | 1: oty                | 3: chedaiin           | 4: d               
+   Q3  4 r       151 | 1: pchchy             | 3: chedaiin           | 4: y               
+   Q3  5 v       155 | 1: pchchy             | 3: chedaiin           | 4: y                <
+   Q3  6 x       160 | 1: a                  | 3: k                  | 4: (y|dar)         
+   Q3  7 k       166 | 1: r                  | 3: (k|eeety)          | 4: dar             
+   Q3  8 m       170 | 1: opaiin             | 3: eeety              | 4: dar             
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: eeety              | 4: teodar          
+   Q3 10 169v    181 | 1: dal                | 3: (eeety|x)          | 4: teodar           <
+   Q3 11 t       186 | 1: karody             | 3: x                  | 4: teodar          
+   Q3 12 r?      191 | 1: karody             | 3: deeodal            | 4: teodar          
+   Q3 13 170     195 | 1: v                  | 3: deeodal            | 4: teodar          
+   Q3 14 171     201 | 1: r                  | 3: deeodal            | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: okeey              | 3: (deeodal|vo)       | 4: otodal          
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: vo                 | 4: otodal          
+   Q3 17 172     217 | 1: daram              | 3: (vo|tchor)         | 4: otodal          
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: tchor              | 4: otodal          
+   Q4  2 l       223 | 1: qokar              | 3: tchor              | 4: otodal          
+   Q4  3 d       227 | 1: qokar              | 3: tchor              | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: qokar              | 3: tchor              | 4: sheky           
+   Q4  5 v       236 | 1: okal               | 3: sh                 | 4: sheky            <
+   Q4  6 x       239 | 1: (okal|okal)        | 3: sh                 | 4: sheky           
+   Q4  7 k       244 | 1: okal               | 3: kedar              | 4: (sheky|oteeody) 
+   Q4  8 m       248 | 1: d                  | 3: kedar              | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: l                  | 3: kedar              | 4: oteeody         
+   Q4 10 169v    261 | 1: shkeal             | 3: dal                | 4: oteeody          <
+   Q4 11 t       267 | 1: shkeal             | 3: (dal|172)          | 4: oteeody         
+   Q4 12 r?      273 | 1: dydas              | 3: 172                | 4: x               
+   Q4 13 170     279 | 1: dydas              | 3: daiin              | 4: (x|s)           
+   Q4 14 171     285 | 1: k                  | 3: daiin              | 4: l               
+   Q4 15 y       291 | 1: sher               | 3: (daiin|aiin)       | 4: (l|o)           
+   Q4 16 c       294 | 1: sher               | 3: aiin               | 4: (l|o)           
+   Q4 17 172     299 | 1: saiin              | 3: aiin               | 4: o               
+
+== ring 3: its beak (294) under the 169^ of the first quarter (358); turned +64.4 (+12.2 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:daiin 4:v; 1:vs@333 -> 1:vs 2:x 3:otal 4:m; 1:v@196 -> 1:v 2:170 3:eeety 4:teodar; 3:vo@239 -> 1:okal 2:x 3:vo 4:sheky; 3:v@358 -> 1:soefchees 2:169v 3:v 4:(d|170); 4:v@307 -> 1:v 2:o 3:daiin 4:v
+   under the beaks of the row: Q1 v: (aiin|otal); Q1 169v: v; Q2 v: d; Q2 169v: o; Q3 v: s; Q3 169v: chedaiin; Q4 v: (deeodal|vo); Q4 169v: (tchor|sh)
+   marks of ring 3 standing as (ring 3, row): -
+   marks of ring 1 standing as (ring 3, row): [v s ar] okees: s at v@155
+   signs of f66r standing as (ring 3, row): -
+   Q1  1 o       309 | 1: v                  | 3: daiin              | 4: v               
+   Q1  2 l       314 | 1: saly               | 3: daiin              | 4: l               
+   Q1  3 d       319 | 1: saly               | 3: (daiin|aiin)       | 4: (l|r)           
+   Q1  4 r       325 | 1: soeos              | 3: aiin               | 4: r               
+   Q1  5 v       330 | 1: soeos              | 3: (aiin|otal)        | 4: m                <
+   Q1  6 x       336 | 1: vs                 | 3: otal               | 4: (m|aiin)        
+   Q1  7 k       341 | 1: ar                 | 3: otal               | 4: aiin            
+   Q1  8 m       345 | 1: okees              | 3: daro               | 4: aiin            
+   Q1  9 f       350 | 1: okees              | 3: daro               | 4: (aiin|d)        
+   Q1 10 169v    357 | 1: d                  | 3: v                  | 4: d                <
+   Q1 11 t         4 | 1: soefchees          | 3: (v|daiin)          | 4: 170             
+   Q1 12 r?       10 | 1: l                  | 3: daiin              | 4: c               
+   Q1 13 170      17 | 1: sos                | 3: daiin              | 4: f               
+   Q1 14 171      24 | 1: okey               | 3: otey               | 4: s               
+   Q1 15 y        30 | 1: (okey|defo)        | 3: otey               | 4: y               
+   Q1 16 c        35 | 1: defo               | 3: ofchey             | 4: l               
+   Q1 17 172      42 | 1: o                  | 3: ofchey             | 4: (l|k)           
+   Q2  1 o        47 | 1: rkedam             | 3: (ofchey|shes)      | 4: k               
+   Q2  2 l        52 | 1: rkedam             | 3: shes               | 4: (k|x)           
+   Q2  3 d        57 | 1: sh                 | 3: shes               | 4: x               
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: o                  | 4: l               
+   Q2  5 v        65 | 1: ofol               | 3: d                  | 4: (l|r)            <
+   Q2  6 x        71 | 1: sar                | 3: (d|okeeod)         | 4: r               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: okeeod             | 4: 171             
+   Q2  8 m        79 | 1: ddal               | 3: okeeod             | 4: 171             
+   Q2  9 f        85 | 1: ddal               | 3: l                  | 4: 171             
+   Q2 10 169v     90 | 1: yty                | 3: o                  | 4: ar               <
+   Q2 11 t        95 | 1: s                  | 3: (o|lkeeol)         | 4: (ar|o)          
+   Q2 12 r?      100 | 1: y                  | 3: lkeeol             | 4: o               
+   Q2 13 170     106 | 1: daiir              | 3: lkeeol             | 4: r?              
+   Q2 14 171     114 | 1: otey               | 3: dkedar             | 4: y               
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: dkedar             | 4: t               
+   Q2 16 c       126 | 1: dshdy              | 3: dkedar             | 4: l               
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: yf                 | 4: l               
+   Q3  1 o       136 | 1: dkals              | 3: yf                 | 4: s               
+   Q3  2 l       141 | 1: dkals              | 3: (yf|aros)          | 4: (s|d)           
+   Q3  3 d       146 | 1: oty                | 3: aros               | 4: d               
+   Q3  4 r       151 | 1: pchchy             | 3: aros               | 4: y               
+   Q3  5 v       155 | 1: pchchy             | 3: s                  | 4: y                <
+   Q3  6 x       160 | 1: a                  | 3: y                  | 4: (y|dar)         
+   Q3  7 k       166 | 1: r                  | 3: (y|chedaiin)       | 4: dar             
+   Q3  8 m       170 | 1: opaiin             | 3: chedaiin           | 4: dar             
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: chedaiin           | 4: teodar          
+   Q3 10 169v    181 | 1: dal                | 3: chedaiin           | 4: teodar           <
+   Q3 11 t       186 | 1: karody             | 3: (chedaiin|k)       | 4: teodar          
+   Q3 12 r?      191 | 1: karody             | 3: k                  | 4: teodar          
+   Q3 13 170     195 | 1: v                  | 3: eeety              | 4: teodar          
+   Q3 14 171     201 | 1: r                  | 3: eeety              | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: okeey              | 3: (eeety|x)          | 4: otodal          
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: x                  | 4: otodal          
+   Q3 17 172     217 | 1: daram              | 3: (x|deeodal)        | 4: otodal          
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: deeodal            | 4: otodal          
+   Q4  2 l       223 | 1: qokar              | 3: deeodal            | 4: otodal          
+   Q4  3 d       227 | 1: qokar              | 3: deeodal            | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: qokar              | 3: deeodal            | 4: sheky           
+   Q4  5 v       236 | 1: okal               | 3: (deeodal|vo)       | 4: sheky            <
+   Q4  6 x       239 | 1: (okal|okal)        | 3: vo                 | 4: sheky           
+   Q4  7 k       244 | 1: okal               | 3: (vo|tchor)         | 4: (sheky|oteeody) 
+   Q4  8 m       248 | 1: d                  | 3: tchor              | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: l                  | 3: tchor              | 4: oteeody         
+   Q4 10 169v    261 | 1: shkeal             | 3: (tchor|sh)         | 4: oteeody          <
+   Q4 11 t       267 | 1: shkeal             | 3: sh                 | 4: oteeody         
+   Q4 12 r?      273 | 1: dydas              | 3: kedar              | 4: x               
+   Q4 13 170     279 | 1: dydas              | 3: kedar              | 4: (x|s)           
+   Q4 14 171     285 | 1: k                  | 3: kedar              | 4: l               
+   Q4 15 y       291 | 1: sher               | 3: dal                | 4: (l|o)           
+   Q4 16 c       294 | 1: sher               | 3: dal                | 4: (l|o)           
+   Q4 17 172     299 | 1: saiin              | 3: 172                | 4: o               
+
+== ring 1: its beak (309) under the o of the first quarter (309); turned +0.2 (+0.0 places)
+   beaks: 1:v@309 -> 1:v 2:o 3:daiin 4:v; 1:vs@334 -> 1:vs 2:x 3:ofchey 4:m; 1:v@197 -> 1:v 2:170 3:(tchor|sh) 4:teodar; 3:vo@175 -> 1:opaiin 2:p 3:vo 4:(dar|teodar); 3:v@294 -> 1:sher 2:c 3:v 4:(l|o); 4:v@307 -> 1:v 2:o 3:daiin 4:v
+   under the beaks of the row: Q1 v: soeos; Q1 169v: soefchees; Q2 v: ofol; Q2 169v: yty; Q3 v: pchchy; Q3 169v: (dal|karody); Q4 v: okal; Q4 169v: shkeal
+   marks of ring 3 standing as (ring 1, row): [v o] tchor: v at o@309
+   marks of ring 1 standing as (ring 1, row): [f o] rkedam: o at f@255, o at f@350
+   signs of f66r standing as (ring 1, row): saiin [o 172 l]: o at 172@42; qolsa [o x p]: o at f@255, o at f@350
+   Q1  1 o       309 | 1: v                  | 3: daiin              | 4: v               
+   Q1  2 l       314 | 1: saly               | 3: daiin              | 4: l               
+   Q1  3 d       319 | 1: saly               | 3: otey               | 4: (l|r)           
+   Q1  4 r       325 | 1: soeos              | 3: otey               | 4: r               
+   Q1  5 v       330 | 1: soeos              | 3: ofchey             | 4: m                <
+   Q1  6 x       336 | 1: vs                 | 3: ofchey             | 4: (m|aiin)        
+   Q1  7 k       341 | 1: ar                 | 3: ofchey             | 4: aiin            
+   Q1  8 m       345 | 1: okees              | 3: shes               | 4: aiin            
+   Q1  9 f       350 | 1: okees              | 3: shes               | 4: (aiin|d)        
+   Q1 10 169v    357 | 1: d                  | 3: o                  | 4: d                <
+   Q1 11 t         4 | 1: soefchees          | 3: d                  | 4: 170             
+   Q1 12 r?       10 | 1: l                  | 3: okeeod             | 4: c               
+   Q1 13 170      17 | 1: sos                | 3: okeeod             | 4: f               
+   Q1 14 171      24 | 1: okey               | 3: l                  | 4: s               
+   Q1 15 y        30 | 1: (okey|defo)        | 3: o                  | 4: y               
+   Q1 16 c        35 | 1: defo               | 3: lkeeol             | 4: l               
+   Q1 17 172      42 | 1: o                  | 3: lkeeol             | 4: (l|k)           
+   Q2  1 o        47 | 1: rkedam             | 3: (lkeeol|dkedar)    | 4: k               
+   Q2  2 l        52 | 1: rkedam             | 3: dkedar             | 4: (k|x)           
+   Q2  3 d        57 | 1: sh                 | 3: dkedar             | 4: x               
+   Q2  4 r        61 | 1: (sh|ofol)          | 3: dkedar             | 4: l               
+   Q2  5 v        65 | 1: ofol               | 3: (dkedar|yf)        | 4: (l|r)            <
+   Q2  6 x        71 | 1: sar                | 3: yf                 | 4: r               
+   Q2  7 k        76 | 1: (sar|ddal)         | 3: (yf|aros)          | 4: 171             
+   Q2  8 m        79 | 1: ddal               | 3: aros               | 4: 171             
+   Q2  9 f        85 | 1: ddal               | 3: aros               | 4: 171             
+   Q2 10 169v     90 | 1: yty                | 3: s                  | 4: ar               <
+   Q2 11 t        95 | 1: s                  | 3: y                  | 4: (ar|o)          
+   Q2 12 r?      100 | 1: y                  | 3: y                  | 4: o               
+   Q2 13 170     106 | 1: daiir              | 3: chedaiin           | 4: r?              
+   Q2 14 171     114 | 1: otey               | 3: chedaiin           | 4: y               
+   Q2 15 y       121 | 1: (otey|dshdy)       | 3: (chedaiin|k)       | 4: t               
+   Q2 16 c       126 | 1: dshdy              | 3: k                  | 4: l               
+   Q2 17 172     131 | 1: (dshdy|dkals)      | 3: eeety              | 4: l               
+   Q3  1 o       136 | 1: dkals              | 3: eeety              | 4: s               
+   Q3  2 l       141 | 1: dkals              | 3: eeety              | 4: (s|d)           
+   Q3  3 d       146 | 1: oty                | 3: x                  | 4: d               
+   Q3  4 r       151 | 1: pchchy             | 3: x                  | 4: y               
+   Q3  5 v       155 | 1: pchchy             | 3: deeodal            | 4: y                <
+   Q3  6 x       160 | 1: a                  | 3: deeodal            | 4: (y|dar)         
+   Q3  7 k       166 | 1: r                  | 3: deeodal            | 4: dar             
+   Q3  8 m       170 | 1: opaiin             | 3: (deeodal|vo)       | 4: dar             
+   Q3  9 p       175 | 1: (opaiin|dal)       | 3: vo                 | 4: teodar          
+   Q3 10 169v    181 | 1: dal                | 3: (vo|tchor)         | 4: teodar           <
+   Q3 11 t       186 | 1: karody             | 3: tchor              | 4: teodar          
+   Q3 12 r?      191 | 1: karody             | 3: tchor              | 4: teodar          
+   Q3 13 170     195 | 1: v                  | 3: tchor              | 4: teodar          
+   Q3 14 171     201 | 1: r                  | 3: sh                 | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: okeey              | 3: (sh|kedar)         | 4: otodal          
+   Q3 16 c       211 | 1: (okeey|daram)      | 3: kedar              | 4: otodal          
+   Q3 17 172     217 | 1: daram              | 3: kedar              | 4: otodal          
+   Q4  1 o       221 | 1: (daram|qokar)      | 3: (kedar|dal)        | 4: otodal          
+   Q4  2 l       223 | 1: qokar              | 3: (kedar|dal)        | 4: otodal          
+   Q4  3 d       227 | 1: qokar              | 3: dal                | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: qokar              | 3: (dal|172)          | 4: sheky           
+   Q4  5 v       236 | 1: okal               | 3: 172                | 4: sheky            <
+   Q4  6 x       239 | 1: okal               | 3: (172|daiin)        | 4: sheky           
+   Q4  7 k       244 | 1: okal               | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  8 m       248 | 1: d                  | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: l                  | 3: (daiin|aiin)       | 4: oteeody         
+   Q4 10 169v    261 | 1: shkeal             | 3: aiin               | 4: oteeody          <
+   Q4 11 t       267 | 1: shkeal             | 3: (aiin|otal)        | 4: oteeody         
+   Q4 12 r?      273 | 1: dydas              | 3: otal               | 4: x               
+   Q4 13 170     279 | 1: dydas              | 3: (otal|daro)        | 4: (x|s)           
+   Q4 14 171     285 | 1: k                  | 3: daro               | 4: l               
+   Q4 15 y       291 | 1: sher               | 3: (daro|v)           | 4: (l|o)           
+   Q4 16 c       294 | 1: sher               | 3: v                  | 4: (l|o)           
+   Q4 17 172     299 | 1: saiin              | 3: (v|daiin)          | 4: o               
+
+== ring 1: its beak (309) under the ^ of the first quarter (330); turned +20.6 (+3.9 places)
+   beaks: 1:v@330 -> 1:v 2:v 3:ofchey 4:m; 1:vs@354 -> 1:vs 2:169v 3:o 4:d; 1:v@217 -> 1:v 2:172 3:kedar 4:otodal; 3:vo@175 -> 1:pchchy 2:p 3:vo 4:(dar|teodar); 3:v@294 -> 1:dydas 2:c 3:v 4:(l|o); 4:v@307 -> 1:k 2:o 3:daiin 4:v
+   under the beaks of the row: Q1 v: v; Q1 169v: ar; Q2 v: rkedam; Q2 169v: sar; Q3 v: dkals; Q3 169v: r; Q4 v: daram; Q4 169v: okal
+   marks of ring 3 standing as (ring 1, row): [s y] chedaiin: s at y@121
+   marks of ring 1 standing as (ring 1, row): [s y] daiir: s at y@121; [o k] sher: k at o@309
+   signs of f66r standing as (ring 1, row): qokal [r t]: r at t@186
+   Q1  1 o       309 | 1: k                  | 3: daiin              | 4: v               
+   Q1  2 l       314 | 1: sher               | 3: daiin              | 4: l               
+   Q1  3 d       319 | 1: saiin              | 3: otey               | 4: (l|r)           
+   Q1  4 r       325 | 1: saiin              | 3: otey               | 4: r               
+   Q1  5 v       330 | 1: v                  | 3: ofchey             | 4: m                <
+   Q1  6 x       336 | 1: saly               | 3: ofchey             | 4: (m|aiin)        
+   Q1  7 k       341 | 1: saly               | 3: ofchey             | 4: aiin            
+   Q1  8 m       345 | 1: soeos              | 3: shes               | 4: aiin            
+   Q1  9 f       350 | 1: soeos              | 3: shes               | 4: (aiin|d)        
+   Q1 10 169v    357 | 1: vs                 | 3: o                  | 4: d                <
+   Q1 11 t         4 | 1: (ar|okees)         | 3: d                  | 4: 170             
+   Q1 12 r?       10 | 1: okees              | 3: okeeod             | 4: c               
+   Q1 13 170      17 | 1: d                  | 3: okeeod             | 4: f               
+   Q1 14 171      24 | 1: soefchees          | 3: l                  | 4: s               
+   Q1 15 y        30 | 1: l                  | 3: o                  | 4: y               
+   Q1 16 c        35 | 1: g                  | 3: lkeeol             | 4: l               
+   Q1 17 172      42 | 1: sos                | 3: lkeeol             | 4: (l|k)           
+   Q2  1 o        47 | 1: okey               | 3: (lkeeol|dkedar)    | 4: k               
+   Q2  2 l        52 | 1: defo               | 3: dkedar             | 4: (k|x)           
+   Q2  3 d        57 | 1: f                  | 3: dkedar             | 4: x               
+   Q2  4 r        61 | 1: o                  | 3: dkedar             | 4: l               
+   Q2  5 v        65 | 1: rkedam             | 3: (dkedar|yf)        | 4: (l|r)            <
+   Q2  6 x        71 | 1: rkedam             | 3: yf                 | 4: r               
+   Q2  7 k        76 | 1: sh                 | 3: (yf|aros)          | 4: 171             
+   Q2  8 m        79 | 1: sh                 | 3: aros               | 4: 171             
+   Q2  9 f        85 | 1: ofol               | 3: aros               | 4: 171             
+   Q2 10 169v     90 | 1: sar                | 3: s                  | 4: ar               <
+   Q2 11 t        95 | 1: sar                | 3: y                  | 4: (ar|o)          
+   Q2 12 r?      100 | 1: ddal               | 3: y                  | 4: o               
+   Q2 13 170     106 | 1: (ddal|yty)         | 3: chedaiin           | 4: r?              
+   Q2 14 171     114 | 1: yty                | 3: chedaiin           | 4: y               
+   Q2 15 y       121 | 1: y                  | 3: (chedaiin|k)       | 4: t               
+   Q2 16 c       126 | 1: daiir              | 3: k                  | 4: l               
+   Q2 17 172     131 | 1: daiir              | 3: eeety              | 4: l               
+   Q3  1 o       136 | 1: otey               | 3: eeety              | 4: s               
+   Q3  2 l       141 | 1: otey               | 3: eeety              | 4: (s|d)           
+   Q3  3 d       146 | 1: dshdy              | 3: x                  | 4: d               
+   Q3  4 r       151 | 1: dshdy              | 3: x                  | 4: y               
+   Q3  5 v       155 | 1: dkals              | 3: deeodal            | 4: y                <
+   Q3  6 x       160 | 1: dkals              | 3: deeodal            | 4: (y|dar)         
+   Q3  7 k       166 | 1: oty                | 3: deeodal            | 4: dar             
+   Q3  8 m       170 | 1: pchchy             | 3: (deeodal|vo)       | 4: dar             
+   Q3  9 p       175 | 1: pchchy             | 3: vo                 | 4: teodar          
+   Q3 10 169v    181 | 1: a                  | 3: (vo|tchor)         | 4: teodar           <
+   Q3 11 t       186 | 1: r                  | 3: tchor              | 4: teodar          
+   Q3 12 r?      191 | 1: opaiin             | 3: tchor              | 4: teodar          
+   Q3 13 170     195 | 1: (opaiin|dal)       | 3: tchor              | 4: teodar          
+   Q3 14 171     201 | 1: dal                | 3: sh                 | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: karody             | 3: (sh|kedar)         | 4: otodal          
+   Q3 16 c       211 | 1: karody             | 3: kedar              | 4: otodal          
+   Q3 17 172     217 | 1: v                  | 3: kedar              | 4: otodal          
+   Q4  1 o       221 | 1: r                  | 3: (kedar|dal)        | 4: otodal          
+   Q4  2 l       223 | 1: okeey              | 3: (kedar|dal)        | 4: otodal          
+   Q4  3 d       227 | 1: okeey              | 3: dal                | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: (okeey|daram)      | 3: (dal|172)          | 4: sheky           
+   Q4  5 v       236 | 1: daram              | 3: 172                | 4: sheky            <
+   Q4  6 x       239 | 1: daram              | 3: (172|daiin)        | 4: sheky           
+   Q4  7 k       244 | 1: qokar              | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  8 m       248 | 1: qokar              | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: okal               | 3: (daiin|aiin)       | 4: oteeody         
+   Q4 10 169v    261 | 1: (okal|okal)        | 3: aiin               | 4: oteeody          <
+   Q4 11 t       267 | 1: okal               | 3: (aiin|otal)        | 4: oteeody         
+   Q4 12 r?      273 | 1: o                  | 3: otal               | 4: x               
+   Q4 13 170     279 | 1: l                  | 3: (otal|daro)        | 4: (x|s)           
+   Q4 14 171     285 | 1: shkeal             | 3: daro               | 4: l               
+   Q4 15 y       291 | 1: dydas              | 3: (daro|v)           | 4: (l|o)           
+   Q4 16 c       294 | 1: dydas              | 3: v                  | 4: (l|o)           
+   Q4 17 172     299 | 1: dydas              | 3: (v|daiin)          | 4: o               
+
+== ring 1: its beak (309) under the 169^ of the first quarter (358); turned +49.2 (+9.3 places)
+   beaks: 1:v@358 -> 1:v 2:169v 3:o 4:(d|170); 1:vs@23 -> 1:vs 2:171 3:l 4:s; 1:v@246 -> 1:v 2:k 3:daiin 4:(sheky|oteeody); 3:vo@175 -> 1:dshdy 2:p 3:vo 4:(dar|teodar); 3:v@294 -> 1:okal 2:c 3:v 4:(l|o); 4:v@307 -> 1:l 2:o 3:daiin 4:v
+   under the beaks of the row: Q1 v: o; Q1 169v: v; Q2 v: sos; Q2 169v: o; Q3 v: daiir; Q3 169v: (dshdy|dkals); Q4 v: karody; Q4 169v: daram
+   marks of ring 3 standing as (ring 1, row): [v o] tchor: o at v@330
+   marks of ring 1 standing as (ring 1, row): -
+   signs of f66r standing as (ring 1, row): dary [f 169]: f at 169@90; qotesy [d s f]: s at d@146; saiin [o 172 l]: o at 172@299, o at 172@42
+   Q1  1 o       309 | 1: shkeal             | 3: daiin              | 4: v               
+   Q1  2 l       314 | 1: shkeal             | 3: daiin              | 4: l               
+   Q1  3 d       319 | 1: dydas              | 3: otey               | 4: (l|r)           
+   Q1  4 r       325 | 1: dydas              | 3: otey               | 4: r               
+   Q1  5 v       330 | 1: o                  | 3: ofchey             | 4: m                <
+   Q1  6 x       336 | 1: k                  | 3: ofchey             | 4: (m|aiin)        
+   Q1  7 k       341 | 1: sher               | 3: ofchey             | 4: aiin            
+   Q1  8 m       345 | 1: sher               | 3: shes               | 4: aiin            
+   Q1  9 f       350 | 1: saiin              | 3: shes               | 4: (aiin|d)        
+   Q1 10 169v    357 | 1: v                  | 3: o                  | 4: d                <
+   Q1 11 t         4 | 1: saly               | 3: d                  | 4: 170             
+   Q1 12 r?       10 | 1: (saly|soeos)       | 3: okeeod             | 4: c               
+   Q1 13 170      17 | 1: soeos              | 3: okeeod             | 4: f               
+   Q1 14 171      24 | 1: vs                 | 3: l                  | 4: s               
+   Q1 15 y        30 | 1: ar                 | 3: o                  | 4: y               
+   Q1 16 c        35 | 1: okees              | 3: lkeeol             | 4: l               
+   Q1 17 172      42 | 1: o                  | 3: lkeeol             | 4: (l|k)           
+   Q2  1 o        47 | 1: soefchees          | 3: (lkeeol|dkedar)    | 4: k               
+   Q2  2 l        52 | 1: soefchees          | 3: dkedar             | 4: (k|x)           
+   Q2  3 d        57 | 1: soefchees          | 3: dkedar             | 4: x               
+   Q2  4 r        61 | 1: g                  | 3: dkedar             | 4: l               
+   Q2  5 v        65 | 1: sos                | 3: (dkedar|yf)        | 4: (l|r)            <
+   Q2  6 x        71 | 1: okey               | 3: yf                 | 4: r               
+   Q2  7 k        76 | 1: okey               | 3: (yf|aros)          | 4: 171             
+   Q2  8 m        79 | 1: defo               | 3: aros               | 4: 171             
+   Q2  9 f        85 | 1: f                  | 3: aros               | 4: 171             
+   Q2 10 169v     90 | 1: o                  | 3: s                  | 4: ar               <
+   Q2 11 t        95 | 1: rkedam             | 3: y                  | 4: (ar|o)          
+   Q2 12 r?      100 | 1: rkedam             | 3: y                  | 4: o               
+   Q2 13 170     106 | 1: sh                 | 3: chedaiin           | 4: r?              
+   Q2 14 171     114 | 1: ofol               | 3: chedaiin           | 4: y               
+   Q2 15 y       121 | 1: sar                | 3: (chedaiin|k)       | 4: t               
+   Q2 16 c       126 | 1: (sar|ddal)         | 3: k                  | 4: l               
+   Q2 17 172     131 | 1: ddal               | 3: eeety              | 4: l               
+   Q3  1 o       136 | 1: (ddal|yty)         | 3: eeety              | 4: s               
+   Q3  2 l       141 | 1: yty                | 3: eeety              | 4: (s|d)           
+   Q3  3 d       146 | 1: s                  | 3: x                  | 4: d               
+   Q3  4 r       151 | 1: y                  | 3: x                  | 4: y               
+   Q3  5 v       155 | 1: daiir              | 3: deeodal            | 4: y                <
+   Q3  6 x       160 | 1: daiir              | 3: deeodal            | 4: (y|dar)         
+   Q3  7 k       166 | 1: otey               | 3: deeodal            | 4: dar             
+   Q3  8 m       170 | 1: (otey|dshdy)       | 3: (deeodal|vo)       | 4: dar             
+   Q3  9 p       175 | 1: dshdy              | 3: vo                 | 4: teodar          
+   Q3 10 169v    181 | 1: (dshdy|dkals)      | 3: (vo|tchor)         | 4: teodar           <
+   Q3 11 t       186 | 1: dkals              | 3: tchor              | 4: teodar          
+   Q3 12 r?      191 | 1: dkals              | 3: tchor              | 4: teodar          
+   Q3 13 170     195 | 1: oty                | 3: tchor              | 4: teodar          
+   Q3 14 171     201 | 1: pchchy             | 3: sh                 | 4: (teodar|otodal) 
+   Q3 15 y       207 | 1: a                  | 3: (sh|kedar)         | 4: otodal          
+   Q3 16 c       211 | 1: r                  | 3: kedar              | 4: otodal          
+   Q3 17 172     217 | 1: opaiin             | 3: kedar              | 4: otodal          
+   Q4  1 o       221 | 1: opaiin             | 3: (kedar|dal)        | 4: otodal          
+   Q4  2 l       223 | 1: opaiin             | 3: (kedar|dal)        | 4: otodal          
+   Q4  3 d       227 | 1: dal                | 3: dal                | 4: (otodal|sheky)  
+   Q4  4 r       231 | 1: (dal|karody)       | 3: (dal|172)          | 4: sheky           
+   Q4  5 v       236 | 1: karody             | 3: 172                | 4: sheky            <
+   Q4  6 x       239 | 1: karody             | 3: (172|daiin)        | 4: sheky           
+   Q4  7 k       244 | 1: v                  | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  8 m       248 | 1: r                  | 3: daiin              | 4: (sheky|oteeody) 
+   Q4  9 p       255 | 1: okeey              | 3: (daiin|aiin)       | 4: oteeody         
+   Q4 10 169v    261 | 1: (okeey|daram)      | 3: aiin               | 4: oteeody          <
+   Q4 11 t       267 | 1: daram              | 3: (aiin|otal)        | 4: oteeody         
+   Q4 12 r?      273 | 1: qokar              | 3: otal               | 4: x               
+   Q4 13 170     279 | 1: qokar              | 3: (otal|daro)        | 4: (x|s)           
+   Q4 14 171     285 | 1: okal               | 3: daro               | 4: l               
+   Q4 15 y       291 | 1: okal               | 3: (daro|v)           | 4: (l|o)           
+   Q4 16 c       294 | 1: okal               | 3: v                  | 4: (l|o)           
+   Q4 17 172     299 | 1: d                  | 3: (v|daiin)          | 4: o               
+

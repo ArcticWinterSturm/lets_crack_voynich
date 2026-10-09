@@ -1,0 +1,61 @@
+== the twenty most frequent words of form B: frame and fill ==
+word       times  start+core+ending  left on the disc narrow     fill
+chedy        492  -+ch+edy           d y            y          che··
+ol           423  o+-+l              o l            o l        ··
+shedy        421  -+sh+edy           d y            y          she··
+aiin         367  -+-+aiin           aiin           aiin       ·
+qokeedy      307  qo+k+eedy          o k d y        o k y      q··ee··
+daiin        306  d+-+aiin           d aiin         d aiin     ··
+qokedy       275  qo+k+edy           o k d y        o k y      q··e··
+qokain       275  qo+k+ain           o k aiin       o k aiin   q···
+ar           265  -+-+ar             ar             ar         ·
+qokeey       262  qo+k+eey           o k y          o k y      q··ee·
+or           259  o+-+r              o r            o r        ··
+chey         247  -+ch+ey            y              y          che·
+qokaiin      243  qo+k+aiin          o k aiin       o k aiin   q···
+shey         201  -+sh+ey            y              y          she·
+al           185  -+-+al             l              l          a·
+dar          184  d+-+ar             dar            dar        ·
+qokal        170  qo+k+al            o k l          o k l      q··a·
+okaiin       168  o+k+aiin           o k aiin       o k aiin   ···
+y            164  -+-+y              y              y          ·
+qokar        141  qo+k+ar            o k ar         o k ar     q···
+
+what the twenty carry after the narrow cut: [y] x5, [o k y] x3, [o k aiin] x3, [o l] x1, [aiin] x1, [d aiin] x1, [ar] x1, [o r] x1, [l] x1, [dar] x1, [o k l] x1, [o k ar] x1
+
+== the first three lines of f66r ==
+line sign y
+  text  : pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  left  : p d aiin | o t d y | o p d y | p | f y | d d y | y p s | o l p d | o k d l s
+  narrow: p d aiin | o t y | o p y | p | f y | d d y | y p s | o l p d | o k d l s
+  frame : -…aiin | o…eedy | o…edy | -…- | -…y | -…dy | y…- | -…- | o…-
+  fill  : ··· | ··ee·· | ··che·· | cha· | che·ch· | sh··· | ··che· | ch···ch· | ··e·a··
+  row over the pieces (drawn): (p) 169 k | r y y | r (p) y | (p) | 170 y | 169 169 y | y (p) 171 | r l (p) 169 | r o 169 l 171
+  row over the pieces (sign under the first o of the row): (p) v 169 | 170 172 o | 170 (p) o | (p) | c o | v v o | o (p) d | 170 l (p) v | 170 r v l d
+
+line sign o
+  text  : sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  left  : s r | k y | o k dar | o k l | o k d y | o k d y | o k l | o k d y | o k d
+  narrow: s r | k y | o k dar | o k l | o k y | o k y | o k l | o k y | o k d
+  frame : s…r | -…ey | qo…ar | o…al | o…edy | qo…eedy | qo…al | o…edy | qo…-
+  fill  : ·ai· | she·e· | q··ee· | ··a· | ··e·· | q··ee·· | q··a· | ··e·· | q··sh·
+  row over the pieces (drawn): 171 r | o y | r o k | r o l | r o y | r o y | r o l | r o y | r o 169
+  row over the pieces (sign under the first o of the row): c v | d 172 | o d p | o d r | o d 172 | o d 172 | o d r | o d 172 | o d t
+
+line sign s
+  text  : ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+  left  : y k d y | d y | t d y | o k s | o | o k o | d y | k y | d y | k y
+  narrow: y k y | d y | t d y | o k s | o | o k o | d y | k y | y | k y
+  frame : y…edy | -…dy | -…dy | qo…- | -…- | o…- | d…y | -…eey | -…edy | -…y
+  fill  : ··she·· | cha·· | ··· | q··ee· | chee· | ··ch· | ·· | che·ee· | che·· | ch··
+  row over the pieces (drawn): y o y | 169 y | y 169 y | r o 171 | r | r o r | 169 y | o y | y | o y
+  row over the pieces (sign under the first o of the row): d v d | x d | o x d | 171 v o | 171 | 171 v 171 | x d | v d | d | v d
+
+== T3: the start of ring 3 and the start of the leaf, frame and fill ==
+  daiin    frame d…aiin   fill ··       | pdaiin    frame -…aiin   fill ···
+  otey     frame o…ey     fill ··e·     | oteedy    frame o…eedy   fill ··ee··
+  ofchey   frame o…ey     fill ··che·   | opchedy   frame o…edy    fill ··che··
+  shes     frame -…-      fill she·     | chap      frame -…-      fill cha·
+  okeeod   frame o…-      fill ··ee··   | shddy     frame -…dy     fill sh···
+  lkeeol   frame -…ol     fill ··ee··   | cholpchd  frame -…-      fill ch···ch·
+  dkedar   frame d…ar     fill ··e·     | okedals   frame o…-      fill ··e·a··

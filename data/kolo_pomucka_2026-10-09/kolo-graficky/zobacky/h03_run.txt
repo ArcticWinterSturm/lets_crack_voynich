@@ -1,0 +1,70 @@
+== ring 3: groups of marks, the word behind, and the sign of the row nearest to every mark
+   [o d] okeeod     o@356.9 ~ 169v@356.7 (+0.1, SPECIAL); d@2.7 ~ t@3.7 (-1.0, letter)
+   [l o] lkeeol     l@23.5 ~ 171@23.6 (-0.2, SPECIAL); o@27.7 ~ y@29.6 (-1.9, letter)
+   [yf] aros       yf@70.9 ~ x@71.0 (-0.1, SPECIAL)
+   [s y] chedaiin   s@92.5 ~ 169v@90.3 (+2.1, SPECIAL); y@97.7 ~ t@95.3 (+2.4, letter)
+   [k] eeety      k@126.3 ~ c@126.4 (-0.1, SPECIAL)
+   [x] deeodal    x@148.6 ~ r@150.8 (-2.2, letter)
+   [vo] tchor      vo@176.3 ~ p@175.2 (+1.1, letter)
+   [sh] kedar      sh@201.2 ~ 171@200.9 (+0.2, SPECIAL)
+   [172] daiin      172@235.2 ~ v@235.5 (-0.3, SPECIAL)
+   [v] daiin      v@294.0 ~ c@294.5 (-0.5, SPECIAL)
+   groups: 10; first mark within 2.7 deg of a special sign: 8; within 1.0: 7
+   as drawn: 7 groups within 1.0 deg of a special sign, 8 within 2.7; of 720 turns 0 give more of the first and 0 more of the second; the best turn anywhere: 7 and 8 at +0.0
+
+== ring 1: groups of marks, the word behind, and the sign of the row nearest to every mark
+   [v] saly       v@309.1 ~ o@309.3 (-0.2, letter)
+   [vs ar] okees      vs@334.4 ~ x@335.5 (-1.1, SPECIAL); ar@339.6 ~ k@340.6 (-1.0, letter)
+   [o d] soefchees  o@351.9 ~ f@350.1 (+1.8, letter); d@354.7 ~ 169v@356.7 (-2.0, SPECIAL)
+   [l g] sos        l@10.3 ~ r?@10.2 (+0.1, doubted); g@12.8 ~ r?@10.2 (+2.5, doubted)
+   [f o] rkedam     f@38.6 ~ 172@41.7 (-3.1, SPECIAL); o@41.1 ~ 172@41.7 (-0.6, SPECIAL)
+   [sh] ofol       sh@56.9 ~ d@56.8 (+0.1, letter)
+   [s y] daiir      s@97.5 ~ t@95.3 (+2.2, letter); y@101.1 ~ r?@100.1 (+0.9, doubted)
+   [a r] opaiin     a@159.4 ~ x@160.3 (-0.9, SPECIAL); r@163.4 ~ k@165.9 (-2.5, letter)
+   [v r] okeey      v@196.3 ~ 170@195.4 (+0.9, SPECIAL); r@199.3 ~ 171@200.9 (-1.6, SPECIAL)
+   [d o l] shkeal     d@249.1 ~ m@248.4 (+0.6, letter); o@252.3 ~ p@254.9 (-2.6, letter); l@255.5 ~ p@254.9 (+0.6, letter)
+   [o k] sher       o@282.3 ~ 171@284.6 (-2.2, SPECIAL); k@286.0 ~ 171@284.6 (+1.4, SPECIAL)
+   groups: 11; first mark within 2.7 deg of a special sign: 4; within 1.0: 2
+   as drawn: 2 groups within 1.0 deg of a special sign, 4 within 2.7; of 720 turns 173 give more of the first and 308 more of the second; the best turn anywhere: 5 and 8 at +291.0
+
+== ring 4: every single sign and the sign of the row over it
+   o        @ 300.6  nearest 172   (+2.0)   covers: 
+   v        @ 307.1  nearest o     (-2.2)   covers: 
+   l        @ 315.2  nearest l     (+1.4)   covers: l
+   r        @ 323.2  nearest r     (-1.5)   covers: r
+   m        @ 330.3  nearest v     (+0.5)   covers: v
+   aiin     @ 342.8  nearest k     (+2.1)   covers: k m
+   d        @ 354.8  nearest 169v  (-1.9)   covers: 169v
+   170      @   2.0  nearest t     (-1.7)   covers: t
+   c        @  10.0  nearest r?    (-0.2)   covers: r?
+   f        @  17.0  nearest 170   (+0.2)   covers: 170
+   s        @  24.2  nearest 171   (+0.6)   covers: 171
+   y        @  31.8  nearest y     (+2.2)   covers: 
+   l        @  38.2  nearest c     (+2.8)   covers: c
+   k        @  46.6  nearest o     (-0.6)   covers: o
+   x        @  54.9  nearest d     (-2.0)   covers: d
+   l        @  62.1  nearest r     (+0.9)   covers: r
+   r        @  69.5  nearest x     (-1.4)   covers: x
+   171      @  79.7  nearest m     (+0.2)   covers: k m f
+   ar       @  89.6  nearest 169v  (-0.7)   covers: 169v
+   o        @  99.4  nearest r?    (-0.7)   covers: r?
+   r?       @ 106.2  nearest 170   (-0.1)   covers: 170
+   y        @ 113.0  nearest 171   (-1.2)   covers: 171
+   t        @ 121.7  nearest y     (+0.7)   covers: y
+   l        @ 128.4  nearest c     (+2.0)   covers: 
+   s        @ 137.4  nearest o     (+1.1)   covers: o
+   d        @ 146.2  nearest d     (+0.1)   covers: d
+   y        @ 153.1  nearest v     (-1.9)   covers: 
+   dar      @ 166.5  nearest k     (+0.6)   covers: k m
+   teodar   @ 186.5  nearest t     (+0.1)   covers: p 169v t r? 170
+   otodal   @ 213.4  nearest c     (+2.4)   covers: y c 172 o l
+   sheky    @ 236.3  nearest v     (+0.8)   covers: r v x
+   oteeody  @ 258.9  nearest 169v  (-1.7)   covers: p 169v t
+   x        @ 275.0  nearest r?    (+1.6)   covers: r?
+   s        @ 282.0  nearest 171   (-2.6)   covers: 
+   l        @ 286.1  nearest 171   (+1.6)   covers: 171
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h03_hang_q1.jpg: 1811 x 767
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h03_hang_q2.jpg: 1678 x 767
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h03_hang_q3.jpg: 1618 x 767
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h03_hang_q4.jpg: 1566 x 767
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h03_hang.jpg: 1839 x 3138

@@ -1,0 +1,68 @@
+## prstenec1: twins at the same place in two quarters: 1
+   okey(Q1,15.2) ~ otey(Q2,14.2)
+   with one quarter moved by k places: 2:1 3:1 4:1 5:2 6:3 7:1 8:0 9:0 10:1 11:3 12:3 13:2 14:2 15:2
+
+## prstenec3: twins at the same place in two quarters: 0
+   with one quarter moved by k places: 2:0 3:0 4:1 5:2 6:1 7:1 8:1 9:0 10:1 11:2 12:2 13:1 14:0 15:0
+
+## prstenec4: twins at the same place in two quarters: 0
+   with one quarter moved by k places: 2:2 3:2 4:3 5:1 6:0 7:1 8:3 9:3 10:2 11:4 12:4 13:3 14:5 15:4
+
+## the four quarters side by side, place by place (item whose middle is nearest, within half a place)
+ prstenec1
+    1 | v            | rkedam       | dkals        | ·           
+    2 | saly         | ·            | ·            | qokar       
+    3 | ·            | sh           | oty          | ·           
+    4 | soeos        | ofol         | pchchy       | okal        
+    5 | ·            | ·            | a            | okal        
+    6 | vs           | sar          | r            | d           
+    7 | ar           | ·            | opaiin       | o           
+    8 | okees        | ddal         | ·            | l           
+    9 | o            | yty          | dal          | shkeal      
+   10 | d            | ·            | ·            | ·           
+   11 | soefchees    | s y          | karody       | dydas       
+   12 | ·            | ·            | v            | ·           
+   13 | l g          | daiir        | r            | o k         
+   14 | sos          | otey         | okeey        | ·           
+   15 | okey         | ·            | ·            | sher        
+   16 | ·            | dshdy        | daram        | saiin       
+   17 | defo         | ·            | ·            | ·           
+
+ prstenec3
+    1 | daiin        | ·            | eeety        | ·           
+    2 | ·            | ·            | ·            | dal         
+    3 | otey         | dkedar       | x            | ·           
+    4 | ·            | ·            | ·            | 172         
+    5 | ·            | yf           | ·            | ·           
+    6 | ofchey       | ·            | deeodal      | daiin       
+    7 | ·            | ·            | ·            | ·           
+    8 | shes         | aros         | ·            | aiin        
+    9 | ·            | ·            | vo           | ·           
+   10 | o            | s            | ·            | ·           
+   11 | d            | y            | tchor        | otal        
+   12 | ·            | ·            | ·            | ·           
+   13 | okeeod       | chedaiin     | sh           | daro        
+   14 | ·            | ·            | ·            | ·           
+   15 | l            | ·            | ·            | v           
+   16 | o            | k            | kedar        | ·           
+   17 | ·            | ·            | ·            | ·           
+
+ prstenec4
+    1 | v            | k            | s            | ·           
+    2 | l            | x            | ·            | ·           
+    3 | ·            | ·            | d            | ·           
+    4 | r            | l            | y            | sheky       
+    5 | m            | r            | ·            | ·           
+    6 | ·            | ·            | ·            | ·           
+    7 | aiin         | 171          | dar          | ·           
+    8 | ·            | ·            | ·            | oteeody     
+    9 | ·            | ar           | ·            | ·           
+   10 | d            | ·            | teodar       | ·           
+   11 | 170          | o            | ·            | x           
+   12 | c            | r            | ·            | ·           
+   13 | ·            | y            | ·            | s l         
+   14 | f            | ·            | ·            | ·           
+   15 | s            | t            | ·            | ·           
+   16 | ·            | l            | otodal       | o           
+   17 | y            | ·            | ·            | ·           
+

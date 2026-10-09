@@ -1,0 +1,60 @@
+== ring 4: its marks ['v', '170', '171']
+   turn +118.5 (+22.4 places): 2 marks on the same mark of the row: v@66 171@198
+      same sign on the ring and on the row: c k v
+      pairs of rings 1 and 3 that stand as (ring 4, row): l o, f o
+      signs beside a word of f66r that stand as (ring 4 / row): qotesy: s/f; doly: t/x; saiin: l/o o/172; qokal: r/t; qolsa: f/o x/f
+      under the row: r>o v>v k>l m>r 169>m r>aiin 171>d y>170 c>c o>f l>s r>y v>l k>k f>x 169>l t>r 170>171 y>ar 172>o l>r r>y x>t m>l f>s t>d r>y 171>dar v>otodal 169>sheky 170>oteeody c>x 172>s o>l
+   turn +205.0 (+38.7 places): 2 marks on the same mark of the row: v@152 171@285
+      same sign on the ring and on the row: 171 r
+      pairs of rings 1 and 3 that stand as (ring 4, row): o d, v r
+      signs beside a word of f66r that stand as (ring 4 / row): qor: o/d y/d; qotesy: d/f; ykaly: c/172; saiin: l/172; qokal: t/r
+      under the row: d>o r>v x>l m>r f>m t>aiin 171>d y>170 172>c l>f r>s v>y k>l 169>x t>l r>r 171>171 c>ar o>r d>y r>t x>l k>s f>d 169>y r>dar y>teodar d>otodal m>sheky 170>oteeody y>x c>s 172>l
+   turn   +0.0 ( +0.0 places): 0 marks on the same mark of the row: 
+      same sign on the ring and on the row: d l r y
+      pairs of rings 1 and 3 that stand as (ring 4, row): -
+      signs beside a word of f66r that stand as (ring 4 / row): ykeol: x/d; saiin: o/172
+      under the row: 172>o o>v l>l r>r v>m k>aiin 169>d t>170 r>c 170>f 171>s y>y c>l o>k d>x r>l x>r m>171 169>ar r>o 170>r 171>y y>t c>l o>s d>d v>y k>dar t>teodar c>otodal v>sheky 169>oteeody r>x 171>s 171>l
+
+== ring 3: its marks ['vo', '172', 'v']
+   turn  +60.5 (+11.4 places): 3 marks on the same mark of the row: vo@237 172@296 v@354
+      same sign on the ring and on the row: -
+      under the row: r>daiin 171>otey c>ofchey o>shes d>o v>d k>okeeod f>l 169>o r>lkeeol 171>dkedar 172>yf l>aros v>s x>y m>chedaiin t>k 170>eeety c>x l>deeodal v>vo m>tchor 169>sh r>kedar 171>dal c>172 o>daiin d>aiin x>otal m>daro 169>v
+   turn  +64.5 (+12.2 places): 2 marks on the same mark of the row: 172@300 v@358
+      same sign on the ring and on the row: 172
+      under the row: 170>daiin 171>otey 172>ofchey l>shes r>o v>d m>okeeod 169>l 169>o 170>lkeeol y>dkedar o>yf d>aros v>s x>y f>chedaiin r>k 171>eeety c>x d>deeodal x>vo f>tchor t>sh 170>kedar y>dal 172>172 l>daiin r>aiin x>otal f>daro 169>v
+   turn +153.5 (+29.0 places): 2 marks on the same mark of the row: vo@330 v@87
+      same sign on the ring and on the row: -
+      under the row: 170>daiin 171>otey 172>ofchey l>shes r>o v>d k>okeeod f>l 169>o r>lkeeol c>dkedar l>yf v>aros k>s m>y t>chedaiin 170>k y>eeety l>deeodal v>vo k>tchor 169>sh r>kedar y>172 172>daiin l>aiin v>otal m>daro f>v
+   turn +246.0 (+46.5 places): 2 marks on the same mark of the row: vo@62 v@180
+      same sign on the ring and on the row: -
+      under the row: 170>daiin y>otey o>ofchey v>shes k>o m>d 169>okeeod t>l r>o 171>lkeeol d>yf v>aros k>s m>y 169>chedaiin r>k 171>eeety c>x o>deeodal r>vo k>tchor f>sh r>kedar 171>dal y>172 172>daiin d>aiin x>otal m>daro 169>v
+   turn +339.0 (+64.0 places): 2 marks on the same mark of the row: vo@155 172@214
+      same sign on the ring and on the row: 172
+      under the row: y>daiin 172>otey l>ofchey v>shes x>o k>d t>l t>o 170>lkeeol c>dkedar l>yf r>aros x>s k>y 169>chedaiin 170>k 171>eeety c>x l>deeodal v>vo m>tchor 169>sh r>kedar y>dal 172>172 d>daiin x>aiin r>v
+   turn   +0.0 ( +0.0 places): 0 marks on the same mark of the row: 
+      same sign on the ring and on the row: -
+      under the row: o>daiin d>otey x>ofchey f>shes 169>o t>d 170>okeeod 171>l y>o 172>lkeeol d>dkedar x>yf f>aros 169>s t>y c>k o>eeety r>x x>deeodal f>vo r>tchor 171>sh c>kedar d>dal v>172 m>daiin 169>aiin r>otal 171>daro c>v
+
+== ring 1: its marks ['v', 'vs', 'v']
+   turn  +19.5 ( +3.7 places): 2 marks on the same mark of the row: v@329 vs@354
+      same sign on the ring and on the row: v y
+      under the row: v>v x>saly m>soeos 169>vs 169>ar t>okees r>o 170>d 171>soefchees y>l y>d c>sos 172>okey l>defo d>f r>o v>rkedam k>sh f>ofol 169>sar r>ddal 171>yty 171>s y>y c>daiir o>otey d>dshdy v>dkals k>oty m>pchchy 169>a 169>r r>opaiin 170>dal y>karody 172>v o>r d>okeey v>daram k>qokar f>okal 169>okal t>d r>o r>l 171>shkeal c>dydas l>sher d>saiin
+   turn  +23.5 ( +4.4 places): 2 marks on the same mark of the row: v@333 vs@358
+      same sign on the ring and on the row: -
+      under the row: x>v k>saly f>soeos 169>vs t>ar r>okees 170>o 170>d 171>soefchees c>l c>d 172>sos o>okey d>defo r>f v>o x>rkedam m>sh 169>ofol t>sar 170>ddal 171>yty y>s c>y 172>daiir l>otey r>dshdy x>dkals m>oty f>pchchy 169>a t>r 170>opaiin 171>dal c>karody o>v l>r r>okeey x>daram m>qokar 169>okal t>okal r>d r>o 170>l 171>shkeal 172>dydas o>k l>sher r>saiin
+   turn +113.5 (+21.4 places): 2 marks on the same mark of the row: v@63 vs@88
+      same sign on the ring and on the row: -
+      under the row: r>v x>saly m>soeos 169>vs t>ar r>okees 170>o 170>d 171>soefchees c>l c>d 172>sos o>okey d>defo r>f v>o x>rkedam m>sh 169>ofol t>sar 170>ddal y>yty c>s 172>y o>daiir r>otey x>dshdy m>dkals 169>oty t>pchchy r>a 170>r 171>opaiin y>dal 172>karody o>v l>r d>okeey v>daram k>qokar f>okal 169>okal t>d t>o r>l 170>shkeal y>dydas c>o 172>k o>sher d>saiin
+   turn +117.5 (+22.2 places): 2 marks on the same mark of the row: v@67 vs@92
+      same sign on the ring and on the row: v
+      under the row: v>v k>saly f>soeos 169>vs t>ar 170>okees 171>d y>soefchees c>l 172>d o>sos l>okey r>defo v>f x>o k>rkedam f>sh 169>ofol r>sar 171>ddal c>yty 172>s 172>y d>daiir v>otey k>dshdy f>dkals 169>oty t>pchchy 170>a 170>r c>dal l>v d>r r>okeey x>daram m>qokar 169>okal t>okal t>d r>o r>l 171>shkeal y>dydas 172>o 172>k l>sher r>saiin
+   turn +203.5 (+38.4 places): 2 marks on the same mark of the row: v@153 vs@178
+      same sign on the ring and on the row: -
+      under the row: r>v x>saly m>soeos f>vs 169>ar r>okees 170>o 171>d y>soefchees c>l 172>d o>sos d>okey v>defo k>f k>o 169>sh t>ofol r>sar 171>ddal c>yty 172>s l>daiir d>otey v>dshdy k>dkals f>oty 169>pchchy t>a 170>opaiin 171>dal y>karody 172>v 172>r o>okeey r>daram x>qokar m>okal f>okal 169>d t>o r>l 170>shkeal y>dydas c>o 172>k o>sher d>saiin
+   turn +207.5 (+39.2 places): 2 marks on the same mark of the row: v@157 vs@182
+      same sign on the ring and on the row: r v
+      under the row: v>v k>saly f>soeos 169>vs t>ar 170>okees 171>o 171>d c>soefchees 172>l o>d d>sos r>okey x>defo k>f m>o f>rkedam t>sh r>ofol 170>sar y>ddal 172>yty o>y l>daiir r>otey x>dshdy m>dkals r>r 170>opaiin 171>dal c>karody 172>v o>r l>okeey v>daram k>qokar f>okal 169>okal t>d r>o r>l y>dydas 172>o 172>k l>sher r>saiin
+   turn +229.0 (+43.3 places): 2 marks on the same mark of the row: v@178 v@65
+      same sign on the ring and on the row: o v
+      under the row: 169>v t>saly 170>soeos 171>vs y>ar 172>okees o>o l>d r>soefchees x>l x>d m>sos f>okey 169>defo t>f 170>rkedam 171>sh c>ofol 172>sar o>ddal d>yty r>s v>y x>daiir m>otey 169>dshdy t>dkals 170>oty 171>pchchy y>a y>r 172>opaiin o>dal d>karody v>v x>r k>okeey f>daram t>qokar 170>okal 171>okal y>d y>o c>l 172>shkeal d>dydas r>o v>k x>sher m>saiin
+

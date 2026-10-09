@@ -1,0 +1,39 @@
+place  sign  Q1               Q2               Q3               Q4              
+1      o      (v)             k                s                otodal          
+2      l     l                ·                ·                otodal          
+3      d     ·                x                d                ·               
+4      r     r                l                 (y)             sheky           
+5      v     m                ·                 (y)             sheky           
+6      x     ·                r                ·                sheky           
+7      k     aiin             171              dar              ·               
+8      m     aiin             171              dar              ·               
+9      f     ·                171              teodar           oteeody         
+10     169   d                ar               teodar           oteeody         
+11     t     170              ·                teodar           oteeody         
+12     r     c                o                teodar           x               
+13     170   f                r                teodar           ·               
+14     171   s                y                ·                l (s)           
+15     y      (y)             t                otodal           ·               
+16     c     l                 (l)             otodal           ·               
+17     172   ·                 (l)             otodal            (o)            
+
+under the numbered signs, strictly: 169: d (Q1), ar (Q2), teodar (Q3), oteeody (Q4); 170: f (Q1), r (Q2), teodar (Q3); 171: s (Q1), y (Q2), l (Q4); 172: otodal (Q3)
+under the numbered signs, loosely: 169: d (Q1), ar (Q2), teodar (Q3), oteeody (Q4); 170: f (Q1), r (Q2), teodar (Q3); 171: s (Q1), y (Q2), l (Q4), s (Q4); 172: l (Q2), otodal (Q3), o (Q4)
+single signs and ar under the numbered signs, strictly: ar d f l r s y
+
+words of the column of f66r: first glyph (q passed over), last glyph, and whether they are among those
+  rary    first r   yes  last y   yes
+  sals    first s   yes  last s   yes
+  qor     first o   no   last r   yes
+  dary    first d   yes  last y   yes
+  ykeol   first y   yes  last l   yes
+  saly    first s   yes  last y   yes
+  salf    first s   yes  last f   yes
+  fary    first f   yes  last y   yes
+  qotesy  first o   no   last y   yes
+  ykaly   first y   yes  last y   yes
+  doly    first d   yes  last y   yes
+  saiin   first s   yes  last n   no
+  qokal   first o   no   last l   yes
+  qolsa   first o   no   last a   no
+  raral   first r   yes  last l   yes

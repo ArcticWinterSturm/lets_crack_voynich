@@ -4451,3 +4451,17 @@ RemoteFox chtěl přijít na to, jak se kolo f57v používá k šifrování, bez
 - pracovní hypotéza (stroj o dvou vrstvách): čtvrt otočky písmena nemění, čtvrtina vybírá pravidlo; páry značek jsou nastavení (znak čtvrtého prstence, znak řady nad ním); nápisy středu jsou sešité ze sousedních slov (`otardaly` z `otal` `daro` s prohozeným `l` a `r`); čtvrtý prstenec je napůl abeceda, napůl ukázka balení (`teodar` a `oteeody` pod `t`)
 - skripty pokusů jsou pracovní, mimo repozitář; na pozadí běží workflow pěti směrů s oponenty (značka čtvrtiny, rám a výplň, šev z kotouče, list jako ukázka, skutečná slova dovnitř), který do repozitáře nezapisuje
 - → postup, který by vracel čitelný text, není; je pracovní hypotéza a jedna poloha kotouče (čtyři místa), na které se sejde víc věcí naráz, zatím jen viděná okem
+
+### Albertiho šifra podle jeho spisu, písmena pod čísly na kole a archiv pracovních skriptů, noc na 9. 10. 2026 (pracovní stránka `remotefox_analyza_spojeni_dokumentu.md`; relace voynich-f0)
+
+RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho může být relevantní, a nahoře axiom stránky („je to šifrovací stroj“). Zdroje: latinský text *De componendis cifris* (kapitoly II, III a IX až XIX), anglické a italské heslo Wikipedie, Kahn 1980 (Isis 71).
+
+- kotouč: pevný s dvaceti velkými písmeny a čísly 1 až 4, pohyblivý s 24 malými písmeny rozházenými; index malý (kap. XIV: velké písmeno v textu říká nastavení, mění se po třech čtyřech slovech) nebo velký (kap. XV: nastavení mění písmeno stojící pod číslem)
+- písmena pod čísly: sama nic neznamenají, ve skupinách po dvou až čtyřech jsou čísly 336 řádků tabulky vět; tabulka má číslo na začátku řádku, druhá je řazená podle titulů (číslo na konci)
+- jiné způsoby, které Alberti jmenuje: víc znaků pro časté písmeno, nezdvojovat, prázdná slova nejvíc na začátcích, víc znaků za jedno písmeno, znak za dvojici, přeházení s řádkem jako jednotkou (i celých slov), pády místo časů, značka na okraji řádku
+- starší kola: Llull 1289 (tři kotouče, trojice písmen), *Trivia senatoria* (tři kotouče po šesti slovech), Fontana kolem 1430 (slovo složené na společném paprsku)
+- na kole, jak je nakreslené (`f57v_virtual_wheel.py`, krok `ray`): pod číslovanými znaky řady stojí ve čtvrtém prstenci v první čtvrtině `d` (169), `f` (170), `s` (171), ve druhé `ar`, `r?`, `y`, `l`, ve třetí slova `teodar` a `otodal` a ve třetím prstenci `sh` (171), ve čtvrté `oteeody`, `s`, `l`, `o`
+- na listu f66r jsou z nich znaky před řádky čtyř slov sloupce: `qotesy` (`d` `s` `f`), `sals` (`s` `sh`, obě pod 171, první a třetí čtvrtina; pozorování RemoteFox: čára od `s` přes střed končí na `sh`), `saly` (`sh` `y`), `saiin` (`o` 195 `l`); proti náhodě nezkoušeno
+- obrázek kotouče: `scripts/alberti_formula_figure.py`, `data/alberti_formula_figure_run.txt`, `images/teorie/alberti_formula.png`
+- pracovní skripty a výpisy pokusů 1 až 6 a složky obou workflow jsou zkopírované do `data/kolo_pomucka_2026-10-09/` (snímek, agenti ještě píšou; 154 souborů, 30 MB); stažené texty (Kahn, kritické vydání spisu) v něm nejsou
+- → popis je na stránce; postup, který by vracel čitelný text, dál není

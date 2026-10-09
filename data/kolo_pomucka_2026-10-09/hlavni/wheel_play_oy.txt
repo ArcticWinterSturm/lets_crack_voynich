@@ -1,0 +1,119 @@
+setting: 4:o#2 onto 2:y#2, ring 4 turned by +21.6 degrees; the lock is at 121 degrees
+
+the row and what stands under each sign (ring 4 as turned; rings 1 and 3 as drawn)
+  1.1    309  o     | l        | daiin     | v
+  1.2    314  l     | .        | daiin     | saly
+  1.3    319  d     | o        | otey      | saly
+  1.4    325  r     | o        | otey      | soeos
+  1.5    330  v     | v        | ofchey    | soeos
+  1.6    336  x     | l        | ofchey    | vs
+  1.7    341  k     | .        | ofchey    | ar
+  1.8    345  m     | r        | shes      | okees
+  1.9    350  f     | m        | shes      | okees
+  1.10   357  169v  | .        | o         | d
+  1.11     4  t     | aiin     | d         | soefchees
+  1.12    10  r?    | .        | okeeod    | l
+  1.13    17  170   | d        | okeeod    | sos
+  1.14    24  171   | 170      | l         | okey
+  1.15    30  y     | c        | o         | defo
+  1.16    35  c     | f        | lkeeol    | defo
+  1.17    42  172   | f        | lkeeol    | o
+  2.1     47  o     | s        | .         | rkedam
+  2.2     52  l     | y        | dkedar    | rkedam
+  2.3     57  d     | l        | dkedar    | sh
+  2.4     61  r     | l        | dkedar    | .
+  2.5     65  v     | k        | .         | ofol
+  2.6     71  x     | k        | yf        | sar
+  2.7     76  k     | x        | .         | .
+  2.8     79  m     | x        | aros      | ddal
+  2.9     85  f     | l        | aros      | ddal
+  2.10    90  169v  | r        | s         | yty
+  2.11    95  t     | .        | y         | s
+  2.12   100  r?    | 171      | y         | y
+  2.13   106  170   | 171      | chedaiin  | daiir
+  2.14   114  171   | ar       | chedaiin  | otey
+  2.15   121  y     | o        | .         | .
+  2.16   126  c     | r?       | k         | dshdy
+  2.17   131  172   | y        | eeety     | .
+  3.1    136  o     | y        | eeety     | dkals
+  3.2    141  l     | t        | eeety     | dkals
+  3.3    146  d     | t        | x         | oty
+  3.4    151  r     | l        | x         | pchchy
+  3.5    155  v     | .        | deeodal   | pchchy
+  3.6    160  x     | s        | deeodal   | a
+  3.7    166  k     | d        | deeodal   | r
+  3.8    170  m     | d        | .         | opaiin
+  3.9    175  p     | y        | vo        | .
+  3.10   181  169v  | .        | .         | dal
+  3.11   186  t     | dar      | tchor     | karody
+  3.12   191  r?    | dar      | tchor     | karody
+  3.13   195  170   | .        | tchor     | v
+  3.14   201  171   | teodar   | sh        | r
+  3.15   207  y     | teodar   | .         | okeey
+  3.16   211  c     | teodar   | kedar     | .
+  3.17   217  172   | teodar   | kedar     | daram
+  4.1    221  o     | .        | .         | .
+  4.2    223  l     | .        | .         | qokar
+  4.3    227  d     | otodal   | dal       | qokar
+  4.4    231  r     | otodal   | .         | qokar
+  4.5    236  v     | otodal   | 172       | okal
+  4.6    239  x     | otodal   | .         | okal
+  4.7    244  k     | otodal   | daiin     | okal
+  4.8    248  m     | .        | daiin     | d
+  4.9    255  p     | sheky    | .         | l
+  4.10   261  169v  | sheky    | aiin      | shkeal
+  4.11   267  t     | .        | .         | shkeal
+  4.12   273  r?    | oteeody  | otal      | dydas
+  4.13   279  170   | oteeody  | .         | dydas
+  4.14   285  171   | oteeody  | daro      | k
+  4.15   291  y     | .        | v         | sher
+  4.16   294  c     | x        | v         | sher
+  4.17   299  172   | x        | .         | saiin
+
+line 1: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  pdaiin     p |d  |-        |aiin   in: (a)(ii)(n)                   out: (a)(ii)(n)                         | from the lock each word  in: (a)(ii)(n)                   out: (a)(ii)(n)
+  oteedy     - |o  |t        |eedy   in: [l](e)(e)[k][p]              out: [dar](e)(e)[otodal][_]             | from the lock each word  in: [l](e)(e)[k][p]              out: [dar](e)(e)[otodal][_]
+  opchedy    - |o  |pch      |edy    in: (p)(ch)(e)[170][l]           out: [y](ch)(e)[otodal][_]              | from the lock each word  in: (p)(ch)(e)[k][p]             out: [y](ch)(e)[otodal][_]
+  chap       - |-  |chap     |-      in: (ch)(a)(p)                   out: (ch)(a)[y]                         | from the lock each word  in: (ch)(a)(p)                   out: (ch)(a)[y]
+  chefchy    - |-  |chefch   |y      in: (ch)(e)[172](ch)[l]          out: (ch)(e)[m](ch)[c]                  | from the lock each word  in: (ch)(e)[172](ch)[l]          out: (ch)(e)[m](ch)[c]
+  shddy      - |-  |shd      |dy     in: (sh)[k][170][l]              out: (sh)[l][t][teodar]                 | from the lock each word  in: (sh)[k][170][l]              out: (sh)[t][otodal][_]
+  ypches     - |y  |pches    |-      in: (p)(ch)(e)[x]                out: [sheky](ch)(e)(s)                  | from the lock each word  in: (p)(ch)(e)[x]                out: [y](ch)(e)(s)
+  cholpchd   - |-  |cholpchd |-      in: (ch)[r][x](p)(ch)[170]       out: (ch)[l][_][y](ch)[otodal]          | from the lock each word  in: (ch)[y][r](p)(ch)[k]         out: (ch)[y][t][y](ch)[otodal]
+  okedals    - |o  |kedals   |-      in: [x](e)[k](a)[o][o]           out: [otodal](e)[o](a)[y](s)            | from the lock each word  in: [x](e)[k](a)[o][o]           out: [d](e)[otodal](a)[_](s)
+
+line 2: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  sair       - |s  |ai       |r      in: (a)(i)[c]                    out: (a)(i)[l]                          | from the lock each word  in: (a)(i)[c]                    out: (a)(i)[l]
+  shekey     - |-  |shek     |ey     in: (sh)(e)[x](e)[o]             out: (sh)(e)[d](e)[teodar]              | from the lock each word  in: (sh)(e)[x](e)[o]             out: (sh)(e)[d](e)[teodar]
+  qokeedar   - |qo |keed     |ar     in: [x](e)(e)[k](a)[m]           out: [otodal](e)(e)[o](a)[o]            | from the lock each word  in: [x](e)(e)[k](a)[m]           out: [d](e)(e)[otodal](a)[otodal]
+  okal       - |o  |k        |al     in: [x](a)[f]                    out: [_](a)[y]                          | from the lock each word  in: [x](a)[f]                    out: [d](a)[_]
+  okedy      - |o  |k        |edy    in: [x](e)[k][p]                 out: [x](e)[t][teodar]                  | from the lock each word  in: [x](e)[k][p]                 out: [d](e)[otodal][_]
+  qokeedy    - |qo |k        |eedy   in: [x](e)(e)[k][p]              out: [otodal](e)(e)[o][c]               | from the lock each word  in: [x](e)(e)[k][p]              out: [d](e)(e)[otodal][_]
+  qokal      - |qo |k        |al     in: [x](a)[f]                    out: [x](a)[t]                          | from the lock each word  in: [x](a)[f]                    out: [d](a)[_]
+  okedy      - |o  |k        |edy    in: [x](e)[k][p]                 out: [d](e)[otodal][_]                  | from the lock each word  in: [x](e)[k][p]                 out: [d](e)[otodal][_]
+  qokshd     - |qo |kshd     |-      in: [x](sh)[k]                   out: [_](sh)[l]                         | from the lock each word  in: [x](sh)[k]                   out: [d](sh)[otodal]
+
+line 3: ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+  ykshedy    - |y  |ksh      |edy    in: [x](sh)(e)[k][p]             out: [d](sh)(e)[otodal][_]              | from the lock each word  in: [x](sh)(e)[k][p]             out: [d](sh)(e)[otodal][_]
+  chady      - |-  |cha      |dy     in: (ch)(a)[170][l]              out: (ch)(a)[o][c]                      | from the lock each word  in: (ch)(a)[k][p]                out: (ch)(a)[t][teodar]
+  cthdy      - |-  |cth      |dy     in: (cth)[k][p]                  out: (cth)[l][o]                        | from the lock each word  in: (cth)[k][p]                  out: (cth)[t][teodar]
+  qokees     - |qo |kees     |-      in: [x](e)(e)[x]                 out: [d](e)(e)(s)                       | from the lock each word  in: [x](e)(e)[x]                 out: [d](e)(e)(s)
+  cheeo      - |-  |cheeo    |-      in: (ch)(e)(e)[r]                out: (ch)(e)(e)[_]                      | from the lock each word  in: (ch)(e)(e)[y]                out: (ch)(e)(e)[y]
+  okcho      - |o  |kcho     |-      in: [x](ch)[y]                   out: [otodal](ch)[l]                    | from the lock each word  in: [x](ch)[y]                   out: [d](ch)[_]
+  dy         - |d  |-        |y      in: [o]                          out: [c]                                | from the lock each word  in: [o]                          out: [teodar]
+  chekeey    - |-  |chek     |eey    in: (ch)(e)[x](e)(e)[o]          out: (ch)(e)[x](e)(e)[o]                | from the lock each word  in: (ch)(e)[x](e)(e)[o]          out: (ch)(e)[d](e)(e)[teodar]
+  chedy      - |-  |ch       |edy    in: (ch)(e)[k][p]                out: (ch)(e)[t][teodar]                 | from the lock each word  in: (ch)(e)[k][p]                out: (ch)(e)[t][teodar]
+  chckhy     - |-  |chckh    |y      in: (ch)(ckh)[l]                 out: (ch)(ckh)[_]                       | from the lock each word  in: (ch)(ckh)[o]                 out: (ch)(ckh)[teodar]
+
+line 4: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+  shdy       - |-  |sh       |dy     in: (sh)[k][p]                   out: (sh)[t][teodar]                    | from the lock each word  in: (sh)[k][p]                   out: (sh)[t][teodar]
+  qotedy     - |qo |t        |edy    in: [l](e)[k][p]                 out: [_](e)[o][c]                       | from the lock each word  in: [l](e)[k][p]                 out: [dar](e)[otodal][_]
+  chdy       - |-  |ch       |dy     in: (ch)[170][l]                 out: (ch)[l][o]                         | from the lock each word  in: (ch)[k][p]                   out: (ch)[t][teodar]
+  chedy      - |-  |ch       |edy    in: (ch)(e)[k][p]                out: (ch)(e)[t][teodar]                 | from the lock each word  in: (ch)(e)[k][p]                out: (ch)(e)[t][teodar]
+  qotedal    - |qo |ted      |al     in: [l](e)[k](a)[o]              out: [_](e)[o](a)[y]                    | from the lock each word  in: [l](e)[k](a)[o]              out: [dar](e)[otodal](a)[_]
+  chcpheor   - |-  |chcphe   |or     in: (ch)(cph)(e)[r][m]           out: (ch)(cph)(e)[y][l]                 | from the lock each word  in: (ch)(cph)(e)[y][c]           out: (ch)(cph)(e)[y][l]
+  ykady      - |y  |ka       |dy     in: [x](a)[k][p]                 out: [d](a)[otodal][_]                  | from the lock each word  in: [x](a)[k][p]                 out: [d](a)[otodal][_]
+  dar        - |d  |-        |ar     in: (a)[m]                       out: (a)[o]                             | from the lock each word  in: (a)[c]                       out: (a)[l]
+  qotey      - |qo |t        |ey     in: [l](e)[p]                    out: [aiin](e)[c]                       | from the lock each word  in: [l](e)[p]                    out: [dar](e)[teodar]
+  kol        - |-  |k        |ol     in: [x][y][r]                    out: [x][y][t]                          | from the lock each word  in: [x][y][r]                    out: [d][_][_]
+  ar         - |-  |-        |ar     in: (a)[m]                       out: (a)[l]                             | from the lock each word  in: (a)[c]                       out: (a)[l]
+

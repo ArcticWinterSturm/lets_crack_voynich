@@ -1,0 +1,146 @@
+  1 L   rary
+  2 L   rals
+  3 L   qor
+  4 L   dary
+  5 L   ykeol
+  6 L   saly
+  7 L   salf
+  8 L   fary
+  9 L   qotesy
+ 10 L   ykaly
+ 11 L   doly
+ 12 L   saiin
+ 13 L   qokal
+ 14 L   qolsa
+ 15 L   raral
+ 16 L   y
+ 17 L   o
+ 18 L   s
+ 19 L   sh
+ 20 L   y
+ 21 L   d
+ 22 L   o
+ 23 L   f
+ 24 L   ?
+ 25 L   x
+ 26 L   air
+ 27 L   d
+ 28 L   sh
+ 29 L   y
+ 30 L   f
+ 31 L   f
+ 32 L   y
+ 33 L   o
+ 34 L   d
+ 35 L   s
+ 36 L   f
+ 37 L   c
+ 38 L   ?
+ 39 L   x
+ 40 L   t
+ 41 L   o
+ 42 L   ?
+ 43 L   l
+ 44 L   r
+ 45 L   t
+ 46 L   o
+ 47 L   x
+ 48 L   p
+ 49 L   d
+ 50 P   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+        -·pd·aiin  o·t·eedy  o·pch·edy  -·chap·-  -·chefch·y  -·shd·dy  y·pches·-  -·cholpchd·-  o·kedals·-
+        joints: n|o y|o y|ch p|ch y|sh y|y s|ch d|o
+ 51 P   sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+        s·ai·r  -·shek·ey  qo·keed·ar  o·k·al  o·k·edy  qo·k·eedy  qo·k·al  o·k·edy  qo·kshd·-
+        joints: r|sh y|q r|o l|o y|q y|q l|o y|q
+ 52 P   ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+        y·ksh·edy  -·cha·dy  -·cth·dy  qo·kees·-  -·cheeo·-  o·kcho·-  d·-·y  -·chek·eey  -·ch·edy  -·chckh·y
+        joints: y|ch y|cth y|q s|ch o|o o|d y|ch y|ch y|ch
+ 53 P   shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+        -·sh·dy  qo·t·edy  -·ch·dy  -·ch·edy  qo·ted·al  -·chcphe·or  y·ka·dy  d·-·ar  qo·t·ey  -·k·ol  -·-·ar
+        joints: y|q y|ch y|ch y|q l|ch r|y y|d r|q y|k l|a
+ 54 P   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+        qo·keeo·dy  qo·keo·dy  qo·keo·dy  qo·k·ar  -·shek·y  qo·keeo·dy  o·k·edy  -·kodar·y
+        joints: y|q y|q y|q r|sh y|q y|o y|k
+ 55 P   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+        y·keeo·dy  -·choek·eey  o·keo·dy  -·chekeo·dy  qo·k·eey  d·yk·y  -·chctho·-  -·rot·aiin
+        joints: y|ch y|o y|ch y|q y|d y|ch o|r
+ 56 P   dsheol okaiin sheodaiin
+        d·she·ol  o·k·aiin  -·sheod·aiin
+        joints: l|o n|sh
+ 57 P   tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+        -·tocph·eey  d·-·ol  -·kcho·dy  qo·keo·dy  qo·ksh·y  qo·p·aiin  d·airykodas·-  o·kyd·-
+        joints: y|d l|k y|q y|q y|q n|d s|o
+ 58 P   dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+        d·sholdaii·r  d·alk·y  -·shk·y  qo·k·y  -·shekai·r  -·chot·y  d·-·ar  o·k·eey  -·sh·dy  y·k·ol
+        joints: r|d y|sh y|q y|sh r|ch y|d r|o y|sh y|y
+ 59 P   qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+        q·o·-  -·chek·y  -·shcth·y  d·alalsh·edy  -·cheta·-  -·-·r  -·sheod·-  -·shokaii·r  -·chckhh·y  d·ard·-
+        joints: o|ch y|sh y|d y|ch a|r r|sh d|sh r|ch y|d
+ 60 P   shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+        -·sh·or  -·sheod·al  -·shol·dy  qo·kch·edy  qo·pch·y  qo·t·y  -·chedaii·r  -·chees·-  -·kar·dy
+        joints: r|sh l|sh y|q y|q y|q y|ch r|ch s|k
+ 61 P   qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+        qo·kch·ey  qo·kaii·r  -·chek·y  d·al·y  d·-·aiin  d·-·al  -·sh·edy  -·ch·edy  -·lk·ar  o·-·l  o·k·edy
+        joints: y|q r|ch y|d y|d n|d l|sh y|ch y|l r|o l|o
+ 62 P   ol cheeky daiir chky axor akar ih y daiin
+        o·-·l  -·cheek·y  d·aii·r  -·chk·y  -·ax·or  -·ak·ar  -·ih·-  -·-·y  d·-·aiin
+        joints: l|ch y|d r|ch y|a r|a r|i h|y y|d
+ 63 P   pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+        -·pchof·-  -·sholford·aiin  qo·t·ar  o·tal·or  -·fchedy·r  -·ch·edy  d·-·ar  o·dai·r  o·far·am
+        joints: f|sh n|q r|o r|f r|ch y|d r|o r|o
+ 64 P   dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+        d·alcheeek·y  -·she·ol  d·airo·dy  -·chekch·y  -·shed·-  y·kesho·-  -·-·l  -·l·or  -·she·or  -·che·al
+        joints: y|sh l|d y|ch y|sh d|y o|l l|l r|sh r|ch
+ 65 P   dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+        d·-·or  -·sh·edy  o·k·ar  -·sh·edy  -·kcheo·dy  -·chx·ar  d·al·y  -·fchd·ar  -·che·or  -·al·y  -·r·y
+        joints: r|sh y|o r|sh y|k y|ch r|d y|f r|ch r|a y|r
+ 66 P   shor shckheody dal shedy qokor al shes
+        -·sh·or  -·shckheo·dy  d·-·al  -·sh·edy  qo·k·or  -·-·al  -·shes·-
+        joints: r|sh y|d l|sh y|q r|a l|sh
+ 67 P   psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+        -·psheo·dy  -·cfh·ol  -·shof·ol  o·keo·dy  qo·kal·dy  y·taro·dy  -·sh·edy  -·sh·edy  d·ai·r
+        joints: y|cfh l|sh l|o y|q y|y y|sh y|sh y|d
+ 68 P   sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+        s·ai·r  o·-·l  d·-·aiin  d·-·aiin  d·-·al  d·-·ol  -·cheo·dy  d·ai·r  -·al·y  d·air·al  d·olarsh·y  d·-·or
+        joints: r|o l|d n|d n|d l|d l|ch y|d r|a y|d l|d y|d
+ 69 P   tosheo qokaldy oky ol kcheeky qoky dary okees oly
+        -·tosheo·-  qo·kal·dy  o·k·y  o·-·l  -·kcheek·y  qo·k·y  d·ar·y  o·kees·-  o·l·y
+        joints: o|q y|o y|o l|k y|q y|d y|o s|o
+ 70 P   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+        -·tode·eey  -·keo·dy  -·ch·dy  -·keo·dy  -·sh·edy  -·shekeef·y  -·ch·dy  -·she·ol  -·sh·ol  -·k·edy  d·al·y
+        joints: y|k y|ch y|k y|sh y|sh y|ch y|sh l|sh l|k y|d
+ 71 P   saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+        s·aii·r  -·che·ol  -·k·al  -·sheo·dy  -·chcth·edy  d·-·al  -·sh·ol  qo·keo·dy  -·cho·dy  -·kecho·dy
+        joints: r|ch l|k l|sh y|ch y|d l|sh l|q y|ch y|k
+ 72 P   sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+        s·sh·edy  o·t·eedy  y·keeo·dy  -·sheocth·y  o·-·l  -·ld·-  -·lsh·edy  -·chok·eey  -·chek·ey  -·ch·ey
+        joints: y|o y|y y|sh y|o l|l d|l y|ch y|ch y|ch
+ 73 P   ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+        y·sheeod·-  qo·teeod·-  qo·t·ol  qo·k·y  -·chckh·edy  -·sh·ey  d·che·ol  -·chek·y  -·cheo·-  d·-·or
+        joints: d|q d|q l|q y|ch y|sh y|d l|ch y|ch o|d
+ 74 P   ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+        y·d·aiin  -·sh·edy  o·tch·edy  o·teoch·ey  -·tolch·edy  -·lsheo·dy  qo·k·y  d·-·aiin  o·t·am
+        joints: n|sh y|o y|o y|t y|l y|q y|d n|o
+ 75 P   tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+        -·tcheo·-  -·she·or  o·teo·dy  -·lpchees·-  o·-·l  -·-·ar  -·alk·ey  o·t·ey  -·ltshol·y  -·shecth·y  -·-·r  o·-·l
+        joints: o|sh r|o y|l s|o l|a r|a y|o y|l y|sh y|r r|o
+ 76 P   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+        d·-·aiin  -·she·ol  qo·cth·edy  qo·k·edy  -·lch·ey  qo·kal·y  -·shcth·y  qo·t·al  o·tch·dy
+        joints: n|sh l|q y|q y|l y|q y|sh y|q l|o
+ 77 P   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+        qo·k·ey  -·-·ar  o·lke·ol  qo·k·al  -·cheok·y  y·kch·dy  -·cho·dy  -·sheo·dy  qo·k·y  -·l·dy
+        joints: y|a r|o l|q l|ch y|y y|ch y|sh y|q y|l
+ 78 P   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+        d·-·or  -·-·aiin  -·shee·ol  -·lsh·edy  -·lch·edy  -·ch·eedy  -·shek·ol  d·al·ol  -·lod·aiin
+        joints: r|a n|sh l|l y|l y|ch y|sh l|d l|l
+ 79 P   sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+        -·she·ol  o·t·eey  -·ld·aiin  o·kalch·edy  -·pch·edy  -·ko·dy  qo·tch·edy  -·cph·edy
+        joints: l|o y|l n|o y|p y|k y|q y|cph
+ 80 P   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+        d·-·aiin  -·sh·ey  qo·teol·y  -·r·aiin  -·sh·eedy  -·shcth·y  -·lke·ol  qo·k·ol  d·k·ar
+        joints: n|sh y|q y|r n|sh y|sh y|l l|q l|d
+ 81 P   lchey lkeedy chety shekaly shckhar
+        -·lch·ey  -·lk·eedy  -·chet·y  -·shekal·y  -·shckh·ar
+        joints: y|l y|ch y|sh y|sh
+ 82 L   otcheo daiin chty ykees cheg

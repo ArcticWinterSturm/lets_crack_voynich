@@ -1,0 +1,35 @@
+[y: +15] pdaiin|aiin:169v* oteedy|y:169v/m/y* opchedy|y:170/t/o* chap|p:- chefchy|y:170/t/o* shddy|y:170/t/o* ypches|s:r?/y/t cholpchd|d:169v/d* okedals|s:170/c/r?*
+[o: +9] sair|r:v/m/171* shekey|y:r/l/169v* qokeedar|dar:r? okal|l:r?/169v/171/169v/k* okedy|y:170/t/d* qokeedy|y:r?/169v/o* qokal|l:171/170/172/170/169v* okedy|y:170/t/d* qokshd|d:r/172*
+[s: -1] ykshedy|y:y/171/r* chady|y:170/t/o* cthdy|y:170/t/o* qokees|s:r?/y/t cheeo|o:172/r?* okcho|o:o/170* dy|y:172/y/x* chekeey|y:o/c/m chedy|y:o/c/m chckhy|y:o/c/m
+[sh: not on ring 4] shdy|y:y/171/v* qotedy|y:o/c/m chdy|y:o/c/m chedy|y:o/c/m qotedal|l:v/l/k/d/172* chcpheor|r:v/m/171* ykady|y:r/l/169v* dar|dar:r? qotey|y:f/k/y kol|l:171/170/172/170/169v* ar|ar:k
+[y: +15] qokeeody|y:o/c/m qokeody|y:o/c/m qokeody|y:o/c/m qokar|ar:170* sheky|y:m/x/171* qokeeody|y:r?/169v/o* okedy|y:r?/169v/o* kodary|y:r?/169v/o*
+[d: -10] ykeeody|y:171/r?/l* choekeey|y:170/t/o* okeody|y:170/t/o* chekeody|y:170/t/o* qokeey|y:170/t/o* dyky|y:170/t/o* chctho|o:171/f* rotaiin|aiin:f
+[o: +9] dsheol|l:r/o/x/o/c okaiin|aiin:f sheodaiin|aiin:o
+[f: +30] tocpheey|y:r/l/169v* dol|l:k/r/f/r/o kchody|y:d/o/p qokeody|y:d/o/p qokshy|y:d/o/p qopaiin|aiin:t dairykodas|s:169v/171/m* okyd|d:m/r
+[169: not on ring 4] dsholdaiir|r:r/x/170* dalky|y:170/r?/l* shky|y:170/t/o* qoky|y:170/t/o* shekair|r:o/l/169v* choty|y:170/r?/l* dar|dar:r okeey|y:t/f/y shdy|y:170/t/o* ykol|l:172/171/o/171/t*
+[x: -8] qo|o:c/169v* cheky|y:172/y/x* shcthy|y:o/c/m dalalshedy|y:o/c/m cheta|a:- r|r:k/f/y sheod|d:171/p* shokaiir|r:170/y/x* chckhhy|y:r?/169v/o* dard|d:r/172*
+[air: not on ring 4] shor|r:r/x/170* sheodal|l:172/171/o/171/r?* sholdy|y:170/r?/o* qokchedy|y:170/t/o* qopchy|y:170/t/o* qoty|y:170/t/o* chedaiir|r:o/l/169v* chees|s:r?/y/t kardy|y:y/171/r*
+[d: -10] qokchey|y:171/r?/l* qokaiir|r:o/l/169v* cheky|y:170/r?/l* daly|y:170/t/o* daiin|aiin:r dal|l:171/t/y/t/p* shedy|y:170/r?/o* chedy|y:170/t/o* lkar|ar:x ol|l:r?/169v/170/f/k* okedy|y:r/o/169v*
+[sh: not on ring 4] ol|l:l/c/r/c/171* cheeky|y:171/170/d* daiir|r:o/l/169v* chky|y:170/r?/l* axor|r:o/l/169v* akar|ar:k ih|h:- y|y:f/x/_ daiin|aiin:170*
+[y: +15] pchof|f:y sholfordaiin|aiin:r? qotar|ar:v otalor|r:r?/171/r* fchedyr|r:_/r?/o chedy|y:r/l/169v* dar|dar:r? odair|r:170/c/x* ofaram|m:c
+[f: +30] dalcheeeky|y:r/l/169v* sheol|l:k/r/f/r/o dairody|y:d/o/p chekchy|y:d/o/p shed|d:170/m* ykesho|o:f/r l|l:f/k/r?/k/r lor|r:m/169v/172* sheor|r:_/r?/o cheal|l:m/x/169v/x/l*
+[f: +30] dor|r:_/r?/o shedy|y:r/l/169v* okar|ar:171* shedy|y:m/x/171* kcheody|y:r?/169v/o* chxar|ar:v daly|y:m/x/171* fchdar|dar:v cheor|r:170/c/x* aly|y:r?/169v/o* ry|y:r?/169v/o*
+[y: +15] shor|r:k/f/y shckheody|y:r/l/169v* dal|l:k/r/f/r/o shedy|y:d/o/p qokor|r:m/t/172* al|l:m/x/169v/x/l* shes|s:o/x/_
+[d: -10] psheody|y:171/r?/l* cfhol|l:172/171/o/171/t* shofol|l:172/171/o/171/r?* okeody|y:170/r?/o* qokaldy|y:170/t/o* ytarody|y:170/t/o* shedy|y:170/t/o* shedy|y:170/t/o* dair|r:o/l/169v*
+[s: -1] sair|r:r/x/170* ol|l:172/171/o/171/r?* daiin|aiin:v daiin|aiin:o dal|l:171/t/y/t/p* dol|l:172/171/o/171/r?* cheody|y:170/r?/o* dair|r:o/l/169v* aly|y:170/r?/l* dairal|l:172/171/o/171/t* dolarshy|y:170/r?/o* dor|r:o/l/169v*
+[f: +30] tosheo|o:v/172* qokaldy|y:x/r/r? oky|y:d/o/p ol|l:k/r/f/r/o kcheeky|y:d/o/p qoky|y:d/o/p dary|y:d/o/p okees|s:o/x/_ oly|y:d/o/p
+[c: +37] todeeey|y:x/r/r? keody|y:d/o/p chdy|y:d/o/p keody|y:d/o/p shedy|y:d/o/p shekeefy|y:d/o/p chdy|y:d/o/p sheol|l:k/r/f/r/o shol|l:k/r/f/r/o kedy|y:d/o/p daly|y:d/o/p
+[172: not on ring 4] saiir|r:r/x/170* cheol|l:172/171/o/171/r?* kal|l:172/171/o/171/r?* sheody|y:170/r?/o* chcthedy|y:170/t/o* dal|l:172/171/o/171/t* shol|l:172/171/o/171/r?* qokeody|y:170/r?/o* chody|y:170/t/o* kechody|y:170/t/o*
+[x: -8] sshedy|y:171/170/d* oteedy|y:170/t/o* ykeeody|y:170/t/o* sheocthy|y:170/t/o* ol|l:172/171/o/171/t* ld|d:k/172* lshedy|y:171/r?/l* chokeey|y:170/t/o* chekey|y:170/t/o* chey|y:170/t/o*
+[o: +9] ysheeod|d:t/v qoteeod|d:m/o qotol|l:_/y/l/y/170* qoky|y:171/170/d* chckhedy|y:170/t/o* shey|y:170/t/o* dcheol|l:172/171/o/171/t* cheky|y:170/r?/o* cheo|o:171/f* dor|r:v/m/171*
+[172: not on ring 4] ydaiin|aiin:k shedy|y:169v/m/y* otchedy|y:170/t/o* oteochey|y:170/t/o* tolchedy|y:170/t/o* lsheody|y:170/t/o* qoky|y:170/t/o* daiin|aiin:r otam|m:172*
+[l: -6] tcheo|o:c/t sheor|r:v/m/171* oteody|y:r/l/169v* lpchees|s:o/x/_ ol|l:k/r/f/r/o ar|ar:171* alkey|y:m/x/171* otey|y:r?/169v/o* ltsholy|y:r?/169v/o* shecthy|y:r?/169v/o* r|r:y/o/p ol|l:171/170/c/170/f*
+[r: -14] daiin|aiin:v sheol|l:171/t/y/t/p* qocthedy|y:170/r?/o* qokedy|y:170/t/o* lchey|y:170/t/o* qokaly|y:170/t/o* shcthy|y:170/t/o* qotal|l:172/171/o/171/t* otchdy|y:170/r?/o*
+[t: +15] qokey|y:o/c/k ar|ar:170* olkeol|l:t/f/170/p/x* qokal|l:k/r/f/r/o cheoky|y:d/o/p ykchdy|y:d/o/p chody|y:d/o/p sheody|y:d/o/p qoky|y:d/o/p ldy|y:d/o/p
+[o: +9] dor|r:v/m/171* aiin|aiin:r? sheeol|l:170/r?/c/r?/f* lshedy|y:170/t/d* lchedy|y:r?/169v/o* cheedy|y:r?/169v/o* shekol|l:171/170/172/170/169v* dalol|l:y/171/o/171/_* lodaiin|aiin:d
+[x: -8] sheol|l:o/y/d/y/170* oteey|y:171/170/d* ldaiin|aiin:r okalchedy|y:169v/m/y* pchedy|y:170/t/o* kody|y:170/t/o* qotchedy|y:170/t/o* cphedy|y:170/t/o*
+[p: not on ring 4] daiin|aiin:k shey|y:169v/m/y* qoteoly|y:170/t/o* raiin|aiin:r sheedy|y:169v/m/y* shcthy|y:170/t/o* lkeol|l:172/171/o/171/t* qokol|l:172/171/o/171/r?* dkar|ar:k
+[d: -10] lchey|y:171/r?/l* lkeedy|y:170/t/o* chety|y:170/t/o* shekaly|y:170/t/o* shckhar|ar:x
+
+words whose last piece stands on ring 4: 291; of them with a place under a numbered sign: 192
+as drawn, under the numbered signs: {'169v': ['d', 'ar', 'teodar', 'oteeody'], '170': ['f', 'r?', 'teodar', '-'], '171': ['s', 'y', '-', 's+l'], '172': ['-', 'l', 'otodal', 'o']}
