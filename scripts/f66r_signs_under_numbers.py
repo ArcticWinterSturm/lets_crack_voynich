@@ -15,6 +15,9 @@ Quarter   Every word of the column of the leaf with the signs before its lines, 
           ring 4 alone, and with rings 1, 3 and 4.
 Across    The observation itself: the words of which two different signs stand under the same numbered sign
           in different quarters, and those where the two quarters lie opposite each other (rings 1, 3 and 4).
+Places    The same count for every sign of the row taken by itself, numbered or not: whether 171 is the only
+          place of the row that does this (the two r of the row, the fourth and the doubted twelfth sign,
+          count as one; f and p of the ninth place apart).
 Turned    The counts with ring 4 turned to each of the other PLACES - 1 places of the row. If the wheel is
           meant as drawn, the drawn place should give more than the others.
 Dealt     The counts with the signs of the leaf dealt again among its lines, DEALS times (seed SEED).
@@ -80,6 +83,12 @@ def main() -> None:
         print(f"  {word:<8} {' '.join(signs):<12} {'opposite' if across(signs, cells, OPPOSITE) else 'other quarter' if across(signs, cells, None) else '-'}")
     print(f"  words: {count_across(blocks, cells, None)} of {len(blocks)}, of them with the quarters opposite: {count_across(blocks, cells, OPPOSITE)}\n")
 
+    print("== the same for every sign of the row by itself: is 171 the only such place? ==")
+    for sign in row_signs(wheel):
+        alone = cells_of(wheel, ALL_RINGS, (sign,))
+        print(f"  {sign:<5} words {count_across(blocks, alone, None)}, opposite {count_across(blocks, alone, OPPOSITE)}   under it: {' '.join(sorted(alone)) or '-'}")
+    print()
+
     measures = (
         ("all signs under the numbers of one quarter, ring 4", one_quarter),
         ("two signs under the same number in different quarters", another_quarter),
@@ -116,16 +125,21 @@ def opposite_quarter(blocks: Blocks, inner: Cells, every: Cells) -> int:
     return count_across(blocks, every, OPPOSITE)
 
 
-def cells_of(wheel: virtual.Wheel, rings: tuple[str, ...]) -> Cells:
+def row_signs(wheel: virtual.Wheel) -> list[str]:
+    row = sorted(wheel.standing(ROW), key=lambda item: (item.middle - along.DRAWN_START) % 360)
+    return list(dict.fromkeys(item.text for item in row))
+
+
+def cells_of(wheel: virtual.Wheel, rings: tuple[str, ...], over: tuple[str, ...] = NUMBERED) -> Cells:
     """
-    For every single sign of the given rings the numbered signs of the row it stands under, each with the
-    quarter of the row.
+    For every single sign of the given rings the signs of the row it stands under (the numbered ones unless
+    told otherwise), each with the quarter of the row.
     """
     cells: Cells = {}
     row = sorted(wheel.standing(ROW), key=lambda item: (item.middle - along.DRAWN_START) % 360)
     singles = [item for name in rings for item in wheel.standing(name) if is_single(item.text)]
     for at, sign in enumerate(row):
-        if sign.text not in NUMBERED:
+        if sign.text not in over:
             continue
 
         for item in singles:

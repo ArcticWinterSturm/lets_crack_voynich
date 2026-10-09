@@ -57,6 +57,25 @@
   raral    d            -
   words: 6 of 15, of them with the quarters opposite: 4
 
+== the same for every sign of the row by itself: is 171 the only such place? ==
+  o     words 0, opposite 0   under it: k s v
+  l     words 0, opposite 0   under it: l
+  d     words 1, opposite 0   under it: d sh x
+  r     words 2, opposite 1   under it: c l o r x y
+  v     words 0, opposite 0   under it: m
+  x     words 0, opposite 0   under it: a r
+  k     words 0, opposite 0   under it: -
+  m     words 0, opposite 0   under it: d
+  f     words 0, opposite 0   under it: o
+  169v  words 0, opposite 0   under it: d o
+  t     words 0, opposite 0   under it: d
+  170   words 0, opposite 0   under it: f r v
+  171   words 6, opposite 4   under it: k l o r s sh y
+  y     words 0, opposite 0   under it: t
+  c     words 0, opposite 0   under it: k l v
+  172   words 0, opposite 0   under it: o
+  p     words 0, opposite 0   under it: l o
+
 == the counts with ring 4 turned by so many places of the row (0 is the wheel as drawn) ==
   all signs under the numbers of one quarter, ring 4: 4 3 1 1 3 3 1 0 0 1 1 0 0 1 3 1 0 2 5 2 1 3 4 2 0 1 1 0 0 2 1 3 1 1 3 6 2 0 3 2 1 0 1 0 0 1 2 1 2 2 3 3 2 2 0 1 0 0 0 0 1 0 1 0 2 4 0 0
     as drawn 4; of the other 67 places 4 give as many or more

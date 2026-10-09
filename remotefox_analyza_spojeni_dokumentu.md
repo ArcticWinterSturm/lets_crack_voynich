@@ -192,6 +192,12 @@ Kontrola. Nejdřív jsem změřila jinou věc, než pozorování říká: slova 
 
 Pozorování říká tohle: dva různé znaky slova stojí pod stejným číslem řady v různých čtvrtinách. Takových slov je šest z patnácti (`rary`, `sals`, `qor`, `saly`, `fary`, `saiin`) a u všech šesti je to číslo `171`. Když znaky listu rozdám mezi řádky znovu, vyjde šest a víc 28krát z 2000. U čtyř z nich (`rary`, `sals`, `qor`, `fary`) leží ty dvě čtvrtiny naproti sobě; rozdané znaky dají čtyři a víc 64krát z 2000. Se čtvrtým prstencem pootočeným do ostatních 67 poloh vyjde šest a víc osmkrát a čtyři „naproti“ třikrát. Výhrady: míru jsem volila až po pohledu na list, a tři ze čtyř slov „naproti“ stojí na téže dvojici `y` a `o`.
 
+Je `171` jediné takové místo řady? Je. Totéž spočítané pro každý znak řady zvlášť dá u `171` šest slov, u `r` (které v řadě stojí dvakrát) dvě, u `d` jedno a u všech ostatních žádné. Pod `171` stojí ve čtyřech čtvrtinách sedm různých znaků (`s`, `l`, `y`, `sh`, `r`, `o`, `k`).
+
+> ?? **Hypotéza z pokusu 7 (9. 10. 2026): `171` je index a znak před řádkem říká čtvrtinu.** V Albertiho druhém způsobu je index políčko pevného kotouče a pisatel napíše to písmeno, které pod ním právě stojí. Na kole, které se netočí, stojí pod `171` v každé čtvrtině jiný znak: `s` v první, `y` ve druhé, `sh` ve třetí, `l` nebo `o` ve čtvrté. Znak před řádkem by tak říkal, ze které čtvrtiny se řádek čte, a to je přesně to, co znak řady říct neumí, protože řada se opakuje. Slovo sloupce se dvěma takovými znaky spojuje dvě čtvrtiny: `rary` a `fary` druhou se čtvrtou, `sals` první se třetí, `saly` třetí s druhou.
+>
+> Co se s řádkem v jeho čtvrtině dělá, z toho neplyne. Dvě zkoušky v tom směru zatím nevyšly: znak jako místo, od kterého se z prstenců čte dál (pokus 10), a řádky se stejným znakem si nejsou podobnější než jiné ([teorie 1](#teorie-1-co-znak-dela-s-radky)).
+
 Druhá čára z téhož pozorování (`sh` prvního prstence a druhé `s` čtvrtého) pravý úhel nesvírá, vychází 80°. Obě ale leží na paprscích, které střed kreslí nápisem: `aralarar` míří na `sh`, `okeely` na `s`.
 
 **Soubory:** `scripts/f66r_signs_under_numbers.py`, `data/f66r_signs_under_numbers_run.txt`, `scripts/f57v_under_171_figure.py`, `data/f57v_under_171_figure_run.txt`
