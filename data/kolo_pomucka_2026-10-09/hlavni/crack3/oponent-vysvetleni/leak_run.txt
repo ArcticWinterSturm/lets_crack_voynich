@@ -1,0 +1,40 @@
+== the signs that are glyphs of their word ==
+  rary    y o        strictly: y      as the page: y
+  sals    s sh       strictly: s      as the page: s sh
+  qor     y d o      strictly: o      as the page: o
+  dary    f 169      strictly: -      as the page: -
+  ykeol   x air d    strictly: -      as the page: -
+  saly    sh y       strictly: y      as the page: sh y
+  salf    f f        strictly: f f    as the page: f f
+  fary    y o        strictly: y      as the page: y
+  qotesy  d s f      strictly: s      as the page: s
+  ykaly   c 172      strictly: -      as the page: -
+  doly    x t        strictly: -      as the page: -
+  saiin   o 195 l    strictly: -      as the page: -
+  qokal   r t        strictly: -      as the page: t
+  qolsa   o x p      strictly: o      as the page: o
+  raral   d          strictly: -      as the page: -
+  signs leaked strictly 9 of 34, as the page 12
+
+== the leaked signs kept, the others dealt among the other spots, 4000 times ==
+  every sign dealt (the page): under 171 usually 3, 6 or more in 38 of 4000; at some place 6 or more in 38
+      under 171: 0: 21  1: 237  2: 904  3: 1454  4: 1056  5: 290  6: 36  7: 2
+  leaked strictly kept: under 171 usually 3, 6 or more in 23 of 4000; at some place 6 or more in 23
+      under 171: 0: 10  1: 183  2: 922  3: 1488  4: 1059  5: 315  6: 23
+  leaked as the page kept: under 171 usually 4, 6 or more in 105 of 4000; at some place 6 or more in 105
+      under 171: 2: 181  3: 1117  4: 1733  5: 864  6: 102  7: 3
+
+== every sign replaced by a glyph of its own word, 4000 times ==
+  glyphs of the word only: under 171 usually 6, 6 or more in 2488 of 4000; at some place 6 or more in 2488
+      under 171: 2: 23  3: 148  4: 448  5: 893  6: 1044  7: 834  8: 411  9: 142  10: 48  11: 9
+
+== the column of signs as a walk along ring 4 ==
+  walks (52): under 171 usually 8, 6 or more in 51 of 52; at some place 6 or more in 51
+      under 171: 5: 1  6: 3  7: 17  8: 16  9: 12  10: 3
+
+== the leaf by itself: the pair of signs that stands at most words ==
+  as written: o and y at 3 words
+  dealt, the whole leaf: some pair at 3 or more words in 339 of 4000   (1: 704  2: 2957  3: 333  4: 6)
+      deals with 6 or more words under 171: 38, of them with a pair at 3 or more words: 5
+  dealt, inside paragraphs: some pair at 3 or more words in 248 of 4000   (1: 558  2: 3194  3: 248)
+      deals with 6 or more words under 171: 29, of them with a pair at 3 or more words: 0

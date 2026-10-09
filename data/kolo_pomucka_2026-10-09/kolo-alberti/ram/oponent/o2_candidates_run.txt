@@ -1,0 +1,94 @@
+== K1: the first mark in front, at the end o + the other mark ==
+T2: 2 of 20: okeeod lkeeol
+    groups of two marks with o (6): (o d) okeeod; (l o) lkeeol; (v o) tchor; (o d) soefchees; (f o) rkedam; (o k) sher
+T1: 0 of 15: -
+T1, first sign in front and last sign at the end, glyph for glyph: 0 of 15: -
+T1, first sign in front and last sign at the end, sh taken as s: 2 of 15: sals saly
+control, the 20 words dealt anew among the 20 groups (400 deals): fits -> deals {0: 340, 1: 58, 2: 2}
+
+== K2: the letters of ring 4 under the numbered signs of the row and the column of f66r ==
+as the searcher reads              under 169 {a d r} | 170 {f r} | 171 {l s y} | 172 {}
+                                   first glyph among them: 11 of 11; missing: -
+                                   whole word from one number, a, o and a final y free: 5 of 15: rary (169); rary (170); sals (171); dary (169); saly (171); fary (170)
+                                   whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
+without the doubted r under 170    under 169 {a d r} | 170 {f} | 171 {l s y} | 172 {}
+                                   first glyph among them: 11 of 11; missing: -
+                                   whole word from one number, a, o and a final y free: 4 of 15: rary (169); sals (171); dary (169); saly (171)
+                                   whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
+the five hooks all s               under 169 {a d r} | 170 {f r} | 171 {l s y} | 172 {}
+                                   first glyph among them: 11 of 11; missing: -
+                                   whole word from one number, a, o and a final y free: 5 of 15: rary (169); rary (170); sals (171); dary (169); saly (171); fary (170)
+                                   whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
+the five hooks all r               under 169 {a d r} | 170 {f r} | 171 {l r y} | 172 {}
+                                   first glyph among them: 7 of 11; missing: sals saly salf saiin
+                                   whole word from one number, a, o and a final y free: 4 of 15: rary (169); rary (170); rary (171); dary (169); fary (170); raral (171)
+                                   whole word from one number, only a and o free: 2 of 15: rary (171); raral (171)
+hooks all s, doubted r out         under 169 {a d r} | 170 {f} | 171 {l s y} | 172 {}
+                                   first glyph among them: 11 of 11; missing: -
+                                   whole word from one number, a, o and a final y free: 4 of 15: rary (169); sals (171); dary (169); saly (171)
+                                   whole word from one number, only a and o free: 2 of 15: sals (171); saly (171)
+hooks all r, doubted r out         under 169 {a d r} | 170 {f} | 171 {l r y} | 172 {}
+                                   first glyph among them: 7 of 11; missing: sals saly salf saiin
+                                   whole word from one number, a, o and a final y free: 3 of 15: rary (169); rary (171); dary (169); raral (171)
+                                   whole word from one number, only a and o free: 2 of 15: rary (171); raral (171)
+
+single signs and ar anywhere in ring 4: {170 171 a c d f k l m o r s t v x y}: first glyph among them 11 of 11
+under the thirteen signs of the row that are not numbered: {170 171 c d k l m o r s t x}: first glyph among them 8 of 11; missing: ykeol fary ykaly
+
+control, the 35 items of ring 4 dealt anew among their places (400 deals), count -> deals:
+  first         {2: 13, 3: 7, 4: 51, 5: 24, 6: 76, 7: 20, 8: 112, 9: 38, 10: 42, 11: 17}
+  whole loose   {0: 9, 1: 107, 2: 140, 3: 60, 4: 63, 5: 16, 6: 4, 7: 1}
+  whole strict  {0: 138, 1: 150, 2: 87, 3: 19, 4: 6}
+  y d s         {0: 18, 1: 123, 2: 196, 3: 63}
+
+the middle with the sign (known as P2 and P6, nothing of the wheel in it):
+  sign x   with ol: 3 of 3 (ykeol doly qolsa); ol in the column: ykeol doly qolsa
+  sign sh  with al: 2 of 2 (sals saly); al in the column: sals saly salf ykaly qokal raral
+  sign f   with al: 1 of 3 (dary salf qotesy); al in the column: sals saly salf ykaly qokal raral
+  sign f   with ar: 1 of 3 (dary salf qotesy); ar in the column: rary dary fary raral
+  sign y   with ar: 2 of 4 (rary qor saly fary); ar in the column: rary dary fary raral
+  sign o   with ar: 2 of 5 (rary qor fary saiin qolsa); ar in the column: rary dary fary raral
+  sign d   with ar: 1 of 4 (qor ykeol qotesy raral); ar in the column: rary dary fary raral
+  sign t   with al: 1 of 2 (doly qokal); al in the column: sals saly salf ykaly qokal raral
+  real column: a sign of three or more words whose words all share a pair of glyphs no other word has: yes
+  control, the groups of signs dealt anew among the words (400 deals): {'no': 396, 'yes': 4}
+
+== K3: a mark taken as a sign of the row gives the first written sign of ring 4 under it, clockwise from the start ==
+what each sign of the row gives: o->k (Q2)  l->l (Q1)  d->d (Q3)  r->o (Q2)  v->m (Q1)  x->r (Q2)  k->aiin (Q1)  m->aiin (Q1)  169->d (Q1)  170->f (Q1)  171->s (Q1)  y->y (Q1)  c->l (Q1)  172->l (Q2)
+  ring 3 Q1 (o d    ) okeeod     gives k d          in the word: k d
+  ring 3 Q1 (l o    ) lkeeol     gives l k          in the word: l k
+  ring 3 Q2 (y f    ) aros       gives y            in the word: -
+  ring 3 Q2 (s y    ) chedaiin   gives y            in the word: -
+  ring 3 Q3 (k      ) eeety      gives aiin         in the word: -
+  ring 3 Q3 (x      ) deeodal    gives r            in the word: -
+  ring 3 Q3 (v o    ) tchor      gives m k          in the word: -
+  ring 3 Q3 (sh     ) kedar      gives -            in the word: -
+  ring 3 Q4 (172    ) daiin      gives l            in the word: -
+  ring 1 Q1 (v      ) saly       gives m            in the word: -
+  ring 1 Q1 (v s a r) okees      gives m o          in the word: o
+  ring 1 Q1 (o d    ) soefchees  gives k d          in the word: -
+  ring 1 Q1 (l g    ) sos        gives l            in the word: -
+  ring 1 Q2 (f o    ) rkedam     gives k            in the word: k
+  ring 1 Q2 (sh     ) ofol       gives -            in the word: -
+  ring 1 Q2 (s y    ) daiir      gives y            in the word: -
+  ring 1 Q3 (a r    ) opaiin     gives o            in the word: o
+  ring 1 Q3 (v r    ) okeey      gives m o          in the word: o
+  ring 1 Q4 (d o l  ) shkeal     gives d k l        in the word: k l
+  ring 1 Q4 (o k    ) sher       gives k aiin       in the word: -
+T2, every mark is in the row and everything it gives is in the word: 2 of 20: okeeod lkeeol
+T2 with the mark o: k in 4 of 7, any gallows in 6 of 7
+T2 without it: k in 3 of 13, any gallows in 6 of 13
+T1 with the sign o: k in 0 of 5, any gallows in 1 of 5 (rary qor fary saiin qolsa)
+control, the 20 words dealt anew among the groups (400 deals): words with k after a group with o -> deals {0: 11, 1: 64, 2: 136, 3: 137, 4: 44, 5: 7, 6: 1}
+
+== K4: f in the first and second quarter, p in the third and fourth ==
+  prstenec2: f [f] Q1 350°  f [f] Q2 85°  p [p] Q3 175°  p [p] Q4 255°
+  prstenec1: soefchees [f] Q1 3°  defo [f] Q1 33°  f [f] Q1 39°  ofol [f] Q2 64°  pchchy [p] Q3 152°  opaiin [p] Q3 170°
+  prstenec3: ofchey [f] Q1 336°  yf [f] Q2 71°
+  prstenec4: f [f] Q1 17°
+  centre: oparairdly [p] at 128.0°, Q2 (the angle of the gallows itself, read off the cut of the scan)
+  centre: ocfhor okear [cfh] at 225.5°, Q4 (the angle of the gallows itself, read off the cut of the scan)
+rings 1, 3 and 4 by the transliteration: 9 of 9; the centre: 0 of 2
+control, the items of rings 1, 3 and 4 dealt anew among the places of their ring (400 deals): fits -> deals {2: 21, 3: 53, 4: 105, 5: 91, 6: 80, 7: 38, 8: 10, 9: 2}
+the order round ring 1 from its start: f f f f p p
+

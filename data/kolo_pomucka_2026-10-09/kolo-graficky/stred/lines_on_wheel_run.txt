@@ -1,0 +1,96 @@
+
+== rary  [y o]
+   50: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+        on the wheel: -
+   51: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+        on the wheel: okal (1:236°Q4 1:244°Q4);  qokal~okal (1:236°Q4 1:244°Q4)
+
+== sals  [s sh]
+   52: ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+        on the wheel: qokees~okees (1:347°Q1)
+   53: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+        on the wheel: dar (4:166°Q3);  qotey~otey (1:117°Q2 3:321°Q1);  ar (1:340°Q1 4:90°Q2)
+
+== qor  [y d o]
+   54: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+        on the wheel: qokar (1:227°Q4);  sheky (4:236°Q4)
+   55: ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+        on the wheel: qokeey~okeey (1:206°Q3)
+   56: dsheol okaiin sheodaiin
+        on the wheel: -
+
+== dary  [f 169]
+   57: tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+        on the wheel: qopaiin~opaiin (1:170°Q3)
+   58: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+        on the wheel: dar (4:166°Q3);  okeey (1:206°Q3)
+
+== ykeol  [x air d]
+   59: qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+        on the wheel: -
+   60: shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+        on the wheel: qoty~oty (1:146°Q3)
+   61: qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+        on the wheel: daiin (3:310°Q1 3:248°Q4);  dal (1:179°Q3 3:227°Q4)
+
+== saly  [sh]
+   62: ol cheeky daiir chky axor akar ih y daiin
+        on the wheel: daiir (1:108°Q2);  daiin (3:310°Q1 3:248°Q4)
+
+== -  [y]
+   63: pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+        on the wheel: dar (4:166°Q3)
+
+== salf  [f f]
+   64: dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+        on the wheel: -
+   65: dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+        on the wheel: -
+
+== fary  [y]
+   66: shor shckheody dal shedy qokor al shes
+        on the wheel: dal (1:179°Q3 3:227°Q4);  shes (3:349°Q1)
+
+== qotesy  [d s f]
+   67: psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+        on the wheel: -
+   68: sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+        on the wheel: daiin (3:310°Q1 3:248°Q4);  daiin (3:310°Q1 3:248°Q4);  dal (1:179°Q3 3:227°Q4);  dairal (s:317°Q1)
+   69: tosheo qokaldy oky ol kcheeky qoky dary okees oly
+        on the wheel: okees (1:347°Q1)
+
+== ykaly  [c 172]
+   70: todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+        on the wheel: -
+   71: saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+        on the wheel: dal (1:179°Q3 3:227°Q4)
+
+== doly  [x]
+   72: sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+        on the wheel: -
+
+== saiin  [o 195 l]
+   73: ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+        on the wheel: -
+   74: ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+        on the wheel: daiin (3:310°Q1 3:248°Q4)
+   75: tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+        on the wheel: ar (1:340°Q1 4:90°Q2);  otey (1:117°Q2 3:321°Q1)
+
+== qokal  [r t]
+   76: daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+        on the wheel: daiin (3:310°Q1 3:248°Q4);  qotal~otal (3:273°Q4)
+   77: qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+        on the wheel: qokey~okey (1:24°Q1);  ar (1:340°Q1 4:90°Q2);  qokal~okal (1:236°Q4 1:244°Q4)
+
+== qolsa  [o x p]
+   78: dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+        on the wheel: aiin (3:260°Q4 4:343°Q1)
+   79: sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+        on the wheel: -
+   80: daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+        on the wheel: daiin (3:310°Q1 3:248°Q4)
+
+== raral  [d]
+   81: lchey lkeedy chety shekaly shckhar
+        on the wheel: -

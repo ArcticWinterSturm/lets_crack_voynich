@@ -1,0 +1,193 @@
+== the row across the centre: sign -> what the row has on the same diameter
+  Q1  1 o      309.3 ->  129.3: gap            shift +16
+  Q1  2 l      313.8 ->  133.8: gap            shift +15
+  Q1  3 d      319.2 ->  139.2: l              shift -1
+  Q1  4 r      324.8 ->  144.8: d              shift -1
+  Q1  5 v      329.8 ->  149.8: r              shift -1
+  Q1  6 x      335.5 ->  155.5: v              shift -1
+  Q1  7 k      340.6 ->  160.6: x              shift -1
+  Q1  8 m      345.0 ->  165.0: k              shift -1
+  Q1  9 f      350.1 ->  170.1: m              shift -1
+  Q1 10 169v   356.7 ->  176.7: p              shift -1
+  Q1 11 t        3.7 ->  183.7: 169v, t        shift +0
+  Q1 12 r       10.2 ->  190.2: r?             shift +0
+  Q1 13 170     16.8 ->  196.8: 170            shift +0
+  Q1 14 171     23.6 ->  203.7: 171            shift +0
+  Q1 15 y       29.6 ->  209.6: c              shift +1
+  Q1 16 c       35.4 ->  215.4: 172            shift +1
+  Q1 17 172     41.7 ->  221.7: o, l           shift -16
+  Q2  1 o       47.2 ->  227.2: d              shift +2
+  Q2  2 l       51.5 ->  231.5: r              shift +2
+  Q2  3 d       56.8 ->  236.8: v              shift +2
+  Q2  4 r       61.1 ->  241.1: x              shift +2
+  Q2  5 v       65.2 ->  245.2: k              shift +2
+  Q2  6 x       71.0 ->  251.0: gap            shift +2
+  Q2  7 k       76.1 ->  256.1: p              shift +2
+  Q2  8 m       79.5 ->  259.5: 169v           shift +2
+  Q2  9 f       85.0 ->  264.9: t              shift +2
+  Q2 10 169v    90.3 ->  270.3: gap            shift +2
+  Q2 11 t       95.3 ->  275.3: r?             shift +1
+  Q2 12 r      100.1 ->  280.1: 170            shift +1
+  Q2 13 170    106.2 ->  286.2: 171            shift +1
+  Q2 14 171    114.2 ->  294.2: y, c           shift +2
+  Q2 15 y      121.0 ->  300.9: gap            shift +2
+  Q2 16 c      126.4 ->  306.4: gap            shift -15
+  Q2 17 172    131.4 ->  311.4: gap            shift -16
+  Q3  1 o      136.3 ->  316.3: gap            shift +1
+  Q3  2 l      140.6 ->  320.6: d              shift +1
+  Q3  3 d      146.2 ->  326.2: r              shift +1
+  Q3  4 r      150.8 ->  330.8: v              shift +1
+  Q3  5 v      155.0 ->  335.0: x              shift +1
+  Q3  6 x      160.3 ->  340.3: k              shift +1
+  Q3  7 k      165.9 ->  345.9: m              shift +1
+  Q3  8 m      169.7 ->  349.7: f              shift +1
+  Q3  9 p      175.2 ->  355.2: 169v           shift +1
+  Q3 10 169v   180.7 ->    0.7: t              shift +1
+  Q3 11 t      186.3 ->    6.4: t              shift +0
+  Q3 12 r      190.7 ->   10.7: r?             shift +0
+  Q3 13 170    195.4 ->   15.4: 170            shift +0
+  Q3 14 171    200.9 ->   20.9: 171            shift +0
+  Q3 15 y      207.1 ->   27.1: gap            shift +0
+  Q3 16 c      211.0 ->   31.0: y              shift -1
+  Q3 17 172    216.8 ->   36.8: c              shift -1
+  Q4  1 o      220.8 ->   40.8: 172            shift +16
+  Q4  2 l      223.2 ->   43.2: 172            shift +15
+  Q4  3 d      226.7 ->   46.6: o              shift -2
+  Q4  4 r      231.2 ->   51.2: l              shift -2
+  Q4  5 v      235.5 ->   55.5: d              shift -2
+  Q4  6 x      239.4 ->   59.4: r              shift -2
+  Q4  7 k      244.3 ->   64.4: v              shift -2
+  Q4  8 m      248.4 ->   68.4: gap            shift -2
+  Q4  9 p      254.9 ->   74.9: k              shift -2
+  Q4 10 169v   260.6 ->   80.6: m              shift -2
+  Q4 11 t      266.8 ->   86.8: f              shift -2
+  Q4 12 r      273.4 ->   93.4: t              shift -1
+  Q4 13 170    278.6 ->   98.6: r?             shift -1
+  Q4 14 171    284.6 ->  104.6: 170            shift -1
+  Q4 15 y      290.9 ->  110.9: 171            shift -1
+  Q4 16 c      294.5 ->  114.5: 171            shift -2
+  Q4 17 172    298.6 ->  118.6: gap            shift -2
+
+== ring 1: item -> across the centre
+  v           308.2- 310.1  ->  1: dshdy  |  R: ·  |  3: ·  |  4: l
+  saly        311.6- 321.0  ->  1: dkals  |  R: 172 o l  |  3: eeety  |  4: s
+  soeos       323.5- 330.8  ->  1: oty pchchy  |  R: d r  |  3: x  |  4: d
+  vs          332.4- 336.4  ->  1: pchchy  |  R: v  |  3: deeodal  |  4: y
+  ar          338.0- 341.1  ->  1: a  |  R: x  |  3: deeodal  |  4: ·
+  okees       343.6- 350.1  ->  1: r opaiin  |  R: k m  |  3: deeodal  |  4: dar
+  o           351.2- 352.5  ->  1: opaiin  |  R: m  |  3: ·  |  4: dar
+  d           353.9- 355.4  ->  1: opaiin  |  R: p  |  3: vo  |  4: ·
+  soefchees   357.8-   8.4  ->  1: dal karody  |  R: 169v t  |  3: tchor  |  4: teodar
+  l             9.4-  11.1  ->  1: karody  |  R: r?  |  3: tchor  |  4: teodar
+  g            11.6-  13.9  ->  1: ·  |  R: ·  |  3: tchor  |  4: teodar
+  sos          16.1-  20.5  ->  1: v r  |  R: 171  |  3: sh  |  4: teodar
+  okey         21.8-  26.9  ->  1: okeey  |  R: 171 y  |  3: sh  |  4: otodal
+  defo         30.2-  35.1  ->  1: daram  |  R: c  |  3: kedar  |  4: otodal
+  f            37.0-  40.1  ->  1: daram  |  R: 172  |  3: kedar  |  4: otodal
+  o            40.4-  41.8  ->  1: ·  |  R: o  |  3: ·  |  4: otodal
+  rkedam       43.8-  52.5  ->  1: qokar  |  R: d r  |  3: dal  |  4: sheky
+  sh           55.4-  58.5  ->  1: okal  |  R: v  |  3: 172  |  4: sheky
+  ofol         61.8-  67.2  ->  1: okal  |  R: k  |  3: daiin  |  4: sheky
+  sar          69.5-  74.7  ->  1: o  |  R: p  |  3: daiin  |  4: oteeody
+  ddal         78.2-  85.1  ->  1: shkeal  |  R: 169v  |  3: aiin  |  4: oteeody
+  yty          89.5-  94.3  ->  1: dydas  |  R: r?  |  3: otal  |  4: x
+  s            96.2-  98.8  ->  1: dydas  |  R: 170  |  3: otal  |  4: x
+  y           100.2- 101.9  ->  1: ·  |  R: 171  |  3: daro  |  4: s
+  daiir       104.5- 111.6  ->  1: k sher  |  R: 171 y  |  3: daro  |  4: l
+  otey        114.1- 119.9  ->  1: sher saiin  |  R: c 172  |  3: v  |  4: ·
+  dshdy       123.0- 130.3  ->  1: v saiin  |  R: o  |  3: daiin  |  4: v
+  dkals       133.3- 141.9  ->  1: saly  |  R: l d  |  3: otey  |  4: l
+  oty         143.8- 147.7  ->  1: soeos  |  R: r  |  3: otey  |  4: r m
+  pchchy      148.3- 156.2  ->  1: soeos vs  |  R: v x  |  3: ofchey  |  4: m
+  a           158.6- 160.3  ->  1: ar  |  R: k  |  3: ofchey  |  4: aiin
+  r           162.7- 164.2  ->  1: okees  |  R: m  |  3: ·  |  4: aiin
+  opaiin      166.1- 174.7  ->  1: okees o d  |  R: f  |  3: shes  |  4: d
+  dal         176.6- 180.7  ->  1: soefchees  |  R: 169v  |  3: o  |  4: ·
+  karody      182.7- 192.2  ->  1: soefchees l  |  R: t r?  |  3: d okeeod  |  4: 170 c
+  v           195.5- 197.2  ->  1: sos  |  R: 170  |  3: okeeod  |  4: f
+  r           198.4- 200.2  ->  1: sos  |  R: ·  |  3: okeeod  |  4: f
+  okeey       202.3- 209.3  ->  1: okey  |  R: 171 y  |  3: l o  |  4: s
+  daram       211.6- 220.1  ->  1: defo f  |  R: c  |  3: lkeeol  |  4: y l
+  qokar       222.3- 231.4  ->  1: rkedam  |  R: o l  |  3: lkeeol  |  4: k
+  okal        233.3- 239.1  ->  1: sh  |  R: d  |  3: dkedar  |  4: x
+  okal        240.4- 247.1  ->  1: ofol  |  R: r v  |  3: dkedar  |  4: l
+  d           248.2- 249.9  ->  1: ·  |  R: ·  |  3: yf  |  4: r
+  o           251.3- 253.2  ->  1: sar  |  R: x  |  3: yf  |  4: ·
+  l           254.6- 256.4  ->  1: ·  |  R: k  |  3: ·  |  4: 171
+  shkeal      258.7- 268.1  ->  1: ddal  |  R: m f  |  3: aros  |  4: 171
+  dydas       269.9- 279.4  ->  1: yty s  |  R: 169v t  |  3: s y  |  4: ar o
+  o           281.6- 283.1  ->  1: ·  |  R: ·  |  3: chedaiin  |  4: ·
+  k           284.6- 287.4  ->  1: daiir  |  R: 170  |  3: chedaiin  |  4: r?
+  sher        289.0- 295.9  ->  1: daiir otey  |  R: 171  |  3: chedaiin  |  4: y
+  saiin       297.6- 306.1  ->  1: otey dshdy  |  R: y c  |  3: k  |  4: t
+
+== ring 3: item -> across the centre
+  daiin       305.6- 314.8  ->  1: dshdy  |  R: c 172  |  3: k eeety  |  4: l
+  otey        316.6- 325.9  ->  1: dkals oty  |  R: o l d  |  3: eeety  |  4: s d
+  ofchey      329.3- 341.9  ->  1: pchchy a  |  R: r v x  |  3: x deeodal  |  4: y
+  shes        344.1- 353.1  ->  1: opaiin  |  R: k m  |  3: deeodal  |  4: dar
+  o           355.6- 358.1  ->  1: dal  |  R: p  |  3: vo  |  4: teodar
+  d             1.4-   4.0  ->  1: karody  |  R: 169v  |  3: tchor  |  4: teodar
+  okeeod        8.1-  20.1  ->  1: karody v r  |  R: r? 170 171  |  3: tchor  |  4: teodar
+  l            21.7-  25.3  ->  1: okeey  |  R: 171  |  3: sh  |  4: otodal
+  o            26.4-  28.9  ->  1: okeey  |  R: y  |  3: kedar  |  4: otodal
+  lkeeol       32.1-  45.9  ->  1: daram qokar  |  R: 172 o l  |  3: kedar dal  |  4: otodal
+  dkedar       49.0-  63.8  ->  1: okal okal  |  R: r v x k  |  3: 172  |  4: sheky
+  yf           66.7-  75.0  ->  1: d o  |  R: m p  |  3: daiin  |  4: oteeody
+  aros         77.5-  88.0  ->  1: shkeal  |  R: 169v t  |  3: aiin  |  4: oteeody
+  s            90.8-  94.1  ->  1: dydas  |  R: r?  |  3: otal  |  4: x
+  y            96.3-  99.0  ->  1: dydas  |  R: 170  |  3: otal  |  4: x
+  chedaiin    102.4- 120.0  ->  1: o k sher  |  R: 171 y c 172  |  3: daro v  |  4: o s l
+  k           124.2- 128.4  ->  1: saiin  |  R: ·  |  3: daiin  |  4: v
+  eeety       130.9- 141.6  ->  1: saly  |  R: l d  |  3: daiin otey  |  4: l
+  x           146.8- 150.5  ->  1: soeos  |  R: v  |  3: ofchey  |  4: m
+  deeodal     154.3- 169.1  ->  1: vs ar okees  |  R: x k m  |  3: ofchey shes  |  4: aiin
+  vo          173.2- 179.4  ->  1: d  |  R: 169v  |  3: o  |  4: d
+  tchor       181.9- 196.2  ->  1: soefchees l g  |  R: t r?  |  3: d okeeod  |  4: 170 c f
+  sh          198.9- 203.4  ->  1: sos okey  |  R: 171  |  3: l  |  4: f
+  kedar       207.2- 220.3  ->  1: defo f  |  R: y c  |  3: o lkeeol  |  4: y l
+  dal         223.3- 230.8  ->  1: rkedam  |  R: o  |  3: lkeeol  |  4: k
+  172         233.2- 237.1  ->  1: sh  |  R: d  |  3: dkedar  |  4: x
+  daiin       242.2- 253.3  ->  1: ofol sar  |  R: v x  |  3: yf  |  4: l r
+  aiin        256.1- 264.7  ->  1: ddal  |  R: k m f  |  3: aros  |  4: 171
+  otal        267.7- 278.0  ->  1: yty s  |  R: 169v t  |  3: s y  |  4: ar
+  daro        280.2- 289.1  ->  1: y daiir  |  R: r? 170  |  3: chedaiin  |  4: r?
+  v           292.4- 295.6  ->  1: otey  |  R: 171  |  3: chedaiin  |  4: y
+
+== ring 4: item -> across the centre
+  o           298.9- 302.4  ->  1: otey  |  R: y  |  3: chedaiin  |  4: t
+  v           305.2- 309.1  ->  1: dshdy  |  R: c  |  3: k  |  4: l
+  l           313.8- 316.6  ->  1: dkals  |  R: o  |  3: eeety  |  4: s
+  r           321.1- 325.3  ->  1: oty  |  R: ·  |  3: ·  |  4: ·
+  m           326.0- 334.6  ->  1: oty pchchy  |  R: d r v  |  3: x  |  4: d y
+  aiin        337.1- 348.4  ->  1: a r  |  R: x k  |  3: deeodal  |  4: dar
+  d           352.9- 356.8  ->  1: opaiin  |  R: p  |  3: vo  |  4: teodar
+  170         359.6-   4.4  ->  1: karody  |  R: 169v  |  3: tchor  |  4: teodar
+  c             7.7-  12.3  ->  1: karody  |  R: r?  |  3: tchor  |  4: teodar
+  f            13.5-  20.5  ->  1: v r  |  R: 170 171  |  3: tchor sh  |  4: teodar
+  s            22.4-  26.0  ->  1: okeey  |  R: 171  |  3: ·  |  4: otodal
+  y            30.2-  33.3  ->  1: daram  |  R: c  |  3: kedar  |  4: otodal
+  l            35.2-  41.1  ->  1: daram  |  R: 172 o  |  3: kedar  |  4: otodal
+  k            44.0-  49.2  ->  1: qokar  |  R: d  |  3: dal  |  4: ·
+  x            52.4-  57.4  ->  1: okal  |  R: v  |  3: 172  |  4: sheky
+  l            60.4-  63.8  ->  1: okal  |  R: k  |  3: daiin  |  4: sheky
+  r            67.3-  71.8  ->  1: d  |  R: m  |  3: daiin  |  4: oteeody
+  171          74.3-  85.0  ->  1: l shkeal  |  R: p 169v  |  3: aiin  |  4: oteeody
+  ar           85.9-  93.3  ->  1: dydas  |  R: t r?  |  3: otal  |  4: oteeody
+  o            97.6- 101.2  ->  1: dydas  |  R: 170  |  3: ·  |  4: s
+  r?          104.0- 108.5  ->  1: k  |  R: 171  |  3: daro  |  4: l
+  y           111.4- 114.5  ->  1: sher  |  R: c  |  3: v  |  4: ·
+  t           117.7- 125.7  ->  1: saiin  |  R: 172  |  3: ·  |  4: o
+  l           127.0- 129.9  ->  1: v  |  R: o  |  3: daiin  |  4: v
+  s           135.3- 139.4  ->  1: saly  |  R: d  |  3: otey  |  4: l
+  d           144.2- 148.2  ->  1: soeos  |  R: r  |  3: otey  |  4: m
+  y           151.9- 154.2  ->  1: vs  |  R: ·  |  3: ofchey  |  4: m
+  dar         160.6- 172.4  ->  1: okees o  |  R: k m f  |  3: shes  |  4: aiin
+  teodar      175.2- 197.8  ->  1: soefchees l g sos  |  R: 169v t r? 170  |  3: o d okeeod  |  4: d 170 c f
+  otodal      202.7- 224.1  ->  1: okey defo f o  |  R: 171 y c 172  |  3: l o lkeeol  |  4: s y l
+  sheky       228.8- 243.8  ->  1: rkedam sh ofol  |  R: l d r  |  3: dkedar  |  4: x l
+  oteeody     248.8- 269.0  ->  1: sar ddal  |  R: x k m f  |  3: yf aros  |  4: r 171 ar
+  x           272.1- 277.8  ->  1: yty s  |  R: t  |  3: s y  |  4: ·
+  s           280.1- 283.9  ->  1: y  |  R: r?  |  3: chedaiin  |  4: o
+  l           283.9- 288.4  ->  1: daiir  |  R: 170  |  3: chedaiin  |  4: r?
+

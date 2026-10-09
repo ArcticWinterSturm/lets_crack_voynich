@@ -1,0 +1,94 @@
+== the words of the wheel by quarter ==
+  quarter 1: saly soeos okees soefchees sos okey defo daiin otey ofchey shes okeeod lkeeol aiin
+  quarter 2: rkedam ofol sar ddal yty daiir otey dshdy dkedar aros chedaiin
+  quarter 3: dkals oty pchchy opaiin dal karody okeey daram eeety deeodal tchor kedar dar teodar otodal
+  quarter 4: qokar okal okal shkeal dydas sher saiin dal daiin aiin otal daro sheky oteeody
+
+== lines whose sign names one quarter: words of the line like a word of each quarter (likeness 0.6) ==
+  f66r.50  sign y   names quarter 2   like quarter 1: 4  2: 3  3: 4  4: 3   another quarter gives more
+  f66r.51  sign o   names quarter 4   like quarter 1: 4  2: 6  3: 6  4: 9   own quarter gives most
+  f66r.53  sign sh  names quarter 3   like quarter 1: 2  2: 5  3: 3  4: 4   another quarter gives more
+  f66r.54  sign y   names quarter 2   like quarter 1: 5  2: 1  3: 3  4: 8   another quarter gives more
+  f66r.56  sign o   names quarter 4   like quarter 1: 2  2: 1  3: 1  4: 1   another quarter gives more
+  f66r.62  sign sh  names quarter 3   like quarter 1: 2  2: 3  3: 4  4: 4   own quarter gives most
+  f66r.63  sign y   names quarter 2   like quarter 1: 2  2: 2  3: 4  4: 6   another quarter gives more
+  f66r.66  sign y   names quarter 2   like quarter 1: 0  2: 0  3: 1  4: 2   another quarter gives more
+  f66r.73  sign o   names quarter 4   like quarter 1: 4  2: 0  3: 2  4: 3   another quarter gives more
+  f66r.76  sign r   names quarter 3   like quarter 1: 6  2: 4  3: 4  4: 6   another quarter gives more
+  f66r.78  sign o   names quarter 4   like quarter 1: 6  2: 1  3: 4  4: 6   own quarter gives most
+  the named quarter gives the most at 3 of 11 lines (alone at 1)
+
+== lines whose sign names one quarter: words of the line like a word of each quarter (likeness 0.75) ==
+  f66r.50  sign y   names quarter 2   like quarter 1: 3  2: 2  3: 1  4: 1   another quarter gives more
+  f66r.51  sign o   names quarter 4   like quarter 1: 3  2: 4  3: 3  4: 4   own quarter gives most
+  f66r.53  sign sh  names quarter 3   like quarter 1: 1  2: 4  3: 2  4: 2   another quarter gives more
+  f66r.54  sign y   names quarter 2   like quarter 1: 1  2: 1  3: 2  4: 6   another quarter gives more
+  f66r.56  sign o   names quarter 4   like quarter 1: 0  2: 1  3: 1  4: 0   another quarter gives more
+  f66r.62  sign sh  names quarter 3   like quarter 1: 2  2: 2  3: 2  4: 4   another quarter gives more
+  f66r.63  sign y   names quarter 2   like quarter 1: 0  2: 2  3: 1  4: 3   another quarter gives more
+  f66r.66  sign y   names quarter 2   like quarter 1: 0  2: 0  3: 1  4: 0   another quarter gives more
+  f66r.73  sign o   names quarter 4   like quarter 1: 1  2: 0  3: 1  4: 2   own quarter gives most
+  f66r.76  sign r   names quarter 3   like quarter 1: 2  2: 2  3: 1  4: 2   another quarter gives more
+  f66r.78  sign o   names quarter 4   like quarter 1: 1  2: 0  3: 0  4: 2   own quarter gives most
+  the named quarter gives the most at 3 of 11 lines (alone at 2)
+
+== the quarter a sign names against the f or p round its line ==
+  paragraph 1  f66r.50   sign y   quarter 2 wants f   round it: both   does not fit
+  paragraph 1  f66r.51   sign o   quarter 4 wants p   round it: both p   does not fit
+  paragraph 1  f66r.53   sign sh  quarter 3 wants p   round it: p   fits
+  paragraph 1  f66r.54   sign y   quarter 2 wants f   round it: p   does not fit
+  paragraph 1  f66r.56   sign o   quarter 4 wants p   round it: p   fits
+  paragraph 2  f66r.62   sign sh  quarter 3 wants p   round it: p   fits
+  paragraph 3  f66r.63   sign y   quarter 2 wants f   round it: f   fits
+  paragraph 3  f66r.66   sign y   quarter 2 wants f   round it: f   fits
+  paragraph 3  (no line) sign o   quarter 4 wants p   round it: f   does not fit
+  paragraph 5  f66r.73   sign o   quarter 4 wants p   round it: f p   does not fit
+  paragraph 5  f66r.76   sign r   quarter 3 wants p   round it: p p   fits
+  paragraph 5  f66r.78   sign o   quarter 4 wants p   round it: p p   fits
+  fits at 7 of 12
+
+== lines with the same sign against lines with different signs: pairs that share a word ==
+  same sign: 1 of 29 pairs of lines share a word
+  different signs: 60 of 467 pairs of lines share a word
+    y   lines 50 54 63 66: 0 of 6 pairs share a word (-)
+    o   lines 51 56 73 78: 0 of 6 pairs share a word (-)
+    s   lines 52 68: 0 of 1 pairs share a word (-)
+    sh  lines 53 62: 0 of 1 pairs share a word (-)
+    d   lines 55 61 67 81: 1 of 6 pairs share a word (okeody)
+    f   lines 57 64 65 69: 0 of 6 pairs share a word (-)
+    x   lines 59 72 79: 0 of 3 pairs share a word (-)
+
+== the sign of the column and the first glyph of its line ==
+  f66r.50  sign y    quarter 2    first word pdaiin       first glyph p   
+  f66r.51  sign o    quarter 4    first word sair         first glyph s   one of y d s o, quarter 1,4
+  f66r.52  sign s    quarter 1,4  first word ykshedy      first glyph y   one of y d s o, quarter 2
+  f66r.53  sign sh   quarter 3    first word shdy         first glyph sh  
+  f66r.54  sign y    quarter 2    first word qokeeody     first glyph q   
+  f66r.55  sign d    quarter -    first word ykeeody      first glyph y   one of y d s o, quarter 2
+  f66r.56  sign o    quarter 4    first word dsheol       first glyph d   one of y d s o, quarter -
+  f66r.57  sign f    quarter -    first word tocpheey     first glyph t   
+  f66r.58  sign 169  quarter -    first word dsholdaiir   first glyph d   one of y d s o, quarter -
+  f66r.59  sign x    quarter -    first word qocheky      first glyph q   
+  f66r.60  sign air  quarter -    first word shor         first glyph sh  
+  f66r.61  sign d    quarter -    first word qokchey      first glyph q   
+  f66r.62  sign sh   quarter 3    first word ol           first glyph o   one of y d s o, quarter 4
+  f66r.63  sign y    quarter 2    first word pchof        first glyph p   
+  f66r.64  sign f    quarter -    first word dalcheeeky   first glyph d   one of y d s o, quarter -
+  f66r.65  sign f    quarter -    first word dor          first glyph d   one of y d s o, quarter -
+  f66r.66  sign y    quarter 2    first word shor         first glyph sh  
+  f66r.67  sign d    quarter -    first word psheody      first glyph p   
+  f66r.68  sign s    quarter 1,4  first word sairol       first glyph s   one of y d s o, quarter 1,4
+  f66r.69  sign f    quarter -    first word tosheo       first glyph t   
+  f66r.70  sign c    quarter -    first word todeeey      first glyph t   
+  f66r.71  sign 172  quarter -    first word saiir        first glyph s   one of y d s o, quarter 1,4
+  f66r.72  sign x    quarter -    first word sshedy       first glyph s   one of y d s o, quarter 1,4
+  f66r.73  sign o    quarter 4    first word ysheeod      first glyph y   one of y d s o, quarter 2
+  f66r.74  sign 195  quarter -    first word ydaiin       first glyph y   one of y d s o, quarter 2
+  f66r.75  sign l    quarter 1,4  first word tcheo        first glyph t   
+  f66r.76  sign r    quarter 3    first word daiin        first glyph d   one of y d s o, quarter -
+  f66r.77  sign t    quarter -    first word qokey        first glyph q   
+  f66r.78  sign o    quarter 4    first word dor          first glyph d   one of y d s o, quarter -
+  f66r.79  sign x    quarter -    first word sheol        first glyph sh  
+  f66r.80  sign p    quarter -    first word daiin        first glyph d   one of y d s o, quarter -
+  f66r.81  sign d    quarter -    first word lchey        first glyph l   
+  lines where the sign and a first glyph y, d, s or o both stand under 171: 5; naming a common quarter: 2

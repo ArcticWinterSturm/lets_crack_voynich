@@ -1,0 +1,43 @@
+== the wheel as drawn ==
+   1 o       words of f66r 0   groups of f49v 1 (1 with 192 read r)   y and o in different quarters: no
+   2 l       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   3 d       words of f66r 1   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   4 r       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   5 v       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   6 x       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   7 k       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   8 m       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+   9 f/p     words of f66r 1   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+  10 169v    words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+  11 t       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+  12 r       words of f66r 2   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+  13 170     words of f66r 0   groups of f49v 1 (1 with 192 read r)   y and o in different quarters: no
+  14 171     words of f66r 6   groups of f49v 5 (5 with 192 read r)   y and o in different quarters: yes
+  15 y       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+  16 c       words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+  17 172     words of f66r 0   groups of f49v 0 (0 with 192 read r)   y and o in different quarters: no
+
+== angle, 20000 wheels ==
+  some place with 6 or more words of f66r: 207
+  f49v with 192 a sign of its own: some place with all 5 groups 453; one place with both 16
+  f49v with 192 read r: some place with all 5 groups 753; one place with both 16
+  some place with y and o under it in different quarters: 11791
+
+== places, 20000 wheels ==
+  some place with 6 or more words of f66r: 178
+  f49v with 192 a sign of its own: some place with all 5 groups 337; one place with both 4
+  f49v with 192 read r: some place with all 5 groups 761; one place with both 4
+  some place with y and o under it in different quarters: 12375
+
+== order, 20000 wheels ==
+  some place with 6 or more words of f66r: 266
+  f49v with 192 a sign of its own: some place with all 5 groups 230; one place with both 10
+  f49v with 192 read r: some place with all 5 groups 369; one place with both 10
+  some place with y and o under it in different quarters: 10844
+
+== in ring, 20000 wheels ==
+  some place with 6 or more words of f66r: 2591
+  f49v with 192 a sign of its own: some place with all 5 groups 1326; one place with both 325
+  f49v with 192 read r: some place with all 5 groups 2102; one place with both 330
+  some place with y and o under it in different quarters: 13941
+

@@ -1,0 +1,596 @@
+row places: 1:o 2:l 3:d 4:r 5:v 6:x 7:k 8:m 9:f 10:169v 11:t 12:r? 13:170 14:171 15:y 16:c 17:172
+
+ring 4 under the row as drawn (four quarters):
+   1 o     v          | k          | s          | otodal    
+   2 l     l          | .          | .          | otodal    
+   3 d     .          | x          | d          | .         
+   4 r     r          | l          | y          | sheky     
+   5 v     m          | .          | y          | sheky     
+   6 x     .          | r          | .          | sheky     
+   7 k     aiin       | 171        | dar        | .         
+   8 m     aiin       | 171        | dar        | .         
+   9 f     .          | 171        | teodar     | oteeody   
+  10 169v  d          | ar         | teodar     | oteeody   
+  11 t     170        | .          | teodar     | oteeody   
+  12 r?    c          | o          | teodar     | x         
+  13 170   f          | r?         | teodar     | .         
+  14 171   s          | y          | .          | s+l       
+  15 y     y          | t          | otodal     | .         
+  16 c     l          | l          | otodal     | .         
+  17 172   .          | l          | otodal     | o         
+
+==== FIRST METHOD: index v of ring 4 under the sign of the line ====
+
+line  1  sign y    column rary    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    v under y of Q1: ring 4 turned +82.4
+      o=[./r/x/s] l=[sheky/m/./.] d=[sheky/m/l/d] r=[sheky/aiin/r/d] v=[./aiin/./y] x=[oteeody/./171/.] k=[oteeody/d/171/dar] m=[oteeody/d/ar/dar] f=[oteeody/170/ar/.] 169v=[x/c/o/teodar] t=[s/c/r?/teodar] r?=[l/f/r?/teodar] 170=[./s/y/teodar] 171=[o/y/t/.] y=[v/l/t/otodal] c=[l/k/l/otodal] 172=[./k/s/otodal]
+      first glyph of the line p: under not on ring 4
+      column word rary: r:o/Q2,r/Q3,r?/Q3  a:-  r:o/Q2,r/Q3,r?/Q3  y:171/Q2,170/Q3,v/Q4
+      starts of words: p>- o>171/Q1|169v/Q3 o>171/Q1|169v/Q3 ch>- ch>- sh>- y>171/Q2|170/Q3|v/Q4 ch>- o>171/Q1|169v/Q3
+      ends of words:   n>- y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4 p>- y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4 s>170/Q2|o/Q4|t/Q1 d>k/Q2|d/Q4 s>170/Q2|o/Q4|t/Q1
+
+line  2  sign o    column rary    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+    v under o of Q1: ring 4 turned +2.2
+      o=[v/k/./otodal] l=[./k/s/otodal] d=[l/x/d/.] r=[r/./d/sheky] v=[m/l/y/sheky] x=[m/r/./sheky] k=[aiin/./dar/sheky] m=[aiin/171/dar/.] f=[aiin/171/./oteeody] 169v=[d/ar/teodar/oteeody] t=[170/ar/teodar/oteeody] r?=[c/o/teodar/.] 170=[f/r?/teodar/x] 171=[s/y/./s] y=[./t/otodal/l] c=[y/t/otodal/.] 172=[l/l/otodal/.]
+      first glyph of the line s: under 171/Q1 l/Q3 171/Q4
+      column word rary: r:r/Q1,x/Q2,170/Q2  a:-  r:r/Q1,x/Q2,170/Q2  y:c/Q1,171/Q2,v/Q3
+      starts of words: s>171/Q1|l/Q3|171/Q4 sh>- q>- o>_|r?/Q2 o>_|r?/Q2 q>- q>- o>_|r?/Q2 q>-
+      ends of words:   r>r/Q1|x/Q2|170/Q2 y>c/Q1|171/Q2|v/Q3 r>r/Q1|x/Q2|170/Q2 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 y>c/Q1|171/Q2|v/Q3 y>c/Q1|171/Q2|v/Q3 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 y>c/Q1|171/Q2|v/Q3 d>169v/Q1|d/Q3
+
+line  3  sign s    column sals    ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+    the sign is not in the row
+
+line  4  sign sh   column sals    shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+    the sign is not in the row
+
+line  5  sign y    column qor     qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+    v under y of Q1: ring 4 turned +82.4
+      o=[./r/x/s] l=[sheky/m/./.] d=[sheky/m/l/d] r=[sheky/aiin/r/d] v=[./aiin/./y] x=[oteeody/./171/.] k=[oteeody/d/171/dar] m=[oteeody/d/ar/dar] f=[oteeody/170/ar/.] 169v=[x/c/o/teodar] t=[s/c/r?/teodar] r?=[l/f/r?/teodar] 170=[./s/y/teodar] 171=[o/y/t/.] y=[v/l/t/otodal] c=[l/k/l/otodal] 172=[./k/s/otodal]
+      first glyph of the line q: under not on ring 4
+      column word qor: q:-  o:171/Q1,169v/Q3  r:o/Q2,r/Q3,r?/Q3
+      starts of words: q>- q>- q>- q>- sh>- q>- o>171/Q1|169v/Q3 k>172/Q2
+      ends of words:   y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4 r>o/Q2|r/Q3|r?/Q3 y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4 y>171/Q2|170/Q3|v/Q4
+
+line  6  sign d    column qor     ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+    v under d of Q1: ring 4 turned +12.0
+      o=[././t/otodal] l=[o/l/l/otodal] d=[v/k/./otodal] r=[l/k/s/otodal] v=[l/x/./otodal] x=[r/./d/.] k=[m/l/y/sheky] m=[m/r/./sheky] f=[aiin/./dar/sheky] 169v=[aiin/171/dar/.] t=[./171/./oteeody] r?=[./ar/teodar/oteeody] 170=[170/./teodar/oteeody] 171=[c/o/teodar/x] y=[f/r?/teodar/.] c=[s/y/./s] 172=[y/t/otodal/l]
+      first glyph of the line y: under 172/Q1 c/Q2 k/Q3
+      column word qor: q:-  o:l/Q1,171/Q2  r:x/Q1,m/Q2,y/Q2
+      starts of words: y>172/Q1|c/Q2|k/Q3 ch>- o>l/Q1|171/Q2 ch>- q>- d>_|x/Q3 ch>- r>x/Q1|m/Q2|y/Q2
+      ends of words:   y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 o>l/Q1|171/Q2 n>-
+
+line  7  sign o    column qor     dsheol okaiin sheodaiin
+    v under o of Q1: ring 4 turned +2.2
+      o=[v/k/./otodal] l=[./k/s/otodal] d=[l/x/d/.] r=[r/./d/sheky] v=[m/l/y/sheky] x=[m/r/./sheky] k=[aiin/./dar/sheky] m=[aiin/171/dar/.] f=[aiin/171/./oteeody] 169v=[d/ar/teodar/oteeody] t=[170/ar/teodar/oteeody] r?=[c/o/teodar/.] 170=[f/r?/teodar/x] 171=[s/y/./s] y=[./t/otodal/l] c=[y/t/otodal/.] 172=[l/l/otodal/.]
+      first glyph of the line d: under 169v/Q1 d/Q3
+      column word qor: q:-  o:_,r?/Q2  r:r/Q1,x/Q2,170/Q2
+      starts of words: d>169v/Q1|d/Q3 o>_|r?/Q2 sh>-
+      ends of words:   l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 n>- n>-
+
+line  8  sign f    column dary    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+    v under f of Q1: ring 4 turned +42.9
+      o=[oteeody/170/ar/teodar] l=[./c/o/teodar] d=[x/f/r?/teodar] r=[s/f/r?/teodar] v=[l/s/y/teodar] x=[./././teodar] k=[o/y/t/.] m=[o/l/l/otodal] f=[v/././otodal] 169v=[l/k/s/otodal] t=[r/x/d/otodal] r?=[m/x/d/sheky] 170=[m/l/y/sheky] 171=[aiin/r/./sheky] y=[aiin/171/dar/.] c=[d/171/dar/oteeody] 172=[./ar/./oteeody]
+      first glyph of the line t: under k/Q3
+      column word dary: d:c/Q1,r?/Q3  a:-  r:t/Q1,171/Q2,r/Q3  y:k/Q2,v/Q3,170/Q3
+      starts of words: t>k/Q3 d>c/Q1|r?/Q3 k>169v/Q2 q>- q>- q>- d>c/Q1|r?/Q3 o>m/Q1|l/Q3
+      ends of words:   y>k/Q2|v/Q3|170/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 n>- s>v/Q2|169v/Q3|r/Q1 d>c/Q1|r?/Q3
+
+line  9  sign 169  column dary    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+    v under 169v of Q1: ring 4 turned +49.6
+      o=[oteeody/d/ar/dar] l=[oteeody/170/ar/.] d=[./c/o/teodar] r=[x/c/o/teodar] v=[s/f/r?/teodar] x=[l/s/y/teodar] k=[./s/./teodar] m=[./y/t/.] f=[o/l/t+l/otodal] 169v=[v/l/l/otodal] t=[l/k/s/otodal] r?=[r/././otodal] 170=[m/x/d/sheky] 171=[m/l/y/sheky] y=[aiin/r/./sheky] c=[aiin/171/dar/.] 172=[d/171/dar/oteeody]
+      first glyph of the line d: under 172/Q1 170/Q3
+      column word dary: d:172/Q1,170/Q3  a:-  r:r?/Q1,y/Q2,v/Q3  y:m/Q2,x/Q3,171/Q3
+      starts of words: d>172/Q1|170/Q3 d>172/Q1|170/Q3 sh>- q>- sh>- ch>- d>172/Q1|170/Q3 o>f/Q1|r/Q3 sh>- y>m/Q2|x/Q3|171/Q3
+      ends of words:   r>r?/Q1|y/Q2|v/Q3 y>m/Q2|x/Q3|171/Q3 y>m/Q2|x/Q3|171/Q3 y>m/Q2|x/Q3|171/Q3 r>r?/Q1|y/Q2|v/Q3 y>m/Q2|x/Q3|171/Q3 r>r?/Q1|y/Q2|v/Q3 y>m/Q2|x/Q3|171/Q3 y>m/Q2|x/Q3|171/Q3 l>t/Q1|169v/Q2|171/Q2|169v/Q3|x/Q1
+
+line 10  sign x    column ykeol   qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+    v under x of Q1: ring 4 turned +28.4
+      o=[s/f/r?/teodar] l=[l/s/y/teodar] d=[././t/.] r=[./y/t/otodal] v=[o/l/l/otodal] x=[v/././otodal] k=[l/k/s/otodal] m=[l/././otodal] f=[r/x/d/.] 169v=[m/l/y/sheky] t=[./r/./sheky] r?=[aiin/r/dar/.] 170=[./171/dar/oteeody] 171=[d/././oteeody] y=[170/ar/teodar/oteeody] c=[./o/teodar/oteeody] 172=[././teodar/.]
+      first glyph of the line q: under not on ring 4
+      column word ykeol: y:r/Q2,l/Q3,169v/Q3  k:k/Q2  e:-  o:v/Q1,c/Q2  l:m/Q1,v/Q2,169v/Q2,v/Q3,l/Q1
+      starts of words: q>- ch>- sh>- d>171/Q1|p/Q3 ch>- r>f/Q1|r?/Q2|o/Q3 sh>- sh>- ch>- d>171/Q1|p/Q3
+      ends of words:   o>v/Q1|c/Q2 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 a>- r>f/Q1|r?/Q2|o/Q3 d>171/Q1|p/Q3 r>f/Q1|r?/Q2|o/Q3 y>r/Q2|l/Q3|169v/Q3 d>171/Q1|p/Q3
+
+line 11  sign air  column ykeol   shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+    the sign is not in the row
+
+line 12  sign d    column ykeol   qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+    v under d of Q1: ring 4 turned +12.0
+      o=[././t/otodal] l=[o/l/l/otodal] d=[v/k/./otodal] r=[l/k/s/otodal] v=[l/x/./otodal] x=[r/./d/.] k=[m/l/y/sheky] m=[m/r/./sheky] f=[aiin/./dar/sheky] 169v=[aiin/171/dar/.] t=[./171/./oteeody] r?=[./ar/teodar/oteeody] 170=[170/./teodar/oteeody] 171=[c/o/teodar/x] y=[f/r?/teodar/.] c=[s/y/./s] 172=[y/t/otodal/l]
+      first glyph of the line q: under not on ring 4
+      column word ykeol: y:172/Q1,c/Q2,k/Q3  k:d/Q2  e:-  o:l/Q1,171/Q2  l:r/Q1,l/Q2,k/Q2,l/Q3,172/Q4
+      starts of words: q>- q>- ch>- d>_|x/Q3 d>_|x/Q3 d>_|x/Q3 sh>- ch>- l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 o>l/Q1|171/Q2 o>l/Q1|171/Q2
+      ends of words:   y>172/Q1|c/Q2|k/Q3 r>x/Q1|m/Q2|y/Q2 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 n>- l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 r>x/Q1|m/Q2|y/Q2 l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 y>172/Q1|c/Q2|k/Q3
+
+line 13  sign sh   column saly    ol cheeky daiir chky axor akar ih y daiin
+    the sign is not in the row
+
+line 14  sign y    column saly    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+    v under y of Q1: ring 4 turned +82.4
+      o=[./r/x/s] l=[sheky/m/./.] d=[sheky/m/l/d] r=[sheky/aiin/r/d] v=[./aiin/./y] x=[oteeody/./171/.] k=[oteeody/d/171/dar] m=[oteeody/d/ar/dar] f=[oteeody/170/ar/.] 169v=[x/c/o/teodar] t=[s/c/r?/teodar] r?=[l/f/r?/teodar] 170=[./s/y/teodar] 171=[o/y/t/.] y=[v/l/t/otodal] c=[l/k/l/otodal] 172=[./k/s/otodal]
+      first glyph of the line p: under not on ring 4
+      column word saly: s:170/Q2,o/Q4,t/Q1  a:-  l:c/Q1,y/Q2,d/Q3,c/Q3,r?/Q1  y:171/Q2,170/Q3,v/Q4
+      starts of words: p>- sh>- q>- o>171/Q1|169v/Q3 f>r?/Q2 ch>- d>k/Q2|d/Q4 o>171/Q1|169v/Q3 o>171/Q1|169v/Q3
+      ends of words:   f>r?/Q2 n>- r>o/Q2|r/Q3|r?/Q3 r>o/Q2|r/Q3|r?/Q3 r>o/Q2|r/Q3|r?/Q3 y>171/Q2|170/Q3|v/Q4 r>o/Q2|r/Q3|r?/Q3 r>o/Q2|r/Q3|r?/Q3 m>l/Q2
+
+line 15  sign f    column salf    dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+    v under f of Q1: ring 4 turned +42.9
+      o=[oteeody/170/ar/teodar] l=[./c/o/teodar] d=[x/f/r?/teodar] r=[s/f/r?/teodar] v=[l/s/y/teodar] x=[./././teodar] k=[o/y/t/.] m=[o/l/l/otodal] f=[v/././otodal] 169v=[l/k/s/otodal] t=[r/x/d/otodal] r?=[m/x/d/sheky] 170=[m/l/y/sheky] 171=[aiin/r/./sheky] y=[aiin/171/dar/.] c=[d/171/dar/oteeody] 172=[./ar/./oteeody]
+      first glyph of the line d: under c/Q1 r?/Q3
+      column word salf: s:v/Q2,169v/Q3,r/Q1  a:-  l:169v/Q1,m/Q2,170/Q2,m/Q3,v/Q1  f:r/Q2
+      starts of words: d>c/Q1|r?/Q3 sh>- d>c/Q1|r?/Q3 ch>- sh>- y>k/Q2|v/Q3|170/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 sh>- ch>-
+      ends of words:   y>k/Q2|v/Q3|170/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 d>c/Q1|r?/Q3 o>m/Q1|l/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 r>t/Q1|171/Q2|r/Q3 r>t/Q1|171/Q2|r/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1
+
+line 16  sign f    column salf    dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+    v under f of Q1: ring 4 turned +42.9
+      o=[oteeody/170/ar/teodar] l=[./c/o/teodar] d=[x/f/r?/teodar] r=[s/f/r?/teodar] v=[l/s/y/teodar] x=[./././teodar] k=[o/y/t/.] m=[o/l/l/otodal] f=[v/././otodal] 169v=[l/k/s/otodal] t=[r/x/d/otodal] r?=[m/x/d/sheky] 170=[m/l/y/sheky] 171=[aiin/r/./sheky] y=[aiin/171/dar/.] c=[d/171/dar/oteeody] 172=[./ar/./oteeody]
+      first glyph of the line d: under c/Q1 r?/Q3
+      column word salf: s:v/Q2,169v/Q3,r/Q1  a:-  l:169v/Q1,m/Q2,170/Q2,m/Q3,v/Q1  f:r/Q2
+      starts of words: d>c/Q1|r?/Q3 sh>- o>m/Q1|l/Q3 sh>- k>169v/Q2 ch>- d>c/Q1|r?/Q3 f>r/Q2 ch>- a>- r>t/Q1|171/Q2|r/Q3
+      ends of words:   r>t/Q1|171/Q2|r/Q3 y>k/Q2|v/Q3|170/Q3 r>t/Q1|171/Q2|r/Q3 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 r>t/Q1|171/Q2|r/Q3 y>k/Q2|v/Q3|170/Q3 r>t/Q1|171/Q2|r/Q3 r>t/Q1|171/Q2|r/Q3 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3
+
+line 17  sign y    column fary    shor shckheody dal shedy qokor al shes
+    v under y of Q1: ring 4 turned +82.4
+      o=[./r/x/s] l=[sheky/m/./.] d=[sheky/m/l/d] r=[sheky/aiin/r/d] v=[./aiin/./y] x=[oteeody/./171/.] k=[oteeody/d/171/dar] m=[oteeody/d/ar/dar] f=[oteeody/170/ar/.] 169v=[x/c/o/teodar] t=[s/c/r?/teodar] r?=[l/f/r?/teodar] 170=[./s/y/teodar] 171=[o/y/t/.] y=[v/l/t/otodal] c=[l/k/l/otodal] 172=[./k/s/otodal]
+      first glyph of the line sh: under not on ring 4
+      column word fary: f:r?/Q2  a:-  r:o/Q2,r/Q3,r?/Q3  y:171/Q2,170/Q3,v/Q4
+      starts of words: sh>- sh>- d>k/Q2|d/Q4 sh>- q>- a>- sh>-
+      ends of words:   r>o/Q2|r/Q3|r?/Q3 y>171/Q2|170/Q3|v/Q4 l>c/Q1|y/Q2|d/Q3|c/Q3|r?/Q1 y>171/Q2|170/Q3|v/Q4 r>o/Q2|r/Q3|r?/Q3 l>c/Q1|y/Q2|d/Q3|c/Q3|r?/Q1 s>170/Q2|o/Q4|t/Q1
+
+line 18  sign d    column qotesy  psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+    v under d of Q1: ring 4 turned +12.0
+      o=[././t/otodal] l=[o/l/l/otodal] d=[v/k/./otodal] r=[l/k/s/otodal] v=[l/x/./otodal] x=[r/./d/.] k=[m/l/y/sheky] m=[m/r/./sheky] f=[aiin/./dar/sheky] 169v=[aiin/171/dar/.] t=[./171/./oteeody] r?=[./ar/teodar/oteeody] 170=[170/./teodar/oteeody] 171=[c/o/teodar/x] y=[f/r?/teodar/.] c=[s/y/./s] 172=[y/t/otodal/l]
+      first glyph of the line p: under not on ring 4
+      column word qotesy: q:-  o:l/Q1,171/Q2  t:172/Q2  e:-  s:c/Q1,r/Q3,c/Q4  y:172/Q1,c/Q2,k/Q3
+      starts of words: p>- cfh>- sh>- o>l/Q1|171/Q2 q>- y>172/Q1|c/Q2|k/Q3 sh>- sh>- d>_|x/Q3
+      ends of words:   y>172/Q1|c/Q2|k/Q3 l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 r>x/Q1|m/Q2|y/Q2
+
+line 19  sign s    column qotesy  sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+    the sign is not in the row
+
+line 20  sign f    column qotesy  tosheo qokaldy oky ol kcheeky qoky dary okees oly
+    v under f of Q1: ring 4 turned +42.9
+      o=[oteeody/170/ar/teodar] l=[./c/o/teodar] d=[x/f/r?/teodar] r=[s/f/r?/teodar] v=[l/s/y/teodar] x=[./././teodar] k=[o/y/t/.] m=[o/l/l/otodal] f=[v/././otodal] 169v=[l/k/s/otodal] t=[r/x/d/otodal] r?=[m/x/d/sheky] 170=[m/l/y/sheky] 171=[aiin/r/./sheky] y=[aiin/171/dar/.] c=[d/171/dar/oteeody] 172=[./ar/./oteeody]
+      first glyph of the line t: under k/Q3
+      column word qotesy: q:-  o:m/Q1,l/Q3  t:k/Q3  e:-  s:v/Q2,169v/Q3,r/Q1  y:k/Q2,v/Q3,170/Q3
+      starts of words: t>k/Q3 q>- o>m/Q1|l/Q3 o>m/Q1|l/Q3 k>169v/Q2 q>- d>c/Q1|r?/Q3 o>m/Q1|l/Q3 o>m/Q1|l/Q3
+      ends of words:   o>m/Q1|l/Q3 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 s>v/Q2|169v/Q3|r/Q1 y>k/Q2|v/Q3|170/Q3
+
+line 21  sign c    column ykaly   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+    v under c of Q1: ring 4 turned +88.2
+      o=[otodal/./k/.] l=[./r/x/s] d=[sheky/m/./s] r=[sheky/m/l/.] v=[sheky/./r/d] x=[./aiin/r/y] k=[oteeody/aiin/171/.] m=[oteeody/./171/.] f=[oteeody/d/ar/dar] 169v=[oteeody/170/ar/dar] t=[x/c/o/teodar] r?=[s/c/./teodar] 170=[l/f/r?/teodar] 171=[./s/y/teodar] y=[o/y/t/otodal] c=[v/l/t/otodal] 172=[l/./l/otodal]
+      first glyph of the line t: under c/Q3
+      column word ykaly: y:y/Q2,171/Q3,x/Q4  k:o/Q3  a:-  l:172/Q1,c/Q2,r/Q3,172/Q3,170/Q1  y:y/Q2,171/Q3,x/Q4
+      starts of words: t>c/Q3 k>o/Q3 ch>- k>o/Q3 sh>- sh>- ch>- sh>- sh>- k>o/Q3 d>f/Q2|v/Q4
+      ends of words:   y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4 l>172/Q1|c/Q2|r/Q3|172/Q3|170/Q1 l>172/Q1|c/Q2|r/Q3|172/Q3|170/Q1 y>y/Q2|171/Q3|x/Q4 y>y/Q2|171/Q3|x/Q4
+
+line 22  sign 172  column ykaly   saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+    v under 172 of Q1: ring 4 turned +94.5
+      o=[otodal/l/./l] l=[otodal/l/k/l] d=[./r/./.] r=[sheky/m/x/s] v=[sheky/m/l/.] x=[sheky/././d] k=[./aiin/r/.] m=[oteeody/aiin/171/y] f=[oteeody/./171/.] 169v=[oteeody/d/ar/dar] t=[./170/ar/dar] r?=[x/././teodar] 170=[s/c/o/teodar] 171=[l/f/r?/teodar] y=[./s/y/teodar] c=[o/y/./.] 172=[v/l/t/otodal]
+      first glyph of the line s: under y/Q2 r/Q4 170/Q1
+      column word ykaly: y:c/Q2,y/Q3,m/Q4  k:l/Q3  a:-  l:l/Q2,172/Q2,v/Q3,l/Q4,171/Q1  y:c/Q2,y/Q3,m/Q4
+      starts of words: s>y/Q2|r/Q4|170/Q1 ch>- k>l/Q3 sh>- ch>- d>169v/Q2|x/Q4 sh>- q>- ch>- k>l/Q3
+      ends of words:   r>d/Q2|k/Q3|171/Q3 l>l/Q2|172/Q2|v/Q3|l/Q4|171/Q1 l>l/Q2|172/Q2|v/Q3|l/Q4|171/Q1 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 l>l/Q2|172/Q2|v/Q3|l/Q4|171/Q1 l>l/Q2|172/Q2|v/Q3|l/Q4|171/Q1 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4
+
+line 23  sign x    column doly    sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+    v under x of Q1: ring 4 turned +28.4
+      o=[s/f/r?/teodar] l=[l/s/y/teodar] d=[././t/.] r=[./y/t/otodal] v=[o/l/l/otodal] x=[v/././otodal] k=[l/k/s/otodal] m=[l/././otodal] f=[r/x/d/.] 169v=[m/l/y/sheky] t=[./r/./sheky] r?=[aiin/r/dar/.] 170=[./171/dar/oteeody] 171=[d/././oteeody] y=[170/ar/teodar/oteeody] c=[./o/teodar/oteeody] 172=[././teodar/.]
+      first glyph of the line s: under l/Q2 k/Q3 o/Q1
+      column word doly: d:171/Q1,p/Q3  o:v/Q1,c/Q2  l:m/Q1,v/Q2,169v/Q2,v/Q3,l/Q1  y:r/Q2,l/Q3,169v/Q3
+      starts of words: s>l/Q2|k/Q3|o/Q1 o>v/Q1|c/Q2 y>r/Q2|l/Q3|169v/Q3 sh>- o>v/Q1|c/Q2 l>m/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 l>m/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 ch>- ch>- ch>-
+      ends of words:   y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 l>m/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 d>171/Q1|p/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3
+
+line 24  sign o    column saiin   ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+    v under o of Q1: ring 4 turned +2.2
+      o=[v/k/./otodal] l=[./k/s/otodal] d=[l/x/d/.] r=[r/./d/sheky] v=[m/l/y/sheky] x=[m/r/./sheky] k=[aiin/./dar/sheky] m=[aiin/171/dar/.] f=[aiin/171/./oteeody] 169v=[d/ar/teodar/oteeody] t=[170/ar/teodar/oteeody] r?=[c/o/teodar/.] 170=[f/r?/teodar/x] 171=[s/y/./s] y=[./t/otodal/l] c=[y/t/otodal/.] 172=[l/l/otodal/.]
+      first glyph of the line y: under c/Q1 171/Q2 v/Q3
+      column word saiin: s:171/Q1,l/Q3,171/Q4  a:-  ii:-  n:-
+      starts of words: y>c/Q1|171/Q2|v/Q3 q>- q>- q>- ch>- sh>- d>169v/Q1|d/Q3 ch>- ch>- d>169v/Q1|d/Q3
+      ends of words:   d>169v/Q1|d/Q3 d>169v/Q1|d/Q3 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 y>c/Q1|171/Q2|v/Q3 y>c/Q1|171/Q2|v/Q3 y>c/Q1|171/Q2|v/Q3 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 y>c/Q1|171/Q2|v/Q3 o>_|r?/Q2 r>r/Q1|x/Q2|170/Q2
+
+line 25  sign 172  column saiin   ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+    v under 172 of Q1: ring 4 turned +94.5
+      o=[otodal/l/./l] l=[otodal/l/k/l] d=[./r/./.] r=[sheky/m/x/s] v=[sheky/m/l/.] x=[sheky/././d] k=[./aiin/r/.] m=[oteeody/aiin/171/y] f=[oteeody/./171/.] 169v=[oteeody/d/ar/dar] t=[./170/ar/dar] r?=[x/././teodar] 170=[s/c/o/teodar] 171=[l/f/r?/teodar] y=[./s/y/teodar] c=[o/y/./.] 172=[v/l/t/otodal]
+      first glyph of the line y: under c/Q2 y/Q3 m/Q4
+      column word saiin: s:y/Q2,r/Q4,170/Q1  a:-  ii:-  n:-
+      starts of words: y>c/Q2|y/Q3|m/Q4 sh>- o>c/Q1|170/Q3 o>c/Q1|170/Q3 t>172/Q3 l>l/Q2|172/Q2|v/Q3|l/Q4|171/Q1 q>- d>169v/Q2|x/Q4 o>c/Q1|170/Q3
+      ends of words:   n>- y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 y>c/Q2|y/Q3|m/Q4 n>- m>v/Q2
+
+line 26  sign l    column saiin   tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+    v under l of Q1: ring 4 turned +6.7
+      o=[o/l/l/otodal] l=[v/k/./otodal] d=[l/./s/otodal] r=[l/x/d/.] v=[r/./d/.] x=[m/l/y/sheky] k=[m/r/./sheky] m=[aiin/./dar/sheky] f=[aiin/171/dar/.] 169v=[./171/./oteeody] t=[d/ar/teodar/oteeody] r?=[170/./teodar/oteeody] 170=[c/o/teodar/.] 171=[f/r?/teodar/x] y=[s/y/./s+l] c=[./t/otodal/l] 172=[./t/otodal/.]
+      first glyph of the line t: under c/Q2
+      column word saiin: s:y/Q1,d/Q3,y/Q4  a:-  ii:-  n:-
+      starts of words: t>c/Q2 sh>- o>o/Q1|170/Q2 l>d/Q1|o/Q2|x/Q2|o/Q3|c/Q4 o>o/Q1|170/Q2 a>- a>- o>o/Q1|170/Q2 l>d/Q1|o/Q2|x/Q2|o/Q3|c/Q4 sh>- r>v/Q1|k/Q2|171/Q2 o>o/Q1|170/Q2
+      ends of words:   o>o/Q1|170/Q2 r>v/Q1|k/Q2|171/Q2 y>_|y/Q2|x/Q3 s>y/Q1|d/Q3|y/Q4 l>d/Q1|o/Q2|x/Q2|o/Q3|c/Q4 r>v/Q1|k/Q2|171/Q2 y>_|y/Q2|x/Q3 y>_|y/Q2|x/Q3 y>_|y/Q2|x/Q3 y>_|y/Q2|x/Q3 r>v/Q1|k/Q2|171/Q2 l>d/Q1|o/Q2|x/Q2|o/Q3|c/Q4
+
+line 27  sign r    column qokal   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+    v under r of Q1: ring 4 turned +17.6
+      o=[./y/t/otodal] l=[./y/t/otodal] d=[o/l/l/otodal] r=[v/././otodal] v=[./k/s/otodal] x=[l/x/./otodal] k=[r/./d/.] m=[m/l/y/sheky] f=[m/r/./sheky] 169v=[aiin/./dar/sheky] t=[aiin/171/dar/oteeody] r?=[d/171/./oteeody] 170=[170/ar/teodar/oteeody] 171=[./o/teodar/oteeody] y=[c/r?/teodar/x] c=[f/r?/teodar/x] 172=[s/y/./s]
+      first glyph of the line d: under r?/Q1 k/Q3
+      column word qokal: q:-  o:d/Q1,171/Q2  k:v/Q2  a:-  l:x/Q1,d/Q2,m/Q2,d/Q3,_
+      starts of words: d>r?/Q1|k/Q3 sh>- q>- q>- l>x/Q1|d/Q2|m/Q2|d/Q3|_ q>- sh>- q>- o>d/Q1|171/Q2
+      ends of words:   n>- l>x/Q1|d/Q2|m/Q2|d/Q3|_ y>l/Q2|172/Q2|m/Q3 y>l/Q2|172/Q2|m/Q3 y>l/Q2|172/Q2|m/Q3 y>l/Q2|172/Q2|m/Q3 y>l/Q2|172/Q2|m/Q3 l>x/Q1|d/Q2|m/Q2|d/Q3|_ y>l/Q2|172/Q2|m/Q3
+
+line 28  sign t    column qokal   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+    v under t of Q1: ring 4 turned +56.6
+      o=[oteeody/./171/dar] l=[oteeody/d/171/dar] d=[oteeody/170/ar/dar] r=[oteeody/170/./.] v=[x/c/o/teodar] x=[./f/r?/teodar] k=[s+l/f/./teodar] m=[l/s/y/teodar] f=[././t/.] 169v=[o/y/t/otodal] t=[v/l/l/otodal] r?=[l/././otodal] 170=[r/./s/otodal] 171=[m/x/d/.] y=[m/l/y/sheky] c=[aiin/r/y/sheky] 172=[aiin/171/./sheky]
+      first glyph of the line q: under not on ring 4
+      column word qokal: q:-  o:169v/Q1,v/Q3  k:_  a:-  l:r?/Q1,t/Q2,y/Q2,t/Q3,k/Q1
+      starts of words: q>- a>- o>169v/Q1|v/Q3 q>- ch>- y>169v/Q2|m/Q3|c/Q3 ch>- sh>- q>- l>r?/Q1|t/Q2|y/Q2|t/Q3|k/Q1
+      ends of words:   y>169v/Q2|m/Q3|c/Q3 r>170/Q1|c/Q2|x/Q3 l>r?/Q1|t/Q2|y/Q2|t/Q3|k/Q1 l>r?/Q1|t/Q2|y/Q2|t/Q3|k/Q1 y>169v/Q2|m/Q3|c/Q3 y>169v/Q2|m/Q3|c/Q3 y>169v/Q2|m/Q3|c/Q3 y>169v/Q2|m/Q3|c/Q3 y>169v/Q2|m/Q3|c/Q3 y>169v/Q2|m/Q3|c/Q3
+
+line 29  sign o    column qolsa   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+    v under o of Q1: ring 4 turned +2.2
+      o=[v/k/./otodal] l=[./k/s/otodal] d=[l/x/d/.] r=[r/./d/sheky] v=[m/l/y/sheky] x=[m/r/./sheky] k=[aiin/./dar/sheky] m=[aiin/171/dar/.] f=[aiin/171/./oteeody] 169v=[d/ar/teodar/oteeody] t=[170/ar/teodar/oteeody] r?=[c/o/teodar/.] 170=[f/r?/teodar/x] 171=[s/y/./s] y=[./t/otodal/l] c=[y/t/otodal/.] 172=[l/l/otodal/.]
+      first glyph of the line d: under 169v/Q1 d/Q3
+      column word qolsa: q:-  o:_,r?/Q2  l:d/Q1,172/Q1,v/Q2,172/Q2,y/Q4  s:171/Q1,l/Q3,171/Q4  a:-
+      starts of words: d>169v/Q1|d/Q3 a>- sh>- l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 ch>- sh>- d>169v/Q1|d/Q3 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4
+      ends of words:   r>r/Q1|x/Q2|170/Q2 n>- l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 y>c/Q1|171/Q2|v/Q3 y>c/Q1|171/Q2|v/Q3 y>c/Q1|171/Q2|v/Q3 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 l>d/Q1|172/Q1|v/Q2|172/Q2|y/Q4 n>-
+
+line 30  sign x    column qolsa   sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+    v under x of Q1: ring 4 turned +28.4
+      o=[s/f/r?/teodar] l=[l/s/y/teodar] d=[././t/.] r=[./y/t/otodal] v=[o/l/l/otodal] x=[v/././otodal] k=[l/k/s/otodal] m=[l/././otodal] f=[r/x/d/.] 169v=[m/l/y/sheky] t=[./r/./sheky] r?=[aiin/r/dar/.] 170=[./171/dar/oteeody] 171=[d/././oteeody] y=[170/ar/teodar/oteeody] c=[./o/teodar/oteeody] 172=[././teodar/.]
+      first glyph of the line sh: under not on ring 4
+      column word qolsa: q:-  o:v/Q1,c/Q2  l:m/Q1,v/Q2,169v/Q2,v/Q3,l/Q1  s:l/Q2,k/Q3,o/Q1  a:-
+      starts of words: sh>- o>v/Q1|c/Q2 l>m/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 o>v/Q1|c/Q2 p>- k>k/Q2 q>- cph>-
+      ends of words:   l>m/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 n>- y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3
+
+line 31  sign p    column qolsa   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+    v under f of Q1: ring 4 turned +42.9
+      o=[oteeody/170/ar/teodar] l=[./c/o/teodar] d=[x/f/r?/teodar] r=[s/f/r?/teodar] v=[l/s/y/teodar] x=[./././teodar] k=[o/y/t/.] m=[o/l/l/otodal] f=[v/././otodal] 169v=[l/k/s/otodal] t=[r/x/d/otodal] r?=[m/x/d/sheky] 170=[m/l/y/sheky] 171=[aiin/r/./sheky] y=[aiin/171/dar/.] c=[d/171/dar/oteeody] 172=[./ar/./oteeody]
+      first glyph of the line d: under c/Q1 r?/Q3
+      column word qolsa: q:-  o:m/Q1,l/Q3  l:169v/Q1,m/Q2,170/Q2,m/Q3,v/Q1  s:v/Q2,169v/Q3,r/Q1  a:-
+      starts of words: d>c/Q1|r?/Q3 sh>- q>- r>t/Q1|171/Q2|r/Q3 sh>- sh>- l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 q>- d>c/Q1|r?/Q3
+      ends of words:   n>- y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 n>- y>k/Q2|v/Q3|170/Q3 y>k/Q2|v/Q3|170/Q3 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 l>169v/Q1|m/Q2|170/Q2|m/Q3|v/Q1 r>t/Q1|171/Q2|r/Q3
+
+line 32  sign d    column raral   lchey lkeedy chety shekaly shckhar
+    v under d of Q1: ring 4 turned +12.0
+      o=[././t/otodal] l=[o/l/l/otodal] d=[v/k/./otodal] r=[l/k/s/otodal] v=[l/x/./otodal] x=[r/./d/.] k=[m/l/y/sheky] m=[m/r/./sheky] f=[aiin/./dar/sheky] 169v=[aiin/171/dar/.] t=[./171/./oteeody] r?=[./ar/teodar/oteeody] 170=[170/./teodar/oteeody] 171=[c/o/teodar/x] y=[f/r?/teodar/.] c=[s/y/./s] 172=[y/t/otodal/l]
+      first glyph of the line l: under r/Q1 l/Q2 k/Q2 l/Q3 172/Q4
+      column word raral: r:x/Q1,m/Q2,y/Q2  a:-  r:x/Q1,m/Q2,y/Q2  a:-  l:r/Q1,l/Q2,k/Q2,l/Q3,172/Q4
+      starts of words: l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 l>r/Q1|l/Q2|k/Q2|l/Q3|172/Q4 ch>- sh>- sh>-
+      ends of words:   y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 y>172/Q1|c/Q2|k/Q3 r>x/Q1|m/Q2|y/Q2
+
+==== SECOND METHOD: index o of the row, the sign of the line on ring 4 turned under it ====
+
+line  1  sign y    column rary    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    y#1 (at 32) under o of Q2: ring 4 turned +15.4
+      first glyph of the line p: under not on ring 4
+      column word rary: r:k/Q1,f/Q2,y/Q2  a:-  r:k/Q1,f/Q2,y/Q2  y:o/Q2,c/Q2,m/Q3
+      starts of words: p>- o>l/Q1|171/Q2 o>l/Q1|171/Q2 ch>- ch>- sh>- y>o/Q2|c/Q2|m/Q3 ch>- o>l/Q1|171/Q2
+      ends of words:   n>- y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3 p>- y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3 s>172/Q1|r/Q3|172/Q4 d>r?/Q1|x/Q3 s>172/Q1|r/Q3|172/Q4
+    y#2 (at 113) under o of Q3: ring 4 turned +23.3
+      first glyph of the line p: under not on ring 4
+      column word rary: r:m/Q1,t/Q2,172/Q2  a:-  r:m/Q1,t/Q2,172/Q2  y:d/Q2,o/Q3,p/Q3
+      starts of words: p>- o>r/Q1|y/Q2 o>r/Q1|y/Q2 ch>- ch>- sh>- y>d/Q2|o/Q3|p/Q3 ch>- o>r/Q1|y/Q2
+      ends of words:   n>- y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 p>- y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 s>o/Q2|x/Q3|_ d>170/Q1|m/Q3 s>o/Q2|x/Q3|_
+    y#3 (at 153) under o of Q3: ring 4 turned -16.8
+      first glyph of the line p: under not on ring 4
+      column word rary: r:o/Q1,l/Q2,169v/Q2  a:-  r:o/Q1,l/Q2,169v/Q2  y:170/Q1,t/Q2,o/Q3
+      starts of words: p>- o>171/Q4|f/Q2 o>171/Q4|f/Q2 ch>- ch>- sh>- y>170/Q1|t/Q2|o/Q3 ch>- o>171/Q4|f/Q2
+      ends of words:   n>- y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3 p>- y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3 s>r?/Q1|y/Q2|t/Q4 d>x/Q1|172/Q2 s>r?/Q1|y/Q2|t/Q4
+
+line  2  sign o    column rary    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+    o#1 (at 301) under o of Q1: ring 4 turned +8.7
+      first glyph of the line s: under c/Q1 d/Q3 y/Q4
+      column word rary: r:v/Q1,m/Q2,171/Q2  a:-  r:v/Q1,m/Q2,171/Q2  y:172/Q1,y/Q2,x/Q3
+      starts of words: s>c/Q1|d/Q3|y/Q4 sh>- q>- o>o/Q1|170/Q2 o>o/Q1|170/Q2 q>- q>- o>o/Q1|170/Q2 q>-
+      ends of words:   r>v/Q1|m/Q2|171/Q2 y>172/Q1|y/Q2|x/Q3 r>v/Q1|m/Q2|171/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 y>172/Q1|y/Q2|x/Q3 d>t/Q1|v/Q3
+    o#2 (at 99) under o of Q3: ring 4 turned +36.9
+      first glyph of the line s: under r/Q2 p/Q3 d/Q1
+      column word rary: r:_,170/Q2,l/Q3  a:-  r:_,170/Q2,l/Q3  y:x/Q2,r/Q3,r?/Q3
+      starts of words: s>r/Q2|p/Q3|d/Q1 sh>- q>- o>x/Q1|o/Q3 o>x/Q1|o/Q3 q>- q>- o>x/Q1|o/Q3 q>-
+      ends of words:   r>_|170/Q2|l/Q3 y>x/Q2|r/Q3|r?/Q3 r>_|170/Q2|l/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 y>x/Q2|r/Q3|r?/Q3 d>y/Q1|169v/Q3
+
+line  3  sign s    column sals    ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+    s#1 (at 24) under o of Q2: ring 4 turned +22.9
+      first glyph of the line y: under d/Q2 o/Q3 p/Q3
+      column word sals: s:o/Q2,x/Q3,_  a:-  l:k/Q1,r/Q2,f/Q2,r/Q3,o/Q1  s:o/Q2,x/Q3,_
+      starts of words: y>d/Q2|o/Q3|p/Q3 ch>- cth>- q>- ch>- o>r/Q1|y/Q2 d>170/Q1|m/Q3 ch>- ch>- ch>-
+      ends of words:   y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 s>o/Q2|x/Q3|_ o>r/Q1|y/Q2 o>r/Q1|y/Q2 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3
+    s#2 (at 137) under o of Q3: ring 4 turned -1.1
+      first glyph of the line y: under y/Q1 171/Q2 r/Q3
+      column word sals: s:171/Q1,o/Q3,170/Q4  a:-  l:l/Q1,c/Q1,r/Q2,c/Q2,171/Q4  s:171/Q1,o/Q3,170/Q4
+      starts of words: y>y/Q1|171/Q2|r/Q3 ch>- cth>- q>- ch>- o>172/Q4|r?/Q2 d>169v/Q1|d/Q3 ch>- ch>- ch>-
+      ends of words:   y>y/Q1|171/Q2|r/Q3 y>y/Q1|171/Q2|r/Q3 y>y/Q1|171/Q2|r/Q3 s>171/Q1|o/Q3|170/Q4 o>172/Q4|r?/Q2 o>172/Q4|r?/Q2 y>y/Q1|171/Q2|r/Q3 y>y/Q1|171/Q2|r/Q3 y>y/Q1|171/Q2|r/Q3 y>y/Q1|171/Q2|r/Q3
+    s#3 (at 282) under o of Q1: ring 4 turned +27.4
+      first glyph of the line y: under r/Q2 l/Q3 169v/Q3
+      column word sals: s:l/Q2,k/Q3,o/Q1  a:-  l:k/Q1,v/Q2,169v/Q2,v/Q3,l/Q1  s:l/Q2,k/Q3,o/Q1
+      starts of words: y>r/Q2|l/Q3|169v/Q3 ch>- cth>- q>- ch>- o>v/Q1|c/Q2 d>171/Q1|p/Q3 ch>- ch>- ch>-
+      ends of words:   y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 s>l/Q2|k/Q3|o/Q1 o>v/Q1|c/Q2 o>v/Q1|c/Q2 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3
+
+line  4  sign sh   column sals    shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+    the sign is not on ring 4
+
+line  5  sign y    column qor     qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+    y#1 (at 32) under o of Q2: ring 4 turned +15.4
+      first glyph of the line q: under not on ring 4
+      column word qor: q:-  o:l/Q1,171/Q2  r:k/Q1,f/Q2,y/Q2
+      starts of words: q>- q>- q>- q>- sh>- q>- o>l/Q1|171/Q2 k>r/Q2
+      ends of words:   y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3 r>k/Q1|f/Q2|y/Q2 y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3 y>o/Q2|c/Q2|m/Q3
+    y#2 (at 113) under o of Q3: ring 4 turned +23.3
+      first glyph of the line q: under not on ring 4
+      column word qor: q:-  o:r/Q1,y/Q2  r:m/Q1,t/Q2,172/Q2
+      starts of words: q>- q>- q>- q>- sh>- q>- o>r/Q1|y/Q2 k>x/Q2
+      ends of words:   y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 r>m/Q1|t/Q2|172/Q2 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3
+    y#3 (at 153) under o of Q3: ring 4 turned -16.8
+      first glyph of the line q: under not on ring 4
+      column word qor: q:-  o:171/Q4,f/Q2  r:o/Q1,l/Q2,169v/Q2
+      starts of words: q>- q>- q>- q>- sh>- q>- o>171/Q4|f/Q2 k>y/Q1
+      ends of words:   y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3 r>o/Q1|l/Q2|169v/Q2 y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3 y>170/Q1|t/Q2|o/Q3
+
+line  6  sign d    column qor     ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+    d#1 (at 355) under o of Q1: ring 4 turned -45.5
+      first glyph of the line y: under m/Q1 v/Q2 170/Q2
+      column word qor: q:-  o:p/Q4,l/Q2  r:170/Q4,171/Q1,r/Q2
+      starts of words: y>m/Q1|v/Q2|170/Q2 ch>- o>p/Q4|l/Q2 ch>- q>- d>o/Q1|r?/Q2 ch>- r>170/Q4|171/Q1|r/Q2
+      ends of words:   y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 o>p/Q4|l/Q2 n>-
+    d#2 (at 146) under o of Q3: ring 4 turned -10.0
+      first glyph of the line y: under 171/Q1 r?/Q2 l/Q3
+      column word qor: q:-  o:y/Q4,169v/Q2  r:l/Q1,r/Q2,t/Q2
+      starts of words: y>171/Q1|r?/Q2|l/Q3 ch>- o>y/Q4|169v/Q2 ch>- q>- d>m/Q1|o/Q3 ch>- r>l/Q1|r/Q2|t/Q2
+      ends of words:   y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 o>y/Q4|169v/Q2 n>-
+
+line  7  sign o    column qor     dsheol okaiin sheodaiin
+    o#1 (at 301) under o of Q1: ring 4 turned +8.7
+      first glyph of the line d: under t/Q1 v/Q3
+      column word qor: q:-  o:o/Q1,170/Q2  r:v/Q1,m/Q2,171/Q2
+      starts of words: d>t/Q1|v/Q3 o>o/Q1|170/Q2 sh>-
+      ends of words:   l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 n>- n>-
+    o#2 (at 99) under o of Q3: ring 4 turned +36.9
+      first glyph of the line d: under y/Q1 169v/Q3
+      column word qor: q:-  o:x/Q1,o/Q3  r:_,170/Q2,l/Q3
+      starts of words: d>y/Q1|169v/Q3 o>x/Q1|o/Q3 sh>-
+      ends of words:   l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 n>- n>-
+
+line  8  sign f    column dary    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+    f#1 (at 17) under o of Q2: ring 4 turned +30.2
+      first glyph of the line t: under r/Q3
+      column word dary: d:171/Q1,p/Q3  a:-  r:_,r?/Q2,o/Q3  y:r/Q2,l/Q3,169v/Q3
+      starts of words: t>r/Q3 d>171/Q1|p/Q3 k>k/Q2 q>- q>- q>- d>171/Q1|p/Q3 o>v/Q1|172/Q2
+      ends of words:   y>r/Q2|l/Q3|169v/Q3 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 n>- s>d/Q2|k/Q3|l/Q1 d>171/Q1|p/Q3
+
+line  9  sign 169  column dary    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+    the sign is not on ring 4
+
+line 10  sign x    column ykeol   qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+    x#1 (at 55) under o of Q2: ring 4 turned -7.7
+      first glyph of the line q: under not on ring 4
+      column word ykeol: y:171/Q1,170/Q2,d/Q3  k:172/Q1  e:-  o:c/Q4,169v/Q2  l:o/Q1,y/Q1,d/Q2,y/Q2,170/Q4
+      starts of words: q>- ch>- sh>- d>m/Q1|l/Q3 ch>- r>l/Q1|r/Q2|r?/Q2 sh>- sh>- ch>- d>m/Q1|l/Q3
+      ends of words:   o>c/Q4|169v/Q2 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 a>- r>l/Q1|r/Q2|r?/Q2 d>m/Q1|l/Q3 r>l/Q1|r/Q2|r?/Q2 y>171/Q1|170/Q2|d/Q3 d>m/Q1|l/Q3
+    x#2 (at 275) under o of Q1: ring 4 turned +34.4
+      first glyph of the line q: under not on ring 4
+      column word ykeol: y:v/Q2,d/Q3,t/Q3  k:m/Q2  e:-  o:x/Q1,172/Q2  l:f/Q1,x/Q2,t/Q2,x/Q3,d/Q1
+      starts of words: q>- ch>- sh>- d>y/Q1|169v/Q3 ch>- r>169v/Q1|170/Q2|l/Q3 sh>- sh>- ch>- d>y/Q1|169v/Q3
+      ends of words:   o>x/Q1|172/Q2 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 a>- r>169v/Q1|170/Q2|l/Q3 d>y/Q1|169v/Q3 r>169v/Q1|170/Q2|l/Q3 y>v/Q2|d/Q3|t/Q3 d>y/Q1|169v/Q3
+
+line 11  sign air  column ykeol   shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+    the sign is not on ring 4
+
+line 12  sign d    column ykeol   qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+    d#1 (at 355) under o of Q1: ring 4 turned -45.5
+      first glyph of the line q: under not on ring 4
+      column word ykeol: y:m/Q1,v/Q2,170/Q2  k:t/Q1  e:-  o:p/Q4,l/Q2  l:t/Q4,f/Q1,170/Q1,f/Q2,x/Q4
+      starts of words: q>- q>- ch>- d>o/Q1|r?/Q2 d>o/Q1|r?/Q2 d>o/Q1|r?/Q2 sh>- ch>- l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 o>p/Q4|l/Q2 o>p/Q4|l/Q2
+      ends of words:   y>m/Q1|v/Q2|170/Q2 r>170/Q4|171/Q1|r/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 n>- l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 r>170/Q4|171/Q1|r/Q2 l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 y>m/Q1|v/Q2|170/Q2
+    d#2 (at 146) under o of Q3: ring 4 turned -10.0
+      first glyph of the line q: under not on ring 4
+      column word ykeol: y:171/Q1,r?/Q2,l/Q3  k:c/Q1  e:-  o:y/Q4,169v/Q2  l:_,y/Q1,l/Q2,y/Q2,170/Q4
+      starts of words: q>- q>- ch>- d>m/Q1|o/Q3 d>m/Q1|o/Q3 d>m/Q1|o/Q3 sh>- ch>- l>_|y/Q1|l/Q2|y/Q2|170/Q4 o>y/Q4|169v/Q2 o>y/Q4|169v/Q2
+      ends of words:   y>171/Q1|r?/Q2|l/Q3 r>l/Q1|r/Q2|t/Q2 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 n>- l>_|y/Q1|l/Q2|y/Q2|170/Q4 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 r>l/Q1|r/Q2|t/Q2 l>_|y/Q1|l/Q2|y/Q2|170/Q4 y>171/Q1|r?/Q2|l/Q3
+
+line 13  sign sh   column saly    ol cheeky daiir chky axor akar ih y daiin
+    the sign is not on ring 4
+
+line 14  sign y    column saly    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+    y#1 (at 32) under o of Q2: ring 4 turned +15.4
+      first glyph of the line p: under not on ring 4
+      column word saly: s:172/Q1,r/Q3,172/Q4  a:-  l:v/Q1,l/Q2,k/Q2,d/Q3,172/Q4  y:o/Q2,c/Q2,m/Q3
+      starts of words: p>- sh>- q>- o>l/Q1|171/Q2 f>y/Q1 ch>- d>r?/Q1|x/Q3 o>l/Q1|171/Q2 o>l/Q1|171/Q2
+      ends of words:   f>y/Q1 n>- r>k/Q1|f/Q2|y/Q2 r>k/Q1|f/Q2|y/Q2 r>k/Q1|f/Q2|y/Q2 y>o/Q2|c/Q2|m/Q3 r>k/Q1|f/Q2|y/Q2 r>k/Q1|f/Q2|y/Q2 m>m/Q1
+    y#2 (at 113) under o of Q3: ring 4 turned +23.3
+      first glyph of the line p: under not on ring 4
+      column word saly: s:o/Q2,x/Q3,_  a:-  l:k/Q1,r/Q2,f/Q2,r/Q3,o/Q1  y:d/Q2,o/Q3,p/Q3
+      starts of words: p>- sh>- q>- o>r/Q1|y/Q2 f>172/Q1 ch>- d>170/Q1|m/Q3 o>r/Q1|y/Q2 o>r/Q1|y/Q2
+      ends of words:   f>172/Q1 n>- r>m/Q1|t/Q2|172/Q2 r>m/Q1|t/Q2|172/Q2 r>m/Q1|t/Q2|172/Q2 y>d/Q2|o/Q3|p/Q3 r>m/Q1|t/Q2|172/Q2 r>m/Q1|t/Q2|172/Q2 m>_
+    y#3 (at 153) under o of Q3: ring 4 turned -16.8
+      first glyph of the line p: under not on ring 4
+      column word saly: s:r?/Q1,y/Q2,t/Q4  a:-  l:172/Q4,171/Q1,o/Q2,171/Q2,t/Q4  y:170/Q1,t/Q2,o/Q3
+      starts of words: p>- sh>- q>- o>171/Q4|f/Q2 f>_ ch>- d>x/Q1|172/Q2 o>171/Q4|f/Q2 o>171/Q4|f/Q2
+      ends of words:   f>_ n>- r>o/Q1|l/Q2|169v/Q2 r>o/Q1|l/Q2|169v/Q2 r>o/Q1|l/Q2|169v/Q2 y>170/Q1|t/Q2|o/Q3 r>o/Q1|l/Q2|169v/Q2 r>o/Q1|l/Q2|169v/Q2 m>l/Q1
+
+line 15  sign f    column salf    dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+    f#1 (at 17) under o of Q2: ring 4 turned +30.2
+      first glyph of the line d: under 171/Q1 p/Q3
+      column word salf: s:d/Q2,k/Q3,l/Q1  a:-  l:m/Q1,x/Q2,169v/Q2,x/Q3,l/Q1  f:o/Q2
+      starts of words: d>171/Q1|p/Q3 sh>- d>171/Q1|p/Q3 ch>- sh>- y>r/Q2|l/Q3|169v/Q3 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 sh>- ch>-
+      ends of words:   y>r/Q2|l/Q3|169v/Q3 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 d>171/Q1|p/Q3 o>v/Q1|172/Q2 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 r>_|r?/Q2|o/Q3 r>_|r?/Q2|o/Q3 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1
+
+line 16  sign f    column salf    dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+    f#1 (at 17) under o of Q2: ring 4 turned +30.2
+      first glyph of the line d: under 171/Q1 p/Q3
+      column word salf: s:d/Q2,k/Q3,l/Q1  a:-  l:m/Q1,x/Q2,169v/Q2,x/Q3,l/Q1  f:o/Q2
+      starts of words: d>171/Q1|p/Q3 sh>- o>v/Q1|172/Q2 sh>- k>k/Q2 ch>- d>171/Q1|p/Q3 f>o/Q2 ch>- a>- r>_|r?/Q2|o/Q3
+      ends of words:   r>_|r?/Q2|o/Q3 y>r/Q2|l/Q3|169v/Q3 r>_|r?/Q2|o/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 r>_|r?/Q2|o/Q3 y>r/Q2|l/Q3|169v/Q3 r>_|r?/Q2|o/Q3 r>_|r?/Q2|o/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3
+
+line 17  sign y    column fary    shor shckheody dal shedy qokor al shes
+    y#1 (at 32) under o of Q2: ring 4 turned +15.4
+      first glyph of the line sh: under not on ring 4
+      column word fary: f:y/Q1  a:-  r:k/Q1,f/Q2,y/Q2  y:o/Q2,c/Q2,m/Q3
+      starts of words: sh>- sh>- d>r?/Q1|x/Q3 sh>- q>- a>- sh>-
+      ends of words:   r>k/Q1|f/Q2|y/Q2 y>o/Q2|c/Q2|m/Q3 l>v/Q1|l/Q2|k/Q2|d/Q3|172/Q4 y>o/Q2|c/Q2|m/Q3 r>k/Q1|f/Q2|y/Q2 l>v/Q1|l/Q2|k/Q2|d/Q3|172/Q4 s>172/Q1|r/Q3|172/Q4
+    y#2 (at 113) under o of Q3: ring 4 turned +23.3
+      first glyph of the line sh: under not on ring 4
+      column word fary: f:172/Q1  a:-  r:m/Q1,t/Q2,172/Q2  y:d/Q2,o/Q3,p/Q3
+      starts of words: sh>- sh>- d>170/Q1|m/Q3 sh>- q>- a>- sh>-
+      ends of words:   r>m/Q1|t/Q2|172/Q2 y>d/Q2|o/Q3|p/Q3 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 y>d/Q2|o/Q3|p/Q3 r>m/Q1|t/Q2|172/Q2 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 s>o/Q2|x/Q3|_
+    y#3 (at 153) under o of Q3: ring 4 turned -16.8
+      first glyph of the line sh: under not on ring 4
+      column word fary: f:_  a:-  r:o/Q1,l/Q2,169v/Q2  y:170/Q1,t/Q2,o/Q3
+      starts of words: sh>- sh>- d>x/Q1|172/Q2 sh>- q>- a>- sh>-
+      ends of words:   r>o/Q1|l/Q2|169v/Q2 y>170/Q1|t/Q2|o/Q3 l>172/Q4|171/Q1|o/Q2|171/Q2|t/Q4 y>170/Q1|t/Q2|o/Q3 r>o/Q1|l/Q2|169v/Q2 l>172/Q4|171/Q1|o/Q2|171/Q2|t/Q4 s>r?/Q1|y/Q2|t/Q4
+
+line 18  sign d    column qotesy  psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+    d#1 (at 355) under o of Q1: ring 4 turned -45.5
+      first glyph of the line p: under not on ring 4
+      column word qotesy: q:-  o:p/Q4,l/Q2  t:k/Q2  e:-  s:k/Q1,169v/Q2,v/Q4  y:m/Q1,v/Q2,170/Q2
+      starts of words: p>- cfh>- sh>- o>p/Q4|l/Q2 q>- y>m/Q1|v/Q2|170/Q2 sh>- sh>- d>o/Q1|r?/Q2
+      ends of words:   y>m/Q1|v/Q2|170/Q2 l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 r>170/Q4|171/Q1|r/Q2
+    d#2 (at 146) under o of Q3: ring 4 turned -10.0
+      first glyph of the line p: under not on ring 4
+      column word qotesy: q:-  o:y/Q4,169v/Q2  t:171/Q2  e:-  s:170/Q1,c/Q2,r?/Q4  y:171/Q1,r?/Q2,l/Q3
+      starts of words: p>- cfh>- sh>- o>y/Q4|169v/Q2 q>- y>171/Q1|r?/Q2|l/Q3 sh>- sh>- d>m/Q1|o/Q3
+      ends of words:   y>171/Q1|r?/Q2|l/Q3 l>_|y/Q1|l/Q2|y/Q2|170/Q4 l>_|y/Q1|l/Q2|y/Q2|170/Q4 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 r>l/Q1|r/Q2|t/Q2
+
+line 19  sign s    column qotesy  sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+    s#1 (at 24) under o of Q2: ring 4 turned +22.9
+      first glyph of the line s: under o/Q2 x/Q3 _
+      column word qotesy: q:-  o:r/Q1,y/Q2  t:d/Q3  e:-  s:o/Q2,x/Q3,_  y:d/Q2,o/Q3,p/Q3
+      starts of words: s>o/Q2|x/Q3|_ o>r/Q1|y/Q2 d>170/Q1|m/Q3 d>170/Q1|m/Q3 d>170/Q1|m/Q3 d>170/Q1|m/Q3 ch>- d>170/Q1|m/Q3 a>- d>170/Q1|m/Q3 d>170/Q1|m/Q3 d>170/Q1|m/Q3
+      ends of words:   r>m/Q1|169v/Q2|172/Q2 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 n>- n>- l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 y>d/Q2|o/Q3|p/Q3 r>m/Q1|169v/Q2|172/Q2 y>d/Q2|o/Q3|p/Q3 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 y>d/Q2|o/Q3|p/Q3 r>m/Q1|169v/Q2|172/Q2
+    s#2 (at 137) under o of Q3: ring 4 turned -1.1
+      first glyph of the line s: under 171/Q1 o/Q3 170/Q4
+      column word qotesy: q:-  o:172/Q4,r?/Q2  t:y/Q2  e:-  s:171/Q1,o/Q3,170/Q4  y:y/Q1,171/Q2,r/Q3
+      starts of words: s>171/Q1|o/Q3|170/Q4 o>172/Q4|r?/Q2 d>169v/Q1|d/Q3 d>169v/Q1|d/Q3 d>169v/Q1|d/Q3 d>169v/Q1|d/Q3 ch>- d>169v/Q1|d/Q3 a>- d>169v/Q1|d/Q3 d>169v/Q1|d/Q3 d>169v/Q1|d/Q3
+      ends of words:   r>r/Q1|x/Q2|170/Q2 l>l/Q1|c/Q1|r/Q2|c/Q2|171/Q4 n>- n>- l>l/Q1|c/Q1|r/Q2|c/Q2|171/Q4 l>l/Q1|c/Q1|r/Q2|c/Q2|171/Q4 y>y/Q1|171/Q2|r/Q3 r>r/Q1|x/Q2|170/Q2 y>y/Q1|171/Q2|r/Q3 l>l/Q1|c/Q1|r/Q2|c/Q2|171/Q4 y>y/Q1|171/Q2|r/Q3 r>r/Q1|x/Q2|170/Q2
+    s#3 (at 282) under o of Q1: ring 4 turned +27.4
+      first glyph of the line s: under l/Q2 k/Q3 o/Q1
+      column word qotesy: q:-  o:v/Q1,c/Q2  t:r/Q3  e:-  s:l/Q2,k/Q3,o/Q1  y:r/Q2,l/Q3,169v/Q3
+      starts of words: s>l/Q2|k/Q3|o/Q1 o>v/Q1|c/Q2 d>171/Q1|p/Q3 d>171/Q1|p/Q3 d>171/Q1|p/Q3 d>171/Q1|p/Q3 ch>- d>171/Q1|p/Q3 a>- d>171/Q1|p/Q3 d>171/Q1|p/Q3 d>171/Q1|p/Q3
+      ends of words:   r>f/Q1|t/Q2|172/Q2 l>k/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 n>- n>- l>k/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 l>k/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 r>f/Q1|t/Q2|172/Q2 y>r/Q2|l/Q3|169v/Q3 l>k/Q1|v/Q2|169v/Q2|v/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 r>f/Q1|t/Q2|172/Q2
+
+line 20  sign f    column qotesy  tosheo qokaldy oky ol kcheeky qoky dary okees oly
+    f#1 (at 17) under o of Q2: ring 4 turned +30.2
+      first glyph of the line t: under r/Q3
+      column word qotesy: q:-  o:v/Q1,172/Q2  t:r/Q3  e:-  s:d/Q2,k/Q3,l/Q1  y:r/Q2,l/Q3,169v/Q3
+      starts of words: t>r/Q3 q>- o>v/Q1|172/Q2 o>v/Q1|172/Q2 k>k/Q2 q>- d>171/Q1|p/Q3 o>v/Q1|172/Q2 o>v/Q1|172/Q2
+      ends of words:   o>v/Q1|172/Q2 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 s>d/Q2|k/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3
+
+line 21  sign c    column ykaly   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+    c#1 (at 10) under o of Q2: ring 4 turned +37.2
+      first glyph of the line t: under x/Q3
+      column word ykaly: y:x/Q2,r/Q3,r?/Q3  k:f/Q2  a:-  l:f/Q1,k/Q2,r?/Q2,k/Q3,r/Q1  y:x/Q2,r/Q3,r?/Q3
+      starts of words: t>x/Q3 k>f/Q2 ch>- k>f/Q2 sh>- sh>- ch>- sh>- sh>- k>f/Q2 d>y/Q1|169v/Q3
+      ends of words:   y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3
+
+line 22  sign 172  column ykaly   saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+    the sign is not on ring 4
+
+line 23  sign x    column doly    sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+    x#1 (at 55) under o of Q2: ring 4 turned -7.7
+      first glyph of the line s: under 170/Q1 172/Q2 r?/Q4
+      column word doly: d:m/Q1,l/Q3  o:c/Q4,169v/Q2  l:o/Q1,y/Q1,d/Q2,y/Q2,170/Q4  y:171/Q1,170/Q2,d/Q3
+      starts of words: s>170/Q1|172/Q2|r?/Q4 o>c/Q4|169v/Q2 y>171/Q1|170/Q2|d/Q3 sh>- o>c/Q4|169v/Q2 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 ch>- ch>- ch>-
+      ends of words:   y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 d>m/Q1|l/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3
+    x#2 (at 275) under o of Q1: ring 4 turned +34.4
+      first glyph of the line s: under d/Q2 m/Q3 l/Q1
+      column word doly: d:y/Q1,169v/Q3  o:x/Q1,172/Q2  l:f/Q1,x/Q2,t/Q2,x/Q3,d/Q1  y:v/Q2,d/Q3,t/Q3
+      starts of words: s>d/Q2|m/Q3|l/Q1 o>x/Q1|172/Q2 y>v/Q2|d/Q3|t/Q3 sh>- o>x/Q1|172/Q2 l>f/Q1|x/Q2|t/Q2|x/Q3|d/Q1 l>f/Q1|x/Q2|t/Q2|x/Q3|d/Q1 ch>- ch>- ch>-
+      ends of words:   y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 l>f/Q1|x/Q2|t/Q2|x/Q3|d/Q1 d>y/Q1|169v/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3
+
+line 24  sign o    column saiin   ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+    o#1 (at 301) under o of Q1: ring 4 turned +8.7
+      first glyph of the line y: under 172/Q1 y/Q2 x/Q3
+      column word saiin: s:c/Q1,d/Q3,y/Q4  a:-  ii:-  n:-
+      starts of words: y>172/Q1|y/Q2|x/Q3 q>- q>- q>- ch>- sh>- d>t/Q1|v/Q3 ch>- ch>- d>t/Q1|v/Q3
+      ends of words:   d>t/Q1|v/Q3 d>t/Q1|v/Q3 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 y>172/Q1|y/Q2|x/Q3 o>o/Q1|170/Q2 r>v/Q1|m/Q2|171/Q2
+    o#2 (at 99) under o of Q3: ring 4 turned +36.9
+      first glyph of the line y: under x/Q2 r/Q3 r?/Q3
+      column word saiin: s:r/Q2,p/Q3,d/Q1  a:-  ii:-  n:-
+      starts of words: y>x/Q2|r/Q3|r?/Q3 q>- q>- q>- ch>- sh>- d>y/Q1|169v/Q3 ch>- ch>- d>y/Q1|169v/Q3
+      ends of words:   d>y/Q1|169v/Q3 d>y/Q1|169v/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 y>x/Q2|r/Q3|r?/Q3 o>x/Q1|o/Q3 r>_|170/Q2|l/Q3
+
+line 25  sign 172  column saiin   ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+    the sign is not on ring 4
+
+line 26  sign l    column saiin   tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+    l#1 (at 315) under o of Q1: ring 4 turned -5.9
+      first glyph of the line t: under 171/Q2
+      column word saiin: s:170/Q1,172/Q2,170/Q4  a:-  ii:-  n:-
+      starts of words: t>171/Q2 sh>- o>c/Q4|t/Q2 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 o>c/Q4|t/Q2 a>- a>- o>c/Q4|t/Q2 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 sh>- r>d/Q1|v/Q2|r?/Q2 o>c/Q4|t/Q2
+      ends of words:   o>c/Q4|t/Q2 r>d/Q1|v/Q2|r?/Q2 y>171/Q1|170/Q2|d/Q3 s>170/Q1|172/Q2|170/Q4 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 r>d/Q1|v/Q2|r?/Q2 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 r>d/Q1|v/Q2|r?/Q2 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4
+    l#2 (at 38) under o of Q2: ring 4 turned +9.0
+      first glyph of the line t: under 172/Q2
+      column word saiin: s:c/Q1,d/Q3,y/Q4  a:-  ii:-  n:-
+      starts of words: t>172/Q2 sh>- o>o/Q1|170/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 o>o/Q1|170/Q2 a>- a>- o>o/Q1|170/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 sh>- r>v/Q1|m/Q2|171/Q2 o>o/Q1|170/Q2
+      ends of words:   o>o/Q1|170/Q2 r>v/Q1|m/Q2|171/Q2 y>172/Q1|y/Q2|x/Q3 s>c/Q1|d/Q3|y/Q4 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 r>v/Q1|m/Q2|171/Q2 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 r>v/Q1|m/Q2|171/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4
+    l#3 (at 62) under o of Q2: ring 4 turned -14.9
+      first glyph of the line t: under 170/Q2
+      column word saiin: s:r?/Q1,y/Q2,t/Q4  a:-  ii:-  n:-
+      starts of words: t>170/Q2 sh>- o>171/Q4|f/Q2 l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4 o>171/Q4|f/Q2 a>- a>- o>171/Q4|f/Q2 l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4 sh>- r>o/Q1|d/Q2|169v/Q2 o>171/Q4|f/Q2
+      ends of words:   o>171/Q4|f/Q2 r>o/Q1|d/Q2|169v/Q2 y>170/Q1|r?/Q2|o/Q3 s>r?/Q1|y/Q2|t/Q4 l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4 r>o/Q1|d/Q2|169v/Q2 y>170/Q1|r?/Q2|o/Q3 y>170/Q1|r?/Q2|o/Q3 y>170/Q1|r?/Q2|o/Q3 y>170/Q1|r?/Q2|o/Q3 r>o/Q1|d/Q2|169v/Q2 l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4
+    l#4 (at 128) under o of Q3: ring 4 turned +7.8
+      first glyph of the line t: under 172/Q2
+      column word saiin: s:y/Q1,d/Q3,y/Q4  a:-  ii:-  n:-
+      starts of words: t>172/Q2 sh>- o>o/Q1|170/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 o>o/Q1|170/Q2 a>- a>- o>o/Q1|170/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 sh>- r>v/Q1|k/Q2|171/Q2 o>o/Q1|170/Q2
+      ends of words:   o>o/Q1|170/Q2 r>v/Q1|k/Q2|171/Q2 y>172/Q1|y/Q2|x/Q3 s>y/Q1|d/Q3|y/Q4 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 r>v/Q1|k/Q2|171/Q2 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 r>v/Q1|k/Q2|171/Q2 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4
+    l#5 (at 286) under o of Q1: ring 4 turned +23.2
+      first glyph of the line t: under d/Q3
+      column word saiin: s:o/Q2,x/Q3,_  a:-  ii:-  n:-
+      starts of words: t>d/Q3 sh>- o>r/Q1|y/Q2 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 o>r/Q1|y/Q2 a>- a>- o>r/Q1|y/Q2 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 sh>- r>m/Q1|169v/Q2|172/Q2 o>r/Q1|y/Q2
+      ends of words:   o>r/Q1|y/Q2 r>m/Q1|169v/Q2|172/Q2 y>d/Q2|o/Q3|p/Q3 s>o/Q2|x/Q3|_ l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1 r>m/Q1|169v/Q2|172/Q2 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 y>d/Q2|o/Q3|p/Q3 r>m/Q1|169v/Q2|172/Q2 l>k/Q1|r/Q2|f/Q2|r/Q3|o/Q1
+
+line 27  sign r    column qokal   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+    r#1 (at 323) under o of Q1: ring 4 turned -13.9
+      first glyph of the line d: under k/Q1 172/Q2
+      column word qokal: q:-  o:171/Q4,f/Q2  k:c/Q1  a:-  l:172/Q4,171/Q1,o/Q2,171/Q2,r?/Q4
+      starts of words: d>k/Q1|172/Q2 sh>- q>- q>- l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4 q>- sh>- q>- o>171/Q4|f/Q2
+      ends of words:   n>- l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4 y>170/Q1|r?/Q2|l/Q3 y>170/Q1|r?/Q2|l/Q3 y>170/Q1|r?/Q2|l/Q3 y>170/Q1|r?/Q2|l/Q3 y>170/Q1|r?/Q2|l/Q3 l>172/Q4|171/Q1|o/Q2|171/Q2|r?/Q4 y>170/Q1|r?/Q2|l/Q3
+    r#2 (at 70) under o of Q2: ring 4 turned -22.4
+      first glyph of the line d: under v/Q1 c/Q2
+      column word qokal: q:-  o:170/Q4,k/Q2  k:171/Q1  a:-  l:c/Q4,170/Q1,172/Q1,170/Q2,_
+      starts of words: d>v/Q1|c/Q2 sh>- q>- q>- l>c/Q4|170/Q1|172/Q1|170/Q2|_ q>- sh>- q>- o>170/Q4|k/Q2
+      ends of words:   n>- l>c/Q4|170/Q1|172/Q1|170/Q2|_ y>r?/Q1|169v/Q2|172/Q2 y>r?/Q1|169v/Q2|172/Q2 y>r?/Q1|169v/Q2|172/Q2 y>r?/Q1|169v/Q2|172/Q2 y>r?/Q1|169v/Q2|172/Q2 l>c/Q4|170/Q1|172/Q1|170/Q2|_ y>r?/Q1|169v/Q2|172/Q2
+    r#3 (at 106) under o of Q3: ring 4 turned +30.1
+      first glyph of the line d: under 171/Q1 p/Q3
+      column word qokal: q:-  o:v/Q1,172/Q2  k:k/Q2  a:-  l:m/Q1,x/Q2,169v/Q2,x/Q3,l/Q1
+      starts of words: d>171/Q1|p/Q3 sh>- q>- q>- l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 q>- sh>- q>- o>v/Q1|172/Q2
+      ends of words:   n>- l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 y>r/Q2|l/Q3|169v/Q3 l>m/Q1|x/Q2|169v/Q2|x/Q3|l/Q1 y>r/Q2|l/Q3|169v/Q3
+
+line 28  sign t    column qokal   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+    t#1 (at 122) under o of Q3: ring 4 turned +14.6
+      first glyph of the line q: under not on ring 4
+      column word qokal: q:-  o:l/Q1,171/Q2  k:r/Q2  a:-  l:v/Q1,l/Q2,k/Q2,l/Q3,172/Q4
+      starts of words: q>- a>- o>l/Q1|171/Q2 q>- ch>- y>o/Q2|c/Q2|k/Q3 ch>- sh>- q>- l>v/Q1|l/Q2|k/Q2|l/Q3|172/Q4
+      ends of words:   y>o/Q2|c/Q2|k/Q3 r>x/Q1|f/Q2|y/Q2 l>v/Q1|l/Q2|k/Q2|l/Q3|172/Q4 l>v/Q1|l/Q2|k/Q2|l/Q3|172/Q4 y>o/Q2|c/Q2|k/Q3 y>o/Q2|c/Q2|k/Q3 y>o/Q2|c/Q2|k/Q3 y>o/Q2|c/Q2|k/Q3 y>o/Q2|c/Q2|k/Q3 y>o/Q2|c/Q2|k/Q3
+
+line 29  sign o    column qolsa   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+    o#1 (at 301) under o of Q1: ring 4 turned +8.7
+      first glyph of the line d: under t/Q1 v/Q3
+      column word qolsa: q:-  o:o/Q1,170/Q2  l:r/Q1,o/Q2,x/Q2,o/Q3,c/Q4  s:c/Q1,d/Q3,y/Q4  a:-
+      starts of words: d>t/Q1|v/Q3 a>- sh>- l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 ch>- sh>- d>t/Q1|v/Q3 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4
+      ends of words:   r>v/Q1|m/Q2|171/Q2 n>- l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 y>172/Q1|y/Q2|x/Q3 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 l>r/Q1|o/Q2|x/Q2|o/Q3|c/Q4 n>-
+    o#2 (at 99) under o of Q3: ring 4 turned +36.9
+      first glyph of the line d: under y/Q1 169v/Q3
+      column word qolsa: q:-  o:x/Q1,o/Q3  l:f/Q1,k/Q2,r?/Q2,k/Q3,r/Q1  s:r/Q2,p/Q3,d/Q1  a:-
+      starts of words: d>y/Q1|169v/Q3 a>- sh>- l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 ch>- sh>- d>y/Q1|169v/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1
+      ends of words:   r>_|170/Q2|l/Q3 n>- l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 y>x/Q2|r/Q3|r?/Q3 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 l>f/Q1|k/Q2|r?/Q2|k/Q3|r/Q1 n>-
+
+line 30  sign x    column qolsa   sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+    x#1 (at 55) under o of Q2: ring 4 turned -7.7
+      first glyph of the line sh: under not on ring 4
+      column word qolsa: q:-  o:c/Q4,169v/Q2  l:o/Q1,y/Q1,d/Q2,y/Q2,170/Q4  s:170/Q1,172/Q2,r?/Q4  a:-
+      starts of words: sh>- o>c/Q4|169v/Q2 l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 o>c/Q4|169v/Q2 p>- k>172/Q1 q>- cph>-
+      ends of words:   l>o/Q1|y/Q1|d/Q2|y/Q2|170/Q4 y>171/Q1|170/Q2|d/Q3 n>- y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3 y>171/Q1|170/Q2|d/Q3
+    x#2 (at 275) under o of Q1: ring 4 turned +34.4
+      first glyph of the line sh: under not on ring 4
+      column word qolsa: q:-  o:x/Q1,172/Q2  l:f/Q1,x/Q2,t/Q2,x/Q3,d/Q1  s:d/Q2,m/Q3,l/Q1  a:-
+      starts of words: sh>- o>x/Q1|172/Q2 l>f/Q1|x/Q2|t/Q2|x/Q3|d/Q1 o>x/Q1|172/Q2 p>- k>m/Q2 q>- cph>-
+      ends of words:   l>f/Q1|x/Q2|t/Q2|x/Q3|d/Q1 y>v/Q2|d/Q3|t/Q3 n>- y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3 y>v/Q2|d/Q3|t/Q3
+
+line 31  sign p    column qolsa   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+    the sign is not on ring 4
+
+line 32  sign d    column raral   lchey lkeedy chety shekaly shckhar
+    d#1 (at 355) under o of Q1: ring 4 turned -45.5
+      first glyph of the line l: under t/Q4 f/Q1 170/Q1 f/Q2 x/Q4
+      column word raral: r:170/Q4,171/Q1,r/Q2  a:-  r:170/Q4,171/Q1,r/Q2  a:-  l:t/Q4,f/Q1,170/Q1,f/Q2,x/Q4
+      starts of words: l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 l>t/Q4|f/Q1|170/Q1|f/Q2|x/Q4 ch>- sh>- sh>-
+      ends of words:   y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 y>m/Q1|v/Q2|170/Q2 r>170/Q4|171/Q1|r/Q2
+    d#2 (at 146) under o of Q3: ring 4 turned -10.0
+      first glyph of the line l: under _ y/Q1 l/Q2 y/Q2 170/Q4
+      column word raral: r:l/Q1,r/Q2,t/Q2  a:-  r:l/Q1,r/Q2,t/Q2  a:-  l:_,y/Q1,l/Q2,y/Q2,170/Q4
+      starts of words: l>_|y/Q1|l/Q2|y/Q2|170/Q4 l>_|y/Q1|l/Q2|y/Q2|170/Q4 ch>- sh>- sh>-
+      ends of words:   y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 y>171/Q1|r?/Q2|l/Q3 r>l/Q1|r/Q2|t/Q2

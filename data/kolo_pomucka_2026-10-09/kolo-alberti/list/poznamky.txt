@@ -1,0 +1,207 @@
+# List f66r jako zadání s řešením: poznámky (noc na 9. 10. 2026)
+
+Směr: co je list naproti kolu v Albertiho rámci. Hrála jsem s kolem v kódu a tvary si vyřezávala ze skenů `data/scans/f66r.jpg`, `f57v.jpg` a `f49v.jpg`. Proti náhodě se neměřilo nic; čísla jsou „sedí u k z n“ a u čtyř her stojí vedle nich, kolik dá totéž pravidlo, když na znaku nezáleží, nebo na obyčejných slovech listu. Do repozitáře jsem nezapsala nic, všechno je v téhle složce.
+
+**Jednou větou:** list jako Albertiho cvičení doslova nevyšel (znak řádku není nastavení kotouče ani adresa na řadě); zbyly malé pravidelnosti viděné na skenu, žádná z nich nedělá slovo: slova sloupce jsou běhy sousedních znaků čtvrtého prstence, číslovaný znak jde s prvním slovem na `-aiin`/`-aiir`, znak `r` jde na obou listech s `t` a `cth`, a oba znaky `t` ohraničují jediný úsek listu, kde převažuje `t`.
+
+## Co je na skenech jinak, než jak s tím počítá stránka
+
+- **Dva „osamělé“ znaky sloupce nejsou osamělé, stojí po dvou u jednoho řádku.** `o` stojí nad účařím prvního řádku čtvrtého odstavce (řádek 18) a `d` těsně pod ním; `t` stojí patou na účaří řádku 24 a `o` je vmáčknuté mezi řádky 24 a 25 (`pravitko_3.jpg`, `pravitko_4.jpg`). Řádek 18 má tedy dvojici `o` `d`, řádek 24 dvojici `t` `o`. V pátém odstavci je znaků 13 na 12 řádků a od řádku 26 dolů stojí znaky o 25 až 45 bodů skenu výš než řádek, ke kterému je stránka počítá.
+- **Sloupec má 34 znaků, tedy dvakrát 17, a půlí se přesně na konci třetího odstavce:** prvních 17 znaků patří odstavcům 1 až 3 (7 + 6 + 4), druhých 17 začíná tím `o` nad čtvrtým odstavcem. Řádků bez slova v levém sloupci je taky 17 (32 − 15). Co s tím, nevím; když se znak na i-tém místě půlky položí proti i-tému místu řady, nevyjde nic.
+- **`s` sloupce na výřezech není dvanácté místo řady.** Znak u řádků 3 a 19 je háček s esovitým ocasem, jako samostatné `s` třetího a čtvrtého prstence; dvanácté místo řady má pod háčkem rovný šikmý tah doleva (`arch_s_air.jpg`, `pravitko_1.jpg`). `sh` je osamělé `sh` prvního a třetího prstence, `air` je na kole jen v nápisu středu `oparairdly` a jako dvojice `a` `r` v prvním prstenci. Pět znaků sloupce z 34 tedy v řadě není (`s` 2×, `sh` 2×, `air`) a všech pět stojí na kole mezi značkami prstenců nebo ve středu. Pro Albertiho první metodu (znak řádku je písmeno pevného kotouče) je to pět znaků, které do ní nepatří.
+- **V textu řádku 13 stojí zvláštní `sh`:** přepis má `akar,{i'h},y.daiin`. Na skenu je to hranatá lavice s odtrženým háčkem nad ní, stejná vada jako u osamělého `{ch'}` třetího prstence (`f66r_r13_glyf.jpg`, `arch_s_y_daiin.jpg`). Řádek končí volně psaným `akar` `sh` `y` `daiin`; na kole stojí na jednom paprsku dvakrát `s` `y` a za ním `daiir` (první prstenec) a `chedaiin` (třetí). Ve sloupci stojí u téhož řádku `sh` a hned pod ním `y`. Může to být i jedno slovo `akarshy` (řádek 19 má `dolarshy`); mezery jsou na hraně.
+- **`x` v textu listu stojí tam, kde jinde `k`:** `axor` hned vedle `akar` (řádek 13) a `chxar` (řádek 16; `chkar` je běžné slovo). V řadě je `x` šesté místo, `k` sedmé.
+- **List začíná i končí slovy začátku kola.** První řádek má první tři slova třetího prstence (T3); popisek dole `otcheo,daiin chty ykees,cheg` má `daiin`, `otcheo` (kolo `ofchey`) a `ykees` (kolo `okees`). To druhé je volná podoba, ne shoda.
+
+## Kandidáti
+
+### K1. Slovo sloupce je běh sousedních znaků čtvrtého prstence, přepsaný pravidlem o `l` a `r`
+
+**Kroky.**
+
+1. Polož prst na čtvrtý prstenec tam, kde stojí dva až čtyři samostatné znaky vedle sebe.
+2. Vezmi je, v pořadí, jaké chceš; `ar`, `dar`, `aiin` ber celé.
+3. Před `l` nebo `r` uvnitř slova napiš `a` (někdy `o`), před `o` na začátku `q`.
+4. Vedle slova poznamenej, co z toho místa zbylo, nebo znak řady nad ním.
+
+**Příklad.** Na 86° až 115° stojí ve čtvrtém prstenci za sebou `ar` `o` `r?` `y`. `r` + `ar` + `y` je `rary`; vedle slova stojí `y` a `o`, tedy oba zbylé kusy toho běhu. Na 30° až 49° stojí `y` `l` `k`: `y` + `k` + `a`·`l` + `y` je `ykaly`; vedle stojí `c` a 172 a to jsou znaky řady přesně nad tím `l` (33° až 43°). Na 13° až 41° stojí `f` `s` `y` `l`: `saly` a `salf`. Na 272° až 302° stojí `x` `s` `l` `o`: pozpátku `o` `l` `s`, `qolsa`, a vedle slova stojí `o` a `x`.
+
+**Kde sedí.**
+
+- **T1:** slovo se dá složit z okna nejvýš o položku delšího, než kolik má kusů, u 9 slov z 15; u slov o třech kusech 6 z 8 (`rary`, `saly`, `salf`, `qolsa`, `raral`, `ykaly`). Stejně stavěná slova z textu listu (jen znaky čtvrtého prstence, `a`, `o`, `q`, `y`): 16 z 54, o třech kusech 4 z 29 (`hra5_okna_prstence4_run.txt`, `hra7_pocty_run.txt`).
+- **Znaky vedle slova:** 13 z 34 stojí v okně slova, další 3 jsou znak řady nad oknem.
+- **Slova sloupce nemají `ch` ani `sh` ani jednou** a kromě `a`, `q`, dvou `e` a `aiin` jsou celá ze znaků, které čtvrtý prstenec nese samostatně.
+
+**Kde nesedí.** `fary` (okno 10), `qokal` (7), `ykeol` (9), `qotesy` (6), `doly` (7), `saiin` (6); 18 znaků z 34 není v okně ani nad ním; pořadí kusů v běhu je volné, takže zpátky se to číst nedá. T2 až T6 nic: slova kola a textu mají `ch`, `sh` a `e`, která na prstenci nejsou.
+
+**Kolik z toho nese jen zásoba písmen.** Čtvrtý prstenec opakuje právě ta písmena, ze kterých slova sloupce jsou (`l` 5×, `r`, `s`, `y` 3×), takže krátké okno je laciné. Položky prstence jsem šestkrát schválně přerovnala (liché a pak sudé, půlky prokládané, krok po pěti, sedmi, jedenácti a třinácti položkách; zásoba stejná, sousedství jiné): těsné okno má pak 3 až 7 slov z 15 a u slov o třech kusech 1 až 4 z 8, proti 9 a 6 na prstenci, jak je nakreslený (`hra8_okna_spatne_poradi_run.txt`). Pořadí na prstenci tedy něco přidává, ale zhruba polovinu shody dá zásoba sama.
+
+**Co by ho zabilo.** Stačilo by, aby dvě tři další přerovnání daly 9 z 15; zkoušela jsem jich šest. A že se to nedá číst zpátky: z jednoho místa prstence jde složit víc slov a nic neříká, které.
+
+**Síla:** opakuje se, na jednom listu.
+
+### K2. Znak `r` (a jeho „dvojka“) před řádkem jde s `t` a `cth`, znak `o` s `k` a `ckh`
+
+**Kroky.**
+
+1. Podívej se na znak před řádkem.
+2. Je-li to `r` nebo dvojka, piš v řádku vysoký znak jako `t` a lavici s ním jako `cth`.
+3. Je-li to `o`, piš `k` a `ckh`.
+4. U ostatních znaků nevím.
+
+**Příklad.** f49v, řádek 3 (znak `r`): `chotchy chcthy cthey koddy`, `t` ve 3 ze 4. Řádek 2 (znak `o`): `qokchy qokchod sho ckhy`, `t` v 0 ze 3. f66r, řádek 27 (znak `r`): `daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy`, `t` ve 4 ze 6 a dvě `cth`, nejvíc na listu.
+
+**Kde sedí.**
+
+- **T5:** všechny tři řádky se třetím znakem šestice (`r`, pak dvakrát dvojka) mají `cth`, 3 ze 3, a nesou 4 z 5 `cth` celé stránky; `t` v 7 z 9 vysokých znaků. Řádky se znakem `o`: `ckh` ve 2 ze 3, `k` v 5 ze 6.
+- **T1:** `r` 1 z 1 (řádek 27). `o` u řádků 2, 7 a 29: `k` v 10 z 10.
+
+**Kde nesedí.** Ostatní znaky nic: `y` má na f66r řádek samých `k` (5) i řádek bez `k` (14); 172 má řádek 22 s `k` a řádek 25 s `t`; `s` u řádku 3 má `t` v 1 ze 6. `k` je na obou listech častější (f66r 102 ze 142, f49v 41 ze 66), takže `o` s `k` skoro nic neříká; nese to jen `r`, čtyři řádky. Slovo z toho nevznikne.
+
+**Co by ho zabilo.** Na f49v je pět `cth`; stačí jedno jiné čtení. Jestli je znak u řádku 27 f66r `r` čtvrtého místa, nebo dvojka dvanáctého, jsem z výřezu nerozhodla. Jiný list se znaky před řádky v knize není, takže další zkouška chybí.
+
+**Síla:** opakuje se (dva listy, čtyři řádky, vybráno po prohlédnutí).
+
+### K3. Číslovaný znak před řádkem: řádek začne slovem na `-aiin` nebo `-aiir`
+
+**Kroky.**
+
+1. Je-li znakem řádku číslo (169, 172), napiš jako první slovo `…aiin` nebo `…aiir`.
+2. Teprve pak piš dál.
+3. Čtenář první slovo po čísle přeskočí (u Albertiho písmena pod čísly sama nic neznamenají).
+
+**Příklad.** Třetí prstenec: `dal` `172` `daiin` `aiin`. List: řádek 22 (172) začíná `saiir`, řádek 25 (195, čteno 172) `ydaiin`, řádek 9 (169) `dsholdaiir`.
+
+**Kde sedí.** T1: 3 ze 3 řádků s číslovaným znakem; takhle začíná 8 řádků z 32. T2: jediná číslovaná značka `172` má za sebou `daiin`. K tomu slovo sloupce `saiin` má vedle sebe 172 a v prvním prstenci stojí `saiin` nad 172 řady.
+
+**Kde nesedí.** T5: znak 164 na f49v má řádek `dcho d chol…`, 0 z 1. Na kole stojí slova s `aii` pod číslovaným znakem řady nebo nad ním 4krát z 8, tolik dá i rozložení bez pravidla. `vo` třetího prstence, které stránka čte jako `v` a smyčku 169, má za sebou `tchor`. Řádky 1, 2, 19, 27 a 31 začínají stejně a číslo u sebe nemají. Znak u řádku 9 je tvarem bližší 170 (směr „ram“).
+
+**Co by ho zabilo.** `daiin` je nejčastější slovo knihy; tři řádky se trefit dají. Čtvrtý řádek s číslem bez takového slova už na f49v je.
+
+**Síla:** opakuje se (list a jedna položka kola).
+
+### K4. Dva znaky u jednoho řádku jsou značková dvojice jako na kole
+
+**Kroky.**
+
+1. Stojí-li před řádkem dva znaky, ber je jako dvojici z prstenců.
+2. Slovo: `o` dopředu, vysoký znak (`k`, nebo ten ze dvojice), `e` nebo `ee`, na konec `o` a souhláska.
+
+**Příklad.** Kolo: `o` `d` → `o` + `kee` + `od`. List, řádek 24 se znaky `t` `o`: `ysheeod qoteeod qotol`, tedy `o` + `tee` + `od` a `o` + `t` + `ol`. Řádek 18 se znaky `o` `d`: `okeody`.
+
+**Kde sedí.** T1: oba řádky se dvěma znaky nesou slovo tvaru `o…od`, 2 ze 2; takové slovo má 7 řádků z 32. Slova na `-eeod` bez `y` jsou na listu jen dvě a obě stojí v řádku 24. T2: 2 z 20.
+
+**Kde nesedí.** Že znaky patří po dvou k řádkům 18 a 24, je moje čtení skenu. Slova na `-od` nebo `-ody` stojí v 17 řádcích z 32. Slova sloupce takhle nevzniknou (0 z 15).
+
+**Co by ho zabilo.** Jiné přiřazení znaků k řádkům; nebo první další `o…od` v řádku, kde dvojice nestojí, a těch je pět.
+
+**Síla:** jedno místo.
+
+### K5. `t` před řádkem přepíná mezi `k` a `t`
+
+**Kroky.**
+
+1. Píšu `k`.
+2. Když před řádek napíšu `t`, píšu od toho řádku `t` (a `cth`) místo `k`.
+3. Dalším `t` se vracím ke `k`.
+
+**Příklad.** Pátý odstavec listu: řádky 21 až 23 mají `t` ve 4 ze 14 vysokých znaků, řádky 24 až 27 v 15 z 22 (25 až 27 ve 13 ze 17), řádek 28 v 0 ze 6 a řádky 28 až 32 v 5 z 20. První `t` sloupce stojí patou na účaří řádku 24, druhé na účaří řádku 28.
+
+**Kde sedí.** T1: oba znaky `t`, 2 ze 2, jeden úsek.
+
+**Kde nesedí.** Řádek 24 sám má `t` ve 2 z 5, stejně jako řádek 23. `f` a `p` takhle nefungují: znak `f` stojí u řádků 8, 15, 16 a 20 a úsek s `f` (řádky 14 až 21, směr „čtvrtina“) jimi ohraničený není; `p` u řádku 31 nic. Na f49v znak `k` (řádky 7 a 25) nic neohraničuje. Řádky 4 a 14 jsou řádky s `t` bez znaku.
+
+**Co by ho zabilo.** Je to jeden úsek a dva znaky; druhý takový na listu není.
+
+**Síla:** jedno místo.
+
+### K6. Albertiho první a druhá metoda doslova
+
+**Kroky.** První metoda: index je značka `v` čtvrtého prstence, znak řádku je znak řady, pod který se otočí. Druhá: index je `o` řady, znak řádku se najde na čtvrtém prstenci a otočí pod něj. Pak se čte, co stojí pod čím.
+
+**Příklad.** Řádek 9, znak 169: `v` pod 169 je otočení o 49,6°; první znak řádku `d` pak stojí pod 172 a pod 170.
+
+**Kde sedí.** Nikde, co by šlo říct jako pravidlo. První znak řádku padne pod číslovaný znak u 8 z 18 řádků, jejichž první znak na prstenci je; při dvou až pěti místech každého znaku a čtyřech číslech ze sedmnácti je to tolik, kolik vyjde samo.
+
+**Kde nesedí.** Čtvrtý prstenec má 35 položek na 68 míst řady a `l` pětkrát, `y`, `s`, `r` třikrát; otočení o 2° změní, co stojí pod čím (`hra1_index_v_run.txt`). U druhé metody má znak řádku jedno až pět míst a každé dá jiné nastavení.
+
+**Síla:** nic.
+
+### K7. Znak řádku je adresa: řádek vychází z místa řady pod svým znakem
+
+**Kroky.** Najdi znak řádku v řadě; první slovo řádku je položka prstence 1, 3 nebo 4 pod ním.
+
+**Příklad.** Řádek 10, znak `x`: první slovo `qo,cheky`, a `sheky` stojí ve čtvrtém prstenci pod `r` `v` `x` čtvrté čtvrtiny.
+
+**Kde sedí.** T1: první slovo, které má položku na kole (přísně: po sloučení volných tvarů nejvýš o glyf vedle), stojí pod znakem svého řádku nebo vedle u 14 řádků z 27. Kdyby na znaku nezáleželo, vyšlo by to asi 14,8krát (`hra2_kde_lezi_radek_run.txt`).
+
+**Síla:** nic. Je to pokus 7 hlavní relace zopakovaný s přísnější shodou, se stejným koncem.
+
+## Tvar na kole → tvar na listu (bod c)
+
+Slovo listu beru za slovo kola jen přísně (sloučené volné tvary, pak shoda). Takových slov je na listu přes sto, protože `okey`, `otey` a `okeey` kola jsou po sloučení jedno slovo s `okedy`, `qokeedy`, `oteedy` listu (`hra6_prepis_kolo_list_run.txt`).
+
+| co se mění | příklad kolo → list | čím se to řídí |
+|---|---|---|
+| `q` před `o` | `oteeody` → `qokeeody`, `okal` → `qokal`, `opaiin` → `qopaiin`, `otal` → `qotal` | slovem před ním: po slově na `-y` má `q` 17 z 24, po jiném 5 ze 14 |
+| `ey` → `edy`, `eedy` | `otey` → `oteedy`, `ofchey` → `opchedy` | ničím, co vidím; `otey` stojí beze změny v řádku 26 a `okeey` v řádku 9 |
+| `f` → `p` | `ofchey` → `opchedy` | úsekem listu (směr „čtvrtina“), ne znakem |
+| `k` ↔ `t` | `oteeody` → `qokeeody`, `okeeod` → `qoteeod`, `karody` → `ytarody` | oběma směry; úsekem řádků (K5), ne znakem |
+| `n` → `r` | `chedaiin` → `chedaiir`, `saiin` → `saiir`, `sair` | `sair` a `saiir` začínají druhé řádky odstavců 1, 4 a 5 |
+| značka a slovo srostou | `sh` `ofol` → `shofol` | – |
+| vysoký znak nebo `y`, `d`, `s` vpředu | `daiin` → `pdaiin`, `ydaiin` | začátkem řádku a odstavce |
+
+**Znak řádku ani slovo sloupce ty změny neřídí.** Totéž slovo kola má v jednom řádku dvě podoby (`okal` a `qokal` v řádku 2, `qokeeody` a `qokeody` v řádku 5) a pod jedním znakem různé (`oteedy` i `oteey` pod `x`, `ydaiin` i `daiin` pod 172). Řídí je sousední slovo (šev) a místo v řádku. Stejné úpravy by dělal i písař, který slova z kola opisuje a obměňuje; ze samotných dvojic se to od šifry rozeznat nedá.
+
+## Kudy pokračuje první řádek (bod b)
+
+- **Po třetím slově po třetím prstenci nejde.** Když se dvojice značek počítají za jednu jednotku, má první čtvrtina třetího prstence s prvním slovem druhé devět jednotek a první řádek devět slov: `daiin` `otey` `ofchey` `shes` (`o d`) `okeeod` (`l o`) `lkeeol` `dkedar` proti `pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals`. Sedí 1 až 3; na devátém místě mají obě slova `keda`; na pátém stojí na paprsku značek `o d` v prvním prstenci `soefchees` a list tam má `chefchy` (obě `efch`); na osmém mají obě `l`, vysoký znak a lavici nebo `ee`. Čtvrté, šesté a sedmé nic. Tři pevná a tři volná z devíti; `keda` a `efch` jsou v knize běžné kusy (směr „ram“).
+- **První řádek zůstává v první čtvrtině:** dvě z osmi slov listu na `-s` jsou v něm (`ypches`, `okedals`) a první čtvrtina kola má pět z osmi slov na `-s`.
+- **Ostatní řádky prvního odstavce nejdou po jedné cestě.** Řádek 5 má za sebou `qokar sheky qokeeody`, což je začátek čtvrté čtvrtiny (`qokar` v prvním prstenci nad `sheky` čtvrtého, za ním `oteeody`); řádek 2 má odtamtud `okal`, `qokal`, `shekey`; řádek 4 `qotedal` a `dar` (`otodal`, `dar` čtvrtého prstence, konec třetí čtvrtiny); řádek 3 `qokees` (první čtvrtina); řádek 7 `sheodaiin` (druhá).
+- **Další místa, kde list drží pořadí kola tři položky po sobě:** řádek 9 končí `dar okeey shdy ykol` a první prstenec má za 169 druhé čtvrtiny `yty`, značky `s` `y` a pak `daiir otey dshdy dkals` (znak řádku je 169); řádek 12 má `cheky daly daiin dal` a pod `d` až `m` čtvrté čtvrtiny stojí `sheky` ve čtvrtém a `dal` `172` `daiin` ve třetím prstenci (znak řádku je `d`). Že to není víc, než dá list sám, ukazuje K7.
+
+## f49v (bod d)
+
+- **Sloupec je běžící šestice, která nehledí na odstavce:** `f o r y e ɔ`, pak `k s`, `p o 2 y e ɔ`, 164, `p o 2 y e ɔ`, `d y e k y`. Druhá šestice končí na prvním řádku druhého odstavce, třetí začíná ve druhém a končí ve třetím. Je to tedy rozvrh nebo klíč jdoucí řádek po řádku, ne nadpisy odstavců.
+- **Číslice 1 až 5 stojí u druhého až šestého znaku první šestice,** bledším inkoustem a jinou rukou (`f49v_sloupec_a.jpg`). Kdo je psal, počítal pět znaků za vysokým znakem; vysoký znak je hlava.
+- **Dvě místa šestice mají dvě podoby:** první `f`, pak dvakrát `p`; třetí `r`, pak dvakrát dvojka. Řada kola má stejné dvě dvojice: deváté místo `f` nebo `p` podle půlky, a `r` čtvrtého místa proti dvojce dvanáctého.
+- **`e` a `ɔ` v řadě nejsou;** na skenu f49v jsou to drobné `c` a zrcadlové `c`, rozlišení skenu (1 500 bodů) víc nedá.
+- **Co jde se šesticí v textu:** řádky třetího místa píšou `cth` a `t`, řádky druhého místa (`o`) `ckh` a `k` (K2). Víc nic.
+
+## Poznámka obyčejným písmem (bod e)
+
+- **Jsou to tři slova latinkou a nad nimi samostatný znak:** `den`, `mus` (nebo `mvs`), `del`, s velkým oblým `d` (`f66r_poznamka.jpg`). Stojí vlevo od ležící postavy u tří nakreslených předmětů (dva kruhy a nádoba), ne pod popiskem.
+- **Jako dvojice otevřený text a šifra nepoužitelná.** Popisek `otcheo,daiin chty ykees,cheg` má na skenu tři skupiny o 9, 3 a 8 glyfech, poznámka tři slova po třech písmenech; stejný začátek `de` prvního a třetího slova nemá v popisku protějšek v žádném pořadí.
+- **Znak nad poznámkou je vidlička s kapkou na pravém rameni** (`arch_vidlicka.jpg`). Stejně jsou psané 172 u řádku 22 a bledší znak u řádku 25; má ale delší nožku a oblé levé rameno a stejně dobře je to latinské `y`. Nerozhodnuto.
+- Z literatury a z hlavy, neověřeno: bývá to čteno německy jako „der Mussteil“.
+
+## Slepé uličky
+
+- **Albertiho první metoda s indexem `v`, druhá s indexem `o` řady** (K6).
+- **Znak řádku jako adresa na řadě** (K7): 14 z 27 proti 14,8.
+- **První znak řádku jako znak čtvrtého prstence pod znakem řádku:** 5 až 6 z 27; samo by vyšlo víc.
+- **Znak řádku a první znak řádku jako konec a začátek na švu** (znak v roli posledního znaku předchozího slova): po `y` jednou `q`, po `s` jednou `a`, jinak nic.
+- **Znak řádku a první znak řádku jako sousedé po směru hodin na čtvrtém prstenci:** 3 z asi 24 (`s` → `y`, `d` → `y`, `x` → `s`).
+- **Sloupec jako chůze po řadě:** třináct znaků sloupce jde v pořadí řady od `y` první čtvrtiny po `p` třetí, tedy po pravé půlce kola. Je to laciné: celý sloupec jde po řadě dopředu ve 14 krocích z 28 a 13krát se vrací.
+- **Sloupec jako vodorovný průmět pravé půlky kola na okraj listu** (oba listy jsou jedna strana archu): výšky znaků nesedí ani přímo, ani úměrně úhlu.
+- **Dvakrát 17 jako tabulka** (i-tý znak půlky proti i-tému místu řady, co pod ním stojí ve čtvrtém a třetím prstenci): nic.
+- **Znak řádku jako tvar vysokého znaku v řádku** (`t` → `t`, `f` → `f`): řádek 28 se znakem `t` má šest `k`; řádky se znakem `f` mají `f` v jednom ze čtyř.
+- **Dvojice `o d` před řádkem a slova na `-od`:** 8 slov v 8 řádcích se znakem `o` nebo `d`, na listu 36 ve 32.
+- **Poznámka obyčejným písmem jako tahák** (bod e).
+- **`aqua` dopředu neumím.** Žádný z kandidátů neříká, kudy písmeno vstupuje, a žádný nedělá slovo.
+
+## Soubory
+
+Skripty se pouštějí z `data/` s `PYTHONPATH=../scripts:<tahle složka>`.
+
+- `listlib.py`: kolo, buňky řady, list f66r po řádcích se znaky a slovy sloupce, výřezy ze skenů.
+- `hra1_index_v.py`, `hra1_index_v_run.txt`: Albertiho první a druhá metoda doslova.
+- `hra2_kde_lezi_radek.py`, `hra2_kde_lezi_radek_run.txt`: kde na kole leží slova každého řádku; znak jako adresa.
+- `hra4_vysoke_znaky.py`, `hra4_vysoke_znaky_run.txt`: vysoké znaky po řádcích vedle znaků sloupce, f66r a f49v.
+- `hra5_okna_prstence4.py`, `hra5_okna_prstence4_run.txt`: okna čtvrtého prstence pro slova sloupce a pro slova textu.
+- `hra6_prepis_kolo_list.py`, `hra6_prepis_kolo_list_run.txt`: podoby slov kola na listu, `q` a slovo před ním, první slova řádků.
+- `hra7_pocty.py`, `hra7_pocty_run.txt`: drobné počty citované výš.
+- `hra8_okna_spatne_poradi.py`, `hra8_okna_spatne_poradi_run.txt`: okna z hry 5 při šesti schválně špatných pořadích čtvrtého prstence.
+- `hra3_vysky.py`, `hra3_vysky_run.txt`: pokus změřit výšky znaků a řádků strojem; slévá sousedy, nepoužito. Výšky jsou odečtené okem z `pravitko_1.jpg` až `pravitko_5.jpg` (`pravitko.py`).
+- Výřezy: `arch_vidlicka.jpg`, `arch_s_air.jpg`, `arch_sh.jpg`, `arch_s_y_daiin.jpg`, `arch_rada.jpg` (řada po místech s položkou čtvrtého prstence pod ní), `arch_f49v_sloupec.jpg` (spodní půlka má špatně odhadnuté souřadnice), `f66r_poznamka.jpg`, `f66r_popisek_dole.jpg`, `f66r_r13_glyf.jpg`, `f66r_r1_a.jpg`, `f66r_r1_b.jpg`, `f66r_odst1_levy.jpg`, `f66r_odst1_pravy.jpg`, `f66r_znaky_dole_a.jpg`, `f66r_znaky_dole_b.jpg`, `f49v_sloupec_a.jpg`, `f49v_sloupec_b.jpg`.
+- `main_along_rings_run.txt`, `main_sign_address_run.txt`: výpisy dvou rozdělaných skriptů hlavní relace (`scripts/f66r_along_rings.py`, `scripts/f66r_sign_address.py`), puštěné sem, protože jejich výpis v `data/` byl prázdný.

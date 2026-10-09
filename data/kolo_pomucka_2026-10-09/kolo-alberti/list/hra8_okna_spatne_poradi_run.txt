@@ -1,0 +1,14 @@
+as drawn                           words with a tight window 9 of 15; with three pieces 6 of 8
+    o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y dar teodar otodal sheky oteeody x s l
+every second item, then the rest   words with a tight window 7 of 15; with three pieces 4 of 8
+    o l m d c s l x r ar r? t s y teodar sheky x l v r aiin 170 f y k l 171 o y l d dar otodal oteeody s
+halves woven                       words with a tight window 5 of 15; with three pieces 2 of 8
+    o 171 v ar l o r r? m y aiin t d l 170 s c d f y s dar y teodar l otodal k sheky x oteeody l x r s l
+step of five                       words with a tight window 3 of 15; with three pieces 1 of 8
+    o aiin s l r? d sheky v d y r y y oteeody l 170 l 171 t dar x r c k ar l teodar s m f x o s otodal l
+step of seven                      words with a tight window 3 of 15; with three pieces 2 of 8
+    o 170 x y teodar v c l t otodal l f r l sheky r s 171 s oteeody m y ar d x aiin l o y s d k r? dar l
+step of eleven                     words with a tight window 7 of 15; with three pieces 4 of 8
+    o y t s f r? oteeody 170 ar otodal aiin r dar r x d v l l l s y x c o sheky d 171 teodar m l y l k s
+step of thirteen                   words with a tight window 3 of 15; with three pieces 2 of 8
+    o k y m 171 sheky c y l l d r r otodal 170 r? s y s l l teodar d o x s l v x dar aiin ar oteeody f t

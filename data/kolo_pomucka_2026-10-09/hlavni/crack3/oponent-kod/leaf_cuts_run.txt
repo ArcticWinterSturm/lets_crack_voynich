@@ -1,0 +1,10 @@
+list_okraj_1.png  heights 300 to 1100
+list_okraj_2.png  heights 1050 to 1850
+list_okraj_3.png  heights 1800 to 2660
+list_znaky.png  34 tiles
+list_a_kolo_y.png  list 1 y (rary)  list 5 y (qor)  list 14 y (saly)  list 17 y (fary)  kolo 4:y q2
+list_a_kolo_o.png  list 2 o (rary)  list 7 o (qor)  list 18 o (fary)  list 26 o (saiin)  list 31 o (qolsa)  kolo 1:o q4
+list_a_kolo_s.png  list 3 s (sals)  list 20 s (qotesy)  kolo 4:s q1  kolo 4:s q4
+list_a_kolo_sh.png  list 4 sh (sals)  list 13 sh (saly)  kolo 3:sh q3
+list_a_kolo_l.png  list 28 l (saiin)  kolo 3:l q1  kolo 4:l q4
+list_a_kolo_r.png  list 29 r (qokal)  kolo 1:r q3

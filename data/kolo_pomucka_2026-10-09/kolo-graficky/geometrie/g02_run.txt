@@ -1,0 +1,15 @@
+line: nearest to the centre 179 points at 225.9 deg, heading 135.9 deg
+  prstenec1 (ink at 1100): start side  306.5 -> v   far side  145.2 -> oty
+  prstenec2 (ink at 925): start side  304.7 -> (172|o)   far side  147.0 -> d
+  prstenec3 (ink at 733): start side  301.8 -> (v|daiin)   far side  150.0 -> x
+  prstenec4 (ink at 572): start side  297.7 -> o   far side  154.1 -> y
+  centre, radius 505: start side  295.1   far side  156.6
+  centre, radius 450: start side  292.5   far side  159.3
+  centre, radius 400: start side  289.3   far side  162.5
+  centre, radius 350: start side  285.1   far side  166.6
+  centre, radius 300: start side  279.3   far side  172.5
+  centre, radius 250: start side  270.2   far side  181.6
+  centre, radius 200: start side  252.4   far side  199.4
+  centre, radius 179: start side  227.4   far side  224.4
+  leaves the scan at: (64, 0); (3028, 3057)   scan is 3028 x 3769
+pictures: g02_line_whole_leaf.jpg, g02_line_far_end.jpg, g02_line_start_end.jpg, g02_line_middle.jpg

@@ -1,0 +1,111 @@
+## f66r, seam of podoba B
+   1 y    -> p   pdaiin         +   1 %   (paragraph)
+   2 o    -> s   sair           +   3 %     line above ends -s: =
+   3 s    -> y   ykshedy        =   3 %     line above ends -d: ++
+   4 sh   -> sh  shdy           ?   0 %     line above ends -y: -
+   5 y    -> q   qokeeody       +   32 %    line above ends -r: --
+   6 d    -> y   ykeeody        ++  9 %     line above ends -y: =
+   7 o    -> d   dsheol         +   9 %     line above ends -n: =
+   8 f    -> t   tocpheey       ?   0 %   (paragraph)
+   9 169  -> d   dsholdaiir     ?           line above ends -d: --
+  10 x    -> q   qocheky        ?           line above ends -l: --
+  11 air  -> sh  shor           +   13 %    line above ends -d: -
+  12 d    -> q   qokchey        +   25 %    line above ends -y: +
+  13 sh   -> o   ol             ?   25 %    line above ends -y: =
+  14 y    -> p   pchof          +   1 %   (paragraph)
+  15 f    -> d   dalcheeeky     ?   0 %     line above ends -m: =
+  16 f    -> d   dor            ?   0 %     line above ends -l: =
+  17 y    -> sh  shor           -   5 %     line above ends -y: -
+  18 d    -> p   psheody        ?   0 %   (paragraph)
+  19 s    -> s   sairol         =   1 %     line above ends -r: --
+  20 f    -> t   tosheo         ?   0 %     line above ends -r: --
+  21 c    -> t   todeeey        ?         (paragraph)
+  22 172  -> s   saiir          ?           line above ends -y: +
+  23 x    -> s   sshedy         ?           line above ends -y: +
+  24 o    -> y   ysheeod        -   2 %     line above ends -y: =
+  25 195  -> y   ydaiin         ?           line above ends -r: =
+  26 l    -> t   tcheo          +   3 %     line above ends -m: ?
+  27 r    -> d   daiin          --  2 %     line above ends -l: =
+  28 t    -> q   qokey          ?   4 %     line above ends -y: +
+  29 o    -> d   dor            +   9 %     line above ends -y: +
+  30 x    -> sh  sheol          ?           line above ends -n: +
+  31 p    -> d   daiin          ?   11 %    line above ends -y: +
+  32 d    -> l   lchey          +   9 %     line above ends -r: --
+  first glyph as written: liked 11, avoided 3, about chance 2, not said 16
+    signs moved by 1 to 31 lines: liked 3 to 9 (middle 6), avoided 4 to 10 (middle 7)
+    moved signs with at least as many liked: 0 of 31
+  tall sign of the paragraph taken off: liked 10, avoided 4, about chance 3, not said 15
+    signs moved by 1 to 31 lines: liked 2 to 9 (middle 6), avoided 4 to 10 (middle 7)
+    moved signs with at least as many liked: 0 of 31
+  last glyph of the line above -> first glyph: liked 8, avoided 9, about chance 9, not said 1 (of 27)
+
+## f49v, seam of ruka 1, 2 read as r
+   1 f    -> k   kshor          ?   0 %   (paragraph)
+   2 o    -> q   qokchy         =   7 %     line above ends -y: +
+   3 r    -> ch  chotchy        =   28 %    line above ends -y: =
+   4 y    -> o   okeodsho       =   13 %    line above ends -y: =
+   5 e    -> sh  shol           ?   7 %     line above ends -m: =
+   6 C    -> q   qotchy         ?           line above ends -r: -
+   7 k    -> ch  chotchy        +   38 %    line above ends -y: =
+   8 s    -> q   qoteees        --  2 %     line above ends -n: =
+   9 p    -> o   ochor          ?   25 %    line above ends -l: =
+  10 o    -> q   qoksho         =   7 %     line above ends -l: =
+  11 2    -> d   dchol          -   10 %    line above ends -r: -
+  12 y    -> o   ochokeey       =   13 %    line above ends -y: =
+  13 e    -> q   qokeol         ?   10 %    line above ends -g: ?
+  14 C    -> f   fchochor       ?         (paragraph)
+  15 164  -> d   dcho           ?           line above ends -y: =
+  16 p    -> t   tchotchey      ?   0 %     line above ends -l: --
+  17 o    -> sh  shocho         -   6 %     line above ends -g: ?
+  18 2    -> q   qotcho         -   5 %   (paragraph)
+  19 y    -> ch  chokeo         =   17 %    line above ends -y: =
+  20 e    -> o   oaiin          ?   17 %    line above ends -g: ?
+  21 C    -> q   qokeaiin       ?           line above ends -y: +
+  22 d    -> ch  chokaiin       =   21 %    line above ends -n: =
+  23 y    -> o   oaiin          =   13 %    line above ends -y: =
+  24 e    -> q   qotcheol       ?   10 %    line above ends -s: --
+  25 k    -> ch  chol           +   38 %    line above ends -d: =
+  26 y    -> y   ykchokeo       =   4 %     line above ends -n: =
+  first glyph as written: liked 2, avoided 4, about chance 9, not said 11
+    signs moved by 1 to 25 lines: liked 0 to 6 (middle 4), avoided 0 to 10 (middle 4)
+    moved signs with at least as many liked: 21 of 25
+  tall sign of the paragraph taken off: liked 2, avoided 4, about chance 9, not said 11
+    signs moved by 1 to 25 lines: liked 0 to 6 (middle 3), avoided 0 to 9 (middle 5)
+    moved signs with at least as many liked: 21 of 25
+  last glyph of the line above -> first glyph: liked 2, avoided 4, about chance 14, not said 3 (of 23)
+
+## f49v, seam of ruka 1, 2 read as s
+   1 f    -> k   kshor          ?   0 %   (paragraph)
+   2 o    -> q   qokchy         =   7 %     line above ends -y: +
+   3 r    -> ch  chotchy        =   28 %    line above ends -y: =
+   4 y    -> o   okeodsho       =   13 %    line above ends -y: =
+   5 e    -> sh  shol           ?   7 %     line above ends -m: =
+   6 C    -> q   qotchy         ?           line above ends -r: -
+   7 k    -> ch  chotchy        +   38 %    line above ends -y: =
+   8 s    -> q   qoteees        --  2 %     line above ends -n: =
+   9 p    -> o   ochor          ?   25 %    line above ends -l: =
+  10 o    -> q   qoksho         =   7 %     line above ends -l: =
+  11 2    -> d   dchol          --  6 %     line above ends -r: -
+  12 y    -> o   ochokeey       =   13 %    line above ends -y: =
+  13 e    -> q   qokeol         ?   10 %    line above ends -g: ?
+  14 C    -> f   fchochor       ?         (paragraph)
+  15 164  -> d   dcho           ?           line above ends -y: =
+  16 p    -> t   tchotchey      ?   0 %     line above ends -l: --
+  17 o    -> sh  shocho         -   6 %     line above ends -g: ?
+  18 2    -> q   qotcho         --  2 %   (paragraph)
+  19 y    -> ch  chokeo         =   17 %    line above ends -y: =
+  20 e    -> o   oaiin          ?   17 %    line above ends -g: ?
+  21 C    -> q   qokeaiin       ?           line above ends -y: +
+  22 d    -> ch  chokaiin       =   21 %    line above ends -n: =
+  23 y    -> o   oaiin          =   13 %    line above ends -y: =
+  24 e    -> q   qotcheol       ?   10 %    line above ends -s: --
+  25 k    -> ch  chol           +   38 %    line above ends -d: =
+  26 y    -> y   ykchokeo       =   4 %     line above ends -n: =
+  first glyph as written: liked 2, avoided 4, about chance 9, not said 11
+    signs moved by 1 to 25 lines: liked 0 to 6 (middle 4), avoided 0 to 10 (middle 4)
+    moved signs with at least as many liked: 22 of 25
+  tall sign of the paragraph taken off: liked 2, avoided 4, about chance 9, not said 11
+    signs moved by 1 to 25 lines: liked 0 to 7 (middle 3), avoided 0 to 9 (middle 5)
+    moved signs with at least as many liked: 21 of 25
+  last glyph of the line above -> first glyph: liked 2, avoided 4, about chance 14, not said 3 (of 23)
+

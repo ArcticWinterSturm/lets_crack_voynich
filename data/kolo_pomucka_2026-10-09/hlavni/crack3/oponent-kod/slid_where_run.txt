@@ -1,0 +1,33 @@
+== settings with 5 words or more (degrees the cells are carried by; negative is anticlockwise) ==
+   -2.75  words 6, pairs 4, places 7   q1: l  q2: y  q3: r sh v  q4: o s   rary sals qor saly fary saiin
+   -2.50  words 6, pairs 4, places 7   q1: l  q2: y  q3: r sh v  q4: o s   rary sals qor saly fary saiin
+   -2.25  words 6, pairs 4, places 7   q1: l  q2: y  q3: r sh v  q4: o s   rary sals qor saly fary saiin
+   -2.00  words 6, pairs 4, places 8   q1: l s  q2: y  q3: r sh v  q4: o s   rary sals qor saly fary saiin
+   -1.75  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh v  q4: k o s   rary sals qor saly fary saiin
+   -1.50  words 6, pairs 4, places 10   q1: l s  q2: y  q3: r sh v  q4: k l o s   rary sals qor saly fary saiin
+   -1.25  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   -1.00  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   -0.75  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   -0.50  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   -0.25  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   +0.00  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   +0.25  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   +0.50  words 6, pairs 4, places 9   q1: l s  q2: y  q3: r sh  q4: k l o s   rary sals qor saly fary saiin
+   +0.75  words 6, pairs 4, places 8   q1: l s  q2: y  q3: r sh  q4: k l o   rary sals qor saly fary saiin
+   +1.00  words 6, pairs 4, places 8   q1: l s  q2: y  q3: r sh  q4: k l o   rary sals qor saly fary saiin
+   +1.25  words 6, pairs 4, places 8   q1: l o s  q2: y  q3: r sh  q4: k l   rary sals qor saly fary saiin
+   +1.50  words 6, pairs 4, places 8   q1: l o s  q2: y  q3: r sh  q4: k l   rary sals qor saly fary saiin
+   +1.75  words 6, pairs 4, places 7   q1: l o s  q2: y  q3: sh  q4: k l   rary sals qor saly fary saiin
+   +2.00  words 6, pairs 4, places 7   q1: l o s  q2: y  q3: sh  q4: k l   rary sals qor saly fary saiin
+
+== how many single signs stand under the four cells, over all settings ==
+  1 places:  10 of 360
+  2 places:  75 of 360
+  3 places:  77 of 360
+  4 places:  89 of 360
+  5 places:  53 of 360
+  6 places:  33 of 360
+  7 places:   8 of 360
+  8 places:   5 of 360
+  9 places:   9 of 360
+  10 places:   1 of 360

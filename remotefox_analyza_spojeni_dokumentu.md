@@ -232,6 +232,35 @@ V knize to tak ale není. Sousední `f` a `p` uvnitř odstavce jsou stejná v 64
 
 **Soubory:** `scripts/f66r_sign_address.py`, `data/f66r_sign_address_run.txt`
 
+**11. Čtvrtiny říkají totéž čtyřikrát, pokaždé jinak.** Jen očima, nic neměřeno. RemoteFox k tomu: „To je dobrá hypotéza, zkoušej a poznamenávej.“
+
+> ?? **Hypotéza (9. 10. 2026): čtyři čtvrtiny kola jsou čtyři způsoby, jak napsat totéž.** Liší se přesně tím, co se v knize střídá bez pravidla: `k` nebo `t`, jedno `e` nebo dvě, slovo celé nebo jen jeho kostra. To by byl důvod, proč je abeceda čtyřikrát. Řádek textu pak vzniká tak, že prst obchází kolo a z každé čtvrtiny vezme její podobu.
+
+Pohled první: čtyři paprsky přes `171` (obrázek u pokusu 7) čtené až ven. V prvním prstenci na nich stojí `okey`, `otey`, `okeey` a `o k`: totéž slovo s `k`, s `t`, se dvěma `e` a holé.
+
+Pohled druhý: první prstenec jako čtyři řádky pod sebou, čtvrtina pod čtvrtinou (krok `show` ve `scripts/f57v_virtual_wheel.py`). Na stejném místě řady se stejná věc vrací ještě dvakrát:
+
+```
+              u znaků x, k    u znaků m až 169    u znaku 171
+1. čtvrtina   vs ar           o d                 okey
+2. čtvrtina   sar             ddal                otey
+3. čtvrtina   a r             dal                 okeey
+4. čtvrtina   okal            d o l               o k
+```
+
+Pohled třetí: list f66r ohlodaný tak, že z každého slova zbude vysoký znak a počet `e` za ním.
+
+```
+řádek 2   shekey  qokeedar  okal  okedy  qokeedy  qokal  okedy  qokshd
+e za k    1       2         0     1      2        0      1      0
+řádek 5   2 1 1 0 0 2 1 0
+řádek 6   2 2 1 1 2 0
+```
+
+Na kole má `okey` jedno `e`, `okeey` dvě a `o k` žádné. Druhý řádek vypadá jako prst, který obchází kolo; podobu s `t` vynechává, a čtvrtý řádek je naopak skoro celý z ní (`qotedy`, `qotedal`, `qotey`).
+
+Co nesedí: čisté je to u řádků 2, 5 a 6. V řádcích 3 a 4 cestu po čtvrtinách nevidím a znak před řádkem podle všeho neříká, kde cesta začíná. Zbývá zkusit: projít tak všech 32 řádků a hledat v nich stejně `sar` a `dal`. Výpis listu v ohlodané podobě zatím není uložený jako skript.
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.

@@ -1,0 +1,103 @@
+## the entry: place of the row, its sign, the Latin letter put on it
+  1:o=a  2:l=b  3:d=c  4:r=d  5:v=e  6:x=f  7:k=g  8:m=i  9:f=l  10:169v=m  11:t=n  12:r?=o  13:170=p  14:171=r  15:y=s  16:c=t  17:172=u
+
+## aqua step by step, line sign y, rule first
+  line sign y: ring 4 turned by -82.4 so that its nearest y clockwise stands under the index o
+    a: place 1 of the row; under its four copies: Q1 y, Q2 l, Q3 otodal, Q4 nothing  ->  written y
+    c: place 3 of the row; under its four copies: Q1 nothing, Q2 s, Q3 nothing, Q4 nothing  ->  written s
+    u: place 17 of the row; under its four copies: Q1 t, Q2 otodal, Q3 o, Q4 nothing  ->  written t
+    a: place 1 of the row; under its four copies: Q1 y, Q2 l, Q3 otodal, Q4 nothing  ->  written y
+  aqua -> y s t y   read back: (afs)c(tu)(afs)   then the nearest y clockwise under the index (ring 4 by +0.0)
+
+## a few words, line sign y, rule first
+  aqua     acua     -> y s t y                      read back: (afs)c(tu)(afs)
+  rosa     rosa     -> r ar y y                     read back: (ir)(no)(afs)(afs)
+  herba    erba     -> d r l y                      read back: e(ir)(bg)(afs)
+  radix    radics   -> r y k r s y                  read back: (ir)(afs)d(ir)c(afs)
+  folia    folia    -> y ar dar r y                 read back: (afs)(no)l(ir)(afs)
+  vinum    uinum    -> t r ar t oteeody             read back: (tu)(ir)(no)(tu)m
+  oleum    oleum    -> otodal o s dar l             read back: o(dl)(eg)u(fmn)
+  calida   calida   -> y l m r o l                  read back: c(ag)(lm)i(ds)(ag)
+  sicca    sicca    -> o r y y l                    read back: (ds)icc(ag)
+  as written: y | ysty raryy drly rykrsy yardarry trartoteeody otodalosdarl ylmrol oryyl
+
+## a few words, line sign d, rule first
+  aqua     acua     -> d teodar ar d                read back: (ao)cu(ao)
+  rosa     rosa     -> r d dar d                    read back: (dr)(ao)(st)(ao)
+  herba    erba     -> f r o d                      read back: e(dr)b(ao)
+  radix    radics   -> r d r y teodar dar           read back: (dr)(ao)(dr)ic(st)
+  folia    folia    -> teodar l otodal r dar        read back: (cdef)o(lmn)i(ab)
+  vinum    uinum    -> oteeody r otodal oteeody otodal read back: (tu)i(lmn)(tu)(lmn)
+  oleum    oleum    -> teodar oteeody sheky l oteeody read back: o(ilmn)(ef)(ru)(ilmn)
+  calida   calida   -> oteeody oteeody o t o oteeody read back: (abc)(abc)(dl)i(dl)(abc)
+  sicca    sicca    -> aiin t oteeody oteeody oteeody read back: (st)i(abc)(abc)(abc)
+  as written: d | dteodarard rddard frod rdryteodardar teodarlotodalrdar oteeodyrotodaloteeodyotodal teodaroteeodyshekyloteeody oteeodyoteeodyotooteeody aiintoteeodyoteeodyoteeody
+
+## a few words, line sign s, rule first
+  aqua     acua     -> s y otodal s                 read back: acua
+  rosa     rosa     -> o oteeody r s                read back: r(lo)(ms)a
+  herba    erba     -> k o l s                      read back: er(bdit)a
+  radix    radics   -> o s l l y r                  read back: ra(bdit)(bdit)c(ms)
+  folia    folia    -> teodar l otodal r r          read back: (cdf)o(lm)(ai)(ai)
+  vinum    uinum    -> dar r t dar otodal           read back: (bu)(ai)n(bu)(lm)
+  oleum    oleum    -> teodar oteeody sheky l oteeody read back: o(ilmn)(ef)(ru)(ilmn)
+  calida   calida   -> oteeody oteeody o t o oteeody read back: (abc)(abc)(dl)i(dl)(abc)
+  sicca    sicca    -> aiin t oteeody oteeody oteeody read back: (st)i(abc)(abc)(abc)
+  as written: s | syotodals ooteeodyrs kols osllyr teodarlotodalrr darrtdarotodal teodaroteeodyshekyloteeody oteeodyoteeodyotooteeody aiintoteeodyoteeodyoteeody
+
+## a few words, line sign y, rule round
+  aqua     acua     -> y s o y                      read back: (afs)c(pu)(as)
+  rosa     rosa     -> r teodar y y                 read back: (ir)(nopr)s(as)
+  herba    erba     -> d teodar otodal y            read back: e(nopr)(ab)(as)
+  radix    radics   -> r l sheky m s otodal         read back: (ir)a(def)(gi)c(bstu)
+  folia    folia    -> l teodar oteeody aiin l      read back: (af)(oprs)(ilmn)(gi)(af)
+  vinum    uinum    -> f r dar teodar sheky         read back: ui(nop)(rstu)(lmn)
+  oleum    oleum    -> t teodar dar m s             read back: o(il)eu(mn)
+  calida   calida   -> t teodar r otodal y teodar   read back: c(astu)l(fi)d(astu)
+  sicca    sicca    -> dar otodal s s o             read back: (rst)(efgi)c(cm)(ab)
+  as written: y | ysoy rteodaryy dteodarotodaly rlshekymsotodal lteodaroteeodyaiinl frdarteodarsheky tteodardarms tteodarrotodalyteodar darotodalsso
+
+## a few words, line sign d, rule round
+  aqua     acua     -> d teodar oteeody oteeody     read back: (ao)(cu)(stu)(ab)
+  rosa     rosa     -> m otodal sheky dar           read back: (pr)os(au)
+  herba    erba     -> teodar m dar dar             read back: (cdef)rb(ab)
+  radix    radics   -> sheky oteeody ar r teodar aiin read back: (pr)(abu)(de)i(cdef)(st)
+  folia    folia    -> teodar ? l f dar             read back: (cdef)?l(gi)(au)
+  vinum    uinum    -> oteeody r otodal oteeody l   read back: ui(lmn)(abu)(ms)
+  oleum    oleum    -> oteeody m otodal teodar sheky read back: (oprs)(lm)(eg)(rstu)(lmn)
+  calida   calida   -> aiin m teodar teodar oteeody m read back: c(au)(il)(ilmn)(defg)(au)
+  sicca    sicca    -> ? teodar aiin aiin r         read back: ?(efgil)c(cd)(al)
+  as written: d | dteodaroteeodyoteeody motodalshekydar teodarmdardar shekyoteeodyarrteodaraiin teodar?lfdar oteeodyrotodaloteeodyl oteeodymotodalteodarsheky aiinmteodarteodaroteeodym ?teodaraiinaiinr
+
+## a few words, line sign s, rule round
+  aqua     acua     -> s otodal f s                 read back: a(cu)ua
+  rosa     rosa     -> o oteeody s s                read back: r(lo)sa
+  herba    erba     -> k teodar otodal s            read back: e(prs)(abc)a
+  radix    radics   -> o t l r y teodar             read back: ra(dt)(ims)c(prs)
+  folia    folia    -> l y r l o                    read back: (fn)(eo)(dl)(afi)a
+  vinum    uinum    -> y r ar otodal oteeody        read back: u(ei)(no)(bdu)(mno)
+  oleum    oleum    -> otodal t r dar l             read back: o(il)e(au)(fmn)
+  calida   calida   -> y y sheky r l y              read back: c(al)(lmn)i(dl)(al)
+  sicca    sicca    -> y r s s y                    read back: (as)(ir)c(cr)(as)
+  as written: s | sotodalfs ooteeodyss kteodarotodals otlryteodar lyrlo yrarotodaloteeody otodaltrdarl yyshekyrly yrssy
+
+## the paragraph of the herbal, line sign y, a new line (sign y, d, s in turn) every ten words, rule first
+  y | yoortoteeody moteeodyltldarl aiinloyrteodarfar tteodarodarteodarar aroteodarardar teodaroteeody tl lyfl lmrr dsmrf?
+  d | dlyars rloteeodyotodalkrlok lr shekydarr darrdydaryar rtodartsteodardar teodaroteeodyotodal otodalssoteeodyteodar teodaraiinshekyshekyteodarshekyotodal otodaloteeodyteodarshekyoteeody
+  s | ysoteeodyllk rotodal soteeodyotodalotodalsheky aiintsyteodaroteeodyaiinlteodartsteodarl otodaloteodar otodalsheky loteeodyaiinmsoteeodyt yteodartsotodal otodaloteeodyteodarshekyoteeody soteeodyaiin
+  y | ytsar otodaldarteodarotodal shekyoteeodyo kyr rsaiins koteeodylkr rssarotodalotodalrydard sotodalk ksotodalrteodar teodaraiinteodarteodarshekyteodaroteeody
+  d | fds rlrlsr arteodar teodarteodararotodalsheky oteeodylshekysheky sts teodaraiinrfm os ldarlls arkorls
+  s | shekyokyls okarkollotodalo teodartoteeodyteodard darshekyteodardteodar otodalsheky shekyymteodarteodarsheky shekyteodartoteeody aiinmtoteeody sslsmoteeody aiindarlaiin
+  y | srsartrrartoteeody smoteeodyaiintoteeodydarl otodalteodar teodarteodarteodarteodarrrotodalshekyteodarsheky
+  read back: 115 letters alone and right, 209 letters among several, 0 wrong, 1 could not be written (325 letters)
+
+## the paragraph of the herbal, line sign y, a new line (sign y, d, s in turn) every ten words, rule round
+  y | yteodaromtoteeody ydarltsdarl daryoteeodyydteodarfar otodaldodaroteeodyar arodarr ls oteeodyteodar teodarsteodaro odardarsheky mtydss
+  d | dyotodalaiins teodarrmotodalshekyslosheky oteeodydar aiinoteeodyd aiinymoteeodyaiindary shekymsotodaloteeodyaiintotodal otodalotodaloteeody ddmtotodal otodalteodaroteeodydtdarsheky mteodartoteeodys
+  s | ytoteeodyrlsheky darotodal saiinotodalotodalsheky aiintteodaryteodardarylteodartteodarteodark oteeodylotodal aiinar rotodalteodardkrsheky arotodalshekyaiinm shekyrtteodarl ydf
+  y | yotodalsd darlaiindar teodarrr shekyddar llteodarl otodaloteeodyootodalsheky dyydarteodarteodarmsml dardaroteeody oteeodydaraiinteodarl rdarotodallrteodaroteeody
+  d | fars rldarotodalsr teodaroteeody dardaraiinrotodal shekyfkt teodarteodarteodar daraiinrteodars otodalr teodarsaiinteodarsheky otodaloteeodylotodalteodarsheky
+  s | shekyteodarshekyolt okteodarshekyolotodalyo yrrotodaloteeody saiintdarl ddar darshekyoteeodyyrdar oteeodyylteodar ardartteodar tydotodaldaro syarl
+  y | sdarsdtteodaroteeodyartoteeody rmoteeodyaiintteodardarl otodalteodar teodarlforrkdteodarm
+  read back: 116 letters alone and right, 209 letters among several, 0 wrong, 0 could not be written (325 letters)
+

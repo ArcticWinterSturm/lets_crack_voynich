@@ -1,0 +1,33 @@
+== other readings of the wheel ==
+  as the page reads it                             under 171: 6 words, 4 opposite (rary sals qor saly fary saiin); largest over the places 6
+  ring 4 at 111 degrees read a                     under 171: 2 words, 1 opposite (sals saiin); largest over the places 2
+  ring 3 at 199 degrees read ch'                   under 171: 4 words, 3 opposite (rary qor fary saiin); largest over the places 4
+  both as the transliteration has them             under 171: 1 words, 0 opposite (saiin); largest over the places 2
+  the three [s:r] hooks of ring 4 read r           under 171: 5 words, 3 opposite (rary qor saly fary saiin); largest over the places 5
+  all six hooks of ring 4 read s                   under 171: 6 words, 4 opposite (rary sals qor saly fary saiin); largest over the places 6
+  r and s one sign, on the wheel and on the leaf   under 171: 6 words, 4 opposite (rary sals qor saly fary saiin); largest over the places 6
+
+== each single spot under 171 taken away ==
+  r   at  198.4°: words left 6; lost: -
+  o   at  281.6°: words left 2; lost: rary qor fary saiin
+  k   at  284.6°: words left 6; lost: -
+  l   at   21.7°: words left 5; lost: saiin
+  sh  at  198.9°: words left 4; lost: sals saly
+  s   at   22.4°: words left 6; lost: -
+  y   at  111.4°: words left 2; lost: rary qor saly fary
+  s   at  280.1°: words left 6; lost: -
+  l   at  283.9°: words left 6; lost: -
+
+== the signs of the leaf taken with the words in other ways ==
+  as the page takes them (from the nearest sign down):
+      rary: y o | sals: s sh | qor: y d o | dary: f 169 | ykeol: x air d | saly: sh y | salf: f f | fary: y o | qotesy: d s f | ykaly: c 172 | doly: x t | saiin: o 195 l | qokal: r t | qolsa: o x p | raral: d
+      under 171: 6 words, 4 opposite (rary sals qor saly fary saiin); largest over the places 6
+  every sign with the word nearest to it:
+      rary: y | sals: o s sh | qor: y d | dary: o f 169 | ykeol: x air | saly: d sh | salf: y f | fary: f y o | qotesy: d s | ykaly: f c 172 | doly: x t | saiin: o 195 | qokal: l r t | qolsa: o x | raral: p d
+      under 171: 3 words, 3 opposite (sals fary qokal); largest over the places 3
+  pairs of signs in the order of the column:
+      pair 1: y o | pair 2: s sh | pair 3: y d | pair 4: o f | pair 5: 169 x | pair 6: air d | pair 7: sh y | pair 8: f f | pair 9: y o | pair 10: d s | pair 11: f c | pair 12: 172 x | pair 13: t o | pair 14: 195 l | pair 15: r t | pair 16: o x | pair 17: p d
+      under 171: 4 words, 3 opposite (pair 1 pair 2 pair 7 pair 9); largest over the places 4
+  the blocks of the page begun one sign earlier:
+      rary: y | sals: o s | qor: sh y d | dary: o f | ykeol: 169 x air | saly: d sh | salf: y f | fary: f y | qotesy: o d s | ykaly: f c | doly: 172 x | saiin: t o 195 | qokal: l r | qolsa: t o x | raral: p d
+      under 171: 4 words, 1 opposite (sals qor qotesy qokal); largest over the places 4

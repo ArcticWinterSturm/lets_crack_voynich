@@ -1,0 +1,38 @@
+candidates: 130 (words and pairs of neighbours of rings 1, 3, 4)
+
+otodaram  (arc, under 54-60 degrees), 8 glyphs
+   nearest on the wheel: okeey daram [1: 202-220] 1;  otodal [4: 203-224] 2;  daram [1: 212-220] 3;  dkedar [3: 49-64] 3;  dkedar yf [3: 49-75] 3;  kedar [3: 207-220] 3
+   nearest of those under it: dkedar [3: 49-64] distance 3; candidates nearer than that anywhere on the wheel: 2
+
+oparairdly  (arc, under 138-144 degrees), 10 glyphs
+   nearest on the wheel: otal daro [3: 268-289] 4;  karody [1: 183-192] 5;  okal d [1: 240-250] 5;  okal okal [1: 233-247] 5;  qokar okal [1: 222-239] 5;  dal karody [1: 177-192] 6
+   nearest of those under it: dkals oty [1: 133-148] distance 6; candidates nearer than that anywhere on the wheel: 5
+
+olkeedal  (arc, under 208-214 degrees), 7 glyphs
+   nearest on the wheel: o rkedam [1: 40-52] 1;  otodal [4: 203-224] 1;  dkedar [3: 49-64] 2;  kedar [3: 207-220] 2;  o lkeeol [3: 26-46] 2;  rkedam [1: 44-52] 2
+   nearest of those under it: otodal [4: 203-224] distance 1; candidates nearer than that anywhere on the wheel: 0
+
+otardaly  (arc, under 276-282 degrees), 8 glyphs
+   nearest on the wheel: otal daro [3: 268-289] 0;  kedar dal [3: 207-231] 3;  ofol sar [1: 62-75] 3;  okal d [1: 240-250] 3;  okal okal [1: 233-247] 3;  opaiin dal [1: 166-181] 3
+   nearest of those under it: otal daro [3: 268-289] distance 0; candidates nearer than that anywhere on the wheel: 0
+
+aralarar  (ray, under 56-61 degrees), 8 glyphs
+   nearest on the wheel: okal okal [1: 233-247] 4;  qokar okal [1: 222-239] 4;  sar ddal [1: 70-85] 4;  aiin otal [3: 256-278] 5;  dar teodar [4: 161-198] 5;  daram [1: 212-220] 5
+   nearest of those under it: dkedar [3: 49-64] distance 6; candidates nearer than that anywhere on the wheel: 12
+
+okeely  (ray, under 134-144 degrees), 5 glyphs
+   nearest on the wheel: ofol [1: 62-67] 1;  okees o [1: 344-352] 1;  okeey [1: 202-209] 1;  okey [1: 22-27] 1;  otey [1: 114-120] 1;  otey [3: 317-326] 1
+   nearest of those under it: eeety [3: 131-142] distance 2; candidates nearer than that anywhere on the wheel: 6
+
+ocfhor  (ray, under 224-237 degrees), 4 glyphs
+   nearest on the wheel: ofol [1: 62-67] 1;  eeety [3: 131-142] 2;  k sher [1: 285-296] 2;  okal [1: 233-239] 2;  okal [1: 240-247] 2;  okees [1: 344-350] 2
+   nearest of those under it: okal [1: 233-239] distance 2; candidates nearer than that anywhere on the wheel: 1
+
+okear  (ray, under 224-237 degrees), 5 glyphs
+   nearest on the wheel: ofol [1: 62-67] 1;  okal [1: 233-239] 1;  okal [1: 240-247] 1;  otal [3: 268-278] 1;  otodal [4: 203-224] 1;  qokar [1: 222-231] 1
+   nearest of those under it: okal [1: 233-239] distance 1; candidates nearer than that anywhere on the wheel: 0
+
+arkaldy  (ray, under 316-328 degrees), 7 glyphs
+   nearest on the wheel: dal karody [1: 177-192] 2;  karody [1: 183-192] 3;  okal d [1: 240-250] 3;  daro [3: 280-289] 4;  dkals [1: 133-142] 4;  okal [1: 233-239] 4
+   nearest of those under it: saly [1: 312-321] distance 4; candidates nearer than that anywhere on the wheel: 3
+

@@ -1,0 +1,209 @@
+== rary
+  line 50 sign y: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      pdaiin       +p  daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      pdaiin       +p  daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      oteedy       ~   okey       r1 Q1 places 14.3-14.9 (171)
+      oteedy       ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      oteedy       ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      oteedy       ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      opchedy      ~   ofchey     r3 Q1 places  5.4- 7.9 (v x k)
+  line 51 sign o: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+      okal         =   okal       r1 Q4 places  5.0- 6.4 (r v x) (common)
+      okal         =   okal       r1 Q4 places  6.7- 8.1 (x k m) (common)
+      okal         ~   otal       r3 Q4 places 11.6-13.5 (t r 170) (common)
+      okedy        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      okedy        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      okedy        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      okedy        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      qokeedy      ~   okey       r1 Q1 places 14.3-14.9 (171)
+      qokeedy      ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      qokeedy      ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      qokeedy      ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      qokal        ~   okal       r1 Q4 places  5.0- 6.4 (r v x) (common)
+      qokal        ~   okal       r1 Q4 places  6.7- 8.1 (x k m) (common)
+      qokal        ~   otal       r3 Q4 places 11.6-13.5 (t r 170) (common)
+      okedy        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      okedy        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      okedy        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      okedy        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+  rare items by quarter: Q1: 4 ['okedy', 'opchedy', 'oteedy', 'qokeedy']  Q2: 3 ['okedy', 'oteedy', 'qokeedy']  Q3: 3 ['okedy', 'oteedy', 'qokeedy']  Q4: 0 []
+== sals
+  line 52 sign s: ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+      qokees       ~   okees      r1 Q1 places  8.2- 9.5 (m f)
+  line 53 sign sh: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+      qotedy       ~   okey       r1 Q1 places 14.3-14.9 (171)
+      qotedy       ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      qotedy       ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      qotedy       ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      dar          =   dar        r4 Q3 places  6.5- 9.0 (x k m f) (common)
+      qotey        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      qotey        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      qotey        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      qotey        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      ar           =   ar         r1 Q1 places  6.9- 7.7 (x k) (common)
+      ar           =   ar         r4 Q2 places  9.7-11.1 (f 169v t) (common)
+  rare items by quarter: Q1: 3 ['qokees', 'qotedy', 'qotey']  Q2: 2 ['qotedy', 'qotey']  Q3: 2 ['qotedy', 'qotey']  Q4: 0 []
+== qor
+  line 54 sign y: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      qokeeody     ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      qokeody      ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      qokeody      ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      qokar        =   qokar      r1 Q4 places  2.1- 4.6 (l d r)
+      sheky        =   sheky      r4 Q4 places  4.0- 7.4 (d r v x k)
+      qokeeody     ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      okedy        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      okedy        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      okedy        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      okedy        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+  line 55 sign d: ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+      okeody       ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      qokeey       ~   okey       r1 Q1 places 14.3-14.9 (171)
+      qokeey       ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      qokeey       ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      qokeey       ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      dyky         +d  yty        r1 Q2 places 10.3-11.3 (169v t)
+  line 56 sign o: dsheol okaiin sheodaiin
+  rare items by quarter: Q1: 2 ['okedy', 'qokeey']  Q2: 3 ['dyky', 'okedy', 'qokeey']  Q3: 2 ['okedy', 'qokeey']  Q4: 5 ['okeody', 'qokar', 'qokeeody', 'qokeody', 'sheky']
+== dary
+  line 57 sign f: tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+      dol          =   d o l      r1 Q4 places  8.4- 9.8 (m f)
+      qokeody      ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      qopaiin      ~   opaiin     r1 Q3 places  7.7- 9.4 (k m f)
+  line 58 sign 169: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+      qoky         ~   oty        r1 Q3 places  3.0- 3.9 (d)
+      dar          =   dar        r4 Q3 places  6.5- 9.0 (x k m f) (common)
+      okeey        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      okeey        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      okeey        =   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      okeey        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+  rare items by quarter: Q1: 1 ['okeey']  Q2: 1 ['okeey']  Q3: 3 ['okeey', 'qoky', 'qopaiin']  Q4: 2 ['dol', 'qokeody']
+== ykeol
+  line 59 sign x: qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+  line 60 sign air: shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+      qoty         ~   oty        r1 Q3 places  3.0- 3.9 (d)
+  line 61 sign d: qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      dal          =   dal        r1 Q3 places  9.7-10.5 (f 169v) (common)
+      dal          =   dal        r3 Q4 places  2.5- 4.4 (l d r) (common)
+      okedy        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      okedy        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      okedy        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      okedy        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+  rare items by quarter: Q1: 1 ['okedy']  Q2: 1 ['okedy']  Q3: 2 ['okedy', 'qoty']  Q4: 0 []
+== saly
+  line 62 sign sh: ol cheeky daiir chky axor akar ih y daiin
+      daiir        =   daiir      r1 Q2 places 13.3-14.2 (170 171)
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+  rare items by quarter: Q1: 0 []  Q2: 1 ['daiir']  Q3: 0 []  Q4: 0 []
+== -
+  line 63 sign y: pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+      qotar        ~   qokar      r1 Q4 places  2.1- 4.6 (l d r)
+      dar          =   dar        r4 Q3 places  6.5- 9.0 (x k m f) (common)
+  rare items by quarter: Q1: 0 []  Q2: 0 []  Q3: 0 []  Q4: 1 ['qotar']
+== salf
+  line 64 sign f: dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+  line 65 sign f: dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+      okar         ~   qokar      r1 Q4 places  2.1- 4.6 (l d r)
+  rare items by quarter: Q1: 0 []  Q2: 0 []  Q3: 0 []  Q4: 1 ['okar']
+== fary
+  line 66 sign y: shor shckheody dal shedy qokor al shes
+      dal          =   dal        r1 Q3 places  9.7-10.5 (f 169v) (common)
+      dal          =   dal        r3 Q4 places  2.5- 4.4 (l d r) (common)
+      shes         =   shes       r3 Q1 places  8.4-10.0 (m f)
+  rare items by quarter: Q1: 1 ['shes']  Q2: 0 []  Q3: 0 []  Q4: 0 []
+== qotesy
+  line 67 sign d: psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+      shofol       =   sh+ofol    r1 Q2 places  3.3- 5.8 (d r v)
+      okeody       ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      ytarody      +y  karody     r1 Q3 places 10.8-12.8 (169v t r)
+      dair         ~   daiir      r1 Q2 places 13.3-14.2 (170 171)
+  line 68 sign s: sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      dal          =   dal        r1 Q3 places  9.7-10.5 (f 169v) (common)
+      dal          =   dal        r3 Q4 places  2.5- 4.4 (l d r) (common)
+      dol          =   d o l      r1 Q4 places  8.4- 9.8 (m f)
+      dair         ~   daiir      r1 Q2 places 13.3-14.2 (170 171)
+  line 69 sign f: tosheo qokaldy oky ol kcheeky qoky dary okees oly
+      oky          ~   oty        r1 Q3 places  3.0- 3.9 (d)
+      qoky         ~   oty        r1 Q3 places  3.0- 3.9 (d)
+      okees        =   okees      r1 Q1 places  8.2- 9.5 (m f)
+  rare items by quarter: Q1: 1 ['okees']  Q2: 2 ['dair', 'shofol']  Q3: 3 ['oky', 'qoky', 'ytarody']  Q4: 2 ['dol', 'okeody']
+== ykaly
+  line 70 sign c: todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  line 71 sign 172: saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+      dal          =   dal        r1 Q3 places  9.7-10.5 (f 169v) (common)
+      dal          =   dal        r3 Q4 places  2.5- 4.4 (l d r) (common)
+      qokeody      ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+  rare items by quarter: Q1: 0 []  Q2: 0 []  Q3: 0 []  Q4: 1 ['qokeody']
+== doly
+  line 72 sign x: sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+      oteedy       ~   okey       r1 Q1 places 14.3-14.9 (171)
+      oteedy       ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      oteedy       ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      oteedy       ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+  rare items by quarter: Q1: 1 ['oteedy']  Q2: 1 ['oteedy']  Q3: 1 ['oteedy']  Q4: 0 []
+== saiin
+  line 73 sign o: ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+      qoteeod      ~   okeeod     r3 Q1 places 12.1-14.1 (r 170 171)
+      qoky         ~   oty        r1 Q3 places  3.0- 3.9 (d)
+  line 74 sign 172: ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+      ydaiin       +y  daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      ydaiin       +y  daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      qoky         ~   oty        r1 Q3 places  3.0- 3.9 (d)
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+  line 75 sign l: tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+      oteody       ~   oteeody    r4 Q4 places  8.5-11.8 (m f 169v t)
+      ar           =   ar         r1 Q1 places  6.9- 7.7 (x k) (common)
+      ar           =   ar         r4 Q2 places  9.7-11.1 (f 169v t) (common)
+      otey         ~   okey       r1 Q1 places 14.3-14.9 (171)
+      otey         =   otey       r1 Q2 places 14.5-15.2 (171 y)
+      otey         ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      otey         =   otey       r3 Q1 places  3.0- 4.8 (d r)
+  rare items by quarter: Q1: 2 ['otey', 'qoteeod']  Q2: 1 ['otey']  Q3: 2 ['otey', 'qoky']  Q4: 1 ['oteody']
+== qokal
+  line 76 sign r: daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      qokedy       ~   okey       r1 Q1 places 14.3-14.9 (171)
+      qokedy       ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      qokedy       ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      qokedy       ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      qotal        ~   okal       r1 Q4 places  5.0- 6.4 (r v x) (common)
+      qotal        ~   okal       r1 Q4 places  6.7- 8.1 (x k m) (common)
+      qotal        ~   otal       r3 Q4 places 11.6-13.5 (t r 170) (common)
+  line 77 sign t: qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+      qokey        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      qokey        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      qokey        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      qokey        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+      ar           =   ar         r1 Q1 places  6.9- 7.7 (x k) (common)
+      ar           =   ar         r4 Q2 places  9.7-11.1 (f 169v t) (common)
+      olkeol       ~   o+lkeeol   r3 Q1 places 14.9-18.3 (171 y c 172 o)
+      qokal        ~   okal       r1 Q4 places  5.0- 6.4 (r v x) (common)
+      qokal        ~   okal       r1 Q4 places  6.7- 8.1 (x k m) (common)
+      qokal        ~   otal       r3 Q4 places 11.6-13.5 (t r 170) (common)
+      qoky         ~   oty        r1 Q3 places  3.0- 3.9 (d)
+  rare items by quarter: Q1: 3 ['olkeol', 'qokedy', 'qokey']  Q2: 2 ['qokedy', 'qokey']  Q3: 3 ['qokedy', 'qokey', 'qoky']  Q4: 0 []
+== qolsa
+  line 78 sign o: dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+      aiin         =   aiin       r3 Q4 places  9.7-11.1 (f 169v t) (common)
+      aiin         =   aiin       r4 Q1 places  6.8- 9.1 (x k m f) (common)
+  line 79 sign x: sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+      oteey        ~   okey       r1 Q1 places 14.3-14.9 (171)
+      oteey        ~   otey       r1 Q2 places 14.5-15.2 (171 y)
+      oteey        ~   okeey      r1 Q3 places 14.6-16.1 (171 y c)
+      oteey        ~   otey       r3 Q1 places  3.0- 4.8 (d r)
+  line 80 sign p: daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+      daiin        =   daiin      r3 Q1 places  1.2- 2.7 (o l) (common)
+      daiin        =   daiin      r3 Q4 places  7.1- 9.4 (k m f) (common)
+      lkeol        ~   lkeeol     r3 Q1 places 16.0-18.3 (y c 172 o)
+  rare items by quarter: Q1: 2 ['lkeol', 'oteey']  Q2: 1 ['oteey']  Q3: 1 ['oteey']  Q4: 0 []
+== raral
+  line 81 sign d: lchey lkeedy chety shekaly shckhar
+  rare items by quarter: Q1: 0 []  Q2: 0 []  Q3: 0 []  Q4: 0 []

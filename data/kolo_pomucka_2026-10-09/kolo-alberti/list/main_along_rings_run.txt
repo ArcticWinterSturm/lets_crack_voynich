@@ -1,0 +1,44 @@
+f66r: 32 lines, 294 words
+
+== 3 words in a row that are daiin otey ofchey, the first words of ring 3 ==
+  f66r line 1 word 1: pdaiin oteedy opchedy
+
+== every word of f66r and the item of the wheel most like it (likeness >= 0.6) ==
+   1: pdaiin~daiin(3,1.00) oteedy~otey(3,1.00) opchedy~ofchey(3,1.00) chap chefchy~sheky(4,0.60) shddy ypches~shes(3,0.60) cholpchd okedals~otodal(4,0.71)
+   2: sair~sar(1,0.75) shekey~sheky(4,0.80) qokeedar~qokar(1,0.71) okal~otal(3,1.00) okedy~otey(3,1.00) qokeedy~otey(3,0.80) qokal~qokar(1,0.80) okedy~otey(3,1.00) qokshd~qokar(1,0.60)
+   3: ykshedy~yty(1,0.60) chady cthdy qokees~okees(1,0.80) cheeo~shes(3,0.67) okcho~okeeod(3,0.60) dy chekeey~sheky(4,0.80) chedy~sheky(4,0.75) chckhy
+   4: shdy~dshdy(1,0.75) qotedy~otey(3,0.80) chdy~dshdy(1,0.75) chedy~sheky(4,0.75) qotedal~otodal(4,0.71) chcpheor~sher(1,0.60) ykady~yty(1,0.60) dar~dar(4,1.00) qotey~otey(3,0.80) kol~lkeeol(3,0.60) ar~sar(1,0.67)
+   5: qokeeody~oteeody(4,0.86) qokeody~oteeody(4,0.86) qokeody~oteeody(4,0.86) qokar~qokar(1,1.00) sheky~sheky(4,1.00) qokeeody~oteeody(4,0.86) okedy~otey(3,1.00) kodary~teodar(4,0.67)
+   6: ykeeody~oteeody(4,0.83) choekeey~sheky(4,0.67) okeody~oteeody(4,1.00) chekeody~oteeody(4,0.71) qokeey~otey(3,0.80) dyky~yty(1,0.75) chctho rotaiin~opaiin(1,0.67)
+   7: dsheol~lkeeol(3,0.60) okaiin~opaiin(1,0.80) sheodaiin~chedaiin(3,0.86)
+   8: tocpheey~otey(3,0.75) dol~dal(3,0.67) kchody~oteeody(4,0.67) qokeody~oteeody(4,0.86) qokshy~qokar(1,0.60) qopaiin~opaiin(1,0.83) dairykodas okyd~oty(1,0.75)
+   9: dsholdaiir dalky~saly(1,0.60) shky~sheky(4,0.75) qoky~oty(1,0.75) shekair~chedaiin(3,0.67) choty~sheky(4,0.75) dar~dar(4,1.00) okeey~otey(3,1.00) shdy~dshdy(1,0.75) ykol~lkeeol(3,0.60)
+  10: qo cheky~sheky(4,1.00) shcthy dalalshedy cheta~sheky(4,0.75) r sheod~okeeod(3,0.60) shokaiir~qokar(1,0.67) chckhhy dard~daro(3,0.75)
+  11: shor~tchor(3,0.75) sheodal~deeodal(3,0.83) sholdy qokchedy~otey(3,0.67) qopchy~ofchey(3,0.60) qoty~oty(1,0.75) chedaiir~chedaiin(3,0.83) chees~shes(3,1.00) kardy~karody(1,0.83)
+  12: qokchey~otey(3,0.67) qokaiir~qokar(1,0.83) cheky~sheky(4,1.00) daly~saly(1,0.75) daiin~daiin(3,1.00) dal~dal(3,1.00) shedy~sheky(4,0.75) chedy~sheky(4,0.75) lkar~qokar(1,0.60) ol okedy~otey(3,1.00)
+  13: ol cheeky~sheky(4,1.00) daiir~daiir(1,1.00) chky~sheky(4,0.75) axor akar~qokar(1,0.60) ih y daiin~daiin(3,1.00)
+  14: pchof sholfordaiin qotar~qokar(1,1.00) otalor~otal(3,0.67) fchedyr~sher(1,0.60) chedy~sheky(4,0.75) dar~dar(4,1.00) odair~daiir(1,0.80) ofaram~daram(1,0.67)
+  15: dalcheeeky sheol~shkeal(1,0.60) dairody~karody(1,0.71) chekchy~sheky(4,0.80) shed~shes(3,0.67) ykesho l lor sheor~sher(1,0.75) cheal~shkeal(1,0.80)
+  16: dor~dar(4,0.67) shedy~sheky(4,0.75) okar~qokar(1,0.80) shedy~sheky(4,0.75) kcheody~oteeody(4,0.67) chxar daly~saly(1,0.75) fchdar~dar(4,0.75) cheor~sher(1,0.75) aly~saly(1,0.75) ry
+  17: shor~tchor(3,0.75) shckheody~oteeody(4,0.67) dal~dal(3,1.00) shedy~sheky(4,0.75) qokor~qokar(1,0.80) al~dal(3,0.67) shes~shes(3,1.00)
+  18: psheody~oteeody(4,0.67) cfhol shofol~ofol(1,0.80) okeody~oteeody(4,1.00) qokaldy ytarody~karody(1,0.86) shedy~sheky(4,0.75) shedy~sheky(4,0.75) dair~daiir(1,1.00)
+  19: sair~sar(1,0.75) ol daiin~daiin(3,1.00) daiin~daiin(3,1.00) dal~dal(3,1.00) dol~dal(3,0.67) cheody~oteeody(4,0.67) dair~daiir(1,1.00) aly~saly(1,0.75) dairal~daram(1,0.67) dolarshy dor~dar(4,0.67)
+  20: tosheo~okeeod(3,0.60) qokaldy oky~oty(1,1.00) ol kcheeky~sheky(4,1.00) qoky~oty(1,0.75) dary~daro(3,0.75) okees~okees(1,1.00) oly~oty(1,0.67)
+  21: todeeey~otey(3,0.75) keody~oteeody(4,0.83) chdy~dshdy(1,0.75) keody~oteeody(4,0.83) shedy~sheky(4,0.75) shekeefy~sheky(4,0.67) chdy~dshdy(1,0.75) sheol~shkeal(1,0.60) shol kedy~otey(3,0.75) daly~saly(1,0.75)
+  22: saiir~sar(1,0.75) cheol~shkeal(1,0.60) kal~otal(3,0.75) sheody~oteeody(4,0.67) chcthedy dal~dal(3,1.00) shol qokeody~oteeody(4,0.86) chody kechody~oteeody(4,0.67)
+  23: sshedy~ofchey(3,0.60) oteedy~otey(3,1.00) ykeeody~oteeody(4,0.83) sheocthy~sheky(4,0.60) ol ld lshedy~ofchey(3,0.60) chokeey~otey(3,0.80) chekey~sheky(4,0.80) chey~sheky(4,0.75)
+  24: ysheeod~okeeod(3,0.60) qoteeod~okeeod(3,0.83) qotol~qokar(1,0.60) qoky~oty(1,0.75) chckhedy shey~sheky(4,0.75) dcheol~lkeeol(3,0.60) cheky~sheky(4,1.00) cheo~shes(3,0.67) dor~dar(4,0.67)
+  25: ydaiin~daiin(3,0.80) shedy~sheky(4,0.75) otchedy~otey(3,0.80) oteochey~oteeody(4,0.71) tolchedy~ofchey(3,0.80) lsheody~oteeody(4,0.67) qoky~oty(1,0.75) daiin~daiin(3,1.00) otam~otal(3,0.75)
+  26: tcheo~shes(3,0.67) sheor~sher(1,0.75) oteody~oteeody(4,1.00) lpchees~shes(3,0.60) ol ar~sar(1,0.67) alkey~otey(3,0.60) otey~otey(3,1.00) ltsholy~lkeeol(3,0.67) shecthy~sheky(4,0.75) r ol
+  27: daiin~daiin(3,1.00) sheol~shkeal(1,0.60) qocthedy~otey(3,0.60) qokedy~otey(3,0.80) lchey~ofchey(3,0.60) qokaly~qokar(1,0.67) shcthy qotal~qokar(1,0.80) otchdy~oteeody(4,0.67)
+  28: qokey~otey(3,0.80) ar~sar(1,0.67) olkeol~lkeeol(3,0.83) qokal~qokar(1,0.80) cheoky~sheky(4,0.80) ykchdy~yty(1,0.60) chody sheody~oteeody(4,0.67) qoky~oty(1,0.75) ldy
+  29: dor~dar(4,0.67) aiin~aiin(4,1.00) sheeol~shkeal(1,0.60) lshedy~ofchey(3,0.60) lchedy~ofchey(3,0.60) cheedy~sheky(4,0.75) shekol~sheky(4,0.60) dalol~daro(3,0.60) lodaiin~opaiin(1,0.67)
+  30: sheol~shkeal(1,0.60) oteey~otey(3,1.00) ldaiin~daiin(3,0.80) okalchedy pchedy~ofchey(3,0.80) kody~oty(1,0.67) qotchedy~otey(3,0.67) cphedy
+  31: daiin~daiin(3,1.00) shey~sheky(4,0.75) qoteoly~oteeody(4,0.71) raiin~saiin(1,0.75) sheedy~sheky(4,0.75) shcthy lkeol~lkeeol(3,1.00) qokol~qokar(1,0.60) dkar~dar(4,0.75)
+  32: lchey~ofchey(3,0.60) lkeedy~otey(3,0.75) chety~sheky(4,1.00) shekaly~sheky(4,0.67) shckhar
+
+== the run of the leaf along a ring, and where f66r stands among the pages ==
+  ring 3: f66r scores 1.65, place 1 of 186; the best 5: f66r 1.65, f86v5 1.45, f33r 1.30, f84v 1.25, f81r 1.25
+    daiin=pdaiin  otey=oteedy  ofchey=opchedy
+  ring 1: f66r scores 1.15, place 7 of 186; the best 5: f108r 1.45, f86v6 1.32, f107v 1.25, f114v 1.25, f107r 1.25
+    daiir=dar  otey=okeey  dshdy=shdy

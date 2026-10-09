@@ -1,0 +1,145 @@
+==== ring 3 as drawn (+0.0)
+  line  1 sign y    own 0  others at least as many: 16 of 16   
+  line  2 sign o    own 0  others at least as many: 16 of 16   
+  line  5 sign y    own 0  others at least as many: 16 of 16   
+  line  6 sign d    own 0  others at least as many: 16 of 16   
+  line  7 sign o    own 0  others at least as many: 16 of 16   
+  line  8 sign f    own 2  others at least as many: 2 of 15   Q3: qopaiin=opaiin  [ray: opaiin dal dar teodar] | Q4: dol=dol qokeody=oteeody  [ray: shkeal dol daiin aiin oteeody]
+  line  9 sign 169  own 0  others at least as many: 16 of 16   
+  line 10 sign x    own 0  others at least as many: 16 of 16   
+  line 12 sign d    own 0  others at least as many: 16 of 16   
+  line 14 sign y    own 0  others at least as many: 16 of 16   
+  line 15 sign f    own 0  others at least as many: 15 of 15   
+  line 16 sign f    own 0  others at least as many: 15 of 15   
+  line 17 sign y    own 0  others at least as many: 16 of 16   
+  line 18 sign d    own 1  others at least as many: 8 of 16   Q2: shofol=shofol  [ray: shofol dkedar]
+  line 20 sign f    own 1  others at least as many: 5 of 15   Q1: okees=okees  [ray: okees shes aiin]
+  line 21 sign c    own 0  others at least as many: 16 of 16   
+  line 22 sign 172  own 0  others at least as many: 16 of 16   
+  line 23 sign x    own 0  others at least as many: 16 of 16   
+  line 24 sign o    own 0  others at least as many: 16 of 16   
+  line 25 sign 172  own 0  others at least as many: 16 of 16   
+  line 26 sign l    own 0  others at least as many: 16 of 16   
+  line 27 sign r    own 1  others at least as many: 2 of 16   Q4: qotal=otal  [ray: dydas otal xsl]
+  line 28 sign t    own 1  others at least as many: 4 of 16   Q4: qokal=otal  [ray: shkeal dydas aiin otal oteeody]
+  line 29 sign o    own 0  others at least as many: 16 of 16   
+  line 30 sign x    own 0  others at least as many: 16 of 16   
+  line 31 sign p    own 0  others at least as many: 15 of 15   
+  line 32 sign d    own 0  others at least as many: 16 of 16   
+  lines with a rare item of the line on the ray of its own sign: 5 of 27
+==== ring 3 beak of ring 3 under y of Q1 (+95.6)
+  line  1 sign y    own 0  others at least as many: 16 of 16   
+  line  2 sign o    own 0  others at least as many: 16 of 16   
+  line  5 sign y    own 0  others at least as many: 16 of 16   
+  line  6 sign d    own 0  others at least as many: 16 of 16   
+  line  7 sign o    own 0  others at least as many: 16 of 16   
+  line  8 sign f    own 2  others at least as many: 2 of 15   Q3: qopaiin=opaiin  [ray: opaiin dal aros dar teodar] | Q4: dol=dol qokeody=oteeody  [ray: shkeal dol deeodal oteeody]
+  line  9 sign 169  own 0  others at least as many: 16 of 16   
+  line 10 sign x    own 0  others at least as many: 16 of 16   
+  line 12 sign d    own 0  others at least as many: 16 of 16   
+  line 14 sign y    own 0  others at least as many: 16 of 16   
+  line 15 sign f    own 0  others at least as many: 15 of 15   
+  line 16 sign f    own 0  others at least as many: 15 of 15   
+  line 17 sign y    own 0  others at least as many: 16 of 16   
+  line 18 sign d    own 1  others at least as many: 8 of 16   Q2: shofol=shofol  [ray: shofol otey]
+  line 20 sign f    own 1  others at least as many: 5 of 15   Q1: okees=okees  [ray: okees daiin aiin aiin]
+  line 21 sign c    own 0  others at least as many: 16 of 16   
+  line 22 sign 172  own 0  others at least as many: 16 of 16   
+  line 23 sign x    own 0  others at least as many: 16 of 16   
+  line 24 sign o    own 0  others at least as many: 16 of 16   
+  line 25 sign 172  own 0  others at least as many: 16 of 16   
+  line 26 sign l    own 0  others at least as many: 16 of 16   
+  line 27 sign r    own 1  others at least as many: 1 of 16   Q1: qotal=otal  [ray: soefchees otal]
+  line 28 sign t    own 1  others at least as many: 3 of 16   Q1: qokal=otal  [ray: soefchees aiin otal]
+  line 29 sign o    own 0  others at least as many: 16 of 16   
+  line 30 sign x    own 0  others at least as many: 16 of 16   
+  line 31 sign p    own 0  others at least as many: 15 of 15   
+  line 32 sign d    own 0  others at least as many: 16 of 16   
+  lines with a rare item of the line on the ray of its own sign: 5 of 27
+==== ring 3 beak of ring 3 under y of Q2 (-173.0)
+  line  1 sign y    own 0  others at least as many: 16 of 16   
+  line  2 sign o    own 0  others at least as many: 16 of 16   
+  line  5 sign y    own 0  others at least as many: 16 of 16   
+  line  6 sign d    own 0  others at least as many: 16 of 16   
+  line  7 sign o    own 0  others at least as many: 16 of 16   
+  line  8 sign f    own 2  others at least as many: 2 of 15   Q3: qopaiin=opaiin  [ray: opaiin dal shes dar teodar] | Q4: dol=dol qokeody=oteeody  [ray: shkeal dol dkedar oteeody]
+  line  9 sign 169  own 0  others at least as many: 16 of 16   
+  line 10 sign x    own 0  others at least as many: 16 of 16   
+  line 12 sign d    own 0  others at least as many: 16 of 16   
+  line 14 sign y    own 0  others at least as many: 16 of 16   
+  line 15 sign f    own 0  others at least as many: 15 of 15   
+  line 16 sign f    own 0  others at least as many: 15 of 15   
+  line 17 sign y    own 0  others at least as many: 16 of 16   
+  line 18 sign d    own 1  others at least as many: 8 of 16   Q2: shofol=shofol  [ray: shofol dal]
+  line 20 sign f    own 1  others at least as many: 5 of 15   Q1: okees=okees  [ray: okees deeodal aiin]
+  line 21 sign c    own 0  others at least as many: 16 of 16   
+  line 22 sign 172  own 0  others at least as many: 16 of 16   
+  line 23 sign x    own 0  others at least as many: 16 of 16   
+  line 24 sign o    own 0  others at least as many: 16 of 16   
+  line 25 sign 172  own 0  others at least as many: 16 of 16   
+  line 26 sign l    own 0  others at least as many: 16 of 16   
+  line 27 sign r    own 1  others at least as many: 2 of 16   Q2: qotal=otal  [ray: otal]
+  line 28 sign t    own 1  others at least as many: 4 of 16   Q2: qokal=otal  [ray: yty aiin otal]
+  line 29 sign o    own 0  others at least as many: 16 of 16   
+  line 30 sign x    own 0  others at least as many: 16 of 16   
+  line 31 sign p    own 0  others at least as many: 15 of 15   
+  line 32 sign d    own 0  others at least as many: 16 of 16   
+  lines with a rare item of the line on the ray of its own sign: 5 of 27
+==== ring 3 beak of ring 3 under y of Q3 (-86.9)
+  line  1 sign y    own 0  others at least as many: 16 of 16   
+  line  2 sign o    own 0  others at least as many: 16 of 16   
+  line  5 sign y    own 0  others at least as many: 16 of 16   
+  line  6 sign d    own 0  others at least as many: 16 of 16   
+  line  7 sign o    own 0  others at least as many: 16 of 16   
+  line  8 sign f    own 2  others at least as many: 2 of 15   Q3: qopaiin=opaiin  [ray: opaiin dal aiin dar teodar] | Q4: dol=dol qokeody=oteeody  [ray: shkeal dol ofchey shes oteeody]
+  line  9 sign 169  own 0  others at least as many: 16 of 16   
+  line 10 sign x    own 0  others at least as many: 16 of 16   
+  line 12 sign d    own 0  others at least as many: 16 of 16   
+  line 14 sign y    own 0  others at least as many: 16 of 16   
+  line 15 sign f    own 0  others at least as many: 15 of 15   
+  line 16 sign f    own 0  others at least as many: 15 of 15   
+  line 17 sign y    own 0  others at least as many: 16 of 16   
+  line 18 sign d    own 1  others at least as many: 8 of 16   Q2: shofol=shofol  [ray: shofol eeety]
+  line 20 sign f    own 1  others at least as many: 5 of 15   Q1: okees=okees  [ray: okees aros aiin]
+  line 21 sign c    own 0  others at least as many: 16 of 16   
+  line 22 sign 172  own 0  others at least as many: 16 of 16   
+  line 23 sign x    own 0  others at least as many: 16 of 16   
+  line 24 sign o    own 0  others at least as many: 16 of 16   
+  line 25 sign 172  own 0  others at least as many: 16 of 16   
+  line 26 sign l    own 0  others at least as many: 16 of 16   
+  line 27 sign r    own 1  others at least as many: 2 of 16   Q3: qotal=otal  [ray: karody otal daro teodar]
+  line 28 sign t    own 1  others at least as many: 4 of 16   Q3: qokal=otal  [ray: karody otal teodar]
+  line 29 sign o    own 0  others at least as many: 16 of 16   
+  line 30 sign x    own 0  others at least as many: 16 of 16   
+  line 31 sign p    own 0  others at least as many: 15 of 15   
+  line 32 sign d    own 0  others at least as many: 16 of 16   
+  lines with a rare item of the line on the ray of its own sign: 5 of 27
+==== ring 3 beak of ring 3 under y of Q4 (-3.0)
+  line  1 sign y    own 0  others at least as many: 16 of 16   
+  line  2 sign o    own 0  others at least as many: 16 of 16   
+  line  5 sign y    own 0  others at least as many: 16 of 16   
+  line  6 sign d    own 0  others at least as many: 16 of 16   
+  line  7 sign o    own 0  others at least as many: 16 of 16   
+  line  8 sign f    own 2  others at least as many: 2 of 15   Q3: qopaiin=opaiin  [ray: opaiin dal tchor dar teodar] | Q4: dol=dol qokeody=oteeody  [ray: shkeal dol daiin aiin oteeody]
+  line  9 sign 169  own 0  others at least as many: 16 of 16   
+  line 10 sign x    own 0  others at least as many: 16 of 16   
+  line 12 sign d    own 0  others at least as many: 16 of 16   
+  line 14 sign y    own 0  others at least as many: 16 of 16   
+  line 15 sign f    own 0  others at least as many: 15 of 15   
+  line 16 sign f    own 0  others at least as many: 15 of 15   
+  line 17 sign y    own 0  others at least as many: 16 of 16   
+  line 18 sign d    own 1  others at least as many: 8 of 16   Q2: shofol=shofol  [ray: shofol dkedar]
+  line 20 sign f    own 1  others at least as many: 5 of 15   Q1: okees=okees  [ray: okees shes aiin]
+  line 21 sign c    own 0  others at least as many: 16 of 16   
+  line 22 sign 172  own 0  others at least as many: 16 of 16   
+  line 23 sign x    own 0  others at least as many: 16 of 16   
+  line 24 sign o    own 0  others at least as many: 16 of 16   
+  line 25 sign 172  own 0  others at least as many: 16 of 16   
+  line 26 sign l    own 0  others at least as many: 16 of 16   
+  line 27 sign r    own 1  others at least as many: 2 of 16   Q4: qotal=otal  [ray: dydas otal xsl]
+  line 28 sign t    own 1  others at least as many: 4 of 16   Q4: qokal=otal  [ray: shkeal dydas otal oteeody]
+  line 29 sign o    own 0  others at least as many: 16 of 16   
+  line 30 sign x    own 0  others at least as many: 16 of 16   
+  line 31 sign p    own 0  others at least as many: 15 of 15   
+  line 32 sign d    own 0  others at least as many: 16 of 16   
+  lines with a rare item of the line on the ray of its own sign: 5 of 27

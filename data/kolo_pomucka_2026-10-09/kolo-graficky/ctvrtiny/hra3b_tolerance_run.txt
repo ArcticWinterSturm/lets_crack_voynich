@@ -1,0 +1,16 @@
+near 0.60: best [(121.0, 3), (-86.5, 3), (-87.0, 3), (-149.5, 3), (-150.0, 3)]; quarter back (-88 to -85): 3; turns with as many: 5 of 720; drawn 0
+near 0.80: best [(-149.5, 4), (-150.0, 4), (121.0, 3), (93.0, 3), (-16.5, 3)]; quarter back (-88 to -85): 3; turns with as many: 11 of 720; drawn 0
+near 1.00: best [(-86.0, 4), (-149.5, 4), (-150.0, 4), (140.0, 3), (121.5, 3)]; quarter back (-88 to -85): 4; turns with as many: 3 of 720; drawn 0
+near 1.25: best [(121.5, 4), (92.5, 4), (82.5, 4), (-56.5, 4), (-86.0, 4)]; quarter back (-88 to -85): 4; turns with as many: 8 of 720; drawn 0
+near 1.50: best [(82.0, 5), (121.5, 4), (121.0, 4), (93.0, 4), (92.5, 4)]; quarter back (-88 to -85): 4; turns with as many: 16 of 720; drawn 1
+near 2.00: best [(92.5, 5), (92.0, 5), (82.5, 5), (82.0, 5), (81.5, 5)]; quarter back (-88 to -85): 4; turns with as many: 33 of 720; drawn 1
+ring 3 marks over the same sign of ring 4 (ring 3 turned), near 1.0
+  best [(2, 45.0), (2, 44.5), (2, 44.0), (2, 15.5), (2, 15.0), (2, 14.5)] quarter back [(1, -88.0), (1, -87.5), (1, -87.0), (1, -86.5), (0, -86.0), (0, -85.5), (0, -85.0)]
+  at -86.0: 1 over 3 words [('a', 'a', 'daiin'), ('r', 'r', 'daro'), ('o', 'o', 'okeeod'), ('k', 'k', 'okeeod')]
+  at -86.0: 4 under 3 marks []
+  at -86.0: 4 under 3 words []
+  at -86.0: words of 1 over words of 3, same first glyph near:  [('rkedam', 'eeety'), ('dshdy', 'kedar'), ('shkeal', 'shes'), ('shkeal', 'shes')]
+  at -86.9: 1 over 3 words [('a', 'a', 'daiin'), ('r', 'r', 'daro'), ('o', 'o', 'okeeod')]
+  at -86.9: 4 under 3 marks [('o', 'o', 'o')]
+  at -86.9: 4 under 3 words []
+  at -86.9: words of 1 over words of 3, same first glyph near:  [('saly', 'lkeeol'), ('rkedam', 'eeety'), ('dshdy', 'kedar'), ('opaiin', 'aiin'), ('shkeal', 'shes')]

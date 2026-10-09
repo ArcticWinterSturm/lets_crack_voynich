@@ -1,0 +1,451 @@
+avoided pairs: d>d d>k d>r d>sh d>t l>a l>l l>r l>y m>a m>d m>k m>l n>a n>f n>k n>l n>r n>s n>t o>o o>sh o>y r>d r>k r>l r>r r>s r>t s>d s>k s>l s>r s>s s>t y>a y>sh
+
+# the doubted sign of ring 4 taken as r
+  ring 4, the next written sign, clockwise
+      -y: d l o s t
+      -n: d
+      -r: a m o t y
+      -s: d l y
+      -o: l r
+      -l: k o r s sh
+      -d: f y
+      -m: a
+      targets 7 of 15: y>o r>o r>a o>l o>r l>o l>k
+      hand 1  1 of 2: y>t
+      avoided 5 of 37: l>r m>a r>t s>d s>l
+  ring 4, the next written sign, AGAINST the clock
+      -y: d o r s sh
+      -n: m
+      -r: d l o r y
+      -s: f l o
+      -o: a l
+      -l: k o s t y
+      -d: a s
+      -m: r
+      targets 6 of 15: y>o r>o s>o o>l l>o l>k
+      hand 1  0 of 2: 
+      avoided 6 of 37: l>y r>d r>l r>r s>l y>sh
+  ring 4, the second written sign (every other), clockwise
+      -y: k l s t
+      -n: f
+      -r: a o r sh t
+      -s: l o y
+      -o: r y
+      -l: a d l m o
+      -d: d s
+      -m: d
+      targets 6 of 15: r>o r>a s>o o>r l>o l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 9 of 37: d>d l>a l>l m>d n>f o>y r>r r>t s>l
+  ring 4, the second written sign (every other), AGAINST the clock
+      -y: f o s t
+      -n: r
+      -r: a d k l o y
+      -s: d sh t
+      -o: r s
+      -l: d l o s y
+      -d: l m
+      -m: l
+      targets 6 of 15: y>o r>o r>a o>r l>o l>d
+      hand 1  1 of 2: y>t
+      avoided 9 of 37: l>l l>y m>l n>r r>d r>k r>l s>d s>t
+  ring 4, the next two written signs, clockwise
+      -y: d k l o s t
+      -n: d f
+      -r: a m o r sh t y
+      -s: d l o y
+      -o: l r y
+      -l: a d k l m o r s sh
+      -d: d f s y
+      -m: a d
+      targets 9 of 15: y>o r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 12 of 37: d>d l>a l>l l>r m>a m>d n>f o>y r>r r>t s>d s>l
+  ring 4, the next two written signs, AGAINST the clock
+      -y: d f o r s sh t
+      -n: m r
+      -r: a d k l o r y
+      -s: d f l o sh t
+      -o: a l r s
+      -l: d k l o s t y
+      -d: a l m s
+      -m: l r
+      targets 9 of 15: y>o r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  1 of 2: y>t
+      avoided 12 of 37: l>l l>y m>l n>r r>d r>k r>l r>r s>d s>l s>t y>sh
+  ring 4, the next four written signs, clockwise
+      -y: d k l o r s sh t
+      -n: d f s y
+      -r: a d f l m o r s sh t y
+      -s: d k l o r t y
+      -o: a l m r t y
+      -l: a d k l m o r s sh y
+      -d: d f l o s t y
+      -m: a d f s
+      targets 9 of 15: y>o r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 22 of 37: d>d d>t l>a l>l l>r l>y m>a m>d n>f n>s o>y r>d r>l r>r r>s r>t s>d s>k s>l s>r s>t y>sh
+  ring 4, the next four written signs, AGAINST the clock
+      -y: a d f l o r s sh t y
+      -n: l m o r
+      -r: a d k l o r s y
+      -s: a d f l m o r sh t y
+      -o: a k l o r s sh
+      -l: d f k l o r s sh t y
+      -d: a l m r s t y
+      -m: l o r
+      targets 11 of 15: y>o n>o r>o r>a s>a s>o o>l o>r l>o l>k l>d
+      hand 1  1 of 2: y>t
+      avoided 21 of 37: d>r d>t l>l l>r l>y m>l n>l n>r o>o o>sh r>d r>k r>l r>r r>s s>d s>l s>r s>t y>a y>sh
+  ring 4, single signs and aiin, ar: 1 to 2 places of the row further, clockwise
+      -y: d k l t
+      -n: d
+      -r: m o t y
+      -s: d l y
+      -o: l r y
+      -l: k m r s
+      -d: y
+      -m: a
+      targets 4 of 15: r>o o>l o>r l>k
+      hand 1  2 of 2: y>k y>t
+      avoided 6 of 37: l>r m>a o>y r>t s>d s>l
+  ring 4, single signs and aiin, ar: 1 to 2 places of the row further, AGAINST the clock
+      -y: d f o r s
+      -n: m
+      -r: l o
+      -s: f l o
+      -o: a
+      -l: o s t y
+      -d: a s
+      -m: r
+      targets 4 of 15: y>o r>o s>o l>o
+      hand 1  0 of 2: 
+      avoided 3 of 37: l>y r>l s>l
+  ring 4, single signs and aiin, ar: 3 to 4 places further, clockwise
+      -y: d k l s
+      -n: .
+      -r: a l r t y
+      -s: k l o y
+      -o: l m r t
+      -l: a d m o
+      -d: d f s
+      -m: a d
+      targets 6 of 15: r>a s>o o>l o>r l>o l>d
+      hand 1  1 of 2: y>k
+      avoided 9 of 37: d>d l>a m>a m>d r>l r>r r>t s>k s>l
+  ring 4, single signs and aiin, ar: 3 to 4 places further, AGAINST the clock
+      -y: a f s
+      -n: m r
+      -r: a k o r
+      -s: d o t y
+      -o: a l s
+      -l: f k l o r y
+      -d: a l m t
+      -m: l
+      targets 6 of 15: r>o r>a s>o o>l l>o l>k
+      hand 1  0 of 2: 
+      avoided 11 of 37: d>t l>l l>r l>y m>l n>r r>k r>r s>d s>t y>a
+  ring 4, single signs and aiin, ar: 1 to 4 places further, clockwise
+      -y: d k l s t
+      -n: d
+      -r: a l m o r t y
+      -s: d k l o y
+      -o: l m r t y
+      -l: a d k m o r s
+      -d: d f s y
+      -m: a d
+      targets 8 of 15: r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 12 of 37: d>d l>a l>r m>a m>d o>y r>l r>r r>t s>d s>k s>l
+  ring 4, single signs and aiin, ar: 1 to 4 places further, AGAINST the clock
+      -y: a d f o r s
+      -n: m r
+      -r: a k l o r
+      -s: d f l o t y
+      -o: a l s
+      -l: f k l o r s t y
+      -d: a l m s t
+      -m: l r
+      targets 7 of 15: y>o r>o r>a s>o o>l l>o l>k
+      hand 1  0 of 2: 
+      avoided 13 of 37: d>t l>l l>r l>y m>l n>r r>k r>l r>r s>d s>l s>t y>a
+
+# the doubted sign of ring 4 taken as the mark 170
+  ring 4, the next written sign, clockwise
+      -y: d l o s t
+      -n: d
+      -r: a m o t
+      -s: d l y
+      -o: l y
+      -l: k o r s sh
+      -d: f y
+      -m: a
+      targets 6 of 15: y>o r>o r>a o>l l>o l>k
+      hand 1  1 of 2: y>t
+      avoided 6 of 37: l>r m>a o>y r>t s>d s>l
+  ring 4, the next written sign, AGAINST the clock
+      -y: d o s sh
+      -n: m
+      -r: d l r y
+      -s: f l o
+      -o: a l
+      -l: k o s t y
+      -d: a s
+      -m: r
+      targets 5 of 15: y>o s>o o>l l>o l>k
+      hand 1  0 of 2: 
+      avoided 6 of 37: l>y r>d r>l r>r s>l y>sh
+  ring 4, the second written sign (every other), clockwise
+      -y: k l s t
+      -n: f
+      -r: a o sh y
+      -s: l o y
+      -o: r t
+      -l: a d l m o
+      -d: d s
+      -m: d
+      targets 6 of 15: r>o r>a s>o o>r l>o l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 6 of 37: d>d l>a l>l m>d n>f s>l
+  ring 4, the second written sign (every other), AGAINST the clock
+      -y: a f o s t
+      -n: r
+      -r: d k l o y
+      -s: d sh t
+      -o: r s
+      -l: d l o s y
+      -d: l m
+      -m: l
+      targets 5 of 15: y>o r>o o>r l>o l>d
+      hand 1  1 of 2: y>t
+      avoided 10 of 37: l>l l>y m>l n>r r>d r>k r>l s>d s>t y>a
+  ring 4, the next two written signs, clockwise
+      -y: d k l o s t
+      -n: d f
+      -r: a m o sh t y
+      -s: d l o y
+      -o: l r t y
+      -l: a d k l m o r s sh
+      -d: d f s y
+      -m: a d
+      targets 9 of 15: y>o r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 11 of 37: d>d l>a l>l l>r m>a m>d n>f o>y r>t s>d s>l
+  ring 4, the next two written signs, AGAINST the clock
+      -y: a d f o s sh t
+      -n: m r
+      -r: d k l o r y
+      -s: d f l o sh t
+      -o: a l r s
+      -l: d k l o s t y
+      -d: a l m s
+      -m: l r
+      targets 8 of 15: y>o r>o s>o o>l o>r l>o l>k l>d
+      hand 1  1 of 2: y>t
+      avoided 13 of 37: l>l l>y m>l n>r r>d r>k r>l r>r s>d s>l s>t y>a y>sh
+  ring 4, the next four written signs, clockwise
+      -y: d k l o r s sh t
+      -n: d f s y
+      -r: a d f l m o s sh t y
+      -s: d k l o r t y
+      -o: a l m r s t y
+      -l: a d k l m o r s sh y
+      -d: d f l o s t y
+      -m: a d f s
+      targets 9 of 15: y>o r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 21 of 37: d>d d>t l>a l>l l>r l>y m>a m>d n>f n>s o>y r>d r>l r>s r>t s>d s>k s>l s>r s>t y>sh
+  ring 4, the next four written signs, AGAINST the clock
+      -y: a d f l o r s sh t y
+      -n: l m o r
+      -r: d k l o r s y
+      -s: a d f l m o sh t y
+      -o: a k l o r s sh
+      -l: a d f k l o s sh t y
+      -d: a l m r s t y
+      -m: l o r
+      targets 10 of 15: y>o n>o r>o s>a s>o o>l o>r l>o l>k l>d
+      hand 1  1 of 2: y>t
+      avoided 20 of 37: d>r d>t l>a l>l l>y m>l n>l n>r o>o o>sh r>d r>k r>l r>r r>s s>d s>l s>t y>a y>sh
+  ring 4, single signs and aiin, ar: 1 to 2 places of the row further, clockwise
+      -y: d k l t
+      -n: d
+      -r: m o
+      -s: d l y
+      -o: l y
+      -l: k m r s
+      -d: y
+      -m: a
+      targets 3 of 15: r>o o>l l>k
+      hand 1  2 of 2: y>k y>t
+      avoided 5 of 37: l>r m>a o>y s>d s>l
+  ring 4, single signs and aiin, ar: 1 to 2 places of the row further, AGAINST the clock
+      -y: d f o s
+      -n: m
+      -r: l
+      -s: f l o
+      -o: a
+      -l: o s t y
+      -d: a s
+      -m: r
+      targets 3 of 15: y>o s>o l>o
+      hand 1  0 of 2: 
+      avoided 3 of 37: l>y r>l s>l
+  ring 4, single signs and aiin, ar: 3 to 4 places further, clockwise
+      -y: d k l s
+      -n: .
+      -r: a y
+      -s: k l o y
+      -o: l m r t
+      -l: a d m o
+      -d: d f s
+      -m: a d
+      targets 6 of 15: r>a s>o o>l o>r l>o l>d
+      hand 1  1 of 2: y>k
+      avoided 6 of 37: d>d l>a m>a m>d s>k s>l
+  ring 4, single signs and aiin, ar: 3 to 4 places further, AGAINST the clock
+      -y: a f s
+      -n: m r
+      -r: k o r
+      -s: d o t y
+      -o: a l s
+      -l: f k l o y
+      -d: a l m t
+      -m: l
+      targets 5 of 15: r>o s>o o>l l>o l>k
+      hand 1  0 of 2: 
+      avoided 10 of 37: d>t l>l l>y m>l n>r r>k r>r s>d s>t y>a
+  ring 4, single signs and aiin, ar: 1 to 4 places further, clockwise
+      -y: d k l s t
+      -n: d
+      -r: a m o y
+      -s: d k l o y
+      -o: l m r t y
+      -l: a d k m o r s
+      -d: d f s y
+      -m: a d
+      targets 8 of 15: r>o r>a s>o o>l o>r l>o l>k l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 9 of 37: d>d l>a l>r m>a m>d o>y s>d s>k s>l
+  ring 4, single signs and aiin, ar: 1 to 4 places further, AGAINST the clock
+      -y: a d f o s
+      -n: m r
+      -r: k l o r
+      -s: d f l o t y
+      -o: a l s
+      -l: f k l o s t y
+      -d: a l m s t
+      -m: l r
+      targets 6 of 15: y>o r>o s>o o>l l>o l>k
+      hand 1  0 of 2: 
+      avoided 12 of 37: d>t l>l l>y m>l n>r r>k r>l r>r s>d s>l s>t y>a
+
+# the end found on the row
+  row, letters on the next 3 places, clockwise
+      -y: o
+      -n: .
+      -r: k
+      -s: .
+      -o: d l r
+      -l: d r
+      -d: r
+      -m: f t
+      targets 5 of 15: y>o o>l o>r o>d l>d
+      hand 1  0 of 2: 
+      avoided 3 of 37: d>r l>r r>k
+  row, letters on the next 3 places, AGAINST the clock
+      -y: .
+      -n: .
+      -r: d l o
+      -s: .
+      -o: y
+      -l: o
+      -d: l o
+      -m: k
+      targets 2 of 15: r>o l>o
+      hand 1  0 of 2: 
+      avoided 4 of 37: m>k o>y r>d r>l
+  row, letters on the next 6 places, clockwise
+      -y: d l o r
+      -n: .
+      -r: f k m
+      -s: .
+      -o: d k l r
+      -l: d k m r
+      -d: f k m r
+      -m: f t
+      targets 6 of 15: y>o o>l o>r o>d l>k l>d
+      hand 1  0 of 2: 
+      avoided 4 of 37: d>k d>r l>r r>k
+  row, letters on the next 6 places, AGAINST the clock
+      -y: f t
+      -n: .
+      -r: d l o y
+      -s: .
+      -o: y
+      -l: o y
+      -d: l o y
+      -m: d k l r
+      targets 2 of 15: r>o l>o
+      hand 1  1 of 2: y>t
+      avoided 7 of 37: l>y m>d m>k m>l o>y r>d r>l
+  ring 4 straight under it, clockwise
+      -y: o t y
+      -n: .
+      -r: l m r sh y
+      -s: .
+      -o: k o s
+      -l: l o s
+      -d: d
+      -m: a d o
+      targets 2 of 15: y>o l>o
+      hand 1  1 of 2: y>t
+      avoided 7 of 37: d>d l>l m>a m>d o>o r>l r>r
+  ring 4 under the next 3 places, clockwise
+      -y: k l o s t
+      -n: .
+      -r: a d m r sh y
+      -s: .
+      -o: d l m o r s sh y
+      -l: d l m r sh y
+      -d: a d l m r sh y
+      -m: a d o t
+      targets 6 of 15: y>o r>a o>l o>r o>d l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 13 of 37: d>d d>r d>sh l>l l>r l>y m>a m>d o>o o>sh o>y r>d r>r
+  ring 4 under the next 3 places, AGAINST the clock
+      -y: f l o r s t y
+      -n: .
+      -r: d k l o s
+      -s: .
+      -o: l o t y
+      -l: k l o s t
+      -d: k l o s
+      -m: a d m r sh y
+      targets 5 of 15: y>o r>o o>l l>o l>k
+      hand 1  1 of 2: y>t
+      avoided 10 of 37: d>k l>l m>a m>d o>o o>y r>d r>k r>l r>s
+  ring 4 under it and the next 3 places, clockwise
+      -y: k l o s t y
+      -n: .
+      -r: a d l m r sh y
+      -s: .
+      -o: d k l m o r s sh y
+      -l: d l m o r s sh y
+      -d: a d l m r sh y
+      -m: a d o t
+      targets 7 of 15: y>o r>a o>l o>r o>d l>o l>d
+      hand 1  2 of 2: y>k y>t
+      avoided 14 of 37: d>d d>r d>sh l>l l>r l>y m>a m>d o>o o>sh o>y r>d r>l r>r
+  ring 4 under it and the next 3 places, AGAINST the clock
+      -y: f l o r s t y
+      -n: .
+      -r: d k l m o r s sh y
+      -s: .
+      -o: k l o s t y
+      -l: k l o s t
+      -d: d k l o s
+      -m: a d m o r sh y
+      targets 5 of 15: y>o r>o o>l l>o l>k
+      hand 1  1 of 2: y>t
+      avoided 12 of 37: d>d d>k l>l m>a m>d o>o o>y r>d r>k r>l r>r r>s

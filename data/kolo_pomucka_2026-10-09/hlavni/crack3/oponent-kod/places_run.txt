@@ -1,0 +1,107 @@
+== 171 as drawn: words 6, opposite 4, pairs 4; places 9, different signs 7   q1: l s  q2: y  q3: r sh  q4: k l o s ==
+
+== every kind of sign of the row by itself, its own cells ==
+  o     words 0, opposite 0, pairs 0; places 3, different signs 3   q1: v  q2: k  q3: s  q4: -
+  l     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: l  q2: -  q3: -  q4: -
+  d     words 1, opposite 0, pairs 1; places 3, different signs 3   q1: -  q2: sh x  q3: d  q4: -
+  r     words 2, opposite 1, pairs 2; places 7, different signs 6   q1: c l r  q2: l o y  q3: -  q4: x
+  v     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: m  q2: -  q3: -  q4: -
+  x     words 0, opposite 0, pairs 0; places 2, different signs 2   q1: -  q2: r  q3: a  q4: -
+  k     words 0, opposite 0, pairs 0; places 0, different signs 0   q1: -  q2: -  q3: -  q4: -
+  m     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: -  q2: -  q3: -  q4: d
+  f     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: o  q2: -  q3: -  q4: -
+  169v  words 0, opposite 0, pairs 0; places 3, different signs 2   q1: d o  q2: -  q3: -  q4: -
+  t     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: d  q2: -  q3: -  q4: -
+  170   words 0, opposite 0, pairs 0; places 3, different signs 3   q1: f  q2: r  q3: v  q4: -
+  171   words 6, opposite 4, pairs 4; places 9, different signs 7   q1: l s  q2: y  q3: r sh  q4: k l o s
+  y     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: -  q2: t  q3: -  q4: -
+  c     words 0, opposite 0, pairs 0; places 3, different signs 3   q1: l  q2: k  q3: -  q4: v
+  172   words 0, opposite 0, pairs 0; places 1, different signs 1   q1: o  q2: -  q3: -  q4: -
+  p     words 0, opposite 0, pairs 0; places 2, different signs 2   q1: -  q2: -  q3: -  q4: l o
+
+== every other kind of sign of the row with its cells made as wide as 171 ==
+  o     words 0, opposite 0, pairs 0; places 4, different signs 3   q1: v  q2: k  q3: s  q4: -
+  l     words 0, opposite 0, pairs 0; places 3, different signs 3   q1: l  q2: x  q3: s  q4: -
+  d     words 1, opposite 0, pairs 1; places 4, different signs 3   q1: -  q2: sh x  q3: d x  q4: -
+  r     words 0, opposite 0, pairs 0; places 4, different signs 4   q1: r  q2: l  q3: x y  q4: -
+  r     words 2, opposite 1, pairs 2; places 8, different signs 7   q1: c g l  q2: o s y  q3: -  q4: x
+  v     words 0, opposite 0, pairs 0; places 3, different signs 3   q1: m  q2: l  q3: y  q4: -
+  x     words 0, opposite 0, pairs 0; places 3, different signs 2   q1: -  q2: r  q3: a r  q4: -
+  k     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: -  q2: -  q3: r  q4: -
+  m     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: -  q2: -  q3: -  q4: d
+  f     words 0, opposite 0, pairs 0; places 1, different signs 1   q1: o  q2: -  q3: -  q4: -
+  169v  words 1, opposite 0, pairs 1; places 4, different signs 3   q1: d o  q2: s  q3: -  q4: -
+  t     words 2, opposite 0, pairs 2; places 4, different signs 3   q1: d  q2: s y  q3: -  q4: -
+  170   words 0, opposite 0, pairs 0; places 3, different signs 3   q1: f  q2: r  q3: v  q4: -
+  y     words 0, opposite 0, pairs 0; places 4, different signs 4   q1: o y  q2: t  q3: -  q4: v
+  c     words 0, opposite 0, pairs 0; places 4, different signs 3   q1: l  q2: k l  q3: -  q4: v
+  172   words 1, opposite 1, pairs 1; places 3, different signs 2   q1: o  q2: l  q3: -  q4: o
+  p     words 0, opposite 0, pairs 0; places 2, different signs 2   q1: -  q2: -  q3: -  q4: l o
+  other places of the row, as wide as 171 (17):
+    words     real 6; usually 0, at most 2, as many or more 0 of 17
+    opposite  real 4; usually 0, at most 1, as many or more 0 of 17
+    pairs     real 4; usually 0, at most 2, as many or more 0 of 17
+
+== the four cells of 171 carried together round the wheel ==
+  171 slid by 0.25 to 89.75 degrees (359):
+    words     real 6; usually 0, at most 6, as many or more 21 of 359
+    opposite  real 4; usually 0, at most 4, as many or more 4 of 359
+    pairs     real 4; usually 0, at most 6, as many or more 35 of 359
+
+  of them the settings with 9 places or more under the cells (13):
+    words     real 6; usually 1, at most 6, as many or more 2 of 13
+    opposite  real 4; usually 0, at most 4, as many or more 2 of 13
+    pairs     real 4; usually 1, at most 4, as many or more 2 of 13
+
+  of them the settings with 7 different signs or more (26):
+    words     real 6; usually 1, at most 6, as many or more 6 of 26
+    opposite  real 4; usually 0, at most 4, as many or more 4 of 26
+    pairs     real 4; usually 1, at most 4, as many or more 6 of 26
+
+  words by how many different signs stand under the cells (slid):
+    0 signs:  25 settings, words usually 0, at most 0
+    1 signs:  33 settings, words usually 0, at most 0
+    2 signs:  24 settings, words usually 0, at most 0
+    3 signs: 111 settings, words usually 0, at most 1
+    4 signs:  90 settings, words usually 1, at most 4
+    5 signs:  39 settings, words usually 4, at most 6
+    6 signs:  11 settings, words usually 0, at most 6
+    7 signs:  23 settings, words usually 1, at most 6
+    8 signs:   3 settings, words usually 2, at most 2
+
+== the four cells of 171 made as wide as the usual sign of the row ==
+  2.5 degrees wide: words 2, opposite 1, pairs 2; places 5, different signs 4   q1: l s  q2: y  q3: sh  q4: l
+  only the cell of quarter 4 narrowed: words 2, opposite 1, pairs 2; places 6, different signs 5   q1: l s  q2: y  q3: r sh  q4: l
+
+== ring 4 turned by itself, rings 1 and 3 as drawn ==
+  by places of the row (the check of trial 7) (67):
+    words     real 6; usually 2, at most 6, as many or more 1 of 67
+    opposite  real 4; usually 0, at most 4, as many or more 1 of 67
+    pairs     real 4; usually 2, at most 4, as many or more 2 of 67
+
+  by half degrees (719):
+    words     real 6; usually 2, at most 7, as many or more 24 of 719
+    opposite  real 4; usually 0, at most 4, as many or more 10 of 719
+    pairs     real 4; usually 2, at most 5, as many or more 42 of 719
+
+== rings 1, 3 and 4 each turned by a random angle ==
+  random turns (2000):
+    words     real 6; usually 0, at most 6, as many or more 8 of 2000
+    opposite  real 4; usually 0, at most 6, as many or more 27 of 2000
+    pairs     real 4; usually 0, at most 6, as many or more 57 of 2000
+
+== the texts of the single signs dealt again among their places ==
+  inside each ring (2000):
+    words     real 6; usually 4, at most 9, as many or more 276 of 2000
+    opposite  real 4; usually 1, at most 6, as many or more 203 of 2000
+    pairs     real 4; usually 3, at most 9, as many or more 851 of 2000
+
+  over all three rings (2000):
+    words     real 6; usually 4, at most 9, as many or more 270 of 2000
+    opposite  real 4; usually 1, at most 6, as many or more 221 of 2000
+    pairs     real 4; usually 3, at most 9, as many or more 787 of 2000
+
+== the single signs of the wheel and of the column, how often each stands ==
+  wheel:  o 8  l 8  d 5  s 5  y 5  r 5  v 4  k 3  x 3  f 2  sh 2  g 1  a 1  m 1  c 1  t 1
+  column: o 5  y 4  d 4  f 4  x 3  s 2  sh 2  t 2  air 1  c 1  l 1  r 1  p 1
+  signs of the column that stand under 171: 15 of 31 letters (l o r s sh y)

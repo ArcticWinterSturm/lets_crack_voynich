@@ -1,0 +1,32 @@
+== marks of ring 1 over letters of words of ring 3 (ring 3 turned): marks 23 glyphs, words 83 glyphs
+   best turns: -86.0 (4), -149.5 (4), -150.0 (4), +140.0 (3), +121.5 (3), +121.0 (3), +120.5 (3), +93.0 (3)
+   as drawn: 0; turns with at least as many as drawn: 720 of 720
+   as drawn (+0.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q1 (+95.6): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q2 (-173.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q3 (-86.9): 3  ['a: a over daiin', 'r: r over daro', 'o: o over okeeod']  (turns with as many: 27 of 720)
+   beak of ring 3 under y of Q4 (-3.0): 0  []  (turns with as many: 720 of 720)
+== marks of ring 3 under letters of words of ring 1 (ring 3 turned): marks 131 glyphs, words 14 glyphs
+   best turns: -154.5 (4), +175.5 (3), +175.0 (3), +174.5 (3), +117.5 (3), +117.0 (3), +116.5 (3), +116.0 (3)
+   as drawn: 0; turns with at least as many as drawn: 720 of 720
+   as drawn (+0.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q1 (+95.6): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q2 (-173.0): 1  ['d: karody over d']  (turns with as many: 360 of 720)
+   beak of ring 3 under y of Q3 (-86.9): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q4 (-3.0): 0  []  (turns with as many: 720 of 720)
+== signs of ring 4 under letters of words of ring 3 (ring 3 turned): marks 28 glyphs, words 83 glyphs
+   best turns: -62.0 (4), -62.5 (4), -63.0 (4), -77.5 (4), +129.5 (3), +128.0 (3), +37.5 (3), +36.5 (3)
+   as drawn: 0; turns with at least as many as drawn: 720 of 720
+   as drawn (+0.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q1 (+95.6): 2  ['l: l over lkeeol', 'd: d over dkedar']  (turns with as many: 108 of 720)
+   beak of ring 3 under y of Q2 (-173.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q3 (-86.9): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q4 (-3.0): 0  []  (turns with as many: 720 of 720)
+== marks of ring 1 over marks of ring 3 (ring 3 turned): marks 23 glyphs, words 14 glyphs
+   best turns: +159.5 (2), +159.0 (2), -35.0 (2), -104.5 (2), -105.0 (2), -105.5 (2), -136.0 (2), +174.5 (1)
+   as drawn: 0; turns with at least as many as drawn: 720 of 720
+   as drawn (+0.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q1 (+95.6): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q2 (-173.0): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q3 (-86.9): 0  []  (turns with as many: 720 of 720)
+   beak of ring 3 under y of Q4 (-3.0): 0  []  (turns with as many: 720 of 720)

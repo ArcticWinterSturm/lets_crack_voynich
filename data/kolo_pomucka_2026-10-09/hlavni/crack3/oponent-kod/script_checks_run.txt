@@ -1,0 +1,26 @@
+== ring 4 turned to the other 67 places of the row ==
+  171 alone: words real 6; shuffled usually 2 (mean 2.10), as many or more 1 of 67
+  171 alone: opposite real 4; shuffled usually 0 (mean 0.54), as many or more 1 of 67
+  all four numbered signs together: words real 6; shuffled usually 3 (mean 3.22), as many or more 8 of 67
+  all four numbered signs together: opposite real 4; shuffled usually 1 (mean 1.13), as many or more 3 of 67
+
+== the deal inside paragraphs, the o of fary that has no line in paragraph 3 or in paragraph 4 ==
+  with the line before it (paragraph 3): words real 6; shuffled usually 3 (mean 3.21), as many or more 23 of 2000
+  with the line before it (paragraph 3): opposite real 4; shuffled usually 2 (mean 1.85), as many or more 88 of 2000
+  with the line after it (paragraph 4): words real 6; shuffled usually 4 (mean 3.54), as many or more 34 of 2000
+  with the line after it (paragraph 4): opposite real 4; shuffled usually 2 (mean 1.69), as many or more 62 of 2000
+  over the whole leaf: words real 6; shuffled usually 3 (mean 3.07), as many or more 21 of 2000
+  over the whole leaf: opposite real 4; shuffled usually 2 (mean 1.58), as many or more 58 of 2000
+  over the whole leaf: pairs real 4; shuffled usually 3 (mean 3.19), as many or more 732 of 2000
+
+== under as the nearest sign of the row ==
+  quarter 3  prstenec1  r    198.45 to  200.15
+  quarter 4  prstenec1  o    281.60 to  283.05
+  quarter 4  prstenec1  k    284.60 to  287.40
+  quarter 1  prstenec3  l     21.70 to   25.30
+  quarter 3  prstenec3  sh   198.90 to  203.45
+  quarter 1  prstenec4  s     22.45 to   26.00
+  quarter 2  prstenec4  y    111.40 to  114.55
+  quarter 4  prstenec4  s    280.05 to  283.85
+  quarter 4  prstenec4  l    283.90 to  288.40
+  words 6 (rary sals qor saly fary saiin), opposite 4, pairs 4

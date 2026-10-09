@@ -1,0 +1,92 @@
+ring 4: o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y dar teodar otodal sheky oteeody x s l 
+
+rary    pieces r ar y       window 4 (ar o r? y) at 90-113; row over it: 169v r? 170 171
+        signs y o        in the window: y o; over it in the row: -; neither: -
+sals    pieces s l s        window 2 (l s) at 128-137; row over it: c 172 o
+        signs s sh       in the window: s; over it in the row: -; neither: sh
+qor     pieces o r          window 2 (o r?) at 99-106; row over it: r? 170
+        signs y d o      in the window: o; over it in the row: -; neither: y d
+dary    pieces dar y        window 2 (y dar) at 153-166; row over it: r v k m
+        signs f 169      in the window: -; over it in the row: -; neither: f 169
+ykeol   pieces y k o l      window 9 (y l k x l r 171 ar o) at 32-99; row over it: y c o d r x k m f 169v r?
+        signs x air d    in the window: x; over it in the row: d; neither: air
+saly    pieces s l y        window 3 (s y l) at 24-38; row over it: 171 y c
+        signs sh y       in the window: y; over it in the row: -; neither: sh
+salf    pieces s l f        window 4 (f s y l) at 17-38; row over it: 170 171 y c
+        signs f f        in the window: f f; over it in the row: -; neither: -
+fary    pieces f ar y       window 10 (f s y l k x l r 171 ar) at 17-90; row over it: 170 171 y c o d r x k m f 169v
+        signs y o        in the window: y; over it in the row: o; neither: -
+qotesy  pieces o t s y      window 6 (o r? y t l s) at 99-137; row over it: r? 170 171 y c 172 o
+        signs d s f      in the window: s; over it in the row: -; neither: d f
+ykaly   pieces y k l y      window 3 (y l k) at 32-47; row over it: y c o
+        signs c 172      in the window: -; over it in the row: c; neither: 172
+doly    pieces d o l y      window 7 (o r? y t l s d) at 99-146; row over it: r? 170 171 y c 172 o d
+        signs x t        in the window: t; over it in the row: -; neither: x
+saiin   pieces s aiin       window 6 (aiin d 170 c f s) at 343-24; row over it: k m 169v t r? 170 171
+        signs o 172 l    in the window: -; over it in the row: -; neither: o 172 l
+qokal   pieces o k l        window 7 (k x l r 171 ar o) at 47-99; row over it: o d r x k m f 169v r?
+        signs r t        in the window: r; over it in the row: -; neither: t
+qolsa   pieces o l s        window 3 (s l o) at 282-301; row over it: 171 171 172
+        signs o x p      in the window: o; over it in the row: -; neither: x p
+raral   pieces r ar l       window 4 (l r 171 ar) at 62-90; row over it: r x k m f 169v
+        signs d          in the window: -; over it in the row: -; neither: d
+
+words of the column whose window is at most one item longer than their pieces: 9 of 15
+signs beside the words: in the window 13, over it 3, neither 18
+
+yardstick: words of the text of f66r made of the same stock
+  okal       pieces o k l        window 7
+  qokal      pieces o k l        window 7
+  dy         pieces d y          window 2
+  ykady      pieces y k d y      window 8
+  kol        pieces k o l        window 7
+  qokar      pieces o k ar       window 7
+  kodary     pieces k o dar y    window 15
+  dyky       pieces d y k y      window 8
+  rotaiin    pieces r o t aiin   window 18
+  okaiin     pieces o k aiin     window 14
+  dol        pieces d o l        window 7
+  okyd       pieces o k y d      window 13
+  dalky      pieces d l k y      window 8
+  qoky       pieces o k y        window 9
+  ykol       pieces y k o l      window 9
+  dard       pieces dar d        window 3
+  qoty       pieces o t y        window 4
+  kardy      pieces k ar d y     window 13
+  daly       pieces d l y        window 4
+  daiin      pieces d aiin       window 2
+  dal        pieces d l          window 3
+  lkar       pieces l k ar       window 6
+  ol         pieces o l          window 2
+  axor       pieces x o r        window 6
+  akar       pieces k ar         window 6
+  qotar      pieces o t ar       window 5
+  otalor     pieces o t l o r    window 5
+  ofaram     pieces o f ar m     window 16
+  lor        pieces l o r        window 4
+  dor        pieces d o r        window 7
+  okar       pieces o k ar       window 7
+  aly        pieces l y          window 2
+  ry         pieces r y          window 2
+  qokor      pieces o k o r      window 7
+  qokaldy    pieces o k l d y    window 13
+  ytarody    pieces y t ar o d y window 8
+  oky        pieces o k y        window 9
+  dary       pieces dar y        window 2
+  oly        pieces o l y        window 5
+  kal        pieces k l          window 2
+  ld         pieces l d          window 3
+  qotol      pieces o t o l      window 5
+  ydaiin     pieces y d aiin     window 7
+  otam       pieces o t m        window 18
+  qokaly     pieces o k l y      window 9
+  qotal      pieces o t l        window 5
+  ldy        pieces l d y        window 4
+  dalol      pieces d l o l      window 7
+  lodaiin    pieces l o d aiin   window 7
+  ldaiin     pieces l d aiin     window 5
+  kody       pieces k o d y      window 13
+  raiin      pieces r aiin       window 3
+  qokol      pieces o k o l      window 7
+  dkar       pieces d k ar       window 13
+words of the text with a window at most one item longer than their pieces: 16 of 54

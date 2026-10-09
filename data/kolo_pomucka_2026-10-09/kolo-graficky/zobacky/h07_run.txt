@@ -1,0 +1,33 @@
+lines of f66r: 32; signs with a line: 32
+ 1 [y  ] pdaiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  oteedy <oteeody[4:Q4.10]>  opchedy  chap  chefchy  shddy  ypches  cholpchd  okedals <dkals[1:Q3.1] kedar[3:Q3.16]>
+ 2 [o  ] sair  shekey <sheky[4:Q4.5]>  qokeedar <okees[1:Q1.8] okeey[1:Q3.15] okeeod[3:Q1.13] kedar[3:Q3.16]>  okal <okal[1:Q4.5] okal[1:Q4.7]>  okedy  qokeedy <okees[1:Q1.8] okeey[1:Q3.15] okeeod[3:Q1.13]>  qokal <qokar[1:Q4.3] okal[1:Q4.5] okal[1:Q4.7]>  okedy  qokshd
+ 3 [s  ] ykshedy  chady  cthdy  qokees <okees[1:Q1.8] okeey[1:Q3.15]>  cheeo  okcho  dy  chekeey <okeey[1:Q3.15]>  chedy  chckhy
+ 4 [sh ] shdy <dshdy[1:Q2.16]>  qotedy  chdy  chedy  qotedal  chcpheor  ykady  dar  qotey <otey[1:Q2.14] otey[3:Q1.3]>  kol  ar
+ 5 [y  ] qokeeody <okees[1:Q1.8] okeey[1:Q3.15] okeeod[3:Q1.13]>  qokeody <okeeod[3:Q1.13]>  qokeody <okeeod[3:Q1.13]>  qokar <qokar[1:Q4.3]>  sheky <sheky[4:Q4.5]>  qokeeody <okees[1:Q1.8] okeey[1:Q3.15] okeeod[3:Q1.13]>  okedy  kodary
+ 6 [d  ] ykeeody <okeeod[3:Q1.13]>  choekeey <okeey[1:Q3.15]>  okeody <okeeod[3:Q1.13]>  chekeody  qokeey <okees[1:Q1.8] okeey[1:Q3.15]>  dyky  chctho  rotaiin <saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>
+ 7 [o  ] dsheol  okaiin <saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  sheodaiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>
+ 8 [f  ] tocpheey  dol  kchody  qokeody <okeeod[3:Q1.13]>  qokshy  qopaiin <opaiin[1:Q3.8] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  dairykodas <daiir[1:Q2.13]>  okyd
+ 9 [169] dsholdaiir <daiir[1:Q2.13] daiin[3:Q1.1] daiin[3:Q4.8]>  dalky  shky <sheky[4:Q4.5]>  qoky  shekair <sheky[4:Q4.5]>  choty  dar  okeey <okees[1:Q1.8] okeey[1:Q3.15]>  shdy <dshdy[1:Q2.16]>  ykol
+10 [x  ] qo  cheky <sheky[4:Q4.5]>  shcthy  dalalshedy  cheta  r  sheod  shokaiir <daiir[1:Q2.13]>  chckhhy  dard
+11 [air] shor  sheodal  sholdy  qokchedy  qopchy  qoty  chedaiir <daiir[1:Q2.13] daiin[3:Q1.1] chedaiin[3:Q2.14] daiin[3:Q4.8]>  chees  kardy <karody[1:Q3.11]>
+12 [d  ] qokchey  qokaiir <daiir[1:Q2.13] qokar[1:Q4.3]>  cheky <sheky[4:Q4.5]>  daly  daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  dal  shedy  chedy  lkar  ol  okedy
+13 [sh ] ol  cheeky  daiir <daiir[1:Q2.13] daiin[3:Q1.1] daiin[3:Q4.8]>  chky  axor  akar  ih  y  daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>
+14 [y  ] pchof  sholfordaiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  qotar  otalor <otal[3:Q4.12]>  fchedyr  chedy  dar  odair <daiir[1:Q2.13]>  ofaram <daram[1:Q3.17]>
+15 [f  ] dalcheeeky  sheol  dairody <daiir[1:Q2.13]>  chekchy  shed  ykesho  l  lor  sheor  cheal
+16 [f  ] dor  shedy  okar <qokar[1:Q4.3]>  shedy  kcheody  chxar  daly  fchdar  cheor  aly  ry
+17 [y  ] shor  shckheody  dal  shedy  qokor  al  shes <shes[3:Q1.9]>
+18 [d  ] psheody  cfhol  shofol <ofol[1:Q2.5]>  okeody <okeeod[3:Q1.13]>  qokaldy <qokar[1:Q4.3] okal[1:Q4.5] okal[1:Q4.7]>  ytarody <karody[1:Q3.11]>  shedy  shedy  dair <daiir[1:Q2.13]>
+19 [s  ] sair  ol  daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  dal  dol  cheody  dair <daiir[1:Q2.13]>  aly  dairal <daiir[1:Q2.13]>  dolarshy  dor
+20 [f  ] tosheo  qokaldy <qokar[1:Q4.3] okal[1:Q4.5] okal[1:Q4.7]>  oky  ol  kcheeky  qoky  dary  okees <okees[1:Q1.8] okeey[1:Q3.15]>  oly
+21 [c  ] todeeey <eeety[3:Q3.1]>  keody  chdy  keody  shedy  shekeefy <sheky[4:Q4.5]>  chdy  sheol  shol  kedy  daly
+22 [172] saiir <daiir[1:Q2.13] saiin[1:Q4.17]>  cheol  kal  sheody  chcthedy  dal  shol  qokeody <okeeod[3:Q1.13]>  chody  kechody
+23 [x  ] sshedy  oteedy <oteeody[4:Q4.10]>  ykeeody <okeeod[3:Q1.13]>  sheocthy  ol  ld  lshedy  chokeey <okees[1:Q1.8] okeey[1:Q3.15]>  chekey  chey
+24 [o  ] ysheeod  qoteeod <oteeody[4:Q4.10]>  qotol  qoky  chckhedy  shey <sheky[4:Q4.5]>  dcheol  cheky <sheky[4:Q4.5]>  cheo  dor
+25 [195] ydaiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  shedy  otchedy  oteochey <ofchey[3:Q1.6]>  tolchedy  lsheody  qoky  daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  otam
+26 [l  ] tcheo  sheor  oteody <oteeody[4:Q4.10]>  lpchees  ol  ar  alkey  otey <otey[1:Q2.14] otey[3:Q1.3]>  ltsholy  shecthy  r  ol
+27 [r  ] daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  sheol  qocthedy  qokedy  lchey  qokaly <qokar[1:Q4.3] okal[1:Q4.5] okal[1:Q4.7]>  shcthy  qotal <otal[3:Q4.12]>  otchdy
+28 [t  ] qokey <okey[1:Q1.14] okeey[1:Q3.15]>  ar  olkeol <lkeeol[3:Q1.17]>  qokal <qokar[1:Q4.3] okal[1:Q4.5] okal[1:Q4.7]>  cheoky  ykchdy  chody  sheody  qoky  ldy
+29 [o  ] dor  aiin <saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  sheeol  lshedy  lchedy  cheedy  shekol <sheky[4:Q4.5]>  dalol  lodaiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>
+30 [x  ] sheol  oteey  ldaiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  okalchedy <okal[1:Q4.5] okal[1:Q4.7]>  pchedy  kody  qotchedy  cphedy
+31 [p  ] daiin <daiir[1:Q2.13] saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  shey <sheky[4:Q4.5]>  qoteoly  raiin <saiin[1:Q4.17] daiin[3:Q1.1] daiin[3:Q4.8] aiin[3:Q4.10] aiin[4:Q1.7]>  sheedy  shcthy  lkeol <lkeeol[3:Q1.17]>  qokol  dkar
+32 [d  ] lchey  lkeedy  chety  shekaly <sheky[4:Q4.5]>  shckhar

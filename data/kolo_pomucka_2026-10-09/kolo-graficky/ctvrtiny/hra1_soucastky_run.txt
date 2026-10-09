@@ -1,0 +1,92 @@
+components of quarters 1 and 2 (ring, quarter, place): 
+  k     r4 Q2   0.9-  2.0
+  v     r4 Q1   1.1-  1.7
+  v     r1 Q1   1.5-  1.8
+  l     r4 Q1   2.5-  3.0
+  x     r4 Q2   2.6-  3.7
+  sh    r1 Q2   3.3-  3.9
+  r     r4 Q1   3.8-  4.6
+  l     r4 Q2   4.4-  5.1
+  m     r4 Q1   4.8-  6.4
+  yf    r3 Q2   5.7-  7.4
+  r     r4 Q2   5.9-  6.7
+  vs    r1 Q1   6.0-  6.7
+  aiin  r4 Q1   6.8-  9.1
+  ar    r1 Q1   6.9-  7.7
+  171   r4 Q2   7.2-  9.5
+  ar    r4 Q2   9.7- 11.1
+  o     r1 Q1   9.7-  9.9
+  d     r4 Q1  10.0- 10.5
+  d     r1 Q1  10.1- 10.3
+  o     r3 Q1  10.3- 10.7
+  s     r3 Q2  10.6- 11.2
+  170   r4 Q1  10.9- 11.6
+  d     r3 Q1  11.1- 11.5
+  s     r1 Q2  11.7- 12.2
+  y     r3 Q2  11.7- 12.2
+  o     r4 Q2  11.9- 12.7
+  c     r4 Q1  12.1- 12.8
+  l     r1 Q1  12.3- 12.6
+  y     r1 Q2  12.5- 12.9
+  g     r1 Q1  12.7- 13.0
+  f     r4 Q1  13.0- 14.1
+  r     r4 Q2  13.2- 13.8
+  y     r4 Q2  14.2- 14.5
+  l     r3 Q1  14.3- 14.7
+  s     r4 Q1  14.4- 14.8
+  t     r4 Q2  14.9- 16.4
+  o     r3 Q1  14.9- 15.3
+  y     r4 Q1  15.6- 16.2
+  k     r3 Q2  16.1- 16.9
+  l     r4 Q1  16.5- 17.4
+  l     r4 Q2  16.7- 17.2
+  f     r1 Q1  16.8- 17.2
+  o     r1 Q1  17.3- 17.5
+
+words of quarters 3 and 4: components at the same place of quarters 1 and 2
+  Q3 r3   0.4-  2.6 eeety     -> eeety        blocks -  single k l v x
+  Q3 r1   0.9-  2.7 dkals     -> dKaLs        blocks -  single k l sh v x
+  Q3 r1   3.0-  3.9 oty       -> oty          blocks -  single l r sh x
+  Q3 r1   4.0-  5.7 pchchy    -> pchchy       blocks -  single l m r sh x
+  Q3 r3   5.3-  8.3 deeodal   -> deeodaL      blocks -  single 171 l m r
+  Q3 r1   7.7-  9.4 opaiin    -> OpAIIN       blocks ['aiin']  single 171 d o
+  Q3 r4   9.5- 14.1 teodar    -> teODAR       blocks ['ar', 'od']  single 170 171 c d f g l o r s y
+  Q3 r1   9.7- 10.5 dal       -> Dal          blocks -  single 170 171 d o s
+  Q3 r3  10.7- 13.8 tchor     -> tchOR        blocks ['or']  single 170 c d f g l o r s y
+  Q3 r1  10.8- 12.8 karody    -> kARODY       blocks ['aro']  single 170 c d f g l o r s y
+  Q3 r1  14.6- 16.1 okeey     -> OKeeY        blocks -  single f k l o s t y
+  Q3 r4  14.7- 19.8 otodal    -> OTOdaL       blocks -  single f k l o s t y
+  Q3 r3  15.6- 18.4 kedar     -> Kedar        blocks -  single f k l o t y
+  Q3 r1  16.6- 18.3 daram     -> daram        blocks -  single f k l o t y
+  Q4 r1   2.1-  4.6 qokar     -> qoKaR        blocks -  single k l m r sh v x
+  Q4 r3   2.5-  4.4 dal       -> daL          blocks -  single k l m r sh x
+  Q4 r4   4.0-  7.4 sheky     -> SHeky        blocks -  single 171 l m r sh x
+  Q4 r1   5.0-  6.4 okal      -> okaL         blocks -  single l m r
+  Q4 r1   6.7-  8.1 okal      -> okal         blocks -  single 171 m r
+  Q4 r3   7.1-  9.4 daiin     -> dAIIN        blocks ['aiin']  single 171 o r
+  Q4 r4   8.5- 11.8 oteeody   -> OteeODY      blocks ['od']  single 170 171 c d l o s y
+  Q4 r1  10.1- 11.6 shkeal    -> shkeal       blocks -  single 170 c d o s y
+  Q4 r3  11.6- 13.5 otal      -> OtaL         blocks -  single 170 c d f g l o r s y
+  Q4 r1  11.9- 13.7 dydas     -> DYdaS        blocks -  single 170 c d f g l o r s y
+  Q4 r3  13.9- 15.1 daro      -> daRO         blocks -  single f l o r s t y
+  Q4 r1  15.0- 16.8 sher      -> sher         blocks -  single f k l o s t y
+  Q4 r1  17.1- 18.3 saiin     -> saiin        blocks -  single f k l o
+words with a block of two or more glyphs from the same place: 6 of 27
+
+the same with the place shifted (how cheap is a block match)
+  shift  1: 5 of 27
+  shift  2: 7 of 27
+  shift  3: 2 of 27
+  shift  4: 2 of 27
+  shift  5: 4 of 27
+  shift  6: 4 of 27
+  shift  7: 5 of 27
+  shift  8: 5 of 27
+  shift  9: 6 of 27
+  shift 10: 5 of 27
+  shift 11: 6 of 27
+  shift 12: 6 of 27
+  shift 13: 5 of 27
+  shift 14: 5 of 27
+  shift 15: 5 of 27
+  shift 16: 6 of 27

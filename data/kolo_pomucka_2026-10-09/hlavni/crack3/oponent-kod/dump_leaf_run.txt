@@ -1,0 +1,35 @@
+paragraph ends: ['f66r.56', 'f66r.62', 'f66r.66', 'f66r.69', 'f66r.81']
+rary     y     f66r.50    par 1  pdaiin oteedy opchedy chap
+rary     o     f66r.51    par 1  sair shekey qokeedar okal
+sals     s     f66r.52    par 1  ykshedy chady cthdy qokees
+sals     sh    f66r.53    par 1  shdy qotedy chdy chedy
+qor      y     f66r.54    par 1  qokeeody qokeody qokeody qokar
+qor      d     f66r.55    par 1  ykeeody choekeey okeody chekeody
+qor      o     f66r.56    par 1  dsheol okaiin sheodaiin
+dary     f     f66r.57    par 2  tocpheey dol kchody qokeody
+dary     169   f66r.58    par 2  dsholdaiir dalky shky qoky
+ykeol    x     f66r.59    par 2  qocheky shcthy dalalshedy chetarsheod
+ykeol    air   f66r.60    par 2  shor sheodal sholdy qokchedy
+ykeol    d     f66r.61    par 2  qokchey qokaiir cheky daly
+saly     sh    f66r.62    par 2  ol cheeky daiir chky
+saly     y     f66r.63    par 3  pchof sholfordaiin qotar otalor
+salf     f     f66r.64    par 3  dalcheeeky sheol dairody chekchy
+salf     f     f66r.65    par 3  dor shedy okar shedy
+fary     y     f66r.66    par 3  shor shckheody dalshedy qokoralshes
+fary     o     (no line)  par 4  
+qotesy   d     f66r.67    par 4  psheody cfhol shofol okeody
+qotesy   s     f66r.68    par 4  sairol daiin daiin dal
+qotesy   f     f66r.69    par 4  tosheo qokaldy oky ol
+ykaly    c     f66r.70    par 5  todeeey keody chdy keody
+ykaly    172   f66r.71    par 5  saiir cheol kal sheody
+doly     x     f66r.72    par 5  sshedy oteedy ykeeody sheocthy
+doly     t     (no line)  par 5  
+saiin    o     f66r.73    par 5  ysheeod qoteeod qotolqoky chckhedy
+saiin    195   f66r.74    par 5  ydaiin shedy otchedy oteochey
+saiin    l     f66r.75    par 5  tcheo sheor oteody lpcheesolar
+qokal    r     f66r.76    par 5  daiin sheol qocthedy qokedy
+qokal    t     f66r.77    par 5  qokey ar olkeol qokal
+qolsa    o     f66r.78    par 5  dor aiin sheeol lshedy
+qolsa    x     f66r.79    par 5  sheol oteeyldaiin okalchedy pchedy
+qolsa    p     f66r.80    par 5  daiin shey qoteoly raiin
+raral    d     f66r.81    par 5  lchey lkeedy chety shekaly

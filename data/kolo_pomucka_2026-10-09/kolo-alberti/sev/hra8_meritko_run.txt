@@ -1,0 +1,20 @@
+inside a line    liked   53 %  avoided   10 %  chance   37 %  (said 20136, not said 57)
+across a break   liked   41 %  avoided   23 %  chance   36 %  (said 1739, not said 206)
+extra sign, book liked    3 %  avoided   50 %  chance   47 %  (said 360, not said 0)
+f66r, column     liked   69 %  avoided   19 %  chance   12 %  (said 16, not said 1)
+
+extra sign -> first glyph of the rest, the commonest pairs of the book (language B):
+  s -> o:  83  =
+  y -> ch:  69  =
+  d -> sh:  63  -
+  d -> ch:  60  -
+  y -> sh:  41  -
+  t -> ch:  37  ?
+  t -> o:  30  ?
+  t -> a:  22  ?
+  p -> ch:  18  ?
+  s -> sh:  13  =
+  t -> sh:  10  ?
+  p -> o:   9  ?
+  p -> a:   8  ?
+  y -> a:   6  --

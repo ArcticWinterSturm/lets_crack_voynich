@@ -1,0 +1,18 @@
+   line 51 qokeedar      leaf: qokey ar (line 77) 1;  wheel: sh kedar 1
+   line 51 qokeedy       leaf: okcho dy (line 52) 1;  wheel: okees o 1
+   line 53 qotedal       leaf: qokey ar (line 77) 1;  wheel: sh kedar 1
+   line 54 qokeeody      leaf: okcho dy (line 52) 1;  wheel: okeeod l 1
+   line 54 qokeody       leaf: okcho dy (line 52) 1;  wheel: okeeod l 1
+   line 54 qokeody       leaf: okcho dy (line 52) 1;  wheel: okeeod l 1
+   line 54 qokeeody      leaf: okcho dy (line 52) 1;  wheel: okeeod l 1
+   line 57 qokeody       leaf: okcho dy (line 52) 1;  wheel: okeeod l 1
+   line 60 qokchedy      leaf: okcho dy (line 52) 0;  wheel: okeeod l 2
+   line 67 qokaldy       leaf: qoky ldy (line 77) 1;  wheel: okal d 1
+   line 69 qokaldy       leaf: qoky ldy (line 77) 1;  wheel: okal d 1
+   line 71 qokeody       leaf: okcho dy (line 52) 1;  wheel: okeeod l 1
+   line 73 qoteeod       leaf: okcho dy (line 52) 2;  wheel: d okeeod 1
+   line 74 oteochey      leaf: qokees cheeo (line 52) 1;  wheel: otey ofchey 2
+   line 79 okalchedy     leaf: okar shedy (line 65) 1;  wheel: dkals oty 3
+   line 79 qotchedy      leaf: okcho dy (line 52) 0;  wheel: okeeod l 2
+   line 80 qoteoly       leaf: okees oly (line 69) 1;  wheel: o lkeeol 2
+long words: 34; a pair of neighbours of the leaf within 1: 16; a pair of neighbours of the wheel within 1: 12

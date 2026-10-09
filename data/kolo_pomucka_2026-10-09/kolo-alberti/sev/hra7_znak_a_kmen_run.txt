@@ -1,0 +1,37 @@
+32 first words of lines of f66r in the corpus; 32 lines with a sign
+   1 y    pdaiin         extra p   rest daiin        sign->rest +   sign->extra +
+   2 o    sair           extra -   rest sair         sign->rest +  
+   3 s    ykshedy        extra -   rest ykshedy      sign->rest =  
+   4 sh   shdy           extra -   rest shdy         sign->rest ?  
+   5 y    qokeeody       extra -   rest qokeeody     sign->rest +  
+   6 d    ykeeody        extra -   rest ykeeody      sign->rest ++ 
+   7 o    dsheol         extra d   rest sheol        sign->rest --  sign->extra +
+   8 f    tocpheey       extra -   rest tocpheey     sign->rest ?  
+   9 169  dsholdaiir     extra -   rest dsholdaiir   sign->rest ?  
+  10 x    qo             extra -   rest qo           sign->rest ?  
+  11 air  shor           extra -   rest shor         sign->rest +  
+  12 d    qokchey        extra -   rest qokchey      sign->rest +  
+  13 sh   ol             extra -   rest ol           sign->rest ?  
+  14 y    pchof          extra -   rest pchof        sign->rest +  
+  15 f    dalcheeeky     extra -   rest dalcheeeky   sign->rest ?  
+  16 f    dor            extra -   rest dor          sign->rest ?  
+  17 y    shor           extra -   rest shor         sign->rest -  
+  18 d    psheody        extra p   rest sheody       sign->rest -   sign->extra ?
+  19 s    sair           extra -   rest sair         sign->rest =  
+  20 f    tosheo         extra -   rest tosheo       sign->rest ?  
+  21 c    todeeey        extra -   rest todeeey      sign->rest ?  
+  22 172  saiir          extra s   rest aiir         sign->rest ?   sign->extra ?
+  23 x    sshedy         extra s   rest shedy        sign->rest ?   sign->extra ?
+  24 o    ysheeod        extra -   rest ysheeod      sign->rest -  
+  25 195  ydaiin         extra y   rest daiin        sign->rest ?   sign->extra ?
+  26 l    tcheo          extra t   rest cheo         sign->rest =   sign->extra +
+  27 r    daiin          extra -   rest daiin        sign->rest -- 
+  28 t    qokey          extra -   rest qokey        sign->rest ?  
+  29 o    dor            extra -   rest dor          sign->rest +  
+  30 x    sheol          extra -   rest sheol        sign->rest ?  
+  31 p    daiin          extra -   rest daiin        sign->rest ?  
+  32 d    lchey          extra -   rest lchey        sign->rest +  
+  sign -> first glyph of the rest, all lines: liked 9, avoided 5, about chance 3, not said 15 (of 32); signs moved: liked 0 to 9, middle 6, at least as many 3 of 31
+  sign -> first glyph of the rest, lines with an extra sign: liked 1, avoided 2, about chance 1, not said 3 (of 7); signs moved: liked 0 to 4, middle 1, at least as many 22 of 31
+  sign -> first glyph, lines without an extra sign: liked 8, avoided 3, about chance 2, not said 12 (of 25); signs moved: liked 0 to 8, middle 5, at least as many 2 of 31
+  sign -> the extra sign itself: liked 3, avoided 0, about chance 0, not said 4 (of 7); signs moved: liked 0 to 4, middle 1, at least as many 3 of 31

@@ -1,0 +1,61 @@
+f66r
+   1 y     t among k,t 1/2   k1 t1 p5 f1                                               | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   2 o     t among k,t 0/8   k8                                                        | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   3 s     t among k,t 1/6   k4 ckh1 cth1                 cthdy chckhy                 | ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+   4 sh    t among k,t 3/5   k2 t3 cph1                   chcpheor                     | shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+   5 y     t among k,t 0/8   k8                                                        | qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   6 d     t among k,t 2/8   k6 t1 cth1                   chctho                       | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   7 o     t among k,t 0/1   k1                                                        | dsheol okaiin sheodaiin
+   8 f     t among k,t 1/6   k5 t1 p1 cph1                tocpheey                     | tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+   9 169   t among k,t 1/7   k6 t1                                                     | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  10 x     t among k,t 2/5   k2 t1 ckh1 cth1              shcthy chckhhy               | qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+  11 air   t among k,t 1/3   k2 t1 p1                                                  | shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+  12 d     t among k,t 0/5   k5                                                        | qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+  13 sh    t among k,t 0/3   k3                                                        | ol cheeky daiir chky axor akar ih y daiin
+  14 y     t among k,t 2/2   t2 p1 f4                                                  | pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  15 f     t among k,t 0/3   k3                                                        | dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+  16 f     t among k,t 0/2   k2 f1                                                     | dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+  17 y     t among k,t 0/2   k1 ckh1                      shckheody                    | shor shckheody dal shedy qokor al shes
+  18 o+d   t among k,t 1/3   k2 t1 p1 f1 cfh1             cfhol                        | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  19 s     t among k,t -                                                               | sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+  20 f     t among k,t 1/7   k6 t1                                                     | tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  21 c     t among k,t 1/5   k4 t1 f1                                                  | todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  22 172   t among k,t 1/4   k3 cth1                      chcthedy                     | saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  23 x     t among k,t 2/5   k3 t1 cth1                   sheocthy                     | sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+  24 t+o   t among k,t 2/5   k2 t2 ckh1                   chckhedy                     | ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+  25 172   t among k,t 4/5   k1 t4                                                     | ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+  26 l     t among k,t 5/6   k1 t4 p1 cth1                shecthy                      | tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+  27 r     t among k,t 4/6   k2 t2 cth2                   qocthedy shcthy              | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  28 t     t among k,t 0/6   k6                                                        | qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  29 o     t among k,t 0/1   k1                                                        | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+  30 x     t among k,t 2/4   k2 t2 p1 cph1                cphedy                       | sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+  31 p     t among k,t 2/5   k3 t1 cth1                   shcthy                       | daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  32 d     t among k,t 1/4   k2 t1 ckh1                   shckhar                      | lchey lkeedy chety shekaly shckhar
+
+f49v
+   1 f     t among k,t 0/2   k2 cph1 cfh1                 cphokchol chcfhhy            | kshor shol cphokchol chcfhhy
+   2 o     t among k,t 0/3   k2 ckh1                      ckhy                         | qokchy qokchod sho ckhy
+   3 r     t among k,t 3/4   k1 t1 cth2                   chcthy cthey                 | chotchy chcthy cthey koddy
+   4 y     t among k,t 1/2   k1 t1                                                     | okeodsho chotshol dam
+   5 e     t among k,t 1/1   t1                                                        | shol shodaiin qotchar
+   6 ɔ     t among k,t 1/3   k2 t1                                                     | qotchy chokchy choky
+   7 k     t among k,t 1/1   t1                                                        | chotchy chodaiin dan
+   8 s     t among k,t 1/1   t1                                                        | qoteees cheo daiin dol
+   9 p     t among k,t 0/1   k1                                                        | ochor sheeod ksheo dl
+  10 o     t among k,t 0/2   k1 ckh1                      shckhy                       | qoksho daiin shckhy dar
+  11 2     t among k,t 1/2   k1 cth1                      cthol                        | dchol cthol daiin choky
+  12 y     t among k,t 0/3   k2 ckh1                      ckhey                        | ochokeey ckhey daiin dain chokag
+  13 e     t among k,t 1/4   k3 t1                                                     | qokeol chokeeody otol kcho s chol daiin
+  14 ɔ     t among k,t 2/2   t2 p1 f1                                                  | fchochor shol tchol opcheodal dchsy chotchy
+  15 164   t among k,t 1/5   k4 t1                                                     | dcho d chol chokchodaiin chokchy tchol okchokol
+  16 p     t among k,t 3/4   k1 t3                                                     | tchotchey chokeeodol rcheey otchodar dcho dchog
+  17 o     t among k,t 1/1   t1                                                        | shocho oaiin sheo choty
+  18 2     t among k,t 3/3   t2 cth1                      chcthey                      | qotcho cheol chol s cho chcthey dcheol chotchody
+  19 y     t among k,t 1/4   k3 t1                                                     | chokeo sho cheor cheokchet chor daiin dy daiin qokg
+  20 e     t among k,t 0/2   k2                                                        | oaiin chy daiin chol chaiin kshardy chokchy
+  21 ɔ     t among k,t 1/3   k2 t1                                                     | qokeaiin cheo chor choteey kcheol dain cho daisin
+  22 d     t among k,t 1/2   k1 t1                                                     | chokaiin cho dls chariin daiin chain dy chetcho dy
+  23 y     t among k,t 1/3   k2 cth1                      chctho                       | oaiin cheky ? cho rchseesy kchor sol chctho s
+  24 e     t among k,t 1/2   k1 t1                                                     | qotcheol chey chor chokaly chor dal chaiin d
+  25 k     t among k,t 0/4   k4                                                        | chol chor ches chkalchy chokeeoky chokoran
+  26 y     t among k,t 0/2   k2                                                        | ykchokeo r cheey daiin

@@ -1,0 +1,280 @@
+
+line  1  sign y    column rary    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    pdaiin       =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    oteedy       =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    opchedy      =ofchey(3,336,Q1:v+x+k)
+
+line  2  sign o    column rary    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+    sair         ~sar(1,72,Q2:x)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    shekey       ~sheky(4,236,Q4:r+v+x)
+    qokeedar     ~dkedar(3,56,Q2:l+d+r)  ~kedar(3,214,Q3:c+172)
+    okal         =okal(1,236,Q4:v)  =okal(1,244,Q4:k)  =otal(3,273,Q4:r?)  ~qokar(1,227,Q4:l+d+r)
+    okedy        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    qokeedy      =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    qokal        =okal(1,236,Q4:v)  =okal(1,244,Q4:k)  =otal(3,273,Q4:r?)  ~qokar(1,227,Q4:l+d+r)
+    okedy        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+
+line  3  sign s    column sals    ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+    qokees       =okees(1,347,Q1:m+f)  ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    cheeo        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)
+    chekeey      ~sheky(4,236,Q4:r+v+x)
+    chedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+
+line  4  sign sh   column sals    shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+    shdy         ~dshdy(1,127,Q2:c)
+    qotedy       =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    chdy         ~dshdy(1,127,Q2:c)
+    chedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    qotedal      ~otodal(4,213,Q3:y+c+172+o+l)
+    dar          =dar(4,166,Q3:k+m)  ~sar(1,72,Q2:x)  ~daiir(1,108,Q2:170)  ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)  ~daro(3,285,Q4:171)
+    qotey        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    ar           ~sar(1,72,Q2:x)  ~dar(4,166,Q3:k+m)
+
+line  5  sign y    column qor     qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+    qokeeody     =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    qokeody      =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    qokeody      =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    qokar        =qokar(1,227,Q4:l+d+r)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+    sheky        =sheky(4,236,Q4:r+v+x)  ~eeety(3,136,Q2:172+o+l)
+    qokeeody     =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    okedy        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+
+line  6  sign d    column qor     ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+    ykeeody      ~oteeody(4,259,Q4:p+169v+t)
+    okeody       =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    qokeey       =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    dyky         ~yty(1,92,Q2:169v)
+
+line  7  sign o    column qor     dsheol okaiin sheodaiin
+    okaiin       ~opaiin(1,170,Q3:m)
+    sheodaiin    ~chedaiin(3,111,Q2:170+171)
+
+line  8  sign f    column dary    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+    tocpheey     ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    dol          ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)
+    qokeody      =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    qokshy       ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~oty(1,146,Q3:d)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    qopaiin      =opaiin(1,170,Q3:m)
+    okyd         ~oty(1,146,Q3:d)
+
+line  9  sign 169  column dary    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+    shky         ~yty(1,92,Q2:169v)  ~oty(1,146,Q3:d)  ~eeety(3,136,Q2:172+o+l)  ~sheky(4,236,Q4:r+v+x)
+    qoky         =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+    choty        ~oty(1,146,Q3:d)  ~sheky(4,236,Q4:r+v+x)
+    dar          =dar(4,166,Q3:k+m)  ~sar(1,72,Q2:x)  ~daiir(1,108,Q2:170)  ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)  ~daro(3,285,Q4:171)
+    okeey        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    shdy         ~dshdy(1,127,Q2:c)
+
+line 10  sign x    column ykeol   qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+    cheky        =sheky(4,236,Q4:r+v+x)  ~eeety(3,136,Q2:172+o+l)
+    cheta        ~sheky(4,236,Q4:r+v+x)
+    dard         ~daro(3,285,Q4:171)  ~dar(4,166,Q3:k+m)
+
+line 11  sign air  column ykeol   shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+    shor         ~sher(1,292,Q4:y+c)  ~tchor(3,189,Q3:t+r?+170)
+    sheodal      ~deeodal(3,162,Q3:v+x+k)
+    qokchedy     ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~ofchey(3,336,Q1:v+x+k)
+    qopchy       ~ofchey(3,336,Q1:v+x+k)
+    qoty         =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+    chedaiir     ~chedaiin(3,111,Q2:170+171)
+    chees        =shes(3,349,Q1:m+f)  ~sher(1,292,Q4:y+c)
+    kardy        ~karody(1,187,Q3:t+r?)
+
+line 12  sign d    column ykeol   qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+    qokchey      ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~ofchey(3,336,Q1:v+x+k)
+    qokaiir      ~qokar(1,227,Q4:l+d+r)
+    cheky        =sheky(4,236,Q4:r+v+x)  ~eeety(3,136,Q2:172+o+l)
+    daly         ~saly(1,316,Q1:l+d)  ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    dal          =dal(1,179,Q3:169v)  =dal(3,227,Q4:d)  ~ddal(1,82,Q2:m+f)  ~dar(4,166,Q3:k+m)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    chedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    lkar         ~qokar(1,227,Q4:l+d+r)
+    okedy        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+
+line 13  sign sh   column saly    ol cheeky daiir chky axor akar ih y daiin
+    cheeky       =sheky(4,236,Q4:r+v+x)  ~eeety(3,136,Q2:172+o+l)
+    daiir        =daiir(1,108,Q2:170)  ~daiin(3,310,Q1:o+l)  ~daiin(3,248,Q4:k+m)  ~dar(4,166,Q3:k+m)
+    chky         ~yty(1,92,Q2:169v)  ~oty(1,146,Q3:d)  ~eeety(3,136,Q2:172+o+l)  ~sheky(4,236,Q4:r+v+x)
+    akar         ~qokar(1,227,Q4:l+d+r)
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+
+line 14  sign y    column saly    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+    qotar        =qokar(1,227,Q4:l+d+r)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+    chedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    dar          =dar(4,166,Q3:k+m)  ~sar(1,72,Q2:x)  ~daiir(1,108,Q2:170)  ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)  ~daro(3,285,Q4:171)
+    odair        ~daiir(1,108,Q2:170)
+
+line 15  sign f    column salf    dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+    chekchy      ~sheky(4,236,Q4:r+v+x)
+    shed         ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)
+    sheor        ~sher(1,292,Q4:y+c)
+    cheal        ~shkeal(1,263,Q4:169v+t)
+
+line 16  sign f    column salf    dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+    dor          ~dar(4,166,Q3:k+m)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    okar         =qokar(1,227,Q4:l+d+r)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    daly         ~saly(1,316,Q1:l+d)  ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)
+    cheor        ~sher(1,292,Q4:y+c)
+    aly          ~saly(1,316,Q1:l+d)
+
+line 17  sign y    column fary    shor shckheody dal shedy qokor al shes
+    shor         ~sher(1,292,Q4:y+c)  ~tchor(3,189,Q3:t+r?+170)
+    dal          =dal(1,179,Q3:169v)  =dal(3,227,Q4:d)  ~ddal(1,82,Q2:m+f)  ~dar(4,166,Q3:k+m)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    qokor        ~qokar(1,227,Q4:l+d+r)
+    al           ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)
+    shes         =shes(3,349,Q1:m+f)  ~sher(1,292,Q4:y+c)
+
+line 18  sign d    column qotesy  psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+    shofol       ~ofol(1,64,Q2:v)
+    okeody       =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    ytarody      ~karody(1,187,Q3:t+r?)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    dair         =daiir(1,108,Q2:170)  ~daiin(3,310,Q1:o+l)  ~daiin(3,248,Q4:k+m)  ~dar(4,166,Q3:k+m)
+
+line 19  sign s    column qotesy  sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+    sair         ~sar(1,72,Q2:x)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    dal          =dal(1,179,Q3:169v)  =dal(3,227,Q4:d)  ~ddal(1,82,Q2:m+f)  ~dar(4,166,Q3:k+m)
+    dol          ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)
+    dair         =daiir(1,108,Q2:170)  ~daiin(3,310,Q1:o+l)  ~daiin(3,248,Q4:k+m)  ~dar(4,166,Q3:k+m)
+    aly          ~saly(1,316,Q1:l+d)
+    dor          ~dar(4,166,Q3:k+m)
+
+line 20  sign f    column qotesy  tosheo qokaldy oky ol kcheeky qoky dary okees oly
+    oky          =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+    kcheeky      ~sheky(4,236,Q4:r+v+x)
+    qoky         =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+    dary         ~daro(3,285,Q4:171)  ~dar(4,166,Q3:k+m)
+    okees        =okees(1,347,Q1:m+f)  ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    oly          ~oty(1,146,Q3:d)
+
+line 21  sign c    column ykaly   todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+    todeeey      ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    keody        ~oteeody(4,259,Q4:p+169v+t)
+    chdy         ~dshdy(1,127,Q2:c)
+    keody        ~oteeody(4,259,Q4:p+169v+t)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    chdy         ~dshdy(1,127,Q2:c)
+    kedy         ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    daly         ~saly(1,316,Q1:l+d)  ~dal(1,179,Q3:169v)  ~dal(3,227,Q4:d)
+
+line 22  sign 172  column ykaly   saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+    saiir        ~sar(1,72,Q2:x)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    kal          ~dal(1,179,Q3:169v)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~dal(3,227,Q4:d)  ~otal(3,273,Q4:r?)
+    dal          =dal(1,179,Q3:169v)  =dal(3,227,Q4:d)  ~ddal(1,82,Q2:m+f)  ~dar(4,166,Q3:k+m)
+    qokeody      =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+
+line 23  sign x    column doly    sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+    sshedy       ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    oteedy       =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    ykeeody      ~oteeody(4,259,Q4:p+169v+t)
+    chokeey      ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    chekey       ~sheky(4,236,Q4:r+v+x)
+    chey         ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+
+line 24  sign o    column saiin   ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+    qoteeod      =okeeod(3,14,Q1:r?+170)  ~oteeody(4,259,Q4:p+169v+t)
+    qotol        ~ofol(1,64,Q2:v)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+    qoky         =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+    shey         ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    cheky        =sheky(4,236,Q4:r+v+x)  ~eeety(3,136,Q2:172+o+l)
+    cheo         ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)
+    dor          ~dar(4,166,Q3:k+m)
+
+line 25  sign 172  column saiin   ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+    ydaiin       =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    shedy        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    otchedy      ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~ofchey(3,336,Q1:v+x+k)
+    qoky         =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    otam         ~qokar(1,227,Q4:l+d+r)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+
+line 26  sign l    column saiin   tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+    tcheo        ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)
+    sheor        ~sher(1,292,Q4:y+c)
+    oteody       =oteeody(4,259,Q4:p+169v+t)  ~okeeod(3,14,Q1:r?+170)
+    ar           ~sar(1,72,Q2:x)  ~dar(4,166,Q3:k+m)
+    otey         =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    shecthy      ~sheky(4,236,Q4:r+v+x)
+
+line 27  sign r    column qokal   daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  =aiin(3,260,Q4:169v)  =aiin(4,343,Q1:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)
+    qocthedy     ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    qokedy       =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    qokaly       ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+    qotal        =okal(1,236,Q4:v)  =okal(1,244,Q4:k)  =otal(3,273,Q4:r?)  ~qokar(1,227,Q4:l+d+r)
+
+line 28  sign t    column qokal   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+    qokey        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    ar           ~sar(1,72,Q2:x)  ~dar(4,166,Q3:k+m)
+    olkeol       ~lkeeol(3,39,Q1:c+172)
+    qokal        =okal(1,236,Q4:v)  =okal(1,244,Q4:k)  =otal(3,273,Q4:r?)  ~qokar(1,227,Q4:l+d+r)
+    cheoky       ~sheky(4,236,Q4:r+v+x)
+    qoky         =oty(1,146,Q3:d)  ~okey(1,24,Q1:171)  ~yty(1,92,Q2:169v)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~eeety(3,136,Q2:172+o+l)
+
+line 29  sign o    column qolsa   dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+    dor          ~dar(4,166,Q3:k+m)
+    aiin         =aiin(3,260,Q4:169v)  =aiin(4,343,Q1:k+m)  ~saiin(1,302,Q4:172)  ~daiin(3,310,Q1:o+l)  ~daiin(3,248,Q4:k+m)
+    cheedy       ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+
+line 30  sign x    column qolsa   sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+    oteey        =okey(1,24,Q1:171)  =otey(1,117,Q2:171)  =okeey(1,206,Q3:y)  =otey(3,321,Q1:d+r)  ~okees(1,347,Q1:m+f)  ~oty(1,146,Q3:d)
+    ldaiin       ~daiin(3,310,Q1:o+l)  ~daiin(3,248,Q4:k+m)
+    pchedy       ~pchchy(1,152,Q3:r+v)  ~ofchey(3,336,Q1:v+x+k)
+    qotchedy     ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)  ~ofchey(3,336,Q1:v+x+k)
+
+line 31  sign p    column qolsa   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+    daiin        =daiin(3,310,Q1:o+l)  =daiin(3,248,Q4:k+m)  =aiin(3,260,Q4:169v)  =aiin(4,343,Q1:k+m)  ~daiir(1,108,Q2:170)  ~saiin(1,302,Q4:172)
+    shey         ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    qoteoly      ~oteeody(4,259,Q4:p+169v+t)
+    raiin        ~saiin(1,302,Q4:172)  ~daiin(3,310,Q1:o+l)  ~daiin(3,248,Q4:k+m)  ~aiin(3,260,Q4:169v)  ~aiin(4,343,Q1:k+m)
+    sheedy       ~sher(1,292,Q4:y+c)  ~shes(3,349,Q1:m+f)  ~sheky(4,236,Q4:r+v+x)
+    lkeol        =lkeeol(3,39,Q1:c+172)
+    qokol        ~ofol(1,64,Q2:v)  ~okal(1,236,Q4:v)  ~okal(1,244,Q4:k)  ~otal(3,273,Q4:r?)
+    dkar         ~qokar(1,227,Q4:l+d+r)  ~dar(4,166,Q3:k+m)
+
+line 32  sign d    column raral   lchey lkeedy chety shekaly shckhar
+    lkeedy       ~okey(1,24,Q1:171)  ~otey(1,117,Q2:171)  ~okeey(1,206,Q3:y)  ~otey(3,321,Q1:d+r)
+    chety        =sheky(4,236,Q4:r+v+x)  ~eeety(3,136,Q2:172+o+l)
+
+== is the first word with an item under the sign of its line (place of the sign or the next one)? ==
+  line  1 sign y    first pdaiin      no              signs that would do: 14 of 17 (169v 170 171 172 c d f k l m o r? t x)
+  line  2 sign o    first sair        UNDER ITS SIGN  signs that would do: 13 of 17 (169v 170 171 172 c f k m o r? t v x)
+  line  3 sign s    first qokees      the sign is not in the row; items under 169v 170 171 c d f k l m r v y
+  line  4 sign sh   first shdy        the sign is not in the row; items under 172 c y
+  line  5 sign y    first qokeeody    no              signs that would do:  7 of 17 (169v 170 171 f m r? t)
+  line  6 sign d    first ykeeody     no              signs that would do:  5 of 17 (169v f m r? t)
+  line  7 sign o    first okaiin      no              signs that would do:  3 of 17 (f k m)
+  line  8 sign f    first tocpheey    no              signs that would do:  8 of 17 (170 171 c d l r v y)
+  line  9 sign 169  first shky        UNDER ITS SIGN  signs that would do: 12 of 17 (169v 172 c d f k l o r t v x)
+  line 10 sign x    first cheky       UNDER ITS SIGN  signs that would do:  9 of 17 (172 c d k l o r v x)
+  line 11 sign air  first shor        the sign is not in the row; items under 169v 170 171 172 c r? t y
+  line 12 sign d    first qokchey     UNDER ITS SIGN  signs that would do: 11 of 17 (170 171 c d k l m r v x y)
+  line 13 sign sh   first cheeky      the sign is not in the row; items under 172 c d k l o r v x
+  line 14 sign y    first qotar       no              signs that would do: 11 of 17 (170 d k l m o r r? t v x)
+  line 15 sign f    first chekchy     no              signs that would do:  5 of 17 (d k r v x)
+  line 16 sign f    first dor         UNDER ITS SIGN  signs that would do:  4 of 17 (f k m x)
+  line 17 sign y    first shor        UNDER ITS SIGN  signs that would do:  8 of 17 (169v 170 171 172 c r? t y)
+  line 18 sign d    first shofol      no              signs that would do:  3 of 17 (r v x)
+  line 19 sign s    first sair        the sign is not in the row; items under 169v 170 171 172 c f k m o r? t v x
+  line 20 sign f    first oky         UNDER ITS SIGN  signs that would do: 13 of 17 (169v 170 171 172 c d f l o r t v y)
+  line 21 sign c    first todeeey     UNDER ITS SIGN  signs that would do:  8 of 17 (170 171 c d l r v y)
+  line 22 sign 172  first saiir       UNDER ITS SIGN  signs that would do: 13 of 17 (169v 170 171 172 c f k m o r? t v x)
+  line 23 sign x    first sshedy      UNDER ITS SIGN  signs that would do: 12 of 17 (169v 171 172 c d f k m r v x y)
+  line 24 sign o    first qoteeod     no              signs that would do:  7 of 17 (169v 170 171 f m r? t)
+  line 25 sign 172  first ydaiin      UNDER ITS SIGN  signs that would do: 14 of 17 (169v 170 171 172 c d f k l m o r? t x)
+  line 26 sign l    first tcheo       no              signs that would do:  8 of 17 (169v 171 172 c f k m y)
+  line 27 sign r    first daiin       UNDER ITS SIGN  signs that would do: 14 of 17 (169v 170 171 172 c d f k l m o r? t x)
+  line 28 sign t    first qokey       no              signs that would do: 12 of 17 (169v 170 171 c d f k l m r v y)
+  line 29 sign o    first dor         no              signs that would do:  4 of 17 (f k m x)
+  line 30 sign x    first oteey       no              signs that would do: 12 of 17 (169v 170 171 c d f k l m r v y)
+  line 31 sign p    first daiin       UNDER ITS SIGN  signs that would do: 14 of 17 (169v 170 171 172 c d f k l m o r? t x)
+  line 32 sign d    first lkeedy      UNDER ITS SIGN  signs that would do:  8 of 17 (170 171 c d l r v y)
+
+lines judged 27; under their sign 14; if the sign did not matter about 14.8

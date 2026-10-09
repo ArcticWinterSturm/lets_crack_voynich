@@ -1,0 +1,25 @@
+== the wheel as drawn ==
+  o     places 3, quarters with a sign 3
+  l     places 1, quarters with a sign 1
+  d     places 3, quarters with a sign 2
+  r     places 7, quarters with a sign 3
+  v     places 1, quarters with a sign 1
+  x     places 2, quarters with a sign 2
+  k     places 0, quarters with a sign 0
+  m     places 1, quarters with a sign 1
+  f     places 1, quarters with a sign 1
+  169v  places 3, quarters with a sign 1
+  t     places 1, quarters with a sign 1
+  170   places 3, quarters with a sign 3
+  171   places 9, quarters with a sign 4
+  y     places 1, quarters with a sign 1
+  c     places 3, quarters with a sign 3
+  172   places 1, quarters with a sign 1
+  p     places 2, quarters with a sign 1
+
+== the cells of 171 carried round the wheel: a single sign under the cell in every quarter 17 of 335 ==
+
+== rings turned at random, 6000 times ==
+  171 has 9 places or more: 108
+  the best of the seventeen kinds has 9 places or more: 207
+  171 has a single sign under it in every quarter: 1236

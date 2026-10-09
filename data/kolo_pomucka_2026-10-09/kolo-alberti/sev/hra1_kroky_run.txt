@@ -1,0 +1,283 @@
+# ring 4 on the places of the row (quarter.column)
+   0 o        Q4 col  17.0 ..  17.3  mid  17.2
+   1 v        Q4 col  17.6 ..  18.0  mid  17.8
+   2 l        Q1 col   2.0 ..   2.5  mid   2.3
+   3 r        Q1 col   3.4 ..   4.1  mid   3.7
+   4 m        Q1 col   4.2 ..   5.8  mid   5.1
+   5 aiin     Q1 col   6.3 ..   8.7  mid   7.5
+   6 d        Q1 col   9.4 ..  10.0  mid   9.7
+   7 170      Q1 col  10.4 ..  11.1  mid  10.8
+   8 c        Q1 col  11.6 ..  12.3  mid  12.0
+   9 f        Q1 col  12.5 ..  13.5  mid  13.0
+  10 s        Q1 col  13.8 ..  14.4  mid  14.1
+  11 y        Q1 col  15.1 ..  15.6  mid  15.4
+  12 l        Q1 col  16.0 ..  16.9  mid  16.5
+  13 k        Q1 col  17.4 ..   1.5  mid  17.9
+  14 x        Q2 col   2.2 ..   3.1  mid   2.6
+  15 l        Q2 col   3.8 ..   4.6  mid   4.2
+  16 r        Q2 col   5.4 ..   6.2  mid   5.8
+  17 171      Q2 col   6.7 ..   9.0  mid   8.0
+  18 ar       Q2 col   9.2 ..  10.6  mid   9.9
+  19 o        Q2 col  11.5 ..  12.2  mid  11.9
+  20 r?       Q2 col  12.6 ..  13.3  mid  13.0
+  21 y        Q2 col  13.6 ..  14.0  mid  13.8
+  22 t        Q2 col  14.5 ..  15.9  mid  15.1
+  23 l        Q2 col  16.1 ..  16.7  mid  16.4
+  24 s        Q3 col  17.8 ..   1.7  mid   1.3
+  25 d        Q3 col   2.7 ..   3.4  mid   3.0
+  26 y        Q3 col   4.3 ..   4.8  mid   4.5
+  27 dar      Q3 col   6.0 ..   8.5  mid   7.2
+  28 teodar   Q3 col   9.0 ..  13.4  mid  11.0
+  29 otodal   Q3 col  14.3 ..   2.2  mid  16.4
+  30 sheky    Q4 col   3.5 ..   6.9  mid   5.2
+  31 oteeody  Q4 col   8.1 ..  11.3  mid   9.7
+  32 x        Q4 col  11.8 ..  12.9  mid  12.3
+  33 s        Q4 col  13.2 ..  13.9  mid  13.6
+  34 l        Q4 col  13.9 ..  14.6  mid  14.2
+
+# A. steps by items of ring 4, every item counted
+  -y y@Q1.15.4        cw: l(-/+)  k(+/=)  [x]  l(-/+)
+                      ccw: s(=/+)  f(+/=)  [c]  [170]
+  -y y@Q2.13.8        cw: t(++/+)  l(-/+)  s(=/+)  d(=/+)
+                      ccw: r?(--/+)  o(=/=)  ar(--/--)  [171]
+  -y y@Q3.4.5         cw: dar(=/+)  teodar(++/+)  otodal(=/=)  sheky(-/-)
+                      ccw: d(=/+)  s(=/+)  l(-/+)  t(++/+)
+  -y sheky@Q4.5.2     cw: oteeody(=/=)  [x]  s(=/+)  l(-/+)
+                      ccw: otodal(=/=)  teodar(++/+)  dar(=/+)  y(=/=)
+  -y oteeody@Q4.9.7   cw: [x]  s(=/+)  l(-/+)  o(=/=)
+                      ccw: sheky(-/-)  otodal(=/=)  teodar(++/+)  dar(=/+)
+
+  -n aiin@Q1.7.5      cw: d(=/=)  [170]  [c]  f(?/--)
+                      ccw: m(?/?)  r(--/--)  l(--/--)  [v]
+
+  -l l@Q1.2.3         cw: r(--/=)  m(?/?)  aiin(--/-)  d(+/=)
+                      ccw: [v]  o(=/=)  l(--/=)  s(=/=)
+  -l l@Q1.16.5        cw: k(-/++)  [x]  l(--/=)  r(--/=)
+                      ccw: y(=/-)  s(=/=)  f(?/=)  [c]
+  -l l@Q2.4.2         cw: r(--/=)  [171]  ar(--/-)  o(=/=)
+                      ccw: [x]  k(-/++)  l(--/=)  y(=/-)
+  -l l@Q2.16.4        cw: s(=/=)  d(+/=)  y(=/-)  dar(+/=)
+                      ccw: t(--/+)  y(=/-)  r?(--/=)  o(=/=)
+  -l otodal@Q3.16.4   cw: sheky(=/+)  oteeody(=/=)  [x]  s(=/=)
+                      ccw: teodar(--/+)  dar(+/=)  y(=/-)  d(+/=)
+  -l l@Q4.14.2        cw: o(=/=)  [v]  l(--/=)  r(--/=)
+                      ccw: s(=/=)  [x]  oteeody(=/=)  sheky(=/+)
+
+  -r r@Q1.3.7         cw: m(?/?)  aiin(+/++)  d(-/--)  [170]
+                      ccw: l(--/--)  [v]  o(=/=)  l(--/--)
+  -r r@Q2.5.8         cw: [171]  ar(+/++)  o(=/=)  r?(--/--)
+                      ccw: l(--/--)  [x]  k(--/--)  l(--/--)
+  -r ar@Q2.9.9        cw: o(=/=)  r?(--/--)  y(=/=)  t(--/--)
+                      ccw: [171]  r(--/--)  l(--/--)  [x]
+  -r r?@Q2.13.0       cw: y(=/=)  t(--/--)  l(--/--)  s(-/--)
+                      ccw: o(=/=)  ar(+/++)  [171]  r(--/--)
+  -r dar@Q3.7.2       cw: teodar(--/--)  otodal(=/=)  sheky(+/+)  oteeody(=/=)
+                      ccw: y(=/=)  d(-/--)  s(-/--)  l(--/--)
+  -r teodar@Q3.11.0   cw: otodal(=/=)  sheky(+/+)  oteeody(=/=)  [x]
+                      ccw: dar(-/--)  y(=/=)  d(-/--)  s(-/--)
+
+  -s s@Q1.14.1        cw: y(+/=)  l(?/--)  k(--/--)  [x]
+                      ccw: f(?/?)  [c]  [170]  d(--/--)
+  -s s@Q3.1.3         cw: d(--/--)  y(+/=)  dar(--/--)  teodar(--/--)
+                      ccw: l(?/--)  t(--/--)  y(+/=)  r?(?/--)
+  -s s@Q4.13.6        cw: l(?/--)  o(+/=)  [v]  l(?/--)
+                      ccw: [x]  oteeody(+/=)  sheky(+/=)  otodal(+/=)
+
+  -o o@Q4.17.2        cw: [v]  l(?/++)  r(++/++)  m(?/?)
+                      ccw: l(?/++)  s(=/+)  [x]  oteeody(--/--)
+  -o o@Q2.11.9        cw: r?(++/++)  y(-/-)  t(++/+)  l(?/++)
+                      ccw: ar(=/=)  [171]  r(++/++)  l(?/++)
+
+  -d d@Q1.9.7         cw: [170]  [c]  f(?/?)  s(=/=)
+                      ccw: aiin(?/+)  m(?/?)  r(?/-)  l(?/+)
+  -d d@Q3.3.0         cw: y(++/++)  dar(=/--)  teodar(?/--)  otodal(=/=)
+                      ccw: s(=/=)  l(?/+)  t(?/--)  y(++/++)
+
+  -m m@Q1.5.1         cw: aiin(?/--)  d(-/=)  [170]  [c]
+                      ccw: r(?/?)  l(?/--)  [v]  o(+/+)
+
+# B. steps by items of ring 4, the signs the book does not write skipped
+  -y y@Q1.15.4        cw: l(-/+)  k(+/=)  l(-/+)  r(--/+)
+                      ccw: s(=/+)  f(+/=)  d(=/+)  aiin(--/--)
+  -y y@Q2.13.8        cw: t(++/+)  l(-/+)  s(=/+)  d(=/+)
+                      ccw: r?(--/+)  o(=/=)  ar(--/--)  r(--/+)
+  -y y@Q3.4.5         cw: dar(=/+)  teodar(++/+)  otodal(=/=)  sheky(-/-)
+                      ccw: d(=/+)  s(=/+)  l(-/+)  t(++/+)
+  -y sheky@Q4.5.2     cw: oteeody(=/=)  s(=/+)  l(-/+)  o(=/=)
+                      ccw: otodal(=/=)  teodar(++/+)  dar(=/+)  y(=/=)
+  -y oteeody@Q4.9.7   cw: s(=/+)  l(-/+)  o(=/=)  l(-/+)
+                      ccw: sheky(-/-)  otodal(=/=)  teodar(++/+)  dar(=/+)
+
+  -n aiin@Q1.7.5      cw: d(=/=)  f(?/--)  s(=/--)  y(=/+)
+                      ccw: m(?/?)  r(--/--)  l(--/--)  o(=/+)
+
+  -l l@Q1.2.3         cw: r(--/=)  m(?/?)  aiin(--/-)  d(+/=)
+                      ccw: o(=/=)  l(--/=)  s(=/=)  oteeody(=/=)
+  -l l@Q1.16.5        cw: k(-/++)  l(--/=)  r(--/=)  ar(--/-)
+                      ccw: y(=/-)  s(=/=)  f(?/=)  d(+/=)
+  -l l@Q2.4.2         cw: r(--/=)  ar(--/-)  o(=/=)  r?(--/=)
+                      ccw: k(-/++)  l(--/=)  y(=/-)  s(=/=)
+  -l l@Q2.16.4        cw: s(=/=)  d(+/=)  y(=/-)  dar(+/=)
+                      ccw: t(--/+)  y(=/-)  r?(--/=)  o(=/=)
+  -l otodal@Q3.16.4   cw: sheky(=/+)  oteeody(=/=)  s(=/=)  l(--/=)
+                      ccw: teodar(--/+)  dar(+/=)  y(=/-)  d(+/=)
+  -l l@Q4.14.2        cw: o(=/=)  l(--/=)  r(--/=)  m(?/?)
+                      ccw: s(=/=)  oteeody(=/=)  sheky(=/+)  otodal(=/=)
+
+  -r r@Q1.3.7         cw: m(?/?)  aiin(+/++)  d(-/--)  f(?/=)
+                      ccw: l(--/--)  o(=/=)  l(--/--)  s(-/--)
+  -r r@Q2.5.8         cw: ar(+/++)  o(=/=)  r?(--/--)  y(=/=)
+                      ccw: l(--/--)  k(--/--)  l(--/--)  y(=/=)
+  -r ar@Q2.9.9        cw: o(=/=)  r?(--/--)  y(=/=)  t(--/--)
+                      ccw: r(--/--)  l(--/--)  k(--/--)  l(--/--)
+  -r r?@Q2.13.0       cw: y(=/=)  t(--/--)  l(--/--)  s(-/--)
+                      ccw: o(=/=)  ar(+/++)  r(--/--)  l(--/--)
+  -r dar@Q3.7.2       cw: teodar(--/--)  otodal(=/=)  sheky(+/+)  oteeody(=/=)
+                      ccw: y(=/=)  d(-/--)  s(-/--)  l(--/--)
+  -r teodar@Q3.11.0   cw: otodal(=/=)  sheky(+/+)  oteeody(=/=)  s(-/--)
+                      ccw: dar(-/--)  y(=/=)  d(-/--)  s(-/--)
+
+  -s s@Q1.14.1        cw: y(+/=)  l(?/--)  k(--/--)  l(?/--)
+                      ccw: f(?/?)  d(--/--)  aiin(++/++)  m(?/?)
+  -s s@Q3.1.3         cw: d(--/--)  y(+/=)  dar(--/--)  teodar(--/--)
+                      ccw: l(?/--)  t(--/--)  y(+/=)  r?(?/--)
+  -s s@Q4.13.6        cw: l(?/--)  o(+/=)  l(?/--)  r(?/--)
+                      ccw: oteeody(+/=)  sheky(+/=)  otodal(+/=)  teodar(--/--)
+
+  -o o@Q4.17.2        cw: l(?/++)  r(++/++)  m(?/?)  aiin(=/=)
+                      ccw: l(?/++)  s(=/+)  oteeody(--/--)  sheky(-/--)
+  -o o@Q2.11.9        cw: r?(++/++)  y(-/-)  t(++/+)  l(?/++)
+                      ccw: ar(=/=)  r(++/++)  l(?/++)  k(++/++)
+
+  -d d@Q1.9.7         cw: f(?/?)  s(=/=)  y(++/++)  l(?/+)
+                      ccw: aiin(?/+)  m(?/?)  r(?/-)  l(?/+)
+  -d d@Q3.3.0         cw: y(++/++)  dar(=/--)  teodar(?/--)  otodal(=/=)
+                      ccw: s(=/=)  l(?/+)  t(?/--)  y(++/++)
+
+  -m m@Q1.5.1         cw: aiin(?/--)  d(-/=)  f(?/?)  s(++/?)
+                      ccw: r(?/?)  l(?/--)  o(+/+)  l(?/--)
+
+# C. steps by places of the row: what stands on ring 4 so many places further (from the middle of the item)
+  -y y@Q1.15.4        cw: +1: l(-/+)   +2: k(+/=)   +3: k(+/=)   +4: [x]   +5: [x]   +6: l(-/+)
+  -y y@Q1.15.4        ccw: -1: s(=/+)   -2: f(+/=)   -3: [c] f(+/=)   -4: [170] [c]   -5: [170]   -6: d(=/+)
+  -y y@Q2.13.8        cw: +1: t(++/+)   +2: t(++/+) l(-/+)   +3: l(-/+)   +4: s(=/+)   +5: s(=/+)   +6: d(=/+)
+  -y y@Q2.13.8        ccw: -1: r?(--/+)   -2: o(=/=)   -3: ar(--/--)   -4: ar(--/--)   -5: [171] ar(--/--)   -6: [171]
+  -y y@Q3.4.5         cw: +1: .   +2: dar(=/+)   +3: dar(=/+)   +4: dar(=/+)   +5: teodar(++/+)   +6: teodar(++/+)
+  -y y@Q3.4.5         ccw: -1: d(=/+)   -2: d(=/+)   -3: s(=/+)   -4: s(=/+)   -5: l(-/+)   -6: t(++/+)
+
+  -n aiin@Q1.7.5      cw: +1: .   +2: d(=/=)   +3: [170]   +4: [c]   +5: [c] f(?/--)   +6: f(?/--) s(=/--)
+  -n aiin@Q1.7.5      ccw: -1: .   -2: m(?/?)   -3: m(?/?)   -4: r(--/--)   -5: l(--/--)   -6: .
+
+  -l l@Q1.2.3         cw: +1: r(--/=)   +2: r(--/=) m(?/?)   +3: m(?/?)   +4: aiin(--/-)   +5: aiin(--/-)   +6: aiin(--/-)
+  -l l@Q1.2.3         ccw: -1: [v]   -2: o(=/=)   -3: .   -4: .   -5: l(--/=)   -6: s(=/=)
+  -l l@Q1.16.5        cw: +1: k(-/++)   +2: k(-/++)   +3: [x]   +4: [x]   +5: l(--/=)   +6: r(--/=)
+  -l l@Q1.16.5        ccw: -1: y(=/-)   -2: s(=/=)   -3: f(?/=)   -4: [c] f(?/=)   -5: [170] [c]   -6: [170]
+  -l l@Q2.4.2         cw: +1: r(--/=)   +2: r(--/=)   +3: [171]   +4: [171]   +5: [171] ar(--/-)   +6: ar(--/-)
+  -l l@Q2.4.2         ccw: -1: [x]   -2: [x]   -3: k(-/++)   -4: l(--/=) k(-/++)   -5: l(--/=)   -6: y(=/-)
+  -l l@Q2.16.4        cw: +1: .   +2: s(=/=)   +3: d(+/=)   +4: d(+/=)   +5: y(=/-)   +6: .
+  -l l@Q2.16.4        ccw: -1: t(--/+)   -2: t(--/+)   -3: r?(--/=) y(=/-)   -4: o(=/=) r?(--/=)   -5: o(=/=)   -6: ar(--/-)
+  -l l@Q4.14.2        cw: +1: .   +2: .   +3: o(=/=)   +4: [v]   +5: l(--/=)   +6: r(--/=)
+  -l l@Q4.14.2        ccw: -1: s(=/=)   -2: [x]   -3: oteeody(=/=)   -4: oteeody(=/=)   -5: oteeody(=/=)   -6: oteeody(=/=)
+
+  -r r@Q1.3.7         cw: +1: m(?/?)   +2: m(?/?)   +3: aiin(+/++)   +4: aiin(+/++)   +5: aiin(+/++)   +6: d(-/--)
+  -r r@Q1.3.7         ccw: -1: l(--/--)   -2: l(--/--)   -3: [v]   -4: o(=/=)   -5: .   -6: l(--/--)
+  -r r@Q2.5.8         cw: +1: [171]   +2: [171]   +3: [171]   +4: ar(+/++)   +5: ar(+/++)   +6: o(=/=)
+  -r r@Q2.5.8         ccw: -1: l(--/--)   -2: l(--/--)   -3: [x]   -4: k(--/--)   -5: k(--/--)   -6: l(--/--)
+  -r ar@Q2.9.9        cw: +1: .   +2: o(=/=)   +3: r?(--/--)   +4: y(=/=)   +5: t(--/--)   +6: t(--/--) l(--/--)
+  -r ar@Q2.9.9        ccw: -1: [171]   -2: [171]   -3: [171]   -4: r(--/--)   -5: l(--/--)   -6: l(--/--)
+  -r r?@Q2.13.0       cw: +1: y(=/=)   +2: t(--/--)   +3: t(--/--) l(--/--)   +4: l(--/--)   +5: s(-/--)   +6: s(-/--)
+  -r r?@Q2.13.0       ccw: -1: o(=/=)   -2: .   -3: ar(+/++)   -4: [171] ar(+/++)   -5: [171]   -6: [171]
+  -r dar@Q3.7.2       cw: +1: .   +2: teodar(--/--)   +3: teodar(--/--)   +4: teodar(--/--)   +5: teodar(--/--)   +6: teodar(--/--)
+  -r dar@Q3.7.2       ccw: -1: .   -2: y(=/=)   -3: y(=/=)   -4: d(-/--)   -5: .   -6: s(-/--)
+  -r teodar@Q3.11.0   cw: +1: .   +2: .   +3: otodal(=/=)   +4: otodal(=/=)   +5: otodal(=/=)   +6: otodal(=/=)
+  -r teodar@Q3.11.0   ccw: -1: .   -2: .   -3: dar(-/--)   -4: dar(-/--)   -5: dar(-/--)   -6: y(=/=)
+
+  -s s@Q1.14.1        cw: +1: y(+/=)   +2: l(?/--)   +3: l(?/--) k(--/--)   +4: k(--/--)   +5: [x]   +6: [x]
+  -s s@Q1.14.1        ccw: -1: f(?/?)   -2: [c]   -3: [170]   -4: d(--/--) [170]   -5: d(--/--)   -6: aiin(++/++)
+  -s s@Q3.1.3         cw: +1: .   +2: d(--/--)   +3: y(+/=)   +4: .   +5: dar(--/--)   +6: dar(--/--)
+  -s s@Q3.1.3         ccw: -1: .   -2: l(?/--)   -3: t(--/--)   -4: y(+/=) t(--/--)   -5: r?(?/--)   -6: o(+/=)
+  -s s@Q4.13.6        cw: +1: l(?/--)   +2: .   +3: .   +4: o(+/=) [v]   +5: .   +6: l(?/--)
+  -s s@Q4.13.6        ccw: -1: [x]   -2: oteeody(+/=) [x]   -3: oteeody(+/=)   -4: oteeody(+/=)   -5: oteeody(+/=)   -6: .
+
+  -o o@Q4.17.2        cw: +1: [v]   +2: l(?/++)   +3: r(++/++)   +4: r(++/++) m(?/?)   +5: m(?/?)   +6: m(?/?) aiin(=/=)
+  -o o@Q4.17.2        ccw: -1: .   -2: .   -3: s(=/+) l(?/++)   -4: [x] s(=/+)   -5: [x]   -6: oteeody(--/--)
+  -o o@Q2.11.9        cw: +1: r?(++/++)   +2: y(-/-)   +3: t(++/+)   +4: t(++/+) l(?/++)   +5: l(?/++)   +6: s(=/+)
+  -o o@Q2.11.9        ccw: -1: ar(=/=)   -2: ar(=/=)   -3: [171] ar(=/=)   -4: [171]   -5: [171]   -6: r(++/++)
+
+  -d d@Q1.9.7         cw: +1: [170]   +2: [c]   +3: f(?/?)   +4: f(?/?) s(=/=)   +5: s(=/=)   +6: y(++/++) l(?/+)
+  -d d@Q1.9.7         ccw: -1: aiin(?/+)   -2: aiin(?/+)   -3: aiin(?/+)   -4: m(?/?)   -5: m(?/?)   -6: r(?/-)
+  -d d@Q3.3.0         cw: +1: y(++/++)   +2: y(++/++)   +3: dar(=/--)   +4: dar(=/--)   +5: dar(=/--)   +6: teodar(?/--)
+  -d d@Q3.3.0         ccw: -1: s(=/=)   -2: s(=/=)   -3: l(?/+)   -4: t(?/--) l(?/+)   -5: t(?/--)   -6: y(++/++)
+
+  -m m@Q1.5.1         cw: +1: aiin(?/--)   +2: aiin(?/--)   +3: aiin(?/--)   +4: d(-/=)   +5: d(-/=) [170]   +6: [170]
+  -m m@Q1.5.1         ccw: -1: r(?/?)   -2: r(?/?)   -3: l(?/--)   -4: [v]   -5: o(+/+)   -6: .
+
+# D. the end found on the ROW: what stands on the row 1 to 6 places further, and under that place on ring 4
+  -o row Q1.1 cw: l(?/++)  d(=/+)  r(++/++)  [v]  [x]  k(++/++)
+  -o row Q1.1 ccw: [172]  [c]  y(-/-)  [171]  [170]  r?(++/++)
+
+  -l row Q1.2 cw: d(+/=)  r(--/=)  [v]  [x]  k(-/++)  m(?/?)
+  -l row Q1.2 ccw: o(=/=)  [172]  [c]  y(=/-)  [171]  [170]
+
+  -d row Q1.3 cw: r(?/-)  [v]  [x]  k(--/--)  m(?/?)  f(?/?)
+  -d row Q1.3 ccw: l(?/+)  o(=/=)  [172]  [c]  y(++/++)  [171]
+
+  -r row Q1.4 cw: [v]  [x]  k(--/--)  m(?/?)  f(?/=)  [169v]
+  -r row Q1.4 ccw: d(-/--)  l(--/--)  o(=/=)  [172]  [c]  y(=/=)
+  -r row Q1.12 cw: [170]  [171]  y(=/=)  [c]  [172]  o(=/=)
+  -r row Q1.12 ccw: t(--/--)  [169v]  f(?/=)  m(?/?)  k(--/--)  [x]
+
+  -m row Q1.8 cw: f(?/?)  [169v]  t(?/?)  r?(?/?)  [170]  [171]
+  -m row Q1.8 ccw: k(-/?)  [x]  [v]  r(?/?)  d(-/=)  l(?/--)
+
+  -y row Q1.15 cw: [c]  [172]  o(=/=)  l(-/+)  d(=/+)  r(--/+)
+  -y row Q1.15 ccw: [171]  [170]  r?(--/+)  t(++/+)  [169v]  f(+/=)
+
+  -k row Q1.7 cw: m(?/?)  f(?/?)  [169v]  t(?/?)  r?(?/?)  [170]
+  -k row Q1.7 ccw: [x]  [v]  r(?/?)  d(?/?)  l(?/?)  o(?/=)
+
+  -t row Q1.11 cw: r?(?/?)  [170]  [171]  y(?/?)  [c]  [172]
+  -t row Q1.11 ccw: [169v]  f(?/?)  m(?/?)  k(?/?)  [x]  [v]
+
+  -f row Q1.9 cw: [169v]  t(?/?)  r?(?/?)  [170]  [171]  y(?/?)
+  -f row Q1.9 ccw: m(?/?)  k(?/?)  [x]  [v]  r(?/?)  d(?/?)
+  -f row Q2.9 cw: [169v]  t(?/?)  r?(?/?)  [170]  [171]  y(?/?)
+  -f row Q2.9 ccw: m(?/?)  k(?/?)  [x]  [v]  r(?/?)  d(?/?)
+
+# E. the end found on the ROW, ring 4 as drawn: what stands UNDER the places 0 to 4 further, all four quarters
+  -o +0 (under o   ): [v]  k(++/++)  s(=/+)  otodal(--/--)
+  -o +1 (under l   ): l(?/++)  [x]  s(=/+)  otodal(--/--)
+  -o +2 (under d   ): [x]  d(=/+)
+  -o +3 (under r   ): r(++/++)  m(?/?)  l(?/++)  y(-/-)  sheky(-/--)
+  -o +4 (under v   ): m(?/?)  y(-/-)  sheky(-/--)
+
+  -l +0 (under l   ): l(--/=)  [x]  s(=/=)  otodal(=/=)
+  -l +1 (under d   ): [x]  d(+/=)
+  -l +2 (under r   ): r(--/=)  m(?/?)  l(--/=)  y(=/-)  sheky(=/+)
+  -l +3 (under v   ): m(?/?)  y(=/-)  sheky(=/+)
+  -l +4 (under x   ): m(?/?)  aiin(--/-)  r(--/=)  dar(+/=)  sheky(=/+)
+
+  -d +0 (under d   ): [x]  d(=/--)
+  -d +1 (under r   ): r(?/-)  m(?/?)  l(?/+)  y(++/++)  sheky(=/-)
+  -d +2 (under v   ): m(?/?)  y(++/++)  sheky(=/-)
+  -d +3 (under x   ): m(?/?)  aiin(?/+)  r(?/-)  dar(=/--)  sheky(=/-)
+  -d +4 (under k   ): aiin(?/+)  [171]  dar(=/--)  sheky(=/-)
+
+  -r +0 (under r   ): r(--/--)  m(?/?)  l(--/--)  y(=/=)  sheky(+/+)
+  -r +1 (under v   ): m(?/?)  y(=/=)  sheky(+/+)
+  -r +2 (under x   ): m(?/?)  aiin(+/++)  r(--/--)  dar(-/--)  sheky(+/+)
+  -r +3 (under k   ): aiin(+/++)  [171]  dar(-/--)  sheky(+/+)
+  -r +4 (under m   ): aiin(+/++)  [171]  dar(-/--)  oteeody(=/=)
+
+  -m +0 (under m   ): aiin(?/--)  [171]  dar(-/=)  oteeody(+/+)
+  -m +1 (under f/p ): aiin(?/--)  [171]  ar(?/--)  teodar(?/?)  oteeody(+/+)
+  -m +2 (under 169 ): d(-/=)  ar(?/--)  teodar(?/?)  oteeody(+/+)
+  -m +3 (under t   ): [170]  teodar(?/?)  oteeody(+/+)
+  -m +4 (under r?  ): [c]  o(+/+)  teodar(?/?)  [x]
+
+  -y +0 (under y   ): y(=/=)  t(++/+)  otodal(=/=)
+  -y +1 (under c   ): l(-/+)  t(++/+)  l(-/+)  otodal(=/=)
+  -y +2 (under 172 ): l(-/+)  l(-/+)  otodal(=/=)  o(=/=)
+  -y +3 (under o   ): k(+/=)  s(=/+)  otodal(=/=)  [v]
+  -y +4 (under l   ): [x]  s(=/+)  otodal(=/=)  l(-/+)
+

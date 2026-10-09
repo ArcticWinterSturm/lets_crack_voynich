@@ -1,0 +1,58 @@
+== ring 1 by place of the row (columns: quarters 1 to 4)
+    1 o     | v                | rkedam           | dkals            | ·               
+    2 l     | saly             | rkedam           | dkals            | qokar           
+    3 d     | saly             | sh               | oty              | qokar           
+    4 r     | soeos            | ·                | pchchy           | qokar           
+    5 v     | soeos            | ofol             | pchchy           | okal            
+    6 x     | vs               | sar              | a                | ·               
+    7 k     | ar               | ·                | r                | okal            
+    8 m     | okees            | ddal             | opaiin           | d               
+    9 f     | okees o          | ddal             | ·                | o l             
+   10 169v  | d                | yty              | dal              | shkeal          
+   11 t     | soefchees        | s                | karody           | shkeal          
+   12 r?    | l g              | s y              | karody           | dydas           
+   13 170   | sos              | daiir            | v                | dydas           
+   14 171   | okey             | otey             | r                | o k             
+   15 y     | ·                | ·                | okeey            | sher            
+   16 c     | defo             | dshdy            | ·                | sher            
+   17 172   | o                | ·                | daram            | saiin           
+
+== ring 3 by place of the row (columns: quarters 1 to 4)
+    1 o     | daiin            | ·                | eeety            | ·               
+    2 l     | daiin            | dkedar           | eeety            | ·               
+    3 d     | otey             | dkedar           | x                | dal             
+    4 r     | otey             | dkedar           | x                | ·               
+    5 v     | ofchey           | ·                | deeodal          | 172             
+    6 x     | ofchey           | yf               | deeodal          | ·               
+    7 k     | ofchey           | ·                | deeodal          | daiin           
+    8 m     | shes             | aros             | ·                | daiin           
+    9 f     | shes             | aros             | vo               | ·               
+   10 169v  | o                | s                | ·                | aiin            
+   11 t     | d                | y                | tchor            | ·               
+   12 r?    | okeeod           | y                | tchor            | otal            
+   13 170   | okeeod           | chedaiin         | tchor            | ·               
+   14 171   | l                | chedaiin         | sh               | daro            
+   15 y     | o                | ·                | ·                | ·               
+   16 c     | lkeeol           | k                | kedar            | v               
+   17 172   | lkeeol           | eeety            | kedar            | ·               
+
+== ring 4 by place of the row (columns: quarters 1 to 4)
+    1 o     | v                | k                | s                | otodal          
+    2 l     | l                | ·                | ·                | otodal          
+    3 d     | ·                | x                | d                | ·               
+    4 r     | r                | l                | y                | sheky           
+    5 v     | m                | ·                | y                | sheky           
+    6 x     | ·                | r                | ·                | sheky           
+    7 k     | aiin             | 171              | dar              | ·               
+    8 m     | aiin             | 171              | dar              | ·               
+    9 f     | ·                | 171              | teodar           | oteeody         
+   10 169v  | d                | ar               | teodar           | oteeody         
+   11 t     | 170              | ·                | teodar           | oteeody         
+   12 r?    | c                | o                | teodar           | x               
+   13 170   | f                | r?               | teodar           | ·               
+   14 171   | s                | y                | ·                | s l             
+   15 y     | y                | t                | otodal           | ·               
+   16 c     | l                | l                | otodal           | ·               
+   17 172   | ·                | ·                | otodal           | o               
+
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/zobacky/h05_four_copies.jpg: 1812 x 3572

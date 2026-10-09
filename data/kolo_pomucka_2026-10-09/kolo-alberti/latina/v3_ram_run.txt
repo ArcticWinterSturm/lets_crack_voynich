@@ -1,0 +1,70 @@
+## the fill by quarter, read from ring 3 at the end of each quarter: Q1 kee, Q2 keee, Q3 ke, Q4 nothing
+
+## aqua step by step, line sign y
+  line sign y: ring 4 turned by -82.4 so that its nearest y clockwise stands under the index o
+    ac a is place 1 of the row, read in quarter 1: y; c is place 3 of the row, read in quarter 2: s
+       fill one: ykeeos    fill both: yeos    then the nearest s clockwise under the index (ring 4 by -105.6)
+    ua u is place 17 of the row, read in quarter 3: k; a is place 1 of the row, read in quarter 4: k
+       fill one: kkeok    fill both: kteeeok    then the nearest k clockwise under the index (ring 4 by +90.8)
+  aqua     acua     -> one: ykeeos kkeok                   back (as)(cr)u(au)          | both: yeos kteeeok               back (as)cua
+  as written, fill one:  y | ykeeos kkeok
+  as written, fill both: y | yeos kteeeok
+
+## a few words, line sign y
+  aqua     acua     -> one: ykeeos kkeok                   back (as)(cr)u(au)          | both: yeos kteeeok               back (as)cua
+  rosa     rosa     -> one: tkeeteodar daro                back r(ilmno)(rst)(abe)     | both: teteodar darpeeeo          back r(ilmno)(rst)(ab)
+  herba    erba     -> one: rkeeor ykesheky                back e(egir)b(abcu)         | both: reor yteeesheky            back e(gir)b(abc)
+  radix    radics   -> one: lkeom darkeo otodalkeeeod      back (ar)(au)(bcd)(ip)(cdef)(ms) | both: lteom darteo otodalkeeod   back (ar)a(bcd)i(cdef)s
+  folia    folia    -> one: dkeotodal oteeodykeeaiin darke back f(opr)(ilmn)(gi)a      | both: dtotodal oteeodyeaiin dart back f(opr)(ilmn)(gi)a
+  vinum    uinum    -> one: oteeodykeeor ssheky teodar     back (tu)(ipt)n(abcu)(ilmn) | both: oteeodyeeeor speesheky teodarp back (tu)inu(ilmn)
+  oleum    oleum    -> one: aiinkeeeor darkeod skeee       back (op)(dlo)(de)(gu)m     | both: aiinkeor darteod sk        back (op)l(de)um
+  calida   calida   -> one: otodalkeotodal oteeodykeeoteeody okedar back (abc)(abcu)(ilmn)(ilmn)d(au) | both: otodalteeotodal oteeodyoteeody oteeedar back (abc)(abc)(ilmn)(ilmn)da
+  sicca    sicca    -> one: dor rkeeesheky d               back s(ipt)(cm)(abcu)a      | both: dpeeeor rkeeesheky dp      back si(cm)(abc)a
+  as written, fill one:  y | ykeeos kkeok tkeeteodar daro rkeeor ykesheky lkeom darkeo otodalkeeeod dkeotodal oteeodykeeaiin darke oteeodykeeor ssheky teodar aiinkeeeor darkeod skeee otodalkeotodal oteeodykeeoteeody okedar dor rkeeesheky d
+  as written, fill both: y | yeos kteeeok teteodar darpeeeo reor yteeesheky lteom darteo otodalkeeod dtotodal oteeodyeaiin dart oteeodyeeeor speesheky teodarp aiinkeor darteod sk otodalteeotodal oteeodyoteeody oteeedar dpeeeor rkeeesheky dp
+
+## a few words, line sign d
+  aqua     acua     -> one: dkeeteodar teodaro             back a(abcdu)u(abe)         | both: deeteodar teodarpeeeo      back a(abcd)u(ab)
+  rosa     rosa     -> one: fkeear aiinkear                back r(no)(rs)a             | both: fear aiintar               back r(no)(rs)a
+  herba    erba     -> one: otodalkeeeoteeody arkedar      back (efgi)(rst)b(au)       | both: otodalkeoteeody arteeedar  back (efgi)(rst)ba
+  radix    radics   -> one: shekykeeoteeody okeot shekykeeeof back (pr)(abtu)d(il)(cdef)s | both: shekyeoteeody oteeot shekykeeof back (pr)(ab)d(il)(cdef)s
+  folia    folia    -> one: skeeeaiin skeey otodalke       back f(op)l(ims)(ab)        | both: skeeeaiin sey otodalt      back f(op)l(is)(ab)
+  vinum    uinum    -> one: otodaloteeody kkeeedar t       back u(ilmn)n(au)(mn)       | both: otodalpoteeody kkeedar tp  back u(ilmn)nu(mn)
+  oleum    oleum    -> one: teodarkeeoteeody rkedar otodalkee back (nopr)(ilmn)e(au)(lmn) | both: teodareoteeody rteedar otodal back (nopr)(ilmn)eu(lmn)
+  calida   calida   -> one: otodalkeeol shekyor darkesheky back (abc)(abfru)(lmn)(imu)(de)(abcu) | both: otodaleeol shekypor darteeesheky back (abc)(af)(lmn)i(de)(abc)
+  sicca    sicca    -> one: otodalteodar skeos teodar      back (prst)(ilmn)c(cm)(ab)  | both: otodalpeeeteodar steeos teodarp back (prst)(ilmn)cc(ab)
+  as written, fill one:  d | dkeeteodar teodaro fkeear aiinkear otodalkeeeoteeody arkedar shekykeeoteeody okeot shekykeeeof skeeeaiin skeey otodalke otodaloteeody kkeeedar t teodarkeeoteeody rkedar otodalkee otodalkeeol shekyor darkesheky otodalteodar skeos teodar
+  as written, fill both: d | deeteodar teodarpeeeo fear aiintar otodalkeoteeody arteeedar shekyeoteeody oteeot shekykeeof skeeeaiin sey otodalt otodalpoteeody kkeedar tp teodareoteeody rteedar otodal otodaleeol shekypor darteeesheky otodalpeeeteodar steeos teodarp
+
+## a few words, line sign s
+  aqua     acua     -> one: skeeotodal tkeot               back a(abcu)u(au)           | both: seeotodal tteeeot          back a(abc)ua
+  rosa     rosa     -> one: teodarkeeteodar daro           back (nopr)(nopr)(rst)(abe) | both: teodarteodar darpeeeo      back (nopr)(nopr)(rst)(ab)
+  herba    erba     -> one: rkeeor ykesheky                back e(egir)b(abcu)         | both: reor yteeesheky            back e(gir)b(abc)
+  radix    radics   -> one: lkeom darkeo otodalkeeeod      back (ar)(au)(bcd)(ip)(cdef)(ms) | both: lteom darteo otodalkeeod   back (ar)a(bcd)i(cdef)s
+  folia    folia    -> one: dkeotodal oteeodykeeaiin darke back f(opr)(ilmn)(gi)a      | both: dtotodal oteeodyeaiin dart back f(opr)(ilmn)(gi)a
+  vinum    uinum    -> one: oteeodykeeor ssheky teodar     back (tu)(ipt)n(abcu)(ilmn) | both: oteeodyeeeor speesheky teodarp back (tu)inu(ilmn)
+  oleum    oleum    -> one: aiinkeeeor darkeod skeee       back (op)(dlo)(de)(gu)m     | both: aiinkeor darteod sk        back (op)l(de)um
+  calida   calida   -> one: otodalkeotodal oteeodykeeoteeody okedar back (abc)(abcu)(ilmn)(ilmn)d(au) | both: otodalteeotodal oteeodyoteeody oteeedar back (abc)(abc)(ilmn)(ilmn)da
+  sicca    sicca    -> one: dor rkeeesheky d               back s(ipt)(cm)(abcu)a      | both: dpeeeor rkeeesheky dp      back si(cm)(abc)a
+  as written, fill one:  s | skeeotodal tkeot teodarkeeteodar daro rkeeor ykesheky lkeom darkeo otodalkeeeod dkeotodal oteeodykeeaiin darke oteeodykeeor ssheky teodar aiinkeeeor darkeod skeee otodalkeotodal oteeodykeeoteeody okedar dor rkeeesheky d
+  as written, fill both: s | seeotodal tteeeot teodarteodar darpeeeo reor yteeesheky lteom darteo otodalkeeod dtotodal oteeodyeaiin dart oteeodyeeeor speesheky teodarp aiinkeor darteod sk otodalteeotodal oteeodyoteeody oteeedar dpeeeor rkeeesheky dp
+
+## the paragraph of the herbal, a new line (sign y, d, s in turn) every ten words
+  fill one:
+    y | ykeeteodar oteeodykeeot otodalkeeoteeody ykedar otodalkeeor sod skeee darkeeeotodal teodarotodal aiinkeeeo ykeeof dkeeeol lot okeeey ykeedar oteeodykeeod darkeee teodarkeeaiin otodalkeo okeeotodal tkeot tkeeoteeody tkeot otodalkeeteodar skeo dkeeot
+    d | dkeey oteeodykeot darkee aiinkeeeor oteeodyod ykeeeoteeody aiinkeeom arkeee rkeeof okeeol lkee lkeedar mkeeeor dkeeeo? ykeee shekykeom aiinkeeo? otodalkey tkeeotodal otodalkeeotodal oteeodykee dkeeeod ry teodarkeee skey oteeodykeoteeody darkeotodal shekykee mkeeeteodar yotodal arke
+    s | ykeeot aiinkeol dkeeom teodarkeol tkeedar teodarkeeteodar otodalkee otodalkeeteodar soteeody tkeor shekyos ykeeeoteeody otodalot fke otodalkeo teodarkee lkeeeol oteeodyotodal otodalkeeot teodarkeeos lkeee otodaloteeody oteeodykeeo otodalke toteeody otodalor s kkeeotodal yke
+    y | ykeeotodal otodalkeeteodar otodalkeedar darkeear otodalkeeeotodal okee otodaly dkeee fkeotodal rkeeeteodar ykey kkeeod fke fkeeoteeody dkeor oteeodyo teodarkeeeteodar teodaroteeody kkeeeotodal teodar teodarkeeteodar arkey oteeodyke darkeotodal otodalkeeotodal dkeeeot fke
+    d | fkeear rke arsheky fkeeeor shekyos shekykeotodal tol teodarkeotodal dar teodarkeeom darkesheky skeeeot teodarkee daraiin tkeeeoteeody otodal oteeodykeear tkeeok lkeeteodar o okeeeor lkeeeotodal yotodal
+    s | shekyketeodar yketeodar otodalkeeol teodarkeotodal skeeom otodalkeo teodarkeeos y lkeoteeody lkeeedar t shekykeeeo darkeotodal oteeodykee tkeos teodardar oteeodykeey my lkeeeoteeody otodalos okeeeoteeody tkeoteeody skeeeor saiin dkeeedar doteeody kkeeeaiin
+    y | skeeedar teodarkeeol teodarkear tkeeok skeeteodar ykeoteeody oteeodykeeaiin otodalkeoteeody darkeol otodalteodar teodarkeeol ?keeteodar rkeeeor teodarkeos otodalkeeedar
+  fill both:
+    y | yeteodar oteeodyeeeot otodaleoteeody yteeedar otodaleeeor speod sk darkeeotodal teodarpotodal aiinko yof dkeeol lpot okeeey ydar oteeodyeeod dark teodareaiin otodalteeeo oeotodal tteeeot teoteeody tteeot otodalteodar steeeo deot
+    d | dey oteeodytot dar aiinkeeeor oteeodypeod ykeeoteeody aiinom ark reeeof oeeol l ledar mkeeor dko? yk shekyteeeom aiino? otodalty teotodal otodaleeeotodal oteeody dkeeod rpy teodark steeey oteeodyteeoteeody darteeeotodal sheky mkeeeteodar ypotodal art
+    s | yeot aiinteeeol deeom teodarteeeol tedar teodarteodar otodal otodaleeeteodar spoteeody tteeor shekypeos ykeeoteeody otodalpeeot ft otodalto teodar lkeeol oteeodypeeeotodal otodaleeot teodaros lk otodalpeeeoteeody oteeodyeeo otodalt tpoteeody otodalpeeor sp keeotodal yt
+    y | yeotodal otodaleeeteodar otodaleeedar dareeear otodalkeotodal o otodalpy dk ftotodal rkeeeteodar yteeey keod ft feeoteeody dteeor oteeodypeo teodarkteodar teodarpoteeody kkeeeotodal teodarp teodareeeteodar arteeey oteeodyt darteeeotodal otodalotodal dkeeot ft
+    d | fear rt arpesheky fkeeor shekypeos shekyteeotodal tpeol teodarteeeotodal darp teodareom darteeesheky skeeot teodar darpeaiin tkeeoteeody otodalp oteeodyeear teeeok leteodar op okor lkeeotodal ypotodal
+    s | shekyteteodar ytteodar otodaleol teodarteeeotodal seom otodalteo teodareos yp lteoteeody lkeedar tp shekykeo darteeeotodal oteeody tteeos teodarpeedar oteeodyeey mpy lkeeoteeody otodalpos okeeeoteeody ttoteeody skeeor spaiin dkeedar dpoteeody kkaiin
+    y | skedar teodareeeol teodartear teeeok seteodar ytoteeody oteeodyaiin otodalteeeoteeody darteol otodalpeeteodar teodareol ?eeeteodar rkeor teodarteeeos otodalkedar
+  read back, fill one: 80 letters alone and right, 242 among several, 3 could not be written (325 letters)
+  read back, fill both: 127 letters alone and right, 195 among several, 3 could not be written (325 letters)

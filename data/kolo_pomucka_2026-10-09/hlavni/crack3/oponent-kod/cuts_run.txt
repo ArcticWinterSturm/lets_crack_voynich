@@ -1,0 +1,10 @@
+pod_171_ctvrtina_1.png  171 at 20.85 to 26.45; under it 3:l 4:s; near 3:o 4:f
+pod_171_ctvrtina_2.png  171 at 110.75 to 117.70; under it 4:y; near 4:r 4:t
+pod_171_ctvrtina_3.png  171 at 197.75 to 204.15; under it 1:r 3:sh; near 1:v
+pod_171_ctvrtina_4.png  171 at 281.25 to 287.85; under it 1:o 1:k 4:s 4:l; near -
+tvary_171.png  4 tiles: 2:171 24°  2:171 114°  2:171 201°  2:171 285°
+tvary_s_r.png  18 tiles: 4:s 24° *  4:s 137°  4:s 282° *  4:r 323°  4:r 70°  4:r 106°  1:s 98°  3:s 92°  1:r 163°  1:r 199° *  2:r 325°  2:r 10°  2:r 61°  2:r 100°  2:r 151°  2:r 191°  2:r 231°  2:r 273°
+tvary_y_a.png  10 tiles: 4:y 32°  4:y 113° *  4:y 153°  1:y 101°  3:y 98°  2:y 30°  2:y 121°  2:y 207°  2:y 291°  1:a 159°
+tvary_sh.png  2 tiles: 3:sh 201° *  1:sh 57°
+tvary_l.png  12 tiles: 3:l 24° *  4:l 315°  4:l 38°  4:l 62°  4:l 128°  4:l 286° *  1:l 10°  1:l 256°  2:l 314°  2:l 52°  2:l 141°  2:l 223°
+tvary_o_k.png  15 tiles: 1:o 352°  1:o 41°  1:o 252°  1:o 282° *  1:k 286° *  3:o 357°  3:o 28°  3:k 126°  4:o 301°  4:o 99°  4:k 47°  2:k 341°  2:k 76°  2:k 166°  2:k 244°

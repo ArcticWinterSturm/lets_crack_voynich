@@ -1,0 +1,48 @@
+== as the page ==
+  under 171: k q4  l q1,4  o q4  r q3  s q1,4  sh q3  y q2
+  words under 171: 6 (rary sals qor saly fary saiin); largest over the places 6 (at 171)
+  laid out anew, angle: usually 3; 6 or more at some place in 24 of 2000; six or more in 24
+  laid out anew, order: usually 3; 6 or more at some place in 28 of 2000; six or more in 28
+
+== middle under sign ==
+  under 171: k q4  l q1,4  o q4  r q3  s q1,4  sh q3  y q2
+  words under 171: 6 (rary sals qor saly fary saiin); largest over the places 6 (at 171)
+  laid out anew, angle: usually 3; 6 or more at some place in 19 of 2000; six or more in 19
+  laid out anew, order: usually 3; 6 or more at some place in 20 of 2000; six or more in 20
+
+== sign over item ==
+  under 171: l q1,4  s q1  sh q3  y q2
+  words under 171: 2 (sals saly); largest over the places 2 (at r, 171)
+  laid out anew, angle: usually 2; 2 or more at some place in 1115 of 2000; six or more in 4
+  laid out anew, order: usually 2; 2 or more at some place in 1139 of 2000; six or more in 8
+
+== within 1.5 degrees ==
+  under 171: k q4  l q1  s q1  sh q3  y q2
+  words under 171: 2 (sals saly); largest over the places 2 (at 171)
+  laid out anew, angle: usually 2; 2 or more at some place in 1210 of 2000; six or more in 4
+  laid out anew, order: usually 2; 2 or more at some place in 1203 of 2000; six or more in 4
+
+== within 2.0 degrees ==
+  under 171: k q4  l q1,4  r q3  s q1  sh q3  y q2
+  words under 171: 2 (sals saly); largest over the places 2 (at r, 171)
+  laid out anew, angle: usually 3; 2 or more at some place in 1695 of 2000; six or more in 11
+  laid out anew, order: usually 3; 2 or more at some place in 1672 of 2000; six or more in 22
+
+== within 2.5 degrees ==
+  under 171: k q4  l q1,4  o q4  r q3  s q1  sh q3  y q2
+  words under 171: 6 (rary sals qor saly fary saiin); largest over the places 6 (at 171)
+  laid out anew, angle: usually 4; 6 or more at some place in 35 of 2000; six or more in 35
+  laid out anew, order: usually 4; 6 or more at some place in 53 of 2000; six or more in 53
+
+== within 3.0 degrees ==
+  under 171: k q4  l q1,4  o q4  r q3  s q1,4  sh q3  y q2
+  words under 171: 6 (rary sals qor saly fary saiin); largest over the places 6 (at 171)
+  laid out anew, angle: usually 4; 6 or more at some place in 91 of 2000; six or more in 91
+  laid out anew, order: usually 4; 6 or more at some place in 117 of 2000; six or more in 117
+
+== within 4.0 degrees ==
+  under 171: k q4  l q1,4  o q4  r q3  s q1,4  sh q3  y q2
+  words under 171: 6 (rary sals qor saly fary saiin); largest over the places 6 (at 171)
+  laid out anew, angle: usually 5; 6 or more at some place in 429 of 2000; six or more in 429
+  laid out anew, order: usually 5; 6 or more at some place in 440 of 2000; six or more in 440
+

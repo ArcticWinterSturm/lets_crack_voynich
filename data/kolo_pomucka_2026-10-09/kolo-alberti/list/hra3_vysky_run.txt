@@ -1,0 +1,54 @@
+23 runs of ink in the text band
+  text run  1: rows 312-366, densest row 354
+  text run  2: rows 382-503, densest row 434
+  text run  3: rows 520-566, densest row 556
+  text run  4: rows 578-635, densest row 617
+  text run  5: rows 652-695, densest row 683
+  text run  6: rows 732-757, densest row 744
+  text run  7: rows 763-829, densest row 818
+  text run  8: rows 851-894, densest row 882
+  text run  9: rows 923-959, densest row 938
+  text run 10: rows 1008-1038, densest row 1021
+  text run 11: rows 1051-1116, densest row 1080
+  text run 12: rows 1125-1170, densest row 1136
+  text run 13: rows 1215-1294, densest row 1266
+  text run 14: rows 1314-1372, densest row 1350
+  text run 15: rows 1385-1440, densest row 1421
+  text run 16: rows 1452-1490, densest row 1472
+  text run 17: rows 1555-1761, densest row 1734
+  text run 18: rows 1780-1843, densest row 1822
+  text run 19: rows 1852-2074, densest row 1886
+  text run 20: rows 2080-2207, densest row 2102
+  text run 21: rows 2231-2365, densest row 2333
+  text run 22: rows 2374-2490, densest row 2412
+  text run 23: rows 2521-2599, densest row 2595
+
+28 blobs of ink in the sign band
+  blob  1: rows 252-277 middle 264  nearest text run 1 (+90), then 2 (+170)
+  blob  2: rows 297-332 middle 314  nearest text run 1 (+40), then 2 (+120)
+  blob  3: rows 357-370 middle 364  nearest text run 1 (-10), then 2 (+70)
+  blob  4: rows 401-450 middle 426  nearest text run 2 (+8), then 1 (-72)
+  blob  5: rows 466-574 middle 520  nearest text run 3 (+36), then 2 (-86)
+  blob  6: rows 610-631 middle 620  nearest text run 4 (-4), then 5 (+62)
+  blob  7: rows 658-698 middle 678  nearest text run 5 (+5), then 4 (-61)
+  blob  8: rows 720-823 middle 772  nearest text run 6 (-28), then 7 (+46)
+  blob  9: rows 857-873 middle 865  nearest text run 8 (+17), then 7 (-47)
+  blob 10: rows 961-971 middle 966  nearest text run 9 (-28), then 10 (+55)
+  blob 11: rows 982-1024 middle 1003  nearest text run 10 (+18), then 9 (-65)
+  blob 12: rows 1042-1091 middle 1066  nearest text run 11 (+14), then 10 (-46)
+  blob 13: rows 1104-1180 middle 1142  nearest text run 12 (-6), then 11 (-62)
+  blob 14: rows 1214-1247 middle 1230  nearest text run 13 (+36), then 12 (-94)
+  blob 15: rows 1270-1415 middle 1342  nearest text run 14 (+8), then 13 (-76)
+  blob 16: rows 1431-1454 middle 1442  nearest text run 15 (-22), then 16 (+30)
+  blob 17: rows 1510-1558 middle 1534  nearest text run 16 (-62), then 15 (-113)
+  blob 18: rows 1586-1761 middle 1674  nearest text run 17 (+60), then 18 (+148)
+  blob 19: rows 1792-1814 middle 1803  nearest text run 18 (+19), then 17 (-69)
+  blob 20: rows 1860-1890 middle 1875  nearest text run 19 (+11), then 18 (-53)
+  blob 21: rows 1917-2044 middle 1980  nearest text run 19 (-94), then 20 (+122)
+  blob 22: rows 2061-2095 middle 2078  nearest text run 20 (+24), then 19 (-192)
+  blob 23: rows 2112-2130 middle 2121  nearest text run 20 (-19), then 21 (+212)
+  blob 24: rows 2160-2262 middle 2211  nearest text run 20 (-109), then 21 (+122)
+  blob 25: rows 2284-2342 middle 2313  nearest text run 21 (+20), then 22 (+99)
+  blob 26: rows 2375-2396 middle 2386  nearest text run 22 (+26), then 21 (-52)
+  blob 27: rows 2409-2456 middle 2432  nearest text run 22 (-20), then 21 (-100)
+  blob 28: rows 2475-2599 middle 2537  nearest text run 23 (+58), then 22 (-125)

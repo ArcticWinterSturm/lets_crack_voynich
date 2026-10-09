@@ -1,0 +1,499 @@
+#### the leaf as it is (34 signs)
+
+== ring 4 ==
+  ray through the middle of the row sign crosses the ink
+      under 171: q1: s   q2: y   q3: -   q4: l
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middle of the sign inside the ink of the row sign
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  both of the two above
+      under 171: q1: s   q2: y   q3: -   q4: l
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  either of the two above (as trial 7 has it)
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 1 degree
+      under 171: q1: s   q2: -   q3: -   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 2 degrees
+      under 171: q1: s   q2: y   q3: -   q4: l
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 3 degrees
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 5 degrees
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  inks overlap at all
+      under 171: q1: s   q2: t y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+  inks within 2 degrees
+      under 171: q1: f s   q2: t y   q3: -   q4: l s
+      words: qotesy
+      words     real 1 | dealt over the leaf: usually 2, as many or more 965 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 2, as many or more 965 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+  inks within 3 degrees
+      under 171: q1: f s   q2: r t y   q3: -   q4: l s
+      words: qotesy
+      words     real 1 | dealt over the leaf: usually 2, as many or more 978 of 1000 | dealt in paragraphs: usually 3, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 2, as many or more 978 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+  inks within 5 degrees
+      under 171: q1: f s y   q2: r t y   q3: -   q4: l s x
+      words: qotesy doly
+      words     real 2 | dealt over the leaf: usually 4, as many or more 986 of 1000 | dealt in paragraphs: usually 4, as many or more 963 of 1000
+      opposite  real 1 | dealt over the leaf: usually 2, as many or more 872 of 1000 | dealt in paragraphs: usually 1, as many or more 843 of 1000
+      pairs     real 2 | dealt over the leaf: usually 4, as many or more 983 of 1000 | dealt in paragraphs: usually 3, as many or more 963 of 1000
+
+== rings 1 and 3 ==
+  ray through the middle of the row sign crosses the ink
+      under 171: q1: l   q2: -   q3: sh   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middle of the sign inside the ink of the row sign
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  both of the two above
+      under 171: q1: l   q2: -   q3: sh   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  either of the two above (as trial 7 has it)
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  middles within 1 degree
+      under 171: q1: l   q2: -   q3: sh   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 2 degrees
+      under 171: q1: l   q2: -   q3: r sh   q4: k
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 3 degrees
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  middles within 5 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  inks overlap at all
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  inks within 2 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  inks within 3 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+  inks within 5 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o v
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 691 of 1000 | dealt in paragraphs: usually 1, as many or more 722 of 1000
+
+== rings 1, 3 and 4 ==
+  ray through the middle of the row sign crosses the ink
+      under 171: q1: l s   q2: y   q3: sh   q4: l
+      words: sals saly
+      words     real 2 | dealt over the leaf: usually 1, as many or more 267 of 1000 | dealt in paragraphs: usually 1, as many or more 191 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 365 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      pairs     real 2 | dealt over the leaf: usually 1, as many or more 269 of 1000 | dealt in paragraphs: usually 1, as many or more 218 of 1000
+  middle of the sign inside the ink of the row sign
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly fary saiin
+      words     real 6 | dealt over the leaf: usually 3, as many or more 6 of 1000 | dealt in paragraphs: usually 3, as many or more 8 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 22 of 1000 | dealt in paragraphs: usually 2, as many or more 50 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 380 of 1000 | dealt in paragraphs: usually 3, as many or more 458 of 1000
+  both of the two above
+      under 171: q1: l s   q2: y   q3: sh   q4: l
+      words: sals saly
+      words     real 2 | dealt over the leaf: usually 1, as many or more 267 of 1000 | dealt in paragraphs: usually 1, as many or more 191 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 365 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      pairs     real 2 | dealt over the leaf: usually 1, as many or more 269 of 1000 | dealt in paragraphs: usually 1, as many or more 218 of 1000
+  either of the two above (as trial 7 has it)
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly fary saiin
+      words     real 6 | dealt over the leaf: usually 3, as many or more 6 of 1000 | dealt in paragraphs: usually 3, as many or more 8 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 22 of 1000 | dealt in paragraphs: usually 2, as many or more 50 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 380 of 1000 | dealt in paragraphs: usually 3, as many or more 458 of 1000
+  middles within 1 degree
+      under 171: q1: l s   q2: -   q3: sh   q4: -
+      words: sals
+      words     real 1 | dealt over the leaf: usually 0, as many or more 250 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 250 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      pairs     real 1 | dealt over the leaf: usually 0, as many or more 250 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+  middles within 2 degrees
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l
+      words: sals saly
+      words     real 2 | dealt over the leaf: usually 1, as many or more 403 of 1000 | dealt in paragraphs: usually 1, as many or more 286 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 450 of 1000 | dealt in paragraphs: usually 0, as many or more 343 of 1000
+      pairs     real 2 | dealt over the leaf: usually 1, as many or more 414 of 1000 | dealt in paragraphs: usually 1, as many or more 309 of 1000
+  middles within 3 degrees
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly fary saiin
+      words     real 6 | dealt over the leaf: usually 3, as many or more 6 of 1000 | dealt in paragraphs: usually 3, as many or more 8 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 22 of 1000 | dealt in paragraphs: usually 2, as many or more 50 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 380 of 1000 | dealt in paragraphs: usually 3, as many or more 458 of 1000
+  middles within 5 degrees
+      under 171: q1: l o s   q2: y   q3: r sh v   q4: k l o s
+      words: rary sals qor saly fary saiin
+      words     real 6 | dealt over the leaf: usually 3, as many or more 6 of 1000 | dealt in paragraphs: usually 3, as many or more 8 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 90 of 1000 | dealt in paragraphs: usually 2, as many or more 137 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 380 of 1000 | dealt in paragraphs: usually 3, as many or more 458 of 1000
+  inks overlap at all
+      under 171: q1: l s   q2: t y   q3: r sh   q4: k l o s
+      words: rary sals qor saly fary saiin qokal
+      words     real 7 | dealt over the leaf: usually 4, as many or more 6 of 1000 | dealt in paragraphs: usually 4, as many or more 7 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 103 of 1000 | dealt in paragraphs: usually 2, as many or more 193 of 1000
+      pairs     real 5 | dealt over the leaf: usually 4, as many or more 377 of 1000 | dealt in paragraphs: usually 4, as many or more 420 of 1000
+  inks within 2 degrees
+      under 171: q1: f l o s   q2: t y   q3: r sh v   q4: k l o s
+      words: rary sals qor saly fary qotesy saiin qokal
+      words     real 8 | dealt over the leaf: usually 6, as many or more 71 of 1000 | dealt in paragraphs: usually 7, as many or more 221 of 1000
+      opposite  real 4 | dealt over the leaf: usually 3, as many or more 353 of 1000 | dealt in paragraphs: usually 3, as many or more 438 of 1000
+      pairs     real 6 | dealt over the leaf: usually 6, as many or more 737 of 1000 | dealt in paragraphs: usually 7, as many or more 813 of 1000
+  inks within 3 degrees
+      under 171: q1: f l o s   q2: r t y   q3: r sh v   q4: k l o s
+      words: rary sals qor saly fary qotesy saiin qokal
+      words     real 8 | dealt over the leaf: usually 6, as many or more 75 of 1000 | dealt in paragraphs: usually 7, as many or more 221 of 1000
+      opposite  real 4 | dealt over the leaf: usually 3, as many or more 353 of 1000 | dealt in paragraphs: usually 3, as many or more 438 of 1000
+      pairs     real 6 | dealt over the leaf: usually 7, as many or more 761 of 1000 | dealt in paragraphs: usually 7, as many or more 813 of 1000
+  inks within 5 degrees
+      under 171: q1: f l o s y   q2: r t y   q3: r sh v   q4: k l o s v x
+      words: rary sals qor saly fary qotesy doly saiin qokal qolsa
+      words     real 10 | dealt over the leaf: usually 8, as many or more 53 of 1000 | dealt in paragraphs: usually 8, as many or more 107 of 1000
+      opposite  real 6 | dealt over the leaf: usually 4, as many or more 125 of 1000 | dealt in paragraphs: usually 4, as many or more 151 of 1000
+      pairs     real 8 | dealt over the leaf: usually 9, as many or more 857 of 1000 | dealt in paragraphs: usually 9, as many or more 756 of 1000
+
+#### without the signs that have no line (32 signs)
+
+== ring 4 ==
+  ray through the middle of the row sign crosses the ink
+      under 171: q1: s   q2: y   q3: -   q4: l
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middle of the sign inside the ink of the row sign
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  both of the two above
+      under 171: q1: s   q2: y   q3: -   q4: l
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  either of the two above (as trial 7 has it)
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 1 degree
+      under 171: q1: s   q2: -   q3: -   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 2 degrees
+      under 171: q1: s   q2: y   q3: -   q4: l
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 3 degrees
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 5 degrees
+      under 171: q1: s   q2: y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  inks overlap at all
+      under 171: q1: s   q2: t y   q3: -   q4: l s
+      words: -
+      words     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  inks within 2 degrees
+      under 171: q1: f s   q2: t y   q3: -   q4: l s
+      words: qotesy
+      words     real 1 | dealt over the leaf: usually 2, as many or more 947 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 2, as many or more 947 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+  inks within 3 degrees
+      under 171: q1: f s   q2: r t y   q3: -   q4: l s
+      words: qotesy
+      words     real 1 | dealt over the leaf: usually 2, as many or more 971 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 2, as many or more 971 of 1000 | dealt in paragraphs: usually 2, as many or more 1000 of 1000
+  inks within 5 degrees
+      under 171: q1: f s y   q2: r t y   q3: -   q4: l s x
+      words: qotesy
+      words     real 1 | dealt over the leaf: usually 4, as many or more 999 of 1000 | dealt in paragraphs: usually 3, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 4, as many or more 999 of 1000 | dealt in paragraphs: usually 3, as many or more 1000 of 1000
+
+== rings 1 and 3 ==
+  ray through the middle of the row sign crosses the ink
+      under 171: q1: l   q2: -   q3: sh   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middle of the sign inside the ink of the row sign
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  both of the two above
+      under 171: q1: l   q2: -   q3: sh   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  either of the two above (as trial 7 has it)
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  middles within 1 degree
+      under 171: q1: l   q2: -   q3: sh   q4: -
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 2 degrees
+      under 171: q1: l   q2: -   q3: r sh   q4: k
+      words: -
+      words     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+  middles within 3 degrees
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  middles within 5 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  inks overlap at all
+      under 171: q1: l   q2: -   q3: r sh   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  inks within 2 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  inks within 3 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+  inks within 5 degrees
+      under 171: q1: l o   q2: -   q3: r sh v   q4: k o v
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+      opposite  real 0 | dealt over the leaf: usually 1, as many or more 1000 of 1000 | dealt in paragraphs: usually 1, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 626 of 1000 | dealt in paragraphs: usually 1, as many or more 715 of 1000
+
+== rings 1, 3 and 4 ==
+  ray through the middle of the row sign crosses the ink
+      under 171: q1: l s   q2: y   q3: sh   q4: l
+      words: sals saly
+      words     real 2 | dealt over the leaf: usually 1, as many or more 307 of 1000 | dealt in paragraphs: usually 1, as many or more 201 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 379 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      pairs     real 2 | dealt over the leaf: usually 1, as many or more 304 of 1000 | dealt in paragraphs: usually 1, as many or more 223 of 1000
+  middle of the sign inside the ink of the row sign
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly saiin
+      words     real 5 | dealt over the leaf: usually 3, as many or more 46 of 1000 | dealt in paragraphs: usually 3, as many or more 26 of 1000
+      opposite  real 3 | dealt over the leaf: usually 1, as many or more 127 of 1000 | dealt in paragraphs: usually 1, as many or more 105 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 323 of 1000 | dealt in paragraphs: usually 3, as many or more 426 of 1000
+  both of the two above
+      under 171: q1: l s   q2: y   q3: sh   q4: l
+      words: sals saly
+      words     real 2 | dealt over the leaf: usually 1, as many or more 307 of 1000 | dealt in paragraphs: usually 1, as many or more 201 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 379 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      pairs     real 2 | dealt over the leaf: usually 1, as many or more 304 of 1000 | dealt in paragraphs: usually 1, as many or more 223 of 1000
+  either of the two above (as trial 7 has it)
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly saiin
+      words     real 5 | dealt over the leaf: usually 3, as many or more 46 of 1000 | dealt in paragraphs: usually 3, as many or more 26 of 1000
+      opposite  real 3 | dealt over the leaf: usually 1, as many or more 127 of 1000 | dealt in paragraphs: usually 1, as many or more 105 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 323 of 1000 | dealt in paragraphs: usually 3, as many or more 426 of 1000
+  middles within 1 degree
+      under 171: q1: l s   q2: -   q3: sh   q4: -
+      words: sals
+      words     real 1 | dealt over the leaf: usually 0, as many or more 239 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 239 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+      pairs     real 1 | dealt over the leaf: usually 0, as many or more 239 of 1000 | dealt in paragraphs: usually 0, as many or more 246 of 1000
+  middles within 2 degrees
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l
+      words: sals saly
+      words     real 2 | dealt over the leaf: usually 1, as many or more 438 of 1000 | dealt in paragraphs: usually 1, as many or more 281 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 478 of 1000 | dealt in paragraphs: usually 0, as many or more 331 of 1000
+      pairs     real 2 | dealt over the leaf: usually 1, as many or more 447 of 1000 | dealt in paragraphs: usually 1, as many or more 302 of 1000
+  middles within 3 degrees
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly saiin
+      words     real 5 | dealt over the leaf: usually 3, as many or more 46 of 1000 | dealt in paragraphs: usually 3, as many or more 26 of 1000
+      opposite  real 3 | dealt over the leaf: usually 1, as many or more 127 of 1000 | dealt in paragraphs: usually 1, as many or more 105 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 323 of 1000 | dealt in paragraphs: usually 3, as many or more 426 of 1000
+  middles within 5 degrees
+      under 171: q1: l o s   q2: y   q3: r sh v   q4: k l o s
+      words: rary sals qor saly saiin
+      words     real 5 | dealt over the leaf: usually 3, as many or more 46 of 1000 | dealt in paragraphs: usually 3, as many or more 26 of 1000
+      opposite  real 3 | dealt over the leaf: usually 2, as many or more 257 of 1000 | dealt in paragraphs: usually 2, as many or more 282 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 323 of 1000 | dealt in paragraphs: usually 3, as many or more 426 of 1000
+  inks overlap at all
+      under 171: q1: l s   q2: t y   q3: r sh   q4: k l o s
+      words: rary sals qor saly saiin qokal
+      words     real 6 | dealt over the leaf: usually 3, as many or more 10 of 1000 | dealt in paragraphs: usually 3, as many or more 1 of 1000
+      opposite  real 3 | dealt over the leaf: usually 2, as many or more 204 of 1000 | dealt in paragraphs: usually 2, as many or more 212 of 1000
+      pairs     real 5 | dealt over the leaf: usually 3, as many or more 204 of 1000 | dealt in paragraphs: usually 4, as many or more 261 of 1000
+  inks within 2 degrees
+      under 171: q1: f l o s   q2: t y   q3: r sh v   q4: k l o s
+      words: rary sals qor saly qotesy saiin qokal
+      words     real 7 | dealt over the leaf: usually 5, as many or more 56 of 1000 | dealt in paragraphs: usually 5, as many or more 133 of 1000
+      opposite  real 3 | dealt over the leaf: usually 3, as many or more 510 of 1000 | dealt in paragraphs: usually 3, as many or more 517 of 1000
+      pairs     real 6 | dealt over the leaf: usually 6, as many or more 505 of 1000 | dealt in paragraphs: usually 6, as many or more 588 of 1000
+  inks within 3 degrees
+      under 171: q1: f l o s   q2: r t y   q3: r sh v   q4: k l o s
+      words: rary sals qor saly qotesy saiin qokal
+      words     real 7 | dealt over the leaf: usually 5, as many or more 59 of 1000 | dealt in paragraphs: usually 5, as many or more 133 of 1000
+      opposite  real 3 | dealt over the leaf: usually 3, as many or more 510 of 1000 | dealt in paragraphs: usually 3, as many or more 517 of 1000
+      pairs     real 6 | dealt over the leaf: usually 6, as many or more 535 of 1000 | dealt in paragraphs: usually 6, as many or more 588 of 1000
+  inks within 5 degrees
+      under 171: q1: f l o s y   q2: r t y   q3: r sh v   q4: k l o s v x
+      words: rary sals qor saly qotesy saiin qokal qolsa
+      words     real 8 | dealt over the leaf: usually 7, as many or more 206 of 1000 | dealt in paragraphs: usually 7, as many or more 225 of 1000
+      opposite  real 4 | dealt over the leaf: usually 3, as many or more 481 of 1000 | dealt in paragraphs: usually 3, as many or more 452 of 1000
+      pairs     real 7 | dealt over the leaf: usually 8, as many or more 829 of 1000 | dealt in paragraphs: usually 8, as many or more 755 of 1000
+
+#### the readings of the transliteration put back (rings 1, 3 and 4, under as trial 7 has it)
+
+  as RemoteFox reads the wheel
+      under 171: q1: l s   q2: y   q3: r sh   q4: k l o s
+      words: rary sals qor saly fary saiin
+      words     real 6 | dealt over the leaf: usually 3, as many or more 6 of 1000 | dealt in paragraphs: usually 3, as many or more 8 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 22 of 1000 | dealt in paragraphs: usually 2, as many or more 50 of 1000
+      pairs     real 4 | dealt over the leaf: usually 3, as many or more 380 of 1000 | dealt in paragraphs: usually 3, as many or more 458 of 1000
+  hooks of ring 4 given [s:r] read r
+      under 171: q1: l r   q2: y   q3: r sh   q4: k l o r
+      words: rary qor saly fary saiin
+      words     real 5 | dealt over the leaf: usually 2, as many or more 11 of 1000 | dealt in paragraphs: usually 2, as many or more 12 of 1000
+      opposite  real 3 | dealt over the leaf: usually 1, as many or more 78 of 1000 | dealt in paragraphs: usually 1, as many or more 99 of 1000
+      pairs     real 3 | dealt over the leaf: usually 2, as many or more 375 of 1000 | dealt in paragraphs: usually 2, as many or more 383 of 1000
+  [a:?] of ring 4 kept a
+      under 171: q1: l s   q2: a   q3: r sh   q4: k l o s
+      words: sals saiin
+      words     real 2 | dealt over the leaf: usually 2, as many or more 532 of 1000 | dealt in paragraphs: usually 2, as many or more 520 of 1000
+      opposite  real 1 | dealt over the leaf: usually 0, as many or more 347 of 1000 | dealt in paragraphs: usually 0, as many or more 343 of 1000
+      pairs     real 2 | dealt over the leaf: usually 2, as many or more 533 of 1000 | dealt in paragraphs: usually 2, as many or more 544 of 1000
+  {ch'} of ring 3 not read sh
+      under 171: q1: l s   q2: y   q3: ch' r   q4: k l o s
+      words: rary qor fary saiin
+      words     real 4 | dealt over the leaf: usually 2, as many or more 119 of 1000 | dealt in paragraphs: usually 2, as many or more 124 of 1000
+      opposite  real 3 | dealt over the leaf: usually 1, as many or more 97 of 1000 | dealt in paragraphs: usually 2, as many or more 182 of 1000
+      pairs     real 2 | dealt over the leaf: usually 2, as many or more 755 of 1000 | dealt in paragraphs: usually 2, as many or more 809 of 1000
+  all three as the transliteration has them first (s, a, ch')
+      under 171: q1: l s   q2: a   q3: ch' r   q4: k l o s
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 1, as many or more 725 of 1000 | dealt in paragraphs: usually 1, as many or more 735 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 1, as many or more 725 of 1000 | dealt in paragraphs: usually 1, as many or more 735 of 1000
+  all three the other way (r, a, ch')
+      under 171: q1: l r   q2: a   q3: ch' r   q4: k l o r
+      words: saiin
+      words     real 1 | dealt over the leaf: usually 0, as many or more 408 of 1000 | dealt in paragraphs: usually 1, as many or more 509 of 1000
+      opposite  real 0 | dealt over the leaf: usually 0, as many or more 1000 of 1000 | dealt in paragraphs: usually 0, as many or more 1000 of 1000
+      pairs     real 1 | dealt over the leaf: usually 0, as many or more 408 of 1000 | dealt in paragraphs: usually 1, as many or more 509 of 1000
+
+#### the blocks of the column cut one sign otherwise (rings 1, 3 and 4, under as trial 7 has it)
+
+  the o of saiin given to doly: doly: x t o  saiin: 195 l
+      words: rary sals qor saly fary
+      words     real 5 | dealt over the leaf: usually 3, as many or more 88 of 1000 | dealt in paragraphs: usually 3, as many or more 98 of 1000
+      opposite  real 4 | dealt over the leaf: usually 2, as many or more 20 of 1000 | dealt in paragraphs: usually 2, as many or more 47 of 1000
+      pairs     real 3 | dealt over the leaf: usually 3, as many or more 683 of 1000 | dealt in paragraphs: usually 3, as many or more 829 of 1000
+  the o of qolsa given to qokal: qokal: r t o  qolsa: x p
+      words: rary sals qor saly fary saiin qokal
+      words     real 7 | dealt over the leaf: usually 3, as many or more 1 of 1000 | dealt in paragraphs: usually 3, as many or more 0 of 1000
+      opposite  real 4 | dealt over the leaf: usually 1, as many or more 18 of 1000 | dealt in paragraphs: usually 2, as many or more 56 of 1000
+      pairs     real 5 | dealt over the leaf: usually 3, as many or more 151 of 1000 | dealt in paragraphs: usually 3, as many or more 148 of 1000

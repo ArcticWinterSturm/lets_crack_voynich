@@ -1,0 +1,42 @@
+== the wheel as drawn, place by place of the row ==
+   1 o       singles 3  words 0 opposite 0   k q2  s q3  v q1                             
+   2 l       singles 1  words 0 opposite 0   l q1                                         
+   3 d       singles 3  words 1 opposite 0   d q3  sh q2  x q2                            ykeol
+   4 r       singles 2  words 0 opposite 0   l q2  r q1                                   
+   5 v       singles 1  words 0 opposite 0   m q1                                         
+   6 x       singles 2  words 0 opposite 0   a q3  r q2                                   
+   7 k       singles 0  words 0 opposite 0                                                
+   8 m       singles 1  words 0 opposite 0   d q4                                         
+   9 f/p     singles 3  words 1 opposite 0   l q4  o q1,4                                 saiin
+  10 169v    singles 2  words 0 opposite 0   d q1  o q1                                   
+  11 t       singles 1  words 0 opposite 0   d q1                                         
+  12 r       singles 5  words 2 opposite 1   c q1  l q1  o q2  x q4  y q2                 saiin qolsa
+  13 170     singles 3  words 0 opposite 0   f q1  r q2  v q3                             
+  14 171     singles 9  words 6 opposite 4   k q4  l q1,4  o q4  r q3  s q1,4  sh q3  y q2 rary sals qor saly fary saiin
+  15 y       singles 1  words 0 opposite 0   t q2                                         
+  16 c       singles 3  words 0 opposite 0   k q2  l q1  v q4                             
+  17 172     singles 1  words 0 opposite 0   o q1                                         
+
+== check: the fast table gives the same as the script's test on 41 of 41 wheels ==
+
+== the wheel laid out anew, 4000 times each way: the largest count over the seventeen places ==
+  angle: 6 or more words at some place 48 of 4000; 4 or more opposite at some place 176; both at one place 7; usually 3
+      largest count: 0: 6  1: 732  2: 615  3: 1382  4: 1016  5: 201  6: 40  7: 7  8: 1
+  places: 6 or more words at some place 38 of 4000; 4 or more opposite at some place 198; both at one place 8; usually 3
+      largest count: 0: 11  1: 629  2: 606  3: 1447  4: 1059  5: 210  6: 33  7: 5
+  order: 6 or more words at some place 59 of 4000; 4 or more opposite at some place 194; both at one place 23; usually 3
+      largest count: 0: 12  1: 702  2: 845  3: 1243  4: 903  5: 236  6: 49  7: 8  8: 2
+  in ring: 6 or more words at some place 533 of 4000; 4 or more opposite at some place 449; both at one place 141; usually 4
+      largest count: 0: 1  1: 187  2: 456  3: 903  4: 1171  5: 749  6: 375  7: 135  8: 16  9: 6  10: 1
+  across: 6 or more words at some place 513 of 4000; 4 or more opposite at some place 478; both at one place 159; usually 4
+      largest count: 1: 137  2: 482  3: 947  4: 1173  5: 748  6: 354  7: 133  8: 20  9: 5  10: 1
+  ring 4 by places: 6 or more words at some place 1 of 67; 4 or more opposite at some place 4; both at one place 0; usually 3
+      largest count: 1: 8  2: 13  3: 15  4: 21  5: 9  6: 1
+
+== the wheel as drawn, the signs of the leaf dealt again among its lines, 4000 times ==
+  the whole leaf: 6 or more words at some place 38 of 4000; 4 or more opposite at some place 119; both at one place 12; usually 3
+      largest count: 0: 1  1: 77  2: 784  3: 1618  4: 1185  5: 297  6: 36  7: 2
+  inside paragraphs, as the page's script: 6 or more words at some place 67 of 4000; 4 or more opposite at some place 127; both at one place 8; usually 4
+      largest count: 1: 28  2: 440  3: 1396  4: 1472  5: 597  6: 64  7: 3
+  inside paragraphs, sign without a line with the line before: 6 or more words at some place 29 of 4000; 4 or more opposite at some place 180; both at one place 1; usually 3
+      largest count: 1: 50  2: 799  3: 1556  4: 1209  5: 357  6: 29

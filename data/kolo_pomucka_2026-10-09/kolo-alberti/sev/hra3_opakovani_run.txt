@@ -1,0 +1,66 @@
+ring 4: o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y dar teodar otodal sheky oteeody x s l
+
+# by items: shift, same item, same kind, the pairs of the same kind
+   1  same  0  kind  4  170~c dar~teodar teodar~otodal sheky~oteeody
+   2  same  0  kind  1  dar~otodal
+   3  same  2  kind  3  l~l x~171 l~l
+   4  same  1  kind  4  f~k r~r y~sheky x~v
+   5  same  1  kind  2  y~y y~oteeody
+   6  same  0  kind  4  o~d v~170 c~x o~d
+   7  same  0  kind  2  v~c 170~x
+   8  same  1  kind  1  l~l
+   9  same  1  kind  5  c~171 k~t ar~dar y~sheky s~s
+  10  same  2  kind  7  l~l 170~171 y~y ar~teodar y~oteeody d~o x~170
+  11  same  2  kind  5  l~l ar~otodal l~l otodal~aiin x~c
+  12  same  1  kind  2  teodar~aiin s~s
+  13  same  3  kind  8  v~x l~l r~r aiin~ar d~o f~t dar~aiin l~l
+  14  same  2  kind  2  s~s l~l
+  15  same  1  kind  3  y~y 171~x oteeody~y
+  16  same  3  kind  5  v~171 o~o d~d sheky~y l~l
+  17  same  2  kind  2  r~r x~x
+  18  same  2  kind  2  x~x r~r
+  19  same  3  kind  5  o~o d~d y~sheky l~l 171~v
+  20  same  1  kind  3  y~oteeody y~y x~171
+  21  same  2  kind  2  l~l s~s
+  22  same  3  kind  8  aiin~dar l~l x~v l~l r~r ar~aiin o~d t~f
+  23  same  1  kind  2  aiin~teodar s~s
+  24  same  2  kind  5  aiin~otodal c~x l~l otodal~ar l~l
+  25  same  2  kind  7  o~d 170~x l~l 171~170 y~y teodar~ar oteeody~y
+  26  same  1  kind  5  171~c t~k dar~ar sheky~y s~s
+  27  same  1  kind  1  l~l
+  28  same  0  kind  2  c~v x~170
+  29  same  0  kind  4  d~o 170~v x~c d~o
+  30  same  1  kind  2  y~y oteeody~y
+  31  same  1  kind  4  v~x k~f r~r sheky~y
+  32  same  2  kind  3  l~l l~l 171~x
+  33  same  0  kind  1  otodal~dar
+  34  same  0  kind  4  c~170 teodar~dar otodal~teodar oteeody~sheky
+
+# by angle: the best turns (half degrees), same kind within REACH of the middle
+   105.0  kind  8  v~x l~l r~r aiin~ar d~o f~t y~oteeody s~s
+   255.0  kind  8  s~s x~v l~l r~r ar~aiin o~d t~f oteeody~y
+   156.0  kind  5  o~o l~l d~o teodar~aiin sheky~y
+   203.0  kind  5  o~d aiin~teodar y~sheky o~o l~l
+    22.0  kind  4  l~l x~171 dar~teodar sheky~oteeody
+    26.5  kind  4  l~l x~171 teodar~otodal l~l
+    80.5  kind  4  l~l 170~171 y~y y~sheky
+   109.5  kind  4  v~x l~l aiin~ar l~l
+   250.5  kind  4  l~l x~v l~l ar~aiin
+   279.5  kind  4  l~l 171~170 y~y sheky~y
+   330.5  kind  4  v~x l~l k~f otodal~teodar
+   335.0  kind  4  l~l 171~x otodal~teodar oteeody~sheky
+
+# the two runs side by side: item, middle, and how far the second lies from the first (degrees, places)
+  v       307.1   x        54.9    107.7   18.8
+  l       315.2   l        62.1    106.9   19.0
+  r       323.2   r        69.5    106.3   19.0
+  m       330.3   171      79.7    109.3   19.9
+  aiin    342.8   ar       89.6    106.9   19.4
+  d       354.8   o        99.4    104.6   19.1
+  170       2.0   r?      106.2    104.2   19.2
+  c        10.0   y       113.0    102.9   18.9
+  f        17.0   t       121.7    104.7   19.1
+  s        24.2   l       128.4    104.2   19.3
+  y        31.8   s       137.4    105.6   19.9
+  l        38.2   d       146.2    108.0   20.6
+  k        46.6   y       153.1    106.5   20.6

@@ -1,0 +1,203 @@
+== forms of the items of the wheel on the leaf ==
+okeey: 15
+    oteedy (line 1, sign y, rary)
+    okedy (line 2, sign o, rary)
+    qokeedy (line 2, sign o, rary)
+    okedy (line 2, sign o, rary)
+    qotedy (line 4, sign sh, sals)
+    qotey (line 4, sign sh, sals)
+    okedy (line 5, sign y, qor)
+    qokeey (line 6, sign d, qor)
+    okeey (line 9, sign 169, dary)
+    okedy (line 12, sign d, ykeol)
+    oteedy (line 23, sign x, doly)
+    otey (line 26, sign l, saiin)
+    qokedy (line 27, sign r, qokal)
+    qokey (line 28, sign t, qokal)
+    oteey (line 30, sign x, qolsa)
+okey: 15
+    oteedy (line 1, sign y, rary)
+    okedy (line 2, sign o, rary)
+    qokeedy (line 2, sign o, rary)
+    okedy (line 2, sign o, rary)
+    qotedy (line 4, sign sh, sals)
+    qotey (line 4, sign sh, sals)
+    okedy (line 5, sign y, qor)
+    qokeey (line 6, sign d, qor)
+    okeey (line 9, sign 169, dary)
+    okedy (line 12, sign d, ykeol)
+    oteedy (line 23, sign x, doly)
+    otey (line 26, sign l, saiin)
+    qokedy (line 27, sign r, qokal)
+    qokey (line 28, sign t, qokal)
+    oteey (line 30, sign x, qolsa)
+otey: 15
+    oteedy (line 1, sign y, rary)
+    okedy (line 2, sign o, rary)
+    qokeedy (line 2, sign o, rary)
+    okedy (line 2, sign o, rary)
+    qotedy (line 4, sign sh, sals)
+    qotey (line 4, sign sh, sals)
+    okedy (line 5, sign y, qor)
+    qokeey (line 6, sign d, qor)
+    okeey (line 9, sign 169, dary)
+    okedy (line 12, sign d, ykeol)
+    oteedy (line 23, sign x, doly)
+    otey (line 26, sign l, saiin)
+    qokedy (line 27, sign r, qokal)
+    qokey (line 28, sign t, qokal)
+    oteey (line 30, sign x, qolsa)
+oteeody: 9
+    qokeeody (line 5, sign y, qor)
+    qokeody (line 5, sign y, qor)
+    qokeody (line 5, sign y, qor)
+    qokeeody (line 5, sign y, qor)
+    okeody (line 6, sign d, qor)
+    qokeody (line 8, sign f, dary)
+    okeody (line 18, sign d, qotesy)
+    qokeody (line 22, sign 172, ykaly)
+    oteody (line 26, sign l, saiin)
+oty: 7
+    qoky (line 9, sign 169, dary)
+    qoty (line 11, sign air, ykeol)
+    oky (line 20, sign f, qotesy)
+    qoky (line 20, sign f, qotesy)
+    qoky (line 24, sign o, saiin)
+    qoky (line 25, sign 172, saiin)
+    qoky (line 28, sign t, qokal)
+daiin: 7
+    daiin (line 12, sign d, ykeol)
+    daiin (line 13, sign sh, saly)
+    daiin (line 19, sign s, qotesy)
+    daiin (line 19, sign s, qotesy)
+    daiin (line 25, sign 172, saiin)
+    daiin (line 27, sign r, qokal)
+    daiin (line 31, sign p, qolsa)
+sheky: 6
+    sheky (line 5, sign y, qor)
+    cheky (line 10, sign x, ykeol)
+    cheky (line 12, sign d, ykeol)
+    cheeky (line 13, sign sh, saly)
+    cheky (line 24, sign o, saiin)
+    chety (line 32, sign d, raral)
+okal: 4
+    okal (line 2, sign o, rary)
+    qokal (line 2, sign o, rary)
+    qotal (line 27, sign r, qokal)
+    qokal (line 28, sign t, qokal)
+otal: 4
+    okal (line 2, sign o, rary)
+    qokal (line 2, sign o, rary)
+    qotal (line 27, sign r, qokal)
+    qokal (line 28, sign t, qokal)
+dal: 4
+    dal (line 12, sign d, ykeol)
+    dal (line 17, sign y, fary)
+    dal (line 19, sign s, qotesy)
+    dal (line 22, sign 172, ykaly)
+dar: 3
+    dar (line 4, sign sh, sals)
+    dar (line 9, sign 169, dary)
+    dar (line 14, sign y, saly)
+qokar: 3
+    qokar (line 5, sign y, qor)
+    qotar (line 14, sign y, saly)
+    okar (line 16, sign f, salf)
+daiir: 3
+    daiir (line 13, sign sh, saly)
+    dair (line 18, sign d, qotesy)
+    dair (line 19, sign s, qotesy)
+okees: 2
+    qokees (line 3, sign s, sals)
+    okees (line 20, sign f, qotesy)
+shes: 2
+    chees (line 11, sign air, ykeol)
+    shes (line 17, sign y, fary)
+ofchey: 1
+    opchedy (line 1, sign y, rary)
+opaiin: 1
+    qopaiin (line 8, sign f, dary)
+okeeod: 1
+    qoteeod (line 24, sign o, saiin)
+aiin: 1
+    aiin (line 29, sign o, qolsa)
+lkeeol: 1
+    lkeol (line 31, sign p, qolsa)
+
+== items that begin with o: q on the leaf, and the word before ==
+  line  1     pdaiin | oteedy     - 
+  line  1     oteedy | opchedy    - after y
+  line  2   qokeedar | okal       - 
+  line  2       okal | okedy      - 
+  line  2      okedy | qokeedy    q after y
+  line  2    qokeedy | qokal      q after y
+  line  2      qokal | okedy      - 
+  line  3      cthdy | qokees     q after y
+  line  4       shdy | qotedy     q after y
+  line  4        dar | qotey      q 
+  line  5   qokeeody | qokeody    q after y
+  line  5    qokeody | qokeody    q after y
+  line  5      sheky | qokeeody   q after y
+  line  5   qokeeody | okedy      - after y
+  line  6   choekeey | okeody     - after y
+  line  6   chekeody | qokeey     q after y
+  line  8     kchody | qokeody    q after y
+  line  8     qokshy | qopaiin    q after y
+  line  9       shky | qoky       q after y
+  line  9        dar | okeey      - 
+  line 11     qopchy | qoty       q after y
+  line 12         ol | okedy      - 
+  line 18     shofol | okeody     - 
+  line 20    qokaldy | oky        - after y
+  line 20    kcheeky | qoky       q after y
+  line 20       dary | okees      - after y
+  line 22       shol | qokeody    q 
+  line 23     sshedy | oteedy     - after y
+  line 24    ysheeod | qoteeod    q 
+  line 24      qotol | qoky       q 
+  line 25    lsheody | qoky       q after y
+  line 26      sheor | oteody     - 
+  line 26      alkey | otey       - after y
+  line 27   qocthedy | qokedy     q after y
+  line 27     shcthy | qotal      q after y
+  line 28     olkeol | qokal      q 
+  line 28     sheody | qoky       q after y
+  line 30      sheol | oteey      - 
+
+with q after a word in y: 17; with q after another word: 5
+without q after a word in y: 7; without q after another word: 9
+
+== first word of every line ==
+  line  1 sign y              pdaiin       -aii-/-air
+  line  2 sign o              sair         -aii-/-air
+  line  3 sign s              ykshedy      
+  line  4 sign sh             shdy         
+  line  5 sign y              qokeeody     
+  line  6 sign d              ykeeody      
+  line  7 sign o              dsheol       
+  line  8 sign f              tocpheey     
+  line  9 sign 169  NUMBERED  dsholdaiir   -aii-/-air
+  line 10 sign x              qo           
+  line 11 sign air            shor         
+  line 12 sign d              qokchey      
+  line 13 sign sh             ol           
+  line 14 sign y              pchof        
+  line 15 sign f              dalcheeeky   
+  line 16 sign f              dor          
+  line 17 sign y              shor         
+  line 18 sign d              psheody      
+  line 19 sign s              sair         -aii-/-air
+  line 20 sign f              tosheo       
+  line 21 sign c              todeeey      
+  line 22 sign 172  NUMBERED  saiir        -aii-/-air
+  line 23 sign x              sshedy       
+  line 24 sign o              ysheeod      
+  line 25 sign 172  NUMBERED  ydaiin       -aii-/-air
+  line 26 sign l              tcheo        
+  line 27 sign r              daiin        -aii-/-air
+  line 28 sign t              qokey        
+  line 29 sign o              dor          
+  line 30 sign x              sheol        
+  line 31 sign p              daiin        -aii-/-air
+  line 32 sign d              lchey        
+lines whose first word has aii or ends in air: 8 of 32

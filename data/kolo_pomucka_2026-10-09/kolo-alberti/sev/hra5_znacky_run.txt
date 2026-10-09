@@ -1,0 +1,111 @@
+# A. pairs of marks side by side as seams (hand 1 / B); turned round beside
+  ring 1  vs       v -> s: ?/?      turned s -> v: ?/?
+  ring 1  vs ar    s -> a: ++/++    turned a -> s: ?/?
+  ring 1  ar       a -> r: ?/?      turned r -> a: +/++
+  ring 1  o d      o -> d: =/+      turned d -> o: =/=
+  ring 1  l g      l -> g: ?/?      turned g -> l: ?/?
+  ring 1  f o      f -> o: ?/?      turned o -> f: ?/?
+  ring 1  s y      s -> y: +/=      turned y -> s: =/+
+  ring 1  a r      a -> r: ?/?      turned r -> a: +/++
+  ring 1  v r      v -> r: ?/?      turned r -> v: ?/?
+  ring 1  d o      d -> o: =/=      turned o -> d: =/+
+  ring 1  o l      o -> l: ?/++     turned l -> o: =/=
+  ring 1  o k      o -> k: ++/++    turned k -> o: ?/=
+  ring 3  o d      o -> d: =/+      turned d -> o: =/=
+  ring 3  l o      l -> o: =/=      turned o -> l: ?/++
+  ring 3  yf       y -> f: +/=      turned f -> y: ?/?
+  ring 3  s y      s -> y: +/=      turned y -> s: =/+
+  ring 3  vo       v -> o: ?/?      turned o -> v: ?/?
+
+# B. what follows a single mark (next mark, or the first glyph of the next word)
+  ring 1       saiin [v] saly       v -> s: ?/?        before: n -> v: ?/?
+  ring 1       soeos [vs] ar         s -> a: ++/++      before: s -> v: ?/?
+  ring 1          vs [ar] okees      r -> o: =/=        before: s -> a: ++/++
+  ring 1       okees [o] d          o -> d: =/+        before: s -> o: +/=
+  ring 1           o [d] soefchees  d -> s: =/=        before: o -> d: =/+
+  ring 1   soefchees [l] g          l -> g: ?/?        before: s -> l: ?/--
+  ring 1           l [g] sos        g -> s: ?/?        before: l -> g: ?/?
+  ring 1        defo [f] o          f -> o: ?/?        before: o -> f: ?/?
+  ring 1           f [o] rkedam     o -> r: ++/++      before: f -> o: ?/?
+  ring 1      rkedam [sh] ofol       sh -> o: ?/?        before: m -> sh: =/=
+  ring 1         yty [s] y          s -> y: +/=        before: y -> s: =/+
+  ring 1           s [y] daiir      y -> d: =/+        before: s -> y: +/=
+  ring 1      pchchy [a] r          a -> r: ?/?        before: y -> a: --/--
+  ring 1           a [r] opaiin     r -> o: =/=        before: a -> r: ?/?
+  ring 1      karody [v] r          v -> r: ?/?        before: y -> v: ?/?
+  ring 1           v [r] okeey      r -> o: =/=        before: v -> r: ?/?
+  ring 1        okal [d] o          d -> o: =/=        before: l -> d: +/=
+  ring 1           d [o] l          o -> l: ?/++       before: d -> o: =/=
+  ring 1           o [l] shkeal     l -> sh: =/+        before: o -> l: ?/++
+  ring 1       dydas [o] k          o -> k: ++/++      before: s -> o: +/=
+  ring 1           o [k] sher       k -> sh: ?/?        before: o -> k: ++/++
+  ring 3        shes [o] d          o -> d: =/+        before: s -> o: +/=
+  ring 3           o [d] okeeod     d -> o: =/=        before: o -> d: =/+
+  ring 3      okeeod [l] o          l -> o: =/=        before: d -> l: ?/+
+  ring 3           l [o] lkeeol     o -> l: ?/++       before: l -> o: =/=
+  ring 3      dkedar [yf] aros       f -> a: ?/?        before: r -> y: =/=
+  ring 3        aros [s] y          s -> y: +/=        before: s -> s: -/=
+  ring 3           s [y] chedaiin   y -> ch: =/=        before: s -> y: +/=
+  ring 3    chedaiin [k] eeety      k -> e: ?/?        before: n -> k: --/--
+  ring 3       eeety [x] deeodal    x -> d: ?/?        before: y -> x: ?/?
+  ring 3     deeodal [vo] tchor      o -> t: ++/+       before: l -> v: ?/?
+  ring 3       tchor [sh] kedar      sh -> k: ?/?        before: r -> sh: +/+
+  ring 3         dal [172] daiin      172 -> d: ?/?        before: l -> 172: ?/?
+  ring 3        daro [v] daiin      v -> d: ?/?        before: o -> v: ?/?
+
+# C. f66r: (sign, first glyph of the line) that is a pair of marks of the wheel
+  pairs of the wheel: ar do fo lg lo od ok ol po sa sy vo vr vs yf yp
+  as the leaf stands: 5 lines: 1: y p, 3: s y, 7: o d, 14: y p, 29: o d
+  signs moved by 1 to 31 lines: 0 to 4 (middle 2); at least as many: 0 of 31
+
+# D. play 4 with the seam from other forms of the text
+  f66r B              written   liked 11 avoided  3 chance  2 not said 16 | moved: liked 3 to 9, middle 6, at least as many 0 of 31
+  f66r B              clean     liked 11 avoided  3 chance  2 not said 16 | moved: liked 3 to 9, middle 6, at least as many 0 of 31
+  f66r B              careful   liked  7 avoided  8 chance  3 not said 14 | moved: liked 2 to 7, middle 4, at least as many 1 of 31
+  f66r B              loose     liked  8 avoided  5 chance  6 not said 13 | moved: liked 1 to 8, middle 4, at least as many 1 of 31
+  f66r B              standing  liked 10 avoided  4 chance  4 not said 14 | moved: liked 2 to 7, middle 4, at least as many 0 of 31
+  f66r B              bucket    liked  9 avoided  4 chance  5 not said 14 | moved: liked 2 to 7, middle 4, at least as many 0 of 31
+  f66r hand 1         written   liked  6 avoided  5 chance  4 not said 17 | moved: liked 0 to 7, middle 3, at least as many 3 of 31
+  f66r hand 1         clean     liked  6 avoided  5 chance  4 not said 17 | moved: liked 0 to 7, middle 3, at least as many 3 of 31
+  f66r hand 1         careful   liked  5 avoided  6 chance  5 not said 16 | moved: liked 0 to 6, middle 4, at least as many 8 of 31
+  f66r hand 1         loose     liked  7 avoided  5 chance  5 not said 15 | moved: liked 0 to 8, middle 4, at least as many 3 of 31
+  f66r hand 1         standing  liked  9 avoided  4 chance  4 not said 15 | moved: liked 2 to 8, middle 5, at least as many 0 of 31
+  f66r hand 1         bucket    liked  9 avoided  4 chance  4 not said 15 | moved: liked 2 to 9, middle 5, at least as many 1 of 31
+  f66r hands 2 and 3  written   liked 11 avoided  3 chance  2 not said 16 | moved: liked 3 to 9, middle 6, at least as many 0 of 31
+  f66r hands 2 and 3  clean     liked 11 avoided  3 chance  2 not said 16 | moved: liked 3 to 9, middle 6, at least as many 0 of 31
+  f66r hands 2 and 3  careful   liked  8 avoided  7 chance  2 not said 15 | moved: liked 2 to 7, middle 4, at least as many 0 of 31
+  f66r hands 2 and 3  loose     liked  8 avoided  5 chance  6 not said 13 | moved: liked 1 to 8, middle 4, at least as many 1 of 31
+  f66r hands 2 and 3  standing  liked  9 avoided  4 chance  5 not said 14 | moved: liked 2 to 8, middle 4, at least as many 0 of 31
+  f66r hands 2 and 3  bucket    liked  9 avoided  5 chance  4 not said 14 | moved: liked 2 to 7, middle 4, at least as many 0 of 31
+  f66r A              written   liked  6 avoided  5 chance  4 not said 17 | moved: liked 0 to 7, middle 3, at least as many 3 of 31
+  f66r A              clean     liked  6 avoided  5 chance  4 not said 17 | moved: liked 0 to 7, middle 3, at least as many 3 of 31
+  f66r A              careful   liked  5 avoided  6 chance  5 not said 16 | moved: liked 0 to 6, middle 3, at least as many 3 of 31
+  f66r A              loose     liked  9 avoided  6 chance  3 not said 14 | moved: liked 0 to 8, middle 4, at least as many 0 of 31
+  f66r A              standing  liked  9 avoided  4 chance  4 not said 15 | moved: liked 2 to 8, middle 5, at least as many 0 of 31
+  f66r A              bucket    liked  9 avoided  4 chance  4 not said 15 | moved: liked 2 to 8, middle 5, at least as many 0 of 31
+
+  f49v B              written   liked  2 avoided  9 chance  7 not said  8 | moved: liked 1 to 6, middle 4, at least as many 22 of 25
+  f49v B              clean     liked  2 avoided  9 chance  7 not said  8 | moved: liked 1 to 6, middle 4, at least as many 22 of 25
+  f49v B              careful   liked  0 avoided 13 chance  7 not said  6 | moved: liked 0 to 8, middle 3, at least as many 25 of 25
+  f49v B              loose     liked  2 avoided 11 chance  7 not said  6 | moved: liked 1 to 10, middle 4, at least as many 23 of 25
+  f49v B              standing  liked  2 avoided 10 chance  7 not said  7 | moved: liked 1 to 8, middle 3, at least as many 24 of 25
+  f49v B              bucket    liked  2 avoided 11 chance  6 not said  7 | moved: liked 1 to 6, middle 3, at least as many 23 of 25
+  f49v hand 1         written   liked  2 avoided  4 chance  9 not said 11 | moved: liked 0 to 6, middle 4, at least as many 21 of 25
+  f49v hand 1         clean     liked  2 avoided  4 chance  9 not said 11 | moved: liked 0 to 6, middle 4, at least as many 21 of 25
+  f49v hand 1         careful   liked  2 avoided  7 chance  7 not said 10 | moved: liked 0 to 7, middle 5, at least as many 22 of 25
+  f49v hand 1         loose     liked  1 avoided 11 chance  7 not said  7 | moved: liked 2 to 7, middle 4, at least as many 25 of 25
+  f49v hand 1         standing  liked  4 avoided  9 chance  6 not said  7 | moved: liked 1 to 9, middle 6, at least as many 22 of 25
+  f49v hand 1         bucket    liked  3 avoided  7 chance  9 not said  7 | moved: liked 1 to 7, middle 5, at least as many 21 of 25
+  f49v hands 2 and 3  written   liked  2 avoided 10 chance  6 not said  8 | moved: liked 1 to 6, middle 4, at least as many 22 of 25
+  f49v hands 2 and 3  clean     liked  2 avoided  9 chance  7 not said  8 | moved: liked 1 to 6, middle 4, at least as many 22 of 25
+  f49v hands 2 and 3  careful   liked  0 avoided 13 chance  7 not said  6 | moved: liked 0 to 5, middle 2, at least as many 25 of 25
+  f49v hands 2 and 3  loose     liked  2 avoided 11 chance  7 not said  6 | moved: liked 0 to 8, middle 3, at least as many 23 of 25
+  f49v hands 2 and 3  standing  liked  2 avoided 10 chance  7 not said  7 | moved: liked 1 to 6, middle 3, at least as many 23 of 25
+  f49v hands 2 and 3  bucket    liked  2 avoided 11 chance  6 not said  7 | moved: liked 1 to 6, middle 3, at least as many 23 of 25
+  f49v A              written   liked  2 avoided  4 chance 10 not said 10 | moved: liked 0 to 6, middle 4, at least as many 21 of 25
+  f49v A              clean     liked  0 avoided  4 chance 10 not said 12 | moved: liked 0 to 5, middle 3, at least as many 25 of 25
+  f49v A              careful   liked  2 avoided  7 chance  7 not said 10 | moved: liked 0 to 6, middle 4, at least as many 21 of 25
+  f49v A              loose     liked  1 avoided  8 chance 10 not said  7 | moved: liked 2 to 7, middle 4, at least as many 25 of 25
+  f49v A              standing  liked  3 avoided  9 chance  7 not said  7 | moved: liked 1 to 7, middle 5, at least as many 21 of 25
+  f49v A              bucket    liked  3 avoided  9 chance  7 not said  7 | moved: liked 1 to 7, middle 5, at least as many 21 of 25
+

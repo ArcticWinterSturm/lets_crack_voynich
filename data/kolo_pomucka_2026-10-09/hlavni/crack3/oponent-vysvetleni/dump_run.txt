@@ -1,0 +1,244 @@
+== row ==
+   0 q1 p1  o      308.55  310.10 mid  309.33 width  1.55
+   1 q1 p2  l      312.95  314.70 mid  313.82 width  1.75
+   2 q1 p3  d      318.15  320.20 mid  319.17 width  2.05
+   3 q1 p4  r      323.80  325.75 mid  324.77 width  1.95
+   4 q1 p5  v      328.55  331.00 mid  329.77 width  2.45
+   5 q1 p6  x      333.95  337.05 mid  335.50 width  3.10
+   6 q1 p7  k      339.60  341.60 mid  340.60 width  2.00
+   7 q1 p8  m      342.95  347.05 mid  345.00 width  4.10
+   8 q1 p9  f      348.00  352.15 mid  350.07 width  4.15
+   9 q1 p10 169v   354.10  359.30 mid  356.70 width  5.20
+  10 q1 p11 t        1.70    5.70 mid    3.70 width  4.00
+  11 q1 p12 r?       8.85   11.60 mid   10.22 width  2.75
+  12 q1 p13 170     15.80   17.80 mid   16.80 width  2.00
+  13 q1 p14 171     20.85   26.45 mid   23.65 width  5.60
+  14 q1 p15 y       28.45   30.70 mid   29.57 width  2.25
+  15 q1 p16 c       33.65   37.10 mid   35.38 width  3.45
+  16 q1 p17 172     40.20   43.10 mid   41.65 width  2.90
+  17 q2 p1  o       46.25   48.10 mid   47.17 width  1.85
+  18 q2 p2  l       50.50   52.50 mid   51.50 width  2.00
+  19 q2 p3  d       55.85   57.80 mid   56.83 width  1.95
+  20 q2 p4  r       60.05   62.20 mid   61.12 width  2.15
+  21 q2 p5  v       64.00   66.35 mid   65.17 width  2.35
+  22 q2 p6  x       69.65   72.30 mid   70.97 width  2.65
+  23 q2 p7  k       74.75   77.40 mid   76.08 width  2.65
+  24 q2 p8  m       77.40   81.55 mid   79.47 width  4.15
+  25 q2 p9  f       82.25   87.65 mid   84.95 width  5.40
+  26 q2 p10 169v    88.25   92.40 mid   90.33 width  4.15
+  27 q2 p11 t       93.50   97.05 mid   95.28 width  3.55
+  28 q2 p12 r?      98.70  101.55 mid  100.12 width  2.85
+  29 q2 p13 170    103.65  108.85 mid  106.25 width  5.20
+  30 q2 p14 171    110.75  117.70 mid  114.22 width  6.95
+  31 q2 p15 y      119.90  122.00 mid  120.95 width  2.10
+  32 q2 p16 c      125.10  127.70 mid  126.40 width  2.60
+  33 q2 p17 172    129.85  133.00 mid  131.43 width  3.15
+  34 q3 p1  o      135.20  137.35 mid  136.27 width  2.15
+  35 q3 p2  l      139.20  141.90 mid  140.55 width  2.70
+  36 q3 p3  d      145.25  147.10 mid  146.18 width  1.85
+  37 q3 p4  r      149.65  151.95 mid  150.80 width  2.30
+  38 q3 p5  v      153.70  156.35 mid  155.02 width  2.65
+  39 q3 p6  x      158.60  162.05 mid  160.32 width  3.45
+  40 q3 p7  k      164.35  167.45 mid  165.90 width  3.10
+  41 q3 p8  m      167.50  171.95 mid  169.72 width  4.45
+  42 q3 p9  p      172.70  177.75 mid  175.22 width  5.05
+  43 q3 p10 169v   178.35  183.10 mid  180.72 width  4.75
+  44 q3 p11 t      184.25  188.45 mid  186.35 width  4.20
+  45 q3 p12 r?     189.50  191.85 mid  190.68 width  2.35
+  46 q3 p13 170    194.15  196.60 mid  195.38 width  2.45
+  47 q3 p14 171    197.75  204.15 mid  200.95 width  6.40
+  48 q3 p15 y      206.25  208.00 mid  207.12 width  1.75
+  49 q3 p16 c      209.60  212.40 mid  211.00 width  2.80
+  50 q3 p17 172    215.20  218.40 mid  216.80 width  3.20
+  51 q4 p1  o      219.85  221.65 mid  220.75 width  1.80
+  52 q4 p2  l      222.30  224.15 mid  223.23 width  1.85
+  53 q4 p3  d      225.30  228.00 mid  226.65 width  2.70
+  54 q4 p4  r      229.95  232.55 mid  231.25 width  2.60
+  55 q4 p5  v      234.35  236.65 mid  235.50 width  2.30
+  56 q4 p6  x      237.75  241.05 mid  239.40 width  3.30
+  57 q4 p7  k      242.70  246.00 mid  244.35 width  3.30
+  58 q4 p8  m      247.20  249.70 mid  248.45 width  2.50
+  59 q4 p9  p      251.85  257.95 mid  254.90 width  6.10
+  60 q4 p10 169v   258.20  263.05 mid  260.62 width  4.85
+  61 q4 p11 t      264.45  269.20 mid  266.82 width  4.75
+  62 q4 p12 r?     272.20  274.55 mid  273.38 width  2.35
+  63 q4 p13 170    277.00  280.10 mid  278.55 width  3.10
+  64 q4 p14 171    281.25  287.85 mid  284.55 width  6.60
+  65 q4 p15 y      289.95  291.95 mid  290.95 width  2.00
+  66 q4 p16 c      293.00  296.00 mid  294.50 width  3.00
+  67 q4 p17 172    297.30  300.00 mid  298.65 width  2.70
+
+== prstenec1 ==
+  v           308.25  310.05 mid  309.15 width  1.80 single under: o@q1p1
+  saly        311.60  321.00 mid  316.30 width  9.40        under: l@q1p2 d@q1p3
+  soeos       323.50  330.75 mid  327.12 width  7.25        under: r@q1p4 v@q1p5
+  vs          332.35  336.45 mid  334.40 width  4.10        under: x@q1p6
+  ar          338.00  341.15 mid  339.57 width  3.15        under: k@q1p7
+  okees       343.55  350.15 mid  346.85 width  6.60        under: m@q1p8 f@q1p9
+  o           351.25  352.50 mid  351.88 width  1.25 single under: f@q1p9
+  d           353.90  355.45 mid  354.67 width  1.55 single under: 169v@q1p10
+  soefchees   357.75    8.40 mid    3.07 width 10.65        under: t@q1p11
+  l             9.45   11.10 mid   10.27 width  1.65 single under: r?@q1p12
+  g            11.60   13.90 mid   12.75 width  2.30 single under: 
+  sos          16.05   20.50 mid   18.27 width  4.45        under: 170@q1p13
+  okey         21.75   26.85 mid   24.30 width  5.10        under: 171@q1p14
+  defo         30.20   35.15 mid   32.67 width  4.95        under: 
+  f            37.05   40.10 mid   38.58 width  3.05 single under: 
+  o            40.40   41.80 mid   41.10 width  1.40 single under: 172@q1p17
+  rkedam       43.80   52.45 mid   48.12 width  8.65        under: o@q2p1 l@q2p2
+  sh           55.40   58.45 mid   56.92 width  3.05 single under: d@q2p3
+  ofol         61.80   67.20 mid   64.50 width  5.40        under: v@q2p5
+  sar          69.55   74.70 mid   72.12 width  5.15        under: x@q2p6
+  ddal         78.20   85.10 mid   81.65 width  6.90        under: m@q2p8 f@q2p9
+  yty          89.55   94.35 mid   91.95 width  4.80        under: 169v@q2p10
+  s            96.25   98.80 mid   97.53 width  2.55 single under: 
+  y           100.25  101.90 mid  101.08 width  1.65 single under: r?@q2p12
+  daiir       104.55  111.60 mid  108.07 width  7.05        under: 170@q2p13
+  otey        114.10  119.90 mid  117.00 width  5.80        under: 171@q2p14
+  dshdy       123.00  130.30 mid  126.65 width  7.30        under: c@q2p16
+  dkals       133.35  141.90 mid  137.62 width  8.55        under: o@q3p1 l@q3p2
+  oty         143.80  147.70 mid  145.75 width  3.90        under: d@q3p3
+  pchchy      148.35  156.25 mid  152.30 width  7.90        under: r@q3p4 v@q3p5
+  a           158.55  160.35 mid  159.45 width  1.80 single under: x@q3p6
+  r           162.65  164.20 mid  163.43 width  1.55 single under: 
+  opaiin      166.10  174.70 mid  170.40 width  8.60        under: m@q3p8
+  dal         176.60  180.70 mid  178.65 width  4.10        under: 169v@q3p10
+  karody      182.70  192.20 mid  187.45 width  9.50        under: t@q3p11 r?@q3p12
+  v           195.50  197.15 mid  196.32 width  1.65 single under: 170@q3p13
+  r           198.45  200.15 mid  199.30 width  1.70 single under: 171@q3p14
+  okeey       202.30  209.30 mid  205.80 width  7.00        under: y@q3p15
+  daram       211.55  220.10 mid  215.82 width  8.55        under: 172@q3p17
+  qokar       222.30  231.45 mid  226.88 width  9.15        under: l@q4p2 d@q4p3 r@q4p4
+  okal        233.35  239.10 mid  236.22 width  5.75        under: v@q4p5
+  okal        240.45  247.10 mid  243.77 width  6.65        under: k@q4p7
+  d           248.20  249.95 mid  249.07 width  1.75 single under: m@q4p8
+  o           251.35  253.20 mid  252.27 width  1.85 single under: p@q4p9
+  l           254.55  256.45 mid  255.50 width  1.90 single under: p@q4p9
+  shkeal      258.70  268.10 mid  263.40 width  9.40        under: 169v@q4p10 t@q4p11
+  dydas       269.90  279.35 mid  274.62 width  9.45        under: r?@q4p12 170@q4p13
+  o           281.60  283.05 mid  282.33 width  1.45 single under: 171@q4p14
+  k           284.60  287.40 mid  286.00 width  2.80 single under: 171@q4p14
+  sher        289.00  295.85 mid  292.43 width  6.85        under: y@q4p15 c@q4p16
+  saiin       297.55  306.10 mid  301.83 width  8.55        under: 172@q4p17
+
+== prstenec3 ==
+  daiin       305.65  314.75 mid  310.20 width  9.10        under: o@q1p1 l@q1p2
+  otey        316.60  325.90 mid  321.25 width  9.30        under: d@q1p3 r@q1p4
+  ofchey      329.30  341.90 mid  335.60 width 12.60        under: v@q1p5 x@q1p6 k@q1p7
+  shes        344.15  353.05 mid  348.60 width  8.90        under: m@q1p8 f@q1p9
+  o           355.60  358.10 mid  356.85 width  2.50 single under: 169v@q1p10
+  d             1.45    4.00 mid    2.72 width  2.55 single under: t@q1p11
+  okeeod        8.05   20.15 mid   14.10 width 12.10        under: r?@q1p12 170@q1p13
+  l            21.70   25.30 mid   23.50 width  3.60 single under: 171@q1p14
+  o            26.45   28.95 mid   27.70 width  2.50 single under: 
+  lkeeol       32.10   45.85 mid   38.98 width 13.75        under: c@q1p16 172@q1p17
+  dkedar       48.95   63.80 mid   56.38 width 14.85        under: l@q2p2 d@q2p3 r@q2p4
+  yf           66.70   75.05 mid   70.88 width  8.35        under: x@q2p6
+  aros         77.50   87.95 mid   82.72 width 10.45        under: m@q2p8 f@q2p9
+  s            90.85   94.10 mid   92.47 width  3.25 single under: 
+  y            96.35   98.95 mid   97.65 width  2.60 single under: 
+  chedaiin    102.40  119.95 mid  111.18 width 17.55        under: 170@q2p13 171@q2p14
+  k           124.20  128.40 mid  126.30 width  4.20 single under: c@q2p16
+  eeety       130.95  141.60 mid  136.27 width 10.65        under: 172@q2p17 o@q3p1 l@q3p2
+  x           146.75  150.50 mid  148.62 width  3.75 single under: 
+  deeodal     154.35  169.10 mid  161.72 width 14.75        under: v@q3p5 x@q3p6 k@q3p7
+  vo          173.20  179.45 mid  176.32 width  6.25        under: p@q3p9
+  tchor       181.95  196.15 mid  189.05 width 14.20        under: t@q3p11 r?@q3p12 170@q3p13
+  sh          198.90  203.45 mid  201.18 width  4.55 single under: 171@q3p14
+  kedar       207.20  220.35 mid  213.77 width 13.15        under: c@q3p16 172@q3p17
+  dal         223.30  230.75 mid  227.03 width  7.45        under: d@q4p3
+  172         233.25  237.05 mid  235.15 width  3.80        under: v@q4p5
+  daiin       242.25  253.35 mid  247.80 width 11.10        under: k@q4p7 m@q4p8
+  aiin        256.10  264.70 mid  260.40 width  8.60        under: 169v@q4p10
+  otal        267.70  278.00 mid  272.85 width 10.30        under: r?@q4p12
+  daro        280.25  289.10 mid  284.68 width  8.85        under: 171@q4p14
+  v           292.40  295.55 mid  293.98 width  3.15 single under: c@q4p16
+
+== prstenec4 ==
+  o           298.85  302.35 mid  300.60 width  3.50 single under: 
+  v           305.20  309.05 mid  307.12 width  3.85 single under: 
+  l           313.80  316.60 mid  315.20 width  2.80 single under: l@q1p2
+  r           321.15  325.30 mid  323.23 width  4.15 single under: r@q1p4
+  m           326.00  334.60 mid  330.30 width  8.60 single under: v@q1p5
+  aiin        337.15  348.35 mid  342.75 width 11.20        under: k@q1p7 m@q1p8
+  d           352.90  356.75 mid  354.82 width  3.85 single under: 169v@q1p10
+  170         359.60    4.40 mid    2.00 width  4.80        under: t@q1p11
+  c             7.70   12.35 mid   10.03 width  4.65 single under: r?@q1p12
+  f            13.50   20.50 mid   17.00 width  7.00 single under: 170@q1p13
+  s            22.45   26.00 mid   24.23 width  3.55 single under: 171@q1p14
+  y            30.20   33.30 mid   31.75 width  3.10 single under: 
+  l            35.25   41.15 mid   38.20 width  5.90 single under: c@q1p16
+  k            44.00   49.20 mid   46.60 width  5.20 single under: o@q2p1
+  x            52.35   57.35 mid   54.85 width  5.00 single under: d@q2p3
+  l            60.40   63.75 mid   62.08 width  3.35 single under: r@q2p4
+  r            67.30   71.80 mid   69.55 width  4.50 single under: x@q2p6
+  171          74.35   84.95 mid   79.65 width 10.60        under: k@q2p7 m@q2p8 f@q2p9
+  ar           85.90   93.35 mid   89.62 width  7.45        under: 169v@q2p10
+  o            97.60  101.20 mid   99.40 width  3.60 single under: r?@q2p12
+  r?          103.95  108.45 mid  106.20 width  4.50 single under: 170@q2p13
+  y           111.40  114.55 mid  112.97 width  3.15 single under: 171@q2p14
+  t           117.65  125.65 mid  121.65 width  8.00 single under: y@q2p15
+  l           126.95  129.95 mid  128.45 width  3.00 single under: 
+  s           135.30  139.40 mid  137.35 width  4.10 single under: o@q3p1
+  d           144.25  148.25 mid  146.25 width  4.00 single under: d@q3p3
+  y           151.90  154.25 mid  153.07 width  2.35 single under: 
+  dar         160.60  172.40 mid  166.50 width 11.80        under: k@q3p7 m@q3p8
+  teodar      175.20  197.75 mid  186.47 width 22.55        under: p@q3p9 169v@q3p10 t@q3p11 r?@q3p12 170@q3p13
+  otodal      202.65  224.05 mid  213.35 width 21.40        under: y@q3p15 c@q3p16 172@q3p17 o@q4p1 l@q4p2
+  sheky       228.85  243.85 mid  236.35 width 15.00        under: r@q4p4 v@q4p5 x@q4p6
+  oteeody     248.85  269.00 mid  258.93 width 20.15        under: p@q4p9 169v@q4p10 t@q4p11
+  x           272.10  277.80 mid  274.95 width  5.70 single under: r?@q4p12
+  s           280.05  283.85 mid  281.95 width  3.80 single under: 171@q4p14
+  l           283.90  288.40 mid  286.15 width  4.50 single under: 171@q4p14
+
+== leaf ==
+paragraph ends: ['f66r.56', 'f66r.62', 'f66r.66', 'f66r.69', 'f66r.81']
+  rary     signs ['y', 'o']
+      sign y    locus f66r.50    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      sign o    locus f66r.51    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  sals     signs ['s', 'sh']
+      sign s    locus f66r.52    ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+      sign sh   locus f66r.53    shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+  qor      signs ['y', 'd', 'o']
+      sign y    locus f66r.54    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      sign d    locus f66r.55    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+      sign o    locus f66r.56    dsheol okaiin sheodaiin
+  dary     signs ['f', '169']
+      sign f    locus f66r.57    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+      sign 169  locus f66r.58    dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  ykeol    signs ['x', 'air', 'd']
+      sign x    locus f66r.59    qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+      sign air  locus f66r.60    shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+      sign d    locus f66r.61    qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+  saly     signs ['sh', 'y']
+      sign sh   locus f66r.62    ol cheeky daiir chky axor akarihy daiin
+      sign y    locus f66r.63    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  salf     signs ['f', 'f']
+      sign f    locus f66r.64    dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+      sign f    locus f66r.65    dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+  fary     signs ['y', 'o']
+      sign y    locus f66r.66    shor shckheody dalshedy qokoralshes
+      sign o    locus            
+  qotesy   signs ['d', 's', 'f']
+      sign d    locus f66r.67    psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+      sign s    locus f66r.68    sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+      sign f    locus f66r.69    tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  ykaly    signs ['c', '172']
+      sign c    locus f66r.70    todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+      sign 172  locus f66r.71    saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  doly     signs ['x', 't']
+      sign x    locus f66r.72    sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+      sign t    locus            
+  saiin    signs ['o', '195', 'l']
+      sign o    locus f66r.73    ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+      sign 195  locus f66r.74    ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+      sign l    locus f66r.75    tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+  qokal    signs ['r', 't']
+      sign r    locus f66r.76    daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+      sign t    locus f66r.77    qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  qolsa    signs ['o', 'x', 'p']
+      sign o    locus f66r.78    dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+      sign x    locus f66r.79    sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+      sign p    locus f66r.80    daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  raral    signs ['d']
+      sign d    locus f66r.81    lchey lkeedy chety shekaly shckhar

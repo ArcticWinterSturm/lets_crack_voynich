@@ -1,0 +1,27 @@
+line: 179 points from the centre, foot at 225.9 deg; crosses ring 4 at 297.7 and 154.1
+ring 4 from the near end clockwise to the far end (27 items): o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y
+ring 4 from the far end on (8 items): dar teodar otodal sheky oteeody x s l
+   single signs: 25 of 27 on the first stretch, 3 of 8 on the second
+items with f or p and the side of the line they stand on:
+   ring 1 soefchees  at     3: first stretch (letters)
+   ring 1 defo       at    33: first stretch (letters)
+   ring 1 f          at    39: first stretch (letters)
+   ring 1 ofol       at    64: first stretch (letters)
+   ring 1 pchchy     at   152: second stretch (words)
+   ring 1 opaiin     at   170: second stretch (words)
+   ring 2 f          at   350: first stretch (letters)
+   ring 2 f          at    85: first stretch (letters)
+   ring 2 p          at   175: second stretch (words)
+   ring 2 p          at   255: second stretch (words)
+   ring 3 ofchey     at   336: first stretch (letters)
+   ring 3 yf         at    71: first stretch (letters)
+   ring 4 f          at    17: first stretch (letters)
+   near end, ring 1:  306.5 -> v
+   far end, ring 1:  145.2 -> oty
+   near end, ring 2:  304.7 -> (172|o)
+   far end, ring 2:  147.0 -> d
+   near end, ring 3:  301.8 -> (v|daiin)
+   far end, ring 3:  150.0 -> x
+   near end, ring 4:  297.7 -> o
+   far end, ring 4:  154.1 -> y
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/geometrie/obr_cara_zacatku.jpg (1760, 1760)

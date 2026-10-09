@@ -1,0 +1,68 @@
+== the signs under 171 and the pairs of them ==
+  k: q4   l: q1,4   o: q4   r: q3   s: q1,4   sh: q3   y: q2
+  pairs of different signs: 21; with a place in different quarters 19; in opposite quarters 8
+  pairs that never stand in different quarters: k-o, r-sh
+
+== words of the column with two different signs under 171 ==
+  quarters not asked: 6 (rary sals qor saly fary saiin)
+  in different quarters: 6 (rary sals qor saly fary saiin)
+
+== the nine spots under 171 keep their signs, the quarters dealt anew, 4000 times ==
+  the nine quarter numbers dealt among the spots:
+    words: usually 6; six or more in 2214 of 4000   (2: 240  3: 624  4: 59  5: 863  6: 2214)
+    opposite: usually 1; four or more in 620 of 4000   (0: 721  1: 1588  2: 697  3: 374  4: 444  5: 176)
+  a quarter drawn for every spot:
+    words: usually 5; six or more in 1964 of 4000   (0: 3  1: 30  2: 288  3: 645  4: 120  5: 950  6: 1964)
+    opposite: usually 1; four or more in 798 of 4000   (0: 714  1: 1348  2: 757  3: 383  4: 471  5: 281  6: 46)
+
+== what a sign under 171 can say ==
+  k   stands in quarter 4
+  l   stands in quarter 1 and 4
+  o   stands in quarter 4
+  r   stands in quarter 3
+  s   stands in quarter 1 and 4
+  sh  stands in quarter 3
+  y   stands in quarter 2
+  quarter 1: signs of its own -; signs it shares with another quarter l s
+  quarter 2: signs of its own y; signs it shares with another quarter -
+  quarter 3: signs of its own r sh; signs it shares with another quarter -
+  quarter 4: signs of its own k o; signs it shares with another quarter l s
+
+== the lines of the leaf: sign, the quarter it would say, f or p in the line, first glyph of the line ==
+  rary    y    quarter 2      f 1 p 4  wants f, has p: does not fit f66r.50  first glyph p
+  rary    o    quarter 4      f 0 p 0                           f66r.51  first glyph s
+  sals    s    quarter 1,4    f 0 p 0                           f66r.52  first glyph y
+  sals    sh   quarter 3      f 0 p 1  wants p, has p: fits     f66r.53  first glyph sh
+  qor     y    quarter 2      f 0 p 0                           f66r.54  first glyph q
+  qor     d    quarter -      f 0 p 0                           f66r.55  first glyph y
+  qor     o    quarter 4      f 0 p 0                           f66r.56  first glyph d
+  dary    f    quarter -      f 0 p 2                           f66r.57  first glyph t
+  dary    169  quarter -      f 0 p 0                           f66r.58  first glyph d
+  ykeol   x    quarter -      f 0 p 0                           f66r.59  first glyph q
+  ykeol   air  quarter -      f 0 p 1                           f66r.60  first glyph sh
+  ykeol   d    quarter -      f 0 p 0                           f66r.61  first glyph q
+  saly    sh   quarter 3      f 0 p 0                           f66r.62  first glyph o
+  saly    y    quarter 2      f 4 p 0  wants f, has f: fits     f66r.63  first glyph p
+  salf    f    quarter -      f 0 p 0                           f66r.64  first glyph d
+  salf    f    quarter -      f 1 p 0                           f66r.65  first glyph d
+  fary    y    quarter 2      f 0 p 0                           f66r.66  first glyph sh
+  fary    o    quarter 4      (no line)
+  qotesy  d    quarter -      f 2 p 0                           f66r.67  first glyph p
+  qotesy  s    quarter 1,4    f 0 p 0                           f66r.68  first glyph s
+  qotesy  f    quarter -      f 0 p 0                           f66r.69  first glyph t
+  ykaly   c    quarter -      f 1 p 0                           f66r.70  first glyph t
+  ykaly   172  quarter -      f 0 p 0                           f66r.71  first glyph s
+  doly    x    quarter -      f 0 p 0                           f66r.72  first glyph s
+  doly    t    quarter -      (no line)
+  saiin   o    quarter 4      f 0 p 0                           f66r.73  first glyph y
+  saiin   195  quarter -      f 0 p 0                           f66r.74  first glyph y
+  saiin   l    quarter 1,4    f 0 p 1                           f66r.75  first glyph t
+  qokal   r    quarter 3      f 0 p 0                           f66r.76  first glyph d
+  qokal   t    quarter -      f 0 p 0                           f66r.77  first glyph q
+  qolsa   o    quarter 4      f 0 p 0                           f66r.78  first glyph d
+  qolsa   x    quarter -      f 0 p 2                           f66r.79  first glyph sh
+  qolsa   p    quarter -      f 0 p 0                           f66r.80  first glyph d
+  raral   d    quarter -      f 0 p 0                           f66r.81  first glyph l
+
+  signs of the column: 34; saying one quarter 12, two quarters 3, none 19
+  lines whose sign says one quarter and which write f or p: 3; f66r.50 (y): wants f, has p: does not fit; f66r.53 (sh): wants p, has p: fits; f66r.63 (y): wants f, has f: fits

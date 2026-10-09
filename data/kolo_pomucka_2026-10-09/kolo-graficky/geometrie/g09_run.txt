@@ -1,0 +1,16 @@
+hand: angle, distance from the centre; nearest bound of quarters; ring 4 and row on its ray
+  horní, levá             307.7 deg,  234 points; bound at 304 is  3.4 deg away; ring 4: v; row: o
+  horní, pravá             39.6 deg,  455 points; bound at 45 is  5.0 deg away; ring 4: l; row: 172
+  pravá postava, pěst     119.1 deg,  257 points; bound at 134 is 15.0 deg away; ring 4: t; row: y
+  dolní, zdvižená         136.0 deg,  274 points; bound at 134 is  1.9 deg away; ring 4: s; row: o
+  dolní, bledá            220.3 deg,  472 points; bound at 219 is  1.2 deg away; ring 4: otodal; row: o
+  levá postava            232.1 deg,  361 points; bound at 219 is 13.0 deg away; ring 4: sheky; row: r
+ends of inscriptions: angle, distance
+  arkaldy (konec)     325.1 deg,  262 points
+  otardaly (y)        305.0 deg,  223 points
+  otodaram (o)         43.2 deg,  446 points
+  okeely (y)          137.7 deg,  223 points
+  okear (r)           229.0 deg,  351 points
+  olkeedal (l)        222.8 deg,  361 points
+  aralarar (konec)     57.3 deg,  339 points
+/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/crack2/geometrie/obr_ruce.jpg (1782, 1782)

@@ -1,0 +1,128 @@
+ring 3 turned by -86.85
+== rary: y o
+   drawn  Q1  rArY      o: v / daiin / v  |  y: defo / o / y
+   drawn  Q2  RARY      o: rkedam / lkeeol dkedar / k  |  y: otey / chedaiin / t
+   drawn  Q3  RARY      o: dkals / eeety / s  |  y: okeey / kedar / otodal
+   drawn  Q4  RARy      o: daram qokar / kedar / otodal  |  y: sher / daro v / -
+   turned Q1  rArY      o: v / lkeeol / v  |  y: defo / chedaiin / y
+   turned Q2  RARY      o: rkedam / eeety / k  |  y: otey / kedar / t
+   turned Q3  rArY      o: dkals / dal / s  |  y: okeey / v / otodal
+   turned Q4  RARy      o: daram qokar / daiin / otodal  |  y: sher / okeeod / -
+== sals: s sh
+== qor: y d o
+   drawn  Q1  qOR       o: v / daiin / v  |  d: saly / otey / r  |  y: defo / o / y
+   drawn  Q2  qOR       o: rkedam / lkeeol dkedar / k  |  d: sh / dkedar / x  |  y: otey / chedaiin / t
+   drawn  Q3  qOR       o: dkals / eeety / s  |  d: oty / x / d  |  y: okeey / kedar / otodal
+   drawn  Q4  QOR       o: daram qokar / kedar / otodal  |  d: qokar / dal / sheky  |  y: sher / daro v / -
+   turned Q1  qOR       o: v / lkeeol / v  |  d: saly / lkeeol / r  |  y: defo / chedaiin / y
+   turned Q2  qOR       o: rkedam / eeety / k  |  d: sh / - / x  |  y: otey / kedar / t
+   turned Q3  qOr       o: dkals / dal / s  |  d: oty / 172 / d  |  y: okeey / v / otodal
+   turned Q4  QOR       o: daram qokar / daiin / otodal  |  d: qokar / daiin / sheky  |  y: sher / okeeod / -
+== dary: f 169
+   drawn  Q1  DAry      f: okees o / shes / aiin d  |  169v: d soefchees / o / d 170
+   drawn  Q2  DARY      f: ddal / aros / 171 ar  |  169v: yty / aros s / ar
+   drawn  Q3  DARY      p: opaiin dal / vo / dar teodar  |  169v: dal karody / vo tchor / teodar
+   drawn  Q4  DArY      p: o l shkeal / daiin aiin / oteeody  |  169v: shkeal / aiin / oteeody
+   turned Q1  DARY      f: okees o / yf aros / aiin d  |  169v: d soefchees / aros / d 170
+   turned Q2  DARY      f: ddal / deeodal vo / 171 ar  |  169v: yty / vo / ar
+   turned Q3  DARY      p: opaiin dal / aiin / dar teodar  |  169v: dal karody / aiin otal / teodar
+   turned Q4  DArY      p: o l shkeal / ofchey shes / oteeody  |  169v: shkeal / shes / oteeody
+== ykeol: x air d
+   drawn  Q1  YkEOL     d: saly / otey / r  |  x: vs ar / ofchey / m aiin
+   drawn  Q2  YKEol     d: sh / dkedar / x  |  x: sar / yf / r
+   drawn  Q3  YkEOL     d: oty / x / d  |  x: a r / deeodal / dar
+   drawn  Q4  YKEOL     d: qokar / dal / sheky  |  x: okal okal / 172 / sheky
+   turned Q1  YKEOL     d: saly / lkeeol / r  |  x: vs ar / dkedar / m aiin
+   turned Q2  ykEOL     d: sh / - / x  |  x: sar / deeodal / r
+   turned Q3  YkeOl     d: oty / 172 / d  |  x: a r / daiin / dar
+   turned Q4  YKEOL     d: qokar / daiin / sheky  |  x: okal okal / otey / sheky
+== saly: sh y
+   drawn  Q1  salY      y: defo / o / y
+   drawn  Q2  sAlY      y: otey / chedaiin / t
+   drawn  Q3  sALY      y: okeey / kedar / otodal
+   drawn  Q4  sAly      y: sher / daro v / -
+   turned Q1  sAlY      y: defo / chedaiin / y
+   turned Q2  sAlY      y: otey / kedar / t
+   turned Q3  sALY      y: okeey / v / otodal
+   turned Q4  saly      y: sher / okeeod / -
+== salf: f f
+   drawn  Q1  SAlf      f: okees o / shes / aiin d
+   drawn  Q2  SALf      f: ddal / aros / 171 ar
+   drawn  Q3  sALf      p: opaiin dal / vo / dar teodar
+   drawn  Q4  sALf      p: o l shkeal / daiin aiin / oteeody
+   turned Q1  SAlF      f: okees o / yf aros / aiin d
+   turned Q2  sALf      f: ddal / deeodal vo / 171 ar
+   turned Q3  sALf      p: opaiin dal / aiin / dar teodar
+   turned Q4  SALF      p: o l shkeal / ofchey shes / oteeody
+== fary: y o
+   drawn  Q1  FArY      o: v / daiin / v  |  y: defo / o / y
+   drawn  Q2  fARY      o: rkedam / lkeeol dkedar / k  |  y: otey / chedaiin / t
+   drawn  Q3  fARY      o: dkals / eeety / s  |  y: okeey / kedar / otodal
+   drawn  Q4  fARy      o: daram qokar / kedar / otodal  |  y: sher / daro v / -
+   turned Q1  FArY      o: v / lkeeol / v  |  y: defo / chedaiin / y
+   turned Q2  fARY      o: rkedam / eeety / k  |  y: otey / kedar / t
+   turned Q3  fArY      o: dkals / dal / s  |  y: okeey / v / otodal
+   turned Q4  fARy      o: daram qokar / daiin / otodal  |  y: sher / okeeod / -
+== qotesy: d s f
+   drawn  Q1  qOTESY    d: saly / otey / r  |  f: okees o / shes / aiin d
+   drawn  Q2  qOtESy    d: sh / dkedar / x  |  f: ddal / aros / 171 ar
+   drawn  Q3  qOTEsY    d: oty / x / d  |  p: opaiin dal / vo / dar teodar
+   drawn  Q4  QOTEsY    d: qokar / dal / sheky  |  p: o l shkeal / daiin aiin / oteeody
+   turned Q1  qOtESY    d: saly / lkeeol / r  |  f: okees o / yf aros / aiin d
+   turned Q2  qOtEsy    d: sh / - / x  |  f: ddal / deeodal vo / 171 ar
+   turned Q3  qOTEsY    d: oty / 172 / d  |  p: opaiin dal / aiin / dar teodar
+   turned Q4  QOTESY    d: qokar / daiin / sheky  |  p: o l shkeal / ofchey shes / oteeody
+== ykaly: c 172
+   drawn  Q1  YKALY     c: defo f / lkeeol / y l  |  172: f o rkedam / lkeeol / l k
+   drawn  Q2  YKALY     c: dshdy / k / t l  |  172: dshdy dkals / eeety / l
+   drawn  Q3  YKALY     c: okeey daram / kedar / otodal  |  172: daram / kedar / otodal
+   drawn  Q4  ykAly     c: sher / v / -  |  172: saiin / - / o
+   turned Q1  YKALY     c: defo f / chedaiin k / y l  |  172: f o rkedam / k eeety / l k
+   turned Q2  YKALY     c: dshdy / kedar / t l  |  172: dshdy dkals / kedar / l
+   turned Q3  YKALY     c: okeey daram / v / otodal  |  172: daram / daiin / otodal
+   turned Q4  yKALy     c: sher / okeeod l / -  |  172: saiin / l o / o
+== doly: x t
+   drawn  Q1  DOlY      x: vs ar / ofchey / m aiin  |  t: soefchees / d / 170
+   drawn  Q2  dOlY      x: sar / yf / r  |  t: yty s / s y / ar o
+   drawn  Q3  DOLY      x: a r / deeodal / dar  |  t: karody / tchor / teodar
+   drawn  Q4  DOLY      x: okal okal / 172 / sheky  |  t: shkeal dydas / aiin otal / oteeody
+   turned Q1  DOly      x: vs ar / dkedar / m aiin  |  t: soefchees / aros s / 170
+   turned Q2  DOLY      x: sar / deeodal / r  |  t: yty s / vo tchor / ar o
+   turned Q3  DOLY      x: a r / daiin / dar  |  t: karody / otal / teodar
+   turned Q4  DOLY      x: okal okal / otey / sheky  |  t: shkeal dydas / shes o / oteeody
+== saiin: o 172 l
+   drawn  Q1  SAIIN     o: v / daiin / v  |  l: saly / daiin / l  |  172: f o rkedam / lkeeol / l k
+   drawn  Q2  SAiin     o: rkedam / lkeeol dkedar / k  |  l: rkedam / dkedar / x  |  172: dshdy dkals / eeety / l
+   drawn  Q3  SAiin     o: dkals / eeety / s  |  l: dkals / eeety / s  |  172: daram / kedar / otodal
+   drawn  Q4  SAIIN    WHOLE  o: daram qokar / kedar / otodal  |  l: qokar / dal / otodal  |  172: saiin / - / o
+   turned Q1  SAiin     o: v / lkeeol / v  |  l: saly / lkeeol / l  |  172: f o rkedam / k eeety / l k
+   turned Q2  SAiin     o: rkedam / eeety / k  |  l: rkedam / eeety / x  |  172: dshdy dkals / kedar / l
+   turned Q3  SAIIN     o: dkals / dal / s  |  l: dkals / dal / s  |  172: daram / daiin / otodal
+   turned Q4  SAIIN    WHOLE  o: daram qokar / daiin / otodal  |  l: qokar / daiin / otodal  |  172: saiin / l o / o
+== qokal: r t
+   drawn  Q1  qOKaL     r: soeos / otey / r m  |  t: soefchees / d / 170  |  r: soefchees l g / okeeod / c
+   drawn  Q2  qOKAL     r: ofol / dkedar / l  |  t: yty s / s y / ar o  |  r: s y / y chedaiin / o
+   drawn  Q3  qOKAl     r: pchchy / x / y  |  t: karody / tchor / teodar  |  r: karody / tchor / teodar
+   drawn  Q4  QOKAL     r: qokar okal / dal 172 / sheky  |  t: shkeal dydas / aiin otal / oteeody  |  r: dydas / otal / x
+   turned Q1  qOKAL     r: soeos / dkedar / r m  |  t: soefchees / aros s / 170  |  r: soefchees l g / y / c
+   turned Q2  qOkAL     r: ofol / x / l  |  t: yty s / vo tchor / ar o  |  r: s y / tchor / o
+   turned Q3  qOKAL     r: pchchy / 172 / y  |  t: karody / otal / teodar  |  r: karody / otal / teodar
+   turned Q4  QOKAL     r: qokar okal / otey / sheky  |  t: shkeal dydas / shes o / oteeody  |  r: dydas / o d / x
+== qolsa: o x p
+   drawn  Q1  qOlSA     o: v / daiin / v  |  x: vs ar / ofchey / m aiin  |  f: okees o / shes / aiin d
+   drawn  Q2  qOLSA     o: rkedam / lkeeol dkedar / k  |  x: sar / yf / r  |  f: ddal / aros / 171 ar
+   drawn  Q3  qOLSA     o: dkals / eeety / s  |  x: a r / deeodal / dar  |  p: opaiin dal / vo / dar teodar
+   drawn  Q4  QOLsA     o: daram qokar / kedar / otodal  |  x: okal okal / 172 / sheky  |  p: o l shkeal / daiin aiin / oteeody
+   turned Q1  qOLSA     o: v / lkeeol / v  |  x: vs ar / dkedar / m aiin  |  f: okees o / yf aros / aiin d
+   turned Q2  qOLSA     o: rkedam / eeety / k  |  x: sar / deeodal / r  |  f: ddal / deeodal vo / 171 ar
+   turned Q3  qOLSA     o: dkals / dal / s  |  x: a r / daiin / dar  |  p: opaiin dal / aiin / dar teodar
+   turned Q4  QOLSA     o: daram qokar / daiin / otodal  |  x: okal okal / otey / sheky  |  p: o l shkeal / ofchey shes / oteeody
+== raral: d
+   drawn  Q1  RARAL     d: saly / otey / r
+   drawn  Q2  RARAl     d: sh / dkedar / x
+   drawn  Q3  raral     d: oty / x / d
+   drawn  Q4  RARAL     d: qokar / dal / sheky
+   turned Q1  RARAL     d: saly / lkeeol / r
+   turned Q2  raral     d: sh / - / x
+   turned Q3  raral     d: oty / 172 / d
+   turned Q4  RARAl     d: qokar / daiin / sheky

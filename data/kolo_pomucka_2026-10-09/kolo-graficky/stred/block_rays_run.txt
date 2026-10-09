@@ -1,0 +1,17 @@
+words of the lines that are items of the wheel: 35
+on a ray of a sign of their own block: 10 of 35
+   qor     [y d o]  line 54: qokar
+   qor     [y d o]  line 55: qokeey
+   dary    [f 169]  line 57: qopaiin
+   ykeol   [x air d]  line 60: qoty
+   ykeol   [x air d]  line 61: dal
+   qotesy  [d s f]  line 68: dal
+   qotesy  [d s f]  line 69: okees
+   saiin   [o 195 l]  line 74: daiin
+   qokal   [r t]  line 76: qotal
+   qolsa   [o x p]  line 80: daiin
+with the signs of another block (fifteen shifts): 8 8 9 8 11 9 7 9 7 8 13 5 8 11 5; mean 8.4 of 35
+
+only the sign d: items on a ray of d, in the blocks with d and in the others
+   blocks with d: 4 of 10: qokar(54) qoty(60) dal(61) dal(68)
+   blocks without d: 4 of 25: qotey(53) dal(66) dal(71) otey(75)

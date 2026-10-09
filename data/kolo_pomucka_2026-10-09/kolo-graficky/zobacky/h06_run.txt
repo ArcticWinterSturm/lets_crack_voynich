@@ -1,0 +1,249 @@
+   rary    [y o] ring 3 v#1 on y of Q1 -> at the 169 beak: aiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on y of Q2 -> at the 169 beak: aiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on y of Q4 -> at the start: daiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 vo#1 on y of Q1 -> at the row beak: chedaiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 vo#1 on y of Q2 -> at the row beak: chedaiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 vo#1 on y of Q3 -> at the first o: chedaiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 vo#1 on y of Q4 -> at the row beak: chedaiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 vo#1 on y of Q4 -> at the first o: chedaiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 1 vs#1 on y of Q1 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 1 vs#1 on y of Q2 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 1 vs#1 on y of Q4 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 1 v#2 on y of Q2 -> at the 169 beak: opaiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 1 v#2 on y of Q3 -> at the 169 beak: opaiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 1 v#2 on y of Q4 -> at the 169 beak: opaiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on o of Q1 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on o of Q2 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on o of Q3 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on o of Q3 -> at the start: chedaiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 v#1 on o of Q4 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['pdaiin', 'sair'])
+   rary    [y o] ring 3 vo#1 on o of Q4 -> at the start: aiin   (shares 1 with the word, 4 with a first word of ['pdaiin', 'sair'])
+   qor     [y d o] ring 4 v#1 on y of Q2 -> at the row beak: oteeody   (shares 1 with the word, 5 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 4 v#1 on y of Q3 -> at the row beak: oteeody   (shares 1 with the word, 5 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 4 v#1 on y of Q4 -> at the row beak: oteeody   (shares 1 with the word, 5 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 v#1 on y of Q3 -> at the start: lkeeol   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 v#1 on d of Q4 -> at the start: okeeod   (shares 1 with the word, 6 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 vo#1 on d of Q1 -> at the first o: deeodal   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 vo#1 on d of Q1 -> at the start: deeodal   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 vo#1 on d of Q2 -> at the first o: deeodal   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 vo#1 on d of Q3 -> at the first o: deeodal   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 3 vo#1 on d of Q4 -> at the first o: deeodal   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#1 on d of Q1 -> at the 169 beak: okees   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#1 on d of Q2 -> at the 169 beak: okees   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#1 on d of Q3 -> at the 169 beak: okees   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#1 on d of Q4 -> at the 169 beak: okees   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 vs#1 on d of Q1 -> at the row beak: okees   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#2 on d of Q1 -> at the row beak: okeey   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#2 on d of Q2 -> at the row beak: okeey   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#2 on d of Q3 -> at the row beak: okeey   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 v#2 on d of Q4 -> at the row beak: okeey   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   qor     [y d o] ring 1 vs#1 on o of Q4 -> at the row beak: okees   (shares 1 with the word, 4 with a first word of ['qokeeody', 'ykeeody', 'dsheol'])
+   dary    [f 169] ring 4 v#1 on f of Q2 -> at the start: dar   (shares 3 with the word, 2 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on f of Q1 -> at the first o: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on f of Q1 -> at the start: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 vo#1 on f of Q3 -> at the start: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 1 vs#1 on f of Q3 -> at the start: daiir   (shares 2 with the word, 5 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 4 v#1 on 169 of Q2 -> at the start: dar   (shares 3 with the word, 2 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on 169 of Q1 -> at the first o: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on 169 of Q1 -> at the start: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on 169 of Q2 -> at the first o: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on 169 of Q3 -> at the first o: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on 169 of Q3 -> at the start: dkedar   (shares 3 with the word, 2 with a first word of ['tocpheey', 'dsholdaiir'])
+   dary    [f 169] ring 3 v#1 on 169 of Q4 -> at the first o: daiin   (shares 2 with the word, 4 with a first word of ['tocpheey', 'dsholdaiir'])
+   ykeol   [x air d] ring 3 v#1 on d of Q1 -> at the 169 beak: ofchey   (shares 1 with the word, 4 with a first word of ['qocheky', 'shor', 'qokchey'])
+   ykeol   [x air d] ring 3 v#1 on d of Q3 -> at the 169 beak: ofchey   (shares 1 with the word, 4 with a first word of ['qocheky', 'shor', 'qokchey'])
+   ykeol   [x air d] ring 3 v#1 on d of Q4 -> at the 169 beak: ofchey   (shares 1 with the word, 4 with a first word of ['qocheky', 'shor', 'qokchey'])
+   ykeol   [x air d] ring 3 vo#1 on d of Q3 -> at the start: ofchey   (shares 1 with the word, 4 with a first word of ['qocheky', 'shor', 'qokchey'])
+   salf    [f f] ring 1 v#1 on f of Q1 -> at the 169 beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 v#1 on f of Q2 -> at the 169 beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 v#1 on f of Q3 -> at the 169 beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 v#1 on f of Q4 -> at the 169 beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 v#1 on f of Q4 -> at the start: soefchees   (shares 1 with the word, 4 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 vs#1 on f of Q1 -> at the row beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 vs#1 on f of Q2 -> at the row beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 vs#1 on f of Q3 -> at the row beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   salf    [f f] ring 1 vs#1 on f of Q4 -> at the row beak: saly   (shares 3 with the word, 2 with a first word of ['dalcheeeky', 'dor'])
+   qotesy  [d s f] ring 4 v#1 on f of Q1 -> at the first o: oteeody   (shares 3 with the word, 4 with a first word of ['psheody', 'sair', 'tosheo'])
+   qotesy  [d s f] ring 4 v#1 on f of Q1 -> at the start: oteeody   (shares 3 with the word, 4 with a first word of ['psheody', 'sair', 'tosheo'])
+   qotesy  [d s f] ring 4 v#1 on f of Q3 -> at the first o: oteeody   (shares 3 with the word, 4 with a first word of ['psheody', 'sair', 'tosheo'])
+   ykaly   [c 172] ring 1 v#1 on c of Q1 -> at the row beak: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#1 on c of Q3 -> at the first o: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#1 on c of Q4 -> at the first o: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 vs#1 on c of Q1 -> at the start: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 vs#1 on c of Q2 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 vs#1 on c of Q3 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 vs#1 on c of Q4 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#2 on c of Q1 -> at the first o: daiir   (shares 1 with the word, 4 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#2 on c of Q1 -> at the start: daiir   (shares 1 with the word, 4 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#2 on c of Q2 -> at the row beak: dkals   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#2 on c of Q3 -> at the row beak: dkals   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#2 on c of Q4 -> at the row beak: dkals   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#1 on 172 of Q1 -> at the row beak: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#1 on 172 of Q2 -> at the row beak: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#1 on 172 of Q4 -> at the row beak: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#1 on 172 of Q4 -> at the start: saly   (shares 3 with the word, 2 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 vs#1 on 172 of Q1 -> at the first o: okal   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 vs#1 on 172 of Q3 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['todeeey', 'saiir'])
+   ykaly   [c 172] ring 1 v#2 on 172 of Q3 -> at the row beak: dkals   (shares 3 with the word, 1 with a first word of ['todeeey', 'saiir'])
+   saiin   [o 172 l] ring 3 v#1 on o of Q1 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on o of Q2 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on o of Q3 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on o of Q3 -> at the start: chedaiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on o of Q4 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on o of Q4 -> at the start: aiin   (shares 4 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 4 v#1 on 172 of Q1 -> at the 169 beak: oteeody   (shares 0 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 4 v#1 on 172 of Q2 -> at the 169 beak: oteeody   (shares 0 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on 172 of Q1 -> at the 169 beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on 172 of Q2 -> at the start: chedaiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on 172 of Q3 -> at the 169 beak: aiin   (shares 4 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on 172 of Q4 -> at the 169 beak: aiin   (shares 4 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on 172 of Q1 -> at the row beak: chedaiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on 172 of Q2 -> at the row beak: chedaiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on 172 of Q3 -> at the row beak: chedaiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on 172 of Q4 -> at the row beak: chedaiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 1 vs#1 on 172 of Q3 -> at the 169 beak: saiin   (shares 5 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 4 v#1 on l of Q2 -> at the 169 beak: aiin   (shares 4 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 4 v#1 on l of Q4 -> at the 169 beak: aiin   (shares 4 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on l of Q1 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on l of Q2 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on l of Q3 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on l of Q4 -> at the row beak: daiin   (shares 4 with the word, 5 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 v#1 on l of Q4 -> at the start: okeeod   (shares 0 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on l of Q1 -> at the start: deeodal   (shares 1 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 3 vo#1 on l of Q4 -> at the start: aiin   (shares 4 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 1 v#1 on l of Q1 -> at the first o: saiin   (shares 5 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 1 v#1 on l of Q1 -> at the start: saiin   (shares 5 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 1 v#1 on l of Q2 -> at the first o: saiin   (shares 5 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   saiin   [o 172 l] ring 1 v#1 on l of Q3 -> at the first o: saiin   (shares 5 with the word, 4 with a first word of ['ysheeod', 'ydaiin', 'tcheo'])
+   qokal   [r t] ring 4 v#1 on r of Q1 -> at the 169 beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 4 v#1 on r of Q2 -> at the 169 beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 4 v#1 on r of Q3 -> at the 169 beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 4 v#1 on r of Q4 -> at the 169 beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 4 v#1 on r of Q4 -> at the start: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on r of Q2 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on r of Q3 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on r of Q4 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 vo#1 on r of Q1 -> at the first o: chedaiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 vo#1 on r of Q1 -> at the start: chedaiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 vo#1 on r of Q4 -> at the start: daiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q1 -> at the start: okal   (shares 4 with the word, 2 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q2 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q3 -> at the start: daiir   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q3 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q4 -> at the first o: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q4 -> at the start: okey   (shares 2 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on r of Q4 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 vs#1 on r of Q2 -> at the row beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 vs#1 on r of Q3 -> at the row beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q1 -> at the 169 beak: qokar   (shares 4 with the word, 3 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q1 -> at the first o: dkals   (shares 3 with the word, 1 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q1 -> at the start: dkals   (shares 3 with the word, 1 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q2 -> at the 169 beak: qokar   (shares 4 with the word, 3 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q3 -> at the 169 beak: qokar   (shares 4 with the word, 3 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q4 -> at the 169 beak: qokar   (shares 4 with the word, 3 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on r of Q4 -> at the start: qokar   (shares 4 with the word, 3 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 4 v#1 on t of Q4 -> at the start: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q1 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q2 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q2 -> at the first o: daiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q3 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q3 -> at the first o: daiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q4 -> at the row beak: aiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 v#1 on t of Q4 -> at the first o: daiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 3 vo#1 on t of Q1 -> at the start: chedaiin   (shares 1 with the word, 5 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on t of Q1 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on t of Q2 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on t of Q3 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#1 on t of Q4 -> at the 169 beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 vs#1 on t of Q1 -> at the row beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 vs#1 on t of Q2 -> at the row beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 vs#1 on t of Q3 -> at the row beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 vs#1 on t of Q4 -> at the row beak: saiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on t of Q1 -> at the start: dkals   (shares 3 with the word, 1 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on t of Q2 -> at the row beak: opaiin   (shares 1 with the word, 4 with a first word of ['daiin', 'qokey'])
+   qokal   [r t] ring 1 v#2 on t of Q4 -> at the start: okal   (shares 4 with the word, 2 with a first word of ['daiin', 'qokey'])
+   qolsa   [o x p] ring 3 v#1 on o of Q1 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on o of Q2 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on o of Q3 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on o of Q3 -> at the start: chedaiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on o of Q4 -> at the row beak: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 vo#1 on o of Q4 -> at the start: aiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on x of Q2 -> at the 169 beak: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 vo#1 on x of Q4 -> at the start: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#1 on x of Q1 -> at the row beak: saiin   (shares 2 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#1 on x of Q2 -> at the row beak: saiin   (shares 2 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#1 on x of Q3 -> at the row beak: saiin   (shares 2 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#1 on x of Q4 -> at the row beak: saiin   (shares 2 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 vs#1 on x of Q1 -> at the start: saiin   (shares 2 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#2 on x of Q1 -> at the first o: opaiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#2 on x of Q1 -> at the start: opaiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#2 on x of Q2 -> at the first o: opaiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#2 on x of Q3 -> at the first o: opaiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on p of Q1 -> at the first o: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on p of Q1 -> at the start: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on p of Q2 -> at the first o: aiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 v#1 on p of Q4 -> at the first o: aiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 3 vo#1 on p of Q3 -> at the start: daiin   (shares 1 with the word, 5 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 v#1 on p of Q2 -> at the start: opaiin   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 vs#1 on p of Q3 -> at the start: daiir   (shares 1 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   qolsa   [o x p] ring 1 vs#1 on p of Q4 -> at the first o: saiin   (shares 2 with the word, 4 with a first word of ['dor', 'sheol', 'daiin'])
+   raral   [d] ring 3 v#1 on d of Q1 -> at the 169 beak: ofchey   (shares 0 with the word, 4 with a first word of ['lchey'])
+   raral   [d] ring 3 v#1 on d of Q3 -> at the 169 beak: ofchey   (shares 0 with the word, 4 with a first word of ['lchey'])
+   raral   [d] ring 3 v#1 on d of Q4 -> at the 169 beak: ofchey   (shares 0 with the word, 4 with a first word of ['lchey'])
+   raral   [d] ring 3 vo#1 on d of Q3 -> at the start: ofchey   (shares 0 with the word, 4 with a first word of ['lchey'])
+
+== fork: the other marks of the ring stand at the other signs of the group
+   doly [x t]: ring 3 vo#1 on x of Q1, its other marks at ['c', 't']
+   doly [x t]: ring 1 v#1 on x of Q2, its other marks at ['t', 'd']
+   doly [x t]: ring 1 v#1 on x of Q3, its other marks at ['t', 'o']
+   doly [x t]: ring 1 v#2 on x of Q2, its other marks at ['t', 'y']
+   doly [x t]: ring 4 v#1 on t of Q3, its other marks at ['x', 'd']
+   doly [x t]: ring 3 v#1 on t of Q2, its other marks at ['x', 'c']
+   doly [x t]: ring 1 vs#1 on t of Q2, its other marks at ['x', 'd']
+   doly [x t]: ring 1 vs#1 on t of Q3, its other marks at ['x', 'o']
+   qokal [r t]: ring 4 v#1 on r of Q1, its other marks at [None, 't']
+   qokal [r t]: ring 4 v#1 on r of Q4, its other marks at ['171', 't']
+   qokal [r t]: ring 3 v#1 on r of Q1, its other marks at ['y', 't']
+   qokal [r t]: ring 3 v#1 on r of Q2, its other marks at [None, 't']
+   qokal [r t]: ring 1 vs#1 on r of Q1, its other marks at ['172', 't']
+   qokal [r t]: ring 1 vs#1 on r of Q4, its other marks at ['y', 't']
+   qokal [r t]: ring 4 v#1 on t of Q2, its other marks at ['r', 'd']
+   qokal [r t]: ring 3 vo#1 on t of Q4, its other marks at ['r', '171']
+   qokal [r t]: ring 1 v#2 on t of Q2, its other marks at ['y', 'r']
+   qokal [r t]: ring 1 v#2 on t of Q3, its other marks at ['172', 'r']
+== fork by one sign only (groups of two signs: that is the whole group)
+   qor: 7 settings, e.g. ring 3 v#1 on y of Q3: other marks at ['169v', 'd']
+   ykeol: 2 settings, e.g. ring 1 v#1 on x of Q2: other marks at ['t', 'd']
+   qotesy: 4 settings, e.g. ring 3 v#1 on d of Q3: other marks at ['y', 'f']
+   saiin: 2 settings, e.g. ring 1 v#2 on 172 of Q4: other marks at ['l', 'k']
+   qolsa: 22 settings, e.g. ring 3 v#1 on o of Q2: other marks at [None, 'f']
+
+== rules (ring, beak, window) by the number of words of the column they fit, of 15
+   ring 3 beak vo#1 read at the start: 8  dary qokal qolsa qor raral rary saiin ykeol
+   ring 3 beak v#1 read at the 169 beak: 5  qolsa raral rary saiin ykeol
+   ring 3 beak v#1 read at the start: 5  dary qolsa qor rary saiin
+   ring 1 beak v#1 read at the start: 5  qokal qolsa saiin salf ykaly
+   ring 3 beak v#1 read at the row beak: 4  qokal qolsa rary saiin
+   ring 3 beak vo#1 read at the first o: 3  qokal qor rary
+   ring 1 beak vs#1 read at the 169 beak: 3  rary saiin ykaly
+   ring 1 beak v#1 read at the 169 beak: 3  qokal qor salf
+   ring 1 beak vs#1 read at the row beak: 3  qokal qor salf
+   ring 1 beak v#2 read at the row beak: 3  qokal qor ykaly
+   ring 4 beak v#1 read at the start: 3  dary qokal qotesy
+   ring 3 beak v#1 read at the first o: 3  dary qokal qolsa
+   ring 1 beak vs#1 read at the start: 3  dary qolsa ykaly
+   ring 1 beak v#1 read at the first o: 3  qokal saiin ykaly
+   ring 1 beak v#2 read at the first o: 3  qokal qolsa ykaly
+   ring 1 beak v#2 read at the start: 3  qokal qolsa ykaly
+   ring 3 beak vo#1 read at the row beak: 2  rary saiin
+   ring 1 beak v#2 read at the 169 beak: 2  qokal rary
+   ring 1 beak v#1 read at the row beak: 2  qolsa ykaly
+   ring 1 beak vs#1 read at the first o: 2  qolsa ykaly
+   ring 4 beak v#1 read at the 169 beak: 2  qokal saiin
+   ring 4 beak v#1 read at the row beak: 1  qor
+   ring 4 beak v#1 read at the first o: 1  qotesy
+
+== the stops of the beak of ring 4: sign of the row over its o, l and y (within half a place)
+   first o (ring 4 turned +2.2): o@303<172(+4.2) l@317<d(-1.8) d@357<169v(+0.3) f@19<170(+2.4) s@26<171(+2.8) y@34<c(-1.4) l@40<172(-1.2) k@49<o(+1.6) l@64<v(-0.9) o@102<r?(+1.5) y@115<171(+1.0) l@131<172(-0.8) s@140<l(-1.0) d@148<d(+2.3) y@155<v(+0.3) s@284<171(-0.4) l@288<y(-2.6)
+   beak of the row (ring 4 turned +22.6): o@323<r(-1.5) l@338<x(+2.4) d@17<170(+0.7) f@40<172(-2.0) s@47<o(-0.3) y@54<d(-2.4) l@61<r(-0.3) k@69<x(-1.7) l@85<f(-0.2) o@122<y(+1.1) y@136<o(-0.6) l@151<r(+0.3) s@160<x(-0.3) d@169<m(-0.8) y@176<p(+0.5) s@305<o(-4.7) l@309<o(-0.5)
+   beak beside 169 (ring 4 turned +51.2): o@352<f(+1.8) l@6<t(+2.7) d@46<o(-1.1) f@68<x(-2.7) s@75<k(-0.6) y@83<f(-2.0) l@89<169v(-0.9) k@98<r?(-2.3) l@113<171(-0.9) o@151<r(-0.2) y@164<k(-1.7) l@180<169v(-1.0) s@189<r?(-2.1) d@197<170(+2.1) y@204<y(-2.8) s@333<x(-2.3) l@337<x(+1.9)

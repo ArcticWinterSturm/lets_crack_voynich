@@ -125,7 +125,11 @@ class Sheet:
 
     def box(self, name: str, start: float, end: float, colour=(220, 0, 0), width: int = 3) -> None:
         top, bottom = self.tops[name]
-        self.draw.rectangle([self.x(start) - 3, top + 22, self.x(end) + 3, bottom - 3], outline=colour, width=width)
+        left = self.x(start)
+        if left > self.image.width:
+            left -= 360 * self.per_degree
+        right = left + ((end - start) % 360) * self.per_degree
+        self.draw.rectangle([left - 3, top + 22, right + 3, bottom - 3], outline=colour, width=width)
 
     def note(self, name: str, angle: float, text: str, colour=(0, 0, 0), size: int = 16, part: float = 0.92) -> None:
         self.draw.text((self.x(angle), self.y(name, part)), text, fill=colour, font=font(size), anchor="mm", stroke_width=3, stroke_fill="white")

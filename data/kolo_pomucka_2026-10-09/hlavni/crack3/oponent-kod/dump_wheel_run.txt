@@ -1,0 +1,235 @@
+== prstenec1: 51 items ==
+    0 v           308.25  310.05  mid  309.15  wide  1.80
+    1 saly        311.60  321.00  mid  316.30  wide  9.40
+    2 soeos       323.50  330.75  mid  327.12  wide  7.25
+    3 vs          332.35  336.45  mid  334.40  wide  4.10
+    4 ar          338.00  341.15  mid  339.57  wide  3.15
+    5 okees       343.55  350.15  mid  346.85  wide  6.60
+    6 o           351.25  352.50  mid  351.88  wide  1.25
+    7 d           353.90  355.45  mid  354.67  wide  1.55
+    8 soefchees   357.75    8.40  mid    3.07  wide 10.65
+    9 l             9.45   11.10  mid   10.27  wide  1.65
+   10 g            11.60   13.90  mid   12.75  wide  2.30
+   11 sos          16.05   20.50  mid   18.27  wide  4.45
+   12 okey         21.75   26.85  mid   24.30  wide  5.10
+   13 defo         30.20   35.15  mid   32.67  wide  4.95
+   14 f            37.05   40.10  mid   38.58  wide  3.05
+   15 o            40.40   41.80  mid   41.10  wide  1.40
+   16 rkedam       43.80   52.45  mid   48.12  wide  8.65
+   17 sh           55.40   58.45  mid   56.92  wide  3.05
+   18 ofol         61.80   67.20  mid   64.50  wide  5.40
+   19 sar          69.55   74.70  mid   72.12  wide  5.15
+   20 ddal         78.20   85.10  mid   81.65  wide  6.90
+   21 yty          89.55   94.35  mid   91.95  wide  4.80
+   22 s            96.25   98.80  mid   97.53  wide  2.55
+   23 y           100.25  101.90  mid  101.08  wide  1.65
+   24 daiir       104.55  111.60  mid  108.07  wide  7.05
+   25 otey        114.10  119.90  mid  117.00  wide  5.80
+   26 dshdy       123.00  130.30  mid  126.65  wide  7.30
+   27 dkals       133.35  141.90  mid  137.62  wide  8.55
+   28 oty         143.80  147.70  mid  145.75  wide  3.90
+   29 pchchy      148.35  156.25  mid  152.30  wide  7.90
+   30 a           158.55  160.35  mid  159.45  wide  1.80
+   31 r           162.65  164.20  mid  163.43  wide  1.55
+   32 opaiin      166.10  174.70  mid  170.40  wide  8.60
+   33 dal         176.60  180.70  mid  178.65  wide  4.10
+   34 karody      182.70  192.20  mid  187.45  wide  9.50
+   35 v           195.50  197.15  mid  196.32  wide  1.65
+   36 r           198.45  200.15  mid  199.30  wide  1.70
+   37 okeey       202.30  209.30  mid  205.80  wide  7.00
+   38 daram       211.55  220.10  mid  215.82  wide  8.55
+   39 qokar       222.30  231.45  mid  226.88  wide  9.15
+   40 okal        233.35  239.10  mid  236.22  wide  5.75
+   41 okal        240.45  247.10  mid  243.77  wide  6.65
+   42 d           248.20  249.95  mid  249.07  wide  1.75
+   43 o           251.35  253.20  mid  252.27  wide  1.85
+   44 l           254.55  256.45  mid  255.50  wide  1.90
+   45 shkeal      258.70  268.10  mid  263.40  wide  9.40
+   46 dydas       269.90  279.35  mid  274.62  wide  9.45
+   47 o           281.60  283.05  mid  282.33  wide  1.45
+   48 k           284.60  287.40  mid  286.00  wide  2.80
+   49 sher        289.00  295.85  mid  292.43  wide  6.85
+   50 saiin       297.55  306.10  mid  301.83  wide  8.55
+
+== prstenec2: 68 items ==
+    0 o           308.55  310.10  mid  309.33  wide  1.55
+    1 l           312.95  314.70  mid  313.82  wide  1.75
+    2 d           318.15  320.20  mid  319.17  wide  2.05
+    3 r           323.80  325.75  mid  324.77  wide  1.95
+    4 v           328.55  331.00  mid  329.77  wide  2.45
+    5 x           333.95  337.05  mid  335.50  wide  3.10
+    6 k           339.60  341.60  mid  340.60  wide  2.00
+    7 m           342.95  347.05  mid  345.00  wide  4.10
+    8 f           348.00  352.15  mid  350.07  wide  4.15
+    9 169v        354.10  359.30  mid  356.70  wide  5.20
+   10 t             1.70    5.70  mid    3.70  wide  4.00
+   11 r?            8.85   11.60  mid   10.22  wide  2.75
+   12 170          15.80   17.80  mid   16.80  wide  2.00
+   13 171          20.85   26.45  mid   23.65  wide  5.60
+   14 y            28.45   30.70  mid   29.57  wide  2.25
+   15 c            33.65   37.10  mid   35.38  wide  3.45
+   16 172          40.20   43.10  mid   41.65  wide  2.90
+   17 o            46.25   48.10  mid   47.17  wide  1.85
+   18 l            50.50   52.50  mid   51.50  wide  2.00
+   19 d            55.85   57.80  mid   56.83  wide  1.95
+   20 r            60.05   62.20  mid   61.12  wide  2.15
+   21 v            64.00   66.35  mid   65.17  wide  2.35
+   22 x            69.65   72.30  mid   70.97  wide  2.65
+   23 k            74.75   77.40  mid   76.08  wide  2.65
+   24 m            77.40   81.55  mid   79.47  wide  4.15
+   25 f            82.25   87.65  mid   84.95  wide  5.40
+   26 169v         88.25   92.40  mid   90.33  wide  4.15
+   27 t            93.50   97.05  mid   95.28  wide  3.55
+   28 r?           98.70  101.55  mid  100.12  wide  2.85
+   29 170         103.65  108.85  mid  106.25  wide  5.20
+   30 171         110.75  117.70  mid  114.22  wide  6.95
+   31 y           119.90  122.00  mid  120.95  wide  2.10
+   32 c           125.10  127.70  mid  126.40  wide  2.60
+   33 172         129.85  133.00  mid  131.43  wide  3.15
+   34 o           135.20  137.35  mid  136.27  wide  2.15
+   35 l           139.20  141.90  mid  140.55  wide  2.70
+   36 d           145.25  147.10  mid  146.18  wide  1.85
+   37 r           149.65  151.95  mid  150.80  wide  2.30
+   38 v           153.70  156.35  mid  155.02  wide  2.65
+   39 x           158.60  162.05  mid  160.32  wide  3.45
+   40 k           164.35  167.45  mid  165.90  wide  3.10
+   41 m           167.50  171.95  mid  169.72  wide  4.45
+   42 p           172.70  177.75  mid  175.22  wide  5.05
+   43 169v        178.35  183.10  mid  180.72  wide  4.75
+   44 t           184.25  188.45  mid  186.35  wide  4.20
+   45 r?          189.50  191.85  mid  190.68  wide  2.35
+   46 170         194.15  196.60  mid  195.38  wide  2.45
+   47 171         197.75  204.15  mid  200.95  wide  6.40
+   48 y           206.25  208.00  mid  207.12  wide  1.75
+   49 c           209.60  212.40  mid  211.00  wide  2.80
+   50 172         215.20  218.40  mid  216.80  wide  3.20
+   51 o           219.85  221.65  mid  220.75  wide  1.80
+   52 l           222.30  224.15  mid  223.23  wide  1.85
+   53 d           225.30  228.00  mid  226.65  wide  2.70
+   54 r           229.95  232.55  mid  231.25  wide  2.60
+   55 v           234.35  236.65  mid  235.50  wide  2.30
+   56 x           237.75  241.05  mid  239.40  wide  3.30
+   57 k           242.70  246.00  mid  244.35  wide  3.30
+   58 m           247.20  249.70  mid  248.45  wide  2.50
+   59 p           251.85  257.95  mid  254.90  wide  6.10
+   60 169v        258.20  263.05  mid  260.62  wide  4.85
+   61 t           264.45  269.20  mid  266.82  wide  4.75
+   62 r?          272.20  274.55  mid  273.38  wide  2.35
+   63 170         277.00  280.10  mid  278.55  wide  3.10
+   64 171         281.25  287.85  mid  284.55  wide  6.60
+   65 y           289.95  291.95  mid  290.95  wide  2.00
+   66 c           293.00  296.00  mid  294.50  wide  3.00
+   67 172         297.30  300.00  mid  298.65  wide  2.70
+
+== prstenec3: 31 items ==
+    0 daiin       305.65  314.75  mid  310.20  wide  9.10
+    1 otey        316.60  325.90  mid  321.25  wide  9.30
+    2 ofchey      329.30  341.90  mid  335.60  wide 12.60
+    3 shes        344.15  353.05  mid  348.60  wide  8.90
+    4 o           355.60  358.10  mid  356.85  wide  2.50
+    5 d             1.45    4.00  mid    2.72  wide  2.55
+    6 okeeod        8.05   20.15  mid   14.10  wide 12.10
+    7 l            21.70   25.30  mid   23.50  wide  3.60
+    8 o            26.45   28.95  mid   27.70  wide  2.50
+    9 lkeeol       32.10   45.85  mid   38.98  wide 13.75
+   10 dkedar       48.95   63.80  mid   56.38  wide 14.85
+   11 yf           66.70   75.05  mid   70.88  wide  8.35
+   12 aros         77.50   87.95  mid   82.72  wide 10.45
+   13 s            90.85   94.10  mid   92.47  wide  3.25
+   14 y            96.35   98.95  mid   97.65  wide  2.60
+   15 chedaiin    102.40  119.95  mid  111.18  wide 17.55
+   16 k           124.20  128.40  mid  126.30  wide  4.20
+   17 eeety       130.95  141.60  mid  136.27  wide 10.65
+   18 x           146.75  150.50  mid  148.62  wide  3.75
+   19 deeodal     154.35  169.10  mid  161.72  wide 14.75
+   20 vo          173.20  179.45  mid  176.32  wide  6.25
+   21 tchor       181.95  196.15  mid  189.05  wide 14.20
+   22 sh          198.90  203.45  mid  201.18  wide  4.55
+   23 kedar       207.20  220.35  mid  213.77  wide 13.15
+   24 dal         223.30  230.75  mid  227.03  wide  7.45
+   25 172         233.25  237.05  mid  235.15  wide  3.80
+   26 daiin       242.25  253.35  mid  247.80  wide 11.10
+   27 aiin        256.10  264.70  mid  260.40  wide  8.60
+   28 otal        267.70  278.00  mid  272.85  wide 10.30
+   29 daro        280.25  289.10  mid  284.68  wide  8.85
+   30 v           292.40  295.55  mid  293.98  wide  3.15
+
+== prstenec4: 35 items ==
+    0 o           298.85  302.35  mid  300.60  wide  3.50
+    1 v           305.20  309.05  mid  307.12  wide  3.85
+    2 l           313.80  316.60  mid  315.20  wide  2.80
+    3 r           321.15  325.30  mid  323.23  wide  4.15
+    4 m           326.00  334.60  mid  330.30  wide  8.60
+    5 aiin        337.15  348.35  mid  342.75  wide 11.20
+    6 d           352.90  356.75  mid  354.82  wide  3.85
+    7 170         359.60    4.40  mid    2.00  wide  4.80
+    8 c             7.70   12.35  mid   10.03  wide  4.65
+    9 f            13.50   20.50  mid   17.00  wide  7.00
+   10 s            22.45   26.00  mid   24.23  wide  3.55
+   11 y            30.20   33.30  mid   31.75  wide  3.10
+   12 l            35.25   41.15  mid   38.20  wide  5.90
+   13 k            44.00   49.20  mid   46.60  wide  5.20
+   14 x            52.35   57.35  mid   54.85  wide  5.00
+   15 l            60.40   63.75  mid   62.08  wide  3.35
+   16 r            67.30   71.80  mid   69.55  wide  4.50
+   17 171          74.35   84.95  mid   79.65  wide 10.60
+   18 ar           85.90   93.35  mid   89.62  wide  7.45
+   19 o            97.60  101.20  mid   99.40  wide  3.60
+   20 r?          103.95  108.45  mid  106.20  wide  4.50
+   21 y           111.40  114.55  mid  112.97  wide  3.15
+   22 t           117.65  125.65  mid  121.65  wide  8.00
+   23 l           126.95  129.95  mid  128.45  wide  3.00
+   24 s           135.30  139.40  mid  137.35  wide  4.10
+   25 d           144.25  148.25  mid  146.25  wide  4.00
+   26 y           151.90  154.25  mid  153.07  wide  2.35
+   27 dar         160.60  172.40  mid  166.50  wide 11.80
+   28 teodar      175.20  197.75  mid  186.47  wide 22.55
+   29 otodal      202.65  224.05  mid  213.35  wide 21.40
+   30 sheky       228.85  243.85  mid  236.35  wide 15.00
+   31 oteeody     248.85  269.00  mid  258.93  wide 20.15
+   32 x           272.10  277.80  mid  274.95  wide  5.70
+   33 s           280.05  283.85  mid  281.95  wide  3.80
+   34 l           283.90  288.40  mid  286.15  wide  4.50
+
+== the row by quarters (from 304) ==
+  q1: o@309.3 l@313.8 d@319.2 r@324.8 v@329.8 x@335.5 k@340.6 m@345.0 f@350.1 169v@356.7 t@3.7 r?@10.2 170@16.8 171@23.6 y@29.6 c@35.4 172@41.7
+  q2: o@47.2 l@51.5 d@56.8 r@61.1 v@65.2 x@71.0 k@76.1 m@79.5 f@85.0 169v@90.3 t@95.3 r?@100.1 170@106.2 171@114.2 y@121.0 c@126.4 172@131.4
+  q3: o@136.3 l@140.6 d@146.2 r@150.8 v@155.0 x@160.3 k@165.9 m@169.7 p@175.2 169v@180.7 t@186.3 r?@190.7 170@195.4 171@200.9 y@207.1 c@211.0 172@216.8
+  q4: o@220.8 l@223.2 d@226.7 r@231.2 v@235.5 x@239.4 k@244.3 m@248.4 p@254.9 169v@260.6 t@266.8 r?@273.4 170@278.6 171@284.6 y@290.9 c@294.5 172@298.6
+
+== raw transliteration items (before joined) around the 171s ==
+  171 of quarter 1: 20.85 to 26.45, middle 23.65
+      prstenec1 raw g            11.60   13.90 mid   12.75  off -10.90
+      prstenec1 raw sos          16.05   20.50 mid   18.27  off  -5.38
+      prstenec1 raw okey         21.75   26.85 mid   24.30  off  +0.65
+      prstenec1 raw defo         30.20   35.15 mid   32.67  off  +9.03
+      prstenec3 raw okeeod        8.05   20.15 mid   14.10  off  -9.55
+      prstenec3 raw l            21.70   25.30 mid   23.50  off  -0.15
+      prstenec3 raw o            26.45   28.95 mid   27.70  off  +4.05
+      prstenec4 raw f            13.50   20.50 mid   17.00  off  -6.65
+      prstenec4 raw s            22.45   26.00 mid   24.23  off  +0.57
+      prstenec4 raw y            30.20   33.30 mid   31.75  off  +8.10
+  171 of quarter 2: 110.75 to 117.70, middle 114.22
+      prstenec1 raw daiir       104.55  111.60 mid  108.07  off  -6.15
+      prstenec1 raw otey        114.10  119.90 mid  117.00  off  +2.78
+      prstenec3 raw chedaiin    102.40  119.95 mid  111.18  off  -3.05
+      prstenec4 raw r           103.95  108.45 mid  106.20  off  -8.02
+      prstenec4 raw a           111.40  114.55 mid  112.97  off  -1.25
+      prstenec4 raw t           117.65  125.65 mid  121.65  off  +7.43
+  171 of quarter 3: 197.75 to 204.15, middle 200.95
+      prstenec1 raw v           195.50  197.15 mid  196.32  off  -4.62
+      prstenec1 raw r           198.45  200.15 mid  199.30  off  -1.65
+      prstenec1 raw okeey       202.30  209.30 mid  205.80  off  +4.85
+      prstenec3 raw tchor       181.95  196.15 mid  189.05  off -11.90
+      prstenec3 raw ch'         198.90  203.45 mid  201.18  off  +0.23
+  171 of quarter 4: 281.25 to 287.85, middle 284.55
+      prstenec1 raw das         274.05  279.35 mid  276.70  off  -7.85
+      prstenec1 raw o           281.60  283.05 mid  282.33  off  -2.22
+      prstenec1 raw k           284.60  287.40 mid  286.00  off  +1.45
+      prstenec1 raw sher        289.00  295.85 mid  292.43  off  +7.88
+      prstenec3 raw otal        267.70  278.00 mid  272.85  off -11.70
+      prstenec3 raw daro        280.25  289.10 mid  284.68  off  +0.12
+      prstenec3 raw v           292.40  295.55 mid  293.98  off  +9.43
+      prstenec4 raw x           272.10  277.80 mid  274.95  off  -9.60
+      prstenec4 raw s           280.05  283.85 mid  281.95  off  -2.60
+      prstenec4 raw l           283.90  288.40 mid  286.15  off  +1.60

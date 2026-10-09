@@ -1,0 +1,16 @@
+1. UNSEWING: long words of the lines cut into two words that stand alone on the wheel or the leaf
+   okalchedy      okal|chedy (wheel: okal)
+   qokaldy        qokal|dy
+   qokeody        qo|keody
+   sheodaiin      sheod|aiin (wheel: aiin)
+   cut: 4 of 28 long words
+
+2. LIQUIDS of two neighbours exchanged back
+   chxar daly  ->  chxal dary   
+   pairs: 1, of them both new words stand elsewhere: 0
+
+3. TWINS: the words of the column against the items of the wheel
+   literally on the wheel: 2 of 15: saly saiin
+   more after the twins are merged: 2: dary = daro; qokal = okal otal qokar
+   inside an item after merging (four glyphs and more): raral in aralarar
+   the twin forms: rary>lalo sals>sals qor>ol dary>dalo ykeol>ykeol saly>salo salf>salp fary>palo qotesy>okeso ykaly>ykalo doly>dolo saiin>saiin qokal>okal qolsa>olsa raral>lalal

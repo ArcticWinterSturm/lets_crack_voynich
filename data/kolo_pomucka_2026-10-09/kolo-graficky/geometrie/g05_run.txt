@@ -1,0 +1,131 @@
+== the row and its mirror over the ninth place
+  place  1 o    (written by the book)   <->   place 17 172  (not written)
+  place  2 l    (written by the book)   <->   place 16 c    (not written)
+  place  3 d    (written by the book)   <->   place 15 y    (written by the book)
+  place  4 r    (written by the book)   <->   place 14 171  (not written)
+  place  5 v    (not written)   <->   place 13 170  (not written)
+  place  6 x    (not written)   <->   place 12 r    (written by the book)
+  place  7 k    (written by the book)   <->   place 11 t    (written by the book)
+  place  8 m    (written by the book)   <->   place 10 169  (not written)
+  place  9 f / p on the axis
+  signs the book adds before the first word of a line: y d t s p k f
+
+== what the rings carry under the two places of a pair (ring 1 | ring 3 | ring 4)
+  quarter 1
+    o    v | daiin | v                      <->  172   f o | lkeeol | l
+    l    saly | daiin | l                   <->  c     defo f | lkeeol | y l
+    d    saly | otey | ·                    <->  y     defo | o | y
+    r    soeos | otey | r                   <->  171   okey | l o | s
+    v    soeos | ofchey | m                 <->  170   sos | okeeod | f
+    x    vs | ofchey | m                    <->  r     l g | okeeod | c
+    k    ar | ofchey | aiin                 <->  t     soefchees | d | 170
+    m    okees | shes | aiin                <->  169v  d soefchees | o | d
+  quarter 2
+    o    rkedam | · | k                     <->  172   · | eeety | l
+    l    rkedam | dkedar | x                <->  c     dshdy | k | t l
+    d    sh | dkedar | x                    <->  y     · | · | t
+    r    · | dkedar | l                     <->  171   otey | chedaiin | y
+    v    ofol | · | ·                       <->  170   daiir | chedaiin | r?
+    x    sar | yf | r                       <->  r     s y | y | o
+    k    · | yf | 171                       <->  t     s | s y | ·
+    m    ddal | aros | 171                  <->  169v  yty | s | ar
+  quarter 3
+    o    dkals | eeety | s                  <->  172   daram | kedar | otodal
+    l    dkals | eeety | ·                  <->  c     daram | kedar | otodal
+    d    oty | x | d                        <->  y     okeey | kedar | otodal
+    r    pchchy | x | y                     <->  171   r okeey | sh | ·
+    v    pchchy | deeodal | y               <->  170   v | tchor | teodar
+    x    a r | deeodal | dar                <->  r     karody | tchor | teodar
+    k    r | deeodal | dar                  <->  t     karody | tchor | teodar
+    m    opaiin | · | dar                   <->  169v  dal | · | teodar
+  quarter 4
+    o    · | kedar | otodal                 <->  172   saiin | · | o
+    l    qokar | dal | otodal               <->  c     sher | v | ·
+    d    qokar | dal | ·                    <->  y     sher | · | ·
+    r    qokar | dal | sheky                <->  171   o k | daro | s l
+    v    okal | 172 | sheky                 <->  170   dydas | otal | x
+    x    okal | · | sheky                   <->  r     dydas | otal | x
+    k    okal | daiin | sheky               <->  t     shkeal | otal | oteeody
+    m    d | daiin | oteeody                <->  169v  shkeal | aiin | oteeody
+
+== T2: marks before a word; is a mark, or its partner over the axis, a letter of the word?
+  ring 3  (o d   ) okeeod     direct: o d      mirror: -
+  ring 3  (l o   ) lkeeol     direct: l o      mirror: -
+  ring 3  (yf    ) aros       direct: -        mirror: -
+  ring 3  (s y   ) chedaiin   direct: -        mirror: y>d
+  ring 3  (k     ) eeety      direct: -        mirror: k>t
+  ring 3  (x     ) deeodal    direct: -        mirror: -
+  ring 3  (vo    ) tchor      direct: -        mirror: -
+  ring 3  (sh    ) kedar      direct: -        mirror: -
+  ring 3  (172   ) daiin      direct: -        mirror: -
+  ring 1  (v     ) saly       direct: -        mirror: -
+  ring 1  (vs ar ) okees      direct: -        mirror: -
+  ring 1  (o d   ) soefchees  direct: o        mirror: -
+  ring 1  (l g   ) sos        direct: -        mirror: -
+  ring 1  (f o   ) rkedam     direct: -        mirror: -
+  ring 1  (sh    ) ofol       direct: -        mirror: -
+  ring 1  (s y   ) daiir      direct: -        mirror: y>d
+  ring 1  (a r   ) opaiin     direct: a        mirror: -
+  ring 1  (v r   ) okeey      direct: -        mirror: -
+  ring 1  (d o l ) shkeal     direct: l        mirror: -
+  ring 1  (o k   ) sher       direct: -        mirror: -
+
+== T1: signs beside a word of the column of f66r; the same
+  rary    [y o      ] direct: y      mirror: -        signs that are partners of each other: -
+  sals    [s sh     ] direct: s      mirror: -        signs that are partners of each other: -
+  qor     [y d o    ] direct: o      mirror: -        signs that are partners of each other: d/y
+  dary    [f 169    ] direct: -      mirror: -        signs that are partners of each other: -
+  ykeol   [x air d  ] direct: -      mirror: d>y      signs that are partners of each other: -
+  saly    [sh y     ] direct: y      mirror: -        signs that are partners of each other: -
+  salf    [f f      ] direct: f f    mirror: -        signs that are partners of each other: -
+  fary    [y o      ] direct: y      mirror: -        signs that are partners of each other: -
+  qotesy  [d s f    ] direct: s      mirror: d>y      signs that are partners of each other: -
+  ykaly   [c 172    ] direct: -      mirror: c>l      signs that are partners of each other: -
+  doly    [x t      ] direct: -      mirror: -        signs that are partners of each other: -
+  saiin   [o 172 l  ] direct: -      mirror: -        signs that are partners of each other: 172/o
+  qokal   [r t      ] direct: -      mirror: t>k      signs that are partners of each other: -
+  qolsa   [o x p    ] direct: o      mirror: -        signs that are partners of each other: -
+  raral   [d        ] direct: -      mirror: -        signs that are partners of each other: -
+
+== the mirror done on the words of the text of f66r (294 words, 220 different)
+  k and t: 77 of 108 different words give a word of the book
+     give: akar>atar cheeky>cheety chekchy>chetchy chekeey>cheteey chekey>chetey cheky>chety cheoky>cheoty chety>cheky chky>chty chokeey>choteey choty>choky dyky>dyty kal>tal kcheody>tcheody kchody>tchody kedy>tedy keody>teody kody>tody kol>tol lkar>ltar lkeedy>lteedy okaiin>otaiin okal>otal okar>otar okcho>otcho okedy>otedy okees>otees okeey>oteey okeody>oteody oky>oty okyd>otyd otalor>okalor otam>okam otchdy>okchdy otchedy>okchedy oteedy>okeedy oteey>okeey oteody>okeody otey>okey qokal>qotal
+     do not: alkey>altey chekeody>cheteody cheta>cheka choekeey>choeteey dairykodas>dairytodas dalcheeeky>dalcheeety dalky>dalty dkar>dtar kardy>tardy kcheeky>tcheety kechody>techody kodary>todary lkeol>lteol ltsholy>lksholy okalchedy>otalchedy okedals>otedals olkeol>olteol oteochey>okeochey qokaiir>qotaiir qokshd>qotshd rotaiin>rokaiin shekair>shetair shekaly>shetaly shekeefy>sheteefy shekol>shetol shokaiir>shotaiir tocpheey>kocpheey todeeey>kodeeey tosheo>kosheo ykesho>ytesho ytarody>ykarody
+  d and y: 41 of 155 different words give a word of the book
+     give: aly>ald chckhy>chckhd chdy>chyd chekey>cheked chey>ched chokeey>chokeed cthdy>cthyd daiin>yaiin daiir>yaiir dair>yair dar>yar dcheol>ycheol dkar>ykar dol>yol dor>yor dsheol>ysheol dy>yd lchey>lched ld>ly okeey>okeed okyd>okdy oly>old otchdy>otchyd oteey>oteed oteody>oteoyd otey>oted qokchey>qokched qokeey>qokeed qokey>qoked qokshd>qokshy qokshy>qokshd qoky>qokd qopchy>qopchd qoteoly>qoteold qotey>qoted shed>shey sheod>sheoy shey>shed y>d ydaiin>dyaiin
+     do not: alkey>alked chady>chayd chckhedy>chckheyd chckhhy>chckhhd chcthedy>chctheyd chedaiir>cheyaiir chedy>cheyd cheedy>cheeyd cheeky>cheekd chefchy>chefchd chekchy>chekchd chekeey>chekeed chekeody>chekeoyd cheky>chekd cheody>cheoyd cheoky>cheokd chety>chetd chky>chkd chody>choyd choekeey>choekeed cholpchd>cholpchy choty>chotd cphedy>cpheyd dairal>yairal dairody>yairoyd dairykodas>yairdkoyas dal>yal dalalshedy>yalalsheyd dalcheeeky>yalcheeekd dalky>yalkd dalol>yalol daly>yald dard>yary dary>yard dolarshy>yolarshd dsholdaiir>ysholyaiir dyky>ydkd fchdar>fchyar fchedyr>fcheydr kardy>karyd kcheeky>kcheek
+  k and t, d and y: 58 of 184 different words give a word of the book
+     give: akar>atar aly>ald chckhy>chckhd chdy>chyd chey>ched cthdy>cthyd daiin>yaiin daiir>yaiir dair>yair dar>yar dcheol>ycheol dkar>ytar dol>yol dor>yor dsheol>ysheol dy>yd kal>tal kody>toyd kol>tol lchey>lched ld>ly lkar>ltar okaiin>otaiin okal>otal okar>otar okcho>otcho okees>otees okeey>oteed okeody>oteoyd okyd>otdy oly>old otalor>okalor otam>okam otchdy>okchyd oteey>okeed otey>oked qokal>qotal qokar>qotar qokchey>qotched qokees>qotees
+     do not: alkey>alted chady>chayd chckhedy>chckheyd chckhhy>chckhhd chcthedy>chctheyd chedaiir>cheyaiir chedy>cheyd cheedy>cheeyd cheeky>cheetd chefchy>chefchd chekchy>chetchd chekeey>cheteed chekeody>cheteoyd chekey>cheted cheky>chetd cheody>cheoyd cheoky>cheotd cheta>cheka chety>chekd chky>chtd chody>choyd choekeey>choeteed chokeey>choteed cholpchd>cholpchy choty>chokd cphedy>cpheyd dairal>yairal dairody>yairoyd dairykodas>yairdtoyas dal>yal dalalshedy>yalalsheyd dalcheeeky>yalcheeetd dalky>yaltd dalol>yalol daly>yald dard>yary dary>yard dolarshy>yolarshd dsholdaiir>ysholyaiir dyky>ydtd fchdar>fchyar 
+  f and p: 6 of 18 different words give a word of the book
+     give: chefchy>chepchy fchdar>pchdar ofaram>oparam opchedy>ofchedy pchedy>fchedy qopaiin>qofaiin
+     do not: chap>chaf cholpchd>cholfchd fchedyr>pchedyr lpchees>lfchees pchof>fchop pdaiin>fdaiin psheody>fsheody qopchy>qofchy shekeefy>shekeepy shofol>shopol sholfordaiin>sholpordaiin ypches>yfches
+
+== the same on the fifteen words of the column and on the words of the rings
+  column of f66r, k and t: 3 of 4: ykeol>yteol ykaly>ytaly qokal>qotal
+  column of f66r, d and y: 0 of 8: 
+  column of f66r, k and t, d and y: 2 of 9: qotesy>qokesd qokal>qotal
+  column of f66r, f and p: 0 of 2: 
+  rings 1, 3, 4, k and t: 15 of 23: kedar>tedar okal>otal okeeod>oteeod okees>otees okeey>oteey okey>otey otal>okal oteeody>okeeody otey>okey oty>oky qokar>qotar sheky>shety tchor>kchor teodar>keodar yty>yky
+  rings 1, 3, 4, d and y: 8 of 31: daiin>yaiin daiir>yaiir dar>yar ofchey>ofched okeeod>okeeoy okeey>okeed okey>oked otey>oted
+  rings 1, 3, 4, k and t, d and y: 13 of 38: daiin>yaiin daiir>yaiir dar>yar dkals>ytals ofchey>ofched okal>otal okees>otees okeey>oteed okey>oted otal>okal otey>oked qokar>qotar tchor>kchor
+  rings 1, 3, 4, f and p: 3 of 6: ofchey>opchey ofol>opol opaiin>ofaiin
+
+== T1 text: lines of f66r whose sign is d or y, and their k and t
+  line  50 sign y   k  1 t  1 p  5 f  1   pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  line  54 sign y   k  8 t  0 p  0 f  0   qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  line  55 sign d   k  6 t  2 p  0 f  0   ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  line  57 sign f   k  5 t  1 p  2 f  0   tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+  line  59 sign x   k  3 t  2 p  0 f  0   qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+  line  61 sign d   k  5 t  0 p  0 f  0   qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+  line  63 sign y   k  0 t  2 p  1 f  4   pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  line  64 sign f   k  3 t  0 p  0 f  0   dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+  line  65 sign f   k  2 t  0 p  0 f  1   dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+  line  66 sign y   k  2 t  0 p  0 f  0   shor shckheody dal shedy qokor al shes
+  line  67 sign d   k  2 t  1 p  1 f  2   psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  line  69 sign f   k  6 t  1 p  0 f  0   tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  line  72 sign x   k  3 t  2 p  0 f  0   sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+  line  77 sign t   k  6 t  0 p  0 f  0   qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  line  79 sign x   k  2 t  2 p  2 f  0   sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+  line  80 sign p   k  3 t  2 p  0 f  0   daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  line  81 sign d   k  3 t  1 p  0 f  0   lchey lkeedy chety shekaly shckhar

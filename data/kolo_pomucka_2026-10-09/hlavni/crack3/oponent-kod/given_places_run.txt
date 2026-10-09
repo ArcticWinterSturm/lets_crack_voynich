@@ -1,0 +1,12 @@
+as drawn: words 6, opposite 4, pairs 4; places 9, different signs 7   q1: l s  q2: y  q3: r sh  q4: k l o s
+
+  texts of the single signs carried along each ring, every combination (4939):
+    words     real 6; usually 4, at most 9, as many or more 653 of 4939
+    opposite  real 4; usually 1, at most 7, as many or more 633 of 4939
+    pairs     real 4; usually 3, at most 10, as many or more 2102 of 4939
+
+  rings turned at random, the settings with 9 places or more under 171 (of 60000) (998):
+    words     real 6; usually 3, at most 8, as many or more 72 of 998
+    opposite  real 4; usually 1, at most 6, as many or more 131 of 998
+    pairs     real 4; usually 2, at most 8, as many or more 207 of 998
+
