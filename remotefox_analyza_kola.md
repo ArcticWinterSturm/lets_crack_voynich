@@ -859,7 +859,7 @@ Jen v řadě, čtyřikrát, pokaždé těsně u `v`.
 
 ## Sémantické teorie
 
-Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky a slova kola znamenají: dvě o znaku `v` a jedna o tom, čím je psané kolo samo. Jsou to hypotézy, obrázky a výčty k nim; u `v` není proti náhodě změřeno nic, třetí je změřená s kontrolami a prošla oponenty.
+Oddíly výš říkají, kde co na kole stojí. Tady jsou teorie o tom, co znaky a slova kola znamenají: dvě o znaku `v`, jedna o tom, čím je psané kolo samo, a jedna o tom, že kolo jsou dvě kola. Jsou to hypotézy, obrázky a výčty k nim; u `v` není proti náhodě změřeno nic, třetí je změřená s kontrolami a prošla oponenty, čtvrtá stojí na kresbě z listu naproti a na rozměrech kola.
 
 ### `v` jako šipka
 
@@ -1010,6 +1010,46 @@ Vedlejší nález o korpusu: opatrný řez se učí ze všech lokusů přepisu v
 Podrobně: [druh textu](ZNACKY.md#jsou-slova-kola-psana-jako-odstavce-jako-popisky-nebo-jako-texty-stranek-s-kruhy) (I88) a [stavba slov](ZNACKY.md#z-ceho-jsou-slova-ktera-stoji-jen-na-kole-a-kde-na-kole-stoji) (I89).
 
 **Soubory:** měření, poznámky a oponentury agentů `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/` (`vysledek.json`, `druh/`, `stavba/`, `historie/`, v každé složce `poznamky.txt` a `oponent/`); první pohled `scripts/f57v_words_among_kinds.py`, `data/f57v_words_among_kinds_run.txt`; první obrázek `scripts/f57v_words_elsewhere_figure.py`
+
+### Kolo jako dvě kola po dvou pásech
+
+> ?? **RemoteFox, hypotéza (10. 10. 2026):** „To jsou dvě kola. Říkají, že kolo, které analyzujeme, se má rozložit na dvě kola, dva pásy po dvou. Ne na pět nebo čtyři, jak jsem to dělal já do teď. Dává to i smysl, abeceda je tam dvakrát: čtyřikrát v kruhu 2 a jednou v kruhu 4. Nemá smysl posouvat cokoliv dalšího. A jeden ten kruh je menší než druhý.“
+
+![Kolo f57v rozdělené na dvě kola: vnější s prvním prstencem a řadou, vnitřní se třetím a čtvrtým prstencem a středem; vedle kresba z listu f66r](images/teorie/f57v_dve_kola.jpg)
+
+Vnější kolo (modře) je první prstenec a řada sedmnácti. Vnitřní kolo (oranžově) je třetí a čtvrtý prstenec se středem. Čárkovaná čára je řez mezi nimi.
+
+Odkud hypotéza je: kresba dole na listu naproti.
+
+![Levý dolní roh listu f66r: ležící postava, vlevo od ní menší a větší kruh a válcová nádoba, nad ní čtyři slova písmem knihy a vlevo slova jiným písmem](images/teorie/f66r_kresba_dole.jpg)
+
+- **Je to jediná kresba na straně, která znaky kola používá** ([list f66r](#list-naproti-kolu-f66r)): ležící postava, vlevo od ní dva kruhy a pod nimi válcová nádoba. Poznámka v přepisu ji popisuje stejně: „two circles and a cylinder“.
+- **Kruhy jsou dva a nejsou stejné.** Menší má tenký obrys a uvnitř tečky, větší silný obrys a uvnitř čárky. Nádoba je široká jako větší kruh.
+- **Jiný výklad kresby neznám z první ruky.** Poznámka v přepisu má u postavy „dead?“ a slova vlevo vede jako jinou ruku a jinou abecedu; z literatury si pamatuju, že se čtou německy a kresba se vykládá jako nemocná nebo mrtvá žena s jídlem. To jsem neověřovala.
+
+Co na kole sedí:
+
+![Kolo f57v se třemi prázdnými pásy podbarvenými žlutě; vedle něj šířky sedmi pásů od okraje ke středu](images/teorie/f57v_prazdne_pasy.jpg)
+
+- **Kolo je sedm pásů a psaný je každý druhý.** Mezi psanými leží tři prázdné, každý široký skoro jako pás písma (78 až 97 bodů skenu proti 86 až 112). V jiných kruzích knihy takové pásy nejsou. Všiml si jich RemoteFox: „Proč jsou mezi těma kruhama se znaky na kole mezery?“
+- **Řez prostředním prázdným pásem sedí s kresbou velikostí.** Menší kruh kresby má 0,71 průměru většího; vnitřní kolo má při tom řezu 0,66 až 0,74 vnějšího. Řez v jiném pásu by dal 0,51 až 0,57 nebo 0,82 až 0,90. Kresba je malá (kruhy měří 51 a 72 bodů skenu), takže jeden bod dělá skoro dvě setiny.
+- **Každé kolo má jeden pás znaků a jeden pás slov.** Vnější řadu sedmnácti čtyřikrát (68 znaků) a první prstenec (51 položek). Vnitřní čtvrtý prstenec, kde stojí znaky řady jednou (35 položek; z 17 míst řady má znak patnácti, chybí 169 a 172), a třetí prstenec (31 položek).
+- **Stejně jsou stavěné dobové šifrovací kotouče:** velké kolo pevné, malé otočné ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit), pokus 19).
+
+Co z toho plyne:
+
+- **Točí se jedním kusem.** Třetí a čtvrtý prstenec drží pohromadě. Polohy nalezené dřív točením každého prstence zvlášť se pro jedno kolo navzájem vylučují: zobáček čtvrtého prstence a zobáčky třetího chtějí natočení, která leží nejmíň 34,5° od sebe.
+- **Rozhraní kol je řada a třetí prstenec.** Leží hned vedle sebe přes řez. Točením se mění jen to, které slovo nebo která dvojice značek třetího prstence stojí pod kterým znakem řady.
+- **Co stojí nad čím uvnitř jednoho kola, se točením nemění.** Vnitřní kolo je pevná tabulka: položka čtvrtého prstence a to, co nad ní má třetí. Celá je na pracovní stránce u pokusu 20.
+
+Co je zkoušené:
+
+- **Vnitřní kolo otáčené vcelku dokola,** a u každé polohy počet položek, které stojí na jednom paprsku proti stejné položce vnějšího kola. Nakreslená poloha jich má pět, obvyklá tři, nejlepší osm. Žádná poloha nevyskočí.
+- **Meze.** Je to pohled bez zasazené kontroly a počítá jen stejné proti stejnému; u dvou abeced, z nichž jedna je přeházená, to nemusí být to pravé. Že kruhy v kresbě jsou kola pomůcky, je čtení kresby.
+
+Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
+
+**Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
 
 ## List naproti kolu: f66r
 
