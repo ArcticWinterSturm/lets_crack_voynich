@@ -20,8 +20,8 @@ import math
 import f57v_reading as reading
 import f66r_along_rings as along
 import f57v_turntable as turntable
-import f66r_line_decoding as decoding
 import f57v_virtual_wheel as virtual
+import f66r_line_decoding as decoding
 import theory_page_figures as figures
 import f66r_signs_under_numbers as under
 from PIL import Image

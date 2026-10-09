@@ -88,3 +88,8 @@
   all signs under the numbers of one quarter, ring 4: as written 4; dealt again 2.45 on average, as many or more in 343 of 2000
   two signs under the same number in different quarters: as written 6; dealt again 3.23 on average, as many or more in 28 of 2000
   two signs under the same number in opposite quarters: as written 4; dealt again 1.57 on average, as many or more in 64 of 2000
+
+== the same with the signs dealt again only inside their paragraph, 2000 times ==
+  all signs under the numbers of one quarter, ring 4: as written 4; dealt again 2.23 on average, as many or more in 256 of 2000
+  two signs under the same number in different quarters: as written 6; dealt again 3.58 on average, as many or more in 38 of 2000
+  two signs under the same number in opposite quarters: as written 4; dealt again 1.72 on average, as many or more in 67 of 2000

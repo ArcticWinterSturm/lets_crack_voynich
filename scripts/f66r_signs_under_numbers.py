@@ -20,7 +20,9 @@ Places    The same count for every sign of the row taken by itself, numbered or 
           count as one; f and p of the ninth place apart).
 Turned    The counts with ring 4 turned to each of the other PLACES - 1 places of the row. If the wheel is
           meant as drawn, the drawn place should give more than the others.
-Dealt     The counts with the signs of the leaf dealt again among its lines, DEALS times (seed SEED).
+Dealt     The counts with the signs of the leaf dealt again among its lines, DEALS times (seed SEED); and
+          the same dealt only among the lines of one paragraph (the leaf has five), which keeps what kind
+          of signs each paragraph has.
 
 The measures were chosen after looking at the leaf, so the checks say how easy each is to get, not how likely
 the reading is. 169 of the leaf is 169v of the row, 195 is taken as a numbered sign, a doubted r of the wheel
@@ -34,11 +36,12 @@ from __future__ import annotations
 
 import random
 import itertools
+import f66r_figure as leaf
 import f57v_reading as reading
 import f66r_along_rings as along
 import f57v_turntable as turntable
-import f66r_line_decoding as decoding
 import f57v_virtual_wheel as virtual
+import f66r_line_decoding as decoding
 from lines import GLYPHS
 
 ROW = virtual.ROW
@@ -107,6 +110,15 @@ def main() -> None:
     print(f"== the counts with the signs of the leaf dealt again among its lines, {DEALS} times ==")
     inner, every = settings[0]
     deals = [deal(blocks, random.Random(SEED + number)) for number in range(DEALS)]
+    for said, count in measures:
+        real = count(blocks, inner, every)
+        dealt = [count(again, inner, every) for again in deals]
+        print(f"  {said}: as written {real}; dealt again {sum(dealt) / DEALS:.2f} on average, as many or more in {sum(found >= real for found in dealt)} of {DEALS}")
+    print()
+
+    print(f"== the same with the signs dealt again only inside their paragraph, {DEALS} times ==")
+    paragraphs = paragraphs_of_signs()
+    deals = [deal(blocks, random.Random(SEED + number), paragraphs) for number in range(DEALS)]
     for said, count in measures:
         real = count(blocks, inner, every)
         dealt = [count(again, inner, every) for again in deals]
@@ -204,9 +216,35 @@ def turned_by(wheel: virtual.Wheel, places: int) -> virtual.Wheel:
     return turned
 
 
-def deal(blocks: Blocks, rng: random.Random) -> Blocks:
+def paragraphs_of_signs() -> list[int]:
+    """
+    For every sign of the column, in order, the paragraph of the leaf its line belongs to; a sign without a
+    line goes with the line before it.
+    """
+    ends = leaf.paragraph_ends()
+    paragraphs, paragraph = [], 0
+    for block in decoding.blocks_of_leaf():
+        for line in block.lines:
+            paragraphs.append(paragraph)
+            paragraph += line.locus in ends
+
+    return paragraphs
+
+
+def deal(blocks: Blocks, rng: random.Random, paragraphs: list[int] | None = None) -> Blocks:
+    """
+    The words of the column with the signs dealt again among the lines; with the paragraphs of the signs
+    given, only among the lines of the same paragraph.
+    """
     signs = [sign for _, group in blocks for sign in group]
-    rng.shuffle(signs)
+    groups = paragraphs or [0] * len(signs)
+    for paragraph in set(groups):
+        places = [place for place, group in enumerate(groups) if group == paragraph]
+        moved = [signs[place] for place in places]
+        rng.shuffle(moved)
+        for place, sign in zip(places, moved):
+            signs[place] = sign
+
     dealt, at = [], 0
     for word, group in blocks:
         dealt.append((word, signs[at : at + len(group)]))

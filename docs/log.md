@@ -4485,3 +4485,4 @@ RemoteFox chtěl na stránce popis, jak Alberti funguje, co píše a co z toho m
 - → pravidlo „stejné číslo v jiné čtvrtině“ z náhody vyčnívá (míra volená po pohledu na list; tři ze čtyř slov naproti stojí na dvojici `y` a `o`); `f` a `p` po odstavcích je věc listu f66r, ne knihy
 - dodatek: totéž pro každý znak řady zvlášť (oddíl Places výpisu): u `171` šest slov (čtyři naproti), u `r` (dvě místa řady) dvě, u `d` jedno, u ostatních čtrnácti žádné; pod `171` stojí sedm různých znaků (`k`, `l`, `o`, `r`, `s`, `sh`, `y`)
 - hypotéza zapsaná na stránce v zeleném rámečku: `171` je index (Albertiho druhý způsob) a znak před řádkem říká čtvrtinu (`s` první, `y` druhou, `sh` třetí, `l` nebo `o` čtvrtou); co se s řádkem ve čtvrtině dělá, neplyne
+- dodatek: znaky rozdané jen mezi řádky téhož odstavce (drží, jaké znaky který odstavec má): šest slov a víc 38krát z 2000 (průměr 3,58), čtyři naproti 67krát (průměr 1,72)
