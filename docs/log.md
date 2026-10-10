@@ -4727,3 +4727,14 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - → pokus 21 v kapitole „Kolo je dešifrovací pomůcka“; obrázek `images/teorie/f57v_srovnane_y_o.jpg`
 - oprava téhož dne: RemoteFox to tak nedělal („já to nedělal z té tabulky, otáčel jsem disk“; snímek otočného kola): první `o` 4. prstence (300,6°) pod `y` první čtvrtiny řady (29,6°), vnitřní kolo o 89,0°; slovo řádku bez přidaného začátku se najde na 3. prstenci a čte se znak řady nad ním; druhé `daiin` leží pod `x` `k`, `otey` pod `o` `l`, `ofchey` pod `r` `v` `x`, `shes` pod `k` `m`; celý seznam ve výpisu, obrázek `images/teorie/f57v_o_pod_y.jpg`
 - položek 3. prstence pod znakem řady, kterým začínají, při 89,0°: 4 (`otey`, `dkedar`, `x`, `dal`); přes 720 poloh medián 3, 95 % 5, nejvíc 7 (ve scratchpadu)
+
+### Znak před řádkem jako nastavení dvou kol, a řádek jako úsek prstence (`scripts/f66r_setting_by_sign.py`, `scripts/f66r_ring_stretch_of_line.py`; relace voynich-f0, 10. 10. 2026; RemoteFox: „rozděl si to do tabulek a crackuj, odpočítej po znacích, různé hypotézy normalizace… je aiin jeden znak nebo jedno slovo? hraj si“)
+
+- řádky: 32, prvních 13 z přepisu RemoteFox (`papir_prepis.txt`), zbytek čtení projektu; 26 má znak, který stojí v řadě
+- nastavení: značka vnitřního kola (první `o` 4. prstence, `v` 4. prstence, `v` 3. prstence) pod znakem řádku v řadě, čtvrtina 1 až 4; směr 4. prstenec → řada a řada → 4. prstenec; místo první od značky / další po směru hodin po slovech / po řádku; jak je psáno / `a` s čárkami a koncem jako jeden znak: 144 způsobů
+- míra: index koincidence výstupu slitého přes všechny řádky; nula: znaky rozdané mezi řádky znovu, 300krát; kontrola: zasazený list (znaky řady s četností 1/pořadí zapsané přes kola při nastavení znaku řádku), 100 rozdání
+- skutečný list: nejmenší podíl rozdání se stejně vysokým indexem 19,7 %, žádný způsob pod 5 %; index 0,061 až 0,118
+- zasazený list poznán (podíl nejvýš 5 %): 72 ze 72 ve směru 4. prstenec → řada, 49 ze 72 opačně
+- úsek prstence v řádku (slovo prstence celé ve slově řádku, nejvýš jedna změna ze čtyř glyfů; běh slov po pořádku, po směru i proti; nula: slova prstence rozdaná po svých místech, 200krát), sloučené čtení: řádek 1 a 3. prstenec, běh 6,4, 0 z 200 (`daiin` `otey` `ofchey` `shes` `okeeod`); řádek 14 a 3. prstenec, běh 3,4, 0 z 200 (`daiin` `otal` `daro` `daiin`); jak je psáno: řádek 1 a 1. prstenec (`daiir` `otey` `dshdy` `dkals`), 0 z 200, řádek 8 a 1. prstenec 1,0 %; s `aiin` jako jedním znakem jen řádek 1
+- ve scratchpadu: po sloučení má slova 3. prstenec `otey`, `okeeod`, `daiin`, `otal` v sobě většina řádků bez ohledu na znak
+- → pokus 22 v kapitole „Kolo je dešifrovací pomůcka“

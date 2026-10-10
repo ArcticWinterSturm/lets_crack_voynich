@@ -1,0 +1,147 @@
+26 lines with a sign of the row; 30 signs alone on ring 4
+
+direction        mark                    quarter  reading          form                                       signs out   index  dealt as high   planted
+ring 4 to row    the v of ring 4         4        first            as written                                       628  0.0777          19.7%      0.0%
+row to ring 4    the v of ring 3         3        walking by line  merged, a with its strokes as one sign           306  0.0793          20.7%     80.0%
+ring 4 to row    the v of ring 4         4        first            merged, a with its strokes as one sign           559  0.0791          22.0%      0.0%
+row to ring 4    the first o of ring 4   1        walking by line  as written                                       341  0.0925          26.3%     54.0%
+row to ring 4    the first o of ring 4   1        walking by line  merged, a with its strokes as one sign           299  0.0905          26.3%     91.0%
+ring 4 to row    the v of ring 4         2        walking by word  merged, a with its strokes as one sign           591  0.0721          27.3%      0.0%
+row to ring 4    the v of ring 4         1        walking by word  merged, a with its strokes as one sign           411  0.0863          30.3%      1.0%
+row to ring 4    the first o of ring 4   4        first            merged, a with its strokes as one sign           433  0.1041          33.3%      0.0%
+ring 4 to row    the v of ring 4         4        walking by word  merged, a with its strokes as one sign           574  0.0712          34.3%      0.0%
+row to ring 4    the v of ring 3         1        walking by line  as written                                       294  0.1005          35.0%     96.0%
+row to ring 4    the v of ring 4         4        walking by line  as written                                       355  0.0883          35.3%     71.0%
+row to ring 4    the v of ring 3         3        walking by line  as written                                       344  0.0735          37.7%     66.0%
+row to ring 4    the first o of ring 4   1        first            merged, a with its strokes as one sign           474  0.1121          39.7%      0.0%
+ring 4 to row    the first o of ring 4   2        walking by word  merged, a with its strokes as one sign           587  0.0669          41.3%      0.0%
+row to ring 4    the v of ring 4         3        first            as written                                       451  0.1155          42.7%      0.0%
+row to ring 4    the first o of ring 4   1        walking by word  as written                                       479  0.0916          44.0%      0.0%
+row to ring 4    the v of ring 3         3        first            as written                                       542  0.1060          45.0%      0.0%
+row to ring 4    the first o of ring 4   2        walking by line  merged, a with its strokes as one sign           314  0.0893          46.0%      2.0%
+row to ring 4    the v of ring 4         1        walking by word  as written                                       459  0.0824          46.7%      0.0%
+ring 4 to row    the first o of ring 4   2        first            merged, a with its strokes as one sign           578  0.0693          47.3%      0.0%
+row to ring 4    the v of ring 3         1        walking by line  merged, a with its strokes as one sign           260  0.1020          48.3%    100.0%
+row to ring 4    the first o of ring 4   4        first            as written                                       499  0.0998          49.7%      0.0%
+row to ring 4    the v of ring 3         1        walking by word  as written                                       409  0.0939          49.7%      0.0%
+ring 4 to row    the first o of ring 4   3        walking by word  as written                                       625  0.0657          51.7%      0.0%
+ring 4 to row    the first o of ring 4   1        walking by word  as written                                       656  0.0663          52.7%      0.0%
+row to ring 4    the v of ring 3         2        first            merged, a with its strokes as one sign           407  0.0961          53.0%      0.0%
+row to ring 4    the v of ring 3         4        walking by line  as written                                       316  0.0832          53.0%     72.0%
+row to ring 4    the v of ring 4         3        walking by word  as written                                       494  0.0869          53.0%      0.0%
+ring 4 to row    the first o of ring 4   1        walking by line  as written                                       659  0.0640          53.7%      0.0%
+ring 4 to row    the first o of ring 4   3        first            as written                                       620  0.0682          54.3%      0.0%
+row to ring 4    the first o of ring 4   1        walking by word  merged, a with its strokes as one sign           441  0.0903          54.3%      0.0%
+row to ring 4    the v of ring 4         4        walking by word  as written                                       488  0.0949          55.0%      0.0%
+row to ring 4    the v of ring 3         2        walking by line  merged, a with its strokes as one sign           316  0.0773          55.7%     12.0%
+row to ring 4    the v of ring 4         2        walking by line  as written                                       341  0.0813          55.7%     35.0%
+ring 4 to row    the first o of ring 4   2        first            as written                                       644  0.0691          56.0%      0.0%
+row to ring 4    the first o of ring 4   1        first            as written                                       540  0.1107          56.0%      0.0%
+row to ring 4    the v of ring 4         2        walking by word  as written                                       432  0.0906          57.0%      0.0%
+ring 4 to row    the v of ring 3         3        walking by word  merged, a with its strokes as one sign           546  0.0750          57.7%      0.0%
+ring 4 to row    the v of ring 4         2        walking by line  merged, a with its strokes as one sign           590  0.0688          57.7%      0.0%
+ring 4 to row    the first o of ring 4   3        first            merged, a with its strokes as one sign           548  0.0682          58.7%      0.0%
+ring 4 to row    the v of ring 3         1        walking by line  merged, a with its strokes as one sign           588  0.0660          60.3%      0.0%
+row to ring 4    the first o of ring 4   2        walking by word  merged, a with its strokes as one sign           427  0.0894          60.3%      0.0%
+row to ring 4    the v of ring 3         4        walking by word  as written                                       455  0.0749          60.3%      0.0%
+ring 4 to row    the v of ring 4         2        first            merged, a with its strokes as one sign           598  0.0754          61.0%      0.0%
+ring 4 to row    the v of ring 4         3        walking by word  as written                                       657  0.0668          61.0%      0.0%
+row to ring 4    the v of ring 3         4        walking by line  merged, a with its strokes as one sign           279  0.0809          61.0%     83.0%
+row to ring 4    the v of ring 4         4        first            merged, a with its strokes as one sign           443  0.0977          61.3%      0.0%
+ring 4 to row    the first o of ring 4   3        walking by line  as written                                       640  0.0652          61.7%      0.0%
+ring 4 to row    the v of ring 3         3        walking by word  as written                                       629  0.0694          61.7%      0.0%
+row to ring 4    the v of ring 4         3        first            merged, a with its strokes as one sign           397  0.1158          61.7%      0.0%
+row to ring 4    the v of ring 4         4        first            as written                                       507  0.0991          62.3%      0.0%
+row to ring 4    the v of ring 4         4        walking by word  merged, a with its strokes as one sign           440  0.0973          63.7%      0.0%
+ring 4 to row    the v of ring 3         1        walking by line  as written                                       658  0.0643          64.3%      0.0%
+ring 4 to row    the v of ring 4         2        first            as written                                       670  0.0733          65.3%      0.0%
+row to ring 4    the v of ring 3         3        first            merged, a with its strokes as one sign           475  0.1046          66.0%      0.0%
+row to ring 4    the first o of ring 4   2        walking by line  as written                                       353  0.0849          66.7%     29.0%
+ring 4 to row    the v of ring 3         1        first            merged, a with its strokes as one sign           577  0.0872          67.0%      0.0%
+row to ring 4    the first o of ring 4   3        walking by word  merged, a with its strokes as one sign           365  0.0735          67.0%      0.0%
+ring 4 to row    the first o of ring 4   1        walking by line  merged, a with its strokes as one sign           591  0.0645          68.0%      0.0%
+row to ring 4    the first o of ring 4   2        walking by word  as written                                       471  0.0873          68.3%      0.0%
+row to ring 4    the v of ring 3         3        walking by word  as written                                       476  0.0724          69.0%      0.0%
+row to ring 4    the v of ring 4         1        walking by line  as written                                       328  0.0733          69.3%     27.0%
+ring 4 to row    the v of ring 4         3        first            as written                                       664  0.0706          70.0%      0.0%
+row to ring 4    the v of ring 3         4        walking by word  merged, a with its strokes as one sign           400  0.0748          70.7%      1.0%
+ring 4 to row    the first o of ring 4   3        walking by word  merged, a with its strokes as one sign           558  0.0668          71.7%      0.0%
+row to ring 4    the first o of ring 4   3        walking by line  as written                                       304  0.0680          71.7%     91.0%
+row to ring 4    the first o of ring 4   2        first            merged, a with its strokes as one sign           420  0.1003          72.3%      0.0%
+ring 4 to row    the first o of ring 4   2        walking by word  as written                                       656  0.0630          73.0%      0.0%
+ring 4 to row    the v of ring 3         1        walking by word  merged, a with its strokes as one sign           584  0.0675          73.3%      0.0%
+row to ring 4    the v of ring 4         3        walking by word  merged, a with its strokes as one sign           447  0.0821          73.3%      0.0%
+ring 4 to row    the v of ring 3         2        first            merged, a with its strokes as one sign           575  0.0774          74.3%      0.0%
+ring 4 to row    the v of ring 4         1        walking by line  merged, a with its strokes as one sign           579  0.0675          74.7%      0.0%
+ring 4 to row    the v of ring 3         4        walking by word  merged, a with its strokes as one sign           581  0.0664          75.0%      0.0%
+ring 4 to row    the v of ring 4         1        walking by line  as written                                       643  0.0656          75.7%      0.0%
+ring 4 to row    the v of ring 4         2        walking by word  as written                                       657  0.0645          75.7%      0.0%
+row to ring 4    the v of ring 4         2        walking by word  merged, a with its strokes as one sign           376  0.0872          76.0%      0.0%
+row to ring 4    the v of ring 3         2        first            as written                                       474  0.0943          76.3%      0.0%
+ring 4 to row    the first o of ring 4   2        walking by line  merged, a with its strokes as one sign           591  0.0656          76.7%      0.0%
+ring 4 to row    the v of ring 4         4        walking by word  as written                                       643  0.0658          77.0%      0.0%
+row to ring 4    the v of ring 3         1        walking by word  merged, a with its strokes as one sign           360  0.0932          77.0%      0.0%
+ring 4 to row    the v of ring 3         1        first            as written                                       645  0.0838          77.3%      0.0%
+row to ring 4    the first o of ring 4   2        first            as written                                       473  0.0991          77.3%      0.0%
+ring 4 to row    the v of ring 4         3        walking by line  as written                                       659  0.0635          77.7%      0.0%
+ring 4 to row    the first o of ring 4   2        walking by line  as written                                       660  0.0638          78.3%      0.0%
+ring 4 to row    the first o of ring 4   1        first            merged, a with its strokes as one sign           580  0.0747          78.7%      0.0%
+ring 4 to row    the v of ring 3         1        walking by word  as written                                       653  0.0660          79.0%      0.0%
+ring 4 to row    the v of ring 3         3        first            as written                                       635  0.0717          79.3%      0.0%
+ring 4 to row    the v of ring 3         3        walking by line  as written                                       622  0.0680          79.3%      0.0%
+ring 4 to row    the v of ring 3         3        first            merged, a with its strokes as one sign           557  0.0748          79.7%      1.0%
+row to ring 4    the first o of ring 4   3        walking by line  merged, a with its strokes as one sign           284  0.0668          79.7%     16.0%
+ring 4 to row    the v of ring 3         4        first            as written                                       656  0.0730          80.0%      0.0%
+ring 4 to row    the v of ring 4         4        walking by line  merged, a with its strokes as one sign           583  0.0659          80.3%      0.0%
+row to ring 4    the v of ring 4         1        first            merged, a with its strokes as one sign           415  0.1084          80.3%      0.0%
+ring 4 to row    the v of ring 3         4        first            merged, a with its strokes as one sign           583  0.0734          81.7%      0.0%
+ring 4 to row    the v of ring 4         1        walking by word  as written                                       647  0.0679          82.3%      0.0%
+row to ring 4    the v of ring 3         1        first            as written                                       422  0.1013          82.3%      0.0%
+row to ring 4    the v of ring 3         2        walking by line  as written                                       357  0.0756          83.0%     47.0%
+row to ring 4    the v of ring 4         4        walking by line  merged, a with its strokes as one sign           313  0.0829          83.0%     65.0%
+ring 4 to row    the first o of ring 4   1        first            as written                                       646  0.0736          83.3%      0.0%
+row to ring 4    the v of ring 3         3        walking by word  merged, a with its strokes as one sign           438  0.0747          83.3%      0.0%
+ring 4 to row    the v of ring 3         2        first            as written                                       641  0.0745          83.7%      0.0%
+ring 4 to row    the v of ring 3         3        walking by line  merged, a with its strokes as one sign           541  0.0726          83.7%      0.0%
+ring 4 to row    the v of ring 3         2        walking by line  merged, a with its strokes as one sign           573  0.0677          84.0%      0.0%
+ring 4 to row    the v of ring 3         2        walking by word  merged, a with its strokes as one sign           573  0.0687          85.7%      0.0%
+ring 4 to row    the v of ring 4         3        first            merged, a with its strokes as one sign           590  0.0733          85.7%      0.0%
+ring 4 to row    the first o of ring 4   4        walking by line  merged, a with its strokes as one sign           595  0.0626          86.3%      0.0%
+row to ring 4    the v of ring 4         2        first            as written                                       476  0.1185          86.3%      0.0%
+row to ring 4    the v of ring 4         3        walking by line  merged, a with its strokes as one sign           322  0.0793          86.3%     50.0%
+ring 4 to row    the v of ring 4         2        walking by line  as written                                       655  0.0634          86.7%      0.0%
+ring 4 to row    the first o of ring 4   4        walking by word  merged, a with its strokes as one sign           595  0.0656          87.0%      0.0%
+ring 4 to row    the first o of ring 4   3        walking by line  merged, a with its strokes as one sign           572  0.0662          87.3%      0.0%
+row to ring 4    the first o of ring 4   4        walking by line  merged, a with its strokes as one sign           292  0.0873          87.3%     71.0%
+ring 4 to row    the first o of ring 4   4        first            as written                                       661  0.0696          87.7%      0.0%
+row to ring 4    the v of ring 3         4        first            merged, a with its strokes as one sign           415  0.0925          88.0%      0.0%
+row to ring 4    the first o of ring 4   3        walking by word  as written                                       421  0.0673          88.3%      0.0%
+row to ring 4    the first o of ring 4   4        walking by word  merged, a with its strokes as one sign           397  0.0877          88.7%      0.0%
+row to ring 4    the first o of ring 4   4        walking by word  as written                                       460  0.0869          89.0%      1.0%
+row to ring 4    the first o of ring 4   3        first            as written                                       412  0.1035          89.7%      0.0%
+row to ring 4    the v of ring 3         1        first            merged, a with its strokes as one sign           357  0.1038          89.7%      0.0%
+row to ring 4    the v of ring 4         3        walking by line  as written                                       362  0.0803          89.7%     64.0%
+ring 4 to row    the v of ring 4         3        walking by line  merged, a with its strokes as one sign           583  0.0650          90.0%      0.0%
+row to ring 4    the v of ring 3         4        first            as written                                       474  0.0891          90.0%      0.0%
+ring 4 to row    the v of ring 3         4        walking by line  merged, a with its strokes as one sign           583  0.0628          90.7%      0.0%
+row to ring 4    the v of ring 4         2        first            merged, a with its strokes as one sign           402  0.1156          91.7%      0.0%
+ring 4 to row    the v of ring 4         3        walking by word  merged, a with its strokes as one sign           583  0.0683          92.0%      0.0%
+ring 4 to row    the first o of ring 4   1        walking by word  merged, a with its strokes as one sign           587  0.0663          92.3%      0.0%
+ring 4 to row    the first o of ring 4   4        walking by word  as written                                       667  0.0624          92.3%      0.0%
+row to ring 4    the v of ring 3         2        walking by word  merged, a with its strokes as one sign           406  0.0690          93.3%      0.0%
+ring 4 to row    the first o of ring 4   4        first            merged, a with its strokes as one sign           593  0.0700          93.7%      0.0%
+row to ring 4    the v of ring 4         1        first            as written                                       478  0.1093          93.7%      0.0%
+row to ring 4    the v of ring 4         1        walking by line  merged, a with its strokes as one sign           282  0.0676          93.7%     21.0%
+ring 4 to row    the first o of ring 4   4        walking by line  as written                                       667  0.0610          94.0%      0.0%
+ring 4 to row    the v of ring 4         4        walking by line  as written                                       652  0.0630          94.3%      0.0%
+ring 4 to row    the v of ring 4         1        walking by word  merged, a with its strokes as one sign           584  0.0686          95.0%      0.0%
+row to ring 4    the first o of ring 4   3        first            merged, a with its strokes as one sign           371  0.1059          95.0%      0.0%
+ring 4 to row    the v of ring 3         4        walking by word  as written                                       657  0.0642          95.7%      0.0%
+ring 4 to row    the v of ring 3         2        walking by line  as written                                       644  0.0626          96.7%      0.0%
+row to ring 4    the v of ring 3         2        walking by word  as written                                       481  0.0689          97.0%      0.0%
+row to ring 4    the v of ring 4         2        walking by line  merged, a with its strokes as one sign           300  0.0762          98.7%     58.0%
+ring 4 to row    the v of ring 3         2        walking by word  as written                                       644  0.0629          99.0%      0.0%
+ring 4 to row    the v of ring 4         1        first            merged, a with its strokes as one sign           575  0.0793          99.0%      0.0%
+ring 4 to row    the v of ring 4         1        first            as written                                       638  0.0785          99.3%      0.0%
+ring 4 to row    the v of ring 3         4        walking by line  as written                                       659  0.0615          99.7%      0.0%
+row to ring 4    the first o of ring 4   4        walking by line  as written                                       328  0.0813         100.0%     86.0%

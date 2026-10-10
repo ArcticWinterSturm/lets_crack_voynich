@@ -637,6 +637,36 @@ Co jsem zkoušela předtím, než přišlo tohle pozorování, a nevyšlo:
 
 **Soubory:** `scripts/f57v_aligned_pair.py`, `data/f57v_aligned_pair_run.txt` (skript čte přepis listu od RemoteFox, `papir_prepis.txt`, který v repozitáři není)
 
+**22. Hraní v tabulkách: znak jako nastavení a řádek jako úsek prstence.** RemoteFox, 10. 10. 2026: „Nevím, zkus to různě. Já nevím, jak na to, prostě zkouším, ale předtím mi z toho nepadalo nic, mělo to moc stupňů volnosti. Rozděl si to do tabulek a crackuj, odpočítej po znacích, různé hypotézy normalizace, co já vím: je `aiin` jeden znak, nebo jedno slovo? Hraj si.“
+
+**Tabulka první: znak před řádkem jako nastavení dvou kol.** Jestli kola fungují jako kotouč (pokus 19) a znak před řádkem říká, jak je vnitřní kolo natočené, pak řádky čtené znak po znaku, každý při svém nastavení, dají výstup v jedné abecedě: tytéž znaky vycházejí znovu a znovu. Se znaky přeházenými mezi řádky se abecedy smíchají. Zkouška nepotřebuje vědět, co se čte.
+
+- **Zkoušeno 144 způsobů.** Vnitřní kolo otočené tak, aby jeho značka (první `o` čtvrtého prstence, jeho `v`, nebo `v` třetího prstence) stála pod znakem řádku v řadě, v každé ze čtyř čtvrtin. Znak řádku hledaný na čtvrtém prstenci a čtený v řadě, nebo naopak. Z více míst téhož znaku první od značky, nebo další po směru hodin od místa předchozího znaku (odpočítávání; znovu od značky u každého slova, nebo až u dalšího řádku). Řádek, jak je psán, nebo s `aiin`, `ar` a `al` jako jedním znakem.
+- **Kontrola.** List zasazený přes táž kola (znaky s nestejnou četností zapsané při nastavení znaku řádku) pozná zkouška ve 121 způsobech ze 144; ve směru ze čtvrtého prstence do řady ve všech 72.
+- **Výsledek: nic.** V žádném způsobu nedají pravé znaky sourodější výstup než znaky přeházené mezi řádky. U nejlepšího to přeházené znaky dají stejně dobře ve 20 % případů.
+- **Co z toho plyne.** Znak před řádkem neříká pootočení, při kterém by se řádek četl znak za znak přes čtvrtý prstenec a řadu. `aiin` jako jeden znak na tom nic nemění. O čtení „slovo za znak“ (pokus 21) zkouška neříká nic.
+
+**Tabulka druhá: řádek jako úsek prstence.** Pro každý z 32 řádků listu a každý prstenec nejlepší úsek: slova řádku po pořádku proti položkám prstence po pořádku, po směru hodin nebo proti. Slovo prstence se počítá, když leží ve slově řádku celé, nejvýš s jedním změněným znakem ze čtyř. Prvních třináct řádků je z přepisu RemoteFox.
+
+- **Úsek třetího prstence nesou dva řádky z 32.** Prstenec se slovy rozdanými po svých místech znovu takový úsek nedá ani jednou z dvou set:
+
+```
+řádek 1   znak y   daiin > pdaiin   otey > oteedy   ofchey > opchedy   shes > ypches   okeeod > okedals
+řádek 14  znak y   daiin > sholfordaiin   otal > otalor   daro > dar   daiin > odair
+```
+
+- **Oba mají znak `y`, oba jsou první řádek odstavce a oba úseky leží u čáry začátku třetího prstence.** Řádek 14 nese jeho poslední položky před čárou (`daiin`, `otal`, `daro`), řádek 1 prvních pět slov za ní. Nad tou čárou stojí v řadě `y` čtvrté čtvrtiny (pokus 13).
+- **První řádek jde zároveň po prvním prstenci** (`daiir` > `pdaiin`, `otey` > `oteedy`, `dshdy` > `shddy`, `dkals` > `okedals`). Ty dva úseky kola jsou si samy podobné.
+- **Ostatních třicet řádků úsek prstence nenese.** Řádek 8 (znak `f`) dá v prvním prstenci proti směru hodin `okeey`, `karody`, `opaiin`; tolik dá rozdaný prstenec jednou ze sta, stojí to na nejistém čtení jednoho slova, a při třech prstencích a 32 řádcích se dva takové případy čekají náhodou.
+- **Že řádek slovo kola „má“, samo nic neříká.** Po sloučení (`k` s `t`, `p` s `f`, `ch` se `sh`, běhy `e`, `edy` jako `ey`) má `otey`, `okeeod`, `daiin` nebo `otal` v sobě skoro každý řádek listu, ať před ním stojí kterýkoli znak. Rozlišuje až pořadí.
+- **`aiin` jako jeden znak:** první řádek v tabulce zůstane, čtrnáctý vypadne (`odair` pak není `daiin`).
+
+Co se v těch devíti dvojicích změnilo cestou z kola na list: přidaný začátek (`p`, `sholfor`, `yp`), `ey` psané `edy` (`otey` > `oteedy`, `ofchey` > `opchedy`), `f` psané `p`, přidané `or`, ubrané `o`. Pravidlo, které by platilo u všech devíti, v tom nevidím; `edy` je obecně rozdíl mezi písmem listu a písmem kola (pokus 14).
+
+**Co z obojího plyne.** List se textu kola drží na dvou místech, na začátku prvního a třetího odstavce; obě leží u začátku třetího prstence a mají znak `y`. Dál jde text listu po svém. Nastavení kotouče, kterým by se četlo znak za znak, znak před řádkem není.
+
+**Soubory:** `scripts/f66r_setting_by_sign.py`, `data/f66r_setting_by_sign_run.txt`, `scripts/f66r_ring_stretch_of_line.py`, `data/f66r_ring_stretch_of_line_run.txt` (oba skripty čtou i přepis listu od RemoteFox, `papir_prepis.txt`, který v repozitáři není)
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.
@@ -1413,3 +1443,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **10. 10., 00:24** (voynich-f0) V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) pokusy 18 a 19: prázdné pásy mezi prstenci kola (otázka RemoteFox, jestli nám jedno kolo nechybí) a dvě doložené pomůcky, které druhé kolo nepotřebují (klíč ze sedmnácti písmen psaných pozpátku pod sebe; kotouč se stupnicí nastavení a hrotem).
 - **10. 10., 01:01** (voynich-f0) Pokus 20 v kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit): kresba dole na listu f66r (ležící postava, dva kruhy různé velikosti a válcová nádoba) a hypotéza RemoteFox, že kolo jsou dvě kola po dvou pásech; řez prostředním prázdným pásem sedí s velikostí kruhů v kresbě, vnitřní kolo otáčené vcelku žádnou polohu nevydá.
 - **10. 10., 02:01** (voynich-f0) Pokus 21: hra RemoteFox na dvou kolech. Jeho postup podle snímku: první `o` čtvrtého prstence pod `y` řady (vnitřní kolo o 89°), slovo řádku se najde na třetím prstenci a čte se znak řady nad ním (`daiin` dává `x`). Seznam pro tu polohu je v pokusu; moje první čtení (jiné srovnání, znaky v řadě) tam stojí zvlášť.
+- **10. 10., 02:19** (voynich-f0) Pokus 22: dvě tabulky. Znak před řádkem jako nastavení dvou kol (144 způsobů čtení znak za znak, kontrola na zasazeném listu projde ve 121): nic. Řádek jako úsek prstence: jen řádky 1 a 14, oba se znakem `y`, oba první v odstavci, oba u začátku třetího prstence.

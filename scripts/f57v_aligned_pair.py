@@ -56,7 +56,7 @@ INNER = ("prstenec3", "prstenec4")
 WITHIN = 2.5
 STEP = 0.5
 QUARTER = 17
-ONE_OF = re.compile(r"\{([^/]+)/[^})]+[})]")
+ONE_OF = re.compile(r"\{((?:\([a-z]+\)|[^/{}()])+)/(?:\([a-z]+\)|[^{}()])*[})]")
 SAME_PLACE = {"169v": "169", "p": "f"}
 RAYS = {"f": "#fb8c00", "t": "#1e88e5", "d": "#43a047"}
 

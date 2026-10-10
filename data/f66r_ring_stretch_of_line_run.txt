@@ -1,0 +1,21 @@
+32 lines; the first 13 from the transcript of RemoteFox
+
+===== as written =====
+  line  1  sign y    1. prstenec  run  1.6  dealt rings as good  0.0%   starts at 108.1°, 12.9° from the sign in the row
+        daiir > pdaiin;  otey > oteedy;  dshdy > shddy;  dkals > okedals
+  line  8  sign f    1. prstenec  run  3.4  dealt rings as good  1.0%   starts at 205.8°, 30.6° from the sign in the row
+        okeey > tocpheey;  karody > kaody;  opaiin > qopaiin
+  lines with a run that a dealt ring gives in at most 2%: 2 of 32; chance alone gives about 1.9 such runs over the three rings
+
+===== merged =====
+  line  1  sign y    3. prstenec  run  6.4  dealt rings as good  0.0%   starts at 310.2°, 19.2° from the sign in the row
+        daiin > pdaiin;  otey > oteedy;  ofchey > opchedy;  shes > ypches;  okeeod > okedals
+  line 14  sign y    3. prstenec  run  3.4  dealt rings as good  0.0%   starts at 247.8°, 40.7° from the sign in the row
+        daiin > sholfordaiin;  otal > otalor;  daro > dar;  daiin > odair
+  lines with a run that a dealt ring gives in at most 2%: 2 of 32; chance alone gives about 1.9 such runs over the three rings
+
+===== merged, a with its strokes as one sign =====
+  line  1  sign y    3. prstenec  run  5.6  dealt rings as good  0.0%   starts at 310.2°, 19.2° from the sign in the row
+        daiin > pdaiin;  otey > oteedy;  ofchey > opchedy;  shes > ypches;  okeeod > okedals
+  lines with a run that a dealt ring gives in at most 2%: 1 of 32; chance alone gives about 1.9 such runs over the three rings
+
