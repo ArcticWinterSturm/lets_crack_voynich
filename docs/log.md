@@ -4747,3 +4747,4 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - nekreslené skupiny značek dnešního čtení: 1 `sh`, 1 `v`, 1 `vs ar`, 3 `@172;`, 3 `k`, 3 `sh`, 3 `v`, 3 `vo`, 3 `x`, 3 `yf`
 - stránka analýzy kola: v tabulce hypotéz u deváté `l m` (měřeno jako `l g`, I76); věta o čáře na začátku je nadpis čtvrté úrovně se sbaleným obrázkem; kapitola „Hypotézy k ověření“ přesunutá na konec souboru, kotva stejná
 - beze změny: `images/znacky/f57v_dvojice.jpg` (skript `f57v_mark_pairs.py` čte tabulku přepisu, měření I37) má `l g` dál
+- oddíl „Poznámka k hypotézám 3 a 4“ přesunutý z konce stránky do kapitoly „Prstence 1 a 3: rewrite rules“ za „Dva příklady pravidla“ (RemoteFox: „tohle dává smysl u těch rewrite rules“); kotva stejná, z řádku 4 tabulky hypotéz na něj vede odkaz
