@@ -1,0 +1,92 @@
+hands 123: the first word of a line (not of a paragraph), the start by the first glyph of the rest
+   before k    (1048): qo 37%, nic 22%, y 20%, o 20%, d 0%, s 0%
+   before ch   ( 832): nic 36%, y 28%, d 26%, o 5%, s 5%, qo 0%
+   before a    ( 516): d 57%, s 33%, o 5%, nic 2%, qo 2%, y 2%
+   before o    ( 238): s 69%, d 18%, y 6%, q 5%, o 1%, qo 0%
+   before l    ( 182): o 53%, nic 34%, qo 12%, d 2%
+   before r    (  64): o 70%, nic 16%, qo 12%, y 2%
+   before p    (  50): nic 90%, qo 4%, y 4%, o 2%
+   before d    (  49): o 47%, y 39%, qo 12%, d 2%
+   before e    (  44): o 48%, qo 23%, d 14%, q 9%, nic 5%, y 2%
+   before ckh  (  30): nic 33%, o 27%, qo 20%, y 17%, q 3%
+   before y    (  22): o 41%, d 41%, s 18%
+   before s    (  10): o 50%, y 40%, d 10%
+   before q    (   5): o 60%, qo 20%, s 20%
+   before c    (   4): nic 75%, o 25%
+the first word of a paragraph
+   before p    ( 355): nic 98%, o 1%, qo 1%, y 1%
+   before k    ( 268): nic 85%, qo 8%, o 6%, q 0%, y 0%
+   before ch   (  15): nic 47%, y 27%, d 13%, qo 7%, o 7%
+   before a    (  13): d 54%, s 31%, qo 15%
+   before o    (  12): s 67%, d 25%, y 8%
+   before l    (   8): o 50%, nic 25%, d 12%, qo 12%
+   before cph  (   5): nic 80%, qo 20%
+   before d    (   3): o 33%, y 33%, qo 33%
+
+ring 1
+   after mark v         saly       start s   before a   | seam --    0% (-) | line start ne   33% (d 57%, s 33%, o 5%)
+   after word saly      soeos      start s   before o   | seam ne   37% (d 50%, s 37%) | line start ANO  69% (s 69%, d 18%, y 6%)
+   after mark ar        okees      start o   before k   | seam ANO  58% (o 58%, qo 18%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after mark d         soefchees  start s   before o   | seam --   50% (s 50%, o 25%) | line start ANO  69% (s 69%, d 18%, y 6%)
+   after mark m         sos        start s   before o   | seam ANO  43% (s 43%, d 43%) | line start ANO  69% (s 69%, d 18%, y 6%)
+   after word sos       okey       start o   before k   | seam ANO  51% (o 51%, y 26%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word okey      defo       start d   before e   | seam ne   10% (qo 43%, q 24%) | line start ne   14% (o 48%, qo 23%, d 14%)
+   after mark o         rkedam     start nic before r   | seam ANO  85% (nic 85%, o 14%) | line start ne   16% (o 70%, nic 16%, qo 12%)
+   after mark sh        ofol       start o   before p   | seam --   50% (o 50%, nic 50%) | line start ne    2% (nic 90%, qo 4%, y 4%)
+   after word ofol      sar        start s   before a   | seam ne    9% (d 61%, nic 28%) | line start ne   33% (d 57%, s 33%, o 5%)
+   after word sar       ddal       start d   before d   | seam ne    1% (o 76%, qo 12%) | line start ne    2% (o 47%, y 39%, qo 12%)
+   after word ddal      yty        start y   before k   | seam ne    7% (nic 36%, o 34%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after mark y         daiir      start d   before a   | seam ANO  72% (d 72%, s 16%) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after word daiir     otey       start o   before k   | seam ANO  58% (o 58%, qo 18%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word otey      dshdy      start d   before ch  | seam ne    3% (nic 93%, d 3%) | line start ne   26% (nic 36%, y 28%, d 26%)
+   after word dshdy     dkals      start d   before k   | seam ne    0% (qo 51%, o 28%) | line start ne    0% (qo 37%, nic 22%, y 20%)
+   after word dkals     oty        start o   before k   | seam ANO  51% (o 51%, y 26%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word oty       pchchy     start nic before p   | seam ne   28% (o 35%, qo 30%) | line start ANO  90% (nic 90%, qo 4%, y 4%)
+   after mark r         opaiin     start o   before p   | seam ANO  59% (o 59%, qo 16%) | line start ne    2% (nic 90%, qo 4%, y 4%)
+   after word opaiin    dal        start d   before a   | seam ANO  49% (d 49%, nic 43%) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after word dal       karody     start nic before k   | seam ANO  36% (nic 36%, o 34%) | line start ne   22% (qo 37%, nic 22%, y 20%)
+   after mark r         okeey      start o   before k   | seam ANO  58% (o 58%, qo 18%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word okeey     daram      start d   before a   | seam ANO  72% (d 72%, s 16%) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after word daram     qokar      start qo  before k   | seam ne   22% (o 60%, qo 22%) | line start ANO  37% (qo 37%, nic 22%, y 20%)
+   after word qokar     okal       start o   before k   | seam ANO  58% (o 58%, qo 18%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word okal      okal       start o   before k   | seam ne   34% (nic 36%, o 34%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after mark l         shkeal     start nic before ch  | seam ANO  95% (nic 95%, d 2%) | line start ANO  36% (nic 36%, y 28%, d 26%)
+   after word shkeal    dydas      start d   before y   | seam ANO  92% (d 92%, s 6%) | line start ne   41% (o 41%, d 41%, s 18%)
+   after mark k         sher       start nic before ch  | seam ANO  98% (nic 98%, o 2%) | line start ANO  36% (nic 36%, y 28%, d 26%)
+   after word sher      saiin      start s   before a   | seam ne    2% (nic 82%, d 14%) | line start ne   33% (d 57%, s 33%, o 5%)
+
+ring 3
+   after mark v         daiin      start d   before a   | seam --    0% (-) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after word daiin     otey       start o   before k   | seam ANO  62% (o 62%, qo 22%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word otey      ofchey     start o   before p   | seam ANO  35% (o 35%, qo 30%) | line start ne    2% (nic 90%, qo 4%, y 4%)
+   after word ofchey    shes       start nic before ch  | seam ANO  93% (nic 93%, d 3%) | line start ANO  36% (nic 36%, y 28%, d 26%)
+   after mark d         okeeod     start o   before k   | seam ne   30% (qo 44%, o 30%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after mark o         lkeeol     start nic before l   | seam ANO  87% (nic 87%, o 9%) | line start ne   34% (o 53%, nic 34%, qo 12%)
+   after word lkeeol    dkedar     start d   before k   | seam ne    0% (nic 36%, o 34%) | line start ne    0% (qo 37%, nic 22%, y 20%)
+   after mark yf        aros       start nic before a   | seam ANO  60% (nic 60%, d 40%) | line start ne    2% (d 57%, s 33%, o 5%)
+   after mark y         chedaiin   start nic before ch  | seam ANO  93% (nic 93%, d 3%) | line start ANO  36% (nic 36%, y 28%, d 26%)
+   after mark k         eeety      start nic before e   | seam --  100% (nic 100%) | line start ne    5% (o 48%, qo 23%, d 14%)
+   after mark x         deeodal    start d   before e   | seam --    0% (-) | line start ne   14% (o 48%, qo 23%, d 14%)
+   after mark vo        tchor      start nic before k   | seam ANO  58% (nic 58%, qo 17%) | line start ne   22% (qo 37%, nic 22%, y 20%)
+   after mark sh        kedar      start nic before k   | seam ne   21% (o 43%, y 21%) | line start ne   22% (qo 37%, nic 22%, y 20%)
+   after word kedar     dal        start d   before a   | seam ne   14% (nic 82%, d 14%) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after mark 172       daiin      start d   before a   | seam --    0% (-) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after word daiin     aiin       start nic before a   | seam ne   43% (d 49%, nic 43%) | line start ne    2% (d 57%, s 33%, o 5%)
+   after word aiin      otal       start o   before k   | seam ANO  62% (o 62%, qo 22%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word otal      daro       start d   before a   | seam ANO  61% (d 61%, nic 28%) | line start ANO  57% (d 57%, s 33%, o 5%)
+
+ring 4
+   after mark m         aiin       start nic before a   | seam ne   28% (d 52%, nic 28%) | line start ne    2% (d 57%, s 33%, o 5%)
+   after mark 171       ar         start nic before a   | seam --    0% (-) | line start ne    2% (d 57%, s 33%, o 5%)
+   after mark y         dar        start d   before a   | seam ANO  72% (d 72%, s 16%) | line start ANO  57% (d 57%, s 33%, o 5%)
+   after word dar       teodar     start nic before k   | seam ne    8% (o 58%, qo 18%) | line start ne   22% (qo 37%, nic 22%, y 20%)
+   after word teodar    otodal     start o   before k   | seam ANO  58% (o 58%, qo 18%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+   after word otodal    sheky      start nic before ch  | seam ANO  95% (nic 95%, d 2%) | line start ANO  36% (nic 36%, y 28%, d 26%)
+   after word sheky     oteeody    start o   before k   | seam ne   28% (qo 51%, o 28%) | line start ne   20% (qo 37%, nic 22%, y 20%)
+
+ring 1, word after a mark: seam fits 8 of 8; line-start form fits 5 of 11; one of the two 9 of 11
+ring 1, word after a word: seam fits 8 of 19; line-start form fits 5 of 19; one of the two 11 of 19
+ring 3, word after a mark: seam fits 4 of 6; line-start form fits 3 of 10; one of the two 6 of 10
+ring 3, word after a word: seam fits 5 of 8; line-start form fits 3 of 8; one of the two 6 of 8
+ring 4, word after a mark: seam fits 1 of 2; line-start form fits 1 of 3; one of the two 1 of 3
+ring 4, word after a word: seam fits 2 of 4; line-start form fits 1 of 4; one of the two 2 of 4

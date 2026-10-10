@@ -1,0 +1,33 @@
+circles with p or f, the places of those words (place/length):
+   f70r2.17    32 words: 6:shopcho 13:farar 24:opaiir
+   f71v.1      36 words: 2:parar 23:chpchy 24:cpar
+   f72v1.1     40 words: 5:chpaly 31:opsheytey 32:opairaly
+   f72v1.22    21 words: 4:topar 6:ofaral 8:ofalar 10:chpar 14:opcheolfy 15:opar 17:otolopaiin 19:chepchy
+   f73r.22     25 words: 4:opaiin 9:chopchedy 19:oparchey
+   f73v.5      35 words: 4:qopchey 5:opaiin 7:dpy 23:opchey 26:chfaikchy 34:ykaipy
+   f85r2.1     35 words: 3:opaees 9:chepaiin 12:opaiin 14:qopchas 25:olfor 34:opaiin 35:chcphdar
+   fRos.87     32 words: 19:chfol 28:ofchdor 32:chekolkoiph
+   fRos.94     36 words: 22:chepar 25:opchdar 32:opor 36:afalairidy
+   f86v4.1     37 words: 1:opos 6:cheepchdy 7:lpchedy 11:qopcher 16:pcheodar 20:opchsey 22:chcphhy 29:cheefar 35:ofor
+   f86v4.4     34 words: 1:pchedar 3:ocpor 12:opchedy 27:pchdeedy 33:pol
+
+place from the start of the ring: words with p or f / words (share)
+    1    3 / 59   0.051
+    2    2 / 59   0.034
+    3    3 / 59   0.051
+    4    5 / 59   0.085
+    5    3 / 59   0.051
+    6    3 / 59   0.051
+    7    2 / 59   0.034
+    8    3 / 59   0.051
+    9    3 / 59   0.051
+   10    2 / 59   0.034
+   11    2 / 59   0.034
+   12    3 / 59   0.051
+   13+  53 / 1271 0.042
+tenth of the ring: 10/228  10/194  8/201  10/192  7/191  7/204  10/201  9/192  4/203  12/173
+
+wheel f57v: items with p or f by their number in the ring (words and marks)
+   ring1: 9/51 soefchees (3 deg), 14/51 defo (33 deg), 15/51 f (39 deg), 19/51 ofol (64 deg), 30/51 pchchy (152 deg), 33/51 opaiin (170 deg)
+   ring3: 3/31 ofchey (336 deg), 12/31 yf (71 deg)
+   ring4: 10/35 f (17 deg)

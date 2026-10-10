@@ -1,0 +1,64 @@
+ring 4: o v l r m aiin d 170 c f s y l k x l r 171 ar o r y t l s d y dar teodar otodal sheky oteeody x s l
+
+(1) the words of ring 4; for each way of taking the end: the end, paragraph table, circle table
+   aiin     (start nic, before a; first glyph at 339.0°)
+      before  m        end -m    paragraph ne   28% (top d, 29) | circle --    0% (top -, 4)
+      two     r        end -r    paragraph ANO  82% (top nic, 1099) | circle ANO  84% (top nic, 127)
+      cell    oteeody  end -y    paragraph ne   10% (top d, 1057) | circle ne   14% (top d, 96)
+      after   d        end -d    paragraph ANO  80% (top nic, 81) | circle --    0% (top -, 3)
+      row     k        end -k    paragraph ANO  40% (top nic, 25) | circle --    0% (top -, 1)
+      ring3   ofchey   end -y    paragraph ne   10% (top d, 1057) | circle ne   14% (top d, 96)
+   dar      (start d, before a; first glyph at 162.6°)
+      before  y        end -y    paragraph ANO  72% (top d, 1057) | circle ANO  68% (top d, 96)
+      two     d        end -d    paragraph ne   16% (top nic, 81) | circle --    0% (top -, 3)
+      cell    ar       end -r    paragraph ne   14% (top nic, 1099) | circle ne   14% (top nic, 127)
+      after   teodar   end -r    paragraph ne   14% (top nic, 1099) | circle ne   14% (top nic, 127)
+      row     x        end -x    paragraph --    0% (top -, 0) | circle --    0% (top -, 0)
+      ring3   deeodal  end -l    paragraph ANO  61% (top d, 618) | circle ne   34% (top nic, 62)
+   teodar   (start nic, before k; first glyph at 177.1°)
+      before  dar      end -r    paragraph ne    8% (top o, 941) | circle ne    2% (top o, 105)
+      two     y        end -y    paragraph ne   16% (top qo, 5140) | circle ne   10% (top o, 359)
+      cell    o        end -o    paragraph ANO  58% (top nic, 206) | circle ANO  38% (top nic, 34)
+      after   otodal   end -l    paragraph ANO  36% (top nic, 1126) | circle ne    7% (top o, 107)
+      row     p        end -p    paragraph --    0% (top -, 4) | circle --    0% (top -, 0)
+      ring3   vo       end -o    paragraph ANO  58% (top nic, 206) | circle ANO  38% (top nic, 34)
+   otodal   (start o, before k; first glyph at 204.5°)
+      before  teodar   end -r    paragraph ANO  58% (top o, 941) | circle ANO  79% (top o, 105)
+      two     dar      end -r    paragraph ANO  58% (top o, 941) | circle ANO  79% (top o, 105)
+      cell    r        end -r    paragraph ANO  58% (top o, 941) | circle ANO  79% (top o, 105)
+      after   sheky    end -y    paragraph ne   28% (top qo, 5140) | circle ANO  75% (top o, 359)
+      row     -
+      ring3   -
+   sheky    (start nic, before ch; first glyph at 230.7°)
+      before  otodal   end -l    paragraph ANO  95% (top nic, 1445) | circle ANO  99% (top nic, 94)
+      two     teodar   end -r    paragraph ANO  97% (top nic, 1560) | circle ANO  92% (top nic, 106)
+      cell    y        end -y    paragraph ANO  93% (top nic, 2128) | circle ANO  94% (top nic, 235)
+      after   oteeody  end -y    paragraph ANO  93% (top nic, 2128) | circle ANO  94% (top nic, 235)
+      row     r        end -r    paragraph ANO  97% (top nic, 1560) | circle ANO  92% (top nic, 106)
+      ring3   dal      end -l    paragraph ANO  95% (top nic, 1445) | circle ANO  99% (top nic, 94)
+   oteeody  (start o, before k; first glyph at 250.2°)
+      before  sheky    end -y    paragraph ne   28% (top qo, 5140) | circle ANO  75% (top o, 359)
+      two     otodal   end -l    paragraph ne   34% (top nic, 1126) | circle ANO  79% (top o, 107)
+      cell    t        end -k    paragraph ANO  66% (top o, 35) | circle --    0% (top -, 1)
+      after   x        end -x    paragraph --    0% (top -, 0) | circle --    0% (top -, 0)
+      row     m        end -m    paragraph ANO  60% (top o, 77) | circle ANO 100% (top o, 11)
+      ring3   daiin    end -n    paragraph ANO  62% (top o, 1357) | circle ANO  88% (top o, 92)
+
+   end from before : paragraph table 3 of 6; circle table 4 of 5
+   end from two    : paragraph table 3 of 6; circle table 4 of 5
+   end from cell   : paragraph table 4 of 6; circle table 3 of 5
+   end from after  : paragraph table 3 of 5; circle table 2 of 4
+   end from row    : paragraph table 3 of 3; circle table 2 of 2
+   end from ring3  : paragraph table 4 of 5; circle table 3 of 5
+
+(2) the items of ring 4 as a chain of seams (end of the item, first glyph of the other item)
+   clockwise, the next item: strong seams 6, against 7 (difference -1); dealt anew: difference -5.50 on average, at least the real one in 297 of 3000
+      l>r 0.7x  m>aiin 0.5x  f>s 0.0x  s>y 1.9x  y>l 1.6x  l>k 1.7x  l>r 0.7x  o>r 5.9x  t>l 1.7x  s>d 0.5x  d>y 2.3x  dar>teodar 0.3x  s>l 0.5x
+   against the clock, the item before: strong seams 5, against 8 (difference -3); dealt anew: difference -5.60 on average, at least the real one in 761 of 3000
+      o>l 3.0x  r>l 0.3x  m>r 0.0x  d>aiin 2.4x  s>f 0.4x  k>l 1.7x  r>l 0.3x  l>t 1.7x  s>l 0.5x  d>s 0.6x  teodar>dar 0.5x  otodal>teodar 1.7x  oteeody>sheky 0.7x
+   clockwise, every other item: strong seams 6, against 5 (difference 1); dealt anew: difference -5.46 on average, at least the real one in 83 of 3000
+      o>l 3.0x  r>aiin 3.1x  f>y 0.0x  s>l 0.5x  k>l 1.7x  r>ar 3.1x  ar>r 0.2x  r>t 0.3x  y>l 1.6x  t>s 0.4x  s>y 1.9x
+   against the clock, every other item: strong seams 3, against 6 (difference -3); dealt anew: difference -5.45 on average, at least the real one in 790 of 3000
+      o>s 1.8x  m>l 0.2x  aiin>r 0.1x  l>k 1.7x  ar>r 0.2x  r>ar 3.1x  t>r 0.0x  s>t 0.2x  dar>d 0.5x
+   the same cell of the next quarter (9 on): strong seams 3, against 9 (difference -6); dealt anew: difference -5.52 on average, at least the real one in 1861 of 3000
+      o>f 2.0x  r>l 0.3x  m>k 0.3x  f>ar 1.8x  k>t 0.1x  r>d 0.5x  ar>dar 0.5x  o>teodar 2.0x  y>sheky 0.7x  teodar>l 0.3x  otodal>r 0.7x  oteeody>aiin 0.2x

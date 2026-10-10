@@ -1,0 +1,10 @@
+hands 1   tall any: same start in one line 0.355, in different lines of the page 0.336; starts dealt anew inside the page: 0.333 on average, at least the real value in 51 of 400
+hands 1   tall k  : same start in one line 0.422, in different lines of the page 0.367; starts dealt anew inside the page: 0.380 on average, at least the real value in 43 of 400
+hands 2   tall any: same start in one line 0.494, in different lines of the page 0.505; starts dealt anew inside the page: 0.472 on average, at least the real value in 4 of 400
+hands 2   tall k  : same start in one line 0.596, in different lines of the page 0.634; starts dealt anew inside the page: 0.573 on average, at least the real value in 23 of 400
+hands 3   tall any: same start in one line 0.454, in different lines of the page 0.422; starts dealt anew inside the page: 0.416 on average, at least the real value in 0 of 400
+hands 3   tall k  : same start in one line 0.560, in different lines of the page 0.508; starts dealt anew inside the page: 0.497 on average, at least the real value in 0 of 400
+hands 5   tall any: same start in one line 0.362, in different lines of the page 0.319; starts dealt anew inside the page: 0.306 on average, at least the real value in 21 of 400
+hands 5   tall k  : same start in one line 0.422, in different lines of the page 0.375; starts dealt anew inside the page: 0.371 on average, at least the real value in 65 of 400
+hands 123 tall any: same start in one line 0.462, in different lines of the page 0.454; starts dealt anew inside the page: 0.432 on average, at least the real value in 0 of 400
+hands 123 tall k  : same start in one line 0.563, in different lines of the page 0.561; starts dealt anew inside the page: 0.521 on average, at least the real value in 0 of 400

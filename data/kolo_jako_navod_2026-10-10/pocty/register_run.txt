@@ -1,0 +1,72 @@
+== marks under marks | words under a like word | words under a word of the same count, by turn
+marks under marks: 0: 22 turns, 1: 47 turns, 2: 115 turns, 3: 139 turns, 4: 153 turns, 5: 89 turns, 6: 79 turns, 7: 38 turns, 8: 21 turns, 9: 11 turns, 10: 6 turns
+like words: 0: 562 turns, 1: 146 turns, 2: 12 turns
+same count: 0: 348 turns, 1: 265 turns, 2: 95 turns, 3: 7 turns, 4: 5 turns
+as drawn: marks 3, like words 0, same count 0
+the twelve best turns by the sum of the three:
+   turn 155.5: marks 7, like words 2, same count 4   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[y] [l]/[y] shkeal=chedaiin [o]/[k] sher=eeety [vs]/[vo] okees=tchor [d]/[sh]
+   turn 158.5: marks 8, like words 2, same count 3   daiir/daiin otey/otey otey=otey [a]/[d] [r]/[d] [d]/[s] [o]/[s] [l]/[y] [k]/[k] sher=eeety [v]/[x] [vs]/[vo] okees=tchor
+   turn 155.0: marks 6, like words 2, same count 4   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[y] shkeal=chedaiin [o]/[k] sher=eeety [vs]/[vo] okees=tchor [d]/[sh]
+   turn 156.0: marks 6, like words 2, same count 4   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[y] [l]/[y] shkeal=chedaiin [o]/[k] sher=eeety [vs]/[vo] okees=tchor
+   turn 156.5: marks 6, like words 2, same count 4   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[y] [l]/[y] shkeal=chedaiin [o]/[k] sher=eeety [vs]/[vo] okees=tchor
+   turn 157.0: marks 7, like words 2, same count 3   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[y] [l]/[y] [o]/[k] [k]/[k] sher=eeety [vs]/[vo] okees=tchor
+   turn 157.5: marks 7, like words 2, same count 3   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[s] [l]/[y] [o]/[k] [k]/[k] sher=eeety [vs]/[vo] okees=tchor
+   turn 158.0: marks 7, like words 2, same count 3   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[s] [l]/[y] [o]/[k] [k]/[k] sher=eeety [vs]/[vo] okees=tchor
+   turn 161.0: marks 10, like words 1, same count 1   daiir/daiin [a]/[o] [r]/[d] [o]/[s] [l]/[s] [k]/[k] [v]/[x] [vs]/[vo] [ar]/[vo] okees=tchor [f]/[172] [s]/[v]
+   turn 154.5: marks 5, like words 2, same count 4   daiir/daiin otey/otey otey=otey [a]/[d] [d]/[s] [o]/[y] shkeal=chedaiin [o]/[k] sher=eeety okees=tchor [d]/[sh]
+   turn 223.5: marks 10, like words 1, same count 0   [d]/[l] [d]/[o] [o]/[o] [o]/[k] [l]/[x] [m]/[x] [f]/[vo] [o]/[vo] [s]/[172] daiir/daiin [a]/[v]
+   turn  15.5: marks 9, like words 0, same count 1   [l]/[o] [m]/[o] [f]/[l] [o]/[l] [o]/[o] [r]/[x] okeey=tchor [d]/[172] [o]/[172] [v]/[v]
+ring 3 with its items dealt anew in order (the same widths and gaps), best turn of each: the sum as large as 13 in 33 of 300; marks under marks as many as 10 in 129 of 300
+
+== the inner disc turned 158.0 degrees clockwise: under every item of ring 1, what the row has, and what ring 3 and ring 4 have there now
+    309.1  [v]         row o          ring 3: .                      ring 4: .
+    316.3  saly        row l d        ring 3: deeodal                ring 4: dar
+    327.1  soeos       row r v        ring 3: deeodal                ring 4: dar
+    334.4  [vs]        row x          ring 3: vo                     ring 4: teodar
+    339.6  [ar]        row k          ring 3: tchor                  ring 4: teodar
+    346.9  okees       row m f        ring 3: tchor                  ring 4: teodar
+    351.9  [o]         row .          ring 3: tchor                  ring 4: teodar
+    354.7  [d]         row .          ring 3: .                      ring 4: teodar
+      3.1  soefchees   row t          ring 3: sh tedar               ring 4: otodal
+     10.3  [l]         row r?         ring 3: tedar                  ring 4: otodal
+     12.8  [m]         row .          ring 3: tedar                  ring 4: otodal
+     18.3  sos         row 170        ring 3: tedar                  ring 4: otodal
+     24.3  okey        row 171        ring 3: dal                    ring 4: .
+     32.7  defo        row y c        ring 3: 172                    ring 4: sheky
+     38.6  [f]         row .          ring 3: .                      ring 4: sheky
+     41.1  [o]         row 172        ring 3: daiin                  ring 4: sheky
+     48.1  rkedam      row o l        ring 3: daiin                  ring 4: oteeody
+     56.9  [sh]        row d          ring 3: aiin                   ring 4: oteeody
+     64.5  ofol        row r v        ring 3: aiin otal              ring 4: oteeody
+     72.1  sar         row x          ring 3: otal                   ring 4: x
+     81.7  ddal        row m f        ring 3: daro                   ring 4: s l
+     91.9  yty         row 169v       ring 3: v                      ring 4: .
+     97.5  [s]         row .          ring 3: .                      ring 4: o
+    101.1  [y]         row r?         ring 3: .                      ring 4: .
+    108.1  daiir       row 170        ring 3: daiin                  ring 4: v
+    117.0  otey        row 171        ring 3: otey                   ring 4: r
+    126.7  dshdy       row c          ring 3: otey ofchey            ring 4: m
+    137.6  dkals       row o l        ring 3: ofchey                 ring 4: aiin
+    145.8  oty         row d          ring 3: shes                   ring 4: aiin
+    152.3  pchchy      row r v        ring 3: shes o                 ring 4: d
+    159.4  [a]         row x          ring 3: d                      ring 4: 170
+    163.4  [r]         row .          ring 3: .                      ring 4: .
+    170.4  opaiin      row k m p      ring 3: okeeod                 ring 4: c f
+    178.6  dal         row 169v       ring 3: okeeod l               ring 4: f
+    187.4  karody      row t r?       ring 3: l o lkeeol             ring 4: s y
+    196.3  [v]         row 170        ring 3: lkeeol                 ring 4: l
+    199.3  [r]         row 171        ring 3: lkeeol                 ring 4: l
+    205.8  okeey       row y          ring 3: lkeeol dkedar          ring 4: k
+    215.8  daram       row c 172 o    ring 3: dkedar                 ring 4: x l
+    226.9  qokar       row l d r      ring 3: yf                     ring 4: r
+    236.2  okal        row v x        ring 3: aros                   ring 4: 171
+    243.8  okal        row k          ring 3: aros                   ring 4: 171 ar
+    249.1  [d]         row m          ring 3: s                      ring 4: ar
+    252.3  [o]         row .          ring 3: s                      ring 4: .
+    255.5  [l]         row p          ring 3: y                      ring 4: o
+    263.4  shkeal      row 169v t     ring 3: chedaiin               ring 4: r?
+    274.6  dydas       row r? 170     ring 3: chedaiin               ring 4: y t
+    282.3  [o]         row .          ring 3: k                      ring 4: t
+    286.0  [k]         row 171        ring 3: k                      ring 4: l
+    292.4  sher        row y c        ring 3: eeety                  ring 4: s
+    301.8  saiin       row 172        ring 3: eeety x                ring 4: d

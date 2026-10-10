@@ -1,0 +1,4 @@
+pocty_schody.jpg: 2560 x 1800
+pocty_po_znackach.jpg: 2560 x 1800
+pocty_poloha_064.jpg: 2560 x 1800
+pocty_poloha_157.jpg: 2560 x 1800

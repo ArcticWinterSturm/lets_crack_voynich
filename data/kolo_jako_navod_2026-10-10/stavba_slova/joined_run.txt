@@ -1,0 +1,106 @@
+
+== group + word after
+  ring1 okees      [o d   ] soefchees  -> odsoefchees    as written   0   folded   0   
+  ring1 soefchees  [l m   ] sos        -> lmsos          as written   0   folded   0   
+  ring1 defo       [f o   ] rkedam     -> forkedam       as written   0   folded   0   
+  ring1 rkedam     [sh    ] ofol       -> shofol         as written   1   folded   3   f66r.67
+  ring1 yty        [s y   ] daiir      -> sydaiir        as written   0   folded   0   
+  ring1 pchchy     [a r   ] opaiin     -> aropaiin       as written   0   folded   0   
+  ring1 okal       [d o l ] shkeal     -> dolshkeal      as written   0   folded   0   
+  ring1 dydas      [o k   ] sher       -> oksher         as written   0   folded   1   
+  ring3 shes       [o d   ] okeeod     -> odokeeod       as written   0   folded   0   
+  ring3 okeeod     [l o   ] lkeeol     -> lolkeeol       as written   0   folded   0   
+  ring3 dkedar     [yf    ] aros       -> yfaros         as written   0   folded   0   
+  ring3 aros       [s y   ] chedaiin   -> sychedaiin     as written   0   folded   0   
+  ring3 chedaiin   [k     ] eeety      -> keeety         as written   0   folded   0   
+  ring3 tchor      [sh    ] kedar      -> shkedar        as written   0   folded   0   
+  in the book: 1 of 14 as written (words dealt anew: mean 0.96, at least 1 in 3379 of 5000); folded 2 of 14 (mean 1.93, at least 2 in 3184 of 5000)
+
+== last mark + word after
+  ring1 okees      [o d   ] soefchees  -> dsoefchees     as written   0   folded   0   
+  ring1 soefchees  [l m   ] sos        -> msos           as written   0   folded   0   
+  ring1 defo       [f o   ] rkedam     -> orkedam        as written   0   folded   0   
+  ring1 rkedam     [sh    ] ofol       -> shofol         as written   1   folded   3   f66r.67
+  ring1 yty        [s y   ] daiir      -> ydaiir         as written   0   folded   2   
+  ring1 pchchy     [a r   ] opaiin     -> ropaiin        as written   0   folded   0   
+  ring1 okal       [d o l ] shkeal     -> lshkeal        as written   0   folded   0   
+  ring1 dydas      [o k   ] sher       -> ksher          as written   0   folded   0   
+  ring3 shes       [o d   ] okeeod     -> dokeeod        as written   0   folded   0   
+  ring3 okeeod     [l o   ] lkeeol     -> olkeeol        as written   2   folded   2   f105v.4, f113r.29
+  ring3 dkedar     [yf    ] aros       -> yfaros         as written   0   folded   0   
+  ring3 aros       [s y   ] chedaiin   -> ychedaiin      as written   2   folded   4   f104v.2, f108r.4
+  ring3 chedaiin   [k     ] eeety      -> keeety         as written   0   folded   0   
+  ring3 tchor      [sh    ] kedar      -> shkedar        as written   0   folded   0   
+  in the book: 3 of 14 as written (words dealt anew: mean 2.34, at least 3 in 2129 of 5000); folded 4 of 14 (mean 3.53, at least 4 in 2496 of 5000)
+
+== first mark + word after
+  ring1 okees      [o d   ] soefchees  -> osoefchees     as written   0   folded   0   
+  ring1 soefchees  [l m   ] sos        -> lsos           as written   0   folded   0   
+  ring1 defo       [f o   ] rkedam     -> frkedam        as written   0   folded   0   
+  ring1 yty        [s y   ] daiir      -> sdaiir         as written   0   folded   0   
+  ring1 pchchy     [a r   ] opaiin     -> aopaiin        as written   0   folded   0   
+  ring1 okal       [d o l ] shkeal     -> dshkeal        as written   0   folded   0   
+  ring1 dydas      [o k   ] sher       -> osher          as written   0   folded   0   
+  ring3 shes       [o d   ] okeeod     -> ookeeod        as written   0   folded   0   
+  ring3 okeeod     [l o   ] lkeeol     -> llkeeol        as written   0   folded   0   
+  ring3 aros       [s y   ] chedaiin   -> schedaiin      as written   0   folded   0   
+  in the book: 0 of 10 as written (words dealt anew: mean 1.79, at least 0 in 5000 of 5000); folded 0 of 10 (mean 2.36, at least 0 in 5000 of 5000)
+
+== word before + group
+  ring1 okees      [o d   ] soefchees  -> okeesod        as written   0   folded   0   
+  ring1 soefchees  [l m   ] sos        -> soefcheeslm    as written   0   folded   0   
+  ring1 defo       [f o   ] rkedam     -> defofo         as written   0   folded   0   
+  ring1 rkedam     [sh    ] ofol       -> rkedamsh       as written   0   folded   0   
+  ring1 yty        [s y   ] daiir      -> ytysy          as written   0   folded   0   
+  ring1 pchchy     [a r   ] opaiin     -> pchchyar       as written   0   folded   0   
+  ring1 okal       [d o l ] shkeal     -> okaldol        as written   0   folded   0   
+  ring1 dydas      [o k   ] sher       -> dydasok        as written   0   folded   0   
+  ring3 shes       [o d   ] okeeod     -> shesod         as written   0   folded   0   
+  ring3 okeeod     [l o   ] lkeeol     -> okeeodlo       as written   0   folded   0   
+  ring3 dkedar     [yf    ] aros       -> dkedaryf       as written   0   folded   0   
+  ring3 aros       [s y   ] chedaiin   -> arossy         as written   0   folded   0   
+  ring3 chedaiin   [k     ] eeety      -> chedaiink      as written   0   folded   0   
+  ring3 tchor      [sh    ] kedar      -> tchorsh        as written   0   folded   0   
+  in the book: 0 of 14 as written (words dealt anew: mean 0.42, at least 0 in 5000 of 5000); folded 0 of 14 (mean 0.85, at least 0 in 5000 of 5000)
+
+== word before + first mark
+  ring1 okees      [o d   ] soefchees  -> okeeso         as written   0   folded   0   
+  ring1 soefchees  [l m   ] sos        -> soefcheesl     as written   0   folded   0   
+  ring1 defo       [f o   ] rkedam     -> defof          as written   0   folded   0   
+  ring1 rkedam     [sh    ] ofol       -> rkedamsh       as written   0   folded   0   
+  ring1 yty        [s y   ] daiir      -> ytys           as written   0   folded   0   
+  ring1 pchchy     [a r   ] opaiin     -> pchchya        as written   0   folded   0   
+  ring1 okal       [d o l ] shkeal     -> okald          as written   1   folded   3   f68r3.3
+  ring1 dydas      [o k   ] sher       -> dydaso         as written   0   folded   0   
+  ring3 shes       [o d   ] okeeod     -> sheso          as written   0   folded   0   
+  ring3 okeeod     [l o   ] lkeeol     -> okeeodl        as written   0   folded   1   
+  ring3 dkedar     [yf    ] aros       -> dkedaryf       as written   0   folded   0   
+  ring3 aros       [s y   ] chedaiin   -> aross          as written   0   folded   0   
+  ring3 chedaiin   [k     ] eeety      -> chedaiink      as written   0   folded   0   
+  ring3 tchor      [sh    ] kedar      -> tchorsh        as written   0   folded   0   
+  in the book: 1 of 14 as written (words dealt anew: mean 1.19, at least 1 in 3714 of 5000); folded 2 of 14 (mean 1.74, at least 2 in 2764 of 5000)
+
+== word before + last mark
+  ring1 okees      [o d   ] soefchees  -> okeesd         as written   0   folded   0   
+  ring1 soefchees  [l m   ] sos        -> soefcheesm     as written   0   folded   0   
+  ring1 defo       [f o   ] rkedam     -> defoo          as written   0   folded   0   
+  ring1 yty        [s y   ] daiir      -> ytyy           as written   0   folded   0   
+  ring1 pchchy     [a r   ] opaiin     -> pchchyr        as written   0   folded   0   
+  ring1 okal       [d o l ] shkeal     -> okall          as written   0   folded   0   
+  ring1 dydas      [o k   ] sher       -> dydask         as written   0   folded   0   
+  ring3 shes       [o d   ] okeeod     -> shesd          as written   0   folded   0   
+  ring3 okeeod     [l o   ] lkeeol     -> okeeodo        as written   0   folded   0   
+  ring3 aros       [s y   ] chedaiin   -> arosy          as written   0   folded   0   
+  in the book: 0 of 10 as written (words dealt anew: mean 1.34, at least 0 in 5000 of 5000); folded 0 of 10 (mean 1.72, at least 0 in 5000 of 5000)
+
+== words of the wheel the book writes nowhere else: first glyph off, last glyph off
+     17 words; without the first glyph a word the book writes at least twice: 5 (29 %); without the last glyph: 3 (18 %)
+     first off: ofol > fol (3), ddal > dal (240), pchchy > chchy (2), okeeod > keeod (3), dkedar > kedar (3)
+     last off:  sher > she (26), okeeod > okeeo (20), daro > dar (322)
+     neither:   soeos, soefchees, defo, rkedam, dkals, shkeal, dydas, aros, eeety, deeodal
+  words written once in the book, hand 1 (paragraphs):
+     1536 words; without the first glyph a word the book writes at least twice: 540 (35 %); without the last glyph: 208 (14 %)
+  words written once in the book, hand 4 (circles and rays):
+     489 words; without the first glyph a word the book writes at least twice: 101 (21 %); without the last glyph: 40 (8 %)
+  words written once in the book, hand 23 (paragraphs):
+     2607 words; without the first glyph a word the book writes at least twice: 832 (32 %); without the last glyph: 171 (7 %)

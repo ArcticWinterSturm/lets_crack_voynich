@@ -1,0 +1,24 @@
+same kind over same kind, drawn position: 44.3 degrees of arc; mean over all turns 29.9; turns with more: 81 of 720
+best turns: 349.5 (65.5), 350.0 (65.1), 349.0 (64.7), 350.5 (64.2), 348.5 (63.8)
+words of each ring dealt anew, drawn position as good in 39 of 400
+pairs as drawn (word of ring 1 over word of ring 3, overlap of at least 2 degrees):
+   316.3  saly       (a      ) over daiin      (a      )   3.2
+   316.3  saly       (a      ) over otey       (e      )   4.4
+   327.1  soeos      (e      ) over otey       (e      )   2.4
+   346.9  okees      (e      ) over shes       (e      )   6.0
+    18.3  sos        (neither) over okeeod     (e      )   4.0
+    32.7  defo       (e      ) over lkeeol     (e      )   3.0
+    48.1  rkedam     (both   ) over lkeeol     (e      )   2.1
+    48.1  rkedam     (both   ) over dkedar     (both   )   3.5
+    81.7  ddal       (a      ) over aros       (a      )   6.9
+   108.1  daiir      (a      ) over chedaiin   (both   )   7.1
+   117.0  otey       (e      ) over chedaiin   (both   )   5.8
+   137.6  dkals      (a      ) over eeety      (e      )   8.3
+   170.4  opaiin     (a      ) over deeodal    (both   )   3.0
+   187.4  karody     (a      ) over tchor      (neither)   9.5
+   205.8  okeey      (e      ) over kedar      (both   )   2.1
+   215.8  daram      (a      ) over kedar      (both   )   8.5
+   226.9  qokar      (a      ) over dal        (a      )   7.5
+   243.8  okal       (a      ) over daiin      (a      )   4.9
+   263.4  shkeal     (both   ) over aiin       (a      )   6.0
+   274.6  dydas      (a      ) over otal       (a      )   8.1

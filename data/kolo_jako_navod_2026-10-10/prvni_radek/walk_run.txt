@@ -1,0 +1,24 @@
+== first lines of paragraphs: 740 lines
+   plain tall signs: clockwise 935 of 1904 pairs of different signs (0.491); counter 969; words of the line in another order give a difference as large in 92 of 200
+      k>k 657  k>P 283  k>t 346  P>k 382  P>P 466  P>t 306  t>k 346  t>P 241  t>t 345
+   plain tall signs, first word left out: clockwise 709 of 1433 pairs of different signs (0.495); counter 724; words of the line in another order give a difference as large in 133 of 200
+      k>k 570  k>P 250  k>t 314  P>k 213  P>P 357  P>t 207  t>k 252  t>P 197  t>t 296
+   plain and benched tall signs, first word left out: clockwise 799 of 1613 pairs of different signs (0.495); counter 814; words of the line in another order give a difference as large in 139 of 200
+      k>k 607  k>P 287  k>t 337  P>k 242  P>P 432  P>t 238  t>k 274  t>P 235  t>t 337
+   p and f behind the first word, neighbours: f>p 89, p>f 99, p>p 291, f>f 35
+   hand 1, first word left out: clockwise 116 of 245 (0.473)
+   hand 2, first word left out: clockwise 153 of 307 (0.498)
+   hand 3, first word left out: clockwise 396 of 793 (0.499)
+
+== other lines: 3356 lines
+   plain tall signs: clockwise 1654 of 3339 pairs of different signs (0.495); counter 1685; words of the line in another order give a difference as large in 87 of 200
+      k>k 4051  k>P 96  k>t 1521  P>k 95  P>P 31  P>t 76  t>k 1482  t>P 69  t>t 1258
+   plain tall signs, first word left out: clockwise 1304 of 2807 pairs of different signs (0.465); counter 1503; words of the line in another order give a difference as large in 0 of 200
+      k>k 3525  k>P 85  k>t 1379  P>k 66  P>P 25  P>t 60  t>k 1159  t>P 58  t>t 1049
+   plain and benched tall signs, first word left out: clockwise 1608 of 3444 pairs of different signs (0.467); counter 1836; words of the line in another order give a difference as large in 0 of 200
+      k>k 3997  k>P 113  k>t 1650  P>k 99  P>P 39  P>t 87  t>k 1408  t>P 87  t>t 1374
+   p and f behind the first word, neighbours: f>p 5, p>f 6, p>p 18, f>f 4
+   hand 1, first word left out: clockwise 236 of 553 (0.427)
+   hand 2, first word left out: clockwise 486 of 979 (0.496)
+   hand 3, first word left out: clockwise 492 of 1096 (0.449)
+

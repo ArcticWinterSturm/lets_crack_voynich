@@ -1,0 +1,68 @@
+the commonest stems by sign taken off (line)
+  y  237: cheey 17, chor 15, shey 11, cheo 10, chol 9, chey 9, cheol 9, daiin 8, sheey 7, shedy 7, chedy 7, cheeo 7, cheor 6, aiin 5, cho 4, sho 4, sheedy 4, chain 3, sheor 3, chos 3, shor 3, cheody 3
+  d  214: shedy 29, chedy 17, chor 12, cheey 11, chey 11, shor 9, chol 8, sheol 8, shey 7, sheey 7, cheol 6, cheo 5, sho 5, cho 3, shy 3, chaiin 3, chdy 3, chos 3, cheedy 3, sheedy 3, cheos 3, cheor 3
+  t  157: ol 19, chedy 15, ar 13, aiin 12, or 9, chor 7, chdy 4, cho 4, odaiin 4, shey 4, odal 3, cheol 3, oiin 2, odar 2, chey 2, olshey 2, cheody 2, chodaiin 2, chody 2, cheos 2, cheo 2, ain 2
+  s  156: ol 35, or 30, shey 6, chedy 6, shedy 5, olchedy 5, chey 3, odaiin 3, odar 3, olkeedy 3, chol 2, chor 2, olaiin 2, olkaiin 2, odal 2, aiir 2, okeedy 2, olshedy 2, olkeey 2, olkain 2, olchey 2, oral 2
+  p   37: chedy 9, ol 5, aiin 4, chedar 2, ar 2, oiin 2, chdar 1, air 1, chody 1, ochedy 1, sheey 1, chey 1, or 1, cheol 1, chedal 1, chor 1, aror 1, chdaiin 1, ched 1
+
+the commonest stems by sign taken off (paragraph)
+  p  182: ol 10, chedar 7, olaiin 7, cheol 6, chor 6, olchedy 5, chedy 5, cheor 5, odaiin 4, sheody 4, chedaiin 4, chedal 4, shol 3, chocthy 3, cho 3, chol 3, cheody 3, air 3
+  t   94: chedy 10, ol 8, chor 5, shedy 5, shol 4, chol 4, ar 4, chody 2, shor 2, shdy 2, choky 2, odaiin 2, sheeor 2, chdor 2, shod 2, shey 2, sheos 1, chodar 1
+  k   34: chor 2, sheo 2, chol 2, sho 2, ol 2, or 2, oaiin 1, chody 1, sor 1, chey 1, shol 1, cheol 1, cheodaiin 1, shor 1, odam 1, chokchy 1, shar 1, olkedy 1
+  f   14: cho 2, chodaiin 1, oldaiin 1, shody 1, shor 1, choldy 1, chaiin 1, cheody 1, odal 1, olaiin 1, olchey 1, chey 1, shedy 1
+
+same stem under different signs (line): stems met 6 times and more
+  ol         s 35  t 19  p 5  y 1
+  chedy      d 17  t 15  p 9  y 7  s 6
+  shedy      d 29  y 7  s 5  t 2
+  or         s 30  t 9  y 2  p 1
+  chor       y 15  d 12  t 7  s 2  p 1
+  cheey      y 17  d 11  t 1
+  shey       y 11  d 7  s 6  t 4
+  chey       d 11  y 9  s 3  t 2  p 1
+  aiin       t 12  y 5  p 4
+  chol       y 9  d 8  s 2  t 1
+  cheol      y 9  d 6  t 3  p 1
+  cheo       y 10  d 5  t 2
+  sheey      y 7  d 7  s 2  p 1
+  ar         t 13  p 2  y 1
+  shor       d 9  y 3  t 1
+  cho        y 4  t 4  d 3
+  cheor      y 6  d 3  t 1  s 1
+  sho        d 5  y 4  t 1
+  odaiin     t 4  s 3  y 1
+  daiin      y 8
+  sheol      d 8
+  chos       y 3  d 3  t 1
+  chdy       t 4  d 3
+  cheos      d 3  t 2  y 1  s 1
+  sheedy     y 4  d 3
+  cheeo      y 7
+  oiin       t 2  y 2  p 2
+  cheody     y 3  t 2  d 1
+  chedar     p 2  y 2  t 1  d 1
+  cheedy     d 3  y 3
+
+line break as a seam: 801 marked lines with a line above on the page
+  end above       y     d     t     s     p     n
+  -y            26%   27%   22%   20%    4%   313
+  -m            28%   31%   24%   14%    3%   145
+  -n            31%   26%   18%   20%    5%   117
+  -l            33%   23%   14%   26%    4%   103
+  -r            43%   17%   17%   15%    8%    60
+  -s            28%   36%   20%   12%    4%    25
+  -d            24%   18%   24%   35%    0%    17
+  -o            36%   36%    0%   21%    7%    14
+  end of the line above tells 0.048 bit about the sign; signs dealt anew within the same stem start and hand: median 0.043, 95th 0.056, max 0.062
+
+first glyph of every line (written) by the last glyph of the line above
+  end above       d     y     o     q     s     t    sh    ch     l     n
+  -y            19%   16%   14%   16%   12%    7%    5%    5%    2%  1286
+  -m            20%   20%   15%    9%   13%    9%    5%    3%    1%   556
+  -n            17%   16%   16%   17%   12%    6%    7%    4%    1%   508
+  -l            19%   17%   15%   15%   15%    5%    5%    3%    3%   412
+  -r            18%   20%   18%   15%    8%    5%    6%    5%    2%   309
+  -s            15%   16%   20%   16%    9%    6%    8%    6%    2%   123
+  -d            20%   17%   19%   17%    8%    4%    4%    6%    4%   102
+  -o            17%   13%   21%   19%   13%    2%    4%    4%    2%    47
+  3364 lines: 0.038 bit; first glyphs dealt anew within the page: median 0.042, 95th 0.048, max 0.053

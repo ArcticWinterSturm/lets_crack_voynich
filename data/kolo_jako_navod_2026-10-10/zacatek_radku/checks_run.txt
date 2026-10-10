@@ -1,0 +1,83 @@
+A  words beginning with d, y, s, t, p or f
+   first words of lines: 1870 of 3319 (56.3%)
+   words inside lines:   5272 of 30334 (17.4%)
+   hand 1: first 589 of 1220 (48.3%); inside 2404 of 8811 (27.3%)
+   hand 2: first 605 of 1047 (57.8%); inside 1537 of 9493 (16.2%)
+   hand 3: first 563 of 878 (64.1%); inside 999 of 10424 (9.6%)
+   hand 4: first 42 of 64 (65.6%); inside 109 of 427 (25.5%)
+   hand 5: first 47 of 78 (60.3%); inside 185 of 765 (24.2%)
+   circular texts of other pages: 380 of 2133 (17.8%)
+      first word of such a locus: 15 of 76 (19.7%)
+   texts along rays of other pages: 95 of 299 (31.8%)
+      first word of such a locus: 39 of 98 (39.8%)
+   labels of other pages: 73 of 293 (24.9%)
+      first word of such a locus: 35 of 131 (26.7%)
+   wheel, after a word: 16 of 31 (51.6%): SOEOS okey DEFO SAR DDAL YTY otey DSHDY DKALS oty PCHCHY DAL karody DARAM qokar okal okal DYDAS SAIIN otey ofchey shes DKEDAR DAL aiin otal DARO TEODAR otodal sheky oteeody
+   wheel, after a written mark: 3 of 17 (17.6%): okees SOEFCHEES rkedam ofol DAIIR opaiin okeey shkeal sher okeeod lkeeol aros chedaiin eeety kedar aiin DAR
+   wheel, after ring1: a word: 12 of 19 (63.2%): SOEOS okey DEFO SAR DDAL YTY otey DSHDY DKALS oty PCHCHY DAL karody DARAM qokar okal okal DYDAS SAIIN
+   wheel, after ring1: a written mark: 2 of 9 (22.2%): okees SOEFCHEES rkedam ofol DAIIR opaiin okeey shkeal sher
+   wheel, after ring1: the bar or a sign the book does not write: 1 of 1 (100.0%): SALY
+   wheel, after ring1: the mark m: 1 of 1 (100.0%): SOS
+   wheel, after ring3: a word: 3 of 8 (37.5%): otey ofchey shes DKEDAR DAL aiin otal DARO
+   wheel, after ring3: a written mark: 0 of 6 (0.0%): okeeod lkeeol aros chedaiin eeety kedar
+   wheel, after ring3: the bar or a sign the book does not write: 4 of 4 (100.0%): DAIIN DEEODAL TCHOR DAIIN
+   wheel, after ring4: a word: 1 of 4 (25.0%): TEODAR otodal sheky oteeody
+   wheel, after ring4: a written mark: 1 of 2 (50.0%): aiin DAR
+   wheel, after the bar or a sign the book does not write: 6 of 6 (100.0%): SALY DAIIN DEEODAL TCHOR DAIIN DAIRAL
+   wheel, after the mark m: 1 of 1 (100.0%): SOS
+
+C  the row by parity of the place: how often the sign begins a word and ends one (text of paragraphs)
+   place  1 (odd ) o    begins  7107 (20.7%)  ends  1140 ( 3.3%)  taken off as an extra sign   0   BEGINS
+   place  2 (even) l    begins  1398 ( 4.1%)  ends  5414 (15.8%)  taken off as an extra sign   0   ENDS
+   place  3 (odd ) d    begins  3241 ( 9.4%)  ends   571 ( 1.7%)  taken off as an extra sign 214   BEGINS
+   place  4 (even) r    begins   478 ( 1.4%)  ends  5148 (15.0%)  taken off as an extra sign   0   ENDS
+   place  5 (odd ) v    begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place  6 (even) x    begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place  7 (odd ) k    begins  1190 ( 3.5%)  ends    77 ( 0.2%)  taken off as an extra sign  34   BEGINS
+   place  8 (even) m    begins     7 ( 0.0%)  ends   894 ( 2.6%)  taken off as an extra sign   0   ENDS
+   place  9 (odd ) f    begins   633 ( 1.8%)  ends    45 ( 0.1%)  taken off as an extra sign 233   BEGINS
+   place 10 (even) 169  begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place 11 (odd ) t    begins   951 ( 2.8%)  ends    62 ( 0.2%)  taken off as an extra sign 251   BEGINS
+   place 12 (even) r?   begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place 13 (odd ) 170  begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place 14 (even) 171  begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place 15 (odd ) y    begins  1711 ( 5.0%)  ends 13975 (40.7%)  taken off as an extra sign 237   ENDS
+   place 16 (even) c    begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+   place 17 (odd ) 172  begins     0 ( 0.0%)  ends     0 ( 0.0%)  taken off as an extra sign   0   -
+
+D  the extra sign by the number of the line in its paragraph (lines with a sign taken off)
+   all stems:  line          y     d     t     s     p     n
+                 2           34%   35%   13%   17%    1%   187
+                 3           30%   27%   27%   13%    3%   149
+                 4           30%   25%   22%   19%    3%   119
+                 5           30%   18%   24%   23%    6%    71
+                 6+          26%   24%   18%   24%    8%   275
+   stems on ch or sh:  line          y     d     t     s     p     n
+                 2           41%   45%    7%    6%    1%   136
+                 3           37%   38%   18%    5%    2%    98
+                 4           38%   36%   15%    7%    4%    74
+                 5           44%   33%   15%    8%    0%    39
+                 6+          33%   37%   14%    8%    8%   171
+
+E  extra signs of their own on the pages with a sign column (first words of lines, not of paragraphs)
+   f66r (hand 5): begin with d, y, s, t, p, f: 17 of 27 (63.0%); taken off by the rule of the corpus 5 of 27; pages of the hand: median 60% and 22%; 6 of 6 pages of the hand have as low a share or lower
+      sair ykshedy shdy qokeeody ykeeody dsheol* dsholdaiir qo shor qokchey ol dalcheeeky dor shor sair tosheo saiir* sshedy* ysheeod ydaiin* tcheo* daiin qokey dor sheol daiin lchey
+   f49v (hand 1): begin with d, y, s, t, p, f: 4 of 23 (17.4%); taken off by the rule of the corpus 2 of 23; pages of the hand: median 50% and 22%; 6 of 90 pages of the hand have as low a share or lower
+      qokchy chotchy okeodsho shol qotchy chotchy qoteees ochor qoksho dchol* ochokeey qokeol dcho* tchotchey shocho chokeo oaiin qokeaiin chokaiin oaiin qotcheol chol ykchokeo
+   f76r (hand 2): begin with d, y, s, t, p, f: 22 of 43 (51.2%); taken off by the rule of the corpus 8 of 43; pages of the hand: median 59% and 29%; 14 of 44 pages of the hand have as low a share or lower
+      dshedy* yshey* qokedy solchedy* qoaiin shed qotedshedy solshedy* qokeedy chorshedy qotes chey dcheedy* dshedy* qokchsdy sheedy dalshedy qoloin shedal soin qokar darchey cheo qokedy cheor sain qokal oteey qolchey sain dain sor* y dain dain saiin saiin pchedy* olsheed saiin dal sain qokaiin
+
+F  the sign of the column against the first word of its line
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod/zacatek_radku/checks.py", line 204, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod/zacatek_radku/checks.py", line 200, in main
+    check_f(tokens)
+    ~~~~~~~^^^^^^^^
+  File "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod/zacatek_radku/checks.py", line 158, in check_f
+    g = glyphs(words[0])
+  File "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod/zacatek_radku/checks.py", line 37, in glyphs
+    return GLYPHS.findall(word)
+           ~~~~~~~~~~~~~~^^^^^^
+TypeError: expected string or bytes-like object, got 'tuple'

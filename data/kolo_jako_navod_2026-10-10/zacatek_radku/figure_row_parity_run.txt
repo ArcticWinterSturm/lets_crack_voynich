@@ -1,0 +1,18 @@
+place  1 o     begins  7107 ends  1140 extra    0
+place  2 l     begins  1398 ends  5414 extra    0
+place  3 d     begins  3241 ends   571 extra  214
+place  4 r     begins   478 ends  5148 extra    0
+place  5 v     begins     0 ends     0 extra    0
+place  6 x     begins     0 ends     0 extra    0
+place  7 k     begins  1190 ends    77 extra   34
+place  8 m     begins     7 ends   894 extra    0
+place  9 f     begins   633 ends    45 extra  233
+place 10 169v  begins     0 ends     0 extra    0
+place 11 t     begins   951 ends    62 extra  251
+place 12 r?    begins     0 ends     0 extra    0
+place 13 170   begins     0 ends     0 extra    0
+place 14 171   begins     0 ends     0 extra    0
+place 15 y     begins  1711 ends 13975 extra  237
+place 16 c     begins     0 ends     0 extra    0
+place 17 172   begins     0 ends     0 extra    0
+(2880, 470)

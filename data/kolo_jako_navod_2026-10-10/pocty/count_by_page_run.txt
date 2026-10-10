@@ -1,0 +1,160 @@
+
+================ hand 1: 113 pages
+
+-- by page: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.54   units  18   shuffles   1.4 %
+  ee over expected x ee after ch,sh     r +0.60   units  42   shuffles   0.0 %
+  ee over expected x aiin of ain+aiin   r +0.21   units  33   shuffles  24.4 %
+      ee after k,t x ee after ch,sh     r +0.08   units  16   shuffles  77.0 %
+      ee after k,t x aiin of ain+aiin   r +0.12   units  12   shuffles  72.0 %
+    ee after ch,sh x aiin of ain+aiin   r +0.36   units  23   shuffles   9.7 %
+
+-- by sheet: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.20   units  14   shuffles  49.5 %
+  ee over expected x ee after ch,sh     r +0.78   units  21   shuffles   0.0 %
+  ee over expected x aiin of ain+aiin   r +0.25   units  26   shuffles  21.9 %
+  ee over expected x air,aiir of ar..   r -0.68   units  16   shuffles   0.3 %
+      ee after k,t x ee after ch,sh     r +0.26   units  14   shuffles  37.3 %
+      ee after k,t x aiin of ain+aiin   r -0.19   units  14   shuffles  51.2 %
+      ee after k,t x air,aiir of ar..   r -0.41   units  12   shuffles  19.9 %
+    ee after ch,sh x aiin of ain+aiin   r +0.13   units  21   shuffles  58.0 %
+    ee after ch,sh x air,aiir of ar..   r -0.54   units  15   shuffles   4.0 %
+  aiin of ain+aiin x air,aiir of ar..   r -0.26   units  16   shuffles  32.0 %
+
+-- the sheets: ee after k,t | ee after ch,sh | aiin of ain+aiin | air,aiir (value and number of words)
+    A1   46.7 % ( 15)   14.9 % ( 67)   71.9 % ( 89)   11.7 % ( 60)
+    A3   42.9 % ( 14)   10.5 % ( 38)   94.1 % ( 34)   17.1 % ( 35)
+    C1   42.9 % ( 21)   22.0 % ( 41)   85.7 % ( 35)   11.4 % ( 35)
+    C4   47.1 % ( 17)   14.3 % ( 42)   94.2 % ( 52)   20.0 % (  5)
+    D3   54.5 % ( 22)   13.6 % ( 59)   69.7 % ( 33)   16.7 % ( 12)
+    E3   52.4 % ( 21)   31.8 % ( 22)   86.1 % ( 79)   14.3 % ( 14)
+    F2   58.8 % ( 17)   22.6 % ( 53)   79.1 % ( 67)    9.1 % ( 22)
+    G1   65.2 % ( 23)   19.7 % ( 66)   87.0 % ( 54)    0.0 % (  8)
+    G3   27.8 % ( 18)   17.1 % ( 41)   91.1 % ( 56)   15.8 % ( 19)
+    O1   50.0 % ( 70)   18.4 % ( 87)   94.9 % ( 39)   10.0 % ( 20)
+    O2   33.6 % (107)   15.6 % (192)   81.9 % (138)   31.7 % ( 60)
+    Q1   37.5 % ( 32)   18.5 % ( 54)   79.3 % ( 29)    7.7 % ( 26)
+    S1   38.3 % (180)   19.5 % (118)   87.8 % ( 82)   14.8 % ( 27)
+    S2   46.1 % ( 89)   24.1 % (108)   90.2 % ( 61)    9.1 % ( 22)
+
+================ hand 2: 46 pages
+
+-- by page: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.80   units  36   shuffles   0.0 %
+  ee over expected x ee after ch,sh     r +0.74   units  42   shuffles   0.0 %
+  ee over expected x aiin of ain+aiin   r -0.00   units  39   shuffles  99.8 %
+  ee over expected x air,aiir of ar..   r -0.12   units  40   shuffles  46.9 %
+      ee after k,t x ee after ch,sh     r +0.29   units  36   shuffles   8.3 %
+      ee after k,t x aiin of ain+aiin   r -0.18   units  30   shuffles  33.5 %
+      ee after k,t x air,aiir of ar..   r -0.18   units  31   shuffles  34.1 %
+    ee after ch,sh x aiin of ain+aiin   r +0.09   units  36   shuffles  58.1 %
+    ee after ch,sh x air,aiir of ar..   r -0.02   units  37   shuffles  91.6 %
+  aiin of ain+aiin x air,aiir of ar..   r +0.52   units  36   shuffles   0.1 %
+
+-- by sheet: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.89   units  11   shuffles   0.0 %
+  ee over expected x ee after ch,sh     r +0.78   units  11   shuffles   0.3 %
+  ee over expected x aiin of ain+aiin   r -0.20   units  11   shuffles  53.9 %
+  ee over expected x air,aiir of ar..   r -0.18   units  11   shuffles  61.2 %
+      ee after k,t x ee after ch,sh     r +0.46   units  11   shuffles  15.6 %
+      ee after k,t x aiin of ain+aiin   r -0.51   units  11   shuffles  11.6 %
+      ee after k,t x air,aiir of ar..   r -0.40   units  11   shuffles  22.6 %
+    ee after ch,sh x aiin of ain+aiin   r +0.19   units  11   shuffles  56.3 %
+    ee after ch,sh x air,aiir of ar..   r +0.24   units  11   shuffles  48.6 %
+  aiin of ain+aiin x air,aiir of ar..   r +0.76   units  11   shuffles   0.6 %
+
+-- the sheets: ee after k,t | ee after ch,sh | aiin of ain+aiin | air,aiir (value and number of words)
+    D2   36.7 % ( 90)   22.9 % ( 96)   94.3 % ( 35)   24.4 % ( 41)
+    E1   39.1 % ( 23)    9.8 % ( 51)   83.3 % ( 72)   10.8 % ( 65)
+    E2   22.8 % ( 57)    6.7 % ( 90)   80.5 % ( 82)   16.9 % ( 83)
+    F3   24.2 % ( 91)   12.6 % (119)   83.0 % ( 53)   14.8 % ( 54)
+    G2   45.2 % ( 31)   13.3 % ( 45)   72.1 % ( 86)   15.7 % ( 70)
+    M1   39.5 % (311)    9.7 % (330)   31.0 % (142)    4.9 % (103)
+    M2   51.6 % (252)   13.7 % (495)   56.1 % (196)   13.1 % ( 84)
+    M3   55.7 % (194)   19.7 % (395)   64.6 % (178)    5.8 % ( 52)
+    M4   36.9 % (206)   12.7 % (236)   45.6 % (114)    3.8 % ( 53)
+    M5   69.5 % (187)   15.8 % (411)   30.3 % (244)    7.5 % ( 80)
+    N1   48.7 % (154)   16.5 % (284)   84.7 % (294)   11.6 % (258)
+
+================ hand 3: 33 pages
+
+-- by page: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.70   units  25   shuffles   0.0 %
+  ee over expected x ee after ch,sh     r +0.85   units  29   shuffles   0.0 %
+  ee over expected x aiin of ain+aiin   r +0.27   units  28   shuffles  16.1 %
+  ee over expected x air,aiir of ar..   r +0.34   units  27   shuffles   7.8 %
+      ee after k,t x ee after ch,sh     r +0.38   units  25   shuffles   5.2 %
+      ee after k,t x aiin of ain+aiin   r -0.15   units  25   shuffles  49.0 %
+      ee after k,t x air,aiir of ar..   r +0.06   units  25   shuffles  73.3 %
+    ee after ch,sh x aiin of ain+aiin   r +0.25   units  28   shuffles  17.4 %
+    ee after ch,sh x air,aiir of ar..   r +0.41   units  27   shuffles   3.8 %
+  aiin of ain+aiin x air,aiir of ar..   r +0.67   units  27   shuffles   0.0 %
+
+-- by sheet: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.78   units   8   shuffles   1.7 %
+  ee over expected x ee after ch,sh     r +0.85   units   8   shuffles   0.7 %
+  ee over expected x aiin of ain+aiin   r +0.16   units   8   shuffles  69.8 %
+  ee over expected x air,aiir of ar..   r +0.31   units   8   shuffles  44.8 %
+      ee after k,t x ee after ch,sh     r +0.42   units   8   shuffles  30.2 %
+      ee after k,t x aiin of ain+aiin   r -0.29   units   8   shuffles  46.8 %
+      ee after k,t x air,aiir of ar..   r -0.16   units   8   shuffles  57.6 %
+    ee after ch,sh x aiin of ain+aiin   r +0.21   units   8   shuffles  59.0 %
+    ee after ch,sh x air,aiir of ar..   r +0.49   units   8   shuffles  22.6 %
+  aiin of ain+aiin x air,aiir of ar..   r +0.79   units   8   shuffles   1.6 %
+
+-- the sheets: ee after k,t | ee after ch,sh | aiin of ain+aiin | air,aiir (value and number of words)
+    H2   30.9 % ( 68)   13.5 % ( 89)   78.2 % ( 78)   23.6 % (140)
+    Q2   55.6 % ( 36)    8.6 % ( 81)   66.9 % (118)    9.4 % ( 64)
+    T1   65.0 % (306)   13.2 % (371)   34.7 % (248)    2.6 % (116)
+    T2   66.9 % (151)   25.8 % (365)   67.4 % (221)   19.7 % (147)
+    T3   59.1 % (181)   21.0 % (347)   85.0 % (333)   46.4 % (196)
+    T4   67.8 % (211)   16.0 % (462)   77.4 % (367)   19.3 % (244)
+    T5   65.8 % (307)   21.4 % (304)   67.3 % (376)   20.1 % (164)
+    T6   59.7 % (650)   17.5 % (530)   44.1 % (392)   11.6 % (199)
+
+================ hand 2+3: 79 pages
+
+-- by page: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.84   units  61   shuffles   0.0 %
+  ee over expected x ee after ch,sh     r +0.76   units  71   shuffles   0.0 %
+  ee over expected x aiin of ain+aiin   r +0.13   units  67   shuffles  30.2 %
+  ee over expected x air,aiir of ar..   r +0.28   units  67   shuffles   2.6 %
+      ee after k,t x ee after ch,sh     r +0.41   units  61   shuffles   0.1 %
+      ee after k,t x aiin of ain+aiin   r -0.06   units  55   shuffles  61.5 %
+      ee after k,t x air,aiir of ar..   r +0.13   units  56   shuffles  32.5 %
+    ee after ch,sh x aiin of ain+aiin   r +0.18   units  64   shuffles  16.2 %
+    ee after ch,sh x air,aiir of ar..   r +0.28   units  64   shuffles   2.6 %
+  aiin of ain+aiin x air,aiir of ar..   r +0.55   units  63   shuffles   0.0 %
+
+-- by sheet: correlation of the values (units with at least 12 words in both measures), number of units, share of 2000 shuffles as far from zero
+  ee over expected x ee after k,t       r +0.91   units  19   shuffles   0.0 %
+  ee over expected x ee after ch,sh     r +0.80   units  19   shuffles   0.0 %
+  ee over expected x aiin of ain+aiin   r -0.11   units  19   shuffles  65.3 %
+  ee over expected x air,aiir of ar..   r +0.27   units  19   shuffles  26.9 %
+      ee after k,t x ee after ch,sh     r +0.52   units  19   shuffles   2.4 %
+      ee after k,t x aiin of ain+aiin   r -0.38   units  19   shuffles  10.0 %
+      ee after k,t x air,aiir of ar..   r +0.01   units  19   shuffles  97.3 %
+    ee after ch,sh x aiin of ain+aiin   r +0.18   units  19   shuffles  44.6 %
+    ee after ch,sh x air,aiir of ar..   r +0.45   units  19   shuffles   4.5 %
+  aiin of ain+aiin x air,aiir of ar..   r +0.63   units  19   shuffles   0.1 %
+
+-- the sheets: ee after k,t | ee after ch,sh | aiin of ain+aiin | air,aiir (value and number of words)
+    D2   36.7 % ( 90)   22.9 % ( 96)   94.3 % ( 35)   24.4 % ( 41)
+    E1   39.1 % ( 23)    9.8 % ( 51)   83.3 % ( 72)   10.8 % ( 65)
+    E2   22.8 % ( 57)    6.7 % ( 90)   80.5 % ( 82)   16.9 % ( 83)
+    F3   24.2 % ( 91)   12.6 % (119)   83.0 % ( 53)   14.8 % ( 54)
+    G2   45.2 % ( 31)   13.3 % ( 45)   72.1 % ( 86)   15.7 % ( 70)
+    H2   30.9 % ( 68)   13.5 % ( 89)   78.2 % ( 78)   23.6 % (140)
+    M1   39.5 % (311)    9.7 % (330)   31.0 % (142)    4.9 % (103)
+    M2   51.6 % (252)   13.7 % (495)   56.1 % (196)   13.1 % ( 84)
+    M3   55.7 % (194)   19.7 % (395)   64.6 % (178)    5.8 % ( 52)
+    M4   36.9 % (206)   12.7 % (236)   45.6 % (114)    3.8 % ( 53)
+    M5   69.5 % (187)   15.8 % (411)   30.3 % (244)    7.5 % ( 80)
+    N1   48.7 % (154)   16.5 % (284)   84.7 % (294)   11.6 % (258)
+    Q2   55.6 % ( 36)    8.6 % ( 81)   66.9 % (118)    9.4 % ( 64)
+    T1   65.0 % (306)   13.2 % (371)   34.7 % (248)    2.6 % (116)
+    T2   66.9 % (151)   25.8 % (365)   67.4 % (221)   19.7 % (147)
+    T3   59.1 % (181)   21.0 % (347)   85.0 % (333)   46.4 % (196)
+    T4   67.8 % (211)   16.0 % (462)   77.4 % (367)   19.3 % (244)
+    T5   65.8 % (307)   21.4 % (304)   67.3 % (376)   20.1 % (164)
+    T6   59.7 % (650)   17.5 % (530)   44.1 % (392)   11.6 % (199)

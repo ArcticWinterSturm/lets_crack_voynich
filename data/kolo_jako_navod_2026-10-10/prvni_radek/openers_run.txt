@@ -1,0 +1,79 @@
+740 paragraphs, 579 different first words
+
+== first words of paragraphs that are a wheel word, or one tall sign and a wheel word
+   tchor      x5   = wheel word (ring3)
+   pchedaiin  x4   = p + chedaiin (ring3)
+   paiin      x2   = p + aiin (ring4)
+   pdaiin     x2   = p + daiin (ring3)
+   pdar       x2   = p + dar (ring4)
+   dar        x1   = wheel word (ring4)
+   okeey      x1   = wheel word (ring1)
+   okees      x1   = wheel word (ring1)
+   daiin      x1   = wheel word (ring3)
+   pdal       x1   = p + dal (ring3)
+   polkeedal  x1   = p + olkeedal (centre)
+   tchedaiin  x1   = t + chedaiin (ring3)
+   kaiin      x1   = k + aiin (ring4)
+   taiin      x1   = t + aiin (ring4)
+
+== the commonest first words of paragraphs with the tall sign taken off (what the sign stands in front of)
+   ol 20, chedy 15, chor 13, chol 10, chedar 9, cheol 8, shol 8, olaiin 8, shedy 8, odaiin 7, ar 6, cheor 6, cho 5, or 5, cheody 5, sheody 5, olchedy 5, chedaiin 5, chody 4, oar 4, aiin 4, shor 4, chey 4, olor 4, shey 4, chdair 4, chedal 4, oaiin 3, chodaiin 3, chocthy 3, cheodaiin 3, sho 3, shdar 3, shdy 3, cheo 3, cheodar 3, daiin 3, dar 3, orain 3, olchdy 3
+
+== where the wheel words stand in the text of paragraphs: opens a paragraph / opens another line / inside / ends a line (of all)
+   all words: paragraph 0.021, line 0.096, inside 0.766, end 0.117; in first lines 0.198
+   centre dairal     all    3: paragraph   0, line   2, inside    1, end   0; in first lines   0 (0.00)
+   centre okear      all    6: paragraph   0, line   0, inside    4, end   2; in first lines   1 (0.17)
+   ring1  daiir      all   17: paragraph   0, line   7, inside    9, end   1; in first lines   2 (0.12)
+   ring1  daram      all    7: paragraph   0, line   0, inside    2, end   5; in first lines   1 (0.14)
+   ring1  dshdy      all    3: paragraph   0, line   1, inside    2, end   0; in first lines   0 (0.00)
+   ring1  karody     all    1: paragraph   0, line   0, inside    1, end   0; in first lines   1 (1.00)
+   ring1  okal       all  133: paragraph   0, line   3, inside  117, end  13; in first lines  14 (0.11)
+   ring1  okees      all    9: paragraph   1, line   0, inside    8, end   0; in first lines   1 (0.11)
+   ring1  okeey      all  159: paragraph   1, line  11, inside  143, end   4; in first lines  23 (0.14)
+   ring1  okey       all   55: paragraph   0, line   2, inside   49, end   4; in first lines   5 (0.09)
+   ring1  opaiin     all    9: paragraph   0, line   0, inside    8, end   1; in first lines   6 (0.67)
+   ring1  oty        all  103: paragraph   0, line   3, inside   75, end  25; in first lines  21 (0.20)
+   ring1  qokar      all  156: paragraph   0, line   7, inside  146, end   3; in first lines  26 (0.17)
+   ring1  saiin      all  120: paragraph   0, line  56, inside   56, end   8; in first lines   9 (0.07)
+   ring1  saly       all    2: paragraph   0, line   0, inside    1, end   1; in first lines   1 (0.50)
+   ring1  sar        all   69: paragraph   0, line  30, inside   27, end  12; in first lines   6 (0.09)
+   ring1  sos        all    3: paragraph   0, line   1, inside    0, end   2; in first lines   1 (0.33)
+   ring1  yty        all   20: paragraph   0, line   2, inside   15, end   3; in first lines   3 (0.15)
+   ring3  chedaiin   all   33: paragraph   0, line   1, inside   30, end   2; in first lines   3 (0.09)
+   ring3  daiin      all  816: paragraph   1, line 157, inside  529, end 129; in first lines  90 (0.11)
+   ring3  dal        all  210: paragraph   0, line   5, inside  158, end  47; in first lines  36 (0.17)
+   ring3  kedar      all    3: paragraph   0, line   0, inside    3, end   0; in first lines   2 (0.67)
+   ring3  lkeeol     all    2: paragraph   0, line   0, inside    2, end   0; in first lines   0 (0.00)
+   ring3  ofchey     all    3: paragraph   0, line   0, inside    3, end   0; in first lines   3 (1.00)
+   ring3  otal       all  125: paragraph   0, line   1, inside  113, end  11; in first lines  17 (0.14)
+   ring3  otey       all   43: paragraph   0, line   0, inside   42, end   1; in first lines  10 (0.23)
+   ring3  shes       all    5: paragraph   0, line   0, inside    4, end   1; in first lines   1 (0.20)
+   ring3  tchor      all   21: paragraph   5, line   7, inside    9, end   0; in first lines   7 (0.33)
+   ring4  aiin       all  459: paragraph   0, line   0, inside  421, end  38; in first lines  81 (0.18)
+   ring4  dar        all  282: paragraph   1, line  36, inside  202, end  43; in first lines  57 (0.20)
+   ring4  oteeody    all    7: paragraph   0, line   0, inside    7, end   0; in first lines   2 (0.29)
+   ring4  otodal     all    1: paragraph   0, line   0, inside    1, end   0; in first lines   1 (1.00)
+   ring4  sheky      all   30: paragraph   0, line   0, inside   29, end   1; in first lines   6 (0.20)
+   ring4  teodar     all    2: paragraph   0, line   0, inside    2, end   0; in first lines   0 (0.00)
+
+== wheel words with a tall sign put in front (p f t k + word): how often the book writes them and where
+   p+aiin       all   7: paragraph   2, line   4, inside   1, end   0; in first lines 3
+   t+aiin       all  45: paragraph   1, line  12, inside  27, end   5; in first lines 6
+   k+aiin       all  77: paragraph   1, line   0, inside  72, end   4; in first lines 9
+   t+aros       all   1: paragraph   0, line   0, inside   0, end   1; in first lines 0
+   p+chedaiin   all   4: paragraph   4, line   0, inside   0, end   0; in first lines 4
+   t+chedaiin   all   1: paragraph   1, line   0, inside   0, end   0; in first lines 1
+   p+daiin      all   3: paragraph   2, line   0, inside   1, end   0; in first lines 3
+   t+daiin      all   1: paragraph   0, line   0, inside   1, end   0; in first lines 0
+   p+dal        all   1: paragraph   1, line   0, inside   0, end   0; in first lines 1
+   p+dar        all   2: paragraph   2, line   0, inside   0, end   0; in first lines 2
+   p+okeey      all   1: paragraph   0, line   0, inside   1, end   0; in first lines 1
+   p+olkeedal   all   1: paragraph   1, line   0, inside   0, end   0; in first lines 1
+   t+opaiin     all   1: paragraph   0, line   0, inside   1, end   0; in first lines 1
+   t+shes       all   1: paragraph   0, line   0, inside   1, end   0; in first lines 1
+   k+shes       all   1: paragraph   0, line   0, inside   1, end   0; in first lines 0
+   k+yty        all   1: paragraph   0, line   0, inside   0, end   1; in first lines 0
+
+== wheel words (rings) in first lines against other lines, per 1000 words; by whether the wheel word holds p or f
+   with p or f : in first lines 9 of 6897 words (1.3 per 1000); in other lines 3 of 27981 (0.1 per 1000)
+   without     : in first lines 427 of 6897 words (61.9 per 1000); in other lines 2469 of 27981 (88.2 per 1000)

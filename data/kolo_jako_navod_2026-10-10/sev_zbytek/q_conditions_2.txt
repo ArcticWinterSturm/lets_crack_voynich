@@ -1,0 +1,91 @@
+hands 2, words as written: nothing, o, qo or y and then a tall sign (share in %)
+
+  by the end of the word before (and the first word of a line)
+                      nic     o    qo     y    qo/(o+qo)   n
+     -y                12    25    58     5          70%   2243
+     line start        29     8    44    19          85%   410
+     -n                 2    66    15    16          19%   388
+     -l                39    31    25     6          45%   381
+     -r                 7    56    19    17          25%   271
+     paragraph start    88     7     6     0          47%   153
+     -d                 4    33    47    16          59%   55
+
+  by the tall sign
+                      nic     o    qo     y    qo/(o+qo)   n
+     k                 12    25    56     7          69%   2364
+     t                 22    39    28    12          42%   1296
+     p                 52    25    17     7          40%   308
+     f                 33    33    20    14          38%   64
+
+  by the end before and the tall sign
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'k')        9    19    69     4          79%   1425
+     ('-y', 't')       15    37    41     7          53%   662
+     ('-l', 'k')       42    24    30     4          55%   239
+     ('-n', 'k')        2    64    21    13          25%   214
+     ('-n', 't')        3    67     9    21          12%   149
+     ('-r', 'k')        7    56    23    14          30%   145
+     ('-y', 'p')       25    36    31     8          46%   123
+     ('-l', 't')       32    44    18     7          29%   123
+     ('-r', 't')        6    58    13    23          19%   99
+
+  by the last two glyphs of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     -dy                9    24    62     5          72%   1363
+     -ey               18    23    55     4          70%   528
+     -ol               44    30    22     4          43%   263
+     -iin               2    65    15    17          19%   259
+     -ar                8    57    19    16          25%   173
+     -in                2    73    15    11          17%   114
+     -al               29    33    30     8          48%   110
+     -ky                9    39    42     9          52%   74
+     -or                4    54    24    17          31%   70
+     -ckhy              1    29    68     1          70%   68
+
+  by the glyph after the tall sign
+                      nic     o    qo     y    qo/(o+qo)   n
+     a                 13    33    46     9          59%   1459
+     e                 12    28    51     9          65%   1424
+     ch                37    28    24    11          46%   497
+     o                 45    23    27     5          54%   281
+     y                  5    35    57     3          62%   205
+     sh                49    23    23     5          51%   115
+
+  by the start of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     nic               14    29    49     7          63%   1595
+     o                 15    40    36     9          47%   691
+     qo                 8    36    52     4          59%   657
+     d                 17    33    40    10          55%   225
+     y                 14    31    36    19          53%   162
+     s                 22    36    38     4          51%   80
+
+  by the kind of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     other             15    30    48     7          61%   2039
+     qo+tall            6    36    53     5          59%   574
+     o+tall            11    42    36    11          46%   399
+     nic+tall          21    36    34     9          48%   278
+     y+tall            13    33    33    21          50%   131
+
+  after -y, by the kind of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'other')    12    22    61     5          73%   1329
+     ('-y', 'qo+tall')     7    27    63     3          70%   409
+     ('-y', 'o+tall')    11    33    49     7          59%   243
+     ('-y', 'nic+tall')    21    31    44     4          58%   176
+     ('-y', 'y+tall')    19    24    41    16          62%   86
+
+  after -y, by the place in the line
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'middle')    12    25    58     5          69%   1811
+     ('-y', 'second')    13    17    66     4          80%   235
+     ('-y', 'last')    13    32    49     6          61%   197
+
+  after -y, by the kind of the word after
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'next other')    10    25    60     5          71%   1288
+     ('-y', 'next qo+tall')     9    20    67     3          77%   347
+     ('-y', 'next o+tall')    15    24    56     5          70%   287
+     ('-y', 'next nic+tall')    30    35    28     6          44%   79
+     ('-y', 'next y+tall')    20    33    31    16          48%   45

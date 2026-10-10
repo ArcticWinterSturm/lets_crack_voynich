@@ -1,0 +1,52 @@
+turn of the inner disc: degrees of arc with e outside over a inside | a outside over e inside | both
+     0.0:   0.1 |  12.7 |  12.8
+   108.0:  16.9 |  20.0 |  36.9
+   107.5:  16.8 |  20.5 |  37.3
+   102.5:  24.6 |  26.8 |  51.4
+   103.0:  23.6 |  25.8 |  49.4
+    34.5:  16.9 |  16.0 |  32.9
+   300.5:   9.1 |  25.7 |  34.8
+best turns by 'e outside over a inside':
+    77.5:  26.9 |  10.6
+    78.0:  26.5 |  11.1
+   100.0:  26.5 |  29.5
+   120.5:  26.5 |  21.5
+   121.0:  26.5 |  22.0
+    77.0:  26.4 |  10.1
+   101.5:  26.3 |  27.9
+   121.5:  26.3 |  22.5
+turns within a tenth of the best (26.9 degrees): from 76.0 to 122.5
+best turns by both:
+    97.5:  57.0
+    98.0:  56.8
+    97.0:  56.5
+    98.5:  56.3
+    99.0:  56.0
+mean over all turns: 9.9; the drawn position 0.1
+words of each ring dealt anew over its word places: a best turn as good as 26.9 in 243 of 300
+pairs at the turn 107.8 (word of ring 1, word of ring 3 under it, with the overlap in degrees):
+   316.3  saly       (a      ) over kedar      (both   )   6.0
+   327.1  soeos      (e      ) over kedar      (both   )   4.6
+     3.1  soefchees  (e      ) over daiin      (a      )   3.3
+     3.1  soefchees  (e      ) over aiin       (a      )   4.5
+    18.3  sos        (neither) over otal       (a      )   4.4
+    24.3  okey       (e      ) over otal       (a      )   4.0
+    32.7  defo       (e      ) over daro       (a      )   4.9
+    64.5  ofol       (neither) over otey       (e      )   2.8
+    72.1  sar        (a      ) over otey       (e      )   4.2
+    81.7  ddal       (a      ) over ofchey     (e      )   6.9
+    91.9  yty        (neither) over shes       (e      )   2.4
+   117.0  otey       (e      ) over okeeod     (e      )   4.0
+   126.7  dshdy      (neither) over okeeod     (e      )   4.9
+   137.6  dkals      (a      ) over lkeeol     (e      )   2.0
+   145.8  oty        (neither) over lkeeol     (e      )   3.9
+   152.3  pchchy     (neither) over lkeeol     (e      )   5.4
+   170.4  opaiin     (a      ) over dkedar     (both   )   5.5
+   187.4  karody     (a      ) over aros       (a      )   6.9
+   215.8  daram      (a      ) over chedaiin   (both   )   8.5
+   226.9  qokar      (a      ) over chedaiin   (both   )   5.5
+   243.8  okal       (a      ) over eeety      (e      )   6.7
+   263.4  shkeal     (both   ) over deeodal    (both   )   6.0
+   274.6  dydas      (a      ) over deeodal    (both   )   7.0
+   292.4  sher       (e      ) over tchor      (neither)   6.2
+   301.8  saiin      (a      ) over tchor      (neither)   6.4

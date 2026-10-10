@@ -1,0 +1,56 @@
+4045 lines, 34720 words; a word is first in 11.7% and last in 11.7% of cases
+
+ring1: word, on a seam, times in the book, first share, last share, from the word itself or from its family
+   saly               2   first 40.7%   last 40.9%   family sa- (415) and -ly (367)
+   soeos              0   first 58.8%   last  7.6%   family so- (291) and -os (303)
+   okees              9   first 11.1%   last  0.0%   word
+   soefchees          0   first 58.8%   last  3.5%   family so- (291) and -es (254)
+   sos                3   first 58.8%   last  7.6%   family so- (291) and -os (303)
+   okey              55   first  5.5%   last  7.3%   word
+   defo               0   first 17.1%   last  0.0%   family de- (35) and -fo (2)
+   rkedam     SEAM    0   first  0.0%   last 72.9%   family rk- (3) and -am (679)
+   ofol               0   first  4.8%   last  5.5%   family of- (63) and -ol (3254)
+   sar               69   first 43.5%   last 17.4%   word
+   ddal               0   first 20.0%   last 13.2%   family dd- (5) and -al (1807)
+   yty               20   first 10.0%   last 15.0%   word
+   daiir             17   first 41.2%   last  5.9%   word
+   otey              43   first  0.0%   last  2.3%   word
+   dshdy              3   first 73.3%   last 10.4%   family dsh- (135) and -dy (6271)
+   dkals      SEAM    0   first  0.0%   last 35.6%   family dk- (17) and -ls (101)
+   oty              103   first  3.9%   last 24.3%   word
+   pchchy             0   first 59.8%   last  8.3%   family pch- (239) and -chy (857)
+   opaiin             9   first  0.0%   last 11.1%   word
+   dal              214   first  2.3%   last 22.4%   word
+   karody             1   first  1.8%   last 10.4%   family ka- (282) and -dy (6271)
+   okeey            159   first  7.5%   last  2.5%   word
+   daram      SEAM    7   first  0.0%   last 71.4%   word
+   qokar            156   first  3.8%   last  1.9%   word
+   okal             133   first  1.5%   last  9.8%   word
+   okal             133   first  1.5%   last  9.8%   word
+   shkeal             0   first  2.2%   last 13.2%   family shk- (45) and -al (1807)
+   dydas              0   first  2.7%   last 15.1%   family dy- (300) and -as (53)
+   sher               0   first  2.9%   last  0.0%   family she- (1773) and -er (10)
+   saiin      SEAM  118   first 45.8%   last  5.9%   word
+   4 words on a seam: mean last share 46.5% (reached by 30 of 20000 deals, at most it in 19970); mean edge share 57.9% (reached by 660, at most it in 19340)
+
+ring3: word, on a seam, times in the book, first share, last share, from the word itself or from its family
+   daiin            813   first 19.4%   last 15.9%   word
+   otey              43   first  0.0%   last  2.3%   word
+   ofchey             3   first  4.8%   last  4.2%   family of- (63) and -ey (3673)
+   shes               5   first  0.0%   last 20.0%   word
+   okeeod             0   first  6.4%   last 15.7%   family ok- (2031) and -od (185)
+   lkeeol     SEAM    2   first  1.4%   last  5.5%   family lk- (415) and -ol (3254)
+   dkedar             0   first  0.0%   last  7.9%   family dk- (17) and -ar (2388)
+   aros               0   first  1.3%   last  7.6%   family ar- (457) and -os (303)
+   chedaiin          33   first  3.0%   last  6.1%   word
+   eeety      SEAM    0   first  1.9%   last 19.8%   family ee- (52) and -ty (405)
+   deeodal            0   first 17.1%   last 13.2%   family de- (35) and -al (1807)
+   tchor             21   first 57.1%   last  0.0%   word
+   kedar      SEAM    3   first  2.0%   last  7.9%   family ke- (394) and -ar (2388)
+   dal              214   first  2.3%   last 22.4%   word
+   daiin            813   first 19.4%   last 15.9%   word
+   aiin             459   first  0.2%   last  8.5%   word
+   otal             125   first  0.8%   last  8.8%   word
+   daro               0   first 14.9%   last 41.4%   family da- (2104) and -ro (29)
+   3 words on a seam: mean last share 11.1% (reached by 10666 of 20000 deals, at most it in 9383); mean edge share 12.9% (reached by 16344, at most it in 3684)
+

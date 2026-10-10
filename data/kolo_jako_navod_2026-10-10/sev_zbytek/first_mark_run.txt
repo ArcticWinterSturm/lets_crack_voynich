@@ -1,0 +1,24 @@
+
+none (reading A): fits 10 of 11
+   [vs ar]okees ANO 58% of 941  |  [o d]soefchees -- (4)  |  [l m]sos ANO 43% of 7  |  [f o]rkedam ANO 85% of 106  |  [s y]daiir ANO 72% of 1057  |  [a r]opaiin ANO 59% of 121  |  [v r]okeey ANO 58% of 941  |  [d o l]shkeal ANO 95% of 1445  |  [o k]sher ANO 98% of 119  |  [o d]okeeod ne 30% of 139  |  [l o]lkeeol ANO 87% of 151  |  [s y]chedaiin ANO 93% of 2128
+
+pen: fits 4 of 6
+   [vs ar]okees -- (1)  |  [o d]soefchees -- (2)  |  [l m]sos -- (0)  |  [f o]rkedam -- (1)  |  [s y]daiir ne 25% of 8  |  [a r]opaiin ANO 57% of 56  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 77% of 13  |  [o k]sher ANO 98% of 81  |  [o d]okeeod ne 26% of 35  |  [l o]lkeeol -- (3)  |  [s y]chedaiin ANO 94% of 17
+
+start: fits 7 of 8
+   [vs ar]okees ANO 47% of 15  |  [o d]soefchees -- (1)  |  [l m]sos -- (0)  |  [f o]rkedam -- (1)  |  [s y]daiir ANO 53% of 30  |  [a r]opaiin ANO 64% of 14  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 89% of 170  |  [o k]sher ANO 95% of 39  |  [o d]okeeod ne 30% of 23  |  [l o]lkeeol ANO 100% of 9  |  [s y]chedaiin ANO 89% of 35
+
+has: fits 8 of 9
+   [vs ar]okees ANO 41% of 17  |  [o d]soefchees -- (3)  |  [l m]sos -- (0)  |  [f o]rkedam ANO 100% of 6  |  [s y]daiir ANO 55% of 38  |  [a r]opaiin ANO 62% of 77  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 91% of 231  |  [o k]sher ANO 98% of 86  |  [o d]okeeod ne 29% of 85  |  [l o]lkeeol ANO 89% of 18  |  [s y]chedaiin ANO 90% of 51
+
+two: fits 4 of 5
+   [vs ar]okees ne 35% of 26  |  [o d]soefchees -- (0)  |  [l m]sos -- (0)  |  [f o]rkedam -- (0)  |  [s y]daiir ANO 54% of 24  |  [a r]opaiin -- (0)  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 79% of 14  |  [o k]sher -- (0)  |  [o d]okeeod -- (4)  |  [l o]lkeeol ANO 92% of 12  |  [s y]chedaiin ANO 91% of 33
+
+ownend: fits 6 of 7
+   [vs ar]okees ANO 57% of 21  |  [o d]soefchees -- (1)  |  [l m]sos -- (1)  |  [f o]rkedam -- (0)  |  [s y]daiir ANO 54% of 13  |  [a r]opaiin -- (0)  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 100% of 33  |  [o k]sher ANO 100% of 12  |  [o d]okeeod ne 17% of 6  |  [l o]lkeeol ANO 76% of 25  |  [s y]chedaiin ANO 91% of 68
+
+ownhas: fits 7 of 9
+   [vs ar]okees ANO 62% of 24  |  [o d]soefchees -- (4)  |  [l m]sos -- (1)  |  [f o]rkedam ANO 100% of 5  |  [s y]daiir ne 6% of 180  |  [a r]opaiin ANO 70% of 44  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 92% of 498  |  [o k]sher ANO 96% of 47  |  [o d]okeeod ne 38% of 112  |  [l o]lkeeol ANO 87% of 151  |  [s y]chedaiin ANO 61% of 109
+
+next: fits 6 of 8
+   [vs ar]okees ne 43% of 7  |  [o d]soefchees -- (0)  |  [l m]sos -- (0)  |  [f o]rkedam -- (0)  |  [s y]daiir ANO 69% of 13  |  [a r]opaiin ANO 67% of 6  |  [v r]okeey -- (0)  |  [d o l]shkeal ANO 90% of 134  |  [o k]sher ANO 100% of 14  |  [o d]okeeod ne 25% of 24  |  [l o]lkeeol ANO 92% of 13  |  [s y]chedaiin ANO 87% of 52

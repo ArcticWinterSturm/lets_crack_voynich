@@ -1,0 +1,214 @@
+LEAF f66r, line by line (sign before the line, locus)
+
+     y f66r.50  (column word rary)
+    pdaiin  oteedy  opchedy  chap  chefchy  shddy  ypches  cholpchd  okedals
+    curves  0 2 3 2 5 2 3 4 1     steps: up +1 -1 up dn +1 +1 dn
+    tall    p t p p f . p p k     loops: 2 2 2 2 1 . 2 2 1
+    head    K K KB BK BKB B KB BKB K     tail: aiin dy dy - - dy s ld als
+
+     o f66r.51  (column word rary)
+    sair  shekey  qokeedar  okal  okedy  qokeedy  qokal  okedy  qokshd
+    curves  0 4 2 0 1 2 0 1 2     steps: up dn dn +1 +1 dn +1 +1
+    tall    . k k k k k k k k     loops: . 1 1 1 1 1 1 1 1
+    head    - BK K K K K K K KB     tail: air - ar al dy ody al dy od
+
+     s f66r.52  (column word sals)
+    ykshedy  chady  cthdy  qokees  cheeo  okchody  chekeey  chedy  chckhy
+    curves  3 2 2 2 4 2 5 3 4     steps: -1 = = up dn up dn +1
+    tall    k . cth k . k k . ckh     loops: 1 . 2 1 . 1 1 . 1
+    head    KB B KB K B KB BK B BKB     tail: dy dy y os - ody - y -
+
+    sh f66r.53  (column word sals)
+    shdy  qotedy  chdy  chedy  qotedal  chcpheor  ykady  dar  qoteykolar
+    curves  2 1 2 3 1 5 0 0 1     steps: -1 +1 +1 dn up dn = +1
+    tall    . t . . t cph k . tk     loops: . 2 . . 2 2 1 . 21
+    head    B K B B K BKB K - KK     tail: y ody y y al r ady ar ar
+
+     y f66r.54  (column word qor)
+    qokeeody  qokeody  qokeody  qokar  sheky  qokeeody  okedy  kodary
+    curves  2 1 1 0 3 2 1 0     steps: -1 = -1 up -1 -1 -1
+    tall    k k k k k k k k     loops: 1 1 1 1 1 1 1 1
+    head    K K K K BK K K K     tail: ody ody ody ar - ody dy ary
+
+     d f66r.55  (column word qor)
+    ykeeody  choekeey  okeody  chekeody  qokeey  dyky  chctho  rotaiin
+    curves  2 5 1 4 2 0 4 0     steps: up dn up dn dn up dn
+    tall    k k k k k k cth t     loops: 1 1 1 1 1 1 2 2
+    head    K BK K BK K K BKB K     tail: ody y ody dy oy yy - aiin
+
+     o f66r.56  (column word qor)
+    dsheol  okaiin  sheodaiin
+    curves  3 0 3     steps: dn up
+    tall    . k .     loops: . 1 .
+    head    B K B     tail: ol aiin aiin
+
+     f f66r.57  (column word dary)
+    tocpheey  dol  kchody  qokeody  qokshy  qopaiin  dairykodas  okyd
+    curves  4 0 2 1 2 0 0 0     steps: dn up -1 +1 dn = =
+    tall    tcph . k k k p k k     loops: 22 . 1 1 1 2 1 1
+    head    KKB - KB K KB K K K     tail: y ol dy ody oy aiin as yd
+
+   169 f66r.58  (column word dary)
+    dsholdaiir  dalky  shky  qoky  shekair  choty  dar  okeey  shdy  ykol
+    curves  2 0 2 0 3 2 0 2 2 0     steps: dn up dn up -1 dn up = dn
+    tall    . k k k k t . k . k     loops: . 1 1 1 1 2 . 1 . 1
+    head    B K BK K BK BK - K B K     tail: aiir aly - oy ir y ar y y ol
+
+     x f66r.59  (column word ykeol)
+    qocheky  shcthy  dalalshedy  chetarsheod  shokaiir  chckhhy  dard
+    curves  3 4 3 6 2 4 0     steps: +1 -1 up dn up dn
+    tall    k cth . t k ckh .     loops: 1 2 . 2 1 1 .
+    head    BK BKB B BKB BK BKB -     tail: oy - aldy od aiir y ard
+
+   air f66r.60  (column word ykeol)
+    shor  sheodal  sholdy  qokchedy  qopchy  qotychedaiir  cheeskardy
+    curves  2 3 2 3 2 3 4     steps: +1 -1 +1 -1 +1 +1
+    tall    . . . k p t k     loops: . . . 1 2 2 1
+    head    B B B KB KB KB BK     tail: r al ldy ody oy aiir ardy
+
+     d f66r.61  (column word ykeol)
+    qokchey  qokaiir  cheky  daly  daiin  dalshedy  chedy  lkar  ol  okedy
+    curves  3 0 3 0 0 3 3 0 0 1     steps: dn up dn = up = dn = +1
+    tall    k k k . . . . k . k     loops: 1 1 1 . . . . 1 . 1
+    head    KB K BK - - B B K - K     tail: oy aiir - aly aiin aldy y ar l dy
+
+    sh f66r.62  (column word saly)
+    ol  cheeky  daiir  chky  axor  akarihy  daiin
+    curves  0 4 0 2 0 0 0     steps: up dn up dn = =
+    tall    . k . k . k .     loops: . 1 . 1 . 1 .
+    head    - BK - BK - K -     tail: l - aiir - or y aiin
+
+     y f66r.63  (column word saly)
+    pchof  sholfordaiin  qotar  otalor  fchedyr  chedy  dar  odair  ofaram
+    curves  2 2 0 0 3 3 0 0 0     steps: = dn = up = dn = =
+    tall    pf f t t f . . . f     loops: 21 1 2 2 1 . . . 1
+    head    KBK BK K K KB B - - K     tail: - aiin ar or yr y ar air am
+
+     f f66r.64  (column word salf)
+    dalcheeeky  sheol  dairody  chekchy  shed  ykesho  l  lor  sheorcheal
+    curves  5 3 0 5 3 3 0 0 6     steps: dn dn up dn = dn = up
+    tall    k . . k . k . . .     loops: 1 . . 1 . 1 . . .
+    head    BK B - BKB B KB - - BB     tail: aly l ody - - o - or al
+
+     f f66r.65  (column word salf)
+    dor  shedy  okar  shedy  kcheody  chxar  daly  fchdar  cheoraly  ry
+    curves  0 3 0 3 3 2 0 2 3 0     steps: up dn up = -1 dn up +1 dn
+    tall    . . k . k . . f . .     loops: . . 1 . 1 . . 1 . .
+    head    - B K B KB B - KB B -     tail: or y ar y dy ar aly ar aly y
+
+     y f66r.66  (column word fary)
+    shor  shckheody  dalshedy  qokoralshes
+    curves  2 5 3 3     steps: up dn =
+    tall    . ckh . k     loops: . 1 . 1
+    head    B BKB B KB     tail: r dy aldy als
+
+     d f66r.67  (column word qotesy)
+    psheody  cfhol  shofol  okeody  qokaldy  ytarody  shedy  shedy  dair
+    curves  3 2 2 1 0 0 3 3 0     steps: -1 = -1 -1 = up = dn
+    tall    p cfh f k k t . . .     loops: 2 1 1 1 1 2 . . .
+    head    KB KB BK K K K B B -     tail: dy l ol ody aldy ody y y air
+
+     s f66r.68  (column word qotesy)
+    sairol  daiin  daiin  dal  dol  cheody  dairaly  dairal  dolarshydor
+    curves  0 0 0 0 0 3 0 0 2     steps: = = = = up dn = up
+    tall    . . . . . . . . .     loops: . . . . . . . . .
+    head    - - - - - B - - B     tail: ol aiin aiin al ol dy aly al or
+
+     f f66r.69  (column word qotesy)
+    tosheo  qokaldy  oky  ol  kcheeky  qoky  dary  okees  oly
+    curves  3 0 0 0 4 0 0 2 0     steps: dn = = up dn = up dn
+    tall    t k k . kk k . k .     loops: 2 1 1 . 11 1 . 1 .
+    head    KB K K - KBK K - K -     tail: o aldy y l - oy ary s ly
+
+     c f66r.70  (column word ykaly)
+    todeeey  keody  chdy  keody  shedy  shekeefy  chdy  sheol  shol  kedy  daly
+    curves  3 1 2 1 3 5 2 3 2 1 0     steps: dn +1 -1 up up dn +1 -1 -1 -1
+    tall    t k . k . kf . . . k .     loops: 2 1 . 1 . 11 . . . 1 .
+    head    K K B K B BKK B B B K -     tail: dy dy y dy y - y l l y aly
+
+   172 f66r.71  (column word ykaly)
+    saiir  cheol  kal  sheody  chcthedy  dal  shol  qokeody  chody  kechody
+    curves  0 3 0 3 5 0 2 1 2 3     steps: up dn up up dn up -1 +1 +1
+    tall    . . k . cth . . k . k     loops: . . 1 . 2 . . 1 . 1
+    head    - B K B BKB - B K B KB     tail: aiir l l dy y al l ody dy dy
+
+     x f66r.72  (column word doly)
+    sshedy  oteedy  ykeeody  sheocthy  olldlshedy  chokeey  chekey  chey
+    curves  3 2 2 5 3 4 4 3     steps: -1 = up dn +1 = -1
+    tall    . t k cth . k k .     loops: . 2 1 2 . 1 1 .
+    head    B K K BKB B BK BK B     tail: dy dy ody y lldldy y - -
+
+     o f66r.73  (column word saiin)
+    ysheeod  qoteeod  qotolqoky  chckhedy  shey  dcheol  cheky  cheodor
+    curves  4 2 0 5 3 3 3 3     steps: dn dn up dn = = =
+    tall    . t tk ckh . . k .     loops: . 2 21 1 . . 1 .
+    head    B K KK BKB B B BK B     tail: od od oy y - ol - or
+
+   195 f66r.74  (column word saiin)
+    ydaiin  shedy  otchedy  oteochey  tolchedy  lsheody  qokydaiin  otam
+    curves  0 3 3 4 3 3 0 0     steps: up = +1 -1 = dn =
+    tall    . . t t t . k t     loops: . . 2 2 2 . 1 2
+    head    - B KB KB KB B K K     tail: aiin y dy oy ldy ody aiin am
+
+     l f66r.75  (column word saiin)
+    tcheo  sheor  oteody  lpcheesolar  alkey  otey  ltsholy  shecthy  rol
+    curves  3 3 1 4 1 1 2 5 0     steps: = dn up dn = +1 up dn
+    tall    t . t p k t t cth .     loops: 2 . 2 2 1 2 2 2 .
+    head    KB B K KB K K KB BKB -     tail: - r ody ar ly y oly - ol
+
+     r f66r.76  (column word qokal)
+    daiin  sheol  qocthedy  qokedy  lchey  qokaly  shcthy  qotal  otchdy
+    curves  0 3 3 1 3 0 4 0 2     steps: up = dn up dn up dn up
+    tall    . . cth k . k cth t t     loops: . . 2 1 . 1 2 2 2
+    head    - B KB K B K BKB K KB     tail: aiin l ody ody y aly - al dy
+
+     t f66r.77  (column word qokal)
+    qokey  ar  olkeol  qokal  cheoky  ykchdy  chody  sheody  qoky  ldy
+    curves  1 0 1 0 3 2 2 3 0 0     steps: -1 +1 -1 up -1 = +1 dn =
+    tall    k . k k k k . . k .     loops: 1 . 1 1 1 1 . . 1 .
+    head    K - K K BK KB B B K -     tail: oy r ol al y dy dy dy oy dy
+
+     o f66r.78  (column word qolsa)
+    dor  aiin  sheeol  lshedy  lchedy  cheedy  shekol  dalol  lodaiin
+    curves  0 0 4 3 3 4 3 0 0     steps: = up -1 = +1 -1 dn =
+    tall    . . . . . . k . .     loops: . . . . . . 1 . .
+    head    - - B B B B BK - -     tail: or iin l dy dy y l ol aiin
+
+     x f66r.79  (column word qolsa)
+    sheol  oteeyldaiin  okalchedy  pchedy  kody  qotchedy  cphedy
+    curves  3 2 3 3 0 3 3     steps: -1 +1 = dn up =
+    tall    . t k p k t cph     loops: . 2 1 2 1 2 2
+    head    B K KB KB K KB KB     tail: l aiin aldy y dy ody y
+
+     p f66r.80  (column word qolsa)
+    daiin  shey  qoteoly  raiin  sheedy  shcthy  lkeol  qokol  dkar
+    curves  0 3 1 0 4 4 1 0 0     steps: up dn -1 up = dn -1 =
+    tall    . . t . . cth k k k     loops: . . 2 . . 2 1 1 1
+    head    - B K - B BKB K K K     tail: aiin - oly aiin y - ol ol ar
+
+     d f66r.81  (column word raral)
+    lchey  lkeedy  chety  shekaly  shckhar
+    curves  3 2 3 3 4     steps: -1 +1 = +1
+    tall    . k t k ckh     loops: . 1 2 1 1
+    head    B K BK BK BKB     tail: y dy - ly r
+
+WHEEL, the word rings clockwise from the bar (marks in brackets are passed over)
+
+  ring1
+    saly  soeos  okees  soefchees  sos  okey  defo  rkedam  ofol  sar  ddal  yty  daiir  otey  dshdy  dkals  oty  pchchy  opaiin  dal  karody  okeey  daram  qokar  okal  okal  shkeal  dydas  sher  saiin
+    curves  0 1 2 5 0 1 1 1 0 0 0 0 0 1 2 0 0 4 0 0 0 2 0 0 0 0 3 0 3 0     steps: +1 +1 up dn +1 = = -1 = = = = +1 +1 dn = up dn = = up dn = = = up dn up dn
+    tall    . . k f . k f k f . . t . t . k t p p . k k . k k k k . . .     loops: . . 1 1 . 1 1 1 1 . . 2 . 2 . 1 2 2 2 . 1 1 . 1 1 1 1 . . .
+    head    - - K KB - K K K K - - K - K B K K KBB K - K K - K K K BK - B -     tail: aly os s os os y o am ol ar al y aiir y dy als y - aiin al ody y am ar al al l as - aiin
+
+  ring3
+    daiin  otey  ofchey  shes  okeeod  lkeeol  dkedar  aros  chedaiin  eeety  deeodal  tchor  kedar  dal  daiin  aiin  otal  daro
+    curves  0 1 3 3 2 2 1 0 3 3 2 2 1 0 0 0 0 0     steps: +1 up = -1 = -1 -1 up = -1 = -1 -1 = = = =
+    tall    . t f . k k k . . t . t k . . . t .     loops: . 2 1 . 1 1 1 . . 2 . 2 1 . . . 2 .
+    head    - K KB B K K K - B K - KB K - - - K -     tail: aiin y y - od ol ar os aiin - al r ar al aiin iin al o
+
+  ring4
+    aiin  dar  teodar  otodal  sheky  oteeody
+    curves  0 0 1 0 3 2     steps: = +1 -1 up -1
+    tall    . . t t k t     loops: . . 2 2 1 2
+    head    - - K K BK K     tail: iin ar ar al - ody
+

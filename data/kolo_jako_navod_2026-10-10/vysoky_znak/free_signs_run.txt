@@ -1,0 +1,54 @@
+
+########## hand 1: 1250 lines on 112 pages
+  share of t by the glyph before the sign inside the word: o 663/1743  y 170/386  e 36/97  ch 26/85  c 29/41  l 6/22  i 8/17
+  free signs: 2308, t 922 (0.399)
+  free signs in lines with f and no p: 35; dealt anew within the page: mean 35.0, least 35, most 35
+  free signs in lines with p and no f: 97; dealt anew within the page: mean 97.0, least 97, most 97
+  last free sign of a line and first of the next: 796; dealt anew within the page: mean 796.0, least 796, most 796
+  last free sign of a line and first of the next are the same: 472; dealt anew within the page: mean 443.8, least 408, most 481
+  lines two apart with a majority each: 201; dealt anew within the page: mean 183.3, least 158, most 208
+  lines two apart with the same majority: 140; dealt anew within the page: mean 129.9, least 107, most 152
+  lines with 4+ free signs: 153; dealt anew within the page: mean 153.0, least 153, most 153
+  lines with 4+ free signs that hold one sign only: 35; dealt anew within the page: mean 31.1, least 21, most 43
+  neighbouring lines with a majority each: 246; dealt anew within the page: mean 228.5, least 199, most 257
+  neighbouring lines with the same majority: 173; dealt anew within the page: mean 158.6, least 136, most 184
+  next free sign in the same line: 1275; dealt anew within the page: mean 1275.0, least 1275, most 1275
+  next free sign in the same line is the same: 777; dealt anew within the page: mean 724.1, least 688, most 765
+  t among the free signs of lines with f and no p: 18; dealt anew within the page: mean 14.2, least 5, most 21
+  t among the free signs of lines with p and no f: 59; dealt anew within the page: mean 46.0, least 34, most 60
+
+########## hand 2: 1059 lines on 46 pages
+  share of t by the glyph before the sign inside the word: o 760/2524  l 42/361  y 160/339  e 49/182  ch 11/44
+  free signs: 1953, t 889 (0.455)
+  free signs in lines with f and no p: 55; dealt anew within the page: mean 55.0, least 55, most 55
+  free signs in lines with p and no f: 174; dealt anew within the page: mean 174.0, least 174, most 174
+  last free sign of a line and first of the next: 644; dealt anew within the page: mean 644.0, least 644, most 644
+  last free sign of a line and first of the next are the same: 359; dealt anew within the page: mean 352.2, least 324, most 384
+  lines two apart with a majority each: 196; dealt anew within the page: mean 185.2, least 160, most 209
+  lines two apart with the same majority: 135; dealt anew within the page: mean 125.2, least 102, most 143
+  lines with 4+ free signs: 156; dealt anew within the page: mean 156.0, least 156, most 156
+  lines with 4+ free signs that hold one sign only: 31; dealt anew within the page: mean 28.4, least 18, most 41
+  neighbouring lines with a majority each: 205; dealt anew within the page: mean 196.6, least 174, most 216
+  neighbouring lines with the same majority: 150; dealt anew within the page: mean 132.2, least 114, most 151
+  next free sign in the same line: 1131; dealt anew within the page: mean 1131.0, least 1131, most 1131
+  next free sign in the same line is the same: 684; dealt anew within the page: mean 632.7, least 591, most 670
+  t among the free signs of lines with f and no p: 19; dealt anew within the page: mean 20.4, least 12, most 28
+  t among the free signs of lines with p and no f: 100; dealt anew within the page: mean 84.1, least 65, most 103
+
+########## hand 3: 892 lines on 31 pages
+  share of t by the glyph before the sign inside the word: o 921/2594  l 15/442  y 92/223  e 34/130  ch 15/50  i 8/17  sh 2/16
+  free signs: 2192, t 992 (0.453)
+  free signs in lines with f and no p: 33; dealt anew within the page: mean 33.0, least 33, most 33
+  free signs in lines with p and no f: 153; dealt anew within the page: mean 153.0, least 153, most 153
+  last free sign of a line and first of the next: 676; dealt anew within the page: mean 676.0, least 676, most 676
+  last free sign of a line and first of the next are the same: 367; dealt anew within the page: mean 350.6, least 320, most 404
+  lines two apart with a majority each: 219; dealt anew within the page: mean 216.0, least 189, most 246
+  lines two apart with the same majority: 136; dealt anew within the page: mean 122.5, least 89, most 151
+  lines with 4+ free signs: 224; dealt anew within the page: mean 224.0, least 224, most 224
+  lines with 4+ free signs that hold one sign only: 46; dealt anew within the page: mean 25.6, least 14, most 39
+  neighbouring lines with a majority each: 228; dealt anew within the page: mean 222.2, least 196, most 254
+  neighbouring lines with the same majority: 130; dealt anew within the page: mean 126.8, least 104, most 152
+  next free sign in the same line: 1399; dealt anew within the page: mean 1399.0, least 1399, most 1399
+  next free sign in the same line is the same: 803; dealt anew within the page: mean 725.9, least 665, most 773
+  t among the free signs of lines with f and no p: 14; dealt anew within the page: mean 13.0, least 6, most 23
+  t among the free signs of lines with p and no f: 84; dealt anew within the page: mean 75.3, least 60, most 88

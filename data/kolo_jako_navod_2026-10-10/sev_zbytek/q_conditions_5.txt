@@ -1,0 +1,53 @@
+hands 5, words as written: nothing, o, qo or y and then a tall sign (share in %)
+
+  by the end of the word before (and the first word of a line)
+                      nic     o    qo     y    qo/(o+qo)   n
+     -y                23    27    35    16          56%   191
+     -l                24    45    19    12          30%   42
+     line start        31     6    31    31          83%   32
+
+  by the tall sign
+                      nic     o    qo     y    qo/(o+qo)   n
+     k                 20    29    35    16          54%   192
+     t                 26    41    17    17          29%   125
+     p                 42    26     6    26          20%   31
+
+  by the end before and the tall sign
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'k')       20    26    43    11          62%   115
+     ('-y', 't')       25    31    24    20          43%   55
+
+  by the last two glyphs of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     -dy               19    26    39    15          60%   118
+
+  by the glyph after the tall sign
+                      nic     o    qo     y    qo/(o+qo)   n
+     e                 16    33    28    22          46%   165
+     a                 19    49    25     7          33%   69
+     ch                36    28    17    19          38%   64
+
+  by the start of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     nic               19    31    29    21          48%   150
+     o                 15    51    21    13          29%   53
+     qo                12    40    42     5          52%   40
+
+  by the kind of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     other             21    34    25    20          42%   172
+     o+tall            18    44    21    18          32%   39
+     qo+tall            8    43    43     5          50%   37
+     nic+tall          19    39    33     8          46%   36
+
+  after -y, by the kind of the word before
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'other')    25    25    32    19          56%   101
+
+  after -y, by the place in the line
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'middle')    18    28    36    18          57%   155
+
+  after -y, by the kind of the word after
+                      nic     o    qo     y    qo/(o+qo)   n
+     ('-y', 'next other')    18    30    35    17          54%   105

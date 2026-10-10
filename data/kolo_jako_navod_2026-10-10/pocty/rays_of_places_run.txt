@@ -1,0 +1,44 @@
+
+== inner disc turned 64.0: place of the row, then for the four quarters ring 1 / ring 3 on the ray
+    1 o     [v] / daiin:0                  |   rkedam:1 / .                   |   dkals:0 / [yf]                 |   . / deeodal:2                  both with k or t: 0 (same 0, other 0)
+    2 l     saly:0 / daiin:0               |   rkedam:1 / shes:3              |   dkals:0 / .                    |   qokar:0 / deeodal:2            both with k or t: 0 (same 0, other 0)
+    3 d     saly:0 / .                     |   [sh] / shes:3                  |   oty:0 / aros:0                 |   qokar:0 / deeodal:2            both with k or t: 0 (same 0, other 0)
+    4 r     soeos:1 / aiin:0               |   . / [o]                        |   pchchy:4 / aros:0              |   qokar:0 / deeodal:2            both with k or t: 0 (same 0, other 0)
+    5 v     soeos:1 / .                    |   ofol:0 / .                     |   pchchy:4 / [s]                 |   okal:0 / .                     both with k or t: 0 (same 0, other 0)
+    6 x     [vs] / otal:0                  |   sar:0 / .                      |   [a] / [y]                      |   okal:0 / [vo]                  both with k or t: 0 (same 0, other 0)
+    7 k     [ar] / otal:0                  |   . / okeeod:2                   |   opaiin:0 / chedaiin:3          |   okal:0 / .                     both with k or t: 0 (same 0, other 0)
+    8 m     okees:2 / daro:0               |   ddal:0 / okeeod:2              |   opaiin:0 / chedaiin:3          |   [d] / tchor:2                  both with k or t: 0 (same 0, other 0)
+    9 f     okees:2 / daro:0               |   ddal:0 / okeeod:2 [l]          |   opaiin:0 dal:0 / chedaiin:3    |   [o] [l] / tchor:2              both with k or t: 0 (same 0, other 0)
+   10 169v  [d] soefchees:5 / [v]          |   yty:0 / [l] [o]                |   dal:0 / chedaiin:3             |   shkeal:3 / tchor:2             both with k or t: 1 (same 0, other 1)
+   11 t     soefchees:5 / .                |   . / .                          |   karody:0 / .                   |   shkeal:3 / [sh]                both with k or t: 0 (same 0, other 0)
+   12 r?    [l] / daiin:0                  |   [y] / lkeeol:2                 |   karody:0 / [k]                 |   dydas:0 / tedar:1              both with k or t: 0 (same 0, other 0)
+   13 170   sos:0 / daiin:0                |   daiir:0 / lkeeol:2             |   [v] / eeety:3                  |   dydas:0 / tedar:1              both with k or t: 0 (same 0, other 0)
+   14 171   okey:1 / otey:1                |   otey:1 / dkedar:1              |   [r] okeey:2 / eeety:3          |   [o] [k] / tedar:1              both with k or t: 3 (same 0, other 3)
+   15 y     . / otey:1                     |   . / dkedar:1                   |   okeey:2 / .                    |   sher:3 / dal:0                 both with k or t: 0 (same 0, other 0)
+   16 c     defo:1 / ofchey:3              |   dshdy:2 / dkedar:1             |   . / [x]                        |   sher:3 / dal:0                 both with k or t: 0 (same 0, other 0)
+   17 172   [o] / ofchey:3                 |   . / [yf]                       |   daram:0 / .                    |   saiin:0 / [172]                both with k or t: 0 (same 0, other 0)
+
+== inner disc turned 157.1: place of the row, then for the four quarters ring 1 / ring 3 on the ray
+    1 o     [v] / .                        |   rkedam:1 / daiin:0             |   dkals:0 / ofchey:3             |   . / dkedar:1                   both with k or t: 0 (same 0, other 0)
+    2 l     saly:0 / deeodal:2             |   rkedam:1 / .                   |   dkals:0 / .                    |   qokar:0 / .                    both with k or t: 0 (same 0, other 0)
+    3 d     saly:0 / deeodal:2             |   [sh] / aiin:0                  |   oty:0 / shes:3                 |   qokar:0 / [yf]                 both with k or t: 0 (same 0, other 0)
+    4 r     soeos:1 / deeodal:2            |   . / aiin:0                     |   pchchy:4 / .                   |   qokar:0 / [yf]                 both with k or t: 0 (same 0, other 0)
+    5 v     soeos:1 / .                    |   ofol:0 / otal:0                |   pchchy:4 / [o]                 |   okal:0 / aros:0                both with k or t: 0 (same 0, other 0)
+    6 x     [vs] / [vo]                    |   sar:0 / otal:0                 |   [a] / [d]                      |   okal:0 / aros:0                both with k or t: 0 (same 0, other 0)
+    7 k     [ar] / tchor:2                 |   . / .                          |   opaiin:0 / okeeod:2            |   okal:0 / aros:0                both with k or t: 0 (same 0, other 0)
+    8 m     okees:2 / tchor:2              |   ddal:0 / daro:0                |   opaiin:0 / okeeod:2            |   [d] / [s]                      both with k or t: 1 (same 0, other 1)
+    9 f     okees:2 / tchor:2              |   ddal:0 / daro:0                |   opaiin:0 dal:0 / okeeod:2      |   [o] [l] / [y]                  both with k or t: 1 (same 0, other 1)
+   10 169v  [d] soefchees:5 / [sh]         |   yty:0 / [v]                    |   dal:0 / [l]                    |   shkeal:3 / chedaiin:3          both with k or t: 0 (same 0, other 0)
+   11 t     soefchees:5 / tedar:1          |   . / .                          |   karody:0 / [o]                 |   shkeal:3 / chedaiin:3          both with k or t: 0 (same 0, other 0)
+   12 r?    [l] / tedar:1                  |   [y] / .                        |   karody:0 / lkeeol:2            |   dydas:0 / chedaiin:3           both with k or t: 1 (same 1, other 0)
+   13 170   sos:0 / tedar:1                |   daiir:0 / daiin:0              |   [v] / lkeeol:2                 |   dydas:0 / .                    both with k or t: 0 (same 0, other 0)
+   14 171   okey:1 / dal:0                 |   otey:1 / daiin:0 otey:1        |   [r] okeey:2 / lkeeol:2         |   [o] [k] / [k]                  both with k or t: 2 (same 2, other 0)
+   15 y     . / .                          |   . / otey:1                     |   okeey:2 / dkedar:1             |   sher:3 / eeety:3               both with k or t: 1 (same 1, other 0)
+   16 c     defo:1 / .                     |   dshdy:2 / ofchey:3             |   . / dkedar:1                   |   sher:3 / eeety:3               both with k or t: 0 (same 0, other 0)
+   17 172   [o] / daiin:0                  |   . / ofchey:3                   |   daram:0 / dkedar:1             |   saiin:0 / eeety:3              both with k or t: 0 (same 0, other 0)
+
+== the turn that lays ring 3 under its twin of ring 1
+   daiir of ring 1 at 108.1, daiin of ring 3 at 310.2: turn 157.9
+   otey of ring 1 at 117.0, otey of ring 3 at 321.2: turn 155.8
+   mark k of ring 1 at 286.0, mark k of ring 3 at 126.3: turn 159.7
+   okey at 24.3 and okeey at 205.8 of ring 1: 181.5 degrees apart

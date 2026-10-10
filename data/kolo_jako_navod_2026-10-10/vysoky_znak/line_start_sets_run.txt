@@ -1,0 +1,40 @@
+
+########## hand 1
+  first word starts t    (  66 lines): rest of the line t   63 of  166 (0.380; page 0.293)   next line t   49 of  135 (0.363; page 0.287)
+  first word starts k    (  19 lines): rest of the line t    8 of   46 (0.174; page 0.333)   next line t   11 of   40 (0.275; page 0.351)
+  first word starts yt   (  35 lines): rest of the line t   31 of   61 (0.508; page 0.411)   next line t   39 of   74 (0.527; page 0.431)
+  first word starts yk   (  43 lines): rest of the line t   32 of   93 (0.344; page 0.304)   next line t   35 of   97 (0.361; page 0.357)
+  first word starts ot   (  53 lines): rest of the line t   44 of   90 (0.489; page 0.404)   next line t   55 of  113 (0.487; page 0.423)
+  first word starts ok   (  60 lines): rest of the line t   52 of  133 (0.391; page 0.339)   next line t   49 of  135 (0.363; page 0.375)
+  first word starts qot  (  77 lines): rest of the line t   65 of  132 (0.492; page 0.552)   next line t   75 of  144 (0.521; page 0.532)
+  first word starts qok  (  87 lines): rest of the line t   50 of  186 (0.269; page 0.343)   next line t   60 of  155 (0.387; page 0.353)
+
+########## hand 2
+  first word starts t    (  85 lines): rest of the line t   82 of  288 (0.285; page 0.295)   next line t   76 of  244 (0.311; page 0.264)
+  first word starts k    (   3 lines): rest of the line t    3 of    9 (0.333; page 0.172)   next line t    1 of    7 (0.143; page 0.102)
+  first word starts yt   (  38 lines): rest of the line t   66 of  156 (0.423; page 0.318)   next line t   54 of  141 (0.383; page 0.321)
+  first word starts yk   (  37 lines): rest of the line t   34 of  140 (0.243; page 0.318)   next line t   45 of  124 (0.363; page 0.331)
+  first word starts ot   (  15 lines): rest of the line t   17 of   42 (0.405; page 0.330)   next line t   17 of   42 (0.405; page 0.360)
+  first word starts ok   (  16 lines): rest of the line t   14 of   49 (0.286; page 0.292)   next line t   10 of   46 (0.217; page 0.273)
+  first word starts qot  (  29 lines): rest of the line t   37 of   89 (0.416; page 0.300)   next line t   33 of   79 (0.418; page 0.321)
+  first word starts qok  ( 152 lines): rest of the line t  139 of  508 (0.274; page 0.297)   next line t  142 of  493 (0.288; page 0.294)
+
+########## hand 3
+  first word starts t    (  57 lines): rest of the line t   80 of  235 (0.340; page 0.307)   next line t   46 of  159 (0.289; page 0.300)
+  first word starts k    (   2 lines): rest of the line t    1 of    7 (0.143; page 0.289)   next line t    0 of    2 (0.000; page 0.329)
+  first word starts yt   (  24 lines): rest of the line t   28 of   84 (0.333; page 0.363)   next line t   20 of   65 (0.308; page 0.355)
+  first word starts yk   (  35 lines): rest of the line t   37 of  150 (0.247; page 0.311)   next line t   31 of   91 (0.341; page 0.316)
+  first word starts ot   (  20 lines): rest of the line t   35 of   86 (0.407; page 0.332)   next line t   15 of   53 (0.283; page 0.324)
+  first word starts ok   (  41 lines): rest of the line t   47 of  194 (0.242; page 0.306)   next line t   30 of  119 (0.252; page 0.304)
+  first word starts qot  (   5 lines): rest of the line t    8 of   24 (0.333; page 0.317)   next line t    1 of   13 (0.077; page 0.303)
+  first word starts qok  (  42 lines): rest of the line t   43 of  163 (0.264; page 0.301)   next line t   33 of  134 (0.246; page 0.289)
+
+########## hands 1, 2, 3 together
+  first word starts t    ( 208 lines): rest of the line t 225 of 689 (0.327; page 0.298)   next line t 171 of 538 (0.318; page 0.281)
+  first word starts k    (  24 lines): rest of the line t 12 of 62 (0.194; page 0.305)   next line t 12 of 49 (0.245; page 0.314)
+  first word starts yt   (  97 lines): rest of the line t 125 of 301 (0.415; page 0.349)   next line t 113 of 280 (0.404; page 0.358)
+  first word starts yk   ( 115 lines): rest of the line t 103 of 383 (0.269; page 0.312)   next line t 111 of 312 (0.356; page 0.335)
+  first word starts ot   (  88 lines): rest of the line t 96 of 218 (0.440; page 0.361)   next line t 87 of 208 (0.418; page 0.385)
+  first word starts ok   ( 117 lines): rest of the line t 113 of 376 (0.301; page 0.316)   next line t 89 of 300 (0.297; page 0.331)
+  first word starts qot  ( 111 lines): rest of the line t 110 of 245 (0.449; page 0.437)   next line t 109 of 236 (0.462; page 0.449)
+  first word starts qok  ( 281 lines): rest of the line t 232 of 857 (0.271; page 0.308)   next line t 235 of 782 (0.301; page 0.305)

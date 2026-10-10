@@ -1,0 +1,144 @@
+== 1. the rings with their words dealt anew
+ring3: 0 1 3 3 2 2 1 0 3 3 2 2 1 0 0 0 0 0
+   one down 6, one up 1, rises of any size 3 in 17 steps
+   dealt anew 20000 times: down minus up as large 2.21 %, up minus down as large 99.36 %, as few rises 0.47 %, as many down and as few up 1.39 %
+ring1: 0 1 2 5 0 1 1 1 0 0 0 0 0 1 2 0 0 4 0 0 0 2 0 0 0 0 3 0 3 0
+   one down 1, one up 5, rises of any size 10 in 29 steps
+   dealt anew 20000 times: down minus up as large 98.42 %, up minus down as large 4.89 %, as few rises 90.00 %, as many down and as few up 88.88 %
+
+== 2. the text: steps between neighbours, found | shuffled inside the line | shuffled with the seam kept
+hand 1: 9004 pairs
+   one down                696 |    662.4 |    699.8
+   one up                  573 |    667.7 |    653.0
+   three down by one        66 |     66.3 |     73.1
+   three up by one          41 |     66.9 |     54.8
+   rise not from zero      836 |    888.8 |    934.2
+hand 2: 9578 pairs
+   one down                962 |    867.0 |    931.3
+   one up                  661 |    872.7 |    769.6
+   three down by one       116 |     83.8 |    106.2
+   three up by one          57 |     84.4 |     71.9
+   rise not from zero      850 |    973.6 |    909.4
+hand 3: 10517 pairs
+   one down               1134 |   1008.7 |   1054.2
+   one up                  846 |   1012.6 |    953.3
+   three down by one       130 |    103.5 |    118.4
+   three up by one          66 |    101.9 |     89.5
+   rise not from zero     1128 |   1232.6 |   1196.7
+hand 5: 779 pairs
+   one down                107 |     99.6 |    104.8
+   one up                  100 |    100.6 |     98.7
+   three down by one        18 |     11.9 |     15.0
+   three up by one          10 |     12.8 |     12.5
+   rise not from zero      134 |    128.9 |    132.3
+
+== 3. the count of curves by the back of the word (words with at least one curve): 1 / 2 / 3 / 4+
+hand 1:
+   ofchey    3 curves, back y      text:    74   880   446   496   commonest 2   share of this count 24 %
+   shes      3 curves, back s      text:     2    26    39    32   commonest 3  fits   share of this count 39 %
+   okeeod    2 curves, back od     text:     7    40    13     4   commonest 2  fits   share of this count 62 %
+   lkeeol    2 curves, back ol     text:   128   707   166    47   commonest 2  fits   share of this count 67 %
+   dkedar    1 curves, back dar    too few words in the text (2)
+   chedaiin  3 curves, back daiin  too few words in the text (3)
+   eeety     3 curves, back ty     text:     3     9    12     3   commonest 3  fits   share of this count 44 %
+   deeodal   2 curves, back odal   text:     4    15    10     0   commonest 2  fits   share of this count 52 %
+   tchor     2 curves, back or     text:    45   525   122    40   commonest 2  fits   share of this count 72 %
+   tedar     1 curves, back dar    too few words in the text (2)
+   the word of the series carries the commonest count of its back: 6 of 7
+hand 2+3:
+   ofchey    3 curves, back y      text:   237  1057  1054  1154   commonest 4   share of this count 30 %
+   shes      3 curves, back s      text:     9    65    66    54   commonest 3  fits   share of this count 34 %
+   okeeod    2 curves, back od     text:     3    19    19     5   commonest 2  fits   share of this count 41 %
+   lkeeol    2 curves, back ol     text:    89   236   236    34   commonest 2  fits   share of this count 40 %
+   dkedar    1 curves, back dar    text:    34    71    61    13   commonest 2   share of this count 19 %
+   chedaiin  3 curves, back daiin  text:    22    49    62     9   commonest 3  fits   share of this count 44 %
+   eeety     3 curves, back ty     text:     5    10    20    13   commonest 3  fits   share of this count 42 %
+   deeodal   2 curves, back odal   text:     0     7     5     0   commonest 2  fits   share of this count 58 %
+   tchor     2 curves, back or     text:    35   124    78    17   commonest 2  fits   share of this count 49 %
+   tedar     1 curves, back dar    text:    34    71    61    13   commonest 2   share of this count 19 %
+   the word of the series carries the commonest count of its back: 7 of 10
+hand 4:
+   ofchey    3 curves, back y      text:    48   192   123   172   commonest 2   share of this count 23 %
+   shes      3 curves, back s      text:     9    42    31    20   commonest 2   share of this count 30 %
+   okeeod    2 curves, back od     text:     8     2     3     0   commonest 1   share of this count 15 %
+   lkeeol    2 curves, back ol     text:    21    63    19     6   commonest 2  fits   share of this count 58 %
+   dkedar    1 curves, back dar    text:     8    12     5     1   commonest 2   share of this count 31 %
+   chedaiin  3 curves, back daiin  text:     4     6     7     0   commonest 3  fits   share of this count 41 %
+   eeety     3 curves, back ty     text:     1     0     6     2   commonest 3  fits   share of this count 67 %
+   deeodal   2 curves, back odal   text:    10     5     2     1   commonest 1   share of this count 28 %
+   tchor     2 curves, back or     text:     7    21    19     8   commonest 2  fits   share of this count 38 %
+   tedar     1 curves, back dar    text:     8    12     5     1   commonest 2   share of this count 31 %
+   the word of the series carries the commonest count of its back: 4 of 10
+
+== 4. the inner disc turned: rays where a word of ring 1 stands over a word of ring 3 with the same count of curves (not zero)
+   turns by the number of such rays: 0 rays 159 turns, 1 rays 217 turns, 2 rays 204 turns, 3 rays 76 turns, 4 rays 57 turns, 5 rays 7 turns
+   as drawn: 2 (soeos/otey, rkedam/dkedar)
+   turn 150.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 151.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 151.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 152.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 152.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 153.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 153.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 154.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 154.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 155.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 155.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 156.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 156.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 157.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 157.5: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 158.0: 4 (okees/tchor, otey/otey, shkeal/chedaiin, sher/eeety)
+   turn 158.5: 5 (okees/tchor, otey/otey, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 159.0: 5 (okees/tchor, otey/otey, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 159.5: 5 (okees/tchor, otey/otey, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 160.0: 5 (okees/tchor, otey/otey, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 160.5: 5 (okees/tchor, otey/otey, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 161.0: 5 (okees/tchor, otey/otey, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 161.5: 4 (okees/tchor, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 162.0: 4 (okees/tchor, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 162.5: 4 (okees/tchor, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 163.0: 4 (okees/tchor, okeey/lkeeol, shkeal/chedaiin, sher/eeety)
+   turn 163.5: 4 (okees/tchor, okey/tedar, okeey/lkeeol, shkeal/chedaiin)
+   turn 172.0: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 172.5: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 173.0: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 173.5: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 174.0: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 174.5: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 175.0: 4 (okey/tedar, defo/tedar, okeey/lkeeol, sher/chedaiin)
+   turn 176.5: 4 (okees/deeodal, okey/tedar, defo/tedar, sher/chedaiin)
+   turn 177.0: 4 (okees/deeodal, okey/tedar, defo/tedar, sher/chedaiin)
+   turn 177.5: 4 (okees/deeodal, okey/tedar, defo/tedar, sher/chedaiin)
+   turn 184.5: 4 (okees/deeodal, defo/tedar, okeey/okeeod, sher/chedaiin)
+   turn 185.0: 4 (okees/deeodal, defo/tedar, okeey/okeeod, sher/chedaiin)
+   turn 185.5: 5 (okees/deeodal, defo/tedar, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 186.0: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 186.5: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 187.0: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 187.5: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 188.0: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 188.5: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 189.0: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 189.5: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 190.0: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 190.5: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 191.0: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 191.5: 4 (okees/deeodal, rkedam/tedar, okeey/okeeod, sher/chedaiin)
+   turn 328.5: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 329.0: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 329.5: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 330.0: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 330.5: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 331.0: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 331.5: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 332.0: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 332.5: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 333.0: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 333.5: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+   turn 334.0: 4 (okees/okeeod, okey/dkedar, defo/dkedar, dshdy/deeodal)
+
+== 5. the tall sign (k or t) of two words with one word between them or none: is it changed more often when a word with no curve stands between?
+hand 1: neighbours the same sign 960 of 1560 (61.5 %); over a word with no curve 183 of 288 (63.5 %); over a word with curves 255 of 418 (61.0 %)
+hand 2: neighbours the same sign 1416 of 2240 (63.2 %); over a word with no curve 225 of 328 (68.6 %); over a word with curves 339 of 529 (64.1 %)
+hand 3: neighbours the same sign 1782 of 2816 (63.3 %); over a word with no curve 182 of 320 (56.9 %); over a word with curves 423 of 639 (66.2 %)

@@ -1,0 +1,19 @@
+rays of the signs o d y t k f p of the row: 24; ray and ring pairs: 72
+   quarter 1 t at 3.7: ring1 has ch of soefchees
+   quarter 2 o at 47.2: ring1 has k of rkedam
+   quarter 2 o at 47.2: ring4 has k of k
+   quarter 2 d at 56.8: ring1 has sh of sh
+   quarter 2 f at 85.0: ring3 has o of aros
+   quarter 2 y at 121.0: ring4 has t of t
+   quarter 3 o at 136.3: ring1 has k of dkals
+   quarter 3 k at 165.9: ring1 has o of opaiin
+   quarter 3 t at 186.3: ring3 has ch of tchor
+   quarter 3 t at 186.3: ring4 has o of teodar
+   quarter 3 y at 207.1: ring3 has k of kedar
+   quarter 3 y at 207.1: ring4 has t of otodal
+   quarter 4 o at 220.8: ring4 has l of otodal
+   quarter 4 d at 226.7: ring3 has a of dal
+   quarter 4 y at 290.9: ring1 has sh of sher
+hits as drawn: 15; rays with a hit: 12
+   by sign: {'t': 3, 'o': 4, 'd': 2, 'f': 1, 'y': 4, 'k': 1}
+rings turned at random: mean 13.3 hits; as many or more in 688 of 2000

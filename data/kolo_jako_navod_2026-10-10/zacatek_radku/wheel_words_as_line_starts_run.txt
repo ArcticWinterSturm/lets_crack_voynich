@@ -1,0 +1,106 @@
+text of paragraphs: 3319 first words of lines (not of paragraphs), 30334 words inside lines; share first 9.9%
+
+glyphs before a second glyph, first words of lines (the table as written, whole)
+  before ch  line-first  470: y 35%, d 29%, t 14%, o 6%, s 5%, l 5%   | inside  1060: l 27%, k 20%, t 13%, d 11%, p 9%
+  before sh  line-first  238: d 41%, y 30%, s 9%, l 6%, o 6%, t 5%   | inside   271: l 37%, k 20%, d 13%, t 10%, r 6%
+  before o   line-first 1040: q 47%, s 16%, sh 11%, ch 8%, t 7%, d 5%   | inside  7847: q 59%, ch 18%, sh 8%, d 3%, cth 2%
+  before a   line-first  591: d 52%, s 29%, t 7%, o 4%, sh 2%, p 2%   | inside  3136: d 57%, k 9%, ch 8%, s 8%, r 5%
+  before k   line-first  256: y 49%, o 46%, l 2%, ch 1%, s 1%, sh 0%   | inside  2942: o 64%, l 14%, y 13%, ch 5%, sh 2%
+  before t   line-first  199: y 52%, o 46%, d 1%, e 1%, a 1%   | inside  2225: o 79%, y 15%, ch 3%, l 1%, sh 1%
+  before d   line-first   50: o 46%, y 38%, sh 6%, t 4%, ch 2%, a 2%   | inside   636: ch 39%, o 31%, sh 12%, l 8%, y 5%
+  before y   line-first   28: o 32%, d 32%, s 14%, sh 11%, ch 7%, r 4%   | inside   867: d 34%, ch 20%, cth 12%, sh 12%, s 4%
+  before e   line-first  153: sh 33%, ch 26%, t 14%, o 13%, d 4%, q 3%   | inside  5259: ch 49%, sh 33%, k 7%, t 3%, cth 2%
+  before l   line-first  104: o 91%, a 5%, d 4%   | inside  1910: o 73%, a 21%, ch 2%, d 2%, l 1%
+  before r   line-first   47: o 91%, a 6%, y 2%   | inside   970: o 51%, a 46%, l 1%, ch 1%, ii 0%
+
+words of the wheel standing after: bar  (2)
+  ring3     310°          v > daiin      d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 157 of 816 first
+  outside   312°          - > dairal     d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 2 of 3 first
+  begin with d, y, s, t, p, f, k or q: 2 of 2
+
+words of the wheel standing after: unwritten  (4)
+  ring1     316°          v > saly       s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 0 of 2 first
+  ring3     162°          x > deeodal    d+e    first    6, inside    29, share first  17%  LINE SIGN  rank 5 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself not in the text
+  ring3     189°         vo > tchor      t+ch   first   64, inside   138, share first  32%  LINE SIGN  rank 3 of the line-first glyphs before ch: y 165, d 134, t 64, o 29; the word itself 7 of 16 first
+  ring3     248°        172 > daiin      d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 157 of 816 first
+  begin with d, y, s, t, p, f, k or q: 4 of 4
+
+words of the wheel standing after: word  (31)
+  ring1     327°       saly > soeos      s+o    first  169, inside   117, share first  59%  LINE SIGN  rank 2 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81; the word itself not in the text
+  ring1      24°        sos > okey       o+k    first  119, inside  1896, share first   6%             rank 2 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself 2 of 55 first
+  ring1      33°       okey > defo       d+e    first    6, inside    29, share first  17%  LINE SIGN  rank 5 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself not in the text
+  ring1      72°       ofol > sar        s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 30 of 69 first
+  ring1      82°        sar > ddal       d+d    first    1, inside     4, share first  20%  LINE SIGN  rank 7 of the line-first glyphs before d: o 23, y 19, sh 3, t 2; the word itself not in the text
+  ring1      92°       ddal > yty        y+t    first  104, inside   343, share first  23%  LINE SIGN  rank 1 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 2 of 20 first
+  ring1     117°      daiir > otey       o+t    first   91, inside  1749, share first   5%             rank 2 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 0 of 43 first
+  ring1     127°       otey > dshdy      d+sh   first   98, inside    35, share first  74%  LINE SIGN  rank 1 of the line-first glyphs before sh: d 98, y 72, s 21, l 15; the word itself 1 of 3 first
+  ring1     138°      dshdy > dkals      d+k    first    0, inside    17, share first   0%  LINE SIGN  rank - of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself not in the text
+  ring1     146°      dkals > oty        o+t    first   91, inside  1749, share first   5%             rank 2 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 3 of 103 first
+  ring1     152°        oty > pchchy     p+ch   first   20, inside    95, share first  17%  LINE SIGN  rank 7 of the line-first glyphs before ch: y 165, d 134, t 64, o 29; the word itself not in the text
+  ring1     179°     opaiin > dal        d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 5 of 214 first
+  ring1     187°        dal > karody     k+a    first    2, inside   272, share first   1%  LINE SIGN  rank 11 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 0 of 1 first
+  ring1     216°      okeey > daram      d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 0 of 7 first
+  ring1     227°      daram > qokar      q+o    first  492, inside  4651, share first  10%  LINE SIGN  rank 1 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81; the word itself 7 of 157 first
+  ring1     236°      qokar > okal       o+k    first  119, inside  1896, share first   6%             rank 2 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself 3 of 134 first
+  ring1     244°       okal > okal       o+k    first  119, inside  1896, share first   6%             rank 2 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself 3 of 134 first
+  ring1     275°     shkeal > dydas      d+y    first    9, inside   292, share first   3%  LINE SIGN  rank 2 of the line-first glyphs before y: o 9, d 9, s 4, sh 3; the word itself not in the text
+  ring1     302°       sher > saiin      s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 56 of 122 first
+  ring3     321°      daiin > otey       o+t    first   91, inside  1749, share first   5%             rank 2 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 0 of 43 first
+  ring3     336°       otey > ofchey     o+f    first    0, inside    61, share first   0%             rank - of the line-first glyphs before f: ; the word itself 0 of 3 first
+  ring3     349°     ofchey > shes       sh+e   first   50, inside  1715, share first   3%             rank 1 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself 0 of 5 first
+  ring3      56°     lkeeol > dkedar     d+k    first    0, inside    17, share first   0%  LINE SIGN  rank - of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself not in the text
+  ring3     227°      kedar > dal        d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 5 of 214 first
+  ring3     260°      daiin > aiin       a+ii   first    0, inside   510, share first   0%             rank - of the line-first glyphs before ii: o 2; the word itself 0 of 459 first
+  ring3     273°       aiin > otal       o+t    first   91, inside  1749, share first   5%             rank 2 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 1 of 125 first
+  ring3     285°       otal > daro       d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself not in the text
+  ring4     186°        dar > teodar     t+e    first   22, inside   158, share first  12%  LINE SIGN  rank 3 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself 0 of 2 first
+  ring4     213°     teodar > otodal     o+t    first   91, inside  1749, share first   5%             rank 2 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 0 of 1 first
+  ring4     236°     otodal > sheky      sh+e   first   50, inside  1715, share first   3%             rank 1 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself 0 of 31 first
+  ring4     259°      sheky > oteeody    o+t    first   91, inside  1749, share first   5%             rank 2 of the line-first glyphs before t: y 104, o 91, d 2, e 1; the word itself 0 of 7 first
+  begin with d, y, s, t, p, f, k or q: 18 of 31
+
+words of the wheel standing after: mark  (18)
+  ring1     347°         ar > okees      o+k    first  119, inside  1896, share first   6%             rank 2 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself 0 of 8 first
+  ring1       3°          d > soefchees  s+o    first  169, inside   117, share first  59%  LINE SIGN  rank 2 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81; the word itself not in the text
+  ring1      18°          m > sos        s+o    first  169, inside   117, share first  59%  LINE SIGN  rank 2 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81; the word itself 1 of 3 first
+  ring1      48°          o > rkedam     r+k    first    0, inside     3, share first   0%             rank - of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself not in the text
+  ring1      64°         sh > ofol       o+f    first    0, inside    61, share first   0%             rank - of the line-first glyphs before f: ; the word itself not in the text
+  ring1     108°          y > daiir      d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 7 of 17 first
+  ring1     170°          r > opaiin     o+p    first    1, inside   300, share first   0%             rank 2 of the line-first glyphs before p: y 2, o 1; the word itself 0 of 9 first
+  ring1     206°          r > okeey      o+k    first  119, inside  1896, share first   6%             rank 2 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself 11 of 158 first
+  ring1     263°          l > shkeal     sh+k   first    1, inside    45, share first   2%             rank 6 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself not in the text
+  ring1     292°          k > sher       sh+e   first   50, inside  1715, share first   3%             rank 1 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself not in the text
+  ring3      14°          d > okeeod     o+k    first  119, inside  1896, share first   6%             rank 2 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself not in the text
+  ring3      39°          o > lkeeol     l+k    first    6, inside   410, share first   1%             rank 3 of the line-first glyphs before k: y 125, o 119, l 6, ch 2; the word itself 0 of 2 first
+  ring3      83°         yf > aros       a+r    first    3, inside   449, share first   1%             rank 2 of the line-first glyphs before r: o 43, a 3, y 1; the word itself not in the text
+  ring3     111°          y > chedaiin   ch+e   first   40, inside  2553, share first   2%             rank 2 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself 1 of 33 first
+  ring3     136°          k > eeety      e+e    first    1, inside    50, share first   2%             rank 10 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself not in the text
+  ring3     214°         sh > kedar      k+e    first    2, inside   385, share first   1%  LINE SIGN  rank 9 of the line-first glyphs before e: sh 50, ch 40, t 22, o 20; the word itself 0 of 3 first
+  ring4     343°          m > aiin       a+ii   first    0, inside   510, share first   0%             rank - of the line-first glyphs before ii: o 2; the word itself 0 of 459 first
+  ring4     166°          y > dar        d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25; the word itself 36 of 285 first
+  begin with d, y, s, t, p, f, k or q: 5 of 18
+
+the word column of f66r (every word stands alone)
+  rary     r+a    first    3, inside   159, share first   2%             rank 9 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  sals     s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  qor      q+o    first  492, inside  4651, share first  10%  LINE SIGN  rank 1 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81
+  dary     d+a    first  309, inside  1781, share first  15%  LINE SIGN  rank 1 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  ykeol    y+k    first  125, inside   390, share first  24%  LINE SIGN  rank 1 of the line-first glyphs before k: y 125, o 119, l 6, ch 2
+  saly     s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  salf     s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  fary     f+a    first    1, inside     7, share first  12%  LINE SIGN  rank 12 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  qotesy   q+o    first  492, inside  4651, share first  10%  LINE SIGN  rank 1 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81
+  ykaly    y+k    first  125, inside   390, share first  24%  LINE SIGN  rank 1 of the line-first glyphs before k: y 125, o 119, l 6, ch 2
+  doly     d+o    first   49, inside   254, share first  16%  LINE SIGN  rank 6 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81
+  saiin    s+a    first  169, inside   251, share first  40%  LINE SIGN  rank 2 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  qokal    q+o    first  492, inside  4651, share first  10%  LINE SIGN  rank 1 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81
+  qolsa    q+o    first  492, inside  4651, share first  10%  LINE SIGN  rank 1 of the line-first glyphs before o: q 492, s 169, sh 111, ch 81
+  raral    r+a    first    3, inside   159, share first   2%             rank 9 of the line-first glyphs before a: d 309, s 169, t 43, o 25
+  begin with d, y, s, t, p, f, k or q: 13 of 15
+
+in the text a word begins with one of those glyphs: first word of a line 72.2%, inside a line 36.6%
+  loci of kind C outside f57v: 21.2% of 2133 words
+  loci of kind R outside f57v: 41.1% of 299 words
+  loci of kind L outside f57v: 26.3% of 293 words
+
+ring 1: words with no written mark before them that begin with a line sign: 15 of 20; after a written mark 3 of 10; the words of the ring dealt anew over its places give as many or more in 494 of 20000

@@ -1,0 +1,60 @@
+
+########## written, hand 1: 7396 words
+  by the glyph before (share of t; overall 0.362):
+    o 0.36 (503/1390)   first 0.31 (159/518)   y 0.44 (130/297)   e 0.39 (36/92)   ch 0.28 (21/75)   c 0.71 (29/41)
+  by the glyph after (share of t; overall 0.362):
+    e 0.20 (123/626)   ch 0.45 (266/597)   o 0.39 (181/462)   a 0.38 (129/342)   y 0.45 (140/313)   sh 0.35 (23/65)   last 0.62 (26/42)
+  by everything before it in the word (share of t; overall 0.362):
+    o 0.38 (254/668)   first 0.31 (159/518)   qo 0.32 (149/468)   y 0.44 (109/245)   cho 0.42 (68/162)   ch 0.29 (21/73)
+
+########## written, hand 2: 8218 words
+  by the glyph before (share of t; overall 0.309):
+    o 0.31 (714/2300)   first 0.40 (149/376)   l 0.12 (38/326)   y 0.46 (119/256)   e 0.27 (47/176)   ch 0.24 (10/41)
+  by the glyph after (share of t; overall 0.309):
+    a 0.29 (409/1411)   e 0.29 (379/1323)   y 0.32 (106/331)   ch 0.42 (84/198)   o 0.47 (69/148)   sh 0.41 (21/51)
+  by everything before it in the word (share of t; overall 0.309):
+    qo 0.21 (270/1316)   o 0.46 (427/931)   first 0.40 (149/376)   y 0.47 (101/217)   ol 0.10 (18/182)   che 0.21 (15/72)   l 0.15 (11/71)   she 0.22 (9/41)
+
+########## written, hand 3: 7721 words
+  by the glyph before (share of t; overall 0.314):
+    o 0.36 (888/2470)   l 0.04 (15/416)   first 0.32 (117/366)   y 0.41 (65/158)   e 0.26 (33/127)   ch 0.29 (14/48)
+  by the glyph after (share of t; overall 0.314):
+    a 0.33 (510/1525)   e 0.27 (395/1479)   ch 0.38 (100/264)   y 0.38 (68/180)   o 0.40 (42/106)
+  by everything before it in the word (share of t; overall 0.314):
+    o 0.49 (621/1264)   qo 0.21 (223/1070)   first 0.32 (117/366)   l 0.03 (8/243)   y 0.41 (53/130)   ol 0.01 (1/95)   cho 0.35 (24/69)   ch 0.30 (14/47)   che 0.26 (11/42)
+
+########## bucket, hand 1: 7220 words
+  by the glyph before (share of t; overall 0.359):
+    o 0.36 (511/1401)   first 0.32 (165/520)   y 0.44 (122/276)   e 0.39 (29/74)   ch 0.27 (19/70)
+  by the glyph after (share of t; overall 0.359):
+    e 0.19 (118/616)   ch 0.45 (257/570)   o 0.38 (153/408)   a 0.38 (129/336)   y 0.44 (134/302)   last 0.47 (46/98)   sh 0.36 (23/64)
+  by everything before it in the word (share of t; overall 0.359):
+    o 0.37 (274/739)   first 0.32 (165/520)   qo 0.33 (148/454)   y 0.44 (116/262)   cho 0.48 (59/123)   ch 0.27 (18/67)
+
+########## bucket, hand 2: 7986 words
+  by the glyph before (share of t; overall 0.309):
+    o 0.31 (714/2300)   first 0.40 (163/412)   l 0.11 (36/320)   y 0.46 (109/236)   e 0.28 (42/150)
+  by the glyph after (share of t; overall 0.309):
+    a 0.29 (405/1399)   e 0.29 (377/1313)   y 0.32 (105/329)   ch 0.42 (80/191)   o 0.45 (64/142)   sh 0.40 (21/52)   last 0.47 (22/47)
+  by everything before it in the word (share of t; overall 0.309):
+    qo 0.21 (268/1298)   o 0.46 (416/913)   first 0.40 (163/412)   y 0.47 (105/222)   ol 0.09 (20/218)   l 0.16 (11/67)   che 0.23 (14/61)
+
+########## bucket, hand 3: 7728 words
+  by the glyph before (share of t; overall 0.314):
+    o 0.36 (889/2473)   l 0.03 (14/431)   first 0.34 (134/389)   y 0.39 (56/142)   e 0.23 (23/100)   ch 0.29 (14/48)
+  by the glyph after (share of t; overall 0.314):
+    a 0.33 (508/1517)   e 0.27 (392/1475)   ch 0.38 (92/245)   y 0.38 (65/172)   o 0.39 (37/96)   last 0.39 (28/72)
+  by everything before it in the word (share of t; overall 0.314):
+    o 0.48 (616/1273)   qo 0.21 (219/1048)   first 0.34 (134/389)   l 0.03 (8/256)   y 0.39 (52/133)   ol 0.02 (2/104)   cho 0.35 (18/51)   ch 0.28 (13/47)   al 0.07 (3/40)
+
+########## the wheel
+  by the glyph before (share of t; overall 0.419):
+    o 0.47 (8/17)   first 0.75 (3/4)   r 0.00 (0/2)   d 0.00 (0/2)   l 0.00 (0/2)   e 0.50 (1/2)   y 1.00 (1/1)   sh 0.00 (0/1)
+  by the glyph after (share of t; overall 0.419):
+    e 0.31 (5/16)   a 0.25 (2/8)   y 0.75 (3/4)   o 1.00 (2/2)   ch 1.00 (1/1)
+  by everything before it in the word (share of t; overall 0.419):
+    o 0.50 (8/16)   first 0.75 (3/4)   d 0.00 (0/2)   r 0.00 (0/1)   y 1.00 (1/1)   qo 0.00 (0/1)   sh 0.00 (0/1)   l 0.00 (0/1)   eee 1.00 (1/1)   she 0.00 (0/1)   ol 0.00 (0/1)   ar 0.00 (0/1)
+  ring 1: okees okey rkedam yty otey dkals oty karody okeey qokar okal okal shkeal
+  ring 3: otey okeeod lkeeol dkedar eeety tchor tedar otal
+  ring 4: teodar otodal sheky oteeody
+  centre: otodaram olkeedal otardaly okeely okear arkaldy
