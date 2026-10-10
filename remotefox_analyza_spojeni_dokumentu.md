@@ -552,18 +552,62 @@ Meze: je to pohled, bez zasazené kontroly. Co se má při točení srovnat, nev
 
 **Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`
 
-**21. Srovnat písmena, rozložit slova, skákat po segmentech.** RemoteFox, 10. 10. 2026: „Hackni to teď, by to mělo být easy: srovnáš písmena, dekonstruuješ slova a skáčeš po segmentech.“ A z vlastního zkoušení na otočném kole, se slovy listu podle svého přepisu: „Když srovnáš třeba `y` a `o` a pak hledáš znaky z těch slov, spousta z nich nedává žádný výsledek, ale vždy je tam něco, co z toho leze. `xmy` `dar` `lvk` mi vypadlo z prvních tří slov u `rary`/`y`.“
+**21. Srovnat písmena, rozložit slova, skákat po segmentech.** RemoteFox, 10. 10. 2026: „Hackni to teď, by to mělo být easy: srovnáš písmena, dekonstruuješ slova a skáčeš po segmentech.“ A z vlastního zkoušení na otočném kole, se slovy listu podle svého přepisu: „Když srovnáš třeba `y` a `o` a pak hledáš znaky z těch slov, spousta z nich nedává žádný výsledek, ale vždy je tam něco, co z toho leze. `xmy` `dar` `lvk` mi vypadlo z prvních tří slov u `rary`/`y`.“ K tomu, jak to dělá: „Otáčel jsem disk. Červená čára: srovnané `y` a `o`. Zelená čára na `daiin` (`p` vynechávám), dává to `x`.“ A ke znaku, který na kole není: „Pro `air` jsem použil `a` a `v` `r`.“
 
-![Kolo f57v se třetím a čtvrtým prstencem pootočeným tak, že y a o stojí proti sobě; paprsky znaků f nebo p, t a d řady](images/teorie/f57v_srovnane_y_o.jpg)
+**Jak to dělá RemoteFox** (podle jeho snímku otočného kola):
 
-Kolo se třetím a čtvrtým prstencem pootočeným o 22,5° po směru hodin; střed je ponechaný, jak je nakreslený. Oranžově paprsky znaku `f` nebo `p` řady, modře `t`, zeleně `d`.
+![Kolo f57v s vnitřním kolem otočeným tak, že první o čtvrtého prstence stojí pod y řady; červený paprsek přes y a o, zelený přes daiin třetího prstence k x řady](images/teorie/f57v_o_pod_y.jpg)
 
-- **Srovnání.** `y` čtvrtého prstence stojí pod `o` řady a zároveň `o` čtvrtého prstence pod `y` řady při pootočení o 21° až 24°, a pak ještě ve třech polohách zhruba po čtvrt kola. V té první stojí i zobáček čtvrtého prstence pod `v` řady (pokus 20).
-- **Co vypadlo, je to, co stojí pod znakem řady ve čtyřech čtvrtinách.** Pod `f` nebo `p` má čtvrtý prstenec `m`, `l`, `y` a `sheky`, a hned vedle stojí `x`: `xmy`. Pod `t` stojí `aiin` a `dar`: `dar`. Na paprscích `d` leží ve třetím prstenci `lkeeol` a těsně vedle nich zobáček `v`, značka `k` a `kedar`: `lvk`.
-- **Proč spousta znaků nedá nic.** `e`, `a`, `ch`, `sh`, `q`, `n` a čárky v řadě nejsou (pokus 17).
-- **Proč něco vyleze vždy.** Pod každým znakem řady stojí v každé čtvrtině něco. Celé slovo čtvrtého prstence má pod sebou 14 míst řady ze 17, a při jiných natočeních je to 12 až 17, obvykle 15. Že vypadne slovo jako `dar`, tedy o natočení samo nic neříká.
+- **Srovnání.** Vnitřní kolo otočí, až první `o` čtvrtého prstence stojí pod `y` první čtvrtiny řady (červený paprsek). Je to o 89°, skoro čtvrt kola.
+- **Hledá se celé slovo, ne znak.** Slovo řádku bez přidaného začátku (`pdaiin` je `daiin`) najde na třetím prstenci, vede přes něj čáru (zelený paprsek) a čte znak řady nad ním. `daiin`, to druhé, za 172, dává `x`.
+- **Znak, který na kole není, skládá ze značek:** `air` z `a` a z `v` `r` prvního prstence.
+- **Co k jeho třem trojicím vidím já.** Nad `otey`, `ofchey` a `shes`, tedy nad dalšími slovy třetího prstence, stojí v té poloze uprostřed `l`, `v` a `k`. Odkud je `m` `y` a `dar`, z jednoho kroku nevím.
 
-Celá tabulka pro tohle srovnání: pod každým místem řady, čtvrtina po čtvrtině, položka třetího a čtvrtého prstence (tečka je mezera):
+Celý seznam pro tuhle polohu: položka třetího prstence, znaky řady nad ní, co má nad sebou první prstenec a co pod sebou čtvrtý:
+
+```
+3. prstenec  řada           | 1. prstenec            | 4. prstenec
+daiin        c 172          | defo f o rkedam        | v l
+otey         o l            | rkedam sh              | l r m
+ofchey       r v x          | sh ofol sar            | m aiin
+shes         k m            | sar ddal               | aiin d
+o            f              | ddal                   | d
+d            169v           | yty                    | 170
+okeeod       r? 170         | s y daiir              | c f
+l            171            | daiir otey             | s
+o            .              | otey                   | s
+lkeeol       y c 172        | dshdy dkals            | y l k
+dkedar       l d r          | dkals oty pchchy       | k x l
+yf           v x            | pchchy a r             | r 171
+aros         k m p          | opaiin dal             | 171 ar
+s            169v           | dal karody             | ar
+y            t              | karody                 | o
+chedaiin     r? 170 171 y   | karody v r okeey       | r? y t
+k            172            | daram                  | t l
+eeety        o l d r        | daram qokar            | l s
+x            v x            | okal okal              | d
+deeodal      k m p          | okal d o l shkeal      | y dar
+vo           t              | shkeal                 | dar teodar
+tchor        r? 170 171     | dydas o k              | teodar
+sh           y              | k sher                 | otodal
+kedar        o 172          | v sher saiin           | otodal
+dal          l d            | saly                   | otodal sheky
+172          r              | soeos                  | sheky
+daiin        x k            | soeos vs ar            | sheky oteeody
+aiin         m f            | okees o d              | oteeody
+otal         169v t         | soefchees              | oteeody x
+daro         r? 170         | soefchees l m sos      | s l
+v            171            | sos okey               | .
+```
+
+- **Tahle poloha nevyčnívá tím, že by slova stála pod vlastním písmenem.** Pod znakem řady, kterým začínají, stojí čtyři položky (`otey`, `dkedar`, `x`, `dal`); obvyklé natočení má tři, nejlepší sedm.
+
+**Moje první čtení bylo něco jiného** a RemoteFox to tak nedělal. Vzala jsem polohu, kde `y` a `o` stojí proti sobě křížem (`y` čtvrtého prstence pod `o` řady a `o` pod `y`, vnitřní kolo o 22,5°), a hledala jednotlivé znaky slov v řadě:
+
+![Kolo f57v se třetím a čtvrtým prstencem pootočeným tak, že y a o stojí proti sobě křížem; paprsky znaků f nebo p, t a d řady](images/teorie/f57v_srovnane_y_o.jpg)
+
+- **V té poloze stojí pod každým znakem řady čtyři položky vnitřního kola,** jedna v každé čtvrtině: pod `f` nebo `p` `m`, `l`, `y` a `sheky`, pod `t` `aiin` a `dar`. Podobalo se to jeho trojicím, proto jsem to za jeho postup měla.
+- **Něco vyleze při každém natočení.** Celé slovo čtvrtého prstence má pod sebou 14 míst řady ze 17, jinde 12 až 17. A tabulka dává ke každému znaku čtyři možnosti a neříká, kterou vzít.
 
 ```
 řada 1. čtvrtina           2. čtvrtina           3. čtvrtina           4. čtvrtina
@@ -585,24 +629,6 @@ y    . / .                 y / o                 tchor / teodar        otal / ot
 c    okeeod / .            chedaiin / r?         tchor / teodar        otal / .
 172  okeeod / f            chedaiin / .          tchor / teodar        otal / x
 ```
-
-První slova obou řádků u `rary` přes tabulku. Ze slova jen znaky, které v řadě stojí; u každého čtyři položky čtvrtého prstence, čtvrtina po čtvrtině:
-
-```
-řádek y
-  pdaiin         p > m l y sheky;  d > . . t otodal
-  oteedy         o > l s y .;  t > aiin . dar .;  d > . . t otodal;  y > . o teodar oteeody
-  opchedy        o > l s y .;  p > m l y sheky;  d > . . t otodal;  y > . o teodar oteeody
-řádek o
-  sair           r > o l l otodal
-  shekey         k > . x . otodal;  y > . o teodar oteeody
-  qokeedar       o > l s y .;  k > . x . otodal;  d > . . t otodal;  r > o l l otodal
-  okal           o > l s y .;  k > . x . otodal;  l > . . t .
-```
-
-- **Tabulka dává ke každému znaku čtyři možnosti a neříká, kterou vzít.** Bez toho je to přepis znaku za čtveřici, stejný v každém slově: `o` dá vždy `l` `s` `y`, `d` vždy `t` a `otodal`. Sem patří „skákání po segmentech“: něco musí vybrat čtvrtinu.
-- **Co by ji mohlo vybírat** a dá se zkusit: pořadí znaku ve slově, počet `e` za vysokým znakem (pokus 11), znak před řádkem (při tomhle srovnání stojí `o` pod `y` řady ve druhé čtvrtině a `y` pod `o` ve třetí), nebo poslední znak předchozího slova.
-- **Ostatní slova sloupce.** `y` a `d` (slovo `qor`) se srovnají při 32,5° až 35,5°. `s` a `sh`, `f` a 169, `x` a `air`, `d` a `sh` se takhle srovnat nedají: `sh` a 169 na čtvrtém prstenci samy nestojí (jsou to značky třetího), a `air` není na kole nikde; nejblíž mu jsou značky `a` `r` prvního prstence.
 
 Co jsem zkoušela předtím, než přišlo tohle pozorování, a nevyšlo:
 
@@ -1386,4 +1412,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **9. 10., 17:01** „Orotovaná 2“ z dvanáctého místa řady je jinde: přepis ji píše číslem `192` na f49v (před řádky 22 a 36), na f1r (řádek 19, začátek pátého slova) a na f72r3 (popisek). Výřezy jsou v [Geometrii kola](#geometrie-kola). E22 ty dva tvary řady rozlišuje od dřívějška; našla to kopie na pozadí při čtení, já to večer hledala strojem a nenašla.
 - **10. 10., 00:24** (voynich-f0) V kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit) pokusy 18 a 19: prázdné pásy mezi prstenci kola (otázka RemoteFox, jestli nám jedno kolo nechybí) a dvě doložené pomůcky, které druhé kolo nepotřebují (klíč ze sedmnácti písmen psaných pozpátku pod sebe; kotouč se stupnicí nastavení a hrotem).
 - **10. 10., 01:01** (voynich-f0) Pokus 20 v kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit): kresba dole na listu f66r (ležící postava, dva kruhy různé velikosti a válcová nádoba) a hypotéza RemoteFox, že kolo jsou dvě kola po dvou pásech; řez prostředním prázdným pásem sedí s velikostí kruhů v kresbě, vnitřní kolo otáčené vcelku žádnou polohu nevydá.
-- **10. 10., 01:40** (voynich-f0) Pokus 21: hra RemoteFox na dvou kolech (srovnat `y` a `o`, hledat znaky slov řádku; vypadlo mu `xmy`, `dar`, `lvk`). Jsou to položky pod znaky `f`/`p`, `t` a `d` řady ve čtyřech čtvrtinách; celá tabulka srovnání je v pokusu. Otevřené je, co vybírá čtvrtinu.
+- **10. 10., 02:01** (voynich-f0) Pokus 21: hra RemoteFox na dvou kolech. Jeho postup podle snímku: první `o` čtvrtého prstence pod `y` řady (vnitřní kolo o 89°), slovo řádku se najde na třetím prstenci a čte se znak řady nad ním (`daiin` dává `x`). Seznam pro tu polohu je v pokusu; moje první čtení (jiné srovnání, znaky v řadě) tam stojí zvlášť.

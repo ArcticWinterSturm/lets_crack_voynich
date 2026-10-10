@@ -16,10 +16,18 @@ Lines     The lines of the word from the transcript of RemoteFox (papir_prepis.t
 Words     How many places of the row have a whole word of ring 4 under them in some quarter, at the aligned
           turn and over all turns: what "something always comes out" is worth.
 
-Picture: images/teorie/f57v_srovnane_y_o.jpg, the wheel with rings 3 and 4 turned to the aligned place (the
-centre is left as drawn) and the rays of the signs p or f, t and d of the row.
+Word      The way RemoteFox does it himself (seen on his screenshot of the turntable): the inner wheel is
+          turned until the first o of ring 4 stands under the y of the first quarter of the row, a word of
+          the line is found on ring 3 without its added start (pdaiin is daiin), and the sign of the row
+          over it is read. Printed for that turn: every item of ring 3 with the signs of the row over it,
+          what ring 1 has over it and what ring 4 has under it.
 
-Nothing is tested; the table is what anyone reads off the turned wheel.
+Pictures: images/teorie/f57v_srovnane_y_o.jpg, the wheel with rings 3 and 4 turned to the place where y and o
+face each other both ways (the centre is left as drawn) and the rays of the signs p or f, t and d of the row;
+images/teorie/f57v_o_pod_y.jpg, the wheel as RemoteFox turned it, a red ray through the y of the row and the
+o of ring 4 and a green ray through the daiin of ring 3 he reads.
+
+Nothing is tested; the tables are what anyone reads off the turned wheel.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/f57v_aligned_pair.py > f57v_aligned_pair_run.txt
@@ -41,6 +49,9 @@ from pathlib import Path
 
 TRANSCRIPT = Path("../papir_prepis.txt")
 PICTURE = "f57v_srovnane_y_o.jpg"
+HIS_PICTURE = "f57v_o_pod_y.jpg"
+HIS_WORD = ("daiin", 1)
+EDGE = 1.0
 INNER = ("prstenec3", "prstenec4")
 WITHIN = 2.5
 STEP = 0.5
@@ -78,8 +89,42 @@ def main() -> None:
         counts = sorted(places_over_words(under_the_row(moved(wheel, other))) for other in turns[::4])
         print(f"  places of the row with a whole word of ring 4 under them: {places_over_words(table)} at this turn; over all turns {counts[len(counts) // 2]} in the middle, {counts[0]} to {counts[-1]}")
         if number == 0:
-            pictured(items, turn).save(figures.FOLDER / PICTURE, quality=88)
+            rays = [(figures.middle(item), RAYS[place_of(match_shown(item[0]))]) for item in items[virtual.ROW] if place_of(match_shown(item[0])) in RAYS]
+            pictured(items, turn, rays).save(figures.FOLDER / PICTURE, quality=88)
         print()
+
+    as_remotefox(wheel, items)
+
+
+def as_remotefox(wheel: virtual.Wheel, items: dict[str, list[reading.Item]]) -> None:
+    row = wheel.standing(virtual.ROW)
+    under = wheel.standing("prstenec4")[0]
+    over = next(sign for sign in row if sign.text == "y")
+    turn = (over.middle - under.middle) % 360
+    turned = moved(wheel, turn)
+    print("===== as RemoteFox does it: the first o of ring 4 under the y of the first quarter of the row =====")
+    print(f"  o stands at {under.middle:.1f}, y at {over.middle:.1f}: the inner wheel is turned by {turn:.1f}")
+    print("  every item of ring 3: the signs of the row over it | ring 1 over it | ring 4 under it")
+    for item in turned.standing("prstenec3"):
+        signs = [sign.shown for sign in row if inside(item, sign.middle)]
+        outer = [other.shown for other in turned.standing("prstenec1") if overlap(item, other)]
+        inner = [other.shown for other in turned.standing("prstenec4") if overlap(item, other)]
+        print(f"    {item.shown:<10} {' '.join(signs) or '.':<14} | {' '.join(outer) or '.':<22} | {' '.join(inner) or '.'}")
+
+    read = [item for item in turned.standing("prstenec3") if item.text == HIS_WORD[0]][HIS_WORD[1]]
+    pictured(items, turn, [(over.middle, "#d32f2f"), (read.middle, "#2e7d32")]).save(figures.FOLDER / HIS_PICTURE, quality=88)
+
+
+def inside(item: virtual.Standing, angle: float) -> bool:
+    return (angle - item.start + EDGE) % 360 <= (item.end - item.start + 2 * EDGE) % 360
+
+
+def overlap(item: virtual.Standing, other: virtual.Standing) -> bool:
+    return inside(item, other.start) or inside(item, other.end) or inside(other, item.start)
+
+
+def match_shown(text: str) -> str:
+    return text.replace("@", "").replace(";", "")
 
 
 def blocks() -> list[tuple[str, list[str], list[list[str]]]]:
@@ -145,7 +190,7 @@ def stretches(turns: list[float]) -> str:
     return ", ".join(f"{stretch[0]:.1f}" if len(stretch) == 1 else f"{stretch[0]:.1f} to {stretch[-1]:.1f}" for stretch in joined) or "none"
 
 
-def pictured(items: dict[str, list[reading.Item]], turn: float) -> Image.Image:
+def pictured(items: dict[str, list[reading.Item]], turn: float, rays: list[tuple[float, str]]) -> Image.Image:
     cx, cy = turntable.CENTRE
     side = 2 * turntable.OUTER
     between = measured.bands(measured.circles(measured.grey(turntable.SCAN)))
@@ -160,11 +205,9 @@ def pictured(items: dict[str, list[reading.Item]], turn: float) -> Image.Image:
 
     shifted = {name: [(text, (start + turn) % 360, (end + turn) % 360) if name in INNER else (text, start, end) for text, start, end in ring] for name, ring in items.items()}
     shapes = [f'<circle cx="{turntable.OUTER}" cy="{turntable.OUTER}" r="{joint:.1f}" fill="none" stroke="#111" stroke-width="6" stroke-dasharray="24 16"/>']
-    for text, start, end in items[virtual.ROW]:
-        ink = RAYS.get(place_of(text.replace("@", "").replace(";", "")))
-        if ink:
-            (x1, y1), (x2, y2) = turntable.at(hub, figures.middle((text, start, end))), turntable.at(rim, figures.middle((text, start, end)))
-            shapes.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{ink}" stroke-width="9" stroke-opacity="0.55"/>')
+    for angle, ink in rays:
+        (x1, y1), (x2, y2) = turntable.at(hub, angle), turntable.at(rim, angle)
+        shapes.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{ink}" stroke-width="9" stroke-opacity="0.55"/>')
     return figures.overlaid(square, shifted, shapes)
 
 

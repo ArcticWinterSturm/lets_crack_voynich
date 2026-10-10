@@ -96,3 +96,37 @@
 ===== saly: signs d sh =====
   turns at which d and sh face each other both ways: none
 
+===== as RemoteFox does it: the first o of ring 4 under the y of the first quarter of the row =====
+  o stands at 300.6, y at 29.6: the inner wheel is turned by 89.0
+  every item of ring 3: the signs of the row over it | ring 1 over it | ring 4 under it
+    daiin      c 172          | defo f o rkedam        | v l
+    otey       o l            | rkedam sh              | l r m
+    ofchey     r v x          | sh ofol sar            | m aiin
+    shes       k m            | sar ddal               | aiin d
+    o          f              | ddal                   | d
+    d          169v           | yty                    | 170
+    okeeod     r? 170         | s y daiir              | c f
+    l          171            | daiir otey             | s
+    o          .              | otey                   | s
+    lkeeol     y c 172        | dshdy dkals            | y l k
+    dkedar     l d r          | dkals oty pchchy       | k x l
+    yf         v x            | pchchy a r             | r 171
+    aros       k m p          | opaiin dal             | 171 ar
+    s          169v           | dal karody             | ar
+    y          t              | karody                 | o
+    chedaiin   r? 170 171 y   | karody v r okeey       | r? y t
+    k          172            | daram                  | t l
+    eeety      o l d r        | daram qokar            | l s
+    x          v x            | okal okal              | d
+    deeodal    k m p          | okal d o l shkeal      | y dar
+    vo         t              | shkeal                 | dar teodar
+    tchor      r? 170 171     | dydas o k              | teodar
+    sh         y              | k sher                 | otodal
+    kedar      o 172          | v sher saiin           | otodal
+    dal        l d            | saly                   | otodal sheky
+    172        r              | soeos                  | sheky
+    daiin      x k            | soeos vs ar            | sheky oteeody
+    aiin       m f            | okees o d              | oteeody
+    otal       169v t         | soefchees              | oteeody x
+    daro       r? 170         | soefchees l m sos      | s l
+    v          171            | sos okey               | .
