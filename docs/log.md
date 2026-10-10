@@ -4762,3 +4762,14 @@ RemoteFox chtěl z gramatiky a z četností odvodit, jak se kolem pracuje: tabul
 - od textu ke kolu: 35 pravidel (aspoň 100 dvojic, začátek aspoň v 55 %), 14 má místo na prstencích 1, 3, 4, míst 27, z nich 22 nese začátek pravidla
 - nezávislá recenze měření nastavení řádku zadaná v 07:13 a zastavená na pokyn; soubor recenze nevznikl
 - → skupina značek se slovem se čte jako příklad pravidla švu, poslední značka je konec (I90, slabé, bez nuly); nastavení vlastní každému řádku u rukou 2 a 3 není od poloviny slov výš (I91, bez recenze)
+
+### Závisejí na sobě slova po dešifrování posledním znakem předchozího slova? (`state_tagged_words.py`, `data/state_tagged_words_run.txt`; voynich-e1)
+
+Otázka RemoteFox 10. 10. 2026 ráno: kolo se při šifrování točí, klíčem je možná poslední znak předchozího slova; co se stane se statistikou textu po pokusu o dešifrování. Zapsáno jako pokus 23 na pracovní stránce spojení, obrázek `images/teorie/slova_po_desifrovani_stavem.png`. Řádek FAKTA k tomu není a recenzí to neprošlo.
+
+- míra: bity na slovo mimo vzorek, řetěz modelů (unigram; šev; dva znaky zpět; slovo před; slovo před označené stavem), sudé bloky 20 řádků učí, liché zkoušejí
+- rukopis, ruce 1, 2, 3 a 2+3, šest podob, volné tvary sloučené: šev 0,023 až 0,339; slovo před nad šev 0,002 až 0,015 (rozdaná slova 0,000 až 0,002); označení stavem navíc 0,000 až 0,002 (rozdaná 0,000 až 0,001); dva znaky zpět 0,000 až 0,006 (rozdaná 0,000 až 0,003)
+- dvanáct textů z `data/period` po 25 000 slovech, otevřeně: slovo před 0,162 až 0,744, označení navíc 0,002 až 0,021
+- tytéž texty, stav posouvá jen první písmeno, 10 % chyb: šev 0,332 až 1,171, slovo před 0,040 až 0,302
+- tytéž texty, stav mění celé slovo (bloky osmi podle četnosti), 10 % chyb: šev 0,000, slovo před 0,019 až 0,169, označení navíc 0,010 až 0,101 (rozdaná 0,000 až 0,021; u každého textu aspoň čtyřikrát víc)
+- → označení stavem v rukopisu nepřidá nic; klíč „poslední znak předchozího slova“ sám slova ve větu neskládá. Test najde jen část vazby jazyka a nevidí stav mimo text, víc slov za jednu věc ani přeházení v řádku

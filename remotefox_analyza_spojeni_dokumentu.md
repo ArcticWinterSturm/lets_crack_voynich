@@ -667,6 +667,30 @@ Co se v těch devíti dvojicích změnilo cestou z kola na list: přidaný zač�
 
 **Soubory:** `scripts/f66r_setting_by_sign.py`, `data/f66r_setting_by_sign_run.txt`, `scripts/f66r_ring_stretch_of_line.py`, `data/f66r_ring_stretch_of_line_run.txt` (oba skripty čtou i přepis listu od RemoteFox, `papir_prepis.txt`, který v repozitáři není)
 
+**23. Dešifrování posledním znakem předchozího slova, bez znalosti kola.** RemoteFox, 10. 10. 2026: „Rotuje to kolo při šifrování; f66r napovídá, že se asi používají možná nějak dva znaky na šifrování, nebo možná jeden (nastavením na `v`, které je jako zobáček? kdo ví) a pak možná poslední znak předchozího slova? … Statistické properties celého textu, můžeš to zkusit a sledovat, co se stane se statistikou textu potom. Pořád na sobě slova nezávisí i po pokusu o dešifrování?“
+
+> ?? **Jak to jde zkusit, aniž vím, co kolo dělá.** Jestli je klíčem slova poslední znak slova napsaného před ním, je klíč v šifrovém textu vidět. Ať kolo dělá cokoli (posun, tabulka, přepisovací pravidlo), otevřené slovo je dáno dvojicí „stav a napsané slovo“. Napsané slovo označené svým stavem je tedy dešifrované slovo, jen pod jiným jménem: `okedy` po `-y` a `okedy` po `-n` jsou dvě různá slova. Tak jde dešifrovat celou knihu všemi koly toho druhu naráz a zeptat se, jestli na sobě slova potom závisejí.
+
+![Dva pruhy bodů: co říká sousední slovo v textu, jak je zapsán, a co přidá po dešifrování stavem; rukopis červeně, jazyky modře, rozdaná slova šedě](images/teorie/slova_po_desifrovani_stavem.png)
+
+Každý bod je jeden vzorek: u rukopisu ruka (1, 2, 3, 2 a 3 dohromady) v jedné ze šesti podob korpusu, u jazyků jeden z dvanácti textů (latina, italština, stará čeština, dvakrát němčina, kastilština, angličtina, okcitánština, arabština, hebrejština, portugalština, nizozemština; z každého 25 000 slov). Číslo říká, o kolik bitů líp se dá uhodnout další slovo.
+
+- **Po dešifrování na sobě slova nezávisejí o nic víc než před ním.** Označení stavem přidá v rukopisu 0,000 až 0,002 bitu na slovo; totéž se slovy rozdanými znovu dá 0,000 až 0,001. Vpravo na obrázku leží červené body na šedých.
+- **Kontrola: jazyk zašifrovaný přesně takhle to ukáže.** Dvanáct textů jsem zašifrovala tak, že klíčem slova je poslední písmeno šifrového slova před ním a za slovo se v každém stavu píše jiné slovo; každé desáté slovo je schválně pod špatným klíčem. Označení stavem pak přidá 0,010 až 0,101 bitu, u každého z dvanácti textů nejmíň čtyřikrát víc než u téhož textu se slovy rozdanými znovu (0,000 až 0,021).
+- **Co z toho plyne pro kolo se začátky slov.** Šev vypadá přesně jako stroj, který podle posledního znaku mění začátek dalšího slova. Když to udělám s jazykem (stav posune jen první písmeno), šev vznikne (0,33 až 1,17 bitu; rukopis má 0,02 až 0,34), jenže zbytek slova nese dál, co je to za slovo, a sousední slovo říká 0,040 až 0,302 bitu už v šifrovém textu, bez dešifrování. Rukopis má 0,002 až 0,015. Jestli kolo podle stavu staví začátek, není ani zbytek slova (jádro a koncovka) čitelné slovo.
+- **Stav si nepamatuje víc než jedno slovo.** Poslední znak slova o dvě zpět neřekne o dalším slově nic navíc (0,000 až 0,006; rozdaná slova 0,000 až 0,003). Kolo, které se s každým slovem pootočí o kus daný jeho koncem a polohy se sčítají, by tu stopu nechat mělo; zasazenou kontrolu na to nemám.
+
+Co z hypotézy zbývá. Poslední znak předchozího slova může být část klíče, ta, která dělá šev. Celý klíč to není: slova pod ním nejsou věta. Zbývá tohle a test nic z toho nevidí:
+
+- **Stav, který v textu napsaný není:** nastavení, které si písař drží v hlavě nebo na kole (dva znaky před řádkem na listu f66r, v ostatní knize nezapsané).
+- **Víc napsaných slov za jednu věc.** Jestli písař vybírá z několika slov, která znamenají totéž, závislost se rozpustí mezi ně a označení stavem ji nesloží.
+- **Slova přeházená v řádku** (Albertiho přeházení pořadí, jednotkou je řádek). Označení stavem pořadí nevrací.
+- **Klíč z otevřeného slova,** ne z napsaného. Pak stav vidět není.
+
+Meze: z vazby, kterou má jazyk otevřeně (0,16 až 0,74 bitu), najde test po zašifrování jen část, protože osm stavů rozdělí text na osm menších. Jazyk s vazbou několikrát slabší, než má latina (nejslabší z dvanácti), by neviděl. Na začátku řádku beru jeden stav pro všechny řádky; znak před řádkem máme jen na f66r.
+
+**Soubory:** `scripts/state_tagged_words.py`, `data/state_tagged_words_run.txt`, `scripts/state_tagged_words_figure.py`, `data/state_tagged_words_figure_run.txt`
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.

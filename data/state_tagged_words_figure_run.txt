@@ -1,0 +1,11 @@
+word   manuscript, dealt     0.000 to 0.002   (24 samples)
+word   manuscript            0.002 to 0.015   (24 samples)
+word   whole words           0.019 to 0.169   (12 samples)
+word   beginnings            0.040 to 0.302   (12 samples)
+word   open                  0.162 to 0.744   (12 samples)
+tagged manuscript, dealt     0.000 to 0.001   (24 samples)
+tagged manuscript            0.000 to 0.002   (24 samples)
+tagged open                  0.002 to 0.021   (12 samples)
+tagged whole, dealt          0.000 to 0.021   (12 samples)
+tagged whole words           0.010 to 0.101   (12 samples)
+wrote ../images/teorie/slova_po_desifrovani_stavem.png
