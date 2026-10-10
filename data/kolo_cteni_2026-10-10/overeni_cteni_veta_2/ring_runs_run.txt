@@ -1,0 +1,34 @@
+######## every run of three neighbouring ring words
+runs of three neighbouring ring words: 44 different
+places in the book (without f57v and f66r): 5
+   f86v6.40 word 1: daiin ar qotal   = ring 3: daiin aiin otal
+   f86v6.42 word 2: qokain otal otal   = ring 1: qokar okal okal
+   f86v5.7 word 1: pdaiin qoteedy opchey   = ring 3: daiin otey ofchey   (opens a paragraph)
+   f107r.40 word 8: otair okal okal   = ring 1: qokar okal okal
+   f107v.14 word 4: qokar qokal qokal   = ring 1: qokar okal okal
+by page: {'f86v6': 2, 'f86v5': 1, 'f107r': 1, 'f107v': 1}
+by sheet: {'N1': 3, 'T5': 2}; pages of the sheet with most: ['f85r1', 'f85r2', 'fRos', 'f86v4', 'f86v6', 'f86v5', 'f86v3']
+words dealt anew inside every page, first lines of paragraphs apart, 1000 deals:
+   places: mean 1.76; deals with 5 or more: 4.1 %; distribution {0: 174, 1: 305, 2: 259, 3: 156, 4: 65, 5: 35, 6: 6}
+   the opening run (dN okey opchey) somewhere outside f66r: 11.1 % of deals; the book has it at ['f86v5.7']
+   places on f86v5 and f86v6 together: book 3; deals with as many: 0.1 %
+   most places on one page: book 2; deals with a page of as many: 4.3 %
+   without picking, most places on one sheet: book 3; deals with a sheet of as many: 0.6 %
+   without picking, most places on two pages that follow each other: book 3; deals with as many: 0.4 %
+   words on the two pages: {'f86v5': 390, 'f86v6': 490}; of 38480
+
+######## without the runs that hold the same form twice (qokar okal okal): the text repeats words more than a deal does
+runs of three neighbouring ring words: 42 different
+places in the book (without f57v and f66r): 2
+   f86v6.40 word 1: daiin ar qotal   = ring 3: daiin aiin otal
+   f86v5.7 word 1: pdaiin qoteedy opchey   = ring 3: daiin otey ofchey   (opens a paragraph)
+by page: {'f86v6': 1, 'f86v5': 1}
+by sheet: {'N1': 2}; pages of the sheet with most: ['f85r1', 'f85r2', 'fRos', 'f86v4', 'f86v6', 'f86v5', 'f86v3']
+words dealt anew inside every page, first lines of paragraphs apart, 1000 deals:
+   places: mean 0.87; deals with 2 or more: 22.1 %; distribution {0: 410, 1: 369, 2: 172, 3: 40, 4: 8, 5: 1}
+   the opening run (dN okey opchey) somewhere outside f66r: 11.1 % of deals; the book has it at ['f86v5.7']
+   places on f86v5 and f86v6 together: book 2; deals with as many: 0.1 %
+   most places on one page: book 1; deals with a page of as many: 59.0 %
+   without picking, most places on one sheet: book 2; deals with a sheet of as many: 1.8 %
+   without picking, most places on two pages that follow each other: book 2; deals with as many: 1.4 %
+   words on the two pages: {'f86v5': 390, 'f86v6': 490}; of 38480

@@ -1,0 +1,56 @@
+tokens by kind of locus: {'P': 35075, 'L': 1194, 'C': 2210, 'R': 349}
+
+word        slot  P     C+R   L   | as a label
+daiin       A-     817    25   5 | f66r.82(otcheo daiin chty ykees cheg); f67r2.56(tol daiin); f69r.19(dal daiin otalam); f72r3.9(oteey daiin); f72v3.13(daiin chepy)
+otey        --      43    14   1 | f73r.21(otey)
+ofchey      --       3     0   0 | 
+shes        -B       5     8   0 | 
+okeeod      AB       0     0   0 | 
+lkeeol      A-       2     0   0 | 
+dkedar      -B       0     0   0 | 
+aros        AB       0     0   0 | 
+chedaiin    AB      33     5   0 | 
+eeety       AB       0     0   0 | 
+deeodal     AB       0     0   0 | 
+tchor       AB      21     0   0 | 
+kedar       A-       3     0   0 | 
+dal         -B     214    22   4 | f67r2.58(cho dal g); f69r.19(dal daiin otalam); f75v.23(dal shd); f75v.31(dal)
+daiin       A-     817    25   5 | f66r.82(otcheo daiin chty ykees cheg); f67r2.56(tol daiin); f69r.19(dal daiin otalam); f72r3.9(oteey daiin); f72v3.13(daiin chepy)
+aiin        --     459    42   0 | 
+otal        --     125     4   7 | f70v2.16(otal arar); f70v1.11(otal ypsharal); f70v1.16(oteoeey otal okealar); f72r2.23(otal); f73r.28(otal)
+daro        -B       0     0   0 | 
+saly        A-       2     1   1 | f66r.6(saly)
+soeos       -B       0     0   0 | 
+okees       AB       9     8   1 | f70v2.20(okees)
+soefchees   AB       0     0   0 | 
+sos         A-       3     1   0 | 
+okey        --      55     8   1 | f72v3.5(okey)
+defo        -B       0     0   0 | 
+rkedam      AB       0     0   0 | 
+ofol        A-       0     0   0 | 
+sar         --      69    10   1 | f100r.5(sar char daiindy)
+ddal        --       0     0   0 | 
+yty         -B      20     1   1 | f72v3.32(otaly yty)
+daiir       A-      17     7   0 | 
+otey        --      43    14   1 | f73r.21(otey)
+dshdy       --       3     0   0 | 
+dkals       --       0     0   0 | 
+oty         --     103    11   3 | f70v2.5(oty); f70v2.7(oty ar); f75v.28(oty)
+pchchy      -B       0     0   0 | 
+opaiin      A-       9     4   2 | f73r.19(opaiin); fRos.49(opaiin o)
+dal         --     214    22   4 | f67r2.58(cho dal g); f69r.19(dal daiin otalam); f75v.23(dal shd); f75v.31(dal)
+karody      -B       1     0   0 | 
+okeey       A-     159    18   6 | f69r.8(okeey chey dy); f72r1.16(okeey ary); f72r2.12(okeey ary); f72v1.25(okeey); f73r.10(okeey)
+daram       --       7     1   0 | 
+qokar       --     157     1   0 | 
+okal        --     134    13   7 | f67r2.22(okal); f67v1.3(okal ary); f72r2.9(okal); f72r2.11(okal); f72v1.16(okal)
+okal        -B     134    13   7 | f67r2.22(okal); f67v1.3(okal ary); f72r2.9(okal); f72r2.11(okal); f72v1.16(okal)
+shkeal      A-       0     0   0 | 
+dydas       -B       0     0   0 | 
+sher        A-       0     0   0 | 
+saiin       -B     122     4   1 | f66r.12(saiin)
+
+stands nowhere else: right after a mark group 9 of 21, other places 8 of 27; words dealt anew among the word places give as many after the groups in 0.261
+at most five times elsewhere: right after a mark group 13 of 21, other places 11 of 27; words dealt anew among the word places give as many after the groups in 0.121
+is a label somewhere: right after a mark group 6 of 21, other places 12 of 27; words dealt anew among the word places give as many after the groups in 0.923
+over a quarter of its places are circles, rays or labels (those that stand elsewhere): right after a mark group 4 of 21, other places 3 of 27; words dealt anew among the word places give as many after the groups in 0.357

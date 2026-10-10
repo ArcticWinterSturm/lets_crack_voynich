@@ -1,0 +1,24 @@
+language group italian, alphabet abcdefghiklmnopqrstuxyz (23 letters), rising runs of 17: 100947
+
+== upwards from the bar: best run scores -572.8 ==
+   table: o>a l>e d>f r>g v>h x>i k>l m>m f>n 169>o t>p r?>r 170>s 171>t y>u c>x 172>z
+   ring 4 singles : a h e g m ? f s x n ? u e l i e g t ? a r u p e ? f u i ? e
+   ring 3 marks   : a f e a u n ? u l i h a ? z h
+   ring 1 marks   : h h ? ? a f e m n a ? ? u ? g h g f a e a l
+   leaf column    : u a ? ? u f a n o i ? f ? u n n u a f ? n x z i p a z e g p a i n f
+   row in random order, best run of each: mean -558.0, spread 33.1, at least -572.8 in 14 of 20
+
+== downwards from the bar: best run scores -559.2 ==
+   table: o>u l>t d>s r>r v>p x>o k>n m>m f>l 169>k t>i r?>h 170>g 171>f y>e c>c 172>a
+   ring 4 singles : u p t r m ? s g c l ? e t n o t r f ? u h e i t ? s e o ? t
+   ring 3 marks   : u s t u e l ? e n o p u ? a p
+   ring 1 marks   : p p ? ? u s t m l u ? ? e ? r p r s u t u n
+   leaf column    : e u ? ? e s u l k o ? s ? e l l e u s ? l c a o i u a t r i u o l s
+   row in random order, best run of each: mean -567.8, spread 34.0, at least -559.2 in 8 of 20
+
+== built on ring 4 alone (upwards), read on the rest ==
+   score -151.5; table: o>c l>e d>f r>g v>h x>i k>l m>m f>n 169>o t>p r?>r 170>s 171>t y>u c>x 172>y
+   built on ring 4 singles : c h e g m ? f s x n ? u e l i e g t ? c r u p e ? f u i ? e
+   unseen   ring 3 marks   : c f e c u n ? u l i h c ? y h
+   unseen   ring 1 marks   : h h ? ? c f e m n c ? ? u ? g h g f c e c l
+   unseen   leaf column    : u c ? ? u f c n o i ? f ? u n n u c f ? n x y i p c y e g p c i n f

@@ -1,0 +1,40 @@
+paragraph openings: 740
+first word tall sign + daiin: 2 ['f66r.50', 'f86v5.7']
+second word like otey: 34 ; third word like ofchey: 15 ['f21v.1', 'f48r.1', 'f66r.50', 'f76r.39', 'f76v.1', 'f78r.3', 'f83r.1', 'f86v6.30', 'f86v5.7', 'f103v.30', 'f105r.28', 'f105r.35', 'f107r.38', 'f108r.29', 'f114v.29']
+second like otey and third like ofchey: 3 ['f66r.50', 'f86v5.7', 'f108r.29']
+    f66r.50 pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    f86v5.7 pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+    f108r.29 polchedy okedy qopchedy okeolkey teedy qotaiin otedy okeedy otedam
+anywhere in paragraph text, a word like otey followed by a word like ofchey: 14
+    f26v.5   deeol cheody qoteedy qokody qotedy qotedy opchedy ofchy chs ar
+    f66r.50 ¶ pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    f75v.1 ¶ pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+    f76r.6   solchedy qokeedy qopchedy qokeeo rol shedy qokedy sheey okees al al chedain dar
+    f78r.34   dshedy qokeedy qopchedy qokaly dar okaiin o keeal am
+    f78v.10   dshedy qokedy or shedy pchedy qoke?dy okedy opchedy
+    f85r1.3   tarar otedy opcheey ykdair chy qotedy qokchdy otedy cheol saiin otedam
+    f86v6.25   yteedy qokar olkar qodar ykaiin or okeeeey ofchedy qokaiin araram
+    f86v5.7 ¶ pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+    f105r.29   oees olkeedy qockhy r aiin chol okair oteedy qopchedy odaiin ypchedy ytam
+    f108r.21 ¶ qolshy qoeedy lkealshedy shokal keedy qotedy qopchedy otal dkedam
+    f108r.29 ¶ polchedy okedy qopchedy okeolkey teedy qotaiin otedy okeedy otedam
+    f111v.2   sheekeey cheol keedy qokair shecthy qokeol okechedy qokedy qopchedy qokedam chy
+    f112v.30 ¶ polor sheedy okeedey sal aiin sheedar okedy qopchedy dalkedy opchdy
+
+openings of 2 words that stand at more than one paragraph: 14 of 723 different openings
+    kchol chor : f11r.5 (tchol shor); f22r.10 (kchol chor); f23v.6 (tshol shor)
+    kchey okain : f80v.14 (tshedy qokain); f113r.37 (tshedy qokaiin); f114v.11 (tchedy qotaiin)
+    kchey okey : f86v3.1 (tchedy qokeedy); f108r.37 (tchedy qokey); f112r.11 (tchedy qoteey)
+    kchor chey : f15r.1 (tshor shey); f53v.1 (tshor shey)
+    kchor chor : f16r.5 (tchor chor); f18r.5 (tchor shor)
+    kchol chol : f22r.7 (kchol shol); f113r.27 (tchol chol)
+    pchdar chey : f39r.10 (pchdar shedy); f104r.1 (pchdar chedy)
+    pchedar chey : f48v.7 (pchedar chey); f95v1.11 (pshedar shedy)
+    pdain okey : f66r.50 (pdaiin oteedy); f86v5.7 (pdaiin qoteedy)
+    pol char : f79r.21 (pol shar); f103v.20 (pol char)
+    pcheody okeody : f99r.15 (pcheody oteody); f113r.10 (pcheody qokeody)
+    pol keo : f107v.43 (pol keeeo); f113v.42 (pol keeo)
+    polchey okey : f108r.29 (polchedy okedy); f112r.1 (folchey qokeey)
+    polor chey : f112v.30 (polor sheedy); f115v.29 (polor sheedy)
+openings of 3 words that stand at more than one paragraph: 1 of 733 different openings
+    pdain okey opchey : f66r.50 (pdaiin oteedy opchedy); f86v5.7 (pdaiin qoteedy opchey)

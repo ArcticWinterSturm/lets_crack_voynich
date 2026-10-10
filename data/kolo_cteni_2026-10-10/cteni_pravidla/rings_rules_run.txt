@@ -1,0 +1,290 @@
+loop of 82 items, 20 groups; book vocabulary 8021 words outside f57v
+untouched: 29 of 48 ring words are words the book writes at least 3 times
+
+for X write Y, undone (Y back to X); next word
+  changed 5 words (groups dealt anew: 5.2); now a wheel word 0 (dealt 0.12, as many in 1.00 of deals); now a book word 0 (dealt 0.40, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>okeeoo
+    [l o] lkeeol>lkeell dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor>tchvr
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okeev
+    [o d] soefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal>shkeao dydas
+    [o k] sher saiin
+
+for X write Y, undone (Y back to X); all words to the next group
+  changed 12 words (groups dealt anew: 11.3); now a wheel word 0 (dealt 0.10, as many in 1.00 of deals); now a book word 1 (dealt 0.85, as many in 0.61)
+    daiin otey ofchey shes
+    [o d] okeeod>okeeoo
+    [l o] lkeeol>lkeell dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor>tchvr
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okeev
+    [o d] soefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey>otes+ dshdy>dshds dkals oty>ots pchchy>pchchs
+    [a r] opaiin dal karody>kaaody
+    [v r] okeey daram>davam qokar>qokav okal okal
+    [d o l] shkeal>shkeao dydas
+    [o k] sher saiin
+
+for Y write X, undone (X back to Y); next word
+  changed 5 words (groups dealt anew: 5.0); now a wheel word 0 (dealt 0.09, as many in 1.00 of deals); now a book word 0 (dealt 0.21, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>dkeedd
+    [l o] lkeeol>okeeoo dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okeea
+    [o d] soefchees>sdefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin>opriin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal dydas
+    [o k] sher saiin
+
+for Y write X, undone (X back to Y); all words to the next group
+  changed 9 words (groups dealt anew: 10.7); now a wheel word 0 (dealt 0.11, as many in 1.00 of deals); now a book word 0 (dealt 0.95, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>dkeedd
+    [l o] lkeeol>okeeoo dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okeea
+    [o d] soefchees>sdefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals>dkaly oty pchchy
+    [a r] opaiin>opriin dal>drl karody>krrody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal dydas>oyoas
+    [o k] sher saiin
+
+X and Y swapped; next word
+  changed 7 words (groups dealt anew: 7.7); now a wheel word 0 (dealt 0.24, as many in 1.00 of deals); now a book word 0 (dealt 0.60, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>dkeedo
+    [l o] lkeeol>okeelo dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor>tchvr
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okeea
+    [o d] soefchees>sdefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin>opriin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal>shkead dydas
+    [o k] sher saiin
+
+X and Y swapped; all words to the next group
+  changed 17 words (groups dealt anew: 17.0); now a wheel word 0 (dealt 0.17, as many in 1.00 of deals); now a book word 1 (dealt 1.47, as many in 0.80)
+    daiin otey ofchey shes
+    [o d] okeeod>dkeedo
+    [l o] lkeeol>okeelo dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor>tchvr
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okeea
+    [o d] soefchees>sdefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey>otes+ dshdy>dshds dkals>dkaly oty>ots pchchy>pchchs
+    [a r] opaiin>opriin dal>drl karody>kraody
+    [v r] okeey daram>davam qokar>qokav okal okal
+    [d o l] shkeal>shkead dydas>oyoas
+    [o k] sher saiin
+
+X in front and Y behind, taken off; next word
+  changed 3 words (groups dealt anew: 2.6); now a wheel word 0 (dealt 0.03, as many in 1.00 of deals); now a book word 2 (dealt 1.27, as many in 0.36)
+    daiin otey ofchey shes
+    [o d] okeeod>keeo+
+    [l o] lkeeol>keeol+ dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees
+    [o d] soefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal>shkea dydas
+    [o k] sher saiin
+
+X in front and Y behind, taken off; all words to the next group
+  changed 9 words (groups dealt anew: 5.9); now a wheel word 0 (dealt 0.27, as many in 1.00 of deals); now a book word 3 (dealt 3.17, as many in 0.60)
+    daiin otey ofchey shes
+    [o d] okeeod>keeo+
+    [l o] lkeeol>keeol+ dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees
+    [o d] soefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey>ote dshdy>dshd dkals oty>ot+ pchchy>pchch
+    [a r] opaiin dal karody
+    [v r] okeey daram qokar>qoka okal okal
+    [d o l] shkeal>shkea dydas>ydas
+    [o k] sher saiin
+
+first mark in front and o+mark behind, taken off; next word
+  changed 2 words (groups dealt anew: 1.8); now a wheel word 0 (dealt 0.06, as many in 1.00 of deals); now a book word 0 (dealt 0.76, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>kee
+    [l o] lkeeol>kee dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees
+    [o d] soefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal dydas
+    [o k] sher saiin
+
+first mark in front and o+mark behind, taken off; all words to the next group
+  changed 3 words (groups dealt anew: 3.6); now a wheel word 0 (dealt 0.26, as many in 1.00 of deals); now a book word 0 (dealt 2.25, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>kee
+    [l o] lkeeol>kee dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees
+    [o d] soefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal dydas>ydas
+    [o k] sher saiin
+
+X and Y taken out; next word
+  changed 7 words (groups dealt anew: 8.3); now a wheel word 0 (dealt 0.16, as many in 1.00 of deals); now a book word 0 (dealt 2.42, as many in 1.00)
+    daiin otey ofchey shes
+    [o d] okeeod>kee
+    [l o] lkeeol>kee dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor>tchr
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okee
+    [o d] soefchees>sefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey dshdy dkals oty pchchy
+    [a r] opaiin>opiin dal karody
+    [v r] okeey daram qokar okal okal
+    [d o l] shkeal>shkea dydas
+    [o k] sher saiin
+
+X and Y taken out; all words to the next group
+  changed 17 words (groups dealt anew: 18.5); now a wheel word 0 (dealt 0.41, as many in 1.00 of deals); now a book word 3 (dealt 7.15, as many in 0.97)
+    daiin otey ofchey shes
+    [o d] okeeod>kee
+    [l o] lkeeol>kee dkedar
+    [y f] aros
+    [s y] chedaiin
+    [k] eeety
+    [x] deeodal
+    [v o] tchor>tchr
+    [sh] kedar dal
+    [172] daiin aiin otal daro
+    [v v] saly soeos
+    [v s a r] okees>okee
+    [o d] soefchees>sefchees
+    [l m] sos okey defo
+    [f o] rkedam
+    [sh] ofol sar ddal yty
+    [s y] daiir otey>ote dshdy>dshd dkals>dkal oty>ot+ pchchy>pchch
+    [a r] opaiin>opiin dal>dl+ karody>kody+
+    [v r] okeey daram>daam qokar>qoka okal okal
+    [d o l] shkeal>shkea dydas>yas
+    [o k] sher saiin

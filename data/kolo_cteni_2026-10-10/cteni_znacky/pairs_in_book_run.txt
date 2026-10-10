@@ -1,0 +1,22 @@
+== 1. the mark pairs in the paragraph text of the book (34863 words) ==
+pair      opens  closes  inside   seam  a word   | turned:  opens  closes  inside   seam  a word
+o d         221     188    1585    120       7   |            310      26     123     88      14
+l o         180      47     291    946      20   |           1499    3269     894    197     531
+y f          16       0       5     38       0   |              2      19       4      2       0
+s y          41      87       2     56      35   |              8      14       4    372       1
+v o           1       0       0      0       0   |              0       0       0      1       0
+v s           0       0       0      0       0   |              0       0       0      0       0
+s a         429       5      83    285       3   |             15      53      10      5      11
+a r         457    2398     328     10     331   |            166       1     402    873       0
+l m           1       2       0      1       1   |              0       0       0      2       0
+f o          21       2      31      0       0   |             63       8      57      7       0
+v r           0       0       0      0       0   |              0       0       0      0       0
+d o         310      26     123     88      14   |            221     188    1585    120       7
+o l        1499    3269     894    197     531   |            180      47     291    946      20
+o k        2040      35    3489    118       7   |            160      26     479     17       4
+
+== 2. two signs carry the pairs ==
+groups with r and s as one sign R: o d | l o | y f | R y | k | x | v o | sh | 172 | v | v | v R a R | o d | l m | f o | sh | R y | a R | v R | d o l | o k
+groups of two or more: 14; with the commonest sign 7; with the commonest or the second 12; the two never in one group: True
+marks dealt anew among the same groups: commonest sign in 5.10 groups on average, at least 7 in 0.0645
+   commonest or second in 8.43 on average, at least 12 in 0.0022; at least 12 and never together in 0.0013

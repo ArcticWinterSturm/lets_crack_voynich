@@ -1,0 +1,51 @@
+first lines of paragraphs: 6825 words; other lines: 28038; share of first lines 0.196
+word        exact: first/all      class: first/all   share
+daiin         90/817      11%      112/1048     11%   dain
+otey          10/43       23%      346/2110     16%   okey
+ofchey         3/3       100%      218/457      48%   okchey
+shes           1/5        20%       11/82       13%   ches
+okeeod         0/0         0%        3/15       20%   okeod
+lkeeol         0/2         0%        2/7        29%   lkeol
+dkedar         0/0         0%        0/0         0%   dkedar
+aros           0/0         0%        0/0         0%   aros
+chedaiin       3/33        9%       14/83       17%   chedain
+eeety          0/0         0%        1/6        17%   eky
+deeodal        0/0         0%        0/0         0%   deodal
+tchor          7/21       33%       27/63       43%   kchor
+kedar          2/3        67%        4/8        50%   kedar
+dal           36/214      17%       36/214      17%   dal
+aiin          81/459      18%       99/612      16%   ain
+otal          17/125      14%       77/521      15%   okal
+daro           0/0         0%        0/0         0%   daro
+saly           1/2        50%        1/2        50%   saly
+soeos          0/0         0%        0/0         0%   soeos
+okees          1/9        11%        5/38       13%   okes
+soefchees      0/0         0%        0/0         0%   soekches
+sos            1/3        33%        1/3        33%   sos
+okey           5/55        9%      346/2110     16%   okey
+defo           0/0         0%        0/0         0%   deko
+rkedam         0/0         0%        0/0         0%   rkedam
+ofol           0/0         0%       50/279      18%   okol
+sar            6/69        9%        6/69        9%   sar
+ddal           0/0         0%        0/0         0%   ddal
+yty            3/20       15%        4/33       12%   yky
+daiir          2/17       12%       22/110      20%   dair
+dshdy          0/3         0%        1/10       10%   dchdy
+dkals          0/0         0%        0/0         0%   dkals
+oty           21/103      20%       88/442      20%   oky
+pchchy         0/0         0%        1/1       100%   kchchy
+opaiin         6/9        67%      174/1291     13%   okain
+karody         1/1       100%        1/1       100%   karody
+okeey         23/159      14%      346/2110     16%   okey
+daram          1/7        14%        1/7        14%   daram
+qokar         26/157      17%       90/487      18%   okar
+okal          14/134      10%       77/521      15%   okal
+shkeal         0/0         0%        0/0         0%   chkeal
+dydas          0/0         0%        0/0         0%   dydas
+sher           0/0         0%        1/2        50%   cher
+saiin          9/122       7%       13/188       7%   sain
+
+share of words whose class is a ring class: first lines 0.206, other lines 0.242
+ring 3: words with a class of five or more places: 14; mean share of first lines 0.230 (book 0.196)
+ring 1: words with a class of five or more places: 17; mean share of first lines 0.147 (book 0.196)
+30 words drawn from the text (classes of five or more places): mean share of first lines 0.178, 95 % of draws below 0.215, 99 % below 0.232

@@ -157,6 +157,7 @@ Zdroje: [Alberti cipher](https://en.wikipedia.org/wiki/Alberti_cipher) (anglick�
 - [Pokus 22: Hraní v tabulkách: znak jako nastavení a řádek jako úsek prstence](#pokus-22-hrani-v-tabulkach-znak-jako-nastaveni-a-radek-jako-usek-prstence)
 - [Pokus 23: Dešifrování posledním znakem předchozího slova, bez znalosti kola](#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola)
 - [Pokus 24: Dva řádky bloku jako tentýž text přes dvě nastavení dvou kol](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol)
+- [Pokus 25: Značky jako přepisovací pravidla: co z kola vyleze jako text](#pokus-25-znacky-jako-prepisovaci-pravidla-co-z-kola-vyleze-jako-text)
 
 #### Pokus 1: První řádek listu proti začátku třetího prstence
 
@@ -792,6 +793,57 @@ Vlevo jsou znaky každého slova sloupce podle projektu a podle RemoteFox; čís
 **Co testy nevidí.** Šifru, kterou se řídí míň než asi třetina slov. Stav, který závisí na slovech už napsaných; řetěz, kde klíčem slova je konec slova před ním, nenašel lamač ani na listu, který si tak sám napsal. Volbu mezi několika místy téhož znaku (čtvrtý prstenec má `l` pětkrát, `s` a `y` třikrát). Jednotku jinou než slovo, kus slova nebo jeden znak. A všichni jen porovnávali řádek s řádkem: co z kola vyleze, jako text nečetl nikdo.
 
 **Soubory:** `data/kolo_dve_nastaveni_2026-10-10/` (složka každého lamače a kontrolora, jejich hlášení v `hlaseni/`, zadání v `zadani_workflow.js`, můj přepočet `hlavni/check_claims.py` a `hlavni/check_claims_run.txt`), `scripts/f66r_blocks_figure.py`, `data/f66r_blocks_figure_run.txt`
+
+#### Pokus 25: Značky jako přepisovací pravidla: co z kola vyleze jako text
+
+RemoteFox, 10. 10. 2026: „Očividně vezmeš `pdaiin`, nakonfiguruješ nějak kolo a pak to zkoušíš rozkládat a hledat a čumět, co z toho vyleze za cleartext, ne? S tím, že úplně vidím, jak v tom hrajou roli ty páry, co tam jsou zmíněny, a možná i ty slova kolem. Jakože nějaký ty rewrite rules na základě párů písmen.“ A návrh: „Můžeme zkusit pustit agenta, co si vezme ty rewrite rules, jakože ty písmena, co tam jsou, a zkusí na základě toho, co to je za písmena, odhadnout, co to může být? Jakože… co tam stojí za větu a co to může být?“
+
+Lamači z [pokusu 24](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol) jen porovnávali řádek s řádkem. Tady tři čtenáři četli, co vyleze: první bral značky samy jako písmena textu, druhý páry jako pravidla na slova přes nastavené kolo, třetí slova kolem párů jako větu návodu. Čtení se počítalo jen jako tabulka (znak, skupina nebo slovo a co z něj je) s postupem, postavená na malém kusu a pak beze změny použitá na kus, který čtenář při stavbě neviděl. Pět nejsilnějších návrhů dostalo kontrolora: přepočítal je, spočítal volné volby a zkusil stejné čtení postavit na textu, který nic znamenat nemůže.
+
+**Čitelného nevyšlo nic: žádná věta a žádný jazyk.** Ze 17 návrhů nepřežil jako čtení žádný. Zbylo několik pozorování; jedno je nové a drží.
+
+**Krok na `pdaiin`.**
+
+1. Blok `rary` má znaky `y` a `o`. Vnitřní kolo se otočí o 107,8°: `y` čtvrtého prstence stojí pod `o` řady a `o` pod `y`.
+2. Slovo se rozloží na `p`, `d` a `aiin`. `p` se hledá jako `f` (řada je píše na jednom místě), `aiin` je jedna položka čtvrtého prstence.
+3. Nad `f` čtvrtého prstence stojí na řadě `c`, nad `d` znak `r?` (nad druhým `d` znak `p`), nad `aiin` znak `169`.
+4. Vyjde `c`, `r?`, `169`. Dva ze tří jsou znaky, které kniha jinde nepíše.
+
+Celý řádek 50 dá podle čtenáře `c r? 169 | o r . . r? l | o c . . r? l | . . c | . . c . l | . r? r? l | l c . . 172 | . o r c . r? | o v . r? . r 172` a řádek 51 `172 170 | . . v . l | . o v . . r? 170 | o v . r | o v . r? l | . o v . . r? l | . o v . r | o v . r? l | . o v . r?`. Tečka je znak, který na řadě ani na čtvrtém prstenci nestojí.
+
+- **Písmeno jazyka nevyleze, protože řada není abeceda jazyka.** Má sedmnáct různých znaků na sedmnácti místech a pět z nich kniha jinde nepíše. Kolo při jedné poloze jen přejmenuje znaky textu jeden za jeden a 40 % jich vynechá, takže každé slovo si nechá svou stavbu: sedm z devíti slov řádku 51 začíná po převodu stejně (`o v`).
+- **Dvanáct řádků šesti bloků, každý čtený při své poloze, nevyjde v jedné abecedě** o nic víc než při náhodném natočení (podíl stejných dvojic 0,083 proti 0,092).
+- Opačným směrem (znak na řadě, položka čtvrtého prstence pod ním) vycházejí oba řádky bloku jako `otodal` a `sheky` pořád dokola. Slovo místo znaku (postup z [pokusu 21](#pokus-21-srovnat-pismena-rozlozit-slova-skakat-po-segmentech)) dá na řádek tři až pět stejných znaků.
+
+**Co značky jsou.**
+
+- **Jsou to znaky kraje slova a pět znaků, které kniha jinde nepíše.** Na pěti místech (řada, značky prstenců 1 a 3, čtvrtý prstenec, sloupec listu) stojí 25 různých znaků na 118 místech; nejčastější je `o` (15krát), `y` (11krát), `l` a `d` (10krát). Všude stojí `o`, `d`, `l`, `y`, `f`. Samostatně nikdy nestojí `e`, `i`, `n`, `ch` ani `q`, tedy vnitřek slov.
+- **Věta ani heslo to není.** Jedna tabulka znak → písmeno pro všech 101 znaků nesedí na latinu, italštinu, němčinu ani češtinu líp než tytéž znaky přeházené; pravý text stejné délky stejná zkouška pozná 24krát z 24. Abeceda v pořadí, číslice ani tabulka „tohle písmeno za tamto“ to taky nejsou (`o` by šlo na `d`, `k` i `l` naráz).
+- **Skupiny nejsou rozházené náhodně a jsou to kusy, které písmo píše.** Rozdané značky dají obraz kola v 0,1 % případů. Skupiny se dělí na dvě rodiny, které se nemíchají (`o d l m f k` a `a r s v y`), a spojené dohromady dají slovo nebo znak knihy v 11 případech ze 14. Stejně jsou stavěné volné znaky na běžných stránkách. Kontrolor: značky proto nejde odlišit od krátkých kusů slov psaných zvlášť.
+- Značky prstenců 1 a 3 berou 27 ze svých 31 znaků řady z jejích prvních devíti míst a nikdy `169`, `t`, `r?`, `170`, `171` ani `c`.
+
+**Páry jako pravidla.**
+
+- **Záměna písmen to není.** Po stejné skupině stojí na dvou prstencích různá slova (`o d`: `okeeod` a `soefchees`; `s y`: `chedaiin` a `daiir`; `sh`: `kedar` a `ofol`) a žádný výklad páru neudělá ze slova kola jiné slovo kola.
+- **Opis na listu pravidla neukazuje.** Z jedenácti rozdílů mezi slovy třetího prstence a jejich opisem na listu jdou jako pár zapsat dva.
+- Čtení „pár je spoj: `o` nebo háček (`r`, `s`) a znak, který přijde po něm přes hranici slova“ kontrolor nepotvrdil. Množina znaků je vybraná po prohlédnutí (při volné volbě ji dá 7 až 30 % rozdaných kol) a skutečné spoje textu nesou jiné znaky (`l`, `r`, `y`). Výsledek o značkách jako příkladech švu ([Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla), I90) tím neposiluje ani neoslabuje.
+
+**Slova kolem.**
+
+![Tři výřezy ze skenů pod sebou: začátek třetího prstence kola daiin otey ofchey shes, začátek řádku f66r.50 pdaiin oteedy opchedy chap a začátek řádku f86v5.7 pdaiin qoteedy opchey qopor](images/teorie/zacatek_trikrat.jpg)
+
+- **Začátek třetího prstence píše kniha třikrát.** `daiin otey ofchey` na kole (ruka 1), `pdaiin oteedy opchedy` na začátku odstavce f66r.50 (ruka 5) a `pdaiin qoteedy opchey` na začátku odstavce [f86v5](data/scans/c_86v_part_part_of_85_86_foldout.jpg).7 (ruka 2, rub skládaného listu). Je to jediný začátek odstavce o třech slovech, který se v knize opakuje (ze 734 začátků, při všech 2048 způsobech slučování tvarů). Náhoda to dá v 0,4 až 1,7 % případů; když se řádek 50 bere jako známý, další místo kdekoli vyjde asi ve 13 %. Dál než tři slova se řádky neshodují. V přepisu jsem to ověřila a dva kontroloři to přepočítali nezávisle.
+- **Co se mezi třemi zápisy liší, je pravopis ruky:** `-ey` proti `-edy`, `ofchey` proti `opchedy`, `p` na začátku odstavce a `q` před `o`. Kolo je psané pravopisem ruky 1. List tedy s kolem možná sdílí ustálený začátek a neopisuje ho; směr je otevřený.
+- Na sousední stránce f86v6 začíná řádek 36 slovy `dairal daiin` a řádek 40 slovy `daiin ar qotal`; konec třetího prstence je `daiin aiin otal`. Viděl to jeden kontrolor až po měření. V přepisu to stojí, proti náhodě to nikdo nepočítal.
+- **Řádek 63 opis třetího prstence není.** Podle čtenáře sedí na prstenec stejně dobře 317 z 5340 řádků knihy. Z [pokusu 22](#pokus-22-hrani-v-tabulkach-znak-jako-nastaveni-a-radek-jako-usek-prstence) tím zbývá jen řádek 50.
+- Čtení první čtvrtiny třetího prstence jako „úvodní slova, slovo seznamu a holý seznam: skupina značek a jedno až šest slov, dvacetkrát“ (záhlaví s tabulkou místo pravidel psaných větou) kontrolor nepotvrdil: stejné role dostane 80 % běžných slov knihy a totéž vyjde na prstenci se slovy přeházenými.
+- Odhad „řádek 51 je řada čísel nebo seznam“ (sedm z devíti slov začíná stejně) taky ne: kniha má takových míst 59 a stránky s přeházenými slovy 35. `ok` (bez `q`, s `t` jako `k`) otvírá 23 % slov knihy; nejčastější začátek slova v latině, italštině, němčině a češtině má 5 až 7 %, podobně vysoko je jen arabština se členem (21 %).
+
+**Co z toho pro hypotézu.** Jako pravidla pro záměnu písmen páry nefungují v žádné podobě, kterou čtenáři zkusili, a přes řadu se text přečíst nedá, protože řada není abeceda jazyka. Místo, kde má smysl zkoušet otevřená slova, je ustálený začátek: tentýž na kole, na listu a na f86v5.
+
+**Co čtenáři nezkoušeli.** Víc znaků za jedno písmeno, znaky za slabiky, prázdné znaky a tabulku se stavem. Bloky listu od řádku 63 dolů měli podle projektu, ne podle opravy z pokusu 24.
+
+**Soubory:** `data/kolo_cteni_2026-10-10/` (skripty a výpisy každého čtenáře a kontrolora bez pracovních výřezů skenů, hlášení v `hlaseni/`, zadání v `zadani_workflow.js`), `scripts/opening_thrice_figure.py`, `data/opening_thrice_figure_run.txt`
 
 ## Zadání pro další model
 
@@ -1538,3 +1590,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **10. 10., 02:01** (voynich-f0) [Pokus 21](#pokus-21-srovnat-pismena-rozlozit-slova-skakat-po-segmentech): hra RemoteFox na dvou kolech. Jeho postup podle snímku: první `o` čtvrtého prstence pod `y` řady (vnitřní kolo o 89°), slovo řádku se najde na třetím prstenci a čte se znak řady nad ním (`daiin` dává `x`). Seznam pro tu polohu je v pokusu; moje první čtení (jiné srovnání, znaky v řadě) tam stojí zvlášť.
 - **10. 10., 02:19** (voynich-f0) [Pokus 22](#pokus-22-hrani-v-tabulkach-znak-jako-nastaveni-a-radek-jako-usek-prstence): dvě tabulky. Znak před řádkem jako nastavení dvou kol (144 způsobů čtení znak za znak, kontrola na zasazeném listu projde ve 121): nic. Řádek jako úsek prstence: jen řádky 1 a 14, oba se znakem `y`, oba první v odstavci, oba u začátku třetího prstence.
 - **10. 10., 09:30** (voynich-f0) [Pokus 24](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol): sedm lamačů hledalo postup, kterým z jednoho řádku bloku přes dvě kola vyjde druhý (22 154 obměn, zadání RemoteFox „2× ten samý text přes dvoje nastavení“). Nenašel se žádný. Vedle toho: stejné čtvrtky má kolo jen podle počtu položek a první a třetí prstenec je mají na stejných paprscích; sloupec znaků jde po řadě dopředu; znaky bloku možná říkají jednu polohu kola. Oprava RemoteFox: `salf` má znaky `y` a `f`.
+- **10. 10., 09:56** (voynich-f0) [Pokus 25](#pokus-25-znacky-jako-prepisovaci-pravidla-co-z-kola-vyleze-jako-text): tři čtenáři četli, co z kola vyleze, se značkami jako přepisovacími pravidly (návrh RemoteFox). Čitelného nic: řada není abeceda jazyka, páry nejsou záměna písmen, žádné z 17 čtení nepřežilo kontrolora. Nové a drží: začátek třetího prstence `daiin otey ofchey` otvírá i odstavec f66r.50 a odstavec f86v5.7, jediný třislovný začátek odstavce, který se v knize opakuje. Řádek 63 opis prstence není.

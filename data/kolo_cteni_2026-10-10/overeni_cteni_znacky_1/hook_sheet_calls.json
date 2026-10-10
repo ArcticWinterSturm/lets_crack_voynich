@@ -1,0 +1,10 @@
+{
+ "note": "foot of the sign read from hook_sheet.png before the key was opened: tail = last stroke goes down from a corner on the left; bowl = rounded foot open to the right; second field is how sure (3 sure, 1 guess)",
+ "calls": {
+  "1": ["tail", 3], "2": ["tail", 2], "3": ["tail", 2], "4": ["bowl", 3], "5": ["tail", 3], "6": ["tail", 1], "7": ["tail", 2], "8": ["bowl", 2],
+  "9": ["bowl", 3], "10": ["bowl", 2], "11": ["tail", 2], "12": ["tail", 2], "13": ["bowl", 3], "14": ["unclear", 1], "15": ["bowl", 3], "16": ["bowl", 2],
+  "17": ["bowl", 3], "18": ["tail", 3], "19": ["tail", 3], "20": ["bowl", 3], "21": ["bowl", 2], "22": ["tail", 3], "23": ["bowl", 3], "24": ["unclear", 1],
+  "25": ["bowl", 1], "26": ["bowl", 1], "27": ["bowl", 3], "28": ["tail", 2], "29": ["bowl", 3], "30": ["tail", 3], "31": ["bowl", 1], "32": ["tail", 1],
+  "33": ["bowl", 3], "34": ["tail", 3], "35": ["tail", 2], "36": ["tail", 3], "37": ["tail", 3], "38": ["tail", 2], "39": ["unclear", 1], "40": ["tail", 2]
+ }
+}

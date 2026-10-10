@@ -1,0 +1,128 @@
+paragraph text 35075 words; paragraph-closing words 740; rate 0.0211
+words that close paragraphs most above the rate (word, closes, stands, chance):
+   olkam          4 of   11  5.81e-05
+   olor           5 of   27  2.29e-04
+   cheody         7 of   82  1.78e-03
+   daiin         30 of  817  2.99e-03
+   orain          3 of   15  3.53e-03
+   chary          2 of    5  4.27e-03
+   olam           2 of    5  4.27e-03
+   oror           2 of    5  4.27e-03
+   okaly          3 of   16  4.28e-03
+   ary            3 of   18  6.04e-03
+   aror           2 of    6  6.31e-03
+   oro            2 of    6  6.31e-03
+   okeeey         3 of   24  1.36e-02
+   cheom          2 of    9  1.45e-02
+   sam            2 of    9  1.45e-02
+   orol           2 of   10  1.79e-02
+   arody          2 of   11  2.16e-02
+   chory          2 of   11  2.16e-02
+   chom           2 of   13  2.98e-02
+   olkey          2 of   13  2.98e-02
+   olshey         2 of   13  2.98e-02
+   choty          3 of   36  4.00e-02
+   dan            2 of   16  4.39e-02
+   okchor         2 of   16  4.39e-02
+   cham           2 of   17  4.91e-02
+
+ends in ches or shes             closes   2 of    64 =   3.1 %  (book 2.1 %), chance of that many 3.92e-01
+ends in chees or shees           closes   3 of    61 =   4.9 %  (book 2.1 %), chance of that many 1.38e-01
+ends in es                       closes   6 of   257 =   2.3 %  (book 2.1 %), chance of that many 4.58e-01
+ends in s                        closes  21 of  1132 =   1.9 %  (book 2.1 %), chance of that many 7.53e-01
+ends in am                       closes  48 of   685 =   7.0 %  (book 2.1 %), chance of that many 1.00e-12
+ends in m                        closes  68 of   909 =   7.5 %  (book 2.1 %), chance of that many 0.00e+00
+ends in aiin                     closes 100 of  3650 =   2.7 %  (book 2.1 %), chance of that many 6.25e-03
+ends in dy                       closes 143 of  6301 =   2.3 %  (book 2.1 %), chance of that many 2.00e-01
+ends in ly                       closes  25 of   372 =   6.7 %  (book 2.1 %), chance of that many 5.65e-07
+ends in ry                       closes  21 of   195 =  10.8 %  (book 2.1 %), chance of that many 1.50e-09
+is shes / ches / chees / shees   closes   2 of    79 =   2.5 %  (book 2.1 %), chance of that many 4.99e-01
+
+paragraphs closed by a word that ends in (ch|sh)e+s:
+   f42r.23 hand 1: … okchol shol kolschees
+   f66r.66 hand 5: … shckheody dal shedy qokor al shes
+   f80r.39 hand 2: … oteey otain shedy ykeey rar alshees
+   f106r.7 hand 3: … qoiin ychedy qokam sheol qokor cheees
+   f114r.23 hand 3: … qokedaiin oeain al s ain ches
+   f115r.28 hand -: … chos al saiin cheody llsan arorochees
+
+where shes, ches, chees, shees stand in their line (place of length), paragraph text:
+   chees  f2v.7    place 5 of 7 
+   shees  f5v.4    place 2 of 10 
+   shees  f6r.5    place 3 of 6 
+   ches   f6v.18   place 2 of 3 
+   chees  f23v.9    place 9 of 10 
+   chees  f24r.4    place 5 of 6 
+   chees  f26v.7    place 6 of 10 
+   chees  f27r.5    place 2 of 8 
+   shes   f27r.10   place 2 of 7 
+   chees  f27r.11   place 3 of 6 
+   ches   f30r.1    place 7 of 10 
+   ches   f31v.7    place 2 of 11 
+   chees  f39r.4    place 9 of 11 
+   ches   f39r.12   place 9 of 11 
+   chees  f41r.4    place 7 of 10 
+   chees  f42r.8    place 2 of 8 
+   chees  f43v.4    place 3 of 10 
+   ches   f46r.12   place 7 of 12 
+   shees  f47v.5    place 2 of 7 
+   ches   f49v.50   place 3 of 6 
+   chees  f53r.6    place 8 of 9 
+   chees  f58r.19   place 8 of 10 
+   chees  f66r.60   place 8 of 9 
+   shes   f66r.66   place 7 of 7 closes paragraph
+   shees  f67r1.3    place 10 of 12 
+   shees  f67r2.73   place 3 of 11 
+   ches   f76r.8    place 2 of 13 
+   chees  f76v.21   place 5 of 10 
+   ches   f76v.26   place 3 of 10 
+   shees  f76v.29   place 7 of 11 
+   ches   f76v.29   place 9 of 11 
+   chees  f76v.30   place 4 of 11 
+   chees  f76v.37   place 3 of 11 
+   chees  f77r.18   place 7 of 11 
+   ches   f77r.45   place 2 of 11 
+   chees  f77v.23   place 2 of 10 
+   ches   f77v.23   place 8 of 10 
+   ches   f78r.19   place 2 of 6 
+   ches   f79r.17   place 9 of 11 
+   shees  f80r.49   place 8 of 11 
+   ches   f80v.39   place 5 of 10 
+   chees  f81r.3    place 3 of 8 
+   ches   f81r.31   place 8 of 11 
+   ches   f82r.26   place 5 of 9 
+   shes   f82v.16   place 5 of 10 
+   shes   f84v.36   place 7 of 11 
+   ches   f85r1.23   place 6 of 11 
+   chees  f85r1.32   place 7 of 12 
+   ches   f86v6.1    place 3 of 10 
+   chees  f86v6.22   place 6 of 11 
+   chees  f88v.16   place 6 of 9 
+   chees  f88v.23   place 6 of 9 
+   chees  f99r.31   place 1 of 7 
+   ches   f100v.16   place 8 of 11 
+   chees  f101r.10   place 7 of 20 
+   ches   f101v.26   place 5 of 23 
+   chees  f103v.38   place 3 of 8 
+   shes   f103v.39   place 7 of 10 
+   ches   f105r.2    place 7 of 13 
+   chees  f105v.23   place 4 of 10 
+   shees  f105v.23   place 6 of 10 
+   chees  f106r.2    place 3 of 12 
+   chees  f106r.25   place 10 of 11 
+   ches   f106v.13   place 4 of 11 
+   ches   f106v.40   place 4 of 12 
+   chees  f107r.45   place 7 of 11 
+   ches   f111v.27   place 7 of 13 
+   chees  f111v.50   place 7 of 12 
+   ches   f112r.13   place 4 of 10 
+   ches   f113r.6    place 8 of 16 
+   ches   f114r.23   place 10 of 10 closes paragraph
+   chees  f114r.37   place 10 of 13 
+   chees  f114v.28   place 4 of 7 
+   ches   f115v.35   place 8 of 12 
+   chees  f115v.38   place 2 of 13 
+   ches   f116r.18   place 12 of 14 
+   ches   f116r.23   place 8 of 13 
+   ches   f116r.25   place 9 of 13 
+   ches   f116r.31   place 8 of 11 

@@ -1,0 +1,36 @@
+groups: y o | s sh | y d o | f 169 | x air d | sh y | f f | y o | d s f | c 172 | x t | o 195 l | r t | o x p | d
+exactly one of o, r, s in 8 of 14 groups of two or three; dealt anew as many in 0.146
+
+words of a line that begin with the same two signs
+  f66r.50 y     9 words; as written 1 begin pd; q dropped, t as k, f as p, sh as ch: 2 begin ok
+  f66r.51 o     9 words; as written 4 begin qo; q dropped, t as k, f as p, sh as ch: 7 begin ok
+  f66r.52 s     9 words; as written 3 begin che; q dropped, t as k, f as p, sh as ch: 3 begin che
+  f66r.53 sh    9 words; as written 3 begin qo; q dropped, t as k, f as p, sh as ch: 3 begin ok
+  f66r.54 y     8 words; as written 5 begin qo; q dropped, t as k, f as p, sh as ch: 6 begin ok
+  f66r.55 d     8 words; as written 1 begin yk; q dropped, t as k, f as p, sh as ch: 2 begin ok
+  f66r.56 o     3 words; as written 1 begin dsh; q dropped, t as k, f as p, sh as ch: 1 begin dch
+  f66r.57 f     8 words; as written 3 begin qo; q dropped, t as k, f as p, sh as ch: 3 begin ok
+  f66r.58 169  10 words; as written 2 begin da; q dropped, t as k, f as p, sh as ch: 2 begin da
+  f66r.59 x     7 words; as written 2 begin da; q dropped, t as k, f as p, sh as ch: 2 begin chckh
+  f66r.60 air   7 words; as written 3 begin qo; q dropped, t as k, f as p, sh as ch: 2 begin cho
+  f66r.61 d    10 words; as written 3 begin da; q dropped, t as k, f as p, sh as ch: 3 begin ok
+  f66r.62 sh    7 words; as written 2 begin da; q dropped, t as k, f as p, sh as ch: 2 begin da
+  f66r.63 y     9 words; as written 1 begin pch; q dropped, t as k, f as p, sh as ch: 2 begin pch
+  f66r.64 f     9 words; as written 3 begin she; q dropped, t as k, f as p, sh as ch: 4 begin che
+  f66r.65 f    10 words; as written 2 begin she; q dropped, t as k, f as p, sh as ch: 3 begin che
+  f66r.66 y     4 words; as written 1 begin sho; q dropped, t as k, f as p, sh as ch: 1 begin cho
+  f66r.67 d     9 words; as written 2 begin she; q dropped, t as k, f as p, sh as ch: 2 begin ok
+  f66r.68 s     9 words; as written 5 begin da; q dropped, t as k, f as p, sh as ch: 5 begin da
+  f66r.69 f     9 words; as written 2 begin qo; q dropped, t as k, f as p, sh as ch: 4 begin ok
+  f66r.70 c    11 words; as written 3 begin ke; q dropped, t as k, f as p, sh as ch: 3 begin ke
+  f66r.71 172  10 words; as written 1 begin sa; q dropped, t as k, f as p, sh as ch: 2 begin che
+  f66r.72 x     8 words; as written 2 begin che; q dropped, t as k, f as p, sh as ch: 3 begin che
+  f66r.73 o     8 words; as written 2 begin qo; q dropped, t as k, f as p, sh as ch: 3 begin che
+  f66r.74 195   8 words; as written 3 begin ot; q dropped, t as k, f as p, sh as ch: 4 begin ok
+  f66r.75 l     9 words; as written 2 begin she; q dropped, t as k, f as p, sh as ch: 2 begin che
+  f66r.76 r     9 words; as written 4 begin qo; q dropped, t as k, f as p, sh as ch: 4 begin ok
+  f66r.77 t    10 words; as written 3 begin qo; q dropped, t as k, f as p, sh as ch: 3 begin ok
+  f66r.78 o     9 words; as written 2 begin she; q dropped, t as k, f as p, sh as ch: 3 begin che
+  f66r.79 x     7 words; as written 1 begin she; q dropped, t as k, f as p, sh as ch: 3 begin ok
+  f66r.80 p     9 words; as written 2 begin she; q dropped, t as k, f as p, sh as ch: 2 begin che
+  f66r.81 d     5 words; as written 1 begin lch; q dropped, t as k, f as p, sh as ch: 2 begin che

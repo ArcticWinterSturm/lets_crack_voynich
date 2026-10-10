@@ -1,0 +1,102 @@
+== the five rows of single signs ==
+row: 17 signs, 17 different
+   o l d r v x k m f 169 t r? 170 171 y c 172
+   counts: o 1, l 1, d 1, r 1, v 1, x 1, k 1, m 1, f 1, 169 1, t 1, r? 1, 170 1, 171 1, y 1, c 1, 172 1
+ring 3 marks: 15 signs, 11 different
+   o d l o y f s y k x v o sh 172 v
+   counts: o 3, y 2, v 2, d 1, l 1, f 1, s 1, k 1, x 1, sh 1, 172 1
+ring 1 marks: 22 signs, 13 different
+   v v s ar o d l m f o sh s y a r v r d o l o k
+   counts: o 4, v 3, s 2, d 2, l 2, r 2, ar 1, m 1, f 1, sh 1, y 1, a 1, k 1
+ring 4 singles: 30 signs, 18 different
+   o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y x s l
+   counts: l 5, s 3, y 3, o 2, r 2, d 2, x 2, v 1, m 1, aiin 1, 170 1, c 1, f 1, k 1, 171 1, ar 1, r? 1, t 1
+leaf column: 34 signs, 16 different
+   y o s sh y d o f 169 x air d sh y f f y o d s f c 172 x t o 195 l r t o x p d
+   counts: o 5, y 4, d 4, f 4, x 3, s 2, sh 2, t 2, 169 1, air 1, c 1, 172 1, 195 1, l 1, r 1, p 1
+all five together: 118 signs, 25 different
+   o 15, y 11, l 10, d 10, f 8, s 8, v 7, x 7, r 6, k 4, t 4, sh 4, m 3, c 3, 172 3, 169 2, r? 2, 170 2, 171 2, ar 2, a 1, aiin 1, air 1, 195 1, p 1
+in how many of the five rows a sign stands:
+   d     5  row, ring 3 marks, ring 1 marks, ring 4 singles, leaf column
+   f     5  row, ring 3 marks, ring 1 marks, ring 4 singles, leaf column
+   l     5  row, ring 3 marks, ring 1 marks, ring 4 singles, leaf column
+   o     5  row, ring 3 marks, ring 1 marks, ring 4 singles, leaf column
+   y     5  row, ring 3 marks, ring 1 marks, ring 4 singles, leaf column
+   k     4  row, ring 3 marks, ring 1 marks, ring 4 singles
+   r     4  row, ring 1 marks, ring 4 singles, leaf column
+   s     4  ring 3 marks, ring 1 marks, ring 4 singles, leaf column
+   v     4  row, ring 3 marks, ring 1 marks, ring 4 singles
+   x     4  row, ring 3 marks, ring 4 singles, leaf column
+   172   3  row, ring 3 marks, leaf column
+   c     3  row, ring 4 singles, leaf column
+   m     3  row, ring 1 marks, ring 4 singles
+   sh    3  ring 3 marks, ring 1 marks, leaf column
+   t     3  row, ring 4 singles, leaf column
+   169   2  row, leaf column
+   170   2  row, ring 4 singles
+   171   2  row, ring 4 singles
+   ar    2  ring 1 marks, ring 4 singles
+   r?    2  row, ring 4 singles
+   195   1  leaf column
+   a     1  ring 1 marks
+   aiin  1  ring 4 singles
+   air   1  leaf column
+   p     1  leaf column
+
+== marks that share a group (rings 1 and 3) ==
+ring 3: o d | l o | y f | s y | k | x | v o | sh | 172 | v
+ring 1: v | v s ar | o d | l m | f o | sh | s y | a r | v r | d o l | o k
+neighbours inside a group, in the order written: o-d 2, s-y 2, l-o 1, y-f 1, v-o 1, v-s 1, s-ar 1, l-m 1, f-o 1, a-r 1, v-r 1, d-o 1, o-l 1, o-k 1
+   o    stands next to: d f k l v
+   s    stands next to: ar v y
+   v    stands next to: o r s
+   l    stands next to: m o
+   y    stands next to: f s
+   f    stands next to: o y
+   r    stands next to: a v
+   d    stands next to: o
+   ar   stands next to: s
+   m    stands next to: l
+   a    stands next to: r
+   k    stands next to: o
+groups of the leaf column: rary: y o | sals: s sh | qor: y d o | dary: f 169 | ykeol: x air d | saly: sh y | salf: f f | fary: y o | qotesy: d s f | ykaly: c 172 | doly: x t | saiin: o 195 l | qokal: r t | qolsa: o x p | raral: d
+
+== which places of the row the other rows use ==
+ring 3 marks: 1 3 2 1 15 9 - 15 7 6 5 1 - 17 5
+   on the row 13 of 15; places 1-9: 10, places 10-17: 3; places never used: [4, 8, 10, 11, 12, 13, 14, 16]
+ring 1 marks: 5 5 - - 1 3 2 8 9 1 - - 15 - 4 5 4 3 1 2 1 7
+   on the row 17 of 22; places 1-9: 16, places 10-17: 1; places never used: [6, 10, 11, 12, 13, 14, 16, 17]
+ring 4 singles: 1 5 2 4 8 - 3 13 16 9 - 15 2 7 6 2 4 14 - 1 12 15 11 2 - 3 15 6 - 2
+   on the row 25 of 30; places 1-9: 17, places 10-17: 8; places never used: [10, 17]
+leaf column: 15 1 - - 15 3 1 9 10 6 - 3 - 15 9 9 15 1 3 - 9 16 17 6 11 1 - 2 4 11 1 6 9 3
+   on the row 28 of 34; places 1-9: 19, places 10-17: 9; places never used: [5, 7, 8, 12, 13, 14]
+
+== the same signs in the book (raw EVA, all loci; f57v and f66r column left out) ==
+glyphs in all 168024, paragraph lines 4130
+sign   glyphs   share  alone  first in word  last in word  first in line
+o       25414  15.13%    183           8809          1321            563
+l       10566   6.29%    175           1437          5946             69
+d       13091   7.79%     54           3611           645            640
+r        7511   4.47%    155            511          5809             14
+v           1   0.00%      0              1             0              0
+x          30   0.02%      1             11             9              1
+k       10122   6.02%      9           1258            92            104
+m        1057   0.63%      6              7          1018              0
+f         411   0.24%      2            112            21             34
+p        1448   0.86%      4            537            33            375
+t        6024   3.59%      7           1012            70            392
+y       17789  10.59%    293           1964         15614            607
+c         128   0.08%      1             60             3              4
+s        2768   1.65%    342           1330          1414            426
+sh       4509   2.68%     19           3225            36            194
+a       14653   8.72%      8           2133            79             14
+e       20269  12.06%      7            134           103              2
+ch      11021   6.56%      9           6101            29            141
+q        5412   3.22%      1           5377             1            534
+n        6144   3.66%      3              3          6053              0
+i        2588   1.54%      0             13             9              0
+ii       4363   2.60%      0              5             2              0
+iii       182   0.11%      0              1             1              0
+v alone stands on: 
+x alone stands on: fRos 1
+c alone stands on: f28v 1

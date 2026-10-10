@@ -1,0 +1,30 @@
+fifteen groups, o a y: exactly one in 12 of 15; dealt anew as many in 0.0192, with no sign twice in a group 0.0665
+fifteen groups, o r s: exactly one in 13 of 15; dealt anew as many in 0.0070, with no sign twice in a group 0.0226
+twelve groups without v, o a y: exactly one in 11 of 12; dealt anew as many in 0.0086, with no sign twice in a group 0.0305
+twelve groups without v, o r s: exactly one in 10 of 12; dealt anew as many in 0.0291, with no sign twice in a group 0.0907
+
+samples of 12 pairs of the text: share with 11 or more under o a y | with 10 or more under o r s
+  written   hand 1     inside a word          | 0.902 | 0.036
+  written   hand 1     across a word boundary | 0.028 | 0.004
+  written   whole book inside a word          | 0.873 | 0.012
+  written   whole book across a word boundary | 0.029 | 0.014
+  clean     hand 1     inside a word          | 0.907 | 0.040
+  clean     hand 1     across a word boundary | 0.026 | 0.004
+  clean     whole book inside a word          | 0.876 | 0.011
+  clean     whole book across a word boundary | 0.025 | 0.014
+  careful   hand 1     inside a word          | 0.971 | 0.041
+  careful   hand 1     across a word boundary | 0.039 | 0.003
+  careful   whole book inside a word          | 0.975 | 0.015
+  careful   whole book across a word boundary | 0.028 | 0.011
+  loose     hand 1     inside a word          | 0.971 | 0.036
+  loose     hand 1     across a word boundary | 0.032 | 0.005
+  loose     whole book inside a word          | 0.977 | 0.011
+  loose     whole book across a word boundary | 0.027 | 0.012
+  standing  hand 1     inside a word          | 0.968 | 0.036
+  standing  hand 1     across a word boundary | 0.031 | 0.006
+  standing  whole book inside a word          | 0.940 | 0.012
+  standing  whole book across a word boundary | 0.028 | 0.015
+  bucket    hand 1     inside a word          | 0.919 | 0.038
+  bucket    hand 1     across a word boundary | 0.034 | 0.006
+  bucket    whole book inside a word          | 0.873 | 0.011
+  bucket    whole book across a word boundary | 0.033 | 0.018

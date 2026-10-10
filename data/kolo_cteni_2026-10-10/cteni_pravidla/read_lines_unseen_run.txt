@@ -1,0 +1,108 @@
+
+f66r.54  block qor  sign y  inner disc turned 351.6
+  qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  cut:        o.kee.o.d.y   o.ke.o.d.y   o.ke.o.d.y   o.k.ar   she.k.y   o.kee.o.d.y   o.ke.d.y   k.o.d.ar.y
+  A ring4>row first: y.c.y.m.171   y.c.y.m.171   y.c.y.m.171   y.c.m   (sh).c.171   y.c.y.m.171   y.c.m.171   c.y.m.m.171
+  A ring4>row walk : y.c.169v.o.d   y.c.169v.o.d   y.c.169v.o.d   y.c.m   (sh).c.170   y.c.169v.o.d   y.c.o.d   c.169v.o.m.170
+  A ring4>row e    : y.c.y.m.171   y.c.y.m.171   y.c.y.m.171   y.c.m   (sh).c.171   y.c.y.m.171   y.c.m.171   c.y.m.m.171
+  B row>ring4 first: l.aiin.l.m.l   l.aiin.l.m.l   l.aiin.l.m.l   l.aiin.(ar)   (sh).aiin.l   l.aiin.l.m.l   l.aiin.m.l   aiin.l.m.(ar).l
+  B row>ring4 walk : l.aiin.x.l.l   l.aiin.x.l.l   l.aiin.x.l.l   l.aiin.(ar)   (sh).aiin.l   l.aiin.x.l.l   l.aiin.l.l   aiin.x.l.(ar).l
+  B row>ring4 e    : l.teodar.l.m.l   l.171.l.m.l   l.171.l.m.l   l.aiin.(ar)   (sh).aiin.l   l.teodar.l.m.l   l.171.m.l   aiin.l.m.(ar).l
+
+f66r.55  block qor  sign d  inner disc turned 351.6
+  ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  cut:        y.kee.o.d.y   c.oe.kee.y   o.ke.o.d.y   ce.ke.o.d.y   o.kee.y   d.y.k.y   c.c.t.o   r.o.t.aiin
+  A ring4>row first: 171.c.y.m.171   t.y.c.171   y.c.y.m.171   t.c.y.m.171   y.c.171   m.171.c.171   t.t.171.y   l.y.171.x
+  A ring4>row walk : 171.c.169v.o.d   t.169v.c.170   y.c.169v.o.d   t.c.169v.o.d   y.c.170   m.171.c.170   t.t.171.y   l.169v.171.x
+  A ring4>row e    : 171.c.y.m.171   t.169v.c.171   y.c.y.m.171   t.c.y.m.171   y.c.171   m.171.c.171   t.t.171.y   l.y.171.x
+  B row>ring4 first: l.aiin.l.m.l   k.l.aiin.l   l.aiin.l.m.l   k.aiin.l.m.l   l.aiin.l   m.l.aiin.l   k.k.c.l   m.l.c.(aiin)
+  B row>ring4 walk : l.171.d.y.otodal   k.x.171.l   l.aiin.x.l.l   k.171.d.y.otodal   l.aiin.l   m.l.171.l   k.s.teodar.sheky   m.x.r?.(aiin)
+  B row>ring4 e    : l.teodar.l.m.l   k.x.teodar.l   l.171.l.m.l   s.171.l.m.l   l.teodar.l   m.l.aiin.l   k.k.c.l   m.l.c.(aiin)
+
+f66r.56  block qor  sign o  inner disc turned 351.6
+  dsheol okaiin sheodaiin
+  cut:        d.she.o.l   o.k.aiin   she.o.d.aiin
+  A ring4>row first: m.(sh).y.o   y.c.x   (sh).y.m.x
+  A ring4>row walk : m.(sh).169v.y   y.c.x   (sh).y.m.x
+  A ring4>row e    : m.(sh).y.o   y.c.x   (sh).y.m.x
+  B row>ring4 first: m.(sh).l.r   l.aiin.(aiin)   (sh).l.m.(aiin)
+  B row>ring4 walk : m.(sh).x.l   l.aiin.(aiin)   (sh).l.m.(aiin)
+  B row>ring4 e    : m.(sh).l.r   l.aiin.(aiin)   (sh).l.m.(aiin)
+
+f66r.66  block fary  sign y  inner disc turned 107.8
+  shor shckheody dalshedy qokoralshes
+  cut:        sh.o.r   sh.c.ke.o.d.y   d.l.she.d.y   o.k.o.r.l.she.s
+  A ring4>row first: (sh).o.x   (sh).171.v.o.170.l   170.r.(sh).170.l   o.v.o.x.r.(sh).172
+  A ring4>row walk : (sh).o.x   (sh).171.v.y.p.169v   170.d.(sh).p.169v   o.v.y.x.d.(sh).k
+  A ring4>row e    : (sh).o.x   (sh).171.v.o.170.l   170.r.(sh).170.l   o.v.o.x.r.(sh).172
+  B row>ring4 first: (sh).otodal.otodal   (sh).l.sheky.otodal.otodal.s   otodal.otodal.(sh).otodal.s   otodal.sheky.otodal.otodal.otodal.(sh).(s)
+  B row>ring4 walk : (sh).otodal.otodal   (sh).l.m.y.l.o   otodal.o.(sh).v.f   otodal.sheky.o.l.y.(sh).(s)
+  B row>ring4 e    : (sh).otodal.otodal   (sh).l.m.otodal.otodal.s   otodal.otodal.(sh).otodal.s   otodal.sheky.otodal.otodal.otodal.(sh).(s)
+
+f66r.72  block doly  sign x  inner disc turned 309.1
+  sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+  cut:        s.she.d.y   o.tee.d.y   y.kee.o.d.y   she.o.c.t.y   o.l.l.d.l.she.d.y   c.o.kee.y   ce.ke.y   ce.y
+  A ring4>row first: x.(sh)._.k   m.x._.k   k.169v.m._.k   (sh).m.d.x.k   m.t.t._.t.(sh)._.k   d.m.169v.k   d.169v.k   d.k
+  A ring4>row walk : x.(sh).t.r?   m.x.t.r?   k.169v.o.t.r?   (sh).m.d.x.r?   m.t.m.t.v.(sh)._.k   d.o.169v.r   d.169v.r   d.k
+  A ring4>row e    : x.(sh)._.k   m.x._.k   k.169v.m._.k   (sh).m.d.x.k   m.t.t._.t.(sh)._.k   d.m.169v.k   d.169v.k   d.k
+  B row>ring4 first: (s).(sh).c.171   170.x.c.171   171.y.170.c.171   (sh).170.ar.x.171   170.170.170.c.170.(sh).c.171   ar.170.y.171   ar.y.171   ar.171
+  B row>ring4 walk : (s).(sh).c.171   170.x.r?.dar   171.l.teodar.teodar.oteeody   (sh).170.ar.d.dar   170.170.o.r?.teodar.(sh).teodar.oteeody   ar.o.l.dar   ar.l.dar   ar.dar
+  B row>ring4 e    : (s).(sh).c.171   170.sheky.c.171   171.otodal.170.c.171   (sh).170.ar.x.171   170.170.170.c.170.(sh).c.171   ar.170.otodal.171   teodar.l.171   teodar.171
+
+f66r.76  block qokal  sign r  inner disc turned 27.5
+  daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  cut:        d.aiin   she.o.l   o.c.te.d.y   o.ke.d.y   l.ce.y   o.k.l.y   sh.c.t.y   o.t.l   o.t.c.d.y
+  A ring4>row first: 171.r?   (sh).v.m   v.c.r.171.r   v.k.171.r   m.c.r   v.k.m.r   (sh).c.r.r   v.r.m   v.r.c.171.r
+  A ring4>row walk : 171.r?   (sh).v.m   v.c.r.p.169v   v.k.p.169v   m.c.r   v.k.169v.l   (sh).c.r.169v   v.r.v   v.r.c.p.169v
+  A ring4>row e    : 171.r?   (sh).v.m   v.c.r.171.r   v.k.171.r   m.c.r   v.k.m.r   (sh).c.r.r   v.r.m   v.r.c.171.r
+  B row>ring4 first: _.(aiin)   (sh).s.l   s.c.aiin._.170   s.l._.170   l.c.170   s.l.l.170   (sh).c.aiin.170   s.aiin.l   s.aiin.c._.170
+  B row>ring4 walk : _.(aiin)   (sh).s.l   s.c.r.t.teodar   s.l.y.ar   l.c.ar   s.l.s.ar   (sh).c.r.ar   s.aiin.s   s.aiin.c.y.ar
+  B row>ring4 e    : _.(aiin)   (sh).s.l   s.c.r._.170   s.k._.170   l.o.170   s.l.l.170   (sh).c.aiin.170   s.aiin.l   s.aiin.c._.170
+
+f66r.77  block qokal  sign t  inner disc turned 27.5
+  qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  cut:        o.ke.y   ar   o.l.ke.o.l   o.k.l   ce.o.k.y   y.k.c.d.y   c.o.d.y   she.o.d.y   o.k.y   l.d.y
+  A ring4>row first: v.k.r   171   v.m.k.v.m   v.k.m   c.v.k.r   r.k.c.171.r   c.v.171.r   (sh).v.171.r   v.k.r   m.171.r
+  A ring4>row walk : v.k.l   171   v.m.k.c.v   v.k.169v   c.c.k.l   r.k.c.p.169v   c.c.p.169v   (sh).v.171.r   v.k.l   m.171.r
+  A ring4>row e    : v.k.r   171   v.m.k.v.m   v.k.m   c.v.k.r   r.k.c.171.r   c.v.171.r   (sh).v.171.r   v.k.r   m.171.r
+  B row>ring4 first: s.l.170   (ar)   s.l.l.s.l   s.l.l   c.s.l.170   170.l.c._.170   c.s._.170   (sh).s._.170   s.l.170   l._.170
+  B row>ring4 walk : s.l.170   (ar)   s.l.l.f.s   s.l.s   c.f.k.ar   170.k.o.t.teodar   c.f.y.ar   (sh).s._.170   s.l.170   l._.170
+  B row>ring4 e    : s.k.170   (ar)   s.l.k.s.l   s.l.l   o.s.l.170   170.l.c._.170   c.s._.170   (sh).s._.170   s.l.170   l._.170
+
+f66r.78  block qolsa  sign o  inner disc turned 32.5
+  dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+  cut:        d.o.r   aiin   shee.o.l   l.she.d.y   l.ce.d.y   cee.d.y   she.k.o.l   d.l.o.l   l.o.d.aiin
+  A ring4>row first: 171.x.169v   170   (sh).x.f   f.(sh).171.v   f.172.171.v   172.171.v   (sh).m.x.f   171.f.x.f   f.x.171.170
+  A ring4>row walk : 171.172.169v   170   (sh).x.f   f.(sh).171.v   f.172.169v.t   172.169v.t   (sh).m.172.x   171.x.172.x   f.172.169v.170
+  A ring4>row e    : 171.x.169v   170   (sh).x.f   f.(sh).171.v   f.172.171.v   172.171.v   (sh).m.x.f   171.f.x.f   f.x.171.170
+  B row>ring4 first: l.x._   (aiin)   (sh).x.s   s.(sh).l.d   s.170.l.d   170.l.d   (sh).v.x.s   l.s.x.s   s.x.l.(aiin)
+  B row>ring4 walk : l.f.y   (aiin)   (sh).x.s   s.(sh).l.d   s.170.s.ar   170.s.ar   (sh).v.f.f   l.f.r?.r?   s.f.s.(aiin)
+  B row>ring4 e    : l.x._   (aiin)   (sh).x.s   s.(sh).l.d   s.ar.l.d   teodar.l.d   (sh).v.x.s   l.s.x.s   s.x.l.(aiin)
+
+f66r.79  block qolsa  sign x  inner disc turned 32.5
+  sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+  cut:        she.o.l   o.tee.y.l.d.aiin   o.k.l.ce.d.y   f.ce.d.y   k.o.d.y   o.t.ce.d.y   c.fe.d.y
+  A ring4>row first: (sh).x.f   x.v.v.f.171.170   x.m.f.172.171.v   l.172.171.v   m.x.171.v   x.v.172.171.v   172.l.171.v
+  A ring4>row walk : (sh).x.f   x.v.t.d.171.170   x.m.t.172.169v.t   l.172.169v.t   m.172.169v.t   x.v.172.169v.t   172.l.169v.t
+  A ring4>row e    : (sh).x.f   x.v.v.f.171.170   x.m.f.172.171.v   l.172.171.v   m.x.171.v   x.v.172.171.v   172.l.171.v
+  B row>ring4 first: (sh).x.s   x.m.d.s.l.(aiin)   x.v.s.170.l.d   l.170.l.d   v.x.l.d   x.m.170.l.d   170.l.l.d
+  B row>ring4 walk : (sh).x.s   x.m.d.f.s.(aiin)   x.v.f.ar.y.teodar   l.170.s.ar   v.f.s.ar   x.m.170.s.ar   170.x.y.teodar
+  B row>ring4 e    : (sh).x.s   x.y.d.s.l.(aiin)   x.v.s.ar.l.d   l.ar.l.d   v.x.l.d   x.m.ar.l.d   170.x.l.d
+
+f66r.80  block qolsa  sign p  inner disc turned 32.5
+  daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  cut:        d.aiin   she.y   o.te.o.l.y   r.aiin   shee.d.y   sh.c.t.y   l.ke.o.l   o.k.o.l   d.k.ar
+  A ring4>row first: 171.170   (sh).v   x.v.x.f.v   169v.170   (sh).171.v   (sh).172.v.v   f.m.x.f   x.m.x.f   171.m.y
+  A ring4>row walk : 171.170   (sh).v   x.v.x.f.v   169v.170   (sh).171.v   (sh).172.v.t   f.m.172.x   x.m.172.x   171.m.y
+  A ring4>row e    : 171.170   (sh).v   x.v.x.f.v   169v.170   (sh).171.v   (sh).172.v.v   f.m.x.f   x.m.x.f   171.m.y
+  B row>ring4 first: l.(aiin)   (sh).d   x.m.x.s.d   _.(aiin)   (sh).l.d   (sh).170.m.d   s.v.x.s   x.v.x.s   l.v.(ar)
+  B row>ring4 walk : l.(aiin)   (sh).d   x.m.f.f.ar   _.(aiin)   (sh).l.d   (sh).170.l.ar   s.v.f.f   x.v.f.f   l.v.(ar)
+  B row>ring4 e    : l.(aiin)   (sh).d   x.l.x.s.d   _.(aiin)   (sh).l.d   (sh).170.m.d   s.k.x.s   x.v.x.s   l.v.(ar)
+
+what comes out, how often:
+  A ring4>row first: 295 signs; 171 42, m 33, v 33, y 23, x 23, c 22, (sh) 20, r 20, k 17, f 14, 170 8, 172 8, t 7, l 5, o 5, _ 5, 169v 5, d 4, r? 1
+  A ring4>row walk: 295 signs; 169v 34, c 25, v 24, x 21, (sh) 20, m 19, t 19, 171 16, y 15, d 15, 172 14, o 13, k 12, 170 11, r 10, l 7, p 7, f 7, r? 5, _ 1
+  A ring4>row e: 295 signs; 171 42, m 33, v 33, x 23, y 22, c 22, (sh) 20, r 20, k 17, f 14, 170 8, 172 8, t 7, 169v 6, l 5, o 5, _ 5, d 4, r? 1
+  B row>ring4 first: 295 signs; l 71, s 30, 170 29, (sh) 20, aiin 19, m 17, x 17, c 14, d 13, otodal 11, _ 10, (aiin) 9, 171 9, v 6, (ar) 4, k 4, ar 4, y 3, sheky 2, (s) 2, r 1
+  B row>ring4 walk: 295 signs; l 55, s 29, (sh) 20, ar 19, x 18, f 18, 170 15, aiin 13, y 10, teodar 9, (aiin) 9, m 8, d 7, v 7, c 7, 171 6, otodal 6, o 6, k 5, r? 5, dar 5, (ar) 4, _ 4, sheky 2, (s) 2, oteeody 2, r 2, t 2
+  B row>ring4 e: 295 signs; l 68, s 31, 170 24, (sh) 20, x 18, m 16, 171 14, otodal 13, d 13, c 12, _ 10, (aiin) 9, teodar 8, aiin 8, k 7, ar 6, v 5, (ar) 4, r 2, sheky 2, (s) 2, o 2, y 1

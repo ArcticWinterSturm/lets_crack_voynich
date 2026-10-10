@@ -1,0 +1,144 @@
+=== project reading (pack.json): 32 lines, 266 words
+  f66r.50     9 words | 1 yp    | 1 yp    | 2 ok    | 2 ok    | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  f66r.51     9 words | 4 qo    | 7 ok    | 4 qo    | 7 ok    | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  f66r.52     9 words | 3 che   | 3 che   | 3 che   | 3 che   | ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+  f66r.53     9 words | 3 qo    | 3 ot    | 3 qo    | 3 ok    | shdy qotedy chdy chedy qotedal chcpheor ykady dar qoteykolar
+  f66r.54     8 words | 5 qo    | 6 ok    | 5 qo    | 6 ok    | qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  f66r.55     8 words | 1 yk    | 2 ok    | 1 yk    | 2 ok    | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  f66r.56     3 words | 1 she   | 1 she   | 1 she   | 1 she   | dsheol okaiin sheodaiin
+  f66r.57     8 words | 3 qo    | 3 ok    | 3 qo    | 3 ok    | tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+  f66r.58    10 words | 2 da    | 2 ok    | 2 da    | 2 ok    | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  f66r.59     7 words | 2 da    | 2 da    | 2 da    | 2 da    | qocheky shcthy dalalshedy chetarsheod shokaiir chckhhy dard
+  f66r.60     7 words | 3 qo    | 2 sho   | 3 qo    | 2 sho   | shor sheodal sholdy qokchedy qopchy qotychedaiir cheeskardy
+  f66r.61    10 words | 3 da    | 3 ok    | 3 da    | 3 ok    | qokchey qokaiir cheky daly daiin dalshedy chedy lkar ol okedy
+  f66r.62     7 words | 2 da    | 2 da    | 2 da    | 2 da    | ol cheeky daiir chky axor akarihy daiin
+  f66r.63     9 words | 1 sho   | 2 ot    | 1 sho   | 2 ok    | pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  f66r.64     9 words | 3 she   | 3 she   | 3 she   | 3 she   | dalcheeeky sheol dairody chekchy shed ykesho l lor sheorcheal
+  f66r.65    10 words | 2 she   | 2 she   | 2 she   | 2 she   | dor shedy okar shedy kcheody chxar daly fchdar cheoraly ry
+  f66r.66     4 words | 1 sho   | 1 sho   | 1 sho   | 1 sho   | shor shckheody dalshedy qokoralshes
+  f66r.67     9 words | 2 she   | 2 she   | 2 she   | 2 she   | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  f66r.68     9 words | 5 da    | 5 da    | 5 da    | 5 da    | sairol daiin daiin dal dol cheody dairaly dairal dolarshydor
+  f66r.69     9 words | 2 qo    | 4 ok    | 2 qo    | 4 ok    | tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  f66r.70    11 words | 3 she   | 3 she   | 3 she   | 3 she   | todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  f66r.71    10 words | 1 sho   | 1 sho   | 1 sho   | 1 sho   | saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  f66r.72     8 words | 2 che   | 2 che   | 2 che   | 2 che   | sshedy oteedy ykeeody sheocthy olldlshedy chokeey chekey chey
+  f66r.73     8 words | 2 qo    | 2 ot    | 2 qo    | 2 ok    | ysheeod qoteeod qotolqoky chckhedy shey dcheol cheky cheodor
+  f66r.74     8 words | 3 ot    | 3 ot    | 3 ok    | 4 ok    | ydaiin shedy otchedy oteochey tolchedy lsheody qokydaiin otam
+  f66r.75     9 words | 2 she   | 2 she   | 2 she   | 2 she   | tcheo sheor oteody lpcheesolar alkey otey ltsholy shecthy rol
+  f66r.76     9 words | 4 qo    | 2 ot    | 4 qo    | 4 ok    | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  f66r.77    10 words | 3 qo    | 3 ok    | 3 qo    | 3 ok    | qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  f66r.78     9 words | 2 she   | 2 she   | 2 she   | 2 she   | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+  f66r.79     7 words | 1 she   | 2 ot    | 2 ok    | 3 ok    | sheol oteeyldaiin okalchedy pchedy kody qotchedy cphedy
+  f66r.80     9 words | 2 she   | 2 she   | 2 she   | 2 she   | daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  f66r.81     5 words | 1 she   | 1 she   | 1 she   | 1 she   | lchey lkeedy chety shekaly shckhar
+  columns: as written | q dropped | t as k | q dropped, t as k (the proposal)
+  [glyph] as written                         lines by most alike: 1: 8, 2: 11, 3: 9, 4: 2, 5: 2 | top: f66r.68 5 of 9, f66r.54 5 of 8, f66r.76 4 of 9, f66r.51 4 of 9
+  [glyph] q dropped                          lines by most alike: 1: 5, 2: 15, 3: 8, 4: 1, 5: 1, 6: 1, 7: 1 | top: f66r.51 7 of 9, f66r.54 6 of 8, f66r.68 5 of 9, f66r.69 4 of 9
+  [glyph] t as k                             lines by most alike: 1: 6, 2: 13, 3: 9, 4: 2, 5: 2 | top: f66r.68 5 of 9, f66r.54 5 of 8, f66r.76 4 of 9, f66r.51 4 of 9
+  [glyph] q dropped, t as k (the proposal)   lines by most alike: 1: 4, 2: 14, 3: 8, 4: 3, 5: 1, 6: 1, 7: 1 | top: f66r.51 7 of 9, f66r.54 6 of 8, f66r.68 5 of 9, f66r.76 4 of 9
+  [eva] as written                         lines by most alike: 1: 3, 2: 8, 3: 15, 4: 3, 5: 3 | top: f66r.68 5 of 9, f66r.52 5 of 9, f66r.54 5 of 8, f66r.70 4 of 11
+  [eva] q dropped                          lines by most alike: 1: 1, 2: 10, 3: 15, 4: 2, 5: 2, 6: 1, 7: 1 | top: f66r.51 7 of 9, f66r.54 6 of 8, f66r.68 5 of 9, f66r.52 5 of 9
+  [eva] t as k                             lines by most alike: 1: 2, 2: 9, 3: 15, 4: 3, 5: 3 | top: f66r.68 5 of 9, f66r.52 5 of 9, f66r.54 5 of 8, f66r.70 4 of 11
+  [eva] q dropped, t as k (the proposal)   lines by most alike: 1: 1, 2: 8, 3: 15, 4: 4, 5: 2, 6: 1, 7: 1 | top: f66r.51 7 of 9, f66r.54 6 of 8, f66r.68 5 of 9, f66r.52 5 of 9
+
+=== transliteration, every uncertain space cut: 32 lines, 294 words
+  50          9 words | 1 yp    | 1 yp    | 2 ok    | 2 ok    | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  51          9 words | 4 qo    | 7 ok    | 4 qo    | 7 ok    | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  52         10 words | 3 che   | 3 che   | 3 che   | 3 che   | ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+  53         11 words | 3 qo    | 3 ot    | 3 qo    | 3 ok    | shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+  54          8 words | 5 qo    | 6 ok    | 5 qo    | 6 ok    | qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  55          8 words | 1 yk    | 2 ok    | 1 yk    | 2 ok    | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  56          3 words | 1 she   | 1 she   | 1 she   | 1 she   | dsheol okaiin sheodaiin
+  57          8 words | 3 qo    | 3 ok    | 3 qo    | 3 ok    | tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+  58         10 words | 2 da    | 2 ok    | 2 da    | 2 ok    | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  59         10 words | 2 da    | 2 da    | 2 da    | 2 da    | qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+  60          9 words | 3 qo    | 2 sho   | 3 qo    | 2 sho   | shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+  61         11 words | 3 da    | 3 ok    | 3 da    | 3 ok    | qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+  62          9 words | 2 da    | 2 da    | 2 da    | 2 da    | ol cheeky daiir chky axor akar ih y daiin
+  63          9 words | 1 sho   | 2 ot    | 1 sho   | 2 ok    | pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+  64         10 words | 3 she   | 3 she   | 3 she   | 3 she   | dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+  65         11 words | 2 she   | 2 she   | 2 she   | 2 she   | dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+  66          7 words | 2 she   | 2 she   | 2 she   | 2 she   | shor shckheody dal shedy qokor al shes
+  67          9 words | 2 she   | 2 she   | 2 she   | 2 she   | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  68         12 words | 5 da    | 5 da    | 5 da    | 5 da    | sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+  69          9 words | 2 qo    | 4 ok    | 2 qo    | 4 ok    | tosheo qokaldy oky ol kcheeky qoky dary okees oly
+  70         11 words | 3 she   | 3 she   | 3 she   | 3 she   | todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+  71         10 words | 1 sho   | 1 sho   | 1 sho   | 1 sho   | saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+  72         10 words | 2 che   | 2 che   | 2 che   | 2 che   | sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+  73         10 words | 3 qo    | 2 ot    | 3 qo    | 3 ok    | ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+  74          9 words | 3 ot    | 3 ot    | 3 ok    | 4 ok    | ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+  75         12 words | 2 she   | 2 she   | 2 she   | 2 she   | tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+  76          9 words | 4 qo    | 2 ot    | 4 qo    | 4 ok    | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  77         10 words | 3 qo    | 3 ok    | 3 qo    | 3 ok    | qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+  78          9 words | 2 she   | 2 she   | 2 she   | 2 she   | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+  79          8 words | 1 she   | 2 ot    | 2 ok    | 3 ok    | sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+  80          9 words | 2 she   | 2 she   | 2 she   | 2 she   | daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+  81          5 words | 1 she   | 1 she   | 1 she   | 1 she   | lchey lkeedy chety shekaly shckhar
+  columns: as written | q dropped | t as k | q dropped, t as k (the proposal)
+  [glyph] as written                         lines by most alike: 1: 7, 2: 11, 3: 10, 4: 2, 5: 2 | top: 68 5 of 12, 54 5 of 8, 76 4 of 9, 51 4 of 9
+  [glyph] q dropped                          lines by most alike: 1: 4, 2: 16, 3: 8, 4: 1, 5: 1, 6: 1, 7: 1 | top: 51 7 of 9, 54 6 of 8, 68 5 of 12, 69 4 of 9
+  [glyph] t as k                             lines by most alike: 1: 5, 2: 13, 3: 10, 4: 2, 5: 2 | top: 68 5 of 12, 54 5 of 8, 76 4 of 9, 51 4 of 9
+  [glyph] q dropped, t as k (the proposal)   lines by most alike: 1: 3, 2: 14, 3: 9, 4: 3, 5: 1, 6: 1, 7: 1 | top: 51 7 of 9, 54 6 of 8, 68 5 of 12, 76 4 of 9
+  [eva] as written                         lines by most alike: 1: 3, 2: 6, 3: 16, 4: 4, 5: 3 | top: 68 5 of 12, 52 5 of 10, 54 5 of 8, 70 4 of 11
+  [eva] q dropped                          lines by most alike: 1: 1, 2: 8, 3: 16, 4: 3, 5: 2, 6: 1, 7: 1 | top: 51 7 of 9, 54 6 of 8, 68 5 of 12, 52 5 of 10
+  [eva] t as k                             lines by most alike: 1: 2, 2: 7, 3: 16, 4: 4, 5: 3 | top: 68 5 of 12, 52 5 of 10, 54 5 of 8, 70 4 of 11
+  [eva] q dropped, t as k (the proposal)   lines by most alike: 1: 1, 2: 6, 3: 16, 4: 5, 5: 2, 6: 1, 7: 1 | top: 51 7 of 9, 54 6 of 8, 68 5 of 12, 52 5 of 10
+
+=== RemoteFox, first six blocks: 13 lines, 112 words
+  rary/y      9 words | 1 yp    | 1 yp    | 2 ok    | 2 ok    | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  rary/o      9 words | 4 qo    | 7 ok    | 4 qo    | 7 ok    | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  sals/s      9 words | 3 che   | 3 che   | 3 che   | 3 che   | ykshedy chady cthdy qokees cheeo okchody chekeey chedy chcthy
+  sals/sh    10 words | 3 qo    | 2 ot    | 3 qo    | 3 ok    | shdy qotedy chdy chedy qokedal chcpheor ykady dar qotey kolar
+  qor/y       8 words | 5 qo    | 6 ok    | 5 qo    | 6 ok    | qokeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  qor/d       8 words | 1 yk    | 2 ok    | 1 yk    | 2 ok    | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+  qor/o       3 words | 1 she   | 1 she   | 1 she   | 1 she   | dsheol okaiin sheodaiin
+  dary/f     10 words | 3 qo    | 3 ok    | 3 qo    | 3 ok    | tocpheey dol kaody qokeody qokshy qopaiin dair ako das okyd
+  dary/169   10 words | 2 da    | 2 ok    | 2 da    | 2 ok    | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  ykeol/x     9 words | 2 she   | 2 she   | 2 she   | 2 she   | qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+  ykeol/air   9 words | 3 qo    | 2 sho   | 3 qo    | 2 sho   | shor sheodal sholdy qokshedy qopchy qoty chedaiir chees kardy
+  saly/d      9 words | 3 da    | 3 ok    | 3 da    | 3 ok    | qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+  saly/sh     9 words | 2 da    | 2 da    | 2 da    | 2 da    | ol cheeky daiir chky axor akar sh y daiin
+  columns: as written | q dropped | t as k | q dropped, t as k (the proposal)
+  [glyph] as written                         lines by most alike: 1: 3, 2: 3, 3: 5, 4: 1, 5: 1 | top: qor/y 5 of 8, rary/o 4 of 9, sals/sh 3 of 10, dary/f 3 of 10
+  [glyph] q dropped                          lines by most alike: 1: 2, 2: 6, 3: 3, 6: 1, 7: 1 | top: rary/o 7 of 9, qor/y 6 of 8, dary/f 3 of 10, saly/d 3 of 9
+  [glyph] t as k                             lines by most alike: 1: 2, 2: 4, 3: 5, 4: 1, 5: 1 | top: qor/y 5 of 8, rary/o 4 of 9, sals/sh 3 of 10, dary/f 3 of 10
+  [glyph] q dropped, t as k (the proposal)   lines by most alike: 1: 1, 2: 6, 3: 4, 6: 1, 7: 1 | top: rary/o 7 of 9, qor/y 6 of 8, sals/sh 3 of 10, dary/f 3 of 10
+  [eva] as written                         lines by most alike: 1: 1, 2: 1, 3: 7, 4: 2, 5: 2 | top: sals/s 5 of 9, qor/y 5 of 8, ykeol/x 4 of 9, rary/o 4 of 9
+  [eva] q dropped                          lines by most alike: 1: 1, 2: 1, 3: 7, 4: 1, 5: 1, 6: 1, 7: 1 | top: rary/o 7 of 9, qor/y 6 of 8, sals/s 5 of 9, ykeol/x 4 of 9
+  [eva] t as k                             lines by most alike: 1: 1, 2: 1, 3: 7, 4: 2, 5: 2 | top: sals/s 5 of 9, qor/y 5 of 8, ykeol/x 4 of 9, rary/o 4 of 9
+  [eva] q dropped, t as k (the proposal)   lines by most alike: 1: 1, 2: 1, 3: 7, 4: 1, 5: 1, 6: 1, 7: 1 | top: rary/o 7 of 9, qor/y 6 of 8, sals/s 5 of 9, ykeol/x 4 of 9
+
+  share of the commonest starts on the leaf, as written: qo 43 (16.2 %), she 29 (10.9 %), da 28 (10.5 %), che 23 (8.6 %), ok 16 (6.0 %); 63 different starts in 266 words
+  share of the commonest starts on the leaf, q dropped: ok 45 (16.9 %), she 29 (10.9 %), da 28 (10.5 %), che 23 (8.6 %), ot 20 (7.5 %); 64 different starts in 266 words
+  share of the commonest starts on the leaf, t as k: qo 43 (16.2 %), she 29 (10.9 %), da 28 (10.5 %), ok 26 (9.8 %), che 23 (8.6 %); 56 different starts in 266 words
+  share of the commonest starts on the leaf, q dropped, t as k (the proposal): ok 65 (24.4 %), she 29 (10.9 %), da 28 (10.5 %), che 23 (8.6 %), yk 8 (3.0 %); 57 different starts in 266 words
+
+  null: words dealt anew among the lines, 20000 deals; table: q dropped, t as k (the proposal)
+    real leaf: most alike in a line 7, lines with 7 and more: 1, with 6 and more: 2, with 5 and more: 3
+    most alike in a line over the deals: 3: 0.1 %, 4: 23.9 %, 5: 54.1 %, 6: 18.7 %, 7: 2.8 %, 8: 0.4 %, 9: 0.0 %
+    deals with a line with 7 and more: 637 of 20000 (3.2 %)
+    deals with a line with 6 and more: 4373 of 20000 (21.9 %)
+    deals with two lines with 6 and more: 387 of 20000 (1.9 %)
+    deals with two lines with 5 and more: 7167 of 20000 (35.8 %)
+    deals with three lines with 5 and more: 1958 of 20000 (9.8 %)
+    deals with all three: 7, two of 6, three of 5: 46 of 20000 (0.2 %)
+
+  null: dealt anew, first and last glyph of every place kept, 20000 deals; table: q dropped, t as k (the proposal)
+    real leaf: most alike in a line 7, lines with 7 and more: 1, with 6 and more: 2, with 5 and more: 3
+    most alike in a line over the deals: 5: 8.5 %, 6: 75.9 %, 7: 15.6 %
+    deals with a line with 7 and more: 3127 of 20000 (15.6 %)
+    deals with a line with 6 and more: 18300 of 20000 (91.5 %)
+    deals with two lines with 6 and more: 10547 of 20000 (52.7 %)
+    deals with two lines with 5 and more: 19927 of 20000 (99.6 %)
+    deals with three lines with 5 and more: 18619 of 20000 (93.1 %)
+    deals with all three: 7, two of 6, three of 5: 1980 of 20000 (9.9 %)
+
+  null: words dealt anew among the lines, 20000 deals; table: as written
+    real leaf: most alike in a line 5, lines with 7 and more: 0, with 6 and more: 0, with 5 and more: 2
+    most alike in a line over the deals: 3: 13.4 %, 4: 63.2 %, 5: 20.7 %, 6: 2.5 %, 7: 0.2 %, 8: 0.0 %
+    deals with a line with 7 and more: 48 of 20000 (0.2 %)
+    deals with a line with 6 and more: 545 of 20000 (2.7 %)
+    deals with two lines with 6 and more: 6 of 20000 (0.0 %)
+    deals with two lines with 5 and more: 495 of 20000 (2.5 %)
+    deals with three lines with 5 and more: 25 of 20000 (0.1 %)
+    deals with all three: 7, two of 6, three of 5: 0 of 20000 (0.0 %)

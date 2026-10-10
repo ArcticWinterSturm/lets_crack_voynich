@@ -1,0 +1,24 @@
+language group enhg, alphabet abcdefghiklmnopqrstuwxyz (24 letters), rising runs of 17: 346104
+
+== upwards from the bar: best run scores -493.2 ==
+   table: o>a l>b d>d r>e v>g x>i k>l m>m f>n 169>o t>p r?>r 170>s 171>t y>u c>w 172>y
+   ring 4 singles : a g b e m ? d s w n ? u b l i b e t ? a r u p b ? d u i ? b
+   ring 3 marks   : a d b a u n ? u l i g a ? y g
+   ring 1 marks   : g g ? ? a d b m n a ? ? u ? e g e d a b a l
+   leaf column    : u a ? ? u d a n o i ? d ? u n n u a d ? n w y i p a y b e p a i n d
+   row in random order, best run of each: mean -491.8, spread 16.9, at least -493.2 in 11 of 20
+
+== downwards from the bar: best run scores -516.9 ==
+   table: o>u l>t d>s r>r v>p x>o k>n m>m f>l 169>k t>i r?>h 170>g 171>f y>e c>c 172>a
+   ring 4 singles : u p t r m ? s g c l ? e t n o t r f ? u h e i t ? s e o ? t
+   ring 3 marks   : u s t u e l ? e n o p u ? a p
+   ring 1 marks   : p p ? ? u s t m l u ? ? e ? r p r s u t u n
+   leaf column    : e u ? ? e s u l k o ? s ? e l l e u s ? l c a o i u a t r i u o l s
+   row in random order, best run of each: mean -499.6, spread 17.8, at least -516.9 in 16 of 20
+
+== built on ring 4 alone (upwards), read on the rest ==
+   score -129.1; table: o>a l>e d>f r>g v>h x>i k>k m>l f>m 169>n t>o r?>p 170>r 171>s y>t c>u 172>w
+   built on ring 4 singles : a h e g l ? f r u m ? t e k i e g s ? a p t o e ? f t i ? e
+   unseen   ring 3 marks   : a f e a t m ? t k i h a ? w h
+   unseen   ring 1 marks   : h h ? ? a f e l m a ? ? t ? g h g f a e a k
+   unseen   leaf column    : t a ? ? t f a m n i ? f ? t m m t a f ? m u w i o a w e g o a i m f

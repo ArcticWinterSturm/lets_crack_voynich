@@ -1,0 +1,57 @@
+language group latin: model from 1375135 letters; held back for the control 383894 letters
+
+== 1. a table built on one part, read on the others ==
+built on ring 4 singles (30 signs, 18 table entries), score -286.2, per sign -9.54
+   table: 170>h 171>o aiin>m ar>b c>y d>p f>l k>n l>e m>u o>a r>r r?>v s>s t>d v>c x>t y>i
+   built on ring 4 singles : a c e r u m p h y l s i e n t e r o b a v i d e s p i t s e
+   unseen   ring 3 marks   : a p e a i l s i n t c a ? ? c
+   unseen   ring 1 marks   : c c s b a p e u l a ? s i ? r c r p a e a n
+   unseen   leaf column    : i a s ? i p a l ? t ? p ? i l l i a p s l y ? t d a ? e r d a t l p
+built on ring 3 marks (15 signs, 11 table entries), score -94.4, per sign -6.29
+   table: 172>a d>s f>n k>r l>q o>u s>t sh>m v>c x>i y>e
+   unseen   ring 4 singles : u c q ? ? ? s ? ? n t e q r i q ? ? ? u ? e ? q t s e i t q
+   built on ring 3 marks   : u s q u e n t e r i c u m a c
+   unseen   ring 1 marks   : c c t ? u s q ? n u m t e ? ? c ? s u q u r
+   unseen   leaf column    : e u t m e s u n ? i ? s m e n n e u s t n ? a i ? u a q ? ? u i n s
+built on ring 1 marks (22 signs, 13 table entries), score -159.5, per sign -7.25
+   table: a>d ar>r d>s f>l k>n l>c m>a o>i r>e s>u sh>q v>t y>o
+   unseen   ring 4 singles : i t c e a ? s ? ? l u o c n ? c e ? r i ? o ? c u s o ? u c
+   unseen   ring 3 marks   : i s c i o l u o n ? t i q ? t
+   built on ring 1 marks   : t t u r i s c a l i q u o d e t e s i c i n
+   unseen   leaf column    : o i u q o s i l ? ? ? s q o l l o i s u l ? ? ? ? i ? c e ? i ? l s
+built on leaf column (34 signs, 14 table entries), score -298.0, per sign -8.77
+   table: 169>g 172>e air>a c>d d>s f>i l>m o>t r>p s>c sh>o t>u x>r y>n
+   unseen   ring 4 singles : t ? m p ? ? s ? d i c n m ? r m p ? ? t ? n u m c s n r c m
+   unseen   ring 3 marks   : t s m t n i c n ? r ? t o e ?
+   unseen   ring 1 marks   : ? ? c ? t s m ? i t o c n ? p ? p s t m t ?
+   built on leaf column    : n t c o n s t i g r a s o n i i n t s c i d e r u t e m p u t r i s
+
+== 2. one table for all four parts, against the parts in random order ==
+all parts: 101 signs, 23 table entries, score -1074.9
+   table: 169>b 170>q 171>f 172>r a>h aiin>z air>v ar>l c>y d>n f>s k>c l>t m>x o>e r>o r?>g s>u sh>d t>p v>m x>a y>i
+   ring 4 singles : e m t o x z n q y s u i t c a t o f l e g i p t u n i a u t
+   ring 3 marks   : e n t e i s u i c a m e d r m
+   ring 1 marks   : m m u l e n t x s e d u i h o m o n e t e c
+   leaf column    : i e u d i n e s b a v n d i s s i e n u s y r a p e r t o p e a s n
+   the same signs in random order inside every part: mean -1092.7, spread 17.1, at least -1074.9 in 3 of 20
+
+== 3. does the search see a true text of this length? ==
+   true text 1: score -827.6, letters read right 100%; its shuffles -1017.5, -1011.0, -1048.0, -1014.6; above all: True
+      asetvidimusquodtibinonpotestes | seconversiosalu | tisnisifaciasocciderep | eladiamamasiamtuametfiliumsuumetcu
+      asetvidimusquodtibinonpotestes | seconversiosalu | tisnisifaciasocciderep | eladiamamasiamtuametfiliumsuumetcu
+   true text 2: score -831.1, letters read right 98%; its shuffles -1002.8, -1059.0, -1027.5, -1031.3; above all: True
+      atacsentitquitemporepacisnimis | securusessevolu | eritspetemporebellinim | isdejectusetformidolosusreperietur
+      atacsentitquitemporepacisnimis | securusessevolu | eritspetemporegellinim | isdebectusetformidolosusreperietur
+   true text 3: score -866.3, letters read right 78%; its shuffles -1050.2, -1032.7, -1075.0, -1065.1; above all: True
+      restarueminuniversanonsolumint | egresedetabunda | nteretcumulatenumquidm | ihiquidquamdifficileestautsimilise
+      petrapueminuniseptanontoluminr | expetederabunda | nrepercumularenumquidm | ihiquidquamdifficileetraurtimilite
+   true text 4: score -865.0, letters read right 96%; its shuffles -1020.9, -1034.4, -1063.6, -1061.1; above all: True
+      icebategodixiinabundantiameano | nmoveborinternu | mabsenteautemgratiaqui | dinsefueritexpertusadjungitdicensa
+      icebategodixiinabundantiameano | nmoleborinternu | mabsenteautemgratiafui | dinsequeritexpertusadhungitdicensa
+   true text 5: score -843.2, letters read right 100%; its shuffles -1021.7, -1011.6, -1051.2, -1049.4; above all: True
+      tisrebushumanisnamvilisetparva | etpeneoblivioni | traditavideturverecles | tissapientianonsapiensaltadesenecm
+      tisrebushumanisnamvilisetparva | etpeneoblivioni | traditavideturverecles | tissapientianonsapiensaltadesenecm
+   true text 6: score -889.4, letters read right 84%; its shuffles -1020.3, -1084.2, -1058.7, -1016.6; above all: True
+      necincipiasaliquandocurvumrect | umfacerenecinsi | pientemsapientemnemoen | imsemensuperlapidemspargitcorvusau
+      netintipiasaliquangoturcumretd | umfaterenetinsi | piendemsapiendemnemoen | imsemensuperlapigemsparvidtorcusau
+   true texts standing above all their shuffles: 6 of 6

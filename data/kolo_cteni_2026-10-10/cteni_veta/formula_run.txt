@@ -1,0 +1,12 @@
+tokens 38828 A 1518 B 997 C 8471
+A B pairs: 36 of them first in the line: 5 ; A B C triples: 4
+shuffled lines, pairs: mean 30.7, range 17 to 44; at least the real count in 31 of 200
+shuffled lines, triples: mean 6.0, range 1 to 13; at least the real count in 174 of 200
+
+the triples:
+  f66r.58    place 7 of 10: shekair choty dar okeey shdy ykol
+  f81r.10    place 2 of 6: chol dain otedy cheey qotain ly
+  f84v.33    place 5 of 8: qokedy chey dar okey okeshy olchy
+  f95v1.8    place 6 of 8: fchodaiin chtal dar okedy okchedy
+
+commonest A B pairs: [(('daiin', 'okedy'), 4), (('daiin', 'okeey'), 4), (('daiin', 'okeedy'), 3), (('daiin', 'okey'), 2), (('daiin', 'oteedy'), 2), (('dar', 'oteey'), 2), (('dar', 'okey'), 2), (('dar', 'okedy'), 2), (('dain', 'oteey'), 2), (('dain', 'otey'), 2), (('daiin', 'otedy'), 2), (('dar', 'okeedy'), 2), (('dar', 'okeey'), 1), (('dar', 'otey'), 1), (('dain', 'otedy'), 1)]

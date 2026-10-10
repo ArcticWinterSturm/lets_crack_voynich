@@ -1,0 +1,57 @@
+==== 1. signs right at place 2, given that two places exist
+   hand 1, strict, all: 26 sources; signs right at place 2: median 88 %, lower quarter 75 %; 15 of 17 or better in 42 %
+   hand 1, strict, source > place 1 with three or more changes: 10 sources; signs right at place 2: median 81 %, lower quarter 67 %; 15 of 17 or better in 20 %
+   hand 1, loose, all: 64 sources; signs right at place 2: median 80 %, lower quarter 71 %; 15 of 17 or better in 23 %
+   hand 1, loose, source > place 1 with three or more changes: 22 sources; signs right at place 2: median 75 %, lower quarter 69 %; 15 of 17 or better in 14 %
+   hands 2 and 3, strict, all: 937 sources; signs right at place 2: median 81 %, lower quarter 73 %; 15 of 17 or better in 18 %
+   hands 2 and 3, strict, source > place 1 with three or more changes: 579 sources; signs right at place 2: median 80 %, lower quarter 73 %; 15 of 17 or better in 9 %
+   hands 2 and 3, loose, all: 1576 sources; signs right at place 2: median 73 %, lower quarter 64 %; 15 of 17 or better in 9 %
+   hands 2 and 3, loose, source > place 1 with three or more changes: 1169 sources; signs right at place 2: median 73 %, lower quarter 62 %; 15 of 17 or better in 6 %
+
+==== 2. ring 3 dealt anew, threes as common as the opening
+   strict: the opening: class sizes [847, 2266, 154] (+ 4 with a tall sign before the first), places expected 0.145, places found 2
+      different dealt threes 4127; with at least half that expectation 71: no place 62, one 8, two or more 1; sum of their expectations 17.6, places found in all 10
+      two or more: otey otal dal (expected 0.145): f77v.18 qokey qokal dal; f103r.41 qokeedy qokal dal
+   loose: the opening: class sizes [1539, 2266, 406] (+ 9 with a tall sign before the first), places expected 0.694, places found 3
+      different dealt threes 4127; with at least half that expectation 61: no place 37, one 18, two or more 6; sum of their expectations 55.1, places found in all 32
+      two or more: aiin otey daiin (expected 2.561): f81v.9 kaiin okeey daiin; f85r2.1 aiin oteedy dar; f112v.5 aiiin okey daiin
+      two or more: aiin otey otal (expected 0.933): f34v.11 aiin okey okal; f103v.23 aiiin oteey otal
+      two or more: daiin aiin otey (expected 2.010): f108r.48 dain ar otedy; f115v.16 dain ar oteey
+      two or more: daiin daiin aiin (expected 1.365): f67r1.5 dar dar ar; f68v3.3 daiin dar aiiin
+      two or more: daiin daiin dal (expected 0.279): f18r.6 dar dar dal; f66r.68 daiin daiin dal
+      two or more: daiin dal daiin (expected 0.279): f89r2.23 daiin dal dair; f108r.16 daiin dal daiin
+      two or more: daiin otal dal (expected 0.102): f78v.5 dar okal dal; f89v2.16 dar okal dal
+      two or more: daiin otey daiin (expected 2.632): f84v.37 dain qokeey daiin; f86v4.4 dar otedy dain; f89r1.9 daiin qokeey daiin
+      two or more: otal daiin daiin (expected 0.648): f75v.65 qokal dain dain; f84r.35 qokal daiin dain
+      two or more: otey otal dal (expected 0.149): f77v.18 qokey qokal dal; f103r.41 qokeedy qokal dal
+
+==== 3. a tall sign straight before daiin, and the classes of the opening
+   pdaiin      3 in the book; first word of a paragraph 2; in a first line of a paragraph 3; hands {'5': 1, '2': 1, '3': 1}; f66r.50, f86v5.7, f114r.22
+   tdaiin      1 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {'1': 1}; f19r.3
+   kdaiin      0 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {}; 
+   fdaiin      0 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {}; 
+   pdain       0 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {}; 
+   tdain       2 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {'2': 1, '1': 1}; f85r1.12, f89r1.10
+   kdain       0 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {}; 
+   pdar        2 in the book; first word of a paragraph 2; in a first line of a paragraph 2; hands {'2': 1, '3': 1}; f85r1.11, f105r.11
+   tdar        0 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {}; 
+   kdar        0 in the book; first word of a paragraph 0; in a first line of a paragraph 0; hands {}; 
+   otey       60 in the book; first word of a paragraph 0; in a first line of a paragraph 10; hands {'2': 21, '3': 18, '4': 14, '1': 6, '5': 1}; f16r.2, f29v.3, f34r.5, f43r.7, f43v.6, f53r.7
+   oteedy    106 in the book; first word of a paragraph 0; in a first line of a paragraph 17; hands {'3': 57, '2': 30, '4': 14, '5': 3, '1': 1, '-': 1}; f31v.1, f41v.5, f43r.11, f66r.50, f66r.72, f68r3.1
+   qoteedy    77 in the book; first word of a paragraph 0; in a first line of a paragraph 16; hands {'2': 45, '3': 29, '-': 2, '4': 1}; f26v.5, f34r.5, f73v.5, f75r.42, f75v.5, f75v.66
+   ofchey      4 in the book; first word of a paragraph 0; in a first line of a paragraph 3; hands {'1': 3, '3': 1}; f8r.9, f44r.8, f57v.4, f107r.38
+   opchedy    50 in the book; first word of a paragraph 0; in a first line of a paragraph 41; hands {'3': 25, '2': 23, '5': 1, '-': 1}; f26v.5, f46r.6, f46v.1, f50v.1, f66r.50, f75v.1
+   opchey     30 in the book; first word of a paragraph 0; in a first line of a paragraph 23; hands {'3': 13, '2': 8, '1': 4, '4': 3, '5': 2}; f19v.1, f20r.5, f44r.8, f48r.1, f50r.1, f57r.6
+
+==== 4. one repeated three-word opening among the paragraphs: how often by chance
+   strict: 705 openings; repeated three-word openings 1; repeated two-word openings 8; deals with a repeated three-word opening: third words dealt 9.9 %, second and third dealt 5.8 %
+   loose: 705 openings; repeated three-word openings 1; repeated two-word openings 15; deals with a repeated three-word opening: third words dealt 24.6 %, second and third dealt 16.0 %
+
+==== 5. each rule alone, from hand 1 to hands 2 3 5, on runs of three that both write (class strict)
+   word pairs (hand 1 form, form of hands 2 3 5): 180; the same form 88
+   D2 as worded (te > tee)              changes  10 words: closer 2, as far 2, farther 6
+   D2 narrowest (single e after t)      changes   4 words: closer 2, as far 1, farther 1
+   D3 as worded (d before the last y)   changes  98 words: closer 35, as far 28, farther 35
+   D3 narrowest (final ey > edy)        changes  84 words: closer 35, as far 28, farther 21
+   D4 (f > p)                           changes   0 words: closer 0, as far 0, farther 0
+   commonest changed pairs: shey>shedy 7, okeey>qokedy 4, sheey>shedy 3, keey>keedy 3, qokeey>qokedy 3, okey>qokedy 3, cheey>chedy 2, okey>oteey 2, cheey>chey 2, okeey>qokeedy 2, okey>okedy 2, ataiin>akaiin 1, okeey>oteedy 1, oky>qoty 1

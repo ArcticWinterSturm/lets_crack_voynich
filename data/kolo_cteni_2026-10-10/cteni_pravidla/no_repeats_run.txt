@@ -1,0 +1,6 @@
+rings 3 and 1: 48 words, 44 different; most frequent: [('daiin', 2), ('otey', 2), ('dal', 2), ('okal', 2), ('ofchey', 1)]
+latin: 37591 windows; most frequent word stands twice at most in 8865 (0.2358); three times 0.299; four or more 0.465; different words in a window: median 42, 99th percentile 48; windows with at least 44 different words: 0.2818
+italian: 43229 windows; most frequent word stands twice at most in 4263 (0.0986); three times 0.354; four or more 0.547; different words in a window: median 39, 99th percentile 45; windows with at least 44 different words: 0.0601
+enhg: 98111 windows; most frequent word stands twice at most in 14709 (0.1499); three times 0.396; four or more 0.454; different words in a window: median 40, 99th percentile 46; windows with at least 44 different words: 0.1059
+mhg: 34737 windows; most frequent word stands twice at most in 3878 (0.1116); three times 0.386; four or more 0.502; different words in a window: median 39, 99th percentile 45; windows with at least 44 different words: 0.0566
+oldczech: 66624 windows; most frequent word stands twice at most in 10946 (0.1643); three times 0.360; four or more 0.475; different words in a window: median 41, 99th percentile 46; windows with at least 44 different words: 0.1568

@@ -1,0 +1,189 @@
+== 1. the table on the rings and on the named lines, 'coded' rules, against the claimed strings
+   forms: dN = EDGE, okey = IN1, opchey = IN2, shes = ITEM, N = N, sN = sN, dal = END, dNam = END, dNal = LINK
+   ring 3: EDGE IN1 IN2 ITEM [o] [d] · [l] [o] · · [yf] · [s] [y] · [k] · [x] · [vo] · [sh] · END [172] EDGE N · · [v]   <- same as claimed
+   ring 1: [v] · · [vs] [ar] · [o] [d] · [l] [m] · IN1 · [f] [o] · [sh] · sN · · [s] [y] EDGE IN1 · · · · [a] [r] · END · [v] [r] IN1 END · · · [d] [o] [l] · · [o] [k] · sN   <- same as claimed
+   f66r.50: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   f66r.50: EDGE IN1 IN2 · · · · · ·   <- same as claimed
+   f66r.63: pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+   f66r.63: · · · · · · EDGE · ·   <- same as claimed
+   f66r.58: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+   f66r.58: · · · · · · EDGE IN1 · ·   <- same as claimed
+   f86v5.7: pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+   f86v5.7: EDGE IN1 IN2 · · · IN2 · ·   <- same as claimed
+   f86v5.8: octhal shckhy otshey opor shey tor ar otar aiin chdy tarcheeg
+   f86v5.8: · · · · · · N · N · ·   <- same as claimed
+   f103v.39: polshor keeolshey okey lcharar shol okeedar shes aiin oty lchdy
+   f103v.39: · · IN1 · · · ITEM N · ·   <- same as claimed
+   f76r.13: qokeedy checthy chckhey okal okaiin sheckhey okeedy otey dal y kal chedy sar
+   f76r.13: IN1 · · · · · IN1 IN1 END · · · sN   <- same as claimed
+   f33v.8: dar ar sheey keedy okchy okar okedy chy daiin dy dy dar aiin okary
+   f33v.8: EDGE N · · · · IN1 · EDGE · · EDGE N ·   <- same as claimed
+
+== 2. the same with the rules as the proposal states them (W1 only on the first word of a paragraph)
+   f1r.21 daiiin: coded EDGE, stated None
+   f2v.5 daiiin: coded EDGE, stated None
+   f9v.5 daiiin: coded EDGE, stated None
+   f15r.10 saiiin: coded sN, stated None
+   f17r.11 daiiin: coded EDGE, stated None
+   f19r.3 tdaiin: coded EDGE, stated None
+   f19v.3 daiiin: coded EDGE, stated None
+   f26v.1 daiiin: coded EDGE, stated None
+   f27r.11 daiiin: coded EDGE, stated None
+   f28v.5 daiiin: coded EDGE, stated None
+   f33r.4 aiiin: coded N, stated None
+   f34r.13 aiiin: coded N, stated None
+   words of the book where the two implementations give another role: 74
+
+== 3. the steps on the rings: opening, list word, entries (a group of single signs opens an entry)
+   ring 3: words before the first group: daiin otey ofchey shes
+   ring 3: [o d] okeeod | [l o] lkeeol dkedar | [yf] aros | [s y] chedaiin | [k] eeety | [x] deeodal | [vo] tchor | [sh] kedar dal | [172] daiin aiin otal daro | [v]
+   ring 3: words in an entry: [1, 2, 1, 1, 1, 1, 1, 2, 4, 0]
+   ring 3: claimed for the rest: (dkedar) | [yf] aros | [s y] chedaiin | [k] eeety | [x] deeodal | [vo] tchor | [sh] kedar dal | [172] daiin aiin otal daro | [v]
+   ring 3: mine for the rest:    [yf] aros | [s y] chedaiin | [k] eeety | [x] deeodal | [vo] tchor | [sh] kedar dal | [172] daiin aiin otal daro | [v]
+   ring 3: by step 3 'dkedar' is the second word of the entry [l o] lkeeol dkedar; the proposal sets it apart in brackets
+   ring 1: words before the first group: -
+   ring 1: [v] saly soeos | [vs ar] okees | [o d] soefchees | [l m] sos okey defo | [f o] rkedam | [sh] ofol sar ddal yty | [s y] daiir otey dshdy dkals oty pchchy | [a r] opaiin dal karody | [v r] okeey daram qokar okal okal | [d o l] shkeal dydas | [o k] sher saiin
+   ring 1: words in an entry: [2, 1, 1, 3, 1, 4, 6, 3, 5, 2, 2]
+   ring 1: same as claimed: True
+   keys that stand more than once, and what follows them:
+      [o d]: ring 3: okeeod; ring 1: soefchees
+      [s y]: ring 3: chedaiin; ring 1: daiir otey dshdy dkals oty pchchy
+      [sh]: ring 3: kedar dal; ring 1: ofol sar ddal yty
+      [v]: ring 3: -; ring 1: saly soeos
+   keys with the same signs in another order: 
+
+== 4. how much of the 'unseen' ring parts is labelled by entries made from those very words
+   ring 3, rest: 12 words, labelled 3; by an entry made from this very word 2 [('dal', 'END'), ('aiin', 'N')]; by an entry of the built-on quarter 1 [('daiin', 'EDGE')]
+   ring 1: 30 words, labelled 8; by an entry made from this very word 4 [('sar', 'sN'), ('dal', 'END'), ('daram', 'END'), ('saiin', 'sN')]; by an entry of the built-on quarter 4 [('okey', 'IN1'), ('daiir', 'EDGE'), ('otey', 'IN1'), ('okeey', 'IN1')]
+
+== 5. the nine known pairs ring 3 > leaf (lines f66r.50 and f66r.63): do W1 to W5 bring them to one form?
+   daiin    > pdaiin        dN       dN           same
+   otey     > oteedy        okey     okey         same
+   ofchey   > opchedy       opchey   opchey       same
+   shes     > ypches        shes     ypches       not the same
+   okeeod   > okedals       okeod    okedals      not the same
+   daiin    > sholfordaiin  dN       sholpordN    not the same
+   otal     > otalor        okal     okalor       not the same
+   daro     > dar           dNo      dN           not the same
+   daiin    > odair         dN       odN          not the same
+   same form: 3 of 9
+
+== 6. where the roles stand, whole book without f57v, against what their names say
+   words 38828, lines 5372; any word is first in its line in 13.8 %, last in 13.8 %; share of paragraph words that stand in a first line 19.7 %
+   labelled 5736 = 14.8 % of the words
+   IN1    2266  first   8.7 %  last   5.0 %  in a paragraph's first line  15.3 %  | name says 'not first in its line': holds for 91.3 % of its places
+   EDGE   1548  first  19.3 %  last  14.2 %  in a paragraph's first line  12.7 %  | name says 'first or last in its line': holds for 33.4 % of its places
+   N      1175  first   0.6 %  last   7.7 %  in a paragraph's first line  15.4 %
+   sN      306  first  46.4 %  last  11.4 %  in a paragraph's first line   7.5 %  | name says 'first in its line': holds for 46.4 % of its places
+   END     252  first   3.6 %  last  22.6 %  in a paragraph's first line  15.5 %  | name says 'last in its line': holds for 22.6 % of its places
+   IN2     154  first   2.6 %  last   3.2 %  in a paragraph's first line  81.2 %
+   ITEM     25  first   4.0 %  last   4.0 %  in a paragraph's first line   8.0 %
+   LINK     10  first  40.0 %  last  40.0 %  in a paragraph's first line   0.0 %
+   the table words as written (not their forms): daiin 847 (first 160), otey 58 (first 2), ofchey 3 (first 0), shes 13 (first 1), aiin 501 (first 0), saiin 127 (first 57), sar 80 (first 32), dal 240 (first 8), daram 8 (first 0), dairal 4 (first 2)
+
+== 7. the claims of the role names inside the eight named lines
+   f66r.50   pdaiin    EDGE  place 1 of 9: 'first or last in its line' holds
+   f66r.50   oteedy    IN1   place 2 of 9: 'not first in its line' holds
+   f66r.63   dar       EDGE  place 7 of 9: 'first or last in its line' does not hold
+   f66r.58   dar       EDGE  place 7 of 10: 'first or last in its line' does not hold
+   f66r.58   okeey     IN1   place 8 of 10: 'not first in its line' holds
+   f86v5.7   pdaiin    EDGE  place 1 of 9: 'first or last in its line' holds
+   f86v5.7   qoteedy   IN1   place 2 of 9: 'not first in its line' holds
+   f103v.39  okey      IN1   place 3 of 10: 'not first in its line' holds
+   f76r.13   qokeedy   IN1   place 1 of 13: 'not first in its line' does not hold
+   f76r.13   okeedy    IN1   place 7 of 13: 'not first in its line' holds
+   f76r.13   otey      IN1   place 8 of 13: 'not first in its line' holds
+   f76r.13   dal       END   place 9 of 13: 'last in its line' does not hold
+   f76r.13   sar       sN    place 13 of 13: 'first in its line' does not hold
+   f33v.8    dar       EDGE  place 1 of 14: 'first or last in its line' holds
+   f33v.8    okedy     IN1   place 7 of 14: 'not first in its line' holds
+   f33v.8    daiin     EDGE  place 9 of 14: 'first or last in its line' does not hold
+   f33v.8    dar       EDGE  place 12 of 14: 'first or last in its line' does not hold
+
+== 8. my own parts
+   ring 4: [o] [v] [l] [r] [m] N [d] [170] [c] [f] [s] [y] [l] [k] [x] [l] [r] [171] [ar] [o] [r?] [y] [t] [l] [s] [d] [y] EDGE · · · · [x] [s] [l]
+   ring 4 by step 3: [o v l r m] aiin | [d 170 c f s y l k x l r 171 ar o r? y t l s d y] dar teodar otodal sheky oteeody | [x s l]
+   ring 4: signs in a key: [5, 21, 3], words in an entry: [1, 5, 0]
+   centre and dairal: otodaram=· oparairdly=· otardaly=· aralarar=· okeely=· ocfhor=· okear=· arkaldy=· olkeedal=· dairal=LINK
+   f66r.51: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+            sN · · · IN1 IN1 · IN1 ·
+   f66r.62: ol cheeky daiir chky axor akar ih y daiin
+            · · EDGE · · · · · EDGE
+   f66r.66: shor shckheody dal shedy qokor al shes
+            · · END · · · ITEM
+   f66r.68: sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+            sN · EDGE EDGE END · · EDGE · LINK · ·
+   leaf f66r, all 32 lines of text: 43 of 294 words labelled = 14.6 %
+   paragraph drawn with seed 20261010 from 225 paragraphs of hand 1: f24r.1 to f24r.20
+      f24r.1: por or y chor opchar she cheol daiin or
+              · · · · · · · EDGE ·
+              daiin = EDGE, place 8 of 9: 'first or last in its line' does not hold
+      f24r.2: qotaiin char odaiin okaiikhal oky
+              · · · · ·
+      f24r.3: ycthar cthal okol qotar ckhy
+              · · · · ·
+      f24r.4: or chckhaly cthar eeor chees da
+              · · · · · ·
+      f24r.5: qodar cho r chey cthy cthe keom
+              · · · · · · ·
+      f24r.6: oeeeos cthor otal qocthol qoky
+              · · · · ·
+      f24r.7: q?kar chtar s cheor cthol qodol
+              · · · · · ·
+      f24r.8: ychor s om qoear daiin qokeol
+              · · · · EDGE ·
+              daiin = EDGE, place 5 of 6: 'first or last in its line' does not hold
+      f24r.9: odaiin ckham qodaiikhy dol dal
+              · · · · END
+      f24r.10: q?or cfhar chor s am chotaiin dy
+               · · · · · · ·
+      f24r.11: sar cheoiees okeem cheor qokain
+               sN · · · ·
+      f24r.12: qokchy qotchy tol tod ckhy
+               · · · · ·
+      f24r.13: oees ol s chey chcth s ar
+               · · · · · · N
+      f24r.14: qor cheey qod char cthal
+               · · · · ·
+      f24r.15: ockhoees oeees ol dal s
+               · · · END ·
+               dal = END, place 4 of 5: 'last in its line' does not hold
+      f24r.16: sham okeal dal dam dal
+               · · END · END
+               dal = END, place 3 of 5: 'last in its line' does not hold
+      f24r.17: sshey otam sham cthoj oky
+               · · · · ·
+      f24r.18: ycheol chol daiin chol s
+               · · EDGE · ·
+               daiin = EDGE, place 3 of 5: 'first or last in its line' does not hold
+      f24r.19: yol kol chol shom otacphy
+               · · · · ·
+      f24r.20: sam chorly
+               · ·
+      labelled 9 of 110 = 8.2 %
+   paragraph drawn with seed 20261010 from 398 paragraphs of hand 2 or 3: f83r.9 to f83r.17
+      f83r.9: pchor checphedy qokedy lsheedy qokchdy r shedkedy qopshdy qopy
+              · · IN1 · · · · · ·
+      f83r.10: olkeey rchs cheeb ols aiin skal dain cthal s aiin chky lal sam
+               · · · · N · EDGE · · N · · ·
+               dain = EDGE, place 7 of 13: 'first or last in its line' does not hold
+      f83r.11: sor shedy qokaiin chkain shcthey qokedy okair sheedy lchedy lo
+               · · · · · IN1 · · · ·
+      f83r.12: qockhol sheckhy otal qokeal sheckhdy ckal okedy qokedy qokal
+               · · · · · · IN1 IN1 ·
+      f83r.13: salcheol tar shedy s altedy sair qokedy qcphhedy lchcphedy ldar
+               · · · · · sN IN1 · · ·
+               sair = sN, place 6 of 10: 'first in its line' does not hold
+      f83r.14: qokchedy qokeedy shedy qokshedy dal lchedy qokaiin shcthy dal sy
+               · IN1 · · END · · · END ·
+               dal = END, place 5 of 10: 'last in its line' does not hold
+               dal = END, place 9 of 10: 'last in its line' does not hold
+      f83r.15: saiin shedal shecthy chey tal shcthy dalchdy qotchedy lchedy
+               sN · · · · · · · ·
+      f83r.16: tchedy qokchdy cheedar chldaiin chedy qokain checthy chealror
+               · · · · · · · ·
+      f83r.17: dcheokedy lkeed shckhey ytaiin shechy schety
+               · · · · · ·
+      labelled 13 of 84 = 15.5 %
+   every paragraph of 20 words or more (671): share of labelled words, median 13.0 %, tenth 5.1 %, ninetieth 25.0 %
+   the eight named lines: labelled 33 %, 11 %, 20 %, 44 %, 18 %, 30 %, 38 %, 43 %; mean 29.8 %; lines of text of nine words or more: mean 15.8 %, ninetieth 33.3 %

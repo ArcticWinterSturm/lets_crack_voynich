@@ -1,0 +1,8 @@
+planted rule with 0 groups outside it, dealt freely: median share 0.001, from 0.000 to 0.016; seen at 5 % in 100 of 100 plants
+planted rule with 0 groups outside it, no sign twice in a group: median share 0.007, from 0.000 to 0.142; seen at 5 % in 94 of 100 plants
+planted rule with 1 groups outside it, dealt freely: median share 0.010, from 0.000 to 0.075; seen at 5 % in 98 of 100 plants
+planted rule with 1 groups outside it, no sign twice in a group: median share 0.066, from 0.005 to 0.804; seen at 5 % in 33 of 100 plants
+planted rule with 2 groups outside it, dealt freely: median share 0.068, from 0.005 to 0.109; seen at 5 % in 24 of 100 plants
+planted rule with 2 groups outside it, no sign twice in a group: median share 0.284, from 0.014 to 0.830; seen at 5 % in 7 of 100 plants
+planted rule with 3 groups outside it, dealt freely: median share 0.207, from 0.002 to 0.385; seen at 5 % in 11 of 100 plants
+planted rule with 3 groups outside it, no sign twice in a group: median share 0.592, from 0.022 to 0.977; seen at 5 % in 2 of 100 plants

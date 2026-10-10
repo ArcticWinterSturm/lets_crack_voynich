@@ -1,0 +1,101 @@
+single-sign words: 1326 [('s', 344), ('y', 297), ('o', 188), ('l', 176), ('r', 156), ('d', 58), ('sh', 21), ('g', 13), ('k', 9), ('ch', 9), ('t', 9), ('a', 8), ('e', 7), ('m', 6)]
+pairs of neighbouring single signs: 95
+   [(('o', 'l'), 21), (('l', 's'), 8), (('s', 'y'), 7), (('o', 'r'), 6), (('s', 'o'), 5), (('sh', 's'), 3), (('d', 'y'), 3), (('y', 's'), 3), (('l', 'r'), 3), (('a', 'r'), 3), (('d', 's'), 2), (('d', 'o'), 2), (('o', 's'), 2), (('o', 'd'), 2), (('l', 'o'), 2), (('y', 'r'), 2), (('l', 'y'), 2), (('k', 'o'), 1), (('s', 'g'), 1), (('o', 'k'), 1), (('o', 't'), 1), (('o', 'y'), 1), (('s', 's'), 1), (('y', 't'), 1), (('ch', 'y'), 1), (('d', 'r'), 1), (('r', 'ch'), 1), (('y', 'o'), 1), (('x', 'k'), 1), (('k', 'r'), 1)]
+   of them a mark pair of the wheel (in that order): 38
+   expected if the two signs were drawn by their own frequencies: 10.6
+
+   f1r.7      P oydar          [sh] [s] cfhoaiin       space: .
+ * f1v.1      P ol             [o] [l] tchey          space: ,
+   f5v.1      P |              [k] [o] cheor          space: ,
+ * f7v.3      P cheey          [o] [l] cheol          space: ,
+   f11r.5     P cthy           [d] [y] chodl          space: ,
+   f11r.6     P odl            [d] [s] y              space: ,
+ * f11r.6     P d              [s] [y] otol           space: ,
+ * f13r.2     P daiin          [s] [y] |              space: .
+ * f13r.3     P |              [s] [y] dchor          space: ,
+ * f13v.4     P |              [o] [l] s              space: ,
+   f13v.4     P o              [l] [s] chey           space: ,
+   f13v.8     P kald           [d] [y] taiin          space: ,
+ * f15r.9     P cthl           [s] [y] |              space: .
+   f18v.2     P qokchy         [s] [g] |              space: .
+   f20v.8     P daiin          [d] [s] |              space: .
+ * f21r.3     P shy            [o] [l] cheor          space: .
+ * f23v.3     P eees           [o] [l] daiin          space: ,
+ * f24v.1     P ocphoraiin     [o] [k] o?am           space: ,
+ * f27r.10    P shes           [s] [y] chy            space: .
+ * f29v.12    P otchey         [s] [y] |              space: ,
+ * f30r.1     P ches           [d] [o] shey           space: .
+   f31v.8     P cheor          [o] [r] checthy        space: ,
+   f36r.5     P ctholy         [s] [o] r              space: /
+   f36r.5     P s              [o] [r] chy            space: /
+   f36v.7     P okchor         [o] [s] chy            space: ,
+ * f39v.4     P dal            [o] [d] aiin           space: ,
+   f42v.11    P cheal          [o] [t] eold           space: ,
+ * f44v.9     P cthees         [l] [o] lkeees         space: ,
+ * f50v.4     P aiin           [o] [l] okeedy         space: ,
+   f53r.8     P ykeeod         [o] [y] toyd           space: .
+   f54r.9     P ckhol          [s] [s] sho            space: /
+   f56r.10    P chok           [y] [t] chey           space: ,
+   f56v.16    P |              [s] [o] kchol          space: ,
+   f67r1.3    P ycheo          [s] [o] iim            space: .
+   f67r1.4    P air            [s] [o] ar             space: ,
+   f67r1.5    C octheey        [s] [o] eokeot         space: .
+   f69v.2     C ykey           [ch] [y] dy             space: .
+   f70r2.3    P ykeeo          [y] [s] ald            space: .
+   f72r2.6    C chy            [d] [r] aiin           space: .
+   f72v1.1    C chdar          [y] [s] ar             space: .
+ * f75v.42    P |              [o] [l] sheey          space: ,
+ * f78r.18    P |              [o] [l] chedy          space: ,
+   f79v.22    P ykeey          [r] [ch] ?ain           space: ,
+   f80r.12    P qo             [l] [r] |              space: ,
+   f81v.6     P lky            [l] [s] aiin           space: .
+   f82r.18    P ykeey          [l] [s] araiin         space: ,
+ * f82v.7     P dair           [o] [l] chedy          space: ,
+   f84v.21    P ofched         [y] [r] aiin           space: ,
+ * fRos.62    C olor           [s] [y] o              space: .
+   fRos.62    C s              [y] [o] d              space: .
+ * fRos.62    C y              [o] [d] esha           space: .
+   fRos.62    C esha           [x] [k] r              space: .
+   fRos.62    C x              [k] [r] olar           space: .
+   fRos.94    C opchdar        [o] [r] a              space: ,
+   fRos.94    C o              [r] [a] r              space: .
+ * fRos.94    C r              [a] [r] al             space: ,
+ * fRos.141   P teoor          [o] [l] chekor         space: ,
+   f86v4.7    P tol            [sh] [s] or             space: ,
+   f86v6.28   P shey           [d] [y] tshedy         space: ,
+   f87v.2     P dcheoky        [s] [cth] |              space: ,
+   f88v.9     P keeod          [y] [s] aiin           space: .
+   f89r2.28   P |              [o] [r] ain            space: ,
+ * f102r2.12  P ytchy          [o] [l] ockhy          space: ,
+   f102r2.19  P okeo           [l] [y] cheo           space: .
+ * f102r2.20  P ykeea          [d] [o] lchey          space: ,
+ * f102v2.19  P cheos          [o] [l] o              space: .
+ * f102v2.19  P o              [l] [o] r              space: .
+   f102v2.19  P l              [o] [r] o              space: ,
+   f102v2.19  P o              [r] [o] l              space: .
+ * f102v2.19  P r              [o] [l] okeeos         space: ,
+   f102v2.33  P cheor          [o] [s] al             space: ,
+ * f104r.4    P |              [o] [l] sheedy         space: ,
+   f104r.28   P cheeo          [l] [s] or             space: .
+   f104r.45   P olcheeo        [l] [s] aiin           space: .
+ * f105v.33   P oteeo          [o] [l] otaiin         space: .
+   f106r.38   P opchy          [sh] [o] teeody         space: ,
+ * f107v.44   P kaich          [o] [l] air            space: ,
+   f108v.18   P ol             [l] [s] aiin           space: ,
+   f108v.31   P okeea          [r] [l] kam            space: .
+   f111r.21   P ox             [o] [r] shey           space: ,
+   f111v.15   P ?              [l] [s] |              space: ,
+ * f111v.18   P alkain         [o] [l] r              space: .
+   f111v.18   P o              [l] [r] ol             space: .
+ * f112r.19   P polchdy        [o] [l] otal           space: ,
+   f113r.35   P |              [y] [sh] s              space: ,
+   f113r.35   P y              [sh] [s] sheeo          space: ,
+ * f113v.29   P okaiin         [a] [r] cthey          space: ,
+ * f113v.41   P okain          [a] [r] aiin           space: ,
+ * f114r.34   P ytain          [o] [l] kaiin          space: ,
+ * f115v.38   P llchs          [o] [l] r              space: .
+   f115v.38   P o              [l] [r] aiiin          space: .
+   f116r.14   P chl            [l] [s] oleedy         space: .
+   f116r.34   P okain          [y] [r] shey           space: ,
+   f116r.37   P sheek          [l] [y] oiin           space: ,
+ * f116r.39   P qokain         [o] [l] keey           space: ,

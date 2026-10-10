@@ -1,0 +1,73 @@
+== start of ring 3: daiin otey ofchey shes okeeod
+-- in order: lines by the length of the chain, all loci {0: 1045, 1: 2309, 2: 1572, 3: 386, 4: 25, 5: 3}; paragraph lines {0: 321, 1: 1910, 2: 1548, 3: 340, 4: 10, 5: 1}
+   chain of 5: 3 lines: f66r.50 f68v3.5 f72v3.1
+   chain of 4: 25 lines: f67r1.5 f68r3.1 f68v2.6 f68v1.1 f69v.1 f70r2.17 f71v.1 f72r2.6 f72r3.1 f72v3.20 f73r.22 f73r.33 f85r2.1 fRos.62 fRos.133 f86v3.27 f101v.26 f104r.43 f106r.6 f106r.32 f107v.8 f108v.1 f108v.51 f111r.10 f113v.18
+   chain of 4 or more that starts with the first cell on the first word of the line: 8: f66r.50 f68v2.6 f69v.1 f73r.33 f101v.26 f107v.8 f108v.51 f111r.10
+   lines of f66r: {0: 46, 1: 17, 2: 13, 3: 2, 5: 1}; longest: f66r.50=5
+-- reversed (control): lines by the length of the chain, all loci {0: 1045, 1: 2227, 2: 1598, 3: 426, 4: 44}; paragraph lines {0: 321, 1: 1835, 2: 1566, 3: 388, 4: 20}
+   chain of 4: 44 lines
+   chain of 3: 426 lines
+   chain of 4 or more that starts with the first cell on the first word of the line: 10: f7v.8 f68v2.6 f70r1.2 f72r1.1 f72r2.6 f72v1.1 f104r.31 f106v.38 f108r.1 f112v.39
+   lines of f66r: {0: 46, 1: 17, 2: 11, 3: 4, 4: 1}; longest: f66r.74=4
+
+== end of ring 3 and the first word after the bar: daiin aiin otal daro daiin
+-- in order: lines by the length of the chain, all loci {0: 1287, 1: 1628, 2: 1266, 3: 847, 4: 297, 5: 15}; paragraph lines {0: 585, 1: 1205, 2: 1238, 3: 822, 4: 275, 5: 5}
+   chain of 5: 15 lines: f23r.10 f33r.4 f39r.11 f67r1.6 f68v3.5 f70r2.15 f71r.1 f71v.1 f72r1.1 f72r3.1 f72v1.1 f85r2.1 f86v4.2 f103r.31 f114r.9
+   chain of 4: 297 lines
+   chain of 4 or more that starts with the first cell on the first word of the line: 143: f1r.23 f2r.1 f17v.3 f22r.4 f33r.4 f34v.4 f37v.19 f39r.15 f39v.3 f40r.9 f40v.18 f46r.3 f50r.7 f50v.2 f50v.7 f51v.4 f55r.12 f55v.10 f55v.11 f58v.2 f58v.8 f58v.20 f58v.21 f67r1.6 f69v.1 f75r.14 f75r.35 f76r.47 f76v.32 f76v.38 f77r.34 f77v.33 f80r.18 f81v.5 f82v.21 f85r1.15 f85r1.21 f85r1.26 f85r1.33 fRos.94
+   lines of f66r: {0: 47, 1: 14, 2: 12, 3: 5, 4: 1}; longest: f66r.63=4
+-- reversed (control): lines by the length of the chain, all loci {0: 1287, 1: 1618, 2: 1349, 3: 822, 4: 255, 5: 9}; paragraph lines {0: 585, 1: 1195, 2: 1320, 3: 799, 4: 227, 5: 4}
+   chain of 5: 9 lines: f76r.29 f85r2.1 fRos.2 fRos.35 fRos.94 fRos.122 f86v6.9 f86v6.39 f105v.15
+   chain of 4: 255 lines
+   chain of 4 or more that starts with the first cell on the first word of the line: 111: f32v.2 f34v.4 f39v.3 f40r.9 f46r.3 f50r.7 f50v.7 f55r.12 f58v.8 f58v.18 f58v.21 f67r1.6 f69v.1 f70v1.12 f75r.14 f75r.29 f76r.8 f76v.32 f77r.34 f77v.33 f79r.42 f81v.4 f81v.6 f82v.21 f83v.3 f83v.12 f85r1.12 f85r1.26 fRos.94 f86v4.8 f86v6.16 f86v6.18 f86v6.20 f86v6.36 f86v6.41 f86v6.43 f86v5.9 f86v5.13 f86v5.16 f86v5.22
+   lines of f66r: {0: 47, 1: 17, 2: 12, 3: 3}; longest: 
+
+== lines in full
+f95v1.8 (P): dchody sheos qodaiin fchodaiin chtal dar okedy okchedy
+      start cells: daiin>qodaiin, otey>okedy, ofchey>okchedy
+      end cells:   daiin>qodaiin, aiin>fchodaiin, otal>chtal, daro>dar
+f111r.8 (P): daiin o chedain daiin cheedy qokeey qokedy chckhhy otshedy lkeeol lkeey qotchdy
+      start cells: daiin>daiin, otey>qokeey, ofchey>otshedy
+      end cells:   daiin>daiin, aiin>chedain, daiin>daiin
+f105v.5 (P, opens a paragraph): pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom
+      start cells: daiin>daiin, otey>olkeedy
+      end cells:   daiin>daiin, aiin>daiin, otal>okaildy, daiin>opchedaiin
+f107v.16 (P, opens a paragraph): parair okal opchol okal opaiin otedy qokeody tolkol lkar aiiraly
+      start cells: daiin>opaiin, otey>otedy, okeeod>qokeody
+      end cells:   otal>okal, daiin>opaiin
+f66r.50 (P, opens a paragraph): pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      start cells: daiin>pdaiin, otey>oteedy, ofchey>opchedy, shes>ypches, okeeod>okedals
+      end cells:   daiin>pdaiin
+f86v3.27 (P): teeos aiin yteey qoteey otchey qoteeody cheeor cheedaiin
+      start cells: daiin>aiin, otey>yteey, ofchey>otchey, okeeod>qoteeody
+      end cells:   daiin>aiin, aiin>cheedaiin
+f105r.4 (P): ykaiin olkeedy odaiin okar eeeodaiin yteey ochedy qokeeey oy teedy qotam
+      start cells: daiin>ykaiin, otey>olkeedy, ofchey>ochedy
+      end cells:   daiin>ykaiin, aiin>odaiin, otal>okar, daiin>eeeodaiin
+f114r.39 (P, opens a paragraph): todaiin cheoltchedaiin daiin okar qoeedain qcho opchedy qetchar
+      start cells: daiin>todaiin, ofchey>opchedy
+      end cells:   daiin>todaiin, aiin>cheoltchedaiin, otal>okar, daiin>qoeedain
+f114r.36 (P): ychedar aikhdy otar ain ykeodaiin qoeedaiin qokal sain otchedy qokar
+      start cells: daiin>ain, otey>otchedy
+      end cells:   daiin>ain, aiin>ykeodaiin, otal>qokal, daiin>sain
+f114r.20 (P): sair chedaiin dalchdy daiidy olchedy chedaiin oteedy qoted aiin otar otedy do rol
+      start cells: daiin>chedaiin, otey>oteedy, okeeod>qoted
+      end cells:   daiin>chedaiin, aiin>chedaiin, otal>otar
+f73r.33 (C): osaiin chedain oteey chedaly okechs chepcheesaly oteodal
+      start cells: daiin>osaiin, otey>oteey, shes>chepcheesaly, okeeod>oteodal
+      end cells:   daiin>osaiin, aiin>chedain, otal>oteodal
+f86v6.25 (P): yteedy qokar olkar qodar ykaiin or okeeeey ofchedy qokaiin araram
+      start cells: daiin>ykaiin, otey>okeeeey, ofchey>ofchedy
+      end cells:   otal>qokar, daro>qodar, daiin>ykaiin
+f107r.21 (P, opens a paragraph): taror olal okain okaiin qotal shaiin qokeol lkaiin okeeo lkaiin aiin
+      start cells: daiin>okain, otey>qokeol, okeeod>okeeo
+      end cells:   daiin>okain, aiin>okaiin, otal>qotal, daiin>shaiin
+f41v.3 (P): dshedy tchey s aiin shekey okedy okaly daiin okedy ykeeody choy keoy dam
+      start cells: daiin>aiin, otey>shekey, okeeod>ykeeody
+      end cells:   daiin>aiin, otal>okaly, daiin>daiin
+f66r.63 (P, opens a paragraph): pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+      start cells: daiin>sholfordaiin
+      end cells:   daiin>sholfordaiin, otal>qotar, daro>dar, daiin>odair
+f37v.19 (P): daiin qkaiin qotal daiin
+      start cells: daiin>daiin
+      end cells:   daiin>daiin, aiin>qkaiin, otal>qotal, daiin>daiin

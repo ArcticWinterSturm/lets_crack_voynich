@@ -1,0 +1,41 @@
+copied words
+  f66r.50  daiin      > pdaiin        beyond the ring: p              lacking: -
+  f66r.50  otey       > oteedy        beyond the ring: d e            lacking: -
+  f66r.50  ofchey     > opchedy       beyond the ring: d p            lacking: f
+  f66r.50  shes       > ypches        beyond the ring: ch p y         lacking: sh
+  f66r.50  o d        > cholpchd      beyond the ring: ch ch l p      lacking: -
+  f66r.50  okeeod l   > okedals       beyond the ring: a s            lacking: e o
+  f66r.63  daiin      > sholfordaiin  beyond the ring: f l o o r sh   lacking: -
+  f66r.63  otal       > otalor        beyond the ring: o r            lacking: -
+  f66r.63  daro       > dar           beyond the ring: -              lacking: o
+  f66r.63  daiin      > odair         beyond the ring: i o r          lacking: ii n
+
+differences as pairs (ring glyph > leaf glyph, or the two glyphs set in front or behind), and the mark groups
+  f written p                  f p    a mark group: no
+  sh written ch                sh ch  a mark group: no
+  d set before final y         d y    a mark group: no
+  e doubled                    e e    a mark group: no
+  p in front                   p d    a mark group: no
+  y p in front                 y p    a mark group: no
+  y f in front, if p is f      y f    a mark group: yes
+  o r behind                   o r    a mark group: no
+  l s behind                   l s    a mark group: no
+  a l behind                   a l    a mark group: no
+  o in front (odair)           o d    a mark group: yes
+
+four rules of the first three copied words, applied to all
+  f66r.50  daiin      rules give pdaiin       the leaf has pdaiin        same  (built on this word)
+  f66r.50  otey       rules give oteedy       the leaf has oteedy        same  (built on this word)
+  f66r.50  ofchey     rules give opchedy      the leaf has opchedy       same  (built on this word)
+  f66r.50  shes       rules give shes         the leaf has ypches        different
+  f66r.50  o d        rules give o d          the leaf has cholpchd      different
+  f66r.50  okeeod l   rules give okeeod l     the leaf has okedals       different
+  f66r.63  daiin      rules give daiin        the leaf has sholfordaiin  different
+  f66r.63  otal       rules give otal         the leaf has otalor        different
+  f66r.63  daro       rules give daro         the leaf has dar           different
+  f66r.63  daiin      rules give daiin        the leaf has odair         different
+  of the 7 copied words the rules were not built on: 0 come out as the leaf has them
+
+f66r: 345 words; endings {'eedy': 6, 'edy': 36, 'ey': 13, 'eey': 8}; gallows {'f': 14, 'p': 12, 'cph': 3, 'cfh': 1}
+f57v: 178 words; endings {'ey': 4, 'eey': 1}; gallows {'f': 9, 'p': 5, 'cfh': 1}
+words the leaf and the rings share letter for letter: ['aiin', 'daiin', 'daiir', 'dal', 'dar', 'okal', 'okees', 'okeey', 'otey', 'qokar', 'sheky']

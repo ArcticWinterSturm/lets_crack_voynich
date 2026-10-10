@@ -1,0 +1,56 @@
+== 1. position named by the pairs of ring 3: turn 99.25, holds 4 of 5: [('l', 'o'), ('y', 'f'), ('s', 'y'), ('v', 'o')] ==
+   ring 1 pairs: usable 8: [('o', 'd'), ('l', 'm'), ('f', 'o'), ('s', 'y'), ('v', 'r'), ('d', 'o'), ('o', 'l'), ('o', 'k')]
+      hold at 99.25: 1: [('s', 'y')]
+   leaf column pairs (neighbours inside a block): usable 11: [('y', 'o'), ('y', 'd'), ('d', 'o'), ('f', '169'), ('f', 'f'), ('s', 'f'), ('c', '172'), ('x', 't'), ('r', 't'), ('o', 'x'), ('x', 'f')]
+      hold at 99.25: 0: []
+
+== 2. ring 4 item > row sign at 107.8 degrees (first copy from the start bar; every copy in brackets) ==
+   o        > o     ['o', 'y']
+   v        > d     ['d']
+   l        > r     ['r', 'd', 'm', 'v', 'c']
+   r        > x     ['x', 'p']
+   m        > m     ['m']
+   aiin     > 169v  ['169v']
+   d        > r?    ['r?', 'p']
+   170      > -     ['-']
+   c        > -     ['-']
+   f        > c     ['c']
+   s        > 172   ['172', 'k', 'y']
+   y        > l     ['l', 'o', '169v']
+   k        > v     ['v']
+   x        > x     ['x', '171']
+   171      > t     ['t']
+   ar       > 170   ['170']
+   r?       > -     ['-']
+   t        > r     ['r']
+   dar      > r?    ['r?']
+   teodar   > c     ['c']
+   otodal   > d     ['d']
+   sheky    > m     ['m']
+   oteeody  > -     ['-']
+
+== 3. alphabets of seventeen laid on the row in order, and the numerals the signs look like ==
+   17 letters enough for Italian (a b c d e f g i l m n o p r s t u)
+      table: o>a l>b d>c r>d v>e x>f k>g m>i f>l 169>m t>n r?>o 170>p 171>r y>s c>t 172>u
+      ring 3 marks   : a c | b a | s l | ? s | g | f | e a | ? | u | e
+      ring 1 marks   : e | e ? ? | a c | b i | l a | ? | ? s | ? d | e d | c a b | a g
+      ring 4 singles : a e b d i ? c p t l ? s b g f b d r ? a o s n b ? c s f ? b
+      leaf column    : s a | ? ? | s c a | l m | f ? c | ? s | l l | s a | c ? l | t u | f n | a ? b | d n | a f l | c
+   17 consonants of the Latin abc (b c d f g h k l m n p q r s t x z)
+      table: o>b l>c d>d r>f v>g x>h k>k m>l f>m 169>n t>p r?>q 170>r 171>s y>t c>x 172>z
+      ring 3 marks   : b d | c b | t m | ? t | k | h | g b | ? | z | g
+      ring 1 marks   : g | g ? ? | b d | c l | m b | ? | ? t | ? f | g f | d b c | b k
+      ring 4 singles : b g c f l ? d r x m ? t c k h c f s ? b q t p c ? d t h ? c
+      leaf column    : t b | ? ? | t d b | m n | h ? d | ? t | m m | t b | d ? m | x z | h p | b ? c | f p | b h m | d
+   Donatus: 9 mutes, 7 half-vowels, z (b c d g h k p q t | f l m n r s x | z)
+      table: o>b l>c d>d r>g v>h x>k k>p m>q f>t 169>f t>l r?>m 170>n 171>r y>s c>x 172>z
+      ring 3 marks   : b d | c b | s t | ? s | p | k | h b | ? | z | h
+      ring 1 marks   : h | h ? ? | b d | c q | t b | ? | ? s | ? g | h g | d b c | b p
+      ring 4 singles : b h c g q ? d n x t ? s c p k c g r ? b m s l c ? d s k ? c
+      leaf column    : s b | ? ? | s d b | t f | k ? d | ? s | t t | s b | d ? t | x z | k l | b ? c | g l | b k t | d
+   numerals by shape (o 0, l 4, d 8, r 2, v 7, y 9, row place 12 a second 2)
+      table: o>0 l>4 d>8 r>2 v>7 r?>2' y>9
+      ring 3 marks   : 0 8 | 4 0 | 9 ? | ? 9 | ? | ? | 7 0 | ? | ? | 7
+      ring 1 marks   : 7 | 7 ? ? | 0 8 | 4 ? | ? 0 | ? | ? 9 | ? 2 | 7 2 | 8 0 4 | 0 ?
+      ring 4 singles : 0 7 4 2 ? ? 8 ? ? ? ? 9 4 ? ? 4 2 ? ? 0 2' 9 ? 4 ? 8 9 ? ? 4
+      leaf column    : 9 0 | ? ? | 9 8 0 | ? ? | ? ? 8 | ? 9 | ? ? | 9 0 | 8 ? ? | ? ? | ? ? | 0 ? 4 | 2 ? | 0 ? ? | 8

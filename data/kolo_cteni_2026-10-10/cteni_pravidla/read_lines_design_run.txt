@@ -1,0 +1,28 @@
+
+f66r.50  block rary  sign y  inner disc turned 107.8
+  pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  cut:        f.d.aiin   o.tee.d.y   o.f.ce.d.y   c.f   ce.f.c.y   sh.d.d.y   y.f.ce.s   c.o.l.f.c.d   o.ke.d.l.s
+  A ring4>row first: c.170.169v   o.r.170.l   o.c.171.170.l   171.c   171.c.171.l   (sh).170.170.l   l.c.171.172   171.o.r.c.171.170   o.v.170.r.172
+  A ring4>row walk : c.p.169v   o.r.p.169v   o.c.171.p.169v   171.c   171.c.171.l   (sh).170.p.169v   l.c.171.172   171.y.v.c.171.p   o.v.p.c.172
+  A ring4>row e    : c.170.169v   o.r.170.l   o.c.171.170.l   171.c   171.c.171.l   (sh).170.170.l   l.c.171.172   171.o.r.c.171.170   o.v.170.r.172
+  B row>ring4 first: sheky.otodal.(aiin)   otodal.oteeody.otodal.s   otodal.sheky.l.otodal.s   l.sheky   l.sheky.l.s   (sh).otodal.otodal.s   s.sheky.l.(s)   l.otodal.otodal.sheky.l.otodal   otodal.sheky.otodal.otodal.(s)
+  B row>ring4 walk : sheky.v.(aiin)   otodal.oteeody.v.f   otodal.sheky.l.v.f   l.aiin   l.aiin.f.o   (sh).otodal.v.f   s.aiin.f.(s)   l.o.o.aiin.f.l   otodal.sheky.v.y.(s)
+  B row>ring4 e    : sheky.otodal.(aiin)   otodal.171.otodal.s   otodal.sheky.f.otodal.s   l.sheky   f.sheky.l.s   (sh).otodal.otodal.s   s.sheky.f.(s)   l.otodal.otodal.sheky.l.otodal   otodal.m.otodal.otodal.(s)
+
+f66r.51  block rary  sign o  inner disc turned 107.8
+  sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  cut:        s.ar   she.ke.y   o.kee.d.ar   o.k.l   o.ke.d.y   o.kee.d.y   o.k.l   o.ke.d.y   o.k.sh.d
+  A ring4>row first: 172.171   (sh).v.l   o.v.170.171   o.v.r   o.v.170.l   o.v.170.l   o.v.r   o.v.170.l   o.v.(sh).170
+  A ring4>row walk : 172.171   (sh).v.o   o.v.p.171   o.v.m   o.v.p.169v   o.v.p.169v   o.v.m   o.v.p.169v   o.v.(sh).p
+  A ring4>row e    : 172.171   (sh).v.l   o.v.170.171   o.v.r   o.v.170.l   o.v.170.l   o.v.r   o.v.170.l   o.v.(sh).170
+  B row>ring4 first: (s).(ar)   (sh).sheky.s   otodal.sheky.otodal.(ar)   otodal.sheky.otodal   otodal.sheky.otodal.s   otodal.sheky.otodal.s   otodal.sheky.otodal   otodal.sheky.otodal.s   otodal.sheky.(sh).otodal
+  B row>ring4 walk : (s).(ar)   (sh).sheky.s   otodal.sheky.v.(ar)   otodal.sheky.o   otodal.sheky.v.f   otodal.sheky.v.f   otodal.sheky.o   otodal.sheky.v.f   otodal.sheky.(sh).v
+  B row>ring4 e    : (s).(ar)   (sh).m.s   otodal.x.otodal.(ar)   otodal.sheky.otodal   otodal.m.otodal.s   otodal.x.otodal.s   otodal.sheky.otodal   otodal.m.otodal.s   otodal.sheky.(sh).otodal
+
+what comes out, how often:
+  A ring4>row first: 68 signs; 170 12, o 11, l 9, 171 9, v 9, c 6, r 5, (sh) 3, 172 3, 169v 1
+  A ring4>row walk: 68 signs; p 11, o 11, v 10, 171 9, c 7, 169v 7, (sh) 3, 172 3, l 2, m 2, r 1, 170 1, y 1
+  A ring4>row e: 68 signs; 170 12, o 11, l 9, 171 9, v 9, c 6, r 5, (sh) 3, 172 3, 169v 1
+  B row>ring4 first: 68 signs; otodal 27, sheky 15, s 9, l 7, (sh) 3, (s) 3, (ar) 2, (aiin) 1, oteeody 1
+  B row>ring4 walk: 68 signs; sheky 11, otodal 11, v 10, f 9, l 5, o 5, aiin 4, (sh) 3, (s) 3, s 2, (ar) 2, (aiin) 1, oteeody 1, y 1
+  B row>ring4 e: 68 signs; otodal 27, sheky 9, s 9, l 4, m 4, f 3, (sh) 3, (s) 3, (ar) 2, x 2, (aiin) 1, 171 1

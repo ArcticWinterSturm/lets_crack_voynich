@@ -1,0 +1,300 @@
+675 texts in the cache, 40130308 words
+
+=== the reader's count again: texts of 5000 words and more, the first 60 000 words of each
+  latin: 24 texts, 597446 windows; 4 alike: 2863, 5 alike: 452, 6 alike: 72, 7 alike: 9, 8 alike: 1; 7+: 10 windows in 5 places
+  italian: 18 texts, 692285 windows; 4 alike: 1791, 5 alike: 118, 6 alike: 2; 7+: 0 windows in 0 places
+  enhg: 86 texts, 1537150 windows; 4 alike: 5790, 5 alike: 454, 6 alike: 55, 7 alike: 12, 8 alike: 8, 9 alike: 7; 7+: 27 windows in 7 places
+  mhg: 37 texts, 526530 windows; 4 alike: 2387, 5 alike: 179, 6 alike: 21, 7 alike: 1; 7+: 1 windows in 1 places
+  oldczech: 53 texts, 987975 windows; 4 alike: 3274, 5 alike: 412, 6 alike: 28, 7 alike: 1; 7+: 1 windows in 1 places
+  together: 4341386 windows, 39 with 7 and more alike, 14 places (the proposal: 4 341 386 windows, 39 windows, 14 places)
+
+=== the same four languages read whole (every text, every word), with the null
+  latin        25 texts   646199 words | commonest start of a text holds  7.1 % of its words | windows that hit     10 (    15.5 per million), places     5 | dealt anew: windows      9.5, places     3.0
+  italian      18 texts  1188139 words | commonest start of a text holds  5.4 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      3.5, places     2.0
+  italianmed   18 texts   195828 words | commonest start of a text holds  5.3 % of its words | windows that hit      2 (    10.2 per million), places     1 | dealt anew: windows      0.5, places     0.5
+  enhg         98 texts  1573732 words | commonest start of a text holds  6.8 % of its words | windows that hit     27 (    17.2 per million), places     7 | dealt anew: windows      5.0, places     3.5
+  mhg          47 texts   583254 words | commonest start of a text holds  6.6 % of its words | windows that hit      1 (     1.7 per million), places     1 | dealt anew: windows      0.0, places     0.0
+  mnd           1 texts    44728 words | commonest start of a text holds 10.3 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0
+  oldczech     90 texts  1069612 words | commonest start of a text holds  5.5 % of its words | windows that hit      1 (     0.9 per million), places     1 | dealt anew: windows     40.0, places    10.5
+
+=== all 87 groups, whole texts, ordered by the share of the commonest start
+  arabic           20 texts  3366096 words | commonest start of a text holds 21.3 % of its words | windows that hit   6364 (  1890.7 per million), places  1708 | dealt anew: windows   3511.5, places  1512.0 | start: ال (20)
+  judeoarabic       2 texts   215405 words | commonest start of a text holds 14.3 % of its words | windows that hit     45 (   208.9 per million), places    14 | dealt anew: windows     17.0, places     7.5 | start: אל (2)
+  greekvern         8 texts   211815 words | commonest start of a text holds 12.4 % of its words | windows that hit      1 (     4.7 per million), places     1 | dealt anew: windows     10.0, places     5.5 | start: κα (6), το (2)
+  oldnorse          1 texts    99874 words | commonest start of a text holds 12.2 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      1.5, places     1.0 | start: th (1)
+  swahili           1 texts   139226 words | commonest start of a text holds 11.0 % of its words | windows that hit     37 (   265.8 per million), places    17 | dealt anew: windows     11.5, places     4.5 | start: wa (1)
+  greek             2 texts   240384 words | commonest start of a text holds 10.5 % of its words | windows that hit      1 (     4.2 per million), places     1 | dealt anew: windows      4.5, places     2.0 | start: κα (2)
+  mnd               1 texts    44728 words | commonest start of a text holds 10.3 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (1)
+  vietnamese        3 texts   248225 words | commonest start of a text holds 10.3 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      3.0, places     1.5 | start: dd (3)
+  me               33 texts  3253392 words | commonest start of a text holds  9.9 % of its words | windows that hit      7 (     2.2 per million), places     4 | dealt anew: windows     58.0, places    32.0 | start: th (18), þe (10)
+  maori             1 texts   233171 words | commonest start of a text holds  9.9 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      2.5, places     1.5 | start: te (1)
+  tagalog           1 texts   198084 words | commonest start of a text holds  9.8 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      3.0, places     1.0 | start: sa (1)
+  zulu              1 texts    97638 words | commonest start of a text holds  9.3 % of its words | windows that hit    166 (  1700.3 per million), places    31 | dealt anew: windows      8.0, places     3.5 | start: ng (1)
+  judeocastilian    4 texts   662359 words | commonest start of a text holds  9.2 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      2.0, places     2.0 | start: de (4)
+  nahuatl           2 texts   184033 words | commonest start of a text holds  9.2 % of its words | windows that hit      7 (    38.0 per million), places     2 | dealt anew: windows      1.5, places     1.0 | start: on (1), in (1)
+  castilian        63 texts  6369080 words | commonest start of a text holds  9.1 % of its words | windows that hit     20 (     3.1 per million), places     4 | dealt anew: windows     88.0, places    49.5 | start: de (46), qu (13)
+  leonese           1 texts   125101 words | commonest start of a text holds  8.9 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (1)
+  chinese           4 texts   518865 words | commonest start of a text holds  8.8 % of its words | windows that hit      9 (    17.3 per million), places     3 | dealt anew: windows      7.0, places     3.0 | start: zh (4)
+  hawaiian          1 texts   249993 words | commonest start of a text holds  8.7 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.5, places     0.5 | start: ka (1)
+  navarro           2 texts   161617 words | commonest start of a text holds  8.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (2)
+  aljamiado         1 texts   170840 words | commonest start of a text holds  8.5 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.5, places     0.5 | start: de (1)
+  hungarian         7 texts   208374 words | commonest start of a text holds  8.5 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      2.5, places     1.0 | start: es (3), me (2)
+  quechua           1 texts   116861 words | commonest start of a text holds  8.4 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      9.0, places     4.0 | start: ca (1)
+  pali              2 texts   210706 words | commonest start of a text holds  8.4 % of its words | windows that hit     63 (   299.0 per million), places    20 | dealt anew: windows     49.5, places    19.5 | start: sa (1), pa (1)
+  aragonese        15 texts  2973127 words | commonest start of a text holds  8.2 % of its words | windows that hit      6 (     2.0 per million), places     3 | dealt anew: windows     20.0, places    10.5 | start: de (14), qu (1)
+  basque            3 texts   216624 words | commonest start of a text holds  8.2 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      1.5, places     1.0 | start: et (2), ha (1)
+  tibetan           3 texts   842513 words | commonest start of a text holds  8.1 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      9.5, places     6.0 | start: da (2), pa (1)
+  hausa             1 texts   185294 words | commonest start of a text holds  8.1 % of its words | windows that hit      2 (    10.8 per million), places     1 | dealt anew: windows      2.0, places     0.5 | start: da (1)
+  sardinian         1 texts    32903 words | commonest start of a text holds  7.9 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (1)
+  gothic            1 texts    56345 words | commonest start of a text holds  7.7 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      6.5, places     2.0 | start: ja (1)
+  romani            1 texts   183282 words | commonest start of a text holds  7.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: le (1)
+  mdu              13 texts  1210778 words | commonest start of a text holds  7.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      6.0, places     4.0 | start: en (10), da (3)
+  coptic            1 texts   122956 words | commonest start of a text holds  7.6 % of its words | windows that hit     38 (   309.1 per million), places     7 | dealt anew: windows      4.0, places     2.0 | start: ⲟⲩ (1)
+  turkish           3 texts    55154 words | commonest start of a text holds  7.5 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ka (2), bi (1)
+  finnish           1 texts   134021 words | commonest start of a text holds  7.5 % of its words | windows that hit      1 (     7.5 per million), places     1 | dealt anew: windows      0.5, places     0.5 | start: ja (1)
+  tamil             3 texts    67248 words | commonest start of a text holds  7.4 % of its words | windows that hit     37 (   550.4 per million), places    17 | dealt anew: windows      2.0, places     1.5 | start: ka (3)
+  friulian          1 texts    20145 words | commonest start of a text holds  7.3 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ch (1)
+  manchu            1 texts    14988 words | commonest start of a text holds  7.3 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: be (1)
+  xhosa             1 texts   110618 words | commonest start of a text holds  7.3 % of its words | windows that hit    136 (  1229.5 per million), places    22 | dealt anew: windows     13.0, places     3.0 | start: ku (1)
+  korean            1 texts   110089 words | commonest start of a text holds  7.3 % of its words | windows that hit      1 (     9.1 per million), places     1 | dealt anew: windows      3.5, places     1.0 | start: ha (1)
+  kannada           1 texts   117651 words | commonest start of a text holds  7.2 % of its words | windows that hit      1 (     8.5 per million), places     1 | dealt anew: windows      8.0, places     4.5 | start: aa (1)
+  sicilian          3 texts    48888 words | commonest start of a text holds  7.2 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: di (2), et (1)
+  yoruba            1 texts   209526 words | commonest start of a text holds  7.2 % of its words | windows that hit      8 (    38.2 per million), places     3 | dealt anew: windows      0.5, places     0.5 | start: ni (1)
+  northitalian      9 texts   232506 words | commonest start of a text holds  7.1 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (5), ch (2)
+  latin            25 texts   646199 words | commonest start of a text holds  7.1 % of its words | windows that hit     10 (    15.5 per million), places     5 | dealt anew: windows      9.5, places     3.0 | start: et (14), qu (8)
+  maltese           2 texts   585008 words | commonest start of a text holds  7.1 % of its words | windows that hit      7 (    12.0 per million), places     2 | dealt anew: windows      0.5, places     0.5 | start: ta (2)
+  oldenglish        2 texts    26799 words | commonest start of a text holds  7.0 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ge (1), hi (1)
+  estonian          1 texts   124502 words | commonest start of a text holds  7.0 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      4.5, places     1.5 | start: ja (1)
+  malay             2 texts    47196 words | commonest start of a text holds  6.9 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ma (2)
+  armenian          4 texts   205136 words | commonest start of a text holds  6.8 % of its words | windows that hit      9 (    43.9 per million), places     1 | dealt anew: windows      0.0, places     0.0 | start: եւ (3), հա (1)
+  occitan          22 texts   833255 words | commonest start of a text holds  6.8 % of its words | windows that hit     24 (    28.8 per million), places     7 | dealt anew: windows      0.5, places     0.5 | start: de (18), qu (3)
+  enhg             98 texts  1573732 words | commonest start of a text holds  6.8 % of its words | windows that hit     27 (    17.2 per million), places     7 | dealt anew: windows      5.0, places     3.5 | start: de (44), vn (33)
+  portuguese       14 texts  1255988 words | commonest start of a text holds  6.7 % of its words | windows that hit      1 (     0.8 per million), places     1 | dealt anew: windows      0.0, places     0.0 | start: qu (8), de (6)
+  georgian          1 texts    24331 words | commonest start of a text holds  6.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: და (1)
+  mhg              47 texts   583254 words | commonest start of a text holds  6.6 % of its words | windows that hit      1 (     1.7 per million), places     1 | dealt anew: windows      0.0, places     0.0 | start: vn (23), de (11)
+  manx              1 texts   100102 words | commonest start of a text holds  6.6 % of its words | windows that hit      3 (    30.0 per million), places     1 | dealt anew: windows      1.0, places     0.5 | start: as (1)
+  catalan           6 texts   656798 words | commonest start of a text holds  6.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (4), qu (2)
+  sanskrit          3 texts   146851 words | commonest start of a text holds  6.5 % of its words | windows that hit     18 (   122.6 per million), places     4 | dealt anew: windows      0.0, places     0.0 | start: sa (2), ta (1)
+  frm               5 texts   436074 words | commonest start of a text holds  6.5 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: qu (3), de (1)
+  piedmontese       1 texts     5290 words | commonest start of a text holds  6.1 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: qu (1)
+  venetian         11 texts   460411 words | commonest start of a text holds  5.9 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      2.5, places     2.0 | start: de (6), ch (3)
+  ligurianapoc      2 texts    59305 words | commonest start of a text holds  5.8 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ch (2)
+  albanian          3 texts   231961 words | commonest start of a text holds  5.8 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: te (2), en (1)
+  lithuanian        1 texts   119051 words | commonest start of a text holds  5.7 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: pa (1)
+  mongolian         1 texts    36685 words | commonest start of a text holds  5.5 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: qa (1)
+  oldczech         90 texts  1069612 words | commonest start of a text holds  5.5 % of its words | windows that hit      1 (     0.9 per million), places     1 | dealt anew: windows     40.0, places    10.5 | start: je (44), ne (22)
+  telugu            1 texts   102902 words | commonest start of a text holds  5.5 % of its words | windows that hit      2 (    19.4 per million), places     2 | dealt anew: windows      0.5, places     0.5 | start: va (1)
+  lombard           7 texts   372613 words | commonest start of a text holds  5.5 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (6), di (1)
+  italian          18 texts  1188139 words | commonest start of a text holds  5.4 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      3.5, places     2.0 | start: de (6), ch (5)
+  italianmed       18 texts   195828 words | commonest start of a text holds  5.3 % of its words | windows that hit      2 (    10.2 per million), places     1 | dealt anew: windows      0.5, places     0.5 | start: co (5), de (4)
+  irish             4 texts   166644 words | commonest start of a text holds  5.0 % of its words | windows that hit      4 (    24.0 per million), places     3 | dealt anew: windows     12.0, places     6.0 | start: co (2), an (1)
+  gaelic            1 texts    15823 words | commonest start of a text holds  5.0 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: th (1)
+  amharic           1 texts    99903 words | commonest start of a text holds  4.8 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: እን (1)
+  romansh           2 texts   102128 words | commonest start of a text holds  4.7 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ch (2)
+  cuman             1 texts     4365 words | commonest start of a text holds  4.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ki (1)
+  welsh             4 texts   189473 words | commonest start of a text holds  4.4 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: yn (3), ac (1)
+  berber            3 texts   422080 words | commonest start of a text holds  4.4 % of its words | windows that hit      2 (     4.7 per million), places     1 | dealt anew: windows      0.0, places     0.0 | start: ye (1), ya (1)
+  syriac            1 texts   109720 words | commonest start of a text holds  4.3 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.5, places     0.5 | start: ܗܘ (1)
+  cornish           1 texts    10167 words | commonest start of a text holds  4.1 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ha (1)
+  ocs               3 texts   187523 words | commonest start of a text holds  4.1 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: въ (2), пр (1)
+  francoitalian     3 texts    83673 words | commonest start of a text holds  4.0 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: de (2), li (1)
+  polish            2 texts   145383 words | commonest start of a text holds  3.9 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ge (1), po (1)
+  persian           8 texts   740027 words | commonest start of a text holds  3.9 % of its words | windows that hit    149 (   201.4 per million), places    30 | dealt anew: windows      2.0, places     1.0 | start: ان (3), در (2)
+  lombardapoc       2 texts     9631 words | commonest start of a text holds  3.9 % of its words | windows that hit      1 (   104.0 per million), places     1 | dealt anew: windows      0.0, places     0.0 | start: de (2)
+  breton            1 texts    89317 words | commonest start of a text holds  3.8 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: he (1)
+  croatian          6 texts    74626 words | commonest start of a text holds  3.6 % of its words | windows that hit      0 (     0.0 per million), places     0 | dealt anew: windows      0.0, places     0.0 | start: ne (2), po (2)
+  geez              3 texts    53534 words | commonest start of a text holds  3.4 % of its words | windows that hit     23 (   429.8 per million), places     4 | dealt anew: windows      0.0, places     0.0 | start: ወይ (2), እግ (1)
+  hebrew           17 texts  2268746 words | commonest start of a text holds  2.4 % of its words | windows that hit    120 (    52.9 per million), places    29 | dealt anew: windows      0.0, places     0.0 | start: וה (6), על (4)
+  all             675 texts 40130308 words | commonest start of a text holds  8.6 % of its words | windows that hit   7354 (   183.3 per million), places  1962 | dealt anew: windows   3950.5, places  1722.5
+
+=== every place in the four languages, whole texts (window in brackets; alike / different words among them)
+  enhg_biblia_bibel_koln @16996 ſo 7/3: ſone der knechte ſalomos [ ſone ſotei ſone ſophereth ſone pharuda ſone jala ſone ] dercon ſone geddel ſone
+  enhg_die_landeschronik_von_thuringen_und @5202 fr 7/7: dan ſint franckſteyn an [ dˢ bergſtraße franckfort franckendail franckeecke franckenbach franckenberg franckenborg franckenkirchen ] franckenauwe franckenfelß franckenheym franckenhagi
+  enhg_die_landeschronik_von_thuringen_und @6225 lx 7/7: xxij buche an dem [ xxxiiij lxxviij lxxix lxxx lxxxv lxxxvj vnd lxxxvij lxxxviij ] lxxxix xc vd xcj
+  enhg_oswald_von_wolkenstein_lieder @5940 ci 7/3: fi fideli fideli fideli [ fi ci cieriri ci ci cieriri ci ri ciwigk ] cidiwigk fici fici ſo
+  enhg_oswald_von_wolkenstein_lieder @10664 fr 7/3: dauch ppfeiff auff haintzel [ lippel ſnaggel friſch frow fry friſch frow fry friſch ] frow fry zwayt ew
+  enhg_oswald_von_wolkenstein_lieder @10732 dr 7/1: biderbman metz diemut dowt [ das koſſtel dran dran dran dran dran dran dran ] dran dran nv fudert
+  enhg_oswald_von_wolkenstein_lieder @10775 ey 7/1: dich als ein orffe [ eyl held eyl eyl held eyl eyl eyl eyl ] c mit gunſtlichem hertzen
+  italianmed_spezi_due_trattati_uccelli @15415 de 7/2: d una infermita ch [ e detta astarem della della della della della della ] d innestare penna nella
+  latin_alphita @4241 eu 7/7: ab eu quod est [ bonum inde euchimus eustomachus eucrasis eucasia eucraticum eufortunium eufortunatus ] item eusarcea interpretatur bona
+  latin_bernard_gordon_de_crisi @30612 xx 7/7: xx sunt xii sicut [ xxii xxiii xxv xxvi xxix et xxx et xxxii ] et xxxiii et xxxv
+  latin_herbarium_egerton747 @39637 al 7/3: alungalicam alii vocant nicispromion [ alii alortis alii contiadein alii aloetis alii appupimentarium alii ] aloxtis radix autem gentiane
+  latin_herbarium_egerton747 @43292 al 7/4: alii sapha alii bellitonem [ alii alberge vel alberza alii caforeos alii altercon alii ] iusquiamen cuius semen proprie
+  latin_herbarium_egerton747 @51270 al 7/3: malva silvatica alii molochegria [ alii eviscus alii alcobeis alii baucul alii alteam alii ] colluris alii locorten alii
+  mhg_hugo_von_trimberg_renner_e @8848 ei 7/2: weiſen ein nagel behab [ ein eiſen ein eiſen ein ros ein ros ein ] man ein man ein
+  oldczech_bechynka_sbornik_traktatu @18210 ne 7/7: zachovalo takt v kralovstvi [ nebeskem nic nevetsi nemolovati nemdli nestara se nevsivi nez ] mladne scelivi a slechti
+
+=== the first three places of the texts of other groups with the most places
+  arabic: 1708 places in 20 texts with a place; arabic_ibn_jazla_taqwim_abdan has 508
+      @213 ال 7/7: الله ف المسلمين بقية [ الايمة المجتهدين المهديين راعي الاسلام الشامل للانعام السابغ الفضل ] على الانام اطال الله
+      @1167 ال 7/7: ولا حول ولا قوة [ الا بالله العلي العظيم وهو العليم الحليم الحكيم الكريم ] الرحيم وهو القدير الخبير
+      @1245 ال 7/5: العفن والدق فمن ذلك [ حمى الغب شطر الغب الريع المواظبة الحمى المطبقة الحمى ] المركبة الحمى الدق الذ
+  zulu: 31 places in 1 texts with a place; zulu_bible_nt has 31
+      @13712 no 7/7: amadodana okuduma no andreya [ nofiliphu nobartolomewu nomathewu notomase nojakobe ka alfewu nothadewu nosimoni ] umkhanani nojuda iskariyothe owamkhaphelayo
+      @15665 no 7/7: enhliziyweni yabantu kuphuma imicabango [ emibi nobufebe nokweba nokubulala nokuphinga nokufisa nokushinga nenkohliso nokungabi ] nanhloni neso elibi nokuhlambalaza
+      @22121 ka 7/6: engaba ngamashumi amathathu eyindodana [ njengokushiwoyo kajosefa ka eli kamathati kalevi kameliki kajanayi kajosefa ] kamatathiya ka amose kanahume
+  persian: 30 places in 3 texts with a place; persian_madkhal_ahkam_nujum has 26
+      @1352 ال 7/7: بروج نهادهاند و انها [ عبارتند از الحمل الثور الجوزا السرطان الاسد السنبله المیزان ] العقرب القوس الجدی الدلو
+      @6738 ال 7/7: همها اقلیمها و جدول [ این است السوا الحمل الثور الجوزا السرطان الاسد السنبله ] دقایق و همچنین صورت
+      @6785 ال 7/7: وسط اقلیم چهارم است [ الحمل الثور الجوزا السرطان الاسد السنبله دقایق هدلن السوا ] العیزان العقرب القوس الجدی
+  hebrew: 29 places in 11 texts with a place; hebrew_bahya_hovot_halevavot has 13
+      @8406 וה 7/7: מקרית כחום וכקור וכלחות [ וכיובש והכובד והקלות והתנועה והמנוחה והדומה להם וההרכבה והחבור ] נראים בכל העולם ובכל
+      @10593 וה 7/7: מחומר וצורה ועצם ומקרה [ והוא מקבל ההויה וההפסד והחלוק והחבור והפרידה והשנוי והחלוף ] והשתוף אם כן הרבוי
+      @11307 וה 7/7: והוא רב מעצמו מפני [ שמקבל הרבוי והשנוי והחלוק והמחלוקת והחבור והפרידה והתוספת והחסרון ] והתנועה והמנוחה והדמיון והצורה
+  xhosa: 22 places in 1 texts with a place; xhosa_bible_nt has 22
+      @5589 ni 7/6: isiprofeto sikaisaya esithi ukuva [ niya kuva ningakhe niqonde nithi nibona nje nibone ningakhe ] niqiqe kuba intliziyo yaba
+      @25547 ka 7/6: ukuqala kwakhe ukufundisa engobe [ kusithiwa ngunyana kayosefu kaheli kamatati kalevi kameleki kayana kayosefu ] kamatatiya ka amos kanahum
+      @25557 ka 8/8: kameleki kayana kayosefu kamatatiya [ ka amos kanahum kaesli kanagayi kamahati kamatatiya kashimehi kayosefu ] kayuda kayohanan karesha kazerubhabheli
+  pali: 20 places in 2 texts with a place; pali_visuddhimagga has 14
+      @2720 ca 7/3: cafkamantaanamq saupaahano cafkamati niice [ cafkame cafkamantaanamq ucce cafkame cafkamati chamaaya cafkamantaanamq cafkame cafkamati ] there bhikkhuu anupakhajjaapi titqtqhati
+      @7959 ta 7/4: vuttamq itare cattaaro dhammaa [ tato tato veramanqivasena tassa tassa samqvaravasena tadubhayasampayuttacetanaavasena tamq tamq ] aviitiikkamantassa aviitikkamavasena ca cetaso
+      @46686 pa 7/5: jhaanuupacaarepi sukumataramq icchanti sabbesamqyeva [ pana matena apariggahitakaale pavattakaayasafkhaaro pariggahitakaale patqippassambhati pariggahitakaale pavattakaayasafkhaarocatutthajjhane patqippassambhati ] ayamq taava samathe nayo
+  swahili: 17 places in 1 texts with a place; swahili_bible_nt has 17
+      @7628 wa 7/6: akaimega hiyo mikate akawapa [ wanafunzi wake nao wakawapa watu watu wote wakala wakashiba ] kisha wanafunzi wakakusanya mabaki
+      @11862 wa 7/6: kwenye barabara na wowote [ wale mtakaowakuta waiteni waje arusini wale watumishi wakatoka wakaenda ] njiani wakawaleta watu wote
+      @17803 wa 7/7: wanafunzi wa yohane na [ wanafunzi wa mafarisayo walikuwa wanafunga basi watu wakaja wakamwuliza ] yesu kwa nini wanafunzi
+  tamil: 17 places in 2 texts with a place; tamil_nalayira_divya_prabandham has 13
+      @3771 na 7/7: enqnqamonxrxinxrxiyirukkum eelxaimanxicarkaalq kanqnqukkinxiya karumukilvanqnqanxnaamamee [ nanqnquminx naaranqanxtamanxnxainarakampukaalq nampinampiyenxrxu naatqtqumaanxitqappeeritqtqaal nampumpimpumellaam naalunaalqilalxufkippoom cemperuntaamaraikkanqnqanx peeritqtqalxaittakkaal nampikaalq ] naaranqanx tamanxnxainarakampukaalq uuttaikkulxiyil amutampaayvatupool
+      @12167 ma 7/6: ninxnxai yaavarvalla ramparatto tqimparaay [ maaya maaya maayaikola tanxrxiniiva kuttalum maayamaaya maakkinxaayunx maayamurxrxu maayamee ] veerxicainta cekkarmeenxi niiranqinta puwcatqai
+      @30585 va 7/5: ootqtquvittu pinxnxum marxunooy cerxuvaanx [ vali valimikka vaalqeyirxrxu vaalqavunqar maalqa valimikka vaalqvaraimat taaka valimikka ] vaanqaakam curxrxi marxukak katqalkatqaintaanx
+  judeoarabic: 14 places in 2 texts with a place; judeoarabic_yehuda_halevi_kuzari has 8
+      @8036 אל 7/6: אלנבוה רגוע אלתראב מן [ גסד אלאנסאן אלי אלתראב ורגוע אלרוח אלי אלכאלק אלדי ] והבהא ופי כלאם אלנבוה
+      @13093 אל 7/7: מן סמאגה אלטאהר וקבח [ אלמנטר במנזלה אלאשיא אלקדרה אלתי יסתקדר אלאנסאן אלנטר אליהא ] פיסתר וגהה ענהא נבזה
+      @18032 וא 7/7: בקואהא אלתי טבעת עליהא [ מן אלנטר ואלסמע ואלכלאם ואלתצרף ואלאכל ואלשרב ואלנכאח ואלרבח ] פי אלאמואל ואלאצלאח עלי
+  coptic: 7 places in 1 texts with a place; coptic_bohairic_new_testament has 7
+      @19959 ⲛⲓ 7/7: ⲧⲛⲧⲉ ⲛⲓⲣⲱⲙⲓ ϣⲁⲩⲓ ⲉⲃⲟⲗ [ ⲛϫⲉⲡⲓⲙⲟⲕⲙⲉⲕ ⲉⲧϩⲱⲟⲩ ⲛⲓⲡⲟⲣⲛⲓⲁ ⲛⲓϭⲓⲟⲩⲓ ⲛⲓϧⲱⲧⲉⲃ ⲛⲓⲙⲉⲧⲛⲱⲓⲕ ⲛⲓⲙⲉⲧϭⲓⲛϫⲟⲛⲥ ⲛⲓⲙⲉⲧⲡⲉⲧϩⲱⲟⲩ ⲛⲓⲙⲉⲧⲇⲟⲗⲟⲥ ] ⲛⲓⲥⲱϥ ⲛⲓⲃⲁⲗ ⲉⲧϩⲱⲟⲩ ⲛⲓϫⲉⲟⲩⲁ
+      @35749 ⲟⲩ 7/5: ⲛϫⲉⲟⲩⲓⲱⲧ ⲉϫⲉⲛ ⲟⲩϣⲏ ⲣⲓ [ ⲟⲩⲟϩ ⲟⲩϣⲏⲣⲓ ⲉϫⲉⲛ ⲟⲩⲓⲱⲧ ⲟⲩⲙⲁⲩ ⲉϫⲉⲛ ⲟⲩϣⲉⲣⲓ ⲟⲩⲟϩ ⲟⲩϣⲉⲣⲓ ] ⲉϫⲉⲛ ⲟⲩⲙⲁⲩ ⲟⲩϣⲱⲙⲓ ⲉϫⲉⲛ
+      @36843 ⲛⲉ 7/3: ϩⲁⲣⲟⲓ ⲟⲩⲟϩ ⲉⲧⲉⲛϥⲛⲁⲙⲉⲥⲧⲉ ⲡⲉϥⲓⲱⲧ [ ⲛⲉⲙ ⲧⲉϥⲙⲁⲩ ⲛⲉⲙ ⲧⲉϥⲥϩⲓⲙⲓ ⲛⲉⲙ ⲛⲉϥϣⲏⲣⲓ ⲛⲉⲙ ⲛⲉϥⲥⲛⲏⲟⲩ ⲛⲉⲙ ] ⲛⲉϥⲥⲱⲛⲓ ⲉⲧⲓ ⲇⲉ ⲛⲉⲙ
+  occitan: 7 places in 1 texts with a place; occitan_leys_damors has 7
+      @44505 qu 7/6: i mays que ad [ autre coma qui quals quans que qui qualsque quansque ] coma qui be fara
+      @50636 qu 7/5: esser pronunciatz entieramen coma [ quique quinhsque qualsque jassiaysso que qui que e qualsque ] puescan esser yshamens de
+      @72745 qu 7/7: alqun vocabble son enterrogatiu [ coma que qui quo quan quoras quant per quantital ] don per que alqun
+  castilian: 4 places in 3 texts with a place; castilian_repertorio_tiempos_lunario has 2
+      @12307 bu 7/1: buena mala mala mala [ mala mala buena buena buena buena buena buena buena ] mala mala buena buena
+      @12317 bu 7/1: buena buena buena mala [ mala buena buena buena buena buena sangria buena buena ] buena mala mala indifferent
+  geez: 4 places in 1 texts with a place; geez_bible_genesis has 4
+      @2346 ወለ 7/7: ወጽአ ፌሌሴጤአም ወለቃፍቶርአም ወከናአን [ ወለዶ ለሲዶን በኵሩ ወለኪጢኤን ወለኢያቡሴዎን ወለአሞሬዎን ወለጌርጌሴዎን ወለኤዌዎን ወለዔሬቄዎን ] ወለአሰኔዎን ወለከራዱአን ወለሰማንኢር ወለአመቲ
+      @2430 ወለ 7/7: ምድር ወስመ እኁሁ ዮቃጤን [ ወዮቃጤን ወለዶ ለእልሞዳድ ወለሴሌፋ ወለሴራሞት ወለኤራኅ ወለሖዶራ ወለኤዜላ ወለዴቄላ ] ወለኡባላ ወለአቢማኤል ወለሳባ ወለሑፋር
+      @3030 ወአ 7/7: ወአብጽሕዋ ቤቶ ወአሠነዩ ለአብራም [ በእንቲአሃ ወአጥረየ አባግዐ ወአልህምተ ወአእዱገ ወአግማለ ወአግብርተ ወአእማተ ወአብቅለ ] ወሣቀዮ እግዚአብሔር ለፈርዖን ዐቢየ
+  me: 4 places in 3 texts with a place; me_malory_morte_darthur has 2
+      @88086 th 7/5: smote hym with a [ foyne thorou the thycke of the thyȝ that the ] wound was a shaftmon
+      @283324 th 7/5: his rysynge he smote [ that knyght thurgh the thyck of the thyȝes that ] the blood ranne oute
+  sanskrit: 4 places in 2 texts with a place; sanskrit_caraka_ayurvedadipika has 3
+      @5456 vi 7/7: iti samqyogasya karmajatvenaanityatvamq darzayati [ vibhaagamaaha vibhaagas tv ityaadi vibhaktihq vibhajanam vibhaktimeva vivrqnqoti viyoga ] iti samqyogasya vigamo viyogahq
+      @21696 bh 7/7: puurvenqa bhallaatakatailam iti anantaroktavidhaanena [ grqhiito bhallaatakasnehahq bhallaatakasarpihq bhallaatakaksqiiramq bhallaatakaksqaudramq gudqabhallaatakamq bhallaatakayuusqahq bhallaatakatailamq bhallaatakapalalamq ] bhallaatakasaktavahq bhallaatakalavanqamq bhallaatakatarpanqam iti
+      @24449 ba 7/7: naa mantavyo nisqkriyazcaiva yasyaapatyamq [ na vidyate bahumuurtir bahumukho bahuvyuuho bahukriyahq bahucaksqur bahujwaano bahvaatmaa ] ca bahuprajahq mafgalyo yamq
+  aragonese: 3 places in 1 texts with a place; aragonese_fueros_aragon_vidal_mayor has 3
+      @442 de 7/3: o matan a los [ ministros dellas de decimas de xristianos de decimas de ] iudios de moros de
+      @12991 qu 7/5: querra testimoniar a otro [ qui quier que sea quando quier quantas uegadas que ] mester lo aya deue
+      @103919 de 7/6: dito assi la discordia [ del demandador delos testigos deuia destruyr la demanda del ] demandador el testimonio delos
+  chinese: 3 places in 2 texts with a place; chinese_shiji has 2
+      @285602 qi 7/3: ciγ qiβ shenδ zeβ [ qiβ buδ qiα qinβ qinβ xinδ qiβ qiβ qinβ ] heβ jingα yangβ junα
+      @286958 zh 7/4: zhiα zhanδ fengα lingβ [ zhiα zhanδ gaoα shangα zhiα zhanδ zhaoδ zhuangα zhiα ] zhanδ qinβ zhiα suoγ
+  irish: 3 places in 1 texts with a place; irish_tain_bo_cualnge_ll has 3
+      @1656 ma 7/2: maccaib magach i cet [ mac magach anluan mac magach mac corb mac magach ] bascell mac magach en
+      @28758 ca 7/3: aife is aroen imtheigmis [ cach cath cach cathroi cach comlund cach comrac cach ] fid cach fasach cach
+      @41941 da 7/3: da dreicg da thenid [ da thuidmechtaid da deil da dana da dasachtach da ] threittell ulad imma rig
+  yoruba: 3 places in 1 texts with a place; yoruba_bible_nt has 3
+      @41672 az 7/4: mexjiz ni azjoq izrexkoqjax [ azti tix azizwuxkazraz azti azwoqn oloxrix azluzfaxaz azti azwoqn ] oluzkoqx ozfin siz nx
+      @43095 az 7/4: ilex oloxrix azluzfaxaz gbogbo [ azwoqn oloxrix azluzfaxaz azti azwoqn azgbazgbaz juxuz azti azwoqn ] oluzkoqx ozfin pexjoq sixbeqz
+      @209325 az 7/3: ni azwoqn ajax gbex [ waz azti azwoqn osqox azti azwoqn azgbezrez azti azwoqn ] apaznizyazn azti azwoqn aboqzrizsqaz
+  maltese: 2 places in 1 texts with a place; maltese_leipzig_wikipedia_2021 has 2
+      @154351 ik 7/7: immur u nwassalhielha jien [ stess imperfett ikolli ikollok ikollu ikollha ikollna ikollkom ikollhom ] imperfett nara tara jara
+      @246533 ta 7/6: w is saqajn visibilment [ differenti perfett tajt tajt ta tat tajna tajtu taw ] periti tal afl ħatru
+  nahuatl: 2 places in 2 texts with a place; nahuatl_bible_nt_modern has 1
+      @140312 ni 7/5: ipan itequiu masqui nejhua [ achtopa nicuijhuicaltiaya dios niman nictlahuelitaya niman nictlajyohuiltiaya niman nicpijpinajtiaya ] yejhua sanoyej onechicnelij pampa
+  telugu: 2 places in 1 texts with a place; telugu_bible_nt_romanized has 2
+      @32140 ta 7/5: yimqtqiki velqlenani miitoo ceppucunnaanu [ tannu taanu heccimqcukonuvaadqu taggimqpabadqunaniyu tannu taanu taggimqcukonuvaadqu heccimqpabadqa tama ] zizuvulanu mutqtqavalenani komqdaru aayanayoddaku
+      @65102 ti 7/7: balahiinudqai yumqdqi kuura gaayalanee [ tinucunnaadqu tinuvaadqu tinanivaani trqnqii karimqpakuudqadu tinanivaadqu tinuvaaniki tiirpu tiircakuudqadu ] eelayanagaa deevudqatanini ceercukonenu paruni
+  armenian: 1 places in 1 texts with a place; armenian_narekatsi_matean_voghbergutean has 1
+      @1127 ան 7/7: անքնին ահեղ ահարկու սոսկալի [ հզաւր սաստիկ անտանելի անմերձենալի անըմբռնելի անիմանալի անճառելի անտեսանելի անզննելի ] անշաւշափելի անորոնելի անսկիզբն անժամանակ
+  berber: 1 places in 1 texts with a place; berber_tachelhit_new_testament has 1
+      @90 yu 7/3: asa yuru yahusafat yahusafat [ yuru yuram yuram yuru ɛuzziyya ɛuzziyya yuru yutam yutam ] yuru ahaz ahaz yuru
+  finnish: 1 places in 1 texts with a place; finnish_bible_nt_1938 has 1
+      @83897 va 7/3: rakkaudesta tuskako vai ahdistus [ vai vaino vai naelkae vai alastomuus vai vaara vai ] miekka niinkuin kirjoitettu on
+  greek: 1 places in 1 texts with a place; greek_dioscorides_materia_medica has 1
+      @9411 κα 7/3: πικρων και ελαιου ομφακινου [ και καρδαμωμου και σχοινου και καλαμου και μελιτος και ] οινου και σμυρνης και
+  greekvern: 1 places in 1 texts with a place; greekvern_machairas_kronaka has 1
+      @60275 κα 7/4: οτι τριγυριζουν το νησσιν [ και κατακουρσευγουν το και καταλυσαν το και και καταλυουν ] το δια τουτον μηνουμεν
+  hausa: 1 places in 1 texts with a place; hausa_bible_nt has 1
+      @145125 ka 7/3: kuna biyayya da umarnansu [ cewa kada ka kama kada ka ɗanɗana kada ka ] taɓa irin waɗannan dokoki
+  kannada: 1 places in 1 texts with a place; kannada_bible_nt_romanized has 1
+      @50728 na 7/4: heccaagi priitisidaru aaga yeesu [ nannannu namqbuvavanu nannannalla nannannu kalquhisikotqtqaatanannee namqbiddaane nannannu noodquvavanu nannannu ] kalquhisikotqtqaatanannee noodquttaane nannalli namqbikeyitqtqa
+  korean: 1 places in 1 texts with a place; korean_bible_nt_romanized has 1
+      @86971 ha 7/6: jagi narawa yeonggwange ireuge [ hasineun hananimkke habdanghi haenghage haryeo haminira ireomeuro uriga hananimkke ] swiji anhgo gamsahameun neohuiga
+  lombardapoc: 1 places in 1 texts with a place; lombardapoc_biondelli_vergine_e_decalogo_bergamasco has 1
+      @1377 so 7/7: sognia cura tfo aro [ soffitta soprano superiore sorare raffreddare sorbiliare sorbire sovenzo sovente ] spezia sembianza forma spianare
+  manx: 1 places in 1 texts with a place; manx_bible_esther_nt_1775 has 1
+      @53627 ma 7/3: mac amos mac naum [ mac esli mac nagge mac maath mac mattathias mac ] semei mac joseph mac
+  portuguese: 1 places in 1 texts with a place; portuguese_zurara_cronica_tomada_ceuta has 1
+      @117157 ju 7/7: jorge comde juliam i [ jullio cesar jupiter signo juda judeus judie judith justiniano ] imperador de roma leda
+
+=== a word that follows itself (two letters and more), per 10 000 words
+  latin         403 in 646199 words (6.24 per 10 000), in 22 of 25 texts
+  italian       599 in 1188139 words (5.04 per 10 000), in 18 of 18 texts
+  italianmed     90 in 195828 words (4.60 per 10 000), in 17 of 18 texts
+  enhg         1454 in 1573732 words (9.24 per 10 000), in 92 of 98 texts
+  mhg           743 in 583254 words (12.74 per 10 000), in 46 of 47 texts
+  mnd            32 in 44728 words (7.15 per 10 000), in 1 of 1 texts
+  oldczech      923 in 1069612 words (8.63 per 10 000), in 74 of 90 texts
+  examples, at most one a text, the first 60:
+      enhg_25_farbrezepte_fur_garne: brun oder lichter wie du wilſt ſo ſo iſt ſij goet c goet gell
+      enhg_altdeutsche_predigten_unbekannt: machtu mſche denchen warvme her ſpᵃhe daz daz die wiſheit ſvle ruuven in des
+      enhg_altestes_stadtbuch_dresden: hus abekouf had hans monch bekant das das hus ſynes wybis geweſt iſt alzo
+      enhg_augsburger_passionsspiel: iſt ain mentſch der ſterb dan das das volck als ſampt verderb amon iud
+      enhg_bayerische_chronik_ulrich_fuetrer: all dᵉin hoffnung thuen vnd laſſen in in ſeczeſt vnd ich ſiech auch das
+      enhg_bergrecht_johann_von_gelnhausen_ubersetzer: erzlicher wachende mit ſeiner arbeit gewinnet das das ein ander slafender der vnd ſawmig
+      enhg_biblia_bibel_koln: jck hebbe en ghegheuen myne gherechticheyt de de mynſche doen ſchall vp dat hy
+      enhg_bihtebuoch: an einer andern ſtat seilig iſt der der hat ſwas er wil vn nit
+      enhg_breydenbach_die_heyligen_reyssen_gen: hatt auch dick ſtritt geforet wider die die man gotter nennet als jupiter was
+      enhg_buch_aller_verbotenen_kunste: mannen ach laider wie oft vindt man man vnd weib die ir ſtat zuprechen
+      enhg_buch_altvater_vitaspatrum_dt_alemannische: das der hailig hilarion da hin fur fur mit ſiner geſelleſchaft vnd zehant do
+      enhg_buch_der_natur: ſein zehenehel doch wellend etleich maiſter daz daz hirn hab enphinden ſeins gepruchs wen
+      enhg_buch_der_sieben_grade: gebn und on ende ewicleich beſiczze mir mir daz himelreich alſo wil ich herre
+      enhg_buch_von_den_sechs_namen: an dirre gab gab ſein drev dink zv merken vnd
+      enhg_buch_von_troja: waſſer vnd ſtiezzed ze land durch daz daz ſi wolte ſich erfriſche vnd in
+      enhg_buchlein_der_ewigen_weisheit: nieman me nah vngewonlicher ſuzikeit den die die mit mir ſtant in der hertſten
+      enhg_buchlein_von_der_fialen_gerechtigkeit: erclaret jſt euer furſtlich gnad vnd die die ſolhe kuſt verſtee bittende ſolh mein
+      enhg_chronik_des_konzils_zu_konstanz: dem obern marckt als hienach geſchriben vnd vnd ouch gemalt ſtat vnd darnach ſins
+      enhg_das_buch_der_cirurgia: ſindt oder was hantwercks dˢ kan der der do gewunt iſt oder ob es
+      enhg_das_buoch_von_dem_leben: werd vn ſolt deine freund raten das das geſacze auch behalte werd vn die
+      enhg_das_narrenschiff_sebastian_brant: er eß wurt vß jm eyn man man muß ſprechen er ſy myn ſun
+      enhg_das_rote_buch_der_stadt: haben wir geſetzt vff die ayde die die burgˢ vnd ouch wir geſworn hant
+      enhg_de_nabuchodonosor_marquard_von_lindau: daniel das kint jm ſelber fur das das ſin ſele vt vermoſiget wurde vo
+      enhg_denkwurdigkeiten_helene_kottanerin: gumarn in das haws do nam der der da mit mir kam aus den
+      enhg_der_huge_scheppel_der_grafin: von dannen vnd ſchruen mordeo alſo das das volcke davmb be gonde zu hauff
+      enhg_der_karrenritter_episode_des_mhd: ſin ſtraß vnd alle dies gehort hetten hetten yn fur einen ſchnudel das er
+      enhg_der_nuwen_liebe_bu_och: erweck wie lieb mach haß vff die die ſi tund irren hie beſan ich
+      enhg_der_ring_heinrich_wittenwiler: her troll begand erwachen vnd ſchreyen waffen waffen wie hart han ich geſchlaffen er
+      enhg_der_rosengarten_zu_worms_r: sygeſtap dˢ iunge gein ſture balde reit reit er ſuchte dietleiben den vil ſnellen
+      enhg_des_gottesfreundes_im_oberland_buch: in mir befant do gedohte ich ach ach min got vn min lieber geſpvnze
+      enhg_die_24_alten: ewich heill vnd eyn yeckliger alde wirt wirt in ſyre materien ſo vernuftlich reden
+      enhg_die_chronik_erhards_von_appenwiler: nott zugend vo leder der danna kam kam zem leben it dem probt beſchach
+      enhg_die_cronica_van_der_hilliger: mit veruarenheyt dat vele mynſchen ſynt dye dye goetliche gebot geiſtliche ſtatuten vnd keyſerliche
+      enhg_die_fuchsfalle_jos_von_pfullendorf: beatrix beatrix fraget lieber vatter ſyd dem maul
+      enhg_die_landeschronik_von_thuringen_und: vatragi mochti du erwußſen nuwe kryge ſo ſo das er viij vˢdrpcket wirden vnd
+      enhg_doctrinale_altum_seu_liber_parabolarum: hauß zu loben vnd zu eren iſt iſt aber der wirt nicht lobes wert
+      enhg_edlibach_chronik_gerold_edlibach: tadig deſſ habend ſy uollen gewalt alſ alſ vnſſer gewuſſmacht botte vnd ſol dz
+      enhg_eisenacher_chronik_johannes_rothe: machte her ey heer wedir uff dy dy on geroubit vnd gebrant hatten da
+      enhg_elisabethleben_johannes_rothe: grafen von anehalt gegebin wart agnete dy dy iungſte vnder on was dy bleib
+      enhg_erfurter_moralitat_spiel_von_frauen: mynnig was dy ware myne ſchickte das das menſchlich kune gar genaz thobias dicit
+      enhg_erfurter_vertrage: die todtſchleg gethan hetten vn in die die achte gethan wurden dem rath beſchrieben
+      enhg_eunuchus_terentius_publius_neidhart_hans: welche ding nit rat noch maſz in in haben die macht du durch rat
+      enhg_evangelienbuch_hans_immer: iren erſte geborne ſun vn wand in in windlen vn leit in in die
+      enhg_facetien_augustin_tunger: er mit ſolicher yle mainte sagt er er wolt den kruel ſo vor im
+      enhg_feldbuch_der_wundarznei: funff ſtucken die vßwendig behalten aber die die inwendig behalte ſeint magſt du nit
+      enhg_gedichte_heinrich_der_teichner: ie gemaz sol ainer nicht derchenne daz daz er macht von newe ding got
+      enhg_goldene_bulle: gemein geſprech zehalte aber ſunderlich geſprech die die ordnug keiſerlicher ding die zethun ſint
+      enhg_hedwigslegende_peter_freitag_schreiber: mit vil andˢn im ſtreyte dirnedir hatte hatte gelegin des tagis als dy muter
+      enhg_heiltum_bamberg_die_aussruffunge_des: merterers zen vnd ſant margreten zen vn vn vo de gepein s lorentzen vn
+      enhg_historij_des_beleegs_van_nuys: jn vnſen noeden ſtant vns by walluff walluff yr frommen all der wechter ryeff
+      enhg_hortus_sanitatis_johann_wonnecke_von_cube_kaub: conſolida maior hait alle die dogent die die wurtzel an ir hait jtem die
+      enhg_hystoria_troyana: do erſchain das ſwert ſo liecht das das chind ſein ſelbs geſtalt erſach in
+      enhg_iatromathematisches_hausbuch_heinrich_stegmuller_von_wiesensteig: komendt vnd darvmb ſo iſt notturfftig das das man dero gar eben war neme
+      enhg_johann_von_neumarkt_hieronymusbriefe: hat mit grozſen arbeiten er iſt der der di heilige ordenvnge der ampt di
+      enhg_krauterbuch_rezeptsammlung: das ouycheſweren v va der bytterheit dy dy ſtabwurtz yn yr hat ſterue dye
+      enhg_laiendoktrinal_erhart_gross: in yren laut vnd aygeſchaften als ſie ſie habn geſatzt vnd verſchribn ſundˢn ſie
+      enhg_landregister_sorau_unruh_nitze: gelegen iſt auch ſal man wiſſen daz daz wikbilde zu saraw jn dem lande
+      enhg_lanntzilet_ulrich_fuetrer: streng veſſt vnnd ſtats muts mus ſein ſein manlichs hertz was er betrachtt gutes
+      enhg_leipziger_asop_eventuell_johannes_grundemann_mackert_2012: dyn junge wyl ich en geben das das ſy behalden das leben dy fuchſynne
+      enhg_liegnitzer_stadtrechtsbuch_a: vnd das ding das nicht wandelbar iſt iſt nicht zuſtraffen ex e ci cognuſtentes

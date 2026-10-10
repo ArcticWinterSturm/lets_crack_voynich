@@ -1,0 +1,55 @@
+== paragraphs opening with a word that ends in daiin / dain
+   f1r.11     hand 1 A  ydain cphesaiin ols cphey ytain shoshy cphodal
+   f2r.8      hand 1 A  kydain shaiin qoy s shol fodan yksh
+   f4r.5      hand 1 A  pydaiin qotchy dy tydy
+   f7r.1      hand 1 A  fchodaiin shopchey qko shey qoos sheey charochy
+   f13v.6     hand 1 A  foldaiin olcphy shol dy oty shor qotyd
+   f32v.1     hand 1 A  kcheodaiin chol kechy qotaiin daiioam o chofchody
+   f37v.14    hand 1 A  todain cphaiin cphorods
+   f39r.6     hand 2 B  pchdaiin she dam qofchedy shedy kchdy dydy
+   f40v.1     hand 2 B  pchedain chefaiin oldy
+   f42r.16    hand 1 A  pydaiin sheor shaiin tsh olchy sholy
+   f43r.1     hand 2 B  tarodaiin ytedy eeody ofchtar chcphedy ypar shol
+   f47v.7     hand 1 A  pchodaiin dair dcthy
+   f48r.1     hand 5 B  pshdaiin ypchdy opchey c?hy dal sheodaiin sheokeol
+   f49r.12    hand 1 A  podaiin cheo kcho daiin chcthy
+   f54r.1     hand 1 A  podaiin shodal qopchol cfheody opcheol chocphy
+   f55r.1     hand 2 B  podaiin shekchy qofair okar yk ohepaiin qokchdy
+   f66r.50    hand 5 B  pdaiin oteedy opchedy chap chefchy shddy ypches
+   f67r1.1    hand 4 -  teeodaiin shey epairody osaiin yteeoey shey epaiin
+   f67r2.48   hand 4 -  todaiin dain dy
+   f85r1.23   hand 2 B  pchdaiin shodaiin shofshedy yteody ypar ches aiin
+   f85r1.31   hand 2 B  podaiin shdar ypchdar dar ypchdy qopol dar
+   f86v5.7    hand 2 B  pdaiin qoteedy opchey qopor otol kshdy qopcheey
+   f86v5.18   hand 2 B  poldaiin shea teraiin otcho lkaiin os al
+   f86v3.18   hand 2 B  pchedaiin dchedy qokchdy qopchol shol sheody solkam
+   f94v.5     hand 3 B  tedain chedy qokshd okchdy qokeal chorchor tchor
+   f94v.8     hand 3 B  pchedaiin sheocthy daiin cphedy fchd otchy qotchy
+   f99r.28    hand 1 A  kodaiin opchey qoky dar otchor opsho okeol
+   f101v.25   hand 1 A  daiin dair yteol chor qockhol daiin ckheey
+   f102r1.8   hand 1 A  pshodaiin qoorar chopy chofol daiin oteol qoteol
+   f102v1.19  hand 1 A  foidaiin dair or sheol okeeol qoteol oroikhey
+   f105v.14   hand 3 B  pchedaiin chckhdy qokaiir olpchedy olord aiiin tail
+   f106r.38   hand 3 B  pshodaiin opchy sh o teeody shotchey yteey
+   f106v.9    hand 3 B  tshodaiin sholkair orainkar aiin shtchy qopchdy qopchy
+   f106v.34   hand 3 B  pchodaiin kcheeor al ky shcthy otos ar
+   f108r.45   hand 3 B  dain sheckhy okeey keey lchedy okeey qokedy
+   f108v.7    hand 3 B  pchedaiin okedy otedal lkedeed okedar okeey qoteol
+   f108v.30   hand 3 B  polshedaiin qokeoy keol chokeol qotedy qoteedy dar
+   f111r.6    hand 3 B  dain shedy qoky chedy qok shed olchedy
+   f112v.15   hand 3 B  pchodain okeedy qokeedy olkeedy qokain sheey qokedar
+   f112v.27   hand 3 B  pchodain aiin teeedy qoeey okeedy qokeear al
+   f113r.42   hand 3 B  pcheodaiin sholkeechy ar alkar otchedy cheol tcheor
+   f114r.24   hand 3 B  tchedaiin oldal chor chpcheey chcphey cphochy chos
+   f114r.32   hand 3 B  tcheodaiin chaiin qokaiin otaiin otalkain otchedain qotcho
+   f114r.39   hand 3 B  todaiin cheoltchedaiin daiin okar qoeedain qcho oeda?
+   f114v.20   hand 3 B  tshedain qotchody qokol shedy qokchedy daiin qofchdar
+   f115r.4    hand - B  dchedain qokeedy olkeechdy chor chey kchor orchedar
+   f115r.19   hand - B  pcheodain qokchey qotchedy darailchedy polchedy chol pchody
+   f115v.18   hand 3 B  pchodain chotain choky lchain lpchdain dalchedy qotolchedy
+
+== words like ofchey: 154 [('opchedy', 50), ('qopchedy', 31), ('opchey', 30), ('qopchey', 10), ('qofchedy', 9), ('ofchedy', 6), ('opcheey', 5), ('qopcheey', 4), ('ofchey', 3), ('opcheedy', 3), ('qopcheedy', 2), ('qofchey', 1)]
+   by kind of locus and section letter: [(('P', 'S'), 79), (('P', 'B'), 31), (('P', 'T'), 19), (('P', 'H'), 17), (('C', 'Z'), 2), (('R', 'A'), 1), (('P', 'A'), 1), (('L', 'Z'), 1), (('C', 'C'), 1), (('P', 'C'), 1), (('P', 'P'), 1)]
+   in paragraph text: first line of a paragraph 125, other lines 24 (first lines hold 6897 of 35075 words = 19.7 %)
+   place in the line: [(1, 2), (2, 13), (3, 17), (4, 15), (5, 20), (6, 23), (7, 17), (8, 21), (9, 11), (10, 6), (11, 2), (13, 2)]
+== words like otey in paragraph text, by (first line of paragraph, place 1..4 or later): [((False, 1), 144), ((False, 2), 177), ((False, 3), 239), ((False, 4), 240), ((False, 5), 963), ((True, 1), 8), ((True, 2), 34), ((True, 3), 49), ((True, 4), 56), ((True, 5), 199)]

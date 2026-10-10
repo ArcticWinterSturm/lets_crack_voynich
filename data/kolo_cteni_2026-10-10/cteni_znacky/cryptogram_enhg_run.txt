@@ -1,0 +1,57 @@
+language group enhg: model from 644554 letters; held back for the control 178279 letters
+
+== 1. a table built on one part, read on the others ==
+built on ring 4 singles (30 signs, 18 table entries), score -264.1, per sign -8.80
+   table: 170>p 171>v aiin>z ar>o c>h d>u f>a k>l l>e m>c o>r r>n r?>w s>d t>g v>m x>t y>i
+   built on ring 4 singles : r m e n c z u p h a d i e l t e n v o r w i g e d u i t d e
+   unseen   ring 3 marks   : r u e r i a d i l t m r ? ? m
+   unseen   ring 1 marks   : m m d o r u e c a r ? d i ? n m n u r e r l
+   unseen   leaf column    : i r d ? i u r a ? t ? u ? i a a i r u d a h ? t g r ? e n g r t a u
+built on ring 3 marks (15 signs, 11 table entries), score -95.9, per sign -6.39
+   table: 172>a d>v f>t k>c l>o o>n s>l sh>d v>e x>h y>i
+   unseen   ring 4 singles : n e o ? ? ? v ? ? t l i o c h o ? ? ? n ? i ? o l v i h l o
+   built on ring 3 marks   : n v o n i t l i c h e n d a e
+   unseen   ring 1 marks   : e e l ? n v o ? t n d l i ? ? e ? v n o n c
+   unseen   leaf column    : i n l d i v n t ? h ? v d i t t i n v l t ? a h ? n a o ? ? n h t v
+built on ring 1 marks (22 signs, 13 table entries), score -165.9, per sign -7.54
+   table: a>h ar>g d>t f>b k>d l>r m>u o>e r>a s>i sh>n v>l y>c
+   unseen   ring 4 singles : e l r a u ? t ? ? b i c r d ? r a ? g e ? c ? r i t c ? i r
+   unseen   ring 3 marks   : e t r e c b i c d ? l e n ? l
+   built on ring 1 marks   : l l i g e t r u b e n i c h a l a t e r e d
+   unseen   leaf column    : c e i n c t e b ? ? ? t n c b b c e t i b ? ? ? ? e ? r a ? e ? b t
+built on leaf column (34 signs, 14 table entries), score -302.0, per sign -8.88
+   table: 169>b 172>o air>u c>v d>t f>n l>c o>e r>h s>a sh>m t>d x>r y>i
+   unseen   ring 4 singles : e ? c h ? ? t ? v n a i c ? r c h ? ? e ? i d c a t i r a c
+   unseen   ring 3 marks   : e t c e i n a i ? r ? e m o ?
+   unseen   ring 1 marks   : ? ? a ? e t c ? n e m a i ? h ? h t e c e ?
+   built on leaf column    : i e a m i t e n b r u t m i n n i e t a n v o r d e o c h d e r n t
+
+== 2. one table for all four parts, against the parts in random order ==
+all parts: 101 signs, 23 table entries, score -1039.7
+   table: 169>b 170>z 171>c 172>u a>s aiin>j air>f ar>h c>k d>t f>r k>v l>d m>y o>e r>o r?>w s>a sh>m t>l v>g x>n y>i
+   ring 4 singles : e g d o y j t z k r a i d v n d o c h e w i l d a t i n a d
+   ring 3 marks   : e t d e i r a i v n g e m u g
+   ring 1 marks   : g g a h e t d y r e m a i s o g o t e d e v
+   leaf column    : i e a m i t e r b n f t m i r r i e t a r k u n l e u d o l e n r t
+   the same signs in random order inside every part: mean -1057.1, spread 16.1, at least -1039.7 in 3 of 20
+
+== 3. does the search see a true text of this length? ==
+   true text 1: score -846.9, letters read right 78%; its shuffles -994.3, -1006.6, -964.9, -992.3; above all: True
+      wirmuennochmerbattenvndmerliec | htprennendamitw | irenftendenzorendeseng | elsvndbattendannmervndopfferntmitr
+      wargyennochgermittenvndgerlaec | htprennendigatw | arenftendenuorendebens | elbvndmittendinngervndopfferntgatr
+   true text 2: score -976.2, letters read right 29%; its shuffles -1047.1, -1030.8, -1026.4, -1036.8; above all: True
+      tvonpaletinavndvonegiptovsclot | ernvndvscellenv | ndbeidurichvndarmvstet | tenvndvsdorfernvndbekamendimmitgea
+      heyncumahinuendeynatichyerkmyh | aonenderkammane | ndwaidvoikgenduolerhah | hanenderdyobaonendwasulandillihtau
+   true text 3: score -855.1, letters read right 100%; its shuffles -1036.3, -998.4, -1086.1, -1059.3; above all: True
+      dburgwidervndwirtdirvondemkaie | rvndvonallenrom | erngroueredarvmberbott | endisbechahallesrehtalserimvorhatt
+      dburgwidervndwirtdirvondemkaie | rvndvonallenrom | erngroueredarvmberbott | endisbechahallesrehtalserimvorhatt
+   true text 4: score -999.5, letters read right 47%; its shuffles -1057.6, -1038.5, -1053.6, -1059.1; above all: True
+      efridvordirhannubittichdichdas | dumirainenfridg | ebetvnczichandaslantku | mvndmichhievfdemwaernithaietvsvare
+      igredvordermannczetteymdeymdal | dcheraeningredw | izitvnybeymandalsantuc | hvndheymmeivgdihpairnetmaeitvlvari
+   true text 5: score -870.1, letters read right 96%; its shuffles -1016.2, -1049.5, -1070.2, -1067.9; above all: True
+      ubentagigalsimderhailigvaterio | hanneshattgeeit | vndvandochdiefrowengeu | ntnachgroenarbaitenvndgabimochdenn
+      ybentagigalsimderhailigvaterio | hanneshattgeeit | vndvandochdieprouengey | ntnachgroenarbaitenvndgabimochdenn
+   true text 6: score -815.4, letters read right 96%; its shuffles -1061.0, -1055.5, -1037.3, -1064.4; above all: True
+      htermenchderunderundeydermagvm | bgotverdienenwa | serwillauchallekunftig | evndvergangnedingwolerfragenalsdan
+      htermenchderunderundesdermagvm | zgotverdienenwa | berwillauchallekunftig | evndvergangnedingwolerfragenalbdan
+   true texts standing above all their shuffles: 6 of 6

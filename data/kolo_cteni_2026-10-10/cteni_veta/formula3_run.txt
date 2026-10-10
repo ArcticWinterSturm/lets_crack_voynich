@@ -1,0 +1,7 @@
+tokens 38828 A 1527 B 2265 C 406
+A B C in the book: 3
+   f66r.50 ¶ word 1 of 9: pdaiin oteedy opchedy
+   f86v5.7 ¶ word 1 of 9: pdaiin qoteedy opchey
+   f95v1.8   word 6 of 8: dar okedy okchedy
+words shuffled inside every line: mean 0.60, at least 3 in 6 of 300
+words shuffled inside every page, first lines of paragraphs kept apart: mean 0.43, at least 3 in 0 of 300

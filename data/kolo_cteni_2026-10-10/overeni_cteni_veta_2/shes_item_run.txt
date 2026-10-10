@@ -1,0 +1,30 @@
+places of shes outside f57v that have a word after them:
+   f27r.10    P  shes s         1 signs   | qotchey shes s y chy tchey dy
+   f68v1.1    C  shes ol        2 signs   | shes ol keey shes chteey sheely shes yeeg shokeolls ees aiir ol cho aiin
+   f68v1.1    C  shes chteey    5 signs   | shes ol keey shes chteey sheely shes yeeg shokeolls ees aiir ol cho aiin
+   f68v1.1    C  shes yeeg      4 signs   | shes ol keey shes chteey sheely shes yeeg shokeolls ees aiir ol cho aiin
+   f68v1.1    C  shes aiin      3 signs   | shes ol keey shes chteey sheely shes yeeg shokeolls ees aiir ol cho aiin
+   f68v1.9    R  shes shokey    5 signs   | dar shes shokey
+   f70v1.1    C  shes to        2 signs   | dalalody oteoshey okoksheo shokey raiin otor ochy s air cheody cheey oteo chy daiir
+   f72r3.26   C  shes eedy      4 signs   | oteey arary eeer che?shees opcholalaiin oteeor am sheal okaipchy oteees ar am olaiin otedar
+   f82v.16    P  shes qokchey   6 signs   | qokedy lchey cheey raiin shes qokchey qokain okal dy lchedam
+   f84v.36    P  shes ol        2 signs   | qokey sol kedy okey lkain shey shes ol shedy qokeey ror
+   f86v4.3    C  shes qeeor     5 signs   | tchey dair alody shes qeeor or odarchdy chdy orcheos os ain or oteed chedees
+   f103v.39   P  shes aiin      3 signs   | polshor keeolshey okey lcharar shol okeedar shes aiin oty lchdy
+   last in its line (nothing after it): f66r.66
+mean length of the word after shes: 3.50 over 12 places; with the ring's own 'o' counted as the reader did: 3.31 over 13
+one value for every line (9 lines): 3.50
+
+null A, after any word: 33456 words, mean 4.29; draws as short as 3.50: 5.1 %; by lines, as short as 3.50: 6.3 %
+null B, after any word, same kind of locus: 33286 words, mean 4.40; draws as short as 3.50: 4.2 %; by lines, as short as 3.50: 6.0 %
+null C, after a word that ends in s: 1220 words, mean 3.80; draws as short as 3.50: 28.7 %; by lines, as short as 3.50: 29.2 %
+null D, after a word that ends in es: 319 words, mean 3.87; draws as short as 3.50: 24.9 %; by lines, as short as 3.50: 25.7 %
+null E, after ches, chees, shees: 86 words, mean 3.85; draws as short as 3.50: 27.9 %; by lines, as short as 3.50: 28.5 %
+
+word after shes is a single sign: 1 of 12
+   after any word: 1152 of 33456 = 3.4 %
+   after a word that ends in s: 45 of 1220 = 3.7 %
+   after a word that ends in es: 13 of 319 = 4.1 %
+   after ches, chees, shees: 3 of 86 = 3.5 %
+first sign of the word after a word that ends in s: a 30 %, o 27 %, ch 16 %, sh 8 %, y 5 %, q 3 %
+first sign of the word after shes: s o ch y a sh t e q o q a

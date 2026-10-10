@@ -1,0 +1,68 @@
+=== sign = glyph: commonest start ok 23.0 %; windows that hit 139, places 59
+    words of the page dealt anew, 300 deals: windows mean 82.8, 95 % of deals 55 to 112; places mean 35.1, 95 % of deals 26 to 45
+=== sign = eva: commonest start ok 23.0 %; windows that hit 181, places 74
+    words of the page dealt anew, 300 deals: windows mean 100.4, 95 % of deals 70 to 140; places mean 42.9, 95 % of deals 33 to 54
+
+=== the places of the book (sign = glyph): alike / different words among them
+  f18v    herbal    hand 1 7/5: orshy qoky qoky chkchy qokshy qokam qotchy qokay qokchy
+  f33r    herbal    hand 2 7/4: qokar cheky okaldy qokaldy otor oldar qotar otar otardam
+  f40r    herbal    hand 2 7/5: qokol okaiin okar oky okoldy ol lokar qokar okar
+  f40v    herbal    hand 2 7/7: qokam tochey qokeedy qokaiin okeos qokar okees ar oky
+  f43r    herbal    hand 2 7/5: qokol shedy qotedy qokeedy qokody okeedy otedy shedy oty
+  f44r    herbal    hand 1 7/5: otchol ol dchckhy qoky qotchy qokchy qokyd qokchor okchy
+  f58v    recipes   hand 3 7/7: okam daly qotain okeor sheey qokeol okeoly qokaly qokair
+  f66r    text only hand 5 7/5: okedals sair shekey qokeedar okal okedy qokeedy qokal okedy
+  f75r    baths     hand 2 7/3: sheety qokedy qokeedy qokechdy lol qokeedy qokeedy qokedy qokedy
+  f75r    baths     hand 2 7/4: shckhy qokey okedy sarol oty otedy qotedy otedy okaiin
+  f75v    baths     hand 2 7/6: okeedy qokeed qokeey qokeey otey qoky dy ychey qotain
+  f76r    text only hand 2 7/4: qokeey yshey qokeey qokey qokeed okedy shky qotedy otedy
+  f76v    baths     hand 2 7/4: qo okaiin oteedy otedy cheolchdy okeedy otedy qokedy okedar
+  f78v    baths     hand 2 7/3: shedy otedy shedy qokeedy qokedy otar otedy qokedy otedy
+  f79r    baths     hand 2 7/7: qoty qokal qokam qokshedy qokain cheor okol sheeol qotecry
+  f79v    baths     hand 2 7/5: dolsheol okchy qokain sheedy qokshedy qokeedy otaram qokeedy qokeedy
+  f79v    baths     hand 2 7/5: qokain checthy okeedy qokeedy ror qokeey qokedy okeey qokol
+  f79v    baths     hand 2 7/6: qokal otchsdy okeshdy olkeeey qokeey okeedy shedy qokeey okain
+  f80r    baths     hand 2 7/4: ol otchedy qokain qotain chckhey qokain okal qotain okedy
+  f81r    baths     hand 2 7/4: okain chcthy otey okain pchedy qokeey oty qotey oteey
+  f81v    baths     hand 2 7/5: okeedy otedy okshedy qoty dairam yshey qokeey okeey oky
+  f82v    baths     hand 2 7/4: qotedy qotedy chsdy qotal qoty qokal qokedy lo qokain
+  f82v    baths     hand 2 7/5: qokeeey qoky okaiin okain olkain otain okar aly qokain
+  f83r    baths     hand 2 7/6: qokeedy qolchey qokeey qokedy chedy otal otchey qokeey qoky
+  f84r    baths     hand 2 7/6: saiin okaiin otchdy qokain shedy qokeey qotedy qokain otchedy
+  f84v    baths     hand 2 7/5: ol kedy okedy qoky okchdy qokey qokedy okedy qokeedy
+  f85r1   text only hand 2 7/6: qokchdy qotol okar otar otchy okam dorchdy oraiin okeder
+  f86v6   text only hand 2 7/4: okaiin qokaiin ykeey otain chey okam qokar qokain okaiin
+  f95v1   herbal    hand 3 7/7: alfshed okshy tshor qoksh qokain otar oty qokedy otal
+  f99r    pharmacy  hand 1 7/6: tol cheody qokol okoly okoldy qokoly qokal okchol qokold
+  f99v    pharmacy  hand 1 7/7: okeedy okolol dol okeeol okeor okal okaiin ckheol okolaiin
+  f103r   recipes   hand 3 7/5: polchedy qokeol okain checthy oteeylshedy okain qokain qokalshedy oteys
+  f103r   recipes   hand 3 7/4: okeedy qokeedy qokeey shdy otey qokeey pchedy qokeey qokeodair
+  f104r   recipes   hand 3 7/5: qoaiin okar oraiin okar oteody qokaiin okal qotir okaiin
+  f105r   recipes   hand 3 7/7: qotar oteodar otam ytedy otaiin otoiir chedaiin otair otaly
+  f107r   recipes   hand 3 7/6: otokcho qoked okchedy olkchedy tedy oteeey okchedy qokeed qokear
+  f107r   recipes   hand 3 7/6: oteeol qokeey qokedy lkaiin qokaiin qokar al okiroley okaiin
+  f107r   recipes   hand 3 7/4: otair okal okal qokaiin ar ockhey qokal otal otam
+  f107v   recipes   hand 3 7/5: qokaiin otam ycheey qokain ockheody qokair otal qokaiin otal
+  f107v   recipes   hand 3 7/5: tay oaiin okeeody okaiin otaiin otchey qokaiin otedy qokam
+  f107v   recipes   hand 3 7/5: okaiin otary dain okchey qokchey qokaiin olkeey qokol oteey
+  f107v   recipes   hand 3 7/4: qoteey oteey qokeeylkain y cheey qokeey okeoteey qokey qokey
+  f108r   recipes   hand 3 7/6: okal chedy qokeedy oteor al qokedy qokedy otaiin otedar
+  f108r   recipes   hand 3 7/4: sheody qokedy qokeedy qokoy qoiiedy otedy qokedy qokedy qokal
+  f108r   recipes   hand 3 7/4: solkedy okchd qokedy okedy okeol chdy okar okedy okedy
+  f108r   recipes   hand 3 7/5: qokar otedy otarar yty sho qotedy oteedy okedy okor
+  f108r   recipes   hand 3 7/4: okeey qokeey qokeedy qokeey chedal chedy qokeey okeedain otain
+  f108r   recipes   hand 3 7/2: otedy qokedy qokeedy qokeedy lchdy oteedy lchedy qokeedy qokeedy
+  f108v   recipes   hand 3 7/3: ysheedy okeedy oteedy qokeedy okeedy okeedy chedal okar qoteedar
+  f108v   recipes   hand 3 7/4: daiin sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy
+  f111r   recipes   hand 3 7/7: qokechy qokeey okedy lchedy qokeeal daiin otaral qokeol qokal
+  f111v   recipes   hand 3 7/6: qokeey qokeedy qokeol shedy qotedal lol okeeo okchor oteedy
+  f112r   recipes   hand 3 7/5: oteedy oteedy otaiin oty odys qokeedy chokain otain otar
+  f112r   recipes   hand 3 7/6: okeody qok?iin oteedy qokey okal okedy polkeedy qopal otedy
+  f112v   recipes   hand 3 7/7: oral okeeshy qokeey okain qokal okeol oty oraiin qokeeor
+  f113v   recipes   hand 3 7/6: oteody otaiin otl aroshy dcheos otaiin otedy otodaiin qokeey
+  f113v   recipes   hand 3 7/6: qoteeol otar ar otchey otaiin al otaiin otol qotody
+  f114v   recipes   hand 3 7/6: tar arody oteey okedaiin otaiin qotchey qoteeody otaiin okal
+  f115v   recipes   hand 3 7/6: qokchdy chdar okchdy qokam dsheol qokchedy qokshedy qotchey otaiin
+  alike/different: 7/2: 1, 7/3: 3, 7/4: 15, 7/5: 17, 7/6: 15, 7/7: 8
+  by kind of page: recipes 29, baths 17, herbal 7, text only 4, pharmacy 2
+  places where all the alike words are different words: 8 of 59

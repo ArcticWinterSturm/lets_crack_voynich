@@ -1,0 +1,5 @@
+8 of 9: real 20 windows of 33419, 9 places | dealt anew: windows mean 8.8, 95 % of deals 1 to 19; places mean 4.9, 95 % of deals 1 to 9
+7 of 9: real 139 windows of 33419, 59 places | dealt anew: windows mean 82.2, 95 % of deals 52 to 111; places mean 34.7, 95 % of deals 25 to 44
+6 of 8: real 344 windows of 33626, 134 places | dealt anew: windows mean 213.8, 95 % of deals 170 to 256; places mean 87.1, 95 % of deals 72 to 101
+6 of 9: real 723 windows of 33419, 209 places | dealt anew: windows mean 478.1, 95 % of deals 405 to 544; places mean 154.2, 95 % of deals 135 to 172
+5 of 9: real 2569 windows of 33419, 563 places | dealt anew: windows mean 1963.2, 95 % of deals 1847 to 2071; places mean 482.6, 95 % of deals 459 to 513

@@ -1,0 +1,86 @@
+PART BUILT ON
+  ring 1: 10 groups, 21 signs
+    v s: s | a r: r | o d: o | l m: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o
+    o / r / s: exactly one in 9 of 10, two or more in 0, none in 1 (l m); dealt anew as many in 0.0244 (exactly 0.0253); dealt with no sign twice in a group: 0.0527
+    o / a / y: exactly one in 7 of 10; dealt anew as many in 0.1762 (exactly 0.1783)
+
+UNSEEN PARTS NAMED BY THE PROPOSAL
+  ring 3: 5 groups, 10 signs
+    o d: o | l o: o | y f: none | s y: s | v o: o
+    o / r / s: exactly one in 4 of 5, two or more in 0, none in 1 (y f); dealt anew as many in 0.3822 (exactly 0.3810); dealt with no sign twice in a group: 0.5923
+    o / a / y: exactly one in 5 of 5; dealt anew as many in 0.1275 (exactly 0.1270)
+  rings 1 and 3: 15 groups, 31 signs
+    v s: s | a r: r | o d: o | l m: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o | o d: o | l o: o | y f: none | s y: s | v o: o
+    o / r / s: exactly one in 13 of 15, two or more in 0, none in 2 (l m, y f); dealt anew as many in 0.0043 (exactly 0.0060); dealt with no sign twice in a group: 0.0244
+    o / a / y: exactly one in 12 of 15; dealt anew as many in 0.0175 (exactly 0.0185)
+  rings 1 and 3, vs ar as one group of four: 14 groups, 31 signs
+    v s a r: s r | o d: o | l m: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o | o d: o | l o: o | y f: none | s y: s | v o: o
+    o / r / s: exactly one in 11 of 14, two or more in 1, none in 2 (l m, y f); dealt anew as many in 0.0377; dealt with no sign twice in a group: 0.1151
+    o / a / y: exactly one in 12 of 14; dealt anew as many in 0.0073 (exactly 0.0070)
+  leaf, project reading: 14 groups, 33 signs
+    y o: o | s sh: s | y d o: o | f 169: none | x air d: none | sh y: none | f f: none | y o: o | d s f: s | c 172: none | x t: none | o 195 l: o | r t: r | o x p: o
+    o / r / s: exactly one in 8 of 14, two or more in 0, none in 6 (f 169, x air d, sh y, f f, c 172, x t); dealt anew as many in 0.1867 (exactly 0.1890); dealt with no sign twice in a group: not run
+    o / a / y: exactly one in 3 of 14; dealt anew as many in 0.9871
+  leaf, first six blocks as RemoteFox reads them: 6 groups, 13 signs
+    y o: o | s sh: s | y d o: o | f 169: none | x air: none | d sh: none
+    o / r / s: exactly one in 3 of 6, two or more in 0, none in 3 (f 169, x air, d sh); dealt anew as many in 0.7036 (exactly 0.6993); dealt with no sign twice in a group: 0.7833
+    o / a / y: exactly one in 0 of 6; dealt anew as many in 1.0000
+
+PARTS OF MY OWN CHOICE
+(a) the same two rings with the word breaks drawn otherwise
+  each different group once: 12 groups, 25 signs
+    v s: s | a r: r | o d: o | l m: none | f o: o | s y: s | v r: r | d o l: o | o k: o | l o: o | y f: none | v o: o
+    o / r / s: exactly one in 10 of 12, two or more in 0, none in 2 (l m, y f); dealt anew as many in 0.0295 (exactly 0.0293); dealt with no sign twice in a group: 0.0916
+    o / a / y: exactly one in 9 of 12; dealt anew as many in 0.0735 (exactly 0.0758)
+  the groups that hold no v (v is not written in the text of the book): 12 groups, 25 signs
+    a r: r | o d: o | l m: none | f o: o | s y: s | a r: r | d o l: o | o k: o | o d: o | l o: o | y f: none | s y: s
+    o / r / s: exactly one in 10 of 12, two or more in 0, none in 2 (l m, y f); dealt anew as many in 0.0279 (exactly 0.0293); dealt with no sign twice in a group: 0.0885
+    o / a / y: exactly one in 11 of 12; dealt anew as many in 0.0088 (exactly 0.0080)
+  project reading before 8 Oct (sa and the marks l y where saly is read now): 16 groups, 33 signs
+    v s: s | a r: r | o d: o | l m: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o | o d: o | l o: o | y f: none | s y: s | v o: o | l y: none
+    o / r / s: exactly one in 13 of 16, two or more in 0, none in 3 (l m, y f, l y); dealt anew as many in 0.0115 (exactly 0.0113); dealt with no sign twice in a group: 0.0411
+    o / a / y: exactly one in 13 of 16; dealt anew as many in 0.0118 (exactly 0.0113)
+  rings read as the loop of known fact 4 (the v that ends ring 3 with the v that begins ring 1): 16 groups, 33 signs
+    v s: s | a r: r | o d: o | l m: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o | o d: o | l o: o | y f: none | s y: s | v o: o | v v: none
+    o / r / s: exactly one in 13 of 16, two or more in 0, none in 3 (l m, y f, v v); dealt anew as many in 0.0115 (exactly 0.0113); dealt with no sign twice in a group: not run
+    o / a / y: exactly one in 12 of 16; dealt anew as many in 0.0301 (exactly 0.0289)
+  both of the last two: 17 groups, 35 signs
+    v s: s | a r: r | o d: o | l m: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o | o d: o | l o: o | y f: none | s y: s | v o: o | l y: none | v v: none
+    o / r / s: exactly one in 13 of 17, two or more in 0, none in 4 (l m, y f, l y, v v); dealt anew as many in 0.0186 (exactly 0.0183); dealt with no sign twice in a group: not run
+    o / a / y: exactly one in 13 of 17; dealt anew as many in 0.0177 (exactly 0.0183)
+  rings 1 and 3 as the transcription ZL stands, every space a break: 11 groups, 23 signs
+    o d: o | l g: none | f o: o | s y: s | a r: r | v r: r | d o l: o | o k: o | o d: o | l o: o | s y: s
+    o / r / s: exactly one in 10 of 11, two or more in 0, none in 1 (l g); dealt anew as many in 0.0123 (exactly 0.0143); dealt with no sign twice in a group: 0.0486
+    o / a / y: exactly one in 9 of 11; dealt anew as many in 0.0498 (exactly 0.0486)
+  rings 1 and 3 as the transcription ZL stands, only the sure space a break: 9 groups, 19 signs
+    o d: o | f o: o | s y: s | a r: r | d o l: o | o k: o | o d: o | l o: o | s y: s
+    o / r / s: exactly one in 9 of 9, two or more in 0, none in 0; dealt anew as many in 0.0078 (exactly 0.0083); dealt with no sign twice in a group: 0.0380
+    o / a / y: exactly one in 9 of 9; dealt anew as many in 0.0082 (exactly 0.0083)
+
+(b) ring 4 of the same wheel
+  runs of marks between words: o v l r m | d 170 c f s y l k x l r 171 a r o r? y t l s d y | x s l
+  sizes [5, 22, 3]; of two or three signs: x s l
+  neighbouring marks inside those runs, taken two by two (my cut, not the proposal's):
+  ring 4 neighbours, r? not counted as the hook: 27 groups, 54 signs
+    o v: o | v l: none | l r: r | r m: r | d 170: none | 170 c: none | c f: none | f s: s | s y: s | y l: none | l k: none | k x: none | x l: none | l r: r | r 171: r | 171 a: none | a r: r | r o: r o | o r?: o | r? y: none | y t: none | t l: none | l s: s | s d: s | d y: none | x s: s | s l: s
+    o / r / s: exactly one in 13 of 27, two or more in 1, none in 13; dealt anew as many in 0.3286; dealt with no sign twice in a group: 0.5292
+    o / a / y: exactly one in 10 of 27; dealt anew as many in 0.3644 (exactly 0.3610)
+  ring 4 neighbours, r? counted as r: 27 groups, 54 signs
+    o v: o | v l: none | l r: r | r m: r | d 170: none | 170 c: none | c f: none | f s: s | s y: s | y l: none | l k: none | k x: none | x l: none | l r: r | r 171: r | 171 a: none | a r: r | r o: r o | o r: o r | r y: r | y t: none | t l: none | l s: s | s d: s | d y: none | x s: s | s l: s
+    o / r / s: exactly one in 13 of 27, two or more in 2, none in 12; dealt anew as many in 0.4812; dealt with no sign twice in a group: 0.7118
+    o / a / y: exactly one in 10 of 27; dealt anew as many in 0.3587 (exactly 0.3610)
+
+(c) runs of two or three single signs elsewhere in the book
+  only the sure space (dot) is a break: 19 runs in lines that also hold a word, outside f57v; by kind of locus {'P': 15, 'C': 4}
+    f1r.7 sh s; f13r.2 s y; f18v.2 s g; f20v.8 d s; f21r.3 o l; f27r.10 s y; f30r.1 d o; f36r.5 s o r; f67r1.5 s o; f69v.2 ch y; f70r2.3 y s; f72r2.6 d r; f81v.6 l s; fRos.62 k r; f102v2.19 o l; f104r.45 l s; f105v.33 o l; f111v.18 o l r; f115v.38 o l r
+  book runs: 19 groups, 41 signs
+    sh s: s | s y: s | s g: s | d s: s | o l: o | s y: s | d o: o | s o r: s o r | s o: s o | ch y: none | y s: s | d r: r | l s: s | k r: r | o l: o | l s: s | o l: o | o l r: o r | o l r: o r
+    o / r / s: exactly one in 14 of 19, two or more in 4, none in 1 (ch y); dealt anew as many in 0.0127; dealt with no sign twice in a group: 0.0423
+    o / a / y: exactly one in 12 of 19; dealt anew as many in 0.0577 (exactly 0.0592)
+    commonest signs in them: [('s', 10), ('o', 8), ('l', 7), ('r', 5), ('y', 4), ('d', 3), ('sh', 1), ('g', 1), ('ch', 1), ('k', 1)]
+  dot and comma are breaks: 77 runs in lines that also hold a word, outside f57v; by kind of locus {'P': 72, 'C': 5}
+    f1r.7 sh s; f1v.1 o l; f5v.1 k o; f7v.3 o l; f11r.5 d y; f11r.6 d s y; f13r.2 s y; f13r.3 s y; f13v.4 o l s; f13v.8 d y; f15r.9 s y; f18v.2 s g; f20v.8 d s; f21r.3 o l; f23v.3 o l; f24v.1 o k; f27r.10 s y; f29v.12 s y; f30r.1 d o; f31v.8 o r; f36r.5 s o r; f36v.7 o s; f39v.4 o d; f42v.11 o t; f44v.9 l o; f50v.4 o l; f53r.8 o y; f54r.9 s s; f56r.10 y t; f56v.16 s o; f67r1.3 s o; f67r1.4 s o; f67r1.5 s o; f69v.2 ch y; f70r2.3 y s; f72r2.6 d r; f72v1.1 y s; f75v.42 o l; f78r.18 o l; f79v.22 r ch; f80r.12 l r; f81v.6 l s; f82r.18 l s; f82v.7 o l; f84v.21 y r; fRos.62 x k r; fRos.141 o l; f86v4.7 sh s; f86v6.28 d y; f87v.2 s cth; f88v.9 y s; f89r2.28 o r; f102r2.12 o l; f102r2.19 l y; f102r2.20 d o; f102v2.33 o s; f104r.4 o l; f104r.28 l s; f104r.45 l s; f104v.39 y 206; f105v.33 o l; f106r.38 sh o; f107v.44 o l; f108v.18 l s; f108v.31 r l; f111r.21 o r; f111v.18 o l r; f112r.19 o l; f113r.35 y sh s; f113v.29 a r ...
+  book runs: 77 groups, 161 signs
+    o / r / s: exactly one in 55 of 77, two or more in 14, none in 8 (d y, d y, y t, ch y, d y, l y, y 206, l y); dealt anew as many in 0.0000; dealt with no sign twice in a group: not run
+    o / a / y: exactly one in 59 of 77; dealt anew as many in 0.0000
+    commonest signs in them: [('o', 38), ('s', 31), ('l', 30), ('y', 21), ('r', 15), ('d', 9), ('sh', 4), ('k', 3), ('t', 2), ('ch', 2), ('a', 2), ('g', 1)]

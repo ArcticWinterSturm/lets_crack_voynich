@@ -1,0 +1,26 @@
+words of the book standing at least 3 times: 1435
+
+ring 4 singles: 30 signs, 13 covered by words of the book
+   [o] [v] lr [m] [aiin] [d] [170] [c] [f] sy [l] [k] [x] lr [171] aror [y] [t] ls dy [x] [s] [l]
+   same signs in random order: 11.9 covered on average, at least 13 in 0.389
+   every run that is a word: or 366, dy 245, sy 35, ory 14, ls 12, ry 11, lr 10, aror 6
+
+ring 3 marks: 15 signs, 7 covered by words of the book
+   odl oy [f] sy [k] [x] [v] [o] [sh] [172] [v]
+   same signs in random order: 5.6 covered on average, at least 7 in 0.292
+   every run that is a word: sy 35, lo 20, dl 18, yk 8, od 7, oy 6, odl 3
+
+ring 1 marks: 22 signs, 14 covered by words of the book
+   [v] [v] sar odl [m] [f] [o] [sh] sy ar [v] [r] dol ok
+   same signs in random order: 10.5 covered on average, at least 14 in 0.087
+   every run that is a word: ol 531, ar 331, dol 105, sar 69, sy 35, lo 20, dl 18, do 14, ok 7, od 7, olo 4, odl 3
+
+leaf column: 34 signs, 13 covered by words of the book
+   [y] os shy do [f] [169] [x] [air] dshy [f] [f] [y] od [s] [f] [c] [172] [x] [t] [o] [195] lr [t] [o] [x] [p] [d]
+   same signs in random order: 11.4 covered on average, at least 13 in 0.329
+   every run that is a word: shy 94, os 24, do 14, lr 10, dshy 8, od 7, yd 3
+
+loop: ring 3 then ring 1: 37 signs, 21 covered by words of the book
+   odl oy [f] sy [k] [x] [v] [o] [sh] [172] [v] [v] [v] sar odl [m] [f] [o] [sh] sy ar [v] [r] dol ok
+   same signs in random order: 16.2 covered on average, at least 21 in 0.057
+   every run that is a word: ol 531, ar 331, dol 105, sar 69, sy 35, lo 20, dl 18, do 14, yk 8, od 7, ok 7, oy 6, olo 4, odl 3

@@ -1,0 +1,35 @@
+== 1. do the pairs name one position of the two discs? ==
+ring 3, first on ring 4 under second on row: 5 usable pairs of 5; best turn 99.25 degrees clockwise holds 4: l-o y-f s-y v-o
+    dealt wheels: mean best 3.30, at least 4 in 0.314
+ring 3, first on row over second on ring 4: 4 usable pairs of 5; best turn 10.75 degrees clockwise holds 2: l-o y-f
+    dealt wheels: mean best 2.38, at least 2 in 0.997
+ring 1, first on ring 4 under second on row: 8 usable pairs of 11; best turn 283.50 degrees clockwise holds 5: o-d l-m s-y v-r o-l
+    dealt wheels: mean best 3.99, at least 5 in 0.186
+ring 1, first on row over second on ring 4: 8 usable pairs of 11; best turn 315.00 degrees clockwise holds 4: v-s o-d f-o d-o
+    dealt wheels: mean best 3.94, at least 4 in 0.790
+rings 1 and 3, first on ring 4 under second on row: 11 usable pairs of 14; best turn 283.50 degrees clockwise holds 5: o-d s-y l-m v-r o-l
+    dealt wheels: mean best 4.97, at least 5 in 0.774
+rings 1 and 3, first on row over second on ring 4: 11 usable pairs of 14; best turn 212.00 degrees clockwise holds 4: l-o v-o v-s o-l
+    dealt wheels: mean best 4.55, at least 4 in 0.983
+
+== 2. do the marks of ring 3 follow the order of the single signs of ring 4? ==
+ring 3 marks (15) against ring 4 singles (30): longest common subsequence 8: o d l o y s y x
+    same marks in random order: mean 7.00, at least 8 in 0.265
+ring 1 marks (22) against ring 4 singles (30): longest common subsequence 9: v l m f s y r d l
+    same marks in random order: mean 8.71, at least 9 in 0.573
+leaf column (34) against ring 4 singles (30): longest common subsequence 9: o d f y x l r t x
+    same marks in random order: mean 10.00, at least 9 in 0.952
+
+== 3. does ring 4 bring the signs in the order of the row? ==
+ring 4 singles: row places in order of first standing: 1 5 2 4 8 3 13 16 9 15 7 6 14 12 11
+    rank correlation with the row order +0.64; first standings in random order at least as high in 0.007
+    the same row of signs shuffled with its repeats: mean +0.19, at least as high in 0.021
+ring 3 marks: row places in order of first standing: 1 3 2 15 9 7 6 5 17
+    rank correlation with the row order +0.65; first standings in random order at least as high in 0.043
+    the same row of signs shuffled with its repeats: mean +0.10, at least as high in 0.043
+ring 1 marks: row places in order of first standing: 5 1 3 2 8 9 15 4 7
+    rank correlation with the row order +0.52; first standings in random order at least as high in 0.078
+    the same row of signs shuffled with its repeats: mean +0.33, at least as high in 0.317
+leaf column: row places in order of first standing: 15 1 3 9 10 6 16 17 11 2 4
+    rank correlation with the row order +0.06; first standings in random order at least as high in 0.429
+    the same row of signs shuffled with its repeats: mean +0.17, at least as high in 0.663
