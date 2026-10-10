@@ -4773,3 +4773,13 @@ Otázka RemoteFox 10. 10. 2026 ráno: kolo se při šifrování točí, klíčem
 - tytéž texty, stav posouvá jen první písmeno, 10 % chyb: šev 0,332 až 1,171, slovo před 0,040 až 0,302
 - tytéž texty, stav mění celé slovo (bloky osmi podle četnosti), 10 % chyb: šev 0,000, slovo před 0,019 až 0,169, označení navíc 0,010 až 0,101 (rozdaná 0,000 až 0,021; u každého textu aspoň čtyřikrát víc)
 - → označení stavem v rukopisu nepřidá nic; klíč „poslední znak předchozího slova“ sám slova ve větu neskládá. Test najde jen část vazby jazyka a nevidí stav mimo text, víc slov za jednu věc ani přeházení v řádku
+
+### Úklid obou stránek o kole (bez skriptu; voynich-e1)
+
+Pokyny RemoteFox 10. 10. 2026 dopoledne: pokusy mají mít nadpisy a odkazy; co je na stránce analýzy, na to pracovní stránka jen odkazuje; nový oddíl o značkách sloučit. Není to měření, řádek FAKTA k tomu není.
+
+- pokusy 1 až 23 na pracovní stránce spojení: nadpis `#### Pokus N: název`, seznam s odkazy na začátku „Pokusů“, zmínky „pokus N“ vedou na kotvu (32 na pracovní stránce, 4 na stránce analýzy, 6 v `ZMENY.md`)
+- „Je kolo tabulka švu?“ přestěhováno na stránku analýzy pod „Značky a slovo jako příklad pravidla“ jako „Sousední položky kola jako šev“; na pracovní stránce zůstal nadpis s odkazem
+- pokus 20 zkrácen na tabulku vnitřního kola a zkoušené polohy; obrázek prázdných pásů v pokusu 18 a obrázek háčků v teorii 3 nahrazeny odkazem
+- → text nálezů a čísla beze změny; stěhovalo se a mazalo jen to, co stálo dvakrát
+

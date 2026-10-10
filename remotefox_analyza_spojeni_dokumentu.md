@@ -438,9 +438,7 @@ RemoteFox, 10. 10. 2026: „Je možné, že nám jedno dešifrovací kolo chybí
 
 > ?? **RemoteFox, hypotéza (10. 10. 2026):** Jedno kolo pomůcky nám chybí. Mezery mezi prstenci se znaky jsou místo, kam patřilo.
 
-![Kolo f57v se třemi prázdnými pásy podbarvenými žlutě; vedle něj šířky sedmi pásů od okraje ke středu](images/teorie/f57v_prazdne_pasy.jpg)
-
-Co je na skenu:
+Co je na skenu (obrázek pásů a jejich šířek je na stránce analýzy, [Kolo jako dvě kola po dvou pásech](remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech)):
 
 - **Kolo je sedm pásů skoro stejné šířky a psaný je každý druhý.** Osm kružnic má jeden střed (na šest bodů skenu). Prázdné pásy jsou široké 78, 90 a 97 bodů, psané 86, 100, 103 a 112: do každého prázdného by se vešel další řádek písma.
 - **Řada sedmnácti má prázdný pás z obou stran.** Třetí prázdný pás leží mezi třetím a čtvrtým prstencem.
@@ -536,26 +534,7 @@ Zdroj: Aloys Meister, *Die Geheimschrift im Dienste der päpstlichen Kurie von i
 
 #### Pokus 20: Dvě kola po dvou pásech
 
-RemoteFox, 10. 10. 2026, nad kresbou dole na listu f66r. Nejdřív: „Pro chybějící kolo mluví ten obrázek dole naproti. Je to ležící člověk a u něj dvě kola a nějaký hrnec nebo něco.“ A hned potom:
-
-> ?? **RemoteFox, hypotéza (10. 10. 2026):** „To jsou dvě kola. Říkají, že kolo, které analyzujeme, se má rozložit na dvě kola, dva pásy po dvou. Ne na pět nebo čtyři, jak jsem to dělal já do teď. Dává to i smysl, abeceda je tam dvakrát: čtyřikrát v kruhu 2 a jednou v kruhu 4. Nemá smysl posouvat cokoliv dalšího. A jeden ten kruh je menší než druhý.“
-
-![Kolo f57v rozdělené na dvě kola: vnější s prvním prstencem a řadou, vnitřní se třetím a čtvrtým prstencem a středem; vedle kresba z listu f66r](images/teorie/f57v_dve_kola.jpg)
-
-![Levý dolní roh listu f66r: ležící postava, vlevo od ní menší a větší kruh a válcová nádoba, nad ní čtyři slova písmem knihy a vlevo slova jiným písmem](images/teorie/f66r_kresba_dole.jpg)
-
-Kresba:
-
-- **Je to jediná kresba na straně, která znaky kola používá.** Ležící postava, vlevo od ní dva kruhy a pod nimi válcová nádoba. Stejně ji popisuje poznámka v přepisu: „two circles and a cylinder“.
-- **Kruhy jsou dva a nejsou stejné.** Menší má tenký obrys a uvnitř tečky, větší silný obrys a uvnitř čárky. Nádoba je široká jako větší kruh a hrdlo má vybarvené okrově.
-- **Nad postavou stojí čtyři slova písmem knihy** (`otcheo,daiin chty ykees,cheg`) **a vlevo pár slov jiným písmem.** Co říkají, nevím. Poznámka v přepisu má u postavy „dead?“ a nápis vede jako jinou ruku a jinou abecedu. Z literatury si pamatuju, že se ten nápis čte německy a kresba se vykládá jako nemocná nebo mrtvá žena s jídlem; to jsem neověřovala.
-
-Co na kole sedí:
-
-- **Velikost.** Menší kruh kresby má 0,71 průměru většího. Když se kolo rozdělí v prázdném pásu mezi třetím prstencem a řadou, má vnitřní kolo 0,66 až 0,74 vnějšího, středem pásu 0,70. Řez v pásu blíž ke středu by dal 0,51 až 0,57, řez u okraje 0,82 až 0,90. Kresba je malá (kruhy měří 51 a 72 bodů skenu), takže jeden bod dělá skoro dvě setiny.
-- **Každé kolo má jeden pás znaků a jeden pás slov.** Vnější: řada sedmnácti čtyřikrát (68 znaků) a první prstenec (51 položek). Vnitřní: čtvrtý prstenec, kde stojí znaky řady jednou (35 položek; z 17 míst řady má znak patnácti), a třetí prstenec (31 položek).
-- **Řez vede prostředním ze tří prázdných pásů.** Zbylé dva leží uvnitř kol, mezi jejich pásem znaků a pásem slov ([pokus 18](#pokus-18-prazdne-pasy-mezi-prstenci)).
-- **Stejně je stavěný Albertiho kotouč i kotouč kurie:** velké kolo pevné, malé otočné ([pokus 19](#pokus-19-dve-dolozene-pomucky-ktere-druhe-kolo-nepotrebuji)).
+RemoteFox, 10. 10. 2026, nad kresbou dole na listu f66r: „Pro chybějící kolo mluví ten obrázek dole naproti. Je to ležící člověk a u něj dvě kola a nějaký hrnec nebo něco.“ Hned potom ji přečetl jako pokyn, že se kolo má rozložit na dvě kola po dvou pásech. Hypotéza jeho slovy, kresba, obrázek řezu, velikosti kruhů a co na kole sedí, jsou na stránce analýzy: [Kolo jako dvě kola po dvou pásech](remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech). Tady zůstává, co z toho plyne pro pokusy a co jsem zkusila.
 
 Co z toho plyne:
 
@@ -974,40 +953,7 @@ Nevyjde nic čitelného ani pravidelného, u žádného ze sedmi slov, kde to jd
 
 ### Je kolo tabulka švu?
 
-> !! **RemoteFox, 8. 10. večer**, poté co jsem mu šev ukázala na třech slovech za sebou: „Dobře, a teď se podívej na ten kruh a viď tam ty pravidla. To, co popisuješ, je, že někde je nějaká ne úplně deterministická tabulka, a já říkám, že to kolo je ta tabulka.“
-
-Šev je jediná vazba mezi sousedními slovy na řádku: poslední znak slova ovlivňuje, kterým znakem začne další. Tady beru kolo jako tabulku, která to říká: položka kola a položka vedle ní jsou „konec“ a „začátek dalšího“. Výpis je `data/f57v_seam_on_wheel_run.txt`, dělá ho `scripts/f57v_seam_on_wheel.py`.
-
-**Tři ze čtyř nejsilnějších švů textu stojí na kole jako sousedé.** V textu podoby B (20 606 dvojic slov vedle sebe) jsou nejsilnější `s` → `a` (6,1krát častěji než náhodou), `o` → `l` (5,0krát), `r` → `a` (3,4krát) a `l` → `k` (3,0krát). Na kole po směru hodin stojí `vs` `ar`, `o` `l` (šestkrát, i jako `o` `lkeeol`), `l` `k` a `dal` `karody`. `r` → `a` na kole nestojí: dvojice, kterou přepis čte ve čtvrtém prstenci `r` `a`, je znak s otazníkem a `y` ([Geometrie kola](#geometrie-kola)). Do opravy čtení večer 8. 10. jsem ji počítala a psala tu „čtyři“.
-
-![Kolo f57v s vyznačenými sousedními položkami, které jsou silný šev textu](images/teorie/f57v_svy_na_kole.jpg)
-
-Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou dvě položky vedle sebe, šipka uvnitř prstence ukazuje směr čtení, vpravo je k té barvě šev s příkladem dvou slov z textu. Tři slova, na kterých jsem šev ukazovala (`dol kchody qokeody`, řádek 57 listu f66r): první šev, `l` → `k`, je na kole dvakrát; druhý, `y` → `q`, na kole není.
-
-**Čte se to po obvodu po směru hodin, ne jinak.** Z 93 dvojic sousedních položek po směru hodin je 13 silných švů (aspoň dvakrát častějších než náhodou) a 11 jde proti (nejvýš polovina). Proti směru hodin je to 6 silných a 24 proti, po paprsku ven 4 a 23, po paprsku dovnitř 3 a 20. Stejně to vyjde ve všech šesti podobách textu a i proti textu ruky 1, která kolo psala (7 silných a 7 proti po směru hodin, 2 a 20 proti směru). Kdyby kolo byla tabulka, jezdilo by se po ní prstem po směru hodin.
-
-**Kolo čtené jako tabulka, po směru hodin, všechny prstence:**
-
-| konec | na kole začíná další položka na | v textu začíná další slovo na (podíl, %) | švů textu s tím koncem, jejichž dvojice na kole stojí |
-|---|---|---|---|
-| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,0 % |
-| `n` | `d` 2×, `o` 2×, `v` 1×, `k` 1×, `a` 1× | `o` 34, `ch` 27, `sh` 14, `q` 7, `a` 6, `y` 5 | 43,6 % |
-| `r` | `o` 7×, `v` 4×, `d` 2×, `y` 2×, `s` 1×, `sh` 1×, `m` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 48,9 % |
-| `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `g` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,8 % |
-| `o` | `l` 6×, `d` 2×, `r` 2×, `v` 2×, `f` 1×, `k` 1×, `t` 1× | `l` 31, `r` 10, `d` 9, `q` 8, `o` 8, `k` 8 | 61,0 % |
-| `s` | `o` 5×, `y` 3×, `l` 2×, `v` 1×, `a` 1×, `s` 1×, `d` 1× | `a` 43, `o` 24, `ch` 11, `sh` 8, `q` 4, `y` 3 | 75,4 % |
-| `d` | `r` 4×, `o` 2×, `s` 1×, `l` 1×, `y` 1× | `q` 25, `o` 21, `ch` 11, `a` 10, `l` 9, `y` 9 | 41,8 % |
-
-- Po `o` a `s` říká kolo totéž co text: po `o` přijde `l`, `d` nebo `r`, po `s` `o` a `a` (dvojici na kole má 61 % a 75 % švů s těmi konci). Po `r` má kolo hlavně `o`; `a`, které v textu po `r` přijde ve čtvrtině případů, na kole po `r` není.
-- Tabulka není deterministická stejným způsobem jako šev: `l` stojí na čtvrtém prstenci pětkrát a pokaždé má za sebou něco jiného. Co přijde, by pak určovalo místo, kde zrovna prst je.
-
-**Co na kole chybí.** Nejčastější šev vůbec, `y` → `q` (2 999 dvojic), na kole není, `n` → `ch` taky ne, a po opravě čtení ani `r` → `a` (738 dvojic). Kolo má jediné `q` (`qokar`, za `daram`) a jediné slovo na `ch` (`chedaiin`), kdežto v textu začíná na `q` 18,6 % slov a na `ch` 16,1 %. Ze všech švů textu má dvojici na kole 53,9 %. Kolo tedy může být nejvýš ta část tabulky, která nedává `q-` a `ch-`.
-
-**Co proti tomu.**
-
-- Text napsaný do kruhu písařem, který píše se švem, ukáže šev po směru hodin sám, bez jakékoli tabulky. Rozhodly by značky, které nejsou slova, a právě u nich (`o` `l`, `o` `r`, `r` `a`, `l` `k`, `d` `y`) jsou to zároveň dvojice běžné uvnitř slov (I74).
-- Postup „najdi znak na prstenci a jdi o krok dál“ se na textu měřil v noci a u rukou 2, 3 a 5 vidět není (I75, I80); u ruky 1 je textu málo.
-- Proti stejně velkému kolu s položkami rozdanými znovu jsem to neporovnávala; je to pohled, ne test.
+Přestěhováno na stránku analýzy kola a sloučeno s tím, jak se čtou skupiny značek: [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla), část [Sousední položky kola jako šev](remotefox_analyza_kola.md#sousedni-polozky-kola-jako-sev). Co se stane, když se poslední znak předchozího slova vezme jako klíč a text se jím dešifruje, je [pokus 23](#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola).
 
 ### Geometrie kola
 
@@ -1283,7 +1229,7 @@ Agent pustil totéž hledání na kontrolní listy a kola a prošel skript ([poz
 - **Na náhodném listu najde hledání stejně vzácnou shodu ve 4,3 % případů** (2,5 až 7,3 %). To nahrazuje můj odhad „asi jedna ku deseti“.
 - **Dvě z osmi shod stojí na dvojím čtení jednoho tvaru.** Položky čtvrtého prstence na 70° (čtu `r`, sedí na `rary`) a na 24° (čtu `s`, sedí na `salf`) jsou na skenu týž háček. Při jednom čtení sedí 7 slov z 15 a vzácnost je 0,5 až 0,8 %; nejlepší shoda náhodného listu má medián 0,49 %.
 
-![Znaky kola, které přepis čte r nebo s: čtvrtý prstenec, řada a značky prstenců 1 a 3](images/teorie/f57v_hacky_r_s.jpg)
+Výřezy všech těch háčků vedle sebe jsou na stránce analýzy: [Sloupec slov jde po čtvrtém prstenci](remotefox_analyza_kola.md#sloupec-slov-jde-po-ctvrtem-prstenci).
 
 - **Chyba v kódu není,** zasazenou shodu hledání najde od osmi slov z patnácti.
 - **Co pro nález mluví dál:** náhodné listy mají svou nejlepší shodu v řádcích nebo ve sloupci znaků, ve sloupci slov žádný. Kdyby sloupec slov byl řečen předem, bylo by to 0,3 až 0,5 %; řečen předem nebyl.
