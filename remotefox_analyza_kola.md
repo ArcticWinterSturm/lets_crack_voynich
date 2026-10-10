@@ -309,6 +309,66 @@ Co s tím jde udělat, zatím bez měření:
 - **Jsou to dvě různá pravidla,** ne dva příklady jednoho.
 - **Je to náhoda dvou míst.** Dvě slova na rozhodnutí nestačí; proto je u čtvrté hypotézy test přes všechny skupiny značek v obou prstencích ([výš](#dva-priklady-pravidla)).
 
+### Značky a slovo jako příklad pravidla
+
+> ?? **RemoteFox, 10. 10. 2026:** „To kolo, jeho struktura a nastavení musí být přímo vidět v té statistice, ne? To, jak poslední znak ovlivňuje další slovo, by doslova mělo jít vidět jako tabulka.“ A ke skupinám značek: „Možná je něco z toho před? Možná naopak? Možná je pár výčet znaků, co ve skutečnosti říkají, že se s nima nic nedělá? Co když už to tam je, jen to neumíme přečíst.“
+
+![Tabulka švu: řádek je poslední znak slova, sloupec začátek, první znak a koncovka slova za ním; červeně častěji, modře řidčeji než jinde](images/teorie/sev_jako_tabulka.png)
+
+Tabulka z textu. Řádek je poslední znak slova, sloupec věc slova za ním, číslo říká, kolikrát častěji než jinde tam stojí. O začátku dalšího slova říká konec hodně, o jeho koncovce skoro nic.
+
+**Skupina značek a slovo za ní je příklad téhle tabulky.** Poslední značka skupiny se čte jako konec toho, co už je napsané, a slovo za ní má ten začátek, jaký text po takovém konci dává nejčastěji:
+
+| na kole | pravidlo z tabulky | v textu |
+|---|---|---|
+| `a r` `opaiin`, `v r` `okeey`, `vs ar` `okees` | po `-r` před `k` a `p` se dává `o` | 58 a 59 % |
+| `s y` `daiir` | po `-y` před `a` se dává `d` | 72 %, u ruky 1 85 % |
+| `s y` `chedaiin` | po `-y` před `ch` nic | 93 % |
+| `l o` `lkeeol`, `f o` `rkedam` | po `-o` před `l` a `r` nic | 87 a 85 % |
+| `d o l` `shkeal`, `o k` `sher` | po `-l` a `-k` před `ch` nic | 95 a 98 % |
+| `vo` `tchor` | po `-o` před `k` nic | 58 % |
+
+- **Sedí 12 skupin ze 14,** u ruky 1, která kolo psala, 11 ze 13 (skupiny, pro které má text aspoň pět dvojic). Nesedí `o d` `okeeod` (text dává po `-d` před `k` radši `qo`, 44 % proti 30 %) a `sh` `kedar`.
+- **Pravidlo platí po značce, ne po slově.** V prvním prstenci má slovo po značce správný začátek 8krát z 8, slovo po slově 8krát z 19. První prstenec tedy není souvislý text; značka je místo, kde se říká „po tomhle konci“. Ve třetím prstenci je rozdíl menší (po značce 4 ze 6, po slově 6 z 9).
+- **Ne o krok dřív a ne pozpátku.** Konec vzatý z položky o dvě zpátky sedí v prvním prstenci 5krát z 12, z položky za slovem (čtení proti směru hodin) jednou ze 6.
+- **Znak před řádkem na f66r takhle nefunguje:** první slovo řádku má začátek podle znaku před sebou jen u 8 řádků z 21.
+
+Ostatní čtení skupiny, která jsme zkusili:
+
+| čtení | sedí |
+|---|---|
+| první značka je konec, místo poslední | 4 z 9 |
+| značky patří ke slovu před sebou (jsou jeho rám, nebo to, co po něm následuje) | 0 z 12 a 1 z 5 |
+| značky nejsou nic a rozhoduje konec slova před skupinou | 12 z 18; takhle sedí i `shes` `o d` `okeeod` (po `-s` před `k` je `o`) |
+| značky jsou rám slova za sebou (začíná první, končí poslední) | jen `o d` `okeeod` |
+| značky jsou výčet znaků, po kterých se nic nepřidává | ne: po znacích značek stojí slovo bez začátku asi tak často jako po jiných |
+
+**Dvojice sama je dvojice ze švu, jen pořadí na kole není vždy pořadí ve švu.** Šest dvojic se v textu potkává přes mezeru dvakrát až třikrát častěji než náhodou; tři tak, jak stojí, tři obráceně. V každé je jeden znak z `o`, `y`, `a` a jeden z ostatních.
+
+| dvojice na kole | v textu přes mezeru |
+|---|---|
+| `o d` | `-o` a za ním `d-`: 2,4krát |
+| `s y` | `-s` a za ním `y-`: 1,9krát |
+| `o k` | `-o` a za ním `k-`: 2,0krát |
+| `l o` | obráceně, `-o` a za ním `l-`: 3,0krát |
+| `a r` | obráceně, `-r` a za ním `a-`: 3,1krát |
+| `f o` | obráceně, `-o` a za ním `p-`: 2,0krát |
+
+**Od statistiky ke kolu.** 35 nejsilnějších pravidel textu (aspoň sto dvojic, jeden začátek aspoň v 55 % z nich) jsem hledala na prstencích 1, 3 a 4. 14 z nich tam místo má, dohromady 27 míst, a 22 z těch míst nese začátek pravidla:
+
+- po `-y` před `a` je `d`: `y` `daiir`, `okeey` `daram`, `y` `dar`
+- po `-n` před `k` je `o`: `daiin` `otey`, `aiin` `otal`
+- po `-r` před `k` je `o`: `ar` `okees`, `daiir` `otey`, `r` `okeey`, `qokar` `okal`, `teodar` `otodal`
+- po `-l` před `y` je `d`: `shkeal` `dydas`; po `-o` před `a` je `d`: `daro` `daiin`
+
+Co na kole místo nemá (21 pravidel): že se před `ch` po `-n`, `-r`, `-s` a `-o` nedává nic, že se před `l` a `r` po `-n`, `-r` a `-l` dává `o`, a všechno s `qo`. Kolo má jediné slovo na `q`.
+
+Jak to čtu (výklad, ne měření): prstence 1 a 3 jsou seznam zápisů „konec toho, co už stojí“ a „další slovo v podobě, jakou po tom konci dostane“. Začátek slova (`o`, `d`, `qo`, nic) je lepidlo mezi dvěma slovy, ne část zprávy.
+
+Meze: osmnáct skupin; je to pohled, které čtení sedí, ne test proti náhodě; kolo podle našeho čtení; `f` se bere jako `p`, `sh` jako `ch`, `t` jako `k`. Podrobně: [zápis](ZNACKY.md#je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte), I90.
+
+**Soubory:** `scripts/f57v_mark_readings.py`, `data/f57v_mark_readings_run.txt`, obrázek `scripts/seam_table_figure.py`, `data/seam_table_figure_run.txt`
+
 ### Směr čtení
 
 Ověření [hypotézy 3](#hypotezy-k-overeni), že se text prstenců 1 a 3 čte zprava doleva. Změřil agent.
@@ -1238,7 +1298,7 @@ Seznam věcí, které si RemoteFox o kole myslí a které zatím nikdo nezměři
 | 2 | **`dairal` vně kruhu znamená něco jako „start“.** | Kde stojí zbylé čtyři výskyty slova `dairal` v rukopisu: jestli na začátku řádku, odstavce nebo stránky častěji, než by vyšlo náhodou. Na f66r stojí v textu, ne ve sloupcích. | ověřeno, nerozhodnuto: [kde stojí `dairal`](#kde-stoji-dairal) |
 | 3 | **Text prstenců 1 a 3 se možná čte zprava doleva.** | Slova obou prstenců rozložit na začátek, jádro a koncovku jednou popředu a jednou pozpátku a porovnat, kolik jich dá platný tvar. A totéž u skupin značek: jestli pozpátku sedí na sousední slova líp než popředu. | ověřeno: zprava doleva se nečtou, ani písmena, ani položky: [směr čtení](#smer-cteni) |
 | 4 | **První čtvrtina třetího prstence je zápis rewrite rule se dvěma příklady:** `o d` `okeeod` a `l o` `lkeeol`, tedy `o` + `kee` + `od` a `l` + `kee` + `ol`. | Projít všechny skupiny značek v obou prstencích a spočítat, kolikrát značky sedí na kraje slova za nimi; proti tomu tytéž značky rozházené mezi slova náhodně. Zatím známo: sedí to právě u těchhle dvou. Otevřené: `o d` jsou poslední dva znaky slova `okeeod` v tom pořadí, jak stojí, kdežto `l o` jsou poslední dva znaky slova `lkeeol` obráceně ([poznámka](#poznamka-k-hypotezam-3-a-4-jeden-priklad-sedi-popredu-druhy-pozpatku)). | ověřeno: dva příklady jsou na kole jediné, dvojčata v knize mají jen po sloučení `k` a `t`, jinde na kole pravidlo neplatí: [dva příklady pravidla](#dva-priklady-pravidla) |
-| 5 | **Prstence 1 a 3 jsou návod, jak se staví šev,** tedy jak poslední znak slova určí začátek dalšího. | Dvojice značek vzít jako dvojici „poslední znak, první znak“ a podívat se do tabulky švu z textu rukopisu, jestli jsou to dvojice, které text u sebe má nápadně často nebo nápadně zřídka. Částečně zkoušeno jinou cestou ([zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)). | neměřeno v téhle podobě |
+| 5 | **Prstence 1 a 3 jsou návod, jak se staví šev,** tedy jak poslední znak slova určí začátek dalšího. | Dvojice značek vzít jako dvojici „poslední znak, první znak“ a podívat se do tabulky švu z textu rukopisu, jestli jsou to dvojice, které text u sebe má nápadně často nebo nápadně zřídka. Částečně zkoušeno jinou cestou ([zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)). | změřeno 10. 10.: poslední značka skupiny jako konec a slovo za ní sedí na tabulku švu u 12 skupin ze 14; šest dvojic je samo dvojicí ze švu, tři v pořadí a tři obráceně: [značky a slovo jako příklad pravidla](#znacky-a-slovo-jako-priklad-pravidla), I90 |
 | 6 | **Střed říká, kdy použít které pravidlo.** Je rozdělený na čtvrtiny stejně jako řada, která je čtyřikrát dokola. Postavy na sebe ukazují a říkají něco o čtvrtinách, něco jako „když jsi tady, použij tuhle část“ nebo „v dalším kroku tuhle“. Některé mají dvě ruce, jiné jednu. | Poloha se změřit dá a sedí zhruba: čtyři nápisy psané paprskem od středu leží na 57°, 135°, 224° a 334°, čtyři opakování řady začínají na 46°, 135°, 220° a 309° (rozdíl 11°, 0°, 4° a 25°). V každé výseči mezi paprsky je jedna postava. Ruce jsou popsané [u středu](#ruce-postav-a-hranice-ctvrtin): horní a dolní postava mají dvě, levá a pravá jednu, a všech šest rukou končí u hranic čtvrtin. Zbývá: jestli počet rukou určuje, který prstenec se použije (dvě ruce, druhý prstenec?), a podívat se, jestli se text prstenců 1 a 3 liší čtvrtinu od čtvrtiny tak, aby to dávalo čtyři sady pravidel. Řada sama se mezi čtvrtinami liší jen devátým místem (`f`, `f`, `p`, `p`). | poloha a ruce popsány; střed čtený jako přechodový graf je [u středu](#prechodovy-graf-stredu); zbytek ne |
 | 7 | **Přechody v textu téhož písaře jdou najít na kolech.** Až budou vedle sebe všechny začátky slov, všechny kořeny a všechny koncovky, možná v nich budou vidět rewrite rules a to, které pravidlo co kam na kole přehodí. | Projet výstup téhož písaře (podle hlavičky přepisu psala kolo ruka 1, list f66r ruka 5) a udělat statistiku přechodů: co za čím následuje, začátek, kořen a koncovka uvnitř slova a konec slova proti začátku dalšího. Pak vypsat všechny začátky, všechny kořeny a všechny koncovky a položit je vedle prstenců kola, aby se na to dalo dívat. Nakonec hledat, která pravidla by ty přechody dala a kam by které pravidlo na kole vedlo. | podklad k dívání je hotový: [přechody vedle kola](docs/pozorovani/spojeni_prechody.md); úhlopříčka v pořadí řady v nich není, u čtvrtého prstence test nevidí ([zápis](ZNACKY.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole), I74) |
 | 8 | **Slova přechodového grafu středu, a ideálně celé čtvrtiny kola, jdou podrtit statistikou.** | Vzít osm nápisů středu (přechody [grafu](#prechodovy-graf-stredu)) a všechny položky každé čtvrtiny a hledat, čím se čtvrtiny a přechody od sebe liší: začátky, kořeny a koncovky slov, zásoba znaků, které značky kde stojí; proti týmž položkám rozdaným mezi čtvrtiny náhodně. Co už je známo: ze slov středu stojí 7 z 9 v celé knize jen tady ([slova kola](#slova-ktera-jsou-jen-tady)); čtení „v téhle čtvrtině přidej koncovku“ jako celek od náhody rozeznat nešlo (62 slov na čtyři čtvrtiny, náhodné rozdání dá stejně silný vzor ve 22 až 32 % případů), jen první čtvrtina vyčnívá slovy na `-s` ([zápis](ZNACKY.md#dvojice-a-slovo-jako-ukazka-prepisovaciho-pravidla-okeeod-a-lkeeol), rychlý počet bez skriptu). | změřeno, nic: čtvrtiny se neliší víc, než unese sedm zkoušených rysů, a nápisy středu se slovům svých čtvrtin nepodobají víc než cizím ([zápis](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73) |

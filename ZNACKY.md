@@ -1692,6 +1692,37 @@ Jak to číst: první řádek je to, co se zkouší, a vychází. Druhý říká
 
 **Soubory:** `scripts/f57v_marks_seam.py`, `data/f57v_marks_seam_run.txt`, FAKTA I38
 
+#### Je skupina značek se slovem příklad pravidla švu, a jak se skupina čte?
+
+Zadání RemoteFox (10. 10. 2026): tabulka švu je daná a kolo je šifrovací pomůcka; napasovat tabulku na kolo. A ke skupinám značek: „Možná je něco z toho před? Možná naopak? Možná je pár výčet znaků, co ve skutečnosti říkají, že se s nima nic nedělá? Co když už to tam je, jen to neumíme přečíst.“ Navazuje na [I38](#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), kde se měřil jen první znak slova za značkou. Tady se slovo za skupinou rozloží na začátek a zbytek a hledá se v textu, jaký začátek má slovo po daném konci před daným prvním znakem zbytku. Třináct čtení skupiny (A až M v docstringu skriptu), osmnáct skupin prstenců 1 a 3. K tomu čtení A pro každé slovo prstenců 1, 3 a 4 (konec z položky před ním, o dvě před ním a za ním), pro list f66r (znak před řádkem a první slovo řádku), a opačný směr: nejsilnější pravidla textu a místa kola, kde stojí slovo v téže poloze. Bucket korpus, ruce 1, 2 a 3 dohromady a ruka 1.
+
+**Výsledek:** **slabé (pohled bez nuly), ale souhlasné: poslední značka skupiny čtená jako konec předchozího slova dává slovu za skupinou ten začátek, který text po takovém konci píše nejčastěji, u 12 skupin ze 14 (ruka 1: 11 ze 13). V prvním prstenci to platí po značce 8krát z 8 a po slově 8krát z 19. Čtení „první značka“, „značky patří ke slovu před sebou“, „rám slova“ a „výčet znaků, po kterých se nic nepřidává“ nesedí.**
+
+| čtení | ruce 1, 2 a 3 | ruka 1 |
+|---|---|---|
+| A: poslední značka je konec, slovo za skupinou má nejčastější začátek | 12 ze 14 | 11 ze 13 |
+| B: totéž s první značkou | 4 z 9 | 4 z 9 |
+| C: značky nic neznamenají, rozhoduje konec slova před skupinou | 12 z 18 | 9 z 18 |
+| D: dvojice je sama šev, první značka konec a druhá začátek | 5 ze 7 (`o d` 2,4krát, `s y` 1,9krát, `o k` 2,0krát) | 3 ze 4 |
+| E: totéž obráceně | 3 z 5 (`o` → `l` 3,0krát, `r` → `a` 3,1krát, `o` → `p` 2,0krát) | 4 z 5 |
+| F a G: dvojice stojí u sebe uvnitř slov, v pořadí a obráceně | 2 z 5 a 5 z 9 | 4 ze 7 a 7 z 10 |
+| H: slovo před skupinou končí, první značka začíná další | 1 z 5 | 1 z 5 |
+| I: poslední značka končí, první znak slova za ní začíná | 5 ze 7 | 6 z 8 |
+| J a K: značky jsou rám slova za sebou, slova před sebou | 1 z 12 (`o d` `okeeod`) a 0 z 12 | stejně |
+| L: první a poslední značka jsou běžný rám slov textu | 1 ze 4 | 2 ze 4 |
+| M: po poslední značce slovo začátek nedostane | nejde říct: podíl slov bez začátku je po těch znacích 0,7 až 1,3 obvyklého | stejně |
+
+- **Čtení A po prstencích** (ruce 1, 2 a 3; konec z položky před slovem): první prstenec po značce 8 z 8, po slově 8 z 19; třetí po značce 4 ze 6, po slově 6 z 9; čtvrtý 1 ze 2 a 2 ze 4. Konec z položky o dvě před slovem: první prstenec 5 z 12 a 3 z 12, třetí 1 ze 4 a 8 z 12. Konec z položky za slovem (proti směru hodin): první 1 ze 6 a 7 z 19, třetí 3 ze 6 a 5 z 9.
+- **f66r:** znak před řádkem jako konec a první slovo řádku: 8 z 21 (ruka 1: 4 ze 17).
+- **Od textu ke kolu:** 35 pravidel s aspoň sto dvojicemi a začátkem aspoň v 55 % z nich; 14 má na prstencích 1, 3 a 4 místo, dohromady 27 míst, z nich 22 nese začátek pravidla; u 10 pravidel ho nesou všechna jejich místa. Místo nemá 21 pravidel (hlavně slova na `ch` po `-n`, `-r`, `-s`, `-o`, slova s jádrem na `l` a `r` po `-n`, `-r`, `-l`, a `qo`).
+- **Které skupiny u A nesedí:** `o d` `okeeod` (po `-d` před `k`: `qo` 44 %, `o` 30 %) a `sh` `kedar`. Čtyři skupiny mají v textu míň než pět dvojic a nepočítají se (`o d` `soefchees`, `sh` `ofol`, `k` `eeety`, `x` `deeodal`).
+
+Co z toho plyne pro teorii: prstence 1 a 3 jdou číst jako seznam zápisů „konec toho, co už stojí“ a „další slovo v podobě, jakou po tom konci dostane“; začátek slova je pak lepidlo mezi dvěma slovy. Šest dvojic značek je samo dvojicí ze švu, ale pořadí na kole není pořadí ve švu (tři v pořadí, tři obráceně); v každé je jeden znak z `o`, `y`, `a` a jeden z ostatních. To poslední je výklad, ne měření.
+
+Meze: osmnáct skupin a žádná nula ani zasazená kontrola, takže síla závěru je „slabé“; nejčastější začátek „nic“ sedí snadno (u slov na `ch` má „nic“ přes 90 % po jakémkoli konci), nesnadné jsou jen případy s `o` a `d` (šest skupin, pět sedí); kolo je naše čtení (`vs`, `ar`, `yf`, `vo` jako značky; `saly`, `dydas`, `saiin` jako slova) a prstence jsou ve skriptu opsané ze stránky analýzy kola, ne čtené z `f57v_reading.joined`; volné tvary sloučené i na kole. Předtím jsem zkusila 5 794 čtení „znak proti znaku“ (krok po prstenci a každé dva prstence proti sobě při každém natočení po půl stupni) a žádné tabulku nevyrobilo; bralo ale z položky jen první znak, takže `ch` uvnitř slov kola nenabízelo (upozornění RemoteFox), a výsledkem to není. Bez recenze.
+
+**Soubory:** `scripts/f57v_mark_readings.py`, `data/f57v_mark_readings_run.txt`, tabulka švu `scripts/seam_table_figure.py`, `data/seam_table_figure_run.txt`, `images/teorie/sev_jako_tabulka.png`, FAKTA I90
+
 #### Stojí osamělé znaky v běžném textu zvlášť jako značky na kole?
 
 Jednotlivý znak jako slovo je v odstavcovém textu každé třicáté slovo (1 125 z 34 390) a polovina z nich má mezeru zapsanou jako nejistou. Na f57v stojí značky třikrát až šestkrát dál od sousedů než znaky uvnitř slova. Jsou-li osamělé znaky textu značky téhož druhu, mají být mezery kolem nich na skenech široké jako mezery mezi slovy; jsou-li to kusy slov odtržené pochybnou mezerou, úzké jako mezery uvnitř slov. Měřeno na skenech: v každém řádku s obrysem (68 stránek, 1 256 řádků vcelku) se inkoust uvnitř obrysu sečte po sloupcích a běhy prázdných sloupců jsou mezery, v jednotkách rozteče řádků stránky. Řádek se zarovná jen podle mezer, které přepis vede jako jisté (tolik nejširších mezer, kolik je jistých); uvnitř každého úseku mezi dvěma jistými mezerami se nejširší zbylé mezery vezmou za jeho nejisté mezery a další nejširší je nejširší mezera uvnitř slova.
@@ -3126,6 +3157,33 @@ Meze: řádky se číslují od prvního řádku odstavcového textu stránky; ro
 Šedesát náhodných číslování dá nejvýš +2,4 až +3,1. Cyklus tří (tři měření téhož: +2,3 až +3,8, jednou +1,5) leží nad všemi nebo skoro všemi, podle toho, které měření se vezme; „šest ze šedesáti“ ve volném řezu je proti tomu jednomu nízkému měření, tedy šum míry (kolem ±1), ne vlastnost té podoby. Na půlkách stránek +0,1 až +1,6; na polovině textu se ale čeká zhruba polovina (+1,2 až +1,9), takže to není vyvrácení. Od začátku odstavce +1,3 až +2,4. Polohu na stránce vyloučit nejde: třetina stránky dává v textu, jak je psán, a v očištěném +2,2 a +1,9, skoro tolik co cyklus; nic nedávají jen bloky po třech řádcích. Délek se zkoušelo šest a podoby textu na sobě závisejí. Závěr: stopa, nepotvrzená ani nevyvrácená; text ruky 1 (1 250 řádků) na rozhodnutí nestačí. (Odstavec přepsán po recenzi 7. 10., `docs/pozorovani/recenze_2026-10-07.md`, nález 7; první znění říkalo „poloha na stránce to není“ a bralo půlky stránek jako vyvrácení.)
 
 **Soubory:** `scripts/state_line_cycle.py`, `data/state_line_cycle_run.txt`, `scripts/state_line_cycle_hand1.py`, `data/state_line_cycle_hand1_run.txt`, `scripts/state_line_cycle_power.py`, `data/state_line_cycle_power_run.txt`, FAKTA I51
+
+#### Je v textu nastavení řádku, které není nikde zapsané?
+
+Otázka RemoteFox (10. 10. 2026): list f66r má znak před každým řádkem; kdyby se pomůcka nastavovala s každým řádkem znovu, rozmazala by se tabulka švu v součtu přes celý text? Nastavení řádku se dosud zkoušelo jen přes něco zapsaného (první znak řádku, cyklus, arch; I42, I51, I57, I59, I80). Tady bez znalosti toho, co nastavení dělá: dvě slova psaná pod jedním nastavením se shodují častěji než dvě slova pod dvěma. Míra: shoda dvou vnitřních slov řádku v rysu (slovo, začátek, jádro, koncovka, první znak; a začátek a první znak jen mezi slovy po stejném posledním znaku předchozího slova) proti shodě se slovem na stejném místě sousedního řádku a jiných řádků stránky, podle vzdálenosti míst; „daleko“ je 4 až 8 míst. Nula: slova každého místa rozdaná znovu mezi řádky stránky, 300krát. Zasazená kontrola: do rozdaného textu nastavení pro každý řádek, hodnoty rysu posunuté po kruhu podle četnosti (kolo o 17 polohách náhodně, a slabá pomůcka ve výchozí poloze v polovině řádků), ve všech slovech, v polovině a ve čtvrtině. Šest podob textu, ruce 2 a 3 dohromady a ruka 1. Předpověď v docstringu před prvním během; srovnání se sousedním řádkem přibylo po zkušebním běhu.
+
+**Výsledek:** **u rukou 2 a 3 padá nastavení vlastní každému řádku, které by řídilo polovinu slov a víc: slovo se s vlastním řádkem neshoduje víc než se sousedním (daleko, −2,4 až +1,5 odchylky přes všechny rysy a podoby), zasazené nastavení v polovině slov dá u začátku, jádra a prvního znaku +3,9 až +17,0. Čtvrtinu slov test nevidí (−0,3 až +4,1). Ani šev není nastavený po řádcích. U ruky 1 je u začátků slov stopa (+1,5 až +2,5), velká jako nastavení zasazené do poloviny slov; test tam nerozhodne.**
+
+| rys | ruce 2 a 3, rukopis | zasazeno do poloviny slov (kolo o 17 / slabá pomůcka) | ruka 1, rukopis |
+|---|---|---|---|
+| začátek | 0,0 až +1,5 | +10,3 až +17,0 / +7,3 až +12,7 | +1,6 až +2,1 |
+| jádro | −1,4 až 0,0 | +7,6 až +14,2 / +4,0 až +6,6 | +0,1 až +1,5 |
+| koncovka | −2,4 až −1,3 | +3,8 až +4,7 / +1,4 až +2,9 | −1,0 až +0,1 |
+| první znak | −1,8 až −0,2 | +6,9 až +10,2 / +3,9 až +5,8 | +0,4 až +1,6 |
+| celé slovo | −2,0 až −1,0 | +1,3 až +2,9 / +0,7 až +1,7 | −0,2 až +1,7 |
+| začátek po stejném posledním znaku (šev) | −0,9 až +1,1 | +5,0 až +8,9 / +3,1 až +6,4 | +1,5 až +2,5 |
+| první znak po stejném posledním znaku | −1,5 až +0,1 | +5,3 až +7,2 / +2,7 až +4,4 | +1,0 až +2,7 |
+
+Čísla jsou rozdíl „vlastní řádek minus sousední řádek“ na vzdálenost 4 až 8 míst v odchylkách rozdaných textů, rozsah přes šest podob.
+
+- **Sousední řádky se shodují víc než ostatní řádky stránky:** u rukou 2 a 3 „sousední minus ostatní“ daleko +4,1 až +5,8 u slova, +4,4 až +6,1 u koncovky, +2,8 až +5,3 u prvního znaku. Text se mění plynule po stránce. Nastavení, které drží několik řádků a mění se pomalu, proto tenhle test od takového posunu neodliší; vylučuje jen nastavení, které je řádek od řádku nezávislé.
+- **Tabulka švu je pro všechny řádky jedna.** Slova po stejném posledním znaku začínají uvnitř řádku stejně často stejně jako mezi sousedními řádky. Co se nastavuje po řádku (znaky na f66r), tedy není to, co dělá šev.
+- **Ruka 1:** stopa je jen na velké vzdálenosti (na 1 až 3 místa −0,2 až +0,9 u švu), polovinu vzdálených dvojic drží 12 stránek, hlavně farmacie, ale rozdíl je i v herbáři. Zasazené nastavení v polovině slov dává v jejích řádcích u švu +1,1 až +3,2, tedy stejně. Je to čtvrté místo, kde u ruky 1 stav řádku něco naznačuje (I42, I51, I59), a první, které se neopírá o žádný zapsaný znak.
+- **Ruka 5** (psala f66r; 78 řádků, rychlý počet bez výpisu): nastavení řádku ve všech slovech by u začátků dalo +6 až +9, rukopis má +0,6 a −0,4.
+
+Meze: zasazená kontrola je posun po kruhu, tedy jeden druh nastavení; nastavení, které řídí čtvrtinu slov, test nevidí; nastavení sousedních řádků, která na sobě závisejí, test nevidí; sedm rysů, dvě skupiny rukou a šest podob, které na sobě závisejí. Nezávislá recenze byla zadaná a zastavená dřív, než co našla. Bez recenze.
+
+**Soubory:** `scripts/line_setting.py`, `data/line_setting_run.txt`, obrázek `scripts/line_setting_figure.py`, `data/line_setting_figure_run.txt`, `images/teorie/nastaveni_radku.png`, FAKTA I91
 
 #### Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)
 

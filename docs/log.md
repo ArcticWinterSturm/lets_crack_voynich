@@ -4748,3 +4748,17 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - stránka analýzy kola: v tabulce hypotéz u deváté `l m` (měřeno jako `l g`, I76); věta o čáře na začátku je nadpis čtvrté úrovně se sbaleným obrázkem; kapitola „Hypotézy k ověření“ přesunutá na konec souboru, kotva stejná
 - beze změny: `images/znacky/f57v_dvojice.jpg` (skript `f57v_mark_pairs.py` čte tabulku přepisu, měření I37) má `l g` dál
 - oddíl „Poznámka k hypotézám 3 a 4“ přesunutý z konce stránky do kapitoly „Prstence 1 a 3: rewrite rules“ za „Dva příklady pravidla“ (RemoteFox: „tohle dává smysl u těch rewrite rules“); kotva stejná, z řádku 4 tabulky hypotéz na něj vede odkaz
+
+### Tabulka švu proti kolu: nastavení řádku, třináct čtení skupiny značek (`line_setting.py`, `f57v_mark_readings.py`, `seam_table_figure.py`; relace voynich-b8, 10. 10. 2026 ráno)
+
+RemoteFox chtěl z gramatiky a z četností odvodit, jak se kolem pracuje: tabulka „poslední znak → další slovo“ má být vidět na kole. Nejdřív jsem místo toho změřila, jestli je v textu nastavení řádku (jeho slova: „ujetá na dělání statistik a psaní paperů“, „je to šifra, slova se k sobě nehodí a nikdy hodit nebudou“). Potom to, co chtěl: tabulka proti skupinám značek. Do skillu `voynich` je na jeho pokyn zapsaná celá tabulka švu a dvě věci, které se neměří znovu (kolo je šifrovací pomůcka; že se slova k sobě nehodí, je výchozí bod).
+
+- tabulka švu, bucket korpus, `data/seam_table_figure_run.txt`: konec slova říká o prvním znaku dalšího slova 0,264 bitu (ruce 2 a 3; 19 799 dvojic) a 0,136 (ruka 1; 8 594), o začátku 0,116 a 0,045, o koncovce 0,031 a 0,017
+- nastavení řádku, `data/line_setting_run.txt`: ruce 2 a 3, vlastní řádek minus sousední na 4 až 8 míst −2,4 až +1,5 odchylky (7 rysů, 6 podob); zasazené do poloviny slov +3,9 až +17,0 u začátku, jádra a prvního znaku, do čtvrtiny −0,3 až +4,1; sousední minus ostatní řádky stránky +4,1 až +6,1 (slovo, koncovka); ruka 1 začátek +1,6 až +2,1, šev +1,5 až +2,5; ruka 5 rychlý počet +0,6 a −0,4 proti +6 až +9
+- předpověď u nastavení řádku vyšla pro ruce 2 a 3 (daleko do dvou odchylek kromě koncovky, která je pod: −2,4); že blízko bude nad nulou u slova, jádra a koncovky, proti sousednímu řádku nevyšlo (−3,6 až +1,9)
+- hrubá síla „znak proti znaku“ (scratch, bez výpisu): 5 794 čtení kola, všechna horší než žádné; brala jen první znak položky, takže `ch` uvnitř slov nenabízela; není to výsledek
+- třináct čtení skupiny značek, `data/f57v_mark_readings_run.txt`: A (poslední značka je konec) 12 ze 14, ruka 1 11 ze 13; B (první značka) 4 z 9; C (konec slova před skupinou) 12 z 18; D 5 ze 7, E 3 z 5; H 1 z 5; J 1 z 12, K 0 z 12
+- čtení A pro každé slovo: první prstenec po značce 8 z 8, po slově 8 z 19; třetí 4 ze 6 a 6 z 9; o dvě položky zpět 5 z 12 a 3 z 12; proti směru hodin 1 ze 6 a 7 z 19; f66r znak před řádkem 8 z 21
+- od textu ke kolu: 35 pravidel (aspoň 100 dvojic, začátek aspoň v 55 %), 14 má místo na prstencích 1, 3, 4, míst 27, z nich 22 nese začátek pravidla
+- nezávislá recenze měření nastavení řádku zadaná v 07:13 a zastavená na pokyn; soubor recenze nevznikl
+- → skupina značek se slovem se čte jako příklad pravidla švu, poslední značka je konec (I90, slabé, bez nuly); nastavení vlastní každému řádku u rukou 2 a 3 není od poloviny slov výš (I91, bez recenze)

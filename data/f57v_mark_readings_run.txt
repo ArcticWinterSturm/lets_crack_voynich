@@ -1,0 +1,221 @@
+
+########## hands 123
+
+  reading A, every group: the start of the word on the wheel and the commonest starts in the text in that place
+     ring 1  [vs ar ] okees      after -r    before k  : wheel o   | text ( 941 pairs): o 58%, qo 18%, y 15%
+     ring 1  [o d   ] soefchees  after -d    before o  : wheel s   | text (   4 pairs): s 50%, o 25%, d 25%
+     ring 1  [l m   ] sos        after -m    before o  : wheel s   | text (   7 pairs): s 43%, d 43%, qo 14%
+     ring 1  [f o   ] rkedam     after -o    before r  : wheel nic | text ( 106 pairs): nic 85%, o 14%, d 1%
+     ring 1  [sh    ] ofol       after -ch   before p  : wheel o   | text (   2 pairs): o 50%, nic 50%
+     ring 1  [s y   ] daiir      after -y    before a  : wheel d   | text (1057 pairs): d 72%, s 16%, nic 10%
+     ring 1  [a r   ] opaiin     after -r    before p  : wheel o   | text ( 121 pairs): o 59%, qo 16%, nic 16%
+     ring 1  [v r   ] okeey      after -r    before k  : wheel o   | text ( 941 pairs): o 58%, qo 18%, y 15%
+     ring 1  [d o l ] shkeal     after -l    before ch : wheel nic | text (1445 pairs): nic 95%, d 2%, s 2%
+     ring 1  [o k   ] sher       after -k    before ch : wheel nic | text ( 119 pairs): nic 98%, o 2%
+     ring 3  [o d   ] okeeod     after -d    before k  : wheel o   | text ( 139 pairs): qo 44%, o 30%, y 16%
+     ring 3  [l o   ] lkeeol     after -o    before l  : wheel nic | text ( 151 pairs): nic 87%, o 9%, d 3%
+     ring 3  [yf    ] aros       after -p    before a  : wheel nic | text (   5 pairs): nic 60%, d 40%
+     ring 3  [s y   ] chedaiin   after -y    before ch : wheel nic | text (2128 pairs): nic 93%, d 3%, s 2%
+     ring 3  [k     ] eeety      after -k    before e  : wheel nic | text (   2 pairs): nic 100%
+     ring 3  [x     ] deeodal    after -x    before e  : wheel d   | text (   0 pairs): -
+     ring 3  [vo    ] tchor      after -o    before k  : wheel nic | text ( 206 pairs): nic 58%, qo 17%, o 14%
+     ring 3  [sh    ] kedar      after -ch   before k  : wheel nic | text (  14 pairs): o 43%, y 21%, nic 21%
+     ring 3  [172   ] daiin      after -172  before a  : wheel d   | text (   0 pairs): -
+
+  reading A for every word of the rings: the start of the word is the commonest one of the text in that place
+     ring 1, end taken from the item before, a mark: fits 8 of 8  ar>okees ANO 58%  m>sos ANO 43%  o>rkedam ANO 85%  y>daiir ANO 72%  r>opaiin ANO 59%  r>okeey ANO 58%  l>shkeal ANO 95%  k>sher ANO 98%
+     ring 1, end taken from the item before, a word: fits 8 of 19  saly>soeos ne 37%  sos>okey ANO 51%  okey>defo ne 10%  ofol>sar ne 9%  sar>ddal ne 1%  ddal>yty ne 7%  daiir>otey ANO 58%  otey>dshdy ne 3%  dshdy>dkals ne 0%  dkals>oty ANO 51%  oty>pchchy ne 28%  opaiin>dal ANO 49%  dal>karody ANO 36%  okeey>daram ANO 72%  daram>qokar ne 22%  qokar>okal ANO 58%  okal>okal ne 34%  shkeal>dydas ANO 92%  sher>saiin ne 2%
+     ring 1, end taken from the item two before, a mark: fits 5 of 12  vs>okees ANO 51%  o>soefchees ne 24%  l>sos ne 22%  m>okey ANO 60%  s>daiir ne 8%  y>otey ne 28%  r>dal ne 14%  r>daram ne 14%  o>shkeal ANO 82%  l>dydas ANO 92%  o>sher ANO 82%  k>saiin ne 4%
+     ring 1, end taken from the item two before, a word: fits 3 of 12  saiin>saly ne 5%  sos>defo ne 12%  ofol>ddal ne 0%  sar>yty ne 15%  daiir>dshdy ne 1%  otey>dkals ne 0%  dshdy>oty ne 28%  dkals>pchchy ne 22%  opaiin>karody ne 4%  okeey>qokar ANO 51%  daram>okal ANO 60%  qokar>okal ANO 58%
+     ring 1, end taken from the item after (against the clock), a mark: fits 1 of 6  vs>soeos ne 33%  o>okees ne 14%  l>soefchees ne 22%  s>yty ne 26%  d>okal ne 30%  o>dydas ANO 93%
+     ring 1, end taken from the item after (against the clock), a word: fits 7 of 19  soeos>saly ne 2%  okey>sos ne 37%  defo>okey ne 14%  sar>ofol ANO 59%  ddal>sar ne 9%  yty>ddal ne 2%  otey>daiir ANO 72%  dshdy>otey ne 28%  dkals>dshdy ne 1%  oty>dkals ne 0%  pchchy>oty ne 28%  dal>opaiin ANO 38%  karody>dal ANO 72%  daram>okeey ANO 60%  qokar>daram ne 14%  okal>qokar ne 23%  okal>okal ne 34%  dydas>shkeal ANO 95%  saiin>sher ANO 97%
+     ring 3, end taken from the item before, a mark: fits 4 of 6  d>okeeod ne 30%  o>lkeeol ANO 87%  yf>aros ANO 60%  y>chedaiin ANO 93%  vo>tchor ANO 58%  sh>kedar ne 21%
+     ring 3, end taken from the item before, a word: fits 6 of 9  daro>daiin ANO 67%  daiin>otey ANO 62%  otey>ofchey ANO 35%  ofchey>shes ANO 93%  lkeeol>dkedar ne 0%  kedar>dal ne 14%  daiin>aiin ne 43%  aiin>otal ANO 62%  otal>daro ANO 61%
+     ring 3, end taken from the item two before, a mark: fits 1 of 4  o>okeeod ne 14%  l>lkeeol ne 34%  o>dkedar ne 1%  s>chedaiin ANO 95%
+     ring 3, end taken from the item two before, a word: fits 8 of 12  otal>daiin ANO 61%  daro>otey ne 14%  daiin>ofchey ANO 65%  otey>shes ANO 93%  dkedar>aros ANO 82%  chedaiin>eeety ne 16%  eeety>deeodal ne 10%  deeodal>tchor ANO 36%  tchor>kedar ne 8%  dal>daiin ANO 61%  daiin>otal ANO 62%  aiin>daro ANO 49%
+     ring 3, end taken from the item after (against the clock), a mark: fits 3 of 6  o>shes ANO 82%  l>okeeod ne 34%  s>aros ANO 87%  k>chedaiin ANO 98%  vo>deeodal ne 20%  sh>tchor ne 21%
+     ring 3, end taken from the item after (against the clock), a word: fits 5 of 9  otey>daiin ANO 72%  ofchey>otey ne 28%  shes>ofchey ANO 44%  dkedar>lkeeol ne 13%  dal>kedar ANO 36%  aiin>daiin ANO 49%  otal>aiin ne 28%  daro>otal ne 14%  daiin>daro ANO 49%
+     ring 4, end taken from the item before, a mark: fits 1 of 2  m>aiin ne 28%  y>dar ANO 72%
+     ring 4, end taken from the item before, a word: fits 2 of 4  dar>teodar ne 8%  teodar>otodal ANO 58%  otodal>sheky ANO 95%  sheky>oteeody ne 28%
+     ring 4, end taken from the item two before, a mark: fits 2 of 4  r>aiin ANO 82%  r>ar ANO 82%  d>dar ne 16%  y>teodar ne 16%
+     ring 4, end taken from the item two before, a word: fits 2 of 3  dar>otodal ANO 58%  teodar>sheky ANO 97%  otodal>oteeody ne 34%
+     ring 4, end taken from the item after (against the clock), a mark: fits 1 of 2  d>aiin ANO 80%  o>ar ne 24%
+     ring 4, end taken from the item after (against the clock), a word: fits 2 of 4  teodar>dar ne 14%  otodal>teodar ANO 36%  sheky>otodal ne 28%  oteeody>sheky ANO 93%
+     f66r, the sign before the line and the first word of the line: fits 8 of 21  y>pdaiin ne 28%  o>sair ne 8%  s>ykshedy ne 26%  sh>shdy ANO 86%  y>qokeeody ANO 51%  d>ykeeody ne 16%  o>dsheol ne 9%  air>shor ANO 97%  d>qokchey ANO 44%  y>pchof ne 28%  f>dalcheeeky ne 40%  y>shor ANO 93%  d>psheody ne 6%  s>sair ne 2%  o>ysheeod ne 0%  l>tcheo ANO 36%  r>daiin ne 14%  t>qokey ne 11%  o>dor ANO 73%  p>daiin ne 40%  d>lchey ANO 46%
+
+  from the text to the wheel: rules with at least 100 pairs and a start in at least 55% of them, and the words of rings 1, 3 and 4 standing in that place
+     after -y   before ch : nic  93% of  2128   ring 1: otey dshdy (ne, has d)  ring 3: ofchey shes (ANO)  ring 3: y chedaiin (ANO)
+     after -n   before ch : nic  97% of  1884   not on the wheel
+     after -r   before ch : nic  97% of  1560   not on the wheel
+     after -l   before ch : nic  95% of  1445   ring 1: l shkeal (ANO)  ring 4: otodal sheky (ANO)
+     after -n   before k  : o    62% of  1357   ring 3: daiin otey (ANO)  ring 3: aiin otal (ANO)
+     after -y   before l  : nic  59% of  1305   not on the wheel
+     after -r   before a  : nic  82% of  1099   ring 1: sher saiin (ne, has s)  ring 3: kedar dal (ne, has d)
+     after -y   before a  : d    72% of  1057   ring 1: y daiir (ANO)  ring 1: okeey daram (ANO)  ring 4: y dar (ANO)
+     after -r   before k  : o    58% of   941   ring 1: ar okees (ANO)  ring 1: daiir otey (ANO)  ring 1: r okeey (ANO)  ring 1: qokar okal (ANO)  ring 4: dar teodar (ne, has nic)  ring 4: teodar otodal (ANO)
+     after -l   before a  : d    61% of   618   ring 1: ofol sar (ne, has s)  ring 3: otal daro (ANO)
+     after -r   before l  : o    84% of   386   not on the wheel
+     after -n   before l  : o    84% of   380   not on the wheel
+     after -y   before r  : nic  64% of   373   not on the wheel
+     after -l   before l  : o    60% of   349   not on the wheel
+     after -o   before a  : d    67% of   278   ring 3: daro daiin (ANO)
+     after -y   before ckh: nic  76% of   246   not on the wheel
+     after -o   before k  : nic  58% of   206   ring 3: vo tchor (ANO)
+     after -y   before y  : d    82% of   203   not on the wheel
+     after -r   before r  : o    91% of   193   not on the wheel
+     after -n   before ckh: nic  84% of   190   not on the wheel
+     after -s   before a  : nic  87% of   181   not on the wheel
+     after -s   before ch : nic  95% of   167   not on the wheel
+     after -o   before ch : nic  82% of   165   not on the wheel
+     after -e   before k  : nic  55% of   154   not on the wheel
+     after -o   before l  : nic  87% of   151   ring 3: o lkeeol (ANO)
+     after -l   before r  : o    71% of   145   not on the wheel
+     after -l   before y  : d    92% of   132   ring 1: shkeal dydas (ANO)
+     after -r   before ckh: nic  82% of   124   not on the wheel
+     after -r   before p  : o    59% of   121   ring 1: r opaiin (ANO)
+     after -k   before ch : nic  98% of   119   ring 1: k sher (ANO)
+     after -y   before d  : qo   57% of   113   not on the wheel
+     after -o   before r  : nic  85% of   106   ring 1: o rkedam (ANO)
+     after -n   before p  : o    65% of   106   not on the wheel
+     after -d   before ch : nic  88% of   105   not on the wheel
+     after -m   before ch : nic  94% of   102   not on the wheel
+     35 rules; 14 have a place on the wheel; at 10 of them every such place carries the start of the rule
+
+  A  last mark = end of the word before; the word after has the start the text gives
+     fits 12 of 14: [vs ar] ANO 58%  [l m] ANO 43%  [f o] ANO 85%  [s y] ANO 72%  [a r] ANO 59%  [v r] ANO 58%  [d o l] ANO 95%  [o k] ANO 98%  [o d] ne 30%  [l o] ANO 87%  [yf] ANO 60%  [s y] ANO 93%  [vo] ANO 58%  [sh] ne 21%
+
+  B  first mark = end of the word before; the word after has that start
+     fits 4 of 9: [vs ar] ANO 51%  [o d] ne 24%  [l m] ne 22%  [s y] ne 8%  [d o l] ANO 88%  [o k] ANO 82%  [o d] ne 14%  [l o] ne 34%  [s y] ANO 95%
+
+  C  marks are nothing: the end of the word BEFORE the group decides the start of the word after
+     fits 12 of 18: [vs ar] ANO 51%  [o d] ne 33%  [l m] ne 33%  [f o] ANO 85%  [s y] ANO 72%  [a r] ANO 35%  [v r] ne 28%  [d o l] ANO 95%  [o k] ANO 95%  [o d] ANO 51%  [l o] ANO 46%  [yf] ANO 82%  [s y] ANO 95%  [k] ne 16%  [x] ne 10%  [vo] ANO 36%  [sh] ne 8%  [172] ANO 61%
+
+  D  the pair itself is end -> start (first mark ends a word, second begins the next)
+     fits 5 of 7: [vs ar] ne 0.1x  [o d] ANO 2.4x  [f o] ne 0.5x  [s y] ANO 1.9x  [o k] ANO 2.0x  [o d] ANO 2.4x  [s y] ANO 1.9x
+
+  E  the pair the other way round is end -> start
+     fits 3 of 5: [vs ar] ne 0.6x  [l m] ne 0.2x  [f o] ANO 2.0x  [a r] ANO 3.1x  [l o] ANO 3.0x
+
+  F  the pair stands together inside words, in its order
+     fits 2 of 5: [vs ar] ne 0.0x  [l m] ne 0.1x  [a r] ANO 4.1x  [d o l] ne 0.3x  [o k] ANO 4.0x
+
+  G  the pair stands together inside words, the other way round
+     fits 5 of 9: [o d] ne 0.3x  [l m] ne 0.0x  [f o] ANO 3.6x  [s y] ANO 3.4x  [a r] ANO 4.3x  [o k] ne 0.6x  [o d] ne 0.3x  [l o] ANO 3.5x  [s y] ANO 3.4x
+
+  H  the word BEFORE ends, the first mark begins what follows (word before -> first mark as a seam)
+     fits 1 of 5: [l m] ne 0.5x  [f o] ANO 2.0x  [a r] ne 0.2x  [yf] ne 0.5x  [k] ne 0.2x
+
+  I  the last mark ends, the word after begins (last mark -> first glyph of the word after)
+     fits 5 of 7: [o d] ne 0.6x  [l m] ANO 1.8x  [f o] ANO 5.9x  [o k] ANO 1.8x  [l o] ANO 3.0x  [s y] ne 0.7x  [vo] ANO 2.0x
+
+  J  the marks are the frame of the word after: it begins with the first mark and ends with the last
+     fits 1 of 12: [vs ar] ne   [o d] ne   [l m] ne   [f o] ne   [s y] ne   [a r] ne   [v r] ne   [d o l] ne   [o k] ne   [o d] ANO   [l o] ne   [s y] ne 
+
+  K  the marks are the frame of the word before
+     fits 0 of 12: [vs ar] ne   [o d] ne   [l m] ne   [f o] ne   [s y] ne   [a r] ne   [v r] ne   [d o l] ne   [o k] ne   [o d] ne   [l o] ne   [s y] ne 
+
+  L  first mark and last mark are a common frame of words in the text (begins with, ends with)
+     fits 1 of 4: [f o] ne 0.4x  [s y] ne 0.6x  [a r] ANO 2.1x  [s y] ne 0.6x
+
+  M  after the last mark the next word gets NO start (the marks are signs nothing is done after)
+     fits 1 of 1: [yf] ANO 1.7x
+
+########## hands 1
+
+  reading A, every group: the start of the word on the wheel and the commonest starts in the text in that place
+     ring 1  [vs ar ] okees      after -r    before k  : wheel o   | text ( 284 pairs): o 50%, y 25%, qo 17%
+     ring 1  [o d   ] soefchees  after -d    before o  : wheel s   | text (   2 pairs): o 50%, s 50%
+     ring 1  [l m   ] sos        after -m    before o  : wheel s   | text (   6 pairs): d 50%, s 33%, qo 17%
+     ring 1  [f o   ] rkedam     after -o    before r  : wheel nic | text (  59 pairs): nic 81%, o 17%, d 2%
+     ring 1  [sh    ] ofol       after -ch   before p  : wheel o   | text (   1 pairs): o 100%
+     ring 1  [s y   ] daiir      after -y    before a  : wheel d   | text ( 365 pairs): d 85%, s 11%, nic 2%
+     ring 1  [a r   ] opaiin     after -r    before p  : wheel o   | text (  29 pairs): o 52%, nic 24%, y 14%
+     ring 1  [v r   ] okeey      after -r    before k  : wheel o   | text ( 284 pairs): o 50%, y 25%, qo 17%
+     ring 1  [d o l ] shkeal     after -l    before ch : wheel nic | text ( 611 pairs): nic 91%, d 4%, s 3%
+     ring 1  [o k   ] sher       after -k    before ch : wheel nic | text (  51 pairs): nic 98%, o 2%
+     ring 3  [o d   ] okeeod     after -d    before k  : wheel o   | text (  23 pairs): o 30%, y 30%, qo 30%
+     ring 3  [l o   ] lkeeol     after -o    before l  : wheel nic | text (  38 pairs): nic 82%, o 13%, d 5%
+     ring 3  [yf    ] aros       after -p    before a  : wheel nic | text (   0 pairs): -
+     ring 3  [s y   ] chedaiin   after -y    before ch : wheel nic | text ( 703 pairs): nic 89%, d 6%, s 4%
+     ring 3  [k     ] eeety      after -k    before e  : wheel nic | text (   1 pairs): nic 100%
+     ring 3  [x     ] deeodal    after -x    before e  : wheel d   | text (   0 pairs): -
+     ring 3  [vo    ] tchor      after -o    before k  : wheel nic | text ( 142 pairs): nic 61%, qo 15%, o 13%
+     ring 3  [sh    ] kedar      after -ch   before k  : wheel nic | text (   9 pairs): o 44%, y 22%, nic 22%
+     ring 3  [172   ] daiin      after -172  before a  : wheel d   | text (   0 pairs): -
+
+  reading A for every word of the rings: the start of the word is the commonest one of the text in that place
+     ring 1, end taken from the item before, a mark: fits 7 of 8  ar>okees ANO 50%  m>sos ne 33%  o>rkedam ANO 81%  y>daiir ANO 85%  r>opaiin ANO 52%  r>okeey ANO 50%  l>shkeal ANO 91%  k>sher ANO 98%
+     ring 1, end taken from the item before, a word: fits 8 of 19  saly>soeos ne 36%  sos>okey ANO 48%  okey>defo ne 16%  ofol>sar ne 10%  sar>ddal ne 3%  ddal>yty ne 14%  daiir>otey ANO 50%  otey>dshdy ne 6%  dshdy>dkals ne 0%  dkals>oty ANO 48%  oty>pchchy ne 31%  opaiin>dal ANO 84%  dal>karody ne 16%  okeey>daram ANO 85%  daram>qokar ne 11%  qokar>okal ANO 50%  okal>okal ANO 46%  shkeal>dydas ANO 92%  sher>saiin ne 5%
+     ring 1, end taken from the item two before, a mark: fits 7 of 12  vs>okees ANO 48%  o>soefchees ne 21%  l>sos ne 22%  m>okey ANO 64%  s>daiir ne 42%  y>otey ne 27%  r>dal ANO 50%  r>daram ANO 50%  o>shkeal ANO 80%  l>dydas ANO 92%  o>sher ANO 80%  k>saiin ne 0%
+     ring 1, end taken from the item two before, a word: fits 2 of 12  saiin>saly ne 8%  sos>defo ne 20%  ofol>ddal ne 0%  sar>yty ne 25%  daiir>dshdy ne 1%  otey>dkals ne 0%  dshdy>oty ne 27%  dkals>pchchy ne 20%  opaiin>karody ne 7%  okeey>qokar ne 29%  daram>okal ANO 64%  qokar>okal ANO 50%
+     ring 1, end taken from the item after (against the clock), a mark: fits 2 of 6  vs>soeos ne 45%  o>okees ne 13%  l>soefchees ne 22%  s>yty ne 40%  d>okal ANO 30%  o>dydas ANO 88%
+     ring 1, end taken from the item after (against the clock), a word: fits 8 of 19  soeos>saly ne 3%  okey>sos ne 36%  defo>okey ne 13%  sar>ofol ANO 52%  ddal>sar ne 10%  yty>ddal ne 5%  otey>daiir ANO 85%  dshdy>otey ne 27%  dkals>dshdy ne 2%  oty>dkals ne 0%  pchchy>oty ne 27%  dal>opaiin ne 32%  karody>dal ANO 85%  daram>okeey ANO 64%  qokar>daram ANO 50%  okal>qokar ne 22%  okal>okal ANO 46%  dydas>shkeal ANO 93%  saiin>sher ANO 95%
+     ring 3, end taken from the item before, a mark: fits 4 of 5  d>okeeod ANO 30%  o>lkeeol ANO 82%  y>chedaiin ANO 89%  vo>tchor ANO 61%  sh>kedar ne 22%
+     ring 3, end taken from the item before, a word: fits 7 of 9  daro>daiin ANO 78%  daiin>otey ANO 47%  otey>ofchey ANO 41%  ofchey>shes ANO 89%  lkeeol>dkedar ne 0%  kedar>dal ANO 50%  daiin>aiin ne 6%  aiin>otal ANO 47%  otal>daro ANO 82%
+     ring 3, end taken from the item two before, a mark: fits 1 of 4  o>okeeod ne 13%  l>lkeeol ne 7%  o>dkedar ne 0%  s>chedaiin ANO 93%
+     ring 3, end taken from the item two before, a word: fits 6 of 12  otal>daiin ANO 82%  daro>otey ne 13%  daiin>ofchey ANO 37%  otey>shes ANO 89%  dkedar>aros ne 42%  chedaiin>eeety ne 21%  eeety>deeodal ne 16%  deeodal>tchor ne 16%  tchor>kedar ne 7%  dal>daiin ANO 82%  daiin>otal ANO 47%  aiin>daro ANO 84%
+     ring 3, end taken from the item after (against the clock), a mark: fits 4 of 5  o>shes ANO 80%  l>okeeod ANO 46%  s>aros ANO 52%  k>chedaiin ANO 98%  sh>tchor ne 22%
+     ring 3, end taken from the item after (against the clock), a word: fits 4 of 9  otey>daiin ANO 85%  ofchey>otey ne 27%  shes>ofchey ANO 40%  dkedar>lkeeol ne 9%  dal>kedar ne 16%  aiin>daiin ANO 84%  otal>aiin ne 6%  daro>otal ne 13%  daiin>daro ANO 84%
+     ring 4, end taken from the item before, a mark: fits 1 of 2  m>aiin ne 23%  y>dar ANO 85%
+     ring 4, end taken from the item before, a word: fits 2 of 4  dar>teodar ne 7%  teodar>otodal ANO 50%  otodal>sheky ANO 91%  sheky>oteeody ne 27%
+     ring 4, end taken from the item two before, a mark: fits 2 of 4  r>aiin ne 42%  r>ar ne 42%  d>dar ANO 71%  y>teodar ANO 35%
+     ring 4, end taken from the item two before, a word: fits 3 of 3  dar>otodal ANO 50%  teodar>sheky ANO 95%  otodal>oteeody ANO 46%
+     ring 4, end taken from the item after (against the clock), a mark: fits 0 of 2  d>aiin ne 29%  o>ar ne 12%
+     ring 4, end taken from the item after (against the clock), a word: fits 2 of 4  teodar>dar ANO 50%  otodal>teodar ne 16%  sheky>otodal ne 27%  oteeody>sheky ANO 89%
+     f66r, the sign before the line and the first word of the line: fits 4 of 17  y>pdaiin ne 31%  o>sair ne 8%  s>ykshedy ne 40%  y>qokeeody ne 29%  d>ykeeody ne 30%  o>dsheol ne 10%  air>shor ANO 95%  d>qokchey ne 30%  y>pchof ne 31%  y>shor ANO 89%  s>sair ne 3%  o>ysheeod ne 0%  l>tcheo ne 16%  r>daiin ANO 50%  t>qokey ne 8%  o>dor ANO 79%  d>lchey ne 0%
+
+  from the text to the wheel: rules with at least 100 pairs and a start in at least 55% of them, and the words of rings 1, 3 and 4 standing in that place
+     after -y   before ch : nic  89% of   703   ring 1: otey dshdy (ne, has d)  ring 3: ofchey shes (ANO)  ring 3: y chedaiin (ANO)
+     after -r   before ch : nic  95% of   652   not on the wheel
+     after -l   before ch : nic  91% of   611   ring 1: l shkeal (ANO)  ring 4: otodal sheky (ANO)
+     after -n   before ch : nic  95% of   432   not on the wheel
+     after -y   before a  : d    85% of   365   ring 1: y daiir (ANO)  ring 1: okeey daram (ANO)  ring 4: y dar (ANO)
+     after -l   before a  : d    82% of   302   ring 1: ofol sar (ne, has s)  ring 3: otal daro (ANO)
+     after -y   before ckh: nic  86% of   181   not on the wheel
+     after -n   before a  : d    84% of   172   ring 1: opaiin dal (ANO)  ring 3: daiin aiin (ne, has nic)
+     after -n   before ckh: nic  90% of   156   not on the wheel
+     after -o   before k  : nic  61% of   142   ring 3: vo tchor (ANO)
+     after -o   before a  : d    78% of   132   ring 3: daro daiin (ANO)
+     after -o   before ch : nic  80% of   128   not on the wheel
+     after -s   before ch : nic  93% of   104   not on the wheel
+     after -r   before ckh: nic  90% of   103   not on the wheel
+     14 rules; 7 have a place on the wheel; at 4 of them every such place carries the start of the rule
+
+  A  last mark = end of the word before; the word after has the start the text gives
+     fits 11 of 13: [vs ar] ANO 50%  [l m] ne 33%  [f o] ANO 81%  [s y] ANO 85%  [a r] ANO 52%  [v r] ANO 50%  [d o l] ANO 91%  [o k] ANO 98%  [o d] ANO 30%  [l o] ANO 82%  [s y] ANO 89%  [vo] ANO 61%  [sh] ne 22%
+
+  B  first mark = end of the word before; the word after has that start
+     fits 4 of 9: [vs ar] ANO 48%  [o d] ne 21%  [l m] ne 22%  [s y] ne 42%  [d o l] ANO 81%  [o k] ANO 80%  [o d] ne 13%  [l o] ne 7%  [s y] ANO 93%
+
+  C  marks are nothing: the end of the word BEFORE the group decides the start of the word after
+     fits 9 of 18: [vs ar] ANO 48%  [o d] ne 45%  [l m] ne 45%  [f o] ANO 81%  [s y] ANO 85%  [a r] ANO 41%  [v r] ne 27%  [d o l] ANO 91%  [o k] ANO 93%  [o d] ANO 48%  [l o] ne 0%  [yf] ne 42%  [s y] ANO 93%  [k] ne 21%  [x] ne 16%  [vo] ne 16%  [sh] ne 7%  [172] ANO 82%
+
+  D  the pair itself is end -> start (first mark ends a word, second begins the next)
+     fits 3 of 4: [vs ar] ne 0.4x  [s y] ANO 2.2x  [o k] ANO 2.2x  [s y] ANO 2.2x
+
+  E  the pair the other way round is end -> start
+     fits 4 of 5: [l m] ne 0.0x  [f o] ANO 2.1x  [a r] ANO 2.9x  [o k] ANO 2.3x  [l o] ANO 6.5x
+
+  F  the pair stands together inside words, in its order
+     fits 4 of 7: [vs ar] ne 0.0x  [o d] ANO 3.0x  [l m] ne 0.0x  [a r] ANO 2.7x  [d o l] ne 0.5x  [o k] ANO 3.1x  [o d] ANO 3.0x
+
+  G  the pair stands together inside words, the other way round
+     fits 7 of 10: [vs ar] ANO 1.7x  [o d] ne 0.5x  [l m] ne 0.0x  [f o] ANO 2.8x  [s y] ANO 3.6x  [a r] ANO 2.5x  [d o l] ANO 3.0x  [o d] ne 0.5x  [l o] ANO 3.4x  [s y] ANO 3.6x
+
+  H  the word BEFORE ends, the first mark begins what follows (word before -> first mark as a seam)
+     fits 1 of 5: [l m] ne 0.5x  [f o] ANO 2.1x  [a r] ne 0.2x  [l o] ne 0.0x  [k] ne 0.2x
+
+  I  the last mark ends, the word after begins (last mark -> first glyph of the word after)
+     fits 6 of 8: [o d] ne 0.5x  [l m] ANO 1.5x  [f o] ANO 8.8x  [sh] ANO 2.3x  [o k] ANO 1.7x  [l o] ANO 6.5x  [yf] ne 0.0x  [vo] ANO 2.2x
+
+  J  the marks are the frame of the word after: it begins with the first mark and ends with the last
+     fits 1 of 12: [vs ar] ne   [o d] ne   [l m] ne   [f o] ne   [s y] ne   [a r] ne   [v r] ne   [d o l] ne   [o k] ne   [o d] ANO   [l o] ne   [s y] ne 
+
+  K  the marks are the frame of the word before
+     fits 0 of 12: [vs ar] ne   [o d] ne   [l m] ne   [f o] ne   [s y] ne   [a r] ne   [v r] ne   [d o l] ne   [o k] ne   [o d] ne   [l o] ne   [s y] ne 
+
+  L  first mark and last mark are a common frame of words in the text (begins with, ends with)
+     fits 2 of 4: [l m] ne 0.0x  [f o] ne 0.3x  [a r] ANO 1.5x  [l o] ANO 1.6x
+
+  M  after the last mark the next word gets NO start (the marks are signs nothing is done after)
+     fits 1 of 3: [sh] ne 0.6x  [yf] ANO 1.7x  [sh] ne 0.6x
