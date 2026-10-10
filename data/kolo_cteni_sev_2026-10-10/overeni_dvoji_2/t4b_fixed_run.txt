@@ -1,0 +1,17 @@
+753 openings; real groups of openings that are one row:
+   reader, used (place start E D P)   [['f66r.50', 'f86v5.7', 'f57v.R3']]
+   reader, strict                     [['f66r.50', 'f86v5.7', 'f57v.R3']]
+   reader, loose                      [['f66r.50', 'f86v5.7', 'f57v.R3']]
+   start kept (place qo=o E D P)      [['f66r.50', 'f86v5.7', 'f57v.R3']]
+
+dealt among all openings, 5000 deals:
+   reader, used (place start E D P)   deals with a pair   344 ( 6.88%), with a group of three or more    1 ( 0.02%)
+   reader, strict                     deals with a pair   729 (14.58%), with a group of three or more    6 ( 0.12%)
+   reader, loose                      deals with a pair  2778 (55.56%), with a group of three or more   61 ( 1.22%)
+   start kept (place qo=o E D P)      deals with a pair   129 ( 2.58%), with a group of three or more    0 ( 0.00%)
+
+dealt among the openings of the same hand, 5000 deals:
+   reader, used (place start E D P)   deals with a pair   624 (12.48%), with a group of three or more    4 ( 0.08%)
+   reader, strict                     deals with a pair  1160 (23.20%), with a group of three or more   15 ( 0.30%)
+   reader, loose                      deals with a pair  3371 (67.42%), with a group of three or more  145 ( 2.90%)
+   start kept (place qo=o E D P)      deals with a pair   313 ( 6.26%), with a group of three or more    2 ( 0.04%)

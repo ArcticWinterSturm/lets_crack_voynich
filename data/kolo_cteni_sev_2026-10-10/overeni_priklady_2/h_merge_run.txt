@@ -1,0 +1,48 @@
+1 TYPES
+   words of text 35075; different written words 7094
+   rests at L0: 5264 different; the ten commonest hold 20% of the words: aiin 1453, l 860, ar 709, kaiin 597, chedy 590, keey 567, y 555, r 526, keedy 503, shedy 483
+   rests at L1: 4503 different; the ten commonest hold 28% of the words: key 1796, aiin 1453, chey 1277, shey 1057, l 860, tey 801, ar 709, y 619, kaiin 597, r 526
+   rests at L2: 3599 different; the ten commonest hold 35% of the words: key 2597, chey 2334, ain 1922, kain 1567, l 860, ar 709, kar 625, chol 621, kal 583, y 555
+   rests at L3: 3437 different; the ten commonest hold 39% of the words: N 2871, key 2597, chey 2334, kN 2309, l 860, chol 621, kal 583, y 555, r 526, ky 510
+
+2 CLASSES at L3
+   N: 34 written forms, 2871 words = 8.19% of the text; 6.03% of the words of first lines; 1.63% of word 1 of first lines (12 of 734)
+      daiin 819, aiin 459, ar 331, dar 288, dain 213, saiin 122, ain 108, dair 94, sar 69, sain 64, air 64, aiiin 45, sair 26, oaiin 24
+   key: 54 written forms, 2597 words = 7.40% of the text; 5.94% of the words of first lines; 5.04% of word 2 of first lines (37 of 734)
+      qokeedy 307, qokeey 303, qokedy 276, okeey 159, otedy 140, okedy 109, oteey 108, qokey 108, okeedy 105, oteedy 90, qotedy 87, qoteedy 76, keedy 62, okey 55
+   pchey: 35 written forms, 232 words = 0.66% of the text; 2.72% of the words of first lines; 2.86% of word 3 of first lines (21 of 734)
+      opchedy 49, qopchedy 31, opchey 28, pchedy 22, ypchedy 12, qopchey 9, qofchedy 9, fchedy 9, ofchedy 6, pchey 5, ypchey 5, opcheey 4, qopshedy 4, fcheey 4
+   ches: 15 written forms, 94 words = 0.27% of the text; 0.16% of the words of first lines; 0.28% of word 4 of first lines (2 of 720)
+      chees 34, ches 32, shees 8, shes 5, yches 2, sheees 2, ychees 2, dshees 2, sches 1, schees 1, yshees 1, qoches 1, dchees 1, dshes 1
+
+3 EXPECTED if the three places were filled independently
+   one paragraph opens N key pchey with chance 0.00236%; expected among 734: 0.017; two or more: about 0.00015
+
+4 WHAT EACH RULE BUYS: the three writings with one rule left out
+   all rules
+      wheel: N key pchey | f66r.50: N key pchey | f86v5.7: N key pchey
+      leaf = f86v5.7: True; wheel = leaf: True; wheel = f86v5.7: True
+   without 'paragraph letter off'
+      wheel: N key pchey | f66r.50: pdN key pchey | f86v5.7: pdN key pchey
+      leaf = f86v5.7: True; wheel = leaf: False; wheel = f86v5.7: False
+   without 'start off'
+      wheel: dN okey opchey | f66r.50: dN okey opchey | f86v5.7: dN qokey opchey
+      leaf = f86v5.7: False; wheel = leaf: True; wheel = f86v5.7: False
+   without 'run of e as one e'
+      wheel: N key pchey | f66r.50: N keey pchey | f86v5.7: N keey pchey
+      leaf = f86v5.7: True; wheel = leaf: False; wheel = f86v5.7: False
+   without 'final dy as y (edy as ey)'
+      wheel: N key pchey | f66r.50: N kedy pchedy | f86v5.7: N kedy pchey
+      leaf = f86v5.7: False; wheel = leaf: False; wheel = f86v5.7: False
+   without 'f as p'
+      wheel: N key fchey | f66r.50: N key pchey | f86v5.7: N key pchey
+      leaf = f86v5.7: True; wheel = leaf: False; wheel = f86v5.7: False
+   without 't as k'
+      wheel: N tey pchey | f66r.50: N tey pchey | f86v5.7: N tey pchey
+      leaf = f86v5.7: True; wheel = leaf: True; wheel = f86v5.7: True
+   without 'sh as ch'
+      wheel: N key pchey | f66r.50: N key pchey | f86v5.7: N key pchey
+      leaf = f86v5.7: True; wheel = leaf: True; wheel = f86v5.7: True
+   without 'aiin family as one sign'
+      wheel: aiin key pchey | f66r.50: aiin key pchey | f86v5.7: aiin key pchey
+      leaf = f86v5.7: True; wheel = leaf: True; wheel = f86v5.7: True

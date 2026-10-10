@@ -1,0 +1,104 @@
+book: 5311 loci, 38024 words, 227 pages
+
+(1) my strip against the reader's, every different written word of the book and of the wheel
+   level S: 7340 spellings, 0 differ []
+   level strict: 7340 spellings, 0 differ []
+   level loose: 7340 spellings, 0 differ []
+
+(2) runs of three of the rings, no mark between
+   R1: 11 runs
+      sos okey defo                S: os key efo               strict: os key epo               loose: os key epo
+      ofol sar ddal                S: fol ar dal               strict: pol ar dal               loose: pol N dal
+      sar ddal yty                 S: ar dal ty                strict: ar dal ky                loose: N dal ky
+      daiir otey dshdy             S: aiir tey shdy            strict: aiir key shdy            loose: N key chy
+      otey dshdy dkals             S: tey shdy kals            strict: key shdy kals            loose: key chy kals
+      dshdy dkals oty              S: shdy kals ty             strict: shdy kals ky             loose: chy kals ky
+      dkals oty pchchy             S: kals ty pchchy           strict: kals ky pchchy           loose: kals ky pchchy
+      opaiin dal karody            S: paiin al karody          strict: paiin al karody          loose: pN al kNoy
+      okeey daram qokar            S: keey aram kar            strict: key aram kar             loose: key Nam kN
+      daram qokar okal             S: aram kar kal             strict: aram kar kal             loose: Nam kN kal
+      qokar okal okal              S: kar kal kal              strict: kar kal kal              loose: kN kal kal
+   R3: 4 runs
+      daiin otey ofchey            S: aiin tey fchey           strict: aiin key pchey           loose: N key pchey
+      otey ofchey shes             S: tey fchey shes           strict: key pchey shes           loose: key pchey ches
+      daiin aiin otal              S: aiin aiin tal            strict: aiin aiin kal            loose: N N kal
+      aiin otal daro               S: aiin tal aro             strict: aiin kal aro             loose: N kal No
+   R4: 3 runs
+      dar teodar otodal            S: ar teodar todal          strict: ar keodar kodal          loose: N keodN kodal
+      teodar otodal sheky          S: teodar todal sheky       strict: keodar kodal sheky       loose: keodN kodal cheky
+      otodal sheky oteeody         S: todal sheky teeody       strict: kodal sheky keody        loose: kodal cheky keoy
+   18 runs; built on: daiin otey ofchey
+
+(3) places of the runs in the book, level by level (form clean)
+   ----- level raw
+      places 0 on 0 pages; on the three named pages 0
+   ----- level S
+      unseen   R1 qokar okal okal          = kar kal kal      at f107v.14   hand 3 P place  4 of 10: okaiin qokar qokal qokal cheody
+      places 1 on 1 pages; on the three named pages 0
+   ----- level strict
+      unseen   R1 qokar okal okal          = kar kal kal      at f107v.14   hand 3 P place  4 of 10: okaiin qokar qokal qokal cheody
+      BUILT ON R3 daiin otey ofchey        = aiin key pchey   at f66r.50    hand 5 P place  1 of  9: | daiin oteedy opchedy chap
+      BUILT ON R3 daiin otey ofchey        = aiin key pchey   at f86v5.7    hand 2 P place  1 of  9: | daiin qoteedy opchey qopor
+      places 3 on 3 pages; on the three named pages 2
+   ----- level strict+A
+      unseen   R1 daiir otey dshdy         = N key shdy       at f66r.58    hand 5 P place  7 of 10: choty dar okeey shdy ykol
+      unseen   R1 qokar okal okal          = kN kal kal       at f86v6.42   hand 2 P place  2 of 10: otaiin qokain otal otal lt
+      unseen   R1 qokar okal okal          = kN kal kal       at f107r.40   hand 3 P place  8 of 10: olkar otair okal okal |
+      unseen   R1 qokar okal okal          = kN kal kal       at f107v.14   hand 3 P place  4 of 10: okaiin qokar qokal qokal cheody
+      BUILT ON R3 daiin otey ofchey        = N key pchey      at f66r.50    hand 5 P place  1 of  9: | daiin oteedy opchedy chap
+      BUILT ON R3 daiin otey ofchey        = N key pchey      at f86v5.7    hand 2 P place  1 of  9: | daiin qoteedy opchey qopor
+      unseen   R3 daiin aiin otal          = N N kal          at f86v6.40   hand 2 P place  1 of 12: | daiin ar qotal tshdy
+      unseen   R3 daiin aiin otal          = N N kal          at f89v1.20   hand 1 P place  4 of  7: okchol sair daiin okal choldy
+      unseen   R3 daiin aiin otal          = N N kal          at f113v.2    hand 3 P place 12 of 15: al ar aiin okal cheyor
+      places 9 on 7 pages; on the three named pages 5
+   ----- level strict+B
+      unseen   R1 qokar okal okal          = kar kal kal      at f107v.14   hand 3 P place  4 of 10: okaiin qokar qokal qokal cheody
+      BUILT ON R3 daiin otey ofchey        = aiin key pchey   at f66r.50    hand 5 P place  1 of  9: | daiin oteedy opchedy chap
+      BUILT ON R3 daiin otey ofchey        = aiin key pchey   at f86v5.7    hand 2 P place  1 of  9: | daiin qoteedy opchey qopor
+      places 3 on 3 pages; on the three named pages 2
+   ----- level strict+Y
+      unseen   R1 qokar okal okal          = kar kal kal      at f107v.14   hand 3 P place  4 of 10: okaiin qokar qokal qokal cheody
+      BUILT ON R3 daiin otey ofchey        = aiin key pchey   at f66r.50    hand 5 P place  1 of  9: | daiin oteedy opchedy chap
+      BUILT ON R3 daiin otey ofchey        = aiin key pchey   at f86v5.7    hand 2 P place  1 of  9: | daiin qoteedy opchey qopor
+      places 3 on 3 pages; on the three named pages 2
+   ----- level loose
+      unseen   R1 daiir otey dshdy         = N key chy        at f66r.58    hand 5 P place  7 of 10: choty dar okeey shdy ykol
+      unseen   R1 daiir otey dshdy         = N key chy        at f69r.14    hand 4 L place  2 of  4: dair ar yteey chdy |
+      unseen   R1 qokar okal okal          = kN kal kal       at f86v6.42   hand 2 P place  2 of 10: otaiin qokain otal otal lt
+      unseen   R1 qokar okal okal          = kN kal kal       at f107r.40   hand 3 P place  8 of 10: olkar otair okal okal |
+      unseen   R1 qokar okal okal          = kN kal kal       at f107v.14   hand 3 P place  4 of 10: okaiin qokar qokal qokal cheody
+      BUILT ON R3 daiin otey ofchey        = N key pchey      at f66r.50    hand 5 P place  1 of  9: | daiin oteedy opchedy chap
+      BUILT ON R3 daiin otey ofchey        = N key pchey      at f86v5.7    hand 2 P place  1 of  9: | daiin qoteedy opchey qopor
+      unseen   R3 daiin aiin otal          = N N kal          at f86v6.40   hand 2 P place  1 of 12: | daiin ar qotal tshdy
+      unseen   R3 daiin aiin otal          = N N kal          at f89v1.20   hand 1 P place  4 of  7: okchol sair daiin okal choldy
+      unseen   R3 daiin aiin otal          = N N kal          at f113v.2    hand 3 P place 12 of 15: al ar aiin okal cheyor
+      places 10 on 8 pages; on the three named pages 5
+
+(4) the opening in the bucket form, level loose
+      f66r.50    hand 5 P place 1 of 10: daiin oteedy opchedy
+      f85r1.3    hand 2 P place 2 of 13: ar otedy opcheey
+      f86v5.7    hand 2 P place 1 of 9: daiin qoteedy opchey
+      f112v.30   hand 3 P place 6 of 11: dar okedy qopchedy
+
+(5) the named pages and the classes of the found rows
+   words: f66r 336, f86v5 387, f86v6 482; together 1205 of 38024 = 3.17%
+   windows of three: 27503 in the book; f66r 222, f86v5 308, f86v6 383; together 3.32%
+   different loose classes in the book: 3355
+      R1 os key epo             classes: os 5 (rank 450), key 2802 (rank 2), epo 0 (rank -); places if independent 0.00
+      R1 pol N dal              classes: pol 20 (rank 175), N 3209 (rank 1), dal 35 (rank 116); places if independent 0.00
+      R1 N dal ky               classes: N 3209 (rank 1), dal 35 (rank 116), ky 554 (rank 12); places if independent 0.03
+      R1 N key chy              classes: N 3209 (rank 1), key 2802 (rank 2), chy 531 (rank 13); places if independent 2.39
+      R1 key chy kals           classes: key 2802 (rank 2), chy 531 (rank 13), kals 4 (rank 563); places if independent 0.00
+      R1 chy kals ky            classes: chy 531 (rank 13), kals 4 (rank 563), ky 554 (rank 12); places if independent 0.00
+      R1 kals ky pchchy         classes: kals 4 (rank 563), ky 554 (rank 12), pchchy 1 (rank 1770); places if independent 0.00
+      R1 pN al kNoy             classes: pN 87 (rank 63), al 560 (rank 10), kNoy 3 (rank 696); places if independent 0.00
+      R1 key Nam kN             classes: key 2802 (rank 2), Nam 28 (rank 135), kN 2383 (rank 4); places if independent 0.09
+      R1 Nam kN kal             classes: Nam 28 (rank 135), kN 2383 (rank 4), kal 627 (rank 8); places if independent 0.02
+      R1 kN kal kal             classes: kN 2383 (rank 4), kal 627 (rank 8), kal 627 (rank 8); places if independent 0.47
+      R3 N key pchey            classes: N 3209 (rank 1), key 2802 (rank 2), pchey 238 (rank 27); places if independent 1.07
+      R3 key pchey ches         classes: key 2802 (rank 2), pchey 238 (rank 27), ches 119 (rank 50); places if independent 0.04
+      R3 N N kal                classes: N 3209 (rank 1), N 3209 (rank 1), kal 627 (rank 8); places if independent 3.23
+      R3 N kal No               classes: N 3209 (rank 1), kal 627 (rank 8), No 10 (rank 291); places if independent 0.01
+      R4 N keodN kodal          classes: N 3209 (rank 1), keodN 60 (rank 84), kodal 3 (rank 702); places if independent 0.00
+      R4 keodN kodal cheky      classes: keodN 60 (rank 84), kodal 3 (rank 702), cheky 191 (rank 35); places if independent 0.00
+      R4 kodal cheky keoy       classes: kodal 3 (rank 702), cheky 191 (rank 35), keoy 294 (rank 22); places if independent 0.00

@@ -1,0 +1,1850 @@
+
+########## form clean
+
+  level raw: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                           386 |    213.7 ±  19.4 |   +8.9 |  1.81
+     a key repeated                                 72 |     46.9 ±   5.3 |   +4.8 |  1.54
+     three different keys                          314 |    166.8 ±  17.2 |   +8.5 |  1.88
+        of these: same order elsewhere             314 |    166.8 ±  17.2 |   +8.5 |  1.88
+        of these: only another order elsewhere     360 |    307.9 ±  19.1 |   +2.7 |  1.17
+        nearest other place: same page              22 |      9.2 ±   5.1 |   +2.5 |  2.38
+        nearest other place: same sheet             49 |     16.4 ±   4.5 |   +7.3 |  3.00
+        nearest other place: same hand             138 |     78.7 ±  10.9 |   +5.4 |  1.75
+        nearest other place: other hand            105 |     62.5 ±  11.5 |   +3.7 |  1.68
+
+  level S: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                           948 |    626.2 ±  25.7 |  +12.5 |  1.51
+     a key repeated                                247 |    136.7 ±  14.5 |   +7.6 |  1.81
+     three different keys                          701 |    489.6 ±  19.9 |  +10.6 |  1.43
+        of these: same order elsewhere             701 |    489.6 ±  19.9 |  +10.6 |  1.43
+        of these: only another order elsewhere    1264 |   1096.0 ±  40.7 |   +4.1 |  1.15
+        nearest other place: same page              46 |     23.4 ±   7.4 |   +3.1 |  1.97
+        nearest other place: same sheet             86 |     44.2 ±   7.0 |   +6.0 |  1.94
+        nearest other place: same hand             296 |    213.1 ±  17.1 |   +4.9 |  1.39
+        nearest other place: other hand            273 |    208.9 ±  15.4 |   +4.2 |  1.31
+
+  level strict: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                          3250 |   2600.3 ±  51.4 |  +12.6 |  1.25
+     a key repeated                               1204 |    917.0 ±  25.7 |  +11.2 |  1.31
+     three different keys                         2046 |   1683.2 ±  50.9 |   +7.1 |  1.22
+        of these: same order elsewhere            2046 |   1683.2 ±  50.9 |   +7.1 |  1.22
+        of these: only another order elsewhere    2189 |   2124.5 ±  46.0 |   +1.4 |  1.03
+        nearest other place: same page             130 |    122.3 ±  14.5 |   +0.5 |  1.06
+        nearest other place: same sheet            289 |    215.0 ±  12.3 |   +6.0 |  1.34
+        nearest other place: same hand             828 |    708.5 ±  35.4 |   +3.4 |  1.17
+        nearest other place: other hand            799 |    637.5 ±  31.7 |   +5.1 |  1.25
+
+  level loose: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                          5998 |   5196.6 ±  69.6 |  +11.5 |  1.15
+     a key repeated                               2261 |   1791.3 ±  29.1 |  +16.2 |  1.26
+     three different keys                         3737 |   3405.3 ±  76.0 |   +4.4 |  1.10
+        of these: same order elsewhere            3737 |   3405.3 ±  76.0 |   +4.4 |  1.10
+        of these: only another order elsewhere    2903 |   2884.7 ±  86.0 |   +0.2 |  1.01
+        nearest other place: same page             374 |    335.9 ±  27.1 |   +1.4 |  1.11
+        nearest other place: same sheet            596 |    493.7 ±  23.8 |   +4.3 |  1.21
+        nearest other place: same hand            1584 |   1439.3 ±  38.8 |   +3.7 |  1.10
+        nearest other place: other hand           1183 |   1136.4 ±  48.9 |   +1.0 |  1.04
+
+  level raw, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         72 |     38.4 |   53%
+     under 0.03        148 |     74.5 |   50%
+     under 0.1         179 |     98.8 |   55%
+     under 0.3         180 |    101.2 |   56%
+     under 1           180 |    101.2 |   56%
+     under 3           180 |    101.2 |   56%
+     under 1e+09       180 |    101.2 |   56%
+
+  level raw, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01          1 |      0.8 |   85%
+     under 0.03          1 |      0.8 |   85%
+     under 0.1           1 |      0.8 |   85%
+     under 0.3           1 |      0.8 |   85%
+     under 1             1 |      0.8 |   85%
+     under 3             1 |      0.8 |   85%
+     under 1e+09         1 |      0.8 |   85%
+
+  level S, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         56 |     30.5 |   54%
+     under 0.03        119 |     74.9 |   63%
+     under 0.1         296 |    183.3 |   62%
+     under 0.3         400 |    267.6 |   67%
+     under 1           426 |    290.2 |   68%
+     under 3           427 |    291.4 |   68%
+     under 1e+09       427 |    291.4 |   68%
+
+  level S, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01          8 |      4.9 |   61%
+     under 0.03          8 |      5.0 |   62%
+     under 0.1           8 |      5.0 |   62%
+     under 0.3           8 |      5.0 |   62%
+     under 1             8 |      5.0 |   62%
+     under 3             8 |      5.0 |   62%
+     under 1e+09         8 |      5.0 |   62%
+
+  level strict, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         40 |     28.2 |   71%
+     under 0.03        124 |     79.8 |   64%
+     under 0.1         298 |    204.1 |   68%
+     under 0.3         591 |    439.4 |   74%
+     under 1           915 |    748.1 |   82%
+     under 3          1060 |    886.0 |   84%
+     under 1e+09      1079 |    905.5 |   84%
+
+  level strict, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         42 |     18.6 |   44%
+     under 0.03         70 |     37.9 |   54%
+     under 0.1         118 |     67.1 |   57%
+     under 0.3         145 |     85.2 |   59%
+     under 1           151 |     90.8 |   60%
+     under 3           151 |     90.8 |   60%
+     under 1e+09       151 |     90.8 |   60%
+
+  level loose, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         26 |     23.0 |   88%
+     under 0.03         90 |     69.6 |   77%
+     under 0.1         286 |    208.7 |   73%
+     under 0.3         619 |    498.4 |   81%
+     under 1          1156 |   1001.5 |   87%
+     under 3          1563 |   1429.5 |   91%
+     under 1e+09      1672 |   1535.9 |   92%
+
+  level loose, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         41 |     21.0 |   51%
+     under 0.03        105 |     55.6 |   53%
+     under 0.1         209 |    129.9 |   62%
+     under 0.3         296 |    201.3 |   68%
+     under 1           381 |    275.6 |   72%
+     under 3           384 |    277.6 |   72%
+     under 1e+09       384 |    277.6 |   72%
+
+########## form bucket
+
+  level raw: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                           360 |    192.9 ±  11.9 |  +14.1 |  1.87
+     a key repeated                                 79 |     48.1 ±   8.4 |   +3.7 |  1.64
+     three different keys                          281 |    144.8 ±   9.8 |  +13.8 |  1.94
+        of these: same order elsewhere             281 |    144.8 ±   9.8 |  +13.8 |  1.94
+        of these: only another order elsewhere     367 |    302.5 ±  18.6 |   +3.5 |  1.21
+        nearest other place: same page              22 |      8.7 ±   4.0 |   +3.4 |  2.53
+        nearest other place: same sheet             46 |     15.4 ±   4.3 |   +7.1 |  2.98
+        nearest other place: same hand             134 |     69.8 ±  10.4 |   +6.2 |  1.92
+        nearest other place: other hand             79 |     50.8 ±   9.8 |   +2.9 |  1.56
+
+  level S: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                           877 |    588.1 ±  35.3 |   +8.2 |  1.49
+     a key repeated                                251 |    146.6 ±  13.2 |   +7.9 |  1.71
+     three different keys                          626 |    441.5 ±  28.6 |   +6.4 |  1.42
+        of these: same order elsewhere             626 |    441.5 ±  28.6 |   +6.4 |  1.42
+        of these: only another order elsewhere    1273 |   1114.2 ±  34.5 |   +4.6 |  1.14
+        nearest other place: same page              48 |     19.9 ±   7.1 |   +4.0 |  2.41
+        nearest other place: same sheet             75 |     38.6 ±   7.4 |   +4.9 |  1.94
+        nearest other place: same hand             267 |    190.2 ±  23.2 |   +3.3 |  1.40
+        nearest other place: other hand            236 |    192.7 ±  21.2 |   +2.0 |  1.22
+
+  level strict: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                          3486 |   2768.4 ±  49.7 |  +14.4 |  1.26
+     a key repeated                               1328 |   1025.0 ±  28.6 |  +10.6 |  1.30
+     three different keys                         2158 |   1743.3 ±  46.0 |   +9.0 |  1.24
+        of these: same order elsewhere            2158 |   1743.3 ±  46.0 |   +9.0 |  1.24
+        of these: only another order elsewhere    2442 |   2414.2 ±  56.0 |   +0.5 |  1.01
+        nearest other place: same page             116 |    113.0 ±  12.7 |   +0.2 |  1.03
+        nearest other place: same sheet            281 |    199.7 ±  17.1 |   +4.8 |  1.41
+        nearest other place: same hand             880 |    723.0 ±  34.5 |   +4.6 |  1.22
+        nearest other place: other hand            881 |    707.8 ±  32.9 |   +5.3 |  1.24
+
+  level loose: windows of three held in two lines, real | null mean ± sd | z | real / null
+     all                                          6723 |   5911.8 ±  48.8 |  +16.6 |  1.14
+     a key repeated                               2528 |   2095.9 ±  41.3 |  +10.5 |  1.21
+     three different keys                         4195 |   3815.8 ±  52.5 |   +7.2 |  1.10
+        of these: same order elsewhere            4195 |   3815.8 ±  52.5 |   +7.2 |  1.10
+        of these: only another order elsewhere    3292 |   3408.1 ±  58.3 |   -2.0 |  0.97
+        nearest other place: same page             352 |    337.4 ±  29.8 |   +0.5 |  1.04
+        nearest other place: same sheet            619 |    505.4 ±  35.0 |   +3.2 |  1.22
+        nearest other place: same hand            1789 |   1604.0 ±  33.8 |   +5.5 |  1.12
+        nearest other place: other hand           1435 |   1369.0 ±  33.2 |   +2.0 |  1.05
+
+  level raw, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         88 |     40.6 |   46%
+     under 0.03        150 |     72.5 |   48%
+     under 0.1         171 |     90.7 |   53%
+     under 0.3         173 |     92.3 |   53%
+     under 1           173 |     92.3 |   53%
+     under 3           173 |     92.3 |   53%
+     under 1e+09       173 |     92.3 |   53%
+
+  level raw, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01          0 |      0.8 |  nan%
+     under 0.03          0 |      0.8 |  nan%
+     under 0.1           0 |      0.8 |  nan%
+     under 0.3           0 |      0.8 |  nan%
+     under 1             0 |      0.8 |  nan%
+     under 3             0 |      0.8 |  nan%
+     under 1e+09         0 |      0.8 |  nan%
+
+  level S, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         70 |     41.0 |   59%
+     under 0.03        160 |     98.2 |   61%
+     under 0.1         318 |    201.3 |   63%
+     under 0.3         379 |    255.3 |   67%
+     under 1           403 |    275.3 |   68%
+     under 3           406 |    277.4 |   68%
+     under 1e+09       406 |    277.4 |   68%
+
+  level S, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01          6 |      2.8 |   47%
+     under 0.03          6 |      2.8 |   47%
+     under 0.1           6 |      2.8 |   47%
+     under 0.3           6 |      2.8 |   47%
+     under 1             6 |      2.8 |   47%
+     under 3             6 |      2.8 |   47%
+     under 1e+09         6 |      2.8 |   47%
+
+  level strict, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         51 |     34.7 |   68%
+     under 0.03        146 |     98.0 |   67%
+     under 0.1         354 |    257.1 |   73%
+     under 0.3         665 |    509.5 |   77%
+     under 1          1034 |    826.2 |   80%
+     under 3          1169 |    960.9 |   82%
+     under 1e+09      1194 |    985.5 |   83%
+
+  level strict, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         34 |     19.4 |   57%
+     under 0.03         63 |     36.5 |   58%
+     under 0.1         109 |     65.5 |   60%
+     under 0.3         133 |     80.8 |   61%
+     under 1           139 |     87.2 |   63%
+     under 3           139 |     87.2 |   63%
+     under 1e+09       139 |     87.2 |   63%
+
+  level loose, runs of 3: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         46 |     28.8 |   63%
+     under 0.03        134 |     90.2 |   67%
+     under 0.1         346 |    257.1 |   74%
+     under 0.3         751 |    602.9 |   80%
+     under 1          1326 |   1161.5 |   88%
+     under 3          1814 |   1650.9 |   91%
+     under 1e+09      1939 |   1787.2 |   92%
+
+  level loose, runs of 4: rows held in two lines with expectation under the threshold, real | null mean | share that chance gives
+     under 0.01         40 |     26.8 |   67%
+     under 0.03         97 |     64.1 |   66%
+     under 0.1         214 |    146.6 |   69%
+     under 0.3         311 |    222.3 |   71%
+     under 1           401 |    301.1 |   75%
+     under 3           412 |    309.6 |   75%
+     under 1e+09       412 |    309.6 |   75%
+
+########## form clean, level raw: maximal runs whose row of three has an expectation under 0.03
+   4 words, expectation  0.0205  ol shedy qokedy qokeedy
+        f75v.47      hand 2 sheet M1  P place  5: ol shedy qokedy qokeedy
+        f84r.22      hand 2 sheet M1  P place  4: ol shedy qokedy qokeedy
+   3 words, expectation  0.0022  chol chol kor
+        f1r.15       hand 1 sheet A1  P place  8: chol chol kor
+        f29v.3       hand 1 sheet D4  P place  1: chol chol kor
+   3 words, expectation  0.0009  dar shey cthar
+        f1r.23       hand 1 sheet A1  P place  8: dar shey cthar
+        f8v.7        hand 1 sheet A1  P place  3: dar shey cthar
+   3 words, expectation  0.0187  chol daiin cthy
+        f3r.3        hand 1 sheet A3  P place  3: chol daiin cthy
+        f15v.11      hand 1 sheet B2  P place  4: chol daiin cthy
+   3 words, expectation  0.0019  chol chy chaiin
+        f4r.3        hand 1 sheet A4  P place  2: chol chy chaiin
+        f47r.3       hand 1 sheet F2  P place  2: chol chy chaiin
+   3 words, expectation  0.0069  cho s chol
+        f6r.7        hand 1 sheet A3  P place  3: cho s chol
+        f93r.6       hand 1 sheet Q1  P place  4: cho s chol
+   3 words, expectation  0.0083  s ain ar
+        f6v.15       hand 1 sheet A3  P place  5: s ain ar
+        f111r.33     hand 3 sheet T6  P place  2: s ain ar
+   3 words, expectation  0.0024  cthor chol chor
+        f9v.2        hand 1 sheet B1  P place  4: cthor chol chor
+        f15v.12      hand 1 sheet B2  P place  2: cthor chol chor
+   3 words, expectation  0.0009  yty dy dy
+        f10r.3       hand 1 sheet B2  P place  9: yty dy dy
+        f68v3.5      hand 4 sheet I1  C place 25: yty dy dy
+   3 words, expectation  0.0000  chaiin chcthy ctho
+        f10r.4       hand 1 sheet B2  P place  2: chaiin chcthy ctho
+        f44v.12      hand 1 sheet F4  P place  3: chaiin chcthy ctho
+   3 words, expectation  0.0007  daiin qotchy qotor
+        f10r.12      hand 1 sheet B2  P place  2: daiin qotchy qotor
+        f10v.5       hand 1 sheet B2  P place  3: daiin qotchy qotor
+   3 words, expectation  0.0047  qotor chol daiin
+        f10v.5       hand 1 sheet B2  P place  5: qotor chol daiin
+        f36v.2       hand 1 sheet E4  P place  1: qotor chol daiin
+   3 words, expectation  0.0095  dy daiin chcthy
+        f14v.3       hand 1 sheet B3  P place  2: dy daiin chcthy
+        f81v.4       hand 2 sheet M4  P place  8: dy daiin chcthy
+   3 words, expectation  0.0078  daiin cthor chol
+        f15v.12      hand 1 sheet B2  P place  1: daiin cthor chol
+        f19r.10      hand 1 sheet C3  P place  1: daiin cthor chol
+   3 words, expectation  0.0006  ykeey okeey cheor
+        f17v.20      hand 1 sheet C1  P place  1: ykeey okeey cheor
+        f79r.31      hand 2 sheet M5  P place  4: ykeey okeey cheor
+   3 words, expectation  0.0061  sho cthy daiin
+        f20v.7       hand 1 sheet C4  P place  2: sho cthy daiin
+        f21v.5       hand 1 sheet C4  P place  5: sho cthy daiin
+   3 words, expectation  0.0034  chol daiin chkaiin
+        f21r.12      hand 1 sheet C4  P place  6: chol daiin chkaiin
+        f28v.5       hand 1 sheet D4  P place  2: chol daiin chkaiin
+   3 words, expectation  0.0273  chy daiin chey
+        f27r.3       hand 1 sheet D3  P place  7: chy daiin chey
+        f32v.2       hand 1 sheet D1  P place  3: chy daiin chey
+   3 words, expectation  0.0020  okedy okedy qokedy
+        f31r.10      hand 2 sheet D2  P place  3: okedy okedy qokedy
+        f84v.14      hand 2 sheet M1  P place  6: okedy okedy qokedy
+   3 words, expectation  0.0159  ar daiin dam
+        f32r.8       hand 1 sheet D1  P place  2: ar daiin dam
+        f34r.12      hand 2 sheet E2  P place 11: ar daiin dam
+   3 words, expectation  0.0179  or aiin otaiin
+        f33r.5       hand 2 sheet E1  P place  2: or aiin otaiin
+        f113v.43     hand 3 sheet T4  P place  5: or aiin otaiin
+   3 words, expectation  0.0056  aiin okal otal
+        f33r.5       hand 2 sheet E1  P place  7: aiin okal otal
+        f58r.18      hand 3 sheet H2  P place  8: aiin okal otal
+   3 words, expectation  0.0010  d aiin d
+        f35v.12      hand 1 sheet E3  P place  2: d aiin d
+        f38v.1       hand 1 sheet E3  P place  8: d aiin d
+   3 words, expectation  0.0030  okeey d aiin
+        f35v.16      hand 1 sheet E3  P place  2: okeey d aiin
+        f38v.4       hand 1 sheet E3  P place  1: okeey d aiin
+   3 words, expectation  0.0181  dar ar al
+        f39r.7       hand 2 sheet E2  P place  7: dar ar al
+        f115r.8      hand - sheet T2  P place 10: dar ar al
+   3 words, expectation  0.0128  chckhy s aiin
+        f39r.12      hand 2 sheet E2  P place  2: chckhy s aiin
+        f55r.3       hand 2 sheet G2  P place  9: chckhy s aiin
+   3 words, expectation  0.0149  saiin or aiin
+        f39v.3       hand 2 sheet E2  P place  6: saiin or aiin
+        f112v.18     hand 3 sheet T5  P place  1: saiin or aiin
+   3 words, expectation  0.0249  or aiin okaiin
+        f39v.5       hand 2 sheet E2  P place  6: or aiin okaiin
+        f55v.9       hand 2 sheet G2  P place  6: or aiin okaiin
+   3 words, expectation  0.0035  shedy qokar sheedy
+        f39v.7       hand 2 sheet E2  P place  2: shedy qokar sheedy
+        f75r.16      hand 2 sheet M1  P place  1: dshedy qokar sheedy
+   3 words, expectation  0.0241  ar aiin okaiin
+        f39v.14      hand 2 sheet E2  P place  1: tar aiin okaiin
+        f112v.9      hand 3 sheet T5  P place  2: ar aiin okaiin
+   3 words, expectation  0.0241  ar aiin okaiin
+        f39v.14      hand 2 sheet E2  P place  1: tar aiin okaiin
+        f86v5.21     hand 2 sheet N1  P place  2: ar aiin okaiin
+   3 words, expectation  0.0015  shy qokal chdy
+        f40r.3       hand 2 sheet E1  P place  1: shy qokal chdy
+        f70r2.12     hand 4 sheet J1  P place  4: shy qokal chdy
+   3 words, expectation  0.0042  oteol or aiin
+        f43v.12      hand 2 sheet F3  P place  9: oteol or aiin
+        f101r.5      hand 1 sheet S2  P place 17: oteol or aiin
+   3 words, expectation  0.0008  choky chol dam
+        f44r.10      hand 1 sheet F4  P place  6: choky chol dam
+        f114v.16     hand 3 sheet T3  P place 10: choky chol dam
+   3 words, expectation  0.0013  s aiin shee
+        f46r.3       hand 2 sheet F3  P place  9: s aiin shee
+        f78r.37      hand 2 sheet M4  P place  3: s aiin shee
+   3 words, expectation  0.0065  s ar air
+        f46v.5       hand 2 sheet F3  P place 10: s ar air
+        f67r1.4      hand 4 sheet I1  P place  3: s ar air
+   3 words, expectation  0.0025  dor chol chy
+        f47r.3       hand 1 sheet F2  P place  1: dor chol chy
+        f101r.5      hand 1 sheet S2  P place 12: dor chol chy
+   3 words, expectation  0.0161  ol or ain
+        f48v.6       hand 5 sheet F1  P place  7: ol or ain
+        f81r.5       hand 2 sheet M4  P place  7: ol or ain
+   3 words, expectation  0.0161  ol or ain
+        f48v.6       hand 5 sheet F1  P place  7: ol or ain
+        f67v2.3      hand 4 sheet I1  P place  1: tol or ain
+   3 words, expectation  0.0081  s ar cheor
+        f54v.2       hand 1 sheet G3  P place  3: s ar cheor
+        f102v1.12    hand 1 sheet S1  P place  6: s ar cheor
+   3 words, expectation  0.0036  chor cheky chol
+        f54v.4       hand 1 sheet G3  P place  2: chor cheky chol
+        f89r2.13     hand 1 sheet O2  P place  8: chor cheky chol
+   3 words, expectation  0.0076  ol chol cthol
+        f54v.12      hand 1 sheet G3  P place  1: tol chol cthol
+        f93r.31      hand 1 sheet Q1  P place  1: ol chol cthol
+   3 words, expectation  0.0116  or aiin chody
+        f55r.2       hand 2 sheet G2  P place  2: or aiin chody
+        f86v5.32     hand 2 sheet N1  P place  6: or aiin chody
+   3 words, expectation  0.0062  qoky dar al
+        f58r.32      hand 3 sheet H2  P place  4: qoky dar al
+        f116r.15     hand 3 sheet T1  P place  8: qoky dar al
+   3 words, expectation  0.0237  s aiin al
+        f58v.27      hand 3 sheet H2  P place  2: s aiin al
+        f77r.42      hand 2 sheet M3  P place  6: s aiin al
+   3 words, expectation  0.0208  aiin al y
+        f58v.27      hand 3 sheet H2  P place  3: aiin al y
+        f72r2.6      hand 4 sheet K1  C place 32: aiin al y
+   3 words, expectation  0.0161  ol or ain
+        f67v2.3      hand 4 sheet I1  P place  1: tol or ain
+        f81r.5       hand 2 sheet M4  P place  7: ol or ain
+   3 words, expectation  0.0151  chy s aiin
+        f71r.1       hand 4 sheet K1  C place 20: chy s aiin
+        f88r.20      hand 1 sheet O2  P place  4: chy s aiin
+   3 words, expectation  0.0241  or ar al
+        f71r.1       hand 4 sheet K1  C place 24: or ar al
+        f112r.32     hand 3 sheet T5  P place  1: sor ar al
+   3 words, expectation  0.0241  or ar al
+        f71r.1       hand 4 sheet K1  C place 24: or ar al
+        f76r.55      hand 2 sheet M2  P place  3: or ar al
+   3 words, expectation  0.0002  okeeor cheey okeey
+        f72v2.1      hand 4 sheet K1  C place 26: okeeor cheey okeey
+        f102v2.36    hand 1 sheet S1  P place  1: okeeor cheey okeey
+   3 words, expectation  0.0049  chedy keedy qokedy
+        f75r.13      hand 2 sheet M1  P place  1: pchedy keedy qokedy
+        f78r.9       hand 2 sheet M4  P place  1: schedy keedy qokedy
+   3 words, expectation  0.0105  qokedy qokedy qokedy
+        f75r.13      hand 2 sheet M1  P place  3: qokedy qokedy qokedy
+        f79v.19      hand 2 sheet M5  P place  5: qokedy qokedy qokedy
+   3 words, expectation  0.0105  qokedy qokedy qokedy
+        f75r.13      hand 2 sheet M1  P place  4: qokedy qokedy qokedy
+        f79v.19      hand 2 sheet M5  P place  5: qokedy qokedy qokedy
+   3 words, expectation  0.0033  shedy qol otain
+        f75r.18      hand 2 sheet M1  P place  4: shedy qol otain
+        f81r.25      hand 2 sheet M4  P place  2: shedy qol otain
+   3 words, expectation  0.0248  shey qokain chedy
+        f75r.22      hand 2 sheet M1  P place  2: shey qokain chedy
+        f80v.12      hand 2 sheet M5  P place  3: shey qokain chedy
+   3 words, expectation  0.0248  shey qokain chedy
+        f75r.22      hand 2 sheet M1  P place  2: shey qokain chedy
+        f111v.39     hand 3 sheet T6  P place  8: shey qokain chedy
+   3 words, expectation  0.0025  l sheedy qokeedy
+        f75r.28      hand 2 sheet M1  P place  8: l sheedy qokeedy
+        f104r.4      hand 3 sheet T2  P place  2: l sheedy qokeedy
+   3 words, expectation  0.0221  shedy qokain dar
+        f75r.32      hand 2 sheet M1  P place  3: shedy qokain dar
+        f76r.29      hand 2 sheet M2  P place  5: shedy qokain dar
+   3 words, expectation  0.0144  l chedy qokain
+        f75r.33      hand 2 sheet M1  P place  5: l chedy qokain
+        f78r.18      hand 2 sheet M4  P place  2: l chedy qokain
+   3 words, expectation  0.0221  dar shedy qokain
+        f75r.35      hand 2 sheet M1  P place  5: dar shedy qokain
+        f75r.40      hand 2 sheet M1  P place  1: dar shedy qokain
+   3 words, expectation  0.0205  shedy qokedy qokeedy
+        f75r.42      hand 2 sheet M1  P place  1: dshedy qokedy qokeedy
+        f84r.15      hand 2 sheet M1  P place  3: shedy qokedy qokeedy
+   3 words, expectation  0.0205  shedy qokedy qokeedy
+        f75r.42      hand 2 sheet M1  P place  1: dshedy qokedy qokeedy
+        f75v.47      hand 2 sheet M1  P place  6: shedy qokedy qokeedy
+   3 words, expectation  0.0205  shedy qokedy qokeedy
+        f75r.42      hand 2 sheet M1  P place  1: dshedy qokedy qokeedy
+        f84r.22      hand 2 sheet M1  P place  5: shedy qokedy qokeedy
+   3 words, expectation  0.0009  okal dal olchedy
+        f75v.3       hand 2 sheet M1  P place  4: okal dal olchedy
+        f78v.5       hand 2 sheet M4  P place  9: okal dal olchedy
+   3 words, expectation  0.0013  sheckhy qokedy qokedy
+        f75v.14      hand 2 sheet M1  P place  2: sheckhy qokedy qokedy
+        f75v.46      hand 2 sheet M1  P place  3: sheckhy qokedy qokedy
+   3 words, expectation  0.0208  shedy qokain shey
+        f75v.41      hand 2 sheet M1  P place  2: shedy qokain shey
+        f80r.35      hand 2 sheet M5  P place  7: shedy qokain shey
+   3 words, expectation  0.0261  ol chedy qol
+        f75v.44      hand 2 sheet M1  P place  5: ol chedy qol
+        f78v.22      hand 2 sheet M4  P place  8: ol chedy qol
+   3 words, expectation  0.0261  ol chedy qol
+        f75v.44      hand 2 sheet M1  P place  5: ol chedy qol
+        f84v.16      hand 2 sheet M1  P place  2: ol chedy qol
+   3 words, expectation  0.0058  qol chedy qol
+        f75v.44      hand 2 sheet M1  P place  7: qol chedy qol
+        f78v.11      hand 2 sheet M4  P place  1: qol chedy qol
+   3 words, expectation  0.0006  qokain olshey qokain
+        f75v.47      hand 2 sheet M1  P place  1: qokain olshey qokain
+        f80v.31      hand 2 sheet M5  P place  7: qokain olshey qokain
+   3 words, expectation  0.0205  shedy qokedy qokeedy
+        f75v.47      hand 2 sheet M1  P place  6: shedy qokedy qokeedy
+        f84r.15      hand 2 sheet M1  P place  3: shedy qokedy qokeedy
+   3 words, expectation  0.0006  olkedy qokedy qoky
+        f75v.60      hand 2 sheet M1  P place  1: kolkedy qokedy qoky
+        f84r.31      hand 2 sheet M1  P place  8: olkedy qokedy qoky
+   3 words, expectation  0.0006  qokedy lkedy chdy
+        f76r.5       hand 2 sheet M2  P place  8: qokedy lkedy chdy
+        f76v.17      hand 2 sheet M2  P place  8: qokedy lkedy chdy
+   3 words, expectation  0.0291  al ar aiin
+        f76r.15      hand 2 sheet M2  P place  4: al ar aiin
+        f113v.2      hand 3 sheet T4  P place 11: al ar aiin
+   3 words, expectation  0.0186  qokar shedy shedy
+        f76r.19      hand 2 sheet M2  P place  6: qokar shedy shedy
+        f76r.29      hand 2 sheet M2  P place  1: qokar shedy shedy
+   3 words, expectation  0.0071  sheedy qokedy chedy
+        f76r.23      hand 2 sheet M2  P place  1: sheedy qokedy chedy
+        f77v.9       hand 2 sheet M3  P place  9: sheedy qokedy chedy
+   3 words, expectation  0.0071  sheedy qokedy chedy
+        f76r.23      hand 2 sheet M2  P place  1: sheedy qokedy chedy
+        f84r.39      hand 2 sheet M1  P place  2: sheedy qokedy chedy
+   3 words, expectation  0.0114  chedy qokain chckhy
+        f76r.23      hand 2 sheet M2  P place  4: chedy qokain chckhy
+        f80v.41      hand 2 sheet M5  P place  7: chedy qokain chckhy
+   3 words, expectation  0.0107  qokar shedy qokain
+        f76r.29      hand 2 sheet M2  P place  4: qokar shedy qokain
+        f83v.26      hand 2 sheet M2  P place  4: qokar shedy qokain
+   3 words, expectation  0.0190  daiin chey lchedy
+        f76r.42      hand 2 sheet M2  P place  4: daiin chey lchedy
+        f83r.3       hand 2 sheet M2  P place  5: daiin chey lchedy
+   3 words, expectation  0.0117  qokedy qokeedy qokedy
+        f76r.52      hand 2 sheet M2  P place  2: qokedy qokeedy qokedy
+        f84r.15      hand 2 sheet M1  P place  4: qokedy qokeedy qokedy
+   3 words, expectation  0.0220  qol shedy ol
+        f76r.53      hand 2 sheet M2  P place  2: qol shedy ol
+        f84r.23      hand 2 sheet M1  P place  9: qol shedy ol
+   3 words, expectation  0.0153  sheey or ar
+        f76r.55      hand 2 sheet M2  P place  2: sheey or ar
+        f112v.3      hand 3 sheet T5  P place  3: sheey or ar
+   3 words, expectation  0.0241  or ar al
+        f76r.55      hand 2 sheet M2  P place  3: or ar al
+        f112r.32     hand 3 sheet T5  P place  1: sor ar al
+   3 words, expectation  0.0049  qoteedy qokaiin shedy
+        f77r.11      hand 2 sheet M3  P place  1: qoteedy qokaiin shedy
+        f77r.14      hand 2 sheet M3  P place  4: qoteedy qokaiin shedy
+   3 words, expectation  0.0066  shedy qokeedy qotedy
+        f77r.14      hand 2 sheet M3  P place  6: shedy qokeedy qotedy
+        f77r.27      hand 2 sheet M3  P place  4: shedy qokeedy qotedy
+   3 words, expectation  0.0205  shedy qokeedy qokedy
+        f77r.21      hand 2 sheet M3  P place  2: shedy qokeedy qokedy
+        f78v.7       hand 2 sheet M4  P place  5: shedy qokeedy qokedy
+   3 words, expectation  0.0008  chedy qolchedy qokaiin
+        f77r.34      hand 2 sheet M3  P place  3: chedy qolchedy qokaiin
+        f80v.3       hand 2 sheet M5  P place  1: schedy qolchedy qokaiin
+   3 words, expectation  0.0126  s ain ol
+        f77r.45      hand 2 sheet M3  P place  7: s ain ol
+        f89v1.11     hand 1 sheet O2  P place  2: s ain ol
+   3 words, expectation  0.0071  sheedy qokedy chedy
+        f77v.9       hand 2 sheet M3  P place  9: sheedy qokedy chedy
+        f84r.39      hand 2 sheet M1  P place  2: sheedy qokedy chedy
+   3 words, expectation  0.0181  shedy qokeedy dal
+        f77v.11      hand 2 sheet M3  P place  8: shedy qokeedy dal
+        f84r.37      hand 2 sheet M1  P place  4: shedy qokeedy dal
+   3 words, expectation  0.0186  shedy qokedy qokain
+        f77v.16      hand 2 sheet M3  P place  4: shedy qokedy qokain
+        f77v.38      hand 2 sheet M3  P place  2: shedy qokedy qokain
+   3 words, expectation  0.0131  qokal shedy qokedy
+        f77v.36      hand 2 sheet M3  P place  2: qokal shedy qokedy
+        f83r.23      hand 2 sheet M2  P place  3: qokal shedy qokedy
+   3 words, expectation  0.0044  qokedy lchedy qokedy
+        f77v.36      hand 2 sheet M3  P place  4: qokedy lchedy qokedy
+        f106r.10     hand 3 sheet T4  P place  5: qokedy lchedy qokedy
+   3 words, expectation  0.0063  otedy qokedy qokedy
+        f78r.7       hand 2 sheet M4  P place  2: otedy qokedy qokedy
+        f108r.31     hand 3 sheet T6  P place  7: otedy qokedy qokedy
+   3 words, expectation  0.0101  o l chedy
+        f78r.18      hand 2 sheet M4  P place  1: o l chedy
+        f82v.7       hand 2 sheet M3  P place  2: o l chedy
+   3 words, expectation  0.0083  aiin okeedy qokain
+        f78r.19      hand 2 sheet M4  P place  3: aiin okeedy qokain
+        f106v.23     hand 3 sheet T4  P place 11: aiin okeedy qokain
+   3 words, expectation  0.0166  shedy qol shedy
+        f78r.40      hand 2 sheet M4  P place  1: shedy qol shedy
+        f80r.35      hand 2 sheet M5  P place  5: shedy qol shedy
+   3 words, expectation  0.0062  dar okal dal
+        f78v.5       hand 2 sheet M4  P place  8: dar okal dal
+        f89v2.16     hand 1 sheet O2  P place  9: dar okal dal
+   3 words, expectation  0.0120  y shedy otedy
+        f78v.7       hand 2 sheet M4  P place  2: y shedy otedy
+        f84r.14      hand 2 sheet M1  P place  7: y shedy otedy
+   3 words, expectation  0.0122  otedy shedy qokeedy
+        f78v.7       hand 2 sheet M4  P place  4: otedy shedy qokeedy
+        f84r.37      hand 2 sheet M1  P place  3: otedy shedy qokeedy
+   3 words, expectation  0.0261  ol chedy qol
+        f78v.22      hand 2 sheet M4  P place  8: ol chedy qol
+        f84v.16      hand 2 sheet M1  P place  2: ol chedy qol
+   3 words, expectation  0.0058  qol cheey chey
+        f79r.14      hand 2 sheet M5  P place  5: qol cheey chey
+        f103r.50     hand 3 sheet T1  P place  4: qol cheey chey
+   3 words, expectation  0.0276  r aiin ol
+        f79r.15      hand 2 sheet M5  P place  7: r aiin ol
+        f108v.20     hand 3 sheet T6  P place  9: r aiin ol
+   3 words, expectation  0.0119  shey qokar shedy
+        f79r.25      hand 2 sheet M5  P place  4: shey qokar shedy
+        f83v.26      hand 2 sheet M2  P place  3: shey qokar shedy
+   3 words, expectation  0.0015  shedy qotain oteedy
+        f79r.41      hand 2 sheet M5  P place  2: shedy qotain oteedy
+        f108v.30     hand 3 sheet T6  P place  9: shedy qotain oteedy
+   3 words, expectation  0.0106  shedy qokeey okain
+        f79v.38      hand 2 sheet M5  P place  4: shedy qokeey okain
+        f79v.41      hand 2 sheet M5  P place  1: yshedy qokeey okain
+   3 words, expectation  0.0156  qokeedy qokar ol
+        f79v.40      hand 2 sheet M5  P place  8: qokeedy qokar ol
+        f80r.16      hand 2 sheet M5  P place  2: qokeedy qokar ol
+   3 words, expectation  0.0127  qokar qokain chedy
+        f80r.13      hand 2 sheet M5  P place  8: qokar qokain chedy
+        f80v.4       hand 2 sheet M5  P place  2: qokar qokain chedy
+   3 words, expectation  0.0022  qokal chcthy qokain
+        f80r.19      hand 2 sheet M5  P place  7: qokal chcthy qokain
+        f80r.30      hand 2 sheet M5  P place  2: qokal chcthy qokain
+   3 words, expectation  0.0086  shey l shey
+        f80r.23      hand 2 sheet M5  P place  1: yshey l shey
+        f103v.41     hand 3 sheet T1  P place  2: shey l shey
+   3 words, expectation  0.0113  r ol dain
+        f80r.24      hand 2 sheet M5  P place  4: r ol dain
+        f111v.18     hand 3 sheet T6  P place 12: r ol dain
+   3 words, expectation  0.0024  chedy qokain checthy
+        f80r.44      hand 2 sheet M5  P place  4: chedy qokain checthy
+        f83r.16      hand 2 sheet M2  P place  5: chedy qokain checthy
+   3 words, expectation  0.0288  ol s al
+        f80r.51      hand 2 sheet M5  P place  2: ol s al
+        f101r.8      hand 1 sheet S2  P place 13: ol s al
+   3 words, expectation  0.0248  shey qokain chedy
+        f80v.12      hand 2 sheet M5  P place  3: shey qokain chedy
+        f111v.39     hand 3 sheet T6  P place  8: shey qokain chedy
+   3 words, expectation  0.0043  ol olor chey
+        f80v.13      hand 2 sheet M5  P place  3: ol olor chey
+        f82v.30      hand 2 sheet M3  P place  1: pol olor chey
+   3 words, expectation  0.0283  cheey daiin shey
+        f80v.20      hand 2 sheet M5  P place  3: cheey daiin shey
+        f82r.1       hand 2 sheet M3  P place  6: cheey daiin shey
+   3 words, expectation  0.0127  ol ol olaiin
+        f81r.5       hand 2 sheet M4  P place  4: ol ol olaiin
+        f99v.34      hand 1 sheet S1  P place  2: ol ol olaiin
+   3 words, expectation  0.0065  ol cheedy qokeedy
+        f81r.15      hand 2 sheet M4  P place  2: ol cheedy qokeedy
+        f83v.24      hand 2 sheet M2  P place  1: ol cheedy qokeedy
+   3 words, expectation  0.0017  cheedy qokeedy otedy
+        f81r.15      hand 2 sheet M4  P place  3: cheedy qokeedy otedy
+        f108r.38     hand 3 sheet T6  P place  2: cheedy qokeedy otedy
+   3 words, expectation  0.0125  qol chedy qokeey
+        f81r.20      hand 2 sheet M4  P place  2: qol chedy qokeey
+        f82r.21      hand 2 sheet M3  P place  7: qol chedy qokeey
+   3 words, expectation  0.0028  sar shedy qol
+        f81r.25      hand 2 sheet M4  P place  1: sar shedy qol
+        f82r.6       hand 2 sheet M3  P place  1: sar shedy qol
+   3 words, expectation  0.0255  dal dar ol
+        f81v.1       hand 2 sheet M4  P place  5: dal dar ol
+        f84v.14      hand 2 sheet M1  P place  9: dal dar ol
+   3 words, expectation  0.0253  dain dy daiin
+        f81v.4       hand 2 sheet M4  P place  7: dain dy daiin
+        f84v.11      hand 2 sheet M1  P place  7: dain dy daiin
+   3 words, expectation  0.0163  l s aiin
+        f81v.6       hand 2 sheet M4  P place  7: l s aiin
+        f104r.45     hand 3 sheet T2  P place  3: l s aiin
+   3 words, expectation  0.0163  l s aiin
+        f81v.6       hand 2 sheet M4  P place  7: l s aiin
+        f108v.18     hand 3 sheet T6  P place 12: l s aiin
+   3 words, expectation  0.0156  chey qol chedy
+        f81v.25      hand 2 sheet M4  P place  8: chey qol chedy
+        f104v.4      hand 3 sheet T2  P place  7: chey qol chedy
+   3 words, expectation  0.0156  chey qol chedy
+        f81v.25      hand 2 sheet M4  P place  8: chey qol chedy
+        f82r.21      hand 2 sheet M3  P place  6: chey qol chedy
+   3 words, expectation  0.0156  chey qol chedy
+        f81v.25      hand 2 sheet M4  P place  8: chey qol chedy
+        f111v.32     hand 3 sheet T6  P place  6: chey qol chedy
+   3 words, expectation  0.0229  r or ol
+        f82r.16      hand 2 sheet M3  P place  5: r or ol
+        f101r.2      hand 1 sheet S2  P place  9: r or ol
+   3 words, expectation  0.0156  chey qol chedy
+        f82r.21      hand 2 sheet M3  P place  6: chey qol chedy
+        f111v.32     hand 3 sheet T6  P place  6: chey qol chedy
+   3 words, expectation  0.0156  chey qol chedy
+        f82r.21      hand 2 sheet M3  P place  6: chey qol chedy
+        f104v.4      hand 3 sheet T2  P place  7: chey qol chedy
+   3 words, expectation  0.0102  aiin oteey qokaiin
+        f82r.26      hand 2 sheet M3  P place  6: aiin oteey qokaiin
+        f113r.9      hand 3 sheet T4  P place  2: aiin oteey qokaiin
+   3 words, expectation  0.0094  qoky shedy qokaiin
+        f82v.29      hand 2 sheet M3  P place  3: qoky shedy qokaiin
+        f103v.6      hand 3 sheet T1  P place  7: qoky shedy qokaiin
+   3 words, expectation  0.0104  chey qokain o
+        f82v.32      hand 2 sheet M3  P place  4: chey qokain o
+        f111v.49     hand 3 sheet T6  P place  9: chey qokain o
+   3 words, expectation  0.0127  cheol shedy qokaiin
+        f82v.38      hand 2 sheet M3  P place  1: pcheol shedy qokaiin
+        f83v.27      hand 2 sheet M2  P place  2: cheol shedy qokaiin
+   3 words, expectation  0.0234  qokaiin chedy qokeedy
+        f83r.6       hand 2 sheet M2  P place  5: qokaiin chedy qokeedy
+        f107v.35     hand 3 sheet T5  P place  7: qokaiin chedy qokeedy
+   3 words, expectation  0.0191  okaiin chedy qokeedy
+        f83v.18      hand 2 sheet M2  P place  6: okaiin chedy qokeedy
+        f116r.38     hand 3 sheet T1  P place  7: okaiin chedy qokeedy
+   3 words, expectation  0.0205  shedy qokedy qokeedy
+        f84r.15      hand 2 sheet M1  P place  3: shedy qokedy qokeedy
+        f84r.22      hand 2 sheet M1  P place  5: shedy qokedy qokeedy
+   3 words, expectation  0.0157  chedy okain chey
+        f84r.15      hand 2 sheet M1  P place  7: chedy okain chey
+        f111v.32     hand 3 sheet T6  P place  8: chedy okain chey
+   3 words, expectation  0.0130  qokedy qokeedy qokeedy
+        f84r.22      hand 2 sheet M1  P place  6: qokedy qokeedy qokeedy
+        f108r.48     hand 3 sheet T6  P place  9: qokedy qokeedy qokeedy
+   3 words, expectation  0.0271  qokeedy qokeedy chedy
+        f84r.22      hand 2 sheet M1  P place  7: qokeedy qokeedy chedy
+        f108v.52     hand 3 sheet T6  P place  3: qokeedy qokeedy chedy
+   3 words, expectation  0.0174  or aiin otar
+        f85r1.33     hand 2 sheet N1  P place  7: or aiin otar
+        f86v5.13     hand 2 sheet N1  P place  8: or aiin otar
+   3 words, expectation  0.0057  or aiin ody
+        fRos.122     hand 4 sheet N1  C place 13: or aiin ody
+        f86v5.23     hand 2 sheet N1  P place  9: or aiin ody
+   3 words, expectation  0.0066  otedy otar aiin
+        fRos.122     hand 4 sheet N1  C place 28: otedy otar aiin
+        f111r.7      hand 3 sheet T6  P place 10: otedy otar aiin
+   3 words, expectation  0.0016  sheey qokol cheol
+        f86v6.9      hand 2 sheet N1  P place  4: sheey qokol cheol
+        f89v1.6      hand 1 sheet O2  P place  2: sheey qokol cheol
+   3 words, expectation  0.0027  or aiiin qokaiin
+        f86v6.19     hand 2 sheet N1  P place  4: or aiiin qokaiin
+        f105r.33     hand 3 sheet T3  P place  7: or aiiin qokaiin
+   3 words, expectation  0.0241  ar aiin okaiin
+        f86v5.21     hand 2 sheet N1  P place  2: ar aiin okaiin
+        f112v.9      hand 3 sheet T5  P place  2: ar aiin okaiin
+   3 words, expectation  0.0246  cheey or aiin
+        f86v5.23     hand 2 sheet N1  P place  8: cheey or aiin
+        f88r.27      hand 1 sheet O2  P place  6: cheey or aiin
+   3 words, expectation  0.0105  sheol s aiin
+        f89r2.25     hand 1 sheet O2  P place  3: sheol s aiin
+        f89v2.7      hand 1 sheet O2  P place  2: sheol s aiin
+   3 words, expectation  0.0001  okeol ockhey chol
+        f99r.48      hand 1 sheet S1  P place  2: okeol ockhey chol
+        f104v.3      hand 3 sheet T2  P place  5: okeol ockhey chol
+   3 words, expectation  0.0228  or aiin cheol
+        f101r.5      hand 1 sheet S2  P place  5: or aiin cheol
+        f112r.20     hand 3 sheet T5  P place  2: or aiin cheol
+   3 words, expectation  0.0228  or aiin cheol
+        f101r.5      hand 1 sheet S2  P place  5: or aiin cheol
+        f102v2.22    hand 1 sheet S1  P place  2: or aiin cheol
+   3 words, expectation  0.0109  qokeey dol ol
+        f102r2.11    hand 1 sheet S1  P place  5: qokeey dol ol
+        f102v2.20    hand 1 sheet S1  P place  7: qokeey dol ol
+   3 words, expectation  0.0228  or aiin cheol
+        f102v2.22    hand 1 sheet S1  P place  2: or aiin cheol
+        f112r.20     hand 3 sheet T5  P place  2: or aiin cheol
+   3 words, expectation  0.0001  okeey lr ain
+        f103r.49     hand 3 sheet T1  P place  1: okeey lr ain
+        f103v.13     hand 3 sheet T1  P place  7: okeey lr ain
+   3 words, expectation  0.0125  cheey chey qokeey
+        f103r.50     hand 3 sheet T1  P place  5: cheey chey qokeey
+        f108r.15     hand 3 sheet T6  P place  2: cheey chey qokeey
+   3 words, expectation  0.0108  chey qokeey okeey
+        f103r.50     hand 3 sheet T1  P place  6: chey qokeey okeey
+        f116r.17     hand 3 sheet T1  P place  2: chey qokeey okeey
+   3 words, expectation  0.0271  chedy qokeey qokeey
+        f103r.53     hand 3 sheet T1  P place  6: chedy qokeey qokeey
+        f112v.16     hand 3 sheet T5  P place  6: chedy qokeey qokeey
+   3 words, expectation  0.0271  chedy qokeey qokeey
+        f103r.53     hand 3 sheet T1  P place  6: chedy qokeey qokeey
+        f108v.46     hand 3 sheet T6  P place  8: chedy qokeey qokeey
+   3 words, expectation  0.0054  qokeey qokeey lchedy
+        f103r.53     hand 3 sheet T1  P place  7: qokeey qokeey lchedy
+        f111r.20     hand 3 sheet T6  P place  1: qokeey qokeey lchedy
+   3 words, expectation  0.0099  y cheey qokeey
+        f103v.4      hand 3 sheet T1  P place  1: y cheey qokeey
+        f107v.47     hand 3 sheet T5  P place  1: y cheey qokeey
+   3 words, expectation  0.0119  chedy qokaiin otaiin
+        f104r.34     hand 3 sheet T2  P place  5: chedy qokaiin otaiin
+        f104r.45     hand 3 sheet T2  P place  8: chedy qokaiin otaiin
+   3 words, expectation  0.0163  l s aiin
+        f104r.45     hand 3 sheet T2  P place  3: l s aiin
+        f108v.18     hand 3 sheet T6  P place 12: l s aiin
+   3 words, expectation  0.0156  chey qol chedy
+        f104v.4      hand 3 sheet T2  P place  7: chey qol chedy
+        f111v.32     hand 3 sheet T6  P place  6: chey qol chedy
+   3 words, expectation  0.0161  chey qokeedy qokedy
+        f105r.8      hand 3 sheet T3  P place  6: chey qokeedy qokedy
+        f108v.38     hand 3 sheet T6  P place  4: chey qokeedy qokedy
+   3 words, expectation  0.0004  qotchdy qotar shedy
+        f106v.11     hand 3 sheet T4  P place  5: qotchdy qotar shedy
+        f106v.16     hand 3 sheet T4  P place  6: qotchdy qotar shedy
+   3 words, expectation  0.0006  qokal otal otam
+        f106v.12     hand 3 sheet T4  P place  8: qokal otal otam
+        f107r.41     hand 3 sheet T5  P place  4: qokal otal otam
+   3 words, expectation  0.0206  ar aiin okeey
+        f108r.11     hand 3 sheet T6  P place  2: ar aiin okeey
+        f108v.12     hand 3 sheet T6  P place  9: ar aiin okeey
+   3 words, expectation  0.0144  qokeey qokeedy qokeey
+        f108r.42     hand 3 sheet T6  P place  2: qokeey qokeedy qokeey
+        f108v.13     hand 3 sheet T6  P place  3: qokeey qokeedy qokeey
+   3 words, expectation  0.0271  chedy qokeey qokeey
+        f108v.46     hand 3 sheet T6  P place  8: chedy qokeey qokeey
+        f112v.16     hand 3 sheet T5  P place  6: chedy qokeey qokeey
+   3 words, expectation  0.0037  oteedy okedy chedy
+        f111v.4      hand 3 sheet T6  P place  9: oteedy okedy chedy
+        f111v.41     hand 3 sheet T6  P place  6: oteedy okedy chedy
+   3 words, expectation  0.0014  l keey qokain
+        f111v.8      hand 3 sheet T6  P place  8: l keey qokain
+        f113v.32     hand 3 sheet T4  P place  2: l keey qokain
+   3 words, expectation  0.0029  o l r
+        f111v.18     hand 3 sheet T6  P place 10: o l r
+        f115v.38     hand 3 sheet T2  P place  8: o l r
+   3 words, expectation  0.0234  ar al ar
+        f112r.32     hand 3 sheet T5  P place  2: ar al ar
+        f113v.2      hand 3 sheet T4  P place 10: ar al ar
+   3 words, expectation  0.0017  lkar ar al
+        f113r.4      hand 3 sheet T4  P place  9: lkar ar al
+        f113r.43     hand 3 sheet T4  P place  3: lkar ar al
+   177 maximal runs from 148 rows of three
+
+########## form clean, level S: maximal runs whose row of three has an expectation under 0.03
+   4 words, expectation  0.0035  tchy tchy ky aiin
+        f19r.1       hand 1 sheet C3  P place  5: tchy qotchy qoky daiin
+        f19r.5       hand 1 sheet C3  P place  1: otchy tchy qoky daiin
+   3 words, expectation  0.0165  shey kol chol
+        f1r.15       hand 1 sheet A1  P place  6: shey kol chol
+        f82v.26      hand 2 sheet M3  P place  2: shey qokol chol
+   3 words, expectation  0.0101  chol chol kor
+        f1r.15       hand 1 sheet A1  P place  8: chol chol kor
+        f29v.3       hand 1 sheet D4  P place  1: chol chol kor
+   3 words, expectation  0.0025  ar shey cthar
+        f1r.23       hand 1 sheet A1  P place  8: dar shey cthar
+        f8v.7        hand 1 sheet A1  P place  3: dar shey cthar
+   3 words, expectation  0.0068  r chy cho
+        f1v.2        hand 1 sheet A1  P place  3: or ochy dcho
+        f32v.4       hand 1 sheet D1  P place  7: r chy dcho
+   3 words, expectation  0.0136  chol daiin chol
+        f3r.20       hand 1 sheet A3  P place  2: chol odaiin chol
+        f89r1.8      hand 1 sheet O2  P place  2: chol qodaiin chol
+   3 words, expectation  0.0027  chol chy chaiin
+        f4r.3        hand 1 sheet A4  P place  2: chol chy chaiin
+        f47r.3       hand 1 sheet F2  P place  2: chol chy chaiin
+   3 words, expectation  0.0092  cho s chol
+        f6r.7        hand 1 sheet A3  P place  3: cho s chol
+        f93r.6       hand 1 sheet Q1  P place  4: cho s chol
+   3 words, expectation  0.0030  cthor chol chor
+        f9v.2        hand 1 sheet B1  P place  4: cthor chol chor
+        f15v.12      hand 1 sheet B2  P place  2: cthor chol chor
+   3 words, expectation  0.0000  chaiin chcthy ctho
+        f10r.4       hand 1 sheet B2  P place  2: chaiin chcthy ctho
+        f44v.12      hand 1 sheet F4  P place  3: chaiin chcthy ctho
+   3 words, expectation  0.0017  tchol chol cthy
+        f10r.5       hand 1 sheet B2  P place  2: qotchol chol cthy
+        f56r.15      hand 1 sheet G1  P place  2: tchol chol cthy
+   3 words, expectation  0.0101  chor tol chol
+        f10r.8       hand 1 sheet B2  P place  2: chor otol chol
+        f19v.9       hand 1 sheet C3  P place  3: chor ytol chol
+   3 words, expectation  0.0110  aiin tchy tor
+        f10r.12      hand 1 sheet B2  P place  2: daiin qotchy qotor
+        f10v.5       hand 1 sheet B2  P place  3: daiin qotchy qotor
+   3 words, expectation  0.0025  pcheey ty aiin
+        f10v.1       hand 1 sheet B2  P place  4: pcheey qoty daiin
+        f76v.34      hand 2 sheet M2  P place  6: opcheey oty saiin
+   3 words, expectation  0.0025  pcheey ty aiin
+        f10v.1       hand 1 sheet B2  P place  4: pcheey qoty daiin
+        f86v5.33     hand 2 sheet N1  P place  7: qopcheey oty daiin
+   3 words, expectation  0.0138  chy ky chol
+        f10v.7       hand 1 sheet B2  P place  2: chy ky chol
+        f13r.7       hand 1 sheet B4  P place  1: dchy qoky chol
+   3 words, expectation  0.0104  chol chol chody
+        f15v.9       hand 1 sheet B2  P place  3: chol chol chody
+        f49r.15      hand 1 sheet G1  P place  1: ochol chol chody
+   3 words, expectation  0.0165  aiin cthor chol
+        f15v.12      hand 1 sheet B2  P place  1: daiin cthor chol
+        f19r.10      hand 1 sheet C3  P place  1: daiin cthor chol
+   3 words, expectation  0.0045  tchor y ky
+        f16v.2       hand 1 sheet B1  P place  1: ytchor y ky
+        f36v.4       hand 1 sheet E4  P place  1: qotchor y ky
+   3 words, expectation  0.0216  keey keey cheor
+        f17v.20      hand 1 sheet C1  P place  1: ykeey okeey cheor
+        f79r.31      hand 2 sheet M5  P place  4: ykeey okeey cheor
+   3 words, expectation  0.0288  tchy teey aiin
+        f19v.5       hand 1 sheet C3  P place  1: qotchy qoteey daiin
+        f20r.12      hand 1 sheet C4  P place  5: tchy qoteey daiin
+   3 words, expectation  0.0140  sho cthy aiin
+        f20v.7       hand 1 sheet C4  P place  2: sho cthy daiin
+        f21v.5       hand 1 sheet C4  P place  5: sho cthy daiin
+   3 words, expectation  0.0067  chol aiin chkaiin
+        f21r.12      hand 1 sheet C4  P place  6: chol daiin chkaiin
+        f28v.5       hand 1 sheet D4  P place  2: chol daiin chkaiin
+   3 words, expectation  0.0235  tedy kedy tedy
+        f26r.4       hand 2 sheet D2  P place  3: ytedy qokedy ytedy
+        f108r.32     hand 3 sheet T6  P place  5: otedy okedy otedy
+   3 words, expectation  0.0056  y t chey
+        f27r.8       hand 1 sheet D3  P place  5: dy t chey
+        f56r.10      hand 1 sheet G1  P place  5: y t chey
+   3 words, expectation  0.0130  r chey kor
+        f29r.9       hand 1 sheet D4  P place  2: qor chey kor
+        f37r.7       hand 1 sheet E4  P place  1: sor chey kor
+   3 words, expectation  0.0053  d aiin d
+        f35v.12      hand 1 sheet E3  P place  2: d aiin d
+        f38v.1       hand 1 sheet E3  P place  8: d aiin d
+   3 words, expectation  0.0083  chdy chdy kaiin
+        f39r.5       hand 2 sheet E2  P place  1: dchdy chdy ykaiin
+        f95r1.2      hand 3 sheet Q2  P place  2: chdy chdy qokaiin
+   3 words, expectation  0.0095  chody cheor aiin
+        f39v.4       hand 2 sheet E2  P place  3: chody cheor aiin
+        f47v.6       hand 1 sheet F2  P place  1: chody cheor saiin
+   3 words, expectation  0.0052  r sheky kain
+        f39v.5       hand 2 sheet E2  P place  2: or sheky kain
+        f75v.3       hand 2 sheet M1  P place  1: sor sheky qokain
+   3 words, expectation  0.0094  shedy kar sheedy
+        f39v.7       hand 2 sheet E2  P place  2: shedy qokar sheedy
+        f75r.16      hand 2 sheet M1  P place  1: dshedy qokar sheedy
+   3 words, expectation  0.0035  shy kal chdy
+        f40r.3       hand 2 sheet E1  P place  1: shy qokal chdy
+        f70r2.12     hand 4 sheet J1  P place  4: shy qokal chdy
+   3 words, expectation  0.0201  aiin tain chckhy
+        f40v.18      hand 2 sheet E1  P place  1: saiin otain chckhy
+        f81v.5       hand 2 sheet M4  P place  2: daiin otain chckhy
+   3 words, expectation  0.0179  kaly aiin kedy
+        f41v.3       hand 5 sheet F1  P place  7: okaly daiin okedy
+        f46v.2       hand 2 sheet F3  P place  4: okaly daiin qokedy
+   3 words, expectation  0.0012  aiin cthar d
+        f42v.6       hand 1 sheet F2  P place  4: saiin cthar d
+        f48r.5       hand 5 sheet F1  P place  9: aiin cthar od
+   3 words, expectation  0.0121  cthy tedy chedy
+        f43v.2       hand 2 sheet F3  P place  2: octhy otedy chedy
+        f46r.7       hand 2 sheet F3  P place  9: cthy otedy chedy
+   3 words, expectation  0.0162  l eees aiin
+        f43v.16      hand 2 sheet F3  P place  1: ol eees aiin
+        f108v.28     hand 3 sheet T6  P place  5: qol eees aiin
+   3 words, expectation  0.0018  choky chol am
+        f44r.10      hand 1 sheet F4  P place  6: choky chol dam
+        f114v.16     hand 3 sheet T3  P place 10: choky chol dam
+   3 words, expectation  0.0043  s aiin shee
+        f46r.3       hand 2 sheet F3  P place  9: s aiin shee
+        f78r.37      hand 2 sheet M4  P place  3: s aiin shee
+   3 words, expectation  0.0048  or chol chy
+        f47r.3       hand 1 sheet F2  P place  1: dor chol chy
+        f101r.5      hand 1 sheet S2  P place 12: dor chol chy
+   3 words, expectation  0.0018  teed y kedy
+        f48v.4       hand 5 sheet F1  P place  9: oteed y kedy
+        f76v.5       hand 2 sheet M2  P place  5: qoteed y kedy
+   3 words, expectation  0.0222  kaiin taiin tal
+        f50r.7       hand 2 sheet G2  P place  3: kaiin otaiin otal
+        f114v.31     hand 3 sheet T3  P place  6: okaiin otaiin otal
+   3 words, expectation  0.0025  aiin choky tchdy
+        f50v.7       hand 2 sheet G2  P place  6: daiin choky qotchdy
+        f94r.6       hand 3 sheet Q2  P place  1: saiin choky qotchdy
+   3 words, expectation  0.0065  tchol ar ty
+        f52r.1       hand 1 sheet G4  P place  8: otchol dar yty
+        f53r.8       hand 1 sheet G4  P place  1: qotchol dar qoty
+   3 words, expectation  0.0194  s ar cheor
+        f54v.2       hand 1 sheet G3  P place  3: s ar cheor
+        f102v1.12    hand 1 sheet S1  P place  6: s ar cheor
+   3 words, expectation  0.0042  chor cheky chol
+        f54v.4       hand 1 sheet G3  P place  2: chor cheky chol
+        f89r2.13     hand 1 sheet O2  P place  8: chor cheky chol
+   3 words, expectation  0.0132  l chol cthol
+        f54v.12      hand 1 sheet G3  P place  1: tol chol cthol
+        f93r.31      hand 1 sheet Q1  P place  1: ol chol cthol
+   3 words, expectation  0.0007  chckhy al ko
+        f55r.9       hand 2 sheet G2  P place  4: chckhy dal qoko
+        f66v.4       hand 5 sheet H1  P place  6: chckhy dal ko
+   3 words, expectation  0.0096  chy s air
+        f58r.28      hand 3 sheet H2  P place  4: chy s air
+        f70v1.1      hand 4 sheet J1  C place  7: ochy s air
+   3 words, expectation  0.0174  tain kain chey
+        f58v.35      hand 3 sheet H2  P place  2: otain okain chey
+        f104v.38     hand 3 sheet T2  P place  4: qotain qokain chey
+   3 words, expectation  0.0164  al teey teey
+        f69v.3       hand 4 sheet J1  C place 29: dal oteey oteey
+        f71v.1       hand 4 sheet K1  C place  9: al oteey teey
+   3 words, expectation  0.0023  keeor cheey keey
+        f72v2.1      hand 4 sheet K1  C place 26: okeeor cheey okeey
+        f102v2.36    hand 1 sheet S1  P place  1: okeeor cheey okeey
+   3 words, expectation  0.0240  l sheedy keedy
+        f75r.28      hand 2 sheet M1  P place  8: l sheedy qokeedy
+        f104r.4      hand 3 sheet T2  P place  2: l sheedy qokeedy
+   3 words, expectation  0.0259  keedy keedy key
+        f75r.36      hand 2 sheet M1  P place  2: keedy qokeedy qokey
+        f108v.45     hand 3 sheet T6  P place  6: qokeedy qokeedy qokey
+   3 words, expectation  0.0259  keedy keedy key
+        f75r.36      hand 2 sheet M1  P place  2: keedy qokeedy qokey
+        f108v.42     hand 3 sheet T6  P place  6: qokeedy okeedy qokey
+   3 words, expectation  0.0124  keedy keedy lkeedy
+        f75r.39      hand 2 sheet M1  P place  2: qokeedy qokeedy olkeedy
+        f112v.15     hand 3 sheet T5  P place  2: okeedy qokeedy olkeedy
+   3 words, expectation  0.0160  tedy tedy tedy
+        f75r.45      hand 2 sheet M1  P place  7: otedy qotedy otedy
+        f75v.13      hand 2 sheet M1  P place  8: tedy otedy tedy
+   3 words, expectation  0.0193  kal al lchedy
+        f75v.3       hand 2 sheet M1  P place  4: okal dal olchedy
+        f78v.5       hand 2 sheet M4  P place  9: okal dal olchedy
+   3 words, expectation  0.0288  key y kedy
+        f75v.12      hand 2 sheet M1  P place  9: key dy kedy
+        f84v.22      hand 2 sheet M1  P place  8: okey dy okedy
+   3 words, expectation  0.0249  shedy tedy tedy
+        f75v.13      hand 2 sheet M1  P place  7: sshedy tedy otedy
+        f84v.3       hand 2 sheet M1  P place  2: shedy otedy qotedy
+   3 words, expectation  0.0038  sheckhy kedy kedy
+        f75v.14      hand 2 sheet M1  P place  2: sheckhy qokedy qokedy
+        f75v.46      hand 2 sheet M1  P place  3: sheckhy qokedy qokedy
+   3 words, expectation  0.0039  kain lshey kain
+        f75v.47      hand 2 sheet M1  P place  1: qokain olshey qokain
+        f80v.31      hand 2 sheet M5  P place  7: qokain olshey qokain
+   3 words, expectation  0.0045  keedy tar lshedy
+        f75v.47      hand 2 sheet M1  P place  8: qokeedy qotar olshedy
+        f86v4.8      hand 2 sheet N1  P place  3: keedy otar olshedy
+   3 words, expectation  0.0040  lkedy kedy ky
+        f75v.60      hand 2 sheet M1  P place  1: kolkedy qokedy qoky
+        f84r.31      hand 2 sheet M1  P place  8: olkedy qokedy qoky
+   3 words, expectation  0.0022  kedy lkedy chdy
+        f76r.5       hand 2 sheet M2  P place  8: qokedy lkedy chdy
+        f76v.17      hand 2 sheet M2  P place  8: qokedy lkedy chdy
+   3 words, expectation  0.0070  keey kain checkhy
+        f76r.16      hand 2 sheet M2  P place  5: okeey kain checkhy
+        f111v.8      hand 3 sheet T6  P place  9: keey qokain checkhy
+   3 words, expectation  0.0134  sheedy kedy chedy
+        f76r.23      hand 2 sheet M2  P place  1: sheedy qokedy chedy
+        f77v.9       hand 2 sheet M3  P place  9: sheedy qokedy chedy
+   3 words, expectation  0.0134  sheedy kedy chedy
+        f76r.23      hand 2 sheet M2  P place  1: sheedy qokedy chedy
+        f84r.39      hand 2 sheet M1  P place  2: sheedy qokedy chedy
+   3 words, expectation  0.0212  chedy kain chckhy
+        f76r.23      hand 2 sheet M2  P place  4: chedy qokain chckhy
+        f80v.41      hand 2 sheet M5  P place  7: chedy qokain chckhy
+   3 words, expectation  0.0127  shey key kar
+        f76r.43      hand 2 sheet M2  P place  2: shey qokey qokar
+        f78v.28      hand 2 sheet M4  P place  2: shey qokey okar
+   3 words, expectation  0.0025  pcheey ty aiin
+        f76v.34      hand 2 sheet M2  P place  6: opcheey oty saiin
+        f86v5.33     hand 2 sheet N1  P place  7: qopcheey oty daiin
+   3 words, expectation  0.0109  l cheedy taiin
+        f77r.18      hand 2 sheet M3  P place  9: qol cheedy qotaiin
+        f77r.43      hand 2 sheet M3  P place  3: ol cheedy qotaiin
+   3 words, expectation  0.0298  keedy teey kain
+        f77r.20      hand 2 sheet M3  P place  3: qokeedy qoteey qokain
+        f104r.43     hand 3 sheet T2  P place  6: qokeedy oteey qokain
+   3 words, expectation  0.0264  r ain cheol
+        f77r.32      hand 2 sheet M3  P place  1: qor ain cheol
+        f104v.17     hand 3 sheet T2  P place 10: or ain cheol
+   3 words, expectation  0.0134  sheedy kedy chedy
+        f77v.9       hand 2 sheet M3  P place  9: sheedy qokedy chedy
+        f84r.39      hand 2 sheet M1  P place  2: sheedy qokedy chedy
+   3 words, expectation  0.0196  sheey kain kain
+        f77v.35      hand 2 sheet M3  P place  2: sheey qokain qokain
+        f111v.49     hand 3 sheet T6  P place  6: sheey qokain okain
+   3 words, expectation  0.0191  kedy lchedy kedy
+        f77v.36      hand 2 sheet M3  P place  4: qokedy lchedy qokedy
+        f82r.15      hand 2 sheet M3  P place  1: kedy lchedy qokedy
+   3 words, expectation  0.0191  kedy lchedy kedy
+        f77v.36      hand 2 sheet M3  P place  4: qokedy lchedy qokedy
+        f106r.10     hand 3 sheet T4  P place  5: qokedy lchedy qokedy
+   3 words, expectation  0.0173  tedy kain teedy
+        f78v.8       hand 2 sheet M4  P place  2: otedy qokain oteedy
+        f79v.30      hand 2 sheet M5  P place  6: tedy skain oteedy
+   3 words, expectation  0.0098  shedy tain teedy
+        f79r.41      hand 2 sheet M5  P place  2: shedy qotain oteedy
+        f108v.30     hand 3 sheet T6  P place  9: shedy qotain oteedy
+   3 words, expectation  0.0270  sheey l shey
+        f79v.36      hand 2 sheet M5  P place  1: ysheey ol shey
+        f103r.50     hand 3 sheet T1  P place  1: ssheey l shey
+   3 words, expectation  0.0265  keedy keey sheey
+        f79v.39      hand 2 sheet M5  P place  1: qokeedy ykeey sheey
+        f106v.43     hand 3 sheet T4  P place  3: qokeedy okeey sheey
+   3 words, expectation  0.0078  kal chcthy kain
+        f80r.19      hand 2 sheet M5  P place  7: qokal chcthy qokain
+        f80r.30      hand 2 sheet M5  P place  2: qokal chcthy qokain
+   3 words, expectation  0.0081  lshey kain l
+        f80r.36      hand 2 sheet M5  P place  8: qolshey qokain ol
+        f103v.37     hand 3 sheet T1  P place  1: olshey qokain ol
+   3 words, expectation  0.0046  kar checkhy kain
+        f80r.43      hand 2 sheet M5  P place  3: qokar checkhy okain
+        f103r.13     hand 3 sheet T1  P place  5: qokar checkhy qokain
+   3 words, expectation  0.0044  chedy kain checthy
+        f80r.44      hand 2 sheet M5  P place  4: chedy qokain checthy
+        f83r.16      hand 2 sheet M2  P place  5: chedy qokain checthy
+   3 words, expectation  0.0090  lkain shedy kain
+        f80r.46      hand 2 sheet M5  P place  3: olkain shedy qokain
+        f108v.37     hand 3 sheet T6  P place  8: lkain shedy qokain
+   3 words, expectation  0.0153  l lor chey
+        f80v.13      hand 2 sheet M5  P place  3: ol olor chey
+        f82v.30      hand 2 sheet M3  P place  1: pol olor chey
+   3 words, expectation  0.0127  chedy tal lchedy
+        f80v.40      hand 2 sheet M5  P place  8: chedy qotal olchedy
+        f111v.15     hand 3 sheet T6  P place  8: chedy otal lchedy
+   3 words, expectation  0.0182  l cheedy keedy
+        f81r.15      hand 2 sheet M4  P place  2: ol cheedy qokeedy
+        f83v.24      hand 2 sheet M2  P place  1: ol cheedy qokeedy
+   3 words, expectation  0.0059  cheedy keedy tedy
+        f81r.15      hand 2 sheet M4  P place  3: cheedy qokeedy otedy
+        f108r.38     hand 3 sheet T6  P place  2: cheedy qokeedy otedy
+   3 words, expectation  0.0080  chedy kedy lkedy
+        f81r.27      hand 2 sheet M4  P place  2: chedy qokedy olkedy
+        f108r.9      hand 3 sheet T6  P place  3: chedy okedy lkedy
+   3 words, expectation  0.0080  chedy kedy lkedy
+        f81r.27      hand 2 sheet M4  P place  2: chedy qokedy olkedy
+        f108r.18     hand 3 sheet T6  P place  6: chedy qokedy lkedy
+   3 words, expectation  0.0191  kedy lchedy kedy
+        f82r.15      hand 2 sheet M3  P place  1: kedy lchedy qokedy
+        f106r.10     hand 3 sheet T4  P place  5: qokedy lchedy qokedy
+   3 words, expectation  0.0053  teey chedy keeey
+        f82r.17      hand 2 sheet M3  P place  2: qoteey chedy qokeeey
+        f105r.4      hand 3 sheet T3  P place  6: yteey ochedy qokeeey
+   3 words, expectation  0.0265  chey kain o
+        f82v.32      hand 2 sheet M3  P place  4: chey qokain o
+        f111v.49     hand 3 sheet T6  P place  9: chey qokain o
+   3 words, expectation  0.0246  tedy kain shey
+        f84r.33      hand 2 sheet M1  P place  3: tedy ykain shey
+        f84v.22      hand 2 sheet M1  P place  2: tedy okain shey
+   3 words, expectation  0.0189  key kedy chey
+        f84v.33      hand 2 sheet M1  P place  2: qokey qokedy chey
+        f116r.24     hand 3 sheet T1  P place  8: okey kedy chey
+   3 words, expectation  0.0040  sheey kol cheol
+        f86v6.9      hand 2 sheet N1  P place  4: sheey qokol cheol
+        f89v1.6      hand 1 sheet O2  P place  2: sheey qokol cheol
+   3 words, expectation  0.0133  r aiiin kaiin
+        f86v6.19     hand 2 sheet N1  P place  4: or aiiin qokaiin
+        f105r.33     hand 3 sheet T3  P place  7: or aiiin qokaiin
+   3 words, expectation  0.0173  tal kaiin tal
+        f86v5.9      hand 2 sheet N1  P place  8: tal ykaiin otal
+        f107v.13     hand 3 sheet T5  P place  5: otal qokaiin otal
+   3 words, expectation  0.0222  taiin kaiin tal
+        f86v5.17     hand 2 sheet N1  P place  4: taiin ykaiin qotal
+        f107r.46     hand 3 sheet T5  P place  9: taiin qokaiin otal
+   3 words, expectation  0.0222  taiin kaiin tal
+        f86v5.17     hand 2 sheet N1  P place  4: taiin ykaiin qotal
+        f86v5.20     hand 2 sheet N1  P place  5: otaiin ykaiin otal
+   3 words, expectation  0.0222  taiin kaiin tal
+        f86v5.20     hand 2 sheet N1  P place  5: otaiin ykaiin otal
+        f107r.46     hand 3 sheet T5  P place  9: taiin qokaiin otal
+   3 words, expectation  0.0165  sheo l keey
+        f88v.19      hand 1 sheet O2  P place  2: sheo ol qokeey
+        f113v.32     hand 3 sheet T4  P place  1: sheo l keey
+   3 words, expectation  0.0019  keol ckhey chol
+        f99r.48      hand 1 sheet S1  P place  2: okeol ockhey chol
+        f104v.3      hand 3 sheet T2  P place  5: okeol ockhey chol
+   3 words, expectation  0.0267  cheey air l
+        f100v.15     hand 1 sheet S2  P place  2: cheey dair ol
+        f104v.25     hand 3 sheet T2  P place  8: cheey sair ol
+   3 words, expectation  0.0129  l keo r
+        f102v2.22    hand 1 sheet S1  P place 10: ol keo r
+        f115r.20     hand - sheet T2  P place 11: qol keo r
+   3 words, expectation  0.0062  key key shey
+        f102v2.23    hand 1 sheet S1  P place  1: okey okey shey
+        f108v.37     hand 3 sheet T6  P place  5: qokey okey shey
+   3 words, expectation  0.0118  key key keey
+        f102v2.36    hand 1 sheet S1  P place  6: okey okey okeey
+        f107v.47     hand 3 sheet T5  P place  5: qokey qokey qokeey
+   3 words, expectation  0.0093  teey keol keedy
+        f103r.12     hand 3 sheet T1  P place  4: oteey qokeol keedy
+        f108r.10     hand 3 sheet T6  P place  4: oteey ykeol ykeedy
+   3 words, expectation  0.0007  shcthy tey ain
+        f103r.24     hand 3 sheet T1  P place  8: shcthy otey dain
+        f116r.16     hand 3 sheet T1  P place  7: shcthy qotey dain
+   3 words, expectation  0.0021  lain chey kain
+        f103r.35     hand 3 sheet T1  P place  3: olain chey kain
+        f111v.31     hand 3 sheet T6  P place  5: lain chey qokain
+   3 words, expectation  0.0019  keey lr ain
+        f103r.49     hand 3 sheet T1  P place  1: okeey lr ain
+        f103v.13     hand 3 sheet T1  P place  7: okeey lr ain
+   3 words, expectation  0.0283  cheey chey keey
+        f103r.50     hand 3 sheet T1  P place  5: cheey chey qokeey
+        f108r.15     hand 3 sheet T6  P place  2: cheey chey qokeey
+   3 words, expectation  0.0146  l chl l
+        f104r.5      hand 3 sheet T2  P place  4: ol chl ol
+        f116r.21     hand 3 sheet T1  P place  5: qol chl l
+   3 words, expectation  0.0271  keedy kedy teedy
+        f105r.8      hand 3 sheet T3  P place  7: qokeedy qokedy oteedy
+        f111r.29     hand 3 sheet T6  P place 10: qokeedy qokedy qoteedy
+   3 words, expectation  0.0085  kal r aiiin
+        f105r.33     hand 3 sheet T3  P place  6: okal or aiiin
+        f107r.22     hand 3 sheet T5  P place  7: qokal r aiiin
+   3 words, expectation  0.0049  tchdy tar shedy
+        f106v.11     hand 3 sheet T4  P place  5: qotchdy qotar shedy
+        f106v.16     hand 3 sheet T4  P place  6: qotchdy qotar shedy
+   3 words, expectation  0.0036  kal tal tam
+        f106v.12     hand 3 sheet T4  P place  8: qokal otal otam
+        f107r.41     hand 3 sheet T5  P place  4: qokal otal otam
+   3 words, expectation  0.0161  lkeedy kar ar
+        f107v.36     hand 3 sheet T5  P place  6: olkeedy okar ar
+        f115v.26     hand 3 sheet T2  P place  9: qolkeedy qokar ar
+   3 words, expectation  0.0080  chedy kedy lkedy
+        f108r.9      hand 3 sheet T6  P place  3: chedy okedy lkedy
+        f108r.18     hand 3 sheet T6  P place  6: chedy qokedy lkedy
+   3 words, expectation  0.0222  kar tal kedy
+        f108r.9      hand 3 sheet T6  P place  7: qokar otal kedy
+        f112v.8      hand 3 sheet T5  P place  6: okar otal kedy
+   3 words, expectation  0.0013  kchd kedy kedy
+        f108r.33     hand 3 sheet T6  P place  2: okchd qokedy okedy
+        f112r.25     hand 3 sheet T5  P place  4: okchd ykedy kedy
+   3 words, expectation  0.0299  teedy keedy keedy
+        f108v.8      hand 3 sheet T6  P place  3: oteedy qokeedy okeedy
+        f111r.20     hand 3 sheet T6  P place  7: teedy okeedy qokeedy
+   3 words, expectation  0.0259  keedy keedy key
+        f108v.42     hand 3 sheet T6  P place  6: qokeedy okeedy qokey
+        f108v.45     hand 3 sheet T6  P place  6: qokeedy qokeedy qokey
+   3 words, expectation  0.0117  keey sheey teedy
+        f111r.47     hand 3 sheet T6  P place  2: qokeey sheey qoteedy
+        f112v.16     hand 3 sheet T5  P place  2: okeey sheey qoteedy
+   3 words, expectation  0.0282  ain cheey keey
+        f111v.47     hand 3 sheet T6  P place  1: sain cheey qokeey
+        f116r.12     hand 3 sheet T1  P place  5: dain cheey okeey
+   3 words, expectation  0.0125  lkar ar al
+        f113r.4      hand 3 sheet T4  P place  9: lkar ar al
+        f113r.43     hand 3 sheet T4  P place  3: lkar ar al
+   3 words, expectation  0.0053  kol shedy kchedy
+        f113v.13     hand 3 sheet T4  P place  4: okol shedy qokchedy
+        f114v.20     hand 3 sheet T3  P place  3: qokol shedy qokchedy
+   3 words, expectation  0.0232  aiin chl l
+        f113v.16     hand 3 sheet T4  P place  1: daiin chl l
+        f116r.29     hand 3 sheet T1  P place  9: aiin chl l
+   131 maximal runs from 119 rows of three
+
+########## form clean, level strict: maximal runs whose row of three has an expectation under 0.03
+   4 words, expectation  0.0156  y aiin chckhy k
+        f14v.3       hand 1 sheet B3  P place  2: dy daiin chcthy yk
+        f16v.8       hand 1 sheet B1  P place  3: y daiin chcthy qot
+   4 words, expectation  0.0266  kchy kchy ky aiin
+        f19r.1       hand 1 sheet C3  P place  5: tchy qotchy qoky daiin
+        f19r.5       hand 1 sheet C3  P place  1: otchy tchy qoky daiin
+   4 words, expectation  0.0120  kchol chol chol aiin
+        f56v.15      hand 1 sheet G1  P place  1: otchol chol chol daiin
+        f56v.16      hand 1 sheet G1  P place  3: kchol chol chol daiin
+   4 words, expectation  0.0248  chey kain sheckhy key
+        f75v.46      hand 2 sheet M1  P place  1: ychey qotain sheckhy qokedy
+        f80r.16      hand 2 sheet M5  P place  5: chedy qokain shecthy qokeedy
+   4 words, expectation  0.0106  l shey key loly
+        f79r.2       hand 2 sheet M5  P place  6: qol sheey qoteey loly
+        f81r.12      hand 2 sheet M4  P place  3: ol sheedy qokeey loly
+   4 words, expectation  0.0159  key key lchey keal
+        f103v.27     hand 3 sheet T1  P place  3: okeey okeey lchedy oteal
+        f111r.41     hand 3 sheet T6  P place  5: qokeey okedy lchedy qokeeal
+   4 words, expectation  0.0232  aiin chl l key
+        f113v.16     hand 3 sheet T4  P place  1: daiin chl l keey
+        f116r.29     hand 3 sheet T1  P place  9: aiin chl l keedy
+   3 words, expectation  0.0003  ar akaiin shol
+        f1r.1        hand 1 sheet A1  P place  3: ar ataiin shol
+        f46r.13      hand 2 sheet F3  P place  1: ar akaiin shol
+   3 words, expectation  0.0193  chol chol kor
+        f1r.15       hand 1 sheet A1  P place  8: chol chol kor
+        f29v.3       hand 1 sheet D4  P place  1: chol chol kor
+   3 words, expectation  0.0098  ar shey ckhar
+        f1r.23       hand 1 sheet A1  P place  8: dar shey cthar
+        f8v.7        hand 1 sheet A1  P place  3: dar shey cthar
+   3 words, expectation  0.0068  r chy cho
+        f1v.2        hand 1 sheet A1  P place  3: or ochy dcho
+        f32v.4       hand 1 sheet D1  P place  7: r chy dcho
+   3 words, expectation  0.0136  chol daiin chol
+        f3r.20       hand 1 sheet A3  P place  2: chol odaiin chol
+        f89r1.8      hand 1 sheet O2  P place  2: chol qodaiin chol
+   3 words, expectation  0.0019  shol shol ckhol
+        f4r.2        hand 1 sheet A4  P place  2: shol shol cthol
+        f100r.23     hand 1 sheet S2  P place  4: shol shol qockhol
+   3 words, expectation  0.0055  kchol chol chy
+        f4r.3        hand 1 sheet A4  P place  1: otchol chol chy
+        f9v.10       hand 1 sheet B1  P place  2: kchol chol chy
+   3 words, expectation  0.0027  chol chy chaiin
+        f4r.3        hand 1 sheet A4  P place  2: chol chy chaiin
+        f47r.3       hand 1 sheet F2  P place  2: chol chy chaiin
+   3 words, expectation  0.0029  kch y kaiin
+        f5v.4        hand 1 sheet A4  P place  8: okch y taiin
+        f9v.4        hand 1 sheet B1  P place  2: tch y kaiin
+   3 words, expectation  0.0092  cho s chol
+        f6r.7        hand 1 sheet A3  P place  3: cho s chol
+        f93r.6       hand 1 sheet Q1  P place  4: cho s chol
+   3 words, expectation  0.0144  chol chy kchy
+        f9r.7        hand 1 sheet B1  P place  2: chol chy tchy
+        f11r.4       hand 1 sheet B3  P place  1: dchol chy kchy
+   3 words, expectation  0.0036  ckhor chol chor
+        f9v.2        hand 1 sheet B1  P place  4: cthor chol chor
+        f15v.12      hand 1 sheet B2  P place  2: cthor chol chor
+   3 words, expectation  0.0001  chaiin chckhy ckho
+        f10r.4       hand 1 sheet B2  P place  2: chaiin chcthy ctho
+        f44v.12      hand 1 sheet F4  P place  3: chaiin chcthy ctho
+   3 words, expectation  0.0053  kchol chol ckhy
+        f10r.5       hand 1 sheet B2  P place  2: qotchol chol cthy
+        f56r.15      hand 1 sheet G1  P place  2: tchol chol cthy
+   3 words, expectation  0.0247  chor kol chol
+        f10r.8       hand 1 sheet B2  P place  2: chor otol chol
+        f19v.9       hand 1 sheet C3  P place  3: chor ytol chol
+   3 words, expectation  0.0219  kol chy ky
+        f10v.7       hand 1 sheet B2  P place  1: qokol chy ky
+        f45v.3       hand 1 sheet F4  P place  6: qotol chy ky
+   3 words, expectation  0.0252  chy ky chol
+        f10v.7       hand 1 sheet B2  P place  2: chy ky chol
+        f13r.7       hand 1 sheet B4  P place  1: dchy qoky chol
+   3 words, expectation  0.0022  kshy kchy kchy
+        f13r.3       hand 1 sheet B4  P place  8: ytshy ykchy kchy
+        f18v.2       hand 1 sheet C2  P place  5: okshy qokchy qokchy
+   3 words, expectation  0.0104  chol chol chody
+        f15v.9       hand 1 sheet B2  P place  3: chol chol chody
+        f49r.15      hand 1 sheet G1  P place  1: ochol chol chody
+   3 words, expectation  0.0200  aiin ckhor chol
+        f15v.12      hand 1 sheet B2  P place  1: daiin cthor chol
+        f19r.10      hand 1 sheet C3  P place  1: daiin cthor chol
+   3 words, expectation  0.0169  kchor y ky
+        f16v.2       hand 1 sheet B1  P place  1: ytchor y ky
+        f36v.4       hand 1 sheet E4  P place  1: qotchor y ky
+   3 words, expectation  0.0176  ky chy kchy
+        f16v.3       hand 1 sheet B1  P place  4: qoty chy kchy
+        f29r.1       hand 1 sheet D4  P place  5: oty chy qotchy
+   3 words, expectation  0.0091  chol chol ckhol
+        f17v.13      hand 1 sheet C1  P place  2: chol chol cthol
+        f54r.10      hand 1 sheet G3  P place  5: chol chol ckhol
+   3 words, expectation  0.0189  kchy kchy kol
+        f18v.9       hand 1 sheet C2  P place  2: qotchy qokchy ytol
+        f24r.12      hand 1 sheet C1  P place  1: qokchy qotchy tol
+   3 words, expectation  0.0219  sho ckhy aiin
+        f20v.7       hand 1 sheet C4  P place  2: sho cthy daiin
+        f21v.5       hand 1 sheet C4  P place  5: sho cthy daiin
+   3 words, expectation  0.0136  l cheor chy
+        f21r.3       hand 1 sheet C4  P place  4: l cheor chy
+        f90v2.3      hand 1 sheet O1  P place  5: ol cheeor chy
+   3 words, expectation  0.0081  chol aiin chkaiin
+        f21r.12      hand 1 sheet C4  P place  6: chol daiin chkaiin
+        f28v.5       hand 1 sheet D4  P place  2: chol daiin chkaiin
+   3 words, expectation  0.0033  kcho r chy
+        f25v.6       hand 1 sheet D1  P place  1: qokcho r ochy
+        f32v.4       hand 1 sheet D1  P place  6: qotcho r chy
+   3 words, expectation  0.0292  air shey pchey
+        f26v.1       hand 2 sheet D2  P place  6: air shedy ypchedy
+        f104v.37     hand 3 sheet T2  P place  8: air shey qopcheey
+   3 words, expectation  0.0229  chey ckhey ckhey
+        f30r.12      hand 1 sheet D3  P place  1: dcheey ckhey ckhey
+        f99r.44      hand 1 sheet S1  P place  3: chey ckhey ckhey
+   3 words, expectation  0.0070  s aiin shekey
+        f31r.2       hand 2 sheet D2  P place  5: s aiin shekeey
+        f41v.3       hand 5 sheet F1  P place  3: s aiin shekey
+   3 words, expectation  0.0185  keol chor chol
+        f32v.10      hand 1 sheet D1  P place  2: keol chor chol
+        f100r.15     hand 1 sheet S2  P place  3: qokeeol chor chol
+   3 words, expectation  0.0090  kar chdy chdy
+        f33v.6       hand 2 sheet E1  P place  4: okar chdy chdy
+        f95r2.6      hand 3 sheet Q2  P place  5: qotar chdy chdy
+   3 words, expectation  0.0053  d aiin d
+        f35v.12      hand 1 sheet E3  P place  2: d aiin d
+        f38v.1       hand 1 sheet E3  P place  8: d aiin d
+   3 words, expectation  0.0011  kshy kchy ol
+        f36v.8       hand 1 sheet E4  P place  1: ykshy ytchy dol
+        f45r.5       hand 1 sheet F4  P place  7: otshy qokchy dol
+   3 words, expectation  0.0125  chdy chdy kaiin
+        f39r.5       hand 2 sheet E2  P place  1: dchdy chdy ykaiin
+        f95r1.2      hand 3 sheet Q2  P place  2: chdy chdy qokaiin
+   3 words, expectation  0.0109  chody cheor aiin
+        f39v.4       hand 2 sheet E2  P place  3: chody cheor aiin
+        f47v.6       hand 1 sheet F2  P place  1: chody cheor saiin
+   3 words, expectation  0.0143  r sheky kain
+        f39v.5       hand 2 sheet E2  P place  2: or sheky kain
+        f75v.3       hand 2 sheet M1  P place  1: sor sheky qokain
+   3 words, expectation  0.0056  shy kal chdy
+        f40r.3       hand 2 sheet E1  P place  1: shy qokal chdy
+        f70r2.12     hand 4 sheet J1  P place  4: shy qokal chdy
+   3 words, expectation  0.0118  l chey kchd
+        f40r.5       hand 2 sheet E1  P place  5: ol chedy qokchd
+        f81v.25      hand 2 sheet M4  P place  9: qol chedy tchd
+   3 words, expectation  0.0294  aiin shol ckhey
+        f42r.11      hand 1 sheet F2  P place  4: daiin shol ctheey
+        f87r.14      hand 1 sheet O1  P place  1: daiin shol cthey
+   3 words, expectation  0.0013  aiin ckhar d
+        f42v.6       hand 1 sheet F2  P place  4: saiin cthar d
+        f48r.5       hand 5 sheet F1  P place  9: aiin cthar od
+   3 words, expectation  0.0017  kchol shy o
+        f44r.6       hand 1 sheet F4  P place  3: tchol shy o
+        f45v.7       hand 1 sheet F4  P place  2: kchol dshy o
+   3 words, expectation  0.0034  choky chol am
+        f44r.10      hand 1 sheet F4  P place  6: choky chol dam
+        f114v.16     hand 3 sheet T3  P place 10: choky chol dam
+   3 words, expectation  0.0131  s aiin she
+        f46r.3       hand 2 sheet F3  P place  9: s aiin shee
+        f78r.37      hand 2 sheet M4  P place  3: s aiin shee
+   3 words, expectation  0.0048  or chol chy
+        f47r.3       hand 1 sheet F2  P place  1: dor chol chy
+        f101r.5      hand 1 sheet S2  P place 12: dor chol chy
+   3 words, expectation  0.0248  chey kchy kchol
+        f47r.10      hand 1 sheet F2  P place  5: chey otchy tchol
+        f49r.17      hand 1 sheet G1  P place  4: chey kchy qotchol
+   3 words, expectation  0.0067  shody kal kchey
+        f48v.9       hand 5 sheet F1  P place  2: shody okal otchedy
+        f86v5.29     hand 2 sheet N1  P place  4: shody qokal tchey
+   3 words, expectation  0.0118  aiin choky kchdy
+        f50v.7       hand 2 sheet G2  P place  6: daiin choky qotchdy
+        f94r.6       hand 3 sheet Q2  P place  1: saiin choky qotchdy
+   3 words, expectation  0.0281  kchol ar ky
+        f52r.1       hand 1 sheet G4  P place  8: otchol dar yty
+        f53r.8       hand 1 sheet G4  P place  1: qotchol dar qoty
+   3 words, expectation  0.0222  s ar cheor
+        f54v.2       hand 1 sheet G3  P place  3: s ar cheor
+        f102v1.12    hand 1 sheet S1  P place  6: s ar cheor
+   3 words, expectation  0.0077  chor cheky chol
+        f54v.4       hand 1 sheet G3  P place  2: chor cheky chol
+        f89r2.13     hand 1 sheet O2  P place  8: chor cheky chol
+   3 words, expectation  0.0201  l chol ckhol
+        f54v.12      hand 1 sheet G3  P place  1: tol chol cthol
+        f93r.31      hand 1 sheet Q1  P place  1: ol chol cthol
+   3 words, expectation  0.0025  chckhy al ko
+        f55r.9       hand 2 sheet G2  P place  4: chckhy dal qoko
+        f66v.4       hand 5 sheet H1  P place  6: chckhy dal ko
+   3 words, expectation  0.0128  chokey kchey chey
+        f56r.17      hand 1 sheet G1  P place  1: chokeey qokcheey schey
+        f104v.8      hand 3 sheet T2  P place  7: chotedy qotchedy chedy
+   3 words, expectation  0.0096  chy s air
+        f58r.28      hand 3 sheet H2  P place  4: chy s air
+        f70v1.1      hand 4 sheet J1  C place  7: ochy s air
+   3 words, expectation  0.0013  key chedaiin chokar
+        f70r1.2      hand 4 sheet J1  C place 31: oteey chedaiin chotar
+        f104v.4      hand 3 sheet T2  P place  1: qoteedy chedaiin chokar
+   3 words, expectation  0.0146  keos ar s
+        f70r1.3      hand 4 sheet J1  C place 30: oteos ar os
+        f89v2.16     hand 1 sheet O2  P place  4: okeos dar s
+   3 words, expectation  0.0244  air am shey
+        f70r2.15     hand 4 sheet J1  C place  2: air am shedy
+        f72v2.20     hand 4 sheet K1  C place  9: air am shey
+   3 words, expectation  0.0209  l chey keod
+        f70r2.16     hand 4 sheet J1  C place 13: dl cheey skeeod
+        f101r.5      hand 1 sheet S2  P place 20: ol chey oteeod
+   3 words, expectation  0.0116  cheody chey keo
+        f70v1.1      hand 4 sheet J1  C place 10: cheody cheey oteo
+        f101v.24     hand 1 sheet S2  P place 11: cheeody cheey keo
+   3 words, expectation  0.0196  keody keos aiin
+        f72r3.34     hand 4 sheet K1  C place  6: okeeody oteos aiin
+        f105r.16     hand 3 sheet T3  P place  1: yteody oteeeos aiin
+   3 words, expectation  0.0118  kes al al
+        f72v2.33     hand 4 sheet K1  C place  4: otes al al
+        f76r.6       hand 2 sheet M2  P place  9: okees al al
+   3 words, expectation  0.0137  kain kar aly
+        f75r.14      hand 2 sheet M1  P place  9: qokain otar aly
+        f82v.21      hand 2 sheet M3  P place  8: otain okar aly
+   3 words, expectation  0.0264  kain char ar
+        f75r.18      hand 2 sheet M1  P place  6: otain char sar
+        f113v.32     hand 3 sheet T4  P place  4: qokain char ar
+   3 words, expectation  0.0202  kar shey ldy
+        f75r.32      hand 2 sheet M1  P place  8: qotar shedy ldy
+        f75v.64      hand 2 sheet M1  P place  4: qokar shey ldy
+   3 words, expectation  0.0151  kain sheky kain
+        f75r.35      hand 2 sheet M1  P place  1: qokain sheety qokain
+        f80r.38      hand 2 sheet M5  P place 10: qokain sheky qokain
+   3 words, expectation  0.0132  sheky ey key
+        f75v.38      hand 2 sheet M1  P place 10: sheky dedy kedy
+        f112r.19     hand 3 sheet T5  P place  7: sheky qeey qokey
+   3 words, expectation  0.0248  chey kain sheckhy
+        f75v.46      hand 2 sheet M1  P place  1: ychey qotain sheckhy
+        f81r.23      hand 2 sheet M4  P place  1: chey okain sheckhy
+   3 words, expectation  0.0269  kain lshey kain
+        f75v.47      hand 2 sheet M1  P place  1: qokain olshey qokain
+        f80v.31      hand 2 sheet M5  P place  7: qokain olshey qokain
+   3 words, expectation  0.0231  lchey kain chckhy
+        f76r.20      hand 2 sheet M2  P place  6: qolchey qotain chckhy
+        f81v.17      hand 2 sheet M4  P place  5: qolchedy qokain chckhy
+   3 words, expectation  0.0279  ain shey lshey
+        f76r.35      hand 2 sheet M2  P place  1: sain shedy lshey
+        f103v.8      hand 3 sheet T1  P place  1: sain shey olsheey
+   3 words, expectation  0.0204  chey lkar al
+        f76r.49      hand 2 sheet M2  P place  9: chedy lkar al
+        f111r.46     hand 3 sheet T6  P place  7: chey lkar al
+   3 words, expectation  0.0120  kain kain chckhey
+        f76v.5       hand 2 sheet M2  P place  2: otain okain chcthedy
+        f80r.12      hand 2 sheet M5  P place  4: qokain qotain chckhey
+   3 words, expectation  0.0061  sheoky kaiin chey
+        f77r.23      hand 2 sheet M3  P place  1: sheoky qokaiin chedy
+        f80r.48      hand 2 sheet M5  P place  7: sheoky qokaiin cheey
+   3 words, expectation  0.0278  r ain cheol
+        f77r.32      hand 2 sheet M3  P place  1: qor ain cheol
+        f104v.17     hand 3 sheet T2  P place 10: or ain cheol
+   3 words, expectation  0.0074  key kain olchey
+        f77v.38      hand 2 sheet M3  P place  3: qokedy qokain dolcheedy
+        f79v.7       hand 2 sheet M5  P place  5: qokeedy qokain solchedy
+   3 words, expectation  0.0130  kain chdar chey
+        f78r.41      hand 2 sheet M4  P place  1: ykain chdar chedy
+        f114r.45     hand 3 sheet T3  P place  4: otain chdar chedy
+   3 words, expectation  0.0223  chey keshy key
+        f78v.23      hand 2 sheet M4  P place  2: chedy okeshy qoteedy
+        f103v.10     hand 3 sheet T1  P place  2: cheey qokeeshy okeey
+   3 words, expectation  0.0248  checkhy kal l
+        f79r.14      hand 2 sheet M5  P place  3: checkhy qotal qol
+        f84v.15      hand 2 sheet M1  P place  5: checthy okal ol
+   3 words, expectation  0.0248  chey kain sheckhy
+        f80r.16      hand 2 sheet M5  P place  5: chedy qokain shecthy
+        f81r.23      hand 2 sheet M4  P place  1: chey okain sheckhy
+   3 words, expectation  0.0174  kar checkhy kain
+        f80r.43      hand 2 sheet M5  P place  3: qokar checkhy okain
+        f103r.13     hand 3 sheet T1  P place  5: qokar checkhy qokain
+   3 words, expectation  0.0285  lkain shey kain
+        f80r.46      hand 2 sheet M5  P place  3: olkain shedy qokain
+        f108v.37     hand 3 sheet T6  P place  8: lkain shedy qokain
+   3 words, expectation  0.0298  shckhy kain l
+        f80v.5       hand 2 sheet M5  P place  6: shckhy qotain ol
+        f84v.18      hand 2 sheet M1  P place  8: shckhy qokain ol
+   3 words, expectation  0.0001  olshey kal sheckhy
+        f80v.10      hand 2 sheet M5  P place  5: dolshedy qokal shecthy
+        f82v.9       hand 2 sheet M3  P place  3: dolshedy qokal sheckhy
+   3 words, expectation  0.0196  lkar shey kain
+        f80v.27      hand 2 sheet M5  P place  3: olkar shey qokain
+        f83v.12      hand 2 sheet M2  P place  8: olkar sheedy qokain
+   3 words, expectation  0.0130  lchey kaiin shckhy
+        f83r.14      hand 2 sheet M2  P place  6: lchedy qokaiin shcthy
+        f116r.34     hand 3 sheet T1  P place  9: qolchey okaiin shckhy
+   3 words, expectation  0.0104  kchey key chckhdy
+        f83r.21      hand 2 sheet M2  P place  7: qokchedy qokedy chckhdy
+        f85r1.2      hand 2 sheet N1  P place  9: okchedy otedy chckhdy
+   3 words, expectation  0.0140  kechey kchey key
+        f83r.31      hand 2 sheet M2  P place  1: techedy qotchedy okeedy
+        f115r.10     hand - sheet T2  P place  2: kechedy qokchey keedy
+   3 words, expectation  0.0091  key kail shey
+        f83v.11      hand 2 sheet M2  P place  6: qokedy okail shedy
+        f103r.33     hand 3 sheet T1  P place  9: yteedy qotail shedy
+   3 words, expectation  0.0055  shey lchey lchdy
+        f83v.14      hand 2 sheet M2  P place  3: shedy qolchedy qolchdy
+        f103v.15     hand 3 sheet T1  P place  2: shey lcheey lchdy
+   3 words, expectation  0.0130  kaiin shckhy lchey
+        f83v.23      hand 2 sheet M2  P place  5: qokaiin shckhy lchey
+        f103v.40     hand 3 sheet T1  P place  7: qokaiin shckhy lchedy
+   3 words, expectation  0.0199  shey ked r
+        f84v.5       hand 2 sheet M1  P place  3: shedy qokeed or
+        f107r.2      hand 3 sheet T5  P place  4: shedy oteed qor
+   3 words, expectation  0.0222  chey kchdy kchdy
+        f86v6.2      hand 2 sheet N1  P place  3: chey qotchdy kchdy
+        f104v.15     hand 3 sheet T2  P place  8: chedy tchdy qotchdy
+   3 words, expectation  0.0200  r aiiin kaiin
+        f86v6.19     hand 2 sheet N1  P place  4: or aiiin qokaiin
+        f105r.33     hand 3 sheet T3  P place  7: or aiiin qokaiin
+   3 words, expectation  0.0231  kaiin lkar kaiin
+        f86v5.24     hand 2 sheet N1  P place  7: otaiin olkar otaiin
+        f104v.18     hand 3 sheet T2  P place  3: qokaiin lkar ytaiin
+   3 words, expectation  0.0229  kol chey kody
+        f88v.17      hand 1 sheet O2  P place  6: okol cheedy qokody
+        f114v.15     hand 3 sheet T3  P place  6: qokol cheedy qotody
+   3 words, expectation  0.0054  cheo r sheol
+        f89r1.22     hand 1 sheet O2  P place  1: ycheeo r sheol
+        f101r.4      hand 1 sheet S2  P place  1: ycheeo or sheeol
+   3 words, expectation  0.0193  keo o l
+        f89r2.25     hand 1 sheet O2  P place 12: ykeo qo qol
+        f105v.33     hand 3 sheet T3  P place  4: oteeo o l
+   3 words, expectation  0.0223  chey key eol
+        f89v2.9      hand 1 sheet O2  P place  1: ychey okeey qoeol
+        f112r.11     hand 3 sheet T5  P place  1: tchedy qoteey qeol
+   3 words, expectation  0.0300  chody kaiin y
+        f95v2.2      hand 3 sheet Q2  P place  8: chody qotaiin y
+        f95v1.3      hand 3 sheet Q2  P place  1: tchody qokaiin y
+   3 words, expectation  0.0121  keol ckhey chol
+        f99r.48      hand 1 sheet S1  P place  2: okeol ockhey chol
+        f104v.3      hand 3 sheet T2  P place  5: okeol ockhey chol
+   3 words, expectation  0.0025  lkeor kaiin shey
+        f103r.9      hand 3 sheet T1  P place  8: lkeor otaiin shedy
+        f103v.7      hand 3 sheet T1  P place  6: lkeeor okaiin shedy
+   3 words, expectation  0.0227  kaiin chal kaiin
+        f103r.31     hand 3 sheet T1  P place  3: kaiin chal okaiin
+        f113r.29     hand 3 sheet T4  P place  7: okaiin chal taiin
+   3 words, expectation  0.0091  lain chey kain
+        f103r.35     hand 3 sheet T1  P place  3: olain chey kain
+        f111v.31     hand 3 sheet T6  P place  5: lain chey qokain
+   3 words, expectation  0.0086  key lr ain
+        f103r.49     hand 3 sheet T1  P place  1: okeey lr ain
+        f103v.13     hand 3 sheet T1  P place  7: okeey lr ain
+   3 words, expectation  0.0167  chey lshy key
+        f103v.13     hand 3 sheet T1  P place  2: cheey olshy otey
+        f108v.53     hand 3 sheet T6  P place  3: chedy lshy otedy
+   3 words, expectation  0.0163  chey lchey lkain
+        f103v.45     hand 3 sheet T1  P place  3: cheey lcheey lkain
+        f116r.11     hand 3 sheet T1  P place  8: chedy olchedy olkain
+   3 words, expectation  0.0146  l chl l
+        f104r.5      hand 3 sheet T2  P place  4: ol chl ol
+        f116r.21     hand 3 sheet T1  P place  5: qol chl l
+   3 words, expectation  0.0114  kar cheody keody
+        f104r.13     hand 3 sheet T2  P place  6: okar cheody okeeody
+        f113r.46     hand 3 sheet T4  P place  5: kar cheeody qokeeody
+   3 words, expectation  0.0049  keor key ry
+        f105r.12     hand 3 sheet T3  P place 10: teeor ykedy ry
+        f112r.41     hand 3 sheet T5  P place  7: ykeeor okeey ory
+   3 words, expectation  0.0137  kal r aiiin
+        f105r.33     hand 3 sheet T3  P place  6: okal or aiiin
+        f107r.22     hand 3 sheet T5  P place  7: qokal r aiiin
+   3 words, expectation  0.0234  kain chckhy lkey
+        f106r.32     hand 3 sheet T4  P place  4: qokain chckhy olteeedy
+        f111r.37     hand 3 sheet T6  P place 13: kain chckhy ltedy
+   3 words, expectation  0.0256  kain chey lol
+        f106r.46     hand 3 sheet T4  P place  7: qokain cheedy lol
+        f107r.47     hand 3 sheet T5  P place  1: okain cheey lol
+   3 words, expectation  0.0295  kal kal kam
+        f106v.12     hand 3 sheet T4  P place  8: qokal otal otam
+        f107r.41     hand 3 sheet T5  P place  4: qokal otal otam
+   3 words, expectation  0.0039  kain chkal kain
+        f107v.15     hand 3 sheet T5  P place  5: okain chkal otain
+        f111v.15     hand 3 sheet T6  P place 11: qokain chtal otain
+   3 words, expectation  0.0193  key kedain kain
+        f108r.42     hand 3 sheet T6  P place  7: qokeey okeedain otain
+        f112r.16     hand 3 sheet T5  P place  5: qokeeey qokedain otain
+   3 words, expectation  0.0132  lkar ar al
+        f113r.4      hand 3 sheet T4  P place  9: lkar ar al
+        f113r.43     hand 3 sheet T4  P place  3: lkar ar al
+   3 words, expectation  0.0186  kain kal ches
+        f113r.6      hand 3 sheet T4  P place  6: otain otal ches
+        f116r.25     hand 3 sheet T1  P place  7: qokain otal ches
+   126 maximal runs from 124 rows of three
+
+########## form clean, level loose: maximal runs whose row of three has an expectation under 0.03
+   4 words, expectation  0.0240  lo r N chey
+        f31r.4       hand 2 sheet D2  P place  4: lo r ar cheey
+        f108v.14     hand 3 sheet T6  P place  2: lo r aiin chey
+   4 words, expectation  0.0066  py chey pchey key
+        f46v.1       hand 2 sheet F3  P place  3: ypdy shedy opchedy ytedy
+        f80v.23      hand 2 sheet M5  P place  2: opy shey qopshedy qoteedy
+   4 words, expectation  0.0174  lkechy l N N
+        f55v.12      hand 2 sheet G2  P place  4: olkeechy sl ar aiin
+        f114v.34     hand 3 sheet T3  P place  1: olkeechy ol oaiin aiin
+   4 words, expectation  0.0272  kchol chol chol N
+        f56v.15      hand 1 sheet G1  P place  1: otchol chol chol daiin
+        f56v.16      hand 1 sheet G1  P place  3: kchol chol chol daiin
+   4 words, expectation  0.0014  pchey pchy pchy N
+        f76r.1       hand 2 sheet M2  P place  7: opshey qofshy opchdy sain
+        f85r1.26     hand 2 sheet N1  P place  4: qopchedy opchdy qofchdy dar
+   4 words, expectation  0.0141  key ol l cheoy
+        f102r2.11    hand 1 sheet S1  P place  5: qokeey dol ol sheody
+        f102v2.20    hand 1 sheet S1  P place  7: qokeey dol ol sheeoy
+   4 words, expectation  0.0224  key key lchey keal
+        f103v.27     hand 3 sheet T1  P place  3: okeey okeey lchedy oteal
+        f111r.41     hand 3 sheet T6  P place  5: qokeey okedy lchedy qokeeal
+   3 words, expectation  0.0104  N akN chol
+        f1r.1        hand 1 sheet A1  P place  3: ar ataiin shol
+        f46r.13      hand 2 sheet F3  P place  1: ar akaiin shol
+   3 words, expectation  0.0201  kcho N choy
+        f1v.9        hand 1 sheet A1  P place 10: tcho dar shody
+        f86v3.20     hand 2 sheet N1  P place  2: ykcho dar chody
+   3 words, expectation  0.0066  chol choy chodN
+        f2v.3        hand 1 sheet A2  P place  4: chol chody chodain
+        f49r.15      hand 1 sheet G1  P place  2: chol chody dchodaiin
+   3 words, expectation  0.0193  cho r chN
+        f3v.5        hand 1 sheet A3  P place  3: cho r char
+        f19v.7       hand 1 sheet C3  P place  1: ycho r chaiin
+   3 words, expectation  0.0192  chol chol ckhol
+        f4r.2        hand 1 sheet A4  P place  2: shol shol cthol
+        f54r.10      hand 1 sheet G3  P place  5: chol chol ckhol
+   3 words, expectation  0.0192  chol chol ckhol
+        f4r.2        hand 1 sheet A4  P place  2: shol shol cthol
+        f100r.23     hand 1 sheet S2  P place  4: shol shol qockhol
+   3 words, expectation  0.0192  chol chol ckhol
+        f4r.2        hand 1 sheet A4  P place  2: shol shol cthol
+        f17v.13      hand 1 sheet C1  P place  2: chol chol cthol
+   3 words, expectation  0.0222  kchol chol chy
+        f4r.3        hand 1 sheet A4  P place  1: otchol chol chy
+        f9v.10       hand 1 sheet B1  P place  2: kchol chol chy
+   3 words, expectation  0.0035  ckhy chokchy y
+        f5r.6        hand 1 sheet A4  P place  7: cthy shotshy dy
+        f14v.6       hand 1 sheet B3  P place  3: cthy chokchy dy
+   3 words, expectation  0.0112  kch y kN
+        f5v.4        hand 1 sheet A4  P place  8: okch y taiin
+        f9v.4        hand 1 sheet B1  P place  2: tch y kaiin
+   3 words, expectation  0.0274  cheodN chey kchey
+        f7r.3        hand 1 sheet A2  P place  2: cheodaiin sheey ytcheey
+        f115r.25     hand - sheet T2  P place  2: cheodain cheey qotchedy
+   3 words, expectation  0.0203  chol chN chN
+        f8v.3        hand 1 sheet A1  P place  6: shol chaiin shaiin
+        f29v.6       hand 1 sheet D4  P place  2: chol chaiin shaiin
+   3 words, expectation  0.0191  chy kchy kchol
+        f9r.7        hand 1 sheet B1  P place  3: chy tchy tchol
+        f13r.5       hand 1 sheet B4  P place  2: shy tshy kchol
+   3 words, expectation  0.0074  ckhor chol chor
+        f9v.2        hand 1 sheet B1  P place  4: cthor chol chor
+        f15v.12      hand 1 sheet B2  P place  2: cthor chol chor
+   3 words, expectation  0.0009  chN chckhy ckho
+        f10r.4       hand 1 sheet B2  P place  2: chaiin chcthy ctho
+        f44v.12      hand 1 sheet F4  P place  3: chaiin chcthy ctho
+   3 words, expectation  0.0089  kchol chol ckhy
+        f10r.5       hand 1 sheet B2  P place  2: qotchol chol cthy
+        f56r.15      hand 1 sheet G1  P place  2: tchol chol cthy
+   3 words, expectation  0.0073  y kchN ky
+        f10r.7       hand 1 sheet B2  P place  3: y kchaiin yty
+        f44v.6       hand 1 sheet F4  P place  5: y kchain oty
+   3 words, expectation  0.0071  choy ckhy s
+        f11r.6       hand 1 sheet B3  P place  9: chody cthy s
+        f46r.8       hand 2 sheet F3  P place  7: chody cthdy s
+   3 words, expectation  0.0217  kor chor kchy
+        f13r.3       hand 1 sheet B4  P place  6: ykor chor ytshy
+        f18v.6       hand 1 sheet C2  P place  1: qotor chor otchy
+   3 words, expectation  0.0163  kchol or chey
+        f15r.13      hand 1 sheet B2  P place  1: ykshol dor sheey
+        f51r.10      hand 1 sheet G3  P place  1: ykchol dor shey
+   3 words, expectation  0.0192  ckhol chol chol
+        f15v.9       hand 1 sheet B2  P place  2: octhol chol chol
+        f42r.10      hand 1 sheet F2  P place  6: cthol chol shol
+   3 words, expectation  0.0180  kchor y ky
+        f16v.2       hand 1 sheet B1  P place  1: ytchor y ky
+        f36v.4       hand 1 sheet E4  P place  1: qotchor y ky
+   3 words, expectation  0.0192  chol chol ckhol
+        f17v.13      hand 1 sheet C1  P place  2: chol chol cthol
+        f54r.10      hand 1 sheet G3  P place  5: chol chol ckhol
+   3 words, expectation  0.0192  chol chol ckhol
+        f17v.13      hand 1 sheet C1  P place  2: chol chol cthol
+        f100r.23     hand 1 sheet S2  P place  4: shol shol qockhol
+   3 words, expectation  0.0068  kchol N m
+        f18r.1       hand 1 sheet C2  P place  4: ykchol dar om
+        f18v.5       hand 1 sheet C2  P place  5: qotchol daiir om
+   3 words, expectation  0.0104  cho kchol chol
+        f20v.3       hand 1 sheet C4  P place  2: sho kchol shol
+        f56r.15      hand 1 sheet G1  P place  1: tcho tchol chol
+   3 words, expectation  0.0271  choy kchy kchy
+        f21v.2       hand 1 sheet C4  P place  3: chody qotchy qokchy
+        f55r.7       hand 2 sheet G2  P place  4: chody kshdy qotchdy
+   3 words, expectation  0.0119  kcho r chy
+        f25v.6       hand 1 sheet D1  P place  1: qokcho r ochy
+        f32v.4       hand 1 sheet D1  P place  6: qotcho r chy
+   3 words, expectation  0.0092  kchol chy o
+        f28r.1       hand 1 sheet D4  P place  6: otchol chy qo
+        f44r.6       hand 1 sheet F4  P place  3: tchol shy o
+   3 words, expectation  0.0092  kchol chy o
+        f28r.1       hand 1 sheet D4  P place  6: otchol chy qo
+        f45v.7       hand 1 sheet F4  P place  2: kchol dshy o
+   3 words, expectation  0.0152  chy ky koy
+        f29r.8       hand 1 sheet D4  P place  4: shy qoty kody
+        f94r.3       hand 3 sheet Q2  P place  4: shdy qoky otody
+   3 words, expectation  0.0240  N lo r
+        f31r.4       hand 2 sheet D2  P place  3: dar lo r
+        f113v.35     hand 3 sheet T4  P place  2: air lo r
+   3 words, expectation  0.0142  chor ckho N
+        f32r.10      hand 1 sheet D1  P place  1: dchor ctho daiin
+        f38r.5       hand 1 sheet E3  P place  5: chor ctho dain
+   3 words, expectation  0.0198  cheN N cheN
+        f35r.9       hand 1 sheet E3  P place  2: chear aiin chear
+        f111v.11     hand 3 sheet T6  P place  3: shear aiin sheear
+   3 words, expectation  0.0108  d N d
+        f35v.12      hand 1 sheet E3  P place  2: d aiin d
+        f38v.1       hand 1 sheet E3  P place  8: d aiin d
+   3 words, expectation  0.0231  kchy kchy ol
+        f36v.8       hand 1 sheet E4  P place  1: ykshy ytchy dol
+        f115r.38     hand - sheet T2  P place  4: qotchy qokchy sol
+   3 words, expectation  0.0231  kchy kchy ol
+        f36v.8       hand 1 sheet E4  P place  1: ykshy ytchy dol
+        f45r.5       hand 1 sheet F4  P place  7: otshy qokchy dol
+   3 words, expectation  0.0110  chdN chey pchy
+        f39r.1       hand 2 sheet E2  P place  4: chdain shey fshy
+        f108r.35     hand 3 sheet T6  P place  4: chdar shedy qofchdy
+   3 words, expectation  0.0188  N lkN lky
+        f39v.8       hand 2 sheet E2  P place  2: aiin olkaiin olky
+        f111v.30     hand 3 sheet T6  P place  9: ar lkain lky
+   3 words, expectation  0.0285  l chey kchd
+        f40r.5       hand 2 sheet E1  P place  5: ol chedy qokchd
+        f81v.25      hand 2 sheet M4  P place  9: qol chedy tchd
+   3 words, expectation  0.0119  ckhol chor chol
+        f42r.8       hand 1 sheet F2  P place  3: cthol shor shol
+        f100r.23     hand 1 sheet S2  P place  6: qockhol chor chol
+   3 words, expectation  0.0040  chok chol chol
+        f42r.13      hand 1 sheet F2  P place  3: shot shol shol
+        f101r.8      hand 1 sheet S2  P place  8: shok chol chol
+   3 words, expectation  0.0204  chol chol choky
+        f42r.20      hand 1 sheet F2  P place  1: shol chol shoky
+        f44v.11      hand 1 sheet F4  P place  2: chol chol choky
+   3 words, expectation  0.0011  Ny kol chekN
+        f42v.5       hand 1 sheet F2  P place  6: ary okol chetaiin
+        f72v2.20     hand 4 sheet K1  C place 23: sardy otol chekar
+   3 words, expectation  0.0055  N ckhN d
+        f42v.6       hand 1 sheet F2  P place  4: saiin cthar d
+        f48r.5       hand 5 sheet F1  P place  9: aiin cthar od
+   3 words, expectation  0.0092  kchol chy o
+        f44r.6       hand 1 sheet F4  P place  3: tchol shy o
+        f45v.7       hand 1 sheet F4  P place  2: kchol dshy o
+   3 words, expectation  0.0059  choky chol am
+        f44r.10      hand 1 sheet F4  P place  6: choky chol dam
+        f114v.16     hand 3 sheet T3  P place 10: choky chol dam
+   3 words, expectation  0.0231  kchy kchy ol
+        f45r.5       hand 1 sheet F4  P place  7: otshy qokchy dol
+        f115r.38     hand - sheet T2  P place  4: qotchy qokchy sol
+   3 words, expectation  0.0299  s N che
+        f46r.3       hand 2 sheet F3  P place  9: s aiin shee
+        f78r.37      hand 2 sheet M4  P place  3: s aiin shee
+   3 words, expectation  0.0181  or chol chy
+        f47r.3       hand 1 sheet F2  P place  1: dor chol chy
+        f101r.5      hand 1 sheet S2  P place 12: dor chol chy
+   3 words, expectation  0.0249  choy kal kchey
+        f48v.9       hand 5 sheet F1  P place  2: shody okal otchedy
+        f86v5.29     hand 2 sheet N1  P place  4: shody qokal tchey
+   3 words, expectation  0.0120  alol y kN
+        f50r.2       hand 2 sheet G2  P place  5: alol dy kar
+        f114r.15     hand 3 sheet T3  P place 10: dalol y qokaiin
+   3 words, expectation  0.0021  kcheoy cho r
+        f51v.7       hand 1 sheet G3  P place  3: qokcheody cho r
+        f54r.7       hand 1 sheet G3  P place  4: ksheody sho or
+   3 words, expectation  0.0088  lkchey N pchy
+        f53v.1       hand 1 sheet G4  P place  5: oltshey daiin qopchy
+        f105r.32     hand 3 sheet T3  P place  5: olkchey dar qopchdy
+   3 words, expectation  0.0192  chol chol ckhol
+        f54r.10      hand 1 sheet G3  P place  5: chol chol ckhol
+        f100r.23     hand 1 sheet S2  P place  4: shol shol qockhol
+   3 words, expectation  0.0251  chor cheky chol
+        f54v.4       hand 1 sheet G3  P place  2: chor cheky chol
+        f89r2.13     hand 1 sheet O2  P place  8: chor cheky chol
+   3 words, expectation  0.0291  l chol ckhol
+        f54v.12      hand 1 sheet G3  P place  1: tol chol cthol
+        f93r.31      hand 1 sheet Q1  P place  1: ol chol cthol
+   3 words, expectation  0.0038  chckhy al ko
+        f55r.9       hand 2 sheet G2  P place  4: chckhy dal qoko
+        f66v.4       hand 5 sheet H1  P place  6: chckhy dal ko
+   3 words, expectation  0.0227  chol chey koiin
+        f56v.1       hand 1 sheet G1  P place  2: shol chey qokoiin
+        f115r.11     hand - sheet T2  P place  3: chol chedy qokoiin
+   3 words, expectation  0.0031  choky kchy kaly
+        f58r.3       hand 3 sheet H2  P place  4: choty otchy otaly
+        f94r.6       hand 3 sheet Q2  P place  2: choky qotchdy otaly
+   3 words, expectation  0.0042  kal kaly kaly
+        f58v.5       hand 3 sheet H2  P place  8: okal qokaly okaly
+        f58v.28      hand 3 sheet H2  P place  3: okal otaly okaldy
+   3 words, expectation  0.0177  key keos lN
+        f58v.35      hand 3 sheet H2  P place  5: okeey qokeeos olar
+        f114r.12     hand 3 sheet T3  P place  6: ykeeey teos lair
+   3 words, expectation  0.0183  key chedN chokN
+        f70r1.2      hand 4 sheet J1  C place 31: oteey chedaiin chotar
+        f104v.4      hand 3 sheet T2  P place  1: qoteedy chedaiin chokar
+   3 words, expectation  0.0182  kchoy kol chey
+        f70r2.10     hand 4 sheet J1  P place  3: kshody tol cheey
+        f114v.20     hand 3 sheet T3  P place  2: qotchody qokol shedy
+   3 words, expectation  0.0226  kes N am
+        f72r3.26     hand 4 sheet K1  C place 10: oteees ar am
+        f72v2.20     hand 4 sheet K1  C place  8: okeees air am
+   3 words, expectation  0.0118  kes al al
+        f72v2.33     hand 4 sheet K1  C place  4: otes al al
+        f76r.6       hand 2 sheet M2  P place  9: okees al al
+   3 words, expectation  0.0062  checkhy kal ly
+        f75r.12      hand 2 sheet M1  P place  1: ssheckhy qokal oly
+        f80v.9       hand 2 sheet M5  P place  9: checthy qokal ly
+   3 words, expectation  0.0125  chey lchey lo
+        f75r.20      hand 2 sheet M1  P place  4: chey lchey lo
+        f83r.11      hand 2 sheet M2  P place  8: sheedy lchedy lo
+   3 words, expectation  0.0205  N chl s
+        f77r.41      hand 2 sheet M3  P place  7: ain chl s
+        f101r.9      hand 1 sheet S2  P place 10: aiin chl s
+   3 words, expectation  0.0279  lchey key rchey
+        f78v.2       hand 2 sheet M4  P place  1: olshedy qokedy rshedy
+        f79r.3       hand 2 sheet M5  P place  8: lchey qokeey rchedy
+   3 words, expectation  0.0052  chey lchey cholkey
+        f79r.37      hand 2 sheet M5  P place  4: sheey olsheey sholkeey
+        f108v.35     hand 3 sheet T6  P place  2: chedy lchedy sholkeedy
+   3 words, expectation  0.0201  key lkey rchey
+        f79v.18      hand 2 sheet M5  P place  7: qokeey olkeedy rchey
+        f82v.20      hand 2 sheet M3  P place  2: qokedy qolkedy rshedy
+   3 words, expectation  0.0086  kN chkal chckhy
+        f80r.19      hand 2 sheet M5  P place  4: qotaiin chtal schcthy
+        f111v.17     hand 3 sheet T6  P place  5: qokain chkal chckhy
+   3 words, expectation  0.0007  olchey kal checkhy
+        f80v.10      hand 2 sheet M5  P place  5: dolshedy qokal shecthy
+        f82v.9       hand 2 sheet M3  P place  3: dolshedy qokal sheckhy
+   3 words, expectation  0.0223  kechey kchey key
+        f83r.31      hand 2 sheet M2  P place  1: techedy qotchedy okeedy
+        f115r.10     hand - sheet T2  P place  2: kechedy qokchey keedy
+   3 words, expectation  0.0203  key kail chey
+        f83v.11      hand 2 sheet M2  P place  6: qokedy okail shedy
+        f103r.33     hand 3 sheet T1  P place  9: yteedy qotail shedy
+   3 words, expectation  0.0107  cheod key keoy
+        f86v3.11     hand 2 sheet N1  P place  1: tcheod oteey yteeody
+        f111r.27     hand 3 sheet T6  P place  2: sheod qokeey qokeody
+   3 words, expectation  0.0216  cheo r cheol
+        f89r1.22     hand 1 sheet O2  P place  1: ycheeo r sheol
+        f101r.4      hand 1 sheet S2  P place  1: ycheeo or sheeol
+   3 words, expectation  0.0193  keo o l
+        f89r2.25     hand 1 sheet O2  P place 12: ykeo qo qol
+        f105v.33     hand 3 sheet T3  P place  4: oteeo o l
+   3 words, expectation  0.0176  keol ckhey chol
+        f99r.48      hand 1 sheet S1  P place  2: okeol ockhey chol
+        f104v.3      hand 3 sheet T2  P place  5: okeol ockhey chol
+   3 words, expectation  0.0143  lkeor kN chey
+        f103r.9      hand 3 sheet T1  P place  8: lkeor otaiin shedy
+        f103v.7      hand 3 sheet T1  P place  6: lkeeor okaiin shedy
+   3 words, expectation  0.0224  key lchey keal
+        f103v.27     hand 3 sheet T1  P place  4: okeey lchedy oteal
+        f108v.16     hand 3 sheet T6  P place  1: okeey lshey qokeeal
+   3 words, expectation  0.0161  l chl l
+        f104r.5      hand 3 sheet T2  P place  4: ol chl ol
+        f116r.21     hand 3 sheet T1  P place  5: qol chl l
+   3 words, expectation  0.0051  keor key ry
+        f105r.12     hand 3 sheet T3  P place 10: teeor ykedy ry
+        f112r.41     hand 3 sheet T5  P place  7: ykeeor okeey ory
+   3 words, expectation  0.0295  kal kal kam
+        f106v.12     hand 3 sheet T4  P place  8: qokal otal otam
+        f107r.41     hand 3 sheet T5  P place  4: qokal otal otam
+   3 words, expectation  0.0093  kchey kl chey
+        f107r.36     hand 3 sheet T5  P place  8: qokchey qokl chey
+        f115r.40     hand - sheet T2  P place  4: qokchedy qokl sheedy
+   3 words, expectation  0.0115  N kalkal kN
+        f107r.48     hand 3 sheet T5  P place  5: ar kalkal qotain
+        f107v.20     hand 3 sheet T5  P place  3: air kalkal okaiin
+   3 words, expectation  0.0159  ky lkal kN
+        f107v.6      hand 3 sheet T5  P place  7: oky lkal otaiin
+        f107v.9      hand 3 sheet T5  P place  9: qoky lkal tar
+   3 words, expectation  0.0224  key lchey keal
+        f108v.16     hand 3 sheet T6  P place  1: okeey lshey qokeeal
+        f111r.41     hand 3 sheet T6  P place  6: okedy lchedy qokeeal
+   3 words, expectation  0.0255  chckhN kN kN
+        f111v.3      hand 3 sheet T6  P place  9: chcthar otar qotain
+        f113v.31     hand 3 sheet T4  P place  7: chckhaiin otaiin otaiin
+   3 words, expectation  0.0199  rN chckhey key
+        f112r.21     hand 3 sheet T5  P place  3: raiin chcthey okeedy
+        f116r.47     hand 3 sheet T1  P place  3: qorain chckhey qokey
+   3 words, expectation  0.0297  N al m
+        f113r.4      hand 3 sheet T4  P place 10: ar al om
+        f116r.25     hand 3 sheet T1  P place 11: ain al om
+   3 words, expectation  0.0155  kN a r
+        f113v.29     hand 3 sheet T4  P place  5: okaiin a r
+        f113v.41     hand 3 sheet T4  P place  3: okain a r
+   100 maximal runs from 90 rows of three

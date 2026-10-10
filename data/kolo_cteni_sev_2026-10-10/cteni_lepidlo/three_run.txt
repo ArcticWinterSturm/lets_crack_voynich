@@ -1,0 +1,174 @@
+########## the writings side by side (paragraph letter p left out)
+
+ring 3
+   written  daiin      otey       ofchey     shes     
+   start    d          o          o          -        
+   rest     aiin       tey        fchey      shes     
+   plain    ain        key        pchey      ches     
+   bare     ain        key        pchey      ches     
+   units    0|0|aiin  t|1|y  fch|1|y  sh|1|s
+
+ring 1
+   written  daiir      otey       dshdy      dkals      oty        pchchy   
+   start    d          o          d          d          o          -        
+   rest     aiir       tey        shdy       kals       ty         pchchy   
+   plain    air        key        chdy       kals       ky         pchchy   
+   bare     air        key        chy        kals       ky         pchchy   
+   units    0|0|aiir  t|1|y  sh|0|dy  k|0|al+0|0|s  t|0|y  pch|0|0+ch|0|y
+
+f66r.50
+   written  daiin      oteedy     opchedy    chap       chefchy    shddy      ypches     cholpchd   okedals  
+   start    d          o          o          -          -          -          y          -          o        
+   rest     aiin       teedy      pchedy     chap       chefchy    shddy      pches      cholpchd   kedals   
+   plain    ain        keedy      pchedy     chap       chepchy    chddy      pches      cholpchd   kedals   
+   bare     ain        key        pchey      chap       chepchy    chdy       pches      cholpchd   kedals   
+   units    0|0|aiin  t|2|dy  pch|1|dy  ch|0|a+p|0|0  ch|1|0+fch|0|y  sh|0|d+0|0|dy  pch|1|s  ch|0|ol+pch|0|d  k|1|d+0|0|al+0|0|s
+
+f86v5.7
+   written  daiin      qoteedy    opchey     qopor      otol       kshdy      qopcheey   shdar      fchcfhy  
+   start    d          qo         o          qo         o          -          qo         -          -        
+   rest     aiin       teedy      pchey      por        tol        kshdy      pcheey     shdar      fchcfhy  
+   plain    ain        keedy      pchey      por        kol        kchdy      pcheey     chdar      pchcphy  
+   bare     ain        key        pchey      por        kol        kchy       pchey      chdar      pchcphy  
+   units    0|0|aiin  t|2|dy  pch|1|y  p|0|or  t|0|ol  ksh|0|dy  pch|2|y  sh|0|d+0|0|ar  fch|0|0+cfh|0|y
+
+########## 'aiin tey' in the book and a bench + d + y word among the next 4 words
+   f31r.2     P0  hand 2: daiin okeedy qokees s aiin shekeey
+   f31r.3     P0  hand 2: daiin qokeey sair chekey s aiin
+   f31r.14    P0  hand 2: daiin okeedy
+   f31v.1     P0  hand 2: ar oteey dkchrar als
+   f33r.7     P0  hand 2: ar okeeey
+   f34r.1     P0  hand 2: dar ytey
+   f34v.11    P0  hand 2: aiin okey okal shedy
+   f38v.3     P0  hand 1: daiin okey keey daiin dair daiin
+   f38v.4     P0  hand 1: aiin qokeey chotey tody oky aiiin
+   f41v.3     P0  hand 5: daiin okedy ykeeody choy keoy dam
+   f42v.11    P0  hand 1: aiin qokeey kchol cheal o t
+   f43r.4     P0  hand 2: ar ytey tedy kar arar she
+   f43r.10    P0  hand 2: daiin qokedy dydydy qotar
+   f43v.11    P0  hand 2: air yteey cheody ar sheo qody
+   f46v.2     P0  hand 2: daiin qokedy otar ar oldy otedy
+   f48v.1     P0  hand 5: aiin ykeeedy shey ypchedy teedy chdy   <- bench + d + y
+   f54v.1     P0  hand 1: dar qokeey cpheeain s al
+   f56v.2     P0  hand 1: daiin qoteey cthar
+   f57v.2     Cc  hand 1: daiir otey dshdy dkals oty pchchy   <- bench + d + y
+   f57v.4     Cc  hand 1: daiin otey ofchey shes o d
+   f58v.7     P0  hand 3: daiin qokeey qokar lchedy qokalor sheols
+   f66r.53    P0  hand 5: dar qotey kol ar
+   f66r.58    P0  hand 5: dar okeey shdy ykol   <- bench + d + y
+   f67r1.7    Cc  hand 4: dair yteey oteo s oteees oteo
+   f68v3.3    P0  hand 4: aiiin ytey tol cheeetchol sam
+   f69r.14    L0  hand 4: ar yteey chdy   <- bench + d + y
+   f70r2.4    P1  hand 4: daiin okeey shoaiin ckhhey otal shshy
+   f70v2.1    Cc  hand 4: dar otey ykeey tchy otsheo oteotey
+   f70v2.32   Cc  hand 4: ar oteey shal o qoteeal ar
+   f70v1.1    Cc  hand 4: daiin oteedy chetalchs zar shoteeody okeeo
+   f70v1.12   Cc  hand 4: daiin okey otodal cheokeeo okeodal shol
+   f71v.18    Cc  hand 4: dar oteey kal
+   f72r1.1    Cc  hand 4: aiin oteey okaiin
+   f72r2.6    Cc  hand 4: daiin okeey cheo keodal chol okeol
+   f72v1.1    Cc  hand 4: ar otedy otorar shedy opsheytey opairaly
+   f75r.6     P0  hand 2: dar okey qokain chcthy qokeedy qoky
+   f75r.44    P0  hand 2: sain okedy qokedy otedy okoldy otar
+   f76r.41    P0  hand 2: ar okedy lcheey qokey shckhy otedy
+   f78r.19    P0  hand 2: aiin okeedy qokain chl
+   f78r.33    P0  hand 2: daiin ykedy y olsheey qokeey okal
+   f78r.38    P0  hand 2: aiin oteedy ol aiin chedy
+   f78v.8     P0  hand 2: dar okedy dkedy dain
+   f79r.28    P0  hand 2: dain yteey chyteey otoldy lchey
+   f79v.29    P0  hand 2: dain oteey oty
+   f81r.10    P0  hand 2: dain otedy cheey qotain ly
+   f81v.14    P0  hand 2: daiin okedy qokeed qokedy lchpchdy
+   f82r.26    P0  hand 2: aiin oteey qokaiin okey
+   f82v.11    P0  hand 2: dar qokeey cheeky qokal dal shedy
+   f83r.13    P0  hand 2: sair qokedy qcphhedy lchcphedy ldar
+   f84r.35    P0  hand 2: dain otey cheor air shckhy or
+   f84v.9     P0  hand 2: saiin okeedy chkeedy
+   f84v.29    P0  hand 2: daiin okedy oldy
+   f84v.33    P0  hand 2: dar okey okeshy olchy
+   f84v.37    P0  hand 2: dain qokeey daiin okaiin qokal dys
+   f84v.39    P0  hand 2: aiin okey olchey lchey olshedy shckhy
+   f85r2.1    Cc  hand 2: aiin oteedy dar otees opaiin chcphdar
+   fRos.47    Cc  hand 4: oar otedy qotedy oteey otoraiin ol
+   fRos.87    Cc  hand 4: ar okedy okedy okchedy eeekchedy ofchdor
+   f86v4.2    Cc  hand 2: daiin otedy seeedy yteey sam
+   f86v4.4    Cc  hand 2: dar otedy dain otey dam otedy
+   f86v4.4    Cc  hand 2: dain otey dam otedy daiin chocthy
+   f86v6.44   P0  hand 2: aiiin ykedy
+   f86v5.14   P0  hand 2: aiin qokeeey cheey qotaiin ykar acthy
+   f86v5.21   P0  hand 2: aiin yteey qotey lkey
+   f86v3.4    Pb  hand 2: aiin yteeey ar aiin ar am
+   f86v3.8    Pb  hand 2: aiin otey otair
+   f86v3.27   Pb  hand 2: aiin yteey qoteey otchey qoteeody cheeor
+   f86v3.32   Pb  hand 2: aiiin yteeedy chedy qotaiin cheody
+   f89r1.9    P0  hand 1: daiin qokeey daiin ckhol qokain cheamy
+   f89r2.23   P0  hand 1: dair qokeey okeol daiin ykeody okeeey
+   f89v1.6    P0  hand 1: dain yteey otar cthol
+   f90v2.4    P0  hand 1: saiin okeeey
+   f90v1.8    P0  hand 1: daiin okeeey cheo qotecheor cthodaim s
+   f94r.5     P0  hand 3: dar okeedy ykaro
+   f95r1.10   P0  hand 3: daiin ykedy okaraiin ls
+   f95v1.8    P0  hand 3: dar okedy okchedy
+   f99v.32    P0  hand 1: daiir okeedy okolol
+   f101v.23   P0  hand 1: daiin okeey qok ykeol daiin qockhy
+   f103r.11   P0  hand 3: dar oteey otain lolshedy okain chey
+   f103r.12   P0  hand 3: aiin otedy
+   f103r.24   P0  hand 3: dain oteey oky
+   f103r.40   P0  hand 3: aiin otedy qoteey lotar otam
+   f103v.23   P0  hand 3: aiiin oteey otal otear or ar
+   f103v.23   P0  hand 3: ar keey qoty
+   f104v.8    P0  hand 3: air ykeedy chotedy qotchedy chedy qoeky
+   f105r.3    P0  hand 3: ar yteey ytchy otedy qokeedy qokeey
+   f105r.5    P0  hand 3: daiin yteedy yteeeody yl cheod or
+   f105r.15   P0  hand 3: aiin okeedy olkeeody lkaiin okeeol oteeol
+   f105r.17   P0  hand 3: daiin okedy
+   f105v.27   P0  hand 3: daiin oteedy ko lkair otaiilody
+   f106r.11   P0  hand 3: aiin okeey lchg
+   f106r.43   P0  hand 3: daiin otedy qokain okar cheor al
+   f106v.23   P0  hand 3: aiin okeedy qokain
+   f107r.42   P0  hand 3: aiin oteey ykchey paichy okeey tain
+   f107v.41   P0  hand 3: ar keey okeeo l cheey qokchey
+   f108r.8    P0  hand 3: qaiin okeedy qetam
+   f108r.11   P0  hand 3: aiin okeey qetchdy oteeody okaiin ykeeo
+   f108r.25   P0  hand 3: aiin okeey cheol chedy opchsd opchedy
+   f108r.27   P0  hand 3: qoaiin okeey qokeey chdal okedy qokedy
+   f108r.40   P0  hand 3: aiin okeedy qokeedy okeeom cheykeeed chol
+   f108r.48   P0  hand 3: ar otedy qokedy qokeedy qokeedy lchdy
+   f108v.12   P0  hand 3: aiin okeey tedam
+   f108v.50   P0  hand 3: aiin okeey chey qokey
+   f108v.51   P0  hand 3: air okeey qokeeolchey olkeey okeey lar
+   f108v.52   P0  hand 3: daiin okeey qokeey
+   f111r.4    P0  hand 3: saiin oteedy qokeey daiin okedal chedy
+   f111r.21   P0  hand 3: ain teey oteey ox o r
+   f111r.26   P0  hand 3: air ykeey shedain l chedy qokeedy
+   f111r.29   P0  hand 3: ar qokeedy qokedy qoteedy qod
+   f111r.45   P0  hand 3: ain keeey teed checkhed iir okeey
+   f111v.5    P0  hand 3: aiin otedy qokedy chedy qokeey qokeedy
+   f112r.35   P0  hand 3: ar okeedy
+   f112v.3    P0  hand 3: aiiin okeey l keeody sheedy qotam
+   f112v.5    P0  hand 3: aiiin okey daiin otal chear okedy
+   f112v.6    P0  hand 3: oaiin okeeedy cheaikhy
+   f112v.16   P0  hand 3: saiin okeey sheey qoteedy qokey chedy
+   f112v.27   P0  hand 3: aiin teeedy qoeey okeedy qokeear al
+   f113r.2    P0  hand 3: dar okeedy oteeody qokedy otchechy okeorl
+   f113r.9    P0  hand 3: aiin oteey qokaiin cho okaiin cheodaiin
+   f113r.18   P0  hand 3: aiiin okeedy qokcheey rchedy
+   f113v.15   P0  hand 3: ar okeey oeky otcheedaiin ol tchdy   <- bench + d + y
+   f114r.6    P0  hand 3: daiin ykeedy okeeedy chedol chdaiin ykar
+   f114r.30   P0  hand 3: qoaiin ykedy okair olkeedy qoain ain
+   f114r.30   P0  hand 3: ain okeey ram
+   f114r.33   P0  hand 3: saiin yteey aiin al odaiin chedal
+   f114v.40   P0  hand 3: daiin oteey teeedy dm
+   f114v.41   P0  hand 3: yaiin okeey cheody qokaiin otain al
+   f115v.16   P0  hand 3: ar oteey qoteol kar y sheo
+   f115v.36   P0  hand 3: aiin qoteey lkchedy
+   f116r.2    P0  hand 3: ain okeey okeey shy lar ar
+   f116r.8    P0  hand 3: dar yteedy chedy qokeey qokain qotody
+   f116r.13   P0  hand 3: ain tey chetain shtchey okey chedy
+   f116r.15   P0  hand 3: daiin okeedy qoky dar al keedy
+   f116r.18   P0  hand 3: ain otedy opain lor oiin otain
+   f116r.38   P0  hand 3: daiin qokeey lshey qokaiin chkar shey
+
+   places with 'aiin tey': 135; with a bench + d + y word among the next 4: 5
+   every place of the book with 4 words ahead: 16983; with such a word among them: 845 (5.0%)
+   the wheel itself is in this list twice (ring 3 from the bar and ring 1 after [s][y]) when the transcription keeps the marks as words of their own; the marks stand between the words there

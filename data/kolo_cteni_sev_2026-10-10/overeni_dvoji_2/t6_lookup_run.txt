@@ -1,0 +1,78 @@
+
+########## level strict: runs of three of the part that stand in another line of the book | the same part with its words in shuffled order (2000 orders)
+   f57v.R1                            runs  11, found  1, lines that open with a found run 0 of 1 | shuffled: found  0.26 on average, at least 1 in 22.8% of the orders, lines that open with a found run 0.000 on average
+        kar kal kal                in 1 other lines: f107v.14
+   f57v.R3                            runs   4, found  1, lines that open with a found run 1 of 1 | shuffled: found  0.07 on average, at least 1 in  6.2% of the orders, lines that open with a found run 0.017 on average
+        aiin key pchey             in 2 other lines: f66r.50, f86v5.7
+   f57v.R4                            runs   3, found  0, lines that open with a found run 0 of 1 | shuffled: found  0.05 on average, at least 0 in 100.0% of the orders, lines that open with a found run 0.000 on average
+   f66r.50                            runs   7, found  1, lines that open with a found run 1 of 1 | shuffled: found  0.03 on average, at least 1 in  3.1% of the orders, lines that open with a found run 0.006 on average
+        aiin key pchey             in 2 other lines: f86v5.7, f57v.R3
+   f66r.51                            runs   7, found  3, lines that open with a found run 0 of 1 | shuffled: found  1.25 on average, at least 3 in 10.4% of the orders, lines that open with a found run 0.166 on average
+        kal key key                in 2 other lines: f78r.7, f78r.10
+        key key kal                in 7 other lines: f77r.29, f78r.10, f79v.29, f83r.12, f108r.31, f108r.32
+        key kal key                in 2 other lines: f78r.10, f112r.38
+   f86v5.7                            runs   7, found  1, lines that open with a found run 1 of 1 | shuffled: found  0.19 on average, at least 1 in 18.3% of the orders, lines that open with a found run 0.030 on average
+        aiin key pchey             in 2 other lines: f66r.50, f57v.R3
+   f86v6.36                           runs   8, found  0, lines that open with a found run 0 of 1 | shuffled: found  0.30 on average, at least 0 in 100.0% of the orders, lines that open with a found run 0.039 on average
+   f86v6.40                           runs  10, found  1, lines that open with a found run 0 of 1 | shuffled: found  1.03 on average, at least 1 in 68.0% of the orders, lines that open with a found run 0.101 on average
+        kar l kar                  in 2 other lines: f55r.2, f55v.8
+   f66r, its other 30 lines of text   runs 206, found  7, lines that open with a found run 1 of 30 | shuffled: found  5.75 on average, at least 7 in 35.1% of the orders, lines that open with a found run 0.727 on average
+        aiin al shey               in 1 other lines: f77v.25
+        shey kar shey              in 7 other lines: f39v.7, f75r.16, f75r.32, f76r.29, f76v.19, f79r.25
+        air l aiin                 in 1 other lines: f104v.25
+        l aiin aiin                in 3 other lines: f89r2.8, f89r2.28, f114v.34
+        aiin al ol                 in 1 other lines: f54r.12
+        ky aiin kam                in 1 other lines: f86v5.33
+        ckhey key lchey            in 2 other lines: f82r.23, f111r.49
+
+########## level loose: runs of three of the part that stand in another line of the book | the same part with its words in shuffled order (2000 orders)
+   f57v.R1                            runs  11, found  2, lines that open with a found run 0 of 1 | shuffled: found  0.58 on average, at least 2 in 12.0% of the orders, lines that open with a found run 0.000 on average
+        N key chy                  in 2 other lines: f66r.58, f69r.14
+        kN kal kal                 in 3 other lines: f86v6.42, f107r.40, f107v.14
+   f57v.R3                            runs   4, found  2, lines that open with a found run 1 of 1 | shuffled: found  0.22 on average, at least 2 in  2.7% of the orders, lines that open with a found run 0.050 on average
+        N key pchey                in 2 other lines: f66r.50, f86v5.7
+        N N kal                    in 3 other lines: f86v6.40, f89v1.20, f113v.2
+   f57v.R4                            runs   3, found  0, lines that open with a found run 0 of 1 | shuffled: found  0.41 on average, at least 0 in 100.0% of the orders, lines that open with a found run 0.000 on average
+   f66r.50                            runs   7, found  1, lines that open with a found run 1 of 1 | shuffled: found  0.04 on average, at least 1 in  4.2% of the orders, lines that open with a found run 0.003 on average
+        N key pchey                in 2 other lines: f86v5.7, f57v.R3
+   f66r.51                            runs   7, found  3, lines that open with a found run 0 of 1 | shuffled: found  2.49 on average, at least 3 in 50.7% of the orders, lines that open with a found run 0.353 on average
+        kal key key                in 2 other lines: f78r.7, f78r.10
+        key key kal                in 7 other lines: f77r.29, f78r.10, f79v.29, f83r.12, f108r.31, f108r.32
+        key kal key                in 2 other lines: f78r.10, f112r.38
+   f86v5.7                            runs   7, found  1, lines that open with a found run 1 of 1 | shuffled: found  0.47 on average, at least 1 in 39.0% of the orders, lines that open with a found run 0.062 on average
+        N key pchey                in 2 other lines: f66r.50, f57v.R3
+   f86v6.36                           runs   8, found  2, lines that open with a found run 0 of 1 | shuffled: found  0.99 on average, at least 2 in 24.4% of the orders, lines that open with a found run 0.134 on average
+        N kN chol                  in 2 other lines: f107v.3, f112v.37
+        kN chol kal                in 2 other lines: f46r.15, f107v.3
+   f86v6.40                           runs  10, found  4, lines that open with a found run 1 of 1 | shuffled: found  3.46 on average, at least 4 in 48.1% of the orders, lines that open with a found run 0.373 on average
+        N N kal                    in 3 other lines: f89v1.20, f113v.2, f57v.R3
+        kal kchy kN                in 1 other lines: f95v1.2
+        kN chckhy kol              in 2 other lines: f80r.18, f80r.21
+        kN l kN                    in 9 other lines: f55r.2, f55v.8, f75r.34, f78v.21, f79v.23, f80v.20
+   f66r, its other 30 lines of text   runs 206, found 18, lines that open with a found run 5 of 30 | shuffled: found 17.20 on average, at least 18 in 46.5% of the orders, lines that open with a found run 2.219 on average
+        chy key chy                in 1 other lines: f115v.23
+        N key kol                  in 1 other lines: f68v3.3
+        N key chy                  in 2 other lines: f69r.14, f57v.R1
+        kchey kN cheky             in 2 other lines: f33r.2, f79v.42
+        N al chey                  in 5 other lines: f77v.25, f105r.18, f112r.10, f113v.14, f115v.42
+        al chey chey               in 1 other lines: f83r.19
+        chey lkN l                 in 1 other lines: f79r.27
+        l cheky N                  in 1 other lines: f78v.5
+        chey kN chey               in 48 other lines: f39v.7, f75r.1, f75r.5, f75r.16, f75r.22, f75r.32
+        chey chey N                in 3 other lines: f79r.14, f83v.13, f108v.22
+        N l N                      in 6 other lines: f83r.54, f86v6.14, f89r2.28, f103r.10, f104v.25, f112v.6
+        l N N                      in 4 other lines: f55v.12, f89r2.8, f89r2.28, f114v.34
+        N N al                     in 7 other lines: f18r.6, f39r.7, f39v.9, f86v5.14, f105v.6, f114r.38
+        N al ol                    in 2 other lines: f54r.12, f70r2.6
+        N chey kchey               in 3 other lines: f79r.33, f85r2.22, f112v.10
+        ky N kam                   in 1 other lines: f86v5.33
+        ckhey key lchey            in 2 other lines: f82r.23, f111r.49
+        lchey lchey chey           in 1 other lines: f81v.21
+
+########## the three lines after their first three words
+   level strict f66r.50 against f86v5.7: words after the third 6 and 6; the same rest at the same place 0 of 6; rests in both anywhere: none
+   level strict f57v.R3 against f66r.50: words after the third 15 and 6; the same rest at the same place 0 of 6; rests in both anywhere: none
+   level strict f57v.R3 against f86v5.7: words after the third 15 and 6; the same rest at the same place 0 of 6; rests in both anywhere: none
+   level loose  f66r.50 against f86v5.7: words after the third 6 and 6; the same rest at the same place 0 of 6; rests in both anywhere: none
+   level loose  f57v.R3 against f66r.50: words after the third 15 and 6; the same rest at the same place 0 of 6; rests in both anywhere: none
+   level loose  f57v.R3 against f86v5.7: words after the third 15 and 6; the same rest at the same place 0 of 6; rests in both anywhere: none

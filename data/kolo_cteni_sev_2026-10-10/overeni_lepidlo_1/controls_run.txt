@@ -1,0 +1,35 @@
+########## the rule that does not look at the word before: the commonest start for every first glyph of the rest
+   k>qo  ch>nic  a>d  l>o  r>o  p>o  ckh>nic  y>d  o>d  d>o  e>qo  cph>nic  i>o  s>o  q>o  m>o
+
+########## 1 and 2. words that carry the named start or rightly none, of the words checked; shuffled order 2000 times
+   part                         |        table |     no start | first glyph only |  shuffled order: mean, sd, most, times >= real | above shuffled
+   leaf f66r                    | 198 of 260 76% | 143 of 262 55% |   175 of 262 67% |    163.3   5.4   183      0 of  2000        |  +34.7 (+13%)
+   f8r                          | 93 of 121 77% | 94 of 128 73% |    85 of 123 69% |     84.3   3.3    95     10 of  2000        |   +8.7 (+7%)
+   f78r                         | 169 of 246 69% | 101 of 246 41% |   149 of 246 61% |    125.3   5.5   144      0 of  2000        |  +43.7 (+18%)
+   f108v                        | 389 of 525 74% | 287 of 527 54% |   280 of 527 53% |    287.9   8.4   315      0 of  2000        | +101.1 (+19%)
+   f57r, f66v                   | 125 of 173 72% | 100 of 177 56% |   114 of 176 65% |    105.4   4.0   119      0 of  2000        |  +19.6 (+11%)
+   hand 5: f41r f41v f48r f48v  | 191 of 333 57% | 147 of 340 43% |   155 of 340 46% |    160.1   5.8   182      0 of  2000        |  +30.9 (+9%)
+   hand 4, text                 | 271 of 429 63% | 229 of 440 52% |   228 of 437 52% |    232.5   6.6   254      0 of  2000        |  +38.5 (+9%)
+   f115r                        | 308 of 410 75% | 225 of 415 54% |   260 of 415 63% |    232.4   6.9   257      0 of  2000        |  +75.6 (+18%)
+
+########## 3. the rings: marks dealt anew among the gaps, and words in shuffled order under the marks
+
+   ring 1: after a mark 8 of 8, after a word 8 of 19; by the first glyph only: after a mark 5 of 11, after a word 4 of 19
+      marks dealt anew among the gaps: after a mark mean share 39% (checked 8.9), after a word 48% (checked 18.4)
+         deals with at least 8 fits after a mark: 13 of 5000; with every checked word after a mark fitting and at least 8 checked: 0; with the gap mark - word at least the real +58%: 3; with at most 8 fits after a word: 1955
+      words in shuffled order, marks in place: after a mark mean share 39% (checked 8.9), after a word 38% (checked 18.8)
+         deals with at least 8 fits after a mark: 16 of 5000; with every checked word after a mark fitting and at least 8 checked: 0; with the gap mark - word at least the real +58%: 8; with at most 8 fits after a word: 3956
+
+   ring 3: after a mark 4 of 6, after a word 5 of 8; by the first glyph only: after a mark 3 of 10, after a word 4 of 8
+      marks dealt anew among the gaps: after a mark mean share 49% (checked 5.7), after a word 67% (checked 8.0)
+         deals with at least 4 fits after a mark: 1413 of 5000; with every checked word after a mark fitting and at least 6 checked: 26; with the gap mark - word at least the real +4%: 1185; with at most 5 fits after a word: 2837
+      words in shuffled order, marks in place: after a mark mean share 48% (checked 5.7), after a word 51% (checked 8.0)
+         deals with at least 4 fits after a mark: 1305 of 5000; with every checked word after a mark fitting and at least 6 checked: 24; with the gap mark - word at least the real +4%: 1998; with at most 5 fits after a word: 4312
+
+########## 4. the leaf f66r under tables counted otherwise (the proposal: bucket form, hands 1, 2 and 3)
+   written   hands 123: 201 of 260 77%   hands 1: 164 of 259 63%   hands 2: 194 of 256 76%   hands 3: 191 of 254 75%   hands 23: 193 of 259 75%
+   clean     hands 123: 201 of 260 77%   hands 1: 164 of 258 64%   hands 2: 194 of 256 76%   hands 3: 191 of 254 75%   hands 23: 193 of 259 75%
+   careful   hands 123: 185 of 260 71%   hands 1: 166 of 260 64%   hands 2: 182 of 256 71%   hands 3: 179 of 259 69%   hands 23: 179 of 259 69%
+   loose     hands 123: 185 of 260 71%   hands 1: 167 of 260 64%   hands 2: 182 of 255 71%   hands 3: 173 of 256 68%   hands 23: 177 of 259 68%
+   standing  hands 123: 197 of 260 76%   hands 1: 163 of 259 63%   hands 2: 190 of 256 74%   hands 3: 191 of 256 75%   hands 23: 192 of 259 74%
+   bucket    hands 123: 198 of 260 76%   hands 1: 164 of 260 63%   hands 2: 193 of 256 75%   hands 3: 192 of 256 75%   hands 23: 192 of 259 74%

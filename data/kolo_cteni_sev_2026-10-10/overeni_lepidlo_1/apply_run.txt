@@ -1,0 +1,104 @@
+########## 0. the table
+   pairs 28393; cells met 183; cells with at least 5 pairs 126; what they name: {'o': 46, 'd': 21, 'nic': 51, 'qo': 6, 's': 1, 'y': 1}
+   cells where the two commonest starts are within ten points of each other: 12
+   the nine lines of the proposal hold 34 entries (the bench line counted once)
+
+########## 1. the leaf f66r and f86v5.7, cells: my line and the claimed one where they differ
+   f66r.50  mine    pdaiin teedy pchedy chap chefchy shddy pches(y!) cholpchd kedals(o!)
+            claimed aiin teedy pchedy chap chefchy shddy pches(y!) cholpchd kedals(o!)
+            with the paragraph letter taken off by hand: aiin(d^) teedy pchedy chap chefchy shddy pches(y!) cholpchd kedals(o!)
+   f86v5.7  mine    pdaiin teedy(qo!) pchey por(qo!) tol kshdy pcheey(qo!) shdar fchcfhy(-o)
+            claimed aiin teedy(qo!) pchey por(qo!) tol kshdy pcheey(qo!) shdar fchcfhy(-o)
+            with the paragraph letter taken off by hand: aiin(d^) teedy(qo!) pchey por(qo!) tol kshdy pcheey(qo!) shdar fchcfhy(-o)
+   lines that differ: 2 of 33
+   built on: f66r.51: cells 6 of 8 (75%) {'first': 1, 'bare': 1, 'glue': 5, 'noted': 2}; nine lines 8 of 8 (100%)
+   unseen: f66r.50: cells 6 of 8 (75%) {'first': 1, 'glue': 2, 'bare': 4, 'noted': 2}; nine lines 6 of 8 (75%)
+   unseen: f86v5.7: cells 4 of 8 (50%) {'first': 1, 'noted': 3, 'glue': 2, 'bare': 2, 'missing': 1}; nine lines 4 of 8 (50%)
+   unseen: the other 30 lines of f66r: cells 186 of 244 (76%) {'first': 30, 'bare': 115, 'glue': 71, 'noted': 37, 'missing': 21, 'unknown': 2}; nine lines 190 of 243 (78%)
+   the whole leaf f66r: cells 198 of 260 (76%) {'first': 32, 'glue': 78, 'bare': 120, 'noted': 41, 'missing': 21, 'unknown': 2}; nine lines 204 of 259 (79%)
+   claimed for the leaf: {'checked': 260, 'fit': 198, 'noted': 41, 'missing': 21, 'unknown': 2}
+
+########## 2. the rings as entries 'end > rest', cells
+   ring 3, first half (built on): the same as claimed
+   ring 3, second half: the same as claimed
+   ring 1: the same as claimed
+   ring 1: cells: after a mark 8 of 8, after a word 8 of 19; nine lines: after a mark 8 of 10, after a word 9 of 18
+   ring 3: cells: after a mark 4 of 6, after a word 5 of 8; nine lines: after a mark 3 of 4, after a word 5 of 8
+   ring 4: cells: after a mark 1 of 2, after a word 2 of 4; nine lines: after a mark 1 of 1, after a word 2 of 4
+   claimed: {'ring 1': ((8, 8), (8, 19)), 'ring 3': ((4, 6), (5, 8))}
+
+########## 3. the three ordinary pages (they are IN the table): cells, cells counted without the page, nine lines
+   f8r    hand 1: cells 93 of 121 (77%), claimed (93, 121); without the page 93 of 121 (77%); nine lines 93 of 120 (78%)
+   f78r   hand 2: cells 169 of 246 (69%), claimed (169, 246); without the page 169 of 246 (69%); nine lines 172 of 242 (71%)
+   f108v  hand 3: cells 389 of 525 (74%), claimed (389, 525); without the page 389 of 525 (74%); nine lines 392 of 517 (76%)
+
+########## 4. parts of my own choice, none of them in the table
+   f57r, f66v: cells 125 of 173 (72%) {'first': 24, 'noted': 33, 'bare': 83, 'glue': 42, 'missing': 15, 'unknown': 4}; nine lines 127 of 168 (76%)
+   hand 5 without f66r, f57r, f66v: cells 191 of 333 (57%) {'first': 38, 'missing': 40, 'noted': 102, 'glue': 88, 'bare': 103, 'unknown': 7}; nine lines 198 of 328 (60%)
+   hand 4, text: cells 271 of 429 (63%) {'first': 100, 'bare': 172, 'missing': 52, 'glue': 99, 'noted': 106, 'unknown': 11}; nine lines 262 of 400 (66%)
+   f115r: cells 308 of 410 (75%) {'first': 45, 'noted': 73, 'glue': 116, 'bare': 192, 'unknown': 5, 'missing': 29}; nine lines 305 of 401 (76%)
+
+   f57r, hand 5, every line: written, then undone
+      f57r.1    poeeockhey odain cheop sheody shocfhey dy sheep sheody eodam
+                poeeockhey dain(o!) cheop sheody shocfhey y sheep sheody eodam(-qo)
+      f57r.2    daiir air chety cheo ckhy chockhy cheotey sh kchey s odaiin shey
+                aiir(d^) air chety cheo ckhy chockhy cheotey sh kchey(-o) s(-o) daiin shey
+      f57r.3    qokeeody cheooky qokeody sheey okeody cheody cheeody cheekeody
+                keeody(qo^) cheooky keody sheey keody(o!) cheody cheeody cheekeody
+      f57r.4    dchos cheocthy cheody qoteeody octhody okeeody chteody cheody s
+                chos(d^) cheocthy cheody teeody cthody(o!) keeody(o!) chteody cheody s(-o)
+      f57r.5    qokcho daiin cheeodam
+                kcho(qo^) aiin cheeodam
+      f57r.6    tcheodal okam chckhey okchdy doctho opchey dy kedaiin oforam
+                tcheodal kam(o!) chckhey kchdy(o!) octho pchey(o!) y kedaiin(-qo) foram
+      f57r.7    daiis sheedy qokeedy chetey oteeod shekey tedy okaldg
+                aiis(d^) sheedy keedy chetey teeod(o!) shekey tedy(-qo) kaldg(o!)
+      f57r.8    tair sheedy ochedy ckhhhdy okchy chedy dal qokedam
+                tair sheedy chedy(o!) ckhhhdy kchy(o!) chedy al kedam(qo!)
+      f57r.9    adair sheeo ckhy sar al daiidy dcheckhey daiin chedy cthedy
+                adair sheeo ckhy ar(s!) al aiidy checkhey(d!) aiin chedy cthedy
+      f57r.10   qoetchey kedy shedaiin s cheos ykeos qcthhy tcfhy
+                etchey(qo^) kedy(-qo) shedaiin s(-o) cheos keos(y!) cthhy(q!) tcfhy(-qo)
+      f57r.11   dshedy ctechy cphedam
+                shedy(d^) ctechy cphedam
+
+   f66v, hand 5, every line: written, then undone
+      f66v.1    okeodof sheod ychoopy opch dal dor sheefy ytody daldeam
+                keodof(o^) sheod choopy(y!) pch al(d?) or sheefy tody(y!) aldeam
+      f66v.2    teodal tchedy dshey okshedy okeedy dcheeky daldy qotal sy
+                teodal tchedy shey(d!) kshedy(o!) keedy(o!) cheeky(d!) aldy tal y(s!)
+      f66v.3    ytos s or sheeky okechdy okeedal dar otal chody cheky
+                tos(y^) s r sheeky kechdy(o!) keedal(o!) ar tal chody cheky
+      f66v.4    shokeshy daiin cheos chety dol chckhy dal ko dal chekal dal
+                shokeshy aiin cheos chety ol chckhy al ko al chekal al
+      f66v.5    shdy shedefam qokedy chokal dal
+                shdy shedefam kedy(qo!) chokal al
+      f66v.6    tchod sheody shckhed chos chor sheo keody chepar sheopam
+                tchod sheody shckhed chos chor sheo keody chepar sheopam
+      f66v.7    qokeos sheody chekeos chody kotody qotchdy chckhd ytchdy
+                keos(qo^) sheody chekeos chody kotody(-qo) tchdy chckhd tchdy(y!)
+      f66v.8    dchekeedy cheody qokchdy qokol keedy cheky chety kody
+                chekeedy(d^) cheody kchdy kol keedy cheky chety kody(-qo)
+      f66v.9    pody sheody chpadar sheey fchdly cheoseesey kchy qofchal
+                pody sheody chpadar sheey fchdly(-o) cheoseesey kchy(-qo) fchal(qo!)
+      f66v.10   dshal keedy qok or okaiin dol kaldaiin otal dokal okag
+                shal(d^) keedy k r(o?) kaiin ol kaldaiin tal okal kag(o!)
+      f66v.11   yteeod aiin shekeod saiin ykofar otaiin otar chedy karc
+                teeod(y^) aiin shekeod aiin(s!) kofar(y!) taiin tar chedy karc(-qo)
+      f66v.12   qekar okedy cheky dal chekal chckhy kal kal dar chkchody
+                ekar(q^) kedy cheky al chekal chckhy kal(-qo) kal ar chkchody
+      f66v.13   ydees shey daiin dalkal ykedaiin shedar okchdy oty
+                dees(y^) shey aiin alkal kedaiin(y!) shedar kchdy ty(o!)
+
+########## 5. where the nine lines judge a word of the leaf f66r otherwise than the cells
+   f66r.51  okedy        cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   f66r.51  okedy        cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   f66r.56  okaiin       cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   f66r.61  okedy        cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   f66r.62  ih           cells: missing  named ('o',)   nine lines: unknown  named None
+   f66r.62  y            cells: unknown  named None   nine lines: missing  named ('d',)
+   f66r.67  okeody       cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   f66r.72  lshedy       cells: bare     named ('nic',)   nine lines: unknown  named None
+   f66r.76  otchdy       cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   f66r.79  oteey        cells: noted    named ('nic',)   nine lines: glue     named ('nic', 'o')
+   {'cells noted, nine lines glue': 7, 'cells missing, nine lines unknown': 1, 'cells unknown, nine lines missing': 1, 'cells bare, nine lines unknown': 1}

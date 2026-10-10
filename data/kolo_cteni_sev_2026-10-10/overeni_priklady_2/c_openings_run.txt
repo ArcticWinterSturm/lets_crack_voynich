@@ -1,0 +1,35 @@
+paragraph openings of three words or more: 734
+
+1 REPEATS: openings held by two or more paragraphs, starts off
+   first 3 rests, L0: 0 repeat (paragraphs in them 0)
+   first 3 rests, L1: 1 repeat (paragraphs in them 2): aiin tey pchey: f66r.50 (pdaiin oteedy opchedy), f86v5.7 (pdaiin qoteedy opchey)
+   first 3 rests, L2: 1 repeat (paragraphs in them 2): ain key pchey: f66r.50 (pdaiin oteedy opchedy), f86v5.7 (pdaiin qoteedy opchey)
+   first 3 rests, L3: 1 repeat (paragraphs in them 2): N key pchey: f66r.50 (pdaiin oteedy opchedy), f86v5.7 (pdaiin qoteedy opchey)
+   first 2 rests, L0: 5 repeat (paragraphs in them 10): shor shey: f15r.1 (tshor shey), f53v.1 (tshor shey); aiin teedy: f66r.50 (pdaiin oteedy), f86v5.7 (pdaiin qoteedy); kor shedy: f76r.51 (qkor shedy), f84v.3 (kor shedy); pol ar: f103v.1 (pol dar), f112r.42 (pol ar)
+   first 2 rests, L1: 9 repeat (paragraphs in them 19): chey key: f86v3.1 (tchedy qokeedy), f103r.37 (pchedy qokeey), f108r.37 (tchedy qokey); shor shey: f15r.1 (tshor shey), f53v.1 (tshor shey); aiin tey: f66r.50 (pdaiin oteedy), f86v5.7 (pdaiin qoteedy); kor shey: f76r.51 (qkor shedy), f84v.3 (kor shedy)
+   first 2 rests, L2: 20 repeat (paragraphs in them 46): chol chor: f8r.1 (pshol chor), f11r.5 (tchol shor), f22r.10 (kchol chor), f23v.6 (tshol shor); chey kain: f80v.14 (tshedy qokain), f95v1.9 (tshey taiin), f113r.37 (tshedy qokaiin), f114v.11 (tchedy qotaiin); chey key: f86v3.1 (tchedy qokeedy), f103r.37 (pchedy qokeey), f108r.37 (tchedy qokey), f112r.11 (tchedy qoteey); chor chy: f2v.5 (kchor shy), f22v.6 (fshor shy)
+   first 2 rests, L3: 27 repeat (paragraphs in them 61): chol chor: f8r.1 (pshol chor), f11r.5 (tchol shor), f22r.10 (kchol chor), f23v.6 (tshol shor); chey kN: f80v.14 (tshedy qokain), f95v1.9 (tshey taiin), f113r.37 (tshedy qokaiin), f114v.11 (tchedy qotaiin); chey key: f86v3.1 (tchedy qokeedy), f103r.37 (pchedy qokeey), f108r.37 (tchedy qokey), f112r.11 (tchedy qoteey); chedN chey: f48v.7 (pchedar chey), f86v3.18 (pchedaiin dchedy), f95v1.11 (pshedar shedy)
+   first 4 rests, L0: 0 repeat (paragraphs in them 0)
+   first 4 rests, L1: 0 repeat (paragraphs in them 0)
+   first 4 rests, L2: 0 repeat (paragraphs in them 0)
+   first 4 rests, L3: 0 repeat (paragraphs in them 0)
+
+2 CONTROL: the same count on dealt and shuffled first lines
+   L2 a  words after the first dealt among first lines of the hand: mean 0.33 repeated openings; at least 1 (the book) in 29.4%; distribution {0: 353, 1: 129, 2: 16, 3: 2}
+   L2 b  every first line with its own words after the first shuffled: mean 0.80 repeated openings; at least 1 (the book) in 56.0%; distribution {0: 220, 1: 181, 2: 81, 3: 15, 4: 3}
+   L3 a  words after the first dealt among first lines of the hand: mean 0.72 repeated openings; at least 1 (the book) in 51.0%; distribution {0: 245, 1: 172, 2: 64, 3: 17, 4: 2}
+   L3 b  every first line with its own words after the first shuffled: mean 1.05 repeated openings; at least 1 (the book) in 65.6%; distribution {0: 172, 1: 190, 2: 94, 3: 33, 4: 8, 5: 3}
+
+3 WHEEL: runs of three neighbouring ring words and paragraphs that open with the same three rests
+   L2: 48 runs; runs that open a paragraph: 1: ring 3 daiin otey ofchey at f66r.50, f86v5.7
+      first lines dealt inside the hand, 500 deals: runs that open a paragraph {0: 482, 1: 18}; a run that opens two paragraphs in 0.0%
+   L3: 48 runs; runs that open a paragraph: 1: ring 3 daiin otey ofchey at f66r.50, f86v5.7
+      first lines dealt inside the hand, 500 deals: runs that open a paragraph {0: 472, 1: 28}; a run that opens two paragraphs in 0.2%
+
+4 NO THRESHOLD: the two highest likenesses among places 4 to 9
+   f66r.50 against the other 513 first lines, any two places: f86v5.7 1.25; rank 11; as high or higher 18 = 3.5%
+   f66r.50 against the other 513 first lines, two neighbouring places: f86v5.7 1.25; rank 3; as high or higher 9 = 1.8%
+   f66r.50 against the other 513 first lines, mean of the six: f86v5.7 0.24; rank 149; as high or higher 154 = 30.0%
+   f86v5.7 against the other 513 first lines, any two places: f66r.50 1.25; rank 49; as high or higher 97 = 18.9%
+   f86v5.7 against the other 513 first lines, two neighbouring places: f66r.50 1.25; rank 26; as high or higher 54 = 10.5%
+   f86v5.7 against the other 513 first lines, mean of the six: f66r.50 0.24; rank 219; as high or higher 220 = 42.9%

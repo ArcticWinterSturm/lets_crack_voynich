@@ -1,0 +1,138 @@
+row of signs as drawn: o@309.3 l@313.8 d@319.2 r@324.8 v@329.8 x@335.5 k@340.6 m@345.0 f@350.1 169v@356.7 t@3.7 r@10.2 170@16.8 171@23.6 y@29.6 c@35.4 172@41.7 o@47.2 l@51.5 d@56.8 r@61.1 v@65.2 x@71.0 k@76.1 m@79.5 f@85.0 169v@90.3 t@95.3 r@100.1 170@106.2 171@114.2 y@121.0 c@126.4 172@131.4 o@136.3 l@140.6 d@146.2 r@150.8 v@155.0 x@160.3 k@165.9 m@169.7 p@175.2 169v@180.7 t@186.3 r@190.7 170@195.4 171@200.9 y@207.1 c@211.0 172@216.8 o@220.8 l@223.2 d@226.7 r@231.2 v@235.5 x@239.4 k@244.3 m@248.4 p@254.9 169v@260.6 t@266.8 r@273.4 170@278.6 171@284.6 y@290.9 c@294.5 172@298.6
+
+A  prstenec1, 51 items
+   1 v           308.2 to  310.1  mark  row: o (place 1 of copy 1)
+   2 saly        311.6 to  321.0  word  row: l (place 2 of copy 1)
+   3 soeos       323.5 to  330.8  word  row: r (place 4 of copy 1)
+   4 vs          332.4 to  336.4  mark  row: x (place 6 of copy 1)
+   5 ar          338.0 to  341.1  mark  row: k (place 7 of copy 1)
+   6 okees       343.6 to  350.1  word  row: m (place 8 of copy 1)
+   7 o           351.2 to  352.5  mark  row: f (place 9 of copy 1)
+   8 d           353.9 to  355.4  mark  row: 169v (place 10 of copy 1)
+   9 soefchees   357.8 to    8.4  word  row: t (place 11 of copy 1)
+  10 l             9.4 to   11.1  mark  row: r (place 12 of copy 1)
+  11 m            11.6 to   13.9  mark  row: r (place 12 of copy 1)
+  12 sos          16.1 to   20.5  word  row: 170 (place 13 of copy 1)
+  13 okey         21.8 to   26.9  word  row: 171 (place 14 of copy 1)
+  14 defo         30.2 to   35.1  word  row: c (place 16 of copy 1)
+  15 f            37.0 to   40.1  mark  row: 172 (place 17 of copy 1)
+  16 o            40.4 to   41.8  mark  row: 172 (place 17 of copy 1)
+  17 rkedam       43.8 to   52.5  word  row: o (place 1 of copy 2)
+  18 sh           55.4 to   58.5  mark  row: d (place 3 of copy 2)
+  19 ofol         61.8 to   67.2  word  row: v (place 5 of copy 2)
+  20 sar          69.5 to   74.7  word  row: x (place 6 of copy 2)
+  21 ddal         78.2 to   85.1  word  row: m (place 8 of copy 2)
+  22 yty          89.5 to   94.3  word  row: 169v (place 10 of copy 2)
+  23 s            96.2 to   98.8  mark  row: t (place 11 of copy 2)
+  24 y           100.2 to  101.9  mark  row: r (place 12 of copy 2)
+  25 daiir       104.5 to  111.6  word  row: 170 (place 13 of copy 2)
+  26 otey        114.1 to  119.9  word  row: 171 (place 14 of copy 2)
+  27 dshdy       123.0 to  130.3  word  row: c (place 16 of copy 2)
+  28 dkals       133.3 to  141.9  word  row: o (place 1 of copy 3)
+  29 oty         143.8 to  147.7  word  row: d (place 3 of copy 3)
+  30 pchchy      148.3 to  156.2  word  row: r (place 4 of copy 3)
+  31 a           158.6 to  160.3  mark  row: x (place 6 of copy 3)
+  32 r           162.7 to  164.2  mark  row: k (place 7 of copy 3)
+  33 opaiin      166.1 to  174.7  word  row: m (place 8 of copy 3)
+  34 dal         176.6 to  180.7  word  row: 169v (place 10 of copy 3)
+  35 karody      182.7 to  192.2  word  row: t (place 11 of copy 3)
+  36 v           195.5 to  197.2  mark  row: 170 (place 13 of copy 3)
+  37 r           198.4 to  200.2  mark  row: 171 (place 14 of copy 3)
+  38 okeey       202.3 to  209.3  word  row: y (place 15 of copy 3)
+  39 daram       211.6 to  220.1  word  row: 172 (place 17 of copy 3)
+  40 qokar       222.3 to  231.4  word  row: d (place 3 of copy 4)
+  41 okal        233.3 to  239.1  word  row: v (place 5 of copy 4)
+  42 okal        240.4 to  247.1  word  row: k (place 7 of copy 4)
+  43 d           248.2 to  249.9  mark  row: m (place 8 of copy 4)
+  44 o           251.3 to  253.2  mark  row: p (place 9 of copy 4)
+  45 l           254.6 to  256.4  mark  row: p (place 9 of copy 4)
+  46 shkeal      258.7 to  268.1  word  row: 169v (place 10 of copy 4)
+  47 dydas       269.9 to  279.4  word  row: r (place 12 of copy 4)
+  48 o           281.6 to  283.1  mark  row: 171 (place 14 of copy 4)
+  49 k           284.6 to  287.4  mark  row: 171 (place 14 of copy 4)
+  50 sher        289.0 to  295.9  word  row: y (place 15 of copy 4)
+  51 saiin       297.6 to  306.1  word  row: 172 (place 17 of copy 4)
+
+A  prstenec3, 31 items
+   1 daiin       305.6 to  314.8  word  row: o (place 1 of copy 1)
+   2 otey        316.6 to  325.9  word  row: d (place 3 of copy 1)
+   3 ofchey      329.3 to  341.9  word  row: x (place 6 of copy 1)
+   4 shes        344.1 to  353.1  word  row: f (place 9 of copy 1)
+   5 o           355.6 to  358.1  mark  row: 169v (place 10 of copy 1)
+   6 d             1.4 to    4.0  mark  row: t (place 11 of copy 1)
+   7 okeeod        8.1 to   20.1  word  row: 170 (place 13 of copy 1)
+   8 l            21.7 to   25.3  mark  row: 171 (place 14 of copy 1)
+   9 o            26.4 to   28.9  mark  row: y (place 15 of copy 1)
+  10 lkeeol       32.1 to   45.9  word  row: 172 (place 17 of copy 1)
+  11 dkedar       49.0 to   63.8  word  row: d (place 3 of copy 2)
+  12 yf           66.7 to   75.0  mark  row: x (place 6 of copy 2)
+  13 aros         77.5 to   88.0  word  row: f (place 9 of copy 2)
+  14 s            90.8 to   94.1  mark  row: 169v (place 10 of copy 2)
+  15 y            96.3 to   99.0  mark  row: t (place 11 of copy 2)
+  16 chedaiin    102.4 to  120.0  word  row: 171 (place 14 of copy 2)
+  17 k           124.2 to  128.4  mark  row: c (place 16 of copy 2)
+  18 eeety       130.9 to  141.6  word  row: o (place 1 of copy 3)
+  19 x           146.8 to  150.5  mark  row: r (place 4 of copy 3)
+  20 deeodal     154.3 to  169.1  word  row: x (place 6 of copy 3)
+  21 vo          173.2 to  179.4  mark  row: p (place 9 of copy 3)
+  22 tchor       181.9 to  196.2  word  row: r (place 12 of copy 3)
+  23 sh          198.9 to  203.4  mark  row: 171 (place 14 of copy 3)
+  24 kedar       207.2 to  220.3  word  row: c (place 16 of copy 3)
+  25 dal         223.3 to  230.8  word  row: d (place 3 of copy 4)
+  26 172         233.2 to  237.1  mark  row: v (place 5 of copy 4)
+  27 daiin       242.2 to  253.3  word  row: m (place 8 of copy 4)
+  28 aiin        256.1 to  264.7  word  row: 169v (place 10 of copy 4)
+  29 otal        267.7 to  278.0  word  row: r (place 12 of copy 4)
+  30 daro        280.2 to  289.1  word  row: 171 (place 14 of copy 4)
+  31 v           292.4 to  295.6  mark  row: c (place 16 of copy 4)
+
+B  words with two or three e
+  prstenec1 okees: after a mark (ar)
+  prstenec1 soefchees: after a mark (d)
+  prstenec1 okeey: after a mark (r)
+  prstenec3 okeeod: after a mark (d)
+  prstenec3 lkeeol: after a mark (o)
+  prstenec3 eeety: after a mark (k)
+  prstenec3 deeodal: after a mark (x)
+  after a mark: 7 of 21 words have two or three e
+  after a word: 0 of 27 words have two or three e
+
+C  what stands on the ray of a sign of the row
+  copy 1, 169v  at  356.7   prstenec1: o | [d] | soefchees   prstenec3: shes | [o] | d
+  copy 1, 170   at   16.8   prstenec1: m | [sos] | okey   prstenec3: d | [okeeod] | l
+  copy 1, 171   at   23.6   prstenec1: sos | [okey] | defo   prstenec3: okeeod | [l] | o
+  copy 2, 169v  at   90.3   prstenec1: ddal | [yty] | s   prstenec3: aros | [s] | y
+  copy 2, 170   at  106.2   prstenec1: y | [daiir] | otey   prstenec3: y | [chedaiin] | k
+  copy 2, 171   at  114.2   prstenec1: daiir | [otey] | dshdy   prstenec3: y | [chedaiin] | k
+  copy 3, 169v  at  180.7   prstenec1: opaiin | [dal] | karody   prstenec3: deeodal | [vo] | tchor
+  copy 3, 170   at  195.4   prstenec1: karody | [v] | r   prstenec3: vo | [tchor] | sh
+  copy 3, 171   at  200.9   prstenec1: v | [r] | okeey   prstenec3: tchor | [sh] | kedar
+  copy 4, 169v  at  260.6   prstenec1: l | [shkeal] | dydas   prstenec3: daiin | [aiin] | otal
+  copy 4, 170   at  278.6   prstenec1: shkeal | [dydas] | o   prstenec3: aiin | [otal] | daro
+  copy 4, 171   at  284.6   prstenec1: o | [k] | sher   prstenec3: otal | [daro] | v
+
+D  dairal and the named lines
+  f33r.4     P0   hand 2: taiin chekey or al aiiin saiin okaiin dar cheedy chkeey far aiin s
+  f57v.1     L0   hand 1: dairal
+  f66r.50    P0   hand 5: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+  f66r.51    P0   hand 5: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  f66r.58    P0   hand 5: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+  f66r.68    P0   hand 5: sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+  f67v1.27   Ro   hand 4: okeeodaiin saii dairal
+  f86v6.36   P0   hand 2: dairal daiin qokar chol tal cthdy qokeey lkaiin olkaiin araiin
+  f86v6.40   P0   hand 2: daiin ar qotal tshdy otar shcthdy qokol chotal kar ol kar alky
+  f86v6.42   P0   hand 2: otaiin qokain otal otal lt al lkar chdy qotol qokain
+  f86v5.7    P0   hand 2: pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+  f107r.40   P0   hand 3: lolkaiin chey qokaiin chal aiin okaiin olkar otair okal okal
+  f107v.14   P0   hand 3: daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal
+  f115v.39   P0   hand 3: dairal chain ykeedy qokedy qokain lkaiin lkchey lkain lror
+
+E  after a word ending in d (paragraph text, raw)
+  hand 1: other 87, o + tall sign 9, qo + tall sign 9, tall sign bare 1
+  hand 2: other 72, qo + tall sign 23, o + tall sign 16, tall sign bare 1
+  hand 3: other 99, qo + tall sign 33, o + tall sign 20, tall sign bare 4
+  hand 5: other 15, qo + tall sign 4, o + tall sign 2
+  hand all: other 283, qo + tall sign 71, o + tall sign 47, tall sign bare 6
+  words ending in d, all: 527 of 33725 = 1.6%
+  words ending in d, f66r: 9 of 290 = 3.1%
+  lines with a word ending in d followed by o + tall sign: 47 of 4130

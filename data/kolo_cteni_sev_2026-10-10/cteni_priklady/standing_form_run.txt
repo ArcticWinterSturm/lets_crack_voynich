@@ -1,0 +1,54 @@
+the start of the first word of a line, by the first glyph of the rest (hands 1, 2, 3; not first lines of paragraphs)
+   before k    (1036): qo 37%, nic 22%, y 20%, o 19%
+   before ch   ( 822): nic 36%, y 28%, d 26%, o 5%
+   before a    ( 508): d 57%, s 33%, o 5%, qo 2%
+   before o    ( 238): s 69%, d 18%, y 6%, q 5%
+   before l    ( 179): o 53%, nic 34%, qo 12%, d 2%
+   before r    (  62): o 69%, nic 16%, qo 13%, y 2%
+   before p    (  50): nic 90%, qo 4%, y 4%, o 2%
+   before d    (  49): o 47%, y 39%, qo 12%, d 2%
+   before e    (  43): o 47%, qo 23%, d 14%, q 9%
+   before ckh  (  29): nic 31%, o 28%, qo 21%, y 17%
+   before y    (  22): o 41%, d 41%, s 18%
+
+the same inside lines, after any end, for comparison
+   before k    ( 9322): qo 38%, o 37%, nic 17%, y 8%
+   before ch   ( 7739): nic 95%, d 2%, s 1%, y 1%
+   before a    ( 3949): d 46%, nic 44%, s 8%, o 1%
+   before l    ( 2740): o 48%, nic 43%, qo 8%, d 1%
+   before r    (  958): o 56%, nic 42%, qo 2%, y 1%
+   before p    (  818): o 42%, nic 26%, qo 23%, y 8%
+   before ckh  (  791): nic 80%, qo 10%, o 7%, q 1%
+   before y    (  481): d 82%, s 10%, qo 3%, o 3%
+   before o    (  479): d 57%, s 30%, qo 7%, y 4%
+   before d    (  405): o 61%, qo 27%, y 10%, d 1%
+   before e    (  311): qo 32%, nic 23%, o 19%, q 15%
+   before cph  (  166): nic 90%, o 5%, qo 4%, y 1%
+
+== words of the rings that follow a word, three readings
+   ring 3: chain 5 of 8  list 0 of 1  alone 3 of 8
+      (chain, list, alone) otey[+?-] ofchey[+?-] shes[+?+] dkedar[---] dal[-?+] aiin[-?-] otal[+?-] daro[+?+]
+   ring 1: chain 8 of 19  list 4 of 15  alone 6 of 19
+      (chain, list, alone) soeos[-?+] okey[++-] defo[-?-] sar[-?-] ddal[-?-] yty[---] otey[+--] dshdy[---] dkals[---] oty[+--] pchchy[--+] dal[+-+] karody[+--] daram[+-+] qokar[--+] okal[++-] okal[-+-] dydas[+++] saiin[---]
+   ring 4: chain 2 of 4  list 1 of 4  alone 1 of 4
+      (chain, list, alone) teodar[---] otodal[+--] sheky[+++] oteeody[---]
+
+== words right after a mark group: do they carry the form of a word that stands alone?
+   ring 3: alone 2 of 9: okeeod[-] lkeeol[-] aros[-] chedaiin[+] eeety[-] deeodal[-] tchor[-] kedar[-] daiin[+]
+   ring 1: alone 5 of 11: saly[-] okees[-] soefchees[+] sos[+] rkedam[-] ofol[-] daiir[+] opaiin[-] okeey[-] shkeal[+] sher[+]
+   ring 4: alone 1 of 2: aiin[-] dar[+]
+
+== unseen lists of single words: the form of a word that stands alone
+   word column of f66r: alone 4 of 15: rary[-] sals[-] qor[-] dary[+] ykeol[-] saly[-] salf[-] fary[+] qotesy[+] ykaly[-] doly[-] saiin[-] qokal[+] qolsa[-] raral[-]
+   centre of f57v: alone 1 of 8: otodaram[-] oparairdly[-] otardaly[-] aralarar[-] okeely[-] okear[-] arkaldy[-] olkeedal[+]
+   ring 4 words: alone 2 of 6: aiin[-] dar[+] teodar[-] otodal[-] sheky[+] oteeody[-]
+   dairal: alone 1 of 1: dairal[+]
+
+== controls from the book (the same two counts)
+   hand 1, words inside lines (as written): chain 4621 of 6457 = 72%; alone 4285 of 6411 = 67%
+   hand 1, first words of lines: alone 574 of 1220 = 47%
+   hand 23, words inside lines (as written): chain 10551 of 14874 = 71%; alone 8636 of 14846 = 58%
+   hand 23, first words of lines: alone 853 of 1875 = 45%
+   ring texts (C): words after a word: chain 1196 of 1903 = 63%; alone 817 of 1906 = 43%; first words: alone 18 of 81 = 22%
+   ray texts (R): words after a word: chain 122 of 189 = 65%; alone 99 of 192 = 52%; first words: alone 26 of 137 = 19%
+   labels (L): words after a word: chain 89 of 138 = 64%; alone 61 of 141 = 43%; first words: alone 241 of 877 = 27%

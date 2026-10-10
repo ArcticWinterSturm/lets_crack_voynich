@@ -1,0 +1,56 @@
+########## the manuscript, the parts of the proposal
+   table from the built part (5 heads, 13 tails): unseen rests read whole 39 of 56
+   lists of 17 of the book, one unit                           unseen rests read whole 44 of 56; whole book 86.9% = 48.7 of 56
+   lists of 17 of the book, all units                          unseen rests read whole 48 of 56; whole book 89.9% = 50.4 of 56
+   lists of 17 of the book, one unit, run with head            unseen rests read whole 35 of 56; whole book 78.2% = 43.8 of 56
+   lists of 17 of the book, all units, run with head           unseen rests read whole 36 of 56; whole book 80.0% = 44.8 of 56
+   lists of 17 of the book, one unit, merged                   unseen rests read whole 52 of 56; whole book 93.0% = 52.1 of 56
+   lists of 17 of the book, all units, merged                  unseen rests read whole 51 of 56; whole book 93.9% = 52.6 of 56
+   lists of 17 of the book, one unit, run with head, merged    unseen rests read whole 46 of 56; whole book 89.5% = 50.1 of 56
+   lists of 17 of the book, all units, run with head, merged   unseen rests read whole 47 of 56; whole book 90.7% = 50.8 of 56
+   rests of one unit: built 12 of 19, unseen 36 of 56, book 75.0%; units to a rest: unseen 1.43, book 1.28
+
+########## K0 order: the words of every part in shuffled order
+   table from the built part: unseen rests read whole 39 of 56; lists of 17 of the book (one unit): 44 of 56
+
+########## K1 signs: the signs of every rest in shuffled order
+   table made anew from the remade built part (20.1 entries on average), 2000 times: unseen rests read whole mean 30.9 (from 16 to 46, middle half 28 to 34); at least 39 in 3.5%
+   lists of 17 of the remade book, one unit                           unseen rests read whole mean 25.4 (from 17 to 34, middle half 24 to 27); at least the manuscript's 44 in 0.0%; whole remade book 63.7%
+   lists of 17 of the remade book, all units                          unseen rests read whole mean 41.1 (from 33 to 49, middle half 40 to 43); at least the manuscript's 48 in 0.1%; whole remade book 78.4%
+   lists of 17 of the remade book, one unit, run with head            unseen rests read whole mean 13.8 (from 7 to 21, middle half 12 to 15); at least the manuscript's 35 in 0.0%; whole remade book 38.0%
+   lists of 17 of the remade book, all units, run with head           unseen rests read whole mean 33.0 (from 23 to 41, middle half 31 to 35); at least the manuscript's 36 in 17.2%; whole remade book 73.3%
+   lists of 17 of the remade book, one unit, merged                   unseen rests read whole mean 32.6 (from 26 to 42, middle half 31 to 34); at least the manuscript's 52 in 0.0%; whole remade book 66.9%
+   lists of 17 of the remade book, all units, merged                  unseen rests read whole mean 45.5 (from 36 to 51, middle half 44 to 47); at least the manuscript's 51 in 0.4%; whole remade book 84.7%
+   lists of 17 of the remade book, one unit, run with head, merged    unseen rests read whole mean 19.4 (from 11 to 28, middle half 18 to 21); at least the manuscript's 46 in 0.0%; whole remade book 44.7%
+   lists of 17 of the remade book, all units, run with head, merged   unseen rests read whole mean 41.4 (from 33 to 50, middle half 40 to 43); at least the manuscript's 47 in 1.8%; whole remade book 81.9%
+   rests of one unit in the remade book 20.3%; units to a rest 2.28
+
+########## K2 drawn: every rest replaced by signs drawn by their share in the rests of the book
+   table made anew from the remade built part (22.5 entries on average), 2000 times: unseen rests read whole mean 34.4 (from 16 to 50, middle half 31 to 38); at least 39 in 19.6%
+   lists of 17 of the remade book, one unit                           unseen rests read whole mean 40.8 (from 28 to 52, middle half 39 to 43); at least the manuscript's 44 in 21.6%; whole remade book 74.7%
+   lists of 17 of the remade book, all units                          unseen rests read whole mean 40.9 (from 28 to 51, middle half 39 to 43); at least the manuscript's 48 in 1.8%; whole remade book 74.8%
+   lists of 17 of the remade book, one unit, run with head            unseen rests read whole mean 36.5 (from 24 to 49, middle half 34 to 39); at least the manuscript's 35 in 71.2%; whole remade book 67.0%
+   lists of 17 of the remade book, all units, run with head           unseen rests read whole mean 37.7 (from 25 to 50, middle half 35 to 40); at least the manuscript's 36 in 74.1%; whole remade book 69.4%
+   lists of 17 of the remade book, one unit, merged                   unseen rests read whole mean 43.4 (from 32 to 53, middle half 41 to 46); at least the manuscript's 52 in 0.1%; whole remade book 79.3%
+   lists of 17 of the remade book, all units, merged                  unseen rests read whole mean 43.7 (from 33 to 52, middle half 42 to 46); at least the manuscript's 51 in 0.8%; whole remade book 79.6%
+   lists of 17 of the remade book, one unit, run with head, merged    unseen rests read whole mean 41.7 (from 29 to 53, middle half 40 to 44); at least the manuscript's 46 in 10.1%; whole remade book 76.2%
+   lists of 17 of the remade book, all units, run with head, merged   unseen rests read whole mean 42.1 (from 30 to 53, middle half 40 to 44); at least the manuscript's 47 in 7.1%; whole remade book 76.8%
+   rests of one unit in the remade book 18.5%; units to a rest 2.39
+
+########## K3 base rate: the manuscript itself, form 'clean'
+   hands 1   (10246 rests), 2000 windows
+      table from 19 rests in a row, the 56 rests after them read whole: mean 36.3 (from 14 to 53, middle half 32 to 41); at least 39 in 39.8%
+      the table of the proposal on 56 rests in a row anywhere:           mean 32.2 (from 17 to 47, middle half 29 to 35); at least 39 in 8.5%
+      a table from 19 rests in a row anywhere on the proposal's 56:      mean 20.0 (from 0 to 46, middle half 16 to 24); at least 39 in 0.8%
+   hands 2   (10711 rests), 2000 windows
+      table from 19 rests in a row, the 56 rests after them read whole: mean 39.7 (from 13 to 55, middle half 35 to 44); at least 39 in 59.1%
+      the table of the proposal on 56 rests in a row anywhere:           mean 44.1 (from 27 to 55, middle half 42 to 47); at least 39 in 89.6%
+      a table from 19 rests in a row anywhere on the proposal's 56:      mean 24.4 (from 8 to 43, middle half 21 to 28); at least 39 in 1.6%
+   hands 3   (11591 rests), 2000 windows
+      table from 19 rests in a row, the 56 rests after them read whole: mean 38.0 (from 13 to 55, middle half 34 to 43); at least 39 in 50.0%
+      the table of the proposal on 56 rests in a row anywhere:           mean 41.6 (from 25 to 53, middle half 38 to 45); at least 39 in 74.7%
+      a table from 19 rests in a row anywhere on the proposal's 56:      mean 26.5 (from 11 to 44, middle half 22 to 30); at least 39 in 2.2%
+   hands 123 (32548 rests), 2000 windows
+      table from 19 rests in a row, the 56 rests after them read whole: mean 37.9 (from 11 to 54, middle half 34 to 43); at least 39 in 49.6%
+      the table of the proposal on 56 rests in a row anywhere:           mean 39.4 (from 18 to 55, middle half 34 to 45); at least 39 in 58.4%
+      a table from 19 rests in a row anywhere on the proposal's 56:      mean 23.8 (from 0 to 44, middle half 19 to 28); at least 39 in 1.9%

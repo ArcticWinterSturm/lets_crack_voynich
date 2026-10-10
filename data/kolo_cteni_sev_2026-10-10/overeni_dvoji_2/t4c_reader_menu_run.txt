@@ -1,0 +1,17 @@
+638 tables of at most 5 of the reader's 10 entries; 753 openings
+tables under which ring 3 and the two pages are one row: 4; minimal: ['place start E D P', 'place start E D G', 'place start E Y P', 'place start E Y G']
+real: in a pair, any table 7, pairs, any table 5, triples, any table 1, partners of ring 3, any table (ring kept) 2
+
+dealt among all openings, 300 deals:
+   in a pair, any table                         real    7 |   2.38 ±  2.08, largest   8, deals with at least the real count   11
+   pairs, any table                             real    5 |   1.22 ±  1.10, largest   5, deals with at least the real count    3
+   triples, any table                           real    1 |   0.02 ±  0.14, largest   1, deals with at least the real count    6
+   partners of ring 3, any table (ring kept)    real    2 |   0.08 ±  0.28, largest   2, deals with at least the real count    1
+   partners of ring 3 in the deals: 0: 277, 1: 22, 2: 1
+
+dealt among the openings of the same hand, 300 deals:
+   in a pair, any table                         real    7 |   2.91 ±  2.55, largest  15, deals with at least the real count   19
+   pairs, any table                             real    5 |   1.50 ±  1.35, largest   9, deals with at least the real count    8
+   triples, any table                           real    1 |   0.02 ±  0.15, largest   1, deals with at least the real count    7
+   partners of ring 3, any table (ring kept)    real    2 |   0.07 ±  0.26, largest   1, deals with at least the real count    0
+   partners of ring 3 in the deals: 0: 278, 1: 22

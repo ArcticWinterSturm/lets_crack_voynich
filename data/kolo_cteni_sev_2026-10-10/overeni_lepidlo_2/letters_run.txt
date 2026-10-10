@@ -1,0 +1,10 @@
+585 texts, letters above 1 %: lowest 11.00, tenth 17.00, median 20.00, nine tenths 22.00, highest 30.00
+585 texts, bits of a letter: lowest 3.32, tenth 3.95, median 4.09, nine tenths 4.28, highest 6.24
+texts with 14 to 18 letters above 1 %: 157 of 585
+   latin       24 texts: letters above 1 % 18.0, bits 4.00
+   italian     18 texts: letters above 1 % 18.0, bits 3.97
+   enhg        86 texts: letters above 1 % 21.7, bits 4.25
+   oldczech    53 texts: letters above 1 % 21.0, bits 4.22
+   castilian   63 texts: letters above 1 % 18.5, bits 4.00
+   arabic      20 texts: letters above 1 % 21.9, bits 4.28
+   hebrew      17 texts: letters above 1 % 20.8, bits 4.24

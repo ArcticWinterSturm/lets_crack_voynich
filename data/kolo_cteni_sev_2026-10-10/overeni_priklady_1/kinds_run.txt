@@ -1,0 +1,59 @@
+the rings: 48 words, 20 right after a group, 24 later in an entry
+
+syllabary: last marks d o f y k x o sh 172 v v r d m o sh y r r l k; 19 on the row, rho of order against place -0.06; shuffled as large in 79.2%
+one key, one value: groups that stand twice: {'o d': ['okeeod', 'soefchees'], 's y': ['chedaiin', 'daiir'], 'sh': ['kedar', 'ofol'], 'v': ['-', 'saly']}
+the same by the last mark alone (the key of the premise): {d: ['okeeod', 'soefchees'], o: ['lkeeol', 'tchor', 'rkedam'], y: ['chedaiin', 'daiir'], k: ['eeety', 'sher'], sh: ['kedar', 'ofol'], v: ['-', 'saly'], r: ['okees', 'opaiin', 'okeey']}
+
+the rings themselves
+   paradigm against labels (L)                                        no
+   paradigm against ring texts (C)                                    no
+   paradigm against hands 2, 3, 5, first in line                      no
+   examples odd by the median                                         yes
+   examples odd by words nowhere else                                 yes
+   examples odd by both                                               yes
+   as far out as the rings on both (median 2.5, 9 nowhere else)       yes
+   contrast: after at most 2.5, later at least 40                     yes
+
+control: ring words dealt (1000 trials)
+   paradigm against labels (L)                                          0.0%
+   paradigm against ring texts (C)                                      0.0%
+   paradigm against hands 2, 3, 5, first in line                        0.0%
+   examples odd by the median                                          45.5%
+   examples odd by words nowhere else                                  60.7%
+   examples odd by both                                                39.0%
+   as far out as the rings on both (median 2.5, 9 nowhere else)        11.5%
+   contrast: after at most 2.5, later at least 40                       0.9%
+   left as a rule list with examples (no paradigm against ring texts) 100.0%
+
+control: labels (1000 trials)
+   paradigm against labels (L)                                         36.2%
+   paradigm against ring texts (C)                                     11.5%
+   paradigm against hands 2, 3, 5, first in line                       11.5%
+   examples odd by the median                                          80.1%
+   examples odd by words nowhere else                                  59.5%
+   examples odd by both                                                56.9%
+   as far out as the rings on both (median 2.5, 9 nowhere else)        29.0%
+   contrast: after at most 2.5, later at least 40                       0.0%
+   left as a rule list with examples (no paradigm against ring texts)  88.5%
+
+control: ring texts (1000 trials)
+   paradigm against labels (L)                                         56.9%
+   paradigm against ring texts (C)                                     10.3%
+   paradigm against hands 2, 3, 5, first in line                       10.3%
+   examples odd by the median                                          15.1%
+   examples odd by words nowhere else                                   8.9%
+   examples odd by both                                                 6.5%
+   as far out as the rings on both (median 2.5, 9 nowhere else)         1.0%
+   contrast: after at most 2.5, later at least 40                       0.2%
+   left as a rule list with examples (no paradigm against ring texts)  89.7%
+
+control: text of hand 1 (1000 trials)
+   paradigm against labels (L)                                         87.3%
+   paradigm against ring texts (C)                                     49.7%
+   paradigm against hands 2, 3, 5, first in line                       49.7%
+   examples odd by the median                                           7.1%
+   examples odd by words nowhere else                                   3.3%
+   examples odd by both                                                 2.2%
+   as far out as the rings on both (median 2.5, 9 nowhere else)         0.4%
+   contrast: after at most 2.5, later at least 40                       0.0%
+   left as a rule list with examples (no paradigm against ring texts)  50.3%

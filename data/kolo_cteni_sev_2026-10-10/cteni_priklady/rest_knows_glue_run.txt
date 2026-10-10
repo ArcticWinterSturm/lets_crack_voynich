@@ -1,0 +1,34 @@
+
+######## hands 23: 19799 words that follow a word
+   for scale, the seam: I(start ; end before | first glyph of rest) = 0.190 bit
+   I(start ; ending of the word | end before, first glyph of rest) = 0.152 bit; start shuffled inside the cell 0.082 +- 0.002; excess 0.071 bit (36 spreads)
+   I(start ; number of e | end before, first glyph of rest) = 0.036 bit; start shuffled inside the cell 0.020 +- 0.001; excess 0.016 bit (15 spreads)
+   I(start ; whole rest after its first glyph | end before, first glyph of rest) = 0.308 bit; start shuffled inside the cell 0.224 +- 0.003; excess 0.085 bit (33 spreads)
+   the same rest after -y and after -n, -r: share of qo / o / nothing / other
+      keedy  after -y (417): qo 68%, o 20%, nothing 8%, d 0%   after -n,r (98): qo 17%, o 70%, nothing 1%, d 0%
+      kedy   after -y (462): qo 59%, o 27%, nothing 10%, d 0%   after -n,r (104): qo 17%, o 73%, nothing 1%, d 0%
+      keey   after -y (360): qo 61%, o 29%, nothing 5%, d 0%   after -n,r (118): qo 22%, o 58%, nothing 3%, d 0%
+      kal    after -y (307): qo 58%, o 29%, nothing 11%, d 0%   after -n,r (174): qo 17%, o 72%, nothing 5%, d 0%
+      kar    after -y (264): qo 47%, o 32%, nothing 16%, d 0%   after -n,r (187): qo 21%, o 61%, nothing 9%, d 0%
+      kain   after -y (689): qo 64%, o 25%, nothing 8%, d 0%   after -n,r (352): qo 23%, o 64%, nothing 2%, d 0%
+      chedy  after -y (230): qo 0%, o 1%, nothing 93%, d 3%   after -n,r (346): qo 1%, o 1%, nothing 97%, d 0%
+      ain    after -y (239): qo 3%, o 2%, nothing 9%, d 66%   after -n,r (349): qo 1%, o 0%, nothing 83%, d 12%
+      ol     after -y (35): qo 6%, o 0%, nothing 0%, d 94%   after -n,r (7): qo 14%, o 0%, nothing 0%, d 86%
+      aly    after -y (9): qo 0%, o 0%, nothing 0%, d 78%   after -n,r (24): qo 0%, o 0%, nothing 88%, d 12%
+
+######## hands 1: 8594 words that follow a word
+   for scale, the seam: I(start ; end before | first glyph of rest) = 0.130 bit
+   I(start ; ending of the word | end before, first glyph of rest) = 0.182 bit; start shuffled inside the cell 0.150 +- 0.004; excess 0.031 bit (7 spreads)
+   I(start ; number of e | end before, first glyph of rest) = 0.044 bit; start shuffled inside the cell 0.036 +- 0.002; excess 0.008 bit (4 spreads)
+   I(start ; whole rest after its first glyph | end before, first glyph of rest) = 0.395 bit; start shuffled inside the cell 0.347 +- 0.005; excess 0.049 bit (10 spreads)
+   the same rest after -y and after -n, -r: share of qo / o / nothing / other
+      keedy  after -n,r (2): qo 0%, o 100%, nothing 0%, d 0%
+      kedy   after -y (1): qo 100%, o 0%, nothing 0%, d 0%
+      keey   after -y (65): qo 31%, o 29%, nothing 26%, d 0%   after -n,r (25): qo 32%, o 52%, nothing 0%, d 0%
+      kal    after -y (17): qo 41%, o 53%, nothing 0%, d 0%   after -n,r (17): qo 12%, o 76%, nothing 0%, d 0%
+      kar    after -y (10): qo 30%, o 40%, nothing 30%, d 0%   after -n,r (16): qo 12%, o 50%, nothing 6%, d 0%
+      kain   after -y (45): qo 22%, o 31%, nothing 40%, d 0%   after -n,r (53): qo 19%, o 49%, nothing 2%, d 0%
+      chedy  after -y (1): qo 0%, o 0%, nothing 100%, d 0%   after -n,r (1): qo 0%, o 0%, nothing 100%, d 0%
+      ain    after -y (218): qo 1%, o 0%, nothing 0%, d 88%   after -n,r (197): qo 2%, o 2%, nothing 21%, d 70%
+      ol     after -y (21): qo 0%, o 0%, nothing 0%, d 100%   after -n,r (11): qo 0%, o 0%, nothing 0%, d 100%
+      aly    after -n,r (4): qo 0%, o 0%, nothing 50%, d 50%

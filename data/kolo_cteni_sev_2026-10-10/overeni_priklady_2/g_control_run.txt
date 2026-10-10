@@ -1,0 +1,19 @@
+the real pair f66r.50, f86v5.7: LONG any two yes, LONG neighbouring yes, KINDS four different yes, KINDS a k p ch yes, SEAM 3 of 3 yes, ALL yes, SOME of six yes, ALL FREE yes
+
+a  words after the first dealt among first lines of the hand: 300 shuffles; a 'formula' in 82 = 27% of them; 98 pairs in all
+   of these pairs: LONG any two 8 = 8%; LONG neighbouring 3 = 3%; KINDS four different 16 = 16%; KINDS a k p ch 3 = 3%; SEAM 3 of 3 31 = 32%; ALL 0 = 0%; SOME of six 72 = 73%; ALL FREE 1 = 1%
+
+b  every first line with its own words after the first shuffled: 300 shuffles; a 'formula' in 171 = 57% of them; 262 pairs in all
+   of these pairs: LONG any two 41 = 16%; LONG neighbouring 23 = 9%; KINDS four different 30 = 11%; KINDS a k p ch 4 = 2%; SEAM 3 of 3 131 = 50%; ALL 3 = 1%; SOME of six 184 = 70%; ALL FREE 12 = 5%
+   one that reads whole: f108r.45: dain lchedy keey chedy dal qokedy qokedy okeey okeey
+                         f111r.6: dain olchedy qokeedy qoky shed shedy chdy qotchedy dary
+                         rests: ain~ain | lchey~lchey | key~key | chey~ky | al~ched | key~chey | key~chdy | key~kchey | key~ary
+   one that reads whole: f79r.7: polchedy cheey qokain chey shey qokl qokar qoty ol
+                         f107v.35: polchedy chedy qokaiin lkey lol olkeey lkar chcthy qokeedy
+                         rests: polchey~polchey | chey~chey | kain~kain | chey~lkey | chey~lol | kl~lkey | kar~lkar | ky~chckhy | l~key
+   one that reads whole: f79r.35: polchedy shedy qotain otal chckhes ody qoteedy
+                         f107v.35: polchedy shedy qokaiin olkeey chedy lkey qokeedy lkar lol
+                         rests: polchey~polchey | chey~chey | kain~kain | kal~lkey | chckhes~chey | dy~lkey | key~key
+
+the book, pairs of lines of nine words or more that share a three-rest opening (not the two paragraph lines): 194
+   of these pairs: LONG any two 68 = 35%; LONG neighbouring 46 = 24%; KINDS four different 27 = 14%; KINDS a k p ch 0 = 0%; SEAM 3 of 3 104 = 54%; ALL 3 = 2%; SOME of six 153 = 79%; ALL FREE 25 = 13%

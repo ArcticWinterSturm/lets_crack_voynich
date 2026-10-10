@@ -1,0 +1,11 @@
+f57v, ring 3 from the bar: daiin(1) otey(2) ofchey(3) shes(4) o(5) d(5) okeeod(6) l(0) o(0)
+f66r.50: pdaiin(1) oteedy(2) opchedy(3) chap(0) chefchy(0) shddy(0) ypches(4) cholpchd(5) okedals(6)
+f86v5.7: pdaiin(1) qoteedy(2) opchey(3) qopor(0) otol(0) kshdy(0) qopcheey(0) shdar(0) fchcfhy(0)
+
+picture f66r_radek50_po_prstenci3.jpg
+
+f86v6.36: dairal(5) daiin(1) qokar(6) chol(0) tal(0)
+f86v6.40: daiin(2) ar(2) qotal(2) tshdy(0) otar(0)
+f86v6.42: otaiin(0) qokain(6) otal(6) otal(6) lt(0)
+
+picture sev_kola_na_f86v6.jpg

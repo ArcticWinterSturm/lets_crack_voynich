@@ -1,0 +1,49 @@
+1 KINDS: the first sign of the rest (merged), share
+   all words of text (35075): k 31.5%, ch 28.4%, a 12.8%, l 9.1%, p 3.1%, r 3.0%, o 2.5%, ckh 2.4%, y 1.8%, d 1.3%, e 1.2%, s 1.1% | a, k, p, ch together 75.8%; kinds with 1 % or more: 12
+   words 1 to 4 of first lines of paragraphs (2934): ch 34.2%, k 27.3%, p 12.6%, a 7.4%, l 5.9%, o 1.9%, r 1.8%, cph 1.6%, ckh 1.4%, e 1.3%, d 1.1%, y 1.0% | a, k, p, ch together 81.5%; kinds with 1 % or more: 11
+   words 1 to 4 of other lines (13247): ch 33.0%, k 30.7%, a 11.6%, l 8.3%, o 3.4%, ckh 3.1%, r 2.5%, y 1.7%, d 1.4%, e 1.3%, s 1.0%, p 0.7% | a, k, p, ch together 76.0%; kinds with 1 % or more: 10
+   hand 1, all words (10584): ch 32.9%, k 25.5%, a 12.7%, ckh 6.0%, o 4.1%, l 3.2%, y 2.6%, p 2.2%, r 2.2%, s 2.1%, d 2.0%, e 1.3% | a, k, p, ch together 73.3%; kinds with 1 % or more: 13
+
+2 RATE of 'a, k, p, ch each once' in runs of four words
+   anywhere in a line: 108 of 22796 = 0.47%
+   head of any line: 24 of 3902 = 0.62%
+   head of a paragraph: 16 of 720 = 2.22%
+   head of a line that opens no paragraph: 8 of 3182 = 0.25%
+   head of a paragraph, hand 1: 3 of 222 = 1.35%
+   head of a paragraph, hand 2: 3 of 158 = 1.90%
+   head of a paragraph, hand 3: 9 of 294 = 3.06%
+   head of a paragraph, hand 5: 1 of 16 = 6.25%
+   paragraphs that open so: f20v.1 (faiis ar okoy shy), f49r.12 (podaiin cheo kcho daiin), f66r.50 (pdaiin oteedy opchedy chap), f75r.27 (pdalshor shtol qoty pshar), f75r.32 (polshy dal shedy qokain), f83v.1 (poldaky dalol otedy chtair), f89r1.6 (qoar shar qopcholy qokod), f107r.13 (polchls aiin sheky qokaiin), f107r.18 (poalosy shey tar aiphy), f107r.24 (pal alchky okil cheol), f107r.30 (pair aiiikheedy shalkaiin kairy), f112r.27 (pcholkeedy okchoiiin aky opchedy), f112r.42 (pol ar shedy qokaiin), f112v.30 (polor sheedy okeedey sal), f113v.45 (polaiin arol shear okeeeody), f114r.1 (tchedol dairor pcheos ytaiin)
+
+3 ANY FOUR: four different kinds, each once, whichever they are
+   anywhere in a line: four different kinds 4139 of 22796 = 18.2%; the four commonest kinds of this class (k ch a l) each once: 434 = 1.90%
+   head of any line: four different kinds 702 of 3902 = 18.0%; the four commonest kinds of this class (ch k a l) each once: 61 = 1.56%
+   head of a paragraph: four different kinds 144 of 720 = 20.0%; the four commonest kinds of this class (ch k p a) each once: 16 = 2.22%
+
+4 ORDER: the words of every line in shuffled order
+   anywhere: book 108; shuffled 124.0 on average (lowest 99, highest 148)
+   head of a paragraph: book 16; shuffled 13.8 on average (lowest 7, highest 20)
+
+5 OTHER properties of the same kind: all four words differ in ...
+   first sign of the rest: header ['a', 'k', 'p', 'ch'] -> all different; runs at the head of a paragraph with all four different: 20.0%
+   start: header ['d', 'o', 'o', ''] -> not all different; runs at the head of a paragraph with all four different: 3.9%
+   first sign of the word: header ['d', 'o', 'o', 'ch'] -> not all different; runs at the head of a paragraph with all four different: 30.8%
+   ending: header ['ain', 'ey', 'ey', ''] -> not all different; runs at the head of a paragraph with all four different: 44.3%
+   last sign: header ['n', 'y', 'y', 's'] -> not all different; runs at the head of a paragraph with all four different: 16.5%
+   number of e: header [0, 1, 1, 1] -> not all different; runs at the head of a paragraph with all four different: 0.7%
+   runs at the head of a paragraph in which at least one of the six is all different: 66.0%
+
+6 WRITINGS: the kinds of the first four words
+   wheel ring 3: daiin otey ofchey shes -> a k p ch -> each once
+   f66r.50: daiin oteedy opchedy chap -> a k p ch -> each once
+   f86v5.7: daiin qoteedy opchey qopor -> a k p p -> not each once
+   ring 3: daiin otey ofchey shes -> a k p ch -> each once
+   ring 3: daiin aiin otal daro -> a a k a -> not each once
+   ring 1: ofol sar ddal yty -> p a d k -> not each once
+   ring 1: daiir otey dshdy dkals -> a k ch k -> not each once
+   ring 1: otey dshdy dkals oty -> k ch k k -> not each once
+   ring 1: dshdy dkals oty pchchy -> ch k k p -> not each once
+   ring 1: okeey daram qokar okal -> k a k k -> not each once
+   ring 1: daram qokar okal okal -> a k k k -> not each once
+   ring 4: dar teodar otodal sheky -> a k k ch -> not each once
+   ring 4: teodar otodal sheky oteeody -> k k ch k -> not each once

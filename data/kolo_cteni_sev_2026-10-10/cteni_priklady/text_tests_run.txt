@@ -1,0 +1,64 @@
+A TWO SIGNS
+   hands 123: the glyph before the last tells 0.0548 bit about the next start beyond the last glyph; shuffled 0.0328 +- 0.0010 (28393 pairs)
+      ring 3 [o d   ] okeeod     after -od   before k  : wheel o   | text (  35): qo 43%, o 26%, y 26%           no    | one sign: no
+      ring 3 [l o   ] lkeeol     after -lo   before l  : wheel nic | text (   3): nic 100%                       few   | one sign: FITS
+      ring 3 [yf    ] aros       after -yp   before a  : wheel nic | text (   0): -                              few   | one sign: FITS
+      ring 3 [s y   ] chedaiin   after -sy   before ch : wheel nic | text (  17): nic 94%, s 6%                  FITS  | one sign: FITS
+      ring 3 [vo    ] tchor      after -vo   before k  : wheel nic | text (   0): -                              few   | one sign: FITS
+      ring 1 [vs ar ] okees      after -ar   before k  : wheel o   | text ( 476): o 64%, qo 18%, y 11%           FITS  | one sign: FITS
+      ring 1 [o d   ] soefchees  after -od   before o  : wheel s   | text (   2): o 50%, s 50%                   few   | one sign: few
+      ring 1 [l m   ] sos        after -lm   before o  : wheel s   | text (   0): -                              few   | one sign: FITS
+      ring 1 [f o   ] rkedam     after -po   before r  : wheel nic | text (   1): nic 100%                       few   | one sign: FITS
+      ring 1 [s y   ] daiir      after -sy   before a  : wheel d   | text (   8): s 50%, nic 25%, d 25%          no    | one sign: FITS
+      ring 1 [a r   ] opaiin     after -ar   before p  : wheel o   | text (  56): o 57%, qo 20%, nic 12%         FITS  | one sign: FITS
+      ring 1 [v r   ] okeey      after -vr   before k  : wheel o   | text (   0): -                              few   | one sign: FITS
+      ring 1 [d o l ] shkeal     after -ol   before ch : wheel nic | text ( 901): nic 96%, d 3%, s 1%            FITS  | one sign: FITS
+      ring 1 [o k   ] sher       after -ok   before ch : wheel nic | text (  81): nic 98%, o 2%                  FITS  | one sign: FITS
+      judged by both: two signs 5 of 7, one sign 6 of 7
+   hands 1: the glyph before the last tells 0.0859 bit about the next start beyond the last glyph; shuffled 0.0650 +- 0.0025 (8594 pairs)
+      ring 3 [o d   ] okeeod     after -od   before k  : wheel o   | text (  17): y 35%, qo 35%, o 24%           no    | one sign: FITS
+      ring 3 [l o   ] lkeeol     after -lo   before l  : wheel nic | text (   0): -                              few   | one sign: FITS
+      ring 3 [yf    ] aros       after -yp   before a  : wheel nic | text (   0): -                              few   | one sign: few
+      ring 3 [s y   ] chedaiin   after -sy   before ch : wheel nic | text (  15): nic 93%, s 7%                  FITS  | one sign: FITS
+      ring 3 [vo    ] tchor      after -vo   before k  : wheel nic | text (   0): -                              few   | one sign: FITS
+      ring 1 [vs ar ] okees      after -ar   before k  : wheel o   | text (  65): o 63%, qo 15%, y 15%           FITS  | one sign: FITS
+      ring 1 [o d   ] soefchees  after -od   before o  : wheel s   | text (   2): o 50%, s 50%                   few   | one sign: few
+      ring 1 [l m   ] sos        after -lm   before o  : wheel s   | text (   0): -                              few   | one sign: no
+      ring 1 [f o   ] rkedam     after -po   before r  : wheel nic | text (   0): -                              few   | one sign: FITS
+      ring 1 [s y   ] daiir      after -sy   before a  : wheel d   | text (   5): s 60%, nic 20%, d 20%          no    | one sign: FITS
+      ring 1 [a r   ] opaiin     after -ar   before p  : wheel o   | text (   6): o 50%, qo 33%, y 17%           FITS  | one sign: FITS
+      ring 1 [v r   ] okeey      after -vr   before k  : wheel o   | text (   0): -                              few   | one sign: FITS
+      ring 1 [d o l ] shkeal     after -ol   before ch : wheel nic | text ( 517): nic 93%, d 4%, s 2%            FITS  | one sign: FITS
+      ring 1 [o k   ] sher       after -ok   before ch : wheel nic | text (  40): nic 98%, o 2%                  FITS  | one sign: FITS
+      judged by both: two signs 5 of 7, one sign 7 of 7
+
+B LOOSE SIGN in running text (hands 1, 2, 3; raw words, free forms merged)
+   after a word of two glyphs or more: next word carries the commonest start 18829 of 26715 = 70%; next word has no start 47%
+   after a single glyph: next word carries the commonest start after that glyph as an end 679 of 873 = 78%; next word has no start 75%
+      s    247 times: as an end 225 of 244   next word without a start 70%
+      y    204 times: as an end 106 of 203   next word without a start 72%
+      l    143 times: as an end 114 of 143   next word without a start 80%
+      r    121 times: as an end 112 of 121   next word without a start 79%
+      o    108 times: as an end 82 of 107    next word without a start 82%
+      d     27 times: as an end 21 of 26     next word without a start 81%
+      ch    21 times: as an end 6 of 14      next word without a start 62%
+      k     10 times: as an end 8 of 8       next word without a start 90%
+      a      4 times: as an end 1 of 2       next word without a start 75%
+      p      3 times: as an end 3 of 3       next word without a start 100%
+      ckh    2 times: as an end -            next word without a start 0%
+      e      2 times: as an end 0 of 1       next word without a start 100%
+
+C OTHER RINGS
+   all ring texts but f57v: 1175 of 1866 = 63% carry the commonest start of their place; shuffled 1045.2 on average, as many in 0 of 200
+   f67v1: 0 of 0 = 0% carry the commonest start of their place; shuffled 0.0 on average, as many in 2000 of 2000
+   f68v1: 45 of 63 = 71% carry the commonest start of their place; shuffled 42.1 on average, as many in 339 of 2000
+   f85r2: 29 of 45 = 64% carry the commonest start of their place; shuffled 28.9 on average, as many in 1139 of 2000
+   what the ring texts themselves put, against the paragraphs:
+      after -y before k : rings (321) o 78%, nic 9%, y 7%   | paragraphs (5140) qo 51%, o 28%, nic 16%
+      after -n before k : rings ( 94) o 88%, y 9%, qo 2%   | paragraphs (1357) o 62%, qo 22%, y 12%
+      after -r before k : rings (101) o 80%, y 14%, qo 4%   | paragraphs (941) o 58%, qo 18%, y 15%
+      after -l before k : rings (100) o 80%, y 10%, nic 7%   | paragraphs (1126) nic 36%, o 34%, qo 23%
+      after -y before a : rings ( 76) d 67%, nic 18%, s 13%   | paragraphs (1057) d 72%, s 16%, nic 10%
+      after -r before a : rings (109) nic 84%, d 14%, o 2%   | paragraphs (1099) nic 82%, d 14%, s 2%
+      after -o before l : rings (  4) nic 100%   | paragraphs (151) nic 87%, o 9%, d 3%
+      after -y before ch: rings (208) nic 95%, d 3%, o 1%   | paragraphs (2128) nic 93%, d 3%, s 2%

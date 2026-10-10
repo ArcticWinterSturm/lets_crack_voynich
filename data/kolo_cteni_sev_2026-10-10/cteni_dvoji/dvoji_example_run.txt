@@ -1,0 +1,171 @@
+
+########## f57v.R3 (hand 1): daiin otey ofchey shes [o] [d] okeeod
+   daiin      start d  | after -| before a: no entry
+              dress: n aiin (hand 1 writes aiin 65% of 760)
+              left: N          written  3217 times in the book (rank 1), in 31 different spellings
+   otey       start o  | after -n before t: table gives o (71% of 657) fits
+              dress: e 1 (hand 1 writes 2 68% of 19); d ey (hand 1 writes ey 100% of 6); kt t (hand 1 writes k 74% of 23)
+              left: key        written  2806 times in the book (rank 2), in 55 different spellings
+   ofchey     start o  | after -y before f: table gives nothing (40% of 96) DOES NOT FIT
+              dress: e 1 (hand 1 writes 1 100% of 3); d ey (hand 1 writes ey 100% of 3); pf f (hand 1 writes p 57% of 7); bench ch (hand 1 writes ch 100% of 3)
+              left: pchey      written   239 times in the book (rank 27), in 35 different spellings
+   shes       start -  | after -y before sh: table gives nothing (96% of 809) fits
+              dress: e 1 (hand 1 writes 2 50% of 6); bench sh (hand 1 writes ch 75% of 8)
+              left: ches       written   120 times in the book (rank 51), in 11 different spellings
+   [o]  a mark: read as the end of what stands before the next word
+   [d]  a mark: read as the end of what stands before the next word
+   okeeod     start o  | after -d before k: table gives qo (50% of 92) DOES NOT FIT
+              dress: e 2 (hand 1 writes 1 50% of 2); kt k (hand 1 writes t 50% of 2)
+              left: keod       written    32 times in the book (rank 125), in 13 different spellings
+   runs of three at level strict:
+      aiin key pchey               in   2 other lines: f66r.50 (hand 5) pdaiin oteedy opchedy; f86v5.7 (hand 2) pdaiin qoteedy opchey
+      key pchey shes               in   0 other lines
+   runs of three at level loose:
+      N key pchey                  in   2 other lines: f66r.50 (hand 5) pdaiin oteedy opchedy; f86v5.7 (hand 2) pdaiin qoteedy opchey
+      key pchey ches               in   0 other lines
+
+########## f66r.50 (hand 5): pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   pdaiin     letter P:p | start d  | after -| before a: no entry
+              dress: n aiin (hand 5 writes aiin 59% of 32)
+              left: N          written  3217 times in the book (rank 1), in 31 different spellings
+   oteedy     start o  | after -n before t: table gives o (71% of 657) fits
+              dress: e 2 (hand 5 writes 1 62% of 8); d edy (hand 5 writes edy 60% of 5); kt t (hand 5 writes t 75% of 4)
+              left: key        written  2806 times in the book (rank 2), in 55 different spellings
+   opchedy    start o  | after -y before p: table gives o (37% of 387) fits
+              dress: e 1 (hand 5 writes 1 100% of 1); d edy (hand 5 writes ey 67% of 3); pf p (hand 5 writes p 100% of 1); bench ch (hand 5 writes ch 100% of 1)
+              left: pchey      written   239 times in the book (rank 27), in 35 different spellings
+   chap       start -  | after -y before ch: table gives nothing (94% of 1821) fits
+              dress: pf p (hand 5 writes p 100% of 1); bench ch (hand 5 writes ch 100% of 1)
+              left: chap       written     1 times in the book (rank 1787), in 1 different spellings
+   chefchy    start -  | after -p before ch: table gives nothing (100% of 14) fits
+              dress: e 1 (hand 5 writes 1 100% of 1); pf f (hand 5 writes f 100% of 1); bench ch.ch (hand 5 writes ch.ch 100% of 1)
+              left: chepchy    written    16 times in the book (rank 214), in 8 different spellings
+   shddy      start -  | after -y before sh: table gives nothing (96% of 809) fits
+              dress: bench sh (hand 5 writes sh 100% of 1)
+              left: chdy       written     2 times in the book (rank 952), in 2 different spellings
+   ypches     start y  | after -y before p: table gives o (37% of 387) DOES NOT FIT
+              dress: e 1 (hand 5 writes 1 100% of 1); pf p (hand 5 writes p 100% of 1); bench ch (hand 5 writes ch 100% of 1)
+              left: pches      written     6 times in the book (rank 422), in 4 different spellings
+   cholpchd   start -  | after -s before ch: table gives nothing (97% of 192) fits
+              dress: pf p (hand 5 writes p 100% of 1); bench ch.ch (hand 5 writes ch.ch 100% of 1)
+              left: cholpchd   written     1 times in the book (rank 1788), in 1 different spellings
+   okedals    start o  | after -d before k: table gives qo (50% of 92) DOES NOT FIT
+              dress: e 1 (hand 5 writes 1 100% of 1); kt k (hand 5 writes k 100% of 1)
+              left: kedals     written     1 times in the book (rank 1789), in 1 different spellings
+   runs of three at level strict:
+      aiin key pchey               in   2 other lines: f86v5.7 (hand 2) pdaiin qoteedy opchey; f57v.R3 (hand 1) daiin otey ofchey
+      key pchey chap               in   0 other lines
+      pchey chap chepchy           in   0 other lines
+      chap chepchy shddy           in   0 other lines
+      chepchy shddy pches          in   0 other lines
+      shddy pches cholpchd         in   0 other lines
+      pches cholpchd kedals        in   0 other lines
+   runs of three at level loose:
+      N key pchey                  in   2 other lines: f86v5.7 (hand 2) pdaiin qoteedy opchey; f57v.R3 (hand 1) daiin otey ofchey
+      key pchey chap               in   0 other lines
+      pchey chap chepchy           in   0 other lines
+      chap chepchy chdy            in   0 other lines
+      chepchy chdy pches           in   0 other lines
+      chdy pches cholpchd          in   0 other lines
+      pches cholpchd kedals        in   0 other lines
+
+########## f86v5.7 (hand 2): pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+   pdaiin     letter P:p | start d  | after -| before a: no entry
+              dress: n aiin (hand 2 writes aiin 43% of 385)
+              left: N          written  3217 times in the book (rank 1), in 31 different spellings
+   qoteedy    start qo | after -n before t: table gives o (71% of 657) DOES NOT FIT
+              dress: e 2 (hand 2 writes 1 57% of 107); d edy (hand 2 writes edy 82% of 55); kt t (hand 2 writes k 79% of 210)
+              left: key        written  2806 times in the book (rank 2), in 55 different spellings
+   opchey     start o  | after -y before p: table gives o (37% of 387) fits
+              dress: e 1 (hand 2 writes 1 73% of 11); d ey (hand 2 writes edy 74% of 31); pf p (hand 2 writes p 100% of 8); bench ch (hand 2 writes ch 89% of 9)
+              left: pchey      written   239 times in the book (rank 27), in 35 different spellings
+   qopor      start qo | after -y before p: table gives o (37% of 387) DOES NOT FIT
+              dress: pf p (hand 2 writes p 100% of 2)
+              left: por        written    19 times in the book (rank 194), in 6 different spellings
+   otol       start o  | after -r before t: table gives o (65% of 495) fits
+              dress: kt t (hand 2 writes t 58% of 31)
+              left: kol        written   389 times in the book (rank 17), in 10 different spellings
+   kshdy      start -  | after -l before k: table gives nothing (37% of 930) fits
+              dress: kt k (hand 2 writes k 80% of 5); bench sh (hand 2 writes ch 79% of 19)
+              left: kchy       written   559 times in the book (rank 11), in 32 different spellings
+   qopcheey   start qo | after -y before p: table gives o (37% of 387) DOES NOT FIT
+              dress: e 2 (hand 2 writes 1 50% of 4); d ey (hand 2 writes ey 67% of 3); pf p (hand 2 writes p 100% of 2); bench ch (hand 2 writes ch 100% of 2)
+              left: pchey      written   239 times in the book (rank 27), in 35 different spellings
+   shdar      start -  | after -y before sh: table gives nothing (96% of 809) fits
+              dress: bench sh (hand 2 writes ch 59% of 17); n ar (hand 2 writes ar 70% of 10)
+              left: chdN       written    83 times in the book (rank 66), in 10 different spellings
+   fchcfhy    start -  | after -r before f: table gives o (58% of 26) DOES NOT FIT
+              dress: pf f.cfh (hand 2 writes f.cfh 100% of 1); bench ch (hand 2 writes ch 100% of 1)
+              left: pchcphy    written     2 times in the book (rank 1088), in 2 different spellings
+   runs of three at level strict:
+      aiin key pchey               in   2 other lines: f66r.50 (hand 5) pdaiin oteedy opchedy; f57v.R3 (hand 1) daiin otey ofchey
+      key pchey por                in   0 other lines
+      pchey por kol                in   0 other lines
+      por kol kshdy                in   0 other lines
+      kol kshdy pchey              in   0 other lines
+      kshdy pchey shdar            in   0 other lines
+      pchey shdar pchcphy          in   0 other lines
+   runs of three at level loose:
+      N key pchey                  in   2 other lines: f66r.50 (hand 5) pdaiin oteedy opchedy; f57v.R3 (hand 1) daiin otey ofchey
+      key pchey por                in   0 other lines
+      pchey por kol                in   0 other lines
+      por kol kchy                 in   0 other lines
+      kol kchy pchey               in   0 other lines
+      kchy pchey chdN              in   0 other lines
+      pchey chdN pchcphy           in   0 other lines
+
+########## f66r.51 (hand 5): sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   sair       start s  | after -| before a: no entry
+              dress: n air (hand 5 writes aiin 40% of 5)
+              left: N          written  3217 times in the book (rank 1), in 31 different spellings
+   shekey     start -  | after -r before sh: table gives nothing (99% of 634) fits
+              dress: e 1.1 (hand 5 writes 1.1 100% of 3); d ey (hand 5 writes ey 100% of 3); kt k (hand 5 writes k 100% of 3); bench sh (hand 5 writes sh 75% of 4)
+              left: chekey     written    73 times in the book (rank 75), in 22 different spellings
+   qokeedar   start qo | after -y before k: table gives qo (57% of 3657) fits
+              dress: e 2 (hand 5 writes 2 100% of 1); kt k (hand 5 writes k 100% of 1); n ar (hand 5 writes ar 100% of 1)
+              left: kedN       written   121 times in the book (rank 50), in 45 different spellings
+   okal       start o  | after -r before k: table gives o (59% of 564) fits
+              dress: kt k (hand 5 writes t 62% of 8)
+              left: kal        written   630 times in the book (rank 7), in 10 different spellings
+   okedy      start o  | after -l before k: table gives nothing (37% of 930) DOES NOT FIT
+              dress: e 1 (hand 5 writes 1 92% of 12); d edy (hand 5 writes edy 85% of 13); kt k (hand 5 writes k 69% of 16)
+              left: key        written  2806 times in the book (rank 2), in 55 different spellings
+   qokeedy    start qo | after -y before k: table gives qo (57% of 3657) fits
+              dress: e 2 (hand 5 writes 1 69% of 16); d edy (hand 5 writes edy 71% of 7); kt k (hand 5 writes k 100% of 5)
+              left: key        written  2806 times in the book (rank 2), in 55 different spellings
+   qokal      start qo | after -y before k: table gives qo (57% of 3657) fits
+              dress: kt k (hand 5 writes k 62% of 8)
+              left: kal        written   630 times in the book (rank 7), in 10 different spellings
+   okedy      start o  | after -l before k: table gives nothing (37% of 930) DOES NOT FIT
+              dress: e 1 (hand 5 writes 1 92% of 12); d edy (hand 5 writes edy 85% of 13); kt k (hand 5 writes k 69% of 16)
+              left: key        written  2806 times in the book (rank 2), in 55 different spellings
+   qokshd     start qo | after -y before k: table gives qo (57% of 3657) fits
+              dress: kt k (hand 5 writes k 100% of 1); bench sh (hand 5 writes sh 100% of 1)
+              left: kchd       written    24 times in the book (rank 151), in 8 different spellings
+   runs of three at level strict:
+      air shekey kedar             in   0 other lines
+      shekey kedar kal             in   0 other lines
+      kedar kal key                in   0 other lines
+      kal key key                  in   2 other lines: f78r.7 (hand 2) qokal otedy qokedy; f78r.10 (hand 2) otal tedy otey
+      key key kal                  in   7 other lines: f77r.29 (hand 2) qokeedy qokeedy qotal; f78r.10 (hand 2) qokeedy otedy otal; f79v.29 (hand 2) qotedy otey tal; f83r.12 (hand 2) okedy qokedy qokal
+      key kal key                  in   2 other lines: f78r.10 (hand 2) otedy otal tedy; f112r.38 (hand 3) qokey okal okedy
+      kal key kshd                 in   0 other lines
+   runs of three at level loose:
+      N chekey kedN                in   0 other lines
+      chekey kedN kal              in   0 other lines
+      kedN kal key                 in   0 other lines
+      kal key key                  in   2 other lines: f78r.7 (hand 2) qokal otedy qokedy; f78r.10 (hand 2) otal tedy otey
+      key key kal                  in   7 other lines: f77r.29 (hand 2) qokeedy qokeedy qotal; f78r.10 (hand 2) qokeedy otedy otal; f79v.29 (hand 2) qotedy otey tal; f83r.12 (hand 2) okedy qokedy qokal
+      key kal key                  in   2 other lines: f78r.10 (hand 2) otedy otal tedy; f112r.38 (hand 3) qokey okal okedy
+      kal key kchd                 in   0 other lines
+
+########## the end of ring 3 on f86v6, against the null that keeps the seam
+   row of three N N kal: 3 places in the book, 1 lines begin with it on 1 pages: f86v6.40
+   pair Nal N: 2 places, 1 lines begin with it: f86v6.36
+   null, 200 deals: places of the row 3.3 a deal, lines beginning with it 1.2, places of the pair 2.48
+      a line of f86v6 begins with the row: 82 of 200
+      a line of a page of sheet N1 begins with the row: 86 of 200
+      a line of f86v5 or f86v6 begins with the row: 86 of 200
+      some line of the book begins with the pair: 35 of 200
+      f86v6 has both: a line beginning with the row and a line beginning with the pair: 13 of 200
+   real: f86v6 begins a line with the row: True; with the pair: True

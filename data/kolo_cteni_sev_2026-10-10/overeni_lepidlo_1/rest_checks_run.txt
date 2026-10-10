@@ -1,0 +1,48 @@
+########## A. the seam and what is left of it when every start is thrown away (bits over shuffled lines, bucket form)
+   hand  | end -> start and first glyph of the rest | end -> first glyph of the rest alone | left in the rest
+   1     |                                    0.146 |                               0.064 | 44%
+   2     |                                    0.273 |                               0.103 | 38%
+   3     |                                    0.273 |                               0.122 | 45%
+
+########## B. the rest of the word adds this many bits to the guess of its start (out of sample), the hand as it is and with starts written anew
+   hand  |  as it is | glue only | start belongs to the rest for 10% of words | start belongs to the rest for 25% of words | start belongs to the rest for 50% of words | start belongs to the rest for 100% of words
+   1     |    -0.023 |    -0.067 |                                      -0.029 |                                       0.035 |                                       0.295 |                                       0.690
+   2     |     0.047 |    -0.070 |                                       0.057 |                                       0.282 |                                       0.334 |                                       0.956
+   3     |     0.014 |    -0.075 |                                       0.059 |                                       0.321 |                                       0.433 |                                       0.699
+
+########## C. the commonest rests of the raw transcription: bare or with a start, by the end of the word before
+   rest     | after -y           bare / with a start (commonest)   table names | after -n -r -l -s  bare / with a start (commonest)   table names
+   ain      |    23 /   438 (d   369)    5% bare   d          |   529 /   448 (d   396)   54% bare   d nic     
+   kain     |    71 /   678 (qo  460)    9% bare   qo         |    76 /   540 (o   342)   12% bare   nic o     
+   chedy    |   233 /    18 (d    10)   93% bare   nic        |   634 /    10 (o     3)   98% bare   nic       
+   l        |    52 /   216 (o   109)   19% bare   nic        |    27 /   393 (o   364)    6% bare   o         
+   kedy     |    46 /   439 (qo  287)    9% bare   qo         |    35 /   152 (o   104)   19% bare   nic o     
+   keey     |    32 /   393 (qo  242)    8% bare   qo         |    26 /   191 (o   109)   12% bare   nic o     
+   keedy    |    31 /   395 (qo  286)    7% bare   qo         |    40 /   149 (o    93)   21% bare   nic o     
+   chey     |   132 /    18 (qo    6)   88% bare   nic        |   416 /    10 (y     3)   98% bare   nic       
+   kar      |    40 /   227 (qo  130)   15% bare   qo         |    37 /   240 (o   146)   13% bare   nic o     
+   ar       |    26 /   141 (d   116)   16% bare   d          |   243 /   129 (d   108)   65% bare   d nic     
+   kal      |    25 /   272 (qo  176)    8% bare   qo         |    16 /   222 (o   158)    7% bare   nic o     
+   chol     |   132 /     8 (d     6)   94% bare   nic        |   337 /     4 (d     3)   99% bare   nic       
+   ky       |    34 /   241 (qo  167)   12% bare   qo         |     9 /   173 (o   107)    5% bare   nic o     
+   y        |    14 /   128 (d   109)   10% bare   d          |   149 /   133 (d   106)   53% bare   d         
+   al       |    10 /   119 (d    95)    8% bare   d          |   180 /   106 (d    96)   63% bare   d nic     
+   r        |    44 /    87 (o    79)   34% bare   nic        |    26 /   231 (o   227)   10% bare   o         
+   chckhy   |    95 /     1 (s     1)   99% bare   nic        |   198 /     3 (d     2)   99% bare   nic       
+   cheey    |    58 /     3 (d     1)   95% bare   nic        |   226 /     6 (y     2)   97% bare   nic       
+   kol      |    24 /   122 (qo   73)   16% bare   qo         |    19 /   112 (o    65)   15% bare   nic o     
+   s        |   101 /    10 (o     6)   91% bare   o          |   138 /    15 (o    14)   90% bare   o         
+   chor     |    60 /     9 (d     7)   87% bare   nic        |   185 /    10 (d     8)   95% bare   nic       
+   cheol    |    54 /     4 (d     2)   93% bare   nic        |   184 /     2 (o     1)   99% bare   nic       
+   key      |    12 /   170 (qo  101)    7% bare   qo         |     8 /    48 (o    30)   14% bare   nic o     
+   chy      |    63 /    17 (d    14)   79% bare   nic        |   145 /    12 (d     8)   92% bare   nic       
+   kchy     |    45 /    99 (qo   60)   31% bare   qo         |     8 /    84 (o    37)    9% bare   nic o     
+   lchedy   |   115 /    34 (o    23)   77% bare   nic        |    23 /    31 (o    30)   43% bare   o         
+   chdy     |    60 /     9 (d     5)   87% bare   nic        |   102 /     3 (o     1)   97% bare   nic       
+   keol     |    18 /    68 (qo   33)   21% bare   qo         |     9 /    73 (o    50)   11% bare   nic o     
+   air      |     1 /    45 (d    33)    2% bare   d          |    75 /    45 (d    38)   62% bare   d nic     
+   ckhy     |    38 /    12 (qo    8)   76% bare   nic        |    82 /    33 (o    15)   71% bare   nic       
+   kchedy   |    19 /    74 (qo   39)   20% bare   qo         |    15 /    47 (o    30)   24% bare   nic o     
+   kchey    |    21 /    74 (qo   36)   22% bare   qo         |    15 /    41 (o    29)   27% bare   nic o     
+   o        |    25 /    28 (q    23)   47% bare   d          |    77 /    21 (q    12)   79% bare   d         
+   kchdy    |    20 /    77 (qo   59)   21% bare   qo         |    12 /    42 (o    26)   22% bare   nic o     

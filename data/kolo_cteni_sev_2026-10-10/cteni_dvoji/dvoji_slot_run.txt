@@ -1,0 +1,33 @@
+
+########## whole book: 19176 windows with a partner in the real text, 16505 in the null
+   share of partners whose slot word is ... (real | null mean ± sd | z)
+      the same rest            6.8% |   5.4% ±  0.3% |  +4.1
+      front piece only         6.7% |   6.1% ±  0.2% |  +3.0
+      e only                   0.8% |   0.8% ±  0.1% |  -0.3
+      back piece only          8.4% |   7.4% ±  0.3% |  +3.7
+      two pieces              24.3% |  23.9% ±  0.4% |  +1.2
+      all three pieces        17.8% |  18.3% ±  0.4% |  -1.1
+      outside the pattern     35.2% |  38.1% ±  0.6% |  -5.4
+   of the partners with another rest, one piece only differs in  17.1% | null  15.2% ±  0.4% |  +5.2
+
+########## even pages: 7658 windows with a partner in the real text, 6398 in the null
+   share of partners whose slot word is ... (real | null mean ± sd | z)
+      the same rest            6.8% |   5.5% ±  0.5% |  +2.5
+      front piece only         7.4% |   6.2% ±  0.3% |  +4.6
+      e only                   0.6% |   0.8% ±  0.2% |  -1.0
+      back piece only          8.1% |   7.3% ±  0.5% |  +1.6
+      two pieces              23.7% |  23.5% ±  0.6% |  +0.2
+      all three pieces        18.4% |  18.3% ±  0.8% |  +0.0
+      outside the pattern     35.0% |  38.3% ±  1.1% |  -2.9
+   of the partners with another rest, one piece only differs in  17.3% | null  15.2% ±  0.7% |  +3.2
+
+########## odd pages: 7142 windows with a partner in the real text, 6081 in the null
+   share of partners whose slot word is ... (real | null mean ± sd | z)
+      the same rest            7.0% |   5.4% ±  0.7% |  +2.5
+      front piece only         6.2% |   6.2% ±  0.4% |  +0.0
+      e only                   1.0% |   0.9% ±  0.1% |  +0.6
+      back piece only          8.9% |   7.5% ±  0.6% |  +2.4
+      two pieces              23.4% |  23.3% ±  0.7% |  +0.1
+      all three pieces        17.9% |  18.2% ±  0.7% |  -0.6
+      outside the pattern     35.6% |  38.5% ±  0.9% |  -3.3
+   of the partners with another rest, one piece only differs in  17.3% | null  15.4% ±  0.5% |  +3.6

@@ -1,0 +1,33 @@
+########## the nine words, part by part (word_parts: start | core | ending)
+   f57v.R3   daiin otey ofchey          place letter -  d|-|aiin   o|t|ey   o|fch|ey
+   f66r.50   pdaiin oteedy opchedy      place letter p  d|-|aiin   o|t|eedy   o|pch|edy
+   f86v5.7   pdaiin qoteedy opchey      place letter p  d|-|aiin   qo|t|eedy   o|pch|ey
+   word 1: starts ['d', 'd', 'd'], the same in all three: True
+   word 2: starts ['o', 'o', 'qo'], the same in all three: False
+   word 3: starts ['o', 'o', 'o'], the same in all three: True
+
+########## 16384 tables of 14 entries; 3312 make the three writings one row; 16 of them are minimal
+   sufficient tables by number of entries: {4: 4, 5: 48, 6: 217, 7: 531, 8: 807, 9: 811, 10: 552, 11: 253, 12: 75, 13: 13, 14: 1}
+   the reader's table of the built-on part (D E P place start) is sufficient: True, minimal: True
+
+   minimal tables, smallest first: entries | what the three writings share | different keys in the book | rows of three held in two lines | other lines holding the shared row
+   4  place qo=o ending G                | d+ o+K o+Kch           |  3271 |  1957 | 3
+   4  place start ending G               |  K Kch                 |  2468 |  2149 | 23
+   4  place qo=o ending P                | d+ o+t o+pch           |  3944 |  1706 | 0
+   4  place start ending P               |  t pch                 |  3052 |  2040 | 2
+   5  place qo=o E D G                   | d+aiin o+Key o+Kchey   |  5161 |   706 | 0
+   5  place start E D G                  | aiin Key Kchey         |  3951 |  1125 | 1
+   5  place qo=o E D P                   | d+aiin o+tey o+pchey   |  6116 |   486 | 0
+   5  place start E D P                  | aiin tey pchey         |  4782 |   785 | 0
+   5  place qo=o E Y G                   | d+aiin o+Key o+Kchey   |  5003 |   732 | 0
+   5  place start E Y G                  | aiin Key Kchey         |  3821 |  1163 | 1
+   5  place qo=o E Y P                   | d+aiin o+tey o+pchey   |  5927 |   498 | 0
+   5  place start E Y P                  | aiin tey pchey         |  4625 |   806 | 0
+   5  place qo=o e-off Y G               | d+aiin o+Ky o+Kchy     |  3978 |  1072 | 0
+   5  place start e-off Y G              | aiin Ky Kchy           |  2921 |  1700 | 2
+   5  place qo=o e-off Y P               | d+aiin o+ty o+pchy     |  4793 |   712 | 0
+   5  place start e-off Y P              | aiin ty pchy           |  3618 |  1185 | 0
+
+   how often each entry is in a minimal table: place 16, start 8, qo=o 8, ending 4, E 8, e-off 4, D 4, Y 8, K 0, P 8, G 8, B 0, A 0, I 0
+   minimal tables that do NOT strike the start: 8 of 16
+   minimal tables with neither E nor D (the two entries for e against ee and ey against edy): 8

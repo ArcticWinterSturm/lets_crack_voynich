@@ -1,0 +1,14 @@
+1 runs of three neighbouring ring words in the book (aiin family as one sign)
+   ring 3: 3 runs at 11 places: daiin otey ofchey at f66r.50, f86v5.7; dal daiin aiin at f33r.4, f39v.9, f69r.24, f76r.15, f105v.6, f113v.2; daiin aiin otal at f86v6.40, f89v1.20, f113v.2
+      words dealt anew: 0.92 runs on average, as many in 5.8%; places 2.70, as many in 5.8%
+   ring 1: 2 runs at 5 places: daiir otey dshdy at f66r.58, f69r.14; qokar okal okal at f86v6.42, f107r.40, f107v.14
+      words dealt anew: 1.43 runs on average, as many in 42.4%; places 7.42, as many in 40.8%
+   ring 3, then ring 1, then ring 3 again (the loop): 6 runs at 35 places: daiin otey ofchey at f66r.50, f86v5.7; dal daiin aiin at f33r.4, f39v.9, f69r.24, f76r.15, f105v.6, f113v.2; daiin aiin otal at f86v6.40, f89v1.20, f113v.2; daiir otey dshdy at f66r.58, f69r.14; qokar okal okal at f86v6.42, f107r.40, f107v.14; saiin daiin otey at f31v.1, f68v3.3, f69r.14, f76r.41, f78r.38, f84r.35, f86v5.14, f86v3.4, f108r.11, f108r.48, f108v.12, f111r.45, f112r.35, f112v.3, f112v.5, f114r.30, f114r.33, f115v.16, f116r.13
+      words dealt anew: 3.53 runs on average, as many in 11.8%; places 19.15, as many in 10.6%
+
+2 f86v6
+   f86v6 alone (45 lines, 487 words): real dairal+daiin 1, line heads 'd+N N (q)otal' 1; dealt: dairal+daiin in 0.96%, such a line head in 0.11%, both in 0.000%
+   f86v5 and f86v6 as one pool (84 lines, 876 words): real dairal+daiin 1, line heads 'd+N N (q)otal' 1; dealt: dairal+daiin in 1.05%, such a line head in 0.40%, both in 0.005%
+   lines of the whole book that begin 'd+N, N, (q)o+t/k+al': [('f86v6', 'f86v6.40')]
+   the same run anywhere in a line: [('f86v6.40', 'daiin ar qotal')]
+   with any start d or s on the first word, every locus: [('f86v6.40', 'daiin ar qotal')]

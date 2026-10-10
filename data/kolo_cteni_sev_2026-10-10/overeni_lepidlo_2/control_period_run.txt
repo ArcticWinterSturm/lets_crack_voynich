@@ -1,0 +1,694 @@
+675 texts read, 585 with at least 5000 words in their first 600000 characters and at least 1000 of them left
+
+########## 585 texts: lowest, tenth, median, nine tenths, highest
+   table from 19 words, the 56 after them read whole     28.84   33.88   36.70   39.23   46.44 | proposal 39; anywhere in the book 37.9 (control_inside_run.txt, K3); texts at least 39: 73, at least 37.9: 139
+   lists of 17, one unit                                  1.23   16.58   27.16   35.19   43.86 | manuscript: unseen parts 44, whole book 48.7; texts at least 44: 0, at least 48.7: 0
+   lists of 17, all units                                29.01   38.77   43.32   47.16   55.31 | manuscript: unseen parts 48, whole book 50.4; texts at least 48: 36, at least 50.4: 12
+   lists of 17, one unit, run with head                   0.80   13.58   22.68   31.00   39.65 | manuscript: unseen parts 35, whole book 43.8; texts at least 35: 13, at least 43.8: 0
+   lists of 17, all units, run with head                 19.14   34.42   39.66   43.60   53.74 | manuscript: unseen parts 36, whole book 44.8; texts at least 36: 490, at least 44.8: 33
+   lists of 17, one unit, merged                          2.03   21.43   32.22   40.77   49.52 | manuscript: unseen parts 52, whole book 52.1; texts at least 52: 0, at least 52.1: 0
+   lists of 17, all units, merged                        34.23   42.94   46.84   50.33   56.00 | manuscript: unseen parts 51, whole book 52.6; texts at least 51: 47, at least 52.6: 16
+   lists of 17, one unit, run with head, merged           0.93   19.01   30.10   38.87   49.36 | manuscript: unseen parts 46, whole book 50.1; texts at least 46: 2, at least 50.1: 0
+   lists of 17, all units, run with head, merged         28.00   41.48   45.73   49.01   55.90 | manuscript: unseen parts 47, whole book 50.8; texts at least 47: 184, at least 50.8: 28
+   share of rests of one unit (manuscript 0.75)           0.00    0.09    0.18    0.28    0.42
+   units to a rest (manuscript 1.28)                      1.94    2.43    2.73    3.19    7.58
+   heads with run above 1 % (manuscript 16)               2.00    6.00    9.00   14.00   22.00
+   tails above 1 % (manuscript 15)                        2.00    8.00   10.00   14.00   20.00
+   bits of head with run (manuscript 4.13)                1.07    1.97    2.71    3.35    4.26
+   bits of tail (manuscript 3.98)                         0.84    2.41    3.01    3.59    4.32
+   texts with at least 14 heads with run and at least 14 tails above 1 %: 25; with at least 12 and 12: 77
+
+   by group (mean over its texts): table from 19; lists of 17 the reader's way; from all units; from all units merged; share of one unit; settings above 1 %
+   enhg              86 texts: table 38.1  one unit 24.8  all units 45.4  all units, merged 49.3  of one unit 15.0%  head+run 11.0  tail 11.3
+   castilian         63 texts: table 37.0  one unit 26.3  all units 42.9  all units, merged 46.2  of one unit 17.5%  head+run  8.3  tail  9.6
+   oldczech          53 texts: table 35.3  one unit 26.7  all units 41.1  all units, merged 45.2  of one unit 20.2%  head+run 10.1  tail 10.8
+   mhg               37 texts: table 37.6  one unit 30.1  all units 46.0  all units, merged 49.1  of one unit 17.6%  head+run  9.3  tail 12.4
+   me                33 texts: table 36.6  one unit 26.3  all units 43.6  all units, merged 47.3  of one unit 16.6%  head+run 10.5  tail 12.4
+   latin             24 texts: table 34.3  one unit 19.4  all units 37.4  all units, merged 41.5  of one unit  9.5%  head+run  8.2  tail 10.3
+   arabic            20 texts: table 35.1  one unit 23.3  all units 42.0  all units, merged 46.7  of one unit 12.3%  head+run 10.9  tail 11.8
+   italian           18 texts: table 36.1  one unit 31.5  all units 43.4  all units, merged 46.5  of one unit 25.4%  head+run  9.8  tail  8.6
+   occitan           18 texts: table 36.5  one unit 34.7  all units 43.9  all units, merged 46.9  of one unit 26.9%  head+run  8.4  tail 10.6
+   hebrew            17 texts: table 33.1  one unit 24.1  all units 39.9  all units, merged 44.1  of one unit 14.7%  head+run 14.2  tail 15.2
+   aragonese         15 texts: table 37.0  one unit 28.4  all units 42.7  all units, merged 45.7  of one unit 19.4%  head+run  8.4  tail  9.6
+   portuguese        14 texts: table 37.6  one unit 29.3  all units 44.2  all units, merged 47.1  of one unit 22.1%  head+run  7.3  tail 10.9
+   italianmed        12 texts: table 35.8  one unit 29.3  all units 42.4  all units, merged 46.1  of one unit 25.2%  head+run  8.6  tail  9.0
+   mdu                9 texts: table 39.1  one unit 22.4  all units 46.9  all units, merged 50.4  of one unit 10.3%  head+run  9.3  tail  9.9
+   persian            8 texts: table 37.3  one unit 36.4  all units 45.2  all units, merged 48.7  of one unit 25.7%  head+run  8.1  tail 11.2
+   venetian           8 texts: table 36.6  one unit 34.3  all units 43.7  all units, merged 47.1  of one unit 24.4%  head+run  9.0  tail 10.8
+   northitalian       7 texts: table 36.3  one unit 31.2  all units 43.4  all units, merged 46.8  of one unit 28.8%  head+run 10.4  tail  9.6
+   catalan            6 texts: table 36.4  one unit 32.0  all units 42.7  all units, merged 45.6  of one unit 27.5%  head+run  9.5  tail 11.2
+   hungarian          6 texts: table 37.3  one unit 27.1  all units 41.6  all units, merged 46.2  of one unit 14.4%  head+run  8.2  tail  8.3
+   lombard            6 texts: table 35.7  one unit 31.9  all units 41.4  all units, merged 45.6  of one unit 23.9%  head+run  8.7  tail  8.7
+   croatian           5 texts: table 31.6  one unit 26.8  all units 38.8  all units, merged 43.0  of one unit 21.0%  head+run 12.2  tail 14.4
+   frm                5 texts: table 38.4  one unit 32.5  all units 45.1  all units, merged 49.0  of one unit 23.9%  head+run 11.2  tail  8.4
+   armenian           4 texts: table 37.8  one unit 26.5  all units 44.6  all units, merged 48.2  of one unit 20.8%  head+run  7.0  tail  8.8
+   chinese            4 texts: table 40.5  one unit  7.2  all units 50.4  all units, merged 53.2  of one unit 12.9%  head+run 14.8  tail  5.8
+   greekvern          4 texts: table 34.6  one unit 28.2  all units 39.6  all units, merged 44.9  of one unit 16.2%  head+run  7.8  tail 10.0
+   irish              4 texts: table 36.9  one unit 28.5  all units 42.7  all units, merged 45.0  of one unit 18.0%  head+run  7.8  tail 11.0
+   judeocastilian     4 texts: table 37.0  one unit 28.1  all units 43.4  all units, merged 46.5  of one unit 18.1%  head+run  9.2  tail 10.5
+   welsh              4 texts: table 37.0  one unit 33.9  all units 43.9  all units, merged 47.0  of one unit 34.7%  head+run  7.8  tail  8.5
+   albanian           3 texts: table 39.0  one unit 35.3  all units 47.0  all units, merged 49.2  of one unit 16.6%  head+run  8.7  tail 10.0
+   basque             3 texts: table 35.0  one unit 12.6  all units 38.8  all units, merged 40.9  of one unit  3.1%  head+run  9.7  tail 13.0
+   berber             3 texts: table 37.8  one unit 30.4  all units 45.6  all units, merged 48.7  of one unit 27.3%  head+run  8.7  tail 10.0
+   geez               3 texts: table 39.0  one unit 26.2  all units 50.3  all units, merged 52.7  of one unit 17.7%  head+run  9.0  tail 10.0
+   ocs                3 texts: table 35.8  one unit 24.1  all units 41.5  all units, merged 46.4  of one unit 28.4%  head+run 12.0  tail 10.0
+   sanskrit           3 texts: table 35.6  one unit  5.6  all units 34.3  all units, merged 40.2  of one unit  5.5%  head+run  7.3  tail  7.3
+   sicilian           3 texts: table 36.8  one unit 30.4  all units 42.9  all units, merged 46.1  of one unit 27.4%  head+run  8.3  tail  8.3
+   tamil              3 texts: table 36.9  one unit  4.0  all units 35.0  all units, merged 38.8  of one unit  0.6%  head+run 12.3  tail 14.0
+   tibetan            3 texts: table 37.3  one unit 27.5  all units 47.7  all units, merged 49.9  of one unit 18.8%  head+run 14.3  tail 15.3
+   turkish            3 texts: table 33.0  one unit 18.5  all units 35.2  all units, merged 40.4  of one unit  5.5%  head+run 14.3  tail 17.7
+   vietnamese         3 texts: table 38.9  one unit 18.4  all units 46.0  all units, merged 49.2  of one unit  6.8%  head+run 18.0  tail 12.7
+   francoitalian      2 texts: table 36.9  one unit 38.2  all units 45.0  all units, merged 47.1  of one unit 27.1%  head+run 14.0  tail 13.5
+   greek              2 texts: table 35.3  one unit 19.4  all units 38.4  all units, merged 43.3  of one unit 10.7%  head+run  8.0  tail 11.5
+   judeoarabic        2 texts: table 35.5  one unit 24.5  all units 43.1  all units, merged 48.6  of one unit 16.7%  head+run 12.0  tail 16.5
+   ligurianapoc       2 texts: table 38.0  one unit 32.0  all units 44.8  all units, merged 46.8  of one unit 32.7%  head+run 12.0  tail  9.5
+   malay              2 texts: table 41.6  one unit 27.5  all units 50.9  all units, merged 52.8  of one unit  5.4%  head+run 11.0  tail  8.0
+   maltese            2 texts: table 36.1  one unit 30.2  all units 40.0  all units, merged 45.7  of one unit 23.6%  head+run  5.5  tail  8.5
+   nahuatl            2 texts: table 40.1  one unit 17.5  all units 44.9  all units, merged 47.1  of one unit 13.8%  head+run  5.0  tail  5.0
+   navarro            2 texts: table 37.2  one unit 24.5  all units 43.4  all units, merged 46.1  of one unit 15.2%  head+run  9.0  tail 11.5
+   oldenglish         2 texts: table 37.3  one unit 26.8  all units 43.1  all units, merged 49.2  of one unit 17.2%  head+run 14.0  tail 11.5
+   pali               2 texts: table 34.9  one unit  8.4  all units 34.9  all units, merged 40.2  of one unit  9.6%  head+run 10.5  tail  8.5
+   romansh            2 texts: table 36.0  one unit 38.5  all units 43.0  all units, merged 45.6  of one unit 20.9%  head+run 15.0  tail 11.0
+   aljamiado          1 texts: table 37.8  one unit 30.2  all units 44.6  all units, merged 48.2  of one unit 25.7%  head+run  6.0  tail  9.0
+   amharic            1 texts: table 38.7  one unit 25.2  all units 51.5  all units, merged 53.3  of one unit 30.0%  head+run  6.0  tail 11.0
+   breton             1 texts: table 37.8  one unit 33.7  all units 45.0  all units, merged 46.9  of one unit 25.5%  head+run 11.0  tail 12.0
+   coptic             1 texts: table 32.3  one unit 13.5  all units 37.0  all units, merged 42.4  of one unit  9.0%  head+run  9.0  tail  6.0
+   cornish            1 texts: table 37.1  one unit 33.8  all units 46.3  all units, merged 49.2  of one unit 21.9%  head+run 11.0  tail  8.0
+   estonian           1 texts: table 34.3  one unit 33.7  all units 38.8  all units, merged 43.3  of one unit 21.6%  head+run 10.0  tail 16.0
+   finnish            1 texts: table 34.1  one unit  6.2  all units 40.0  all units, merged 42.8  of one unit  3.8%  head+run  5.0  tail  9.0
+   friulian           1 texts: table 34.9  one unit 32.3  all units 42.5  all units, merged 45.9  of one unit 22.6%  head+run  7.0  tail 16.0
+   gaelic             1 texts: table 38.3  one unit 37.3  all units 43.6  all units, merged 44.8  of one unit 21.8%  head+run  9.0  tail 12.0
+   georgian           1 texts: table 32.0  one unit 23.2  all units 36.3  all units, merged 41.9  of one unit  9.0%  head+run  9.0  tail 11.0
+   gothic             1 texts: table 37.1  one unit 39.4  all units 44.3  all units, merged 48.1  of one unit 19.6%  head+run 11.0  tail 12.0
+   hausa              1 texts: table 41.6  one unit 22.5  all units 50.3  all units, merged 52.5  of one unit 19.6%  head+run  9.0  tail  8.0
+   hawaiian           1 texts: table 46.4  one unit 36.6  all units 53.9  all units, merged 53.7  of one unit 38.0%  head+run  6.0  tail  6.0
+   kannada            1 texts: table 37.0  one unit  6.0  all units 38.7  all units, merged 40.6  of one unit  1.4%  head+run 18.0  tail 10.0
+   korean             1 texts: table 34.4  one unit 10.7  all units 30.9  all units, merged 36.2  of one unit  4.8%  head+run  6.0  tail  9.0
+   leonese            1 texts: table 37.2  one unit 26.4  all units 43.8  all units, merged 45.7  of one unit 15.1%  head+run  9.0  tail 10.0
+   lithuanian         1 texts: table 33.7  one unit 14.3  all units 36.6  all units, merged 40.0  of one unit 12.1%  head+run  7.0  tail  8.0
+   lombardapoc        1 texts: table 35.6  one unit 35.2  all units 43.2  all units, merged 46.6  of one unit 32.2%  head+run 14.0  tail  8.0
+   manchu             1 texts: table 35.1  one unit  9.4  all units 39.2  all units, merged 42.6  of one unit 10.1%  head+run  5.0  tail  4.0
+   manx               1 texts: table 38.4  one unit 35.7  all units 45.5  all units, merged 47.3  of one unit 22.4%  head+run 10.0  tail 12.0
+   maori              1 texts: table 43.1  one unit 36.8  all units 52.2  all units, merged 52.9  of one unit 42.3%  head+run  9.0  tail  8.0
+   mnd                1 texts: table 38.0  one unit 13.3  all units 46.1  all units, merged 50.0  of one unit 10.9%  head+run  8.0  tail 11.0
+   mongolian          1 texts: table 35.0  one unit 20.2  all units 39.5  all units, merged 41.5  of one unit  8.7%  head+run  7.0  tail  8.0
+   oldnorse           1 texts: table 36.5  one unit 17.3  all units 43.3  all units, merged 47.5  of one unit  9.3%  head+run 11.0  tail 10.0
+   piedmontese        1 texts: table 36.5  one unit 37.9  all units 44.9  all units, merged 46.4  of one unit 30.0%  head+run 10.0  tail 13.0
+   polish             1 texts: table 35.0  one unit 36.1  all units 39.5  all units, merged 46.0  of one unit 21.8%  head+run 12.0  tail 12.0
+   quechua            1 texts: table 38.2  one unit  3.9  all units 43.4  all units, merged 45.7  of one unit  1.1%  head+run  3.0  tail  7.0
+   romani             1 texts: table 39.1  one unit 28.6  all units 44.8  all units, merged 46.4  of one unit 27.9%  head+run 10.0  tail  9.0
+   sardinian          1 texts: table 34.9  one unit 31.2  all units 37.2  all units, merged 40.7  of one unit 21.8%  head+run  4.0  tail  7.0
+   swahili            1 texts: table 37.5  one unit  9.4  all units 41.3  all units, merged 48.7  of one unit 10.5%  head+run  7.0  tail  7.0
+   syriac             1 texts: table 32.7  one unit 32.9  all units 40.3  all units, merged 44.7  of one unit 11.7%  head+run 12.0  tail 15.0
+   tagalog            1 texts: table 43.8  one unit 17.3  all units 52.5  all units, merged 54.2  of one unit 13.4%  head+run  4.0  tail  3.0
+   telugu             1 texts: table 35.9  one unit  3.9  all units 32.5  all units, merged 37.4  of one unit  2.5%  head+run  6.0  tail  5.0
+   xhosa              1 texts: table 28.8  one unit  4.8  all units 30.2  all units, merged 35.1  of one unit  5.4%  head+run 10.0  tail 11.0
+   yoruba             1 texts: table 34.4  one unit 28.4  all units 39.5  all units, merged 45.1  of one unit 17.2%  head+run 12.0  tail 12.0
+   zulu               1 texts: table 30.1  one unit  1.5  all units 29.3  all units, merged 35.4  of one unit  0.9%  head+run  7.0  tail 11.0
+
+text                                                        words  left | table 19  17 one  17 all  merged | one unit units | head+run >1% bits | tail >1% bits
+albanian_bogdani_cuneus_prophetarum_1                       20000 19288 |     39.1    37.8    47.2    49.3 |    17.0%  2.88 |           10 2.72 |       10 2.55
+albanian_bogdani_cuneus_prophetarum_2                       20000 19317 |     38.4    34.2    45.1    47.5 |    16.2%  2.92 |            8 2.58 |       13 2.69
+albanian_buzuku_meshari                                     20000 18670 |     39.5    33.8    48.6    50.6 |    16.5%  2.77 |            8 2.32 |        7 2.11
+aljamiado_alcoran_toledo_1606_latin                         20000 19786 |     37.8    30.2    44.6    48.2 |    25.7%  2.71 |            6 2.25 |        9 2.89
+amharic_bible_nt                                            20000  2446 |     38.7    25.2    51.5    53.3 |    30.0%  1.96 |            6 1.96 |       11 2.38
+arabic_abu_bakr_baytar_kamil_sinaatayn                      20000 16404 |     36.5    19.2    42.7    48.5 |     8.3%  2.70 |           12 3.44 |       18 4.26
+arabic_baghdadi_sharh_fusul_buqrat                          20000 15992 |     37.4    20.7    44.2    47.8 |    14.5%  2.62 |           10 2.89 |       15 3.00
+arabic_damiri_hayat_hayawan                                 20000 16694 |     35.1    33.2    43.0    47.2 |    13.5%  2.54 |            9 3.16 |       10 3.11
+arabic_dhahabi_tibb_nabawi                                  20000 16063 |     31.7    26.5    40.7    45.5 |    12.3%  2.60 |           11 2.89 |       10 3.42
+arabic_ibn_abi_usaybia_uyun                                 20000 16549 |     35.4    27.3    41.8    46.1 |    15.6%  2.53 |           11 3.13 |       11 3.02
+arabic_ibn_battuta_rihla                                    20000 16061 |     33.0    22.6    40.3    44.4 |    10.7%  2.71 |           10 3.30 |        9 3.04
+arabic_ibn_baytar_jami                                      20000 15753 |     32.7     7.7    40.3    45.9 |     7.4%  2.71 |           13 3.57 |       15 4.04
+arabic_ibn_jazla_taqwim_abdan                               20000 15295 |     32.0    20.0    38.5    43.0 |    12.6%  2.89 |           14 3.41 |       12 2.82
+arabic_ibn_jubayr_rihla                                     20000 16315 |     34.6    22.1    41.9    46.7 |    11.0%  2.66 |            8 2.84 |        9 2.84
+arabic_ibn_khaldun_muqaddima                                20000 16199 |     34.0    24.3    40.2    44.7 |    17.5%  2.48 |           13 3.04 |       12 2.89
+arabic_ibn_nafis_shamil                                     20000 16147 |     38.0    23.5    46.0    49.5 |     7.5%  2.71 |           13 3.52 |       11 3.07
+arabic_ibn_nafis_sharh_tashrih                              20000 15630 |     37.0    16.7    43.6    48.1 |     4.4%  2.72 |           11 3.31 |       14 3.58
+arabic_ibn_qayyim_tibb_nabawi                               20000 16292 |     35.0    34.2    43.5    47.9 |    15.4%  2.52 |            8 3.15 |       10 3.19
+arabic_ibn_rushd_kulliyyat                                  20000 16116 |     38.3    28.7    44.6    49.1 |     4.6%  2.74 |           15 3.62 |       14 3.65
+arabic_ibn_sina_qanun                                       20000 15424 |     35.9    19.3    41.9    47.1 |    12.6%  2.71 |            9 3.11 |       10 2.51
+arabic_ibn_wasif_shah_ajaib                                 20000 16531 |     33.7    25.1    40.5    45.1 |    13.5%  2.60 |           12 3.17 |       11 3.20
+arabic_ibn_zuhr_taysir                                      20000 15685 |     33.4    25.8    39.7    45.6 |    17.2%  2.45 |            7 2.76 |       10 3.25
+arabic_israili_aghdhiya                                     20000 15677 |     37.5    25.3    43.5    47.8 |    18.9%  2.57 |           11 3.25 |       10 2.62
+arabic_qazwini_ajaib_makhluqat                              20000 15909 |     35.5    24.5    42.0    46.8 |    12.4%  2.71 |           10 3.02 |       11 3.45
+arabic_razi_mansuri                                         20000 15389 |     35.0    18.6    41.9    47.3 |    17.1%  2.49 |           11 2.86 |       13 3.09
+aragonese_cuento_tristan_leonis                             20000 19715 |     36.4    22.3    44.7    47.2 |    14.4%  2.74 |            7 2.61 |        6 2.40
+aragonese_frontino_arte_caballeria                          20000 19820 |     35.6    22.9    41.1    44.7 |    15.6%  3.20 |            7 1.96 |       10 2.77
+aragonese_fueros_aragon_vidal_mayor                         20000 19918 |     37.6    28.6    43.4    45.3 |    21.7%  2.63 |            8 2.52 |        9 3.18
+aragonese_heredia_cronica_conqueridores                     20000 19987 |     37.8    31.9    44.2    47.0 |    26.4%  2.64 |           10 2.30 |       10 2.95
+aragonese_heredia_cronica_emperadores_morea                 20000 19997 |     38.6    32.3    44.2    48.1 |    25.9%  2.87 |            6 2.18 |       10 3.07
+aragonese_heredia_cronica_tudense_isidoro                   20000 19887 |     37.2    28.4    42.3    45.0 |    18.1%  2.97 |            8 2.53 |       11 2.90
+aragonese_heredia_grant_cronica_espanya                     20000 19694 |     37.6    31.7    40.4    43.0 |    16.5%  3.08 |           12 2.97 |        9 2.57
+aragonese_heredia_marco_polo_secretum_oriente               20000 19935 |     38.0    34.2    43.8    46.0 |    21.8%  2.84 |            8 2.65 |       11 3.02
+aragonese_heredia_orosio_eutropio                           20000 19790 |     36.7    21.3    41.2    45.1 |    16.2%  3.04 |            9 2.41 |        8 2.47
+aragonese_heredia_plutarco_vidas_semblantes                 20000 19816 |     36.7    31.0    42.8    45.5 |    22.9%  2.86 |            9 2.45 |       10 3.06
+aragonese_heredia_tucidides_historia_troyana                20000 19995 |     36.2    29.6    41.0    43.4 |    20.7%  2.92 |            9 2.55 |       11 3.20
+aragonese_libro_albeiteria_dies                             20000 19734 |     37.0    26.4    43.0    46.0 |    19.9%  2.69 |            7 2.32 |       12 3.31
+aragonese_libro_tesoro_latini                               20000 19677 |     37.3    24.0    43.6    47.0 |    14.8%  2.87 |            8 2.42 |        8 2.52
+aragonese_mandevilla_viajes                                 20000 19738 |     36.8    37.4    42.5    46.1 |    19.3%  2.85 |            9 2.59 |       10 3.20
+aragonese_palladio_obra_agricultura                         20000 19868 |     35.3    23.3    42.0    46.0 |    16.9%  2.76 |            9 2.85 |        9 2.69
+armenian_draskhanakerttsi_patmutiun                         20000 13572 |     37.2    13.6    42.5    47.1 |    11.4%  2.97 |            6 1.51 |        9 1.77
+armenian_khorenatsi_patmutiun_hayots                        20000 12707 |     38.5    32.1    46.1    49.4 |    24.6%  2.88 |            6 1.07 |        6 2.08
+armenian_mkhitar_heratsi_jermants_mkhitarutiun              20000 13771 |     41.5    30.0    50.0    51.9 |    22.8%  2.42 |            8 2.23 |        8 2.64
+armenian_narekatsi_matean_voghbergutean                     20000 12233 |     34.2    30.2    39.6    44.4 |    24.2%  2.89 |            8 2.18 |       12 2.98
+basque_axular_gero                                          20000 19952 |     34.3    16.4    39.0    40.6 |     5.2%  3.69 |           10 2.94 |       12 3.41
+basque_etxepare_linguae_vasconum_primitiae                   6472  6470 |     34.6    18.7    38.7    40.9 |     2.1%  3.82 |           10 3.12 |       14 3.61
+basque_leizarraga_testamentu_berria                         20000 19986 |     36.1     2.8    38.6    41.0 |     2.0%  3.77 |            9 2.74 |       13 3.47
+berber_kabyle_new_testament                                 20000 19417 |     37.5    23.3    43.2    47.2 |    26.7%  2.67 |            5 1.78 |       10 2.77
+berber_tachelhit_new_testament                              20000 20000 |     38.4    32.3    46.3    48.7 |    27.0%  2.51 |            8 2.49 |        8 2.59
+berber_tuareg_bible_portions                                20000 19509 |     37.7    35.7    47.3    50.2 |    28.2%  2.56 |           13 2.94 |       12 3.19
+breton_sarmoniou_quere                                      20000 19862 |     37.8    33.7    45.0    46.9 |    25.5%  2.33 |           11 3.01 |       12 2.93
+castilian_arte_cisoria_villena                              20000 19910 |     35.9    23.8    39.7    45.4 |    13.2%  3.06 |           10 3.07 |        9 2.67
+castilian_barlaam_josafat                                   20000 19721 |     36.4    24.0    42.1    45.8 |    11.5%  2.96 |            9 3.09 |       11 2.85
+castilian_barrientos_suenos_adivinanza                      20000 19755 |     36.3    23.4    40.4    45.3 |    16.3%  2.73 |            7 2.48 |       12 3.28
+castilian_bocados_oro                                       20000 19736 |     37.7    28.9    42.6    46.0 |    17.3%  2.83 |           12 3.33 |        9 2.66
+castilian_canones_albateni                                  20000 19885 |     39.0    30.8    42.3    44.6 |    28.3%  2.52 |            7 2.61 |       11 3.05
+castilian_castigos_documentos_sancho_iv                     20000 19653 |     37.9    31.7    43.6    47.1 |    16.5%  2.78 |           13 3.31 |       10 2.82
+castilian_caza_ayala_cetreria                               20000 19569 |     36.4    21.3    42.0    46.7 |    17.3%  2.94 |           11 3.04 |       11 3.29
+castilian_celestina_1499                                    20000 19855 |     36.8    21.9    42.8    47.2 |    15.7%  2.85 |           12 3.18 |       10 3.22
+castilian_chirino_espejo_menor_dano_medicina                20000 19882 |     38.2    32.8    45.8    48.7 |    23.3%  2.79 |            9 2.64 |       10 2.95
+castilian_cirugia_guido_cauliaco                            20000 19711 |     37.8    24.8    40.9    46.1 |    20.8%  2.77 |            6 2.10 |        8 2.93
+castilian_cirugia_mayor_lanfranco                           20000 19890 |     35.8    24.0    40.5    45.4 |    16.9%  3.13 |            7 2.46 |       11 3.22
+castilian_cirugia_teodorico                                 20000 19675 |     36.2    26.6    44.5    46.9 |    20.5%  2.88 |            9 2.34 |       10 2.92
+castilian_compendio_boticarios_saladino                     20000 19792 |     37.0    23.2    43.7    46.3 |    18.6%  2.88 |            5 1.77 |       10 3.04
+castilian_compendio_medicina_gomez_salamanca                20000 19777 |     37.3    26.2    43.1    46.8 |    18.2%  2.82 |            7 2.30 |        8 3.12
+castilian_compendio_salud_humana_ketham                     20000 19813 |     37.1    25.1    40.4    43.8 |    14.9%  2.99 |           12 3.08 |        9 2.80
+castilian_corbacho                                          20000 19801 |     37.4    30.3    43.6    46.1 |    22.2%  2.67 |            8 2.71 |       10 3.32
+castilian_cronica_1344                                      20000 19817 |     35.6    25.1    39.3    44.2 |    11.1%  2.96 |           10 3.05 |        8 2.70
+castilian_cronica_alfonso_x_sancho_iv                       20000 19659 |     40.4    32.7    46.4    50.3 |    14.5%  2.99 |            7 2.18 |        9 2.89
+castilian_cronica_veinte_reyes                              20000 19777 |     36.4    24.7    41.8    45.0 |    13.0%  2.78 |           12 3.23 |       11 3.03
+castilian_cura_piedra_gutierrez                             20000 19748 |     36.3    24.3    39.4    44.8 |    18.1%  2.83 |            9 2.94 |        8 2.51
+castilian_estoria_espana_primitiva                          20000 19908 |     36.6    24.4    42.0    44.5 |    17.0%  2.88 |            9 2.43 |        8 2.33
+castilian_general_estoria_1                                 20000 19963 |     35.3    24.3    45.2    46.0 |    11.9%  2.94 |            6 2.27 |       12 3.34
+castilian_geografia_idrisi                                  20000 19910 |     36.2    20.1    40.4    45.9 |    20.9%  2.62 |            5 1.91 |       10 3.02
+castilian_gran_conquista_ultramar                           20000 19992 |     37.6    27.9    44.0    46.6 |    18.2%  2.81 |            9 2.39 |       12 3.17
+castilian_hagiografia_ms_h_I_13                             20000 19643 |     35.0    24.1    41.1    46.0 |    15.2%  2.78 |           12 2.99 |       10 3.11
+castilian_juan_manuel_obras                                 20000 19887 |     37.0    26.1    43.8    47.2 |    16.1%  2.73 |           10 2.54 |       12 3.14
+castilian_judizios_estrellas                                20000 19894 |     35.9    20.9    38.7    42.6 |    20.3%  2.84 |            4 1.63 |       10 3.34
+castilian_lapidario_alfonso_x                               20000 19989 |     35.5    29.5    44.1    46.0 |    18.5%  2.63 |            4 1.47 |       11 3.10
+castilian_libro_agricultura_ibn_wafid                        9952  9758 |     35.3    21.7    42.5    45.9 |    18.6%  2.62 |            8 2.07 |       11 3.03
+castilian_libro_ajedrez_dados_tablas                        20000 19965 |     42.1    31.8    49.4    50.0 |    19.7%  2.60 |            7 2.40 |        6 2.32
+castilian_libro_caballero_zifar                             20000 19639 |     35.2    21.8    41.2    44.9 |    12.7%  2.79 |            8 2.63 |        9 2.84
+castilian_libro_cocina_nola_1525                            20000 19922 |     38.4    23.3    45.9    48.7 |    17.2%  2.93 |            6 1.69 |        8 2.52
+castilian_libro_confesiones_martin_perez                    20000 19811 |     37.4    24.9    42.9    46.0 |    16.1%  2.96 |            9 2.82 |        6 2.41
+castilian_libro_cruces                                      20000 19834 |     42.4    24.7    46.4    48.1 |     7.4%  2.87 |            6 2.11 |        7 2.32
+castilian_libro_ejemplos_abc_sanchez                        20000 19624 |     36.1    25.5    42.8    47.5 |    15.5%  2.79 |            9 2.28 |        8 2.73
+castilian_libro_enganos_libro_gatos                         20000 19274 |     37.0    28.4    45.9    47.9 |    16.9%  2.70 |            9 2.89 |       11 3.26
+castilian_libro_formas_imagenes                             16045 15786 |     37.4    26.2    43.1    45.5 |    18.6%  2.64 |            8 2.28 |       11 2.72
+castilian_libro_monteria_alfonso_xi                         20000 19790 |     37.1    23.4    44.0    46.9 |    10.9%  2.86 |            5 1.85 |       10 3.05
+castilian_libros_saber_astronomia                           20000 19860 |     39.9    34.5    45.3    47.1 |    39.4%  2.30 |            6 1.90 |        8 2.96
+castilian_lilio_medicina_gordonio                           20000 19648 |     36.6    29.2    40.8    44.4 |    15.7%  3.09 |            7 2.17 |       11 3.22
+castilian_lucidario_sancho_iv                               20000 19810 |     36.4    25.3    42.0    44.3 |    15.4%  2.69 |           12 3.25 |        8 2.61
+castilian_macer_herbolario_1518                             20000 19860 |     34.3    22.1    39.9    43.0 |    13.1%  2.84 |            8 2.11 |       12 3.14
+castilian_macer_herbolario_ms                               15929 15746 |     37.5    32.2    45.0    48.0 |    25.9%  2.64 |            7 2.27 |       10 3.19
+castilian_medicina_tratados_menores                         20000 19883 |     37.7    26.8    43.2    46.3 |    20.8%  2.77 |            6 1.79 |        6 2.40
+castilian_menescalia_albeiteria                             20000 19675 |     37.4    30.1    45.8    49.2 |    20.8%  2.77 |            8 2.44 |        9 3.14
+castilian_moamin_animales_caza                              20000 19965 |     37.0    27.1    45.6    47.8 |    22.6%  2.49 |            5 1.77 |        7 2.63
+castilian_picatrix                                          20000 19785 |     36.9    26.4    40.9    44.2 |    13.2%  2.88 |           10 3.04 |        9 3.20
+castilian_poridat_poridades                                 20000 19903 |     36.9    24.7    44.4    46.0 |    13.9%  2.92 |            7 2.28 |        9 3.18
+castilian_propietatibus_rerum                               20000 19671 |     39.4    23.1    44.4    47.3 |    15.1%  3.16 |            8 2.35 |        9 2.88
+castilian_repertorio_tiempos_lunario                        18743 18446 |     35.0    33.3    39.7    44.9 |    20.5%  2.74 |            9 2.27 |       13 3.42
+castilian_semejanza_mundo_isidoro                           18167 18097 |     37.7    31.5    46.1    48.0 |    26.2%  2.52 |            9 2.46 |       10 2.52
+castilian_sevillana_medicina                                20000 19860 |     38.6    30.9    42.6    45.5 |    16.6%  2.92 |            9 2.90 |       10 2.64
+castilian_tesoro_pobres_pedro_hispano                       20000 19818 |     37.5    23.0    43.4    46.9 |    14.5%  2.98 |            6 2.41 |        8 2.62
+castilian_tratado_fiebres_israeli                           20000 19848 |     38.6    31.4    42.9    45.2 |    16.2%  2.90 |            8 2.70 |        6 2.15
+castilian_tratado_patologia_general                         20000 19825 |     38.7    20.8    45.2    48.0 |    19.0%  2.73 |            5 2.06 |        7 2.57
+castilian_verse_berceo_milagros_silos                       20000 19783 |     34.6    27.5    41.8    44.5 |    19.9%  2.84 |           12 2.90 |       12 3.25
+castilian_verse_cantar_mio_cid                              20000 19880 |     39.3    36.1    46.2    48.2 |    14.2%  2.78 |           13 3.00 |       13 3.03
+castilian_verse_cirugia_rimada_cobos                        20000 19855 |     35.5    26.0    40.2    43.4 |    21.1%  2.86 |            8 2.69 |        9 2.52
+castilian_verse_libro_alexandre                             20000 19829 |     34.8    24.6    41.8    45.5 |    15.4%  2.86 |           12 3.13 |       12 3.36
+castilian_verse_libro_buen_amor_ms_S                        20000 19353 |     34.1    20.5    39.1    44.0 |    14.3%  2.65 |            7 2.58 |       10 2.98
+castilian_verse_poema_fernan_gonzalez                       20000 19772 |     35.0    21.2    41.8    45.3 |    15.0%  2.83 |            8 2.33 |       12 3.25
+castilian_verse_rimado_palacio_ayala                        20000 19875 |     35.5    25.7    42.5    46.4 |    15.5%  2.85 |           14 3.31 |       14 3.35
+castilian_visita_consejo_medicos                            20000 19935 |     37.8    27.8    44.1    48.1 |    19.3%  3.04 |            5 2.00 |        5 2.05
+catalan_alcanys_regiment_pestilencia                         5055  5042 |     35.8    30.4    40.6    43.7 |    27.7%  2.75 |            8 2.82 |       10 2.93
+catalan_curial_e_guelfa                                     20000 19982 |     36.2    32.0    41.0    43.8 |    25.6%  2.57 |           11 2.99 |       11 2.86
+catalan_llull_llibre_de_les_besties                         17230 17207 |     37.3    33.7    43.0    46.1 |    30.2%  2.40 |           10 2.82 |       15 3.44
+catalan_muntaner_cronica                                    20000 19980 |     36.4    31.6    44.2    47.7 |    27.1%  2.50 |            5 2.15 |       10 2.69
+catalan_tirant_lo_blanch                                    20000 19981 |     37.4    32.4    45.3    47.9 |    26.1%  2.58 |           11 2.70 |       12 3.01
+catalan_turmeda_disputacio_de_lase                          20000 19986 |     35.4    31.7    42.4    44.6 |    28.2%  2.51 |           12 3.13 |        9 2.58
+chinese_bencao_beiyao                                       20000 16981 |     44.0     3.0    55.3    56.0 |     5.4%  2.73 |           14 3.84 |        5 2.24
+chinese_mengxi_bitan                                        20000 17351 |     43.1     3.1    53.8    56.0 |     5.6%  2.67 |           15 3.73 |        2 0.84
+chinese_shanghan_lun                                        20000 16966 |     34.3    16.2    41.5    45.4 |    29.3%  1.95 |           18 4.07 |       13 3.68
+chinese_shiji                                               20000 17063 |     40.7     6.3    50.9    55.2 |    11.2%  2.52 |           12 3.25 |        3 1.34
+coptic_bohairic_new_testament                               20000 17117 |     32.3    13.5    37.0    42.4 |     9.0%  3.26 |            9 2.55 |        6 2.32
+cornish_pascon_agan_arluth                                  10167 10089 |     37.1    33.8    46.3    49.2 |    21.9%  2.40 |           11 2.59 |        8 2.82
+croatian_hektorovic_ribanje                                 12421 12421 |     31.7    21.9    39.6    42.9 |    19.6%  2.60 |           10 2.71 |       16 3.83
+croatian_marulic_judita                                     15714 15714 |     31.8    31.5    39.8    42.7 |    24.3%  2.47 |           12 3.08 |       15 3.44
+croatian_marulic_suzana                                      5352  5352 |     31.5    29.3    39.7    45.1 |    21.5%  2.46 |           15 3.53 |       12 3.31
+croatian_muka_svete_margarite                                6182  6182 |     32.9    26.6    39.9    45.2 |    19.3%  2.51 |           12 3.11 |       17 3.59
+croatian_zoranic_planine                                    20000 20000 |     30.1    24.6    35.2    39.4 |    20.2%  2.77 |           12 3.04 |       12 2.77
+enhg_altdeutsche_predigten_unbekannt                        20000 18338 |     40.4    40.3    47.6    49.5 |    15.0%  2.59 |            9 2.73 |       11 3.42
+enhg_altestes_stadtbuch_dresden                              9016  7272 |     38.4    35.9    45.8    49.5 |    11.6%  2.78 |           14 3.22 |       15 3.81
+enhg_augsburger_passionsspiel                               19492 18520 |     37.4    23.8    43.5    49.0 |    18.1%  2.50 |           11 3.30 |       10 3.08
+enhg_bayerische_chronik_ulrich_fuetrer                      19510 17459 |     36.2    18.4    42.1    48.1 |    16.5%  2.66 |            8 3.09 |       10 3.03
+enhg_bergrecht_johann_von_gelnhausen_ubersetzer             18084 17244 |     39.2    13.6    46.4    50.6 |     8.7%  2.93 |            9 2.82 |       13 3.29
+enhg_biblia_bibel_koln                                      20000 19413 |     39.6    32.0    46.5    50.8 |    16.1%  2.81 |           13 3.27 |       11 2.93
+enhg_bihtebuoch                                             12467 12333 |     38.2    29.6    47.1    49.3 |    28.4%  2.50 |           11 3.04 |       14 3.37
+enhg_breydenbach_die_heyligen_reyssen_gen                   20000 18233 |     38.3    13.4    43.2    48.6 |    12.4%  2.76 |           11 2.56 |       13 3.45
+enhg_buch_aller_verbotenen_kunste                           20000 18660 |     37.6    27.7    43.8    50.2 |    18.0%  2.70 |           14 3.49 |        9 2.79
+enhg_buch_altvater_vitaspatrum_dt_alemannische              20000 19638 |     37.6    15.1    45.5    50.0 |    15.6%  2.66 |           14 3.35 |       11 3.08
+enhg_buch_der_natur                                         17020 16573 |     37.1    13.5    45.6    50.2 |    13.1%  2.66 |           11 2.71 |       14 3.25
+enhg_buch_der_sieben_grade                                  11705 11619 |     35.2    18.2    43.3    48.4 |    12.3%  2.79 |            9 3.08 |       10 3.15
+enhg_buch_von_den_sechs_namen                               20000 19517 |     39.2    15.3    45.5    49.8 |     7.0%  3.07 |            9 2.10 |        8 2.71
+enhg_buch_von_troja                                         20000 19190 |     34.9    26.5    40.9    42.5 |    21.3%  2.41 |            7 2.82 |       14 3.78
+enhg_buchlein_der_ewigen_weisheit                           16222 15825 |     38.4    28.4    43.6    48.0 |    18.7%  2.61 |           16 3.35 |       13 3.34
+enhg_chronik_des_konzils_zu_konstanz                        20000 18490 |     39.9    24.6    47.0    50.3 |    20.4%  2.59 |           11 3.17 |        9 2.79
+enhg_das_buch_der_cirurgia                                  20000 18420 |     37.6    34.4    47.9    50.6 |    22.0%  2.70 |           14 3.54 |       10 2.98
+enhg_das_buoch_von_dem_leben                                20000 17782 |     39.3    26.3    46.9    50.0 |    16.5%  2.80 |            8 2.96 |       12 3.34
+enhg_das_narrenschiff_sebastian_brant                       20000 18310 |     38.1    17.8    45.3    51.4 |     9.0%  2.74 |           14 3.49 |       10 3.12
+enhg_das_rote_buch_der_stadt                                11253 10760 |     37.0    21.9    44.4    47.7 |     9.0%  2.89 |            8 2.46 |       12 3.25
+enhg_de_nabuchodonosor_marquard_von_lindau                  20000 19213 |     41.4    35.8    48.0    51.0 |    20.0%  2.57 |           14 3.30 |       15 3.26
+enhg_denkwurdigkeiten_helene_kottanerin                     13810 13115 |     33.3    28.4    40.0    42.7 |    23.8%  2.37 |           13 3.21 |       16 3.89
+enhg_der_huge_scheppel_der_grafin                           20000 17863 |     36.6    31.4    46.9    49.0 |    15.8%  2.57 |           12 3.32 |       11 3.14
+enhg_der_karrenritter_episode_des_mhd                       20000 18439 |     37.5    27.4    46.5    50.2 |    24.9%  2.33 |           16 3.68 |       11 3.09
+enhg_der_nuwen_liebe_bu_och                                  8027  7617 |     36.9    29.9    44.7    49.7 |    16.5%  2.53 |           14 3.83 |       13 3.36
+enhg_der_ring_heinrich_wittenwiler                          16507 16093 |     36.1    20.7    42.2    47.8 |    10.2%  2.66 |           14 3.26 |       13 3.60
+enhg_der_rosengarten_zu_worms_r                             18671 17236 |     37.4    17.4    45.1    49.3 |    11.7%  2.63 |           10 2.93 |       14 3.55
+enhg_des_gottesfreundes_im_oberland_buch                    20000 19664 |     37.5    16.2    48.3    51.8 |    17.2%  2.74 |            5 1.59 |        8 2.72
+enhg_des_pfaffen_geschicht_vnd_histori                      15668 14358 |     40.9    29.2    48.8    52.0 |    15.9%  2.52 |           14 3.67 |        8 2.87
+enhg_die_24_alten                                           20000 18826 |     37.4    30.8    46.1    48.6 |    18.7%  2.65 |           14 3.48 |       13 3.42
+enhg_die_chronik_erhards_von_appenwiler                     12008 10653 |     39.8    20.5    46.2    50.2 |    14.5%  2.84 |           12 2.90 |       14 3.42
+enhg_die_cronica_van_der_hilliger                           20000 18186 |     36.8    12.5    41.3    49.0 |    13.1%  2.79 |           11 2.84 |       13 3.49
+enhg_die_fuchsfalle_jos_von_pfullendorf                     13012 12078 |     38.3    27.0    47.1    51.4 |    14.1%  2.74 |            9 3.19 |        9 2.94
+enhg_die_landeschronik_von_thuringen_und                    20000 16985 |     37.0    27.4    45.2    48.8 |    11.5%  2.88 |            8 2.82 |       10 3.11
+enhg_doctrinale_altum_seu_liber_parabolarum                 12003 10852 |     35.0    22.8    40.6    46.8 |     4.8%  2.87 |            9 2.85 |        8 2.88
+enhg_edlibach_chronik_gerold_edlibach                       19446 18028 |     36.5    20.0    43.8    47.7 |    17.9%  2.72 |           11 2.72 |       17 4.08
+enhg_eisenacher_chronik_johannes_rothe                      18574 17463 |     37.0    21.6    42.0    45.9 |    15.8%  2.78 |            6 2.57 |       10 3.10
+enhg_elisabethleben_johannes_rothe                          20000 19442 |     37.0    29.3    44.6    47.9 |    23.1%  2.60 |           14 3.54 |       12 3.45
+enhg_erfurter_moralitat_spiel_von_frauen                    20000 18946 |     39.4    37.2    48.1    53.3 |     7.9%  2.90 |           12 3.22 |        9 3.04
+enhg_erfurter_vertrage                                      12005 11547 |     35.2    22.8    39.4    44.1 |     9.5%  3.09 |           10 2.66 |        8 2.64
+enhg_eunuchus_terentius_publius_neidhart_hans               19415 18376 |     35.6    21.6    39.9    44.1 |    16.5%  2.62 |           10 3.07 |       14 3.73
+enhg_evangelienbuch_hans_immer                              16738 15976 |     39.2    35.7    47.6    49.7 |    18.4%  2.62 |            7 1.77 |       10 2.74
+enhg_facetien_augustin_tunger                               16696 15936 |     37.2    29.3    44.6    48.8 |    20.3%  2.55 |           15 3.72 |       10 3.20
+enhg_feldbuch_der_wundarznei                                20000 18324 |     41.8    19.6    48.7    53.2 |    12.5%  2.88 |           11 2.72 |        8 2.99
+enhg_gedichte_heinrich_der_teichner                         20000 19539 |     42.5    32.2    51.2    54.3 |     9.7%  2.76 |           10 3.22 |       10 2.99
+enhg_goldene_bulle                                          18629 17561 |     38.2    40.1    46.3    48.7 |    10.8%  2.99 |           16 3.57 |        8 3.14
+enhg_hedwigslegende_peter_freitag_schreiber                 12266 11767 |     37.8    28.0    43.8    48.4 |    15.9%  2.96 |            7 2.77 |       10 3.22
+enhg_herzog_rudolf_der_stifter_und                           5231  4949 |     38.9    23.1    47.7    51.5 |     9.1%  3.02 |           10 2.67 |       10 2.71
+enhg_historij_des_beleegs_van_nuys                          17662 16350 |     38.2    28.9    46.7    49.9 |     7.4%  3.03 |           14 3.65 |        8 2.84
+enhg_hortus_sanitatis_johann_wonnecke_von_cube_kaub         20000 18046 |     36.2    13.1    43.3    47.0 |    13.2%  3.00 |            7 2.54 |       15 3.11
+enhg_hystoria_troyana                                       19199 18288 |     39.0    27.7    46.0    50.1 |     8.8%  2.87 |            9 3.27 |        8 2.82
+enhg_iatromathematisches_hausbuch_heinrich_stegmuller_von_  20000 18677 |     39.5    29.0    47.3    51.3 |    15.3%  2.54 |           13 3.79 |       11 3.53
+enhg_johann_von_neumarkt_hieronymusbriefe                    5953  5748 |     41.2     6.9    47.5    51.6 |     4.7%  3.29 |           10 2.48 |        6 2.48
+enhg_krauterbuch_rezeptsammlung                             20000 17577 |     44.0    25.4    50.3    52.2 |     3.0%  3.35 |            5 2.00 |       10 2.67
+enhg_laiendoktrinal_erhart_gross                            16280 14786 |     39.7    12.7    46.7    50.2 |    11.6%  2.67 |            8 2.81 |        9 3.01
+enhg_landregister_sorau_unruh_nitze                         20000 17699 |     41.4    21.4    46.6    49.3 |    26.6%  2.56 |            9 2.59 |       18 3.74
+enhg_lanntzilet_ulrich_fuetrer                              15694 14172 |     37.7    24.1    45.5    49.2 |    19.8%  2.54 |           13 3.32 |       10 3.19
+enhg_leipziger_asop_eventuell_johannes_grundemann_mackert_  10405 10056 |     37.3    25.7    46.0    49.7 |    21.5%  2.55 |           10 3.20 |       11 3.35
+enhg_liegnitzer_stadtrechtsbuch_a                           18551 17209 |     37.4    24.8    42.4    47.6 |     7.6%  2.97 |            9 2.67 |       14 3.65
+enhg_marterbuch_klosterneuburg                              20000 18809 |     36.9    17.5    44.8    48.6 |    14.4%  2.68 |           13 3.22 |       14 3.37
+enhg_meisterlieder_hans_folz                                15252 13747 |     40.1    29.7    46.9    50.6 |    23.1%  2.66 |           15 3.73 |        8 2.78
+enhg_meisters_godefrit_hagen_derzeit_stadtschreibers        19860 18695 |     39.2    24.0    47.3    49.1 |    10.3%  2.75 |            8 2.51 |       11 2.99
+enhg_mondwahrsagetext_mondbuch                               8753  8604 |     35.8    15.2    44.1    46.7 |    11.8%  2.63 |            7 2.22 |       12 3.34
+enhg_naturlehre_mainau_mainauer_deutschherr                  6187  5996 |     36.4    18.3    43.3    47.5 |    17.7%  2.84 |            5 2.09 |       12 3.25
+enhg_neues_buch_koln                                        13255 11877 |     40.2    29.9    50.4    53.4 |     5.7%  2.92 |           10 3.04 |        8 2.62
+enhg_ohne_titel_berner_weltgerichtsspiel                     6326  5945 |     37.2    14.6    44.5    50.5 |    12.8%  2.74 |           11 3.09 |       14 3.67
+enhg_oswald_von_wolkenstein_lieder                          15969 15354 |     36.0    20.9    40.4    45.1 |    14.8%  2.65 |           13 3.63 |       15 3.80
+enhg_passion_sterzing                                        6802  6332 |     37.2    24.9    42.5    48.3 |    12.1%  2.80 |           11 2.80 |       10 3.00
+enhg_passionstraktet_nikolaus_schulmeister                  20000 18895 |     40.2    29.9    48.4    50.4 |    13.1%  2.79 |           12 3.07 |        7 2.43
+enhg_pauli_johannes_predigten                               17041 15862 |     36.4    30.9    43.9    47.3 |    22.0%  2.51 |           12 3.12 |       11 3.10
+enhg_pickering_christi_leiden_in_einer                       9482  8811 |     36.7    20.5    46.9    51.0 |    14.7%  2.72 |            7 2.43 |       10 2.99
+enhg_pilgerfahrt_des_traumenden_monchs_aus                  20000 18568 |     38.0    28.5    44.4    48.1 |    17.1%  2.50 |           11 2.83 |       13 3.49
+enhg_pontus_und_sidonia_in_der                              20000 18768 |     38.3    21.9    47.1    50.1 |    16.1%  2.58 |            7 2.79 |        9 3.16
+enhg_practica_des_algorismus_ratisbonensis                  12843 10114 |     36.1    23.4    44.0    48.7 |    21.0%  2.27 |           18 3.64 |       14 3.85
+enhg_psalmen_trebnitz_ein_schreiber                         20000 19363 |     36.8    34.0    46.2    49.5 |    22.3%  2.58 |           11 3.22 |        9 2.81
+enhg_rationale_divinorum_officiorum                         20000 19302 |     39.7    32.7    46.5    49.2 |    14.6%  3.01 |            9 2.79 |       12 3.26
+enhg_reformatio_sigismundi                                  20000 18235 |     36.7    25.2    43.1    48.4 |    22.8%  2.55 |           17 3.65 |       14 3.47
+enhg_reimpaarspruche_folz_hans                              20000 19066 |     36.6    29.3    43.9    49.8 |    15.9%  2.65 |           11 3.30 |       14 3.55
+enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger  13467 11429 |     40.5    43.4    50.2    52.6 |    21.1%  2.37 |           12 3.22 |       11 3.06
+enhg_sammelhandschrift_munchen_staatsbibliothek_cgm_5235    20000 18758 |     36.7    24.5    44.6    48.2 |    15.0%  2.79 |           13 3.23 |       13 3.42
+enhg_sermon_und_historia                                    19743 19178 |     39.7    27.5    46.2    49.0 |    23.1%  2.62 |           10 3.25 |       13 3.34
+enhg_st_anselmi_fragen_an_maria                              5939  5739 |     38.4    15.8    45.1    49.4 |    16.0%  2.57 |           13 3.21 |       12 3.32
+enhg_tafeln_christlicher_weisheit                           20000 17455 |     39.4    17.5    45.5    49.8 |    10.3%  2.78 |            9 2.72 |       10 2.90
+enhg_thuringische_chronik_konrad_stolle                     20000 17722 |     37.8    20.5    45.3    48.2 |    12.1%  2.84 |           10 2.60 |       10 3.04
+enhg_ulmer_wundarznei_magnus_bengger_bl_179v                20000 17680 |     37.8    24.4    44.4    48.5 |    10.1%  2.54 |           15 3.46 |       13 3.46
+enhg_zwickauer_rechtsbuch_stadtschreiber_heinrich            8991  8745 |     38.7    32.8    48.0    51.7 |    10.6%  2.65 |           12 3.42 |       14 3.42
+estonian_bible_nt                                           20000 20000 |     34.3    33.7    38.8    43.3 |    21.6%  2.89 |           10 2.55 |       16 3.31
+finnish_bible_nt_1938                                       20000 20000 |     34.1     6.2    40.0    42.8 |     3.8%  3.78 |            5 1.47 |        9 2.52
+francoitalian_macaire_venise                                20000 19916 |     37.7    42.0    47.2    49.0 |    29.2%  2.30 |           12 2.74 |       15 3.57
+francoitalian_prise_de_pampelune                            20000 19788 |     36.1    34.3    42.9    45.2 |    24.9%  2.44 |           16 3.43 |       12 2.99
+friulian_joppi_testi_inediti_sec14_16                       20000 19734 |     34.9    32.3    42.5    45.9 |    22.6%  2.49 |            7 2.46 |       16 3.96
+frm_cent_nouvelles_nouvelles_1                              20000 19787 |     39.1    31.3    45.8    50.8 |    24.0%  2.70 |           10 2.81 |        8 2.78
+frm_cent_nouvelles_nouvelles_2                              20000 19767 |     38.2    32.5    44.7    48.2 |    24.5%  2.52 |           11 2.91 |        7 2.65
+frm_journal_dun_bourgeois_de_paris                          20000 19654 |     37.5    31.0    44.3    49.4 |    25.0%  2.57 |           11 2.83 |       10 2.90
+frm_menagier_de_paris                                       20000 19816 |     38.4    33.4    44.5    47.4 |    23.6%  2.67 |           11 2.93 |        9 2.35
+frm_quinze_joyes_de_mariage                                 20000 19830 |     38.7    34.2    46.3    49.3 |    22.5%  2.56 |           13 3.27 |        8 2.75
+gaelic_bible_mark_part                                      15823 15823 |     38.3    37.3    43.6    44.8 |    21.8%  2.66 |            9 2.31 |       12 2.79
+geez_bible_exodus                                           14905  2116 |     37.0    25.9    49.3    52.3 |    32.1%  1.94 |            7 2.43 |       10 2.63
+geez_bible_genesis                                          18747  2668 |     38.7    16.9    48.9    51.7 |    12.9%  2.04 |           10 2.84 |       13 3.45
+geez_bible_psalms                                           19882  2547 |     41.4    35.7    52.8    54.1 |     8.2%  2.26 |           10 2.97 |        7 2.81
+georgian_rustaveli_vepkhistqaosani                          20000 15632 |     32.0    23.2    36.3    41.9 |     9.0%  3.32 |            9 3.28 |       11 3.43
+gothic_wulfila_bible                                        20000 19592 |     37.1    39.4    44.3    48.1 |    19.6%  2.98 |           11 2.67 |       12 2.79
+greek_anna_comnena_alexiad                                  20000 19677 |     35.9    20.8    39.9    43.6 |     8.1%  3.32 |            8 1.98 |       14 3.44
+greek_dioscorides_materia_medica                            20000 19351 |     34.6    18.0    36.9    43.0 |    13.2%  3.12 |            8 2.31 |        9 2.71
+greekvern_chronicle_of_morea                                20000 19525 |     33.1    18.4    36.3    39.8 |    12.0%  3.33 |            5 2.08 |        9 2.81
+greekvern_diegesis_paidiophrastos_tetrapodon                 7938  7765 |     33.5    30.6    40.3    45.5 |    26.7%  2.73 |           10 2.70 |       10 2.75
+greekvern_machairas_kronaka                                 20000 19246 |     36.8    33.6    42.2    46.3 |     9.8%  3.09 |            6 1.15 |        9 2.74
+greekvern_spaneas                                            5403  5265 |     34.9    30.1    39.6    47.9 |    16.3%  2.72 |           10 2.95 |       12 3.40
+hausa_bible_nt                                              20000 19496 |     41.6    22.5    50.3    52.5 |    19.6%  2.50 |            9 2.95 |        8 1.85
+hawaiian_baibala_nt_1868                                    20000 20000 |     46.4    36.6    53.9    53.7 |    38.0%  1.98 |            6 2.27 |        6 2.38
+hebrew_albo_ikkarim                                         20000 19034 |     35.8    28.0    41.8    45.0 |    13.5%  2.65 |           15 3.76 |       15 3.62
+hebrew_bahya_ben_asher_kad_hakemach                         20000 18680 |     32.4    26.1    39.6    44.2 |    21.9%  2.36 |           18 3.84 |       14 3.52
+hebrew_bahya_hovot_halevavot                                20000 18884 |     30.9    19.9    36.9    41.7 |    12.7%  2.63 |           10 3.07 |       17 3.84
+hebrew_gersonides_milhamot_hashem                           20000 19255 |     34.5    19.8    41.1    45.3 |    15.5%  2.58 |           13 3.66 |       11 3.42
+hebrew_ibn_ezra_torah                                       20000 18702 |     33.0    29.9    41.3    45.2 |    19.5%  2.34 |           14 3.71 |       14 3.80
+hebrew_maalot_hamiddot                                      20000 18889 |     32.5    20.4    40.8    44.7 |    12.4%  2.50 |           11 3.22 |       17 4.14
+hebrew_maimonides_guide_ibn_tibbon                          20000 19062 |     34.1    25.9    40.0    44.3 |    14.0%  2.58 |           11 3.61 |       18 4.17
+hebrew_maimonides_minor_ibn_ezra_yesod_mora                 20000 18932 |     34.9    23.0    40.6    43.4 |    11.1%  2.78 |           11 3.35 |       17 4.13
+hebrew_maimonides_mishneh_torah_madda_astronomy             20000 18768 |     34.4    22.3    41.3    46.3 |    12.0%  2.55 |           19 4.25 |       14 3.83
+hebrew_orchot_tzadikim                                      20000 18602 |     33.1    20.7    38.8    42.7 |    11.9%  2.60 |           13 3.40 |       11 3.57
+hebrew_radak_genesis                                        20000 18819 |     33.4    31.7    41.3    44.7 |    19.5%  2.39 |           15 3.75 |       12 3.65
+hebrew_ralbag_torah                                         20000 19210 |     33.0    23.5    38.5    44.2 |    17.8%  2.54 |           17 3.99 |       19 3.90
+hebrew_ramban_torah                                         20000 18644 |     32.4    28.6    41.5    44.5 |    16.7%  2.52 |           16 3.66 |       14 3.46
+hebrew_rashi_torah                                          20000 18693 |     32.7    28.8    40.3    44.3 |    17.5%  2.37 |           14 3.40 |       18 4.31
+hebrew_sefer_hasidim                                        20000 18614 |     32.4    22.1    37.9    42.9 |    14.5%  2.53 |           15 3.42 |       17 4.07
+hebrew_sforno_torah                                         20000 18603 |     30.4    20.1    36.3    41.8 |    11.6%  2.62 |           15 3.68 |       14 3.53
+hebrew_yehuda_halevi_kuzari                                 20000 18834 |     32.2    18.4    39.8    44.0 |     8.5%  2.81 |           14 3.52 |       16 4.32
+hungarian_apor_kodex                                        20000 19558 |     37.2    32.6    42.4    45.6 |    16.1%  3.46 |            7 2.11 |        5 2.34
+hungarian_becsi_kodex                                       20000 19315 |     37.8    26.5    41.4    48.7 |    18.9%  3.21 |            6 2.00 |       10 2.42
+hungarian_festetics_kodex                                   20000 19954 |     38.6    30.0    42.5    48.0 |    16.1%  3.47 |            8 2.41 |        8 2.62
+hungarian_guary_kodex                                       20000 19879 |     37.9    29.6    41.4    45.1 |    10.6%  3.19 |           11 3.15 |       10 3.23
+hungarian_jokai_kodex                                       20000 19971 |     35.7    27.4    40.6    43.7 |    12.4%  3.49 |           10 2.26 |        7 2.42
+hungarian_muncheni_kodex                                    20000 19390 |     36.7    16.6    41.4    46.1 |    12.1%  3.15 |            7 2.15 |       10 2.69
+irish_materia_medica_o_cuinn                                20000 20000 |     37.4    24.3    43.7    46.1 |    17.7%  2.94 |            6 1.76 |       11 3.15
+irish_rosa_anglica                                          20000 20000 |     37.8    31.8    42.5    45.7 |    22.3%  2.73 |            7 2.25 |       11 3.61
+irish_tain_bo_cuailnge_rec1                                 20000 20000 |     35.7    28.9    41.6    42.6 |    17.7%  2.82 |           10 2.60 |       10 3.49
+irish_tain_bo_cualnge_ll                                    20000 20000 |     36.8    29.1    42.9    45.4 |    14.4%  2.85 |            8 2.32 |       12 3.47
+italian_anonimo_romano_cronica                              20000 20000 |     35.9    25.6    42.5    46.2 |    18.1%  3.05 |            9 2.71 |        9 2.33
+italian_boccaccio_comento_inferno                           20000 20000 |     35.9    25.7    43.7    46.7 |    19.7%  2.96 |            8 2.53 |       10 2.90
+italian_caterina_da_siena_dialogo                           20000 20000 |     37.7    27.8    44.3    48.6 |    25.9%  2.74 |            7 2.51 |        7 2.56
+italian_cecco_dascoli_acerba                                20000 20000 |     36.4    26.6    43.4    46.4 |    23.5%  2.69 |            7 2.44 |       10 2.70
+italian_cennini_libro_dellarte                              20000 20000 |     36.8    32.8    44.7    47.3 |    27.6%  2.80 |           13 3.32 |        5 2.02
+italian_frezzi_quadriregio                                  20000 20000 |     35.2    36.0    43.7    47.1 |    24.4%  2.59 |            9 2.93 |       12 2.95
+italian_jacopone_da_todi_laude_1490                         20000 20000 |     36.2    29.5    44.0    46.3 |    24.0%  2.75 |           11 2.71 |       10 2.89
+italian_libro_della_cucina_sec14                            11403 11403 |     35.3    26.2    43.0    45.8 |    29.7%  2.78 |           10 2.71 |        8 2.04
+italian_libro_di_sidrach                                    20000 19997 |     36.9    32.9    44.1    47.7 |    26.5%  2.60 |           10 2.87 |        7 2.26
+italian_matteo_villani_cronica_vol1                         20000 20000 |     35.4    25.7    41.1    44.1 |    22.6%  2.94 |            9 2.67 |        4 2.09
+italian_moise_da_palermo_mascalcia_volgarizzamento          15634 15631 |     37.2    36.1    45.2    48.3 |    28.8%  2.63 |            8 2.73 |       10 2.76
+italian_northern_bonvesin_tre_scritture                     18663 18660 |     33.2    32.2    41.8    45.4 |    32.5%  2.35 |           17 3.53 |       10 2.98
+italian_northern_giacomino_verona                            5677  5675 |     36.1    39.9    46.9    49.3 |    32.4%  2.28 |           11 2.84 |       10 2.61
+italian_northern_uguccione_libro                             5682  5682 |     37.6    35.0    45.3    47.1 |    32.7%  2.44 |           11 3.26 |        9 2.64
+italian_novellino                                           20000 19997 |     36.8    35.9    42.3    45.8 |    24.5%  2.80 |           10 2.96 |        8 2.68
+italian_rusio_mascalcia_siciliano                           20000 19992 |     36.5    33.2    43.2    45.4 |    15.4%  2.87 |            6 2.24 |        9 2.81
+italian_sacchetti_trecentonovelle                           20000 20000 |     35.0    30.3    40.4    44.4 |    25.5%  2.67 |           12 3.32 |        8 2.60
+italian_zambrini_cura_degli_occhi_pietro_spano               7579  7563 |     34.9    34.9    41.6    44.3 |    24.1%  2.76 |            8 2.71 |        9 2.94
+italianmed_aldobrandino_libro_cura_malattie                 12062 12059 |     35.8    32.5    41.8    45.4 |    26.3%  2.87 |           10 2.82 |        5 1.60
+italianmed_benvenuto_grasso_oftalmica_volgarizzamento        9470  9443 |     34.8    24.2    38.9    41.4 |    17.0%  3.14 |            8 2.51 |       10 2.77
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento  20000 19951 |     35.5    27.4    42.3    46.1 |    24.8%  2.85 |            8 2.55 |       11 2.71
+italianmed_frammento_libro_cucina_sec14_guerrini             6500  6496 |     34.0    26.5    38.9    44.4 |    25.7%  2.78 |           10 2.58 |       10 2.61
+italianmed_ippolito_lunense_lapidario_estratti               7990  7986 |     34.6    27.6    41.2    46.6 |    19.6%  2.84 |            7 2.54 |        9 2.61
+italianmed_libro_dei_colori_sec15                           20000 19945 |     37.4    31.0    44.8    48.5 |    22.3%  2.65 |            5 1.50 |        9 2.87
+italianmed_libro_di_cucina_sec14_frati_casanatense          13553 13474 |     35.4    34.1    41.6    45.6 |    29.9%  2.58 |            9 2.44 |        9 2.12
+italianmed_libro_nature_uccelli_re_danchi                    5310  5309 |     35.9    34.6    43.1    45.7 |    26.7%  2.63 |           11 2.56 |        9 2.34
+italianmed_lvii_ricette_libro_cucina_riccardiano             9380  9371 |     37.0    25.5    45.5    49.1 |    26.9%  2.78 |           10 2.35 |        7 1.61
+italianmed_pronostichi_ippocrate_volgarizzati                6190  6176 |     35.8    29.9    41.0    45.5 |    26.1%  2.80 |            6 2.50 |        9 2.79
+italianmed_ricettario_galante_sec16                         17236 17227 |     37.7    28.5    45.5    48.1 |    28.3%  2.78 |            9 2.84 |       11 3.13
+italianmed_spezi_due_trattati_uccelli                       18611 18609 |     36.3    29.7    43.7    47.4 |    28.7%  2.77 |           10 2.90 |        9 2.44
+judeoarabic_maimonides_guide                                20000 18854 |     35.8    30.5    44.4    49.2 |    25.8%  2.21 |           12 3.16 |       17 4.05
+judeoarabic_yehuda_halevi_kuzari                            20000 18489 |     35.2    18.5    41.8    47.9 |     7.6%  2.69 |           12 3.92 |       16 3.80
+judeocastilian_biblia_hebrea_romanceada_isaias_daniel       20000 19834 |     37.8    29.0    44.0    47.6 |    13.5%  3.02 |           10 2.96 |       10 3.18
+judeocastilian_biblia_hebrea_romanceada_isaias_rah          20000 19823 |     33.4    26.5    42.5    46.1 |    25.3%  2.70 |            9 2.81 |       10 2.87
+judeocastilian_kuzari                                       20000 19913 |     38.5    28.7    43.8    45.6 |    19.0%  2.92 |            9 2.36 |       11 2.94
+judeocastilian_mostrador_turbados_maimonides                20000 19729 |     38.3    28.3    43.5    46.7 |    14.5%  2.94 |            9 3.05 |       11 3.11
+kannada_bible_nt_romanized                                  20000 20000 |     37.0     6.0    38.7    40.6 |     1.4%  4.83 |           18 2.87 |       10 2.07
+korean_bible_nt_romanized                                   20000 20000 |     34.4    10.7    30.9    36.2 |     4.8%  3.91 |            6 2.22 |        9 2.65
+latin_aegidius_corboliensis_medicaminum                     20000 19996 |     31.8    11.1    35.2    40.0 |     7.2%  3.38 |            8 2.99 |       16 3.67
+latin_alphita                                               13168 13159 |     35.2    31.2    40.0    43.5 |     9.5%  3.40 |            4 1.61 |       10 2.82
+latin_bacon_secretum_secretorum                             20000 19968 |     34.6    19.0    35.4    40.1 |    17.3%  3.35 |            8 2.21 |        9 2.21
+latin_baldo_novus_esopus                                     9058  9058 |     35.3    28.7    40.3    42.4 |     6.0%  3.48 |           10 3.09 |       12 2.97
+latin_bernard_gordon_de_crisi                               20000 19965 |     36.1    21.2    37.9    42.4 |     5.5%  3.37 |           11 3.02 |       12 3.16
+latin_carpini_historia_mongalorum                           12229 12223 |     35.3    13.3    40.2    43.5 |    11.8%  3.33 |            9 2.12 |        9 2.18
+latin_de_bury_philobiblon                                   14755 14722 |     35.1    13.1    36.6    43.0 |     5.8%  3.91 |            7 2.34 |       10 2.74
+latin_de_mirabilibus_mundi                                   9277  9275 |     35.0    21.0    37.2    43.5 |     5.3%  3.20 |           11 2.95 |       13 3.13
+latin_gesta_romanorum                                       15731 15731 |     33.5    18.3    37.2    41.1 |    13.1%  3.21 |            8 2.62 |        8 2.43
+latin_herbarium_egerton747                                  20000 19992 |     32.7     7.7    35.2    38.6 |     8.9%  3.18 |            5 2.00 |        9 2.85
+latin_kalila_et_dimna                                       20000 19987 |     34.4    27.1    39.8    43.8 |    15.3%  3.15 |            7 1.94 |        9 2.26
+latin_kempis_imitatio_christi                               20000 19967 |     34.2    27.5    39.1    44.5 |     7.7%  3.30 |           11 2.94 |       15 3.60
+latin_legenda_aurea                                         20000 19996 |     33.3    23.6    35.0    39.4 |    12.0%  3.41 |            8 2.49 |        7 2.45
+latin_libellus_de_ingenio_bonae_nativitatis                 13492 13486 |     33.9    22.2    37.4    40.9 |     4.0%  3.39 |           14 3.57 |       11 3.26
+latin_macer_floridus                                        14123 14112 |     32.4    15.8    35.7    38.9 |     7.4%  3.59 |            7 2.29 |       12 2.86
+latin_michael_scot_liber_introductorius                     20000 19978 |     35.9    25.8    40.2    44.1 |    12.7%  3.16 |            9 2.39 |        9 2.26
+latin_oresme_de_monetis                                      9768  9768 |     34.9    17.2    36.8    41.2 |     9.7%  3.36 |           10 2.47 |        9 2.68
+latin_petrarch_contra_medicum                               20000 19999 |     33.4    18.7    35.2    37.9 |     5.9%  3.37 |            7 2.35 |       14 3.75
+latin_platearius_practica                                   20000 19974 |     34.4    17.7    37.3    40.2 |     6.6%  3.42 |            9 2.19 |       13 3.09
+latin_poggio_facetiae                                       13958 13951 |     34.1    17.7    36.9    41.7 |     8.2%  3.52 |            8 2.54 |       10 2.75
+latin_septem_sapientum                                       7976  7975 |     34.5    19.4    40.8    43.5 |    12.4%  3.06 |            7 1.88 |        6 1.80
+latin_torrella_imaginibus_astrologicis                      20000 19992 |     32.6    16.3    31.7    35.5 |     9.8%  3.41 |            7 2.28 |       12 3.26
+latin_trotula                                               15990 15988 |     35.0    18.0    39.0    44.1 |    14.8%  3.28 |            5 1.87 |        8 2.19
+latin_vita_caroli_iv                                        15148 14997 |     35.3    13.3    37.6    42.0 |     9.9%  3.51 |            7 1.87 |        5 1.65
+leonese_fuero_juzgo_fueros                                  20000 19898 |     37.2    26.4    43.8    45.7 |    15.1%  2.68 |            9 2.63 |       10 3.20
+ligurianapoc_anonimo_genovese_rime_lagomaggiore             20000 19975 |     38.0    30.4    44.5    46.6 |    32.3%  2.46 |           12 3.19 |       10 2.76
+ligurianapoc_rime_genovesi_parodi                           11083 11053 |     38.0    33.6    45.1    47.0 |    33.2%  2.35 |           12 3.16 |        9 2.62
+lithuanian_bible_nt_modern                                  20000 19911 |     33.7    14.3    36.6    40.0 |    12.1%  3.55 |            7 1.99 |        8 2.39
+lombard_bonvesin_opere_minori                               20000 19810 |     37.1    34.3    43.5    46.9 |    28.8%  2.47 |           12 3.21 |        9 2.56
+lombard_burigozzo_cronica_milanese_1500_1544                20000 19965 |     36.2    36.0    42.3    46.7 |    19.7%  2.79 |            6 2.04 |       10 3.04
+lombard_gagnola_storia_di_milano_1497                       20000 19898 |     35.9    28.2    42.2    45.7 |    26.2%  2.87 |            7 2.56 |        8 2.78
+lombard_grumello_cronaca_pavese_1467_1529                   20000 19938 |     35.5    30.8    39.9    44.9 |    23.5%  3.07 |            9 3.03 |        7 2.60
+lombard_prato_storia_di_milano_1499_1519                    20000 19920 |     33.1    29.1    38.3    42.0 |    25.3%  2.85 |            9 2.77 |        9 3.19
+lombard_schivenoglia_cronaca_mantovana_1445_1484            16413 16344 |     36.0    33.2    42.4    47.3 |    19.7%  2.60 |            9 2.68 |        9 3.32
+lombardapoc_pietro_da_barsegape_sermone                      8164  8102 |     35.6    35.2    43.2    46.6 |    32.2%  2.41 |           14 3.31 |        8 2.64
+malay_hikayat_raja_raja_pasai                               20000 19982 |     41.0    21.9    50.3    52.7 |     9.9%  2.94 |            9 2.68 |        9 2.66
+malay_hikayat_seri_rama                                     20000 19994 |     42.2    33.1    51.5    52.9 |     0.8%  3.12 |           13 3.32 |        7 2.58
+maltese_leipzig_news_2020                                   20000 17767 |     35.8    31.7    40.3    46.4 |    24.0%  2.87 |            6 1.95 |        9 2.76
+maltese_leipzig_wikipedia_2021                              20000 17995 |     36.3    28.6    39.8    45.0 |    23.2%  2.93 |            5 1.72 |        8 2.74
+manchu_acts_sun_dzi_analects                                14988 14805 |     35.1     9.4    39.2    42.6 |    10.1%  3.17 |            5 1.63 |        4 1.69
+manx_bible_esther_nt_1775                                   20000 19914 |     38.4    35.7    45.5    47.3 |    22.4%  2.51 |           10 2.70 |       12 3.28
+maori_bible_nt                                              20000 20000 |     43.1    36.8    52.2    52.9 |    42.3%  2.05 |            9 2.34 |        8 2.64
+mdu_alexander_historie_1477                                 20000 19489 |     37.8    14.7    46.8    50.3 |     8.9%  2.94 |           11 3.27 |       13 3.28
+mdu_arent_bosman_mirakel_1433                               13282 13036 |     39.3    19.2    47.7    51.1 |     9.4%  2.82 |            9 2.88 |        9 2.63
+mdu_ars_moriendi_1488                                       20000 19397 |     40.5    29.3    46.6    49.5 |    13.4%  2.81 |           11 3.04 |       14 3.24
+mdu_bartholomaeus_proprieteyten_der_dinghen_1485            20000 19787 |     39.7    34.0    47.7    49.7 |    14.5%  2.87 |           11 3.08 |       12 3.15
+mdu_chronijcke_van_vlaenderen_1531                          20000 19593 |     38.2    11.2    44.0    48.7 |     7.3%  3.26 |            5 1.99 |        7 2.76
+mdu_historien_van_troyen_1479                               20000 19838 |     37.4    17.0    45.5    48.4 |     6.6%  3.21 |            5 1.92 |       10 2.87
+mdu_ix_quaesten_1528                                        12901 12652 |     39.7    29.7    47.4    52.2 |    11.0%  2.88 |           11 3.26 |        7 2.45
+mdu_mannen_ende_vrouwen_heimelijcheit                       12553 12468 |     39.6    29.4    49.2    52.1 |    11.3%  2.91 |           10 2.95 |        8 2.63
+mdu_parijs_ende_vienna_1487                                 20000 19805 |     39.4    17.3    47.3    51.8 |    10.3%  3.02 |           11 3.06 |        9 2.51
+me_alphabet_of_tales                                        20000 19095 |     36.4    31.9    42.9    49.1 |    12.3%  2.46 |           14 3.22 |       10 3.04
+me_arderne_fistula                                          20000 19521 |     40.2    30.9    46.0    48.7 |    11.6%  2.64 |            9 2.06 |       10 3.17
+me_babees_book_courtesy_poems                               20000 19612 |     36.4    32.8    43.0    47.2 |    14.2%  2.60 |           10 2.91 |       12 3.32
+me_biblical_version_14c                                     20000 19738 |     39.2    33.1    47.1    49.5 |    24.2%  2.46 |           10 2.76 |       13 3.09
+me_book_of_quinte_essence                                    9413  9056 |     34.6    25.6    40.9    44.5 |    15.0%  2.58 |           10 2.45 |       14 3.36
+me_caxton_blanchardyn_eglantine                             20000 19706 |     35.1    18.7    39.3    45.0 |    15.1%  2.77 |           11 2.36 |       17 3.79
+me_caxton_four_sons_of_aymon                                20000 19964 |     35.5    24.9    42.5    45.7 |    16.8%  2.66 |           10 2.92 |       14 3.32
+me_chaucer_astrolabe                                        14692 14352 |     37.5    37.6    44.8    47.8 |    16.3%  2.69 |           13 3.22 |       13 3.49
+me_chaucer_boece                                            20000 19600 |     37.3    19.2    43.9    48.7 |    18.0%  2.53 |            9 2.74 |       10 3.13
+me_chaucer_canterbury_tales_ellesmere                       20000 19871 |     32.6    29.5    41.9    44.6 |    20.1%  2.41 |           16 3.11 |       15 3.77
+me_english_chronicle_1377_1461                              20000 19619 |     37.2    14.3    42.6    45.5 |     9.9%  2.82 |           13 3.38 |       15 3.62
+me_fierabras_prose                                          20000 19785 |     36.8    18.8    43.6    49.2 |    14.0%  2.72 |           10 2.57 |       14 3.20
+me_fortescue_governance_of_england                          13382 13200 |     36.4    34.0    43.5    46.1 |    18.4%  2.60 |            9 3.33 |       16 3.39
+me_gesta_romanorum                                          20000 18491 |     37.0    22.4    43.3    48.1 |    14.6%  2.47 |           12 3.35 |       16 3.57
+me_knight_of_la_tour_landry                                 20000 19815 |     36.2    20.0    43.6    45.3 |    16.7%  2.46 |           10 2.89 |       13 3.66
+me_lanfrank_science_of_cirurgie                             20000 19421 |     34.2    31.5    41.3    45.8 |    14.5%  2.67 |            8 2.03 |        9 2.97
+me_lanterne_of_lizt                                         20000 19144 |     33.5    29.5    40.7    46.3 |    13.5%  2.79 |           12 3.18 |        8 2.15
+me_lollard_apology                                          20000 19647 |     35.8    27.1    43.2    47.8 |    16.8%  2.43 |            9 2.52 |       10 2.98
+me_love_mirror_of_the_blessed_life                          20000 19491 |     37.3    15.1    43.9    48.1 |    10.4%  2.91 |            8 2.13 |       12 2.95
+me_lydgate_pilgrimage_of_life_of_man                        20000 19936 |     37.0    24.6    45.2    48.8 |    16.3%  2.59 |           11 3.31 |       13 3.38
+me_malory_morte_darthur                                     20000 19819 |     33.5    29.9    40.9    42.6 |    18.9%  2.44 |           12 3.11 |       18 3.91
+me_mandeville_travels_egerton                               20000 19368 |     38.7    36.0    46.6    49.6 |    20.6%  2.52 |           11 2.76 |       11 2.60
+me_melusine                                                 20000 19806 |     35.9    18.7    43.9    48.0 |    15.6%  2.69 |            8 2.76 |       12 3.42
+me_metham_works                                             20000 19869 |     34.7    28.8    42.1    43.2 |    19.5%  2.57 |            9 2.72 |       13 3.46
+me_pecock_book_of_faith                                     20000 19837 |     37.5    11.9    43.5    48.3 |    13.5%  2.87 |            9 1.75 |       11 3.40
+me_pecock_repressor                                         20000 19602 |     37.9    28.7    44.1    48.7 |    13.1%  2.70 |           12 2.90 |       10 2.53
+me_rolle_english_prose                                      20000 19954 |     38.9    24.4    46.5    48.9 |    23.1%  2.42 |           12 3.15 |       11 3.31
+me_secreta_secretorum                                       20000 19539 |     34.4    22.1    39.2    44.4 |    24.4%  2.47 |           12 3.07 |       17 3.69
+me_the_brut                                                 20000 19424 |     40.9    34.3    48.2    51.3 |    11.8%  2.74 |            9 2.65 |        8 2.37
+me_three_kings_of_cologne                                   20000 18917 |     36.6    27.5    44.1    47.5 |    20.8%  2.54 |            8 2.35 |        9 2.49
+me_three_kings_sons                                         20000 19646 |     36.4    19.5    44.1    48.9 |    13.3%  2.70 |           11 3.11 |       12 3.10
+me_two_cookery_books                                        20000 19450 |     38.8    40.3    48.8    52.1 |    22.1%  2.46 |            7 2.76 |        8 2.48
+me_wyclif_select_english_works                              20000 19396 |     35.9    23.6    42.8    45.8 |    22.0%  2.43 |           13 3.04 |       16 3.66
+mhg_admonter_benediktinerregel                              16759 16398 |     37.2    29.1    45.4    49.4 |    22.1%  2.66 |            8 2.48 |       15 3.60
+mhg_augsburger_stadtbuch                                    19726 19247 |     39.1    27.6    48.3    51.9 |    17.5%  2.52 |           12 2.76 |       11 3.35
+mhg_bartholomaus_m1                                         11412 11258 |     36.9    33.8    43.7    45.7 |    29.9%  2.38 |            8 2.85 |       14 3.64
+mhg_baumgarten_geistlicher_herzen_l                         12566 12519 |     36.5    24.7    45.8    49.0 |    18.5%  2.75 |            4 1.72 |       13 3.51
+mhg_berliner_evangelistar                                   16271 15800 |     34.1    25.1    40.6    44.7 |    14.4%  2.70 |           11 2.49 |       13 3.58
+mhg_buch_der_konige_d1                                      12300 12096 |     38.9    38.9    47.7    51.4 |    15.8%  2.52 |            8 2.12 |       13 3.10
+mhg_christine_ebner_engelthaler_schwesternbuch_von          12383 12338 |     34.9    31.2    45.3    48.1 |     7.7%  2.52 |           15 3.75 |       11 3.26
+mhg_das_buch_von_guter_speise                                7951  7784 |     36.3    25.1    45.2    49.4 |    29.1%  2.37 |            9 2.23 |       12 2.98
+mhg_david_von_augsburg_traktate                             13265 13147 |     36.8    24.6    46.3    47.9 |    15.3%  2.71 |            5 1.19 |       13 3.50
+mhg_deutschordensregeln_und_statuten                         8840  8768 |     38.5    31.4    46.9    48.7 |    26.5%  2.57 |           10 3.26 |       11 3.29
+mhg_evangelienbuch_des_matthias_von_beheim                  16168 15339 |     35.1    33.3    44.7    47.5 |    28.2%  2.44 |            9 2.65 |       10 2.87
+mhg_gebetbuch_fur_nonnen                                    12682 12541 |     37.5    26.2    47.7    49.4 |    11.5%  2.75 |           11 2.95 |       18 3.75
+mhg_heinrich_von_freiberg_tristan_f                         13607 13241 |     38.9    33.0    47.8    49.8 |    21.8%  2.54 |            8 2.28 |       14 3.59
+mhg_herbort_von_fritzlar_liet_von                           20000 19835 |     36.0    29.5    45.2    49.4 |    14.6%  2.54 |            9 2.67 |       11 3.14
+mhg_hermann_von_fritzlar_heiligenleben                      14631 14143 |     40.3    28.1    48.1    52.2 |    12.6%  2.82 |            7 1.43 |        9 2.31
+mhg_hugo_von_konstanz_predigten                              6867  6781 |     39.2    27.4    47.5    51.8 |    12.4%  2.75 |            8 1.75 |       11 3.00
+mhg_hugo_von_st_victor_expositio                            16489 16266 |     34.5    26.2    42.8    45.6 |    15.9%  2.80 |            6 1.81 |       14 3.59
+mhg_hugo_von_trimberg_renner_e                              12737 12645 |     35.7    32.6    43.9    46.9 |    20.5%  2.51 |           11 3.22 |       14 3.59
+mhg_jenaer_martyrologium                                    13619 13020 |     37.1    32.0    46.1    50.6 |    17.3%  2.69 |            9 3.04 |       10 2.92
+mhg_johannes_tauler_predigten_w2                            16996 16426 |     40.5    36.2    49.2    52.0 |    14.6%  2.82 |           14 3.22 |       12 3.31
+mhg_kolner_klosterpredigten                                 11581 11545 |     36.9    36.5    44.8    46.3 |    16.3%  2.62 |            8 2.53 |        8 2.80
+mhg_lancelot_msp                                             5485  5466 |     35.6    22.5    43.7    48.7 |    14.7%  2.57 |           10 3.00 |       13 2.91
+mhg_mettener_predigtsammlung_ii                              5495  5186 |     36.8    32.0    43.9    46.8 |     9.6%  2.90 |            7 1.79 |       17 3.81
+mhg_mitteldeutsche_predigten_fr_g_h1                        10128  9959 |     34.2    25.4    40.6    44.4 |    21.1%  2.53 |            7 2.41 |       13 3.30
+mhg_muhlhauser_rechtsbuch_n                                 12754 12730 |     41.3    43.9    50.5    52.6 |    14.3%  2.60 |           13 3.12 |       13 3.35
+mhg_nikolaus_von_strassburg_predigten_c                     20000 19848 |     37.3    28.8    44.7    48.1 |    23.1%  2.49 |            8 2.25 |       15 3.70
+mhg_nurnberger_stadtbuch                                    11739 11651 |     39.6    27.8    48.1    51.6 |    13.0%  2.69 |           11 3.01 |       13 3.18
+mhg_oberaltaicher_evangelistar                              12922 12731 |     40.2    34.1    47.1    48.9 |    21.9%  2.48 |            7 2.52 |       13 3.34
+mhg_osterreichischer_bibelubersetzer_klosterneuburger_evan  13889 13156 |     38.3    36.2    47.0    49.1 |    21.9%  2.48 |           11 2.85 |       13 3.63
+mhg_oxforder_benediktinerregel                              14917 14570 |     37.1    32.9    46.5    48.4 |    16.8%  2.72 |            9 2.81 |       10 3.00
+mhg_rede_von_den_15_graden                                  13969 13903 |     39.1    29.1    46.5    48.3 |    18.1%  2.77 |            8 2.55 |        9 3.06
+mhg_ruprecht_von_freising_freisinger_rechtsbuch             12685 12518 |     37.9    27.2    47.8    50.5 |    27.3%  2.35 |           10 3.04 |       17 3.51
+mhg_salomons_haus_von_den_zeichen                           14700 14595 |     39.4    37.3    45.8    48.7 |    18.9%  2.65 |            9 2.98 |       10 3.20
+mhg_schwabenspiegel                                         12912 12873 |     39.6    31.2    48.9    52.8 |    16.1%  2.53 |            7 2.23 |        9 3.23
+mhg_schwarzwalder_predigten_gr                              15984 15487 |     35.0    26.8    43.3    48.6 |    10.4%  2.56 |            8 2.18 |       10 3.28
+mhg_ulrich_von_liechtenstein_frauendienst_m                 12561 12403 |     38.6    26.4    47.2    52.3 |    10.5%  2.59 |           15 3.45 |       13 3.42
+mhg_wurzburger_polizeisatze                                  8415  8344 |     39.0    19.7    45.9    50.0 |    10.3%  2.86 |           14 2.85 |       14 3.38
+mnd_historia_seven_wise_masters                             20000 19742 |     38.0    13.3    46.1    50.0 |    10.9%  2.75 |            8 2.35 |       11 3.27
+mongolian_secret_history_street                             20000 19999 |     35.0    20.2    39.5    41.5 |     8.7%  3.23 |            7 1.47 |        8 2.69
+nahuatl_bible_nt_modern                                     20000 19951 |     39.8     9.5    47.5    49.8 |    11.0%  3.87 |            3 1.08 |        4 1.12
+nahuatl_cantares_chimalpahin                                 8324  8317 |     40.4    25.5    42.3    44.4 |    16.6%  3.50 |            7 2.12 |        6 2.32
+navarro_aragonese_cronica_eugui                             20000 19748 |     37.7    25.0    42.5    45.5 |    13.1%  2.88 |           10 3.02 |       12 3.12
+navarro_fuero_general_navarra                               20000 19915 |     36.7    24.0    44.4    46.6 |    17.3%  2.83 |            8 2.74 |       11 3.32
+northitalian_bolognese_mattiolo_cronaca                     20000 19948 |     34.7    29.3    38.3    43.5 |    30.2%  2.75 |            8 2.81 |        9 2.57
+northitalian_genovese_boezio_questioim                      20000 19948 |     35.2    29.9    42.1    45.2 |    28.7%  2.47 |           12 3.31 |       11 2.80
+northitalian_genovese_compendio_biblico                     20000 20000 |     36.7    29.5    43.7    46.3 |    30.6%  2.28 |           10 2.74 |        9 2.65
+northitalian_genovese_prose_religiose_sec14                 10947 10921 |     37.8    36.4    46.0    49.7 |    31.7%  2.28 |           13 3.03 |        9 2.99
+northitalian_genovese_studj_liguri_documenti_passione_cron  17353 17206 |     36.8    34.6    44.4    48.2 |    21.0%  2.56 |            9 2.49 |        7 2.41
+northitalian_piedmontese_alione_farse_astigiano             20000 19962 |     35.4    30.3    44.3    46.7 |    30.8%  2.38 |           12 3.15 |       11 3.27
+northitalian_ricettario_galante_bologna_1500_1520           17350 17342 |     37.5    28.8    45.2    48.0 |    28.3%  2.77 |            9 2.85 |       11 3.13
+occitan_flamenca                                            20000 19987 |     36.8    39.8    45.6    48.2 |    21.9%  2.44 |           11 2.64 |       13 3.32
+occitan_glossa_al_pater                                     10970 10970 |     35.7    28.6    42.4    45.3 |    27.1%  2.39 |            7 2.34 |       10 2.93
+occitan_legenda_aurea_tausend                               20000 19955 |     36.0    32.2    44.4    47.8 |    25.9%  2.48 |           10 2.67 |       10 3.01
+occitan_lettera_ippocrate_cesare_princeton                   6699  6688 |     37.3    37.3    44.4    46.9 |    36.3%  2.15 |            8 2.42 |       11 3.12
+occitan_leys_damors                                         20000 19648 |     37.8    35.7    41.2    44.8 |    28.4%  2.53 |            9 2.88 |       11 3.16
+occitan_matfre_ermengau_breviari_damor                      20000 19869 |     35.3    36.0    41.2    44.9 |    28.6%  2.45 |            8 2.45 |       14 3.33
+occitan_nouveau_testament_lyon                              20000 19985 |     38.6    40.2    46.9    49.6 |    29.7%  2.46 |           10 2.54 |       11 2.97
+occitan_perellos_viatge_purgatori                           12968 12946 |     36.6    35.1    44.6    48.3 |    30.8%  2.45 |           11 3.21 |       10 2.45
+occitan_petit_thalamus_montpellier_annals_statutes          20000 19831 |     34.0    34.9    38.3    43.2 |    23.3%  2.68 |            7 2.72 |       12 3.12
+occitan_ricettari_auch                                       9445  9437 |     37.2    34.2    46.0    50.0 |    23.1%  2.38 |            6 1.61 |       10 2.81
+occitan_ricettari_chantilly                                  6787  6765 |     36.8    34.9    45.8    48.5 |    33.2%  2.25 |           10 2.80 |       11 2.42
+occitan_ricettario_princeton                                 9697  9688 |     36.9    34.2    47.4    48.5 |    27.7%  2.31 |            5 2.05 |        9 2.89
+occitan_thesaur_de_pauvres                                  16506 16400 |     37.9    31.3    44.2    46.6 |    21.8%  2.56 |            7 2.30 |        9 2.59
+occitan_thesaur_de_pauvres_appendice                         5510  5483 |     35.6    31.0    42.6    44.9 |    19.8%  2.59 |            7 2.24 |        8 2.20
+occitan_vertutz_de_las_herbas_auch                           8129  8125 |     35.2    36.0    44.3    47.0 |    32.5%  2.35 |           11 3.19 |        9 2.47
+occitan_vertutz_de_las_herbas_chantilly_prose                5805  5787 |     37.7    37.2    46.0    49.3 |    24.7%  2.38 |            8 2.22 |       10 3.03
+occitan_vertutz_de_las_herbas_chantilly_verse                6939  6915 |     34.0    33.2    41.4    43.3 |    32.4%  2.22 |            9 2.70 |        9 2.91
+occitan_vida_sancta_flor                                    15372 15362 |     37.1    32.5    44.3    47.0 |    17.8%  2.68 |            7 2.12 |       13 3.53
+ocs_codex_marianus                                          20000 12864 |     35.1    15.5    39.1    45.8 |    20.2%  2.63 |           13 3.18 |        9 2.67
+ocs_codex_suprasliensis                                     20000 11652 |     36.2    24.7    42.7    46.2 |    33.1%  2.58 |           12 2.17 |       10 2.72
+ocs_psalterium_sinaiticum                                   20000 13585 |     36.0    32.0    42.8    47.1 |    32.1%  2.29 |           11 2.94 |       11 3.06
+oldczech_bechynka_sbornik_traktatu                          20000 19992 |     34.7    23.4    38.6    43.1 |    19.4%  3.06 |           10 2.41 |       12 3.06
+oldczech_belial                                             20000 19991 |     33.4    24.5    37.5    41.3 |    22.8%  2.77 |           11 2.41 |       10 2.98
+oldczech_benes_z_horovic_twingerova_kronika                 20000 19978 |     36.7    29.4    42.8    47.0 |    20.5%  2.75 |            7 1.47 |       16 3.22
+oldczech_bible_drazdanska_jan                               15805 15805 |     36.0    34.6    44.4    47.4 |    22.1%  2.66 |           11 2.06 |       12 3.23
+oldczech_bible_drazdanska_lukas                             20000 19999 |     33.5    28.8    39.2    44.6 |    25.7%  2.57 |            9 2.08 |       10 3.20
+oldczech_bible_kladrubska_pentateuch                        20000 19930 |     36.3    26.8    42.6    46.8 |    20.2%  2.64 |           10 2.09 |       12 2.83
+oldczech_bible_mikulovska_marek                             12109 12100 |     35.4    27.6    42.7    45.3 |    23.3%  2.70 |            8 2.20 |       12 3.16
+oldczech_bible_olomoucka_jan                                16039 16037 |     35.6    30.1    43.7    47.2 |    26.0%  2.52 |            8 2.63 |       12 3.10
+oldczech_bible_olomoucka_lukas                              20000 19999 |     34.2    27.2    40.8    44.2 |    27.0%  2.49 |           10 2.24 |       11 3.25
+oldczech_cerny_spis_o_nemocech_mornich                       8064  8060 |     31.1    21.8    33.4    40.8 |    18.2%  2.91 |            9 2.81 |        9 2.41
+oldczech_ctenie_nikodemovo                                  14173 14170 |     35.2    25.7    42.0    44.5 |    23.1%  2.76 |           14 2.91 |        9 2.98
+oldczech_gesta_romanorum                                    20000 19990 |     34.9    19.5    40.7    45.3 |    15.7%  2.88 |           10 2.44 |       10 3.00
+oldczech_herbar_se_zdravovedou                              16231 16207 |     36.5    38.2    44.0    48.4 |    22.3%  2.85 |            8 1.91 |        8 2.21
+oldczech_hus_dcerka                                          8606  8606 |     35.2    22.5    39.6    45.0 |    20.5%  2.66 |           10 2.18 |       13 3.50
+oldczech_hus_o_sesti_bludiech                                9108  9105 |     35.0    29.0    41.2    45.6 |    16.2%  3.02 |           11 2.19 |        9 3.11
+oldczech_hus_svatecni_postila                               20000 19998 |     35.4    27.7    40.3    44.1 |    18.3%  2.85 |           11 2.47 |        9 2.88
+oldczech_hvezdarstvi_krale_jana                             20000 19979 |     36.7    25.2    43.2    45.8 |    16.5%  2.96 |            7 1.84 |       10 2.92
+oldczech_jadro_lekarske_1518                                20000 19992 |     37.1    30.8    43.6    47.5 |    21.1%  2.72 |            8 1.97 |        8 2.44
+oldczech_kabatnik_cesta_z_cech_do_jeruzaleme                17257 17255 |     36.0    25.1    42.1    46.0 |    19.4%  2.75 |            9 2.47 |       13 3.11
+oldczech_kazani_dzikovska                                   20000 19990 |     36.0    25.1    40.4    46.8 |    16.0%  2.86 |           11 2.30 |       13 2.78
+oldczech_knihy_lekarske_1502                                20000 19989 |     37.0    27.2    44.1    47.2 |    22.0%  2.74 |            9 2.01 |        8 2.43
+oldczech_kronika_trojanska                                  20000 19975 |     32.0    30.4    36.6    39.9 |    20.6%  2.88 |           10 2.61 |       11 3.12
+oldczech_lekarsky_sbornik_knizni                            20000 19987 |     36.4    34.1    44.7    47.7 |    21.4%  2.73 |           10 1.84 |        8 2.52
+oldczech_lekarstvi_neznameho_frantiska_1498                  5076  5073 |     36.3    29.1    41.6    44.9 |    24.8%  2.55 |            8 2.05 |        9 2.94
+oldczech_lekarstvi_neznameho_frantiska_knm                  14088 14034 |     35.8    26.0    40.6    44.6 |    19.5%  2.72 |            9 2.19 |        9 2.83
+oldczech_lekarstvi_neznameho_frantiska_pol_15st             18167 18144 |     37.6    24.1    42.1    45.7 |    19.8%  2.87 |            9 2.11 |        9 2.65
+oldczech_lucidar                                             7107  7088 |     37.0    29.2    44.0    45.8 |    19.0%  2.60 |            9 2.24 |        9 2.80
+oldczech_mandeville_cestopis                                20000 19978 |     37.0    29.0    41.5    44.3 |    21.3%  2.79 |            8 2.10 |        8 2.65
+oldczech_neubersky_sbornik                                  20000 19995 |     34.5    25.7    42.2    46.5 |    21.2%  2.56 |           13 3.00 |       10 3.12
+oldczech_olomoucke_povidky                                  15363 15363 |     34.9    24.9    42.2    47.5 |    17.2%  2.92 |           10 1.89 |       12 3.08
+oldczech_pasional_klementinsky_mladsi                       18300 18291 |     36.1    24.9    41.3    45.1 |    15.0%  3.04 |           11 2.38 |       10 2.80
+oldczech_pasional_knihy_o_zivotech_svatych                  20000 19992 |     34.2    20.2    39.5    43.2 |    16.9%  2.94 |           10 2.49 |       11 3.14
+oldczech_povidka_o_alexandru_velikem                        20000 19961 |     33.0    26.6    37.6    43.1 |    19.2%  2.93 |           10 2.37 |       11 3.09
+oldczech_povidka_o_bruncvikovi                               5149  5149 |     34.2    29.7    40.4    44.2 |    21.5%  2.62 |           16 2.77 |       12 3.00
+oldczech_proroci_rozmbersti                                 20000 20000 |     36.7    25.5    43.0    45.9 |    21.2%  2.79 |           11 2.38 |        9 2.78
+oldczech_pulkava_kronika_kralu_ceskych                      20000 19993 |     34.9    18.4    39.5    43.3 |    16.0%  2.91 |            7 2.07 |       10 3.12
+oldczech_pulkava_neubersky_rukopis                          20000 19992 |     33.9    22.7    40.3    43.1 |    19.8%  2.83 |            9 2.49 |       12 3.31
+oldczech_rhazes_ranne_lekarstvi                             20000 19922 |     34.5    22.4    38.2    44.3 |    21.7%  2.73 |           10 2.28 |       13 3.27
+oldczech_rosslin_zprava_zenam_tehotnym                       8745  8734 |     34.6    22.1    40.8    46.6 |    17.2%  3.02 |            9 2.05 |       11 3.30
+oldczech_snar_vavrince_mikulov                              20000 19999 |     37.2    35.4    43.5    47.7 |    18.3%  2.94 |            9 2.44 |       12 2.99
+oldczech_snar_vavrince_stockholm                            16686 16673 |     37.9    37.8    43.7    47.7 |    18.9%  2.92 |           10 2.41 |       12 3.15
+oldczech_soud_astarotuv                                      5099  5098 |     37.4    24.3    43.1    47.2 |    16.4%  3.06 |           11 2.16 |        9 2.54
+oldczech_spis_o_moci_a_o_pulsu                               5694  5694 |     37.2    28.1    42.3    44.7 |    25.0%  2.64 |            8 2.31 |        9 2.85
+oldczech_stare_letopisy_ceske_a                              6085  6078 |     32.0    26.9    37.9    42.4 |    28.3%  2.69 |           11 2.48 |       12 3.14
+oldczech_stare_letopisy_ceske_v                              7072  7061 |     33.5    26.8    39.7    45.0 |    27.5%  2.70 |           11 2.95 |        9 2.72
+oldczech_stitny_reci_nedelni_a                              20000 19998 |     37.7    26.0    44.4    46.8 |    19.6%  2.89 |            9 2.13 |       11 3.34
+oldczech_stitny_stitensky_sbornik                           20000 19996 |     34.4    27.6    40.3    46.3 |    17.8%  2.78 |           13 2.47 |       16 3.60
+oldczech_tkadlecek                                          19395 19390 |     37.6    33.9    45.6    48.4 |    18.5%  2.77 |           14 2.68 |       14 3.12
+oldczech_umuceni_stockholmske                                5212  5212 |     34.0    19.9    39.0    44.1 |    14.0%  2.87 |           12 2.56 |       11 2.95
+oldczech_zenske_lekarstvi_sbirka_pojednani                  20000 19981 |     34.9    22.5    41.3    45.3 |    19.4%  2.84 |            9 2.18 |       10 2.69
+oldczech_zivot_josefuv                                       8530  8530 |     35.0    23.6    38.8    43.0 |    19.1%  2.80 |           10 2.29 |       11 2.69
+oldczech_zivot_krista_pana_a                                18888 18887 |     33.5    22.9    37.8    41.6 |    18.4%  2.79 |           15 2.68 |       13 3.62
+oldczech_zivoty_svatych_otcu                                19981 19981 |     33.4    23.6    38.4    44.5 |    22.4%  2.69 |           11 2.56 |       14 3.34
+oldenglish_apollonius_chronicle_orosius                     12205 12066 |     38.0    28.2    42.8    49.1 |    18.8%  2.81 |           13 3.30 |       12 3.08
+oldenglish_gospels_aelfric                                  14594 14524 |     36.6    25.5    43.5    49.2 |    15.6%  2.78 |           15 3.36 |       11 2.95
+oldnorse_brennu_njals_saga                                  20000 20000 |     36.5    17.3    43.3    47.5 |     9.3%  3.08 |           11 2.76 |       10 2.88
+pali_milindapanha                                           20000 19764 |     35.3    10.5    37.5    42.2 |    13.1%  3.99 |           12 2.43 |        9 2.25
+pali_visuddhimagga                                          20000 19508 |     34.4     6.3    32.3    38.3 |     6.2%  4.94 |            9 2.94 |        8 2.19
+persian_abu_maali_kalila_dimna                              20000 17836 |     35.5    34.4    43.6    47.6 |    33.0%  2.11 |            5 2.43 |       11 3.27
+persian_hujwiri_kashf_mahjub                                20000 17853 |     36.3    32.4    45.9    49.1 |    26.3%  2.21 |            8 2.87 |       13 2.79
+persian_ibn_ilyas_kifaya_mansuri                            20000 17281 |     37.9    36.2    45.2    49.1 |    27.3%  2.10 |            6 1.89 |        6 2.30
+persian_madkhal_ahkam_nujum                                 20000 17628 |     38.2    33.1    44.8    49.1 |    26.7%  2.26 |            6 1.90 |        9 2.48
+persian_najjar_qazwini_yawaqit_ulum                         20000 17372 |     38.2    37.0    45.8    49.2 |    15.8%  2.47 |            9 2.06 |       11 3.00
+persian_nizam_mulk_siyar_muluk                              20000 18513 |     35.5    34.5    43.1    47.0 |    20.7%  2.43 |           15 3.60 |       14 3.88
+persian_nizami_arudi_chahar_maqala                          20000 17791 |     37.7    41.4    46.5    49.3 |    26.9%  2.28 |            8 2.80 |       11 3.11
+persian_tusi_ajaib_nama                                     20000 18392 |     38.8    42.1    46.6    49.1 |    29.3%  2.13 |            8 2.68 |       15 3.40
+piedmontese_sermoni_subalpini_sec12                          5290  5278 |     36.5    37.9    44.9    46.4 |    30.0%  2.41 |           10 2.90 |       13 3.28
+polish_biblia_krolowej_zofii                                20000 19814 |     35.0    36.1    39.5    46.0 |    21.8%  2.90 |           12 2.92 |       12 2.62
+portuguese_duarte_leal_conselheiro_ensinanca                20000 19852 |     37.9    32.2    43.8    46.5 |    22.3%  2.99 |           10 2.83 |       13 3.13
+portuguese_galvao_cronica_afonso_henriques                  20000 19979 |     35.5    26.8    42.9    45.3 |    28.6%  2.60 |            8 2.76 |       11 2.85
+portuguese_livro_marco_paulo_1502                           20000 19740 |     35.5    21.9    42.1    45.9 |    19.6%  2.92 |           10 2.46 |       11 3.02
+portuguese_livro_montaria_joao_i                            20000 19966 |     39.2    32.5    47.2    49.0 |    21.6%  2.73 |           11 2.81 |        9 2.63
+portuguese_lopes_cronica_fernando                           20000 19962 |     38.9    36.3    46.2    49.8 |    20.9%  2.73 |            2 1.32 |        9 2.87
+portuguese_lopes_cronica_joao_i_parte1                      20000 19980 |     35.9    26.4    43.0    46.3 |    22.8%  2.77 |            6 2.07 |       13 3.29
+portuguese_lopes_cronica_joao_i_parte2                      20000 19941 |     38.8    35.4    44.5    46.5 |    20.3%  2.84 |            6 2.12 |       13 2.93
+portuguese_lopes_cronica_pedro_i                            20000 19992 |     38.1    27.7    43.9    46.8 |    21.1%  2.77 |            5 2.01 |       14 3.19
+portuguese_pina_cronica_afonso_ii                           12180 12139 |     36.1    25.3    43.2    45.5 |    18.4%  2.91 |            7 2.03 |        9 2.48
+portuguese_pina_cronica_afonso_iii                          14469 14441 |     37.8    26.6    44.5    48.1 |    21.6%  2.91 |            8 2.23 |       10 2.72
+portuguese_pina_cronica_afonso_v                            20000 19977 |     38.4    34.6    45.1    47.3 |    31.1%  2.68 |            7 2.68 |       11 2.70
+portuguese_pina_cronica_dinis_i                             20000 19990 |     37.3    26.7    43.0    46.7 |    20.7%  2.90 |            4 1.87 |       10 2.66
+portuguese_pina_cronica_sancho_ii                            8594  8586 |     37.5    28.2    44.0    47.3 |    20.8%  2.76 |            4 1.75 |       10 2.68
+portuguese_zurara_cronica_tomada_ceuta                      20000 19898 |     38.8    29.4    45.6    48.0 |    19.9%  2.99 |           14 3.06 |       10 2.76
+quechua_bible_nt_quichua                                    20000 19998 |     38.2     3.9    43.4    45.7 |     1.1%  4.27 |            3 1.10 |        7 1.97
+romani_bible_nt_kalderash                                   20000 19778 |     39.1    28.6    44.8    46.4 |    27.9%  2.61 |           10 2.87 |        9 2.71
+romansh_chiampel_psalter_1562                               20000 19216 |     35.7    33.8    41.8    44.5 |    18.9%  2.73 |           12 3.31 |       12 3.14
+romansh_ulrich_engadin_16c_travers_joseph_tobia_bifrun      20000 19831 |     36.4    43.3    44.1    46.8 |    22.9%  2.60 |           18 3.85 |       10 3.40
+sanskrit_caraka_ayurvedadipika                              20000 19453 |     35.9     4.4    33.8    37.8 |     4.0%  5.86 |            6 1.83 |        6 1.29
+sanskrit_pancatantra                                        20000 19442 |     38.6     3.8    40.2    47.3 |     4.5%  4.47 |            7 1.71 |        6 1.10
+sanskrit_vagbhata_astangahrdaya                             20000 19233 |     32.4     8.5    29.0    35.5 |     7.9%  5.09 |            9 2.39 |       10 1.90
+sardinian_carta_de_logu_1392                                20000 19918 |     34.9    31.2    37.2    40.7 |    21.8%  2.83 |            4 2.41 |        7 2.63
+sicilian_cronache_minori_sec_xiii_xv                         7871  7851 |     37.7    36.3    44.4    47.0 |    29.7%  2.64 |            7 2.39 |        8 2.80
+sicilian_rebellamentu_di_sichilia                           11992 11989 |     36.8    32.2    43.8    48.1 |    25.8%  2.69 |           10 2.58 |        7 2.53
+sicilian_simone_da_lentini_conquesta_di_sicilia             20000 19899 |     36.1    22.7    40.5    43.3 |    26.7%  2.69 |            8 2.77 |       10 2.83
+swahili_bible_nt                                            20000 19536 |     37.5     9.4    41.3    48.7 |    10.5%  3.26 |            7 2.41 |        7 2.24
+syriac_peshitta_new_testament                               20000 20000 |     32.7    32.9    40.3    44.7 |    11.7%  2.62 |           12 3.13 |       15 3.61
+tagalog_bible_nt_1905                                       20000 19970 |     43.8    17.3    52.5    54.2 |    13.4%  2.95 |            4 1.19 |        3 1.19
+tamil_nalayira_divya_prabandham                             20000 20000 |     37.0     4.7    30.2    34.2 |     0.3%  7.58 |           14 3.18 |       18 3.43
+tamil_tirukkural                                             9552  9552 |     36.3     1.2    39.8    44.8 |     0.6%  5.03 |           10 2.05 |        8 1.76
+tamil_tiruvacakam                                           17621 17621 |     37.3     6.2    35.0    37.4 |     0.9%  5.33 |           13 2.90 |       16 3.63
+telugu_bible_nt_romanized                                   20000 19979 |     35.9     3.9    32.5    37.4 |     2.5%  5.15 |            6 1.78 |        5 1.11
+tibetan_kangyur_vinaya_vol1                                 20000 19991 |     37.2    26.0    47.1    48.5 |    16.4%  2.26 |           13 3.08 |       20 4.11
+tibetan_tengyur_medicine_vol198                             20000 19988 |     35.8    26.5    46.3    49.2 |    20.6%  2.13 |           15 4.14 |       15 3.21
+tibetan_tengyur_medicine_vol199                             20000 19977 |     39.0    30.0    49.7    51.9 |    19.4%  2.28 |           15 3.91 |       11 3.17
+turkish_dede_korkut_dresden                                 20000 19999 |     33.4    15.6    36.3    42.0 |     4.7%  3.19 |           16 3.85 |       15 3.53
+turkish_dede_korkut_vatican                                 17550 17547 |     30.9    19.7    32.6    38.3 |     4.6%  3.24 |           14 3.52 |       18 4.02
+turkish_yunus_emre_ilahiler                                  5139  5138 |     34.6    20.1    36.9    41.0 |     7.1%  3.21 |           13 3.23 |       20 3.77
+venetian_barbaro_giornale_assedio_costantinopoli            20000 20000 |     36.9    26.5    43.8    47.8 |    25.1%  2.57 |            9 2.84 |       11 3.09
+venetian_legenda_santo_stady                                20000 20000 |     36.8    31.7    44.4    48.0 |    23.7%  2.61 |           12 3.01 |        7 2.54
+venetian_lio_mazor_atti_podesta_1312                         7926  7921 |     36.3    38.3    43.9    46.7 |    25.8%  2.35 |            7 2.32 |       10 3.07
+venetian_mariegole                                           6624  6615 |     37.3    38.6    44.0    48.5 |    19.8%  2.78 |           10 3.01 |       11 2.71
+venetian_milione_versione_veneta_padova                     20000 20000 |     36.5    39.1    43.0    47.1 |    25.9%  2.61 |            9 2.42 |       13 2.97
+venetian_navigatio_brendani                                 20000 20000 |     35.8    32.8    43.6    45.7 |    25.3%  2.41 |            9 2.51 |       11 2.68
+venetian_tristano_veneto                                    20000 19953 |     37.5    28.4    43.1    45.8 |    20.4%  2.61 |            9 2.44 |       11 3.15
+venetian_ulrich_trattati_religiosi_esempi                   20000 19980 |     35.5    38.9    43.7    47.2 |    28.9%  2.43 |            7 2.29 |       12 3.37
+vietnamese_bible_nt_1934                                    20000 19232 |     41.9    16.6    48.3    51.2 |     5.4%  2.98 |           10 2.92 |       11 2.57
+vietnamese_luc_van_tien                                     14572 13849 |     35.8    15.3    42.7    45.8 |     7.6%  3.08 |           22 4.26 |       12 3.24
+vietnamese_truyen_kieu                                      20000 19135 |     39.1    23.4    46.9    50.7 |     7.4%  2.94 |           22 4.24 |       15 3.47
+welsh_brut_y_tywysogion_red_book                            20000 19993 |     37.1    33.5    42.6    45.9 |    33.3%  2.58 |            5 1.63 |        9 2.68
+welsh_mabinogion_edwards_modern_spelling                    20000 20000 |     37.9    32.8    46.1    48.0 |    32.3%  2.53 |           10 2.49 |       10 2.97
+welsh_mabinogion_red_book                                   20000 19999 |     36.4    32.0    42.9    45.9 |    36.9%  2.37 |            8 2.11 |        8 2.58
+welsh_meddyginiaethau_red_book                              10262 10260 |     36.6    37.4    43.9    48.4 |    36.4%  2.36 |            8 1.96 |        7 2.55
+xhosa_bible_nt                                              20000 19049 |     28.8     4.8    30.2    35.1 |     5.4%  3.84 |           10 1.77 |       11 2.31
+yoruba_bible_nt                                             20000 19666 |     34.4    28.4    39.5    45.1 |    17.2%  2.64 |           12 3.09 |       12 3.12
+zulu_bible_nt                                               20000 19084 |     30.1     1.5    29.3    35.4 |     0.9%  4.09 |            7 1.93 |       11 2.73

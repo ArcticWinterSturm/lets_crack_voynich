@@ -1,0 +1,10 @@
+| copy of the row | item before | item with o and a tall sign | starts the text gives after that end before a tall sign |
+|---|---|---|---|
+| 1 | sos | okey | after -s (121 pairs): o 51%, y 26%, qo 16% |
+| 2 | daiir | otey | after -r (941 pairs): o 58%, qo 18%, y 15% |
+| 3 | r | okeey | after -r (941 pairs): o 58%, qo 18%, y 15% |
+| 4 | dydas | o k | after -s (121 pairs): o 51%, y 26%, qo 16% |
+
+items of ring 1 dealt anew among their places, 5000 deals: every copy has an item with o and a tall sign between 170 and y in 45 deals; every copy has one right after an item ending in s or r in 0 deals
+
+picture f57v_spoj_ctyrikrat.jpg

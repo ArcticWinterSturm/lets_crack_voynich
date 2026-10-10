@@ -1,0 +1,84 @@
+
+################ reading 'ours'
+   ring3: daiin otey ofchey shes [o] [d] okeeod [l] [o] lkeeol dkedar [yf] aros [s] [y] chedaiin [k] eeety [x] deeodal [vo] tchor [sh] kedar dal [172] daiin aiin otal daro [v]
+   ring1: [v] saly soeos [vs] [ar] okees [o] [d] soefchees [l] [m] sos okey defo [f] [o] rkedam [sh] ofol sar ddal yty [s] [y] daiir otey dshdy dkals oty pchchy [a] [r] opaiin dal karody [v] [r] okeey daram qokar okal okal [d] [o] [l] shkeal dydas [o] [k] sher saiin
+
+   times in the book counted 'written'
+      between  n  9  median    0.0  nowhere else  6 ( 67%)  at most five  6
+      after    n 12  median    4.0  nowhere else  3 ( 25%)  at most five  7
+      before   n 12  median    0.5  nowhere else  6 ( 50%)  at most five  7
+      apart    n 15  median   64.0  nowhere else  2 ( 13%)  at most five  4
+      runs of 1 words: n  9  median    0.0  nowhere else  6 ( 67%)  at most five  6
+      runs of 2 words: n 10  median    1.0  nowhere else  5 ( 50%)  at most five  8
+      runs of 3 words: n  6  median    9.5  nowhere else  1 ( 17%)  at most five  3
+      runs of 4 words: n 12  median   40.0  nowhere else  3 ( 25%)  at most five  4
+      runs of 5 words: n  5  median  154.0  nowhere else  0 (  0%)  at most five  0
+      runs of 6 words: n  6  median   13.5  nowhere else  2 ( 33%)  at most five  3
+      mean rank: after only minus touching none                      rings  -5.63   deals as low in  14.6%, as high in  85.4%
+      mean rank: before only minus touching none                     rings -10.55   deals as low in   2.2%, as high in  97.8%
+      mean rank: between two groups minus touching none              rings -15.58   deals as low in   0.3%, as high in  99.7%
+      mean rank: after only minus before only                        rings  +4.92   deals as low in  80.6%, as high in  19.4%
+      mean rank: runs of at most 2 words minus longer runs           rings -11.46   deals as low in   0.2%, as high in  99.8%
+      runs longer than 2: first word minus inner words               rings  +1.18   deals as low in  58.0%, as high in  42.0%
+      runs longer than 2: last word minus inner words                rings -11.25   deals as low in   3.4%, as high in  96.6%
+
+   times in the book counted 'both'
+      between  n  9  median    0.0  nowhere else  5 ( 56%)  at most five  6
+      after    n 12  median    4.0  nowhere else  1 (  8%)  at most five  7
+      before   n 12  median    1.0  nowhere else  5 ( 42%)  at most five  7
+      apart    n 15  median  124.0  nowhere else  2 ( 13%)  at most five  2
+      runs of 1 words: n  9  median    0.0  nowhere else  5 ( 56%)  at most five  6
+      runs of 2 words: n 10  median    3.0  nowhere else  4 ( 40%)  at most five  8
+      runs of 3 words: n  6  median   13.0  nowhere else  1 ( 17%)  at most five  3
+      runs of 4 words: n 12  median   70.0  nowhere else  2 ( 17%)  at most five  3
+      runs of 5 words: n  5  median  291.0  nowhere else  0 (  0%)  at most five  0
+      runs of 6 words: n  6  median   68.0  nowhere else  1 ( 17%)  at most five  2
+      mean rank: after only minus touching none                      rings  -4.36   deals as low in  20.9%, as high in  79.1%
+      mean rank: before only minus touching none                     rings -11.19   deals as low in   1.9%, as high in  98.1%
+      mean rank: between two groups minus touching none              rings -16.07   deals as low in   0.2%, as high in  99.8%
+      mean rank: after only minus before only                        rings  +6.83   deals as low in  88.4%, as high in  11.6%
+      mean rank: runs of at most 2 words minus longer runs           rings -12.54   deals as low in   0.1%, as high in  99.9%
+      runs longer than 2: first word minus inner words               rings  +2.81   deals as low in  67.2%, as high in  32.8%
+      runs longer than 2: last word minus inner words                rings -10.83   deals as low in   4.3%, as high in  95.7%
+
+################ reading 'ZL'
+   ring3: daiin otey ofchey shes [o] [d] okeeod [l] [o] lkeeol dkedar yf aros [s] [y] chedaiin [k] eeety [x] deeodal vo tchor [ch] kedar dal [?] daiin aiin otal daro [v]
+   ring1: [v] sal [y] soeos vs ar okees [o] [d] soefchees [l] [g] sos okey defo [f] [o] rkedam [sh] ofol sar ddal yty [s] [y] daiir otey dshdy dkals oty pchchy [a] [r] opaiin dal karody [v] [r] okeey daram qokar okal okal [d] [o] [l] shkeal dy das [o] [k] sher [s] aiin
+
+   times in the book counted 'written'
+      between  n  8  median    0.0  nowhere else  5 ( 62%)  at most five  5
+      after    n 12  median    3.5  nowhere else  4 ( 33%)  at most five  7
+      before   n 12  median    8.0  nowhere else  4 ( 33%)  at most five  6
+      apart    n 21  median   58.0  nowhere else  6 ( 29%)  at most five  8
+      runs of 1 words: n  8  median    0.0  nowhere else  5 ( 62%)  at most five  5
+      runs of 2 words: n  2  median  121.5  nowhere else  0 (  0%)  at most five  1
+      runs of 3 words: n 12  median    3.5  nowhere else  4 ( 33%)  at most five  7
+      runs of 4 words: n 20  median    8.0  nowhere else  8 ( 40%)  at most five 10
+      runs of 5 words: n  5  median  154.0  nowhere else  0 (  0%)  at most five  0
+      runs of 6 words: n  6  median   13.5  nowhere else  2 ( 33%)  at most five  3
+      mean rank: after only minus touching none                      rings  -3.86   deals as low in  24.6%, as high in  75.4%
+      mean rank: before only minus touching none                     rings  -6.28   deals as low in  12.6%, as high in  87.4%
+      mean rank: between two groups minus touching none              rings  -9.55   deals as low in   6.0%, as high in  94.0%
+      mean rank: after only minus before only                        rings  +2.42   deals as low in  65.3%, as high in  35.0%
+      mean rank: runs of at most 2 words minus longer runs           rings  -3.76   deals as low in  23.9%, as high in  76.4%
+      runs longer than 2: first word minus inner words               rings  -3.56   deals as low in  26.9%, as high in  73.1%
+      runs longer than 2: last word minus inner words                rings  -8.28   deals as low in   7.3%, as high in  92.7%
+
+   times in the book counted 'both'
+      between  n  8  median    2.0  nowhere else  3 ( 38%)  at most five  5
+      after    n 12  median    4.0  nowhere else  3 ( 25%)  at most five  7
+      before   n 12  median   16.5  nowhere else  3 ( 25%)  at most five  6
+      apart    n 21  median  124.0  nowhere else  6 ( 29%)  at most five  6
+      runs of 1 words: n  8  median    2.0  nowhere else  3 ( 38%)  at most five  5
+      runs of 2 words: n  2  median  122.0  nowhere else  0 (  0%)  at most five  1
+      runs of 3 words: n 12  median    3.5  nowhere else  4 ( 33%)  at most five  7
+      runs of 4 words: n 20  median   32.0  nowhere else  7 ( 35%)  at most five  9
+      runs of 5 words: n  5  median  291.0  nowhere else  0 (  0%)  at most five  0
+      runs of 6 words: n  6  median   68.0  nowhere else  1 ( 17%)  at most five  2
+      mean rank: after only minus touching none                      rings  -2.41   deals as low in  33.8%, as high in  66.2%
+      mean rank: before only minus touching none                     rings  -6.12   deals as low in  13.6%, as high in  86.4%
+      mean rank: between two groups minus touching none              rings  -7.87   deals as low in  10.6%, as high in  89.4%
+      mean rank: after only minus before only                        rings  +3.71   deals as low in  71.8%, as high in  28.3%
+      mean rank: runs of at most 2 words minus longer runs           rings  -3.27   deals as low in  27.4%, as high in  72.9%
+      runs longer than 2: first word minus inner words               rings  -1.98   deals as low in  36.7%, as high in  63.3%
+      runs longer than 2: last word minus inner words                rings  -7.80   deals as low in   8.6%, as high in  91.4%

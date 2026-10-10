@@ -1,0 +1,117 @@
+
+########## level S: 427 rows of three held in two lines, 948 places; written to dvoji_list_start_off.tsv
+   maximal runs of 4 words or more (rows on more than 40 places left out): 8
+      4 words: chedy kedy l shedy
+           f77v.10    hand 2 sheet M3  place  7: chedy qokedy qol shedy
+           f111r.4    hand 3 sheet T6  place  6: chedy qokedy l shedy
+           differs: = | = | start | =
+      4 words: cheor chol aiin cthy
+           f3r.3      hand 1 sheet A3  place  2: qocheor chol daiin cthy
+           f15v.11    hand 1 sheet B2  place  3: cheor chol daiin cthy
+           differs: start | = | = | =
+      4 words: o l chedy kain
+           f75r.33    hand 2 sheet M1  place  4: qo l chedy qokain
+           f78r.18    hand 2 sheet M4  place  1: o l chedy qokain
+           differs: start | = | = | =
+      4 words: l shedy kedy keedy
+           f75v.47    hand 2 sheet M1  place  5: ol shedy qokedy qokeedy
+           f84r.22    hand 2 sheet M1  place  4: ol shedy qokedy qokeedy
+           differs: = | = | = | =
+      4 words: kaiin shedy keedy tedy
+           f77r.14    hand 2 sheet M3  place  5: qokaiin shedy qokeedy qotedy
+           f77r.27    hand 2 sheet M3  place  3: okaiin shedy qokeedy qotedy
+           differs: start | = | = | =
+      4 words: ar aiin al ar
+           f39v.9     hand 2 sheet E2  place  1: tar aiin dal ar
+           f105v.6    hand 3 sheet T3  place  4: dar aiin al dar
+           differs: start | = | start | start
+      4 words: tchy tchy ky aiin
+           f19r.1     hand 1 sheet C3  place  5: tchy qotchy qoky daiin
+           f19r.5     hand 1 sheet C3  place  1: otchy tchy qoky daiin
+           differs: start | start | = | =
+      4 words: l chedy l keey
+           f75v.44    hand 2 sheet M1  place  7: qol chedy qol keey
+           f78v.11    hand 2 sheet M4  place  1: qol chedy qol okeey
+           differs: = | = | = | start
+
+########## level strict: 1079 rows of three held in two lines, 3250 places; written to dvoji_list_strict.tsv
+   maximal runs of 5 words or more (rows on more than 40 places left out): 16
+      5 words: chey key lkey key key
+           f108r.32   hand 3 sheet T6  place  2: chedy qokey lkeedy otedy okedy
+           f111v.41   hand 3 sheet T6  place  3: chedy teeedy lkeey oteedy okedy
+           differs: = | start+e+d+kt | d | e | =
+      5 words: shey key chey key key
+           f82r.17    hand 2 sheet M3  place  1: dshedy qoteey chedy qokeeey qokedy
+           f84r.39    hand 2 sheet M1  place  2: sheedy qokedy chedy teedy qokeedy
+           differs: e | e+d+kt | = | start+e+d+kt | e
+      5 words: shey key key key chey
+           f77r.21    hand 2 sheet M3  place  2: shedy qokeedy qokedy qokeey chedy
+           f84r.15    hand 2 sheet M1  place  3: shedy qokedy qokeedy qokedy chedy
+           differs: = | e | e | e+d | =
+      5 words: key chey key key key
+           f108v.35   hand 3 sheet T6  place  5: qokeedy chey qokeey qokeedy oteedy
+           f111r.18   hand 3 sheet T6  place  5: qokeey chey teey qokeedy qokeedy
+           differs: d | = | start+kt | = | start+kt
+      5 words: key chey key key lkey
+           f82r.17    hand 2 sheet M3  place  2: qoteey chedy qokeeey qokedy lteedy
+           f103v.17   hand 3 sheet T1  place  1: qokeedy chedy qoteey oteedy lkedy
+           differs: d+kt | = | e+kt | start+e+kt | e+kt
+      5 words: shey key key key chey
+           f77r.21    hand 2 sheet M3  place  2: shedy qokeedy qokedy qokeey chedy
+           f84r.22    hand 2 sheet M1  place  5: shedy qokedy qokeedy qokeedy chedy
+           differs: = | e | e | d | =
+      5 words: key key chey key key
+           f111v.5    hand 3 sheet T6  place  4: otedy qokedy chedy qokeey qokeedy
+           f112v.16   hand 3 sheet T5  place  4: qoteedy qokey chedy qokeey qokeey
+           differs: start+e | d | = | = | d
+      5 words: key key key key chedal
+           f108r.42   hand 3 sheet T6  place  1: okeey qokeey qokeedy qokeey chedal
+           f108v.8    hand 3 sheet T6  place  3: oteedy qokeedy okeedy okeedy chedal
+           differs: d+kt | d | start | start+d | =
+      5 words: key key chey key key
+           f108v.38   hand 3 sheet T6  place  2: qokeedy qokeedy chey qokeedy qokedy
+           f112v.16   hand 3 sheet T5  place  4: qoteedy qokey chedy qokeey qokeey
+           differs: kt | e+d | d | d | e+d
+      5 words: ar shey key key key
+           f84r.15    hand 2 sheet M1  place  2: dar shedy qokedy qokeedy qokedy
+           f103r.17   hand 3 sheet T1  place  1: sar shey qokey keedy qokeey
+           differs: start | d | d | start | e+d
+      5 words: shey key key key key
+           f75r.42    hand 2 sheet M1  place  1: dshedy qokedy qokeedy qoteey qoteedy
+           f108v.8    hand 3 sheet T6  place  1: ysheedy okeedy oteedy qokeedy okeedy
+           differs: e | start+e | start+kt | d+kt | start+kt
+      5 words: shey key key key chey
+           f84r.15    hand 2 sheet M1  place  3: shedy qokedy qokeedy qokedy chedy
+           f84r.22    hand 2 sheet M1  place  5: shedy qokedy qokeedy qokeedy chedy
+           differs: = | = | = | e | =
+      5 words: shey key key chey key
+           f76v.13    hand 2 sheet M2  place  4: sheedy okeeedy qoteedy chedy qotedy
+           f112v.16   hand 3 sheet T5  place  3: sheey qoteedy qokey chedy qokeey
+           differs: d | start+e+kt | e+d+kt | = | e+d+kt
+      5 words: key key key ky y
+           f75r.41    hand 2 sheet M1  place  1: sokeedy qokeedy oteedy qoky dy
+           f75v.45    hand 2 sheet M1  place  8: qokeey qokeey otey qoky dy
+           differs: start+d | d | e+d | = | =
+      5 words: key lchey key key chey
+           f83r.25    hand 2 sheet M2  place  1: qokeedy qolchey qokeey qokedy chedy
+           f108r.45   hand 3 sheet T6  place  4: keey lchedy okeey qokedy chedy
+           differs: start+d | start+d | start | = | =
+      5 words: key key chey key key
+           f108v.38   hand 3 sheet T6  place  2: qokeedy qokeedy chey qokeedy qokedy
+           f111v.5    hand 3 sheet T6  place  4: otedy qokedy chedy qokeey qokeedy
+           differs: start+e+kt | e | d | d | e
+
+########## level loose: 1672 rows of three held in two lines, 5998 places; written to dvoji_list_loose.tsv
+   maximal runs of 6 words or more (rows on more than 40 places left out): 3
+      6 words: chey key key key chey kN
+           f84r.15    hand 2 sheet M1  place  3: shedy qokedy qokeedy qokedy chedy okain
+           f106v.43   hand 3 sheet T4  place  1: chedy okeey qokeedy okeey sheey qokaiin
+           differs: bench | start+e+d | = | start+e+d | e+d+bench | start+n
+      6 words: l chey kN chey ky kN
+           f79r.7     hand 2 sheet M5  place  5: ol cheey qokain chey qoty qokar
+           f80r.35    hand 2 sheet M5  place  6: qol shedy qokain shey qoty qokain
+           differs: start | e+d+bench | = | bench | = | n
+      6 words: kN chey key key key lchey
+           f79v.18    hand 2 sheet M5  place  1: qokain sheey qokeey teey oteey lcheey
+           f105r.8    hand 3 sheet T3  place  5: qokaiin chey qokeedy qokedy oteedy lchedy
+           differs: n | e+bench | d | start+e+d+kt | d | e+d

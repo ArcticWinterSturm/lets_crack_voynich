@@ -1,0 +1,52 @@
+########## 1. the glue: the start taken off against the start the seam table names
+   f66r.51              sair:s/?=first  shekey:-/-=bare  qokeedar:qo/qo=glue  okal:o/o=glue  okedy:o/-=noted  qokeedy:qo/qo=glue  qokal:qo/qo=glue  okedy:o/-=noted  qokshd:qo/qo=glue
+   ring 3, first half   daiin:d/?=unknown  otey:o/o=glue  ofchey:o/o=glue  shes:-/-=bare  okeeod:o/qo=noted  lkeeol:-/-=bare  dkedar:d/-=noted  aros:-/-=bare  chedaiin:-/-=bare  eeety:-/?=unknown
+   f66r.50              daiin:d/?=first  oteedy:o/o=glue  opchedy:o/o=glue  chap:-/-=bare  chefchy:-/-=bare  shddy:-/-=bare  ypches:y/o=noted  cholpchd:-/-=bare  okedals:o/qo=noted
+   ring 3, second half  deeodal:d/?=unknown  tchor:-/-=bare  kedar:-/o=missing  dal:d/-=noted  daiin:d/?=unknown  aiin:-/d=missing  otal:o/o=glue  daro:d/d=glue
+   ring 1               saly:s/?=unknown  soeos:s/d=noted  okees:o/o=glue  soefchees:s/?=unknown  sos:s/s=glue  okey:o/o=glue  defo:d/qo=noted  rkedam:-/-=bare  ofol:o/?=unknown  sar:s/d=noted  ddal:d/o=noted  yty:y/-=noted  daiir:d/d=glue  otey:o/o=glue  dshdy:d/-=noted  dkals:d/qo=noted  oty:o/o=glue  pchchy:-/o=missing  opaiin:o/o=glue  dal:d/d=glue  karody:-/-=bare  okeey:o/o=glue  daram:d/d=glue  qokar:qo/o=noted  okal:o/o=glue  okal:o/-=noted  shkeal:-/-=bare  dydas:d/d=glue  sher:-/-=bare  saiin:s/-=noted
+   f86v5.7              daiin:d/?=first  qoteedy:qo/o=noted  opchey:o/o=glue  qopor:qo/o=noted  otol:o/o=glue  kshdy:-/-=bare  qopcheey:qo/o=noted  shdar:-/-=bare  fchcfhy:-/o=missing
+   all 75 words: {'first': 3, 'bare': 16, 'glue': 25, 'noted': 20, 'unknown': 7, 'missing': 4}
+   a start is taken off 54 words; the table names that start at 25 of them; taken off against the table 20, left bare against the table 4, with no cell or nothing before 10
+   marks among the items of rings 1 and 3: 34; the reading leaves all of them out; the paragraph letter p is taken off 2 first words
+
+########## 2. tables from 19 rests in a row anywhere in the book (hands 1, 2 and 3), by their size, on the proposal's 56 unseen rests
+   entries of such a table: mean 15.5, from 8 to 24; the proposal's table has 18; tables with at least 18 entries: 22.6%
+    0 to 11 entries:   220 tables, unseen rests read whole mean 16.7, at least 39 in 0.0%
+   12 to 14 entries:  1258 tables, unseen rests read whole mean 20.4, at least 39 in 0.0%
+   15 to 17 entries:  1619 tables, unseen rests read whole mean 24.4, at least 39 in 0.2%
+   18 to 20 entries:   793 tables, unseen rests read whole mean 28.2, at least 39 in 4.7%
+   21 to 99 entries:   110 tables, unseen rests read whole mean 34.2, at least 39 in 28.2%
+
+########## 3. part against part: table from all rests of the part in the row, rests of the part in the column read whole
+   table from           entries |        f66r.51 ring 3, first         f66r.50 ring 3, second         ring 1        f86v5.7
+   f66r.51                   11 |          9 / 9         3 / 10          2 / 9          3 / 8        13 / 30          3 / 9
+   ring 3, first half        14 |          2 / 9        10 / 10          4 / 9          3 / 8        11 / 30          5 / 9
+   f66r.50                   14 |          6 / 9         6 / 10          9 / 9          4 / 8        16 / 30          5 / 9
+   ring 3, second half       10 |          4 / 9         3 / 10          1 / 9          8 / 8         7 / 30          1 / 9
+   ring 1                    23 |          8 / 9         8 / 10          8 / 9          6 / 8        30 / 30          6 / 9
+   f86v5.7                   15 |          6 / 9         6 / 10          6 / 9          4 / 8        12 / 30          9 / 9
+
+########## 4. the run of e against the tail (rests of one unit, form 'clean', hands 1, 2 and 3)
+   y       4983  0:  46%  1:  27%  2:  25%  3:   2%
+   dy      3579  0:  15%  1:  59%  2:  25%  3:   1%
+   aiin    2514  0:  99%  1:   1%  2:   0%  3:   0%
+   ol      2004  0:  68%  1:  28%  2:   4%  3:   0%
+   ar      1623  0:  92%  1:   7%  2:   2%  3:   0%
+   al      1217  0:  93%  1:   6%  2:   1%  3:   0%
+   or      1172  0:  73%  1:  21%  2:   6%  3:   0%
+   ain     1117  0:  98%  1:   2%  2:   0%  3:   0%
+   l        965  0: 100%  1:   0%  2:   0%  3:   0%
+   o        873  0:  65%  1:  22%  2:  12%  3:   1%
+   ody      653  0:  43%  1:  43%  2:  13%  3:   1%
+   r        566  0:  99%  1:   1%  2:   0%  3:   0%
+   s        529  0:  67%  1:  11%  2:  16%  3:   6%
+   am       353  0:  94%  1:   4%  2:   2%  3:   0%
+   air      302  0: 100%  1:   0%  2:   0%  3:   0%
+   d        225  0:  46%  1:  31%  2:  21%  3:   1%
+   os       195  0:  43%  1:  42%  2:  13%  3:   3%
+
+########## 5. leaf f66r, text lines
+   294 rests, 405 units, 123 different pairs (head, tail); commonest: k.y 26  0.l 25  0.aiin 15  0.al 15  sh.dy 15  k.ody 14  ch.0 13  0.ar 11  ch.dy 11  sh.ol 11
+
+########## 6. my parser on signs against the pattern on the string
+   4467 different rests, 32548 in all; cut differently: 82 different, 102 in all: keshy 5  keeshy 5  keshey 4  shoshy 2  koshey 2  oshy 2  choshy 2  tedshedy 2  lkeshdy 2  keshdy 2  aroshy 2  keshedy 2

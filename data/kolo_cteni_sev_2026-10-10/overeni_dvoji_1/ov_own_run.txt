@@ -1,0 +1,104 @@
+(A) runs of three that cross a group of marks, over the joint of the rings, and with dairal
+   R1 across marks    saly soeos okees           = aly oeos kes         places  0 (vocabulary gives  0.00)  
+   R1 across marks    soeos okees soefchees      = oeos kes oepches     places  0 (vocabulary gives  0.00)  
+   R1 across marks    okees soefchees sos        = kes oepches os       places  0 (vocabulary gives  0.00)  
+   R1 across marks    soefchees sos okey         = oepches os key       places  0 (vocabulary gives  0.00)  
+   R1 across marks    okey defo rkedam           = key epo rkedam       places  0 (vocabulary gives  0.00)  
+   R1 across marks    defo rkedam ofol           = epo rkedam pol       places  0 (vocabulary gives  0.00)  
+   R1 across marks    rkedam ofol sar            = rkedam pol N         places  0 (vocabulary gives  0.00)  
+   R1 across marks    ddal yty daiir             = dal ky N             places  0 (vocabulary gives  0.03)  
+   R1 across marks    yty daiir otey             = ky N key             places  0 (vocabulary gives  2.10)  
+   R1 across marks    oty pchchy opaiin          = ky pchchy pN         places  0 (vocabulary gives  0.00)  
+   R1 across marks    pchchy opaiin dal          = pchchy pN al         places  0 (vocabulary gives  0.00)  
+   R1 across marks    dal karody okeey           = al kNoy key          places  0 (vocabulary gives  0.00)  
+   R1 across marks    karody okeey daram         = kNoy key Nam         places  0 (vocabulary gives  0.00)  
+   R1 across marks    okal okal shkeal           = kal kal chkeal       places  0 (vocabulary gives  0.00)  
+   R1 across marks    okal shkeal dydas          = kal chkeal ydas      places  0 (vocabulary gives  0.00)  
+   R1 across marks    shkeal dydas sher          = chkeal ydas cher     places  0 (vocabulary gives  0.00)  
+   R1 across marks    dydas sher saiin           = ydas cher N          places  0 (vocabulary gives  0.00)  
+   R3 across marks    ofchey shes okeeod         = pchey ches keod      places  0 (vocabulary gives  0.00)  
+   R3 across marks    shes okeeod lkeeol         = ches keod lkeol      places  0 (vocabulary gives  0.00)  
+   R3 across marks    okeeod lkeeol dkedar       = keod lkeol kedN      places  0 (vocabulary gives  0.00)  
+   R3 across marks    lkeeol dkedar aros         = lkeol kedN Nos       places  0 (vocabulary gives  0.00)  
+   R3 across marks    dkedar aros chedaiin       = kedN Nos chedN       places  0 (vocabulary gives  0.00)  
+   R3 across marks    aros chedaiin eeety        = Nos chedN eky        places  0 (vocabulary gives  0.00)  
+   R3 across marks    chedaiin eeety deeodal     = chedN eky eodal      places  0 (vocabulary gives  0.00)  
+   R3 across marks    eeety deeodal tchor        = eky eodal kchor      places  0 (vocabulary gives  0.00)  
+   R3 across marks    deeodal tchor kedar        = eodal kchor kedN     places  0 (vocabulary gives  0.00)  
+   R3 across marks    tchor kedar dal            = kchor kedN al        places  0 (vocabulary gives  0.00)  
+   R3 across marks    kedar dal daiin            = kedN al N            places  0 (vocabulary gives  0.12)  
+   R3 across marks    dal daiin aiin             = al N N               places  6 (vocabulary gives  3.64)  f33r.4 al aiiin saiin; f39v.9 dal ar ain; f69r.24 al dair dar; f76r.15 al ar aiin; f105v.6 al dar ar; f113v.2 al ar aiin
+   R4 across marks    aiin dar teodar            = N N keodN            places  0 (vocabulary gives  0.41)  
+   joint R1 > R3      sher saiin daiin           = cher N N             places  0 (vocabulary gives  0.02)  
+   joint R1 > R3      saiin daiin otey           = N N key              places 19 (vocabulary gives 14.51)  f31v.1 ar ar oteey; f68v3.3 dar aiiin ytey; f69r.14 dair ar yteey; f76r.41 sain ar okedy; f78r.38 sar aiin oteedy; f84r.35 daiin dain otey
+   joint R3 > R1      otal daro saly             = kal No aly           places  0 (vocabulary gives  0.00)  
+   joint R3 > R1      daro saly soeos            = No aly oeos          places  0 (vocabulary gives  0.00)  
+   dairal + R1        dairal saly soeos          = Nal aly oeos         places  0 (vocabulary gives  0.00)  
+   dairal + R3        dairal daiin otey          = Nal N key            places  0 (vocabulary gives  0.16)  
+   36 runs: places 25, on the named pages 1; the vocabulary of the pages gives 21.00 and 0.62
+
+(B) runs of two neighbouring words, no mark between
+   R1           saly soeos         = aly oeos     [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R1           sos okey           = os key       [outside the found runs] places   0, named  0 (vocabulary:    0.1 and  0.00)  
+   R1           okey defo          = key epo      [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R1           ofol sar           = pol N        [outside the found runs] places   1, named  0 (vocabulary:    1.4 and  0.00)  
+   R1           sar ddal           = N dal        [outside the found runs] places   3, named  0 (vocabulary:    2.6 and  0.00)  
+   R1           ddal yty           = dal ky       [outside the found runs] places   0, named  0 (vocabulary:    0.5 and  0.00)  
+   R1           daiir otey         = N key        [inside a found run    ] places 137, named  7 (vocabulary:  187.0 and  3.78)  f66r.50 daiin oteedy; f66r.53 dar qotey; f66r.58 dar okeey; f86v6.44 aiiin ykedy; f86v5.7 daiin qoteedy
+   R1           otey dshdy         = key chy      [inside a found run    ] places  24, named  2 (vocabulary:   24.6 and  0.48)  f66r.53 qotedy chdy; f66r.58 okeey shdy
+   R1           dshdy dkals        = chy kals     [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R1           dkals oty          = kals ky      [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R1           oty pchchy         = ky pchchy    [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R1           opaiin dal         = pN al        [outside the found runs] places   0, named  0 (vocabulary:    1.1 and  0.07)  
+   R1           dal karody         = al kNoy      [outside the found runs] places   0, named  0 (vocabulary:    0.1 and  0.01)  
+   R1           okeey daram        = key Nam      [outside the found runs] places   1, named  0 (vocabulary:    1.5 and  0.00)  
+   R1           daram qokar        = Nam kN       [outside the found runs] places   0, named  0 (vocabulary:    1.6 and  0.00)  
+   R1           qokar okal         = kN kal       [inside a found run    ] places  65, named  8 (vocabulary:   47.0 and  4.52)  f86v6.37 qotar otal; f86v6.42 qokain otal; f86v5.9 ykaiin otal; f86v5.11 kaiin ytal; f86v5.13 ytaiin otal
+   R1           okal okal          = kal kal      [inside a found run    ] places  20, named  2 (vocabulary:   17.9 and  1.04)  f86v6.38 otal kal; f86v6.42 otal otal
+   R1           shkeal dydas       = chkeal ydas  [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R1           sher saiin         = cher N       [outside the found runs] places   0, named  0 (vocabulary:    0.2 and  0.00)  
+   R3           otey ofchey        = key pchey    [inside a found run    ] places  20, named  4 (vocabulary:   18.6 and  0.35)  f66r.50 oteedy opchedy; f86v6.24 qokeedy pchedy; f86v6.25 okeeeey ofchedy; f86v5.7 qoteedy opchey
+   R3           ofchey shes        = pchey ches   [outside the found runs] places   0, named  0 (vocabulary:    0.7 and  0.04)  
+   R3           lkeeol dkedar      = lkeol kedN   [outside the found runs] places   0, named  0 (vocabulary:    0.1 and  0.00)  
+   R3           kedar dal          = kedN al      [outside the found runs] places   1, named  0 (vocabulary:    1.6 and  0.01)  
+   R3           daiin aiin         = N N          [inside a found run    ] places 245, named 16 (vocabulary:  272.5 and 11.38)  f66r.68 daiin daiin; f86v6.9 ar aiiin; f86v6.17 aiin dar; f86v6.17 dar aiiin; f86v6.18 dar aiiin
+   R3           aiin otal          = N kal        [inside a found run    ] places  35, named  1 (vocabulary:   42.1 and  3.41)  f86v6.40 ar qotal
+   R3           otal daro          = kal No       [outside the found runs] places   0, named  0 (vocabulary:    0.1 and  0.00)  
+   R4           dar teodar         = N keodN      [outside the found runs] places   3, named  0 (vocabulary:    4.5 and  0.09)  
+   R4           teodar otodal      = keodN kodal  [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R4           otodal sheky       = kodal cheky  [outside the found runs] places   0, named  0 (vocabulary:    0.0 and  0.00)  
+   R4           sheky oteeody      = cheky keoy   [outside the found runs] places   2, named  1 (vocabulary:    1.3 and  0.19)  f66r.54 sheky qokeeody
+   dairal + R3  dairal daiin       = Nal N        [outside the found runs] places   2, named  1 (vocabulary:    3.1 and  0.37)  f86v6.36 dairal daiin
+   dairal + R1  dairal saly        = Nal aly      [outside the found runs] places   0, named  0 (vocabulary:    0.1 and  0.01)  
+   outside the found runs: 25 rows, places 13, on the named pages 2 = 15.4%; the vocabulary gives 20.8 and 0.80 = 3.9%
+   inside a found run: 7 rows, places 546, on the named pages 40 = 7.3%; the vocabulary gives 609.7 and 24.95 = 4.1%
+   the named pages hold 3.2% of the windows of two
+
+(C) one word further at each place of a run of three
+   wheel R1: [y] | daiir otey dshdy | dkals=kals
+      f66r.58    choty=choky | dar okeey shdy | ykol=kol   before agrees: False, after agrees: False
+      f69r.14    dair=N | ar yteey chdy | (edge)   before agrees: False, after agrees: False
+   wheel R1: daram=Nam | qokar okal okal | [d]
+      f86v6.42   otaiin=kN | qokain otal otal | lt=lk   before agrees: False, after agrees: False
+      f107r.40   olkar=lkN | otair okal okal | (edge)   before agrees: False, after agrees: False
+      f107v.14   okaiin=kN | qokar qokal qokal | cheody=cheoy   before agrees: False, after agrees: False
+   wheel R3: (edge) | daiin otey ofchey | shes=ches
+      f66r.50    (edge) | daiin oteedy opchedy | chap=chap   before agrees: False, after agrees: False
+      f86v5.7    (edge) | daiin qoteedy opchey | qopor=por   before agrees: False, after agrees: False
+   wheel R3: [172] | daiin aiin otal | daro=No
+      f86v6.40   (edge) | daiin ar qotal | tshdy=kchy   before agrees: False, after agrees: False
+      f89v1.20   okchol=kchol | sair daiin okal | choldy=choly   before agrees: False, after agrees: False
+      f113v.2    al=al | ar aiin okal | cheyor=cheyor   before agrees: False, after agrees: False
+
+(D) the pages the vocabulary alone makes the likeliest holders of a wheel run (18 rows of three, closed form)
+   expected places in the book 8.01; on the named pages 0.551
+   top 15: f58v 0.511, f86v5 0.306, f76r 0.269, f86v6 0.205, f107r 0.191, f70r2 0.190, f108r 0.182, f112r 0.173, f107v 0.167, f103v 0.142, f77v 0.138, f116r 0.134, f105r 0.126, f104r 0.123, f58r 0.122
+   f66r   expected 0.0400, rank 68 of 225; words 336, windows of three 222
+   f86v5  expected 0.3062, rank 2 of 225; words 387, windows of three 308
+   f86v6  expected 0.2047, rank 4 of 225; words 482, windows of three 383
+   f49v   expected 0.0000, rank 213 of 225; words 158, windows of three 84
+   f69r   expected 0.0499, rank 55 of 225; words 157, windows of three 64
+   f89v1  expected 0.0276, rank 78 of 225; words 149, windows of three 109
+   f107r  expected 0.1909, rank 5 of 225; words 480, windows of three 370
+   f107v  expected 0.1673, rank 9 of 225; words 459, windows of three 357
+   f113v  expected 0.1076, rank 20 of 225; words 494, windows of three 389

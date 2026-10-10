@@ -1,0 +1,21 @@
+########## the three writings, slot by slot
+   word 1 start  wheel d     f66r.50 d     f86v5.7 d     all three the same: yes  the two pages the same: yes
+   word 1 n      wheel aiin  f66r.50 aiin  f86v5.7 aiin  all three the same: yes  the two pages the same: yes
+   word 2 start  wheel o     f66r.50 o     f86v5.7 qo    all three the same: no   the two pages the same: no
+   word 2 kt     wheel t     f66r.50 t     f86v5.7 t     all three the same: yes  the two pages the same: yes
+   word 2 e      wheel 1     f66r.50 2     f86v5.7 2     all three the same: no   the two pages the same: yes
+   word 2 d      wheel y     f66r.50 dy    f86v5.7 dy    all three the same: no   the two pages the same: yes
+   word 3 start  wheel o     f66r.50 o     f86v5.7 o     all three the same: yes  the two pages the same: yes
+   word 3 pf     wheel f     f66r.50 p     f86v5.7 p     all three the same: no   the two pages the same: yes
+   word 3 bench  wheel ch    f66r.50 ch    f86v5.7 ch    all three the same: yes  the two pages the same: yes
+   word 3 e      wheel 1     f66r.50 1     f86v5.7 1     all three the same: yes  the two pages the same: yes
+   word 3 d      wheel y     f66r.50 dy    f86v5.7 y     all three the same: no   the two pages the same: no
+   11 slots: all three the same in 6, the two pages the same in 9
+
+########## model 'book' (20000 draws; places drawn from, per word wheel/f66r.50/f86v5.7: 3217/3217/3217, 2806/2806/2806, 239/239/239)
+   slots all three the same: real 6 | drawn  3.83 on average, at least 6 in  12.0% of the draws
+   slots the two pages the same: real 9 | drawn  5.88 on average, at least 9 in   4.7% of the draws
+
+########## model 'hands' (20000 draws; places drawn from, per word wheel/f66r.50/f86v5.7: 992/1892/1892, 219/2371/2371, 17/211/211)
+   slots all three the same: real 6 | drawn  3.37 on average, at least 6 in   6.1% of the draws
+   slots the two pages the same: real 9 | drawn  5.94 on average, at least 9 in   5.0% of the draws

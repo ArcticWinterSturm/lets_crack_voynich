@@ -365,6 +365,14 @@ Co na kole místo nemá (21 pravidel): že se před `ch` po `-n`, `-r`, `-s` a `
 
 Jak to čtu (výklad, ne měření): prstence 1 a 3 jsou seznam zápisů „konec toho, co už stojí“ a „další slovo v podobě, jakou po tom konci dostane“. Začátek slova (`o`, `d`, `qo`, nic) je lepidlo mezi dvěma slovy, ne část zprávy.
 
+**Co k tomu přidal pokus 26** (10. 10. 2026; tři čtenáři dostali tohle čtení jako dané, celý účet je na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)):
+
+- **Srovnání s náhodou, které tu chybělo.** Slova za skupinami rozdaná znovu mezi skupiny sedí v průměru u 7,7 z 15, a u 13 a víc ve 0,3 % z 10 000 rozdání. Když se počítají jen slova, která nějaký začátek mají (kde nemůže sedět „nic“ samo od sebe), je to 6 ze 7 a rozdaná slova to dají v 7 %.
+- **S `aiin` jako značkou sedí 13 skupin z 15.** `aiin` třetího prstence stojí pod 169 čtvrté kopie řady, kde první tři kopie mají značky `o d`, `s y` a `vo`. Čtené jako konec `n` má za sebou `otal`, a po `-n` před `k` píše text `o` v 62 %.
+- **`o d` `okeeod`, které nesedí, píše stejně i list.** Řádek f66r.50 jde po třetím prstenci a na místě značek `o d` má `cholpchd okedals`: slovo, které končí na `d`, a za ním `o` před `k`. Ruka 1 sama po `-d` před `k` píše `o`, `y` a `qo` stejně často (po 30 % z 23 dvojic).
+- **Tentýž spoj stojí v prvním prstenci čtyřikrát,** nad 170 a 171 každé kopie řady, dvakrát slovy a dvakrát značkami: obrázek a účet u [`v` jako proměnná](#v-jako-promenna).
+- **Tabulka na kole není celá:** nemá `qo` ani konec `s`, a čtyři `qo` řádku f66r.51 se z ní vzít nedají.
+
 Meze: osmnáct skupin; je to pohled, které čtení sedí, ne test proti náhodě; kolo podle našeho čtení; `f` se bere jako `p`, `sh` jako `ch`, `t` jako `k`. Podrobně: [zápis](ZNACKY.md#je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte), I90.
 
 **Soubory:** `scripts/f57v_mark_readings.py`, `data/f57v_mark_readings_run.txt`, obrázek `scripts/seam_table_figure.py`, `data/seam_table_figure_run.txt`
@@ -995,6 +1003,16 @@ Skript `scripts/f57v_v_arrows_figure.py`, výpis `data/f57v_v_arrows_figure_run.
 
 Sedí k tomu, že `v` stojí přímo pod prvním znakem `dairal`. Neověřeno: jestli v prstenci místo opravdu chybí.
 
+**Co k tomu říká kniha** ([pokus 26](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude), 10. 10. 2026). `dairal` stojí mimo kolo čtyřikrát ([výš](#kde-stoji-dairal)); dívala jsem se, co má vedle sebe.
+
+![Nahoře výřez kola kolem čáry začátku s přepisem: venku dairal, první prstenec končí sher saiin a začíná v saly, třetí prstenec končí daro v a začíná daiin otey. Dole levá část řádků f86v6.36 až 42 ze skenu s čísly řádků 36, 40 a 42 na okraji](images/teorie/sev_kola_na_f86v6.jpg)
+
+- **Před `dairal` stojí jednou `saii`:** text v kruhu f67v1.27 je celý `okeeodaiin saii dairal`. Na kole stojí před `dairal` `saiin`. To sedí s první půlkou čtení (`saiin`, `dairal`).
+- **Za `dairal` stojí jednou `daiin`,** první slovo třetího prstence: řádek f86v6.36 začíná `dairal daiin qokar`. `saly` za ním v knize nestojí nikde; na f66r.68 stojí `aly` před ním (`dair aly dairal`).
+- Podle knihy by tedy vsuvka vedla spíš do třetího prstence (`saiin`, `dairal`, `daiin`) než zpátky na začátek prvního (`saiin`, `dairal`, `saly`). Oba spoje jsou podle tabulky švu: po `-n` i po `-l` píše text před `a` nejčastěji `d` (49 a 61 %).
+- **Na téže stránce stojí o pár řádků níž další dva kusy kola:** řádek 40 začíná `daiin ar qotal` (třetí prstenec končí `daiin aiin otal`) a řádek 42 má `qokain otal otal` (první prstenec `qokar okal okal`). Slova stránky rozdaná znovu mezi její řádky dají začátky řádků 36 a 40 naráz v žádném z 5000 rozdání.
+- **Co proti:** jsou to čtyři výskyty a dva z nich mají sousedy jiné (f66r.68 `dairal dolarshy`, f115v.39 `dairal chain`). `daiin` je 2,3 % slov knihy a za jedním ze čtyř `dairal` vyjde náhodou v 6 až 8 % případů. Řádky 34 až 44 stránky f86v6 jsou ze slov jako `qokain` a `otal` udělané, takže řada z řádku 42 tam vzniká i bez kola.
+
 ### `v` jako proměnná
 
 > ?? **RemoteFox, hypotéza:** `v` je proměnná, něco jako `?` nebo `*` v regexu. `v` `r` by pak znamenalo „cokoliv a potom `r`“.
@@ -1029,6 +1047,27 @@ Tři `v`, která stojí v páru se znakem, vyříznutá ze skenu se sousedy, pos
 - **Tvar od oka, z výřezu výš:** `v` ve `vs` je otevřená stříška s háčkem u levé nožky, `a` v `ar` hned vedle má smyčku zavřenou. Neměřeno, z jednoho výřezu to rozhodnout nejde.
 
 Počty jsou jen z kola a bez srovnání s náhodou; na `r` a `s` končí v celé knize slov hodně. `?` a `*` od sebe na kole odlišit nejde. Vzorec potřebuje text, na který se pouští, a ten neznáme: co by `vs` a `v` `r` vybíraly na listu f66r, zkoušeno není.
+
+**Kolo samo ukazuje, co `v` `r` zastupuje** ([pokus 26](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude), 10. 10. 2026).
+
+![Čtyři výřezy kola pod sebou, jeden na každou kopii řady: první prstenec a pod ním značky řady 170 a 171. Nad nimi stojí sos a okey, daiir a otey, značky v r a slovo okeey, dydas a značky o k](images/teorie/f57v_spoj_ctyrikrat.jpg)
+
+První prstenec má nad značkami 170 a 171 ve všech čtyřech kopiích řady totéž: něco, co končí háčkem, a za tím `o` s vysokým znakem.
+
+| kopie řady | co končí | co začíná |
+|---|---|---|
+| 1 | `sos` | `okey` |
+| 2 | `daiir` | `otey` |
+| 3 | `v` `r` | `okeey` |
+| 4 | `dydas` | `o` `k` |
+
+- **`v` `r` stojí tam, kde ostatní tři kopie mají slovo končící na `s` nebo `r`.** To je čtení „cokoliv a potom `r`“: kopie 1, 2 a 4 dávají příklad, kopie 3 vzorec.
+- **Celé je to jedno pravidlo švu.** Po `-s` a po `-r` píše text před vysokým znakem nejčastěji `o` (51 % ze 121 dvojic a 58 % z 941). Sedí všechny čtyři spoje.
+- **Ve čtvrté kopii je značkami napsaný naopak začátek** (`o` `k`), bez `v`.
+- **Proti náhodě:** položky prvního prstence rozdané znovu mezi jeho místa dají `o` s vysokým znakem na tom místě ve všech čtyřech kopiích ve 45 rozdáních z 5000, a hned za položkou na `s` nebo `r` v žádném.
+- **Co nesedí:** ve třetí kopii stojí `okeey` o místo dál, protože `v` `r` zabírá místo pod 170 i pod 171. A u `vs` to stejně nevyjde: na jeho místě (nad `x` a `k`) mají další kopie `sar` a `a` `r`, ne slovo končící na `s`. `vo` takové místo nemá.
+
+Skript `scripts/f57v_join_four_times_figure.py`, výpis `data/f57v_join_four_times_figure_run.txt`.
 
 ### Čím je psané kolo samo
 
@@ -1307,6 +1346,9 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 - **V knize** stojí jako slovo samo `aiin` 504krát, `ar` 403krát, `ain` 113krát, `air` 84krát a `aiir` 29krát. Některý z tvarů `ain`, `air`, `aiin`, `aiir` má 6374 slov z 39 026, každé šesté.
 - **Rozklad slova, kterým projekt měří, to z poloviny už dělá:** `ain`, `aiin` a `ar` bere jako celou koncovku (`daiin` je `d` a `aiin`), kdežto `air` a `aiir` dělí na jádro s čárkami a koncovku `r` (`dair` je `d`, `ai`, `r`). Podle hypotézy by se dělit neměly.
 - **Otevřené:** jestli jsou to čtyři různé znaky, nebo jeden psaný čtyřmi způsoby. Na kole samostatně stojí jen `aiin` a `ar`, ve sloupci listu jen `air`.
+- **Ve třetím prstenci stojí `aiin` na místě značky** ([pokus 26](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)): pod 169 čtvrté kopie řady, kde první tři kopie mají `o d`, `s y` a `vo`. Čtené jako značka konce `n` sedí i slovo za ním (`otal`; po `-n` před `k` píše text `o` v 62 %).
+- **Ruka 2 píše `ar`, kde kolo píše `aiin`:** řádek f86v6.40 začíná `daiin ar qotal`, třetí prstenec končí `daiin aiin otal`. Jeden případ ([obrázek](#dairal-jako-vsuvka)).
+- **Značka 172 stojí před slovem třikrát a pokaždé před slovem z téhle rodiny:** `172 daiin` na kole, `saiir` a `ydaiin` na listu f66r (řádky 71 a 74; u druhého je to znak 195, který RemoteFox čte jako 172).
 - **Celá rodina v jedné tabulce** (`a`, žádná až tři čárky, konec `n`, `r`, `l` nebo `m`; drží 96 % všech `a` knihy) je v gramatice: [rodina znaku `a`](docs/gramatika/rodina_a.md).
 
 #### Co stejný krok říká o zbytku písma

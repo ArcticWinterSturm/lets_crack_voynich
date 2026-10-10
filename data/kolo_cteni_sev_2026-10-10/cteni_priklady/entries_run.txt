@@ -1,0 +1,294 @@
+
+################ hands 123
+
+== ring 3
+   (no mark)
+      daiin      = d  + aiin      
+      otey       = o  + tey       after -n before k: o 62%, qo 22%, y 12% [1357] FITS
+      ofchey     = o  + fchey     after -y before p: o 35%, qo 30%, nic 28% [440] FITS
+      shes       = ·  + shes      after -y before ch: nic 93%, d 3%, s 2% [2128] FITS
+   [o d]
+      okeeod     = o  + keeod     after -d before k: qo 44%, o 30%, y 16% [139] no
+   [l o]
+      lkeeol     = ·  + lkeeol    after -o before l: nic 87%, o 9%, d 3% [151] FITS
+      dkedar     = d  + kedar     after -l before k: nic 36%, o 34%, qo 23% [1126] no || as a second example after -o: nic 58%, qo 17%, o 14% [206] no
+   [yf]
+      aros       = ·  + aros      after -p before a: nic 60%, d 40% [5] FITS
+   [s y]
+      chedaiin   = ·  + chedaiin  after -y before ch: nic 93%, d 3%, s 2% [2128] FITS
+   [k]
+      eeety      = ·  + eeety     after -k before e: nic 100% [2] ?
+   [x]
+      deeodal    = d  + eeodal    after -x before e: - [0] ?
+   [vo]
+      tchor      = ·  + tchor     after -o before k: nic 58%, qo 17%, o 14% [206] FITS
+   [sh]
+      kedar      = ·  + kedar     after -ch before k: o 43%, y 21%, nic 21% [14] no
+      dal        = d  + al        after -r before a: nic 82%, d 14%, s 2% [1099] no || as a second example after -ch: d 75%, nic 25% [4] ?
+   [172]
+      daiin      = d  + aiin      after -172 before a: - [0] ?
+      aiin       = ·  + aiin      after -n before a: d 49%, nic 43%, s 5% [501] no || as a second example after -172: - [0] ?
+      otal       = o  + tal       after -n before k: o 62%, qo 22%, y 12% [1357] FITS || as a second example after -172: - [0] ?
+      daro       = d  + aro       after -l before a: d 61%, nic 28%, s 9% [618] FITS || as a second example after -172: - [0] ?
+   [v]
+
+   later words of an entry: after the word before them 5 of 8; after the entry's mark 0 of 1
+   rests in order: aiin tey fchey shes | keeod | lkeeol kedar | aros | chedaiin | eeety | eeodal | tchor | kedar al | aiin aiin tal aro | |
+
+== ring 1
+   [v]
+      saly       = s  + aly       after -v before a: - [0] ?
+      soeos      = s  + oeos      after -y before o: d 50%, s 37%, qo 10% [206] no || as a second example after -v: - [0] ?
+   [vs ar]
+      okees      = o  + kees      after -r before k: o 58%, qo 18%, y 15% [941] FITS
+   [o d]
+      soefchees  = s  + oefchees  after -d before o: s 50%, o 25%, d 25% [4] ?
+   [l m]
+      sos        = s  + os        after -m before o: s 43%, d 43%, qo 14% [7] FITS
+      okey       = o  + key       after -s before k: o 51%, y 26%, qo 16% [121] FITS || as a second example after -m: o 60%, qo 22%, y 12% [77] FITS
+      defo       = d  + efo       after -y before e: qo 43%, q 24%, o 11% [152] no || as a second example after -m: qo 50%, nic 25%, o 25% [4] ?
+   [f o]
+      rkedam     = ·  + rkedam    after -o before r: nic 85%, o 14%, d 1% [106] FITS
+   [sh]
+      ofol       = o  + fol       after -ch before p: o 50%, nic 50% [2] ?
+      sar        = s  + ar        after -l before a: d 61%, nic 28%, s 9% [618] no || as a second example after -ch: d 75%, nic 25% [4] ?
+      ddal       = d  + dal       after -r before d: o 76%, qo 12%, y 12% [86] no || as a second example after -ch: - [0] ?
+      yty        = y  + ty        after -l before k: nic 36%, o 34%, qo 23% [1126] no || as a second example after -ch: o 43%, y 21%, nic 21% [14] no
+   [s y]
+      daiir      = d  + aiir      after -y before a: d 72%, s 16%, nic 10% [1057] FITS
+      otey       = o  + tey       after -r before k: o 58%, qo 18%, y 15% [941] FITS || as a second example after -y: qo 51%, o 28%, nic 16% [5140] no
+      dshdy      = d  + shdy      after -y before ch: nic 93%, d 3%, s 2% [2128] no || as a second example after -y: nic 93%, d 3%, s 2% [2128] no
+      dkals      = d  + kals      after -y before k: qo 51%, o 28%, nic 16% [5140] no || as a second example after -y: qo 51%, o 28%, nic 16% [5140] no
+      oty        = o  + ty        after -s before k: o 51%, y 26%, qo 16% [121] FITS || as a second example after -y: qo 51%, o 28%, nic 16% [5140] no
+      pchchy     = ·  + pchchy    after -y before p: o 35%, qo 30%, nic 28% [440] no || as a second example after -y: o 35%, qo 30%, nic 28% [440] no
+   [a r]
+      opaiin     = o  + paiin     after -r before p: o 59%, qo 16%, nic 16% [121] FITS
+      dal        = d  + al        after -n before a: d 49%, nic 43%, s 5% [501] FITS || as a second example after -r: nic 82%, d 14%, s 2% [1099] no
+      karody     = ·  + karody    after -l before k: nic 36%, o 34%, qo 23% [1126] FITS || as a second example after -r: o 58%, qo 18%, y 15% [941] no
+   [v r]
+      okeey      = o  + keey      after -r before k: o 58%, qo 18%, y 15% [941] FITS
+      daram      = d  + aram      after -y before a: d 72%, s 16%, nic 10% [1057] FITS || as a second example after -r: nic 82%, d 14%, s 2% [1099] no
+      qokar      = qo + kar       after -m before k: o 60%, qo 22%, y 12% [77] no || as a second example after -r: o 58%, qo 18%, y 15% [941] no
+      okal       = o  + kal       after -r before k: o 58%, qo 18%, y 15% [941] FITS || as a second example after -r: o 58%, qo 18%, y 15% [941] FITS
+      okal       = o  + kal       after -l before k: nic 36%, o 34%, qo 23% [1126] no || as a second example after -r: o 58%, qo 18%, y 15% [941] FITS
+   [d o l]
+      shkeal     = ·  + shkeal    after -l before ch: nic 95%, d 2%, s 2% [1445] FITS
+      dydas      = d  + ydas      after -l before y: d 92%, s 6%, o 1% [132] FITS || as a second example after -l: d 92%, s 6%, o 1% [132] FITS
+   [o k]
+      sher       = ·  + sher      after -k before ch: nic 98%, o 2% [119] FITS
+      saiin      = s  + aiin      after -r before a: nic 82%, d 14%, s 2% [1099] no || as a second example after -k: nic 40%, d 32%, o 24% [25] no
+   later words of an entry: after the word before them 8 of 19; after the entry's mark 4 of 15
+   rests in order: aly oeos | kees | oefchees | os key efo | rkedam | fol ar dal ty | aiir tey shdy kals ty pchchy | paiin al karody | keey aram kar kal kal | shkeal ydas | sher aiin |
+
+== ring 4
+   [o]
+
+   [v]
+
+   [l]
+
+   [r]
+
+   [m]
+      aiin       = ·  + aiin      after -m before a: d 52%, nic 28%, s 10% [29] no
+   [d]
+
+   [170]
+
+   [c]
+
+   [f]
+
+   [s]
+
+   [y]
+
+   [l]
+
+   [k]
+
+   [x]
+
+   [l]
+
+   [r]
+
+   [171]
+
+   [ar]
+
+   [o]
+
+   [r?]
+
+   [y]
+
+   [t]
+
+   [l]
+
+   [s]
+
+   [d]
+
+   [y]
+      dar        = d  + ar        after -y before a: d 72%, s 16%, nic 10% [1057] FITS
+      teodar     = ·  + teodar    after -r before k: o 58%, qo 18%, y 15% [941] no || as a second example after -y: qo 51%, o 28%, nic 16% [5140] no
+      otodal     = o  + todal     after -r before k: o 58%, qo 18%, y 15% [941] FITS || as a second example after -y: qo 51%, o 28%, nic 16% [5140] no
+      sheky      = ·  + sheky     after -l before ch: nic 95%, d 2%, s 2% [1445] FITS || as a second example after -y: nic 93%, d 3%, s 2% [2128] FITS
+      oteeody    = o  + teeody    after -y before k: qo 51%, o 28%, nic 16% [5140] no || as a second example after -y: qo 51%, o 28%, nic 16% [5140] no
+   [x]
+
+   [s]
+
+   [l]
+
+   later words of an entry: after the word before them 2 of 4; after the entry's mark 1 of 4
+   rests in order: | | | | aiin | | | | | | | | | | | | | | | | | | | | | ar teodar todal sheky teeody | | | |
+
+################ hands 1
+
+== ring 3
+   (no mark)
+      daiin      = d  + aiin      
+      otey       = o  + tey       after -n before k: o 47%, qo 28%, y 17% [303] FITS
+      ofchey     = o  + fchey     after -y before p: o 41%, nic 31%, qo 19% [81] FITS
+      shes       = ·  + shes      after -y before ch: nic 89%, d 6%, s 4% [703] FITS
+   [o d]
+      okeeod     = o  + keeod     after -d before k: o 30%, y 30%, qo 30% [23] FITS
+   [l o]
+      lkeeol     = ·  + lkeeol    after -o before l: nic 82%, o 13%, d 5% [38] FITS
+      dkedar     = d  + kedar     after -l before k: o 46%, qo 22%, nic 16% [318] no || as a second example after -o: nic 61%, qo 15%, o 13% [142] no
+   [yf]
+      aros       = ·  + aros      after -p before a: - [0] ?
+   [s y]
+      chedaiin   = ·  + chedaiin  after -y before ch: nic 89%, d 6%, s 4% [703] FITS
+   [k]
+      eeety      = ·  + eeety     after -k before e: nic 100% [1] ?
+   [x]
+      deeodal    = d  + eeodal    after -x before e: - [0] ?
+   [vo]
+      tchor      = ·  + tchor     after -o before k: nic 61%, qo 15%, o 13% [142] FITS
+   [sh]
+      kedar      = ·  + kedar     after -ch before k: o 44%, y 22%, nic 22% [9] no
+      dal        = d  + al        after -r before a: d 50%, nic 42%, s 5% [211] FITS || as a second example after -ch: d 100% [1] ?
+   [172]
+      daiin      = d  + aiin      after -172 before a: - [0] ?
+      aiin       = ·  + aiin      after -n before a: d 84%, s 8%, nic 6% [172] no || as a second example after -172: - [0] ?
+      otal       = o  + tal       after -n before k: o 47%, qo 28%, y 17% [303] FITS || as a second example after -172: - [0] ?
+      daro       = d  + aro       after -l before a: d 82%, s 10%, nic 6% [302] FITS || as a second example after -172: - [0] ?
+   [v]
+
+   later words of an entry: after the word before them 6 of 8; after the entry's mark 0 of 1
+   rests in order: aiin tey fchey shes | keeod | lkeeol kedar | aros | chedaiin | eeety | eeodal | tchor | kedar al | aiin aiin tal aro | |
+
+== ring 1
+   [v]
+      saly       = s  + aly       after -v before a: - [0] ?
+      soeos      = s  + oeos      after -y before o: d 55%, s 36%, qo 8% [91] no || as a second example after -v: - [0] ?
+   [vs ar]
+      okees      = o  + kees      after -r before k: o 50%, y 25%, qo 17% [284] FITS
+   [o d]
+      soefchees  = s  + oefchees  after -d before o: o 50%, s 50% [2] ?
+   [l m]
+      sos        = s  + os        after -m before o: d 50%, s 33%, qo 17% [6] no
+      okey       = o  + key       after -s before k: o 48%, y 40%, qo 6% [52] FITS || as a second example after -m: o 64%, y 14%, qo 11% [36] FITS
+      defo       = d  + efo       after -y before e: qo 44%, o 22%, d 16% [32] no || as a second example after -m: qo 50%, nic 25%, o 25% [4] ?
+   [f o]
+      rkedam     = ·  + rkedam    after -o before r: nic 81%, o 17%, d 2% [59] FITS
+   [sh]
+      ofol       = o  + fol       after -ch before p: o 100% [1] ?
+      sar        = s  + ar        after -l before a: d 82%, s 10%, nic 6% [302] no || as a second example after -ch: d 100% [1] ?
+      ddal       = d  + dal       after -r before d: o 64%, qo 19%, y 14% [36] no || as a second example after -ch: - [0] ?
+      yty        = y  + ty        after -l before k: o 46%, qo 22%, nic 16% [318] no || as a second example after -ch: o 44%, y 22%, nic 22% [9] no
+   [s y]
+      daiir      = d  + aiir      after -y before a: d 85%, s 11%, nic 2% [365] FITS
+      otey       = o  + tey       after -r before k: o 50%, y 25%, qo 17% [284] FITS || as a second example after -y: nic 35%, qo 29%, o 27% [987] no
+      dshdy      = d  + shdy      after -y before ch: nic 89%, d 6%, s 4% [703] no || as a second example after -y: nic 89%, d 6%, s 4% [703] no
+      dkals      = d  + kals      after -y before k: nic 35%, qo 29%, o 27% [987] no || as a second example after -y: nic 35%, qo 29%, o 27% [987] no
+      oty        = o  + ty        after -s before k: o 48%, y 40%, qo 6% [52] FITS || as a second example after -y: nic 35%, qo 29%, o 27% [987] no
+      pchchy     = ·  + pchchy    after -y before p: o 41%, nic 31%, qo 19% [81] no || as a second example after -y: o 41%, nic 31%, qo 19% [81] no
+   [a r]
+      opaiin     = o  + paiin     after -r before p: o 52%, nic 24%, y 14% [29] FITS
+      dal        = d  + al        after -n before a: d 84%, s 8%, nic 6% [172] FITS || as a second example after -r: d 50%, nic 42%, s 5% [211] FITS
+      karody     = ·  + karody    after -l before k: o 46%, qo 22%, nic 16% [318] no || as a second example after -r: o 50%, y 25%, qo 17% [284] no
+   [v r]
+      okeey      = o  + keey      after -r before k: o 50%, y 25%, qo 17% [284] FITS
+      daram      = d  + aram      after -y before a: d 85%, s 11%, nic 2% [365] FITS || as a second example after -r: d 50%, nic 42%, s 5% [211] FITS
+      qokar      = qo + kar       after -m before k: o 64%, y 14%, qo 11% [36] no || as a second example after -r: o 50%, y 25%, qo 17% [284] no
+      okal       = o  + kal       after -r before k: o 50%, y 25%, qo 17% [284] FITS || as a second example after -r: o 50%, y 25%, qo 17% [284] FITS
+      okal       = o  + kal       after -l before k: o 46%, qo 22%, nic 16% [318] FITS || as a second example after -r: o 50%, y 25%, qo 17% [284] FITS
+   [d o l]
+      shkeal     = ·  + shkeal    after -l before ch: nic 91%, d 4%, s 3% [611] FITS
+      dydas      = d  + ydas      after -l before y: d 92%, s 6%, o 1% [79] FITS || as a second example after -l: d 92%, s 6%, o 1% [79] FITS
+   [o k]
+      sher       = ·  + sher      after -k before ch: nic 98%, o 2% [51] FITS
+      saiin      = s  + aiin      after -r before a: d 50%, nic 42%, s 5% [211] no || as a second example after -k: o 71%, d 14%, nic 14% [7] no
+   later words of an entry: after the word before them 8 of 19; after the entry's mark 6 of 15
+   rests in order: aly oeos | kees | oefchees | os key efo | rkedam | fol ar dal ty | aiir tey shdy kals ty pchchy | paiin al karody | keey aram kar kal kal | shkeal ydas | sher aiin |
+
+== ring 4
+   [o]
+
+   [v]
+
+   [l]
+
+   [r]
+
+   [m]
+      aiin       = ·  + aiin      after -m before a: d 62%, nic 23%, y 8% [13] no
+   [d]
+
+   [170]
+
+   [c]
+
+   [f]
+
+   [s]
+
+   [y]
+
+   [l]
+
+   [k]
+
+   [x]
+
+   [l]
+
+   [r]
+
+   [171]
+
+   [ar]
+
+   [o]
+
+   [r?]
+
+   [y]
+
+   [t]
+
+   [l]
+
+   [s]
+
+   [d]
+
+   [y]
+      dar        = d  + ar        after -y before a: d 85%, s 11%, nic 2% [365] FITS
+      teodar     = ·  + teodar    after -r before k: o 50%, y 25%, qo 17% [284] no || as a second example after -y: nic 35%, qo 29%, o 27% [987] FITS
+      otodal     = o  + todal     after -r before k: o 50%, y 25%, qo 17% [284] FITS || as a second example after -y: nic 35%, qo 29%, o 27% [987] no
+      sheky      = ·  + sheky     after -l before ch: nic 91%, d 4%, s 3% [611] FITS || as a second example after -y: nic 89%, d 6%, s 4% [703] FITS
+      oteeody    = o  + teeody    after -y before k: nic 35%, qo 29%, o 27% [987] no || as a second example after -y: nic 35%, qo 29%, o 27% [987] no
+   [x]
+
+   [s]
+
+   [l]
+
+   later words of an entry: after the word before them 2 of 4; after the entry's mark 2 of 4
+   rests in order: | | | | aiin | | | | | | | | | | | | | | | | | | | | | ar teodar todal sheky teeody | | | |

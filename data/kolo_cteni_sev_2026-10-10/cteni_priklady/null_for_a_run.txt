@@ -1,0 +1,32 @@
+
+######## hands 123
+
+   rings as read: 20 groups; fits 12 of 14 judged; hard entries (the word has a start) 5 of 6
+      [d]okeeod-  [o]lkeeol+  [p]aros+  [y]chedaiin+  [k]eeety?  [x]deeodal?  [o]tchor+  [ch]kedar-  [172]daiin?  [v]saly?  [r]okees+  [d]soefchees?  [m]sos+  [o]rkedam+  [ch]ofol?  [y]daiir+  [r]opaiin+  [r]okeey+  [l]shkeal+  [k]sher+
+      words after the groups dealt among the groups: fits 7.2 of 14.0 on average; at least 12 fits in 0.46%; share at least 86% in 0.24%
+         hard entries: 2.8 of 7.3 on average; at least 5 fits in 10.10%
+      any words of the ring put after its groups: fits 6.2 of 14.6 on average; at least 12 fits in 0.23%; share at least 86% in 0.01%
+         hard entries: 3.7 of 10.5 on average; at least 5 fits in 30.70%
+
+   aiin of ring 3 as a mark: 21 groups; fits 13 of 15 judged; hard entries (the word has a start) 6 of 7
+      [d]okeeod-  [o]lkeeol+  [p]aros+  [y]chedaiin+  [k]eeety?  [x]deeodal?  [o]tchor+  [ch]kedar-  [172]daiin?  [n]otal+  [v]saly?  [r]okees+  [d]soefchees?  [m]sos+  [o]rkedam+  [ch]ofol?  [y]daiir+  [r]opaiin+  [r]okeey+  [l]shkeal+  [k]sher+
+      words after the groups dealt among the groups: fits 7.7 of 15.1 on average; at least 13 fits in 0.32%; share at least 87% in 0.08%
+         hard entries: 3.4 of 8.3 on average; at least 6 fits in 6.59%
+      any words of the ring put after its groups: fits 6.8 of 15.6 on average; at least 13 fits in 0.15%; share at least 87% in 0.00%
+         hard entries: 4.3 of 11.3 on average; at least 6 fits in 22.19%
+
+######## hands 1
+
+   rings as read: 20 groups; fits 11 of 13 judged; hard entries (the word has a start) 5 of 6
+      [d]okeeod+  [o]lkeeol+  [p]aros?  [y]chedaiin+  [k]eeety?  [x]deeodal?  [o]tchor+  [ch]kedar-  [172]daiin?  [v]saly?  [r]okees+  [d]soefchees?  [m]sos-  [o]rkedam+  [ch]ofol?  [y]daiir+  [r]opaiin+  [r]okeey+  [l]shkeal+  [k]sher+
+      words after the groups dealt among the groups: fits 6.8 of 12.5 on average; at least 11 fits in 0.66%; share at least 85% in 0.33%
+         hard entries: 3.4 of 6.7 on average; at least 5 fits in 18.91%
+      any words of the ring put after its groups: fits 6.6 of 13.3 on average; at least 11 fits in 1.59%; share at least 85% in 0.35%
+         hard entries: 4.7 of 9.8 on average; at least 5 fits in 54.16%
+
+   aiin of ring 3 as a mark: 21 groups; fits 12 of 14 judged; hard entries (the word has a start) 6 of 7
+      [d]okeeod+  [o]lkeeol+  [p]aros?  [y]chedaiin+  [k]eeety?  [x]deeodal?  [o]tchor+  [ch]kedar-  [172]daiin?  [n]otal+  [v]saly?  [r]okees+  [d]soefchees?  [m]sos-  [o]rkedam+  [ch]ofol?  [y]daiir+  [r]opaiin+  [r]okeey+  [l]shkeal+  [k]sher+
+      words after the groups dealt among the groups: fits 7.6 of 13.7 on average; at least 12 fits in 0.61%; share at least 86% in 0.29%
+         hard entries: 4.2 of 7.7 on average; at least 6 fits in 15.60%
+      any words of the ring put after its groups: fits 7.4 of 14.3 on average; at least 12 fits in 1.30%; share at least 86% in 0.27%
+         hard entries: 5.3 of 10.5 on average; at least 6 fits in 44.92%

@@ -1,0 +1,42 @@
+########## the words next to a run of three held twice as written: share of pairs that are the same key
+   real: 241 runs, 377 aligned pairs
+        S      aligned   1.1% (4 of 377) | misaligned   0.7%
+        strict aligned   3.4% (13 of 377) | misaligned   2.4%
+        loose  aligned   5.3% (20 of 377) | misaligned   3.9%
+        dress  aligned   2.1% (8 of 377) | misaligned   1.0%
+   the aligned pairs of the real text that are the same strict rest (run in brackets, both places as written):
+        f3r.3 h1: qocheor [chol daiin cthy]    ||   f15v.11 h1: cheor [chol daiin cthy] 
+        f56v.15 h1: otchol [chol chol daiin] chotaiin   ||   f56v.16 h1: kchol [chol chol daiin] 
+        f75r.33 h2: qo [l chedy qokain] chcthedy   ||   f78r.18 h2: o [l chedy qokain] dar
+        f75r.42 h2:  [shedy qokedy qokeedy] qoteey   ||   f84r.15 h2: dar [shedy qokedy qokeedy] qokedy
+        f75r.42 h2:  [shedy qokedy qokeedy] qoteey   ||   f84r.22 h2: ol [shedy qokedy qokeedy] qokeedy
+        f75v.44 h2: chedy [qol chedy qol] keey   ||   f78v.11 h2:  [qol chedy qol] okeey
+        f75v.47 h2: dar [ol shedy qokedy] qokeedy   ||   f81v.18 h2: cheky [ol shedy qokedy] qokedy
+        f76r.29 h2: shedy [qokar shedy qokain] dar   ||   f83v.26 h2: shey [qokar shedy qokain] ollchy
+        f77r.14 h2: qokaiin [shedy qokeedy qotedy]    ||   f77r.27 h2: okaiin [shedy qokeedy qotedy] 
+        f81v.6 h2: lky [l s aiin] okain   ||   f104r.45 h3: olcheeo [l s aiin] otain
+        f81v.18 h2: cheky [ol shedy qokedy] qokedy   ||   f84r.22 h2: qokal [ol shedy qokedy] qokeedy
+        f84r.15 h2: dar [shedy qokedy qokeedy] qokedy   ||   f84r.22 h2: ol [shedy qokedy qokeedy] qokeedy
+        f103r.53 h3: qokeey [chedy qokeey qokeey] lchedy   ||   f112v.16 h3: qokey [chedy qokeey qokeey] chdaly
+   text S, 20 deals: runs  123.9, aligned pairs  190.1
+        S      aligned   0.7% ±  0.5% | misaligned   0.6% ±  0.1% | real aligned is  +0.7 sd of the dealt aligned
+        strict aligned   2.6% ±  1.1% | misaligned   1.9% ±  0.3% | real aligned is  +0.8 sd of the dealt aligned
+        loose  aligned   3.8% ±  1.5% | misaligned   3.4% ±  0.4% | real aligned is  +1.0 sd of the dealt aligned
+        dress  aligned   1.0% ±  0.7% | misaligned   0.7% ±  0.2% | real aligned is  +1.6 sd of the dealt aligned
+   text L, 20 deals: runs   54.8, aligned pairs   76.7
+        S      aligned   0.6% ±  1.0% | misaligned   0.6% ±  0.2% | real aligned is  +0.4 sd of the dealt aligned
+        strict aligned   2.5% ±  1.5% | misaligned   2.4% ±  0.5% | real aligned is  +0.7 sd of the dealt aligned
+        loose  aligned   3.9% ±  2.5% | misaligned   3.9% ±  0.5% | real aligned is  +0.6 sd of the dealt aligned
+        dress  aligned   1.2% ±  0.9% | misaligned   1.0% ±  0.3% | real aligned is  +1.0 sd of the dealt aligned
+
+########## planted: stretches written twice the way the proposal says
+   100 stretches of 6 words planted (30 of the runs lie in a planted stretch): 260 runs, 417 aligned pairs
+        S      aligned   4.8% (20 of 417) | misaligned   0.7%
+        strict aligned  11.0% (46 of 417) | misaligned   2.4%
+        loose  aligned  12.5% (52 of 417) | misaligned   3.9%
+        dress  aligned   4.6% (19 of 417) | misaligned   0.9%
+   300 stretches of 6 words planted (70 of the runs lie in a planted stretch): 251 runs, 413 aligned pairs
+        S      aligned   9.9% (41 of 413) | misaligned   0.7%
+        strict aligned  20.1% (83 of 413) | misaligned   2.2%
+        loose  aligned  21.5% (89 of 413) | misaligned   3.6%
+        dress  aligned   5.6% (23 of 413) | misaligned   0.8%

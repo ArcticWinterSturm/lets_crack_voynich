@@ -1,0 +1,64 @@
+
+f57v.R1
+   written: [v] saly soeos [vs] [ar] okees [o] [d] soefchees [l] [m] sos okey defo [f] [o] rkedam [sh] ofol sar ddal yty [s] [y] daiir otey dshdy dkals oty pchchy [a] [r] opaiin dal karody [v] [r] okeey daram qokar okal okal [d] [o] [l] shkeal dydas [o] [k] sher saiin
+   S      : [v] aly oeos [vs] [ar] kees [o] [d] oefchees [l] [m] os key efo [f] [o] rkedam [sh] fol ar dal ty [s] [y] aiir tey shdy kals ty pchchy [a] [r] paiin al karody [v] [r] keey aram kar kal kal [d] [o] [l] shkeal ydas [o] [k] sher aiin
+   strict : [v] aly oeos [vs] [ar] kes [o] [d] oepches [l] [m] os key epo [f] [o] rkedam [sh] pol ar dal ky [s] [y] aiir key shdy kals ky pchchy [a] [r] paiin al karody [v] [r] key aram kar kal kal [d] [o] [l] shkeal ydas [o] [k] sher aiin
+   loose  : [v] aly oeos [vs] [ar] kes [o] [d] oepches [l] [m] os key epo [f] [o] rkedam [sh] pol N dal ky [s] [y] N key chy kals ky pchchy [a] [r] pN al kNoy [v] [r] key Nam kN kal kal [d] [o] [l] chkeal ydas [o] [k] cher N
+
+f57v.R3
+   written: daiin otey ofchey shes [o] [d] okeeod [l] [o] lkeeol dkedar [yf] aros [s] [y] chedaiin [k] eeety [x] deeodal [vo] tchor [sh] kedar dal [172] daiin aiin otal daro [v]
+   S      : aiin tey fchey shes [o] [d] keeod [l] [o] lkeeol kedar [yf] aros [s] [y] chedaiin [k] eeety [x] eeodal [vo] tchor [sh] kedar al [172] aiin aiin tal aro [v]
+   strict : aiin key pchey shes [o] [d] keod [l] [o] lkeol kedar [yf] aros [s] [y] chedaiin [k] eky [x] eodal [vo] kchor [sh] kedar al [172] aiin aiin kal aro [v]
+   loose  : N key pchey ches [o] [d] keod [l] [o] lkeol kedN [yf] Nos [s] [y] chedN [k] eky [x] eodal [vo] kchor [sh] kedN al [172] N N kal No [v]
+
+f57v.R4
+   written: [o] [v] [l] [r] [m] aiin [d] [170] [c] [f] [s] [y] [l] [k] [x] [l] [r] [171] [ar] [o] [r?] [y] [t] [l] [s] [d] [y] dar teodar otodal sheky oteeody [x] [s] [l]
+   S      : [o] [v] [l] [r] [m] aiin [d] [170] [c] [f] [s] [y] [l] [k] [x] [l] [r] [171] [ar] [o] [r?] [y] [t] [l] [s] [d] [y] ar teodar todal sheky teeody [x] [s] [l]
+   strict : [o] [v] [l] [r] [m] aiin [d] [170] [c] [f] [s] [y] [l] [k] [x] [l] [r] [171] [ar] [o] [r?] [y] [t] [l] [s] [d] [y] ar keodar kodal sheky keody [x] [s] [l]
+   loose  : [o] [v] [l] [r] [m] N [d] [170] [c] [f] [s] [y] [l] [k] [x] [l] [r] [171] [ar] [o] [r?] [y] [t] [l] [s] [d] [y] N keodN kodal cheky keoy [x] [s] [l]
+
+f66r.50
+   written: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   S      : aiin teedy pchedy chap chefchy shddy pches cholpchd kedals
+   strict : aiin key pchey chap chepchy shddy pches cholpchd kedals
+   loose  : N key pchey chap chepchy chdy pches cholpchd kedals
+
+f66r.51
+   written: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   S      : air shekey keedar kal kedy keedy kal kedy kshd
+   strict : air shekey kedar kal key key kal key kshd
+   loose  : N chekey kedN kal key key kal key kchd
+
+f86v5.7
+   written: pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+   S      : aiin teedy pchey por tol kshdy pcheey shdar fchcfhy
+   strict : aiin key pchey por kol kshdy pchey shdar pchcphy
+   loose  : N key pchey por kol kchy pchey chdN pchcphy
+
+f86v6.36
+   written: dairal daiin qokar chol tal cthdy qokeey lkaiin olkaiin araiin
+   S      : airal aiin kar chol tal cthdy keey lkaiin lkaiin araiin
+   strict : airal aiin kar chol kal ckhdy key lkaiin lkaiin araiin
+   loose  : Nal N kN chol kal ckhy key lkN lkN NN
+
+f86v6.40
+   written: daiin ar qotal tshdy otar shcthdy qokol chotal kar ol kar alky
+   S      : aiin ar tal tshdy tar shcthdy kol chotal kar l kar alky
+   strict : aiin ar kal kshdy kar shckhdy kol chokal kar l kar alky
+   loose  : N N kal kchy kN chckhy kol chokal kN l kN alky
+
+runs of three neighbouring words of the rings (no mark between them) that stand in another line, level strict
+   ring 1: qokar okal okal          = kar kal kal        in 1 other places: f107v.14 (hand 3) qokar qokal qokal
+   ring 1: 1 of 11 runs of three stand elsewhere
+   ring 3: daiin otey ofchey        = aiin key pchey     in 2 other places: f66r.50 (hand 5) pdaiin oteedy opchedy; f86v5.7 (hand 2) pdaiin qoteedy opchey
+   ring 3: 1 of 4 runs of three stand elsewhere
+   ring 4: 0 of 3 runs of three stand elsewhere
+
+runs of three neighbouring words of the rings (no mark between them) that stand in another line, level loose
+   ring 1: daiir otey dshdy         = N key chy          in 2 other places: f66r.58 (hand 5) dar okeey shdy; f69r.14 (hand 4) ar yteey chdy
+   ring 1: qokar okal okal          = kN kal kal         in 3 other places: f86v6.42 (hand 2) qokain otal otal; f107r.40 (hand 3) otair okal okal; f107v.14 (hand 3) qokar qokal qokal
+   ring 1: 2 of 11 runs of three stand elsewhere
+   ring 3: daiin otey ofchey        = N key pchey        in 2 other places: f66r.50 (hand 5) pdaiin oteedy opchedy; f86v5.7 (hand 2) pdaiin qoteedy opchey
+   ring 3: daiin aiin otal          = N N kal            in 3 other places: f86v6.40 (hand 2) daiin ar qotal; f89v1.20 (hand 1) sair daiin okal; f113v.2 (hand 3) ar aiin okal
+   ring 3: 2 of 4 runs of three stand elsewhere
+   ring 4: 0 of 3 runs of three stand elsewhere

@@ -1,0 +1,14 @@
+########## two units of one line at least 2 places apart: bits over units dealt anew among the lines of the page
+   manuscript written  hand 1: +0.021  (9997 rests, 109 pages)
+   manuscript written  hand 2: +0.020  (10000 rests, 44 pages)
+   manuscript written  hand 3: +0.018  (9999 rests, 28 pages)
+   manuscript clean    hand 1: +0.026  (10000 rests, 111 pages)
+   manuscript clean    hand 2: +0.020  (9998 rests, 44 pages)
+   manuscript clean    hand 3: +0.016  (9997 rests, 28 pages)
+   manuscript bucket   hand 1: +0.028  (9997 rests, 110 pages)
+   manuscript bucket   hand 2: +0.022  (9999 rests, 45 pages)
+   manuscript bucket   hand 3: +0.015  (9999 rests, 28 pages)
+
+   languages (84 groups): lowest +0.011, tenth +0.019, median +0.047, nine tenths +0.078, highest +0.168
+   manuscript +0.015 to +0.028; groups below the manuscript's lowest 3, below its highest 20
+   latin, italian, enhg, mhg, oldczech: enhg +0.026  italian +0.016  latin +0.065  mhg +0.028  oldczech +0.076

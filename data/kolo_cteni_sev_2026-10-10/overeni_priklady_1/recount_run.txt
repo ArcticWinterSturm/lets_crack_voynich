@@ -1,0 +1,125 @@
+1 the entries, as read from the pack
+   ring3: [] daiin otey ofchey shes | [o d] okeeod | [l o] lkeeol dkedar | [yf] aros | [s y] chedaiin | [k] eeety | [x] deeodal | [vo] tchor | [sh] kedar dal | [172] daiin aiin otal daro | [v] 
+   ring1: [v] saly soeos | [vs ar] okees | [o d] soefchees | [l m] sos okey defo | [f o] rkedam | [sh] ofol sar ddal yty | [s y] daiir otey dshdy dkals oty pchchy | [a r] opaiin dal karody | [v r] okeey daram qokar okal okal | [d o l] shkeal dydas | [o k] sher saiin
+
+2 every word: its place, what it touches, times in the book outside f57v (written / joined / merged / both)
+   ring3 daiin      header  after    847  851 1082 1086
+   ring3 otey       header  neither   58   59  122  124
+   ring3 ofchey     header  neither    3    3   34   34
+   ring3 shes       header  before    13   13   55   55
+   ring3 okeeod     first   both       0    0    2    2
+   ring3 lkeeol     first   after      2    4    2    4
+   ring3 dkedar     last    before     0    0    0    0
+   ring3 aros       first   both       0    0    0    0
+   ring3 chedaiin   first   both      38   38   85   85
+   ring3 eeety      first   both       0    0    0    0
+   ring3 deeodal    first   both       0    0    0    0
+   ring3 tchor      first   both      21   21   47   47
+   ring3 kedar      first   after      3    3    4    4
+   ring3 dal        last    before   240  240  240  240
+   ring3 daiin      first   after    847  851 1082 1086
+   ring3 aiin       inside  neither  501  501  661  661
+   ring3 otal       inside  neither  136  136  290  291
+   ring3 daro       last    before     0    0    0    0
+   ring1 saly       first   after      4    4    4    4
+   ring1 soeos      last    before     0    0    0    0
+   ring1 okees      first   both      18   18   30   30
+   ring1 soefchees  first   both       0    0    0    0
+   ring1 sos        first   after      4    4    4    4
+   ring1 okey       inside  neither   64   65  122  124
+   ring1 defo       last    before     0    0    0    0
+   ring1 rkedam     first   both       0    0    0    0
+   ring1 ofol       first   after      0    0    3    3
+   ring1 sar        inside  neither   80   85   80   85
+   ring1 ddal       inside  neither    0    0    0    0
+   ring1 yty        last    before    22   23   38   40
+   ring1 daiir      first   after     24   24  135  135
+   ring1 otey       inside  neither   58   59  122  124
+   ring1 dshdy      inside  neither    3    3   12   12
+   ring1 dkals      inside  neither    0    0    0    0
+   ring1 oty        inside  neither  117  118  221  225
+   ring1 pchchy     last    before     0    0    1    1
+   ring1 opaiin     first   after     15   15   22   22
+   ring1 dal        inside  neither  240  240  240  240
+   ring1 karody     last    before     1    1    1    1
+   ring1 okeey      first   after    183  185  328  330
+   ring1 daram      inside  neither    8    8    8    8
+   ring1 qokar      inside  neither  158  158  222  222
+   ring1 okal       inside  neither  154  155  290  291
+   ring1 okal       last    before   154  155  290  291
+   ring1 shkeal     first   after      0    0    0    0
+   ring1 dydas      last    before     0    0    0    0
+   ring1 sher       first   after      0    0    2    2
+   ring1 saiin      last    before   127  151  193  220
+
+3 by place in the entry, counted 'written'
+   first   n 20  median    2.5  nowhere else  9 ( 45%)  at most five 13
+   last    n 11  median    0.0  nowhere else  6 ( 55%)  at most five  7
+   inside  n 13  median   80.0  nowhere else  2 ( 15%)  at most five  3
+   header  n  4  median   35.5  nowhere else  0 (  0%)  at most five  1
+   later   n 24  median   40.0  nowhere else  8 ( 33%)  at most five 10   (the reader's 'later in an entry': last and inside together)
+   by what the word touches, counted 'written'
+   both    n  9  median    0.0  nowhere else  6 ( 67%)  at most five  6
+   after   n 12  median    4.0  nowhere else  3 ( 25%)  at most five  7
+   before  n 12  median    0.5  nowhere else  6 ( 50%)  at most five  7
+   neither n 15  median   64.0  nowhere else  2 ( 13%)  at most five  4
+   touches a group on any side: n 33  median    2.0  nowhere else 15 ( 45%)  at most five 20
+
+3 by place in the entry, counted 'joined'
+   first   n 20  median    3.5  nowhere else  9 ( 45%)  at most five 13
+   last    n 11  median    0.0  nowhere else  6 ( 55%)  at most five  7
+   inside  n 13  median   85.0  nowhere else  2 ( 15%)  at most five  3
+   header  n  4  median   36.0  nowhere else  0 (  0%)  at most five  1
+   later   n 24  median   41.0  nowhere else  8 ( 33%)  at most five 10   (the reader's 'later in an entry': last and inside together)
+   by what the word touches, counted 'joined'
+   both    n  9  median    0.0  nowhere else  6 ( 67%)  at most five  6
+   after   n 12  median    4.0  nowhere else  3 ( 25%)  at most five  7
+   before  n 12  median    0.5  nowhere else  6 ( 50%)  at most five  7
+   neither n 15  median   65.0  nowhere else  2 ( 13%)  at most five  4
+   touches a group on any side: n 33  median    3.0  nowhere else 15 ( 45%)  at most five 20
+
+3 by place in the entry, counted 'merged'
+   first   n 20  median    3.5  nowhere else  6 ( 30%)  at most five 13
+   last    n 11  median    1.0  nowhere else  5 ( 45%)  at most five  7
+   inside  n 13  median  122.0  nowhere else  2 ( 15%)  at most five  2
+   header  n  4  median   88.5  nowhere else  0 (  0%)  at most five  0
+   later   n 24  median   59.0  nowhere else  7 ( 29%)  at most five  9   (the reader's 'later in an entry': last and inside together)
+   by what the word touches, counted 'merged'
+   both    n  9  median    0.0  nowhere else  5 ( 56%)  at most five  6
+   after   n 12  median    4.0  nowhere else  1 (  8%)  at most five  7
+   before  n 12  median    1.0  nowhere else  5 ( 42%)  at most five  7
+   neither n 15  median  122.0  nowhere else  2 ( 13%)  at most five  2
+   touches a group on any side: n 33  median    3.0  nowhere else 11 ( 33%)  at most five 20
+
+3 by place in the entry, counted 'both'
+   first   n 20  median    4.0  nowhere else  6 ( 30%)  at most five 13
+   last    n 11  median    1.0  nowhere else  5 ( 45%)  at most five  7
+   inside  n 13  median  124.0  nowhere else  2 ( 15%)  at most five  2
+   header  n  4  median   89.5  nowhere else  0 (  0%)  at most five  0
+   later   n 24  median   62.5  nowhere else  7 ( 29%)  at most five  9   (the reader's 'later in an entry': last and inside together)
+   by what the word touches, counted 'both'
+   both    n  9  median    0.0  nowhere else  5 ( 56%)  at most five  6
+   after   n 12  median    4.0  nowhere else  1 (  8%)  at most five  7
+   before  n 12  median    1.0  nowhere else  5 ( 42%)  at most five  7
+   neither n 15  median  124.0  nowhere else  2 ( 13%)  at most five  2
+   touches a group on any side: n 33  median    4.0  nowhere else 11 ( 33%)  at most five 20
+
+4 draws of 20 words against the 20 words right after a group (3000 draws each)
+   counted 'written': the rings have median 2.5, nowhere else 9 of 20
+      tokens of hand 1 (reader's pool)         ( 9762): median of medians  28.5, mean nowhere else  2.9; median as low in   0.4%; as many nowhere else in   0.2%
+      different words of hand 1                ( 2768): median of medians   0.5, mean nowhere else 10.2; median as low in  98.0%; as many nowhere else in  77.8%
+      labels (L)                               ( 1034): median of medians   2.5, mean nowhere else  7.3; median as low in  52.4%; as many nowhere else in  28.5%
+      ring texts (C)                           ( 2040): median of medians  17.5, mean nowhere else  4.1; median as low in   2.2%; as many nowhere else in   1.0%
+      ray texts (R)                            (  330): median of medians  10.0, mean nowhere else  4.7; median as low in   6.3%; as many nowhere else in   2.7%
+      labels, rings and rays of hand 1 pages   (  238): median of medians   0.5, mean nowhere else  9.9; median as low in  86.4%; as many nowhere else in  74.1%
+      centre of f57v                          : n  9  median    0.0  nowhere else  7 ( 78%)  at most five  8
+      word column of f66r (itself not counted): n 15  median    4.0  nowhere else  6 ( 40%)  at most five  9
+   counted 'both': the rings have median 4.0, nowhere else 6 of 20
+      tokens of hand 1 (reader's pool)         ( 9762): median of medians  59.0, mean nowhere else  2.1; median as low in   0.1%; as many nowhere else in   1.0%
+      different words of hand 1                ( 2768): median of medians   2.0, mean nowhere else  7.2; median as low in  87.5%; as many nowhere else in  77.7%
+      labels (L)                               ( 1034): median of medians   5.0, mean nowhere else  6.4; median as low in  44.1%; as many nowhere else in  64.7%
+      ring texts (C)                           ( 2040): median of medians  35.0, mean nowhere else  3.2; median as low in   1.2%; as many nowhere else in   9.2%
+      ray texts (R)                            (  330): median of medians  20.0, mean nowhere else  4.2; median as low in   3.2%; as many nowhere else in  22.0%
+      labels, rings and rays of hand 1 pages   (  238): median of medians   1.0, mean nowhere else  9.0; median as low in  85.0%; as many nowhere else in  95.5%
+      centre of f57v                          : n  9  median    0.0  nowhere else  7 ( 78%)  at most five  8
+      word column of f66r (itself not counted): n 15  median    4.0  nowhere else  6 ( 40%)  at most five  8

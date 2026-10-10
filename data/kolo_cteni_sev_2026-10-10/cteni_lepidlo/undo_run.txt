@@ -1,0 +1,247 @@
+########## the seam table: after this end (row), before this first glyph of the rest (column), the commonest start, its share, the pairs
+end                 ch               k               p             ckh             cph               a               o               l               r               e               d               y               i               s               m               n               -
+-y        nic 93% 2128     qo 51% 5140       o 35% 440     nic 76% 246      nic 83% 53      d 72% 1057       d 50% 206    nic 59% 1305     nic 64% 373      qo 43% 152      qo 57% 113       d 82% 203       qo 50% 16        o 57% 21               .               .               .
+-n        nic 97% 1884      o 62% 1357       o 65% 106     nic 84% 190      nic 97% 31       d 49% 501        d 57% 53       o 84% 380        o 90% 86        o 32% 37        o 64% 78        d 73% 55               .        o 100% 7         o 80% 5               .               .
+-r        nic 97% 1560       o 58% 941       o 59% 121     nic 82% 124      nic 91% 23    nic 82% 1099        d 41% 39       o 84% 386       o 91% 193      nic 44% 57        o 76% 86        d 69% 45        o 91% 22        o 68% 19       o 100% 17               .               .
+-l        nic 95% 1445    nic 36% 1126        o 38% 76      nic 74% 98      nic 92% 24       d 61% 618        d 68% 99       o 60% 349       o 71% 145      nic 38% 39        o 72% 60       d 92% 132       o 100% 12        o 69% 13       o 100% 13               .               .
+-o         nic 82% 165     nic 58% 206      nic 57% 28      nic 93% 56     nic 100% 19       d 67% 278        d 73% 33     nic 87% 151     nic 85% 106        qo 80% 5        o 50% 10        d 93% 14               .               .               .               .               .
+-s         nic 95% 167       o 51% 121         o 44% 9      nic 80% 25      nic 100% 6     nic 87% 181        d 47% 15        o 73% 64        o 96% 26         o 50% 8        o 73% 15        d 80% 10         o 88% 8               .               .               .               .
+-d         nic 88% 105      qo 44% 139        o 44% 16       nic 40% 5               .      nic 80% 81               .      nic 46% 50        o 57% 14       nic 40% 5        o 58% 12         d 83% 6               .               .               .               .               .
+-m         nic 94% 102        o 60% 77               .       nic 71% 7               .        d 52% 29         s 43% 7        o 75% 12               .               .               .         d 83% 6               .               .               .               .               .
+-k         nic 98% 119        o 66% 35               .               .               .      nic 40% 25               .      nic 82% 22               .               .        o 92% 24               .        o 100% 6               .               .               .               .
+-p         nic 100% 18               .               .               .               .       nic 60% 5               .               .               .               .               .               .               .               .               .               .               .
+-e          nic 93% 29     nic 55% 154      nic 71% 14      nic 87% 38      nic 100% 6        d 79% 61       d 100% 18       nic 56% 9               .               .               .               .               .               .               .               .               .
+
+
+########## rings of f57v as entries: end > rest
+
+ring 3
+          [v]  -v   > aiin(d?)     (written daiin, start d, table -, written start has 0% of 0)
+        daiin  -n   > tey          (written otey, start o, table o, written start has 62% of 1357)
+         otey  -y   > fchey        (written ofchey, start o, table o, written start has 35% of 440)
+       ofchey  -y   > shes         (written shes, start -, table nic, written start has 93% of 2128)
+          [d]  -d   > keeod(o!)    (written okeeod, start o, table qo, written start has 30% of 139)
+          [o]  -o   > lkeeol       (written lkeeol, start -, table nic, written start has 87% of 151)
+       lkeeol  -l   > kedar(d!)    (written dkedar, start d, table nic, written start has 0% of 1126)
+         [yf]  -p   > aros         (written aros, start -, table nic, written start has 60% of 5)
+          [y]  -y   > chedaiin     (written chedaiin, start -, table nic, written start has 93% of 2128)
+          [k]  -k   > eeety        (written eeety, start -, table -, written start has 100% of 2)
+          [x]  -x   > eeodal(d?)   (written deeodal, start d, table -, written start has 0% of 0)
+         [vo]  -o   > tchor        (written tchor, start -, table nic, written start has 58% of 206)
+         [sh]  -ch  > kedar(-o)    (written kedar, start -, table o, written start has 21% of 14)
+        kedar  -r   > al(d!)       (written dal, start d, table nic, written start has 14% of 1099)
+        [172]  -172 > aiin(d?)     (written daiin, start d, table -, written start has 0% of 0)
+        daiin  -n   > aiin(-d)     (written aiin, start -, table d, written start has 43% of 501)
+         aiin  -n   > tal          (written otal, start o, table o, written start has 62% of 1357)
+         otal  -l   > aro          (written daro, start d, table d, written start has 61% of 618)
+   verdicts: {'after a mark: bare': 4, 'after a mark: missing': 1, 'after a mark: noted': 1, 'after a mark: unknown': 4, 'after a word: bare': 1, 'after a word: glue': 4, 'after a word: missing': 1, 'after a word: noted': 2}
+
+ring 1
+          [v]  -v   > aly(s?)      (written saly, start s, table -, written start has 0% of 0)
+         saly  -y   > oeos(s!)     (written soeos, start s, table d, written start has 37% of 206)
+         [ar]  -r   > kees         (written okees, start o, table o, written start has 58% of 941)
+          [d]  -d   > oefchees(s?) (written soefchees, start s, table -, written start has 50% of 4)
+          [m]  -m   > os           (written sos, start s, table s, written start has 43% of 7)
+          sos  -s   > key          (written okey, start o, table o, written start has 51% of 121)
+         okey  -y   > efo(d!)      (written defo, start d, table qo, written start has 10% of 152)
+          [o]  -o   > rkedam       (written rkedam, start -, table nic, written start has 85% of 106)
+         [sh]  -ch  > fol(o?)      (written ofol, start o, table -, written start has 50% of 2)
+         ofol  -l   > ar(s!)       (written sar, start s, table d, written start has 9% of 618)
+          sar  -r   > dal(d!)      (written ddal, start d, table o, written start has 1% of 86)
+         ddal  -l   > ty(y!)       (written yty, start y, table nic, written start has 7% of 1126)
+          [y]  -y   > aiir         (written daiir, start d, table d, written start has 72% of 1057)
+        daiir  -r   > tey          (written otey, start o, table o, written start has 58% of 941)
+         otey  -y   > shdy(d!)     (written dshdy, start d, table nic, written start has 3% of 2128)
+        dshdy  -y   > kals(d!)     (written dkals, start d, table qo, written start has 0% of 5140)
+        dkals  -s   > ty           (written oty, start o, table o, written start has 51% of 121)
+          oty  -y   > pchchy(-o)   (written pchchy, start -, table o, written start has 28% of 440)
+          [r]  -r   > paiin        (written opaiin, start o, table o, written start has 59% of 121)
+       opaiin  -n   > al           (written dal, start d, table d, written start has 49% of 501)
+          dal  -l   > karody       (written karody, start -, table nic, written start has 36% of 1126)
+          [r]  -r   > keey         (written okeey, start o, table o, written start has 58% of 941)
+        okeey  -y   > aram         (written daram, start d, table d, written start has 72% of 1057)
+        daram  -m   > kar(qo!)     (written qokar, start qo, table o, written start has 22% of 77)
+        qokar  -r   > kal          (written okal, start o, table o, written start has 58% of 941)
+         okal  -l   > kal(o!)      (written okal, start o, table nic, written start has 34% of 1126)
+          [l]  -l   > shkeal       (written shkeal, start -, table nic, written start has 95% of 1445)
+       shkeal  -l   > ydas         (written dydas, start d, table d, written start has 92% of 132)
+          [k]  -k   > sher         (written sher, start -, table nic, written start has 98% of 119)
+         sher  -r   > aiin(s!)     (written saiin, start s, table nic, written start has 2% of 1099)
+   verdicts: {'after a mark: bare': 3, 'after a mark: glue': 5, 'after a mark: unknown': 3, 'after a word: bare': 1, 'after a word: glue': 7, 'after a word: missing': 1, 'after a word: noted': 10}
+
+ring 4
+          [m]  -m   > aiin(-d)     (written aiin, start -, table d, written start has 28% of 29)
+          [y]  -y   > ar           (written dar, start d, table d, written start has 72% of 1057)
+          dar  -r   > teodar(-o)   (written teodar, start -, table o, written start has 8% of 941)
+       teodar  -r   > todal        (written otodal, start o, table o, written start has 58% of 941)
+       otodal  -l   > sheky        (written sheky, start -, table nic, written start has 95% of 1445)
+        sheky  -y   > teeody(o!)   (written oteeody, start o, table qo, written start has 28% of 5140)
+   verdicts: {'after a mark: glue': 1, 'after a mark: missing': 1, 'after a word: bare': 1, 'after a word: glue': 1, 'after a word: missing': 1, 'after a word: noted': 1}
+
+
+########## the opening three times, and line f66r.51
+
+f57v ring 3: daiin otey ofchey shes
+   daiin      start d   table -   share of the written start   0% of     0  first    > aiin(d^)
+   otey       start o   table o   share of the written start  62% of  1357  glue     > tey
+   ofchey     start o   table o   share of the written start  35% of   440  glue     > fchey
+   shes       start -   table nic share of the written start  93% of  2128  bare     > shes
+   left: aiin(d^) tey fchey shes
+
+f66r.50: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   pdaiin     start -   table -   share of the written start   0% of     0  first    > pdaiin
+   oteedy     start o   table o   share of the written start  62% of  1357  glue     > teedy
+   opchedy    start o   table o   share of the written start  35% of   440  glue     > pchedy
+   chap       start -   table nic share of the written start  93% of  2128  bare     > chap
+   chefchy    start -   table nic share of the written start 100% of    18  bare     > chefchy
+   shddy      start -   table nic share of the written start  93% of  2128  bare     > shddy
+   ypches     start y   table o   share of the written start   6% of   440  noted    > pches(y!)
+   cholpchd   start -   table nic share of the written start  95% of   167  bare     > cholpchd
+   okedals    start o   table qo  share of the written start  30% of   139  noted    > kedals(o!)
+   left: pdaiin teedy pchedy chap chefchy shddy pches(y!) cholpchd kedals(o!)
+
+f86v5.7: pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar fchcfhy
+   pdaiin     start -   table -   share of the written start   0% of     0  first    > pdaiin
+   qoteedy    start qo  table o   share of the written start  22% of  1357  noted    > teedy(qo!)
+   opchey     start o   table o   share of the written start  35% of   440  glue     > pchey
+   qopor      start qo  table o   share of the written start  30% of   440  noted    > por(qo!)
+   otol       start o   table o   share of the written start  58% of   941  glue     > tol
+   kshdy      start -   table nic share of the written start  36% of  1126  bare     > kshdy
+   qopcheey   start qo  table o   share of the written start  30% of   440  noted    > pcheey(qo!)
+   shdar      start -   table nic share of the written start  93% of  2128  bare     > shdar
+   fchcfhy    start -   table o   share of the written start  16% of   121  missing  > fchcfhy(-o)
+   left: pdaiin teedy(qo!) pchey por(qo!) tol kshdy pcheey(qo!) shdar fchcfhy(-o)
+
+f66r.51: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   sair       start s   table -   share of the written start   0% of     0  first    > air(s^)
+   shekey     start -   table nic share of the written start  97% of  1560  bare     > shekey
+   qokeedar   start qo  table qo  share of the written start  51% of  5140  glue     > keedar
+   okal       start o   table o   share of the written start  58% of   941  glue     > kal
+   okedy      start o   table nic share of the written start  34% of  1126  noted    > kedy(o!)
+   qokeedy    start qo  table qo  share of the written start  51% of  5140  glue     > keedy
+   qokal      start qo  table qo  share of the written start  51% of  5140  glue     > kal
+   okedy      start o   table nic share of the written start  34% of  1126  noted    > kedy(o!)
+   qokshd     start qo  table qo  share of the written start  51% of  5140  glue     > kshd
+   left: air(s^) shekey keedar kal kedy(o!) keedy kal kedy(o!) kshd
+
+
+########## leaf f66r, every line: sign | rests
+f66r.50  y   | pdaiin teedy pchedy chap chefchy shddy pches(y!) cholpchd kedals(o!)   [sign as end: missing, table o]
+f66r.51  o   | air(s^) shekey keedar kal kedy(o!) keedy kal kedy(o!) kshd   [sign as end: noted, table d]
+f66r.52  s   | kshedy(y^) chady cthdy kees cheeo kcho(o!) y chekeey chedy chckhy   [sign as end: noted, table o]
+f66r.53  sh  | shdy tedy chdy chedy tedal chcpheor kady(y!) ar tey(qo!) kol(-qo) ar(-d)   [sign as end: bare, table nic]
+f66r.54  y   | keeody(qo^) keody keody kar sheky keeody kedy(o!) kodary(-qo)   [sign as end: glue, table qo]
+f66r.55  d   | keeody(y^) choekeey keody(o!) chekeody keey yky chctho rotaiin   [sign as end: noted, table qo]
+f66r.56  o   | sheol(d^) kaiin(o!) sheodaiin   [sign as end: noted, table nic]
+f66r.57  f   | tocpheey ol kchody keody kshy paiin(qo!) airykodas kyd   [sign as end: unknown, table -]
+f66r.58  169 | sholdaiir(d^) alky(d!) shky ky shekair choty ar keey shdy kol(y!)   
+f66r.59  x   | o(q^) cheky shcthy alalshedy cheta r sheod shokaiir chckhhy ard   [sign as end: unknown, table -]
+f66r.60  air | shor sheodal sholdy kchedy pchy(qo!) ty chedaiir chees kardy(-o)   [sign as end: bare, table nic]
+f66r.61  d   | kchey(qo^) kaiir cheky aly aiin al shedy chedy lkar l kedy(o!)   [sign as end: glue, table qo]
+f66r.62  sh  | l(o^) cheeky aiir chky axor(-d) akar ih(-o) y aiin   [sign as end: unknown, table -]
+f66r.63  y   | pchof sholfordaiin tar(qo!) talor fchedyr(-o) chedy ar dair faram   [sign as end: missing, table o]
+f66r.64  f   | alcheeeky(d^) sheol airody chekchy shed kesho(y!) l lor(-o) sheor cheal   [sign as end: noted, table nic]
+f66r.65  f   | or(d^) shedy kar(o!) shedy kcheody(-qo) chxar aly(d!) fchdar(-o) cheor aly ry   [sign as end: unknown, table -]
+f66r.66  y   | shor shckheody al shedy kor al shes   [sign as end: bare, table nic]
+f66r.67  d   | psheody cfhol shofol keody(o!) kaldy tarody(y!) shedy shedy air   [sign as end: missing, table o]
+f66r.68  s   | air(s^) l aiin aiin al ol cheody air aly airal olarshy or   [sign as end: noted, table nic]
+f66r.69  f   | tosheo kaldy(qo!) ky(o!) l(o!) kcheeky ky ary kees(o!) ly   [sign as end: unknown, table -]
+f66r.70  c   | todeeey keody(-qo) chdy keody(-qo) shedy shekeefy chdy sheol shol kedy aly   [sign as end: unknown, table -]
+f66r.71  172 | aiir(s^) cheol kal sheody chcthedy al shol keody(qo!) chody kechody(-qo)   
+f66r.72  x   | shedy(s^) teedy(o!) keeody(y!) sheocthy l(o!) ld(-o) lshedy chokeey chekey chey   [sign as end: unknown, table -]
+f66r.73  o   | sheeod(y^) teeod tol ky(qo!) chckhedy shey cheol(d!) cheky cheo or   [sign as end: noted, table nic]
+f66r.74  195 | daiin(y^) shedy tchedy(o!) teochey(o!) tolchedy(-qo) lsheody ky aiin tam   
+f66r.75  l   | tcheo sheor teody lpchees l ar(-d) alkey tey(o!) ltsholy shecthy r l   [sign as end: bare, table nic]
+f66r.76  r   | aiin(d^) sheol cthedy(qo!) kedy lchey kaly shcthy tal tchdy(o!)   [sign as end: noted, table nic]
+f66r.77  t   | key(qo^) ar(-d) lkeol kal(qo!) cheoky kchdy(y!) chody sheody ky ldy   [sign as end: noted, table o]
+f66r.78  o   | or(d^) aiin sheeol lshedy(-o) lchedy cheedy shekol alol lodaiin(-o)   [sign as end: glue, table d]
+f66r.79  x   | sheol teey(o!) ldaiin kalchedy pchedy(-o) kody(-qo) tchedy cphedy   [sign as end: unknown, table -]
+f66r.80  p   | aiin(d^) shey teoly raiin sheedy shcthy lkeol kol(qo!) kar(d!)   [sign as end: noted, table nic]
+f66r.81  d   | lchey lkeedy chety shekaly shckhar   [sign as end: bare, table nic]
+
+verdicts on the leaf: {'first': 32, 'glue': 78, 'bare': 120, 'noted': 41, 'missing': 21, 'unknown': 2}
+first word of a line with the sign before the line as the end: {'missing': 3, 'noted': 10, 'bare': 5, 'glue': 3, 'unknown': 8}
+
+
+########## ordinary pages
+
+f8r (hand 1, wanted 1), first 12 lines of text
+   f8r.1     pshol chor otshal chopy cphol chody shy cfhodar shor
+             pshol chor tshal chopy cphol chody shy cfhodar shor
+   f8r.2     tchty sh kcheals sho okche do dchy dain al
+             tchty sh kcheals(-o) sho kche(o!) o chy(d!) ain al(-d)
+   f8r.3     chodar shy sy chodaiin shokchy chor dy
+             chodar shy y(s!) chodaiin shokchy chor y
+   f8r.4     qotor chor chor sheey dchol shesed chof chy dam
+             tor(qo^) chor chor sheey chol(d!) shesed chof chy am
+   f8r.5     okchey do r cheeey dy ky scho chky ckooaiin chy taiin
+             kchey(o^) o r cheeey y ky(-qo) cho(s!) chky ckooaiin chy taiin(-qo)
+   f8r.6     tosh ckcheey koltoldy shy choety cheeody sol
+             tosh ckcheey koltoldy(-qo) shy choety cheeody ol(s!)
+   f8r.7     choto kchoan choor dain
+             choto kchoan choor ain(d!)
+   f8r.8     dcho dain
+             cho(d^) ain
+   f8r.9     tchoep sho pcheey pchey ofchey dsheey sholdaiin shor
+             tchoep sho pcheey pchey(-o) fchey sheey(d!) sholdaiin shor
+   f8r.10    daiin cheey teeodan dy cheocthy oksheo dol dairg
+             aiin(d^) cheey teeodan(-qo) y cheocthy ksheo(o!) ol airg
+   f8r.11    shol cheodaiin daiin do y tchody chot choty otariin
+             shol cheodaiin aiin o y(-d) tchody(-qo) chot choty tariin(o!)
+   f8r.12    qo chodaiin shotokody chotol
+             o(q^) chodaiin shotokody chotol
+   verdicts on the whole page: {'first': 21, 'bare': 72, 'glue': 21, 'missing': 15, 'noted': 13, 'unknown': 7}
+
+f78r (hand 2, wanted 2), first 12 lines of text
+   f78r.3    tshedor shedy qopchedy qokedy dy qokol oky
+             tshedor shedy pchedy(qo!) kedy y kol ky(o!)
+   f78r.4    qokeedy qokedy shedy tchedy otar olkedy dam
+             keedy(qo^) kedy shedy tchedy(-qo) tar(o!) lkedy am
+   f78r.5    qckhedy cheky dol chedy qokedy qokain olkedy
+             ckhedy(q^) cheky ol chedy kedy kain lkedy
+   f78r.6    yteedy qotal dol shedy qokedar chcthey otor dor or
+             teedy(y^) tal ol shedy kedar chcthey tor(o!) or r
+   f78r.7    qokal otedy qokedy qokedy dal qokedy qokedy s
+             kal(qo^) tedy(o!) kedy kedy al kedy(qo!) kedy s(-o)
+   f78r.8    dshedy qokedy okar qokedy shedy ykedy shedy qoky
+             shedy(d^) kedy kar(o!) kedy(qo!) shedy kedy(y!) shedy ky
+   f78r.9    schedy keedy qokedy chckhd qokain chedy qotedy dy
+             chedy(s^) keedy(-qo) kedy chckhd kain chedy tedy y
+   f78r.10   dshedy deedy qokeedy otedy otal tedy otey oloiin
+             shedy(d^) eedy(d!) keedy tedy(o!) tal(o!) tedy tey(o!) loiin(o!)
+   f78r.11   qoky okeedy sheety qoteedy otey shckhedy sokol or
+             ky(qo^) keedy(o!) sheety teedy tey(o!) shckhedy okol(s!) r
+   f78r.12   dor shekedy qokol kechdy otedy ol tedy chckhedy
+             or(d^) shekedy kol kechdy tedy(o!) l(o!) tedy chckhedy
+   f78r.13   qokedy ol kedy qokain okedy kedy tol dy qoteedy dy
+             kedy(qo^) l(o!) kedy kain kedy kedy(-qo) tol(-qo) y teedy y
+   f78r.14   sor checkhy or chckhdy dol kedy qokededy qokan ol
+             or(s^) checkhy r(o!) chckhdy ol kedy kededy kan l
+   verdicts on the whole page: {'first': 41, 'bare': 71, 'noted': 47, 'glue': 98, 'missing': 30}
+
+f108v (hand 3, wanted 3), first 12 lines of text
+   f108v.1   pchedal qokeedar otedy qokeedy lky ltal aiin oteo fcheey otedar am ol
+             pchedal keedar(qo!) tedy keedy lky ltal aiin(-d) teo fcheey tedar(o!) am l
+   f108v.2   daiin shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam
+             aiin(d^) shal kedy(qo!) eechy kain(o!) teey checkhy lkeedy keedar araiin kam
+   f108v.3   ssheedal ol lkedy lkeedy chedalkedy lkeedy qokechedy otedain oteey lol
+             sheedal(s^) l lkedy(-o) lkeedy chedalkedy lkeedy kechedy tedain(o!) teey lol
+   f108v.4   dchedy shedy qokeed qoteedy qoteedy arain al keedy
+             chedy(d^) shedy keed teedy teedy arain(-d) al(-d) keedy
+   f108v.5   polaiin okedain okal otchedy qokeedy raraiin o keedy qokar qokal dam
+             polaiin kedain kal tchedy(o!) keedy raraiin o(-d) keedy kar kal(qo!) am
+   f108v.6   oeeedain chey lokeey lchedy loety qokeedy qokeey qokar okeedy kedarxy
+             eeedain(o^) chey lokeey lchedy loety keedy keey kar keedy kedarxy(-qo)
+   f108v.7   pchedaiin okedy otedal lkedeed okedar okeey qoteol lkedy otey raiin am
+             pchedaiin kedy tedal(o!) lkedeed(-o) kedar(o!) keey teol lkedy(-o) tey(o!) raiin am(-d)
+   f108v.8   ysheedy okeedy oteedy qokeedy okeedy okeedy chedal okar qoteedar oty
+             sheedy(y^) keedy(o!) teedy(o!) keedy keedy(o!) keedy(o!) chedal kar(o!) teedar(qo!) ty
+   f108v.9   qokeeo dar chedam chlal okaldain sheed lchedy l keedy ched kel cthdy
+             keeo(qo^) ar chedam chlal kaldain(o!) sheed lchedy l keedy ched kel(-qo) cthdy
+   f108v.10  ol cheey leedaiin shckhaiin okeal okar aralor om shee kaithy chectham
+             l(o^) cheey leedaiin shckhaiin keal kar(o!) aralor m shee kaithy chectham
+   f108v.11  sain al keed ain olkeeed qokedy lkeedy cho lkain oteshy shedy deedy
+             ain(s^) al(-d) keed ain lkeeed kedy lkeedy cho lkain teshy shedy eedy(d!)
+   f108v.12  tshedky sheckhy akey sheey teeody qokedy qokeedy shok ar aiin okeey tedam
+             tshedky sheckhy akey(-d) sheey teeody(-qo) kedy keedy shok ar aiin keey tedam(-qo)
+   verdicts on the whole page: {'first': 53, 'noted': 81, 'glue': 159, 'bare': 230, 'missing': 55, 'unknown': 2}
